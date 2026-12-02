@@ -1,55 +1,41 @@
-# gearbox_design_feedback_form - Help Guide
+# Gearbox Design Feedback Form - Help Guide
+
 ## Purpose
-The gearbox_design_feedback_form is used to collect feedback on the design and performance of a gearbox. It includes fields for rating and evaluating gearboxes from various angles, including design, environment, and outcome.
+The Gearbox Design Feedback Form collects structured feedback from engineers, test technicians, and designers who have reviewed a gearbox design during a development trial. It captures the reviewer's overall and performance ratings, the test environment and outcome, and the specific areas where the design should be improved. The design team uses the responses to prioritize changes before a gearbox moves toward the next trial or production.
 
 ## How To Complete This Form
 
-1. Fill out the form with your feedback and ratings for the gearbox.
-2. Rate the gearbox's design, environment, and outcome using the provided scales.
-3. Add any additional comments or notes as needed.
-4. If applicable, upload an attachment file or note related to the gearbox.
+1. Enter your name, role, and the gearbox model you reviewed.
+2. Record the trial name and the date the trial or review was completed.
+3. Rate the overall design and its performance against targets using the 1-5 scale.
+4. Describe what worked well and any concerns you observed during the trial.
+5. Select the test environment and overall trial outcome, then summarize the result.
+6. Choose the areas where you recommend a design change and explain your recommended changes.
+7. List any supporting documents you are attaching and indicate whether a formal design review is needed.
 
 ## Field-by-Field Explanation
 
-* **Rating** (`rating_scale`, required: false): Rate the gearbox using the provided scale.
-	+ This field is not required, but providing a rating can help with feedback.
-* **Comments** (`design_comments`, required: false): Add any additional comments about the gearbox's design.
-	+ This field is optional, but can provide more context to your feedback.
-* **Trial Notes** (`trial_notes`, required: true): Note any notable events or issues during the trial.
-	+ This field is required to provide a detailed account of the trial.
-* **Trial Environment** (`trial_environment`, required: true): Rate the trial environment using the provided scale.
-	+ This field is required to evaluate the environment's impact on the gearbox.
-* **Trial Outcome** (`trial_outcome`, required: true): Rate the trial outcome using the provided scale.
-	+ This field is required to evaluate the outcome's success.
-* **Continuous Improvement** (`continuous_improvement`, required: true): Select one or more areas for continuous improvement.
-	+ This field is required to identify areas for improvement.
-* **Attachment** (`attachment_file`, required: false): Upload a relevant file related to the gearbox.
-	+ This field is optional, but can provide additional context.
-* **Rating Outcome** (`rating_outcome`, required: true): Rate the outcome of the trial.
-	+ This field is required to evaluate the outcome's success.
-* **Rating Comments** (`rating_comments`, required: false): Add any comments related to the rating.
-	+ This field is optional, but can provide more context.
-* **Continuous Improvement Notes** (`continuous_improvement_notes`, required: false): Add any notes on the areas for improvement.
-	+ This field is optional, but can provide additional context.
-* **Trial Design** (`trial_design`, required: true): Rate the design of the gearbox.
-	+ This field is required to evaluate the design's impact on the trial.
-* **Trial Environment Rating** (`trial_environment_rating`, required: true): Rate the environment's impact on the trial.
-	+ This field is required to evaluate the environment's impact.
-* **Trial Outcome Comments** (`trial_outcome_comments`, required: false): Add any comments on the trial outcome.
-	+ This field is optional, but can provide more context.
-* **Attachment Outcome** (`attachment_outcome`, required: true): Rate the outcome of the attachment.
-	+ This field is required to evaluate the outcome.
-* **Attachment Outcome Comments** (`attachment_outcome_comments`, required: false): Add any comments on the attachment's outcome.
-	+ This field is optional, but can provide additional context.
-* **Review Outcome** (`review_outcome`, required: true): Rate the review outcome.
-	+ This field is required to evaluate the outcome.
-* **Review Outcome Comments** (`review_outcome_comments`, required: false): Add any comments on the review outcome.
-	+ This field is optional, but can provide more context.
-* **Continuous Improvement** (`continuous_improvement`, required: true): Select one or more areas for continuous improvement.
-	+ This field is required to identify areas for improvement.
-* **Trial Design Rating** (`trial_design_rating`, required: true): Rate the design of the trial.
-	+ This field is required to evaluate the design's impact.
-* **Trial Environment Rating** (`trial_environment_rating`, required: true): Rate the environment's impact on the trial.
-	+ This field is required to evaluate the environment's impact.
+* **Your Name** (`reviewer_name`, required): Enter your name so the design team can follow up if they have questions about your feedback.
+* **Your Role** (`reviewer_role`, required): Select the role that best describes your involvement, such as Design Engineer or Test Technician.
+* **Gearbox Model** (`gearbox_model`, required): Enter the gearbox model or part number you are reviewing.
+* **Trial Name** (`trial_name`, required): Enter the trial this feedback refers to, for example "Trial 2" or "Prototype B endurance run".
+* **Test Date** (`test_date`, optional): Select the date the trial or design review was completed.
+* **Overall Design Rating** (`design_rating`, required): Rate the overall gearbox design from 1 (poor) to 5 (excellent).
+* **Performance Rating** (`performance_rating`, required): Rate how well the gearbox met its performance targets, from 1 (did not meet) to 5 (fully met).
+* **Design Strengths** (`design_strengths`, optional): List the aspects of the design that worked well during the trial.
+* **Design Concerns** (`design_concerns`, required): Describe any failures, issues, or areas of the design you are concerned about.
+* **Test Environment** (`test_environment`, required): Select where the trial or review took place, such as a lab bench or the field.
+* **Trial Outcome** (`trial_outcome`, required): Select the overall outcome of the trial: Passed, Passed with Notes, Failed, or Deferred.
+* **Outcome Details** (`outcome_details`, required): Summarize the result and any conditions or test data that affected it.
+* **Improvement Areas** (`improvement_areas`, required): Select all areas where you would recommend a design change, such as durability or noise and vibration.
+* **Improvement Details** (`improvement_details`, optional): Explain the specific changes you would recommend for the areas selected above.
+* **Supporting Documents** (`supporting_documents`, optional): List the file names of test data, photos, or reports you are attaching.
+* **Design Review Needed** (`needs_review`, required): Indicate whether this design needs a formal design review before the next trial.
 
-Note: The above explanations are based on the provided YAML fields. If a field label is unclear or ambiguous, I have tried to provide a best-effort explanation without inventing unsupported business logic.
+## Before publishing
+
+* This form collects engineering judgment during development trials. Do not present trial results as officially validated or certified performance data - a "Passed" outcome reflects this trial only, not a formal durability or regulatory sign-off.
+* The form captures pre-release design details. Restrict who can submit and view responses to the design team and authorized stakeholders, and treat all submissions as internal.
+* Ratings use an informal 1-5 scale. State the scale's meaning wherever the results are shared so readers do not overinterpret a single number.
+* If you collect supporting documents, limit file upload size and store them in a controlled location rather than emailing them to individuals.
+* Confirm the routing workflow before publishing: responses should reach the person responsible for acting on the recommended improvement areas.

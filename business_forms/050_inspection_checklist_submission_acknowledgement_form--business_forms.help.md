@@ -1,18 +1,18 @@
-# inspection_checklist_submission_acknowledgement_form - Help Guide
+# Inspection Checklist Submission Acknowledgement - Help Guide
 ## Purpose
-The purpose of this form is to acknowledge and submit inspection checklists. This form is used to collect information from users to track and record the completion of inspection checklists. It helps to ensure that all required steps have been taken and that the submitter is acknowledging their involvement in the process.
+This form records that an inspection checklist has been completed and formally submitted by the responsible person. It is used by site supervisors, quality inspectors, or business operators after finishing a safety, quality, or compliance checklist. The form captures the site, checklist reference, submission date, and acknowledger contact information to create an auditable record of who submitted what and when.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-* Fill out the form completely, including all required fields.
-* Review the form carefully to ensure that you are accurately providing the correct information.
-* Submit the form once you have filled it out completely and accurately.
+1. Read the Acknowledgement Statement, then enter the Inspected Site or Business Name and the Inspection Checklist Reference.
+2. Select the Submission Date and enter your name in Submitted By along with your Submitter Email Address before submitting.
 
 ## Field-by-Field Explanation
-* **Business Details** (`business_details`, `number`, required: false): Enter the business details related to the inspection checklist, if applicable.
-* **Inspection Data** (`inspection_data`, `text`, required: false): Enter any relevant inspection data or notes.
-* **Submission Date** (`submission_date`, `date`, required: false): Enter the date you are submitting the inspection checklist.
-* **Submitted By** (`submitted_by`, `select_one`, required: false): Select the user who submitted the form.
-* **Submitter Email** (`submitter_email`, `email`, required: false): Enter the email address of the person submitting the form.
-* **First Page** (`first_page`, `note`, required: false): This is a note field for any initial information or comments.
+* **Acknowledgement Statement** (`acknowledgement_statement`, note, optional): Confirmation that the information is accurate and submitted by an authorized person. No input required — read before signing.
+* **Inspected Site or Business Name** (`site_or_business_name`, text, required): Facility or business where the inspection occurred (e.g., Warehouse B or Downtown Cafe).
+* **Inspection Checklist Reference** (`inspection_checklist_reference`, text, required): Checklist identifier, title, or type so reviewers can locate the original checklist.
+* **Submission Date** (`submission_date`, date, required): Date of this acknowledgement submission.
+* **Submitted By** (`submitted_by`, text, required): Full name of the person attesting to the submission.
+* **Submitter Email Address** (`submitter_email`, email, required): Work email for confirmation and any follow-up questions.
+
+## Before Publishing
+Link this acknowledgement to the actual checklist it references and decide whether a digital signature or witnessed confirmation is required for your audit process — update the Acknowledgement Statement text to match your organization's exact attestation language. Clarify retention period and who reviews these submissions, and whether late submissions trigger notifications. This form creates a record of submission and acknowledgement only; it does not certify that the inspected conditions meet any regulatory standard — that determination is made by qualified reviewers after the checklist is examined.

@@ -4,61 +4,61 @@ inputSchema:
     title: CrowdStrike Fix Request Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name.
       type: text
       options: []
       required: true
     - id: 2
-      name: issue_details
-      label: Issue Description
-      hint: null
-      type: text
+      name: requester_email
+      label: Requester Email Address
+      hint: Work email address where status updates should be sent.
+      type: email
       options: []
       required: true
     - id: 3
-      name: fix_info
-      label: Fix Information
-      hint: null
+      name: device_name
+      label: Device Name
+      hint: Hostname of the affected computer or device.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: issue_attachment
-      label: Issue Attachment
-      hint: null
+      name: issue_details
+      label: Issue Description
+      hint: Describe what is going wrong with CrowdStrike, such as errors, blocked programs, or performance problems.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: when_started
+      label: When Did It Start?
+      hint: When the issue first appeared, and whether anything changed on the device around that time.
+      type: text
       options: []
       required: false
     - id: 6
+      name: issue_attachment
+      label: Screenshot or Log Attachment
+      hint: Attach a screenshot or log file that shows the error.
+      type: text
+      options: []
+      required: false
+    - id: 7
       name: fix_status
       label: Fix Status
-      hint: null
+      hint: Current status of the fix request, updated by the IT team as the issue is worked.
       type: select_one
       options:
       - Pending
       - In Progress
       - Fixed
       required: false
-    - id: 7
-      name: comments_2
-      label: Additional Comments
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 8
-      name: attachment
-      label: Attachment
-      hint: null
-      type: text
+      name: comments
+      label: Comments
+      hint: Any additional context, troubleshooting already tried, or notes for the IT team.
+      type: note
       options: []
       required: false

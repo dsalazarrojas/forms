@@ -12,110 +12,107 @@
 inputSchema:
   type: object
   properties:
-    title: digital_library_resource_case_consent_form
+    title: Digital Library Resource Access Consent Form
     pages:
     - id: 1
-      name: form_title
-      label: Digital Library Resource Case Consent Form
-      hint: null
+      name: patron_name
+      label: Patron Full Name
+      hint: Your name as it appears on your library account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Consent Forms
-      - Other
-      required: false
+      name: patron_email
+      label: Email Address
+      hint: Used for access confirmations and due-date reminders.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: library_card_number
+      label: Library Card Number
+      hint: The number on your library card or student ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: form_description
-      label: The Digital Library Resource Case Consent Form is a Jotform Form Template
-        that collects clear permissions for using digital resources and case materials,
-        using the Jotform Form Builder no-code form builder, drag-and-drop interface,
-        and organized form submission data collection.
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: form_category
-      label: Consent Forms
-      hint: null
+      name: institution
+      label: Library Type
+      hint: The kind of library issuing your access.
       type: select_one
       options:
-      - Consent Forms
-      - Other
-      required: false
+      - University or college library
+      - Public library
+      - School library
+      - Corporate or special library
+      required: true
+    - id: 5
+      name: resource_type
+      label: Resources Requested
+      hint: Select every digital collection you need access to.
+      type: select_multiple
+      options:
+      - E-book collection
+      - Research databases
+      - Case study archive
+      - Course reserve materials
+      required: true
     - id: 6
-      name: form_output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: access_purpose
+      label: Purpose of Use
+      hint: What you will use these resources for.
+      type: select_one
+      options:
+      - Coursework
+      - Academic research
+      - Professional development
+      - Personal learning
+      required: true
     - id: 7
-      name: form_1
-      label: assigned_tool
-      hint: null
-      type: text
+      name: access_start_date
+      label: Access Start Date
+      hint: The date your digital access should begin.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: form_2
-      label: Form 2
-      hint: null
-      type: text
+      name: access_end_date
+      label: Access End Date
+      hint: Leave blank if access should run to the end of the current term.
+      type: date
       options: []
       required: false
     - id: 9
-      name: form_3
-      label: Form 3
-      hint: null
-      type: text
+      name: terms_summary
+      label: Usage Terms Summary
+      hint: Licensed digital resources are for your individual use. Downloading
+        entire collections, systematic copying, or sharing login credentials is
+        prohibited by the publisher agreements and may end your access.
+      type: note
       options: []
       required: false
     - id: 10
-      name: form_4
-      label: Form 4
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: usage_terms_consent
+      label: Usage Terms Decision
+      hint: Your agreement to the digital resource usage terms summarized above.
+      type: select_one
+      options:
+      - I agree to the usage terms
+      - I do not agree
+      required: true
     - id: 11
-      name: form_5
-      label: Form 5
-      hint: null
-      type: text
-      options: []
+      name: data_consent
+      label: Additional Permissions
+      hint: Optional choices about how the library may use your information.
+      type: select_multiple
+      options:
+      - Anonymous usage statistics may be collected to improve collections
+      - Send me library news and event invitations
       required: false
     - id: 12
-      name: form_6
-      label: Form 6
-      hint: null
+      name: patron_signature
+      label: Patron Signature
+      hint: Type your full legal name to sign this consent form.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: form_7
-      label: Form 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: form_8
-      label: Form 8
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

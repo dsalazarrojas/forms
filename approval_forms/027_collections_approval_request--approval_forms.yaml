@@ -113,35 +113,35 @@ inputSchema:
       name: original_balance
       label: Original Balance
       hint: Initial amount
-      type: text
+      type: number
       options: []
       required: true
     - id: 16
       name: current_balance
       label: Current Balance Due
       hint: Total owed now
-      type: text
+      type: number
       options: []
       required: true
     - id: 17
       name: principal_amount
       label: Principal Amount
       hint: Base debt amount
-      type: text
+      type: number
       options: []
       required: true
     - id: 18
       name: interest_amount
       label: Interest Amount
       hint: Accrued interest
-      type: text
+      type: number
       options: []
       required: false
     - id: 19
       name: fees_amount
       label: Fees and Penalties
       hint: Additional charges
-      type: text
+      type: number
       options: []
       required: false
     - id: 20
@@ -204,8 +204,8 @@ inputSchema:
       hint: Does customer dispute debt
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 27
       name: dispute_details
@@ -232,7 +232,7 @@ inputSchema:
       name: settlement_amount
       label: Proposed Settlement Amount
       hint: If offering settlement
-      type: text
+      type: number
       options: []
       required: false
     - id: 30
@@ -248,8 +248,8 @@ inputSchema:
       hint: By legal team
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Under Review
       required: false
     - id: 32

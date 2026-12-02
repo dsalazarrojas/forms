@@ -1,32 +1,27 @@
-# speed_meeting_booking_form - Help Guide
+# Speed Meeting Booking Form - Help Guide
+
 ## Purpose
-The speed_meeting_booking_form is a form designed to collect details about a speed meeting event, including the type of event, date, start and end times, event location, and contact information for attendees.
+This form books a speed-meeting or speed-networking event where attendees rotate through short one-on-one conversations. It is used by organizers, community managers, and hiring teams to reserve a date, time, and venue and to describe the event format. The form collects organizer contact details, scheduling preferences, location, and the expected size and focus of the event.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the event type from the options provided in the "event_type" field.
-2. Enter the date of the event (in YYYY-MM-DD format) in the "event_date" field.
-3. Choose the start time of the event in the "start_time" field.
-4. Choose the end time of the event in the "end_time" field.
-5. Enter the duration of the event in the "event_duration" field.
-6. Enter the location of the event in the "event_location" field.
-7. Select whether attendees will be present ("Yes") or not ("No") in the "attendees" field.
-8. Enter the email of the attendee(s) in the "attendee_email" field.
-9. Enter the phone number of the attendee(s) in the "attendee_phone" field.
-10. (Optional) Add any additional notes about the event or attendee in the "event_notes" field.
+Enter the organizer's contact information first so confirmations reach the right person. Pick the event date, start and end times, and location, then choose the meeting topic that best describes the goal. Enter the expected number of participants and add any round-length or matching preferences in Additional Notes before submitting.
 
 ## Field-by-Field Explanation
 
-* **speed_meeting_booking_form**: (Page 1, Speed Meeting Booking Form) The main form title.
-* **event_type**: (Page 1, Select one of the provided options) Choose the type of event you are booking.
-* **event_date**: (Page 1, Event Date, YYYY-MM-DD) Enter the date of the event.
-* **start_time**: (Page 1, Start Time) Choose the start time of the event.
-* **end_time**: (Page 1, End Time) Choose the end time of the event.
-* **event_duration**: (Page 1, Event Duration) Enter the duration of the event.
-* **event_location**: (Page 1, Event Location) Enter the location of the event.
-* **attendees**: (Page 1, Select Yes or No) Select whether attendees will be present at the event.
-* **attendee_email**: (Page 1, Attendee Email) Enter the email of the attendee(s).
-* **attendee_phone**: (Page 1, Attendee Phone) Enter the phone number of the attendee(s).
-* **attendee_notes**: (Page 1, Optional, Attendee Notes) Add any additional notes about the attendee. 
-* **event_notes**: (Page 1, Optional, Event Notes) Add any additional notes about the event.
+* **Organizer Full Name**: Person responsible for the event. Required.
+* **Organizer Email**: For schedule and match confirmations. Required.
+* **Organizer Phone**: Optional but recommended for day-of contact.
+* **Event Date**: Select the event day.
+* **Start Time**: First rotation start time.
+* **End Time**: Final rotation end time — must be after start.
+* **Event Location**: Building, room, or Online with link details.
+* **Meeting Topic**: Choose Networking, Mentorship, Hiring and Recruitment, Business Development, or Community Building.
+* **Number of Participants**: Total expected. Helps size the room and number of rounds.
+* **Additional Notes**: Round duration, accessibility, language needs, or how you want attendees paired.
+
+## Before publishing
+Update the meeting topic list and participant limits to match what you actually offer, and state how you assign matches and time slots so expectations are clear. This is a booking request, not a confirmed reservation — explain when and how you confirm. If you collect attendee lists later, link to your privacy notice and avoid asking for sensitive personal data in this form. For large groups, publish capacity and cancellation deadlines to avoid overbooking.
+
+## Tips
+* Keep start and end times consistent with your venue booking; allow setup time before the first round.
+* If virtual, add the video platform link instructions in your confirmation message rather than in this public form.

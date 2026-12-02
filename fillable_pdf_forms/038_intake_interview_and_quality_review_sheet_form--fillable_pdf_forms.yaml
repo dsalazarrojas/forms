@@ -5,180 +5,182 @@ inputSchema:
     pages:
     - id: 1
       name: intake_form
-      label: Intake Form
-      hint: null
+      label: Is this a new intake or a follow-up visit?
+      hint: Select whether the client is coming for the first time or returning.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - New intake
+      - Follow-up visit
+      required: true
     - id: 2
       name: quality_form
-      label: Quality Review Sheet
-      hint: null
+      label: Which quality review checks were completed?
+      hint: Select every review step that was completed for this return.
       type: select_multiple
       options:
-      - Good
-      - Poor
+      - Client ID verified
+      - Tax documents reviewed
+      - Return data entered accurately
+      - Second reviewer sign-off
       required: false
     - id: 3
       name: tax_return_info
-      label: Tax Return Info
-      hint: null
+      label: Describe the tax return being prepared.
+      hint: Briefly describe the return, such as the filing status, income sources, or the documents involved.
       type: text
       options: []
       required: false
     - id: 4
       name: tax_return_date
-      label: Tax Return Date
-      hint: null
+      label: Tax return date
+      hint: Enter the date on the return or the date it was prepared.
       type: date
       options: []
       required: false
     - id: 5
       name: volunteer_info
-      label: Volunteer Info
-      hint: null
+      label: Volunteer information
+      hint: Any notes about the volunteer who handled this intake.
       type: text
       options: []
       required: false
     - id: 6
       name: volunteer_experience
-      label: Volunteer Experience
-      hint: null
+      label: Volunteer experience
+      hint: Years of service or training level of the volunteer, if relevant.
       type: text
       options: []
       required: false
     - id: 7
       name: tax_return_prep
-      label: Tax Return Prep
-      hint: null
+      label: Tax return preparation notes
+      hint: Note who prepared the return and any issues encountered during preparation.
       type: text
       options: []
       required: false
     - id: 8
       name: quality_control
-      label: Quality Control
-      hint: null
+      label: Quality control notes
+      hint: Record any errors found during review and the corrections that were made.
       type: text
       options: []
       required: false
     - id: 9
       name: comments
       label: Comments
-      hint: null
+      hint: Additional comments from the intake interview.
       type: text
       options: []
       required: false
     - id: 10
       name: review_sheet
-      label: Review Sheet
-      hint: null
+      label: Review sheet notes
+      hint: Notes from the quality review of the prepared return.
       type: text
       options: []
       required: false
     - id: 11
       name: tax_return_status
-      label: Tax Return Status
-      hint: null
+      label: Tax return status
+      hint: Current status of the return, such as in progress, ready for review, or filed.
       type: text
       options: []
       required: false
     - id: 12
       name: volunteer_notes
-      label: Volunteer Notes
-      hint: null
+      label: Volunteer notes
+      hint: Internal notes about the volunteer's session.
       type: text
       options: []
       required: false
     - id: 13
       name: tax_return_signature
-      label: Tax Return Signature
-      hint: null
+      label: Tax return signature
+      hint: Section for the client's signature confirming the return information is accurate. Record the signature date below.
       type: note
       options: []
       required: false
     - id: 14
       name: tax_return_signature_date
-      label: Tax Return Signature Date
-      hint: null
+      label: Tax return signature date
+      hint: Date the client signed the return.
       type: date
       options: []
       required: false
     - id: 15
       name: volunteer_signature
-      label: Volunteer Signature
-      hint: null
+      label: Volunteer signature
+      hint: The volunteer signs to confirm the return was prepared according to the site's procedures.
       type: text
       options: []
       required: false
     - id: 16
       name: volunteer_name
-      label: Volunteer Name
-      hint: null
+      label: Volunteer name
+      hint: Full name of the volunteer who worked on this intake.
       type: text
       options: []
       required: false
     - id: 17
       name: volunteer_title
-      label: Volunteer Title
-      hint: null
+      label: Volunteer title
+      hint: Role, such as Intake Coordinator or Tax Preparer.
       type: text
       options: []
       required: false
     - id: 18
       name: organization
       label: Organization
-      hint: null
+      hint: Name of the organization running the tax preparation site.
       type: text
       options: []
       required: false
     - id: 19
       name: volunteer_address
-      label: Volunteer Address
-      hint: null
+      label: Volunteer address
+      hint: Street address of the volunteer, if your site requires it.
       type: text
       options: []
       required: false
     - id: 20
       name: volunteer_phone
-      label: Volunteer Phone
-      hint: null
+      label: Volunteer phone
+      hint: Contact number for the volunteer.
       type: text
       options: []
       required: false
     - id: 21
       name: volunteer_email
-      label: Volunteer Email
-      hint: null
+      label: Volunteer email
+      hint: Email address for the volunteer.
       type: email
       options: []
       required: false
     - id: 22
       name: intake_status
-      label: Intake Status
-      hint: null
+      label: Intake status
+      hint: Status of the intake, such as open, completed, or referred.
       type: text
       options: []
       required: false
     - id: 23
       name: volunteer_manager
-      label: Volunteer Manager
-      hint: null
+      label: Volunteer manager
+      hint: Name of the manager or coordinator overseeing this intake.
       type: text
       options: []
       required: false
     - id: 24
-      name: comments
-      label: Comments
-      hint: null
+      name: reviewer_comments
+      label: Reviewer comments
+      hint: Comments from the reviewer on the quality of the prepared work.
       type: text
       options: []
       required: false
     - id: 25
       name: form_comments
-      label: Form Comments
-      hint: null
+      label: Form comments
+      hint: Any other feedback about this form or the intake process.
       type: text
       options: []
       required: false

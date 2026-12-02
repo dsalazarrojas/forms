@@ -1,37 +1,37 @@
-# pathway_student_admission_information - Help Guide
+# Pathway Student Admission Information Form - Help Guide
 ## Purpose
-The "pathway_student_admission_information" form is designed to collect student admission information for efficient processing and management.
+This form collects admission information from families applying to a pathway program. Parents or guardians use it to submit a student's details so the admissions team can evaluate placement. The form collects the student's full name, date of birth, email, phone, home address and grade level, the desired pathway program, parent or guardian contact, and optional emergency contact, start date, and notes.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+Please fill out the form following these steps:
 
-1. Fill in the required fields with accurate and complete information.
-2. Review and ensure that all fields are filled in correctly before submitting the form.
+1. Enter the student's full legal name in the "Student Full Name" field.
+2. Enter the student's date of birth in the "Date of Birth" field.
+3. Provide the email in the "Email Address" field where you want updates.
+4. Enter a phone number in the "Contact Number" field.
+5. Enter the student's home address in the "Student Address" field.
+6. Select the grade the student is entering in the "Grade Level" field.
+7. Choose the program the student wants to join in the "Desired Pathway Program" field.
+8. Enter the parent or guardian's name in the "Parent or Guardian Name" field.
+9. Provide a parent or guardian contact in the "Parent or Guardian Contact" field.
+10. (Optional) Add an emergency contact in the "Emergency Contact" field.
+11. (Optional) Add the expected start date in the "Expected Start Date" field.
+12. (Optional) Add accommodations or questions in the "Additional Notes" field, then submit.
 
 ## Field-by-Field Explanation
 
-* **Student Name** (`student_name`, text, required): Enter the student's full name as it appears on their identification documents.
-* **Contact Number** (`contact_number`, text, optional): Provide the student's contact number for communication purposes.
-* **Email** (`email`, email, optional): Enter the student's email address for contact and communication.
-* **Date of Birth** (`date_of_birth`, date, optional): Enter the student's date of birth in the format MM/DD/YYYY.
-* **Student Address** (`student_address`, text, optional): Enter the student's permanent address.
-* **Parent Name** (`parent_name`, text, optional): Enter the parent's or guardian's name.
-* **Parent Contact Number** (`parent_contact_number`, text, optional): Enter the parent's or guardian's contact number.
-* **Student ID Number** (`student_id_number`, number, optional): Enter the student's ID number (if applicable).
-* **Student Start Date** (`student_start_date`, date, optional): Enter the date the student started their program.
-* **Student Grade Level** (`student_grade_level`, select_one, optional): Select the student's current grade level.
-* **Student Program** (`student_program`, select_multiple, optional): Select the programs the student is interested in or already enrolled in.
-* **Student Language** (`student_language`, select_one, optional): Select the student's native language.
-* **Student Country** (`student_country`, select_multiple, optional): Select the student's country of origin.
-* **Student Gender** (`student_gender`, select_one, optional): Select the student's gender.
-* **Date of Birth** (`student_dob`, time, optional): Enter the student's time of birth.
-* **Student Start Time** (`student_start_time`, time, optional): Enter the student's start time for the program.
-* **Student End Time** (`student_end_time`, time, optional): Enter the student's end time for the program.
-* **Student Status** (`student_status`, select_one, optional): Select the student's status (Active, Inactive, Pending).
-* **Parent Language** (`parent_language`, select_one, optional): Select the parent or guardian's language.
-* **Student Country** (`student_country`, select_multiple, optional): Select the student's country of origin.
-* **Student Programs** (`student_programs`, text, optional): Enter additional programs the student is interested in or already enrolled in.
-* **Student Programs 2** (`student_programs_2`, text, optional): Enter more student programs.
-* **Student Programs 3** (`student_programs_3`, text, optional): Enter even more student programs.
-* **Student Programs 4** (`student_programs_4`, text, optional): Enter even more student programs.
-* **Student Programs 5** (`student_programs_5`, text, optional): Enter even more student programs.
+* **Student Full Name** (`student_name`, text, required): The student's full legal name.
+* **Date of Birth** (`date_of_birth`, date, required): The student's birth date.
+* **Email Address** (`email`, email, required): Where the student or family gets updates.
+* **Contact Number** (`contact_number`, text, required): A phone number to reach the student or guardian.
+* **Student Address** (`student_address`, text, required): The student's home address.
+* **Grade Level** (`grade_level`, select_one, required): The grade the student is entering.
+* **Desired Pathway Program** (`program`, select_one, required): The program the student wants to join.
+* **Parent or Guardian Name** (`parent_name`, text, required): The responsible parent or guardian.
+* **Parent or Guardian Contact** (`parent_contact`, text, required): Contact for the parent or guardian.
+* **Emergency Contact** (`emergency_contact`, text, optional): Backup name and number.
+* **Expected Start Date** (`start_date`, date, optional): When the student expects to begin.
+* **Additional Notes** (`additional_notes`, note, optional): Accommodations or questions for admissions.
+
+## Before Publishing
+Before you publish, replace the example pathway program names with the actual programs your school offers. Because this form collects information about minors, including date of birth and home address, review how you store and protect this data and confirm you have a lawful basis to collect it, and add a link to your privacy notice. State clearly that this form gathers admission information only and does not guarantee acceptance or enrollment, which is decided separately by the admissions office.

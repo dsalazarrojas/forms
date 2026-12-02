@@ -1,34 +1,31 @@
 # Mpox Quiz - Help Guide
 
 ## Purpose
-This Mpox Quiz form is designed for healthcare providers to gather information from patients with suspected Mpox cases. The form aims to collect relevant details about the patient's symptoms, medical history, and other essential information to aid in diagnosis and treatment.
+This form is an educational knowledge quiz that tests basic awareness of mpox: what it is, how it spreads, common symptoms, prevention, and what to do if you suspect an infection. It is completed by students, staff, or the public as part of health education, and no patient or personal health data is collected. The form records the quiz-taker's name, their answers to eight multiple-choice questions, and any optional comments.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Answer the questions as accurately as possible.
-2. Select the relevant options for each section from the provided list.
-3. Provide clear and concise information for each text field.
-4. Review your answers before submission.
+1. Enter your full name so your result can be recorded.
+2. (Optional) Enter your email address if you would like your result sent to you.
+3. Answer each multiple-choice question by selecting the single best answer. Each question has exactly one correct answer.
+4. (Optional) Add any comments or questions in the final field.
+5. Review your answers before submitting; responses cannot be changed after submission.
 
 ## Field-by-Field Explanation
 
-* **General info** (`general_info`): A text field to enter any general information about the patient's condition.
-* **Mpox symptoms** (`mpox_symptoms`): Select all the symptoms the patient is experiencing from the list:
-	+ Yes
-	+ No
-* **Patient data** (`patient_data`): A text field to enter any relevant patient data.
-* **Healthcare provider info** (`healthcare_provider_info`): Select whether the healthcare provider is:
-	+ Yes
-	+ No
-* **Mpox general info** (`general_info`): A text field to enter any additional information about the patient's Mpox symptoms or treatment.
-* **Patient medical history** (`patient_medical_history`): Select all the relevant medical history from the list:
-	+ Yes
-	+ No
-* **Contact tracing** (`contact_tracing`): Select whether the patient has been in contact with anyone who has Mpox:
-	+ Yes
-	+ No
+* **Student Name** (`student_name`, required): Your full name, used to record your result.
+* **Student Email** (`student_email`, optional): Your email address if you want the result sent to you.
+* **Question 1** (`q_mpox_definition`, required): Choose the best description of mpox. The correct answer is a viral infection caused by the monkeypox virus.
+* **Question 2** (`q_transmission`, required): Select how mpox typically spreads between people. The correct answer is close contact with an infected person's rash, body fluids, or contaminated items.
+* **Question 3** (`q_symptoms`, required): Choose the symptom combination most commonly associated with mpox. The correct answer is a rash, often with fever, headache, and swollen lymph nodes.
+* **Question 4** (`q_vaccine`, required): Answer whether a vaccine for mpox exists. The correct answer is that mpox vaccines are used for prevention in some regions.
+* **Question 5** (`q_prevention`, required): Select an effective way to reduce the risk of catching mpox. The correct answer is avoiding close skin-to-skin contact with infected people and washing hands.
+* **Question 6** (`q_suspected_action`, required): Choose what someone with a suspected mpox infection should do. The correct answer is to contact a healthcare provider and avoid close contact with others.
+* **Question 7** (`q_severity`, required): Answer how severe mpox is for most people. The correct answer is that most recover with supportive care, though severe cases can occur.
+* **Question 8** (`q_action_rash`, required): Choose what to do if you develop a rash and suspect mpox. The correct answer is to consult a healthcare provider promptly and avoid close contact with others.
+* **Comments** (`q_comments`, optional): Any additional comments or questions about the topic.
 
-## Tips
-- Ensure that the form is completed accurately and consistently to provide reliable data.
-- Review your answers carefully before submission to avoid any errors.
+## Before Publishing
+- **Educational only, not medical advice.** This quiz presents general public health information for learning purposes. It is not a diagnostic tool, is not personalized medical advice, and does not detect, confirm, or rule out mpox. Anyone who suspects they have mpox should contact a healthcare provider or their local public health authority.
+- **Information can change.** Guidance on mpox evolves as public health agencies update their recommendations. Review the questions and answer key against current guidance from your local health authority before publishing, and update the quiz when recommendations change.
+- **No certification.** Completing this quiz does not certify healthcare knowledge or qualify anyone to diagnose, treat, or advise others about mpox.
+- **No health data collected.** This quiz does not ask for symptoms, test results, or other personal health information. Keep it that way, since collecting health data would trigger additional privacy and retention obligations.

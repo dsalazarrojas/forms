@@ -1,74 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: whole_chicken_order_form
+    title: Whole Chicken Order Form
     pages:
     - id: 1
-      name: customer_details
-      label: Customer Details
-      hint: null
+      name: customer_name
+      label: Customer Full Name
+      hint: Enter your full name for the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: chicken_type
       label: Chicken Type
-      hint: null
+      hint: Select the type of whole chicken you want to order.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Fresh Whole Chicken
+      - Frozen Whole Chicken
+      - Free-Range Whole Chicken
+      - Organic Whole Chicken
+      required: true
     - id: 3
       name: chicken_count
-      label: Chicken Count
-      hint: null
+      label: Quantity
+      hint: Enter the number of whole chickens you want, numbers only.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: delivery_time
-      label: Delivery Time
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: weight_preference
+      label: Weight Preference
+      hint: Select your preferred size per chicken.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Small (1.0 - 1.4 kg)
+      - Medium (1.5 - 1.9 kg)
+      - Large (2.0 - 2.4 kg)
+      - No Preference
       required: false
+    - id: 5
+      name: delivery_option
+      label: Fulfillment Method
+      hint: Choose how you want to receive your order.
+      type: select_one
+      options:
+      - Pickup
+      - Local Delivery
+      required: true
+    - id: 6
+      name: delivery_date
+      label: Preferred Date
+      hint: Select the date you want to receive or pick up your order.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: delivery_time
+      label: Preferred Time Window
+      hint: Select your preferred time for pickup or delivery.
+      type: select_one
+      options:
+      - Morning (8am - 11am)
+      - Midday (11am - 2pm)
+      - Afternoon (2pm - 5pm)
+      - Evening (5pm - 8pm)
+      required: false
+    - id: 8
+      name: address
+      label: Delivery Address
+      hint: Enter the full street address for delivery, or write Pickup if collecting in person.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: email
+      label: Email Address
+      hint: Enter the email where we should send order confirmation.
+      type: email
+      options: []
+      required: true
+    - id: 10
+      name: phone_number
+      label: Phone Number
+      hint: Enter a mobile number where we can reach you about this order.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: preparation_notes
+      label: Preparation Notes
+      hint: Add any preparation requests such as cleaned, cut, or whole with giblets.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: payment_method
+      label: Payment Method
+      hint: Select how you will pay for this order.
+      type: select_one
+      options:
+      - Cash on Pickup or Delivery
+      - Card on Pickup or Delivery
+      - Bank Transfer
+      - Online Payment Link
+      required: true

@@ -1,63 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: online_summer_school_application_form
+    title: Online Summer School Partnership Application
     pages:
     - id: 1
-      name: form_input
-      label: Online Summer School Application Form
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 2
-      name: students_count
-      label: Students Count
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 3
-      name: name
-      label: Name
-      hint: null
+      name: contact_full_name
+      label: Your Full Name
+      hint: The person we'll work with on this application.
       type: text
       options: []
       required: true
-    - id: 4
-      name: email
-      label: E-mail
-      hint: null
+    - id: 2
+      name: contact_job_title
+      label: Your Job Title
+      hint: Optional — for example Principal, Program Director, or Head of Summer Programs.
+      type: text
+      options: []
+      required: false
+    - id: 3
+      name: contact_email
+      label: Your Email Address
+      hint: We'll send application updates and next steps here.
       type: email
       options: []
       required: true
+    - id: 4
+      name: contact_phone
+      label: Your Phone Number
+      hint: For scheduling a call about your application.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      name: organization_name
+      label: School or Organization Name
+      hint: The institution applying to join the program.
       type: text
       options: []
       required: true
     - id: 6
-      name: school_name
-      label: School Name
-      hint: null
-      type: text
-      options: []
+      name: organization_type
+      label: Organization Type
+      hint: Pick the option that best describes your institution.
+      type: select_one
+      options:
+      - Public School or District
+      - Private School
+      - Charter School
+      - Homeschool Network or Co-op
+      - Tutoring or Learning Center
+      - Other
       required: true
     - id: 7
-      name: school_email
-      label: School Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 8
-      name: school_phone
-      label: School Phone
-      hint: null
+      name: city_and_country
+      label: City and Country
+      hint: Where your students are based.
       type: text
       options: []
+      required: false
+    - id: 8
+      name: expected_students
+      label: Expected Number of Students
+      hint: A realistic estimate helps us plan teacher capacity.
+      type: number
+      options: []
       required: true
+    - id: 9
+      name: grade_levels_served
+      label: Grade Levels Served
+      hint: Select every band you want courses for.
+      type: select_multiple
+      options:
+      - Elementary (K-5)
+      - Middle School (6-8)
+      - High School (9-12)
+      required: true
+    - id: 10
+      name: subjects_requested
+      label: Subjects Requested
+      hint: Select every subject area your students need this summer.
+      type: select_multiple
+      options:
+      - Mathematics
+      - Science
+      - English Language Arts
+      - Social Studies
+      - World Languages
+      - Computer Science
+      - Test Preparation
+      required: true
+    - id: 11
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: When would you want summer sessions to begin?
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: delivery_model
+      label: Delivery Model
+      hint: How do you picture the program running for your students?
+      type: select_one
+      options:
+      - Fully Online, Teacher-Led
+      - Blended (Online Plus On-Site Staff)
+      - Self-Paced with School Supervision
+      - Not Sure Yet
+      required: false
+    - id: 13
+      name: technology_readiness
+      label: Student Technology Readiness
+      hint: Do your students have devices and reliable internet for online learning?
+      type: select_one
+      options:
+      - All Students Have Devices and Internet
+      - Some Gaps
+      - Significant Gaps
+      required: false
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else about your goals, schedule, or constraints.
+      type: text
+      options: []
+      required: false

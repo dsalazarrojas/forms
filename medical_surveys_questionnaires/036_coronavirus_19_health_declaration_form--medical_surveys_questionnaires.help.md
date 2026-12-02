@@ -1,48 +1,48 @@
-# coronavirus_19_health_declaration_form - Help Guide
+# Coronavirus (COVID-19) Health Declaration Form - Help Guide
 ## Purpose
-This form is designed to gather information about an individual's health status and potential exposure to COVID-19 for public health surveillance and outbreak tracking.
+This form is filled out by patients, visitors, and staff before entering a clinic, testing site, or workplace, to screen for possible exposure to COVID-19. It collects the person's contact details, recent symptoms, underlying medical conditions, and any travel or close-contact history from the past 14 days. Responses help clinical or facility staff decide on next steps such as masking, testing, or isolation. It is a screening tool for planning purposes, not a medical diagnosis or an official public-health report.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill in your patient identifier (ID number or other unique identifier) in the "Patient Identifier" field.
-2. If you have not been assigned an ID number, provide a brief note in the "Patient Identifier Note" field.
-3. Answer all the required questions, starting with "Have you experienced a fever in the past 2 weeks?" and "Have you experienced a cough in the past 2 weeks?". These questions are essential for public health tracking.
-4. Provide any additional information as required, such as your travel history, contact history, and exposure history.
-5. Answer the optional questions, including "Do you have any underlying medical conditions?", "Are you taking any medication?", and "Have you had a previous test for COVID-19?".
-6. Indicate your symptoms experienced in the past 2 weeks and any reported symptoms.
-7. Check if you have been hospitalized and provide your emergency contact information.
-8. Complete the travel-related fields, including "Travel destination", "Travel date", "Return date", and "Travel duration".
-9. Select your travel mode and provide your contact number and email.
+1. Enter your patient ID or medical record number. If you do not have one, ask the organization that issued the form.
+2. Answer the two required screening questions about fever and cough honestly, based on the past 2 weeks.
+3. Select any other symptoms you have had, and any underlying medical conditions, medication, previous tests, or recent hospitalization that apply to you.
+4. Say whether you have been in close contact with a confirmed COVID-19 case, and describe the exposure if it happened.
+5. Tell us whether you traveled outside your local area in the past 14 days. Only fill in the travel detail fields if you actually traveled.
+6. Provide an emergency contact, plus a phone number and email where staff can reach you.
 
 ## Field-by-Field Explanation
-* **Patient Identifier** (1, number, required): Enter your patient identifier (ID number or other unique identifier).
-* **Medical Organization** (2, text, optional): Enter the name of the medical organization that assigned you an ID number.
-* **Have you experienced a fever in the past 2 weeks?** (3, select_one, required): Answer with Option 1 or Option 2.
-* **Have you experienced a cough in the past 2 weeks?** (4, select_one, required): Answer with Option 1 or Option 2.
-* **Travel history to affected area** (5, text, optional): Describe your travel history to affected areas.
-* **Contact history with confirmed coronavirus-19 case** (6, text, optional): Describe any contact history with confirmed COVID-19 cases.
-* **Exposure history to confirmed coronavirus-19 case** (7, text, optional): Describe any exposure history to confirmed COVID-19 cases.
-* **Do you have any underlying medical condition?** (8, select_multiple, optional): Select all that apply.
-* **Are you taking any medication?** (9, select_one, optional): Answer with Option 1 or Option 2.
-* **Have you had a previous test for coronavirus-19?** (10, select_one, optional): Answer with Option 1 or Option 2.
-* **Symptoms experienced in past 2 weeks** (11, select_multiple, optional): Indicate any symptoms you have experienced.
-* **Symptoms reported** (12, select_multiple, optional): Indicate any reported symptoms.
-* **Have you been hospitalized?** (13, select_one, optional): Answer with Option 1 or Option 2.
-* **Emergency Contact** (14, text, required): Enter the name and contact information of your emergency contact.
-* **Patient Identifier Note** (15, text, optional): Enter any additional information about your patient identifier.
-* **Exposure Risk Level** (16, select_one, required): Select your exposure risk level.
-* **Travel destination** (17, text, optional): Enter your travel destination.
-* **Travel date** (18, date, required): Enter the date of your travel.
-* **Return date** (19, date, required): Enter the date of your return.
-* **Travel duration** (20, number, optional): Enter the duration of your travel.
-* **Travel country** (21, text, required): Enter the country of your travel.
-* **Travel mode** (22, select_one, required): Select your travel mode.
-* **Contact number** (23, text, required): Enter your contact phone number.
-* **Contact email** (24, email, required): Enter your contact email.
-* **Patient Identifier Note** (25, text, optional): Enter any additional information about your patient identifier.
+* **Patient ID or Medical Record Number** (1, number, required): Enter the medical record number or ID assigned by your clinic or testing site.
+* **Medical Organization** (2, text, optional): Name of the clinic, hospital, or testing site that issued this form.
+* **Have you had a fever in the past 2 weeks?** (3, select_one, required): Answer No or Yes based on a measured temperature if possible.
+* **Have you had a cough in the past 2 weeks?** (4, select_one, required): A new or worsening cough counts, even if mild.
+* **Other symptoms in the past 2 weeks** (5, select_multiple, optional): Select any of the listed symptoms you have had. Choose "None of these" if none apply.
+* **Underlying Medical Conditions** (6, select_multiple, optional): Select any conditions a doctor has told you that you have. Choose "None" if none apply.
+* **Are you taking any regular medication?** (7, select_one, optional): Choose the option that best describes your medication.
+* **Have you had a previous test for COVID-19?** (8, select_one, optional): Indicate when you were tested and note the result if you know it.
+* **Have you been hospitalized?** (9, select_one, optional): Tell staff immediately if you are currently hospitalized.
+* **Emergency Contact Name** (10, text, required): Full name of someone the clinic can reach if they cannot reach you.
+* **Additional Comments** (11, text, optional): Anything else staff should know about your health or situation.
+* **Close Contact With a Confirmed Case** (12, select_one, required): Yes, No, or Not sure — within about 6 feet (2 meters) of a confirmed case for a total of 15 minutes or more in the past 14 days.
+* **Exposure Details** (13, text, optional): Describe where and when any close contact happened.
+* **Traveled Outside Your Local Area in the Past 14 Days?** (14, select_one, required): Count any long trip by plane, train, bus, ship, or car.
+* **Travel Destination** (15, text, optional): Fill in only if you traveled. Give the city and region or country.
+* **Travel Departure Date** (16, date, optional): Fill in only if you traveled.
+* **Return Date** (17, date, optional): Fill in only if you have already returned.
+* **Travel Duration (Days)** (18, number, optional): Total number of days away. Fill in only if you traveled.
+* **Travel Country** (19, text, optional): Fill in only if you traveled outside your country.
+* **Main Travel Mode** (20, select_one, optional): Choose the main way you traveled, if you traveled.
+* **Contact Number** (21, text, required): Phone number where staff can reach you.
+* **Contact Email** (22, email, required): Email address where staff can reach you.
 
 ## Tips
-* Please answer all required fields carefully and truthfully to ensure accurate public health surveillance and outbreak tracking.
-* If you are unsure about any question or field, please contact the medical organization that assigned you an ID number or the emergency contact person listed.
-* If you have any additional information or clarification for any question or field, please provide it in the "Patient Identifier Note" field.
+* Answer every required question as accurately as you can — screening decisions depend on your responses.
+* If you are unsure whether a symptom or exposure counts, say so and let staff ask follow-up questions.
+* If you need help filling out this form or have privacy concerns, speak to the staff member who gave it to you.
+
+## Before Publishing
+* Review the screening questions against current guidance from your local or national health authority — COVID-19 screening questions change as guidance evolves, so update this form when they do.
+* This form is a screening tool only. It does not diagnose COVID-19, replace a clinical assessment, or certify that someone is safe to be in a particular setting. Make that clear to anyone who uses it.
+* Health information is sensitive. Decide who may view the responses, how long they are kept, and how they are stored before you publish, and tell respondents how their data is handled.
+* If the form feeds into workplace decisions such as access or isolation, confirm with your organization's legal or HR team which questions you are permitted to ask and how the responses may be used.

@@ -1,47 +1,47 @@
 # Food Delivery Personnel Onboarding Form - Help Guide
+
 ## Purpose
-The Food Delivery Personnel Onboarding Form is used to collect and document essential information on new employees, ensuring a smooth integration process and providing necessary details for administrative and operational purposes.
+
+This form is used to onboard new food delivery personnel. It collects identity and contact details, the type of vehicle used for deliveries, vehicle specifics, and an emergency contact. The operations and HR teams use this information to set up the worker in the system, confirm vehicle eligibility, and assign delivery zones and shifts.
 
 ## How To Complete This Form
-1. Please fill in your general information, including your name and any other relevant details.
-2. Provide your contact details, such as phone number and email.
-3. If you have any medical information or licenses, please fill in the relevant fields.
-4. If you own a vehicle, please provide information on your vehicle, including type, color, year, license plate, and mileage.
-5. If you have any medical specialties, select all that apply.
-6. Select your medical insurance provider from the list.
-7. If you have any vehicle-specific information, such as make, model, and year, please fill in the relevant fields.
-8. Enter the delivery zone, address, and time for your scheduled delivery.
-9. Enter any additional delivery notes or information.
-10. If you have any emergency contacts, please provide their name, phone number, and relationship.
+
+1. Fill in all required fields, which are marked as "required".
+2. Only provide vehicle details and your driver's license number if you will use a personal vehicle for deliveries.
+3. Select all shifts you can work; leave the field empty if your availability is open.
+4. Once you have completed the form, submit it and our team will follow up on next steps.
 
 ## Field-by-Field Explanation
-* **General Information (1)**: This section collects your basic contact information, which is essential for communication and administrative purposes.
-* **Contact Details (2)**: Please enter your phone number and email for communication with our team.
-* **Delivery Information (3)**: This section captures essential details about your delivery operations, including zones, addresses, and schedules.
-* **Vehicle Information (4)**: Please enter your vehicle's color, year, license plate, and mileage for operational purposes.
-* **Vehicle Type (5)**: Select the type of vehicle you own, such as car, truck, or motorcycle.
-* **Vehicle Color (6)**: Select the color of your vehicle from the list.
-* **Vehicle License (7)**: Please enter your vehicle's license number for verification purposes.
-* **Emergency Contacts (8)**: List any emergency contacts with their name, phone number, and relationship for emergency situations.
-* **Emergency Notes (9)**: Add any additional notes or information about your emergency contacts.
-* **Vehicle Make (10)**: Select the make of your vehicle from the list.
-* **Vehicle Model (11)**: Please enter your vehicle's model for reference purposes.
-* **Vehicle Year (12)**: Select the year of your vehicle from the list.
-* **Delivery Location (13)**: Enter the location for your delivery operations.
-* **Delivery Notes (14)**: Add any additional notes or information about your delivery operations.
-* **Vehicle Mileage (15)**: Please enter the mileage of your vehicle for operational purposes.
-* **Medical Information (16)**: This section captures any relevant medical information or licenses you may hold.
-* **Medical Specialties (17)**: Select any medical specialties you have, such as cardiology or neurology.
-* **Medical Insurance (18)**: Select your medical insurance provider from the list.
-* **Vehicle License Plate (19)**: Please enter your vehicle's license plate for verification purposes.
-* **Delivery Zone (20)**: Enter the zone for your delivery operations.
-* **Delivery Address (21)**: Enter the address for your delivery operations.
-* **Delivery Time (22)**: Select the time for your delivery operations.
-* **Vehicle Model (23)**: Please enter your vehicle's model for reference purposes.
-* **Delivery Location (24)**: Enter the location for your delivery operations.
-* **Delivery Notes (25)**: Add any additional notes or information about your delivery operations.
+
+* **First Name** (`first_name`, `text`, required): Your first name as it appears on official documents.
+* **Last Name** (`last_name`, `text`, required): Your last name as it appears on official documents.
+* **Email Address** (`email`, `email`, required): A working email address we can use to reach you.
+* **Phone Number** (`phone`, `text`, required): The best phone number to reach you during shifts.
+* **Home Address** (`home_address`, `text`, optional): Your current home address.
+* **City** (`city`, `text`, optional): The city where you are based.
+* **State Or Province** (`state`, `text`, optional): The state or province where you are based.
+* **Delivery Vehicle Type** (`delivery_vehicle_type`, `select_one`, required): The type of vehicle you will use for deliveries.
+* **Vehicle Make** (`vehicle_make`, `text`, optional): The make of the vehicle used for deliveries, for example Toyota.
+* **Vehicle Model** (`vehicle_model`, `text`, optional): The model of the vehicle used for deliveries.
+* **Vehicle Year** (`vehicle_year`, `number`, optional): The year of the vehicle used for deliveries.
+* **Vehicle Color** (`vehicle_color`, `text`, optional): The color of the vehicle used for deliveries.
+* **License Plate Number** (`license_plate`, `text`, optional): The license plate of the vehicle used for deliveries.
+* **Drivers License Number** (`drivers_license_number`, `text`, optional): Your driver's license number, only if your role involves driving. This is stored securely and seen only by HR.
+* **Vehicle Insurance Provider** (`insurance_provider`, `text`, optional): Your auto insurance provider, if you use a personal vehicle.
+* **Preferred Work Hours** (`preferred_hours`, `select_multiple`, optional): All shifts you prefer to work.
+* **Preferred Delivery Zone** (`preferred_delivery_zone`, `text`, optional): The area you would prefer to deliver in.
+* **Emergency Contact Name** (`emergency_contact_name`, `text`, optional): Full name of a person to contact in an emergency.
+* **Emergency Contact Phone** (`emergency_contact_phone`, `text`, optional): Phone number of your emergency contact.
+* **Emergency Contact Relationship** (`emergency_contact_relationship`, `text`, optional): Your relationship to the emergency contact, for example spouse or parent.
+* **Additional Notes** (`additional_notes`, `text`, optional): Anything else our operations team should know about your onboarding.
 
 ## Tips
-- Please fill the form accurately and completely to ensure a smooth integration process.
-- If you have any questions or concerns, please reach out to our support team for assistance.
-- This form is for administrative and operational purposes only; it is not intended for public disclosure.
+
+* Provide a phone number you check frequently, since shift scheduling uses it.
+* Only fill in vehicle and insurance fields if you will use a personal vehicle; skip them if the company provides one.
+* Double-check your license plate and vehicle details, as they are used to identify you on the road.
+* Keep your emergency contact information current and update it when it changes.
+
+## Before Publishing
+
+Before you make this form live, note that it collects personal data including your address, driver's license number, and vehicle insurance provider. Store this information securely, restrict access to HR and operations, and never use it for purposes other than onboarding without consent. Decide in advance whether drivers must provide their own insurance and proof of a valid license, and state those requirements clearly to applicants. This form is for employment onboarding only and does not confirm that an applicant is legally allowed to drive; verify eligibility separately as required by local law.

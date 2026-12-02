@@ -1,81 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: expense_reimbursement_audit_form
+    title: Expense Reimbursement Audit Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
-      type: note
+      name: audit_period
+      label: Audit Period
+      hint: Month or range being audited (e.g., July 2026).
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: employee_name
-      label: employee_name
-      hint: null
+      label: Employee Name
+      hint: Name of the employee whose expenses are being audited.
       type: text
       options: []
       required: true
     - id: 3
       name: employee_id
-      label: employee_id
-      hint: null
-      type: number
+      label: Employee ID
+      hint: Employee ID or payroll number.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: business_date
-      label: business_date
-      hint: null
-      type: date
-      options: []
+      name: department
+      label: Department
+      hint: Department or cost center for the expenses.
+      type: select_one
+      options:
+      - Sales
+      - Marketing
+      - Finance
+      - Operations
+      - Human Resources
+      - Information Technology
+      - Other
       required: true
     - id: 5
-      name: business_time
-      label: business_time
-      hint: null
-      type: time
+      name: expense_date
+      label: Expense Date
+      hint: Date the expense was incurred.
+      type: date
       options: []
       required: true
     - id: 6
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: expense_type
-      label: expense_type
-      hint: null
+      name: expense_types
+      label: Expense Types Reviewed
+      hint: Select all types included in this submission.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Travel and lodging
+      - Meals and entertainment
+      - Mileage and transportation
+      - Office supplies
+      - Training and conferences
+      - Other
       required: true
-    - id: 8
+    - id: 7
       name: expense_amount
-      label: expense_amount
-      hint: null
+      label: Total Amount Claimed
+      hint: Total dollar amount submitted for reimbursement (e.g., 342.50).
       type: number
       options: []
       required: true
-    - id: 9
-      name: department
-      label: department
-      hint: null
+    - id: 8
+      name: receipts_attached
+      label: Receipts Attached
+      hint: Are itemized receipts attached for all expenses over the threshold?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Yes - all receipts attached
+      - Partial - some receipts missing
+      - No receipts attached
+      required: true
+    - id: 9
+      name: policy_compliant
+      label: Policy Compliance
+      hint: Does this submission appear to follow the expense policy?
+      type: select_one
+      options:
+      - Compliant
+      - Non-compliant - needs correction
+      - Needs manager clarification
       required: true
     - id: 10
-      name: submit_button
-      label: Submit
-      hint: null
+      name: findings
+      label: Audit Findings
+      hint: Summarize discrepancies, missing documentation, or policy exceptions.
       type: text
+      options: []
+      required: false
+    - id: 11
+      name: audit_result
+      label: Audit Decision
+      hint: Select the outcome of this audit.
+      type: select_one
+      options:
+      - Approved for reimbursement
+      - Approved with adjustments
+      - Returned for correction
+      - Denied
+      required: true
+    - id: 12
+      name: auditor_name
+      label: Auditor Name
+      hint: Name of the person conducting this audit.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: audit_date
+      label: Audit Date
+      hint: Date the audit was completed.
+      type: date
       options: []
       required: true

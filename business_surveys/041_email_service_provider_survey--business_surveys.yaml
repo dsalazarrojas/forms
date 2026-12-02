@@ -4,158 +4,9 @@ inputSchema:
     title: Email Service Provider Survey
     pages:
     - id: 1
-      name: survey_form
-      label: Survey form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: current_service
-      label: current_service
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      required: true
-    - id: 3
-      name: service_rating
-      label: service_rating
-      hint: Rate your current email service
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: email_frequency
-      label: email_frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: email_frequency_what
-      label: email_frequency_what
-      hint: null
-      type: select_one
-      options:
-      - Less than once a day
-      - Once a day
-      - Several times a day
-      - Never
-      required: true
-    - id: 6
-      name: email_preferences
-      label: email_preferences
-      hint: null
-      type: select_multiple
-      options:
-      - Email marketing automation
-      - Email list management
-      - Customer service
-      - Email analytics
-      required: false
-    - id: 7
-      name: open_rate
-      label: open_rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: bounce_rate
-      label: bounce_rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: complaint_rate
-      label: complaint_rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: spam_rate
-      label: spam_rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: suggestions
-      label: suggestions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: open_rate_hint
-      label: open_rate_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: bounce_rate_hint
-      label: bounce_rate_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: complaint_rate_hint
-      label: complaint_rate_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: spam_rate_hint
-      label: spam_rate_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: email_service_id
-      label: email_service_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: email_service_id_hint
-      label: email_service_id_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: service_providers
-      label: service_providers
-      hint: null
+      label: Current Email Service
+      hint: Select the email service or provider you currently use.
       type: select_one
       options:
       - Gmail
@@ -163,39 +14,83 @@ inputSchema:
       - Mailchimp
       - Mailgun
       - Constant Contact
+      - Other
       required: true
-    - id: 21
+    - id: 2
+      name: service_rating
+      label: Service Rating
+      hint: Rate your current email service from 1 (very poor) to 10 (excellent).
+      type: number
+      options: []
+      required: true
+    - id: 3
+      name: email_frequency
+      label: Email Frequency
+      hint: How often do you send or use email with this service?
+      type: select_one
+      options:
+      - Less than once a day
+      - Once a day
+      - Several times a day
+      - Never
+      required: true
+    - id: 4
+      name: email_preferences
+      label: Features You Use
+      hint: Select the features you currently use. You can choose more than one.
+      type: select_multiple
+      options:
+      - Email marketing automation
+      - Email list management
+      - Customer service
+      - Email analytics
+      required: false
+    - id: 5
+      name: open_rate
+      label: Average Open Rate
+      hint: Enter your typical email open rate as a percentage if you know it, such as 25.
+      type: number
+      options: []
+      required: false
+    - id: 6
+      name: bounce_rate
+      label: Average Bounce Rate
+      hint: Enter your typical bounce rate as a percentage if you track it.
+      type: number
+      options: []
+      required: false
+    - id: 7
+      name: complaint_rate
+      label: Complaint Rate
+      hint: Enter your typical complaint or spam-report rate as a percentage if you track it.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: spam_rate
+      label: Spam Rate
+      hint: Enter the percentage of your emails that end up in spam folders if you track it.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: feedback
+      label: Overall Feedback
+      hint: Share your overall feedback about the service and how it has performed for you.
+      type: text
+      options: []
+      required: false
+    - id: 10
       name: comments
-      label: comments
-      hint: null
+      label: Comments
+      hint: Add any other comments about your experience with this email service.
       type: text
       options: []
       required: false
-    - id: 22
-      name: comments_hint
-      label: comments_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
+    - id: 11
       name: suggestions
-      label: suggestions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: suggestions_hint
-      label: suggestions_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_submission_id
-      label: form_submission_id
-      hint: null
+      label: Suggestions
+      hint: What improvements or features would you like to see from your email service provider?
       type: text
       options: []
       required: false

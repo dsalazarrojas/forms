@@ -1,190 +1,151 @@
 inputSchema:
   type: object
   properties:
-    title: Modern Hotel Booking Form Mobile Responsive
+    title: Hotel Room Booking Request Form
     pages:
     - id: 1
-      name: personal_details
-      label: Personal Details
-      hint: null
+      name: guest_name
+      label: Guest Name
+      hint: Full name of the person the reservation will be held under.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: booking_details
-      label: Booking Details
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Email address for the booking confirmation and receipts.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: phone
+      label: Phone
+      hint: Phone number where the hotel can reach you about the reservation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: pickup_options
-      label: Pickup Options
-      hint: null
+      name: arrival_date
+      label: Arrival Date
+      hint: The date you plan to check in.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: departure_date
+      label: Departure Date
+      hint: The date you plan to check out.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: room_type
+      label: Room Type
+      hint: Choose the type of room you would like to book.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: special_requests
-      label: Special Requests
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: arrival_details
-      label: Arrival Details
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Standard Room
+      - Deluxe Room
+      - Suite
+      - Family Room
+      - Twin Room
+      - Double Room
+      - Accessible Room
+      required: true
     - id: 7
-      name: departure_details
-      label: Departure Details
-      hint: null
-      type: date
+      name: number_of_rooms
+      label: Number of Rooms
+      hint: How many rooms of this type you need for the stay.
+      type: number
       options: []
       required: false
     - id: 8
-      name: arrival_time
-      label: Arrival Time
-      hint: null
-      type: time
+      name: adults
+      label: Number of Adults
+      hint: How many adults will be staying.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 9
-      name: departure_time
-      label: Departure Time
-      hint: null
-      type: time
+      name: children
+      label: Number of Children
+      hint: How many children under 12 will be staying, if any.
+      type: number
       options: []
       required: false
     - id: 10
-      name: room_type
-      label: Room Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: arrival_time
+      label: Arrival Time
+      hint: Approximate check-in time, so the front desk can be ready for you.
+      type: time
+      options: []
       required: false
     - id: 11
-      name: room_number
-      label: Room Number
-      hint: null
-      type: text
+      name: departure_time
+      label: Departure Time
+      hint: Approximate check-out time on your departure date.
+      type: time
       options: []
       required: false
     - id: 12
-      name: adult_number
-      label: Adult Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: child_number
-      label: Child Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: extra_service
-      label: Extra Service
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: message
-      label: Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: survey
-      label: Survey
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: survey_question
-      label: Survey Question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: survey_answer
-      label: Survey Answer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: terms_of_service
-      label: Terms of Service
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: survey_consent
-      label: Survey Consent
-      hint: null
+      name: pickup_service
+      label: Would You Like Airport Pickup Arranged?
+      hint: Let us know if you need us to arrange transport from the airport.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 23
-      name: special_request
-      label: Special Request
-      hint: null
-      type: text
+    - id: 13
+      name: extra_services
+      label: Extra Services
+      hint: Select any additional services you would like added to your stay.
+      type: select_multiple
+      options:
+      - Airport Pickup
+      - Parking
+      - Early Check-In
+      - Late Checkout
+      - Extra Bed
+      - Breakfast
+      - Spa or Wellness
+      required: false
+    - id: 14
+      name: special_requests
+      label: Special Requests
+      hint: Tell us about any special requests, such as a high floor, quiet room, or accessibility needs.
+      type: note
       options: []
       required: false
-    - id: 24
-      name: special_request_description
-      label: Special Request Description
-      hint: null
-      type: text
-      options: []
+    - id: 15
+      name: heard_about_us
+      label: How Did You Hear About Us?
+      hint: Choose how you found the hotel, so we know what is working.
+      type: select_one
+      options:
+      - Search Engine
+      - Social Media
+      - Travel Agency
+      - Word of Mouth
+      - Advertisement
+      - Returning Guest
+      - Other
       required: false
-    - id: 25
-      name: survey_consent_note
-      label: Survey Consent Note
-      hint: null
-      type: text
-      options: []
+    - id: 16
+      name: terms_of_service
+      label: Booking Terms and Conditions
+      hint: You must agree to the hotel's booking terms to submit this request.
+      type: select_one
+      options:
+      - I agree to the booking terms and conditions
+      - I do not agree
+      required: true
+    - id: 17
+      name: marketing_consent
+      label: Marketing Consent
+      hint: Optional permission to email you about offers and events.
+      type: select_one
+      options:
+      - I consent to receive promotional emails
+      - I do not consent
       required: false

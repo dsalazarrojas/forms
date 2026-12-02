@@ -6,56 +6,56 @@ inputSchema:
     - id: 1
       name: survey_header
       label: -- Building Condition Survey --
-      hint: Comprehensive assessment of building condition and compliance
+      hint: Complete this survey during a physical inspection of the building. Dashed-line entries are section headers to guide your assessment.
       type: note
       options: []
       required: false
     - id: 2
       name: survey_date
       label: Survey date
-      hint: null
+      hint: Select the date the on-site survey was performed.
       type: date
       options: []
       required: true
     - id: 3
       name: inspector_name
       label: Inspector name
-      hint: null
+      hint: Enter the full name of the person conducting the survey.
       type: text
       options: []
       required: true
     - id: 4
       name: inspector_credentials
       label: Inspector credentials or license
-      hint: null
+      hint: Enter the license, certification, or credentials held by the inspector.
       type: text
       options: []
       required: true
     - id: 5
       name: property_info
       label: -- Property Information --
-      hint: null
+      hint: Enter the details that identify the property being surveyed.
       type: note
       options: []
       required: false
     - id: 6
       name: property_name
       label: Property name
-      hint: null
+      hint: Enter the name of the property or building, if it has one.
       type: text
       options: []
       required: true
     - id: 7
       name: property_address
       label: Property address
-      hint: null
+      hint: Enter the full street address of the property.
       type: text
       options: []
       required: true
     - id: 8
       name: property_type
       label: Property type
-      hint: null
+      hint: Select the category that best describes the property's use.
       type: select_one
       options:
       - Single family home
@@ -70,35 +70,35 @@ inputSchema:
     - id: 9
       name: year_built
       label: Year constructed
-      hint: null
+      hint: Enter the year the building was originally constructed.
       type: number
       options: []
       required: true
     - id: 10
       name: last_renovation
       label: Year of last major renovation
-      hint: null
+      hint: Enter the year of the most recent major renovation, if known.
       type: number
       options: []
       required: false
     - id: 11
       name: property_size
       label: Total square footage
-      hint: null
+      hint: Enter the approximate total square footage of the building.
       type: number
       options: []
       required: true
     - id: 12
       name: exterior_assessment
       label: -- Exterior Structural Assessment --
-      hint: null
+      hint: Assess the building's exterior structure, roof, and materials.
       type: note
       options: []
       required: false
     - id: 13
       name: roof_assessment
       label: Roof condition and integrity
-      hint: null
+      hint: Rate the current condition and integrity of the roof.
       type: select_one
       options:
       - Good - Recently replaced
@@ -110,14 +110,14 @@ inputSchema:
     - id: 14
       name: roof_type
       label: Roof material type
-      hint: null
+      hint: Enter the roof material, such as asphalt shingle, metal, tile, or flat membrane.
       type: text
       options: []
       required: true
     - id: 15
       name: roof_access_safety
       label: Roof access and safety
-      hint: null
+      hint: Rate how safely the roof can be accessed for inspection or maintenance.
       type: select_one
       options:
       - Safe access present
@@ -127,7 +127,7 @@ inputSchema:
     - id: 16
       name: foundation_assessment
       label: Foundation condition
-      hint: null
+      hint: Rate the condition of the foundation and any evidence of settling or movement.
       type: select_one
       options:
       - Excellent - No visible issues
@@ -139,7 +139,7 @@ inputSchema:
     - id: 17
       name: exterior_walls
       label: Exterior wall condition
-      hint: null
+      hint: Rate the condition of the exterior wall surfaces and cladding.
       type: select_one
       options:
       - Good - Well maintained
@@ -150,14 +150,14 @@ inputSchema:
     - id: 18
       name: exterior_material
       label: Primary exterior material
-      hint: Brick, wood, vinyl, etc.
+      hint: Enter the primary exterior material of the building, such as brick, wood, or vinyl.
       type: text
       options: []
       required: true
     - id: 19
       name: windows_doors_ext
       label: Windows and doors condition
-      hint: null
+      hint: Rate the condition, sealing, and operation of windows and exterior doors.
       type: select_one
       options:
       - Good - Functional and sealed
@@ -168,14 +168,14 @@ inputSchema:
     - id: 20
       name: interior_assessment
       label: -- Interior Assessment --
-      hint: null
+      hint: Assess the condition of interior finishes, flooring, ceilings, and stairs.
       type: note
       options: []
       required: false
     - id: 21
       name: interior_walls
       label: Interior walls and finishes
-      hint: null
+      hint: Rate the condition of interior walls and surface finishes.
       type: select_one
       options:
       - Excellent
@@ -187,7 +187,7 @@ inputSchema:
     - id: 22
       name: flooring_assessment
       label: Flooring condition throughout
-      hint: null
+      hint: Rate the condition of flooring throughout the building.
       type: select_one
       options:
       - Excellent - Recently installed
@@ -199,7 +199,7 @@ inputSchema:
     - id: 23
       name: ceiling_interior
       label: Interior ceiling condition
-      hint: null
+      hint: Rate the condition of interior ceilings, including signs of water damage.
       type: select_one
       options:
       - Excellent
@@ -211,7 +211,7 @@ inputSchema:
     - id: 24
       name: stairs_railings
       label: Stairs and railings
-      hint: null
+      hint: Assess the safety and code compliance of stairs and railings.
       type: select_one
       options:
       - Safe and compliant
@@ -222,14 +222,14 @@ inputSchema:
     - id: 25
       name: systems_assessment
       label: -- Building Systems Assessment --
-      hint: null
+      hint: Assess the condition of the building's major electrical, plumbing, and HVAC systems.
       type: note
       options: []
       required: false
     - id: 26
       name: electrical_system_survey
       label: Electrical system condition
-      hint: null
+      hint: Rate the overall condition and safety of the electrical system.
       type: select_one
       options:
       - Modern and safe
@@ -241,14 +241,14 @@ inputSchema:
     - id: 27
       name: electrical_panel
       label: Electrical panel condition
-      hint: null
+      hint: Describe the condition of the electrical panel, including its age and any issues noted.
       type: text
       options: []
       required: false
     - id: 28
       name: plumbing_survey
       label: Plumbing system condition
-      hint: null
+      hint: Rate the overall condition of the plumbing system.
       type: select_one
       options:
       - Excellent
@@ -260,7 +260,7 @@ inputSchema:
     - id: 29
       name: water_quality
       label: Water quality and pressure
-      hint: null
+      hint: Assess the observed water quality and pressure at fixtures.
       type: select_one
       options:
       - Good
@@ -271,7 +271,7 @@ inputSchema:
     - id: 30
       name: hvac_survey
       label: HVAC system condition
-      hint: null
+      hint: Rate the condition of the heating, ventilation, and cooling system.
       type: select_one
       options:
       - Recently serviced
@@ -283,7 +283,7 @@ inputSchema:
     - id: 31
       name: heating_cooling
       label: Heating and cooling adequacy
-      hint: null
+      hint: Assess whether heating and cooling adequately cover the whole building.
       type: select_one
       options:
       - Excellent coverage
@@ -294,14 +294,14 @@ inputSchema:
     - id: 32
       name: safety_compliance
       label: -- Safety and Compliance --
-      hint: null
+      hint: Record the building's fire safety features and apparent code compliance.
       type: note
       options: []
       required: false
     - id: 33
       name: fire_safety
       label: Fire safety features present
-      hint: null
+      hint: Select all fire safety features currently present in the building.
       type: select_multiple
       options:
       - Fire extinguishers
@@ -315,7 +315,7 @@ inputSchema:
     - id: 34
       name: code_compliance
       label: Apparent code compliance
-      hint: null
+      hint: Rate the building's apparent compliance with applicable codes. This is an on-site observation, not a formal code inspection.
       type: select_one
       options:
       - Compliant
@@ -327,21 +327,21 @@ inputSchema:
     - id: 35
       name: estimated_value
       label: -- Financial Assessment --
-      hint: null
+      hint: Record cost estimates to support repair and maintenance planning.
       type: note
       options: []
       required: false
     - id: 36
       name: deferred_maintenance
       label: Estimated deferred maintenance cost
-      hint: null
+      hint: Enter an estimated dollar cost of deferred maintenance, if it can be calculated.
       type: number
       options: []
       required: false
     - id: 37
       name: repair_recommendations
       label: Priority repairs and recommendations
-      hint: null
+      hint: List the highest-priority repairs and recommended actions, ordered by urgency.
       type: text
       options: []
       required: true

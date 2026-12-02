@@ -1,47 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: wholesale_chocolate_order
+    title: Wholesale Chocolate Order Form
     pages:
     - id: 1
-      name: order_details
-      label: Order Details
-      hint: null
+      name: products_ordered
+      label: Products Ordered
+      hint: List each chocolate product and the quantity you want, one item per line.
       type: text
       options: []
       required: true
     - id: 2
       name: shipping_address
       label: Shipping Address
-      hint: null
+      hint: Street address where the order should be delivered.
       type: text
       options: []
       required: true
     - id: 3
       name: shipping_city
       label: Shipping City
-      hint: null
+      hint: City for the delivery address.
       type: text
       options: []
       required: true
     - id: 4
       name: shipping_state
       label: Shipping State
-      hint: null
+      hint: State or province for the delivery address.
       type: text
       options: []
       required: true
     - id: 5
       name: shipping_zip
-      label: Shipping Zip
-      hint: null
-      type: number
+      label: Shipping Zip Code
+      hint: Postal code for the delivery address.
+      type: text
       options: []
       required: true
     - id: 6
       name: shipping_country
       label: Shipping Country
-      hint: null
+      hint: Select the country where the order will be delivered.
       type: select_one
       options:
       - United States
@@ -49,153 +49,91 @@ inputSchema:
       - Mexico
       required: true
     - id: 7
-      name: order_comments
-      label: Order Comments
-      hint: null
-      type: note
+      name: contact_name
+      label: Contact Name
+      hint: Full name of the person placing the order.
+      type: text
       options: []
-      required: false
-    - id: 8
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: select_one
-      options:
-      - John Doe
-      - Jane Doe
-      - Joe Smith
       required: true
-    - id: 9
+    - id: 8
       name: contact_email
-      label: Contact E-mail
-      hint: null
+      label: Contact Email
+      hint: Email address for order confirmation and invoices.
       type: email
       options: []
       required: true
-    - id: 10
+    - id: 9
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Phone number in case we need to reach you about the order.
       type: text
       options: []
       required: false
-    - id: 11
-      name: order_items
-      label: Order Items
-      hint: null
+    - id: 10
+      name: estimated_units
+      label: Estimated Total Units
+      hint: Approximate number of units in this order, if you already know it.
       type: number
       options: []
       required: false
-    - id: 12
-      name: order_total
-      label: Order Total
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 13
+    - id: 11
       name: order_date
       label: Order Date
-      hint: null
+      hint: Date the order is placed; defaults to today.
       type: date
       options: []
       required: true
-    - id: 14
-      name: order_time
-      label: Order Time
-      hint: null
+    - id: 12
+      name: preferred_delivery_time
+      label: Preferred Delivery Time
+      hint: Preferred time window for delivery, if you have one.
       type: time
       options: []
-      required: true
-    - id: 15
-      name: order_notes
-      label: Order Notes
-      hint: null
-      type: note
-      options: []
       required: false
-    - id: 16
+    - id: 13
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: How you plan to pay for this order.
       type: select_one
       options:
-      - Cash
       - Credit Card
-      - PayPal
+      - ACH / Wire Transfer
+      - Check
+      - Invoice
       required: true
-    - id: 17
+    - id: 14
       name: payment_terms
       label: Payment Terms
-      hint: null
-      type: select_multiple
+      hint: Agreed payment terms for this wholesale order.
+      type: select_one
       options:
-      - COD
       - Prepay
-      - Postpay
-      required: false
-    - id: 18
+      - Net 30
+      - Net 60
+      - COD
+      required: true
+    - id: 15
       name: shipping_method
       label: Shipping Method
-      hint: null
+      hint: Choose how the order should be shipped; chocolate is temperature sensitive.
       type: select_one
       options:
-      - Ground
-      - Air
-      - Express
+      - Standard Ground
+      - Refrigerated
+      - Express (Overnight)
+      - Local Pickup
       required: true
-    - id: 19
-      name: order_status
-      label: Order Status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Shipped
-      - Delivered
-      required: true
-    - id: 20
-      name: order_notes
-      label: Order Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: order_date2
-      label: Order Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: order_notes2
-      label: Order Notes 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: order_total2
-      label: Order Total 2
-      hint: null
+    - id: 16
+      name: order_total
+      label: Order Total
+      hint: Enter the order total here if you already have a quote.
       type: number
       options: []
       required: false
-    - id: 25
-      name: payment_terms2
-      label: Payment Terms 2
-      hint: null
-      type: select_multiple
-      options:
-      - COD
-      - Prepay
-      - Postpay
+    - id: 17
+      name: order_notes
+      label: Order Notes
+      hint: Anything else we should know about this order.
+      type: text
+      options: []
       required: false

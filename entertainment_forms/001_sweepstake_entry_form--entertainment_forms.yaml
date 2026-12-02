@@ -4,105 +4,57 @@ inputSchema:
     title: Sweepstake Entry Form
     pages:
     - id: 1
-      name: sweepstake_entry_form
-      label: Sweepstake Entry Form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the name you want on your entry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We will use this to notify you if you are selected as a winner.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional — we may use this to contact you about your entry.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: entry_code
+      label: Entry Code
+      hint: Optional — enter the promotional or entry code shown on the sweepstake, if you have one.
       type: text
       options: []
       required: false
     - id: 5
-      name: select_one
-      label: select one
-      hint: null
+      name: age_confirmation
+      label: Age Confirmation
+      hint: Confirm that you meet the age requirement stated in the official rules.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Yes, I am 18 years of age or older
+      - No, I am not yet 18
+      required: true
     - id: 6
-      name: select_multiple
-      label: select multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: select_multiple
-      label: select multiple 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: name
-      label: name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: select_one
-      label: select one 2
-      hint: null
+      name: rules_agreement
+      label: Rules Agreement
+      hint: Confirm that you have read and agree to the official sweepstake rules.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
-      name: phone
-      label: phone 2
-      hint: null
-      type: text
-      options: []
+      - Yes, I agree to the official rules
+      - No, I do not agree
+      required: true
+    - id: 7
+      name: marketing_opt_in
+      label: Future Updates
+      hint: Optional — choose whether we may send you updates and future offers.
+      type: select_one
+      options:
+      - Yes, please send me updates
+      - No, entry only
       required: false

@@ -1,76 +1,82 @@
 # Athletics Program Enrollment Form - Help Guide
+
 ## Purpose
-The Athletics Program Enrollment Form is used to collect information from participants for enrollment in sports programs. This form requires accurate and complete information to ensure proper enrollment and safe participation in athletic activities.
+Students and their parents or guardians use this form to enroll in the school's athletics program for the school year. It collects the participant's personal and school details, the programs and sports they want to join, and the health information needed to keep them safe during practice and competition, including medical conditions, medications, insurance, and their doctor's contact details. The form also captures the signed agreements required for participation, such as the code of conduct, assumption of risk, medical treatment permission, and a media release.
 
 ## How To Complete This Form
-To complete the form, please follow these steps:
+To complete the form, follow these steps:
 
-1. Fill in your personal details:
-   - Enter your full name as it appears on your identification.
-   - Enter your date of birth in MM-DD-YYYY format.
-2. Select your gender.
-3. Provide your school name and grade level.
-4. (If applicable) Enter your student ID number.
-5. Fill in your home address, city, state, and ZIP code.
-6. Enter your parent or guardian's name and contact information.
-7. Select the programs and sports you wish to enroll in.
-8. Choose your season of participation.
-9. Specify your academic year.
-10. Indicate previous participation status.
-11. List any medical conditions or allergies you may have.
-12. Mention any current medications.
-13. Provide your health insurance provider's information.
-14. Enter your doctor's name and phone number.
-15. Specify the date of your most recent physical examination.
-16. Indicate your current clearance status.
-17. Choose how you plan to travel to practices and events.
-18. (Optional) Enter the fee amount and fee waiver request.
-19. Accept the code of conduct agreement.
-20. Understand and accept the risks associated with athletic participation.
-21. Grant permission for medical treatment.
-22. Allow or deny media coverage.
-23. Sign the form with your full name (twice for parent/guardian).
-24. Date the signature.
+1. Enter the participant's full name, date of birth, and gender.
+2. Provide the school name, current grade, and student ID number if one exists.
+3. Enter the home address, city, state, and ZIP code.
+4. Provide the parent or guardian's name, phone, and email, plus an emergency contact and their relationship to the participant.
+5. Select the programs and specific sports you wish to enroll in, the season, and the school year.
+6. Indicate whether the participant has played before at this school or another.
+7. List any medical conditions or allergies, current medications, the health insurance provider and policy number, and the primary physician's name and phone.
+8. Enter the date of the most recent sports physical and the participant's current medical clearance status.
+9. Choose the transportation plan, and enter the program fee if it applies or request a fee waiver.
+10. Read and accept the code of conduct, assumption of risk, medical treatment permission, and media release agreements.
+11. The participant and a parent or guardian each sign the form, and add today's date.
 
 ## Field-by-Field Explanation
-* **Participant Full Name**: Enter your full, first and last name as it appears on your official identification.
-* **Date of Birth**: Enter your date of birth in MM-DD-YYYY format.
-* **Gender**: Select your biological gender.
-* **School Name**: Enter the name of your school.
-* **Grade Level**: Choose your current grade level.
-* **Student ID Number**: If you have a student ID, please enter it here.
-* **Street Address**: Enter your home address.
-* **City**: Enter the city of your residence.
-* **State**: Enter the state or province of your residence.
-* **ZIP Code**: Enter your ZIP or postal code.
-* **Parent or Guardian Name**: Enter your parent or guardian's full name.
-* **Parent or Guardian Phone**: Enter your parent or guardian's contact phone number.
-* **Parent or Guardian Email**: Enter your parent or guardian's email address.
-* **Emergency Contact Name**: Enter the name of your emergency contact person.
-* **Emergency Contact Phone**: Enter the contact phone number of your emergency contact person.
-* **Emergency Contact Relationship**: Specify your relationship to your emergency contact.
-* **Program Selection**: Select all the programs you wish to enroll in.
-* **Sport Selection**: Select all the sports you wish to participate in.
-* **Season**: Choose the season in which you wish to participate.
-* **School Year**: Specify your current academic year.
-* **Previous Participation**: Indicate whether you have participated in sports before.
-* **Medical Conditions or Allergies**: List any medical conditions or allergies you may have.
-* **Current Medications**: List any medications you are currently taking.
-* **Health Insurance Provider**: Enter the name of your health insurance provider.
-* **Insurance Policy Number**: Enter your insurance policy or member number.
-* **Primary Physician Name**: Enter the name of your regular doctor.
-* **Primary Physician Phone**: Enter the contact number of your regular doctor.
-* **Physical Examination Date**: Enter the date of your most recent sports physical.
-* **Medical Clearance Status**: Indicate your current clearance status.
-* **Transportation Plan**: Choose how you plan to travel to practices and events.
-* **Program Fee**: (Optional) Enter the fee amount.
-* **Fee Waiver Needed**: Indicate whether you need a fee waiver.
-* **Code of Conduct Agreement**: Accept the athletic code of conduct.
-* **Assumption of Risk**: Understand and accept the risks associated with athletic participation.
-* **Medical Treatment Permission**: Grant permission for medical treatment.
-* **Media Release**: Allow or deny media coverage.
-* **Participant Signature**: Sign the form with your full name.
-* **Parent or Guardian Signature**: Sign the form with your full name.
-* **Signature Date**: Date your signature.
 
-Note: All fields marked with "required: true" must be filled out, while fields not marked as required can be left blank if not applicable.
+### Participant Details
+* **Participant Full Name**: The participant's first and last name, as it appears on official identification.
+* **Date of Birth**: The participant's date of birth.
+* **Gender**: Select the option that applies, or "Prefer Not to Say".
+* **School Name**: The school the participant attends.
+* **Grade Level**: The participant's current grade, from Kindergarten through 12th Grade.
+* **Student ID Number**: The student ID, if one has been issued.
+
+### Contact Information
+* **Street Address**, **City**, **State**, **ZIP Code**: The participant's home address.
+* **Parent or Guardian Name**: The responsible adult's full name.
+* **Parent or Guardian Phone**: The best contact number for the parent or guardian.
+* **Parent or Guardian Email**: The parent or guardian's email for enrollment updates.
+* **Emergency Contact Name**: Someone to reach in an emergency during practices or events.
+* **Emergency Contact Phone**: The emergency contact's phone number.
+* **Emergency Contact Relationship**: How the emergency contact is related to the participant.
+
+### Program Selection
+* **Program Selection**: The programs to enroll in, such as Fall or Winter Sports, Year-Round Training, or Strength and Conditioning.
+* **Sport Selection**: The specific sports, such as football, basketball, soccer, swimming, or track and field.
+* **Season**: The season of participation: Fall, Winter, Spring, Summer, or Full Year.
+* **School Year**: The academic year, such as 2025-2026.
+* **Previous Participation**: Whether the participant has played before at this school, at another school, or is joining for the first time.
+
+### Health and Safety
+* **Medical Conditions or Allergies**: Any conditions, allergies, or asthma the coaching staff should know about. If there are none, write "None".
+* **Current Medications**: Any medications the participant takes regularly.
+* **Health Insurance Provider**: The name of the participant's health insurance company.
+* **Insurance Policy Number**: The policy or member number, for emergency coverage.
+* **Primary Physician Name**: The participant's regular doctor.
+* **Primary Physician Phone**: The doctor's contact number.
+* **Physical Examination Date**: The date of the most recent sports physical.
+* **Medical Clearance Status**: Whether the participant was cleared without restrictions, cleared with restrictions, not cleared, or clearance is pending review.
+
+### Logistics and Fees
+* **Transportation Plan**: How the participant will get to practices and events: parent or guardian, school bus, personal vehicle, carpool, or other.
+* **Program Fee**: The enrollment fee in USD, if one is charged.
+* **Fee Waiver Needed**: Whether the family needs a fee waiver.
+
+### Agreements
+* **Code of Conduct Agreement**: Confirms the participant will follow the athletic code of conduct.
+* **Assumption of Risk**: Confirms the participant and parent understand that athletic participation carries inherent risk of injury.
+* **Medical Treatment Permission**: Authorizes staff to seek emergency medical treatment if the parent or guardian cannot be reached.
+* **Media Release**: Whether the participant's photo may appear in school media coverage. Choosing "No - Not Allowed" does not affect participation.
+
+### Signatures
+* **Participant Signature**: The participant signs by typing their full name.
+* **Parent or Guardian Signature**: A parent or guardian also signs by typing their full name.
+* **Signature Date**: Today's date.
+
+## Tips
+- If the participant has any medical condition, list it even if it seems minor; coaches need it to keep them safe.
+- Complete the physical examination before submitting if the participant needs a current clearance.
+- The media release is your choice; saying no will not prevent the participant from joining the program.
+
+## Before publishing
+- This form captures health information and signed agreements but does not provide medical clearance on its own; the physical examination and clearance must come from a licensed medical provider, and this form should not imply otherwise.
+- The assumption of risk and medical treatment permission are authorization documents, not a guarantee against injury; do not describe the program as eliminating risk.
+- Confirm the fee and fee-waiver wording matches your actual fee schedule, and that the media release is optional, so families know saying no to media is allowed.
+- The form collects minors' health details, addresses, and family information; restrict access to authorized staff and follow your organization's data-protection rules, and do not claim HIPAA or other legal compliance without confirming it applies to you.

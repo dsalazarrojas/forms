@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: dietitian_contact_information_form
+    title: Dietitian Client Contact and Follow-Up Form
     pages:
     - id: 1
       name: first_name
-      label: First name
-      hint: null
+      label: First Name
+      hint: So we know who to ask for when you arrive or call.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: Last name
-      hint: null
+      label: Last Name
+      hint: Helps us find your file if you have visited before.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email_address
-      label: Email address
-      hint: null
+      label: Email Address
+      hint: We confirm your follow-up appointment and send preparation tips here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
-      label: Phone number
-      hint: null
+      label: Phone Number
+      hint: Optional. For quick rescheduling if a slot changes.
       type: text
       options: []
       required: false
     - id: 5
       name: client_notes
-      label: Client notes
-      hint: null
+      label: Your Goals and Concerns
+      hint: Optional. In a sentence or two, what would you like help with - meal planning, energy, sports performance, digestion?
       type: text
       options: []
       required: false
     - id: 6
       name: dietician_notes
-      label: Dietician notes
-      hint: null
+      label: Office Use Only - Dietitian Notes
+      hint: Staff section. Leave blank when submitting.
       type: text
       options: []
       required: false
     - id: 7
       name: follow_up_date
-      label: Follow up date
-      hint: null
+      label: Preferred Follow-Up Date
+      hint: Optional. A day that works for your next appointment.
       type: date
       options: []
       required: false
     - id: 8
       name: follow_up_time
-      label: Follow up time
-      hint: null
+      label: Preferred Follow-Up Time
+      hint: Optional. Morning, lunchtime, or evening - pick the window that suits your schedule.
       type: time
       options: []
       required: false

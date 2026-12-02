@@ -12,185 +12,72 @@
 inputSchema:
   type: object
   properties:
-    title: makeup_pre_procedure_questionnaire
+    title: Makeup Pre-Procedure Questionnaire
     pages:
     - id: 1
-      name: client_wishes
-      label: Client Wishes
-      hint: null
+      name: client_name
+      label: Client name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: procedure_wishes
-      label: Procedure Wishes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: other_requests
-      label: Other Requests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: special_requests
-      label: Special Requests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: contact_information
-      label: Contact Information
-      hint: null
+      label: Contact information
+      hint: Enter a phone number or email address where the makeup artist can reach you.
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 3
+      name: appointment_date
+      label: Appointment date
+      hint: Select the date of your makeup appointment.
+      type: date
+      options: []
+      required: true
+    - id: 4
       name: preferred_makeup_procedure
-      label: Preferred Makeup Procedure
-      hint: null
+      label: Preferred makeup procedure
+      hint: Select the type of makeup service you are booking.
       type: select_one
       options:
       - Basic
-      - Full Makeup
-      - Both
+      - Full makeup
+      - Special occasion
       - Other
-      - None
+      required: true
+    - id: 5
+      name: procedure_wishes
+      label: What look are you hoping for?
+      hint: Describe the style you want, such as natural, glam, or a specific occasion look.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: skin_concerns
+      label: Skin concerns or allergies to be aware of
+      hint: Let the artist know about any allergies, sensitivities, or skin conditions before the appointment.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: makeup_procedure_details
-      label: Makeup Procedure Details
-      hint: null
+      name: special_requests
+      label: Special requests
+      hint: Optional. Mention anything else, such as timing needs or products you prefer.
       type: text
       options: []
       required: false
     - id: 8
-      name: follow_up_questions
-      label: Follow Up Questions
-      hint: null
+      name: client_comments
+      label: Additional comments
+      hint: Add any other details that will help the artist prepare.
       type: text
       options: []
       required: false
     - id: 9
       name: client_signature
-      label: Client Signature
-      hint: null
+      label: Client signature
+      hint: Type your full name to confirm the details above are correct.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: client_comments
-      label: Client Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: staff_comments
-      label: Staff Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: date_created
-      label: Date Created
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: date_updated
-      label: Date Updated
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: time_created
-      label: Time Created
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: time_updated
-      label: Time Updated
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: form_version
-      label: Form Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_status
-      label: Form Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

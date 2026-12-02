@@ -4,109 +4,162 @@ inputSchema:
     title: Soccer Uniform Order Form
     pages:
     - id: 1
-      name: name
-      label: first_name
-      hint: null
-      type: text
+      name: section_order
+      label: Your Order
+      hint: Order your team's uniforms here.
+      type: note
       options: []
       required: false
     - id: 2
-      name: name
-      label: last_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_email
-      label: email
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Your last name.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: The best phone number to reach you.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: email
+      label: Email Address
+      hint: The email address for your order confirmation.
       type: email
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 6
       name: team_name
-      label: team
-      hint: null
+      label: Team or Club Name
+      hint: Your team or club name.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: order_date
-      label: order_date
-      hint: Date of order
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: order_type
-      label: order_type
-      hint: null
-      type: select_one
-      options:
-      - Online order
-      - In-store order
-      - Phone order
-      required: false
+      required: true
     - id: 7
-      name: order_total
-      label: order_total
-      hint: null
-      type: number
+      name: section_uniform
+      label: Uniform Details
+      hint: Choose your sizes and any customization.
+      type: note
       options: []
       required: false
     - id: 8
-      name: payment_method
-      label: payment_method
-      hint: null
+      name: jersey_size
+      label: Jersey Size
+      hint: The jersey size you need.
       type: select_one
       options:
-      - Square
-      - PayPal
-      - Bank transfer
-      required: false
+      - Youth XS
+      - Youth S
+      - Youth M
+      - Youth L
+      - Adult S
+      - Adult M
+      - Adult L
+      - Adult XL
+      - Adult XXL
+      required: true
     - id: 9
-      name: payment_method
-      label: payment_method
-      hint: null
+      name: shorts_size
+      label: Shorts Size
+      hint: The shorts size you need.
       type: select_one
       options:
-      - Square
-      - PayPal
-      - Bank transfer
-      required: false
+      - Youth XS
+      - Youth S
+      - Youth M
+      - Youth L
+      - Adult S
+      - Adult M
+      - Adult L
+      - Adult XL
+      required: true
     - id: 10
-      name: shipping_address
-      label: shipping_address
-      hint: null
-      type: text
-      options: []
+      name: socks_size
+      label: Sock Size
+      hint: The sock size, if you are ordering socks.
+      type: select_one
+      options:
+      - Youth Small
+      - Youth Medium
+      - Youth Large
+      - Adult Small
+      - Adult Medium
+      - Adult Large
+      - Adult XL
       required: false
     - id: 11
-      name: phone_number
-      label: phone
-      hint: null
+      name: jersey_name
+      label: Name on Jersey
+      hint: The name to print on the back of the jersey, if any.
       type: text
       options: []
       required: false
     - id: 12
-      name: shipping_date
-      label: shipping_date
-      hint: Date for shipping
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: order_comments
-      label: comments
-      hint: null
+      name: jersey_number
+      label: Number on Jersey
+      hint: The number to print on the jersey, if any.
       type: text
       options: []
       required: false
+    - id: 13
+      name: quantity
+      label: Quantity
+      hint: How many uniform sets you're ordering. If each set has different sizes or names, describe them in the comments.
+      type: number
+      options: []
+      required: true
     - id: 14
+      name: section_delivery
+      label: Delivery
+      hint: Where and when to send the order.
+      type: note
+      options: []
+      required: false
+    - id: 15
+      name: shipping_address
+      label: Shipping Address
+      hint: The full address to ship the order to.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: shipping_date
+      label: Needed By Date
+      hint: The date you need the order by.
+      type: date
+      options: []
+      required: true
+    - id: 17
+      name: section_payment
+      label: Payment
+      hint: How you'll pay for the order.
+      type: note
+      options: []
+      required: false
+    - id: 18
+      name: payment_method
+      label: Payment Method
+      hint: How you'll pay for the order.
+      type: select_one
+      options:
+      - Credit or Debit Card
+      - PayPal
+      - Bank Transfer
+      required: true
+    - id: 19
       name: order_comments
-      label: comments
-      hint: null
+      label: Order Comments
+      hint: Any notes about sizes, timing, or customization.
       type: text
       options: []
       required: false

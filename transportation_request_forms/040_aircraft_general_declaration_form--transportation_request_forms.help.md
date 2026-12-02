@@ -51,3 +51,9 @@ This form is used to collect information about an aircraft's flight details, cre
 * **Officer Signature** (`id: 38`): Enter the official stamp or signature of the officer.
 
 Note: Ensure that all fields are accurate and complete before submitting the form.
+
+## Before Publishing
+* A General Declaration is a document of record used by customs, immigration, and aviation authorities. Confirm with the responsible authority in your jurisdiction that the fields, format, and required signatures here match the declaration form they require for each flight; requirements vary by country and by flight type.
+* The Dangerous Goods, Cargo, and Currency fields may trigger specific reporting or declaration duties. Make sure your staff know what must be completed before takeoff and what supporting documentation must be carried on board.
+* This form collects flight, crew, passenger, and health-related data. Verify how you store and retain completed declarations, and who can access them, so the information is handled in line with applicable aviation and data-protection rules.
+* This form is a data-collection template, not an official regulatory form from any aviation or customs authority. Do not present it as such, and confirm any requirements, such as the true/false certificate fields, with the issuing authority before relying on it.

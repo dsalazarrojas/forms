@@ -1,72 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_calibration_partner_registration_form
+    title: Equipment Calibration Partner Registration
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on official records
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter your last name or family name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter your business email address for follow-up correspondence
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Enter your direct phone number including country code if outside local area
       type: text
       options: []
       required: false
     - id: 5
       name: company_name
-      label: company_name
-      hint: null
+      label: Company Name
+      hint: Enter the legal name of the company applying for calibration partnership
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: business_category
-      label: business_category
-      hint: null
+      label: Business Category
+      hint: Select the category that best describes your primary calibration services
       type: select_one
       options:
       - Equipment Calibration Services
       - Calibration Services
       - Testing and Inspection
       - Other
-      required: false
+      required: true
     - id: 7
       name: website
-      label: website
-      hint: null
+      label: Company Website
+      hint: Enter your company website URL, for example https://example.com
       type: text
       options: []
       required: false
     - id: 8
       name: location
-      label: location
-      hint: null
+      label: Business Location
+      hint: Enter your headquarters city and state or service coverage area
       type: text
       options: []
       required: false
     - id: 9
       name: description
-      label: description
-      hint: null
+      label: Company Description
+      hint: Briefly describe your calibration capabilities, accreditations, and years in service
       type: text
       options: []
       required: false

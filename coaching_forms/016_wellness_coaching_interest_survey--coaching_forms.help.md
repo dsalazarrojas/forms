@@ -1,63 +1,39 @@
-# wellness_coaching_interest_survey - Help Guide
+# Wellness Coaching Interest Survey - Help Guide
 ## Purpose
-The Wellness Coaching Interest Survey is a form designed to help potential clients express their interests and preferences when seeking coaching services. It will help coaches tailor their approach to meet your specific needs.
+
+This form collects a potential client's health goals, coaching preferences, and scheduling needs in one place so a wellness coach can respond with a tailored fit. It is filled out by someone who is shopping for coaching help, before any sessions are booked. It gathers readiness, session format, timing, budget, and optional preferences — not a medical intake.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
 
-1. Select the options that best describe your health goals.
-2. Choose your current coaching status (e.g., currently seeking a coach, not seeking a coach, undecided).
-3. Select the coaching preferences that interest you the most.
-4. Enter your coaching goals in the text field.
-5. Choose your ideal client profile (e.g., female, male, non-binary).
-6. Select the type of coach you prefer (e.g., personal, group, phone, video).
-7. Choose your ideal coaching location (e.g., in-person, phone, video, online).
-8. Select how often you'd like to schedule coaching sessions (e.g., weekly, bi-weekly, monthly).
-9. Choose the time of day you'd prefer for coaching sessions (this field is not displayed as there are no options provided in the YAML).
-10. Select the length of coaching sessions you prefer (e.g., 15, 30, 60 minutes).
-11. Choose your preferred communication channels (e.g., text, email, phone, video).
-12. Select the language you'd like your coach to use (e.g., English, Spanish, French).
-13. Choose the gender of your coach (e.g., female, male, non-binary).
-14. Select the level of coaching experience you prefer (e.g., beginner, intermediate, advanced).
-15. Choose the coach certifications you'd like your coach to have (e.g., certification 1, certification 2, certification 3).
-16. Select the areas of coaching your coach has experience in (e.g., health, wellness, fitness).
-17. Choose your budget range for coaching sessions (e.g., low, medium, high).
-17. Enter any additional comments or questions you have.
+To complete this form, answer the questions from your own current situation:
+
+1. Pick the main health goal closest to what you want from this coaching.
+2. Tell us whether you are actively looking for a coach, deciding, or already being coached.
+3. Select every area you'd like coaching to focus on, then describe your specific goal in the text box.
+4. Choose the format, place, frequency, time, length, and budget that fit how you work best.
+5. Preferenc matters — answer the optional preference questions only if they matter to you.
 
 ## Field-by-Field Explanation
-- **What are your health goals?** (`coaching_goals`, select_one, required): This field asks you to select the health goals that interest you the most.
-  - Please choose one or more of the provided options that best describe your health goals.
-- **Current coaching status** (`current_coaching_status`, select_one, required): This field asks you about your current coaching status.
-  - Select the option that best describes your current situation (currently seeking coach, not seeking coach, undecided).
-- **What are your coaching preferences?** (`coaching_preferences`, select_multiple, required): This field asks you to select the coaching preferences that interest you the most.
-  - Choose one or more of the provided options that best describe your coaching preferences.
-- **Coaching Goals** (`coaching_goals`, text, required): This field asks you to enter your coaching goals.
-  - Type in a brief description of your coaching goals.
-- **What type of ideal client profile are you interested in?** (`ideal_client_profile`, select_one, required): This field asks you to select the type of ideal client profile you're interested in.
-  - Choose the option that best describes your ideal client profile (female, male, non-binary).
-- **What type of coach would you prefer?** (`preferred_coach_type`, select_one, required): This field asks you to select the type of coach you prefer.
-  - Choose the option that best describes the type of coach you're looking for (personal, group, phone, video).
-- **What is your ideal coaching location?** (`ideal_location`, select_one, required): This field asks you to select the ideal coaching location.
-  - Choose the option that best describes your ideal coaching location (in-person, phone, video, online).
-- **How often would you like to schedule coaching sessions?** (`ideal_scheduling_frequency`, select_one, required): This field asks you to select how often you'd like to schedule coaching sessions.
-  - Choose the option that best describes how often you'd like to schedule coaching sessions (weekly, bi-weekly, monthly).
-- **What time of day would you like to schedule coaching sessions?** (`ideal_time_of_day`, type, required): This field asks you to select the time of day you'd like to schedule coaching sessions.
-  - Please note that this field is not displayed as there are no options provided in the YAML.
-- **How long would you like your coaching sessions to be?** (`ideal_session_length`, select_one, required): This field asks you to select the length of coaching sessions you'd like.
-  - Choose the option that best describes the length of your coaching sessions (15, 30, 60 minutes).
-- **What is your preferred communication channel?** (`preferred_communication_channel`, select_multiple, required): This field asks you to select your preferred communication channels.
-  - Choose one or more of the provided options that best describe your preferred communication channels (text, email, phone, video).
-- **What language would you like your coach to use?** (`ideal_coach_language`, select_one, required): This field asks you to select the language you'd like your coach to use.
-  - Choose the option that best describes the language your coach should use (English, Spanish, French).
-- **What gender would you like your coach to be?** (`ideal_coach_gender`, select_one, required): This field asks you to select the gender of your coach.
-  - Choose the option that best describes the gender of your coach you're looking for (female, male, non-binary).
-- **What level of coaching experience would you like your coach to have?** (`ideal_coach_experience`, select_one, required): This field asks you to select the level of coaching experience you prefer.
-  - Choose the option that best describes the level of coaching experience you're looking for (beginner, intermediate, advanced).
-- **What coach certifications would you like your coach to have?** (`ideal_coach_certifications`, select_multiple, required): This field asks you to select the coach certifications you'd like your coach to have.
-  - Choose one or more of the provided options that best describe the coach certifications you're looking for (certification 1, certification 2, certification 3).
-- **What areas of coaching your ideal coach has experience in?** (`ideal_coach_specialties`, select_multiple, required): This field asks you to select the areas of coaching your ideal coach has experience in.
-  - Choose one or more of the provided options that best describe the areas of coaching your ideal coach has experience in (health, wellness, fitness).
-- **What is your budget range for coaching sessions?** (`ideal_coach_fees`, select_multiple, required): This field asks you to select your budget range for coaching sessions.
-  - Choose one or more of the provided options that best describe your budget range (low, medium, high).
-- **Additional Comments** (`additional_comments`, text, required): This field asks you to enter any additional comments or questions you have.
-  - Type in a brief description of any additional comments or questions you may have.
+
+* **What are your main health and wellness goals?** (`health_goals`, select_one, required): Pick the single goal that best captures what you want to work toward first.
+* **Are you currently working with a coach?** (`current_coaching_status`, select_one, required): Select the option that reflects whether you're ready to start, are still deciding, or are already coached elsewhere.
+* **Which coaching areas interest you most?** (`coaching_preferences`, select_multiple, required): Choose every area (stress, nutrition, mindfulness, and so on) that you want sessions to cover.
+* **Describe your coaching goals in your own words** (`coaching_goals`, text, optional): The more specific you are — "sleep better," "lose 10 pounds," "run a 5K" — the better the coach can plan.
+* **Which way do you describe yourself?** (`ideal_client_profile`, select_one, optional): This is optional and helps the coach understand who they'd be working with; skip it if you prefer.
+* **What coaching format do you prefer?** (`preferred_coach_type`, select_one, required): Personal 1-on-1, group, phone, or video sessions.
+* **Where would you like coaching sessions to happen?** (`ideal_location`, select_one, optional): In person, phone, video, or online only.
+* **How often would you like to meet?** (`ideal_scheduling_frequency`, select_one, optional): Weekly, every other week, or monthly.
+* **What time of day works best for you?** (`ideal_time_of_day`, text, optional): Enter a general time window like "morning" or "lunch break" so the coach can propose slots.
+* **How long should each session be?** (`ideal_session_length`, select_one, optional): 15, 30, or 60 minutes.
+* **How do you prefer to communicate?** (`preferred_communication_channel`, select_multiple, optional): Text, email, phone, and video — choose all that suit you.
+* **What language should coaching take place in?** (`ideal_coach_language`, select_one, optional): English, Spanish, or French.
+* **Do you have a coach gender preference?** (`ideal_coach_gender`, select_one, optional): Select a preference only if it matters, otherwise choose No preference.
+* **What experience level should your coach have?** (`ideal_coach_experience`, select_one, optional): Beginner-friendly, intermediate, or advanced.
+* **Which coach qualifications matter to you?** (`ideal_coach_certifications`, select_multiple, optional): Credentials you'd like your coach to hold, or no preference.
+* **What specialties should your coach have?** (`ideal_coach_specialties`, select_multiple, optional): Health, wellness, or fitness expertise.
+* **What is your budget range for coaching?** (`ideal_coach_fees`, select_one, optional): A rough budget band (low, medium, higher) to find a coach who fits your spend.
+* **Additional Comments** (`additional_comments`, text, optional): Anything else about goals, timeline, or concerns.
+
+## Before Publishing
+
+Coaching is not medical or therapeutic care. Do not claim that this survey, or any coaching program it leads to, diagnoses, cures, or treats a medical condition, or that any coach credential listed here guarantees licensed medical or psychological treatment — it does not. If your service provides wellness coaching, confirm that coaches hold the credentials they list and respond to conditions that need a doctor (like symptoms of an eating disorder or clinical mental health needs) by referring those clients out. Keep the results private, and only share them with the coach the client agreed to. If the survey is published anywhere with a fee structure, disclose session pricing clearly rather than collecting a budget band and surprising clients later.

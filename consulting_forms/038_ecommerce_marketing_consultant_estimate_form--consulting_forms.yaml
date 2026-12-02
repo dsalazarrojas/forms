@@ -1,88 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: eCommerce_Marketing_Consultant_Estimate_Form
+    title: Ecommerce Marketing Consultant Estimate Form
     pages:
     - id: 1
       name: form_information
-      label: Form Information
-      hint: null
+      label: Business & Project Overview
+      hint: Your store name or URL, what you sell, and the main outcome you want from this engagement.
       type: text
       options: []
       required: false
     - id: 2
       name: project_details
-      label: Project Details
-      hint: null
+      label: Primary Service Needed
+      hint: Pick the service the estimate should center on; mention secondary services in the notes field at the end.
       type: select_one
       options:
-      - Project Type
-      - Project Duration
-      - Project Budget
+      - Website design or redevelopment
+      - Social media management
+      - Paid advertising (Google/Meta)
+      - Search engine optimization (SEO)
+      - Email marketing
+      - Full-funnel monthly retainer
       required: true
     - id: 3
       name: consultant_details
-      label: Consultant Details
-      hint: null
+      label: Current Marketing Activity
+      hint: Briefly describe what marketing is running today — in-house, an agency, or nothing yet — plus any known pain points.
       type: text
       options: []
       required: false
     - id: 4
       name: contact_information
       label: Contact Information
-      hint: null
-      type: note
+      hint: Your name and phone number for quick clarifying questions about the estimate.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: ecommerce_platform
       label: Ecommerce Platform
-      hint: null
+      hint: The platform your store runs on, or "Not yet selling online" if you are pre-launch.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Shopify
+      - WooCommerce
+      - BigCommerce
+      - Magento/Adobe Commerce
+      - Custom or other platform
+      - Not yet selling online
       required: false
     - id: 6
       name: social_media_integration
-      label: Social Media Integration
-      hint: null
+      label: Social Media Channels
+      hint: Select every channel you want managed or created; leave empty if social media is out of scope.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Facebook
+      - Instagram
+      - TikTok
+      - Pinterest
+      - YouTube
+      - LinkedIn
+      - X (Twitter)
       required: false
     - id: 7
       name: content_creation
-      label: Content Creation
-      hint: null
+      label: Content Creation Needs
+      hint: Select the content types you want produced as part of the engagement.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Blog posts and articles
+      - Product descriptions
+      - Photography and video
+      - Email newsletters
+      - Content not needed
       required: false
     - id: 8
       name: email_marketing
-      label: Email Marketing
-      hint: null
+      label: Email Marketing Needs
+      hint: Select the email work you want included, from one-off campaigns to automated flows.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Campaign setup and sending
+      - Automation flows (welcome, abandoned cart)
+      - List growth and segmentation
+      - Email marketing not needed
       required: false
     - id: 9
       name: reporting
-      label: Reporting
-      hint: null
+      label: Reporting Preferences
+      hint: How you want results communicated during the engagement.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Monthly performance report
+      - Live dashboard access
+      - Weekly summaries
+      - Reporting not needed
       required: false
     - id: 10
       name: additional_services
-      label: Additional Services
-      hint: null
+      label: Additional Services & Notes
+      hint: Anything else that affects pricing — product launches, seasonal promotions, deadlines, or constraints.
       type: text
       options: []
       required: false
+    - id: 11
+      name: contact_email
+      label: Email Address
+      hint: Where we send the itemized estimate.
+      type: email
+      options: []
+      required: true

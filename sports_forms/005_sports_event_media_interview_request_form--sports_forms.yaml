@@ -4,186 +4,114 @@ inputSchema:
     title: Sports Event Media Interview Request Form
     pages:
     - id: 1
-      name: sportseventmediainterviewrequestformpage1
-      label: Sports Event Media Interview Request
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: Your full name as the media representative or coordinator.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: sportseventmediainterviewrequestformpage2
-      label: Select a Player
-      hint: null
+      name: media_organization
+      label: Media Organization
+      hint: Name of the outlet, publication, or broadcaster you represent.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: media_type
+      label: Media Type
+      hint: Select the primary medium for this interview.
       type: select_one
       options:
-      - Player 1
-      - Player 2
-      - Player 3
-      required: false
-    - id: 3
-      name: sportseventmediarequestform
-      label: Media Request Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Print or Online Publication
+      - Television or Video
+      - Radio or Podcast
+      - Photography Only
+      - Mixed or Multimedia
+      required: true
     - id: 4
-      name: sportseventmediarequestform
-      label: Select a Player
-      hint: null
-      type: select_multiple
-      options:
-      - Player 1
-      - Player 2
-      - Player 3
-      required: false
+      name: contact_email
+      label: Contact Email
+      hint: We'll use this to confirm or reschedule the interview.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: sportseventmediasession
-      label: Session Details
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Daytime phone number where you can be reached.
       type: text
       options: []
       required: false
     - id: 6
-      name: sportseventmediaequipment
-      label: Equipment Required
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Name of the sports event you want to cover.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: sportseventmediaavailability
-      label: Availability
-      hint: null
+      name: event_date
+      label: Event Date
+      hint: Date of the event or competition day.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: sportseventmediarequeststatus
-      label: Request Status
-      hint: null
+      name: interview_subject
+      label: Interview Subject
+      hint: Who would you like to interview? Specify athlete, coach, or official.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: interview_format
+      label: Interview Format
+      hint: How would you like to conduct the interview?
       type: select_one
       options:
-      - Pending
-      - Approved
-      - Rejected
-      required: false
-    - id: 9
-      name: sportseventmediarequestreason
-      label: Request Reason
-      hint: null
-      type: text
-      options: []
-      required: false
+      - In-Person at Venue
+      - Video Call
+      - Phone Call
+      - Written Q&A
+      - Press Conference Slot
+      required: true
     - id: 10
-      name: sportseventmediacontactperson
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: sportseventmediacontactemail
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: sportseventmediacontactphone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: sportseventmediarequestdate
-      label: Request Date
-      hint: null
+      name: requested_date
+      label: Preferred Interview Date
+      hint: When would you prefer to hold the interview?
       type: date
       options: []
-      required: false
-    - id: 14
-      name: sportseventmediarequesttime
-      label: Request Time
-      hint: null
+      required: true
+    - id: 11
+      name: requested_time
+      label: Preferred Interview Time
+      hint: Approximate start time for the interview.
       type: time
       options: []
       required: false
-    - id: 15
-      name: sportseventmediatitle
-      label: Title
-      hint: null
+    - id: 12
+      name: interview_topics
+      label: Interview Topics
+      hint: Briefly list the topics or questions you plan to cover.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: equipment_needs
+      label: Equipment Needs
+      hint: Any equipment you will bring, e.g. cameras, lights, audio gear.
       type: text
       options: []
       required: false
-    - id: 16
-      name: sportseventmediadescription
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: sportseventmediaattachment
-      label: Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: sportseventmediareference
-      label: Reference
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: sportseventmediaadditionalinfo
-      label: Additional Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: sportseventmediarequestform
-      label: Review and Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: sportseventmediarequestform
-      label: Back to Top
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: sportseventmedialogotype
-      label: Logotype
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: sportseventmediafooter
-      label: Footer Text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: sportseventmediaerror
-      label: Error Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: sportseventmediaexternalid
-      label: External ID
-      hint: null
-      type: text
-      options: []
+    - id: 14
+      name: accreditation_status
+      label: Accreditation Status
+      hint: Your current media accreditation for this event.
+      type: select_one
+      options:
+      - Already accredited
+      - Accreditation pending
+      - Not yet applied
+      - Do not require accreditation
       required: false

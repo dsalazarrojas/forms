@@ -1,23 +1,28 @@
-# equipment_maintenance_monitoring_form - Help Guide
+# Equipment Maintenance Monitoring Log — Help Guide
+
 ## Purpose
-The Equipment Maintenance Monitoring Form is used to track and monitor the maintenance status of various equipment.
+The Equipment Maintenance Monitoring Log provides a consistent record of maintenance activity for machines, vehicles, and other assets so operations and facilities teams can track service history and plan ahead. It is used by technicians, supervisors, and asset managers who schedule or perform maintenance. The form captures what the equipment is, where it is, its current status, service dates and type, who did the work, cost, and observations.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Review the equipment you are maintaining and decide on the relevant fields that apply.
-2. Select the maintenance status of the equipment (Active or Inactive).
-3. Choose the maintenance schedule (Yes or No).
-4. Record the cost of the maintenance.
-5. Enter the date of the last maintenance performed.
-6. Enter the date of the next scheduled maintenance.
-7. Record the maintenance frequency (if applicable).
+## How to Complete This Form
+1. Enter the equipment name or ID and its location.
+2. Select the current maintenance status and enter the last service date and the next scheduled date.
+3. Choose the maintenance type, name the technician or vendor, enter the cost if known, and add any observations or follow-up notes.
 
 ## Field-by-Field Explanation
-* **Equipment Maintenance Frequency**: Enter the frequency at which the equipment requires maintenance. This can be a numerical value to represent the number of times per year, month, or week the equipment requires maintenance.
-* **Equipment Maintenance Status**: Select the status of the equipment's maintenance (Active or Inactive). This indicates whether the equipment is currently being maintained or not.
-* **Equipment Maintenance Schedule**: Choose whether the equipment has a scheduled maintenance (Yes or No). This indicates whether a maintenance schedule is in place for the equipment.
-* **Equipment Maintenance Cost**: Enter the cost associated with maintaining the equipment. This can include labor costs, parts replacement, or other expenses.
-* **Last Maintenance Date**: Enter the date of the last maintenance performed on the equipment. This helps track the equipment's maintenance history.
-* **Next Maintenance Date**: Enter the date of the next scheduled maintenance for the equipment. This helps plan and schedule future maintenance.
-* **Equipment Maintenance Frequency 2**: Enter the frequency at which the equipment requires maintenance (if applicable). This can be a numerical value to represent the number of times per year, month, or week the equipment requires maintenance.
+- **Equipment Name or ID** (`equipment_name`, text, required): Which asset this entry covers (e.g., "HVAC Unit B-204" or "Forklift #7").
+- **Equipment Location** (`equipment_location`, text, required): Where the equipment is located.
+- **Maintenance Status** (`maintenance_status`, select_one, required): Operational — no issues, Needs Inspection, Under Maintenance, or Out of Service.
+- **Last Maintenance Date** (`last_maintenance_date`, date, required): Date of the most recent service performed.
+- **Next Scheduled Maintenance** (`next_maintenance_date`, date, optional): Planned next service date.
+- **Type of Maintenance** (`maintenance_type`, select_one, optional): Preventive, Corrective, Inspection Only, or Calibration.
+- **Performed or Assigned To** (`performed_by`, text, optional): Person, team, or vendor who did or will do the work.
+- **Maintenance Cost** (`maintenance_cost`, number, optional): Amount spent; enter as a plain number without currency symbols.
+- **Observations and Notes** (`notes`, text, optional): Issues found, parts replaced, or follow-up actions needed.
+
+## Tips
+- Log every service soon after it happens — delayed entries make it hard to spot overdue maintenance.
+- Use consistent equipment names and IDs so entries for the same asset can be grouped and searched.
+- If you mark something "Out of Service," add a note explaining why and when it can return to use.
+
+## Before publishing
+Replace example equipment names and location prompts with your organization's actual asset list or naming convention, and adjust the maintenance types and status options to match your workflow — delete any that do not apply. Decide who may view and edit maintenance costs and restrict that access; financial and operational data should not be broadly visible. Keep records for as long as your safety and asset-management policies require, and do not present this log as proof of regulatory compliance or certification — it is an operational tool that supports, but does not replace, formal inspection and compliance processes.

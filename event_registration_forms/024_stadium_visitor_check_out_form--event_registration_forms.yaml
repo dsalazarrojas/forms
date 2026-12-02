@@ -4,98 +4,87 @@ inputSchema:
     title: Stadium Visitor Check Out Form
     pages:
     - id: 1
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the visitor's full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Enter an email address in case we need to follow up about your visit.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: name
-      label: name
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number only if you want to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: rating
-      label: Rating
-      hint: null
-      type: select_multiple
+      name: event_attended
+      label: Event Attended
+      hint: Select the type of event you attended at the stadium.
+      type: select_one
       options:
-      - Good
-      - Fair
+      - Football Match
+      - Baseball Game
+      - Basketball Game
+      - Concert
+      - Festival
+      - Trade Show
+      - Other
+      required: true
+    - id: 5
+      name: venue_area
+      label: Venue Area Visited
+      hint: Select the main area of the stadium you visited.
+      type: select_one
+      options:
+      - Main Stadium Bowl
+      - East Stand
+      - West Stand
+      - VIP Lounge
+      - Concessions
+      - Parking Area
+      - Other
       required: false
     - id: 6
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: event
-      label: Event
-      hint: null
-      type: select_one
-      options:
-      - Event1
-      - Event2
-      - Event3
-      - Event4
-      - Event5
-      required: false
-    - id: 9
-      name: event_venue
-      label: Event Venue
-      hint: null
-      type: select_one
-      options:
-      - Venue1
-      - Venue2
-      - Venue3
-      - Venue4
-      - Venue5
-      required: false
-    - id: 10
       name: event_date
-      label: Date
-      hint: null
+      label: Event Date
+      hint: Select the date of the event you attended.
       type: date
       options: []
+      required: true
+    - id: 7
+      name: experience_rating
+      label: Overall Experience Rating
+      hint: Rate your overall experience at the event.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Fair
+      - Poor
+      required: true
+    - id: 8
+      name: visit_again
+      label: Would You Visit Again?
+      hint: Let us know if you would return for another event.
+      type: select_one
+      options:
+      - 'Yes'
+      - Maybe
+      - 'No'
       required: false
-    - id: 11
-      name: event_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
+    - id: 9
       name: comments
-      label: Additional Comments
-      hint: null
-      type: note
+      label: Comments
+      hint: Share what went well or what could be improved about your visit.
+      type: text
       options: []
       required: false

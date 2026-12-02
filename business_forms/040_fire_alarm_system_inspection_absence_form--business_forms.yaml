@@ -4,191 +4,123 @@ inputSchema:
     title: Fire Alarm System Inspection Absence Form
     pages:
     - id: 1
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: start_date
-      hint: null
-      type: date
+      name: introduction
+      label: Use this form to record any scheduled fire alarm system inspection that could not be performed. Logging the absence keeps a clear record for management, the safety coordinator, and the inspection provider.
+      hint: Fill this out as soon as you know an inspection will be or was missed, and include the reason and the plan to make it up.
+      type: note
       options: []
       required: true
     - id: 2
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: system_inspection
-      hint: null
-      type: text
+      name: report_date
+      label: Date this report is filed
+      hint: Select today's date or the date the absence was logged.
+      type: date
       options: []
       required: true
     - id: 3
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: reason_for_absence
-      hint: null
+      name: site_or_building
+      label: Building or site name
+      hint: The exact name or number of the building where the inspection was missed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: absence_start_date
-      hint: null
+      name: system_type
+      label: Type of fire alarm system
+      hint: Choose the system type from the building's fire alarm records if known.
+      type: select_one
+      options:
+      - Conventional
+      - Addressable
+      - Analog addressable
+      - Hybrid
+      - Wireless
+      - Unknown
+      required: true
+    - id: 5
+      name: missed_inspection_date
+      label: Date the inspection was due
+      hint: Select the scheduled date that was missed.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: reason_for_absence
+      label: Reason the inspection was not performed
+      hint: For example, access to the panel was denied, the technician could not attend, or the system was offline.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: outstanding_days
+      label: How many days has the inspection been outstanding?
+      hint: Optional. Estimate if you are not sure of the exact count.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: certificate_status
+      label: Has an inspection certificate been issued for this system?
+      hint: Select the option that matches the most recent certificate on file.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 9
+      name: action_taken
+      label: What action has been scheduled to resolve this?
+      hint: Choose the closest match to the plan for catching up on the inspection.
+      type: select_one
+      options:
+      - Inspection rescheduled
+      - Technician dispatched
+      - Parts or repairs ordered
+      - Escalated to management
+      - None yet
+      required: true
+    - id: 10
+      name: follow_up_date
+      label: Target date for the follow-up inspection
+      hint: Optional. Select the planned date if one has been set.
       type: date
       options: []
       required: false
-    - id: 5
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: absence_start_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: absence_start_time_hhmm
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: absence_duration
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: system_type
-      hint: null
-      type: select_one
-      options:
-      - panel
-      - addressable
-      - conduit
-      - combination
-      required: true
-    - id: 9
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: contact_person
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 10
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 11
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: absence_location
-      hint: null
+      name: contact_name
+      label: Responsible contact name
+      hint: The person the inspection provider or safety coordinator should contact about this record.
       type: text
       options: []
       required: true
     - id: 12
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: fire_alarm_system_inspection_certificate
-      hint: null
-      type: select_multiple
-      options:
-      - 'yes'
-      - 'no'
+      name: contact_email
+      label: Contact email
+      hint: Email address of the responsible contact.
+      type: email
+      options: []
       required: true
     - id: 13
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: comments
-      hint: null
-      type: note
+      name: contact_phone
+      label: Contact phone
+      hint: Optional. Phone number of the responsible contact.
+      type: text
       options: []
       required: false
     - id: 14
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: notify
-      hint: null
-      type: select_multiple
+      name: notified_parties
+      label: Have the relevant responsible parties been notified?
+      hint: For example, the building owner, the safety officer, or the inspection provider. Check who your procedures require to be told.
+      type: select_one
       options:
-      - 'yes'
-      - 'no'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 15
-      name: fire_alarm_system_inspection_absence_form_page_1
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: fire_alarm_system_inspection_absence_form_page_2
-      label: system_inspection_frequency
-      hint: null
-      type: select_one
-      options:
-      - daily
-      - weekly
-      - monthly
-      required: true
-    - id: 17
-      name: fire_alarm_system_inspection_absence_form_page_2
-      label: inspection_frequency_how_often
-      hint: null
+      name: comments
+      label: Additional notes
+      hint: Optional. Any context that helps whoever picks up this record, such as access issues or previous attempts.
       type: text
-      options: []
-      required: true
-    - id: 18
-      name: fire_alarm_system_inspection_absence_form_page_2
-      label: system_inspection_frequency_how_often
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: fire_alarm_system_inspection_absence_form_page_2
-      label: inspection_frequency_how_often_hhmm
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: fire_alarm_system_inspection_absence_form_page_3
-      label: inspection_frequency_how_often_unit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: fire_alarm_system_inspection_absence_form_page_3
-      label: inspection_frequency_how_often_unit
-      hint: null
-      type: select_one
-      options:
-      - hours
-      - minutes
-      - seconds
-      required: true
-    - id: 22
-      name: fire_alarm_system_inspection_absence_form_page_4
-      label: contact_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: fire_alarm_system_inspection_absence_form_page_4
-      label: contact_email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: fire_alarm_system_inspection_absence_form_page_4
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: fire_alarm_system_inspection_absence_form_page_5
-      label: comments
-      hint: null
-      type: note
       options: []
       required: false

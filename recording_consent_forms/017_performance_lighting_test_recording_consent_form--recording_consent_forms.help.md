@@ -1,56 +1,47 @@
-# performance_lighting_test_recording_consent_form - Help Guide
+# Performance Lighting Test Recording Consent - Help Guide
+
 ## Purpose
-The purpose of this form is to capture the consent and demographic information of participants in a performance lighting test recording. This form is used to ensure that participants have provided their consent to participate in the test recording and to collect relevant information about their demographic details.
+
+This form records the consent of anyone who will be filmed, photographed, or audio-recorded during a performance lighting test. Production and crew teams use it to document that each participant gave explicit permission before any recording began. It collects the participant's name and contact details, the test date and location, and a dated signature confirming consent.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1.  Ensure that you have read and understood the purpose of this form.
-2.  Fill in your test date in the "Test Date" field.
-3.  Enter your participant name in the "Participant Name" field.
-4.  Select "Yes" or "No" in the "Test Recording" field to indicate whether you consent to participate in the test recording.
-5.  Enter your participant's email address in the "Participant Email" field.
-6.  Enter your participant's phone number in the "Participant Phone" field.
-7.  Enter the location of the test in the "Test Location" field.
-8.  Enter the time of the test recording in the "Test Recording Time" field.
-9.  Add any notes about the test in the "Test Notes" field.
-10.  Enter any additional participant notes in the "Participant Notes" field.
-11.  Confirm your participant's agreement to participate in the test recording in the "Participant Agreement" field.
-12.  Confirm the test agreement in the "Test Agreement" field.
-13.  Sign and date your signature in the "Signature Date" field.
-14.  Sign your signature time in the "Signature Time" field.
-15.  Add any notes about the test location in the "Test Location Notes" field.
-16.  Enter your participant's address in the "Participant Address" field.
-17.  Enter the event date in the "Event Date" field.
-18.  Enter the event time in the "Event Time" field.
-19.  Enter the second test date in the "Test Date 2" field.
-20.  Enter the contact location in the "Contact Location" field.
-21.  Enter the contact address in the "Contact Address" field.
+1.  Enter the date of the lighting test in the "Test Date" field.
+2.  Enter your full name in the "Participant Name" field.
+3.  Select "Yes" or "No" in the "Consent to Recording" field to confirm whether you agree to be recorded.
+4.  Provide your email address in the "Participant Email" field.
+5.  Optionally provide a phone number in the "Participant Phone" field.
+6.  Enter the venue or studio where the test takes place in the "Test Location" field.
+7.  Enter the scheduled start time in the "Test Recording Time" field.
+8.  If the test is for a named performance, enter it in the "Event Name" field.
+9.  Type your full legal name in the "Participant Signature" field to sign.
+10.  Enter today's date in the "Signature Date" field.
+11.  Enter the production contact's details in the "Contact Person Name", "Contact Email", and "Contact Phone" fields.
+12.  Add any relevant details in the "Test Notes" and "Participant Notes" fields.
 
 ## Field-by-Field Explanation
 
-* **Test Date** (Date): Enter the date of the test recording.
-* **Participant Name** (Text): Enter your participant's name.
-* **Test Recording** (Select One): Select "Yes" or "No" to indicate whether you consent to participate in the test recording.
-* **Participant Email** (Email): Enter your participant's email address.
-* **Participant Phone** (Text): Enter your participant's phone number.
-* **Test Location** (Text): Enter the location of the test recording.
-* **Test Recording Time** (Time): Enter the time of the test recording.
-* **Participant Signature** (Note): Add any notes about your participant's signature.
-* **Event Name** (Text): Enter the name of the event.
-* **Contact Name** (Text): Enter the name of the contact person.
-* **Contact Email** (Email): Enter the email address of the contact person.
-* **Contact Phone** (Text): Enter the phone number of the contact person.
-* **Test Notes** (Text): Add any notes about the test recording.
-* **Participant Notes** (Text): Add any notes about your participant's details.
-* **Participant Agreement** (Text): Confirm your participant's agreement to participate in the test recording.
-* **Test Agreement** (Text): Confirm the test agreement.
-* **Signature Date** (Date): Sign and date your signature.
-* **Signature Time** (Time): Sign your signature time.
-* **Test Location Notes** (Text): Add any notes about the test location.
-* **Participant Address** (Text): Enter your participant's address.
-* **Event Date** (Date): Enter the date of the event.
-* **Event Time** (Time): Enter the time of the event.
-* **Test Date 2** (Date): Enter the second test date.
-* **Contact Location** (Text): Enter the location of the contact person.
-* **Contact Address** (Text): Enter the address of the contact person.
+* **Test Date** (Date): The date the lighting test session takes place.
+* **Participant Name** (Text): Your full name as it should appear in the recording release.
+* **Consent to Recording** (Select One): Your explicit permission to be filmed, photographed, and audio-recorded during the test. Select "No" if you do not consent.
+* **Participant Email** (Email): Where a copy of the signed consent form can be sent.
+* **Participant Phone** (Text): Optional — the best number to reach you on the day of the test.
+* **Test Location** (Text): The venue, studio, or stage where the lighting test takes place.
+* **Test Recording Time** (Time): The scheduled start time of the test recording.
+* **Event Name** (Text): Optional — the performance or production these lighting tests support.
+* **Participant Signature** (Text): Type your full legal name as your electronic signature.
+* **Signature Date** (Date): The date you sign the consent form.
+* **Contact Person Name** (Text): The production or crew member participants can contact with questions.
+* **Contact Email** (Email): Email address of the contact person.
+* **Contact Phone** (Text): Optional — phone number of the contact person.
+* **Test Notes** (Text): Optional — notes about the lighting test, such as fixture or crew details.
+* **Participant Notes** (Text): Optional — anything the participant wants to add, such as access needs or restrictions.
+
+## Before Publishing
+
+* Have legal or production review this wording if the footage will be used in broadcast, advertising, or any promotional context — this form documents permission but is not a substitute for a full media release drafted for your use.
+* Only use footage of participants who answered "Yes" to "Consent to Recording" and signed the form. Do not publish or distribute footage of anyone who answered "No" or did not sign.
+* Keep completed forms for your organization's required retention period, and make sure participants can withdraw consent and have their footage removed if your policy allows it.
+* The form collects only the minimum contact information needed to manage the session — do not add fields (such as a home address) unless your production genuinely requires them.

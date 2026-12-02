@@ -1,62 +1,36 @@
-# lash_extension_intake_form - Help Guide
+# Lash Extension Intake Form - Help Guide
+
 ## Purpose
-This form is used to collect information from clients for lash extensions services.
+This form is used by a lash studio or technician to gather the information needed before applying lash extensions to a client. It collects the client's contact details, the lash service and length they want, their appointment date and time, and any allergies, sensitivities, or eye conditions that affect whether extensions are appropriate. The client signs the form to confirm consent, which protects both the client and the studio by documenting what was agreed and disclosed.
 
 ## How To Complete This Form
-
-1. **Client Information**: Please fill in the client's personal details such as name, address, city, state, and zip code.
-2. **Lash Extension Type**: Select the type of lash extension service the client is looking for (Lash Lift, Classic Lash, Volume Lash, etc.).
-3. **Lash Length**: Choose the length of the lashes the client prefers.
-4. **Number of Lashes**: If applicable, enter the number of lashes the client is looking for.
-5. **Technician Name**: Enter the name of the technician performing the service.
-6. **Appointment Date and Time**: Schedule the appointment date and time with your technician.
-7. **Payment Method**: Choose how you would like to pay for the service (Credit Card, Cash, or Check).
-8. **Payment Amount**: Enter the total payment amount.
-9. **Payment Date**: Record the date of payment.
-10. **Payment Time**: Record the time of payment.
-11. **Client Signature**: Sign the form to confirm.
-12. **Technician Signature**: Sign the form to confirm the appointment details.
-13. **Date and Time**: Record the date and time of the appointment.
-14. **Phone Number**: Enter the client's phone number.
-15. **Email**: Enter the client's email.
-16. **Address**: Enter the client's address.
-17. **City**: Enter the client's city.
-18. **State**: Enter the client's state.
-19. **Zip**: Enter the client's zip code.
-20. **Country**: Enter the client's country.
-21. **Client Name**: Enter the client's name.
-22. **Additional Notes**: Leave any additional notes or comments for the technician.
+To complete this form, provide your contact information, then choose the lash service and length you'd like. Answer whether you currently have extensions and whether you have any allergies or eye sensitivities, and note any eye condition or recent treatment. Pick your appointment date and time, choose a payment method, and sign with today's date before submitting.
 
 ## Field-by-Field Explanation
+### Contact Information
+- **Client Full Name** (text, required): Enter your name.
+- **Client Email** (email, required): Provide the address where appointment confirmations and reminders will be sent.
+- **Client Phone Number** (text, optional): Enter a number in case the studio needs to reach you.
 
-*  **Client Information (id: 1)** (`Client Name`, `text`, optional): This field is where you enter the client's name as it appears on their identification.
-*  **Lash extension type (id: 2)** (`Lash extension type`, `select_one`, optional): This field allows you to select the type of lash extension service the client is seeking.
-*  **Lash length (id: 3)** (`Lash length`, `select_multiple`, optional): Choose the length of the lashes the client prefers.
-*  **Number of Lashes (id: 4)** (`Number of Lashes`, `number`, optional): If applicable, enter the number of lashes the client is looking for.
-*  **Technician Name (id: 5)** (`Technician Name`, `text`, optional): Enter the name of the technician performing the service.
-*  **Appointment Date (id: 6)** (`Appointment Date`, `date`, optional): Schedule the appointment date with your technician.
-*  **Notes (id: 7)** (`Notes`, `note`, optional): Leave any additional notes or comments for the technician.
-*  **Lash certificate (id: 8)** (`Lash certificate`, `text`, optional): Enter any lash certificate information if necessary.
-*  **Payment Method (id: 9)** (`Payment Method`, `select_one`, optional): Choose how you would like to pay for the service (Credit Card, Cash, or Check).
-*  **Payment Amount (id: 10)** (`Payment Amount`, `number`, optional): Enter the total payment amount.
-*  **Payment Date (id: 11)** (`Payment Date`, `date`, optional): Record the date of payment.
-*  **Payment Time (id: 12)** (`Payment Time`, `time`, optional): Record the time of payment.
-*  **Client Signature (id: 13)** (`Client Signature`, `text`, optional): Sign the form to confirm.
-*  **Technician Signature (id: 14)** (`Technician Signature`, `text`, optional): Sign the form to confirm the appointment details.
-*  **Date (id: 15)** (`Date`, `date`, optional): Record the date of the appointment.
-*  **Time (id: 16)** (`Time`, `time`, optional): Record the time of the appointment.
-*  **Phone Number (id: 17)** (`Phone Number`, `text`, optional): Enter the client's phone number.
-*  **Email (id: 18)** (`Email`, `email`, optional): Enter the client's email.
-*  **Address (id: 19)** (`Address`, `text`, optional): Enter the client's address.
-*  **City (id: 20)** (`City`, `text`, optional): Enter the client's city.
-*  **State (id: 21)** (`State`, `text`, optional): Enter the client's state.
-*  **Zip (id: 22)** (`Zip`, `text`, optional): Enter the client's zip code.
-*  **Country (id: 23)** (`Country`, `text`, optional): Enter the client's country.
-*  **Client Name (id: 24)** (`Client Name`, `text`, optional): Enter the client's name.
-*  **Notes (id: 25)** (`Notes`, `note`, optional): Leave any additional notes or comments for the technician.
+### Service Selection
+- **Lash Extension Type** (select, required): Choose the lash service you want, such as Classic, Volume, or Hybrid Lash, or a Lash Lift.
+- **Desired Lash Length** (select, required): Select your preferred lash length in millimeters.
+- **Do You Currently Have Lash Extensions** (select, required): Tell us if you already have extensions, since removal affects the appointment length.
 
-## Tips
-- Always ensure that all required fields are filled accurately and truthfully.
-- If a field is not required, please fill it out if you have relevant information.
-- If you're unsure about any field, please ask your technician for clarification.
-- Be accurate and up-to-date with all information provided.
+### Health And Safety
+- **Allergies Or Eye Sensitivities** (select, required): Select Yes if you have known allergies or sensitivities to adhesives or products, so the technician can assess suitability.
+- **Eye Condition Or Recent Treatment** (text, optional): Note any eye condition, injury, or recent treatment, such as eye surgery, that the technician should account for.
+
+### Appointment And Consent
+- **Appointment Date** (date, required): Select the date of your appointment.
+- **Appointment Time** (time, required): Select the time of your appointment.
+- **Payment Method** (select, required): Choose how you plan to pay, such as Credit Card or Cash.
+- **Client Signature** (text, required): Type your full name to confirm the service details, the disclosed health information, and your consent.
+- **Signature Date** (date, required): The date you are agreeing to this intake form.
+- **Additional Notes** (note, optional): Add any other details the technician should know.
+
+## Before Publishing
+- This form collects health-related disclosures (allergies, eye conditions, sensitivities) plus personal and payment information. Keep it secure and share it only with the staff who provide the service, and tell clients how their information is used and retained.
+- Do not present the form as providing medical advice or as a guarantee that extensions are safe for everyone. It is a disclosure and consent form; a technician should follow their professional and licensing requirements when deciding whether to proceed.
+- Because lash products can cause allergic reactions or eye irritation, encourage clients to be honest about sensitivities and note that a patch test may be required before the full application.
+- Confirm that the service types, lengths, and payment methods listed match what your studio actually offers so clients choose real options, and keep the signature and consent step in place since this form documents agreement to the service.

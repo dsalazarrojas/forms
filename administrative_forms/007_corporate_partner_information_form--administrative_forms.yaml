@@ -1,47 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_partner_information_form
+    title: Corporate Partner Information Form
     pages:
     - id: 1
-      name: company_details
-      label: Company Details
-      hint: null
+      name: company_name
+      label: Company Legal Name
+      hint: Enter the full legal name of your organization as it appears on official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_details
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: partnership_details
-      label: Partnership Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: company_address
       label: Company Address
-      hint: null
+      hint: Enter the primary mailing address including street, city, state, and postal code.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 3
       name: company_phone
       label: Company Phone
-      hint: null
+      hint: Enter the main business phone number including country and area code.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: company_email
+      label: Company Email
+      hint: Enter the general business email address for partnership correspondence.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: company_website
+      label: Company Website
+      hint: Enter your company website URL, for example https://example.com.
       type: text
       options: []
       required: false
     - id: 6
-      name: company_email
-      label: Company Email
-      hint: null
+      name: contact_name
+      label: Primary Contact Name
+      hint: Enter the full name of the person who manages this partnership.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: contact_title
+      label: Contact Job Title
+      hint: Enter the job title of the primary contact, for example Partnership Manager.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: contact_email
+      label: Contact Email
+      hint: Enter the direct email address of the primary contact.
       type: email
+      options: []
+      required: true
+    - id: 9
+      name: partnership_type
+      label: Partnership Type
+      hint: Select the category that best describes this partnership.
+      type: select_one
+      options:
+      - Strategic Alliance
+      - Sponsorship
+      - Vendor or Supplier
+      - Joint Venture
+      - Community Partnership
+      - Other
+      required: true
+    - id: 10
+      name: partnership_description
+      label: Partnership Description
+      hint: Briefly describe the purpose, scope, and expected outcomes of the partnership.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: partnership_start_date
+      label: Partnership Start Date
+      hint: Enter the date the partnership began or is expected to begin.
+      type: date
       options: []
       required: false

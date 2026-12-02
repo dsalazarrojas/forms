@@ -1,47 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: fabric_order_form
+    title: Fabric Order Form
     pages:
     - id: 1
-      name: order_details
-      label: Order Details
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Your full name for the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: product_details
-      label: Product Details
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Email where order confirmation and updates will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: shipping_address
-      label: Shipping Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: fabric_type
+      label: Fabric Type
+      hint: Select the type of fabric you want to order.
+      type: select_one
+      options:
+      - Cotton
+      - Linen
+      - Silk
+      - Wool
+      - Polyester
+      - Other
+      required: true
     - id: 4
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: quantity
+      label: Quantity
+      hint: Number of yards or meters you need.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: customer_phone
-      label: Customer Phone
-      hint: null
+      name: color
+      label: Color or Pattern
+      hint: Desired color, pattern, or dye lot if applicable.
       type: text
       options: []
       required: false
     - id: 6
-      name: order_comments
-      label: Order Comments
-      hint: null
-      type: note
+      name: shipping_address
+      label: Shipping Address
+      hint: Full address where the fabric should be delivered.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: customer_phone
+      label: Customer Phone
+      hint: Phone number in case we need to confirm details.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: order_notes
+      label: Order Notes
+      hint: Any special cutting, finishing, or delivery instructions.
+      type: text
       options: []
       required: false

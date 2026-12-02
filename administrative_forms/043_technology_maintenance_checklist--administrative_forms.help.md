@@ -1,44 +1,29 @@
-The purpose of this form is to collect information about the maintenance of various technologies, such as technology, server, laptop, and network. This form is used to track the type and frequency of maintenance, as well as other relevant details like the last maintenance date and cost. The form helps ensure that maintenance tasks are up-to-date and not overlooked.
+# Technology Maintenance Checklist - Help Guide
 
-This form should only be filled out when a technology requires maintenance. If you're unsure whether the technology requires maintenance, please reach out to your supervisor or the maintenance team.
-
-## technology_maintenance_checklist - Help Guide
 ## Purpose
-This form is used to track the maintenance of various technologies, such as technology, server, laptop, and network. It helps ensure that maintenance tasks are up-to-date and not overlooked.
+This checklist helps IT staff and facilities teams record and track maintenance for technology assets such as servers, laptops, and network equipment. It is used when maintenance is performed or scheduled to create a consistent log of what was done, when, and what is due next. The form supports routine upkeep and audit trails, not just one-off incidents.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the technology that requires maintenance (e.g. Technology, Server, Laptop, Network).
-2. Choose the type of maintenance required (Preventative, On-demand, Corrective, or Other).
-3. Select the maintenance frequency (e.g. Daily, Weekly, Monthly, Quarterly, Semi-Annually, Annually).
-4. If applicable, enter the next maintenance date and last maintenance date.
-5. If applicable, enter the last maintenance cost.
-6. Add any additional notes or comments about the maintenance.
+1. Enter the asset name or ID and select its technology category.
+2. Choose the maintenance type, status, and how often the task recurs.
+3. Enter the last maintenance date, the next due date, the cost if known, and the technician or vendor.
+4. Add any notes about issues, parts, or follow-up and submit the entry.
 
 ## Field-by-Field Explanation
-### 1. **technology** (`technology`, required/optional): 
-This field is where you will select the technology that requires maintenance. Please choose one of the options: Technology, Server, Laptop, or Network.
+* **Asset Name** (`asset_name`, text, required): The specific equipment or system name/ID, for example "Laptop-042" or "Mail Server."
+* **Technology Category** (`technology_category`, select_one, required): The asset family — server, laptop/desktop, network equipment, printer/peripheral, software/system, or other.
+* **Maintenance Type** (`maintenance_type`, select_one, required): Whether this was preventive, corrective, on-demand support, or other.
+* **Maintenance Status** (`maintenance_status`, select_one, required): Current state of the task — complete, in progress, scheduled, not started, or deferred.
+* **Maintenance Frequency** (`maintenance_frequency`, select_one, required): How often this task should recur.
+* **Last Maintenance Date** (`last_maintenance_date`, date, optional): When the work was last completed.
+* **Next Maintenance Due Date** (`next_maintenance_date`, date, optional): When the next session is scheduled.
+* **Last Maintenance Cost** (`last_maintenance_cost`, number, optional): Cost of the last session, numbers only.
+* **Technician or Vendor** (`technician_name`, text, optional): Who performed the work.
+* **Notes** (`notes`, text, optional): Issues found, parts replaced, or next steps.
 
-### 2. **maintenance_type** (`maintenance_type`, required/optional): 
-This field is where you select the type of maintenance required. Please choose one of the options: Preventative, On-demand, Corrective, or Other.
+## Before Publishing
+This checklist is an internal maintenance log — it does not certify regulatory compliance or warranty status. Customize the category list to match the assets you actually maintain and remove options you do not use. Keep cost and vendor data in a restricted system if it is sensitive. Use the scheduled and deferred statuses to drive follow-up, and have supervisors review overdue items regularly rather than relying on this form as an automated reminder system.
 
-### 3. **maintenance_frequency** (`maintenance_frequency`, required/optional): 
-This field is where you will select the maintenance frequency. Please choose one of the options: Daily, Weekly, Monthly, Quarterly, Semi-Annually, or Annually.
-
-### 4. **maintenance_status** (`maintenance_status`, required/optional): 
-This field is not required, but it can be useful to track the status of the maintenance. Please select one of the options: Complete, In progress, Scheduled, Not started, Deferred, or Not started.
-
-### 5. **next_maintenance_date** (`next_maintenance_date`, optional): 
-If you know the next maintenance date, please enter it here.
-
-### 6. **last_maintenance_date** (`last_maintenance_date`, optional): 
-If you know the last maintenance date, please enter it here.
-
-### 7. **last_maintenance_cost** (`last_maintenance_cost`, optional): 
-If you know the last maintenance cost, please enter it here.
-
-### 8. **notes** (`notes`, optional): 
-This field is where you can enter any additional comments or notes about the maintenance.
-
-Note: The required fields are marked with a "required/optional" label in the Field-by-Field Explanation section.
+## Tips
+* File one entry per asset per maintenance event so the log stays searchable and filterable.
+* Use the notes field to flag recurring issues that may warrant replacement rather than another repair.

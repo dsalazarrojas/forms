@@ -1,31 +1,30 @@
-# employee_laptop_agreement_form - Help Guide
+# Employee Laptop Agreement Form - Help Guide
+
 ## Purpose
-The "employee_laptop_agreement_form" is a form used for capturing employee laptop usage information, including details such as employee name, department, laptop model, and agreement date.
+This form records the company laptop being issued to an employee and the terms of the arrangement, including the device make, model, serial number, and issue date. It is completed when a laptop is handed to an employee so the IT and human resources teams can track company equipment and confirm that the employee has reviewed the laptop usage policy. This keeps a clear record of who is responsible for which device.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the employee's name in the "Employee Name" field.
-2. Select the employee's department from the list of options in the "Department" field.
-3. Enter the laptop model in the "Laptop Model" field.
-4. Select the agreement date using the date picker in the "Agreement Date" field.
-5. Enter the number of days the laptop will be used in the "Usage Period" field.
-6. Enter the employee's email address in the "Employee Email" field.
-7. Enter the department manager's email address in the "Department Manager Email" field.
-8. Select the department manager's title from the list of options in the "Department Manager Title" field.
-9. Select the status of the agreement from the list of options in the "Agreement Status" field.
-10. Enter the laptop serial number in the "Laptop Serial Number" field.
+1. Enter the employee's name, work email, and department.
+2. Add the employee's title and manager name if available.
+3. Select the laptop make and enter the model and serial number.
+4. Select the laptop's condition, the issue date, and an optional expected return date.
+5. Have the employee confirm that they have read the laptop usage policy.
+6. Add any notes about accessories or the device, then submit.
 
 ## Field-by-Field Explanation
-* **Employee Name (user_name)**: Enter the name of the employee who will be using the laptop.
-* **Department (department)**: Select the department the employee belongs to from the list of options.
-* **Laptop Model (laptop_model)**: Enter the model of the laptop being used.
-* **Agreement Date (agreement_date)**: Select the date the agreement was made or is valid from.
-* **Usage Period (usage_period)**: Enter the number of days the laptop will be used by the employee.
-* **Employee Email (employee_email)**: Enter the email address of the employee who will be using the laptop.
-* **Department Manager Email (department_manager_email)**: Enter the email address of the department manager responsible for the employee.
-* **Department (department)**: Select the department the employee and manager belong to from the list of options.
-* **Employee Title (employee_title)**: Enter the title of the employee who will be using the laptop.
-* **Manager Title (manager_title)**: Enter the title of the department manager responsible for the employee.
-* **Agreement Status (agreement_status)**: Select the status of the agreement from the list of options.
-* **Laptop Serial Number (laptop_serial_number)**: Enter the serial number of the laptop being used.
+* **Employee Name**: The employee receiving the laptop.
+* **Employee Email**: The employee's work email for the equipment record.
+* **Department**: The employee's team or business area.
+* **Employee Title**: The employee's job title.
+* **Manager Name**: The employee's manager, for approval and return tracking.
+* **Laptop Make**: The manufacturer of the device.
+* **Laptop Model**: The exact model name or number.
+* **Laptop Serial Number**: The unique serial number from the device or its packaging. This ties the record to the physical laptop.
+* **Laptop Condition**: The condition of the device when issued, so damage later can be assessed.
+* **Issue Date**: The date the laptop is handed over.
+* **Expected Return Date**: Optional, for temporary assignments or if a return is planned.
+* **Laptop Usage Policy Acknowledgment**: The employee confirms they have read the company's usage and responsibility policy.
+* **Notes**: Any additional details, such as accessories that came with the device.
+
+## Before Publishing
+This form records company equipment and is part of an employment relationship, so it should reference the organization's actual laptop usage and responsibility policy rather than inventing new terms. It is a record-keeping and acknowledgment form, not a standalone legally binding contract, so have HR or legal confirm that the referenced policy exists and that the acknowledgment wording matches it. Do not imply that signing creates liability beyond what the company's own policy states, and keep the serial number and employee data in an access-controlled system.

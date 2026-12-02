@@ -5,15 +5,15 @@ inputSchema:
     pages:
     - id: 1
       name: salon
-      label: salon
-      hint: null
+      label: Salon or Studio Name
+      hint: Name of the salon or studio hosting the preview.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: color
-      label: color
-      hint: null
+      label: Colors You Want to Preview
+      hint: Select every polish color from the collection you want to see and test.
       type: select_multiple
       options:
       - Blue
@@ -22,53 +22,53 @@ inputSchema:
       - Purple
       - Green
       - Yellow
-      required: false
+      required: true
     - id: 3
       name: start_date
-      label: start_date
-      hint: null
+      label: Preview Date
+      hint: The date you would like to come in for the preview.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: start_time
-      label: start_time
-      hint: null
+      label: Preview Start Time
+      hint: The time you would like the preview to start.
       type: time
       options: []
-      required: false
+      required: true
     - id: 5
       name: end_date
-      label: end_date
-      hint: null
+      label: Preview End Date
+      hint: Only if the preview spans more than one day, such as a returning client session.
       type: date
       options: []
       required: false
     - id: 6
       name: end_time
-      label: end_time
-      hint: null
+      label: Preview End Time
+      hint: The time you expect the preview to finish, if you know it.
       type: time
       options: []
       required: false
     - id: 7
       name: name
-      label: name
-      hint: null
+      label: Your Name
+      hint: Full name so the studio can confirm the appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: Email where the studio can send your booking confirmation.
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Phone number the studio can use if they need to reschedule.
       type: text
       options: []
       required: false

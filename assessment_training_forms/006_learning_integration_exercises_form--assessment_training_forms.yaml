@@ -4,65 +4,71 @@ inputSchema:
     title: Learning Integration Exercises Form
     pages:
     - id: 1
-      name: learning_integration_exercises_form_title
-      label: learning_integration_exercises_form_title
-      hint: null
+      name: respondent_name
+      label: Your Name
+      hint: Enter your name so the trainer can follow up on your feedback if needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: learning_integration_exercises_form_name
-      label: learning_integration_exercises_form_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: learning_integration_exercises_form_email
-      label: learning_integration_exercises_form_email
-      hint: null
+      name: respondent_email
+      label: Your Email
+      hint: Enter your email address if you are willing to be contacted about your feedback.
       type: email
       options: []
       required: false
+    - id: 3
+      name: exercise_title
+      label: Exercise Title
+      hint: Enter the name of the learning integration exercise you are giving feedback on.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: learning_integration_exercises_form_phone
-      label: learning_integration_exercises_form_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: exercise_rating
+      label: Overall Exercise Rating
+      hint: Choose the rating that best describes the quality of the exercise overall.
+      type: select_one
+      options:
+      - Very Poor
+      - Poor
+      - Average
+      - Good
+      - Excellent
+      required: true
     - id: 5
-      name: learning_integration_exercises_form_comments
-      label: learning_integration_exercises_form_comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: integration_rating
+      label: Learning Integration Rating
+      hint: Choose how well the exercise helped you apply the training in a realistic situation.
+      type: select_one
+      options:
+      - Not at All
+      - A Little
+      - Somewhat
+      - Very Well
+      - Extremely Well
+      required: true
     - id: 6
-      name: learning_integration_exercises_form_rating
-      label: learning_integration_exercises_form_rating
-      hint: null
-      type: number
+      name: comments
+      label: Comments
+      hint: Share what worked well and what did not work well about the exercise.
+      type: note
       options: []
       required: false
     - id: 7
-      name: learning_integration_exercises_form_comments
-      label: learning_integration_exercises_form_comments
-      hint: null
-      type: text
+      name: suggested_improvements
+      label: Suggested Improvements
+      hint: Suggest any changes that would make the exercise more effective for future learners.
+      type: note
       options: []
       required: false
     - id: 8
-      name: learning_integration_exercises_form_additional_comments
-      label: learning_integration_exercises_form_additional_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: learning_integration_exercises_form_rating
-      label: learning_integration_exercises_form_rating
-      hint: null
-      type: number
-      options: []
+      name: would_recommend
+      label: Would You Recommend This Exercise?
+      hint: Select whether you would recommend this exercise to other learners.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Maybe
       required: false

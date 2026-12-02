@@ -1,234 +1,267 @@
 inputSchema:
   type: object
   properties:
-    title: racism_survey
+    title: Experiences With Racism Survey
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: Introduction
+      hint: This survey asks about personal experiences with racism and racial discrimination.
+        Participation is completely voluntary - you may skip any question or stop
+        at any time. Your responses are confidential and will only be reported in
+        aggregate. If any question is upsetting, please feel free to skip it.
       type: note
       options: []
       required: false
     - id: 2
-      name: demographic_info
-      label: demographic_info
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: race
-      label: race
-      hint: null
+      name: experience
+      label: Have you personally experienced racism or racial discrimination?
+      hint: Select the option that best describes your experience. Choose 'Prefer
+        not to say' if you would rather not answer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes'
+      - 'No'
+      - Not sure
+      - Prefer not to say
+      required: true
+    - id: 3
+      name: frequency
+      label: Over the past year, how often did this happen?
+      hint: Estimate how often you experienced racism or discrimination in the last
+        year, if at all.
+      type: select_one
+      options:
+      - Once
+      - A few times
+      - Monthly
+      - Weekly
+      - Almost daily
+      - Prefer not to say
       required: false
     - id: 4
-      name: ethnicity
-      label: ethnicity
-      hint: null
+      name: incident_types
+      label: Which forms did the discrimination take?
+      hint: Select all of the ways you were treated that you consider discriminatory.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Racial slurs or name-calling
+      - Verbal harassment or threats
+      - Denied a job, promotion, or housing
+      - Unfair treatment by police or security
+      - Unequal service in shops or restaurants
+      - Harassment or discrimination online
+      - Microaggressions or repeated slights
+      - Physical intimidation or violence
+      - Other
+      - Prefer not to say
       required: false
     - id: 5
-      name: religion
-      label: religion
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: incident_details
+      label: If you feel comfortable, describe what happened
+      hint: Share as much or as little as you like. This description will be treated
+        confidentially and is never required.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: gender
-      label: gender
-      hint: null
-      type: select_one
+      name: settings
+      label: Where did this most often happen?
+      hint: Select all of the places or situations where the discrimination occurred.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - At work or school
+      - When looking for housing
+      - With law enforcement
+      - In healthcare settings
+      - In public spaces or services
+      - Online
+      - At home
+      - Other
+      - Prefer not to say
       required: false
     - id: 7
-      name: age
-      label: age
-      hint: null
-      type: number
-      options: []
+      name: perpetrator_relationship
+      label: Who was the person or people involved?
+      hint: Select all that describe your relationship to the person or people who
+        discriminated against you.
+      type: select_multiple
+      options:
+      - Stranger
+      - Coworker or supervisor
+      - Employer or landlord
+      - Classmate or teacher
+      - Police or security officer
+      - Healthcare provider
+      - Customer or client
+      - Family member or friend
+      - Other
+      - Prefer not to say
       required: false
     - id: 8
-      name: education
-      label: education
-      hint: null
+      name: perpetrator_type
+      label: Was the discrimination by an individual, a group, or an institution?
+      hint: Choose the option that best describes who was responsible.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - An individual
+      - A group of individuals
+      - An organization or institution
+      - Mixed or multiple
+      - Prefer not to say
       required: false
     - id: 9
-      name: employment_status
-      label: employment_status
-      hint: null
+      name: reported
+      label: Did you report what happened?
+      hint: Tell us whether you formally reported the incident to anyone.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes'
+      - 'No'
+      - Prefer not to say
       required: false
     - id: 10
-      name: experience
-      label: experience
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: reporting_outcome
+      label: If you reported it, what was the outcome?
+      hint: Describe what happened after you reported, if you reported and feel comfortable
+        sharing.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: perpetrator_info
-      label: perpetrator_info
-      hint: null
-      type: select_one
+      name: impact
+      label: How did these experiences affect you?
+      hint: Select all of the ways the discrimination affected your life.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Emotional distress or anxiety
+      - Sleep or health problems
+      - Work or school performance
+      - Relationships
+      - Financial impact
+      - Avoidance of certain places
+      - No significant effect
+      - Prefer not to say
       required: false
     - id: 12
-      name: perpetrator_relationship
-      label: perpetrator_relationship
-      hint: null
+      name: support_sought
+      label: Did you seek or receive support?
+      hint: Select all of the types of support you sought or received.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Family or friends
+      - Counseling or therapy
+      - Employer or human resources
+      - Advocacy or community organization
+      - Legal assistance
+      - I did not seek support
+      - Prefer not to say
       required: false
     - id: 13
-      name: perpetrator_type
-      label: perpetrator_type
-      hint: null
-      type: select_multiple
+      name: gender
+      label: Gender
+      hint: Optional. Select the option that best describes your gender.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Woman
+      - Man
+      - Non-binary or gender non-conforming
+      - Self-describe
+      - Prefer not to say
       required: false
     - id: 14
-      name: location
-      label: location
-      hint: null
-      type: select_multiple
+      name: age_group
+      label: Age group
+      hint: Optional. Select your age range.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55-64
+      - 65 or older
+      - Prefer not to say
       required: false
     - id: 15
-      name: incident_details
-      label: incident_details
-      hint: null
-      type: text
-      options: []
+      name: race
+      label: Race or ethnicity
+      hint: Optional. Select all that apply. This helps us understand how experiences
+        differ across communities.
+      type: select_multiple
+      options:
+      - American Indian or Alaska Native
+      - Asian
+      - Black or African American
+      - Hispanic or Latino
+      - Middle Eastern or North African
+      - Native Hawaiian or Other Pacific Islander
+      - White
+      - Multiracial
+      - Other
+      - Prefer not to say
       required: false
     - id: 16
-      name: perpetrator_description
-      label: perpetrator_description
-      hint: null
-      type: text
-      options: []
+      name: education
+      label: Highest level of education
+      hint: Optional. Select your highest level of education completed.
+      type: select_one
+      options:
+      - Less than high school
+      - High school or GED
+      - Some college
+      - Associate degree
+      - Bachelor's degree
+      - Graduate degree
+      - Prefer not to say
       required: false
     - id: 17
-      name: perpetrator_age
-      label: perpetrator_age
-      hint: null
-      type: number
-      options: []
+      name: employment_status
+      label: Employment status
+      hint: Optional. Select the option that best describes your current employment
+        status.
+      type: select_one
+      options:
+      - Employed full-time
+      - Employed part-time
+      - Self-employed
+      - Unemployed
+      - Student
+      - Retired
+      - Not working for other reasons
+      - Prefer not to say
       required: false
     - id: 18
-      name: perpetrator_education
-      label: perpetrator_education
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: additional_comments
+      label: Anything else you would like to share?
+      hint: Optional. Use this space for anything the survey did not ask about.
+      type: text
+      options: []
       required: false
     - id: 19
-      name: perpetrator_employment_status
-      label: perpetrator_employment_status
-      hint: null
+      name: follow_up_contact
+      label: May we contact you for follow-up research?
+      hint: Select 'Yes' only if you would be open to being contacted later for more
+        detailed follow-up.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes'
+      - 'No'
+      - Prefer not to say
       required: false
     - id: 20
-      name: perpetrator_relationship
-      label: perpetrator_relationship
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: contact_email
+      label: Contact email
+      hint: Optional. Only provide your email if you said yes to follow-up contact.
+        It will be kept separate from your survey answers.
+      type: email
+      options: []
       required: false
     - id: 21
-      name: perpetrator_type
-      label: perpetrator_type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 22
-      name: perpetrator_location
-      label: perpetrator_location
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: perpetrator_incident
-      label: perpetrator_incident
-      hint: null
-      type: text
+      name: closing_note
+      label: Thank You
+      hint: Thank you for taking the time to share your experiences. Your responses
+        help us understand discrimination and work toward meaningful change.
+      type: note
       options: []
-      required: false
-    - id: 24
-      name: respondent_info
-      label: respondent_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: respondent_education
-      label: respondent_education
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false

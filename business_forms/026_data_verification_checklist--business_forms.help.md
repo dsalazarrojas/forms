@@ -1,38 +1,65 @@
 # Data Verification Checklist - Help Guide
+
 ## Purpose
-The Data Verification Checklist is a form used to assess the current state of data entry processes and identify areas for improvement to ensure data accuracy and integrity.
+
+This checklist records a manual verification of a dataset, spreadsheet, or database table to confirm the data is accurate and complete. It captures who verified the data, when, which dataset was checked, and which checks were performed - names, contact details, dates, numeric values, duplicates, and missing fields. Data administrators and quality assurance staff use the completed form to document the state of the data and to track errors and follow-up work.
 
 ## How To Complete This Form
-1. Click on each field to select an option from the list.
-2. Select all applicable options for each field.
-3. Review and submit the form once you have completed all fields.
+
+1. Enter your name, the date of the verification, and the name of the dataset or table being checked.
+2. In Number of Records Checked, enter how many records you actually reviewed.
+3. Work through the checks and answer Yes if the check was done, No if it was skipped, or Not Applicable if that type of data is not present in the dataset.
+4. Record how many errors were found and how many of those were corrected.
+5. Select an overall Verification Status and use Notes to describe any remaining issues or follow-up actions.
 
 ## Field-by-Field Explanation
 
-* **Data Verification Checklist** (`Data Verification Checklist`, `note`, required/optional): This is the title of the form. It is a note field and is not applicable for selection.
-* **Verify Data Entry** (`Verify Data Entry`, `select_multiple`, required/optional): Select all applicable options for verifying data entry, such as "Verify Name", "Verify Contact", and "Verify Date".
-* **Verify Data Integrity** (`Verify Data Integrity`, `select_one`, required/optional): Select one option for verifying data integrity, such as "Verify Integrity" or "Other".
-* **Minimize Errors** (`Minimize Errors`, `select_one`, required/optional): Select one option for minimizing errors, such as "Minimize", "Eliminate", or "Reduce".
-* **Streamline Processes** (`Streamline Processes`, `select_one`, required/optional): Select one option for streamlining processes, such as "Streamline", "Automate", or "Optimize".
-* **Review Data Entry** (`Review Data Entry`, `select_multiple`, required/optional): Select all applicable options for reviewing data entry, such as "Review", "Verify", or "Check".
-* **Update Database** (`Update Database`, `select_one`, required/optional): Select one option for updating the database, such as "Update", "Refresh", or "Synchronize".
-* **Ensure Data Accuracy** (`Ensure Data Accuracy`, `note`, required/optional): This is a note field and is not applicable for selection.
-* **Verify Data Entry Process** (`Verify Data Entry Process`, `select_one`, required/optional): Select one option for verifying data entry process, such as "Verify", "Validate", or "Confirm".
-* **Review Data Integrity** (`Review Data Integrity`, `select_multiple`, required/optional): Select all applicable options for reviewing data integrity, such as "Review", "Check", or "Verify".
-* **Update Data Entries** (`Update Data Entries`, `select_one`, required/optional): Select one option for updating data entries, such as "Update", "Refresh", or "Revise".
-* **Ensure Data Integrity** (`Ensure Data Integrity`, `select_one`, required/optional): Select one option for ensuring data integrity, such as "Ensure", "Maintain", or "Verify".
-* **Review Entry Data** (`Review Entry Data`, `select_one`, required/optional): Select one option for reviewing entry data, such as "Review", "Check", or "Verify".
-* **Verify Data Entry Process** (`Verify Data Entry Process`, `select_multiple`, required/optional): Select all applicable options for verifying data entry process, such as "Verify", "Validate", or "Confirm".
-* **Ensure Data Entry Process** (`Ensure Data Entry Process`, `note`, required/optional): This is a note field and is not applicable for selection.
-* **Streamline Data Management** (`Streamline Data Management`, `select_one`, required/optional): Select one option for streamlining data management, such as "Streamline", "Automate", or "Optimize".
-* **Minimize Data Errors** (`Minimize Data Errors`, `select_multiple`, required/optional): Select all applicable options for minimizing data errors, such as "Minimize", "Eliminate", or "Reduce".
-* **Review Data Integrity Process** (`Review Data Integrity Process`, `select_multiple`, required/optional): Select all applicable options for reviewing data integrity process, such as "Review", "Check", or "Verify".
-* **Ensure Data Entry Accuracy** (`Ensure Data Entry Accuracy`, `note`, required/optional): This is a note field and is not applicable for selection.
-* **Verify Data Entry Data** (`Verify Data Entry Data`, `select_one`, required/optional): Select one option for verifying data entry data, such as "Verify", "Validate", or "Confirm".
-* **Review Entry Data** (`Review Entry Data`, `select_multiple`, required/optional): Select all applicable options for reviewing entry data, such as "Review", "Check", or "Verify".
+* **Verifier Name**: The person performing the verification.
+	+ Type: Text
+	+ Required: True
+* **Verification Date**: The date the verification is performed.
+	+ Type: Date
+	+ Required: True
+* **Dataset or Table Name**: The dataset, spreadsheet, or table being verified.
+	+ Type: Text
+	+ Required: True
+* **Number of Records Checked**: How many records were reviewed.
+	+ Type: Number
+	+ Required: True
+* **Names Checked**: Whether names were checked for correct spelling and format.
+	+ Type: Select One
+	+ Required: False
+* **Contact Details Checked**: Whether email addresses and phone numbers were checked for validity.
+	+ Type: Select One
+	+ Required: False
+* **Dates Checked**: Whether dates were checked for correct format and accuracy.
+	+ Type: Select One
+	+ Required: False
+* **Numeric Values Checked**: Whether amounts and numeric values were checked for accuracy.
+	+ Type: Select One
+	+ Required: False
+* **Duplicate Records Checked**: Whether the dataset was checked for duplicate entries.
+	+ Type: Select One
+	+ Required: False
+* **Missing Data Checked**: Whether blank or incomplete fields were checked for.
+	+ Type: Select One
+	+ Required: False
+* **Errors Found**: How many errors were found during verification.
+	+ Type: Number
+	+ Required: True
+* **Errors Corrected**: How many of the errors found were corrected.
+	+ Type: Number
+	+ Required: False
+* **Verification Status**: The overall result - complete, complete with issues, or needs follow-up.
+	+ Type: Select One
+	+ Required: True
+* **Notes**: Any remaining issues or follow-up actions.
+	+ Type: Text
+	+ Required: False
 
-## Tips
-* Review and submit the form once you have completed all fields to ensure data accuracy and integrity.
-* Select all applicable options for each field to ensure comprehensive coverage.
-* Use this form as a starting point for your data entry verification processes and adapt it as needed.
-* This form is intended to be used by data administrators, quality assurance personnel, or data analysts to verify data entry processes and identify areas for improvement.
+## Before Publishing
+
+- This checklist documents a manual verification; it does not guarantee that a dataset is accurate or error-free, and it is not a substitute for automated data validation. Do not present it as a certification of data quality.
+- Do not claim the form ensures compliance with a specific regulation (for example, data protection or financial reporting rules) unless you have confirmed that with the relevant team - it only records the checks that were done.
+- Decide who reviews completed checklists and how long the records are kept, and note that verifiers should describe follow-up actions in the Notes field so issues are not lost.
+- If the dataset contains personal data, remind verifiers to follow the organization's data-handling rules and to avoid adding sensitive information to the Notes field.

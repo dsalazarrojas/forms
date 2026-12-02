@@ -1,180 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: Ski Trip Registration Form
+    title: School Ski Trip Registration Form
     pages:
     - id: 1
-      name: ski_trip_registration_form_student
-      label: student_name
-      hint: null
+      name: student_name
+      label: Student Full Name
+      hint: Enter the student's full name as shown on school records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: student_dob
+      label: Date of Birth
+      hint: Enter the student's date of birth.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: student_email
+      label: Student Email
+      hint: Where the student can receive trip details and confirmations.
       type: email
       options: []
-      required: false
-    - id: 3
-      name: parent_permission
-      label: parent_permission
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: guardian_1_permission
-      label: guardian_1_permission
-      hint: null
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: Enter the name of the parent or guardian giving permission.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: guardian_2_permission
-      label: guardian_2_permission
-      hint: null
-      type: text
+      name: guardian_email
+      label: Parent or Guardian Email
+      hint: Where we will send the permission confirmation and trip updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: student_dob
-      label: student_dob
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: ski_experience
-      label: ski_experience
-      hint: null
+      name: guardian_phone
+      label: Parent or Guardian Phone
+      hint: A number where we can reach the guardian during the trip.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: parent_permission
+      label: Parent or Guardian Permission
+      hint: A parent or guardian must give permission for the student to join the trip.
+      type: select_one
+      options:
+      - I give permission
+      - I do not give permission
+      required: true
     - id: 8
       name: emergency_contact_name
-      label: emergency_contact
-      hint: null
+      label: Emergency Contact Name
+      hint: Enter someone other than the guardian we can call in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
+      label: Emergency Contact Phone
+      hint: Enter their phone number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
+      label: Relationship to Student
+      hint: For example grandparent, aunt, or neighbor.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: emergency_contact_phone_2
-      label: emergency_contact_phone_2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: ski_experience
+      label: Skiing Experience Level
+      hint: Select the student's experience so we can place them in the right group.
+      type: select_one
+      options:
+      - Never Skied
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
     - id: 12
-      name: trip_date
-      label: trip_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: equipment_rental
+      label: Equipment Rental
+      hint: Tell us whether the student needs rental equipment or will bring their own.
+      type: select_one
+      options:
+      - Rent equipment
+      - Bring my own equipment
+      required: true
     - id: 13
-      name: trip_time
-      label: trip_time
-      hint: null
-      type: time
+      name: medical_notes
+      label: Medical or Allergy Notes
+      hint: List any allergies, medications, or conditions trip leaders should know about. This field is optional.
+      type: text
       options: []
       required: false
     - id: 14
-      name: trip_duration
-      label: trip_duration
-      hint: null
-      type: number
+      name: trip_date
+      label: Trip Date
+      hint: Enter the date of the ski trip.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 15
-      name: number_of_participants
-      label: number_of_participants
-      hint: null
-      type: number
+      name: trip_time
+      label: Departure Time
+      hint: Enter the time the group departs from the meeting point.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 16
-      name: participant_1_name
-      label: participant_1_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: participant_1_age
-      label: participant_1_age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: participant_1_permission
-      label: participant_1_permission
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: participant_2_name
-      label: participant_2_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: participant_2_age
-      label: participant_2_age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: participant_2_permission
-      label: participant_2_permission
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: participant_3_name
-      label: participant_3_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_3_age
-      label: participant_3_age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: participant_3_permission
-      label: participant_3_permission
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: ski_trip_registration_form_comments
-      label: comments
-      hint: null
+      name: comments
+      label: Comments or Questions
+      hint: Anything else the trip organizers should know.
       type: text
       options: []
       required: false

@@ -1,38 +1,38 @@
-The `customer_acquisition_strategy_feedback_form` is a tool designed to gather feedback from customers on their experience with your business. This form is meant to be filled out by customers who have interacted with your company, and it will help you understand their perspective on your customer acquisition strategy. It is essential to complete this form honestly, as the feedback will be used to improve your business operations and customer experience.
+# Customer Acquisition Strategy Feedback Form - Help Guide
 
-Before starting, please ensure you have not filled out this form before, as the feedback is meant to be unique and specific to each customer's experience.
-
-## customer_acquisition_strategy_feedback_form - Help Guide
 ## Purpose
-The customer_acquisition_strategy_feedback_form is a tool designed to gather feedback from customers on their experience with your business. This form will help you understand their perspective on your customer acquisition strategy, which can be used to improve your business operations and customer experience.
+This form gathers internal feedback from the people involved in finding and winning customers, so leadership can see which acquisition channels work, where budget and effort should shift, and what is slowing growth down. Marketing, sales, customer support, and other team members complete it during strategy reviews. It collects ratings of the current strategy, channel performance, budget and cost impressions, and open-ended suggestions for improvement.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
+Follow these steps to submit your feedback:
 
-1. Review each question carefully, and answer them based on your actual experience with the company.
-2. Be honest in your feedback, as it will help us improve our services.
-3. Use the provided options for select questions, and type your answer in the text fields.
+1. Choose Your Role from the list so we can group responses by team. This field is optional.
+2. Rate the overall effectiveness of the current strategy, then say how satisfied you are with the results. These two ratings are required.
+3. Select the Most Effective Acquisition Channels from the list. Then, optionally, select any Underperforming Channels.
+4. Optionally, rate the Marketing to Sales Handoff, the Marketing Budget, and how the Customer Acquisition Cost Trend compares with last year.
+5. If you like, briefly describe This Year's Acquisition Goals and the Biggest Obstacle you see.
+6. Add any Suggestions for Improvement or Additional Comments, then click Submit.
 
 ## Field-by-Field Explanation
 
-* **Customer Acquisition Strategy** (`customer_acquisition_strategy`, note, required: false): This field is a general description of your customer acquisition strategy experience with our company. Please provide your thoughts on how our strategy has helped or hindered your customer acquisition efforts.
-* **Acquisition Channels** (`acquisition_channels`, select_multiple, required: false): Select all the channels you used to acquire our product or service. For example, if you visited our website, checked out our social media, or attended a trade show.
-* **Marketing Campaigns** (`marketing_campaigns`, text, required: false): Describe any marketing campaigns or promotions you were aware of or interacted with during your customer acquisition process.
-* **Customer Engagement** (`customer_engagement`, select_one, required: false): Rate your level of engagement with our customer support team or representatives. Was it satisfactory?
-* **Customer Satisfaction** (`customer_satisfaction`, select_one, required: false): Rate your level of satisfaction with our product or service. Were you happy with your purchase?
-* **Communication Channels** (`communication_channels`, select_multiple, required: false): Select all the channels you used to communicate with our customer support team or representatives. For example, email, phone, or live chat.
-* **Sales Process** (`sales_process`, select_multiple, required: false): Select all the sales processes you experienced during your interaction with our company. For example, did you receive a call from a sales representative, or did you interact with a salesperson through email or online chat?
-* **Customer Acquisition Goals** (`customer_acquisition_goals`, text, required: false): Describe your goals for acquiring our product or service. Was it for personal use, for business, or other?
-* **Customer Engagement Channels** (`customer_engagement_channels`, select_multiple, required: false): Select all the channels you used to engage with our customer support team or representatives. For example, email, phone, or online chat.
-* **Marketing Budget** (`marketing_budget`, number, required: false): Provide an estimate of the marketing budget you allocated for customer acquisition. Was it high, medium, or low?
-* **Customer Satisfaction Level** (`customer_satisfaction_level`, select_one, required: false): Rate your level of satisfaction with our product or service. Were you satisfied or dissatisfied?
-* **Acquisition Process** (`acquisition_process`, text, required: false): Describe your experience with our customer acquisition process. Was it easy, difficult, or something in between?
-* **Customer Acquisition Process** (`customer_acquisition_process`, select_multiple, required: false): Select all the steps you experienced during your customer acquisition process. For example, did you interact with a sales representative, or did you self-service online?
-* **Sales Process** (`sales_process`, select_multiple, required: false): Select all the sales processes you experienced during your customer acquisition process. For example, did you receive a call from a sales representative, or did you interact with a salesperson through email or online chat?
-* **Customer Acquisition Cost** (`customer_acquisition_cost`, number, required: false): Provide an estimate of the cost you incurred for customer acquisition. Was it high, medium, or low?
-* **Customer Acquisition Strategy Ideas** (`customer_acquisition_strategy_ideas`, text, required: false): Provide any suggestions or ideas you have for improving our customer acquisition strategy.
+* **Your Role**: Which team you belong to. Optional, but it helps leadership see whether views differ by team.
+* **Overall Rating of the Current Strategy**: Your honest view of how well the overall approach is working.
+* **Satisfaction With Current Results**: Whether the results so far meet your expectations.
+* **Most Effective Acquisition Channels**: The channels you would protect or invest more in.
+* **Underperforming Channels**: Optional. The channels you would reduce or rethink.
+* **Marketing to Sales Handoff**: How well leads move from marketing into the sales pipeline.
+* **Marketing Budget**: Whether the budget for acquisition is adequate.
+* **Customer Acquisition Cost Trend**: Your sense of whether acquisition is getting cheaper or more expensive.
+* **This Year's Acquisition Goals**: Optional. What the team should be aiming for this year.
+* **Biggest Obstacle**: Optional. The one issue that is slowing acquisition the most.
+* **Suggestions for Improvement**: Optional. Concrete ideas, however rough.
+* **Additional Comments**: Optional. Anything else worth capturing.
+
+## Before publishing
+Decide whether responses are anonymous or attributed before you share the link, and say so at the top of the form so people answer honestly. Keep this form internal to your team and do not link it publicly, since it contains candid assessments of budget, cost, and performance. If you plan to share the compiled results with an agency or partner, set that expectation with respondents in advance. Choose a close date and commit to reporting the summary back to the team, or response rates will drop.
 
 ## Tips
-* Be honest in your feedback, as it will help us improve our services.
-* If you have any questions or need clarification on any of the questions, feel free to ask.
-* Your feedback is invaluable to us, and we appreciate your time in completing this form.
+* Answer based on your own experience, not what you think leadership wants to hear.
+* You can leave optional fields blank if you do not have a strong opinion.
+* If you need to change your response after submitting, contact the strategy lead at [contact information].
+* The summary of results is shared back with the team after the review period closes.

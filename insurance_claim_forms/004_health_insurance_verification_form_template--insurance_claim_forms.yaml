@@ -6,98 +6,96 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the patient's first name exactly as it appears on their insurance card and identification.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the patient's last name exactly as it appears on their insurance card.
       type: text
       options: []
       required: true
     - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Select the patient's date of birth. It is used to match them to the coverage on file.
       type: date
       options: []
       required: true
     - id: 4
-      name: insurance_number
-      label: Insurance Number
-      hint: null
-      type: text
-      options: []
+      name: relationship_to_policyholder
+      label: Relationship to Policyholder
+      hint: Choose how the patient relates to the person who owns the policy, such as self, spouse, or dependent.
+      type: select_one
+      options:
+      - Self (patient is the policyholder)
+      - Spouse
+      - Dependent child
+      - Other family member
+      - Other
       required: true
     - id: 5
-      name: first_name
-      label: First Name
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Provide a phone number the office can use if the insurance company asks follow-up questions.
       type: text
       options: []
       required: true
     - id: 6
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter a contact email where the verification result can be sent.
+      type: email
       options: []
-      required: true
+      required: false
     - id: 7
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: insurance_provider
+      label: Insurance Provider
+      hint: Enter the name of the insurance company, for example Aetna or Blue Cross Blue Shield.
       type: text
       options: []
       required: true
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: policyholder_id
+      label: Policyholder ID
+      hint: Enter the ID number assigned to the policyholder, usually found on the front of the insurance card.
+      type: text
       options: []
       required: true
     - id: 9
-      name: policyholder_id
-      label: Policyholder ID
-      hint: null
+      name: group_number
+      label: Group Number
+      hint: Enter the group or plan number from the insurance card if one is shown. Leave blank if the card does not list one.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: insurance_provider
-      label: Insurance Provider
-      hint: null
-      type: text
+      name: coverage_effective_date
+      label: Coverage Effective Date
+      hint: Select the date the current coverage began, as shown on the insurance card.
+      type: date
       options: []
       required: true
     - id: 11
-      name: group_number
-      label: Group Number
-      hint: null
+      name: coverage_expiration_date
+      label: Coverage Expiration Date
+      hint: Select the date the current coverage ends, if shown on the card. Leave blank if there is no end date.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: employer_name
+      label: Employer or Plan Sponsor
+      hint: Optional. Enter the employer or plan sponsor name if the coverage is obtained through an employer.
       type: text
       options: []
-      required: true
-    - id: 12
-      name: effective_date
-      label: Effective Date
-      hint: null
-      type: date
-      options: []
-      required: true
+      required: false
     - id: 13
-      name: expiration_date
-      label: Expiration Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 14
-      name: policy_start_date
-      label: Policy Start Date
-      hint: null
-      type: date
+      name: authorization_note
+      label: Authorization to Verify Coverage
+      hint: By submitting this form, the policyholder authorizes the office to contact the insurance company to confirm coverage and benefits.
+      type: note
       options: []
       required: true

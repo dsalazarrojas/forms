@@ -1,112 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: theater_script_sign_out_form
+    title: Theater Script Sign Out Form
     pages:
     - id: 1
       name: sign_out_form
       label: Sign Out Form
-      hint: null
-      type: text
+      hint: Fill out this section when the script is checked out.
+      type: note
       options: []
       required: false
     - id: 2
       name: script_version
       label: Script Version
-      hint: null
+      hint: Which version of the script is being checked out, for example v2 or a page count.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: script_date_used
       label: Script Date Used
-      hint: null
+      hint: The date the script will be used, if it is known at sign-out time.
       type: date
       options: []
       required: false
     - id: 4
       name: script_returned_date
       label: Script Returned
-      hint: null
+      hint: The date the script was actually returned, if it has been returned already.
       type: date
       options: []
       required: false
     - id: 5
       name: signed_by
       label: Signed By
-      hint: null
+      hint: Full name of the person checking out the script.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: department
       label: Department
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      hint: The department or team the borrower belongs to.
+      type: text
+      options: []
+      required: true
     - id: 7
       name: location
       label: Location
-      hint: null
+      hint: Where the script was taken from or where it will be used.
       type: text
       options: []
       required: false
     - id: 8
       name: comments
       label: Comments
-      hint: null
+      hint: Any notes about the script or the sign-out.
       type: text
       options: []
       required: false
     - id: 9
       name: date_signed_out
       label: Date Signed Out
-      hint: null
+      hint: The date the script was checked out.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
       name: signed_out_by
       label: Signed Out By
-      hint: null
+      hint: Staff member who processed the sign-out, if different from Signed By.
       type: text
       options: []
       required: false
     - id: 11
       name: returned_to
       label: Returned To
-      hint: null
+      hint: The person or department the script was returned to.
       type: text
       options: []
       required: false
     - id: 12
       name: reason_for_return
       label: Reason for Return
-      hint: null
+      hint: Why the script is being returned.
       type: text
       options: []
       required: false
     - id: 13
       name: comments_signed_out
       label: Comments Signed Out
-      hint: null
+      hint: Additional notes recorded at the time of the sign-out.
       type: text
       options: []
       required: false
     - id: 14
       name: approved_by
       label: Approved By
-      hint: null
+      hint: Name of the person who approved the sign-out.
       type: text
       options: []
       required: false
     - id: 15
       name: department_approved
       label: Department Approved
-      hint: null
+      hint: Did the department approve this script sign-out?
       type: select_one
       options:
       - 'Yes'
@@ -115,70 +113,65 @@ inputSchema:
     - id: 16
       name: approved_date
       label: Approved Date
-      hint: null
+      hint: The date the sign-out was approved.
       type: date
       options: []
       required: false
     - id: 17
       name: return_date
       label: Return Date
-      hint: null
+      hint: The date the script is due back or was returned.
       type: date
       options: []
       required: false
     - id: 18
       name: return_by
       label: Return By
-      hint: null
+      hint: The person expected to return, or who returned, the script.
       type: text
       options: []
       required: false
     - id: 19
-      name: reason_for_return
-      label: Reason for Return
-      hint: null
+      name: comments_returned
+      label: Comments Returned
+      hint: Notes about the condition of the script or the return.
       type: text
       options: []
       required: false
     - id: 20
-      name: comments_returned
-      label: Comments Returned
-      hint: null
-      type: text
+      name: approved_date_signed
+      label: Approved Date Signed
+      hint: Date the approval was signed off.
+      type: date
       options: []
       required: false
     - id: 21
-      name: approved_date_signed
-      label: Approved Date Signed
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
       name: department_approved_signed
       label: Department Approved Signed
-      hint: null
-      type: text
+      hint: Did the department finalize its approval of this sign-out?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 22
+      name: return_date_signed
+      label: Return Date Signed
+      hint: Date the return was signed off.
+      type: date
       options: []
       required: false
     - id: 23
-      name: return_date_signed
-      label: Return Date Signed
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
       name: return_by_signed
       label: Return By Signed
-      hint: null
+      hint: Name recorded on the final return sign-off.
       type: text
       options: []
       required: false
-    - id: 25
+    - id: 24
       name: reason_for_return_signed
       label: Reason for Return Signed
-      hint: null
+      hint: Reason noted on the final return sign-off.
       type: text
       options: []
       required: false

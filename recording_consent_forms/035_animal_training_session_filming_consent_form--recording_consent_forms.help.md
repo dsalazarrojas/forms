@@ -1,6 +1,6 @@
 # Animal Training Session Filming Consent Form - Help Guide
 ## Purpose
-This form is used to obtain consent from animal owners for filming and recording of their training sessions. It ensures that all parties involved are aware of their rights and responsibilities.
+Dog owners and animal training facilities use this form to record consent before filming or recording a training session. Owners provide their contact and dog details, the trainer and session information, and make granular choices about which types of recording (video, audio, still photography) are allowed and how the footage may be used. The form also captures privacy preferences, such as anonymization, review before public use, and the ability to withdraw consent, plus the final legal acknowledgments. It documents informed consent for recording so the facility can use footage within the scope the owner approved.
 
 ## How To Complete This Form
 To fill out this form correctly, please follow these steps:
@@ -30,10 +30,11 @@ To fill out this form correctly, please follow these steps:
 * **Owner Last Name**: Your last name as the animal owner.
 * **Email Address**: Your email address.
 * **Phone Number**: Your phone number.
-* **Owner Last Name**: Your last name as the animal owner.
+* **Street Address**: Your residential address (optional).
 * **Dog Name**: Name of your dog.
 * **Dog Breed**: Breed of your dog.
 * **Dog Age**: Age of your dog.
+* **Dog Color or Markings**: A short physical description to identify your dog.
 * **Type of Training**: Select the type of training your dog is receiving.
 * **Trainer Name**: Name of your trainer.
 * **Training Facility Name**: Name of the training facility.
@@ -57,3 +58,11 @@ To fill out this form correctly, please follow these steps:
 * **I Agree to These Terms**: Accept all terms of consent.
 * **Date of Consent**: Date of consent.
 * **Additional Notes or Comments**: Any other information or requests.
+
+## Before publishing
+- This form documents consent but is not legal advice: have the Release of Liability, rights, and acknowledgment statements reviewed by a lawyer in your jurisdiction before using them on real clients.
+- Consent is granular by design — confirm that selecting "No" for any recording type or usage still allows the owner to proceed with the session simply without that use, and that you never record outside the scope the owner approved.
+- Honor the privacy choices in practice: if an owner requests anonymization or review before public use, your team needs a process to guarantee it, and a procedure to act if an owner withdraws consent after footage was published.
+- If anyone under 18 appears in the footage, parental or guardian consent may be required in addition to this form.
+- A typed "Yes" acknowledgement may not satisfy wet-signature requirements for a liability release in every jurisdiction — check what your facility's agreement actually requires.
+- Retain completed forms and footage only as long as stated, and keep the data access restricted to the facility staff who need it.

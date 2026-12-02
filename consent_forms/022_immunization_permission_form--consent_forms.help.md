@@ -1,23 +1,34 @@
-# immunization_permission_form - Help Guide
+# Childhood Immunization Permission Form - Help Guide
+
 ## Purpose
-The immunization_permission_form is used to obtain the necessary information to grant or deny immunization permission to a parent/guardian on behalf of a child.
+
+This form lets a parent or legal guardian approve or decline specific vaccinations for their child through a school or youth program. School nurses and health staff use the signed result to know exactly which vaccines they may administer, who the child is, and how to reach the parent with questions. It collects the parent's contact details, the child's name and school, the vaccines being approved, any health notes for the nurse, and the date of consent.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the parent's name in the "Parent Name" field.
-2. Enter the parent's email address in the "Parent Email" field.
-3. Enter the school's name in the "School Name" field.
-4. Select a valid date for the consent in the "Consent Date" field. The date should be a real date in the format MM/DD/YYYY.
-5. If applicable, select the vaccination schedule for the child.
-6. Enter any additional notes about the immunization permission in the "Notes" field.
-7. Enter the parent's phone number in the "Parent Phone" field.
+1. Enter your name in **Parent or Guardian Name**.
+2. Enter your **Parent or Guardian Email** so we can send your confirmation and updates.
+3. Enter the **School Name** where the immunization will happen.
+4. Enter the **Consent Date** - the day you are signing.
+5. In **Vaccines You Approve**, select every vaccine you allow (routine childhood vaccines, seasonal flu, COVID-19), or select "None" to decline at this time.
+6. Read the **Permission Statement** to confirm what your submission means.
+7. Add a **Parent or Guardian Phone** if the nurse may call you, your **Child's Full Name**, and any **Health Notes for the Nurse** such as allergies or a current illness.
 
 ## Field-by-Field Explanation
-* **Parent Name** (`Parent Name`, text, required/optional): Enter the name of the parent or guardian who is granting permission for the child's immunization.
-* **Parent Email** (`parent_email`, email, required/optional): Enter the parent or guardian's email address. This will be used for communication purposes.
-* **School Name** (`school_name`, text, required/optional): Enter the name of the school the child is attending.
-* **Consent Date** (`consent_date`, date, required/optional): Enter a valid date in the format MM/DD/YYYY for the consent to be granted.
-* **Vaccination Schedule** (`vaccination_schedule`, select_multiple, required/optional): Select the vaccination schedule for the child. Options include "None" and "Other" (if "Other" is selected, you will be prompted to enter additional information).
-* **Notes** (`notes`, note, required/optional): Enter any additional notes about the child's immunization permission.
-* **Parent Phone** (`parent_phone`, text, required/optional): Enter the parent or guardian's phone number.
+
+* **Parent or Guardian Name** (`parent_name`, text, required): Full name of the person giving permission.
+* **Parent or Guardian Email** (`parent_email`, email, required): Used for confirmation and updates from the school nurse.
+* **School Name** (`school_name`, text, required): School or program where the immunization will be given.
+* **Consent Date** (`consent_date`, date, required): The date you sign this permission.
+* **Vaccines You Approve** (`vaccination_schedule`, select_multiple, required): Every vaccine you allow - routine childhood vaccines, seasonal flu, COVID-19 - or "None" to decline at this time.
+* **Permission Statement** (`notes`, note): Confirms that submitting means you are the parent or legal guardian and understand what you approved.
+* **Parent or Guardian Phone** (`parent_phone`, text, optional): Lets the nurse call with questions before vaccinating.
+* **Child's Full Name** (`child_name`, text, required): Full name of the child who will receive the immunization.
+* **Health Notes for the Nurse** (`health_notes`, text, optional): Allergies, current illness, or other information the nurse should know beforehand.
+
+## Before Publishing
+
+* Check your state or district's immunization requirements and exemption rules (medical, religious, or philosophical) before deciding - this form records your choice but does not determine whether your child meets enrollment requirements.
+* Selecting "None" declines vaccination at this time; you can submit a new form later if you change your mind.
+* Tell the nurse about any severe allergic reactions to previous vaccines or current illness in the health notes, and discuss any history of vaccine reactions with your child's pediatrician before submitting.
+* This form is a permission record only. It is not medical advice, and it does not replace a conversation with your child's doctor about vaccine benefits and risks.

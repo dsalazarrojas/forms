@@ -37,7 +37,7 @@ To complete this form, please follow these steps:
 	+ Options: `7 Days`, `14 Days`, `30 Days`, `60 Days`, `90 plus Days`
 	+ Required: `true`
 * **Is Remote Mobile/Web access required?**: Choose whether you need remote access to the system via mobile or web.
-	+ Options: `True`, `False`
+	+ Options: Yes, No
 	+ Required: `true`
 * **Night Vision/Low Light Requirements**: Determine the night vision capabilities required for your project.
 	+ Options: `Standard IR`, `Full Color Night Vision`, `Not Required`
@@ -46,7 +46,7 @@ To complete this form, please follow these steps:
 	+ Options: `New Installation (No network)`, `Existing PoE Network`, `Existing Analog Cabling`, `Wireless/WiFi Focus`
 	+ Required: `true`
 * **Is Audio Recording Required?**: Determine if audio recording is required for your project.
-	+ Options: `True`, `False`
+	+ Options: Yes, No
 	+ Required: `true`
 * **Target Project Budget Range**: Establish your target budget range for the project.
 	+ Options: `Under $2,500`, `$2,500 - $5,000`, `$5,000 - $10,000`, `$10,000 plus`

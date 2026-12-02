@@ -1,36 +1,40 @@
-# rv_space_rental_application - Help Guide
+# RV Space Rental Application - Help Guide
 ## Purpose
-The "rv_space_rental_application" form is used to collect essential information from individuals or businesses seeking to rent a space. This form helps property managers or landlords make informed decisions on rental applications by gathering details about the tenant's background, lease preferences, and payment information.
+This form collects an application to rent an RV parking space from a property manager or park operator. Prospective tenants fill it out so the manager can match them to an available site and check that they qualify. It captures the tenant's contact details, their RV's size and the site type they need, the lease dates and rent terms, and the payment and background-check status.
 
 ## How To Complete This Form
-1.  Review the form carefully and ensure you understand the purpose of each section.
-2.  Fill out the form accurately and completely, providing all required information.
-3.  Submit the form once you have finished filling out all required fields.
+- Fill out all required fields, denoted by an asterisk (\*).
+- Enter your own contact details and your RV's details first, then choose your preferred site and lease dates.
+- Fill in payment and background-check fields with the manager, or leave them for the manager to complete after you apply.
 
 ## Field-by-Field Explanation
+* **Tenant Name**: Enter the full name of the person applying to rent the space, as shown on their identification.
+* **Tenant Email**: Enter an email address where we can reach the applicant.
+* **Tenant Phone**: Enter a phone number where we can reach the applicant.
+* **RV Make and Model**: Enter the make, model, and year of the RV that will use the space.
+* **RV Length (Feet)**: Enter the total length of the RV in feet. This helps match your RV to a site that fits. Optional.
+* **Site Type**: Select the type of site you are applying for: Pull-Through, Back-In, Large Site, or Standard Site.
+* **Site Size Preference**: Select the site length that best fits your RV. Optional.
+* **Lease Start Date**: Enter the date the rental agreement begins.
+* **Lease End Date**: Enter the date the rental agreement ends.
+* **Rental Term**: Select how the space will be rented: Weekly, Monthly, Seasonal, or Long-Term.
+* **Monthly Rent Rate**: Enter the agreed rent amount per billing period.
+* **Security Deposit**: Enter the security deposit amount, if one is required. Optional.
+* **Payment Method**: Select how the rent will be paid: Credit/Debit Card, Bank Transfer, Cash, or Check.
+* **Background Check Status**: Select the current status of the applicant's background check: Pending, Cleared, or Not Required.
+* **Guest Registration**: Select "Yes" if guests will be allowed to stay at the site, or "No" if not.
+* **Move-In Date**: Enter the date the tenant expects to move in.
+* **Move-Out Date**: Enter the expected move-out date, if known. Optional.
+* **Rental Status**: Select the current status of this rental: Active, Pending, Ended, or Cancelled.
+* **Notes**: Add any additional information about this rental application. Optional.
 
-* **reservation_form** (1, text, optional): This field is a text input field where you can provide any additional comments or information about your reservation.
-* **lease_signings** (2, select_multiple, optional): Select all lease signing options that apply to your rental agreement.
-* **tenant_background_checks** (3, select_one, optional): Choose one of the options to indicate the status of your background checks.
-* **guest_registration** (4, select_multiple, optional): Select all guest registration options that apply to your rental agreement.
-* **weekly_tenants** (5, select_one, optional): Choose one of the options to indicate your rental term.
-* **background_check_status** (6, select_one, optional): Select the status of your background check.
-* **lease_agreement** (7, select_multiple, optional): Select all lease agreement options that apply to your rental agreement.
-* **rent_details** (8, select_multiple, optional): Select all rent details options that apply to your rental agreement.
-* **payment_details** (9, select_multiple, optional): Select all payment details options that apply to your rental agreement.
-* **notes** (10, text, optional): Provide any additional comments or information about your rental agreement.
-* **tenant_name** (11, text, optional): Enter your name as it appears on your identification.
-* **tenant_email** (12, email, optional): Enter your email address.
-* **tenant_phone** (13, text, optional): Enter your phone number.
-* **unit_type** (14, select_one, optional): Choose one of the options to indicate the type of unit you are interested in.
-* **unit_size** (15, select_one, optional): Choose one of the options to indicate the size of the unit you are interested in.
-* **lease_start** (16, date, optional): Enter the date you would like to start your lease.
-* **lease_end** (17, date, optional): Enter the date you would like your lease to end.
-* **payment_method** (18, select_multiple, optional): Select all payment methods that apply to your rental agreement.
-* **deposit_amount** (19, number, optional): Enter the deposit amount you are willing to pay.
-* **rent_rate** (20, number, optional): Enter the rent rate you are willing to pay.
-* **rent_term** (21, select_one, optional): Choose one of the options to indicate the rent term.
-* **move_in_date** (22, date, optional): Enter the date you would like to move in.
-* **move_out_date** (23, date, optional): Enter the date you would like to move out.
-* **rent_status** (24, select_one, optional): Choose one of the options to indicate the rent status.
-* **notes** (25, text, optional): Provide any additional comments or information about your rental agreement.
+## Tips
+- Confirm the RV length and site type before submitting so the application is matched to the right space.
+- Double-check lease start and end dates and the agreed rent rate with the manager.
+- Let the manager know about guest plans in the Guest Registration field so site rules are clear.
+
+## Before Publishing
+- This form is an application and should not be presented as a binding lease. Have your park's actual lease agreement and house rules reviewed by legal counsel before using this form alongside them.
+- Check your local landlord and tenant or campground laws before running background checks, and make sure you have the applicant's written consent if a check is required.
+- Review the form for fair-housing compliance: it should not ask about protected characteristics that are not relevant to renting a space.
+- Do not ask tenants to type full card numbers or bank account details into a free-text field. Collect payment through your normal billing process.

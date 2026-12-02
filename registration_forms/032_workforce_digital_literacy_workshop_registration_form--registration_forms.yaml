@@ -1,96 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: workforce_digital_literacy_workshop_registration_form
+    title: Workforce Digital Literacy Workshop Registration Form
     pages:
     - id: 1
+      name: introduction
+      label: About This Registration
+      hint: Register for a workforce digital literacy workshop. Your coordinator will confirm your spot and share session details by email after you submit this form.
+      type: note
+      options: []
+      required: false
+    - id: 2
       name: first_name
       label: First Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: last_name
+      label: Last Name
+      hint: Enter your last name.
+      type: text
       options: []
       required: true
     - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where you want to receive your registration confirmation and workshop details.
       type: email
       options: []
       required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Provide a phone number in case we need to reach you about your registration.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: organization
+      label: Organization or Employer
+      hint: Optional. Tell us the name of the organization that referred you, if any.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
+      name: current_skill_level
+      label: Your Current Comfort With Computers
+      hint: Choose the option that best describes your experience so we can place you in a suitable group.
+      type: select_one
+      options:
+      - I am new to computers
+      - I have some experience
+      - I am comfortable with everyday tasks
+      - I am very experienced
       required: true
     - id: 8
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: workshop_type
-      label: Workshop Type
-      hint: null
+      name: workshop_level
+      label: Workshop Level You Wish to Attend
+      hint: Select the level that matches your learning goal.
       type: select_one
       options:
       - Basic
       - Intermediate
       - Advanced
       required: true
+    - id: 9
+      name: preferred_date
+      label: Preferred Workshop Date
+      hint: Optional. Select a date that works for you; your coordinator will confirm availability.
+      type: date
+      options: []
+      required: false
     - id: 10
-      name: additional_info
-      label: Additional Info
-      hint: null
-      type: note
+      name: preferred_time
+      label: Preferred Workshop Time
+      hint: Optional. Select a time of day that works for you; your coordinator will confirm availability.
+      type: time
       options: []
       required: false
     - id: 11
-      name: confirm
-      label: Confirm
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: location_preference
+      label: Preferred Location
+      hint: Optional. Enter a venue or neighborhood you would prefer, or leave blank if you have no preference.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: confirm_email
-      label: Confirm Email
-      hint: null
+      name: accommodation_needs
+      label: Accessibility or Support Needs
+      hint: Optional. Tell us about any accommodations or support you may need to take part in the workshop.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: how_heard
+      label: How Did You Hear About This Workshop?
+      hint: Optional. This helps us understand which channels to use for future workshops.
+      type: select_one
+      options:
+      - Employer
+      - Community organization
+      - Online
+      - Word of mouth
+      - Other
+      required: false
+    - id: 14
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add anything else you would like us to know about your registration.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: confirmation
+      label: Registration Acknowledgment
+      hint: Select Yes to confirm you understand that this is a registration request and that your spot is not confirmed until you receive a confirmation message.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true

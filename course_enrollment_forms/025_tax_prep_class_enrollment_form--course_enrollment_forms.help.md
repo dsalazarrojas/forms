@@ -1,72 +1,29 @@
-# tax_prep_class_enrollment_form - Help Guide
+# Tax Preparation Course Enrollment Form - Help Guide
+
 ## Purpose
-The tax_prep_class_enrollment_form is used to collect information from students for course enrollment purposes. It is designed to gather student details, course characteristics, and enrollment status. 
+This form reserves a seat in an upcoming tax preparation course. Students choose a class format that fits their schedule, describe their experience level so instructors can pace the material, and pick a payment preference. The provider confirms enrollment by email within two business days and sends class details along with a secure payment link - no card details are collected on the form itself.
 
 ## How To Complete This Form
-To fill out the form, follow these steps:
-
-1.  Enter the Course Name in the "Course Name" field.
-2.  Provide your Student Name in the "Student Name" field.
-3.  Enter your Email address in the "Email" field.
-4.  Enter your Phone number in the "Phone" field.
-5.  Select your Date of Birth in the "Date of Birth" field.
-6.  Choose the Enrollment Date from the calendar.
-7.  Select the type of course you are enrolling in from the "Course Type" options.
-8.  Choose your Student Status as Active or Inactive.
-9.  Select your Student Type as Yes or No.
-10. Enter your Address in the "Address" field.
-11. Enter your Tax ID number.
-12. Select the Class ID and Course ID from the available options.
-13. Choose the Enrollment Type as Yes or No.
-14. Select your Student Group as Yes or No.
-15. Choose the course level from the options.
-16. Select whether you are a Yes or No for Student Grade.
-17. Enter the Class Time.
-18. Enter the Course Duration in minutes.
-19. Enter the Class Capacity.
-20. Choose the Enrollment Status as Active or Inactive.
-21. Add any additional Notes about your enrollment.
-22. If applicable, select Yes for Assigned To.
-23. If applicable, select Yes for Assigned By.
-24. Finally, submit the form.
+1. Enter your **full name**, **email address**, and **phone number**.
+2. Choose your **preferred class format**: in-person evenings, in-person weekends, live online, or self-paced online.
+3. Select your **tax preparation experience level** honestly; it shapes how the first sessions are paced.
+4. Optionally tell us your **main goal** for the course and whether you have **taken a tax course before**.
+5. Give the **earliest date you could start** so we can place you in the right cohort.
+6. Choose a **payment preference** - pay in full, installment plan, or employer invoicing.
+7. Add any **accessibility needs**, **questions for the instructor**, or how you heard about us, then submit.
 
 ## Field-by-Field Explanation
+* **Full Name**: Appears on the roster and any completion letter.
+* **Email Address / Phone Number**: Confirmation and class materials go to email; phone is for urgent schedule changes.
+* **Preferred Class Format**: Evening, weekend, live online, or self-paced.
+* **Tax Preparation Experience**: Beginner, informal experience, or current tax/bookkeeping professional.
+* **What Is Your Main Goal for This Course?**: Personal use, side income, career change, or continuing education.
+* **Have You Taken a Tax Course Before?**: Any prior training, even years ago.
+* **Earliest Date You Could Start**: You will be placed in the next open cohort on or after this date.
+* **Payment Preference**: Full payment by secure link, installments, or employer invoicing.
+* **How Did You Hear About Us?**: Optional feedback on outreach.
+* **Accessibility Needs or Questions**: Captions, access, alternate formats, anything else.
+* **Questions for the Instructor**: Answered before class begins.
 
-* **Course Name** (`Course Name`, text, required/optional): Enter the name of the course you want to enroll in.
-* **Student Name** (`student_name`, text, required/optional): Enter your name as the student.
-* **Email** (`email`, email, required/optional): Enter your email address.
-* **Phone** (`phone`, text, required/optional): Enter your phone number.
-* **Date of Birth** (`date_of_birth`, date, required/optional): Enter your date of birth in YYYY-MM-DD format.
-* **Enrollment Date** (`enrollment_date`, date, required/optional): Choose the date you want to enroll in the course.
-* **Course Type** (`course_type`, select_one, required/optional): Select the type of course you are enrolling in.
-* **Student Status** (`student_status`, select_multiple, required/optional): Choose your status as Active or Inactive.
-* **Student Type** (`student_type`, select_one, required/optional): Select your type as Yes or No.
-* **Address** (`address`, text, required/optional): Enter your address.
-* **Tax ID** (`tax_id`, number, required/optional): Enter your tax ID number.
-* **Class ID** (`class_id`, number, required/optional): Select the class ID for the course.
-* **Course ID** (`course_id`, number, required/optional): Select the course ID for the course.
-* **Enrollment Type** (`enrollment_type`, select_one, required/optional): Choose your enrollment type as Yes or No.
-* **Student Group** (`student_group`, select_multiple, required/optional): Select your student group as Yes or No.
-* **Course Level** (`course_level`, select_one, required/optional): Choose the level of the course.
-* **Student Grade** (`student_grade`, select_one, required/optional): Select whether you are a Yes or No for your grade.
-* **Class Time** (`class_time`, time, required/optional): Enter the class time.
-* **Course Duration** (`course_duration`, number, required/optional): Enter the course duration in minutes.
-* **Class Capacity** (`class_capacity`, number, required/optional): Enter the class capacity.
-* **Enrollment Status** (`enrollment_status`, select_one, required/optional): Choose your enrollment status as Active or Inactive.
-* **Notes** (`notes`, note, required/optional): Add any additional notes about your enrollment.
-* **Assigned To** (`assigned_to`, select_one, required/optional): If applicable, select Yes for Assigned To.
-* **Assigned By** (`assigned_by`, select_one, required/optional): If applicable, select Yes for Assigned By.
-* **Submit** (`submit_button`, text, required/optional): Finally, submit the form.
-
-**Tips**
-
-* Make sure to fill out all required fields.
-* Double-check the information provided before submitting the form.
-* If you're unsure about any field, please contact your course administrator for guidance.
-* This form is designed to gather information for course enrollment purposes. If you're not sure about any field, please ask your course administrator for clarification.
-* You can add any additional notes about your enrollment in the Notes field.
-* Please review your submitted form for accuracy before submitting it. 
-
-This guide is meant to be used for course enrollment purposes, avoiding duplication of information, and providing clear explanations for each field. The guide can be further adjusted based on actual form usage and feedback from the end-users. 
-
-Please let me know if there's anything I can improve.
+## Before publishing
+Before opening enrollment, replace the class format options with your actual schedule (real days, times, and start dates) and confirm cohort sizes so you do not overbook. Set up the payment path with your processor's hosted checkout and state your refund and cancellation policy in the confirmation email, since this form does not collect payment itself. Be precise in your marketing about what completion includes: finishing a tax preparation course does not by itself license or credential anyone to prepare returns for pay, and requirements for paid preparers vary by jurisdiction - point students to their state or national regulator for those rules. Finally, decide whether you need attendance records for continuing-education credit and add any tracking your accreditation requires.

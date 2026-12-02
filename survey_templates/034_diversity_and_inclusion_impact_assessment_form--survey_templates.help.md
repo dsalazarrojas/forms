@@ -1,61 +1,39 @@
-# prophets_of_inclusion_1 - Help Guide
+# Diversity and Inclusion Impact Assessment Form - Help Guide
+
 ## Purpose
-The "prophets_of_inclusion_1" form is designed to assess the impact, initiative, goals, outcomes, and recommendations of diversity and inclusion efforts within an organization.
+
+This form is used by human resources, diversity and inclusion, or leadership teams to assess the impact of an organizational D&I initiative after it has run, such as a training program, hiring initiative, employee resource group, or policy change. It documents the initiative's stated goal, who it reached, the observed outcomes, and how effective it was, along with barriers, benefits, lessons learned, and any follow-up recommendation. The completed assessment gives the organization a consistent record it can use to compare initiatives and decide where to invest next.
 
 ## How To Complete This Form
-1. Please answer each question truthfully and provide as much detail as possible.
-2. For select fields, choose the most suitable option from the provided choices.
-3. For text fields, provide a brief but clear description of your answer.
-4. For date and time fields, use the standard date and time format (e.g., YYYY-MM-DD, HH:MM:SS).
 
-## Field-by-Field Explanation
+1. Identify the initiative by name, owner, and stated goal.
+2. Describe the target audience and estimate how many people were reached.
+3. Enter the assessment date and the name of the person completing the assessment.
+4. Rate the overall impact and effectiveness, then describe the observed outcomes in concrete terms.
+5. Note any barriers, benefits, and lessons learned.
+6. Add a recommendation, set its status, assign a follow-up owner if needed, and add any review comments.
+7. Submit the assessment and file it with the other records for this initiative.
 
-* **Diversity and Inclusion Title** (`title`, text, required: false): This field is for the title of the diversity and inclusion initiative or project. Please enter a brief and descriptive title that summarizes the initiative.
-* **Introduction** (`introduction`, text, required: false): This field is for a brief introduction or background information about the diversity and inclusion initiative or project.
-* **Impact** (`impact`, text, required: false): Describe the impact or effect of the diversity and inclusion initiative on employees, teams, or departments within the organization.
-* **Initiative** (`initiative`, select multiple, required: false):
-	+ 1: Describe the initiative or project that was taken to promote diversity and inclusion.
-	+ 2: Describe the initiative or project that was taken to promote diversity and inclusion.
-	+ 3: Describe the initiative or project that was taken to promote diversity and inclusion.
-* **Goal** (`goal`, text, required: false): Describe the goal or objective of the diversity and inclusion initiative or project.
-* **Outcome** (`outcome`, select one, required: false):
-	+ positive: The initiative had a positive outcome or result.
-	+ negative: The initiative had a negative outcome or result.
-	+ neutral: The initiative had a neutral outcome or result.
-* **Effectiveness** (`effectiveness`, select one, required: false):
-	+ high: The initiative was highly effective in promoting diversity and inclusion.
-	+ low: The initiative was not very effective in promoting diversity and inclusion.
-	+ medium: The initiative was moderately effective in promoting diversity and inclusion.
-* **Recommendation** (`recommendation`, text, required: false): Provide any recommendations or suggestions for future diversity and inclusion initiatives or projects.
-* **Lessons Learned** (`lessons learned`, text, required: false): Describe any lessons or takeaways from the diversity and inclusion initiative or project.
-* **Barriers** (`barriers`, text, required: false): Describe any barriers or challenges that were faced during the diversity and inclusion initiative or project.
-* **Benefits** (`benefits`, text, required: false): Describe the benefits or advantages of the diversity and inclusion initiative or project.
-* **Action Items** (`action items`, text, required: false): Provide any action items or tasks that were completed during the diversity and inclusion initiative or project.
-* **Next Steps** (`next steps`, text, required: false): Describe any next steps or follow-up actions that were taken after the diversity and inclusion initiative or project.
-* **Implement** (`implement`, text, required: false): Describe how the diversity and inclusion initiative or project was implemented or executed.
-* **Status** (`status`, select one, required: false):
-	+ active: The initiative is currently active and ongoing.
-	+ completed: The initiative is completed or finished.
-	+ on hold: The initiative is paused or put on hold.
-* **Date** (`date`, date, required: false): Provide the date when the diversity and inclusion initiative or project was started or completed.
-* **Time** (`time`, time, required: false): Provide the time when the diversity and inclusion initiative or project was started or completed.
-* **Details** (`details`, text, required: false): Provide any additional details or information about the diversity and inclusion initiative or project.
-* **Reviewed By** (`reviewed by`, text, required: false): Enter the name or title of the person who reviewed or evaluated the diversity and inclusion initiative or project.
-* **Review Date** (`review date`, date, required: false): Enter the date when the diversity and inclusion initiative or project was reviewed or evaluated.
-* **Review Time** (`review time`, time, required: false): Enter the time when the diversity and inclusion initiative or project was reviewed or evaluated.
-* **Review Comments** (`review comments`, text, required: false): Enter any comments or feedback about the diversity and inclusion initiative or project.
-* **Owner** (`owner`, text, required: false): Enter the name or title of the person who owns or is responsible for the diversity and inclusion initiative or project.
-* **Status** (`status`, select one, required: false):
-	+ active: The initiative is currently active and ongoing.
-	+ completed: The initiative is completed or finished.
-	+ on hold: The initiative is paused or put on hold.
-* **Close Date** (`close date`, date, required: false): Enter the date when the diversity and inclusion initiative or project was closed or finished.
-* **Close Time** (`close time`, time, required: false): Enter the time when the diversity and inclusion initiative or project was closed or finished.
-* **Close Comments** (`close comments`, text, required: false): Enter any comments or feedback about the diversity and inclusion initiative or project.
+## Field Guide
 
-## Tips
+- **Initiative Name** (required): The name of the D&I initiative so this assessment can be matched to the right program.
+- **Initiative Owner** (optional): Who delivered the initiative, in case follow-up questions arise.
+- **Stated Goal** (required): The original objective; the effectiveness rating is meaningless without it.
+- **Target Audience** (optional): Who the initiative was meant to reach, which helps interpret the reach numbers.
+- **Approximate Number of People Reached** (optional): A rough participation estimate; an exact count is better when available.
+- **Assessment Date** (required): When this assessment was written.
+- **Assessed By** (required): Who is accountable for the assessment.
+- **Overall Impact** (required): Your judgment of the initiative's effect on the organization.
+- **Effectiveness Rating** (required): How well it met its stated goal, separate from overall impact.
+- **Observed Outcomes** (required): Concrete results with evidence, such as survey scores, participation data, or retention changes.
+- **Barriers Encountered** (optional): What limited reach or slowed progress, so future initiatives can plan around it.
+- **Benefits Observed** (optional): Positive effects that should be preserved or scaled.
+- **Lessons Learned** (optional): The takeaways an organization should keep after the initiative ends.
+- **Recommendation** (optional): Whether to continue, change, or stop the initiative, with reasons.
+- **Recommendation Status** (required): Whether the recommendation is being acted on.
+- **Follow-Up Owner** (optional): The person accountable for the recommendation if it is not the initiative owner.
+- **Review Comments** (optional): Context for other reviewers and decision-makers.
 
-* Please answer each question truthfully and provide as much detail as possible.
-* For select fields, choose the most suitable option from the provided choices.
-* For text fields, provide a brief but clear description of your answer.
-* For date and time fields, use the standard date and time format (e.g., YYYY-MM-DD, HH:MM:SS).
+## Before Publishing
+
+This is an internal assessment template, not a legally required EEO or civil-rights filing, and completing it does not demonstrate compliance with any anti-discrimination or reporting obligation. Do not present the impact and effectiveness ratings as statistically validated measures; they reflect a single assessor's judgment unless you add supporting data. Before publishing, decide who should be allowed to submit assessments and whether ratings should require a second reviewer, and customize the impact and effectiveness scales to match how your organization reports on D&I work. Keep completed assessments in a system with controlled access, since they may reference sensitive employee information.

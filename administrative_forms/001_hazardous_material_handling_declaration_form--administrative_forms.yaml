@@ -1,186 +1,156 @@
 inputSchema:
   type: object
   properties:
-    title: hazardous_material_handling_declaration_form
+    title: Hazardous Material Handling Declaration Form
     pages:
     - id: 1
-      name: declaration_form
-      label: Declaration Form
-      hint: null
-      type: text
+      name: declaration_header
+      label: Handling Declaration
+      hint: Declare one handling event per submission
+      type: note
       options: []
       required: false
     - id: 2
-      name: material_details
-      label: material_details
-      hint: null
+      name: material_name
+      label: Material Name
+      hint: Common and chemical name, e.g., Sulfuric Acid (H2SO4)
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: handling_protocols
-      label: handling_protocols
-      hint: null
+      name: safety_data_sheet_reference
+      label: Safety Data Sheet Reference
+      hint: SDS number or version you are following
       type: text
       options: []
       required: false
     - id: 4
       name: employee_name
       label: Employee Name
-      hint: null
+      hint: Full name of the person handling the material
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: employee_position
-      label: Employee Position
-      hint: null
+      label: Job Title
+      hint: Your role, e.g., Lab Technician or Warehouse Operator
       type: text
       options: []
       required: false
     - id: 6
-      name: company_address
-      label: Company Address
-      hint: null
+      name: handling_location
+      label: Handling Location
+      hint: Building, room, or site where handling occurs
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Number where you can be reached during handling
       type: text
       options: []
       required: false
     - id: 8
       name: contact_email
       label: Contact Email
-      hint: null
-      type: text
+      hint: Work email for follow-up questions
+      type: email
       options: []
       required: false
     - id: 9
       name: material_type
       label: Material Type
-      hint: null
+      hint: Select all categories that apply
       type: select_multiple
       options:
-      - Type 1
-      - Type 2
-      - Type 3
+      - Flammable
+      - Corrosive
+      - Toxic
+      - Oxidizer
+      - Compressed Gas
+      - Radioactive
+      - Biohazard
+      - Other
       required: true
     - id: 10
       name: material_quantity
-      label: Material Quantity
-      hint: null
-      type: number
+      label: Quantity
+      hint: Amount with unit, e.g., 5 liters or 20 kg
+      type: text
       options: []
       required: true
     - id: 11
       name: handling_date
       label: Handling Date
-      hint: null
+      hint: Planned or actual date of handling
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
       name: handling_time
       label: Handling Time
-      hint: null
+      hint: Start time of the handling activity
       type: time
       options: []
       required: false
     - id: 13
-      name: handling_status
-      label: Handling Status
-      hint: null
-      type: select_one
+      name: ppe_used
+      label: Personal Protective Equipment Used
+      hint: Select all PPE you will use
+      type: select_multiple
       options:
-      - Active
-      - Inactive
-      - Pending
+      - Safety glasses or goggles
+      - Face shield
+      - Chemical-resistant gloves
+      - Lab coat or coveralls
+      - Respirator
+      - Spill kit on hand
       required: true
     - id: 14
+      name: handling_status
+      label: Handling Status
+      hint: Current status of this declaration
+      type: select_one
+      options:
+      - Planned — awaiting approval
+      - In progress
+      - Completed
+      - Cancelled
+      required: true
+    - id: 15
       name: employee_signature
-      label: Employee Signature
-      hint: null
+      label: Handler Signature
+      hint: Type your full legal name to attest the information is accurate
       type: text
       options: []
       required: true
-    - id: 15
+    - id: 16
       name: date_submitted
       label: Date Submitted
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 16
-      name: date_reviewed
-      label: Date Reviewed
-      hint: null
+      hint: Date you are signing this declaration
       type: date
       options: []
       required: true
     - id: 17
-      name: signature_of_approving_officer
-      label: Signature of Approving Officer
-      hint: null
+      name: supervisor_name
+      label: Supervisor or Approving Officer Name
+      hint: Person reviewing and approving this handling event
       type: text
       options: []
       required: false
     - id: 18
-      name: title_of_authorizing_officer
-      label: Title of Authorizing Officer
-      hint: null
+      name: supervisor_signature
+      label: Supervisor Signature
+      hint: Supervisor types their name to approve — leave blank if not yet approved
       type: text
       options: []
       required: false
     - id: 19
-      name: name_of_authorizing_officer
-      label: Name of Authorizing Officer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: name_of_authorizing_officer_signature
-      label: Name of Authorizing Officer Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: date_approved
-      label: Date Approved
-      hint: null
+      name: approval_date
+      label: Approval Date
+      hint: Date the supervisor approved or will approve
       type: date
-      options: []
-      required: false
-    - id: 22
-      name: time_approved
-      label: Time Approved
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: approved_by
-      label: Approved By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: approved_title
-      label: Approved Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: approved_signature
-      label: Approved Signature
-      hint: null
-      type: text
       options: []
       required: false

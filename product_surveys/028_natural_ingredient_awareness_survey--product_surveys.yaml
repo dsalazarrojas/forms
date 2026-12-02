@@ -1,202 +1,168 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: naturalIngredientAwarenessSurvey
+    title: Natural Ingredient Awareness Survey
     pages:
     - id: 1
-      name: productsurvey
-      label: Product Survey
-      hint: null
-      type: text
+      name: survey_heading
+      label: Natural Ingredient Awareness
+      hint: This short survey asks how you think about natural ingredients in
+        the products you buy. There are no right or wrong answers.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: naturalingredients
-      label: Natural Ingredients
-      hint: null
-      type: text
-      options: []
+      name: age_group
+      label: Age Group
+      hint: Which age range do you fall into?
+      type: select_one
+      options:
+      - Under 18
+      - 18 to 24
+      - 25 to 34
+      - 35 to 44
+      - 45 to 54
+      - 55 to 64
+      - 65 or older
       required: true
     - id: 3
-      name: awarenessscore
-      label: Awareness Score
-      hint: null
-      type: text
-      options: []
+      name: shopping_frequency
+      label: How Often Do You Buy Natural Products
+      hint: How often do you buy products marketed as containing natural ingredients?
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
+      - Never
       required: true
     - id: 4
-      name: perceivedimportance
-      label: Perceived Importance
-      hint: null
-      type: text
-      options: []
+      name: ingredient_awareness
+      label: Ingredient Awareness
+      hint: Before this survey, how aware were you of the ingredients in the
+        products you buy?
+      type: select_one
+      options:
+      - Very aware
+      - Somewhat aware
+      - Slightly aware
+      - Not at all aware
       required: true
     - id: 5
-      name: productlabeling
-      label: Product Labeling
-      hint: null
-      type: text
-      options: []
+      name: importance_natural
+      label: Importance of Natural Ingredients
+      hint: How important is it that the products you buy contain natural ingredients?
+      type: select_one
+      options:
+      - Not at all important
+      - Slightly important
+      - Moderately important
+      - Very important
+      - Extremely important
       required: true
     - id: 6
-      name: perceivedrisks
-      label: Perceived Risks
-      hint: null
-      type: text
-      options: []
+      name: label_reading
+      label: How Often You Read Ingredient Labels
+      hint: How often do you read the ingredient list before buying a product?
+      type: select_one
+      options:
+      - Always
+      - Most of the time
+      - Sometimes
+      - Rarely
+      - Never
       required: true
     - id: 7
-      name: labelclaims
-      label: Label Claims
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: perceivedsustainability
-      label: Perceived Sustainability
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: perceivedvalue
-      label: Perceived Value
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: perceivedeffectiveness
-      label: Perceived Effectiveness
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: perceivedcost
-      label: Perceived Cost
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: perceivedsafety
-      label: Perceived Safety
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: perceivedquality
-      label: Perceived Quality
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: perceivedhealth
-      label: Perceived Health
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: perceivedenvironmentalimpact
-      label: Perceived Environmental Impact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: perceivedsocialimpact
-      label: Perceived Social Impact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: perceivedanimalwelfare
-      label: Perceived Animal Welfare
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: perceivedeconomicimpact
-      label: Perceived Economic Impact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: labelclaimsimpact
-      label: Label Claims Impact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: perceivedimpact
-      label: Perceived Impact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: perceivedcertification
-      label: Perceived Certification
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: perceivedcertificationlevel
-      label: Perceived Certification Level
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: perceivedcertifiedclaims
-      label: Perceived Certified Claims
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: perceivedcertification
-      label: Perceived Certification
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: perceivedcertificationlevel
-      label: Perceived Certification Level
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 26
-      name: naturalingredientawarenesssurvey
-      label: Natural Ingredient Awareness Survey
-      hint: null
+      name: reasons_natural
+      label: Reasons for Choosing Natural Ingredients
+      hint: What draws you to products with natural ingredients? Select all that apply.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      - Better for my health
+      - Better for the environment
+      - Fewer synthetic chemicals
+      - Perceived higher quality
+      - Recommended by others
+      - Other
+      required: false
+    - id: 8
+      name: trust_claims
+      label: Trust in Natural Claims
+      hint: How much do you trust claims such as all natural on product labels?
+      type: select_one
+      options:
+      - Completely
+      - Mostly
+      - Somewhat
+      - Not much
+      - Not at all
+      required: true
+    - id: 9
+      name: certifications_looked_for
+      label: Certifications You Look For
+      hint: Which certifications, if any, do you look for on a label? Select all that apply.
+      type: select_multiple
+      options:
+      - USDA Organic
+      - Non-GMO
+      - Cruelty-Free
+      - Fair Trade
+      - None of these
+      - Not sure what these mean
+      required: false
+    - id: 10
+      name: willingness_pay
+      label: Willingness to Pay More
+      hint: Would you pay more for a product made with natural ingredients?
+      type: select_one
+      options:
+      - Yes, even if noticeably more
+      - Yes, but only a little more
+      - 'No'
+      - Not sure
+      required: true
+    - id: 11
+      name: effectiveness_rating
+      label: Effectiveness vs. Conventional Products
+      hint: Do products with natural ingredients work as well as conventional ones?
+      type: select_one
+      options:
+      - Better
+      - About the same
+      - Worse
+      - Not sure
+      required: true
+    - id: 12
+      name: safety_rating
+      label: Belief About Natural vs. Synthetic Safety
+      hint: Do you believe natural ingredients are safer than synthetic ones?
+      type: select_one
+      options:
+      - Yes, definitely
+      - Probably
+      - Not sure
+      - Probably not
+      - 'No'
+      required: true
+    - id: 13
+      name: product_categories
+      label: Product Categories That Matter Most
+      hint: For which types of products does the use of natural ingredients
+        matter most to you? Select all that apply.
+      type: select_multiple
+      options:
+      - Skincare
+      - Haircare
+      - Personal care
+      - Food and drinks
+      - Cleaning products
+      - Supplements
+      required: false
+    - id: 14
+      name: feedback
+      label: Additional Feedback
+      hint: Anything else about how you choose products with natural ingredients?
+      type: text
+      options: []
       required: false

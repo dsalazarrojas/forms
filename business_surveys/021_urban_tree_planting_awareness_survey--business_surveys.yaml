@@ -1,187 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: urban_tree_planting_awareness_survey
+    title: Urban Tree Planting Awareness Survey
     pages:
     - id: 1
-      name: question_1
-      label: question_1
-      hint: null
+      name: neighborhood
+      label: Neighborhood or Suburb
+      hint: Where you live, so results can be mapped to planting locations.
       type: text
       options: []
       required: false
     - id: 2
-      name: question_2
-      label: question_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: question_3
-      label: question_3
-      hint: null
+      name: awareness_level
+      label: Awareness of Local Tree Planting Programs
+      hint: How much you have heard about tree planting efforts in your city.
       type: select_one
       options:
-      - Awareness
-      - Interest
-      - Barriers
-      required: false
-    - id: 4
-      name: question_4
-      label: question_4
-      hint: null
+      - Not Aware At All
+      - Slightly Aware
+      - Moderately Aware
+      - Very Aware
+      required: true
+    - id: 3
+      name: information_sources
+      label: Where You Heard About It
+      hint: Select every channel that brought urban greening to your attention.
       type: select_multiple
       options:
-      - Tree Planting
-      - Parks and Green Spaces
-      - Biodiversity
-      - Other
+      - City Council Website
+      - Social Media
+      - Community Events
+      - Local News
+      - Word of Mouth
+      - School or Workplace
+      required: false
+    - id: 4
+      name: tree_benefits_awareness
+      label: Tree Benefits You Are Familiar With
+      hint: Select every benefit of urban trees you were already aware of.
+      type: select_multiple
+      options:
+      - Shade and Cooling
+      - Air Quality Improvement
+      - Flood and Stormwater Reduction
+      - Wildlife Habitat
+      - Mental Wellbeing
+      - Increased Property Value
       required: false
     - id: 5
-      name: question_5
-      label: question_5
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: participation_interest
+      label: Interest in Joining a Planting Event
+      hint: Whether you would take part in a community planting day if invited.
+      type: select_one
+      options:
+      - Very Interested
+      - Somewhat Interested
+      - Not Interested
+      required: true
     - id: 6
-      name: question_6
-      label: question_6
-      hint: null
-      type: date
-      options: []
+      name: planting_barriers
+      label: What Stops You From Taking Part
+      hint: Select every barrier that applies; leave blank if nothing does.
+      type: select_multiple
+      options:
+      - Lack of Time
+      - Don't Know How to Get Involved
+      - No Planting Sites Near Me
+      - Physical Limitations
+      - Concern About Ongoing Maintenance
+      - Nothing Stops Me
       required: false
     - id: 7
-      name: question_7
-      label: question_7
-      hint: null
-      type: time
-      options: []
+      name: event_availability
+      label: Best Time for You to Volunteer
+      hint: When planting events would realistically fit your schedule.
+      type: select_one
+      options:
+      - Weekday Mornings
+      - Weekday Evenings
+      - Weekends
+      - My Schedule Is Flexible
       required: false
     - id: 8
-      name: question_8
-      label: question_8
-      hint: null
-      type: note
+      name: comments
+      label: Comments and Suggestions
+      hint: Ideas for species, locations, or how the program should reach more residents.
+      type: text
       options: []
       required: false
     - id: 9
-      name: question_9
-      label: question_9
-      hint: null
+      name: contact_email
+      label: Email Address
+      hint: Only if you want to hear about upcoming planting events.
       type: email
-      options: []
-      required: false
-    - id: 10
-      name: question_10
-      label: question_10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: question_11
-      label: question_11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: question_12
-      label: question_12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: question_13
-      label: question_13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: question_14
-      label: question_14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: question_15
-      label: question_15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: question_16
-      label: question_16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: question_17
-      label: question_17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: question_18
-      label: question_18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: question_19
-      label: question_19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: question_20
-      label: question_20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: question_21
-      label: question_21
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: question_22
-      label: question_22
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: question_23
-      label: question_23
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: question_24
-      label: question_24
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: question_25
-      label: question_25
-      hint: null
-      type: text
       options: []
       required: false

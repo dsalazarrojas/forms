@@ -1,43 +1,23 @@
-# <thinking>
-## Internal Reasoning Block
-This form was created to gather information from individuals about their data handling and protection practices within a specific group context. The form is used to collect general information about the group, data handling procedures, data protection policies, contact details, and any additional terms or conditions related to data use. This form is intended for internal use within the organization or group and is not meant to be shared publicly.
+# Group Data Privacy Agreement Form - Help Guide
 
-## data_privacy_agreement_for_groups - Help Guide
 ## Purpose
-The **data_privacy_agreement_for_groups** form is designed to collect information about your group's data handling and protection practices.
+This form is used by a group or organization to document how it will handle members' personal data. It is completed by an authorized representative and records what data is collected, why it is needed, how it is protected, and whether it is shared, creating a clear agreement before any group activity begins.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-1. Read through each section carefully and provide accurate information about your group's data handling and protection practices.
-2. Answer all the questions honestly and thoroughly.
-3. Review your responses before submitting the form.
+Enter the group name and the representative's name, email, and role, then describe the types of data collected and the specific purpose for using it. Outline your protection measures, select a sharing policy, and enter the agreement date and acknowledgement before submitting.
 
 ## Field-by-Field Explanation
-### General Information (page 1)
-* **General Information** (`general_info`, text, required: false): This section is used to gather basic information about your group. Please provide your group's name, address, and any other relevant details.
 
-### Data Handling (page 2)
-* **Data Handling** (`data_handling`, text, required: false): Describe your group's data handling procedures, including how you collect, store, and use data.
+* **Group or Organization Name** (`group_name`, text, required): Name of the group entering the agreement.
+* **Representative Full Name** (`representative_name`, text, required): Person signing for the group.
+* **Representative Email** (`representative_email`, email, required): Contact for privacy notices.
+* **Representative Role or Title** (`representative_role`, text, optional): Your role in the group.
+* **Types of Personal Data Collected** (`data_collected`, text, required): What personal data you collect.
+* **Purpose of Data Use** (`data_purpose`, text, required): Why you need it and how you will use it.
+* **Data Protection Measures** (`data_protection_measures`, text, optional): How you store and protect data.
+* **Data Sharing Policy** (`sharing_policy`, select_one, required): No sharing outside the group, Shared only with named service providers, or Shared with consent for each case.
+* **Agreement Date** (`agreement_date`, date, required): Date the agreement is signed.
+* **Agreement Acknowledgement** (`agreement_acknowledgement`, select_one, required): Confirm you agree on behalf of the group.
 
-### Data Protection (page 3)
-* **Data Protection** (`data_protection`, text, required: false): Explain your group's data protection policies, including how you ensure data security and confidentiality.
-
-### Contact Information (page 4)
-* **Contact Information** (`contact_info`, text, required: false): Provide contact details for your group, including names, titles, and contact methods.
-
-### Agreement Terms (page 5)
-* **Agreement Terms** (`agreement_terms`, text, required: false): List any additional terms or conditions related to data use within your group.
-
-### Review (page 6)
-* **Review** (`review`, text, required: false): Please review your responses to ensure accuracy and completeness.
-
-### Signature (page 7)
-* **Signature** (`signature`, text, required: false): This section is used for group member or representative signature, please sign to confirm your understanding and agreement with the form.
-
-### Review 2 (page 8)
-* **Review 2** (`review2`, text, required: false): Double-check your responses for accuracy and completeness before submitting the form.
-
-## Tips
-* Please be thorough and honest when completing this form.
-* Review each section carefully before moving on to the next.
-* If you have any questions or concerns, contact the form creators.
+## Before publishing
+This form documents an internal agreement about handling personal data; it does not by itself make the group compliant with any specific privacy law such as GDPR, CCPA, or FERPA, and it is not legal advice. Have the draft reviewed by someone familiar with the privacy rules that actually apply to your group and its members, and ensure any promises about storage, retention, or non-sharing match what you can operationally enforce. Limit collection to data you truly need, describe sharing accurately, and provide a contact method for members to ask questions or withdraw consent. Store signed agreements securely and retain them per your records policy.

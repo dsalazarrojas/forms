@@ -1,32 +1,31 @@
-# maintenance_communication_logging_consent_form - Help Guide
+# Maintenance Communication Logging Consent Form - Help Guide
 ## Purpose
-The maintenance_communication_logging_consent_form is used to capture informed consent for maintenance communication. This form is essential for maintaining accurate records and ensuring service quality.
+Residents use this form to give consent for maintenance communications to be logged and kept on record by the property team. It collects the resident's contact details, the types of communications they consent to, their preferred contact method, and whether phone calls may be recorded. The maintenance team uses the log to document scheduling, status updates, and emergency contact for each property.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter the title of the maintenance activity being logged.
-2. Select the Category of the maintenance activity from the options provided.
-3. Provide a brief Description of the maintenance activity.
-4. Enter a Description for the Category (if necessary).
-5. Enter your name as the Submitter of the form.
-6. Enter your email address as the Submitter's Email.
-7. Choose the Date and Time of the maintenance activity.
-8. Add any relevant Note about the activity.
-9. Click the Submit button to complete the form.
+1. Enter your name, the property address, and the contact details maintenance should use.
+2. Select whether you consent to communication logging and which types of communications may be logged.
+3. Choose your preferred contact method and whether phone calls may be recorded.
+4. Type your full legal name and enter today's date to confirm your consent.
+5. Add any comments about your preferences if needed.
 
 ## Field-by-Field Explanation
-* **Maintenance Communication Logging Consent Form** (`maintenance_communication_logging_consent_form_title`, text, required): Enter the title of the maintenance activity being logged.
-* **Category** (`maintenance_communication_logging_consent_form_category`, select_one, required): Select the Category of the maintenance activity from the options provided.
-* **Description** (`maintenance_communication_logging_consent_form_description`, text, required): Provide a brief Description of the maintenance activity.
-* **Category Description** (there is a duplicate field with the same label "Category Description", text, required): Enter a brief Description for the Category (Note: This field has the same label as the previous field, which might be a mistake in the schema. To avoid confusion, it's recommended to change the label of this field to something like "Subcategory Description").
-* **Submitter Name** (`maintenance_communication_logging_consent_form_submitter_name`, text, required): Enter your name as the Submitter of the form.
-* **Submitter Email** (`maintenance_communication_logging_consent_form_submitter_email`, email, required): Enter your email address as the Submitter's Email. This is required for record-keeping and service quality.
-* **Date** (`maintenance_communication_logging_consent_form_date`, date, required): Choose the Date of the maintenance activity.
-* **Time** (`maintenance_communication_logging_consent_form_time`, time, required): Choose the Time of the maintenance activity.
-* **Note** (`maintenance_communication_logging_consent_form_note`, note, required): Add any relevant Note about the activity.
-* **Submit** (there are two options: "Click to submit the form" and "Other", select_one, optional): Click the Submit button to complete and submit the form.
+* **Resident Name** (`resident_name`, text, required): Enter your full legal name.
+* **Property Address** (`property_address`, text, required): Enter the address and unit number of the property.
+* **Contact Email** (`contact_email`, email, required): Enter the email address where maintenance can reach you.
+* **Contact Phone** (`contact_phone`, text, required): Enter the phone number maintenance can use to reach you.
+* **Do You Consent to Communication Logging?** (`consent_to_log`, select one, required): Select whether you agree to maintenance logging communications about your property.
+* **What Communications May Be Logged?** (`communication_types`, select multiple, required): Select the types of maintenance communications you consent to being logged.
+* **Preferred Contact Method** (`preferred_method`, select one, required): Select how maintenance should contact you.
+* **Do You Consent to Call Recording?** (`recording_consent`, select one, required): Select whether you consent to phone calls being recorded and kept as part of the maintenance log.
+* **Signature** (`signature`, text, required): Type your full legal name to confirm your consent.
+* **Date Signed** (`date_signed`, date, required): Enter today's date.
+* **Additional Comments** (`comments`, text, optional): Add any notes about your consent preferences.
 
 ## Tips
-- Make sure to enter accurate and complete information in all fields to ensure proper record-keeping and service quality.
-- Use a standard format for dates and times to maintain consistency.
-- If there are any issues or concerns, use the "Other" option for the Submit field to provide further context.
+* Read the list of communication types carefully and select only the ones you are comfortable with.
+* Only consent to call recording if you understand and accept that your calls will be kept on record.
+* Keep a copy of the signed form so you know what you agreed to.
+
+## Before publishing
+Laws on recording conversations vary by jurisdiction, so check the rules that apply where your property is located before recording calls, and make sure this form matches what your team actually does. Tell residents what will be logged, how long the records are kept, and who can access them, and provide a way for them to withdraw or change consent later. Have legal counsel review the form before use; this template does not by itself make any logging or recording practice compliant.

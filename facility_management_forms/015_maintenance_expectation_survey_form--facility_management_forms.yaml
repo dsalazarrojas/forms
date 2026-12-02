@@ -5,146 +5,148 @@ inputSchema:
     pages:
     - id: 1
       name: form_header
-      label: Form Header
-      hint: null
+      label: Facility Name
+      hint: Enter the name of the facility or site where you work.
       type: text
       options: []
       required: false
     - id: 2
       name: introduction
-      label: Introduction
-      hint: null
+      label: Job Role
+      hint: What is your role at the facility, for example facilities manager or technician?
       type: text
       options: []
       required: false
     - id: 3
       name: name
-      label: name
-      hint: Name
+      label: Your Name
+      hint: Enter your name so the maintenance team can follow up if needed.
       type: text
       options: []
       required: false
     - id: 4
       name: email
       label: Email
-      hint: null
+      hint: We'll only use this to follow up on your survey responses if you choose to share it.
       type: email
       options: []
       required: false
     - id: 5
       name: contact_number
       label: Contact Number
-      hint: null
+      hint: A phone number where the maintenance team can reach you, if needed.
       type: text
       options: []
       required: false
     - id: 6
       name: department
       label: Department
-      hint: null
+      hint: Which department or team do you work with?
       type: text
       options: []
       required: false
     - id: 7
       name: question1
-      label: What is your name?
-      hint: null
-      type: text
+      label: How many work orders do you submit per week?
+      hint: Enter a rough weekly average.
+      type: number
       options: []
       required: false
     - id: 8
       name: question2
-      label: What is your department?
-      hint: null
-      type: text
+      label: How many work orders do you receive per week?
+      hint: Enter a rough weekly average.
+      type: number
       options: []
       required: false
     - id: 9
       name: question3
-      label: How many days in advance do you submit your work orders for?
-      hint: null
+      label: How many days in advance do you submit your work orders?
+      hint: Enter the typical number of days between submitting a request and the scheduled work.
       type: number
       options: []
       required: false
     - id: 10
       name: question4
       label: What time of day do you usually submit your work orders?
-      hint: null
+      hint: Select the time you most often submit a work order.
       type: time
       options: []
       required: false
     - id: 11
       name: question5
       label: How many days in advance do you receive your work orders?
-      hint: null
+      hint: Enter the typical number of days of notice you get.
       type: number
       options: []
       required: false
     - id: 12
       name: question6
       label: What time of day do you usually receive your work orders?
-      hint: null
+      hint: Select the time you most often receive a work order.
       type: time
       options: []
       required: false
     - id: 13
       name: question7
       label: How many hours do you spend on maintenance tasks per day?
-      hint: null
+      hint: Enter a rough daily average.
       type: number
       options: []
       required: false
     - id: 14
       name: question8
       label: How many maintenance staff do you usually work with in a day?
-      hint: null
+      hint: Enter the typical number of staff you coordinate with.
       type: number
       options: []
       required: false
     - id: 15
       name: question9
-      label: How many days in advance do you know when the maintenance work will be
-        completed?
-      hint: null
+      label: How many days in advance do you know when the maintenance work will be completed?
+      hint: Enter the typical amount of notice you get about completion dates.
       type: number
       options: []
       required: false
     - id: 16
       name: question10
-      label: What is the likelihood of the work being completed within the expected
-        time frame?
-      hint: null
-      type: number
-      options: []
+      label: How likely is the work to be completed within the expected time frame?
+      hint: Choose the option that best matches your experience.
+      type: select_one
+      options:
+      - Very likely
+      - Likely
+      - Neutral
+      - Unlikely
+      - Very unlikely
       required: false
     - id: 17
       name: question11
       label: Have you ever had issues or problems with the maintenance work completed?
-      hint: null
+      hint: Answer Yes or No based on your experience.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 18
       name: question12
-      label: How many times have you had issues or problems with the maintenance work
-        completed?
-      hint: null
+      label: How many times have you had issues or problems with the maintenance work completed?
+      hint: Enter a rough count over the past year.
       type: number
       options: []
       required: false
     - id: 19
       name: question13
       label: How many times do you have to call the maintenance team for help?
-      hint: null
+      hint: Enter a rough count over the past year.
       type: number
       options: []
       required: false
     - id: 20
       name: question14
       label: How would you rate your satisfaction with the maintenance work completed?
-      hint: null
+      hint: Pick the option that best reflects your overall satisfaction.
       type: select_one
       options:
       - Very satisfied
@@ -156,7 +158,14 @@ inputSchema:
     - id: 21
       name: question15
       label: What would you suggest we do to improve the maintenance work completed?
-      hint: null
+      hint: Share any specific suggestions for improving the maintenance process.
       type: text
+      options: []
+      required: false
+    - id: 22
+      name: submit
+      label: Submit survey
+      hint: Review your answers, then press submit to send your responses.
+      type: submit
       options: []
       required: false

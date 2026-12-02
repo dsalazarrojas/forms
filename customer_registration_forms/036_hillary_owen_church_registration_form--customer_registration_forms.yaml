@@ -1,73 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: hillary_owen_church_registration_form
+    title: Church Event And Meal Reservation
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Name of the person attending, so we can check you in at the welcome table.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: meal_reservation
-      label: Meal Reservation
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send your registration confirmation and any event updates here.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Only used if we need to reach you quickly about a schedule change.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: number_attending
+      label: Number Attending
+      hint: How many people are in your party, including yourself.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
+      name: meal_reservation
+      label: Meal Reservation
+      hint: Should we count your party for the shared meal after the service?
+      type: select_one
+      options:
+      - Yes, include meals for my party
+      - No meals needed
       required: false
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: dietary_needs
+      label: Dietary Needs
+      hint: Allergies or restrictions the kitchen should know about. Leave blank if none.
+      type: text
       options: []
       required: false
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: event_date
+      label: Event Date Attending
+      hint: If the event runs on more than one day, choose the day your party will attend.
+      type: date
       options: []
       required: false
     - id: 8
-      name: reservation_status
-      label: Reservation Status
-      hint: null
-      type: select_one
-      options:
-      - Available
-      - Not Available
-      - Cancelled
+      name: service_time
+      label: Preferred Service Time
+      hint: If more than one service time is offered that day, tell us which one you plan to join.
+      type: time
+      options: []
       required: false
     - id: 9
-      name: user_info_2
-      label: User Info 2
-      hint: null
+      name: reservation_status
+      label: Attendance Plan
+      hint: Let us know how you are taking part so we can plan seating and streaming.
+      type: select_one
+      options:
+      - Attending in person
+      - Attending online
+      - Unable to attend
+      required: false
+    - id: 10
+      name: special_requests
+      label: Questions Or Special Requests
+      hint: Accessibility accommodations, seating needs, or anything else the hospitality team should prepare.
       type: text
+      options: []
+      required: false
+    - id: 11
+      name: note
+      label: What Happens Next
+      hint: Our hospitality team reviews registrations and sends a confirmation email within a few days of sign-up.
+      type: note
       options: []
       required: false

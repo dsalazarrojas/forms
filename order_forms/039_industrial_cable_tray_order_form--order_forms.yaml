@@ -4,111 +4,109 @@ inputSchema:
     title: Industrial Cable Tray Order Form
     pages:
     - id: 1
-      name: order_form
-      label: Order Form
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: The business placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: cable_tray_details
-      label: Cable Tray Details
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: The person we should talk to about this order and quote.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
+      name: email
+      label: Business Email
+      hint: We'll send the quote, order confirmation, and tracking to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: material_type
-      label: Material Type
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional — a direct line in case we need to confirm specifications.
       type: text
       options: []
       required: false
     - id: 5
-      name: cable_size
-      label: Cable Size
-      hint: null
-      type: text
+      name: section_tray
+      label: Cable Tray Specifications
+      hint: Describe the cable tray sections you need.
+      type: note
       options: []
       required: false
     - id: 6
-      name: cable_color
-      label: Cable Color
-      hint: null
-      type: select_one
-      options:
-      - Red
-      - Blue
-      - Green
-      - Yellow
-      required: false
-    - id: 7
-      name: cable_length
-      label: Cable Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: cable_gauge
-      label: Cable Gauge
-      hint: null
+      name: cable_tray_type
+      label: Cable Tray Type
+      hint: "Choose or describe the tray style you need; for example: ladder tray, trough tray, or wire mesh tray."
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: tray_width
+      label: Tray Width
+      hint: Standard tray width in inches; for example 6, 12, or 18 inches.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: tray_length
+      label: Total Length Needed
+      hint: Total length of tray run in feet, so we can plan how many sections to supply.
+      type: number
+      options: []
+      required: true
     - id: 9
-      name: cable_type
-      label: Cable Type
-      hint: null
-      type: select_multiple
-      options:
-      - Aluminum
-      - Copper
-      - Copper-clad
-      required: false
+      name: quantity
+      label: Number of Sections
+      hint: How many individual tray sections you want in this order.
+      type: number
+      options: []
+      required: true
     - id: 10
+      name: material_type
+      label: Material Type
+      hint: Galvanized steel, aluminum, or stainless steel for the tray sections.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: surface_finish
+      label: Surface Finish
+      hint: Select the coating you need; this can affect price and corrosion protection.
+      type: select_one
+      options:
+      - Hot-Dip Galvanized
+      - Pre-Galvanized
+      - Powder-Coated
+      - Other
+      required: true
+    - id: 12
       name: application
-      label: Application
-      hint: null
+      label: Intended Application
+      hint: Choose where the cable trays will be installed; select all that apply.
       type: select_multiple
       options:
       - Manufacturing
       - Construction
       - Electrical
-      - Plumbing
-      required: false
-    - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      - Data Center
+      - Utilities
+      required: true
     - id: 13
-      name: phone
-      label: Phone
-      hint: null
+      name: delivery_address
+      label: Delivery Address
+      hint: Full street address, city, state, and ZIP code for shipping the trays.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: submit_button
-      label: Submit
-      hint: null
+      name: order_notes
+      label: Order Notes
+      hint: Anything that may affect the quote, such as a delivery deadline or technical requirements.
       type: text
       options: []
       required: false

@@ -1,46 +1,49 @@
-# truthfulness_consent_form - Help Guide
+# Truthfulness Consent Form
 
 ## Purpose
-This truthfulness consent form is designed to obtain a statement from an individual regarding the accuracy and completeness of the information they provide. It is a critical component in various legal and administrative processes where trustworthiness of information is essential.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+This form records an individual's declaration that the information they have provided to an organization — for example, in a report, application, or set of records — is true, accurate, and complete to the best of their knowledge. It is intended for use in administrative, investigative, or other processes where the accuracy of supplied information matters. The form collects the individual's identity and contact details, a description of what the statement applies to, their written declaration, and a dated signature.
 
-* Ensure you have all the required information before starting.
-* Fill in the truthfulness statement in the "truthfulness_statement" field.
-* Provide details about the report in the "report_details" field (optional).
-* Enter the date of the truthfulness statement in the "truthfulness_date" field.
-* Specify the time of the truthfulness statement in the "truthfulness_time" field.
-* Enter your email address in the "truthfulness_email" field.
-* Provide your phone number in the "truthfulness_phone" field.
-* Enter a statement confirming you have read and agreed to the terms in the "truthfulness_consent_statement" field.
-* If you have any additional comments, provide them in the "truthfulness_additional_comments" field (optional).
-* Select "Yes" if you have agreed to the terms, otherwise select "No" in the "truthfulness_agreed_to_terms" field.
-* If you have any other conditions or terms that apply, provide them in the "truthfulness_agreed_to_terms_other" field (optional).
-* Sign your name in the "truthfulness_signature" field.
-* Enter your date of birth in the "truthfulness_dob" field.
-* Enter your address in the "truthfulness_address" field (optional).
-* Specify your city in the "truthfulness_city" field.
-* Enter your state or province in the "truthfulness_state" field.
-* Enter your zip code in the "truthfulness_zip" field.
-* Enter your country of residence in the "truthfulness_country" field.
+## How to Complete the Form
 
-## Field-by-Field Explanation
+Complete the fields in the order shown. Fields marked with an asterisk are required. Before signing, make sure the information you previously supplied is, to the best of your knowledge, true and complete — this form documents that you are standing behind it.
 
-* **Truthfulness Statement (text)**: A statement declaring the accuracy and completeness of the information provided.
-* **Report Details (text)**: Optional field for providing more context about the report.
-* **Truthfulness Date (date)**: The date of the truthfulness statement, in the format MM/DD/YYYY.
-* **Truthfulness Time (time)**: The time of the truthfulness statement, in the format 12:00 PM.
-* **Truthfulness Email (text)**: The email address of the individual providing the truthfulness statement.
-* **Truthfulness Phone (text)**: The phone number of the individual providing the truthfulness statement.
-* **Truthfulness Consent Statement (text)**: A statement declaring that you have read and agreed to the terms.
-* **Truthfulness Additional Comments (text)**: Optional field for providing additional comments or context.
-* **Truthfulness Agreed to Terms (select_one)**: Select "Yes" if you have agreed to the terms, otherwise select "No".
-* **Truthfulness Agreed to Terms Other (text)**: Optional field for providing other conditions or terms that apply.
-* **Truthfulness Signature (text)**: The individual's signature.
-* **Truthfulness Date of Birth (text)**: The date of birth of the individual.
-* **Truthfulness Address (text)**: The address of the individual (optional).
-* **Truthfulness City (text)**: The city of the individual's residence.
-* **Truthfulness State (text)**: The state or province of the individual's residence.
-* **Truthfulness Zip (text)**: The zip code of the individual's residence.
-* **Truthfulness Country (text)**: The country of the individual's residence.
+### Full Legal Name
+Required. Enter the name you would use on an official document.
+
+### Date of Birth
+Required. Select your date of birth.
+
+### Email
+Required. Enter your current email address so the organization can contact you about this statement.
+
+### Phone
+Optional. Add a phone number only if you are comfortable being reached by phone.
+
+### Street Address, City, State or Province, ZIP or Postal Code, Country
+Required. Enter your current residential address. These details identify you and, in some jurisdictions, may be required for the statement to be processed.
+
+### What Does This Statement Apply To?
+Required. Name the report, application, or document this statement covers (for example, "Employment application, reference number 1042, submitted March 3"). This links the declaration to the right records.
+
+### Statement of Truthfulness
+Required. Type the declaration in your own words, or copy the suggested wording: that the information you have provided is true, accurate, and complete to the best of your knowledge.
+
+### Additional Comments
+Optional. Add anything else relevant to this statement, such as corrections or clarifications you want on the record.
+
+### Consent Acknowledgment
+Required. Confirm that you have read this statement, understand its meaning, and are signing it voluntarily. If you select "No," the form cannot be processed.
+
+### Signature (Type Full Name)
+Required. Type your full name as your signature. A typed name records your intent but is not the same as a hand-written signature.
+
+### Date Signed
+Required. Enter today's date.
+
+## Before Publishing
+
+- This form is a template, not legal advice, and the author is not your attorney. Have the form and its surrounding process reviewed by counsel before using it in a real matter.
+- A typed name in this form is a statement of intent, not a legal signature. If the underlying process requires a hand-written or notarized signature, or a witness, add those steps outside this form.
+- Completing this form does not, by itself, make any underlying information legally sufficient, admissible, or true — it only records the individual's declaration. Do not describe the form as creating a legal certification.
+- The form collects sensitive personal data (date of birth, address). Confirm your organization's data retention and access rules, and verify who is permitted to see completed statements before making the form available.

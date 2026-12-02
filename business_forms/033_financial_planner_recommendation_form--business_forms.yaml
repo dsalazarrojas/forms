@@ -1,228 +1,153 @@
 inputSchema:
   type: object
   properties:
-    title: financial_planner_recommendation_form
+    title: Financial Planner Recommendation Request Form
     pages:
     - id: 1
-      name: client_info
-      label: client_info
-      hint: null
+      name: client_name
+      label: Full Name
+      hint: Enter your full name as you would like it to appear on recommendations.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: client_name
-      label: client_name
-      hint: null
-      type: text
+      name: client_email
+      label: Email Address
+      hint: Enter the email where recommendations should be sent.
+      type: email
       options: []
       required: true
     - id: 3
-      name: birthdate
-      label: birth_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: income
-      label: income
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: employment_status
-      label: employment_status
-      hint: null
-      type: select_one
-      options:
-      - employed
-      - self employed
-      - unemployed
-      - retired
-      required: false
-    - id: 6
-      name: income_source
-      label: income_source
-      hint: null
-      type: select_multiple
-      options:
-      - business
-      - investments
-      - other
-      required: false
-    - id: 7
-      name: risk_tolerance
-      label: risk_tolerance
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: investment_assets
-      label: investment_assets
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 9
-      name: risk_awareness
-      label: risk_awareness
-      hint: null
-      type: select_multiple
-      options:
-      - medium
-      - high
-      - medium high
-      - high high
-      required: true
-    - id: 10
-      name: financial_goals
-      label: financial_goals
-      hint: null
-      type: select_multiple
-      options:
-      - short term
-      - long term
-      - medium term
-      required: true
-    - id: 11
-      name: investment_expertise
-      label: investment_expertise
-      hint: null
-      type: select_multiple
-      options:
-      - beginner
-      - intermediate
-      - advanced
-      required: true
-    - id: 12
-      name: investment_frequency
-      label: investment_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - infrequent
-      - occasional
-      - frequent
-      - very frequent
-      required: false
-    - id: 13
-      name: financial_planner
-      label: financial_planner
-      hint: null
-      type: select_one
-      options:
-      - financial advisor
-      - financial planner
-      - planner advisor
-      required: false
-    - id: 14
-      name: contact_method
-      label: contact_method
-      hint: null
-      type: select_one
-      options:
-      - phone
-      - email
-      - mail
-      required: false
-    - id: 15
-      name: contact_preferences
-      label: contact_preferences
-      hint: null
-      type: select_multiple
-      options:
-      - morning
-      - afternoon
-      - evening
-      required: false
-    - id: 16
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: phone
-      label: phone
-      hint: null
+      name: client_phone
+      label: Phone Number
+      hint: Enter a phone number for follow-up questions about your goals. Leave blank if email is preferred.
       type: text
       options: []
       required: false
-    - id: 18
-      name: investment_assets_value
-      label: investment_assets_value
-      hint: null
-      type: number
+    - id: 4
+      name: birth_date
+      label: Birth Date
+      hint: Enter your date of birth for age-related planning context. Optional.
+      type: date
       options: []
       required: false
-    - id: 19
-      name: financial_institute
-      label: financial_institute
-      hint: null
+    - id: 5
+      name: employment_status
+      label: Employment Status
+      hint: Choose the option that best describes your current work situation.
+      type: select_one
+      options:
+      - Employed
+      - Self-Employed
+      - Unemployed
+      - Retired
+      - Student
+      required: true
+    - id: 6
+      name: annual_income_range
+      label: Annual Income Range
+      hint: Select the range that reflects your household income before tax. This helps tailor planning assumptions.
+      type: select_one
+      options:
+      - Under $50,000
+      - $50,000 - $100,000
+      - $100,000 - $250,000
+      - Over $250,000
+      - Prefer not to say
+      required: false
+    - id: 7
+      name: investment_assets_range
+      label: Investable Assets Range
+      hint: Choose the range for assets you could consider for planning, excluding your primary home.
+      type: select_one
+      options:
+      - Under $25,000
+      - $25,000 - $100,000
+      - $100,000 - $500,000
+      - Over $500,000
+      - Prefer not to say
+      required: false
+    - id: 8
+      name: risk_tolerance
+      label: Risk Tolerance
+      hint: Choose how you generally feel about investment risk.
+      type: select_one
+      options:
+      - Conservative
+      - Moderately Conservative
+      - Moderate
+      - Moderately Aggressive
+      - Aggressive
+      required: true
+    - id: 9
+      name: investment_time_horizon
+      label: Investment Time Horizon
+      hint: Select how long you plan to keep this money invested before needing it.
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1-3 years
+      - 3-10 years
+      - More than 10 years
+      required: true
+    - id: 10
+      name: financial_goals
+      label: Primary Financial Goals
+      hint: Choose the goals you most want help with. Select all that apply.
       type: select_multiple
       options:
-      - fidelity
-      - charles schwab
-      - t d apex
-      required: false
-    - id: 20
-      name: investment_investor_type
-      label: investment_investor_type
-      hint: null
-      type: select_one
-      options:
-      - individual
-      - joint
-      - trust
-      required: false
-    - id: 21
-      name: investment_investor_status
-      label: investment_investor_status
-      hint: null
-      type: select_one
-      options:
-      - active
-      - inactive
-      required: false
-    - id: 22
-      name: account_type
-      label: account_type
-      hint: null
-      type: select_one
-      options:
-      - individual
-      - joint
-      - trust
+      - Retirement Planning
+      - Debt Reduction
+      - Saving for a Major Purchase
+      - Education Funding
+      - Wealth Growth
+      - Tax Planning
       required: true
-    - id: 23
-      name: account_status
-      label: account_status
-      hint: null
+    - id: 11
+      name: investment_experience
+      label: Investment Experience
+      hint: Pick the level that best describes your past investing experience.
       type: select_one
       options:
-      - active
-      - inactive
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
+    - id: 12
+      name: preferred_planner_type
+      label: Preferred Planner Type
+      hint: Choose whether you prefer an independent planner, an advisor at a large firm, or no preference.
+      type: select_one
+      options:
+      - Independent Financial Planner
+      - Advisor at a Large Firm
+      - No Preference
       required: false
-    - id: 24
-      name: account_investor
-      label: account_investor
-      hint: null
+    - id: 13
+      name: contact_method
+      label: Preferred Contact Method
+      hint: Choose how you would like a planner to reach you.
       type: select_one
       options:
-      - individual
-      - joint
-      - trust
+      - Email
+      - Phone
+      - Either
+      required: true
+    - id: 14
+      name: best_contact_time
+      label: Best Time to Contact
+      hint: Select when you are generally available for a call or meeting.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - No Preference
       required: false
-    - id: 25
-      name: account_investor_type
-      label: account_investor_type
-      hint: null
-      type: select_one
-      options:
-      - active
-      - inactive
+    - id: 15
+      name: additional_context
+      label: Additional Context
+      hint: Share anything else about your situation, such as family considerations or upcoming life events, that would help a planner recommend wisely. Leave blank if none.
+      type: text
+      options: []
       required: false

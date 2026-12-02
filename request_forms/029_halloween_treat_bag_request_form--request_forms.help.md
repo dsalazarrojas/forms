@@ -1,61 +1,45 @@
 # Halloween Treat Bag Request Form - Help Guide
 ## Purpose
-The Halloween Treat Bag Request Form is a form used to collect information from users who are interested in participating in the Halloween Treat Bag program. The form is used to gather details about the users, their preferences, and any special requests they may have.
+The Halloween Treat Bag Request Form lets families in our community request prepackaged treat bags for Halloween night. Families use it to share their contact details and delivery address, say how many bags they need, and note treat preferences or allergies. Program coordinators use the responses to plan bag quantities, arrange delivery or pickup, and confirm pickup times before October 31.
 
 ## How To Complete This Form
-1. Fill out the form with the required fields, marked with an asterisk (*) symbol.
-2. Enter your information accurately and thoroughly.
-3. Make sure to select the correct options for the assigned user and contact relationship.
-4. If you have any special requests or additional comments, use the text fields provided.
+1. Enter your contact and delivery information so we know where to bring the bags.
+2. Tell us how many treat bags you need and how many children are in the household.
+3. Select any treat preferences and list allergies so we can prepare appropriate bags.
+4. Add special requests or comments, then submit.
 
 ## Field-by-Field Explanation
-### User Info
-* **User Info** (`text`, not required): Enter your name and any other relevant personal details.
-### Date
-* **Date** (`date`, not required): Enter your birthdate or the date you would like to receive a treat bag.
-### Address
-* **Address** (`text`, not required): Enter your address to receive the treat bag.
-### Phone
-* **Phone** (`text`, not required): Enter your phone number for contact purposes.
-### Email
-* **Email** (`email`, not required): Enter your email address for contact purposes.
-### Trick or Treat Time
-* **Trick or Treat Time** (`time`, not required): Enter the time you would like to receive a treat bag.
-### Number of Treats
-* **Number of Treats** (`number`, not required): Enter the number of treats you would like to receive.
-### Notes
-* **Notes** (`text`, not required): Enter any additional comments or preferences.
-### Assigned User
-* **Assigned User** (`select_one`, required): Select the user who will be responsible for delivering the treat bag.
-### Comments
-* **Comments** (`select_multiple`, not required): Select any additional comments or preferences.
-### Date of Birth
-* **Date of Birth** (`date`, not required): Enter your date of birth for age verification.
-### Age
-* **Age** (`number`, not required): Enter your age for age verification.
-### Street
-* **Street** (`text`, not required): Enter the street where you would like to receive the treat bag.
+### Full Name
+* **Full Name** (`text`, required): Enter the name of the person requesting the treat bags.
+### Email Address
+* **Email Address** (`email`, required): We will send a confirmation and pickup or delivery instructions to this address.
+### Phone Number
+* **Phone Number** (`text`, optional): Use this number if we need to reach you about your request.
+### Street Address
+* **Street Address** (`text`, required): Enter the street address where the treat bags should be delivered.
 ### City
-* **City** (`text`, not required): Enter the city where you would like to receive the treat bag.
+* **City** (`text`, required): Enter the delivery city.
 ### State
-* **State** (`text`, not required): Enter the state where you would like to receive the treat bag.
-### Zip Code
-* **Zip Code** (`text`, not required): Enter the zip code where you would like to receive the treat bag.
-### Number of Family Members
-* **Number of Family Members** (`number`, not required): Enter the number of family members participating.
-### Number of Children
-* **Number of Children** (`number`, not required): Enter the number of children participating.
-### Additional Comments
-* **Additional Comments** (`text`, not required): Enter any additional comments or preferences.
+* **State** (`text`, required): Enter the two-letter state abbreviation, for example CA or TX.
+### ZIP Code
+* **ZIP Code** (`text`, required): Enter the five-digit delivery ZIP code.
+### Preferred Pickup Time
+* **Preferred Pickup Time** (`time`, optional): Pick a window on Halloween evening when someone will be home to receive the bags.
+### Number of Treat Bags
+* **Number of Treat Bags** (`number`, required): Enter how many bags you need.
+### Number of Children in the Household
+* **Number of Children in the Household** (`number`, optional): Tell us how many children will be trick-or-treating so we can plan portions.
+### Treat Preferences
+* **Treat Preferences** (`select_multiple`, optional): Select any preferences, such as candy only, chocolate, nut-free treats, or non-food items.
+### Dietary Allergies
+* **Dietary Allergies** (`text`, optional): List any allergies so we can keep those items out of your bags.
 ### Special Requests
-* **Special Requests** (`text`, not required): Enter any special requests.
-### Emergency Contact
-* **Emergency Contact** (`text`, not required): Enter an emergency contact person's name and phone number.
-### Contact Relationship
-* **Contact Relationship** (`select_one`, required): Select the relationship of the emergency contact.
-### Number of Adults
-* **Number of Adults** (`number`, not required): Enter the number of adults participating.
-### Number of Children
-* **Number of Children** (`number`, not required): Enter the number of children participating.
-### Comments
-* **Comments** (`text`, not required): Enter any additional comments or preferences.
+* **Special Requests** (`text`, optional): Note anything else, such as an alternate pickup arrangement.
+### Additional Comments
+* **Additional Comments** (`text`, optional): Use this space for anything else you would like to share.
+
+## Before Publishing
+- Confirm who is eligible for the program, such as a neighborhood boundary or a household limit, before you promote the form.
+- Reassure families that allergy information is used only to prepare their bags and is not shared outside the program.
+- Set a request deadline before October 31 so coordinators have time to order bags and schedule delivery.
+- Decide whether you will offer pickup or delivery, and make sure the contact fields on the form match how families will hear from you.

@@ -4,132 +4,120 @@ inputSchema:
     title: Marketing Material Printing Request Form
     pages:
     - id: 1
-      name: form_data
-      label: Marketing Material Printing Request
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your name so the print team knows who to contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_specs
-      label: Print Specs
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter your email for updates on the print job.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: quantities
-      label: Quantities
-      hint: Enter quantities
-      type: number
+      name: phone
+      label: Phone Number
+      hint: Optional — enter a phone number if you prefer to be contacted by phone.
+      type: text
       options: []
       required: false
     - id: 4
-      name: deadline
-      label: Deadline
-      hint: Enter deadline
-      type: date
+      name: material_name
+      label: Material Name
+      hint: Which marketing material are you ordering, for example a brochure, flyer, or banner?
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: artwork_upload
-      label: Artwork Upload
-      hint: null
-      type: note
-      options: []
+      name: material
+      label: Material
+      hint: Select the printing material for this job.
+      type: select_one
+      options:
+      - Paper
+      - Cardstock
+      - Vinyl
+      - Fabric
       required: false
     - id: 6
-      name: select_one
-      label: Select Material
-      hint: null
-      type: select_multiple
+      name: color
+      label: Color
+      hint: Select the color treatment for the print job.
+      type: select_one
       options:
-      - Material A
-      - Material B
-      - Material C
+      - Full Color
+      - Black and White
       required: false
     - id: 7
-      name: select_one
-      label: Select Color
-      hint: null
-      type: select_multiple
+      name: finish
+      label: Finish
+      hint: Select the surface finish you want on the printed piece.
+      type: select_one
       options:
-      - Color A
-      - Color B
-      - Color C
+      - Matte
+      - Glossy
+      - Uncoated
       required: false
     - id: 8
-      name: select_one
-      label: Select Finish
-      hint: null
-      type: select_multiple
+      name: size
+      label: Size
+      hint: Select the finished size of the printed piece.
+      type: select_one
       options:
-      - Finish A
-      - Finish B
+      - A4
+      - A3
+      - Letter
+      - Large Format
       required: false
     - id: 9
-      name: select_one
-      label: Select Size
-      hint: null
-      type: select_multiple
-      options:
-      - Size A
-      - Size B
-      required: false
+      name: quantity
+      label: Quantity
+      hint: Enter the number of copies needed.
+      type: number
+      options: []
+      required: true
     - id: 10
-      name: select_one
-      label: Select Quantity
-      hint: null
-      type: select_multiple
+      name: unit
+      label: Unit
+      hint: Select how the quantity is measured.
+      type: select_one
       options:
-      - Quantity A
-      - Quantity B
+      - Each
+      - Box
+      - Roll
       required: false
     - id: 11
-      name: select_one
-      label: Select Unit
-      hint: null
-      type: select_multiple
+      name: shape
+      label: Shape
+      hint: Select the shape of the printed piece, or choose custom die-cut if the shape is special.
+      type: select_one
       options:
-      - Unit A
-      - Unit B
+      - Square
+      - Rectangle
+      - Circle
+      - Custom Die-cut
       required: false
     - id: 12
-      name: select_one
-      label: Select Shape
-      hint: null
-      type: select_multiple
-      options:
-      - Shape A
-      - Shape B
-      required: false
+      name: deadline
+      label: Requested Deadline
+      hint: Enter the date the printed materials are needed.
+      type: date
+      options: []
+      required: true
     - id: 13
-      name: select_one
-      label: Select Material Type
-      hint: null
-      type: select_multiple
-      options:
-      - Material Type A
-      - Material Type B
+      name: print_specs
+      label: Print Specs
+      hint: Describe any special print instructions, such as bleed, spot colors, or finishing details.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: form_notes
+      name: notes
       label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: phone
-      label: Phone
-      hint: null
+      hint: Add any other instructions or context for the print job.
       type: text
       options: []
       required: false

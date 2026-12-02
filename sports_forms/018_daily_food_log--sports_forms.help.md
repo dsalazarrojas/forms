@@ -1,81 +1,24 @@
 # Daily Food Log - Help Guide
 ## Purpose
-
-The Daily Food Log form is designed to help users track their daily food intake and activities over time. It captures essential information about the user's meals and experiences, allowing for better insight into their diet and lifestyle.
+This form helps athletes and active individuals keep a simple daily record of what they eat and drink. Each entry captures a food item, the amount consumed, the meal type, and optional details like calories and notes. The log is used to track eating habits and training-day nutrition so patterns can be reviewed over time, for example with a coach or as part of self-monitoring.
 
 ## How To Complete This Form
-
-To complete this form, simply follow these steps:
-
-1. Enter your name and email address in the designated fields.
-2. Select the food item you consumed and enter the quantity.
-3. Choose the date and time of consumption.
-4. Answer the select options for your daily, weekly, and future activities.
-5. Optionally, provide additional notes about your experiences.
+Create one entry for each food or drink item you consume. Enter your name, the date, and the meal type, then describe the item and the amount you ate. Fill in the unit, time, and calories if you know them, and add any helpful notes. Submit a separate entry for each different item or eating occasion you want to record.
 
 ## Field-by-Field Explanation
+* **Your Name** (Required, text): Your name so the log can be identified.
+* **Email** (Optional, email): An email if you want the log linked to your account.
+* **Date** (Required, date): The date the entry was consumed.
+* **Meal Type** (Required, select one): Breakfast, Lunch, Dinner, Snack, or Post-workout.
+* **Food Item** (Required, text): The name of the food or drink consumed.
+* **Quantity** (Required, number): How much of the item you consumed.
+* **Unit** (Optional, select one): Grams, Millilitres, Cups, Pieces, Servings, or Other.
+* **Time of Consumption** (Optional, time): What time you ate the item.
+* **Estimated Calories** (Optional, number): The approximate calorie count if known.
+* **Notes** (Optional, text): Extra notes such as preparation method or how you felt.
 
-* **First name** (`user_name`, text, required): Please enter your first name.
-* **Email** (`email`, email, optional): Enter your email address. This field is optional but recommended for contact and follow-up purposes.
-* **Food item** (`food_item`, text, required): Select the food item you consumed.
-* **Quantity** (`quantity`, number, required): Enter the quantity of the food item consumed.
-* **Date** (`date`, date, required): Choose the date of consumption.
-* **Time** (`time`, time, optional): Enter the time of consumption. This field is not required but can provide additional context.
-* **Notes** (`note`, note, optional): Add any additional notes or comments about your experience.
-* **What did you do today?** (`select_option_one`, select_one, optional): Answer "Yes" or "No" to indicate if you performed any activities today.
-* **What else did you do today?** (`select_option_multiple`, select_multiple, optional): List any other activities you performed today.
-* **What did you do yesterday?** (`select_option_one_2`, select_one, optional): Answer "Yes" or "No" to indicate if you performed any activities yesterday.
-* **What else did you do yesterday?** (`select_option_multiple_2`, select_multiple, optional): List any other activities you performed yesterday.
-* **What will you do tomorrow?** (`select_option_three`, select_one, optional): Answer "Yes" or "No" to indicate if you will perform any activities tomorrow.
-* **What else will you do tomorrow?** (`select_option_multiple_3`, select_multiple, optional): List any other activities you will perform tomorrow.
-* **What did you do last week?** (`select_option_one_3`, select_one, optional): Answer "Yes" or "No" to indicate if you performed any activities last week.
-* **What else did you do last week?** (`select_option_multiple_3`, select_multiple, optional): List any other activities you performed last week.
-* **What will you do last week?** (`select_option_four`, select_one, optional): Answer "Yes" or "No" to indicate if you will perform any activities last week.
-* **What else will you do last week?** (`select_option_multiple_4`, select_multiple, optional): List any other activities you will perform last week.
-* **What did you do last month?** (`select_option_one_4`, select_one, optional): Answer "Yes" or "No" to indicate if you performed any activities last month.
-* **What else did you do last month?** (`select_option_multiple_4`, select_multiple, optional): List any other activities you performed last month.
-* **What will you do last month?** (`select_option_five`, select_one, optional): Answer "Yes" or "No" to indicate if you will perform any activities last month.
-* **What else will you do last month?** (`select_option_multiple_5`, select_multiple, optional): List any other activities you will perform last month.
-* **Note 2** (`note_2`, note, optional): Add any additional notes or comments about your experience.
-* **Phone** (`phone`, text, optional): Enter your phone number. This field is optional but can be used for further contact.
-* **What did you do this week?** (`select_option_one_2`, select_one, optional): Answer "Yes" or "No" to indicate if you performed any activities this week.
-* **What else did you do this week?** (`select_option_multiple_2`, select_multiple, optional): List any other activities you performed this week.
-* **What will you do this week?** (`select_option_three`, select_one, optional): Answer "Yes" or "No" to indicate if you will perform any activities this week.
-* **What else will you do this week?** (`select_option_multiple_3`, select_multiple, optional): List any other activities you will perform this week.
-* **Note 3** (`note_3`, note, optional): Add any additional notes or comments about your experience.
-* **What did you do last week?** (`select_option_one_3`, select_one, optional): Answer "Yes" or "No" to indicate if you performed any activities last week.
-* **What else did you do last week?** (`select_option_multiple_3`, select_multiple, optional): List any other activities you performed last week.
-* **What will you do last week?** (`select_option_four`, select_one, optional): Answer "Yes" or "No" to indicate if you will perform any activities last week.
-* **What else will you do last week?** (`select_option_multiple_4`, select_multiple, optional): List any other activities you will perform last week.
-* **Note 4** (`note_4`, note, optional): Add any additional notes or comments about your experience.
-* **What did you do yesterday?** (`select_option_one_2`, select_one, optional): Answer "Yes" or "No" to indicate if you performed any activities yesterday.
-* **What else did you do yesterday?** (`select_option_multiple_2`, select_multiple, optional): List any other activities you performed yesterday.
-* **What will you do tomorrow?** (`select_option_three`, select_one, optional): Answer "Yes" or "No" to indicate if you will perform any activities tomorrow.
-* **What else will you do tomorrow?** (`select_option_multiple_3`, select_multiple, optional): List any other activities you will perform tomorrow.
-* **Note 2** (`note_2`, note, optional): Add any additional notes or comments about your experience.
-* **Phone** (`phone`, text, optional): Enter your phone number. This field is optional but can be used for further contact.
-* **What will you do last month?** (`select_option_four`, select_one, optional): Answer "Yes" or "No" to indicate if you will perform any activities last month.
-* **What else will you do last month?** (`select_option_multiple_4`, select_multiple, optional): List any other activities you will perform last month.
-* **What did you do this week?** (`select_option_one_2`, select_one, optional): Answer "Yes" or "No" to indicate if you performed any activities this week.
-* **What else did you do this week?** (`select_option_multiple_2`, select_multiple, optional): List any other activities you performed this week.
-* **What will you do this week?** (`select_option_three`, select_one, optional): Answer "Yes" or "No" to indicate if you will perform any activities this week.
-* **What else will you do this week?** (`select_option_multiple_3`, select_multiple, optional): List any other activities you will perform this week.
-* **Note 3** (`note_3`, note, optional): Add any additional notes or comments about your experience.
-* **What did you do last month?** (`select_option_one_4`, select_one, optional): Answer "Yes" or "No" to indicate if you performed any activities last month.
-* **What else did you do last month?** (`select_option_multiple_4`, select_multiple, optional): List any other activities you performed last month.
-* **What will you do last month?** (`select_option_five`, select_one, optional): Answer "Yes" or "No" to indicate if you will perform any activities last month.
-* **What else will you do last month?** (`select_option_multiple_5`, select_multiple, optional): List any other activities you will perform last month.
-* **Note 4** (`note_4`, note, optional): Add any additional notes or comments about your experience.
-* **What did you do last week?** (`select_option_one_3`, select_one, optional): Answer "Yes" or "No" to indicate if you performed any activities last week.
-* **What else did you do last week?** (`select_option_multiple_3`, select_multiple, optional): List any other activities you performed last week.
-* **What will you do last week?** (`select_option_four`, select_one, optional): Answer "Yes" or "No" to indicate if you will perform any activities last week.
-* **What else will you do last week?** (`select_option_multiple_4`, select_multiple, optional): List any other activities you will perform last week.
-* **Note 5** (`note_4`, note, optional): Add any additional notes or comments about your experience.
-
-## Tips
-
-* Make sure to fill out all required fields (Food item, Quantity, Date, and First name) for accurate tracking.
-* Be honest and accurate when answering the select options.
-* Use the notes field for additional comments or explanations about your experiences.
-* If you have any questions or concerns, contact our support team.
-* This form is subject to change as the system evolves.
+## Before Publishing
+- This form is a self-reporting food record; it is not medical or dietary advice and does not evaluate whether a person's eating is healthy or meets their needs. Keep the language neutral and do not imply that logging food diagnoses or treats any condition.
+- Let users know calorie values they enter are self-estimated and may not be accurate, and that any nutrition goals should be set with a qualified professional where appropriate.
+- State how the personal and intake data will be stored and who can see it, since food and health-adjacent data is sensitive for many people.
+- If this log is used by coaches or a team, confirm users are aware that entries may be shared with those parties before they complete the form.

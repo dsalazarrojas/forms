@@ -1,35 +1,24 @@
-# market_research_checklist_form - Help Guide
+# Market Research Project Checklist
+
 ## Purpose
-## How To Complete This Form
+This checklist helps a marketing or product team scope and track a market research project from planning through summary. It is used by the project owner to record the audience, methods, scope, and findings in one place. Completing it creates a handoff-ready record for stakeholders reviewing research design and next steps.
+
+## How to Complete This Form
+1. Enter the project name, research location, and research date to identify the effort.
+2. Select the target audience and data collection method, then describe methodology, objectives, scope, and any known limitations.
+3. Summarize conclusions and recommendations in the final field and submit for review.
+
 ## Field-by-Field Explanation
-## Tips
+* **Project Name** (`project_name`, text): Working title of the research project.
+* **Research Location** (`research_location`, text): Market, city, or region being studied.
+* **Research Date** (`research_date`, date): Start or fieldwork date for the project.
+* **Target Audience** (`target_audience`, select_multiple): Groups the research aims to understand.
+* **Research Methodology** (`research_methodology`, text): Approach you will use, such as surveys, interviews, or focus groups.
+* **Research Objectives** (`research_objectives`, text): Specific questions or goals for the research.
+* **Data Collection Method** (`data_collection_method`, select_one): Primary method for gathering data.
+* **Research Scope** (`research_scope`, text): Boundaries, segments, or markets included.
+* **Research Limitations** (`research_limitations`, text): Constraints such as time, budget, or sample limits.
+* **Research Conclusion** (`research_conclusion`, text): Key findings and recommended next steps.
 
-### Research Limitations (research_limitations)
-* **Research Limitations** (text, required): Identify any limitations or challenges that may affect the research, such as time or resource constraints.
-
-### Research Objectives (research_objectives)
-* **Research Objectives** (text, required): Outline the specific goals you aim to achieve through the research, such as identifying market trends or understanding customer needs.
-
-### Research Scope (research_scope)
-* **Research Scope** (text, required): Describe the extent or range of the research, including any specific areas or markets that will be studied.
-
-### Research Conclusion (research_conclusion)
-* **Research Conclusion** (text, required): Summarize the main findings or results of the research, and any recommendations for future projects.
-
-### Data Collection Method (data_collection_method)
-* **Data Collection Method** (select one, required): Choose the method you will use to collect data, such as Option 1 or Option 2.
-
-### Target Audience (target_audience)
-* **Target Audience** (select multiple, required): Identify the audience that the research is aimed at. You can select multiple audiences by clicking on the "+" button next to "Target Audience".
-
-### Project Name (project_name)
-* **Project Name** (text, required): Enter the name of the project you are conducting market research for.
-
-### Research Location (research_location)
-* **Research Location** (text, required): Specify the location where the research will take place or the market that will be studied.
-
-### Research Date (research_date)
-* **Research Date** (date, required): Enter the date on which the research will be conducted or the start date of the research project.
-
-### Research Methodology (research_methodology)
-* **Research Methodology** (text, required): Describe the approach you will take to conduct the research, such as surveys, interviews, or focus groups.
+## Before Publishing
+This is an internal planning checklist, not a research-validity or compliance review. Tailor audience and method options to the actual study, and add a note about participant consent and data handling if any primary research involves human subjects. Do not present the checklist as guaranteeing statistical rigor or market representativeness; note review steps if stakeholders will rely on the conclusions.

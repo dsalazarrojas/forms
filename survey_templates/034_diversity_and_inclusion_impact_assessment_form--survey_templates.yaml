@@ -12,195 +12,143 @@
 inputSchema:
   type: object
   properties:
-    title: prophets_of_inclusion_1
+    title: Diversity and Inclusion Impact Assessment Form
     pages:
     - id: 1
-      name: diversity_and_inclusion_title
-      label: Diversity and Inclusion Impact
-      hint: null
+      name: initiative_name
+      label: Initiative Name
+      hint: Enter the name of the diversity and inclusion initiative or program being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: introduction
-      label: introduction
-      hint: null
+      name: initiative_owner
+      label: Initiative Owner
+      hint: Enter the name of the team or person responsible for delivering the initiative.
       type: text
       options: []
       required: false
     - id: 3
-      name: diversity_and_inclusion_impact
-      label: impact
-      hint: null
+      name: initiative_goal
+      label: Stated Goal
+      hint: Restate what the initiative set out to achieve, so the assessment can be judged against it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: diversity_and_inclusion_initiative
-      label: initiative
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
+      name: target_audience
+      label: Target Audience
+      hint: Describe who the initiative was designed to reach, such as new hires, managers, or all staff.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: diversity_and_inclusion_goal
-      label: goal
-      hint: null
-      type: text
-      options: []
+      name: participation_estimate
+      label: Approximate Number of People Reached
+      hint: Estimate how many employees participated in or were reached by the initiative.
+      type: select_one
+      options:
+      - Under 25
+      - 25 to 50
+      - 51 to 100
+      - 101 to 500
+      - More than 500
       required: false
     - id: 6
-      name: diversity_and_inclusion_outcome
-      label: outcome
-      hint: null
-      type: select_one
-      options:
-      - positive
-      - negative
-      - neutral
-      required: false
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter the date this assessment is completed.
+      type: date
+      options: []
+      required: true
     - id: 7
-      name: diversity_and_inclusion_effectiveness
-      label: effectiveness
-      hint: null
+      name: assessed_by
+      label: Assessed By
+      hint: Enter the name of the person completing this assessment.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: impact_level
+      label: Overall Impact
+      hint: Select the level of impact the initiative had on the organization.
       type: select_one
       options:
-      - high
-      - low
-      - medium
-      required: false
-    - id: 8
-      name: diversity_and_inclusion_recommendation
-      label: recommendation
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Significant positive impact
+      - Moderate positive impact
+      - Minimal impact
+      - No measurable impact
+      - Negative impact
+      required: true
     - id: 9
-      name: diversity_and_inclusion_lessons_learned
-      label: lessons learned
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: effectiveness_rating
+      label: Effectiveness Rating
+      hint: Rate how effective the initiative was in meeting its stated goal.
+      type: select_one
+      options:
+      - Highly effective
+      - Effective
+      - Neutral
+      - Ineffective
+      - Highly ineffective
+      required: true
     - id: 10
-      name: diversity_and_inclusion_barriers
-      label: barriers
-      hint: null
+      name: outcome_description
+      label: Observed Outcomes
+      hint: Describe the concrete results you observed, such as changes in participation, retention, or feedback.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: diversity_and_inclusion_benefits
-      label: benefits
-      hint: null
+      name: barriers_encountered
+      label: Barriers Encountered
+      hint: Note any challenges, resistance, or resource limits that limited the initiative's reach.
       type: text
       options: []
       required: false
     - id: 12
-      name: diversity_and_inclusion_action_items
-      label: action items
-      hint: null
+      name: benefits_observed
+      label: Benefits Observed
+      hint: Describe any benefits seen for employees, teams, or the organization.
       type: text
       options: []
       required: false
     - id: 13
-      name: diversity_and_inclusion_next_steps
-      label: next steps
-      hint: null
+      name: lessons_learned
+      label: Lessons Learned
+      hint: Summarize what worked or did not work that should inform future initiatives.
       type: text
       options: []
       required: false
     - id: 14
-      name: diversity_and_inclusion_recommendation_implement
-      label: implement
-      hint: null
+      name: recommendation
+      label: Recommendation
+      hint: Recommend next steps, changes, or whether the initiative should continue.
       type: text
       options: []
       required: false
     - id: 15
-      name: diversity_and_inclusion_recommendation_status
-      label: status
-      hint: null
-      type: select_multiple
+      name: recommendation_status
+      label: Recommendation Status
+      hint: Select the current status of the recommendation above.
+      type: select_one
       options:
-      - active
-      - passive
-      - on hold
-      required: false
+      - Not started
+      - In progress
+      - Completed
+      - On hold
+      required: true
     - id: 16
-      name: diversity_and_inclusion_recommendation_date
-      label: date
-      hint: null
-      type: date
+      name: follow_up_owner
+      label: Follow-Up Owner
+      hint: Enter who is responsible for carrying out the recommendation, if different from the initiative owner.
+      type: text
       options: []
       required: false
     - id: 17
-      name: diversity_and_inclusion_recommendation_time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: diversity_and_inclusion_recommendation_details
-      label: details
-      hint: null
+      name: review_comments
+      label: Review Comments
+      hint: Add any additional context or notes for people reviewing this assessment.
       type: text
-      options: []
-      required: false
-    - id: 19
-      name: diversity_and_inclusion_reviewed_by
-      label: reviewed by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: diversity_and_inclusion_review_date
-      label: review date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: diversity_and_inclusion_review_time
-      label: review time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: diversity_and_inclusion_review_comments
-      label: review comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: diversity_and_inclusion_recommendation_owner
-      label: owner
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: diversity_and_inclusion_recommendation_status
-      label: status
-      hint: null
-      type: select_one
-      options:
-      - active
-      - completed
-      - on hold
-      required: false
-    - id: 25
-      name: diversity_and_inclusion_recommendation_close_date
-      label: close date
-      hint: null
-      type: date
       options: []
       required: false

@@ -16,73 +16,78 @@ inputSchema:
     pages:
     - id: 1
       name: teacher_performance
-      label: How was the teacher's performance?
-      hint: null
+      label: How was the teacher's performance overall?
+      hint: Share your overall impression of the teacher's performance, including both strengths and areas to improve.
       type: text
       options: []
       required: false
     - id: 2
       name: lesson_planning_and_delivery
-      label: How was lesson planning and delivery?
-      hint: null
+      label: -- Lesson Planning and Delivery --
+      hint: This section covers how the teacher plans and delivers lessons.
       type: note
       options: []
       required: false
     - id: 3
       name: teaching_styles_and_techniques
       label: What are your thoughts on the teacher's teaching styles and techniques?
-      hint: null
+      hint: Describe which teaching methods worked well for you and which did not.
       type: text
       options: []
       required: false
     - id: 4
       name: student_engagement
       label: How engaged do you feel with the teacher?
-      hint: null
+      hint: Describe how interested and involved you feel during the teacher's lessons.
       type: text
       options: []
       required: false
     - id: 5
       name: teacher_availability
-      label: What is your feedback frequency on the teacher's availability?
-      hint: null
+      label: How available is the teacher when you need help?
+      hint: Describe how easy it is to reach the teacher outside of class when you have questions.
       type: text
       options: []
       required: false
     - id: 6
       name: feedback_frequency
       label: How often do you receive feedback from the teacher?
-      hint: null
-      type: number
-      options: []
+      hint: Select how frequently the teacher gives you feedback on your work.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
+      - Never
       required: false
     - id: 7
       name: teacher_support
       label: How does the teacher support you in your learning?
-      hint: null
+      hint: Describe the guidance and encouragement the teacher provides to help you learn.
       type: text
       options: []
       required: false
     - id: 8
       name: teacher_helpfulness
       label: How helpful do you find the teacher's responses to your questions?
-      hint: null
+      hint: Describe whether the teacher's answers to your questions are clear and useful.
       type: text
       options: []
       required: false
     - id: 9
       name: teacher_professionalism
       label: Does the teacher demonstrate professional behavior?
-      hint: null
-      type: checkbox
+      hint: Answer yes if the teacher behaves professionally in class, for example by being respectful and prepared.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 10
       name: teacher_effectiveness
       label: How effective is the teacher in their role?
-      hint: null
+      hint: Select how effective you think the teacher is overall.
       type: select_one
       options:
       - Highly Effective
@@ -91,20 +96,21 @@ inputSchema:
       required: false
     - id: 11
       name: teacher_communication
-      label: How does the teacher communicate effectively with you?
-      hint: null
+      label: How does the teacher communicate with you?
+      hint: Select all the words that describe how the teacher communicates.
       type: select_multiple
       options:
       - Clearly
-      - Effectively
-      - Not Clearly
-      - Not Effectively
+      - Helpfully
+      - Confidently
+      - Not clearly
+      - Not helpfully
       required: false
     - id: 12
       name: teacher_friendly
       label: How friendly and approachable is the teacher?
-      hint: null
-      type: radio
+      hint: Select how friendly and easy to approach you find the teacher.
+      type: select_one
       options:
       - Very Friendly
       - Somewhat Friendly
@@ -113,18 +119,18 @@ inputSchema:
       required: false
     - id: 13
       name: teacher_responsive
-      label: How responsive is the teacher to your needs?
-      hint: null
-      type: checkbox
+      label: Is the teacher responsive to your needs?
+      hint: Answer yes if the teacher responds quickly and helpfully when you need support.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 14
       name: teacher_supportive
       label: Does the teacher provide supportive guidance and feedback?
-      hint: null
-      type: select_multiple
+      hint: Select how often the teacher gives you supportive guidance and feedback.
+      type: select_one
       options:
       - Always
       - Sometimes
@@ -134,16 +140,16 @@ inputSchema:
     - id: 15
       name: teacher_responsible
       label: Does the teacher take responsibility for their actions and decisions?
-      hint: null
-      type: checkbox
+      hint: Answer yes if the teacher owns their mistakes and follows through on commitments.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 16
       name: teacher_prepared
       label: How prepared is the teacher for classes and lessons?
-      hint: null
+      hint: Select how well prepared the teacher seems for each lesson.
       type: select_one
       options:
       - Very Prepared
@@ -153,8 +159,8 @@ inputSchema:
     - id: 17
       name: teacher_professionalism_2
       label: How professional is the teacher in their interactions with you?
-      hint: null
-      type: select_multiple
+      hint: Select how professional the teacher is when interacting with you.
+      type: select_one
       options:
       - Very Professional
       - Somewhat Professional
@@ -164,8 +170,8 @@ inputSchema:
     - id: 18
       name: punctuality
       label: Does the teacher exhibit punctuality in their work?
-      hint: null
-      type: radio
+      hint: Select how often the teacher is on time and meets deadlines.
+      type: select_one
       options:
       - Always
       - Mostly

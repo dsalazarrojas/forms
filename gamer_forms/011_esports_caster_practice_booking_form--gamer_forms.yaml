@@ -1,37 +1,44 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: esports_caster_practice_booking_form
+    title: Esports Caster Practice Booking Form
     pages:
     - id: 1
-      name: user_info
-      label: User Information
-      hint: null
+      name: caster_name
+      label: Caster Name
+      hint: Enter your name or gamer tag.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: practice_preferences
-      label: Practice Preferences
-      hint: null
+      name: caster_email
+      label: Contact Email
+      hint: Enter an email address for practice session confirmations.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: game_title
+      label: Game Title
+      hint: Enter the game you plan to practice casting for.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
+      name: casting_role
+      label: Casting Role
+      hint: Choose the role you are practicing.
+      type: select_one
+      options:
+      - Play-by-Play Caster
+      - Color Caster
+      - Analyst
+      - Host
+      required: true
+    - id: 5
       name: practice_time
-      label: Preferred Practice Time
-      hint: null
+      label: Preferred Practice Times
+      hint: Select all time slots that work for your practice session.
       type: select_multiple
       options:
       - 10:00 am
@@ -41,18 +48,11 @@ inputSchema:
       - 04:00 pm
       - 05:00 pm
       - 06:00 pm
-      required: false
-    - id: 4
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: submit
-      label: Submit
-      hint: null
+      required: true
+    - id: 6
+      name: practice_notes
+      label: Practice Notes
+      hint: Share anything specific you want to work on, such as a match or segment to review.
       type: text
       options: []
       required: false

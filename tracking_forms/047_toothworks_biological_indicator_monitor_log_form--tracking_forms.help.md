@@ -1,63 +1,23 @@
-# toothworks_biological_indicator_monitor_log_form - Help Guide
+# Toothworks Biological Indicator Monitoring Log - Help Guide
 ## Purpose
-The "toothworks_biological_indicator_monitor_log_form" is a monitoring tool to track patient interactions and activities related to biological indicators.
-## How To Complete This Form
+This log records the biological indicator (BI) test result for each sterilization cycle run on the clinic's sterilizers. For every cycle it captures the staff member who ran the test, the sterilizer and cycle number, the method used, the indicator result, and any corrective action if the test failed. Keeping a consistent, dated record of BI results supports the clinic's routine monitoring of sterilization equipment and gives the team a searchable history for review.
 
-1. Select the patient you want to log interactions for.
-2. Enter the date of service.
-3. Specify the sterilization method used.
-4. Enter the test results, if applicable.
-5. Enter any additional comments or notes about the service.
-6. Select the user who was assigned to the service.
-7. Enter the location of the service.
-8. Enter any test date, if applicable.
-9. Enter any sterilization method notes, if applicable.
-10. Indicate if the user was assigned to the service.
-11. Select the tool used for the service.
-12. Indicate if the service was assigned by the user.
-13. Enter the time of assignment, if applicable.
-14. Enter any additional comments about the service.
-15. Select the sterilization status of the service.
+## How To Complete This Form
+1. Enter your name, then identify the sterilizer, cycle number, and sterilization method for the cycle you are logging.
+2. Enter the cycle date and, once the indicator has incubated, record the result as pass or fail.
+3. If the result was a fail, describe the corrective action taken and note the next scheduled check before submitting.
 
 ## Field-by-Field Explanation
+* **Staff Member** (`logged_by`, text, required): Enter the name of the staff member completing this log entry.
+* **Sterilizer** (`sterilization_device`, select_one, required): Choose which sterilizer this entry belongs to, so results can be tracked per machine.
+* **Cycle Number** (`cycle_number`, text, required): Enter the cycle number from the sterilizer's printout or display.
+* **Sterilization Method** (`sterilization_method`, select_one, required): Choose the method used for this cycle, such as steam or dry heat.
+* **Cycle Date** (`sterilization_date`, date, required): Enter the date the cycle ran and the biological indicator was placed.
+* **Indicator Result** (`test_result`, select_one, required): Record the result of the biological indicator once it has been read. Choose Fail for any result that does not indicate complete sterilization.
+* **Reading Time** (`test_reading_time`, time, optional): Enter the time the indicator was read and the result was recorded.
+* **Corrective Action** (`corrective_action`, text, optional): If the result was a fail, describe the action taken, such as quarantining instruments or rerunning the cycle.
+* **Notes** (`notes`, text, optional): Add any additional details worth recording for this cycle.
+* **Next Scheduled Check** (`next_check_date`, date, optional): Enter the date the next biological indicator test is scheduled for this sterilizer.
 
-* **patient_id** (`1`, `number`, required: false): This is the patient ID number. Enter the patient's identification number.
-* **patient_name** (`2`, `text`, required: false): Enter the patient's name.
-* **date_of_service** (`3`, `date`, required: false): Enter the date the service was performed.
-* **sterilization_method** (`4`, `select_one`, required: false): Select the sterilization method used.
-*   - Options: `Yes`, `No`
-* **test_result** (`5`, `select_multiple`, required: false): Select any test results obtained.
-*   - Options: `Yes`, `No`
-* **sterilization_device** (`6`, `select_one`, required: false): Select if sterilization was performed.
-*   - Options: `Yes`, `No`
-* **sterilization_cycle** (`7`, `number`, required: false): Enter the sterilization cycle number.
-* **next_service_date** (`8`, `date`, required: false): Enter the date of the next service.
-* **notes** (`9`, `note`, required: false): Enter any additional comments or notes about the service.
-* **assigned_user** (`10`, `text`, required: false): Enter the name of the user assigned to the service.
-* **location** (`11`, `text`, required: false): Enter the location where the service was performed.
-* **test_result_comments** (`12`, `text`, required: false): Enter any comments about the test result.
-* **sterilization_date** (`13`, `date`, required: false): Enter the date of sterilization.
-* **sterilization_cycle_number** (`14`, `text`, required: false): Enter the sterilization cycle number.
-* **last_service_date** (`15`, `date`, required: false): Enter the date of the last service.
-* **test_date** (`16`, `date`, required: false): Enter the date of the test.
-* **sterilization_method_notes** (`17`, `text`, required: false): Enter any sterilization method notes.
-* **assigned** (`18`, `select_multiple`, required: false): Select if the user was assigned.
-*   - Options: `Yes`, `No`
-* **assigned_tool** (`19`, `select_one`, required: false): Select the tool used for the service.
-*   - Options: `chatjimmy`, `john`, `jim`
-* **assigned_by** (`20`, `select_one`, required: false): Select if the service was assigned by the user.
-*   - Options: `Yes`, `No`
-* **assigned_time** (`21`, `date`, required: false): Enter the time of assignment.
-* **location** (`22`, `text`, required: false): (Duplicate field, please ignore)
-* **comments** (`23`, `text`, required: false): Enter any additional comments about the service.
-* **assigned_user** (`24`, `select_one`, required: false): Select the user assigned.
-*   - Options: `Yes`, `No`
-* **sterilization_status** (`25`, `select_one`, required: false): Select the sterilization status.
-*   - Options: `Active`, `Inactive`
-
-## Tips
-
-* Make sure to select the correct patient and date of service.
-* Enter relevant information for each field, but don't hesitate to skip fields that are not applicable.
-* Use the options provided for select fields to ensure accuracy and consistency.
-* Double-check the sterilization status and assigned user.
+## Before publishing
+This log records test results but is not, on its own, proof of compliance with sterilization standards or regulations; follow your clinic's infection control procedures and any applicable requirements when acting on results. Only staff trained in your sterilization and biological indicator testing procedure should complete entries. A failed indicator must be escalated to the person responsible for equipment and patient safety per your protocol, not simply logged, and any corrective action should be recorded in this same entry.

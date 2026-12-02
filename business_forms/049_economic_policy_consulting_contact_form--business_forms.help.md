@@ -1,34 +1,32 @@
 # Economic Policy Consulting Contact Form - Help Guide
 
 ## Purpose
-This form is designed for individuals or organizations seeking economic policy consulting services. It allows you to provide your name, contact information, and specific details about your requirements, such as preferred date and time for a consultation.
+
+This form lets an organization or individual request a conversation about economic policy consulting, research, or development services. The consultant uses the answers to understand the request, check whether their team is the right fit, and prepare for a first call. The form collects contact details, the organization and policy area, the type of service needed, a timeline, and a description of what the inquirer is looking for.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Enter your name, including both your first and last name.
-2. Provide a valid email address for communication.
-3. Enter your phone number, including the country code if applicable.
-4. Describe your organization, including the name of your company or institution.
-5. Write a clear and concise message about your economic policy consulting needs.
-6. Select the type of service you are interested in, choosing from "consulting", "research", or "development".
-7. Choose one or more relevant options that best describe your needs.
-8. Select a date and time for the consultation that suits you.
-9. Choose a time slot for the consultation.
+1. Enter your first and last name and an email address we can reply to.
+2. Add a phone number and your organization if applicable.
+3. Choose the type of service you are interested in, then name the policy area or topic.
+4. Add a timeline if the work has a deadline, and describe your project or question in the message field.
+5. Optionally choose a preferred contact date and time, plus how you heard about us, then submit.
 
 ## Field-by-Field Explanation
 
-* **First Name**: Please enter your first name as it appears on your official documents.
-* **Last Name**: Enter your last name as it appears on your official documents.
-* **Email**: Provide a valid email address that we can use for communication.
-* **Phone**: Enter your phone number, including the country code if applicable.
-* **Organization**: Describe your organization, including the name of your company or institution.
-* **Message**: Write a clear and concise message about your economic policy consulting needs. Be specific about what services you are looking for.
-* **Type of Service**: Choose the type of service you are interested in:
-	+ **Consulting**: We provide expert consulting services to help you achieve your economic policy goals.
-	+ **Research**: We offer research services to gather and analyze relevant data and information.
-	+ **Development**: Our development services help you create and implement effective economic policy strategies.
-* **Options**: Choose one or more relevant options that best describe your needs.
-* **Date**: Select a date for the consultation that suits you.
-* **Time**: Choose a time slot for the consultation that works for you.
+* **First Name**: Your first name as it appears on official documents.
+* **Last Name**: Your family name as it appears on official documents.
+* **Email Address**: Where your reply will be sent.
+* **Phone Number**: Optional; a number to call you on, with country code.
+* **Organization or Institution**: The company, agency, or institution you represent, if any.
+* **Type of Service Needed**: Whether you are interested in consulting, research, development, or something else.
+* **Policy Area or Topic**: The economic policy subject your inquiry is about.
+* **Timeline**: When the work needs to be completed.
+* **How Can We Help?**: A description of your project, question, or desired outcome.
+* **Preferred Contact Date**: Optional; a date for an initial conversation.
+* **Preferred Contact Time**: Optional; a time for that call.
+* **How Did You Hear About Us?**: Optional; where you learned about the practice.
+
+## Before Publishing
+
+Submissions can contain sensitive project or policy information, so keep responses confidential and limit who can view them. This is a contact form, not a formal engagement: submitting it does not create a consulting agreement, and the practice should not imply that any response meets specific regulatory or legal requirements. If government or public-sector clients are expected, review procurement and conflict-of-interest rules before promoting the form. Avoid promising particular policy outcomes in the page copy that links to this form.

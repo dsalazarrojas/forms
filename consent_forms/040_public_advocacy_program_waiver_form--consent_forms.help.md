@@ -1,54 +1,37 @@
-# public_advocacy_program_waiver_form - Help Guide
+# Public Advocacy Program Participation Waiver Form — Help Guide
+
 ## Purpose
-The Public Advocacy Program Waiver Form is used to obtain participant consent and agreement for the program's activities. This form ensures that participants understand their rights and responsibilities and provides a clear understanding of the program's terms and conditions.
+Everyone taking part in the program's public advocacy activities — canvassing, rallies, lobby days, and community events — signs this waiver before participating. It records who is attending and for which activity, an emergency contact, your acceptance of the program's risk acknowledgment and code of conduct, and your choice about being photographed. Organizers use it to run safe events and to keep a dated record of each participant's consent.
 
 ## How To Complete This Form
-
-To complete this form, follow the instructions below:
-
-1. Provide your participant details (page 1).
-2. Answer the program details questions (page 2).
-3. Indicate your agreement or disagreement with the risks associated with the program (page 3).
-4. Select your agreement or disagreement with the legal protections (page 4).
-5. Answer the advocacy agreement questions (page 5).
-6. Provide your email address (page 6).
-7. Enter your phone number (page 7).
-8. Provide a waiver statement (page 8).
-9. Enter the date and time of your participation (page 9).
-10. Enter any additional notes or comments (page 10).
-11. Select your agreement or disagreement with the program's terms (page 11).
-12. Select your agreement or disagreement with the program's risks (page 12).
-13. Enter the date and time of the program manager's signature (page 13).
-14. Enter the program manager's name (page 14).
-15. Enter the program manager's email address (page 15).
-16. Enter the program manager's phone number (page 16).
-17. Enter the date of the program manager's signature (page 17).
-18. Enter the date of your participant agreement (page 18).
+1. Enter your **Full Legal Name**, **Email Address**, and **Mobile Phone Number**.
+2. Select the **Activity You Are Signing Up For** and its scheduled **Activity Date**.
+3. Provide an **Emergency Contact** who is not attending, with their phone number.
+4. Optionally note any **Medical or Accessibility Needs** staff should know about.
+5. Read the **Risks of Participation** summary and the full waiver, then answer **Assumption of Risk**.
+6. Agree to the **Code of Conduct** and choose your **Photo and Video Consent** preference.
+7. Add any **Additional Notes**, sign with your legal name (plus a guardian signature if under 18), and enter the **Date Signed**.
 
 ## Field-by-Field Explanation
+- **Participant Full Legal Name (required)**: Identifies you on the roster and the signed waiver.
+- **Email Address / Mobile Phone Number (required)**: Event logistics and day-of contact.
+- **Activity You Are Signing Up For (required)**: Which activity this waiver covers; choose "Other" and describe it in notes if yours isn't listed.
+- **Activity Date (required)**: The date of the covered activity.
+- **Emergency Contact Name / Phone Number (required)**: Who organizers call if something happens to you.
+- **Relevant Medical or Accessibility Needs (optional)**: Helps staff support you and respond appropriately; leave blank if none.
+- **Risks of Participation (informational)**: Summarizes typical risks — weather, standing or walking for long periods, crowds, public interaction; the full waiver governs.
+- **Assumption of Risk (required)**: Your explicit accept/decline decision; declining means staff will contact you about alternatives before the event.
+- **Code of Conduct Agreement (required)**: Confirms you will follow staff instructions, stay nonviolent, and treat others respectfully.
+- **Photo and Video Consent (required)**: Controls whether organizers may photograph or record you for promotional use.
+- **Additional Notes (optional)**: Details for "Other" activities, dietary needs, or questions.
+- **Participant Signature (required)**: Typing your legal name acts as your electronic signature.
+- **Parent or Guardian Signature (conditionally required)**: Mandatory for participants under 18.
+- **Date Signed (required)**: When consent was given.
 
-* **Participant Details** (`participant_details`, text, required/optional): Enter your name, email address, and phone number to identify yourself as a participant.
-* **Program Details** (`program_details`, number, required/optional): Enter the details of the program you are participating in.
-* **Risks** (`risks`, select_multiple, required/optional): Indicate your agreement or disagreement with the risks associated with the program.
-* **Legal Protections** (`legal_protections`, select_multiple, required/optional): Select your agreement or disagreement with the legal protections.
-* **Advocacy Agreement** (`advocacy_agreement`, number, required/optional): Answer the questions related to the advocacy agreement.
-* **Email** (`email`, email, required/optional): Enter your email address for contact purposes.
-* **Phone** (`phone`, text, required/optional): Enter your phone number for contact purposes.
-* **Waiver** (`waiver`, text, required/optional): Provide a waiver statement for your participation in the program.
-* **Date** (`date`, date, required/optional): Enter the date of your participation in the program.
-* **Time** (`time`, time, required/optional): Enter the time of your participation in the program.
-* **Note** (`note`, note, required/optional): Enter any additional notes or comments related to your participation.
-* **Select One** (`select_one`, select_one, required/optional): Select your agreement or disagreement with the program's terms.
-* **Select Multiple** (`select_multiple`, select_multiple, required/optional): Select your agreement or disagreement with the program's risks.
-* **Date/Time** (`date_time`, text, required/optional): Enter the date and time of your participation in the program.
-* **Program/Particpant Agreement** (`program_particpant_agreement`, number, required/optional): Answer the questions related to the program and participant agreement.
-* **Advocacy Agreement Date** (`advocacy_agreement_date`, date, required/optional): Enter the date of the advocacy agreement.
-* **Participant Declaration** (`participant_declaration`, text, required/optional): Enter your declaration as a participant.
-* **Participant Signature** (`participant_signature`, text, required/optional): Enter your signature as a participant.
-* **Program Manager Signature** (`program_manager_signature`, text, required/optional): Enter the program manager's signature.
-* **Date Program Manager Signature** (`date_program_manager_signature`, date, required/optional): Enter the date of the program manager's signature.
-* **Program Manager Name** (`program_manager_name`, text, required/optional): Enter the program manager's name.
-* **Program Manager Email** (`program_manager_email`, email, required/optional): Enter the program manager's email address.
-* **Program Manager Phone** (`program_manager_phone`, text, required/optional): Enter the program manager's phone number.
-* **Date Program Manager Phone** (`date_program_manager_phone`, date, required/optional): Enter the date of the program manager's phone number.
-* **Participant Agreement Date** (`participant_agreement_date`, date, required/optional): Enter the date of your participant agreement.
+## Tips
+* Dress for the weather and wear comfortable shoes — most activities involve hours outdoors or on foot.
+* Bring only what you can carry and keep valuables at home; personal property is your responsibility during activities.
+* If you decline photo consent, tell the event lead on the day as well — they will make sure photographers know.
+
+## Before Publishing
+Have an attorney review the full waiver text for your state before relying on it: enforceability of participation waivers varies by jurisdiction, waivers generally cannot release claims for gross negligence, and releases signed on behalf of minors may not be enforceable in some states. Confirm the code of conduct referenced here is actually published where participants can read it, and that event staff have a first-aid plan and incident-reporting procedure matching the emergency information collected. If your events involve legislative visits, check whether additional registration rules apply at the venue. This form records consent for ordinary program participation — it does not authorize civil disobedience, does not provide legal representation to participants, and must not be presented as doing so.

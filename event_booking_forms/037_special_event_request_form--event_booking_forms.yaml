@@ -1,196 +1,166 @@
 inputSchema:
   type: object
   properties:
-    title: special_event_request_form
+    title: Special Event and Filming Location Request
     pages:
     - id: 1
       name: special_event_form_fields
-      label: Special Event Request
-      hint: null
+      label: Event or Production Title
+      hint: The working name of your event, shoot, or production as it should appear on permits and schedules.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: location
-      label: Location
-      hint: null
+      label: Requested Location
+      hint: Venue name and street address you want to use, as specifically as possible.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: date
-      label: Date
-      hint: null
+      label: Event Date
+      hint: Primary date for the event or shoot. Note alternate dates in Additional Notes if you have flexibility.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: time
-      label: Time
-      hint: null
+      label: Start Time
+      hint: When access begins. Include your expected wrap/end time in the description so staff can plan the schedule.
       type: time
       options: []
-      required: false
+      required: true
     - id: 5
       name: venue
-      label: Venue
-      hint: null
-      type: text
+      label: Expected Crew or Guest Count
+      hint: Total people who will be on site, including crew, talent, and guests.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: email
-      label: Email
-      hint: null
-      type: email
+      label: Organization or Production Company
+      hint: Company behind the request, if any. Independent applicants may leave this blank.
+      type: text
       options: []
       required: false
     - id: 7
       name: phone
-      label: Phone
-      hint: null
+      label: On-Site Contact (Name and Phone)
+      hint: Who will be physically present and reachable during the event, if different from the submitter.
       type: text
       options: []
       required: false
     - id: 8
       name: event_type
       label: Event Type
-      hint: null
+      hint: What kind of activity you are requesting the space for.
       type: select_one
       options:
       - Film Set
       - Location Scouting
       - Photo Shoot
-      required: false
+      - Other
+      required: true
     - id: 9
       name: payment
-      label: Payment
-      hint: null
-      type: select_multiple
+      label: Admission Arrangement
+      hint: Whether attendees pay to attend your event. Location fees are set separately by the venue.
+      type: select_one
       options:
-      - Free
-      - Donation
-      - Paid Event
-      required: false
+      - Free to attend
+      - Ticketed or paid entry
+      - Donation-based
+      required: true
     - id: 10
       name: event_details
-      label: Event Details
-      hint: null
+      label: Event Description
+      hint: What will happen on site — scenes planned, activities, run of show, and your expected end time.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: description
-      label: Description
-      hint: null
+      label: Equipment and Vehicles
+      hint: Notable gear arriving with you — trucks, generators, drones, trailers — so parking and power can be checked.
       type: text
       options: []
       required: false
     - id: 12
-      name: host_fee
-      label: Host Fee
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: event_fee
-      label: Event Fee
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: rental_fee
-      label: Rental Fee
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
       name: space_requirements
       label: Space Requirements
-      hint: null
+      hint: Rooms or areas needed, approximate square footage, power access, parking, or load-in needs.
       type: text
       options: []
       required: false
-    - id: 16
+    - id: 13
       name: space_type
-      label: Space Type
-      hint: null
+      label: Preferred Space Type
+      hint: The kind of venue that works for your activity.
       type: select_one
       options:
       - Restaurant
       - Gym
       - Park
+      - Studio
       - Other
       required: false
-    - id: 17
+    - id: 14
       name: host_name
-      label: Host Name
-      hint: null
+      label: Host or Venue Contact Name
+      hint: The person at the venue who has agreed to consider your request, if you have one already.
       type: text
       options: []
       required: false
-    - id: 18
+    - id: 15
       name: host_email
-      label: Host Email
-      hint: null
+      label: Host or Venue Email
+      hint: Email for the venue-side contact, if known.
       type: email
       options: []
       required: false
-    - id: 19
+    - id: 16
       name: host_phone
-      label: Host Phone
-      hint: null
+      label: Host or Venue Phone
+      hint: Phone for the venue-side contact, if known.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: submitter_name
+      label: Your Name
+      hint: The person submitting this request and responsible for the group on the day.
+      type: text
+      options: []
+      required: true
+    - id: 18
+      name: submitter_email
+      label: Your Email
+      hint: Approval decisions, fees, and scheduling questions go here.
+      type: email
+      options: []
+      required: true
+    - id: 19
+      name: submitter_phone
+      label: Your Phone
+      hint: A direct number for urgent coordination before and during the event.
       type: text
       options: []
       required: false
     - id: 20
-      name: submitter_name
-      label: Submitter Name
-      hint: null
+      name: submitter_comment
+      label: Additional Notes
+      hint: Alternate dates, special circumstances, or anything else reviewers should know.
       type: text
       options: []
       required: false
     - id: 21
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitter_comment
-      label: Submitter Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
       name: submitter_agreement
-      label: Submitter Agreement
-      hint: null
+      label: Terms Acknowledgment
+      hint: You accept the venue use terms linked at the top of this page, including liability and restoration requirements.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Maybe
-      required: false
-    - id: 25
-      name: submitter_terms
-      label: Submitter Terms
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Maybe
-      required: false
+      - I agree to the venue use terms
+      - I do not agree
+      required: true

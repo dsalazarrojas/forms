@@ -1,260 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: school_admission_form
+    title: School Admission Application Form
     pages:
     - id: 1
-      name: new_school
-      label: New School
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: name
-      label: Student Name
-      hint: null
+      name: applicant_name
+      label: Student full name
+      hint: Enter the student's full legal name as it appears on official documents.
       type: text
       options: []
       required: true
-    - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
+    - id: 2
+      name: date_of_birth
+      label: Date of birth
+      hint: Select the student's date of birth.
+      type: date
       options: []
+      required: true
+    - id: 3
+      name: gender
+      label: Gender (optional)
+      hint: Select the student's gender if you wish to share it. We collect this for school records only.
+      type: select_one
+      options:
+      - Female
+      - Male
+      - Non-binary
+      - Prefer not to say
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: nationality
+      label: Nationality (optional)
+      hint: Enter the student's nationality, if applicable to your application.
       type: text
       options: []
       required: false
     - id: 5
-      name: date_of_birth
-      label: Date Of Birth
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 6
-      name: parent_name
-      label: Parent Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: student_address
-      label: Student Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: guardian_name
-      label: Guardian Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: guardian_phone
-      label: Guardian Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: student_school_name
-      label: Student School Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: student_class
-      label: Student Class
-      hint: null
-      type: select_one
-      options:
-      - Class 1
-      - Class 2
-      required: true
-    - id: 12
-      name: student_level
-      label: Student Level
-      hint: null
-      type: select_one
-      options:
-      - '5'
-      - '6'
-      required: true
-    - id: 13
-      name: student_gender
-      label: Student Gender
-      hint: null
-      type: select_one
-      options:
-      - Male
-      - Female
-      required: true
-    - id: 14
-      name: parent_signature
-      label: Parent Signature
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 15
-      name: student_signature
-      label: Student Signature
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 16
-      name: parent_email
-      label: Parent Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: student_date_of_admission
-      label: Student Date Of Admission
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 18
-      name: student_start_date
-      label: Student Start Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 19
-      name: student_grade
-      label: Student Grade
-      hint: null
-      type: select_one
-      options:
-      - Grade 1
-      - Grade 2
-      - Grade 3
-      required: true
-    - id: 20
-      name: student_language
-      label: Student Language
-      hint: null
+      name: home_language
+      label: Primary language spoken at home
+      hint: Select the language the student uses most at home so we can plan the right support.
       type: select_one
       options:
       - English
       - Spanish
       - French
+      - Other
       required: true
-    - id: 21
-      name: student_nationality
-      label: Student Nationality
-      hint: null
+    - id: 6
+      name: home_address
+      label: Home address
+      hint: Enter the street address, city, state, and ZIP where the student lives.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: applying_grade
+      label: Grade applying for
+      hint: Select the grade level the student is applying to enter.
       type: select_one
       options:
-      - American
-      - Chinese
-      - Indian
+      - Pre-Kindergarten
+      - Kindergarten
+      - Grade 1
+      - Grade 2
+      - Grade 3
+      - Grade 4
+      - Grade 5
+      - Grade 6
+      - Grade 7
+      - Grade 8
+      - Grade 9
+      - Grade 10
+      - Grade 11
+      - Grade 12
       required: true
-    - id: 22
-      name: student_height
-      label: Student Height
-      hint: null
-      type: number
+    - id: 8
+      name: current_school
+      label: Current or most recent school
+      hint: Enter the name of the school the student attends now or last attended. Optional.
+      type: text
       options: []
-      required: true
-    - id: 23
-      name: student_weight
-      label: Student Weight
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 24
-      name: student_height_unit
-      label: Student Height Unit
-      hint: null
-      type: select_one
-      options:
-      - feet
-      - inches
-      required: true
-    - id: 25
-      name: student_document_id
-      label: Student Document ID
-      hint: null
+      required: false
+    - id: 9
+      name: parent_name
+      label: Parent or guardian full name
+      hint: Enter the full name of the parent or guardian submitting this application.
       type: text
       options: []
       required: true
-    - id: 26
-      name: guardian_document_id
-      label: Guardian Document ID
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 27
-      name: student_parent_guardian_name
-      label: Student Parent Guardian Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 28
-      name: student_parent_guardian_phone
-      label: Student Parent Guardian Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 29
-      name: student_parent_guardian_email
-      label: Student Parent Guardian Email
-      hint: null
+    - id: 10
+      name: parent_email
+      label: Parent or guardian email
+      hint: We will send all admission correspondence to this address.
       type: email
       options: []
       required: true
-    - id: 30
-      name: student_remarks
-      label: Student Remarks
-      hint: null
+    - id: 11
+      name: parent_phone
+      label: Parent or guardian phone
+      hint: Enter the phone number where we can reach the parent or guardian.
       type: text
       options: []
       required: true
-    - id: 31
-      name: student_parent_signature
-      label: Student Parent Signature
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 32
-      name: student_signature
-      label: Student Signature
-      hint: null
-      type: note
+    - id: 12
+      name: student_email
+      label: Student email (optional)
+      hint: Enter the student's email only if they have one and should receive copies of correspondence.
+      type: email
       options: []
       required: false
-    - id: 33
-      name: student_dob
-      label: Student DOB
-      hint: null
-      type: date
+    - id: 13
+      name: emergency_contact_name
+      label: Emergency contact name
+      hint: Enter the name of the person to contact in an emergency if the parent or guardian cannot be reached.
+      type: text
       options: []
       required: true
-    - id: 34
-      name: student_start_date
-      label: Student Start Date
-      hint: null
-      type: date
+    - id: 14
+      name: emergency_contact_phone
+      label: Emergency contact phone
+      hint: Enter the phone number of the emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: additional_info
+      label: Additional information (optional)
+      hint: Tell us anything else you want the admission committee to consider, such as special circumstances or programs of interest.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: signature
+      label: Parent or guardian signature
+      hint: Type your full name to confirm that the information provided is accurate and that you are authorized to submit this application.
+      type: text
       options: []
       required: true

@@ -4,98 +4,110 @@ inputSchema:
     title: School Transport Survey
     pages:
     - id: 1
-      name: introduction
-      label: school_transport_survey_form
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: respondent_role
+      label: You Are Completing This As
+      hint: Select your relationship to the student.
+      type: select_one
+      options:
+      - Parent Or Guardian
+      - Student
+      - Teacher
+      - School Staff
+      required: true
     - id: 2
-      name: section_1_head
-      label: what_is_the_transport_schemes_in_your_school
-      hint: null
+      name: school_name
+      label: School Name
+      hint: The name of the school the student attends.
       type: text
       options: []
       required: false
     - id: 3
-      name: section_1_transport_schemes
-      label: section_1_transport_schemes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: section_2_head
-      label: transport_frequencies
-      hint: null
+      name: grade_level
+      label: Student Grade Or Year Level
+      hint: The student's grade or year level, if applicable.
       type: text
       options: []
       required: false
+    - id: 4
+      name: transport_modes
+      label: How Does The Student Usually Travel To School
+      hint: Select all the ways the student usually gets to school.
+      type: select_multiple
+      options:
+      - Walking
+      - Bicycle Or Scooter
+      - School Bus
+      - Public Bus
+      - Car Drop-off
+      - Carpool
+      - Other
+      required: true
     - id: 5
-      name: section_2_transport_frequencies
-      label: transport_frequencies
-      hint: null
+      name: travel_time
+      label: Approximate Travel Time To School
+      hint: Select how long the journey to school usually takes.
+      type: select_one
+      options:
+      - Under 15 minutes
+      - 15 to 30 minutes
+      - 30 to 45 minutes
+      - Over 45 minutes
+      required: true
+    - id: 6
+      name: distance
+      label: Approximate Distance From Home To School
+      hint: Select the approximate distance of the journey, if known.
+      type: select_one
+      options:
+      - Under 1 km
+      - 1 to 3 km
+      - 3 to 5 km
+      - Over 5 km
+      required: false
+    - id: 7
+      name: transport_schemes
+      label: Transport Schemes Available At The School
+      hint: Select all transport schemes that are available at the school.
+      type: select_multiple
+      options:
+      - School Bus Service
+      - Subsidized Public Transit
+      - Walking Bus
+      - Carpool Program
+      - None
+      - Not Sure
+      required: false
+    - id: 8
+      name: frequency
+      label: How Often Does The Student Use School Transport
+      hint: Select how often the student uses school-provided transport.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Occasionally
+      - Never
+      required: false
+    - id: 9
+      name: safety_concerns
+      label: Are There Any Safety Concerns On The Way To School
+      hint: Select whether there are any safety concerns about the journey.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 6
-      name: transport_frequencies_1
-      label: daily
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: transport_frequencies_2
-      label: weekly
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: section_3_head
-      label: transport_modes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: transport_modes
-      label: transport_modes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 10
-      name: section_4_head
-      label: survey_comments
-      hint: null
+      name: safety_details
+      label: If Yes, Please Describe The Concerns
+      hint: Describe the safety concerns so the school can address them.
       type: text
       options: []
       required: false
     - id: 11
       name: comments
-      label: comments
-      hint: null
+      label: Additional Comments Or Suggestions
+      hint: Anything else you would like to share about school transport.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: survey_comments_2
-      label: survey_comments_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

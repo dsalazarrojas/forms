@@ -1,184 +1,153 @@
 inputSchema:
   type: object
   properties:
-    title: rehab_application_form
+    title: Rehabilitation Program Application Form
     pages:
     - id: 1
-      name: patient_details
-      label: Patient Details
-      hint: null
+      name: applicant_full_name
+      label: Applicant Full Name
+      hint: Your full legal name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to identify your records and confirm program age requirements.
+      type: date
+      options: []
+      required: true
+    - id: 3
       name: application_date
       label: Application Date
-      hint: null
+      hint: The date you are submitting this application.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: intake_form
-      label: Intake Form
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: The best daytime number for the admissions team to reach you.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: contact_email
+      label: Email Address
+      hint: Where you want application updates and next steps sent.
+      type: email
+      options: []
+      required: true
     - id: 6
-      name: treatment_plan
-      label: Treatment Plan
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: home_address
+      label: Home Address
+      hint: Your current street address, city, and postal code.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: treatment_start_date
-      label: Treatment Start Date
-      hint: null
-      type: date
+      name: emergency_contact_name_and_number
+      label: Emergency Contact Name and Number
+      hint: Someone we can contact in an urgent situation, with their relationship to you.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: treatment_end_date
-      label: Treatment End Date
-      hint: null
-      type: date
+      name: referring_professional
+      label: Referring Professional
+      hint: Optional - the doctor, counselor, or agency that referred you, if any.
+      type: text
       options: []
       required: false
     - id: 9
-      name: follow_up_date
-      label: Follow Up Date
-      hint: null
-      type: date
+      name: medical_history
+      label: Medical History
+      hint: Summarize relevant conditions, injuries, surgeries, and allergies.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: notes
-      label: Notes
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List prescription drugs, supplements, and doses you take today.
       type: text
       options: []
       required: false
     - id: 11
-      name: contact_person
-      label: Contact Person
-      hint: null
+      name: previous_rehab_episodes
+      label: Previous Rehabilitation Episodes
+      hint: Note any earlier rehab stays or therapy programs, with rough dates and outcomes.
       type: text
       options: []
       required: false
     - id: 12
-      name: rehab_center_address
-      label: Rehab Center Address
-      hint: null
+      name: treatment_goals
+      label: Treatment Goals
+      hint: In your own words, what do you want to achieve through the program?
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: contact_info_2
-      label: Contact Info 2
-      hint: null
-      type: text
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: When you could realistically begin, if admitted.
+      type: date
       options: []
       required: false
     - id: 14
-      name: medical_history_2
-      label: Medical History 2
-      hint: null
+      name: insurance_details
+      label: Insurance Details
+      hint: Insurer name and policy number, or write "self-pay".
       type: text
       options: []
       required: false
     - id: 15
-      name: rehab_center_info
-      label: Rehab Center Info
-      hint: null
+      name: preferred_location
+      label: Preferred Program Location
+      hint: The rehab center or site you are applying to, if the program runs in several places.
       type: text
       options: []
       required: false
     - id: 16
-      name: treatment_goals
-      label: Treatment Goals
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the admissions team should know, including accessibility needs.
       type: text
       options: []
       required: false
     - id: 17
-      name: patient_status_update
-      label: Patient Status Update
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: discharge_date
-      label: Discharge Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: contact_info_3
-      label: Contact Info 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: medical_info
-      label: Medical Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: discharge_info
-      label: Discharge Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: contact
-      label: Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: treatment_outcome
-      label: Treatment Outcome
-      hint: null
+      name: contact_consent
+      label: Contact Consent
+      hint: How you give us permission to respond to this application.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: contact_info_4
-      label: Contact Info 4
-      hint: null
+      - I consent to contact by phone and email
+      - Contact me by email only
+      - Do not discuss my application with anyone but me
+      required: true
+    - id: 18
+      name: applicant_signature
+      label: Applicant Typed Signature
+      hint: Type your full legal name to confirm the information above is accurate to the best of your knowledge.
       type: text
       options: []
+      required: true
+    - id: 19
+      name: office_use_status
+      label: Office Use - Application Status
+      hint: For admissions staff only - applicants leave blank.
+      type: select_one
+      options:
+      - Received
+      - Under review
+      - Accepted
+      - Waitlisted
+      - Not accepted
       required: false
-    - id: 25
-      name: notes_2
-      label: Notes 2
-      hint: null
-      type: text
+    - id: 20
+      name: office_use_follow_up_date
+      label: Office Use - Follow-Up Date
+      hint: For admissions staff scheduling the next review step.
+      type: date
       options: []
       required: false

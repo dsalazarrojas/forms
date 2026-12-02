@@ -1,194 +1,173 @@
 inputSchema:
   type: object
   properties:
-    title: small_business_credit_application_form
+    title: Small Business Credit Application
     pages:
     - id: 1
       name: business_name
       label: Business Name
-      hint: null
+      hint: Legal name of the business as registered.
       type: text
       options: []
       required: true
     - id: 2
       name: street_address
       label: Street Address
-      hint: null
+      hint: Primary business address, street and number.
       type: text
       options: []
       required: true
     - id: 3
       name: city
       label: City
-      hint: null
+      hint: City where the business is located.
       type: text
       options: []
       required: true
     - id: 4
       name: state
-      label: State
-      hint: null
+      label: State or Territory
+      hint: Two-letter abbreviation, for example CA or NY.
       type: text
       options: []
       required: true
     - id: 5
       name: zip_code
-      label: Zip Code
-      hint: null
+      label: ZIP Code
+      hint: Five-digit ZIP or ZIP+4.
       type: text
       options: []
       required: true
     - id: 6
       name: business_type
-      label: Business Type
-      hint: null
+      label: Business Structure
+      hint: Legal structure of the business.
       type: select_one
       options:
-      - Small
-      - Medium
-      - Large
+      - Sole Proprietorship
+      - LLC
+      - Partnership
+      - Corporation
+      - Nonprofit
       required: true
     - id: 7
       name: business_description
       label: Business Description
-      hint: null
+      hint: One or two sentences describing what the business does.
       type: text
       options: []
       required: false
     - id: 8
       name: owner_name
-      label: Owner Name
-      hint: null
+      label: Owner Full Name
+      hint: Primary owner or authorized applicant.
       type: text
       options: []
       required: true
     - id: 9
       name: owner_address
       label: Owner Address
-      hint: null
+      hint: Residential or mailing address for the owner.
       type: text
       options: []
       required: true
     - id: 10
       name: owner_phone_number
       label: Owner Phone Number
-      hint: null
+      hint: Best number to reach the owner about this application.
       type: text
       options: []
       required: true
     - id: 11
       name: owner_email
       label: Owner Email
-      hint: null
+      hint: Email for application updates and verification requests.
       type: email
       options: []
-      required: false
+      required: true
     - id: 12
       name: owner_dob
-      label: Owner's Date of Birth
-      hint: null
+      label: Owner Date of Birth
+      hint: Used for identity verification as required by the lender.
       type: date
       options: []
       required: false
     - id: 13
-      name: owner_ss_number
-      label: Social Security Number
-      hint: null
+      name: owner_ssn_last4
+      label: Last 4 Digits of SSN
+      hint: Only the last four digits are needed for initial screening; full SSN will be requested securely if needed.
       type: text
       options: []
-      required: true
+      required: false
     - id: 14
       name: bank_name
       label: Bank Name
-      hint: null
+      hint: Name of the bank where business funds are held.
       type: text
       options: []
       required: true
     - id: 15
       name: bank_routing_number
       label: Bank Routing Number
-      hint: null
+      hint: Nine-digit routing number for verification.
       type: text
       options: []
-      required: true
+      required: false
     - id: 16
       name: business_employees
       label: Number of Employees
-      hint: null
+      hint: Current headcount including the owner if applicable.
       type: number
       options: []
       required: true
     - id: 17
       name: years_in_business
       label: Years in Business
-      hint: null
+      hint: How long the business has been operating.
       type: number
       options: []
       required: true
     - id: 18
       name: business_years_in_industry
-      label: Business Years in Industry
-      hint: null
+      label: Years in Industry
+      hint: Owner or business experience in this industry overall.
       type: number
       options: []
       required: false
     - id: 19
-      name: owner_employer_id
-      label: Owner's Employer ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: owner_credit_score
-      label: Owner Credit Score
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: bank_account_holder
-      label: Bank Account Holder
-      hint: null
-      type: select_one
-      options:
-      - First Name
-      - Last Name
-      - Business Name
-      required: false
-    - id: 22
       name: bank_account_type
       label: Bank Account Type
-      hint: null
+      hint: Type of account that will be linked for funding or repayment.
       type: select_one
       options:
-      - Checking
-      - Savings
-      - Credit
-      required: false
-    - id: 23
-      name: owner_credit_authorized
-      label: Owner Credit Authorized
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
+      - Business Checking
+      - Business Savings
+      - Other
       required: true
-    - id: 24
+    - id: 20
+      name: owner_credit_authorized
+      label: Authorize Credit Check?
+      hint: You must consent before a credit inquiry is performed.
+      type: select_one
+      options:
+      - 'Yes, I Authorize a Credit Check'
+      - 'No, Do Not Run a Credit Check'
+      required: true
+    - id: 21
       name: owner_employment_status
       label: Owner Employment Status
-      hint: null
+      hint: Current employment situation of the primary owner.
       type: select_one
       options:
-      - Employed
-      - Self Employed
+      - Self-Employed Full Time
+      - Employed and Operating Business Part Time
       - Retired
+      - Other
       required: true
-    - id: 25
+    - id: 22
       name: owner_income
-      label: Owner Income
-      hint: null
+      label: Annual Business Revenue (USD)
+      hint: Gross annual revenue for the most recent twelve months.
       type: number
       options: []
       required: true

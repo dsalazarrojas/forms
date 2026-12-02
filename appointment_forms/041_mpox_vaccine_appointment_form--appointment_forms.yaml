@@ -1,54 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: mpox_vaccine_appointment_form
+    title: Mpox Vaccine Appointment Request Form
     pages:
     - id: 1
-      name: vaccine_name
-      label: Vaccine Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: patient_name
-      label: Patient Name
-      hint: null
+      label: Patient Full Name
+      hint: Enter the full name of the person receiving the vaccine
       type: text
       options: []
-      required: false
-    - id: 3
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: appointment_date
-      label: Appointment Date
-      hint: null
+      required: true
+    - id: 2
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to verify age eligibility for the dose
       type: date
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: contact_number
+      label: Phone Number
+      hint: Best number to reach you for appointment updates
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: email
+      label: Email Address
+      hint: Where to send confirmation and preparation instructions
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: appointment_time
-      label: Appointment Time
-      hint: null
-      type: time
+      name: appointment_date
+      label: Preferred Appointment Date
+      hint: When you would like to be seen
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: vaccine_dose
-      label: Vaccine Dose
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: appointment_time
+      label: Preferred Time
+      hint: Choose the time window that works best for you
+      type: select_one
+      options:
+      - Morning (8 AM - 12 PM)
+      - Afternoon (12 PM - 4 PM)
+      - Evening (4 PM - 6 PM)
+      required: true
     - id: 7
-      name: patient_age
-      label: Patient Age
-      hint: null
-      type: number
+      name: vaccine_dose
+      label: Dose Requested
+      hint: Select which dose you are scheduling
+      type: select_one
+      options:
+      - First Dose
+      - Second Dose
+      - Unsure / Need Guidance
+      required: true
+    - id: 8
+      name: clinic_location
+      label: Preferred Clinic or Location
+      hint: Where you would like to be seen, if your system has multiple sites
+      type: text
       options: []
       required: false
+    - id: 9
+      name: eligibility_notes
+      label: Eligibility or Exposure Information
+      hint: Brief context that helps staff confirm scheduling priority, if applicable
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: consent_ack
+      label: I understand this form requests an appointment and does not guarantee eligibility or vaccine availability
+      hint: Check to confirm you understand this is a scheduling request
+      type: select_one
+      options:
+      - Yes, I understand
+      required: true

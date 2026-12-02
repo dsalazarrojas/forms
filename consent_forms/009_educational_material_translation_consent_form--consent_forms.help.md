@@ -1,24 +1,31 @@
-# educational-material-translation-consent-form - Help Guide
+# Educational Material Translation Consent — Help Guide
+
 ## Purpose
-The educational material translation consent form is used to gather consent and information from participants and translators for the translation of educational materials.
+This form records whether a family consents to having a student's educational materials translated into a specific language. Schools, tutoring programs, and adult-education providers use it before sending handouts, report cards, IEP summaries, or notices out for translation. It captures exactly which materials are covered, which language is requested, and how long the permission lasts. Staff keep the completed form with the student's file so translators and teachers know what may be translated without asking again.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide your participant information on page 2.
-2. Indicate your consent for translation on page 3.
-3. Enter your translator information on page 4 (if applicable).
-4. Confirm your translation consent on page 5.
-5. Enter the translation date on page 6.
-6. Enter the translation time (if applicable) on page 7.
-7. Add any additional notes on page 8.
+1. Enter the student or participant's full name, plus a guardian name if they are under 18.
+2. Provide a contact email so the program can confirm receipt and deliver finished translations.
+3. Select every type of material the consent should cover and choose the target language.
+4. Choose how long the consent lasts, then record your consent decision.
+5. Sign off with today's date; the translator completes the attestation section later.
 
 ## Field-by-Field Explanation
+* **Student Or Participant Name** (`participant_name`, text, required): Identifies whose materials may be translated.
+* **Parent Or Guardian Name** (`guardian_name`, text, optional): Needed only when the participant is a minor.
+* **Contact Email** (`contact_email`, email, required): Used for confirmation and delivery of translated files.
+* **Materials To Translate** (`materials_to_translate`, select_multiple, required): Defines the exact scope of the permission.
+* **Target Language** (`target_language`, select_one, required): The language requested for translation.
+* **Other Language** (`other_language`, text, optional): Fill in only if your language is not listed.
+* **Consent Scope** (`translation_scope`, select_one, required): Whether this covers one document set or the whole school year.
+* **Consent Decision** (`consent_decision`, select_one, required): Records a clear yes or no from the family.
+* **Translator Or Service Name** (`translator_name`, text, optional): Who performs the translation, once assigned.
+* **Translator Accuracy Attestation** (`accuracy_attestation`, select_one, optional): The translator's statement that the work is faithful to the source.
+* **Consent Date** (`consent_date`, date, required): When consent was given.
+* **Staff Notes** (`staff_notes`, text, optional): Internal scheduling and follow-up reminders.
 
-* **Participant Information** (text, required): Fill in your participant information, including your name and any other relevant details.
-* **Participant Translation Consent** (select multiple, required): Select all the translations you consent to. You can choose 'Yes' for each translation you are comfortable with.
-* **Translator Information** (text, optional): If you are a translator, enter your information here. This field is not required but is useful for tracking and record-keeping.
-* **Translator Translation Consent** (select one, required): Confirm that you are the translator and that you agree to the terms of the translation process. Choose 'Yes' to indicate your consent.
-* **Translation Date** (date, required): Enter the date of the translation.
-* **Translation Time** (time, optional): Enter the time of the translation, if applicable.
-* **Notes** (note, optional): Add any additional notes or comments about the translation process.
+## Tips
+Choose the narrowest scope that meets your needs — you can always submit a new form later to widen it. Keep the original English versions of all materials even after translation.
+
+## Before publishing
+A translated document is a courtesy aid, not a certified interpretation; for legally significant documents such as formal evaluation reports, follow your district's language-access policy. Consent is voluntary and can be withdrawn at any time by contacting the program office — note in your process how withdrawals are honored. Do not attach or paste the contents of confidential records (evaluations, health notes) into this form itself; it authorizes translation but should not hold the underlying records.

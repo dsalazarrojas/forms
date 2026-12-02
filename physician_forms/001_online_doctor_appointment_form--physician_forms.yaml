@@ -1,112 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: online-doctor-appointment-form
+    title: Online Doctor Appointment Request Form
     pages:
     - id: 1
       name: practice_name
-      label: Practice Name
-      hint: null
+      label: Practice or Clinic Name
+      hint: Type the name of the practice or clinic you would like to book with.
       type: text
       options: []
       required: true
     - id: 2
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: doctor_name
+      label: Preferred Doctor
+      hint: Optional. Enter the name of a specific doctor if you would like to see them; otherwise leave blank.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 3
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: patient_name
+      label: Patient Full Name
+      hint: Enter the full name of the person the appointment is for.
+      type: text
       options: []
       required: true
     - id: 4
-      name: doctor_name
-      label: Doctor Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: patient_name
-      label: Patient Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will send your booking confirmation and any reminders to this address.
       type: email
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A number where the office can reach you if the appointment needs to be rescheduled.
       type: text
       options: []
       required: true
-    - id: 8
-      name: availability
-      label: Availability
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: availability_date
-      label: Availability Date
-      hint: null
+    - id: 6
+      name: appointment_date
+      label: Preferred Appointment Date
+      hint: Pick the date you would like to visit. If the day is full, the office will offer an alternative.
       type: date
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 7
+      name: appointment_time
+      label: Preferred Appointment Time
+      hint: Pick a time that works for you. The office will confirm the exact time.
+      type: time
+      options: []
+      required: true
+    - id: 8
       name: appointment_duration
-      label: Appointment Duration
-      hint: null
+      label: Appointment Duration (Minutes)
+      hint: Optional. Enter how long you expect the appointment to take, for example 15 or 30 minutes.
       type: number
       options: []
       required: false
+    - id: 9
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Optional. Briefly say why you need an appointment so the office can book the right length and type of visit.
+      type: note
+      options: []
+      required: false
+    - id: 10
+      name: availability
+      label: Other Availability
+      hint: Optional. List any other days or times that work for you if your first choice is unavailable.
+      type: text
+      options: []
+      required: false
     - id: 11
-      name: appointment_time
-      label: Appointment Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: appointment_date
-      label: Appointment Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: appointment_time
-      label: Appointment Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
       name: follow_up
-      label: Follow Up
-      hint: null
+      label: Is This a Follow-Up Visit?
+      hint: Choose Yes if this appointment continues care from a recent visit.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 15
+    - id: 12
       name: patient_notes
-      label: Patient Notes
-      hint: null
+      label: Notes for the Doctor
+      hint: Optional. Add anything else the office should know when scheduling. Do not enter sensitive medical details here; the doctor will collect those during the visit.
       type: note
       options: []
       required: false

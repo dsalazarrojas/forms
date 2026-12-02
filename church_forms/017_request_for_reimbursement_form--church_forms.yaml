@@ -1,119 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: request_for_reimbursement_form
+    title: Church Expense Reimbursement Request
     pages:
     - id: 1
       name: request_info
-      label: Request Info
-      hint: null
+      label: Request Title
+      hint: Short summary of the request, for example "Youth group pizza night supplies".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date_range
-      label: Date
-      hint: null
-      type: date
+      name: user_info
+      label: Requested By
+      hint: Your full name as it should appear on the reimbursement check or transfer.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: date_start
-      label: Start Date
-      hint: null
-      type: date
+      name: user_email
+      label: Email Address
+      hint: Email the treasurer can reach you at with questions about this request.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: date_end
-      label: End Date
-      hint: null
-      type: date
+      name: user_phone
+      label: Phone Number
+      hint: Optional daytime phone number.
+      type: text
       options: []
       required: false
     - id: 5
-      name: expense_info
-      label: Expense Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: expense_amount
-      label: Expense Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
       name: expense_date
-      label: Date
-      hint: null
+      label: Date of Expense
+      hint: The date you paid, as shown on the receipt.
       type: date
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 6
       name: expense_description
-      label: Description
-      hint: null
+      label: Expense Description
+      hint: What was purchased and why, including the ministry, event, or budget line it supported.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: expense_receipt
-      label: Receipt
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 7
       name: expense_category
-      label: Category
-      hint: null
+      label: Expense Category
+      hint: Pick the category that best matches how your church tracks spending.
       type: select_one
       options:
-      - category1
-      - category2
-      - category3
-      - category4
-      - category5
-      - category6
-      - category7
+      - Ministry supplies
+      - Food and refreshments
+      - Equipment
+      - Travel and mileage
+      - Utilities or facilities
+      - Other
+      required: true
+    - id: 8
+      name: expense_amount
+      label: Reimbursement Amount
+      hint: The exact amount from your receipts, in local currency.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: expense_receipt
+      label: Receipt Reference
+      hint: Describe the receipts attached or where originals are held, for example "2 itemized receipts stapled to office copy".
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: payment_method
+      label: Preferred Payment Method
+      hint: How you would like to be repaid, if your church offers a choice.
+      type: select_one
+      options:
+      - Check
+      - Bank transfer
+      - Cash
       required: false
     - id: 11
-      name: user_info
-      label: User Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: user_email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: user_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: user_receipt
-      label: Receipt
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
       name: manager_approval
-      label: Manager Approval
-      hint: null
-      type: select_multiple
+      label: Treasurer Decision (Office Use Only)
+      hint: Completed by the treasurer or finance team after reviewing receipts and budget availability.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: true
+      - Approved
+      - Approved with changes
+      - Declined
+      required: false

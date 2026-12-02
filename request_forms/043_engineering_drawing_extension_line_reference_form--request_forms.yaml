@@ -4,193 +4,121 @@ inputSchema:
     title: Engineering Drawing Extension Line Reference Form
     pages:
     - id: 1
-      name: main_page
-      label: Main Page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: requestor_info
-      label: Requestor Information
-      hint: null
-      type: select_one
-      options:
-      - Requestor
-      - Engineer
-      - Drafter
-      - Manager
-      - Other
-      - Not Specified
-      required: false
-    - id: 3
-      name: drawing_info
-      label: Drawing-Info
-      hint: null
+      name: requestor_name
+      label: Requestor Name
+      hint: Enter your full name so the drawing team knows who submitted this request.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: requestor_role
+      label: Your Role
+      hint: Select the role you hold in relation to the drawing, such as engineer or drafter.
+      type: select_one
+      options:
+      - Engineer
+      - Drafter
+      - Designer
+      - Manager
+      - Other
+      required: true
+    - id: 3
+      name: email
+      label: Work Email
+      hint: We use this to send you updates on the drawing change request.
+      type: email
+      options: []
+      required: true
     - id: 4
       name: drawing_number
       label: Drawing Number
-      hint: null
+      hint: Enter the drawing number as shown in the title block of the drawing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: change_info
-      label: Change-Info
-      hint: null
+      name: drawing_revision
+      label: Drawing Revision
+      hint: Optional. Enter the revision letter or number of the current drawing.
       type: text
       options: []
       required: false
     - id: 6
-      name: supporting_files
-      label: Supporting Files
-      hint: null
-      type: note
+      name: sheet_number
+      label: Sheet Number
+      hint: Optional. If the drawing has multiple sheets, enter the relevant sheet number.
+      type: text
       options: []
       required: false
     - id: 7
-      name: review_comments
-      label: Review Comments
-      hint: null
-      type: select_multiple
-      options:
-      - Accept
-      - Reject
-      - Conditional
-      required: false
+      name: extension_line_location
+      label: Extension Line Location
+      hint: Describe exactly where on the drawing the extension lines need attention, such as a view label, part callout, or dimension cluster.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - engineering
-      - drafting
-      - other
-      - not-assigned
-      required: false
+      name: change_description
+      label: Change Description
+      hint: Describe what needs to be added, moved, or corrected with the extension lines and related dimensions.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - active
-      - inactive
+      name: reason_for_change
+      label: Reason for Change
+      hint: Optional. Explain why the change is needed, such as a tolerance issue, an update to the design, or a markup from review.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: due_date
-      label: Due-Date
-      hint: null
-      type: date
+      name: reference_file
+      label: Reference File Name
+      hint: Optional. If you have a marked-up file or reference image, note its file name here so the team can locate it.
+      type: text
       options: []
       required: false
     - id: 11
-      name: created_by
-      label: Created-By
-      hint: null
-      type: text
-      options: []
+      name: assigned_team
+      label: Assigned Team
+      hint: Select the team that should handle this change, if you know it.
+      type: select_one
+      options:
+      - Engineering
+      - Drafting
+      - Quality Assurance
+      - Unassigned
       required: false
     - id: 12
-      name: created_at
-      label: Created-At
-      hint: null
-      type: time
+      name: due_date
+      label: Due Date
+      hint: Enter the date by which the drawing change should be completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 13
-      name: updated_by
-      label: Updated-By
-      hint: null
-      type: text
-      options: []
+      name: status
+      label: Request Status
+      hint: Leave as New when submitting. The drawing team updates this as the request moves forward.
+      type: select_one
+      options:
+      - New
+      - In Review
+      - Approved
+      - Rejected
+      - Completed
       required: false
     - id: 14
-      name: updated_at
-      label: Updated-At
-      hint: null
-      type: time
+      name: submission_date
+      label: Submission Date
+      hint: Enter today's date. This is when the request is considered received.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 15
-      name: submitted_by
-      label: Submitted-By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: submitted_at
-      label: Submitted-At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: submitted_date
-      label: Submitted-Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Optional. Add any other information the drawing team should know about this request.
       type: text
-      options: []
-      required: false
-    - id: 19
-      name: attachments
-      label: Attachments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: request_id
-      label: Request ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_created_date
-      label: Form-Created-Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: form_updated_date
-      label: Form-Updated-Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: submitted_date_utc
-      label: Submitted-Date-Utc
-      hint: null
-      type: date
       options: []
       required: false

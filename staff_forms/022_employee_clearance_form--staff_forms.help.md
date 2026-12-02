@@ -1,51 +1,30 @@
 # Employee Clearance Form - Help Guide
+
 ## Purpose
-The employee clearance form is used to collect information necessary for determining an employee's eligibility to work with sensitive information or hold certain positions within the organization.
+This form documents that a departing or transferring employee has returned property and settled obligations before their last day. It is used by HR, the employee, their manager, and clearance desk officers across IT, facilities, finance, and records. The form captures identity, timing, which department sign-offs are complete, and any remaining exceptions in one auditable record.
 
 ## How To Complete This Form
-1. Select "Background Checks" and choose the relevant background checks required for your position. 
-2. Enter the "Health Clearance" date, if applicable.
-3. Provide any necessary "Security Information" in the text field.
-4. Enter any "Employee Clearance Notes" in the text field.
-5. Select whether the employee has an "Employee Id" or not.
-6. Enter the employee's "Department" and "Manager Name".
-7. Select whether the manager has a "Manager Id" or not.
-8. Choose the "Background Check Result".
-9. Select the "Clearance Level" for the employee.
-10. Enter the "Clearance Status" and "Clearance Date".
-11. Enter the "Security Clearance Expiration" date.
-12. Choose the "Employee Clearance" status.
-13. Select the "Clearance Type".
-14. Choose the "Background Check Status".
-15. Select whether the employee has "Clearances" or not.
-16. Select whether the manager has a "Manager Id".
-17. Enter the "Manager".
-18. Enter the "Background Check Date".
-19. Choose the "Background Check Result".
-20. Choose whether the employee has a "Clearance Note".
-21. Select the "Background Check" status.
+Enter the employee name, ID, department, title, and manager name, then record the last working day and the clearance reason. Mark each department clearance as it is obtained rather than all at once, note background and health clearance status where applicable, and select the security access level to be revoked. Add notes for any pending handovers and have HR confirm the final completion date.
+
 ## Field-by-Field Explanation
-* **Background Checks** (`background_checks`, `select_multiple`, required: false): Select all background checks that the employee needs to undergo.
-* **Health Clearance** (`health_clearance`, `date`, required: false): Enter the date of the employee's health clearance, if applicable.
-* **Security Information** (`security_info`, `text`, required: false): Provide any necessary security information for the employee.
-* **Employee Clearance Notes** (`employee_clearance_notes`, `note`, required: false): Enter any relevant notes about the employee's clearance.
-* **Employee Id** (`employee_id`, `select_one`, required: false): Select whether the employee has an "Employee Id".
-* **Department** (`department`, `text`, required: false): Enter the department the employee belongs to.
-* **Manager Name** (`manager_name`, `text`, required: false): Enter the name of the employee's manager.
-* **Manager Id** (`manager_id`, `select_one`, required: false): Select whether the manager has a "Manager Id".
-* **Background Check Result** (`background_check_result`, `select_one`, required: false): Choose the background check result.
-* **Clearance Level** (`clearance_level`, `number`, required: false): Select the clearance level for the employee.
-* **Clearance Status** (`clearance_status`, `text`, required: false): Enter the status of the employee's clearance.
-* **Clearance Date** (`clearance_date`, `date`, required: false): Enter the date of the employee's clearance.
-* **Security Clearance Expiration** (`security_clearance_expiration`, `date`, required: false): Enter the date of the security clearance expiration.
-* **Employee Clearance** (`employee_clearance`, `select_one`, required: false): Choose whether the employee has clearance or not.
-* **Clearance Type** (`clearance_type`, `text`, required: false): Select the type of clearance.
-* **Background Check Status** (`background_check_status`, `text`, required: false): Choose the background check status.
-* **Clearances** (`clearances`, `select_multiple`, required: false): Select all clearances the employee has.
-* **Manager Id** (`manager_id`, `select_one`, required: false): Select whether the manager has a "Manager Id".
-* **Manager** (`manager`, `text`, required: false): Enter the manager's name.
-* **Background Check Date** (`background_check_date`, `date`, required: false): Enter the date of the background check.
-* **Background Check Result** (`background_check_result`, `select_one`, required: false): Choose the background check result.
-* **Employee Name** (`employee_name`, `text`, required: false): Enter the employee's name.
-* **Clearance Note** (`clearance_note`, `select_one`, required: false): Choose whether the employee has a "Clearance Note".
-* **Background Check** (`background_check`, `select_multiple`, required: false): Select all background checks the employee needs to undergo.
+* **Employee Full Name** (`employee_name`, text, required): Name exactly as in HR records for filing.
+* **Employee ID** (`employee_id`, text, required): Payroll or staff number to avoid confusion between similar names.
+* **Department** (`department`, text, required): Unit the employee is leaving.
+* **Job Title** (`job_title`, text, optional): Current title; helps facilities and IT verify the correct equipment and access.
+* **Manager Name** (`manager_name`, text, required): Direct supervisor who verifies handover and return of team property.
+* **Last Working Day** (`last_working_day`, date, required): Final scheduled day — drives cutoff for systems and payroll.
+* **Clearance Type** (`clearance_type`, select one, required): Reason for clearance — resignation, contract end, transfer, retirement, or termination — since workflow differs.
+* **Department Clearances Obtained** (`department_clearances`, select multiple, optional): Check IT, badge and keys, library, finance, HR interview, and facilities as each signs off.
+* **Background Check Status** (`background_check_status`, select one, optional): Latest verification status for roles that require it; choose Not Required if inapplicable.
+* **Health Clearance Date** (`health_clearance_date`, date, optional): Occupational health sign-off date for roles with clinical or safety requirements.
+* **Security Access Level To Be Revoked** (`security_clearance_level`, select one, optional): Highest access held so IT knows what to revoke — not the outcome of a security adjudication.
+* **Clearance Notes** (`clearance_notes`, text, optional): Outstanding items, asset tags, or knowledge-transfer notes.
+* **Clearance Completion Date** (`clearance_date`, date, optional): When the last department signed — leave blank until fully cleared.
+* **HR Officer Name** (`hr_officer_name`, text, optional): HR staff providing final confirmation for the personnel file.
+
+## Before publishing
+This form records administrative clearance only and does not itself grant, deny, or confer any government security clearance or legal eligibility — remove any language suggesting regulatory determination. Customize the department checklist to your organization, add your privacy notice for handling personal data, and store completed clearances in the HR system with role-based access rather than shared drives. Require original sign-offs instead of bulk Yes ticks, and align revocation timing with your IT security policy. For involuntary separations, involve HR and legal before communicating outcomes via this form.
+
+## Tips
+* Complete clearances in order — IT and facilities last — so equipment is not recalled before knowledge transfer finishes.
+* Keep notes factual and specific; attach asset receipts rather than relying on memory.

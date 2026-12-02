@@ -1,102 +1,115 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: photo_release_permission_form
+    title: Photo Release Permission Form
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
+      name: subject_name
+      label: Name of Person Being Photographed
+      hint: The full name of the person granting the release.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: contact_email
+      label: Email Address
+      hint: Where we send a copy of the completed release for your records.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional. A number we can use if we have questions about this release.
       type: text
       options: []
       required: false
-    - id: 2
-      name: photo_release
-      label: Photo Release
-      hint: null
-      type: select_one
-      options:
-      - Full Release
-      - Limited Release
-      - No Release
-      required: false
-    - id: 3
-      name: photographer_details
-      label: Photographer Details
-      hint: null
-      type: select_multiple
-      options:
-      - Name
-      - Email
-      - Phone
-      - Address
-      - Photo ID Number
-      required: false
     - id: 4
-      name: event_details
-      label: Event Details
-      hint: null
+      name: address
+      label: Address
+      hint: Optional. Your address if you want it included in the release record.
       type: text
       options: []
       required: false
     - id: 5
+      name: event_name
+      label: Event or Photo Session Name
+      hint: The event, shoot, or project the photos were taken for.
+      type: text
+      options: []
+      required: true
+    - id: 6
       name: date_taken
-      label: Date Taken
-      hint: null
+      label: Date Photos Were Taken
+      hint: When the photographs or video were captured.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time_taken
-      label: Time Taken
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: consent_given
-      label: Consent Given
-      hint: null
+      name: location
+      label: Location
+      hint: Where the photos were taken.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: permitted_uses
+      label: Permitted Uses
+      hint: Select all ways the photos or video may be used.
+      type: select_multiple
+      options:
+      - Website and social media
+      - Print materials
+      - News and press
+      - Advertising and promotion
+      - Educational materials
+      required: true
+    - id: 9
+      name: release_scope
+      label: Scope of Release
+      hint: How broadly this release applies.
+      type: select_one
+      options:
+      - This event only
+      - This project only
+      - General ongoing use
+      required: true
+    - id: 10
+      name: grant_consent
+      label: Do You Grant Permission?
+      hint: Your decision on whether the media may be used as described.
+      type: select_one
+      options:
+      - 'Yes, I grant permission'
+      - 'No, I do not grant permission'
+      required: true
+    - id: 11
+      name: minor_subject
+      label: Is the Subject a Minor?
+      hint: If the person photographed is under 18, a parent or guardian must complete this form.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 8
-      name: signature
-      label: Signature
-      hint: null
-      type: note
+      required: true
+    - id: 12
+      name: grantor_name
+      label: Legal Name (Signature)
+      hint: The full legal name of the person granting the release. If the subject is a minor, a parent or guardian must sign.
+      type: text
       options: []
-      required: false
-    - id: 9
-      name: photo_release_type
-      label: Photo Release Type
-      hint: null
-      type: select_one
-      options:
-      - Model Release
-      - Property Release
-      - Commercial Release
-      required: false
-    - id: 10
-      name: photo_release_terms
-      label: Photo Release Terms
-      hint: null
-      type: select_multiple
-      options:
-      - Model Release
-      - Property Release
-      - Commercial Release
+      required: true
+    - id: 13
+      name: signature_date
+      label: Signature Date
+      hint: Today's date.
+      type: date
+      options: []
+      required: true
+    - id: 14
+      name: restrictions
+      label: Restrictions or Exclusions
+      hint: Any specific limits on how the photos or video may be used.
+      type: text
+      options: []
       required: false

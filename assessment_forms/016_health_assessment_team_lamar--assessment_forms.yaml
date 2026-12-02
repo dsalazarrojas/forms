@@ -1,89 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: health_assessment_team_lamar
+    title: Lamar Community Health Assessment Intake Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your legal last name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Select your date of birth
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_number
-      label: Contact Number
-      hint: null
+      label: Contact Phone Number
+      hint: Enter the best phone number to reach you, including area code
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: email_address
       label: Email Address
-      hint: null
+      hint: Enter your email address for assessment follow-up
       type: email
       options: []
       required: false
     - id: 6
       name: gender
       label: Gender
-      hint: null
+      hint: Select the option you identify with, or select Prefer not to answer
       type: select_one
       options:
-      - Male
       - Female
-      - Other
+      - Male
+      - Non-Binary
+      - Prefer to Self-Describe
+      - Prefer Not to Answer
       required: false
     - id: 7
       name: marital_status
       label: Marital Status
-      hint: null
-      type: select_multiple
+      hint: Select your current marital status
+      type: select_one
       options:
       - Single
       - Married
+      - Domestic Partnership
       - Widowed
       - Divorced
+      - Prefer Not to Answer
       required: false
     - id: 8
       name: address_line_1
-      label: Address Line 1
-      hint: null
+      label: Street Address
+      hint: Enter your street address
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: address_line_2
-      label: Address Line 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: city
       label: City
-      hint: null
+      hint: Enter your city of residence
       type: text
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 10
       name: state
       label: State
-      hint: null
+      hint: Enter your state or territory
       type: text
       options: []
+      required: true
+    - id: 11
+      name: zip_code
+      label: ZIP Code
+      hint: Enter your 5-digit ZIP code
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: Select how the health assessment team should contact you
+      type: select_one
+      options:
+      - Phone
+      - Email
+      - Either Phone or Email
       required: false
+    - id: 13
+      name: consent_acknowledgment
+      label: Consent to Be Contacted for Assessment Follow-Up
+      hint: Confirm that you consent to be contacted by the health assessment team at the details provided
+      type: select_one
+      options:
+      - Yes — I Consent to Be Contacted
+      - No — Do Not Contact Me at This Time
+      required: true

@@ -1,51 +1,27 @@
-# online_reputation_management_appointment_form - Help Guide
+# Online Reputation Management Consultation Form
+
 ## Purpose
-This form is used to schedule a consultation with a representative of a company.
+This form lets business owners, marketing managers, and individuals request a consultation on managing their online reputation. It is used by the requester to share contact and brand information, describe the primary concern, and propose a preferred date and time. The reputation-management team uses the details to prepare relevant examples and to confirm the appointment through the requester's preferred channel.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Click on the "Schedule a Consultation" tab.
-2. Fill in the required information:
-	* Company Name
-	* Available Time Slots ( select one or more time slots that fit your schedule)
-3. Provide your contact information:
-	* First Name
-	* Last Name
-	* Email (a valid email address)
-4. Choose your preferred contact method (required):
-	* Phone
-	* Email
-	* Mail
-5. Select your preferred language (optional):
-	* English
-	* Spanish
-	* French
-6. Select your preferred contact channel (optional):
-	* Phone
-	* Email
-	* Mail
-7. Choose your time zone (optional):
-	* EST
-	* PST
-	* CST
+## How to Complete This Form
+1. Enter your full name, company or brand name, email, and phone number.
+2. Add your website or profile link if the concern is tied to a specific page.
+3. Select your primary reputation concern and any consultation goals.
+4. Choose your preferred date, available time slots, time zone, and contact method, then add any additional details and submit.
 
 ## Field-by-Field Explanation
-* **Company Name** (`company_name`, text, required): Enter the name of your company.
-* **First Name** (`contact_first_name`, text, required): Enter your first name.
-* **Last Name** (`contact_last_name`, text, required): Enter your last name.
-* **Email** (`company_email`, email, required): Enter a valid email address for your company.
-* **Phone** (`company_phone`, text, optional): Enter your company's phone number.
-* **Preferred Contact Method** (`preferred_contact_method`, select_one, required): Choose how you would like to be contacted (Phone, Email, or Mail).
-* **Available Time Slots** (`available_time_slots`, select_multiple, required): Select one or more time slots that fit your schedule (09:00-11:00, 11:00-13:00, 14:00-16:00, 16:00-18:00).
-* **Preferred Language** (`preferred_language`, select_one, optional): Choose your preferred language (English, Spanish, French).
-* **Preferred Contact Channel** (`preferred_contact_channel`, select_one, optional): Choose your preferred contact channel (Phone, Email, Mail).
-* **Time Zone** (`time_zone`, select_one, optional): Choose your time zone (EST, PST, CST).
-* **Timezone Offset** (`timezone_offset`, text, optional): Enter your timezone offset (optional).
-* **Timezone Description** (`time_zone_description`, text, optional): Enter a description of your timezone (optional).
+* **Full Name** (`full_name`, text, required): The primary contact for the consultation.
+* **Company or Brand Name** (`company_name`, text, required): The business or personal brand you want to discuss.
+* **Email Address** (`email`, email, required): For confirmation and calendar invitation.
+* **Phone Number** (`phone`, text, required): For scheduling follow-up if needed.
+* **Website or Profile Link** (`website`, text, optional): The site or profile where the issue appears.
+* **Primary Reputation Concern** (`reputation_concern`, select one, required): Negative reviews, search results, social media, press coverage, impersonation, or preventive strategy.
+* **Consultation Goals** (`goals`, select multiple, optional): Topics such as monitoring, response strategy, building positive content, or search improvement.
+* **Preferred Consultation Date** (`preferred_date`, date, required): Your first-choice date.
+* **Available Time Slots** (`available_time_slots`, select multiple, required): One or more windows that work for you.
+* **Time Zone** (`time_zone`, select one, optional): Helps us schedule at the correct time.
+* **Preferred Contact Method** (`preferred_contact_method`, select one, required): How you want the confirmation — email, phone, or video call.
+* **Additional Details** (`additional_details`, text, optional): Brief context about platforms, examples, or questions for the consultant.
 
-## Tips
-* Make sure to enter a valid email address for your company.
-* Select one or more time slots that fit your schedule.
-* Choose your preferred contact method to ensure timely communication.
-* If you have any special requests or requirements, you can enter them in the "Timezone Description" field.
+## Before Publishing
+Tailor the concern and goal lists to services you actually provide and remove any you do not offer. This form schedules an advisory consultation only — it does not guarantee removal of reviews, search results, or press, and must not promise control over third-party platforms; state what the consultation can and cannot deliver and that legal takedown advice requires a qualified attorney. Keep company and contact data private, avoid requesting passwords or admin access through the form, and publish your consultation fees and cancellation policy alongside the form.

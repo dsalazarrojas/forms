@@ -1,114 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: it_operations_review_checklist
+    title: IT Operations Review Checklist
     pages:
     - id: 1
-      name: infrastructure
-      label: infrastructure
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: review_intro
+      label: Review Overview
+      hint: Use this checklist to review an IT operation or service and record the outcome of the review.
+      type: note
+      options: []
+      required: false
     - id: 2
-      name: network
-      label: network
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: performance
-      label: performance
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: security
-      label: security
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: goals
-      label: goals
-      hint: null
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Your full name as the person conducting the review.
       type: text
       options: []
       required: true
-    - id: 6
-      name: status
-      label: status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 7
-      name: actions
-      label: actions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 8
-      name: notes
-      label: notes
-      hint: null
-      type: note
+    - id: 3
+      name: reviewer_department
+      label: Reviewer Department
+      hint: The team or department you belong to.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: operation_name
+      label: IT Operation Reviewed
+      hint: The name of the IT operation, system, or service under review.
+      type: text
       options: []
       required: true
-    - id: 9
-      name: attachments
-      label: attachments
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 10
-      name: date
-      label: date
-      hint: null
+    - id: 5
+      name: review_date
+      label: Review Date
+      hint: The date the review took place.
       type: date
       options: []
       required: true
-    - id: 11
-      name: time
-      label: time
-      hint: null
+    - id: 6
+      name: review_time
+      label: Review Time
+      hint: Optional. The time the review took place.
       type: time
       options: []
-      required: true
-    - id: 12
-      name: attachments
-      label: _attachments
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
-      name: status
-      label: _status
-      hint: null
+      required: false
+    - id: 7
+      name: operation_status
+      label: Operation Status
+      hint: The current status of the operation at the time of review.
       type: select_one
       options:
       - Active
       - Inactive
+      - Under Review
+      required: true
+    - id: 8
+      name: infrastructure_adequate
+      label: Is Infrastructure Adequate?
+      hint: Are servers, databases, and other required infrastructure in place and functioning?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
+    - id: 9
+      name: network_stable
+      label: Is Network Connectivity Stable?
+      hint: Is the operation connected to the network and meeting connectivity requirements?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
+    - id: 10
+      name: performance_meets_standards
+      label: Does Performance Meet Standards?
+      hint: Does the operation meet its documented performance and availability standards?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
+    - id: 11
+      name: security_controls_effective
+      label: Are Security Controls Effective?
+      hint: Are access controls, patches, and security measures up to date and effective?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
+    - id: 12
+      name: operation_goals
+      label: Operation Goals
+      hint: Briefly describe the objectives and expected outcomes for this operation.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: actions_taken
+      label: Actions Taken or Planned
+      hint: List any corrective or improvement actions taken or planned as a result of the review.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: reviewer_notes
+      label: Reviewer Notes
+      hint: Add any additional comments, observations, or follow-up items from the review.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: documentation_attached
+      label: Documentation Attached
+      hint: Were supporting documents, screenshots, or reports attached to this review?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true

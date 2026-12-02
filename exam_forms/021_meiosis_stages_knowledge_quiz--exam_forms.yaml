@@ -15,254 +15,126 @@ inputSchema:
     title: Meiosis Stages Knowledge Quiz
     pages:
     - id: 1
-      name: meiosis_stages_name
-      label: Meiosis Stages Knowledge Quiz
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter your name so your quiz can be scored.
       type: text
       options: []
       required: false
     - id: 2
-      name: meiosis_name
-      label: Meiosis Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: meiosis_description
-      label: Meiosis Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: question_1
-      label: Question 1
-      hint: null
+      name: q1_meiosis_definition
+      label: Which process produces four genetically distinct haploid daughter cells from one diploid parent cell?
+      hint: Select the correct cell division process.
       type: select_one
       options:
-      - Meiosis is the process of
-      - Mitosis
-      - Both
-      - Neither
-      required: false
-    - id: 5
-      name: question_1_answer
-      label: Question 1 Answer
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 6
-      name: question_2
-      label: Question 2
-      hint: null
-      type: select_one
-      options:
-      - Meiotic division
-      - Mitotic division
-      - Both
-      - Neither
-      required: false
-    - id: 7
-      name: question_2_answer
-      label: Question 2 Answer
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 8
-      name: question_3
-      label: Question 3
-      hint: null
-      type: select_one
-      options:
-      - Interphase
-      - Interphase and anaphase
-      - Interphase and telophase
-      - Neither
-      required: false
-    - id: 9
-      name: question_3_answer
-      label: Question 3 Answer
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 10
-      name: question_4
-      label: Question 4
-      hint: null
-      type: select_one
-      options:
-      - Prophase
-      - Anaphase
-      - Both
-      - Neither
-      required: false
-    - id: 11
-      name: question_4_answer
-      label: Question 4 Answer
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 12
-      name: question_5
-      label: Question 5
-      hint: null
-      type: select_one
-      options:
-      - Interphase
-      - Anaphase
-      - Both
-      - Neither
-      required: false
-    - id: 13
-      name: question_5_answer
-      label: Question 5 Answer
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 14
-      name: question_6
-      label: Question 6
-      hint: null
-      type: select_one
-      options:
-      - Prophase
-      - Metaphase
-      - Both
-      - Neither
-      required: false
-    - id: 15
-      name: question_6_answer
-      label: Question 6 Answer
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 16
-      name: question_7
-      label: Question 7
-      hint: null
-      type: select_one
-      options:
-      - Anaphase
-      - Telophase
-      - Both
-      - Neither
-      required: false
-    - id: 17
-      name: question_7_answer
-      label: Question 7 Answer
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 18
-      name: question_8
-      label: Question 8
-      hint: null
-      type: select_one
-      options:
-      - Telophase
-      - Anaphase and telophase
-      - Both
-      - Neither
-      required: false
-    - id: 19
-      name: question_8_answer
-      label: Question 8 Answer
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 20
-      name: question_9
-      label: Question 9
-      hint: null
-      type: select_one
-      options:
-      - Mitosis is the process of
       - Meiosis
-      - Both
-      - Neither
-      required: false
-    - id: 21
-      name: question_9_answer
-      label: Question 9 Answer
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 22
-      name: question_10
-      label: Question 10
-      hint: null
+      - Mitosis
+      - Binary fission
+      - Both mitosis and meiosis
+      required: true
+    - id: 3
+      name: q2_crossing_over_phase
+      label: In which phase of meiosis do homologous chromosomes pair up and exchange genetic material?
+      hint: Select the phase where crossing over takes place.
       type: select_one
       options:
-      - Both
-      - Neither
-      - A
-      - B
-      required: false
-    - id: 23
-      name: question_10_answer
-      label: Question 10 Answer
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 24
-      name: question_11
-      label: Question 11
-      hint: null
+      - Prophase I
+      - Metaphase II
+      - Anaphase I
+      - Telophase II
+      required: true
+    - id: 4
+      name: q3_homologous_separation
+      label: During which stage do homologous chromosomes separate to opposite poles of the cell?
+      hint: Select the stage where homologous pairs are pulled apart.
       type: select_one
       options:
-      - Both
-      - Neither
-      - A
-      - B
-      required: false
-    - id: 25
-      name: question_11_answer
-      label: Question 11 Answer
-      hint: null
-      type: select_multiple
+      - Anaphase I
+      - Anaphase II
+      - Prophase I
+      - Metaphase I
+      required: true
+    - id: 5
+      name: q4_tetrad_alignment
+      label: In which phase do tetrads align along the metaphase plate?
+      hint: Select the phase where paired homologous chromosomes line up at the cell's middle.
+      type: select_one
       options:
-      - A
-      - B
-      - C
+      - Metaphase I
+      - Prophase II
+      - Anaphase I
+      - Telophase I
+      required: true
+    - id: 6
+      name: q5_sister_chromatid_separation
+      label: In which stage do sister chromatids separate and move to opposite poles?
+      hint: Select the stage where chromatids are pulled apart.
+      type: select_one
+      options:
+      - Anaphase II
+      - Anaphase I
+      - Metaphase II
+      - Prophase II
+      required: true
+    - id: 7
+      name: q6_outcome_of_meiosis_1
+      label: What is the direct outcome of meiosis I?
+      hint: Select what meiosis I produces.
+      type: select_one
+      options:
+      - Two haploid cells
+      - Two diploid cells
+      - Four haploid cells
+      - Four diploid cells
+      required: true
+    - id: 8
+      name: q7_total_daughter_cells
+      label: How many daughter cells does one parent cell produce after the complete process of meiosis?
+      hint: Select the total number of daughter cells produced.
+      type: select_one
+      options:
+      - Four
+      - Two
+      - Eight
+      - Sixteen
+      required: true
+    - id: 9
+      name: q8_chromosome_number_change
+      label: What happens to the chromosome number over the complete process of meiosis?
+      hint: Select how the chromosome number changes from start to finish.
+      type: select_one
+      options:
+      - It is halved
+      - It is doubled
+      - It stays the same
+      - It is quadrupled
+      required: true
+    - id: 10
+      name: q9_homologous_chromosomes
+      label: Which statement best describes homologous chromosomes?
+      hint: Select the correct description.
+      type: select_one
+      options:
+      - A pair of chromosomes with the same genes at corresponding positions
+      - Chromosomes that are identical copies of each other
+      - Chromosomes found only in prokaryotes
+      - Chromosomes that never carry the same genes
+      required: true
+    - id: 11
+      name: q10_genetic_variation
+      label: Which two processes during meiosis contribute most to genetic variation?
+      hint: Select the two processes that create genetic variety.
+      type: select_one
+      options:
+      - Crossing over and independent assortment
+      - Replication and transcription
+      - Cytokinesis and fertilization
+      - Mutation and translation
+      required: true
+    - id: 12
+      name: quiz_date
+      label: Quiz Date
+      hint: Enter the date the quiz is taken.
+      type: date
+      options: []
       required: false

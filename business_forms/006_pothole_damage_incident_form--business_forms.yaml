@@ -1,139 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: pothole_damage_incident_form
+    title: Pothole Damage Claim Report
     pages:
     - id: 1
-      name: submit
-      label: Submit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 2
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Enter the date the pothole caused damage to your vehicle.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: location
+      label: Location of Pothole
+      hint: Provide the street name, intersection, or nearest landmark where the pothole was located.
+      type: text
+      options: []
+      required: true
     - id: 3
       name: vehicle_damage_description
       label: Vehicle Damage Description
-      hint: null
+      hint: Describe the damage to your vehicle, including which part of the vehicle was affected.
       type: text
       options: []
       required: true
     - id: 4
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
+      name: damage_type
+      label: Damage Type
+      hint: Choose the category that best describes the damage caused by the pothole.
+      type: select_one
+      options:
+      - Dented Panel
+      - Scratch or Scrape
+      - Cracked Rim
+      - Bent Rim
+      - Flat Tire
+      - Suspension Issue
+      - Other
       required: true
     - id: 5
-      name: vehicle_type
-      label: Vehicle Type
-      hint: null
+      name: photo_or_video
+      label: Photo or Video Evidence
+      hint: Indicate the evidence you can provide. Be ready to attach a clear photo or video of the pothole and the damage.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Photo(s)
+      - Video
+      - None
       required: true
     - id: 6
-      name: vehicle_color
-      label: Vehicle Color
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: vehicle_type
+      label: Vehicle Type
+      hint: Select the type of vehicle you were driving when the damage occurred.
+      type: select_one
+      options:
+      - Car
+      - SUV
+      - Pickup Truck
+      - Van
+      - Motorcycle
+      - Other
+      required: true
     - id: 7
-      name: contact_first_name
-      label: Contact First Name
-      hint: null
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Enter the model year shown on your vehicle registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: contact_last_name
-      label: Contact Last Name
-      hint: null
+      name: vehicle_make
+      label: Vehicle Make
+      hint: Enter the manufacturer of your vehicle, for example Toyota.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: vehicle_model
+      label: Vehicle Model
+      hint: Enter the specific model of your vehicle, for example Camry.
       type: text
       options: []
       required: true
     - id: 10
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: vehicle_color
+      label: Vehicle Color
+      hint: Enter the exterior color of your vehicle, for example silver or black.
+      type: text
       options: []
       required: false
     - id: 11
-      name: vehicle_year
-      label: Vehicle Year
-      hint: null
+      name: vehicle_license_plate
+      label: License Plate Number
+      hint: Enter the license plate number exactly as shown on your vehicle.
       type: text
       options: []
       required: true
     - id: 12
-      name: vehicle_make
-      label: Vehicle Make
-      hint: null
+      name: contact_first_name
+      label: Contact First Name
+      hint: Enter the first name of the person reporting the incident.
       type: text
       options: []
       required: true
     - id: 13
-      name: vehicle_model
-      label: Vehicle Model
-      hint: null
+      name: contact_last_name
+      label: Contact Last Name
+      hint: Enter the last name of the person reporting the incident.
       type: text
       options: []
       required: true
     - id: 14
-      name: vehicle_license_plate
-      label: Vehicle License Plate
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where we can reach you to follow up on your report.
       type: text
       options: []
       required: true
     - id: 15
-      name: damage_type
-      label: Damage Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email address where we can send a copy of this report and any updates.
+      type: email
+      options: []
+      required: false
     - id: 16
-      name: photo_or_video
-      label: Photo or Video
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
       name: additional_info
       label: Additional Info
-      hint: null
+      hint: Add anything else that may help us review your report, such as weather conditions or whether other drivers were affected.
       type: text
       options: []
       required: false
-    - id: 18
-      name: submit
-      label: Submit
-      hint: null
+    - id: 17
+      name: submit_report
+      label: Confirm and Submit Report
+      hint: Confirm that the information above is accurate and complete before sending your report.
       type: select_one
       options:
       - 'Yes'

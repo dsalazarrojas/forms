@@ -15,31 +15,30 @@ inputSchema:
     title: Neurodiversity In Learning Environments Survey
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: survey_introduction
+      label: About This Survey
+      hint: This survey collects opinions on how well learning environments support neurodivergent learners. It is an informal feedback tool, not a diagnostic assessment.
       type: note
       options: []
       required: false
     - id: 2
-      name: introduction
+      name: neurodiversity_understanding
       label: What is neurodiversity?
-      hint: null
+      hint: Briefly share your understanding of neurodiversity in your own words.
       type: text
       options: []
       required: false
     - id: 3
-      name: introduction
+      name: neurodiversity_in_learning
       label: What is neurodiversity in learning environments?
-      hint: null
+      hint: Describe what you think neurodiversity looks like in a school or university setting.
       type: text
       options: []
       required: false
     - id: 4
-      name: introduction
-      label: How do you feel about the overall support for neurodivergent learners
-        in your school/university?
-      hint: null
+      name: overall_support_rating
+      label: How do you feel about the overall support for neurodivergent learners in your school or university?
+      hint: Choose the option that best matches your experience.
       type: select_one
       options:
       - Excellent
@@ -47,11 +46,11 @@ inputSchema:
       - Average
       - Fair
       - Poor
-      required: false
+      required: true
     - id: 5
-      name: introduction
+      name: support_gaps
       label: What specific aspects of support do you feel are lacking?
-      hint: null
+      hint: Select all areas where support falls short.
       type: select_multiple
       options:
       - Support for learners with ASD
@@ -61,9 +60,9 @@ inputSchema:
       - Support for learners with sensory differences
       required: false
     - id: 6
-      name: introduction
+      name: support_improvements
       label: What specific aspects of support would you like to see improved?
-      hint: null
+      hint: Select all areas you think should be improved.
       type: select_multiple
       options:
       - Support for learners with ASD
@@ -73,9 +72,9 @@ inputSchema:
       - Support for learners with sensory differences
       required: false
     - id: 7
-      name: introduction
+      name: improvement_areas
       label: Which of the following areas do you think would benefit from improvements?
-      hint: null
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Communication
@@ -85,10 +84,9 @@ inputSchema:
       - Facilities
       required: false
     - id: 8
-      name: introduction
-      label: What specific resources do you think would be helpful to support neurodivergent
-        learners?
-      hint: null
+      name: helpful_resources
+      label: What specific resources do you think would be helpful to support neurodivergent learners?
+      hint: Select all resources you believe would make a difference.
       type: select_multiple
       options:
       - Text-based communication tools
@@ -98,10 +96,9 @@ inputSchema:
       - Assistive technology
       required: false
     - id: 9
-      name: introduction
-      label: What specific suggestions do you have for how to improve support for
-        neurodivergent learners?
-      hint: null
+      name: suggestions
+      label: What specific suggestions do you have for how to improve support for neurodivergent learners?
+      hint: Share any recommendations in as much detail as you like.
       type: text
       options: []
       required: false

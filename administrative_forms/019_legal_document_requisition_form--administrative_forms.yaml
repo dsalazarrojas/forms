@@ -1,184 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: legal_document_requisition_form
+    title: Legal Document Requisition Form
     pages:
     - id: 1
-      name: legal_document_requisition_form_1
-      label: legal_document_requisition_form_1_label
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: Enter your full name as it should appear on the requisition.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: legal_document_requisition_form_2
-      label: legal_document_requisition_form_2_label
-      hint: null
-      type: date
+      name: requester_email
+      label: Requester Email
+      hint: Enter the email where the document or status updates should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: legal_document_requisition_form_3
-      label: legal_document_requisition_form_3_label
-      hint: null
-      type: number
+      name: requester_phone
+      label: Requester Phone
+      hint: Enter a phone number for follow-up questions about this request.
+      type: text
       options: []
       required: false
     - id: 4
-      name: legal_document_requisition_form_4
-      label: legal_document_requisition_form_4_label
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: legal_document_requisition_form_5
-      label: legal_document_requisition_form_5_label
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: legal_document_requisition_form_6
-      label: legal_document_requisition_form_6_label
-      hint: null
-      type: note
+      name: department_or_firm
+      label: Department or Firm
+      hint: Enter your department, firm, or organization name.
+      type: text
       options: []
       required: false
+    - id: 5
+      name: document_type
+      label: Document Type
+      hint: Select the type of legal document you are requesting.
+      type: select_one
+      options:
+      - Contract
+      - Court Filing
+      - Corporate Record
+      - Property Deed
+      - Power of Attorney
+      - Notarized Letter
+      - Certified Copy
+      - Other
+      required: true
+    - id: 6
+      name: document_title
+      label: Document Title or Description
+      hint: Enter the exact title or a brief description so staff can locate the correct document.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: legal_document_requisition_form_7
-      label: legal_document_requisition_form_7_label
-      hint: null
-      type: time
+      name: matter_reference
+      label: Matter or Case Reference
+      hint: Enter the matter number, case number, or client file reference if applicable.
+      type: text
       options: []
       required: false
     - id: 8
-      name: legal_document_requisition_form_8
-      label: legal_document_requisition_form_8_label
-      hint: null
-      type: email
-      options: []
+      name: purpose_of_request
+      label: Purpose of Request
+      hint: Select the reason you need this document.
+      type: select_one
+      options:
+      - Litigation
+      - Transaction
+      - Compliance
+      - Internal Review
+      - Client Request
+      - Other
       required: false
     - id: 9
-      name: legal_document_requisition_form_9
-      label: legal_document_requisition_form_9_label
-      hint: null
-      type: text
+      name: date_needed_by
+      label: Date Needed By
+      hint: Select the date you need the document delivered. Leave blank if no deadline.
+      type: date
       options: []
       required: false
     - id: 10
-      name: legal_document_requisition_form_10
-      label: legal_document_requisition_form_10_label
-      hint: null
-      type: text
-      options: []
+      name: delivery_method
+      label: Preferred Delivery Method
+      hint: Choose how you would like to receive the document.
+      type: select_one
+      options:
+      - Email PDF
+      - Physical Pickup
+      - Certified Mail
+      - Secure Portal
+      - Other
       required: false
     - id: 11
-      name: legal_document_requisition_form_11
-      label: legal_document_requisition_form_11_label
-      hint: null
-      type: text
-      options: []
+      name: urgency
+      label: Urgency Level
+      hint: Select the urgency. Use Expedited or Urgent only when a deadline requires it.
+      type: select_one
+      options:
+      - Routine
+      - Expedited
+      - Urgent
       required: false
     - id: 12
-      name: legal_document_requisition_form_12
-      label: legal_document_requisition_form_12_label
-      hint: null
-      type: text
+      name: number_of_copies
+      label: Number of Copies Needed
+      hint: Enter how many copies you need, including certified copies if applicable.
+      type: number
       options: []
       required: false
     - id: 13
-      name: legal_document_requisition_form_13
-      label: legal_document_requisition_form_13_label
-      hint: null
+      name: special_requirements
+      label: Special Requirements
+      hint: Note any certification, notarization, redaction, or formatting requirements.
       type: text
       options: []
       required: false
     - id: 14
-      name: legal_document_requisition_form_14
-      label: legal_document_requisition_form_14_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: legal_document_requisition_form_15
-      label: legal_document_requisition_form_15_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: legal_document_requisition_form_16
-      label: legal_document_requisition_form_16_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: legal_document_requisition_form_17
-      label: legal_document_requisition_form_17_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: legal_document_requisition_form_18
-      label: legal_document_requisition_form_18_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: legal_document_requisition_form_19
-      label: legal_document_requisition_form_19_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: legal_document_requisition_form_20
-      label: legal_document_requisition_form_20_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: legal_document_requisition_form_21
-      label: legal_document_requisition_form_21_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: legal_document_requisition_form_22
-      label: legal_document_requisition_form_22_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: legal_document_requisition_form_23
-      label: legal_document_requisition_form_23_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: legal_document_requisition_form_24
-      label: legal_document_requisition_form_24_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: legal_document_requisition_form_25
-      label: legal_document_requisition_form_25_label
-      hint: null
+      name: additional_details
+      label: Additional Details
+      hint: Add any supporting information that will help fulfill this request accurately.
       type: text
       options: []
       required: false

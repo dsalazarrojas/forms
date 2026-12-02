@@ -1,180 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: machine_commissioning_checklist
+    title: Machine Commissioning Checklist
     pages:
     - id: 1
-      name: machine_commissioning_checklist_page_1
-      label: machine_commissioning_checklist_label
-      hint: null
+      name: machine_name
+      label: Machine Name and Model
+      hint: Enter the machine name, model, and asset or serial number
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: machine_commissioning_checklist_page_2
-      label: machine_commissioning_checklist_page_2_label
-      hint: null
-      type: number
+      name: commissioning_date
+      label: Commissioning Date
+      hint: Select the date commissioning was performed
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: machine_commissioning_checklist_page_3
-      label: machine_commissioning_checklist_page_3_label
-      hint: null
+      name: location
+      label: Installation Location
+      hint: Enter the building, line, or area where the machine is installed
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: machine_commissioning_checklist_page_4
-      label: machine_commissioning_checklist_page_4_label
-      hint: null
+      name: commissioned_by
+      label: Commissioned By
+      hint: Enter the name of the engineer or technician who performed commissioning
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: machine_commissioning_checklist_page_5
-      label: machine_commissioning_checklist_page_5_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: safety_checks_passed
+      label: Safety Checks Passed
+      hint: Confirm whether all guards, emergency stops, and lockout devices were verified
+      type: select_one
+      options:
+      - Yes - All Passed
+      - No - Issues Found
+      - Not Applicable
+      required: true
     - id: 6
-      name: machine_commissioning_checklist_page_6
-      label: machine_commissioning_checklist_page_6_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: electrical_checks
+      label: Electrical Checks Passed
+      hint: Confirm whether wiring, grounding, and power supply tests passed
+      type: select_one
+      options:
+      - Yes - All Passed
+      - No - Issues Found
+      - Not Applicable
+      required: true
     - id: 7
-      name: machine_commissioning_checklist_page_7
-      label: machine_commissioning_checklist_page_7_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: functional_test
+      label: Functional Test Result
+      hint: Select the outcome of the functional and calibration tests
+      type: select_one
+      options:
+      - Passed
+      - Passed with Minor Observations
+      - Failed - Rework Required
+      required: true
     - id: 8
-      name: machine_commissioning_checklist_page_8
-      label: machine_commissioning_checklist_page_8_label
-      hint: null
+      name: issues_found
+      label: Issues Found
+      hint: Describe any defects, missing parts, or adjustments required
       type: text
       options: []
       required: false
     - id: 9
-      name: machine_commissioning_checklist_page_9
-      label: machine_commissioning_checklist_page_9_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: documentation_complete
+      label: Documentation Delivered
+      hint: Confirm whether manuals, certificates, and maintenance schedules were handed over
+      type: select_one
+      options:
+      - 'Yes'
+      - Partial
+      - 'No'
+      required: true
     - id: 10
-      name: machine_commissioning_checklist_page_10
-      label: machine_commissioning_checklist_page_10_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_status
+      label: Overall Commissioning Status
+      hint: Select the final status of the machine after this checklist
+      type: select_one
+      options:
+      - Commissioned - Ready for Use
+      - Commissioned with Conditions
+      - Not Commissioned
+      required: true
     - id: 11
-      name: machine_commissioning_checklist_page_11
-      label: machine_commissioning_checklist_page_11_label
-      hint: null
+      name: supervisor_signature
+      label: Supervisor Name
+      hint: Enter the supervisor who reviewed and accepted the commissioning result
       type: text
       options: []
       required: false
     - id: 12
-      name: machine_commissioning_checklist_page_12
-      label: machine_commissioning_checklist_page_12_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: machine_commissioning_checklist_page_13
-      label: machine_commissioning_checklist_page_13_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: machine_commissioning_checklist_page_14
-      label: machine_commissioning_checklist_page_14_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: machine_commissioning_checklist_page_15
-      label: machine_commissioning_checklist_page_15_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: machine_commissioning_checklist_page_16
-      label: machine_commissioning_checklist_page_16_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: machine_commissioning_checklist_page_17
-      label: machine_commissioning_checklist_page_17_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: machine_commissioning_checklist_page_18
-      label: machine_commissioning_checklist_page_18_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: machine_commissioning_checklist_page_19
-      label: machine_commissioning_checklist_page_19_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: machine_commissioning_checklist_page_20
-      label: machine_commissioning_checklist_page_20_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: machine_commissioning_checklist_page_21
-      label: machine_commissioning_checklist_page_21_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: machine_commissioning_checklist_page_22
-      label: machine_commissioning_checklist_page_22_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: machine_commissioning_checklist_page_23
-      label: machine_commissioning_checklist_page_23_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: machine_commissioning_checklist_page_24
-      label: machine_commissioning_checklist_page_24_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: machine_commissioning_checklist_page_25
-      label: machine_commissioning_checklist_page_25_label
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add any remaining notes, follow-up actions, or handover instructions
       type: text
       options: []
       required: false

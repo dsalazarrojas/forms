@@ -1,7 +1,7 @@
 # Antique Appraisal Form - Help Guide
 
 ## Purpose
-This form is used to gather information about an antique item to provide a comprehensive appraisal report.
+This form documents an appraisal of an antique item, from the appraiser and client details through the item's description, condition, and provenance to the final valuation. It is used by an appraiser (or appraisal company) working with an item's owner to record the evidence behind an estimated value. The form collects the item's category, description, condition, and history, plus the appraiser's estimated values and signature.
 
 ## How To Complete This Form
 1. Fill out the form completely and accurately, providing as much detail as possible.
@@ -83,11 +83,11 @@ This form is used to gather information about an antique item to provide a compr
 * **Previous Appraisals** (`previous_appraisals`, select_one, required): Has it been appraised before.
 	+ Yes, within 5 years
 	+ Yes, over 5 years ago
-	+ False
+	+ No
 	+ Unknown
 * **Previous Value** (`previous_value`, number, not required): If known.
 * **Comparable Sales** (`comparable_sales`, text, not required): Similar items sold recently.
-* **Valuation Section** (`valuation_section`, note, not required): This is an optional section for additional comments.
+* **Valuation Section** (`valuation_section`, note, not required): Section for the appraiser's estimated values and the basis for them.
 * **Replacement Value** (`replacement_value`, number, required): Retail replacement value.
 * **Fair Market Value** (`fair_market_value`, number, not required): For estate or donation.
 * **Auction Estimate Low** (`auction_estimate_low`, number, not required): Low estimate range.
@@ -100,7 +100,14 @@ This form is used to gather information about an antique item to provide a compr
 * **Signature Date** (`signature_date`, date, required): Date signed.
 * **Disclaimer Acknowledged** (`disclaimer_acknowledged`, select_one, required): Client understands terms.
 	+ Yes, acknowledged
-	+ Other
+	+ No, not acknowledged
+
+## Before Publishing
+
+- Appraisal values recorded here are professional estimates, not guarantees of what an item will sell for. State this in the disclaimer the client acknowledges, and make clear the report is a written opinion of value.
+- Appraiser certification and licensing requirements vary by jurisdiction and by purpose. Before the form goes live, confirm that the appraiser field matches the credentials required where the report will be used (for example, some tax authorities require a qualified appraiser for donated items).
+- If the appraisal will be used for insurance, estate, or tax purposes, verify that this form captures everything those purposes require, such as the appraiser's credentials, the item's condition, and the basis of valuation. Consider noting in the report whether it is a formal appraisal or an informal estimate.
+- The signature on this form is a typed acknowledgment. Confirm whether a physical or certified signature is needed for the report to be accepted for its intended use.
 
 ## Tips
 * Ensure all fields are filled out accurately and completely.

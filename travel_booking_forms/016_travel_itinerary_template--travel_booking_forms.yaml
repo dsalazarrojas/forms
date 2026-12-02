@@ -1,191 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: travel_itinerary_template
+    title: Travel Itinerary Intake Form
     pages:
     - id: 1
-      name: travel_agency
-      label: Travel Agency
-      hint: null
+      name: traveler_name
+      label: Your Name
+      hint: Enter the full name of the primary traveler.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: traveler_email
+      label: Your Email
+      hint: Enter an email address where we can send your itinerary and confirmations.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: traveler_phone
+      label: Your Phone Number
+      hint: Enter a phone number where we can reach you about your trip.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: travel_type
-      label: travel_type
-      hint: null
+      label: What is the purpose of this trip?
+      hint: Select the option that best describes why you are traveling.
+      type: select_one
+      options:
+      - Business
+      - Vacation
+      - Honeymoon
+      - Family trip
+      - Group tour
+      - Other
+      required: true
+    - id: 5
+      name: departure_city
+      label: Departure City
+      hint: Enter the city and country you will be traveling from.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: destination
+      label: Destination
+      hint: Enter the city and country you would like to visit.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: departure_date
+      label: Departure Date
+      hint: Select the date your trip begins.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: return_date
+      label: Return Date
+      hint: Select the date your trip ends.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: number_of_travelers
+      label: Number of Travelers
+      hint: Enter the total number of people traveling, including children.
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: accommodation_type
+      label: Preferred Accommodation
+      hint: Select the type of lodging you prefer, or choose No preference.
       type: select_one
       options:
       - Hotel
       - Resort
-      - AirBNB
-      required: false
-    - id: 3
-      name: travel_dates
-      label: travel_dates
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: travel_duration
-      label: travel_duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: travel_destination
-      label: destination
-      hint: null
-      type: select_one
-      options:
-      - Paris
-      - Rome
-      - Tokyo
-      - Sydney
-      required: false
-    - id: 6
-      name: travel_description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: trip_details
-      label: trip_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: travel_dates_2
-      label: travel_dates_2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: travel_duration_2
-      label: travel_duration_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: travel_destination_2
-      label: destination_2
-      hint: null
-      type: select_one
-      options:
-      - Paris
-      - Rome
-      - Tokyo
-      - Sydney
+      - Vacation rental (Airbnb, VRBO)
+      - Hostel
+      - No preference
       required: false
     - id: 11
-      name: travel_description_2
-      label: description_2
-      hint: null
-      type: text
+      name: trip_budget
+      label: Trip Budget
+      hint: Enter the approximate total budget for the trip, if you have one in mind.
+      type: number
       options: []
       required: false
     - id: 12
-      name: trip_details_2
-      label: trip_details_2
-      hint: null
+      name: trip_description
+      label: Tell Us About Your Trip
+      hint: Describe what you want to see and do, how you like to travel, and anything else that will help us build your itinerary.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: travel_cost
-      label: travel_cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: contact_details
-      label: contact_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: travel_agency
-      label: travel_agency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: event_description
-      label: event_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: event_dates
-      label: event_dates
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: event_start_time
-      label: event_start_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: event_duration
-      label: event_duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: event_location
-      label: event_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: event_organizer
-      label: event_organizer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: event_details
-      label: event_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: travel_agent
-      label: travel_agent
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Note any dietary needs, accessibility requirements, celebrations, or must-see stops.
       type: text
       options: []
       required: false

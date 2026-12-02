@@ -1,36 +1,32 @@
-# Geography BEE Tournament Entry Form - Help Guide
+# Geography Bee Tournament Entry Form — Help Guide
+
 ## Purpose
-The Geography BEE Tournament Entry Form is designed to collect relevant information from students participating in a geography-themed event or competition.
+This form registers a student for the school's geography bee tournament. It is completed by a parent or guardian on behalf of the student, or by a school staff member with the family's approval. It collects the student's contact details, parent permission, and school information so the tournament committee can verify eligibility and send schedules.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter your student's name in the "Student Name" field.
-2. Select your grade level in the "Grade Level" field.
-3. Choose your parent's permission for participation in the "Parent Permission" field.
-4. Enter your parent's email address in the "Parent Email" field.
-5. Enter your parent's phone number in the "Parent Phone" field.
-6. Enter your school's name in the "School Name" field.
-7. Enter your school's address in the "School Address" field.
-8. Enter your student's grade level in the "Student Grade" field.
-9. Select the date for the event in the "Event Date" field.
-10. Select the time for the event in the "Event Time" field.
-11. Enter your school's phone number in the "School Phone" field.
-12. Enter your school's email address in the "School Email" field.
-13. Enter your school's address again in the "School Address 2" field (this might be a redundant field, but follow the instructions for consistency).
-14. Add any additional comments or remarks in the "Additional Comments" field (optional).
+1. Enter the student's full name and current grade in the first two fields.
+2. Answer the Parent Permission question — a "No" answer means the student cannot be registered.
+3. Provide the parent or guardian's name, email, and phone so we can reach you with schedule updates.
+4. Enter the school name, city, phone, and email so we can coordinate with the school office.
+5. Optionally name the teacher or coach who will accompany the team.
+6. Use the Special Accommodations field to tell us about any accessibility needs.
 
 ## Field-by-Field Explanation
-- **Student Name** (`student_name`, text, required/optional): Enter your student's name as it appears on their identification or official documents.
-- **Grade Level** (`grade_level`, number, required/optional): Select your student's grade level (e.g., 6th, 7th, 8th, 9th, etc.).
-- **Parent Permission** (`parent_permission`, select_one, required/optional): Choose your parent's permission for the student's participation (e.g., Option 1, Option 2, Option 3).
-- **Parent Email** (`parent_email`, email, required/optional): Enter your parent's email address.
-- **Parent Phone** (`parent_phone`, text, required/optional): Enter your parent's phone number.
-- **School Name** (`school_name`, text, required/optional): Enter your school's name.
-- **School Address** (`school_address`, text, required/optional): Enter your school's address.
-- **Student Grade** (`student_grade`, number, required/optional): Enter your student's grade level (note: same field as Grade Level, use for consistency).
-- **Event Date** (`event_date`, date, required/optional): Select the date for the event.
-- **Event Time** (`event_time`, time, required/optional): Select the time for the event.
-- **School Phone** (`school_phone`, text, required/optional): Enter your school's phone number.
-- **School Email** (`school_email`, email, required/optional): Enter your school's email address.
-- **School Address 2** (`school_address`, text, required/optional): Enter your school's address again (this might be redundant, but follow the instructions for consistency).
-- **Additional Comments** (`additional_comments`, note, required/optional): Add any additional comments or remarks.
+- **Student Name** (text, required): Full legal name of the student competing.
+- **Grade Level** (number, required): The student's current grade.
+- **Parent Permission** (select, required): Confirms the parent or guardian allows participation.
+- **Parent or Guardian Name** (text, required): Who is giving permission.
+- **Parent Email** (email, required): Where we send permission slips and tournament updates.
+- **Parent Phone** (text, optional): Best contact number on tournament day.
+- **School Name** (text, required): The student's school.
+- **School City** (text, optional): Where the school is located.
+- **School Phone** (text, optional): Main office number.
+- **School Email** (email, optional): For official correspondence with the school.
+- **Team Coach or Teacher** (text, optional): The adult who will supervise the team on tournament day.
+- **Special Accommodations** (note, optional): Accessibility or scheduling needs the committee should know about.
+
+## Before publishing
+- Confirm this tournament is open to the grade levels shown in the Grade Level field; a bee intended for elementary grades should not accept middle school entries.
+- A parent or guardian must sign a separate permission or waiver if your district requires one — this form records registration intent but is not a substitute for a signed liability waiver.
+- Let parents know in your tournament announcement how their contact details are used: only for tournament coordination, never shared publicly.
+- Verify the parent email and school phone belong to people who will be available on tournament day.

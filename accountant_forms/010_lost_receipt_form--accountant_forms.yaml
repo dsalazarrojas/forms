@@ -1,68 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: lost_receipt_form
+    title: Lost Receipt Declaration Form
     pages:
     - id: 1
-      name: employee_details
-      label: Employee Details
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name as it appears in payroll.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: receipt_details
-      label: Receipt Details
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID or staff number.
       type: text
       options: []
       required: false
     - id: 3
-      name: expense_description
-      label: Expense Description
-      hint: null
+      name: department
+      label: Department
+      hint: Enter your department or cost center.
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
       name: receipt_date
       label: Receipt Date
-      hint: null
+      hint: Select the date the purchase was made.
       type: date
       options: []
       required: true
     - id: 5
-      name: expense_category
-      label: Expense Category
-      hint: null
-      type: select_one
-      options:
-      - Accounting
-      - Miscellaneous
+      name: merchant_name
+      label: Merchant or Vendor Name
+      hint: Enter the store or vendor where the purchase was made.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: expense_subcategory
-      label: Expense Subcategory
-      hint: null
-      type: select_multiple
+      name: expense_category
+      label: Expense Category
+      hint: Select the category that best describes this expense.
+      type: select_one
       options:
+      - Travel
+      - Meals and Entertainment
       - Office Supplies
       - Equipment
-      - Services
-      required: false
+      - Professional Services
+      - Other
+      required: true
     - id: 7
       name: total_amount
       label: Total Amount
-      hint: null
+      hint: Enter the total amount paid, including tax.
       type: number
       options: []
       required: true
     - id: 8
-      name: receipt_status
-      label: Receipt Status
-      hint: null
+      name: payment_method
+      label: Payment Method
+      hint: Select how you paid for this expense.
       type: select_one
       options:
-      - Received
-      - Not Received
+      - Company Card
+      - Personal Card
+      - Cash
+      - Bank Transfer
+      - Other
+      required: true
+    - id: 9
+      name: expense_description
+      label: Expense Description
+      hint: Describe what was purchased and the business purpose.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: declaration_statement
+      label: Declaration
+      hint: Confirm that the receipt is lost and the information you provided is accurate.
+      type: select_one
+      options:
+      - I confirm the receipt is lost or unobtainable and the details above are true and complete
+      - I cannot confirm — I will provide the original receipt instead
       required: true

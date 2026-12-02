@@ -1,110 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: Registration 2020
+    title: Event Attendee Registration Form
     pages:
     - id: 1
       name: page_1
-      label: Registration Form
-      hint: null
+      label: Event Name
+      hint: Enter the name of the event you are registering for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: name
       label: Full Name
-      hint: null
+      hint: Enter your full name as you would like it to appear on your registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: name
+      name: email
       label: Email
-      hint: null
+      hint: We'll use this address to send your confirmation and any event updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: A phone number where the organizers can reach you if needed.
       type: text
       options: []
       required: false
     - id: 5
       name: address
       label: Address
-      hint: null
+      hint: Your address, if the organizers need it for your registration.
       type: text
       options: []
       required: false
     - id: 6
       name: start_date
-      label: Start Date
-      hint: null
+      label: Event Start Date
+      hint: Select the date the event begins.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: end_date
-      label: End Date
-      hint: null
+      label: Event End Date
+      hint: Select the date the event ends. Use the same date for a one-day event.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: event_start_time
       label: Event Start Time
-      hint: null
+      hint: Select the time the event begins.
       type: time
       options: []
-      required: false
+      required: true
     - id: 9
       name: event_end_time
       label: Event End Time
-      hint: null
+      hint: Select the time the event ends.
       type: time
       options: []
-      required: false
+      required: true
     - id: 10
       name: description
-      label: Description
-      hint: null
+      label: Registration Notes
+      hint: Add any notes about your registration, such as dietary needs or accessibility requests.
       type: text
-      options: []
-      required: false
-    - id: 11
-      name: event_start_date
-      label: Event Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: event_end_date
-      label: Event End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: event_start_time
-      label: Event Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: event_end_time
-      label: Event End Time
-      hint: null
-      type: time
       options: []
       required: false
     - id: 15
       name: event_description
       label: Event Description
-      hint: null
+      hint: Provide a short description of the event you are attending, if one is needed.
       type: text
+      options: []
+      required: false
+    - id: 16
+      name: submit
+      label: Submit registration
+      hint: Review your details, then press submit to complete your registration.
+      type: submit
       options: []
       required: false

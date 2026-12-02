@@ -1,31 +1,30 @@
 inputSchema:
   type: object
   properties:
-    title: marketing_collateral_request_form
+    title: Marketing Collateral Request Form
     pages:
     - id: 1
       name: business_entity
       label: Business Entity
-      hint: null
+      hint: Select the business unit, region, or client the request is being raised for.
       type: select_one
       options:
-      - Acme Inc.
-      - Bmc
-      - DigiBank
-      - Test Inc.
-      - Option 5
+      - Corporate
+      - Business Development
+      - Regional Operations
+      - External Client
       required: true
     - id: 2
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Enter the name of the person responsible for this request.
       type: text
       options: []
       required: true
     - id: 3
       name: marketing_material_request
-      label: Marketing Material Request
-      hint: null
+      label: Marketing Materials Requested
+      hint: Select the marketing materials you need, such as brochures, flyers, postcards, or videos.
       type: select_multiple
       options:
       - Brochures
@@ -35,15 +34,15 @@ inputSchema:
       required: true
     - id: 4
       name: marketing_material_count
-      label: Marketing Material Count
-      hint: null
-      type: text
+      label: Quantity Needed
+      hint: Enter the number of copies or units of each material you need.
+      type: number
       options: []
       required: false
     - id: 5
       name: material_type
       label: Material Type
-      hint: null
+      hint: Select the main type of material you are requesting.
       type: select_one
       options:
       - Brochures
@@ -54,7 +53,7 @@ inputSchema:
     - id: 6
       name: material_format
       label: Material Format
-      hint: null
+      hint: Select the format you need for the final files, such as PDF, JPEG, or PNG.
       type: select_one
       options:
       - PDF
@@ -65,42 +64,42 @@ inputSchema:
     - id: 7
       name: file_name
       label: File Name
-      hint: null
+      hint: Enter the name you want to use for the finished file.
       type: text
       options: []
       required: true
     - id: 8
       name: file_description
       label: File Description
-      hint: null
+      hint: Optional. Briefly describe what the file contains or its intended use.
       type: text
       options: []
       required: false
     - id: 9
       name: file_type
       label: File Type
-      hint: null
+      hint: Select whether the deliverable is an image, document, or video file.
       type: select_one
       options:
       - Image
       - Document
-      - Option 3
+      - Video
       required: true
     - id: 10
       name: file_location
       label: File Location
-      hint: null
+      hint: Select where the finished file should be stored or shared.
       type: select_one
       options:
       - Cloud Drive
-      - Local
+      - Local Storage
       - Dropbox
-      - Option 4
+      - Shared Drive
       required: true
     - id: 11
       name: marketing_materials
       label: Marketing Materials
-      hint: null
+      hint: Confirm the full list of marketing materials covered by this request.
       type: select_multiple
       options:
       - Brochures
@@ -110,42 +109,42 @@ inputSchema:
       required: true
     - id: 12
       name: marketing_material_request_date
-      label: Marketing Material Request Date
-      hint: null
+      label: Request Date
+      hint: Enter the date the material request is submitted.
       type: date
       options: []
       required: true
     - id: 13
       name: marketing_material_request_time
-      label: Marketing Material Request Time
-      hint: null
+      label: Request Time
+      hint: Optional. Enter the time the request is submitted for scheduling purposes.
       type: time
       options: []
       required: false
     - id: 14
       name: marketing_collateral_request
-      label: Marketing Collateral Request
-      hint: null
+      label: Collateral Requested
+      hint: Indicate whether collateral was requested for this project.
       type: select_one
       options:
-      - Request
+      - Requested
       - Not Requested
       required: true
     - id: 15
       name: marketing_collateral_type
-      label: Marketing Collateral Type
-      hint: null
+      label: Collateral Type
+      hint: Select the general collateral type, such as brochures or postcards.
       type: select_one
       options:
       - Brochures
       - Flyers
       - Postcards
-      - Option 4
+      - Other
       required: true
     - id: 16
       name: marketing_collateral_request_type
-      label: Marketing Collateral Request Type
-      hint: null
+      label: Production Source
+      hint: Select whether the collateral is produced in-house or by an external vendor.
       type: select_one
       options:
       - In-house
@@ -153,22 +152,22 @@ inputSchema:
       required: true
     - id: 17
       name: marketing_collateral_request_date
-      label: Marketing Collateral Request Date
-      hint: null
+      label: Collateral Request Date
+      hint: Enter the date the collateral request is submitted.
       type: date
       options: []
       required: true
     - id: 18
       name: marketing_collateral_request_time
-      label: Marketing Collateral Request Time
-      hint: null
+      label: Collateral Request Time
+      hint: Optional. Enter the time the collateral request is submitted.
       type: time
       options: []
       required: false
     - id: 19
       name: marketing_collateral_material_request_status
-      label: Marketing Collateral Material Request Status
-      hint: null
+      label: Order Status
+      hint: "Select where this request stands: Requested, In Progress, Done, or Not Requested."
       type: select_one
       options:
       - Requested
@@ -178,43 +177,43 @@ inputSchema:
       required: true
     - id: 20
       name: marketing_collateral_material_request_comments
-      label: Marketing Collateral Material Request Comments
-      hint: null
+      label: Request Comments
+      hint: Add any comments from the marketing team about this request.
       type: text
       options: []
       required: false
     - id: 21
-      name: marketing_collateral_material_request_comments
-      label: Marketing Collateral Material Request Comments
-      hint: null
+      name: collateral_follow_up_comments
+      label: Follow-Up Comments
+      hint: Use this space for notes from later follow-up on the request.
       type: text
       options: []
       required: false
     - id: 22
-      name: marketing_collateral_material_request_comments
-      label: Marketing Collateral Material Request Comments
-      hint: null
+      name: collateral_approval_comments
+      label: Approval Comments
+      hint: Enter notes from the approval or review stage of the collateral.
       type: text
       options: []
       required: false
     - id: 23
       name: submitted_by
       label: Submitted By
-      hint: null
+      hint: Enter the name of the person submitting the form.
       type: text
       options: []
       required: false
     - id: 24
       name: submitted_by_user
       label: Submitted By User
-      hint: null
+      hint: Confirm the user account associated with this submission.
       type: text
       options: []
       required: true
     - id: 25
       name: submitted
-      label: Submitted
-      hint: null
+      label: Submission Date
+      hint: Enter the date the form is submitted.
       type: date
       options: []
       required: true

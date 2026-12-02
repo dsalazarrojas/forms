@@ -1,37 +1,35 @@
-# emergency_absence_form - Help Guide
+# Emergency Absence Form - Help Guide
+
 ## Purpose
-The Emergency Absence Form is used by employees to report their unexpected or sudden absence from work due to emergency situations.
+This form lets employees report an unexpected absence caused by an emergency, such as sudden illness, a family emergency, or a medical appointment. Employees use it to tell their supervisor and Human Resources when they are away and when they expect to return. The responses help the team plan coverage and stay in touch during the absence.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill out the **emergency_absence_form** field with a brief description of the situation.
-2. Specify the **reason_for_absence** and explain the reason for your absence.
-3. Enter the **start_date** and **end_date** of your absence.
-4. If applicable, select the **assigned_to** person who is to be contacted in case of an emergency.
-5. Enter the **assigned_to_first_name**, **assigned_to_last_name**, and **assigned_to_email** for the contact person.
-6. If the contact person is not a supervisor, enter the **emergency_contact_person**, **emergency_contact_relation**, and **emergency_contact_number** for the contact person.
-7. Enter the **supervisor** and their corresponding **supervisor_first_name**, **supervisor_last_name**, and **supervisor_email** and **supervisor_phone** if applicable.
-8. Choose the **emergency_contact_method** to be used in case of an emergency (e.g., phone, email, or other).
-9. Enter the **emergency_contact_method_other** if other than the standard methods are chosen.
-10. Enter the **supervisor_contact_method** and **supervisor_contact_method_other** if applicable.
-11. Fill out the **comments** field with any additional comments or information.
+1. Enter your name, work email, and department so the team can identify your record.
+2. Choose the reason for your absence, your first day away, and your expected return date.
+3. Name your supervisor and tell the team whether you can be reached while you are away.
+4. Add an emergency contact if you wish, then review and submit the form.
 
 ## Field-by-Field Explanation
-* **emergency_absence_form**: This field is where you enter a brief description of your absence.
-* **reason_for_absence**: Provide a clear explanation of the reason for your absence.
-* **start_date**: Enter the date when you began your absence.
-* **end_date**: Enter the date when you expect to return to work.
-* **assigned_to**: This field is where you select the person to contact in case of an emergency. Typically, this should be a supervisor.
-* **assigned_to_first_name**, **assigned_to_last_name**, and **assigned_to_email**: Enter the contact person's name and email address.
-* **emergency_contact_person**: Enter the person to contact in case of an emergency (if different from the assigned contact person).
-* **emergency_contact_relation**: Explain the relation between you and the emergency contact person.
-* **emergency_contact_number**: Enter the contact number of the emergency contact person.
-* **emergency_contact_relationship**: Enter the type of relation you have with the emergency contact person.
-* **supervisor**: This field is where you select the supervisor to contact in case of an emergency.
-* **supervisor_first_name, supervisor_last_name, supervisor_email, and supervisor_phone**: Enter the supervisor's name and contact information.
-* **emergency_contact_method**: Choose the preferred contact method to use in case of an emergency.
-* **emergency_contact_method_other**: Enter other contact method if not listed in the previous option.
-* **supervisor_contact_method**: Choose the contact method for the supervisor.
-* **supervisor_contact_method_other**: Enter other contact method for the supervisor.
-* **form_comments**: Add any additional comments or information related to your absence.
+* **Employee Full Name** (`id: 1`, `type: text`, required: yes): Your full name as it appears on your employment records.
+* **Work Email** (`id: 2`, `type: email`, required: yes): Your work email for follow-up about your absence.
+* **Department** (`id: 3`, `type: text`, required: no): The department or team you work in.
+* **Reason for Absence** (`id: 4`, `type: select_one`, required: yes): The closest match for why you are away. Medical details are not required.
+* **First Day of Absence** (`id: 5`, `type: date`, required: yes): The date your absence began.
+* **Expected Return Date** (`id: 6`, `type: date`, required: no): When you expect to be back, if you know it yet.
+* **Supervisor Name** (`id: 7`, `type: text`, required: yes): Your manager or supervisor's name.
+* **Supervisor Email** (`id: 8`, `type: email`, required: no): Your supervisor's email, if you know it.
+* **Will You Be Reachable During Your Absence?** (`id: 9`, `type: select_one`, required: yes): Whether the team can contact you while you are away.
+* **Preferred Contact Method** (`id: 10`, `type: select_one`, required: no): How you prefer to be reached, if at all.
+* **Emergency Contact Name** (`id: 11`, `type: text`, required: no): A person the team could reach if you are unavailable.
+* **Emergency Contact Phone** (`id: 12`, `type: text`, required: no): That person's phone number with country and area code.
+* **Additional Details (Optional)** (`id: 13`, `type: text`, required: no): Anything else the team should know. Medical details are not required.
+
+## Tips
+* Submit the form as soon as you can, but remember that a form submission does not replace calling your supervisor if the situation is urgent.
+* You do not need to share medical details; the Reason for Absence category is enough.
+* Update your supervisor or Human Resources if your expected return date changes.
+
+## Before publishing
+Keep the form non-clinical on purpose: do not ask for diagnoses or other sensitive medical information, and confirm with Human Resources what absence data you are allowed to collect and who may see it. Make clear that the form is for reporting an absence, not for requesting approved leave, and direct time-sensitive emergencies to a phone call rather than the form. State how long the responses will be stored.

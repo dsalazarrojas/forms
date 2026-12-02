@@ -1,88 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_access_key_issue_request_form
+    title: Emergency Access Key Request Form
     pages:
     - id: 1
-      name: request_details
-      label: Request Details
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name as the person requesting the emergency key.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: department_or_unit
+      label: Department or Unit
+      hint: Enter your department, building, or unit requesting access.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email where approval updates should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: issue_description
-      label: Issue Description
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where you can be reached urgently.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: issue_category
-      label: Issue Category
-      hint: null
-      type: select_multiple
-      options:
-      - Category 1
-      - Category 2
-      - Category 3
+      name: location_needing_access
+      label: Location Needing Access
+      hint: Enter the specific room, gate, building, or area that requires the emergency key.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: issue_date
-      label: Issue Date
-      hint: null
+      name: reason_for_request
+      label: Reason for Emergency Access
+      hint: Briefly explain why emergency key access is needed right now.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: urgency_level
+      label: Urgency Level
+      hint: Select how time-sensitive this request is.
+      type: select_one
+      options:
+      - Immediate (Safety or Security Risk)
+      - Urgent (Within 24 Hours)
+      - Planned (Scheduled Access)
+      required: true
+    - id: 8
+      name: requested_date
+      label: Date Access Needed
+      hint: Select the date the key is needed.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: issue_time
-      label: Issue Time
-      hint: null
+      required: true
+    - id: 9
+      name: requested_time
+      label: Time Access Needed
+      hint: Select the time the key is needed, if applicable.
       type: time
       options: []
       required: false
-    - id: 8
-      name: issue_status
-      label: Issue Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Rejected
-      required: true
-    - id: 9
-      name: user_id
-      label: User ID
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: phone
-      label: Phone
-      hint: null
+      name: supervisor_name
+      label: Supervisor or Authorizing Manager
+      hint: Enter the name of the supervisor who can approve this request.
       type: text
       options: []
       required: false
+    - id: 11
+      name: key_return_plan
+      label: Key Return or Handover Plan
+      hint: Describe when and how the key will be returned or handed back.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: requester_signature
+      label: Requester Signature (Type Full Name)
+      hint: Type your full name to confirm the information is accurate.
+      type: text
+      options: []
+      required: true

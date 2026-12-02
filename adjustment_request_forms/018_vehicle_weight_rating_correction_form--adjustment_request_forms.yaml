@@ -1,116 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_weight_rating_correction_form
+    title: Vehicle Weight Rating Correction Request
     pages:
     - id: 1
-      name: vehicle_weight_rating_correction_form_first_page
-      label: vehicle_weight_rating_correction_form_first_page
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: Enter your full name as the person submitting this correction request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_weight_rating_correction_form_vehicle_type
-      label: vehicle_weight_rating_correction_form_vehicle_type
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
+      name: requester_email
+      label: Requester Email Address
+      hint: Enter the email where updates about this correction will be sent.
+      type: email
+      options: []
       required: true
     - id: 3
-      name: vehicle_weight_rating_correction_form_vehicle_make
-      label: vehicle_weight_rating_correction_form_vehicle_make
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 4
-      name: vehicle_weight_rating_correction_form_vehicle_year
-      label: vehicle_weight_rating_correction_form_vehicle_year
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: vehicle_weight_rating_correction_form_vehicle_year_range
-      label: vehicle_weight_rating_correction_form_vehicle_year_range
-      hint: null
+      name: requester_phone
+      label: Requester Phone Number
+      hint: Enter a phone number where you can be reached for clarification.
       type: text
       options: []
       required: false
+    - id: 4
+      name: vehicle_type
+      label: Vehicle Type
+      hint: Select the type of vehicle whose rating is being corrected.
+      type: select_one
+      options:
+      - Passenger Car
+      - Truck
+      - SUV
+      - Van
+      - Commercial Vehicle
+      - Trailer
+      - Other
+      required: true
+    - id: 5
+      name: vehicle_make_model
+      label: Vehicle Make and Model
+      hint: Enter the make and model, for example Ford F-150 or Toyota Camry.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: vehicle_weight_rating_correction_form_vehicle_weight
-      label: vehicle_weight_rating_correction_form_vehicle_weight
-      hint: null
+      name: vehicle_year
+      label: Vehicle Model Year
+      hint: Enter the four-digit model year, for example 2021.
       type: number
       options: []
       required: true
     - id: 7
-      name: vehicle_weight_rating_correction_form_vehicle_weight_range
-      label: vehicle_weight_rating_correction_form_vehicle_weight_range
-      hint: null
+      name: vin_last_six
+      label: Last Six Characters of VIN
+      hint: Enter the last six characters to help identify the record without sharing the full VIN if not required.
       type: text
       options: []
       required: false
     - id: 8
-      name: vehicle_weight_rating_correction_form_vehicle_weight_status
-      label: vehicle_weight_rating_correction_form_vehicle_weight_status
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
+      name: current_weight_rating
+      label: Current Weight Rating on File
+      hint: Enter the rating currently shown on the registration or door placard, for example 6200 lbs GVWR.
+      type: text
+      options: []
       required: true
     - id: 9
-      name: vehicle_weight_rating_correction_form_vehicle_weight_status_note
-      label: vehicle_weight_rating_correction_form_vehicle_weight_status_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: vehicle_weight_rating_correction_form_additional_details
-      label: vehicle_weight_rating_correction_form_additional_details
-      hint: null
+      name: corrected_weight_rating
+      label: Requested Corrected Weight Rating
+      hint: Enter the rating you believe is correct, for example 6800 lbs GVWR, and include the unit.
       type: text
       options: []
       required: true
+    - id: 10
+      name: reason_for_correction
+      label: Reason for Correction
+      hint: Select the reason that best explains why the rating is wrong.
+      type: select_one
+      options:
+      - Data entry error
+      - Incorrect model or trim on file
+      - Manufacturer documentation differs
+      - Scale or inspection finding
+      - Other
+      required: true
     - id: 11
-      name: vehicle_weight_rating_correction_form_reviewer_name
-      label: vehicle_weight_rating_correction_form_reviewer_name
-      hint: null
+      name: supporting_details
+      label: Supporting Details
+      hint: Briefly describe the evidence, such as the source document or measurement that supports the correction.
       type: text
       options: []
       required: true
     - id: 12
-      name: vehicle_weight_rating_correction_form_reviewer_contact
-      label: vehicle_weight_rating_correction_form_reviewer_contact
-      hint: null
+      name: supporting_document_reference
+      label: Supporting Document Reference
+      hint: Enter a reference to an uploaded or attached document if available, for example door placard photo or manufacturer spec.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: vehicle_weight_rating_correction_form_reviewer_date
-      label: vehicle_weight_rating_correction_form_reviewer_date
-      hint: null
+      name: review_request_date
+      label: Date of Request
+      hint: Select the date you are submitting this correction request.
       type: date
       options: []
       required: true
     - id: 14
-      name: vehicle_weight_rating_correction_form_reviewer_time
-      label: vehicle_weight_rating_correction_form_reviewer_time
-      hint: null
-      type: time
+      name: requester_signature
+      label: Typed Signature
+      hint: Type your full name to attest that the information is accurate to your knowledge.
+      type: text
       options: []
       required: true
     - id: 15
-      name: vehicle_weight_rating_correction_form_reviewer_signature
-      label: vehicle_weight_rating_correction_form_reviewer_signature
-      hint: null
-      type: text
-      options: []
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Confirm you understand this is a request and does not itself change the official rating.
+      type: select_one
+      options:
+      - I understand this request will be reviewed and does not itself change the official weight rating
       required: true

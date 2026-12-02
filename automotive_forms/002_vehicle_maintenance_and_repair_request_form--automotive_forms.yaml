@@ -1,190 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle-maintenance-and-repair-request-form
+    title: Vehicle Maintenance and Repair Request
     pages:
     - id: 1
-      name: vehicle_make
-      label: Vehicle Make
-      hint: null
+      name: owner_name
+      label: Vehicle Owner Name
+      hint: Full name of the person requesting the service.
       type: text
       options: []
       required: true
     - id: 2
-      name: vehicle_year
-      label: Vehicle Year
-      hint: null
-      type: number
+      name: contact_email
+      label: Contact Email
+      hint: We will send service updates to this email address.
+      type: email
       options: []
       required: true
     - id: 3
-      name: vehicle_model
-      label: Vehicle Model
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Best number to reach you about the request.
       type: text
       options: []
       required: true
     - id: 4
-      name: vehicle_year_2
-      label: Vehicle Year 2
-      hint: null
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Four-digit model year of the vehicle.
       type: number
       options: []
       required: true
     - id: 5
-      name: issue_description
-      label: Issue Description
-      hint: null
+      name: vehicle_make
+      label: Vehicle Make
+      hint: Manufacturer of the vehicle, such as Toyota or Ford.
       type: text
       options: []
       required: true
     - id: 6
-      name: repair_technician
-      label: Repair Technician
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 7
-      name: schedule_date
-      label: Schedule Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
-      name: schedule_time
-      label: Schedule Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 9
-      name: vehicle_owner_name
-      label: Vehicle Owner Name
-      hint: null
+      name: vehicle_model
+      label: Vehicle Model
+      hint: Model of the vehicle, such as Camry or F-150.
       type: text
       options: []
       required: true
-    - id: 10
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+    - id: 7
+      name: vehicle_color
+      label: Vehicle Color
+      hint: Color of the vehicle for identification at pickup.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: vehicle_vin
+      label: VIN
+      hint: 17-character vehicle identification number, if available.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: vehicle_odometer
+      label: Odometer Reading
+      hint: Current mileage on the odometer.
+      type: number
       options: []
       required: true
+    - id: 10
+      name: service_type
+      label: Type of Service
+      hint: Choose the type of service being requested.
+      type: select_one
+      options:
+      - Routine maintenance
+      - Mechanical repair
+      - Electrical repair
+      - Body or paint work
+      - Inspection
+      - Other
+      required: true
     - id: 11
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: issue_description
+      label: Issue Description
+      hint: Describe the problem or the maintenance you need.
       type: text
       options: []
       required: true
     - id: 12
-      name: address
-      label: Address
-      hint: null
+      name: warning_lights
+      label: Warning Lights
+      hint: List any dashboard warning lights that are on.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: city
-      label: City
-      hint: null
-      type: text
+      name: schedule_date
+      label: Preferred Service Date
+      hint: Date you would like to bring the vehicle in.
+      type: date
       options: []
       required: true
     - id: 14
-      name: state
-      label: State
-      hint: null
+      name: schedule_time
+      label: Preferred Service Time
+      hint: Approximate time that works best.
+      type: time
+      options: []
+      required: false
+    - id: 15
+      name: loaner_needed
+      label: Loaner or Ride Needed
+      hint: Tell us if you need a loaner vehicle or a ride.
       type: select_one
       options:
-      - 'Yes'
+      - Yes, loaner vehicle
+      - Yes, shuttle ride
       - 'No'
-      required: true
-    - id: 15
-      name: zip
-      label: Zip
-      hint: null
-      type: number
-      options: []
-      required: true
+      required: false
     - id: 16
       name: notes
       label: Notes
-      hint: null
+      hint: Any additional details about the vehicle or the request.
       type: note
       options: []
-      required: true
-    - id: 17
-      name: vehicle_status
-      label: Vehicle Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 18
-      name: service_technician_status
-      label: Service Technician Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 19
-      name: service_status_vehicle
-      label: Service Status Vehicle
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 20
-      name: notes_2
-      label: Notes 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: vehicle_type
-      label: Vehicle Type
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: vehicle_subtype
-      label: Vehicle Subtype
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: vehicle_make_2
-      label: Vehicle Make 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: vehicle_color
-      label: Vehicle Color
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: vehicle_year_3
-      label: Vehicle Year 3
-      hint: null
-      type: number
-      options: []
-      required: true
+      required: false

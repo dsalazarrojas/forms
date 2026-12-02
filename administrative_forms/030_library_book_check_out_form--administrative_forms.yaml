@@ -1,54 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: library_book_check_out_form
+    title: Library Book Check-Out Form
     pages:
     - id: 1
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
+      name: patron_name
+      label: Patron Name
+      hint: Full name as shown on your library account
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_title
-      label: form_title
-      hint: null
+      name: library_card_number
+      label: Library Card Number
+      hint: Number on the front of your library card
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: user_name
-      label: user_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: user_email
-      label: user_email
-      hint: null
+      name: patron_email
+      label: Email Address
+      hint: For due-date receipts and renewal notices
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: patron_phone
+      label: Phone Number
+      hint: Optional — for hold or overdue notices if email fails
+      type: text
       options: []
       required: false
     - id: 5
       name: book_title
-      label: book_title
-      hint: null
+      label: Book Title
+      hint: Exact title as shown in the catalog
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: book_author
-      label: book_author
-      hint: null
+      label: Book Author
+      hint: Author name to help identify the correct edition
       type: text
       options: []
       required: false
     - id: 7
-      name: borrowing_date
-      label: borrowing_date
-      hint: null
+      name: book_identifier
+      label: Call Number or ISBN
+      hint: Found in the catalog record — helps staff locate the book
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: checkout_date
+      label: Check-Out Date
+      hint: Date you are taking the book — usually today
       type: date
+      options: []
+      required: true
+    - id: 9
+      name: due_date_preference
+      label: Requested Loan Period
+      hint: Standard loan is 3 weeks unless your library offers other periods
+      type: select_one
+      options:
+      - Standard (3 Weeks)
+      - Short Loan (1 Week)
+      - Extended (6 Weeks) — If Eligible
+      required: false
+    - id: 10
+      name: pickup_location
+      label: Pickup or Check-Out Location
+      hint: Branch or desk where you will collect the book
+      type: text
       options: []
       required: false

@@ -4,82 +4,76 @@ inputSchema:
     title: Makeupholics Order Form
     pages:
     - id: 1
-      name: order_details
-      label: Order Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Full Name
+      hint: Enter your full name so we can confirm your order.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: customer_email
-      label: Customer Email
-      hint: null
+      label: Email Address
+      hint: We will use this email to send your order confirmation and delivery updates.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional, in case our team needs to reach you about your order.
+      type: text
       options: []
       required: false
     - id: 4
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the full address where your order should be delivered.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: product
+      label: Product Name
+      hint: Enter the name of the product you are ordering.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: size_or_shade
+      label: Size / Shade
+      hint: If the product comes in sizes or shades, specify which one you want.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: quantity
+      label: Quantity
+      hint: Enter how many of this product you would like to order.
+      type: number
+      options: []
+      required: true
+    - id: 8
       name: order_total
       label: Order Total
-      hint: The total cost of the order
+      hint: Leave blank if you are unsure - we will confirm the total with you before payment.
       type: number
       options: []
       required: false
-    - id: 5
+    - id: 9
       name: payment_method
       label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: payment_method
-      label: Payment Method
-      hint: null
+      hint: Select how you plan to pay for your order.
       type: select_one
       options:
       - Card
       - Cash
-      - Transfer
-      required: false
-    - id: 7
-      name: order_status
-      label: Order Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 8
-      name: order_status
-      label: Order Status
-      hint: null
-      type: select_one
-      options:
-      - Placed
-      - Delivered
-      - Cancelled
-      required: false
-    - id: 9
-      name: customer_comments
-      label: Customer Comments
-      hint: Any comments for the order
-      type: text
-      options: []
-      required: false
+      - Bank Transfer
+      - Other
+      required: true
     - id: 10
-      name: order_notes
-      label: Order Notes
-      hint: Any extra notes about the order
+      name: special_requests
+      label: Special Requests
+      hint: Add any special instructions or comments about your order.
       type: text
       options: []
       required: false

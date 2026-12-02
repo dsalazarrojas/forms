@@ -12,113 +12,97 @@
 inputSchema:
   type: object
   properties:
-    title: extracurricular_activities_impact_assessment_form
+    title: Extracurricular Activities Impact Assessment
     pages:
     - id: 1
       name: intro
-      label: Intro
-      hint: null
+      label: About This Assessment
+      hint: Read how your answers will be used before you begin
       type: note
       options: []
       required: false
     - id: 2
       name: program_type
-      label: Program Type
-      hint: null
+      label: Activity Type
+      hint: Choose the category that best describes the activity
       type: select_one
       options:
-      - High School Club
-      - School Team
-      - School Sport
-      - School Music
-      - School Art
-      - School Drama
-      - School Cheer
-      - School Dance
-      - School Robotics
-      - School Debate
-      - School Choir
-      - School Orchestra
-      - School Band
-      - School Play
-      - School Gym
-      - School Service
+      - Sports Team
+      - Club or Society
+      - Music or Performing Arts
+      - Visual Arts
+      - Academic or Debate Team
+      - Robotics or STEM
+      - Community Service or Volunteering
       - Other
       required: true
     - id: 3
       name: program_name
-      label: Program Name
-      hint: null
+      label: Activity Name
+      hint: Enter the name of the program or team (e.g., Varsity Soccer, Debate Club)
       type: text
       options: []
       required: true
     - id: 4
       name: program_type_other
-      label: Program Type Other
-      hint: null
+      label: If Other, Please Specify
+      hint: Describe the activity type if you selected Other above
       type: text
       options: []
       required: false
     - id: 5
       name: student_experience
-      label: Student Experience
-      hint: null
+      label: Student Experience Summary
+      hint: In a few sentences, describe what the student did and how long they participated
       type: text
       options: []
       required: true
     - id: 6
       name: impact_on_education
       label: Impact on Education
-      hint: null
-      type: date
+      hint: How did this activity affect grades, focus, time management, or motivation to learn?
+      type: text
       options: []
       required: false
     - id: 7
       name: impact_on_career
-      label: Impact on Career
-      hint: null
+      label: Impact on Career Interests
+      hint: Did it shape career ideas, skills, or future plans?
       type: text
       options: []
       required: false
     - id: 8
       name: impact_on_social
-      label: Impact on Social
-      hint: null
+      label: Impact on Social Life
+      hint: How did it affect friendships, teamwork, or sense of belonging?
       type: text
       options: []
       required: false
     - id: 9
       name: impact_on_physical
-      label: Impact on Physical
-      hint: null
+      label: Impact on Physical Well-Being
+      hint: Any effects on health, fitness, energy, or sleep?
       type: text
       options: []
       required: false
     - id: 10
       name: impact_on_emotional
-      label: Impact on Emotional
-      hint: null
+      label: Impact on Emotional Well-Being
+      hint: How did it affect confidence, stress, or overall mood?
       type: text
       options: []
       required: false
     - id: 11
       name: impact_on_spiritual
-      label: Impact on Spiritual
-      hint: null
+      label: Impact on Values or Sense of Purpose
+      hint: Did it influence values, community connection, or personal growth?
       type: text
       options: []
       required: false
     - id: 12
       name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: submit
-      label: Submit
-      hint: null
+      label: Additional Comments
+      hint: Share anything else you would like the reviewer to know
       type: text
       options: []
       required: false

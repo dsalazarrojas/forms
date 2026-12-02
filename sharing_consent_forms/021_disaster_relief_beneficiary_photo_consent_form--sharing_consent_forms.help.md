@@ -1,46 +1,64 @@
 # Disaster Relief Beneficiary Photo Consent Form - Help Guide
+
 ## Purpose
-This form is used to collect consent from disaster relief beneficiaries for sharing their photos. It helps ensure that beneficiaries are aware of and agree to the sharing of their photos, which may be used for various purposes such as documentation, fundraising, or reporting.
+
+This form collects clear, voluntary permission from disaster relief beneficiaries (or their parent or legal guardian) before photographs of them are used by the organization. It is filled out by the beneficiary or their guardian, and later reviewed by organization staff. It captures who the photographs show, what the photos will be used for, and a signed record that the person understood and agreed to those uses.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Read the introduction carefully and ensure you understand the purpose and importance of the form.
-2. Answer the questions truthfully and clearly.
-3. Choose the correct options for each question.
-4. Review your answers carefully before submitting the form.
+1. Read the introduction at the top of the form. Consent is completely voluntary - you are never required to sign.
+2. If the person in the photographs is under 18, a parent or legal guardian must complete and sign the form.
+3. Select every use you are comfortable with in "How Do You Allow These Photos to Be Used?" - you may choose as many or as few as you like.
+4. Type your full name in the "Your Full Name" field as your electronic signature, then select today's date.
+5. Staff members complete the "For Organization Use Only" section after they receive the signed form.
 
 ## Field-by-Field Explanation
 
-* **Introduction**: This is the first page of the form, which explains the purpose and importance of the form.
-* **Beneficiary Name**: Please enter your name as a beneficiary of the disaster relief operation.
-* **Photo Consent**: Please select "Yes" if you agree to share your photo, and "No" if you do not.
-* **Contact Number**: Please enter your contact number, which can be a phone number or any other contact information.
-* **Email Address**: Please enter your email address if you have one.
-* **Emergency Contact**: Please select "Yes" if you have an emergency contact, and "No" if you do not. If you have an emergency contact, please provide their name in the next field.
-* **Emergency Contact Name**: If you selected "Yes" in the previous field, please enter the name of your emergency contact.
-* **Emergency Contact Phone**: Please enter the phone number of your emergency contact.
-* **Other Contact Information**: If you have any other contact information, please enter it here.
-* **Other Contact Phone**: Please enter any other phone number you want to share.
-* **Emergency Information**: Please provide any emergency information you want to share.
-* **Photo Description**: Please briefly describe the photo you are sharing.
-* **Photo Taken Date**: Please enter the date the photo was taken.
-* **Photo Taken Time**: Please enter the time the photo was taken.
-* **Photo Taken Location**: Please enter the location where the photo was taken.
-* **Photo Taken By**: Please enter the name of the person or organization that took the photo.
-* **Photo Taken For**: Please select "Beneficiary" if the photo is for the beneficiary, and "Staff" if the photo is for staff use.
-* **Photo Sharing Consent**: Please select "True" if you agree to share your photo, and "False" if you do not.
-* **Other Photo Sharing**: If you have any other photo sharing information, please enter it here.
-* **Other Photo Sharing Information**: Please provide any other photo sharing information you want to share.
-* **Submit**: Please review your answers carefully and submit the form.
-* **Emergency Contact Note**: If you have any emergency contact information, please enter any additional notes here.
-* **Submitter**: Please enter your email address.
-* **Email Note**: Please enter any additional notes or comments here.
-* **Contact Email**: Please enter the email address of your contact.
-* **Contact Phone**: Please enter the phone number of your contact.
-* **Contact Address**: Please enter the address of your contact.
-* **Contact Note**: If you have any additional contact information, please enter it here.
-* **Emergency Contact Note**: Please enter any emergency contact information here.
-* **Submitter Note**: Please enter any additional notes or comments here.
+**About This Form**
+- **About This Form** - Read this note first. It explains that consent is voluntary and that you can change your mind later.
+- **Organization Name** - Enter the name of the relief organization requesting this consent.
 
-Note: This help guide is a general guide and may need to be tailored according to the specific context and requirements of your disaster relief operation.
+**Who the Photos Show**
+- **Beneficiary Full Name** - Enter the full name of the person who appears in the photographs.
+- **Is the Beneficiary Under 18?** - If the person is under 18, a parent or legal guardian must complete and sign the form.
+- **Parent or Guardian Full Name** - If the beneficiary is under 18, enter the full name of the parent or legal guardian giving consent.
+- **Beneficiary Contact Number** - Enter a phone number where the beneficiary or their guardian can be reached.
+- **Beneficiary Email Address** - Enter an email address if you have one. This is optional.
+
+**About the Photographs**
+- **Describe the Photo or Photos** - Briefly describe what the photographs show, for example "family receiving relief kits".
+- **Date the Photo Was Taken** - Select the date the photograph was taken, if you know it.
+- **Location Shown in the Photo** - Enter where the photograph was taken, such as a shelter, clinic, or distribution point.
+- **Who Took the Photo** - Enter the photographer's name or organization if you know it.
+
+**Your Consent**
+- **How Do You Allow These Photos to Be Used?** - Select every way the organization may use the photographs. You can choose any combination of uses.
+- **Other Permitted Uses** - Describe any additional uses you want to allow that are not listed.
+- **Do You Consent to the Uses Described Above?** - Select "Yes" to give your permission, or "No" to decline. Declining will not affect the services you receive.
+- **Changing Your Mind** - A reminder that you can withdraw consent at any time by contacting the organization.
+
+**Signature**
+- **Your Full Name** - Type your full name. This acts as your electronic signature.
+- **Your Relationship to the Beneficiary** - Select who you are giving consent on behalf of.
+- **Date Signed** - Select today's date.
+
+**For Organization Use Only**
+- **For Organization Use Only** - Staff-completed section; beneficiaries do not need to fill this in.
+- **Received By (Staff)** - The name of the staff member who received the signed form.
+- **Date Received** - The date the signed form was received.
+- **Was a Copy Given to the Signer?** - Confirm the signer received a copy of their consent.
+- **Verification Notes** - Record follow-up needed, such as confirming a guardian's identity.
+
+## Tips
+
+1. Explain the form in the beneficiary's own language before they sign - consent is only meaningful if the person understands it.
+2. Never tie services, food, or shelter to whether someone signs. Consent must be freely given.
+3. For minors, verify the signer's identity as parent or legal guardian before accepting the form.
+4. Give the signer a copy of the completed form and keep the original in the organization's records.
+
+## Before publishing
+
+- This form does not grant unlimited or permanent rights. Keep the list of permitted uses specific, and review it with your organization's legal or compliance team to make sure it matches how photos are actually used.
+- A signed consent form does not remove your organization's data-protection obligations. If the project handles personal data in the EU, the UK, or other regulated regions, review the form against applicable data protection law (for example, GDPR or UK GDPR) before use.
+- Remember that withdrawing consent stops new uses but cannot always remove photographs already published on the internet - staff should make this clear to signers.
+- Add your organization's real contact details for withdrawal requests, and decide who is responsible for honoring them and for securely storing these signed records.

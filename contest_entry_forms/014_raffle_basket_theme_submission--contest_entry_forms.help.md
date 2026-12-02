@@ -1,32 +1,32 @@
-# raffle_basket_theme_submission_form - Help Guide
+# Raffle Basket Theme Submission - Help Guide
+
 ## Purpose
-The raffle basket theme submission form is designed to collect theme ideas for raffle baskets. The form will help you propose a theme that fits your style and interests. By filling out this form, you will be able to submit a unique theme proposal with a title, description, estimated value, and other relevant details.
+The Raffle Basket Theme Submission form lets contest entrants propose a theme for a charity or event raffle basket. Fundraising organizers use the submissions to pick the most creative and workable themes to build and raffle off. The form collects the submitter's contact details, the theme title and description, the items the basket would include, an estimated value, suggested colors, and any supporting image.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill in the title of your proposed raffle basket theme.
-2. Provide a detailed description of your theme proposal.
-3. Estimate the value of your theme proposal.
-4. Choose the raffle items that will be included in your theme.
-5. Select the themes that will be used for your raffle basket.
-6. Optionally, provide the image of your raffle basket theme.
-7. Choose the theme color that best represents your proposal.
+1. Enter your name and email address so we can contact you if your theme is selected.
+2. Give your theme a short, catchy title and describe what inspired it.
+3. List the items you would include in the basket and estimate their total value.
+4. Suggest the colors that represent your theme and add a photo or mock-up link if you have one.
+5. Add any extra notes that help us picture the finished basket.
+6. Review your submission and submit it before the contest deadline.
 
 ## Field-by-Field Explanation
-* **Title** (`title`, text, required/optional): Enter a brief and creative title for your raffle basket theme proposal.
-* **Description** (`description`, text, required/true): Provide a detailed description of your theme proposal. This will help the judges evaluate your idea.
-* **Estimated Value** (`estimated_value`, number, required/true): Estimate the value of your theme proposal. This will help the judges understand the complexity and value of your idea.
-* **Raffle Items** (`raffle_items`, select_multiple, required/true): Choose the items that will be included in your theme proposal. Select all relevant items that fit your theme.
-* **Raffle Basket Image** (`raffle_basket_image`, text, required/false): If you have an image for your theme proposal, you can upload it here. This is optional.
-* **Raffle Basket Themes** (`raffle_basket_themes`, select_multiple, required/false): Select the themes that will be used for your raffle basket proposal. This will help the judges understand the context of your theme.
-* **Theme Description** (`theme_description`, text, required/false): Provide a brief description of the selected theme. This will help the judges understand the theme better.
-* **Theme Color** (`theme_color`, select_one, required/false): Choose the color that best represents your theme proposal. This will help the judges visualize your idea.
 
-## Tips
-* Make sure to provide a unique title and description for your theme proposal.
-* Estimate the value of your theme proposal accurately.
-* Choose relevant raffle items and themes for your proposal.
-* Ensure that the theme description is brief and clear.
-* Select a theme color that best represents your idea.
-* Submit only one unique theme proposal per form submission.
+* **Submitter Name** (`1`, `text`, required): Enter your full name.
+* **Submitter Email** (`2`, `email`, required): Enter your email address so we can contact you if your theme is selected.
+* **Theme Title** (`3`, `text`, required): Enter a short, catchy name for your raffle basket theme.
+* **Theme Description** (`4`, `text`, required): Describe your theme, what inspired it, and how it would come together.
+* **Items in the Basket** (`5`, `text`, required): List the items you would include in a basket for this theme.
+* **Estimated Basket Value** (`6`, `number`, required): Enter the estimated total value of the basket in your local currency.
+* **Theme Colors** (`7`, `text`, optional): Suggest the colors that represent your theme, for example red and gold.
+* **Basket Image** (`8`, `text`, optional): Provide a link to a photo or mock-up of your proposed basket, if you have one.
+* **Additional Notes** (`9`, `text`, optional): Add any other details, such as where the basket could be used or who it would appeal to.
+
+## Before publishing
+
+- Confirm the contest rules, including the deadline and any eligibility limits, are visible to entrants before they submit, and note them beside the form.
+- Review whether Estimated Basket Value should stay required, since not every entrant will be able to price items accurately.
+- State clearly in the contest terms that submitting a theme does not guarantee it will be built or raffled, and that the organizers make the final selection decision.

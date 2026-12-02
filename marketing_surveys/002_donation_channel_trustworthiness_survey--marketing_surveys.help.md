@@ -1,39 +1,25 @@
 # Donation Channel Trustworthiness Survey - Help Guide
 ## Purpose
-The Donation Channel Trustworthiness Survey is designed to collect information about your experience with different donation channels. The survey will ask you to rate your trust in various donation channels and provide your contact information for follow-up purposes.
+This survey collects donor feedback on how trustworthy different donation channels feel, such as crowdfunding platforms, charity websites, mobile giving apps, or in-person campaigns. Nonprofits and fundraising teams use it to learn which channels donors consider credible and what influences that trust. It collects a rating of a specific channel across security, transparency, and reliability, plus optional contact details for follow-up.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Read the instructions carefully and fill out the form accurately.
-2. Answer the questions based on your experience with the donation channels.
-3. Fill out the contact information sections with your details.
-4. Click the "Submit" button to complete the form.
+1. Enter the name of the donation channel you are evaluating.
+2. Answer each rating question based on your own experience with that channel.
+3. Add any extra comments if you wish, and provide your name or email only if you are happy to be contacted.
+4. Submit the form. Responses are sent to the team running the survey.
 
 ## Field-by-Field Explanation
 
-* **Channel Name (Required)**: Please enter the name of the donation channel you are rating.
-* **Contact Information (Required)**: Please provide your contact information so we can follow up with you.
-* **Email (Required)**: Please enter your email address.
-* **5 Stars Goals (Required)**: Please select the goals you achieved with the donation channel out of 5 stars.
-	+ 1 star: Did not achieve any goals.
-	+ 2-5 stars: Achieved some goals.
-* **4 Stars Goals (Required)**: Please select the goals you achieved with the donation channel out of 4 stars.
-	+ 1 star: Did not achieve any goals.
-	+ 2-4 stars: Achieved some goals.
-* **3 Stars Goals (Required)**: Please select the goals you achieved with the donation channel out of 3 stars.
-	+ 1 star: Did not achieve any goals.
-	+ 2 stars: Achieved some goals.
-* **2 Stars Goals (Required)**: Please select the goals you achieved with the donation channel out of 2 stars.
-	+ 1 star: Did not achieve any goals.
-	+ 2 stars: Achieved some goals.
-* **1 Star Goals (Required)**: Please select the goals you achieved with the donation channel out of 1 star.
-	+ 1 star: Did not achieve any goals.
-* **Comments (Optional)**: Please provide any additional comments about your experience with the donation channel.
-* **Name (Required)**: Please enter your name.
-* **Company (Required)**: Please enter your company or organization name.
-* **Department (Required)**: Please enter your department name.
-* **Job Title (Required)**: Please enter your job title.
-* **Other Job Title (Optional)**: If you have a different job title, please enter it.
-* **Job Title Department (Optional)**: If you have a different job title department, please enter it.
-* **Contact Information 1-20 (Optional)**: Please enter any additional contact information you would like to provide.
+* **Donation Channel You Are Rating (Required)**: The name of the channel you are evaluating, for example "GoFundMe" or "our annual mail appeal".
+* **Overall Trust in This Channel (Required)**: Your overall trust level when giving money through this channel.
+* **Confidence in Payment Security (Required)**: How confident you are that the channel protects your payment and personal details.
+* **Clarity About Fees and How Funds Are Used (Required)**: How clearly the channel shows its fees and where donated money goes.
+* **Reliability of Delivering Donations (Required)**: How reliably the channel gets donations to the intended organization or cause.
+* **Likelihood of Donating Through This Channel Again (Required)**: Whether you would use the channel again for a future donation.
+* **Main Reason for Your Trust Level (Required)**: The single factor that most influenced your trust rating.
+* **Additional Comments (Optional)**: Anything else about your experience or concerns.
+* **Your Name (Optional)**: Used only if the survey team needs to clarify your responses.
+* **Your Email Address (Optional)**: Used only to contact you about your responses; never shared.
+
+## Before publishing
+This form asks people about their trust in organizations and payment channels, and it collects optional personal data. Before you publish it, decide what you will do with the results and tell respondents — for example, add a privacy notice explaining how names and email addresses are stored, who can see them, and when they are deleted. This survey reflects donor opinion only; it does not validate, certify, or endorse any donation channel, and you should not present its results as proof that a channel is secure or approved. If you will publish or share the findings, consider removing or aggregating the name and email fields so individual respondents cannot be identified. If you expect respondents in the EU or UK, make sure your data handling complies with GDPR, including a lawful basis for collecting emails.

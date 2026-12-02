@@ -1,78 +1,70 @@
 # Birthday Party Itinerary Form - Help Guide
+
 ## Purpose
-The Birthday Party Itinerary Form is used to collect information about the birthday party, including the celebrant's details, party schedule, and guests' expectations. This form helps the birthday person plan and organize their special day effectively.
+
+This form shares the birthday party plan with guests and collects their attendance and needs. It is used by hosts and party planners to communicate the schedule — arrival, activities, meal, cake, and gift opening — and to gather each guest's name, contact details, attendance confirmation, party size, and any dietary, activity, or accessibility needs. It also collects the celebrant's details so the itinerary is attached to the right event.
 
 ## How To Complete This Form
 
-1. **Fill in the required fields**: The following fields are mandatory and must be filled out to complete the form:
-	* Birthday Celebrant
-	* Party Date
-	* Party Start Time
-	* Party End Time
-	* Guest Arrival Time
-	* Cleanup/Departure Time
-	* Guest Name
-	* Email Address
-	* Will You Attend
-	* Can You Arrive on Time
-	* Number of Guests in Your Party
-	* I confirm this information is correct
-2. **Provide additional information**: You can also fill in the following fields to provide more details about the party:
-	* Party Schedule/Itinerary
-	* Greeting Activity or Icebreaker
-	* First Activity Description
-	* Meal or Snack Time
-	* Second Activity Description
-	* Cake Cutting Time
-	* Gift Opening Time
-	* Dietary Restrictions or Allergies
-	* Dietary Notes
-	* Activities Your Group Cannot Participate In
-	* Mobility or Accessibility Needs
-	* Will You Bring a Gift
-	* Gift Ideas or Preferences
-	* Birthday Message for Celebrant
-	* Special Requests or Comments
+1. **Enter the event basics**: The birthday person's name, the party date, start and end time, and location are required so every guest sees the same schedule.
+2. **Review the schedule**: The itinerary fields walk through each part of the party. You can leave optional times blank if they do not apply to your event, or fill them in to give guests the full picture.
+3. **Confirm your attendance**: Answer "Will You Attend" and enter the number of guests in your party. Both are required. The arrival-time question is optional, but it helps the host if you can answer it.
+4. **Share needs so the host can plan**: Dietary restrictions, activity limitations, and mobility or accessibility needs are optional but important — the host needs to know them in advance, not on the day.
+5. **Confirm and submit**: Check the final confirmation question before submitting so the information the host receives is accurate.
 
 ## Field-by-Field Explanation
 
-* **Birthday Celebrant**: Enter the name of the person whose birthday it is.
-* **Party Date**: Enter the date of the party in `YYYY-MM-DD` format.
-* **Party Start Time**: Enter the start time of the party in 24-hour format (`HH:MM`).
-* **Party End Time**: Enter the end time of the party in 24-hour format (`HH:MM`).
-* **Party Location**: Enter the address or location of the party.
-* **Party Schedule/Itinerary**: Describe the schedule of events for the party.
-* **Greeting Activity or Icebreaker**: Suggest an activity to do when guests arrive.
-* **First Activity Description**: Describe the first activity planned for the party.
-* **Meal or Snack Time**: Enter the time when food will be served.
-* **Second Activity Description**: Describe the second activity planned for the party.
-* **Cake Cutting Time**: Enter the time when cake will be served.
-* **Gift Opening Time**: Enter the time when gifts will be opened.
-* **Dietary Restrictions or Allergies**: Select any dietary needs or allergies that guests may have (e.g., vegetarian, vegan, gluten-free).
-* **Dietary Notes**: Provide any specific dietary notes or requirements.
-* **Activities Your Group Cannot Participate In**: List any activities that your group cannot participate in.
-* **Mobility or Accessibility Needs**: Describe any mobility or accessibility needs.
-* **Will You Bring a Gift**: Select whether you will bring a gift.
-* **Gift Ideas or Preferences**: Suggest any gift ideas or preferences.
-* **Birthday Message for Celebrant**: Write a special message for the birthday person.
-* **Special Requests or Comments**: Add any special requests or comments.
-* **Guest Name**: Enter the name of the guest.
-* **Email Address**: Enter the email address of the guest.
-* **Phone Number**: Enter the phone number of the guest.
-* **Guest Arrival Time**: Enter the arrival time of the guest.
-* **Greeting Activity or Icebreaker**: Suggest an activity to do when guests arrive.
-* **First Activity Description**: Describe the first activity planned for the party.
-* **Meal or Snack Time**: Enter the time when food will be served.
-* **Second Activity Description**: Describe the second activity planned for the party.
-* **Cake Cutting Time**: Enter the time when cake will be served.
-* **Gift Opening Time**: Enter the time when gifts will be opened.
-* **Number of Guests in Your Party**: Enter the total number of guests in your party.
-* **I confirm this information is correct**: Select whether you confirm that the information provided is correct.
+* **Birthday Party Itinerary**: Section header. A short note introducing the form.
+* **Check out the party schedule and confirm your availability**: Introductory note — no answer needed.
+* **Event Basics**: Section header for the party details below it.
+* **Birthday Celebrant** (required): The name of the person whose birthday it is.
+* **Party Date** (required): The date of the party.
+* **Party Start Time** (required): What time the party begins.
+* **Party End Time** (required): What time the party ends.
+* **Party Location** (required): The address or name of the venue.
+* **Party Schedule Details**: Section header for the schedule fields below it.
+* **Party Schedule**: Describe the overall plan — activities, meals, and their approximate times.
+* **Guest Arrival Time** (required): When guests should arrive.
+* **Greeting Activity or Icebreaker** (optional): What happens when guests first arrive.
+* **First Activity Time** (optional): When the first activity starts.
+* **First Activity Description** (optional): What the first activity is.
+* **Meal or Snack Time** (optional): When food is served.
+* **Second Activity Time** (optional): When the second activity starts.
+* **Second Activity Description** (optional): What the second activity is.
+* **Cake Cutting Time** (optional): When cake will be served.
+* **Gift Opening Time** (optional): When gifts will be opened.
+* **Cleanup/Departure Time** (required): When the party winds down and guests leave.
+* **Guest Information**: Section header for the guest details below it.
+* **Your Name** (required): Your full name.
+* **Email Address** (required): An email where the host can send updates.
+* **Phone Number** (optional): A phone number if the host needs to reach you on the day.
+* **Attendance Confirmation**: Section header for the attendance questions below it.
+* **Will You Attend** (required): Confirm whether you are coming, can't come, or will confirm later.
+* **Can You Arrive at Scheduled Time** (optional): Whether you can arrive on time, will be late, or will arrive early.
+* **Number of Guests in Your Party** (required): How many people are attending with you.
+* **Preferences and Needs**: Section header for the needs questions below it.
+* **Dietary Restrictions or Allergies** (optional): Select any dietary needs for your party.
+* **Dietary Notes** (optional): Specific food requirements or details.
+* **Activities Your Group Cannot Participate In** (optional): List any activities your group cannot join.
+* **Mobility or Accessibility Needs** (optional): Describe any accessibility accommodations needed.
+* **Gift Information**: Section header for the gift questions below it.
+* **Will You Bring a Gift** (optional): Tell the host your gift plans so they can plan the gift-opening time.
+* **Gift Ideas or Preferences** (optional): Suggested gifts if the host is asking for ideas.
+* **Special Requests**: Section header for the final questions.
+* **Birthday Message for Celebrant** (optional): A message you want shared with the birthday person.
+* **Special Requests or Comments** (optional): Anything else the host should know.
+* **I confirm this information is correct** (required): Confirm the details you entered are accurate.
+
+## Before Publishing
+
+* **Decide who fills the schedule and who fills attendance**: The form mixes host-entered schedule fields with guest-entered attendance fields. Decide whether you will pre-fill the schedule and send the form to guests as an RSVP, or have one person complete the whole itinerary. Tell guests which parts they need to answer.
+* **Handle guest contact data with care**: The form collects guest names, emails, and phone numbers. If you collect them, tell guests how the details will be used, store them securely, and do not share them with other guests or third parties. Consider whether you need the phone number at all — it is optional in this form.
+* **Give allergies and needs real weight**: Dietary, activity, and accessibility answers are only useful if the host reads them before the party and plans the food and activities accordingly. Make a plan for reviewing responses before the event.
+* **Set expectations for children's parties**: If this is a party for children, check whether you need photo/recording consent, ask how parents want allergy information handled, and consider that guest contact data may belong to parents — follow applicable rules for collecting information about children.
+* **Check time and location details**: Guests rely on the start, end, arrival, and departure times to plan their day. Confirm the times and the location are correct before sending the form out.
 
 ## Tips
 
-* Ensure that all required fields are filled out accurately.
-* Be as detailed as possible when providing additional information.
-* Proofread your answers carefully before submitting the form.
-* Make sure to ask the birthday person if they have any special requests or requirements.
-* If you have any doubts or questions, ask the birthday person or the party organizer for clarification.
+* Fill in the optional schedule times if you can — a complete itinerary helps guests plan.
+* Share any dietary, activity, or accessibility needs even if they are optional; the host needs advance notice.
+* Double-check your email address and party size before submitting so the host can reach you and plan seating and food.

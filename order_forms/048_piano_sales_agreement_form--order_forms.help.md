@@ -46,7 +46,7 @@ This form is designed to gather necessary information from buyers for a piano sa
 - **Buyer Details 2**: This field is for selecting additional buyer details.
   - **Label:** `Buyer Details 2`
   - **Type:** `select_one`
-  - **Options:** `True`, `False`
+  - **Options:** Yes, No
   - **Required:** `false`
   - **Purpose:** Collects additional buyer details.
 - **Piano Sales Agreement Form 2**: This field is for selecting the piano sales agreement form.

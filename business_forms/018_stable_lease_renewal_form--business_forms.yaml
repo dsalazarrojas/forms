@@ -4,185 +4,90 @@ inputSchema:
     title: Stable Lease Renewal Form
     pages:
     - id: 1
-      name: landlord_details
-      label: Landlord Details
-      hint: null
+      name: landlord_name
+      label: Landlord Name
+      hint: The name of the landlord or stable owner holding the current lease.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: tenant_details
-      label: Tenant Details
-      hint: null
-      type: text
+      name: landlord_email
+      label: Landlord Email
+      hint: The landlord's email address for sending the renewal request.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: lease_terms
-      label: Lease Terms
-      hint: null
+      name: tenant_name
+      label: Tenant Name
+      hint: Your full name as it appears on the current lease.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: lease_status
-      label: Lease Status
-      hint: null
-      type: select_one
-      options:
-      - Available
-      - Renewed
-      - Expired
-      - Cancelled
-      required: false
+      name: tenant_email
+      label: Tenant Email
+      hint: Your email address for confirmation and follow-up.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: lease_start_date
-      label: Lease Start Date
-      hint: null
-      type: date
+      name: tenant_phone
+      label: Tenant Phone
+      hint: A phone number where you can be reached about the renewal.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: lease_end_date
-      label: Lease End Date
-      hint: null
-      type: date
+      name: stable_address
+      label: Stable Address
+      hint: The address or location of the stable being leased.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: lease_end_date_lease_status
-      label: Lease End Date Lease Status
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: lease_start_date
-      label: Lease Start Date
-      hint: null
+      name: current_lease_start
+      label: Current Lease Start Date
+      hint: The start date of the current lease.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: current_lease_end
+      label: Current Lease End Date
+      hint: The date the current lease is set to end.
+      type: date
+      options: []
+      required: true
     - id: 9
-      name: lease_status
-      label: Lease Status
-      hint: null
+      name: requested_new_term
+      label: Requested Renewal Term
+      hint: How long you would like the renewed lease to run.
       type: select_one
       options:
-      - Available
-      - Renewed
-      - Expired
-      - Cancelled
-      required: false
+      - 6 months
+      - 12 months
+      - 24 months
+      - To be discussed
+      required: true
     - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: landlord_notes
-      label: Landlord Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: tenant_notes
-      label: Tenant Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: fax_number
-      label: Fax Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: email_alternate
-      label: Email Alternate
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: landlord_address
-      label: Landlord Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: tenant_address
-      label: Tenant Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: lease_term
-      label: Lease Term
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: lease_length
-      label: Lease Length
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: lease_length_months
-      label: Lease Length Months
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: lease_security_deposit
-      label: Lease Security Deposit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: lease_rent
-      label: Lease Rent
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: lease_security_deposit_amount
-      label: Lease Security Deposit Amount
-      hint: null
+      name: current_rent
+      label: Current Monthly Rent
+      hint: The current monthly rent, in your local currency, for reference in the renewal discussion.
       type: number
+      options: []
+      required: true
+    - id: 11
+      name: reason_for_renewal
+      label: Reason for Renewal
+      hint: Briefly explain why you want to renew the lease.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: comments
+      label: Additional Comments
+      hint: Optional. Note any changes you want discussed, such as pasture, stall, or rent changes.
+      type: text
       options: []
       required: false

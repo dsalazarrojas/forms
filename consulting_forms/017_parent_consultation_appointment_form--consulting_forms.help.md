@@ -24,7 +24,7 @@ To complete this form, follow these steps:
 * **Meeting Details** (`meeting_details`, text, optional): Add any additional meeting details or information.
 * **Parent Message** (`parent_message`, text, optional): Enter a brief message for the parent.
 * **Teacher Message** (`teacher_message`, text, optional): Enter a brief message for the teacher.
-* **Confirm Appointment** (`confirm_appointment`, select_one, optional): Confirm the appointment by selecting `True`.
+* **Confirm Appointment** (`confirm_appointment`, select_one, optional): Confirm the appointment by selecting Yes.
 * **Follow-up Message** (`follow_up_message`, text, optional): Enter a follow-up message after the consultation.
 
 Note: The `Follow-up Message` field is optional and intended for any additional communication between parent and teacher after the consultation.

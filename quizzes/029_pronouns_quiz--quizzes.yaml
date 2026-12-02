@@ -4,205 +4,126 @@ inputSchema:
     title: Pronouns Quiz
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: quiz_intro
+      label: Introduction
+      hint: This quiz checks your understanding of English pronouns. Read each sentence and choose the pronoun that fits correctly. There are 10 questions.
       type: note
       options: []
       required: false
     - id: 2
-      name: gender
-      label: gender
-      hint: null
+      name: question_1
+      label: Question 1
+      hint: 'Choose the pronoun that correctly completes: "___ is going to the store." (Maria)'
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - She
+      - He
+      - They
+      - It
+      required: true
     - id: 3
-      name: gender_identity
-      label: gender_identity
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: pronouns
-      label: pronouns
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: verb_form
-      label: verb_form
-      hint: null
+      name: question_2
+      label: Question 2
+      hint: 'Choose the pronoun that correctly completes: "Please give the book to ___." (the students)'
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - them
+      - her
+      - him
+      - it
+      required: true
+    - id: 4
+      name: question_3
+      label: Question 3
+      hint: 'Choose the pronoun that correctly completes: "___ built this bookshelf together." (you and your sister)'
+      type: select_one
+      options:
+      - We
+      - Us
+      - They
+      - He
+      required: true
+    - id: 5
+      name: question_4
+      label: Question 4
+      hint: 'Choose the pronoun that correctly completes: "The dog wagged ___ tail."'
+      type: select_one
+      options:
+      - its
+      - it's
+      - his
+      - her
+      required: true
     - id: 6
-      name: verb_tense
-      label: verb_tense
-      hint: null
-      type: select_multiple
+      name: question_5
+      label: Question 5
+      hint: 'Choose the pronoun that correctly completes: "Each student must bring ___ own pencil."'
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - their
+      - his
+      - her
+      - them
+      required: true
     - id: 7
-      name: correct_response
-      label: correct_response
-      hint: null
-      type: select_multiple
+      name: question_6
+      label: Question 6
+      hint: 'Choose the pronoun that correctly completes: "Between you and ___, this is difficult."'
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - me
+      - I
+      - we
+      - us
+      required: true
     - id: 8
-      name: incorrect_response
-      label: incorrect_response
-      hint: null
-      type: select_multiple
+      name: question_7
+      label: Question 7
+      hint: 'Choose the pronoun that correctly completes: "___ are the winners of the contest." (the red team)'
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - They
+      - It
+      - She
+      - He
+      required: true
     - id: 9
-      name: correct_verb_form
-      label: correct_verb_form
-      hint: null
-      type: select_multiple
+      name: question_8
+      label: Question 8
+      hint: 'Choose the pronoun that correctly completes: "The report is on the desk; please read ___ carefully." (the report)'
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - it
+      - him
+      - her
+      - them
+      required: true
     - id: 10
-      name: correct_verb_tense
-      label: correct_verb_tense
-      hint: null
-      type: select_multiple
+      name: question_9
+      label: Question 9
+      hint: 'Choose the pronoun that correctly completes: "My mother baked this cake for ___." (me)'
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - me
+      - him
+      - her
+      - them
+      required: true
     - id: 11
-      name: score
-      label: score
-      hint: null
-      type: number
-      options: []
+      name: question_10
+      label: Question 10
+      hint: 'Choose the pronoun that correctly completes: "___ was a sunny morning."'
+      type: select_one
+      options:
+      - It
+      - He
+      - She
+      - They
       required: true
     - id: 12
-      name: score_label
-      label: score_label
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: correct_pronouns
-      label: correct_pronouns
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: correct_verb_form_label
-      label: correct_verb_form_label
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: correct_verb_tense_label
-      label: correct_verb_tense_label
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: correct_verb_tense
-      label: correct_verb_tense
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: correct_verb_form
-      label: correct_verb_form
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: correct_pronoun
-      label: correct_pronoun
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: correct_verb
-      label: correct_verb
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: end_game
-      label: end_game
-      hint: null
+      name: quiz_feedback
+      label: Questions or Feedback
+      hint: Add any questions about the quiz or feedback for the organizer.
       type: text
       options: []
       required: false
-    - id: 21
-      name: end_text
-      label: end_text
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: end_game_score
-      label: end_game_score
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 23
-      name: end_game_label
-      label: end_game_label
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: end_text_label
-      label: end_text_label
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: end_score
-      label: end_score
-      hint: null
-      type: number
-      options: []
-      required: true

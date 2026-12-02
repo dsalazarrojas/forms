@@ -4,186 +4,134 @@ inputSchema:
     title: Funeral Flower Order Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter your full name so the florist can confirm the order with you.
       type: text
       options: []
       required: true
     - id: 2
-      name: order_details
-      label: Order Details
-      hint: null
-      type: text
+      name: customer_email
+      label: Email Address
+      hint: Enter your email to receive an order confirmation and delivery updates.
+      type: email
       options: []
       required: true
     - id: 3
-      name: delivery_info
-      label: Delivery Information
-      hint: null
+      name: customer_phone
+      label: Phone Number
+      hint: Enter a phone number where the florist can reach you on the day of delivery if needed.
       type: text
       options: []
       required: true
     - id: 4
-      name: payment_details
-      label: Payment Details
-      hint: null
+      name: deceased_name
+      label: Name of the Deceased
+      hint: Enter the name of the person the flowers honor. This appears on the accompanying card unless you say otherwise.
       type: text
       options: []
       required: true
     - id: 5
-      name: product_name
-      label: Product Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: arrangement_type
+      label: Flower Arrangement
+      hint: Select the type of arrangement you would like to send.
+      type: select_one
+      options:
+      - Standing spray
+      - Casket spray
+      - Wreath
+      - Bouquet
+      - Basket
+      - Sympathy plant
+      required: true
     - id: 6
-      name: product_image
-      label: Product Image
-      hint: null
-      type: text
+      name: arrangement_quantity
+      label: Quantity
+      hint: Enter how many of this arrangement you want to order.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: product_amount
-      label: Product Amount
-      hint: null
+      name: card_message
+      label: Card Message
+      hint: Enter the message to print on the card. Keep it within the character limit shown at checkout.
       type: text
       options: []
       required: false
     - id: 8
-      name: quantity
-      label: Quantity
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: tax
-      label: Tax
-      hint: null
+      name: service_name
+      label: Service or Memorial Name
+      hint: Optional. Enter the name of the service or memorial event if the flowers should be delivered there.
       type: text
       options: []
       required: false
+    - id: 9
+      name: delivery_location_name
+      label: Delivery Location Name
+      hint: Enter the name of the funeral home, church, or address where the flowers should be delivered.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: shipping
-      label: Shipping
-      hint: null
+      name: delivery_street_address
+      label: Delivery Street Address
+      hint: Enter the full street address of the delivery location.
       type: text
       options: []
       required: true
     - id: 11
-      name: total_amount
-      label: Total Amount
-      hint: null
+      name: delivery_city
+      label: Delivery City
+      hint: Enter the city for delivery.
       type: text
       options: []
       required: true
     - id: 12
-      name: order_type
-      label: Order Type
-      hint: null
-      type: select_one
-      options:
-      - In-person
-      - Online
-      - Phone
+      name: delivery_state
+      label: Delivery State
+      hint: Enter the state or province for delivery.
+      type: text
+      options: []
       required: true
     - id: 13
-      name: order_method
-      label: Order Method
-      hint: null
-      type: select_multiple
-      options:
-      - Online
-      - Phone
-      - In-person
+      name: delivery_zip
+      label: Delivery ZIP or Postal Code
+      hint: Enter the ZIP or postal code for delivery.
+      type: text
+      options: []
       required: true
     - id: 14
-      name: customer_name
-      label: Customer Name
-      hint: null
-      type: text
+      name: delivery_date
+      label: Delivery Date
+      hint: Select the date the flowers should be delivered. Allow at least 24 hours notice where possible.
+      type: date
       options: []
       required: true
     - id: 15
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 16
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: state
-      label: State
-      hint: null
-      type: select_one
-      options:
-      - CA
-      - NY
-      - TX
-      required: true
-    - id: 20
-      name: zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: email
-      label: Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: time
-      label: Time
-      hint: null
+      name: delivery_time
+      label: Delivery Time
+      hint: Select the delivery time or window requested by the funeral home.
       type: time
       options: []
       required: false
+    - id: 16
+      name: special_instructions
+      label: Special Delivery Instructions
+      hint: Optional. Add instructions such as parking notes, entrance details, or whether the florist should call on arrival.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: order_notes
+      label: Additional Notes
+      hint: Optional. Add any other details about the order, such as flower color preferences or budget guidance.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: order_date
+      label: Order Date
+      hint: Select today's date to record when the order was placed.
+      type: date
+      options: []
+      required: true

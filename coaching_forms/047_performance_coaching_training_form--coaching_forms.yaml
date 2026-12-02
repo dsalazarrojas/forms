@@ -1,109 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: performance_coaching_training_form
+    title: Performance Coaching Session Planning Form
     pages:
     - id: 1
       name: form_participant_information
-      label: Form Participant Information
-      hint: null
+      label: Organization or Team
+      hint: The company, team, or group sponsoring your coaching, if one applies. Leave blank if you are enrolling privately.
       type: text
       options: []
       required: false
     - id: 2
       name: participant_first_name
       label: Participant First Name
-      hint: null
+      hint: Your first name as you would like your coach to address you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: participant_last_name
       label: Participant Last Name
-      hint: null
+      hint: Your family name, used on session records and invoices.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: participant_email
       label: Participant Email
-      hint: null
+      hint: Used for session confirmations, plans, and follow-up notes.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: participant_phone
       label: Participant Phone
-      hint: null
+      hint: A number your coach can use for last-minute schedule changes.
       type: text
       options: []
       required: false
     - id: 6
       name: training_goals
       label: Training Goals
-      hint: null
+      hint: What you want to improve through coaching, e.g. leading under pressure, sustaining focus during competition, hitting quarterly targets.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: training_objectives
-      label: Training Objectives
-      hint: null
+      label: Measurable Objectives
+      hint: How you will know the coaching worked, e.g. a target metric, a deadline met, or a habit maintained for 30 days.
       type: text
       options: []
       required: false
     - id: 8
       name: training_plan
-      label: Training Plan
-      hint: null
+      label: Proposed Training Plan
+      hint: If you already have ideas about frequency, exercises, or milestones, sketch them here. Your coach will refine this with you.
       type: text
       options: []
       required: false
     - id: 9
       name: training_schedule
-      label: Training Schedule
-      hint: null
+      label: Preferred Start Date
+      hint: The date you would like your first session to take place.
       type: date
       options: []
       required: false
     - id: 10
       name: training_coach
-      label: Training Coach
-      hint: null
+      label: Previous Coaching Experience
+      hint: Have you worked with a performance coach before?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 11
       name: participant_agreement
-      label: Participant Agreement
-      hint: null
-      type: select_multiple
+      label: Participation Consent
+      hint: Confirm you agree to attend scheduled sessions and complete agreed practice work between sessions.
+      type: select_one
       options:
-      - I agree
-      - I do not agree
-      required: false
+      - I consent to participate
+      - I do not consent
+      required: true
     - id: 12
       name: coach_agreement
-      label: Coach Agreement
-      hint: null
-      type: select_multiple
+      label: Coach Confirmation
+      hint: Completed by the coach after reviewing this plan.
+      type: select_one
       options:
-      - I agree
-      - I do not agree
+      - Confirmed - I will coach this participant
+      - Declined
       required: false
     - id: 13
       name: participant_additional_comments
-      label: Participant Additional Comments
-      hint: null
-      type: note
+      label: Participant Notes for Your Coach
+      hint: Anything else the coach should know, such as constraints, past attempts, or scheduling limits.
+      type: text
       options: []
       required: false
     - id: 14
       name: coach_additional_comments
-      label: Coach Additional Comments
-      hint: null
-      type: note
+      label: Coach Notes for the Participant
+      hint: Completed by the coach, e.g. preparation the participant should do before the first session.
+      type: text
       options: []
       required: false

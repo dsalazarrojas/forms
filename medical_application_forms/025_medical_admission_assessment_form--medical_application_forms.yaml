@@ -4,100 +4,114 @@ inputSchema:
     title: Medical Admission Assessment Form
     pages:
     - id: 1
-      name: patient_demographics
-      label: Patient Demographics
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Full legal name of the patient being admitted.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Patient's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: patient_email
+      label: Patient Email
+      hint: Email address for the patient or their guardian.
+      type: email
       options: []
       required: false
     - id: 4
-      name: emergency_contacts
-      label: Emergency Contacts
-      hint: null
+      name: patient_phone
+      label: Patient Phone
+      hint: Best phone number to reach the patient or their guardian.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: text
+      name: admission_date
+      label: Admission Date
+      hint: Date of the admission.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: allergies_and_medications
-      label: Allergies And Medications
-      hint: null
-      type: text
+      name: admission_time
+      label: Admission Time
+      hint: Time of the admission.
+      type: time
       options: []
       required: false
     - id: 7
-      name: medical_admission
-      label: Medical Admission
-      hint: null
+      name: medical_history
+      label: Medical History
+      hint: Notable past illnesses, surgeries, or hospitalizations.
       type: text
       options: []
       required: false
     - id: 8
-      name: medical_notes
-      label: Medical Notes
-      hint: null
+      name: medical_conditions
+      label: Current Medical Conditions
+      hint: Any conditions the patient is currently managing, such as diabetes or hypertension.
       type: text
       options: []
       required: false
     - id: 9
-      name: signature
-      label: Signature
-      hint: null
+      name: allergies_and_medications
+      label: Allergies and Medications
+      hint: List known allergies and current medications, including dosages.
       type: text
       options: []
       required: false
     - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: reason_for_admission
+      label: Reason for Admission
+      hint: Why the patient is being admitted.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: phone
-      label: Phone
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Name of the person to contact in an emergency.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number of the emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: emergency_contact_relationship
+      label: Relationship to Patient
+      hint: How the emergency contact is related to the patient.
       type: text
       options: []
       required: false
-    - id: 12
-      name: date_of_birth
-      label: Date Of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 14
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: admitting_clinician
+      label: Admitting Clinician
+      hint: Name of the clinician completing the assessment.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: assessment_notes
+      label: Assessment Notes
+      hint: Additional clinical observations relevant to the admission.
+      type: note
       options: []
       required: false
+    - id: 16
+      name: patient_signature
+      label: Patient or Guardian Signature
+      hint: Signature confirming the information provided is accurate.
+      type: text
+      options: []
+      required: true

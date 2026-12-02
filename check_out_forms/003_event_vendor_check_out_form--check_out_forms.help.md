@@ -1,43 +1,40 @@
-# event_vendor_check_out_form - Help Guide
+# Event Vendor Check-Out - Help Guide
+
 ## Purpose
-This form is used by event vendors to check out their events and manage their associated data.
+
+This form closes out a vendor's presence at the end of an event such as a market, fair, or festival. An organizer walks the booth with the vendor, confirms borrowed equipment is back, records the condition of the space, and settles any remaining booth balance or commission. The completed record protects both sides: vendors get proof they left the space clean and paid up, and organizers get consistent documentation for deposits and next-year invitations. One submission per vendor per event.
 
 ## How To Complete This Form
-1. Enter your **Event Vendor Name** in the "Event Vendor Name" field.
-2. Enter your **Email** in the "Email" field.
-3. Select the **Event Start Date** and **Event End Date** using the date fields.
-4. Select your preferred **Payment Method** from the dropdown menu.
-5. Enter your **Address** in the "Address" field.
-6. Enter your **Phone Number** in the "Phone" field.
-7. Enter any additional **Notes** in the "Notes" field.
-8. If necessary, select the status of your **Payment** using the "Payment Confirmation" field.
-9. Confirm the status of your **Event Vendor** using the "Event Vendor Confirmation" field.
-10. Assign the event to a specific **User** using the "Assigned To" field.
-11. Select the time of **Assignment** using the "Assigned At" field.
-12. Select the **User** who assigned the event using the "Assigned By" field.
-13. Select the time of **Update** using the "Updated At" field.
-14. Select the time of **Creation** using the "Created At" field.
-15. Select the time of **Deletion** using the "Deleted At" field.
-16. Select the user who **Deleted** the event using the "Deleted By" field.
+
+1. Enter the vendor's business name, their booth or space number, and today's date.
+2. Record your own name as the staff member conducting the check-out, plus a phone number that reaches the vendor after the event.
+3. Confirm all borrowed keys and equipment are returned, listing anything missing or damaged.
+4. Walk the space together and mark whether it was left clean and undamaged — describe any issues found.
+5. Collect the vendor's sales report if this event requires one, and enter the reported gross sales figure.
+6. Settle the remaining balance using whichever option applies, recording any cash collected.
+7. Confirm the vendor witnessed and agrees with the record before submitting.
 
 ## Field-by-Field Explanation
-* **Event Vendor Name** (`event_vendor_name`, `text`, required): Enter the name of the event vendor.
-* **Email** (`email`, `email`, required): Enter the email address of the event vendor.
-* **Event Start Date** (`event_start_date`, `date`, required): Select the start date of the event.
-* **Event End Date** (`event_end_date`, `date`, required): Select the end date of the event.
-* **Payment Method** (`vendor_payment_method`, `select_one`, required): Select the payment method for the event (Cash, Check, Credit Card, Bank Transfer).
-* **Address** (`vendor_address`, `text`, required): Enter the address associated with the event vendor.
-* **Phone** (`vendor_phone`, `text`, required): Enter the phone number associated with the event vendor.
-* **Notes** (`notes`, `note`, required): Enter any additional notes or comments about the event.
-* **Payment Confirmation** (`payment_confirmation`, `select_multiple`, required): Select the status of the payment (Paid, Unpaid, Partially Paid).
-* **Event Vendor Confirmation** (`event_vendor_confirmation`, `select_one`, required): Confirm the status of the event vendor (Confirmed, Unconfirmed, Pending).
-* **Assigned To** (`assigned_user`, `select_one`, required): Select the user who assigned the event.
-* **Assigned At** (`assigned_at`, `time`, required): Select the time of assignment.
-* **Updated At** (`updated_at`, `time`, required): Select the time of update.
-* **Created At** (`created_at`, `time`, required): Select the time of creation.
-* **Deleted At** (`deleted_at`, `time`, required): Select the time of deletion.
-* **Assigned By** (`assigned_by`, `select_one`, required): Select the user who assigned the event.
-* **Updated By** (`updated_by`, `select_one`, required): Select the user who updated the event.
-* **Created By** (`created_by`, `select_one`, required): Select the user who created the event.
-* **Deleted By** (`deleted_by`, `select_one`, required): Select the user who deleted the event.
-* **Notes 1-6** (`notes_1-6`, `note`, optional): Enter additional notes or comments about the event.
+
+* **Vendor Business Name** (required): Identifies which vendor file this check-out belongs to.
+* **Booth Or Space Number** (required): Ties the condition report to the exact space, which matters for multi-space layouts.
+* **Event Date** (required): The closing day being checked out.
+* **Staff Member Conducting Check-Out** (required): Who performed the walk-through, in case questions arise later.
+* **Vendor Contact Phone** (required): For deposit refunds or damage discussions after the event.
+* **Keys And Event Equipment Returned?** (required): Organizer property must be accounted for before the vendor leaves; choose the option that fits even when nothing was borrowed.
+* **Returned Items Notes**: What came back, and anything missing or broken.
+* **Space Left Clean And Undamaged?** (required): The walk-through verdict, agreed while the vendor is still present.
+* **Condition Issues Found**: Specifics for any problems — these support deposit deductions, so be factual and complete.
+* **Sales Report Submitted?** (required): Whether the vendor met this event's sales-reporting requirement.
+* **Reported Gross Sales**: The figure from the vendor's own report; used for commission calculations where applicable.
+* **Balance Due Settlement** (required): How the money side closed out today.
+* **Amount Collected At Check-Out**: Cash or card payments taken on the spot, if any.
+* **Vendor Acknowledged This Check-Out?** (required): Confirms the vendor saw the record; a No here should be explained in notes.
+* **Notes For Organizers**: Feedback, disputes, or rebooking recommendations for the debrief.
+
+## Before Publishing
+
+- Decide who may submit this form — it is designed for event staff working with a vendor, not for vendors to fill alone, since the walk-through fields assume both parties are present.
+- Deposit-deduction policies vary by contract: make sure any deduction referenced from condition findings follows the terms in that vendor's signed agreement rather than an organizer's judgment call alone.
+- If your event reports gross sales to a health department or collects percentage commissions, confirm the sales-report requirement wording matches your current vendor handbook.
+- Cash collected at check-out needs your normal cash-handling controls (receipt issued, two-person count); the form records the amount but does not replace those procedures.

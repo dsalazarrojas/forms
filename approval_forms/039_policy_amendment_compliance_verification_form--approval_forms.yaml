@@ -1,160 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: policy_amendment_compliance_verification_form
+    title: Policy Amendment Compliance Verification Form
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
+      name: amendment_title
+      label: Amendment Title
+      hint: Enter the short title or subject line of the policy amendment as it appears in the policy document
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: organization
-      label: Organization
-      hint: null
+      name: policy_name
+      label: Parent Policy Name
+      hint: Enter the full name of the policy being amended
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: policy_version
-      label: Policy Version
-      hint: null
-      type: number
+      label: Proposed Version Number
+      hint: Enter the new version number that will apply if this amendment is approved, e.g. 2.1
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: effective_date
-      label: Effective Date
-      hint: null
-      type: date
+      name: requesting_department
+      label: Requesting Department
+      hint: Enter the department or unit submitting the amendment
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: review_date
-      label: Review Date
-      hint: null
+      name: effective_date
+      label: Proposed Effective Date
+      hint: Select the date the amendment should take effect if approved
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: amendment_summary
+      label: Summary of Changes
+      hint: Briefly describe what is being changed and why, in plain language
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: approver_1
-      label: Approver 1
-      hint: null
+      name: compliance_area
+      label: Compliance Area
+      hint: Select the primary compliance area affected by this amendment
       type: select_one
       options:
-      - Approver1
-      - Approver2
-      - Approver3
-      required: false
+      - Regulatory / Legal
+      - Data Protection / Privacy
+      - Financial / Audit
+      - Health and Safety
+      - HR / Employment
+      - Other
+      required: true
     - id: 8
-      name: approver_2
-      label: Approver 2
-      hint: null
-      type: select_one
-      options:
-      - Approver1
-      - Approver2
-      - Approver3
+      name: regulation_reference
+      label: Regulation or Standard Referenced
+      hint: Cite the specific regulation, standard, or internal policy clause this amendment addresses, if applicable
+      type: text
+      options: []
       required: false
     - id: 9
-      name: approver_3
-      label: Approver 3
-      hint: null
+      name: risk_level
+      label: Risk Level if Not Amended
+      hint: Select the risk level if the current policy remains unchanged
       type: select_one
       options:
-      - Approver1
-      - Approver2
-      - Approver3
-      required: false
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: true
     - id: 10
-      name: approver_5
-      label: Approver 5 - Yes/No
-      hint: null
+      name: compliance_reviewed
+      label: Has Legal or Compliance Reviewed the Draft?
+      hint: Select whether legal or compliance has already reviewed this amendment
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Yes — Reviewed and No Objections
+      - Yes — Reviewed with Required Edits
+      - No — Review Still Pending
+      - Not Applicable
+      required: true
     - id: 11
-      name: approver_4
-      label: Approver 4 - Approver1, Approver2, or Approver3
-      hint: null
-      type: select_multiple
-      options:
-      - Approver1
-      - Approver2
-      - Approver3
+      name: reviewer_name
+      label: Compliance Reviewer Name
+      hint: Enter the name of the person who performed the compliance review, if already reviewed
+      type: text
+      options: []
       required: false
     - id: 12
-      name: approver_6
-      label: Approver 6 - Yes/No
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: review_date
+      label: Compliance Review Date
+      hint: Select the date the compliance review was completed
+      type: date
+      options: []
       required: false
     - id: 13
-      name: approver_7
-      label: Approver 7 - Approver1 or Approver2
-      hint: null
-      type: select_multiple
-      options:
-      - Approver1
-      - Approver2
-      required: false
+      name: approver_name
+      label: Designated Approver Name
+      hint: Enter the name of the person with authority to approve this amendment
+      type: text
+      options: []
+      required: true
     - id: 14
-      name: approver_8
-      label: Approver 8 - Approver1, Approver2, or Approver3
-      hint: null
-      type: select_multiple
-      options:
-      - Option A
-      - Option B
-      required: false
+      name: approver_role
+      label: Approver Role or Title
+      hint: Enter the approver's role, e.g. Compliance Officer, General Counsel
+      type: text
+      options: []
+      required: true
     - id: 15
-      name: approver_9
-      label: Approver 9 - Approver1 or Approver3
-      hint: null
-      type: select_multiple
+      name: approval_decision
+      label: Approval Decision
+      hint: Record the final approval outcome for this amendment
+      type: select_one
       options:
-      - Approver1
-      - Approver3
+      - Approved
+      - Approved with Conditions
+      - Not Approved
+      - Deferred for Further Review
       required: false
     - id: 16
-      name: approver_10
-      label: Approver 10 - Approver1 or Approver2
-      hint: null
-      type: select_multiple
-      options:
-      - Approver1
-      - Approver2
-      required: false
-    - id: 17
-      name: approver_11
-      label: Approver 11 - Approver1 or Approver2 or Approver3
-      hint: null
-      type: select_multiple
-      options:
-      - Approver1
-      - Approver2
-      - Approver3
-      required: false
-    - id: 18
-      name: approver_12
-      label: Approver 12 - Approver1 or Approver3
-      hint: null
-      type: select_multiple
-      options:
-      - Approver1
-      - Approver3
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any supporting details, conditions, or follow-up actions
+      type: text
+      options: []
       required: false

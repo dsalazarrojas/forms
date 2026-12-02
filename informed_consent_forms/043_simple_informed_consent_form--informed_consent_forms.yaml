@@ -1,71 +1,63 @@
 inputSchema:
   type: object
   properties:
-    title: simple_informed_consent_form
+    title: Simple Informed Consent Form
     pages:
     - id: 1
-      name: form_title
-      label: simple_informed_consent_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_description
-      label: informed_consent_form_template
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Your date of birth, used to match you to your records.
+      type: date
       options: []
       required: false
     - id: 3
-      name: form_category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: consent_activity
+      label: Activity You Are Consenting To
+      hint: The name of the study, procedure, or activity you are agreeing to participate in.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: form_category_other
-      label: other
-      hint: null
+      name: organization_name
+      label: Organization Requesting Consent
+      hint: The organization or person who asked for your consent.
       type: text
       options: []
       required: false
     - id: 5
-      name: form_category_description
-      label: category_description
-      hint: null
-      type: text
+      name: consent_date
+      label: Date of Consent
+      hint: Today's date, the date you are giving your consent.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: form_category_example
-      label: category_example
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_confirmation
+      label: Consent Confirmation
+      hint: Confirm whether you give your informed consent after reading the information you were provided.
+      type: select_one
+      options:
+      - I agree - I have read and understood the information
+      - I do not agree at this time
+      required: true
     - id: 7
-      name: form_description
-      label: description
-      hint: null
-      type: text
+      name: follow_up_email
+      label: Contact Email
+      hint: An email address where questions about your consent can be sent to you.
+      type: email
       options: []
       required: false
     - id: 8
-      name: form_example
-      label: example
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: form_notes
-      label: notes
-      hint: null
+      name: comments
+      label: Questions or Comments
+      hint: Write any questions or concerns you want answered before or after you give your consent.
       type: note
       options: []
       required: false

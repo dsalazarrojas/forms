@@ -1,70 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: hotel_room_reservation_form
+    title: Hotel Room Reservation Form
     pages:
     - id: 1
-      name: hotel_room_form
-      label: hotel_room_form
-      hint: null
+      name: guest_name
+      label: Guest Full Name
+      hint: Name as it should appear on the reservation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
+      name: guest_email
+      label: Email Address
+      hint: For reservation confirmation and pre-arrival information.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: checkin_date
-      label: checkin_date
-      hint: null
+      name: guest_phone
+      label: Phone Number
+      hint: For urgent contact about your booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: checkout_date
-      label: checkout_date
-      hint: null
-      type: text
+      name: checkin_date
+      label: Check-In Date
+      hint: Date you plan to arrive.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
+      name: checkout_date
+      label: Check-Out Date
+      hint: Date you plan to depart. Must be after check-in.
+      type: date
+      options: []
+      required: true
+    - id: 6
       name: room_type
-      label: room_type
-      hint: null
+      label: Room Type
+      hint: Choose your preferred room category.
       type: select_one
       options:
-      - Apartment
+      - Standard Room
+      - Deluxe Room
       - Suite
-      required: false
-    - id: 6
-      name: adult_count
-      label: adult_count
-      hint: null
-      type: number
-      options: []
-      required: false
+      - Apartment / Studio
+      required: true
     - id: 7
-      name: children_count
-      label: children_count
-      hint: null
+      name: adult_count
+      label: Number of Adults
+      hint: How many adults will stay in the room.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: children_count
+      label: Number of Children
+      hint: How many children will stay, if any. Enter 0 if none.
+      type: number
       options: []
       required: false
     - id: 9
-      name: phone
-      label: phone
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Bed type, accessibility, early check-in, or other needs.
       type: text
       options: []
       required: false
+    - id: 10
+      name: terms_agreement
+      label: I Agree to the Booking and Cancellation Terms
+      hint: Confirm you have read the rate and cancellation policy.
+      type: select_one
+      options:
+      - Yes, I Agree
+      - No, I Do Not Agree
+      required: true

@@ -6,182 +6,138 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name, as it appears on your teaching certification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name, as it appears on your teaching certification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: The email address where your renewal confirmation should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: instructor_id
-      label: Instructor ID
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A phone number where the school can reach you about your application.
       type: text
       options: []
       required: false
     - id: 5
+      name: instructor_id
+      label: Instructor ID
+      hint: The instructor ID issued to you by the makeup school.
+      type: text
+      options: []
+      required: true
+    - id: 6
       name: teaching_certification_number
       label: Teaching Certification Number
-      hint: null
+      hint: The number on your current teaching certification.
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 7
       name: teaching_certification_date
       label: Teaching Certification Date
-      hint: null
+      hint: The date your current certification was issued.
       type: date
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 8
       name: school_name
       label: School Name
-      hint: null
+      hint: The name of the makeup school where you teach.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: school_address
+      label: School Address
+      hint: The street address of the school.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: school_city
+      label: School City
+      hint: The city where the school is located.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: school_state
+      label: School State
+      hint: The state or province where the school is located.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: school_zip
+      label: School ZIP Code
+      hint: The school's ZIP or postal code.
+      type: number
+      options: []
+      required: false
+    - id: 13
+      name: school_phone
+      label: School Phone
+      hint: The main phone number of the school.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 14
+      name: school_email
+      label: School Email
+      hint: The school's general email address.
+      type: email
+      options: []
+      required: true
+    - id: 15
       name: renewal_request_date
       label: Renewal Request Date
-      hint: null
+      hint: The date you are submitting this renewal application.
       type: date
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 16
       name: confirm_renewal
-      label: Confirm Renewal
-      hint: null
+      label: Are You Renewing Your Certification?
+      hint: Choose Yes to renew your teaching certification for the upcoming period.
       type: select_one
       options:
-      - Renew
-      - Not Renew
-      required: false
-    - id: 10
-      name: confirm_renewal_reason
-      label: Why are you renewing?
-      hint: null
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 17
+      name: renewal_reason
+      label: Reason for Renewal
+      hint: Briefly explain why you are renewing your teaching certification.
       type: text
       options: []
       required: false
-    - id: 11
+    - id: 18
       name: documents
-      label: Documents
-      hint: null
+      label: Documents You Are Submitting
+      hint: Select each document you are including with your renewal application.
       type: select_multiple
       options:
       - Certificate of Completion
       - Proof of Insurance
       - Proof of Liability
-      required: false
-    - id: 12
+      required: true
+    - id: 19
       name: signature
       label: Signature
-      hint: null
+      hint: Type your full name to confirm the information above is accurate.
       type: note
       options: []
-      required: false
-    - id: 13
-      name: instructor_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: instructor_email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: instructor_phone
-      label: Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: instructor_address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: school_name
-      label: School Name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: school_address
-      label: School Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: school_city
-      label: School City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: school_state
-      label: School State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: school_zip
-      label: School ZIP
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: school_phone
-      label: School Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: school_email
-      label: School Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: renewal_request_date
-      label: Renewal Request Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: confirm_renewal
-      label: Confirm Renewal 2
-      hint: null
-      type: select_one
-      options:
-      - Renew
-      - Not Renew
-      required: false
+      required: true

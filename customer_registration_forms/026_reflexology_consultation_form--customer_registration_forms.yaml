@@ -1,192 +1,142 @@
 inputSchema:
   type: object
   properties:
-    title: reflexology_consultation_form
+    title: Reflexology Consultation Health Intake
     pages:
     - id: 1
-      name: client_health_problem
-      label: Client Health Problem
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as you would like it to appear on your consultation record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: client_medical_history
-      label: Client Medical History
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: The best number to reach you on to confirm your appointment time.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: reflexologist_experience
-      label: Reflexologist Experience
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: We send your booking confirmation and preparation instructions here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: medical_certificate
-      label: Medical Certificate
-      hint: null
-      type: select_one
-      options:
-      - Medical Certificate 1
-      - Medical Certificate 2
-      required: false
-    - id: 5
-      name: doctor_recommended
-      label: Doctor Recommended
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: doctor_recommendation
-      label: Doctor Recommendation
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 7
-      name: client_pain_level
-      label: Client Pain Level
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: client_diet
-      label: Client Diet
-      hint: null
-      type: select_one
-      options:
-      - Diet 1
-      - Diet 2
-      - Diet 3
-      required: false
-    - id: 9
-      name: therapist_note
-      label: Therapist Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: medical_condition
-      label: Medical Condition
-      hint: null
-      type: select_one
-      options:
-      - Condition 1
-      - Condition 2
-      - Condition 3
-      required: false
-    - id: 11
-      name: medical_certificate_issued_by
-      label: Medical Certificate Issued By
-      hint: null
-      type: select_one
-      options:
-      - Doctor
-      - Other
-      required: false
-    - id: 12
-      name: medical_certificate_issue_date
-      label: Medical Certificate Issue Date
-      hint: null
+      name: preferred_date
+      label: Preferred Consultation Date
+      hint: Choose the day you would like to come in; we will confirm availability by phone.
       type: date
       options: []
       required: false
+    - id: 5
+      name: preferred_time
+      label: Preferred Time of Day
+      hint: Pick the part of the day that suits you best.
+      type: select_one
+      options:
+      - Morning (9am - 12pm)
+      - Afternoon (12pm - 5pm)
+      - Evening (5pm - 8pm)
+      required: false
+    - id: 6
+      name: client_health_problem
+      label: Primary Health Concern
+      hint: Describe what you would like reflexology sessions to focus on, such as foot pain, tension, or trouble sleeping.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: client_pain_level
+      label: Current Pain Level
+      hint: Choose the level that best matches the discomfort you typically feel week to week.
+      type: select_one
+      options:
+      - None
+      - Mild
+      - Moderate
+      - Severe
+      required: false
+    - id: 8
+      name: medical_condition
+      label: Relevant Health Conditions
+      hint: Select anything your reflexologist should know about before your session. Leave blank if none apply.
+      type: select_multiple
+      options:
+      - Diabetes
+      - Circulation problems
+      - Pregnancy
+      - Foot injury or surgery within the last 3 months
+      - Epilepsy or seizure disorder
+      - Other (we will follow up with you)
+      required: false
+    - id: 9
+      name: client_medical_history
+      label: Medications And Medical History
+      hint: List current medications and any diagnoses related to your feet, circulation, or nervous system.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: reflexologist_experience
+      label: Previous Reflexology Experience
+      hint: Tell us if you have had reflexology before and how it went, including any reactions.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: doctor_recommended
+      label: Doctor Recommendation
+      hint: Has a doctor or other healthcare provider suggested reflexology for you?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: false
+    - id: 12
+      name: medical_certificate_issued_by
+      label: Medical Clearance Provided By
+      hint: If you were asked to obtain clearance before bodywork, tell us who provided it.
+      type: select_one
+      options:
+      - My doctor or specialist
+      - Another healthcare provider
+      - No clearance note
+      required: false
     - id: 13
-      name: medical_certificate_expiration_date
-      label: Medical Certificate Expiration Date
-      hint: null
+      name: medical_certificate_issue_date
+      label: Clearance Note Date
+      hint: When was the clearance note issued? Leave blank if you selected no clearance note.
       type: date
       options: []
       required: false
     - id: 14
       name: medical_certificate_number
-      label: Medical Certificate Number
-      hint: null
-      type: number
+      label: Clearance Note Reference Number
+      hint: The reference or file number printed on the note, if it has one.
+      type: text
       options: []
       required: false
     - id: 15
-      name: reflexology_consultation_form_category
-      label: Reflexology Consultation Form Category
-      hint: null
-      type: text
-      options: []
+      name: client_diet
+      label: Dietary Considerations
+      hint: Diet can affect circulation and foot health. Choose what best describes yours.
+      type: select_one
+      options:
+      - No special diet
+      - Vegetarian
+      - Vegan
+      - Gluten-free
+      - Diabetic diet
+      - Other
       required: false
     - id: 16
-      name: doctor_recommended_reflexologist
-      label: Doctor Recommended Reflexologist
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: reflexologist_recommended
-      label: Reflexologist Recommended
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: doctor_recommended_reflexologist_experience
-      label: Doctor Recommended Reflexologist Experience
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: medical_certificate_relevance
-      label: Medical Certificate Relevance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: medical_certificate_relevance_description
-      label: Medical Certificate Relevance Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_certificate_relevance_issued_by
-      label: Medical Certificate Relevance Issued By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: reflexologist_note
-      label: Reflexologist Note
-      hint: null
+      name: therapist_note
+      label: What Happens Next
+      hint: Our reflexologist reviews your answers before your visit and may call you to talk through anything you flagged before the session begins.
       type: note
-      options: []
-      required: false
-    - id: 24
-      name: doctor_reflexologist_experience
-      label: Doctor Reflexologist Experience
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: medical_certificate_relevance_description_description
-      label: Medical Certificate Relevance Description Description
-      hint: null
-      type: text
       options: []
       required: false

@@ -15,193 +15,115 @@ inputSchema:
     title: Maladministration Reporting Form
     pages:
     - id: 1
-      name: user_input
-      label: user_input
-      hint: null
+      name: reporter_name
+      label: Your Name
+      hint: Optional. You can report anonymously if you prefer, though we may not be able to update you without your details.
       type: text
       options: []
       required: false
     - id: 2
-      name: incident_type
-      label: incident_type
-      hint: null
+      name: relationship_to_matter
+      label: Your Relationship to the Matter
+      hint: How are you connected to the issue you are reporting?
       type: select_one
       options:
-      - Incident Report
-      - Complaint Form
+      - I am the affected person
+      - I am reporting on behalf of someone else
+      - I am a witness
+      - Prefer not to say
       required: false
     - id: 3
-      name: report_date
-      label: report_date
-      hint: null
-      type: date
+      name: email
+      label: Email Address
+      hint: Optional. Only needed if you want us to contact you with updates.
+      type: email
       options: []
       required: false
     - id: 4
-      name: incident_time
-      label: incident_time
-      hint: null
-      type: time
+      name: phone
+      label: Phone Number
+      hint: Optional. A number where we can reach you if you choose to be contacted.
+      type: text
       options: []
       required: false
     - id: 5
-      name: location
-      label: location
-      hint: null
+      name: subject_person
+      label: Person or Office Involved
+      hint: The name of the person, or the office, that you believe acted improperly.
       type: text
       options: []
       required: false
     - id: 6
-      name: incident_description
-      label: incident_description
-      hint: Provide details about the incident
+      name: department
+      label: Department or Agency Involved
+      hint: The department or public body you believe is responsible.
       type: text
       options: []
       required: false
     - id: 7
-      name: reporter
-      label: reporter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: email
-      hint: Enter your email address
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: report_by
-      label: report_by
-      hint: null
+      name: incident_date
+      label: Date of the Incident
+      hint: When the conduct you are reporting took place.
       type: date
       options: []
       required: false
-    - id: 10
-      name: report_time
-      label: report_time
-      hint: null
+    - id: 8
+      name: incident_time
+      label: Time of the Incident
+      hint: The time of day it happened, if you know it.
       type: time
       options: []
       required: false
+    - id: 9
+      name: location
+      label: Location
+      hint: Where the incident occurred, such as an office, building, or town.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: incident_description
+      label: What Happened?
+      hint: Describe what happened in as much detail as you can, including who was involved and what was said or done.
+      type: text
+      options: []
+      required: true
     - id: 11
-      name: reporting_status
-      label: reporting_status
-      hint: null
-      type: select_one
-      options:
-      - New Report
-      - In Review
-      - Approved
-      - Rejected
+      name: impact
+      label: Impact or Harm
+      hint: How has this affected you or others? This helps us understand the seriousness of the issue.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: comments
-      label: comments
-      hint: null
+      name: desired_outcome
+      label: Desired Outcome
+      hint: What would you like to happen as a result of this report?
       type: text
       options: []
       required: false
     - id: 13
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: text
-      options: []
+      name: previous_contact
+      label: Have You Reported This Before?
+      hint: Let us know if you have already raised this matter elsewhere.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 14
-      name: submitted
-      label: submitted
-      hint: null
-      type: date
+      name: evidence
+      label: Supporting Information
+      hint: Reference numbers, email addresses, dates, or documents that support your report.
+      type: text
       options: []
       required: false
     - id: 15
-      name: submit_time
-      label: submit_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: report_id
-      label: report_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: report_status
-      label: report_status
-      hint: null
+      name: consent_to_contact
+      label: May We Contact You?
+      hint: Tell us whether we may contact you to ask follow-up questions.
       type: select_one
       options:
-      - Open
-      - Closed
-      required: false
-    - id: 18
-      name: reporting_status
-      label: reporting_status_2
-      hint: null
-      type: select_one
-      options:
-      - New Report
-      - In Review
-      - Approved
-      - Rejected
-      required: false
-    - id: 19
-      name: incident_status
-      label: incident_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 20
-      name: incident_type
-      label: incident_type_2
-      hint: null
-      type: select_one
-      options:
-      - Incident Report
-      - Complaint Form
-      required: false
-    - id: 21
-      name: location
-      label: location_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: comments
-      label: comments_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitted_by
-      label: submitted_by_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitted
-      label: submitted_2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: submit_time
-      label: submit_time_2
-      hint: null
-      type: time
-      options: []
-      required: false
+      - 'Yes, please contact me'
+      - 'No, please do not contact me'
+      required: true

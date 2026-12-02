@@ -1,180 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: yonnired_brand_products--customer_service_forms
+    title: Yonnired Product Support Request
     pages:
     - id: 1
       name: customer_service_fields
-      label: Customer Service Fields
-      hint: null
+      label: Full Name
+      hint: Enter your name, used when we reply and on any return paperwork.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: payment_details
-      label: Payment Details
-      hint: null
-      type: text
+      label: Email Address
+      hint: Enter the email address where our response will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: customer_info
-      label: Customer Info
-      hint: null
+      label: Order Number
+      hint: Optional. The number from your confirmation email or invoice, if your request relates to an order.
       type: text
       options: []
       required: false
     - id: 4
       name: order_total
-      label: Order Total
-      hint: null
-      type: number
-      options: []
-      required: false
+      label: Issue Category
+      hint: Pick the topic that best fits so your request reaches the right team.
+      type: select_one
+      options:
+      - Order or shipping issue
+      - Product defect or damage
+      - Returns and refunds
+      - Billing question
+      - General question
+      required: true
     - id: 5
       name: customer_service_fields_2
-      label: Customer Service Fields 2
-      hint: null
+      label: Subject
+      hint: Write a short summary of your request, such as Damaged bottle in order 1234.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: payment_details_2
-      label: Payment Details 2
-      hint: null
+      label: Describe Your Issue
+      hint: Explain what happened, when it started, and anything you have already tried. Do not include full card numbers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: customer_info_2
-      label: Customer Info 2
-      hint: null
-      type: text
+      label: Purchase Date
+      hint: Optional. When you bought the product; this helps with warranty questions.
+      type: date
       options: []
       required: false
     - id: 8
       name: order_total_2
-      label: Order Total 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: customer_service_fields_3
-      label: Customer Service Fields 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: payment_details_3
-      label: Payment Details 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: customer_info_3
-      label: Customer Info 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: order_total_3
-      label: Order Total 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: customer_service_fields_4
-      label: Customer Service Fields 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: payment_details_4
-      label: Payment Details 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: customer_info_4
-      label: Customer Info 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: order_total_4
-      label: Order Total 4
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: customer_service_fields_5
-      label: Customer Service Fields 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: payment_details_5
-      label: Payment Details 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: customer_info_5
-      label: Customer Info 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: order_total_5
-      label: Order Total 5
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: customer_service_fields_6
-      label: Customer Service Fields 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: payment_details_6
-      label: Payment Details 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: customer_info_6
-      label: Customer Info 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: order_total_6
-      label: Order Total 6
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: customer_service_fields_7
-      label: Customer Service Fields 7
-      hint: null
-      type: text
-      options: []
+      label: Preferred Resolution
+      hint: Optional. The outcome you would like best. We will confirm what is possible before acting.
+      type: select_one
+      options:
+      - Refund
+      - Replacement
+      - Repair
+      - Store credit
+      - Just an answer
       required: false

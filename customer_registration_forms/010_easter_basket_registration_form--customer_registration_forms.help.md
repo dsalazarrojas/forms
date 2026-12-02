@@ -1,38 +1,34 @@
-# easter_basket_registration_form - Help Guide
+# Easter Basket Registration Form
+
 ## Purpose
-The Easter basket registration form is used to register a new non-profit organization for the Easter basket program.
+
+This form registers a school or non-profit organization to receive Easter baskets through your program. A program coordinator or the organization's contact completes it to sign up, provide the organization's details and a contact person, and state how many baskets are needed. The information collected is used to confirm eligibility, arrange delivery, and coordinate how many baskets to prepare.
 
 ## How To Complete This Form
-1. Ensure you have all the necessary information for the form before starting.
-2. Fill in the required fields with accurate and up-to-date information.
-3. Review the form for any errors before submitting.
 
-## Field-by-Field Explanation
+1. Enter the **Organization Name** and select the **Organization Type**.
+2. Provide the **Contact Name**, **Contact Email**, and **Contact Phone** for the person coordinating this registration.
+3. Add the **Organization Address**, **City**, **State**, and **Zip Code** if your program needs them for delivery or records.
+4. If this registration is for a specific student, enter their name in **Student Name** and select the **Grade Level**.
+5. Enter the **Number of Baskets** your organization needs.
+6. Use **Notes** for any additional details about the registration.
 
-* **School Name** (`school_name`, text, required): Enter the name of the school or organization.
-* **Student Name** (`student_name`, text, required): Enter the name of the student.
-* **Grade Level** (`grade_level`, select_one, required): Select the grade level of the student (Elementary, Middle School, or High School).
-* **Contact Phone** (`contact_phone`, text, required): Enter the contact phone number for the organization.
-* **Email** (`email`, email, required): Enter the contact email address for the organization.
-* **Student Address** (`student_address`, text, optional): Enter the address of the student (if applicable).
-* **City** (`student_city`, text, optional): Enter the city of the student (if applicable).
-* **State** (`student_state`, text, optional): Enter the state of the student (if applicable).
-* **Zip** (`student_zip`, number, optional): Enter the zip code of the student (if applicable).
-* **School City** (`school_city`, text, optional): Enter the city of the school (if applicable).
-* **School State** (`school_state`, text, optional): Enter the state of the school (if applicable).
-* **School Zip** (`school_zip`, number, optional): Enter the zip code of the school (if applicable).
-* **School Phone** (`school_phone`, text, optional): Enter the phone number of the school (if applicable).
-* **School Email** (`school_email`, email, optional): Enter the email address of the school (if applicable).
-* **Non Profit Organization Name** (`non_profit_organization_name`, text, optional): Enter the name of the non-profit organization.
-* **School Address** (`school_address`, text, optional): Enter the address of the school (if applicable).
-* **Contact Name** (`contact_name`, text, optional): Enter the name of the contact person.
-* **Contact Email** (`contact_email`, email, optional): Enter the email address of the contact person.
-* **Contact Phone** (`contact_phone`, text, optional): Enter the phone number of the contact person.
-* **Non Profit Organization Address** (`non_profit_organization_address`, text, optional): Enter the address of the non-profit organization.
-* **Non Profit Organization City** (`non_profit_organization_city`, text, optional): Enter the city of the non-profit organization.
-* **Non Profit Organization State** (`non_profit_organization_state`, text, optional): Enter the state of the non-profit organization.
-* **Non Profit Organization Phone** (`non_profit_organization_phone`, text, optional): Enter the phone number of the non-profit organization.
-* **Non Profit Organization Email** (`non_profit_organization_email`, email, optional): Enter the email address of the non-profit organization.
-* **Notes** (`notes`, note, optional): Add any additional comments or notes about the registration.
+### Field-by-Field Explanation
 
-Review the form carefully before submitting and ensure all required fields are filled out.
+* **Organization Name** (required): The school or non-profit registering for the program.
+* **Organization Type** (required): Whether you represent a school, non-profit, or other group.
+* **Contact Name** (required): The person we coordinate with.
+* **Contact Email** (required): Where we send confirmation about the registration.
+* **Contact Phone** (required): A phone number for the contact person.
+* **Organization Address** (optional): Street address of the organization.
+* **City** (optional): The organization's city.
+* **State** (optional): The organization's state or province.
+* **Zip Code** (optional): The organization's postal code.
+* **Student Name** (optional): The student's name if registering for one student.
+* **Grade Level** (optional): The student's grade level.
+* **Number of Baskets** (optional): How many baskets the organization needs.
+* **Notes** (optional): Additional comments about the registration.
+
+## Before publishing
+
+Clarify your eligibility criteria before sharing the form, since it collects information from schools and non-profits — state in your invitation who qualifies for the program. Confirm how you will verify that a registering organization is legitimate, and how student and contact information will be stored, since the form may collect details about minors. Keep this form for registration only and handle any donation or fundraising disclosures through your organization's separate processes. Update the grade options in **Grade Level** if your program serves other age groups.

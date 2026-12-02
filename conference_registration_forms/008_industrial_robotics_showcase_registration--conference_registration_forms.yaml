@@ -1,69 +1,153 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: industrial_robotics_showcase_registration
+    title: Industrial Robotics Showcase Registration
     pages:
     - id: 1
-      name: exhibitor_info
-      label: Exhibitor Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as it should appear on your event badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your role, shown on your badge to help networking.
       type: text
       options: []
       required: false
     - id: 3
-      name: registration_info
-      label: Registration Info
-      hint: null
+      name: company_or_organization
+      label: Company Or Organization
+      hint: The organization you are attending on behalf of, or "Independent" if none.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: participation_type
-      label: Participation Type
-      hint: null
-      type: select_multiple
-      options:
-      - Robotics
-      - Technology
-      - Networking
-      - Education
-      required: false
-    - id: 5
-      name: interests
-      label: Interests
-      hint: null
-      type: select_multiple
-      options:
-      - Robotics
-      - Technology
-      - Networking
-      - Education
       required: true
-    - id: 6
+    - id: 4
       name: email
-      label: Email
-      hint: Enter your email
+      label: Email Address
+      hint: Where your confirmation, event updates, and entry QR code are sent.
       type: email
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional - used only for urgent event-day notices.
       type: text
       options: []
       required: false
+    - id: 6
+      name: participation_type
+      label: Participation Type
+      hint: How you are taking part in the showcase.
+      type: select_one
+      options:
+      - Attendee
+      - Exhibitor
+      - Speaker or presenter
+      - Sponsor representative
+      - Press or media
+      required: true
+    - id: 7
+      name: attendance_plan
+      label: Attendance Plan
+      hint: Whether you will be there for the whole showcase or a single day.
+      type: select_one
+      options:
+      - Entire showcase
+      - Single day only
+      required: true
     - id: 8
-      name: company
-      label: Company
-      hint: null
+      name: attendance_day
+      label: Which Day
+      hint: If attending a single day, tell us which date you plan to come.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: areas_of_interest
+      label: Areas Of Interest
+      hint: Choose all that apply so we can point you to relevant demos and talks.
+      type: select_multiple
+      options:
+      - Industrial robot arms and automation cells
+      - Autonomous mobile robots (AMR/AGV)
+      - Collaborative robots (cobots)
+      - Machine vision and sensing
+      - AI and machine-learning integration
+      - Robot safety systems
+      - Systems integration and retrofitting
+      - Workforce training and education
+      required: false
+    - id: 10
+      name: first_time_attending
+      label: First Time Attending
+      hint: Helps us match newcomers with an orientation session.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 11
+      name: exhibitor_booth_needs
+      label: Exhibitor Or Sponsor Requirements
+      hint: For exhibitors and sponsors only - space, power, or network needs. Leave blank otherwise.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: For catering planning; leave blank if none.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Anything we can arrange to make the venue work for you.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: how_did_you_hear
+      label: How Did You Hear About The Showcase
+      hint: Optional - helps our outreach planning.
+      type: select_one
+      options:
+      - Industry association or newsletter
+      - Colleague or word of mouth
+      - Web search
+      - Social media
+      - Previous edition of the event
+      - Other
+      required: false
+    - id: 15
+      name: marketing_consent
+      label: Email Updates Consent
+      hint: Whether we may email you about future editions after this one.
+      type: select_one
+      options:
+      - Yes, keep me informed
+      - No, contact me about this event only
+      required: false
+    - id: 16
+      name: questions_or_requests
+      label: Questions Or Special Requests
+      hint: Anything else the organizers should know before you arrive.
       type: text
       options: []
       required: false

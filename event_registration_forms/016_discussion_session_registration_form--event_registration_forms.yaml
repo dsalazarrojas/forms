@@ -1,78 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: discussion_session_registration_form
+    title: Community Discussion Circle Registration Form
     pages:
     - id: 1
-      name: participant_name
-      label: Enter Participant Name
-      hint: null
-      type: text
+      name: about_the_circles
+      label: About the Discussion Circles
+      hint: Small facilitated conversations of about twelve people, ninety minutes each, on topics that shape our community. You pick the topic and time that suit you - trained moderators keep every circle respectful and on track. Fields marked Required must be completed before you submit.
+      type: note
       options: []
       required: false
     - id: 2
-      name: participant_email
-      label: Participant Email
-      hint: null
+      name: first_name
+      label: First Name
+      hint: The name for your seat card and moderator roster.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: last_name
+      label: Last Name
+      hint: Helps moderators match you to your registration at check-in.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: email
+      label: Email
+      hint: Your confirmed circle, room or video-call link, and reminders arrive here.
       type: email
       options: []
-      required: false
-    - id: 3
-      name: participant_phone
-      label: Participant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: discussion_session_details
-      label: Discussion Session Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: participant_notes
-      label: Participant Notes
-      hint: null
+      name: phone
+      label: Phone Number (optional)
+      hint: Only used if your circle's time or location changes at short notice.
       type: text
       options: []
       required: false
     - id: 6
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: discussion_topic
+      label: Discussion Topic
+      hint: Pick the one conversation you want to join - each circle covers a single topic deeply.
       type: select_one
       options:
-      - chatjimmy
-      - chatfred
-      - chatjulie
-      required: false
+      - Housing and neighborhood growth
+      - Parks and public spaces
+      - Schools and youth programs
+      - Transportation and street safety
+      - Small business and local jobs
+      required: true
     - id: 7
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: time_slot
+      label: Time Slot
+      hint: All circles run ninety minutes; choose the window that fits your day.
+      type: select_one
+      options:
+      - Morning (10:00 - 11:30 am)
+      - Afternoon (2:00 - 3:30 pm)
+      - Evening (6:30 - 8:00 pm)
+      required: true
     - id: 8
-      name: participant_start_time
-      label: Participant Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: participation_mode
+      label: How You Want to Join
+      hint: Both modes follow the same format with the same moderator.
+      type: select_one
+      options:
+      - In person
+      - Online via video call
+      required: true
     - id: 9
-      name: participant_end_time
-      label: Participant End Time
-      hint: null
-      type: time
+      name: connection_to_topic
+      label: Your Connection to This Topic (optional)
+      hint: One sentence is plenty - moderators use it to open the first round of sharing.
+      type: text
       options: []
       required: false
     - id: 10
-      name: participant_reg_date
-      label: Participant Reg Date
-      hint: null
-      type: date
+      name: ground_rules_consent
+      label: Dialogue Ground Rules
+      hint: Read the ground rules linked from this form - they keep every voice welcome.
+      type: select_one
+      options:
+      - I agree to the discussion ground rules
+      - Please send me the ground rules before I agree
+      required: true
+    - id: 11
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Captions, step-free access, large-print materials, or anything else that helps you take part fully.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: questions
+      label: Questions for the Organizers
+      hint: Anything not covered above - childcare availability, bringing a friend, language support.
+      type: text
       options: []
       required: false

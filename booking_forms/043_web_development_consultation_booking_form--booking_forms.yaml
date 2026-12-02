@@ -1,81 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: web_development_consultation_booking_form
+    title: Web Development Consultation Booking Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as you would like to be addressed
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: Please enter your last name
+      hint: Enter your last name
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your best email for consultation follow-up
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: Please enter your phone number
+      label: Phone Number
+      hint: Enter a phone number where we can reach you about the booking
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: preferred_time
-      label: Preferred Time
-      hint: null
-      type: time
+      name: company_name
+      label: Company or Project Name
+      hint: Enter your company name or the project this consultation is for
+      type: text
       options: []
-      required: true
+      required: false
     - id: 6
       name: appointment_date
-      label: Appointment Date
-      hint: null
+      label: Preferred Consultation Date
+      hint: Choose the date that works best for you
       type: date
       options: []
       required: true
     - id: 7
-      name: services
-      label: Services
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
+      name: preferred_time
+      label: Preferred Consultation Time
+      hint: Select the time slot you prefer for the call or meeting
+      type: time
+      options: []
       required: true
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: consultation_format
+      label: Consultation Format
+      hint: How would you like to meet with us
       type: select_one
       options:
-      - chatjimmy
-      - option 2
-      - option 3
+      - Video Call
+      - Phone Call
+      - In Person
+      required: true
+    - id: 9
+      name: services
+      label: Services You Are Interested In
+      hint: Select the service that best matches your needs
+      type: select_one
+      options:
+      - New Website Build
+      - Website Redesign
+      - E-Commerce Development
+      - Maintenance and Support
+      - Custom Web Application
       required: true
     - id: 10
-      name: submit
-      label: Submit
-      hint: null
+      name: project_description
+      label: Tell Us About Your Project
+      hint: Briefly describe your goals, current site if any, and what you hope to achieve
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: budget_range
+      label: Estimated Budget Range
+      hint: Select the range that fits your project budget
+      type: select_one
+      options:
+      - Under $2,000
+      - $2,000 - $5,000
+      - $5,000 - $15,000
+      - Over $15,000
+      - Not Sure Yet
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Anything Else We Should Know
+      hint: Share any extra details, questions, or scheduling constraints
       type: text
       options: []
       required: false

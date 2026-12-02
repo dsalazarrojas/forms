@@ -1,39 +1,33 @@
-# exhibition_stall_modification_request_form - Help Guide
+# Exhibition Stall Modification Request - Help Guide
+
 ## Purpose
-This form is used to submit requests for modifications to an exhibition stall.
+Use this form to ask the event operations team to change something about your exhibition stall after your booth space has been assigned - for example, moving a backwall, adding a power drop, or updating signage. It is intended for exhibitors, booth staff, and agency contacts managing a stand at a trade show, expo, or conference. Each request collects who you are, which stall is affected, what needs to change, and when you need it done, so the right crew can be scheduled.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-
-* Fill in the title of your exhibition stall modification request.
-* Select the category of the event where the stall will be located (e.g., trade show, conference).
-* Provide a brief description of the modification you are requesting.
-* If applicable, attach any relevant files or documents to support your request.
-* Choose a preferred date and time for the modification to take place.
-* Indicate the priority level of your request (e.g., high, medium, low).
-* Add any additional notes or comments you may have.
+1. Enter your company name and the contact person the operations team should reach.
+2. Tell us which event and stall number the request applies to.
+3. Pick the modification category that best matches the work, then describe exactly what should change.
+4. Add links to plans or photos if you have them, choose your preferred date, time window, and urgency, then submit.
 
 ## Field-by-Field Explanation
 
-* **Exhibition Stall Modification Request Form**: Enter a brief title describing your request.
-* **Category**: Select the type of event where your stall will be located. 
-  - Options: Event, Trade Show, Conference
-  - This field helps event organizers to understand which event category your request pertains to.
-* **Description**: Provide a brief description of the modification you are requesting. 
-  - This field helps event organizers to understand the nature of your request.
-* **File Upload**: If you have any supporting files or documents for your request, you can attach them here.
-  - This field allows you to attach relevant files to your request, such as photos or diagrams.
-* **Preferred Date**: Choose a date when you would like your stall to be modified. 
-  - Choose a specific date for the modification, and this field will guide event organizers to schedule accordingly.
-* **Preferred Time**: Choose a time when you would like your stall to be modified. 
-  - Similar to the preferred date, this field helps event organizers schedule your request in the most suitable time slot.
-* **Priority**: Indicate the level of urgency for your modification request. 
-  - Select High, Medium, or Low to indicate how quickly you require the modification to be made.
-* **Notes**: Add any additional comments or notes you have regarding your request.
-  - This field is for any extra information that doesn't fit in other fields.
+* **Exhibitor / Company Name**: The company on the exhibitor contract, so we can match this request to your booking.
+* **Contact Person**: The person we contact with questions or scheduling confirmations.
+* **Contact Email**: Where confirmation and status updates are sent. Use an inbox you check during show days.
+* **Event or Show Name**: Which exhibition or trade show this request belongs to.
+* **Stall Number or Location**: The stall number from your floor plan (e.g., Hall B, Stall 214). If you don't have a number yet, describe the location.
+* **Modification Category**: Routes your request to the right crew.
+  - Options: Layout or Floor Plan Change, Signage or Branding, Electrical or Power, Furniture or Fixtures, Internet or AV, Storage or Backwall, Accessibility Adjustment, Other
+* **Describe the Modification Needed**: What should change, where in the stall, and why. Include dimensions where relevant.
+* **Links to Plans, Photos, or Diagrams**: Optional. Paste shareable links to sketches, floor plans, or photos of the current setup; this form cannot accept file attachments.
+* **Preferred Service Date**: When you need the work done. Some venues only allow work during move-in or off-hours.
+* **Preferred Time Window**: Optional. A start time or window when someone from your team can be at the stall.
+* **Urgency**: How quickly the work is needed. Emergency requests may carry extra labor charges under venue rules.
+  - Options: Emergency - show is impacted, High - needed before doors open, Medium - during show hours, Low - anytime during the event
+* **Additional Notes**: Anything else the crew should know - access restrictions, on-site contacts, or vendor account numbers.
 
-## Tips
-* Please be as specific as possible when describing your request.
-* Make sure to attach any necessary files or documents to support your request.
-* If your request has a specific deadline, please indicate it in the preferred date field.
-* If you have any further questions or concerns, contact [form@gic.mx](mailto:form@gic.mx).
+## Before Publishing
+- Confirm the submission deadline and same-day change cutoffs published by the venue or organizer, and state them on the form page - late requests may not be schedulable.
+- Electrical, structural, and overhead changes usually require venue or safety approval before work begins; make clear that submitting this form is a request, not an approval or a work order.
+- Decide whether emergency requests incur surcharges and say so, so exhibitors aren't surprised by labor charges.
+- If you will share submitted links or notes with third-party contractors, update your privacy notice accordingly.

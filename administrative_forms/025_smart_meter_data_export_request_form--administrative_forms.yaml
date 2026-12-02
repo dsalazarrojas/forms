@@ -4,68 +4,72 @@ inputSchema:
     title: Smart Meter Data Export Request Form
     pages:
     - id: 1
-      name: smart_meter_data_export_request_form
-      label: Smart Meter Data Export Request
-      hint: null
+      name: account_holder_name
+      label: Account Holder Name
+      hint: Enter the name on the utility account
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: smart_meter_data_export_request_form_first_name
-      label: first_name
-      hint: null
-      type: text
+      name: account_email
+      label: Email Address
+      hint: Enter the email where the export link should be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: smart_meter_data_export_request_form_last_name
-      label: last_name
-      hint: null
+      name: account_phone
+      label: Phone Number
+      hint: Enter a phone number for verification or delivery questions (optional)
       type: text
       options: []
       required: false
     - id: 4
-      name: smart_meter_data_export_request_form_email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: smart_meter_data_export_request_form_phone
-      label: phone
-      hint: null
+      name: meter_identifier
+      label: Meter or Account Number
+      hint: Enter your meter number or utility account number
       type: text
       options: []
-      required: false
-    - id: 6
-      name: smart_meter_data_export_request_form_select_type
-      label: export_type
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 5
+      name: export_type
+      label: Data to Export
+      hint: Select what data you need exported
+      type: select_one
       options:
-      - export all data
-      - export last 30 days
-      - export last 30 days with usage
+      - All available data
+      - Last 30 days
+      - Last 90 days
+      - Custom date range
+      required: true
+    - id: 6
+      name: date_range_start
+      label: Start Date
+      hint: Select the start date for the export (required if Custom range)
+      type: date
+      options: []
       required: false
     - id: 7
-      name: smart_meter_data_export_request_form_date
-      label: date
-      hint: null
+      name: date_range_end
+      label: End Date
+      hint: Select the end date for the export (required if Custom range)
       type: date
       options: []
       required: false
     - id: 8
-      name: smart_meter_data_export_request_form_date
-      label: meter_read_date
-      hint: null
-      type: date
-      options: []
+      name: export_format
+      label: Preferred File Format
+      hint: Choose how you would like to receive the data
+      type: select_one
+      options:
+      - CSV
+      - Excel
+      - PDF
       required: false
     - id: 9
-      name: smart_meter_data_export_request_form_date
-      label: date_of_birth
-      hint: null
-      type: date
+      name: delivery_notes
+      label: Additional Notes
+      hint: Add any delivery instructions or questions for the support team
+      type: text
       options: []
       required: false

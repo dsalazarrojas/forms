@@ -5,188 +5,108 @@ inputSchema:
     pages:
     - id: 1
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Full name
+      hint: Your full name for this order.
       type: text
       options: []
       required: true
     - id: 2
       name: customer_email
-      label: Customer Email
-      hint: null
+      label: Email address
+      hint: Where we send the order confirmation and delivery updates.
       type: email
       options: []
       required: true
     - id: 3
-      name: product_type
-      label: Product Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: product_description
-      label: Product Description
-      hint: null
+      name: contact_number
+      label: Phone number
+      hint: Best number to reach you about delivery or pickup.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: product_category
+      label: Product categories
+      hint: Select every category that applies to your order.
+      type: select_multiple
+      options:
+      - Herbal teas
+      - Essential oils
+      - Supplements
+      - Bath and body care
+      - Meditation items
+      - Books
+      - Apparel
+      - Other
+      required: true
     - id: 5
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
+      name: product_description
+      label: Product details
+      hint: Name the specific products you want, including size or variant where relevant.
+      type: text
       options: []
       required: true
     - id: 6
-      name: date_of_receipt
-      label: Date of Receipt
-      hint: null
-      type: date
+      name: quantity
+      label: Quantity
+      hint: How many items you would like to order in total.
+      type: number
       options: []
       required: true
     - id: 7
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
-      options: []
-      required: true
+      name: order_purpose
+      label: Order purpose
+      hint: What this order is for, so we can route it correctly.
+      type: select_one
+      options:
+      - Personal use
+      - Gift
+      - Retreat stock
+      - Other
+      required: false
     - id: 8
-      name: delivery_time
-      label: Delivery Time
-      hint: null
-      type: time
-      options: []
+      name: delivery_method
+      label: Delivery or pickup
+      hint: Choose whether you want the order delivered or picked up at the retreat.
+      type: select_one
+      options:
+      - Home delivery
+      - In-retreat pickup
       required: true
     - id: 9
       name: delivery_address
-      label: Delivery Address
-      hint: null
+      label: Delivery address
+      hint: Street address for home delivery. Leave blank if you chose pickup.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
+      name: preferred_delivery_date
+      label: Preferred delivery date
+      hint: The date you would like to receive or pick up your order.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 11
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: preferred_delivery_time
+      label: Preferred delivery time
+      hint: A time slot that works best for delivery or pickup, if it matters.
+      type: time
       options: []
       required: false
     - id: 12
-      name: email_sent_to
-      label: Email Sent to
-      hint: null
-      type: email
+      name: special_instructions
+      label: Special instructions
+      hint: Gift wrapping, allergies, or any other note for the fulfillment team.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: assigned_to
-      label: Assigned to
-      hint: null
+      name: order_confirmation
+      label: Order confirmation
+      hint: Please confirm the order details above are correct before submitting.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: assigned_date
-      label: Assigned Date
-      hint: null
-      type: date
-      options: []
+      - 'Yes, my order details are correct'
+      - 'No, I still need to review'
       required: true
-    - id: 15
-      name: assigned_time
-      label: Assigned Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submitted_date
-      label: Submitted Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: submitted_time
-      label: Submitted Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: submitted_at
-      label: Submitted At
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: submitted_by
-      label: Submit By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submitted_date_time
-      label: Submitted Date-Time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: submitted_time
-      label: Submitted Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: submitted_at
-      label: Submited At
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: submitted_at_time
-      label: Submitted At Time
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false

@@ -1,76 +1,29 @@
-# Department Of Classics Alumni Career Questionnaire - Help Guide
+# Department Of Classics Alumni Career Questionnaire
+
 ## Purpose
-This form is designed to collect information about the career paths of Department of Classics alumni. This will help us track the career outcomes of our graduates and provide valuable insights for future students and alumni.
 
-## How To Complete This Form
-To complete this form, simply fill out each field with your information. You will need to provide the following information:
-* Your first name
-* Your last name
-* Your email address
-* Your phone number
-* The department you graduated from
-* Your current job title
-* A brief description of your career
-* The start and end dates of your career
-* Any career achievements (awards, grants, publications, or patents)
-* Your current job title and company
-* Your current work location
-* Whether you are currently employed
-* The type of job you have (full-time, part-time, freelance, or intern)
-* The status of your work (working, retired, looking for work, or on leave)
-* The hours you work
-* The current status of your job (working or not working)
+This questionnaire asks Department of Classics alumni to share their career paths so the department can track outcomes for graduates and use them in advising, alumni profiles, and newsletters. It collects basic contact details, graduation information, current employment status and job title, a short description of the career journey, and how Classics influenced it. The department uses the responses to support current students and to keep the alumni network connected.
 
-## Field-by-Field Explanation
-* **First Name** (`first_name`, text, required/optional): Please enter your first name.
-* **Last Name** (`last_name`, text, required/optional): Please enter your last name.
-* **Email** (`email`, email, required/optional): Please enter your email address.
-* **Phone** (`phone`, text, required/optional): Please enter your phone number.
-* **Department** (`department`, select_one, required/optional): Please select the department you graduated from.
-	+ Department of Art
-	+ Department of Classics
-	+ Department of Engineering
-	+ Department of Music
-* **Current Job Title** (`current_job`, select_multiple, required/optional): Please select the current job title that best describes your job.
-	+ Software Engineer
-	+ Data Scientist
-	+ Artist
-	+ Teacher
-* **Graduation Year** (`graduation_year`, number, required/optional): Please enter the year you graduated.
-* **Career Description** (`career_description`, text, required/optional): Please describe your career in a few words.
-* **Start Date** (`career_start_date`, date, required/optional): Please enter the start date of your career.
-* **End Date** (`career_end_date`, date, required/optional): Please enter the end date of your career.
-* **Career Achievement** (`career_achievement`, select_one, required/optional): Please select any career achievements you have, such as awards or grants.
-	+ Award
-	+ Grant
-	+ Publication
-	+ Patent
-* **Current Job Title** (`current_job_title`, text, required/optional): Please enter your current job title.
-* **Current Company** (`current_company`, text, required/optional): Please enter the company you work for.
-* **Education** (`career_education`, text, required/optional): Please describe your educational background.
-* **Current Location** (`career_location`, text, required/optional): Please enter your current location.
-* **Short Career Description** (`career_description_short`, text, required/optional): Please enter a short description of your career in a few words.
-* **Start Date** (`career_start_date`, date, required/optional): Please enter the start date of your career.
-* **End Date** (`career_end_date`, date, required/optional): Please enter the end date of your career.
-* **Currently Employed** (`career_current_employment`, select_one, required/optional): Please select whether you are currently employed.
-	+ True
-	+ False
-* **Job Type** (`career_current_job_type`, select_one, required/optional): Please select the type of job you have.
-	+ Full-time
-	+ Part-time
-	+ Freelance
-	+ Intern
-* **Work Status** (`career_current_work_status`, select_one, required/optional): Please select the status of your work.
-	+ Working
-	+ Retired
-	+ Looking for work
-	+ On leave
-* **Work Hours** (`career_current_work_hours`, time, required/optional): Please enter the hours you work.
-* **Work Location** (`career_current_work_location`, text, required/optional): Please enter your current work location.
-* **Current Job Type** (`career_current_job_type`, select_one, required/optional): Please select the type of job you have.
-	+ Working
-	+ Not working
-* **Current Company** (`career_current_company`, text, required/optional): Please enter the company you work for.
+## Field Guide
 
-## Tips
-Please fill out the form as thoroughly as possible to provide accurate information about your career path. If you have any questions or concerns, feel free to reach out to us.
+- **First Name / Last Name** — your name. Required.
+- **Email Address** — the email the department will use to contact you about alumni activities. Required.
+- **Graduation Year** — the year you graduated, used to group responses by cohort. Required.
+- **Degree Level** — select the highest degree you earned from the department. Required.
+- **Current Employment Status** — pick the option that best describes your situation today. Required.
+- **Current Job Title / Current Employer or Organization** — your current (or most recent) role and employer.
+- **Industry** — optional; select the industry you work in, or **Other**.
+- **Year You Began Your Career** — optional; the year your professional career started.
+- **Brief Description of Your Career** — optional; a few sentences about the kind of work you have done.
+- **Influence of Classics on Your Career** — optional; how Classics shaped your career.
+- **Notable Career Achievement** — optional; an award, publication, or project you are proud of.
+- **Current City and Country** — where you live now.
+- **Willing to Advise Current Students** — whether students may contact you for career advice. Required.
+- **Consent to Share Your Profile** — whether the department may include your name and career details in alumni profiles and newsletters. Required.
+
+## Before Publishing
+
+- Explain how the data will be used in your privacy notice, and honor the consent question by only publishing profiles where alumni chose **Yes**.
+- Decide who can access responses; personal contact details should not be shown in public alumni materials.
+- Follow your institution's alumni data protection rules and the retention period for records of this type.
+- If you plan to share aggregate career outcomes, review the results so no single respondent can be identified from a small group.

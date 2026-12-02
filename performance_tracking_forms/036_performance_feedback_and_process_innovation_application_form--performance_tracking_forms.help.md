@@ -1,47 +1,30 @@
 # Performance Feedback And Process Innovation Application Form - Help Guide
+
 ## Purpose
-The Performance Feedback And Process Innovation Application Form is a tool used to gather feedback on performance metrics and process innovations. This form is crucial for the department to track and evaluate performance and suggest improvements for future processes.
+Employees use this form to submit feedback on their own performance and to propose improvements to how the team works. A manager or review committee collects the submissions to identify strengths, address gaps, and pick promising process changes to implement. It gathers the submitter's details, a performance rating with supporting feedback, and a description of any proposed innovation. Submissions feed the team's regular review and planning conversations.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Go to the form page, and click on the "Start" button to begin filling out the form.
-2.  Fill in the required fields, marked as "Required" in the form.
-3.  For fields that are not required, you may choose to fill them in or leave them blank.
-4.  Once you've filled out all the fields, review your answers to ensure they are accurate and complete.
-5.  Click "Submit" to submit your form.
+1. Enter your name, department, and email so the reviewer knows who is submitting.
+2. Rate your performance and add concrete feedback on what is working and what could improve.
+3. If you have an idea for a process change, give it a title, describe it, and state the benefit you expect.
+4. Note the submission date, add any final comments, and submit.
 
 ## Field-by-Field Explanation
 
-* **Main Page** (`main_page`, `text`, required: `false`): This is the first page of the form. It serves as an introduction to the form and a summary of the questions that follow.
-* **Performance Metrics** (`performance_metrics`, `number`, required: `false`): This field is for entering numerical data about performance metrics. Please use whole numbers only, without any decimal points or other non-numerical characters.
-* **Process Innovation** (`process_innovation`, `text`, required: `false`): This field is for describing new or innovative processes, methods, or ideas that you have implemented or suggest for improvement.
-* **Process Innovation Rating** (`process_innovation_rating`, `number`, required: `false`): This field is for rating or evaluating the innovation or process on a scale of 1-10.
-* **Performance Rating** (`performance_rating`, `number`, required: `false`): This field is for rating or evaluating the performance on a scale of 1-10.
-* **Submission Form** (`submission_form`, `select_one`, required: `false`): Choose one of the options provided in this field to describe the type of submission (e.g., new idea, suggestion, complaint, etc.).
-* **Submission Form Option 1** (`submission_form_option_1`, `select_multiple`, required: `false`): Choose multiple options from this field to further describe your submission in detail.
-* **Date Of Submission** (`date_of_submission`, `date`, required: `false`): Enter the date when you submitted your form.
-* **Time Of Submission** (`time_of_submission`, `time`, required: `false`): Enter the time when you submitted your form.
-* **Note** (`note`, `text`, required: `false`): This field is for any additional comments or notes you'd like to add to your submission.
-* **Email** (`email`, `email`, required: `false`): Enter your email address.
-* **Phone** (`phone`, `text`, required: `false`): Enter your phone number.
-* **Chatjimmy** (`chatjimmy`, `text`, required: `false`): This field's label is not clear. It is likely meant for any other additional information or comments.
-* **Submission Date** (`submission_date`, `date`, required: `false`): Enter the date of your submission.
-* **Submission Time** (`submission_time`, `time`, required: `false`): Enter the time of your submission.
-* **Submitter** (`submitter`, `text`, required: `false`): Enter the name of the person who submitted this form.
-* **Email Address** (`email_address`, `text`, required: `false`): Enter the email address of the submitter.
-* **Contact Number** (`contact_number`, `text`, required: `false`): Enter the phone number of the submitter.
-* **Comments** (`comments`, `text`, required: `false`): This field is for any additional comments or feedback you'd like to add.
-* **Submission Status** (`submission_status`, `text`, required: `false`): This field is likely meant for the status of your submission, which might be updated later.
-* **Submission Date/Time** (`submission_date_time`, `date`, required: `false`): Enter the date and time of your submission.
-* **Submission Time** (`submission_time`, `time`, required: `false`): Enter the time of your submission.
-* **Submission Date/Time** (`submission_date_time`, `date`, required: `false`): Enter the date and time of your submission.
-* **Submission Form Submission Time** (`submission_form_submission_time`, `time`, required: `false`): This field seems to be a duplicate, and its label is not clear. It is likely meant for the time of your form submission.
-* **Submission Form Submission Date/Time** (`submission_form_submission_date_time`, `date`, required: `false`): This field seems to be a duplicate, and its label is not clear. It is likely meant for the date and time of your form submission.
+* **Submitter Name** (`submitter_name`, text, required): Enter your full name.
+* **Department** (`department`, text, required): Enter the team or department you work in.
+* **Email** (`email`, email, required): Enter your work email so the reviewer can reply about your submission.
+* **Performance Rating** (`performance_rating`, number, required): Rate your overall performance on a scale of 1 (needs improvement) to 10 (exceptional).
+* **Performance Feedback** (`performance_feedback`, note, required): Describe your strengths and the areas where you see room for improvement.
+* **Innovation Title** (`innovation_title`, text, required): Give the process or method you are proposing a short, clear name.
+* **Innovation Description** (`innovation_description`, note, required): Explain what should change and how it would work in practice.
+* **Expected Benefit** (`expected_benefit`, text, required): Describe the improvement, savings, or result you expect from the change.
+* **Potential Impact Rating** (`impact_rating`, number, optional): Rate the expected impact of the proposed change on a scale of 1 (low) to 10 (high).
+* **Submission Date** (`submission_date`, date, optional): The date you submit this form. Adjust it only if submitting on behalf of someone else or at a later time.
+* **Additional Comments** (`additional_comments`, note, optional): Add anything else the reviewer or committee should know.
 
-## Tips
-
-* Ensure you fill in all required fields, as marked, to ensure accurate and reliable data.
-* For fields not marked as required, you may choose to fill them in or leave them blank, depending on your needs.
-* Double-check your answers for accuracy and completeness before submitting the form.
-* If you encounter any issues or have questions while filling out the form, do not hesitate to reach out to your supervisor or relevant department for assistance.
+## Before publishing
+- Decide who can see submissions; if this form is used for performance feedback, restrict access to the intended reviewer or committee and keep individual responses confidential.
+- Make sure the rating scale (1-10) matches how your team actually discusses performance, or the numbers will be hard to interpret.
+- This form collects feedback for internal review only; it is not a substitute for your organization's formal performance review or HR process, and should not be described as one.
+- If submissions may contain sensitive information, check your organization's policy on how long such records should be retained and who may access them.

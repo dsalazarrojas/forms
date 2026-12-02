@@ -1,32 +1,30 @@
-# Massage Booking Form - Help Guide
+# Massage Therapy Booking Form - Help Guide
+
 ## Purpose
-This form is used to collect information for massage bookings. It helps the spa or wellness center schedule and manage massage appointments.
+
+This form is used by clients to book a massage therapy appointment at a wellness center or independent therapist's practice. The therapist uses it to confirm availability, prepare for the session, and know how the client plans to pay. It collects the client's contact details, the type and length of the massage they want, a preferred date and time, and any health or preference notes that help the therapist tailor the session.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-*   Select a date and time for your massage.
-*   Choose the type and duration of your massage.
-*   Provide your contact information: Client Name, Email, and Phone Number.
-*   Optionally, provide additional details such as Massage Description, Therapist Name, Therapist Phone, and Therapist Email.
-*   Choose your preferred payment method and appointment status.
+1. Enter your **name**, **email**, and **phone number** so the therapist can confirm and remind you of the booking.
+2. Choose the **massage type** and **session length** you want.
+3. Pick a **preferred date** and **time** for your appointment.
+4. Optionally name a **preferred therapist** and add any **notes** about injuries, problem areas, or pressure.
+5. Select a **payment method**.
 
 ## Field-by-Field Explanation
 
-* **Select a Date and Time** (`schedule_a_massage`, select_one): Select a date and time for your massage appointment. Choose a date from the calendar and select a time slot that suits you best.
-* **Massage Type** (`select_a_massage_type`, select_one): Choose the type of massage you want to book. Select from the options available: 60 min, 90 min, and 120 min.
-* **Select a Massage Duration** (`select_a_massage_duration`, select_one): Select the duration of your massage, which is also one of the options available: 60 min, 90 min, or 120 min.
-* **Select a Time** (`select_a_time`, time): Select a time for your massage appointment. Note that this field is not related to the duration, but rather the specific time of day for your appointment.
-* **Select a Date** (`select_a_date`, date): Select a date for your massage appointment.
-* **Select a Client** (`select_a_client`, select_one): Choose a client for your massage appointment, which is likely a staff member or a therapist.
-* **Client Name** (`client_name`, text): Provide your name for the massage booking.
-* **Client Email** (`client_email`, email): Enter your email address for contact purposes.
-* **Client Phone** (`client_phone`, text): Enter your phone number for contact purposes.
-* **Massage Description** (`massage_description`, text): Optionally, describe the reason for your massage booking.
-* **Therapist Name** (`therapist_name`, text): Optionally, provide the name of the therapist assigned to your massage.
-* **Therapist Phone** (`therapist_phone`, text): Optionally, enter the phone number of the assigned therapist.
-* **Therapist Email** (`therapist_email`, email): Optionally, enter the email address of the assigned therapist.
-* **Massage Notes** (`massage_notes`, text): Optionally, add any additional notes about your massage booking.
-* **Payment Method** (`payment_method`, select_one): Choose how you want to pay for your massage, which is either Cash or Credit.
-* **Appointment Status** (`appointment_status`, select_one): Select the status of your massage appointment, which is either Confirmed or Cancelled.
-* **Select a Client** (`select_a_client`, select_one): This field is not clearly labeled as it seems to be a duplicate of the `select_a_client` field.
+- **Client Name** (required): Your full name for the booking record.
+- **Email** (required): Where your confirmation and reminders are sent.
+- **Phone Number** (required): For appointment updates or last-minute changes.
+- **Massage Type** (required): The style of massage — each has a different focus, so pick what you are looking for.
+- **Session Length** (required): How long the appointment runs.
+- **Preferred Date** (required): The day you would like to come in.
+- **Preferred Time** (required): The time of day that suits you.
+- **Preferred Therapist** (optional): Name your regular therapist if you have one.
+- **Notes for Your Therapist** (optional): Flag any injuries, sensitivities, or pressure preferences so the session can be adjusted safely.
+- **Payment Method** (optional): How you intend to pay.
+
+## Before Publishing
+
+Confirm the **massage types, session lengths, and payment methods** you offer match the options on the form before it goes live, and that your availability actually aligns with the dates clients can pick. If a massage can affect certain health conditions, note on the form that the therapist should be informed of any injuries or medical conditions — this form is a booking tool and is not a substitute for medical advice or a treatment plan. Decide how far in advance bookings are accepted, how cancellations are handled, and whether clients are asked to confirm a no-show or late-cancellation policy. Consider whether clients need a consent or intake form to be completed separately before their first session.

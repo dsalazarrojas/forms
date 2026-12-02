@@ -1,40 +1,39 @@
-# rental_property_inspection_authorization_form - Help Guide
+# Rental Property Inspection Authorization Form - Help Guide
+
 ## Purpose
-This form is used to collect information from renters (tenants) to authorize inspections of their rental properties. It helps property managers or owners to schedule inspections and communicate with tenants.
+
+Most leases and local laws require a landlord or property manager to give proper notice and get agreement before entering an occupied rental unit. This form does both jobs in one step: it describes exactly what inspection is proposed, when it will happen, and who will enter, then records the tenant's answers about presence, pets, and access details. The signed result is the tenant's written authorization — or a request to pick a different time. Property managers keep it with the tenancy file as proof that entry was agreed, not forced.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1.  Enter the tenant's information in the "Tenant Information" field.
-2.  Provide the inspector's information in the "Inspector Information" field.
-3.  Select the date of the inspection in the "Inspection Date" field.
-4.  Choose the time of the inspection in the "Inspection Time" field.
-5.  Optionally, add any additional inspection details in the "Inspection Details" field.
-6.  Enter your contact number in the "Contact Number" field.
-7.  Enter your email address in the "Email Address" field.
-8.  Select your preferred contact method from the "Preferred Contact Method" options.
-9.  Choose the authorized access days of the week from the "Authorized Access Dates" options.
-10.  Select the authorized access time slots from the "Authorized Access Times" options.
-11.  Choose the authorized access frequency from the "Authorized Access Frequency" options.
-12.  Mark whether an inspector is authorized to access the property as per the "Authorized Access Inspector" options.
-12.  You can add any comments in the "Comments" field if necessary.
+1. Enter your name, the property address, and your phone number.
+2. Review the inspection type, proposed date, and time filled in by the manager.
+3. Check the days and times of day that generally work for you.
+4. Say whether you will be present and how any pets will be handled.
+5. Add gate codes, alarm notes, or other entry instructions.
+6. Complete the authorization question, sign, and date.
 
 ## Field-by-Field Explanation
-* **Tenant Information** (`text`, required): Enter the name and contact information of the tenant.
-* **Inspector Information** (`text`, required): Provide the name and contact information of the inspector.
-* **Inspection Date** (`date`, required): Select the date of the scheduled inspection.
-* **Inspection Time** (`time`, required): Choose the time slot for the inspection.
-* **Inspection Details** (`text`, optional): Add any additional details about the inspection.
-* **Contact Number** (`text`, required): Enter your contact number for communication.
-* **Email Address** (`email`, optional): Enter your email address for communication.
-* **Preferred Contact Method** (`select_multiple`, required): Select the method you prefer to be contacted (Phone, Email, In-person).
-* **Authorized Access Dates** (`select_multiple`, required): Choose the days of the week the property can be accessed.
-* **Authorized Access Times** (`select_multiple`, required): Select the time slots when the property can be accessed.
-* **Authorized Access Frequency** (`select_multiple`, required): Choose how often the property can be accessed (Daily, Weekly, Monthly).
-* **Authorized Access Inspector** (`select_multiple`, required): Mark whether an inspector is authorized to access the property.
-* **Comments** (`text`, optional): Add any additional comments or information.
 
-## Tips
-- Make sure to fill in all required fields.
-- Double-check your contact information for accuracy.
-- Ensure you've selected the correct authorized access dates, times, and frequency.
+* **Tenant Name** (required): The person authorizing entry for this unit.
+* **Property Address** (required): The exact unit being inspected, including apartment number.
+* **Phone Number** (required): For confirming or rescheduling on short notice.
+* **Email Address** (optional): Where the confirmation and any findings report will be sent.
+* **Inspection Type** (required): Routine checks, maintenance visits, alarm tests, move-out walkthroughs, and insurer inspections all have different notice rules.
+* **Proposed Date** (required): The specific day the manager is asking to enter.
+* **Proposed Time** (required): The arrival window on that day.
+* **Days That Generally Work** (required): Helps the manager plan future inspections around your schedule.
+* **Times of Day That Work** (required): Narrows future visits to morning, afternoon, or evening.
+* **Will You Be Present** (required): If you choose keyholder entry, the office key clause of your lease applies.
+* **Pets on the Property** (required): Warns the inspector and keeps animals and people safe during the visit.
+* **Entry Notes** (optional): Gate codes, alarm panels, parking instructions, or anything else the visitor needs.
+* **Tenant Authorization** (required): Your actual decision — agree to the proposed slot or ask for a different one.
+* **Tenant Signature** (required): Typing your name signs the authorization.
+* **Date Signed** (required): The date you agreed, which shows required notice was given.
+
+## Before publishing
+
+- Entry-notice requirements come from your lease and local landlord-tenant law — many jurisdictions mandate 24–48 hours of written notice for non-emergency entry. Confirm this form meets those requirements where the property sits; signing it does not replace statutory notice.
+- Emergency entry is usually governed by law and the lease directly, not by this form — do not present this form as permission for emergency access.
+- A tenant may decline the proposed time and propose another; treat this form as scheduling, never as pressure to accept immediate entry.
+- Keep the signed copy with the tenancy records so both sides can show consent later if questioned.

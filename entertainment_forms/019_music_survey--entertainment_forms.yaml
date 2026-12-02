@@ -1,134 +1,158 @@
 inputSchema:
   type: object
   properties:
-    title: music_survey
+    title: Music Listening Habits Survey
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: About This Survey
+      hint: This short survey takes about five minutes. Responses are grouped anonymously to shape programming, events, and content — individual answers are never published.
       type: note
       options: []
       required: false
     - id: 2
       name: music_genre
-      label: Music Genre
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: artists_list
-      label: Artists List
-      hint: null
+      label: Favorite Genres
+      hint: Choose every genre you listen to regularly. Pick Other-heavy mixes in the last box if your taste spans many styles.
       type: select_multiple
       options:
-      - artist1
-      - artist2
-      - artist3
+      - Pop
+      - Rock
+      - Hip Hop
+      - R&B / Soul
+      - Country
+      - Electronic / EDM
+      - Jazz
+      - Classical
+      - Latin
+      - Other
+      required: true
+    - id: 3
+      name: artists_list
+      label: Where Do You Discover New Music?
+      hint: Select every source that regularly introduces you to artists you have not heard before.
+      type: select_multiple
+      options:
+      - Streaming Playlists
+      - Radio
+      - Social Media
+      - Friends and Family
+      - Live Shows
+      - Podcasts
+      - Music Blogs or Press
       required: false
     - id: 4
       name: frequency_of_use
-      label: Frequency Of Use
-      hint: null
+      label: How Often Do You Listen to Music?
+      hint: Your best estimate across a typical week, including background listening.
       type: select_one
       options:
-      - often
-      - occasionally
-      - rarely
-      - never
-      required: false
+      - Several hours daily
+      - About an hour daily
+      - A few times a week
+      - Rarely
+      - Never
+      required: true
     - id: 5
       name: age_of_user
-      label: Age Of User
-      hint: null
+      label: Your Age
+      hint: Whole years only. Used solely to group responses by age bracket.
       type: number
       options: []
       required: false
     - id: 6
       name: favorite_band
-      label: Favorite Band
-      hint: null
+      label: Primary Way You Listen
+      hint: Pick the format that accounts for most of your listening time.
       type: select_one
       options:
-      - band1
-      - band2
-      - band3
+      - Streaming service
+      - YouTube
+      - Radio
+      - Vinyl records
+      - CDs
+      - Downloaded files
       required: false
     - id: 7
       name: favorite_song
-      label: Favorite Song
-      hint: null
+      label: Favorite Song Right Now
+      hint: Artist and song title — a current favorite, not necessarily of all time.
       type: text
       options: []
       required: false
     - id: 8
       name: music_format
-      label: Music Format
-      hint: null
+      label: Concerts Attended in Past Year
+      hint: Count any live ticketed show, from club gigs to festivals.
       type: select_one
       options:
-      - mp3
-      - wav
-      - flac
+      - None
+      - 1-2 shows
+      - 3-5 shows
+      - 6 or more shows
       required: false
     - id: 9
       name: social_media
-      label: Social Media
-      hint: null
+      label: Platforms Where You Follow Music Content
+      hint: Select every platform where you follow artists, bands, or music pages. Skip if none.
       type: select_multiple
       options:
-      - social1
-      - social2
-      - social3
+      - TikTok
+      - Instagram
+      - YouTube
+      - X (Twitter)
+      - Reddit
+      - Discord
+      - None of these
       required: false
     - id: 10
       name: user_location
-      label: User Location
-      hint: null
+      label: City and Country
+      hint: Optional. Helps spot regional trends; results are only reported in aggregate.
       type: text
       options: []
       required: false
     - id: 11
       name: music_streaming
-      label: Music Streaming
-      hint: null
+      label: Do You Pay for a Streaming Subscription?
+      hint: Choose the option matching how you stream today.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes, paid subscription
+      - Free tier only
+      - I do not use streaming services
       required: false
     - id: 12
       name: music_purchase
-      label: Music Purchase
-      hint: null
+      label: Last Time You Bought Music
+      hint: Any purchase counts — digital album, vinyl, CD, or bandcamp-style download.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Within the past month
+      - Within the past year
+      - More than a year ago
+      - I have never bought music
       required: false
     - id: 13
       name: music_share
-      label: Music Share
-      hint: null
+      label: Do You Share Songs or Playlists With Others?
+      hint: Sending links, making playlists for friends, or posting songs all count as sharing.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Often
+      - Sometimes
+      - Never
       required: false
     - id: 14
       name: music_recommend
-      label: Music Recommend
-      hint: null
+      label: What Would Improve Your Listening Experience?
+      hint: Pick the one change that would matter most to you.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 15
-      name: music_survey_time
-      label: Music Survey Time
-      hint: null
-      type: time
-      options: []
+      - Better personalized playlists
+      - Higher audio quality
+      - Fewer ads
+      - Cheaper subscriptions
+      - More live events nearby
+      - Nothing — I am satisfied
       required: false

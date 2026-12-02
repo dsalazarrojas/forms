@@ -1,77 +1,150 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_readiness_checklist
+    title: Equipment Readiness Checklist
     pages:
     - id: 1
-      name: equipment_status
-      label: Equipment Status
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Complete this checklist before each use or shift start to confirm the equipment
+        is safe and ready to operate.
+      type: note
       options: []
       required: false
     - id: 2
-      name: inspection_dates
-      label: Inspection Dates
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: equipment_name_or_id
+      label: Equipment Name or ID
+      hint: Asset tag, serial number, or name that uniquely identifies the machine.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: prophets
-      label: Prophets
-      hint: null
+      name: equipment_type
+      label: Equipment Type
+      hint: Category that best fits this asset.
       type: select_one
       options:
-      - None
-      - Prophet 1
-      - Prophet 2
-      required: false
+      - Construction and heavy machinery
+      - Power tools
+      - Lifting and rigging gear
+      - Vehicles
+      - IT and audiovisual equipment
+      - Facility appliances
+      - Other
+      required: true
     - id: 4
-      name: last_equipment_inspection
-      label: Last Equipment Inspection
-      hint: null
+      name: location_or_site
+      label: Location or Site
+      hint: Where the equipment is stationed right now.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: checked_by
+      label: Checked By
+      hint: Name of the person performing this readiness check.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: check_date
+      label: Check Date
+      hint: Date the checklist was completed.
       type: date
       options: []
-      required: false
-    - id: 5
-      name: last_equipment_check
-      label: Last Equipment Check
-      hint: null
+      required: true
+    - id: 7
+      name: check_time
+      label: Check Time
+      hint: Time of day the check was performed, if your process tracks it.
       type: time
       options: []
       required: false
-    - id: 6
-      name: maintenance_status
-      label: Maintenance Status
-      hint: null
+    - id: 8
+      name: equipment_status
+      label: Overall Readiness Status
+      hint: Bottom-line result of this check.
+      type: select_one
+      options:
+      - Ready for use
+      - Ready with minor issues noted
+      - Not ready - out of service
+      required: true
+    - id: 9
+      name: operational_tests_passed
+      label: Checks Performed
+      hint: Select every item you actually tested during this check.
+      type: select_multiple
+      options:
+      - Power-on and function test
+      - Safety guards and interlocks
+      - Controls and emergency stop
+      - Cables, hoses, and connectors
+      - Fluid levels and leaks
+      - Alarms and indicator lights
+      required: true
+    - id: 10
+      name: problems_found
+      label: Problems Found
+      hint: Describe any faults, unusual noises, leaks, or damage observed.
       type: text
       options: []
       required: false
-    - id: 7
-      name: maintenance_history
-      label: Maintenance History
-      hint: null
-      type: note
+    - id: 11
+      name: last_inspection_date
+      label: Date of Last Formal Inspection
+      hint: When the equipment last had its scheduled professional inspection, if known.
+      type: date
       options: []
       required: false
-    - id: 8
-      name: equipment_type
-      label: Equipment Type
-      hint: null
+    - id: 12
+      name: maintenance_status
+      label: Maintenance Status
+      hint: Where the equipment stands against its service schedule.
+      type: select_one
+      options:
+      - Up to date
+      - Due soon
+      - Overdue
+      - Not applicable
+      required: true
+    - id: 13
+      name: maintenance_history_reference
+      label: Maintenance Reference
+      hint: Work order number or logbook page for the most recent service, if available.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: corrective_action_required
+      label: Corrective Action Required
+      hint: What must happen based on today's findings.
       type: select_one
       options:
       - None
-      - A
-      - B
-      - C
+      - Schedule repair
+      - Repair before next use
+      - Tag out of service
+      required: true
+    - id: 15
+      name: next_check_due_date
+      label: Next Check Due
+      hint: When this equipment should be checked again.
+      type: date
+      options: []
       required: false
-    - id: 9
+    - id: 16
+      name: supervisor_review
+      label: Supervisor Review
+      hint: Name of the supervisor confirming the readiness decision, if your process
+        requires sign-off.
+      type: text
+      options: []
+      required: false
+    - id: 17
       name: notes
       label: Notes
-      hint: null
-      type: note
+      hint: Anything else worth recording about the equipment's condition today.
+      type: text
       options: []
       required: false

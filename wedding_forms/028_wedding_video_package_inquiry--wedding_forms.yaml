@@ -4,185 +4,91 @@ inputSchema:
     title: Wedding Video Package Inquiry
     pages:
     - id: 1
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your first and last name so we can address your quote correctly.
       type: text
       options: []
       required: true
     - id: 2
-      name: event_details
-      label: Event Details
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: We will send your quote and package details to this email address.
+      type: email
       options: []
       required: true
     - id: 3
-      name: video_packages
-      label: Video Packages
-      hint: null
-      type: select_multiple
-      options:
-      - Wedding Package 1
-      - Wedding Package 2
-      - Wedding Package 3
-      required: true
-    - id: 4
-      name: special_requests
-      label: Special Requests
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional - include a number if you prefer we call to discuss coverage.
       type: text
       options: []
       required: false
+    - id: 4
+      name: wedding_date
+      label: Wedding Date
+      hint: The date of your ceremony so we can check availability for your day.
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: additional_information
-      label: Additional Information
-      hint: null
+      name: wedding_venue
+      label: Wedding Venue
+      hint: Name and location of the ceremony or reception venue.
       type: text
       options: []
       required: false
     - id: 6
-      name: send_quote
-      label: Send Quote
-      hint: null
+      name: guest_count
+      label: Estimated Number of Guests
+      hint: A rough headcount helps us plan camera crew and editing time.
+      type: number
+      options: []
+      required: false
+    - id: 7
+      name: video_packages
+      label: Video Packages You Are Interested In
+      hint: Select every package you would like pricing and details for.
+      type: select_multiple
+      options:
+      - Full-Day Coverage
+      - Highlights Film
+      - Ceremony Only
+      - Cinematic Feature Film
+      - Trailer / Teaser Reel
+      required: true
+    - id: 8
+      name: coverage_style
+      label: Preferred Filming Style
+      hint: The editing style you envision - choose one or pick "Not sure yet".
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 7
-      name: upload_media
-      label: Upload Media
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: uploaded_media
-      label: Media Uploaded
-      hint: null
-      type: note
-      options: []
+      - Documentary
+      - Cinematic
+      - Candid / Storytelling
+      - Traditional
+      - Not sure yet
       required: false
     - id: 9
-      name: contact_us
-      label: Contact Us
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: request_quote
+      label: Request a Quote
+      hint: Choose "Yes" and we will email a detailed quote for your selected packages.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 10
-      name: review_us
-      label: Review Us
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Tell us about specific moments, drone footage, or timing constraints.
       type: text
       options: []
       required: false
     - id: 11
-      name: wedding_video_package_inquiry_confirmation
-      label: Wedding Video Package Inquiry Confirmation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: form_submission
-      label: Form Submission
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: form_confirmation
-      label: Form Confirmation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: form_submission_confirmation
-      label: Form Submission Confirmation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: form_confirmation
-      label: Form Confirmation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: upload_video
-      label: Upload Video
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: media_type
-      label: Video Type
-      hint: null
-      type: select_multiple
-      options:
-      - Video 1
-      - Video 2
-      - Video 3
-      required: false
-    - id: 18
-      name: video_length
-      label: Video Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: upload_video_url
-      label: Upload Video URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: upload_video
-      label: Upload Video
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: upload_video_duration
-      label: Upload Video Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: upload_video_url
-      label: Upload Video URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: upload_video_url2
-      label: Upload Video URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: video_file
-      label: Video File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: review
-      label: Review
-      hint: null
+      name: sample_video_links
+      label: Sample Video Links (Optional)
+      hint: Links to wedding films you love so we can match your taste.
       type: text
       options: []
       required: false

@@ -1,37 +1,28 @@
-# vaccine_distribution_quotation_form - Help Guide
+# Vaccine Distribution Quotation Request Form - Help Guide
+
 ## Purpose
-This form is used to collect information for vaccine distribution quotations from suppliers and patients.
+
+This form requests a commercial quotation for the distribution of vaccines to a clinic, pharmacy, hospital, or distributor. It is used by procurement or operations staff seeking pricing and delivery terms and by suppliers preparing a quote. It collects requester and organization details, vaccine specifications, quantity, delivery location, and timing — it does not order vaccines and does not collect patient health information.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the supplier's name, email, and phone number on the first page.
-2. On the next page, fill in the patient's name, age, birthday, and address.
-3. Move on to the next page, where you'll input the vaccine details: name, dosage, and price.
-4. On the final page, select the patient's gender and choose the date and time of the vaccine administration.
+Enter your name, organization, and email so the supplier can return the quotation, then specify the vaccine name, dosage form, and quantity requested. Provide the delivery location and any required delivery date, note cold-chain requirements if known, and add budget context or licensing details in the notes field.
 
 ## Field-by-Field Explanation
-### Supplier Information
-* **Supplier Name** (`Supplier Name`, text, required): Enter the name of the supplier providing the vaccine.
-* **Supplier Location** (`supplier_location`, text, required): Enter the supplier's location.
-* **Supplier Email** (`Supplier Email`, email, required): Enter the supplier's email address.
-* **Supplier Phone** (`Supplier Phone`, text, required): Enter the supplier's phone number.
 
-### Patient Information
-* **Patient Name** (`patient_name`, text, required): Enter the patient's name.
-* **Patient Age** (`patient_age`, number, required): Enter the patient's age.
-* **Patient Birthday** (`patient_birthday`, date, required): Enter the patient's birthday (date).
-* **Patient Address** (`patient_address`, text, required): Enter the patient's address.
-* **Patient Gender** (`patient_gender`, select_one, required): Select the patient's gender (Male, Female, Other).
-* **Note** (`note`, note, required): Enter any additional notes about the order.
+* **Requester Full Name** (`requester_name`, text, required): Person responsible for this quotation request.
+* **Organization or Facility Name** (`organization_name`, text, required): Legal or operating name of the requesting clinic, pharmacy, hospital, or distributor.
+* **Requester Email** (`requester_email`, email, required): Address for the quotation response.
+* **Requester Phone** (`requester_phone`, text, optional): For clarification about specifications or delivery.
+* **Vaccine Name** (`vaccine_name`, text, required): Commercial or generic name of the vaccine.
+* **Dosage Form** (`dosage_form`, text, optional): Presentation such as single-dose vial, multi-dose vial, or pre-filled syringe.
+* **Quantity Requested** (`quantity_requested`, number, required): Number of doses or units needed for quoting.
+* **Delivery Location** (`delivery_location`, text, required): City and facility address or region.
+* **Required Delivery Date** (`required_delivery_date`, date, optional): Date by which supply is needed, if time-sensitive.
+* **Cold Chain Requirements** (`cold_chain_requirements`, select_one, optional): Standard refrigeration, frozen, ultra-cold, or not sure.
+* **Budget Range** (`budget_range`, text, optional): Optional context to tailor the quotation.
+* **Additional Notes** (`additional_notes`, text, optional): Licensing, handling certifications, or other quote-relevant details.
 
-### Vaccine Information
-* **Vaccine Name** (`vaccine_name`, text, required): Enter the name of the vaccine to be administered.
-* **Vaccine Dosage** (`vaccine_dosage`, text, required): Enter the dosage of the vaccine.
-* **Vaccine Price** (`vaccine_price`, number, required): Enter the price of the vaccine.
-* **Vaccine Date** (`vaccine_date`, time, required): Enter the date and time of the vaccine administration.
-* **Vaccine Time** (`vaccine_time`, time, required): Enter the time of the vaccine administration.
-* **Assigned Tool** (`assigned_tool`, text, required): Enter the tool used for the vaccine administration.
+## Before Publishing
 
-### Additional Information
-* **Form ID** (`form_ids`, text, required): Enter the unique ID of the form.
+This form prepares a quotation, not a purchase order — make clear that pricing, availability, and delivery are subject to formal quote and agreement. Do not collect patient data, medical histories, or payment details in this form; handle procurement through your licensed distribution and contracting channels. Vaccine distribution is heavily regulated; ensure only authorized personnel handle quotations and that quotes reference applicable storage, handling, and documentation requirements without implying regulatory approval of this form. Remove any internal fields such as form IDs or tool assignments before publishing. Store quotation requests securely and limit access to procurement and vendor-management staff.

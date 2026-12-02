@@ -4,63 +4,90 @@ inputSchema:
     title: Service Advisor Follow Up Form
     pages:
     - id: 1
-      name: service_advisor_follow_up_form
-      label: ServiceAdvisorFollowUpForm
-      hint: null
+      name: full_name
+      label: Your name
+      hint: Optional, but your name helps us act on your feedback.
       type: text
       options: []
       required: false
     - id: 2
-      name: service_advisor_follow_up_form_question
-      label: HowdidItGo
-      hint: null
-      type: select_one
-      options:
-      - very satisfied
-      - somewhat satisfied
-      - not satisfied
+      name: email
+      label: Email address
+      hint: Where we can reply if you would like a follow-up.
+      type: email
+      options: []
       required: false
     - id: 3
-      name: service_advisor_follow_up_form_question
-      label: HowdidItGo
-      hint: null
+      name: contact_number
+      label: Phone number
+      hint: Optional number if a phone call is easier than email.
       type: text
       options: []
       required: false
     - id: 4
-      name: service_advisor_follow_up_form_question
-      label: WillYouUseUsAgain
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
+      name: service_date
+      label: Service date
+      hint: The date of your recent service visit.
+      type: date
+      options: []
       required: false
     - id: 5
-      name: service_advisor_follow_up_form_question
-      label: WhatCouldWeHaveDoneBetter
-      hint: null
-      type: text
-      options: []
+      name: service_type
+      label: Service type
+      hint: What kind of service was performed on your vehicle.
+      type: select_one
+      options:
+      - Routine maintenance
+      - Repair
+      - Diagnostics
+      - Tire service
+      - Body work
+      - Other
       required: false
     - id: 6
-      name: service_advisor_follow_up_form_question
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: satisfaction
+      label: Overall satisfaction
+      hint: How satisfied were you with your service visit overall?
+      type: select_one
+      options:
+      - Very satisfied
+      - Somewhat satisfied
+      - Neither satisfied nor dissatisfied
+      - Somewhat dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 7
-      name: service_advisor_follow_up_form_question
-      label: ContactNumber
-      hint: null
+      name: advisor_helpfulness
+      label: Advisor helpfulness
+      hint: How would you rate the service advisor who handled your visit?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      required: true
+    - id: 8
+      name: would_use_again
+      label: Would you use us again?
+      hint: Whether you would return for your next service visit.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 9
+      name: improvements
+      label: What could we do better?
+      hint: Suggestions for how we can improve the service experience.
       type: text
       options: []
       required: false
-    - id: 8
-      name: service_advisor_follow_up_form_question
-      label: Email
-      hint: null
-      type: email
+    - id: 10
+      name: comments
+      label: Additional comments
+      hint: Anything else you would like to share about your visit.
+      type: text
       options: []
       required: false

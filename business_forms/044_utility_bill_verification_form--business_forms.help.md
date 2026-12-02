@@ -1,33 +1,34 @@
-</thinking>
-
-# utility_bill_verification_form - Help Guide
+# Utility Bill Verification Request - Help Guide
 
 ## Purpose
 
-The utility_bill_verification_form is designed to verify information related to utility bills, specifically for customers to report their bill details to the management. This form helps to ensure accuracy and completeness of billing information.
+Use this form to submit a utility bill for verification by the managing office or service provider. It is designed for tenants, homeowners, or account holders who need to confirm billing accuracy, prove residency, or resolve a discrepancy. The form collects account, address, and bill details so verification can be completed without follow-up.
 
 ## How To Complete This Form
 
-1. **Fill out the form completely and accurately**. Please ensure that all required fields are filled out.
-2. **Use the format specified for date fields** (MM/DD/YY).
-3. **Select the correct service provider from the options** (Electricity, Gas, Water, Cable, Internet, or Phone).
-4. **Enter your email and phone number if you have one**.
-5. **Provide the address where the bill is being billed and the address where the service is being provided**.
-6. **Enter any additional details about the bill in the "Bill details" field**.
+1. Enter your full name exactly as it appears on the bill and select the bill date.
+2. Choose the service provider (Electricity, Gas, Water, Cable, Internet, or Phone) and enter the bill amount.
+3. Provide the billing address and, if different, the service address where the utility is delivered.
+4. Add your email and phone so the reviewer can contact you if clarification is needed.
+5. Use the additional details field for reference numbers, meter readings, or a brief note about the issue.
 
 ## Field-by-Field Explanation
 
-* **Customer Name** (`customer_name`, text, optional): Enter your name as it appears on your billing information.
-* **Bill Date** (`bill_date`, date, optional): Enter the date of the bill (e.g., 01/01/2022).
-* **Bill Amount** (`bill_amount`, number, optional): Enter the total amount of the bill.
-* **Service Provider** (`service_provider`, select_one, required): Choose the type of utility service provider (Electricity, Gas, Water, Cable, Internet, or Phone).
-* **Customer Email** (`customer_email`, email, optional): Enter your email address if you have one.
-* **Customer Phone** (`customer_phone`, text, optional): Enter your phone number if you have one.
-* **Billing Address** (`billing_address`, note, optional): Enter the physical address where the bill is being billed.
-* **Service Address** (`service_address`, note, optional): Enter the address where the service is being provided.
-* **Bill Details** (`bill_details`, note, optional): Enter any additional details or remarks about the bill.
+* **Customer Name** (`customer_name`, text, required): Full name on the account. Must match the bill to avoid verification delays.
+* **Bill Date** (`bill_date`, date, optional): Statement date printed on the bill.
+* **Bill Amount** (`bill_amount`, number, required): Total amount due as shown on the statement.
+* **Service Provider** (`service_provider`, select_one, required): Utility type — Electricity, Gas, Water, Cable, Internet, or Phone.
+* **Customer Email** (`customer_email`, email, optional): Email for confirmation of the verification result.
+* **Customer Phone** (`customer_phone`, text, optional): Phone number for follow-up if documents are unclear.
+* **Billing Address** (`billing_address`, text, required): Full billing address as printed on the statement.
+* **Service Address** (`service_address`, text, optional): Physical address where service is delivered, if different from billing address.
+* **Additional Bill Details** (`bill_details`, note, optional): Reference or account numbers, meter readings, or a short explanation of the verification reason.
+
+## Before Publishing
+
+Tailor the service-provider list to the utilities you actually verify and remove any that do not apply. If you use this form as proof of residency, add a file-upload field for the bill image and a consent statement explaining how the bill data will be stored and for how long. Do not imply that submitting this form guarantees billing adjustments or legal proof of address — verification is an administrative review, not a regulatory determination.
 
 ## Tips
 
-* Double-check your information before submitting the form.
-* If you need help with any field, contact the management team.
+* Attach or have ready a copy of the original bill so amounts and dates can be copied accurately.
+* Double-check that billing and service addresses are not swapped if they differ.

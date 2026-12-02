@@ -1,60 +1,125 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: ferpa_waiver_form
+    title: FERPA Records Release Form
     pages:
     - id: 1
-      name: education_forms
-      label: Education Forms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: consent_forms
-      label: Consent Forms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: ferpa_waiver_form_description
-      label: Description
-      hint: null
+      name: student_full_name
+      label: Student Full Name
+      hint: Enter the student's full name as it appears on their school records.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: student_date_of_birth
+      label: Student Date of Birth
+      hint: The student's date of birth, used to confirm we are releasing the correct records.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: Full name of the parent, legal guardian, or the student (if 18 or older or in postsecondary education) who is signing this consent.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: ferpa_waiver_form_category
-      label: Category
-      hint: null
+      name: relationship_to_student
+      label: Relationship to Student
+      hint: Choose the option that describes who is signing this consent.
       type: select_one
       options:
-      - Education Forms
-      - Consent Forms
-      required: false
+      - Parent
+      - Legal Guardian
+      - Student (18 or older)
+      required: true
     - id: 5
-      name: ferpa_waiver_form_title
-      label: Title
-      hint: null
-      type: text
+      name: consenting_email
+      label: Contact Email
+      hint: An email address where the school can reach you about this consent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: ferpa_waiver_form_description
-      label: Description
-      hint: null
+      name: consenting_phone
+      label: Contact Phone
+      hint: Optional phone number if the school needs to confirm the request by phone.
       type: text
       options: []
       required: false
     - id: 7
-      name: published_at
-      label: Published at
-      hint: null
-      type: date
+      name: records_released
+      label: Information to Release
+      hint: Select every type of record you are authorizing the school to release.
+      type: select_multiple
+      options:
+      - Academic Records
+      - Attendance Records
+      - Disciplinary Records
+      - Health Records
+      - Special Education Records
+      required: true
+    - id: 8
+      name: recipient_name
+      label: Recipient of Records
+      hint: The name of the person or organization that will receive the records.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: recipient_organization
+      label: Recipient Organization
+      hint: The school, employer, or agency the recipient belongs to, if any.
+      type: text
       options: []
       required: false
+    - id: 10
+      name: purpose_of_release
+      label: Purpose of the Release
+      hint: Briefly describe why the records are being released, such as a school transfer, scholarship, or health follow-up.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: authorization_duration
+      label: How Long This Consent Lasts
+      hint: Choose how long the authorization remains in effect.
+      type: select_one
+      options:
+      - One school year
+      - Until I revoke it in writing
+      - Single one-time release
+      required: true
+    - id: 12
+      name: release_notice
+      label: What This Consent Allows
+      hint: By signing, I understand that consent is required before a school may disclose records the law normally protects as private, that only the information I selected will be released, and that it will go only to the recipient I named above. I also understand that I have the right to revoke this consent at any time by submitting a written request.
+      type: note
+      options: []
+      required: true
+    - id: 13
+      name: signer_signature
+      label: Signature
+      hint: Type your full name as your electronic signature, the same way you would sign a paper form.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: signature_date
+      label: Date of Signature
+      hint: Today's date, when this consent is being signed.
+      type: date
+      options: []
+      required: true

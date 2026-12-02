@@ -1,65 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: disney_s_aulani_resort_vacation_quote_request_form
+    title: Disney's Aulani Resort Vacation Quote Request Form
     pages:
     - id: 1
-      name: travel_dates
-      label: Travel Dates
-      hint: null
-      type: number
+      name: guest_name
+      label: Guest Name
+      hint: Full name of the primary guest on the reservation.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: adult_count
-      label: Adult Count
-      hint: null
-      type: number
+      name: email
+      label: Email Address
+      hint: Where we should send your personalized quote and follow-up details.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: children_count
-      label: Children Count
-      hint: null
-      type: number
+      name: phone
+      label: Phone Number
+      hint: Mobile or best contact number, including country code if outside the US.
+      type: text
       options: []
       required: false
     - id: 4
-      name: travel_type
-      label: Travel Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: arrival_info
-      label: Arrival Information
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: note
+      name: check_in_date
+      label: Check-In Date
+      hint: Your preferred arrival date at Aulani (MM/DD/YYYY).
+      type: date
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: check_out_date
+      label: Check-Out Date
+      hint: Your preferred departure date. Minimum stay requirements may apply around holidays.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: adult_count
+      label: Number of Adults
+      hint: Guests aged 18 and older staying in the room.
+      type: number
+      options: []
+      required: true
     - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: children_count
+      label: Number of Children
+      hint: Guests under 18. You will specify ages next.
+      type: number
       options: []
       required: false
     - id: 8
-      name: phone
-      label: Phone
-      hint: null
+      name: children_ages
+      label: Children's Ages at Check-In
+      hint: List each child's age at arrival, e.g. 4, 7, 11. Helps us price child rates and bedding correctly.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: room_view_preference
+      label: Room or Villa Preference
+      hint: Choose the accommodation type you would like quoted.
+      type: select_one
+      options:
+      - Standard Room
+      - Island Gardens View
+      - Ocean View
+      - Ocean Pool View
+      - Villa (1, 2, or 3 Bedroom)
+      - No Preference — Recommend Best Value
+      required: false
+    - id: 10
+      name: occasion
+      label: Occasion for Travel
+      hint: Optional — e.g., Family Vacation, Honeymoon, Anniversary, First Visit.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: dining_interests
+      label: Dining or Experience Interests
+      hint: Select any experiences you would like included in the quote.
+      type: select_multiple
+      options:
+      - Character Dining
+      - Spa and Wellness
+      - Luau or Evening Show
+      - Snorkeling and Reef Activities
+      - Kids Club (Aunty's Beach House)
+      - Golf or Excursions
+      required: false
+    - id: 12
+      name: budget_range
+      label: Approximate Budget Range
+      hint: Helps your advisor tailor the quote. Choose the range closest to your total stay budget before flights.
+      type: select_one
+      options:
+      - Under $3,000
+      - $3,000 – $5,000
+      - $5,000 – $8,000
+      - $8,000 – $12,000
+      - Over $12,000
+      - Prefer Not to Say
+      required: false
+    - id: 13
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How should your travel advisor follow up about the quote?
+      type: select_one
+      options:
+      - Email
+      - Phone Call
+      - Text Message
+      required: false
+    - id: 14
+      name: special_requests
+      label: Special Requests or Questions
+      hint: Accessibility needs, celebration details, adjoining rooms, or anything else we should know before preparing your quote.
       type: text
       options: []
       required: false

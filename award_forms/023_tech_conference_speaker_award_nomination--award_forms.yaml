@@ -1,146 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: Tech Conference Speaker Award Nomination
+    title: "Tech Conference Speaker Award Nomination"
     pages:
     - id: 1
-      name: speaker_name
-      label: Speaker Name
-      hint: null
+      name: nominee_name
+      label: Nominee Name
+      hint: Enter the full name of the speaker you are nominating.
       type: text
       options: []
       required: true
     - id: 2
-      name: speaker_email
-      label: Email
-      hint: null
+      name: nominee_email
+      label: Nominee Email
+      hint: The speaker's email address, used to notify them about the nomination.
       type: email
       options: []
       required: true
     - id: 3
-      name: nomination_category
-      label: Nomination Category
-      hint: null
-      type: select_multiple
-      options:
-      - Category1
-      - Category2
-      - Category3
-      required: true
-    - id: 4
-      name: nomination_reason
-      label: Nomination Reason
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: nominee_name
-      label: Nominee Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
       name: nominee_title
       label: Nominee Title
-      hint: null
+      hint: The speaker's job title or role, such as Senior Engineer or Principal Architect.
       type: text
       options: []
-      required: true
-    - id: 7
-      name: conference_year
-      label: Conference Year
-      hint: null
-      type: select_one
-      options:
-      - '2022'
-      - '2023'
-      - '2024'
-      required: true
-    - id: 8
+      required: false
+    - id: 4
       name: nominee_organization
       label: Nominee Organization
-      hint: null
+      hint: The company or organization the speaker represents.
       type: text
+      options: []
+      required: false
+    - id: 5
+      name: nominee_linkedin
+      label: Nominee LinkedIn
+      hint: Full LinkedIn URL, if available, so the committee can verify the speaker's profile.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: nominee_website
+      label: Nominee Website
+      hint: Full website URL, if the speaker has one.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: nomination_category
+      label: Award Category
+      hint: Choose the award category that best fits this speaker.
+      type: select_one
+      options:
+      - Best Technical Talk
+      - Best Keynote
+      - Best Panel
+      - Most Engaging Presentation
+      - Rising Star
+      required: true
+    - id: 8
+      name: conference_year
+      label: Conference Year
+      hint: Enter the year of the conference the speaker participated in, for example 2024.
+      type: number
       options: []
       required: true
     - id: 9
-      name: nominee_linkedin
-      label: Nominee LinkedIn
-      hint: null
+      name: nomination_reason
+      label: Nomination Reason
+      hint: Explain why this speaker deserves the award, with specific examples from their session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: nominee_twitter
-      label: Nominee Twitter
-      hint: null
+      name: nominator_name
+      label: Nominator Name
+      hint: Your full name, so the committee can contact you about the nomination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: nominee_website
-      label: Nominee Website
-      hint: null
-      type: text
+      name: nominator_email
+      label: Nominator Email
+      hint: Your email address for questions about the nomination.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 12
-      name: nominee_facebook
-      label: Nominee Facebook
-      hint: null
+      name: nominator_title
+      label: Nominator Title
+      hint: Your job title or role, such as Developer Advocate or Program Manager.
       type: text
       options: []
       required: false
     - id: 13
-      name: nominator_name
-      label: Nominator Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: nominator_email
-      label: Nominator Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 15
-      name: nominator_title
-      label: Nominator Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
       name: nominator_organization
       label: Nominator Organization
-      hint: null
+      hint: The company or organization you belong to.
       type: text
       options: []
-      required: true
-    - id: 17
+      required: false
+    - id: 14
       name: nominator_phone
       label: Nominator Phone
-      hint: null
+      hint: Optional, in case the committee needs to reach you quickly.
       type: text
       options: []
       required: false
-    - id: 18
+    - id: 15
       name: nominator_message
-      label: Nominator Message
-      hint: null
+      label: Additional Comments
+      hint: Anything else the award committee should know about this nomination.
       type: text
       options: []
       required: false
-    - id: 19
+    - id: 16
       name: nominator_agree
-      label: prophets Agreement
-      hint: null
+      label: Nominator Agreement
+      hint: Confirm that the nomination details you provided are accurate.
       type: select_one
       options:
-      - Agree
-      - Disagree
+      - I agree that the information provided is accurate
+      - I do not agree
       required: true

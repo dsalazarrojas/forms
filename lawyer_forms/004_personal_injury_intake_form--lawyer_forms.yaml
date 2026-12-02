@@ -1,147 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: personal-injury-intake-form
+    title: Personal Injury Intake Form
     pages:
     - id: 1
       name: contact_info
       label: Contact Info
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 2
-      name: injury_info
-      label: Injury Info
-      hint: Please describe the injury
+      hint: Contact details for the prospective client.
       type: text
       options: []
       required: false
+    - id: 2
+      name: client_name
+      label: Client Name
+      hint: Full legal name of the person submitting the intake.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: witness_info
-      label: Witness Info
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: contact_number
+      label: Contact Number
+      hint: Best phone number to reach you.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: medical_info
-      label: Medical Info
-      hint: null
-      type: number
+      name: client_email
+      label: Email
+      hint: Email address where you can receive updates about your inquiry.
+      type: email
       options: []
       required: false
     - id: 5
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
+      name: contact_date
+      label: Contact Date
+      hint: The date you first contacted the firm.
+      type: date
       options: []
       required: false
     - id: 6
-      name: medical_bills
-      label: Medical Bills
-      hint: null
-      type: number
+      name: contact_time
+      label: Contact Time
+      hint: The time you first contacted the firm.
+      type: time
       options: []
       required: false
     - id: 7
-      name: medical_treatment
-      label: Medical Treatment
-      hint: null
+      name: injury_info
+      label: Injury Description
+      hint: Describe how and when the injury occurred, in as much detail as you can.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: witness_statement
-      label: Witness Statement
-      hint: null
+      name: medical_treatment
+      label: Medical Treatment
+      hint: Describe the medical treatment you have received for the injury.
       type: text
       options: []
       required: false
     - id: 9
-      name: witness_name
-      label: Witness Name
-      hint: null
-      type: text
+      name: medical_bills
+      label: Medical Bills
+      hint: Total amount of medical bills related to the injury, if known.
+      type: number
       options: []
       required: false
     - id: 10
-      name: witness_contact
-      label: Witness Contact
-      hint: null
+      name: medical_record
+      label: Medical Records
+      hint: Describe the medical records you have available, such as hospital records or imaging results.
       type: text
       options: []
       required: false
     - id: 11
-      name: witness_info
-      label: Witness Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: client_info
-      label: Client Info
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
       name: witness_count
       label: Witness Count
-      hint: null
+      hint: Number of witnesses to the incident, if any.
       type: number
       options: []
       required: false
+    - id: 12
+      name: witness_name
+      label: Witness Name
+      hint: Name of a witness to the incident.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: witness_contact
+      label: Witness Contact
+      hint: Phone number or email for the witness.
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: medical_record
-      label: Medical Record
-      hint: null
+      name: witness_statement
+      label: Witness Statement
+      hint: Summary of what the witness told you about the incident.
       type: text
       options: []
       required: false
     - id: 15
-      name: contact_date
-      label: Contact Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: contact_time
-      label: Contact Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
       name: client_signature
       label: Client Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: client_name
-      label: Client Name
-      hint: null
+      hint: Sign to confirm the information you provided is accurate and complete.
       type: text
       options: []
-      required: false
-    - id: 19
+      required: true
+    - id: 16
       name: case_status
       label: Case Status
-      hint: null
+      hint: Current status of this inquiry.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - New Inquiry
+      - Reviewing
+      - Retained
+      - Not Pursuing
       required: false

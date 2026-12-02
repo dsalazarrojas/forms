@@ -1,31 +1,31 @@
 # School Leadership Evaluation Form - Help Guide
+
 ## Purpose
-This form is used to evaluate the performance and competencies of school leaders and provide feedback for growth and development.
+This form documents a structured evaluation of a school leader's performance over a defined period. It is used by supervisors, evaluators, or review committees to record evidence, rate competencies, and agree on a follow-up plan. The form collects leader identification, evaluation context, observed competencies, and intended next steps.
 
 ## How To Complete This Form
-
-1.  Ensure you have all the necessary information and data required to complete the form.
-2.  Follow the instructions and guidelines provided in this help guide.
-3.  Answer each question accurately and thoroughly.
+1. Enter the leader's name, title, role, and official email so the record is clearly attributed.
+2. Record the evaluation date and the period being reviewed, then select how long the leader has served in the current role.
+3. Choose the primary performance area, select all demonstrated competencies, indicate the evaluation method, and assign the overall 1-5 rating.
+4. Add specific comments with examples and evidence, select the recommended action plan and report recipients, set a follow-up date, and sign with your name.
 
 ## Field-by-Field Explanation
+- **School Leader Name** (`school_leader_name`, text, required): Full name of the person being evaluated.
+- **School Leader Title** (`school_leader_title`, text, required): Formal title such as Principal or Department Head.
+- **School Leader Role** (`school_leader_role`, text, required): Short description of primary responsibilities.
+- **School Leader Email** (`school_leader_email`, email, required): Official email for correspondence about the evaluation.
+- **Evaluation Date** (`evaluation_date`, date, required): Date you complete this evaluation.
+- **Evaluation Period** (`evaluation_period`, text, required): Time frame covered, e.g., "2025-2026 Academic Year, Semester 1".
+- **Leadership Tenure Reviewed** (`leader_performance_period`, select_one, required): Duration the leader has held this role.
+- **Primary Performance Area** (`leader_performance_focus`, select_one, optional): The main leadership dimension being assessed this cycle.
+- **Leadership Competencies Demonstrated** (`leader_competencies`, select_multiple, required): All relevant competencies observed.
+- **Evaluation Method** (`evaluation_method`, select_one, required): How evidence was gathered (surveys, interviews, observations).
+- **Overall Leadership Rating** (`evaluation_rating`, select_one, required): 1-5 overall rating from Needs Significant Improvement to Outstanding.
+- **Evaluation Comments and Evidence** (`evaluation_comments`, text, optional): Concrete examples, strengths, and growth areas.
+- **Recommended Action Plan** (`action_plan`, select_one, required): Agreed next step, from continuing current practices to a formal improvement plan.
+- **Follow-Up Review Date** (`follow_up_date`, date, optional): When progress against the plan will be reviewed.
+- **Evaluation Report Recipients** (`evaluation_report_recipients`, select_multiple, required): Who receives the completed evaluation.
+- **Evaluator Name** (`evaluator_name`, text, required): Your name and title as the evaluator.
 
-*   **School Leader Title** (`14`, `text`, `required`): Enter the title of the school leader being evaluated.
-*   **School Leader Role** (`15`, `text`, `required`): Enter the role or position of the school leader being evaluated.
-*   **Evaluation Period** (`13`, `number`, `required`): Enter the time frame for the evaluation period.
-*   **Evaluation Date** (`16`, `select_one`, `required`: Enter the date of the evaluation.
-*   **Evaluation Time** (`17`, `time`, `required`): Enter the time of the evaluation.
-*   **School Leader Email** (`18`, `email`, `required`): Enter the email address of the school leader being evaluated.
-*   **School Leader Phone** (`19`, `text`, `required`): Enter the contact phone number of the school leader.
-*   **Evaluation Report Sender** (`24`, `select_multiple`, `required`): Select the sender of the evaluation report.
-*   **Form Submitted By** (`25`, `text`, `required`): Enter your name and position.
-*   **Leader Performance** (`2`, `select_one`, `not required`): Select the performance aspect of the school leader being evaluated (Leader Development, Effective Communication, Problem Solving, Decision Making, Vision and Goals).
-*   **Leader Competencies** (`4`, `select_multiple`, `required`): Select the competencies of the school leader being evaluated (Leadership, Communication, Problem Solving, Vision and Goals, Interpersonal Skills).
-*   **Evaluation Method** (`5`, `select_one`, `required`): Select the evaluation methodology (360 Degree Feedback, Feedback Surveys, Interviews, Focus Groups).
-*   **Evaluation Ratings** (`6`, `number`, `required`): Enter the evaluation ratings.
-*   **Evaluation Comments** (`7`, `note`, `not required`): Enter any additional comments for the evaluation.
-*   **Follow-up Plan** (`8`, `time`, `not required`): Enter any follow-up plans or timelines.
-*   **Action Plan** (`9`, `select_one`, `required`): Select the action plan to be implemented (Implement, Review, Refine).
-*   **Evaluation Report** (`10`, `select_multiple`, `not required`): Select the recipients of the evaluation report (Report to school leader, Report to school leader and HR, Report to school leader, HR and other stakeholders).
-*   **Leader Performance Period** (`12`, `select_one`, `required`): Select the performance period of the school leader (6 months, 1 year, 2 years, 3 years, 5 years).
-*   **Next Evaluation** (`23`, `date`, `not required`): Enter the date for the next evaluation.
+## Before Publishing
+This is an internal developmental and documentation tool, not a certification, accreditation, or legal finding of fitness for duty. Ratings reflect evaluator judgment at a point in time and do not by themselves determine contract, compensation, or licensure outcomes — route completed evaluations through your district's or institution's formal review and retention process. Store evaluations securely with access limited to authorized reviewers and HR, keep them for the period required by your records policy, and do not publish identifiable leader evaluations without consent. If the evaluation involves staff surveys or interviews, ensure participants were informed how their input would be used.

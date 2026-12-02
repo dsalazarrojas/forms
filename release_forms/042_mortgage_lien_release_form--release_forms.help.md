@@ -1,23 +1,40 @@
 # Mortgage Lien Release Form - Help Guide
+
 ## Purpose
-This form is designed to facilitate the process of verifying loan repayments in real estate by releasing mortgages. It serves as a template for documenting and recording the necessary details.
+
+This form is used by lenders, loan servicers, and their authorized staff to record the release of a mortgage lien after a loan has been satisfied. It collects the borrower and property details, the loan payoff information, the reason for the release, and the signatory who authorized it. The completed record is the basis for preparing the formal release document that gets recorded with the county.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the title of the form, which should accurately describe the purpose of the form.
-2. Select the relevant category related to the form's purpose.
-3. Provide a detailed description of the form's purpose and context.
-4. If applicable, choose the assigned tool from the provided options.
-5. Finally, select the output file format.
+* Pull the borrower name, property address, and loan number directly from the mortgage file so they match the original recorded documents.
+* Confirm the payoff has cleared before submitting the release; do not process a release for a loan that is still outstanding.
+* Have the release signed by someone with the authority to bind the lender, and note whether notarization or witnessing is required.
+* Keep a copy of the signed record in the loan file once the release is processed.
 
 ## Field-by-Field Explanation
 
-* **Release Forms** (`title`, `text`, **required: false`): This is the title of the form, which should concisely describe its purpose.
-* **Category** (`category`, `text`, **required: false`): Select the category related to the form's purpose. This helps in organizing and filtering the forms for easier reference.
-* **Description** (`description`, `text`, **required: false`): This field is a detailed explanation of the form's purpose and context. It's essential to provide a clear and concise description.
-* **A Mortgage Lien Release Form is a template for verifying loan repayments in real estate** (`description`, `note`, **required: false`): This is an optional field for providing additional context or information about the form. You can use this space to provide further details or explanations.
-* **FORM IDS** (`form_ids`, `number`, **required: false`): This field is not used in this particular form as it seems to be an unused or non-relevant field.
-* **Description** (`prophetschartinstance`, `note`, **required: false`): This field appears to be unnecessary and seems to be a leftover or duplicate field. Please ignore this field as it's not applicable.
-* **OUTPUT FILE** (`output_file`, `text`, **required: false`): This field is used to select the output file format. Please choose the desired file format for the output of this form.
-* **ASSIGNED TOOL** (`assigned_tool`, `select_one`, **required: false`): Select the tool assigned to this form. This helps in associating the form with the correct tool for processing. Options include 'chatjimmy' and 'other'.
+* **Borrower Name (1)** (`text`): Enter the full name of the borrower as it appears on the mortgage documents.
+* **Borrower Address (2)** (`text`): Enter the mailing address of the borrower.
+* **Property Address (3)** (`text`): Enter the street address of the property covered by the mortgage.
+* **Legal Description of Property (4)** (`text`): Enter the legal description of the property if one is on file, or note where it can be found.
+* **Loan or Mortgage Account Number (5)** (`text`): Enter the account number on the mortgage being released.
+* **Loan Origination Date (6)** (`date`): Enter the date the loan was originated.
+* **Loan Payoff Date (7)** (`date`): Enter the date the loan was paid in full.
+* **Original Loan Amount (8)** (`number`): Enter the original principal amount of the loan.
+* **Payoff Amount (9)** (`number`): Enter the total amount paid to satisfy the loan, including interest and fees.
+* **Mortgagee (Lender) Name (10)** (`text`): Enter the name of the lender holding the mortgage.
+* **Recorded Document or Instrument Number (11)** (`text`): Enter the recording number of the original mortgage if you have it.
+* **County Where Mortgage Was Recorded (12)** (`text`): Enter the county where the mortgage was recorded.
+* **Reason for Release (13)** (`select_one`): Select why the lien is being released.
+* **Authorized Signatory Name (14)** (`text`): Enter the name of the person authorized to sign the release on behalf of the lender.
+* **Authorized Signatory Title (15)** (`text`): Enter the title or role of the signatory (for example, Loan Servicing Manager).
+* **Release Date (16)** (`date`): Enter the date the release is signed.
+* **Notary or Witness Details (17)** (`text`): Enter notary or witness names if notarization or witnessing is required for the release.
+* **Additional Comments (18)** (`text`): Add any other details needed to complete or process the release.
+
+## Before publishing
+
+* Completing this record does not, by itself, release the lien. The formal release must still be signed, notarized if local rules require it, and recorded with the appropriate county office; state that expectation on the form so nobody assumes the record alone is the release.
+* Recording requirements and notarization rules vary by county and state. Confirm the required format and any fees with the recording office before finalizing the document.
+* Verify that the person collecting this information is authorized to see the borrower's loan and payoff details, since the form captures confidential financial information.
+* Keep the borrower name and loan number fields matching the original recorded mortgage exactly; mismatched details are a common reason recordings are rejected.

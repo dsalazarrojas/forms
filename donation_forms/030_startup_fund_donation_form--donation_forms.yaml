@@ -1,118 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: startup_fund_donation_form
+    title: Startup Fund Donation Form
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
+      name: donor_name
+      label: Full Name
+      hint: Your name as it should appear on your donation receipt and any recognition materials.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send your receipt and updates about the fund's work to this address.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional. Only used if we need to reach you about your gift.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: organization
+      label: Organization or Company
+      hint: Optional. Fill this in only if the gift is made on behalf of a company or organization.
       type: text
       options: []
       required: false
     - id: 5
       name: donation_amount
-      label: Donation Amount
-      hint: null
+      label: Donation Amount (USD)
+      hint: The dollar amount you wish to contribute. For recurring gifts, this is the amount per payment.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: donation_frequency
       label: Donation Frequency
-      hint: null
+      hint: Whether this is a single gift or repeats. Recurring gifts continue until you ask us to stop them.
       type: select_one
       options:
       - One-time
-      - Recurring
-      - Ongoing
-      required: false
+      - Monthly
+      - Annually
+      required: true
     - id: 7
-      name: notes
-      label: Notes
-      hint: null
+      name: designation
+      label: Gift Designation
+      hint: Where you would like your contribution directed within the fund.
+      type: select_one
+      options:
+      - Where It Is Needed Most
+      - Founder Grants
+      - Mentoring and Workshops
+      - Fund Operations
+      required: false
+    - id: 8
+      name: static_disclosure
+      label: 'Important: Contributions Are Gifts, Not Investments'
+      hint: Contributions to the Startup Fund are charitable donations. They provide no ownership stake, no financial return, and no say in how supported businesses are run.
       type: note
       options: []
       required: false
-    - id: 8
-      name: confirm_donation
-      label: Confirm Donation
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
     - id: 9
-      name: confirm_frequency
-      label: Confirm Frequency
-      hint: null
+      name: contribution_acknowledgment
+      label: Contribution Acknowledgment
+      hint: Confirm you have read the notice above before submitting.
       type: select_one
       options:
-      - One-time
-      - Recurring
-      - Ongoing
-      required: false
+      - I understand this is a charitable contribution, not an investment
+      required: true
     - id: 10
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
+      name: public_recognition
+      label: Public Recognition Preference
+      hint: How we may use your name in reports, events, and donor listings.
+      type: select_one
+      options:
+      - You may list my name
+      - List my name as anonymous
+      - Do not publish my name anywhere
       required: false
     - id: 11
-      name: output_file
-      label: Output File
-      hint: null
+      name: matching_gift_employer
+      label: Employer Matching Gift
+      hint: If your employer matches charitable donations, enter its name and we will check eligibility and send next steps.
       type: text
       options: []
       required: false
     - id: 12
-      name: category
-      label: Category
-      hint: null
+      name: donation_notes
+      label: Donation Notes or Dedication
+      hint: Optional dedication or anything else we should know about your gift.
       type: text
-      options: []
-      required: false
-    - id: 13
-      name: title
-      label: Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
       options: []
       required: false

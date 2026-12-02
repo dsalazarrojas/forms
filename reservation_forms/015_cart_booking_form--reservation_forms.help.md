@@ -1,6 +1,6 @@
 # Cart Booking Form - Help Guide
 ## Purpose
-The Cart Booking Form is designed for customers to reserve carts for their needs. This form helps us understand their requirements and provide the best possible service.
+Customers and event organizers use this form to request a cart reservation from a facility such as a golf club, resort, or maintenance operation. Renters provide their contact details, the type and quantity of carts needed, pickup and return times, the usage location or delivery address, driver and insurance information, and their preferred payment method. The facility uses these details to check availability, prepare the carts, and confirm the booking. The form captures a booking request, not a confirmed reservation or a completed payment.
 
 ## How To Complete This Form
 1. Review the form carefully to ensure you understand what information is required.
@@ -28,18 +28,25 @@ The Cart Booking Form is designed for customers to reserve carts for their needs
 * **Location Information** (`location_info`, note, optional): Briefly describe the location where the cart(s) will be used.
 * **Pickup Location** (`pickup_location`, select_one, required): Select the location where you'll collect the cart(s) from the options provided.
 * **Primary Usage Area** (`usage_area`, text, required): Describe the primary area where the cart(s) will operate.
-* **Is Delivery Required?** (`delivery_needed`, select_one, required): Select whether delivery is required.
+* **Is Delivery Required** (`delivery_needed`, select_one, required): Select whether delivery is required.
 * **Delivery Address** (`delivery_address`, text, optional): Enter the address where the cart(s) should be delivered if delivery is required.
-* **Required Cart Features** (`cart_features`, select_multiple, required): Select the features that are required for the cart(s).
-* **Accessories Needed** (`accessories_needed`, select_multiple, required): Select any additional items you need for the cart(s).
+* **Required Cart Features** (`cart_features`, select_multiple, optional): Select the features that are required for the cart(s).
+* **Accessories Needed** (`accessories_needed`, select_multiple, optional): Select any additional items you need for the cart(s).
 * **Driver Requirements** (`driver_requirements`, note, optional): Describe any requirements or restrictions for the driver(s).
 * **Number of Licensed Drivers** (`licensed_drivers`, number, required): Enter the number of licensed drivers.
-* **All Drivers Meet Age Requirement?** (`driver_age_minimum`, select_one, required): Select whether all drivers meet the age requirement.
+* **All Drivers Meet Age Requirement** (`driver_age_minimum`, select_one, required): Select whether all drivers meet the age requirement.
 * **Insurance Coverage** (`insurance_info`, select_one, required): Select the insurance coverage type.
 * **Payment Information** (`payment_info`, note, optional): Review the payment information for your booking.
 * **Payment Method** (`payment_method`, select_one, required): Select the payment method (e.g., credit card, debit card, cash, etc.).
 * **Security Deposit** (`deposit_paid`, select_one, required): Select whether a security deposit is included, waived, or paid at pickup.
 * **Special Requests or Instructions** (`special_requests`, text, optional): Provide any additional requests or instructions.
-* **Terms and Conditions** (`terms_accepted`, select_one, required): Select whether you agree to the terms and conditions of the rental.
+* **I Accept Terms and Conditions** (`terms_accepted`, select_one, required): Select whether you agree to the terms and conditions of the rental.
+
+## Before publishing
+- This form is a booking request, not a confirmed reservation: your workflow should still send a confirmation with availability, rates, and pickup instructions before treating the booking as confirmed.
+- The driver age and insurance answers are self-attestations, not proof: confirm that staff verify driver licensing, minimum age, and insurance coverage at pickup or delivery, and follow your facility's policy if the "No - underage drivers" option is selected.
+- Make sure the insurance options (facility insurance, personal, event, other) match your actual rental terms, and that a renter cannot imply coverage they do not have.
+- The pickup and delivery locations and delivery options should match the locations your facility actually serves, and the rental-duration options should match your rate structure.
+- Payment and deposit details are sensitive: if you accept card payment, route it through a secure processor, and confirm the Terms and Conditions acceptance links to your real rental agreement with a "No - I do not agree" path that blocks submission.
 
 Note: If you're unsure about any field, refer to your booking confirmation email or contact our customer support for guidance.

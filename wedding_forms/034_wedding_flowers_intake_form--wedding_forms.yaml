@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: wedding_theme
       label: Wedding Theme
-      hint: null
+      hint: Pick the overall look and mood of your wedding, if you have one in mind.
       type: select_one
       options:
       - Rustic
@@ -21,7 +21,7 @@ inputSchema:
     - id: 2
       name: wedding_style
       label: Wedding Style
-      hint: null
+      hint: Select all styles that describe how you are planning the day.
       type: select_multiple
       options:
       - Formal
@@ -34,49 +34,49 @@ inputSchema:
     - id: 3
       name: wedding_vision
       label: Wedding Vision
-      hint: Try to be as specific as possible
+      hint: Describe the flower arrangements you picture - bouquets, centerpieces, arches, and where they will go.
       type: text
       options: []
       required: true
     - id: 4
       name: client_budget
-      label: Client Budget
-      hint: null
+      label: Flower and Decor Budget
+      hint: Enter the total amount (in your currency) you plan to spend on flowers and decor.
       type: number
       options: []
       required: true
     - id: 5
       name: wedding_date
       label: Wedding Date
-      hint: null
+      hint: Enter the date of your wedding.
       type: date
       options: []
       required: true
     - id: 6
       name: wedding_time
       label: Wedding Time
-      hint: null
+      hint: Enter the time your ceremony or reception starts.
       type: time
       options: []
       required: true
     - id: 7
       name: wedding_location
       label: Wedding Location
-      hint: null
+      hint: Enter the venue name and city, and note if it is indoor or outdoor.
       type: text
       options: []
       required: true
     - id: 8
       name: wedding_guests
       label: Number of Guests
-      hint: null
-      type: text
+      hint: Enter the expected number of guests.
+      type: number
       options: []
       required: true
     - id: 9
       name: wedding_color_scheme
       label: Wedding Color Scheme
-      hint: null
+      hint: Select the palette you are leaning toward for your flowers.
       type: select_one
       options:
       - Neutral
@@ -87,41 +87,42 @@ inputSchema:
       required: false
     - id: 10
       name: wedding_decorations
-      label: Wedding Decorations
-      hint: null
+      label: Decor Elements Wanted
+      hint: Select the floral and decor elements you want us to include.
       type: select_multiple
       options:
-      - Flowers
+      - Bouquets
+      - Centerpieces
+      - Ceremony Arch
       - Candles
-      - Lights
-      - Music
-      - Food
+      - Lighting
+      - Foliage and Greenery
       required: false
     - id: 11
       name: client_name
       label: Client Name
-      hint: Enter Client name
+      hint: Enter the name of the person we should plan with.
       type: text
       options: []
       required: true
     - id: 12
       name: client_email
       label: Client Email
-      hint: Enter Client Email
+      hint: Enter the email address where we can send your quote and updates.
       type: email
       options: []
       required: true
     - id: 13
       name: client_phone
       label: Client Phone
-      hint: Enter Client Phone number
+      hint: Enter the phone number we can reach you at on the day.
       type: text
       options: []
       required: true
     - id: 14
       name: notes
-      label: Notes
-      hint: Add any additional notes about client
+      label: Additional Notes
+      hint: Add anything else you want us to know, such as allergies, vendor contacts, or delivery details.
       type: text
       options: []
       required: false

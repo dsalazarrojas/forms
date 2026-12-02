@@ -1,59 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: hip_hop_festival_registration_form
+    title: Hip Hop Festival Attendee Registration
     pages:
     - id: 1
       name: attendee_info
-      label: Attendee Info
-      hint: null
+      label: Full Name
+      hint: The name on your ID - bring it with your ticket at the gate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: personal_info
-      label: Personal Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: area_of_interest
-      label: Area of Interest
-      hint: null
-      type: select_multiple
+      name: attendee_name
+      label: Ticket Pass
+      hint: Choose the pass you registered for so we can match your entry wristband.
+      type: select_one
       options:
-      - hip hop
-      - music
-      - dance
-      - art
-      - food
-      required: false
-    - id: 4
-      name: rating
-      label: Rating
-      hint: null
+      - Single-Day Pass
+      - Weekend Pass
+      - VIP Experience
+      required: true
+    - id: 3
+      name: party_size
+      label: Party Size
+      hint: How many people are arriving together, including you - helps us plan gate lanes and seating.
       type: number
       options: []
       required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+    - id: 4
+      name: area_of_interest
+      label: What Are You Most Excited About?
+      hint: Select all that apply - we use this to schedule extra sets and staff where the crowd is.
+      type: select_multiple
+      options:
+      - Headline music performances
+      - Dance battles and cyphers
+      - Graffiti and art installations
+      - Food vendors
+      - Workshops and panels
       required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
+    - id: 5
+      name: personal_info
+      label: Accessibility and Dietary Needs
+      hint: Mobility access, captioning, allergies, or anything else we should prepare for. Leave blank if none.
       type: text
       options: []
       required: false
+    - id: 6
+      name: email
+      label: Email Address
+      hint: Where we send your entry QR code, set times, and any lineup changes.
+      type: email
+      options: []
+      required: true
     - id: 7
-      name: attendee_name
-      label: Attendee Name
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional - used only for urgent day-of messages like weather delays.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: age_confirmation
+      label: Age Check
+      hint: Some areas of the grounds are restricted by age - tell us which applies to you.
+      type: select_one
+      options:
+      - I am 18 or older
+      - I am under 18
+      required: true
+    - id: 9
+      name: guardian_name
+      label: Guardian Name (if under 18)
+      hint: Only for attendees under 18 - the parent or guardian who signed your permission form.
       type: text
       options: []
       required: false

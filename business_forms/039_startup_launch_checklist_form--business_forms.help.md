@@ -1,36 +1,32 @@
-# startup_launch_checklist_form - Help Guide
+# Startup Launch Checklist Form
 
 ## Purpose
-The startup launch checklist form is designed to track the progress of a business launch, allowing business managers or owners to monitor and document important milestones, dates, and tasks.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This checklist helps founders and launch leads track readiness for a startup's public launch. It captures the startup identity and target date, then walks through legal, product, marketing, and operational milestones so the team can confirm what is complete and surface the biggest remaining risk before committing to a launch date.
 
-1. Fill out each section according to the instructions provided.
-2. Ensure that you provide accurate and up-to-date information.
-3. Review each section carefully before submitting the form.
+## How to Complete
 
-## Field-by-Field Explanation
+1. Enter the startup name, lead contact, email, and the target launch date at the top of the form.
+2. Work through each readiness group — Legal, Product, Marketing, and Finance — checking every item that is genuinely finished.
+3. Describe the biggest open risk or blocker, then sign and date the form to record who verified the checklist and when.
 
-* **Business Form** (`business_form_page`): This is the title of the form, which should be entered accordingly.
-* **Business Launch Checklist** (`business_launch_checklist_page`): This field is a text field where you can provide a brief description of the business launch process.
-* **Business Launch Checklist Items** (`business_launch_checklist_page_items`): Select all the items that apply to your business launch from the provided options.
-* **Reported Date** (`business_launch_checklist_page_due_reported_date`): Enter the date when the business launch was reported.
-* **Business Launch Reported Date** (`business_launch_reported_date`): Enter the date when the business launch was reported (this is redundant with the previous field, but provides another option).
-* **Launch Date** (`business_launch_launch_date`): Enter the launch date of the business.
-* **Checklist Items** (`business_launch_checklist_page_items_description`): This field is used to describe the checklist items. Enter your answer according to the field label.
-* **Due Date** (`business_launch_checklist_page_due_dateistency`): This field is intended to track the due date of the business launch. However, its purpose is unclear and seems to be a duplicate of another field.
-* **Business Launch Checklist Page Launch Dateistency** (`business_launch_launch_dateistency`): This field is intended to track the launch date of the business. However, it seems to be a duplicate of another field.
-* **Business Launch Checklist Page Items Launch Dateistency** (`business_launch_checklist_page_items_launch_dateistency`): This field is intended to track the launch date of the business launch items. However, its purpose is unclear and seems to be a duplicate of another field.
-* **Business Launch Checklist Page Items Launch Date** (`business_launch_checklist_page_items_launch_date`): Enter the launch date of the business launch items.
-* **Launch** (`business_launch_checklist_page_launch`): This field is intended to track the launch date and time of the business. However, its purpose is unclear.
-* **Business Launch Checklist Page Launch Date** (`business_launch_checklist_page_launch_date`): Enter the launch date of the business.
-* **Business Launch Checklist Page Launch Date 2** (`business_launch_checklist_page_launch_date_2`): Enter another launch date of the business.
-* **Business Launch Checklist Page Items Launch 2** (`business_launch_checklist_page_items_launch_2`): Select "Yes" or "No" for this option (its purpose is unclear).
-* **Items** (`business_launch_checklist_page_items_2`): Select "Yes" or "No" for this option (its purpose is unclear).
-* **Launch Date and Time** (`business_launch_checklist_page_launch_date_time`): Enter the launch date and time of the business.
-* **Business Launch Checklist Page Launch Date Time 2** (`business_launch_checklist_page_launch_date_time_2`): Enter another launch date and time of the business.
-* **Business Launch Checklist Page Launch Date 2** (`business_launch_checklist_page_launch_date_2`): Enter the launch date of the business.
-* **Items** (`business_launch_checklist_page_items_2`): Select "Yes" or "No" for this option (its purpose is unclear).
+## Field Guide
 
-Note that some fields are redundant or have unclear purposes. Users are advised to review the form carefully and only provide information that is necessary and makes sense for their business launch process.
+- **Startup Name / Founder or Lead Contact / Contact Email** — Identifies the venture and the person accountable for the launch.
+- **Target Launch Date** — The planned public date; keep this realistic and update the form if it shifts.
+- **Business Structure** — Registered entity type; choose "Not Yet Registered" if formation is still in progress.
+- **Legal and Registration** — Multi-select for registration, tax ID, permits, and founders agreement. Check only completed items.
+- **Product Readiness** — MVP, testing, pricing, and support readiness.
+- **Marketing Readiness** — Website, brand assets, announcements, and social channels.
+- **Finance and Operations** — Banking, accounting, payments, and insurance.
+- **Biggest Open Risk** — Free text for the top blocker; be specific so the team can assign an owner.
+- **Launch Owner Confirmation / Confirmation Date** — Typed name and date certifying the checklist was reviewed.
+
+## Before Publishing
+
+Map each checklist item to an owner and a due date in your project tracker — this form is a snapshot confirmation, not a substitute for task management or legal advice. Verify that the legal and tax items match the requirements of your jurisdiction before launch; the options listed here are general and may not cover local licensing. Require a separate sign-off from finance and legal before announcing a public date, and store completed checklists with restricted access since they may reference sensitive formation and financial details.
+
+## Tips
+
+- Complete this form one to two weeks before the target date so there is time to close gaps.
+- If fewer than half the items in any readiness group are checked, consider moving the launch date rather than submitting a partially ready checklist.

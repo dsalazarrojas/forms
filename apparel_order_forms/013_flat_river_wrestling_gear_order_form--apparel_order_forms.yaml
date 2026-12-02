@@ -1,54 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: flat_river_wrestling_gear_order_form
+    title: Flat River Wrestling Gear Order Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Your full name for order contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: wrestler_name
+      label: Wrestler Name
+      hint: Athlete name as it should appear on roster or gear
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: For order confirmation and pickup notification
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Best number for questions about your order
       type: text
       options: []
       required: false
     - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: gear_item
+      label: Gear Item
+      hint: Choose the item you are ordering
+      type: select_one
+      options:
+      - Team Singlet
+      - Warm-Up Jacket
+      - Warm-Up Pants
+      - Practice Shorts
+      - T-Shirt — Black
+      - Hoodie — Gray
+      - Headgear
+      - Gear Package — Singlet + Shorts
+      required: true
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: size
+      label: Size
+      hint: See size chart below before selecting
+      type: select_one
+      options:
+      - Youth Small
+      - Youth Medium
+      - Youth Large
+      - Adult Small
+      - Adult Medium
+      - Adult Large
+      - Adult XL
+      - Adult 2XL
+      required: true
+    - id: 7
+      name: quantity
+      label: Quantity
+      hint: Number of this item, e.g. 1
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: custom_name
+      label: Name on Gear
+      hint: Optional — leave blank if no personalization, e.g. SMITH
+      type: text
       options: []
       required: false
-    - id: 7
-      name: product_name
-      label: Product Name
-      hint: null
+    - id: 9
+      name: payment_method
+      label: Payment Method
+      hint: How you will pay for this order
+      type: select_one
+      options:
+      - Pay at Pickup — Cash or Check
+      - Venmo
+      - PayPal
+      - Team Store Credit
+      required: true
+    - id: 10
+      name: pickup_option
+      label: Delivery or Pickup
+      hint: How you would like to receive your gear
+      type: select_one
+      options:
+      - Pickup at Practice
+      - Pickup at Team Store
+      - Ship to Home — Add Shipping Fee
+      required: true
+    - id: 11
+      name: shipping_address
+      label: Shipping Address
+      hint: Only if you chose Ship to Home — street, city, state, zip
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: comments
+      label: Additional Notes
+      hint: Sizing questions, teammate bundle, or other details
       type: text
       options: []
       required: false

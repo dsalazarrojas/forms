@@ -1,46 +1,28 @@
-# project_documentation_consent_form - Help Guide
+# Project Documentation Consent Form
+
 ## Purpose
-This form is designed to gather participant information and obtain their consent for various aspects of a project, including photography, recording, and sharing of project materials.
+This form records what a project participant agrees to before photos, video, or project materials are documented and shared. It is completed by each person involved in a project — volunteers, staff, contractors, or students — at the start of the work. It captures which media types are permitted, which uses (educational, research, or promotional) are authorized, and leaves everything unticked as a clear decline.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide your participant information on the "Participant Information" page.
-2. Choose the type of consent you are willing to give.
-3. Indicate whether you are willing to be photographed or recorded.
-4. Decide whether you are willing to grant permission for your project materials to be shared.
-5. If you have chosen to grant permission for sharing, specify the purpose for which the materials will be used (educational, research, or promotional).
+1. Enter your name and your role on the project.
+2. Choose the **Documentation Type** that matches how the project will be used.
+3. Under the photo, video, and materials sections, tick only what you genuinely allow — leaving a section blank means "no."
+4. Tick the specific educational, research, or promotional channels you approve for anything you did allow.
+5. Speak to the project lead if you want to allow something not listed; do not tick a close-enough option.
 
 ## Field-by-Field Explanation
 
-* **Participant Information** (1): Provide your participant information, which will help us identify and contact you if needed.
-* **What type of consent will be obtained?** (2): Select one of the following options:
-	+ Educational: For educational purposes, such as using images or videos for teaching or presentations.
-	+ Research: For research purposes, such as studying or analyzing data.
-	+ Promotional: For promotional purposes, such as using images or videos for marketing or advertising.
-* **Will you be photographed?** (3): Select all that apply:
-	+ True: You are willing to be photographed.
-	+ False: You do not want to be photographed.
-* **Will you be recorded?** (4): Select all that apply:
-	+ True: You are willing to be recorded.
-	+ False: You do not want to be recorded.
-* **Will you grant permission for your project materials to be shared?** (5): Select all that apply:
-	+ True: You grant permission for your project materials to be shared.
-	+ False: You do not grant permission for your project materials to be shared.
-* **For educational purposes, what will the materials be used for?** (6): Select all that apply:
-	+ Teaching: For teaching purposes, such as using images or videos for educational instruction.
-	+ Research: For research purposes, such as studying or analyzing data.
-	+ Project presentation: For presenting projects or results.
-* **For research purposes, what will the materials be used for?** (7): Select all that apply:
-	+ Study: For conducting studies or experiments.
-	+ Analysis: For data analysis.
-	+ Presentation: For presenting research findings.
-* **For promotional purposes, what will the materials be used for?** (8): Select all that apply:
-	+ Social media: For promoting on social media platforms.
-	+ Website: For publishing on a website.
-	+ Print materials: For printing promotional materials, such as posters or flyers.
+* **Your Name and Role** (text, required): Identifies whose consent this record captures.
+* **Documentation Type** (select one, optional): Whether the documentation is intended for teaching, research, or promotion.
+* **Photo Documentation You Allow** (select multiple, optional): The specific photography you permit, from work-only shots to individual portraits.
+* **Video Recording You Allow** (select multiple, optional): Whether you may appear in background footage, interviews, testimonials, or livestreams.
+* **Project Materials You Allow Shared** (select multiple, optional): Which of your contributions — writing, designs, data, screenshots — may be distributed.
+* **Educational Uses Permitted** (select multiple, optional): Where allowed materials may appear in teaching contexts.
+* **Research Uses Permitted** (select multiple, optional): How allowed materials may be used in studies, reporting, or archives.
+* **Promotional Uses Permitted** (select multiple, optional): Which marketing channels may use the allowed materials.
 
-## Tips
-* Make sure to fill out all required fields and select all applicable options for each field.
-* Double-check your selections before submitting the form.
-* If you have any questions or concerns, please contact us at [contact email].
+## Before Publishing
+- State plainly that granting permission does not transfer copyright or ownership of anyone's materials — sharing rights only.
+- Explain whether consent can be withdrawn after publication and be honest that already-printed or already-posted items cannot always be recalled.
+- If participants may be minors, a parent or guardian must complete this form; plan a separate guardian signature step.
+- Keep completed forms with the project file so future editors can check exactly what each person approved before publishing their image or work.

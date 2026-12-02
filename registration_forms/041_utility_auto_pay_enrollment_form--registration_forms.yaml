@@ -1,187 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: Utility Auto Pay Enrollment Form
+    title: Utility Auto-Pay Enrollment Form
     pages:
     - id: 1
-      name: customer_name
-      label: Customer Name
-      hint: null
+      name: account_holder_name
+      label: Account Holder Name
+      hint: Enter the name exactly as it appears on the utility bill
       type: text
       options: []
       required: true
     - id: 2
-      name: address
-      label: Address
-      hint: null
+      name: service_address
+      label: Service Address
+      hint: Address where utility service is provided
       type: text
       options: []
       required: true
     - id: 3
       name: city
       label: City
-      hint: null
+      hint: City for the service address
       type: text
       options: []
       required: true
     - id: 4
       name: state
       label: State
-      hint: null
+      hint: State for the service address
       type: text
       options: []
       required: true
     - id: 5
       name: zip
-      label: Zip
-      hint: null
+      label: ZIP Code
+      hint: Postal code for the service address
       type: text
       options: []
       required: true
     - id: 6
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
+      name: utility_account_number
+      label: Utility Account Number
+      hint: Found on your bill, for example 1234567890
+      type: text
       options: []
       required: true
     - id: 7
-      name: authorization
-      label: Authorization
-      hint: null
+      name: customer_phone
+      label: Phone Number
+      hint: Best number for payment notifications
       type: text
       options: []
       required: true
     - id: 8
-      name: customer_phone
-      label: Customer Phone
-      hint: null
-      type: text
+      name: customer_email
+      label: Email Address
+      hint: Email for auto-pay confirmations and receipts
+      type: email
       options: []
       required: true
     - id: 9
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
+      name: service_provider
+      label: Utility Provider
+      hint: Select the provider for this account
+      type: select_one
+      options:
+      - Electric
+      - Gas
+      - Water
+      - Trash and Recycling
+      - Internet or Telecom
+      - Other
       required: true
     - id: 10
-      name: service_provider
-      label: Service Provider
-      hint: null
-      type: text
-      options: []
+      name: payment_method
+      label: Payment Method
+      hint: Where auto-pay should be charged
+      type: select_one
+      options:
+      - Bank Account (ACH)
+      - Debit Card
+      - Credit Card
       required: true
     - id: 11
-      name: service_provider_address
-      label: Service Provider Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: start_date
-      label: Start Date
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 13
-      name: end_date
-      label: End Date
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 14
-      name: frequency
-      label: Frequency
-      hint: null
-      type: select_multiple
+      name: payment_frequency
+      label: Payment Frequency
+      hint: How often auto-pay should run
+      type: select_one
       options:
       - Monthly
       - Quarterly
-      - Semi-Annually
       required: true
-    - id: 15
-      name: service_provider_name
-      label: Service Provider Name
-      hint: null
-      type: text
+    - id: 12
+      name: auto_pay_start_date
+      label: Auto-Pay Start Date
+      hint: First billing cycle to enroll in auto-pay
+      type: date
       options: []
       required: true
-    - id: 16
-      name: service_provider_phone
-      label: Service Provider Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: service_provider_email
-      label: Service Provider Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 18
-      name: service_provider_tax_id
-      label: Service Provider Tax ID
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: service_provider_address
-      label: Service Provider Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: bank_transfer_fee
-      label: Bank Transfer Fee
-      hint: null
+    - id: 13
+      name: bank_transfer_fee_ack
+      label: Fee Acknowledgement
+      hint: Confirm you understand any bank or card fees that may apply
       type: select_one
       options:
-      - No Fee
-      - $2.00 per transfer
-      - $5.00 per transfer
-      - $10.00 per transfer
+      - I understand and agree
+      - I have questions
       required: true
-    - id: 21
-      name: payment_start_date
-      label: Payment Start Date
-      hint: null
-      type: date
+    - id: 14
+      name: authorization
+      label: Authorization Signature
+      hint: Type your full name to authorize automatic payments from the selected method
+      type: text
       options: []
       required: true
-    - id: 22
-      name: service_start_date
-      label: Service Start Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 23
-      name: payment_end_date
-      label: Payment End Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 24
-      name: service_end_date
-      label: Service End Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 25
-      name: terms_and_conditions
+    - id: 15
+      name: terms_acknowledged
       label: Terms and Conditions
-      hint: null
-      type: note
-      options: []
+      hint: Confirm you have read the auto-pay terms, cancellation, and notification policy
+      type: select_one
+      options:
+      - I have read and agree to the terms
+      - I do not agree
       required: true

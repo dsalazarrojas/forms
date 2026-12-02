@@ -4,192 +4,109 @@ inputSchema:
     title: Sports Fundraiser Guessing Form
     pages:
     - id: 1
-      name: first_guess
-      label: first_game
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: entry_dollar_amount
-      label: entry_dollar_amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 3
-      name: entry_dollar_amount_other
-      label: entry_dollar_amount_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: second_guess
-      label: second_game
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: entry_dollar_amount_other_2
-      label: entry_dollar_amount_other_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: third_guess
-      label: third_game
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 7
-      name: entry_donation
-      label: entry_donation
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: entry_donation_other
-      label: entry_donation_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: team_guess_1
-      label: team_guess_1
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 10
-      name: team_guess_2
-      label: team_guess_2
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 11
-      name: entry_tips
-      label: entry_tips
-      hint: null
+      name: sports_fundraiser_intro
+      label: Make your picks for this week's games and support the fundraiser. Have your contact details and donation amount ready before you begin.
+      hint: This is an informational introduction. No response is needed here.
       type: note
       options: []
       required: false
-    - id: 12
-      name: entry_tips_other
-      label: entry_tips_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
+    - id: 2
       name: entry_name
-      label: entry_name
-      hint: null
+      label: Your Name
+      hint: Your full name so we can notify you if your picks win.
       type: text
       options: []
       required: true
-    - id: 14
+    - id: 3
       name: entry_email
-      label: entry_email
-      hint: null
+      label: Your Email
+      hint: Where we will send a confirmation of your entry and any winner updates.
       type: email
       options: []
       required: true
-    - id: 15
+    - id: 4
       name: entry_phone
-      label: entry_phone
-      hint: null
+      label: Your Phone
+      hint: A phone number in case the organizers need to reach you.
       type: text
       options: []
       required: true
-    - id: 16
-      name: entry_comments
-      label: entry_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: entry_tips
-      label: entry_tips
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: team_guess_3
-      label: team_guess_3
-      hint: null
+    - id: 5
+      name: game_1_team
+      label: Game 1 Winner
+      hint: Pick the team you expect to win the first game.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - Home Team
+      - Away Team
+      - Draw
+      required: true
+    - id: 6
+      name: game_1_score
+      label: Game 1 Score Prediction
+      hint: Your predicted total score for Game 1, if the format asks for one.
+      type: number
+      options: []
       required: false
-    - id: 19
-      name: team_guess_4
-      label: team_guess_4
-      hint: null
+    - id: 7
+      name: game_2_team
+      label: Game 2 Winner
+      hint: Pick the team you expect to win the second game.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - Home Team
+      - Away Team
+      - Draw
+      required: true
+    - id: 8
+      name: game_2_score
+      label: Game 2 Score Prediction
+      hint: Your predicted total score for Game 2, if the format asks for one.
+      type: number
+      options: []
       required: false
-    - id: 20
-      name: entry_dollar_amount
-      label: entry_dollar_amount
-      hint: null
+    - id: 9
+      name: game_3_team
+      label: Game 3 Winner
+      hint: Pick the team you expect to win the third game.
+      type: select_one
+      options:
+      - Home Team
+      - Away Team
+      - Draw
+      required: true
+    - id: 10
+      name: game_3_score
+      label: Game 3 Score Prediction
+      hint: Your predicted total score for Game 3, if the format asks for one.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: tiebreaker_score
+      label: Tiebreaker — Total Points
+      hint: Guess the total points scored across all games, to break ties between correct picks.
+      type: number
+      options: []
+      required: false
+    - id: 12
+      name: entry_donation
+      label: Entry Donation ($)
+      hint: The donation amount that enters you in the fundraiser. Check the fundraiser rules for the minimum amount.
       type: number
       options: []
       required: true
-    - id: 21
-      name: entry_donor
-      label: entry_donor
-      hint: null
+    - id: 13
+      name: donation_dedication
+      label: Donation Dedication
+      hint: Optional. Tell us who the donation is in honor of.
       type: text
       options: []
       required: false
-    - id: 22
-      name: team_guess_5
-      label: team_guess_5
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 23
+    - id: 14
       name: entry_comments
-      label: entry_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: entry_dollar_report
-      label: entry_dollar.report
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: entry_comments_2
-      label: entry_comments_2
-      hint: null
+      label: Comments
+      hint: Anything else you would like the organizers to know.
       type: text
       options: []
       required: false

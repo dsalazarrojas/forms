@@ -1,68 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: web_development_client_intake_form
+    title: Web Development Client Intake Form
     pages:
     - id: 1
-      name: client_details
-      label: ClientDetails
-      hint: null
+      name: client_company_name
+      label: Client or Company Name
+      hint: Enter your company or organization name, or your full name if you are an individual.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: contactInfo
-      hint: null
+      name: primary_contact_name
+      label: Primary Contact Name
+      hint: Enter the full name of the person we should contact about this project.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: project_requirements
-      label: projectRequirements
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter the best email for proposals and project updates. We will use this to contact you.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: client_relationships
-      label: clientRelationships
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number with country code if outside the US, e.g., +1 555-010-0000. Optional but helps for urgent questions.
       type: text
       options: []
       required: false
     - id: 5
-      name: technical_requirements
-      label: technicalRequirements
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: services_needed
+      label: Services Needed
+      hint: Select all services you are considering for this project.
+      type: select_multiple
+      options:
+      - Website Design
+      - Website Development
+      - E-Commerce Setup
+      - Website Redesign
+      - Hosting and Maintenance
+      - SEO and Content Support
+      required: true
     - id: 6
-      name: services
-      label: services
-      hint: null
+      name: project_goals
+      label: Project Goals and Description
+      hint: Describe what the site should do, who it is for, and include 2-3 example sites you like and why.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: additional_comments
-      label: additionalComments
-      hint: null
+      name: existing_website_url
+      label: Existing Website URL
+      hint: Paste your current website address or reference URLs, if any. Leave blank for a brand-new site.
       type: text
       options: []
       required: false
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: technical_requirements
+      label: Technical Requirements
+      hint: List any must-have platform, integrations, or constraints, e.g., WordPress, Shopify, payment gateway, accessibility needs.
+      type: text
       options: []
       required: false
     - id: 9
-      name: phone
-      label: phone
-      hint: null
+      name: target_launch_date
+      label: Target Launch Date
+      hint: When do you hope to launch? Choose your best estimate; you can note flexibility in Additional Notes.
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Share budget range, decision makers, or any other constraints we should know before scoping the proposal.
       type: text
       options: []
       required: false

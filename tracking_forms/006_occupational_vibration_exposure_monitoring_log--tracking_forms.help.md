@@ -1,54 +1,43 @@
 # Occupational Vibration Exposure Monitoring Log - Help Guide
 ## Purpose
-The purpose of this form is to track and document occupational vibration exposure monitoring logs for employees who are exposed to vibrations during their work hours. Accurate reporting of vibration exposure can help prevent health issues associated with prolonged exposure.
+This log records measured vibration exposure for employees who regularly use vibrating tools or equipment. It is filled out by trained assessors, supervisors, or the employees themselves during a monitoring session. It collects worker and job details, the tool and task involved, exposure time, measured vibration readings, and any controls or follow-up needed. Completed logs support workplace health and safety reviews of hand-arm and whole-body vibration risk.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Determine if the employee was exposed to vibrations during their work hours (`Employee` field).
-2. Provide an accurate account of the job details, including the type of equipment used and any other relevant information (`Job Details` field).
-3. Enter the frequency and duration of the vibration exposure (`Frequency`, `Duration` fields).
-4. Record the peak levels of vibration exposure (`Peak` field).
-5. Note the axis of vibration exposure (`Axis` field).
-6. Record the range of vibration frequencies (`Frequency Range` field).
-7. Enter the range of acceleration experienced by the employee (`Acceleration Range` field).
-8. Note the range of peak levels (`Peak Range` field).
-9. List any prophets or supervisors involved in monitoring the vibration exposure (`Prophets`, `Supervisors` fields).
-10. Add any additional notes about the exposure (`Notes` field).
-11. Select the date and time of the exposure (`Date`, `Time` fields).
-12. Assign a unique ID to the form (`Form ID` field).
-13. Select the user who filled out the form (`User` field).
-14. Select the tool used to monitor the vibration exposure (`Assigned Tool` field).
-15. Choose a category for the form (`Category` field).
-16. Enter the title of the form (`Title` field).
-17. Provide a description of the form (`Description` field).
-18. Enter any other IDs related to the form (`Form IDs` field).
-19. List any additional prophets involved in the monitoring process (`Prophets` field).
-20. List any supervisors involved in the monitoring process (`Supervisors` field).
+1. Enter the employee's name and job title, plus their ID if your workplace uses one.
+2. Select the date (and time, if needed) the measurement was taken.
+3. Name the tool or equipment that produced the vibration and the task being performed.
+4. Record how long the employee was exposed and any vibration readings (magnitude, axis, peak, frequency range).
+5. Add the assessor's name and whether personal protective equipment was used.
+6. Note any control measures already in place and select whether follow-up is required.
+7. Add any final observations in the Notes field.
 
 ## Field-by-Field Explanation
+* **Employee Name**: Full name of the person whose exposure is being monitored.
+* **Employee ID**: Badge or payroll number, if your organisation uses one.
+* **Job Title**: The employee's role in the task being monitored.
+* **Department**: The team or department they belong to.
+* **Date of Monitoring**: The day the reading was taken.
+* **Time of Monitoring**: The time of day the measurement was taken.
+* **Tool or Equipment**: The vibrating tool or machine involved.
+* **Tool Make and Model**: Make and model of the tool, useful for tracing readings to a machine.
+* **Work Activity**: The specific task performed during exposure.
+* **Exposure Duration**: How long the employee was exposed, in hours and minutes.
+* **Vibration Magnitude**: The measured vibration value in m/s², if a reading was taken.
+* **Dominant Axis**: The axis (X, Y, or Z) with the highest level, for triaxial readings.
+* **Peak Acceleration**: The peak value recorded during the session, if available.
+* **Frequency Range**: The frequency range of the measurement, if the instrument reports it.
+* **Measuring Instrument**: Make and model of the vibration meter used.
+* **Assessor Name**: The person who carried out the monitoring.
+* **Personal Protective Equipment**: Whether anti-vibration gloves or other PPE was worn.
+* **Daily Exposure Points**: The daily exposure points for the task, if your workplace calculates them.
+* **Control Measures in Place**: Controls such as job rotation, rest breaks, or tool maintenance.
+* **Follow-Up Required**: Whether a re-check, higher-level assessment, or supervisor review is needed.
+* **Notes**: Any additional observations.
 
-* **Employee** (`1`): Check if the employee was exposed to vibrations during their work hours.
-* **Job Details** (`2`): Provide an accurate account of the job details, including the type of equipment used and any other relevant information.
-* **Frequency** (`3`): Enter the frequency of the vibration exposure.
-* **Duration** (`4`): Record the duration of the vibration exposure.
-* **Peak** (`5`): Record the peak levels of vibration exposure.
-* **Axis** (`6`): Note the axis of vibration exposure.
-* **Frequency Range** (`7`): Record the range of vibration frequencies.
-* **Acceleration Range** (`8`): Enter the range of acceleration experienced by the employee.
-* **Peak Range** (`9`): Note the range of peak levels.
-* **Prophets** (`10`): List any prophets involved in monitoring the vibration exposure.
-* **Supervisors** (`11`): List any supervisors involved in the monitoring process.
-* **Notes** (`12`): Add any additional notes about the exposure.
-* **Date** (`13`): Select the date of the exposure.
-* **Time** (`14`): Select the time of the exposure.
-* **Form ID** (`15`): Assign a unique ID to the form.
-* **User** (`16`): Select the user who filled out the form.
-* **Assigned Tool** (`17`): Select the tool used to monitor the vibration exposure.
-* **Output File** (`18`): Enter the output file.
-* **Category** (`19`): Choose a category for the form.
-* **Title** (`20`): Enter the title of the form.
-* **Description** (`21`): Provide a description of the form.
-* **Form IDs** (`22`): Enter any other IDs related to the form.
-* **Prophets** (`23`): List any additional prophets involved in the monitoring process.
-* **Supervisors** (`24`): List any supervisors involved in the monitoring process.
+## Before Publishing
+Before you publish or share this log:
+- Decide who is allowed to record or edit readings; measurements that may be used in an enforcement or legal process should only be changeable by authorised, trained assessors.
+- Confirm the measurement units (m/s²) and that everyone who fills the form reads them the same way.
+- Keep this log consistent with your organisation's own vibration risk assessment, which should already identify the tools and tasks that need monitoring.
+- Remember that a single magnitude reading on its own does not determine compliance with exposure limits; treat the log as supporting evidence, not proof of compliance.
+- Set a retention period for completed logs that matches your organisation's record-keeping policy.

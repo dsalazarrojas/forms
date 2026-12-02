@@ -1,43 +1,44 @@
 inputSchema:
   type: object
   properties:
-    title: wildfire_incident_form
+    title: Wildfire Incident Report
     pages:
     - id: 1
       name: incident_type
-      label: Incident Type
-      hint: null
+      label: Incident category
+      hint: Most reports are active wildfires; choose post-fire flooding if that is the main hazard now.
       type: select_one
       options:
-      - Fire
-      - Flood
+      - Active wildfire
+      - Post-fire flood or debris flow
+      - Smoke investigation
       - Other
-      required: false
+      required: true
     - id: 2
       name: location
-      label: Location
-      hint: null
+      label: Fire location
+      hint: Give landmarks, road names, or coordinates, such as '2 mi east of Miller Rd trailhead'.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: start_time
-      label: Start Time
-      hint: null
+      label: Date first detected
+      hint: The day the fire was first seen or reported. Leave blank if unknown.
       type: date
       options: []
       required: false
     - id: 4
       name: end_time
-      label: End Time
-      hint: null
+      label: Date contained or controlled
+      hint: Fill in once the incident reaches contained or controlled status. Leave blank while active.
       type: date
       options: []
       required: false
     - id: 5
       name: fire_size
-      label: Fire Size
-      hint: null
+      label: Estimated fire size
+      hint: Choose Small (under 1 acre), Medium (1-10 acres), or Large (over 10 acres) based on your best estimate.
       type: select_one
       options:
       - Small
@@ -46,47 +47,54 @@ inputSchema:
       required: false
     - id: 6
       name: fire_spread
-      label: Fire Spread
-      hint: null
+      label: Spread behavior
+      hint: Select every behavior you can see right now.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - Fire is actively spreading
+      - Fire appears contained
+      - Spotting ahead of the main fire
+      - Spread direction is shifting
       required: false
     - id: 7
       name: wind_direction
-      label: Wind Direction
-      hint: null
+      label: Wind direction
+      hint: Direction the wind is blowing FROM at the fire location.
       type: select_one
       options:
       - North
-      - South
+      - Northeast
       - East
+      - Southeast
+      - South
+      - Southwest
       - West
+      - Northwest
+      - Variable or calm
       required: false
     - id: 8
       name: wind_speed
-      label: Wind Speed
-      hint: null
+      label: Wind speed estimate
+      hint: Your best estimate in miles per hour, even if rough.
       type: number
       options: []
       required: false
     - id: 9
       name: fire_fuel
-      label: Fire Fuel
-      hint: null
+      label: Fuel carrying the fire
+      hint: Select every fuel type involved, including any structures threatened or burning.
       type: select_multiple
       options:
-      - Trees
+      - Trees and canopy
       - Grass
-      - Brush
-      - Other
+      - Brush and shrubs
       - Structures
+      - Other
       required: false
     - id: 10
       name: fire_type
-      label: Fire Type
-      hint: null
+      label: Fire origin type
+      hint: Choose whether this is a wildfire or an escaped or planned prescribed burn.
       type: select_one
       options:
       - Wildfire
@@ -95,69 +103,70 @@ inputSchema:
       required: true
     - id: 11
       name: incident_reporter
-      label: Incident Reporter
-      hint: null
+      label: Reported by
+      hint: Your full name as the person filing this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: contact_info
-      label: Contact Information
-      hint: null
+      label: Callback contact
+      hint: Phone number or radio call sign where dispatch can reach you in the next few hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
       name: notes
-      label: Notes
-      hint: null
+      label: Situation description
+      hint: Describe what is burning, fire behavior, smoke column, and any evacuations under way.
       type: text
       options: []
       required: false
     - id: 14
       name: photos
-      label: Photos
-      hint: null
+      label: Photo coverage
+      hint: Select what your attached photos show so reviewers know what to look for.
       type: select_multiple
       options:
-      - Image1
-      - Image2
-      - Image3
-      - Image4
-      required: true
+      - Smoke column
+      - Flame front
+      - Structures or property at risk
+      - Access routes and roads
+      - Aerial overview
+      required: false
     - id: 15
       name: videos
-      label: Videos
-      hint: null
+      label: Video coverage
+      hint: Select what your attached video shows, if any.
       type: select_multiple
       options:
-      - Video1
-      - Video2
-      - Video3
-      - Video4
-      required: true
+      - Ground-level footage
+      - Drone or aerial footage
+      - Time-lapse of fire growth
+      - Third-party or news footage
+      required: false
     - id: 16
       name: documents
-      label: Documents
-      hint: null
+      label: Documents on file
+      hint: Mark every document you are including with this report.
       type: select_multiple
       options:
-      - Document1
-      - Document2
-      - Document3
-      - Document4
-      required: true
+      - Map or GPS track
+      - Weather forecast or observation
+      - Evacuation notice issued
+      - Incident action plan
+      required: false
     - id: 17
       name: other_info
-      label: Other Info
-      hint: null
+      label: Resources and requests
+      hint: List units on scene, road closures, and any assistance you are requesting.
       type: text
       options: []
       required: false
     - id: 18
       name: incident_status
-      label: Incident Status
-      hint: null
+      label: Current incident status
+      hint: Choose Open while the fire is uncontrolled, Held when stable, Closed when controlled, Released when handed off.
       type: select_one
       options:
       - Open
@@ -167,8 +176,8 @@ inputSchema:
       required: true
     - id: 19
       name: incident_date
-      label: Incident Date
-      hint: null
+      label: Date of this report
+      hint: The day you are submitting this report, which may differ from the detection date.
       type: date
       options: []
-      required: false
+      required: true

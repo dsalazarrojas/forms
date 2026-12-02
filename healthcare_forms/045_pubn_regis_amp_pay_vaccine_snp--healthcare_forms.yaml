@@ -1,194 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: pubn-regis-amp-pay-vaccine-snp
+    title: Vaccine Registration and Payment
     pages:
     - id: 1
-      name: first_page
-      label: first-page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: registration_info
-      label: registration-info
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Full name of the person who received the vaccination.
       type: text
       options: []
       required: true
-    - id: 3
-      name: vaccine_dose
-      label: vaccine-dose
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: payment_info
-      label: payment-info
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: payment_method
-      label: payment-method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 6
-      name: payment_date
-      label: payment-date
-      hint: null
+    - id: 2
+      name: patient_dob
+      label: Date of Birth
+      hint: The patient's date of birth.
       type: date
       options: []
       required: true
-    - id: 7
-      name: payee_name
-      label: payee-name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: payee_email
-      label: payee-email
-      hint: null
+    - id: 3
+      name: contact_email
+      label: Contact Email
+      hint: Email address used to send the vaccination and payment records.
       type: email
       options: []
       required: true
-    - id: 9
-      name: payee_phone
-      label: payee-phone
-      hint: null
+    - id: 4
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number where the patient or payer can be reached.
       type: text
       options: []
       required: true
-    - id: 10
-      name: total_amt
-      label: total-amt
-      hint: null
+    - id: 5
+      name: vaccine_name
+      label: Vaccine Received
+      hint: The name of the vaccine administered, for example Influenza or COVID-19.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: dose_number
+      label: Dose Number
+      hint: Which dose of the vaccine this record covers.
+      type: select_one
+      options:
+      - First dose
+      - Second dose
+      - Booster
+      - Other
+      required: true
+    - id: 7
+      name: vaccination_date
+      label: Vaccination Date
+      hint: The date the vaccine was administered.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: vaccination_facility
+      label: Vaccination Facility
+      hint: The clinic or site where the vaccine was given, if known.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: payment_amount
+      label: Payment Amount
+      hint: The total amount charged for this vaccination.
       type: number
       options: []
       required: true
+    - id: 10
+      name: payment_method
+      label: Payment Method
+      hint: How the payment was made.
+      type: select_one
+      options:
+      - Cash
+      - Card
+      - Bank transfer
+      - Insurance
+      - Waived
+      - Other
+      required: true
     - id: 11
-      name: payee_info
-      label: payee-info
-      hint: null
+      name: payment_date
+      label: Payment Date
+      hint: The date the payment was made.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: payee_name
+      label: Payee Name
+      hint: Name of the person or organization making the payment.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: billing_address
+      label: Billing Address
+      hint: The address associated with the payment, if required.
       type: text
       options: []
       required: false
-    - id: 12
-      name: payee_address
-      label: payee-address
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
+    - id: 14
       name: payment_status
-      label: payment-status
-      hint: null
+      label: Payment Status
+      hint: The current status of the payment.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: true
-    - id: 14
-      name: payee_status_update
-      label: payee-status-update
-      hint: null
-      type: time
-      options: []
+      - Paid
+      - Pending
+      - Partial
+      - Refunded
       required: true
     - id: 15
-      name: pubn_regis_status
-      label: pubn-regis-status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: pubn_regis_date
-      label: pubn-regis-date
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: pubn_regis_time
-      label: pubn-regis-time
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: pubn_regis_remark
-      label: pubn-regis-remark
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: pubn_regis_status_update
-      label: pubn-regis-status-update
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 20
-      name: total_count
-      label: total-count
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 21
-      name: pubn_regis_total_remark
-      label: pubn-regis-total-remark
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: pubn_regis_note
-      label: pubn-regis-note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: pubn_regis_file
-      label: pubn-regis-file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: pubn_regis_attached_file
-      label: pubn-regis-attached-file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: pubn_regis_remark
-      label: pubn-regis-remark
-      hint: null
+      name: remarks
+      label: Remarks
+      hint: Any additional notes about the vaccination or payment.
       type: text
       options: []
       required: false

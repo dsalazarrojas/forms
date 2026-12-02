@@ -1,67 +1,146 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: custom_furniture_order_intake_form
+    title: Custom Furniture Order Intake Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: customer_name
+      label: Customer Full Name
+      hint: Enter your full name as it should appear on the order.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: customer_email
+      label: Email Address
+      hint: We will send order confirmations and updates to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Phone Number
+      hint: Include country code if outside the US, e.g., +1 555-555-0100.
       type: text
       options: []
       required: false
-    - id: 2
-      name: contact_preferences
-      label: Contact Preferences
-      hint: null
+    - id: 4
+      name: contact_preference
+      label: Preferred Contact Method
+      hint: Choose how you would like us to reach you about this order.
       type: select_one
       options:
       - Phone
       - Email
+      - Either is fine
       required: true
-    - id: 3
-      name: order_details
-      label: Order Details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: custom_furniture_details
-      label: Custom Furniture Details
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 5
-      name: shipping_and_delivery
-      label: Shipping and Delivery
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: furniture_type
+      label: Furniture Type
+      hint: Select the piece you are ordering.
+      type: select_one
+      options:
+      - Dining Table
+      - Coffee Table
+      - Desk
+      - Bookcase / Shelving
+      - Cabinet / Sideboard
+      - Bed Frame
+      - Chair / Bench
+      - Other (describe below)
+      required: true
     - id: 6
-      name: payment_terms
-      label: Payment Terms
-      hint: null
+      name: dimensions
+      label: Desired Dimensions
+      hint: Enter approximate size, e.g., 72L x 36W x 30H inches.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: submission_confirmation
-      label: Submission Confirmation
-      hint: null
+      name: material_preference
+      label: Material Preference
+      hint: Choose your preferred wood or material.
+      type: select_one
+      options:
+      - Solid Walnut
+      - Solid Oak
+      - Solid Maple
+      - Reclaimed Wood
+      - Metal and Wood Combination
+      - Upholstered
+      - No Preference — Recommend an Option
+      required: false
+    - id: 8
+      name: finish_details
+      label: Finish and Color Details
+      hint: Describe stain, paint, or finish, e.g., natural oil, matte white, dark walnut.
       type: text
       options: []
       required: false
+    - id: 9
+      name: custom_details
+      label: Custom Details and Features
+      hint: List drawers, storage, hardware, edge style, or other custom requests.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: quantity
+      label: Quantity
+      hint: How many pieces are you ordering?
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: budget_range
+      label: Budget Range
+      hint: Select the range that fits your project so we can propose options accordingly.
+      type: select_one
+      options:
+      - Under $1,000
+      - $1,000 – $2,500
+      - $2,500 – $5,000
+      - $5,000 – $10,000
+      - Over $10,000
+      required: false
+    - id: 12
+      name: needed_by_date
+      label: Needed-By Date
+      hint: When do you need the piece delivered or ready for pickup?
+      type: date
+      options: []
+      required: false
+    - id: 13
+      name: delivery_method
+      label: Delivery Method
+      hint: Choose how you would like to receive the finished piece.
+      type: select_one
+      options:
+      - Shop Pickup
+      - Local Delivery
+      - White-Glove Delivery and Installation
+      - Ship via Freight
+      required: true
+    - id: 14
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the full address for delivery, or write N/A for pickup.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: reference_images
+      label: Reference Images or Sketches Link
+      hint: Paste a link to inspiration images or sketches (Drive, Dropbox, etc.), if any.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: order_agreement
+      label: Order Agreement
+      hint: I understand this intake starts a custom quote and does not constitute a final purchase until I approve the quote and terms.
+      type: select_one
+      options:
+      - I agree
+      - I need to discuss terms first
+      required: true

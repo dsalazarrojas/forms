@@ -1,33 +1,43 @@
-# tax_filing_verification_form - Help Guide
+# Tax Filing Verification Form - Help Guide
+
 ## Purpose
-The "tax_filing_verification_form" is a form used to verify and process tax filings. It collects various information related to the client and their tax filings.
+This form is used by a tax preparation office to verify and track a client's filing. The preparation or front-desk team fills it out to record the client's contact details, the tax year and filing status, where the return stands in the office workflow, and which source documents have been received. It also tracks the filing fee and any internal follow-up notes.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Provide the client's name and tax year.
-2. Check the tax return status (pending, submitted, received, or rejected).
-3. Enter the client's address.
-4. Check if you have tax return documents.
-5. Enter the client's phone number and email (if applicable).
-6. Check if you have additional documents.
-7. Enter the tax return amount and filing fee.
-8. Enter the tax submission date.
-9. Check the tax submission status (pending, submitted, received, or rejected).
+1. Enter the client's name, email, phone, and mailing address as shown on their return.
+2. Record the tax year, filing status, and current return status.
+3. Enter the submission date and expected refund amount if known.
+4. Select the documents you have received and any that are still missing, then add verification notes.
+5. Record the filing fee, confirm whether it has been paid, and add internal notes before submitting.
 
 ## Field-by-Field Explanation
-* **Client Info (1)** (`text`, optional): Enter the client's name and any relevant information related to them.
-* **Client Name (2)** (`text`, required): Enter the client's name as it appears on their tax return.
-* **Tax Year (3)** (`number`, required): Enter the tax year the client's return is for.
-* **Tax Return Status (4)** (`select_one`, optional): Select the current status of the client's tax return (pending, submitted, received, or rejected).
-* **Client Address (5)** (`text`, required): Enter the client's address as it appears on their tax return.
-* **Tax Return Documents (6)** (`select_multiple`, optional): Check if you have the necessary tax return documents.
-* **Client Phone (7)** (`text`, optional): Enter the client's phone number as it appears on their tax return.
-* **Client Email (8)** (`email`, optional): Enter the client's email as it appears on their tax return.
-* **Tax Submission Date (9)** (`date`, optional): Enter the date the client's tax return was submitted.
-* **Tax Submission Status (10)** (`select_multiple`, optional): Select the status of the client's tax submission (pending, submitted, received, or rejected).
-* **Tax Return Amount (11)** (`number`, required): Enter the amount of the client's tax return.
-* **Tax Return Filing Fee (12)** (`number`, required): Enter the fee associated with the client's tax return filing.
-* **Tax Return Documents (13)** (`select_multiple`, optional): Check if you have the necessary tax return documents.
-* **Note (14)** (`note`, optional): Enter any additional notes or comments related to the client's tax return.
-* **Additional Documents (15)** (`select_multiple`, optional): Check if you have any additional documents related to the client's tax return.
-* **Tax Return Documents (16)** (`select_multiple`, optional): Check if you have the necessary tax return documents.
+
+### Client Information
+* **Client Full Name** (`client_name`, text, required): Enter the client's name as shown on their tax return.
+* **Email Address** (`client_email`, email, required): Enter the client's email address for correspondence.
+* **Phone Number** (`client_phone`, text, optional): Enter a phone number where the client can be reached.
+* **Mailing Address** (`client_address`, text, required): Enter the client's mailing address as shown on their return.
+
+### Filing Details
+* **Tax Year** (`tax_year`, number, required): Enter the tax year this filing is for.
+* **Filing Status** (`filing_status`, select_one, required): Select the client's filing status for the year.
+* **Return Status** (`return_status`, select_one, required): Select where the return currently stands in your workflow.
+* **Submission Date** (`submission_date`, date, optional): Enter the date the return was submitted, if it has been.
+* **Expected Refund Amount** (`refund_amount`, number, optional): Enter the expected refund amount if known; leave blank if the client owes.
+
+### Document Verification
+* **Documents Received** (`documents_received`, select_multiple, required): Select all documents you have received from the client so far.
+* **Documents Still Missing** (`documents_missing`, select_multiple, optional): Select any required documents that have not been provided yet.
+* **Verification Notes** (`verification_notes`, textarea, optional): Add notes about the documents received or any discrepancies found.
+
+### Processing
+* **Filing Fee** (`filing_fee`, number, required): Enter the fee charged for preparing and filing this return.
+* **Fee Paid** (`fee_paid`, select_one, required): Has the client paid the filing fee?
+* **Internal Notes** (`internal_notes`, textarea, optional): Add notes for the preparation team; keep client-facing information out of this field.
+
+## Before publishing
+- This form tracks a filing within your office; it does not file taxes or communicate with the tax authority. Make sure your team understands that a form submission is not a substitute for the actual e-file or mail-out step.
+- Do not collect Social Security numbers or full bank details in this form; keep sensitive data out of free-text fields and follow your firm's rules for storing client tax records.
+- Keep the document checklist in line with what your office actually requires each season, and review missing-document follow-ups so returns are not submitted incomplete.
+- Make sure the return status options match your workflow, and define who updates the status once the return is submitted or rejected.
+- Verify the fee field against your published fee schedule, and follow your firm's retention rules for how long you keep completed verification forms.

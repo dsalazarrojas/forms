@@ -4,123 +4,56 @@ inputSchema:
     title: End Of Shift Report Form S&T Cover
     pages:
     - id: 1
-      name: shift_details
+      name: employee_details_header
       label: Employee Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: work_summary
-      label: Work Summary
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 3
-      name: comments
-      label: Comments
-      hint: null
+      hint: Enter the employee information for this shift report.
       type: note
       options: []
       required: false
-    - id: 4
-      name: shift_id
-      label: Shift ID
-      hint: null
-      type: number
+    - id: 2
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name as it appears in the payroll system.
+      type: text
       options: []
       required: true
-    - id: 5
+    - id: 3
       name: employee_id
       label: Employee ID
-      hint: null
+      hint: Enter your employee ID number.
       type: number
       options: []
       required: true
+    - id: 4
+      name: employee_type
+      label: Employee Type
+      hint: Select whether you are a manager, regular employee, or temporary staff.
+      type: select_one
+      options:
+      - Manager
+      - Employee
+      - Temp
+      required: true
+    - id: 5
+      name: employee_status
+      label: Employee Status
+      hint: Select your current employment status.
+      type: select_one
+      options:
+      - Active
+      - Inactive
+      required: true
     - id: 6
-      name: hours_worked
-      label: Hours Worked
-      hint: null
+      name: shift_id
+      label: Shift ID
+      hint: Enter the shift identifier from the schedule.
       type: number
       options: []
       required: true
     - id: 7
-      name: shift_start_time
-      label: Shift Start Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 8
-      name: shift_end_time
-      label: Shift End Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 9
-      name: overtime_status
-      label: Overtime Status
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: signature_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
-      name: signature_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 13
-      name: supervisor_signature
-      label: Supervisor Signature
-      hint: null
-      type: select_one
-      options:
-      - Supervisor 1
-      - Supervisor 2
-      - Supervisor 3
-      - Supervisor 4
-      - Supervisor 5
-      required: true
-    - id: 14
-      name: supervisor_name
-      label: Supervisor Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: employee_name
-      label: Employee Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
       name: shift_type
       label: Shift Type
-      hint: null
+      hint: Select the type of shift you worked.
       type: select_one
       options:
       - Regular
@@ -128,71 +61,103 @@ inputSchema:
       - Double Overtime
       - Call In
       required: true
-    - id: 17
+    - id: 8
       name: shift_start_date
       label: Shift Start Date
-      hint: null
+      hint: Enter the date your shift started.
       type: date
       options: []
       required: true
-    - id: 18
+    - id: 9
       name: shift_start_time
       label: Shift Start Time
-      hint: null
+      hint: Enter the time your shift started.
       type: time
       options: []
       required: true
-    - id: 19
+    - id: 10
       name: shift_end_date
       label: Shift End Date
-      hint: null
+      hint: Enter the date your shift ended.
       type: date
       options: []
       required: true
-    - id: 20
+    - id: 11
       name: shift_end_time
       label: Shift End Time
-      hint: null
+      hint: Enter the time your shift ended.
       type: time
       options: []
       required: true
-    - id: 21
+    - id: 12
+      name: hours_worked
+      label: Hours Worked
+      hint: Enter the total number of hours worked this shift.
+      type: number
+      options: []
+      required: true
+    - id: 13
       name: hours_break
       label: Break Hours
-      hint: null
+      hint: Enter the total break time taken during the shift in hours.
       type: number
       options: []
       required: false
-    - id: 22
+    - id: 14
       name: break_time
       label: Break Time
-      hint: null
+      hint: Enter the time of your break, or leave blank if none was taken.
       type: time
       options: []
       required: false
-    - id: 23
-      name: employee_type
-      label: Employee Type
-      hint: null
+    - id: 15
+      name: overtime_status
+      label: Overtime Status
+      hint: Select yes if any part of this shift was overtime.
       type: select_one
       options:
-      - Manager
-      - Employee
-      - Temp
+      - 'Yes'
+      - 'No'
       required: true
-    - id: 24
-      name: employee_status
-      label: Employee Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+    - id: 16
+      name: work_summary
+      label: Work Summary
+      hint: Summarize the work completed during this shift.
+      type: text
+      options: []
       required: true
-    - id: 25
+    - id: 17
       name: notes
       label: Notes
-      hint: null
+      hint: Add any additional notes about the shift, such as incidents or handover details.
       type: note
       options: []
       required: false
+    - id: 18
+      name: signature_date
+      label: Signature Date
+      hint: Enter the date this report was signed.
+      type: date
+      options: []
+      required: true
+    - id: 19
+      name: signature_time
+      label: Signature Time
+      hint: Enter the time this report was signed.
+      type: time
+      options: []
+      required: true
+    - id: 20
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Enter the name of the supervisor reviewing this report.
+      type: text
+      options: []
+      required: true
+    - id: 21
+      name: supervisor_signature
+      label: Supervisor Signature
+      hint: The supervisor types their name here to approve the report.
+      type: text
+      options: []
+      required: true

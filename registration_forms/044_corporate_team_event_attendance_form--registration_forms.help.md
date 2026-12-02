@@ -1,36 +1,35 @@
-# Corporate Team Event Attendance Form - Help Guide
+# Corporate Team Event Attendance Form — Help Guide
 ## Purpose
-The Corporate Team Event Attendance Form is designed for corporate teams to track and manage event attendance, RSVPs, and other essential details. This form helps team organizers keep track of who's attending, their preferences, and other relevant information for event planning and follow-up purposes.
+Use this form to confirm attendance at a corporate team event. Team members RSVP with their contact details, the event they're attending, and any dietary or access needs, so organizers can plan seating, catering, and capacity. It collects who's coming, from which team, and how many guests they're bringing. Organizers follow up with a finalized attendee list and any event updates.
 
 ## How To Complete This Form
-1. Review each field carefully to ensure you understand what information is being requested.
-2. Fill out the form with the correct information for the event you're submitting for.
-3. Provide accurate and up-to-date information in all fields.
-4. Double-check your responses before submitting the form.
+To complete this form, follow these steps:
+
+1. Enter your full name, work email, and team or department.
+2. Provide the name and date of the event you're attending.
+3. Select whether you'll attend and how many additional guests you're bringing.
+4. Add any dietary requirements or accessibility needs, then submit.
 
 ## Field-by-Field Explanation
 
-* **Event Details**: Please provide the event name, date, time, and location. You can also add comments or notes about the event if you have any.
-* **Team Details**: Enter information about your team, such as team members' attendance and roles within the team.
-* **RSVP Information**: Indicate whether you can attend or not by selecting the correct option. If you can attend, please provide your name, email, and phone number for contact purposes.
-* **Attendees**: List all team members who will be attending the event by selecting their names from the options provided.
-* **Event Date**: Enter the date of the event. This is the date of the event, and please ensure it matches the event details above.
-* **Event Time**: Enter the time of the event. This is the time of the event, and please ensure it matches the event details above.
-* **Start Time**: Enter the start time of the event. This is the time when the event is expected to start.
-* **End Time**: Enter the end time of the event. This is the time when the event is expected to finish.
-* **List of Attendees**: Provide a list of all team members who will be attending the event. You can enter multiple attendees by selecting their names from the options provided.
-* **RSVP**: Indicate whether you have RSVPed to the event by selecting the correct option.
-* **Attendees Names**: List the names of all team members who will be attending the event.
-* **Attendees Emails**: Enter the email addresses of all team members who will be attending the event.
-* **Attendees Phones**: Enter the phone numbers of all team members who will be attending the event.
-* **Attendees Comments**: Add any additional comments or notes about the attendees.
-* **Event Details Comments**: Add any additional comments or notes about the event.
-* **Event Details Date**: Enter the date of the event. This is the date of the event, and please ensure it matches the event details above.
-* **Event Details Time**: Enter the time of the event. This is the time of the event, and please ensure it matches the event details above.
-* **Event Details Location**: Enter the location of the event. This is the location of the event, and please ensure it matches the event details above.
-* **Event Details Date 2**: This field is a duplicate of the Event Details Date field, and you can ignore it.
-* **Event Details Time 2**: This field is a duplicate of the Event Details Time field, and you can ignore it.
-* **Attendees Details**: Add any additional details about the attendees.
-* **Attendees Notes**: Add any additional notes about the attendees.
+* **Full Name** (`full_name`, text, Required): Enter your full name.
+* **Work Email** (`work_email`, email, Required): Enter your company email for event updates.
+* **Team Name** (`team_name`, text, Required): Enter your team or department name.
+* **Event Name** (`event_name`, text, Required): Enter the name of the event.
+* **Event Date** (`event_date`, date, Required): Enter the date the event is being held.
+* **Will You Attend?** (`will_attend`, select_one, Required): Select whether you'll be attending.
+* **Number of Guests** (`attending_guests`, number, Optional): Enter how many guests you're bringing, or 0.
+* **Dietary Requirements** (`dietary_requirements`, text, Optional): List any food allergies or dietary preferences.
+* **Accessibility Needs** (`accessibility_needs`, text, Optional): Describe any accommodations you need.
+* **Additional Notes** (`notes`, text, Optional): Add anything else the organizers should know.
 
-Note: The fields marked with "2" at the end can be ignored, as they are duplicates.
+## Before publishing
+* This form collects employee names and work emails — keep it internal and restrict access to event organizers and HR.
+* If attendance affects catering or venue capacity, set a clear RSVP deadline and state it on the form.
+* Dietary and accessibility information is sensitive — store it separately from general contact lists and use it only for planning the event.
+* If people outside the organizer's organization can attend, make sure they understand what data the form collects.
+
+## Tips
+* RSVP before the stated deadline so organizers can finalize numbers.
+* Let the organizer know as early as possible if your plans change.
+* The email you provide is used for event updates — double-check it before submitting.

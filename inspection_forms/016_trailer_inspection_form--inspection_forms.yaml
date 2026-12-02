@@ -4,213 +4,221 @@ inputSchema:
     title: Trailer Inspection Form
     pages:
     - id: 1
-      name: first_page
-      label: trailer_checklist
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: inspector_name
+      label: Inspector Name
+      hint: The person performing this inspection.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: first_page
-      label: trailer_condition
-      hint: null
+      name: inspector_company
+      label: Company or Fleet
+      hint: Optional — the company or fleet the trailer belongs to.
+      type: text
+      options: []
+      required: false
+    - id: 3
+      name: trailer_number
+      label: Trailer Number
+      hint: The trailer's ID or license number, e.g. TR-102.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: trailer_type
+      label: Trailer Type
+      hint: Select the kind of trailer being inspected.
+      type: select_one
+      options:
+      - Enclosed cargo
+      - Flatbed
+      - Refrigerated
+      - Utility
+      - Gooseneck
+      - Other
+      required: true
+    - id: 5
+      name: inspection_date
+      label: Inspection Date
+      hint: The date of the inspection.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: inspection_time
+      label: Inspection Time
+      hint: Optional — the time the inspection was performed.
+      type: time
+      options: []
+      required: false
+    - id: 7
+      name: mileage
+      label: Odometer or Mileage
+      hint: Optional — current mileage shown on the towing vehicle, if applicable.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: tires_wheels
+      label: Tires and Wheels
+      hint: Tread, pressure, and lug nuts all in good condition.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 3
-      name: first_page
-      label: checklist_1
-      hint: null
-      type: select_multiple
+      - Not applicable
+      required: true
+    - id: 9
+      name: lights_signals
+      label: Lights and Signals
+      hint: Brake, tail, turn, and marker lights all working when connected.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 4
-      name: first_page
-      label: checklist_2
-      hint: null
-      type: select_multiple
+      - Not applicable
+      required: true
+    - id: 10
+      name: brakes
+      label: Brakes
+      hint: Brakes engage and release properly, including the breakaway system if fitted.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 5
-      name: first_page
-      label: checklist_3
-      hint: null
-      type: select_multiple
+      - Not applicable
+      required: true
+    - id: 11
+      name: coupling_hitch
+      label: Coupling and Hitch
+      hint: Coupler secured, safety chains attached, and breakaway cable connected.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 6
-      name: first_page
-      label: trailer_type
-      hint: null
+      - Not applicable
+      required: true
+    - id: 12
+      name: frame_body
+      label: Frame and Body
+      hint: No cracks, corrosion, or structural damage.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 13
+      name: doors_latches
+      label: Doors and Latches
+      hint: Doors open and close freely and latch securely.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 14
+      name: suspension
+      label: Suspension
+      hint: Springs, axles, and mounting points show no obvious damage.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 15
+      name: floor_walls
+      label: Floor and Walls
+      hint: No rot, holes, or damage that could shift or damage cargo.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 16
+      name: cargo_securement
+      label: Interior and Cargo Securement
+      hint: Load is secure and tie-downs are in place.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 17
+      name: spare_tire
+      label: Spare Tire and Tools
+      hint: Spare tire inflated; jack and tools present and usable.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 18
+      name: safety_equipment
+      label: Safety Equipment
+      hint: Fire extinguisher, reflective triangles, and wheel chocks present.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 19
+      name: overall_condition
+      label: Overall Condition
+      hint: Summary result of this inspection.
+      type: select_one
+      options:
+      - Pass
+      - Pass with minor issues
+      - Fail
+      required: true
+    - id: 20
+      name: defects_found
+      label: Defects or Issues Found
+      hint: Describe any defects found. Leave blank if there are none.
       type: text
       options: []
       required: false
-    - id: 7
-      name: first_page
-      label: checklist_4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: first_page
-      label: checklist_5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: first_page
-      label: checklist_6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: first_page
-      label: checklist_7
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: first_page
-      label: checklist_8
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: first_page
-      label: trailer_number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: first_page
-      label: checklist_9
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: first_page
-      label: checklist_10
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: first_page
-      label: checklist_11
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: first_page
-      label: checklist_12
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: first_page
-      label: checklist_13
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: first_page
-      label: checklist_14
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: first_page
-      label: checklist_15
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: first_page
-      label: first_page_note
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 21
-      name: first_page
-      label: first_page_date
-      hint: null
-      type: date
+      name: corrective_actions
+      label: Corrective Actions Taken
+      hint: Optional — what was repaired or done before the trailer is used again.
+      type: text
       options: []
       required: false
     - id: 22
-      name: first_page
-      label: first_page_time
-      hint: null
-      type: time
+      name: inspector_signature
+      label: Inspector Signature
+      hint: Type your full name to confirm this inspection record is accurate.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 23
-      name: first_page
-      label: checklist_16
-      hint: null
-      type: select_multiple
+      name: follow_up_required
+      label: Follow-Up Required
+      hint: Does this trailer need a re-inspection or repair follow-up?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 24
-      name: first_page
-      label: first_page_email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Optional — where a copy of the inspection record should be sent.
       type: email
       options: []
       required: false
     - id: 25
-      name: first_page
-      label: first_page_phone
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else relevant to this inspection.
       type: text
       options: []
       required: false

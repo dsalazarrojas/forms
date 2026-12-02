@@ -1,31 +1,35 @@
-# nursing-assessment-form - Help Guide
+# Nursing Assessment Form
+
 ## Purpose
-The <code>nursing-assessment-form</code> is designed to collect essential information from patients, healthcare providers, or caregivers. This form aims to streamline the assessment process, gathering crucial details such as patient info, vital signs, allergies, medications, medical history, physical conditions, and mental health. The data collected will help healthcare professionals understand the patient's overall well-being and provide targeted care.
 
-## How To Complete This Form
-To complete the <code>nursing-assessment-form</code> accurately and efficiently:
+This form supports a structured nursing intake or routine ward assessment. It is used by registered nurses and care teams, with input from the patient or family, to record identifying details, vital signs, medication and allergy history, physical and mental-health observations, and follow-up support needs so care can be planned and handed over clearly.
 
-1. Review the form and its sections carefully.
-2. Enter the patient's information in the designated fields.
-3. Provide as much detail as possible for each field, especially for medical history and allergies.
-4. Be thorough when reporting any allergies or medical conditions.
-5. Ensure you answer all required questions truthfully and accurately.
+## How to Complete This Form
+
+1. Identify the patient and the assessment date, and record the assessor's name.
+2. Document vital signs, current medications, allergies, and summarized medical history.
+3. Add observations on physical status, mental health and cognition, and any support or referral needs before submitting.
 
 ## Field-by-Field Explanation
-### Patient Info (page 1)
-* **Patient Info** (<code>patient_info</code>, text, optional): Enter the patient's name, date of birth, contact information, or any other relevant details.
-* **Vital Signs** (<code>vital_signs</code>, text, optional): Report the patient's vital signs, such as blood pressure, temperature, or oxygen saturation level.
-* **Allergies** (<code>Allergies</code>, text, optional): List any allergies, sensitivities, or adverse reactions to medications or substances.
-* **Medications** (<code>medication</code>, text, optional): Record the patient's current medications, including dosage and frequency.
-* **Medical History** (<code>medical_history</code>, text, optional): Provide a brief medical history, including significant medical events, surgeries, or conditions.
-* **Physical Conditions** (<code>physical_conditions</code>, text, optional): Document any current or chronic physical conditions, such as mobility issues or chronic pain.
-* **Mental Health** (<code>mental_health</code>, text, optional): Report any mental health concerns, such as anxiety or depression.
-* **Medical-Social Service** (<code>medical_social_service</code>, text, optional): Discuss any relevant social services or support systems in place for the patient.
+
+* **Patient Name** (`patient_name`, text, required): Full name of the person being assessed.
+* **Assessment Date** (`assessment_date`, date, required): Date the assessment is performed.
+* **Vital Signs** (`vital_signs`, text, optional): Temperature, blood pressure, pulse, respiratory rate, and SpO2 if available.
+* **Allergies and Adverse Reactions** (`allergies`, text, optional): Allergens and the reaction experienced.
+* **Current Medications** (`current_medications`, text, optional): Drug name, dose, route, and frequency.
+* **Medical History** (`medical_history`, text, optional): Relevant diagnoses, procedures, and hospitalizations.
+* **Current Physical Status** (`physical_status`, text, optional): Mobility, pain, skin, appetite, hydration, and elimination observations.
+* **Mental Health and Cognitive Status** (`mental_health`, text, optional): Mood, orientation, cognition, anxiety, sleep, and support concerns.
+* **Support and Care Needs** (`support_needs`, text, optional): Social support, equipment, education, or referrals needed after assessment.
+* **Assessor Name** (`assessor_name`, text, required): Name and role of the nurse completing the form.
 
 ## Tips
-- Be honest and accurate when filling out this form.
-- If unsure about any information, leave it blank and consult with medical staff.
-- Remember to update the form as changes occur or new information becomes available.
-- If this form is used for multiple patients, ensure each is filled out separately and accurately.
-- Review and confirm information with patients before submitting.
-- Keep this form for reference and record-keeping purposes.
+
+* Use objective language for observations and separate facts from opinions; quote the patient when recording subjective concerns.
+* Update the form whenever new vital signs or history become available rather than creating a duplicate entry.
+
+## Before Publishing
+
+* This form collects sensitive health information. Store responses securely with role-based access, and apply your retention and data-sharing policies. Do not collect more identifiers than needed for care.
+* This template is a documentation aid, not a diagnostic tool, and does not certify compliance with nursing standards or privacy laws. Have your clinical lead confirm that wording, required fields, and workflow align with local scope-of-practice and record-keeping requirements.
+* Keep the completed assessment in the patient's record and ensure handover notes reference it so follow-up actions are not missed.

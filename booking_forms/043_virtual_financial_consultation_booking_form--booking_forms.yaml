@@ -1,60 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: virtual_financial_consultation_booking_form
+    title: Virtual Financial Consultation Booking Form
     pages:
     - id: 1
-      name: client_selection
-      label: Select Client
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: client_name
+      label: Your Full Name
+      hint: Enter your full name as you would like it to appear on the appointment confirmation.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: consultation_date
-      label: Consultation Date
-      hint: null
-      type: date
+      name: client_email
+      label: Email Address
+      hint: Enter the email where you want to receive the video link and confirmation.
+      type: email
       options: []
       required: true
     - id: 3
-      name: time_of_day
-      label: Time Of Day
-      hint: null
-      type: time
+      name: client_phone
+      label: Phone Number
+      hint: Enter a phone number where the adviser can reach you if the video connection fails.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: financial_professional
-      label: Financial Professional
-      hint: null
+      name: consultation_topic
+      label: What Would You Like to Discuss?
+      hint: Choose the main topic so we can match you with the right adviser.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Retirement Planning
+      - Investment Review
+      - Budget and Savings
+      - Debt Management
+      - Tax Planning
+      - Insurance Review
+      - Other
       required: true
     - id: 5
-      name: booking_duration
-      label: Booking Duration
-      hint: null
-      type: number
+      name: consultation_date
+      label: Preferred Date
+      hint: Select your preferred date. Consultations are available Monday through Saturday.
+      type: date
       options: []
       required: true
     - id: 6
-      name: preferred_language
-      label: Preferred Language
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: time_of_day
+      label: Preferred Time
+      hint: Choose your preferred start time. You will receive a calendar invite after confirmation.
+      type: time
+      options: []
       required: true
     - id: 7
+      name: booking_duration
+      label: Preferred Duration
+      hint: Select how long you would like the session to last. Most first consultations are 30 or 60 minutes.
+      type: select_one
+      options:
+      - 30 minutes
+      - 45 minutes
+      - 60 minutes
+      - 90 minutes
+      required: true
+    - id: 8
+      name: financial_professional
+      label: Preferred Adviser
+      hint: Choose an adviser if you have a preference, or select No Preference to be matched automatically.
+      type: select_one
+      options:
+      - No Preference
+      - Sarah Chen — Certified Financial Planner
+      - Marcus Reid — Investment Adviser
+      - Priya Desai — Retirement Specialist
+      - Available Adviser
+      required: false
+    - id: 9
+      name: preferred_language
+      label: Preferred Language
+      hint: Select the language for your consultation. If your language is not listed, choose Other and tell us in the comments.
+      type: select_one
+      options:
+      - English
+      - Spanish
+      - French
+      - German
+      - Mandarin
+      - Other
+      required: false
+    - id: 10
+      name: preferred_platform
+      label: Preferred Video Platform
+      hint: Choose how you would like to meet. We will send the link to your email.
+      type: select_one
+      options:
+      - Zoom
+      - Google Meet
+      - Microsoft Teams
+      - Phone Call Instead
+      required: false
+    - id: 11
       name: additional_comments
-      label: Additional Comments
-      hint: null
+      label: Additional Comments or Questions
+      hint: Share anything the adviser should know beforehand, such as documents you plan to bring or specific questions.
       type: text
+      options: []
+      required: false
+    - id: 12
+      name: consent_notice
+      label: Consent to Virtual Consultation
+      hint: By submitting, you confirm you understand this is an information session and not a commitment to purchase any product.
+      type: note
       options: []
       required: false

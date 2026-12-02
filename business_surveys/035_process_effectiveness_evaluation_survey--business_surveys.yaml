@@ -12,86 +12,84 @@
 inputSchema:
   type: object
   properties:
-    title: process_effectiveness_evaluation_survey
+    title: Process Effectiveness Evaluation Survey
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
-      name: survey_question_1
-      label: What is the name of your team lead?
-      hint: null
-      type: select_one
-      options:
-      - Team Lead - John Doe
-      - Team Lead - Jane Doe
-      - Team Lead - John and Jane Doe
-      required: true
-    - id: 3
-      name: workflow_awareness
-      label: How aware are you about the current workflow?
-      hint: null
-      type: select_multiple
-      options:
-      - Not at all
-      - Somewhat
-      - Highly
-      - Very highly
-      required: true
-    - id: 4
-      name: workflow_impact
-      label: How has the current workflow impacted your work?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: process_improvement
-      label: What improvements would you suggest for the current workflow?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: team_collaboration
-      label: How does team collaboration impact your work?
-      hint: null
-      type: select_one
-      options:
-      - Rarely
-      - Somewhat
-      - Highly
-      - Very highly
-      required: true
-    - id: 7
-      name: feedback
-      label: Is there any feedback you would like to share?
-      hint: null
+      label: About This Survey
+      hint: This survey measures how well the current workflow works for the people using it daily. Honest answers drive real changes; it takes about five minutes.
       type: note
       options: []
       required: false
-    - id: 8
-      name: date_of_last_survey
-      label: When was your last survey?
-      hint: null
-      type: date
+    - id: 2
+      name: team_lead
+      label: Your Team Lead
+      hint: Enter the name of the person who currently leads your team, so results can be grouped by team.
+      type: text
       options: []
       required: true
+    - id: 3
+      name: workflow_awareness
+      label: Awareness of the Current Workflow
+      hint: How well do you understand the current workflow, including your own steps and where work hands off to others?
+      type: select_one
+      options:
+      - Not At All Aware
+      - Slightly Aware
+      - Moderately Aware
+      - Very Aware
+      required: true
+    - id: 4
+      name: workflow_impact
+      label: Workflow Impact on Your Work
+      hint: Describe how the current workflow affects your day-to-day work — what speeds you up, what slows you down, with an example if possible.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: process_improvement
+      label: Suggested Improvements
+      hint: What specific change to the workflow would save you the most time or frustration?
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: team_collaboration
+      label: How Often Collaboration Issues Slow You Down
+      hint: How frequently do hand-off delays, unclear ownership, or waiting on other teams hold up your work?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Always
+      required: false
+    - id: 7
+      name: feedback
+      label: Additional Feedback
+      hint: Anything else about the workflow or this survey worth sharing.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: date_started_workflow
+      label: Date You Started Using the Current Workflow
+      hint: Roughly when did you begin working under the current version of this workflow? This helps interpret impact answers from newer versus veteran staff.
+      type: date
+      options: []
+      required: false
     - id: 9
-      name: time_of_last_survey
-      label: Time of last survey
-      hint: null
+      name: follow_up_time
+      label: Preferred Time for a Follow-Up Conversation
+      hint: If you are open to a short follow-up about your answers, pick the time of day that usually works best.
       type: time
       options: []
       required: false
     - id: 10
-      name: email_of_last_survey
-      label: Email of last survey
-      hint: null
+      name: email
+      label: Email Address
+      hint: Needed only if you want a follow-up conversation or a copy of the results summary.
       type: email
       options: []
-      required: true
+      required: false

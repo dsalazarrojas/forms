@@ -1,79 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: performance_review_customer_evaluation
+    title: Customer Evaluation of Representative Performance
     pages:
     - id: 1
-      name: customer_evaluation
-      label: customer evaluation
-      hint: null
+      name: customer_name
+      label: Your Full Name
+      hint: Name for follow-up if you choose to be contacted. Leave name blank for anonymous feedback.
       type: text
       options: []
       required: false
     - id: 2
-      name: experience_with_representative
-      label: experience with representative
-      hint: null
+      name: contact_information
+      label: Contact Email or Phone
+      hint: Optional — only if you are willing to be contacted about this feedback.
       type: text
       options: []
       required: false
     - id: 3
-      name: customer_name
-      label: customer name
-      hint: null
+      name: representative_name
+      label: Representative You Are Evaluating
+      hint: Name of the representative or team member who assisted you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_information
-      label: contact information
-      hint: null
-      type: text
+      name: interaction_date
+      label: Date of Interaction
+      hint: When the service or interaction took place.
+      type: date
       options: []
       required: false
     - id: 5
-      name: communication
-      label: communication
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: professionalism
-      label: professionalism
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: customer_service
-      label: customer service
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: timeliness
-      label: timeliness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: organization
-      label: organization
-      hint: null
-      type: select_multiple
+      name: communication_rating
+      label: Communication
+      hint: How clearly and responsively the representative communicated.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 6
+      name: professionalism_rating
+      label: Professionalism
+      hint: Courtesy, respect for your time, and overall conduct.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 7
+      name: customer_service_rating
+      label: Customer Service
+      hint: Helpfulness, accuracy, and willingness to resolve your request.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 8
+      name: timeliness_rating
+      label: Timeliness
+      hint: Whether the representative met deadlines and kept you updated.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 9
+      name: overall_experience
+      label: Overall Experience
+      hint: Your overall satisfaction with this representative's support.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 10
-      name: employee
-      label: employee
-      hint: null
+      name: experience_details
+      label: Tell Us More About Your Experience
+      hint: Share specific examples of what went well or could be improved.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: improvement_suggestion
+      label: Suggestions for Improvement
+      hint: Any ideas that would have made the experience better.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: would_recommend
+      label: Would You Recommend This Representative
+      hint: Would you want to work with this person again or recommend them to others.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Not sure
       required: false

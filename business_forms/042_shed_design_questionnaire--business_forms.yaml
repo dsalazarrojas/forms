@@ -1,53 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: shed_design_questionnaire
+    title: Shed Design Planning Questionnaire
     pages:
     - id: 1
-      name: main_page
-      label: Main Page
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: client_requirements
-      label: Client Requirements
-      hint: null
+      name: client_name
+      label: Full Name
+      hint: Enter your full name as the contact for this design consultation
       type: text
       options: []
       required: true
+    - id: 2
+      name: client_email
+      label: Email Address
+      hint: Enter the email where we should send your design draft and quote
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: preferred_sizes
-      label: Preferred Sizes
-      hint: null
-      type: number
+      name: client_phone
+      label: Phone Number
+      hint: Enter a daytime phone number for clarifying design questions
+      type: text
       options: []
       required: false
     - id: 4
-      name: materials_needed
-      label: Materials Needed
-      hint: null
+      name: intended_use
+      label: Intended Use
+      hint: Select the primary way you plan to use the shed
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Storage
+      - Workshop
+      - Garden or Potting Shed
+      - Home Office or Studio
+      - Animal Shelter
+      - Multi-Purpose
+      required: true
     - id: 5
-      name: site_details
-      label: Site Details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: preferred_sizes
+      label: Preferred Size
+      hint: Enter your desired size, for example 8x10 ft, 10x12 ft, or approximately 120 sq ft
+      type: text
+      options: []
       required: true
     - id: 6
-      name: quote_details
-      label: Quote Details
-      hint: null
-      type: time
+      name: style_preferences
+      label: Style Preferences
+      hint: Choose all styles you are considering
+      type: select_multiple
+      options:
+      - Modern
+      - Traditional
+      - Rustic
+      - Barn-Style
+      - No Preference - Need Guidance
+      required: false
+    - id: 7
+      name: materials_needed
+      label: Material Preferences
+      hint: Select all materials you are open to
+      type: select_multiple
+      options:
+      - Cedar
+      - Pine
+      - Pressure-Treated Lumber
+      - Metal
+      - Composite
+      - No Preference - Need Guidance
+      required: false
+    - id: 8
+      name: site_details
+      label: Site Details
+      hint: Describe the site where the shed will go, including ground surface, slope, access, and nearby obstacles
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: site_photos
+      label: Site Photos Available
+      hint: Indicate whether you can share photos of the site
+      type: select_one
+      options:
+      - Yes - I Can Email Photos
+      - Yes - I Can Upload Photos Later
+      - No Photos Available
+      required: false
+    - id: 10
+      name: budget_range
+      label: Budget Range (USD)
+      hint: Select the budget range you are planning for this project
+      type: select_one
+      options:
+      - Under $2,000
+      - $2,000 - $5,000
+      - $5,000 - $10,000
+      - $10,000 - $20,000
+      - Over $20,000
+      - Not Sure Yet
+      required: false
+    - id: 11
+      name: timeline
+      label: Desired Timeline
+      hint: Select when you would like the design and quote
+      type: select_one
+      options:
+      - As Soon As Possible
+      - Within 2 Weeks
+      - Within 1 Month
+      - 1 to 3 Months
+      - Just Exploring Ideas
+      required: false
+    - id: 12
+      name: additional_requirements
+      label: Additional Requirements
+      hint: Share any extra needs such as windows, doors, shelving, electrical, or custom features
+      type: text
       options: []
       required: false

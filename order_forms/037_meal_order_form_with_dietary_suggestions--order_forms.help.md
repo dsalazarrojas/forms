@@ -1,57 +1,34 @@
-To create a user-facing help guide for the "Meal Order Form With Dietary Suggestions" form, we'll follow the provided YAML structure and provide a clear and concise explanation for each field. We'll use the required fields and options to provide the most relevant information.
+# Meal Order Form With Dietary Suggestions - Help Guide
 
-**Meal Order Form With Dietary Suggestions - Help Guide**
-=====================================================
+## Purpose
+This form lets customers place a meal order and tell the kitchen about their dietary needs up front, so the team can suggest meals that actually fit. It collects the customer's name and contact details, the date and time the meal is wanted, pickup or delivery choice, the items ordered, and any dietary restrictions or allergies. Kitchen staff and order coordinators use the answers to prepare, confirm, and deliver the order correctly.
 
-**Purpose**
-----------
+## How To Complete This Form
+1. Enter your full name and the email address where you want the order confirmation.
+2. Provide a phone number if you are happy to be called about your order (optional).
+3. Pick the date and time you want your meal ready, then choose whether you will pick it up or have it delivered.
+4. If you chose delivery, enter the full delivery address.
+5. Select which meal this order is for (breakfast, lunch, dinner, or snack), then list the items you would like.
+6. Select all dietary restrictions that apply, and use the allergies field for anything not listed (for example, shellfish or egg).
+7. Add any final notes about how you would like the order prepared.
 
-This form is designed to collect information from customers about their meal orders, including dietary restrictions and preferences. It will help the assigned staff members to prepare and fulfill the orders accurately and efficiently.
+## Field-by-Field Explanation
 
-**How To Complete This Form**
--------------------------
+* **Full Name**: text, required. Your name, so the kitchen can confirm the order with you.
+* **Email Address**: email, required. Where your order confirmation and updates are sent.
+* **Phone Number**: text, optional. Best number to reach you if the kitchen has questions.
+* **Order Date**: date, required. The day you want your meal ready.
+* **Order Time**: time, required. The time you want to pick up or receive the order.
+* **Pickup or Delivery**: select_one, required. Choose pickup or delivery.
+* **Delivery Address**: text, optional. Full street address, only needed for delivery.
+* **Which Meal Are You Ordering?**: select_one, required. Breakfast, lunch, dinner, or snack.
+* **Meal Items**: textarea, required. The dishes or items you want to order.
+* **Dietary Restrictions**: select_multiple, optional. Gluten-free, lactose-free, vegan, vegetarian, nut-free.
+* **Food Allergies**: text, optional. Allergies not captured by the restrictions list.
+* **Order Notes**: textarea, optional. Preparation requests or other comments.
 
-1. Fill out the form completely and accurately.
-2. Enter the customer's name in the "Customer Name" field.
-3. Select the order date and time from the calendar.
-4. Choose the customer's dietary restrictions from the list (if applicable).
-5. Select the meal suggestions from the available options.
-6. Enter the customer's phone number, email, and address (if applicable).
-7. Choose the assigned staff member to handle the order.
-8. Select the order status (if applicable).
-9. Enter the total cost and order type (if applicable).
-10. Complete any additional notes or comments in the "Order Notes" field.
-
-**Field-by-Field Explanation**
----------------------------
-
-* **Customer Name** (Customer Name, text, required): Enter the customer's name.
-* **Order Date** (Order Date, date, required): Select the date for the order.
-* **Order Time** (Order Time, time, required): Select the time for the order.
-* **Dietary Restrictions** (Dietary Restrictions, select_multiple, optional): Select any applicable dietary restrictions (gluten-free, lactose-free, vegan, vegetarian).
-* **Meal Suggestions** (Meal Suggestions, select_multiple, optional): Select the meal suggestions (breakfast, lunch, dinner, snack).
-* **Customer Phone** (Customer Phone, text, required): Enter the customer's phone number.
-* **Customer Email** (Customer Email, email, optional): Enter the customer's email address.
-* **Customer Address** (Customer Address, text, optional): Enter the customer's address.
-* **Order Number** (Order Number, number, optional): Enter the order number.
-* **Order Details** (Order Details, text, optional): Enter any additional order details.
-* **Customer Phone Extension** (Customer Phone Extension, text, optional): Enter the customer's phone extension.
-* **Customer Notes** (Customer Notes, text, optional): Enter any additional customer notes.
-* **Assigned To** (Assigned To, select_one, optional): Select the staff member assigned to handle the order.
-* **Assigned By** (Assigned By, select_one, optional): Select the staff member who assigned the order.
-* **Customer Phone Area Code** (Customer Phone Area Code, text, optional): Enter the customer's phone area code.
-* **Customer Phone Country Code** (Customer Phone Country Code, text, optional): Enter the customer's phone country code.
-* **Customer Phone Exchange** (Customer Phone Exchange, text, optional): Enter the customer's phone exchange.
-* **Order Status** (Order Status, select_one, optional): Select the order status (pending, completed, cancelled, on hold).
-* **Total Cost** (Total Cost, number, optional): Enter the total cost of the order.
-* **Order Type** (Order Type, text, optional): Enter the order type.
-* **Customer Phone Number** (Customer Phone Number, text, optional): Enter the customer's phone number.
-* **Customer Address City** (Customer Address City, text, optional): Enter the customer's address city.
-* **Customer Address State** (Customer Address State, text, optional): Enter the customer's address state.
-
-**Tips**
-
-* Please fill out the form accurately and completely to ensure the order is fulfilled correctly.
-* If you have any questions or concerns, please contact the assigned staff member.
-* The assigned staff member will be notified of the order and will contact the customer to confirm the order details.
-* The order status will be updated accordingly based on the order progress.
+## Before Publishing
+- The kitchen must actually be able to satisfy the dietary options shown here (gluten-free, lactose-free, vegan, vegetarian, nut-free). Do not list options the menu cannot deliver, or customers will place orders the kitchen cannot make.
+- Emphasize that the form collects the customer's restrictions and allergies, but the customer is responsible for telling staff about allergies that are not listed; add a note near the allergies field if this form will be used publicly.
+- Clarify internally how delivery orders are handled — the delivery address is only captured when "delivery" is selected, so pickup-only locations should hide it.
+- Keep the confirmation email wording simple and confirm the exact date, time, and items back to the customer, since orders depend on the kitchen acting on this information.

@@ -1,77 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: visual_effects_adjustment_request_form
+    title: Visual Effects Adjustment Request
     pages:
     - id: 1
       name: request_date
       label: Request Date
-      hint: null
+      hint: Date you are submitting this request
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: artist_name
-      label: Artist Name
-      hint: null
+      name: requestor_name
+      label: Requestor Name
+      hint: Your full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: project_code
-      label: Project Code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: Email
-      hint: null
+      name: requestor_email
+      label: Requestor Email
+      hint: Where to send feedback on this request
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: project_code
+      label: Project Code or Title
+      hint: Shot, sequence, or project identifier
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: shot_or_scene
+      label: Shot or Scene Reference
+      hint: e.g., SC_042, shot 101, or timecode range
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: artist_name
+      label: Assigned VFX Artist or Team
+      hint: Who is responsible for this shot, if known
+      type: text
       options: []
       required: false
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: adjustment_type
-      label: Adjustment Type
-      hint: null
+      label: Type of Adjustment
+      hint: Choose the category that best fits your request
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Color and Lighting
+      - Compositing and Integration
+      - Tracking and Stabilization
+      - Rendering or Simulation
+      - Retouch and Cleanup
+      - Other — describe below
+      required: true
+    - id: 8
+      name: priority
+      label: Priority
+      hint: How urgently this adjustment is needed
+      type: select_one
+      options:
+      - Standard
+      - High — affects downstream work
+      - Urgent — blocks delivery
+      required: true
     - id: 9
       name: reason_for_adjustment
       label: Reason for Adjustment
-      hint: null
+      hint: Why this change is needed
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: description_of_adjustment
-      label: Description of Adjustment
-      hint: null
+      label: Description of Requested Adjustment
+      hint: Describe the current look and the desired look in detail
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: reference_links
+      label: Reference Files or Links
+      hint: Links to plates, frames, or notes — if you have them
       type: text
       options: []
       required: false

@@ -1,67 +1,36 @@
-# haulout_service_agreement - Help Guide
+# Haulout Service Agreement - Help Guide
+
 ## Purpose
-The haulout_service_agreement form is used to document the service agreement for a haulout, including details about the vessel, haulout location, date, and services required. This form helps ensure that all parties involved are clear on the terms and conditions of the haulout service.
+This form records the agreement between a marina or boatyard and a vessel owner for a haulout — removing the boat from the water for maintenance, painting, cleaning, or storage. It is used by the yard to capture the vessel's dimensions and the owner's contact details, and to confirm which services the owner is requesting and the agreed rate. The form collects vessel information, the haulout schedule and location, the requested services and rate, insurance confirmation, and the owner's signed acceptance of the terms.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the form heading in the **Form Heading** field.
-2. Select the type of vessel from the **What Type of Vessel** field.
-3. Enter the length of the vessel in the **Vessel Length** field.
-4. Select the draft of the vessel from the **Draft** field.
-5. Enter the width of the vessel in the **Vessel Width** field.
-6. Enter the draft displacement of the vessel in the **Vessel Draft Displacement** field.
-7. Enter the location of the haulout in the **Haulout Location** field.
-8. Enter the date of the haulout in the **Haulout Date** field.
-9. Select the duration of the haulout in the **Haulout Duration** field.
-10. Enter the rate of the haulout in the **Haulout Rate** field.
-11. Select the haulout services required from the **Haulout Services** field.
-12. Enter any additional comments in the **Haulout Comments** field.
-13. Enter the name of the contact person in the **Contact Name** field.
-14. Enter the email of the contact person in the **Contact E-mail** field.
-15. Enter the phone number of the contact person in the **Contact Phone** field.
-16. Enter the address of the contact person in the **Contact Address** field.
-17. Enter any additional services required in the **Additional Services** field.
-18. Select whether the service agreement is applicable or not.
-19. Select the status of the vessel from the **Vessel Status** field.
-20. Select the status of the haulout from the **Haulout Status** field.
-21. Enter any comments about the haulout in the **Haulout Comments** field.
-22. Select the type of vessel from the **Vessel Type** field.
-23. Enter the width of the vessel in the **Vessel Width** field.
+1. Enter the **Vessel Name**, **Vessel Type**, and the vessel's **Length**, **Beam (Width)**, and **Draft** in feet. Accurate measurements let the yard confirm the vessel fits the lift.
+2. Specify the **Haulout Location**, **Haulout Date**, and **Haulout Time**.
+3. Select all the **Haulout Services** you need, such as Bottom Painting, Pressure Washing, or Storage.
+4. Enter the **Agreed Rate** for the haulout.
+5. Provide the **Vessel Owner Name**, **Contact Email**, and **Contact Phone**.
+6. Confirm the vessel is covered by a current insurance policy in **Insurance Confirmation**.
+7. Type the owner's full name in **Owner Signature** and select today's date in **Signature Date**.
 
 ## Field-by-Field Explanation
-* **Form Heading** (`form_heading`, text, required): Enter a brief description of the form.
-* **What Type of Vessel** (`vessel_type`, select_one, required): Select the type of vessel being hauled out, such as Boat, Yacht, Sailboat, Ship, or Vessel.
-* **Vessel Length** (`vessel_length`, number, required): Enter the length of the vessel.
-* **Draft** (`vessel_draft`, select_multiple, required): Select the draft of the vessel from the options provided.
-* **Vessel Width** (`vessel_width`, number, required): Enter the width of the vessel.
-* **Vessel Draft Displacement** (`vessel_draft_displacement`, number, required): Enter the draft displacement of the vessel.
-* **Haulout Location** (`haulout_location`, text, required): Enter the location where the haulout will take place.
-* **Haulout Date** (`haulout_date`, date, required): Enter the date of the haulout.
-* **Haulout Time** (`haulout_time`, time, required): Select the time of the haulout.
-* **Haulout Duration** (`haulout_duration`, number, required): Enter the duration of the haulout.
-* **Haulout Rate** (`haulout_rate`, number, required): Enter the rate of the haulout.
-* **Haulout Services** (`haulout_services`, select_multiple, required): Select the services required for the haulout, such as Haulout and Launching, Haulout and Launching and Painting, etc.
-* **Haulout Comments** (`haulout_comments`, note, required): Enter any comments about the haulout.
-* **Contact Name** (`contact_name`, text, required): Enter the name of the contact person.
-* **Contact E-mail** (`contact_email`, email, required): Enter the email of the contact person.
-* **Contact Phone** (`contact_phone`, text, required): Enter the phone number of the contact person.
-* **Contact Address** (`contact_address`, text, required): Enter the address of the contact person.
-* **Additional Services** (`additional_services`, text, required): Enter any additional services required.
-* **Haulout Service Agreement** (`haulout_service_agreement`, select_one, required): Select whether the service agreement is applicable or not.
-* **Vessel Status** (`vessel_status`, select_one, required): Select the status of the vessel.
-* **Haulout Status** (`haulout_status`, select_one, required): Select the status of the haulout.
-* **Haulout Comments** (`haulout_comments`, note, required): Enter any comments about the haulout.
-* **Vessel Type** (`vessel_type_2`, select_multiple, required): Select the type of vessel.
-* **Vessel Width** (`vessel_width_2`, number, required): Enter the width of the vessel.
+* **Vessel Name**: The name of the boat, as shown on its registration or documentation.
+* **Vessel Type**: The kind of vessel — boat, yacht, sailboat, ship, or other.
+* **Vessel Length, Beam (Width), and Draft**: The vessel's key dimensions in feet. The yard uses these to confirm the lift's capacity and set the haulout rate.
+* **Haulout Location, Date, and Time**: Where and when the haulout is scheduled.
+* **Haulout Services**: The specific work being requested. Choose all that apply.
+* **Agreed Rate**: The price agreed for the service, entered by the yard or the owner after confirming the quote.
+* **Vessel Owner Name**: The legal owner of the vessel, who accepts the agreement.
+* **Contact Email and Contact Phone**: How the yard reaches the owner during the haulout.
+* **Insurance Confirmation**: Confirms the vessel carries active insurance, which most yards require before handling a vessel.
+* **Owner Signature and Signature Date**: The owner's typed name and the date, confirming acceptance of the terms.
+
+## Before Publishing
+- **This is a service booking form, not the full contract.** Marine haulout agreements typically cover liability for damage, crane and equipment limits, storage terms, and payment terms that this form does not spell out. Have the yard's standard terms reviewed by a legal professional and attach them to this form rather than relying on it alone.
+- **Lifting a vessel is a safety-critical operation.** Verify that the lift operators and equipment meet the yard's own certification and maintenance requirements. This form records measurements, but the yard is responsible for confirming the vessel is within the lift's safe capacity.
+- **Do not proceed without insurance confirmation.** Keep the insurance question required, as it is here, and ask for a copy of the policy certificate separately if your yard requires it.
+- Accurate draft and beam figures are essential — incorrect dimensions can damage both the vessel and the lift. If the owner is unsure of the figures, have the yard measure before committing.
 
 ## Tips
-* Make sure to enter accurate information for each field.
-* Check the options provided for each select fields.
-* Use the **Form Heading** field to clearly describe the form.
-* Ensure that the contact information is accurate and complete.
-* Review the **Haulout Comments** field for any special notes or comments about the haulout.
-* Check the **Vessel Status** field for accurate information about the vessel.
-* Verify that the **Haulout Status** field is accurately selected.
-* Check the **Haulout Services** field for required services.
-* Ensure that the **Haulout Rate** field is accurately selected.
+* Have the vessel's registration or documentation handy for the name, type, and dimensions.
+* Confirm the haulout date and time directly with the yard before submitting, since lift schedules depend on weather and other bookings.
+* Note in **Additional Notes** anything the crew should know, such as which side the dock access is on or if the vessel has sensitive equipment that shouldn't get wet.

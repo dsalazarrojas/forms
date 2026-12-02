@@ -4,100 +4,80 @@ inputSchema:
     title: Student Digital Portfolio Showcase Consent Form
     pages:
     - id: 1
-      name: parent_permission
-      label: Parent Permission
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: Enter the full name of the parent or guardian giving consent for this student.
+      type: text
+      options: []
       required: true
     - id: 2
-      name: student_permission
-      label: Student Permission
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: guardian_email
+      label: Parent or Guardian Email
+      hint: We will send a copy of this consent to this email address.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: student_work
-      label: Display Student Work
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: school_programs
-      label: School Programs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: showcase
-      label: Showcase
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: consent_date
-      label: Consent Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: school_name
-      label: School Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: program_name
-      label: Program Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 3
       name: student_name
       label: Student Name
-      hint: null
+      hint: Enter the full name of the student whose work would be showcased.
       type: text
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 4
+      name: school_name
+      label: School Name
+      hint: Enter the name of the school the student attends.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: grade_level
       label: Grade Level
-      hint: null
+      hint: Select the student's current grade level.
       type: select_one
       options:
-      - High
-      - Low
+      - Elementary (K-5)
+      - Middle School (6-8)
+      - High School (9-12)
+      - Other
       required: true
-    - id: 12
-      name: student_age
-      label: Student Age
-      hint: null
+    - id: 6
+      name: school_programs
+      label: Programs Included
+      hint: Select the programs or classes whose work may be included in the showcase.
+      type: select_multiple
+      options:
+      - Art Program
+      - Music Program
+      - Technology Program
+      - General Classroom
+      - Other
+      required: false
+    - id: 7
+      name: showcase_channels
+      label: Showcase Channels
+      hint: Select where the student's work may be displayed.
+      type: select_multiple
+      options:
+      - Public Website
+      - Parent Newsletter
+      - School Event
+      - Social Media
+      required: false
+    - id: 8
+      name: permission_granted
+      label: Do you grant permission to showcase this student's work?
+      hint: A "Yes" answer means you consent to the selected work being displayed in the channels above.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 9
+      name: consent_date
+      label: Consent Date
+      hint: Today's date, to record when this consent was given.
+      type: date
+      options: []
       required: true

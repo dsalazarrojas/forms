@@ -1,103 +1,84 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: pre_job_brief_template
+    title: Pre-Job Briefing Form
     pages:
     - id: 1
       name: company_name
-      label: Company Name
-      hint: null
+      label: Company or Worksite Name
+      hint: Organization or site where the job will be performed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: job_description
-      label: Job Description
-      hint: null
+      label: Job or Task Description
+      hint: What work will be done and where on site.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: project_details
-      label: Project Details
-      hint: null
+      label: Scope and Work Plan
+      hint: Key steps, equipment, and work-sequence details.
       type: text
       options: []
       required: false
     - id: 4
-      name: job_status
-      label: Job Status
-      hint: null
-      type: select_one
-      options:
-      - active
-      - completed
-      - cancelled
-      required: false
-    - id: 5
       name: job_type
-      label: Job Type
-      hint: null
+      label: Job Category
+      hint: Select the category that best fits this work.
       type: select_one
       options:
-      - sales
-      - service
-      - consulting
-      - other
-      required: false
-    - id: 6
+      - Maintenance
+      - Installation
+      - Inspection
+      - Repair
+      - Other
+      required: true
+    - id: 5
       name: job_date
-      label: Job Date
-      hint: null
+      label: Scheduled Job Date
+      hint: Date the work is planned to start.
       type: date
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 6
       name: job_time
-      label: Job Time
-      hint: null
+      label: Scheduled Start Time
+      hint: Planned arrival or kickoff time.
       type: time
       options: []
       required: false
-    - id: 8
+    - id: 7
       name: assigned_user
-      label: Assigned User
-      hint: null
+      label: Crew Lead or Assigned Person
+      hint: Name of the person responsible for this job.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: job_status
+      label: Briefing Status
+      hint: Current state of the briefing.
       type: select_one
       options:
-      - John
-      - Jane
-      - Jim
-      required: false
+      - Draft
+      - Briefed — Ready to Start
+      - In Progress
+      - Completed
+      required: true
     - id: 9
-      name: assigned_date
-      label: Assigned Date
-      hint: null
-      type: date
+      name: notes
+      label: Hazards and Controls Discussed
+      hint: Hazards, PPE, lockout/tagout, and emergency points covered in the brief.
+      type: text
       options: []
       required: false
     - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
       name: email
-      label: Email
-      hint: null
+      label: Contact Email for Follow-Up
+      hint: Email of the supervisor or planner to receive the completed brief.
       type: email
       options: []
       required: false

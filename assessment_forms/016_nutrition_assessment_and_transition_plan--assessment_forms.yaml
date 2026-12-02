@@ -4,189 +4,120 @@ inputSchema:
     title: Nutrition Assessment And Transition Plan
     pages:
     - id: 1
-      name: nutrition_assessment
-      label: Nutrition Assessment
-      hint: null
-      type: text
+      name: introduction
+      label: About This Form
+      hint: A healthcare professional uses this form to record a client's nutritional assessment and the plan for transitioning their care. It captures the client's food history, dietary restrictions, nutrition intake, goals, and follow-up arrangements.
+      type: note
       options: []
       required: false
     - id: 2
-      name: food_history
-      label: Food History
-      hint: null
+      name: client_full_name
+      label: Client Full Name
+      hint: Enter the client's full name as it appears in their care records.
       type: text
       options: []
       required: true
     - id: 3
-      name: goals
-      label: Goals
-      hint: null
-      type: text
+      name: client_email
+      label: Client Email
+      hint: Optional. Enter the client's email address for appointment communications.
+      type: email
       options: []
       required: false
     - id: 4
-      name: consent
-      label: Consent
-      hint: null
-      type: select_one
-      options:
-      - Client agrees
-      - Client declines
-      required: true
-    - id: 5
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: client_phone
+      label: Client Phone Number
+      hint: Optional. Enter a phone number where the client can be reached about appointments.
       type: text
       options: []
       required: false
+    - id: 5
+      name: food_history
+      label: Food History
+      hint: Briefly describe the client's food history, including usual eating patterns and any notable changes.
+      type: text
+      options: []
+      required: true
     - id: 6
       name: dietary_restrictions
-      label: Dietary Restrictions
-      hint: null
+      label: Dietary Restrictions and Allergies
+      hint: List any food allergies, intolerances, or dietary restrictions the client has reported.
       type: text
       options: []
       required: false
     - id: 7
       name: nutrition_intake
-      label: Nutrition Intake
-      hint: null
+      label: Current Nutrition Intake
+      hint: Describe the client's current food and beverage intake, including any supplements or nutrition support.
       type: text
       options: []
       required: true
     - id: 8
       name: client_goals
       label: Client Goals
-      hint: null
+      hint: Briefly describe the client's goals for this care plan.
       type: text
       options: []
       required: false
     - id: 9
-      name: follow_up_appointments
-      label: Follow-up Appointments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: contact_method
-      label: Contact Method
-      hint: null
-      type: select_multiple
-      options:
-      - Phone
-      - Email
-      - In-person
-      required: false
-    - id: 11
-      name: follow_up_schedule
-      label: Follow-up Schedule
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
-      name: follow_up_note
-      label: Follow-up Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: nutrition_assessment
-      label: Nutrition Assessment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: nutrition_recommendations
-      label: Nutrition Recommendations
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: nutrition_goals
-      label: Nutrition Goals
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: nutrition_plan
-      label: Nutrition Plan
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: follow_up_reminders
-      label: Follow-up Reminders
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: follow_up_notes
-      label: Follow-up Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: follow_up_frequency
-      label: Follow-up Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: follow_up_duration
-      label: Follow-up Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: follow_up_method
-      label: Follow-up Method
-      hint: null
-      type: select_multiple
-      options:
-      - Phone
-      - Email
-      - In-person
-      required: false
-    - id: 22
-      name: follow_up_notes
-      label: Follow-up Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: client_notes
-      label: Client Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: consent_2
-      label: Consent 2
-      hint: null
+      name: consent
+      label: Client Consent
+      hint: Record whether the client agrees to the assessment and transition plan.
       type: select_one
       options:
       - Client agrees
       - Client declines
       required: true
-    - id: 25
-      name: notes
-      label: Notes
-      hint: null
+    - id: 10
+      name: nutrition_recommendations
+      label: Nutrition Recommendations
+      hint: Optional. Record the recommendations made as part of this assessment.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: nutrition_plan
+      label: Nutrition Plan
+      hint: Optional. Describe the nutrition plan developed for this client and any transition steps.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: follow_up_date
+      label: Next Follow-up Date
+      hint: Enter the date of the next scheduled follow-up appointment.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: follow_up_frequency
+      label: Follow-up Frequency
+      hint: Optional. Enter how often follow-up should occur, for example every 2 weeks.
+      type: number
+      options: []
+      required: false
+    - id: 14
+      name: follow_up_method
+      label: Follow-up Method
+      hint: Select the method(s) to be used for follow-up appointments.
+      type: select_multiple
+      options:
+      - Phone
+      - Email
+      - In-person
+      - Telehealth
+      required: true
+    - id: 15
+      name: follow_up_notes
+      label: Follow-up Notes
+      hint: Optional. Add notes about the follow-up plan or arrangements.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Add any other observations or information about the client's care.
       type: text
       options: []
       required: false

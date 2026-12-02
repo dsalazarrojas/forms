@@ -1,223 +1,98 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
     title: New Job Application Form
     pages:
     - id: 1
-      name: applicant_details
-      label: Applicant Details
-      hint: null
+      name: full_name
+      label: Full name
+      hint: Enter the name you use on professional documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
+      name: email
+      label: Email address
+      hint: Use an address you check regularly for application updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: work_experience
-      label: Work Experience
-      hint: Enter previous work experience in reverse chronological order (most recent
-        first)
+      name: phone
+      label: Phone number
+      hint: Include country and area code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: education_background
-      label: Education Background
-      hint: Enter all relevant education information
+      name: position
+      label: Position you are applying for
+      hint: Enter the exact role title shown in the job posting.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: skills_section
-      label: Skills Section
-      hint: null
+      name: preferred_location
+      label: Preferred work location
+      hint: Enter a city, office, or remote preference.
       type: text
       options: []
       required: false
     - id: 6
-      name: references
-      label: References
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: employment_preference
+      label: Employment preference
+      hint: Select every arrangement you would consider.
+      type: select_multiple
+      options:
+      - Full-time
+      - Part-time
+      - Contract
+      - Internship
+      required: true
     - id: 7
-      name: submission
-      label: Submission
-      hint: Upload your resume and any other relevant documents
-      type: text
-      options: []
-      required: false
+      name: work_authorization
+      label: Work authorization
+      hint: Choose the statement that best describes your status for this role.
+      type: select_one
+      options:
+      - Authorized to work
+      - Sponsorship required
+      - Not currently authorized
+      required: true
     - id: 8
-      name: submit_application
-      label: Submit Application
-      hint: null
-      type: number
+      name: available_start_date
+      label: Available start date
+      hint: Choose the earliest date you could reasonably begin.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: confirm_submission
-      label: Confirm Submission
-      hint: null
+      name: experience_summary
+      label: Relevant experience
+      hint: Summarize the experience most relevant to this role, including outcomes or responsibilities.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: confirm_email
-      label: Confirm Email Address
-      hint: null
-      type: number
+      name: resume_link
+      label: Resume link
+      hint: Paste a shareable link to your resume or CV.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: confirm_phone
-      label: Confirm Phone Number
-      hint: null
-      type: number
+      name: portfolio_link
+      label: Portfolio or profile link
+      hint: 'Optional: add a portfolio, LinkedIn profile, GitHub profile, or work sample.'
+      type: text
       options: []
       required: false
     - id: 12
-      name: confirm_submit
-      label: Confirm Submit
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: confirm_job_title
-      label: Confirm Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: confirm_job_type
-      label: Confirm Job Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: confirm_job_status
-      label: Confirm Job Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: confirm_job_location
-      label: Confirm Job Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: confirm_job_description
-      label: Confirm Job Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: confirm_job_responsibilities
-      label: Confirm Responsibilities
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: confirm_job_required_skills
-      label: Confirm Required Skills
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: confirm_job_required_qualifications
-      label: Confirm Required Qualifications
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: confirm_job_certifications
-      label: Confirm Certifications
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: confirm_job_languages
-      label: Confirm Languages
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: confirm_job_holidays
-      label: Confirm Holidays
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: confirm_job_shifts
-      label: Confirm Shifts
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: confirm_job_wages
-      label: Confirm Wages
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 26
-      name: confirm_job_notes
-      label: Confirm Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: confirm_job_confirmation
-      label: Confirm Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: confirm_job_rejection
-      label: Confirm Rejection
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: confirm_job_confirmation_message
-      label: Confirm Confirmation Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: confirm_job_application_status
-      label: Confirm Application Status
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 31
-      name: confirm_job_application_notes
-      label: Confirm Application Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: accuracy_confirmation
+      label: Application confirmation
+      hint: Confirm that the information submitted is accurate to the best of your knowledge.
+      type: select_one
+      options:
+      - I confirm
+      required: true

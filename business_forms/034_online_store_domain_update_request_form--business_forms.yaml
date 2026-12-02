@@ -1,188 +1,183 @@
 inputSchema:
   type: object
   properties:
-    title: online_store_domain_update_request_form
+    title: Online Store Domain Update Request
     pages:
     - id: 1
       name: domain_change_request
       label: Domain Change Request
-      hint: null
+      hint: Give a short summary of the domain update you are requesting.
       type: text
       options: []
       required: true
     - id: 2
       name: current_domain
-      label: current_domain
-      hint: null
+      label: Current Domain
+      hint: Enter the domain name currently in use, for example mystore.com.
       type: text
       options: []
       required: true
     - id: 3
       name: new_domain
-      label: new_domain
-      hint: null
+      label: New Domain
+      hint: Enter the new domain name you want to use, for example mynewstore.com.
       type: text
       options: []
       required: true
     - id: 4
       name: domain_change_type
       label: Domain Change Type
-      hint: null
+      hint: Choose the kind of change you are requesting so it is routed to the right team.
       type: select_one
       options:
-      - Domain Name
-      - Domain Status
-      - Domain Type
-      required: false
+      - Change Domain Name
+      - Update Owner or Contact Details
+      - Change Nameservers
+      - Registrar Transfer
+      - Renewal or Status Change
+      - Other
+      required: true
     - id: 5
-      name: other
-      label: other
-      hint: null
+      name: domain_change_other
+      label: Other Change Details
+      hint: If you selected "Other" above, describe the domain change you need.
       type: text
       options: []
       required: false
     - id: 6
       name: reason_for_change
       label: Reason for Change
-      hint: null
+      hint: Explain why you are updating the domain, for example a rebrand or a stop using a third-party registrar.
       type: text
       options: []
       required: true
     - id: 7
       name: additional_comments
       label: Additional Comments
-      hint: null
-      type: note
+      hint: Add any extra context that helps us process the request, such as a launch date or a deadline.
+      type: text
       options: []
       required: false
     - id: 8
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Enter the name of the person responsible for this domain change.
       type: text
       options: []
       required: true
     - id: 9
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Enter the email address of the person we should contact about this request.
       type: email
       options: []
       required: true
     - id: 10
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Enter a phone number in case we need to reach the contact person quickly.
       type: text
       options: []
       required: true
     - id: 11
       name: business_name
       label: Business Name
-      hint: null
+      hint: Enter the legal name of the business that owns the domain.
       type: text
       options: []
       required: true
     - id: 12
-      name: business_status
-      label: Business Status
-      hint: null
+      name: business_address
+      label: Business Address
+      hint: Enter the street address of the business on record for the domain.
       type: text
       options: []
       required: true
     - id: 13
+      name: business_city
+      label: Business City
+      hint: Enter the city where the business is located.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: business_state
+      label: Business State or Province
+      hint: Enter the state or province of the business, for example California.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: business_postal_code
+      label: Business ZIP or Postal Code
+      hint: Enter the ZIP or postal code of the business.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: business_country
+      label: Business Country
+      hint: Enter the country where the business is registered.
+      type: text
+      options: []
+      required: true
+    - id: 17
       name: business_type
       label: Business Type
-      hint: null
+      hint: Choose the type of business entity requesting the change.
       type: select_one
       options:
       - Business
       - Organization
       - Company
-      required: false
-    - id: 14
-      name: other
-      label: other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: business_address
-      label: Business Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: business_city
-      label: Business City
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: business_state
-      label: Business State
-      hint: null
-      type: select_one
-      options:
-      - State 1
-      - State 2
+      - Other
       required: false
     - id: 18
-      name: business_postal_code
-      label: Business Postal Code
-      hint: null
+      name: business_type_other
+      label: Other Business Type
+      hint: If you selected "Other" above, describe your business type.
       type: text
       options: []
-      required: true
+      required: false
     - id: 19
-      name: business_zip_code
-      label: Business Zip Code
-      hint: null
+      name: website_url
+      label: Current Website URL
+      hint: Enter the full URL that currently points to your online store, for example https://mystore.com.
       type: text
       options: []
       required: true
     - id: 20
-      name: business_country
-      label: Business Country
-      hint: null
+      name: new_website_url
+      label: Expected New Website URL
+      hint: Enter the full URL you expect the store to use after the change, for example https://mynewstore.com.
       type: text
       options: []
       required: true
     - id: 21
-      name: website_url
-      label: Website URL
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
       name: ip_address
-      label: IP Address
-      hint: null
+      label: Server IP Address
+      hint: Enter the IP address of the hosting server that should resolve to the domain, if known.
       type: text
       options: []
-      required: true
-    - id: 23
+      required: false
+    - id: 22
       name: port
       label: Port
-      hint: null
+      hint: Enter the port used if your site is served from a non-standard port, otherwise leave blank.
       type: text
       options: []
-      required: true
-    - id: 24
+      required: false
+    - id: 23
       name: timezone
-      label: Timezone
-      hint: null
+      label: Server Timezone
+      hint: Enter the timezone of the server that will host the new domain if it is different from your local timezone.
       type: text
       options: []
-      required: true
-    - id: 25
+      required: false
+    - id: 24
       name: notes
       label: Notes
-      hint: null
-      type: note
+      hint: Enter any other information the domain team should know when processing this request.
+      type: text
       options: []
       required: false

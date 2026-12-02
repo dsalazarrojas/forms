@@ -1,29 +1,27 @@
-# salon_appointment_hours_poll - Help Guide
+# Salon Appointment Hours Poll - Help Guide
 
 ## Purpose
-This form is used to poll salons about their available hours of operation. The form asks salons to indicate whether they are open (yes or no), their preferred hours of operation, days of operation, and time of operation. This data will be used to help stylists and customers determine the best time to make an appointment.
+This poll helps a salon understand when clients and stylists prefer to book appointments, so hours can be set to match real demand. It is used by clients, stylists, and salon managers to share preferred days, preferred time windows, and services of interest.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form questions and select all that apply.
-2. Make sure to answer all required fields, marked with an asterisk (\*).
-3. Select your preferred hours of operation from the list.
-4. Choose the days you are available to work.
-5. Enter your preferred date and time of operation.
-6. Add any additional notes if necessary.
-7. Enter your email address and phone number for contact purposes.
+1. Enter your name and email for follow-up.
+2. Select all preferred days and your usual preferred hours window.
+3. Optionally set your earliest and latest acceptable appointment times.
+4. Choose the services you usually book and add any scheduling constraints.
 
 ## Field-by-Field Explanation
-* **salon_details** (select_multiple, optional): This field allows you to indicate whether your salon is open or not. Select "Yes" if your salon is currently open, or "No" if it is closed.
-* **prefered_hours** (select_one, optional): This field asks you to choose your preferred hours of operation. Select the time slot that best represents your salons hours.
-* **prefered_days** (select_multiple, optional): This field allows you to select the days of the week you are available to work. Choose all days that apply.
-* **preferred_time** (select_one, optional): This field asks you to choose your preferred time of operation. Select the time slot that best represents your salons hours.
-* **notes** (note, optional): This field is for any additional notes you might have about your salons hours of operation.
-* **email** (email, optional): This is your email address that customers and stylists can contact to make appointments.
-* **phone** (text, optional): This is your phone number that customers and stylists can contact to make appointments.
-* **preferred_date** (date, optional): This field is used to select a specific date you are available to work.
-* **preferred_time_ending** (time, optional): This field allows you to select your preferred ending time of operation.
+* **Your Full Name** (`respondent_name`, text, required): How the salon identifies your response.
+* **Email Address** (`respondent_email`, email, required): For poll results or booking updates.
+* **Preferred Days to Visit** (`preferred_days`, select_multiple, required): All days that work for you in a typical week.
+* **Preferred Hours of Day** (`preferred_hours`, select_one, required): General window you prefer.
+* **Earliest Preferred Appointment Time** (`preferred_time_start`, time, optional): Earliest bookable time.
+* **Latest Preferred Appointment Time** (`preferred_time_end`, time, optional): Latest bookable time.
+* **Services You Usually Book** (`service_interest`, select_multiple, optional): Service mix that drives staffing.
+* **Additional Notes** (`additional_notes`, text, optional): Constraints or suggestions.
+
+## Before publishing
+Use poll results to inform — not to promise — schedule changes; confirm staffing and business-hour decisions separately with management. Keep the poll open window and response handling consistent, and ensure you handle contact emails per your privacy notice. No appointment is booked by submitting this poll alone.
 
 ## Tips
-Remember to fill out all required fields to ensure your preferences are accurately recorded. If you have any questions or concerns, please don't hesitate to contact your administrator.
+* Select all days that truly work, not just your favorite, to give the salon useful data.
+* Use notes to flag hard constraints like childcare or commute windows.

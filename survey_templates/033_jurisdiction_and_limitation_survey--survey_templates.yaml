@@ -15,114 +15,86 @@ inputSchema:
     title: Jurisdiction And Limitation Survey
     pages:
     - id: 1
-      name: decision_boundaries
-      label: Decision Boundaries
-      hint: null
+      name: respondent_role
+      label: Your Role
+      hint: Enter your title or role so responses can be grouped by function.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: operational_constraints
-      label: Operational Constraints
-      hint: null
+      name: organization_unit
+      label: Organization or Unit
+      hint: Enter the department, team, or jurisdiction these answers apply to. Optional.
       type: text
       options: []
       required: false
     - id: 3
-      name: decision_making_process
-      label: Decision Making Process
-      hint: null
+      name: decision_authority
+      label: What Decisions Can You Make?
+      hint: Describe the decisions you are authorized to make on your own.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: reporting_requirements
-      label: Reporting Requirements
-      hint: null
+      name: decision_boundaries
+      label: Where Do Your Decision Boundaries Lie?
+      hint: Describe where your authority ends and what you cannot decide without approval.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: data_collection_frequency
-      label: Data Collection Frequency
-      hint: null
+      name: decision_making_process
+      label: Decision-Making Process
+      hint: Briefly describe what happens when a decision falls outside your authority. Optional.
       type: text
       options: []
       required: false
     - id: 6
-      name: decision_boundary_responsibility
-      label: Decision Boundary Responsibility
-      hint: null
+      name: reporting_requirements
+      label: Reporting Requirements
+      hint: Enter who must be informed of decisions and how often. Optional.
       type: text
       options: []
       required: false
     - id: 7
-      name: data_quality
-      label: Data Quality
-      hint: null
+      name: data_constraints
+      label: Limitations on Data
+      hint: Describe any limits on the data you may access, use, or share. Optional.
       type: text
       options: []
       required: false
     - id: 8
-      name: limitation_on_data
-      label: Limitation On Data
-      hint: null
+      name: time_constraints
+      label: Limitations on Time
+      hint: Describe any deadlines or time constraints that apply to your decisions. Optional.
       type: text
       options: []
       required: false
     - id: 9
-      name: limitation_on_time
-      label: Limitation On Time
-      hint: null
+      name: resource_constraints
+      label: Limitations on Resources
+      hint: Describe limits on budget, staffing, or other resources. Optional.
       type: text
       options: []
       required: false
     - id: 10
-      name: limitation_on_resources
-      label: Limitation On Resources
-      hint: null
+      name: geographic_scope
+      label: Geographic Scope
+      hint: Enter the regions or locations your authority covers. Optional.
       type: text
       options: []
       required: false
     - id: 11
-      name: limitation_on_people
-      label: Limitation On People
-      hint: null
+      name: legal_constraints
+      label: Legal or Regulatory Constraints
+      hint: Enter any laws or regulations that limit what you can do. Optional.
       type: text
       options: []
       required: false
     - id: 12
-      name: limitation_on_budget
-      label: Limitation On Budget
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: limitation_on_geography
-      label: Limitation On Geography
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: limitation_on_legal
-      label: Limitation On Legal
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: limitation_on_environmental
-      label: Limitation On Environment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: limitation_on_security
-      label: Limitation On Security
-      hint: null
+      name: other_constraints
+      label: Other Limitations
+      hint: Describe any other constraints not covered above. Optional.
       type: text
       options: []
       required: false

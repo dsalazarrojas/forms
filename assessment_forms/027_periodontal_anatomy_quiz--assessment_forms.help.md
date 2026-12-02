@@ -1,43 +1,33 @@
-<thinking>
-
-To create a user-friendly help guide for the form, I will follow these steps:
-
-1. I will identify the purpose of the form, which seems to be related to assessing dental anatomy.
-2. I will analyze the form's structure and identify its key fields.
-3. I will create a concrete and concise explanation for each field, based on its label, type, and options.
-4. I will use Markdown to create a visually appealing and easy-to-read guide.
-
-Here is the help guide for the "periodontal_anatomy_quiz" form:
-
 # Periodontal Anatomy Quiz - Help Guide
+
 ## Purpose
-The "Periodontal Anatomy Quiz" is a form designed to assess knowledge on periodontal anatomy, specifically the structure and function of the periodontal ligament.
+
+This quiz assesses knowledge of periodontal anatomy, focusing on the structures that support the tooth in the alveolar socket. It is used by dental and hygiene instructors to check understanding before clinical work or as a formative review after a periodontics unit. The form collects the participant's identity and six factual knowledge checks plus an optional comments field.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Start by reading the introduction, which provides a brief overview of the form and its purpose.
-2. Proceed to the "Student Information" section, where you will be asked to provide demographic information about yourself.
-3. In the "Demographic Information Questionnaire" section, provide additional information as required.
-4. Move on to the "Quiz" section, where you will be presented with questions about periodontal anatomy. Select the correct answer for each question.
-5. Finally, submit your answers to review your results.
+1. Enter your name and course or study group so results can be returned to you.
+2. Read each question stem and all four options before selecting the single best answer.
+3. Use the final comments field if a question was unclear or if you want to flag a topic for review.
 
 ## Field-by-Field Explanation
 
-* **Introduction**: A brief introduction to the quiz and its purpose.
-* **Student Information**: Provides demographic information about yourself, which will be used to assess your identity and background. (This field is not required, but providing this information will allow for more accurate results.)
-* **Demographic Information Questionnaire**: Additional questions to gather more information about yourself. (This field is not required, but providing more information will help tailor the quiz results to your specific needs.)
-* **Demographic Information**: Select the correct answer to indicate whether you have the required demographic information. (This field is not required, but selecting "Yes" will indicate that you have the necessary information.)
-* **What is the name of the structure located just below the gum line?**: Choose the correct answer from the options provided. (This field is part of the quiz, and selecting the correct answer will contribute to your overall score.)
-* **Where is the location of the tooth root?**: Select the correct answer from the options provided. (This field is part of the quiz, and selecting the correct answer will contribute to your overall score.)
-* **What is the primary function of the periodontal ligament?**: Choose the correct answer from the options provided. (This field is part of the quiz, and selecting the correct answer will contribute to your overall score.)
-* **What does the periodontal ligament attach to?**: Select the correct answer from the options provided. (This field is part of the quiz, and selecting the correct answer will contribute to your overall score.)
-* **What is the location of the periodontal ligament?**: Choose the correct answer from the options provided. (This field is part of the quiz, and selecting the correct answer will contribute to your overall score.)
-* **What is the primary function of the periodontal ligament?**: Select the correct answer from the options provided. (This field is part of the quiz, and selecting the correct answer will contribute to your overall score.)
+* **Your Name** (`participant_name`, text, required): Your full name for scoring.
+* **Course or Study Group** (`participant_group`, text, optional): Class or cohort identification.
+* **What structure attaches the tooth root to the alveolar bone?** (`question_one`, select_one, required): Periodontal ligament, gingiva, enamel, or dental pulp.
+* **Where is the cementoenamel junction located?** (`question_two`, select_one, required): Boundary between crown and root versus other landmarks.
+* **What is the primary function of the periodontal ligament?** (`question_three`, select_one, required): Support/cushion/transmit forces versus other functions.
+* **Which tissue forms the socket that surrounds the tooth root?** (`question_four`, select_one, required): Alveolar bone versus dentin, cementum, or mucosa.
+* **What type of connective tissue is the gingiva?** (`question_five`, select_one, required): Mucosal classification check.
+* **Which fibers of the periodontal ligament are most numerous and provide the main support against vertical forces?** (`question_six`, select_one, required): Fiber group check — oblique, apical, horizontal, or gingival.
+* **Questions or Comments** (`additional_comments`, note, optional): Optional feedback on the quiz or material.
 
 ## Tips
-* Make sure to select the correct answers for each question, as they will contribute to your overall score.
-* If you are unsure about any question, try to answer based on your best knowledge.
-* Take your time to review your answers before submitting the form.
 
-Note: This help guide is based on the provided YAML fields, and I have made an effort to create a clear and concise explanation for each field. If any field label is unclear or weak, I have explained it based on my best understanding of the form's purpose and structure.
+* Answer without outside references if your instructor has asked for unaided responses.
+* If you are unsure, choose your best reasoned answer — the results help instructors target review, not just assign a grade.
+* Review the periodontal ligament fiber groups and the four periodontal tissues (gingiva, periodontal ligament, cementum, alveolar bone) before retaking.
+
+## Before Publishing
+
+This is an educational knowledge check — it does not certify clinical competence and must not be used to authorize or evaluate patient treatment decisions. Have a qualified dental educator review all stems, options, and answer keys for accuracy before use, and correct any item that could reinforce a misconception. Store identifiable results securely and handle them under your institution's education privacy policy. Do not add items that collect patient health information.

@@ -1,42 +1,31 @@
-# retail_process_automation_application_form - Help Guide
+# Retail Process Automation Application — Help Guide
+
 ## Purpose
-The purpose of this form is to gather information from retail businesses about their current systems, automation goals, and processes to help them identify areas for improvement and potential opportunities for process automation.
 
-## How To Complete This Form
+This form collects applications from retail businesses exploring process automation and system integration. It is used by store owners, operations managers, and IT leads to describe their current systems, the process they want to automate, and integration needs, and by the automation provider or internal team to assess feasibility and scope. Each submission captures business context, current tooling, data sources and formats, and concrete automation goals.
 
-To complete this form, follow these steps:
+## How to Complete This Form
 
-1. Review each section carefully and provide as much detail as possible.
-2. For select multiple fields, select all relevant options.
-3. If a field is marked as "optional", you can leave it blank if it's not applicable to your business.
-4. Be as concise as possible while providing clear and accurate information.
+1. Enter your business name and the best contact person and email for follow-up.
+2. Check the retail systems you currently use and describe the one process you want to automate first, including how it works today and where it hurts.
+3. State your automation goals in measurable terms, then select the data sources, formats, and integration goals that apply.
+4. Add your desired timeline and any constraints or prior attempts, then submit.
 
 ## Field-by-Field Explanation
 
-* **Business Details**: This section collects general information about your business. Please provide a brief description of your business, including its name, location, and contact information.
-* **Current Systems**: Select all retail systems that are currently used in your business, such as POS systems, inventory management, or customer relationship management systems.
-* **Automation Goals**: Describe your goals for retail process automation, including what you hope to achieve and why.
-* **Business Process**: Describe your current retail business process, including any specific steps or tasks involved.
-* **Data Source**: Select all data sources that are used in your business, such as databases, APIs, or external services.
-* **Data Format**: Select the formats in which your data is currently stored or transferred, such as CSV, Excel, or XML.
-* **Integration Goals**: Select all goals for integrating your retail systems, including data integration, process integration, or system integration.
-* **Retail Systems**: List all retail systems currently used in your business, including any custom or proprietary systems.
-* **Data Sources**: List all data sources used in your business, including databases, APIs, or external services.
-* **Data Formats**: List all data formats used in your business, including CSV, Excel, or XML.
-* **Integration Goals List**: List any specific goals for integrating your retail systems, including data integration, process integration, or system integration.
-* **Business Process Description**: Describe your current business process, including any specific steps or tasks involved.
-* **Integration Process**: Describe how you currently integrate your retail systems, including any specific steps or tasks involved.
-* **Data Transformation**: Describe any data transformation processes used in your business, including data conversion or data mapping.
-* **Second Description**: Describe an additional business process, including any specific steps or tasks involved.
-* **Second Integration Process**: Describe how you currently integrate additional retail systems, including any specific steps or tasks involved.
-* **Second Data Transformation**: Describe any additional data transformation processes used in your business, including data conversion or data mapping.
-* **Third Integration Process**: Describe how you currently integrate additional retail systems, including any specific steps or tasks involved.
-* **Another Business Process**: Describe an additional business process, including any specific steps or tasks involved.
-* **Fourth Integration Process**: Describe how you currently integrate additional retail systems, including any specific steps or tasks involved.
-* **Third Data Transformation**: Describe any additional data transformation processes used in your business, including data conversion or data mapping.
-* **Yet Another Business Process**: Describe an additional business process, including any specific steps or tasks involved.
-* **Fifth Integration Process**: Describe how you currently integrate additional retail systems, including any specific steps or tasks involved.
-* **Fourth Data Transformation**: Describe any additional data transformation processes used in your business, including data conversion or data mapping.
-* **Sixth Integration Process**: Describe how you currently integrate additional retail systems, including any specific steps or tasks involved.
+* **Business Name** — Legal or trading name. Required so the reviewer can identify your organization.
+* **Contact Person** — Full name of the person submitting the application.
+* **Contact Email** — Work email for scoping questions and next steps.
+* **Current Retail Systems in Use** — Check all that apply: POS, Inventory Management, CRM, ERP, WMS, E-Commerce Platform, or Other. Helps the team gauge integration complexity.
+* **Primary Process to Automate** — One process to start with, e.g., 'Daily stock reconciliation'. Keep it focused; you can note others in Additional Notes.
+* **Process Description** — 2-4 sentences on steps, frequency, and pain points, e.g., 'Manual counts take 3 hours daily and errors cause stockouts'.
+* **Automation Goals** — Measurable outcome, e.g., 'Cut recount time by 50% and eliminate stockouts'. Avoid vague 'be more efficient' statements.
+* **Primary Data Sources** — Where the data lives: POS Database, ERP, Spreadsheets, Cloud API, Marketplace, or Manual Entry.
+* **Current Data Formats** — Formats you can export: CSV, Excel, XML, JSON/API, PDF, or Other.
+* **Integration Goals** — What needs to connect: Inventory Sync, Order Automation, Reporting, Customer Data, Supplier, or Finance.
+* **Desired Timeline** — When you would like to start, e.g., 'Q3 2026'.
+* **Additional Notes** — Budget range, constraints, or prior automation attempts.
 
-Note: All fields can be left blank if not applicable.
+## Before Publishing
+
+Tailor the system and integration option lists to the services you actually provide — remove or add items so applicants are not asked about tools you cannot support. Automation scoping often involves access to sales, inventory, and customer data; link your privacy notice, data-handling policy, and any NDA or security questionnaire if you will receive system credentials or exports. State your evaluation timeline and that submission does not guarantee a project or pricing. Do not imply guaranteed ROI or compliance with retail labor, tax, or data-protection regulations; outcomes depend on the specific implementation and client environment. If you plan to store credentials or sample data, note retention and deletion practices.

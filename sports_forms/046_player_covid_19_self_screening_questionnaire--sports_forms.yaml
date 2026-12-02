@@ -1,221 +1,198 @@
 inputSchema:
   type: object
   properties:
-    title: player_covid_19_self_screening_questionnaire
+    title: Player COVID-19 Self-Screening Questionnaire
     pages:
     - id: 1
       name: player_name
-      label: player_name
-      hint: null
+      label: Player Name
+      hint: Enter your full name exactly as it appears on your team roster.
       type: text
       options: []
       required: true
     - id: 2
-      name: date_of_symptoms
-      label: date_of_symptoms
-      hint: null
+      name: screening_date
+      label: Date of Screening
+      hint: Select the date of the game or practice you are being screened for.
       type: date
       options: []
       required: true
     - id: 3
       name: contact_with_infected
-      label: contact_with_infected
-      hint: null
-      type: text
-      options: []
+      label: Close Contact With a Confirmed Case
+      hint: Have you spent more than 15 minutes within 6 feet of someone who tested positive for COVID-19 in the past 14 days?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 4
-      name: have_fever
-      label: have_fever
-      hint: null
+      name: travel_history
+      label: Recent Travel
+      hint: Have you traveled internationally or to a high-risk area in the past 14 days?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 5
-      name: have_cough
-      label: have_cough
-      hint: null
+      name: have_fever
+      label: Fever
+      hint: Do you currently have a fever of 100.4°F (38°C) or higher?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 6
-      name: travel_history
-      label: travel_history
-      hint: null
-      type: number
-      options: []
+      name: have_cough
+      label: Cough
+      hint: Do you currently have a new or worsening cough?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: have_diarrhea
-      label: have_diarrhea
-      hint: null
-      type: select_multiple
+      label: Diarrhea
+      hint: Do you currently have diarrhea?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 8
       name: have_sore_throat
-      label: have_sore_throat
-      hint: null
-      type: select_multiple
+      label: Sore Throat
+      hint: Do you currently have a sore throat?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 9
       name: have_runny_nose
-      label: have_runny_nose
-      hint: null
-      type: select_multiple
+      label: Runny Nose
+      hint: Do you currently have a runny nose?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 10
       name: have_headache
-      label: have_headache
-      hint: null
-      type: select_multiple
+      label: Headache
+      hint: Do you currently have a headache?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 11
       name: have_loss_of_smell
-      label: have_loss_of_smell
-      hint: null
-      type: select_multiple
+      label: Loss of Smell
+      hint: Have you recently lost your sense of smell?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 12
       name: have_loss_of_taste
-      label: have_loss_of_taste
-      hint: null
-      type: select_multiple
+      label: Loss of Taste
+      hint: Have you recently lost your sense of taste?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 13
-      name: have_diarrhea
-      label: have_diarrhea_2
-      hint: null
-      type: select_multiple
+      name: have_vomiting
+      label: Vomiting
+      hint: Do you currently have vomiting?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 14
-      name: have_vomiting
-      label: have_vomiting
-      hint: null
-      type: select_multiple
+      name: have_abdominal_pain
+      label: Abdominal Pain
+      hint: Do you currently have abdominal pain?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 15
-      name: have_abdominal_pain
-      label: have_abdominal_pain
-      hint: null
-      type: select_multiple
+      name: have_nausea
+      label: Nausea
+      hint: Do you currently feel nauseated?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 16
-      name: have_nausea
-      label: have_nausea
-      hint: null
-      type: select_multiple
+      name: have_fatigue
+      label: Fatigue
+      hint: Do you currently feel unusually tired or fatigued?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 17
-      name: have_diarrhea_3
-      label: have_diarrhea_3
-      hint: null
-      type: select_multiple
+      name: have_chills
+      label: Chills
+      hint: Do you currently have chills or repeated shaking?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 18
-      name: have_fatigue
-      label: have_fatigue
-      hint: null
-      type: select_multiple
+      name: have_muscle_pain
+      label: Muscle Pain
+      hint: Do you currently have muscle aches or body pain?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 19
-      name: have_chills
-      label: have_chills
-      hint: null
-      type: select_multiple
+      name: have_chest_pain
+      label: Chest Pain
+      hint: Do you currently have chest pain or pressure?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 20
-      name: have_muscle_pain
-      label: have_muscle_pain
-      hint: null
-      type: select_multiple
+      name: have_cough_with_sputum
+      label: Cough With Mucus
+      hint: Does your cough bring up mucus or phlegm?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 21
-      name: have_chest_pain
-      label: have_chest_pain
-      hint: null
-      type: select_multiple
+      name: have_difficulty_breathing
+      label: Difficulty Breathing
+      hint: Do you currently have shortness of breath or trouble breathing?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 22
-      name: have_cough_with_sputum
-      label: have_cough_with_sputum
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 23
-      name: have_difficulty_breathing
-      label: have_difficulty_breathing
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 24
       name: have_congestion
-      label: have_congestion
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 25
-      name: have_sore_throat
-      label: have_sore_throat
-      hint: null
-      type: select_multiple
+      label: Chest Congestion
+      hint: Do you currently feel tightness or pressure in your chest?
+      type: select_one
       options:
       - 'Yes'
       - 'No'

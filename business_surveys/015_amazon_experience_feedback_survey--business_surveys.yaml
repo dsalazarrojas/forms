@@ -5,16 +5,16 @@ inputSchema:
     pages:
     - id: 1
       name: section_introduction
-      label: -- Amazon Experience Feedback Survey --
-      hint: Thank you for shopping with Amazon. Please share your experience to help
+      label: About This Survey
+      hint: Thank you for shopping with us. Please share your experience to help
         us improve.
       type: note
       options: []
       required: false
     - id: 2
       name: section_order_info
-      label: -- Order Information --
-      hint: null
+      label: Order Information
+      hint: Your order details, if you remember them. Used to look up this specific order.
       type: note
       options: []
       required: false
@@ -34,8 +34,8 @@ inputSchema:
       required: false
     - id: 5
       name: section_shopping_experience
-      label: -- Shopping Experience --
-      hint: null
+      label: Shopping Experience
+      hint: How easy shopping on the site felt to you.
       type: note
       options: []
       required: false
@@ -78,7 +78,7 @@ inputSchema:
     - id: 9
       name: customer_reviews
       label: How helpful were customer reviews
-      hint: null
+      hint: Choose the option that best matches how useful you found other customers' reviews.
       type: select_one
       options:
       - Very helpful
@@ -113,8 +113,8 @@ inputSchema:
       required: true
     - id: 12
       name: section_delivery
-      label: -- Delivery Experience --
-      hint: null
+      label: Delivery Experience
+      hint: How your order arrived and how satisfied you were with the delivery.
       type: note
       options: []
       required: false
@@ -133,7 +133,7 @@ inputSchema:
     - id: 14
       name: delivery_accuracy
       label: Was your order delivered on time
-      hint: null
+      hint: Was your order delivered on the estimated date?
       type: select_one
       options:
       - Yes - Earlier than expected
@@ -145,7 +145,7 @@ inputSchema:
     - id: 15
       name: package_condition
       label: What was the condition of your package
-      hint: null
+      hint: Describe the condition your package arrived in.
       type: select_one
       options:
       - Excellent - Perfect condition
@@ -179,8 +179,8 @@ inputSchema:
       required: false
     - id: 18
       name: section_product_quality
-      label: -- Product Quality --
-      hint: null
+      label: Product Quality
+      hint: How well the item matched its description and your expectations.
       type: note
       options: []
       required: false
@@ -198,7 +198,7 @@ inputSchema:
     - id: 20
       name: product_accuracy
       label: Did you receive the correct item
-      hint: null
+      hint: Did you get exactly what you ordered?
       type: select_one
       options:
       - Yes - Exactly as ordered
@@ -209,7 +209,7 @@ inputSchema:
     - id: 21
       name: product_value
       label: How would you rate the value for money
-      hint: null
+      hint: Did the item feel worth the price you paid?
       type: select_one
       options:
       - Excellent value
@@ -219,15 +219,15 @@ inputSchema:
       required: true
     - id: 22
       name: section_customer_service
-      label: -- Customer Service --
-      hint: null
+      label: Customer Service
+      hint: Answer these only if you contacted customer service for this order.
       type: note
       options: []
       required: false
     - id: 23
       name: customer_service_contact
       label: Did you contact customer service
-      hint: null
+      hint: Did you reach out about this order, and through which channel?
       type: select_one
       options:
       - No - No issues
@@ -264,7 +264,7 @@ inputSchema:
     - id: 26
       name: response_time
       label: How satisfied are you with response time
-      hint: null
+      hint: How quickly did customer service respond to your inquiry?
       type: select_one
       options:
       - Very satisfied
@@ -276,15 +276,15 @@ inputSchema:
       required: false
     - id: 27
       name: section_returns
-      label: -- Returns and Refunds --
-      hint: null
+      label: Returns and Refunds
+      hint: Answer these only if you requested a return, refund, or exchange for this order.
       type: note
       options: []
       required: false
     - id: 28
       name: return_request
       label: Did you request a return or refund
-      hint: null
+      hint: Did you start a return, refund, or exchange for this order?
       type: select_one
       options:
       - No - No return needed
@@ -320,8 +320,8 @@ inputSchema:
       required: false
     - id: 31
       name: section_overall
-      label: -- Overall Satisfaction --
-      hint: null
+      label: Overall Satisfaction
+      hint: Your overall impression of the experience.
       type: note
       options: []
       required: false
@@ -352,7 +352,7 @@ inputSchema:
     - id: 34
       name: likelihood_repurchase
       label: How likely are you to shop with Amazon again
-      hint: null
+      hint: How likely are you to place another order with us?
       type: select_one
       options:
       - Definitely will
@@ -363,15 +363,15 @@ inputSchema:
       required: true
     - id: 35
       name: section_feedback
-      label: -- Additional Feedback --
-      hint: null
+      label: Additional Feedback
+      hint: Share anything else about your experience.
       type: note
       options: []
       required: false
     - id: 36
       name: best_aspect
       label: What did you like best about your experience
-      hint: null
+      hint: What stood out most positively about your order and delivery?
       type: text
       options: []
       required: false
@@ -385,18 +385,18 @@ inputSchema:
     - id: 38
       name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Anything else you would like the team to know about your experience.
       type: text
       options: []
       required: false
     - id: 39
       name: contact_permission
       label: May we contact you for follow-up
-      hint: null
+      hint: Choose Yes only if you are comfortable being contacted about your feedback.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 40
       name: email_followup

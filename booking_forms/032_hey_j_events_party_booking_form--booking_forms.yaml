@@ -1,192 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: hey_j_events_party_booking_form
+    title: Hey J Events Party Booking Form
     pages:
     - id: 1
-      name: party_booking_form
-      label: Party Booking Form
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: last_name
+      label: Last Name
+      hint: Enter your last name.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: number_of_guests
-      label: Number of Guests
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where booking confirmation should be sent.
       type: email
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number the events team can call to confirm your booking.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      required: true
+    - id: 5
+      name: party_type
+      label: Party Type
+      hint: Select the kind of celebration you are planning.
       type: select_one
       options:
-      - Tool 1
-      - Tool 2
-      - Tool 3
-      required: false
-    - id: 9
-      name: submitted_by
-      label: Submitted by
-      hint: null
+      - Birthday Party
+      - Baby Shower
+      - Bridal Shower
+      - Corporate Event
+      - Anniversary
+      - Graduation Party
+      - Other
+      required: true
+    - id: 6
+      name: party_date
+      label: Party Date
+      hint: Enter the date you would like to hold the party.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: party_time
+      label: Party Start Time
+      hint: Enter the time the party is scheduled to start.
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: number_of_guests
+      label: Number of Guests
+      hint: Enter how many guests you expect, so we can size the space, catering, and staff.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: venue
+      label: Venue or Address
+      hint: Enter the venue name and address, or type "At my home" if the party is at home.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: submit_time
-      label: Submit Time
-      hint: null
-      type: time
+      name: theme_or_decor
+      label: Theme or Decor Requests
+      hint: Describe any theme, color scheme, or decor you have in mind. Optional.
+      type: text
       options: []
       required: false
     - id: 11
-      name: submit_date
-      label: Submit Date
-      hint: null
-      type: date
+      name: catering_needs
+      label: Catering Needs
+      hint: Note any food, drink, or catering preferences. Optional.
+      type: text
       options: []
       required: false
     - id: 12
-      name: submitted_by_tool
-      label: Submitted By Tool
-      hint: null
-      type: select_one
+      name: entertainment
+      label: Entertainment and Activities
+      hint: Select any entertainment or activities you would like. Choose all that apply.
+      type: select_multiple
       options:
-      - Tool 1
-      - Tool 2
-      - Tool 3
+      - DJ
+      - Photo Booth
+      - Face Painting
+      - Balloon Artist
+      - Games
+      - Other
       required: false
     - id: 13
-      name: category
-      label: Category
-      hint: null
+      name: notes
+      label: Special Requests or Notes
+      hint: Add any other details that will help us plan your party. Optional.
       type: text
       options: []
       required: false
     - id: 14
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
+      name: how_heard
+      label: How Did You Hear About Us
+      hint: Select how you found Hey J Events. Optional.
+      type: select_one
+      options:
+      - Referral
+      - Website
+      - Social Media
+      - Previous Event
+      - Other
       required: false
     - id: 15
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: assigned_tool_name
-      label: Assigned Tool Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: category_name
-      label: Category Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: assigned_jim
-      label: Assigned Jim
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: assigned_jim_name
-      label: Assigned Jim Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: assigned_jim_s_tool
-      label: Assigned Jim's Tool
-      hint: null
+      name: deposit_acknowledgement
+      label: Deposit and Confirmation Acknowledgement
+      hint: Confirm you understand that a deposit may be required to confirm your booking.
       type: select_one
       options:
-      - Tool 1
-      - Tool 2
-      - Tool 3
-      required: false
-    - id: 22
-      name: category_name
-      label: Category Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: category_id
-      label: Category ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitted_at
-      label: Submitted at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: submitted_by_jim
-      label: Submitted by Jim
-      hint: null
-      type: select_one
-      options:
-      - Tool 1
-      - Tool 2
-      - Tool 3
-      required: false
+      - Yes, I understand
+      - 'No'
+      required: true

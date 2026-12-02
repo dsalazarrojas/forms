@@ -1,57 +1,36 @@
-# scrabble_event_registration - Help Guide
+# Scrabble Event Registration - Help Guide
+
 ## Purpose
-This form is used to collect registration information from participants for a Scramble event. It helps event organizers track attendance, participant details, and event preferences.
+
+This form registers players for a Scrabble club event, whether it is a casual club night or a structured tournament. Club organizers use it to collect each player's name and contact details, confirm the event date, and plan check-in around arrival times. The responses also help organizers gauge experience levels so players can be matched into sensible groups and offered the right games.
 
 ## How To Complete This Form
 
 To complete this form, follow these steps:
 
-1. Fill in the **Event Details** field with a brief description of the event.
-2. Select the **Participants** you are registering:
-	* Choose the **Name**, **Email**, and **Phone** for each participant.
-3. Confirm your **Sign Up** status:
-	* Select **True** if you will be attending the event.
-4. Provide your **RSVP Date** and **RSVP Time** for the event.
-5. Share your **Player Experience**:
-	* Choose your level of experience: **Beginner**, **Intermediate**, or **Advanced**.
-6. Provide details about the **Game Nights** and **Game Nights Frequency** you prefer.
-7. Select the type of event you are interested in:
-	* Choose between **Tournaments** or **Club Nights**.
-8. Choose the **Tournament Type**:
-	* Select **Online** or **Offline**.
-9. Confirm the **Tournament Size**.
-10. Choose the game you want to play:
-	* Select between **Boggle**, **Scattergories**, or **Crosswords**.
-11. Enter your **Check In** and **Check Out** times.
-12. Provide any additional **Notes** about the event or participant preferences.
-13. Finally, select your **RSVP Status**:
-	* Choose **Pending**, **Confirmed**, or **Cancelled**.
+1. Enter your **Full Name** and **Email Address**; both are required so we can send your confirmation.
+2. Add an optional **Phone Number** if you'd like us to have a backup way to reach you.
+3. Select your **Player Experience** level so we can place you in the right group.
+4. Choose an **Event Preference** — a structured tournament or a casual club night — if you have one.
+5. Pick the **Game Preference** you would most like to play: Boggle, Scattergories, or Crosswords.
+6. Select the **Event Date** for the event you are registering for.
+7. Enter your planned **Check-In Time** so we can space out arrivals.
+8. Estimate how many **Game Nights Per Month** you expect to attend.
+9. Use **Notes** to tell us about accessibility needs or a guest you plan to bring.
 
 ## Field-by-Field Explanation
 
-* **Event Details** (`event_details`): A short description of the event.
-* **Participants** (`participants`): Choose the participant(s) you are registering.
-	+ **Name** (`name`): The participant's full name.
-	+ **Email** (`email`): The participant's email address.
-	+ **Phone** (`phone`): The participant's phone number.
-* **Sign Up** (`sign_up`): Confirm if you will be attending the event.
-* **RSVP Date** (`rsvp_date`): The date you plan to attend the event.
-* **RSVP Time** (`rsvp_time`): The time you plan to attend the event.
-* **Player Experience** (`player_experience`): Choose your level of experience: **Beginner**, **Intermediate**, or **Advanced**.
-* **Game Nights** (`game_nights`): Number of game nights you want to attend.
-* **Game Nights Frequency** (`game_nights_frequency`): Frequency of game nights you prefer.
-* **Tournament** (`tournament`): Choose between **Tournaments** or **Club Nights**.
-* **Tournament Type** (`tournament_type`): Select **Online** or **Offline**.
-* **Tournament Size** (`tournament_size`): Confirm the size of the tournament you want to attend.
-* **Game** (`game`): Choose the game you want to play: **Boggle**, **Scattergories**, or **Crosswords**.
-* **Check In** (`check_in`): Enter your check-in time.
-* **Check Out** (`check_out`): Enter your check-out time.
-* **Notes** (`notes`): Add any additional information about the event or participant preferences.
-* **RSVP Status** (`rsvp_status`): Confirm your RSVP status: **Pending**, **Confirmed**, or **Cancelled**.
-* **Name** (`event_name`): Enter your name.
-* **Email** (`player_email`): Enter your email address.
-* **Phone** (`phone`): Enter your phone number.
-* **Experience** (`player_experience`): Describe your experience.
-* **Status** (`rsvp_status_text`): Enter your RSVP status in text form.
-* **Check In Time** (`check_in_time`): Enter your check-in time.
-* **Event Details** (`event_details_text`): Enter any additional event details.
+* **Full Name** (`player_name`): Your full name as it should appear on the attendance list. Required.
+* **Email Address** (`player_email`): The address where we will send your confirmation and event updates. Required.
+* **Phone Number** (`phone`): Optional. We will only call if we need to reach you about a last-minute change.
+* **Player Experience** (`player_experience`): Beginner, Intermediate, or Advanced — choose what best describes your play. Required.
+* **Event Preference** (`event_preference`): Whether you would prefer a structured tournament or a casual club night.
+* **Game Preference** (`game`): The word game you would most like to play: Boggle, Scattergories, or Crosswords.
+* **Event Date** (`rsvp_date`): The date of the event you are registering for. Required.
+* **Check-In Time** (`rsvp_time`): Your planned arrival time so the organizers can space out check-in.
+* **Game Nights Per Month** (`game_nights`): Roughly how many club nights per month you expect to attend.
+* **Notes** (`notes`): Anything else we should know, such as accessibility needs or a guest you are bringing.
+
+## Before Publishing
+
+This is a small club event form and collects only contact details, not payment or sensitive personal data, so no special compliance review is required. If the venue has a capacity limit, mention it in the event description so players know attendance may be capped, and set a registration cutoff that matches when you need final numbers for the venue. Confirm the event date shown in the form matches the venue booking before sharing the link. If you plan to take photos at the event, add a note to the event description so players can opt out in the **Notes** field.

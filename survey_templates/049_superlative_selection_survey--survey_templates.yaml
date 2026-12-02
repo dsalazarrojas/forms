@@ -1,180 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: Superlative Selection Survey
+    title: School Superlative Selection Survey
     pages:
     - id: 1
       name: school_name
-      label: School name
-      hint: null
+      label: School Name
+      hint: Enter the name of the school conducting the superlative selections.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: school_email
-      label: School email
-      hint: null
-      type: email
+      name: nominator_name
+      label: Your Full Name
+      hint: Enter your full name as the person submitting this nomination.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: name_nominated
-      label: Name nominated
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: award_category
-      label: Award Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: name_of_nominator
-      label: Name of nominator
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: school_address
-      label: School address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: award_nominator_email
-      label: Nominator email
-      hint: null
+      name: nominator_email
+      label: Your Email Address
+      hint: Enter your email address for confirmation or follow-up.
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: nominator_role
+      label: Your Role
+      hint: Select the role that best describes you at the school.
+      type: select_one
+      options:
+      - Student
+      - Teacher
+      - Staff
+      - Parent or Guardian
+      - Other
+      required: true
+    - id: 5
+      name: nominee_name
+      label: Nominee Name
+      hint: Enter the full name of the person you are nominating.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: award_category
+      label: Superlative Category
+      hint: Select the superlative category for this nomination.
+      type: select_one
+      options:
+      - Most Likely to Succeed
+      - Best All Around
+      - Most Creative
+      - Most Athletic
+      - Most Spirited
+      - Best Leader
+      - Other
+      required: true
+    - id: 7
+      name: grade_level
+      label: Nominee Grade or Class
+      hint: Enter the grade, class, or group of the nominee (e.g., Senior Class of 2026).
+      type: text
       options: []
       required: false
     - id: 8
-      name: nominator_phone
-      label: Nominator phone
-      hint: null
+      name: reason_for_nomination
+      label: Reason for Nomination
+      hint: In a few sentences, explain why this person deserves this superlative.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: nominator_note
-      label: Nominator note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: award_nominator_title
-      label: Award Nominator title
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other context that supports your nomination.
       type: text
-      options: []
-      required: false
-    - id: 11
-      name: award_nominator_position
-      label: Award Nominator position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: award_nominator_organisation
-      label: Award Nominator organisation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: award_nominator_phone
-      label: Award Nominator phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: award_nominator_email
-      label: Award Nominator email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: award_nominator_note
-      label: Award Nominator note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: award_nominated_name
-      label: Award Nominated name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: award_nominated_position
-      label: Award Nominated position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: award_nominated_organisation
-      label: Award Nominated organisation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: award_nominated_email
-      label: Award Nominated email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: award_nominated_phone
-      label: Award Nominated phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: award_nominated_note
-      label: Award Nominated note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: award_nominated_title
-      label: Award Nominated title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: award_nominated_organisation
-      label: Award Nominated organisation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: nominator_nominator_name
-      label: Nominator nominator name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: nominator_nominator_email
-      label: Nominator nominator email
-      hint: null
-      type: email
       options: []
       required: false

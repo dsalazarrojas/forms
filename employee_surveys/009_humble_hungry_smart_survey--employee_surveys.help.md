@@ -1,66 +1,50 @@
-# humble_hungry_smart_survey - Help Guide
+# Humble Hungry Smart Teammate Feedback Survey - Help Guide
+
 ## Purpose
-This survey is designed to gather feedback and performance metrics from team members and possibly from managers. It's a mix of dropdowns, date/time fields, and text areas that aim to collect data on team development, goals, submission status, and comments.
+
+This survey collects honest peer feedback on how consistently a teammate shows the three team-player traits: humble (puts the team before ego), hungry (self-motivated and driven), and people smart (reads situations and colleagues well). Team members fill it out for one colleague at a time, rating each trait and backing the ratings up with a concrete example. Managers and HR use the combined responses to spot strengths, plan coaching, and build development goals — not to ambush anyone. Expect to spend about five minutes per teammate.
 
 ## How To Complete This Form
-To fill out this form, follow these steps:
 
-1. Start with the introduction page.
-2. Select your team members from the dropdown list.
-3. Choose your feedback questions from the available options.
-4. Rate the team's performance using the number field.
-5. Provide feedback in the text area.
-6. Add any additional comments.
-7. Select the submission status.
-8. Choose the submission date and time.
-9. Select the team development areas.
-10. Choose the submission status again.
-11. Add any submission comments.
-12. Enter the manager's name.
-13. Enter the team lead's name.
-14. Select if team members are aware of the survey.
-15. Choose the survey completion date and time.
-16. Select the survey submission status.
-17. Enter the team development goals.
-18. Add feedback questions comments.
-19. Add submission notes.
-20. Add survey completion comments.
-21. Enter the submission date.
-22. Enter team development areas comments.
-23. Add manager notes.
+To complete this form, follow these steps:
+
+1. Enter the name of the teammate you are reviewing — one survey per person.
+2. Say how long you have worked closely with them.
+3. Rate how often they show each of the three traits: humble, hungry, and people smart.
+4. Optionally give an overall collaboration rating from 1 to 10.
+5. Write one specific recent example that shows what your ratings are based on.
+6. Select up to two growth areas and add a single practical suggestion.
+7. Add anything else worth knowing about working with them.
+8. Read the privacy note, add confidential comments for HR only if needed, then submit.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (`intro_page`, note, required: false): This is a page with a brief introduction to the survey.
-* **Team Members** (`team_members`, select_multiple, required: false): Select the team members you're providing feedback on.
-* **Feedback Questions** (`feedback_questions`, select_one, required: false): Choose the feedback questions you'd like to answer.
-* **Performance Rating** (`performance_rating`, number, required: false): Rate the team's performance using a number.
-* **Feedback** (`feedback`, text, required: false): Provide your feedback on the team's performance.
-* **Additional Comments** (`additional_comments`, text, required: false): Add any additional comments you'd like to make.
-* **Submission Date** (`submission_date`, date, required: false): Select the submission date.
-* **Submission Time** (`submission_time`, time, required: false): Select the submission time.
-* **Team Development Areas** (`team_development_areas`, select_multiple, required: false): Select the team development areas.
-* **Submission Status** (`submission_status`, select_one, required: true): Choose the submission status.
-* **Submission Date and Time** (`submission_date_time`, date, required: false): Select the submission date and time.
-* **Submission Comments** (`submission_comments`, text, required: false): Add any submission comments.
-* **Manager Name** (`manager_name`, text, required: false): Enter the manager's name.
-* **Team Lead Name** (`team_lead_name`, text, required: false): Enter the team lead's name.
-* **Team Members Aware of Survey** (`team_members_aware_of_survey`, select_one, required: false): Select if team members are aware of the survey.
-* **Survey Completion Date** (`survey_completion_date`, date, required: false): Select the survey completion date.
-* **Survey Completion Time** (`survey_completion_time`, time, required: false): Select the survey completion time.
-* **Survey Submission Status** (`survey_submission_status`, select_one, required: false): Select the survey submission status.
-* **Team Development Goals** (`team_development_goals`, text, required: false): Enter the team development goals.
-* **Feedback Questions Comments** (`feedback_questions_comments`, text, required: false): Add feedback questions comments.
-* **Submission Notes** (`submission_notes`, text, required: false): Add submission notes.
-* **Survey Completion Comments** (`survey_completion_comments`, text, required: false): Add survey completion comments.
-* **Submission Date** (`submission_date`, date, required: false): Select the submission date.
-* **Team Development Areas Comments** (`team_development_areas_comments`, text, required: false): Add team development areas comments.
-* **Manager Notes** (`manager_notes`, text, required: false): Enter the manager's notes.
-* **Survey Submission Date** (`survey_submission_date`, date, required: false): Select the survey submission date.
+* **About this survey** (`intro_page`, note): Reminder of what you are rating and why.
+* **Teammate being reviewed** (`team_members`, text, required): The colleague this feedback is about; complete one survey per person.
+* **How long have you worked closely with this teammate?** (`feedback_questions`, select_one, required): How much direct observation your answers are based on.
+* **How often do they stay humble?** (`submission_status`, select_one, required): Humble means putting the team first, owning mistakes, and sharing credit.
+* **How often do they show hunger?** (`team_members_aware_of_survey`, select_one, required): Hungry means self-motivated — hard work, follow-through, drive.
+* **How often do they show people smarts?** (`survey_submission_status`, select_one, required): Smart means communicating well and handling group dynamics thoughtfully.
+* **Overall collaboration rating (1-10)** (`performance_rating`, number, optional): Your gut rating as a collaborator, from very difficult to exceptional.
+* **Example of these traits in action** (`feedback`, text, required): One specific situation — what happened and what they did — that supports your ratings.
+* **Growth areas** (`team_development_areas`, select_multiple, optional): Up to two areas to develop; leave empty if none apply.
+* **One suggestion to help them grow** (`team_development_goals`, text, optional): A practical idea phrased the way you would say it face to face.
+* **Anything else about working with them** (`additional_comments`, text, optional): Context the ratings miss, like behavior with clients or under deadline pressure.
+* **Privacy note** (`notes`, note): Explains who sees responses and how your identity is handled.
+* **Confidential comments for HR only** (`submission_comments`, text, optional): Sensitive concerns meant for HR rather than the direct manager.
+* **Manager coordinating this review** (`manager_name`, text, optional): Who is collecting these surveys, if known.
+* **Team lead for the reviewed teammate** (`team_lead_name`, text, optional): Their day-to-day lead, if different from the manager.
+* **Date completed** (`submission_date`, date, optional): Today's date.
+* **Time completed** (`submission_time`, time, optional): Roughly when you finished.
+* **Survey administrator notes** (`manager_notes`, text, optional): For the manager summarizing themes later — leave blank as a respondent.
 
 ## Tips
 
-* Please fill out the form as thoroughly and accurately as possible.
-* If you're unsure about any field, you can always ask for clarification.
-* Remember to save your progress and review your completed form before submission.
-* If you have any questions or concerns, feel free to contact the team.
+* Ratings without examples get discounted — always include the concrete story.
+* Describe behavior, not personality: "missed two handoffs in March" beats "unreliable person."
+* Be as fair to their strengths as to their weaknesses; balanced feedback is more credible.
+* Use the HR-only field for genuinely sensitive matters, not everyday frustrations.
+
+## Before Publishing
+
+Remember that this survey supports professional development — it is not a formal performance evaluation and does not replace your company's review or disciplinary processes. Responses go to the manager and HR, so treat the confidentiality note realistically: write everything as if the teammate could eventually read it, because written examples may be discussed with them. If a response raises conduct or safety concerns, raise it directly with HR instead of relying on this form alone. Complete surveys based on direct observation only — secondhand impressions should be labeled as such.

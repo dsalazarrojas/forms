@@ -4,207 +4,116 @@ inputSchema:
     title: Threshold Configuration Form
     pages:
     - id: 1
-      name: conditions
-      label: Conditions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: threshold
-      label: threshold
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: notification_method
-      label: notification_method
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: action
-      label: action
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: notification_method_name
-      label: notification_method_name
-      hint: null
+      name: configuration_name
+      label: Configuration Name
+      hint: Enter a short, unique name for this threshold rule (e.g., High CPU Alert).
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 2
+      name: metric_name
+      label: Metric or Condition to Monitor
+      hint: Describe the metric this threshold watches (e.g., CPU usage, error count, delivery time).
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: threshold_value
-      label: threshold_value
-      hint: null
+      label: Threshold Value
+      hint: Enter the numeric value that triggers the alert or action.
       type: number
       options: []
       required: true
-    - id: 7
-      name: action_name
-      label: action_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: action_method
-      label: action_method
-      hint: null
+    - id: 4
+      name: threshold_unit
+      label: Threshold Unit
+      hint: Choose the unit for the value above.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Percent (%)
+      - Count
+      - Milliseconds (ms)
+      - Seconds (s)
+      - Minutes
+      - Dollars ($)
+      - Other
       required: true
-    - id: 9
+    - id: 5
+      name: comparison_operator
+      label: Trigger Condition
+      hint: Select when the threshold is considered breached.
+      type: select_one
+      options:
+      - Greater Than Threshold
+      - Greater Than or Equal To
+      - Less Than Threshold
+      - Less Than or Equal To
+      - Equal To
+      required: true
+    - id: 6
+      name: evaluation_frequency
+      label: Evaluation Frequency
+      hint: How often should the system check this threshold?
+      type: select_one
+      options:
+      - Every Minute
+      - Every 5 Minutes
+      - Every 15 Minutes
+      - Hourly
+      - Daily
+      required: true
+    - id: 7
+      name: notification_method
+      label: Notification Method
+      hint: Choose how the system should notify you when the threshold is breached.
+      type: select_multiple
+      options:
+      - Email
+      - SMS
+      - Slack or Teams Message
+      - In-App Notification
+      - Webhook
+      required: true
+    - id: 8
       name: notification_recipients
-      label: notification_recipients
-      hint: null
+      label: Notification Recipients
+      hint: Enter email addresses or channel names to notify, separated by commas.
       type: text
       options: []
+      required: true
+    - id: 9
+      name: automated_action
+      label: Automated Action on Breach
+      hint: Select what the system should do automatically, if anything.
+      type: select_one
+      options:
+      - No Automated Action — Notify Only
+      - Create Ticket or Task
+      - Scale Resources
+      - Throttle or Pause Process
+      - Send Escalation Alert
       required: false
     - id: 10
-      name: condition
-      label: condition
-      hint: null
-      type: text
+      name: effective_date
+      label: Effective Date
+      hint: When should this threshold configuration go into effect?
+      type: date
       options: []
       required: false
     - id: 11
-      name: threshold_unit
-      label: threshold_unit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional — add context, links to dashboards, or reason for this threshold.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: frequency
-      label: frequency
-      hint: null
+      name: configuration_status
+      label: Configuration Status
+      hint: Select whether this rule should be active immediately.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: notification_method_2
-      label: notification_method_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: notification_method_3
-      label: notification_method_3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: action_2
-      label: action_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: action_3
-      label: action_3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: notification_recipients_2
-      label: notification_recipients_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: action_name_2
-      label: action_name_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: threshold_value_2
-      label: threshold_value_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: threshold_unit_2
-      label: threshold_unit_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: frequency_2
-      label: frequency_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: notification_method_3
-      label: notification_method_3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: action_3
-      label: action_3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: action_name_3
-      label: action_name_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: threshold_value_3
-      label: threshold_value_3
-      hint: null
-      type: number
-      options: []
-      required: false
+      - Active
+      - Inactive — Draft
+      - Paused for Review
+      required: true

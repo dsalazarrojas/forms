@@ -1,27 +1,34 @@
-# liturgy_registration_form - Help Guide
+# Liturgy Registration Form - Help Guide
+
 ## Purpose
-This form is used to register for a liturgy event. It collects your name, date of the event, time of the event, contact phone number, email, and any additional notes you would like to provide.
+
+This form registers individuals or families to attend a scheduled liturgy service. It is used by parishioners and guests to reserve a place, and by organizers or parish staff to plan seating, assign volunteer roles, and communicate last-minute changes. Fields collect contact information, the service date and location, the size of the attending party, and any special requests.
 
 ## How To Complete This Form
 
-*   To complete this form, please start by ensuring that you have read and understood the information provided on the form purpose and instructions above.
-*   Review each field carefully and fill in the required information accurately.
-*   For each field, please use the format and guidelines provided below.
+1. Enter your full name and contact details so the organizer can confirm your registration.
+2. Select the liturgy date and time you plan to attend, and note the parish or location if more than one is offered.
+3. Indicate how many people are in your party and whether you are volunteering in a specific role.
+4. Add any accessibility or seating notes before submitting.
 
 ## Field-by-Field Explanation
 
-*   **Name**: <label> (Name, text, optional): Enter your full name as you would like it to be displayed for the event.
-*   **Date**: <label> (Date, date, optional): Enter the date of the event you are registering for.
-*   **Event**: <label> (Event, text, optional): Enter the name of the event you are registering for.
-*   **Time**: <label> (Time, time, optional): Enter the time of the event you are registering for.
-*   **Phone**: <label> (Phone, text, optional): Enter your phone number for contact purposes.
-*   **Email**: <label> (Email, email, optional): Enter your email address for contact purposes.
-*   **Notes**: <label> (Notes, note, optional): Add any additional notes about your registration, such as any special requests or accommodations you require.
-*   **Assigned Tool**: <label> (Assigned Tool, select_one, optional): Select the tool you have been assigned to use during the liturgy event.
-*   **Notes**: <label> (Notes, note, optional): Add any additional notes about your tool assignment, such as the specific settings or configurations required.
+* **Full Name** (`full_name`, text, required): Your name as it should appear on the registration list.
+* **Email Address** (`email_address`, email, required): Used for confirmation and any updates about the service.
+* **Phone Number** (`phone_number`, text, optional): An alternate way to reach you if plans change.
+* **Liturgy Date** (`liturgy_date`, date, required): The date of the service you wish to attend.
+* **Liturgy Time** (`liturgy_time`, time, optional): The scheduled start time of the liturgy.
+* **Parish or Location** (`parish_or_location`, text, optional): The church or chapel for this liturgy, when multiple sites are available.
+* **Number of Attendees** (`number_of_attendees`, number, required): Total people in your party, including yourself.
+* **Role or Participation** (`role_or_participation`, select_one, optional): Whether you are attending as a congregant or serving as choir, reader, altar server, or volunteer.
+* **Special Requests or Notes** (`special_requests`, text, optional): Accessibility needs, seating preferences, or other information for the organizer.
+
+## Before Publishing
+
+Tune this form to your parish calendar — list only dates and locations that are actually scheduled, and remove any role options you are not staffing for this liturgy. Registration through this form is for planning purposes; it does not replace pastoral guidance or guarantee seating if capacity is reached, so include clear instructions for waitlists or overflow. Keep attendee contact details private to your organizing team and avoid requesting sensitive personal data you do not need to run the service.
 
 ## Tips
 
-*   Be accurate and thorough when filling in your registration details.
-*   Use clear and concise language in your notes field.
-*   If you have any questions or concerns, do not hesitate to reach out to your administrator or team lead for assistance.
+* Register each household or group once and give the accurate attendee count to help with seating.
+* If you volunteered for a role, arrive early so the coordinator can confirm assignments.
+* Contact the parish office directly if your selected date is fully booked or you need to change your registration.

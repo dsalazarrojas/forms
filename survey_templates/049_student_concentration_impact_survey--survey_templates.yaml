@@ -1,116 +1,120 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Student Concentration Impact Survey
     pages:
     - id: 1
-      name: focus_areas
-      label: Focus Areas
-      hint: null
-      type: text
-      options: []
+      name: education_level
+      label: Current Education Level
+      hint: Select the level that best describes you this term
+      type: select_one
+      options:
+      - Middle School
+      - High School
+      - Undergraduate
+      - Graduate or Professional
+      - Other
       required: true
     - id: 2
-      name: classroom_distractions
-      label: Classroom Distractions
-      hint: null
-      type: text
-      options: []
+      name: study_environment
+      label: Primary Study Environment
+      hint: Where you do most of your focused study work
+      type: select_one
+      options:
+      - Quiet Room at Home
+      - Shared Room at Home
+      - Library
+      - Classroom or Study Hall
+      - Cafe or Public Space
+      - Other
       required: true
     - id: 3
-      name: study_habits
-      label: Study Habits
-      hint: null
-      type: note
-      options: []
+      name: concentration_difficulty
+      label: How Often Do You Have Difficulty Concentrating
+      hint: During study or classroom time in the past month
+      type: select_one
+      options:
+      - Rarely
+      - Sometimes
+      - Often
+      - Almost Always
       required: true
     - id: 4
-      name: student_focus
-      label: Student Focus
-      hint: null
+      name: distraction_factors
+      label: Main Factors That Distract You
+      hint: Select all that apply to you
       type: select_multiple
       options:
-      - Focus on one task
-      - Focus on multiple tasks
-      - Distracted
+      - Noise Around Me
+      - Phone or Social Media Notifications
+      - Fatigue or Sleepiness
+      - Stress or Anxiety
+      - Conversations Nearby
+      - Classroom Temperature or Lighting
       - Other
-      required: true
+      required: false
     - id: 5
-      name: classroom_environment
-      label: Classroom Environment
-      hint: null
+      name: focus_duration
+      label: How Long Can You Focus Without a Break
+      hint: Your typical uninterrupted focus period
       type: select_one
       options:
-      - Quiet
-      - Loud
-      - Both
-      - Other
-      required: true
+      - Less Than 15 Minutes
+      - 15 to 30 Minutes
+      - 31 to 60 Minutes
+      - More Than 60 Minutes
+      required: false
     - id: 6
-      name: time_management
-      label: Time Management
-      hint: null
+      name: time_management_habits
+      label: How Would You Describe Your Time Management
+      hint: Choose the statement closest to your routine
       type: select_one
       options:
-      - On time
-      - Late
-      - Both
-      - Other
-      required: true
+      - I Plan Ahead and Start Early
+      - I Sometimes Start Late but Finish on Time
+      - I Often Rush to Meet Deadlines
+      - I Have No Consistent Routine
+      required: false
     - id: 7
-      name: student_attention
-      label: Student Attention
-      hint: null
+      name: attention_in_class
+      label: Where Does Your Attention Go in Class
+      hint: Select the areas you most often focus on
       type: select_multiple
       options:
-      - Focus on lectures
-      - Focus on notes
-      - Focus on reading
-      - Focus on other
-      - Distracted
-      required: true
+      - Listening to the Lecturer
+      - Taking Notes
+      - Reading Handouts or Slides
+      - Group Discussion
+      - I Get Distracted and Lose Track
+      required: false
     - id: 8
-      name: study_spaces
-      label: Study Spaces
-      hint: null
-      type: note
-      options: []
-      required: true
+      name: strategies_used
+      label: Strategies You Use to Improve Concentration
+      hint: Select any strategies you currently use
+      type: select_multiple
+      options:
+      - Phone on Silent or Away
+      - Study Schedule or Pomodoro Timer
+      - Noise Cancelling Headphones
+      - Breaks With Movement
+      - Study Group Accountability
+      - None Yet
+      required: false
     - id: 9
-      name: focus_areas
-      label: Focus Areas
-      hint: null
+      name: impact_on_performance
+      label: How Has Concentration Affected Your Performance
+      hint: Overall effect you have noticed on grades or learning
+      type: select_one
+      options:
+      - Significant Negative Impact
+      - Some Negative Impact
+      - No Clear Impact
+      - Positive Impact When I Can Focus
+      required: false
+    - id: 10
+      name: additional_comments
+      label: Anything Else About Concentration You Want to Share
+      hint: Optional detail about what helps or hinders your focus
       type: text
       options: []
-      required: true
-    - id: 10
-      name: time_management
-      label: Time Management
-      hint: null
-      type: select_one
-      options:
-      - On time
-      - Late
-      - Both
-      - Other
-      required: true
-    - id: 11
-      name: focus_on_tasks
-      label: Focus on Tasks
-      hint: null
-      type: select_one
-      options:
-      - Focus on one task
-      - Focus on multiple tasks
-      required: true
+      required: false

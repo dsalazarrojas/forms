@@ -6,7 +6,8 @@ inputSchema:
     - id: 1
       name: section_intro
       label: -- Biscuit Delivery Order --
-      hint: null
+      hint: Welcome to the biscuit delivery order form. Work through each section
+        below to place your order.
       type: note
       options: []
       required: false
@@ -20,7 +21,7 @@ inputSchema:
     - id: 3
       name: section_customer_info
       label: -- Customer Information --
-      hint: null
+      hint: Tell us where to deliver your biscuits and how to reach you.
       type: note
       options: []
       required: false
@@ -76,7 +77,7 @@ inputSchema:
     - id: 11
       name: section_order_details
       label: -- Order Details --
-      hint: null
+      hint: Choose when you would like your biscuits delivered.
       type: note
       options: []
       required: false
@@ -101,7 +102,7 @@ inputSchema:
     - id: 14
       name: section_biscuit_selection
       label: -- Biscuit Selection --
-      hint: null
+      hint: Pick your biscuit varieties and how many dozen of each.
       type: note
       options: []
       required: false
@@ -179,7 +180,8 @@ inputSchema:
     - id: 21
       name: section_special_requests
       label: -- Special Requests --
-      hint: null
+      hint: Tell us about dietary needs, baking style, packaging, or anything else
+        we should know.
       type: note
       options: []
       required: false
@@ -230,28 +232,30 @@ inputSchema:
     - id: 26
       name: section_pricing
       label: -- Pricing --
-      hint: null
+      hint: Review pricing for your order. You can leave the amounts blank and we
+        will confirm the total with you.
       type: note
       options: []
       required: false
     - id: 27
       name: biscuit_price
       label: Biscuit Price
-      hint: Cost of biscuits
+      hint: Optional. Leave blank and we will confirm the price per dozen when we
+        review your order.
       type: number
       options: []
       required: false
     - id: 28
       name: delivery_fee
       label: Delivery Fee
-      hint: Cost for delivery
+      hint: Optional. The delivery fee will be confirmed with your order.
       type: number
       options: []
       required: false
     - id: 29
       name: packaging_fee
       label: Packaging Fee
-      hint: If applicable
+      hint: Optional. Any packaging fee will be confirmed with your order.
       type: number
       options: []
       required: false
@@ -265,14 +269,14 @@ inputSchema:
     - id: 31
       name: total_amount
       label: Total Amount Due
-      hint: Sum of all costs
+      hint: Optional. We will confirm your final total before delivery.
       type: number
       options: []
       required: false
     - id: 32
       name: section_payment
       label: -- Payment Information --
-      hint: null
+      hint: Choose how you will pay for your order.
       type: note
       options: []
       required: false
@@ -302,14 +306,14 @@ inputSchema:
     - id: 35
       name: section_agreement
       label: -- Order Confirmation --
-      hint: null
+      hint: Confirm your order and tell us how to reach you about delivery.
       type: note
       options: []
       required: false
     - id: 36
       name: order_confirmation
       label: I confirm this order
-      hint: Check to place order
+      hint: Select "Confirm Order" to place your order.
       type: select_one
       options:
       - Confirm Order

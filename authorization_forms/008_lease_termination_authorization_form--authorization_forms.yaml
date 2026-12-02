@@ -1,56 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: leaseTerminationAuthorizationForm
+    title: Lease Termination Authorization Form
     pages:
     - id: 1
-      name: form1
-      label: form1
-      hint: null
-      type: note
+      name: tenant_name
+      label: Tenant Name
+      hint: Enter the full legal name of the tenant requesting termination.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form2
-      label: tenantName
-      hint: null
+      name: landlord_name
+      label: Landlord or Property Manager Name
+      hint: Enter the full name of the landlord or management company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: form3
-      label: landlordName
-      hint: null
+      name: property_address
+      label: Rental Property Address
+      hint: Enter the complete address of the leased property, including unit number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: form4
-      label: reasonForTermination
-      hint: null
-      type: text
+      name: lease_start_date
+      label: Original Lease Start Date
+      hint: Select the start date of the current lease agreement.
+      type: date
       options: []
       required: false
     - id: 5
-      name: form5
-      label: form5
-      hint: null
+      name: termination_date
+      label: Requested Termination Date
+      hint: Select the date on which the lease should end.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: form6
-      label: terminationDate
-      hint: null
-      type: date
+      name: reason_for_termination
+      label: Reason for Termination
+      hint: Select the primary reason for requesting early or scheduled termination.
+      type: select_one
+      options:
+      - End of Lease Term
+      - Relocation
+      - Financial Hardship
+      - Property Condition
+      - Mutual Agreement
+      - Other
+      required: true
+    - id: 7
+      name: reason_details
+      label: Additional Details
+      hint: Provide any additional context for the termination request.
+      type: text
       options: []
       required: false
-    - id: 7
-      name: form7
-      label: reasonForTermination
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 8
+      name: forwarding_address
+      label: Forwarding Address for Deposit and Notices
+      hint: Enter where the security deposit statement and future notices should be sent.
+      type: text
+      options: []
       required: false
+    - id: 9
+      name: tenant_signature
+      label: Tenant Signature (Type Full Name)
+      hint: Type your full legal name to confirm this authorization request.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: signature_date
+      label: Signature Date
+      hint: Select the date you are signing this authorization.
+      type: date
+      options: []
+      required: true

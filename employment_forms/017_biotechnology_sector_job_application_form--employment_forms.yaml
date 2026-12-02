@@ -6,73 +6,73 @@ inputSchema:
     - id: 1
       name: section_personal_info
       label: -- Personal Information --
-      hint: null
+      hint: Start here with your basic contact details.
       type: note
       options: []
       required: false
     - id: 2
       name: first_name
       label: First Name
-      hint: Your first name
+      hint: Enter your first name as it appears on official documents.
       type: text
       options: []
       required: true
     - id: 3
       name: last_name
       label: Last Name
-      hint: Your last name
+      hint: Enter your last name as it appears on official documents.
       type: text
       options: []
       required: true
     - id: 4
       name: email
       label: Email Address
-      hint: Primary contact email
+      hint: Enter the primary email address where we can contact you.
       type: email
       options: []
       required: true
     - id: 5
       name: phone
       label: Phone Number
-      hint: Contact phone number
+      hint: Enter the phone number where we can reach you.
       type: text
       options: []
       required: true
     - id: 6
       name: address
       label: Current Address
-      hint: Street address
+      hint: Enter your current street address, including city and state.
       type: text
       options: []
       required: true
     - id: 7
       name: location_willing
       label: Willing to Relocate
-      hint: Are you willing to relocate
+      hint: Select whether you are willing to relocate for this position.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Depends on Opportunity
       required: true
     - id: 8
       name: section_position
       label: -- Position Information --
-      hint: null
+      hint: Tell us about the role you are applying for.
       type: note
       options: []
       required: false
     - id: 9
       name: position_applied
       label: Position Title You Are Applying For
-      hint: Job title
+      hint: Enter the exact job title you are applying for.
       type: text
       options: []
       required: true
     - id: 10
       name: position_category
       label: Position Category
-      hint: Type of role
+      hint: Select the category that best describes the role.
       type: select_one
       options:
       - Research Scientist
@@ -86,7 +86,7 @@ inputSchema:
     - id: 11
       name: employment_type_pref
       label: Employment Type Preference
-      hint: Type of work arrangement
+      hint: Select the work arrangement you are looking for.
       type: select_one
       options:
       - Full-Time
@@ -97,21 +97,21 @@ inputSchema:
     - id: 12
       name: available_start_date
       label: Available Start Date
-      hint: When can you begin
+      hint: Enter the earliest date you could start.
       type: date
       options: []
       required: true
     - id: 13
       name: section_education
       label: -- Education --
-      hint: null
+      hint: Tell us about your academic background.
       type: note
       options: []
       required: false
     - id: 14
       name: highest_degree
       label: Highest Degree Earned
-      hint: Your highest degree
+      hint: Select your highest completed degree.
       type: select_one
       options:
       - Bachelor's Degree
@@ -123,77 +123,77 @@ inputSchema:
     - id: 15
       name: degree_field
       label: Field of Study
-      hint: Major or specialization
+      hint: Enter your major or area of specialization.
       type: text
       options: []
       required: true
     - id: 16
       name: university_name
       label: University or Institution
-      hint: School name
+      hint: Enter the name of the school where you earned your degree.
       type: text
       options: []
       required: true
     - id: 17
       name: graduation_date
       label: Graduation Date
-      hint: When did you graduate
+      hint: Enter the date you graduated or expect to graduate.
       type: date
       options: []
       required: false
     - id: 18
       name: gpa
       label: GPA
-      hint: Grade point average if recent graduate
+      hint: Enter your GPA if you are a recent graduate.
       type: number
       options: []
       required: false
     - id: 19
       name: section_experience
       label: -- Professional Experience --
-      hint: null
+      hint: Tell us about your relevant work history.
       type: note
       options: []
       required: false
     - id: 20
       name: years_biotech
       label: Years of Biotech Experience
-      hint: Total years in biotech field
+      hint: Enter your total years of experience in the biotech field.
       type: number
       options: []
       required: true
     - id: 21
       name: current_employer
       label: Current Employer
-      hint: Company name
+      hint: Enter the name of your current employer, if applicable.
       type: text
       options: []
       required: false
     - id: 22
       name: current_position
       label: Current Position Title
-      hint: Your current job title
+      hint: Enter your current job title, if applicable.
       type: text
       options: []
       required: false
     - id: 23
       name: previous_roles
       label: Previous Relevant Positions
-      hint: Describe past biotech roles
+      hint: Briefly describe your past biotech roles and responsibilities.
       type: text
       options: []
       required: false
     - id: 24
       name: section_skills
       label: -- Technical Skills --
-      hint: null
+      hint: Select the skills you bring to this role.
       type: note
       options: []
       required: false
     - id: 25
       name: technical_skills
       label: Technical Skills and Expertise
-      hint: Select relevant skills
+      hint: Select all the technical skills that apply to you.
       type: select_multiple
       options:
       - DNA Sequencing
@@ -209,98 +209,98 @@ inputSchema:
     - id: 26
       name: software_tools
       label: Software and Tools Experience
-      hint: Software you can use
+      hint: List the software and tools you are proficient with.
       type: text
       options: []
       required: false
     - id: 27
       name: laboratory_equipment
       label: Laboratory Equipment Experience
-      hint: Equipment you have used
+      hint: List the laboratory equipment you have used.
       type: text
       options: []
       required: false
     - id: 28
       name: section_certifications
       label: -- Certifications and Licenses --
-      hint: null
+      hint: List any relevant certifications you hold.
       type: note
       options: []
       required: false
     - id: 29
       name: certifications
       label: Relevant Certifications
-      hint: List any certifications
+      hint: List any certifications relevant to the position.
       type: text
       options: []
       required: false
     - id: 30
       name: safety_training
       label: Safety Certifications
-      hint: Biohazard, safety training, etc.
+      hint: List any biohazard or laboratory safety training you have completed.
       type: text
       options: []
       required: false
     - id: 31
       name: section_documents
       label: -- Application Documents --
-      hint: null
+      hint: Share links to your application documents.
       type: note
       options: []
       required: false
     - id: 32
       name: resume_upload
-      label: Upload Resume or CV
-      hint: PDF or Word document
+      label: Resume or CV Link
+      hint: Provide a link to your resume or CV (for example, a shared drive or portfolio link).
       type: text
       options: []
       required: true
     - id: 33
       name: cover_letter_upload
-      label: Upload Cover Letter
-      hint: Optional - PDF or Word document
+      label: Cover Letter Link
+      hint: Optional - provide a link to your cover letter if you have one.
       type: text
       options: []
       required: false
     - id: 34
       name: portfolio_link
       label: Portfolio or Website Link
-      hint: Optional - Link to your work
+      hint: Optional - provide a link to your work.
       type: text
       options: []
       required: false
     - id: 35
       name: publications
       label: Publications or Patents
-      hint: List any relevant publications
+      hint: List any publications or patents relevant to your application.
       type: text
       options: []
       required: false
     - id: 36
       name: section_additional
       label: -- Additional Information --
-      hint: null
+      hint: Finish with your motivation and confirmations.
       type: note
       options: []
       required: false
     - id: 37
       name: why_interested
       label: Why Are You Interested in This Position
-      hint: Explain your interest
+      hint: Explain what draws you to this role and organization.
       type: text
       options: []
       required: true
     - id: 38
       name: relevant_achievements
       label: Key Achievements Relevant to This Role
-      hint: Describe accomplishments
+      hint: Describe accomplishments that show your fit for this role.
       type: text
       options: []
       required: false
     - id: 39
       name: background_check_consent
       label: I consent to a background check
-      hint: Confirm consent
+      hint: Confirm that you consent to a background check if required.
       type: select_one
       options:
       - I Consent
@@ -308,11 +308,11 @@ inputSchema:
       required: true
     - id: 40
       name: legal_authorization
-      label: Are you legally authorized to work in this country
-      hint: Confirm work authorization
+      label: Are you legally authorized to work in this country?
+      hint: Confirm your legal authorization to work in this country.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Pending
       required: true

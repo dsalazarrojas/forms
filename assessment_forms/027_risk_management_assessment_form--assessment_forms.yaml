@@ -1,205 +1,142 @@
 inputSchema:
   type: object
   properties:
-    title: Risk Management Assessment Form
+    title: Organizational Risk Management Assessment Form
     pages:
     - id: 1
-      name: risk_management_assessment_form_page_1
-      label: Risk Management Assessment Form
-      hint: null
+      name: assessed_by
+      label: Assessed By
+      hint: Enter the name of the person completing this risk assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: risk_assessment_questions
-      label: Risk Assessment Questions
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this assessment is completed.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: risk_owner
+      label: Risk Owner
+      hint: Enter the name or role of the person responsible for managing this risk.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: risk_risk_factors
-      label: Risk Factors
-      hint: null
-      type: select_one
-      options:
-      - risk factors 1
-      - risk factors 2
-      - risk factors 3
-      - risk factors 4
-      - risk factors 5
-      required: false
+      required: true
     - id: 4
-      name: risk_management_actions
-      label: Risk Management Actions
-      hint: null
+      name: department
+      label: Department or Team
+      hint: Optional. Enter the department the risk belongs to, such as Operations or Finance.
       type: text
       options: []
       required: false
     - id: 5
-      name: risk_management_review
-      label: Risk Management Review
-      hint: null
-      type: date
+      name: risk_description
+      label: Risk Description
+      hint: Describe the risk clearly, including what could go wrong and which part of the business it affects.
+      type: text
       options: []
-      required: false
-    - id: 6
-      name: risk_management_risk_score
-      label: Risk Management Risk Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: risk_management_review_frequency
-      label: Risk Management Review Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Monthly
-      - Quarterly
-      - Semi-Annually
-      - Annually
       required: true
-    - id: 8
-      name: risk_management_assessment_form_submit
-      label: Risk Management Assessment Form Submit
-      hint: null
+    - id: 6
+      name: risk_category
+      label: Risk Category
+      hint: Select the category that best describes the risk.
       type: select_one
       options:
-      - Submit
-      - Do Not Submit
+      - Financial
+      - Operational
+      - Compliance
+      - Strategic
+      - IT or cybersecurity
+      - Safety
+      - Other
+      required: true
+    - id: 7
+      name: risk_probability
+      label: Probability of Occurrence
+      hint: Select how likely the risk is to occur.
+      type: select_one
+      options:
+      - Rare
+      - Unlikely
+      - Possible
+      - Likely
+      - Almost certain
+      required: true
+    - id: 8
+      name: risk_impact
+      label: Potential Impact
+      hint: Select how severe the consequences would be if the risk occurred.
+      type: select_one
+      options:
+      - Negligible
+      - Minor
+      - Moderate
+      - Major
+      - Severe
       required: true
     - id: 9
-      name: risk_management_review_comment
-      label: Risk Management Review Comment
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: risk_level
+      label: Assessed Risk Level
+      hint: Combine the probability and impact above to record the overall level of risk. Use Low, Medium, High, or Critical.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: true
     - id: 10
-      name: risk_management_reviewer
-      label: Risk Management Reviewer
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: risk_treatment
+      label: Planned Treatment
+      hint: Select how the organization will respond to this risk.
+      type: select_one
+      options:
+      - Accept
+      - Mitigate
+      - Transfer
+      - Avoid
+      required: true
     - id: 11
-      name: risk_management_review_date
-      label: Risk Management Review Date
-      hint: null
-      type: date
+      name: mitigation_actions
+      label: Mitigation Actions
+      hint: Optional. Describe the concrete steps being taken to reduce or manage the risk.
+      type: note
       options: []
       required: false
     - id: 12
-      name: risk_management_last_reviewed
-      label: Risk Management Last Reviewed
-      hint: null
+      name: review_frequency
+      label: Review Frequency
+      hint: Optional. Select how often this risk should be re-assessed.
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Semi-annually
+      - Annually
+      required: false
+    - id: 13
+      name: next_review_date
+      label: Next Review Date
+      hint: Optional. Select the date the risk should be reviewed again.
       type: date
       options: []
       required: false
-    - id: 13
-      name: risk_management_risk_rating
-      label: Risk Management Risk Rating
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 14
-      name: risk_management_risk_score_scale
-      label: Risk Management Risk Score Scale
-      hint: null
-      type: number
-      options: []
+      name: status
+      label: Status
+      hint: Optional. Record whether the risk is currently open, being worked on, or closed.
+      type: select_one
+      options:
+      - Open
+      - In progress
+      - Closed
       required: false
     - id: 15
-      name: risk_management_risk_level
-      label: Risk Management Risk Level
-      hint: null
-      type: text
+      name: comments
+      label: Comments
+      hint: Optional. Add any additional context, references, or reviewer notes.
+      type: note
       options: []
       required: false
-    - id: 16
-      name: risk_management_risk_frequency
-      label: Risk Management Risk Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: risk_management_risk_impact
-      label: Risk Management Risk Impact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: risk_management_risk_probability
-      label: Risk Management Risk Probability
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: risk_management_review_frequency
-      label: Risk Management Review Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: risk_management_risk_level_scale
-      label: Risk Management Risk Level Scale
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
-      required: true
-    - id: 21
-      name: risk_management_risk_rating_scale
-      label: Risk Management Risk Rating Scale
-      hint: null
-      type: select_one
-      options:
-      - 1-2
-      - 3-5
-      - 6-10
-      required: true
-    - id: 22
-      name: risk_management_review_comment
-      label: Risk Management Review Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: risk_management_risk_factors_comments
-      label: Risk Management Risk Factors Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: risk_management_risk_impact_scale
-      label: Risk Management Risk Impact Scale
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
-      - Critical
-      required: true
-    - id: 25
-      name: risk_management_risk_probability_scale
-      label: Risk Management Risk Probability Scale
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
-      - Critical
-      required: true

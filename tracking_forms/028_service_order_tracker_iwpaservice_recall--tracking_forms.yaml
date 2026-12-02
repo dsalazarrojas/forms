@@ -1,192 +1,196 @@
 inputSchema:
   type: object
   properties:
-    title: service_order_tracker_iwpaservice_recall
+    title: Service Order Tracker
     pages:
     - id: 1
-      name: service_order
-      label: service order
-      hint: null
+      name: service_order_description
+      label: Service order description
+      hint: Briefly describe the work requested, such as "install new water heater" or "repair office printer".
       type: text
       options: []
       required: true
     - id: 2
       name: service_type
-      label: service_type
-      hint: null
+      label: Type of service
+      hint: Select the category that best matches the service being provided.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
+      - Installation
+      - Repair
+      - Maintenance
+      - Inspection
+      - Consultation
+      required: true
     - id: 3
       name: service_date
-      label: service_date
-      hint: null
+      label: Service date
+      hint: Select the date the service was requested or scheduled.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: service_time
-      label: service_time
-      hint: null
+      label: Service time
+      hint: Enter the scheduled or requested time for the service.
       type: time
       options: []
       required: false
     - id: 5
       name: service_location
-      label: service_location
-      hint: null
+      label: Service location
+      hint: Enter where the service is to be performed, such as an address or site name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: service_contact
-      label: service_contact
-      hint: null
+      label: Service contact email
+      hint: Enter the email of the person coordinating the service on the provider's side.
       type: email
       options: []
       required: false
     - id: 7
       name: service_phone
-      label: service_phone
-      hint: null
+      label: Service contact phone
+      hint: Enter the phone number of the person coordinating the service.
       type: text
       options: []
       required: false
     - id: 8
       name: customer_name
-      label: customer name
-      hint: null
+      label: Customer name
+      hint: Enter the name of the customer who requested the service.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: customer_email
-      label: customer email
-      hint: null
+      label: Customer email
+      hint: Enter the customer's email for service updates and confirmations.
       type: email
       options: []
       required: false
     - id: 10
       name: customer_phone
-      label: customer phone
-      hint: null
+      label: Customer phone
+      hint: Enter the customer's phone number for scheduling and updates.
       type: text
       options: []
       required: false
     - id: 11
       name: customer_address
-      label: customer address
-      hint: null
+      label: Customer address
+      hint: Enter the customer's address if it differs from the service location or is needed for the order.
       type: text
       options: []
       required: false
     - id: 12
-      name: service_note
-      label: service_note
-      hint: null
+      name: service_description_note
+      label: Service details
+      hint: Provide full details of the work required, including specifications or requirements.
       type: note
       options: []
       required: false
     - id: 13
       name: tracking_number
-      label: tracking_number
-      hint: null
+      label: Tracking number
+      hint: Enter the tracking or work-order number assigned to this service order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: assigned_to
-      label: assigned_to
-      hint: null
+      label: Assigned to
+      hint: Select the technician or team member assigned to complete this order.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      - Team A
+      - Team B
+      - Team C
+      - Unassigned
       required: false
     - id: 15
-      name: assigned_to_note
-      label: assigned_to_note
-      hint: null
+      name: assigned_to_notes
+      label: Notes for assigned team
+      hint: Add any instructions or context the assigned team needs before starting.
       type: note
       options: []
       required: false
     - id: 16
       name: status
-      label: status
-      hint: null
+      label: Current status
+      hint: Select all statuses that currently apply to this service order.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
+      - Pending
+      - Scheduled
+      - In progress
+      - Completed
+      - On hold
+      required: true
     - id: 17
-      name: status_note
-      label: status_note
-      hint: null
+      name: status_notes
+      label: Status notes
+      hint: Add context such as delays, follow-up needed, or completion details.
       type: note
       options: []
       required: false
     - id: 18
-      name: service_note
-      label: service_note
-      hint: null
+      name: work_completed
+      label: Work completed summary
+      hint: Describe what was actually completed once the service is done.
       type: note
       options: []
       required: false
     - id: 19
-      name: tracking_number_note
-      label: tracking_number_note
-      hint: null
-      type: note
+      name: completion_date
+      label: Completion date
+      hint: Select the date the service was completed, if applicable.
+      type: date
       options: []
       required: false
     - id: 20
-      name: assigned_to_note
-      label: assigned_to_note
-      hint: null
-      type: note
+      name: completion_time
+      label: Completion time
+      hint: Enter the time the service was completed, if recorded.
+      type: time
       options: []
       required: false
     - id: 21
-      name: status_note
-      label: status_note
-      hint: null
+      name: customer_feedback
+      label: Customer feedback
+      hint: Record any feedback from the customer after the service, if received.
       type: note
       options: []
       required: false
     - id: 22
-      name: service_note
-      label: service_note
-      hint: null
-      type: note
-      options: []
+      name: follow_up_required
+      label: Is follow-up required?
+      hint: Select Yes if a follow-up visit, call, or action is still needed.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 23
-      name: tracking_number_note
-      label: tracking_number_note
-      hint: null
+      name: follow_up_notes
+      label: Follow-up notes
+      hint: Describe what follow-up is needed and by when.
       type: note
       options: []
       required: false
     - id: 24
-      name: customer_note
-      label: customer_note
-      hint: null
-      type: note
+      name: invoice_reference
+      label: Invoice or quote reference
+      hint: Enter the invoice, estimate, or quote number linked to this order, if any.
+      type: text
       options: []
       required: false
     - id: 25
-      name: service_order
-      label: service_order
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional notes
+      hint: Add any other information relevant to tracking this service order.
+      type: note
       options: []
       required: false

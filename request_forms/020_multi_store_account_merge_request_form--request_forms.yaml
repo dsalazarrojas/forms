@@ -4,188 +4,134 @@ inputSchema:
     title: Multi Store Account Merge Request Form
     pages:
     - id: 1
-      name: store_1
-      label: Store 1
-      hint: null
+      name: requester_name
+      label: Requesting User Name
+      hint: The person submitting this merge request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: store_2
-      label: store 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: select_one
-      label: Store 3
-      hint: null
-      type: select_one
-      options:
-      - Store A
-      - Store B
-      required: true
-    - id: 4
-      name: select_multiple
-      label: Stores multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Store C
-      - Store D
-      - Store E
-      - Store F
-      required: true
-    - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: null
+      name: requester_email
+      label: Requesting User Email
+      hint: The email of the person submitting the request, for status updates.
       type: email
       options: []
-      required: false
-    - id: 9
-      name: phone
-      label: Phone
-      hint: null
+      required: true
+    - id: 3
+      name: requester_phone
+      label: Requesting User Phone
+      hint: Optional — only if we need to call you about the request.
       type: text
       options: []
       required: false
+    - id: 4
+      name: account_holder_name
+      label: Account Holder Name
+      hint: The name on the account or accounts to be merged.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: account_holder_email
+      label: Account Holder Email
+      hint: The email registered to the accounts being merged.
+      type: email
+      options: []
+      required: true
+    - id: 6
+      name: primary_store
+      label: Primary Store
+      hint: The store whose account will remain after the merge.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: primary_account_id
+      label: Primary Account ID
+      hint: The account number or username of the account that stays open.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: secondary_stores
+      label: Secondary Stores to Merge
+      hint: List the other stores to merge into the primary account, separated by commas (e.g. "Store 2, Store 5").
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: merge_reason
+      label: Reason for Merge
+      hint: Why are these accounts being combined?
+      type: select_one
+      options:
+      - Duplicate accounts
+      - Employee moved to another store
+      - Same owner consolidating accounts
+      - Other
+      required: true
     - id: 10
-      name: note
-      label: Note 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: note
-      label: Note 3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: select_multiple
-      label: Stores multiple 2
-      hint: null
+      name: merge_scope
+      label: What to Merge
+      hint: Select everything that should be combined into the primary account.
       type: select_multiple
       options:
-      - Store G
-      - Store H
-      - Store I
+      - Customer and order history
+      - Loyalty points and rewards
+      - Gift card balances
+      - Payment methods
+      - Saved addresses
+      - Access permissions and roles
+      required: true
+    - id: 11
+      name: data_priority
+      label: Conflicting Data Priority
+      hint: If the same data exists on two accounts, which value should be kept?
+      type: select_one
+      options:
+      - Primary store's value
+      - Most recently updated value
+      - Merge manually and keep both
+      - Not sure — ask me
+      required: true
+    - id: 12
+      name: transaction_history
+      label: Preserve Transaction History
+      hint: How should past orders and transactions be handled?
+      type: select_one
+      options:
+      - Keep all history
+      - Keep history but summarized
+      - Start fresh with no history
+      - Not sure
       required: true
     - id: 13
-      name: note
-      label: Note 4
-      hint: null
-      type: note
+      name: notes
+      label: Additional Notes
+      hint: Optional — anything the merge team should know.
+      type: text
       options: []
       required: false
     - id: 14
-      name: note
-      label: Note 5
-      hint: null
-      type: note
+      name: request_date
+      label: Request Date
+      hint: The date of this request. Leave blank to use today's date.
+      type: date
       options: []
       required: false
     - id: 15
-      name: note
-      label: Note 6
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: note
-      label: Note 7
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: note
-      label: Note 8
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: note
-      label: Note 9
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: note
-      label: Note 10
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: note
-      label: Note 11
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: note
-      label: Note 12
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: note
-      label: Note 13
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: note
-      label: Note 14
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: note
-      label: Note 15
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: select_one
-      label: Store 16
-      hint: null
+      name: authorization
+      label: Authorization Confirmation
+      hint: I confirm I am authorized to request this account merge.
       type: select_one
       options:
-      - Store J
-      - Store K
-      required: false
+      - 'Yes, I confirm I am authorized'
+      - 'No, I am not authorized'
+      required: true
+    - id: 16
+      name: requester_signature
+      label: Requesting User Signature
+      hint: Type your full name to confirm this request is accurate and authorized.
+      type: text
+      options: []
+      required: true

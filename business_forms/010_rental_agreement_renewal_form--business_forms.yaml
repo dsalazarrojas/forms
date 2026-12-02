@@ -1,40 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: rental_agreement_renewal_form
+    title: Rental Agreement Renewal Form
     pages:
     - id: 1
-      name: landlord_details
-      label: Landlord details
-      hint: null
+      name: landlord_name
+      label: Landlord or Property Manager Name
+      hint: The name of the landlord or property manager issuing the renewal.
       type: text
       options: []
       required: true
     - id: 2
-      name: tenant_details
-      label: Tenant details
-      hint: null
+      name: tenant_name
+      label: Tenant Name
+      hint: The name of the tenant whose lease is being renewed.
       type: text
       options: []
       required: true
     - id: 3
-      name: agreement_terms
-      label: Agreement terms
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: The full address of the rental property covered by this agreement.
       type: text
       options: []
       required: true
     - id: 4
-      name: signature
-      label: Signature
-      hint: null
-      type: note
+      name: current_lease_end
+      label: Current Lease End Date
+      hint: The date your current lease term ends.
+      type: date
       options: []
       required: true
     - id: 5
-      name: rental_period
-      label: Rental period
-      hint: null
+      name: new_lease_start
+      label: New Lease Start Date
+      hint: The date the renewed lease begins (usually the day after the current term ends).
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: new_lease_end
+      label: New Lease End Date
+      hint: The date the renewed lease term ends.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: monthly_rent
+      label: Monthly Rent
+      hint: The monthly rent amount for the renewed term.
       type: number
+      options: []
+      required: true
+    - id: 8
+      name: rent_change
+      label: Does the Rent Change?
+      hint: Choose Yes if the monthly rent differs from the current lease.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: updated_terms
+      label: Updated Terms and Conditions
+      hint: List any terms that change, such as security deposit, pet policy, or included utilities. Leave blank if nothing changes.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: signature
+      label: Signature
+      hint: Both parties confirm the renewal terms by signing below.
+      type: note
+      options: []
+      required: true
+    - id: 11
+      name: signed_date
+      label: Date Signed
+      hint: The date both parties sign the renewal agreement.
+      type: date
       options: []
       required: true

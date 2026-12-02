@@ -1,32 +1,38 @@
-# feature_directory_checklist - Help Guide
+# Feature Directory Review Checklist — Help Guide
+
 ## Purpose
-The feature directory checklist is a form used for multiple teams to review and track the status of features in the "Feature Directory".
+
+Product managers and team leads use this checklist to audit their feature directory — the internal catalog of shipped and planned features — on a regular cadence. It records how many entries were reviewed and whether names, descriptions, owners, lifecycle statuses, documentation links, and visibility settings are still accurate. The outcome is either a clean bill of health or a concrete fix list with follow-up actions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the relevant feature status from the dropdown list.
-2. Enter the completed date and time if applicable.
-3. Add any additional notes or comments as needed.
-4. Repeat steps 1-3 for each additional feature on the list.
+1. Enter your name, the owning team, the review date, and which slice of the directory you audited.
+2. Record how many entries you actually checked.
+3. Work through each quality dimension: naming conventions, description accuracy, ownership, lifecycle statuses, deprecated entries, documentation links, duplicates, and visibility settings.
+4. Log every problem found, with the entry name and its tracking ticket number.
+5. Write follow-up actions with owners and deadlines, set the next review date, and record the overall audit outcome.
 
 ## Field-by-Field Explanation
-* **Team Review** (`Team Review`, text, not required): This field is where the team can enter any comments or feedback for the feature.
-* **Feature Status** (`Feature Status`, select_one, required): Select the current status of the feature from the dropdown list. The status can be either "Active" or "Inactive".
-* **Notes** (`Notes`, note, not required): This field is where the team can enter any additional comments or notes for the feature.
-* **Feature Completed Date** (`Feature Completed Date`, date, not required): Enter the date when the feature was completed.
-* **Feature Completed Time** (`Feature Completed Time`, time, not required): Enter the time when the feature was completed.
-* **Team Review 1**, **Team Review 2**, **Team Review 3**, **Team Review 4**, **Team Review 5** (`Team Review 1`, `Team Review 2`, `Team Review 3`, `Team Review 4`, `Team Review 5`, text, not required): Repeat the team review process for each additional feature on the list.
-* **Feature Status 1**, **Feature Status 2**, **Feature Status 3**, **Feature Status 4**, **Feature Status 5** (`Feature Status 1`, `Feature Status 2`, `Feature Status 3`, `Feature Status 4`, `Feature Status 5`, select_one, not required): Select the status of each feature from the dropdown list.
-* **Feature Completed Date 1**, **Feature Completed Date 2**, **Feature Completed Date 3**, **Feature Completed Date 4**, **Feature Completed Date 5** (`Feature Completed Date 1`, `Feature Completed Date 2`, `Feature Completed Date 3`, `Feature Completed Date 4`, `Feature Completed Date 5`, date, not required): Enter the date when each feature was completed.
-* **Feature Completed Time 1**, **Feature Completed Time 2**, **Feature Completed Time 3**, **Feature Completed Time 4**, **Feature Completed Time 5** (`Feature Completed Time 1`, `Feature Completed Time 2`, `Feature Completed Time 3`, `Feature Completed Time 4`, `Feature Completed Time 5`, time, not required): Enter the time when each feature was completed.
-* **Completed By** (`Completed By`, text, not required): This field is not currently used in the form, but may be used in the future to track who completed each feature.
-* **Feature Directory Status** (`Feature Directory Status`, select_multiple, not required): This field is not currently used in the form, but may be used in the future to track the status of the feature directory. 
 
-## Tips
-* Make sure to only use this form for features that are part of the "Feature Directory".
-* Ensure that the form is not used for other purposes.
-* Use the form multiple times for each feature as needed.
-* Enter relevant information for each field as applicable.
-* Review each field carefully before submitting the form.
-* Make sure to save your work before submitting.
+* **Reviewer Name / Team or Department / Review Date**: Who audited what, and when.
+* **Review Scope**: Full catalog, one product area, new entries, or flagged entries.
+* **Number of Entries Reviewed**: Real count of entries examined, not the directory's total size.
+* **Naming Conventions Verified**: Whether entry names match your standard.
+* **Description Accuracy**: From all current to major gaps.
+* **Ownership Complete**: Every entry needs a named owner; "many missing" is an escalation signal.
+* **Lifecycle Statuses Accurate**: Live/beta/deprecated labels versus reality.
+* **Deprecated Entries Handled**: Retired features must be flagged, archived, or pending a decision — never silently active.
+* **Documentation Links Valid**: Help docs and screenshots exist and match the feature.
+* **Duplicate Entries Found**: None, merged now, or flagged for later merge.
+* **Visibility Settings Checked**: Right audiences can see each entry, nothing more.
+* **Issues Found**: The concrete defect list with ticket references.
+* **Follow-Up Actions**: Who fixes what, by when.
+* **Next Review Due**: Keeps the audit cadence honest.
+* **Audit Outcome**: Approved as-is, approved after fixes, or rework needed.
+
+## Before Publishing
+
+- Align the lifecycle status language (live, beta, deprecated) with your product organization's official definitions before rollout so audits mean the same thing across teams.
+- Keep issue details and ticket references internal — this checklist is for directory governance, not customer communication, and should never contain customer-identifying data.
+- Set an explicit review cadence (quarterly works for most teams) and hold owners to the follow-up actions they accepted.
+- If your directory feeds public release notes or marketing pages, add a step confirming approved entries were synced there before closing the audit.

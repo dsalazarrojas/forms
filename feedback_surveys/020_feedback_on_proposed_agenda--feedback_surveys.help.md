@@ -1,37 +1,35 @@
-# feedback_on_proposed_agenda - Help Guide
-## Purpose
+# Feedback On Proposed Agenda - Help Guide
 
-The purpose of this form is to collect feedback and comments on a proposed agenda for an event. It is designed to gauge the overall satisfaction with the proposed agenda and gather additional comments and suggestions from users.
+## Purpose
+This form collects feedback from stakeholders, team members, or attendees on a proposed agenda before it is finalized. Organizers use the responses to confirm the agenda, adjust topics and timing, and catch concerns before the event goes out. It gathers an overall decision on the agenda, a satisfaction rating, and open comments on what works and what should change.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-*   Fill in the required fields, which are marked with an asterisk (\*).
-*   Provide your honest and constructive feedback on the proposed agenda.
-*   Make sure to provide your email address so that we can get in touch with you if we need further clarification.
-*   Double-check your answers before submitting the form.
+1. Start by entering the name of the event or meeting the agenda is for.
+2. Choose whether you support the proposed agenda and rate your satisfaction on a scale of 1 to 5. These are required.
+3. The comment fields are optional. Concrete, specific feedback is more useful to the organizer than general praise or criticism.
+4. Provide your email or phone number only if you are willing to be contacted about your feedback.
 
 ## Field-by-Field Explanation
+- **Event Name**: The name of the event, meeting, or workshop the agenda is for.
+- **Agenda Date**: The scheduled date of the event, if already confirmed.
+- **Event Time**: The scheduled start time of the event, if known.
+- **Do you support the proposed agenda?**: Your overall position on the agenda as written - fully support, support with changes, or do not support.
+- **How satisfied are you with the proposed agenda?**: A rating from 1 (not at all satisfied) to 5 (very satisfied).
+- **What works well in this agenda?**: Optional comments on sessions, topics, or ordering that are well planned.
+- **What should be changed or improved?**: Optional comments on topics, time allocations, or missing items.
+- **Do you have any specific suggestions?**: Optional specific edits, additional topics, speakers, or activities.
+- **Comments On Schedule Or Timing**: Optional notes on session length, breaks, or the overall flow of the day.
+- **Your Email**: Optional email address, used only if the organizer wants to follow up.
+- **Your Phone Number**: Optional phone number, used only if a call is more convenient for follow-up.
 
-*   **Event Name** (`event_name`, `text`, optional): The name of the event that the proposed agenda is for.
-*   **Agenda Date** (`agenda_date`, `date`, optional): The date of the proposed agenda.
-*   **Event Time** (`event_time`, `time`, optional): The time of the proposed agenda.
-*   **Start Date** (`start_date`, `date`, optional): The start date of the event.
-*   **End Date** (`end_date`, `date`, optional): The end date of the event.
-*   **Start Time** (`start_time`, `time`, optional): The start time of the event.
-*   **End Time** (`end_time`, `time`, optional): The end time of the event.
-*   **Attendees** (`attendees`, `select_multiple`, optional): Select the attendees that you are providing feedback for.
-*   **Comments** (`comments`, `note`, optional): Provide your comments and suggestions on the proposed agenda.
-*   **Email** (`email`, `email`, optional): Your email address so that we can get in touch with you if needed.
-*   **Phone** (`phone`, `text`, optional): Your phone number.
-*   **Feedback** (`feedback`, `text`, optional): Provide your overall feedback on the proposed agenda.
-*   **Proposed Agenda** (`proposed_agenda`, `select_one`, optional): Select whether you agree or disagree with the proposed agenda.
-*   **Rating** (`rating`, `number`, optional): Rate your overall satisfaction with the proposed agenda on a scale of 1-5.
-*   **Comments** (`comments`, `note`, optional): Provide your comments on the proposed agenda.
-*   **Proposed Agenda Comments** (`proposed_agenda_comments`, `note`, optional): Provide your comments on the proposed agenda.
-*   **Proposed Agenda Rating** (`proposed_agenda_rating`, `text`, optional): Rate your overall satisfaction with the proposed agenda on a scale of 1-5.
-*   **Proposed Agenda Rating 2** (`proposed_agenda_rating_2`, `number`, optional): Rate your overall satisfaction with the proposed agenda on a scale of 1-5.
-*   **Proposed Agenda Comments** (`proposed_agenda_comments`, `note`, optional): Provide your comments on the proposed agenda.
-*   **Feedback** (`feedback`, `text`, optional): Provide your overall feedback on the proposed agenda.
-*   **Proposed Agenda Rating 3** (`proposed_agenda_rating_3`, `number`, optional): Rate your overall satisfaction with the proposed agenda on a scale of 1-5.
+## Before Publishing
+Before sending this form to reviewers:
+- **Send it while the agenda can still change.** Feedback is only useful if the collection window closes before the agenda is finalized and distributed.
+- **State the deadline and the audience.** Tell reviewers when their feedback is needed and who is being consulted, so they know whether to answer for themselves or on behalf of a team.
+- **Decide how feedback will be used.** Let reviewers know whether comments are anonymous, who reads them, and what will be updated as a result. Summarizing changes back to reviewers builds trust and increases response rates.
+- **Keep the agenda attached or linked.** Reviewers need the current version of the agenda visible while they answer; include a link or upload in the email that points to the form.
+
+## Tips
+- Reference specific sessions or line items when giving feedback; it helps the organizer make precise edits.
+- If you only have time for the required questions, the support decision and rating are enough to be useful.
+- Be constructive - focus on what would make the agenda more useful for the people attending.

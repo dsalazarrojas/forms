@@ -1,192 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: customer_feedback_form_template
+    title: Customer Satisfaction Feedback Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: name
+      label: Your Name (Optional)
+      hint: Add your name if you'd like us to follow up. Leave blank to stay anonymous.
       type: text
       options: []
       required: false
     - id: 2
-      name: name
-      label: customer_name
-      hint: null
-      type: text
+      name: email
+      label: Email Address (Optional)
+      hint: Only needed if you'd like a reply about your feedback.
+      type: email
       options: []
       required: false
     - id: 3
-      name: email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: feedback
-      label: customer_feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: rating
-      label: customer_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: contact_us
-      label: contact_us
-      hint: null
+      name: interaction_type
+      label: What Was Your Experience About?
+      hint: Choose the option that best matches the interaction you're providing feedback on.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Purchase
+      - Customer service
+      - Delivery or shipping
+      - Website or app
+      - Other
       required: false
-    - id: 7
-      name: comment
-      label: customer_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: date
-      label: date
-      hint: null
+    - id: 4
+      name: interaction_date
+      label: Date of Your Experience (Optional)
+      hint: Select the day your experience happened, if you remember it.
       type: date
       options: []
       required: false
-    - id: 9
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: customer_info_2
-      label: customer_info_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: customer_info_2_name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: customer_info_2_email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: customer_info_2_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: customer_info_2_info
-      label: Info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: customer_info_2_address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: customer_info_2_country
-      label: Country
-      hint: null
+    - id: 5
+      name: satisfaction_rating
+      label: How Satisfied Were You?
+      hint: Rate your overall satisfaction with the experience.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 17
-      name: customer_info_2_city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: customer_info_2_state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: customer_info_2_postal
-      label: ZIP/Postal
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: customer_info_2_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: customer_info_2_comment
-      label: Comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: submit
-      label: Submit
-      hint: null
-      type: select_multiple
+      - 1 - Very dissatisfied
+      - 2 - Dissatisfied
+      - 3 - Neutral
+      - 4 - Satisfied
+      - 5 - Very satisfied
+      required: true
+    - id: 6
+      name: recommend
+      label: Would You Recommend Us to Others?
+      hint: Let us know how likely you are to recommend us based on this experience.
+      type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 23
-      name: customer_info_2_rate
-      label: Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: customer_info_2_rate_comment
-      label: Rate Comment
-      hint: null
+      - Definitely yes
+      - Probably yes
+      - Not sure
+      - Probably not
+      - Definitely not
+      required: true
+    - id: 7
+      name: feedback
+      label: Your Feedback
+      hint: Tell us what you liked, what could be better, or what we could do differently.
       type: text
       options: []
-      required: false
-    - id: 25
-      name: customer_info_2_submit
-      label: Submit
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 8
+      name: follow_up
+      label: Would You Like Someone to Follow Up?
+      hint: If you'd like a response, choose Yes and make sure your email address is filled in above.
+      type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - 'Yes'
+      - 'No'
       required: false

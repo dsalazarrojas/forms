@@ -1,66 +1,28 @@
-# The Social Space Pop Up Vendor Contract - Help Guide
+# Pop Up Vendor Contract for The Social Space - Help Guide
+
 ## Purpose
-The Social Space Pop Up Vendor Contract form is used to store and manage the details of vendor contracts for the social space. This form is a crucial part of maintaining accurate and up-to-date information about vendor agreements.
+This form records the agreement between a pop-up vendor and The Social Space venue. It is used by vendors applying for a booth and by the venue manager who approves the booking. The form captures vendor identity, booth location, contracted dates, fees, and acceptance of terms so both parties have a clear written record of the pop-up arrangement.
 
 ## How To Complete This Form
-To fill out this form, follow these steps:
-
-* Fill in all the required fields as accurately and completely as possible. Some fields may have specific formats or requirements, please review those fields carefully.
-* Review and ensure you have the necessary permissions and authorization to access and update vendor contracts.
-* If you are unsure about any field or requirement, please contact the relevant department for assistance.
+1. Enter the vendor business name, primary contact, email, and phone, plus the venue location being booked.
+2. Fill in the contracted start and end dates, the booth fee, and the contract type.
+3. Confirm acceptance of terms, add any setup notes, and — if signing now — enter the signer's name and date before submitting.
 
 ## Field-by-Field Explanation
+* **Vendor Business Name** (`vendor_name`, text, required): Legal or trading name for the contract header.
+* **Vendor Contact Person** (`vendor_contact_person`, text, required): Day-of contact at the venue.
+* **Vendor Email** (`vendor_email`, email, required): For contract delivery and logistics.
+* **Vendor Phone** (`vendor_phone`, text, required): Mobile for urgent coordination.
+* **Social Space Location** (`social_space_name`, text, required): Venue or booth area within The Social Space.
+* **Contract Start Date** (`contract_start`, date, required): First authorized trading day.
+* **Contract End Date** (`contract_end`, date, required): Last day including teardown.
+* **Booth Fee (USD)** (`booth_fee`, number, required): Total fee for the period.
+* **Contract Type** (`contract_type`, select_one, required): Standard goods, food and beverage, or service/workshop.
+* **Contract Status** (`contract_status`, select_one, required): Draft through Cancelled — managed by venue staff.
+* **Vendor Accepts Terms and Conditions** (`terms_accepted`, select_one, required): Confirmation of agreement to terms.
+* **Vendor Notes and Requirements** (`vendor_notes`, text, optional): Setup, power, or product details.
+* **Signed By** (`signed_by`, text, optional): Signatory name if signing at submission.
+* **Signed Date** (`signed_date`, date, optional): Date of signature.
 
-* **Vendor Contact** (`popup_vendor_contract`):
-	+ Enter the contact information for the vendor, including their name, email, and phone number.
-* **Social Space Name** (`social_space_name`):
-	+ Enter the name of the social space that the vendor is providing services or goods for.
-* **Email** (`popup_vendor_email`):
-	+ Enter the vendor's email address, which will be used for communication and notifications.
-* **Phone** (`popup_vendor_phone`):
-	+ Enter the vendor's phone number, which will be used for communication and emergency contact.
-* **Notes** (`popup_vendor_notes`):
-	+ Enter any additional information about the vendor or their services/goods that are not captured in other fields.
-* **Date** (`popup_vendor_date`):
-	+ Enter the date the contract was created or started.
-* **Time** (`popup_vendor_time`):
-	+ Enter the time the contract was created or started.
-* **Contract Terms** (`popup_vendor_contract_terms`):
-	+ Indicate if the contract has terms that need to be agreed upon.
-* **Contract Notes** (`popup_vendor_contract_notes`):
-	+ Enter any notes or details about the contract that are not captured in other fields.
-* **Contract Expires** (`popup_vendor_contract_expires`):
-	+ Enter the date the contract is set to expire.
-* **Contract Start** (`popup_vendor_contract_start`):
-	+ Enter the start date of the contract.
-* **Contract End** (`popup_vendor_contract_end`):
-	+ Enter the end date of the contract.
-* **Status** (`popup_vendor_status`):
-	+ Indicate the status of the contract (Active or Inactive).
-* **Terms Accepted** (`popup_vendor_contract_terms_accepted`):
-	+ Indicate if the contract terms have been accepted by the vendor.
-* **Notes** (`popup_vendor_contract_notes`):
-	+ Enter any additional notes or details about the contract that are not captured in other fields.
-* **Signed By** (`popup_vendor_contract_signed_by`):
-	+ Enter the name of the person who signed the contract.
-* **Signed Date** (`popup_vendor_contract_signed_date`):
-	+ Enter the date the contract was signed.
-* **Signed Time** (`popup_vendor_contract_signed_time`):
-	+ Enter the time the contract was signed.
-* **Signed At** (`popup_vendor_contract_signed_at`):
-	+ Enter the date and time the contract was signed.
-* **Contract Type** (`popup_vendor_contract_type`):
-	+ Indicate if the contract is for goods or services.
-* **Status** (`popup_vendor_contract_status`):
-	+ Indicate the status of the contract (Active or Inactive).
-* **Expires At** (`popup_vendor_contract_expires_at`):
-	+ Enter the date the contract is set to expire.
-* **Start At** (`popup_vendor_contract_start_at`):
-	+ Enter the start date of the contract.
-* **End At** (`popup_vendor_contract_end_at`):
-	+ Enter the end date of the contract.
-
-## Tips
-* Review the fields carefully before filling out the form to ensure you have all the necessary information.
-* Ensure that you have the necessary permissions and authorization to access and update vendor contracts.
-* If you are unsure about any field or requirement, please contact the relevant department for assistance.
+## Before Publishing
+This form creates a contractual record, so attach or link the full Pop Up Terms and Conditions and ensure the version referenced matches the one the vendor sees. Have counsel review the fee, liability, insurance, and cancellation language for your jurisdiction — this template does not provide legal sufficiency on its own. Store signed contracts securely, limit who can change the Contract Status, and confirm whether a deposit or payment step should accompany submission.

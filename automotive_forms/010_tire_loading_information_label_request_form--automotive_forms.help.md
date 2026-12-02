@@ -1,27 +1,20 @@
-# tire_loading_information_label_request_form - Help Guide
-## Purpose
+# Tire and Loading Label Replacement Request
 
-This form is used to submit a request for vehicle tire loading services.
+## Purpose
+This form requests a replacement Tire and Loading Information placard for a specific vehicle when the original door-jamb label is missing or unreadable. It is used by vehicle owners or fleet managers who need the factory-specified tire size, inflation pressure, and occupant and cargo limits to remain compliant and safe. The information allows the provider to verify the correct label for that VIN and mail it to the owner.
 
 ## How To Complete This Form
-
-To complete this form, please follow these steps:
-
-1. Provide the vehicle information in the Vehicle Info field.
-2. Enter the owner's contact information in the owner_info field.
-3. Indicate if the vehicle is being loaded with tires ('Yes' or 'No') and select the appropriate option from the select_one field for tire_type.
-4. Enter the tire size in the tire_size field, if required.
-5. Enter the loading information, including date and time, in the loading_info field.
-6. Enter the tracking number for the shipment in the tracking_number field, if applicable.
-7. Once you have filled out all the required information, click the submit button to submit your request.
+Enter the year, make, model, VIN, tire size, and owner contact details exactly as they appear on your registration and door jamb. Select the reason for replacement and the original tire type if known, then provide the mailing address for the label. Double-check the VIN before submitting — the wrong VIN will generate the wrong label.
 
 ## Field-by-Field Explanation
+* **Vehicle Year, Make, and Model** (`vehicle_info`, text, required): Identifies the vehicle family so the correct placard template is selected.
+* **Registered Owner Full Name** (`owner_info`, text, required): Legal owner requesting the replacement.
+* **Contact Email and Phone** (`contact_info`, text, required): For sending a proof or tracking and asking about illegible VINs.
+* **Original Tire Type** (`tire_type`, select_one, optional): Helps confirm the correct load rating when multiple fitments exist for that model year.
+* **Tire Size** (`tire_size`, text, required): From the sidewall or manual — include full format such as P265/70R17.
+* **Reason for Replacement** (`loading_label_info`, select_one, required): Missing, faded, damaged, or other — this documents why a duplicate is being issued.
+* **Vehicle Identification Number** (`submit`, text, required): 17-character VIN that ties the label to the exact build; the most important identifier on this form.
+* **Preferred Shipping Address** (`tracking_number`, text, required): Full mailing address for the physical label. Provide street, city, state, and ZIP.
 
-* **Vehicle Info (vehicle_info)**: This field is used to enter the vehicle's make, model, and year. Please include any additional details that may be relevant to the vehicle's specifications.
-* **Owner Info (owner_info)**: This field is used to enter the owner's contact information, including their name, phone number, and email address.
-* **Contact Info (contact_info)**: This field is used to enter your contact information so that we can reach out to you with any additional questions or updates.
-* **Tire Type (tire_type)**: This field is used to indicate whether the vehicle is being loaded with tires ('Yes' or 'No'). Please select 'Yes' if the vehicle is being loaded, and 'No' otherwise.
-* **Tire Size (tire_size)**: This field is used to enter the tire size of the vehicle. Please enter the correct size according to the vehicle's specifications.
-* **Loading Info (loading_info)**: This field is used to enter the date and time of the loading. Please include the correct date and time according to the vehicle's schedule.
-* **Tracking Number (tracking_number)**: This field is used to enter the tracking number for the shipment, if applicable. Please provide the correct tracking number so that we can track the shipment's progress.
-* **Submit**: Once you have filled out all the required information, click this button to submit your request.
+## Before Publishing
+This form requests an informational replacement label, not a modification of the vehicle's certified ratings — ensure your fulfillment uses the VIN-specific factory specifications and does not alter load limits or tire pressures. Require the requester to confirm vehicle ownership and verify VIN formatting before processing, and note your processing time and whether you charge a fee. Remind installers to place the new label exactly where the original was affixed and not to cover any other safety placards. Do not imply FMVSS or NHTSA certification for third-party printed labels unless you are the authorized source.

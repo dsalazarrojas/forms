@@ -1,46 +1,56 @@
-# employee_mood_check_in_survey - Help Guide
+# Employee Mood Check-In Survey - Help Guide
+
 ## Purpose
-The form "employee_mood_check_in_survey" is a comprehensive set of questions designed to gauge employee sentiment, experiences, and perceptions within the company.
+
+This is a quick recurring pulse survey where employees record how they are actually doing at work — mood, energy, motivation, and stress — plus how a handful of workplace factors feel right now. HR and team leads use the combined results to spot trends like overload, morale dips, or communication gaps while they are still fixable. It takes about five minutes and works best filled in regularly (weekly or biweekly) rather than once. Individual answers inform support and planning; the value comes from honest responses across many people.
 
 ## How To Complete This Form
-To complete this form accurately, follow these steps:
 
-1. Please answer all questions truthfully, considering your current experiences and feelings about your work environment.
-2. Rate your responses on a scale (e.g., very good, somewhat good, neutral, not good).
-3. Select the best option for "select_" type questions.
-4. Answer any additional comments or feedback in the "feedback" field.
+To complete this form, follow these steps:
+
+1. Optionally note the biggest thing driving your mood this week.
+2. Rate your current mood, energy, motivation, and stress on the 1-to-5 scales described in each hint.
+3. Answer how supported you feel at work.
+4. Leave an open message for your team or manager if something is worth raising.
+5. Rate your manager, team atmosphere, and collaboration if you have enough experience to judge them.
+6. Work through the remaining workplace questions — values, balance, growth, tools, and events.
+7. Submit; repeat at the next check-in cycle.
 
 ## Field-by-Field Explanation
 
-* **Employee Survey** (id: 1): Write a short description of your current work situation, experiences, and thoughts.
-* **How would you rate your current mood?** (id: 2): Rate your current emotional state (e.g., happy, neutral, sad).
-* **How would you rate your energy level?** (id: 3): Rate your current level of energy and fatigue (e.g., high, medium, low).
-* **How would you rate your motivation level?** (id: 4): Rate your motivation to perform your job tasks (e.g., high, medium, low).
-* **How would you rate your stress level?** (id: 5): Rate your current level of stress and anxiety (e.g., high, medium, low).
-* **How would you rate the support system?** (id: 6): Select how good or bad the support system is (e.g., Good, Not good, Neutral).
-* **Is there anything you would like to tell your team or manager?** (id: 7): Provide any comments or concerns you have.
-* **How would you rate your manager's performance?** (id: 8): Rate your manager's performance on a scale (e.g., very good, somewhat good, neutral, not good).
-* **How would you rate your team's mood?** (id: 9): Rate the overall team morale and atmosphere (e.g., high, medium, low).
-* **How well do you understand our company values?** (id: 10): Rate your understanding of the company's values (e.g., very well, somewhat, not well).
-* **How well do you fit in the organization?** (id: 11): Rate how well you align with the company culture and goals (e.g., very well, somewhat, not well).
-* **How well is your work-life balance?** (id: 12): Rate your balance between work and personal life (e.g., very well, somewhat, not well).
-* **Do you see opportunities for career development within the company?** (id: 13): Select whether you see opportunities for career growth (e.g., True, False, Not sure).
-* **How would you rate your collaboration with your team members?** (id: 14): Rate your collaboration with team members (e.g., high, medium, low).
-* **How do you like our company newsletter?** (id: 15): Select how you feel about the company newsletter (e.g., Like, Don't like, Neutral).
-* **How do you feel about company events?** (id: 16): Select how you feel about company events (e.g., Like, Don't like, Neutral).
-* **How would you rate the quality of our training and development opportunities?** (id: 17): Rate the quality of training and development opportunities (e.g., very good, somewhat good, neutral, not good).
-* **How important is diversity and inclusion within the company?** (id: 18): Select how important diversity and inclusion are to you (e.g., Very important, Somewhat important, Not very important, Not at all important).
-* **How would you rate the communication channels?** (id: 19): Select how effective the communication channels are (e.g., Effective, Not effective, Neutral).
-* **How would you rate the level of delegation by your manager?** (id: 20): Select how much delegation you receive from your manager (e.g., High, Low, Neutral).
-* **How often do you see your manager?** (id: 21): Select how often you see your manager (e.g., Often, Rarely, Never).
-* **How would you rate the level of support from your team members?** (id: 22): Select how much support you receive from team members (e.g., High, Low, Neutral).
-* **How would you rate the safety and security of your workspace?** (id: 23): Select how safe and secure you feel in your workspace (e.g., Good, Bad, Neutral).
-* **How satisfied are you with your job?** (id: 24): Select how satisfied you are with your job (e.g., Satisfied, Dissatisfied, Neutral).
-* **How would you rate the open communication within the company?** (id: 25): Select how open the communication within the company is (e.g., Open, Closed, Neutral).
+* **What is driving your mood today?** (`employee_survey`, text, optional): The biggest factor affecting your week, positive or negative.
+* **How would you rate your current mood?** (`mood_level`, number, required): 1 means rough day, 3 okay, 5 great day.
+* **How would you rate your energy level?** (`energy_level`, number, required): 1 drained, 3 average, 5 fully energized.
+* **How would you rate your motivation level?** (`motivation_level`, number, required): 1 struggling to start, 3 steady, 5 highly driven.
+* **How would you rate your stress level?** (`stress_level`, number, required): 1 calm, 3 busy but manageable, 5 overwhelmed.
+* **How supported do you feel at work?** (`support_system`, select_one, optional): Considering manager and teammates together.
+* **Is there anything you would like to tell your team or manager?** (`feedback`, text, optional): An open message about what is helping or getting in the way.
+* **How would you rate your manager's performance?** (`manager_survey`, number, optional): 1 poor to 5 excellent.
+* **How would you rate your team's mood?** (`team_mood`, number, optional): 1 tense, 3 mixed, 5 upbeat.
+* **How well do you understand our company values?** (`company_values`, number, optional): 1 unclear to 5 crystal clear.
+* **How well do you fit in the organization?** (`job_fit`, number, optional): 1 poor fit to 5 strong fit between role and strengths.
+* **How well is your work-life balance?** (`work_life_balance`, number, optional): 1 unbalanced, 3 workable, 5 healthy.
+* **Do you see opportunities for career development within the company?** (`career_development`, select_one, optional): Yes / No / Not sure, based on paths you could realistically take here.
+* **How would you rate your collaboration with your team members?** (`team_collaboration`, number, optional): 1 siloed, 3 uneven, 5 seamless teamwork.
+* **How do you like our company newsletter?** (`company_newsletter`, select_one, optional): Pick one answer.
+* **How do you feel about company events?** (`company_events`, select_one, optional): Pick one answer.
+* **How would you rate the quality of our training and development opportunities?** (`training_and_development`, number, optional): 1 poor to 5 excellent.
+* **How important is diversity and inclusion within the company?** (`diversity_inclusion`, select_one, optional): How much it matters to you personally, not company performance.
+* **How would you rate the communication channels?** (`communication_channels`, select_one, optional): Email, chat, and meetings considered overall.
+* **How would you rate the level of delegation by your manager?** (`manager_delegation`, select_one, optional): How work typically reaches you.
+* **How often do you see your manager?** (`manager_availability`, select_one, optional): Typical contact frequency, remote included.
+* **How would you rate the level of support from your team members?** (`team_support`, select_one, optional): Day-to-day backup from colleagues.
+* **How would you rate the safety and security of your workspace?** (`work_safety`, select_one, optional): Physical safety and security of your usual workspace.
+* **How satisfied are you with your job?** (`job_satisfaction`, select_one, optional): Overall satisfaction right now.
+* **How would you rate the open communication within the company?** (`open_communication`, select_one, optional): Whether information flows honestly across teams and levels.
 
 ## Tips
 
-* Be honest and sincere in your responses.
-* Consider your current situation and experiences when answering.
-* If you're unsure about a question, select the "Not sure" or "Neutral" option.
-* If you have additional comments or concerns, please share them in the "feedback" field.
+* Answer for today, not for your best or worst week on record — trends only work if snapshots are honest.
+* Use the full rating scale; a string of 4s hides real variation between good and very good days.
+* Keep the open-comment field about workplace matters; save personal details for private conversations.
+* Neutral is a legitimate answer — guessing to be agreeable distorts the results.
+
+## Before Publishing
+
+Know who can see responses before you submit: check-ins may not be anonymous, so write comments you would be comfortable having attributed to you. This survey tracks workplace sentiment — it is not a mental-health assessment, and low scores here do not diagnose anything; if you need support, contact your employee assistance program or a qualified professional directly. If something needs urgent attention, such as a safety concern, raise it through the proper channel immediately instead of waiting for the next check-in cycle. Avoid including private medical or personal details in any answer.

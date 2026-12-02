@@ -1,191 +1,184 @@
 inputSchema:
   type: object
   properties:
-    title: pv_array_and_battery_commissioning_form
+    title: PV Array and Battery Commissioning Form
     pages:
     - id: 1
-      name: pv_array_and_battery_commissioning
-      label: PV Array And Battery Commissioning Form
-      hint: null
+      name: site_address
+      label: Installation Site Address
+      hint: Street address where the PV array and battery system is installed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pv_system_details
-      label: PV System Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: battery_details
-      label: Battery Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: commissioning_date
       label: Commissioning Date
-      hint: null
+      hint: Date the commissioning work was carried out.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: technician_name
+      label: Technician Name
+      hint: Name of the person performing the commissioning.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: company_name
+      label: Company Name
+      hint: Installing or commissioning company responsible for the work.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: pv_array_size
-      label: PV Array Size
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: system_type
+      label: System Type
+      hint: How the system is connected to the electrical grid.
+      type: select_one
+      options:
+      - Grid-Tied
+      - Off-Grid
+      - Hybrid
+      required: true
     - id: 6
-      name: battery_capacity
-      label: Battery Capacity
-      hint: null
+      name: pv_array_size_kw
+      label: PV Array Size (kW)
+      hint: Total rated DC capacity of the solar array in kilowatts.
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: inverter_size
-      label: Inverter Size
-      hint: null
+      name: inverter_size_kw
+      label: Inverter Size (kW)
+      hint: Rated AC output of the inverter in kilowatts.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: battery_voltage
-      label: Battery Voltage
-      hint: null
+      name: battery_capacity_kwh
+      label: Battery Capacity (kWh)
+      hint: Usable capacity of the battery in kilowatt-hours.
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
-      name: battery_current
-      label: Battery Current
-      hint: null
+      name: battery_voltage
+      label: Battery Voltage (V)
+      hint: Nominal DC voltage of the battery system in volts.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
+      name: battery_model
+      label: Battery Model
+      hint: Model number or name printed on the battery.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: battery_manufacturer
+      label: Battery Manufacturer
+      hint: Company that manufactured the battery.
+      type: text
+      options: []
+      required: true
+    - id: 12
       name: pv_array_location
       label: PV Array Location
-      hint: null
+      hint: Where the array is mounted, such as rooftop, ground mount, or carport.
       type: text
       options: []
-      required: false
-    - id: 11
-      name: commissioning_location
-      label: Commissioning Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: commissioning_notes
-      label: Commissioning Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 13
+      name: battery_location
+      label: Battery Location
+      hint: Where the battery is installed, such as garage, basement, or outdoor enclosure.
+      type: text
+      options: []
+      required: true
+    - id: 14
       name: battery_temperature_range
-      label: Battery Temperature Range
-      hint: null
+      label: Observed Battery Temperature
+      hint: Operating temperature range observed during commissioning.
       type: select_one
       options:
       - Low
-      - High
       - Medium
-      required: false
-    - id: 14
+      - High
+      required: true
+    - id: 15
       name: commissioning_type
       label: Commissioning Type
-      hint: null
-      type: select_multiple
+      hint: What kind of commissioning this session covers.
+      type: select_one
       options:
-      - Type A
-      - Type B
-      - Type C
-      required: false
-    - id: 15
+      - Initial Commissioning
+      - Re-Commissioning
+      - Periodic Retest
+      - Troubleshooting
+      required: true
+    - id: 16
       name: commissioning_status
       label: Commissioning Status
-      hint: null
+      hint: Outcome of the commissioning session.
       type: select_one
       options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
-    - id: 16
-      name: commissioning_notes
-      label: Commissioning Notes
-      hint: null
+      - In Progress
+      - Passed
+      - Failed
+      - Deferred
+      required: true
+    - id: 17
+      name: tests_completed
+      label: Tests Completed
+      hint: Select all checks and tests that were carried out and passed.
+      type: select_multiple
+      options:
+      - System Startup
+      - Ground Fault Detection
+      - Insulation Resistance
+      - Grid Connection
+      - Battery Charging
+      - Battery Discharging
+      required: true
+    - id: 18
+      name: safety_checks_passed
+      label: Safety Checks Passed
+      hint: Did the system pass the electrical and safety checks required before leaving it in service?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 19
+      name: safety_notes
+      label: Safety Notes
+      hint: Any hazards found, lockout/tagout actions, or safety concerns to record.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: commissioning_date_time
-      label: Commissioning Date And Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: system_type
-      label: System Type
-      hint: null
-      type: select_one
-      options:
-      - System A
-      - System B
-      - System C
-      required: false
-    - id: 19
-      name: pv_array_size_units
-      label: PV Array Size Units
-      hint: null
-      type: select_one
-      options:
-      - Units A
-      - Units B
-      - Units C
       required: false
     - id: 20
-      name: battery_model
-      label: Battery Model
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: battery_manufacturer
-      label: Battery Manufacturer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
       name: system_status
-      label: System Status
-      hint: null
+      label: System Status After Commissioning
+      hint: Operating state the system was left in after commissioning.
       type: select_one
       options:
       - Online
       - Offline
       - Maintenance
-      required: false
-    - id: 23
-      name: commissioning_personnel
-      label: Commissioning Personnel
-      hint: null
+      required: true
+    - id: 21
+      name: commissioning_notes
+      label: Commissioning Notes
+      hint: Summary of what was verified and any follow-up work required.
       type: text
       options: []
       required: false
-    - id: 24
+    - id: 22
       name: remarks
       label: Remarks
-      hint: null
+      hint: Anything else that should be recorded about this commissioning.
       type: text
       options: []
       required: false

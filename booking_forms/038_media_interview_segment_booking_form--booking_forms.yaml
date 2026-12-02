@@ -1,65 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: media_interview_segment_booking_form
+    title: Media Interview Segment Booking Form
     pages:
     - id: 1
       name: guest_name
-      label: Guest name
-      hint: null
+      label: Guest Full Name
+      hint: Person who will be interviewed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_email
-      label: contact_email
-      hint: null
+      name: guest_email
+      label: Guest Email Address
+      hint: For interview confirmation and briefing materials.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_phone
-      label: contact_phone
-      hint: null
+      name: guest_phone
+      label: Guest Phone Number
+      hint: Optional, for day-of coordination.
       type: text
       options: []
       required: false
     - id: 4
-      name: topic
-      label: topic
-      hint: null
+      name: organisation
+      label: Organisation or Title
+      hint: Company, show, or role to use in the introduction.
       type: text
       options: []
       required: false
     - id: 5
-      name: preferred_time_slot
-      label: preferred_time_slot
-      hint: null
+      name: interview_topic
+      label: Interview Topic or Talking Points
+      hint: Main subject and 2-3 key points you would like to cover.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: segment_format
+      label: Segment Format
+      hint: How the interview will run.
+      type: select_one
+      options:
+      - Live In-Studio Interview
+      - Live Remote Video Call
+      - Pre-Recorded Interview
+      - Phone Interview
+      required: true
+    - id: 7
+      name: preferred_date
+      label: Preferred Interview Date
+      hint: Date you would like to record or go live.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: host_details
-      label: host_details
-      hint: null
+      required: true
+    - id: 8
+      name: preferred_time
+      label: Preferred Time Slot
+      hint: Start time in the studio's local time zone.
+      type: time
+      options: []
+      required: true
+    - id: 9
+      name: duration_minutes
+      label: Expected Segment Length
+      hint: How long the segment will run.
+      type: select_one
+      options:
+      - 5 Minutes
+      - 10 Minutes
+      - 15 Minutes
+      - 30 Minutes
+      required: true
+    - id: 10
+      name: host_notes
+      label: Notes for the Host or Producer
+      hint: Background, restrictions, or requests for the interview.
       type: text
       options: []
       required: false
-    - id: 7
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - default
-      required: true
-    - id: 8
-      name: selected_tool
-      label: selected_tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true

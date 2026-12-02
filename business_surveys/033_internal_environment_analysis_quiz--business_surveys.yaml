@@ -1,118 +1,195 @@
 inputSchema:
   type: object
   properties:
-    title: internal-environment-analysis-quiz
+    title: Internal Environment Analysis Survey
     pages:
     - id: 1
-      name: leadership_quiz
-      label: Leadership Quiz
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: about_you
+      label: About You
+      hint: Tell us which part of the organization you work in, or skip this section to stay anonymous.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: team_communication_quiz
-      label: team communication
-      hint: null
-      type: text
-      options: []
+      name: department
+      label: Department
+      hint: Select your department, or choose Other to avoid specifying.
+      type: select_one
+      options:
+      - Administration
+      - Sales
+      - Marketing
+      - Operations
+      - Finance
+      - Human Resources
+      - Other
       required: false
     - id: 3
-      name: leadership_quiz_questions
-      label: leadership quiz questions
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: team_communication_quiz_questions
-      label: team communication questions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: resources_quiz_questions
-      label: resources quiz questions
-      hint: null
-      type: text
+      name: leadership
+      label: Leadership
+      hint: Rate how well leadership guides the organization.
+      type: note
       options: []
       required: false
-    - id: 6
-      name: strengths_and_weaknesses_quiz
-      label: Strengths and Weaknesses Quiz
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: leadership_strengths_quiz
-      label: leadership strengths
-      hint: null
+    - id: 4
+      name: leadership_direction
+      label: Leadership provides clear direction for the organization.
+      hint: Choose the option that best matches your experience.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 5
+      name: decision_making
+      label: Decisions are made in a timely and transparent way.
+      hint: Choose the option that best matches your experience.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 6
+      name: goal_alignment
+      label: I understand how my work supports the organization's goals.
+      hint: Choose the option that best matches your experience.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 7
+      name: team_communication
+      label: Team Communication
+      hint: Rate how information and feedback flow across the organization.
+      type: note
+      options: []
       required: false
     - id: 8
-      name: team_communication_strengths_quiz
-      label: team communication strengths
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: resources_strengths_quiz
-      label: resources strengths
-      hint: null
+      name: information_sharing
+      label: Information needed to do my job is shared openly across teams.
+      hint: Choose the option that best matches your experience.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 9
+      name: feedback_culture
+      label: Feedback flows freely between managers and team members.
+      hint: Choose the option that best matches your experience.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
     - id: 10
-      name: team_communication_weaknesses_quiz
-      label: team communication weaknesses
-      hint: null
-      type: select_multiple
+      name: collaboration
+      label: Teams collaborate effectively on shared goals.
+      hint: Choose the option that best matches your experience.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
     - id: 11
-      name: resources_weaknesses_quiz
-      label: resources weaknesses
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: resources_and_processes
+      label: Resources and Processes
+      hint: Rate the tools, resources, and workflows you work with.
+      type: note
+      options: []
       required: false
     - id: 12
-      name: team_communication_weaknesses_quiz
-      label: team communication weaknesses
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: leadership_quiz_horizons
-      label: leadership horizons
-      hint: null
+      name: resource_availability
+      label: We have the resources and tools needed to do our work well.
+      hint: Choose the option that best matches your experience.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 13
+      name: process_clarity
+      label: Our processes and workflows are clear and efficient.
+      hint: Choose the option that best matches your experience.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 14
+      name: skill_development
+      label: The organization supports skill development and growth.
+      hint: Choose the option that best matches your experience.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 15
+      name: overall_assessment
+      label: Overall Assessment
+      hint: Share your overall view of the internal environment.
+      type: note
+      options: []
+      required: false
+    - id: 16
+      name: culture_assessment
+      label: How would you describe the overall internal culture?
+      hint: Choose the option that best matches your experience.
+      type: select_one
+      options:
+      - Very positive
+      - Positive
+      - Neutral
+      - Negative
+      - Very negative
+      required: true
+    - id: 17
+      name: strengths
+      label: Key Strengths
+      hint: What does the organization do well internally?
+      type: textarea
+      options: []
+      required: false
+    - id: 18
+      name: improvement_areas
+      label: Areas for Improvement
+      hint: Where should the organization focus on improving internally?
+      type: textarea
+      options: []
+      required: false
+    - id: 19
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else you would like leadership to consider.
+      type: textarea
+      options: []
       required: false

@@ -1,120 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: print_an_order
+    title: Print Order Request Form
     pages:
     - id: 1
-      name: order_form
-      label: order_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: order_details
-      label: order_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Customer Name
+      hint: Full name of the person placing the order.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: customer_email
+      label: Customer Email
+      hint: Email where the proof and order confirmation will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Customer Phone
+      hint: Phone number for questions about artwork or delivery.
       type: text
       options: []
       required: false
     - id: 4
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: customer_phone
-      label: customer_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: order_date
-      label: order_date
-      hint: null
+      label: Order Date
+      hint: Date you are placing the order.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: requested_delivery_date
+      label: Requested Delivery Date
+      hint: When you need the printed materials in hand.
       type: date
       options: []
       required: false
+    - id: 6
+      name: print_item
+      label: Print Product
+      hint: Type of material you want printed.
+      type: select_one
+      options:
+      - Business Cards
+      - Brochures
+      - Flyers
+      - Posters
+      - Banners
+      - Booklets or Catalogs
+      - Packaging or Labels
+      - Other
+      required: true
     - id: 7
-      name: order_time
-      label: order_time
-      hint: null
-      type: time
+      name: quantity
+      label: Quantity
+      hint: Number of copies you need, e.g., 500.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: paper_stock
+      label: Paper Stock
+      hint: Paper or material for the job. Confirm with the print shop if unsure.
+      type: select_one
+      options:
+      - Standard 80 gsm
+      - Premium 120 gsm
+      - Glossy Coated
+      - Matte Coated
+      - Heavy Cardstock
+      - Vinyl or Synthetic
+      required: true
+    - id: 9
+      name: finishing_options
+      label: Finishing Options
+      hint: Check any finishing services you need. Leave unchecked if none.
+      type: select_multiple
+      options:
+      - Lamination
+      - Folding
+      - Binding or Stapling
+      - UV Coating
+      - Die Cutting
+      - No Finishing Needed
+      required: false
+    - id: 10
+      name: artwork_link
+      label: Artwork File Link
+      hint: Paste a shareable link to your print-ready file, e.g., PDF. Leave blank if you will send it separately.
+      type: text
       options: []
       required: false
-    - id: 8
+    - id: 11
+      name: order_details
+      label: Order Details and Specifications
+      hint: Include size, colors, double-sided or single-sided, and any brand guidelines.
+      type: text
+      options: []
+      required: false
+    - id: 12
       name: order_total
-      label: order_total
-      hint: null
+      label: Estimated Order Total
+      hint: Estimated total if you have a quote. Leave blank if you need a quote first.
       type: number
       options: []
       required: false
-    - id: 9
-      name: order_notes
-      label: order_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: status
-      label: status
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 12
-      name: order_type
-      label: order_type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
     - id: 13
-      name: created_by
-      label: created_by
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: delivery_method
+      label: Delivery Method
+      hint: How you want to receive the finished order.
+      type: select_one
+      options:
+      - Store Pickup
+      - Standard Shipping
+      - Express Shipping
+      required: true
     - id: 14
-      name: updated_by
-      label: updated_by
-      hint: null
+      name: order_notes
+      label: Additional Notes
+      hint: Anything else the print shop should know, e.g., rush request or billing reference.
       type: text
-      options: []
-      required: false
-    - id: 15
-      name: updated_at
-      label: updated_at
-      hint: null
-      type: time
       options: []
       required: false

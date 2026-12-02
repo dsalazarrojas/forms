@@ -1,47 +1,41 @@
-# Strengths And Difficulties Questionnaire - Help Guide
+# Strengths and Difficulties Self-Assessment - Help Guide
+
 ## Purpose
-The Strengths And Difficulties Questionnaire is a tool to help assess an individual's personality, behavior, and social interactions. It is designed to identify an individual's strengths and difficulties in various areas, providing valuable insights for personal and professional development.
+
+This self-assessment helps an individual reflect on their personal strengths and difficulties across areas such as social comfort, emotional regulation, focus, self-confidence, and stress. It is completed by the person themselves, often as part of a coaching, development, or wellbeing program, and the answers provide a starting point for discussion with a coach, mentor, or advisor. The form collects a snapshot of how the person currently sees themselves; it is not the validated Strengths and Difficulties Questionnaire (SDQ), produces no clinical score, and is not a diagnostic tool.
 
 ## How To Complete This Form
 
-To complete this form, simply follow these steps:
-
-1. Review each field carefully, and select the options that best describe your personality, behavior, and social interactions.
-2. For select_multiple fields, you can choose multiple options that apply to you.
-3. For select_one fields, choose one option that best fits your description.
-4. Enter your answers in the provided text fields.
+1. Answer each question about how you are currently, not how you wish you were.
+2. Select every option that applies in the multi-select questions.
+3. You may leave the name field blank to answer anonymously.
+4. Use the free-text fields to add detail where the options do not fit you.
 
 ## Field-by-Field Explanation
 
-* **Social behaviors**: Describe how you generally interact with others in social situations. 
-* **Interpersonal distance**: Rate the distance you maintain with others, on a scale (e.g., 0-10).
-* **Interpersonality**: Select how you generally interact with others: Agreeable, Assertive, or Conscientious.
-* **Intrapersonal (strengths)**: Choose the strengths you have, such as Active, Ambitious, or Adventurous.
-* **Intrapersonal (difficulties)**: Select the difficulties you face, such as Agreeable, Conscientious, or Assertive (Note: This field is not the same as interpersonal distance).
-* **Interpersonal (strengths)**: Select how you generally interact with others: Active, Ambitious, or Adventurous.
-* **Intrapersonal (difficulties)**: Select the difficulties you face, such as Agreeable, Conscientious, or Assertive (Note: This field is not the same as interpersonal distance).
-* **Social behaviors (strengths)**: Choose the strengths you have in social interactions, such as Active, Ambitious, or Adventurous.
-* **Social behaviors (difficulties)**: Select the difficulties you face, such as Agreeable, Conscientious, or Assertive.
-* **Emotional regulation**: This field is currently not applicable as it's a note type.
-* **Self-concept**: Describe how you view yourself.
-* **Self-concept (strengths)**: Select how you view yourself, such as Active, Ambitious, or Adventurous.
-* **Self-concept (difficulties)**: Select the difficulties you face in how you view yourself, such as Agreeable, Conscientious, or Assertive.
-* **Self-image prophets**: Enter a description of how you see yourself.
-* **Self-image (strengths)**: Select how you see yourself, such as Active, Ambitious, or Adventurous.
-* **Self-image (difficulties)**: Select the difficulties you face in how you see yourself, such as Agreeable, Conscientious, or Assertive.
-* **Social skills**: Describe your social skills.
-* **Social skills (strengths)**: Choose your social skills, such as Active, Ambitious, or Adventurous.
-* **Reported behavioral skills**: Rate your behavioral skills on a scale (e.g., 0-10).
-* **Reported behavioral skills (strengths)**: Select your reported behavioral skills, such as Active, Ambitious, or Adventurous.
-* **Reported behavioral skills (difficulties)**: Select the difficulties you face in your reported behavioral skills, such as Agreeable, Conscientious, or Assertive.
-* **Behavioral skills**: This field is currently not applicable.
-* **Behavioral skills (strengths)**: Choose your behavioral skills, such as Active, Ambitious, or Adventurous.
+* **Your Name** (`respondent_name`, `text`, optional): Enter your name, or leave blank if you prefer to answer anonymously.
+* **Age Group** (`age_group`, `select_one`, optional): Select your age group, or skip if you prefer not to say.
+* **Comfort in Social Situations** (`social_comfort`, `select_one`, required): Select how comfortable you generally feel in social situations.
+* **Close Relationships** (`close_relationships`, `select_one`, required): Select the statement that best describes your close relationships.
+* **Communication Style** (`communication_style`, `select_multiple`, required): Select all statements that describe how you usually communicate.
+* **Managing Strong Feelings** (`emotional_regulation`, `select_one`, required): Select the statement that best describes how you handle strong emotions.
+* **Coping With Stress** (`stress_coping`, `select_one`, required): Select the statement that best describes how you cope with stress.
+* **How You View Yourself Overall** (`self_concept`, `select_one`, required): Select the statement that best describes your overall view of yourself.
+* **Self-Confidence** (`self_confidence`, `select_one`, required): Select how confident you generally feel in yourself.
+* **Sticking With Difficult Tasks** (`perseverance`, `select_one`, required): Select the statement that best describes how you handle difficult tasks.
+* **Attention and Focus** (`attention_focus`, `select_one`, required): Select the statement that best describes your ability to focus.
+* **Key Strengths** (`key_strengths`, `select_multiple`, required): Select the strengths that best describe you.
+* **Areas of Difficulty** (`areas_of_difficulty`, `select_multiple`, required): Select any areas where you find things more difficult.
+* **What You Would Like to Improve** (`change_wanted`, `text`, optional): Describe one or two areas you would like to work on.
+* **Would You Like Support** (`support_interest`, `select_one`, optional): Indicate whether you would like to be connected with resources or support.
+* **Additional Comments** (`comments`, `text`, optional): Add any other comments about your strengths, difficulties, or goals.
 
-Please note that the following fields are not applicable or currently empty: Emotional regulation and behavioral skills fields.
+## Tips
 
-Tips:
-* Be honest and accurate when responding to each question.
-* Take your time to think carefully before selecting each option.
-* If you're unsure about an option, choose the one that best fits your description.
+1. Take a few quiet minutes to fill this out so your answers reflect how you really are.
+2. Be honest even if an answer feels uncomfortable; this helps the follow-up conversation be useful.
+3. If you said you would like support, expect a follow-up about how to connect you with resources.
 
-This guide is intended to help you complete the Strengths And Difficulties Questionnaire form accurately and effectively. If you have any further questions or need clarification, please contact your administrator or support team.
+## Before publishing
+
+This questionnaire touches on personal wellbeing and emotional topics, so do not present it as a mental health assessment, screening tool, or diagnostic instrument, and do not label the results as a score or a diagnosis. It is not the validated Strengths and Difficulties Questionnaire and should not be used to make clinical judgments. If you use it with employees, students, or clients, confirm it fits your organization's rules and obtain any required approval for collecting personal information. Clearly state how responses are stored and who can see them, and keep the name field optional so people can answer anonymously. Have a plan for who responds if someone indicates significant distress, but treat this form as a starting point for conversation, not a clinical tool.

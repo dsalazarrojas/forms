@@ -1,41 +1,43 @@
-# cruise_line_contract_form - Help Guide
+# Cruise Line Contract Form - Help Guide
 ## Purpose
-The cruise line contract form is a critical document used to solidify agreements between travelers and travel agencies for cruise line contracts. It captures all necessary details, including passenger information, payment options, contract terms, and travel specifics.
+This form records a contract between a traveler and a travel agency for a cruise booking. Travel agents fill it out when they confirm a cruise reservation, so the passenger details, itinerary, agreed terms, price, and signature are all captured in one place. It collects passenger information, travel dates and itinerary, the contract value and payment details, and confirmation that the terms were agreed and signed.
 
 ## How To Complete This Form
-To fill out the form, follow the instructions below:
-
-1. Fill out all required fields with accurate and complete information.
-2. Review each field carefully to ensure that you understand what information is being requested.
-3. Select the correct options for each field based on the available choices.
+- Fill out all required fields, denoted by an asterisk (\*).
+- Enter the passenger and travel details first, then the contract terms and payment information.
+- Confirm the contract value and payment status with the passenger before you submit.
+- Refer to the Field-by-Field Explanation below if you are unsure what a field is asking for.
 
 ## Field-by-Field Explanation
+* **Passenger Details**: Enter the full legal name and date of birth of each passenger, one per line. Names should match the identification the passenger will travel with.
+* **Number of Passengers**: Enter the total number of passengers covered by this contract.
+* **Travel Date**: Enter the date the cruise departs.
+* **Travel Time**: Enter the scheduled departure time of the cruise.
+* **Travel Details**: Enter the cruise ship name, itinerary, and any booking or reservation reference numbers.
+* **Special Requests**: Enter any special requests, such as dietary needs, accessibility requirements, or cabin preferences. Optional.
+* **Contract Terms**: Paste or summarise the terms of the contract that the passenger has agreed to, including cancellation and refund conditions.
+* **Contract Terms Agreed**: Select "Yes" if the passenger has agreed to the terms, or "No" if they have not.
+* **Contract Signed By**: Enter the name of the person who signed the contract.
+* **Signatory Title**: Enter the title of the signatory if they signed on behalf of a company or group. Optional.
+* **Contract Signed Date**: Enter the date the contract was signed.
+* **Contract Signed Time**: Enter the time the contract was signed, if needed for your records. Optional.
+* **Contract Value**: Enter the total value of the contract, before any discounts or fees.
+* **Contract Value Currency**: Select the currency of the contract value.
+* **Payment Method**: Select how the passenger paid for the booking.
+* **Payment Status**: Select the current status of the payment: Paid, Pending, Partially Paid, or Refunded.
+* **Payment Reference**: Enter the payment or invoice reference number, if one exists. Optional.
+* **Travel Agency**: Enter the name of the travel agency issuing the contract.
+* **Travel Agency Contact**: Enter the agency contact person's name and phone or email.
+* **Travel Agency Address**: Enter the registered address of the travel agency. Optional.
+* **Special Instructions**: Add any other instructions or notes relevant to the contract. Optional.
 
-* **Passenger details**: Enter the name, date of birth, and ID of each passenger. This information is essential for verifying passenger identities and confirming contract details.
-* **Payment options**: Choose one or more payment methods from the available options. This will determine how the contract will be paid for.
-* **Special requests**: Enter any special requests or preferences you have for the contract. This may include dietary restrictions, medical conditions, or other specific needs.
-* **Contract terms**: Review and agree to the contract terms, which outline the conditions of the contract.
-* **Contract signed**: Choose the option for which party signed the contract.
-* **Travel date**: Enter the date of travel, including the month and year.
-* **Travel time**: Enter the time of travel, including the hours and minutes.
-* **Passengers count**: Enter the total number of passengers traveling.
-* **Contract value**: Enter the total value of the contract, including the currency.
-* **Contract signed date**: Enter the date the contract was signed, including the month and year.
-* **Payment method**: Choose the method of payment for the contract.
-* **Payment status**: Choose the status of the payment, indicating whether it has been paid or not.
-* **Special instructions**: Enter any special instructions or preferences for the contract.
-* **Travel details**: Enter any specific details about the travel, including flight numbers, hotel information, or other relevant details.
-* **Contract terms agreed**: Choose whether you agree to the contract terms.
-* **Contract signed by**: Choose the party that signed the contract.
-* **Travel agency**: Choose the travel agency involved in the contract.
-* **Contract signed date and time**: Enter the date and time the contract was signed.
-* **Contract signed time**: Enter the time the contract was signed.
-* **Travel agency address**: Enter the address of the travel agency.
-* **Travel agency contact**: Enter the contact information for the travel agency.
-* **Contract value currency**: Choose the currency of the contract value.
-* **Payment reference**: Enter any payment reference or tracking number.
-* **Contract signed by title**: Choose the title of the party that signed the contract.
-* **Contract signed date**: Enter the date the contract was signed.
-*   **Travel agency contact information** : Enter the contact information for the travel agency, including name, email, and phone number.
+## Tips
+- Double-check passenger names, the departure date, and the contract value before submitting.
+- Make sure the passenger confirms they have read and agreed to the contract terms before you mark the form as agreed.
+- Keep the payment reference with the booking so you can trace the payment later.
 
-Note: This help guide is designed to be clear and concise, but if you have any further questions or concerns, please do not hesitate to reach out to the travel agency or travel representative for assistance.
+## Before Publishing
+- This is a contract template and is not legal advice. Have your actual contract terms reviewed by a qualified legal professional before using this form to finalise bookings, especially if you sell to customers in multiple countries.
+- Do not claim the form satisfies specific travel regulations (for example, package travel or consumer protection rules) unless you have confirmed it does with your legal or compliance team.
+- Do not add a field asking passengers to type full credit card numbers or other card data into free text. Use a PCI-compliant payment processor or gateway instead.
+- Check whether an electronic signature (a typed name) is valid for a travel contract in the jurisdictions you operate in, and keep the signed records for as long as your local record-keeping rules require.

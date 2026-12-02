@@ -1,191 +1,161 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: retail_store_data_lab_registration_form
+    title: Retail Store Data Lab Registration
     pages:
     - id: 1
-      name: retail_store_name
-      label: What is your retail store name
-      hint: Please enter your retail store name
+      name: store_name
+      label: Retail Store Name
+      hint: Trading name of the store joining the data lab.
       type: text
       options: []
       required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: parent_company
+      label: Parent Company or Chain
+      hint: Leave blank if the store is independently owned.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 3
       name: store_address
       label: Store Address
-      hint: null
+      hint: Street address of the location whose data will be shared.
       type: text
       options: []
       required: true
     - id: 4
-      name: store_manager
-      label: Store Manager
-      hint: null
+      name: store_website
+      label: Store Website
+      hint: Optional URL so the lab team can verify the business before onboarding.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: contact_name
+      label: Primary Contact Name
+      hint: Person the data lab team will work with directly.
       type: text
       options: []
       required: true
-    - id: 5
-      name: store_type
-      label: Store Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
     - id: 6
-      name: program_interest
-      label: Program Interest
-      hint: null
-      type: select_multiple
-      options:
-      - Option 4
-      - Option 5
-      required: true
-    - id: 7
-      name: data_law_compliance
-      label: Data Law Compliance
-      hint: null
-      type: note
+      name: contact_email
+      label: Primary Contact Email
+      hint: Used for onboarding steps, monthly data requests, and program updates.
+      type: email
       options: []
       required: true
+    - id: 7
+      name: contact_phone
+      label: Primary Contact Phone
+      hint: Optional number for scheduling calls during setup.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: date
-      label: Date
-      hint: null
+      name: contact_role
+      label: Contact Role at the Store
+      hint: Best describes who is completing this registration.
+      type: select_one
+      options:
+      - Owner
+      - Store manager
+      - Marketing lead
+      - Data or analytics staff
+      - Other
+      required: true
+    - id: 9
+      name: store_category
+      label: Store Category
+      hint: Main product category sold at this location.
+      type: select_one
+      options:
+      - Grocery and convenience
+      - Apparel and accessories
+      - Electronics
+      - Home goods and furniture
+      - Health and beauty
+      - Specialty or other
+      required: true
+    - id: 10
+      name: store_size
+      label: Number of Employees
+      hint: Approximate headcount at this location.
+      type: select_one
+      options:
+      - 1 to 5
+      - 6 to 20
+      - 21 to 50
+      - More than 50
+      required: false
+    - id: 11
+      name: data_topics
+      label: Data Topics of Interest
+      hint: Select every benchmark area the store wants to see.
+      type: select_multiple
+      options:
+      - Sales benchmarks
+      - Customer foot traffic
+      - Inventory turnover
+      - Pricing trends
+      - Customer satisfaction
+      - Online versus in-store sales mix
+      required: true
+    - id: 12
+      name: participation_level
+      label: Preferred Participation Level
+      hint: How much the store plans to contribute at launch.
+      type: select_one
+      options:
+      - Share anonymized monthly data
+      - Answer periodic surveys only
+      - Pilot new measurement tools
+      - All of the above
+      required: true
+    - id: 13
+      name: pos_system
+      label: Point-of-Sale System
+      hint: Helps the team plan how to collect sales data; choose Other if not listed.
+      type: select_one
+      options:
+      - Square
+      - Shopify POS
+      - Lightspeed
+      - Clover
+      - Spreadsheet or manual records
+      - Other
+      required: false
+    - id: 14
+      name: data_sharing_consent
+      label: Data Sharing Acknowledgment
+      hint: Confirms you understand what will be shared before onboarding begins.
+      type: select_one
+      options:
+      - We agree to share anonymized data under the program terms
+      - We need more details before deciding
+      required: true
+    - id: 15
+      name: earliest_start_date
+      label: Earliest Start Date
+      hint: First date the store could begin submitting data.
       type: date
       options: []
       required: true
-    - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: store_manager_phone
-      label: Store Manager Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: manager_phone
-      label: Manager Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: store_manager_email
-      label: Store Manager Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: store_address_2
-      label: Store Address 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: store_manager_name
-      label: Store Manager Name
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 16
-      name: store_type_2
-      label: Store Type 2
-      hint: null
-      type: select_one
-      options:
-      - Option 6
-      - Option 7
-      required: true
-    - id: 17
-      name: store_category
-      label: Store Category
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: store_manager_title
-      label: Store Manager Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: store_location
-      label: Store Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: participant_type
-      label: Participant Type
-      hint: null
-      type: select_one
-      options:
-      - Option 8
-      - Option 9
-      required: true
-    - id: 21
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: employee_type
-      label: Employee Type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 10
-      - Option 11
-      required: false
-    - id: 24
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: role
-      label: Role
-      hint: null
+      name: questions
+      label: Questions for the Lab Team
+      hint: Anything you want answered before the kickoff call.
       type: text
       options: []
       required: false

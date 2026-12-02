@@ -4,195 +4,147 @@ inputSchema:
     title: Estate Planning Client Questionnaire
     pages:
     - id: 1
-      name: estate_plan_id
-      label: Estate Plan ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
       name: client_name
-      label: Client Name
-      hint: null
+      label: Client Full Name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: client_email
+      label: Email Address
+      hint: Enter an email address where documents and follow-up questions can be sent.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: estate_address
-      label: Estate Address
-      hint: null
+      name: client_phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached.
       type: text
       options: []
       required: false
     - id: 4
-      name: estate_value
-      label: Estate Value
-      hint: null
-      type: number
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter your date of birth.
+      type: date
       options: []
       required: false
     - id: 5
-      name: beneficiaries
-      label: Beneficiaries
-      hint: List all beneficiaries for estate plan
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: legal_rep
-      label: Legal Representative
-      hint: List legal representative
+      name: marital_status
+      label: Marital Status
+      hint: Select your current marital status.
       type: select_one
       options:
-      - Jane Doe
-      - John Smith
+      - Single
+      - Married
+      - Domestic partnership
+      - Divorced
+      - Widowed
+      required: false
+    - id: 6
+      name: number_of_dependents
+      label: Number of Dependents
+      hint: Enter the number of people who depend on you financially, including minor children.
+      type: number
+      options: []
       required: false
     - id: 7
-      name: assets
-      label: Assets
-      hint: List all assets for estate plan
-      type: select_multiple
+      name: plan_type
+      label: Type of Estate Plan You Are Interested In
+      hint: Select the estate planning document or arrangement you want to set up or review.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Will
+      - Trust
+      - Power of attorney
+      - Living will / advance directive
+      - Combination of the above
+      - Not sure
+      required: true
     - id: 8
-      name: liabilities
-      label: Liabilities
-      hint: null
-      type: select_multiple
+      name: prior_planning
+      label: Have You Done Estate Planning Before?
+      hint: Select Yes if you already have a will, trust, or similar document.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 9
-      name: estate_plan_comments
-      label: Estate Plan Comments
-      hint: null
-      type: note
-      options: []
+      name: estate_value
+      label: Estimated Estate Value
+      hint: Select the range that best describes the total value of your estate. This helps us gauge complexity.
+      type: select_one
+      options:
+      - Under $100,000
+      - $100,000 - $500,000
+      - $500,000 - $1,000,000
+      - Over $1,000,000
+      - Prefer not to say
       required: false
     - id: 10
-      name: legal_issues
-      label: Legal Issues
-      hint: null
-      type: time
-      options: []
+      name: assets_included
+      label: Assets to Be Included
+      hint: Select the types of assets you want covered by your estate plan.
+      type: select_multiple
+      options:
+      - Home or real estate
+      - Bank accounts
+      - Investments
+      - Retirement accounts
+      - Business interests
+      - Personal property
+      - Other
       required: false
     - id: 11
-      name: estate_plan_completion_date
-      label: Estate Plan Completion Date
-      hint: Date estate plan was completed
-      type: date
-      options: []
+      name: beneficiaries
+      label: Beneficiaries
+      hint: Select who you expect to inherit from your estate.
+      type: select_multiple
+      options:
+      - Spouse or partner
+      - Children
+      - Other family members
+      - Charities
+      - Other
       required: false
     - id: 12
-      name: estate_plan_revision_date
-      label: Estate Plan Revision Date
-      hint: Date estate plan was revised
-      type: date
+      name: care_for_children
+      label: Arrangements for Minor Children
+      hint: If you have minor children, describe any preferences for their care or guardianship.
+      type: text
       options: []
       required: false
     - id: 13
-      name: estate_plan_status
-      label: Estate Plan Status
-      hint: Status of estate plan
-      type: select_one
+      name: health_care_wishes
+      label: Health Care Wishes
+      hint: Select any health care directives you want included or discussed.
+      type: select_multiple
       options:
-      - Active
-      - Inactive
+      - Living will
+      - Health care power of attorney
+      - Do not resuscitate
+      - None of these
       required: false
     - id: 14
-      name: estate_plan_type
-      label: Estate Plan Type
-      hint: Type of estate plan
-      type: select_one
+      name: existing_documents
+      label: Documents You Already Have
+      hint: Select any estate planning documents you currently hold.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Will
+      - Trust
+      - Power of attorney
+      - Living will
+      - None
+      - Not sure
       required: false
     - id: 15
-      name: estate_plan_notes
-      label: Estate Plan Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: client_relationships
-      label: Client Relationships
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: client_documents
-      label: Client Documents
-      hint: List all documents for client
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: client_phone
-      label: Client Phone
-      hint: null
+      name: questions
+      label: Concerns or Questions
+      hint: Describe any questions, concerns, or special circumstances you want discussed.
       type: text
-      options: []
-      required: false
-    - id: 19
-      name: client_email
-      label: Client Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: client_address
-      label: Client Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: legal_issues_notes
-      label: Legal Issues Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: estate_plan_issues
-      label: Estate Plan Issues
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: estate_plan_notes
-      label: Estate Plan Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: estate_plan_comments
-      label: Estate Plan Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: review_notes
-      label: Review Notes
-      hint: null
-      type: note
       options: []
       required: false

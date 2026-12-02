@@ -1,22 +1,41 @@
-# threat_assessment_form - Help Guide
+# Threat Assessment Form — Help Guide
+
 ## Purpose
-The Threat Assessment Form is a tool for evaluating and documenting potential threats to ensure a thorough and informed risk assessment process.
+
+This form captures a structured judgment about a single potential threat and its associated risk. It is used by safety, security, or risk staff to document the scenario, its likely cause and type, an overall risk level, and a recommended action. It collects who assessed the threat, what was assessed, and what should happen next — not an automated risk score.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the form's pages to understand the sections and questions.
-2. Select the relevant pages that apply to your specific threat scenario.
-3. Answer each field with the corresponding information. Ensure that you provide accurate and relevant data.
+1. Identify the assessment: enter a brief title, your name, and the assessment date.
+2. Describe the threat and its cause, select the threat types that apply, and choose a risk level; add frequency, probability, and impact if you have supporting information.
+3. Note current controls, choose a recommended action, and add any assumptions or follow-up notes before submitting for review.
 
 ## Field-by-Field Explanation
-* **threat_assessment_form_page_1_label** (`threat_assessment_form_page_1`, note, required: false): This page provides an introduction and context for the threat assessment.
-* **threat_level_label** (`risk_level`, select_one, required: false): Select the level of risk associated with the threat, using the options: Low, Medium, High.
-* **threat_type_label** (`threat_type`, select_multiple, required: false): Choose the type(s) of threat, using the options: Cyber, Physical, Environmental.
-* **threat_frequency_label** (`threat_frequency`, select_multiple, required: false): Select the frequency of the threat, using the options: Rare, Occasional, Frequent.
-* **threat_probability_label** (`threat_probability`, number, required: false): Enter a numerical value representing the probability of the threat.
-* **recommendation_label** (`recommendation`, select_one, required: false): Suggest a course of action for mitigating or responding to the threat, using the options: Accept, Mitigate, Refuse.
-* **additional_comments_label** (`additional_comments`, text, required: false): Provide any additional comments or information about the threat.
-* **threat_cause_label** (`threat_cause`, text, required: false): Describe the cause or source of the threat.
 
-Note: Some fields are not required, and you should only fill them in if they are relevant to your specific threat scenario.
+* **Assessment Title** (`assessment_title`, text, required): Short title so this threat can be referenced among others.
+* **Assessor Name** (`assessor_name`, text, required): Person conducting the assessment.
+* **Assessment Date** (`assessment_date`, date, required): When the assessment was done.
+* **Threat Description** (`threat_description`, text, required): The scenario or threat being assessed.
+* **Threat Cause or Source** (`threat_cause`, text, optional): Trigger or source, if known.
+* **Threat Type** (`threat_type`, select multiple, optional): Categories that apply, e.g., Cyber or Physical.
+* **Risk Level** (`risk_level`, select one, required): Overall risk judgment — Low, Medium, High, or Critical.
+* **Expected Frequency** (`threat_frequency`, select one, optional): How often this type of threat might occur.
+* **Estimated Probability** (`threat_probability`, number, optional): Percentage likelihood if you have data to support it.
+* **Potential Impact** (`potential_impact`, text, optional): What happens if the threat is realized.
+* **Current Controls or Mitigations** (`current_controls`, text, optional): Existing safeguards already in place.
+* **Recommended Action** (`recommendation`, select one, optional): Next step, from accepting risk to escalating for review.
+* **Additional Comments** (`additional_comments`, text, optional): Assumptions, context, or follow-up.
+
+## Before Publishing
+
+* **This is a judgment-based worksheet, not a certified risk assessment or safety guarantee.** It records one person's or team's judgment at a point in time. Do not present a completed form as proof that a threat has been eliminated, that risk is accurately quantified, or that an activity is safe. High-consequence decisions should be reviewed by qualified risk, security, or safety professionals.
+* **Do not treat probability as a validated forecast.** The percentage field is an estimate only; avoid implying statistical accuracy unless it is backed by verified data and methodology shared alongside the form.
+* **Define who reviews and acts.** Route completed assessments to the appropriate owner (security, operations, or leadership) and track whether the recommended action was actually implemented — the form alone does not mitigate risk.
+* **Handle sensitive details carefully.** Threat descriptions may contain security-sensitive information. Restrict access to authorized reviewers and retain forms according to your information-security and retention policy.
+* **Keep language factual.** Describe threats and impacts without exaggeration or downplaying, and update the assessment if conditions change.
+
+## Tips
+
+* Complete one form per distinct threat rather than combining unrelated scenarios into a single submission.
+* Be specific in the description — "Unauthorized access to server room via tailgating" is more actionable than "Security threat."
+* Revisit the assessment after controls are added to see whether the risk level and recommendation should change.

@@ -12,75 +12,110 @@
 inputSchema:
   type: object
   properties:
-    title: framing inspection checklist
+    title: Framing Inspection Checklist
     pages:
     - id: 1
-      name: framing_inspection
-      label: Framing Inspection
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the full name of the person performing the framing inspection.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: foundation_inspection
-      label: foundation_inspection
-      hint: null
-      type: text
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the framing inspection is being completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: wall_inspection
-      label: wall_inspection
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Enter the street address of the property under construction or renovation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: roof_inspection
-      label: roof_inspection
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: foundation_and_sill_plate
+      label: Foundation and Sill Plate
+      hint: Check that the sill plate is anchored, level, and free of rot or termite damage.
+      type: select_one
+      options:
+      - Pass
+      - Needs Repair
+      - Not Applicable
+      required: true
     - id: 5
-      name: electrical_inspection
-      label: electrical_inspection
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: floor_framing
+      label: Floor Framing
+      hint: Verify joists are sized and spaced correctly, properly supported, and free of visible damage.
+      type: select_one
+      options:
+      - Pass
+      - Needs Repair
+      - Not Applicable
+      required: true
     - id: 6
-      name: plumbing_inspection
-      label: plumbing_inspection
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: wall_framing
+      label: Wall Framing
+      hint: Check stud spacing, headers over openings, load-bearing walls, and that blocking or fire blocking is in place.
+      type: select_one
+      options:
+      - Pass
+      - Needs Repair
+      - Not Applicable
+      required: true
     - id: 7
-      name: heating_inspection
-      label: heating_inspection
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: roof_framing
+      label: Roof Framing
+      hint: Verify trusses or rafters are seated, braced, and sheathed and nailed according to the structural plans.
+      type: select_one
+      options:
+      - Pass
+      - Needs Repair
+      - Not Applicable
+      required: true
     - id: 8
-      name: ventilation_inspection
-      label: ventilation_inspection
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: structural_connections
+      label: Structural Connections
+      hint: Check nailing patterns, connector plates, hurricane ties, and hold-down anchors against the plans.
+      type: select_one
+      options:
+      - Pass
+      - Needs Repair
+      - Not Applicable
+      required: true
     - id: 9
-      name: exterior_inspection
-      label: exterior_inspection
-      hint: null
+      name: lumber_condition
+      label: Lumber Condition
+      hint: Note any warped, cracked, moisture-damaged, or moldy framing lumber that may need replacing.
+      type: select_one
+      options:
+      - Pass
+      - Needs Repair
+      - Not Applicable
+      required: true
+    - id: 10
+      name: deficiencies
+      label: Deficiencies Found
+      hint: List each defect and its exact location (for example, "third floor, west wall, cracked header above the window") so corrections can be verified.
       type: text
       options: []
       required: false
-    - id: 10
-      name: foundation_inspection
-      label: foundation_inspection
-      hint: null
+    - id: 11
+      name: overall_verdict
+      label: Overall Framing Verdict
+      hint: Select Pass if framing is ready to proceed, Pass With Corrections if minor fixes are needed, or Fail if the framing does not meet the plans.
+      type: select_one
+      options:
+      - Pass
+      - Pass With Corrections
+      - Fail
+      required: true
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other observations for the builder, homeowner, or future inspectors.
       type: text
       options: []
       required: false

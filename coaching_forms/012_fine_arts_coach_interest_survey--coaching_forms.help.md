@@ -1,72 +1,54 @@
-# fine arts coach interest survey - Help Guide
+# Fine Arts Coach Interest Survey — Help Guide
 
 ## Purpose
-This form is designed to help us understand your interest and fit for our coaching program. It's used to evaluate your suitability as a potential coach and to gather information about your preferences and availability.
+This survey helps our program team identify and place new fine arts coaches. It is for musicians, visual artists, dancers, and theater practitioners who are considering coaching in our community programs. Your answers tell us which disciplines you can teach, when you are available, and how you like to work, so we can match you with the right participants and schedule.
 
 ## How To Complete This Form
-
-To complete this form, simply follow the steps below:
-
-1. Read each question carefully and fill in the required information.
-2. Make sure to select only one option for each field that best represents your preferences.
-3. If you have any additional information that you'd like to share, you can do so in the "Additional Contact Information" field.
+1. Enter your name and email so we know who submitted the survey.
+2. Describe your coaching experience and select every discipline you can teach.
+3. Share your earliest start date and preferred session times.
+4. Add certifications, portfolio links, or scheduling notes in the final field.
 
 ## Field-by-Field Explanation
-### **What do you think is the best use of a coach?** (1)
-- **Introduction** (Text, Optional): This question is used to help us understand your perspective on how a coach should be used in our programs. Please type a brief description of what you think is the best use of a coach.
 
-### **What level of experience do you have with coaching?** (2)
-- **Experience Level** (Select One, Optional):
-  - Beginner: You have little to no experience with coaching.
-  - Intermediate: You have some experience with coaching.
-  - Advanced: You have extensive experience with coaching.
-  - No Experience: You have no experience with coaching.
+### **Full Name** (required)
+- **Text**: Use the name you would like on schedules and program materials.
 
-### **What type of program are you interested in?** (3)
-- **Program Type** (Select Multiple, Optional):
-  - Coaching: You are interested in coaching programs.
-  - Mentoring: You are interested in mentoring programs.
-  - Both: You are interested in both coaching and mentoring programs.
+### **Email Address** (required)
+- **Email**: We send your survey confirmation and next steps here. Please double-check for typos.
 
-### **Which art form do you have experience in?** (4)
-- **Art Form** (Select Multiple, Optional):
-  - Music: You have experience in music arts.
-  - Visual: You have experience in visual arts.
-  - Dance: You have experience in dance arts.
-  - Theater: You have experience in theater arts.
+### **How would you describe your coaching experience?** (required)
+- **Select One**: No Experience Yet, Beginner (Less Than 1 Year), Intermediate (1 to 3 Years), or Advanced (More Than 3 Years). Count any setting where you taught or coached others, paid or volunteer.
 
-### **What is your preferred language to communicate?** (5)
-- **Preferred Language** (Select One, Optional):
-  - English: You prefer to communicate in English.
-  - French: You prefer to communicate in French.
-  - Spanish: You prefer to communicate in Spanish.
+### **Which fine arts disciplines are you able to coach?** (required)
+- **Select Multiple**: Music, Visual Arts, Dance, Theater. Select every discipline you could confidently lead a session in today.
 
-### **When can you start the program?** (6)
-- **Availability** (Date, Optional): This question is used to determine when you can start the program. Please select the earliest date you can start.
+### **In your opinion, what is the best use of a coach in our programs?** (optional)
+- **Text**: A short paragraph is fine. We want your teaching philosophy in your own words.
 
-### **Which time slot do you prefer?** (7)
-- **Preferred Time** (Select One, Optional):
-  - Morning: You prefer morning time slots.
-  - Afternoon: You prefer afternoon time slots.
-  - Evening: You prefer evening time slots.
-  - Any: You have no preference for time slots.
+### **Which program formats are you interested in leading?** (optional)
+- **Select Multiple**: One-on-One Coaching, Group Classes and Workshops, Ongoing Mentorship, or Competition or Performance Preparation.
 
-### **Do you have any additional contact information?** (8)
-- **Additional Contact Information** (Text, Optional): If you have any additional contact information that you'd like to share, please type it here.
+### **What is the earliest date you could start?** (required)
+- **Date**: The first day you would be available to take on participants.
 
-### **Are you interested in other programs offered by our organization?** (9)
-- **Other Programs** (Select One, Optional):
-  - True: You are interested in other programs offered by our organization.
-  - False: You are not interested in other programs offered by our organization.
+### **Which session times work best for you?** (optional)
+- **Select One**: Weekday Mornings, Weekday Afternoons, Weekday Evenings, Weekends, or Flexible if several windows work.
 
-### **How would you like to be contacted for follow-up questions?** (10)
-- **Follow-up Contact** (Select One, Optional):
-  - Email: You'd like to be contacted via email.
-  - Phone: You'd like to be contacted via phone.
-  - Chat: You'd like to be contacted via chat.
-  - Text: You'd like to be contacted via text.
+### **What language would you prefer to communicate in?** (optional)
+- **Select One**: English, French, or Spanish. We use this to match you with participants and staff.
 
-## Tips
-* Please make sure to fill in all the required fields.
-* If you have any questions or concerns, feel free to contact us.
-* We'll review your application and get back to you soon.
+### **Would you like to hear about other programs at our organization?** (optional)
+- **Select One**: Yes or No. We only send information about other programs if you opt in.
+
+### **How should we reach you with follow-up questions?** (optional)
+- **Select One**: Email, Phone Call, Text Message, or Video Chat. Pick the method you check most often.
+
+### **Is there anything else you would like us to know?** (optional)
+- **Text**: Certifications, portfolio links, scheduling constraints, or anything else relevant to your application.
+
+## Before Publishing
+- This is an interest survey, not a hiring contract: submitting it does not commit either side, and completing it does not guarantee a coaching placement. Say so plainly in your invitation message.
+- Confirm the language options (English, French, Spanish) match the languages your coordinators can actually support before launch.
+- Decide who receives submissions and how quickly you will respond. Applicants judge a program by its follow-up time.
+- Contact details collected here are used only for program placement. State your privacy and retention practice in the confirmation email you send.

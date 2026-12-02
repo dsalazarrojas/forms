@@ -1,194 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: schema_assessment_questionnaire
+    title: Data Schema Assessment Questionnaire
     pages:
     - id: 1
       name: schema_name
       label: Schema Name
-      hint: null
+      hint: Enter the name or identifier of the data schema being assessed.
       type: text
       options: []
       required: true
     - id: 2
-      name: schema_type
-      label: Schema Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: schema_version
+      label: Schema Version
+      hint: Enter the current version number or label, for example 2.1.
+      type: text
+      options: []
       required: true
     - id: 3
       name: schema_description
-      label: Schema Description
-      hint: null
+      label: Brief Description of the Schema
+      hint: In two to three sentences, describe what this schema models and where it is used.
       type: text
       options: []
       required: true
     - id: 4
-      name: schema_version
-      label: Schema Version
-      hint: null
-      type: text
-      options: []
+      name: schema_type
+      label: Schema Type
+      hint: Choose the type that best describes this schema.
+      type: select_one
+      options:
+      - Relational database schema
+      - API or message schema (JSON, XML, Avro)
+      - Data warehouse or analytics schema
+      - Other
       required: true
     - id: 5
       name: data_source
-      label: Data Source
-      hint: null
+      label: Primary Data Source
+      hint: Enter where the data for this schema comes from, for example production database or partner feed.
       type: text
       options: []
       required: true
     - id: 6
-      name: data_frequency
-      label: Data Frequency
-      hint: null
+      name: update_frequency
+      label: How often does the data change?
+      hint: Select the frequency that best matches this schema's data.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Real-time or streaming
+      - Daily
+      - Weekly
+      - Monthly or less often
+      - On demand
       required: true
     - id: 7
       name: data_quality
-      label: Data Quality
-      hint: null
-      type: select_multiple
+      label: Overall Data Quality
+      hint: Rate the current quality of data conforming to this schema.
+      type: select_one
       options:
-      - Good
-      - Poor
+      - High — clean and consistent
+      - Moderate — some known issues
+      - Low — frequent quality problems
       required: true
     - id: 8
       name: schema_owner
-      label: Schema Owner
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      label: Schema Owner or Owning Team
+      hint: Enter the person or team responsible for this schema.
+      type: text
+      options: []
       required: true
     - id: 9
       name: schema_status
-      label: Schema Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 10
-      name: schema_category
-      label: Schema Category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 11
-      name: schema_priority
-      label: Schema Priority
-      hint: null
+      label: Current Status
+      hint: Select the current lifecycle status of this schema.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Active — in production use
+      - Draft or in review
+      - Deprecated — do not use for new work
+      - Retired
       required: true
+    - id: 10
+      name: review_date
+      label: Last Review Date
+      hint: Enter the date this schema was last reviewed.
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: next_review_date
+      label: Next Planned Review Date
+      hint: Enter when the next review is scheduled.
+      type: date
+      options: []
+      required: false
     - id: 12
-      name: schema_comments
-      label: Schema Comments
-      hint: null
+      name: assessment_findings
+      label: Key Findings From This Assessment
+      hint: Summarize the main findings — what is working well and what needs attention.
       type: text
       options: []
       required: false
     - id: 13
-      name: schema_recommendations
-      label: Schema Recommendations
-      hint: null
+      name: recommendations
+      label: Recommendations and Next Steps
+      hint: List concrete actions or decisions arising from the assessment.
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: schema_reviewers
-      label: Schema Reviewers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: schema_review_comments
-      label: Schema Review Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: schema_last_reviewed
-      label: Schema Last Reviewed
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: schema_last_reviewed_by
-      label: Schema Last Reviewed By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: schema_last_reviewed_at
-      label: Schema Last Reviewed At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: schema_last_reviewed_time
-      label: Schema Last Reviewed Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: schema_last_reviewed_date
-      label: Schema Last Reviewed Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: schema_last_reviewed_by_name
-      label: Schema Last Reviewed By Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: schema_next_reviewed_date
-      label: Schema Next Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: schema_next_reviewed_by
-      label: Schema Next Review By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: schema_next_reviewed_at
-      label: Schema Next Reviewed At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: schema_next_reviewed_time
-      label: Schema Next Reviewed Time
-      hint: null
-      type: time
       options: []
       required: false

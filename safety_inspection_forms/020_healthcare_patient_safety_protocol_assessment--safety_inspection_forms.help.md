@@ -1,40 +1,49 @@
-# healthcare_patient_safety_protocol_assessment - Help Guide
+# Healthcare Patient Safety Protocol Assessment - Help Guide
+
 ## Purpose
-The healthcare patient safety protocol assessment form is used to evaluate and document the safety protocols in place for patients in healthcare settings.
+Healthcare staff and patient safety officers use this form to assess and document the patient safety protocols in place in a healthcare setting. It records the safety practices being followed, any incidents or near misses that occurred, their likely root cause, and the action and follow-up plan. Completed assessments support quality improvement and accountability for patient safety over time.
 
 ## How To Complete This Form
-1. Review the patient's safety practices and report any incidents or near misses that have occurred.
-2. Identify the root cause of the incident or near miss using the root cause analysis field.
-3. Create and update action plans to address any safety issues identified during the assessment.
-4. Document follow-up actions to ensure the safety of the patient.
-5. Report the frequency and status of follow-up actions.
+
+To complete this form, follow these steps:
+
+1. Enter the name of the person completing the assessment and the date it was completed.
+2. Describe the patient safety practices currently in place.
+3. Indicate whether an incident was reported and select any near miss types that occurred.
+4. Provide additional near miss details and select the primary root cause.
+5. Select the action plan status, the follow-up actions taken, their frequency, and their current status.
+6. Add any follow-up comments and note the next and last follow-up dates and times, then submit.
 
 ## Field-by-Field Explanation
-* **Patient Safety Practices**: This field is used to review and report on patient safety practices that are in place, such as adherence to standard precautions and use of personal protective equipment (PPE).
-* **Incident Reporting**: This field is used to report whether an incident or near miss has occurred. Please answer yes or no.
-* **Near Miss Happenings**: This field is used to select any near miss happenings that have occurred, such as equipment failure, medication error, patient fall, etc.
-* **Near Miss Happenings** (note): This field is for providing additional information about near miss happenings. (optional)
-* **Root Cause Analysis**: This field is used to identify the root cause of an incident or near miss using the options provided: lack of standardization, inadequate training, inadequate resources, or other.
-* **Action Plan**: This field is used to create and update action plans to address any safety issues identified during the assessment.
-* **Follow Up Actions**: This field is used to document follow-up actions taken to ensure the safety of the patient.
-* **Follow Up Frequency**: This field is used to select the frequency of follow-up actions.
-* **Follow Up Status**: This field is used to report the status of follow-up actions.
-* **Follow Up Comments**: This field is for providing additional comments about follow-up actions. (optional)
-* **Next Follow Up Date**: This field is used to schedule the next follow-up date.
-* **Follow Up Next Date**: This field is used to report the next follow-up date.
-* **Follow Up Next Time**: This field is used to report the next follow-up time.
-* **Follow Up Last Date**: This field is used to report the last follow-up date.
-* **Follow Up Last Time**: This field is used to report the last follow-up time.
-* **Follow Up Previous Date**: This field is used to report the previous follow-up date.
-* **Follow Up Previous Time**: This field is used to report the previous follow-up time.
-* **Follow Up Previous Frequency**: This field is used to select the previous follow-up frequency.
-* **Follow Up Previous Next Date**: This field is used to report the previous next follow-up date.
-* **Follow Up Previous Next Time**: This field is used to report the previous next follow-up time.
-* **Follow Up Last Previous Date**: This field is used to report the last previous follow-up date.
-* **Follow Up Last Previous Time**: This field is used to report the last previous follow-up time.
-* **Follow Up Last Previous Frequency**: This field is used to select the last previous follow-up frequency.
 
-## Tips
-* Ensure that all fields are completed thoroughly and accurately.
-* Review the form with your supervisor or the healthcare facility's patient safety officer if you are unsure about any field or the form's purpose.
-* Please use the correct format for dates and times when completing this form.
+* **Assessed By** (text): Name of the person completing the safety assessment.
+* **Assessment Date** (date): Date the assessment was completed.
+* **Patient Safety Practices** (text): Safety practices in place, such as standard precautions and personal protective equipment use.
+* **Incident Reported** (select_one): Whether any patient safety incident was reported during this period.
+* **Near Miss Types** (select_multiple): Near misses that occurred, such as equipment failure, medication error, medication administration error, or patient falls.
+* **Near Miss Details** (note): Additional information about the near misses that occurred.
+* **Root Cause** (select_one): The primary root cause identified, such as lack of standardization, inadequate training, inadequate resources, or another cause.
+* **Action Plan** (select_multiple): Whether an action plan was created, updated, or not needed.
+* **Follow-Up Actions** (select_multiple): Whether follow-up was scheduled or completed.
+* **Follow-Up Frequency** (select_one): How often follow-up is scheduled, such as daily, weekly, or monthly.
+* **Follow-Up Status** (select_one): Whether follow-up has not started, is in progress, or is completed.
+* **Follow-Up Comments** (note): Comments about the follow-up actions.
+* **Next Follow-Up Date** (date): Date of the next scheduled follow-up.
+* **Next Follow-Up Time** (time): Time of the next scheduled follow-up.
+* **Last Follow-Up Date** (date): Date of the most recent follow-up, if any.
+* **Last Follow-Up Time** (time): Time of the most recent follow-up, if any.
+
+## Before Publishing
+
+Review these points before making this form live:
+
+* This form documents patient safety events, so make sure it aligns with your organization's incident reporting and disclosure policies and with any reporting obligations that apply in your jurisdiction.
+* Do not present this form as fulfilling any specific regulatory, accreditation, or compliance requirement unless your organization has verified that it does; it is an internal assessment tool.
+* Keep patient-identifying information out of this assessment unless it is required, and restrict access to staff who need it.
+* Assign an owner for follow-up actions, and do not let this form substitute for reporting serious incidents through your organization's required channels.
+
+Tips:
+
+* Complete every required field so the assessment is a usable record for review.
+* Review the completed form with your supervisor or the patient safety officer if you are unsure about any field.
+* Use the correct format for dates and times when entering follow-up details.

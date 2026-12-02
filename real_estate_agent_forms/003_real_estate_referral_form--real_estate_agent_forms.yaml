@@ -1,193 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_referral_form
+    title: Real Estate Referral Form
     pages:
     - id: 1
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: referrer_name
+      label: Referrer name
+      hint: Enter the name of the person or company making the referral.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: real_estate_agent_name
-      label: real_estate_agent_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: email_address
-      label: email_address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: real_estate_agent_address
-      label: real_estate_agent_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: referral_type
-      label: Referral Type
-      hint: null
+      name: referrer_type
+      label: Referrer type
+      hint: Select what type of person or organization is making the referral.
       type: select_one
       options:
       - Agent
-      - Real Estate Company
+      - Real estate company
+      - Client
       - Other
-      required: false
-    - id: 7
-      name: referral_date
-      label: referral_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: real_estate_referral_message
-      label: real_estate_referral_message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: real_estate_referral_name
-      label: real_estate_referral_name
-      hint: null
+      required: true
+    - id: 3
+      name: referral_name
+      label: Referred contact name
+      hint: Enter the name of the person being referred.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: real_estate_referral_phone
-      label: real_estate_referral_phone
-      hint: null
+      required: true
+    - id: 4
+      name: referral_phone
+      label: Referred contact phone
+      hint: Enter a phone number for the person being referred.
       type: text
       options: []
-      required: false
-    - id: 11
-      name: real_estate_referral_email
-      label: real_estate_referral_email
-      hint: null
+      required: true
+    - id: 5
+      name: referral_email
+      label: Referred contact email
+      hint: Enter an email address for the person being referred, if available.
       type: email
       options: []
       required: false
-    - id: 12
-      name: real_estate_referral_address
-      label: real_estate_referral_address
-      hint: null
+    - id: 6
+      name: referral_address
+      label: Referred contact address
+      hint: Enter the address or area of interest for the person being referred, if known.
       type: text
       options: []
       required: false
-    - id: 13
-      name: real_estate_referral_note
-      label: real_estate_referral_note
-      hint: null
-      type: note
+    - id: 7
+      name: referral_date
+      label: Date of referral
+      hint: Select the date the referral was received.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: referral_notes
+      label: Referral notes
+      hint: Add any details about what the person being referred is looking for.
+      type: text
       options: []
       required: false
-    - id: 14
-      name: real_estate_referral_status
-      label: real_estate_referral_status
-      hint: null
+    - id: 9
+      name: referral_status
+      label: Referral status
+      hint: For staff use. Select the current status of this referral.
       type: select_one
       options:
       - Open
-      - Closed
       - Pending
+      - Closed
       required: false
-    - id: 15
-      name: real_estate_referral_follow_up
-      label: real_estate_referral_follow_up
-      hint: null
+    - id: 10
+      name: follow_up_date
+      label: Follow-up date
+      hint: For staff use. Select the date of the next follow-up with this referral.
       type: date
       options: []
       required: false
-    - id: 16
-      name: real_estate_referral_follow_up_time
-      label: real_estate_referral_follow_up_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: real_estate_referral_follow_up_note
-      label: real_estate_referral_follow_up_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: real_estate_referral_follow_up_status
-      label: real_estate_referral_follow_up_status
-      hint: null
-      type: select_one
-      options:
-      - Scheduled
-      - Done
-      - Not Scheduled
-      required: false
-    - id: 19
-      name: real_estate_referral_last_follow_up
-      label: real_estate_referral_last_follow_up
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: real_estate_referral_last_follow_up_note
-      label: real_estate_referral_last_follow_up_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: real_estate_referral_last_follow_up_time
-      label: real_estate_referral_last_follow_up_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: real_estate_referral_last_follow_up_status
-      label: real_estate_referral_last_follow_up_status
-      hint: null
-      type: select_one
-      options:
-      - Done
-      - Not Done
-      required: false
-    - id: 23
-      name: real_estate_referral_last_follow_up_location
-      label: real_estate_referral_last_follow_up_location
-      hint: null
+    - id: 11
+      name: follow_up_note
+      label: Follow-up note
+      hint: For staff use. Note what was discussed in the latest follow-up.
       type: text
       options: []
-      required: false
-    - id: 24
-      name: real_estate_referral_last_follow_up_note
-      label: real_estate_referral_last_follow_up_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: real_estate_referral_last_follow_up_following
-      label: real_estate_referral_last_follow_up_following
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
       required: false

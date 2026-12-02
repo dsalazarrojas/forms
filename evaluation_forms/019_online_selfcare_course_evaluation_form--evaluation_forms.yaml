@@ -1,91 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: online_selfcare_course_evaluation_form
+    title: Online Self-Care Course Evaluation Form
     pages:
     - id: 1
       name: form_header
-      label: online_selfcare_course_evaluation_form
-      hint: null
+      label: Online Self-Care Course Evaluation
+      hint: Share your experience with the online self-care course so instructors can improve future sessions.
       type: note
       options: []
       required: true
     - id: 2
       name: course_name
-      label: course_name
-      hint: null
+      label: Course Name
+      hint: Enter the full title of the online self-care course you completed.
       type: text
       options: []
       required: true
     - id: 3
       name: course_instructor
-      label: course_instructor
-      hint: null
+      label: Course Instructor
+      hint: Enter the instructor's name if one was assigned. Leave blank for self-paced courses without an instructor.
       type: text
       options: []
       required: false
     - id: 4
       name: course_section
-      label: course_section
-      hint: null
+      label: Course Section or Module
+      hint: Name the module, lesson, or section your feedback focuses on. Write "Entire course" if your feedback covers everything.
       type: text
       options: []
       required: true
     - id: 5
       name: form_body
-      label: form_body
-      hint: null
+      label: Your Feedback
+      hint: Answer the questions below based on your own experience with the course.
       type: note
       options: []
       required: true
     - id: 6
       name: course_outcomes
-      label: course_outcomes
-      hint: null
-      type: select_multiple
+      label: Were the stated course outcomes achieved?
+      hint: Select Yes if the course delivered the skills or knowledge it promised, or No if it fell short of them.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 7
       name: course_evaluation
-      label: course_evaluation
-      hint: null
+      label: Overall Evaluation
+      hint: In a sentence or two, summarize how well the course worked for you overall.
       type: text
       options: []
       required: false
     - id: 8
       name: form_footer
-      label: form_footer
-      hint: null
+      label: Final Comments
+      hint: Use the remaining questions to add details and suggestions.
       type: note
       options: []
       required: true
     - id: 9
       name: course_comments
-      label: course_comments
-      hint: null
+      label: Comments on Course Content
+      hint: Comment on specific lessons, materials, or activities you found helpful or confusing.
       type: text
       options: []
       required: false
     - id: 10
       name: form_comments
-      label: form_comments
-      hint: null
+      label: Comments on This Form
+      hint: Tell us if any question was unclear or if this evaluation missed something you expected to be asked.
       type: text
       options: []
       required: false
     - id: 11
       name: course_suggestions
-      label: course_suggestions
-      hint: null
+      label: Suggestions for Improvement
+      hint: Describe concrete changes that would make the course better for future participants.
       type: text
       options: []
       required: false
     - id: 12
       name: course_recommend
-      label: course_recommend
-      hint: null
+      label: Would you recommend this course?
+      hint: Choose the option that best matches how likely you are to recommend the course to a friend or colleague.
       type: select_one
       options:
       - Definitely Recommend

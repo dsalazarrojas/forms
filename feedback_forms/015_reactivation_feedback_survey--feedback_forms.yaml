@@ -1,131 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: reactivation_feedback_survey
+    title: Reactivation Feedback Survey
     pages:
     - id: 1
       name: intro
-      label: Reactivation Feedback Survey
-      hint: null
+      label: About This Survey
+      hint: Thanks for taking a few minutes to tell us why you stopped using the service. Your answers help us understand what went wrong and what we could do better. It should take about two minutes, and all answers are optional.
       type: note
       options: []
       required: false
     - id: 2
-      name: question1
-      label: What was the main reason you didn\'t reactivate?
-      hint: null
+      name: main_reason
+      label: Main Reason You Stopped
+      hint: Choose the main reason you stopped using the service.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Too expensive
+      - Did not use it enough to justify the cost
+      - Found a better alternative
+      - Poor experience or support
+      - Technical issues
+      - No longer needed it
+      - Other
       required: false
     - id: 3
-      name: question2
-      label: What would make you more likely to reactivate?
-      hint: null
+      name: bring_back
+      label: What Would Bring You Back
+      hint: Choose anything that would make you more likely to come back.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Lower price or a discount
+      - Better features
+      - Improved support
+      - More content or products
+      - Easier to use
+      - Not sure anything would
+      - Other
       required: false
     - id: 4
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
+      name: how_heard
+      label: How Did You Hear About Us
+      hint: Choose how you first found out about the service.
+      type: select_one
+      options:
+      - Search engine
+      - Social media
+      - Friend or family
+      - Advertisement
+      - Review or blog
+      - Other
       required: false
     - id: 5
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
+      name: previous_use
+      label: How Often You Used It
+      hint: Before you stopped, how often did you typically use the service?
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - A few times in total
+      - Rarely
       required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: satisfaction
+      label: Overall Satisfaction
+      hint: Overall, how satisfied were you with the service while you used it?
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
       required: false
     - id: 7
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
+      name: value_rating
+      label: Value for the Price
+      hint: How would you rate the value you got for the price you paid?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
       required: false
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: recommend
+      label: Would You Recommend Us
+      hint: Would you recommend the service to a friend or colleague?
+      type: select_one
+      options:
+      - Definitely yes
+      - Probably yes
+      - Maybe
+      - Probably not
+      - Definitely not
       required: false
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add anything else about your experience or what we could improve.
       type: text
       options: []
       required: false
     - id: 10
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: name
+      label: Your Name
+      hint: Optional. Only add your name if you want us to know who sent this.
       type: text
       options: []
       required: false
     - id: 11
-      name: question3
-      label: How did you hear about this product/ service?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: email
+      label: Email Address
+      hint: Optional. Add an email only if you would like us to be able to follow up.
+      type: email
+      options: []
       required: false
     - id: 12
-      name: question4
-      label: What would make you recommend this product/ service?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
-      name: question5
-      label: Have you previously used this product/ service?
-      hint: null
+      name: contact_consent
+      label: May We Contact You
+      hint: Optional. If you would like to hear back about your feedback, choose Yes.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 14
-      name: question6
-      label: How satisfied are you with this product/ service?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: question7
-      label: How satisfied are you with the overall value?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes, please contact me'
+      - 'No, thanks'
       required: false

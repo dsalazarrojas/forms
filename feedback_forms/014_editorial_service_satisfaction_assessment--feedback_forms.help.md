@@ -1,29 +1,41 @@
 # Editorial Service Satisfaction Assessment - Help Guide
+
 ## Purpose
-This form is designed to gather your feedback about the editorial service you received. It is used to assess the quality of the editorial work, communication, and project delivery time. Your input is crucial in helping us improve our services.
+
+This form collects feedback from clients after an editorial project is delivered, so the team can measure the quality of the editing and the client experience. Editors and project managers use the responses to identify strengths and areas to improve. It gathers ratings of the editing quality, the clarity of communication, whether the project was delivered on time, and open-ended feedback about the project.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Review the questions carefully and select the options that best match your experience.
-2. For each question, choose one of the provided options (e.g., Very Good, Good, Fair, or Poor) or provide a brief note with your comments.
+1. Rate the overall quality of the editing work from 1 (poor) to 5 (excellent).
+2. Select the option that best describes the quality of the editing.
+3. Rate how well the team communicated with you and whether the project was delivered on time.
+4. Describe the scope of the project and what you liked about it.
+5. Add any suggestions for improvement, and optionally your email if you want a follow-up.
+6. Review your answers and submit.
 
 ## Field-by-Field Explanation
-* **What was the overall quality of the editing work?** (`prophets`, `number`, optional): Rate the overall quality of the editing work from 1 to 5, where 1 is Poor and 5 is Very Good. This will give us an idea of how well the editor performed.
-* **What was the quality of the editing?** (`editing_pros`, `select_multiple`, required): Choose one or more of the options (Very Good, Good, Fair, or Poor) to describe the quality of the editing work.
-* **How well did we communicate with you?** (`communication`, `select_one`, required): Rate the quality of communication from Very Well, Well, Somewhat Well, Not Very Well, or Not Well.
-* **What was the quality of communication?** (`communication_pros`, `select_multiple`, optional): Choose one or more of the options (Very Good, Good, Fair, or Poor) to describe the quality of communication.
-* **Was the project delivered on time?** (`timeline`, `select_one`, required): Choose Yes or No to indicate whether the project was delivered on time.
-* **Project Overview** (`project_overview`, `note`, optional): Provide a brief description of the project.
-* **What did you like about the project?** (`project_overview_pros`, `note`, optional): Provide a brief description of what you liked about the project.
-* **Id** (`id`, `note`, optional): This field is not intended for your feedback. You can disregard it.
 
-Note: All fields with the "optional" tag are not required, but providing feedback on these fields is highly appreciated.
+* **How Would You Rate the Overall Quality of the Editing Work?** (`overall_quality`): Rate the overall quality from 1 (poor) to 5 (excellent).
+* **How Would You Rate the Quality of the Editing?** (`editing_quality`): Select Very Good, Good, Fair, or Poor.
+* **How Well Did We Communicate With You?** (`communication_quality`): Select how well the team communicated, from Very Well to Not Well.
+* **Was the Project Delivered on Time?** (`delivered_on_time`): Select Yes or No.
+* **What Was the Scope of the Project?** (`project_overview`): Briefly describe what the project involved, such as the type of document and the length edited.
+* **What Did You Like About the Project?** (`project_likes`): Share what stood out to you about the editing or the way the team handled the work.
+* **What Could We Improve?** (`improvement_suggestions`): Tell us what we could do better on future projects, if anything.
+* **Your Email Address** (`client_email`): Optional. Enter your email if you would like a follow-up on your feedback.
 
 ## Tips
 
-* Be honest and provide as much detail as possible in your feedback.
-* Use the provided options for numerical questions, and add a brief note for open-ended questions.
-* If you have any other feedback or suggestions, please feel free to add it to the "Id" field (although it's not required).
+* Be honest and specific — concrete examples help us act on your feedback.
+* The rating questions are required; the written feedback fields are optional but highly appreciated.
+* If you have other feedback, add it in the What Could We Improve field rather than leaving it unsaid.
+* Thank you for taking the time to help us improve our service.
 
-This form is designed to be completed in a few minutes. If you have any issues or concerns, please contact us for assistance. Thank you for taking the time to provide your feedback.
+## Before Publishing
+
+* Decide whether responses are anonymous or linked to the optional email field, and state that in your privacy policy.
+* Only contact clients who provide their email address for a follow-up.
+* The rating scale is internal feedback, not a certified quality metric — avoid presenting results as an independent benchmark.
+* If you share results with clients or the public, get consent before attributing comments to a named client.

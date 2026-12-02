@@ -1,186 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: SELLERS_PRODUCT_EVALUATION_QUESTIONNAIRE
+    title: Seller Product Evaluation Questionnaire
     pages:
     - id: 1
-      name: product_info
-      label: Product Information
-      hint: null
+      name: seller_name
+      label: Seller name
+      hint: Your name or business name as shown on your seller account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: product_description
-      label: product description
-      hint: null
+      name: seller_email
+      label: Seller email
+      hint: Email address linked to your seller account.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone number
+      hint: Optional number in case the review team needs to reach you.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: product_category
-      label: product category
-      hint: null
-      type: select_one
-      options:
-      - Product A
-      - Product B
-      - Product C
       required: false
     - id: 4
-      name: rating
-      label: Rating
-      hint: null
-      type: number
+      name: product_name
+      label: Product name
+      hint: The name of the product you are submitting for evaluation.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: evaluation
-      label: Evaluation
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: product_category
+      label: Product category
+      hint: The category that best describes the product.
+      type: select_one
+      options:
+      - Electronics
+      - Home and kitchen
+      - Beauty and personal care
+      - Clothing and accessories
+      - Toys and games
+      - Books and media
+      - Food and drink
+      - Other
+      required: true
     - id: 6
-      name: seller_info
-      label: Seller Information
-      hint: null
+      name: product_description
+      label: Product description
+      hint: Describe the product, its key features, and what it is used for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: seller_description
-      label: seller description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: product_condition
+      label: Product condition
+      hint: The physical condition of the product being listed.
+      type: select_one
+      options:
+      - New
+      - Like new
+      - Used - good
+      - Used - fair
+      required: true
     - id: 8
-      name: product_image
-      label: Product Image
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: quality_rating
+      label: Quality rating
+      hint: How you would rate the product's build quality and overall condition.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Below average
+      required: true
     - id: 9
-      name: evaluation_date
-      label: Evaluation Date
-      hint: null
-      type: date
+      name: product_image_url
+      label: Product image link
+      hint: A web link to a photo of the actual product being submitted.
+      type: text
       options: []
       required: false
     - id: 10
-      name: seller_rating
-      label: Seller Rating
-      hint: null
+      name: suggested_price
+      label: Suggested price
+      hint: The price you plan to list the product at.
       type: number
       options: []
       required: false
     - id: 11
-      name: seller_evaluation
-      label: Seller Evaluation
-      hint: null
-      type: text
+      name: quantity_available
+      label: Quantity available
+      hint: How many units of this product you have to sell.
+      type: number
       options: []
       required: false
     - id: 12
-      name: seller_image
-      label: Seller Image
-      hint: null
+      name: listing_status
+      label: Listing status
+      hint: Where the submission stands in the review process, updated by the review team.
+      type: select_one
+      options:
+      - Ready to list
+      - Needs revision
+      - On hold
+      required: true
+    - id: 13
+      name: review_comments
+      label: Review comments
+      hint: Feedback from the review team about this submission.
       type: text
       options: []
       required: false
-    - id: 13
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 14
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: additional_comments
+      label: Additional comments
+      hint: Anything else the review team should know about this product.
       type: text
       options: []
       required: false
     - id: 15
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: product_status
-      label: Product Status
-      hint: null
+      name: accuracy_confirmation
+      label: Accuracy confirmation
+      hint: Confirm the product details you provided are accurate.
       type: select_one
       options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
-    - id: 17
-      name: seller_feedback
-      label: Seller Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: seller_recommendation
-      label: Seller Recommendation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: evaluation_time
-      label: Evaluation Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: seller_rating_time
-      label: Seller Rating Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: seller_rating
-      label: Seller Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: seller_evaluation
-      label: Seller Evaluation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: product_image_upload
-      label: Product Image Upload
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: seller_image_upload
-      label: Seller Image Upload
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: seller_signature
-      label: Seller Signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      - I confirm the details are accurate
+      - I still need to review
+      required: true

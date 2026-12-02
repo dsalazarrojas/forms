@@ -1,36 +1,35 @@
-# partnership_agreement_release_form - Help Guide
+# Partnership Agreement Release Form - Help Guide
+
 ## Purpose
-The partnership_agreement_release_form is a document used to formalize the termination of a partnership agreement. It captures key information about the agreement, including the termination date, termination reason, notice period, and other relevant details.
+This form records the termination or release of a partnership agreement. Business owners and partners use it to document why the agreement is ending, how much notice was given, any termination fees owed, and when the release is signed. The completed form gives every partner a written record of the termination to keep in their own files.
 
 ## How To Complete This Form
-1. Review the form carefully to ensure that you have all the necessary information.
-2. Complete the "partner_names" field with the names of all partners involved in the agreement.
-3. Select the correct "agreement_status" from the options provided (active, inactive, or cancelled).
-4. Choose the "agreement_type" that best describes the partnership (partnership or non-partnership).
-5. Select the "termination_type" that best describes the termination (mutual or unilateral).
-6. Enter the "termination_date" and "termination_reason" details.
-7. Fill in the "notice_period" fields (number and units) if applicable.
-8. Enter the "termination_fees" details if applicable.
-9. Provide details about the "exit_proceedings" if necessary.
-10. Review the "terms_and_conditions" field for any additional information or notes.
+1. Enter the full legal name of each partner who is a party to the agreement in the Partner Names field, separating multiple names with commas.
+2. Select the Termination Date (the date the agreement takes effect as ended) and describe the Termination Reason.
+3. If a notice period applied, enter its length and choose the unit (week, month, or year). Leave these blank when no notice was required.
+4. Record the current Agreement Status, the Agreement Type, and the Termination Type (mutual or unilateral) so the record is complete.
+5. In the Exit Proceedings section, add the date and time the exit was handled if relevant, for example when assets were returned or accounts settled.
+6. If termination fees apply, enter the amount, choose the currency, and briefly describe what the fee covers.
+7. Enter the Signature Date and Signature Time, and add any additional terms or conditions in the last field.
+8. Review the whole form before submitting so the record is accurate and complete.
 
 ## Field-by-Field Explanation
-* **partner_names** (Select Multiple, Required): List the names of all partners involved in the agreement.
-* **termination_date** (Date, Required): Enter the date of the termination of the partnership agreement.
-* **termination_reason** (Text, Required): Briefly describe the reason for the termination.
-* **notice_period** (Number, Required): Enter the number of days or weeks/m months/years given for the notice period.
-* **notice_period_units** (Select One, Required): Choose the units for the notice period (week, month, or year).
-* **agreement_status** (Select One, Required): Select the current status of the agreement (active, inactive, or cancelled).
-* **agreement_type** (Select One, Optional): Choose the type of agreement (partnership or non-partnership).
-* **termination_type** (Select One, Optional): Choose the type of termination (mutual or unilateral).
-* **termination_fees** (Number, Optional): Enter the termination fees if applicable.
-* **termination_fees_currency** (Select One, Optional): Choose the currency for the termination fees (usd, eur, or gbp).
-* **termination_fees_amount** (Number, Optional): Enter the amount of termination fees.
-* **termination_fees_description** (Text, Optional): Provide a brief description of the termination fees.
-* **terms_and_conditions** (Text, Optional): Review and provide any additional terms or conditions related to the termination.
-* **exit_proceedings** (Note, Optional): Enter any details about the exit proceedings if necessary.
-* **exit_proceedings_date** (Date, Optional): Enter the date of the exit proceedings if applicable.
-* **exit_proceedings_time** (Time, Optional): Enter the time of the exit proceedings if necessary.
-* **signature_date** (Date, Optional): Enter the date of the signature.
-* **signature_time** (Time, Optional): Enter the time of the signature.
-* **termination_fees_custom** (Text, Optional): Enter any custom termination fees information if necessary.
+* **Partner Names** (Text, Required): Full legal names of all partners party to the agreement.
+* **Termination Date** (Date, Required): The date the agreement takes effect as ended.
+* **Termination Reason** (Text, Required): Why the partnership is being terminated.
+* **Notice Period Length** (Number, Optional): How much notice was given before termination.
+* **Notice Period Units** (Select One, Optional): Week, month, or year for the notice period.
+* **Agreement Details** (Text, Optional): Date, number, or description of the original agreement.
+* **Agreement Status** (Select One, Optional): Current status, such as active, inactive, or cancelled.
+* **Agreement Type** (Select One, Optional): Whether this is a partnership or non-partnership agreement.
+* **Termination Type** (Select One, Optional): Mutual (all parties agreed) or unilateral (one party ended it).
+* **Exit Proceedings** (Note, Optional): Section for recording how the exit was handled.
+* **Exit Proceedings Date / Time** (Date / Time, Optional): When the exit proceedings were completed.
+* **Termination Fees** (Number, Optional): Total amount of any fees owed due to the termination.
+* **Termination Fees Currency** (Select One, Optional): USD, EUR, or GBP.
+* **Termination Fees Description** (Text, Optional): What the termination fee covers.
+* **Signature Date / Signature Time** (Date / Time, Optional): When the release is signed.
+* **Additional Terms and Conditions** (Text, Optional): Any extra agreed terms for the release.
+
+## Before publishing
+Partnership termination is a legal matter, and this form is a record-keeping document, not legal advice. Have the release reviewed by a qualified attorney before it is finalized, and confirm it does not conflict with the original partnership agreement. Each partner should sign and keep a dated copy. Do not describe this form as a legally binding document or as satisfying any specific regulation unless a professional has confirmed that it does.

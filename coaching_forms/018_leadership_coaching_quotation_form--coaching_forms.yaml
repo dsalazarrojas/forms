@@ -1,202 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: leadership_coaching_quotation_form
+    title: Leadership Coaching Quote Request Form
     pages:
     - id: 1
-      name: leadership_coaching_quotation_form_page_1
-      label: quotation_request
-      hint: null
+      name: your_name
+      label: Your Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: quotation_details
-      label: quotation_details
-      hint: null
-      type: text
+      name: your_email
+      label: Your Email
+      hint: Where we send your quotation and any follow-up questions.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: quotation_date
-      label: quotation_date
-      hint: null
-      type: date
+      name: your_phone
+      label: Your Phone
+      hint: Optional. Used only if we need to clarify your request.
+      type: text
       options: []
       required: false
     - id: 4
-      name: quotation_time
-      label: quotation_time
-      hint: null
-      type: time
+      name: organization
+      label: Organization
+      hint: Your company or organization, if this request is for your workplace.
+      type: text
       options: []
       required: false
     - id: 5
-      name: quotation_service
-      label: quotation_service
-      hint: null
+      name: coaching_focus
+      label: Coaching Focus
+      hint: The area you want coaching support in.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Executive Leadership
+      - Team Leadership
+      - New Manager Development
+      - Leadership Communication
+      - Career Transition
+      - Other
+      required: true
     - id: 6
-      name: quotation_amount
-      label: quotation_amount
-      hint: null
+      name: coaching_format
+      label: Preferred Format
+      hint: How you would like coaching delivered.
+      type: select_one
+      options:
+      - One-on-one Coaching
+      - Group Coaching
+      - Virtual Sessions
+      - In-Person Sessions
+      - Hybrid
+      required: true
+    - id: 7
+      name: participant_count
+      label: Number of Participants
+      hint: How many people the coaching is for, if more than just you.
       type: number
       options: []
       required: false
-    - id: 7
-      name: quotation_currency
-      label: quotation_currency
-      hint: null
+    - id: 8
+      name: session_length
+      label: Session Length
+      hint: How long you expect each session to be.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: quotation_notes
-      label: quotation_notes
-      hint: null
-      type: note
-      options: []
+      - 60 Minutes
+      - 90 Minutes
+      - Half Day
+      - Full Day
+      - Custom
       required: false
     - id: 9
-      name: quotation_email
-      label: quotation_email
-      hint: null
-      type: email
+      name: preferred_start
+      label: Preferred Start Date
+      hint: When you would like coaching to begin, if you have a date in mind.
+      type: date
       options: []
       required: false
     - id: 10
-      name: quotation_phone
-      label: quotation_phone
-      hint: null
-      type: text
-      options: []
+      name: timeline
+      label: Timeline
+      hint: How soon you are looking to start.
+      type: select_one
+      options:
+      - Immediate
+      - Within 1 Month
+      - Within 3 Months
+      - Just Exploring Options
       required: false
     - id: 11
-      name: quotation_signature
-      label: quotation_signature
-      hint: null
-      type: text
-      options: []
+      name: budget_range
+      label: Budget Range
+      hint: Optional. Helps us tailor a quote that fits your budget.
+      type: select_one
+      options:
+      - Under $500
+      - $500 - $1,000
+      - $1,000 - $3,000
+      - $3,000 - $5,000
+      - Over $5,000
       required: false
     - id: 12
-      name: quotation_terms
-      label: quotation_terms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: request_details
+      label: Request Details
+      hint: Describe the outcomes you hope coaching will deliver.
+      type: text
+      options: []
+      required: true
     - id: 13
-      name: quotation_comments
-      label: quotation_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: quotation_agreement
-      label: quotation_agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: quotation_issued_by
-      label: quotation_issued_by
-      hint: null
+      name: contact_consent
+      label: Contact About This Quote
+      hint: Confirm we may contact you about this quotation request.
       type: select_one
       options:
-      - 'Yes'
+      - 'Yes, you may contact me'
       - 'No'
-      required: false
-    - id: 16
-      name: quotation_issued_to
-      label: quotation_issued_to
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: quotation_date_format
-      label: quotation_date_format
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: quotation_time_format
-      label: quotation_time_format
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: quotation_currency_symbol
-      label: quotation_currency_symbol
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: quotation_currency_decimal_places
-      label: quotation_currency_decimal_places
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: quotation_currency_symbol_position
-      label: quotation_currency_symbol_position
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: quotation_currency_position
-      label: quotation_currency_position
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: quotation_currency_rounding
-      label: quotation_currency_rounding
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: quotation_currency_format
-      label: quotation_currency_format
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: quotation_comments
-      label: quotation_comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

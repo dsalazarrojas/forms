@@ -1,46 +1,27 @@
 # Weekly Schedule Availability Form - Help Guide
 
 ## Purpose
-The Weekly Schedule Availability Form is a tool used to determine your availability for events and meetings during the week. It helps to collect information about your preferred time slots when you are available and willing to work or participate in events. This form will be used to create a schedule that suits your needs and preferences.
+
+Organizers use this form to collect a person's availability for recurring events, meetings, or shifts across the week. It captures the person's name and email, the days they are available, their typical daily start and end times, and their time zone. It also gives them a place to note exceptions so the resulting schedule reflects their real preferences.
 
 ## How To Complete This Form
 
-### To complete the form, follow these steps:
-
-- Select the days you are available to work or participate in events.
-- Choose the start and end times when you are available.
-- Specify your time zone offset in hours and minutes.
-- Select your time zone (EST, CST, PST, MST).
-- Optionally, select whether your time zone is in daylight saving time or standard time.
-- Select the event date and time you would like to schedule.
-- Optionally, specify your event time zone and offset in hours and minutes.
-
-### Tips
-
-- Be honest about your availability to ensure accurate scheduling.
-- Make sure to select specific days and times that work for you.
-- Review your selections carefully before submitting the form.
+1. Enter your **Your Name** and **Your Email**.
+2. Select every day of the week you are available under **Available Days**.
+3. Set your **Daily Start Time** and **Daily End Time** for those days.
+4. Choose the **Time Zone** your availability is expressed in.
+5. Add any exceptions in **Notes**, then submit.
 
 ## Field-by-Field Explanation
 
-- **week_days** (`week_days`, select_multiple, required): Select the days you are available to work or participate in events. You can choose one or more days from the list: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, or Sunday.
-- **start_time** (`start_time`, time, required): Select the start time of your availability.
-- **end_time** (`end_time`, time, required): Select the end time of your availability.
-- **available_time** (`available_time`, time, required): This field appears to be redundant with `start_time` and `end_time`. Please use the former for accurate selection.
-- **timezone** (`timezone`, select_one, required): Select your time zone from the options: EST, CST, PST, MST.
-- **timezone_offset** (`timezone_offset`, number, required): Specify your time zone offset in hours.
-- **timezone_name** (`timezone_name`, text, required): This field seems to be related to the timezone you have selected. Please enter the name of your selected timezone.
-- **timezone_offset_hours** (`timezone_offset_hours`, number, required): This field appears to be redundant with `timezone_offset`. Please use the former for accurate selection.
-- **timezone_offset_minutes** (`timezone_offset_minutes`, number, required): This field seems to be redundant with `timezone_offset`. Please use the former for accurate selection.
-- **timezone_dst** (`timezone_dst`, select_one, required): Select whether your time zone is in daylight saving time or standard time.
-- **event_date** (`event_date`, date, optional): Select the date of the event you would like to schedule.
-- **event_time** (`event_time`, time, optional): Select the time of the event.
-- **event_start_time** (`event_start_time`, time, optional): This field is not required, but it seems to be related to the event time. Please use the latter for accurate selection.
-- **event_end_time** (`event_end_time`, time, optional): This field is not required, but it seems to be related to the event time. Please use the latter for accurate selection.
-- **event_duration** (`event_duration`, number, optional): This field seems to be unrelated to the other fields. Please disregard it.
-- **event_timezone** (`event_timezone`, select_one, optional): Select the time zone of the event.
-- **event_timezone_offset** (`event_timezone_offset`, number, optional): This field appears to be related to the event time zone. Please use the latter for accurate selection.
-- **event_timezone_name** (`event_timezone_name`, text, optional): This field seems to be related to the event time zone. Please enter the name of the event time zone.
-- **event_timezone_offset_hours** (`event_timezone_offset_hours`, number, optional): This field is redundant with `event_timezone_offset`. Please use the latter for accurate selection.
-- **event_timezone_offset_minutes** (`event_timezone_offset_minutes`, number, optional): This field is redundant with `event_timezone_offset`. Please use the latter for accurate selection.
-- **event_timezone_dst** (`event_timezone_dst`, select_one, optional): Select whether the event time zone is in daylight saving time or standard time.
+* **Your Name** (Required): Your name so the scheduler can match this to you.
+* **Your Email** (Required): Your email for confirmation of the schedule.
+* **Available Days** (Required): Select every day of the week you are available.
+* **Daily Start Time** (Required): The earliest time you are available on your selected days.
+* **Daily End Time** (Required): The latest time you are available on your selected days.
+* **Time Zone** (Required): The time zone your availability is expressed in.
+* **Notes** (Optional): Any exceptions, such as specific days with different hours.
+
+## Before Publishing
+
+Decide how recurring availability will be used before you share the form — for example, whether one daily start and end time is enough or whether people need per-day times, and add fields if so. Confirm the **Time Zone** options match the regions your group operates in. Assign someone to compile submissions into the schedule and to clarify entries where a person's availability differs by day.

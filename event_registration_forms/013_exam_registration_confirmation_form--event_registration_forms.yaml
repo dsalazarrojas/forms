@@ -1,118 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: exam_registration_confirmation_form
+    title: Exam Registration Confirmation Form
     pages:
     - id: 1
-      name: confirm_examination
-      label: confirm_examination
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: exam_date
-      label: exam_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: student_info
-      label: student_info
-      hint: null
+      name: confirmation_intro
+      label: Confirmation Overview
+      hint: Use this form to confirm your exam registration details. Review the exam information and verify your personal details before submitting.
       type: note
       options: []
       required: false
-    - id: 4
+    - id: 2
+      name: confirm_registration
+      label: I Confirm My Exam Registration
+      hint: Confirm that you intend to sit for the exam on the scheduled date.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 3
       name: student_name
-      label: student_name
-      hint: null
+      label: Student Name
+      hint: Your full name as registered for the exam.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: student_email
-      label: student_email
-      hint: null
+      label: Student Email
+      hint: Your email address so we can send your confirmation and exam instructions.
       type: email
+      options: []
+      required: true
+    - id: 5
+      name: student_phone
+      label: Student Phone
+      hint: Optional. A phone number in case we need to reach you about the exam.
+      type: text
       options: []
       required: false
     - id: 6
-      name: exam_location
-      label: exam_location
-      hint: null
+      name: exam_name
+      label: Exam Name
+      hint: The name of the exam you are registered for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: student_address
-      label: student_address
-      hint: null
-      type: text
+      name: exam_date
+      label: Exam Date
+      hint: The date your exam is scheduled.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: examination
-      label: examination
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: exam_time
-      label: exam_time
-      hint: null
+      label: Exam Time
+      hint: The start time of your exam.
       type: time
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 9
       name: exam_duration
-      label: exam_duration
-      hint: null
+      label: Exam Duration (Minutes)
+      hint: The length of the exam in minutes, if you know it.
       type: number
       options: []
       required: false
-    - id: 11
-      name: exam_date
-      label: exam_date
-      hint: null
-      type: date
+    - id: 10
+      name: exam_location
+      label: Exam Location
+      hint: The room or building where the exam will take place.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 11
+      name: registration_details_correct
+      label: Registration Details Correct?
+      hint: Confirm that the name, exam, date, and location shown above are accurate.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 12
-      name: examination
-      label: examination
-      hint: null
+      name: changes_needed
+      label: Changes or Corrections Needed
+      hint: Optional. If anything is incorrect, describe the change you need.
       type: text
       options: []
       required: false
     - id: 13
-      name: exam_status
-      label: exam_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 14
-      name: exam_result
-      label: exam_result
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: exam_note
-      label: exam_note
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: confirmation_notes
+      label: Additional Notes
+      hint: Optional. Any other information the exam office should know.
+      type: text
+      options: []
       required: false

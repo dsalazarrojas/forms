@@ -1,54 +1,34 @@
-# shipping_process_feedback_survey - Help Guide
+# Shipping Process Feedback Survey - Help Guide
+
 ## Purpose
-The shipping_process_feedback_survey form is designed to gather feedback from customers regarding their experiences with our shipping process.
+This survey collects a customer's account of how a shipment went — whether it arrived on time, what condition it arrived in, and how useful the tracking updates were along the way. It is completed by the customer after delivery, using the order number from their confirmation email. Operations teams use the results to compare carriers, fix packing problems, and catch repeated delay patterns on specific routes.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
 
-1.  Enter your name in the "Customer Name" field.
-2.  Select the date of the shipment from the calendar in the "Shipping Date" field.
-3.  Choose the time of the shipment from the "Shipping Time" field.
-4.  Provide feedback about your experience with the shipment in the "Feedback" field.
-5.  If you have any improvement suggestions, enter them in the "Improvement Suggestions" field.
-6.  Select your rating for the shipment from the options in the "Rating" field.
-7.  Enter your email address in the "Email" field (if available).
-8.  Enter your phone number in the "Phone" field (if available).
-9.  Enter any comments about the shipment in the "Comments" field.
-10.  Select the category of the shipment from the options in the "Category" field (required).
-11.  Enter the form ID if you have it in the "Form ID" field (if available).
-12.  If you'd like to save the output to a file, enter a filename in the "Output File" field (if available).
-13.  Enter a description of the shipment in the "Description" field (if available).
-14.  Enter the title of the form in the "Form Title" field (if available).
-15.  Enter the category of the form in the "Form Category" field (if available).
-16.  Enter the assigned tool for the form in the "Form Assigned Tool" field (if available).
-17.  Enter the form's form ID in the "Form Form ID" field (if available).
-18.  Enter the output filename for the form in the "Form Output File" fields (if available).
-19.  Enter the name of the category in the "Category Name" field (if available).
-20.  Enter the title of the form again in the "Form Title 2" field (if available).
-21.  Finally, enter the output filename for the form again in the "Output Filename 2" field (if available).
-22.  You can also optionally select Jimmy as the assigned person in the "Assigned Jimmy" field.
+1. Add your name and the order or tracking number so feedback reaches the right fulfillment record.
+2. Enter the date your package actually arrived.
+3. Say whether delivery beat, met, or missed the promised window — or never happened.
+4. Rate the condition of the package when you opened it.
+5. Rate how useful the tracking notifications were, including if you got none.
+6. Give an overall verdict on the shipping experience.
+7. Describe anything that went wrong and what you would change, then add contact details if you want a response.
 
 ## Field-by-Field Explanation
-* **Customer Name (text)**: This is where you enter your name.
-* **Shipping Date (date)**: Select the date of the shipment.
-* **Shipping Time (time)**: Choose the time of the shipment.
-* **Feedback (text)**: Share your feedback about your experience with the shipment.
-* **Improvement Suggestions (text)**: If you have any suggestions for how we can improve our shipping process, enter them here.
-* **Rating (select multiple)**: Select your rating for the shipment from the options available.
-* **Email (email)**: Enter your email address if you have one.
-* **Phone (text)**: Enter your phone number if you have one.
-* **Comments (text)**: Share any additional comments about the shipment.
-* **Category (select one)**: Select the category of the shipment from the options.
-* **Form ID (text)**: Enter the form ID if you have it.
-* **Output File (text)**: If you'd like to save the output to a file, enter a filename here.
-* **Description (text)**: Enter a description of the shipment.
-* **Form Title (text)**: Enter the title of the form.
-* **Form Category (text)**: Enter the category of the form.
-* **Form Assigned Tool (text)**: Enter the assigned tool for the form.
-* **Form Form ID (text)**: Enter the form's form ID.
-* **Form Output File (text)**: Enter the output filename for the form.
-* **Category Name (text)**: Enter the name of the category.
-* **Form Title 2 (text)**: Enter the title of the form again.
-* **Output Filename (text)**: Enter the output filename for the form.
-* **Output Filename 2 (text)**: Enter the output filename again.
-* **Assigned Jimmy (text)**: You can optionally select Jimmy as the assigned person.
+
+* **Your Name**: Optional, but helps us locate your order faster.
+* **Order Number**: Required. The reference that ties this survey to a specific shipment.
+* **Delivery Date**: When the package physically arrived, not when it shipped.
+* **Timing Versus Expectation**: Required comparison of actual arrival against the promised delivery window.
+* **Package Condition on Arrival**: Required report of damage or tampering — select the most severe state you observed.
+* **Tracking and Update Quality**: Rates proactive communication during transit; choose No Updates Received if nothing was sent.
+* **Overall Shipping Experience**: Required summary rating of the whole process.
+* **What Went Wrong**: Free-text detail about the specific failure, with dates where possible.
+* **Improvement Suggestions**: Your ideas about packing, carriers, or notification timing.
+* **Email Address** / **Phone Number**: Contact routes for follow-up or claim updates.
+
+## Before publishing
+
+- If a customer reports significant damage or tampering, route the response to the claims process immediately — do not leave it in the survey queue.
+- This survey documents customer experience; it does not by itself establish a carrier liability claim, which requires photos, the packaging, and the carrier's own process.
+- Ask for damage photos through the follow-up channel rather than making customers describe condition twice.
+- Review responses by carrier and route monthly; one-off complaints matter less than patterns that point at a systemic packing or handoff problem.

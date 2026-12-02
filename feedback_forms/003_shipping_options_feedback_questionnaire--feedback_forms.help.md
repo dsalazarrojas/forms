@@ -1,37 +1,59 @@
-# shipping_options_feedback_questionnaire - Help Guide
+# Shipping Options Feedback Questionnaire - Help Guide
 ## Purpose
-This form is designed to collect feedback on various shipping options to help us improve our shipping services.
+This questionnaire collects feedback on the shipping options your business offers so you can improve speed, cost, and packaging choices. It is filled out by customers or shippers who have recently received or sent shipments through the service. The form asks about shipping frequency, preferred carriers, speed and cost preferences, packaging, and overall satisfaction.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the shipping options that apply to your experience.
-2. Choose the shipping speed, cost, and other attributes that best describe your shipping experiences.
-3. Make sure to provide honest and accurate feedback to help us serve you better.
+1. Think about your most recent shipping experience before you start.
+2. Select how often you ship and which carriers you typically use.
+3. Answer the questions about speed, cost, and packaging honestly.
+4. Rate your overall satisfaction and add any comments, then submit.
 
 ## Field-by-Field Explanation
 
-* **Shipping Service** (`shipping_service`): Select the shipping service you used (Option 1, Option 2, or Option 3).
-* **Shipping Speed** (`shipping_speed`): Choose the shipping speed that best describes your experience (Fast, Average, or Slow).
-* **Shipping Cost** (`shipping_cost`): Indicate the shipping cost (Free, Low Cost, or High Cost).
-* **Shipping Frequency** (`shipping_frequency`): Select how often you ship (Daily, Weekly, or Monthly).
-* **Shipping Presentation** (`shipping_presentation`): Choose the shipping presentation that best describes your experience (Box, Bag, or Wrap).
-* **Shipping Carrier** (`shipping_carrier`): Select the shipping carrier you used (Carrier 1, Carrier 2, or Carrier 3).
-* **Shipping Frequency of Items Shipped** (`shipping_frequency_of_items_shipped`): Indicate how often you ship items (Daily, Weekly, or Monthly).
-* **Shipping Presentation of Items Shipped** (`shipping_presentation_of_items_shipped`): Choose the shipping presentation of items shipped (Box, Bag, or Wrap).
-* **Shipping Carrier of Items Shipped** (`shipping_carrier_of_items_shipped`): Select the shipping carrier of items shipped (Carrier 1, Carrier 2, or Carrier 3).
-* **Shipping Service Cost** (`shipping_service_cost`): Enter the shipping service cost.
-* **Shipping Cost** (`shipping_cost`): Enter the shipping cost.
-* **Shipping Speed** (`shipping_speed`): Choose the shipping speed that best describes your experience (Fast, Average, or Slow).
-* **Shipping Frequency of Orders** (`shipping_frequency_of_orders`): Select how often you place orders (Daily, Weekly, or Monthly).
-* **Shipping Presentation of Orders** (`shipping_presentation_of_orders`): Choose the shipping presentation of orders (Box, Bag, or Wrap).
-* **Shipping Carrier of Orders** (`shipping_carrier_of_orders`): Select the shipping carrier of orders (Carrier 1, Carrier 2, or Carrier 3).
-* **Shipping Cost of Orders** (`shipping_cost_of_orders`): Enter the shipping cost of orders.
-* **Shipping Speed of Orders** (`shipping_speed_of_orders`): Choose the shipping speed of orders (Fast, Average, or Slow).
-* **Shipping Presentation of Items Ordered** (`shipping_presentation_of_items_ordered`): Choose the shipping presentation of items ordered (Box, Bag, or Wrap).
-* **Shipping Items Shipped Per Order** (`shipping_items_shipped_per_order`): Select the number of items shipped per order (One, Two, or More).
-* **Shipping Items Ordered at Once** (`shipping_items_ordered_at_once`): Indicate if you order items at once (True, False, or Never).
-* **Shipping Items Purchased Per Order** (`shipping_items_purchased_per_order`): Select the number of items purchased per order (One, Two, or More).
-* **Shipping Presentation of Items Purchased** (`shipping_presentation_of_items_purchased`): Choose the shipping presentation of items purchased (Box, Bag, or Wrap).
-* **Shipping Items Purchased Per Shipment** (`shipping_items_purchased_per_shipment`): Select the number of items purchased per shipment (One, Two, or More).
-* **Shipping Shipments Per Order** (`shipping_shipments_per_order`): Select the number of shipments per order (Daily, Weekly, or Monthly).
+* **Introduction**: Informational note explaining the purpose of the questionnaire. No action needed.
+	+ Type: `note` (note field)
+	+ Required: No
+* **How Often Do You Ship Items?**: Select how often you send shipments through our service, from Daily to Rarely or Never.
+	+ Type: `select_one` (drop-down menu)
+	+ Required: Yes
+* **Shipping Carriers Used**: Select all carriers you typically use for shipments, such as UPS, FedEx, or USPS.
+	+ Type: `select_multiple` (check boxes)
+	+ Required: Yes
+* **How Important Is Delivery Speed?**: Select how much delivery speed matters for your shipments.
+	+ Type: `select_one` (drop-down menu)
+	+ Required: Yes
+* **Preferred Delivery Speed**: Select the delivery speed you usually choose, such as overnight or 2 to 3 days.
+	+ Type: `select_one` (drop-down menu)
+	+ Required: No
+* **Reasonable Shipping Cost**: Select what you consider a reasonable shipping cost for most orders.
+	+ Type: `select_one` (drop-down menu)
+	+ Required: No
+* **Preferred Packaging**: Select how you prefer your shipments to be packaged, such as box, poly bag, or padded envelope.
+	+ Type: `select_multiple` (check boxes)
+	+ Required: No
+* **Typical Items Per Order**: Select how many items a typical order contains.
+	+ Type: `select_one` (drop-down menu)
+	+ Required: No
+* **Overall Satisfaction With Shipping Options**: Rate how satisfied you are with the shipping options currently offered.
+	+ Type: `select_one` (drop-down menu)
+	+ Required: Yes
+* **Most Important Improvement**: Select the single change that would most improve your shipping experience.
+	+ Type: `select_one` (drop-down menu)
+	+ Required: No
+* **Follow-up Email**: Enter your email only if you would like us to contact you about your feedback. Leave blank to stay anonymous.
+	+ Type: `email` (email input field)
+	+ Required: No
+* **Additional Comments**: Use this space for any other thoughts about our shipping options.
+	+ Type: `text` (text box)
+	+ Required: No
+
+## Before publishing
+
+Before you put this form online:
+
+- Do not promise that specific shipping changes will result from the feedback, and set realistic expectations for how and when responses are reviewed.
+- Keep the carrier list current with the carriers you actually offer, so respondents are not choosing options you do not provide.
+- Collect an email address only if you will actually follow up, and tell respondents why you are asking for it.
+- Consider keeping responses anonymous by default so customers give honest feedback.
+- Confirm the questionnaire is distributed to the right audience, such as recent shippers, so the results reflect real experiences.

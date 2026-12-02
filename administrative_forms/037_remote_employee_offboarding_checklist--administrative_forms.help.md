@@ -1,39 +1,35 @@
-# remote_employee_offboarding_checklist--administrative_forms - Help Guide
+# Remote Employee Offboarding Checklist - Help Guide
+
 ## Purpose
-This form is designed to collect information for the remote employee offboarding process. The form helps to gather all necessary details for a smooth transition and ensure that all parties are on the same page.
+This checklist ensures a consistent offboarding process for remote employees. It is used by managers and HR to record the departing employee's details, last working day, equipment and account deprovisioning, and knowledge transfer so nothing is missed when access is removed and final documents are sent.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-* Select the "Remote Employee Offboarding Checklist" form page.
-* Fill in the required fields, such as the employee's name, job title, job start and end dates, reason for departure, and next working day.
-* Review and update any additional fields as necessary.
-* Submit the form once all relevant information has been provided.
+1. Enter the employee's name, work email, job title, department, and manager name, then set the last working day and reason for departure.
+2. Check the equipment return status and all account deprovisioning steps that have been completed or scheduled.
+3. Indicate whether knowledge transfer is complete, provide a forwarding contact for final documents, and add the exit interview date if applicable.
+4. Add your name, completion date, and any additional notes before submitting.
 
 ## Field-by-Field Explanation
+* **Employee Full Name** (text, required): Legal name of the departing employee.
+* **Employee Work Email** (email, required): Account to be disabled.
+* **Job Title** (text, required): Title at departure.
+* **Department** (text, required): Team or cost center.
+* **Manager Name** (text, required): Supervisor overseeing the transition.
+* **Last Working Day** (date, required): Final scheduled work date.
+* **Reason for Departure** (select one, optional): Resignation, contract end, termination, layoff, retirement, or other.
+* **Equipment Return Status** (multiple select, required): Which assets have been returned or are pending.
+* **Account Deprovision Checklist** (multiple select, required): Systems where access has been revoked.
+* **Knowledge Transfer Completed** (select one, required): Whether handover is finished.
+* **Forwarding Contact for Final Documents** (text, optional): Personal contact for W-2 and final pay.
+* **Exit Interview Date** (date, optional): When the interview was held.
+* **Checklist Completed By** (text, required): Person accountable for this offboarding.
+* **Completion Date** (date, required): When the checklist was finished.
+* **Additional Notes** (text, optional): Tracking numbers, pending tasks, or follow-up.
 
-* **Employee Information (2)**: This field is used to collect basic employee details.
-* **Employee Name (3)**: Enter the name of the remote employee.
-* **Job Title (4)**: Enter the job title of the remote employee.
-* **Job Title Change (5)**: If the job title has changed, enter the new job title.
-* **Company Name (6)**: Enter the name of the company the remote employee is working with.
-* **Company Name Change (7)**: If the company name has changed, enter the new company name.
-* **Job Start Date (8)**: Enter the date the employee started working remotely.
-* **Job End Date (9)**: Enter the date the employee's remote work ended.
-* **Reason for Departure (10)**: Provide a brief reason for the employee's departure.
-* **Out Date (11)**: Enter the date the employee will be out of the office.
-* **Last Working Day (12)**: Record the last day the employee worked.
-* **Last Working Day Note (13)**: Add any additional notes about the last working day.
-* **Next Working Day (14)**: Enter the next working day.
-* **Next Working Day Note (15)**: Add any additional notes about the next working day.
-* **Last Working Day 2 (16)**: Record the last day the employee worked.
-* **Last Working Day 2 Note (17)**: Add any additional notes about the last working day.
-* **Next Working Day 2 (18)**: Enter the next working day.
-* **Out Date 2 (19)**: Enter the date the employee will be out of the office.
-* **Last Working Day 3 (20)**: Record the last day the employee worked.
-* **Last Working Day 3 Note (21)**: Add any additional notes about the last working day.
-* **Next Working Day 3 (22)**: Enter the next working day.
-* **Next Working Day 3 Note (23)**: Add any additional notes about the next working day.
-* **Last Working Day 4 (24)**: Record the last day the employee worked.
-* **Last Working Day 4 Note (25)**: Add any additional notes about the last working day.
+## Tips
+* Initiate equipment return shipping as soon as the last day is confirmed to avoid delays with remote returns.
+* Revoke access on the last working day after knowledge transfer is verified, not before.
+* Keep personal forwarding details separate from personnel files with appropriate access controls.
+
+## Before publishing
+This checklist tracks operational tasks only — it does not replace legal, tax, or HR compliance steps for separations, final pay, benefits, or data retention. Have HR and legal confirm required notices, final pay timing, benefit continuation, and records retention for your jurisdiction, and ensure the listed systems match your actual provisioning and deprovisioning environment. Verify that the reason options and equipment categories reflect your real processes, and restrict access to completed checklists to authorized HR and IT staff. Do not use this form to make or document employment termination decisions without proper review.

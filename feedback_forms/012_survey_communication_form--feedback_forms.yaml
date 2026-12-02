@@ -1,78 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: survey_communication_form
+    title: Survey Follow-Up Communication Preference Form
     pages:
     - id: 1
-      name: survey_communication_form_page_1
-      label: survey_communication_form_page_1
-      hint: null
+      name: full_name
+      label: What is your name?
+      hint: So we know who to ask for when we reach out.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: communication_method
-      label: communication_method
-      hint: null
-      type: select_one
-      options:
-      - email
-      - phone
-      - in person
       required: true
-    - id: 4
+    - id: 2
       name: email_address
-      label: email_address
-      hint: null
+      label: What is your email address?
+      hint: Needed if you choose email as your preferred method.
       type: email
       options: []
       required: false
-    - id: 5
+    - id: 3
       name: contact_number
-      label: contact_number
-      hint: null
+      label: What is your phone number?
+      hint: Needed only if you prefer a call or text message.
       type: text
       options: []
+      required: false
+    - id: 4
+      name: preferred_method
+      label: How would you prefer we contact you, if at all?
+      hint: Choose "No contact" and we will only read your feedback.
+      type: select_one
+      options:
+      - Email
+      - Phone call
+      - Text message
+      - No contact please
+      required: true
+    - id: 5
+      name: best_time_to_reach
+      label: When are you usually easiest to reach?
+      hint: Skip this question if you chose no contact.
+      type: select_one
+      options:
+      - Morning (9am to noon)
+      - Afternoon (noon to 5pm)
+      - Evening (5pm to 8pm)
+      - Anytime
       required: false
     - id: 6
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: text
-      options: []
+      name: feedback_topic
+      label: What is your feedback about?
+      hint: Pick the closest match so it reaches the right team.
+      type: select_one
+      options:
+      - Recent purchase
+      - Support experience
+      - Product suggestion
+      - Website or app
+      - Other
       required: false
     - id: 7
-      name: survey_response_time
-      label: survey_response_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: date_survey_completed
-      label: date_survey_completed
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: survey_completed
-      label: survey_completed
-      hint: null
+      name: feedback_summary
+      label: Briefly summarize your feedback or issue
+      hint: Two or three sentences; reference numbers help if you have them.
       type: text
       options: []
+      required: true
+    - id: 8
+      name: internal_sharing_consent
+      label: May we share your comments with the team involved?
+      hint: Anonymized sharing hides your name and contact details.
+      type: select_one
+      options:
+      - Yes, with my name attached
+      - Yes, but anonymized
+      - 'No'
       required: false
-    - id: 10
-      name: contact_person
-      label: contact_person
-      hint: null
+    - id: 9
+      name: additional_notes
+      label: Anything else we should know before contacting you?
+      hint: Optional.
       type: text
       options: []
       required: false

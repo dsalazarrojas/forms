@@ -1,26 +1,34 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Youth Climate Policy Understanding Survey
     pages:
     - id: 1
-      name: survey_title
-      label: youth_climate_policy_understanding_survey
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: age_group
+      label: Age Group
+      hint: Select your age range.
+      type: select_one
+      options:
+      - Under 13
+      - 13-15
+      - 16-18
+      - 19-24
+      required: true
     - id: 2
-      name: age
-      label: youth_climate_policy_understanding_survey_age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
       name: gender
-      label: youth_climate_policy_understanding_survey_gender
-      hint: null
+      label: Gender
+      hint: Select the option that best describes your gender identity, or prefer not to say.
       type: select_one
       options:
       - Male
@@ -28,22 +36,22 @@ inputSchema:
       - Non-binary
       - Prefer not to say
       required: false
-    - id: 4
+    - id: 3
       name: education
-      label: youth_climate_policy_understanding_survey_education
-      hint: null
-      type: select_multiple
+      label: Education Level
+      hint: Select the level of education you have completed or are currently pursuing.
+      type: select_one
       options:
       - High School Diploma
-      - Some college
-      - Bachelor’s degree
-      - Postgraduate degree
-      - Some other
+      - Some College
+      - Bachelor's Degree
+      - Postgraduate Degree
+      - Other
       required: false
-    - id: 5
+    - id: 4
       name: school_type
-      label: what_kind_of_school
-      hint: null
+      label: School Type
+      hint: Select the type of school you attend or most recently attended.
       type: select_one
       options:
       - Public
@@ -51,225 +59,183 @@ inputSchema:
       - Charter
       - Other
       required: false
-    - id: 6
+    - id: 5
       name: school_level
-      label: what_level_of_school
-      hint: null
-      type: select_multiple
+      label: School Level
+      hint: Select the level of the school you attend or most recently attended.
+      type: select_one
       options:
+      - Primary School
+      - Middle School
       - High School
-      - Middle school
-      - Primary school
       - Other
       required: false
+    - id: 6
+      name: climate_policy_familiarity
+      label: Familiarity With Climate Policy
+      hint: How familiar are you with the term "climate policy"?
+      type: select_one
+      options:
+      - Very familiar
+      - Somewhat familiar
+      - Not very familiar
+      - Not familiar at all
+      required: true
     - id: 7
-      name: climate_policy
-      label: youth_climate_policy_understanding_survey_climate_policy
-      hint: null
-      type: select_multiple
+      name: climate_policy_importance
+      label: Importance of Climate Policy
+      hint: Do you think climate policy is important?
+      type: select_one
       options:
       - Strongly agree
       - Somewhat agree
       - Neither agree nor disagree
       - Somewhat disagree
       - Strongly disagree
-      required: false
+      required: true
     - id: 8
-      name: climate_policy_impact
-      label: what_do_you_believe_is_the_most_important_impact_of_climate_policy
-      hint: null
+      name: climate_policy_understanding
+      label: Understanding of Climate Policy
+      hint: How well do you understand what climate policy means?
+      type: select_one
+      options:
+      - Very well
+      - Somewhat
+      - A little
+      - Not at all
+      required: true
+    - id: 9
+      name: climate_policy_sources
+      label: Where You Learn About Climate Policy
+      hint: Select where you learn about climate policy. Choose all that apply.
       type: select_multiple
       options:
-      - Mitigating climate change
-      - Economic.reported
-      - Public health
-      - Food security
-      - Energy security
+      - School classes
+      - News and social media
+      - Family
+      - Friends
+      - Community events
       - Other
       required: false
-    - id: 9
-      name: climate_policy_influence
-      label: how_much_do_you_think_your_schools_climate_policy_influences_your_life
-      hint: null
-      type: select_multiple
+    - id: 10
+      name: school_climate_policy
+      label: School Climate Policy
+      hint: Does your school have a climate or sustainability policy?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: false
+    - id: 11
+      name: school_policy_influence
+      label: Influence of School Policy on Your Life
+      hint: How much does your school's climate policy influence your daily life?
+      type: select_one
       options:
       - A lot
       - Somewhat
       - A little
       - Not at all
       required: false
-    - id: 10
-      name: climate_change_concern
-      label: do_you_believe_climate_change_is_a_concern_for_your_community
-      hint: null
-      type: select_multiple
+    - id: 12
+      name: community_climate_concern
+      label: Community Concern About Climate Change
+      hint: Do you believe climate change is a concern for your community?
+      type: select_one
       options:
       - Strongly agree
       - Somewhat agree
       - Neither agree nor disagree
       - Somewhat disagree
       - Strongly disagree
-      required: false
-    - id: 11
-      name: climate_change_action
-      label: what_actions_does_your_community_take_to_address_climate_change
-      hint: null
+      required: true
+    - id: 13
+      name: community_climate_actions
+      label: Community Climate Actions
+      hint: Select the actions your community takes to address climate change. Choose all that apply.
       type: select_multiple
       options:
       - Recycling
-      - Reduce
-      - Reuse
-      - Reduce energy consumption
+      - Reusing materials
+      - Reducing energy consumption
+      - Planting trees
+      - Not sure
       - Other
       required: false
-    - id: 12
-      name: policy_influence
-      label: how_much_do_you_believe_your_schools_climate_policy_influences_your_climate_change_views
-      hint: null
-      type: select_multiple
-      options:
-      - A lot
-      - Somewhat
-      - A little
-      - Not at all
-      required: false
-    - id: 13
-      name: community_influence
-      label: how_much_does_your_community_influence_your_views_on_climate_change
-      hint: null
-      type: select_multiple
-      options:
-      - A lot
-      - Somewhat
-      - A little
-      - Not at all
-      required: false
     - id: 14
-      name: climate_policy_influence_level
-      label: climate_change.reported
-      hint: null
-      type: select_multiple
+      name: climate_policy_impact
+      label: Most Important Impact of Climate Policy
+      hint: What do you believe is the most important impact of climate policy?
+      type: select_one
       options:
-      - A lot
-      - Somewhat
-      - A little
-      - Not at all
+      - Mitigating climate change
+      - Improving public health
+      - Improving food security
+      - Improving energy security
+      - Creating economic opportunities
+      - Other
       required: false
     - id: 15
-      name: climate_policy_influence_level
-      label: climate_change.reported
-      hint: null
-      type: select_multiple
+      name: personal_climate_action
+      label: Personal Climate Actions
+      hint: Do you take personal actions to help with climate change?
+      type: select_one
       options:
-      - High
-      - Medium
-      - Low
+      - Yes, regularly
+      - Yes, sometimes
+      - No, not at all
       required: false
     - id: 16
-      name: survey_time
-      label: how_long_have_you_taken_this_survey
-      hint: null
+      name: community_influence
+      label: Community Influence on Your Views
+      hint: How much does your community influence your views on climate change?
+      type: select_one
+      options:
+      - A lot
+      - Somewhat
+      - A little
+      - Not at all
+      required: false
+    - id: 17
+      name: discussion_confidence
+      label: Confidence Discussing Climate Policy
+      hint: How confident do you feel discussing climate policy with others?
+      type: select_one
+      options:
+      - Very confident
+      - Somewhat confident
+      - Not very confident
+      - Not confident at all
+      required: false
+    - id: 18
+      name: helpful_resources
+      label: Resources That Would Help
+      hint: What would help you understand climate policy better? Choose all that apply.
       type: select_multiple
+      options:
+      - More school lessons
+      - Clearer news coverage
+      - Community workshops
+      - Conversations with family
+      - Online resources
+      - Other
+      required: false
+    - id: 19
+      name: survey_time
+      label: Time Taken for This Survey
+      hint: Select approximately how long it took you to complete this survey.
+      type: select_one
       options:
       - Less than 5 minutes
       - 5-10 minutes
       - 10-15 minutes
-      - 15-30 minutes
-      - More than 30 minutes
-      required: false
-    - id: 17
-      name: climate_policy_influence
-      label: youth_climate.reported
-      hint: null
-      type: select_multiple
-      options:
-      - A lot
-      - Somewhat
-      - A little
-      - Not at all
-      required: false
-    - id: 18
-      name: climate_policy_influence
-      label: climate.report.reported
-      hint: null
-      type: select_multiple
-      options:
-      - A lot
-      - Somewhat
-      - A little
-      - Not at all
-      required: false
-    - id: 19
-      name: climate_change_influence
-      label: youth_climate_change.reported
-      hint: null
-      type: select_multiple
-      options:
-      - A lot
-      - Somewhat
-      - A little
-      - Not at all
+      - More than 15 minutes
       required: false
     - id: 20
-      name: climate_change_reported
-      label: climate_change.reported
-      hint: null
-      type: select_multiple
-      options:
-      - A lot
-      - Somewhat
-      - A little
-      - Not at all
-      required: false
-    - id: 21
-      name: climate_policy_influence
-      label: youth.report.reported
-      hint: null
-      type: select_multiple
-      options:
-      - A lot
-      - Somewhat
-      - A little
-      - Not at all
-      required: false
-    - id: 22
-      name: climate_policy_awareness
-      label: how_much_do_you_believe_your_schools_climate_policy_made_you_more_aware_of_climate_change
-      hint: null
-      type: select_multiple
-      options:
-      - A lot
-      - Somewhat
-      - A little
-      - Not at all
-      required: false
-    - id: 23
-      name: climate_policy_influence
-      label: youth.report_influence
-      hint: null
-      type: select_multiple
-      options:
-      - A lot
-      - Somewhat
-      - A little
-      - Not at all
-      required: false
-    - id: 24
-      name: climate_report_awareness
-      label: what_do_you_believe_is_the_most_important_aspect_of_your_schools_climate_policy
-      hint: null
-      type: select_multiple
-      options:
-      - Mitigating climate change
-      - Reducing climate change
-      - Improving public health
-      - Improving energy security
-      - Other
-      required: false
-    - id: 25
       name: survey_comments
-      label: any_comments_about_this_survey
-      hint: null
-      type: note
+      label: Any Comments
+      hint: Add any comments or suggestions about this survey or about climate policy.
+      type: text
       options: []
       required: false

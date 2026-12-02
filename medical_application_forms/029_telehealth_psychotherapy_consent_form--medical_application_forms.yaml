@@ -4,72 +4,118 @@ inputSchema:
     title: Telehealth Psychotherapy Consent Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: client_first_name
+      label: Client First Name
+      hint: Legal first name of the client receiving services.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: client_last_name
+      label: Client Last Name
+      hint: Legal last name of the client receiving services.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used to confirm identity on the client record.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Used for scheduling and sending secure session links.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Used for appointment reminders or urgent contact.
       type: text
       options: []
       required: false
     - id: 6
       name: address
-      label: Address
-      hint: null
+      label: Home Address
+      hint: Optional — some providers keep a general location on file for safety planning.
       type: text
       options: []
       required: false
     - id: 7
       name: city
       label: City
-      hint: null
+      hint: City of residence.
       type: text
       options: []
       required: false
     - id: 8
       name: state
       label: State
-      hint: null
+      hint: State of residence — telehealth rules can depend on where you are during a session.
       type: text
       options: []
       required: false
     - id: 9
       name: zip
-      label: ZIP
-      hint: null
+      label: ZIP Code
+      hint: Postal code of residence.
       type: text
       options: []
       required: false
     - id: 10
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
+      name: practitioner_name
+      label: Treating Practitioner Name
+      hint: Name of the licensed therapist or provider you are consenting to see.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 11
+      name: consent_to_telehealth
+      label: Consent to Telehealth Services
+      hint: Confirm whether you agree to receive psychotherapy services remotely.
+      type: select_one
+      options:
+      - I consent to telehealth services
+      - I do not consent to telehealth services
+      required: true
+    - id: 12
+      name: understand_risks
+      label: I Understand Risks And Benefits
+      hint: Confirm that the limits of telehealth were explained to you.
+      type: select_one
+      options:
+      - Yes, I understand
+      - No, I have questions
+      required: true
+    - id: 13
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone the provider may contact if they cannot reach you during a crisis.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Best number to reach your emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: signature
+      label: Client Signature
+      hint: Type your full name to serve as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: signature_date
+      label: Signature Date
+      hint: Date this consent was signed.
+      type: date
+      options: []
+      required: true

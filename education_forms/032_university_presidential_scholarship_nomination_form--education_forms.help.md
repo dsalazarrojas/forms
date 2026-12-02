@@ -1,42 +1,46 @@
-# university_presidential_scholarship_nomination_form - Help Guide
+# University Presidential Scholarship Nomination Form - Help Guide
 ## Purpose
-The purpose of this form is to nominate a student for the university's presidential scholarship. The form collects information about the student's academic performance, nomination status, and faculty recommendation.
+
+This form lets faculty and academic staff nominate a student for the university's presidential scholarship. It collects the nominee's academic record (program, cumulative GPA, and scale), contact details, a short statement on why they are a strong candidate, and the name and contact information of the faculty member writing the recommendation. The scholarship committee uses the responses to shortlist candidates before requesting full application materials.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1.  Enter the student's nominee information, including their last name and student ID (if applicable).
-2.  Enter the student's GPA and GPA scale.
-3.  Select the student's academic program (Undergraduate, Graduate, or Postdoctoral).
-4.  Enter the date of the student's current GPA (if applicable).
-5.  Enter any additional information about the faculty recommendation, if applicable.
-6.  Enter the nominee's contact information, including email and phone number.
-7.  Submit the form once all required fields are filled out.
+To complete this form, follow these steps:
+
+1. Read the nominee information section to gather the student's details and student ID.
+2. Enter the student's legal first and last name as they appear on their university record.
+3. Add the student's university email and, optionally, a phone number.
+4. Select their academic program and enter their current cumulative GPA, GPA scale, and the date the GPA was last updated.
+5. Write a short statement on why this student deserves the presidential scholarship.
+6. Provide the name, title, and university email of the faculty member recommending the student.
+7. Add the recommendation letter date if the letter is already written, then review and submit.
 
 ## Field-by-Field Explanation
-- **Nominee information** (`Nominee Information`): Enter the student's name and any other contact information you'd like to include.
-- **Nominees last name** (`Nominees Last Name`): Enter the student's last name.
-- **GPA** (`GPA`): Enter the student's current GPA.
-- **GPA Scale** (`GPA Scale`): Select the student's GPA scale (e.g., 4.0, 3.5, etc.).
-- **Academic Program** (`Academic Program`): Select the student's academic program (Undergraduate, Graduate, or Postdoctoral).
-- **GPA Year** (`GPA Year`): Enter the year the student's current GPA was achieved (if applicable).
-- **Faculty Recommendation** (`Faculty Recommendation`): Enter any additional information about the faculty recommendation.
-- **Student Statement** (`Student Statement`): Enter a statement about why the student is a strong candidate for the scholarship.
-- **GPA Date** (`GPA Date`): Enter the date the student's current GPA was achieved (if applicable).
-- **GPA** (`GPA`): Enter the student’s current GPA.
-- **GPA Earned** (`GPA Earned`): Enter the student's current GPA earned.
-- **GPA Total** (`GPA Total`): Enter the student’s total GPA.
-- **Nominee Email** (`Nominee Email`): Enter the student's email address.
-- **Nominee Phone** (`Nominee Phone`): Enter the student’s phone number.
-- **Faculty Recommendation Name** (`Faculty Recommendation Name`): Enter the faculty member's name making the recommendation.
-- **Faculty Recommendation Relationship** (`Faculty Recommendation Relationship`): Enter a brief description of the faculty member's relationship to the student.
-- **Faculty Recommendation Email** (`Faculty Recommendation Email`): Enter the faculty member's email address.
-- **Faculty Recommendation Phone** (`Faculty Recommendation Phone`): Enter the faculty member's phone number.
-- **Faculty Recommendation Letter** (`Faculty Recommendation Letter`): Enter any additional information about the faculty recommendation letter.
-- **Faculty Recommendation Letter Date** (`Faculty Recommendation Letter Date`): Enter the date the faculty recommendation letter was written.
-- **Faculty Recommendation Letter Name** (`Faculty Recommendation Letter Name`): Enter the name of the person who wrote the faculty recommendation letter.
-- **Faculty Recommendation Letter Title** (`Faculty Recommendation Letter Title`): Enter the title of the faculty member who wrote the recommendation letter.
-- **Faculty Recommendation Letter From** (`Faculty Recommendation Letter From`): Enter the name of the institution the faculty member is from.
-- **Nominee Supervisor** (`Nominee Supervisor`): Enter the student’s supervisor’s name (if applicable).
 
-Please note that some fields may not be required, depending on the student's situation. Make sure to include all required fields and provide accurate information to ensure the nomination is properly reviewed.
+* **Nominee First Name / Last Name**: The student's legal name exactly as it appears on their university record, so the committee can find them in the registrar's system.
+* **Student ID**: The student's university identification number. It lets the committee verify their transcript and GPA.
+* **Nominee Email**: The student's university email address, where the committee will send follow-up requests.
+* **Nominee Phone**: Optional. A number the committee could use if they need to reach the student.
+* **Academic Program**: Whether the student is currently enrolled as an undergraduate or graduate student. Only eligible programs should be nominated.
+* **Cumulative GPA**: The student's current overall grade point average. Enter it exactly as it appears on the transcript.
+* **GPA Scale**: The scale your university uses (for example, 4.0 or 5.0). Without the scale, the GPA number cannot be interpreted correctly.
+* **GPA As Of Date**: When the GPA was last updated on the transcript, so the committee knows how current it is.
+* **Nominee Statement**: A brief, concrete explanation of why the student is a strong candidate, such as academic standing, research, or leadership contributions.
+* **Recommender Name**: The full name of the faculty member who will write the recommendation letter.
+* **Recommender Title and Department**: Their academic title and department so the committee can weigh the recommendation appropriately.
+* **Recommender Email**: The faculty member's university email. The committee will contact them separately to request the letter, because this form does not accept file uploads.
+* **Recommendation Letter Date**: Optional. The date the letter was written, if it is already complete.
+
+Tips:
+
+* Confirm the student's GPA and program before submitting — the committee verifies transcripts, and a mismatch can delay the review.
+* Check that the student is eligible for the presidential scholarship before nominating them.
+* Tell the faculty recommender you are listing them, so they expect the committee's letter request.
+
+## Before publishing
+
+- Confirm you have the student's knowledge or consent before nominating them. Let them know a faculty member is submitting their academic and contact information for scholarship review.
+- Verify which programs are eligible for the presidential scholarship and reflect that in the Academic Program options so ineligible students are not nominated.
+- Remind nominators that the GPA they enter is for shortlisting only; the committee verifies official transcripts, so this form does not certify a student's academic standing.
+- State clearly that this form is a nomination, not an award decision. Completing it does not guarantee the student receives the scholarship.
+- Note that the recommendation letter is collected separately (the form does not accept uploads), and make sure the committee has a process for requesting it from the recommender's email.

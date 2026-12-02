@@ -4,80 +4,98 @@ inputSchema:
     title: Internet Speed Survey Form
     pages:
     - id: 1
-      name: place
-      label: Place
-      hint: null
+      name: location_name
+      label: Location Name
+      hint: Where did you run the speed test? For example, Home, Office, or a street address.
       type: text
       options: []
       required: true
     - id: 2
       name: internet_service_provider
       label: Internet Service Provider
-      hint: null
+      hint: The company you pay for internet, for example your local provider or a national carrier.
       type: text
       options: []
       required: true
     - id: 3
       name: download_speed
-      label: Download Speed
-      hint: null
+      label: Download Speed (Mbps)
+      hint: The download result from your speed test, in megabits per second.
       type: number
       options: []
       required: true
     - id: 4
       name: upload_speed
-      label: Upload Speed
-      hint: null
+      label: Upload Speed (Mbps)
+      hint: The upload result from your speed test, in megabits per second.
       type: number
       options: []
       required: true
     - id: 5
-      name: router_type
-      label: Router Type
-      hint: null
-      type: select_multiple
+      name: connection_type
+      label: Connection Type
+      hint: The type of internet connection at this location.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Fiber
+      - Cable
+      - DSL
+      - Satellite
+      - 5G or mobile
+      - Other
       required: true
     - id: 6
-      name: place
-      label: Place
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: internet_service_provider
-      label: Internet Service Provider
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: internet_connection_speed
-      label: Internet Connection Speed
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: internet_connection_speed_id
-      label: Connection Speed
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
       name: router_type
-      label: Router
-      hint: null
+      label: How Do Your Devices Connect?
+      hint: Select how your devices connect to the internet at this location.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Wi-Fi
+      - Ethernet
+      - Both
+      - Not sure
+      required: true
+    - id: 7
+      name: speed_test_tool
+      label: Speed Test Tool Used
+      hint: For example, speedtest.net, your provider's app, or a built-in router test.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: time_of_day
+      label: When Did You Run the Test?
+      hint: Speed often varies by time of day, so this helps us read the result correctly.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - Night
+      required: false
+    - id: 9
+      name: experience_rating
+      label: How Would You Rate Your Internet Right Now?
+      hint: Your overall impression of speed and reliability at the time of the test.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
+      required: false
+    - id: 10
+      name: comments
+      label: Comments
+      hint: Anything about your internet experience or how the test went.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: usage_note
+      label: Results are used to spot coverage gaps and congestion in your area, not to judge individual connections.
+      hint: ''
+      type: note
+      options: []
       required: false

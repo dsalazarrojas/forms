@@ -4,191 +4,124 @@ inputSchema:
     title: Gaming Convention Panel Slot Booking Form
     pages:
     - id: 1
-      name: panel_slot_form_1
-      label: Game Details
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: panel_slot_form_2
+      name: panelist_name
       label: Panelist Name
-      hint: null
+      hint: Your full name as it should appear in the convention program.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: panel_slot_form_3
-      label: Slot Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: panel_slot_form_4
-      label: Slot Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: panel_slot_form_5
-      label: Slot Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: panel_slot_form_6
-      label: Room
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: panel_slot_form_7
-      label: Slot Priority
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: panel_slot_form_8
-      label: Slot Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 9
-      name: panel_slot_form_9
-      label: Booking Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: panel_slot_form_10
-      label: Booking Confirmation
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 2
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: We'll use this to send scheduling decisions and final confirmations.
       type: email
       options: []
-      required: false
-    - id: 12
-      name: panel_slot_form_12
-      label: Panelist Contact
-      hint: null
+      required: true
+    - id: 3
+      name: panel_title
+      label: Panel Title
+      hint: The public title of your panel, exactly as it should appear in the schedule.
       type: text
       options: []
+      required: true
+    - id: 4
+      name: panel_description
+      label: Panel Description
+      hint: A 2–3 sentence summary for the program; keep it under 300 characters.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: panel_format
+      label: Panel Format
+      hint: Choose the format that best describes how you'll run the panel.
+      type: select_one
+      options:
+      - Lecture
+      - Roundtable
+      - Q&A
+      - Demo
+      - Tournament
+      - Workshop
+      required: true
+    - id: 6
+      name: content_rating
+      label: Content Rating
+      hint: Lets programming place your panel in an appropriate time slot.
+      type: select_one
+      options:
+      - All Ages
+      - Teens (13+)
+      - Mature (18+)
+      required: true
+    - id: 7
+      name: preferred_day
+      label: Preferred Day
+      hint: Your first choice for which convention day this panel runs.
+      type: select_one
+      options:
+      - Friday
+      - Saturday
+      - Sunday
+      - Any Day
+      required: true
+    - id: 8
+      name: preferred_start_time
+      label: Preferred Start Time
+      hint: Your preferred start time; final slot assignments depend on room availability.
+      type: time
+      options: []
+      required: true
+    - id: 9
+      name: slot_duration
+      label: Slot Duration (Minutes)
+      hint: How long your panel should run. Most panels are 50 or 80 minutes.
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: number_of_panelists
+      label: Number of Panelists
+      hint: Total presenters, including yourself; used to size the room.
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: requested_room_size
+      label: Requested Room Size
+      hint: The minimum room capacity you need for your expected audience.
+      type: select_one
+      options:
+      - Small (up to 20)
+      - Medium (up to 50)
+      - Large (up to 100)
+      - Flexible
+      required: true
+    - id: 12
+      name: technical_needs
+      label: Technical Needs
+      hint: Check everything your panel requires in the room.
+      type: select_multiple
+      options:
+      - Projector
+      - HDMI Cable
+      - Microphone
+      - Speakers
+      - Wireless Mic
+      - Internet Access
+      - No Equipment Needed
       required: false
     - id: 13
-      name: panel_slot_form_13
-      label: Slot Start Time
-      hint: null
-      type: time
+      name: booking_notes
+      label: Booking Notes
+      hint: Anything else the programming team should know — accessibility, staging, props, or schedule conflicts.
+      type: text
       options: []
       required: false
     - id: 14
-      name: slot_end_time
-      label: Slot End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: slot_start_date
-      label: Slot Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: slot_end_date
-      label: Slot End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: slot_duration_1
-      label: Slot Duration 1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: room_name
-      label: Room Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: slot_status_1
-      label: Slot Status 1
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 20
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Backup Contact Phone
+      hint: Optional number for last-minute changes on the day of the panel.
       type: text
-      options: []
-      required: false
-    - id: 21
-      name: panelist_name
-      label: Panelist Name (2)
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: slot_priority_1
-      label: Slot Priority 1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: slot_priority_2
-      label: Slot Priority 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: slot_booking_status
-      label: Slot Booking Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 25
-      name: booking_notes
-      label: Booking Notes (2)
-      hint: null
-      type: note
       options: []
       required: false

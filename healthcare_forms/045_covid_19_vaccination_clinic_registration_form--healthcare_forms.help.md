@@ -80,3 +80,12 @@ To complete this form, follow these steps:
 * **Consent to Vaccination** (36): Confirm your consent to receive the COVID-19 vaccine.
 * **Data Sharing Consent** (37): Confirm your consent to share your information with public health authorities.
 * **HIPAA Acknowledgment** (38): Confirm receipt of the HIPAA Privacy Notice.
+* **Signature Date** (39): Date you signed the form at the clinic.
+
+## Before Publishing
+
+- Completing this form registers your details for the clinic; it does not confirm a vaccine appointment, reserve a dose, or provide medical advice. Let patients know a staff member will follow up with scheduling and eligibility screening.
+- The medical history and medication questions are screening aids for the clinic team, not a substitute for an in-person clinical assessment. A qualified clinician determines final eligibility at the time of vaccination.
+- If you offer vaccination to minors, confirm your clinic's parental or guardian consent policy and add a guardian consent field before using this form for those patients.
+- The consent to vaccination and the consent to share information with public health authorities must remain separate, voluntary choices. Review your state's vaccination-record and disease-reporting requirements to make sure data sharing is allowed for your location and population.
+- Collecting health, insurance, and contact details makes this form subject to HIPAA if you are a covered entity. Store responses securely, limit access to clinic staff, and delete any records you are not required to keep under your retention policy.

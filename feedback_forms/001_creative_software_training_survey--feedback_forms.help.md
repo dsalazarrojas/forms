@@ -1,83 +1,39 @@
 # Creative Software Training Survey - Help Guide
 ## Purpose
-This form is designed to collect feedback from users about their training experience.
+This survey collects feedback from people who attended a creative software training session. Attendees use it to rate the content, the instructor, and the pace of the training, and to suggest improvements. Trainers and program coordinators use the responses to see what is working and to plan better sessions, with all answers kept as anonymous as the respondent chooses.
 
 ## How To Complete This Form
-- Read each field carefully and answer every question truthfully.
-- Take your time to ensure your answers are accurate and detailed.
-- You may skip questions that don't apply to your experience.
-- You can add or remove spaces as needed to provide sufficient space to answer each question.
+To complete this form, follow these steps:
+
+1. Enter your name and email (both optional) if you would like to be identified or contacted about your feedback.
+2. Enter the name of the course or software you trained on in the "Course or Software Trained On" field.
+3. Enter the training date, trainer, and format if you remember them (optional).
+4. Choose your level of experience before the training (optional).
+5. Rate the training using the 1-5 scale in the "Overall Rating", "Content Relevance", and "Instructor Effectiveness" dropdowns.
+6. Choose how you felt about the pace of the training in the "Pace of Training" dropdown menu.
+7. Describe the most useful part and what could be improved in the corresponding fields (optional).
+8. Choose whether you would recommend the training, add any comments, then submit the survey.
 
 ## Field-by-Field Explanation
-- **Introduction**: A brief description of your training experience.
-  * This is a note field where you can provide a short introduction about your training session.
-  * Please keep it brief and concise.
-- **Overall Impact**: How impactful was the training for you?
-  * Use a number rating to rate the overall effect of the training on your work or personal projects.
-  * Higher numbers indicate a more significant impact.
-- **Prophet**: Which of the following describes your trainer?
-  * Please choose one of the options listed.
-  * This question helps us understand the performance of our trainers.
-- **Training Level**: Which level best describes your training experience?
-  * This question helps us evaluate the effectiveness of our training.
-  * Please choose one of the options provided.
-- **Date**: When did you attend the training session?
-  * This is a date field. Enter the date of your training session.
-- **Time**: What time did you attend the training session?
-  * This is a time field. Enter the time of your training session.
-- **Email**: Your contact information.
-  * Please enter a valid email address for follow-up communication.
-  * We may contact you for further clarification or to provide updates.
-- **Phone**: Your contact information.
-  * Please enter a valid phone number for further communication.
-  * We may contact you for further clarification or to provide updates.
-- **Additional Comments**: Any additional feedback or comments about your training experience.
-  * This is a text field where you can add any comments you'd like to share.
-  * Please be as detailed as possible.
-- **Rating**: How would you rate your training experience?
-  * Please rate your experience using the number rating provided.
-  * This helps us understand the overall effectiveness of our training programs.
-- **Training Satisfaction**: How satisfied are you with the training?
-  * Please choose one of the options provided.
-  * This helps us gauge the effectiveness of our training programs.
-- **Feedback**: Is there anything you'd like to add or change in our training program?
-  * This is a text field where you can provide any feedback or suggestions.
-  * Please be as specific as possible.
-- **Suggestion**: Do you have any suggestions for improving our training programs?
-  * This is a text field where you can provide any suggestions.
-  * Please be as specific as possible.
-- **Contact Info**: Your contact information.
-  * Please enter your name or any other contact information.
-  * We may contact you for further communication.
-- **Session Length**: How long did your training session last?
-  * Please enter the duration of your training session in minutes.
-- **Topic**: What was the topic of your training session?
-  * Please enter a brief description of the topic.
-  * This helps us tailor our training programs to your needs.
-- **Session Date**: When did your training session take place?
-  * This is a date field. Enter the date of your training session.
-- **Session Time**: What time did your training session take place?
-  * This is a time field. Enter the time of your training session.
-- **Session Location**: Where did your training session take place?
-  * Please enter the location of your training session.
-  * This helps us understand the effectiveness of our training locations.
-- **Session Notes**: Any additional notes about your training session.
-  * This is a text field where you can provide any notes.
-  * Please be as detailed as possible.
-- **Trainer**: Who was your trainer for the session?
-  * Please enter the name of your trainer.
-  * This helps us understand the performance of our trainers.
-- **Co-Trainer**: Who was your co-trainer for the session?
-  * Please enter the name of your co-trainer.
-  * This helps us understand the performance of our co-trainers.
-- **Session Co-Trainer**: Who was your co-trainer for the session?
-  * Please enter the name of your co-trainer.
-  * This helps us understand the performance of our co-trainers.
-- **Session Topic**: What was the topic of your training session?
-  * Please enter a brief description of the topic.
-  * This helps us tailor our training programs to your needs.
-- **Session Topic**: Duplicate of the "Session Topic" field (ID 25)
-  * Please enter a brief description of the topic.
-  * This helps us tailor our training programs to your needs.
 
-This help guide is designed to guide users through the feedback form, helping them understand its purpose and how to complete it. Each field has a clear and concise explanation, making it easy for users to provide accurate and helpful feedback.
+* **Participant Name** (text, optional): Enter your name if you would like to be identified in the feedback.
+* **Email** (email, optional): Enter your email address if the trainer may follow up with you about your feedback.
+* **Course or Software Trained On** (text, required): Enter the name of the creative software or course topic you trained on.
+* **Training Date** (date, optional): Enter the date you attended the training session, if you remember it.
+* **Trainer** (text, optional): Enter the name of your trainer, if you remember it.
+* **Training Format** (select_one, optional): Choose whether the training was in-person, live online, or self-paced online.
+* **Experience Before Training** (select_one, optional): Choose your level of experience with the software before the training.
+* **Overall Rating** (select_one, required): Rate your overall training experience on a scale of 1 (poor) to 5 (excellent).
+* **Content Relevance** (select_one, required): Rate how relevant the training content was to your work, on a scale of 1 (poor) to 5 (excellent).
+* **Instructor Effectiveness** (select_one, required): Rate how effectively the instructor delivered the material, on a scale of 1 (poor) to 5 (excellent).
+* **Pace of Training** (select_one, required): Choose whether the pace felt too slow, about right, or too fast.
+* **Most Useful Part** (note, optional): Tell us which part of the training you found most useful.
+* **What to Improve** (note, optional): Tell us what could have been better about the training.
+* **Would You Recommend** (select_one, required): Choose whether you would recommend this training to others.
+* **Additional Comments** (note, optional): Add anything else you would like the training team to know.
+
+## Before Publishing
+* Decide whether the survey is anonymous. The name and email fields are optional so respondents can remain unidentified; if you need guaranteed anonymity, remove or clearly mark them and state that responses will not be traced.
+* Tell respondents how their feedback will be used, for example to update course content or evaluate instructors, so they can give more useful answers.
+* Review the rating scale labels ("1 - Poor" through "5 - Excellent") to make sure they match how you want to interpret the results before sharing them with trainers.
+* Confirm that survey results are shared in a way that does not single out individual respondents unless they gave permission to be identified.

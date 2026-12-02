@@ -1,96 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: safari_lodge_experience_booking_form
+    title: Safari Lodge Experience Booking Form
     pages:
     - id: 1
-      name: guest_details
-      label: Guest Details
-      hint: null
+      name: guest_name
+      label: Guest Full Name
+      hint: Lead guest as it should appear on the booking
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: guest_count
+      label: Number of Guests
+      hint: Total including yourself
+      type: number
+      options: []
+      required: true
+    - id: 3
       name: arrival_date
-      label: Arrivals Date
-      hint: null
+      label: Arrival Date
+      hint: When you plan to arrive at the lodge
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: departure_date
       label: Departure Date
-      hint: null
+      hint: When you plan to depart
       type: date
       options: []
-      required: false
-    - id: 4
-      name: activity_choice
-      label: Activity Choice
-      hint: null
-      type: select_multiple
-      options:
-      - Hiking
-      - Wildlife Safari
-      - Bird Watching
-      - Fishing
-      required: false
+      required: true
     - id: 5
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: room_preference
+      label: Room Preference
+      hint: Select the accommodation type you prefer
       type: select_one
       options:
-      - Bank Transfer
-      - Credit Card
-      - PayPal
+      - Standard Lodge Room
+      - Deluxe Suite
+      - Family Tent
+      - Honeymoon Suite
       required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: activity_choice
+      label: Activities of Interest
+      hint: Select all activities you would like to include
+      type: select_multiple
+      options:
+      - Wildlife Safari
+      - Bird Watching
+      - Guided Hiking
+      - Fishing
+      - Night Drive
       required: false
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
+      name: activity_details
+      label: Activity Details
+      hint: Experience level, mobility needs, or specific interests
       type: text
       options: []
       required: false
     - id: 8
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: email
+      label: Email Address
+      hint: For booking confirmation
+      type: email
       options: []
-      required: false
+      required: true
     - id: 9
-      name: activity_details
-      label: Activity Details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: For arrival coordination, with country code if international
       type: text
       options: []
       required: false
     - id: 10
-      name: room_details
-      label: Room Details
-      hint: null
-      type: text
-      options: []
+      name: payment_method
+      label: Payment Method
+      hint: How you would like to pay
+      type: select_one
+      options:
+      - Credit Card
+      - Bank Transfer
+      - PayPal
       required: false
     - id: 11
-      name: other_details
-      label: Other Details
-      hint: null
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Allergies, restrictions, or preferences for lodge catering
       type: text
       options: []
       required: false
     - id: 12
-      name: terms_and_conditions
-      label: Terms And Conditions
-      hint: null
-      type: text
+      name: special_requests
+      label: Special Requests
+      hint: Celebrations, accessibility, or other notes for the lodge
+      type: note
       options: []
       required: false

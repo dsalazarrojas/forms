@@ -1,22 +1,27 @@
-# mummy_and_me_contract - Help Guide
+# Mummy and Me Photography Contract - Help Guide
+
 ## Purpose
-The "mummy_and_me_contract" form is used to collect customer information for processing and communication purposes.
+
+This form is a booking agreement for a "Mummy and Me" parent-and-child photography session. It is used by parents or guardians to reserve a session date, choose a package, provide contact details, and acknowledge the studio's terms and photo-use consent.
 
 ## How To Complete This Form
-- Fill out each field as per the instructions provided in the "Field-by-Field Explanation" section.
+
+1. Enter the parent/guardian name, child name, and contact email and phone.
+2. Choose your preferred session date and the package that fits your needs.
+3. Read the terms, select your agreement and photo-use consent, and add any notes before submitting.
 
 ## Field-by-Field Explanation
-- **Mummy & Me Contract** (`mummy_and_me_contract_form_data`, `text`, required: false): This field is used for general information about the customer. Please provide any relevant details about yourself.
-- **Customer Details** (`customer_details`, `text`, required: false): Enter the customer's name or company name for processing purposes.
-- **Address** (`customer_address`, `text`, required: false): Enter the customer's address for delivery or communication purposes.
-- **Phone Number** (`customer_phone`, `text`, required: false): Enter the customer's phone number for communication purposes.
-- **Email Address** (`customer_email`, `email`, required: false): Enter the customer's email address for communication purposes. Please use the correct format for the email address.
-- **Date of Birth** (`customer_date_of_birth`, `date`, required: false): Enter the customer's date of birth in the correct format (DD/MM/YYYY or MM/DD/YYYY).
-- **Nationality** (`customer_nationality`, `text`, required: false): Enter the customer's nationality, which will be further clarified in the next field.
-- **Nationality List** (`customer_nationality_list`, `select_one`, required: true): Select the customer's nationality from the provided list (Option 1, Option 2, or Option 3).
-- **Nationality Details** (`customer_nationality_details`, `text`, required: false): Enter any additional details about the customer's nationality.
 
-## Tips
-- Double-check the customer's nationality selection to ensure it's accurate.
-- Use the correct date format for the "Date of Birth" field.
-- Fill out each field as per the instructions provided, and don't hesitate to ask if you have any questions or concerns.
+* **Parent or Guardian Name** (`parent_name`, text, required): The adult booking the session and signing the agreement.
+* **Child Name** (`child_name`, text, required): First name and age of the child attending (e.g., "Mia (3)").
+* **Contact Email** (`contact_email`, email, required): Address for booking confirmation and gallery delivery.
+* **Contact Phone** (`contact_phone`, text, required): Mobile number for day-of updates.
+* **Preferred Session Date** (`session_date`, date, required): Your first-choice date; the studio will confirm availability.
+* **Session Package** (`session_package`, select one, required): Mini (30 min), Standard (60 min), or Deluxe (90 min + album).
+* **Terms and Conditions** (`terms_acknowledgment`, select one, required): Confirm you have read rescheduling, payment, delivery, and usage terms.
+* **Photo Use Consent** (`photo_consent`, select one, required): Choose whether the studio may share session images for portfolio or social media, or keep them private.
+* **Additional Notes** (`additional_notes`, note, optional): Location preferences, accessibility needs, or other questions.
+
+## Before Publishing
+
+Have your actual terms and conditions reviewed for your jurisdiction — include rescheduling/cancellation, payment and refund policy, delivery timeline, copyright and usage rights, and liability limits — and link or attach the full document so consent is informed. Do not collect sensitive personal data you do not need (e.g., nationality, date of birth) for a photography booking. For sessions involving a child, ensure the signer is the legal parent or guardian and capture that attestation; provide a clear way to withdraw photo-use consent later. This form records a booking request and agreement to your stated terms, not independent legal advice, and package details should match your current price sheet.

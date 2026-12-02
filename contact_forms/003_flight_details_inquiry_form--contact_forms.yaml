@@ -1,113 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: flight_details_inquiry_form
+    title: Flight Details Inquiry Form
     pages:
     - id: 1
       name: flight_details
-      label: Flight Details
-      hint: null
+      label: What Do You Need Help With?
+      hint: Describe your question or request about this flight, such as a schedule change, baggage question, refund, or special assistance.
       type: text
       options: []
       required: false
     - id: 2
       name: flight_id
-      label: flight_id
-      hint: null
+      label: Booking or Flight ID
+      hint: The reference number shown on your confirmation email or ticket, if you have one.
       type: number
       options: []
       required: false
     - id: 3
       name: departure_city
-      label: departure_city
-      hint: null
+      label: Departure City
+      hint: The city the flight leaves from.
       type: text
       options: []
       required: false
     - id: 4
       name: arrival_city
-      label: arrival_city
-      hint: null
+      label: Arrival City
+      hint: The city the flight lands in.
       type: text
       options: []
       required: false
     - id: 5
       name: travel_date
-      label: travel_date
-      hint: null
+      label: Travel Date
+      hint: The date you are asking about, or the date you would like to travel.
       type: date
       options: []
       required: false
     - id: 6
       name: travel_time
-      label: travel_time
-      hint: null
+      label: Preferred Time of Day
+      hint: Roughly when in the day you would like to fly, if this is a new booking request.
       type: time
       options: []
       required: false
     - id: 7
       name: passengers
-      label: passengers
-      hint: null
+      label: Number of Passengers
+      hint: How many people the inquiry covers, including adults and children.
       type: number
       options: []
       required: false
     - id: 8
       name: flight_class
-      label: flight_class
-      hint: null
+      label: Cabin Class
+      hint: The class of service you are booked in or interested in.
       type: select_one
       options:
       - Economy
-      - First class
-      - Business class
+      - First Class
+      - Business Class
       required: false
     - id: 9
       name: flight_number
-      label: flight_number
-      hint: null
+      label: Flight Number
+      hint: The numeric part of your flight code, if you know it.
       type: number
       options: []
       required: false
     - id: 10
       name: flight_duration
-      label: flight_duration
-      hint: null
+      label: Flight Duration in Hours
+      hint: How long the flight takes, if it is already scheduled and you know the duration.
       type: number
       options: []
       required: false
     - id: 11
       name: departure_time
-      label: departure_time
-      hint: null
+      label: Scheduled Departure Time
+      hint: The departure time on your itinerary, if the flight is already booked.
       type: time
       options: []
       required: false
     - id: 12
       name: arrival_time
-      label: arrival_time
-      hint: null
+      label: Scheduled Arrival Time
+      hint: The arrival time on your itinerary, if the flight is already booked.
       type: time
       options: []
       required: false
     - id: 13
       name: travel_agency
-      label: travel_agency
-      hint: null
+      label: Travel Agency
+      hint: If you booked through an agency, tell us which one so we can coordinate with them.
       type: text
       options: []
       required: false
     - id: 14
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Contact Email
+      hint: We will send our reply about your flight inquiry to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 15
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Contact Phone
+      hint: A phone number we can reach you at, including country code if outside the region.
       type: text
       options: []
       required: false

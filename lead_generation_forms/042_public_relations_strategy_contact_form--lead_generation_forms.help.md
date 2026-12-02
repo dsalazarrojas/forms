@@ -1,45 +1,29 @@
-# public_relations_strategy_contact_form - Help Guide
+# Public Relations Strategy Contact Form - Help Guide
+
 ## Purpose
-This form is for individuals who need to contact the public relations department for a specific project or to provide feedback. It's meant for inquirying about a particular topic or issue, not for general or sales-related inquiries.
+This form is for brands, founders, and communications teams who want to speak with a public relations agency about a PR strategy project. It collects the person's contact details, company and role, a description of the project, and their budget and timeline so the PR team can prepare a relevant proposal. The team uses the responses to qualify incoming leads and schedule follow-up conversations.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill in the required fields as accurately as possible.
-2. Provide as much detail as you can about your inquiry or issue.
-3. Make sure to include your contact information so we can get back to you.
+1. Enter your name and contact details.
+2. Add your company name and job title if you are submitting on behalf of an organization.
+3. Describe your PR project, including your brand, goals, and any timing.
+4. Indicate your approximate budget and expected timeline.
+5. Add any additional information and submit.
 
 ## Field-by-Field Explanation
-* **User Info**: Please provide your name and any other identifying information.
-	+ (text field)
-* **Email**: Enter your email address so we can contact you back.
-	+ (email field)
-* **Phone**: Provide your phone number if you would like to be contacted by phone.
-	+ (text field)
-* **Project Info**: Provide as much detail as you can about the project or issue you are inquiring about.
-	+ (text field)
-* **Contact Name**: If you are inquiring on behalf of someone else, please provide their name.
-	+ (text field)
-* **Contact Email**: Enter the email address of the person you are inquiring on behalf of.
-	+ (email field)
-* **Contact Phone**: If the person you are inquiring on behalf of would like to be contacted by phone, provide their phone number.
-	+ (text field)
-* **Message**: Provide a brief description of your inquiry or issue.
-	+ (text field)
-* **Company**: If you are inquiring on behalf of a company, please provide the name of the company.
-	+ (text field)
-* **Department**: If you are inquiring on behalf of a specific department within the company, provide its name.
-	+ (text field)
-* **Title**: Provide the title of the person inquiring on behalf of the company.
-	+ (text field)
-* **Address 1-8**: If you need to provide multiple address lines, enter them in the corresponding fields.
-	+ (text field)
-* **City**: Enter the city of the company's location.
-	+ (text field)
-* **State**: Enter the state of the company's location.
-	+ (text field)
-* **Zip**: Enter the zip code of the company's location.
-	+ (text field)
-* **Submit**: Once you have filled out all the required fields, click submit to send your inquiry.
 
-Note: All fields are optional, but it's best to fill out as much information as possible to ensure we can efficiently address your inquiry.
+* **Full name**: Enter your full name.
+* **Email address**: Enter an email address where the PR team can reach you.
+* **Phone number**: Optional. Enter a phone number if you prefer to be contacted by phone.
+* **Company name**: Enter the name of your company or organization, if applicable.
+* **Job title**: Enter your role, such as founder, marketing manager, or communications lead.
+* **Tell us about your PR project**: Describe your brand, what you need public relations help with, and any goals or timing you have in mind.
+* **Approximate budget (Under 5k, 5k to 15k, 15k to 50k, Over 50k, Not sure yet)**: Select a budget range so we can tailor our proposal to your project.
+* **Expected timeline**: Optional. Tell us when you would like the PR work to start or finish.
+* **City**: Optional. Enter the city your company is based in.
+* **Additional information**: Add anything else you want the PR team to know about your inquiry.
+
+## Before publishing
+This form collects contact details and business information, so confirm how the PR team stores and uses these leads and make sure the privacy statement explains that. Keep the budget ranges current and aligned with the agency's actual pricing, and do not promise any specific media coverage or results in the form copy or its confirmation message, since PR outcomes depend on factors outside the agency's control. Test the form end to end and make sure the inquiries reach the right team inbox.

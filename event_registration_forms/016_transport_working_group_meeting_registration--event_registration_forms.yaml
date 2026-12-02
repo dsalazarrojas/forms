@@ -4,78 +4,74 @@ inputSchema:
     title: Transport Working Group Meeting Registration
     pages:
     - id: 1
-      name: user_input_page
-      label: User Input Page
-      hint: null
+      name: meeting_registration
+      label: Transport Working Group Meeting Registration
+      hint: Register for the Transport Working Group meeting and share your session, catering, and access needs.
       type: text
       options: []
       required: false
     - id: 2
-      name: session_preferences
-      label: Session Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: attendee_name
+      label: Full Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: For the meeting confirmation and any updates.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: transport_preferences
-      label: Transport Preferences
-      hint: null
+      name: organisation
+      label: Organisation
+      hint: The organisation you represent at the working group.
       type: text
       options: []
       required: false
     - id: 5
-      name: submit_and_review
-      label: Submit and Review
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: role
+      label: Role or Title
+      hint: Your role within your organisation, if relevant.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: session_details
-      label: Session Details
-      hint: null
+      name: session_topics
+      label: Session Topics of Interest
+      hint: List the transport topics or agenda items you would most like the group to discuss.
       type: text
       options: []
       required: false
     - id: 7
-      name: session_policies
-      label: Session Policies
-      hint: null
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Any dietary needs for the catering provided at the meeting.
       type: text
       options: []
       required: false
     - id: 8
-      name: session_preferences
-      label: Session Preferences
-      hint: null
+      name: transport_preferences
+      label: Transport and Access Needs
+      hint: Tell us about any accessibility or transport needs, such as parking, step-free access, or accessible seating.
       type: text
       options: []
       required: false
     - id: 9
-      name: submit_and_review
-      label: Submit and Review
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: user_session_preferences
-      label: User Session Preferences
-      hint: null
+      name: policy_agreement
+      label: Agree to Meeting Policies
+      hint: Confirm that you agree to the meeting's participation and recording policies.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 10
+      name: notes
+      label: Additional Notes
+      hint: Anything else the organizers should know about your attendance.
+      type: note
+      options: []
       required: false

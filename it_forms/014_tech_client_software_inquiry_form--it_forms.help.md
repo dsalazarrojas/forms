@@ -1,63 +1,39 @@
-# tech_client_software_inquiry_form - Help Guide
+# Tech Client Software Inquiry Form - Help Guide
+
 ## Purpose
-This form is used to gather information about software inquiries from clients. It is intended to be filled out by clients or project managers to provide details about software requests, project status, and follow-up methods.
+This form lets prospective clients tell a software development company what they need before any sales conversation. It is filled out by a client-side stakeholder such as a CTO, product manager, or IT director who wants a quote or a discussion about custom software, web or mobile apps, integration, or ongoing support. It collects contact details, the type of software and project in question, an approximate budget and timeline, and a description of the problem the software should solve.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+## How to Complete This Form
+Fill this out before reaching out to the development team so they can prepare relevant answers and pricing:
 
-1. Fill out the **Software Inquiry** field with a brief description of the software request.
-2. Provide the **Client Info** field with relevant information about the client.
-3. Enter the **Project Info** field with details about the project.
-4. Choose your **Preferred Contact Method** (Email, Phone, or Chat) and select your preferred method for follow-up.
-5. Select the current **Project Status** (Active, Inactive, or Unknown).
-6. Enter the **Project Manager** name and **Project Manager Email** and **Project Manager Phone** fields with relevant information.
-7. Choose the follow-up methods (Email, Phone, or Chat) and **Follow-up Status** (Completed, In Progress, or Not Started) for each follow-up.
-8. Enter the **Follow-up Date** and **Follow-up Time** fields with relevant information.
-9. Enter any additional notes in the **Project Manager Note** fields.
+1. Provide your name, work email, and company so the team knows who you are and can reply.
+2. Select the software service and project type that best match your request.
+3. In "Project description," describe the software you need and the problem it should solve. Be as specific as you can about the users and the workflow involved.
+4. Add an approximate budget range and desired start time if you have them, so the team can suggest a suitable engagement model.
 
 ## Field-by-Field Explanation
-* **Software Inquiry**: A brief description of the software request.
-	+ Type: Text
-	+ Required: No
-* **Client Info**: Relevant information about the client.
-	+ Type: Text
-	+ Required: No
-* **Project Info**: Details about the project.
-	+ Type: Text
-	+ Required: No
-* **Preferred Contact Method**: The method you prefer to use for follow-up (Email, Phone, or Chat).
-	+ Type: Select One
-	+ Required: Yes
-* **Email**: The email of the project manager.
-	+ Type: Email
-	+ Required: No
-* **Phone**: The phone number of the project manager.
-	+ Type: Text
-	+ Required: No
-* **Project Status**: The current status of the project (Active, Inactive, or Unknown).
-	+ Type: Select One
-	+ Required: Yes
-* **Project Manager**: The name of the project manager.
-	+ Type: Text
-	+ Required: No
-* **Project Manager Email**: The email of the project manager.
-	+ Type: Email
-	+ Required: No
-* **Project Manager Phone**: The phone number of the project manager.
-	+ Type: Text
-	+ Required: No
-* **Follow-up Method**: The method to use for follow-up (Email, Phone, or Chat).
-	+ Type: Select Multiple
-	+ Required: Yes
-* **Follow-up Status**: The status of the follow-up (Completed, In Progress, or Not Started).
-	+ Type: Select One
-	+ Required: Yes
-* **Follow-up Date**: The date of the follow-up.
-	+ Type: Date
-	+ Required: No
-* **Follow-up Time**: The time of the follow-up.
-	+ Type: Time
-	+ Required: No
-* **Project Manager Note**: Additional notes from the project manager.
-	+ Type: Note
-	+ Required: No
+
+* **First name** (text, required): Your first name.
+* **Last name** (text, required): Your last name.
+* **Work email** (email, required): A work email address where we can send our response.
+* **Company** (text, required): The company or organization you are inquiring on behalf of.
+* **Job title** (text, optional): Your role, for example CTO, Product Manager, or IT Director.
+* **Phone number** (text, optional): The best number to reach you at, if you prefer a call.
+* **Software you are interested in** (select_one, required): The type of software service you are inquiring about.
+* **Project type** (select_one, required): What kind of project you have in mind, from a new build to bug fix or support.
+* **Project description** (text, optional): A description of the software you need and the problem it should solve.
+* **Desired start time** (select_one, optional): When you would like the project to begin.
+* **Budget range** (select_one, optional): An approximate budget to help recommend the right engagement model.
+* **Preferred contact method** (select_one, required): How you would like us to get in touch (email, phone, or chat).
+* **Preferred contact time** (select_one, optional): When is the best time to reach you.
+* **How did you hear about us?** (select_one, optional): How you found our services, useful for our marketing tracking.
+* **Additional notes** (text, optional): Any other details that would help us prepare for your inquiry.
+
+## Before publishing
+Review these points before making this form live:
+
+- **Route inquiries promptly**: Confirm submissions reach a monitored inbox and define a response-time target, since clients expect a fast reply to sales inquiries.
+- **Do not promise pricing or delivery**: Do not state turnaround times or price ranges in the surrounding copy; a quote can only be given after scoping. Keep the budget range field as a guide for the sales team, not a commitment.
+- **Handle contact data carefully**: This form collects names, emails, phone numbers, and business information. Update your privacy notice to explain how inquiry data is used for sales follow-up and how long it is retained.
+- **Avoid claims about features or compliance**: Do not imply that submitted project ideas are confidential or that the team holds certifications or security accreditations unless they actually do. Add a confidentiality note only if you can back it up.
+- **Test a submission**: Submit a test inquiry to confirm required fields, email delivery, and that the select options display correctly on mobile devices.

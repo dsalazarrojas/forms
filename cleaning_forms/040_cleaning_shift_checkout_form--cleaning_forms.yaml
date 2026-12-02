@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_header_shift
       label: -- Shift Information --
-      hint: null
+      hint: Record the date and time you are ending your shift.
       type: note
       options: []
       required: false
@@ -38,7 +38,7 @@ inputSchema:
     - id: 5
       name: section_header_staff
       label: -- Staff Information --
-      hint: null
+      hint: Identify who is checking out and the supervisor on duty.
       type: note
       options: []
       required: false
@@ -66,7 +66,7 @@ inputSchema:
     - id: 9
       name: section_header_facility
       label: -- Facility Information --
-      hint: null
+      hint: Enter the facility where the cleaning shift took place.
       type: note
       options: []
       required: false
@@ -87,14 +87,14 @@ inputSchema:
     - id: 12
       name: section_header_completion
       label: -- Task Completion Summary --
-      hint: null
+      hint: Report whether all assigned tasks were completed.
       type: note
       options: []
       required: false
     - id: 13
       name: all_assigned_tasks_complete
       label: All Assigned Tasks Completed?
-      hint: null
+      hint: Select the option that best reflects how much of your assigned work was finished.
       type: select_one
       options:
       - Yes, All Complete
@@ -119,7 +119,7 @@ inputSchema:
     - id: 16
       name: section_header_equipment
       label: -- Equipment and Supplies --
-      hint: null
+      hint: Report the condition of equipment and supplies used during the shift.
       type: note
       options: []
       required: false
@@ -142,15 +142,15 @@ inputSchema:
       required: false
     - id: 19
       name: supplies_low
-      label: Supplies Running Low?
-      hint: What needs restocking?
+      label: Supplies Needing Restock
+      hint: List any supplies that need to be restocked before the next shift.
       type: text
       options: []
       required: false
     - id: 20
       name: equipment_returned
       label: All Equipment Returned and Stored
-      hint: null
+      hint: Confirm all equipment was returned to storage before you leave.
       type: select_one
       options:
       - Yes, All Returned
@@ -167,7 +167,7 @@ inputSchema:
     - id: 22
       name: section_header_facility_status
       label: -- Facility Status --
-      hint: null
+      hint: Record the final state of the facility at the end of your shift.
       type: note
       options: []
       required: false
@@ -186,52 +186,52 @@ inputSchema:
     - id: 24
       name: all_doors_locked
       label: All Doors Locked and Secured
-      hint: null
+      hint: Select "Yes" only after confirming every door is locked and secured.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 25
       name: lights_off
       label: All Lights Turned Off
-      hint: null
+      hint: Select "Yes" only after confirming all lights are off.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 26
       name: hvac_status
       label: HVAC/Climate Control Off
-      hint: null
+      hint: Select "Yes" if climate control is turned off, "No" if left on, or "Not Applicable" if there is none.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Applicable
       required: false
     - id: 27
       name: security_system
       label: Security System Activated
-      hint: null
+      hint: Select "Yes" if the security system is activated, "No" if not, or "Not Applicable" if there is no system.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Applicable
       required: false
     - id: 28
       name: section_header_incidents
       label: -- Incidents and Observations --
-      hint: null
+      hint: Report any incidents, safety issues, or damage observed during the shift.
       type: note
       options: []
       required: false
     - id: 29
       name: incidents_reported
       label: Any Incidents or Safety Issues?
-      hint: null
+      hint: Select the option that best describes what happened during the shift.
       type: select_one
       options:
       - No Incidents
@@ -255,7 +255,7 @@ inputSchema:
     - id: 32
       name: section_header_handoff
       label: -- Next Shift Handoff --
-      hint: null
+      hint: Leave important information for the next cleaning shift.
       type: note
       options: []
       required: false
@@ -269,14 +269,14 @@ inputSchema:
     - id: 34
       name: section_header_supervisor
       label: -- Supervisor Sign-Off --
-      hint: null
+      hint: This section is completed by the supervisor reviewing the checkout.
       type: note
       options: []
       required: false
     - id: 35
       name: supervisor_approval
       label: Supervisor Approval of Checkout
-      hint: null
+      hint: Select the review outcome for this checkout.
       type: select_one
       options:
       - Approved

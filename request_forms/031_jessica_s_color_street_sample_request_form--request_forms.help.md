@@ -1,44 +1,33 @@
-# jessicas_color_street_sample_request_form - Help Guide
+# Jessica's Color Street Sample Request Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information for color-related requests, including details about the color request, contact information, and other relevant notes.
+
+This form lets customers and friends request a free Color Street nail strip sample directly from Jessica, an independent Color Street consultant. Jessica uses the responses to see who wants a sample, which shades or finishes they are curious about, and where to mail the sample pack. The contact details you provide help Jessica follow up personally with samples and recommendations.
 
 ## How To Complete This Form
 
-1. Fill out the form with the required fields (marked as "required" in the form):
-	*   **Sample Request Form**: Enter the title of the sample request.
-	*   **Color Street**: Enter the name of the color-related product or service being requested.
-	*   **Color Request Date**: Enter the date of the color request.
-	*   **Color Request Time**: Enter the time of the color request.
-	*   **Contact Phone**: Enter the contact person's phone number.
-	*   **Contact Email**: Enter the contact person's email address.
-	*   **Contact Name**: Enter the contact person's name.
-	*   **Contact Address**: Enter the contact person's address.
-	*   **Color Studio**: Enter the name of the color studio.
-2. Fill out the optional fields as needed:
-	*   **Color Street Location**: Enter the location associated with the color-related product or service.
-	*   **Color Request Note**: Enter any additional comments or notes related to the color request.
-	*   **Color Street Location Note**: Enter any additional comments or notes related to the color-related product or service location.
-	*   **Color Request Note 2**, **Color Request Note 3**, **Color Request Note 4**:
+1. Enter your **Full Name** so Jessica knows who the request is for.
+2. Provide a working **Email Address** so Jessica can confirm the request and share sample updates.
+3. Add a **Phone Number** (optional) if you are happy to be reached by text or phone.
+4. Give the **Mailing Address** where the sample pack should be shipped.
+5. Choose the **Sample Preference** that best matches what you would like to try.
+6. Optional: note a **Shade or Style Preference** such as matte, glitter, or your favorite color family.
+7. Add any **Additional Notes** such as a special occasion or questions you have.
 
 ## Field-by-Field Explanation
 
-*   *   **Sample Request Form** (`sample_request_form`, text, required): This field is the main title of the form and should be filled out as it is.
-*   *   **Color Street** (`color_street`, text, required): Enter the color-related product or service being requested.
-*   *   **Color Street Location** (`color_street_location`, text, optional): If applicable, enter the location associated with the color-related product or service.
-*   *   **Color Request Date** (`color_request_date`, date, required): Date of the color request.
-*   *   **Color Request Time** (`color_request_time`, time, required): Time of the color request.
-*   *   **Color Request Note** (`color_request_note`, text, optional): Additional comments or notes related to the color request.
-*   *   **Color Request Note 2** (`color_request_note_2`, text, optional): Additional comments or notes related to the color request.
-*   *   **Color Request Note 3** (`color_request_note_3`, text, optional): Additional comments or notes related to the color request.
-*   *   **Color Request Note 4** (`color_request_note_4`, text, optional): Additional comments or notes related to the color request.
-*   *   **Color Request Note 5** (`color_request_note_5`, text, optional): Not present in the form, this field seems to have been an error in the original YAML and is removed.
-*   *   **Contact Phone** (`contact_phone`, text, required): Phone number of the contact person.
-*   *   **Contact Email** (`contact_email`, email, required): Email address of the contact person.
-*   *   **Contact Name** (`contact_name`, text, required): Name of the contact person.
-*   *   **Contact Address** (`contact_address`, text, required): Address of the contact person.
-*   *   **Color Studio** (`color_studio`, text, required): Enter the name of the color studio.
-*   *   **Color Street Location Note** (`color_street_location_note`, text, optional): Additional comments or notes related to the color-related product or service location.
-*   *   **Note: This field should not be filled out**  (Note: This field was an error in the original YAML and is removed, it should not have been included in the form)
+- **Full Name** (`full_name`, text, required): Your name so the request is attributed to you.
+- **Email Address** (`email`, email, required): Used to confirm the request and send updates about your sample.
+- **Phone Number** (`phone`, text, optional): A number Jessica may use to follow up about delivery or recommendations.
+- **Mailing Address** (`shipping_address`, text, required): The address where your sample pack will be shipped.
+- **Sample Preference** (`sample_preference`, select, required): Pick the type of nail strips you would most like to try.
+- **Shade or Style Preference** (`preferred_shade`, text, optional): Describe the colors or finishes you prefer, such as reds, neutrals, or glitter.
+- **Additional Notes** (`additional_notes`, text, optional): Anything else Jessica should know about your request.
 
-## Tips
-Please fill out the form accurately and thoroughly, especially with the required fields. If you're unsure about any field, refer back to this guide for clarification.
+## Before Publishing
+
+- This form collects personal contact details (name, email, phone, and mailing address), so publish a short privacy note explaining how that data is stored and used.
+- Confirm that submissions land somewhere Jessica actually checks and replies to.
+- Treat this as a request Jessica confirms by email, not a guaranteed sample or delivery time.
+- If responses are ever shared publicly, remove contact details first.
+- Verify with your Color Street consultant agreement that collecting and mailing samples this way is allowed, and avoid making product or health claims the brand does not support.

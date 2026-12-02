@@ -1,230 +1,133 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: video_game_quiz
+    title: Video Game Catalog Entry Form
     pages:
     - id: 1
-      name: game_genre
-      label: Game Genre
-      hint: null
-      type: select_one
-      options:
-      - action
-      - adventure
-      - role-playing
-      - sports
-      - strategy
-      - simulation
-      required: false
-    - id: 2
       name: game_title
       label: Game Title
-      hint: null
+      hint: Enter the full title of the game as it appears on the box or store page.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: release_date
       label: Release Date
-      hint: null
+      hint: Enter the date the game was released in your region, if you know it.
       type: date
       options: []
       required: false
+    - id: 3
+      name: genre
+      label: Genre
+      hint: Select the genre that best describes the game.
+      type: select_one
+      options:
+      - Action
+      - Adventure
+      - Role-Playing
+      - Sports
+      - Strategy
+      - Simulation
+      - Puzzle
+      - Other
+      required: true
     - id: 4
       name: developer
       label: Developer
-      hint: null
+      hint: Enter the studio that developed the game.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: publisher
+      label: Publisher
+      hint: Enter the company that published the game, if known.
       type: text
       options: []
       required: false
-    - id: 5
-      name: game_type
-      label: Game Type
-      hint: null
-      type: select_multiple
-      options:
-      - 2D
-      - 3D
-      - puzzle
-      required: false
     - id: 6
-      name: player_type
-      label: Player Type
-      hint: null
-      type: select_one
-      options:
-      - solo
-      - multi-player
-      - online
-      - offline
-      required: false
-    - id: 7
-      name: player_level
-      label: Player Level
-      hint: null
-      type: select_multiple
-      options:
-      - easy
-      - medium
-      - hard
-      required: false
-    - id: 8
-      name: game_language
-      label: Game Language
-      hint: null
-      type: select_one
-      options:
-      - English
-      - Japanese
-      - French
-      - Spanish
-      - German
-      required: false
-    - id: 9
-      name: game_platform
-      label: Game Platform
-      hint: null
+      name: platform
+      label: Platform
+      hint: Select every platform the game is available on. Choose all that apply.
       type: select_multiple
       options:
       - PC
-      - Console
+      - PlayStation
+      - Xbox
+      - Nintendo Switch
       - Mobile
       - Handheld
+      - Other
+      required: true
+    - id: 7
+      name: player_mode
+      label: Player Mode
+      hint: Select how the game can be played. Choose all that apply.
+      type: select_multiple
+      options:
+      - Single-player
+      - Multi-player
+      - Online multiplayer
+      - Local co-op
+      required: true
+    - id: 8
+      name: difficulty_level
+      label: Difficulty Level
+      hint: Select the game's typical difficulty, if you have played or reviewed it.
+      type: select_one
+      options:
+      - Easy
+      - Medium
+      - Hard
+      required: false
+    - id: 9
+      name: game_language
+      label: Game Language
+      hint: Select the language the game is available in or best known for.
+      type: select_one
+      options:
+      - English
+      - Spanish
+      - French
+      - German
+      - Japanese
+      - Chinese
       required: false
     - id: 10
-      name: game_publisher
-      label: Game Publisher
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: game_genre_sub
-      label: Game Genre Subcategory
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: game_rating
-      label: Game Rating
-      hint: null
+      name: age_rating_system
+      label: Age Rating System
+      hint: Select the rating system used for the game's age rating, if applicable.
       type: select_one
       options:
       - ESRB
       - PEGI
       - USK
-      required: false
-    - id: 13
-      name: game_age_group
-      label: Game Age Group
-      hint: null
-      type: select_multiple
-      options:
-      - 0-3
-      - 4-6
-      - 7-10
-      - 11-13
-      required: false
-    - id: 14
-      name: game_category
-      label: Game Category
-      hint: null
-      type: select_multiple
-      options:
-      - Adventure
-      - Strategy
-      - Puzzle
-      - Role-Playing
-      - Action
-      - Sports
-      required: false
-    - id: 15
-      name: player_gender
-      label: Player Gender
-      hint: null
-      type: select_one
-      options:
-      - Male
-      - Female
+      - CERO
       - Other
       required: false
-    - id: 16
-      name: game_rating_ages
-      label: Game Rating Ages
-      hint: null
-      type: select_one
-      options:
-      - E - 6
-      - E10+ - 10
-      - E11 - 11
-      - E13 - 13
-      - E - 16
-      - M - 17
-      required: false
-    - id: 17
-      name: player_age
-      label: Player Age
-      hint: null
+    - id: 11
+      name: price_usd
+      label: Price (USD)
+      hint: Enter the typical retail price in US dollars, if known.
       type: number
       options: []
       required: false
-    - id: 18
-      name: game_price
-      label: Game Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: game_price_range
-      label: Game Price Range
-      hint: null
-      type: select_multiple
-      options:
-      - 10 - 50
-      - 50 - 100
-      - 100-500
-      required: false
-    - id: 20
-      name: game_price_min
-      label: Game Price Min
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: game_price_max
-      label: Game Price Max
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: game_rating
-      label: Game Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: game_language_id
-      label: Game Language ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: game_platform_id
-      label: Game Platform ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: game_publisher_id
-      label: Game Publisher ID
-      hint: null
+    - id: 12
+      name: notes
+      label: Catalog Notes
+      hint: Add any other details worth recording, such as special editions or regional differences.
       type: text
       options: []
       required: false

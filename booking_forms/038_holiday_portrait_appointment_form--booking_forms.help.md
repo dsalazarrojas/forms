@@ -1,27 +1,39 @@
 # Holiday Portrait Appointment Form - Help Guide
-
 ## Purpose
-This form is designed to help you schedule a holiday portrait appointment with our studio. By filling out this form, you will be able to select a date, time, and photo session type that suits your needs.
+This form books a holiday portrait session with a photography studio. It is filled out by a customer who wants to schedule a session. It collects the customer's contact details, the preferred date and time, the type of session (family, couple, individual, or group), the session duration, and any details the photographer needs to prepare.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Select a date for your holiday portrait appointment. You can choose one or multiple dates from the list provided.
-2. Choose a time for your appointment. Again, you can select one or multiple times from the list.
-3. Select the type of photo session you prefer: family, couple, individual, or group.
-4. Provide any additional details about your session in the "Holiday Portrait Session Details" text fields.
-5. Select the duration of your photo session: 30, 45, or 60 minutes.
+1. Enter your **Customer Name**, **Email Address**, and **Phone Number**.
+2. Choose a **Preferred Date** and **Preferred Time** for the session.
+3. Select the **Session Type** (family, couple, individual, or group) and the **Session Duration**.
+4. State the **Number of People** who will be in the portraits.
+5. Add any **Session Details** and choose a **Photo Package** if you have decided.
+6. Note any **Additional Requests**, then submit.
 
 ## Field-by-Field Explanation
-
-* **Holiday Portrait Appointment** (`holiday_portrait_appointment_form`): This is the main field for your holiday portrait appointment request. It's a text field where you can briefly describe your needs.
-* **Select Date** (`select_date`): This field allows you to choose one or multiple dates for your appointment. Select from the list of available dates.
-* **Select Time** (`select_time`): This field allows you to choose one or multiple times for your appointment. Select from the list of available times.
-* **Select Session Type** (`select_session_type`): This field lets you choose the type of photo session you prefer: family, couple, individual, or group.
-* **Holiday Portrait Session Details** (`holiday_portrait_session_details`): Provide any additional details about your photo session in this text field.
-* **Select Photo Package** (`select_photo_package`): This field allows you to choose the duration of your photo session: 30, 45, or 60 minutes.
+* **Customer Name** (`customer_name`, `text`, required): Your full name for the appointment.
+* **Email Address** (`customer_email`, `email`, required): Where the confirmation is sent.
+* **Phone Number** (`customer_phone`, `text`, optional): A number the studio can reach you at.
+* **Preferred Date** (`preferred_date`, `date`, required): The date you want for the session.
+* **Preferred Time** (`preferred_time`, `time`, required): The time of day that works best.
+* **Session Type** (`session_type`, `select_one`, required): Family, couple, individual, or group.
+* **Session Duration** (`session_duration`, `select_one`, required): How long the session runs.
+* **Number of People** (`number_of_people`, `number`, optional): How many people will be in the portraits.
+* **Session Details** (`session_details`, `text`, optional): Location, props, or outfit plans for the photographer.
+* **Photo Package** (`photo_package`, `select_one`, optional): The package you are interested in, if decided.
+* **Additional Requests** (`additional_requests`, `text`, optional): Any other requests for the session.
 
 ## Tips
-- Make sure to select a date and time that works for you and your family or group.
-- Be as specific as possible when providing details about your session in the "Holiday Portrait Session Details" field.
-- If you have any questions or concerns, don't hesitate to contact us at form@gic.mx.
+
+* Have your calendar ready so the preferred date and time reflect times you are actually available.
+* Choose the session duration that matches your plans - longer sessions allow more setups and outfit changes.
+* Add specific session details early so the photographer can prepare props, backdrops, or locations.
+
+## Before publishing
+
+* Decide whether submitting this form confirms a booking or only requests one - if it confirms, the studio must respond and hold the time slot.
+* Update the available session types, durations, and photo packages to match what the studio actually offers.
+* State your deposit, cancellation, and rescheduling policies clearly if a booked slot is held.
+* Collecting emails and phone numbers should follow the studio's privacy practices; limit who can view responses.

@@ -1,30 +1,33 @@
-# esports_arena_time_booking_form - Help Guide
+# Esports Arena Time Slot Booking Form
+
 ## Purpose
-This form is designed for event registration at the esports arena. Please use this form to book a time slot for your event participation.
+This form reserves a gaming station and time slot at the esports arena. Individual players, teams, and casual groups use it to tell us who is coming, when to expect them, and what kind of station they need. It collects your name and contact details, visit date, arrival time, station type, session length, and any special requests, so staff can have the right setup powered on and ready when you walk in.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in your name and any other general information you'd like to provide in the `user_input` field.
-2. Enter the date of your arrival in the `date_of_arrival` field. Please use the format `MM/DD/YY`.
-3. Specify your arrival time in the `arrival_time` field. 
-4. If you need a gaming station, select "Yes" or "No" in the `gaming_station` field.
-5. If you've selected "Yes" for gaming station, select the type of gaming station you'd like in the `gaming_station_type` field.
-6. Enter the duration of your visit in the `duration` field. Please note that this will be the length of your visit in minutes.
-7. If you have any additional information or preferences, please provide them in the `additional_info` field.
-8. Enter your email address in the `email` field to stay updated on event details and schedule changes.
-9. Add your phone number in the `phone` field to enable us to contact you in case of any last-minute changes.
-10. Confirm your event booking preferences by selecting "Yes" or "No" in the `confirm` field.
+1. Enter the full name of the person booking the slot.
+2. Pick the date of your visit.
+3. Enter the time you expect to arrive.
+4. Tell us whether you need one of our gaming stations. If you are bringing your own equipment or coming to spectate, choose No and skip step 5.
+5. If you need a station, choose its type: PC, console, or VR.
+6. Enter how long you want to book in minutes — for example, 60 for one hour or 120 for two hours.
+7. Optionally add anything we should know: game titles you plan to play, team size, accessibility needs, or other requests.
+8. Enter your email address so we can send your confirmation and notify you of schedule changes.
+9. Optionally add a phone number for fast contact on the day of your visit.
+10. Double-check your date, time, and station choice, then answer Yes to confirm.
 
 ## Field-by-Field Explanation
 
-* **user_input** (text, required/optional): Enter any general information you'd like to provide.
-* **date_of_arrival** (date, required/optional): Enter the date of your arrival in `MM/DD/YY` format.
-* **arrival_time** (time, required/optional): Enter your arrival time.
-* **gaming_station** (select_one, required/optional): Select "Yes" if you need a gaming station, "No" otherwise.
-* **gaming_station_type** (select_one, required/optional): If you selected "Yes" for gaming station, select the type of gaming station you'd like.
-* **duration** (number, required/optional): Enter the duration of your visit in minutes.
-* **additional_info** (note, required/optional): If you have any additional information or preferences, please provide them here.
-* **email** (email, required/optional): Enter your email address to stay updated on event details and schedule changes.
-* **phone** (text, required/optional): Add your phone number to enable us to contact you in case of any last-minute changes.
-* **confirm** (select_multiple, required/optional): Confirm your event booking preferences by selecting "Yes" or "No".
+* **Full Name** (text, required): Who this booking is for.
+* **Date of Visit** (date, required): The day you want to use the arena.
+* **Arrival Time** (time, required): When you expect to arrive; we hold your slot from this time.
+* **Do You Need a Gaming Station?** (select one, required): Yes if you want to reserve a station, No otherwise.
+* **Gaming Station Type** (select one, optional): PC, console, or VR — only needed if you answered Yes above.
+* **Session Duration (Minutes)** (number, required): Length of your booking in minutes.
+* **Anything Else We Should Know?** (text, optional): Game titles, team size, accessibility needs, or special requests.
+* **Email Address** (email, required): Where your confirmation and schedule updates are sent.
+* **Phone Number** (text, optional): For quick contact on the day of your visit.
+* **Have You Double-Checked Your Booking Details?** (select one, required): Select Yes once everything looks right.
+
+## Before Publishing
+Before making this form live, the arena operator should set or communicate the bookable session lengths and any minimum or maximum duration the venue enforces, since the duration field accepts any number. Decide how confirmations will be sent from the email address collected here, and state whether walk-ins can claim unreserved stations after the requested arrival time has passed. Add your cancellation and rescheduling policy to this page so customers know what happens if their plans change. If VR stations require an age minimum, waiver, or supervision rule at your venue, describe that requirement here as well.

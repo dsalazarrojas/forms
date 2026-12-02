@@ -1,91 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: cross_functional_collaboration_request_form
+    title: Cross-Functional Collaboration Request Form
     pages:
     - id: 1
-      name: project_details
-      label: project_details
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name as the person submitting this request
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: team_members
-      label: team_members
-      hint: null
+      name: requester_email
+      label: Work Email
+      hint: Enter your work email so collaborators can reach you
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: project_title
+      label: Project Title
+      hint: Enter a short, descriptive title for the collaboration
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: project_description
+      label: Project Description and Goals
+      hint: Describe what the project aims to achieve and why cross-team support is needed
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: departments_needed
+      label: Departments or Teams Needed
+      hint: Select all departments or teams you need support from
       type: select_multiple
       options:
-      - team member1
-      - team member2
-      - team member3
-      required: false
-    - id: 3
-      name: project_status
-      label: project_status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: project_start_date
-      label: project_start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: project_end_date
-      label: project_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Marketing
+      - Sales
+      - Engineering / Product
+      - Design
+      - Operations
+      - Finance
+      - Human Resources
+      - Customer Support
+      - Other
+      required: true
     - id: 6
-      name: project_start_time
-      label: project_start_time
-      hint: null
-      type: time
-      options: []
+      name: collaboration_type
+      label: Type of Support Requested
+      hint: Select the kind of help you need from the other teams
+      type: select_multiple
+      options:
+      - Consultation or Review
+      - Shared Resources or Staff Time
+      - Joint Planning Session
+      - Ongoing Partnership for Delivery
+      - Other
       required: false
     - id: 7
-      name: project_end_time
-      label: project_end_time
-      hint: null
-      type: time
+      name: desired_start_date
+      label: Desired Start Date
+      hint: Select when you would like collaboration to begin
+      type: date
       options: []
       required: false
     - id: 8
-      name: department_involved
-      label: department_involved
-      hint: null
-      type: select_multiple
-      options:
-      - department1
-      - department2
-      - department3
-      required: false
-    - id: 9
-      name: project_description
-      label: project_description
-      hint: null
-      type: text
+      name: target_completion_date
+      label: Target Completion Date
+      hint: Select the target date for completing this effort
+      type: date
       options: []
       required: false
-    - id: 10
-      name: project_budget
-      label: project_budget
-      hint: null
+    - id: 9
+      name: estimated_budget
+      label: Estimated Budget
+      hint: Enter the estimated budget for this collaboration, if known
       type: number
       options: []
       required: false
-    - id: 11
-      name: project_goal
-      label: project_goal
-      hint: null
+    - id: 10
+      name: success_criteria
+      label: Success Criteria
+      hint: Describe how you will know this collaboration has succeeded
       type: text
       options: []
       required: false

@@ -1,59 +1,42 @@
-<thinking>
-The form `mentee_intake_form` is designed to capture information about students who will be participating in a mentee program. This form serves as a template for gathering essential details about the students, including their interests, academic background, and contact information. It also includes fields for signatures from staff, mentors, and parents to confirm their understanding of the program's terms and conditions.
+# Mentee Intake Form - Help Guide
 
-The form is divided into several sections, each focusing on a specific aspect of the student's information. The fields within each section provide a range of options for the student to choose from, including select_multiple, select_one, and text fields. The form also includes fields for additional information and signatures from staff, mentors, and parents to ensure that all parties are aware of the student's details.
+## Purpose
+The Mentee Intake Form is used by program coordinators to enroll students into a mentoring program and match them with a suitable mentor. Students (or a parent or guardian on their behalf) complete this form so the coordinators understand the student's interests, academic background, goals, and support needs. The form collects the student's and parent or guardian's contact details, academic interests, goals, time commitment, and consent to participate.
 
-To complete this form, the student should:
+## How To Complete This Form
+To complete this form, follow these steps:
 
-1.  Provide their student information (ID, name, etc.)
-2.  Indicate their academic interests
-3.  Share their academic background
-4.  Choose their preferred academic programs
-5.  Specify their support preferences
-6.  Add any additional student information
-7.  Enter their contact information
-8.  Provide emergency contact information
-9.  Sign the student signature section to confirm their understanding of the program
-10. Sign the parent signature section to confirm their understanding of the program
-11. Sign the staff signature section to confirm their understanding of the program
+1. Enter the student's name, email, phone, and date of birth.
+2. Select the academic interests that apply and describe the student's academic background.
+3. Explain what the student hopes to achieve and how many hours per week they can commit.
+4. Add parent or guardian contact details if the student is under 18.
+5. Add an emergency contact and any mentor preferences.
+6. Type the student's full name as consent and enter today's date.
+7. Review your answers and submit the form.
 
-Here is a detailed explanation of each field:
+## Field-by-Field Explanation
 
-*   **Student Information** (`student_info`):
-    +   Enter your student ID number and name in this field.
-*   **Student Interests** (`academic_interests`):
-    +   Select all the academic interests that apply to you.
-*   **Academic Background** (`academic_background`):
-    +   Describe your academic background, including your academic goals, academic achievements, and any relevant experience.
-*   **Academic Programs** (`academic_programs`):
-    +   Choose the academic programs that you are interested in or currently enrolled in.
-*   **Support Preferences** (`support_preferences`):
-    +   Specify your preferences for support, such as language, communication, and accommodation needs.
-*   **Additional Student Information** (`student_info`):
-    +   Add any additional information that is not covered in the previous fields.
-*   **Parent Information** (`parent_info`):
-    +   Provide the contact information of a parent or guardian.
-*   **Contact Information** (`contact_info`):
-    +   Enter your contact information, including your phone number and email.
-*   **Emergency Contact** (`emergency_contact`):
-    +   Provide the contact information of an emergency contact person.
-*   **Student Signature** (`student_signature`):
-    +   Sign to confirm that you have read and understood the program terms and conditions.
-*   **Parent Signature** (`parent_signature`):
-    +   Sign to confirm that you have read and understood the program terms and conditions.
-*   **Staff Signature** (`staff_signature`):
-    +   Sign to confirm that you have read and understood the program terms and conditions.
-*   **Mentor Information** (`mentor_info`):
-    +   Enter the contact information of the mentor.
-*   **Mentor Signature** (`mentor_signature`):
-    +   Sign to confirm that you have read and understood the program terms and conditions.
-*   **Program Information** (`program_info`):
-    +   Enter any additional information about the program.
-*   **Submit** (`submit`):
-    +   Click to submit the completed form.
-*   **Cancel** (`cancel`):
-    +   Click to cancel the form and start again.
-*   **Save Draft** (`save_draft`):
-    +   Click to save a draft of the completed form.
+* **Student Name** (`1`, `text`, required): Enter the full name of the student joining the program.
+* **Student Email** (`2`, `email`, required): Enter the student's email address.
+* **Student Phone** (`3`, `text`, optional): Enter a phone number where the student can be reached.
+* **Date of Birth** (`4`, `date`, optional): Enter the student's date of birth.
+* **Academic Interests** (`5`, `select_multiple`, required): Select the subjects or areas the student is most interested in.
+* **Academic Background** (`6`, `text`, required): Describe the student's current school, year, and any relevant achievements.
+* **Academic Goals** (`7`, `text`, required): Describe what the student hopes to achieve through this program.
+* **Support Preferences** (`8`, `text`, optional): Note any communication, language, or accommodation needs.
+* **Weekly Time Commitment** (`9`, `select_one`, required): Choose how many hours per week the student can commit to mentoring.
+* **Parent or Guardian Name** (`10`, `text`, optional): Enter the full name of the parent or guardian.
+* **Parent or Guardian Email** (`11`, `email`, optional): Enter the parent or guardian's email address.
+* **Parent or Guardian Phone** (`12`, `text`, optional): Enter the parent or guardian's phone number.
+* **Emergency Contact Name** (`13`, `text`, optional): Enter the name of the person to contact in an emergency.
+* **Emergency Contact Phone** (`14`, `text`, optional): Enter the phone number of the emergency contact.
+* **Mentor Preferences** (`15`, `text`, optional): Note any preferences for a mentor, such as field of expertise.
+* **Additional Information** (`16`, `text`, optional): Add anything else the program coordinators should know.
+* **Student Consent** (`17`, `text`, required): Type the student's full name to confirm they agree to participate and follow the program rules.
+* **Consent Date** (`18`, `date`, required): Enter today's date to confirm when consent was given.
 
-This help guide is intended to be used by students who will be participating in the mentee program. It provides a clear and detailed explanation of each field within the form, ensuring that students can complete the form accurately and with confidence.
+## Before publishing
+
+- Confirm the consent language matches your program's participation and behavior policies, and adjust the Student Consent label to point to the correct document.
+- Decide whether Parent or Guardian fields are required. Many programs require them for students under 18, so review the age rules for your cohort.
+- This form records enrollment and consent but does not guarantee a mentor match. Set expectations that placement depends on mentor availability and matching.

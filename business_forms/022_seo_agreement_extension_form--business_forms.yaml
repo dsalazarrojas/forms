@@ -1,93 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: seo_agreement_extension_form
+    title: SEO Agreement Extension Form
     pages:
     - id: 1
-      name: client
-      label: client
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Enter the full name of the client or company on the agreement
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: client_email
+      label: Client Email
+      hint: Enter the email where extension correspondence should be sent
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: account_manager
+      label: Account Manager
+      hint: Enter the name of the account manager handling this agreement
       type: text
       options: []
       required: false
-    - id: 2
-      name: extension_type
-      label: extension_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: contract_term
-      label: contract_term
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 4
-      name: contract_start_date
-      label: contract_start_date
-      hint: null
+      name: original_agreement_date
+      label: Original Agreement Date
+      hint: Enter the date the current SEO agreement was signed
       type: date
       options: []
       required: false
     - id: 5
-      name: contract_end_date
-      label: contract_end_date
-      hint: null
+      name: extension_type
+      label: Extension Type
+      hint: Select the kind of extension being requested
+      type: select_one
+      options:
+      - Term extension only (same scope)
+      - Scope expansion (additional services or keywords)
+      - Scope reduction
+      - Renewal with revised rates
+      required: true
+    - id: 6
+      name: current_end_date
+      label: Current End Date
+      hint: Enter the end date of the existing agreement
       type: date
       options: []
-      required: false
-    - id: 6
-      name: reason_for_extension
-      label: reason_for_extension
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: client_approval
-      label: client_approval
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: requested_end_date
+      label: Requested New End Date
+      hint: Enter the proposed end date after extension
+      type: date
+      options: []
+      required: true
     - id: 8
-      name: reviewer_note
-      label: reviewer_note
-      hint: Additional information about the extension request
+      name: reason_for_extension
+      label: Reason for Extension
+      hint: Briefly explain why an extension is needed
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: reviewer_name
-      label: reviewer_name
-      hint: null
+      name: revised_scope_notes
+      label: Revised Scope or Deliverables
+      hint: Describe any changes to keywords, content, reporting, or service hours
       type: text
       options: []
       required: false
     - id: 10
-      name: reviewer_signature
-      label: reviewer_signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: client_approval
+      label: Client Approval
+      hint: Confirm whether the client approves the proposed extension terms
+      type: select_one
+      options:
+      - Client approves the extension as described
+      - Client requests changes before approving
+      - Client does not approve at this time
+      required: true
     - id: 11
-      name: client_name
-      label: client_name
-      hint: null
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Enter the name of the person reviewing this extension
       type: text
       options: []
       required: false
     - id: 12
-      name: client_signature
-      label: client_signature
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any context reviewers should know before finalizing the amendment
       type: text
       options: []
       required: false

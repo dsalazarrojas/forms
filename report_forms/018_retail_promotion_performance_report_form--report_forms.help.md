@@ -1,45 +1,41 @@
-# ประก Retail Promotion Performance Report Form - Help Guide
+# Retail Promotion Performance Report - Help Guide
+
+## Purpose
+
+This form records the results of a retail promotion after it has run, so marketing and merchandising teams can review what worked. A store manager, campaign owner, or merchandiser fills it in with the campaign's dates, budget, channels, and estimated performance. It collects the campaign setup details plus a sales growth estimate and a goal assessment for the post-campaign review.
+
 ## How To Complete This Form
 
 To complete this form, follow these steps:
 
-1. Fill out the form title.
-2. Enter the campaign start and end dates.
-3. Select the campaign name and type.
-4. Enter the product name and goals for the campaign.
-5. Identify the target audience for the campaign.
-6. Specify the location where the campaign was executed.
-7. Enter the campaign budget.
-8. Choose the media channels used for the campaign.
-9. Choose the product promotion channels used for the campaign.
-10. Enter any additional information about the campaign.
-11. Add any notes you would like to attach to the campaign.
+1.  Enter a short name for the report in the "Report Title" field.
+2.  Enter the name of the promotion in the "Campaign Name" field and select its "Campaign Type".
+3.  Enter the first and last day the promotion was live in the "Campaign Start Date" and "Campaign End Date" fields.
+4.  Enter where the promotion ran in the "Campaign Location" field, and optionally who it targeted in the "Target Audience" field.
+5.  Enter the total budget for the promotion in the "Campaign Budget" field.
+6.  Select the "Media Channels" where the promotion was advertised and the "Promotion Mechanics" used at the point of purchase.
+7.  Optionally record the "Promotion Message" customers saw, the estimated "Sales Growth (%)", and how the campaign performed against its goals in the "Goal Achievement" field.
+8.  Add any final context in the "Notes" field.
 
 ## Field-by-Field Explanation
 
-* **Form Title (`form_title`, text, required):** Enter a brief title for the campaign.
-* **Campaign Start (`campaign_start`, date, optional):** If applicable, enter the start date of the campaign.
-* **Campaign End (`campaign_end`, date, optional):** If applicable, enter the end date of the campaign.
-* **Campaign Name (`campaign_name`, text, optional):** Enter the name of the campaign, if applicable.
-* **Campaign Type (`campaign_type`, select one, optional):** Select the type of campaign being reported. Options include:
-	+ option 1
-	+ option 2
-	+ option 3
-	+ option 4
-* **Product Name Goals (`product_name_goals`, text, optional):** Enter the goals for the product being promoted.
-* **Target Audience (`target_audience`, text, optional):** Enter the target audience for the campaign.
-* **Campaign Location (`campaign_location`, text, optional):** Enter the location where the campaign was executed.
-* **Campaign Budget (`campaign_budget`, number, optional):** Enter the budget allocated for the campaign.
-* **Campaign Media Channels (`campaign_media_channels`, select multiple, optional):** Choose the media channels used for the campaign. Options include:
-	+ option 5
-	+ option 6
-	+ option 7
-	+ option 8
-* **Product Promotion Channels (`product_promotion_channels`, select multiple, optional):** Choose the product promotion channels used for the campaign. Options include:
-	+ option 9
-	+ option 10
-	+ option 11
-	+ option 12
-* **Promotion Message (`promotion_message`, note, optional):** Enter any additional information about the campaign.
-* **Additional Info (`additional_info`, text, required):** Enter any additional information about the campaign that may be relevant for analysis.
-* **Notes (`notes`, text, optional):** Add any notes you would like to attach to the campaign.
+* **Report Title** (Text): A short name for this report, such as the campaign name and period it covers.
+* **Campaign Name** (Text): The name of the retail promotion being reported.
+* **Campaign Type** (Select One): The kind of promotion — discount, bundle, loyalty reward, or clearance/seasonal.
+* **Campaign Start Date** (Date): First day the promotion was live.
+* **Campaign End Date** (Date): Last day the promotion was live.
+* **Campaign Location** (Text): The store, region, or online storefront where the promotion ran.
+* **Target Audience** (Text): Optional — the customer segment or membership tier the promotion targeted.
+* **Campaign Budget** (Number): The total budget allocated to the promotion, in local currency.
+* **Media Channels** (Select Multiple): Optional — where the promotion was advertised (social media, email, print, in-store signage, TV or radio, paid search).
+* **Promotion Mechanics** (Select Multiple): Optional — how the offer was applied at the point of purchase (price reduction, buy-one-get-one, free sample or trial, point-of-purchase display).
+* **Promotion Message** (Text): Optional — the headline offer or call to action shown to customers.
+* **Sales Growth (%)** (Number): Optional — estimated percent change in sales during the campaign versus a similar period before it.
+* **Goal Achievement** (Select One): Optional — how the campaign performed against its stated goals.
+* **Notes** (Text): Optional — anything else worth capturing for the post-campaign review.
+
+## Before Publishing
+
+* Sales growth and budget figures are estimates entered by the reporter. Label the report as internally compiled data and do not present it as audited or final sales results.
+* If the report will be shared externally or with finance, add the source of the sales figures (for example, the POS or reporting system) or verify the numbers against it before publishing.
+* Keep store or region performance internal unless the data is aggregated, and remove any personally identifying customer details.

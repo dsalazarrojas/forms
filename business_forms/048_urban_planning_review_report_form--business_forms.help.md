@@ -1,34 +1,27 @@
-# urban_planning_review_report_form - Help Guide
+# Urban Planning Review Report Form - Help Guide
+
 ## Purpose
-The urban planning review report form is used to document and track reviews of urban planning projects. It is designed to collect information about project details, project location, project status, contact information, and review comments.
+This form documents a single urban planning review — the project under review, its status, and the reviewer's findings — so planning staff, applicants, and decision-makers share a written record. It is used by planners or appointed reviewers after a plan submission, site visit, or public meeting. It collects project identity, contact, and both a summary and detailed comments.
 
 ## How To Complete This Form
-1. Click on the project details page.
-2. Enter project details in the text field.
-3. Click on the project_location field and enter the project's location.
-4. Select the project_type by clicking on the dropdown menu.
-5. Select the project_status by clicking on the dropdown menu.
-6. Enter contact_details in the text field.
-7. Enter contact_email in the email format (e.g., john.doe@example.com).
-8. Enter contact_phone in the text field.
-9. Enter a description of the project in the project_description field.
-10. Add any additional notes about the project in the project_notes field.
-11. Enter your review comments in the review_comments field.
-12. Enter the date of the review in the review_date field.
-13. Enter the time of the review in the time field (HH:MM format).
-14. Enter the review_location in the text field.
+1. Enter the project title, location, type, and current status, plus the applicant name and your contact email.
+2. Write a brief project description and a concise review summary covering compliance, impacts, and conditions.
+3. Add detailed comments referencing specific plan sheets or code sections, then record the review date, time, and location.
 
 ## Field-by-Field Explanation
-* **Project Details** (`project_details`, text, required: false): Enter a brief description of the project.
-* **Project Location** (`project_location`, text, required: false): Enter the location of the project.
-* **Project Type** (`project_type`, select_one, required: false): Select whether the project is a new project or not.
-* **Project Status** (`project_status`, select_one, required: false): Select the status of the project (Active or Inactive).
-* **Contact Details** (`contact_details`, text, required: false): Enter contact person's name and/or department.
-* **Contact Email** (`contact_email`, email, required: false): Enter the contact email address in the format (e.g., john.doe@example.com).
-* **Contact Phone** (`contact_phone`, text, required: false): Enter the contact person's phone number.
-* **Project Description** (`project_description`, text, required: false): Enter a description of the project.
-* **Project Notes** (`project_notes`, note, required: false): Add any additional notes about the project.
-* **Review Comments** (`review_comments`, text, required: false): Enter your review comments about the project.
-* **Review Date** (`review_date`, date, required: false): Enter the date of the review.
-* **Review Time** (`review_time`, time, required: false): Enter the time of the review (HH:MM format).
-* **Review Location** (`review_location`, text, required: false): Enter the location of the review.
+* **Project Title** (`project_title`, text, required): Official name as filed with the planning department.
+* **Project Location** (`project_location`, text, required): Street address or named planning area.
+* **Project Type** (`project_type`, select_one, required): Residential, Commercial/Mixed-Use, Transportation/Infrastructure, Parks/Public Space, or Zoning/Policy Amendment.
+* **Project Status** (`project_status`, select_one, required): Pre-Application through Requires Revision.
+* **Applicant or Developer Name** (`applicant_name`, text, optional): Submitting party.
+* **Contact Email** (`contact_email`, email, required): For follow-up on this review.
+* **Contact Phone** (`contact_phone`, text, optional): With area code, for urgent correspondence.
+* **Project Description** (`project_description`, text, optional): Scope and scale in a short paragraph.
+* **Review Summary** (`review_summary`, text, required): 2–4 sentences on key findings, compliance, and recommended conditions.
+* **Detailed Review Comments** (`review_comments`, text, optional): Longer section-by-section notes with plan-sheet or code references.
+* **Review Date** (`review_date`, date, required): Date the report was prepared.
+* **Review Time** (`review_time`, time, optional): Meeting or site-visit time if relevant.
+* **Review Location** (`review_location`, text, optional): City Hall, site, or virtual meeting platform.
+
+## Before Publishing
+This report reflects a staff or advisory review — it does not grant approval, permits, or entitlements, which require formal action by the planning authority under applicable codes. Ensure comments cite the correct ordinance sections and that any conditions noted align with adopted plans and public-notice requirements. Store applicant contact data securely and clarify on the published page how submitted reports are retained and who may rely on them.

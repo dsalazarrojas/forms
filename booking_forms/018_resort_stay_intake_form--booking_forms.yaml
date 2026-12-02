@@ -1,119 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: resort_stay_intake_form
+    title: Resort Stay Intake Form
     pages:
     - id: 1
-      name: guest_info
-      label: Guest Information
-      hint: null
+      name: guest_name
+      label: Primary Guest Name
+      hint: Full name as on your booking or ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: guest_email
+      label: Email
+      hint: Confirmation and pre-arrival details will be sent here.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: guest_phone
+      label: Phone
+      hint: Mobile for arrival coordination.
+      type: phone
+      options: []
+      required: true
+    - id: 4
       name: arrival_date
       label: Arrival Date
-      hint: null
+      hint: Your planned check-in date.
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 5
       name: departure_date
       label: Departure Date
-      hint: null
+      hint: Your planned check-out date.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: arrival_time
-      label: Arrival Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: room_type
-      label: Room Type
-      hint: null
-      type: select_multiple
-      options:
-      - Single
-      - Double
-      - Suite
-      required: false
+      required: true
     - id: 6
-      name: room_count
-      label: Room Count
-      hint: null
-      type: number
+      name: arrival_time
+      label: Estimated Arrival Time
+      hint: Approximate check-in time so we can prepare your room.
+      type: time
       options: []
       required: false
     - id: 7
       name: guest_count
-      label: Guest Count
-      hint: null
+      label: Number of Guests
+      hint: Total guests including yourself.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: room_type
+      label: Room Type Requested
+      hint: Choose the single best match. Final assignment depends on availability.
+      type: select_one
+      options:
+      - Single
+      - Double
+      - Suite
+      - Family Suite
+      - Villa
+      required: true
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: room_count
+      label: Number of Rooms
+      hint: How many rooms you are requesting.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
       name: special_requests
       label: Special Requests
-      hint: null
-      type: note
+      hint: Accessibility, bedding, celebration, or dietary needs.
+      type: text
       options: []
       required: false
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: assigned_staff
-      label: Assigned Staff
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - jess
-      - john
-      required: false
-    - id: 13
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: room_services
-      label: Room Services
-      hint: null
+      name: preferences
+      label: Services of Interest
+      hint: Select any services you would like information about. Leave blank if unsure.
       type: select_multiple
       options:
-      - Breakfast
-      - Wi-Fi
+      - Breakfast Included
+      - Spa
+      - Airport Transfer
       - Parking
+      - Guided Activities
+      - Other
       required: false
-    - id: 15
+    - id: 12
       name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Anything else to help us prepare for your stay.
       type: text
       options: []
       required: false

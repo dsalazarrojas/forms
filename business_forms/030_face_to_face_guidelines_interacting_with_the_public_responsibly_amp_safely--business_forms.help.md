@@ -1,59 +1,32 @@
-> # face_to_face_guidelines - Help Guide
+# Face-to-Face Public Interaction Guidelines Acknowledgment - Help Guide
+
 ## Purpose
-The face_to_face_guidelines form is used to collect information about employees' face-to-face interactions with supervisors. This form helps to track and document important details about employee attendance, job status, and performance.
+This form records that a staff member has reviewed the organization's guidelines for interacting with the public in person and understands the expectations for professional, safe, and respectful conduct. It is used by employees and volunteers whose roles involve direct contact with clients, visitors, or community members, and by supervisors who need a documented acknowledgment for training records. The form collects the employee's identity, when the guidelines were reviewed, which principles were covered, and a signed commitment to follow them.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the required fields marked with an asterisk (\*). The job status field is a select_one field with the options Active, Inactive, Vacation, Resigned, and Retired.
-2. Enter your first and last name in the First Name and Last Name fields, respectively.
-3. Provide your contact email address in the Contact Email field.
-4. Enter your job title in the Job Title field.
-5. If the employee's job status is Inactive, provide a reason for Inactive in the Reason for Inactive field.
-6. If the employee's job status is Resigned, provide a reason for Resigned in the Reason for Resigned field.
-7. If the employee's job status is Retired, provide a reason for Retired in the Reason for Retired field.
-8. Enter the date of your last vacation in the Date of Last Vacation field, if applicable.
-9. Enter the date of your last resignation in the Date of Last Resigned field, if applicable.
-10. Enter the date of your last inactive period in the Date of Last Inactive field, if applicable.
-11. Enter your supervisor's job title in the Supervisor Job Title field.
-12. Provide your supervisor's email address in the Supervisor Email field.
+Enter your name, role, and department as they appear in personnel records, then provide your work email and your supervisor's name and email so the acknowledgment can be routed correctly. Select the date you completed the review, check all key principles you have read and understood, and choose the agreement option that matches your situation — if you have questions, select the second option and explain them in the open text field. Type your full name as your electronic signature and add the date you are signing.
 
 ## Field-by-Field Explanation
 
-* **Job Status** (Job Status, select_one, \*: This field indicates the current status of the employee's job. Select one of the following options:
-	+ Active: The employee is currently working.
-	+ Inactive: The employee is not currently working.
-	+ Vacation: The employee is on vacation.
-	+ Resigned: The employee has resigned from their position.
-	+ Retired: The employee has retired.
-* **Reason for Inactive** (Reason for Inactive, text, ): This field is only required if the employee's job status is Inactive. Provide a brief explanation for why the employee's job status is Inactive.
-* **Reason for Resigned** (Reason for Resigned, text, ): This field is only required if the employee's job status is Resigned. Provide a brief explanation for why the employee resigned.
-* **Reason for Retired** (Reason for Retired, text, ): This field is only required if the employee's job status is Retired. Provide a brief explanation for why the employee retired.
-* **First Name** (First Name, text, ): Enter your first name.
-* **Last Name** (Last Name, text, ): Enter your last name.
-* **Contact Email** (Contact Email, email, ): Provide your contact email address.
-* **Job Title** (Job Title, text, ): Enter your job title.
-* **Supervisor First Name** (Supervisor First Name, text, ): Enter your supervisor's first name.
-* **Supervisor Last Name** (Supervisor Last Name, text, ): Enter your supervisor's last name.
-* **Date of Birth** (Date of Birth, date, ): Enter the date of your birth.
-* **Time of Birth** (Time of Birth, time, ): Enter the time of your birth.
-* **Start Date** (Start Date, date, ): Enter the date you started working.
-* **End Date** (End Date, date, ): Enter the date you ended your employment.
-* **Hours Worked** (Hours Worked, number, ): Enter the number of hours you've worked.
-* **Job Performance Rating** (Job Performance Rating, text, ): Enter a performance rating.
-* **Work Location** (Work Location, text, ): Enter the location where you work.
-* **Supervisor Job Title** (Supervisor Job Title, text, ): Enter your supervisor's job title.
-* **Supervisor Email** (Supervisor Email, email, ): Enter your supervisor's email address.
-* **Date of Last Vacation** (Date of Last Vacation, date, ): Enter the date of your last vacation.
-* **Date of Last Resigned** (Date of Last Resigned, date, ): Enter the date of your last resignation.
-* **Date of Last Inactive** (Date of Last Inactive, date, ): Enter the date of your last inactive period.
-* **Reason for Vacation** (Reason for Vacation, text, ): This field is only required if the employee is currently on vacation. Provide a brief explanation for why you are on vacation.
-* **Reason for Resigned** (Reason for Resigned, text, ): This field is only required if the employee has resigned. Provide a brief explanation for why you resigned.
-* **Reason for Retired** (Reason for Retired, text, ): This field is only required if the employee has retired. Provide a brief explanation for why you retired.
+* **Employee Name** (`employee_name`, text, required): Full legal name for the training record. Use the name on file with HR.
+* **Job Title** (`job_title`, text, required): Current role in which you will interact with the public.
+* **Department** (`department`, text, required): Team or program where public interaction occurs. This helps route the record to the right supervisor.
+* **Work Email** (`contact_email`, email, required): Your work email for confirmation and any follow-up training.
+* **Supervisor Name** (`supervisor_name`, text, required): Direct supervisor responsible for overseeing public-interaction work.
+* **Supervisor Email** (`supervisor_email`, email, required): Supervisor's work email so they receive a copy and can address questions.
+* **Date Guidelines Reviewed** (`date_reviewed`, date, required): Date you read the guidelines or completed the in-person or online training.
+* **Key Principles Acknowledged** (`key_principles_ack`, select_multiple, required): Check each principle you have reviewed — Respectful Communication, Safety and Situational Awareness, Boundaries and Conduct, Inclusion and Non-Discrimination, Confidentiality, and Reporting Concerns. Check all that were covered.
+* **Agreement to Follow Guidelines** (`agreement_to_follow`, select_one, required): Either confirm you have read, understood, and agree to follow the guidelines, or indicate you have questions that need to be addressed first.
+* **Questions or Concerns** (`questions_concerns`, text, optional): Space to describe questions, hypothetical situations, or accommodations needed. Use this field if you selected "I have questions" above.
+* **Electronic Signature** (`signature`, text, required): Type your full name. By typing your name you attest that the information is accurate and that you are submitting your own acknowledgment.
+* **Signature Date** (`signature_date`, date, required): Date you are signing. This should usually be the same day you submit the form.
 
-Note: The following fields are not used in this form:
-* date_of_birth
-* time_of_birth
-* hours_worked
-* job_performance_rating
-* work_location
+## Before Publishing
+
+This acknowledgment documents that training was received and understood — it is not itself a safety guarantee, a code-of-conduct certification, or a substitute for required workplace safety or harassment-prevention training. Before publishing, ensure the guideline document the form references actually exists, is current, and is accessible to everyone asked to sign; link to it directly from the form description if possible. Store signed acknowledgments as confidential personnel records with limited access, retain them according to your records policy, and clarify that a typed name is an internal attestation, not a legally binding signature where the law requires more. Do not imply that signing the form transfers liability or certifies an employee's readiness for unsupervised public contact — that determination remains with the supervisor and training staff. Include information on how employees can report concerns and where to get help in the field.
+
+## Tips
+
+* Review the full guidelines document before checking any principles — do not pre-check all boxes if you have only skimmed the summary.
+* If you interact with minors, vulnerable adults, or in high-risk settings, note that in Questions or Concerns so your supervisor can provide additional guidance.
+* Keep a copy of your signed acknowledgment for your own records and confirm your supervisor received it.

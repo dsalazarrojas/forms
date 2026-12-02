@@ -1,78 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: third_party_vendor_access_form
+    title: Third-Party Vendor Access Request Form
     pages:
     - id: 1
-      name: vendor_name
-      label: Vendor Name
-      hint: null
+      name: vendor_company_name
+      label: Vendor Company Name
+      hint: Legal name of the vendor organization requesting access.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vendor_address
-      label: Vendor Address
-      hint: null
+      name: vendor_business_address
+      label: Vendor Business Address
+      hint: Primary business address on file for the vendor.
       type: text
       options: []
       required: false
     - id: 3
-      name: vendor_phone_number
-      label: Vendor Phone Number
-      hint: null
+      name: vendor_primary_contact
+      label: Primary Contact Name
+      hint: Vendor employee who will be the main point of contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: vendor_email
-      label: Vendor Email
-      hint: null
+      name: vendor_contact_email
+      label: Primary Contact Email
+      hint: Work email of the primary contact. Access notifications will be sent here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: access_type
-      label: Access Type
-      hint: null
-      type: select_one
-      options:
-      - Read-Only
-      - Read-Write
-      - Full Access
+      name: vendor_contact_phone
+      label: Primary Contact Phone
+      hint: Business phone number for urgent access matters.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: access_expiration_date
-      label: Access Expiration Date (mm/dd/yyyy)
-      hint: null
+      name: access_type
+      label: Access Type Requested
+      hint: Choose the level of access needed for the contracted work.
+      type: select_one
+      options:
+      - Read-Only Access
+      - Read and Write Access
+      - Administrative / Full Access
+      required: true
+    - id: 7
+      name: systems_requested
+      label: Systems or Areas Requested
+      hint: List specific systems, buildings, or applications the vendor needs to access.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: business_justification
+      label: Business Justification
+      hint: Briefly explain why this access is needed and which contract or project it supports.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: access_start_date
+      label: Access Start Date
+      hint: Date the vendor should gain access.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: access_expiration_time
-      label: Access Expiration Time
-      hint: null
-      type: time
+      required: true
+    - id: 10
+      name: access_expiration_date
+      label: Access Expiration Date
+      hint: Date access should automatically expire. Choose the shortest period needed.
+      type: date
       options: []
-      required: false
-    - id: 8
-      name: vendor_representative_name
-      label: Vendor Representative Name
-      hint: null
+      required: true
+    - id: 11
+      name: security_acknowledgment
+      label: Security Requirements Acknowledgment
+      hint: Vendor confirms they will follow your security and confidentiality policies.
+      type: select_one
+      options:
+      - I acknowledge and will comply with all security and confidentiality requirements
+      - I have questions about security requirements
+      required: true
+    - id: 12
+      name: internal_sponsor_name
+      label: Internal Sponsor Name
+      hint: Employee who is sponsoring and will oversee this vendor access.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: vendor_representative_email
-      label: Vendor Representative Email
-      hint: null
+      required: true
+    - id: 13
+      name: internal_sponsor_email
+      label: Internal Sponsor Email
+      hint: Sponsor's work email for approval routing.
       type: email
       options: []
-      required: false
-    - id: 10
-      name: vendor_representative_phone
-      label: Vendor Representative Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

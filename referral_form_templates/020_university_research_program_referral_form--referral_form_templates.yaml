@@ -4,107 +4,93 @@ inputSchema:
     title: University Research Program Referral Form
     pages:
     - id: 1
-      name: university_research_program_referral_form
-      label: universityResearchProgramReferralForm
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: faculty_and_advisor_recommendations
-      label: FacultyAndAdvisorRecommendations
-      hint: null
+      name: referrer_name
+      label: Referrer Name
+      hint: Your full name.
       type: text
       options: []
       required: true
+    - id: 2
+      name: referrer_email
+      label: Referrer Email
+      hint: Your email, in case the research program team needs to follow up with you.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: lab_or_university
-      label: labOrUniversity
-      hint: null
+      name: referrer_role
+      label: Referrer Role
+      hint: Your relationship to the candidate (e.g., faculty, advisor, graduate student, program staff).
       type: text
       options: []
       required: true
     - id: 4
-      name: name_of_faculty_member
-      label: nameOfFacultyMember
-      hint: null
+      name: candidate_name
+      label: Candidate Name
+      hint: Full name of the person being referred to the research program.
       type: text
       options: []
       required: true
     - id: 5
-      name: department
-      label: department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: email
-      hint: null
+      name: candidate_email
+      label: Candidate Email
+      hint: The candidate's email address, where they can be contacted about the program.
       type: email
       options: []
       required: true
+    - id: 6
+      name: candidate_phone
+      label: Candidate Phone
+      hint: A phone number for the candidate, if available.
+      type: text
+      options: []
+      required: false
     - id: 7
-      name: phone
-      label: phone
-      hint: null
+      name: research_area_of_interest
+      label: Research Area of Interest
+      hint: The candidate's area of research interest (e.g., computational neuroscience, materials science).
       type: text
       options: []
       required: false
     - id: 8
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: research_project_title
+      label: Research Project Title
+      hint: The title of the project the candidate is being referred for, if one is set.
+      type: text
       options: []
       required: true
     - id: 9
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: lab_or_university
+      label: Lab or University
+      hint: The lab or university where the research project is based.
+      type: text
       options: []
       required: true
     - id: 10
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: department
+      label: Department
+      hint: The department that hosts the project, if applicable.
+      type: text
       options: []
       required: false
     - id: 11
-      name: research_candidate_information
-      label: researchCandidateInformation
-      hint: null
+      name: faculty_member_name
+      label: Faculty Member or Advisor
+      hint: The faculty member or advisor who should review this referral, if known.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: research_area_of_interest
-      label: researchAreaOfInterest
-      hint: null
-      type: text
+      name: recommendation_details
+      label: Recommendation Details
+      hint: What makes this candidate a good fit for the program (skills, experience, fit with the project).
+      type: textarea
       options: []
       required: false
     - id: 13
-      name: research_project_title
-      label: researchProjectTitle
-      hint: null
-      type: text
+      name: referral_notes
+      label: Additional Notes
+      hint: Anything else the research program team should know about this referral.
+      type: textarea
       options: []
-      required: true
-    - id: 14
-      name: lab_or_university
-      label: labOrUniversity
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: name_of_faculty_member
-      label: nameOfFacultyMember
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

@@ -1,196 +1,195 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: workplace_incident_records_release_form
+    title: Workplace Incident Records Release Form
     pages:
     - id: 1
-      name: incident_description
-      label: Incident Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: The date the incident occurred.
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: The time of day the incident occurred.
       type: time
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: incident_location
       label: Incident Location
-      hint: null
+      hint: Where in the workplace it happened, for example Loading Dock or Building 2, Floor 3.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: incident_nature
-      label: Incident Nature
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 6
-      name: incident_investigation
-      label: Incident Investigation
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 7
-      name: incident_report_date
-      label: Incident Report Date
-      hint: null
-      type: date
+      required: true
+    - id: 4
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened factually, in the order it occurred. Avoid speculation or blame.
+      type: text
       options: []
-      required: false
-    - id: 8
-      name: incident_resolution
-      label: Incident Resolution
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: incident_status
-      label: Incident Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
+      required: true
+    - id: 5
       name: incident_category
       label: Incident Category
-      hint: null
+      hint: The type of incident, best match.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: incident_priority
-      label: Incident Priority
-      hint: null
+      - Safety
+      - Injury
+      - Property Damage
+      - Security
+      - Harassment or Conduct
+      - Equipment Failure
+      - Other
+      required: true
+    - id: 6
+      name: incident_nature
+      label: Incident Nature
+      hint: How the incident is classified.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: incident_reporter
-      label: Incident Reporter
-      hint: null
+      - Accident
+      - Near Miss
+      - Unsafe Condition
+      - Unsafe Act
+      - Other
+      required: true
+    - id: 7
+      name: incident_severity
+      label: Incident Severity
+      hint: How severe the outcome or potential outcome was.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: true
+    - id: 8
+      name: injuries_involved
+      label: Were Any Injuries Involved?
+      hint: Yes if anyone was hurt, however minor.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: injuries_description
+      label: Describe the Injuries
+      hint: What the injury was and who was affected. Keep it factual and clinical.
       type: text
       options: []
       required: false
+    - id: 10
+      name: incident_reported_by
+      label: Reported By
+      hint: Name of the person filing this report.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: incident_reporter_role
+      label: Reporter Role or Title
+      hint: The reporter's position, for example Shift Lead or Safety Officer.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: incident_report_date
+      label: Report Date
+      hint: The date this report is being filed.
+      type: date
+      options: []
+      required: true
     - id: 13
       name: incident_supervisor
-      label: Incident Supervisor
-      hint: null
+      label: Supervisor Notified
+      hint: Name of the supervisor notified about the incident, if any.
       type: text
       options: []
       required: false
     - id: 14
-      name: incident_safety_officer
-      label: Incident Safety Officer
-      hint: null
-      type: text
-      options: []
+      name: investigation_status
+      label: Investigation Status
+      hint: For the safety team or HR use. Where the investigation stands.
+      type: select_one
+      options:
+      - Not Started
+      - In Progress
+      - Completed
       required: false
     - id: 15
-      name: incident_comments
-      label: Incident Comments
-      hint: null
+      name: investigation_findings
+      label: Investigation Findings
+      hint: For the safety team or HR use. What the investigation determined.
       type: text
       options: []
       required: false
     - id: 16
-      name: incident_additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
+      name: incident_resolution
+      label: Resolution
+      hint: For the safety team or HR use. Current outcome of the incident record.
+      type: select_one
+      options:
+      - Resolved
+      - Partially Resolved
+      - Open
+      - Not Applicable
       required: false
     - id: 17
-      name: incident_reviewed_by
-      label: Reviewed By
-      hint: null
+      name: corrective_actions
+      label: Corrective Actions
+      hint: For the safety team or HR use. Steps taken or planned to prevent a repeat.
       type: text
       options: []
       required: false
     - id: 18
-      name: incident_date_reviewed
-      label: Date Reviewed
-      hint: null
-      type: date
+      name: reviewed_by
+      label: Reviewed By
+      hint: For the safety team or HR use. Who reviewed this record.
+      type: text
       options: []
       required: false
     - id: 19
-      name: incident_verified_by
-      label: Verified By
-      hint: null
-      type: text
+      name: date_reviewed
+      label: Date Reviewed
+      hint: For the safety team or HR use. When the review took place.
+      type: date
       options: []
       required: false
     - id: 20
-      name: incident_verified_date
-      label: Date Verified
-      hint: null
-      type: date
+      name: released_by
+      label: Released By
+      hint: For the safety team or HR use. Authorized person releasing these records.
+      type: text
       options: []
       required: false
     - id: 21
-      name: incident_reported_by
-      label: Reported By
-      hint: null
-      type: text
+      name: release_date
+      label: Release Date
+      hint: For the safety team or HR use. When the records were released.
+      type: date
       options: []
       required: false
     - id: 22
-      name: incident_report_date
-      label: Report Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: incident_review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: incident_released_by
-      label: Released By
-      hint: null
+      name: comments
+      label: Comments
+      hint: Anything else relevant to this incident or record.
       type: text
-      options: []
-      required: false
-    - id: 25
-      name: incident_release_date
-      label: Release Date
-      hint: null
-      type: date
       options: []
       required: false

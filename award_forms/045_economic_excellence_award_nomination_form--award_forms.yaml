@@ -1,186 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: economic_excellence_award_nomination_form
+    title: Economic Excellence Award Nomination Form
     pages:
     - id: 1
-      name: category
+      name: award_category
       label: Award Category
-      hint: null
+      hint: Select the Economic Excellence award category for this nomination.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Business Growth and Innovation
+      - Community Economic Impact
+      - Sustainable Economic Development
+      - Emerging Enterprise
+      - Individual Economic Leadership
+      required: true
     - id: 2
-      name: nominator_name
-      label: nominator name
-      hint: null
-      type: text
+      name: award_year
+      label: Award Year
+      hint: Enter the four-digit award year.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: nominator_organization
-      label: nominator organization
-      hint: null
+      name: nominee_name
+      label: Nominee Name
+      hint: Enter the full name of the person or organization being nominated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: nominator_job_title
-      label: nominator job title
-      hint: null
+      name: nominee_organization
+      label: Nominee Organization
+      hint: Enter the nominee's company or organization name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: nominator_email
-      label: nominator email
-      hint: null
-      type: email
+      name: nominee_job_title
+      label: Nominee Job Title
+      hint: Enter the nominee's current job title or role.
+      type: text
       options: []
       required: false
     - id: 6
-      name: nominator_phone
-      label: nominator phone
-      hint: null
-      type: text
+      name: nominee_email
+      label: Nominee Email
+      hint: Enter the nominee's email address if you have permission to share it.
+      type: email
       options: []
       required: false
     - id: 7
-      name: nominator_address
-      label: nominator.reported_address
-      hint: null
+      name: nominee_phone
+      label: Nominee Phone
+      hint: Enter the nominee's phone number if you have permission to share it.
       type: text
       options: []
       required: false
     - id: 8
-      name: submitter_name
-      label: submittor name
-      hint: null
+      name: nominator_name
+      label: Your Name (Nominator)
+      hint: Enter your full name as the person submitting this nomination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: submitter_organization
-      label: submitter organization
-      hint: null
+      name: nominator_organization
+      label: Your Organization
+      hint: Enter your company or organization name.
       type: text
       options: []
       required: false
     - id: 10
-      name: submitter_job_title
-      label: submitter job title
-      hint: null
+      name: nominator_job_title
+      label: Your Job Title
+      hint: Enter your current job title or role.
       type: text
       options: []
       required: false
     - id: 11
-      name: submitter_email
-      label: submittor email
-      hint: null
+      name: nominator_email
+      label: Your Email
+      hint: Enter your email address so the committee can contact you about this nomination.
       type: email
       options: []
-      required: false
+      required: true
     - id: 12
-      name: submitter_phone
-      label: submittor phone
-      hint: null
+      name: nominator_phone
+      label: Your Phone
+      hint: Enter your phone number for follow-up questions.
       type: text
       options: []
       required: false
     - id: 13
-      name: submitter_address
-      label: submitter.reported_address
-      hint: null
+      name: achievement_summary
+      label: Summary of Achievement
+      hint: In a few sentences, describe the nominee's key economic achievement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: award_year
-      label: Award Year
-      hint: null
-      type: number
+      name: supporting_details
+      label: Supporting Details and Evidence
+      hint: Provide measurable results, examples, or impact that support this nomination.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: award_category
-      label: Award Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: supporting_materials_url
+      label: Link to Supporting Materials
+      hint: Paste a URL to any portfolio, report, or press coverage, if available.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: award_nominee_name
-      label: Nominee name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: award_nominee_organization
-      label: Nominee organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: award_nominee_job_title
-      label: Nominee job title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: award_nominee_email
-      label: nominee email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: award_nominee_phone
-      label: nominee phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: award_nominee_address
-      label: Nominee address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: supporting_materials
-      label: supporting materials
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: supporting_materials_url
-      label: supporting materials url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitter_notes
-      label: submittor notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitter_agreed
-      label: submitter agreed
-      hint: null
+      name: nominator_declaration
+      label: Nominator Declaration
+      hint: Confirm that the information provided is accurate to your knowledge and that you have permission to nominate this person or organization.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - I confirm the information is accurate and I have permission to submit this nomination
+      - I do not wish to submit at this time
+      required: true

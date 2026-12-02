@@ -1,121 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: public_transport_usage_change_report_form
+    title: Public Transport Usage Change Report
     pages:
     - id: 1
-      name: public_transport_usage_change_form
-      label: Public Transport Usage Change Report
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: category
-      label: category
-      hint: null
+      label: Travel Category
+      hint: Choose the category that best describes your travel setup.
       type: select_one
       options:
-      - public
-      - private
-      required: false
-    - id: 3
+      - Public transport
+      - Private transport
+      required: true
+    - id: 2
       name: transit_type
-      label: mode_of_travel
-      hint: null
+      label: Main Mode of Travel
+      hint: Select the mode of public transport you use most often.
       type: select_one
       options:
-      - bus
-      - train
-      - bike
-      required: false
-    - id: 4
+      - Bus
+      - Train
+      - Subway or metro
+      required: true
+    - id: 3
       name: travel_frequency
-      label: how_often_do_you_use_public_transport
-      hint: null
-      type: select_multiple
+      label: How Often Do You Use Public Transport?
+      hint: Choose how often you ride public transport on average.
+      type: select_one
       options:
-      - often
-      - occasionally
-      - rarely
-      required: false
+      - Daily
+      - Several times a week
+      - Occasionally
+      - Rarely
+      required: true
+    - id: 4
+      name: usage_change
+      label: How Has Your Usage Changed Recently?
+      hint: Describe whether you are using public transport more, less, or about the same as before.
+      type: select_one
+      options:
+      - Using it more
+      - About the same
+      - Using it less
+      required: true
     - id: 5
-      name: service_improvement
-      label: what_improvement
-      hint: null
-      type: text
-      options: []
+      name: reason_for_change
+      label: What Is the Main Reason for This Change?
+      hint: Select the main factor behind the change in your usage.
+      type: select_one
+      options:
+      - Job or school location change
+      - Cost of fares
+      - Service reliability
+      - Car ownership
+      - Remote work or study
+      - Other
       required: false
     - id: 6
-      name: comment
-      label: comments
-      hint: null
-      type: note
+      name: service_improvement
+      label: What Improvement Would You Most Like to See?
+      hint: Suggest the change that would most improve public transport for you.
+      type: text
       options: []
       required: false
     - id: 7
       name: rider_rating
-      label: rider_rating
-      hint: null
+      label: Overall Experience Rating
+      hint: Rate your overall public transport experience from 1 (poor) to 10 (excellent).
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Your email in case the transport team has follow-up questions.
       type: email
       options: []
       required: false
     - id: 9
       name: phone
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Your phone number in case the transport team needs to contact you.
       type: text
       options: []
       required: false
     - id: 10
-      name: rider_feedback
-      label: rider_feedback
-      hint: null
-      type: select_multiple
-      options:
-      - agree
-      - disagree
-      - neutral
-      required: false
-    - id: 11
       name: additional_comments
-      label: additional_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: public_transport_usage_change_form_comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: public_transport_usage_change_form_comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: public_transport_usage_change_form_feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: public_transport_usage_change_form_additional_comments
-      label: additional_comments
-      hint: null
-      type: text
+      label: Additional Comments
+      hint: Add any other comments about your public transport experience.
+      type: note
       options: []
       required: false

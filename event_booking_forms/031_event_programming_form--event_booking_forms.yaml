@@ -1,188 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: Event Programming Form
+    title: Event Programming Request Form
     pages:
     - id: 1
-      name: event_programming_form
-      label: event_programming_form_label
-      hint: null
+      name: organizer_name
+      label: Organizer Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: event_organizer
-      label: event_organizer
-      hint: null
+      name: organization
+      label: Organization Or Company
+      hint: Your organization, if this event is being planned on behalf of one.
       type: text
       options: []
       required: false
     - id: 3
-      name: attendee_name
-      label: attendee_name
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: The best email address to reach you about this event.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_details
-      label: contact_details
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: The best phone number to reach you, if needed.
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone_number
-      label: phone_number
-      hint: null
+      name: event_title
+      label: Event Title
+      hint: The official title of the event.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: event_description
+      label: Event Description
+      hint: Describe what the event is, what it will cover, and who it is for.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: event_date
-      label: event_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: event_time
-      label: event_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
       name: event_type
-      label: event_type
-      hint: null
+      label: Event Type
+      hint: Select the category that best fits the event.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Workshop
+      - Conference
+      - Seminar
+      - Training
+      - Networking
+      - Webinar
+      - Social Gathering
+      - Other
+      required: true
+    - id: 8
+      name: event_date
+      label: Proposed Event Date
+      hint: The date you would like the event to take place.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: start_time
+      label: Proposed Start Time
+      hint: The time you would like the event to begin.
+      type: time
+      options: []
+      required: true
     - id: 10
-      name: event_type_option
-      label: event_type_option
-      hint: null
-      type: text
+      name: end_time
+      label: Proposed End Time
+      hint: The time you expect the event to end, if known.
+      type: time
       options: []
       required: false
     - id: 11
-      name: event_organizer_option
-      label: event_organizer_option
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: venue
+      label: Venue Or Location
+      hint: Where the event will be held, if already confirmed.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: event_organizer_option
-      label: event_organizer_option
-      hint: null
+      name: expected_attendees
+      label: Expected Number Of Attendees
+      hint: How many people do you expect to attend?
+      type: number
+      options: []
+      required: true
+    - id: 13
+      name: target_audience
+      label: Target Audience
+      hint: Describe who the event is designed for.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: event_attendees
-      label: event_attendees
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false
     - id: 14
-      name: event_attendees_option
-      label: event_attendees_option
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: event_details
-      label: event_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: event_details_option
-      label: event_details_option
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: event_comments
-      label: event_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: event_comments_option
-      label: event_comments_option
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: form_submissions
-      label: form_submissions
-      hint: null
+      name: equipment_needs
+      label: Equipment And Setup Needs
+      hint: Select all equipment or setup the event will require.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Projector And Screen
+      - Sound System
+      - Microphones
+      - Wi-Fi
+      - Tables And Chairs
+      - Catering
+      - None
       required: false
-    - id: 20
-      name: form_submissions_option
-      label: form_submissions_option
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: form_submissions_date
-      label: form_submissions_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: form_submissions_time
-      label: form_submissions_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: form_submissions_comments
-      label: form_submissions_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_submissions_comments
-      label: form_submissions_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_submissions_notes
-      label: form_submissions_notes
-      hint: null
+    - id: 15
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else the programming team should know about this event.
       type: text
       options: []
       required: false

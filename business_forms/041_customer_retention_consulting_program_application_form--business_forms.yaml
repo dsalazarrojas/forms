@@ -1,49 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: customer_retention_consulting_program_application_form
+    title: Customer Retention Consulting Program Application
     pages:
     - id: 1
-      name: prospect_info
-      label: Prospect Information
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: retention_challenges
-      label: Retention Challenges
-      hint: null
-      type: select_multiple
-      options:
-      - challenge 1
-      - challenge 2
-      required: false
-    - id: 3
-      name: goals
-      label: Goals
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: The business applying to the program.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: email
+      label: Work Email
+      hint: Email where we can contact you about your application.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: ideal_start_date
-      label: Ideal Start Date
-      hint: null
-      type: date
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you.
+      type: text
       options: []
       required: false
     - id: 5
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: company_size
+      label: Company Size
+      hint: Select your approximate team size.
+      type: select_one
+      options:
+      - 1 to 10 employees
+      - 11 to 50 employees
+      - 51 to 200 employees
+      - 201 to 1,000 employees
+      - Over 1,000 employees
+      required: false
+    - id: 6
+      name: industry
+      label: Industry
+      hint: Primary industry your business operates in.
       type: text
       options: []
       required: false
-    - id: 6
-      name: consultant_info
-      label: Consultant Information
-      hint: null
+    - id: 7
+      name: retention_challenges
+      label: Primary Retention Challenges
+      hint: Select the challenges you are experiencing. Choose all that apply.
+      type: select_multiple
+      options:
+      - Low repeat purchase rate
+      - High churn after first purchase
+      - Weak onboarding experience
+      - Limited loyalty or rewards program
+      - Poor post-purchase communication
+      - Pricing or value perception issues
+      - Other
+      required: true
+    - id: 8
+      name: challenges_other
+      label: Other Challenge Details
+      hint: If you selected Other above, describe it here.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: current_retention_rate
+      label: Current Retention or Repeat Rate
+      hint: If known, share your current metric, for example 32 percent repeat purchase.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: goals
+      label: Goals for This Program
+      hint: What would you like to improve through consulting? One or two sentences is enough.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: ideal_start_date
+      label: Ideal Start Date
+      hint: When would you like to begin?
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: additional_info
+      label: Additional Information
+      hint: Anything else you would like the review team to know.
       type: text
       options: []
       required: false

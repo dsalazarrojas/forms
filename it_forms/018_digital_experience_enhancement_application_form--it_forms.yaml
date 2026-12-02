@@ -4,185 +4,98 @@ inputSchema:
     title: Digital Experience Enhancement Application Form
     pages:
     - id: 1
-      name: application_details
-      label: Application Details
-      hint: null
-      type: text
+      name: section_applicant
+      label: -- Your Contact Details --
+      hint: Information so the product team can reach you about this request.
+      type: note
       options: []
       required: false
     - id: 2
+      name: contact_name
+      label: Contact Name
+      hint: Your full name so the product team knows who to reply to.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_email
+      label: Contact Email
+      hint: Your work email address; the product team uses this to follow up.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional. A phone number is only used if email follow-up fails.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: section_request
+      label: -- Enhancement Request --
+      hint: Details of the improvement you would like the product team to consider.
+      type: note
+      options: []
+      required: false
+    - id: 6
+      name: request_type
+      label: Request Type
+      hint: Select the kind of change you are asking for.
+      type: select_one
+      options:
+      - New feature
+      - Bug fix
+      - Usability improvement
+      - Performance improvement
+      - Content or information change
+      - Other
+      required: true
+    - id: 7
+      name: request_description
+      label: Request Description
+      hint: Describe what you would like changed and why, with as much detail as you can.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: project_team
-      label: Project Team
-      hint: null
+      label: Project Team to Involve
+      hint: Select the teams you expect to help deliver this change.
       type: select_multiple
       options:
       - Engineering Team
       - Operations Team
       - Product Management Team
       required: false
-    - id: 3
-      name: request_type
-      label: Request Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
+    - id: 9
       name: request_priority
       label: Request Priority
-      hint: null
+      hint: Choose the priority you think the request deserves.
       type: select_one
       options:
       - High
       - Medium
       - Low
-      required: false
-    - id: 5
-      name: request_description
-      label: Request Description
-      hint: Brief description of the improvement request
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: request_urgency
-      label: Request Urgency
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 10
-      name: request_comments
-      label: Request Comments
-      hint: null
-      type: note
+      name: urgency_timeline
+      label: When Would You Like This Delivered?
+      hint: Optional. Share a target date or rough timeline that makes sense.
+      type: date
       options: []
       required: false
     - id: 11
-      name: approval_status
-      label: Approval Status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Rejected
+      name: expected_benefit
+      label: Expected Benefit
+      hint: How will this change help you, your team, or your customers?
+      type: text
+      options: []
       required: false
     - id: 12
-      name: review_comments
-      label: Review Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: review_status
-      label: Review Status
-      hint: null
+      name: request_comments
+      label: Additional Comments
+      hint: Anything else the product team should know about this request.
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: review_comments
-      label: Review Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: approval_comments
-      label: Approval Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: approval_date
-      label: Approval Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: approval_time
-      label: Approval Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: approval_user
-      label: Approval User
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: created_at
-      label: Created At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
       options: []
       required: false

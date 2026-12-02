@@ -1,39 +1,29 @@
 # Sweepstake Entry Form - Help Guide
+
 ## Purpose
 
-This form is designed to collect information from users who wish to participate in a sweepstake. The collected data will be used to contact the user for further instructions or updates.
+The Sweepstake Entry Form lets eligible visitors enter your sweepstake or prize draw. It collects the entrant's name and contact details, confirmation that they meet the age requirement, and their agreement to the official rules. You use the responses to validate entries, select and notify a winner, and — only if the entrant opts in — send future updates.
+
+## Before publishing
+
+Sweepstakes and prize draws are regulated, and the rules vary by jurisdiction. Before publishing, have your legal team review the official rules, state clearly whether no purchase is necessary, display the eligibility requirements and the prize details, explain how winners are selected and notified, and link to the full official rules and privacy policy. Do not use the collected contact details for marketing unless entrants have opted in, and decide how long you will keep entry data after the drawing ends.
 
 ## How To Complete This Form
 
-1.  Scroll down to each section and review the available fields. Each section has a specific set of fields that require attention.
-2.  Start with the first section and enter your name in the **name** field.
-3.  Enter your valid email address in the **email** field.
-4.  If applicable, enter your phone number in the **phone** field.
-5.  Choose your preferred option(s) from the **select one** or **select multiple** fields.
-6.  Enter the required date in the **date** field if applicable.
-7.  Enter the time if necessary in the **time** field.
-8.  Leave a note with any additional information in the **note** field, if needed.
-9.  Choose additional options if required in the **select multiple 2** field.
-10. Enter your name in the **name 2** field, if it's a duplicate field.
-11. Finally, choose the required options from the **select one 2** field.
+To complete this form, follow these steps:
+
+1. **Enter your details**: Provide your full name, a valid email address, and an optional phone number.
+2. **Add an entry code**: If you have a promotional or entry code, enter it in the entry code field.
+3. **Confirm eligibility**: Confirm that you meet the age requirement stated in the official rules.
+4. **Agree to the rules**: Confirm that you have read and agree to the official sweepstake rules.
+5. **Choose future updates**: Decide whether you would like to receive updates and future offers, or enter only.
 
 ## Field-by-Field Explanation
 
-*   **name** (text, required): Enter your name.
-*   **email** (email, required): Enter a valid email address.
-*   **phone** (text, required): Enter your phone number, if applicable.
-*   **select one** (select_one, optional): Select the preferred option from the available options.
-*   **select multiple** (select_multiple, optional): Choose multiple options that apply to you.
-*   **date** (date, optional): Enter the required date, if needed.
-*   **time** (time, optional): Enter the required time if necessary.
-*   **note** (note, optional): Add any additional information in the note field.
-*   **select multiple 2** (select_multiple, optional): Choose additional options if required.
-*   **name 2** (text, optional): Enter your name again, if required.
-*   **select one 2** (select_one, optional): Select the required option from the available options.
-*   **phone 2** (text, optional): Enter your phone number again, if required.
-
-## Tips
-
-*   Please ensure that you fill out all required fields to submit the form correctly.
-*   Double-check your email address and phone number for accuracy.
-*   Choose the correct options for **select one** and **select multiple** fields to ensure accurate data collection.
+* **Full Name**: Enter the name you want on your entry.
+* **Email Address**: We will use this to notify you if you are selected as a winner.
+* **Phone Number**: Optional — we may use this to contact you about your entry.
+* **Entry Code**: Optional — enter the promotional or entry code shown on the sweepstake, if you have one.
+* **Age Confirmation**: Confirm that you meet the age requirement stated in the official rules.
+* **Rules Agreement**: Confirm that you have read and agree to the official sweepstake rules.
+* **Future Updates**: Optional — choose whether we may send you updates and future offers, or whether this is an entry only.

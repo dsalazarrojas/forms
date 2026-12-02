@@ -1,204 +1,202 @@
 inputSchema:
   type: object
   properties:
-    title: needle_aspirate_treatment_plan--consent_forms
+    title: Fine Needle Aspirate Treatment Plan
     pages:
     - id: 1
-      name: practice
-      label: Practice
-      hint: null
+      name: practice_name
+      label: Practice Name
+      hint: Name of the clinic, hospital, or imaging practice performing the aspirate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: patient_info
-      label: Patient
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: prophets
-      label: Prophets
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: patient_mrn
+      label: Medical Record Number
+      hint: The patient's medical record number, if the practice assigns one.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: follow_up_plans
-      label: Follow-up Plans
-      hint: null
-      type: note
+      name: patient_dob
+      label: Date of Birth
+      hint: The patient's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: procedure_date
-      label: Procedure Date
-      hint: null
-      type: date
+      name: performing_provider
+      label: Performing Provider
+      hint: Name of the physician or advanced practitioner performing the aspiration.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: follow_up_procedure_date
-      label: Follow-up Procedure Date
-      hint: null
-      type: date
+      name: provider_npi
+      label: Provider NPI
+      hint: The performing provider's 10-digit National Provider Identifier.
+      type: text
       options: []
       required: false
     - id: 7
-      name: follow_up_plan
-      label: Follow-up Plan
-      hint: null
-      type: note
+      name: procedure_site
+      label: Aspirate Site
+      hint: The anatomical site being aspirated, e.g. thyroid, breast, or lymph node.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: procedure_time
-      label: Procedure Time
-      hint: null
-      type: time
-      options: []
+      name: imaging_guidance
+      label: Imaging Guidance
+      hint: Whether the aspiration uses ultrasound or other imaging guidance.
+      type: select_one
+      options:
+      - Ultrasound
+      - CT
+      - Palpation Only
+      - Not Specified
       required: false
     - id: 9
+      name: procedure_date
+      label: Procedure Date
+      hint: The scheduled date of the needle aspirate.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: procedure_time
+      label: Procedure Time
+      hint: The scheduled time of the needle aspirate.
+      type: time
+      options: []
+      required: true
+    - id: 11
+      name: anesthesia_type
+      label: Anesthesia / Sedation
+      hint: What is planned for pain control during the procedure.
+      type: select_one
+      options:
+      - None
+      - Local Anesthesia
+      - Sedation
+      - General Anesthesia
+      required: false
+    - id: 12
+      name: risks_explained
+      label: Risks Explained
+      hint: Confirm that the risks of the procedure, such as bleeding, infection, or pain at the site, were reviewed with the patient.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: alternatives_discussed
+      label: Alternatives Discussed
+      hint: Confirm that alternatives to the aspiration were discussed with the patient.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 14
+      name: consent_signature
+      label: Patient / Legal Guardian Signature
+      hint: Signature confirming the patient, or their legal guardian, consents to the procedure.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: consent_date
+      label: Consent Date
+      hint: The date the consent form was signed.
+      type: date
+      options: []
+      required: true
+    - id: 16
+      name: follow_up_required
+      label: Follow-Up Required
+      hint: Whether a follow-up appointment is planned after the aspirate.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 17
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: The scheduled follow-up appointment date, if applicable.
+      type: date
+      options: []
+      required: false
+    - id: 18
       name: follow_up_time
-      label: Follow-up Time
-      hint: null
+      label: Follow-Up Time
+      hint: The scheduled follow-up appointment time.
       type: time
       options: []
       required: false
-    - id: 10
-      name: procedure_doctor
-      label: Doctor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: follow_up_doctor
-      label: Follow-up Doctor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: follow_up_status
-      label: Follow-up Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
-      name: follow_up_notes
-      label: Follow-up Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: follow_up_procedure_notes
-      label: Follow-up Procedure Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: follow_up_doctor_notes
-      label: Follow-up Doctor Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: follow_up_contact
-      label: Follow-up Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: follow_up_contact_method
-      label: Follow-up Contact Method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 18
-      name: follow_up_procedure_method
-      label: Follow-up Procedure Method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
     - id: 19
-      name: follow_up_procedure_location
-      label: Follow-up Procedure Location
-      hint: null
+      name: follow_up_type
+      label: Follow-Up Type
+      hint: What kind of follow-up is planned after the procedure.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Biopsy Result Review
+      - Repeat Aspirate
+      - Imaging Review
+      - Specialist Referral
       required: false
     - id: 20
-      name: follow_up_status
-      label: Follow-up Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: follow_up_provider
+      label: Follow-Up Provider
+      hint: Name of the provider who will see the patient at the follow-up.
+      type: text
+      options: []
       required: false
     - id: 21
-      name: follow_up_procedure
-      label: Follow-up Procedure
-      hint: null
-      type: select_multiple
+      name: follow_up_status
+      label: Follow-Up Status
+      hint: Current scheduling state of the follow-up appointment.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Scheduled
+      - Completed
+      - Cancelled
+      - Not Required
       required: false
     - id: 22
-      name: follow_up_procedure_type
-      label: Follow-up Procedure Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: follow_up_notes
+      label: Follow-Up Notes
+      hint: Notes about the follow-up, such as lab order coordination or referral details.
+      type: text
+      options: []
       required: false
     - id: 23
-      name: follow_up_procedure_status
-      label: Follow-up Procedure Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
+      name: procedure_notes
+      label: Procedure Outcome Notes
+      hint: What was performed, the number of passes, and any immediate findings for the clinical record.
+      type: text
+      options: []
       required: false
     - id: 24
-      name: follow_up_last_prophets
-      label: Follow-up Last Prophets
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other clinical or scheduling notes relevant to this treatment plan.
       type: text
       options: []
       required: false
     - id: 25
-      name: follow_up_last_procedure_date
-      label: Follow-up Last Procedure Date
-      hint: null
-      type: date
+      name: prepared_by
+      label: Plan Prepared By
+      hint: Name of the staff member who documented this treatment plan.
+      type: text
       options: []
       required: false

@@ -1,118 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: employee_assistance_program_approval_form
+    title: Employee Assistance Program Approval Form
     pages:
     - id: 1
+      name: employee_name
+      label: Employee Full Name
+      hint: Enter the full name of the employee requesting EAP support
+      type: text
+      options: []
+      required: true
+    - id: 2
       name: employee_id
       label: Employee ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: employee_name
-      label: employee_name
-      hint: null
+      hint: Enter the employee's ID or badge number
       type: text
       options: []
       required: false
     - id: 3
-      name: manager_id
-      label: manager_id
-      hint: null
-      type: number
+      name: department
+      label: Department
+      hint: Enter the employee's department or work unit
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: manager_name
-      label: manager_name
-      hint: null
+      label: Manager or Supervisor Name
+      hint: Enter the name of the manager submitting or endorsing this request
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: request_type
-      label: Request Type
-      hint: null
+      name: request_date
+      label: Date of Request
+      hint: Select the date this EAP request is being submitted
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: service_type
+      label: Type of Assistance Requested
+      hint: Select the category of support being requested
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
+      - Counseling / Mental Health Referral
+      - Financial Guidance
+      - Legal Consultation Referral
+      - Work-Life / Family Support
+      - Substance Use Support Referral
+      - Other — Describe in Reason
+      required: true
+    - id: 7
       name: reason_for_request
       label: Reason for Request
-      hint: null
+      hint: Briefly describe the reason for the referral without including sensitive clinical details
       type: text
       options: []
-      required: false
-    - id: 7
-      name: date_of_request
-      label: Date of Request
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: approved_by_manager
-      label: Approved by Manager
-      hint: null
+      name: urgency
+      label: Urgency
+      hint: Select how time-sensitive this request is
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Routine — Within 2 Weeks
+      - Priority — Within a Few Days
+      - Urgent — Within 24 Hours
+      required: true
     - id: 9
-      name: approved_by_manager_time
-      label: Approved by Manager Time
-      hint: null
-      type: time
-      options: []
+      name: preferred_contact_method
+      label: Preferred Contact Method for Follow-Up
+      hint: Select how the employee prefers to be contacted about this referral
+      type: select_one
+      options:
+      - Phone
+      - Email
+      - Through Manager
+      - Through HR
       required: false
     - id: 10
-      name: approved_by_manager_date
-      label: Approved by Manager Date
-      hint: null
-      type: date
-      options: []
+      name: manager_approval
+      label: Manager Approval
+      hint: Select the manager's decision on this referral
+      type: select_one
+      options:
+      - Approved — Forward to EAP Coordinator
+      - Not Approved — See Notes
+      - Pending More Information
       required: false
     - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: manager_approval_date
+      label: Manager Approval Date
+      hint: Select the date the manager recorded their decision
+      type: date
       options: []
       required: false
     - id: 12
-      name: approval_status
-      label: Approval Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 13
-      name: employee_status
-      label: Employee Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 14
-      name: form_submitted
-      label: Form submitted
-      hint: null
-      type: date
+      name: hr_coordinator
+      label: EAP Coordinator or HR Contact
+      hint: Enter the name of the coordinator who will handle the referral
+      type: text
       options: []
       required: false
-    - id: 15
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
+    - id: 13
+      name: approval_status
+      label: Final Referral Status
+      hint: Select the current status of this EAP referral
+      type: select_one
+      options:
+      - Referred to EAP Provider
+      - Awaiting Employee Confirmation
+      - Closed — Services Connected
+      - Closed — Employee Declined
+      - Closed — Not Approved
+      required: false
+    - id: 14
+      name: confidential_notes
+      label: Confidential Notes
+      hint: Add any non-clinical administrative notes; do not enter diagnoses or detailed health information
+      type: text
       options: []
       required: false

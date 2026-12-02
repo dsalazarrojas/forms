@@ -1,83 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: de_pere_hd_template_covid_19_vaccine_appointments
+    title: COVID-19 Vaccine Appointment Request Form
     pages:
     - id: 1
-      name: appointment_details
-      label: Vaccine Appointment Scheduling
-      hint: null
-      type: text
+      name: appointment_request_intro
+      label: COVID-19 Vaccine Appointment Request
+      hint: Use this form to request a vaccination appointment at the health department clinic. Submit one request per person, and clinic staff will confirm your slot by phone or email.
+      type: note
       options: []
       required: false
     - id: 2
+      name: patient_name
+      label: Full Name
+      hint: Name of the person who will be vaccinated.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to verify identity and check current eligibility for the requested vaccine.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: contact_info
+      label: Phone Number and Email
+      hint: Where clinic staff should send your appointment confirmation and reminders.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: appointment_date
-      label: Date
-      hint: null
+      label: Preferred Appointment Date
+      hint: Pick a date the clinic is open; staff will confirm availability.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: appointment_time
+      label: Preferred Appointment Time
+      hint: Choose a time within clinic hours; morning slots are usually less busy.
+      type: time
+      options: []
+      required: true
+    - id: 7
+      name: vaccine_type
+      label: Vaccine Requested
+      hint: Select the vaccine you would like to receive, subject to what the clinic has in stock that day.
+      type: select_one
+      options:
+      - Pfizer-BioNTech
+      - Moderna
+      - Johnson & Johnson (Janssen)
+      - Not sure - help me choose
+      required: true
+    - id: 8
+      name: dose_number
+      label: Which Dose Is This?
+      hint: Select where you are in the vaccination series.
+      type: select_one
+      options:
+      - First dose
+      - Second dose
+      - Additional or booster dose
+      required: true
+    - id: 9
+      name: prior_dose_date
+      label: Date of Your Most Recent Previous Dose
+      hint: If this is a second or additional dose, tell us when you received your last one so staff can confirm timing. Leave blank for a first dose.
       type: date
       options: []
       required: false
-    - id: 3
-      name: appointment_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: vaccine_type
-      label: Vaccine Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: vaccine_type_select_jj
-      label: J&J
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: vaccine_type_select_moderna
-      label: Moderna
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: vaccine_type_select_pfizer
-      label: Pfizer
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: first_dose
-      label: First Dose
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: second_dose
-      label: Second Dose
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 10
-      name: dose_interval
-      label: Dose Interval
-      hint: null
+      name: accommodation_notes
+      label: Accessibility Needs or Questions
+      hint: Tell us about mobility access, interpreter needs, or any questions you want answered before your visit.
       type: text
       options: []
       required: false

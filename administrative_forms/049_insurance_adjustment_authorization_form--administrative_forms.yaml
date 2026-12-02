@@ -4,196 +4,143 @@ inputSchema:
     title: Insurance Adjustment Authorization Form
     pages:
     - id: 1
-      name: client_details
-      label: Client Details
-      hint: null
+      name: policyholder_full_name
+      label: Policyholder Full Name
+      hint: Enter the full legal name of the person whose policy is being adjusted.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: authorization
-      label: Authorization
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: policy_number
+      label: Policy Number
+      hint: Enter the policy number exactly as shown on the declarations page.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: date_of_service
-      label: Date Of Service
-      hint: null
-      type: date
+      name: insurance_company
+      label: Insurance Company
+      hint: Enter the name of the insurance company that issued the policy.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: insurance_policy
-      label: Insurance Policy
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: authorized_amount
-      label: Authorized Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: reason_for_change
-      label: Reason For Change
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: authorization_date
-      label: Authorization Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: authorized_by
-      label: Authorized By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: total_amount
-      label: Total Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: insurance_policy_type
-      label: Insurance Policy Type
-      hint: null
+      name: policy_type
+      label: Policy Type
+      hint: Select the type of insurance policy being adjusted.
       type: select_one
       options:
+      - Auto
+      - Home
+      - Renters
       - Life
       - Health
       - Disability
       - Long Term Care
-      - Auto
-      - Home
-      - Renters
       - Other
-      required: false
-    - id: 12
-      name: policy_id
-      label: Policy ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: policy_status
-      label: Policy Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      - Expired
-      - Cancelled
-      - Pending
-      required: false
-    - id: 14
-      name: client_signature
-      label: Client Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: agent_signature
-      label: Agent Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: comments
-      label: Comments
-      hint: null
+      required: true
+    - id: 5
+      name: policyholder_phone
+      label: Policyholder Phone Number
+      hint: Provide a phone number where the insurer can reach you about this request.
       type: text
       options: []
       required: false
-    - id: 17
-      name: policy_type
-      label: Policy Type
-      hint: null
+    - id: 6
+      name: policyholder_email
+      label: Policyholder Email Address
+      hint: Provide an email address where the insurer can send confirmation of the change.
+      type: email
+      options: []
+      required: true
+    - id: 7
+      name: policyholder_address
+      label: Policyholder Mailing Address
+      hint: Enter the address on file for this policy, including city, state, and ZIP code.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: requested_change
+      label: Requested Change
+      hint: Select the type of adjustment you are requesting for this policy.
+      type: select_one
+      options:
+      - Change coverage amount
+      - Add or remove coverage
+      - Change beneficiary
+      - Update personal information
+      - Change payment plan
+      - Cancel the policy
+      - Other
+      required: true
+    - id: 9
+      name: reason_for_adjustment
+      label: Reason for Adjustment
+      hint: Explain in a few sentences why you are requesting this change to your policy.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: authorized_amount
+      label: Amount Covered by the Change (USD)
+      hint: If the change involves a dollar amount, such as a new coverage limit, enter it here.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: requested_effective_date
+      label: Requested Effective Date
+      hint: Enter the date you would like the adjustment to take effect, if a specific date matters.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: authorization_confirmation
+      label: I Authorize the Adjustment
+      hint: Choose Yes only if you understand and agree that the insurer may apply the requested change to your policy.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 18
-      name: policy_status
-      label: Policy Status
-      hint: null
+      required: true
+    - id: 13
+      name: authorizer_name
+      label: Authorizing Person's Name
+      hint: Enter the full name of the person giving this authorization.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: relationship_to_policyholder
+      label: Relationship to Policyholder
+      hint: State how the person signing relates to the policyholder, if it is not the policyholder themselves.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 19
-      name: authorized_by_title
-      label: Authorized By Title
-      hint: null
+      - Policyholder
+      - Spouse or family member
+      - Legal guardian
+      - Power of attorney
+      - Other authorized representative
+      required: true
+    - id: 15
+      name: authorizer_signature
+      label: Signature
+      hint: Type your full legal name here to sign and confirm that the information above is accurate.
       type: text
       options: []
-      required: false
-    - id: 20
-      name: authorized_by_name
-      label: Authorized By Name
-      hint: null
-      type: text
+      required: true
+    - id: 16
+      name: authorization_date
+      label: Authorization Date
+      hint: Enter the date this authorization is signed.
+      type: date
       options: []
-      required: false
-    - id: 21
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: fax_number
-      label: Fax Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: remarks
-      label: Remarks
-      hint: null
+      required: true
+    - id: 17
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other information the insurer should know about this adjustment request.
       type: text
       options: []
       required: false

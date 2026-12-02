@@ -1,262 +1,95 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
     title: Fingerprinting Quote Request Form
     pages:
     - id: 1
-      name: quote_request
-      label: Quote Request
-      hint: null
+      name: requester_name
+      label: Requester name
+      hint: Enter the person coordinating the quote.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: schedule_preferences
-      label: Schedule Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: organization
+      label: Organization
+      hint: 'Optional: enter the employer, agency, or group requesting service.'
+      type: text
+      options: []
       required: false
     - id: 3
-      name: service_details
-      label: Service Details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: schedule_date
-      label: Schedule Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: schedule_start_time
-      label: Schedule Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: schedule_end_time
-      label: Schedule End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: fingerprinting_method
-      label: Fingerprinting Method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 8
-      name: additional_notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: location
-      label: Location
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: service_details_1
-      label: Technician
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: service_details_2
-      label: Equipment Type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: service_details_3
-      label: Additional Equipment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: contact_email
-      label: Contact Email
-      hint: null
+      name: email
+      label: Email address
+      hint: We will send the quote to this address.
       type: email
       options: []
-      required: false
-    - id: 15
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      required: true
+    - id: 4
+      name: phone
+      label: Phone number
+      hint: Enter the best number for clarifying service requirements.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: contact_company
-      label: Contact Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_title
-      label: Contact Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_department
-      label: Contact Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: schedule_recurring
-      label: Schedule Recurring
-      hint: null
+      required: true
+    - id: 5
+      name: service_type
+      label: Fingerprinting service
+      hint: Choose the closest service; the provider will confirm eligibility.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 21
-      name: schedule_recurring_frequency
-      label: Recurring Frequency
-      hint: null
-      type: select_multiple
+      - Ink card
+      - Digital live scan
+      - Background-check bundle
+      - Mobile onsite service
+      - Not sure
+      required: true
+    - id: 6
+      name: people_count
+      label: Number of people
+      hint: Enter the expected number of individuals to be fingerprinted.
+      type: integer
+      options: []
+      required: true
+    - id: 7
+      name: service_location
+      label: Service location
+      hint: Choose where the fingerprinting should take place.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: recurring_start_date
-      label: Recurring Start Date
-      hint: null
+      - Provider office
+      - Customer site
+      - No preference
+      required: true
+    - id: 8
+      name: city_postal
+      label: City and postal code
+      hint: Enter the location used to estimate travel or find the nearest office.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: preferred_date
+      label: Preferred service date
+      hint: Choose a target date; availability will be confirmed separately.
       type: date
       options: []
       required: false
-    - id: 23
-      name: recurring_end_date
-      label: Recurring End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: recurring_time
-      label: Recurring Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: recurring_comment
-      label: Recurring Comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 26
-      name: location_1
-      label: Location 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: location_2
-      label: Location 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: location_3
-      label: Location 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: service_details_4
-      label: Service Details 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: service_details_5
-      label: Service Details 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: service_details_6
-      label: Service Details 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: service_details_7
-      label: Service Details 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: service_details_8
-      label: Service Details 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: additional_service_details
-      label: Additional Service Details
-      hint: null
+    - id: 10
+      name: turnaround
+      label: Required turnaround
+      hint: Choose when completed results or cards are needed.
+      type: select_one
+      options:
+      - Standard
+      - Within one week
+      - Within two business days
+      - Not sure
+      required: true
+    - id: 11
+      name: requirements_notes
+      label: Agency requirements or notes
+      hint: Name the requesting agency, card type, or jurisdiction without entering sensitive identification numbers.
       type: text
       options: []
       required: false

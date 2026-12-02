@@ -1,191 +1,129 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Pros And Cons Log Form
     pages:
     - id: 1
-      name: pros_and_cons_log
-      label: Pros And Cons Log Form
-      hint: null
+      name: intro
+      label: Pros And Cons Decision Log
+      hint: Use this log to weigh the arguments for and against a decision before you commit to it.
       type: note
       options: []
       required: false
     - id: 2
-      name: entry_1
-      label: entry 1
-      hint: null
+      name: decision_topic
+      label: What decision are you weighing?
+      hint: State the choice clearly, for example "Move to a new office" or "Accept the contract offer."
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: entry_2
-      label: entry 2
-      hint: null
+      name: decision_context
+      label: Context and background
+      hint: Optional. Note deadlines, constraints, or anything that frames the decision.
       type: text
       options: []
       required: false
     - id: 4
-      name: entry_3
-      label: entry 3
-      hint: null
+      name: pro_1
+      label: Reason in favor 1
+      hint: A concrete argument for going ahead.
       type: text
       options: []
       required: false
     - id: 5
-      name: entry_4
-      label: entry 4
-      hint: null
+      name: pro_2
+      label: Reason in favor 2
+      hint: A concrete argument for going ahead.
       type: text
       options: []
       required: false
     - id: 6
-      name: entry_5
-      label: entry 5
-      hint: null
+      name: pro_3
+      label: Reason in favor 3
+      hint: A concrete argument for going ahead.
       type: text
       options: []
       required: false
     - id: 7
-      name: entry_6
-      label: entry 6
-      hint: null
+      name: pro_4
+      label: Reason in favor 4
+      hint: A concrete argument for going ahead.
       type: text
       options: []
       required: false
     - id: 8
-      name: entry_7
-      label: entry 7
-      hint: null
+      name: pro_5
+      label: Reason in favor 5
+      hint: A concrete argument for going ahead.
       type: text
       options: []
       required: false
     - id: 9
-      name: entry_8
-      label: entry 8
-      hint: null
+      name: con_1
+      label: Reason against 1
+      hint: A concrete argument against going ahead.
       type: text
       options: []
       required: false
     - id: 10
-      name: entry_9
-      label: entry 9
-      hint: null
+      name: con_2
+      label: Reason against 2
+      hint: A concrete argument against going ahead.
       type: text
       options: []
       required: false
     - id: 11
-      name: entry_10
-      label: entry 10
-      hint: null
+      name: con_3
+      label: Reason against 3
+      hint: A concrete argument against going ahead.
       type: text
       options: []
       required: false
     - id: 12
-      name: entry_11
-      label: entry 11
-      hint: null
+      name: con_4
+      label: Reason against 4
+      hint: A concrete argument against going ahead.
       type: text
       options: []
       required: false
     - id: 13
-      name: entry_12
-      label: entry 12
-      hint: null
+      name: con_5
+      label: Reason against 5
+      hint: A concrete argument against going ahead.
       type: text
       options: []
       required: false
     - id: 14
-      name: entry_13
-      label: entry 13
-      hint: null
+      name: most_decisive_factor
+      label: Which single factor matters most?
+      hint: Optional. Name the one reason that should carry the most weight.
       type: text
       options: []
       required: false
     - id: 15
-      name: entry_14
-      label: entry 14
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_assessment
+      label: How does the balance look right now?
+      hint: Choose the option that best describes where the scale tips.
+      type: select_one
+      options:
+      - Clearly in favor
+      - Leaning in favor
+      - Evenly balanced
+      - Leaning against
+      - Clearly against
+      required: true
     - id: 16
-      name: entry_15
-      label: entry 15
-      hint: null
+      name: follow_up_notes
+      label: Follow-up notes
+      hint: Optional. Record next steps, open questions, or who else should weigh in.
       type: text
       options: []
       required: false
     - id: 17
-      name: entry_16
-      label: entry 16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: entry_17
-      label: entry 17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: entry_18
-      label: entry 18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: entry_19
-      label: entry 19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: entry_20
-      label: entry 20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: entry_21
-      label: entry 21
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: entry_22
-      label: entry 22
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: entry_23
-      label: entry 23
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: entry_24
-      label: entry 24
-      hint: null
-      type: text
+      name: log_date
+      label: Date of this entry
+      hint: Optional. Today's date.
+      type: date
       options: []
       required: false

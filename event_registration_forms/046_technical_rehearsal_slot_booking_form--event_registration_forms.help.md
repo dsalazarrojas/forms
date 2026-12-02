@@ -1,53 +1,35 @@
 # Technical Rehearsal Slot Booking Form - Help Guide
 
 ## Purpose
-This form is used to collect information for technical rehearsal slot bookings.
+This form lets an event organizer or production team book a technical rehearsal slot before an event. It collects the contact details of the person booking, the event name and venue, the event date and times, the preferred rehearsal date and duration, and the technical and equipment needs for the rehearsal.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To fill out this form, follow these steps:
 
-1. Fill in the event venue field with the location where the technical rehearsal will take place.
-2. Provide any technical requirements that need to be met for the rehearsal.
-3. Enter the tech rehearsal time and date.
-4. Enter the event date and start and end times.
-5. Specify the duration of the tech rehearsal.
-6. Select any technical requirements that apply to the rehearsal.
-7. Enter the contact name, email, and phone number for the person booking the slot.
-8. Select the assigned tool for the technical rehearsal.
-9. Add any notes or comments for the booker or event venue.
-10. Specify the booking status (pending, confirmed, or cancelled).
-11. Choose the event type.
-12. Add any additional requirements or comments for the booker or event venue.
-13. Enter comments for the booker or event venue.
-14. Confirm if the event venue is confirmed or not.
-15. Enter any comments for the booker or event venue.
+1. Enter the contact name, email address, and phone number of the person booking the slot.
+2. Provide the event or production name and, if relevant, the event type.
+3. Enter the event venue, event date, and event start and end times.
+4. Choose your preferred rehearsal date, start time, and the duration of the slot you need.
+5. Describe the technical requirements in the text field, and optionally select the equipment you will need.
+6. Add any additional notes for the technical team in the final field.
 
 ## Field-by-Field Explanation
 
-* **Event Venue** (`event_venue`, text, required: false): Enter the location where the technical rehearsal will take place.
-* **Technical Requirements** (`technical_requirements`, text, required: false): Provide any technical requirements that need to be met for the rehearsal.
-* **Tech Rehearsal Time** (`tech_rehearsal_time`, date, required: false): Enter the time for the technical rehearsal.
-* **Event Date** (`event_date`, date, required: false): Enter the date for the technical event.
-* **Event Start Time** (`event_start_time`, time, required: false): Enter the start time for the event.
-* **Event End Time** (`event_end_time`, time, required: false): Enter the end time for the event.
-* **Tech Rehearsal Duration** (`tech_rehearsal_duration`, number, required: false): Specify the duration of the tech rehearsal in hours.
-* **Tech Rehearsal Requirements** (`tech_rehearsal_requirements`, text, required: false): Provide any technical requirements that apply to the rehearsal.
-* **Technical Requirements List** (`technical_requirements_list`, select_multiple, required: false): Select any technical requirements that apply to the rehearsal.
-* **Contact Name** (`contact_name`, text, required: false): Enter the name of the person booking the slot.
-* **Contact Email** (`contact_email`, email, required: false): Enter the email address of the person booking the slot.
-* **Contact Phone** (`contact_phone`, text, required: false): Enter the phone number of the person booking the slot.
-* **Assigned Tool** (`assigned_tool`, select_one, required: false): Select the assigned tool for the technical rehearsal.
-* **Notes** (`notes`, note, required: false): Add any notes or comments for the booker or event venue.
-* **Booking Status** (`booking_status`, select_one, required: false): Specify the booking status (pending, confirmed, or cancelled).
-* **Event Type** (`event_type`, text, required: false): Choose the type of event.
-* **Notes For Booker** (`notes_for_booker`, text, required: false): Add any additional notes or comments for the booker.
-* **Additional Requirements** (`additional_requirements`, text, required: false): Enter any additional requirements or comments for the booker or event venue.
-* **Comments For Booker** (`comments_for_booker`, text, required: false): Enter comments or feedback for the booker or event venue.
-* **Comments For Event Venue** (`comments_for_event_venue`, text, required: false): Enter comments or feedback for the event venue.
-* **Event Venue Confirmation** (`event_venue_confirmation`, select_one, required: false): Confirm if the event venue is confirmed or not.
-* **Comments For Event Venue** (`comments_for_event_venue`, text, required: false): Enter comments or feedback for the event venue.
-* **Comments For Booker** (`comments_for_booker`, text, required: false): Enter comments or feedback for the booker.
-* **Assigned User** (`assigned_user`, text, required: false): Enter the name of the assigned user.
-* **Tech Rehearsal Start Date** (`tech_rehearsal_start_date`, date, required: false): Enter the start date for the tech rehearsal.
+* **Contact Name** (`contact_name`, `text`, required): The name of the person making this booking.
+* **Contact Email** (`contact_email`, `email`, required): An email address for booking confirmation.
+* **Contact Phone** (`contact_phone`, `text`, required): A phone number so event staff can reach you.
+* **Event Or Production Name** (`event_name`, `text`, required): The name of the event or production you are rehearsing for.
+* **Event Type** (`event_type`, `text`, optional): For example, Concert, Theatre, Conference, or Broadcast.
+* **Event Venue** (`event_venue`, `text`, required): The venue where the event and rehearsal will take place.
+* **Event Date** (`event_date`, `date`, required): The date of the actual event.
+* **Event Start Time** (`event_start_time`, `time`, required): The time the event begins.
+* **Event End Time** (`event_end_time`, `time`, required): The time the event ends.
+* **Preferred Rehearsal Date** (`rehearsal_date`, `date`, required): The date you would like. We will confirm availability.
+* **Preferred Rehearsal Start Time** (`rehearsal_start_time`, `time`, required): The time you would like the rehearsal slot to start.
+* **Rehearsal Duration** (`rehearsal_duration`, `select_one`, required): How long a rehearsal slot you are requesting.
+* **Technical Requirements** (`technical_requirements`, `text`, required): Describe the technical needs for the rehearsal.
+* **Equipment Needed** (`equipment_needs`, `select_multiple`, optional): Select the equipment you will need.
+* **Additional Notes** (`additional_notes`, `text`, optional): Add any other details or requests for the technical team.
 
-Note: Some fields are optional and can be left blank.
+## Before Publishing
+Confirm that the rehearsal date, time, and duration options match the times your venue actually has available, so bookings align with real capacity. Verify that the equipment list reflects what the venue can provide or coordinate. If technical requirements are complex or involve climb heights, power, or specialized equipment, note that final confirmation and quotes may be required before the slot is booked.

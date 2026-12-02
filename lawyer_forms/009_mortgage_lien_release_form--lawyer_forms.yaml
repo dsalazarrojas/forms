@@ -1,67 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: Mortgage Lien Release Form
+    title: Mortgage Lien Release Request Form
     pages:
     - id: 1
-      name: form_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: borrower_name
+      label: Borrower Full Name
+      hint: Enter the full legal name of the borrower as it appears on the mortgage.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: form_description
-      label: Description
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Enter the full address of the property with the lien, including city and county.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: form_output_file
-      label: Output File
-      hint: null
+      name: lender_name
+      label: Lender or Lienholder Name
+      hint: Enter the name of the bank or institution that holds the lien.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: form_assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: loan_number
+      label: Loan or Account Number
+      hint: Enter the loan number associated with the mortgage, if available.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: form_form_ids
-      label: Form ID
-      hint: null
-      type: number
+      name: lien_amount
+      label: Original Lien Amount
+      hint: Enter the original mortgage amount as shown in your records.
+      type: text
       options: []
       required: false
     - id: 6
-      name: form_title
-      label: Title
-      hint: null
-      type: text
+      name: payoff_date
+      label: Payoff or Satisfaction Date
+      hint: Select the date the mortgage was paid in full.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: form_description
-      label: Description
-      hint: null
+      name: recording_information
+      label: Original Lien Recording Information
+      hint: Enter the recording book, page, or instrument number from the county records, if known.
       type: text
       options: []
       required: false
     - id: 8
-      name: form_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: county_state
+      label: County and State of Recording
+      hint: Enter the county and state where the lien was recorded.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name as the person submitting this request.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: requester_email
+      label: Requester Email Address
+      hint: Enter an email where the release document can be sent.
+      type: email
+      options: []
+      required: true
+    - id: 11
+      name: requester_phone
+      label: Requester Phone Number
+      hint: Enter a phone number for follow-up questions.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any context that may help locate or process the lien release.
+      type: text
+      options: []
       required: false

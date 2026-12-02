@@ -15,79 +15,79 @@ inputSchema:
     title: Research Grant Writer Employment Application
     pages:
     - id: 1
-      name: research_grant_writer_employment_application_form
-      label: Grant writer employment form
-      hint: null
+      name: grant_writer_employment_application
+      label: Grant Writer Employment Application
+      hint: Apply for the Research Grant Writer position by sharing your contact details, experience, and supporting documents.
       type: text
       options: []
       required: false
     - id: 2
-      name: grant_focus_team_uploads
-      label: Grant focus team uploads
-      hint: null
+      name: applicant_name
+      label: Full Name
+      hint: Your legal full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: grant_writer_employment_application_uploads
-      label: Grant writer application uploads
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where the hiring team can reach you about your application.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: grant_writer_employment_application_uploads_1
-      label: Writer application uploads
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A phone number where you can be reached during the hiring process.
       type: text
       options: []
       required: false
     - id: 5
-      name: grant_writer_additional_uploads
-      label: Additional uploads
-      hint: null
+      name: resume_upload
+      label: Resume or CV Upload
+      hint: Upload your most recent resume or CV here.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: grant_writer_additional_uploads_1
-      label: Additional uploads 1
-      hint: null
+      name: cover_letter_upload
+      label: Cover Letter Upload
+      hint: Upload a cover letter tailored to the grant writer role.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: grant_writer_employment_application_uploads_2
-      label: Employment application uploads 2
-      hint: null
+      name: writing_samples_upload
+      label: Writing Samples Upload
+      hint: Upload 2-3 samples of grant proposals or funded applications you have written.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: grant_writer_employment_application_uploads_3
-      label: Employment application uploads 3
-      hint: null
+      name: grant_experience
+      label: Grant Writing Experience
+      hint: Summarize the types of grants you have written (federal, foundation, corporate) and funding you have secured.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: grant_writer_uploads
-      label: Grant writer uploads
-      hint: null
-      type: text
+      name: start_date
+      label: Earliest Start Date
+      hint: When you could begin work if you are offered the position.
+      type: date
       options: []
       required: false
     - id: 10
-      name: grant_focus_team_uploads_1
-      label: Grant focus team uploads 1
-      hint: null
+      name: additional_documents_upload
+      label: Additional Documents Upload
+      hint: Optional - upload references, certificates, or a portfolio of past work.
       type: text
       options: []
       required: false
     - id: 11
-      name: grant_focus_team_uploads_2
-      label: Grant focus team uploads 2
-      hint: null
-      type: text
+      name: notes
+      label: Additional Notes
+      hint: Anything else you want the hiring team to consider.
+      type: note
       options: []
       required: false

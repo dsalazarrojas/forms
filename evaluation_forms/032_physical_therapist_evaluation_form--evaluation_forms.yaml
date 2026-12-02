@@ -4,180 +4,171 @@ inputSchema:
     title: Physical Therapist Evaluation Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
+      name: survey_intro
+      label: Survey Overview
+      hint: Use this form to share your feedback about your physical therapist. Your honest answers help us improve the quality of care we provide.
+      type: note
       options: []
       required: false
     - id: 2
-      name: physical_therapist
-      label: physical_therapist
-      hint: null
+      name: therapist_name
+      label: Physical Therapist
+      hint: Select the therapist you are evaluating.
       type: select_one
       options:
       - John Smith
       - Jane Doe
-      required: false
+      required: true
     - id: 3
-      name: rating
-      label: overall_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: questions
-      label: question_1
-      hint: What are the PTs communication skills?
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: questions
-      label: question_2
-      hint: What is the PTs technical skill level?
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: questions
-      label: question_3
-      hint: How would you rate the PTs ability to answer your questions?
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: questions
-      label: question_4
-      hint: Is the PT available to answer your questions during sessions?
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: questions
-      label: question_5
-      hint: How would you rate the PTs attitude?
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: questions
-      label: question_6
-      hint: How would you rate the PTs professionalism?
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: questions
-      label: question_7
-      hint: Is the PT a good communicator?
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: questions
-      label: question_8
-      hint: How would you rate the PTs availability?
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: questions
-      label: question_9
-      hint: Is the PT a good listener?
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: questions
-      label: question_10
-      hint: How would you rate the PTs ability to work with you at your pace?
+      name: care_location
+      label: Care Location
+      hint: Optional. The clinic or location where you received care.
       type: text
       options: []
       required: false
+    - id: 4
+      name: rating_communication
+      label: Communication Skills
+      hint: How would you rate the therapist's communication skills? 1 is very poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 5
+      name: rating_technical_skill
+      label: Technical Skill Level
+      hint: How would you rate the therapist's technical skill in delivering your care?
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 6
+      name: rating_explanations
+      label: Explanations of Treatment
+      hint: How well did the therapist explain your treatment plan and options?
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 7
+      name: rating_attitude
+      label: Attitude Toward You
+      hint: How would you rate the therapist's attitude toward you as a patient?
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 8
+      name: rating_professionalism
+      label: Professionalism
+      hint: How would you rate the therapist's overall professionalism?
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 9
+      name: rating_pacing
+      label: Works at Your Pace
+      hint: How well did the therapist work with you at your pace?
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 10
+      name: rating_problem_solving
+      label: Problem Solving
+      hint: How would you rate the therapist's ability to solve problems that came up during your care?
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 11
+      name: rating_motivation
+      label: Motivation and Encouragement
+      hint: How well did the therapist motivate and encourage you?
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 12
+      name: rating_comfort
+      label: Made You Feel Comfortable
+      hint: How would you rate the therapist's ability to make you feel at ease?
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 13
+      name: overall_rating
+      label: Overall Rating
+      hint: Rate your overall satisfaction with the therapist's services. 1 is very dissatisfied, 5 is very satisfied.
+      type: select_one
+      options:
+      - 1 - Very Dissatisfied
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Very Satisfied
+      required: true
     - id: 14
-      name: questions
-      label: question_11
-      hint: How would you rate the PTs availability for your follow-up sessions?
-      type: number
-      options: []
-      required: false
+      name: recommend_therapist
+      label: Would You Recommend This Therapist?
+      hint: Would you recommend this therapist to others?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      required: true
     - id: 15
-      name: questions
-      label: question_12
-      hint: Is the PT a good problem solver?
+      name: patient_comments
+      label: Additional Comments
+      hint: Optional. Share anything else about your experience, or suggestions for improvement.
       type: text
       options: []
       required: false
     - id: 16
-      name: questions
-      label: question_13
-      hint: How would you rate the PTs ability to explain your treatment options?
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: questions
-      label: question_14
-      hint: How would you rate the PTs attitude towards you as a patient?
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: questions
-      label: question_15
-      hint: How would you rate the PTs ability to make you feel at ease?
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: questions
-      label: question_16
-      hint: Is the PT a good listener?
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: questions
-      label: question_17
-      hint: Is the PT a good communicator?
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: questions
-      label: question_18
-      hint: How would you rate the PTs ability to explain things in a way that makes
-        sense to you?
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: questions
-      label: question_19
-      hint: Is the PT a good motivator?
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: questions
-      label: question_20
-      hint: How would you rate the PTs availability to answer your questions?
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: questions
-      label: question_21
-      hint: Is the PT a good listener?
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: questions
-      label: question_22
-      hint: How would you rate the PTs ability to make you feel comfortable?
-      type: text
-      options: []
+      name: contact_follow_up
+      label: May We Contact You for Follow-Up?
+      hint: Optional. Would you be open to our team contacting you to discuss your feedback?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false

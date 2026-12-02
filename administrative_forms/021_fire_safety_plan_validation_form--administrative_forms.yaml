@@ -1,85 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: fire_safety_plan_validation_form
+    title: Fire Safety Plan Validation Form
     pages:
     - id: 1
-      name: general_information
-      label: General Information
-      hint: null
+      name: site_name
+      label: Site or Building Name
+      hint: Facility name and address where the plan applies
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: fire_safety_plan
-      label: fire_safety_plan
-      hint: null
+      name: validator_name
+      label: Validated By
+      hint: Full name of the person reviewing the plan
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: emergency_contact
-      label: emergency_contact
-      hint: Select all that apply
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: validator_role
+      label: Role or Title
+      hint: e.g., Fire Safety Manager, Building Manager, Safety Officer
+      type: text
+      options: []
       required: false
     - id: 4
-      name: emergency_contact_information
-      label: emergency_contact_information
-      hint: null
+      name: validation_date
+      label: Validation Date
+      hint: Date the review was conducted
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: fire_safety_plan_version
+      label: Fire Safety Plan Version Reviewed
+      hint: Document name, version number, or date of the plan
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: emergency_contacts_verified
+      label: Emergency Contacts Verified
+      hint: Confirm contacts and evacuation coordinators are current
+      type: select_one
+      options:
+      - Verified and Current
+      - Needs Update
+      - Not Verified
+      required: true
+    - id: 7
+      name: emergency_contact_details
+      label: Emergency Contact Details
+      hint: List key contacts, phone numbers, and assembly point coordinators
       type: text
       options: []
       required: false
-    - id: 5
-      name: fire_safety_plan_implementation
-      label: fire_safety_plan_implementation
-      hint: null
+    - id: 8
+      name: evacuation_routes_reviewed
+      label: Evacuation Routes and Exits Reviewed
+      hint: Confirm routes, signage, and accessibility were checked
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: review_and_update
-      label: review_and_update
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: submission_review
-      label: submission_review
-      hint: Select all that apply
+      - Yes — Clear and Marked
+      - Issues Found
+      - Not Reviewed
+      required: true
+    - id: 9
+      name: fire_equipment_checked
+      label: Fire Equipment Checked
+      hint: Select all equipment verified during this validation
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 8
-      name: submit_and_review
-      label: submit_and_review
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: submit_and_review_date
-      label: submit_and_review_date
-      hint: null
-      type: date
-      options: []
+      - Extinguishers
+      - Alarms and Detectors
+      - Sprinkler System
+      - Emergency Lighting
+      - Signage and Maps
       required: false
     - id: 10
-      name: submit_and_review_time
-      label: submit_and_review_time
-      hint: null
-      type: time
+      name: findings
+      label: Findings and Required Actions
+      hint: Describe deficiencies or updates needed, or write None if no issues
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: validation_outcome
+      label: Validation Outcome
+      hint: Overall result of the review
+      type: select_one
+      options:
+      - Approved — No Changes Needed
+      - Approved with Minor Corrections
+      - Not Approved — Revisions Required
+      required: true
+    - id: 12
+      name: next_review_date
+      label: Next Review Date
+      hint: When the plan should be reviewed again
+      type: date
       options: []
       required: false

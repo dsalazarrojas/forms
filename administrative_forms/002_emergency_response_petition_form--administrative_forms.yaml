@@ -1,56 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_response_petition_form
+    title: Emergency Response Community Petition
     pages:
     - id: 1
-      name: first_page
-      label: sign_petition
-      hint: null
-      type: number
+      name: petition_topic
+      label: Petition Topic or Title
+      hint: What emergency or issue this petition addresses
+      type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: your_name
-      hint: null
+      name: supporter_name
+      label: Your Full Name
+      hint: Name as you would like it to appear on the petition
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: your_email
-      hint: null
+      name: supporter_email
+      label: Your Email Address
+      hint: For confirmation and updates on this petition only
       type: email
       options: []
       required: true
     - id: 4
-      name: message
-      label: your_message
-      hint: null
+      name: location
+      label: City or Community
+      hint: Where you live or the community you represent
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: signature
-      label: sign_and_support
-      hint: null
-      type: select_multiple
+      name: support_level
+      label: How Would You Like to Support?
+      hint: Choose the level of support you are comfortable with
+      type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Sign the petition only
+      - Sign and receive updates
+      - Sign and volunteer to help
+      - Sign and share with others
       required: true
     - id: 6
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: personal_message
+      label: Personal Message to Decision Makers
+      hint: Optional — why this issue matters to you, in your own words
+      type: text
       options: []
       required: false
     - id: 7
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: signature_date
+      label: Date
+      hint: Date you are signing
+      type: date
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: consent_to_share
+      label: Consent to Include My Name Publicly
+      hint: Choose whether your name may appear on the public supporter list
+      type: select_one
+      options:
+      - Yes — you may list my name publicly
+      - No — keep my name private
+      required: true

@@ -12,29 +12,29 @@
 inputSchema:
   type: object
   properties:
-    title: in_flight_meal_options_voting_form
+    title: In-Flight Meal Options Voting Form
     pages:
     - id: 1
       name: passenger_name
-      label: passenger_name
-      hint: null
+      label: Passenger Name
+      hint: Enter your name as it appears on your boarding pass or ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: meal_preference
-      label: meal-preference
-      hint: null
+      label: Meal Preference
+      hint: Choose your preferred meal option from what this flight will serve.
       type: select_one
       options:
       - Chicken
       - Beef
       - Fish
-      required: false
+      required: true
     - id: 3
       name: dietary_restrictions
-      label: dietary_restrictions
-      hint: null
+      label: Dietary Restrictions
+      hint: Select your dietary restriction, if any.
       type: select_one
       options:
       - None
@@ -43,22 +43,22 @@ inputSchema:
       required: false
     - id: 4
       name: feedback
-      label: feedback
-      hint: null
-      type: note
+      label: Feedback
+      hint: Share any feedback about the meal options offered on this flight.
+      type: text
       options: []
       required: false
     - id: 5
       name: preferred_meal_time
-      label: preferred-meal-time
-      hint: null
+      label: Preferred Meal Time
+      hint: Preferred time for your meal to be served, if you have one.
       type: time
       options: []
       required: false
     - id: 6
       name: special_requests
-      label: special-requests
-      hint: null
+      label: Special Requests
+      hint: Select any special requests. If you have a food allergy, also describe it in Passenger Comments.
       type: select_multiple
       options:
       - Food allergy
@@ -67,39 +67,15 @@ inputSchema:
       required: false
     - id: 7
       name: passenger_comments
-      label: passenger-comments
-      hint: null
+      label: Passenger Comments
+      hint: Add comments for the cabin crew, such as allergy details or meal timing.
       type: text
       options: []
       required: false
     - id: 8
-      name: passenger_comments
-      label: passenger-comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: passenger_name
-      label: passenger-name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: passenger_email
-      label: passenger-email
-      hint: null
+      label: Passenger Email
+      hint: Contact email, if the airline needs to reach you about your meal.
       type: email
       options: []
-      required: false
-    - id: 11
-      name: form_submission
-      label: form-submission
-      hint: null
-      type: select_one
-      options:
-      - Save and close
-      - Continue to next page
-      - Submit
       required: false

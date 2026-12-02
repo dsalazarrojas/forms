@@ -1,40 +1,34 @@
 # School Registration Renewal Form - Help Guide
 
 ## Purpose
-The School Registration Renewal Form is used to collect and update information from students, parents, and guardians for school registration purposes. This form helps the school administration to keep track of student data, ensuring accuracy and completeness.
+This form lets parents and guardians renew a student's enrollment for the upcoming school year. It collects the student's identifying details, the grade they will enter, current parent and emergency contact information, and any medical or fee notes the school needs to keep records accurate. Once submitted, the school uses it to confirm that each returning student's file is up to date before the new term begins.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in the required fields as accurately as possible.
-2. Make sure to check the box next to each field to see if it's required or not.
-3. Select the relevant options for the "Select One" and "Select Multiple" fields.
-4. Upload any supporting documents as necessary.
-5. Submit the form once you have filled in all the required fields.
+1. Fill in the student's details and the grade they will enter first.
+2. Enter your own contact information and an emergency contact who is not you.
+3. The medical, renewal fee, and additional notes fields are optional, so only complete them if they apply.
+4. Finish by typing your full name in the declaration field to confirm the information is accurate.
 
 ## Field-by-Field Explanation
 
-* **User Information (1)** (`user_information`, `text`, required: false): Please enter your student's name and other personal details here.
-* **Parent Information (2)** (`parent_info`, `text`, required: false): Please provide your name and contact information here.
-* **Student Details (3)** (`student_details`, `text`, required: false): Please enter your student's grade level, class, and other relevant information.
-* **Student Address (4)** (`student_address`, `text`, required: false): Please provide your student's home address here.
-* **Contact (5)** (`contact`, `text`, required: false): Please enter your contact information here.
-* **Guardian Information (6)** (`guardian_info`, `text`, required: false): Please provide your guardian's name and contact information here.
-* **Student Documents (7)** (`student_documents`, `text`, required: false): Please upload any relevant documents here.
-* **School Information (8)** (`school_info`, `text`, required: false): Please provide your school's information here.
-* **Parent Declaration (9)** (`parent_declaration`, `text`, required: false): Please make any declarations or statements related to your student's registration.
-* **School Registration Renewal Form (10)** (`school_registration_renewal_form`, `text`, required: false): Please fill in this field with the form title.
-* **Notes (11)** (`notes`, `note`, required: false): Please add any additional comments or notes here.
-* **Email (12)** (`email`, `email`, required: false): Please enter your email address here.
-* **Phone (13)** (`phone`, `text`, required: false): Please enter your phone number here.
-* **Date of Birth (14)** (`date_of_birth`, `date`, required: false): Please enter your student's date of birth here.
-* **Date of Renewal (15)** (`date_of_renewal`, `date`, required: false): Please enter the date of renewal here.
-* **Time of Renewal (16)** (`time_of_renewal`, `time`, required: false): Please enter the time of renewal here.
-* **Renewal Fee (17)** (`renewal_fee`, `number`, required: false): Please enter the renewal fee here.
-* **Select One (18)** (`select_one`, `select_one`, required: false): Please select one option from the dropdown menu.
-* **Select Multiple (19)** (`select_multiple`, `select_multiple`, required: false): Please select multiple options from the dropdown menu.
-* **Note (20)** (`note`, `note`, required: false): Please add any additional comments or notes here.
-* **Email (21)** (`email`, `email`, required: false): Please enter your email address here.
-* **Phone (22)** (`phone`, `text`, required: false): Please enter your phone number here.
-* **Date (23)** (`date`, `date`, required: false): Please enter a date here.
-* **Time (24)** (`time`, `time`, required: false): Please enter a time here.
+* **Student's first name** (`student_first_name`): The student's legal first name as it appears on school records.
+* **Student's last name** (`student_last_name`): The student's legal last name as it appears on school records.
+* **Date of birth** (`date_of_birth`): The student's date of birth.
+* **Grade the student will enter** (`entering_grade`): The grade the student will be in for the upcoming school year, from Pre-Kindergarten through Grade 12.
+* **School or campus** (`school_name`): The school or campus the student will attend next year.
+* **Parent or guardian's full name** (`parent_name`): The full name of the person completing this renewal.
+* **Parent or guardian's email address** (`email`): The email where the school should send confirmation and updates.
+* **Primary phone number** (`phone`): The best number to reach you during school hours.
+* **Home address** (`home_address`): The student's current home address, including city and postal code.
+* **Emergency contact name** (`emergency_contact_name`): Someone other than you whom the school can reach in an emergency.
+* **Emergency contact phone** (`emergency_contact_phone`): The phone number for that emergency contact.
+* **Allergies or medical conditions** (`medical_notes`): Optional. Anything the school should know to keep your child safe, such as allergies or medications.
+* **Renewal fee amount** (`renewal_fee`): Optional. The fee you are submitting now, if the school collects it with the form.
+* **Date of renewal** (`date_of_renewal`): The date the renewal is submitted.
+* **Parent or guardian declaration** (`parent_declaration`): Type your full name to confirm the information is accurate and that you are legally authorized to submit it.
+* **Additional notes** (`additional_notes`): Optional. Anything else the school should know about this renewal.
+
+## Before Publishing
+- This form collects a student's personal and, optionally, medical information, so store and share it according to your school's data-protection policy and applicable student-privacy rules.
+- Keep the optional fields (medical notes, fee amount, additional notes) optional in your workflow so families can renew without disclosing information they do not wish to share.
+- The declaration asks parents or guardians to confirm they are legally authorized to submit for the student, so make sure your consent and record-keeping process preserves that confirmation.

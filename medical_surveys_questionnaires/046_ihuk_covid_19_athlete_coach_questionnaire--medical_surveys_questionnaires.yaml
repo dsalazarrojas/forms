@@ -1,210 +1,157 @@
 inputSchema:
   type: object
   properties:
-    title: IHUK COVID 19 Athlete/Coach Questionnaire
+    title: IHUK COVID-19 Athlete and Coach Questionnaire
     pages:
     - id: 1
-      name: form_page_one
-      label: introduction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: athlete_status
-      label: have_you_had_covid_19_vaccination
-      hint: null
+      name: participant_type
+      label: Are You an Athlete or a Coach?
+      hint: Select the role that best describes you for this season.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Athlete
+      - Coach
+      - Other team staff
+      required: true
+    - id: 2
+      name: full_name
+      label: Full Name
+      hint: Enter your first and last name so we can match your responses.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: contact
-      label: have_you_had_contact_with_confirmed_covid_19_case
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
+      name: email
+      label: Email Address
+      hint: We use this to contact you if a follow-up or return-to-play decision is needed.
+      type: email
+      options: []
       required: true
     - id: 4
-      name: symptoms
-      label: are_you_experiencing_any_of_the_following_covid_19_symptoms
-      hint: null
-      type: note
+      name: phone
+      label: Phone Number
+      hint: Optional. Used only if the medical team needs to reach you quickly.
+      type: text
       options: []
       required: false
     - id: 5
-      name: travel
-      label: have_you_traveled_outside_your_country_in_the_last_14_days
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 6
-      name: medical_attention
-      label: have_you_had_any_covid_19_medical_attention_in_last_30_days
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 7
-      name: hospitalization
-      label: have_you_been_hospitalized_during_covid_19_pandemic
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 8
-      name: recovery
-      label: are_you_currently_recovering_from_covid_19
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 9
-      name: form_submit
-      label: submit
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 10
-      name: form_end
-      label: end_of_form
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: note_section
-      label: additional_comments
-      hint: null
+      name: screening_note
+      label: Screening Guidance
+      hint: Answer these questions honestly before each session or event. If you have symptoms or a positive test, stay home and contact your team medical staff.
       type: note
       options: []
       required: false
+    - id: 6
+      name: symptoms
+      label: Do You Currently Have Any COVID-19 Symptoms?
+      hint: This includes fever, a new or worsening cough, shortness of breath, sore throat, or loss of taste or smell.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 7
+      name: symptom_details
+      label: Describe Your Symptoms
+      hint: Only if you answered yes above, list which symptoms you have and since when.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: positive_test
+      label: Have You Tested Positive for COVID-19 in the Last 14 Days?
+      hint: Select yes if you have had a confirmed positive test result in the past two weeks.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: positive_test_date
+      label: Date of Positive Test
+      hint: Only if you answered yes above, enter the date of your positive result.
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: close_contact
+      label: Have You Had Close Contact With a Confirmed COVID-19 Case in the Last 14 Days?
+      hint: Close contact means being within the recommended distance of someone with a confirmed case for a sustained period.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 11
+      name: travel
+      label: Have You Traveled Outside Your Country in the Last 14 Days?
+      hint: Select yes if you have left the country in the past two weeks, for any reason.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
     - id: 12
-      name: email
-      label: email_address
-      hint: null
-      type: email
+      name: travel_details
+      label: Countries or Regions Visited
+      hint: Only if you answered yes above, list the places you visited.
+      type: text
       options: []
       required: false
     - id: 13
-      name: phone
-      label: phone_number
-      hint: null
-      type: text
-      options: []
+      name: hospitalization
+      label: Have You Been Hospitalized for COVID-19?
+      hint: Select yes if you were admitted to hospital because of COVID-19 at any point.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 14
-      name: medical_condition
-      label: do_you_have_any_medical_condition_that_might_be_relevant_to_your_covid_19_status
-      hint: null
-      type: text
-      options: []
+      name: recovering
+      label: Are You Currently Recovering From COVID-19?
+      hint: Select yes if you are still in recovery from a COVID-19 infection.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 15
-      name: travel_history
-      label: travel_history_last_14_days
-      hint: null
+      name: medical_conditions
+      label: Relevant Medical Conditions
+      hint: Optional. List any medical conditions that affect your risk or recovery, such as asthma or heart conditions.
       type: text
       options: []
       required: false
     - id: 16
-      name: contact_trace
-      label: have_you_been_contact_traced
-      hint: null
+      name: vaccination
+      label: Have You Received Any COVID-19 Vaccination?
+      hint: Select yes if you have received one or more doses of a COVID-19 vaccine.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 17
-      name: testing_status
-      label: have_you_been_tested_for_covid_19
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: vaccination_status
-      label: have_you_received_any_vaccination
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: medical_attention
-      label: medical_attention_received
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 20
-      name: hospitalization_status
-      label: have_you_been_hospitalized
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 21
-      name: recovery_status
-      label: are_you_currently_recovering
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 22
-      name: medical_condition_status
-      label: do_you_have_any_medical_conditions
-      hint: null
+      name: vaccination_details
+      label: Vaccine and Date of Last Dose
+      hint: Only if you answered yes above, name the vaccine and the date of your most recent dose.
       type: text
       options: []
       required: false
-    - id: 23
-      name: medical_attention_status
-      label: have_you_received_any_medical_attention
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
+    - id: 18
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add anything else the medical team should know.
+      type: text
+      options: []
       required: false
-    - id: 24
-      name: vaccination_status
-      label: have_you_received_vaccination
-      hint: null
+    - id: 19
+      name: consent
+      label: Data Consent
+      hint: Your responses are health information and are handled confidentially. Choose the option that matches your consent.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: form_end
-      label: end_of_form
-      hint: null
-      type: select_one
-      options:
-      - end of form
-      - back
-      required: false
+      - I consent to my responses being shared with the team medical staff for return-to-play screening
+      - I do not consent
+      required: true

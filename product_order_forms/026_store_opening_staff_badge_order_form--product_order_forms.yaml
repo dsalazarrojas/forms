@@ -1,184 +1,162 @@
 inputSchema:
   type: object
   properties:
-    title: store-opening-staff-badge-order-form
+    title: Store Opening Staff Badge Order Form
     pages:
     - id: 1
-      name: store_opening_form_data
-      label: Staff details
-      hint: null
+      name: staff_names
+      label: Staff Names
+      hint: List the full names of staff members who need badges, separated by commas.
       type: text
       options: []
       required: true
     - id: 2
       name: staff_roles
-      label: Roles
-      hint: null
+      label: Staff Roles
+      hint: Select the roles assigned to the staff members being badged.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Cashier
+      - Sales Associate
+      - Stock Clerk
+      - Shift Manager
+      - Department Lead
+      - Other
       required: true
     - id: 3
       name: shipping_info
-      label: Shipping
-      hint: null
+      label: Shipping Address
+      hint: Address where the finished badges should be shipped, if different from the store address.
       type: text
       options: []
       required: false
     - id: 4
-      name: payments
-      label: Payments
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
       name: payment_method
-      label: Payment method
-      hint: null
+      label: Payment Method
+      hint: Select how this badge order will be paid for.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Credit Card
+      - Bank Transfer
+      - Check
+      - Invoice
       required: true
-    - id: 6
+    - id: 5
       name: payment_terms
-      label: Payment terms
-      hint: null
+      label: Payment Terms
+      hint: Any agreed payment terms, such as net 30 or payment on receipt.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: payment_total
+      label: Payment Total
+      hint: Total amount charged for this badge order.
       type: number
       options: []
       required: true
     - id: 7
-      name: payment_total
-      label: Payment total
-      hint: null
-      type: number
+      name: billing_name
+      label: Billing Name
+      hint: Name the invoice for this order should be addressed to.
+      type: text
       options: []
       required: true
     - id: 8
-      name: store_address
-      label: Store address
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
       name: billing_address
-      label: Billing address
-      hint: null
+      label: Billing Address
+      hint: Address to send the invoice for this badge order.
       type: text
       options: []
       required: true
-    - id: 10
-      name: billing_name
-      label: Billing name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
+    - id: 9
       name: billing_phone
-      label: Billing phone
-      hint: null
+      label: Billing Phone
+      hint: Phone number to use if there are questions about the invoice.
       type: text
       options: []
       required: false
-    - id: 12
+    - id: 10
       name: billing_email
-      label: Billing email
-      hint: null
+      label: Billing Email
+      hint: Email address to send the invoice and payment receipts to.
       type: email
       options: []
       required: false
-    - id: 13
+    - id: 11
       name: store_name
-      label: Store name
-      hint: null
+      label: Store Name
+      hint: Name of the store opening for which these badges are being ordered.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: store_address
+      label: Store Address
+      hint: Street address, city, state, and postal code of the store.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: store_phone
+      label: Store Phone
+      hint: Main phone number for the store.
       type: text
       options: []
       required: true
     - id: 14
-      name: store_phone
-      label: Store phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
       name: store_email
-      label: Store email
-      hint: null
+      label: Store Email
+      hint: Store email address for order confirmations and badge questions.
       type: email
       options: []
       required: true
+    - id: 15
+      name: manager_name
+      label: Manager Name
+      hint: Full name of the store manager responsible for the badge order.
+      type: text
+      options: []
+      required: true
     - id: 16
-      name: store_address
-      label: Store address
-      hint: null
+      name: manager_phone
+      label: Manager Phone
+      hint: Phone number where the store manager can be reached.
       type: text
       options: []
       required: true
     - id: 17
-      name: manager_name
-      label: Manager name
-      hint: null
-      type: text
+      name: manager_email
+      label: Manager Email
+      hint: Email address where the store manager can be reached.
+      type: email
       options: []
       required: true
     - id: 18
-      name: manager_phone
-      label: Manager phone
-      hint: null
+      name: manager_title
+      label: Manager Title
+      hint: Job title of the manager, such as Store Manager or Assistant Manager.
       type: text
       options: []
       required: true
     - id: 19
-      name: manager_email
-      label: Manager email
-      hint: null
-      type: email
+      name: manager_badge_id
+      label: Existing Manager Badge Number
+      hint: Badge number already assigned to the manager, if this is a replacement order.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 20
-      name: manager_title
-      label: Manager title
-      hint: null
+      name: store_owner_name
+      label: Store Owner Name
+      hint: Full name of the store owner or franchisee approving this order.
       type: text
       options: []
       required: true
     - id: 21
-      name: manager_badge_id
-      label: Manager badge ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: manager_badge_number
-      label: Manager badge number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: manager_badge_pin
-      label: Manager badge pin
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: store_owner_name
-      label: Store owner name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
       name: store_owner_phone
-      label: Store owner phone
-      hint: null
+      label: Store Owner Phone
+      hint: Phone number where the store owner can be reached.
       type: text
       options: []
       required: true

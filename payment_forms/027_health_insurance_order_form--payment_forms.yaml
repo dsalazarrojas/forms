@@ -1,207 +1,166 @@
 inputSchema:
   type: object
   properties:
-    title: health_insurance_order_form
+    title: Health Insurance Order Form
     pages:
     - id: 1
-      name: client_name
-      label: Client Name
-      hint: null
-      type: text
+      name: form_intro
+      label: Health Insurance Order
+      hint: Completed by an insurance agent or salesperson to place a health insurance application for a client. It captures the client's details, the chosen plan, the coverage period, and payment preferences. Approval is always subject to the insurer's eligibility and underwriting.
+      type: note
       options: []
       required: false
     - id: 2
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: client_name
+      label: Client name
+      hint: Full name of the person the policy will cover, for example Marco A. Delgado.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: date_of_birth
+      label: Date of birth
+      hint: The client's date of birth in YYYY-MM-DD format, needed for eligibility.
+      type: date
+      options: []
+      required: true
     - id: 4
+      name: phone_number
+      label: Phone number
+      hint: A phone number where the client can be reached, for example 1 555 123 4567.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: email_address
-      label: Email Address
-      hint: null
+      label: Email address
+      hint: Where policy documents and confirmations will be sent, for example marco.delgado@example.com.
       type: email
       options: []
-      required: false
-    - id: 5
-      name: health_insurance_plan
-      label: Health Insurance Plan
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      required: true
     - id: 6
-      name: policy_holder
-      label: Policy Holder
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 7
-      name: policy_status
-      label: Policy Status
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 8
-      name: address
-      label: Address
-      hint: null
+      name: mailing_address
+      label: Mailing address
+      hint: The address where the client receives correspondence, including city and postal code.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: application_date
-      label: Application Date
-      hint: null
-      type: date
+      required: true
+    - id: 7
+      name: insurance_provider
+      label: Insurance provider
+      hint: The insurer the application is being submitted to, for example the provider offering the selected plan.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: health_insurance_plan
+      label: Health insurance plan
+      hint: The type of plan the client is applying for.
+      type: select_one
+      options:
+      - Individual plan
+      - Family plan
+      - Short-term plan
+      - Employer-sponsored plan
+      - Not sure — need help choosing
+      required: true
+    - id: 9
+      name: policy_holder_relationship
+      label: Relationship to policyholder
+      hint: How the client relates to the policyholder, if the policy is not in their name.
+      type: select_one
+      options:
+      - Self
+      - Spouse or partner
+      - Parent
+      - Dependent
+      - Employer
+      - Other
+      required: true
     - id: 10
       name: policy_number
-      label: Policy Number
-      hint: null
+      label: Existing policy number
+      hint: The current policy number if this application renews or replaces an existing policy.
       type: text
       options: []
       required: false
     - id: 11
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: text
+      name: coverage_start_date
+      label: Desired coverage start date
+      hint: The date coverage should begin, in YYYY-MM-DD format.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: insurance_provider
-      label: Insurance Provider
-      hint: null
-      type: text
+      name: coverage_end_date
+      label: Coverage end date
+      hint: The end date for a fixed-term plan. Leave blank for a continuing policy.
+      type: date
       options: []
       required: false
     - id: 13
-      name: application_status
-      label: Application Status
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 14
-      name: coverage_start_date
-      label: Coverage Start Date
-      hint: null
+      name: application_date
+      label: Application date
+      hint: The date this application is submitted, in YYYY-MM-DD format.
       type: date
       options: []
+      required: true
+    - id: 14
+      name: application_status
+      label: Application status
+      hint: The current status of the application as it moves through the insurer's process.
+      type: select_one
+      options:
+      - Application submitted
+      - Under review
+      - Approved
+      - Declined
+      - On hold
       required: false
     - id: 15
-      name: coverage_end_date
-      label: Coverage End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
       name: payment_method
-      label: Payment Method
-      hint: null
+      label: Payment method
+      hint: How the premium will be paid.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Bank transfer
+      - Credit or debit card
+      - Payroll deduction
+      - Check
       - Other
-      required: false
-    - id: 17
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 18
+      required: true
+    - id: 16
       name: payment_frequency
-      label: Payment Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
+      label: Payment frequency
+      hint: How often the premium is paid.
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Annually
+      required: true
+    - id: 17
       name: payment_amount
-      label: Payment Amount
-      hint: null
+      label: Premium amount
+      hint: The expected premium in your local currency, for example 245.00. This is a quote, not a guaranteed rate.
       type: number
       options: []
-      required: false
-    - id: 20
-      name: payment_term
-      label: Payment Term
-      hint: null
+      required: true
+    - id: 18
+      name: payment_status
+      label: Payment status
+      hint: The current status of the first premium payment, if payment has begun.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
+      - Pending
+      - Paid
+      - Overdue
+      - Cancelled
       required: false
-    - id: 21
-      name: policy_holder_relationship
-      label: Policy Holder Relationship
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 22
-      name: coverage_start_date_2
-      label: Coverage Start Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: coverage_end_date_2
-      label: Coverage End Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: payment_status_2
-      label: Payment Status 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 25
-      name: client_address
-      label: Client Address
-      hint: null
+    - id: 19
+      name: comments
+      label: Comments
+      hint: Any notes relevant to the application, such as special client circumstances.
       type: text
       options: []
       required: false

@@ -1,30 +1,39 @@
-# research_publication_appearance_consent_form - Help Guide
+# Research Publication Appearance Consent Form - Help Guide
 
 ## Purpose
-This form is designed to collect consent for the appearance of a research publication. It is used to document the details of a research publication and the consent given by the relevant parties. This information is necessary for maintaining accurate records and ensuring compliance with research publication guidelines.
+
+Research teams use this form to record a participant's written permission before the person appears in a study output such as a journal article, conference talk, poster, or video. The participant (or a guardian, for minors) confirms exactly what may appear — face, voice, name, or other identifying details — and signs with a dated entry. The completed record lets the research team prove consent existed before publication and track its current status.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Select the type of publication (journal, conference, poster, video, or other) for which you are seeking consent.
-2. Enter the name of the publication in the "publication_name" field.
-3. Provide the URL of the publication (if applicable).
-4. Choose how the publication will be made public (face, voice, name, or other).
-5. Select the date when consent was given.
-6. Choose who gave consent (researcher or participant).
-7. Choose the status of the consent (pending, active, or inactive).
+
+1. Enter the participant's name, adding a guardian's name only if the participant is a minor.
+2. Describe where the material will appear by selecting the publication type and entering its title and link if available.
+3. Tick every item the participant agrees may appear, then record the consent date, who signed, and the status.
 
 ## Field-by-Field Explanation
-* **research_publication_appearance_consent_form_page_1**: This field is not applicable as it's not a field on the form.
-* **research_publication_form_consent_given_by**: This field allows you to select who gave consent for the publication. Please choose between "researcher" or "participant".
-* **publication_type**: Select the type of publication for which consent is being sought. Options include "journal", "conference", "poster", "video", or "other".
-* **publication_name**: Enter the name of the publication for which consent is being sought.
-* **publication_url**: If the publication is available online, provide the URL where it can be accessed.
-* **appearance_on_publication**: Choose how the publication will be made public. Options include "face", "voice", "name", or "other".
-* **consent_date**: Enter the date when consent was given for the publication.
-* **consent_given_by**: Select who gave consent for the publication. Options are "researcher" or "participant".
-* **consent_status**: Choose the status of the consent. Options are "pending", "active", or "inactive". 
 
-## Tips
-- Ensure that you are seeking consent for the correct type of publication.
-- Double-check the publication details before submitting the form.
-- If you are unsure about any of the fields, contact your supervisor or colleague for guidance.
+* **Participant Name** (participant_name, Text, required):
+	+ Enter the full name of the research participant whose appearance is covered by this consent.
+* **Guardian Name If Applicable** (guardian_name, Text, optional):
+	+ If the participant is under 18, enter the parent or guardian signing on their behalf. Leave blank otherwise.
+* **Publication Type** (publication_type, Select One, required):
+	+ Choose the kind of output: journal article, conference presentation, poster, video, or other.
+* **Publication Name** (publication_name, Text, required):
+	+ Enter the title of the journal, conference, poster, or video where the material will appear.
+* **Publication Link** (publication_url, Text, optional):
+	+ Paste the web address where the publication can be viewed, if one exists yet.
+* **What May Appear** (appearance_on_publication, Select Multiple, required):
+	+ Select all that apply: face or photo, voice recording, name, or other identifying details.
+* **Consent Date** (consent_date, Date, required):
+	+ Enter the date this consent was discussed and signed.
+* **Consent Given By** (consent_given_by, Select One, required):
+	+ Choose Participant if they signed personally, or Guardian if a parent or guardian signed for them.
+* **Consent Status** (consent_status, Select One, optional):
+	+ Set to Pending until signed, Active once signed, or Inactive if the participant later withdraws permission.
+
+## Before Publishing
+
+- Have your ethics board or IRB approve this wording before collecting signatures. Recording consent on this form does not by itself satisfy your institution's informed-consent requirements.
+- Give participants a plain-language summary of how their image, voice, or quotes will be used, and attach it to the same packet as this form.
+- Explain the withdrawal process up front: tell participants whom to contact to change their status to Inactive and how published material will be handled afterwards.
+- Keep the signed record with the study file for the retention period your institution or funder requires.

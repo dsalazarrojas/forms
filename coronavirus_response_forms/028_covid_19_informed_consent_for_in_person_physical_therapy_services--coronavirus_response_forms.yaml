@@ -1,67 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: covid_19_informed_consent_for_in_person_physical_therapy_services
+    title: COVID-19 Informed Consent for In-Person Physical Therapy
     pages:
     - id: 1
       name: medical_condition
-      label: What Is Your Medical Condition
-      hint: null
+      label: Higher-Risk Conditions
+      hint: Optional - sharing any of these helps your therapist take extra precautions during in-person visits. Select all that apply.
       type: select_multiple
       options:
-      - Option 1
-      - Other
+      - Heart or lung condition
+      - Diabetes
+      - Weakened immune system
+      - Pregnancy
+      - None of these
+      - Prefer not to answer
       required: false
     - id: 2
       name: contact_method
-      label: How Do You Wish To Be Contacted
-      hint: null
+      label: Preferred Contact Method
+      hint: How the clinic should reach you about appointments, screening updates, or your consent.
       type: select_one
       options:
-      - Option 1
-      - Other
+      - Phone call
+      - Text message
+      - Email
       required: true
     - id: 3
       name: patient_name
-      label: What Is Your Name
-      hint: null
+      label: Your Full Name
+      hint: The patient's full legal name as it appears on clinic records.
       type: text
       options: []
       required: true
     - id: 4
       name: contact_number
       label: Contact Number
-      hint: null
+      hint: A phone number the clinic can reach during business hours, including area code.
       type: text
       options: []
       required: true
     - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Optional - used for appointment confirmations and sending clinic safety policies.
       type: email
       options: []
       required: false
     - id: 6
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
+      hint: Who the clinic should call if you have an emergency during a visit.
       type: text
       options: []
       required: false
     - id: 7
       name: emergency_contact_relationship
-      label: Relationship To Patient
-      hint: null
+      label: Relationship to Patient
+      hint: How your emergency contact is related to you.
       type: select_one
       options:
-      - Option 1
+      - Spouse or partner
+      - Parent or guardian
+      - Adult child
+      - Sibling
+      - Friend
       - Other
       required: false
     - id: 8
       name: emergency_contact_number
       label: Emergency Contact Number
-      hint: null
+      hint: The phone number for your emergency contact, including area code.
       type: text
       options: []
       required: false
+    - id: 9
+      name: covid_consent_acknowledgment
+      label: Consent Acknowledgment
+      hint: Review the clinic's current COVID-19 safety protocols before answering. Your therapist can answer questions before your first visit.
+      type: select_one
+      options:
+      - I consent to in-person physical therapy under the clinic's current safety protocols
+      - I do not consent - please contact me to discuss telehealth options
+      required: true

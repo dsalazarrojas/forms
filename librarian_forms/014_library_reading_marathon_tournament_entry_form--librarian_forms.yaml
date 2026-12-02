@@ -6,189 +6,151 @@ inputSchema:
     - id: 1
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Enter the full name of the reader taking part in the reading marathon.
       type: text
       options: []
       required: true
     - id: 2
       name: age
       label: Age
-      hint: null
+      hint: Enter the participant's age so we can assign the correct reading category.
       type: number
       options: []
       required: true
     - id: 3
       name: participant_email
       label: Participant Email
-      hint: null
+      hint: Enter the email where we can send confirmation and results. For minors, use a parent's email.
       type: email
       options: []
       required: true
     - id: 4
+      name: participant_grade
+      label: School Grade or Reading Level
+      hint: Select the participant's current grade or the closest reading category.
+      type: select_one
+      options:
+      - Kindergarten
+      - Grade 1
+      - Grade 2
+      - Grade 3
+      - Grade 4
+      - Grade 5
+      - Grade 6
+      - Grade 7
+      - Grade 8
+      - Grade 9
+      - Grade 10
+      - Grade 11
+      - Grade 12
+      - Adult Reader
+      required: true
+    - id: 5
       name: school_name
       label: School Name
-      hint: null
+      hint: If the participant is a student, enter their school name. Leave blank if they are not currently enrolled.
       type: text
       options: []
       required: false
-    - id: 5
-      name: participant_school_grade
-      label: Participant School Grade
-      hint: null
+    - id: 6
+      name: library_permission
+      label: Library Participation Permission
+      hint: A parent or guardian must confirm that the participant has permission to join the library reading marathon.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 6
-      name: participant_grade_year
-      label: Participant Grade Year
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 7
-      name: library_permission
-      label: Library Permission
-      hint: null
+      name: participant_permission
+      label: Participant Agreement
+      hint: Confirm that the participant agrees to the event rules, such as the reading log and schedule.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 8
-      name: participant_permission
-      label: Participant Permission
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 9
-      name: librarian_permission
-      label: Librarian Permission
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 10
       name: acknowledgement
       label: Acknowledgement
-      hint: null
+      hint: By submitting, the participant and their parent or guardian acknowledge the event rules and consent to being contacted about the tournament.
       type: note
       options: []
       required: true
+    - id: 9
+      name: librarian_name
+      label: Library Contact Name
+      hint: Enter the name of the librarian who can be contacted about this entry.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: librarian_email
+      label: Library Contact Email
+      hint: Enter the email address for the library contact responsible for this entry.
+      type: email
+      options: []
+      required: true
     - id: 11
-      name: participant_organisation
-      label: Participant Organisation
-      hint: null
+      name: librarian_phone
+      label: Library Contact Phone
+      hint: Enter a phone number for the library contact, including area code.
       type: text
       options: []
       required: true
     - id: 12
-      name: participant_organisation_type
-      label: Participant Organisation Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: organisation_name
+      label: Participating Organization Name
+      hint: Enter the name of the school or organization sponsoring the participant, if any.
+      type: text
+      options: []
+      required: false
     - id: 13
-      name: participant_organisation_email
-      label: Participant Organisation Email
-      hint: null
+      name: organisation_phone
+      label: Organization Phone
+      hint: Optional. Enter the organization's phone number if you want it on the entry record.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: organisation_email
+      label: Organization Email
+      hint: Optional. Enter the organization's email address if you want it on the entry record.
       type: email
       options: []
-      required: true
-    - id: 14
-      name: librarian_name
-      label: Librarian Name
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false
     - id: 15
-      name: librarian_phone
-      label: Librarian Phone
-      hint: null
+      name: organisation_website
+      label: Organization Website
+      hint: Optional. Enter the organization's website if you would like it listed with the entry.
       type: text
       options: []
-      required: true
+      required: false
     - id: 16
-      name: participant_organisation_phone
-      label: Participant Organisation Phone
-      hint: null
+      name: organisation_address
+      label: Organization Address
+      hint: Optional. Enter the street address of the participating organization.
       type: text
       options: []
-      required: true
+      required: false
     - id: 17
-      name: participant_website
-      label: Participant Website
-      hint: null
+      name: organisation_city
+      label: Organization City
+      hint: Optional. Enter the city where the participating organization is located.
       type: text
       options: []
       required: false
     - id: 18
-      name: participant_organisation_website
-      label: Participant Organisation Website
-      hint: null
+      name: organisation_state
+      label: Organization State or Province
+      hint: Optional. Enter the state or province where the participating organization is located.
       type: text
       options: []
       required: false
     - id: 19
-      name: librarian_organisation_website
-      label: Librarian Organisation Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: participant_organisation_address
-      label: Participant Organisation Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: participant_organisation_address_line_2
-      label: Participant Organisation Address Line 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: participant_organisation_city
-      label: Participant Organisation City
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: participant_organisation_state
-      label: Participant Organisation State
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 24
-      name: participant_organisation_postal_code
-      label: Participant Organisation Postal Code
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: participant_organisation_postal_code_2
-      label: Participant Organisation Postal Code 2
-      hint: null
+      name: organisation_postal_code
+      label: Organization Postal Code
+      hint: Optional. Enter the postal or ZIP code of the participating organization.
       type: text
       options: []
       required: false

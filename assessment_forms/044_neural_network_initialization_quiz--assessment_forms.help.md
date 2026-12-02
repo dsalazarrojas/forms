@@ -1,34 +1,26 @@
-# neural_network_initialization_quiz - Help Guide
+# Neural Network Initialization Concepts Quiz - Help Guide
+
 ## Purpose
-The neural_network_initialization_quiz form is a series of questions designed to test your understanding of neural network initialization concepts. This form is meant to be completed by individuals with a basic understanding of machine learning concepts, but no prior knowledge of neural networks is assumed.
+
+This quiz checks understanding of why and how neural network weights are initialized, including common strategies such as Xavier-Glorot and Kaiming initialization and their effects on training stability. It is intended for students or practitioners who have a basic familiarity with machine learning and want to test and reinforce their knowledge of initialization concepts.
 
 ## How To Complete This Form
-- Read each question carefully and choose the most appropriate answer from the available options.
-- Select one or more options per question, depending on the type of question (select_one or select_multiple).
-- Fill out all questions to the best of your ability.
-- There are 7 questions in total, each addressing a different topic related to neural network initialization.
+
+Read the overview note, then answer each multiple-choice question by selecting the best option (or all that apply for the two multi-select questions). Choose the answer that most accurately reflects the concept, even if the wording differs slightly from a textbook you have seen. Use the optional confidence question at the end to reflect on what to review next.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (``, `note`, required: false): This section provides a brief introduction to the form and its purpose. It is not a question and should not be answered, but rather read and acknowledged.
-* **What is the main goal of weight initialization** (`question_1`, `select_one`, required: false):
-	+ This question tests your understanding of the purpose of weight initialization in neural networks.
-	+ Choose "Yes" if you believe weight initialization is important, and "No" if you think it's not.
-* **Which type of initialization is used for convolutional neural networks** (`question_2`, `select_multiple`, required: false):
-	+ This question assesses your knowledge of initialization techniques specific to convolutional neural networks.
-	+ Choose "Yes" if the technique is used, and "No" if it's not.
-* **What is the main difference between Xavier-Glorot and Kaiming initialization** (`question_3`, `select_one`, required: false):
-	+ This question examines your understanding of the differences between Xavier-Glorot and Kaiming initialization.
-	+ Choose "Yes" if you think there's a difference, and "No" if you don't.
-* **What is the effect of incorrect initialization on model performance** (`question_4`, `select_one`, required: false):
-	+ This question evaluates your awareness of the potential consequences of suboptimal weight initialization.
-	+ Choose "Yes" if you believe incorrect initialization can impact model performance, and "No" if you don't.
-* **Which initialization technique is most commonly used for recurrent neural networks** (`question_5`, `select_one`, required: false):
-	+ This question tests your knowledge of initialization techniques for recurrent neural networks.
-	+ Choose "Yes" if you think a specific technique is the most commonly used.
-* **What is the role of initialization in hyperparameter tuning** (`question_6`, `select_one`, required: false):
-	+ This question assesses your understanding of the relationship between initialization and hyperparameter tuning.
-	+ Choose "Yes" if you believe initialization plays a role, and "No" if you don't.
-* **What is the impact of initialization on model interpretability** (`question_7`, `select_multiple`, required: false):
-	+ This question examines your understanding of the effect of initialization on model interpretability.
-	+ Choose "Yes" if you think initialization affects model interpretability, and "No" if you don't.
+- **About This Quiz** (note): An overview of the quiz scope and how answers will be scored. Read before starting.
+- **Your Name** (text, optional): Enter your name if you want personalized feedback; leave blank for anonymous practice.
+- **What is the primary goal of weight initialization?** (select one, required): Choose the purpose that initialization serves at the start of training.
+- **Which initialization is most commonly recommended for convolutional layers with ReLU?** (select one, required): Choose the strategy best suited to ReLU-activated convolutional layers.
+- **What is the key difference between Xavier-Glorot and Kaiming initialization?** (select one, required): Identify how the two methods differ in their assumptions about activations.
+- **What can happen if weights are poorly initialized?** (select one, required): Choose the training problem most associated with poor initialization.
+- **Which initialization approach is often used for recurrent networks?** (select one, required): Choose the method that helps preserve gradients across time steps.
+- **How does initialization relate to hyperparameter tuning?** (select multiple, required): Check all statements that correctly describe the relationship.
+- **How does weight initialization affect model interpretability?** (select multiple): Check all statements that accurately describe the effect on interpretability.
+- **How confident do you feel about neural network initialization after this quiz?** (select one, optional): Rate your confidence to guide further study.
+
+## Before publishing
+
+This is a study aid that tests conceptual understanding; it does not certify expertise, predict model performance, or replace hands-on experimentation with real networks. If you will grade or rank participants, publish the scoring rubric and review the answer key with someone who teaches or works with neural networks to confirm accuracy. Keep any named responses private and let participants know whether results are anonymous, how long data is retained, and whether they can retake the quiz. Present the quiz as educational practice rather than professional credentialing.

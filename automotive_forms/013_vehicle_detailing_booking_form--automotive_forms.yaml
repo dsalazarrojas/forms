@@ -1,95 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle detailing booking form
+    title: Vehicle Detailing Booking Form
     pages:
     - id: 1
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Customer Full Name
+      hint: Enter your full name as it should appear on the booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_make
-      label: Vehicle Make
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter the best phone number to reach you about this appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: vehicle_model
-      label: Vehicle Model
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Enter your email address for booking confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: vehicle_year
-      label: Vehicle Year
-      hint: null
-      type: number
+      name: customer_address
+      label: Service Address or Drop-Off Location
+      hint: Enter where the service will take place or where you will drop off the vehicle.
+      type: text
       options: []
       required: false
     - id: 5
+      name: vehicle_make
+      label: Vehicle Make
+      hint: Enter the vehicle make (e.g., Toyota, Ford).
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: vehicle_model
+      label: Vehicle Model
+      hint: Enter the vehicle model (e.g., Camry, Mustang).
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Enter the model year (e.g., 2020).
+      type: number
+      options: []
+      required: true
+    - id: 8
       name: service_type
       label: Service Type
-      hint: null
+      hint: Select the detailing service you would like to book.
       type: select_one
       options:
-      - Vehicle Inspection
-      - Detailing
-      - Polishing
-      - Other
-      required: false
-    - id: 6
+      - Exterior wash and wax
+      - Interior deep clean
+      - Full detailing package
+      - Paint polishing and protection
+      - Other (describe in notes)
+      required: true
+    - id: 9
       name: service_date
-      label: Service Date
-      hint: null
+      label: Preferred Service Date
+      hint: Select your preferred date for the service.
       type: date
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 10
       name: service_time
-      label: Service Time
-      hint: null
+      label: Preferred Service Time
+      hint: Select your preferred time. Final time will be confirmed by the shop.
       type: time
       options: []
       required: false
-    - id: 8
-      name: customer_phone
-      label: Customer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 11
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_multiple
-      options:
-      - chatjimmy
-      - other user
-      required: false
-    - id: 12
-      name: customer_address
-      label: Customer Address
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any details about the vehicle condition, special requests, or access instructions.
       type: text
       options: []
       required: false

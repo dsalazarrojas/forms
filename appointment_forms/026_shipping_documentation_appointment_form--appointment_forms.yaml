@@ -1,85 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: shipping_documentation_appointment_form
+    title: Shipping Documentation Appointment Form
     pages:
     - id: 1
-      name: form_section_1
-      label: form_section_1
-      hint: null
+      name: shipper_name
+      label: Shipper or Company Name
+      hint: Enter the legal or business name of the shipper.
       type: text
       options: []
       required: true
     - id: 2
-      name: shipper_name
-      label: shipper_name
-      hint: null
+      name: contact_person
+      label: Contact Person
+      hint: Enter the full name of the person handling the shipment.
       type: text
       options: []
       required: true
     - id: 3
-      name: contact_person
-      label: contact_person
-      hint: null
+      name: contact_number
+      label: Contact Phone
+      hint: Enter the best phone number to reach the contact person.
       type: text
       options: []
       required: true
     - id: 4
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
       name: email_address
-      label: email_address
-      hint: null
+      label: Email Address
+      hint: Enter an email for documentation and confirmation.
       type: email
       options: []
       required: true
-    - id: 6
+    - id: 5
       name: shipper_type
-      label: shipper_type
-      hint: null
+      label: Shipment Type
+      hint: Select the type of shipment.
       type: select_one
       options:
-      - shipper 1
-      - shipper 2
-      - shipper 3
+      - Import
+      - Export
+      - Domestic
+      - Transit or Transshipment
       required: true
-    - id: 7
+    - id: 6
       name: documentation_date
-      label: documentation_date
-      hint: null
+      label: Documentation Date
+      hint: Choose the date for document processing.
       type: date
       options: []
       required: true
-    - id: 8
+    - id: 7
       name: start_time
-      label: start_time
-      hint: null
+      label: Appointment Start Time
+      hint: When should the appointment begin?
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: end_time
+      label: Appointment End Time
+      hint: When should the appointment end?
       type: time
       options: []
       required: true
     - id: 9
-      name: end_time
-      label: end_time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
       name: assigned_user
-      label: assigned_user
-      hint: null
+      label: Assigned Staff Member
+      hint: Enter the staff member handling this documentation, if known.
       type: text
       options: []
-      required: true
+      required: false
+    - id: 10
+      name: notes
+      label: Additional Notes
+      hint: Add any special instructions or document references.
+      type: text
+      options: []
+      required: false

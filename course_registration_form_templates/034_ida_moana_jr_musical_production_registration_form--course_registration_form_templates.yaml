@@ -1,189 +1,173 @@
 inputSchema:
   type: object
   properties:
-    title: ida_moana_jr_musical_production_registration_form
+    title: Moana Jr. Musical Production Registration
     pages:
     - id: 1
       name: student_name
-      label: Student Name
-      hint: null
+      label: Student's Full Name
+      hint: The student who will participate in the production, as it should appear in the playbill.
       type: text
       options: []
       required: true
     - id: 2
       name: student_email
-      label: Email
-      hint: null
+      label: Student Email Address
+      hint: Optional - only if your student checks their own email.
       type: email
       options: []
-      required: true
+      required: false
     - id: 3
       name: student_phone
-      label: Phone
-      hint: null
+      label: Student Phone Number
+      hint: Optional - older students only.
       type: text
       options: []
       required: false
     - id: 4
       name: production_name
-      label: Production Name
-      hint: null
+      label: Production Name and Term
+      hint: Which show and term you are registering for, e.g. Moana Jr. - Fall 2026.
       type: text
       options: []
       required: true
     - id: 5
       name: role
-      label: Role
-      hint: null
+      label: Student's Grade Level
+      hint: Casting groups rehearse by grade band, so this determines your rehearsal block.
       type: select_one
       options:
-      - Lead
-      - Supporting
-      - Ensemble
+      - Kindergarten - 2nd grade
+      - 3rd - 5th grade
+      - 6th - 8th grade
+      - 9th - 12th grade
       required: true
     - id: 6
       name: role_other
-      label: Other Role
-      hint: null
+      label: Previous Theater Experience
+      hint: Optional - school shows, community theater, choir, dance, or none at all. Everyone is welcome.
       type: text
       options: []
       required: false
     - id: 7
       name: director
-      label: Director
-      hint: null
+      label: Rehearsal Day Preference
+      hint: Pick the rehearsal block your family can reliably attend each week.
       type: select_one
       options:
-      - Director 1
-      - Director 2
-      - Director 3
+      - Weekday afternoons (right after school)
+      - Weekday evenings
+      - Saturday mornings
       required: true
     - id: 8
       name: teacher
-      label: Teacher
-      hint: null
+      label: T-Shirt Size
+      hint: For the included cast shirt. When in doubt, size up.
       type: select_one
       options:
-      - Teacher 1
-      - Teacher 2
-      - Teacher 3
-      required: true
+      - Youth S
+      - Youth M
+      - Youth L
+      - Adult S
+      - Adult M
+      - Adult L
+      - Adult XL
+      required: false
     - id: 9
       name: class
-      label: Class
-      hint: null
+      label: Homeroom or Classroom Teacher
+      hint: Helps us deliver permission slips and reminders to the right classroom.
       type: text
       options: []
       required: true
     - id: 10
       name: school
-      label: School
-      hint: null
+      label: School Name
+      hint: The school your student attends.
       type: text
       options: []
       required: true
     - id: 11
       name: parent_name
-      label: Parent Name
-      hint: null
+      label: Parent or Guardian Name
+      hint: The primary contact for production updates.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: parent_email
-      label: Parent Email
-      hint: null
+      label: Parent or Guardian Email
+      hint: Where rehearsal schedules, costume lists, and changes will be sent.
       type: email
       options: []
       required: true
     - id: 13
       name: parent_phone
-      label: Parent Phone
-      hint: null
+      label: Parent or Guardian Phone
+      hint: A mobile number we can reach during rehearsal hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: guardian_name
-      label: Guardian Name
-      hint: null
+      label: Second Guardian Name (Optional)
+      hint: Only if another guardian should also receive updates.
       type: text
       options: []
       required: false
     - id: 15
       name: guardian_email
-      label: Guardian Email
-      hint: null
+      label: Second Guardian Email
+      hint: Optional.
       type: email
       options: []
       required: false
     - id: 16
       name: guardian_phone
-      label: Guardian Phone
-      hint: null
+      label: Second Guardian Phone
+      hint: Optional.
       type: text
       options: []
       required: false
     - id: 17
       name: performance_date
-      label: Performance Date
-      hint: null
+      label: Audition Date You Will Attend
+      hint: Choose one of the published audition dates for your grade band.
       type: date
       options: []
       required: true
     - id: 18
       name: performance_time
-      label: Performance Time
-      hint: null
+      label: Audition Time Slot Preference
+      hint: If your program uses sign-up slots, enter your preferred time; otherwise leave blank.
       type: time
       options: []
-      required: true
+      required: false
     - id: 19
       name: venue
-      label: Venue
-      hint: null
+      label: Allergies or Medical Notes for Staff
+      hint: Anything our staff should know during long rehearsal days, e.g. food allergies, inhaler use.
       type: text
       options: []
-      required: true
+      required: false
     - id: 20
       name: notes
-      label: Notes
-      hint: null
+      label: Welcome
+      hint: Register here to join the cast of this term's musical. Every registered student gets a role - auditions decide casting, not whether you're in the show!
       type: note
       options: []
       required: false
     - id: 21
       name: submitted_by
-      label: Submitted By
-      hint: null
+      label: Your Relationship to the Student
+      hint: For example Mother, Father, Grandparent, Guardian.
       type: text
       options: []
       required: true
     - id: 22
       name: submitted_on
-      label: Submitted On
-      hint: null
+      label: Student's Date of Birth
+      hint: Used to confirm grade-band placement.
       type: date
-      options: []
-      required: true
-    - id: 23
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: updated_on
-      label: Updated On
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 25
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
       options: []
       required: true

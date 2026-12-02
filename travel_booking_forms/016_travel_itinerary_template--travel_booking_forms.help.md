@@ -1,55 +1,49 @@
-# travel_itinerary_template - Help Guide
+# Travel Itinerary Intake Form - Help Guide
 
 ## Purpose
-The purpose of this form is to collect information about travel itineraries, including travel agency, travel type, dates, duration, destination, and other relevant details.
+
+This form collects the trip details a travel agent needs to build a personalized itinerary for a traveler. Travelers provide their contact information, destination, dates, group size, and preferences, and describe what they want out of the trip. The agent uses the responses to plan transportation, lodging, and activities that match the traveler's budget and interests.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the travel agency from the options provided.
-2. Choose the type of travel (Hotel, Resort, AirBNB, etc.).
-3. Enter the travel dates in the format of YYYY-MM-DD.
-4. Enter the duration of the trip in days.
-5. Select the destination (Paris, Rome, Tokyo, Sydney, etc.).
-6. Enter a brief description of the trip.
-7. Enter any additional trip details.
-8. If applicable, enter the dates and duration of any subsequent travel segments.
-9. Select the destination and enter a brief description of each segment.
-10. Enter any additional segment details.
-11. Enter the cost of the trip.
-12. Enter contact details (phone number and email).
-13. Enter any additional agency information (if applicable).
-14. Enter a description of any event or activity (if applicable).
-15. Enter the dates and start time of the event.
-16. Enter the duration of the event in hours.
-17. Enter the location of the event.
-18. Enter the name and contact information of the event organizer.
-19. Enter any additional event details.
+1. Answer the required fields, marked with an asterisk (*) after each label.
+2. Enter your contact details first so the agent can confirm the itinerary with you.
+3. Describe your destination, dates, and the number of travelers as precisely as you can.
+4. Share your budget and any special requests — these help the agent tailor the plan.
+5. Click submit to send your trip information to the agent.
 
 ## Field-by-Field Explanation
 
-* **Travel Agency** (`1`, `text`, optional): Enter the name of the travel agency you are booking with.
-* **Travel Type** (`2`, `select_one`, optional): Choose the type of travel (Hotel, Resort, AirBNB, etc.).
-* **Travel Dates** (`3`, `date`, optional): Enter the travel dates in the format of YYYY-MM-DD.
-* **Travel Duration** (`4`, `number`, optional): Enter the duration of the trip in days.
-* **Destination** (`5`, `select_one`, optional): Select the destination (Paris, Rome, Tokyo, Sydney, etc.).
-* **Description** (`6`, `text`, optional): Enter a brief description of the trip.
-* **Trip Details** (`7`, `text`, optional): Enter any additional trip details.
-* **Travel Dates 2** (`8`, `date`, optional): If applicable, enter the dates of any subsequent travel segments.
-* **Travel Duration 2** (`9`, `number`, optional): If applicable, enter the duration of any subsequent travel segments.
-* **Destination 2** (`10`, `select_one`, optional): If applicable, select the destination of any subsequent travel segments.
-* **Description 2** (`11`, `text`, optional): If applicable, enter a brief description of any subsequent travel segments.
-* **Trip Details 2** (`12`, `text`, optional): If applicable, enter any additional trip details.
-* **Travel Cost** (`13`, `number`, optional): Enter the cost of the trip.
-* **Contact Details** (`14`, `text`, optional): Enter your contact phone number.
-* **Contact Phone** (`15`, `text`, optional): Enter your contact phone number again (use if different from the previous field).
-* **Contact Email** (`16`, `email`, optional): Enter your contact email.
-* **Travel Agency** (`17`, `text`, optional): If applicable, enter the name of the travel agency.
-* **Event Description** (`18`, `text`, optional): Enter a description of any event or activity (if applicable).
-* **Event Dates** (`19`, `date`, optional): Enter the dates of the event.
-* **Event Start Time** (`20`, `time`, optional): Enter the start time of the event.
-* **Event Duration** (`21`, `number`, optional): Enter the duration of the event in hours.
-* **Event Location** (`22`, `text`, optional): Enter the location of the event.
-* **Event Organizer** (`23`, `text`, optional): Enter the name and contact information of the event organizer.
-* **Event Details** (`24`, `text`, optional): Enter any additional event details.
-* **Travel Agent** (`25`, `text`, optional): Enter any additional agency information (if applicable).
+* **Your Name** (`traveler_name`, text, *required*):
+	+ Enter the full name of the primary traveler so the agent can address you correctly.
+* **Your Email** (`traveler_email`, email, *required*):
+	+ Enter an email address where the finalized itinerary and confirmations can be sent.
+* **Your Phone Number** (`traveler_phone`, text, *required*):
+	+ Enter a phone number where the agent can reach you while planning the trip.
+* **What is the purpose of this trip?** (`travel_type`, select_one, *required*):
+	+ Pick the option that best describes why you're traveling, such as Business or Vacation. Choose Other if none fit.
+* **Departure City** (`departure_city`, text, *required*):
+	+ Enter the city and country you will be traveling from.
+* **Destination** (`destination`, text, *required*):
+	+ Enter the city and country you want to visit. You can name more than one place in the Tell Us About Your Trip field.
+* **Departure Date** (`departure_date`, date, *required*):
+	+ Select the date your trip begins.
+* **Return Date** (`return_date`, date, *required*):
+	+ Select the date your trip ends.
+* **Number of Travelers** (`number_of_travelers`, number, *required*):
+	+ Enter the total number of people traveling, including children.
+* **Preferred Accommodation** (`accommodation_type`, select_one, *optional*):
+	+ Choose the type of lodging you prefer — hotel, resort, vacation rental, or hostel — or select No preference.
+* **Trip Budget** (`trip_budget`, number, *optional*):
+	+ Enter the approximate total budget for the trip if you have one in mind. Leave blank if you'd rather discuss it with the agent.
+* **Tell Us About Your Trip** (`trip_description`, text, *required*):
+	+ Describe what you want to see and do, your travel style, and anything else that will help the agent build your itinerary.
+* **Special Requests** (`special_requests`, text, *optional*):
+	+ Note dietary needs, accessibility requirements, celebrations, or must-see stops.
+
+## Before Publishing
+
+- Make clear on the form that submitting it requests a quote or itinerary and does not reserve flights, hotels, or tours. Travelers should not assume their trip is booked until the agent confirms it separately.
+- This form collects personal data (name, email, phone) and trip preferences. State how long you retain submissions and how travelers can ask to have their information removed, and use an HTTPS form endpoint.
+- Confirm the purpose-of-trip and accommodation options match the kinds of trips you actually arrange before going live, so responses sort cleanly in your reports.
+- Trip budget and special requests are optional on purpose — price-sensitive travelers may prefer to discuss budget directly. Avoid making them required if you want to encourage more responses.

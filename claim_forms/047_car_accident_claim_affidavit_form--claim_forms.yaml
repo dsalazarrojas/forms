@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -5,177 +16,176 @@ inputSchema:
     pages:
     - id: 1
       name: intro_header
-      label: -- Car Accident Claim Affidavit --
-      hint: null
+      label: Car Accident Claim Affidavit
+      hint: "A sworn statement of the facts of your car accident claim."
       type: note
       options: []
       required: false
     - id: 2
       name: intro_text
-      label: File a car accident claim affidavit. Provide accurate details of the
-        incident and declaration under oath.
-      hint: null
+      label: File a car accident claim affidavit. Provide accurate details of the incident and declaration under oath.
+      hint: "Complete every section with accurate details and sign below."
       type: note
       options: []
       required: false
     - id: 3
       name: claimant_info_header
-      label: -- Claimant Information --
-      hint: null
+      label: Claimant Information
+      hint: "About the person filing this claim."
       type: note
       options: []
       required: false
     - id: 4
       name: first_name
       label: First Name
-      hint: Your first name
+      hint: "Your legal first name as it appears on your driver's license."
       type: text
       options: []
       required: true
     - id: 5
       name: last_name
       label: Last Name
-      hint: Your last name
+      hint: "Your legal last name as it appears on your driver's license."
       type: text
       options: []
       required: true
     - id: 6
       name: date_of_birth
       label: Date of Birth
-      hint: Your birthday
+      hint: "Your date of birth as shown on your identification documents."
       type: date
       options: []
       required: true
     - id: 7
       name: drivers_license
       label: Driver's License Number
-      hint: License number
+      hint: "Enter your driver's license number exactly as printed on your license."
       type: text
       options: []
       required: true
     - id: 8
       name: license_state
       label: License State/Province
-      hint: Issuing state
+      hint: "The state or province that issued your driver's license."
       type: text
       options: []
       required: true
     - id: 9
       name: email_address
       label: Email Address
-      hint: Your email
+      hint: "The email address where you want claim correspondence sent."
       type: email
       options: []
       required: true
     - id: 10
       name: phone_number
       label: Phone Number
-      hint: Contact number
+      hint: "The phone number where you can be reached about this claim."
       type: text
       options: []
       required: true
     - id: 11
       name: insurance_info
       label: Insurance Company Name
-      hint: Insurance provider
+      hint: "The name of your insurance provider, as shown on your policy."
       type: text
       options: []
       required: false
     - id: 12
       name: policy_number
       label: Insurance Policy Number
-      hint: Policy number
+      hint: "Your insurance policy number as shown on your policy documents."
       type: text
       options: []
       required: false
     - id: 13
       name: vehicle_info_header
-      label: -- Vehicle Information --
-      hint: null
+      label: Vehicle Information
+      hint: "About the vehicle involved in the accident."
       type: note
       options: []
       required: false
     - id: 14
       name: vehicle_year
       label: Vehicle Year
-      hint: Year manufactured
+      hint: "The model year of your vehicle."
       type: number
       options: []
       required: true
     - id: 15
       name: vehicle_make
       label: Vehicle Make
-      hint: Brand
+      hint: "The brand of your vehicle (for example, Toyota or Ford)."
       type: text
       options: []
       required: true
     - id: 16
       name: vehicle_model
       label: Vehicle Model
-      hint: Model
+      hint: "The model name of your vehicle (for example, Corolla or F-150)."
       type: text
       options: []
       required: true
     - id: 17
       name: vehicle_vin
       label: Vehicle Identification Number (VIN)
-      hint: VIN
+      hint: "The 17-character VIN printed on your vehicle registration and dashboard."
       type: text
       options: []
       required: true
     - id: 18
       name: license_plate
       label: License Plate Number
-      hint: Plate
+      hint: "The license plate number of your vehicle."
       type: text
       options: []
       required: true
     - id: 19
       name: accident_details_header
-      label: -- Accident Details --
-      hint: null
+      label: Accident Details
+      hint: "About the accident itself."
       type: note
       options: []
       required: false
     - id: 20
       name: accident_date
       label: Date of Accident
-      hint: When accident occurred
+      hint: "The date the accident occurred."
       type: date
       options: []
       required: true
     - id: 21
       name: accident_time
       label: Time of Accident
-      hint: Approximate time
+      hint: "The approximate time the accident occurred."
       type: time
       options: []
       required: true
     - id: 22
       name: accident_location
       label: Location of Accident
-      hint: Street address or description
+      hint: "The street address, intersection, or a clear description of where the accident happened."
       type: text
       options: []
       required: true
     - id: 23
       name: city
       label: City
-      hint: City
+      hint: "The city where the accident occurred."
       type: text
       options: []
       required: true
     - id: 24
       name: state
       label: State/Province
-      hint: State or province
+      hint: "The state or province where the accident occurred."
       type: text
       options: []
       required: true
     - id: 25
       name: accident_type
       label: Type of Accident
-      hint: Select one
+      hint: "Select the category that best describes the accident."
       type: select_one
       options:
       - Collision with vehicle
@@ -188,21 +198,21 @@ inputSchema:
     - id: 26
       name: accident_description
       label: Detailed Description of Accident
-      hint: What happened
+      hint: "Describe the sequence of events leading up to the accident in your own words."
       type: text
       options: []
       required: true
     - id: 27
       name: other_vehicle_header
-      label: -- Other Vehicle Information --
-      hint: null
+      label: Other Vehicle Information
+      hint: "About the other vehicle involved, if any."
       type: note
       options: []
       required: false
     - id: 28
       name: other_vehicle_involved
       label: Other Vehicle Involved?
-      hint: Select one
+      hint: "Select Yes if another vehicle was involved."
       type: select_one
       options:
       - 'Yes'
@@ -211,42 +221,42 @@ inputSchema:
     - id: 29
       name: other_driver_name
       label: Other Driver Name
-      hint: If applicable
+      hint: "The full name of the other driver, if another vehicle was involved."
       type: text
       options: []
       required: false
     - id: 30
       name: other_vehicle_info
       label: Other Vehicle Make, Model, Year
-      hint: Description
+      hint: "The make, model, and year of the other vehicle."
       type: text
       options: []
       required: false
     - id: 31
       name: other_license_plate
       label: Other Vehicle License Plate
-      hint: Plate number
+      hint: "The license plate of the other vehicle."
       type: text
       options: []
       required: false
     - id: 32
       name: damage_header
-      label: -- Damage and Injuries --
-      hint: null
+      label: Damage and Injuries
+      hint: "About the damage and any injuries."
       type: note
       options: []
       required: false
     - id: 33
       name: vehicle_damage
       label: Vehicle Damage Description
-      hint: Describe damage
+      hint: "Describe the damage to your vehicle."
       type: text
       options: []
       required: true
     - id: 34
       name: injuries
       label: Any Injuries to Persons?
-      hint: Select one
+      hint: "Select Yes if anyone was injured in the accident."
       type: select_one
       options:
       - 'Yes'
@@ -255,14 +265,14 @@ inputSchema:
     - id: 35
       name: injury_details
       label: Injury Details
-      hint: Describe injuries
+      hint: "Describe any injuries to you, your passengers, or others."
       type: text
       options: []
       required: false
     - id: 36
       name: police_report
       label: Police Report Filed?
-      hint: Select one
+      hint: "Select Yes if a police report was filed, or In progress if it is pending."
       type: select_one
       options:
       - 'Yes'
@@ -272,16 +282,30 @@ inputSchema:
     - id: 37
       name: police_report_number
       label: Police Report Number (if filed)
-      hint: Report number
+      hint: "The police report number, if one was issued."
       type: text
       options: []
       required: false
     - id: 38
       name: affidavit_declaration
       label: I declare under oath that the information provided is true and accurate
-      hint: Required
+      hint: "Select 'Yes, I declare' to confirm the information above is true and accurate to the best of your knowledge."
       type: select_one
       options:
       - Yes, I declare
       - 'No'
+      required: true
+    - id: 39
+      name: signature
+      label: Signature
+      hint: "Type or affix your full legal signature as it appears on your identification documents."
+      type: text
+      options: []
+      required: true
+    - id: 40
+      name: signature_date
+      label: Date of Signature
+      hint: "Enter the date you signed this affidavit."
+      type: date
+      options: []
       required: true

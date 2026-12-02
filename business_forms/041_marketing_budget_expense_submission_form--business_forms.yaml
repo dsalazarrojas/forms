@@ -1,63 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: marketing_budget_expense_submission_form
+    title: Marketing Budget Expense Submission Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
-      type: text
+      name: submission_intro
+      label: Marketing Expense Submission
+      hint: Submit one expense per form and attach or reference your receipt.
+      type: note
       options: []
       required: false
     - id: 2
-      name: marketing_budget
-      label: Marketing Budget
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Marketing
-      - Advertising
-      - Social Media
-      - Other
-      required: false
-    - id: 4
-      name: expense_type
-      label: Expense Type
-      hint: null
-      type: select_multiple
-      options:
-      - Travel
-      - Entertainment
-      - Training
-      - Other
-      - Miscellaneous
-      required: false
-    - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: description
-      label: Description
-      hint: null
+      name: submitter_name
+      label: Submitter Name
+      hint: Full name of the person requesting reimbursement or budget allocation.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: submitter_email
+      label: Submitter Email
+      hint: Work email where approval updates will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: department
+      label: Department or Cost Center
+      hint: Team or cost center to charge, for example Field Marketing.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: expense_date
+      label: Expense Date
+      hint: Date the expense was incurred.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: category
+      label: Category
+      hint: Budget category for reporting.
+      type: select_one
+      options:
+      - Advertising and Paid Media
+      - Events and Trade Shows
+      - Content and Creative
+      - Social Media
+      - Email and Automation
+      - Research and Analytics
+      - Other
+      required: true
     - id: 7
+      name: expense_type
+      label: Expense Type
+      hint: How the cost was incurred.
+      type: select_one
+      options:
+      - Vendor Invoice
+      - Travel and Accommodation
+      - Software Subscription
+      - Agency or Freelancer Fee
+      - Sponsorship
+      - Other
+      required: true
+    - id: 8
+      name: description
+      label: Description
+      hint: Brief purpose of the expense and what it delivered.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: amount
-      label: Amount
-      hint: null
+      label: Amount Requested
+      hint: Total including tax, in your local currency.
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: budget_remaining
+      label: Remaining Budget for This Category
+      hint: Approximate balance left in this budget line, if known.
       type: number
       options: []
       required: false
+    - id: 11
+      name: receipt_reference
+      label: Receipt or Invoice Reference
+      hint: File name, link, or transaction ID for the supporting document.
+      type: text
+      options: []
+      required: true

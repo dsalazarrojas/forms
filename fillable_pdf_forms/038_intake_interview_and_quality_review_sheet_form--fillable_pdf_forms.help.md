@@ -1,50 +1,44 @@
-We need to create a user-facing help guide for this form to ensure that end-users understand the purpose and usage of the form. The form is used for the intake interview and quality review sheet for volunteer work.
+# Intake Interview And Quality Review Sheet Form - Help Guide
+## Purpose
+This sheet records the intake interview and the quality review for a tax return prepared by a volunteer at a free tax preparation site. Volunteers and site coordinators use it to capture the client's tax return details, note which quality checks were completed, and log signatures from the client and the volunteer. It also keeps contact and role information for the volunteer and tracks the status of the intake and the prepared return.
 
-To complete this form, please follow these steps:
+## How To Complete This Form
+To complete this form, follow these steps:
 
-### How To Complete This Form
+1. Select whether this is a new intake or a follow-up visit.
+2. On the quality review checklist, select every check that was completed for this return.
+3. Describe the tax return being prepared and enter the tax return date.
+4. Add volunteer information, experience, and preparation notes.
+5. Record quality control notes, general comments, and review sheet notes.
+6. Note the tax return status and any volunteer notes.
+7. Record the client's signature and the tax return signature date.
+8. Add the volunteer signature, then enter the volunteer's name, title, organization, address, phone, and email.
+9. Note the intake status and the volunteer manager, then add any reviewer or form comments.
 
-1.  Start by selecting one of the options for the "Intake Form" field. This will determine the type of form you will be filling out.
-2.  If you select "Yes", you will proceed to the next section. If you select "No", you will be able to provide comments and submit the form.
-3.  On the "Quality Review Sheet" section, select the relevant options to indicate the quality of the work done by the volunteer.
-4.  Fill out the "Tax Return Info", "Tax Return Date", "Volunteer Info", "Volunteer Experience", "Tax Return Prep", "Quality Control", "Comments", and "Review Sheet" fields with any relevant information. These fields are text fields where you can provide your answers.
-5.  Enter the "Tax Return Signature" and "Volunteer Signature" fields to obtain signatures from the volunteer and tax return preparer.
-6.  Enter the "Tax Return Signature Date" and "Volunteer Signature Date" fields if they are required for the signatures.
-7.  Enter the "Volunteer Name", "Volunteer Title", "Organization", "Volunteer Address", "Volunteer Phone", "Volunteer Email" fields if they are required for the volunteer information.
-8.  Finally, add any additional comments or comments for the form in the "Comments" and "Form Comments" fields.
+## Field-by-Field Explanation
+- **Is this a new intake or a follow-up visit?** (select one, required): First-time client or returning client.
+- **Which quality review checks were completed?** (select multiple): ID verified, documents reviewed, data entered accurately, and second reviewer sign-off.
+- **Describe the tax return being prepared.** (text): Filing status, income sources, or the documents involved.
+- **Tax return date** (date): The date on the return or the date it was prepared.
+- **Volunteer information** (text): Notes about the volunteer who handled the intake.
+- **Volunteer experience** (text): Years of service or training level, if relevant.
+- **Tax return preparation notes** (text): Who prepared the return and any issues encountered.
+- **Quality control notes** (text): Errors found during review and the corrections made.
+- **Comments** (text): Additional comments from the intake interview.
+- **Review sheet notes** (text): Notes from the quality review of the prepared return.
+- **Tax return status** (text): In progress, ready for review, or filed.
+- **Volunteer notes** (text): Internal notes about the volunteer's session.
+- **Tax return signature** (section): Client signs here to confirm the return information is accurate.
+- **Tax return signature date** (date): Date the client signed the return.
+- **Volunteer signature** (text): Confirms the return was prepared according to site procedures.
+- **Volunteer name / title / organization / address / phone / email**: Contact and role details for the volunteer.
+- **Intake status** (text): Open, completed, or referred.
+- **Volunteer manager** (text): The manager or coordinator overseeing the intake.
+- **Reviewer comments** (text): Reviewer feedback on the quality of the prepared work.
+- **Form comments** (text): Any other feedback about the form or process.
 
-### Field-by-Field Explanation
-
-*   **Intake Form**: Select the type of form to fill out, either "Yes" or "No".
-*   **Quality Review Sheet**: Select the quality of the work done by the volunteer.
-*   **Tax Return Info**: Enter any relevant information about the tax return.
-*   **Tax Return Date**: Enter the date of the tax return.
-*   **Volunteer Info**: Enter any information about the volunteer.
-*   **Volunteer Experience**: Enter any relevant experience of the volunteer.
-*   **Tax Return Prep**: Enter any preparation done for the tax return.
-*   **Quality Control**: Enter any quality control comments.
-*   **Comments**: Add any additional comments.
-*   **Review Sheet**: Enter any comments for the review sheet.
-*   **Tax Return Status**: Enter the status of the tax return.
-*   **Volunteer Manager**: Enter the name of the volunteer manager.
-*   **Volunteer Notes**: Enter any notes about the volunteer.
-*   **Tax Return Signature**: Obtain a signature from the tax return preparer.
-*   **Tax Return Signature Date**: Enter the date of the tax return signature.
-*   **Volunteer Signature**: Obtain a signature from the volunteer.
-*   **Volunteer Signature Date**: Enter the date of the volunteer signature.
-*   **Volunteer Name**: Enter the name of the volunteer.
-*   **Volunteer Title**: Enter the title of the volunteer.
-*   **Organization**: Enter the name of the organization.
-*   **Volunteer Address**: Enter the address of the volunteer.
-*   **Volunteer Phone**: Enter the phone number of the volunteer.
-*   **Volunteer Email**: Enter the email of the volunteer.
-*   **Intake Status**: Enter the status of the intake.
-*   **Volunteer Manager**: Enter the name of the volunteer manager.
-*   **Comments**: Add any additional comments.
-*   **Form Comments**: Add any comments about the form.
-
-### Tips
-
-*   Please fill out the form accurately and honestly.
-*   Make sure to obtain the necessary signatures.
-*   Review the form before submission to ensure all required fields are filled out.
+## Before publishing
+- This form is used in a volunteer tax preparation context, so do not imply that completing it certifies, validates, or guarantees the tax return for filing. Filing decisions must follow the site's tax preparation program rules and certification requirements.
+- The sheet captures sensitive client tax information. Store completed sheets in a secure, access-controlled location and restrict who can view or print them, in line with your organization's data-handling policies.
+- Review which fields are truly needed before sharing: several contact fields (address, phone, email) are optional, and a site may legally limit how much personal data it collects. Remove any fields your program does not need.
+- The volunteer signature confirms that site procedures were followed, not the accuracy of the tax advice or return. Keep the language about signatures consistent with your program's own wording.

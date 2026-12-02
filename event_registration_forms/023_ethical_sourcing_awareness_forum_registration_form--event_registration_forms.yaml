@@ -6,166 +6,122 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: Your work email, where we will send your registration confirmation.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A number where we can reach you about the forum, if needed.
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
       name: company_name
       label: Company Name
-      hint: null
+      hint: The name of the company you represent.
       type: text
       options: []
       required: true
     - id: 6
       name: job_title
       label: Job Title
-      hint: null
+      hint: Your current role at your company.
       type: text
       options: []
       required: true
     - id: 7
       name: job_function
       label: Job Function
-      hint: null
+      hint: Select the function that best matches your role.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Sourcing and Procurement
+      - Sustainability
+      - Supply Chain
+      - Compliance
+      - Executive Leadership
+      - Other
       required: true
     - id: 8
-      name: resources
-      label: Resources
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 9
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: company_industry
+      label: Company Industry
+      hint: The industry your company operates in, if you would like to share it.
+      type: text
       options: []
       required: false
+    - id: 9
+      name: company_size
+      label: Company Size
+      hint: The approximate size of your company.
+      type: select_one
+      options:
+      - 1-50 Employees
+      - 51-200 Employees
+      - 201-1,000 Employees
+      - More Than 1,000 Employees
+      required: false
     - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: company_location
+      label: Company Location
+      hint: The city and country your company is based in.
+      type: text
       options: []
       required: false
     - id: 11
-      name: location
-      label: Location
-      hint: null
+      name: company_website
+      label: Company Website
+      hint: Your company's website, if you would like to share it.
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
+      name: session_interest
+      label: Topics of Interest
+      hint: Select the topics you would most like the forum to cover.
+      type: select_multiple
+      options:
+      - Ethical Supply Chain Practices
+      - Supplier Risk and Due Diligence
+      - Sustainability Reporting
+      - Fair Labor Standards
+      - Transparency and Traceability
       required: false
     - id: 13
-      name: goals
-      label: Goals
-      hint: null
-      type: select_one
+      name: communication_preferences
+      label: Communication Preferences
+      hint: Select the updates you would like to receive from the forum organizers.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Send me the agenda when it is released
+      - I am happy to receive updates about future forums and events
       required: false
     - id: 14
-      name: chartinstance
-      label: Company Website
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Any questions or notes about your registration.
       type: text
       options: []
       required: false
     - id: 15
-      name: company_type
-      label: Company Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: company_industry
-      label: Company Industry
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: company_location
-      label: Company Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: company_size
-      label: Company Size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: company_sector
-      label: Company Sector
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: job_function
-      label: Job Function
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: company_website
-      label: Company Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: comments
-      label: Comments
-      hint: null
+      name: submit
+      label: Submit
+      hint: Submits your registration for the forum.
       type: text
       options: []
       required: false

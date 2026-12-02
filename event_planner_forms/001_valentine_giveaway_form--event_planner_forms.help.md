@@ -1,39 +1,24 @@
-# valentine_giveaway_form - Help Guide
+# Valentine Giveaway Entry Form - Help Guide
 
 ## Purpose
-This form is designed for participants to provide information to participate or win a gift card during the Valentine's Day promotion. Please fill out this form carefully to ensure accurate information is captured for prize distribution and communication.
+This form collects entries for a Valentine's Day gift card giveaway. Participants enter their name and contact information so the organizer can enter them in the drawing and notify a winner after the draw. It also gathers a gift card preference and an optional Valentine's message that may be featured publicly, so the entries stay organized and the winner can receive the right prize.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. **Participant Information**
-	* Enter your name and email address in the corresponding fields.
-	* Ensure your email and phone number are accurate for prize distribution and communication.
-2. **Gift Card Details**
-	* Indicate if you would like to participate in the gift card giveaway.
-	* Select the type of gift card you would like to receive.
-	* Enter the gift card value (if applicable).
-3. **Winner Information (for the lucky winner)**
-	* If you're selected as the lucky winner, provide your contact information (email, phone number) so we can notify you and arrange for the prize pickup.
-4. **Additional Details**
-	* Answer any additional questions about your participation or gift card preferences.
+1. Enter your full name and the email address where you want to be reached.
+2. Add a phone number if you would also like to be contacted by text or call.
+3. Choose Yes to enter the giveaway, and select the type of gift card you would prefer if you win.
+4. Optionally, write a short Valentine's message.
+5. Choose whether we may contact you about future promotions, and tell us how you heard about the giveaway.
 
 ## Field-by-Field Explanation
+* **Full Name**: The name on your entry. If you win, this is the name we will announce.
+* **Email Address**: The contact point for winner notification. Double-check it for typos.
+* **Phone Number**: Optional secondary contact method.
+* **Would You Like to Enter the Giveaway?**: Selecting Yes enters you in the drawing. Selecting No keeps you out.
+* **Preferred Gift Card**: The type of gift card you would most like to win. If you have no preference, choose "No preference."
+* **Valentine's Message**: Optional. Messages may be featured publicly only with your permission.
+* **May We Contact You About Future Promotions?**: Choose Yes to receive promotional emails, or No to receive only giveaway-related messages.
+* **How Did You Hear About This Giveaway?**: Helps us understand which channels work.
 
-* **Participant Information**
-	* **Name (Required)**: Enter your name as it appears on your identification.
-	* **Email (Required)**: Enter a valid email address for prize distribution and communication.
-	* **Phone**: Enter your phone number (optional).
-* **Gift Card Details**
-	* **Gift Card Details**: Indicate whether you would like to participate in the gift card giveaway (Yes/No).
-	* **Gift Card Type**: Select the type of gift card you would like to receive (Yes/No).
-	* **Gift Card Value**: Enter the gift card value (if applicable).
-	* **Gift Card Number**: Enter a gift card value (optional).
-* **Additional Details**
-	* **Participant Details**: Provide any additional information about your participation or gift card preferences (optional).
-	* **Participant Phone**: Enter your phone number (optional).
-	* **Lucky Winner (Required)**: Indicate whether you are the lucky winner (Yes/No).
-	* **Lucky Winner Number**: Enter a lucky winner number (optional).
-	* **Winner Message**: Enter a message for the lucky winner (optional).
-
-Note: The fields marked as "Required" must be filled out to ensure accurate and complete information for prize distribution and communication.
+## Before Publishing
+A prize giveaway is subject to contest and sweepstakes rules that vary by jurisdiction. Before publishing, have the official rules reviewed, state whether a purchase is required to enter (if a purchase is not required, say "No purchase necessary"), and name the sponsor. Do not ask for payment information on this entry form. If you plan to feature the Valentine's messages publicly, make sure the consent wording clearly asks for permission to share them. Keep entries' personal data only for the duration of the promotion and delete it afterward.

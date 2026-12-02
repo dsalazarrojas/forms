@@ -1,38 +1,42 @@
-# visitor_management_checklist_form - Help Guide
+# Visitor Management Check-In Checklist — Help Guide
+
 ## Purpose
-The visitor management checklist form is designed to collect essential information from visitors to ensure secure and efficient visitor management.
+
+Reception staff and security teams use this checklist to register each visitor, verify who they are meeting, and confirm the safety rules that apply to their visit. It captures the visitor's identity and host, the areas they are authorized to enter, required protective equipment, and the time they arrive and leave. Completed entries give you a single record to consult during audits, evacuations, or incident reviews.
 
 ## How To Complete This Form
 
-1. Please fill out this form accurately and thoroughly.
-2. Ensure that all required fields are completed.
-3. If a field is marked as required, it is essential to fill it out.
-4. If you are unsure about any field, check the instructions or guidelines provided by the form administrators or support team.
+1. Enter the visitor's name, organization, and type at check-in.
+2. Verify their identification and record only a reference (such as last 4 digits) — never the full number unless your policy requires it.
+3. Fill in the host, department, date, arrival time, and purpose of the visit.
+4. Select the authorized areas, required PPE, escort rule, and whether a badge was issued.
+5. Confirm the safety briefing was given, then have the visitor acknowledge site rules by typing their full name.
+6. When the visitor leaves, record the departure time and who collected the badge.
 
 ## Field-by-Field Explanation
-* **First Page**: This page serves as the introduction to the form and provides a brief overview.
-* **Contact Info**: Please provide your contact details accurately and truthfully.
-	+ Type your contact information in this text field.
-* **Photo Info**: Select either "Yes" or "No" depending on the nature of your visit.
-* **ID Number**: Enter your ID number accurately.
-* **Name**: Provide your name accurately and truthfully.
-* **Date**: If required, select the date of your visit.
-* **Time**: If required, select the time of your visit.
-* **Purpose**: Briefly describe the reason for your visit.
-* **Department**: Select the department you are visiting.
-* **Contact**: If you have a contact person, provide their email address.
-* **Phone**: Provide the phone number of your contact person.
-* **Visitor Type**: Briefly describe the type of visitor you are (e.g., employee, contractor, etc.).
-* **Special Requests**: If you have any special requests or requirements, please list them here.
-* **Visitor Info**: Provide any additional information about your visit.
-* **Signature**: This field is for the visitor's signature.
-* **Additional Info**: If you have any additional information to provide, use this text field.
-* **Photo**: If required, upload a photo of yourself.
-* **ID Photo**: If required, upload a photo of your ID.
-* **Document**: If required, provide a scanned copy of your ID or other required document.
-* **ID Document**: If required, scan a copy of your ID or other required document.
-* **Notes**: If you have any additional information to provide, use this text field.
-* **Signature Date**: If required, select the date of your signature.
-* **Signature Time**: If required, select the time of your signature.
-* **Signature Status**: If required, select "Yes" or "No" to indicate if your signature has been verified.
-* **Verified**: If required, select "Yes" or "No" to indicate if your signature has been verified.
+
+* **Visitor Full Name**: Legal name from the ID you checked.
+* **Company or Organization**: Who the visitor represents, if anyone.
+* **Visitor Type**: Contractor, vendor, guest, candidate, auditor, or other.
+* **ID Checked (Reference)**: Minimal proof an ID was seen; avoids storing sensitive document numbers.
+* **Host or Contact Person**: Employee accountable for the visitor.
+* **Host Email / Host Phone**: How reception reaches the host about the arrival.
+* **Department Visited**: Where the visitor will spend their time.
+* **Visit Date / Arrival Time / Departure Time**: The visit window for evacuation roll calls and audits.
+* **Purpose of Visit**: Short reason, useful if someone asks why the person was on site.
+* **Authorized Areas**: Every zone the visitor may enter — anything not selected is off limits.
+* **Required PPE**: Protective equipment the visitor must wear in those areas.
+* **Escort Requirement**: Whether the visitor must be accompanied at all times.
+* **Safety Briefing Completed**: Confirms hazards and emergency procedures were explained.
+* **Visitor Badge**: Tracks temporary credentials that must be returned.
+* **Special Requests or Accommodations**: Accessibility or other needs to arrange in advance.
+* **Visitor Acknowledgment**: Typed full name confirming the visitor understood site rules.
+* **Checked Out By**: Staff member who closed out the visit.
+* **Notes**: Anything unusual, such as a changed itinerary or an incident.
+
+## Before Publishing
+
+- Visitor names, ID references, and acknowledgment records are personal data — publish this form only alongside your privacy notice, and set a retention period consistent with local data protection rules.
+- Align the Authorized Areas, PPE, and Escort options with your actual site access policy before rollout; delete zones that do not exist at your facility.
+- This checklist documents that rules were communicated; it does not constitute legal identity verification or a background check.
+- If your site requires signed NDAs for visitors, attach that workflow separately — a typed acknowledgment here does not replace it.

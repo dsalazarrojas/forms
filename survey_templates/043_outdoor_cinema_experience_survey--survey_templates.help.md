@@ -1,41 +1,48 @@
 # Outdoor Cinema Experience Survey - Help Guide
+
 ## Purpose
-This form collects feedback on the outdoor movie experience and user preferences for cinema events, aiming to improve the overall quality of movie nights and provide a better understanding of audience needs.
+
+This survey collects feedback from people who attend outdoor cinema events. Event organizers use it to learn what audiences enjoyed, what could be improved, and what the audience prefers in terms of location, format, subtitles, and language. It also gathers basic demographic and contact information so organizers can plan future events that better fit their audience.
 
 ## How To Complete This Form
-To fill out this form, follow these steps:
 
-1.  Select the options that best reflect your experience and preferences.
-2.  Answer the questions according to your personal experience and feelings.
-3.  For numerical fields (e.g., 1-2-3), choose the option that best matches your answer.
-4.  For date fields (e.g., Date and Time), input the date you attended the cinema event.
+Start with your overall experience of the event you attended — the number of movie nights you've been to, whether you've been to an outdoor cinema recently, the event date, your rating, and a short review. Then share your preferences for future events (location, format, language, subtitles, food) and any accessibility needs. Finally, add your contact and demographic details if you're comfortable doing so.
 
 ## Field-by-Field Explanation
-* **Movie Night** (`movie_night`, `number`, required/true): Answer this question with the number of movie nights you've attended recently.
-* **Location Details** (`location_details`, `select_multiple`, required/false): Please indicate if you've attended an outdoor cinema recently.
-* **Date and Time** (`date_time`, `date`, required/false): Input the date and time you last attended an outdoor cinema event.
-* **Rating** (`rating`, `select_one`, required/true): Choose a rating between 1-7 to reflect your overall experience.
-* **Review** (`review`, `text`, required/false): Share your thoughts and feedback on the outdoor cinema experience.
-* **Will You Recommend** (`recommend`, `select_one`, required/true): Choose if you would recommend the outdoor cinema to others.
-* **Comments** (`comments`, `note`, required/false): Add any additional comments you feel are relevant to the experience.
-* **E-mail** (`email`, `email`, required/true): Provide your email address for contact or follow-up.
-* **Phone** (`phone`, `text`, required/false): Enter your phone number (not required but can be useful for future contact).
-* **Name** (`name`, `text`, required/true): Enter your name for identification and follow-up.
-* **Age** (`age`, `number`, required/true): Choose your age for demographics.
-* **Gender** (`gender`, `select_one`, required/true): Select your gender for demographics.
-* **Occupation** (`occupation`, `text`, required/false): If you feel it's relevant, share your occupation for better understanding.
-* **Favorite Cinema** (`favorite_cinema`, `text`, required/false): If you have a favorite cinema, enter its name or location.
-* **Favorite Movies** (`favorite_movies`, `text`, required/false): If you have a favorite movie, list its title(s).
-* **Favorite Genres** (`favorite_genres`, `text`, required/false): List your favorite movie genres (e.g., action, comedy, horror).
-* **How Often Do You Attend Cinema** (`how_ofter`, `select_one`, required/true): Choose how often you visit cinemas in a year.
-* **Preferred Location** (`preferred_location`, `text`, required/false): If you prefer a specific outdoor cinema location, enter it.
-* **Preferred Format** (`preferred_format`, `text`, required/false): Share your preferred format for cinema events (e.g., 2D, 3D, IMAX).
-* **Accessibility Issues** (`accessibility_issues`, `note`, required/false): If you have any accessibility issues, describe them in this field.
-* **Favorite Food** (`favorite_food`, `text`, required/false): If you have a favorite food, enter its name or type.
-* **Preferred Language** (`preferred_language`, `select_one`, required/true): Choose your preferred language for cinema events.
-* **Preferred Subtitles** (`preferred_subtitles`, `select_one`, required/true): Select if you prefer subtitles for cinema events.
-* **Comments** (`comments`, `note`, required/false): Add any additional comments about your experience.
-* **Email** (`email`, `email`, required/true): Provide your email address for follow-up or contact.
-* **Phone** (`phone`, `text`, required/false): Enter your phone number (not required but can be useful for future contact).
 
-Note: This form is designed to collect feedback on outdoor cinema experiences, and by filling it out, you're helping us improve these events for everyone. Please answer honestly and to the best of your abilities.
+- **Movie Night**: How many outdoor movie nights you've attended recently. Required.
+- **Have You Attended an Outdoor Cinema Recently?**: Select Yes or No.
+- **Date and Time**: Date and time of the outdoor cinema event you attended.
+- **Rating**: Rate your overall experience on a scale of 1 to 7. Required.
+- **Review**: Your written feedback about the movie or the cinema.
+- **Will You Recommend**: Whether you'd recommend this outdoor cinema to others. Required.
+- **Comments**: Any additional comments about your experience.
+- **E-mail**: Your email address if you'd like a follow-up. Optional.
+- **Phone**: Your phone number if you'd like to be contacted. Optional.
+- **Name**: Your name. Required.
+- **Age**: Your age. Required.
+- **Gender**: Select your gender. Required.
+- **Occupation**: Your occupation, if you'd like to share it.
+- **Favorite Cinema**: The name or location of your favorite cinema.
+- **Favorite Movies**: Some of your favorite movies.
+- **Favorite Genres**: Your favorite movie genres (e.g., action, comedy, horror).
+- **How Often Do You Attend Cinema**: How often you go to cinema events. Required.
+- **Preferred Location**: Your preferred outdoor cinema location, if any.
+- **Preferred Format**: Your preferred screening format (e.g., 2D, 3D, IMAX).
+- **Accessibility Issues**: Any accessibility issues you'd like the organizers to know about.
+- **Favorite Food**: Your favorite cinema snack or food.
+- **Preferred Language**: Your preferred language for cinema events. Required.
+- **Preferred Subtitles**: Whether you'd prefer subtitles at cinema events. Required.
+
+## Tips
+
+- Answer the rating and recommendation questions even if you can't answer everything else — those are the most useful signals for the organizers.
+- Contact details are optional. If you'd like to be entered for a draw or receive event updates, make sure your email is correct.
+- Be specific in the review and accessibility fields so organizers can act on your feedback.
+
+## Before Publishing
+
+- This survey collects personal data (name, age, gender, email, phone). Let respondents know why you're collecting it, how long you'll keep it, and whether it will be shared. Offer an "opt out" for any future marketing contact.
+- Age and gender are collected as demographics; make sure you only report them in aggregate and never single out an individual respondent.
+- The rating scale is 1-7 grouped into three bands — make sure the labels you show to respondents match what the options actually mean.
+- The survey captures opinions only; don't use it to imply any endorsement or contractual commitment to the respondent.

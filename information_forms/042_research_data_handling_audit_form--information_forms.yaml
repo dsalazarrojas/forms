@@ -1,190 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: research_data_handling_audit_form
+    title: Research Data Handling Audit Form
     pages:
     - id: 1
       name: user_identifier
       label: User Identifier
-      hint: null
+      hint: Enter your unique user ID so the audit record can be attributed to you.
       type: text
       options: []
       required: true
     - id: 2
       name: date_of_audit
       label: Date of Audit
-      hint: null
+      hint: Enter the date this audit was carried out.
       type: date
       options: []
       required: true
     - id: 3
       name: research_team
       label: Research Team
-      hint: Enter research team name
+      hint: Enter the name of the research team or project being audited.
       type: text
       options: []
       required: true
     - id: 4
-      name: findings
-      label: Findings
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: department
+      label: Department
+      hint: Enter the department the research team belongs to.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: actions_taken
-      label: Actions Taken
-      hint: Describe actions taken to resolve findings
+      name: research_area
+      label: Research Area
+      hint: Enter the research area or field covered by the data being audited.
       type: text
       options: []
       required: true
     - id: 6
-      name: review_status
-      label: Review Status
-      hint: null
-      type: select_one
+      name: findings
+      label: What findings did the audit identify?
+      hint: Select all that apply. If nothing was found, choose "No findings".
+      type: select_multiple
       options:
-      - Active
-      - Inactive
+      - No findings
+      - Data storage issue
+      - Access control issue
+      - Data sharing concern
+      - Consent or documentation issue
+      - Other
       required: true
     - id: 7
-      name: reviewer
-      label: Reviewer
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: comments
-      label: Comments
-      hint: Additional comments
+      name: findings_details
+      label: Please describe the findings
+      hint: Provide enough detail for someone else to understand what was found and why it matters.
       type: text
       options: []
       required: false
+    - id: 8
+      name: actions_taken
+      label: Actions Taken
+      hint: Describe the actions taken to resolve the findings, or note that none were needed.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: department
-      label: Department
-      hint: null
+      name: review_status
+      label: Review Status
+      hint: Choose the current status of this audit record.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Open
+      - Under review
+      - Resolved
       required: true
     - id: 10
-      name: location
-      label: Location
-      hint: null
+      name: reviewer
+      label: Reviewer
+      hint: Enter the name of the person reviewing the audit record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: equipment_used
-      label: Equipment Used
-      hint: null
-      type: text
+      name: reviewer_email
+      label: Reviewer Email
+      hint: Enter an email address where the reviewer can be reached.
+      type: email
       options: []
       required: false
     - id: 12
-      name: research_area
-      label: Research Area
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: reviewer_phone
+      label: Reviewer Phone
+      hint: Optional. Enter a phone number for the reviewer.
+      type: text
+      options: []
+      required: false
     - id: 13
-      name: research_area_other
-      label: Research Area Other
-      hint: null
+      name: comments
+      label: Comments
+      hint: Add any additional context about the audit or the record.
       type: text
       options: []
       required: false
     - id: 14
-      name: date_last_updated
-      label: Date Last Updated
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 15
       name: next_audit_due_date
       label: Next Audit Due Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 16
-      name: last_audit_conducted
-      label: Last Audit Conducted
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 17
-      name: notes
-      label: Notes
-      hint: Additional notes
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: reviewer_email
-      label: Reviewer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: reviewer_phone
-      label: Reviewer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: reviewer_comments
-      label: Reviewer Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: department_other
-      label: Department Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: location_other
-      label: Location Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: research_area_other_comments
-      label: Research Area Other Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: department
-      label: Department
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 25
-      name: date_last_reviewed
-      label: Date Last Reviewed
-      hint: null
+      hint: Enter the date the next audit should be scheduled.
       type: date
       options: []
       required: true

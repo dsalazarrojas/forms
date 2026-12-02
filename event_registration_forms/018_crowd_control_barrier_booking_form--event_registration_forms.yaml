@@ -1,114 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: crowd_control_barrier_booking_form
+    title: Crowd Control Barrier Booking Form
     pages:
     - id: 1
       name: event_name
       label: Event Name
-      hint: null
+      hint: Name of the event the barriers are needed for
       type: text
       options: []
       required: true
     - id: 2
-      name: event_start_date
-      label: event_start_date
-      hint: mm/dd/yyyy
-      type: date
-      options: []
-      required: false
-    - id: 3
       name: event_type
-      label: event_type
-      hint: null
+      label: Event Type
+      hint: What kind of event is this
       type: select_one
       options:
-      - Ceremony
+      - Concert
       - Wedding
       - Conference
-      - Concert
+      - Festival
+      - Sporting Event
+      - Parade or Demonstration
       - Other
       required: true
+    - id: 3
+      name: event_start_date
+      label: Event Start Date
+      hint: When the event begins
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: event_location
-      label: event_location
-      hint: null
-      type: text
+      name: event_end_date
+      label: Event End Date
+      hint: When the event ends
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: event_organizer
-      label: event_organizer
-      hint: Name of Event Organiser
+      name: event_location
+      label: Event Location
+      hint: Address or venue where the barriers are needed
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: event_organizer_email
-      label: event_organizer_email
-      hint: null
-      type: email
+      name: estimated_attendance
+      label: Estimated Attendance
+      hint: Approximate number of people expected
+      type: number
       options: []
       required: true
     - id: 7
-      name: event_organizer_phone
-      label: event_organizer_phone
-      hint: Phone Number
+      name: barrier_quantity
+      label: Number of Barriers Needed
+      hint: How many barriers you want to book
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: barrier_layout
+      label: Barrier Layout or Purpose
+      hint: E.g. crowd line, queue control, stage perimeter, road closure
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: section_contact
+      label: -- Contact Details --
+      hint: Who we should reach about the booking
+      type: note
+      options: []
+      required: false
+    - id: 10
+      name: contact_name
+      label: Contact Person Name
+      hint: Person responsible for the booking
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: contact_email
+      label: Contact Email
+      hint: Email for booking confirmation
+      type: email
+      options: []
+      required: true
+    - id: 12
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number in case of delivery questions
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: organization_name
+      label: Organization Name
+      hint: Company or group booking the barriers, if any
       type: text
       options: []
       required: false
-    - id: 8
-      name: event_notes
-      label: notes
-      hint: null
+    - id: 14
+      name: section_delivery
+      label: -- Delivery and Pickup --
+      hint: When and where the barriers should be delivered and collected
       type: note
       options: []
       required: false
-    - id: 9
-      name: event_booking_status
-      label: event_booking_status
-      hint: Status of Booking
-      type: select_one
-      options:
-      - Available
-      - Reserved
-      - Booked
-      - Not Available
+    - id: 15
+      name: delivery_date
+      label: Delivery Date
+      hint: When you want the barriers delivered
+      type: date
+      options: []
       required: true
-    - id: 10
-      name: event_notes
-      label: additional_notes
-      hint: null
-      type: note
+    - id: 16
+      name: pickup_date
+      label: Pickup Date
+      hint: When the barriers should be collected
+      type: date
+      options: []
+      required: true
+    - id: 17
+      name: delivery_instructions
+      label: Delivery Instructions
+      hint: Access notes, loading bay, or where to drop the barriers
+      type: text
       options: []
       required: false
-    - id: 11
-      name: event_booking_user
-      label: event_booking_user
-      hint: User Booking
-      type: select_one
-      options:
-      - User 1
-      - User 2
-      - User 3
-      - User 4
-      - User 5
-      required: true
-    - id: 12
-      name: event_booking_notes
-      label: notes
-      hint: null
-      type: note
+    - id: 18
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else our team should know
+      type: text
       options: []
       required: false
-    - id: 13
-      name: event_booking_status
-      label: event_booking_status
-      hint: Status of Booking
-      type: select_one
-      options:
-      - Available
-      - Reserved
-      - Booked
-      - Not Available
-      required: true

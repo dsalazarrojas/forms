@@ -4,195 +4,160 @@ inputSchema:
     title: Digital Classroom Research Collaboration Registration Form
     pages:
     - id: 1
-      name: form_title
-      label: Digital Classroom Research Collaboration Registration Form
-      hint: null
+      name: teacher_name
+      label: Full Name
+      hint: Your first and last name, as you'd like it shown to the research team.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: school_name
+      label: School Name
+      hint: The name of your school as it appears on official letterhead.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: district_name
+      label: School District
+      hint: Your district's official name. External researchers and private-school staff can type N/A.
       type: text
       options: []
       required: false
-    - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - K-12 Forms
-      - Other
-      required: false
-    - id: 3
-      name: description
-      label: Description
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 4
-      name: email
-      label: Email
-      hint: null
+      name: teacher_email
+      label: Email Address
+      hint: A work email the research team can use to reach you.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. A daytime number in case email is unavailable.
       type: text
       options: []
       required: false
     - id: 6
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: role
+      label: Your Role
+      hint: Choose the role that best describes your part in this collaboration.
+      type: select_one
+      options:
+      - Teacher
+      - School Librarian
+      - Instructional Coach
+      - Administrator
+      - District Staff
+      - External Researcher
+      - Other
+      required: true
     - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: output_file
-      label: Output File
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: form_description
-      label: Description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: form_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: form_title
-      label: Title
-      hint: null
+      name: research_topic
+      label: Research Topic
+      hint: A short, specific topic or question your collaboration will explore. For example, "How does daily digital journaling affect reading comprehension?"
       type: text
+      options: []
+      required: true
+    - id: 8
+      name: research_summary
+      label: Research Summary
+      hint: Two or three sentences describing what the collaboration will do and what participants will experience.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: collaboration_type
+      label: Collaboration Type
+      hint: Select all that apply. A project can combine several of these.
+      type: select_multiple
+      options:
+      - In-Classroom Study
+      - Curriculum Co-Design
+      - Data Sharing
+      - Student Survey
+      - Classroom Observation
+      - Professional Development
+      - Other
+      required: true
+    - id: 10
+      name: grade_levels
+      label: Grade Levels Involved
+      hint: Select every grade level that will participate.
+      type: select_multiple
+      options:
+      - Pre-K
+      - Kindergarten
+      - Grades 1-2
+      - Grades 3-5
+      - Grades 6-8
+      - Grades 9-12
+      required: true
+    - id: 11
+      name: student_count
+      label: Estimated Students Involved
+      hint: Your best estimate of how many students will take part.
+      type: number
       options: []
       required: false
     - id: 12
-      name: form_tags
-      label: Tags
-      hint: null
-      type: select_multiple
+      name: timeline
+      label: Anticipated Timeline
+      hint: When do you expect the collaboration to run?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - This Semester
+      - Next Semester
+      - Full School Year
+      - Multi-Year
+      - Not Yet Determined
       required: false
     - id: 13
-      name: form_version
-      label: Version
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: data_collected
+      label: Student Data Collected
+      hint: Select all types of student information this collaboration will collect.
+      type: select_multiple
+      options:
+      - Grades and Academic Records
+      - Survey Responses
+      - Classroom Observations
+      - Student Work Samples
+      - Demographic Information
+      - No Student Data
+      required: true
     - id: 14
-      name: form_alias
-      label: Alias
-      hint: null
-      type: text
-      options: []
+      name: consent_status
+      label: Parental Consent Status
+      hint: Tell us where you are with parent or guardian permission for student participation.
+      type: select_one
+      options:
+      - Obtained
+      - In Progress
+      - Pending District Approval
+      - Not Required
       required: false
     - id: 15
-      name: form_author
-      label: Author
-      hint: null
-      type: text
-      options: []
+      name: approval_status
+      label: Institutional Approval
+      hint: If your district or an institution requires research approval, note its status here.
+      type: select_one
+      options:
+      - Approved
+      - Pending
+      - Not Required
+      - Not Sure
       required: false
     - id: 16
-      name: form_created_at
-      label: Created At
-      hint: null
-      type: date
+      name: tech_tools
+      label: Digital Tools Used
+      hint: Optional. List the apps, platforms, or devices the collaboration will use, for example Canvas, Google Classroom, or Flip.
+      type: text
       options: []
       required: false
     - id: 17
-      name: form_updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: form_creator
-      label: Creator
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: form_reviewers
-      label: Reviewers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: form_publish_date
-      label: Publish Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: form_publish_status
-      label: Publish Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 22
-      name: form_publish_date
-      label: Publish Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: form_publish_time
-      label: Publish Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: form_publish_user
-      label: Publish User
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: form_version_history
-      label: Version History
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Anything else the research team should know before your registration is reviewed.
+      type: text
       options: []
       required: false

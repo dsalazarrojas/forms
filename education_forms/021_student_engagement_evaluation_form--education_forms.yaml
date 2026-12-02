@@ -1,66 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: student-engagement-evaluation-form
+    title: Student Course Engagement Evaluation
     pages:
     - id: 1
-      name: introduction_page
-      label: introduction
-      hint: null
+      name: student_name
+      label: Your Name
+      hint: Optional — leave blank to stay anonymous.
       type: text
       options: []
       required: false
     - id: 2
-      name: student_learning_experience
-      label: what-have-you-learned
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: engagement_levels
-      label: how-fully-engaged
-      hint: Select all that apply
-      type: select_multiple
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 4
-      name: feedback
-      label: what-did-you-find-most-challenging
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: suggestions
-      label: what-suggestions-for-improvement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: comments
-      label: any-comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: contact_info
-      label: what-is-your-username
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Optional — only if you'd like the instructor to be able to follow up with you.
       type: email
       options: []
       required: false
-    - id: 8
-      name: submit
-      label: submit
-      hint: null
+    - id: 3
+      name: course_name
+      label: Course or Program Name
+      hint: The course whose engagement you're rating.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: participation_frequency
+      label: How Often You Participate in Class
+      hint: Think about asking questions, answering, and joining discussions.
       type: select_one
       options:
-      - Submit
-      - Other
+      - Almost Every Class
+      - Most Classes
+      - Sometimes
+      - Rarely
+      - Never
+      required: true
+    - id: 5
+      name: outside_class_activities
+      label: What You Do Outside Class
+      hint: Select everything you actually do for this course beyond attending.
+      type: select_multiple
+      options:
+      - Review Recordings or Slides
+      - Complete Extra Practice
+      - Join Study Groups
+      - Attend Office Hours
+      - None of These
+      required: false
+    - id: 6
+      name: motivation_level
+      label: Motivation Level
+      hint: How motivated do you feel to keep up with this course?
+      type: select_one
+      options:
+      - Very Motivated
+      - Somewhat Motivated
+      - Neutral
+      - Not Very Motivated
+      - Not Motivated at All
+      required: true
+    - id: 7
+      name: what_helps_engagement
+      label: What Helps You Stay Engaged
+      hint: Select every element of the course that pulls you in.
+      type: select_multiple
+      options:
+      - Hands-On Activities
+      - Group Work
+      - Real-World Examples
+      - Clear Weekly Structure
+      - Instructor Feedback
+      - Videos and Multimedia
+      required: false
+    - id: 8
+      name: engagement_barriers
+      label: What Gets in the Way
+      hint: Select anything that makes it hard to engage.
+      type: select_multiple
+      options:
+      - Confusing Materials
+      - Pace Too Fast
+      - Pace Too Slow
+      - Technical Issues
+      - Time Constraints Outside Class
+      - Health or Wellbeing
+      - Nothing Gets in the Way
+      required: false
+    - id: 9
+      name: most_challenging_part
+      label: Most Challenging Part
+      hint: Describe the single hardest thing about staying on top of this course.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: improvement_suggestions
+      label: Suggestions for Improvement
+      hint: One concrete change that would help you engage more.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: overall_engagement_rating
+      label: Overall Engagement Rating
+      hint: Required — your bottom-line sense of how engaged you are in this course.
+      type: select_one
+      options:
+      - Fully Engaged
+      - Mostly Engaged
+      - Somewhat Engaged
+      - Barely Engaged
+      - Not Engaged
       required: true

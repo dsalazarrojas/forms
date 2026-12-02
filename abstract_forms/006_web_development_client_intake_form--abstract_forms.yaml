@@ -1,102 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: web_development_client_intake_form
+    title: Web Development Client Intake Form
     pages:
     - id: 1
-      name: form_submission
-      label: Form Submission
-      hint: null
+      name: client_name
+      label: Client or Company Name
+      hint: Your name or the company requesting the project
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: client_information
-      label: Client Information
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Best email for project communication
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: project_info
-      label: Project Information
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: Optional but helpful for quick questions
       type: text
       options: []
       required: false
     - id: 4
-      name: tech_stack
-      label: Tech Stack
-      hint: null
-      type: select_multiple
-      options:
-      - ruby
-      - python
-      - java
-      - c
-      - cpp
-      - javascript
-      - css
-      - html
-      required: false
+      name: project_description
+      label: Project Description
+      hint: Briefly describe what you want to build and its main goals
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: project_location
-      label: Project Location
-      hint: null
+      name: project_type
+      label: Project Type
+      hint: Select the category that best fits your project
       type: select_one
       options:
-      - on-site
-      - remote
-      - hybrid
-      required: false
+      - New Website
+      - Website Redesign
+      - Web Application
+      - E-Commerce Site
+      - Landing Page
+      - Ongoing Maintenance and Support
+      required: true
     - id: 6
+      name: tech_preferences
+      label: Preferred Technologies
+      hint: Select any technologies you prefer or check No Preference
+      type: select_multiple
+      options:
+      - No Preference - Advise Me
+      - JavaScript / TypeScript (React, Next.js, Vue)
+      - Python (Django, Flask)
+      - Ruby on Rails
+      - PHP (WordPress, Laravel)
+      - Java
+      - HTML / CSS Only
+      required: false
+    - id: 7
+      name: project_location
+      label: Preferred Working Arrangement
+      hint: How you would like to work together
+      type: select_one
+      options:
+      - Remote
+      - On-Site
+      - Hybrid
+      required: false
+    - id: 8
       name: project_budget
-      label: Project Budget
-      hint: null
+      label: Estimated Budget
+      hint: Approximate budget in USD (numbers only, e.g., 5000)
       type: number
       options: []
       required: false
-    - id: 7
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_one
-      options:
-      - ongoing
-      - completed
-      - canceled
-      required: false
-    - id: 8
-      name: project_type
-      label: Project Type
-      hint: null
-      type: select_one
-      options:
-      - web development
-      - mobile development
-      - desktop development
-      required: false
     - id: 9
-      name: project_priority
-      label: Project Priority
-      hint: null
+      name: project_timeline
+      label: Desired Timeline
+      hint: When would you like the project to start or launch
       type: select_one
       options:
-      - high
-      - medium
-      - low
+      - As Soon as Possible
+      - Within 1 Month
+      - Within 3 Months
+      - Within 6 Months
+      - Flexible / Exploring Options
       required: false
     - id: 10
-      name: client_notes
-      label: Client Notes
-      hint: null
-      type: note
-      options: []
+      name: project_priority
+      label: Project Priority
+      hint: How urgent is this request for you
+      type: select_one
+      options:
+      - High - Need to Start Immediately
+      - Medium - Planning Ahead
+      - Low - Early Exploration
       required: false
     - id: 11
-      name: form_comments
-      label: Form Comments
-      hint: null
-      type: note
+      name: referral_source
+      label: How Did You Hear About Us?
+      hint: Select one
+      type: select_one
+      options:
+      - Referral
+      - Search Engine
+      - Social Media
+      - Previous Client
+      - Other
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else we should know about the project
+      type: text
       options: []
       required: false

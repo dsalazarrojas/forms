@@ -1,121 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: online_taxi_booking_form
+    title: Online Taxi Booking Form
     pages:
     - id: 1
-      name: first_page
-      label: first_page
-      hint: null
+      name: passenger_name
+      label: Passenger Full Name
+      hint: Name as it should appear on the booking and driver dispatch.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: second_page
-      label: second_page
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Mobile number where the driver can reach you on the day of travel.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: payment_page
-      label: payment_page
-      hint: Payment information
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: payment_info
-      label: payment_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: payment_method_select
-      label: payment_method_select
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: payment_gateway
-      label: payment_gateway
-      hint: Payment Gateway
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: payment_gateway_select
-      label: payment_gateway_select
-      hint: null
-      type: select_multiple
-      options:
-      - Option 4
-      - Option 5
-      required: false
-    - id: 9
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: fare
-      label: fare
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: payment_amount
-      label: payment_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: payment_currency
-      label: payment_currency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: For booking confirmation and receipt. We do not share your email.
       type: email
       options: []
       required: false
-    - id: 15
-      name: phone
-      label: phone
-      hint: null
+    - id: 4
+      name: pickup_location
+      label: Pickup Location
+      hint: Full street address, building name, or landmark where you want to be collected.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: dropoff_location
+      label: Drop-Off Location
+      hint: Destination address. Add apartment or gate details if needed.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: pickup_date
+      label: Pickup Date
+      hint: Date you need the taxi (MM/DD/YYYY).
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: pickup_time
+      label: Pickup Time
+      hint: Local time for pickup. Allow extra time for airport or peak-hour trips.
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: passengers
+      label: Number of Passengers
+      hint: Total riders including children. Helps us assign the right vehicle size.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: luggage
+      label: Luggage Details
+      hint: e.g., '2 large suitcases, 1 carry-on' — leave blank if none.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: vehicle_preference
+      label: Vehicle Preference
+      hint: Choose the vehicle type you need.
+      type: select_one
+      options:
+      - Standard Sedan
+      - Executive Sedan
+      - SUV / Minivan (up to 6 passengers)
+      - Wheelchair Accessible
+      - No Preference
+      required: false
+    - id: 11
+      name: payment_method
+      label: Payment Method
+      hint: How you would like to pay. The driver or booking office will confirm the total.
+      type: select_one
+      options:
+      - Pay Driver — Cash
+      - Pay Driver — Card
+      - Pay Online in Advance
+      - Corporate or Hotel Billing
+      required: true
+    - id: 12
+      name: special_requests
+      label: Special Requests
+      hint: Child seat, pet transport, meet-and-greet at arrivals, or other notes for the driver.
       type: text
       options: []
       required: false

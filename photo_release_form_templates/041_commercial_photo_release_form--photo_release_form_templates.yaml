@@ -5,110 +5,117 @@ inputSchema:
     pages:
     - id: 1
       name: section_model_info
-      label: -- Model/Subject Information --
-      hint: null
+      label: Model / Subject Information
+      hint: Enter the details of the person whose image and recordings are being released.
       type: note
       options: []
       required: false
     - id: 2
       name: model_name
       label: Model Full Name
-      hint: null
+      hint: Enter the full legal name of the person appearing in the photographs.
       type: text
       options: []
       required: true
     - id: 3
       name: model_email
       label: Email Address
-      hint: null
+      hint: Provide an email address for the subject so they can receive a copy of this release.
       type: email
       options: []
       required: true
     - id: 4
       name: model_phone
       label: Phone Number
-      hint: null
+      hint: Provide the subject's best phone number for follow-up questions.
       type: text
       options: []
       required: true
     - id: 5
       name: model_address
       label: Mailing Address
-      hint: null
+      hint: Enter the subject's mailing address, including city and postal code.
       type: text
       options: []
       required: true
     - id: 6
       name: section_shoot_details
-      label: -- Photography Shoot Details --
-      hint: null
+      label: Photography Shoot Details
+      hint: Describe when and where the photographs were or will be taken.
       type: note
       options: []
       required: false
     - id: 7
       name: photographer_name
       label: Photographer or Company Name
-      hint: null
+      hint: Enter the full name of the photographer or the company producing the photographs.
       type: text
       options: []
       required: true
     - id: 8
       name: shoot_date
-      label: Date of Photography/Recording
-      hint: null
+      label: Date of Photography or Recording
+      hint: Select the date the photographs or recordings were taken.
       type: date
       options: []
       required: true
     - id: 9
       name: shoot_location
       label: Location of Shoot
-      hint: null
+      hint: Enter the location where the shoot took place.
       type: text
       options: []
       required: true
     - id: 10
       name: section_release_terms
-      label: -- Consent and Release Terms --
-      hint: null
+      label: Consent and Release Terms
+      hint: Read each statement carefully; by completing this section you agree to the release terms.
       type: note
       options: []
       required: false
     - id: 11
       name: usage_rights_consent
       label: I grant permission for commercial use of my image and recordings
-      hint: null
+      hint: Select I Grant Permission only if you agree that your image and recordings may be used commercially.
       type: select_one
       options:
       - I Grant Permission
-      - Other
+      - I Do Not Grant Permission
       required: true
     - id: 12
       name: royalties_waived
       label: I understand that I am waiving any rights to future royalties
-      hint: null
+      hint: Select I Agree to confirm you understand you will not receive future royalties from the use of the images.
       type: select_one
       options:
       - I Agree
-      - Other
+      - I Do Not Agree
       required: true
     - id: 13
       name: compensation_details
       label: Agreed Compensation
-      hint: Flat fee, hourly rate, or TFP (Trade for Print)
+      hint: State the compensation agreed, such as a flat fee, hourly rate, or TFP (Trade for Print).
       type: text
       options: []
       required: true
     - id: 14
       name: signature_confirmation_model
       label: Model Signature (Type Name)
-      hint: null
+      hint: Type the subject's full legal name here as their confirmation of this release.
       type: text
       options: []
       required: true
     - id: 15
       name: date_signed
       label: Date Signed
-      hint: null
+      hint: Select the date this release was signed.
       type: date
       options: []
       required: true
+    - id: 16
+      name: guardian_consent
+      label: Parent or Guardian Consent
+      hint: If the subject is under 18, a parent or legal guardian must also complete and sign this release.
+      type: note
+      options: []
+      required: false

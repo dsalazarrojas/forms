@@ -4,195 +4,102 @@ inputSchema:
     title: Network Device Order Form
     pages:
     - id: 1
-      name: network_device_order_form_page_1
-      label: Network Device Order Form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: network_device_type
-      label: Network Device Type
-      hint: null
-      type: select_one
-      options:
-      - Routers
-      - Switches
-      - Other
-      required: false
-    - id: 3
-      name: network_device_count
-      label: Network Device Count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: network_device_model
-      label: Network Device Model
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter the full name of the person placing the order
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: requester_email
+      label: Requester Email
+      hint: Enter your work email for order confirmation and updates
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department or Team
+      hint: Enter the department responsible for the devices
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: device_type
+      label: Device Type
+      hint: Select the type of network device you need
+      type: select_one
+      options:
+      - Router
+      - Switch
+      - Firewall
+      - Wireless Access Point
+      - Network Controller
+      - Other
+      required: true
     - id: 5
-      name: network_device_requester
-      label: Network Device Requester
-      hint: null
+      name: device_model
+      label: Device Model or Part Number
+      hint: Enter the model, part number, or specification (e.g., Cisco C9500-48Y4C)
       type: text
       options: []
       required: false
     - id: 6
-      name: network_device_department
-      label: Network Device Department
-      hint: null
-      type: text
+      name: quantity
+      label: Quantity
+      hint: Enter how many units you need
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: network_device_reason
-      label: Network Device Reason
-      hint: null
+      name: justification
+      label: Business Justification
+      hint: Briefly explain why these devices are needed (e.g., expansion, replacement)
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: network_device_equipment_description
-      label: Network Device Equipment Description
-      hint: null
+      name: delivery_location
+      label: Delivery or Installation Location
+      hint: Enter the building, floor, or rack location where devices will be installed
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: network_device_purchase_date
-      label: Network Device Purchase Date
-      hint: null
+      name: required_date
+      label: Required Delivery Date
+      hint: Select when you need the devices on site
       type: date
       options: []
       required: false
     - id: 10
-      name: network_device_cost
-      label: Network Device Cost
-      hint: null
-      type: number
+      name: priority
+      label: Priority Level
+      hint: Select how urgent this order is
+      type: select_one
+      options:
+      - Standard
+      - High
+      - Urgent
+      required: true
+    - id: 11
+      name: budget_code
+      label: Budget Code or Cost Center
+      hint: Enter the code to charge for this purchase, if applicable
+      type: text
       options: []
       required: false
-    - id: 11
-      name: network_device_location
-      label: Network Device Location
-      hint: null
-      type: select_multiple
-      options:
-      - Location 1
-      - Location 2
-      - Location 3
-      required: false
     - id: 12
-      name: network_device_priority
-      label: Network Device Priority
-      hint: null
-      type: number
+      name: vendor_preference
+      label: Preferred Vendor
+      hint: Enter a preferred vendor or leave blank for procurement to source
+      type: text
       options: []
       required: false
     - id: 13
-      name: network_device_status
-      label: Network Device Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
-    - id: 14
-      name: network_device_notes
-      label: Network Device Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: network_device_order_date
-      label: Network Device Order Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: network_device_order_by
-      label: Network Device Order By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: network_device_approval
-      label: Network Device Approval
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Rejected
-      - Approved with Conditions
-      required: false
-    - id: 18
-      name: network_device_comments
-      label: Network Device Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: network_device_approval_date
-      label: Network Device Approval Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: network_device_order_status
-      label: Network Device Order Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Rejected
-      - Approved
-      required: false
-    - id: 21
-      name: network_device_order_comments
-      label: Network Device Order Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: network_device_purchase_status
-      label: Network Device Purchase Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - In Progress
-      - Completed
-      required: false
-    - id: 23
-      name: network_device_purchase_date
-      label: Network Device Purchase Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: network_device_vendor
-      label: Network Device Vendor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: network_device_comments
-      label: Network Device Comments
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any extra details, configuration notes, or attachments references
       type: text
       options: []
       required: false

@@ -1,55 +1,37 @@
-# ประก  Retail Return Policy Audit Form - Help Guide
+# Retail Return Policy Audit Form - Help Guide
 ## Purpose
-The retail return policy audit form is designed to collect information about a store's return policy, ensuring it meets company standards and requirements.
+This form records the key details of a store's return policy so an auditor can check that it matches company standards and is reviewed on a regular schedule. It captures the store and manager contact information, a summary of the policy, and when the policy was last and next reviewed. The completed record gives the compliance team a single place to track return-policy coverage across stores.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in the store's information:
-	* Store name
-	* Store address
-	* Store phone number
-	* Store email
-	* Store manager's name
-	* Store manager's email
-	* Store manager's phone number
-2. Answer the store's return policy questions:
-	* Is the store's return policy in place?
-	* What is the store's return policy description?
-	* When was the store's return policy last reviewed?
-	* When is the store's return policy next reviewed?
-	* How often is the store's return policy reviewed?
-	* Who reviews the store's return policy?
-	* What is the store's return policy frequency?
-	* What are the store's return policy frequency details?
-3. Review and submit the form
+1. Enter the store name, address, and optional phone and email.
+2. Provide the store manager's name and optional email and phone.
+3. Answer whether a written return policy is in place, summarize what it covers, and note its effective date if known.
+4. Enter the last review date and the next scheduled review date, if one is set.
+5. Select how often the policy is reviewed and add any details about that schedule.
+6. Add the name and contact details of the person who last reviewed the policy.
+7. Add any audit notes and submit the form.
 
 ## Field-by-Field Explanation
 
-* **Store Name**: Enter the name of your store.
-* **Store Address**: Enter the address of your store.
-* **Store Phone**: Enter the phone number of your store.
-* **Store Email**: Enter the email address of your store.
-* **Store Manager Name**: Enter the name of your store manager.
-* **Store Manager Email**: Enter the email address of your store manager.
-* **Store Manager Phone**: Enter the phone number of your store manager.
-* **Store Hours**: Enter the store's operating hours.
-* **Store Return Policy**: Select "Yes" if the store's return policy is in place.
-* **Store Return Policy Description**: Provide a description of your store's return policy.
-* **Store Return Policy Effective Date**: Enter the date when the store's return policy took effect.
-* **Store Return Policy Last Reviewed**: Enter the date when the store's return policy was last reviewed.
-* **Store Return Policy Next Review**: Enter the date when the store's return policy is next reviewed.
-* **Store Return Policy Frequency**: Select the frequency of store return policy reviews.
-* **Store Return Policy Frequency Details**: Provide details about the store's return policy frequency.
-* **Store Return Policy Frequency Last**: Enter the date when the store's return policy last reviewed.
-* **Store Return Policy Frequency Next**: Enter the date when the store's return policy is next reviewed.
-* **Store Return Policy Frequency Reviewed**: Select "Yes" if the store's return policy was reviewed.
-* **Store Return Policy Frequency Reviewed By**: Enter the name of the person who reviewed the store's return policy.
-* **Store Return Policy Frequency Reviewed Date**: Enter the date when the store's return policy was reviewed.
-* **Store Return Policy Frequency Reviewed By Email**: Enter the email address of the person who reviewed the store's return policy.
-* **Store Return Policy Frequency Reviewed By Phone**: Enter the phone number of the person who reviewed the store's return policy.
+* **Store Name**: The name of the store being audited.
+* **Store Address**: The street address of the store being audited.
+* **Store Phone**: Optional. The store's main phone number.
+* **Store Email**: Optional. The store's public email address.
+* **Store Manager Name**: The store manager responsible for the policy.
+* **Store Manager Email**: Optional. Email address of the store manager.
+* **Store Manager Phone**: Optional. Phone number of the store manager.
+* **Store Hours**: Optional. Operating hours, for example 9:00 AM - 6:00 PM.
+* **Is a Written Return Policy in Place?**: Whether the store has a documented return policy.
+* **Return Policy Summary**: What the policy covers, such as the return window, receipt requirements, and exclusions.
+* **Policy Effective Date**: Optional. The date the current policy took effect.
+* **Last Review Date**: The date the policy was last reviewed.
+* **Next Review Date**: Optional. The date the policy is next scheduled for review.
+* **Review Frequency**: Optional. How often the policy is reviewed (Annually, Semi-Annually, Quarterly, Monthly, Other).
+* **Frequency Notes**: Optional. Details about the review schedule or how it is tracked.
+* **Reviewed By**: Optional. The person who last reviewed the policy.
+* **Reviewer Email**: Optional. Email address of the last reviewer.
+* **Reviewer Phone**: Optional. Phone number of the last reviewer.
+* **Audit Notes**: Optional. Gaps found against company standards or other observations from the audit.
 
-## Tips
-* Please ensure that all fields are filled accurately and thoroughly.
-* If you are unsure about any field, please ask your store manager or HR representative for assistance.
-* Review the form carefully before submitting it to ensure that all information is correct.
+## Before publishing
+This is an internal audit tool for checking return-policy coverage; it does not certify that a store's policy complies with consumer-protection law. Before publishing, confirm which company standards this audit measures against and adjust the Review Frequency options to match your actual review cadence. Decide who in compliance can view the completed records and how long they should be kept.

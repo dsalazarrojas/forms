@@ -4,77 +4,65 @@ inputSchema:
     title: Mental Health Workshop Registration Form
     pages:
     - id: 1
-      name: workshop_title
-      label: Workshop Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: participant_name
-      label: participant-name
-      hint: null
+      label: Full Name
+      hint: Enter your first and last name as you would like it printed on the attendance list.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will send your confirmation, joining details, and any handouts to this address.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional. Only used if we need to reach you about a last-minute schedule change.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: workshop_title
+      label: Workshop You Wish to Attend
+      hint: If your organization runs more than one workshop, tell us which session you are registering for.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: workshop_date
+      label: Preferred Session Date
+      hint: Pick the date you would like to attend from the published schedule.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: workshop_time
+      label: Preferred Session Time
+      hint: Choose the time that works best for you. Seats are confirmed in your registration email.
+      type: time
+      options: []
+      required: true
+    - id: 7
+      name: accommodations
+      label: Accessibility or Accommodation Needs
+      hint: Tell us anything we should know so you can fully take part, such as seating, breaks, or support needs.
       type: text
       options: []
       required: false
-    - id: 5
-      name: workshop_date
-      label: workshop-date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: workshop_time
-      label: workshop-time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: workshop_time_label
-      label: What time do you want to attend?
-      hint: null
-      type: select_one
-      options:
-      - 08:00
-      - '600'
-      - '720'
-      - '840'
-      - '960'
-      - '1080'
-      - '1200'
-      - '1320'
-      - 00:00
-      required: false
     - id: 8
-      name: workshop_date_label
-      label: On which date do you want to attend?
-      hint: null
-      type: select_one
-      options:
-      - 01-05-2023
-      - 02-05-2023
-      - 03-05-2023
+      name: questions
+      label: Questions or Notes
+      hint: Optional. Use this space for any questions about the workshop or the logistics.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: notes
-      label: notes
-      hint: null
+      name: privacy_notice
+      label: Privacy Notice
+      hint: Your details are used only to manage this workshop's registration and are never shared without your consent.
       type: note
       options: []
       required: false

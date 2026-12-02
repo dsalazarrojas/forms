@@ -1,195 +1,196 @@
 inputSchema:
   type: object
   properties:
-    title: return_to_work_notification_form
+    title: Return To Work Notification Form
     pages:
     - id: 1
       name: employee_name
-      label: Employee Name
-      hint: null
+      label: Employee name
+      hint: Full name of the employee coming back from leave
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: return_to_work_date
-      label: Return To Work Date
-      hint: null
+      label: Return-to-work date
+      hint: The first day the employee will be back on site or on duty
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: job_title
-      label: Job Title
-      hint: null
+      label: Job title
+      hint: The role the employee holds on return
       type: text
       options: []
       required: false
     - id: 4
       name: work_hours
-      label: Work Hours
-      hint: null
+      label: Weekly scheduled hours
+      hint: Hours per week planned on return; enter reduced hours if returning part-time first
       type: number
       options: []
       required: false
     - id: 5
       name: shift
       label: Shift
-      hint: null
+      hint: Select the shift the employee is assigned to on return
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Day
+      - Evening
+      - Night
+      - Rotating
+      required: true
     - id: 6
       name: department
       label: Department
-      hint: null
+      hint: The team or unit the employee belongs to
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: manager_name
-      label: Manager Name
-      hint: null
+      label: Manager name
+      hint: The manager responsible for approving this return
       type: text
       options: []
       required: false
     - id: 8
       name: supervisor_name
-      label: Supervisor Name
-      hint: null
+      label: Supervisor name
+      hint: The direct supervisor the employee reports to day to day
       type: text
       options: []
       required: false
     - id: 9
       name: employee_id
       label: Employee ID
-      hint: null
+      hint: The ID number shown on the employee's badge or pay stub
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: return_to_work_reason
-      label: Return To Work Reason
-      hint: null
+      label: Return-to-work reason
+      hint: Brief context for the return, such as end of approved leave; do not include private medical details
       type: text
       options: []
       required: false
     - id: 11
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Employee notes
+      hint: Anything the employee wants HR or the manager to know about the return
+      type: text
       options: []
       required: false
     - id: 12
       name: manager_approval
-      label: Manager Approval
-      hint: null
+      label: Manager approval
+      hint: Set by the manager after reviewing this notification
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Approved
+      - Pending
+      - Declined
       required: false
     - id: 13
       name: supervisor_approval
-      label: Supervisor Approval
-      hint: null
+      label: Supervisor approval
+      hint: Set by the supervisor once scheduling is confirmed
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Approved
+      - Pending
+      - Declined
       required: false
     - id: 14
       name: departmental_approval
-      label: Departmental Approval
-      hint: null
+      label: Department head approval
+      hint: Set by the department head when their sign-off is required
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Approved
+      - Pending
+      - Declined
       required: false
     - id: 15
       name: manager_note
-      label: Manager Note
-      hint: null
+      label: Manager note
+      hint: Manager comments, such as schedule changes or coverage plans
       type: text
       options: []
       required: false
     - id: 16
       name: supervisor_note
-      label: Supervisor Note
-      hint: null
+      label: Supervisor note
+      hint: Supervisor comments on readiness or workload
       type: text
       options: []
       required: false
     - id: 17
       name: departmental_note
-      label: Departmental Note
-      hint: null
+      label: Department head note
+      hint: Department head comments, if any
       type: text
       options: []
       required: false
     - id: 18
       name: approval_status
-      label: Approval Status
-      hint: null
+      label: Final approval status
+      hint: Set by HR once every required signature is in place
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Approved
+      - Pending Review
+      - Declined
       required: false
     - id: 19
       name: date_completed
-      label: Date Completed
-      hint: null
+      label: Date completed
+      hint: The date this notification was finalized
       type: date
       options: []
       required: false
     - id: 20
       name: time_completed
-      label: Time Completed
-      hint: null
+      label: Time completed
+      hint: The time this notification was finalized
       type: time
       options: []
       required: false
     - id: 21
       name: completed_by
-      label: Completed By
-      hint: null
+      label: Completed by
+      hint: Name of the person submitting this notification
       type: text
       options: []
       required: false
     - id: 22
       name: completed_by_employee_id
-      label: Completed By Employee ID
-      hint: null
+      label: Completed by employee ID
+      hint: Employee ID of the person submitting this notification
       type: text
       options: []
       required: false
     - id: 23
       name: status
-      label: Status
-      hint: null
+      label: Record status
+      hint: Current stage of the notification, such as Draft, Awaiting Signatures, or Closed
       type: text
       options: []
       required: false
     - id: 24
       name: updated_by
-      label: Updated By
-      hint: null
+      label: Updated by
+      hint: Name of the person who last changed this record
       type: text
       options: []
       required: false
     - id: 25
       name: updated_by_employee_id
-      label: Updated By Employee ID
-      hint: null
+      label: Updated by employee ID
+      hint: Employee ID of the person who last changed this record
       type: text
       options: []
       required: false

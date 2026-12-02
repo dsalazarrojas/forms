@@ -1,66 +1,35 @@
-# hypnotherapy_informed_consent_form - Help Guide
+# Hypnotherapy Informed Consent Form - Help Guide
+
 ## Purpose
-The hypnotherapy_informed_consent_form is a form designed for patients to provide informed consent for hypnotherapy treatment. It includes sections for patient information, treatment details, and emergency contact information. This form helps ensure that the patient is aware of and agrees to the terms of their treatment.
+This form documents that a client understands and agrees to the terms of hypnotherapy treatment before the first session. It is filled out by the client or, with permission, by a guardian, and records basic contact details, the reason for seeking therapy, relevant medical information, and the client's consent to treatment, confidentiality, and follow-up contact. The completed form gives the therapist a written record of informed consent and provides emergency contact details in case one is needed.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-*   Please answer all the required questions and provide accurate information in each field.
-*   If you are unsure about any question, please ask your doctor or therapist for clarification.
-*   Please review all the sections carefully before submitting the form.
+1. Fill in your name, date of birth, and contact details so the therapist can reach you.
+2. Describe the reason you are seeking hypnotherapy and any goals you have for the sessions.
+3. Share any medical history or current medications that could be relevant, so the therapist can work safely with you.
+4. Answer each consent question honestly; if you do not understand a question, ask the therapist to explain it before you continue.
+5. Type your full name in the signature field and set today's date to complete the consent.
 
 ## Field-by-Field Explanation
 
-*   **Patient Information (1)** (`patient_info`, `text`, required: false): This section is for providing general information about yourself as a patient.
-    *   Please enter your name, date of birth, and any other relevant details.
-*   **Treatment Information (2)** (`treatment_info`, `text`, required: false): This section is for providing specific details about your treatment.
-    *   Please describe your reasons for seeking hypnotherapy and any other relevant information about your treatment.
-*   **Consent (3)** (`consent`, `select_multiple`, required: true): This section is for selecting which aspects of hypnotherapy you consent to.
-    *   Select all the options that apply to you.
-*   **Contact Information (4)** (`contact_info`, `text`, required: false): This section is for providing contact information.
-    *   Please enter your address, email, and phone number.
-*   **Emergency Contact Relationship (6)** (`emergency_contact_relationship`, `text`, required: true): This is for specifying how to reach your emergency contact.
-    *   Describe your relationship with your emergency contact.
-*   **Medical Facility (7)** (`medical_facility`, `select_one`, required: true): This is for selecting the medical facility where you will receive your hypnotherapy treatment.
-    *   Choose either Hospital, Clinic, or Private Practice.
-*   **Emergency Medical Facility (8)** (`emergency_medical_facility`, `select_one`, required: false): This is for specifying the medical facility to contact in case of an emergency.
-    *   Choose Hospital, Clinic, or Emergency Room.
-*   **Emergency Contact Message (9)** (`emergency_contact_message`, `text`, required: false): This is for providing a message to your emergency contact.
-    *   Enter a brief message for your emergency contact.
-*   **Emergency Contact Relationship (10)** (`emergency_contact_relationship`, `text`, required: false): This is for specifying how to reach your emergency contact.
-    *   Describe your relationship with your emergency contact.
-*   **Medical History (11)** (`medical_history`, `text`, required: false): This section is for providing medical history.
-    *   Please describe any medical conditions you have.
-*   **Medical Conditions (12)** (`medical_conditions`, `text`, required: false): This section is for specifying any medical conditions you have.
-    *   Describe your medical conditions.
-*   **Medication (13)** (`medication`, `text`, required: false): This is for specifying any medication you are currently taking.
-    *   Enter any medications you are currently taking.
-*   **Emergency Contact Phone (14)** (`emergency_contact_phone`, `text`, required: false): This is for providing phone contact information for your emergency contact.
-    *   Enter the phone number of your emergency contact.
-*   **Emergency Contact Relationship Phone (15)** (`emergency_contact_relationship_phone`, `text`, required: false): This is for specifying how to reach your emergency contact via phone.
-    *   Describe your relationship with your emergency contact via phone.
-*   **Emergency Contact Message Phone (16)** (`emergency_contact_message_phone`, `text`, required: false): This is for providing a message for your emergency contact phone.
-    *   Enter a brief message for your emergency contact phone.
-*   **Emergency Contact Relationship Message (17)** (`emergency_contact_relationship_message`, `text`, required: false): This is for specifying how to reach your emergency contact.
-    *   Describe your relationship with your emergency contact.
-*   **Emergency Contact Message (18)** (`emergency_contact_message`, `text`, required: false): This is for providing a message for your emergency contact.
-    *   Enter a brief message for your emergency contact.
-*   **Medical Facility Message (19)** (`medical_facility_message`, `text`, required: false): This is for providing a message for the medical facility.
-    *   Enter a brief message for the medical facility.
-*   **Emergency Medical Facility Message (20)** (`emergency_medical_facility_message`, `text`, required: false): This is for providing a message for the emergency medical facility.
-    *   Enter a brief message for the emergency medical facility.
-*   **Emergency Contact (23)** (`emergency_contact`, `text`, required: false): This is for providing emergency contact information.
-    *   Enter your emergency contact's name and phone number.
-*   **Medical Contact Relationship Message (22)** (`medical_contact_relationship_message`, `text`, required: false): This is for specifying how to reach your medical contact.
-    *   Describe your relationship with your medical contact.
-*   **Medical Conditions Message (24)** (`medical_conditions_message`, `text`, required: false): This is for providing a message for your medical conditions.
-    *   Enter a brief message for your medical conditions.
+* **Full name** (`text`, required): Your full legal name.
+* **Date of birth** (`date`, required): Your date of birth.
+* **Phone number** (`text`, required): The best number to reach you about appointments.
+* **Email address** (`email`, required): Where we can send appointment reminders and follow-up messages.
+* **Reason for seeking hypnotherapy** (`text`, required): Describe what you would like help with during the sessions.
+* **Treatment goals** (`text`, optional): What you hope to gain from the sessions, if you have specific goals.
+* **Treatment location** (`select_one`, required): Where the hypnotherapy sessions will take place.
+* **Medical and mental health history** (`text`, optional): Any conditions you feel your therapist should know about before we begin.
+* **Current medications** (`text`, optional): List any medications you are currently taking.
+* **Consent to treatment** (`select_one`, required): Do you consent to undergoing hypnotherapy sessions with your therapist?
+* **Consent to confidentiality** (`select_one`, required): I understand that session content is confidential, with the legal and safety exceptions my therapist has explained to me.
+* **Consent to be contacted** (`select_one`, required): I agree to be contacted by phone or email about appointments and follow-up.
+* **Emergency contact name** (`text`, required): The name of someone we can contact in an emergency.
+* **Emergency contact phone** (`text`, required): The phone number of your emergency contact.
+* **Emergency contact relationship** (`text`, required): How you are related to this person, for example spouse, parent, or friend.
+* **Signature** (`text`, required): Type your full name as your electronic signature.
+* **Consent date** (`date`, required): Today's date.
+* **Additional notes** (`text`, optional): Anything else you want your therapist to know before the first session.
 
-## Tips
-
-*   Please ensure that you understand each section before filling out the form.
-*   If you are unsure about any question, please ask your doctor or therapist for clarification.
-*   Review each section carefully before submitting the form.
-
-This help guide is designed to assist you in understanding each field and section of the hypnotherapy_informed_consent_form. If you have any questions or concerns, please reach out to your doctor or therapist for further guidance.
+## Before publishing
+This form records sensitive health and mental health information, so it must be handled with the same confidentiality and storage rules as clinical records. Review the consent questions with each client in person and answer their questions before they sign; the form documents consent but does not replace a spoken consent conversation. Do not promise specific treatment outcomes, and make clear that hypnotherapy is not a substitute for medical care for physical or mental health conditions. Confirm that the therapist is appropriately qualified and licensed for their jurisdiction, and that the emergency contact information is only used in genuine emergencies.

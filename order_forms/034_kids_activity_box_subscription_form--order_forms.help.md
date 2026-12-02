@@ -1,48 +1,47 @@
-# kids_activity_box_subscription_form - Help Guide
+# Kids Activity Box Subscription Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect subscription details for kids' activity boxes, including billing and shipping information, customer details, and other relevant data.
+
+This form is for parents and guardians who want to subscribe to a monthly, quarterly, or yearly kids' activity box delivery. It collects the parent's contact and payment details, the shipping address, and the child's name, age, and grade so each box can be tailored to the right age and skill level. The information gathered here is used only to set up, customize, and deliver the subscription.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Provide your subscription details, including the type and billing cycle.
-2. Enter your billing address and contact information.
-3. Enter your shipping address and contact information.
-4. Enter your customer information, including name, email, phone, birthdate, and grade level.
-5. Select your child's subject and achievement level.
-6. Review your submission to ensure all information is accurate and complete.
+1. Enter the parent or guardian's name, email address, and phone number.
+2. Enter the full shipping address where the boxes should be delivered.
+3. Add the child's first name, age (optional), and grade level.
+4. Choose an optional box focus and your subscription plan.
+5. Select how you would like to pay.
+6. Tell us if the subscription is a gift, add any special requests, and submit.
 
 ## Field-by-Field Explanation
-* **Subscription Details** (id: 1, text, optional): Enter the type of subscription you're interested in (e.g., Monthly, Bi-Monthly, Yearly).
-* **Billing Address** (id: 2, text, optional): Enter your billing address, including street address and city.
-* **Payment Details** (id: 3, text, optional): Enter your payment method (e.g., Credit Card, PayPal, Bank Transfer).
-* **Subscription Type** (id: 4, select_one, optional): Select the subscription type that best fits your needs.
-* **Shipping Address** (id: 5, text, optional): Enter your shipping address, including street address and city.
-* **Shipping Details** (id: 6, text, optional): Enter any additional shipping details.
-* **Payment Method** (id: 7, select_one, optional): Select the payment method you'd like to use.
-* **Payment Cycle** (id: 8, select_one, optional): Select the payment cycle that best fits your needs.
-* **Subscription Status** (id: 9, select_multiple, optional): Select the subscription status (Active, Inactive, Cancelled).
-* **Customer Notes** (id: 10, note, optional): Add any additional customer notes.
-* **Customer Phone** (id: 11, text, optional): Enter your contact phone number.
-* **Customer Email** (id: 12, email, optional): Enter your email address.
-* **Customer Name** (id: 13, text, optional): Enter the customer's name.
-* **Customer Address** (id: 14, text, optional): Enter the customer's address.
-* **Billing Cycle** (id: 15, select_one, optional): Select the billing cycle that best fits your needs.
-* **Billing Status** (id: 16, select_multiple, optional): Select the billing status (Active, Inactive, Cancelled).
-* **Billing Address** (id: 17, text, optional): Enter your billing address.
-* **Billing Phone** (id: 18, text, optional): Enter your billing phone number.
-* **Billing Email** (id: 19, email, optional): Enter your billing email address.
-* **Customer Birth Date** (id: 20, date, optional): Enter the customer's birthdate.
-* **Customer Gender** (id: 21, select_one, optional): Select the customer's gender (Male, Female).
-* **Customer Age** (id: 22, number, optional): Enter the customer's age.
-* **Customer Grade** (id: 23, select_one, optional): Select the customer's grade level.
-* **Customer Grade Level** (id: 24, select_one, optional): Select the customer's grade level.
-* **Customer Subject** (id: 25, select_one, optional): Select the customer's subject area of interest.
-* **Customer Achievement** (id: 26, select_one, optional): Select the customer's achievement level (Basic, Intermediate, Advanced).
-* **Customer Level** (id: 27, select_one, optional): Select the customer's level of expertise (Beginner, Intermediate, Advanced).
 
-## Tips
+* **Parent or guardian name**: The adult responsible for the subscription.
+* **Parent email address**: Where we send order confirmations and delivery updates.
+* **Parent phone number**: Used only if we need to reach you about a delivery.
+* **Shipping address**: The full street address where each box will be delivered.
+* **Child's name**: The first name of the child who will use the boxes.
+* **Child's age**: The child's age, so we can select age-appropriate activities. Optional.
+* **Child's grade level**: The child's grade, used to match activity difficulty.
+* **Box focus**: The subject or activity focus you prefer for the boxes, if you have one.
+* **Subscription plan**: How often boxes are delivered - monthly, quarterly, or yearly.
+* **Payment method**: How you will pay for the subscription.
+* **Is this a gift?**: Whether the subscription is a gift for someone else.
+* **Special requests or notes**: Any notes about delivery, allergies, or activity preferences.
 
-* Please ensure all fields are filled in accurately and completely to avoid delays or errors in processing your subscription.
-* If you're unsure about any field, please consult with our support team for assistance.
-* You can always contact us if you need to make changes to your subscription or have questions.
+## Before Publishing
+
+Before this form goes live, check these points with your team:
+
+* Confirm the subscription plans offered (monthly, quarterly, yearly) and the payment methods match what your billing system actually supports.
+* If this form is intended for orders made by a parent or guardian, decide how you will verify that the adult submitting the form is the one responsible for the child's data, and state the age policy for the child in your terms.
+* Review whether you truly need the child's age and grade. If they are only used for personalization, keep them optional as shown. Consider your obligations under children's privacy regulations (for example, COPPA in the US) if you collect information about children.
+* Add a link to your privacy policy and subscription terms where customers can see how billing, renewal, and cancellation work before they submit.
+* Confirm that a real billing and fulfillment process sits behind this form before going live.
+
+Tips:
+
+* Double-check the shipping address - a wrong address delays the whole subscription.
+* If you are unsure which grade applies, choose the closest match; you can adjust it later.
+* Let us know about any allergies in the special requests field so we can avoid including related items.

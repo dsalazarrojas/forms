@@ -1,71 +1,59 @@
 inputSchema:
   type: object
   properties:
-    title: rv_loan_online_payment
+    title: RV Loan Online Payment
     pages:
     - id: 1
-      name: rv_loan_amount
-      label: Loan Amount
-      hint: null
-      type: number
+      name: account_holder_name
+      label: Account Holder Name
+      hint: Enter the name on the RV loan account.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: loan_term
-      label: Loan Term
-      hint: null
-      type: select_one
-      options:
-      - '12'
-      - '24'
-      - '36'
-      - '60'
-      required: false
+      name: loan_account_number
+      label: Loan Account Number
+      hint: Enter the full RV loan account number from your statement.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: loan_rate
-      label: Loan Rate
-      hint: null
+      name: payment_amount
+      label: Payment Amount
+      hint: Enter the amount you want to pay toward the loan.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: payment_method
       label: Payment Method
-      hint: null
-      type: select_multiple
+      hint: Choose how you will make this payment.
+      type: select_one
       options:
-      - Bank Draft
-      - Cash
-      - Credit Card
-      required: false
+      - Bank draft
+      - Credit card
+      - Debit card
+      - ACH transfer
+      - Other
+      required: true
     - id: 5
       name: payment_date
       label: Payment Date
-      hint: null
+      hint: Date the payment will be made or posted.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: payment_time
-      label: Payment Time
-      hint: null
-      type: time
+      name: receipt_email
+      label: Receipt Email
+      hint: We will send the payment receipt to this email address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 7
-      name: loan_status
-      label: Loan Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Denied
-      required: false
-    - id: 8
-      name: customer_name
-      label: Customer Name
-      hint: null
-      type: text
+      name: payment_notes
+      label: Payment Notes
+      hint: Any notes, such as applying the payment to a specific payment period.
+      type: note
       options: []
       required: false

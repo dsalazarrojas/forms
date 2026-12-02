@@ -1,34 +1,32 @@
-# Online Cookie Order Form WorldPayUS Payment Form - Help Guide
+# Online Cookie Order Form With WorldPayUS Payment - Help Guide
 ## Purpose
-The Online Cookie Order Form is designed for customers to place orders for custom cookies. It guides the customer through a step-by-step process to complete their order.
+This form lets customers place a cookie order online and choose how they will pay, including card payment through WorldPayUS. It is used by a bakery or home baker to collect the customer's contact details, cookie selection, quantity, and pickup date and time. The form also records the customer's preferred payment method and the total order amount so the order can be confirmed and invoiced.
+
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill out the "Cookie Order Form" page with your cookie selection and quantity.
-2. Move on to the "Payment Form" page and fill out the required fields.
-3. Select your payment method and amount for each payment method.
-4. Review and submit your order.
+1. Enter your name, email address, and phone number in the customer information section.
+2. In the cookie selection section, choose every cookie type you are ordering and enter the total number of dozens.
+3. Pick the date and time you will collect your order, and add any special instructions.
+4. In the payment section, select how you will pay and enter the total order amount in US dollars.
+5. Review your answers and submit the form.
 
 ## Field-by-Field Explanation
 
-* **Cookie Order Form** (`cookie_order_form`, text, required): Select the type of cookie you want to order from the list of available options.
-* **Quantity** (`quantity`, number, required): Enter the quantity of cookies you want to order.
-* **Email** (`email`, email, required): Enter your email address so we can contact you with order updates.
-* **Phone** (`phone_number`, text, required): Enter your phone number so we can contact you with order updates.
-* **Date** (`date`, date, required): Select the date you want to pick up your order.
-* **Time** (`time`, time, required): Select the time you want to pick up your order.
-* **Payment Method 1** (`payment_method`, select_one, required): Select your payment method (PayPal, Credit Card, or Cash).
-* **Amount 1** (`amount`, number, required): Enter the amount to pay for this payment method.
-* **Payment Method 2** (`payment_method_2`, select_one, required): Select your second payment method (PayPal, Credit Card, or Cash).
-* **Amount 2** (`amount_2`, number, required): Enter the amount to pay for this payment method.
-* **Payment Method 3** (`payment_method_3`, select_one, required): Select your third payment method (PayPal, Credit Card, or Cash).
-* **Amount 3** (`amount_3`, number, required): Enter the amount to pay for this payment method.
-* **Payment Method 4** (`payment_method_4`, select_one, required): Select your fourth payment method (PayPal, Credit Card, or Cash).
-* **Amount 4** (`amount_4`, number, required): Enter the amount to pay for this payment method.
-* **Payment Method 5** (`payment_method_5`, select_one, required): Select your fifth payment method (PayPal, Credit Card, or Cash).
-* **Amount 5** (`amount_5`, number, required): Enter the amount to pay for this payment method.
-* **Payment Method 6** (`payment_method_6`, select_one, required): Select your sixth payment method (PayPal, Credit Card, or Cash).
-* **Amount 6** (`amount_6`, number, required): Enter the amount to pay for this payment method.
-* **Payment Method 7** (`payment_method_7`, select_one, required): Select your seventh payment method (PayPal, Credit Card, or Cash).
-* **Amount 7** (`amount_7`, number, required): Enter the amount to pay for this payment method.
-* **Submit** (`submit`, text, required): Review and submit your order.
+* **Full Name** (`customer_name`, text, required): Enter the full name of the person placing the order.
+* **Email Address** (`customer_email`, email, required): Your order confirmation and payment instructions are sent to this address.
+* **Phone Number** (`customer_phone`, text, optional): Provide a number only if you want us to be able to call you about the order.
+* **Which Cookies Would You Like?** (`cookie_selection`, select_multiple, required): Select every cookie type you are ordering.
+* **Quantity (Dozen)** (`quantity`, number, required): Enter the total number of dozens you need.
+* **Pickup Date** (`pickup_date`, date, required): Choose the date you will collect your order.
+* **Pickup Time** (`pickup_time`, time, required): Choose the time you will collect your order.
+* **Special Instructions** (`order_notes`, text, optional): Add frosting colors, gift wrapping, or allergy and dietary notes.
+* **Payment Method** (`payment_method`, select_one, required): Choose how you will pay: Credit Card, PayPal, or Cash on Pickup.
+* **Payment Amount (USD)** (`payment_amount`, number, required): Enter the total order amount in US dollars.
+
+## Before publishing
+- Card payments described on this form are processed through your WorldPayUS merchant account; this form does not collect or store card numbers, so make sure your WorldPayUS checkout page is the only place customers enter card details.
+- Review the payment option list (Credit Card, PayPal, Cash on Pickup) and remove any option you do not actually accept.
+- If you bake from home, confirm your local food-sale and cottage-food regulations allow the items and quantities you are selling, and include required allergen information in the field hints if applicable.
+- Update the pickup date and pickup time instructions if you ship orders instead of offering pickup.
+- Publishing this form does not imply PCI or merchant approval; confirm your WorldPayUS checkout is active and configured before going live.

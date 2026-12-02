@@ -1,33 +1,29 @@
-# vip_guest_list_approval_form - Help Guide
-## Purpose
-The vip_guest_list_approval_form is used to collect information for VIP guest list approvals. This form is meant to be completed by internal users to review and manage the approval process.
+# VIP Guest List Approval Form
 
-## How To Complete This Form
-To complete the vip_guest_list_approval_form, follow these steps:
-1. Fill out the form information page.
-2. Enter the full name of the VIP guest.
-3. Enter the email of the VIP guest.
-4. Enter the contact number of the VIP guest.
-5. Provide any additional event details as needed.
-6. Select the approval status (Approved, Denied, In Progress, or Rejected).
-7. Enter any special requests for the VIP guest.
-8. Leave comments for internal review.
-9. Optionally, enter the form submitted by the internal user.
+## Purpose
+This form is used by event staff, sponsors, or organizers to request that a guest be added to the VIP list for a specific event. It collects the requester's contact information, the guest's identifying details, the event name and date, and the business reason for VIP status. The designated approver then records the decision, comments, and reviewer name to complete the workflow.
+
+## How to Complete This Form
+1. Enter your name and email as the requester.
+2. Provide the VIP guest's full name, affiliation, and contact details if available.
+3. Enter the event name, event date, and a brief justification for VIP inclusion.
+4. Note any special requests or accommodations, then submit for review.
+5. Approvers: complete the Approval Decision, Reviewer Comments, and Reviewed By fields when processing the request.
 
 ## Field-by-Field Explanation
-- **Form Information** (`form_information`, `note`, required: false): This page provides a brief overview of the form and is a placeholder for any relevant information.
-- **Full Name** (`name`, `text`, required: false): Enter the full name of the VIP guest.
-- **Email** (`email`, `email`, required: false): Enter the email of the VIP guest.
-- **Contact Number** (`contact_number`, `text`, required: false): Enter the contact number of the VIP guest.
-- **Event Details** (`event_details`, `note`, required: false): Provide any additional event details as needed.
-- **Approval Status** (`approval_status`, `select_one`, required: false): Select the approval status (Approved, Denied, In Progress, or Rejected).
-- **Special Requests** (`special_requests`, `text`, required: false): Enter any special requests for the VIP guest.
-- **Comments** (`comments`, `note`, required: false): Leave comments for internal review.
-- **Form Submitted By** (`form_submitted_by`, `text`, required: false): Enter the internal user who submitted the form.
+* **Requester Full Name** (`requester_name`, text, required): Person submitting the request and receiving the decision.
+* **Requester Email Address** (`requester_email`, email, required): Where the approval outcome will be sent.
+* **VIP Guest Full Name** (`guest_name`, text, required): Guest name as it should appear on the VIP list and credentials.
+* **Guest Affiliation or Organization** (`guest_affiliation`, text, optional): Company, title, or group.
+* **Guest Email Address** (`guest_email`, email, optional): Contact for verification if needed.
+* **Guest Phone Number** (`guest_phone`, text, optional): Alternate contact.
+* **Event Name** (`event_name`, text, required): The event for which VIP access is requested.
+* **Event Date** (`event_date`, date, required): Date of the event.
+* **Justification for VIP Inclusion** (`justification`, text, required): Reason this guest merits VIP status (e.g., speaker, sponsor, honoree).
+* **Special Requests or Accommodations** (`special_requests`, text, optional): Seating, access, dietary, or security needs.
+* **Approval Decision** (`approval_decision`, select one, optional): Reviewer selects Approved, Denied, or Pending Review.
+* **Reviewer Comments** (`reviewer_comments`, text, optional): Conditions or rationale for the decision.
+* **Reviewed By** (`reviewed_by`, text, optional): Name of the approver.
 
-## Tips
-- Make sure to review the form carefully and fill out all required fields before submitting.
-- Verify the accuracy of the information provided.
-- Use discretion when selecting the approval status.
-- Use this form for internal purposes only.
-- This form is meant to be a tool for internal management and review, not for external communication with the VIP guest.
+## Before Publishing
+Set the approver and notification workflow before going live: decide who has authority to approve, where submissions are routed, and how requesters and guests are notified, and restrict approval fields to authorized reviewers only. Publish the criteria for VIP inclusion and any capacity limits so decisions are consistent, and state that approval through this form does not guarantee venue access until the guest is confirmed on the official list and receives credentials. Keep guest contact data private, share it only with staff who need it for hosting or security, and retain approved lists only as long as needed for the event.

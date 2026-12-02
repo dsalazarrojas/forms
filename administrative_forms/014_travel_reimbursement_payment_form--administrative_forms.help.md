@@ -1,43 +1,40 @@
-> # travel_reimbursement_payment_form - Help Guide
+# Travel Reimbursement Payment Request Form — Help Guide
 
 ## Purpose
-The travel_reimbursement_payment_form is used for submitting travel requests and associated expenses. This form helps employees and managers keep track of travel-related expenses, ensuring accurate and efficient reimbursement processing.
 
-## How To Complete This Form
+This form initiates payment for business travel that an employee has already incurred. It is used by staff returning from work-related trips — and by their managers and finance — to request, verify, and process reimbursement for airfare, lodging, meals, and ground transport. It collects traveler identity, trip details, an itemized expense breakdown, the total requested, and payment preferences.
 
-1.  Fill out the form with the required information, making sure to provide accurate details about your travel request and associated expenses.
-2.  Review your submission before submitting it, ensuring that all fields are completed correctly.
-3.  Submit the form to the travel department or designated approver for review and approval.
+## How to Complete This Form
+
+1. Enter your name, employee ID, department, destination, purpose, and the travel dates.
+2. Itemize each expense on its own line in the breakdown, then enter the total and its currency.
+3. Select a preferred payment method and add receipt references so finance can match your uploads.
+4. Provide your manager's name and email if routing is not automatic, and add any notes finance should see.
 
 ## Field-by-Field Explanation
 
-*   **travel_request** (`travel_request`, `text`, required/optional): Enter a brief description of your travel request.
-*   **employee_requesting** (`employee_requesting`, `text`, required/optional): Enter the name of the employee requesting travel reimbursement.
-*   **employee_id** (`employee_id`, `text`, required/optional): Enter your employee ID number.
-*   **start_date** (`start_date`, `date`, required/optional): Enter the start date of your travel.
-*   **end_date** (`end_date`, `date`, required/optional): Enter the end date of your travel.
-*   **destination** (`destination`, `text`, required/optional): Enter the destination of your travel.
-*   **expense_description** (`expense_description`, `text`, required/optional): Enter a detailed description of your expense.
-*   **total_expense_amount** (`total_expense_amount`, `number`, required/optional): Enter the total amount of your expense.
-*   **expense_submitted_on** (`expense_submitted_on`, `date`, required/optional): Enter the date your expense was submitted.
-*   **expense_approved_on** (`expense_approved_on`, `date`, required/optional): Enter the date your expense was approved.
-*   **travel_agency** (`travel_agency`, `text`, required/optional): Enter the name of the travel agency you used.
-*   **travel_agency_contact** (`travel_agency_contact`, `text`, required/optional): Enter the contact person's name at the travel agency.
-*   **travel_agency_phone** (`travel_agency_phone`, `text`, required/optional): Enter the phone number of the travel agency.
-*   **travel_agency_email** (`travel_agency_email`, `email`, required/optional): Enter the email address of the travel agency.
-*   **travel_agency_address** (`travel_agency_address`, `text`, required/optional): Enter the address of the travel agency.
-*   **travel_agency_notes** (`travel_agency_notes`, `text`, required/optional): Enter any additional notes about the travel agency.
-*   **expense_receipts** (`expense_receipts`, `select_multiple`, required/optional): Select the receipts associated with your expense.
-*   **expense_reimbursed** (`expense_reimbursed`, `select_one`, required/optional): Choose whether your expense has been reimbursed.
-*   **travel_reimbursement_status** (`travel_reimbursement_status`, `select_multiple`, required/optional): Select the status of your travel reimbursement.
-*   **travel_request_id** (`travel_request_id`, `text`, required/optional): Enter the ID number of your travel request.
-*   **expense_type** (`expense_type`, `select_one`, required/optional): Choose the type of your expense (Travel or Other).
-*   **travel_agency_fax** (`travel_agency_fax`, `text`, required/optional): Enter the fax number of the travel agency.
-*   **travel_agency_website** (`travel_agency_website`, `text`, required/optional): Enter the website of the travel agency.
-*   **expense_description2** (`expense_description2`, `text`, required/optional): Enter a detailed description of your expense.
-*   **notes** (`notes`, `text`, required/optional): Enter any additional notes about your travel request.
+* **Employee Name** (`employee_name`, text, required): Your name as in payroll.
+* **Employee ID** (`employee_id`, text, required): Staff ID for matching to HR records.
+* **Department** (`department`, text, required): Cost center charged for this trip.
+* **Travel Destination** (`destination`, text, required): City and country visited.
+* **Travel Start Date** (`travel_start_date`, date, required): First day of the trip.
+* **Travel End Date** (`travel_end_date`, date, required): Last day of the trip.
+* **Purpose of Travel** (`travel_purpose`, text, required): Business reason.
+* **Expense Breakdown** (`expense_breakdown`, text, required): One line per expense with date, category, and amount.
+* **Total Reimbursement Requested** (`total_amount`, number, required): Sum of all expenses in this request.
+* **Currency** (`currency`, select_one, required): Currency of the total.
+* **Preferred Payment Method** (`payment_method`, select_one, optional): How you prefer to be paid.
+* **Receipt Reference** (`receipt_reference`, text, optional): Receipt numbers or filenames for finance matching.
+* **Approving Manager** (`manager_name`, text, optional): Person who can authorize payment.
+* **Manager Email** (`manager_email`, email, optional): Approver contact for routing.
+* **Additional Notes** (`notes`, text, optional): Context for finance.
 
 ## Tips
 
-*   Make sure to attach receipts for your expenses and keep them up-to-date.
-*   Review and update your submission as needed before finalizing it.
+* Keep each trip as a separate submission so finance can close the loop on one trip at a time.
+* Ensure receipt totals match the breakdown line-by-line; mismatches are the most common reason for delays.
+* Submit promptly within your organization's filing window — late claims may be denied under policy.
+
+## Before Publishing
+
+This form is a request for payment, not an approval or guarantee of reimbursement — every submission still needs manager authorization and finance verification against receipts and your travel policy. Do not collect bank account numbers, card numbers, or tax IDs through this form; handle sensitive banking details in your payroll or expense system with restricted access. Align the currency list and any per-diem caps with your actual policy before publishing, and state the expected processing time so employees know when to expect payment. Retain approved payment records per your financial and tax retention requirements and limit access to finance and authorized managers.

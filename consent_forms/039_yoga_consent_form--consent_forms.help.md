@@ -1,48 +1,39 @@
-# yoga_consent_form - Help Guide
+# Yoga Class Consent And Health Declaration Form - Help Guide
+
 ## Purpose
-The yoga_consent_form is a crucial document that requires students to provide general information about themselves, their medical conditions, and emergency contact details. This form helps instructors and medical staff ensure students' safety during and after yoga practices.
+
+New yoga students complete this form before their first class at the studio. It records who they are, any current injuries or medical conditions the instructor should know about, and who to call in an emergency. Instructors use these answers to offer safer pose alternatives during practice, and the studio keeps the signed copy on file as the student's consent to participate.
 
 ## How To Complete This Form
-- Fill out the form accurately and honestly.
-- Provide detailed information for each field as required.
-- Review the form carefully before submitting it to ensure all necessary information is provided.
+
+1. Enter your name and email so the studio can identify you and send class confirmations.
+2. Declare any injuries or medical conditions by selecting all that apply, adding detail in the notes where asked.
+3. Provide an emergency contact with a working phone number, then sign the form.
 
 ## Field-by-Field Explanation
-- **General Information (1)**: This field is for providing basic information about yourself.
-  - Type in your name, age, and any other relevant details you feel are necessary.
-  - Please note that this field is not required, but it's helpful for our records.
 
-- **Student Details (2)**: Please provide any additional details about yourself that we should know.
-  - This could include any previous medical conditions, allergies, or other relevant information.
-  - This field is not required but is helpful for us to provide better services.
+* **Student Name** (general_information, Text, required):
+	+ Enter your full name as it should appear on the studio's records.
+* **Student Email** (student_email, Email, required):
+	+ Enter the email address the studio should use for class confirmations and schedule changes.
+* **Current Or Recent Injuries** (injury_declaration, Select Multiple, required):
+	+ Select all that apply, such as back, neck, or spine issues, joint or limb injuries, or recent surgery. Choose no current injuries if none apply.
+* **Medical Conditions** (medical_conditions, Select Multiple, required):
+	+ Select all that apply, such as heart conditions, asthma, pregnancy, or diabetes. Choose none if that is accurate.
+* **Emergency Contact Name** (emergency_contact, Text, required):
+	+ Enter the full name of the person the studio should call in an emergency.
+* **Emergency Contact Relationship** (emergency_contact_relationship, Text, optional):
+	+ Note how this person is related to you, such as parent, partner, or friend.
+* **Emergency Contact Phone** (emergency_contact_phone, Text, required):
+	+ Enter a phone number the studio can reach this person on during class hours.
+* **Emergency Contact Address** (emergency_contact_address, Text, optional):
+	+ Add this person's address only if you want it on file. The phone number is what matters most in an emergency.
+* **Student Signature** (student_signature, Text, required):
+	+ Type your full name to confirm the information above is accurate and that you accept the studio's participation terms.
 
-- **Injury Declaration (3)**:
-  - Select any injuries you have, such as minor or major injuries. If you have a specific description of an injury, we recommend providing more information in the injury description field below.
-  - This field is required to ensure we can provide a safe environment for you during practices.
+## Before Publishing
 
-- **Medical Conditions (4)**:
-  - Select any medical conditions you have, such as allergies or conditions we should be aware of.
-  - This field is required to ensure we can provide the necessary assistance during practices.
-
-- **Emergency Contact (5)**: Provide the emergency contact person's name and details.
-  - Please note the relationship between you and the emergency contact.
-  - This field is required.
-
-- **Emergency Contact Relationship (6)**:
-  - Please provide details on your relationship with the emergency contact, such as mother, father, partner, or friend.
-  - This field is not required, but it's useful for us to know.
-
-- **Emergency Contact Phone (7)**: Provide the emergency contact phone number.
-  - Please note that this field is not required, but it's helpful in case we need to contact them.
-
-- **Emergency Contact Address (8)**: Provide the emergency contact's address.
-  - This field is required for us to be able to contact them quickly in case of an emergency.
-
-- **Student Signature (9)**: Sign this form to confirm that you have read and understood the information provided.
-  - Please sign this field as it is required and confirms your understanding of the risks and benefits of practicing yoga.
-
-## Tips
-- If you are unsure about any of the fields, please do not hesitate to ask your instructor for help.
-- Please review the form carefully before submitting it to ensure all necessary information is provided.
-- If you need any clarification on any of the fields, please ask your instructor or contact us.
-- Your honesty and accuracy in filling out this form are crucial for your safety and well-being during our practices.
+- Encourage anyone with health concerns to talk to their doctor before joining. This form is a safety record, not a medical screening, and completing it is not medical advice.
+- Have the studio's liability waiver wording reviewed by a lawyer. Signing this form does not by itself limit the studio's legal liability in every situation.
+- Keep completed forms somewhere private; they contain health information that should be seen only by instructors and staff who need it.
+- Ask returning students to update their declarations whenever their health status changes, and refresh the whole file at least once a year.

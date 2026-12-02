@@ -1,196 +1,90 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: SharePoint Feedback Form
     pages:
     - id: 1
-      name: sharepoint_feedback_form
-      label: sharepoint_feedback
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name so we can follow up if needed.
       type: text
       options: []
       required: false
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - IT Forms
-      - Other
-      - Option 3
-      required: false
-    - id: 3
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: rating
-      label: rating
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Satisfactory
-      - Poor
-      - N/A
-      required: false
-    - id: 5
-      name: feedback
-      label: feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: contact_info
-      label: contact info
-      hint: null
+      name: email
+      label: Email Address
+      hint: Enter a valid email address so the team can reply to your feedback.
       type: email
       options: []
       required: false
+    - id: 3
+      name: category
+      label: Feedback Category
+      hint: Choose the type of feedback you are submitting.
+      type: select_one
+      options:
+      - Bug Report
+      - Feature Request
+      - Usability Feedback
+      - Question
+      - Other
+      required: true
+    - id: 4
+      name: sharepoint_location
+      label: SharePoint Location
+      hint: Tell us which SharePoint site, page, or form your feedback is about.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: experience_description
+      label: Describe Your Experience
+      hint: Describe what you were trying to do and what happened, including any error messages.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: rating
+      label: Overall Rating
+      hint: Rate your overall experience with the SharePoint form.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Satisfactory
+      - Poor
+      required: true
     - id: 7
-      name: contact_number
-      label: contact number
-      hint: null
+      name: improvement_suggestions
+      label: Suggested Improvements
+      hint: Share ideas for how the SharePoint form or workflow could be improved.
       type: text
       options: []
       required: false
     - id: 8
-      name: date
-      label: date
-      hint: null
+      name: interaction_date
+      label: Date of Interaction
+      hint: Enter the date you used the SharePoint form, if relevant.
       type: date
       options: []
       required: false
     - id: 9
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: other_info
-      label: other info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: assigned_tool
-      label: assigned tool
-      hint: null
+      name: follow_up_consent
+      label: Can We Contact You?
+      hint: Choose whether you allow the team to contact you about your feedback.
       type: select_one
       options:
-      - Chatjimmy
-      - other
-      - Option 3
-      required: false
-    - id: 14
-      name: output_file
-      label: output file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: form_ids
-      label: form ids
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: category_id
-      label: category id
-      hint: null
-      type: select_one
-      options:
-      - IT Forms
-      - Other
-      - Option 3
-      required: false
-    - id: 17
-      name: description_id
-      label: description id
-      hint: null
-      type: select_one
-      options:
-      - IT Forms
-      - Other
-      - Option 3
-      required: false
-    - id: 18
-      name: title
-      label: title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: category
-      label: category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: form_title
-      label: form title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: category_title
-      label: category title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: description_title
-      label: description title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_category
-      label: form category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_description
-      label: form description
-      hint: null
-      type: text
-      options: []
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true

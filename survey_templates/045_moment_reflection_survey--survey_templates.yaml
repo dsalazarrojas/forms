@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: moment_reflection_survey
+    title: Moment Reflection Survey
     pages:
     - id: 1
       name: moment_reflection
-      label: What's on your mind
-      hint: null
+      label: What's on Your Mind
+      hint: Write a few lines about what is on your mind right now.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: feelings
-      label: How are you feeling today?
-      hint: null
+      label: How Are You Feeling Today?
+      hint: Choose the option that best matches your mood right now.
       type: select_one
       options:
       - Very good
@@ -21,18 +21,18 @@ inputSchema:
       - Fine
       - Bad
       - Very bad
-      required: false
+      required: true
     - id: 3
       name: thoughts
-      label: What was your top thought today?
-      hint: null
+      label: What Was Your Top Thought Today?
+      hint: Describe the thought that stood out most today.
       type: text
       options: []
       required: false
     - id: 4
       name: emotions
-      label: What emotions did you experience?
-      hint: null
+      label: What Emotions Did You Experience?
+      hint: Select every emotion you felt today.
       type: select_multiple
       options:
       - Sad
@@ -43,8 +43,8 @@ inputSchema:
       required: false
     - id: 5
       name: values
-      label: What values did you express today?
-      hint: null
+      label: What Values Did You Express Today?
+      hint: Select the values your actions showed today.
       type: select_multiple
       options:
       - Courage
@@ -57,8 +57,8 @@ inputSchema:
       required: false
     - id: 6
       name: physical_sensations
-      label: What were your physical sensations?
-      hint: null
+      label: What Were Your Physical Sensations?
+      hint: Select the sensations you noticed in your body.
       type: select_multiple
       options:
       - Tense
@@ -72,8 +72,8 @@ inputSchema:
       required: false
     - id: 7
       name: actions
-      label: What actions did you take?
-      hint: null
+      label: What Actions Did You Take?
+      hint: Select the actions that describe what you did today.
       type: select_multiple
       options:
       - Create
@@ -87,153 +87,36 @@ inputSchema:
       required: false
     - id: 8
       name: reflection
-      label: What do you want to remember from this moment?
-      hint: null
+      label: What Do You Want to Remember From This Moment?
+      hint: Write the takeaway you want to keep from this moment.
       type: text
       options: []
       required: false
     - id: 9
       name: next_steps
-      label: What are your next steps?
-      hint: null
+      label: What Are Your Next Steps?
+      hint: Describe what you plan to do next.
       type: text
       options: []
       required: false
     - id: 10
-      name: moment_reflection
-      label: moment reflection
-      hint: null
-      type: note
+      name: moment_date
+      label: Date of the Moment
+      hint: Select the date this moment happened. Leave blank if it is today.
+      type: date
       options: []
       required: false
     - id: 11
-      name: time
-      label: Time
-      hint: null
+      name: moment_time
+      label: Time of the Moment
+      hint: Select the approximate time of the moment. Optional.
       type: time
       options: []
       required: false
     - id: 12
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
       name: email
       label: Email
-      hint: null
+      hint: Enter your email if you would like a copy of your reflections sent to you. Optional.
       type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: moment_reflection_survey
-      label: moment reflection survey
-      hint: null
-      type: select_one
-      options:
-      - Moment Reflection Survey
-      - Survey Templates
-      required: false
-    - id: 16
-      name: moment_reflection_survey
-      label: moment reflection survey
-      hint: null
-      type: select_one
-      options:
-      - Moment Reflection Survey
-      - Other Survey
-      required: false
-    - id: 17
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Survey Templates
-      - Other
-      required: false
-    - id: 18
-      name: tags
-      label: Tags
-      hint: null
-      type: select_multiple
-      options:
-      - moment reflection
-      - wellbeing
-      - growth
-      - personal
-      - development
-      - selfawareness
-      - survey templates
-      - jotform
-      required: false
-    - id: 19
-      name: created_at
-      label: Created At
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 20
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 21
-      name: deleted_at
-      label: Deleted At
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 22
-      name: created_by
-      label: Created By
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 23
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 24
-      name: deleted_by
-      label: Deleted By
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 25
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
       options: []
       required: false

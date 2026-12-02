@@ -1,59 +1,37 @@
-# covid_19_pre_appointment_survey - Help Guide
+# COVID-19 Pre-Appointment Survey - Help Guide
 
 ## Purpose
 
+This survey screens patients before an in-person appointment to protect patients, staff, and visitors. It is completed by the person scheduled for the visit — clinic staff review the answers to decide whether the appointment can proceed as planned, needs to be rescheduled, or should be moved to a remote or isolated setting. Fields cover appointment details, contact information, recent symptoms, exposure and travel history, vaccination status, and key medical notes.
+
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1. Enter your general information in the **General Info** section.
-2. Describe your **Medical History** in the text field provided.
-3. Select any **Symptoms** you are currently experiencing from the dropdown list.
-4. Indicate your **Vaccination Status** as 'Yes' or 'No'.
-5. Enter any details about **Contact Tracing** you have been a part of, if applicable.
-6. Provide your **Phone Number** and **Email** for communication purposes.
-7. Choose a suitable **Appointment Time** and **Date** for your appointment.
-8. Enter the name of the healthcare professional you will be seeing during your appointment in **Doctor Name**.
-9. List any **Medical Conditions** you are currently being treated for.
-10. Mention any **Medication Allergies** you have.
-11. Provide information about your emergency contact in the **Emergency Contact** field.
-12. Enter the name of your **Insurance Provider**.
-13. Specify the **Medical Group** you are visiting.
-14. Choose a location for your appointment in **Appointment Location**.
-15. If applicable, provide any additional details about your **Medical Conditions** in the **Medical Condition Note** field.
-16. Enter any additional details about your **Medical History** in the **Medical History Additional** field.
-17. Leave any **Patient Notes** for your healthcare professional to review.
-18. Provide any additional details about your **Medical Group** in the **Medical Group Note** field.
-19. Enter any **Vaccination Note** if necessary.
-20. Enter any **Appointment Notes** for your healthcare professional to review.
-21. Leave any **Contact Tracing Notes** for your healthcare professional to review.
-22. Enter any **Phone Number Notes** for your healthcare professional to review.
-23. Enter any **Emergency Contact Notes** for your healthcare professional to review.
+1. Confirm your name and the date and time of your upcoming appointment.
+2. Provide a phone number where the clinic can reach you if screening requires a change to the visit.
+3. Answer the symptom, exposure, travel, and vaccination questions honestly based on the last 14 days.
+4. Add any medical conditions or notes your provider should know, then submit the form as close to the appointment as your clinic directs, typically within 24 hours.
 
 ## Field-by-Field Explanation
 
-* **General Info**: Enter your name, date of birth, and any other relevant personal details.
-* **Medical History**: Describe any medical conditions you are currently experiencing or have experienced in the past.
-* **Symptoms**: Select any symptoms you are currently experiencing from the dropdown list. These may include Fever, Chills, Headache, Cough, Congestion, Shortness of breath, Muscle pain, Sore throat, Runny nose, Nausea, Vomiting, Dizziness, Numbness/Tingling sensation, Loss of appetite, Loss of taste.
-* **Vaccination Status**: Indicate whether you have been vaccinated or not. Select 'Yes' if you have been vaccinated and 'No' if you have not.
-* **Contact Tracing**: Provide any details about any contact tracing you have been a part of, such as recent travel or exposure to someone with COVID-19.
-* **Phone Number**: Enter your phone number for your healthcare professional to contact you.
-* **Email**: Enter your email address for your healthcare professional to contact you.
-* **Appointment Time**: Choose a suitable time for your appointment.
-* **Appointment Date**: Choose a suitable date for your appointment.
-* **Doctor Name**: Enter the name of the healthcare professional you will be seeing during your appointment.
-* **Medical Conditions**: List any medical conditions you are currently being treated for.
-* **Medication Allergies**: List any medications you are allergic to.
-* **Emergency Contact**: Provide the name and contact information of your emergency contact.
-* **Insurance Provider**: Enter the name of your insurance provider.
-* **Medical Group**: Specify the medical group you are visiting.
-* **Appointment Location**: Choose a location for your appointment.
-* **Medical Condition Note**: Provide any additional details about your medical conditions.
-* **Medical History Additional**: Enter any additional details about your medical history.
-* **Patient Notes**: Leave any personal notes for your healthcare professional to review.
-* **Medical Group Note**: Provide any additional details about your medical group.
-* **Vaccination Note**: Enter any additional details about your vaccination status.
-* **Appointment Notes**: Leave any additional details about your appointment for your healthcare professional to review.
-* **Contact Tracing Note**: Leave any additional details about your contact tracing status.
-* **Phone Number Note**: Leave any additional details about your phone number.
-* **Emergency Contact Note**: Leave any additional details about your emergency contact.
+* **Full Name** (`full_name`, text, required): Your name as it appears on the appointment record.
+* **Appointment Date** (`appointment_date`, date, required): The date of the visit this screening is for.
+* **Appointment Time** (`appointment_time`, time, optional): The scheduled time of the appointment.
+* **Phone Number** (`phone_number`, text, required): The best number to reach you if the clinic needs to adjust the appointment.
+* **Email Address** (`email_address`, email, optional): An alternate contact for updates.
+* **Are You Currently Experiencing Any of These Symptoms?** (`recent_symptoms`, select_multiple, optional): Check every symptom you have had recently, or None of the Above.
+* **Have You Had Close Contact With Someone Who Tested Positive for COVID-19 in the Last 14 Days?** (`recent_exposure`, select_one, required): Your recent exposure history.
+* **Have You Traveled Outside Your Local Area in the Last 14 Days?** (`recent_travel`, select_one, optional): Whether you have traveled domestically or internationally.
+* **What Is Your COVID-19 Vaccination Status?** (`vaccination_status`, select_one, optional): Your self-reported vaccination status; choose Prefer not to answer if you do not wish to share it.
+* **Current Medical Conditions** (`current_medical_conditions`, text, optional): Conditions or medications relevant to the visit.
+* **Emergency Contact** (`emergency_contact`, text, optional): Someone the clinic can contact if needed.
+* **Additional Notes for Your Provider** (`additional_notes`, text, optional): Anything else the care team should know before you arrive.
+
+## Before Publishing
+
+Update the symptom, exposure window, and guidance to match current public-health recommendations — COVID-19 protocols change over time and this template must not be treated as a medical authority. This survey is a screening aid only; it does not diagnose infection, clear anyone as infection-free, or substitute for clinical judgment, testing, or required public-health reporting. Decide in advance how your team will handle positive or unclear screens, including thresholds for rescheduling and isolation, and train staff to apply them consistently. Keep health-screening responses confidential, restrict access to staff who need it for scheduling and safety, and follow applicable health-privacy rules and retention policies for this data.
+
+## Tips
+
+* Answer based on how you feel at the time you submit, not how you hope to feel on appointment day — call the clinic if symptoms develop after submission.
+* If you are unsure about an exposure, choose Unsure and let the clinic advise on next steps.
+* Do not include sensitive identifiers such as a full medical record number; the clinic already has your appointment on file.

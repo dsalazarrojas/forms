@@ -4,234 +4,155 @@ inputSchema:
     title: Divorce Mediation Checklist
     pages:
     - id: 1
-      name: client_info
-      label: Client Information
-      hint: null
+      name: your_name
+      label: Your Full Name
+      hint: Enter the name of the person completing this checklist so the mediator can match it to the case file.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: mediation_goals
-      label: Mediation Goals
-      hint: null
-      type: select_multiple
-      options:
-      - Client Information
-      - Legal
-      - Financial
+      name: your_email
+      label: Your Email Address
+      hint: Provide the email where the mediator can reach you with session updates.
+      type: email
+      options: []
       required: true
     - id: 3
-      name: session_details
-      label: Session Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: client_readiness
-      label: Client Readiness
-      hint: null
+      name: mediation_goals
+      label: Mediation Goals
+      hint: Select everything you hope to accomplish through mediation.
       type: select_multiple
       options:
-      - High
-      - Medium
-      - Low
-      required: false
+      - Reach a Written Agreement
+      - Improve Communication
+      - Clarify the Financial Picture
+      - Decide Parenting Arrangements
+      - Avoid Court Litigation
+      required: true
+    - id: 4
+      name: topics_to_discuss
+      label: Topics to Address
+      hint: Check every issue the mediation should cover so no topic is missed.
+      type: select_multiple
+      options:
+      - Child Custody and Parenting Time
+      - Child Support
+      - Spousal Support
+      - Property Division
+      - Debt Division
+      - Retirement Accounts
+      - Other
+      required: true
     - id: 5
-      name: legal_info
-      label: Legal Information
-      hint: null
-      type: text
-      options: []
+      name: custody_expectation
+      label: Preferred Custody Arrangement
+      hint: Choose the parenting arrangement you hope mediation will produce.
+      type: select_one
+      options:
+      - Joint Legal and Physical Custody
+      - Joint Legal, One-Parent Physical
+      - Primary Custody with One Parent
+      - Undecided
       required: false
     - id: 6
-      name: financial_info
-      label: Financial Information
-      hint: null
-      type: text
-      options: []
+      name: financial_documents
+      label: Financial Documents Collected
+      hint: Check each document already gathered for the session.
+      type: select_multiple
+      options:
+      - Tax Returns
+      - Bank Statements
+      - Pay Stubs
+      - Mortgage Statement
+      - Credit Card Statements
+      - None Yet
       required: false
     - id: 7
-      name: communication_style
-      label: Communication Style
-      hint: null
-      type: select_multiple
+      name: conflict_level
+      label: Level of Conflict
+      hint: Rate the current level of conflict between the parties.
+      type: select_one
       options:
-      - Open
-      - Closed
-      - Collaborative
+      - Low
+      - Moderate
+      - High
       required: false
     - id: 8
-      name: conflict_level
-      label: Conflict Level
-      hint: null
-      type: select_multiple
+      name: communication_style
+      label: Communication Style
+      hint: Describe how the parties prefer to communicate during sessions.
+      type: select_one
       options:
-      - High
-      - Medium
-      - Low
+      - Open and Collaborative
+      - Guided by the Mediator
+      - Limited Direct Contact
       required: false
     - id: 9
-      name: priority_issues
-      label: Priority Issues
-      hint: null
-      type: select_multiple
+      name: client_readiness
+      label: Readiness to Mediate
+      hint: How ready are the parties to negotiate in good faith today?
+      type: select_one
       options:
-      - Emotional
-      - Practical
-      - Spiritual
-      - Financial
+      - Ready
+      - Partially Ready
+      - Not Yet Ready
       required: false
     - id: 10
       name: client_emotions
-      label: Client Emotions
-      hint: null
+      label: Emotional State Entering Mediation
+      hint: Select the words that best describe how either party is feeling today.
       type: select_multiple
       options:
+      - Anxious
       - Angry
       - Sad
-      - Scared
       - Hopeful
+      - Calm
+      - Overwhelmed
       required: false
     - id: 11
-      name: client_expectations
-      label: Client Expectations
-      hint: null
-      type: select_multiple
+      name: legal_representation
+      label: Legal Representation
+      hint: Let the mediator know who has a lawyer available to review the final agreement.
+      type: select_one
       options:
-      - Joint Custody
-      - Custody of One Parent
-      - Financial Support
-      - Other
-      required: false
+      - Both Parties Have Counsel
+      - Only I Have Counsel
+      - Only the Other Party Has Counsel
+      - Neither Party Has Counsel
+      required: true
     - id: 12
-      name: mediation_process
-      label: Mediation Process
-      hint: null
-      type: select_multiple
-      options:
-      - Facilitative
-      - Evaluative
-      - Evaluative Facilitative
-      required: true
+      name: legal_info
+      label: Existing Court Orders or Filings
+      hint: List any pending court filings, temporary orders, or case numbers relevant to mediation.
+      type: text
+      options: []
+      required: false
     - id: 13
-      name: mediation_goals2
-      label: Mediation Goals 2
-      hint: null
-      type: select_multiple
-      options:
-      - Reach Agreement
-      - Understand Needs
-      - Clarify Expectations
-      required: true
+      name: financial_info
+      label: Financial Concerns
+      hint: Briefly describe the main financial concerns mediation should address.
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: communication_style2
-      label: Communication Style 2
-      hint: null
-      type: select_multiple
-      options:
-      - Open
-      - Closed
-      - Collaborative
+      name: session_date
+      label: Next Session Date
+      hint: Enter the date of the upcoming mediation session or the date you would like to schedule.
+      type: date
+      options: []
       required: false
     - id: 15
-      name: conflict_level2
-      label: Conflict Level 2
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
+      name: session_details
+      label: Session Notes
+      hint: Add any details about the session, such as location, attendance, or the agenda.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: priority_issues2
-      label: Priority Issues 2
-      hint: null
-      type: select_multiple
-      options:
-      - Emotional
-      - Practical
-      - Spiritual
-      - Financial
-      required: false
-    - id: 17
-      name: client_emotions2
-      label: Client Emotions 2
-      hint: null
-      type: select_multiple
-      options:
-      - Angry
-      - Sad
-      - Scared
-      - Hopeful
-      required: false
-    - id: 18
-      name: client_expectations2
-      label: Client Expectations 2
-      hint: null
-      type: select_multiple
-      options:
-      - Joint Custody
-      - Custody of One Parent
-      - Financial Support
-      - Other
-      required: false
-    - id: 19
-      name: session_details2
-      label: Session Details 2
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Use this space for any other observations or follow-up items.
       type: text
       options: []
-      required: false
-    - id: 20
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: client_readiness2
-      label: Client Readiness 2
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 22
-      name: legal_info2
-      label: Legal Information 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: financial_info2
-      label: Financial Information 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: communication_style2
-      label: Communication Style 2
-      hint: null
-      type: select_multiple
-      options:
-      - Open
-      - Closed
-      - Collaborative
-      required: false
-    - id: 25
-      name: conflict_level2
-      label: Conflict Level 2
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
       required: false

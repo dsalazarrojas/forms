@@ -1,63 +1,63 @@
 inputSchema:
   type: object
   properties:
-    title: marketing_meeting_rsvp
+    title: "Marketing Meeting RSVP"
     pages:
     - id: 1
       name: name
       label: Name
-      hint: null
+      hint: Your full name as colleagues know you, used on the check-in list at the door.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: Where the agenda, pre-read materials, and any schedule changes are sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: role
-      label: Role
-      hint: null
+      name: will_attend
+      label: Will You Attend?
+      hint: Choose Yes if you will be there or No if you cannot make it — an accurate count keeps room size and catering right.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 4
       name: company
       label: Company
-      hint: null
+      hint: For guests joining from partner agencies or other organizations. Internal staff can leave this blank.
       type: text
       options: []
       required: false
     - id: 5
       name: department
       label: Department
-      hint: null
+      hint: The team you represent, such as Sales, Product, or Finance, so the chair knows which functions are in the room.
       type: text
       options: []
       required: false
     - id: 6
       name: meeting_date
       label: Meeting Date
-      hint: null
+      hint: The date printed on your invitation — re-confirming it catches mix-ups when several meetings run the same week.
       type: date
       options: []
       required: false
     - id: 7
       name: meeting_time
       label: Meeting Time
-      hint: null
+      hint: The start time on your invitation, useful when the team spans time zones.
       type: time
       options: []
       required: false
     - id: 8
       name: meeting_location
       label: Meeting Location
-      hint: null
+      hint: The conference room or video link from your invite, so we can flag it if the venue moves.
       type: text
       options: []
       required: false

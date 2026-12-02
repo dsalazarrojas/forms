@@ -1,58 +1,77 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Kindergarten Orientation Feedback Survey
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: intro_header
+      label: Kindergarten Orientation Feedback
+      hint: ""
       type: note
       options: []
       required: false
     - id: 2
-      name: feedback
-      label: How satisfied are you with the orientation?
-      hint: null
+      name: satisfaction
+      label: How satisfied were you with the orientation?
+      hint: Give your overall impression of the orientation event.
       type: select_one
       options:
       - Extremely Satisfied
-      - Somewhat Satisfied
-      - Somewhat Dissatisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
       - Extremely Dissatisfied
-      required: false
+      required: true
     - id: 3
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: orientation_value
+      label: Was the orientation helpful for you and your child?
+      hint: Think about how well it answered your questions and prepared your child.
+      type: select_one
+      options:
+      - Very Helpful
+      - Somewhat Helpful
+      - Not Very Helpful
+      - Not Helpful at All
+      required: true
     - id: 4
-      name: rating
-      label: How would you rate the orientation?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: would_recommend
+      label: Would you recommend the school to other parents?
+      hint: Let us know whether you would speak positively about the school.
+      type: select_one
+      options:
+      - 'Yes'
+      - Maybe
+      - 'No'
+      required: true
     - id: 5
       name: suggestions
-      label: Do you have any suggestions?
-      hint: null
-      type: note
+      label: Do you have any suggestions for next year's orientation?
+      hint: Share what should be added, changed, or kept the same.
+      type: text
       options: []
       required: false
     - id: 6
-      name: contact
-      label: contact
-      hint: null
-      type: email
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like the school to know about your visit.
+      type: text
       options: []
       required: false
     - id: 7
-      name: submit
-      label: submit
-      hint: null
-      type: text
+      name: contact_email
+      label: Email Address (Optional)
+      hint: Add this only if you would like the school to reply to your feedback.
+      type: email
       options: []
       required: false

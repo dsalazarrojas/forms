@@ -4,208 +4,118 @@ inputSchema:
     title: Wholesale Minimum Quantity Waiver Request Form
     pages:
     - id: 1
-      name: product_sku
-      label: Product SKUs
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: The full name or company name of the wholesale customer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
+      name: customer_email
+      label: Customer Email
+      hint: The customer's email address, for order and approval communication.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: reason
-      label: Reason for Waiver
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: A phone number for the customer, if needed.
       type: text
       options: []
       required: false
     - id: 4
-      name: product_name
-      label: Product Name
-      hint: null
+      name: customer_account_number
+      label: Customer Account Number
+      hint: The customer's wholesale account number, if they have one.
       type: text
       options: []
       required: false
     - id: 5
-      name: product_description
-      label: Product Description
-      hint: null
+      name: product_sku
+      label: Product SKU Or Code
+      hint: The SKU or product code the waiver applies to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: customer_name
-      label: Customer Name
-      hint: null
+      name: product_name
+      label: Product Name
+      hint: The name of the product.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: product_price
-      label: Product Price
-      hint: null
+      name: quantity_requested
+      label: Quantity Requested
+      hint: How many units the customer wants to order.
       type: number
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: standard_minimum_quantity
+      label: Standard Minimum Quantity
+      hint: The minimum order quantity normally required for this product.
+      type: number
+      options: []
+      required: true
     - id: 9
       name: order_date
       label: Order Date
-      hint: null
+      hint: The date the order is expected to be placed.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: waiver_reason
+      label: Reason For Waiver
+      hint: Explain why the customer is requesting an exception to the minimum quantity.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: waiver_type
+      label: Waiver Type
+      hint: What kind of waiver is being requested.
+      type: select_one
+      options:
+      - One-Time Waiver
+      - Temporary Waiver
+      - Standing Waiver
+      - Other
+      required: true
+    - id: 12
+      name: waiver_effective_from
+      label: Waiver Effective From
+      hint: The date the waiver should start, if it is not a one-time waiver.
       type: date
       options: []
       required: false
-    - id: 10
-      name: order_time
-      label: Order Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: waiver_reason
-      label: Waiver Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: sales_person
-      label: Sales Person
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
     - id: 13
-      name: order_note
-      label: Order Note
-      hint: null
-      type: note
+      name: waiver_effective_to
+      label: Waiver Effective To
+      hint: The date the waiver should end, if it is not a one-time waiver.
+      type: date
       options: []
       required: false
     - id: 14
-      name: customer_phone
-      label: Customer Phone
-      hint: null
+      name: sales_representative
+      label: Sales Representative
+      hint: The sales representative submitting this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
       name: sales_manager
-      label: Sales Manager
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
+      label: Sales Manager Approver
+      hint: The sales manager responsible for approving the waiver.
+      type: text
+      options: []
       required: true
     - id: 16
-      name: customer_address
-      label: Customer Address
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Optional. Any additional context for the approver.
       type: text
       options: []
       required: false
-    - id: 17
-      name: waiver_status
-      label: Waiver Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 18
-      name: waiver_type
-      label: Waiver Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 19
-      name: product_code
-      label: Product Code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: waiver_request
-      label: Waiver Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: waiver_request_type
-      label: Waiver Request Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 22
-      name: sales_contact
-      label: Sales Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: product_sku_2
-      label: Product SKU 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: true
-    - id: 25
-      name: waiver_notes
-      label: Waiver Notes
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: true

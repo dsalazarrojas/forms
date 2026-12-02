@@ -1,124 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: elevator_inspection_form
+    title: Elevator Inspection Form
     pages:
     - id: 1
       name: inspection_date
       label: Inspection Date
-      hint: null
+      hint: Enter the date the inspection was performed (MM/DD/YYYY).
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: elevator_id
-      label: elevator_id
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person completing this inspection.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: building_name
-      label: building_name
-      hint: null
+      name: elevator_id
+      label: Elevator ID
+      hint: Identification number or name for the elevator, such as "Lobby Elevator" or "Elevator 2".
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
+      name: building_name
+      label: Building Name
+      hint: Building or facility where the elevator is installed.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: floor_number
-      label: floor_number
-      hint: null
+      label: Floor Number
+      hint: Main floor the elevator serves, or the level where you accessed it.
       type: number
       options: []
       required: false
-    - id: 5
+    - id: 6
       name: elevator_type
-      label: elevator_type
-      hint: null
+      label: Elevator Type
+      hint: Choose the type of elevator being inspected.
       type: select_one
       options:
       - Passenger
       - Freight
       - Goods
-      required: false
-    - id: 6
-      name: inspection_status
-      label: inspection_status
-      hint: null
-      type: select_multiple
-      options:
-      - Complete
-      - Not Complete
-      required: false
+      required: true
     - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: elevator_maintenance
-      label: elevator_maintenance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: maintenance_due_date
-      label: maintenance_due_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: maintenance_status
-      label: maintenance_status
-      hint: null
+      name: inspection_status
+      label: Inspection Status
+      hint: Choose "Complete" once the inspection checklist has been fully worked through.
       type: select_one
       options:
       - Complete
       - Not Complete
+      required: true
+    - id: 8
+      name: overall_condition
+      label: Overall Condition
+      hint: Rate the overall condition of the elevator observed during this inspection.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      required: false
+    - id: 9
+      name: safety_issues
+      label: Safety Issues Observed
+      hint: Were any safety issues observed during the inspection?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: safety_issue_details
+      label: Safety Issue Details
+      hint: Describe any safety issues found, including where they are and how serious they appear.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: maintenance_description
-      label: maintenance_description
-      hint: null
+      name: safety_action_taken
+      label: Safety Action Taken
+      hint: Describe the corrective actions taken or planned to address the safety issues.
       type: text
       options: []
       required: false
     - id: 12
-      name: maintenance_cost
-      label: maintenance_cost
-      hint: null
-      type: number
+      name: maintenance_due_date
+      label: Maintenance Due Date
+      hint: Date the next maintenance is due, if known.
+      type: date
       options: []
       required: false
     - id: 13
-      name: inspection_comments
-      label: inspection_comments
-      hint: null
-      type: text
-      options: []
+      name: maintenance_status
+      label: Maintenance Status
+      hint: Status of any maintenance performed on the elevator.
+      type: select_one
+      options:
+      - Complete
+      - Not Complete
+      - Pending
       required: false
     - id: 14
-      name: safety_issues
-      label: safety_issues
-      hint: null
-      type: note
+      name: maintenance_description
+      label: Maintenance Description
+      hint: Describe the maintenance work completed or still needed.
+      type: text
       options: []
       required: false
     - id: 15
-      name: safety_action
-      label: safety_action
-      hint: null
-      type: text
+      name: maintenance_cost
+      label: Maintenance Cost
+      hint: Cost of the maintenance work, if known.
+      type: number
       options: []
       required: false
     - id: 16
       name: inspection_comments
-      label: inspection_comments
-      hint: null
+      label: Inspection Comments
+      hint: Add any additional notes or observations about the inspection.
       type: text
       options: []
       required: false

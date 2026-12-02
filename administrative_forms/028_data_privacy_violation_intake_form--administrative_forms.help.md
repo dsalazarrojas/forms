@@ -1,42 +1,35 @@
-# data_privacy_violation_intake_form - Help Guide
-## Purpose
-This form is used to report data privacy violations that have occurred within the organization.
-## How To Complete This Form
-To complete this form, follow these steps:
+# Data Privacy Violation Intake Form - Help Guide
 
-1. Select the type of report from the "Report Type" dropdown menu.
-2. Provide a detailed description of the violation in the "Description" field.
-3. Enter the date and time of the incident in the "Date of Incident" and "Time of Incident" fields, respectively.
-4. If applicable, provide the location where the violation occurred in the "Location" field.
-5. If applicable, provide your contact information and witness information in the "Contact Information" and "Witness Information" fields, respectively.
-6. If applicable, attach any relevant evidence to the "Evidence" field.
-7. Enter your name and title in the "Incident Reporter" field.
-8. Select the reporting unit responsible for handling the report from the "Reporting Unit" select menu.
-9. Enter the date and time the report was made in the "Report Date" and "Report Time" fields, respectively.
-10. Select the tool used to investigate the violation from the "Assigned Tool" select menu.
-11. Enter any additional comments or notes about the report in the "Report Notes" field.
-12. Finally, select the current status of the report from the "Report Status" select menu.
+## Purpose
+This intake form lets staff, contractors, or other authorized reporters document a suspected data privacy violation for triage by the privacy or security team. It captures what happened, when and where it occurred, what types of data may be involved, and what containment actions have already been taken so the responsible unit can assess risk and decide next steps.
+
+## How To Complete This Form
+1. Enter the report date and the date and time the incident occurred or was first noticed, then describe the location or system involved.
+2. Select the violation type and check all data types that may have been exposed, then provide a factual detailed description without pasting full sensitive records.
+3. Note how many individuals may be affected, any evidence reference, and immediate containment actions taken.
+4. Provide your name and contact (or Anonymous if allowed), witness details if any, urgency level, and the unit that should receive the report.
 
 ## Field-by-Field Explanation
-
-* **Report Type** (`report_type`, select_one, required): Select the type of report from the dropdown menu.
-* **Description** (`description`, text, required): Provide a detailed description of the violation.
-* **Date of Incident** (`date_of_incident`, date, required): Enter the date of the incident.
-* **Time of Incident** (`time_of_incident`, time, required): Enter the time of the incident.
-* **Location** (`location`, text, required): Provide the location where the violation occurred.
-* **Contact Information** (`contact_information`, text, required): Provide your contact information.
-* **Witness Information** (`witness_information`, text, required): If applicable, provide witness information.
-* **Evidence** (`evidence`, text, required): Attach any relevant evidence.
-* **Incident Reporter** (`incident_reporter`, text, required): Enter your name and title.
-* **Reporting Unit** (`reporting_unit`, select_multiple, optional): Select the unit responsible for handling the report.
-* **Report Date** (`report_date`, date, required): Enter the date the report was made.
-* **Report Time** (`report_time`, time, required): Enter the time the report was made.
-* **Assigned Tool** (`assigned_tool`, select_one, optional): Select the tool used to investigate the violation.
-* **Report Notes** (`report_notes`, text, optional): Enter any additional comments or notes about the report.
-* **Report Status** (`report_status`, select_one, optional): Select the current status of the report.
+* **Report Date** (date, required): When you are submitting this intake.
+* **Date of Incident** (date, required): When the violation occurred or was discovered.
+* **Time of Incident** (time, optional): Approximate time if known.
+* **Location or System Involved** (text, required): Physical location, application, email, or shared drive.
+* **Type of Suspected Violation** (select one, required): Unauthorized access, disclosure, improper disposal, lost device, misconfiguration, or other.
+* **Types of Data Involved** (multiple select, optional): Categories of data potentially exposed.
+* **Detailed Description** (text, required): What happened and how it was discovered; summarize rather than copying sensitive records.
+* **Individuals Potentially Affected** (text, optional): Approximate count or group.
+* **Evidence or Reference Link** (text, optional): Ticket number or storage location for evidence.
+* **Immediate Containment Actions Taken** (text, optional): Steps already taken to limit exposure.
+* **Reporter Name** (text, required): Your name or Anonymous if permitted.
+* **Reporter Contact Email or Phone** (text, optional): Contact for follow-up.
+* **Witness Information** (text, optional): Witness names and contacts.
+* **Urgency Level** (select one, required): Low, medium, high, or unknown based on ongoing exposure.
+* **Unit to Receive Report** (select one, optional): Privacy Office, Security, HR, Legal, or other.
 
 ## Tips
+* Report quickly even if details are incomplete; you can add follow-up information later.
+* Do not paste full sensitive records, government IDs, or credentials into the form — summarize instead and reference the secure evidence location.
+* If you reported through another channel (hotline, email), note that to avoid duplicate investigations.
 
-* Please ensure that you have the necessary permissions to report data privacy violations within your department or organization.
-* If you are unsure about any information or require clarification, please contact the appropriate authorities.
-* If you are reporting a duplicate or non-urgent report, please indicate this on your report so that it can be handled accordingly.
+## Before publishing
+This form is an intake and triage tool only — submitting it does not itself satisfy any breach notification, regulatory reporting, or legal obligation, and it does not constitute legal advice. Have your privacy officer and legal advisor confirm routing, retention, access controls, and when external notification is required under applicable laws (such as GDPR, CCPA, HIPAA, or sector rules). Tailor violation types, data categories, and receiving units to your actual program; limit collection to what is needed for triage; and ensure reports are stored securely with access restricted to authorized reviewers. Make the confidentiality and non-retaliation protections for reporters clear near the form.

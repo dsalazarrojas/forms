@@ -1,45 +1,37 @@
-# mary-kay-beauty-profile-by-julie-potts - Help Guide
+# Mary Kay Beauty Profile by Julie Potts - Help Guide
 
 ## Purpose
-This form is designed to collect information from users about their beauty profile, specifically for advertising purposes.
+This profile helps Independent Beauty Consultant Julie Potts learn your preferences before a consultation. It is used by prospective and returning clients to share contact details, skin type and concerns, and product interests. Responses give Julie a starting point to recommend shades and routines that fit your needs.
 
 ## How To Complete This Form
-1. Please fill out all required fields, marked as "required" in the form.
-2. Enter your First Name, Last Name, and Email addresses in the corresponding fields.
-3. Enter your Phone number, Birth Date, and Zip Code in their respective fields.
-4. If you have a business, enter your Business Owner, Business Name, and Business Email addresses in their fields.
-5. Enter any relevant Social Media information, if applicable.
-6. If applicable, enter any Consultant ID, Consultant Name, and Consultant Email addresses.
-7. Select a Beauty Profile Image or document, if applicable.
-8. Read and agree to the Beauty Profile Terms and Conditions.
-9. Finally, provide any additional comments you have about your beauty profile.
+1. Enter your name and email, and add your phone and birthday only if you want follow-up or birthday offers.
+2. Choose your skin type and any concerns, then select the product categories you want to explore.
+3. Tell Julie how you found her, how you prefer to be contacted, and add any sensitivities or goals in the final box.
 
 ## Field-by-Field Explanation
+* **First Name** (`first_name`, text, required): Your first name.
+* **Last Name** (`last_name`, text, required): Your last name.
+* **Email Address** (`email`, email, required): Where to send your recommendations. Keep it accurate so you receive your profile summary.
+* **Phone Number** (`phone`, text, optional): Best number for a consultation follow-up. Leave blank if you prefer email only.
+* **Birthday Month and Day** (`birthday_month`, text, optional): Optional birthday without year, e.g. June 14, for birthday offers. Not required.
+* **City and State** (`city_state`, text, optional): Your general location for local event invites. No full street address needed.
+* **Skin Type** (`skin_type`, select_one, optional): Normal, Dry, Oily, Combination, Sensitive, or Not Sure — pick what feels closest today.
+* **Skin Concerns** (`skin_concerns`, select_multiple, optional): Select all that apply: fine lines, blemishes, tone, redness, dryness, sun protection, or None.
+* **Current Skincare Routine** (`current_routine`, text, optional): What you use now, e.g. "cleanser and moisturizer." Helps Julie avoid suggesting duplicates.
+* **Products You Are Interested In** (`product_interests`, select_multiple, optional): Skincare, Makeup, Fragrance, Sun Care, Men's Products, or Gifts.
+* **Color Preferences** (`color_preferences`, text, optional): Shades you usually wear, if known — foundation, lip, or eye colors.
+* **How Did You Find Julie Potts?** (`how_heard`, select_one, optional): Referral, Social Media, Event, Website, Repeat Client, or Other.
+* **Preferred Contact Method** (`preferred_contact`, select_one, required): Email, Phone, Text Message, or No Follow-Up — Browse Only.
+* **Anything Else You Would Like Julie to Know?** (`beauty_profile_comments`, text, optional): Allergies, sensitivities, or goals.
+* **Contact Consent** (`consent`, select_one, required): Confirm whether Julie may contact you about your profile. Choose Yes or No.
 
-* **First Name** (`first_name`, text, required): Enter your first name as it appears on your identification.
-* **Last Name** (`last_name`, text, required): Enter your last name as it appears on your identification.
-* **Email** (`email`, email, required): Enter a valid email address associated with your identification.
-* **Phone** (`phone`, text, required): Enter your phone number.
-* **Birth Date** (`birth_date`, date, required): Enter your birth date in the format YYYY-MM-DD.
-* **Address 1** (`address_1`, text, optional): Enter your address line 1.
-* **Address 2** (`address_2`, text, optional): Enter your address line 2.
-* **City** (`city`, text, optional): Enter your city.
-* **State** (`state`, text, optional): Enter your state.
-* **Zip Code** (`zip_code`, text, optional): Enter your zip code.
-* **Country** (`country`, text, optional): Enter your country.
-* **Business Owner** (`business_owner`, text, optional): Enter your business owner's name.
-* **Business Name** (`business_name`, text, optional): Enter your business name.
-* **Business Email** (`business_email`, email, optional): Enter your business email address.
-* **Business Phone** (`business_phone`, text, optional): Enter your business phone number.
-* **Social Media** (`social_media`, text, optional): Enter your social media information, if applicable.
-* **Consultant ID** (`consultant_id`, text, optional): Enter your consultant ID, if applicable.
-* **Consultant Name** (`consultant_name`, text, optional): Enter your consultant name, if applicable.
-* **Consultant Email** (`consultant_email`, email, optional): Enter your consultant email address, if applicable.
-* **Consultant Phone** (`consultant_phone`, text, optional): Enter your consultant phone number, if applicable.
-* **Beauty Profile Image** (`beauty_profile_image`, text, optional): Select a beauty profile image, if applicable.
-* **Beauty Profile Document** (`beauty_profile_document`, text, optional): Select a beauty profile document, if applicable.
-* **Beauty Profile Terms and Conditions** (`beauty_profile_terms_and_conditions`, text, optional): Read and agree to the beauty profile terms and conditions.
-* **Beauty Profile Comments** (`beauty_profile_comments`, text, optional): Provide any additional comments about your beauty profile.
-* **Beauty Profile Revisions** (`beauty_profile_revisions`, text, optional): Enter any revisions about your beauty profile.
+## Tips
+* Leave phone and birthday blank if you prefer not to share them — the profile still works.
+* If you are unsure of your skin type, choose "Not Sure" and discuss it at the consultation.
+* This is a preference profile, not a skin diagnosis. For persistent concerns, speak with a dermatologist.
 
-Note: All fields marked as "optional" can be left blank if not applicable.
+## Before Publishing
+* **Personal data minimization:** Collect only what you need for consultations. Full street address, birth year, and other sensitive data are not required — the form deliberately asks for city/state and month/day only. Limit access to Julie and authorized team members and store responses per your privacy policy.
+* **Consent and marketing:** Honor the preferred contact method and consent choice end-to-end. Do not add emails or phone numbers to mailing lists if the client selects "No Follow-Up" or "Do Not Contact Me." Include an easy way to withdraw consent and keep a record of consent for CAN-SPAM/CASL/GDPR where applicable.
+* **No medical or efficacy claims:** This profile supports cosmetic recommendations and community building, not medical advice. Do not imply that products diagnose, treat, or cure any condition and do not publish before/after claims without proper substantiation.
+* **Branding:** If this form remains titled for Julie Potts, ensure she has authorized the use of her name and that the Mary Kay independent consultant disclosure is shown alongside the form where required by company policy.

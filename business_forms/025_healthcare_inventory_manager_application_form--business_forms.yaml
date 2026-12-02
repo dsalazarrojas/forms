@@ -1,189 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: healthcare_inventory_manager_application_form
+    title: Healthcare Inventory Manager Application Form
     pages:
     - id: 1
       name: user_name
-      label: User Name
-      hint: null
+      label: Applicant Full Name
+      hint: Your name as it appears on official records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: department
-      label: department
-      hint: null
+      label: Department or Unit
+      hint: Department applying to manage (e.g., Pharmacy, Surgical Supply).
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: item_description
-      label: Item Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: item_category
+      label: Primary Inventory Category
+      hint: Main category you would manage, such as pharmaceuticals or devices.
+      type: select_one
+      options:
+      - Pharmaceuticals
+      - Medical Devices and Equipment
+      - Consumables and PPE
+      - Laboratory Supplies
+      - Other
+      required: true
     - id: 4
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
+      name: supplier
+      label: Key Supplier or Vendor Experience
+      hint: A major supplier you have worked with before, if applicable.
+      type: text
       options: []
       required: false
     - id: 5
-      name: unit_price
-      label: Unit Price
-      hint: null
-      type: number
+      name: item_description
+      label: Relevant Inventory Experience
+      hint: Briefly describe your inventory management background.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: supplier
-      label: Supplier
-      hint: null
+      name: stock_level
+      label: Scale of Inventory Managed
+      hint: Approximate number of SKUs or value range you have managed.
       type: text
       options: []
       required: false
     - id: 7
-      name: date_ordered
-      label: Date Ordered
-      hint: null
-      type: date
+      name: reorder_threshold
+      label: Reorder Process Familiarity
+      hint: Describe how you set and monitor reorder points.
+      type: text
       options: []
       required: false
     - id: 8
-      name: date_received
-      label: Date Received
-      hint: null
-      type: date
+      name: item_location
+      label: Storage Locations Managed
+      hint: Stockrooms, warehouses, or sites you have overseen.
+      type: text
       options: []
       required: false
     - id: 9
-      name: item_status
-      label: Item Status
-      hint: null
-      type: select_one
-      options:
-      - Available
-      - Available for pickup
-      - In stock
-      - Low stock
-      - Out of stock
-      required: false
+      name: supplier_email
+      label: Professional Email
+      hint: Email where the hiring team can reach you.
+      type: email
+      options: []
+      required: true
     - id: 10
-      name: last_ordered_by
-      label: Last Ordered By
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: supplier_phone
+      label: Professional Phone
+      hint: Best daytime number for interview coordination.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: last_ordered_date
-      label: Last Ordered Date
-      hint: null
-      type: date
+      name: supplier_address
+      label: Professional Address
+      hint: City and state of your current workplace or residence.
+      type: text
       options: []
       required: false
     - id: 12
-      name: last_received_by
-      label: Last Received By
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: last_received_date
-      label: Last Received Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: stock_level
-      label: Stock Level
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: reorder_threshold
-      label: Reorder Threshold
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: supplier_email
-      label: Supplier Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: supplier_phone
-      label: Supplier Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: supplier_address
-      label: Supplier Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: item_location
-      label: Item Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: item_category
-      label: Item Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: item_subcategory
-      label: Item Subcategory
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: supplier_notes
-      label: Supplier Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
       name: item_notes
-      label: Item Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: stockroom
-      label: Stockroom
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: warehouse
-      label: Warehouse
-      hint: null
+      label: Cover Letter or Additional Qualifications
+      hint: Anything else that supports your application.
       type: text
       options: []
       required: false

@@ -1,57 +1,31 @@
-# kilkenny_ppn_online_training_survey - Help Guide
+# Kilkenny PPN Online Training Interest Survey - Help Guide
+
 ## Purpose
-The kilkenny_ppn_online_training_survey form is designed to collect user information for online training purposes. It is used to streamline the registration process for online training programs.
+
+This survey helps the Kilkenny Public Participation Network (PPN) plan training sessions for its member community groups by collecting what topics groups need, how they want to learn, and when they are available. It is filled in by a committee member, volunteer, or staff member on behalf of a PPN member group. It records the group's name, preferred training topic and delivery format, earliest start date, suitable venues and session times, and contact details for follow-up.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
 
-1. Fill in your user details in the User Details section.
-2. Select the type of online training you are interested in.
-3. Choose the type of course you prefer.
-4. Select a start date for the training.
-5. Select an end date for the training.
-6. Choose the location where you would like to attend the training.
-7. Select your preferred time of day for the training.
-8. Enter your contact name.
-9. Enter your contact email address.
-10. Enter your contact phone number (optional).
-11. Add any additional comments you have about the training.
+1. Enter your group or organization's name (or leave blank if responding as an individual).
+2. Choose the **Training Topic** your group most needs - pick the one that would help you most right now.
+3. Select your **Preferred Delivery Format**: online live, online self-paced, or face-to-face.
+4. Give the **Earliest Date You Could Start**, plus any deadline if funding or an event forces one.
+5. Select every **Suitable Venue** that works for you, unless you prefer online delivery.
+6. Choose the session time your group can realistically attend.
+7. Add the contact person's name and email (required) and phone (optional), plus any comments about specific needs.
 
 ## Field-by-Field Explanation
-### 1. User Details
-* **User Details** (`text`, required, false): This section is for entering general user information. Please fill in your details accurately and completely.
 
-### 2. What type of online training do you want?
-* **What type of online training do you want?** (`select_one`, required, true): Please select the type of online training you are interested in from the available options (Option A, Option B, Option C).
+*   **Group or Organization Name**: Identifies which PPN member group the response represents.
+*   **Training Topic of Interest**: The subject requested, from governance to local-government basics.
+*   **Preferred Delivery Format**: Online live, online self-paced, or in person.
+*   **Earliest Date You Could Start**: When your group could begin; drives scheduling.
+*   **Deadline, If Any**: A date by which training must happen, if applicable.
+*   **Suitable Venues**: Locations across the county your group could travel to.
+*   **Preferred Session Time**: Mornings, afternoons, evenings, or Saturdays.
+*   **Contact Name / Contact Email Address / Contact Phone Number**: Who gets the schedule and joining details.
+*   **Additional Comments**: Accessibility needs, sub-topics, or anything else organizers should know.
 
-### 3. What type of course do you want?
-* **What type of course do you want?** (`select_one`, required, true): Choose the type of course you prefer from the available options (Online Course, Face-to-Face).
+## Before Publishing
 
-### 4. When would you like to start?
-* **When would you like to start?** (`date`, required, true): Select a start date for the training. This will help us schedule the training accordingly.
-
-### 5. When would you like to end?
-* **When would you like to end?** (`date`, required, true): Select an end date for the training. This will help us schedule the training accordingly.
-
-### 6. What location would you like to attend?
-* **What location would you like to attend?** (`select_multiple`, required, true): Choose one or more locations where you would like to attend the training.
-
-### 7. What time of day do you prefer?
-* **What time of day do you prefer?** (`time`, required, true): Select your preferred time of day for the training.
-
-### 8. Contact Name
-* **Contact Name** (`text`, required, true): Enter your name for contact purposes.
-
-### 9. Contact E-mail
-* **Contact E-mail** (`email`, required, true): Enter your email address for contact purposes.
-
-### 10. Contact Phone
-* **Contact Phone** (`text`, optional, false): Enter your phone number for contact purposes (if applicable).
-
-### 11. Additional Comments
-* **Additional Comments** (`note`, optional, false): Add any additional comments you have about the training (if applicable).
-
-## Tips
-* Please ensure that you have selected all required fields before submitting the form.
-* Review the form for accuracy before submitting to avoid errors.
-* If you have any doubts or concerns, please contact the relevant authorities for clarification.
+This is an interest survey, not a booking: publish it with wording that makes clear sessions run where demand allows, and say how and when groups will hear back. Confirm the venue list matches rooms you can actually book before publishing, and include accessibility information for each venue (step-free access, parking, public transport). State who sees the responses - typically PPN staff compiling demand - and how long contact details are kept. If any topic touches legal duties such as health-and-safety compliance for community groups, be clear that training supports learning but does not certify a group as compliant with any regulation.

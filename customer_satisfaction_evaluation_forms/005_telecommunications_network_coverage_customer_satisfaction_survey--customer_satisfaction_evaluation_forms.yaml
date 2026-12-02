@@ -1,110 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: telecommunictions_network_coverage_customer_satisfaction_survey
+    title: Telecom Network Coverage Satisfaction Survey
     pages:
     - id: 1
-      name: telecom_network_coverage
-      label: Telecom Network Coverage
-      hint: null
-      type: text
-      options: []
+      name: network_coverage
+      label: Coverage Where You Need It
+      hint: Rate how well the network covers the places you actually go — home, work, and your regular routes.
+      type: select_one
+      options:
+      - Excellent
+      - Very Good
+      - Good
+      - Fair
+      - Poor
       required: false
     - id: 2
-      name: service_quality
-      label: Service Quality
-      hint: null
-      type: select_one
+      name: telecom_network_coverage
+      label: Services Most Affected
+      hint: Choose every service where you have noticed problems recently.
+      type: select_multiple
       options:
-      - Very Good
-      - Fair
-      - Poor
+      - Mobile Calls
+      - Mobile Data
+      - Text Messaging
+      - Home Internet
+      - Roaming While Abroad
       required: false
     - id: 3
-      name: network_coverage
-      label: Network Coverage
-      hint: null
+      name: coverage_area
+      label: Where Coverage Is Weakest For You
+      hint: Choose every location where you notice weak or unreliable signal.
       type: select_multiple
       options:
-      - High
-      - Medium
-      - Low
-      - Very Low
+      - At Home
+      - At Work
+      - While Traveling On Roads
+      - In Rural Areas
+      - Inside Large Buildings
+      - Everywhere I Go
       required: false
     - id: 4
-      name: coverage_area
-      label: Coverage Area
-      hint: null
-      type: number
-      options: []
+      name: communication_issues
+      label: Call And Data Problems Experienced
+      hint: Choose every problem you have run into in the last three months.
+      type: select_multiple
+      options:
+      - Dropped Calls
+      - Poor Call Quality
+      - Slow Data Speeds
+      - No Signal Indoors
+      - Delayed Text Messages
       required: false
     - id: 5
-      name: customer_service
-      label: Customer Service
-      hint: null
-      type: text
-      options: []
+      name: billing_issues
+      label: Billing Problems Experienced
+      hint: Choose every billing problem you have run into in the last six months.
+      type: select_multiple
+      options:
+      - Unexpected Charges
+      - Incorrect Amounts Billed
+      - Payment Processing Failures
+      - Unclear Items On My Invoice
+      - Slow Refunds
       required: false
     - id: 6
-      name: communication_issues
-      label: Communication Issues
-      hint: null
-      type: select_multiple
+      name: service_quality
+      label: Price Versus Value
+      hint: Considering what you pay each month, how good is the value you get?
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Rarely
+      - Very Good
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
       required: false
     - id: 7
-      name: billing_issues
-      label: Billing Issues
-      hint: null
-      type: select_multiple
+      name: customer_service
+      label: Contacted Customer Support Recently
+      hint: Whether you have been in touch with our support team in the past six months.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Rarely
+      - 'Yes'
+      - 'No'
+      - Tried But Could Not Reach Anyone
       required: false
     - id: 8
-      name: overall_experience
-      label: Overall Experience
-      hint: null
+      name: customer_support
+      label: Support Experience Rating
+      hint: If you contacted support, rate how it went. Skip this if you answered No above.
       type: select_one
       options:
       - Very Good
       - Good
       - Fair
       - Poor
+      - Did Not Contact Support
       required: false
     - id: 9
-      name: customer_support
-      label: Customer Support
-      hint: null
+      name: overall_experience
+      label: Overall Experience
+      hint: All things considered — network, price, and service — how would you rate us?
       type: select_one
       options:
       - Very Good
       - Good
       - Fair
       - Poor
+      - Very Poor
       required: false
     - id: 10
       name: feedback
-      label: Feedback
-      hint: Please share your feedback
+      label: Anything Else You Want Us To Know
+      hint: One specific example — where it happened, when, and what went wrong — is more useful to our engineers than general comments.
       type: text
       options: []
       required: false
     - id: 11
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Optional. Leave it only if you would like us to follow up on your answers.
       type: email
       options: []
       required: false
     - id: 12
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Optional. Only used if you ask us to contact you about your feedback.
       type: text
       options: []
       required: false

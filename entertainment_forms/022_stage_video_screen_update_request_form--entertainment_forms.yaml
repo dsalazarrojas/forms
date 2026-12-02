@@ -5,29 +5,29 @@ inputSchema:
     pages:
     - id: 1
       name: screen_id
-      label: Screen Id
-      hint: null
+      label: Screen ID
+      hint: Enter the internal ID for the screen if you know it; otherwise leave this blank.
       type: number
       options: []
       required: false
     - id: 2
       name: screen_title
       label: Screen Title
-      hint: null
+      hint: Enter the name or title of the stage screen you want to update.
       type: text
       options: []
       required: true
     - id: 3
       name: screen_description
       label: Screen Description
-      hint: null
+      hint: Describe the screen's current content or setup so the team can find the right configuration.
       type: text
       options: []
       required: true
     - id: 4
       name: screen_status
       label: Screen Status
-      hint: null
+      hint: Select whether the screen is currently active or inactive, if you know it.
       type: select_one
       options:
       - Active
@@ -36,153 +36,111 @@ inputSchema:
     - id: 5
       name: screen_type
       label: Screen Type
-      hint: null
+      hint: Select the type of screen or display being updated. You can choose more than one.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - LED Panel
+      - LCD
+      - Projector
+      - OLED
+      - Backdrop
       required: false
     - id: 6
       name: screen_category
       label: Screen Category
-      hint: null
+      hint: Select the category that best describes the screen's content.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Music Video
+      - Concert Visual
+      - Promotional Ad
+      - Sponsor Content
+      - Backdrop
+      - Other
       required: false
     - id: 7
       name: screen_tags
       label: Screen Tags
-      hint: null
+      hint: Enter any keywords used to locate this screen or its configuration, separated by commas.
       type: text
       options: []
       required: false
     - id: 8
       name: submitter
       label: Submitter
-      hint: null
+      hint: Enter the name of the person submitting the update request.
       type: text
       options: []
       required: true
     - id: 9
       name: submitter_email
       label: Submitter Email
-      hint: null
+      hint: Enter the email where we can confirm that the update has been processed.
       type: email
       options: []
       required: true
     - id: 10
       name: submitter_phone
       label: Submitter Phone
-      hint: null
+      hint: Enter a phone number where the production team can reach you if clarification is needed.
       type: text
       options: []
       required: false
     - id: 11
-      name: submitter_comments
-      label: Submitter Comments
-      hint: null
+      name: submitter_organization
+      label: Submitter Organization
+      hint: Enter the name of your company, venue, or production.
       type: text
       options: []
       required: true
     - id: 12
-      name: submitter_organization
-      label: Submitter Organization
-      hint: null
+      name: submitter_position
+      label: Submitter Position
+      hint: Enter your job title or role in the production.
       type: text
       options: []
       required: true
     - id: 13
-      name: submitter_position
-      label: Submitter Position
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: submitter_notes
-      label: Submitter Notes
-      hint: null
+      name: submitter_department
+      label: Submitter Department
+      hint: Enter the department you work in, if applicable.
       type: text
       options: []
       required: false
+    - id: 14
+      name: submitter_comments
+      label: Requested Update
+      hint: Describe exactly what update you are requesting, including any timing, cues, or media to change.
+      type: text
+      options: []
+      required: true
     - id: 15
-      name: submitter_department
-      label: Submitter Department
-      hint: null
+      name: submitter_notes
+      label: Submitter Notes
+      hint: Add any additional information or context the team should know before making the change.
       type: text
       options: []
       required: false
     - id: 16
       name: submitter_date
-      label: Submitter Date
-      hint: null
+      label: Submission Date
+      hint: Enter the date of the request if you are filling this in for the record; otherwise leave blank.
       type: date
       options: []
       required: false
     - id: 17
       name: submitter_time
-      label: Submitter Time
-      hint: null
+      label: Submission Time
+      hint: Enter the time of the request if you are filling this in for the record; otherwise leave blank.
       type: time
       options: []
       required: false
     - id: 18
       name: submitter_status
-      label: Submitter Status
-      hint: null
+      label: Request Status
+      hint: Set by the production team to track the request. Submitters can leave this unchanged.
       type: select_one
       options:
       - Active
       - Inactive
-      required: false
-    - id: 19
-      name: submitter_message
-      label: Submitter Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: submitter_attachments
-      label: Submitter Attachments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: submitter_comments
-      label: Submitter Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: submitter_notes
-      label: Submitter Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: submitter_organization_url
-      label: Submitter Organization URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitter_position_url
-      label: Submitter Position URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitter_url
-      label: Submitter URL
-      hint: null
-      type: text
-      options: []
       required: false

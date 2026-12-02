@@ -6,102 +6,95 @@ inputSchema:
     - id: 1
       name: home_care_agency
       label: Home Care Agency
-      hint: null
+      hint: Enter the name of the agency that manages this shift.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: caregiver_name
       label: Caregiver Name
-      hint: null
+      hint: Enter the full name of the caregiver working the shift.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: shift_start_date
-      label: Shift Start Date
-      hint: null
-      type: date
+      name: caregiver_email
+      label: Caregiver Email
+      hint: Enter the email where the agency can send confirmation or follow up about the shift.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: shift_start_time
-      label: Shift Start Time
-      hint: null
+      name: caregiver_phone
+      label: Caregiver Phone
+      hint: Enter a phone number where the agency can reach the caregiver.
       type: text
       options: []
       required: false
     - id: 5
+      name: shift_start_date
+      label: Shift Start Date
+      hint: Enter the date the shift began.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: shift_start_time
+      label: Shift Start Time
+      hint: Enter the time the shift began.
+      type: time
+      options: []
+      required: true
+    - id: 7
       name: shift_end_time
       label: Shift End Time
-      hint: null
-      type: text
+      hint: Enter the time the shift ended.
+      type: time
       options: []
-      required: false
-    - id: 6
-      name: shift_duration
-      label: Shift Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: service_details
-      label: Service Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: time_attended
-      label: Time Attended
-      hint: null
+      name: shift_duration
+      label: Shift Duration (Hours)
+      hint: Enter the scheduled length of the shift in hours.
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
       name: hours_worked
       label: Hours Worked
-      hint: null
+      hint: Enter the actual hours worked, which may differ from the scheduled duration.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
+      name: service_details
+      label: Service Details
+      hint: Briefly describe the care services provided during the shift.
+      type: text
+      options: []
+      required: true
+    - id: 11
       name: pay_period
       label: Pay Period
-      hint: null
+      hint: Select the pay period this shift belongs to.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      - Week 1
+      - Week 2
+      - Week 3
+      - Week 4
+      required: true
     - id: 12
-      name: caregiver_email
-      label: Caregiver Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: caregiver_phone
-      label: Caregiver Phone
-      hint: null
+      name: shift_notes
+      label: Shift Notes
+      hint: Add notes about anything that happened during the shift that the agency should know.
       type: text
       options: []
       required: false
-    - id: 14
-      name: shift_notes
-      label: Shift Notes
-      hint: null
+    - id: 13
+      name: notes
+      label: Notes
+      hint: Add any general comments about the time record or attendance entry.
       type: text
       options: []
       required: false

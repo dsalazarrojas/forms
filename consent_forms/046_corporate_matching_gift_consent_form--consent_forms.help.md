@@ -1,32 +1,37 @@
-# corporate_matching_gift_consent_form - Help Guide
+# Corporate Matching Gift Consent Form
+
 ## Purpose
-This form is used to obtain employee consent for corporate matching gifts, which are funds matched by a company's matching gift program to their charitable donations.
+This form lets an employee authorize their employer's matching gift program to verify and match a charitable donation they have already made. It is completed either by the donor or by a company representative acting on the donor's behalf. It collects the employer and program details, the donation amount and date, contact information for follow-up, and a signed confirmation that the information provided is accurate.
 
 ## How To Complete This Form
-To complete this form, simply fill in the required fields with the information requested.
+1. Enter your employer's official name and the address of the office that handles matching gifts.
+2. Under **Submitted By**, indicate whether you are the donor or a representative filing for someone else.
+3. Add your job title and organization type so your employer can confirm eligibility quickly.
+4. Select every **Match Type** your employer's program offers that applies to this donation.
+5. Enter the **Donation Amount** you want matched, plus the fiscal year and date of the original gift.
+6. Provide work email and phone so the reviewing team can reach you with questions.
+7. Type your full name in the signature field and add today's date to complete the authorization.
 
 ## Field-by-Field Explanation
-* **Employer Name (employer_name)**: Please enter your employer's name as it appears on their official documents or website.
-* **Company Address (company_address)**: Enter your company's address, including street address or PO box.
-* **Employee Donor (employee_donor)**: Select the correct category to indicate your status as an employee of the company.
-	+ Company Representative: You are a representative of the company who is submitting this form on behalf of another employee.
-	+ Donor: You are the employee participating in the matching gift program.
-	+ Other (please specify): If you are not an employee or a representative, please select this option and provide further explanation in the "Other" field.
-* **Job Title (job_title)**: Enter your job title as it appears on your company's official documents or website.
-* **Business Category (business_category)**: Select the correct category to indicate the type of business your company represents.
-	+ Corporation: A traditional corporation.
-	+ Foundation: A non-profit foundation.
-	+ Other (please specify): If your company does not fit into one of the above categories, please select this option and provide further explanation in the "Other" field.
-* **Gift Match Type (gift_match_type)**: Select the type of gift match that applies to your donation.
-	+ Matching Gifts: The company matches your donation amount-for-amount.
-	+ Non-Matching Gifts: The company provides a fixed amount for all or some of your donations.
-	+ Other (please specify): If neither of the above applies, please select this option and provide further explanation in the "Other" field.
-* **Gift Amount (gift_amount)**: Enter the total amount of your donation for which you are seeking a match.
-* **Gift Fiscal Year (gift_fiscal_year)**: Enter the fiscal year (January to December) of your donation for which you are seeking a match.
-* **Email (email)**: Enter your work email address.
-* **Phone (phone)**: Enter your work phone number.
-* **Date of Birth (date_of_birth)**: Enter your date of birth (mm/dd/yyyy).
-* **Date of Gift (date_of_gift)**: Enter the date of your gift (mm/dd/yyyy).
-* **Signature (signature)**: Please sign and date your declaration to confirm your participation in the matching gift program.
-* **Signature Date (signature_date)**: Enter the date you signed this declaration.
-* **Employer Match Program (employer_match_program)**: Please note any special conditions or limitations of your company's match program, if applicable.
+
+* **Employer Name** (text, required): The company whose matching program will review this request.
+* **Company Address** (text, optional): Mailing address for the matching gifts office, if different from headquarters.
+* **Submitted By** (select one, optional): Clarifies whose consent this form records — the donor themselves or a representative.
+* **Job Title** (text, optional): Helps HR confirm you are a current employee eligible for the program.
+* **Organization Type** (select one, optional): Corporation, foundation, or other structure of the matching employer.
+* **Match Type** (select multiple, optional): Whether the program matches dollar-for-dollar, at a percentage, at a fixed amount, or under another arrangement.
+* **Donation Amount** (number, required): The dollar value of your original gift that you are requesting be matched.
+* **Gift Fiscal Year** (number, optional): The fiscal year the gift falls in, since many programs cap matches per year.
+* **Work Email Address** (email, optional): Where the match confirmation will be sent.
+* **Work Phone Number** (text, optional): Alternate contact channel for the reviewing team.
+* **Date of Birth** (date, optional): Requested only because some employers require it for identity verification.
+* **Date of Donation** (date, optional): When you made the original gift being matched.
+* **Signature (Type Your Full Name)** (text, required): Your typed name confirming the details above are accurate and authorizing verification with your employer.
+* **Signature Date** (date, optional): The date you completed this authorization.
+* **Employer Match Program Details** (note, optional): Any program conditions worth noting, such as minimum gift sizes or excluded nonprofits.
+
+## Before Publishing
+- Compare this form against each employer's actual matching gift portal before promoting it — programs differ on deadlines, minimum amounts, and which party must file first.
+- Confirm whether your organization needs the donor's date of birth at all; collecting it without a clear verification purpose invites privacy complaints.
+- This form records consent and donation details but does not guarantee the employer will approve or pay any match; say so plainly wherever results are discussed.
+- If representatives may submit on a donor's behalf, attach a short note on what proof of authority they must provide.

@@ -1,31 +1,27 @@
-# feedback_tye_winter_2020_module_1_introduction_to_entrepreneurship - Help Guide
+# TYE Entrepreneurship Module 1 Feedback — Help Guide
+
 ## Purpose
-The purpose of this form is to gather feedback from students on the "Introduction to Entrepreneurship" module of the Tye Winter 2020 course. Your feedback will help us evaluate the effectiveness of the module and identify areas that need improvement.
+This form collects feedback from students who completed Module 1, "Introduction to Entrepreneurship," of the TYE Winter 2020 course. It is used by the program team to evaluate how well the module taught the material and what to improve. It captures ratings of the content and instruction, how the module changed students' confidence about starting a business, and suggestions for improvement.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Read each question carefully and answer accordingly.
-2. Provide detailed and constructive feedback in the text fields.
-3. For the multiple-choice questions, select the options that best describe your experience with the module.
+1. Optionally enter your name and email so the program team can follow up if needed.
+2. Rate the module content and the instruction and activities.
+3. Tell us how the module changed your confidence about starting a business.
+4. Share the most valuable topic and any suggestions for improvement in the text fields.
+5. Review your answers and submit.
 
 ## Field-by-Field Explanation
+- **Student Name** (text, optional): Your name, if you choose to share it.
+- **Student Email** (email, optional): Contact for follow-up questions.
+- **Module Content Rating** (select, required): Your rating of the module's content.
+- **Instruction and Activities Rating** (select, required): How helpful the instruction, discussions, and activities were.
+- **Change in Confidence** (select, required): How the module affected your confidence about starting a business.
+- **Most Valuable Topic** (text, optional): The topic you found most useful.
+- **Suggested Improvement** (text, optional): What you would change about the module.
+- **Additional Comments** (text, optional): Anything else for the program team.
 
-* **feedback** (1, note, optional): This is a text field where you can provide any feedback about the module, including suggestions for improvement.
-* **name** (2, text, optional): Enter your name, which will be used to identify you as the person providing feedback.
-* **email** (3, email, optional): Enter your email address, which will be used to keep you informed about the feedback process and any follow-up questions we may have.
-* **feedback** (4, text, optional): This is another text field where you can provide more feedback about the module.
-* **module_1** (5, number, optional): Rate your understanding of the first module (on a scale of 1-10).
-* **module_2** (6, number, optional): Rate your understanding of the second module (on a scale of 1-10).
-* **submission_date** (7, date, optional): Enter the date you submitted this feedback form.
-* **submission_time** (8, time, optional): Enter the time you submitted this feedback form.
-* **module_1_feedback** (9, select_one, optional): Select one of the options (Good or Bad) to indicate your experience with the first module.
-* **module_2_feedback** (10, select_multiple, optional): Select all the options (Yes or No) that apply to your experience with the second module.
-* **email_sent** (11, text, optional): This field is not currently used, please do not enter anything in this field.
-
-## Tips
-
-* Please be constructive and respectful in your feedback.
-* Provide specific examples or anecdotes to illustrate your points.
-* If you have any suggestions for improvement, please provide them in the feedback fields.
-* If you have any concerns or complaints, please let us know so we can address them promptly.
+## Before publishing
+- Update the course references before reuse — this version is written for "Module 1, Introduction to Entrepreneurship" of the TYE Winter 2020 course. If you use it for a different module or term, change the title and rating questions to match.
+- Decide whether responses are anonymous and say so in your announcement. If they are anonymous, do not require the name field.
+- Tell students how the feedback is used and when they can expect to hear about changes, since confidence and content ratings only help if students know the loop closes.
+- Keep the three rating questions on the same scale so results can be compared across modules in future terms.

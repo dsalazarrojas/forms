@@ -44,3 +44,9 @@ The Athletic Performance Program Application Form is designed to collect informa
 * **Parent or Guardian Contact (33)** (`Parent or Guardian Contact`, `text`, optional): Enter the parent or guardian's contact email or phone number if applicable.
 * **Application Date (34)** (`Application Date`, `date`, required): Enter the date the athlete's application was submitted.
 * **Additional Comments (35)** (`Additional Comments`, `text`, optional): Enter any additional comments or information the athlete wants to share.
+
+## Before Publishing
+* The Injury History, Current Injuries or Limitations, and Medical Clearance Status fields ask for health information. Confirm that a qualified professional, not just a coach, reviews these answers before a participant begins training, and that athletes answering "No - Pending Clearance" are not placed in full activity until clearance is documented.
+* This form collects participation in a training program; it does not grant medical clearance, confirm fitness for sport, or replace a physician's evaluation. Make that clear to applicants and to any staff who rely on the form.
+* If applicants may be under 18, check whether the Parent or Guardian fields should be required rather than optional, and confirm your local rules on parental consent before training minors.
+* Review the Program Selection and Training Availability options against the programs and time slots you actually offer so applicants don't pick something you can't provide.

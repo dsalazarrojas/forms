@@ -1,81 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: dividend_claim_request_application_form
+    title: Dividend Claim Request Application
     pages:
     - id: 1
       name: user_id
-      label: User Id
-      hint: null
+      label: Shareholder or Investor ID
+      hint: The ID shown on your account statement or investor portal profile.
       type: number
       options: []
-      required: false
+      required: true
     - id: 2
       name: claim_date
       label: Claim Date
-      hint: null
+      hint: Date you are submitting this claim.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: claim_amount
       label: Claim Amount
-      hint: null
+      hint: Amount you believe you are owed, in your account currency, without symbols.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: claim_reason
-      label: Claim Reason
-      hint: null
+      label: Reason for Claim
+      hint: Briefly describe the problem, e.g. Q2 dividend never arrived or paid amount differs from the declared rate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: contact_name
-      label: Contact Name
-      hint: null
+      label: Your Full Name
+      hint: Legal name as it appears on the shareholder account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: contact_email
-      label: Contact Email
-      hint: null
+      label: Your Email Address
+      hint: Where the claims team will send updates and any requests for documents.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Your Phone Number
+      hint: For calls if the claims team needs to verify details.
       type: text
       options: []
       required: false
     - id: 8
       name: claim_notes
-      label: Claim Notes
-      hint: null
+      label: Supporting Details
+      hint: Payment reference numbers, expected payment date, or relevant correspondence.
       type: text
       options: []
       required: false
     - id: 9
       name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      label: Claim Category
+      hint: Which situation best describes your claim.
       type: select_one
       options:
-      - Jimmy
-      - John
-      - Jane
-      required: false
+      - Unpaid Dividend
+      - Incorrect Amount Paid
+      - Missing Payment Record
+      - Other
+      required: true
     - id: 10
       name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_multiple
+      label: Submitting On Behalf Of
+      hint: Your relationship to the shareholder account.
+      type: select_one
       options:
-      - User 1
-      - User 2
-      - User 3
-      required: false
+      - Myself (Account Holder)
+      - Power of Attorney
+      - Family Member
+      - Advisor or Broker
+      required: true

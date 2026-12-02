@@ -12,67 +12,67 @@
 inputSchema:
   type: object
   properties:
-    title: educational_game_developers_roundtable_registration
+    title: Educational Game Developers Roundtable Registration
     pages:
     - id: 1
       name: first_name
-      label: First name
-      hint: null
+      label: First Name
+      hint: Your given name, used on your name badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: Last name
-      hint: null
+      label: Last Name
+      hint: Your family name, used on the attendee list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send your confirmation, agenda, and venue details here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: role
-      label: Role
-      hint: null
+      label: What Best Describes Your Role?
+      hint: Pick the closest match so tables get a good mix of perspectives.
       type: select_one
       options:
       - Developer
       - Game Designer
       - Educator
-      required: false
+      required: true
     - id: 5
       name: company
-      label: Company
-      hint: null
+      label: Company or Organization
+      hint: Optional. Studio, school, or institution you represent.
       type: text
       options: []
       required: false
     - id: 6
       name: session_interests
-      label: Session interests
-      hint: null
+      label: Which Roundtable Tracks Interest You?
+      hint: Select all that apply. Seating is planned around these tracks.
       type: select_multiple
       options:
       - Game Development
       - Game Design
       - Game Research
-      required: false
+      required: true
     - id: 7
       name: discussion_topics
-      label: Discussion topics
-      hint: null
+      label: Topics You Want on the Table
+      hint: Optional. Questions or challenges you'd like the group to discuss.
       type: text
       options: []
       required: false
     - id: 8
       name: submit
-      label: Submit
-      hint: null
+      label: Almost Done
+      hint: Double-check your details above, then submit. Your confirmation arrives by email.
       type: note
       options: []
       required: false

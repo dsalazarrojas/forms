@@ -1,65 +1,29 @@
-# research_data_handling_audit_form - Help Guide
+# Research Data Handling Audit Form - Help Guide
 ## Purpose
-The purpose of this form is to collect and record information on the status of research audits. This includes details on the audit date, research team, findings, actions taken, review status, and other relevant information.
+This form is for researchers and research support staff who carry out or review an audit of how a research team stores, accesses, and shares data. It records who performed the audit, when it happened, what findings were identified, and what actions were taken to address them. It also captures the review status and the next scheduled audit date so the record stays current and can be tracked over time.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Ensure you have access to the form. If you're unsure, please contact your administrator.
-2. Fill in the required fields marked as "required" (indicated by an asterisk \*).
-3. For fields with select options, choose the appropriate option that best describes the information.
-4. Enter any additional comments or details as needed in the text fields.
-5. Double-check your entries before submitting the form.
+1. Fill in the audit details (your user ID, the date, the research team, department, and research area) first.
+2. In the findings question, select every category that applies. If the audit found nothing of concern, select "No findings".
+3. Describe any findings in your own words, then record the actions taken — even if the action is simply "no action needed".
+4. Add the reviewer's details, set the review status, and enter the date of the next scheduled audit before submitting.
 
 ## Field-by-Field Explanation
 
-* **User Identifier**: \* (required)
- Enter your unique identifier used to track your progress in the system.
-* **Date of Audit**: \* (required)
- Enter the date of the audit in the format `MM/DD/YYYY`.
-* **Research Team**: \* (required)
- Enter the name of the research team conducting the audit.
-* **Findings**: (optional)
- Select 'Yes' or 'No' to indicate whether findings were made during the audit.
-* **Actions Taken**: \* (required)
- Describe the actions taken to resolve any findings made during the audit.
-* **Review Status**: \* (required)
- Select the review status as 'Active' or 'Inactive'.
-* **Reviewer**: (optional)
- Enter the email address of the reviewer, if applicable.
-* **Comments**: (optional)
- Add any additional comments about the audit.
-* **Department**: \* (required)
- Select 'Yes' or 'No' to indicate the department associated with the audit.
-* **Location**: (optional)
- Enter the location associated with the audit, if applicable.
-* **Equipment Used**: (optional)
- Describe the equipment used during the audit.
-* **Research Area**: \* (required)
- Select 'Yes' or 'No' to indicate whether the audit was related to a research area.
-* **Research Area Other**: (optional)
- Enter any additional comments about the research area.
-* **Date Last Updated**: \* (required)
- Enter the date the audit was last updated in the format `MM/DD/YYYY`.
-* **Next Audit Due Date**: \* (required)
- Enter the date of the next scheduled audit in the format `MM/DD/YYYY`.
-* **Last Audit Conducted**: \* (required)
- Enter the date the last audit was conducted in the format `MM/DD/YYYY`.
-* **Notes**: (optional)
- Add any additional notes about the audit.
-* **Reviewer Email**: (optional)
- Enter the email address of the reviewer, if applicable.
-* **Reviewer Phone**: (optional)
- Enter the phone number of the reviewer, if applicable.
-* **Reviewer Comments**: (optional)
- Add any additional comments from the reviewer.
-* **Department Other**: (optional)
- Enter the department associated with the audit, if not listed as an option.
-* **Location Other**: (optional)
- Enter the location associated with the audit, if not listed as an option.
-* **Research Area Other Comments**: (optional)
- Enter any additional comments about the research area, if not listed as an option.
-* **Department**: \* (required, duplicate field)
- Select 'Yes' or 'No' to indicate the department associated with the audit.
-* **Date Last Reviewed**: \* (required)
- Enter the date the audit was last reviewed in the format `MM/DD/YYYY`.
+* **User Identifier**: \* (required) — Enter your unique user ID so the audit record can be attributed to you.
+* **Date of Audit**: \* (required) — Enter the date this audit was carried out.
+* **Research Team**: \* (required) — Enter the name of the research team or project being audited.
+* **Department**: \* (required) — Enter the department the research team belongs to.
+* **Research Area**: \* (required) — Enter the research area or field covered by the data being audited.
+* **What findings did the audit identify?**: \* (required) — Select all that apply: data storage, access control, data sharing, or consent/documentation issues. Choose "No findings" if nothing was found.
+* **Please describe the findings**: (optional) — Add enough detail for someone else to understand what was found and why it matters.
+* **Actions Taken**: \* (required) — Describe the steps taken to resolve the findings, or note that none were needed.
+* **Review Status**: \* (required) — Choose "Open", "Under review", or "Resolved" to reflect the current state of the record.
+* **Reviewer**: \* (required) — Enter the name of the person reviewing the audit record.
+* **Reviewer Email**: (optional) — Enter an email address where the reviewer can be reached.
+* **Reviewer Phone**: (optional) — Enter a phone number for the reviewer.
+* **Comments**: (optional) — Add any additional context about the audit or the record.
+* **Next Audit Due Date**: \* (required) — Enter the date the next audit should be scheduled.
+
+## Before Publishing
+Before publishing this form, confirm who is allowed to submit and read these records. A completed audit record describes how research data is stored and shared, which can itself be sensitive — review who can access it, how long it is retained, and how findings and actions are followed up. This form records what was found and what was done; it does **not** certify that a team is compliant with any law, regulation, or data-protection standard. Do not present a completed record as proof of compliance — verification against the applicable policies or regulations is a separate step. Check the finding categories and review-status options match how your organization classifies audit outcomes, and adjust them if your audit process uses different terms.

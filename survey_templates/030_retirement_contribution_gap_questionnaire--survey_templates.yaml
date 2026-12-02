@@ -4,72 +4,154 @@ inputSchema:
     title: Retirement Contribution Gap Questionnaire
     pages:
     - id: 1
-      name: page1
-      label: Page 1
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: age_range
+      label: Your age range
+      hint: Choose the range that matches your current age.
+      type: select_one
+      options:
+      - Under 30
+      - 30 to 39
+      - 40 to 49
+      - 50 to 59
+      - 60 or older
+      required: true
     - id: 2
-      name: page2
-      label: Section 1
-      hint: null
-      type: select_multiple
+      name: employment_status
+      label: Current employment status
+      hint: Pick the option that best describes your work situation today.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Employed full time
+      - Employed part time
+      - Self-employed
+      - Not currently working
+      - Retired
+      required: true
     - id: 3
-      name: section1_questions
-      label: Questions
-      hint: null
+      name: has_retirement_account
+      label: Do you have a retirement account?
+      hint: A retirement account includes employer plans or any personal retirement savings account.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - Not sure
+      required: true
     - id: 4
-      name: section1_questions
-      label: Section 2
-      hint: null
-      type: select_multiple
+      name: years_to_retirement
+      label: About how many years until you plan to retire?
+      hint: Your best estimate of how long you have before retirement begins.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Under 5 years
+      - 5 to 10 years
+      - 11 to 20 years
+      - More than 20 years
+      required: true
     - id: 5
-      name: section2_questions
-      label: Section 3
-      hint: null
+      name: contribution_rate
+      label: How much of your income do you contribute to retirement?
+      hint: Give the share of your income that goes into a retirement account.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Less than 5% of income
+      - 5% to 10% of income
+      - More than 10% of income
+      - I am not contributing yet
+      required: true
     - id: 6
-      name: section2_questions
-      label: Section 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: section3_questions
-      label: Section 5
-      hint: null
+      name: employer_match
+      label: Does your employer offer any contribution match?
+      hint: An employer contribution that matches part of your own contribution.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Not sure
+      required: true
+    - id: 7
+      name: match_capture
+      label: Do you contribute enough to receive the full employer match?
+      hint: If your employer only matches up to a cap, this asks whether your own contribution reaches that cap.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No, I leave some on the table'
+      - This does not apply
+      - Not sure
       required: false
     - id: 8
-      name: section3_questions
-      label: Section 6
-      hint: null
-      type: select_multiple
+      name: savings_target
+      label: Have you estimated the monthly income you will need in retirement?
+      hint: Whether you have planned a target income for when you stop working.
+      type: select_one
+      options:
+      - 'Yes, I have an estimate'
+      - 'No, not yet'
+      - Not sure
+      required: true
+    - id: 9
+      name: inflation_plan
+      label: Does your plan account for rising prices over time?
+      hint: Whether you have thought about how inflation affects future spending needs.
+      type: select_one
       options:
       - 'Yes'
+      - 'Partly'
       - 'No'
+      - Not sure
+      required: true
+    - id: 10
+      name: plan_to_increase
+      label: Do you expect to increase your contributions in the future?
+      hint: This means keeping your contribution rate the same or raising it as your income grows.
+      type: select_one
+      options:
+      - 'Yes, as my income grows'
+      - 'No, plans to stay the same'
+      - Not sure
+      required: true
+    - id: 11
+      name: confidence
+      label: How confident are you that your contributions will meet your retirement goals?
+      hint: Use your own judgment; the answer is about how you feel today.
+      type: select_one
+      options:
+      - Very confident
+      - Fairly confident
+      - Not very confident
+      - Not confident at all
+      required: true
+    - id: 12
+      name: main_barrier
+      label: What is the main reason your contributions are not higher?
+      hint: Pick the biggest barrier you face, or choose Other and explain it.
+      type: select_one
+      options:
+      - I cannot afford more today
+      - I do not know what to change
+      - I am starting late and worried it is too late
+      - Retirement is too far away to prioritize
+      - Other
+      required: true
+    - id: 13
+      name: would_help
+      label: What else would help you close the gap to your retirement goals?
+      hint: Share anything we could offer, such as a calculation, a review, or a reminder to raise contributions.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: contact_email
+      label: Email address (optional)
+      hint: Only enter this if you would like to be contacted about the results or a next step.
+      type: email
+      options: []
+      required: false
+    - id: 15
+      name: comments
+      label: Additional comments
+      hint: Anything else about your retirement savings situation you want to share.
+      type: note
+      options: []
       required: false

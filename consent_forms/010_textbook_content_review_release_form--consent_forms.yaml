@@ -1,186 +1,194 @@
 inputSchema:
   type: object
   properties:
-    title: textbook_content_review_release_form
+    title: Textbook Content Review Release Form
     pages:
     - id: 1
       name: first_page
-      label: Textbook Content Review Form
-      hint: Please review the textbook content below.
+      label: Textbook Content Review
+      hint: Complete this review of the proposed instructional material, then choose how your evaluation may be shared with the adoption committee.
       type: note
       options: []
       required: false
     - id: 2
       name: textbook_evaluation
-      label: Textbook Evaluation
-      hint: Evaluate the content of the textbook
+      label: Content Areas Reviewed
+      hint: Select every aspect you examined; leave blank areas unselected rather than guessing.
       type: select_multiple
       options:
-      - Accept without modification
-      - Accept with modification
-      - Reject
-      required: false
+      - Accuracy of facts
+      - Alignment with curriculum standards
+      - Age and grade appropriateness
+      - Bias and representation
+      - Readability and accessibility
+      - Images, maps, and captions
+      - References and citations
+      required: true
     - id: 3
       name: comments
-      label: Comments
-      hint: null
+      label: Strengths of the Material
+      hint: What works well and should be preserved in the adopted version.
       type: text
       options: []
       required: false
     - id: 4
       name: review_decision
-      label: Review Decision
-      hint: Please select the decision on the review of the textbook content
+      label: Overall Recommendation
+      hint: Your bottom-line recommendation to the adoption committee.
       type: select_one
       options:
-      - Accept
-      - Modify
-      - Reject
-      required: false
+      - Adopt as is
+      - Adopt with minor revisions
+      - Major revisions required
+      - Do not adopt
+      required: true
     - id: 5
       name: date_completed
-      label: Date Completed
-      hint: null
+      label: Date of Review
+      hint: The date you finished examining the material.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: time_completed
-      label: Time Completed
-      hint: null
+      label: Time of Review
+      hint: Approximate time of day you completed the review; helps committees track turnaround.
       type: time
       options: []
       required: false
     - id: 7
       name: user_name
-      label: User Name
-      hint: Please enter your name
+      label: Reviewer Full Name
+      hint: The person performing this review.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: email
-      label: Email
-      hint: Please enter your email
+      label: Reviewer Email
+      hint: For committee follow-up questions about this review.
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
       name: phone
-      label: Phone
-      hint: Please enter your phone number
+      label: Reviewer Phone
+      hint: Optional daytime number.
       type: text
       options: []
       required: false
     - id: 10
       name: publisher_name
-      label: Publisher Name
-      hint: Please enter the name of the publisher
+      label: Publisher
+      hint: Publisher of the material under review.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: school_district
-      label: School District
-      hint: Please enter the name of the school district
+      label: School District or Institution
+      hint: The district or institution conducting the adoption.
       type: text
       options: []
       required: false
     - id: 12
       name: curriculum_team
-      label: Curriculum Team
-      hint: Please enter the name of the curriculum team
+      label: Curriculum Committee or Team
+      hint: Which committee this review is written for, if one is assigned.
       type: text
       options: []
       required: false
     - id: 13
       name: textbook_title
       label: Textbook Title
-      hint: Please enter the title of the textbook
+      hint: Full title exactly as printed, including volume if applicable.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: textbook_year
-      label: Textbook Year
-      hint: Please enter the year of the textbook
+      label: Publication Year
+      hint: Copyright year shown in the front matter.
       type: number
       options: []
       required: false
     - id: 15
       name: textbook_edition
-      label: Textbook Edition
-      hint: Please enter the edition of the textbook
+      label: Edition
+      hint: Edition statement, for example 4th edition or Teacher's edition.
       type: text
       options: []
       required: false
     - id: 16
       name: reviewee_name
-      label: Reviewee Name
-      hint: Please enter the name of the Reviewee
+      label: Review Requested By (Name)
+      hint: The coordinator or teacher who asked you to perform this review, if applicable.
       type: text
       options: []
       required: false
     - id: 17
       name: reviewee_email
-      label: Reviewee Email
-      hint: Please enter the email of the Reviewee
+      label: Requested By Email
+      hint: Email of the requesting coordinator, so results can be routed back.
       type: email
       options: []
       required: false
     - id: 18
       name: reviewee_phone
-      label: Reviewee Phone
-      hint: Please enter the phone number of the Reviewee
+      label: Requested By Phone
+      hint: Optional phone for the requesting coordinator.
       type: text
       options: []
       required: false
     - id: 19
-      name: comments
-      label: Comments
-      hint: Please enter any comments
+      name: concerns
+      label: Concerns or Required Changes
+      hint: Specific problems found, with chapter or page references where possible.
       type: text
       options: []
       required: false
     - id: 20
-      name: submitted_by
-      label: Submitted By
-      hint: Please enter the name of the submitter
-      type: text
-      options: []
+      name: release_consent
+      label: Release of Review
+      hint: Controls how the committee may share your evaluation. You may withdraw or narrow this choice by contacting the committee chair before publication of the decision.
+      type: select_one
+      options:
+      - Yes - release my review with my name attached
+      - Yes - release my review anonymously
+      - No - hold my review as confidential committee input
       required: true
     - id: 21
-      name: submitted_email
-      label: Submitted Email
-      hint: Please enter the email of the submitter
-      type: email
-      options: []
-      required: true
-    - id: 22
-      name: submitted_phone
-      label: Submitted Phone
-      hint: Please enter the phone number of the submitter
+      name: conflict_disclosure
+      label: Conflicts of Interest
+      hint: Disclose any paid work, royalties, or personal relationship with the publisher or authors; enter None if there are none.
       type: text
       options: []
       required: false
+    - id: 22
+      name: signature_name
+      label: Electronic Signature (Type Full Name)
+      hint: Typing your full name confirms this review is your own honest assessment.
+      type: text
+      options: []
+      required: true
     - id: 23
       name: submitted_time
-      label: Submitted Time
-      hint: null
+      label: Time Submitted
+      hint: Recorded when you submit; the office timestamps the official copy.
       type: time
       options: []
       required: false
     - id: 24
       name: school_id
-      label: School ID
-      hint: Please enter the school ID
+      label: School or Site Code
+      hint: Internal building or site code, if your district uses one.
       type: text
       options: []
       required: false
     - id: 25
-      name: school_district_name
-      label: School District Name
-      hint: Please enter the name of the school district
+      name: additional_notes
+      label: Additional Notes for the Committee
+      hint: Anything else the adoption committee should know, such as samples reviewed or classrooms piloted.
       type: text
       options: []
       required: false

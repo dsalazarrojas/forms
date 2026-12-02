@@ -1,66 +1,32 @@
 # Language And Institution Setup Survey - Help Guide
 
 ## Purpose
-This form is designed to collect information about your language and institution preferences. Please answer the questions to the best of your ability to provide us with accurate and helpful information.
+This survey gathers your language preferences and institutional details so the program can set up your account, choose materials in the right language, and communicate with you appropriately. It asks which language you prefer, your proficiency level, and the school or organization you belong to. The information is used to configure your experience, not for general data collection.
 
 ## How To Complete This Form
-1. Select the languages you are interested in learning or are proficient in from the list provided.
-2. Choose your institutional affiliations or connections from the list provided.
-3. Provide your preferred language for communication and learning.
-4. Enter your institution's name, type, and level (if applicable).
-5. Select your preferred institution for your learning or work needs.
-6. Specify the languages you are skilled in or have experience with.
-7. Choose your preferred language level of fluency.
-8. Enter your contact information (email, phone number, or other contact details).
-9. Add any additional comments or notes about your preferences or institutional affiliations.
-10. Review and submit the form.
+
+1. Enter your name if you want it on your profile (optional).
+2. Select the language you prefer for communication and learning materials.
+3. Select any other languages you speak or are learning.
+4. Choose your current proficiency level in your preferred language.
+5. Enter the name and type of the institution you are associated with, and its location.
+6. Select your role at the institution.
+7. Enter the email address where you want to receive updates.
+8. Add any comments and submit.
 
 ## Field-by-Field Explanation
 
-* **Language Preferences** (`language_preferences`, `select_multiple`):
-  * Select all the languages you are interested in learning or are proficient in, such as English, Spanish, French, etc.
-* **Institutional Affiliations** (`institutional_affiliations`, `select_multiple`):
-  * Choose your connections or affiliations with institutions, such as universities, schools, or companies.
-* **Preferred Language** (`preferred_language`, `select_one`):
-  * Choose your preferred language for communication and learning.
-* **Institution Name** (`institution_name`, `text`):
-  * Enter your institution's name.
-* **Institution Type** (`institution_type`, `select_one`):
-  * Choose the type of your institution (e.g., university, school, or company).
-* **Institution Level** (`institution_level`, `select_one`):
-  * Select the level of your institution (e.g., high school, college, or university).
-* **Institution Location** (`institution_location`, `text`):
-  * Enter your institution's location.
-* **Preferred Institution** (`preferred_institution`, `select_one`):
-  * Choose your preferred institution for your learning or work needs.
-* **Language Skills** (`language_skills`, `select_multiple`):
-  * Specify the languages you are skilled in or have experience with.
-* **Language Level** (`language_level`, `select_one`):
-  * Choose your preferred language level of fluency (e.g., beginner, intermediate, advanced).
-* **Contact Information** (`contact_information`, `email`):
-  * Enter your email address or other contact details.
-* **Email Address** (`email_address`, `email`):
-  * Enter your email address.
-* **Phone Number** (`phone_number`, `text`):
-  * Enter your phone number.
-* **Other Contact Information** (`other_contact`, `text`):
-  * Add any additional contact details.
-* **Additional Comments** (`additional_comments`, `text`):
-  * Add any additional comments or notes about your preferences or institutional affiliations.
-* **Institutional Affiliations 1** (`institutional_affiliations_1`, `select_multiple`):
-  * Choose your institutional affiliations or connections.
-* **Preferred Institution 1** (`preferred_institution_1`, `select_multiple`):
-  * Choose your preferred institution for your learning or work needs.
-* **Preferred Language 1** (`preferred_language_1`, `select_multiple`):
-  * Choose your preferred language 1 for communication and learning.
-* **Institutional Affiliations 2** (`institutional_affiliations_2`, `select_multiple`):
-  * Choose your institutional affiliations or connections.
-* **Institutional Affiliations 1** (`institutional_affiliations_1`, `select_multiple`):
-  * Choose your institutional affiliations or connections.
-* **Preferred Language 2** (`preferred_language_2`, `select_multiple`):
-  * Choose your preferred language 2 for communication and learning.
+* **Language And Institution Setup Survey** (`setup_intro`, note, optional): Instructions shown at the top of the form.
+* **Respondent Name** (`respondent_name`, text, optional): Your full name, if you want it on your profile.
+* **Preferred Language** (`preferred_language`, select_one, required): The language you want for communication and learning materials.
+* **Other Languages You Speak** (`additional_languages`, select_multiple, optional): Any other languages you speak or are learning.
+* **Language Proficiency Level** (`language_level`, select_one, required): Your current level in your preferred language — Beginner, Intermediate, Advanced, or Fluent.
+* **Institution Name** (`institution_name`, text, required): The name of the school, university, or organization you belong to.
+* **Institution Type** (`institution_type`, select_one, required): The kind of institution — Elementary School, Secondary School, College Or University, Language School, Company Or Organization, or Other.
+* **Institution Location** (`institution_location`, text, optional): The city and country of the institution.
+* **Your Role** (`role_at_institution`, select_one, required): Whether you are a Student, Teacher, Staff, Administrator, Parent, or Other.
+* **Email Address** (`email_address`, email, required): Where you want to receive updates.
+* **Additional Comments** (`additional_comments`, text, optional): Anything else about your language needs or institution setup.
 
-## Tips
-- Please answer all the questions accurately to provide us with helpful information about your language and institution preferences.
-- If you are unsure about any question, feel free to ask or add a comment for clarification.
-- Review your answers before submitting the form to ensure accuracy and completeness.
+## Before Publishing
+Make sure the language options actually match the languages this program supports, and update them if you serve speakers of other languages. Decide whether the respondent's name and role are needed for setup or could be left out to keep the form shorter. Confirm the email address is used only for the stated updates and is stored securely. This form collects setup preferences only — do not present it as an official enrollment, application, or records request, and make clear what will happen with the data once your profile is set up.

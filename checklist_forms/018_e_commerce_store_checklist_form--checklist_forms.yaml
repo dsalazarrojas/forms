@@ -1,81 +1,163 @@
 inputSchema:
   type: object
   properties:
-    title: e_commerce_store_checklist_form
+    title: E-Commerce Store Launch Readiness Checklist
     pages:
     - id: 1
-      name: intro
-      label: intro
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: store_setup
-      label: store_setup
-      hint: null
+      name: store_name
+      label: Store Name
+      hint: The online store this launch check is being run on.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: product_setup
-      label: product_setup
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: pricing
-      label: pricing
-      hint: null
-      type: number
+      required: true
+    - id: 2
+      name: completed_by
+      label: Completed By
+      hint: The person walking through the checklist.
+      type: text
       options: []
-      required: false
-    - id: 5
-      name: payments
-      label: payments
-      hint: null
+      required: true
+    - id: 3
+      name: review_date
+      label: Review Date
+      hint: When the walkthrough was done.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: domain_and_ssl_active
+      label: Domain And SSL Active?
+      hint: The custom domain loads and shows a padlock (valid HTTPS certificate).
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: shipping
-      label: shipping
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: taxes
-      label: taxes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: returns
-      label: returns
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: contact_support
-      label: contact_support
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: customer_support
-      label: customer_support
-      hint: null
-      type: select_multiple
+      - Done
+      - Not done
+      - Not applicable
+      required: true
+    - id: 5
+      name: test_order_placed
+      label: Test Order Placed Successfully?
+      hint: A full test purchase using the live payment gateway, refunded afterward.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Done
+      - Not done
+      - Not applicable
+      required: true
+    - id: 6
+      name: shipping_rates_configured
+      label: Shipping Rates Configured?
+      hint: Zones, rates, and delivery estimates match what you can actually fulfill.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
+      required: true
+    - id: 7
+      name: return_policy_published
+      label: Return Policy Published?
+      hint: A written return and exchange policy is linked in the storefront footer.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
+      required: true
+    - id: 8
+      name: tax_settings_reviewed
+      label: Tax Settings Reviewed?
+      hint: Tax collection rules set up for the regions you sell to.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
+      required: true
+    - id: 9
+      name: product_pages_complete
+      label: Product Pages Complete?
+      hint: Every listed product has photos, descriptions, prices, and correct variants.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
+      required: true
+    - id: 10
+      name: inventory_counts_verified
+      label: Inventory Counts Verified?
+      hint: Stock quantities on the site match your warehouse or supplier reality.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
+      required: true
+    - id: 11
+      name: confirmation_emails_tested
+      label: Order Confirmation Emails Working?
+      hint: A test order produced the customer receipt and any staff notifications.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
+      required: true
+    - id: 12
+      name: support_contact_listed
+      label: Support Contact Listed?
+      hint: Customers can easily find how to reach you with an order problem.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
+      required: true
+    - id: 13
+      name: legal_pages_published
+      label: Privacy Policy And Terms Published?
+      hint: Privacy policy and terms of service pages are live and linked.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
+      required: true
+    - id: 14
+      name: mobile_checkout_tested
+      label: Mobile Checkout Tested?
+      hint: Walked through browse-to-purchase on an actual phone, not just desktop.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
+      required: true
+    - id: 15
+      name: analytics_installed
+      label: Analytics Tracking Installed?
+      hint: Traffic and sales tracking is firing so day-one data is not lost.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
       required: false
+    - id: 16
+      name: outstanding_tasks
+      label: Outstanding Tasks
+      hint: Every item marked Not done, with who owns it and when it will be finished.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: ready_to_launch
+      label: Ready To Launch?
+      hint: Your call after the walkthrough. Anything safety- or money-critical still
+        undone means not ready.
+      type: select_one
+      options:
+      - Ready to launch
+      - Not ready yet
+      required: true

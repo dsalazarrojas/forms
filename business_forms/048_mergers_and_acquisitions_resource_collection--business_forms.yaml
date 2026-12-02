@@ -1,95 +1,134 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: mergers_and_acquisitions_resource_collection
+    title: Mergers and Acquisitions Resource Collection
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: contributor_name
+      label: Contributor Name
+      hint: Who is submitting this resource to the library.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: transaction_details
-      label: transaction_details
-      hint: null
-      type: text
+      name: contributor_email
+      label: Contributor Email
+      hint: Used if the curation team needs follow-up about your submission.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: documents
-      label: documents
-      hint: null
+      name: organization
+      label: Organization
+      hint: Firm or company you are contributing on behalf of; optional for individual practitioners.
       type: text
       options: []
       required: false
     - id: 4
-      name: contributors
-      label: contributors
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: legal_advisors
-      label: legal_advisors
-      hint: null
+      name: contributor_role
+      label: Your Role in M&A Work
+      hint: Helps curators judge the resource's intended audience.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: finance_partners
-      label: finance_partners
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      - Corporate development
+      - M&A attorney
+      - Investment banker or advisor
+      - Accountant or valuation specialist
+      - Other
       required: true
-    - id: 7
-      name: transaction_date
-      label: transaction_date
-      hint: null
-      type: date
+    - id: 5
+      name: resource_title
+      label: Resource Title
+      hint: Name the resource should carry in the library.
+      type: text
       options: []
       required: true
+    - id: 6
+      name: resource_type
+      label: Resource Type
+      hint: What kind of material you are contributing.
+      type: select_one
+      options:
+      - Checklist
+      - Template or financial model
+      - Guide or playbook
+      - Case study
+      - Sample legal document
+      - Article or whitepaper
+      required: true
+    - id: 7
+      name: deal_stage
+      label: Relevant Deal Stages
+      hint: Select every stage where this resource is useful.
+      type: select_multiple
+      options:
+      - Target screening
+      - Due diligence
+      - Valuation and structuring
+      - Negotiation and signing
+      - Post-merger integration
+      required: true
     - id: 8
-      name: transaction_time
-      label: transaction_time
-      hint: null
-      type: time
+      name: resource_description
+      label: Resource Description
+      hint: Two or three sentences on what the resource covers and when to use it.
+      type: text
       options: []
       required: true
     - id: 9
-      name: transaction_value
-      label: transaction_value
-      hint: null
-      type: number
+      name: file_location
+      label: File Location or Link
+      hint: Where the curated copy can be retrieved, such as a shared drive path.
+      type: text
       options: []
       required: true
     - id: 10
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: confidentiality_level
+      label: Confidentiality Level
+      hint: Who is allowed to see this once it is accepted.
+      type: select_one
+      options:
+      - Public within the organization
+      - Internal use only
+      - Restricted to named deal teams
+      required: true
     - id: 11
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: legal_review_status
+      label: Legal Review Status
+      hint: Whether counsel has cleared the material for sharing.
+      type: select_one
+      options:
+      - Cleared for sharing
+      - Not yet reviewed
+      - Not applicable
+      required: true
     - id: 12
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: related_deal_types
+      label: Related Deal Types
+      hint: Optional context on which transaction structures fit best.
+      type: select_multiple
+      options:
+      - Strategic acquisition
+      - Financial sponsor buyout
+      - Merger of equals
+      - Divestiture or carve-out
+      - Joint venture
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the curation team should know.
+      type: text
       options: []
       required: false

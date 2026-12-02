@@ -1,70 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: navy_flexible_spending_account_fsa_enrollment
+    title: Navy Flexible Spending Account Enrollment
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
+      name: enrollee_full_name
+      label: Full Name
+      hint: As it appears on your official Navy personnel record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: dod_id_or_employee_id
+      label: DoD ID or Employee ID
+      hint: Last 4 digits only if your system does not need the full ID here
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Where enrollment confirmation and plan notices will be sent
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: benefits_eligibility
-      label: Benefits Eligibility
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: benefits_plan
-      label: Benefits Plan
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Daytime number for enrollment questions
       type: text
       options: []
       required: false
+    - id: 5
+      name: duty_status
+      label: Duty or Employment Status
+      hint: Select your current status
+      type: select_one
+      options:
+      - Active duty
+      - Reserve / National Guard
+      - Civilian employee
+      - Retiree eligible for FSA (if applicable)
+      required: true
     - id: 6
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: fsa_type
+      label: FSA Type
+      hint: Choose the account you want to enroll in
+      type: select_one
+      options:
+      - Health Care FSA
+      - Dependent Care FSA
+      - Both Health Care and Dependent Care
+      required: true
     - id: 7
-      name: end_date
-      label: End Date
-      hint: null
+      name: plan_year
+      label: Plan Year
+      hint: For example, 2026-2027
+      type: select_one
+      options:
+      - 2026
+      - 2026-2027
+      - 2027
+      required: true
+    - id: 8
+      name: annual_election_amount
+      label: Annual Election Amount
+      hint: Total pre-tax dollars you want to contribute for the plan year, within IRS limits
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: pay_periods
+      label: Number of Pay Periods
+      hint: How many paychecks will cover the contribution, for example 12 or 26
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: coverage_start_date
+      label: Coverage Start Date
+      hint: First day of the plan year or qualifying life event date
       type: date
       options: []
+      required: true
+    - id: 11
+      name: qualifying_event
+      label: Enrollment Reason
+      hint: Select why you are enrolling now
+      type: select_one
+      options:
+      - Open season enrollment
+      - New hire / newly eligible
+      - Qualifying life event (marriage, birth, change in coverage)
+      required: true
+    - id: 12
+      name: direct_deposit_preference
+      label: Reimbursement Preference
+      hint: How you would like to receive reimbursements
+      type: select_one
+      options:
+      - Direct deposit to bank account on file
+      - Paper check by mail
+      - Already set up — no change
       required: false
-    - id: 8
-      name: amount_allocated
-      label: Amount Allocated
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: frequency
-      label: Frequency
-      hint: null
-      type: number
+    - id: 13
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Confirm you understand the use-it-or-lose-it rule and that elections can only change with a qualifying event
+      type: select_one
+      options:
+      - I understand my election and the plan rules
+      - I need more information before confirming
+      required: true
+    - id: 14
+      name: additional_notes
+      label: Additional Information
+      hint: Anything else the benefits coordinator should know
+      type: note
       options: []
       required: false

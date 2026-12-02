@@ -1,70 +1,145 @@
 inputSchema:
   type: object
   properties:
-    title: Hospital Emergency Incident Form
+    title: Hospital Emergency Incident Report Form
     pages:
     - id: 1
-      name: incident_date_label
+      name: incident_date
       label: Incident Date
-      hint: null
+      hint: Enter the date the incident occurred.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: patient_name_label
-      label: Patient Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: patient_dob_label
-      label: Patient DOB
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: patient_address_label
-      label: Patient Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: incident_description_label
-      label: Incident Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: incident_time_label
+      name: incident_time
       label: Incident Time
-      hint: null
+      hint: Enter the time the incident occurred.
       type: time
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: incident_location
+      label: Incident Location
+      hint: Be specific, for example "3 West nursing station" or "ER triage bay 2".
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened, who was involved, and what was done in response.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: incident_type
+      label: Incident Type
+      hint: Select the category that best describes the incident.
+      type: select_one
+      options:
+      - Fall
+      - Medication Error
+      - Needlestick or Sharps Injury
+      - Patient or Staff Injury
+      - Equipment Failure
+      - Security Event
+      - Safety Hazard
+      - Other
+      required: true
+    - id: 6
+      name: severity
+      label: Severity Level
+      hint: Rate how severe the outcome was, including the potential for harm.
+      type: select_one
+      options:
+      - No Harm
+      - Minor Harm
+      - Moderate Harm
+      - Major Harm
+      - Unknown
+      required: true
     - id: 7
-      name: patient_contact_label
-      label: Patient Contact
-      hint: null
+      name: patient_first_name
+      label: Patient First Name
+      hint: Optional. The patient's first name if a patient was involved.
       type: text
       options: []
       required: false
     - id: 8
-      name: incident_location_label
-      label: Incident Location
-      hint: null
+      name: patient_last_name
+      label: Patient Last Name
+      hint: Optional. The patient's last name if a patient was involved.
       type: text
       options: []
       required: false
     - id: 9
-      name: assigned_provider_label
-      label: Assigned Provider
-      hint: null
+      name: patient_dob
+      label: Patient Date of Birth
+      hint: Optional. Used only to match the correct patient record.
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: patient_medical_record_number
+      label: Patient Medical Record Number
+      hint: Optional. Helps the risk team locate the patient's chart accurately.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: reported_by_name
+      label: Name of Person Reporting
+      hint: Enter the full name of the staff member filing this report.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: reported_by_role
+      label: Role or Department
+      hint: For example, RN, physician, lab technician, or security officer.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: witnesses
+      label: Witnesses
+      hint: Optional. List anyone who saw the incident, with their role if known.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: immediate_action
+      label: Immediate Actions Taken
+      hint: Describe what was done right after the incident, such as first aid or notifying a charge nurse.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: supervisor_notified
+      label: Was a Supervisor Notified?
+      hint: Select who was notified, if anyone.
       type: select_one
       options:
-      - John Doe
-      - Jane Doe
+      - Charge Nurse
+      - Department Manager
+      - Risk Management
+      - Physician on Duty
+      - Not Notified
+      required: true
+    - id: 16
+      name: follow_up_needed
+      label: Is Follow-Up Needed?
+      hint: Note any planned follow-up, such as root cause analysis or equipment repair.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Uncertain
+      required: true
+    - id: 17
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Any other details relevant to the incident.
+      type: text
+      options: []
       required: false

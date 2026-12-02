@@ -1,40 +1,32 @@
-# personal-training-consultation-form - Help Guide
+# Personal Training Consultation Form - Help Guide
+
 ## Purpose
-This form is designed to gather information from clients for personal training consultations. It is intended for clients who are ready to schedule a session.
+This form is used by prospective clients to schedule and prepare for a first personal training consultation with a trainer or gym. It collects the client's contact details, fitness goals, current training experience, and any injuries or health considerations, along with scheduling preferences so the trainer can plan a session around their availability. The completed form lets the trainer understand the client's starting point and objectives before meeting.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-1. Choose a session schedule that works best for you.
-2. Enter your contact information so we can reach out to you.
-3. Select your preferred session duration.
-4. Share any additional information or notes for the trainer.
-5. Select your available dates and time slots.
-6. Add any additional notes or feedback.
-7. Confirm your availability to schedule a session.
+To complete this form, provide your contact information, then describe your fitness goals and your current training background. Share any injuries or health considerations the trainer should keep in mind, select the days and times you are available, and choose a preferred session length. Add any notes before submitting so the trainer is prepared for your consultation.
 
 ## Field-by-Field Explanation
+### Contact Information
+- **Full Name** (text, required): Enter your name.
+- **Email Address** (email, required): Provide the address where the consultation confirmation will be sent.
+- **Phone Number** (text, optional): Enter a number in case the trainer needs to reach you.
 
-* **Session Schedule** (`session_schedule`, `text`, optional): Please select the day of the week you are available to schedule a session.
-* **Client Contact Information** (`contact_information`, `text`, optional): Enter your email address, phone number, or any other contact information we can use to reach out to you.
-* **Available Sessions** (`available_sessions`, `select_multiple`, optional): Select the days you are available to schedule a session.
-* **Preferred Session Duration** (`preferred_session_duration`, `select_one`, optional): Choose the duration of your preferred session.
-* **Trainer Preference** (`trainer_preference`, `text`, optional): Share any specific trainer preferences you may have.
-* **Client Notes** (`client_notes`, `note`, optional): Add any additional notes or information about yourself.
-* **Trainer Availability** (`trainer_availability`, `date`, optional): Select the date of the available time slot.
-* **Session Start Time** (`session_start_time`, `time`, optional): Select the start time of your preferred session.
-* **Client Email** (`client_email`, `email`, optional): Enter your email address.
-* **Client Phone Number** (`client_phone`, `text`, optional): Enter your phone number.
-* **Trainer Notes** (`trainer_notes`, `note`, optional): Add any additional notes or feedback for the trainer.
-* **Next Steps** (`next_steps`, `text`, optional): Share any next steps or information for the trainer.
-* **Confirmation** (`confirmation`, `select_one`, optional): Confirm if you are ready to schedule a session.
-* **Feedback** (`feedback`, `text`, optional): Add any feedback or comments.
-* **Additional Feedback** (`additional_feedback`, `text`, optional): Add any additional feedback or comments.
-* **Available Dates** (`trainer_availability_date`, `date`, optional): Select the available dates for the session.
-* **Available Time Slots** (`trainer_availability_time`, `time`, optional): Select the available time slots.
-* **Trainer Special Requests** (`trainer_special_requests`, `text`, optional): Share any special requests you may have for the trainer.
-* **Confirmation Time** (`confirmation_time`, `time`, optional): Select the time for the confirmation.
-* **Confirmation Date** (`confirmation_date`, `date`, optional): Select the date for the confirmation.
-* **Client Name** (`confirmation_client_name`, `text`, optional): Enter your name.
-* **Client Email** (`confirmation_client_email`, `text`, optional): Enter your email address.
-* **Client Phone Number** (`confirmation_client_phone`, `text`, optional): Enter your phone number.
-* **Are You Ready To Schedule A Session** (`confirmation`, `select_one`, optional): Confirm if you are ready to schedule a session.
+### Your Goals And Background
+- **Fitness Goals** (text, required): Describe what you want to achieve, such as building strength, losing weight, or improving endurance.
+- **Training Experience** (select, required): Select the level that best describes your background: None, Beginner, Intermediate, or Advanced.
+- **Injuries Or Medical Considerations** (text, optional): Share any injuries, conditions, or physical limitations the trainer should account for so sessions can be adapted safely.
+
+### Scheduling Preferences
+- **Preferred Session Days** (select multiple, required): Select the days of the week you are generally available to train.
+- **Preferred Time Of Day** (select multiple, required): Select when during the day you prefer to train (Morning, Afternoon, or Evening).
+- **Preferred Session Duration** (select, required): Choose how long you'd like your sessions to last: 30, 45, or 60 minutes.
+- **Trainer Preference** (text, optional): Note any preference for a specific trainer or training style.
+- **Preferred Consultation Date** (date, optional): Pick a date for your first consultation if you have one in mind.
+- **Additional Notes** (note, optional): Add anything else you'd like the trainer to know before your consultation.
+
+## Before Publishing
+- This form collects health-related information (goals, injuries, and medical considerations), which is sensitive personal data. Store it securely and share it only with the trainers and staff who need it to coach the client, and tell clients how it will be used and retained.
+- Do not imply that the consultation or any training program provides medical advice, diagnoses conditions, or is a medical clearance. If there are health concerns, encourage the client to get medical clearance from a qualified professional before beginning a new exercise program.
+- Confirm that your available days, times, and session-duration options match the trainer schedule you actually offer, and update them so clients don't request slots you can't fill.
+- The injuries and medical considerations field is optional so clients aren't forced to disclose sensitive health details, but encourage honesty in how the form is presented since it directly affects exercise safety.

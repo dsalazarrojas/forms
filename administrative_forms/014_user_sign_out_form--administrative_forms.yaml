@@ -1,92 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: user_sign_out_form
+    title: Employee Sign Out Form
     pages:
     - id: 1
-      name: employee_id
-      label: employee_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: reason
-      label: reason
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 3
-      name: confirmation
-      label: confirmation
-      hint: null
-      type: select_one
-      options:
-      - confirmed
-      - not confirmed
-      required: false
-    - id: 4
-      name: timestamp
-      label: timestamp
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: notes
-      label: notes
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name as it appears in HR records
       type: text
       options: []
-      required: false
-    - id: 6
-      name: manager_confirmation
-      label: manager_confirmation
-      hint: null
-      type: select_one
-      options:
-      - confirmed
-      - not confirmed
-      required: false
-    - id: 7
+      required: true
+    - id: 2
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID or badge number
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: department
-      label: department
-      hint: null
+      label: Department
+      hint: Select the department you work in
       type: select_one
       options:
-      - marketing
-      - sales
-      - customer-service
+      - Marketing
+      - Sales
+      - Customer Service
+      - Operations
+      - Human Resources
+      - IT
+      - Other
+      required: true
+    - id: 4
+      name: sign_out_date
+      label: Sign Out Date
+      hint: Select the date you are signing out
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: sign_out_time
+      label: Sign Out Time
+      hint: Select the time you are signing out
+      type: time
+      options: []
+      required: true
+    - id: 6
+      name: reason
+      label: Reason for Signing Out
+      hint: Select the primary reason for signing out today
+      type: select_one
+      options:
+      - End of Shift
+      - Off Site Assignment
+      - Personal Leave
+      - Medical Appointment
+      - Other
+      required: true
+    - id: 7
+      name: reason_details
+      label: Reason Details
+      hint: Add a brief explanation if you selected Other or need to provide context
+      type: text
+      options: []
       required: false
     - id: 8
       name: manager_name
-      label: manager_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: employee_name
-      label: employee_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: employee_title
-      label: job_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: reason_note
-      label: reason_note
-      hint: null
+      label: Manager Name
+      hint: Enter the name of the manager notified or approving this sign out
       type: text
       options: []
       required: false

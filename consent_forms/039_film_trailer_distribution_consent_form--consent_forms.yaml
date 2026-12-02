@@ -1,67 +1,70 @@
 inputSchema:
   type: object
   properties:
-    title: film_trailer_distribution_consent_form
+    title: Film Trailer Distribution Consent Form
     pages:
     - id: 1
-      name: general_info
-      label: general_info
-      hint: null
+      name: film_title
+      label: Film Title
+      hint: Enter the title of the film whose trailer is being licensed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: distribution_details
-      label: distribution_details
-      hint: null
+      name: trailer_format
+      label: Trailer Format And Length
+      hint: Describe the exact cut covered, such as a 90-second vertical edit for social platforms or the two-minute theatrical cut.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: distribution_authorization
-      label: distribution_authorization
-      hint: null
+      label: Distribution Authorization
+      hint: Select whether you authorize the distributor named below to distribute this trailer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Full authorization
+      - Limited authorization (specified channels only)
+      - Authorization denied
+      required: true
     - id: 4
       name: distribution_authorized
-      label: distribution_authorized
-      hint: null
+      label: Authorized Channels
+      hint: Select every channel where the trailer may be shown.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Cinema pre-roll
+      - Broadcast TV
+      - YouTube and video platforms
+      - Social media
+      - Film festival screenings
+      - Other
+      required: true
     - id: 5
       name: trailer_details
-      label: trailer_details
-      hint: null
+      label: Trailer Details
+      hint: Only the trailer cut and channels listed above are covered by this consent. Anything not listed is not authorized.
       type: note
       options: []
       required: false
     - id: 6
       name: date_signature
-      label: date_signature
-      hint: null
+      label: Signature Date
+      hint: Enter the date the rights holder signs this authorization.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: partner_distributor
-      label: partner_distributor
-      hint: null
+      label: Distributor Name
+      hint: Enter the name of the person or company receiving permission to distribute the trailer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: email_address
-      label: email_address
-      hint: null
+      label: Rights Holder Email
+      hint: Enter the contact email of the rights holder signing this form.
       type: email
       options: []
-      required: false
+      required: true

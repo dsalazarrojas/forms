@@ -1,194 +1,134 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_digital_transformation_application
+    title: Real Estate Digital Transformation Application
     pages:
     - id: 1
-      name: project_details
-      label: Project Details
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Full legal name of your brokerage, property management company, or real estate firm.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: contact_name
+      label: Contact Person
+      hint: The person we should reach regarding this application, usually the owner or operations lead.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_email
+      label: Work Email
+      hint: We will send your application status and next steps to this address.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: contact_phone
+      label: Phone Number
+      hint: Optional, but useful if we need to schedule a short discovery call.
       type: text
       options: []
       required: false
-    - id: 2
-      name: lead_contact
-      label: Lead Contact
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: project_budget
-      label: Budget
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: expected_return
-      label: Expected Return
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 5
-      name: project_description
-      label: Project Description
-      hint: null
+      name: company_website
+      label: Company Website
+      hint: Your public website or listing page, if you have one. Leave blank if you don't yet.
       type: text
       options: []
       required: false
     - id: 6
-      name: business_goals
-      label: Business Goals
-      hint: null
+      name: business_model
+      label: Primary Business Model
+      hint: Pick the option that best describes where most of your revenue comes from.
+      type: select_one
+      options:
+      - Residential sales
+      - Commercial sales and leasing
+      - Property management
+      - Mixed residential and commercial
+      - Other
+      required: true
+    - id: 7
+      name: team_size_range
+      label: Team Size
+      hint: Approximate number of agents and staff who would use the new systems.
+      type: select_one
+      options:
+      - Just me
+      - 2-10 people
+      - 11-50 people
+      - 51-200 people
+      - More than 200 people
+      required: true
+    - id: 8
+      name: current_tools
+      label: Tools You Use Today
+      hint: Select every option that currently describes how your business runs.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: timeline
-      label: Timeline
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: team_size
-      label: Team Size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      - Spreadsheets and paper records
+      - Legacy desktop software
+      - A modern CRM
+      - Email and manual follow-up
+      - Online transaction management
+      - Almost nothing digital yet
       required: false
     - id: 9
-      name: communication_channels
-      label: Communication Channels
-      hint: null
-      type: select_one
+      name: main_challenges
+      label: Biggest Operational Challenges
+      hint: Select the problems you most want this engagement to solve.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Manual data entry and duplicate records
+      - Leads falling through the cracks
+      - No clear reporting on pipeline or performance
+      - Slow paper-based transactions
+      - Disconnected tools that do not share data
+      - Hard to scale with our current processes
       required: false
     - id: 10
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_one
+      name: transformation_goals
+      label: Goals for the Transformation
+      hint: Select the outcomes that matter most to your organization.
+      type: select_multiple
       options:
-      - Active
-      - Inactive
+      - Centralize listings and client data in one CRM
+      - Automate follow-ups and marketing
+      - Move transactions and documents online
+      - Leadership dashboards and reporting
+      - Self-service booking or client portals
+      - Better mobile tools for agents in the field
       required: false
     - id: 11
-      name: project_location
-      label: Project Location
-      hint: null
+      name: budget_range
+      label: Budget Range
+      hint: An approximate planning figure is fine; this helps us scope a realistic proposal.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Under $10,000
+      - '$10,000 - $25,000'
+      - '$25,000 - $50,000'
+      - '$50,000 - $100,000'
+      - Over $100,000
+      - Not sure yet
       required: false
     - id: 12
-      name: expected_start_date
-      label: Expected Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: expected_end_date
-      label: Expected End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: project_manager
-      label: Project Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: team_experience
-      label: Team Experience
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: team_members
-      label: Team Members
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: budget_allocation
-      label: Budget Allocation
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: expected_closeout_date
-      label: Expected Closeout Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: budget_allocated
-      label: Budget Allocated
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: project_value
-      label: Project Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: expected_closeout_cost
-      label: Expected Closeout Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: actual_closeout_cost
-      label: Actual Closeout Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: project_closeout_status
-      label: Project Closeout Status
-      hint: null
+      name: desired_start
+      label: Desired Start Timeframe
+      hint: When you would want the engagement to begin if we move forward.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - As soon as possible
+      - Within 1-3 months
+      - In 3-6 months
+      - Just exploring options
       required: false
-    - id: 24
-      name: project_closeout_date
-      label: Project Closeout Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: closeout_comments
-      label: Closeout Comments
-      hint: null
+    - id: 13
+      name: additional_context
+      label: Anything Else We Should Know
+      hint: Upcoming mergers, compliance requirements, past technology projects, or anything else relevant.
       type: text
       options: []
       required: false

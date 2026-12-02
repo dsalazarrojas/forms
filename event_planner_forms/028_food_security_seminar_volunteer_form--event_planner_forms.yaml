@@ -1,67 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: food_security_seminar_volunteer_form
+    title: Food Security Seminar Volunteer Registration Form
     pages:
     - id: 1
       name: event_details
-      label: Event Details
-      hint: null
+      label: Full Name
+      hint: Your name as you would like it to appear on your volunteer badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: volunteer_info
-      label: Volunteer Information
-      hint: null
-      type: text
+      label: Relevant Experience
+      hint: Past volunteering, food service work, community organizing, or anything related.
+      type: note
       options: []
       required: false
     - id: 3
       name: event_location
-      label: Event Location
-      hint: null
+      label: City or Neighborhood You Can Volunteer In
+      hint: Helps us place you at the seminar site nearest you.
       type: text
       options: []
       required: false
     - id: 4
       name: start_date
-      label: Start Date
-      hint: null
+      label: Seminar Date You Are Signing Up For
+      hint: Pick the session date from the schedule published with this form.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
+      label: Preferred Shift
+      hint: When during the seminar day you would like to help.
+      type: select_one
+      options:
+      - Morning Setup (8-11 AM)
+      - Midday (11 AM-3 PM)
+      - Afternoon (3-7 PM)
+      - Full Day
       required: false
     - id: 6
       name: event_type
-      label: Event Type
-      hint: null
+      label: Preferred Volunteer Role
+      hint: The job you would like to be assigned on seminar day.
       type: select_one
       options:
-      - Event 1
-      - Event 2
-      - Event 3
-      required: false
+      - Registration & Welcome Desk
+      - Room Setup & Teardown
+      - Speaker Support
+      - Food Packing & Distribution
+      - Outreach & Sign-Making
+      required: true
     - id: 7
       name: volunteers
-      label: Volunteers
-      hint: null
+      label: Skills You Can Bring
+      hint: Select everything that applies so coordinators can plan teams.
       type: select_multiple
       options:
-      - Volunteer 1
-      - Volunteer 2
-      - Volunteer 3
+      - Food Handling Experience
+      - Translation & Interpretation
+      - First Aid Training
+      - Driver's License & Vehicle
+      - Graphic Design
+      - Public Speaking
       required: false
     - id: 8
       name: contact_info
-      label: Contact Information
-      hint: null
+      label: Email Address
+      hint: Where we send your shift confirmation and briefing materials.
+      type: email
+      options: []
+      required: true
+    - id: 9
+      name: phone_number
+      label: Phone Number
+      hint: For day-of coordination texts if plans change.
       type: text
       options: []
+      required: false
+    - id: 10
+      name: food_handlers_cert
+      label: Do You Hold a Current Food Handler's Certificate?
+      hint: Only needed for food packing and distribution roles.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
       required: false

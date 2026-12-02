@@ -1,34 +1,34 @@
 # Membership Registration Form PayPal - Help Guide
+
 ## Purpose
-This form is designed to collect membership registration information from users who want to join a membership program associated with a PayPal account.
+
+This form registers new members into a membership program whose annual or multi-year fee is paid through PayPal. It is filled out by individuals or organizations joining the program, and it collects the applicant's contact and mailing details, the membership category and duration they want, and confirms their choice to pay via PayPal. The membership is activated once the PayPal payment is received and matched to this registration.
 
 ## How To Complete This Form
-1.  Fill in the form completely, ensuring all required fields are provided.
-2.  For the "Options" fields (fields with "select_multiple" or "select_one" type), choose one or more relevant options from the given list.
-3.  In the "Payment" field, enter a numerical value to represent the user's payment method.
-4.  Ensure that you have the required payment method (PayPal) selected in the "Pay With PayPal" field.
+
+Enter your first and last name, then make sure the email address is the one tied to your PayPal account - the payment must match the registration. Fill in your mailing address if the organization sends physical correspondence such as renewal notices. Select the membership type and duration that fit you, add your occupation and skills if you like, and confirm PayPal as the payment method. Review the Payment and Registration Agreement note before submitting.
 
 ## Field-by-Field Explanation
-*   **Membership Name** (`Membership Name`, text, required: false): Enter your name associated with this membership.
-*   **Address** (`Address`, text, required: false): Enter your address, which will be used to contact you.
-*   **Email** (`Email`, email, required: false): Enter your email address, which will be used for communications related to this membership.
-*   **Phone** (`Phone`, text, required: false): Enter your phone number, which will be used for additional contact methods.
-*   **Occupation** (`Occupation`, text, required: false): Enter your occupation, which will be used to categorize your membership.
-*   **Special Skills** (`Special Skills`, text, required: false): List any special skills you have, which will be used to further categorize your membership.
-*   **Options** (`Options`, select multiple, required: false): Choose one or more of the given options to describe your membership type. 
-    - Options are:
-        - Professional Associate
-        - Student Associate
-*   **Membership Options** (`Membership Options`, select one, required: false): Choose the type of membership you are applying for.
-    - Options are:
-        - Professional Associate
-        - Student Associate
-*   **Pay With PayPal** (`Pay With PayPal`, select one, required: false): Ensure that you have selected this option to use PayPal as your payment method.
-*   **Payment** (`Payment`, number, required: false): Enter a numerical value for this field. It is assumed that this value is related to the payment method chosen.
-*   **Name** (`Name`, note, required: false): This field appears to be a duplicate of the "Membership Name" field and is likely a placeholder.
-*   **Payment** (`Payment`, note, required: false): This field appears to be a duplicate of the "Payment" field and is likely a placeholder.
+
+- **First Name / Last Name**: Your name as it appears on identification, used on the membership record.
+- **Email Address**: Must match your PayPal account so the payment can be matched to this registration.
+- **Phone Number**: Optional contact number for the membership team.
+- **Mailing Address**: Your street address for physical correspondence.
+- **City / State or Province / ZIP or Postal Code / Country**: The rest of your mailing address.
+- **Membership Type**: The category you are applying for, such as Professional Associate or Student Associate.
+- **Membership Duration**: How long the membership runs, from one year to lifetime.
+- **Occupation**: Optional - your job, used to tailor member benefits.
+- **Special Skills or Interests**: Optional - skills you are willing to share with the community.
+- **Payment Method**: Confirms the fee will be paid through PayPal.
+- **Payment and Registration Agreement**: A note recording your agreement to the terms and that registration completes when payment is received.
 
 ## Tips
-- Ensure that you have filled out all fields before submitting the form.
-- If you are unsure about any field, please contact the support team for clarification.
-- This form does not validate or check for errors, so please review your submission before submission.
+
+- Double-check that the email you enter is the same one used on your PayPal account; a mismatch can delay your activation.
+- If you are a student, keep your student ID handy in case the organization asks for proof for the Student Associate rate.
+- Enter your mailing address only if you actually want physical mail - some programs are fully electronic and do not need it.
+- After submitting, complete the PayPal payment promptly, since your membership starts once payment is received.
+
+## Before Publishing
+
+Confirm the payment flow end to end before the form goes live: verify that submissions land where staff can see them and that the PayPal integration actually charges the stated fee for the selected membership type and duration. Make the membership fees and duration terms visible near the form so applicants are not surprised at checkout. Do not claim that submitting the form alone creates an active membership - the agreement note should make clear that activation follows successful payment. Confirm how student or corporate tiers are verified and what happens to partial or failed payments, and keep applicant data private and separate from any publicly accessible records.

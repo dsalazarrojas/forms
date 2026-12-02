@@ -4,217 +4,110 @@ inputSchema:
     title: Recurring Task Management Form
     pages:
     - id: 1
-      name: recurring_task_management_form
-      label: recurring_task_management_form
-      hint: null
+      name: task_name
+      label: Task Name
+      hint: Name of the recurring task, for example "Weekly inventory count".
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: task_description
+      label: Task Description
+      hint: Describe what the task involves and what counts as done.
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 3
       name: assignee
-      label: assignee
-      hint: null
+      label: Assignee
+      hint: Enter the name of the person responsible for this task.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: task_status
+      label: Task Status
+      hint: Choose the current state of the task.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Active
+      - Paused
+      - Completed
+      - Cancelled
+      required: true
+    - id: 5
+      name: priority
+      label: Priority
+      hint: Choose how urgent this task is.
+      type: select_one
+      options:
+      - High
+      - Medium
+      - Low
+      required: true
+    - id: 6
+      name: recurrence_type
+      label: Recurrence
+      hint: Choose how often the task repeats.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Does Not Repeat
+      required: true
+    - id: 7
+      name: recurrence_day
+      label: Recurrence Day
+      hint: Specify which day or days the task repeats on, for example "Every Monday".
+      type: text
+      options: []
       required: false
-    - id: 3
-      name: due_date
-      label: due_date
-      hint: null
+    - id: 8
+      name: start_date
+      label: Start Date
+      hint: Enter the date the recurring task first starts.
       type: date
       options: []
       required: false
-    - id: 4
-      name: priority
-      label: priority
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: task_status
-      label: task_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 6
-      name: recurrence
-      label: recurrence
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: reminder
-      label: reminder
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: recurring_tasks
-      label: recurring_tasks
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 9
-      name: task_frequency
-      label: task_frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: due_date
+      label: Next Due Date
+      hint: Enter the next date this task needs to be completed.
+      type: date
+      options: []
+      required: true
     - id: 10
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: form_completion_status
-      label: form_completion_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 12
-      name: completed_tasks
-      label: completed_tasks
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: due_date_time
-      label: due_date_time
-      hint: null
+      name: due_time
+      label: Due Time
+      hint: Enter the time of day the task should be completed, if it has a fixed time.
       type: time
       options: []
       required: false
-    - id: 14
-      name: form_fields
-      label: form_fields
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: recurrence_type
-      label: recurrence_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: recurrence_frequency
-      label: recurrence_frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
+    - id: 11
       name: reminder_time
-      label: reminder_time
-      hint: null
+      label: Reminder
+      hint: Choose how long before the due date the assignee should be reminded.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - On the Day
+      - 1 Day Before
+      - 2 Days Before
+      - 1 Week Before
+      - None
       required: false
-    - id: 19
-      name: form_submission_status
-      label: form_submission_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 20
-      name: form_completion_status
-      label: form_completion_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 21
-      name: assigned_user
-      label: assigned_user
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: assigned_user_role
-      label: assigned_user_role
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: recurrence_date
-      label: recurrence_date
-      hint: null
-      type: date
+    - id: 12
+      name: completion_notes
+      label: Completion Notes
+      hint: Note what was completed or blocked in the current cycle.
+      type: text
       options: []
       required: false
-    - id: 25
-      name: assigned_users
-      label: assigned_users
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 13
+      name: comments
+      label: Additional Comments
+      hint: Add anything else the team should know about this task.
+      type: text
+      options: []
       required: false

@@ -1,78 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: summit_attendee_feedback_survey
+    title: Summit Attendee Feedback Survey
     pages:
     - id: 1
-      name: session_feedback
-      label: Feedback about the sessions
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 2
-      name: speaker_performance
-      label: speaker
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: networking_opportunities
-      label: networking_opportunities
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
       name: overall_satisfaction
       label: Overall Satisfaction
-      hint: null
-      type: text
-      options: []
+      hint: Considering everything - content, venue, and organization - how was the summit?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: true
+    - id: 2
+      name: session_feedback
+      label: Most Valuable Parts of the Program
+      hint: Select every part of the summit you found valuable or impactful.
+      type: select_multiple
+      options:
+      - Keynote presentations
+      - Breakout workshops
+      - Panel discussions
+      - Networking breaks
+      - Exhibitor booths and demos
+      required: false
+    - id: 3
+      name: speaker_performance
+      label: Speaker Quality
+      hint: How would you rate the speakers overall?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: false
+    - id: 4
+      name: networking_opportunities
+      label: Networking Opportunities
+      hint: Did the format give you enough chances to meet other attendees?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
       required: false
     - id: 5
       name: event_facilities
-      label: event_facilities
-      hint: null
-      type: text
-      options: []
+      label: Venue and Facilities
+      hint: Rate the rooms, signage, audiovisual setup, and comfort of the venue.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
       required: false
     - id: 6
       name: food_and_drink
-      label: food and drink
-      hint: null
-      type: text
-      options: []
+      label: Food and Drink
+      hint: Rate the quality, variety, and availability of catering.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
       required: false
     - id: 7
       name: recommendations
-      label: recommendations
-      hint: null
-      type: note
+      label: What Would You Improve?
+      hint: The single change that would most improve the next summit for you.
+      type: text
       options: []
       required: false
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you'd like the organizers to know - praise, complaints, or ideas welcome.
+      type: text
       options: []
       required: false
     - id: 9
-      name: phone
-      label: phone
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Optional - leave it only if you'd like a reply about your comments or details of next year's event.
+      type: email
       options: []
       required: false
     - id: 10
-      name: additional_comments
-      label: additional comments
-      hint: null
-      type: text
-      options: []
+      name: quote_permission
+      label: May We Quote Your Feedback?
+      hint: Organizers sometimes share attendee quotes in summaries and marketing materials.
+      type: select_one
+      options:
+      - Yes, anonymously
+      - Yes, with my name and company
+      - No, please keep my answers internal
       required: false

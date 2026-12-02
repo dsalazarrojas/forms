@@ -1,30 +1,30 @@
 inputSchema:
   type: object
   properties:
-    title: room_count_survey
+    title: Event Room Count Survey
     pages:
     - id: 1
       name: event_type
       label: What type of event is this?
-      hint: null
+      hint: Pick the option that best describes your event so the venue can plan the right setup.
       type: select_one
       options:
       - Conference
       - Meeting
       - Wedding
       - Other
-      required: false
+      required: true
     - id: 2
       name: event_size
       label: How many attendees are attending the event?
-      hint: null
+      hint: Enter your best estimate of total headcount, including guests, staff, and vendors.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: room_type
       label: What type of room will be used for the event?
-      hint: null
+      hint: Select every room type your event will need for its main activities.
       type: select_multiple
       options:
       - Large Meeting Room
@@ -35,37 +35,39 @@ inputSchema:
     - id: 4
       name: room_availability
       label: How many rooms are available at the venue?
-      hint: null
+      hint: Enter the total number of rooms the venue has offered for your event.
       type: number
       options: []
       required: false
     - id: 5
       name: room_usage
       label: How many rooms are you planning to use?
-      hint: null
+      hint: Enter how many of the available rooms you expect to occupy.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: room_capacity
       label: What is the maximum capacity of the main event room?
-      hint: null
+      hint: Enter the posted occupancy limit for your largest room, if the venue has given you one.
       type: number
       options: []
       required: false
     - id: 7
       name: other_rooms
-      label: Are there any other rooms that need to be reserved?
-      hint: null
+      label: Which additional spaces, if any, do you need to reserve?
+      hint: Select any supporting spaces you want held alongside your main room.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - Registration or lobby area
+      - Green room or prep space
+      - Catering or dining area
+      - Equipment or storage room
       required: false
     - id: 8
       name: special_requests
       label: Is there anything special the venue needs to know about this event?
-      hint: null
+      hint: Describe accessibility needs, AV requirements, timing constraints, or setup preferences.
       type: note
       options: []
       required: false

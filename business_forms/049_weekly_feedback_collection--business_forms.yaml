@@ -1,89 +1,65 @@
 inputSchema:
   type: object
   properties:
-    title: weekly_feedback_collection
+    title: Weekly Feedback Collection
     pages:
     - id: 1
-      name: feedback_topic
-      label: What are you currently working on
-      hint: null
-      type: text
+      name: week_starting
+      label: Week Starting
+      hint: Select the Monday of the week you are giving feedback for
+      type: date
       options: []
       required: true
     - id: 2
-      name: feedback_notes
-      label: Any additional comments
-      hint: null
+      name: current_focus
+      label: What Are You Currently Working On?
+      hint: Brief summary of your main project or tasks this week, e.g., 'Q2 campaign QA'
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: feedback_satisfaction
-      label: What did you enjoy about our services
-      hint: null
+      name: overall_satisfaction
+      label: Overall Satisfaction With Our Services
+      hint: Choose the rating that best reflects your experience this week
       type: select_one
       options:
       - Excellent
       - Good
       - Fair
       - Poor
-      required: false
+      required: true
     - id: 4
-      name: feedback_satisfaction_other
-      label: If other please specify
-      hint: null
+      name: what_went_well
+      label: What Did You Enjoy or What Went Well?
+      hint: Share a highlight, helpful interaction, or win from this week
       type: text
       options: []
       required: false
     - id: 5
-      name: feedback_improve_areas
-      label: How can we improve
-      hint: null
+      name: how_can_we_improve
+      label: How Can We Improve?
+      hint: Suggest one concrete improvement for next week
       type: text
       options: []
       required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: weekly_suggestions
-      label: Any weekly suggestions
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other feedback not covered above
       type: text
       options: []
       required: false
-    - id: 9
-      name: submit
-      label: Submit
-      hint: null
-      type: note
+    - id: 7
+      name: email
+      label: Email Address
+      hint: Optional — leave blank to stay anonymous, or add email if you want a follow-up
+      type: email
       options: []
-      required: true
-    - id: 10
-      name: weekly_feedback_collection_form
-      label: Weekly Feedback Collection Form
-      hint: null
+      required: false
+    - id: 8
+      name: suggestions_for_next_week
+      label: Suggestions for Next Week
+      hint: Ideas, topics, or support you would like to see next week
       type: text
       options: []
-      required: true
-    - id: 11
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Business Forms
-      - User Forms
-      - Product Forms
-      required: true
+      required: false

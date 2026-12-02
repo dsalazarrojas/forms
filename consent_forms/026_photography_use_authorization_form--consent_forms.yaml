@@ -1,194 +1,176 @@
 inputSchema:
   type: object
   properties:
-    title: photography_use_authorization_form
+    title: Photography Use Authorization Form
     pages:
     - id: 1
-      name: photography_use_authorization
-      label: authorization_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: photographer_name
       label: Photographer name
-      hint: null
+      hint: Full name of the photographer who owns the images.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: client_name
+      label: Client name
+      hint: Full name of the client who is being granted permission to use the photographs.
       type: text
       options: []
       required: true
     - id: 3
-      name: client_name
-      label: Client name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
       name: image_date
       label: Image date
-      hint: null
+      hint: Date the photograph(s) were taken.
       type: date
       options: []
       required: true
-    - id: 5
+    - id: 4
       name: image_time
       label: Image time
-      hint: null
+      hint: Time of the shoot, if known.
       type: time
       options: []
       required: false
-    - id: 6
+    - id: 5
       name: usage_rights
       label: Usage rights
-      hint: null
+      hint: Do you grant the client the right to use these photographs?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 7
+    - id: 6
       name: photographer_contact_info
       label: Photographer contact info
-      hint: null
+      hint: Email or phone number so the client can reach the photographer.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: client_contact_info
+      label: Client contact info
+      hint: Email or phone number for the client, for confirmation purposes.
       type: text
       options: []
       required: false
     - id: 8
-      name: client_contact_info
-      label: Client contact info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: photographer_signature
       label: Photographer signature
-      hint: null
-      type: note
+      hint: Type the photographer's full name to act as an electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: client_signature
+      label: Client signature
+      hint: Type the client's full name to act as an electronic signature.
+      type: text
       options: []
       required: true
     - id: 10
-      name: client_signature
-      label: Client signature
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 11
       name: photographer_acknowledgement
       label: Photographer acknowledgement
-      hint: null
+      hint: Photographer confirms they agree to the usage terms for these images.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 11
+      name: client_acknowledgement
+      label: Client acknowledgement
+      hint: Client confirms they agree to the usage terms for these images.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 12
-      name: client_acknowledgement
-      label: Client acknowledgement
-      hint: null
+      name: usage_agreement
+      label: Usage agreement
+      hint: Both parties confirm they agree to the usage terms and restrictions stated here.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 13
-      name: usage_agreement
-      label: Usage agreement
-      hint: null
+      name: photographer_agreement_date
+      label: Photographer agreement date
+      hint: Date the photographer agreed to the terms.
+      type: date
+      options: []
+      required: false
+    - id: 14
+      name: client_agreement_date
+      label: Client agreement date
+      hint: Date the client agreed to the terms.
+      type: date
+      options: []
+      required: false
+    - id: 15
+      name: usage_restrictions
+      label: Usage restrictions
+      hint: Select any restrictions that apply to how the images may be used. Choose all that apply.
+      type: select_multiple
+      options:
+      - Editorial use only
+      - No commercial use
+      - No cropping or alteration
+      - Credit the photographer
+      - Time-limited use
+      required: false
+    - id: 16
+      name: usage_conditions
+      label: Usage conditions
+      hint: Describe any specific conditions or limits on how the images can be used.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: client_agreement
+      label: Client agreement
+      hint: Client confirms they agree to the usage terms and restrictions.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 14
-      name: photographer_agreement_date
-      label: Photographer agreement date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: client_agreement_date
-      label: Client agreement date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: usage_restrictions
-      label: Usage restrictions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: usage_conditions
-      label: Usage conditions
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 18
-      name: client_agreement
-      label: Client agreement
-      hint: null
+      name: photographer_agreement
+      label: Photographer agreement
+      hint: Photographer confirms they agree to the usage terms and restrictions.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 19
-      name: photographer_agreement
-      label: Photographer agreement
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: usage_terms
+      label: Usage terms
+      hint: Enter or summarize the full usage terms that apply to these images.
+      type: text
+      options: []
       required: false
     - id: 20
-      name: photographer_agreement_date
-      label: Photographer agreement date
-      hint: null
-      type: date
+      name: client_use_terms
+      label: Client use terms
+      hint: List any additional terms specific to the client's use of the images.
+      type: text
       options: []
       required: false
     - id: 21
-      name: client_agreement_date
-      label: Client agreement date
-      hint: null
-      type: date
+      name: photographer_use_terms
+      label: Photographer use terms
+      hint: List any additional terms specific to the photographer's use of the images.
+      type: text
       options: []
       required: false
     - id: 22
-      name: usage_terms
-      label: Usage terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: client_use_terms
-      label: Client use terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: photographer_use_terms
-      label: Photographer use terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: other_use_terms
       label: Other use terms
-      hint: null
+      hint: Note any other terms agreed between the parties.
       type: text
       options: []
       required: false

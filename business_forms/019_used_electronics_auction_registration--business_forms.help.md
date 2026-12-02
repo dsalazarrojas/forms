@@ -1,35 +1,32 @@
-# used_electronics_auction_registration - Help Guide
+# Used Electronics Auction Registration Form - Help Guide
+
 ## Purpose
-This form is designed for registration for an electronics auction, where bidders can provide their details and confirm their understanding of the terms and conditions.
+This form registers bidders for a used-electronics auction. It is used by individuals who want to participate in bidding on refurbished or second-hand devices to provide contact details, auction interests, and confirmation that they understand the binding nature of bids. The auction team uses the submission to create bidder accounts and send catalog and bidding instructions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide your bidder details:
-	* Enter your name, address, and other relevant information in the "Bidder Details" field.
-2. Choose how you want to be contacted:
-	* Select your preferred contact method (email, phone, or both) in the "Contact Preferences" field.
-3. Confirm your understanding of the terms and conditions:
-	* Read and agree to the terms and conditions by selecting "True" in the "Confirm You Agree with Terms" field.
-4. Verify your email and phone:
-	* Confirm your email address by selecting "True" in the "Confirm Email" field.
-	* Confirm your phone number by selecting "True" in the "Confirm Phone" field.
-5. Provide any additional notes:
-	* If you have any questions or concerns, you can add a note in the "Note" field.
+1. Enter your full legal name, email address, and phone number.
+2. Optionally choose a preferred bidder username and select the electronics categories you are interested in.
+3. Choose your preferred contact method.
+4. Read the auction terms and conditions, then confirm both that you agree to them and that you understand winning bids are binding.
+5. Add any additional notes and submit.
 
 ## Field-by-Field Explanation
+* **Full Name** (`full_name`, text, required): Legal name for bidder verification.
+* **Email Address** (`email`, email, required): For auction updates and notifications.
+* **Phone Number** (`phone`, text, required): For verification and urgent auction notices.
+* **Preferred Bidder Username** (`bidder_id_or_username`, text, optional): Display name on the auction platform.
+* **Categories of Interest** (`bid_interests`, select_multiple, optional): Smartphones, Laptops, Audio, Cameras, Gaming, or Other.
+* **Preferred Contact Method** (`contact_preference`, select_one, optional): Email, Phone, or Either.
+* **Agreement to Terms** (`agree_to_terms`, select_one, required): Confirms you have read the auction terms.
+* **Binding Obligation Acknowledgment** (`understand_binding`, select_one, required): Confirms you understand winning bids must be paid.
+* **Additional Notes** (`additional_notes`, text, optional): Questions or accessibility needs.
 
-* **Bidder Details** (`bidder_details`, text, optional): Enter your name, address, and other relevant information.
-* **Contact Preferences** (`contact_preferences`, text, optional): Select your preferred contact method (email, phone, or both).
-* **Terms Conditions** (`terms_conditions`, text, optional): This field is currently not used in the form, but it's likely meant for displaying or storing the terms and conditions.
-* **Email** (`contact_email`, email, optional): Enter a valid email address.
-* **Bid Interests** (`bid_interests`, text, optional): This field is likely meant for bidders to express their interests in the auction.
-* **Bidder Terms** (`bidder_terms`, select_multiple, optional): Select from the options provided to indicate your understanding of the bidder terms:
-	+ Bidder is responsible for payment
-	+ Bidder is aware of terms and conditions
-	+ Bidder understands that bidding is a binding agreement
-* **Phone** (`contact_phone`, text, optional): Enter your phone number.
-* **Confirm You Agree with Terms** (`confirm_terms`, select_one, optional): Select "True" to confirm that you agree with the terms and conditions.
-* **Confirm Email** (`confirm_email`, select_one, optional): Select "True" to confirm your email address.
-* **Confirm Phone** (`confirm_phone`, select_one, optional): Select "True" to confirm your phone number.
-* **Note** (`bidder_terms_note`, note, optional): Add any additional notes or questions you have.
+## Tips
+* Use an email you check regularly — outbid and winning-bid notices are time sensitive.
+* Select all categories of interest so you receive the right catalog sections.
+
+## Before publishing
+* Link to the **full auction terms, payment deadlines, fees, shipping or pickup rules, and the as-is condition disclaimer for used electronics** next to the form. Winning bids are binding and items are typically sold without warranty — state this plainly.
+* Do not imply that registration guarantees winning or that items are certified, tested, or warrantied unless you provide that certification.
+* Keep bidder contact data private, describe retention, and verify bidder identity before allowing payment. Never collect payment card details on this registration form — use a PCI-compliant payment flow after the auction.
+

@@ -12,180 +12,173 @@
 inputSchema:
   type: object
   properties:
-    title: psychiatric_intake_form
+    title: Psychiatric Intake Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
+      name: full_name
+      label: Full Legal Name
+      hint: Enter the patient's full legal name as it appears on their ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Use the date picker to select the patient's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: mental_status
-      label: Mental Status
-      hint: null
-      type: text
-      options: []
+      name: gender
+      label: Gender Identity
+      hint: Select the option the patient identifies with, or skip if they prefer not to say.
+      type: select_one
+      options:
+      - Female
+      - Male
+      - Non-binary
+      - Other
+      - Prefer not to say
       required: false
     - id: 4
-      name: psychiatric_history
-      label: Psychiatric History
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Used for appointment reminders and correspondence. Leave blank if none.
+      type: email
       options: []
       required: false
     - id: 5
-      name: medications
-      label: Medications
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Best number to reach the patient, including the area code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: allergies
-      label: Allergies
-      hint: null
+      name: address
+      label: Current Address
+      hint: Street address, city, and ZIP or postal code.
       type: text
       options: []
       required: false
     - id: 7
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: In the patient's own words, what brings them in today?
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: current_symptoms
+      label: Current Symptoms
+      hint: Describe any symptoms or difficulties the patient is experiencing right now.
       type: text
       options: []
       required: false
     - id: 9
-      name: medical_history_additional_info
-      label: Additional Medical Information
-      hint: null
+      name: previous_psychiatric_care
+      label: Previous Psychiatric Care
+      hint: List any past therapy, counseling, or psychiatric hospitalizations.
       type: text
       options: []
       required: false
     - id: 10
-      name: mental_health_problems
-      label: Mental Health Problems
-      hint: null
+      name: psychiatric_diagnoses
+      label: Known Diagnoses
+      hint: List any diagnoses the patient has already received, if any.
       type: text
       options: []
       required: false
     - id: 11
-      name: treatment_goals
-      label: Treatment Goals
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: Include medication names, doses, and how long each has been taken.
       type: text
       options: []
       required: false
     - id: 12
-      name: family_history
-      label: Family History
-      hint: null
+      name: medication_side_effects
+      label: Medication Side Effects
+      hint: Note any side effects from current or past medications.
       type: text
       options: []
       required: false
     - id: 13
-      name: mental_status_additional_info
-      label: Mental Status Additional Information
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List any medication or substance allergies.
       type: text
       options: []
       required: false
     - id: 14
-      name: psychiatric_diagnosis
-      label: Psychiatric Diagnosis
-      hint: null
+      name: substance_use
+      label: Alcohol and Substance Use
+      hint: Briefly describe use of alcohol, nicotine, or other substances, if any.
       type: text
       options: []
       required: false
     - id: 15
-      name: medication_side_effects
-      label: Medication Side Effects
-      hint: null
+      name: family_psychiatric_history
+      label: Family Psychiatric History
+      hint: Note any immediate family members with psychiatric conditions, if known.
       type: text
       options: []
       required: false
     - id: 16
       name: social_history
       label: Social History
-      hint: null
+      hint: Work, school, living situation, relationships, and support network.
       type: text
       options: []
       required: false
     - id: 17
-      name: medical_history_additional_info
-      label: Medical History Additional Information
-      hint: null
+      name: treatment_goals
+      label: Treatment Goals
+      hint: What does the patient hope to get out of treatment?
       type: text
       options: []
       required: false
     - id: 18
-      name: therapy_plan
-      label: Therapy Plan
-      hint: null
+      name: safety_concerns
+      label: Safety Concerns
+      hint: Are there current thoughts of harming yourself or others, or a recent crisis? This helps us plan care safely.
       type: text
       options: []
       required: false
     - id: 19
-      name: family_history_additional_info
-      label: Family History Additional Information
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact Name
+      hint: Name of the person to reach in an emergency.
       type: text
       options: []
       required: false
     - id: 20
-      name: psychiatric_assessment
-      label: Psychiatric Assessment
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for the emergency contact, including the area code.
       type: text
       options: []
       required: false
     - id: 21
-      name: medication_treatment_plan
-      label: Medication Treatment Plan
-      hint: null
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: For example, spouse, parent, sibling, or friend.
       type: text
       options: []
       required: false
     - id: 22
-      name: follow_up
-      label: Follow Up
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_to_treatment
+      label: Consent to Evaluation and Treatment
+      hint: The patient consents to a psychiatric evaluation and to the treatment plan discussed at this visit.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 23
-      name: emergency_plan
-      label: Emergency Plan
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: mental_status_checklist
-      label: Mental Status Checklist
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: discharge_plan
-      label: Discharge Plan
-      hint: null
+      name: clinical_notes
+      label: Clinical Notes (Staff Use)
+      hint: Reserved for the treating clinician — assessment findings and follow-up plan.
       type: text
       options: []
       required: false

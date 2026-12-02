@@ -1,82 +1,60 @@
 # COVID 19 Test Request Form - Help Guide
 ## Purpose
-This form is used to request a COVID-19 test for yourself or someone else. Please fill out the form with accurate and complete information so that healthcare workers can understand your needs and provide the best possible service.
+This form is used to request a COVID-19 test for yourself. It collects the patient's contact and insurance information, the reason for the request, symptom and exposure details, prior testing and vaccination history, and how urgent the request is. A physician's office or testing site uses it to schedule the test and understand the patient's situation before they arrive.
 
 ## How To Complete This Form
-1.  Click on "Start Form" to begin filling out the form.
-2.  Fill out all required fields marked with \*.
-3.  Make sure to enter correct dates in MM/DD/YYYY format.
-4.  For select fields, choose the correct option from the dropdown menu.
-5.  Click on "Submit" to submit your form.
+1. Enter the request date and the patient's legal first and last name, date of birth, and gender.
+2. Provide your contact details: phone number, email address, and home address with city, state, and ZIP code.
+3. Enter your occupation and whether you are a healthcare or essential worker.
+4. Add your insurance provider and policy number, and your primary care physician's name and phone, if you have them.
+5. Select the primary reason for the test request, and describe any symptoms or exposure, including dates if known.
+6. Tell us about prior COVID-19 testing and your vaccination status, and list any high-risk medical conditions.
+7. Choose your preferred testing method and how urgent the request is, add any comments, and enter the date you are signing.
 
 ## Field-by-Field Explanation
-*   **Request Date** (\*): Date of request for the test.
-    *   Please enter the date in MM/DD/YYYY format.
-*   **Patient First Name** (\*): Legal first name of the patient.
-    *   Enter the patient's first name.
-*   **Patient Last Name** (\*): Legal last name of the patient.
-    *   Enter the patient's last name.
-*   **Date of Birth** (\*): Date of birth of the patient in MM/DD/YYYY format.
-    *   Enter the date of birth in MM/DD/YYYY format.
-*   **Gender**: Select the patient's gender.
-    *   Choose from: Male, Female, Non-binary, Prefer not to say, Other.
-*   **Phone Number** (\*): Contact number of the patient.
-    *   Enter the patient's phone number.
-*   **Email Address** (\*): Contact email of the patient.
-    *   Enter the patient's email address.
-*   **Home Address** (\*): Street address of the patient.
-    *   Enter the patient's home address.
-*   **City** (\*): City of the patient's address.
-    *   Enter the city of the patient's address.
-*   **State** (\*): State of the patient's address.
-    *   Enter the state of the patient's address.
-*   **ZIP Code** (\*): Postal code of the patient's address.
-    *   Enter the ZIP code of the patient's address.
-*   **Occupation**: Job or profession of the patient.
-    *   Enter the patient's occupation.
-*   **Are you a healthcare worker**: Check if you are a healthcare worker.
-    *   Choose from: True, False.
-*   **Are you an essential worker**: Check if you are an essential worker.
-    *   Choose from: True, False.
-*   **Insurance Provider**: Insurance company of the patient.
-    *   Enter the patient's insurance provider.
-*   **Insurance Policy Number**: Member ID of the patient's insurance.
-    *   Enter the patient's insurance policy number.
-*   **Primary Care Physician Name**: Name of the patient's primary care physician.
-    *   Enter the patient's primary care physician name.
-*   **Physician Phone**: Office number of the patient's primary care physician.
-    *   Enter the patient's physician phone number.
-*   **Primary Reason for Test Request**: Reason for requesting the test.
-    *   Choose from: Experiencing COVID-19 symptoms, Close contact with positive case, Required for work, Required for school, Required for travel, Required for medical procedure, Required for event attendance, Personal precaution.
-*   **Describe your symptoms**: If applicable, describe your symptoms.
-    *   Enter the patient's symptoms.
-*   **When did symptoms begin**: Date when symptoms began.
-    *   Enter the date of symptom onset.
-*   **Describe your exposure**: If applicable, describe your exposure.
-    *   Enter the patient's exposure details.
-*   **Date of exposure**: Date of exposure.
-    *   Enter the date of exposure if known.
-*   **Have you been tested for COVID-19 before**: Check if you have been tested for COVID-19 before.
-    *   Choose from: No never tested, Yes tested negative, Yes tested positive, Yes multiple times.
-*   **Date of most recent test**: Date of most recent test.
-    *   Enter the date of the most recent test if applicable.
-*   **Result of most recent test**: Result of the most recent test if known.
-    *   Choose from: Negative, Positive, Pending, Not sure.
-*   **What is your vaccination status**: COVID-19 vaccination status.
-    *   Choose from: Fully vaccinated with booster, Fully vaccinated, Partially vaccinated, Not vaccinated.
-*   **Do you have any high-risk medical conditions**: Check if you have any underlying conditions.
-    *   Choose from: None, Heart disease, Lung disease, Diabetes, Obesity, Cancer, Kidney disease, Immunocompromised, Pregnancy.
-*   **Preferred Testing Method**: Preferred testing method for the patient.
-    *   Choose from: Nasal swab at clinic, Drive-through testing, Home collection kit, Saliva test.
-*   **How urgent is your test request**: Priority level of the test request.
-    *   Choose from: Routine - within 5 days, Soon - within 3 days, Urgent - within 24 hours, STAT - immediate.
-*   **Additional Comments**: Other information about the patient.
-    *   Enter any additional comments.
-*   **Signature Date**: Date the form was signed.
-    *   Enter the date the form was signed in MM/DD/YYYY format.
+* **Request Date**: The date the test is requested. Enter it in MM/DD/YYYY format.
+* **Patient First Name**: The patient's legal first name.
+* **Patient Last Name**: The patient's legal last name.
+* **Date of Birth**: The patient's date of birth in MM/DD/YYYY format.
+* **Gender**: Select the patient's gender from Male, Female, Non-binary, Prefer not to say, or Other.
+* **Phone Number**: A phone number where the patient can be reached.
+* **Email Address**: The patient's contact email address.
+* **Home Address**: The patient's street address.
+* **City**: The city of the patient's address.
+* **State**: The state of the patient's address.
+* **ZIP Code**: The ZIP or postal code of the patient's address.
+* **Occupation**: The patient's job or profession.
+* **Are you a healthcare worker**: Select Yes if the patient works in healthcare.
+* **Are you an essential worker**: Select Yes if the patient works in an essential industry.
+* **Insurance Provider**: The patient's insurance company, if applicable.
+* **Insurance Policy Number**: The member ID for the patient's insurance, if applicable.
+* **Primary Care Physician Name**: The name of the patient's primary care physician, if applicable.
+* **Physician Phone**: The office number of the primary care physician, if applicable.
+* **Primary Reason for Test Request**: Select the main reason you need testing (symptoms, close contact, work, school, travel, medical procedure, event attendance, or personal precaution).
+* **Describe your symptoms**: Describe any symptoms you are experiencing, if applicable.
+* **When did symptoms begin**: The date symptoms started, if applicable.
+* **Describe your exposure**: Describe any known exposure to someone with COVID-19, if applicable.
+* **Date of exposure**: The date of exposure, if known.
+* **Have you been tested for COVID-19 before**: Select whether you have never been tested, or have previously tested negative, positive, or multiple times.
+* **Date of most recent test**: The date of your most recent test, if applicable.
+* **Result of most recent test**: The result of your most recent test (negative, positive, pending, or not sure), if known.
+* **What is your vaccination status**: Select whether you are fully vaccinated with a booster, fully vaccinated, partially vaccinated, or not vaccinated.
+* **Do you have any high-risk medical conditions**: Select any underlying conditions that apply, or None.
+* **Preferred Testing Method**: Select how you would like to be tested (nasal swab at clinic, drive-through testing, home collection kit, or saliva test).
+* **How urgent is your test request**: Select the priority level (routine within 5 days, soon within 3 days, urgent within 24 hours, or STAT immediate).
+* **Additional Comments**: Any other information relevant to the request.
+* **Signature Date**: The date the patient signs the request, in MM/DD/YYYY format.
 
 ## Tips
-- Please make sure to fill out the form accurately and completely.
+- Fill out the form accurately and completely so the testing site can prepare for your visit.
 - Double-check all fields for errors before submitting.
 - If you are unsure about any field, ask a healthcare worker for help.
 - This form is only for COVID-19 test requests, not for other medical tests or services.
+
+## Before publishing
+
+* Submitting this form is a request for testing; it does not guarantee a test appointment or a particular result, and it is not a diagnosis. Clinical assessment and test authorization remain with the physician or testing site.
+* The urgency options (STAT, urgent, soon, routine) are a communication of priority, not a commitment to a specific turnaround time. Make sure the labels match what your site can actually deliver.
+* The form collects health data, insurance details, and home address. Confirm your organization's consent, authorization, and storage requirements, and limit access to the care team — do not claim compliance with HIPAA or any other regulation without confirming your obligations.
+* Testing methods listed (nasal swab, drive-through, home kit, saliva) should match what your site actually offers.
+* The signature here is an acknowledgment of the request; confirm with your compliance team whether a typed entry satisfies your process for test authorizations.

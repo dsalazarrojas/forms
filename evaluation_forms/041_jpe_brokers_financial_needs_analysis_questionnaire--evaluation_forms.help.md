@@ -1,43 +1,27 @@
-# jpe_brokers_financial_needs_analysis_questionnaire - Help Guide
+# JPE Brokers Financial Needs Analysis Questionnaire — Help Guide
 
 ## Purpose
-This form is intended to help brokers analyze the financial needs of a customer or prospect. The form is used to collect demographic information, financial needs, and employment status to provide a comprehensive understanding of the individual's requirements.
+This questionnaire is used by JPE Brokers advisors during an initial needs-analysis meeting with a prospective or existing client. It captures your contact details, household situation, employment and income, existing coverage, and the goals you want help with. Your advisor uses the answers to assess your situation and discuss options that may be suitable — it is a starting point for that conversation, not a commitment to buy anything.
 
 ## How To Complete This Form
-To complete this form, simply follow the instructions below:
-
-1. Enter the customer's name in the "name" field.
-2. Enter the customer's organization name in the "organization" field.
-3. Enter the customer's email address in the "email" field.
-4. Enter the customer's phone number in the "phone" field.
-5. Indicate the customer's financial needs by selecting one of the options in the "financial_needs" field.
-6. If the customer has other financial needs, enter them in the "financial_needs_other" field.
-7. Enter the customer's date of birth in the "date_of_birth" field in the format YYYY-MM-DD.
-8. Indicate the customer's employment status by selecting one of the options in the "employment_status" field.
-9. Enter the customer's income in the "income" field.
-10. If the customer has other income sources, indicate them by selecting multiple options in the "income_other" field.
-11. If the customer has other income sources, enter their values in the "income_other_value" field.
-12. If the customer is employed, select their employment income options in the "employment_income" field.
-13. If the customer has other employment income sources, enter their values in the "employment_income_value" field.
-14. If the customer has other employment income sources, enter their values in the "employment_income_other" field.
+Work through the fields in order. Where a question does not apply to you, leave it blank unless it is marked required. Figures you provide should be approximate and honest; your advisor will clarify anything that is unclear during the conversation.
 
 ## Field-by-Field Explanation
 
-* **Name** (2): Enter the customer's name (e.g., John Doe).
-* **Organization** (3): Enter the customer's organization name.
-* **Email** (4): Enter the customer's email address in the format johndoe@example.com.
-* **Phone** (5): Enter the customer's phone number in the format 1 123 123 1234.
-* **Financial needs** (6): Select "Yes" if the customer has financial needs, "No" otherwise.
-* **Financial needs other** (7): If the customer has other financial needs, enter them in this field.
-* **Date of birth** (9): Enter the customer's date of birth in the format YYYY-MM-DD.
-* **Employment status** (10): Select the customer's employment status.
-* **Income** (11): Enter the customer's income.
-* **Income other** (12): If the customer has other income sources, select multiple options.
-* **Income other value** (13): If the customer has other income sources, enter their values.
-* **Employment income** (14): If the customer is employed, select their employment income options.
-* **Employment income value** (15): If the customer has employment income sources, enter their values.
-* **Employment income frequency** (17): If the customer is employed, select whether they receive income from the selected employment options.
-* **Employment income other** (20): If the customer has other employment income sources, enter them in this field.
-* **Employment income other value** (22): If the customer has other employment income sources, enter their values.
-* **Income other** (21): If the customer has other income sources, enter them in this field.
-* **Income other value** (22): If the customer has other income sources, enter their values.
+* **Full name** (required): Your full legal name so records are addressed correctly.
+* **Email address** (required): Where your advisor can send follow-up summaries and documents.
+* **Phone number** (required): A number where your advisor can reach you directly.
+* **Date of birth** (required): Entered as YYYY-MM-DD; used to check suitability of age-restricted products.
+* **Employment status** (required): Pick the one option that best matches your current work situation.
+* **Approximate annual income** (required): Your gross income before tax, rounded to the nearest whole figure in your local currency.
+* **Household size** (required): Everyone living in your household, yourself included.
+* **Dependents** (required): People financially relying on you.
+* **Existing coverage and savings** (required, select all that apply): What protection or savings you already have, so your advisor does not recommend overlapping products.
+* **Financial goals** (required, select all that apply): The outcomes you most want help planning for.
+* **Risk tolerance** (optional): Your comfort with investment ups and downs; "Not sure" is a valid answer.
+* **Monthly amount you can set aside** (optional): A rough figure of what you could contribute regularly.
+* **Additional information** (optional): Life changes, existing policies, or anything else your advisor should know.
+* **Information confirmation** (required): Tick this to confirm your answers are accurate before submitting.
+
+## Before publishing
+Before this form goes live, have the JPE Brokers compliance or advice team review it, and confirm the workflow it feeds (meeting scheduling, case opening, and record keeping). Do not present the form as an offer of financial advice or an invitation to transact — the results are a discussion starting point only, and this questionnaire does not replace a licensed adviser's suitability assessment. Add a privacy notice explaining how contact and financial details are stored, who can access them, and how long they are kept. Finally, make sure a human advisor reviews every submission; do not send any automated recommendation or quote to a client before the case has been personally reviewed.

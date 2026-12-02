@@ -1,61 +1,73 @@
-### Conservation Tracking Devices Requisition Form - Help Guide
-## Purpose
-This form is used to submit a request for conservation tracking devices. It is required for all researchers and scientists to provide accurate and detailed information about their project needs, ensuring that the necessary equipment is ordered and delivered on time.
+# Conservation Tracking Devices Requisition Form - Help Guide
 
-### Before proceeding, make sure to review the form carefully and ensure that all fields are completed accurately. If you have any questions or concerns, please contact the relevant department or team for assistance.
+## Purpose
+Researchers and scientists use this form to request tracking devices such as GPS collars, satellite tags, and camera traps for their fieldwork. It captures the requester's details, the research project and budget information, the exact devices needed, and the deployment plan so the equipment can be ordered, inventoried, and delivered before fieldwork starts. Completing it accurately helps the equipment team check stock, purchase what is missing, and route the request through supervisor approval.
 
 ## How To Complete This Form
-* Click on the "Submit" button to start a new request.
-* Fill in the required fields marked with \*asterisk\*.
-* Use the select menus to choose the correct options for device type, attachment method, data transmission method, and budget code.
-* If you select "Other" for device type or attachment method, please provide a detailed explanation in the corresponding text field.
-* Use the "Estimated Cost" field to input the total estimated expense for the requested devices.
-* If you have any additional equipment or requirements, please list them in the "Additional Equipment Needed" field.
-* Finally, sign the form with your full name to confirm your request.
+1. Fill in the required fields marked with an asterisk (*).
+2. Use the select menus to choose the device type, attachment method, battery life, data transmission method, budget code, and urgency level.
+3. If you select "Other" for device type or attachment method, describe what you need in the corresponding "Other" field.
+4. Check your inventory quantities first, then state how many devices must be purchased.
+5. Enter the estimated cost against the correct budget code so the purchase can be approved.
+6. Sign the form with your full name before submitting; your supervisor will then record their approval.
 
 ## Field-by-Field Explanation
 
-* **Requisition Date** (\*): This field is used to record the date the request is being made.
-	+ Format: YYYY-MM-DD (e.g. 2022-07-25)
-* **Requisition ID Number**: This field is used to record a unique request identifier.
-* **Requester Name**: This field is used to record the name of the person requesting the devices.
-* **Email Address**: This field is used to record the contact email of the person requesting the devices.
-* **Phone Number**: This field is used to record the contact phone number of the person requesting the devices.
-* **Department**: This field is used to record the department or team of the person requesting the devices.
-* **Project Name**: This field is used to record the name of the research project.
-* **Project ID Number**: This field is used to record the project identifier if applicable.
-* **Principal Investigator**: This field is used to record the lead researcher name.
-* **Type of Tracking Device**: This field is used to select the type of tracking device needed.
-* **Quantity Requested**: This field is used to record the number of devices needed.
-* **Quantity Available in Inventory**: This field is used to record the number of devices available in inventory.
-* **Quantity to Purchase**: This field is used to record the number of devices needing purchase.
-* **Required Specifications**: This field is used to record the technical requirements for the device.
-* **Required Battery Life**: This field is used to select the minimum battery duration required.
-* **Weight Limit**: This field is used to record the maximum device weight.
-* **Attachment Method**: This field is used to select the method of attachment for the device.
-* **Deployment Location**: This field is used to record the location where the devices will be used.
-* **Expected Deployment Date**: This field is used to record the date when the devices will be deployed.
-* **Expected Retrieval Date**: This field is used to record the date when the devices will be recovered.
-* **Data Transmission Method**: This field is used to select the method of data transmission.
-* **Data Plan Required**: This field is used to select whether a data plan is required.
-* **Data Plan Duration**: This field is used to record the length of service needed.
-* **Budget Code**: This field is used to record the account or grant number.
-* **Estimated Cost**: This field is used to record the total estimated expense for the devices.
-* **Funding Source**: This field is used to record the grant or funding name.
-* **Urgency Level**: This field is used to select the urgency level for the request.
-* **Justification for Request**: This field is used to record a brief explanation for the request.
-* **Have You Used These Devices Before**: This field is used to record whether you have used these devices before.
-* **Is Training Needed**: This field is used to record whether device training is needed.
-* **Additional Equipment Needed**: This field is used to record any additional equipment or requirements.
-* **Special Requirements**: This field is used to record any special requirements.
-* **Requester Signature**: This field is used to record the full name of the person making the request.
-* **Supervisor Approval**: This field is used to record the name of the supervisor for approval.
-* **Approval Status**: This field is used to record the status of the request.
-* **Other Device Type**: This field is used to provide a detailed explanation for "Other" selected for device type.
-* **Other Attachment Method**: This field is used to provide a detailed explanation for "Other" selected for attachment method.
+### Requester and Project Details
+* **Requisition Date**: The date the request is made (YYYY-MM-DD).
+* **Requisition ID Number**: The unique identifier for this request.
+* **Requester Name**: The name of the person requesting the devices.
+* **Email Address**: A contact email for follow-up.
+* **Phone Number**: A contact phone number.
+* **Department**: Your department or team.
+* **Project Name**: The research project the devices support.
+* **Project ID Number**: The project identifier, if one exists.
+* **Principal Investigator**: The lead researcher responsible for the project.
+
+### Device Details
+* **Type of Tracking Device**: The device category needed, such as GPS collar, satellite tag, camera trap, or acoustic monitor.
+* **Other Device Type**: Required only if you selected "Other" above; describe the device.
+* **Target Species**: The species the devices will be used to track.
+* **Quantity Requested**: The total number of devices needed.
+* **Quantity Available in Inventory**: The number already in stock, so the team can plan purchases.
+* **Quantity to Purchase**: The number that must be bought because they are not in inventory.
+* **Required Specifications**: The technical requirements, such as frequency, sensor type, or size.
+* **Required Battery Life**: The minimum battery duration the device must provide.
+* **Weight Limit**: The maximum acceptable device weight, for animals with weight restrictions.
+* **Attachment Method**: How the device will be attached, such as collar, harness, glue, or leg band.
+* **Other Attachment Method**: Required only if you selected "Other" above; describe how the device will be attached.
+
+### Deployment Details
+* **Deployment Location**: Where the devices will be used.
+* **Expected Deployment Date**: When the devices will be deployed (YYYY-MM-DD).
+* **Expected Retrieval Date**: When the devices will be recovered, if known.
+* **Data Transmission Method**: How data will be received: satellite, cellular, radio telemetry, or manual download.
+* **Data Plan Required**: Whether the device will need a paid service plan. Select "No" if the devices transmit on a free protocol or you will download data manually.
+* **Data Plan Duration**: The length of service needed, if a data plan applies.
+
+### Budget and Approval
+* **Budget Code**: The account or grant number the purchase will be charged to.
+* **Estimated Cost**: The total estimated expense for the requested devices.
+* **Funding Source**: The grant or funding program that covers the cost.
+* **Urgency Level**: How soon the devices are needed: routine (4 weeks), standard (2 weeks), urgent (1 week), or critical (immediate).
+* **Justification for Request**: A short explanation of why the devices are needed for the project.
+* **Have You Used These Devices Before**: Whether you have prior experience with this equipment.
+* **Is Training Needed**: Whether the team will need device training.
+* **Additional Equipment Needed**: Accessories or other items, such as mounting kits or spare batteries.
+* **Special Requirements**: Any special handling, permitting, or other needs.
+
+### Sign-off
+* **Requester Signature**: Your full name, confirming the request is accurate.
+* **Supervisor Approval**: The supervisor's name, for administrative routing.
+* **Approval Status**: The status of the request, updated by the equipment team from Submitted through Approved, Ordered, or Received.
 
 ## Tips
-* Make sure to provide accurate and detailed information in each field.
-* Use the "Other" options carefully and only if necessary.
-* Review the form carefully before submission to ensure all fields are completed accurately.
-* If you have any questions or concerns, please contact the relevant department or team for assistance.
+- Verify the quantities in inventory before you submit so the purchase quantity is correct.
+- If a device option includes "Other", always use the matching "Other" field to explain your choice.
+- Review the budget code and estimated cost carefully before signing, since these drive the purchase order.
+
+## Before publishing
+- Confirm the device options, battery-life ranges, and urgency levels match your current equipment catalog and purchasing timelines before making the form live.
+- This form is an internal requisition, not a guarantee of purchase; state on any related page that requests are subject to supervisor and budget approval.
+- If any devices require permits or ethics approval for wildlife deployment, note where those approvals should be attached, since the form does not capture them.
+- Requisition records include project budgets and researcher contact details; restrict access to the equipment team and follow your organization's data-retention rules.

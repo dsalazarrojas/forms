@@ -4,62 +4,113 @@ inputSchema:
     title: Sonar Finding Report Form
     pages:
     - id: 1
-      name: sonar_finding_report_form_page1
-      label: Marine Surveys
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: surveyor_name
+      label: Surveyor Name
+      hint: Name of the surveyor recording the finding
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: sonar_finding_report_form_page2
-      label: Date and Time
-      hint: null
+      name: survey_date
+      label: Survey Date
+      hint: Date the sonar finding was recorded
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: sonar_finding_report_form_page2
-      label: Time
-      hint: null
+      name: survey_time
+      label: Survey Time
+      hint: Time the finding was recorded
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
-      name: sonar_finding_report_form_page1
-      label: Location
-      hint: null
+      name: survey_vessel
+      label: Survey Vessel
+      hint: Name or identifier of the vessel used, if applicable
       type: text
       options: []
       required: false
     - id: 5
-      name: sonar_finding_report_form_page1
+      name: location
+      label: Location
+      hint: Area where the finding was recorded
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: coordinates
+      label: Coordinates
+      hint: GPS coordinates of the finding, e.g. 42.3601, -71.0589
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: depth
       label: Depth
-      hint: null
+      hint: Depth of the finding in meters
       type: number
       options: []
-      required: false
-    - id: 6
-      name: sonar_finding_report_form_page1
-      label: Sonar
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: sonar_finding_report_form_page2
-      label: Attachment
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: sonar_finding_report_form_page1
-      label: File
-      hint: null
+      name: finding_type
+      label: Finding Type
+      hint: Best description of what the sonar return appears to be
+      type: select_one
+      options:
+      - Unknown object
+      - Wreck
+      - Debris field
+      - Rock formation
+      - Cable or pipeline
+      - Marine life concentration
+      - Other
+      required: true
+    - id: 9
+      name: sonar_description
+      label: Sonar Return Description
+      hint: Describe the shape, size, and strength of the sonar return
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: image_quality
+      label: Image Quality
+      hint: How clear was the sonar image of this finding?
+      type: select_one
+      options:
+      - Clear
+      - Moderate
+      - Poor
+      required: true
+    - id: 11
+      name: significance
+      label: Significance Assessment
+      hint: Assessed importance for follow-up or hazard
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      required: true
+    - id: 12
+      name: notes
+      label: Notes
+      hint: Additional observations or context
       type: text
       options: []
       required: false
+    - id: 13
+      name: signature
+      label: Surveyor Signature
+      hint: Full name as confirmation of this report
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: signature_date
+      label: Date Signed
+      hint: Today's date
+      type: date
+      options: []
+      required: true

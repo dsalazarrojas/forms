@@ -1,94 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: speed_meeting_booking_form
+    title: Speed Meeting Booking Form
     pages:
     - id: 1
-      name: speed_meeting_booking_form
-      label: speed_meeting_booking_form
-      hint: null
+      name: organizer_name
+      label: Organizer Full Name
+      hint: Enter the name of the person scheduling the speed meetings.
       type: text
       options: []
       required: true
     - id: 2
-      name: event_type
-      label: event_type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: organizer_email
+      label: Organizer Email
+      hint: We will send the schedule and attendee matches to this address.
+      type: email
+      options: []
       required: true
     - id: 3
+      name: organizer_phone
+      label: Organizer Phone
+      hint: Phone number for day-of coordination.
+      type: phone
+      options: []
+      required: false
+    - id: 4
       name: event_date
-      label: event_date
-      hint: Date of event (YYYY-MM-DD)
+      label: Event Date
+      hint: Choose the date for the speed meeting event.
       type: date
       options: []
       required: true
-    - id: 4
-      name: start_time
-      label: start_time
-      hint: null
-      type: time
-      options: []
-      required: true
     - id: 5
-      name: end_time
-      label: end_time
-      hint: null
+      name: start_time
+      label: Start Time
+      hint: When should the first round begin?
       type: time
       options: []
       required: true
     - id: 6
-      name: event_duration
-      label: event_duration
-      hint: null
-      type: number
+      name: end_time
+      label: End Time
+      hint: When should the last round end?
+      type: time
       options: []
       required: true
     - id: 7
       name: event_location
-      label: event_location
-      hint: null
+      label: Event Location
+      hint: Venue name or address, or write Online if virtual.
       type: text
       options: []
       required: true
     - id: 8
-      name: attendees
-      label: attendees
-      hint: null
-      type: select_multiple
+      name: meeting_topic
+      label: Meeting Topic
+      hint: Select the primary purpose for these speed meetings.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Networking
+      - Mentorship
+      - Hiring and Recruitment
+      - Business Development
+      - Community Building
       required: true
     - id: 9
-      name: attendee_email
-      label: attendee_email
-      hint: null
-      type: email
+      name: number_of_participants
+      label: Number of Participants
+      hint: Approximate total participants expected.
+      type: number
       options: []
       required: true
     - id: 10
-      name: attendee_phone
-      label: attendee_phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: attendee_notes
-      label: attendee_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: event_notes
-      label: event_notes
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Share round length, accessibility needs, or matching preferences.
       type: text
       options: []
       required: false

@@ -1,55 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: market_research_completion_discharge_form
+    title: Market Research Study Discharge Form
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
-      type: text
+      label: Market Research Study Discharge Form
+      hint: ""
+      type: note
       options: []
       required: false
     - id: 2
-      name: participant_information
-      label: Participant Information
-      hint: null
-      type: select_multiple
-      options:
-      - Participant ID
-      - Other
-      required: false
+      name: participant_id
+      label: Participant ID
+      hint: The ID assigned to you at the start of the study.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: study_details
-      label: Study Details
-      hint: null
+      name: study_name
+      label: Study name or number
+      hint: Enter the study title or reference shown on your invitation.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: completion_confirmation
+      label: I confirm that I have completed the research study.
+      hint: Select Yes to confirm you finished all the requested activities.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 5
       name: feedback
-      label: Feedback
-      hint: Please provide your feedback on the study.
+      label: How would you describe your overall experience in the study?
+      hint: Rate the study from very positive to very negative.
+      type: select_one
+      options:
+      - Very positive
+      - Somewhat positive
+      - Neutral
+      - Somewhat negative
+      - Very negative
+      required: true
+    - id: 6
+      name: feedback_comments
+      label: What could have been improved about the study?
+      hint: Share anything about the instructions, timing, or materials that could be better.
       type: text
       options: []
       required: false
-    - id: 5
-      name: demographic_info
-      label: Demographic Information
-      hint: null
-      type: select_multiple
+    - id: 7
+      name: compensation_received
+      label: Have you received your promised compensation?
+      hint: Select Yes if you have been paid or otherwise compensated for your time.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes'
+      - 'No'
+      - Not applicable
       required: false
-    - id: 6
+    - id: 8
+      name: follow_up_contact
+      label: Are you willing to be contacted about future research studies?
+      hint: We will only use this to invite you to future studies.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 9
       name: additional_comments
-      label: Additional Comments
-      hint: null
+      label: Additional comments
+      hint: Add anything else you would like the research team to know.
       type: text
       options: []
       required: false

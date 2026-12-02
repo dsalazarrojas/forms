@@ -4,134 +4,92 @@ inputSchema:
     title: Crane Inspection Checklist
     pages:
     - id: 1
-      name: crane_inspection_checklist_1
-      label: Crane Inspection Checklist Title
-      hint: null
+      name: crane_serial_number
+      label: Crane Serial or Unit Number
+      hint: Enter the serial number or unit ID stamped on the crane's data plate so the inspection can be matched to the right machine.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: crane_inspection_checklist_2
-      label: Inspection Checklist for Crane Model
-      hint: null
+      name: crane_model
+      label: Crane Model
+      hint: Enter the model designation shown on the manufacturer's data plate, for example Grove RT530E.
       type: text
       options: []
       required: true
     - id: 3
-      name: crane_inspection_checklist_3
-      label: Inspection Checklist for Crane Type
-      hint: null
+      name: manufacturer
+      label: Manufacturer
+      hint: Enter the crane manufacturer's name, such as Grove, Liebherr, Tadano, or Terex.
       type: text
       options: []
       required: true
     - id: 4
-      name: crane_inspection_checklist_4
-      label: Inspection Checklist for Crane Location
-      hint: null
+      name: crane_location
+      label: Crane Location
+      hint: Enter the jobsite or yard location where the crane is stationed, for example "Main yard, Lot B" or a street address.
       type: text
       options: []
       required: true
     - id: 5
-      name: crane_inspection_checklist_5
-      label: What is the current inspection status?
-      hint: null
-      type: select_one
-      options:
-      - Passed
-      - Failed
-      - Pending
-      required: true
-    - id: 6
-      name: crane_inspection_checklist_6
-      label: What is the last inspection date?
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: crane_inspection_checklist_7
-      label: Who performed the last inspection?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: crane_inspection_checklist_8
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: crane_inspection_checklist_9
-      label: Crane Model
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: crane_inspection_checklist_10
-      label: Manufacturer
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: crane_inspection_checklist_11
-      label: Inspection Frequency
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 12
-      name: crane_inspection_checklist_12
-      label: Crane Inspection Checklist 12
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: crane_inspection_checklist_13
-      label: Last Inspection Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 14
-      name: crane_inspection_checklist_14
-      label: Last Inspected By
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: crane_inspection_checklist_15
+      name: inspection_type
       label: Inspection Type
-      hint: null
+      hint: Select the type of inspection being recorded. Special covers events like an accident or a major modification.
       type: select_one
       options:
       - Annual
       - Periodic
       - Special
       required: true
-    - id: 16
-      name: crane_inspection_checklist_16
-      label: Crane Inspection Checklist 16
-      hint: null
-      type: number
+    - id: 6
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the inspection was performed.
+      type: date
       options: []
       required: true
-    - id: 17
-      name: crane_inspection_checklist_17
-      label: Crane Inspection Checklist 17
-      hint: null
+    - id: 7
+      name: inspected_by
+      label: Inspected By
+      hint: Enter the full name of the qualified person who performed the inspection.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: inspection_status
+      label: Inspection Status
+      hint: Select the overall result. If the crane is not safe to operate, set this to Failed and note why.
+      type: select_one
+      options:
+      - Passed
+      - Failed
+      - Pending
+      required: true
+    - id: 9
+      name: defects_found
+      label: Defects or Issues Found
+      hint: Describe any defects, damage, wear, or unsafe conditions observed. Write "none" if no issues were found.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: corrective_actions
+      label: Corrective Actions Taken
+      hint: Describe repairs, adjustments, or parts replaced in response to the issues found. Leave blank if nothing was needed.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: next_inspection_due
+      label: Next Inspection Due
+      hint: Select the date the next inspection is due, based on your required inspection interval.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: notes
+      label: Notes
+      hint: Optional. Add anything else relevant, such as load tests performed or conditions observed during the inspection.
       type: note
       options: []
       required: false
-    - id: 18
-      name: crane_inspection_checklist_18
-      label: Last Inspection Frequency
-      hint: null
-      type: number
-      options: []
-      required: true

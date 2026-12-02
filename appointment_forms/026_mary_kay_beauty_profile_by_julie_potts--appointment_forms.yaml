@@ -1,196 +1,202 @@
 inputSchema:
   type: object
   properties:
-    title: Mary Kay Beauty Profile By Julie Potts
+    title: Mary Kay Beauty Profile by Julie Potts
     pages:
     - id: 1
-      name: form_data
-      label: form_data
-      hint: null
+      name: preferred_contact_method
+      label: Preferred contact method
+      hint: Tell Julie how you prefer to be reached about your appointment and beauty recommendations.
       type: text
       options: []
       required: false
     - id: 2
-      name: name
-      label: name
-      hint: null
+      name: full_name
+      label: Full name
+      hint: Enter your full name so Julie can set up your personal beauty profile.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: email
-      hint: null
+      name: email_address
+      label: Email address
+      hint: Enter your email so Julie can send your profile summary and product recommendations.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: phone_number
+      label: Phone number
+      hint: Enter your phone number for appointment reminders and follow-up calls.
       type: text
       options: []
       required: false
     - id: 5
-      name: date
-      label: date
-      hint: null
+      name: preferred_appointment_date
+      label: Preferred appointment date
+      hint: Select the date you would like your beauty consultation to take place.
       type: date
       options: []
       required: false
     - id: 6
-      name: time
-      label: time
-      hint: null
+      name: preferred_appointment_time
+      label: Preferred appointment time
+      hint: Enter the time of day that works best for your consultation.
       type: time
       options: []
       required: false
     - id: 7
-      name: experience
-      label: experience
-      hint: null
+      name: years_using_products
+      label: Years of experience with Mary Kay products
+      hint: Enter how many years you have been using Mary Kay products, or 0 if you are new.
       type: number
       options: []
       required: false
     - id: 8
-      name: favorite_product
-      label: favorite_product
-      hint: null
+      name: favorite_product_line
+      label: Favorite product line
+      hint: Choose the product line you love most from the list.
       type: select_one
       options:
-      - MK Beauty
-      - OPI
-      - Essie
-      - Latis
+      - Mary Kay skincare
+      - Mary Kay color cosmetics
+      - OPI nail care
+      - Essie nail polish
+      - Latis skincare
       required: true
     - id: 9
-      name: favorite_feature
-      label: favorite_feature
-      hint: null
+      name: favorite_product_features
+      label: What features matter most to you?
+      hint: Select all that apply, such as anti-aging, skincare, hair, or nail care.
       type: select_multiple
       options:
-      - Anti-Aging
+      - Anti-aging
       - Skincare
-      - Hair
-      - Nail
+      - Hair care
+      - Nail care
       required: true
     - id: 10
       name: consultant_name
-      label: consultant_name
-      hint: null
+      label: Consultant name
+      hint: Enter the name of your Mary Kay consultant, if you have one.
       type: text
       options: []
       required: false
     - id: 11
       name: consultant_email
-      label: consultant_email
-      hint: null
+      label: Consultant email
+      hint: Enter your consultant's email address so they can follow up with you.
       type: email
       options: []
       required: false
     - id: 12
       name: consultant_phone
-      label: consultant_phone
-      hint: null
+      label: Consultant phone
+      hint: Enter your consultant's phone number for direct contact.
       type: text
       options: []
       required: false
     - id: 13
-      name: consultant_experience
-      label: consultant_experience
-      hint: null
+      name: consultant_years_experience
+      label: Consultant years of experience
+      hint: Enter how many years of experience your consultant has, if known.
       type: number
       options: []
       required: false
     - id: 14
-      name: consultant_favourite_product
-      label: consultant_favourite_product
-      hint: null
+      name: consultant_favorite_product
+      label: Consultant's favorite product line
+      hint: Choose the product line your consultant most recommends.
       type: select_one
       options:
-      - MK Beauty
-      - OPI
-      - Essie
-      - Latis
-      required: true
+      - Mary Kay skincare
+      - Mary Kay color cosmetics
+      - OPI nail care
+      - Essie nail polish
+      - Latis skincare
+      required: false
     - id: 15
-      name: consultant_favourite_feature
-      label: consultant_favourite_feature
-      hint: null
+      name: consultant_specialties
+      label: Consultant's areas of expertise
+      hint: Select the areas your consultant specializes in, such as anti-aging or nail care.
       type: select_multiple
       options:
-      - Anti-Aging
+      - Anti-aging
       - Skincare
-      - Hair
-      - Nail
-      required: true
+      - Hair care
+      - Nail care
+      required: false
     - id: 16
-      name: note
-      label: note
-      hint: null
+      name: profile_goal_note
+      label: Your beauty goals
+      hint: Tell Julie what you hope to achieve, such as a skincare routine or a special-occasion look.
       type: note
       options: []
       required: false
     - id: 17
-      name: note
-      label: note
-      hint: null
+      name: product_preferences_note
+      label: Product preferences and concerns
+      hint: Share products you already love, items you want to try, or skin concerns.
       type: note
       options: []
       required: false
     - id: 18
-      name: note
-      label: note
-      hint: null
+      name: budget_preference_note
+      label: Budget range
+      hint: Give Julie a sense of your budget so she can recommend suitable products.
       type: note
       options: []
       required: false
     - id: 19
-      name: note
-      label: note
-      hint: null
+      name: how_heard_note
+      label: How did you hear about this service?
+      hint: Mention a friend, a party, social media, or another way you found Julie.
       type: note
       options: []
       required: false
     - id: 20
-      name: note
-      label: note
-      hint: null
+      name: follow_up_preference
+      label: Follow-up preference
+      hint: Tell Julie how often you would like product recommendations or check-ins.
       type: note
       options: []
       required: false
     - id: 21
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: privacy_consent
+      label: I consent to Julie Potts storing my profile details
+      hint: Select Yes to allow Julie to keep your details for personalized recommendations.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 22
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: marketing_consent
+      label: I consent to receive product updates and offers
+      hint: Select Yes if you would like to receive Mary Kay product news and special offers.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 23
-      name: note
-      label: note
-      hint: null
+      name: appointment_notes
+      label: Appointment notes
+      hint: Add anything Julie should know before your consultation.
       type: note
       options: []
       required: false
     - id: 24
-      name: note
-      label: note
-      hint: null
+      name: gifting_preferences
+      label: Gifting preferences
+      hint: If you shop for gifts, note the kinds of occasions or recipients you buy for.
       type: note
       options: []
       required: false
     - id: 25
-      name: note
-      label: note
-      hint: null
+      name: additional_comments
+      label: Additional comments
+      hint: Add any other details you want Julie to know about your beauty needs.
       type: note
       options: []
       required: false

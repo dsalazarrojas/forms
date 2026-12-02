@@ -1,35 +1,24 @@
-# union_negotiation_appointment_form - Help Guide
+# Union Negotiation Appointment Request
 
 ## Purpose
-This form is used to schedule and document meetings between union representatives and management representatives for union negotiations.
+This form lets union representatives, managers, or labor-relations staff request a scheduled negotiation session — contract bargaining, grievance discussions, or benefits reviews. It collects who is requesting, what needs to be negotiated, and when and where both sides can meet, so the labor-relations coordinator can confirm a session.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
-
-1. Select a date for the meeting in the "Meeting Date" field.
-2. Choose the time of the meeting in the "Meeting Time" field.
-3. Indicate whether union representatives will be attending the meeting by selecting "Yes" or "No" in the "Union Representatives" field.
-4. Similarly, choose whether management representatives will be attending the meeting in the "Management Representatives" field.
-5. Enter the expected duration of the meeting in the "Meeting Duration" field.
-6. Provide the location of the meeting in the "Meeting Location" field.
-7. Outline the agenda for the meeting in the "Meeting Agenda" field.
-8. Enter any comments from the union in the "Union Comments" field.
-9. Enter any comments from management in the "Management Comments" field.
-10. Select the type of meeting (e.g. "Yes" or "No") in the "Meeting Type" field.
-11. Enter the topic of discussion in the "Meeting Topic" field.
-12. Record any notes from the meeting in the "Meeting Notes" field.
+Enter your name, role, and contact information, then specify the session type and the agenda topics you need to cover. Choose a preferred date and time and list any other attendees who should be included. Only the core scheduling fields are required; the rest help the coordinator prepare the room and materials.
 
 ## Field-by-Field Explanation
+- **Your Name** (`requester_name`, text, required): Requester who will be the point of contact for scheduling.
+- **Your Role** (`requester_role`, select_one, required): Helps routing — a mediation request from legal counsel is handled differently than a direct bargaining request.
+- **Organization or Union Local** (`organization_or_local`, text, optional): Local number or company division, useful when multiple locals share an office.
+- **Contact Email** (`contact_email`, email, required): Scheduling confirmations go here.
+- **Contact Phone** (`contact_phone`, text, optional): For last-minute changes or venue issues.
+- **Preferred Meeting Date** (`meeting_date`, date, required): First choice; a coordinator will confirm or propose an alternative.
+- **Preferred Meeting Time** (`meeting_time`, time, required): Intended start time.
+- **Preferred Meeting Location** (`meeting_location`, text, optional): Room, site, or a request for a virtual link.
+- **Session Type** (`meeting_type`, select_one, required): Nature of the session — choose the closest match.
+- **Agenda Topics** (`agenda_topics`, text, required): Articles, proposals, or issues to be discussed; be specific enough for both sides to prepare.
+- **Expected Attendees** (`attendees`, text, optional): Other representatives or observers to invite.
+- **Additional Notes** (`additional_notes`, text, optional): Interpreter, accessibility, or pre-read needs.
 
-* **Meeting Date (`meeting_date`, date, required: false):** Enter the date on which the meeting will take place.
-* **Meeting Time (`meeting_time`, time, required: false):** Choose the time of the meeting.
-* **Union Representatives (`union_representatives`, select_multiple, required: false):** Indicate whether union representatives will be attending the meeting. Select "Yes" or "No" to indicate their attendance.
-* **Management Representatives (`management_representatives`, select_multiple, required: false):** Choose whether management representatives will be attending the meeting. Select "Yes" or "No" to indicate their attendance.
-* **Meeting Duration (`meeting_duration`, number, required: false):** Enter the expected duration of the meeting in minutes.
-* **Meeting Location (`meeting_location`, text, required: false):** Provide the location where the meeting will take place.
-* **Meeting Agenda (`meeting_agenda`, text, required: false):** Outline the agenda for the meeting.
-* **Union Comments (`union_comments`, text, required: false):** Enter any comments from the union.
-* **Management Comments (`management_comments`, text, required: false):** Enter any comments from management.
-* **Meeting Type (`meeting_type`, select_one, required: false):** Select the type of meeting (e.g. "Yes" or "No").
-* **Meeting Topic (`meeting_topic`, text, required: false):** Enter the topic of discussion for the meeting.
-* **Meeting Notes (`meeting_notes`, text, required: false):** Record any notes from the meeting.
+## Before Publishing
+This form schedules a meeting — it does not constitute a bargaining agreement, a notice of intent, or legal service, and your confirmation message should say so. Keep submissions accessible only to labor-relations and authorized scheduling staff; do not expose union membership lists or negotiation positions publicly. Ensure the location you list is a neutral, accessible space and that virtual options meet both parties' requirements. For grievance-related sessions, remind filers to follow the contractual filing timeline separately; the form does not extend deadlines.

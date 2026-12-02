@@ -1,112 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: website_order_form
+    title: Website Design Order Form
     pages:
     - id: 1
-      name: domain_name
-      label: Enter Domain Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: business_name
-      label: Enter Business Name
-      hint: null
+      label: Business Name
+      hint: The name of your business or project.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: domain_name
+      label: Preferred Domain Name
+      hint: The domain name you would like to use, if you have one in mind.
+      type: text
+      options: []
+      required: true
     - id: 3
       name: email
-      label: Enter Email
-      hint: null
+      label: Email Address
+      hint: Where we send the website proposal and order confirmation.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Enter Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. A number we can use if we have questions about your order.
       type: text
       options: []
       required: false
     - id: 5
-      name: website
-      label: Enter Website
-      hint: null
+      name: current_website
+      label: Current Website
+      hint: Your existing website address, if you have one.
       type: text
       options: []
       required: false
     - id: 6
       name: business_type
-      label: Select Business Type
-      hint: null
+      label: Business Type
+      hint: The type of business the website is for.
+      type: select_one
+      options:
+      - E-commerce
+      - Professional services
+      - Restaurant or food
+      - Healthcare
+      - Real estate
+      - Education
+      - Nonprofit
+      - Other
+      required: true
+    - id: 7
+      name: website_purpose
+      label: Purpose of Your Website
+      hint: What the website should accomplish, for example selling products or building trust.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: pages_needed
+      label: Pages You Need
+      hint: Select the pages you want included.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 7
-      name: business_type
-      label: Select Business Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 8
-      name: domain_suggestions
-      label: Get Domain Suggestions
-      hint: null
-      type: select_one
-      options:
-      - suggestion1
-      - suggestion2
-      - suggestion3
+      - Home
+      - About
+      - Services
+      - Products
+      - Contact
+      - Blog
       required: false
     - id: 9
-      name: domain_suggestions
-      label: Get Domain Suggestions
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: website_requirements
-      label: What is the purpose of your website?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: business_requirements
-      label: What are your business needs?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: target_audience
       label: Describe Your Target Audience
-      hint: null
+      hint: Who the website is for, so the design and copy can match them.
       type: text
       options: []
+      required: true
+    - id: 10
+      name: budget_range
+      label: Budget Range
+      hint: Approximate budget for the project.
+      type: select_one
+      options:
+      - Under 1,000
+      - 1,000 - 2,500
+      - 2,500 - 5,000
+      - Over 5,000
+      - Not sure
       required: false
-    - id: 13
-      name: target_audience
-      label: Select Target Audience
-      hint: null
+    - id: 11
+      name: timeline
+      label: Preferred Timeline
+      hint: When you need the website live.
+      type: select_one
+      options:
+      - ASAP
+      - Within 1 month
+      - Within 2-3 months
+      - Flexible
+      required: false
+    - id: 12
+      name: website_features
+      label: Features Needed
+      hint: Select the features you want on the website.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Online payments
+      - Booking or scheduling
+      - Contact form
+      - Social media links
+      - Search engine optimization
+      - Newsletter signup
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Details
+      hint: Anything else you want us to know about the project.
+      type: text
+      options: []
       required: false

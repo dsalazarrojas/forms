@@ -1,31 +1,44 @@
-# event_feedback_form_that_night_follows_day - Help Guide
+# Next-Day Event Feedback And Rating Form - Help Guide
+
 ## Purpose
-The "event_feedback_form_that_night_follows_day" form is a tool to gather feedback from participants after an event has taken place. This feedback is crucial in helping us understand what went well and what didn't during the event, and will inform our planning and organization for future events.
+Event organizers send this form the morning after an evening event, while impressions are still fresh. Participants rate the overall experience plus two specific dimensions — organization and communication, and venue and facilities — on a shared 1–5 scale. Open-text fields capture what worked, what to change, and a description of the evening in the participant's own words. Organizers use the results to decide what to repeat for the next edition and to follow up directly with participants who offer contact details.
 
 ## How To Complete This Form
-
-1.  Make sure you're filling the form for the correct event and date.
-2.  Fill in the event name, which is the title of the event that took place the night before.
-3.  Write a brief description of your experience with the event. This can be positive or negative feedback.
-4.  Rate the event on a scale of 1-5, where 1 is "Very Bad" and 5 is "Excellent".
-5.  Provide more specific feedback about why you rated the event as you did.
-6.  Enter your name for the form submission. This is your identifier for the form.
-7.  Enter a working email address for contact purposes.
-8.  Finally, rate your experience with the participant scale of 1-5, and provide more specific feedback with the comments section.
-
+It takes about three minutes. The two required fields are the event name and your ratings; everything else is optional, including your name if you prefer to answer anonymously. Answer while last night is still fresh — next-day feedback is far more accurate than recollections gathered weeks later.
 
 ## Field-by-Field Explanation
 
-*   **What was your experience** (that_night_follows_day_event, Text, Required: False): This field is where you should write a brief description of your experience with the event. Be as specific as possible with what you liked or disliked about the event.
-*   **Event** (Event, Text, Required: True): Here, enter the title of the event that took place the night before.
-*   **Participant Name** (participant_name, Text, Required: False): This is where you enter your name for the form submission. This will help us understand who is providing the feedback.
-*   **Rating Scale 1-5** (rating_scale, Number, Required: True): Rate your experience with the event on a scale of 1-5, where 1 is "Very Bad" and 5 is "Excellent".
-*   **Rating Scale Point 1** (rating_scale_point_1, Number, Required: False): This field is not used in the current form design.
-*   **Rating Scale Point 2** (rating_scale_point_2, Number, Required: False): This field is not used in the current form design.
-*   **Comments** (comments, Text, Required: False): Enter more specific feedback about your experience with the event, if you have more to add.
-*   **Email** (Email, Email, Required: False): Enter a working email address for contact purposes.
-*   **Phone** (Phone, Text, Required: False): This field is not used in the current form design.
-*   **Date** (Event Date, Date, Required: False): Enter the date of the event that took place the night before.
-*   **Time** (Event Time, Time, Required: False): Enter the time of the event that took place the night before.
-*   **Participant Rating** (Participant Rating, Number, Required: True): This is where you rate your experience as a participant. Use the 1-5 scale.
-*   **Participant Comment** (Participant Comment, Text, Required: False): Enter more specific feedback about your experience as a participant.
+* **Describe Your Experience Last Night**
+	+ (`that_night_follows_day_event`, text, optional): In a few sentences, tell us how the event went for you — the moments that stood out, good or bad.
+* **Which Event Did You Attend?** *(required)*
+	+ (`event`, text, required): Enter the event name exactly as it appeared on your ticket or invitation.
+* **Your Name**
+	+ (`participant_name`, text, optional): Leave blank if you prefer to give feedback anonymously.
+* **Overall Event Rating (1-5)** *(required)*
+	+ (`rating_scale`, number, required): Rate the whole event where 1 means very poor and 5 means excellent.
+* **Organization And Communication Rating (1-5)**
+	+ (`rating_scale_point_1`, number, optional): Rate scheduling, sign-in, announcements, and pre-event information.
+* **Venue And Facilities Rating (1-5)**
+	+ (`rating_scale_point_2`, number, optional): Rate the space, seating, sound, temperature, and restrooms.
+* **What Worked Well**
+	+ (`comments`, text, optional): Tell us which parts we should keep exactly as they were.
+* **Email For Follow-Up**
+	+ (`email`, email, optional): Only provide this if you are happy for organizers to reply to your feedback.
+* **Phone (Feedback Prize Draw Only)**
+	+ (`phone`, text, optional): Provide a number only if you want to enter the monthly feedback prize draw; otherwise leave blank.
+* **Event Date**
+	+ (`event_date`, date, optional): Enter the date the event took place, usually yesterday's date.
+* **Session Start Time You Attended**
+	+ (`event_time`, time, optional): If there were multiple sessions, enter the start time of yours.
+* **Likelihood Of Attending Again (1-5)** *(required)*
+	+ (`participant_rating`, number, required): Where 1 means definitely not and 5 means you are already planning to come back.
+* **Suggestions For The Next Event**
+	+ (`participant_comment`, text, optional): Share concrete changes you would like to see, such as timing, content, or format.
+
+## Tips
+- Be specific: "the sign-in queue at 7pm" helps; "it was disorganized" does not.
+- Use the sub-ratings honestly — they tell organizers where to spend their budget next time.
+- If you want a reply, include your email; anonymous feedback is still counted in all averages.
+
+## Before Publishing
+Send this within 24 hours of the event end — response rates drop sharply after that window. Decide and state your anonymity stance before sharing: names, emails, and phone numbers are optional here by design, so keep them out of any published quotes unless you get separate permission. If you advertise the feedback prize draw, check local promotion or sweepstakes rules first and publish how winners are chosen. Finally, this survey collects opinions, not formal complaints: tell participants explicitly how to raise safety incidents, accessibility failures, or refund requests through your official channels instead of this form.

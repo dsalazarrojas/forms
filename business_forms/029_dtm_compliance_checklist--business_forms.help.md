@@ -1,66 +1,31 @@
-# dtm_compliance_checklist - Help Guide
+# DTM Compliance Checklist - Help Guide
 
 ## Purpose
-The dtm_compliance_checklist form is designed to help users monitor and maintain compliance with various sections and regulations within your business or organization.
+
+This checklist helps an organization track whether its documentation, regulatory coverage, risk controls, training, and external-audit follow-up meet the requirements associated with a DTM (Data and Technology Management) program. It is used by compliance reviewers, managers, or internal auditors to record the status of each control area, note corrective actions, and confirm that remaining gaps are being addressed between formal audits.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Read the sections carefully and answer all the questions truthfully.
-2. Fill in the sections that apply to your business or organization, and answer all relevant questions.
-3. Ensure all sections and questions have been addressed before submitting the form.
+1. Enter the organization name, your name as reviewer, and the review date.
+2. For each compliance item, select whether it is Compliant, Non-Compliant, Not Applicable, or Needs Follow-Up.
+3. Describe any non-compliant items and planned corrective actions, then type your name to confirm the checklist was completed accurately.
 
 ## Field-by-Field Explanation
-- **Introduction (1)**: A brief overview of your business or organization, including its purpose and scope.
-  - This section is used to provide context for the rest of the form.
-  - Please write a brief introduction to your business or organization.
 
-  - **Section One (2)**: Compliance procedures and policies.
-    - This section is used to document your business or organization's compliance procedures and policies.
-    - Answer all questions truthfully, and ensure you have the necessary records and evidence to support your answers.
+- **Organization Name** (`Organization Name`, text, required): Enter the organization or business unit being assessed.
+- **Reviewer Name** (`Reviewer Name`, text, required): Enter the person completing this checklist.
+- **Review Date** (`Review Date`, date, required): Select the date of this review.
+- **Required Documentation Is Complete and Accessible** (`Required Documentation Is Complete and Accessible`, select_one, optional): Select the status for documentation completeness.
+- **Applicable Regulatory Requirements Have Been Identified** (`Applicable Regulatory Requirements Have Been Identified`, select_one, optional): Select whether all relevant regulations and deadlines have been mapped.
+- **Risk Assessment Is Current and Mitigations Are in Place** (`Risk Assessment Is Current and Mitigations Are in Place`, select_one, optional): Select the status for risk coverage.
+- **Compliance Monitoring and Reporting Are Performed on Schedule** (`Compliance Monitoring and Reporting Are Performed on Schedule`, select_one, optional): Select the status for monitoring activities.
+- **Corrective Actions Are Tracked to Completion** (`Corrective Actions Are Tracked to Completion`, select_one, optional): Select whether prior findings have tracked follow-through.
+- **Required Compliance Training Has Been Completed** (`Required Compliance Training Has Been Completed`, select_one, optional): Select the status for training completion.
+- **Findings from External Audits Have Been Addressed** (`Findings from External Audits Have Been Addressed`, select_one, optional): Select whether external findings have been closed.
+- **Required Certifications and Accreditations Are Current** (`Required Certifications and Accreditations Are Current`, select_one, optional): Select the status for certifications.
+- **Corrective Action Details** (`Corrective Action Details`, text, optional): Describe non-compliant items, owners, and target dates for fixes.
+- **Reviewer Confirmation** (`Reviewer Confirmation`, text, required): Type your full name to confirm accuracy.
 
-  - **Section Two (3)**: Regulatory requirements and deadlines.
-    - This section is used to track regulatory requirements and deadlines for your business or organization.
-    - Check all boxes for any regulations that apply to your business or organization, and note any upcoming deadlines.
+## Before Publishing
 
-  - **Section Three (4)**: Risk assessment and mitigation.
-    - This section is used to document any risks identified in your business or organization, and outline mitigation strategies.
-    - Answer all questions truthfully, and ensure you have the necessary controls in place to mitigate risks.
-
-  - **Section Four (5)**: Compliance monitoring and reporting.
-    - This section is used to track compliance monitoring and reporting activities for your business or organization.
-    - Check all boxes for any monitoring and reporting activities that apply to your business or organization.
-
-  - **Section Five (6)**: Corrective actions and follow-up.
-    - This section is used to document any corrective actions taken in response to non-compliance issues.
-    - Answer all questions truthfully, and provide evidence of corrective actions taken.
-
-  - **Section Six (7)**: Training and awareness.
-    - This section is used to track compliance training and awareness activities for your business or organization.
-    - Check all boxes for any training and awareness activities that apply to your business or organization.
-
-  - **Section Seven (8)**: Continuous improvement and review.
-    - This section is used to document ongoing improvements and reviews of your business or organization's compliance processes.
-    - Answer all questions truthfully, and provide evidence of continuous improvement.
-
-  - **Section Eight (9)**: External audit and review.
-    - This section is used to report on external audits and reviews of your business or organization's compliance.
-    - Check all boxes for any external audits and reviews that apply to your business or organization.
-
-  - **Section Nine (10)**: Certification and accreditation.
-    - This section is used to document any certifications or accreditations held by your business or organization.
-    - Answer all questions truthfully, and provide evidence of certifications or accreditations.
-
-  - **Section Ten (11)**: Other compliance activities.
-    - This section is used to track any additional compliance activities not covered in previous sections.
-    - Answer all questions truthfully, and provide evidence of any additional compliance activities.
-
-  - **Section Eleven (12)**: Final declaration.
-    - This section is used to confirm that you have completed this form truthfully and accurately.
-    - Answer all questions truthfully, and sign and date this section to confirm your declaration.
-
-## Tips
-- Ensure you have all necessary permissions and access before starting this form.
-- Answer all questions truthfully and accurately.
-- Keep evidence of all compliance activities and actions.
-- Review and update this form regularly to ensure continued compliance.
+This checklist is an internal tracking tool; completing it does not certify regulatory compliance, confer accreditation, or satisfy any specific DTM framework on its own. Define what "DTM" means for your organization and map each item to the actual regulation, standard, or internal policy it represents — remove or rename any item that does not apply. Reviewers should support each status with evidence (documents, training records, audit reports) and escalate non-compliant items through your corrective-action process. Have a qualified compliance lead review completed checklists before they are used for reporting or shared externally.

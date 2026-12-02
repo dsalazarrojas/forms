@@ -4,86 +4,72 @@ inputSchema:
     title: Panel Discussion Speaker Registration
     pages:
     - id: 1
-      name: name
-      label: Speaker's Name
-      hint: null
+      name: speaker_name
+      label: Speaker's Full Name
+      hint: Enter your name as you want it printed in the event program.
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: Speaker's Email
-      hint: null
+      label: Email
+      hint: Event organizers use this to send you confirmation and panel details.
       type: email
       options: []
       required: true
     - id: 3
-      name: topic
-      label: Topic
-      hint: null
+      name: phone
+      label: Phone
+      hint: Optional. A number where we can reach you on the day of the event.
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: panel
-      label: Panel
-      hint: null
+      name: panel_name
+      label: Panel Title
+      hint: Enter the name of the panel you will be joining.
       type: text
       options: []
       required: true
     - id: 5
-      name: bio
-      label: Speaker Bio
-      hint: null
+      name: topic
+      label: Proposed Topic
+      hint: Describe the specific angle or topic you plan to discuss on the panel.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: files
-      label: Files
-      hint: null
+      name: bio
+      label: Speaker Bio
+      hint: Optional. A short bio of two to three sentences for the event program.
       type: text
       options: []
       required: false
     - id: 7
-      name: bio
-      label: Speaker's Bio
-      hint: null
-      type: note
+      name: photo_link
+      label: Headshot Link
+      hint: Optional. Paste a link to a headshot we can use in promotional materials.
+      type: text
       options: []
       required: false
     - id: 8
-      name: phone
-      label: Speaker's Phone
-      hint: null
+      name: materials_link
+      label: Materials Link
+      hint: Optional. Paste a link to your slides, handouts, or press kit.
       type: text
       options: []
       required: false
     - id: 9
-      name: bio_url
-      label: Bio URL
-      hint: null
+      name: tech_needs
+      label: Technical Needs
+      hint: Optional. Let us know about any equipment or support you need for your session.
       type: text
       options: []
       required: false
     - id: 10
-      name: speaker_image
-      label: Speaker Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: speaker_audio
-      label: Speaker Audio
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: files
-      label: Other Files
-      hint: null
+      name: notes
+      label: Questions or Comments
+      hint: Optional. Anything else the organizers should know.
       type: text
       options: []
       required: false

@@ -1,27 +1,33 @@
-# self_assessment_tool_form - Help Guide
+# Student Study Habits Self-Assessment - Help Guide
+
 ## Purpose
-The Self-Assessment Tool Form is designed to help users assess their skills, knowledge, or experiences related to various aspects of their work or daily life. This form is intended to be a personal and confidential assessment tool to help you evaluate your strengths and weaknesses in different areas.
+
+This self-assessment helps students reflect honestly on how they study, what gets in their way, and what support would actually help. It is filled out by the student themselves and reviewed by their teacher or academic advisor as a conversation starter, not as a grade. It collects study frequency and settings, time management, note-taking habits, perceived challenges, confidence in the course, and one concrete goal for the term.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Start by carefully reading each section, which is labeled "Section X" (where X is the section number).
-2. Answer the questions in each section honestly and as accurately as possible.
-3. Make sure to complete all the required sections (marked as "required: true") before proceeding.
-4. Double-check your answers before submitting the form.
+
+1. Answer each question about a typical week, not your best week. Honest answers get useful support.
+2. Questions marked required must be answered before you can submit; everything else is optional.
+3. Write one specific, measurable goal in the goal field. "Study more" is hard to act on; "review notes for 20 minutes after each class" is not.
+4. Use the final comment field for anything affecting your learning that the questions did not cover.
 
 ## Field-by-Field Explanation
 
-* **Section 1 (self_assessment_form_1)**: This is the first section of the form where you will begin your assessment.
-	+ Type: text
-	+ Required: true
-* **Section 2 (self_assessment_form_2)**: This section is similar to Section 1.
-	+ Type: text
-	+ Required: true
-* ...
-* **Section 23 (self_assessment_form_23)**: This is the last section of the form where you will conclude your assessment.
-	+ Type: text
-	+ Required: true
+* **Full Name** (text, optional): Leave blank to submit anonymously. If your teacher already knows who submitted what, naming yourself makes follow-up easier.
+* **Course or Class** (text, required): Tells the reviewer which class this reflection applies to.
+* **Grade Level** (select one, required): Puts your answers in context for the reviewer.
+* **How Often Do You Study Outside Class?** (select one, required): A realistic picture of your current routine.
+* **Where and How You Study Best** (select all that apply): Helps identify the conditions where you focus, which you can then deliberately repeat.
+* **Time Management** (select one, required): A quick self-rating of planning and deadlines.
+* **Note-Taking Method** (select one): Shows which technique you actually use in class.
+* **Biggest Study Challenges** (select all that apply, required): The obstacles worth discussing with your teacher.
+* **Strongest Learning Skill** (select one): What you already lean on when material gets hard.
+* **Asking for Help** (select one, required): Reveals whether problems reach your teacher early or late.
+* **Confidence in This Course** (select one, required): Your own read on how the course is going.
+* **One Goal for This Term** (text, required): The single improvement you commit to working on.
+* **Support You Would Find Helpful** (select all that apply): Directly shapes what tutoring, workshops, or check-ins get offered.
+* **Anything Else You Want Your Teacher to Know** (text, optional): Space for context the structured questions missed.
 
-(Note: There are 23 sections in this form. Each section is identical in structure, but with different labels. The above bullets are only examples for Section 1 and 2, and you should replace Section 2 with Section 23 for the last section.)
+## Before Publishing
 
-Please keep in mind that this form is designed to be a personal and confidential assessment tool. Your answers will be kept private and are for your own use only.
+Decide and state clearly whether responses are anonymous, and honor whatever you promise. Tell students up front who can see their answers and how long submissions are kept. This form is a reflection exercise, not a diagnostic instrument or a grading input, so say so in the form introduction to keep answers honest. Review the option lists against your students' actual age group and adjust wording before launch. If you route "Struggling" or test-anxiety answers to counseling staff, confirm that handoff process exists before you publish, and set a closing date if you want responses within a specific window of the term.

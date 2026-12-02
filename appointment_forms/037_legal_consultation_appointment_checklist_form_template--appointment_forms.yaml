@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: legal_consultation_appointment_checklist_form_template
+    title: Legal Consultation Appointment Checklist
     pages:
     - id: 1
-      name: legal_consultation_appointment_checklist_form_template_page_1
-      label: first_page
-      hint: null
+      name: additional_context
+      label: Additional Context
+      hint: Add any extra background or special instructions you want on record for this consultation.
       type: text
       options: []
       required: false
     - id: 2
       name: appointment_details
-      label: appointment_details
-      hint: null
+      label: Record Appointment Detail
+      hint: Choose which appointment detail this entry refers to so it files under the right heading.
       type: select_one
       options:
       - Client Name
@@ -24,15 +24,15 @@ inputSchema:
       required: false
     - id: 3
       name: discussion_topics
-      label: discussion_topics
-      hint: What topics would you like to discuss during our meeting?
+      label: Discussion Topics
+      hint: List the questions and topics your client wants to cover during the consultation.
       type: text
       options: []
       required: true
     - id: 4
       name: action_items
-      label: action_items
-      hint: null
+      label: Action Items
+      hint: Select any follow-up action assigned after this consultation. Choose all that apply.
       type: select_multiple
       options:
       - Follow up
@@ -42,15 +42,15 @@ inputSchema:
       required: false
     - id: 5
       name: next_steps
-      label: next_steps
-      hint: What are the next steps after our meeting?
+      label: Next Steps
+      hint: Describe the next steps for this matter after the meeting, such as drafting documents or scheduling another session.
       type: text
       options: []
       required: false
     - id: 6
       name: reminders
-      label: reminders
-      hint: null
+      label: Reminder Recipient
+      hint: "Choose who should receive a reminder about this appointment: the client, the attorneys, or both."
       type: select_one
       options:
       - Remind Client
@@ -59,8 +59,8 @@ inputSchema:
       required: false
     - id: 7
       name: follow_up_reminders
-      label: follow_up_reminders
-      hint: null
+      label: Reminder Methods
+      hint: Select how follow-up reminders should be sent. Choose all that apply.
       type: select_multiple
       options:
       - Email
@@ -69,22 +69,22 @@ inputSchema:
       required: false
     - id: 8
       name: communication_method
-      label: communication_method
-      hint: How would you like to communicate with clients?
+      label: Preferred Communication Method
+      hint: How should the firm reach this client, such as email, phone, or secure portal?
       type: text
       options: []
       required: true
     - id: 9
       name: contact_info
-      label: contact_info
-      hint: null
+      label: Client Contact Information
+      hint: Enter the client's phone number, email address, and mailing address for follow-up on this matter.
       type: text
       options: []
       required: true
     - id: 10
       name: meeting_outcome
-      label: meeting_outcome
-      hint: null
+      label: Meeting Outcome
+      hint: Record the overall outcome of the consultation.
       type: select_one
       options:
       - Positive
@@ -93,50 +93,50 @@ inputSchema:
       required: false
     - id: 11
       name: next_steps_follow_up
-      label: next_steps_follow_up
-      hint: null
+      label: Follow-Up Action Steps
+      hint: Enter the specific steps to complete during the follow-up on this matter.
       type: text
       options: []
       required: false
     - id: 12
       name: follow_up_frequency
-      label: follow_up_frequency
-      hint: null
+      label: Follow-Up Frequency
+      hint: How often should this client be contacted during follow-up (for example, weekly or monthly)?
       type: text
       options: []
       required: false
     - id: 13
       name: follow_up_method
-      label: follow_up_method
-      hint: null
+      label: Follow-Up Method
+      hint: How will the follow-up be carried out — phone call, email, letter, or in person?
       type: text
       options: []
       required: false
     - id: 14
       name: follow_up_timeframe
-      label: follow_up_timeframe
-      hint: null
+      label: Follow-Up Timeframe
+      hint: By when should the follow-up happen (for example, within one week or before month-end)?
       type: text
       options: []
       required: false
     - id: 15
       name: follow_up_notes
-      label: follow_up_notes
-      hint: null
+      label: Follow-Up Notes
+      hint: Add notes about the client's follow-up needs and any decisions made.
       type: text
       options: []
       required: false
     - id: 16
       name: follow_up_comments
-      label: follow_up_comments
-      hint: null
+      label: Follow-Up Comments
+      hint: Add any additional comments about this follow-up.
       type: text
       options: []
       required: false
     - id: 17
       name: follow_up_status
-      label: follow_up_status
-      hint: null
+      label: Follow-Up Status
+      hint: Is this follow-up still active or has it been completed?
       type: select_one
       options:
       - Active
@@ -144,57 +144,57 @@ inputSchema:
       required: false
     - id: 18
       name: follow_up_last_contact
-      label: follow_up_last_contact
-      hint: null
+      label: Last Contact Summary
+      hint: Briefly describe the most recent contact with the client and what was discussed.
       type: text
       options: []
       required: false
     - id: 19
       name: follow_up_last_contact_method
-      label: follow_up_last_contact_method
-      hint: null
+      label: Last Contact Method
+      hint: How was the last contact made — phone, email, or in person?
       type: text
       options: []
       required: false
     - id: 20
       name: follow_up_last_contact_date
-      label: follow_up_last_contact_date
-      hint: null
-      type: text
+      label: Last Contact Date
+      hint: Enter the date of the last contact with the client.
+      type: date
       options: []
       required: false
     - id: 21
       name: follow_up_last_contact_time
-      label: follow_up_last_contact_time
-      hint: null
-      type: text
+      label: Last Contact Time
+      hint: Enter the time of the last contact with the client.
+      type: time
       options: []
       required: false
     - id: 22
       name: follow_up_next_scheduled
-      label: follow_up_next_scheduled
-      hint: null
-      type: text
+      label: Next Scheduled Follow-Up
+      hint: Enter the date of the next scheduled follow-up.
+      type: date
       options: []
       required: false
     - id: 23
       name: follow_up_last_followed_up
-      label: follow_up_last_followed_up
-      hint: null
-      type: text
+      label: Last Follow-Up Date
+      hint: Enter the date the client was last followed up with.
+      type: date
       options: []
       required: false
     - id: 24
-      name: follow_up_notes
-      label: follow_up_notes
-      hint: null
+      name: closing_notes
+      label: Closing Notes
+      hint: Add any notes needed to close out this follow-up once the matter is complete.
       type: text
       options: []
       required: false
     - id: 25
-      name: follow_up_comments
-      label: follow_up_comments
-      hint: null
+      name: closing_comments
+      label: Closing Comments
+      hint: Add final comments for the case file about this consultation and follow-up.
       type: text
       options: []
       required: false

@@ -12,75 +12,81 @@
 inputSchema:
   type: object
   properties:
-    title: maltese-english-reservation-booking
+    title: Hotel Reservation for Maltese-English Cultural Event
     pages:
     - id: 1
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
+      name: guest_name
+      label: Guest Full Name
+      hint: Enter the name the reservation should be held under
+      type: text
       options: []
       required: true
     - id: 2
-      name: guest_name
-      label: Guest Name
-      hint: null
-      type: text
+      name: guest_email
+      label: Email Address
+      hint: Enter the email where we should send the reservation confirmation
+      type: email
       options: []
       required: true
     - id: 3
-      name: hotel_name
-      label: Hotel Name
-      hint: null
+      name: guest_phone
+      label: Phone Number
+      hint: Enter a phone number the hotel can use for arrival updates
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: party_size
-      label: Party Size
-      hint: null
-      type: select_multiple
-      options:
-      - party-size-1
-      - party-size-2
-      - party-size-3
-      - party-size-4
-      required: true
-    - id: 5
-      name: room_type
-      label: Room Type
-      hint: null
-      type: select_one
-      options:
-      - room-type-1
-      - room-type-2
-      - room-type-3
-      required: true
-    - id: 6
       name: reservation_date
-      label: Reservation Date
-      hint: null
+      label: Check-In Date
+      hint: Select the date you plan to arrive
       type: date
       options: []
       required: true
-    - id: 7
-      name: reservation_time
-      label: Reservation Time
-      hint: null
-      type: time
+    - id: 5
+      name: checkout_date
+      label: Check-Out Date
+      hint: Select the date you plan to depart
+      type: date
       options: []
+      required: true
+    - id: 6
+      name: party_size
+      label: Number of Guests
+      hint: Choose how many guests will be staying
+      type: select_one
+      options:
+      - 1 Guest
+      - 2 Guests
+      - 3 Guests
+      - 4 Guests
+      - 5 or More Guests
+      required: true
+    - id: 7
+      name: room_type
+      label: Preferred Room Type
+      hint: Select the room type you prefer
+      type: select_one
+      options:
+      - Standard Room
+      - Deluxe Room
+      - Superior Room
+      - Suite
       required: true
     - id: 8
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
-      options: []
-      required: true
+      name: event_attendance
+      label: Event You Are Attending
+      hint: Tell us which part of the Maltese-English program you are here for
+      type: select_one
+      options:
+      - Language Course
+      - Cultural Tour
+      - Combined Course and Tour
+      - Other Event
+      required: false
     - id: 9
-      name: message
-      label: Message
-      hint: null
-      type: note
+      name: special_requests
+      label: Special Requests
+      hint: Share any dietary, accessibility, or arrival needs we should pass to the hotel
+      type: text
       options: []
       required: false

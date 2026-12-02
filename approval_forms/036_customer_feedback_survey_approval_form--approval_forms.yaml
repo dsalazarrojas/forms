@@ -1,61 +1,106 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: customer_feedback_survey_approval_form
+    title: Customer Feedback Survey Approval Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
+      name: customer_full_name
+      label: Customer Full Name
+      hint: Enter your full name as the person providing feedback.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_name
-      label: Customer Name
-      hint: null
-      type: text
+      name: customer_email
+      label: Email Address
+      hint: Confirmation will be sent here. Double-check spelling.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: feedback_survey
-      label: Feedback Survey
-      hint: null
-      type: text
+      name: feedback_date
+      label: Date of Experience
+      hint: When did the experience you are giving feedback on occur?
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: approval
-      label: Approval
-      hint: null
+      name: feedback_category
+      label: Feedback Category
+      hint: Choose the area your feedback is about.
       type: select_one
       options:
-      - Approved
-      - Rejected
-      - Pending
-      required: false
+      - Product Quality
+      - Service Experience
+      - Support Interaction
+      - Website or App
+      - Other
+      required: true
+    - id: 5
+      name: overall_rating
+      label: Overall Satisfaction
+      hint: Select your overall rating for this experience.
+      type: select_one
+      options:
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
     - id: 6
-      name: comments_approval
-      label: Comments Approval
-      hint: null
+      name: detailed_feedback
+      label: Detailed Feedback
+      hint: Describe what went well or what could be improved. Be as specific as helpful.
       type: text
+      options: []
+      required: true
+    - id: 7
+      name: follow_up_permission
+      label: May We Follow Up
+      hint: Can we contact you to discuss your feedback?
+      type: select_one
+      options:
+      - Yes, contact me by email
+      - Yes, contact me by phone
+      - No, do not contact me
+      required: true
+    - id: 8
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Provide if you chose phone follow-up.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: approval_decision
+      label: Approval Decision - For Staff Use
+      hint: 'Staff only: Select the disposition for this feedback.'
+      type: select_one
+      options:
+      - Approved - Ready to Share or Act On
+      - Approved with Edits
+      - Pending - Needs More Information
+      - Not Approved - Out of Scope
+      required: false
+    - id: 10
+      name: reviewer_name
+      label: Reviewer Name - For Staff Use
+      hint: 'Staff only: Enter the name of the person reviewing this submission.'
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: reviewer_comments
+      label: Reviewer Comments - For Staff Use
+      hint: 'Staff only: Internal notes on actions taken or reasons for decision.'
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: review_date
+      label: Review Date - For Staff Use
+      hint: 'Staff only: Enter the date the decision was made.'
+      type: date
       options: []
       required: false

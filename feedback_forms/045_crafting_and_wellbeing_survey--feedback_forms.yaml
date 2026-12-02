@@ -1,44 +1,55 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: crafting_and_wellbeing_survey
+    title: Crafting and Wellbeing Survey
     pages:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: This survey asks about your crafting habits and how they relate to your wellbeing. There are no right or wrong answers.
       type: note
       options: []
       required: false
     - id: 2
       name: crafting_frequency
-      label: How many hours do you spend on crafting activities per week?
-      hint: null
+      label: How Many Hours Do You Craft Per Week?
+      hint: Estimate the number of hours you spend on crafting activities in a typical week.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: wellbeing_impact
-      label: What positive impact do you feel crafting has on your wellbeing?
-      hint: null
+      label: Positive Effects of Crafting on Your Wellbeing
+      hint: Select all the positive effects you feel crafting has on your wellbeing.
       type: select_multiple
       options:
-      - Reduced stress
-      - Increased self-esteem
-      - Better mood
-      - More sleep
-      required: false
+      - Reduced Stress
+      - Increased Self-Esteem
+      - Better Mood
+      - More Sleep
+      required: true
     - id: 4
       name: wellbeing_impact_other
-      label: Other wellbeing benefits of crafting
-      hint: null
+      label: Other Wellbeing Benefits
+      hint: Describe any other wellbeing benefits of crafting not listed above.
       type: text
       options: []
       required: false
     - id: 5
       name: craft_type
-      label: What type of crafting activities do you enjoy?
-      hint: null
+      label: Crafting Activities You Enjoy
+      hint: Choose the crafting activity you enjoy most, or select Other.
       type: select_one
       options:
       - Drawing
@@ -46,13 +57,13 @@ inputSchema:
       - Woodworking
       - Sewing
       - Painting
-      - Crafting with others
+      - Crafting With Others
       - Other
-      required: false
+      required: true
     - id: 6
       name: community_involvement
-      label: Have you been involved in a crafting community or group?
-      hint: null
+      label: Involved in a Crafting Community or Group?
+      hint: Select whether you have taken part in a crafting community or group.
       type: select_one
       options:
       - 'Yes'
@@ -61,51 +72,58 @@ inputSchema:
       required: false
     - id: 7
       name: craft_location
-      label: Where do you usually do your crafting?
-      hint: null
+      label: Where Do You Usually Craft?
+      hint: Choose the place where you usually do your crafting.
       type: select_one
       options:
       - Home
-      - Community center
+      - Community Center
       - Workshop
       - Other
       required: false
     - id: 8
-      name: craft_frequency_other
-      label: Other places where you do your crafting
-      hint: null
+      name: craft_location_other
+      label: Other Crafting Locations
+      hint: Describe any other places where you usually craft.
       type: text
       options: []
       required: false
     - id: 9
       name: wellbeing_impact_other_why
-      label: Why do you think crafting affects your wellbeing?
-      hint: null
+      label: Why Crafting Affects Your Wellbeing
+      hint: If you have thoughts on why crafting affects your wellbeing, share them here.
       type: text
       options: []
       required: false
     - id: 10
       name: craft_help_other
-      label: What other ways has crafting helped you?
-      hint: null
+      label: Other Ways Crafting Has Helped You
+      hint: Describe any other ways crafting has helped you beyond the benefits above.
       type: text
       options: []
       required: false
     - id: 11
       name: wellbeing_support
-      label: Who supports or encourages you in your crafting activities?
-      hint: null
+      label: Who Supports or Encourages Your Crafting?
+      hint: Select the people who support or encourage you in your crafting activities.
       type: select_multiple
       options:
       - Partner
       - Friend
-      - Family member
+      - Family Member
       - Other
       required: false
     - id: 12
       name: wellbeing_support_other
-      label: Other people who support your crafting activities
-      hint: null
+      label: Other People Who Support Your Crafting
+      hint: Describe anyone else who supports your crafting who is not listed above.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any final thoughts about crafting and your wellbeing.
       type: text
       options: []
       required: false

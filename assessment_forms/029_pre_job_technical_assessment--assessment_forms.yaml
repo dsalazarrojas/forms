@@ -1,199 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: pre_job_technical_assessment
+    title: Pre-Job Technical Assessment Form
     pages:
     - id: 1
-      name: main_page
-      label: pre_job_technical_assessment
-      hint: null
+      name: candidate_name
+      label: Full Name
+      hint: Enter your full name as it appears on your resume
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: candidate_info
-      label: candidate_info
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter your email for assessment results and next steps
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: name
-      label: name
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached
       type: text
       options: []
       required: false
     - id: 4
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: phone
-      label: phone
-      hint: null
+      name: position_applied
+      label: Position Applied For
+      hint: Enter the job title you are being assessed for
       type: text
       options: []
-      required: false
-    - id: 6
-      name: experience
-      label: experience
-      hint: null
+      required: true
+    - id: 5
+      name: years_experience
+      label: Years of Relevant Experience
+      hint: Enter total years of experience in this field
       type: number
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 6
       name: technical_skills
-      label: technical_skills
-      hint: null
-      type: select_one
+      label: Primary Technical Skills
+      hint: Select all technical areas you want to be assessed in
+      type: select_multiple
       options:
-      - programming
-      - data science
-      - software development
-      - other
-      required: false
-    - id: 8
-      name: technical_skills_other
-      label: technical_skills_other
-      hint: null
+      - Programming
+      - Data Science
+      - Software Development
+      - Network Engineering
+      - Quality Assurance
+      - Other
+      required: true
+    - id: 7
+      name: other_skills
+      label: Other Skills (if not listed above)
+      hint: List any additional skills not covered above
       type: text
       options: []
       required: false
-    - id: 9
-      name: available_for_shift
-      label: available_for_shift
-      hint: null
+    - id: 8
+      name: assessment_date
+      label: Preferred Assessment Date
+      hint: Select the date you are available for the assessment
       type: date
+      options: []
+      required: true
+    - id: 9
+      name: assessment_time
+      label: Preferred Assessment Time
+      hint: Select your preferred start time
+      type: time
       options: []
       required: false
     - id: 10
-      name: available_from_shift
-      label: available_from_shift
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: shift_availability
+      label: Shift Availability
+      hint: Select all shifts you are available to work
+      type: select_multiple
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - Night
+      - Flexible
+      required: true
     - id: 11
-      name: available_to_shift
-      label: available_to_shift
-      hint: null
-      type: time
+      name: available_from
+      label: Available to Start From
+      hint: When could you start if successful?
+      type: date
       options: []
       required: false
     - id: 12
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: note2
-      label: note2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: available_for_shift_other
-      label: available_for_shift_other
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: available_from_shift_other
-      label: available_from_shift_other
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: available_to_shift_other
-      label: available_to_shift_other
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: available_for_shift_3
-      label: available_for_shift_3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: available_from_shift_3
-      label: available_from_shift_3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: available_to_shift_3
-      label: available_to_shift_3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: shift_1
-      label: shift_1
-      hint: null
-      type: select_one
-      options:
-      - morning
-      - afternoon
-      - evening
-      required: false
-    - id: 21
-      name: shift_2
-      label: shift_2
-      hint: null
-      type: select_one
-      options:
-      - morning
-      - afternoon
-      - evening
-      required: false
-    - id: 22
-      name: available_shift_1
-      label: available_shift_1
-      hint: null
-      type: select_multiple
-      options:
-      - morning
-      - afternoon
-      - evening
-      required: false
-    - id: 23
-      name: available_shift_2
-      label: available_shift_2
-      hint: null
-      type: select_multiple
-      options:
-      - morning
-      - afternoon
-      - evening
-      required: false
-    - id: 24
-      name: available_shift_3
-      label: available_shift_3
-      hint: null
-      type: select_multiple
-      options:
-      - morning
-      - afternoon
-      - evening
-      required: false
-    - id: 25
-      name: submitted_at
-      label: submitted_at
-      hint: null
-      type: date
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any relevant details about your availability or background
+      type: text
       options: []
       required: false

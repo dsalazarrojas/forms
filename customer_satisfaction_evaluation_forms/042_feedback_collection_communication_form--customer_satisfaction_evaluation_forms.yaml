@@ -1,89 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: feedback_collection_communication_form
+    title: Customer Feedback and Response Request
     pages:
     - id: 1
       name: company_name
       label: Company Name
-      hint: null
+      hint: Optional. Your employer or the business account this feedback relates to, if one applies.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
       name: participant_name
-      label: participant_name
-      hint: null
+      label: Your Name
+      hint: Enter the name of the person sending this feedback.
       type: text
       options: []
       required: true
     - id: 3
       name: feedback
-      label: feedback
-      hint: null
-      type: note
+      label: Your Feedback
+      hint: Write your comments, suggestions, or complaint here with as much detail as you can.
+      type: text
       options: []
       required: true
     - id: 4
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where our response will be sent.
       type: email
       options: []
       required: true
     - id: 5
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Include this if you would like a call instead of, or in addition to, email.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
       name: date_of_visit
-      label: date_of_visit
-      hint: null
+      label: Date of Visit
+      hint: Optional. When you visited or interacted with us, if your feedback is about a specific occasion.
       type: date
       options: []
-      required: true
+      required: false
     - id: 7
       name: time_of_visit
-      label: time_of_visit
-      hint: null
+      label: Time of Visit
+      hint: Optional. Roughly what time that interaction happened.
       type: time
       options: []
-      required: true
+      required: false
     - id: 8
       name: communication_form
-      label: communication_method
-      hint: null
+      label: Preferred Response Method
+      hint: Choose how you would like us to reply to your feedback.
       type: select_one
       options:
-      - phone
-      - email
-      - in person
+      - Phone
+      - Email
+      - In person
       required: true
     - id: 9
       name: feedback_collection_channel
-      label: feedback_collection_channel
-      hint: null
+      label: Feedback Category
+      hint: Pick the topic that best fits so your feedback reaches the right team.
       type: select_one
       options:
-      - web
-      - mailchimp
-      - phone
-      - other
+      - Product or service quality
+      - Staff experience
+      - Billing or payments
+      - Website or app
+      - Suggestion
+      - Complaint
       required: true
     - id: 10
       name: participant_id
-      label: participant_id
-      hint: null
+      label: Account or Case Number
+      hint: Optional. Your customer, member, or case number so we can pull up relevant records faster.
       type: text
       options: []
       required: false
     - id: 11
       name: employee_id
-      label: employee_id
-      hint: null
+      label: Staff Member Involved
+      hint: Optional. The name of any employee your feedback praises or raises concerns about.
       type: text
       options: []
       required: false

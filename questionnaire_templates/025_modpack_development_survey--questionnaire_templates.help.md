@@ -1,67 +1,31 @@
 # Modpack Development Survey - Help Guide
+
 ## Purpose
-This survey aims to gather feedback from users on modpack development, including development challenges, satisfaction with the modpack, and ideas for future modpack development projects.
+
+This survey gathers feedback from players and modders about the development of a modpack. The modpack team uses the answers to understand which challenges are most common, how satisfied the community is, and what should be added or changed in future versions. It collects your feedback on the modpack's challenges, your overall satisfaction, and optional contact details if you want to be reached about your answers.
 
 ## How To Complete This Form
-To complete this survey, follow these steps:
 
-1. Review each page carefully to ensure you have all the information required.
-2. Answer all required fields (those marked as "required" in the form).
-3. Enter accurate and clear information in each field.
-4. Make sure to review your responses before submission.
+1. Share your overall feedback on how modpack development is going for you.
+2. Select every development challenge you have experienced from the list.
+3. Rate your overall satisfaction from 1 to 5 and tell us how challenging development feels right now.
+4. Add any future ideas and additional comments.
+5. Optionally provide your email if you would like the team to contact you about your feedback.
 
 ## Field-by-Field Explanation
-### 1. Community Feedback
-* **Community Feedback** (`community_feedback`, `text`, required): This field is for providing your feedback on modpack development.
-### 2. Development Challenges
-* **Development Challenges** (`development_challenges`, `select_one`, required): Please select the challenges you are facing with modpack development.
-### 3. Future Ideas
-* **Future Ideas** (`future_ideas`, `text`, optional): If you have any ideas for future modpack development projects, enter them here.
-### 4. Satisfaction
-* **Satisfaction** (`satisfaction`, `number`, required): Rate your satisfaction with modpack development on a scale.
-### 5. Email Address
-* **Email Address** (`email`, `email`, required): Enter your email address, which will be used to verify your identity and for future correspondence.
-### 6. Phone Number
-* **Phone Number** (`phone`, `text`, optional): Enter your phone number for future contact.
-### 7. Additional Comments
-* **Additional Comments** (`note`, `note`, optional): Enter any additional comments or feedback you have on modpack development.
-### 8. Submit
-* **Submit** (`submit`, `text`, required): Click submit to send your survey responses.
-### 9. Date
-* **Date** (`date`, `date`, optional): Enter the date you are submitting this survey.
-### 10. Time
-* **Time** (`time`, `time`, optional): Enter the time you are submitting this survey.
-### 11. Satisfaction Rating
-* **Satisfaction Rating** (`satisfaction_rating`, `number`, optional): Rate your satisfaction with modpack development on a scale.
-### 12. Challenge Ratings
-* **Challenge Ratings** (`challenge_ratings`, `select_multiple`, required): Rate the challenges you are facing with modpack development.
-### 13. Future Idea
-* **Future Idea** (`future_idea`, `text`, optional): Enter any ideas for future modpack development projects.
-### 14. Email Verified
-* **Email Verified** (`email_verified`, `select_one`, optional): Verify your email address to ensure your responses are valid.
-### 15. Phone Verified
-* **Phone Verified** (`phone_verified`, `select_one`, optional): Verify your phone number to ensure your responses are valid.
-### 16. Challenge Idea
-* **Challenge Idea** (`challenge_idea`, `text`, optional): Enter any ideas for modpack development challenges.
-### 17. Community Feedback Rating
-* **Community Feedback Rating** (`community_feedback_rating`, `number`, optional): Rate the feedback you have received from the community.
-### 18. Development Challenge
-* **Development Challenge** (`development_challenge`, `text`, optional): Enter any challenges you are facing with modpack development.
-### 19. Future Idea 2
-* **Future Idea 2** (`future_idea_2`, `text`, optional): Enter any additional ideas for future modpack development projects.
-### 20. Satisfaction Idea
-* **Satisfaction Idea** (`satisfaction_idea`, `text`, optional): Enter any ideas related to satisfaction with modpack development.
-### 21. Satisfaction Rating Idea
-* **Satisfaction Rating Idea** (`satisfaction_rating_idea`, `text`, optional): Enter any ideas related to rating satisfaction with modpack development.
-### 22. Email
-* **Email** (`email`, `email`, optional): Verify or re-enter your email address.
-### 23. Phone
-* **Phone** (`phone`, `text`, optional): Verify or re-enter your phone number.
-### 24. Note
-* **Note** (`note`, `note`, optional): Enter any additional comments or feedback.
-### 25. Submission Date
-* **Submission Date** (`submission_date`, `date`, optional): Enter the date you are submitting this survey.
-### 25. Submission Date
-* **Submission Date** (`submission_date`, `date`, optional): 
 
-Please review and fill out the survey carefully, ensuring that you complete all required fields and enter accurate information in each field. If you have any questions or concerns, feel free to ask.
+* **Community Feedback**: Share your overall feedback on how modpack development is going for you.
+* **Development Challenges**: Select all challenges you have experienced, such as mod compatibility conflicts, performance issues, crashes, or update problems.
+* **Future Ideas**: What would you like to see added or changed in future modpack versions?
+* **Overall Satisfaction**: Rate your overall satisfaction with the modpack from 1 (very dissatisfied) to 5 (very satisfied).
+* **How Challenging Is Modpack Development?**: Choose how difficult modpack development feels to you right now.
+* **Email Address**: Optional - enter your email if you would like to be contacted about your feedback.
+* **Additional Comments**: Add any other comments or suggestions you have about the modpack.
+* **Survey Date**: Select the date you are completing this survey.
+
+## Before Publishing
+
+- **Challenge options**: The Development Challenges options should match the issues your community actually reports. Review them before publishing and update them if your modpack has specific known pain points.
+- **Keep it short**: This survey is designed to be answered in a couple of minutes. Adding more required questions will lower response rates, so only make a question required if the team genuinely needs it.
+- **Contact details are optional**: Email is optional so players can give anonymous feedback. If your team does follow up, make sure to respect how often you contact people and how their details are stored.
+- **Privacy**: Add a short privacy statement explaining what happens with responses and contact details. This is especially important for a community survey that collects email addresses.

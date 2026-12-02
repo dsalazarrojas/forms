@@ -1,52 +1,29 @@
-# security_access_control_form - Help Guide
+# Security Access Control Request - Help Guide
 ## Purpose
-The security_access_control_form is designed to collect information for security access requests. Please provide accurate details to ensure your request is processed efficiently.
+This form requests access to secured areas and systems such as offices, data centers, labs, or network resources. It is used by employees, contractors, and managers to document who needs access, to what, at what level, and for how long. Submissions are reviewed by the access owner before any change is made.
 
 ## How To Complete This Form
-1. Review each field carefully and fill out the required fields.
-2. For the `access_areas` field, select all relevant areas where access is requested.
-3. In the `access_level` field, select the appropriate level of access required (Low, Medium, or High).
-4. Ensure you fill out the `end_date` field if the access is time-limited.
-5. Provide any additional notes or comments in the `notes` field.
+Enter your name, employee ID, and contact details, then select the areas, access types, and level you are requesting. Explain why access is needed, provide the date range, and note the approving manager if you know who should authorize it.
 
 ## Field-by-Field Explanation
-### User Request
-* **User Request** (`user_request`, text, required): Describe your security access request.
+* **About This Request** (Note): Guidance for the requester; no input needed.
+* **Requester Name** (Text, required): Person requesting access.
+* **Employee ID** (Text, required): Organization ID for the requester.
+* **Job Role or Title** (Text, required): Role to help determine appropriate access.
+* **Email** (Email, required): Where access decisions are communicated.
+* **Phone Number** (Text, optional): For urgent follow-up.
+* **Access Areas Requested** (Select Multiple, required): Areas or systems being requested.
+* **Access Type** (Select Multiple, required): Whether access is physical, digital, remote, or a combination.
+* **Access Level Requested** (Select One, required): Permission level needed.
+* **Reason for Access** (Text, required): Business justification for the request.
+* **Access Start Date** (Date, required): When access should begin.
+* **Access End Date** (Date, optional): When access should end; leave blank for ongoing access subject to review.
+* **Approving Manager** (Text, optional): Manager who can authorize the request.
+* **Additional Notes** (Note, optional): Project or prior-access context.
 
-### Access Areas
-* **Access Areas** (`access_areas`, select_multiple, required): List all relevant security areas where access is requested.
+## Tips
+* Request the minimum level and duration that lets you do the work — over-broad or open-ended requests are more likely to be returned for clarification.
+* If you already have related access, mention it in the notes so the reviewer can extend rather than duplicate permissions.
 
-### Employee ID
-* **Employee ID** (`employee_id`, number, required): Enter your employee ID number.
-
-### Role
-* **Role** (`role`, text, required): Specify your role within the organization.
-
-### Access Level
-* **Access Level** (`access_level`, select_one, required): Select the level of access required (Low, Medium, or High).
-
-### Access Duration
-* **Access Duration** (`access_duration`, time, optional): Specify the duration of access if time-limited.
-
-### End Date
-* **End Date** (`end_date`, date, optional): Enter the date when access expires.
-
-### Notes
-* **Notes** (`notes`, note, required): Provide any additional comments or notes for your request.
-
-### Email
-* **Email** (`email`, email, optional): Enter your email address for communication.
-
-### Phone
-* **Phone** (`phone`, text, optional): Enter your phone number for communication.
-
-### Assigned User
-* **Assigned User** (`assigned_user`, select_one, optional): Select the user assigned to process your request.
-
-### Access Status
-* **Access Status** (`access_status`, select_multiple, optional): Select the status of your access request (Pending, Approved, or Denied).
-
-### Access Type
-* **Access Type** (`access_type`, select_multiple, optional): Select the type of access required (Physical, Digital, or Other).
-
-Please review each field carefully and fill out the form with accurate information to ensure your security access request is processed efficiently.
+## Before Publishing
+Connect this form to your actual access-review workflow so submissions go to the correct approver and are tracked to a decision. Time-limited access should be revoked or re-reviewed on the end date — do not leave end dates unenforced. Explain how access data will be stored and who can view it, and restrict the form to authorized requesters. This form documents the request; it does not itself grant access or imply approval.

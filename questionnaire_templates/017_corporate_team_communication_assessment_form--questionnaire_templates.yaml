@@ -6,97 +6,99 @@ inputSchema:
     - id: 1
       name: intro_page
       label: Introduction
-      hint: null
+      hint: Thank you for taking part. Answer honestly based on your day-to-day experience with your team; surveys are kept confidential and rolled up anonymously.
       type: note
       options: []
       required: false
     - id: 2
       name: team_communication_effectiveness
-      label: Team Communication Effectiveness
-      hint: null
+      label: How Effective Is Communication In Your Team?
+      hint: Rate 1 (very poor) to 10 (excellent) how effectively information flows within your team.
       type: number
       options: []
       required: false
     - id: 3
       name: team_communication_frequency
-      label: Team Communication Frequency
-      hint: null
+      label: How Often Does Your Team Communicate?
+      hint: Choose the option that best describes how frequently team members exchange updates.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
+      - Several times a day
+      - Daily
+      - A few times a week
+      - Weekly
+      - Rarely
       required: false
     - id: 4
       name: team_leadership_effectiveness
-      label: Team Leadership Effectiveness
-      hint: null
+      label: How Would You Rate Your Team Leadership?
+      hint: Rate 1 (poor) to 10 (excellent) for how well team leaders set direction and share updates.
       type: number
       options: []
       required: false
     - id: 5
       name: team_collaboration
-      label: Team Collaboration
-      hint: null
-      type: select_multiple
+      label: How Well Does Your Team Collaborate?
+      hint: Select the statement that best matches how willingly members support one another.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - We work closely and help each other
+      - We mostly work separately
+      - We often work at cross-purposes
       required: false
     - id: 6
       name: team_adaptability
-      label: Team Adaptability
-      hint: null
+      label: How Quickly Does Your Team Adapt To Change?
+      hint: Rate 1 (very slowly) to 10 (very quickly) for how well the team responds to changes.
       type: number
       options: []
       required: false
     - id: 7
       name: team_trust
-      label: Team Trust
-      hint: null
+      label: How Much Trust Does Your Team Have?
+      hint: Select how much team members trust each other and take feedback well.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - High trust
+      - Moderate trust
+      - Low trust
       required: false
     - id: 8
       name: team_communication_style
-      label: Team Communication Style
-      hint: null
+      label: What Communication Style Does Your Team Prefer?
+      hint: Choose the style that best describes most team conversations.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Direct and concise
+      - Detailed and formal
+      - Casual and friendly
+      - Written (email/chat)
+      - Verbal (meetings/calls)
       required: false
     - id: 9
       name: team_dynamics
-      label: Team Dynamics
-      hint: null
+      label: How Would You Describe Your Team Dynamics?
+      hint: Select the statement that fits how your team usually interacts day to day.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Collaborative and productive
+      - Tense at times
+      - Fragmented or disconnected
       required: false
     - id: 10
       name: team_emotional_intelligence
-      label: Team Emotional Intelligence
-      hint: null
+      label: Does Your Team Show Emotional Intelligence?
+      hint: Rate 1 (rarely) to 10 (consistently) for how well the team reads and responds to each other's feelings.
       type: number
       options: []
       required: false
     - id: 11
       name: team_conflict_management
-      label: Team Conflict Management
-      hint: null
-      type: select_multiple
+      label: How Are Conflicts Resolved In Your Team?
+      hint: Select how issues are typically handled.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Calm and quick resolution
+      - Sometimes avoided
+      - Escalates to management often
       required: false

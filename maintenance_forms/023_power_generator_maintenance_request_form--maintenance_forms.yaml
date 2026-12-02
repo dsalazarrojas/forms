@@ -4,180 +4,99 @@ inputSchema:
     title: Power Generator Maintenance Request Form
     pages:
     - id: 1
-      name: facility_manager_name
-      label: Facility Manager Name
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your name, as the person submitting the maintenance request.
       type: text
       options: []
       required: true
     - id: 2
-      name: facility_manager_email
-      label: Facility Manager Email
-      hint: null
+      name: requester_email
+      label: Requester Email
+      hint: A working email where maintenance updates should be sent.
       type: email
       options: []
       required: true
     - id: 3
-      name: facility_manager_phone
-      label: Facility Manager Phone
-      hint: null
+      name: requester_phone
+      label: Requester Phone
+      hint: A number where the maintenance team can reach you.
       type: text
       options: []
       required: true
     - id: 4
-      name: facility_location
-      label: Facility Location
-      hint: null
+      name: facility_name
+      label: Facility Name
+      hint: The name of the facility or site where the generator is located.
       type: text
       options: []
       required: true
     - id: 5
-      name: equipment_type
-      label: Equipment Type
-      hint: null
+      name: facility_location
+      label: Facility Location
+      hint: Where the generator is within the facility, for example building, floor, or equipment room.
       type: text
       options: []
       required: true
     - id: 6
-      name: maintenance_issue
-      label: Maintenance Issue
-      hint: null
+      name: generator_identifier
+      label: Generator Unit Identifier
+      hint: Optional. The unit number, serial number, or asset tag that identifies the specific generator.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: maintenance_schedule_visit
-      label: Maintenance Schedule Visit
-      hint: null
-      type: date
+      name: equipment_type
+      label: Equipment Type
+      hint: The kind of generator, for example diesel standby generator, gas turbine, or portable unit.
+      type: text
       options: []
       required: true
     - id: 8
-      name: service_provider
-      label: Service Provider
-      hint: null
-      type: select_one
-      options:
-      - Power Generation
-      - Generator Maintenance
-      - Other
+      name: issue_description
+      label: Issue Description
+      hint: Describe what is wrong with the generator, including any error codes, unusual sounds, or when it started.
+      type: text
+      options: []
       required: true
     - id: 9
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: issue_urgency
+      label: Urgency
+      hint: How soon service is needed. Use Emergency for situations that pose an immediate safety or downtime risk.
+      type: select_one
+      options:
+      - Routine
+      - Urgent
+      - Emergency
+      required: true
     - id: 10
-      name: uploaded_files
-      label: Uploaded Files
-      hint: null
-      type: note
-      options: []
+      name: generator_status
+      label: Generator Currently Out of Service
+      hint: Is the generator currently not operational, or is the issue only noticed during periodic inspection?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
       required: false
     - id: 11
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
+      name: preferred_visit_date
+      label: Preferred Service Date
+      hint: Optional. The date you would prefer the technician to visit, if you have a preference.
+      type: date
       options: []
       required: false
     - id: 12
-      name: created_by
-      label: Created By
-      hint: null
+      name: access_notes
+      label: Site Access Notes
+      hint: Optional. Parking, security, or access code information the technician needs to reach the generator.
       type: text
       options: []
       required: false
     - id: 13
-      name: date_created
-      label: Date Created
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: time_created
-      label: Time Created
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: date_submitted
-      label: Date Submitted
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: time_submitted
-      label: Time Submitted
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: status
-      label: Status
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: facility_manager_notes
-      label: Facility Manager Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: service_provider_notes
-      label: Service Provider Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: uploaded_files
-      label: Uploaded Files
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: facility_id
-      label: Facility ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: service_provider_name
-      label: Service Provider Name
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Any other details that will help the maintenance team prepare.
       type: text
       options: []
       required: false

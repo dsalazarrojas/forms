@@ -1,28 +1,70 @@
-# e-learning-program-evaluation-questionnaire - Help Guide
+# E-Learning Program Evaluation Questionnaire - Help Guide
+
 ## Purpose
-This form is designed to gather feedback and evaluations from participants in an e-learning program. It helps us understand your experience, satisfaction, and suggestions for improvements.
+
+This questionnaire collects structured feedback from people who have completed an online course or e-learning program. It is filled out by participants after finishing a course, and it gathers ratings of the content, instructor, and materials, plus open-ended suggestions for improvement. The results help the program team decide what to keep, what to revise, and how to plan the next session.
 
 ## How To Complete This Form
-To complete this form, please answer each question carefully, and provide as much detail as possible. You can skip any question that is not relevant to your experience.
+
+1. Answer the rating questions about the course you just completed, using the same scale for each question so your answers stay comparable.
+2. Be specific in the open-ended fields — concrete examples of what helped or what fell short are more useful to the program team than general statements.
+3. Enter your email only if you are comfortable being contacted about your feedback. The field is optional.
+4. Submit the evaluation as soon as possible after finishing the course, while your experience is fresh.
 
 ## Field-by-Field Explanation
 
-* **E-learning Program Evaluation Questionnaire**: This is a text box where you can provide your thoughts, comments, or suggestions about the e-learning program.
-* **Online Course Feedback**: Please provide any feedback about the online course you took, including any positive or negative comments.
-* **Participant Feedback**: This is a text box where you can provide feedback about your overall experience in the program.
-* **How did you find the course content?**: This question is asking about your opinion on the quality of the course content.
-* **How would you rate the course difficulty?**: Rate the difficulty of the course on a scale of 1 to 5, where 1 is easy and 5 is hard.
-* **How would you rate the instructor's performance?**: Rate the performance of the instructor on a scale of 1 to 5, where 1 is poor and 5 is excellent.
-* **How would you rate the course materials?**: Rate the quality of the course materials on a scale of 1 to 5, where 1 is poor and 5 is excellent.
-* **How would you rate the course overall?**: Rate the overall quality of the course on a scale of 1 to 5, where 1 is poor and 5 is excellent.
-* **Date**: Please provide the date you completed the course.
-* **Time**: Please provide the time you completed the course.
-* **Email**: If you'd like to be contacted for follow-up, please provide your email address.
-* **Phone Number**: If you'd like to be contacted for follow-up, please provide your phone number.
-* **Would you like to provide your contact information?**: If you'd like to be contacted for follow-up, please select 'Yes' or 'No'.
-* **E-learning Program Evaluation**: This is a text box where you can provide any additional comments or suggestions about the e-learning program.
-* **How often do you take online courses?**: Please select the frequency of your online course participation.
-* **Do you take online courses?**: Please select 'Yes' or 'No'.
-* **How many online courses do you usually take in a month?**: Please provide the average number of online courses you take in a month.
+**Course or Program Being Evaluated** (text, required)
+Enter the title of the course or program you completed, so your feedback can be matched to the right offering.
 
-Note: The fields with 'Program Evaluation Questionnaire' or 'E-learning Program Evaluation Questionnaire' in their label are for general comments or descriptions. They are not required fields and can be skipped if not relevant.
+**Overall Rating** (select_one, required)
+How would you rate the program overall?
+
+**Course Content Rating** (select_one, required)
+How would you rate the quality of the course content?
+
+**Course Difficulty** (select_one, required)
+How did the difficulty of the course feel to you?
+
+**Instructor Rating** (select_one, required)
+How would you rate the instructor's performance in delivering the course?
+
+**Course Materials Rating** (select_one, required)
+How would you rate the quality of the course materials, including readings, videos, and exercises?
+
+**Would You Recommend This Program?** (select_one, required)
+Select "Yes" if you would recommend this course or program to a colleague or friend.
+
+**How Often Do You Take Online Courses?** (select_one, optional)
+Select how frequently you take online courses in general. This helps the program team understand your frame of reference.
+
+**Courses per Month** (number, optional)
+Enter the approximate number of online courses you take in a typical month.
+
+**Most Valuable Part** (text, optional)
+What part of the course was most valuable to you?
+
+**Suggested Improvements** (text, optional)
+What could the program do better in future sessions?
+
+**Additional Comments** (text, optional)
+Add any other feedback about your experience with the program.
+
+**Follow-Up Email** (email, optional)
+Optional. Enter your email if you are willing to be contacted about your feedback.
+
+**Date Completed** (date, required)
+Enter the date you are submitting this evaluation.
+
+## Before Publishing
+
+- Keep the follow-up email field optional and clearly separated from the rest of the survey, and state in your privacy notice how contact details will be used — learners are far less likely to fill in an email they think will be shared without consent.
+- Use the same rating scale across the rating questions (this form uses Excellent / Good / Fair / Poor) so responses can be compared and averaged. Adding a different scale to one question makes the aggregate results misleading.
+- Decide in advance whether responses are anonymous. If they are, remove or hide the email field before publishing rather than leaving it to trip up respondents.
+- Check that the "Course or Program Being Evaluated" field works for your setup — if you publish one survey per course, consider replacing it with a fixed course name so every response isn't asking which course it refers to.
+- Frame the questions as feedback on the course, not on individual learners. Evaluations should be about the offering, not about grading the people taking it.
+
+## Tips
+
+- Write concrete examples in the open-ended fields — "the first module was too fast" is more actionable than "difficult."
+- Complete the evaluation while your experience is fresh; details fade quickly after the course ends.
+- If you took the course for work, check whether your employer expects a copy of the feedback for training records.

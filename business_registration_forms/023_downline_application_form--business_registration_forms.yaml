@@ -1,208 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: downline_application_form
+    title: Downline Distributor Application
     pages:
     - id: 1
-      name: signup_form
-      label: signup
-      hint: null
+      name: applicant_name
+      label: Full Legal Name
+      hint: Name that will appear on the distributor agreement if approved.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: applicant_name
-      label: applicant_name
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Primary channel for the approval decision and onboarding links.
+      type: email
       options: []
       required: true
     - id: 3
-      name: contact_form
-      label: contact_form
-      hint: null
-      type: select_one
-      options:
-      - email
-      - phone
-      - both
+      name: phone_number
+      label: Phone Number
+      hint: For onboarding calls where permitted.
+      type: text
+      options: []
       required: true
     - id: 4
-      name: personal_info
-      label: personal_info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: business_details
-      label: business_details
-      hint: null
+      name: country_region
+      label: Country And Region Of Operation
+      hint: Determines which agreement version and rules apply to you.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: age_eligibility
+      label: Age Eligibility
+      hint: Distributor agreements require applicants of legal contracting age in their area.
+      type: select_one
+      options:
+      - Yes, I am at least the legal age in my area
+      - 'No'
       required: true
     - id: 6
-      name: business_name
-      label: business_name
-      hint: null
+      name: sponsoring_distributor
+      label: Sponsoring Distributor
+      hint: Name or ID of the distributor who referred you, if any.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: address
-      label: address
-      hint: null
-      type: select_multiple
+      name: business_structure
+      label: Business Structure
+      hint: Whether you apply as an individual or through a registered entity.
+      type: select_one
       options:
-      - physical
-      - mailing
-      - both
-      required: true
+      - Individual (sole proprietor)
+      - Partnership
+      - Corporation or LLC
+      - Not sure yet
+      required: false
     - id: 8
-      name: date_of_birth
-      label: date_of_birth
-      hint: null
-      type: date
+      name: business_name
+      label: Registered Business Name
+      hint: Only if you operate under a business name rather than your own.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 9
-      name: place_of_birth
-      label: place_of_birth
-      hint: null
+      name: business_address
+      label: Business Address
+      hint: If different from your personal location.
       type: text
       options: []
       required: false
     - id: 10
-      name: nationality
-      label: nationality
-      hint: null
+      name: sales_experience
+      label: Direct Sales Experience
+      hint: Helps your sponsor plan support and training.
       type: select_one
       options:
-      - American
-      - Nigerian
-      - other
-      required: true
+      - None yet
+      - Some informal experience
+      - Experienced (1-3 years)
+      - Highly experienced (3+ years)
+      required: false
     - id: 11
-      name: occupation
-      label: occupation
-      hint: null
-      type: text
-      options: []
+      name: weekly_hours
+      label: Planned Weekly Time
+      hint: Time you expect to invest each week.
+      type: select_one
+      options:
+      - Under 5 hours
+      - 5 to 10 hours
+      - 10 to 20 hours
+      - Full time
       required: false
     - id: 12
-      name: employment_status
-      label: employment_status
-      hint: null
-      type: select_one
-      options:
-      - employed
-      - unemployed
-      - other
-      required: true
-    - id: 13
-      name: annual_income
-      label: annual_income
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: education
-      label: education
-      hint: null
+      name: sales_channels
+      label: Planned Sales Channels
+      hint: Where you intend to find customers.
       type: select_multiple
       options:
-      - primary
-      - secondary
-      - tertiary
-      - postgraduate
+      - In-person events and markets
+      - Social media
+      - Personal network
+      - Own website or online store
+      - Marketplace platforms
+      required: false
+    - id: 13
+      name: referral_source
+      label: How You Heard About Us
+      hint: Helps measure recruiting channels.
+      type: select_one
+      options:
+      - Referred by a distributor
+      - Social media
+      - Company event
+      - Web search
+      - Other
+      required: false
+    - id: 14
+      name: policies_acknowledgment
+      label: Policy Acknowledgment
+      hint: The distributor agreement, policies, and compensation plan summary are linked above the form.
+      type: select_one
+      options:
+      - I have read and agree to the distributor agreement, policies, and compensation plan summary
       required: true
     - id: 15
-      name: marital_status
-      label: marital_status
-      hint: null
-      type: select_one
-      options:
-      - single
-      - married
-      - engaged
-      - other
-      required: true
-    - id: 16
-      name: gender
-      label: gender
-      hint: null
-      type: select_one
-      options:
-      - male
-      - female
-      - other
-      required: true
-    - id: 17
-      name: religion
-      label: religion
-      hint: null
-      type: select_one
-      options:
-      - Christian
-      - Muslim
-      - other
-      required: true
-    - id: 18
-      name: nationality_2
-      label: nationality_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: address_2
-      label: address_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: email_2
-      label: email_2
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 22
-      name: website
-      label: website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: profile_picture
-      label: profile_picture
-      hint: null
-      type: select_one
-      options:
-      - uploaded
-      - upload
-      required: false
-    - id: 24
-      name: business_address
-      label: business_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: business_phone
-      label: business_phone
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional Notes
+      hint: Questions or context for the reviewer.
+      type: note
       options: []
       required: false

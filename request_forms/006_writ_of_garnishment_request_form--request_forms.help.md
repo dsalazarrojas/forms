@@ -1,70 +1,38 @@
-# writ_of_garnishment_request_form - Help Guide
+# Writ of Garnishment Request - Help Guide
+
 ## Purpose
-The writ of garnishment request form is used to request a writ of garnishment for a specific purpose, such as to satisfy a debt or other financial obligation. This form is typically used by a financial institution or a court to gather information about the person requesting the writ and the details of the garnishment.
+Use this form to start a request for a writ of garnishment, typically prepared by a law office or court clerk on behalf of a judgment creditor. It collects the parties' names and contact details, the underlying court case number, the type and legal basis of the garnishment, and the amount to collect, so the request can be drafted and filed with the court. This is an intake form, not a court-approved document.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the request form with your details, including your name, email, and phone number.
-2. Select the correct garnishment type (e.g., Garnishment, Other).
-3. Choose the reason for the garnishment (e.g., Court ordered, Bankruptcy, Other).
-4. Enter the amount to be garnished.
-5. If applicable, provide the bankruptcy code and court filing date.
-6. Upload any supporting documents, such as the garnishment document and address.
-7. Provide any additional notes or comments.
+1. Enter the requesting party's full legal name and contact information.
+2. Identify the judgment creditor and the judgment debtor clearly; these are the two parties named on the underlying judgment.
+3. Provide the court case number of the judgment this garnishment is based on.
+4. Choose the garnishment type and the reason that applies, selecting every reason that fits.
+5. Enter the exact amount you want to collect through the garnishment.
+6. Include any bankruptcy case details only if a bankruptcy is active.
 
 ## Field-by-Field Explanation
-### Request Form
-* **Request Form** (`request_form`, text, optional): A space to enter your request.
-### Name
-* **Name** (`name`, text, optional): Enter your name.
-### Email
-* **Email** (`email`, email, optional): Enter your email address.
-### Phone Number
-* **Phone Number** (`phone_number`, text, optional): Enter your phone number.
-### Date Of Birth
-* **Date Of Birth** (`date_of_birth`, date, optional): Enter your date of birth.
-### Address
-* **Address** (`address`, text, optional): Enter your address.
-### Case Number
-* **Case Number** (`case_number`, text, optional): Enter the case number.
-### Creditor Name
-* **Creditor Name** (`creditor_name`, text, optional): Enter the creditor's name.
-### Garnishment Type
-* **Garnishment Type** (`garnishment_type`, select_one, optional): Select the type of garnishment (e.g., Garnishment, Other).
-### Reason For Garnishment
-* **Reason For Garnishment** (`reason_for_garnishment`, select_multiple, optional): Choose the reason for the garnishment (e.g., Court ordered, Bankruptcy, Other).
-### Amount
-* **Amount** (`amount`, number, optional): Enter the amount to be garnished.
-### Bankruptcy Code
-* **Bankruptcy Code** (`bankruptcy_code`, text, optional): Enter the bankruptcy code.
-### Court Filing Date
-* **Court Filing Date** (`court_filing_date`, date, optional): Enter the court filing date.
-### Garnishment Document
-* **Garnishment Document** (`garnishment_document`, text, optional): Upload the garnishment document.
-### Notes
-* **Notes** (`notes`, note, optional): Enter any additional notes or comments.
-### Upload Garnishment Document
-* **Upload Garnishment Document** (`upload_garnishment_document`, text, optional): Upload a garnishment document.
-### Upload Notes
-* **Upload Notes** (`upload_notes`, text, optional): Upload any additional notes or comments.
-### Upload Case Number
-* **Upload Case Number** (`upload_case_number`, text, optional): Upload the case number.
-### Upload Address
-* **Upload Address** (`upload_address`, text, optional): Upload your address.
-### Upload Bankruptcy Code
-* **Upload Bankruptcy Code** (`upload_bankruptcy_code`, text, optional): Upload the bankruptcy code.
-### Upload Court Filing Date
-* **Upload Court Filing Date** (`upload_court_filing_date`, text, optional): Upload the court filing date.
-### Upload Garnishment Document
-* **Upload Garnishment Document** (`upload_garnishment_document`, text, optional): Upload the garnishment document.
-### Upload Reason For Garnishment
-* **Upload Reason For Garnishment** (`upload_reason_for_garnishment`, text, optional): Upload the reason for garnishment.
-### Upload Phone Number
-* **Upload Phone Number** (`upload_phone_number`, text, optional): Upload your phone number.
+* **Requesting Party Full Name** (`requestor_name`, text, required): The person or entity requesting the garnishment.
+* **Contact Email** (`email`, email, required): Where correspondence about this request will be sent.
+* **Phone Number** (`phone_number`, text, optional): A backup contact line.
+* **Mailing Address** (`address`, text, required): The requesting party's full mailing address.
+* **Date of Birth** (`date_of_birth`, date, optional): Only if your court's form requires it.
+* **Judgment Creditor Name** (`creditor_name`, text, required): The party owed the debt.
+* **Judgment Debtor Name** (`debtor_name`, text, required): The party whose wages or assets would be garnished.
+* **Court Case Number** (`case_number`, text, required): The case number of the judgment being enforced.
+* **Judgment Date** (`court_filing_date`, date, optional): When the underlying order was entered, if known.
+* **Garnishment Type** (`garnishment_type`, select_one, required): Wage, bank account, tax refund, or other.
+* **Reason for Garnishment** (`reason_for_garnishment`, select_multiple, required): The legal basis; select all that apply.
+* **Amount to Collect** (`amount`, number, required): The amount being sought through the garnishment.
+* **Bankruptcy Case Details** (`bankruptcy_code`, text, optional): Any active bankruptcy case number or code section.
+* **Additional Notes** (`notes`, text, optional): Context for whoever drafts the writ.
 
 ## Tips
-* Ensure that all fields are filled out accurately and truthfully.
-* Attach any supporting documentation as required.
-* If you are unsure about any aspect of the form, please consult a legal professional.
-* The information provided will be used to process your request for a writ of garnishment.
+* Copy names and the case number exactly as they appear on the underlying court order to avoid filing delays.
+* Confirm the exact amount owed before submitting; an overstated amount can complicate the filing.
+* Gather a copy of the judgment before you start, since several fields rely on it.
+
+## Before publishing
+* Garnishment procedures, fees, forms, and service requirements vary by state and court. Verify this intake form matches the requirements of the specific court where it will be filed, and have a licensed attorney review it before it is used.
+* This form collects sensitive identifying and financial information. Store and transmit it securely, and follow your office's data retention rules.
+* Submitting this form requests a garnishment; it does not create one, and the court must still issue the writ. Make this clear to users and recommend they consult an attorney for legal advice.

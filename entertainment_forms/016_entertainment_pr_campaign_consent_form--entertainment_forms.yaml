@@ -1,195 +1,175 @@
 inputSchema:
   type: object
   properties:
-    title: entertainment_pr_campaign_consent_form
+    title: Entertainment PR Campaign Consent Form
     pages:
     - id: 1
       name: campaign_info
-      label: Campaign Info
-      hint: null
+      label: Media Covered by This Consent
+      hint: Check every type of material you are granting permission to use. This consent covers only the items you select.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Photos
+      - Video Footage
+      - Audio Recordings
+      - Written Quotes or Testimonials
+      - Name Image and Likeness
+      - Biographical Details
+      required: true
     - id: 2
       name: contact_info
-      label: Contact
-      hint: null
+      label: Your Full Name
+      hint: The name of the person granting this consent. If you are completing this for someone else, enter your own name and list them under Artist or Organization Represented below.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: publicity_use
-      label: Publicity Use
-      hint: null
+      label: Approved Publicity Uses
+      hint: Choose how the approved materials may be used. Select All Listed Uses only if every option is acceptable.
       type: select_one
       options:
       - Social Media
       - Press Release
       - Media Interviews
+      - Paid Advertising
+      - All Listed Uses
       required: true
     - id: 4
       name: publicity_channels
-      label: Publicity Channels
-      hint: null
+      label: Preferred Channels
+      hint: Optional. Where would you most like the content shared? This guides planning but does not restrict the uses approved above.
       type: select_multiple
       options:
       - Facebook
       - Instagram
-      - Twitter
+      - X (Twitter)
       - YouTube
-      - Email
+      - TikTok
+      - Email Newsletters
+      - Print Materials
       required: false
     - id: 5
       name: contact_us
-      label: Contact Us
-      hint: null
+      label: Your Email Address
+      hint: Used to send you a copy of this consent and to answer questions about how your materials are used.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: campaign_terms
-      label: Campaign Terms
-      hint: null
+      label: What This Consent Covers
+      hint: This form records your permission for specific publicity uses of approved materials. It does not transfer ownership of the materials, guarantee publication, or replace a signed contract. You may withdraw consent in writing at any time, though uses already published cannot be retracted.
       type: note
       options: []
       required: false
     - id: 7
       name: submit
-      label: Submit
-      hint: null
+      label: Consent Acknowledgment
+      hint: Selecting I Confirm and Agree confirms the details above are accurate and that you grant the permissions described. This typed acknowledgment is not a legal signature.
       type: select_one
       options:
-      - Submit
-      - Save and Continue Editing
+      - I Confirm and Agree
+      - I Do Not Agree
       required: true
     - id: 8
       name: date
-      label: Date
-      hint: null
+      label: Date of Consent
+      hint: The date you are granting this permission. Coverage dates below are set separately.
       type: date
       options: []
-      required: false
-    - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 10
       name: campaign_name
-      label: Campaign Name
-      hint: null
+      label: Campaign Project or Production Name
+      hint: If known, tell us which campaign or project this consent supports. Leave blank if it has not been named yet.
       type: text
       options: []
       required: false
     - id: 11
       name: campaign_start_date
-      label: Campaign Start Date
-      hint: null
+      label: Coverage Start Date
+      hint: The first date your materials may be used. Leave blank for permission to begin immediately after signing.
       type: date
       options: []
       required: false
     - id: 12
       name: campaign_end_date
-      label: Campaign End Date
-      hint: null
+      label: Coverage End Date
+      hint: The last date your materials may be used. Leave blank if consent continues until you withdraw it in writing.
       type: date
-      options: []
-      required: false
-    - id: 13
-      name: campaign_duration
-      label: Campaign Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: campaign_budget
-      label: Campaign Budget
-      hint: null
-      type: number
       options: []
       required: false
     - id: 15
       name: contact_name
-      label: Contact Name
-      hint: null
+      label: Artist Group or Organization Represented
+      hint: Complete only if you are granting consent on behalf of a performer, group, or organization other than yourself.
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
       options: []
       required: false
     - id: 17
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Your Phone Number
+      hint: Optional. Used only if we need to reach you quickly about a question regarding your consent.
       type: text
       options: []
       required: false
     - id: 18
       name: publicist_name
-      label: Publicist Name
-      hint: null
+      label: Publicist or Agent Name
+      hint: If a publicist or agent manages your publicity, provide their name so we can coordinate with them directly.
       type: text
       options: []
       required: false
     - id: 19
       name: publicist_title
-      label: Publicist Title
-      hint: null
+      label: Publicist Agency or Title
+      hint: The agency or professional title of the publicist listed above.
       type: text
       options: []
       required: false
     - id: 20
       name: publicist_email
       label: Publicist Email
-      hint: null
+      hint: The best email for campaign coordination with your representative.
       type: email
       options: []
       required: false
     - id: 21
       name: publicist_phone
       label: Publicist Phone
-      hint: null
+      hint: Optional direct line for your publicist or agent.
       type: text
       options: []
       required: false
     - id: 22
       name: publicity_type
-      label: Publicity Type
-      hint: null
+      label: Exclusivity
+      hint: Exclusive means the approved materials will not be shared with competing outlets during the coverage period. Most consents are non-exclusive.
       type: select_one
       options:
-      - Press Release
-      - Media Interviews
-      - Social Media
-      required: true
+      - Non-Exclusive Use
+      - Exclusive Use
+      - Not Specified
+      required: false
     - id: 23
       name: publicity_image
-      label: Publicity Image
-      hint: null
+      label: Links to Approved Photos
+      hint: Paste URLs to the specific images you approve for use, one per line. Only linked assets are covered by this consent.
       type: text
       options: []
       required: false
     - id: 24
       name: publicity_video
-      label: Publicity Video
-      hint: null
+      label: Links to Approved Video Footage
+      hint: Paste URLs to the specific clips you approve for use, one per line.
       type: text
       options: []
       required: false
     - id: 25
       name: publicity_audio
-      label: Publicity Audio
-      hint: null
+      label: Links to Approved Audio Recordings
+      hint: Paste URLs to the specific recordings you approve for use, one per line.
       type: text
       options: []
       required: false

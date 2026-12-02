@@ -1,50 +1,33 @@
 # Schedule A Free Inspection - Help Guide
 ## Purpose
-This form is designed to collect information for scheduling a free inspection on a property. It includes details about the customer, property, and inspection schedule.
+This form lets homeowners request a free property inspection from your company, such as a home inspection, pest control, roofing, or HVAC service. It is used to collect the customer's contact details, the property address, and a preferred appointment time. It gathers enough information to confirm the visit and prepare the right inspector for the property.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill out the Customer Info, Property Info, and Booking Details sections with the necessary information.
-2. Select the appropriate contact method for communication (Email, Phone, or Other).
-3. Choose the property type and status as per your requirements.
-4. Enter the property address and location details.
-5. Fill out the Contact Method and Follow-up Method for follow-up actions.
-6. Add any additional customer and property notes.
-7. Finally, submit the form to schedule the free inspection.
+1. Enter your full name, email address, and phone number. Your phone number is required so we can confirm the appointment.
+2. Choose how you would prefer to be contacted: by email or by phone.
+3. In the property information section, select the property type and enter the street address, city, and ZIP code.
+4. In the appointment details section, pick your preferred inspection date and time.
+5. Add any notes about the property or the reason for the inspection, then submit.
 
 ## Field-by-Field Explanation
 
-* **Home Inspection Form**: This field is not applicable in this form as it is a title.
-* **Customer Info**: Enter the customer's name and contact information.
-* **Contact Details**: Enter the customer's contact details such as phone number and email.
-* **Property Info**: Enter the property's address and any other relevant details.
-* **Booking Details**: Enter the booking time and date for the inspection.
-* **Inspection Schedule**: Enter the schedule for the inspection.
-* **Customer Confirmation**: Enter a confirmation message to the customer.
-* **Contact Method**: Choose the method of contact for communication (Email, Phone, or Other).
-* **Customer Notes**: Add any additional customer notes.
-* **Property Type**: Choose the type of property (Single Family, Townhouse, Condo, or Other).
-* **Property Address**: Enter the property's address.
-* **Property Location**: Enter the property's location.
-* **Property Manager**: Enter the property manager's name.
-* **Property Owner**: Enter the property owner's name.
-* **Property Notes**: Add any additional property notes.
-* **Booking Time**: Enter the time of the booking.
-* **Booking Date**: Enter the date of the booking.
-* **Inspection Time**: Enter the time of the inspection.
-* **Inspector Notes**: Add any additional inspector notes.
-* **Customer Notes**: Add any additional customer notes.
-* **Follow-up Notes**: Add any follow-up notes.
-* **Contact Method**: Choose the method of contact for follow-up communication (Email, Phone, or Other).
-* **Follow-up Method**: Choose the method of contact for follow-up communication (Email, Phone, or Other).
-* **Follow-up Time**: Enter the follow-up time.
-* **Property Status**: Choose the status of the property (Active, Inactive, or Sold).
-* **Property Location**: Not applicable as it is same as previous field.
-* **Property Manager**: Not applicable.
-* **Property Owner**: Not applicable.
-* **Inspector Notes**: Not applicable.
-* **Follow-up Notes**: Not applicable.
-* **Follow-up Time**: Not applicable.
-* **Follow-up Method**: Not applicable.
-* **Follow-up Method**: This field has a typo.
+* **Full Name** (`full_name`, text, required): The name of the person requesting the inspection.
+* **Email Address** (`email`, email, required): Your inspection confirmation is sent to this address.
+* **Phone Number** (`phone`, text, required): The number we will call to confirm your appointment.
+* **Preferred Contact Method** (`contact_method`, select_one, required): Whether you want the confirmation by email or phone.
+* **Property Type** (`property_type`, select_one, required): The type of property to be inspected, such as Single Family or Condo.
+* **Property Street Address** (`property_address`, text, required): The street address of the property to be inspected.
+* **City** (`city`, text, required): The city where the property is located.
+* **ZIP Code** (`zip_code`, text, required): The property's ZIP code.
+* **Preferred Inspection Date** (`booking_date`, date, required): The date you would like the inspection.
+* **Preferred Inspection Time** (`booking_time`, time, required): The time you would like the inspection.
+* **Additional Notes** (`notes`, text, optional): Anything about the property or the reason for the inspection, such as a suspected leak or a roof age question.
+
+## Before publishing
+- Only promise the inspection is free and without obligation if that is actually true for every request, including follow-up quotes; state the service area you cover so you do not receive out-of-area requests.
+- Publish what the inspection covers (for example, exterior only, roof, or full interior) in your announcement so customers set the right expectations.
+- Tell customers how soon they will hear back after submitting, since the form does not guarantee an immediate confirmation.
+- This form asks for a property address; add a privacy note explaining that the address is used only to schedule and prepare for the inspection.
+- Confirm whether your team can reach the preferred date and time before promoting the form, and adjust the appointment hints if you offer time windows instead of specific times.

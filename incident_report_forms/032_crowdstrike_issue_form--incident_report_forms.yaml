@@ -1,202 +1,190 @@
 inputSchema:
   type: object
   properties:
-    title: crowdstrike_issue_form
+    title: CrowdStrike Issue Form
     pages:
     - id: 1
+      name: incident_reporter
+      label: Reporter Name
+      hint: Enter your name as the person reporting the issue.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: incident_reporter_email
+      label: Reporter Email
+      hint: Enter your work email so the response team can follow up.
+      type: email
+      options: []
+      required: false
+    - id: 3
+      name: incident_reporter_phone
+      label: Reporter Phone
+      hint: Enter a phone number where you can be reached during the investigation.
+      type: text
+      options: []
+      required: false
+    - id: 4
       name: incident_type
-      label: select_one
-      hint: null
+      label: Incident Type
+      hint: Choose the category that best describes the issue.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
+      - Malware
+      - Phishing
+      - Unauthorized Access
+      - System Outage
+      - Other
       required: true
-    - id: 3
-      name: incident_date
-      label: incident_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 4
-      name: incident_location
-      label: incident_location
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 5
-      name: affected_user
-      label: affected_user
-      hint: null
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened, including error messages, alerts, or suspicious activity. Do not include passwords, credentials, or sensitive personal data.
       type: text
       options: []
       required: true
     - id: 6
-      name: incident_status
-      label: incident_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: incident_date
+      label: Incident Date
+      hint: Enter the date the issue was first observed.
+      type: date
+      options: []
       required: true
     - id: 7
-      name: incident_priority
-      label: incident_priority
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: incident_location
+      label: Incident Location
+      hint: Enter where the issue was observed, such as a device name, office location, or network segment.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: incident_description
-      label: incident_description
-      hint: null
+      name: affected_user
+      label: Affected User
+      hint: Enter the name of the user whose account or device was affected.
       type: text
       options: []
       required: true
     - id: 9
-      name: incident_comments
-      label: incident_comments
-      hint: null
-      type: text
+      name: affected_user_email
+      label: Affected User Email
+      hint: Enter the affected user's work email address.
+      type: email
       options: []
       required: false
     - id: 10
-      name: incident_attachment
-      label: incident_attachment
-      hint: null
+      name: affected_user_phone
+      label: Affected User Phone
+      hint: Enter the affected user's phone number if needed for contact.
       type: text
       options: []
       required: false
     - id: 11
-      name: incident_resolution
-      label: incident_resolution
-      hint: null
+      name: affected_user_department
+      label: Affected User Department
+      hint: Enter the department the affected user works in.
       type: text
       options: []
       required: false
     - id: 12
-      name: incident_resolution_status
-      label: incident_resolution_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 13
-      name: incident_close_date
-      label: incident_close_date
-      hint: null
-      type: date
+      name: affected_user_job_title
+      label: Affected User Job Title
+      hint: Enter the affected user's job title.
+      type: text
       options: []
-      required: true
+      required: false
+    - id: 13
+      name: affected_user_manager
+      label: Affected User Manager
+      hint: Enter the name of the affected user's manager.
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: incident_close_time
-      label: incident_close_time
-      hint: null
-      type: time
+      name: affected_user_manager_email
+      label: Affected User Manager Email
+      hint: Enter the manager's work email address.
+      type: email
       options: []
       required: false
     - id: 15
-      name: incident_attachment_2
-      label: incident_attachment_2
-      hint: null
+      name: affected_user_manager_phone
+      label: Affected User Manager Phone
+      hint: Enter the manager's phone number if needed for contact.
       type: text
       options: []
       required: false
     - id: 16
-      name: affected_user_email
-      label: affected_user_email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: incident_status
+      label: Incident Status
+      hint: Choose the current status of the investigation.
+      type: select_one
+      options:
+      - Open
+      - In Progress
+      - Resolved
+      - Closed
+      required: true
     - id: 17
-      name: affected_user_phone
-      label: affected_user_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: incident_priority
+      label: Incident Priority
+      hint: Choose how urgent this issue is based on your organization's severity guidelines.
+      type: select_one
+      options:
+      - Critical
+      - High
+      - Medium
+      - Low
+      required: true
     - id: 18
-      name: affected_user
-      label: affected_user
-      hint: null
+      name: incident_comments
+      label: Incident Comments
+      hint: Add any additional context that may help the response team.
       type: text
       options: []
       required: false
     - id: 19
-      name: affected_user_department
-      label: affected_user_department
-      hint: null
+      name: incident_attachment
+      label: Attachment
+      hint: If you have a file to share, note its name and location or attach it through your reporting tool.
       type: text
       options: []
       required: false
     - id: 20
-      name: affected_user_job_title
-      label: affected_user_job_title
-      hint: null
+      name: incident_resolution
+      label: Resolution
+      hint: Describe the outcome once the issue has been investigated.
       type: text
       options: []
       required: false
     - id: 21
-      name: affected_user_manager
-      label: affected_user_manager
-      hint: null
-      type: text
-      options: []
+      name: incident_resolution_status
+      label: Resolution Status
+      hint: Choose whether the issue was resolved, remains unresolved, or was escalated.
+      type: select_one
+      options:
+      - Pending
+      - Resolved
+      - Unresolved
+      - Escalated
       required: false
     - id: 22
-      name: affected_user_manager_email
-      label: affected_user_manager_email
-      hint: null
-      type: email
+      name: incident_resolution_comments
+      label: Resolution Comments
+      hint: Add details about how the issue was resolved or why it was escalated.
+      type: text
       options: []
       required: false
     - id: 23
-      name: affected_user_manager_phone
-      label: affected_user_manager_phone
-      hint: null
-      type: text
+      name: incident_close_date
+      label: Incident Close Date
+      hint: Enter the date the incident was closed, once it is complete.
+      type: date
       options: []
       required: false
     - id: 24
-      name: incident_reporter
-      label: incident_reporter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: incident_reporter_email
-      label: incident_reporter_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 26
-      name: incident_reporter_phone
-      label: incident_reporter_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: incident_resolution_comments
-      label: incident_resolution_comments
-      hint: null
-      type: text
+      name: incident_close_time
+      label: Incident Close Time
+      hint: Enter the time the incident was closed, once it is complete.
+      type: time
       options: []
       required: false

@@ -4,229 +4,90 @@ inputSchema:
     title: Peacekeeping Cost Assessment
     pages:
     - id: 1
-      name: mission_details
-      label: mission_details
-      hint: null
+      name: mission_name
+      label: Mission or Effort Name
+      hint: The name or identifier of the peacekeeping mission or effort being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: actual_costs
-      label: actual_costs
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: estimated_costs
-      label: estimated_costs
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: variance
-      label: variance
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: explanation
-      label: explanation
-      hint: null
+      name: reporting_period
+      label: Reporting Period
+      hint: The period this cost assessment covers, such as Q3 2026.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: cost_category
+      label: Cost Category
+      hint: Choose the category this cost belongs to.
+      type: select_one
+      options:
+      - Personnel
+      - Equipment
+      - Transport and logistics
+      - Facilities
+      - Administration
+      - Other
+      required: true
+    - id: 4
+      name: estimated_cost
+      label: Estimated Cost
+      hint: The budgeted or estimated cost for this category in the period.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: actual_cost
+      label: Actual Cost
+      hint: The actual cost incurred for this category in the period.
+      type: number
+      options: []
+      required: true
     - id: 6
-      name: actual_cost_currency
-      label: actual_cost_currency
-      hint: null
-      type: select_multiple
+      name: currency
+      label: Currency
+      hint: The currency used for both the estimated and actual cost figures.
+      type: select_one
       options:
       - USD
-      - EURO
+      - EUR
       - GBP
       - JPY
       - CNY
-      required: false
+      required: true
     - id: 7
-      name: estimated_cost_currency
-      label: estimated_cost_currency
-      hint: null
-      type: select_multiple
-      options:
-      - USD
-      - EURO
-      - GBP
-      - JPY
-      - CNY
+      name: cost_variance
+      label: Cost Variance
+      hint: Optional. The difference between estimated and actual cost; leave to the finance team if not known.
+      type: number
+      options: []
       required: false
     - id: 8
-      name: actual_currency
-      label: actual_currency
-      hint: null
-      type: select_one
-      options:
-      - USD
-      - EURO
-      - GBP
-      - JPY
-      - CNY
-      required: false
+      name: explanation
+      label: Explanation of Variance
+      hint: Explain any difference between the estimated and actual cost.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: explanation_currency
-      label: explanation_currency
-      hint: null
+      name: assessed_by
+      label: Assessed By
+      hint: The name of the person completing this assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: assessment_date
+      label: Assessment Date
+      hint: The date this assessment was completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: notes_currency
-      label: notes_currency
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Optional. Any other context about the costs or the assessment.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: actual_cost_variance
-      label: actual_cost_variance
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: estimated_cost_variance
-      label: estimated_cost_variance
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: actual_cost
-      label: actual_cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: estimated_cost
-      label: estimated_cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: currency
-      label: currency
-      hint: null
-      type: select_multiple
-      options:
-      - USD
-      - EURO
-      - GBP
-      - JPY
-      - CNY
-      required: false
-    - id: 17
-      name: actual_cost_currency_type
-      label: actual_cost_currency_type
-      hint: null
-      type: select_multiple
-      options:
-      - USD
-      - EURO
-      - GBP
-      - JPY
-      - CNY
-      required: false
-    - id: 18
-      name: estimated_cost_currency_type
-      label: estimated_cost_currency_type
-      hint: null
-      type: select_multiple
-      options:
-      - USD
-      - EURO
-      - GBP
-      - JPY
-      - CNY
-      required: false
-    - id: 19
-      name: notes_currency
-      label: notes_currency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: actual_currency_type
-      label: actual_currency_type
-      hint: null
-      type: select_one
-      options:
-      - USD
-      - EURO
-      - GBP
-      - JPY
-      - CNY
-      required: false
-    - id: 21
-      name: estimated_currency_type
-      label: estimated_currency_type
-      hint: null
-      type: select_one
-      options:
-      - USD
-      - EURO
-      - GBP
-      - JPY
-      - CNY
-      required: false
-    - id: 22
-      name: actual_cost_type
-      label: actual_cost_type
-      hint: null
-      type: select_multiple
-      options:
-      - fixed
-      - variable
-      - fixed and variable
-      required: false
-    - id: 23
-      name: estimated_cost_type
-      label: estimated_cost_type
-      hint: null
-      type: select_multiple
-      options:
-      - fixed
-      - variable
-      - fixed and variable
-      required: false
-    - id: 24
-      name: notes_type
-      label: notes_type
-      hint: null
-      type: select_multiple
-      options:
-      - fixed
-      - variable
-      - fixed and variable
-      required: false
-    - id: 25
-      name: actual_currency_type
-      label: actual_currency_type
-      hint: null
-      type: select_multiple
-      options:
-      - fixed
-      - variable
-      - fixed and variable
       required: false

@@ -6,77 +6,49 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your legal last name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Enter the email where we can reach you about your application
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Enter your mobile or primary phone number
       type: text
       options: []
       required: false
     - id: 5
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: relevant_experience_years
+      label: Years of Customer Service Experience
+      hint: Enter the number of years you have worked in customer service or related roles
+      type: number
       options: []
       required: false
     - id: 6
-      name: job_title
-      label: Job Title
-      hint: null
+      name: previous_role
+      label: Most Recent Job Title
+      hint: Enter your most recent job title, for example Customer Service Representative
       type: text
       options: []
       required: false
     - id: 7
-      name: work_experience
-      label: How many years of experience do you have in this role?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: availability
-      label: What days are you available to work?
-      hint: null
-      type: select_one
-      options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      - Thursday
-      - Friday
-      - Saturday
-      - Sunday
-      required: true
-    - id: 9
-      name: notice_period
-      label: How many days' notice will you be giving?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
       name: available_days
-      label: Available days
-      hint: null
+      label: Available Days
+      hint: Select all days you are available to work
       type: select_multiple
       options:
       - Monday
@@ -86,122 +58,89 @@ inputSchema:
       - Friday
       - Saturday
       - Sunday
-      required: false
-    - id: 11
-      name: job_status
-      label: Job Status
-      hint: null
+      required: true
+    - id: 8
+      name: preferred_shift
+      label: Preferred Shift
+      hint: Choose the shift that best fits your availability
       type: select_one
       options:
-      - Currently working
-      - Not working
-      - Looking
+      - Morning
+      - Afternoon
+      - Evening
+      - Flexible / Any Shift
       required: true
+    - id: 9
+      name: work_location_preference
+      label: Work Location Preference
+      hint: Select where you prefer to work
+      type: select_one
+      options:
+      - On-site
+      - Remote
+      - Hybrid
+      required: true
+    - id: 10
+      name: employment_status
+      label: Current Employment Status
+      hint: Select the option that describes your current situation
+      type: select_one
+      options:
+      - Employed
+      - Unemployed
+      - Student
+      - Other
+      required: true
+    - id: 11
+      name: notice_period
+      label: Notice Period
+      hint: Select how much notice you need before starting, if currently employed
+      type: select_one
+      options:
+      - Immediate
+      - One week
+      - Two weeks
+      - One month
+      - More than one month
+      required: false
     - id: 12
-      name: reason_leaving
-      label: Reason for leaving
-      hint: null
-      type: text
-      options: []
+      name: expected_salary_range
+      label: Expected Salary Range
+      hint: Choose the annual salary range you are seeking
+      type: select_one
+      options:
+      - Below $20,000
+      - $20,000 - $30,000
+      - $30,000 - $40,000
+      - $40,000 - $50,000
+      - Above $50,000
       required: false
     - id: 13
-      name: job_satisfaction
-      label: Job satisfaction
-      hint: null
-      type: select_one
+      name: customer_service_strengths
+      label: Customer Service Strengths
+      hint: Select the strengths that best describe you
+      type: select_multiple
       options:
-      - Very satisfied
-      - Satisfied
-      - Neutral
-      - Dissatisfied
-      - Very dissatisfied
-      required: true
+      - Communication
+      - Problem Solving
+      - Patience and Empathy
+      - Teamwork
+      - Technical Support
+      - Multilingual Support
+      required: false
     - id: 14
-      name: job_satisfaction_why
-      label: Why job satisfaction?
-      hint: null
+      name: why_interested
+      label: Why Are You Interested in This Role?
+      hint: Briefly describe why you want to join our customer service team
       type: text
       options: []
       required: false
     - id: 15
-      name: job_satisfaction_what
-      label: What did you like most?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: job_satisfaction_what_not
-      label: What did you like least?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: work_location
-      label: Work location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: work_experience_years
-      label: How many years have you worked?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: salary_expected
-      label: Expected salary
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: salary_range
-      label: Salary Range
-      hint: null
+      name: consent_accuracy
+      label: I Confirm My Responses Are Accurate
+      hint: Select Yes to confirm the information you provided is true and complete
       type: select_one
       options:
-      - Below 20,000
-      - 20,000-30,000
-      - 30,000-40,000
-      - 40,000-50,000
-      - Above 50,000
+      - 'Yes'
+      - 'No'
       required: true
-    - id: 21
-      name: availability
-      label: Availability
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: job_position
-      label: Job position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: work_hours
-      label: Work hours
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: work_schedule
-      label: Work schedule
-      hint: null
-      type: text
-      options: []
-      required: false

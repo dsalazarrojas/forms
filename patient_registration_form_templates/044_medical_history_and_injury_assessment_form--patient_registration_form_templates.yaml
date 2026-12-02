@@ -15,65 +15,79 @@ inputSchema:
     title: Medical History And Injury Assessment Form
     pages:
     - id: 1
-      name: medical_history
-      label: medical_history
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: injury_details
-      label: injury_details
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter the patient's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_history_part_1
-      label: medical_history_part_1
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List any known allergies, including medications, foods, latex, or other allergens. Write "None known" if there are none.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: medical_history_part_2
-      label: medical_history_part_2
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List all medications currently being taken, including dosage, if known. Write "None" if the patient takes none.
       type: text
       options: []
       required: false
     - id: 5
-      name: medical_history_part_3
-      label: medical_history_part_3
-      hint: null
+      name: medical_conditions
+      label: Existing Medical Conditions
+      hint: Describe any ongoing health conditions (for example, diabetes, heart disease, asthma) that a clinician should know about.
       type: text
       options: []
       required: false
     - id: 6
-      name: injury_summary
-      label: injury_summary
-      hint: null
+      name: prior_surgeries
+      label: Prior Surgeries or Hospitalizations
+      hint: List any significant past surgeries or hospital stays, with approximate dates if known.
       type: text
       options: []
       required: false
     - id: 7
-      name: allergies
-      label: allergies
-      hint: null
+      name: injury_description
+      label: Injury Description
+      hint: Describe the injury being assessed, including when and how it happened.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: medications
-      label: medications
-      hint: null
+      name: injury_location
+      label: Injury Location
+      hint: Identify the body part or area affected by the injury.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: pain_level
+      label: Current Pain Level
+      hint: Rate the current pain on a scale of 0 (no pain) to 10 (worst possible pain).
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: symptoms
+      label: Symptoms Experienced
+      hint: List symptoms such as swelling, bruising, limited movement, numbness, or others, so the clinician can assess severity.
       type: text
       options: []
       required: false
-    - id: 9
-      name: medical_history_part_4
-      label: medical_history_part_4
-      hint: null
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information relevant to the injury or medical history.
       type: text
       options: []
       required: false

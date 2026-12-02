@@ -1,25 +1,29 @@
-# inspection_tracking_form - Help Guide
+# Inspection Tracking Form - Help Guide
+
 ## Purpose
-This form is used to track and record inspection data in a structured format. It captures information such as the form title, category, description, and other relevant details.
+This form is used by an inspector or maintenance team to record the results of an inspection and keep track of its status over time. It captures what was inspected, who performed it, when it happened, the overall result, findings, and any corrective action or follow-up needed. The completed record lets a team maintain an accurate history of inspections and ensure issues are resolved.
 
 ## How To Complete This Form
-- To complete this form, simply fill out the required fields with the relevant information for the inspection you are tracking. You can select from the provided options for fields like category and assigned tool. For fields like form title, description, and input file, you can type out your response.
+To complete this form, give the inspection a clear title, then select its type and record the date it was performed. Enter the inspector's name and what was inspected, choose the overall result, and describe the findings. Add corrective action and a follow-up date if needed, set the tracking status, and add any extra comments before submitting.
 
 ## Field-by-Field Explanation
-* **Inspection Tracking Form** (`form_title`, text, Optional): Enter a brief title of the inspection being tracked.
-* **Category** (`category`, select_one, Optional): Select a category for the inspection, such as "Inspection Forms" or "Tracking Forms".
-* **Description** (`description`, text, Optional): Enter a description of the inspection, including any relevant details or notes.
-* **Form 59192** (`form_id_59192`, number, Optional): Enter the ID number for Form 59192, if applicable.
-* **Form 72066** (`form_id_72066`, number, Optional): Enter the ID number for Form 72066, if applicable.
-* **Assigned Tool** (`assigned_tool`, select_one, Optional): Select the tool assigned to the inspection, such as "chatjimmy".
-* **Created At** (`created_at`, date, Optional): Enter the date and time the inspection was created.
-* **Output File** (`output_file`, note, Optional): Enter a note about the output file associated with this inspection.
-* **Description (2)** (`description`, text, Optional): This is another field for description, likely for additional context or details about the inspection.
-* **Input File 1** (`input_file_1`, text, Optional): Enter the contents of the input file 1, if applicable.
+### Identifying The Inspection
+- **Inspection Title** (text, required): Enter a short title for the inspection, such as "Quarterly Fire Safety Check," so the record is easy to identify later.
+- **Inspection Type** (select, required): Select the kind of inspection, such as Equipment, Facility, Safety, Quality, or Other.
+- **Inspection Date** (date, required): Select the date the inspection was performed.
+- **Inspector Name** (text, required): Enter the name of the person who carried out the inspection.
+- **Location Or Asset Inspected** (text, required): Enter the facility, equipment, or item that was inspected.
 
-## Tips
-* Make sure to fill out all required fields accurately and completely.
-* Select the correct category and assigned tool for the inspection.
-* If you need to add additional files or notes, use the "Output File" field to attach them.
-* Double-check the form title and description for clarity and accuracy.
-* If a field is not applicable or relevant to the inspection, leave it blank or select "Other" for the assigned tool field.
+### Results And Actions
+- **Overall Result** (select, required): Select Pass, Pass With Notes, or Fail.
+- **Findings Or Observations** (text, required): Describe what was found, including any issues or concerns identified.
+- **Corrective Action Taken** (text, optional): Note any corrective measures taken to address the issues found.
+- **Follow-Up Date** (date, optional): Select a date for re-inspection if follow-up is needed.
+- **Tracking Status** (select, required): Set the record's status to Open, In Progress, Completed, or Closed.
+- **Additional Comments** (note, optional): Add any other notes or context relevant to the inspection.
+
+## Before Publishing
+- Inspection records can be used to support safety or compliance work, so do not imply that filling out this form certifies compliance with any regulation or passes any audit. It is an internal tracking record; consult the appropriate authority or standards for what constitutes an officially compliant inspection.
+- This form records who did the inspection and what they found, so keep the inspector name, date, and findings required to preserve a reliable audit trail.
+- Inspection records may need to be retained for a defined period depending on your industry, so confirm your retention policy and keep this form consistent with how long records must be kept.
+- Make sure the Result and Status options match how your team actually tracks inspections so records stay consistent and searchable.

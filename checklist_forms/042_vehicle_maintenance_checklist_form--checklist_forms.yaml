@@ -1,65 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_maintenance_checklist_form
+    title: Fleet Vehicle Maintenance Checklist
     pages:
     - id: 1
       name: vehicle_make
-      label: Vehicle Make
-      hint: null
+      label: Vehicle Make and Model
+      hint: Enter the make and model of the vehicle being serviced, for example "Ford Transit 350".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: vehicle_year
       label: Vehicle Year
-      hint: null
+      hint: Enter the four-digit model year, for example 2021.
       type: number
       options: []
       required: true
     - id: 3
       name: maintenance_tasks
-      label: Maintenance Tasks
-      hint: null
+      label: Maintenance Tasks Performed
+      hint: Select every task completed during this service.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Oil and filter change
+      - Tire rotation and pressure check
+      - Brake inspection
+      - Fluid levels checked and topped up
+      - Battery test
+      - Lights and signals check
+      - Wiper blade replacement
+      - Air or cabin filter replacement
+      - Belt and hose inspection
+      - Other (describe below)
       required: true
     - id: 4
       name: maintenance_tasks_description
-      label: Description
-      hint: null
+      label: Work Details
+      hint: Add notes about the work performed, parts used, or any issues spotted that were not on the task list.
       type: text
       options: []
       required: false
     - id: 5
       name: maintenance_date
       label: Maintenance Date
-      hint: null
+      hint: Date the maintenance was performed.
       type: date
       options: []
       required: true
     - id: 6
       name: maintenance_time
-      label: Maintenance Time
-      hint: null
+      label: Completion Time
+      hint: Approximate time the work was finished, if you want it on the record.
       type: time
       options: []
       required: false
     - id: 7
       name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      label: Tools or Equipment Used
+      hint: List any special tools or diagnostic equipment used, if worth recording for this job.
       type: text
       options: []
       required: false
     - id: 8
       name: vehicle_maintenance_status
-      label: Vehicle Maintenance Status
-      hint: null
+      label: Vehicle Status After Maintenance
+      hint: Select the vehicle's status once this round of work is complete.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - Returned to service
+      - Awaiting further work
+      - Out of service
+      required: true

@@ -1,191 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: quarterly_business_review_form
+    title: Quarterly Business Review Form
     pages:
     - id: 1
       name: review_date
       label: Review Date
-      hint: null
+      hint: The date this quarterly review is held.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: client_name
       label: Client Name
-      hint: null
+      hint: The company or person this review is for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: review_period
       label: Review Period
-      hint: null
+      hint: The quarter this review covers.
       type: select_one
       options:
       - Quarter 1
       - Quarter 2
       - Quarter 3
       - Quarter 4
-      required: false
+      required: true
     - id: 4
       name: review_topic
-      label: Review Topic
-      hint: null
+      label: Review Topics
+      hint: Select every topic you covered in this session.
       type: select_multiple
       options:
       - Business Goals
       - Business Strategies
       - Client Feedback
       - Goal Alignment
-      required: false
+      - Financial Performance
+      - Marketing Performance
+      - Operations
+      required: true
     - id: 5
       name: review_outcome
       label: Review Outcome
-      hint: null
+      hint: A short summary of what the review accomplished.
       type: text
       options: []
       required: false
     - id: 6
       name: review_recommendations
       label: Review Recommendations
-      hint: null
+      hint: Actions you recommended during the review.
       type: text
       options: []
       required: false
     - id: 7
       name: review_next_steps
       label: Review Next Steps
-      hint: null
+      hint: Agreed next steps and who owns them.
       type: text
       options: []
       required: false
     - id: 8
       name: review_comments
       label: Review Comments
-      hint: null
-      type: note
+      hint: Additional notes about the session.
+      type: text
       options: []
       required: false
     - id: 9
       name: business_lead
       label: Business Lead
-      hint: null
+      hint: The primary business contact at the client.
       type: text
       options: []
       required: false
     - id: 10
       name: business_email
       label: Business Email
-      hint: null
+      hint: Email address for the primary business contact.
       type: email
       options: []
       required: false
     - id: 11
       name: business_address
       label: Business Address
-      hint: null
+      hint: The client's business address.
       type: text
       options: []
       required: false
     - id: 12
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: The day-to-day contact, if different from the business lead.
       type: text
       options: []
       required: false
     - id: 13
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Phone number for day-to-day contact.
       type: text
       options: []
       required: false
     - id: 14
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Email address for day-to-day contact.
       type: email
       options: []
       required: false
     - id: 15
       name: review_frequency
       label: Review Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: form_category
-      label: Form Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: form_description
-      label: Form Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: form_status
-      label: Form Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Disabled
-      required: false
-    - id: 23
-      name: form_version
-      label: Form Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: created_by
-      label: Created By
-      hint: null
+      hint: How often these reviews take place, if different from quarterly.
       type: text
       options: []
       required: false

@@ -4,207 +4,87 @@ inputSchema:
     title: Employee Work Schedule Survey
     pages:
     - id: 1
-      name: first_page
-      label: First Page
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: first_page_fields
-      label: First Page Fields
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the department or team you work in.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: availability_days
+      label: Days Available To Work
+      hint: Select all days of the week you are available to work.
       type: select_multiple
       options:
-      - Field 1
-      - Field 2
-      - Field 3
-      required: false
-    - id: 3
-      name: first_page_fields
-      label: First Page Fields
-      hint: This is an example hint
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
       required: true
     - id: 4
-      name: second_page
-      label: Second Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: second_page_fields
-      label: Second Page Fields
-      hint: null
-      type: select_multiple
-      options:
-      - Field 4
-      - Field 5
-      - Field 6
-      required: false
-    - id: 6
-      name: second_page_fields
-      label: Second Page Fields
-      hint: This is another example hint
+      name: preferred_shift
+      label: Preferred Shift
+      hint: Select the shift you prefer to work.
       type: select_one
       options:
-      - Option 4
-      - Option 5
-      - Option 6
+      - Morning
+      - Day
+      - Evening
+      - Night
+      - Flexible
       required: true
-    - id: 7
-      name: third_page
-      label: Third Page
-      hint: null
+    - id: 5
+      name: earliest_start_time
+      label: Earliest Available Start Time
+      hint: Enter the earliest time you can start a shift.
       type: time
+      options: []
+      required: false
+    - id: 6
+      name: latest_end_time
+      label: Latest Available End Time
+      hint: Enter the latest time you can end a shift.
+      type: time
+      options: []
+      required: false
+    - id: 7
+      name: max_hours_per_week
+      label: Maximum Hours Per Week
+      hint: Enter the maximum number of hours you can work in a week.
+      type: number
       options: []
       required: false
     - id: 8
-      name: third_page_fields
-      label: Third Page Fields
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: overtime_available
+      label: Available For Overtime
+      hint: Select whether you are available to work overtime when needed.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Sometimes
+      required: true
     - id: 9
-      name: fourth_page
-      label: Fourth Page
-      hint: null
-      type: email
+      name: fixed_commitments
+      label: Fixed Commitments
+      hint: List any fixed commitments that affect your availability, such as classes or caregiving.
+      type: text
       options: []
       required: false
     - id: 10
-      name: fourth_page_fields
-      label: Fourth Page Fields
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: fifth_page
-      label: Fifth Page
-      hint: null
-      type: select_one
-      options:
-      - Option 7
-      - Option 8
-      - Option 9
-      required: false
-    - id: 12
-      name: fifth_page_fields
-      label: Fifth Page Fields
-      hint: null
-      type: select_multiple
-      options:
-      - Field 7
-      - Field 8
-      - Field 9
-      required: false
-    - id: 13
-      name: sixth_page
-      label: Sixth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: sixth_page_fields
-      label: Sixth Page Fields
-      hint: null
-      type: select_multiple
-      options:
-      - Field 10
-      - Field 11
-      - Field 12
-      required: false
-    - id: 15
-      name: seventh_page
-      label: Seventh Page
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: seventh_page_fields
-      label: Seventh Page Fields
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: eighth_page
-      label: Eighth Page
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: eighth_page_fields
-      label: Eighth Page Fields
-      hint: null
-      type: select_multiple
-      options:
-      - Field 14
-      - Field 15
-      - Field 16
-      required: false
-    - id: 19
-      name: ninth_page
-      label: Ninth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: ninth_page_fields
-      label: Ninth Page Fields
-      hint: null
-      type: select_multiple
-      options:
-      - Field 17
-      - Field 18
-      - Field 19
-      required: false
-    - id: 21
-      name: tenth_page
-      label: Tenth Page
-      hint: null
-      type: select_one
-      options:
-      - Option 10
-      - Option 11
-      - Option 12
-      required: false
-    - id: 22
-      name: tenth_page_fields
-      label: Tenth Page Fields
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: eleventh_page
-      label: Eleventh Page
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: eleventh_page_fields
-      label: Eleventh Page Fields
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: twelfth_page
-      label: Twelfth Page
-      hint: null
+      name: availability_notes
+      label: Additional Notes
+      hint: Add anything else the scheduling team should know about your availability.
       type: text
       options: []
       required: false

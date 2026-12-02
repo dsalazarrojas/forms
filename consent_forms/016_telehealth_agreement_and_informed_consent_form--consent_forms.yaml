@@ -1,131 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: telehealth_agreement_and_informed_consent_form
+    title: Telehealth Agreement and Informed Consent Form
     pages:
     - id: 1
       name: patient_information
       label: Patient Information
-      hint: null
-      type: text
+      hint: Enter your full legal name, date of birth, and mailing address as they appear on your government-issued ID.
+      type: note
       options: []
       required: false
     - id: 2
       name: contact_information
       label: Contact Information
-      hint: null
-      type: text
+      hint: Provide the phone number and email address where your telehealth provider can reach you.
+      type: note
       options: []
       required: false
     - id: 3
       name: telehealth_agreement
       label: Telehealth Agreement
-      hint: null
+      hint: Type "I agree" to acknowledge that you have read the telehealth service terms.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: informed_consent
       label: Informed Consent
-      hint: null
+      hint: Type "I consent" to confirm you understand how telehealth works, including its benefits, risks, and privacy limits.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: patient_understanding
       label: Patient Understanding
-      hint: null
+      hint: In your own words, confirm that you understand the telehealth service you are consenting to receive.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: electronic_signature
-      label: Electronic Signature
-      hint: null
-      type: number
+      name: patient_signature
+      label: Patient Signature
+      hint: Type or sign your full legal name to confirm your consent to telehealth services.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: date_of_service
       label: Date of Service
-      hint: null
+      hint: Enter the date of your scheduled telehealth appointment.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: time_of_service
       label: Time of Service
-      hint: null
+      hint: Enter the scheduled start time of your telehealth appointment.
       type: time
       options: []
-      required: false
+      required: true
     - id: 9
       name: service_location
       label: Service Location
-      hint: null
+      hint: Enter where you will join the appointment, such as your home address or a clinic room.
       type: text
       options: []
       required: false
     - id: 10
       name: telehealth_provider
       label: Telehealth Provider
-      hint: null
+      hint: Enter the full name of the provider who will conduct your telehealth visit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: telehealth_agreement_terms
       label: Telehealth Agreement Terms
-      hint: null
+      hint: Read the full telehealth agreement terms provided by your provider before signing this form.
       type: text
       options: []
       required: false
     - id: 12
       name: emergency_contact
       label: Emergency Contact
-      hint: null
+      hint: Enter the name and phone number of someone your provider can reach in an emergency.
       type: text
       options: []
       required: false
     - id: 13
       name: contact_information_agreement
       label: Contact Information Agreement
-      hint: null
+      hint: Type "I agree" to confirm we may contact you using the phone number and email address you provided.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: consent_signature_date
       label: Consent Signature Date
-      hint: null
+      hint: Enter today's date when you sign this consent form.
       type: date
       options: []
-      required: false
+      required: true
     - id: 15
-      name: electronic_signature
-      label: Electronic Signature
-      hint: null
+      name: provider_signature
+      label: Provider Signature
+      hint: Sign to confirm you discussed the telehealth agreement with the patient and obtained their consent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: date
-      label: Date
-      hint: null
+      name: provider_signature_date
+      label: Provider Signature Date
+      hint: Enter the date the provider signs this form.
       type: date
       options: []
-      required: false
+      required: true
     - id: 17
-      name: time
-      label: Time
-      hint: null
+      name: provider_signature_time
+      label: Provider Signature Time
+      hint: Enter the time the provider signs this form.
       type: time
       options: []
-      required: false
+      required: true
     - id: 18
-      name: telehealth_provider_signature
-      label: Telehealth Provider Signature
-      hint: null
+      name: witness_signature
+      label: Witness Signature
+      hint: 'Optional: a witness may sign here if your organization''s policy requires one for consent.'
       type: text
       options: []
       required: false

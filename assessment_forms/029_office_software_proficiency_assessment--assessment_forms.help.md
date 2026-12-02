@@ -1,24 +1,33 @@
-# office_software_proficiency_assessment - Help Guide
+# Office Software Proficiency Assessment — Help Guide
+
 ## Purpose
-The office software proficiency assessment form is used to evaluate an individual's proficiency in office software, including Microsoft Office, to provide feedback or training recommendations.
+
+This assessment measures how comfortable and capable a person is with common office software so a manager, instructor, or training coordinator can plan appropriate support. It is used with employees, students, or new hires before assigning work that requires Word, Excel, PowerPoint, or Outlook, and it collects self-rated proficiency plus background context and learning goals.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your User ID, which is required for tracking and referencing your assessment results.
-2. Answer the office software proficiency assessment questions, which will help us understand your current level of expertise.
-3. Select your proficiency level in office software, which will help us understand your strengths and areas for improvement.
-4. Identify your office software skills, which will help us understand what you're proficient in.
-5. Enter the date of your assessment, which will help us track your progress over time.
+Answer for yourself based on what you can do without help today. Be honest — the goal is to match training to your current level, not to score perfectly. Complete the identity fields at the top, rate each application separately, then add any goals or comments that would help your reviewer recommend next steps.
 
 ## Field-by-Field Explanation
-* **User ID** (`user_id`, `number`, required): Enter your unique User ID, which is required for tracking and referencing your assessment results.
-* **Office Software Proficiency Assessment** (`office_software_proficiency_assessment`, `text`, required): This field is for providing additional context or comments about your office software proficiency assessment.
-* **Software Proficiency Assessment** (`software_proficiency_assessment`, `date`, required): Enter the date of your assessment, which will help us track your progress over time.
-* **Office Software Proficiency** (`office_software_proficiency`, `select_one`, required): Select "Yes" to indicate you are proficient in office software or "No" to indicate you are not proficient.
-* **Office Software Skills** (`office_software_skills`, `select_one`, required): Select the office software skills you are proficient in, such as "Software", "Office", "Application", "Skills", "Microsoft", "Word", "Excel", "Outlook", or "Access".
-* **Assessment Date** (`assessment_date`, `date`, required): Enter the date of your assessment, which will help us track your progress over time.
-* **Software Skills Assessment** (`software_skills_assessment`, `select_one`, required): Select "Office", "Software", "Application", "Skills", "Proficiency".
-* **Office Software Proficiency 2** (`office_software_proficiency_2`, `select_one`, required): Select "Yes" to indicate you are proficient in office software or "No" to indicate you are not proficient.
-* **Office Software Proficiency 3** (`office_software_proficiency_3`, `select_multiple`, required): Select all the office software skills you are proficient in, such as "Yes" for "Software", "Office", "Application", "Skills", "Microsoft", "Word", "Excel", "Outlook", or "Access".
-* **Office Software Proficiency 4** (`office_software_proficiency_4`, `text`, required): This field is for providing additional context or comments about your office software proficiency assessment.
+
+* **Participant Name** (`participant_name`, `text`, required): Your full name for the assessment record.
+* **Participant Email** (`participant_email`, `email`, required): Address where feedback or a training plan can be sent.
+* **Department or Role** (`department_or_role`, `text`, optional): Your team or job title so results can be grouped correctly.
+* **Assessment Date** (`assessment_date`, `date`, required): The day you completed the self-rating.
+* **Microsoft Word Proficiency** (`word_proficiency`, `select_one`, required): Self-rating from No Experience to Expert based on creating, formatting, and collaborating on documents.
+* **Microsoft Excel Proficiency** (`excel_proficiency`, `select_one`, required): Self-rating covering data entry, formulas, tables, and charts.
+* **Microsoft PowerPoint Proficiency** (`powerpoint_proficiency`, `select_one`, required): Self-rating for building and delivering presentations.
+* **Microsoft Outlook Proficiency** (`outlook_proficiency`, `select_one`, required): Self-rating for email, calendar, and contacts.
+* **Overall Office Software Comfort** (`overall_comfort`, `select_one`, required): A single summary of how comfortable you feel handling everyday office tasks.
+* **Years Using Office Software** (`years_using_office_software`, `number`, optional): Approximate years of regular use, as a number.
+* **Training Goals** (`training_goals`, `text`, optional): Specific skills you want to learn, for example pivot tables or mail merge.
+* **Additional Comments** (`additional_comments`, `text`, optional): Any other context a reviewer should know.
+
+## Before publishing
+
+Tailor the four application ratings to the tools you actually use — if your organization does not use Outlook or Access, replace that item rather than leaving a misleading question. This is a self-reported survey, not a certification exam, so do not describe results as a verified qualification or use them as the sole basis for hiring or promotion decisions. Keep proficiency data where your existing HR or training records are stored and respect your retention policy, and review the training-goals field so you are prepared to follow up with relevant resources after collecting responses.
+
+## Tips
+
+* Use the same five-point scale wording everywhere so comparisons across applications are meaningful.
+* Make the email field required only if you actually send results back — otherwise set it optional to reduce friction.

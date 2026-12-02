@@ -4,191 +4,158 @@ inputSchema:
     title: Digital Learning Experience Survey
     pages:
     - id: 1
-      name: user_name
-      label: User Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: role
+      label: Which best describes you?
+      hint: Choose the option that fits the person completing this survey.
+      type: select_one
+      options:
+      - Student
+      - Teacher
+      - Parent or guardian
+      required: true
     - id: 2
-      name: school_name
-      label: school_name
-      hint: null
+      name: user_name
+      label: Your name
+      hint: Your name is optional. Leave it blank if you prefer to answer anonymously.
       type: text
       options: []
       required: false
     - id: 3
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: school_name
+      label: School name
+      hint: The school or institution you are associated with.
+      type: text
       options: []
       required: false
     - id: 4
       name: course_title
-      label: course_title
-      hint: null
+      label: Course or class you took
+      hint: The online course on which this survey is focused.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: teaching_style
-      label: teaching_style
-      hint: null
-      type: text
+      name: email
+      label: Email address
+      hint: Only fill this in if you are happy to be contacted about your answers.
+      type: email
       options: []
       required: false
     - id: 6
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: survey_date
-      label: survey_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: survey_time
-      label: survey_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: teaching_experience
-      label: teaching_experience
-      hint: null
+      name: content_clarity
+      label: The course materials were clear and well organized.
+      hint: Rate how easy the materials were to follow.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
+    - id: 7
+      name: instruction_clarity
+      label: My teacher communicated clearly in the online environment.
+      hint: Rate how clearly instructions and explanations came across.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
+    - id: 8
+      name: technical_reliability
+      label: I had few technical problems with the learning platform.
+      hint: Rate how reliably the platform and tools worked for you.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
+    - id: 9
+      name: engagement
+      label: Compared with in-person lessons, I felt engaged in my digital learning experience.
+      hint: Choose the option that best describes how engaged you felt.
+      type: select_one
+      options:
+      - Much more engaged
+      - Somewhat more engaged
+      - About the same
+      - Somewhat less engaged
+      - Much less engaged
+      required: true
     - id: 10
-      name: teaching_experience_other
-      label: teaching_experience_other
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: support_satisfaction
+      label: How satisfied were you with the technical follow-up support?
+      hint: Rate the help you received when the platform or a device did not work.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 11
-      name: agree
-      label: agree
-      hint: null
+      name: challenges
+      label: What made your digital learning experience difficult?
+      hint: Choose every issue you ran into during the course.
       type: select_multiple
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
+      - Internet or device problems
+      - Confusing instructions
+      - Too much screen time
+      - Distraction at home
+      - Less contact with classmates
+      - It worked well for me
       required: false
     - id: 12
-      name: other_agree
-      label: other_agree
-      hint: null
+      name: worked_well
+      label: What worked well in your digital learning experience?
+      hint: Share the tools, lessons, or approaches that helped you learn.
       type: text
       options: []
       required: false
     - id: 13
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: improvements
+      label: What would improve your digital learning experience?
+      hint: Suggest anything that would make learning online easier or better for you.
+      type: text
       options: []
       required: false
     - id: 14
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: confirm_email
-      label: confirm_email
-      hint: null
+      name: overall_rating
+      label: Overall, how was your digital learning experience?
+      hint: Give one overall rating for the course as a whole.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 16
-      name: confirm_email_other
-      label: confirm_email_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: confirm_phone
-      label: confirm_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: confirm_phone_other
-      label: confirm_phone_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: other_phone
-      label: other_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: school_phone
-      label: school_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: agree_phone
-      label: agree_phone
-      hint: null
-      type: select_multiple
+      - Poor
+      - Fair
+      - Good
+      - Very good
+      - Excellent
+      required: true
+    - id: 15
+      name: recommend
+      label: How likely are you to recommend this digital learning experience?
+      hint: Only your opinion matters, so there is no right answer.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      required: false
-    - id: 23
-      name: other_agree_phone
-      label: other_agree_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: note
-      label: note
-      hint: null
+      - Very unlikely
+      - Unlikely
+      - Neutral
+      - Likely
+      - Very likely
+      required: true
+    - id: 16
+      name: feedback
+      label: Additional comments
+      hint: Add anything else you want the school or teaching team to know.
       type: note
-      options: []
-      required: false
-    - id: 25
-      name: confirm_phone
-      label: confirm_phone
-      hint: null
-      type: text
       options: []
       required: false

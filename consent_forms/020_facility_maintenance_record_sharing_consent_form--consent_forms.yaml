@@ -1,216 +1,219 @@
 inputSchema:
   type: object
   properties:
-    title: facility_maintenance_record_sharing_consent_form
+    title: Facility Maintenance Record Sharing Consent Form
     pages:
     - id: 1
       name: facility_maintenance_record_sharing_consent
-      label: Facility Maintenance Record Sharing Consent Form
-      hint: null
+      label: Full Name
+      hint: Name of the facility owner or manager giving consent to share maintenance records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: facility_maintenance_record_sharing_consent_checkbox
-      label: facility maintenance prophets
-      hint: null
+      label: Records That May Be Shared
+      hint: Select every category of maintenance record you agree to share.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Maintenance and repair logs
+      - Inspection reports
+      - Service contracts and invoices
+      - Equipment warranties
+      - Work schedules
+      required: true
     - id: 3
       name: facility_maintenance_record_sharing_consent_date
-      label: facility maintenance record sharing date
-      hint: null
+      label: Consent Date
+      hint: The date you sign this consent.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: facility_maintenance_record_sharing_consent_time
-      label: facility maintenance record sharing time
-      hint: null
+      label: Consent Time
+      hint: Optional - the time of day you signed, for a precise audit trail.
       type: time
       options: []
       required: false
     - id: 5
       name: facility_maintenance_record_sharing_consent_note
-      label: Facility Maintenance Record Sharing Consent Note
-      hint: null
+      label: What You Are Consenting To
+      hint: This form lets named teams and organizations view the maintenance records you select below. Answer each question individually - your answers control exactly what may be shared.
       type: note
       options: []
       required: false
     - id: 6
       name: facility_maintenance_record_sharing_consent_email
-      label: facility maintenance record sharing consent email
-      hint: null
+      label: Your Email Address
+      hint: Used to send you a copy of this consent and any sharing notifications you request.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: prophets
-      label: Facility Maintenance Record Sharing Consent Prophets
-      hint: null
+      label: How Long Consent Stays Valid (Months)
+      hint: Number of months this consent remains valid before it must be renewed.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: facility_maintenance_record_sharing_consent_phone
-      label: Facility Maintenance Record Sharing Consent Phone
-      hint: null
+      label: Your Phone Number
+      hint: Optional - lets the records office call you with questions about this consent.
       type: text
       options: []
       required: false
     - id: 9
       name: facility_maintenance_record_sharing_consent_checkbox_2
-      label: facility maintenance record sharing consent checkbox 2
-      hint: null
+      label: May share with on-site maintenance contractors?
+      hint: Select Yes to let hired repair and maintenance contractors view the selected records.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 10
       name: facility_maintenance_record_sharing_consent_checkbox_3
-      label: facility maintenance record sharing consent checkbox 3
-      hint: null
+      label: May share with the property management company?
+      hint: Select Yes to let the managing agent view the selected records.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 11
       name: facility_maintenance_record_sharing_consent_checkbox_4
-      label: facility maintenance record sharing consent checkbox 4
-      hint: null
+      label: May share with tenants or residents?
+      hint: Select Yes to let tenants or residents see records that concern their units.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 12
       name: facility_maintenance_record_sharing_consent_checkbox_5
-      label: facility maintenance record sharing consent checkbox 5
-      hint: null
+      label: May share with your insurance provider?
+      hint: Select Yes to let your insurer view the selected records for claims or reviews.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 13
       name: facility_maintenance_record_sharing_consent_checkbox_6
-      label: facility maintenance record sharing consent checkbox 6
-      hint: null
+      label: May share with external auditors?
+      hint: Select Yes to let appointed auditors view the selected records.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 14
       name: facility_maintenance_record_sharing_consent_checkbox_7
-      label: facility maintenance record sharing consent checkbox 7
-      hint: null
+      label: May share with government or safety inspectors?
+      hint: Select Yes to let official inspectors view the selected records during inspections.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 15
       name: facility_maintenance_record_sharing_consent_checkbox_8
-      label: facility maintenance record sharing consent checkboxประก
-      hint: null
+      label: May share with utility providers?
+      hint: Select Yes to let utility companies view records relevant to service and metering.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 16
       name: facility_maintenance_record_sharing_consent_checkbox_9
-      label: facility maintenance record sharing consent checkbox 9
-      hint: null
+      label: May share with your security service provider?
+      hint: Select Yes to let the security company view records relevant to access and incidents.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 17
       name: facility_maintenance_record_sharing_consent_checkbox_10
-      label: facility maintenance record sharing consent checkbox 10
-      hint: null
+      label: May share with equipment manufacturers for warranty claims?
+      hint: Select Yes to let manufacturers view service history when handling warranty claims.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 18
       name: facility_maintenance_record_sharing_consent_checkbox_11
-      label: facility maintenance record sharing consent checkbox 11
-      hint: null
+      label: May records be delivered by email?
+      hint: Select Yes to allow the selected records to be sent as email attachments or links.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 19
       name: facility_maintenance_record_sharing_consent_checkbox_12
-      label: facility maintenance record sharing consent checkbox 12
-      hint: null
+      label: May records be delivered by mail or hand delivery?
+      hint: Select Yes to allow printed copies of the selected records to be mailed or delivered.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 20
       name: facility_maintenance_record_sharing_consent_checkbox_13
-      label: facility maintenance record sharing consent checkbox 13
-      hint: null
+      label: May shared records include costs and invoice amounts?
+      hint: Select Yes if pricing information may be included in shared records.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 21
       name: facility_maintenance_record_sharing_consent_checkbox_14
-      label: facility maintenance record sharing consent checkbox 14
-      hint: null
+      label: May shared records include equipment serial and model numbers?
+      hint: Select Yes if equipment identification details may be included in shared records.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 22
       name: facility_maintenance_record_sharing_consent_checkbox_15
-      label: facility maintenance record sharing consent checkbox 15
-      hint: null
+      label: Notify me each time records are shared?
+      hint: Select Yes if you want an email notification whenever the selected records are released.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 23
       name: facility_maintenance_record_sharing_consent_checkbox_16
-      label: facility maintenance record sharing consent checkbox 16
-      hint: null
+      label: Does this consent replace earlier consents you gave?
+      hint: Select Yes if this form supersedes any previous record-sharing consent you signed.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 24
       name: facility_maintenance_record_sharing_consent_checkbox_17
-      label: facility maintenance record sharing consent checkbox 17
-      hint: null
+      label: Are you authorized to consent to sharing these records?
+      hint: Select Yes to confirm you are the facility owner, manager, or otherwise authorized to decide on these records.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 25
       name: facility_maintenance_record_sharing_consent_checkbox_18
-      label: facility maintenance record sharing consent checkbox 18
-      hint: null
+      label: Do you understand you can withdraw this consent at any time in writing?
+      hint: Select Yes to acknowledge that written notice to the records office ends this consent going forward.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true

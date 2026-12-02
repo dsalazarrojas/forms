@@ -1,40 +1,47 @@
 # Passenger Disclosure And Attestation To The United States Of America - Help Guide
+
 ## Purpose
-This form is designed to collect information from passengers traveling to or from the United States of America. It guides passengers through the necessary steps and requirements for their travel, including following CDC guidelines and contacting aircraft operators. The form helps passengers understand their responsibilities and obligations related to their travel.
+
+This form collects a passenger's disclosure and attestation of their identity and travel details when flying to or from the United States of America. It is completed by the passenger (or on behalf of a passenger) before travel, and it gathers the traveler's name, date of birth, travel document, itinerary, and a signed attestation that the information provided is true and complete. It helps the responsible airline, aircraft operator, or travel organization confirm passenger details and record the attestation in one place.
 
 ## How To Complete This Form
-- To start, please ensure you have all the required information and documentation ready.
-- Begin by filling out the form, providing all the necessary details as prompted.
-- Review each section carefully to ensure you have completed all the required fields.
-- Once you have finished, the form will automatically generate a PDF document that summarizes your submission.
+
+1. Have the passenger's travel documents and itinerary ready before you start.
+2. Enter the passenger's full legal name exactly as it appears on their travel documents.
+3. Select the travel document type and enter its number, plus the country of citizenship.
+4. Enter the airline or aircraft operator, flight number, and travel date.
+5. Enter the departure and destination cities.
+6. Read the disclosure and attestation statement carefully before answering.
+7. Type the passenger's full name as the electronic signature and confirm today's date.
+8. Review everything before submitting.
 
 ## Field-by-Field Explanation
-### **Passenger Disclosure And Attestation To The United States Of America (1)** (`first_page`, text, not required)
-This is the first page of the form, which serves as a general introduction to the passenger disclosure and attestation process. 
 
-### **Follow CDC Requirements (2)** (`passenger_disclosure_and_attestation_to_the_united_states_of_america_form`, text, not required)
-This field is for passengers to confirm they are following the guidelines and requirements set forth by the Centers for Disease Control and Prevention (CDC).
+* **Passenger Full Name** (text, required): The passenger's full legal name, exactly as printed on the travel document.
+* **Date of Birth** (date, required): The passenger's date of birth.
+* **Travel Document Type** (select one, required): The document used for travel — passport, passport card, permanent resident card, or other.
+* **Travel Document Number** (text, required): The number printed on the document selected above.
+* **Country of Citizenship** (text, required): The passenger's country or countries of citizenship.
+* **Airline or Aircraft Operator** (text, required): The airline or operator the passenger is flying with.
+* **Flight Number** (text, required): The flight number for this itinerary.
+* **Date of Travel** (date, required): The date the passenger departs.
+* **Departure City** (text, required): The city and country of departure.
+* **Destination City** (text, required): The city and country of destination.
+* **Disclosure and Attestation Statement** (select one, required): The passenger confirms the information is true, complete, and correct to the best of their knowledge, and understands that false statements can have legal consequences. The passenger must choose "I agree" for the form to be valid.
+* **Electronic Signature** (text, required): The passenger's full name typed as their electronic signature.
+* **Form Completion Date** (date, required): The date the form is being completed.
 
-### **Airlines And Aircraft Operators (3)** (`passenger_disclosure_and_attestation_to_the_united_states_of_america_form`, text, not required)
-Here, passengers can provide information about the airlines and operators they are traveling with, if applicable.
+## Tips
 
-### **This Form Turns Submissions Into PDFs Automatically (4)** (`passenger_disclosure_and_attestation_to_the_united_states_of_america_form`, text, not required)
-This option indicates that the form automatically generates a PDF document after submission. 
+* Match the name and travel document number exactly to the passenger's document — small differences can cause problems at check-in.
+* Enter the flight details as shown on the itinerary or booking confirmation.
+* Only the passenger (or someone authorized by them) should attest to the information.
+* If any detail is uncertain, confirm it against the travel documents before submitting.
 
-### **No Coding Required (5)** (`passenger_disclosure_and_attestation_to_the_united_states_of_america_form`, text, not required)
-This field provides reassurance that there is no need for passengers to have coding knowledge or experience to use the form. 
+## Before publishing
 
-### **This Form Meets CDC Requirements (6)** (`passenger_disclosure_and_attestation_to_the_united_states_of_america_form`, text, not required)
-Passengers can confirm here that the form meets the requirements set by the CDC. 
-
-### **Use For Free (7)** (`passenger_disclosure_and_attestation_to_the_united_states_of_america_form`, text, not required)
-This field allows passengers to acknowledge that they can use the form without incurring any costs. 
-
-### **No CDC Form Found Here (8)** (`passenger_disclosure_and_attestation_to_the_united_states_of_america_form`, text, not required)
-Passengers can provide information on not finding a relevant CDC form, if applicable. 
-
-### **Contact Aircraft Operator Or Airline (9)** (`passenger_disclosure_and_attestation_to_the_united_states_of_america_form`, text, not required)
-Here, passengers can provide contact information for the aircraft operator or airline they are traveling with. 
-
-### **This Form Helps Passengers With Any Questions Or Concerns (10)** (`passenger_disclosure_and_attestation_to_the_united_states_of_america_form`, text, not required)
-This field provides reassurance that the form is a resource for passengers who may have questions or concerns about their travel.
+* **Not an official government form:** This form is not the official U.S. government disclosure/attestation form and is not issued or endorsed by any government agency. Do not claim it meets CDC or any other regulatory requirement — the airline, aircraft operator, or receiving agency determines which attestation requirements apply to each itinerary.
+* **Legal effect of the attestation:** Attestation statements carry legal weight. Have an attorney or the responsible travel authority review the statement text before publishing to make sure it matches what your operation actually requires.
+* **False statement warning:** Because signing a false attestation can have legal consequences, keep the attestation language explicit and make sure the passenger cannot submit the form without agreeing to it.
+* **Data handling:** Passport numbers and dates of birth are sensitive personal data. Store submissions securely, limit who can view them, and follow the applicable data protection rules for the jurisdictions involved.
+* **Keep requirements current:** Travel and public-health requirements change. Review this form whenever requirements change to confirm the fields still match what the airline or authorities currently ask for.

@@ -16,218 +16,211 @@ inputSchema:
     pages:
     - id: 1
       name: general_information
-      label: General Information
-      hint: null
+      label: Patient General Information
+      hint: "Enter the patient's basic details as recorded in your chart (name, date of birth, sex, and any internal identifier)."
       type: text
       options: []
       required: false
     - id: 2
       name: sleep_habits
       label: Sleep Habits
-      hint: null
+      hint: "Summarize the patient's typical routine: usual bedtime, total sleep time, and how consistent the schedule is."
       type: text
       options: []
       required: false
     - id: 3
       name: medical_history
       label: Medical History
-      hint: null
+      hint: "List relevant current diagnoses, medications, surgeries, or chronic conditions that can affect sleep."
       type: text
       options: []
       required: false
     - id: 4
       name: sleep_quality
       label: Sleep Quality
-      hint: null
+      hint: "Describe perceived quality: trouble falling asleep, staying asleep, or waking up unrefreshed."
       type: text
       options: []
       required: false
     - id: 5
       name: sleep_environment
       label: Sleep Environment
-      hint: null
+      hint: "Note environmental factors such as noise, light, room temperature, sleeping arrangements, or shared space."
       type: text
       options: []
       required: false
     - id: 6
       name: sleep_diagnosis
-      label: Sleep Diagnosis
-      hint: null
+      label: Working Sleep Diagnosis
+      hint: "Record the working or suspected sleep diagnosis, including the supporting reasoning."
       type: text
       options: []
       required: false
     - id: 7
-      name: sleep_disorder_diagnosis_form_physician_comments
-      label: Physician Comments
-      hint: null
+      name: chief_complaint
+      label: Chief Sleep Complaint
+      hint: "Enter the reason for this visit in the patient's own words, briefly."
       type: text
       options: []
       required: false
     - id: 8
-      name: sleep_disorder_diagnosis_form_physician_comments_2
-      label: Additional Comments
-      hint: null
+      name: sleep_latency
+      label: Time to Fall Asleep
+      hint: "Approximate time in minutes it takes the patient to fall asleep, if known."
       type: text
       options: []
       required: false
     - id: 9
-      name: sleep_disorder_diagnosis_form_physician_comments_3
-      label: Physician Comments 2
-      hint: null
+      name: night_wakings
+      label: Night Wakings
+      hint: "Note how often the patient wakes during the night and the usual reason."
       type: text
       options: []
       required: false
     - id: 10
-      name: sleep_disorder_diagnosis_form_physician_comments_4
-      label: Additional Comments 2
-      hint: null
+      name: early_wakings
+      label: Early-Morning Waking
+      hint: "Note whether the patient wakes earlier than intended and how that affects the day."
       type: text
       options: []
       required: false
     - id: 11
-      name: sleep_disorder_diagnosis_form_physician_comments_5
-      label: Physician Comments 3
-      hint: null
+      name: daytime_sleepiness
+      label: Daytime Sleepiness
+      hint: "Describe daytime sleepiness, fatigue, or unintended napping, including any scale score if used."
       type: text
       options: []
       required: false
     - id: 12
-      name: sleep_disorder_diagnosis_form_physician_comments_6
-      label: Additional Comments 3
-      hint: null
+      name: snoring_breathing
+      label: Snoring and Breathing Pauses
+      hint: "Record reported snoring, witnessed pauses, gasping, or choking at night."
       type: text
       options: []
       required: false
     - id: 13
-      name: sleep_disorder_diagnosis_form_physician_comments_7
-      label: Physician Comments 4
-      hint: null
+      name: restless_legs
+      label: Restless Legs and Movement
+      hint: "Note restless legs, leg sensations at rest, or periodic limb movements reported by the patient or bed partner."
       type: text
       options: []
       required: false
     - id: 14
-      name: sleep_disorder_diagnosis_form_physician_comments_8
-      label: Additional Comments 4
-      hint: null
+      name: sleep_schedule
+      label: Sleep Schedule and Shift Work
+      hint: "Note irregular schedules, shift work, or frequent schedule changes."
       type: text
       options: []
       required: false
     - id: 15
-      name: sleep_disorder_diagnosis_form_physician_comments_9
-      label: Physician Comments 5
-      hint: null
+      name: caffeine_alcohol
+      label: Caffeine, Alcohol, and Substances
+      hint: "Summarize intake of caffeine, alcohol, or other substances close to bedtime or during the day."
       type: text
       options: []
       required: false
     - id: 16
-      name: sleep_disorder_diagnosis_form_physician_comments_10
-      label: Additional Comments 5
-      hint: null
+      name: medications
+      label: Sleep-Relevant Medications
+      hint: "List current medications, prescribed or over-the-counter, that could influence sleep."
       type: text
       options: []
       required: false
     - id: 17
-      name: sleep_disorder_diagnosis_form_physician_comments_11
-      label: Physician Comments 6
-      hint: null
+      name: previous_sleep_studies
+      label: Previous Sleep Studies
+      hint: "Summarize any prior sleep study findings (overnight test, actigraphy, home test) and their dates if available."
       type: text
       options: []
       required: false
     - id: 18
-      name: sleep_disorder_diagnosis_form_physician_comments_12
-      label: Additional Comments 6
-      hint: null
+      name: previous_treatments
+      label: Previous Treatments
+      hint: "Record prior treatments tried (CPAP, oral appliances, CBT-I, medications), their duration, and outcome."
       type: text
       options: []
       required: false
     - id: 19
-      name: sleep_disorder_diagnosis_form_physician_comments_7
-      label: Physician Comments 7
-      hint: null
+      name: family_history
+      label: Family History of Sleep Disorders
+      hint: "Note diagnosed sleep disorders in immediate family members, including sleep apnea or insomnia."
       type: text
       options: []
       required: false
     - id: 20
-      name: sleep_disorder_diagnosis_form_physician_comments_8
-      label: Additional Comments 7
-      hint: null
+      name: mood_and_stress
+      label: Mood, Anxiety, and Stress
+      hint: "Note mood, anxiety, or stress factors that may relate to the sleep complaints."
       type: text
       options: []
       required: false
     - id: 21
-      name: sleep_disorder_diagnosis_form_physician_comments_9
-      label: Physician Comments 8
-      hint: null
+      name: assessment_summary
+      label: Assessment Summary
+      hint: "Summarize the overall clinical impression based on the history collected above."
       type: text
       options: []
       required: false
     - id: 22
-      name: sleep_disorder_diagnosis_form_physician_comments_10
-      label: Additional Comments 8
-      hint: null
+      name: differential_diagnosis
+      label: Differential Diagnosis
+      hint: "List the differential diagnoses considered for this patient."
       type: text
       options: []
       required: false
     - id: 23
-      name: sleep_disorder_diagnosis_form_physician_comments_11
-      label: Physician Comments 9
-      hint: null
+      name: investigations_plan
+      label: Investigations Plan
+      hint: "Note planned investigations such as an overnight sleep study, home test, actigraphy, or laboratory tests."
       type: text
       options: []
       required: false
     - id: 24
-      name: sleep_disorder_diagnosis_form_physician_comments_12
-      label: Additional Comments 9
-      hint: null
+      name: treatment_plan
+      label: Treatment Plan
+      hint: "Outline the recommended treatment plan, including lifestyle changes, therapy, or medications considered."
       type: text
       options: []
       required: false
     - id: 25
-      name: sleep_disorder_diagnosis_form_physician_comments_13
-      label: Physician Comments 10
-      hint: null
+      name: referral_plan
+      label: Referral Plan
+      hint: "Document any referral to a sleep specialist or other provider."
       type: text
       options: []
       required: false
     - id: 26
-      name: sleep_disorder_diagnosis_form_physician_comments_14
-      label: Additional Comments 10
-      hint: null
+      name: follow_up_plan
+      label: Follow-Up Plan
+      hint: "Note when and how follow-up will be done and what will be reassessed."
       type: text
       options: []
       required: false
     - id: 27
-      name: sleep_disorder_diagnosis_form_physician_comments_15
-      label: Physician Comments 11
-      hint: null
+      name: physician_signature
+      label: Physician Name
+      hint: "Name of the physician completing this form."
       type: text
       options: []
       required: false
     - id: 28
-      name: sleep_disorder_diagnosis_form_physician_comments_16
-      label: Additional Comments 11
-      hint: null
-      type: text
+      name: record_date
+      label: Record Date
+      hint: "Date this evaluation record was completed."
+      type: date
       options: []
-      required: false
+      required: true
     - id: 29
-      name: sleep_disorder_diagnosis_form_physician_comments_17
-      label: Physician Comments 12
-      hint: null
+      name: physician_notes
+      label: Physician Notes
+      hint: "Add any other clinical notes not covered by the sections above."
       type: text
       options: []
       required: false
     - id: 30
-      name: sleep_disorder_diagnosis_form_physician_comments_18
-      label: Additional Comments 12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: sleep_disorder_diagnosis_form_physician_comments_19
-      label: Physician Comments 13
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: "Enter administrative or follow-up notes, or leave empty if not needed."
       type: text
       options: []
       required: false

@@ -1,194 +1,155 @@
 inputSchema:
   type: object
   properties:
-    title: part_time_employee_onboarding_form
+    title: Part-Time Employee Onboarding Form
     pages:
     - id: 1
-      name: new_employee_info
-      label: New Employee Information
-      hint: null
-      type: text
+      name: form_intro
+      label: Part-Time Employee Onboarding
+      hint: This form is completed by HR to register a new part-time employee. Collect the personal, job, pay, and emergency contact details below. Fields marked required must be complete before the employee record is created.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: full_name
+      label: Full name
+      hint: The employee's full legal name, for example Jane M. Rodriguez.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: emergency_contact_info
-      label: Emergency Contact Information
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: email
+      label: Email address
+      hint: The employee's work or personal email, for example jane.rodriguez@example.com.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: emergency_contact_relationship
-      label: Relationship to Employee
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: phone
+      label: Phone number
+      hint: A phone number where the employee can be reached, for example 1 555 123 4567.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of birth
+      hint: The employee's date of birth in YYYY-MM-DD format, used for payroll and records.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: emergency_contact_relationship_other
-      label: Is emergency contact a family member?
-      hint: null
+      name: address
+      label: Street address
+      hint: The employee's current residential address, including city and postal code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: emergency_contacts
-      label: List Emergency Contacts
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: employee_info
-      label: Employee Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: job_title
-      label: Job Title
-      hint: null
+      label: Job title
+      hint: The part-time position being filled, for example Retail Associate or Administrative Assistant.
       type: text
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 8
       name: department
       label: Department
-      hint: null
+      hint: The department or team the employee will join, for example Sales or Customer Support.
       type: text
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 9
       name: manager_name
-      label: Manager Name
-      hint: null
+      label: Manager's name
+      hint: The name of the manager the employee will report to.
       type: text
+      options: []
+      required: true
+    - id: 10
+      name: start_date
+      label: Start date
+      hint: The employee's first working day, in YYYY-MM-DD format.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: end_date
+      label: End date (if fixed term)
+      hint: The last day of employment if this is a fixed-term position. Leave blank for an ongoing position.
+      type: date
       options: []
       required: false
     - id: 12
-      name: manager_title
-      label: Manager's Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: pay_rate
-      label: Pay Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: employee_status
-      label: Employee Status
-      hint: null
+      name: weekly_hours
+      label: Expected weekly hours
+      hint: The approximate number of hours the employee will work each week.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 17
-      name: benefits
-      label: Benefits
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: benefits_employer
-      label: Benefits (Employers)
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: benefits_self
-      label: Benefits (Self)
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      - Fewer than 10 hours
+      - 10 to 19 hours
+      - 20 to 29 hours
+      - 30 hours or more
+      required: true
+    - id: 13
+      name: pay_rate
+      label: Hourly pay rate
+      hint: The employee's hourly rate in your local currency, for example 16.50.
+      type: number
       options: []
-      required: false
-    - id: 21
-      name: emergency_contact_note
-      label: Emergency Contact Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: manager_note
-      label: Manager's Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
+      required: true
+    - id: 14
+      name: employee_status
+      label: Employee status
+      hint: The employee's initial status on the schedule and payroll.
+      type: select_one
+      options:
+      - Active
+      - Probationary
+      - Inactive
+      required: true
+    - id: 15
+      name: benefits_eligibility
+      label: Benefits eligibility
+      hint: Whether this position qualifies for company benefits. Check your current benefits policy for part-time roles.
+      type: select_one
+      options:
+      - Eligible
+      - Not eligible
+      - Not sure — needs review
+      required: true
+    - id: 16
       name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
+      label: Emergency contact name
+      hint: Full name of the person to contact in an emergency.
       type: text
       options: []
-      required: false
-    - id: 24
+      required: true
+    - id: 17
+      name: emergency_contact_relationship
+      label: Relationship to employee
+      hint: How the emergency contact is related to the employee.
+      type: select_one
+      options:
+      - Spouse or partner
+      - Parent
+      - Child
+      - Sibling
+      - Other family member
+      - Friend
+      - Other
+      required: true
+    - id: 18
       name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
+      label: Emergency contact phone
+      hint: A phone number where the emergency contact can be reached, for example 1 555 987 6543.
       type: text
       options: []
-      required: false
-    - id: 25
-      name: date
-      label: Date
-      hint: null
-      type: date
+      required: true
+    - id: 19
+      name: notes
+      label: Additional notes
+      hint: Anything else HR needs to know, such as equipment, access, or scheduling requests.
+      type: text
       options: []
       required: false

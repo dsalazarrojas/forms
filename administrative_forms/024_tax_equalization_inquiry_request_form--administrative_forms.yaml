@@ -1,186 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: tax_equalization_inquiry_request_form
+    title: Tax Equalization Inquiry Form
     pages:
     - id: 1
-      name: tax_inquiry_request_form
-      label: tax_inquiry_request_form
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Full name as shown in payroll records
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: employee_name
-      label: employee_name
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Payroll or HR identifier, if you know it
       type: text
       options: []
       required: false
     - id: 3
       name: organization
-      label: organization
-      hint: null
+      label: Organization or Entity
+      hint: Employer or assignment entity for this inquiry
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_number
-      label: contact_number
-      hint: null
+      name: work_location
+      label: Work Location
+      hint: Country or state of your current assignment
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: email
-      label: email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Where to send the response — use your work or personal email
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional — for urgent follow-up only
+      type: text
       options: []
       required: false
     - id: 7
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
       name: tax_year
-      label: tax_year
-      hint: null
+      label: Tax Year
+      hint: Calendar year your question relates to
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 2024
+      - 2025
+      - 2026
+      - Other Year
+      required: true
+    - id: 8
+      name: assignment_type
+      label: Assignment Type
+      hint: Context for the equalization calculation
+      type: select_one
+      options:
+      - International Assignment
+      - Domestic Relocation
+      - Short-term Assignment
+      - Business Travel
+      - Other
       required: false
     - id: 9
-      name: tax_type
-      label: tax_type
-      hint: null
+      name: inquiry_category
+      label: Inquiry Category
+      hint: Choose the topic that best matches your question
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Hypothetical Tax Calculation
+      - Actual vs. Hypothetical Tax Difference
+      - Settlement or Reimbursement Status
+      - Filing Requirement Question
+      - Other
+      required: true
     - id: 10
-      name: tax_status
-      label: tax_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 11
-      name: comments
-      label: comments
-      hint: null
-      type: note
+      name: inquiry_details
+      label: Inquiry Details
+      hint: Describe your question clearly — include dates and amounts if relevant
+      type: text
       options: []
+      required: true
+    - id: 11
+      name: preferred_response_method
+      label: Preferred Response Method
+      hint: How you would like to be contacted
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Meeting Request
       required: false
     - id: 12
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: confirm
-      label: confirm
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: cancel
-      label: cancel
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: back
-      label: back
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: save
-      label: save
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: delete
-      label: delete
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: edit
-      label: edit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: view
-      label: view
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submit_button
-      label: Submit Button
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: cancel_button
-      label: Cancel Button
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: save_button
-      label: Save Button
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: delete_button
-      label: Delete Button
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: view_button
-      label: View Button
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit_request
-      label: Submit Request
-      hint: null
+      name: attachments_note
+      label: Supporting Documents Note
+      hint: List any documents you will send separately — do not upload tax IDs or bank details here
       type: text
       options: []
       required: false

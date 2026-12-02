@@ -1,33 +1,33 @@
-# property_climate_consultant_contact_form - Help Guide
+# Property Climate Consultant Contact Form - Help Guide
 
 ## Purpose
-The property_climate_consultant_contact_form is designed to allow customers to contact a climate consultant for consulting services related to properties. This form is meant to be a straightforward and efficient way to initiate communication with the consultant and potentially schedule a consultation.
+
+This form connects property owners and managers with a climate consultant who assesses climate-related risks to buildings and land and recommends practical resilience improvements. It collects the requester's contact details, the property's type, location, and description, and the services of interest, such as a climate risk assessment or energy audit. The consultant uses this information to prepare for an initial conversation and to give guidance that is specific to the property rather than generic advice.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter your first name in the "First name" field.
-2. Enter your last name in the "Last name" field.
-3. Enter your email address in the "Email" field.
-4. Enter your phone number in the "Phone number" field.
-5. Provide a brief description of your property in the "Property details" field.
-6. Select one or more services you are interested in from the "Consulting services" dropdown menu.
-7. Choose a date for the consultation in the "Schedule consultation" field.
-8. Add any additional notes in the "Note" field.
-9. If you have a preferred tool or software for the consultation, select it from the "Assigned tool" dropdown menu.
+
+1. Enter your name and the best contact details for a reply.
+2. Tell the consultant about the property, including its type, location, and any climate concerns you have noticed.
+3. Select the services you want to learn more about and how you would prefer to be contacted.
+4. Optionally pick a consultation date and add a message, then submit the form.
 
 ## Field-by-Field Explanation
-- **First name**: Enter your first name.
-- **Last name**: Enter your last name.
-- **Email**: Enter a valid email address.
-- **Phone number**: Enter a valid phone number.
-- **Property details**: Provide a brief description of the property you are interested in.
-- **Consulting services**: Select one or more of the following services:
-	+ Climate Consulting
-	+ Energy Audits
-	+ Sustainability Consulting
-	+ Other (please specify)
-- **Schedule consultation**: Choose a date and time for the consultation.
-- **Note**: Enter any additional notes about your consultation.
-- **Assigned tool**: If you have a preferred tool or software for the consultation, select it from the list. Options include:
-	+ chatjimmy
-	+ other
+
+* **First Name**: Your first name.
+* **Last Name**: Your last name.
+* **Email Address**: Where the consultant should send their reply.
+* **Phone Number**: Optional, if you prefer to be reached by phone.
+* **Property Type**: Whether the property is residential, commercial, industrial, agricultural, or something else.
+* **Property Location**: The city and region of the property, which affects which climate risks apply.
+* **Property Description**: The property's age, size, and any issues such as flooding, heat, or storm damage you have observed.
+* **Services of Interest**: The services you want to discuss, such as a climate risk assessment or flood resilience planning.
+* **Preferred Consultation Date**: An optional date that works for an initial call.
+* **Preferred Contact Method**: Whether the consultant should reach you by email, phone, or video call.
+* **Additional Message**: Any questions or context you want the consultant to review before the call.
+
+## Before Publishing
+
+- This form is the first point of contact, not a formal risk assessment or engineering report — do not describe it as certified advice or a compliance review.
+- Make clear that any recommendation given after this contact is guidance and does not by itself certify a property against flood, wildfire, or building-code requirements unless a licensed professional provides that certification.
+- Treat property details submitted here as commercially sensitive and share them only with the consultant and their team.
+- A consultation date entered here is a request, not a confirmed booking; have the consultant confirm availability before the caller treats it as scheduled.

@@ -1,21 +1,27 @@
-> # new_starter_request_form - Help Guide
+# New Starter Request Form - Help Guide
 ## Purpose
-The new_starter_request_form is designed to gather information from employees who are new to the organization. This form will help us understand their background, position, and contact details.
+The New Starter Request Form is used by hiring managers and HR to trigger all setup tasks for a new employee — payroll, IT access, desk allocation, and induction. It collects the starter's personal and role details so HR, IT, and facilities can act before the first day. The form standardises requests that would otherwise arrive by email and get missed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your organization name in the first field.
-2. Enter your first name in the second field.
-3. Enter your last name in the third field.
-4. Provide your email address in the fourth field.
-5. Enter your job title in the fifth field.
-6. Enter your manager's name in the sixth field.
+1. Enter the Organisation or business unit the starter is joining, then the starter's First Name and Last Name exactly as they should appear in HR systems.
+2. Provide the Work Email to be created (or a contact email if provisioning is pending) and the official Job Title.
+3. Name the Line Manager who will supervise the starter and approve equipment and system access.
+4. Select the Start Date and add the Work Location; submit at least one week before the start date where possible so accounts can be prepared.
 
 ## Field-by-Field Explanation
-* **organization** (Organization, text, optional): Please enter the name of your current organization.
-* **first_name** (First Name, text, optional): Please enter your first name.
-* **last_name** (Last Name, text, optional): Please enter your last name.
-* **email** (Email, email, optional): Please enter your email address.
-* **job_title** (Job Title, text, optional): Please enter your job title.
-* **manager_name** (Manager's Name, text, optional): Please enter your manager's name.
+* **Organisation**: The employer or department name (e.g., North Branch Operations). Required.
+* **First Name**: Given name for HR and directory listings. Required.
+* **Last Name**: Family name as on ID. Required.
+* **Work Email**: The business address to be created. Use a valid email format. Required.
+* **Job Title**: The role being filled. Required.
+* **Line Manager Name**: The manager responsible for onboarding and sign-off. Required.
+* **Start Date**: The starter's first working day. Required.
+* **Work Location**: Office, branch, or Remote. Optional but helps IT and facilities.
+
+## Before publishing
+This form collects personal data that is subject to employment-privacy rules. Limit access to HR and the hiring manager, set a retention schedule, and do not use the submission as an employment contract or right-to-work verification — those need separate signed documents and ID checks. Make clear who approves the request and that IT access is provisioned only after HR confirms the start date; do not promise same-day setup.
+
+## Tips
+* Submit the form as soon as the offer is accepted — late requests delay laptop and badge provisioning.
+* Use the legal name in First/Last Name fields to avoid payroll mismatches; add a preferred name in Work Location notes if needed.
+* If the starter is remote, write "Remote — [city/time zone]" in Work Location so IT ships to the correct address.

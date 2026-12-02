@@ -1,36 +1,34 @@
-# digital_app_notification_consent_form - Help Guide
+# Digital App Notification Consent Form - Help Guide
+
 ## Purpose
-The digital app notification consent form is designed to collect user's consent to receive notifications and updates from the digital app. This form is used to understand the user's preferences for communication and ensure that they are informed about any updates or notifications.
+
+Apps use this form to record exactly which notifications you agree to receive before any message is sent. It captures your name, account email, and mobile number, then lets you choose the channels (push, email, SMS, phone), the subjects, and whether marketing messages are included at all. Marketing consent is asked separately from essential notices, so turning off promotions never blocks security alerts. Your answers are stored with a date stamp as the company's record that you opted in.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your **full name** in the field labeled "full_name". This is a required field and must be completed.
-2. Enter your **email** address in the field labeled "email". This is a required field and must be completed.
-3. Provide your **phone number** in the field labeled "phone_number". This is a required field and must be completed.
-4. Select the notification channels you would like to receive updates from in the field labeled "notification_channels". You can select multiple channels such as Email, SMS, Phone, and WhatsApp.
-5. If you want to receive updates, select **yes** in the field labeled "explicit_consent". If you do not want to receive updates, select **no**.
-6. If you have a preferred contact number, enter it in the field labeled "contact_number". This is an optional field.
-7. If you have a preferred contact frequency, enter it in the field labeled "contact_frequency". This is an optional field.
-8. Select the contact channels you would like to use for contact in the field labeled "contact_channels". You can select multiple channels such as Email, SMS, Phone, and WhatsApp.
+1. Enter your full name, account email, and mobile number.
+2. Check every channel you are willing to receive messages on.
+3. Check every subject you want to be notified about.
+4. Set quiet hours if you want non-urgent notifications held overnight.
+5. Answer the marketing question — yes or no, independently of everything else.
+6. Complete the consent confirmation and submit; you can change any of this later in the app's settings.
 
 ## Field-by-Field Explanation
 
-* **full_name** (`full_name`, `text`, required):
-	+ This is the field to fill in your full name.
-* **email** (`email`, `email`, required):
-	+ Enter your email address to receive notifications and updates from the digital app.
-* **phone_number** (`phone_number`, `text`, required):
-	+ Enter your phone number to receive phone notifications.
-* **notification_channels** (`notification_channels`, `select_multiple`, required):
-	+ Select the notification channels you would like to receive updates from. You can select multiple channels.
-* **how_often** (`notification_frequency`, `number`, optional):
-	+ This field is not required, but if you want to specify how often you would like to receive updates, fill it in. Note that this field is optional.
-* **explicit_consent** (`explicit_consent`, `select_one`, required):
-	+ Select **yes** to give explicit consent to receive notifications and updates, or **no** to decline.
-* **preferred_contact_number** (`contact_number`, `text`, optional):
-	+ If you have a preferred contact number, enter it here. This is an optional field.
-* **preferred_contact_frequency** (`contact_frequency`, `text`, optional):
-	+ If you have a preferred contact frequency, enter it here. This is an optional field.
-* **contact_channels** (`contact_channels`, `select_multiple`, required):
-	+ Select the contact channels you would like to use for contact. You can select multiple channels.
+* **Full Name** (required): Identifies whose consent is being recorded.
+* **Email Address** (required): Ties this consent to your existing app account.
+* **Mobile Number** (required): Used only for SMS or push if you selected those channels.
+* **Notification Channels** (required): The delivery methods we may use — anything unchecked will not be used.
+* **What We May Notify You About** (required): The subjects you care about, from security alerts down to promotions.
+* **Quiet Hours** (optional): Overnight holding so routine pings wait until morning; urgent security alerts still come through.
+* **Marketing Consent** (required): A standalone yes/no for offers and promotions, kept separate from operational messages.
+* **Consent Confirmation** (required): The final recorded answer — agreeing here is what legally permits the notifications you selected.
+* **Special Instructions** (optional): Extra preferences like another language or a secondary contact.
+
+## Before publishing
+
+- Message-consent rules differ by jurisdiction (for example anti-spam and e-privacy laws in the US, Canada, and the EU). Have counsel confirm what proof-of-consent records you must keep and how quickly a withdrawal must take effect.
+- Keep the dated submission itself as your consent record — do not rely on this template's wording alone.
+- Never pre-check marketing boxes or bundle marketing consent into required fields; regulators treat that as invalid consent.
+- Publish a simple withdrawal path (settings toggle or replying STOP) and say where it is, since this form only captures initial consent.
+- If your app serves users under the age of digital consent in their region, add a guardian-consent step before publishing.

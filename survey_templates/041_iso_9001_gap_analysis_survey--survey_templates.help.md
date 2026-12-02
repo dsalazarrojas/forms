@@ -1,58 +1,47 @@
-# iso_9001_gap_analysis_survey - Help Guide
+# ISO 9001 Gap Analysis Survey - Help Guide
+
 ## Purpose
-This form is used to collect data for a survey on the gap analysis between employee and manager perceptions.
+This survey helps your organization assess how closely its quality management practices align with the ISO 9001 standard. Quality managers, department leads, and internal auditors answer clause-by-clause questions about context, leadership, planning, support, operations, evaluation, and improvement, then list the gaps they find. The results give leadership a practical roadmap for closing gaps and preparing for certification or recertification.
 
 ## How To Complete This Form
-To complete this form, please go through the questions carefully and answer truthfully. Ensure that all required fields are filled in. 
+To complete this form, work through the questions in order:
+
+1. Enter your company name and, optionally, the site or facility being assessed.
+2. Provide your name, role, and email so the quality team can follow up.
+3. Select your organization's current ISO 9001 status.
+4. For each of the seven ISO 9001 clauses (4 through 10), choose the option that best reflects your current state: not implemented, partially implemented, implemented but not documented, or fully implemented.
+5. In "Key Gaps Identified," summarize the most significant gaps you found.
+6. Optionally, describe planned actions and any additional comments.
+7. Record the date the assessment was completed.
 
 ## Field-by-Field Explanation
-- **Introduction (1)** (`text`, optional): Briefly describe the purpose of this form.
-  - Please provide a short introduction about the purpose and scope of this form.
-- **Company (2)** (`text`, required): Enter your company name.
-  - This field is used to identify the company being surveyed.
-- **CompanyAddress (3)** (`text`, optional): Enter your company address.
-  - This field is used to provide the company's address for reference purposes.
-- **ManagerName (4)** (`text`, optional): Enter your manager's name.
-  - This field is used to identify your manager's name for reference purposes.
-- **Department (5)** (`text`, optional): Enter your department.
-  - This field is used to identify the department being surveyed.
-- **ManagerTitle (6)** (`text`, optional): Enter your manager's title.
-  - This field is used to identify your manager's title for reference purposes.
-- **Practice (7)** (`text`, required): Enter the practice or activity you are familiar with.
-  - This field is used to identify a specific practice or activity that the survey is focused on.
-- **GapAnalysis (8)** (`text`, required): Enter your perception of the gap between employee and manager best practices.
-  - This field is used to provide your perception of the gap and any comments you have.
-- **Comments (9)** (`text`, optional): Enter any comments about your experience.
-  - This field is for any additional comments or notes about your experience.
-- **SubmittedBy (10)** (`select_one`, required): Select who submitted this form.
-  - Select from the provided list of managers to identify who submitted this form.
-- **SubmittedAt (11)** (`date`, required): Enter the date this form was submitted.
-  - This field is used to record the date and time the form was submitted.
-- **SubmittedTime (12)** (`time`, required): Enter the time this form was submitted.
-  - This field is used to record the time of submission.
-- **CompanyPhone (13)** (`text`, optional): Enter your company phone number.
-  - This field is used to provide your company's phone number for reference purposes.
-- **CompanyEmail (14)** (`email`, optional): Enter your company email.
-  - This field is used to provide your company's email address for reference purposes.
-- **PracticeFrequency (15)** (`select_multiple`, required): Select the frequency of practice.
-  - Select from the provided list to identify how often the practice or activity is performed.
-- **SubmittedByName (16)** (`text`, optional): Enter your name.
-  - This field is used to identify your name for reference purposes.
-- **SubmittedByEmail (17)** (`email`, optional): Enter your email.
-  - This field is used to identify your email for reference purposes.
-- **SubmittedByPhone (18)** (`text`, optional): Enter your phone number.
-  - This field is used to identify your phone number for reference purposes.
-- **Comments (19)** (`text`, optional): Enter any additional comments.
-  - This field is for any additional comments or notes about your experience.
-- **SubmittedAtDate (20)** (`date`, optional): Enter the date the form was submitted.
-  - This field is not required but will be used to record the date and time the form was submitted.
-- **SubmittedTime (21)** (`time`, optional): Enter the time the form was submitted.
-  - This field is not required but will be used to record the time of submission.
-- **SubmittedFrequency (22)** (`text`, optional): Enter the frequency of submission.
-  - This field is used to identify the frequency of submission.
-- **SubmittedLocation (23)** (`text`, optional): Enter the location where the form was submitted.
-  - This field is used to provide the location where the form was submitted.
-- **SubmittedDepartment (24)** (`text`, optional): Enter the department where the form was submitted.
-  - This field is used to identify the department where the form was submitted.
-- **SubmittedByTitle (25)** (`text`, optional): Enter your title.
-  - This field is used to identify your title for reference purposes.
+
+* **Company Name** (company_name, `text`, required): The organization being assessed.
+* **Company Location** (company_location, `text`, optional): The specific site this assessment covers, if you have more than one facility.
+* **Respondent Name** (respondent_name, `text`, optional): Your name, so the quality team can contact you about the results.
+* **Respondent Role** (respondent_role, `select_one`, optional): Your position, which helps the team understand your perspective on each clause.
+* **Email Address** (respondent_email, `email`, optional): Only used to send you a summary of your responses.
+* **Current ISO 9001 Status** (certification_status, `select_one`, required): Sets the baseline for interpreting your answers, such as whether you are starting out or maintaining an existing certificate.
+* **Clause 4 - Context of the Organization** (context_status, `select_one`, required): Whether internal and external issues, interested parties, and the QMS scope are defined.
+* **Clause 5 - Leadership** (leadership_status, `select_one`, required): Whether top management commitment, the quality policy, and clear roles and responsibilities are in place.
+* **Clause 6 - Planning** (planning_status, `select_one`, required): Whether risks and opportunities are addressed and quality objectives are defined and planned.
+* **Clause 7 - Support** (support_status, `select_one`, required): Whether resources, competence, awareness, communication, and documented information are managed.
+* **Clause 8 - Operation** (operation_status, `select_one`, required): Whether operational processes such as design, purchasing, and production are planned and controlled.
+* **Clause 9 - Performance Evaluation** (evaluation_status, `select_one`, required): Whether monitoring, measurement, internal audit, and management review are carried out.
+* **Clause 10 - Improvement** (improvement_status, `select_one`, required): Whether nonconformities are handled and corrective and continual improvement actions occur.
+* **Key Gaps Identified** (identified_gaps, `text`, required): The most significant gaps that surfaced in your assessment. Be specific so they can be turned into actions.
+* **Planned Actions** (planned_actions, `text`, optional): Steps, owners, or timelines for closing the gaps you listed.
+* **Additional Comments** (additional_comments, `text`, optional): Any context the quality team should have when reviewing the results.
+* **Assessment Date** (assessment_date, `date`, required): When the gap analysis was completed.
+
+## Tips
+* Answer based on what is actually happening today, not what is planned for the future.
+* If you are unsure about a clause, choose "Partially implemented" rather than guessing.
+* The "Implemented but not documented" option captures practices that exist informally but are not yet written down.
+* Coordinate with multiple departments so the seven clauses are answered by the people who know each area best.
+
+## Before publishing
+* This survey is a self-assessment tool and does not constitute an official audit, a certification, or a claim of compliance with ISO 9001. Do not state or imply that submitting the survey certifies the organization.
+* Only an accredited certification body can issue an ISO 9001 certificate. Frame the survey results as input to a formal gap analysis process.
+* If this form is used for a single organization's internal use, note that survey responses may contain confidential process information; limit distribution accordingly.
+* Check with your quality management representative before using this template to confirm the clause questions match the edition of ISO 9001 you are working toward (for example, ISO 9001:2015).

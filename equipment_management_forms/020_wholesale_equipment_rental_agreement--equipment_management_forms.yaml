@@ -1,189 +1,137 @@
 inputSchema:
   type: object
   properties:
-    title: wholesale_equipment_rental_agreement
+    title: Wholesale Equipment Rental Agreement
     pages:
     - id: 1
-      name: rental_details
-      label: Rental details
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Legal name of the company renting the equipment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: rental_terms
-      label: Rental terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: contact_info
-      label: Contact information
-      hint: Contact information is required
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: rental_signature
-      label: Rental signature
-      hint: Sign the agreement
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: rental_agreement_terms
-      label: Rental agreement terms
-      hint: Terms and Conditions of rental
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: rental_contact_details
-      label: Rental contact details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: contact_name
-      label: Contact name
-      hint: null
+      label: Contact Name
+      hint: Name of the person signing on behalf of the company.
       type: text
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 3
+      name: contact_email
+      label: Contact Email
+      hint: Business email for all rental correspondence.
+      type: email
+      options: []
+      required: true
+    - id: 4
       name: contact_phone
-      label: Contact phone
-      hint: null
+      label: Contact Phone
+      hint: Business phone number where you can be reached during the rental.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: equipment_type
+      label: Equipment Type
+      hint: Type of equipment being rented, such as a forklift, excavator, or generator.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: equipment_make
+      label: Equipment Make
+      hint: Manufacturer of the equipment.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: equipment_model
+      label: Equipment Model
+      hint: Model number or name of the equipment.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: equipment_serial_number
+      label: Equipment Serial Number
+      hint: Serial number of the equipment, if available.
       type: text
       options: []
       required: false
     - id: 9
-      name: contact_email
-      label: Contact email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: rental_start_date
-      label: Rental start date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: rental_end_date
-      label: Rental end date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: rental_price
-      label: Rental price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: equipment_type
-      label: Equipment type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: equipment_make
-      label: Equipment make
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: equipment_model
-      label: Equipment model
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: equipment_year
-      label: Equipment year
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: rental_signature_signature
-      label: Rental signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: signature_date
-      label: Signature date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: terms_and_conditions
-      label: Terms and conditions
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
       name: equipment_condition
-      label: Equipment condition
-      hint: null
+      label: Equipment Condition at Handover
+      hint: Condition of the equipment at the start of the rental, agreed with the renter.
       type: select_one
       options:
       - Excellent
       - Good
       - Fair
-      required: false
-    - id: 21
+      - Poor
+      required: true
+    - id: 10
       name: equipment_condition_notes
-      label: Equipment condition notes
-      hint: null
+      label: Equipment Condition Notes
+      hint: Describe any existing damage or concerns noted at handover.
       type: text
       options: []
       required: false
-    - id: 22
-      name: rental_status
-      label: Rental status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 23
-      name: notes
-      label: Notes
-      hint: null
-      type: text
+    - id: 11
+      name: rental_start_date
+      label: Rental Start Date
+      hint: Date the rental period begins.
+      type: date
       options: []
-      required: false
-    - id: 24
-      name: agreement_version
-      label: Agreement Version
-      hint: null
+      required: true
+    - id: 12
+      name: rental_end_date
+      label: Rental End Date
+      hint: Date the rental period ends and the equipment must be returned.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: rental_price
+      label: Rental Price
+      hint: Total agreed rental price for the rental period, in your local currency.
       type: number
       options: []
-      required: false
-    - id: 25
-      name: assigned_by
-      label: Assigned to
-      hint: null
+      required: true
+    - id: 14
+      name: rental_terms
+      label: Rental Terms Summary
+      hint: Summary of agreed terms, including delivery, usage limits, and late-return policy.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: terms_accepted
+      label: Agreement Accepted
+      hint: Confirm that you have read and agree to the full rental agreement terms.
       type: select_one
       options:
-      - chatjimmy
-      - Other
+      - Yes, I agree
+      - No, I do not agree
+      required: true
+    - id: 16
+      name: authorized_signature
+      label: Authorized Signature
+      hint: Type your full name as the signature of the authorized representative.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: signature_date
+      label: Signature Date
+      hint: Date the agreement was signed.
+      type: date
+      options: []
+      required: true
+    - id: 18
+      name: notes
+      label: Notes
+      hint: Additional notes about the rental, such as delivery arrangements.
+      type: text
+      options: []
       required: false

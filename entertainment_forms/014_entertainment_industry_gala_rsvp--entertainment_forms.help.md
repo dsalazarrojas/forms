@@ -1,32 +1,41 @@
 # Entertainment Industry Gala RSVP - Help Guide
+
 ## Purpose
-This form is for guests to RSVP for an event in the entertainment industry. You can provide your personal and professional information, as well as details about your arrival and preferences.
-## How To Complete This Form
-To complete this form, please follow these steps:
-1. Fill in the required and optional fields as needed.
-2. Make sure to provide accurate and up-to-date information.
-3. Review and submit your RSVP before leaving the event.
+
+This form collects RSVPs for an entertainment industry gala. It is completed by invited guests to confirm whether they will attend and to give the organizers the details they need to plan seating, catering, and arrivals. It collects the guest's name and contact details, their company or production and job title, party size, dietary and accessibility needs, and arrival and parking information.
+
+## How to Complete This Form
+
+1. Enter your full name and email address, and a phone number if you are happy to be contacted that way.
+2. Add your company or production and job title if you want them shown on the guest list.
+3. Confirm your attendance status and enter the total number of people in your party, including yourself.
+4. If you are bringing a guest, give their name.
+5. Select any dietary restrictions that apply so catering can prepare for you, and note any accessibility needs.
+6. Provide your expected arrival date and time and how you plan to get there, if you know them, and whether you need parking.
+7. Tell the organizers your contact preference and add any special requests, then submit.
 
 ## Field-by-Field Explanation
-* **Event Name**: This field is not a required field, but it's a good idea to fill it in so that we can understand what event you are attending.
-* **Guest Name**: Enter your name as you would like to be addressed during the event.
-* **Job Title**: If you have a job title, please enter it here. This will help us understand your professional affiliation.
-* **Email**: If you have a work email address, please enter it here. We will use this to contact you if needed.
-* **Phone**: If you prefer to be contacted by phone, please enter your phone number here. We will only contact you if absolutely necessary.
-* **Headcount**: If you are bringing a group, please enter the number of people in your group attending.
-* **Dietary Restriction**: If you have any dietary restrictions, please select one of the options provided (Vegan, Vegetarian, Gluten-free, or None).
-* **Food Preference**: If you have any preferences for food, please select all that apply (Appetizer, Main Course, Dessert, or None).
-* **Arrival Time**: If you know when you will arrive, please enter the time here.
-* **Arrival Date**: If you know the date you will arrive, please enter the date here.
-* **Note**: If you have any additional information or comments, please enter them here.
-* **Company Name**: If you are representing a company, please enter the name here.
-* **Job Title (Company)**: If you have a job title at your company, please enter it here.
-* **Job Function**: If you have a job function at your company, please enter it here.
-* **Job Department**: If you have a department at your company, please enter it here.
-* **Job Level**: If you have a job level at your company, please enter it here.
-* **Contact Method**: If you prefer to be contacted by a specific method (phone, email, or in-person), please enter it here.
-* **Confirm**: Please confirm that you are attending the event.
-* **Arrival Mode**: If you are planning to arrive by car, public transportation, or by walk, please select one of the options provided.
-* **Parking Info**: If you will be bringing a car, please enter any necessary parking information.
-* **Arrival Info**: If you have any specific arrival information (e.g. flight number), please enter it here.
-* **Additional Info**: If you have any additional information or comments, please enter them here.
+
+* **Guest Name** (text, required): Your full name.
+* **Email** (email, required): Used for confirmations and event details.
+* **Phone** (text, optional): A contact number if needed.
+* **Company or Production** (text, optional): Who you represent.
+* **Job Title** (text, optional): Your role, shown on the guest list if you wish.
+* **Attendance Status** (select_one, required): Attending, Not Attending, or Maybe.
+* **Number of Guests** (number, required): Total party size including yourself.
+* **Plus-One Name** (text, optional): The name of your guest.
+* **Dietary Restrictions** (select_multiple, optional): All that apply.
+* **Accessibility Needs** (text, optional): Access or mobility needs.
+* **Arrival Date** (date, optional): When you expect to arrive.
+* **Arrival Time** (time, optional): When you expect to arrive.
+* **Arrival Mode** (select_one, optional): Car, rideshare or taxi, public transport, walking, or other.
+* **Parking Needed** (select_one, optional): Whether you need parking.
+* **Contact Preference** (select_one, optional): Email, Phone, or Either.
+* **Special Requests** (text, optional): Seating, dietary details, or anything else.
+
+## Before Publishing
+
+- Set and display an RSVP deadline and a clear guest cap per invitation so the count matches venue capacity and the catering order.
+- Add the event details guests need (date, venue, dress code, doors open time) to the page so they do not have to contact the organizers for logistics.
+- Dietary and allergy information is sensitive; state on the page that it is shared only with catering and the staff who need it.
+- Confirm the final headcount with catering and the venue once the RSVP closes, and plan a process for late arrivals and plus-one changes.

@@ -1,58 +1,42 @@
-Here is the final help document in Markdown format:
+# Psychoeducational Group Disclosure and Consent Form - Help Guide
 
-# Psychoeducational Group Disclosure And Consent Form - Help Guide
 ## Purpose
-The form is used to ensure you understand the group's purpose, boundaries, and expectations, and to obtain your consent for the duration and frequency of sessions.
+This form records a participant's informed consent before joining a psychoeducational group, such as a skills-based support group for anxiety, parenting, or emotional regulation. A facilitator or intake clinician reviews the group's purpose, format, risks, and expectations with the participant, then collects the participant's understanding and agreement. The form also captures emergency contact details and confirms the participant's commitment to group confidentiality. It is filled out by the person joining the group, with the facilitator available to answer questions.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in your User Name.
-2. Provide your Address.
-3. Enter your Date Of Birth.
-4. List your Contact Phone.
-5. Enter your Email.
-6. Provide the name of your Emergency Contact.
-7. Specify your Emergency Contact Relationship.
-8. Provide the phone number and email of your Emergency Contact.
-9. Describe Group Disclosure Information.
-10. Sign the Informed Consent.
-11. Specify Group Leadership.
-12. Select whether you have an Emergency Contact.
-13. Specify whether you are bound by the rules of confidentiality or not.
-14. Explain your understanding of the rules of confidentiality.
-15. Sign the Confidentiality Agreement.
-16. Specify the duration of group sessions in hours.
-17. Specify the time of the group sessions.
-18. Specify the day of the group sessions.
-19. Specify the month of the group sessions.
-20. Specify the year of the group sessions.
-21. Specify the location of the group sessions.
-22. Specify the duration of group sessions in hours.
-23. This field is a duplicate, please only fill in one of the two.
+1. Fill in your Full Name and the requested contact and emergency contact details.
+2. Enter the name of the group you are joining and the facilitator's name.
+3. Provide the scheduled session date, time, and location.
+4. In your own words, summarize what the facilitator explained about the group's purpose, format, and expectations.
+5. Answer the Informed Consent, Confidentiality Agreement, and Emergency Contact Permission questions.
+6. List any confidentiality questions you still have, type your full name as your signature, and enter today's date.
 
 ## Field-by-Field Explanation
-- **User Name** (User Name, text, optional): Your name as it should be displayed in the group.
-*   **Address** (Address, text, optional): Your address for emergency contact purposes.
-*   **Date Of Birth** (Date Of Birth, date, optional): Your date of birth for demographic purposes.
-*   **Contact Phone** (Contact Phone, text, optional): Your phone number for emergency contact purposes.
-*   **Email** (Email, email, optional): Your email address for communication with group members.
-*   **Emergency Contact Name** (Emergency Contact Name, text, optional): The name of the person you designate as your emergency contact.
-*   **Emergency Contact Relationship** (Emergency Contact Relationship, text, optional): Your relationship with your emergency contact.
-*   **Emergency Contact Phone** (Emergency Contact Phone, text, optional): The phone number of your emergency contact.
-*   **Emergency Contact Email** (Emergency Contact Email, email, optional): The email address of your emergency contact.
-*   **Group Disclosure Information** (Group Disclosure Information, text, optional): Additional information regarding your group disclosure.
-*   **Informed Consent** (Informed Consent, number, optional): Sign to indicate you understand the group's rules and expectations.
-*   **Group Leadership** (Group Leadership, text, optional): Information about the group's leadership.
-*   **Emergency Contact Permission** (Emergency Contact Permission, select_one, optional): Whether you have an emergency contact or not.
-*   **Confidentiality Agreement** (Confidentiality Agreement, select_multiple, optional): Whether you are bound by the rules of confidentiality or not.
-*   **Confidentiality Agreement Explained** (Confidentiality Agreement Explained, select_multiple, optional): Your understanding of the rules of confidentiality.
-*   **Confidentiality Agreement Signed** (Confidentiality Agreement Signed, select_one, optional): Sign to indicate you understand the confidentiality agreement.
-*   **Group Disclosure Date** (Group Disclosure Date, time, optional): (Duplicates Field 23, please only fill in one of the two.)
-*   **Group Disclosure Time** (Group Disclosure Time, time, optional): The time of the group sessions.
-*   **Group Disclosure Day** (Group Disclosure Day, date, optional): The day of the group sessions.
-*   **Group Disclosure Month** (Group Disclosure Month, date, optional): The month of the group sessions.
-*   **Group Disclosure Year** (Group Disclosure Year, date, optional): The year of the group sessions.
-*   **Group Disclosure Location** (Group Disclosure Location, text, optional): The location of the group sessions.
-*   **Group Disclosure Duration** (Group Disclosure Duration, time, optional): (Duplicates Field 21, please only fill in one of the two.)
-*   **Group Disclosure Date** (Group Disclosure Date, time, optional): (Duplicates Field 23, please only fill in one of the two.)
+- **Full Name** (text, required): Your full legal name, used to identify you in the group record.
+- **Date of Birth** (date, optional): Used to complete the participant record; some groups also use it to confirm age eligibility.
+- **Email** (email, optional): Where the facilitator can send group reminders and updates.
+- **Contact Phone** (text, optional): A phone number where the facilitator can reach you.
+- **Address** (text, optional): Your current address for the participant record.
+- **Emergency Contact Name** (text, optional): Someone the facilitator can reach in an emergency.
+- **Emergency Contact Relationship** (text, optional): Your connection to that person (for example, spouse or parent).
+- **Emergency Contact Phone** (text, optional): The phone number of your emergency contact.
+- **Emergency Contact Email** (email, optional): The email of your emergency contact, if available.
+- **Group Name** (text, required): The name of the psychoeducational group you are joining.
+- **Group Facilitator Name** (text, optional): The person leading the group, so the record links to the right facilitator.
+- **Group Session Date** (date, required): The date the group sessions are scheduled.
+- **Group Session Time** (time, optional): The scheduled start time of the group sessions.
+- **Group Session Location** (text, optional): Where the group meets, such as a room number or online meeting link.
+- **Group Disclosure Summary** (text, required): Your own summary of what was explained, confirming you understand the group before signing.
+- **Informed Consent** (select one, required): Choose Yes only after you understand the disclosure and agree to participate.
+- **Confidentiality Agreement** (select one, required): Choose whether you agree to keep members' shared information confidential.
+- **Confidentiality Questions** (text, optional): Space to raise any confidentiality concerns before signing.
+- **Emergency Contact Permission** (select one, optional): Whether the facilitator may contact your emergency contact if needed.
+- **Participant Signature** (text, required): Typing your full name acts as your signature on this form.
+- **Signature Date** (date, required): Today's date.
+
+## Before Publishing
+- This is a template, not a finished consent document. Have a licensed clinician or your organization's legal counsel review the disclosure language and consent questions before using it with participants.
+- Do not claim regulatory compliance (for example, HIPAA or GDPR) in this form or its surrounding text unless your organization has independently verified that its data handling satisfies those requirements.
+- Because this form collects health-related information and emergency contact details, transmit and store responses securely and limit access to staff who need them.
+- State your confidentiality limits clearly: many jurisdictions require clinicians to break confidentiality in cases of imminent harm, child or elder abuse, or a court order. Make sure the group's actual confidentiality policy matches what this form promises.
+- A typed name in this form is not a legally binding electronic signature in every jurisdiction; confirm whether your workflow needs a stronger signature method or witness.

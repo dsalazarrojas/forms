@@ -1,196 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: it_services_fee_schedule_request
+    title: IT Services Fee Schedule Request
     pages:
     - id: 1
-      name: provider_services
-      label: Select Provider
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: pricing_info
-      label: Pricing Info
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the name of the company requesting the fee schedule.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: note
+      required: true
+    - id: 2
+      name: contact_name
+      label: Contact Name
+      hint: Enter the full name of the person handling this request.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address where the fee schedule should be sent.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: schedule_service
-      label: Schedule Service
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number in case we need to clarify details.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: service_options
-      label: Service Options
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: special_requests
-      label: Special Requests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: service_type
       label: Service Type
-      hint: null
+      hint: Choose the IT service you need priced.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Managed IT support
+      - Cloud services
+      - Network and infrastructure
+      - Software licensing
+      - Hardware procurement
+      - Cybersecurity
+      - IT consulting
+      - Other
+      required: true
+    - id: 6
+      name: service_description
+      label: Service Description
+      hint: Describe the services or deliverables you need priced, including scope and volumes where possible.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: number_of_users
+      label: Number of Users
+      hint: Enter how many users or seats the service will cover.
+      type: number
+      options: []
       required: false
     - id: 8
-      name: service_hours
-      label: Service Hours
-      hint: null
-      type: time
+      name: quantity_units
+      label: Quantity or Units
+      hint: Enter the number of licenses, devices, or units included in the request.
+      type: number
       options: []
       required: false
     - id: 9
-      name: service_days
-      label: Service Days
-      hint: null
+      name: contract_length
+      label: Contract Length
+      hint: Choose the commitment period you would like priced.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Month to month
+      - 6 months
+      - 12 months
+      - 24 months
+      - Not sure
+      required: true
     - id: 10
-      name: service_time
-      label: Service Time
-      hint: null
-      type: time
-      options: []
+      name: billing_cycle
+      label: Billing Cycle
+      hint: Choose how often you would prefer to be billed.
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Annually
+      - One-time
       required: false
     - id: 11
-      name: service_duration
-      label: Service Duration
-      hint: null
-      type: number
-      options: []
+      name: budget_range
+      label: Budget Range
+      hint: Choose the monthly budget range you are working with.
+      type: select_one
+      options:
+      - Under $1,000
+      - $1,000 to $5,000
+      - $5,000 to $10,000
+      - Over $10,000
+      - Undisclosed
       required: false
     - id: 12
-      name: billing_address
-      label: Billing Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: billing_email
-      label: Billing Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: billing_phone
-      label: Billing Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: service_date
-      label: Service Date
-      hint: null
+      name: service_start_date
+      label: Preferred Start Date
+      hint: Enter the date you would like the service to begin.
       type: date
       options: []
       required: false
-    - id: 19
-      name: service_time
-      label: Service Time
-      hint: null
-      type: time
+    - id: 13
+      name: quote_deadline
+      label: Quote Deadline
+      hint: Enter the date by which you need the fee schedule.
+      type: date
       options: []
       required: false
-    - id: 20
-      name: billing_amount
-      label: Billing Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: service_notes
-      label: Service Notes
-      hint: null
+    - id: 14
+      name: current_provider
+      label: Current Provider
+      hint: If you are moving from another provider, enter their name.
       type: text
       options: []
       required: false
-    - id: 22
-      name: service_status
-      label: Service Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+    - id: 15
+      name: special_requirements
+      label: Special Requirements
+      hint: Add any compliance, security, or integration requirements we should price for.
+      type: text
+      options: []
       required: false
-    - id: 23
-      name: service_priority
-      label: Service Priority
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: service_type
-      label: Service Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+    - id: 16
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other context that should be considered in the quote.
       type: text
       options: []
       required: false

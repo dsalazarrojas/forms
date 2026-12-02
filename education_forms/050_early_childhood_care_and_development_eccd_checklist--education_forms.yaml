@@ -17,264 +17,193 @@ inputSchema:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: Observe the child in everyday activities and rate each skill based on what you see, not what you expect. Choose "Not Observed" if you have not had a chance to see it.
       type: note
       options: []
       required: false
     - id: 2
-      name: physical_development
-      label: Physical Development
-      hint: null
-      type: select_one
-      options:
-      - Motor skills
-      - Fine motor skills
-      - Gross motor skills
-      - Vision and hearing
-      - Physical activity
-      - Physical health
-      - Sleep and rest
+      name: child_name
+      label: Child's Full Name
+      hint: Enter the child's first and last name as recorded in your records.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: cognitive_development
-      label: Cognitive Development
-      hint: null
-      type: select_multiple
-      options:
-      - Problem solving
-      - Language skills
-      - Memory and learning
-      - Communication
-      - Attention and concentration
-      - Thinking and reasoning
-      required: true
+      name: child_age
+      label: Child's Age
+      hint: Enter the child's age in months if under 3 years, otherwise in years.
+      type: text
+      options: []
+      required: false
     - id: 4
-      name: social_emotional_development
-      label: Social-Emotional Development
-      hint: null
-      type: select_one
-      options:
-      - Empathy
-      - Social relationships
-      - Social skills
-      - Emotional understanding
-      - Emotional regulation
+      name: observer_name
+      label: Person Completing the Checklist
+      hint: Enter your full name.
+      type: text
+      options: []
       required: true
     - id: 5
-      name: language_development
-      label: Language Development
-      hint: null
-      type: select_multiple
+      name: observer_role
+      label: Relationship to the Child
+      hint: Select the option that best describes your relationship to the child.
+      type: select_one
       options:
-      - Communication skills
-      - Vocabulary
-      - Reading and writing
-      - Listening skills
+      - Parent / Guardian
+      - Teacher
+      - Caregiver
+      - Health or Social Worker
+      - Other
       required: true
     - id: 6
-      name: physical_health
-      label: Physical Health
-      hint: null
-      type: select_one
-      options:
-      - Nutrition
-      - Hygiene
-      - Health conditions
-      - Physical injuries
+      name: observation_date
+      label: Observation Date
+      hint: Enter the date the observation was made.
+      type: date
+      options: []
       required: true
     - id: 7
-      name: sleep_and_rest
-      label: Sleep and Rest
-      hint: null
-      type: select_multiple
+      name: walks_and_moves
+      label: Moves With Coordination
+      hint: Walks, runs, climbs, or moves around with growing coordination for their age.
+      type: select_one
       options:
-      - Sleep habits
-      - Rest and relaxation
-      - Physical activity
+      - Not Yet
+      - Sometimes
+      - Consistently
+      - Not Observed
       required: true
     - id: 8
-      name: social_environment
-      label: Social Environment
-      hint: null
+      name: handles_small_objects
+      label: Uses Hands for Small Tasks
+      hint: Draws, stacks blocks, uses utensils, or handles small objects with reasonable control.
       type: select_one
       options:
-      - Home environment
-      - School environment
-      - Community resources
+      - Not Yet
+      - Sometimes
+      - Consistently
+      - Not Observed
       required: true
     - id: 9
-      name: family_structure
-      label: Family Structure
-      hint: null
-      type: select_multiple
+      name: follows_simple_instructions
+      label: Follows Simple Instructions
+      hint: Understands and follows simple, everyday instructions.
+      type: select_one
       options:
-      - Family composition
-      - Family dynamics
-      - Parenting style
+      - Not Yet
+      - Sometimes
+      - Consistently
+      - Not Observed
       required: true
     - id: 10
-      name: parent_child_relationship
-      label: Parent-Child Relationship
-      hint: null
-      type: select_multiple
+      name: solves_everyday_problems
+      label: Solves Simple Problems
+      hint: Works out basic everyday problems, such as reaching a toy or finding a missing item.
+      type: select_one
       options:
-      - Parent-child interaction
-      - Parental involvement
-      - Parenting styles
-      - Family bonding
+      - Not Yet
+      - Sometimes
+      - Consistently
+      - Not Observed
       required: true
     - id: 11
-      name: health_and_wellness
-      label: Health and Wellness
-      hint: null
+      name: speaks_and_communicates
+      label: Speaks and Communicates
+      hint: Uses words or short sentences appropriate to their age to express needs and ideas.
       type: select_one
       options:
-      - Nutrition and diet
-      - Hygiene and grooming
-      - Health and safety
+      - Not Yet
+      - Sometimes
+      - Consistently
+      - Not Observed
       required: true
     - id: 12
-      name: education
-      label: Education
-      hint: null
-      type: select_multiple
-      options:
-      - School readiness
-      - Educational opportunities
-      - Special education
-      required: true
-    - id: 13
-      name: safety
-      label: Safety
-      hint: null
+      name: understands_language
+      label: Understands Language
+      hint: Understands what is said to them, such as names of objects, questions, and simple stories.
       type: select_one
       options:
-      - Safety in home
-      - Safety in school
-      - Safety in community
+      - Not Yet
+      - Sometimes
+      - Consistently
+      - Not Observed
+      required: true
+    - id: 13
+      name: plays_with_others
+      label: Plays With Other Children
+      hint: Plays alongside or with other children and shares or takes turns at times.
+      type: select_one
+      options:
+      - Not Yet
+      - Sometimes
+      - Consistently
+      - Not Observed
       required: true
     - id: 14
-      name: home_environment
-      label: Home Environment
-      hint: null
-      type: select_multiple
+      name: expresses_emotions
+      label: Expresses Emotions
+      hint: Shows feelings in words, facial expressions, or actions in age-appropriate ways.
+      type: select_one
       options:
-      - Family environment
-      - Home safety
-      - Living situation
+      - Not Yet
+      - Sometimes
+      - Consistently
+      - Not Observed
       required: true
     - id: 15
-      name: family_involvement
-      label: Family Involvement
-      hint: null
-      type: select_multiple
+      name: manages_self_care
+      label: Manages Basic Self-Care
+      hint: Toileting, dressing, washing hands, or eating with an age-appropriate level of help.
+      type: select_one
       options:
-      - Parent involvement
-      - Family dynamics
-      - Family engagement
+      - Not Yet
+      - Sometimes
+      - Consistently
+      - Not Observed
       required: true
     - id: 16
-      name: social_environment
-      label: Social Environment
-      hint: null
-      type: select_multiple
+      name: focuses_on_activities
+      label: Concentrates on an Activity
+      hint: Focuses on a single activity or game for a few minutes at a time.
+      type: select_one
       options:
-      - School environment
-      - Community resources
-      - Social relationships
-      required: false
+      - Not Yet
+      - Sometimes
+      - Consistently
+      - Not Observed
+      required: true
     - id: 17
-      name: parent_child_interaction
-      label: Parent-Child Interaction
-      hint: null
-      type: select_multiple
+      name: recognises_letters_numbers
+      label: Recognises Letters or Numbers
+      hint: Recognizes some letters, numbers, colors, or shapes, depending on age.
+      type: select_one
       options:
-      - Parent-child interaction
-      - Parental involvement
-      - Parenting styles
-      - Family bonding
+      - Not Yet
+      - Sometimes
+      - Consistently
+      - Not Observed
       required: false
     - id: 18
-      name: parent_involvement
-      label: Parent Involvement
-      hint: null
-      type: select_multiple
+      name: eats_and_sleeps
+      label: Eats and Sleeps Adequately
+      hint: Has a reasonable routine for eating and sleeping for their age, without ongoing difficulties.
+      type: select_one
       options:
-      - Parent involvement
-      - Family dynamics
-      - Family engagement
+      - Not Yet
+      - Sometimes
+      - Consistently
+      - Not Observed
       required: false
     - id: 19
-      name: family_engagement
-      label: Family Engagement
-      hint: null
-      type: select_multiple
-      options:
-      - Parent-child interaction
-      - Parental involvement
-      - Parenting styles
-      - Family bonding
+      name: areas_of_concern
+      label: Areas of Concern
+      hint: List any specific skills or behaviors that worry you. Leave blank if there are none.
+      type: text
+      options: []
       required: false
     - id: 20
-      name: school_environment
-      label: School Environment
-      hint: null
-      type: select_multiple
-      options:
-      - School environment
-      - Classroom environment
-      - Teacher-child relationship
-      required: false
-    - id: 21
-      name: community_resources
-      label: Community Resources
-      hint: null
-      type: select_multiple
-      options:
-      - Community resources
-      - Community support
-      - Community engagement
-      required: false
-    - id: 22
-      name: language_development
-      label: Language Development
-      hint: null
-      type: select_multiple
-      options:
-      - Communication skills
-      - Vocabulary
-      - Reading and writing
-      - Listening skills
-      required: false
-    - id: 23
-      name: family_composition
-      label: Family Composition
-      hint: null
-      type: select_multiple
-      options:
-      - Family composition
-      - Family dynamics
-      - Parenting style
-      required: false
-    - id: 24
-      name: physical_activity
-      label: Physical Activity
-      hint: null
-      type: select_multiple
-      options:
-      - Motor skills
-      - Fine motor skills
-      - Gross motor skills
-      - Physical activity
-      required: true
-    - id: 25
-      name: overall_development
-      label: Overall Development
-      hint: null
-      type: select_multiple
-      options:
-      - Problem solving
-      - Language skills
-      - Communication skills
-      - Social relationships
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other observations about the child's development or well-being.
+      type: text
+      options: []
       required: false

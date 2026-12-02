@@ -1,104 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: mental_health_evaluation_form_for_supervisors
+    title: Employee Wellbeing Support Check-In
     pages:
     - id: 1
-      name: employee_name
-      label: Employee Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: evaluation_date
-      label: Evaluation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
       name: supervisor_name
       label: Supervisor Name
-      hint: null
+      hint: Enter your name as the supervisor who had this check-in conversation
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: employee_name
+      label: Employee Name
+      hint: Enter the name of the employee you met with
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: check_in_date
+      label: Check-In Date
+      hint: Enter the date the conversation took place
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: conversation_type
+      label: Conversation Type
+      hint: Select what prompted this check-in
+      type: select_one
+      options:
+      - Routine team check-in
+      - Observed workplace changes
+      - Employee requested support
+      - Return-to-work conversation
+      required: true
     - id: 5
-      name: employee_performance
-      label: Employee Performance
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: work_related_observations
+      label: Work-Related Observations
+      hint: Record only observable, job-related facts such as schedule changes, missed deadlines, or visible stress at work - do not speculate about health conditions or diagnoses
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: mental_health_issues
-      label: Mental Health Issues
-      hint: null
+      name: employee_shared_needs
+      label: Support Needs Discussed
+      hint: Select only what the employee actually raised interest in during the conversation
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Flexible scheduling
+      - Workload adjustment
+      - Employee Assistance Program (EAP) referral
+      - Benefits or leave information
+      - None discussed
       required: false
     - id: 7
-      name: evaluation_comments
-      label: Evaluation Comments
-      hint: null
-      type: note
-      options: []
+      name: resources_provided
+      label: Resources Provided
+      hint: Select each resource you shared with the employee
+      type: select_multiple
+      options:
+      - EAP contact card
+      - Health benefits summary
+      - Leave policy information
+      - Community support hotline list
       required: false
     - id: 8
-      name: recommended_resources
-      label: Recommended Resources
-      hint: null
-      type: select_multiple
+      name: consent_to_follow_up
+      label: Follow-Up Agreed
+      hint: Select whether the employee agreed to a future check-in on this topic
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - Not applicable
+      required: true
     - id: 9
-      name: action_plan
-      label: Action Plan
-      hint: null
-      type: note
+      name: agreed_actions
+      label: Agreed Actions
+      hint: Optional - note any concrete next steps you and the employee agreed on, such as adjusting deadlines or scheduling an EAP call
+      type: text
       options: []
       required: false
     - id: 10
-      name: next_steps
-      label: Next Steps
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
       name: follow_up_date
-      label: Follow-up Date
-      hint: null
+      label: Follow-Up Date
+      hint: Optional - enter the agreed date for the next check-in, if any
       type: date
       options: []
       required: false
-    - id: 12
-      name: follow_up_time
-      label: Follow-up Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: follow_up_comments
-      label: Follow-up Comments
-      hint: null
-      type: note
+    - id: 11
+      name: follow_up_notes
+      label: Follow-Up Notes
+      hint: Optional - after the next check-in, briefly record how the agreed actions went
+      type: text
       options: []
       required: false

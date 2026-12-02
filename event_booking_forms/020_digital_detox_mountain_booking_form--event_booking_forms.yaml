@@ -1,88 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: digital_detox_mountain_booking_form
+    title: Digital Detox Mountain Retreat Booking
     pages:
     - id: 1
-      name: booking_form
-      label: Digital Detox Mountain Booking Form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Lead guest's name for the reservation.
       type: text
       options: []
       required: true
     - id: 2
-      name: contact_name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send your booking confirmation and pre-stay information. This is our main channel before you arrive.
       type: email
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Useful if mountain reception needs to reach you quickly before check-in.
       type: text
+      options: []
+      required: false
+    - id: 4
+      name: start_date
+      label: Arrival Date
+      hint: The day your detox stay begins.
+      type: date
       options: []
       required: true
     - id: 5
-      name: start_date
-      label: Start Date
-      hint: null
+      name: end_date
+      label: Departure Date
+      hint: The day you leave. Must be after your arrival date.
       type: date
       options: []
       required: true
     - id: 6
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
+      name: party_size
+      label: Number of Guests
+      hint: Total guests staying, including children.
+      type: number
       options: []
       required: true
     - id: 7
-      name: accommodation
-      label: Accommodation
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
       name: accommodation_type
       label: Accommodation Type
-      hint: null
+      hint: Choose your preferred lodging style, or ask us to recommend based on availability.
       type: select_one
       options:
       - Mountain Hut
       - Treehouse
-      - Shared Accommodations
+      - Shared Cabin
+      - No preference - please advise
       required: true
-    - id: 9
-      name: booking_status
-      label: Booking Status
-      hint: null
-      type: select_multiple
+    - id: 8
+      name: device_plan
+      label: Device Storage Preference
+      hint: How you'd like to handle phones and laptops during your stay, per the digital detox guidelines.
+      type: select_one
       options:
-      - Pending
-      - Confirmed
-      - Cancelled
+      - Store devices at reception
+      - Keep devices off in my room
+      - Carry a device for emergencies only
+      required: false
+    - id: 9
+      name: emergency_contact
+      label: Emergency Contact Name and Number
+      hint: Someone we should call on your behalf in an emergency. Required for stays in the mountain huts.
+      type: text
+      options: []
       required: true
     - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Allergies, vegetarian or vegan meals, or other kitchen notes. Leave blank if none.
+      type: text
       options: []
       required: false
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
+      name: notes
+      label: Notes for Staff
+      hint: Accessibility needs, transport plans, or anything else that will make your stay better. Requests are noted but not guaranteed.
       type: text
       options: []
       required: false

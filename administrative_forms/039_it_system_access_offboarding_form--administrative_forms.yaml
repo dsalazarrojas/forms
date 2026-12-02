@@ -1,92 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: it_system_access_offboarding_form
+    title: IT System Access Offboarding Form
     pages:
     - id: 1
-      name: employee_information
-      label: Employee Information
-      hint: null
+      name: employee_name
+      label: Departing Employee Name
+      hint: Full name as shown in HR records.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: manager_approvals
-      label: Manager Approvals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: deactivation_date
-      label: Deactivation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: reason_for_departure
-      label: Reason For Departure
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: system_access_deactivated
-      label: System Access Deactivated
-      hint: null
-      type: select_multiple
-      options:
-      - IT System Access
-      - Network Access
-      - Email
-      - Phone
       required: true
-    - id: 6
-      name: additional_information
-      label: Additional Information
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: manager_name
-      label: Manager Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: manager_email
-      label: Manager Email
-      hint: null
+    - id: 2
+      name: employee_email
+      label: Employee Work Email
+      hint: Work email address whose access will be deactivated.
       type: email
       options: []
-      required: false
-    - id: 9
-      name: manager_title
-      label: Manager Title
-      hint: null
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Employee's current department or team.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: it_administrators
-      label: IT Administrators
-      hint: null
+      required: true
+    - id: 4
+      name: last_working_day
+      label: Last Working Day
+      hint: Last day the employee will be on site or working remotely.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: deactivation_date
+      label: Access Deactivation Date
+      hint: Date when IT access should be fully revoked.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: reason_for_departure
+      label: Reason for Departure
+      hint: Select the reason that best describes the departure.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Resignation
+      - Termination
+      - End of Contract
+      - Transfer
+      - Retirement
+      - Other
       required: true
-    - id: 11
-      name: system_access
-      label: System Access
-      hint: null
+    - id: 7
+      name: systems_to_deactivate
+      label: Systems and Access to Deactivate
+      hint: Check every system that must be revoked for this employee.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Email and Calendar
+      - Network and VPN
+      - HRIS and Payroll
+      - CRM or ERP
+      - Cloud Storage and File Shares
+      - Building Badge and Phone
+      required: true
+    - id: 8
+      name: assets_to_return
+      label: Company Assets to Collect
+      hint: Check all assets the employee must return before departure.
+      type: select_multiple
+      options:
+      - Laptop and Charger
+      - Mobile Device
+      - ID Badge and Keys
+      - Other Equipment
+      - No Assets to Return
+      required: false
+    - id: 9
+      name: manager_name
+      label: Manager Name
+      hint: Direct manager confirming the offboarding request.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: manager_email
+      label: Manager Email
+      hint: Manager's work email for confirmation and follow-up.
+      type: email
+      options: []
+      required: true
+    - id: 11
+      name: it_owner
+      label: IT Owner Assigned
+      hint: IT staff member responsible for carrying out deactivation.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Add handover details, exceptions, or forwarding instructions.
+      type: text
+      options: []
       required: false

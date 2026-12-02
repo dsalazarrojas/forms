@@ -1,204 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: stakeholder_information_release_form
+    title: Stakeholder Information Release Authorization Form
     pages:
     - id: 1
       name: stakeholder_name
-      label: Stakeholder Name
-      hint: null
+      label: Stakeholder Full Name
+      hint: Name of the person authorizing the release of their information.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: stakeholder_email
-      label: Email
-      hint: null
-      type: email
+      name: organization
+      label: Organization
+      hint: Your company or affiliation, if any.
+      type: text
       options: []
       required: false
     - id: 3
-      name: stakeholder_phone
-      label: Phone
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Email where we can send confirmation of this authorization.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: stakeholder_organization
-      label: Organization
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional phone number for follow-up.
       type: text
       options: []
       required: false
     - id: 5
-      name: stakeholder_job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: relationship_to_organization
+      label: Relationship to Organization
+      hint: Select how you are connected to the organization.
+      type: select_one
+      options:
+      - Client or customer
+      - Employee or contractor
+      - Partner or vendor
+      - Investor or board member
+      - Community member
+      - Other
+      required: true
     - id: 6
-      name: stakeholder_department
-      label: Department
-      hint: null
+      name: information_to_release
+      label: Information Authorized for Release
+      hint: Describe the specific information you are allowing to be shared, for example project updates or financial summaries.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: stakeholder_manager_name
-      label: Manager Name
-      hint: null
+      name: release_purpose
+      label: Purpose of Release
+      hint: Why this information may be shared.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: stakeholder_manager_email
-      label: Manager Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: stakeholder_manager_phone
-      label: Manager Phone
-      hint: null
+      name: recipients
+      label: Authorized Recipients
+      hint: Who is allowed to receive this information.
       type: text
       options: []
+      required: true
+    - id: 9
+      name: release_method
+      label: Preferred Method of Sharing
+      hint: How the information may be shared.
+      type: select_one
+      options:
+      - Email
+      - Secure file share
+      - Printed letter
+      - In-person meeting
+      - Other - describe below
       required: false
     - id: 10
-      name: stakeholder_notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: stakeholder_relationship
-      label: Relationship
-      hint: null
+      name: authorization_period
+      label: Authorization Valid Period
+      hint: Select how long this authorization should remain in effect.
       type: select_one
       options:
-      - Client
-      - Colleague
-      - Partner
-      - Supplier
-      - Other
+      - One-time release only
+      - 30 days
+      - 90 days
+      - One year
+      - Until revoked in writing
+      required: true
+    - id: 11
+      name: restrictions
+      label: Restrictions or Conditions
+      hint: Any limits on how the information may be used, or write None.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: stakeholder_frequencies
-      label: Frequency
-      hint: null
-      type: select_multiple
+      name: acknowledgement
+      label: Acknowledgement
+      hint: Confirm you understand you may revoke this authorization in writing.
+      type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Quarterly
-      - Annually
-      - As Needed
-      required: false
+      - I understand I may revoke this authorization in writing at any time and that information already shared cannot be retrieved
+      required: true
     - id: 13
-      name: stakeholder_primary_contact
-      label: Primary Contact
-      hint: null
-      type: select_one
-      options:
-      - Primary
-      - Secondary
-      - Tertiary
-      required: false
+      name: signature
+      label: Signature - Type Your Full Name
+      hint: Typing your full name serves as your signature.
+      type: text
+      options: []
+      required: true
     - id: 14
-      name: stakeholder_secondary_contact
-      label: Secondary Contact
-      hint: null
-      type: select_one
-      options:
-      - Primary
-      - Secondary
-      - Tertiary
-      required: false
-    - id: 15
-      name: stakeholder_tertiary_contact
-      label: Tertiary Contact
-      hint: null
-      type: select_one
-      options:
-      - Primary
-      - Secondary
-      - Tertiary
-      required: false
-    - id: 16
-      name: stakeholder_other_contact
-      label: Other Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: stakeholder_comment
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: stakeholder_information_release
-      label: Information Release
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: stakeholder_information_release_notes
-      label: Release Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: stakeholder_agreed_to_terms
-      label: Agreed to Terms
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 21
-      name: stakeholder_signed
-      label: Signed
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: stakeholder_date_signed
+      name: signature_date
       label: Date Signed
-      hint: null
+      hint: Date you are signing this authorization.
       type: date
       options: []
-      required: false
-    - id: 23
-      name: stakeholder_time_signed
-      label: Time Signed
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: stakeholder_form_version
-      label: Form Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: stakeholder_form_version_date
-      label: Form Version Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true

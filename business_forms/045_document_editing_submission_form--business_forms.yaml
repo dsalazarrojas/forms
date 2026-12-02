@@ -1,65 +1,69 @@
 inputSchema:
   type: object
   properties:
-    title: document_editing_submission_form
+    title: Document Editing Submission Request
     pages:
     - id: 1
       name: user_input
-      label: User Input
-      hint: null
+      label: Document Summary
+      hint: Briefly describe what the document is and what edits you are requesting.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: submission_type
-      label: submission_type
-      hint: null
+      label: Submission Type
+      hint: Is this a new submission or a revision of a previously submitted document?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - New Submission
+      - Revision of Previous Submission
+      required: true
     - id: 3
       name: document_type
-      label: document_type
-      hint: null
+      label: Document Type
+      hint: Select all categories that apply to the document you are submitting.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Report
+      - Proposal
+      - Contract
+      - Manual or Guide
+      - Presentation
+      - Other
+      required: true
     - id: 4
       name: date_submitted
-      label: date_submitted
-      hint: null
+      label: Date Submitted
+      hint: The date you are handing this draft to the editing team.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: time_submitted
-      label: time_submitted
-      hint: null
+      label: Time Submitted
+      hint: Approximate time of submission for tracking turnaround.
       type: time
       options: []
       required: false
     - id: 6
       name: note
-      label: note
-      hint: null
-      type: note
+      label: Editing Instructions
+      hint: Specific instructions for the editor, such as tone, deadline, or sections to prioritize.
+      type: text
       options: []
       required: false
     - id: 7
       name: email
-      label: email
-      hint: null
+      label: Contact Email
+      hint: Where the editor should send the reviewed draft and questions.
       type: email
       options: []
-      required: false
+      required: true
     - id: 8
       name: phone
-      label: phone
-      hint: null
+      label: Contact Phone
+      hint: A number the editor can use if clarification is needed quickly.
       type: text
       options: []
       required: false

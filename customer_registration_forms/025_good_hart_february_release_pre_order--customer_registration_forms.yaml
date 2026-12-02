@@ -1,67 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: good_hart_february_release_pre_order
+    title: Good Hart February Release Pre-Order
     pages:
     - id: 1
-      name: customer_name
-      label: Customer Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as it should appear on the order confirmation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send your reservation confirmation and release updates here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Only used if we need to reach you quickly about your order.
       type: text
       options: []
       required: false
     - id: 4
-      name: select_option
-      label: Favorite Color
-      hint: null
+      name: release_edition
+      label: Which edition are you reserving?
+      hint: Pick the version of the February release you want.
       type: select_one
       options:
-      - Black
-      - Red
-      - Blue
+      - Standard Edition
+      - Deluxe Edition
+      - Signed Copy
+      - Collector's Bundle
       required: true
     - id: 5
-      name: select_multiple
-      label: Interests
-      hint: null
-      type: select_multiple
+      name: quantity
+      label: How many copies?
+      hint: Reservations are limited to five copies per person while stock lasts.
+      type: select_one
       options:
-      - Interest 1
-      - Interest 2
-      - Interest 3
-      required: false
+      - One copy
+      - Two copies
+      - Three copies
+      - Four copies
+      - Five copies
+      required: true
     - id: 6
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: fulfillment_preference
+      label: Pickup or shipping?
+      hint: Choose how you want to receive your order when the release drops.
+      type: select_one
+      options:
+      - Pick up in person
+      - Ship to my address
+      required: true
     - id: 7
-      name: time
-      label: Time of Birth
-      hint: null
-      type: time
+      name: order_notes
+      label: Order Notes
+      hint: Anything else we should know, such as gift wrapping or a special request.
+      type: text
       options: []
       required: false
     - id: 8
-      name: note
-      label: Note
-      hint: null
+      name: preorder_info
+      label: About This Pre-Order
+      hint: Reservations close January 31. Orders ship or become available for pickup during release week in February.
       type: note
       options: []
       required: false

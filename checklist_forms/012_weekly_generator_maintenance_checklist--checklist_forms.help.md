@@ -1,33 +1,42 @@
-# weekly_generator_maintenance_checklist - Help Guide
+# Weekly Generator Maintenance Checklist - Help Guide
+
 ## Purpose
-The weekly generator maintenance checklist is a simple form designed to help users check and report the status of a generator's various components.
+
+This checklist documents the weekly inspection of a standby generator so small problems are caught before an outage turns them into failures. Facility or maintenance staff use it to run the engine briefly, check oil, coolant, fuel, battery, and enclosure condition, and record anything that needs repair. The completed record shows building owners and service contractors exactly what was checked each week and what was found. It takes about fifteen minutes with the unit off, plus a short supervised run.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review each field carefully and enter the correct status for each component.
-2. For numerical fields (e.g., oil pressure), enter a numerical value.
-3. For select fields (e.g., oil leakage), select one of the provided options.
-4. For multiple select fields (e.g., electrical component status), select one or more of the provided options.
-5. Enter any additional comments or notes as needed.
+1. Identify the generator by asset number or location and enter today's date and your name.
+2. Start the unit per the manufacturer's procedure in open air, let it run its normal test period, and record how it behaved.
+3. With the engine off and cool, check oil level and look for leaks.
+4. Check coolant in the recovery tank and inspect for leakage.
+5. Record the fuel gauge percentage and note any fuel odor or wetness around lines.
+6. Inspect the battery, control panel alarms, and listen for abnormal noise while running.
+7. Check that the block heater is warm (if equipped) and that the enclosure is clear of debris and damage.
+8. Write up any corrective actions needed, then confirm the controller is back in auto mode before leaving.
 
 ## Field-by-Field Explanation
-* **weekly_generator_maintenance_checklist** (1): Enter a brief description of the generator's current status (optional).
-* **generator_status** (2): Enter the current status of the generator (e.g., operational, offline, etc.).
-* **electrical_components_status** (3-11): Enter the status of the electrical component(s) being checked (e.g., no, yes).
-* **gas_system_status** (4): Enter the status of the gas system (e.g., normal, off, etc.).
-* **cooling_system_status** (5): Enter the status of the cooling system (e.g., normal, off, etc.).
-* **control_system_status** (6): Enter the status of the control system (e.g., normal, off, etc.).
-* **mechanical_system_status** (7): Enter the status of the mechanical system (e.g., normal, off, etc.).
-* **generator_condition** (8): Enter a brief description of the generator's overall condition.
-* **oil_level** (9): Enter the current oil level (e.g., low, normal, high).
-* **oil_leakage** (10): Select whether there is oil leakage (yes or no).
-* **oil_color** (11): Select the current color of the oil (clear, cloudy, dull).
-* **oil_smell** (12): Select whether there is an oil smell (yes or no).
-* **oil_temperature** (13): Select the current temperature of the oil (normal, high, low).
-* **oil_pressure** (14): Enter the current oil pressure.
-* **electrical_component_status_1-11** (15-21): Select the status of each electrical component (e.g., no, yes).
-* **electrical_component_status_12** (22): Select the status of the electrical component 12 (e.g., no, yes).
-* **electrical_component_status_13** (23): Select the status of the electrical component 13 (e.g., no, yes).
-* **electrical_component_status_14** (24): Select the status of the electrical component 14 (e.g., no, yes).
-* **electrical_component_status_15** (25): Select the status of the electrical component 15 (e.g., no, yes).
+
+* **Generator ID Or Location** (required): Identifies which unit this weekly record belongs to.
+* **Inspection Date** (required) and **Inspector Name** (required): Who checked and when — required for any warranty or service discussion.
+* **Weekly Run Test Result** (required): Whether the engine started and ran normally. A unit that cannot start must be reported immediately, not just noted here.
+* **Run Test Duration In Minutes**: How long it ran; many manufacturers specify a minimum exercise time.
+* **Oil Level Check** (required): Dipstick reading with the unit off and sitting level.
+* **Oil Leakage Observed?** (required): Fresh oil under or around the unit means a service call.
+* **Coolant Level Check** (required) and **Coolant Leakage Observed?** (required): Only check coolant when the engine is cold — a hot system can spray scalding fluid.
+* **Fuel Level Percent** (required): Low fuel is the most common reason standby units fail in real outages.
+* **Fuel Leak Or Strong Odor?** (required): Fuel smells stronger than usual deserve immediate attention, not a next-week wait.
+* **Battery Condition** (required): Dead or corroded batteries are the top cause of failed auto-starts.
+* **Control Panel Alarms Or Fault Codes?** (required): Note any warning light even if the unit seems to run fine.
+* **Abnormal Noise Or Vibration During Run?** (required): New sounds usually precede mechanical failures.
+* **Block Heater Operating?**: A cold block makes cold-weather starts unreliable; check if equipped.
+* **Enclosure And Surroundings Condition** (required): Blocked airflow and nesting pests cause overheating and wiring damage.
+* **Corrective Actions Needed**: Every problem found above should appear here with what needs to happen next.
+* **Generator Left Ready In Auto Mode?** (required): The single most important line — a generator left in off or manual will not start during an outage.
+
+## Before Publishing
+
+- This checklist supports, but does not replace, the manufacturer's maintenance manual and any applicable fire or building code requirements for your installation. Follow those documents first; adjust this checklist to match your specific unit rather than treating generic completion as compliance.
+- Only trained personnel should perform these checks. Running a generator produces carbon monoxide: operate outdoors or in properly designed enclosures only, never in garages, crawlspaces, or near intakes.
+- Any failed item needs a corrective workflow with a deadline and a responsible person — a checklist entry alone does not make the generator reliable.
+- If your site has regulatory testing obligations (hospitals and data facilities often do), coordinate this weekly form with those required test logs instead of substituting one for the other.

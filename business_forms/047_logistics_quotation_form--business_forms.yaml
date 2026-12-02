@@ -1,106 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: logistics_quotation_form
+    title: Logistics Shipment Quotation
     pages:
     - id: 1
-      name: shipment_details
-      label: Shipment Details
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Full name or company requesting the quotation
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: customer_email
+      label: Customer Email
+      hint: Email where the quotation will be sent
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: origin_destination
+      label: Origin and Destination
+      hint: E.g., Warehouse A, Chicago IL to Retail DC, Austin TX
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: shipping_method
       label: Shipping Method
-      hint: null
+      hint: Select the transport mode for this shipment
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
+      - Ground Freight
+      - Air Freight
+      - Ocean Freight
+      - Express Parcel
+      - Rail
+      required: true
+    - id: 5
       name: package_details
-      label: Package Details
-      hint: null
+      label: Package and Cargo Details
+      hint: Contents, dimensions, and any special handling needs
       type: text
       options: []
-      required: false
-    - id: 4
-      name: shipment_status
-      label: Shipment Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 5
-      name: shipment_service_charge
-      label: Shipment Service Charge
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: shipment_handling
-      label: Shipment Handling
-      hint: null
+      name: shipment_weight
+      label: Shipment Weight (kg)
+      hint: Total weight including packaging, in kilograms
       type: number
       options: []
       required: false
     - id: 7
       name: shipment_distance
-      label: Shipment Distance
-      hint: null
+      label: Estimated Distance (km)
+      hint: Approximate transit distance; leave blank if unknown
       type: number
       options: []
       required: false
     - id: 8
-      name: shipment_weight
-      label: Shipment Weight
-      hint: null
+      name: service_charge
+      label: Service Charge Estimate
+      hint: Base service fee in your local currency, if known
       type: number
       options: []
       required: false
     - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: handling_notes
+      label: Handling and Insurance Notes
+      hint: Fragile, hazardous, temperature-controlled, or insurance requirements
+      type: text
       options: []
       required: false
     - id: 10
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: requested_ship_date
+      label: Requested Ship Date
+      hint: When the customer wants the shipment to move
+      type: date
+      options: []
       required: false
     - id: 11
-      name: shipment_date
-      label: Shipment Date
-      hint: null
+      name: validity_period
+      label: Quotation Valid Until
+      hint: Expiration date for this price estimate
       type: date
       options: []
       required: false
     - id: 12
-      name: shipment_time
-      label: Shipment Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the customer or operations team should know
+      type: text
       options: []
       required: false

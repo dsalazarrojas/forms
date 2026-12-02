@@ -4,16 +4,16 @@ inputSchema:
     title: Gym Class Scheduling Preference Survey
     pages:
     - id: 1
-      name: intro_page
-      label: introduction
-      hint: null
+      name: intro
+      label: Help Us Build the Class Schedule
+      hint: Answer the questions below so we can schedule classes at times and lengths that fit your routine.
       type: note
       options: []
       required: false
     - id: 2
       name: preferred_days
-      label: preferred_days
-      hint: null
+      label: Preferred Days of the Week
+      hint: Select every day you would realistically attend a class.
       type: select_multiple
       options:
       - Monday
@@ -23,255 +23,88 @@ inputSchema:
       - Friday
       - Saturday
       - Sunday
-      required: false
+      required: true
     - id: 3
-      name: preferred_classes
-      label: preferred_classes
-      hint: null
-      type: select_multiple
-      options:
-      - yoga
-      - pilates
-      - spinning
-      - kickboxing
-      - strength
-      - cardio
-      - stretching
-      - aerobics
-      required: false
-    - id: 4
       name: preferred_time
-      label: preferred_time
-      hint: null
+      label: Preferred Time of Day
+      hint: Select all times of day that work for you.
       type: select_multiple
       options:
-      - morning
-      - afternoon
-      - evening
-      required: false
+      - Morning
+      - Afternoon
+      - Evening
+      required: true
+    - id: 4
+      name: preferred_classes
+      label: Classes You Would Attend
+      hint: Select every class type you would be interested in taking.
+      type: select_multiple
+      options:
+      - Yoga
+      - Pilates
+      - Spinning
+      - Kickboxing
+      - Strength Training
+      - Cardio
+      - Stretching
+      - Aerobics
+      required: true
     - id: 5
       name: class_duration
-      label: class_duration
-      hint: null
-      type: select_multiple
+      label: Preferred Class Length
+      hint: Choose the class length that works best for you.
+      type: select_one
       options:
-      - 30-45
-      - 45-60
-      - 60-90
-      required: false
+      - 30-45 Minutes
+      - 45-60 Minutes
+      - 60-90 Minutes
+      required: true
     - id: 6
-      name: preferred_coaches
-      label: preferred_coaches
-      hint: null
+      name: preferred_equipment
+      label: Equipment You Like to Use
+      hint: Select the equipment you prefer to use, if you have a preference.
       type: select_multiple
       options:
-      - coach1
-      - coach2
-      - coach3
+      - Dumbbells
+      - Barbells
+      - Kettlebells
+      - Exercise Mats
+      - Exercise Balls
+      - No Preference
+      - Other
       required: false
     - id: 7
-      name: preferred_equipment
-      label: preferred_equipment
-      hint: null
-      type: select_multiple
+      name: class_size
+      label: Preferred Class Size
+      hint: Choose the class size you feel most comfortable in.
+      type: select_one
       options:
-      - dumbbells
-      - barbells
-      - kettlebells
-      - mats
-      - balls
-      - other
+      - Small
+      - Medium
+      - Large
       required: false
     - id: 8
-      name: class_size
-      label: class_size
-      hint: null
-      type: select_multiple
-      options:
-      - small
-      - medium
-      - large
-      required: false
-    - id: 9
       name: frequency
-      label: how_often
-      hint: null
-      type: select_multiple
+      label: How Often Would You Attend
+      hint: Tell us how many classes a week you would take.
+      type: select_one
       options:
-      - daily
-      - 2 3 times a week
-      - 1 time a week
-      - seldom
-      required: false
-    - id: 10
-      name: available_time
-      label: available_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: preferred_days_of_week
-      label: preferred_days_of_week
-      hint: null
-      type: select_multiple
-      options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      - Thursday
-      - Friday
-      - Saturday
-      - Sunday
-      required: false
-    - id: 12
-      name: preferred_time_of_day
-      label: preferred_time_of_day
-      hint: null
-      type: select_multiple
-      options:
-      - morning
-      - afternoon
-      - evening
-      required: false
-    - id: 13
-      name: class_duration_in_minutes
-      label: class_duration_in_minutes
-      hint: null
-      type: select_multiple
-      options:
-      - 30-45
-      - 45-60
-      - 60-90
-      required: false
-    - id: 14
-      name: preferred_coaches_specialty
-      label: preferred_coaches_specialty
-      hint: null
-      type: select_multiple
-      options:
-      - yoga
-      - pilates
-      - spinning
-      - kickboxing
-      - strength
-      - cardio
-      - stretching
-      required: false
-    - id: 15
-      name: available_days
-      label: available_days
-      hint: null
-      type: select_multiple
-      options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      - Thursday
-      - Friday
-      - Saturday
-      - Sunday
-      required: false
-    - id: 16
-      name: available_time_slots
-      label: available_time_slots
-      hint: null
-      type: select_multiple
-      options:
-      - morning
-      - afternoon
-      - evening
-      required: false
-    - id: 17
-      name: available_time_slots_duration
-      label: available_time_slots_duration
-      hint: null
-      type: select_multiple
-      options:
-      - 30-45
-      - 45-60
-      - 60-90
-      required: false
-    - id: 18
-      name: class_type
-      label: class_type
-      hint: null
-      type: select_multiple
-      options:
-      - yoga
-      - pilates
-      - spinning
-      - kickboxing
-      - strength
-      - cardio
-      - stretching
-      - other
-      required: false
-    - id: 19
-      name: frequency
-      label: frequency
-      hint: null
-      type: select_multiple
-      options:
-      - daily
-      - 2 3 times a week
-      - 1 time a week
-      - seldom
-      required: false
-    - id: 20
-      name: class_size
-      label: class_size
-      hint: null
-      type: select_multiple
-      options:
-      - small
-      - medium
-      - large
-      required: false
-    - id: 21
-      name: class_duration
-      label: class_duration
-      hint: null
-      type: select_multiple
-      options:
-      - 30-45
-      - 45-60
-      - 60-90
-      required: false
-    - id: 22
-      name: coaches
-      label: coaches
-      hint: null
-      type: select_multiple
-      options:
-      - coach1
-      - coach2
-      - coach3
-      required: false
-    - id: 23
-      name: equipment
-      label: equipment
-      hint: null
-      type: select_multiple
-      options:
-      - dumbbells
-      - barbells
-      - kettlebells
-      - mats
-      - balls
-      - other
-      required: false
-    - id: 24
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
+      - Daily
+      - 2-3 Times a Week
+      - Once a Week
+      - Occasionally
       required: true
-    - id: 25
+    - id: 9
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Optional. Leave your email if you want the new schedule sent to you.
       type: email
       options: []
-      required: true
+      required: false
+    - id: 10
+      name: comments
+      label: Comments
+      hint: Add anything else about your schedule or preferences that did not fit the questions above.
+      type: text
+      options: []
+      required: false

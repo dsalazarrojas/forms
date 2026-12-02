@@ -1,19 +1,23 @@
 # General Matters Pre-Action Survey - Help Guide
 ## Purpose
-The General Matters Pre-Action Survey is a pre-action assessment tool used to gather information on internal changes, readiness to support or change, and other concerns that may arise before taking any significant action. This form helps to ensure that all parties involved are aware of the potential implications of their actions.
+Before a team or organization moves forward with a significant action or change, the people responsible need to know whether those affected are on board. This survey collects input from the people involved: it asks whether internal changes are expected, how ready each person is to support the action, and what concerns they have. Managers use the responses to decide whether to proceed, delay, or adjust the plan before the action is taken.
 
 ## How To Complete This Form
-To complete this form, simply go through each page and select your answers for each section. You can choose from multiple select options or provide a note for certain fields as needed. Ensure that you answer each question carefully and accurately to help facilitate a thorough assessment.
+Read each question and answer honestly based on your current situation. There are no right or wrong answers. For the readiness questions, pick the option that best matches how you feel. Use the text fields to explain any concerns or give context that decision-makers should see before they act.
 
 ## Field-by-Field Explanation
-* **Internal Change**: Check if an internal change is expected or necessary before proceeding. You can select "Yes" if you anticipate any internal changes, otherwise select "No".
-* **Readiness to Support**: Indicate how ready you are to support a particular action or decision. You can select "Yes", "No", or choose multiple options for "Support" and "Change" depending on your level of readiness.
-* **Capture Concerns**: Add any concerns or issues that you have about the current situation or proposed action. You can type a brief note to express your thoughts.
-* **Readiness to Change**: Provide a numerical value indicating your level of readiness to change, with higher values indicating greater readiness.
-* **Readiness to Support**: Indicate your level of support for a particular action or decision. You can select "Yes" or "No".
-* **General Matters Pre-Action Survey Notes**: Add any additional notes or comments about the situation or proposed action. You can type a brief note to provide more information.
+* **Do You Anticipate Any Internal Changes?**: Select "Yes" if you expect staffing, structural, or procedural changes before the action can proceed; otherwise select "No".
+* **How Ready Are You to Support This Action?**: Choose the option that best reflects your current level of support for moving forward.
+* **What Concerns Do You Have?**: Describe any concerns about the proposed change and its impact on you, your team, or the organization.
+* **On a Scale of 1 to 10, How Ready Are You to Change?**: Enter a number from 1 (not ready) to 10 (fully ready to adapt).
+* **Additional Notes**: Add anything else decision-makers should consider before the action is taken.
+
+## Before Publishing
+- Review these questions with the people who will decide on the action so the readiness wording matches the specific change being considered.
+- If responses are confidential, tell respondents how their answers will be used and who will see them before they fill out the form.
+- Adjust the "Internal Change" and readiness questions if the action in question is not primarily an organizational change.
 
 # Tips
-* Be thorough and honest when completing this form to ensure accurate and informative responses.
-* Take your time to carefully consider each question and provide clear and concise answers.
-* If you have any doubts or concerns, do not hesitate to seek clarification before submitting your responses.
+* Be honest when answering; the value of this survey depends on candid responses.
+* Use the comment fields to explain the reasoning behind your readiness ratings.
+* If you are unsure what a question means, ask for clarification before submitting.

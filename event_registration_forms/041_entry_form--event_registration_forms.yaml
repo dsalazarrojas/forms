@@ -12,75 +12,79 @@
 inputSchema:
   type: object
   properties:
-    title: Entry Form
+    title: Event Entry and Payment Form
     pages:
     - id: 1
       name: first_page
-      label: first_page
-      hint: null
-      type: text
+      label: Welcome to the entry form. Have your entry details, event information, and payment method ready before you begin.
+      hint: This is an informational introduction. No response is needed here.
+      type: note
       options: []
       required: false
     - id: 2
-      name: entry_details
-      label: entry_details
-      hint: null
+      name: entrant_name
+      label: Entrant Name
+      hint: Your full name, or the name of the person submitting the entry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: event_details
-      label: event_details
-      hint: null
-      type: text
+      name: entrant_email
+      label: Contact Email
+      hint: Where we will send the submission confirmation and any updates about your entry.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: additional_info
-      label: additional_info
-      hint: null
+      name: entry_title
+      label: Entry Title
+      hint: A clear title for your entry so it is easy to identify.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: entry_form_submission
-      label: entry_form_submission
-      hint: null
+      name: entry_description
+      label: Entry Description
+      hint: A short description of what you are entering, so the organizers can review it.
       type: text
       options: []
       required: false
     - id: 6
-      name: event_registration
-      label: event_registration
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: The event or contest this entry is for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: payment_gateway
-      label: payment_gateway
-      hint: null
+      name: event_category
+      label: Event Category
+      hint: The category or division you are entering, if the event has one.
       type: text
       options: []
       required: false
     - id: 8
-      name: submission_confirmation
-      label: submission_confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: payment_method
+      label: Payment Method
+      hint: How you will pay the entry fee for this submission.
+      type: select_one
+      options:
+      - Credit Card
+      - Bank Transfer
+      - PayPal
+      - Check
+      required: true
     - id: 9
-      name: contact_info
-      label: contact_info
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number in case the organizers need to reach you about your entry.
       type: text
       options: []
       required: false
     - id: 10
-      name: entry_status
-      label: entry_status
-      hint: null
+      name: additional_info
+      label: Additional Information
+      hint: Anything else the organizers should know about your entry.
       type: text
       options: []
       required: false

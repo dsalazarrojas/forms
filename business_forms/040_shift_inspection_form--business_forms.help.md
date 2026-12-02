@@ -1,28 +1,31 @@
-# shift_inspection_form - Help Guide
+# Shift Inspection Form - Help Guide
+
 ## Purpose
-The Shift Inspection Form is a tool used to track and document information for employee shifts, including attendance, performance, and other relevant details.
+
+This form documents inspections of work shifts for operational and quality oversight. It is used by supervisors or inspectors who observe a shift and by managers who review findings and follow up on issues. The form records who was inspected, when and where, attendance and performance observations, and any corrective actions.
 
 ## How To Complete This Form
-To complete the Shift Inspection Form, follow these steps:
 
-1. Begin by filling out the employee information, including the employee ID, which is a required field.
-2. Answer the questions regarding the employee's attendance on each of the two designated shift dates. You can choose between 'Yes' or 'No' for each date.
-3. Provide any additional comments or notes about the employee's performance and attendance, if necessary.
-4. Select a date for the inspection, if relevant.
-5. Select a time for the inspection, if relevant.
-6. Enter the employee's email and phone number, if necessary.
-7. Add any additional notes or comments about the employee.
-8. Review and submit the form.
+1. Enter your name, the inspection date, the shift inspected, and the department or area covered.
+2. If the inspection focused on an individual, add the employee's name and ID; otherwise leave those optional fields blank.
+3. Record attendance status, performance, and any issues found during the shift.
+4. Describe corrective actions taken, sign the record with your name, and add any additional notes before submitting.
 
 ## Field-by-Field Explanation
-* **Employee** (`shift_inspection_form_page_1`, `text`, required): Enter the employee's ID number. This field is used to identify the employee being inspected.
-* **Performance** (`shift_inspection_form_page_2`, `select_one`, required): Answer 'Yes' or 'No' to indicate the employee's performance during the shift.
-* **Attendance** (`shift_inspection_form_page_3`, `number`, required): Enter the number of hours the employee was present during the shift. This field is used to track the employee's attendance.
-* **Shift** (`shift_inspection_form_page_4`, `select_multiple`, required): Select 'Yes' or 'No' for each shift date to indicate the employee's attendance on that date.
-* **Comments** (`shift_inspection_form_page_5`, `text`, optional): Add any additional comments or notes about the employee's performance and attendance, if necessary.
-* **Date** (`shift_inspection_form_page_6`, `date`, optional): Select a date for the inspection, if relevant.
-* **Time** (`shift_inspection_form_page_7`, `time`, optional): Select a time for the inspection, if relevant.
-* **Email** (`shift_inspection_form_page_8`, `email`, optional): Enter the employee's email address, if necessary.
-* **Phone** (`shift_inspection_form_page_9`, `text`, optional): Enter the employee's phone number, if necessary.
-* **Notes** (`shift_inspection_form_page_10`, `note`, optional): Add any additional notes or comments about the employee.
-* **employee_id** (`shift_inspection_form_page_11`, `number`, required): Enter the employee's ID number. This is a required field to identify the employee being inspected.
+
+* **Inspector Name** (`inspector_name`, text, required): The person who conducted the inspection.
+* **Inspection Date** (`inspection_date`, date, required): When the inspection took place.
+* **Shift Inspected** (`shift_type`, select one, required): Morning, afternoon, evening, or night.
+* **Department or Area** (`department_or_area`, text, required): The area, line, or department inspected.
+* **Employee Name** (`employee_name`, text, optional): The individual inspected, if the observation was person-specific.
+* **Employee ID** (`employee_id`, text, optional): The employee's identifier if your site uses ID numbers.
+* **Attendance Status** (`attendance_status`, select one, required): Whether the employee or crew was present and on time.
+* **Performance During Shift** (`performance_rating`, select one, required): A rated judgment of work against expectations for this shift.
+* **Issues Found** (`issues_found`, select multiple, required): Categories of issues observed; choose No issues if none were found.
+* **Corrective Action Taken** (`corrective_action`, text, optional): Immediate steps taken or follow-up planned.
+* **Inspector Signature** (`inspector_signature`, text, required): Type your full name to attest that this record is accurate.
+* **Additional Notes** (`notes`, text, optional): Other observations about the shift.
+
+## Before Publishing
+
+Align the shift labels, rating language, and issue categories with your site's actual terminology and policies, and confirm who is authorized to sign inspection records. Clarify retention and access for these records, especially where they relate to personnel matters, and link your internal handling notice. This form creates an internal operational record and does not by itself determine compliance with labor, safety, or regulatory requirements — any formal findings should follow your established review and escalation process.

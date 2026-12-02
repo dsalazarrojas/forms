@@ -1,42 +1,53 @@
-# personal_financial_statement_form - Help Guide
+# Personal Financial Statement Form - Help Guide
+
 ## Purpose
-This form is designed to collect information about personal financial status, assets, and liabilities.
+
+The Personal Financial Statement Form collects your assets, liabilities, and monthly income so a lender or landlord can review your overall financial situation. It is typically requested as part of a loan application, lease qualification, or credit evaluation. The form asks for the market value of what you own, what you owe, and a signed declaration that the figures are accurate.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Start by selecting your current financial status.
-2. Select all assets you own, such as Cash, Investments, Real estate, Vehicles, and Other.
-3. If you have any liabilities, such as Credit card debt, Mortgages, Loans, Alimony, or Other, select them.
-4. Enter the value of your assets and liabilities.
-5. Specify the currency of your assets.
-6. Enter the date of your financial statement.
-7. Select the financial statement period.
-8. Enter the total value of your financial statement.
-9. Provide any additional notes about your financial status, assets, and liabilities.
+1. Read this help guide carefully before starting the form, and gather recent statements so your numbers are accurate.
+2. Enter your full name, the statement date, the period it covers, and the currency you will use.
+3. Select the asset categories you own and enter the total value of your assets, plus the breakdown if you have it.
+4. Select your liability categories and enter the total outstanding balances you owe.
+5. Enter your monthly income, monthly expenses, and the resulting net worth.
+6. Explain anything unusual in the notes fields, then sign and date the declaration when you are satisfied.
+7. Keep a copy of the supplemental documents, such as bank and loan statements, that support your figures.
 
 ## Field-by-Field Explanation
 
-* **Financial Status** (`financial_status`, select_one): Select your current financial status from the options provided: Current, Potential, or Other.
-* **Financial Status Note** (`financial_status_note`, note): Provide any additional notes about your financial status.
-* **Assets** (`assets`, select_multiple): Select all the assets you own, such as Cash, Investments, Real estate, Vehicles, and Other.
-* **Assets Value** (`assets_value`, number): Enter the value of your assets.
-* **Asset Currency** (`assets_currency`, text): Enter the currency of your assets.
-* **Assets Notes** (`assets_notes`, note): Provide any additional notes about your assets.
-* **Liabilities** (`liabilities`, select_multiple): Select all the liabilities you have, such as Credit card debt, Mortgages, Loans, Alimony, or Other.
-* **Liabilities Value** (`liabilities_value`, number): Enter the value of your liabilities.
-* **Liabilities Notes** (`liabilities_notes`, note): Provide any additional notes about your liabilities.
-* **Other Assets** (`other_assets`, select_multiple): Select any other assets you own.
-* **Other Liabilities** (`other_liabilities`, select_multiple): Select any other liabilities you have.
-* **Other Assets Notes** (`other_assets_notes`, note): Provide any additional notes about your other assets.
-* **Other Liabilities Notes** (`other_liabilities_notes`, note): Provide any additional notes about your other liabilities.
-* **Notes** (`notes`, note): Provide any additional notes about your financial status, assets, and liabilities.
-* **Other** (`other`, text): Enter any other information that is relevant to your financial statement.
-* **Asset Currency Other** (`asset_currency_other`, text): Enter the currency of your other assets.
-* **Financial Statement Other** (`financial_statement_other`, text): Enter any other information that is relevant to your financial statement.
-* **Financial Statement Other Notes** (`financial_statement_other_notes`, note): Provide any additional notes about your financial statement.
-* **Financial Statement Other Assets Notes** (`financial_statement_other_assets_notes`, note): Provide any additional notes about your other assets.
-* **Financial Statement Other Liabilities Notes** (`financial_statement_other_liabilities_notes`, note): Provide any additional notes about your other liabilities.
-* **Financial Statement Date** (`financial_statement_date`, date): Enter the date of your financial statement.
-* **Financial Statement Period** (`financial_statement_period`, text): Select the financial statement period.
-* **Financial Statement Total Value** (`financial_statement_total_value`, number): Enter the total value of your financial statement.
+- **Your Full Name** (text, required): Your legal name as shown on the financial statements you provide.
+- **Statement Date** (date, required): The date as of which your numbers are accurate.
+- **Statement Period** (text, optional): The period this statement refers to, such as a quarter or tax year.
+- **Currency** (text, required): The currency used for every amount in this form, for example USD.
+- **Asset Categories** (select multiple, required): Choose which types make up your assets: cash, investments, retirement accounts, real estate, vehicles, business interests, or other.
+- **Total Assets Value** (number, required): The combined market value of all assets.
+- **Cash and Near-Cash Value** (number, optional): Cash, checking, and easily accessible savings.
+- **Investment / Retirement Value** (number, optional): Market value of stocks, bonds, mutual funds, and retirement accounts.
+- **Real Estate Value** (number, optional): What your property is worth before the mortgage is subtracted.
+- **Vehicles Value** (number, optional): Current value of cars, boats, or other vehicles.
+- **Other Assets Value** (number, optional): Value of collectibles, business interests, or unusual assets.
+- **Liability Categories** (select multiple, required): The types of debts in the totals owed.
+- **Total Liabilities Value** (money, required): The combined outstanding balance on all debts.
+- **Mortgage Balance** (number, optional): What is still owed on real estate.
+- **Auto, Personal, Student Loan Balance** (number, optional): Combined installment-loan balances.
+- **Credit Card Balance** (number, optional): Combined credit card balance owed.
+- **Other Debt Balance** (number, optional): Any debts not covered by the categories above.
+- **Monthly Income** (money, required): Gross monthly income before taxes, from all sources.
+- **Monthly Expenses** (money, required): Typical monthly housing, utility, and debt payments.
+- **Net Worth (Assets Minus Liabilities)** (number, required): Total assets minus total liabilities.
+- **Primary Income Source** (text, optional): Employer name or description of self-employment or other income.
+- **Assets Notes** (text, optional): Clarify valuations, such as a home subject to appreciation or an inheritance.
+- **Liabilities Notes** (text, optional): Clarify anything unusual among your debts, such as co-signed loans.
+- **Signature** (text, required): Your typed full name certifying the statement is true and current.
+- **Date Signed** (date, required): The date you signed the declaration.
+
+## Tips
+
+- Review your records before starting, since estimates discarded are more likely to cause the reviewer to ask for clarifications.
+- Double-check addition: net worth should equal total assets minus total liabilities.
+- Use the notes fields for unusual situations rather than trying to force them into the totals.
+
+## Before Publishing
+
+This form is a generic template for capturing a personal financial snapshot and is not an approved form of any bank, credit agency, or regulator. Before you publish it, review whether the reviewer, such as a lender or landlord, has specified their own statement format or requires supporting documents to be attached. Limit how the financial data is used and who has access, since information about someone's income and debts is sensitive. If this form is used to evaluate credit or eligibility, review the applicability of privacy legislation and applicable financial-practices regulations with your legal adviser, and check whether a credit check or other verification is needed separately. Do not present the form as a substitute for a credit report or ordered assessment.

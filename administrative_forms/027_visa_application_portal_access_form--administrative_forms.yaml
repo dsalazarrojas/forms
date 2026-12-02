@@ -1,206 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: visaApplicationPortalAccessForm
+    title: Visa Application Portal Access Form
     pages:
     - id: 1
-      name: applicationforminformation
-      label: Application Form Information
-      hint: null
+      name: applicantname
+      label: Full Legal Name
+      hint: Enter your full legal name exactly as it appears on your passport.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: applicantcontactinfo
-      label: applicantContact
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Use the email address where you want to receive updates about your application.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phonenumber
+      label: Phone Number
+      hint: Include your country code, for example +1 555 123 4567.
+      type: text
       options: []
       required: false
     - id: 4
-      name: contactinformation
-      label: contactinformation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: dateofbirth
-      label: dateofbirth
-      hint: null
+      label: Date of Birth
+      hint: Enter your date of birth as it appears on your passport.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: countryofbirth
+      label: Country of Birth
+      hint: Select the country where you were born.
+      type: select_one
+      options:
+      - United States
+      - Canada
+      - Mexico
+      - United Kingdom
+      - India
+      - China
+      - Philippines
+      - Nigeria
+      - Brazil
+      - Other
+      required: true
     - id: 6
-      name: address
-      label: address
-      hint: null
+      name: nationality
+      label: Nationality
+      hint: Select the nationality listed on the passport you will travel with.
+      type: select_one
+      options:
+      - United States
+      - Canada
+      - Mexico
+      - United Kingdom
+      - India
+      - China
+      - Philippines
+      - Nigeria
+      - Brazil
+      - Other
+      required: true
+    - id: 7
+      name: passportnumber
+      label: Passport Number
+      hint: Enter the number printed on your passport, including any letters.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: country
-      label: countryofbirth
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 8
-      name: visatype
-      label: visaapplicationtype
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: passportexpirationdate
+      label: Passport Expiration Date
+      hint: Your passport must be valid for at least six months beyond your planned stay.
+      type: date
+      options: []
+      required: true
     - id: 9
-      name: visacategory
-      label: visaapplicationcategory
-      hint: null
+      name: visatype
+      label: Visa Type
+      hint: Select the type of visa you are applying for.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Tourist
+      - Business
+      - Student
+      - Work
+      - Family Reunion
+      - Transit
+      - Other
+      required: true
     - id: 10
-      name: nationality
-      label: nationality
-      hint: null
+      name: visaapplicationcategory
+      label: Application Category
+      hint: Tell us whether this is a new visa, a renewal, or another type of request.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - New Application
+      - Renewal
+      - Change of Status
+      - Other
       required: false
     - id: 11
-      name: passportnumber
-      label: passportnumber
-      hint: null
-      type: number
+      name: supportingdocuments
+      label: Supporting Documents
+      hint: Keep your passport photo page, proof of travel plans, and financial documents ready. You will be asked to upload them after your portal account is created.
+      type: note
       options: []
       required: false
     - id: 12
-      name: passportexpirationdate
-      label: passportexpirationdate
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: passportissued
-      label: passportissued
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: photo
-      label: photo
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: visafee
-      label: visaapplicationfee
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: visafees
-      label: visafees
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: visafees
-      label: visaapplicationfees
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: applicantsignature
-      label: applicantSignature
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: applicantsignature
-      label: applicantSignature2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: visaapplicationstatus
-      label: visaApplicationStatus
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 21
-      name: visaapplicationfee
-      label: visaApplicationFee
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: visaapplicationtype
-      label: visaApplicationType
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: documentupload
-      label: documentUpload
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: documentupload2
-      label: documentUpload2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: visaapplicationcomment
-      label: visaApplicationComment
-      hint: null
-      type: note
+      name: additionalcomments
+      label: Additional Comments
+      hint: Add anything else we should know about your application.
+      type: text
       options: []
       required: false

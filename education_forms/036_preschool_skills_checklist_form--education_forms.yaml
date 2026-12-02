@@ -15,192 +15,147 @@ inputSchema:
     title: Preschool Skills Checklist Form
     pages:
     - id: 1
-      name: basic_math_concepts
-      label: Basic Math Concepts
-      hint: null
+      name: child_name
+      label: Child's Name
+      hint: Enter the child's full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: basic_science
-      label: Basic Science
-      hint: null
+      name: observer
+      label: Filled Out By
+      hint: Enter your name and role, for example "Ms. Alvarez, lead teacher".
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: fine_motor_skills
-      label: Fine Motor Skills
-      hint: null
-      type: text
+      name: checklist_date
+      label: Checklist Date
+      hint: Enter the date of this observation.
+      type: date
       options: []
       required: false
     - id: 4
-      name: color_recognition
-      label: Color Recognition
-      hint: null
-      type: select_one
-      options:
-      - blue
-      - red
-      - green
-      - yellow
+      name: classroom
+      label: Classroom or Group
+      hint: Enter the classroom or group the child is in.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: alphabet_recognition
-      label: Alphabet Recognition
-      hint: null
-      type: select_multiple
-      options:
-      - Apple
-      - Ball
-      - Cat
-      required: false
-    - id: 6
-      name: count_numbers
-      label: Count Numbers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: sorting_objects
-      label: Sorting Objects
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: shape_recognition
-      label: Shape Recognition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: basic_language_concepts
-      label: Basic Language Concepts
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: problem_solving
-      label: Problem Solving
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: gross_motor_skills
-      label: Gross Motor Skills
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: fine_motor_skills_2
-      label: Fine Motor Skills 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: color_recognition_2
-      label: Color Recognition 2
-      hint: null
+      name: counts_to_ten
+      label: Counting to 10
+      hint: Can the child count objects up to 10?
       type: select_one
       options:
-      - pink
-      - orange
-      - purple
-      - brown
-      required: false
-    - id: 14
-      name: alphabet_recognition_2
-      label: Alphabet Recognition 2
-      hint: null
-      type: select_multiple
+      - Not Yet
+      - In Progress
+      - Mastered
+      required: true
+    - id: 6
+      name: number_recognition
+      label: Number Recognition
+      hint: Can the child recognize written numbers from 1 to 5?
+      type: select_one
       options:
-      - Car
-      - Dog
-      - House
-      - Tree
-      required: false
-    - id: 15
-      name: fine_motor_skills
+      - Not Yet
+      - In Progress
+      - Mastered
+      required: true
+    - id: 7
+      name: shape_recognition
+      label: Shape Recognition
+      hint: Can the child name basic shapes such as circle, square, and triangle?
+      type: select_one
+      options:
+      - Not Yet
+      - In Progress
+      - Mastered
+      required: true
+    - id: 8
+      name: color_recognition
+      label: Color Recognition
+      hint: Can the child name common colors such as red, blue, and green?
+      type: select_one
+      options:
+      - Not Yet
+      - In Progress
+      - Mastered
+      required: true
+    - id: 9
+      name: alphabet_recognition
+      label: Letter Recognition
+      hint: Can the child recognize several letters of the alphabet?
+      type: select_one
+      options:
+      - Not Yet
+      - In Progress
+      - Mastered
+      required: true
+    - id: 10
+      name: sorting_objects
+      label: Sorting Objects
+      hint: Can the child sort objects by shape, size, or color?
+      type: select_one
+      options:
+      - Not Yet
+      - In Progress
+      - Mastered
+      required: true
+    - id: 11
+      name: basic_language
+      label: Basic Language Concepts
+      hint: Can the child follow simple instructions and name familiar objects?
+      type: select_one
+      options:
+      - Not Yet
+      - In Progress
+      - Mastered
+      required: true
+    - id: 12
+      name: fine_motor
       label: Fine Motor Skills
-      hint: null
-      type: text
-      options: []
-      required: false
+      hint: Can the child use tools such as crayons, scissors, or blocks?
+      type: select_one
+      options:
+      - Not Yet
+      - In Progress
+      - Mastered
+      required: true
+    - id: 13
+      name: gross_motor
+      label: Gross Motor Skills
+      hint: Can the child run, jump, and balance?
+      type: select_one
+      options:
+      - Not Yet
+      - In Progress
+      - Mastered
+      required: true
+    - id: 14
+      name: problem_solving
+      label: Problem Solving
+      hint: Can the child solve simple puzzles and figure out everyday problems?
+      type: select_one
+      options:
+      - Not Yet
+      - In Progress
+      - Mastered
+      required: true
+    - id: 15
+      name: independence
+      label: Self-Help Independence
+      hint: Can the child manage tasks such as washing hands or putting on a coat, with help if needed?
+      type: select_one
+      options:
+      - Not Yet
+      - In Progress
+      - Mastered
+      required: true
     - id: 16
-      name: count_numbers_2
-      label: Count Numbers 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: basic_language_concepts_2
-      label: Basic Language Concepts 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: sorting_objects_2
-      label: Sorting Objects 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: shape_recognition_2
-      label: Shape Recognition 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: basic_math_concepts_2
-      label: Basic Math Concepts 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: problem_solving_2
-      label: Problem Solving 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: gross_motor_skills_2
-      label: Gross Motor Skills 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: fine_motor_skills_3
-      label: Fine Motor Skills 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: count_numbers_3
-      label: Count Numbers 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: count_numbers_3
-      label: Count Numbers 3
-      hint: null
+      name: comments
+      label: Comments
+      hint: Note any strengths, concerns, or areas that need extra support.
       type: text
       options: []
       required: false

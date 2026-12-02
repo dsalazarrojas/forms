@@ -1,74 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: pranic_healing_session_form
+    title: Pranic Healing Session Form
     pages:
     - id: 1
       name: session_type
-      label: session_type
-      hint: null
+      label: Session Type
+      hint: Choose how this session will be delivered.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - In-person
+      - Online
+      - Distance healing
+      required: true
     - id: 2
       name: client_name
-      label: client_name
-      hint: null
+      label: Client Name
+      hint: Enter the client's full name as it should appear on the session record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: session_date
-      label: session_date
-      hint: null
-      type: date
+      name: client_email
+      label: Client Email
+      hint: Optional. Enter an email address if session confirmation should be sent there.
+      type: email
       options: []
       required: false
     - id: 4
+      name: client_phone
+      label: Client Phone
+      hint: Enter a phone number where the client can be reached about the session.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: session_date
+      label: Session Date
+      hint: Enter the date the session is scheduled for.
+      type: date
+      options: []
+      required: true
+    - id: 6
       name: session_time
-      label: session_time
-      hint: null
+      label: Session Time
+      hint: Enter the start time of the session.
       type: time
       options: []
-      required: false
-    - id: 5
-      name: client_phone
-      label: client_phone
-      hint: null
+      required: true
+    - id: 7
+      name: session_length
+      label: Session Length
+      hint: Enter the expected duration of the session in minutes.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: session_details
+      label: Session Details
+      hint: Optional. Add any notes about the client, their goals, or what the session should focus on.
       type: text
       options: []
       required: false
-    - id: 6
-      name: session_length
-      label: session_length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: session_details
-      label: session_details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: assigned_health_coach
-      label: assigned_health_coach
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 9
       name: assigned_health_coach
-      label: assigned_health_coach
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      label: Assigned Health Coach
+      hint: Enter the name of the practitioner who will deliver the session, if assigned.
+      type: text
+      options: []
       required: false

@@ -1,30 +1,24 @@
-# pranic_healing_session_form - Help Guide
+# Pranic Healing Session Form - Help Guide
 ## Purpose
-The pranic healing session form is a tool for scheduling and organizing pranic healing sessions. It collects information about the client, session details, and other relevant data to support the health coach's preparation and delivery of the session.
+This form is used by a health coach or practitioner to book and record a pranic healing session with a client. It captures the session type (in-person, online, or distance healing), the client's contact details, and the date, time, and expected length of the session. It also leaves room for notes about the client's goals and the name of the practitioner assigned to the session.
 
 ## How To Complete This Form
-- To complete this form, please follow these steps:
-
-  - Select the type of session you are interested in.
-  - Enter the client's name as a text input.
-  - Choose a date for the session using the date picker.
-  - Select the session time using the time input.
-  - Enter the client's phone number.
-  - Input the session length, which is the duration of the session.
-  - Add any additional session details in the note field.
-  - Check if a health coach is assigned for the session and select the "Yes" or "No" option accordingly.
-  - Repeat step 9 if you have another health coach assigned for a different session.
+1. Choose the session type — in-person, online, or distance healing.
+2. Enter the client's name and phone number. Email is optional but useful for confirmations.
+3. Set the date, start time, and expected length (in minutes) of the session.
+4. Optionally add session notes and the name of the assigned practitioner, then submit.
 
 ## Field-by-Field Explanation
 
-* **Session Type** (session_type, required): Select the type of pranic healing session you are interested in.
-* **Client Name** (client_name, optional): Enter the client's name as it should be displayed on the session records.
-* **Session Date** (session_date, optional): Choose a date for the session using the date picker. Please note that the date picker will help you select a date that is not too far in the past or future.
-* **Session Time** (session_time, optional): Select the time for the session using the time input.
-* **Client Phone** (client_phone, optional): Enter the client's phone number for communication purposes.
-* **Session Length** (session_length, optional): Input the session duration in minutes. Please note that this will affect the session schedule and records.
-* **Session Details** (session_details, optional): Add any additional notes or details about the session.
-* **Assigned Health Coach** (assigned_health_coach, optional): Check if a health coach is assigned for the session. Please note that having a health coach assigned will affect the session preparation and follow-up.
-* **Assigned Health Coach** (assigned_health_coach, optional): This field appears to be a duplicate of the previous field. Please disregard this field for now. We will review this further.
+* **Session Type**: \* (required) — Choose "In-person", "Online", or "Distance healing".
+* **Client Name**: \* (required) — Enter the client's full name as it should appear on the session record.
+* **Client Email**: (optional) — Enter an email if the session confirmation should be sent there.
+* **Client Phone**: \* (required) — Enter a phone number where the client can be reached about the session.
+* **Session Date**: \* (required) — Enter the date the session is scheduled for.
+* **Session Time**: \* (required) — Enter the start time of the session.
+* **Session Length**: \* (required) — Enter the expected duration in minutes.
+* **Session Details**: (optional) — Add notes about the client, their goals, or the session focus.
+* **Assigned Health Coach**: (optional) — Enter the name of the practitioner who will deliver the session, if assigned.
 
-Please note that this help guide is based on the provided YAML structure and might need further review or update if the actual implementation differs from the intended functionality.
+## Before Publishing
+Before publishing this form, confirm how session records and client contact details are stored and who can access them, and how long they are kept. This form schedules a pranic healing session; pranic healing is a complementary practice and this form does **not** claim that it diagnoses, treats, or cures any medical condition, and it should not be presented that way. If the practitioner's scope of practice has limits (for example, sessions are not a substitute for medical care), make that clear in the booking confirmation rather than relying on this form alone. Check that the session-type options match the formats you actually offer, and consider whether the client's goals or health notes should be recorded in a separate, secure intake rather than free text here.

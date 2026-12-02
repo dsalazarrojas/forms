@@ -1,118 +1,30 @@
-# hospital_green_energy_transition_evaluation_form - Help Guide
+# Hospital Green Energy Transition Evaluation - Help Guide
 ## Purpose
-This form is designed to help hospitals evaluate their current energy usage and identify potential areas for improvement. It will guide hospitals in creating a plan to transition to a more sustainable energy source.
+This survey helps hospital administrators and facilities teams evaluate their facility's current energy use and its readiness to move toward renewable or lower-emission energy sources. It collects information about current energy sources, existing green initiatives, transition priorities, barriers, and available budget so sustainability planning is grounded in real conditions. Facilities, sustainability, and administration staff complete it as part of an energy transition assessment.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
+To complete this form, please follow these steps:
 
-1. Review each field and provide information about your hospital's current energy usage and sustainability initiatives.
-2. Answer each question in as much detail as possible, but feel free to skip any fields that are not applicable to your hospital.
-3. Make sure to select all relevant options that apply to your hospital's energy management and sustainability goals.
+* Start by selecting your role and, if known, the approximate size of the hospital.
+* Select the energy sources currently used and estimate annual energy costs in US dollars if you can.
+* Mark the initiatives already in place, then the priorities that matter most and the barriers most likely to slow the transition.
+* If a timeline or budget exists, select the closest option; otherwise leave those fields blank.
+* Provide your name and email only if you want to be contacted, then add any final comments and submit.
 
 ## Field-by-Field Explanation
-* **Form Header** (`form_header`, `note`, required: false): This field is a header that provides a brief introduction to the form.
-* **How can our hospital transition to green energy?** (`form_header_question`, `text`, required: false): Please provide information about your hospital's current energy usage and how you plan to transition to a more sustainable energy source.
-* **Green Energy Sustainability Committee** (`green_energy_sustainability_committee`, `select_multiple`, required: false): Select all committees that are currently working on green energy initiatives in your hospital. Options include:
-	+ Energy Management Committee
-	+ Greenhouse Gas Management Team
-	+ Energy Efficiency Committee
-	+ Sustainability Committee
-* **Energy Usage** (`energy_usage`, `text`, required: false): Provide information about your hospital's current energy usage.
-* **Energy Usage Header** (`energy_usage_header`, `note`, required: false): This field is a header that provides a brief introduction to the energy usage section.
-* **Energy Source** (`energy_source`, `select_one`, required: false): Select the current energy source used by your hospital. Options include:
-	+ Solar
-	+ Natural Gas
-	+ Nuclear
-	+ Coal
-	+ Biomass
-	+ Hydro
-* **Energy Usage Value** (`energy_usage_value`, `number`, required: false): If applicable, provide the value of your hospital's current energy usage.
-* **Energy Source Value** (`energy_source_value`, `number`, required: false): If applicable, provide the value of your hospital's current energy source.
-* **Green Energy Initiative** (`green_energy_initiative`, `text`, required: false): Please describe your hospital's current green energy initiatives.
-* **Energy Efficiency Measures** (`energy_efficiency_measures`, `select_multiple`, required: false): Select all energy efficiency measures currently in place at your hospital. Options include:
-	+ LED Lighting
-	+ Solar Water Heaters
-	+ Smart Building Automation
-	+ Energy Efficient HVAC
-	+ Smart Energy Management Systems
-	+ Building Envelope Improvements
-	+ Energy Storage Systems
-	+ Smart Grid Systems
-* **Green Energy Sustainability Committee Header** (`green_energy_sustainability_committee_header`, `note`, required: false): This field is a header that provides a brief introduction to the green energy sustainability committee.
-* **Green Energy Sustainability Committee** (`green_energy_sustainability_committee`, `select_multiple`, required: false): Select all committees that are currently working on green energy initiatives in your hospital. Options include:
-	+ Energy Management Committee
-	+ Greenhouse Gas Management Team
-	+ Energy Efficiency Committee
-	+ Sustainability Committee
-* **Green Energy Committee** (`green_energy_committee`, `select_multiple`, required: false): Select all committees that are currently working on green energy initiatives in your hospital. Options include:
-	+ Greenhouse Gas Management Team
-	+ Energy Management Committee
-	+ Greenhouse Gas Management Committee
-	+ Sustainability Committee
-	+ Energy Efficiency Committee
-* **Green Energy Committee Members** (`green_energy_committee_members`, `select_multiple`, required: false): Select all members of the green energy committee. Options include:
-	+ Chairperson
-	+ Co-chair
-	+ Vice Chair
-	+ Committee Member
-* **Green Energy Committee Chair** (`green_energy_committee_chair`, `select_one`, required: false): Select the chair of the green energy committee. Options include:
-	+ Chairperson
-	+ Co-chair
-	+ Chair
-	+ Co Chair
-	+ Committee Chair
-	+ Vice Chair
-	+ Committee Vice Chair
-* **Green Energy Committee Co-Chair** (`green_energy_committee_co_chair`, `select_one`, required: false): Select the co-chair of the green energy committee. Options include:
-	+ Chair
-	+ Vice Chair
-	+ Member
-	+ Co-chair
-	+ Committee Member
-	+ Committee Chair
-	+ Committee Vice Chair
-* **Energy Management Committee** (`energy_management_committee`, `select_multiple`, required: false): Select all committees that are currently working on energy management initiatives in your hospital. Options include:
-	+ Energy Management Committee
-	+ Greenhouse Gas Management Team
-	+ Energy Efficiency Committee
-	+ Sustainability Committee
-* **Energy Management Committee Member** (`energy_management_committee_member`, `select_multiple`, required: false): Select all members of the energy management committee. Options include:
-	+ Co-chair
-	+ Chairperson
-	+ Energy Management Committee
-	+ Member
-	+ Chair
-	+ Committee Chair
-	+ Vice Chair
-	+ Committee Vice Chair
-* **Greenhouse Gas Management Team** (`greenhouse_gas_management_team`, `select_multiple`, required: false): Select all members of the greenhouse gas management team. Options include:
-	+ Sustainability Committee
-	+ Greenhouse Gas Management Team
-* **Greenhouse Gas Management Committee** (`greenhouse_gas_management_committee`, `select_multiple`, required: false): Select all committees that are currently working on greenhouse gas management initiatives in your hospital. Options include:
-	+ Sustainability Committee
-	+ Greenhouse Gas Management Team
-* **Energy Efficiency Committee** (`energy_efficiency_committee`, `select_multiple`, required: false): Select all committees that are currently working on energy efficiency initiatives in your hospital. Options include:
-	+ Greenhouse Gas Management Team
-	+ Sustainability Committee
-	+ Energy Efficiency Committee
-* **Sustainability Committee** (`sustainability_committee`, `select_multiple`, required: false): Select all committees that are currently working on sustainability initiatives in your hospital. Options include:
-	+ Greenhouse Gas Management Team
-	+ Sustainability Committee
-* **Energy Storage Solar Water Heater** (`energy_storage_solar_water_heater`, `select_multiple`, required: false): Select all energy storage options for solar water heaters in your hospital. Options include:
-	+ Solar Water Heater
-	+ Solar Energy Storage
-	+ Energy Storage System
-	+ Greenhouse Gas Management System
-* **Green Energy Sustainability Committee Members** (`green_energy_sustainability_committee_members`, `select_multiple`, required: false): Select all members of the green energy sustainability committee. Options include:
-	+ Chair
-	+ Vice Chair
-	+ Member
-	+ Committee Member
-	+ Co Chair
-	+ Co-chair
+* **Your Role at the Hospital** (`1`, select, required): The role that best describes your involvement in the evaluation.
+* **Hospital Size** (`2`, select, optional): Approximate number of beds at the facility.
+* **Current Energy Sources** (`3`, select multiple, required): The energy sources the hospital currently uses.
+* **Estimated Annual Energy Cost** (`4`, number, optional): Best-estimate annual energy costs in US dollars.
+* **Green Energy Initiatives in Place** (`5`, select multiple, optional): Sustainability measures already in place, if any.
+* **Top Transition Priorities** (`6`, select multiple, required): The goals that matter most for the transition.
+* **Main Barriers to Transition** (`7`, select multiple, required): The obstacles most likely to slow the transition.
+* **Planned Transition Timeline** (`8`, select, optional): How far out the hospital is planning.
+* **Budget Available** (`9`, select, optional): Approximate budget available for the transition.
+* **Is There a Sustainability Committee?** (`10`, select, optional): Whether a sustainability committee or team exists.
+* **Your Name** (`11`, text, optional): Your name, if you are willing to be contacted.
+* **Contact Email** (`12`, email, optional): An email address for follow-up about the results.
+* **Additional Comments** (`13`, text, optional): Anything else about energy use or transition plans.
 
-## Tips
-
-* Please answer each question in as much detail as possible.
-* If a field is not applicable to your hospital, feel free to skip it.
-* Make sure to select all relevant options that apply to your hospital's energy management and sustainability goals.
+## Before publishing
+Responses to this survey are self-reported and are not a verified energy audit, so do not present the results as certified consumption figures, formal carbon accounting, or proof of emissions reductions. The survey is a planning tool and does not create or imply compliance with energy, emissions, or healthcare regulations. Keep the fields that identify respondents (name and email) optional and separate from survey answers, and do not publish individual responses with names attached. Note on the survey that cost and usage figures are estimates, and confirm that the form collects no patient data so it does not intersect with patient-privacy requirements.

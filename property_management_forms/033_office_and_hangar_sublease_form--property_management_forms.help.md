@@ -1,39 +1,40 @@
 # Office And Hangar Sublease Form - Help Guide
+
 ## Purpose
-The Office And Hangar Sublease Form is designed to collect information for sublease applications and requests. This form is used to process sublease agreements between you and the landlord/owner of the office or hangar.
+This form is used by individuals and companies applying to sublease office space, an aircraft hangar, or both from the property owner or current tenant. It collects the applicant's contact details, the desired start and end dates, the intended use of the space, and, for hangars, the aircraft that will be stored. Submitting it starts the application review; it does not create a sublease by itself.
 
 ## How To Complete This Form
-1. Review the form carefully and ensure you understand each field.
-2. Fill out the form completely and accurately.
-3. Submit the form to the relevant parties for processing.
+1. Enter your full name and contact details, adding your company name if the space is for a business.
+2. Choose the property type and give the start and end dates you want, plus the term length if it is not a simple date range.
+3. Describe how you will use the space. If you are applying for a hangar, include the aircraft's make, model, and wingspan so we can confirm it fits.
+4. Add payment frequency, notice period, and any other details, then type your name as the signature and submit.
 
 ## Field-by-Field Explanation
 
-* **Office And Hangar Sublease Form** (`office_and_hangar_sublease_form`, note, required: false): This is the title of the form. It is not required to fill out.
-* **Sublease Term** (`sublease_term`, text, required: false): This field is for the length of time you wish to sublease the office or hangar.
-* **Start Date** (`start_date`, date, required: false): Enter the start date of the sublease agreement.
-* **End Date** (`end_date`, date, required: false): Enter the end date of the sublease agreement.
-* **Sublease Term Frequency** (`sublease_term_frequency`, text, required: false): This field is for the frequency of the sublease agreement (e.g., weekly, monthly, annually).
-* **Notice Period** (`notice_period`, text, required: false): This field is for the notice period required before the end of the sublease agreement.
-* **Rent Frequency** (`rent_frequency`, text, required: false): This field is for the frequency of rent payments (e.g., weekly, monthly, annually).
-* **Sublease Application Status** (`sublease_application_status`, text, required: false): This field is for the status of your sublease application.
-* **Sublease Request Comments** (`sublease_request_comments`, text, required: false): This field is for any additional comments about your sublease request.
-* **Sublease Request** (`sublease_request`, select_one, required: false): Choose the type of sublease you are requesting (Sublease, Lease, Lease to own, or Rent).
-* **Sublease Request Date** (`sublease_request_date`, date, required: false): Enter the date of your sublease request.
-* **Sublease Request Frequency** (`sublease_request_frequency`, text, required: false): This field is for the frequency of your sublease request.
-* **Sublease Request Period** (`sublease_request_period`, text, required: false): This field is for the period of your sublease request.
-* **Sublease Request Status** (`sublease_request_status`, text, required: false): This field is for the status of your sublease request.
-* **Sublease Request Comments** (`sublease_request_comments`, text, required: false): This field is for any additional comments about your sublease request.
-* **Sublease Request Frequency Comments** (`sublease_request_frequency_comments`, text, required: false): This field is for any additional comments about your sublease request frequency.
-* **Approved** (`sublease_status_approved`, text, required: false): This field is for the status of your sublease application.
-* **Sublease Request** (`sublease_request_2`, select_one, required: false): Choose the type of sublease you are requesting (Sublease, Lease, Lease to own, or Rent).
-* **Sublease Request Date** (`sublease_request_date_2`, date, required: false): Enter the date of your sublease request.
-* **Sublease Request Frequency** (`sublease_request_frequency_2`, text, required: false): This field is for the frequency of your sublease request.
-* **Sublease Request Period** (`sublease_period_request_2`, text, required: false): This field is for the period of your sublease request.
-* **Sublease Request Status** (`sublease_request_status_2`, text, required: false): This field is for the status of your sublease request.
-* **Sublease Request Comments** (`sublease_request_comments_2`, text, required: false): This field is for any additional comments about your sublease request.
+* **Full Name** (`applicant_name`, text, required): The person requesting the sublease.
+* **Company Name** (`company_name`, text, optional): The business the space is for, if any.
+* **Email Address** (`contact_email`, email, required): Where application updates are sent.
+* **Phone Number** (`contact_phone`, text, optional): A number to reach you about the application.
+* **Property Type** (`property_type`, select_one, required): Office space, hangar, or both.
+* **Desired Start Date** (`start_date`, date, required): When you want the sublease to begin.
+* **Desired End Date** (`end_date`, date, required): When you expect the sublease to end.
+* **Term Length** (`sublease_term`, text, optional): A simple term such as 6 months or 1 year.
+* **Rent Payment Frequency** (`rent_frequency`, select_one, optional): Monthly, quarterly, or annually.
+* **Intended Use** (`intended_use`, text, required): How you plan to use the space.
+* **Aircraft Details** (`aircraft_details`, text, optional): Make, model, and wingspan of the aircraft for hangar applications.
+* **Notice Period** (`notice_period`, select_one, optional): The notice you can give before ending the sublease.
+* **Additional Comments** (`additional_comments`, text, optional): Utilities, parking, access, or other needs.
+* **Applicant Signature** (`signature`, text, required): Confirms the information is accurate.
 
 ## Tips
-- Please fill out each field completely and accurately to ensure a smooth processing of your sublease request.
-- If you have any questions or concerns, please contact us for assistance.
-- We appreciate your cooperation and understanding in completing this form effectively.
+
+* Be specific about intended use; hangar capacity and office build-out depend on it.
+* Measure or know your aircraft's wingspan before applying, so we can match you to a hangar that fits.
+* Give realistic start and end dates, and note if you are flexible, since availability affects the quote.
+
+## Before publishing
+
+* Make clear this form is a request for review and does not create a sublease. A binding sublease only exists once a written agreement is signed, and tenants should confirm any such agreement with the master landlord and legal counsel.
+* Confirm with the property owner that subleasing the office or hangar is permitted under the master lease before accepting applications, since an unauthorized sublease can be invalid.
+* State which costs the form does not cover, such as utilities, insurance, hangar ground fees, or security deposits, so applicants are not surprised later.
+* Decide what happens to the aircraft, hangar access, and property data if an application is declined, and delete or retain applicant information accordingly.

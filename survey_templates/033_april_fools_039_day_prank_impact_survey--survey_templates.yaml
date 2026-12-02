@@ -5,39 +5,39 @@ inputSchema:
     pages:
     - id: 1
       name: respondent_info
-      label: Respondent Information
-      hint: null
+      label: About You
+      hint: A few quick questions so we can understand who is responding. All responses are anonymous unless you choose to add your name.
       type: note
       options: []
       required: false
     - id: 2
       name: name
-      label: Name (optional)
-      hint: null
+      label: Name (Optional)
+      hint: You can skip this if you would like to stay anonymous.
       type: text
       options: []
       required: false
     - id: 3
       name: participated
-      label: Did you participate in any pranks
-      hint: null
+      label: Did You Participate in Any Pranks This Year?
+      hint: Let us know how you were involved, if at all.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      - Was Pranked
+      - I was pranked
       required: true
     - id: 4
       name: prank_impact
-      label: Overall Impact of Pranks
-      hint: null
+      label: Overall Impact
+      hint: These questions capture how the day's pranks affected the team. There are no right answers.
       type: note
       options: []
       required: false
     - id: 5
       name: morale_effect
       label: Effect on Team Morale
-      hint: null
+      hint: How did the pranks affect team morale overall?
       type: select_one
       options:
       - Positive
@@ -49,7 +49,7 @@ inputSchema:
     - id: 6
       name: social_effect
       label: Effect on Social Bonding
-      hint: null
+      hint: Did the pranks bring people closer together or push them apart?
       type: select_one
       options:
       - Strengthened
@@ -61,7 +61,7 @@ inputSchema:
     - id: 7
       name: productivity_effect
       label: Effect on Productivity
-      hint: null
+      hint: How did the pranks affect getting work done that day?
       type: select_one
       options:
       - Positive
@@ -71,7 +71,7 @@ inputSchema:
     - id: 8
       name: stress_effect
       label: Effect on Stress Levels
-      hint: null
+      hint: Did pranks change stress levels, and in which direction?
       type: select_one
       options:
       - Reduced
@@ -82,8 +82,8 @@ inputSchema:
       required: false
     - id: 9
       name: cultural_perception
-      label: Does Prank Culture Fit Our Organization
-      hint: null
+      label: Does Prank Culture Fit Our Organization?
+      hint: In your view, does prank culture fit the way our organization works?
       type: select_one
       options:
       - Definitely Yes
@@ -94,20 +94,20 @@ inputSchema:
       required: true
     - id: 10
       name: future_pranks
-      label: Should We Continue Prank Tradition
-      hint: null
+      label: Should We Continue the Prank Tradition?
+      hint: How do you feel about continuing the prank tradition next year?
       type: select_one
       options:
       - Enthusiastically Yes
-      - 'True'
+      - 'Yes'
       - Unsure
-      - Prefer Not To
-      - 'False'
+      - Probably Not
+      - 'No'
       required: false
     - id: 11
       name: feedback
       label: Additional Feedback
-      hint: null
+      hint: Share any specific examples or suggestions here.
       type: text
       options: []
       required: false

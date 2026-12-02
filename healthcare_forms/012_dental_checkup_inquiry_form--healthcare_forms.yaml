@@ -1,98 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: dental_checkup_inquiry_form
+    title: Dental Checkup Inquiry Form
     pages:
     - id: 1
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Your full name as it appears on your dental records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: date_of_birth
-      label: Date of birth
-      hint: null
+      label: Date of Birth
+      hint: Your date of birth so the clinic can find your records.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: The address where the clinic should send confirmations and reminders.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: prophet
-      label: Prophet
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Paul
-      - Peter
-      required: false
-    - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A phone number where the clinic can reach you during business hours.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Choose how you would like the clinic to get in touch with you.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - SMS
       required: false
     - id: 6
-      name: prophet
-      label: Prophet
-      hint: null
-      type: select_multiple
-      options:
-      - John
-      - Peter
-      required: false
-    - id: 7
       name: medical_history
-      label: Medical history
-      hint: null
+      label: Medical History
+      hint: List any medications, allergies, or health conditions the dentist should know about before your visit.
       type: note
       options: []
       required: false
-    - id: 8
+    - id: 7
       name: inquiry_type
       label: Inquiry Type
-      hint: null
+      hint: Choose the main reason you are reaching out today.
       type: select_one
       options:
       - Dental Inquiries
       - Appointment Scheduling
-      required: false
-    - id: 9
-      name: appointment_scheduling
-      label: Appointment Scheduling
-      hint: null
-      type: select_multiple
-      options:
-      - Available
-      - Confirmed
-      required: false
-    - id: 10
+      required: true
+    - id: 8
       name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Anything else you would like the clinic to know about your inquiry.
       type: note
-      options: []
-      required: false
-    - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: submitted
-      label: Submitted
-      hint: null
-      type: text
       options: []
       required: false

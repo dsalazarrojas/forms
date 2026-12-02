@@ -4,189 +4,83 @@ inputSchema:
     title: Public Works Service Request Form
     pages:
     - id: 1
-      name: public_works_service_request_form
-      label: public-works-service-request-form
-      hint: null
+      name: requester_name
+      label: Your Name
+      hint: Enter your name so we can follow up on your request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: service_type
-      label: service-type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: email
+      label: Email
+      hint: Provide an email for status updates on your request.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: service_request_details
-      label: service-request-details
-      hint: null
+      name: phone
+      label: Phone
+      hint: Provide a phone number if you prefer to be contacted by phone. This is optional.
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_information
-      label: contact-information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: service_type
+      label: Type of Request
+      hint: Select the category that best describes the issue.
+      type: select_one
+      options:
+      - Pothole or road damage
+      - Streetlight outage
+      - Missed trash or recycling pickup
+      - Water or sewer issue
+      - Drainage or flooding
+      - Graffiti or litter cleanup
+      - Other
+      required: true
     - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: issue_location
+      label: Location of Issue
+      hint: Provide the street address or nearest cross streets where the issue is located.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: phone
-      label: phone
-      hint: null
+      name: issue_description
+      label: Description of Issue
+      hint: Describe the problem in as much detail as you can, including how long it has been present.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: urgency
+      label: Urgency
+      hint: Rate how urgent the issue is so we can prioritize requests appropriately.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Emergency
+      required: true
     - id: 8
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: date_reported
+      label: Date Reported
+      hint: Enter the date you are submitting this request.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: time_reported
+      label: Time Reported
+      hint: Enter the time you are submitting this request.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 10
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: contact_information_2
-      label: contact-information-2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: service_type_2
-      label: service-type-2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: date_2
-      label: date-2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: time_2
-      label: time-2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: notes_2
-      label: notes-2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: service_type_3
-      label: service-type-3
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 19
-      name: date_3
-      label: date-3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: time_3
-      label: time-3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: notes_3
-      label: notes-3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: service_type_4
-      label: service-type-4
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: date_4
-      label: date-4
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: time_4
-      label: time-4
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: service_request_details_2
-      label: service-request-details-2
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information that may help our crew. This is optional.
       type: text
       options: []
       required: false

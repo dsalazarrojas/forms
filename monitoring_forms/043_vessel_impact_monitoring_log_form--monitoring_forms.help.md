@@ -1,44 +1,45 @@
-<thinking>
-This form is used for recording and monitoring incidents affecting vessels, including impacts from environmental hazards, human error, or equipment failures. The form helps track the status of these incidents in real-time and allows for follow-up actions to be assigned to various teams (marina, port, or boat) for proper resolution. To use this form efficiently, please read the following guide.
-
 # Vessel Impact Monitoring Log Form - Help Guide
-## Purpose
-The Vessel Impact Monitoring Log Form is used to track and document incidents affecting vessels, such as environmental hazards, human error, or equipment failures.
-## How To Complete This Form
-To complete the form, follow these steps:
 
-1. Enter the incident date in the `incident_date` field.
-2. Select the person or entity that reported the incident from the `reported_by` dropdown list.
-3. Enter the name of the marina related to the incident in the `marina_name` field.
-4. Enter the location of the incident in the `location` field.
-5. Select the type of boat affected by the incident from the `boat_type` dropdown list.
-6. Enter the name of the boat affected by the incident in the `boat_name` field.
-7. Select the type of incident from the `incident_type` dropdown list.
-8. Describe the incident in the `description` field.
-9. Select the level of impact from the `impact_type` dropdown list.
-10. Select the severity of the incident from the `severity` dropdown list.
-11. Enter any comments about the incident in the `comments` field.
-12. Select the team assigned to follow up on the incident from the `assigned_to` dropdown list.
-13. Select the status of the incident from the `status` dropdown list.
-14. Select the follow-up status from the `follow_up_status` dropdown list.
-15. Enter any comments about the follow-up in the `follow_up_comments` field.
-16. Select the team assigned to follow up on the incident from the `follow_up_assigned_to` dropdown list.
+## Purpose
+
+The Vessel Impact Monitoring Log Form is used by marina and port staff to record and track incidents that affect vessels, such as groundings, docking accidents, or collisions. It captures when and where the incident happened, which boat was involved, how severe the impact was, and who is responsible for follow-up. The completed record gives the facility a consistent log of impacts and their resolution.
+
+## How To Complete This Form
+
+1.  Enter the date of the incident and who reported it, plus the reporter's name if known.
+2.  Enter the marina name and the specific location, such as a berth, dock, or channel.
+3.  Select the boat type and enter the boat name or registration number.
+4.  Select the incident type and describe what happened in the Description field.
+5.  Select the impact level and the overall severity of the incident.
+6.  Add any comments, then assign the incident to the responsible team and set its status.
+7.  Complete the follow-up section: status, comments, assigned team, and due date.
+
+The incident date, reported-by, marina, location, boat type, boat name, incident type, description, impact type, severity, assigned-to, status, follow-up status, and follow-up assigned-to fields are required. Reporter name, comments, and the follow-up due date are optional.
 
 ## Field-by-Field Explanation
-* **Incident Date** (`incident_date`, `date`, required): Enter the date of the incident.
-* **Reported By** (`reported_by`, `select_one`, required): Select the person or entity that reported the incident.
-* **Marina** (`marina_name`, `text`, required): Enter the name of the marina related to the incident.
-* **Location** (`location`, `text`, required): Enter the location of the incident.
-* **Boat Type** (`boat_type`, `select_one`, required): Select the type of boat affected by the incident.
-* **Boat Name** (`boat_name`, `text`, required): Enter the name of the boat affected by the incident.
-* **Incident Type** (`incident_type`, `select_one`, required): Select the type of incident.
-* **Description** (`description`, `text`, required): Describe the incident.
-* **Impact Type** (`impact_type`, `select_one`, required): Select the level of impact.
-* **Severity** (`severity`, `select_one`, required): Select the severity of the incident.
-* **Comments** (`comments`, `text`, required): Enter any comments about the incident.
-* **Assigned To** (`assigned_to`, `select_one`, required): Select the team assigned to follow up on the incident.
-* **Status** (`status`, `select_one`, required): Select the status of the incident.
-* **Follow Up Status** (`follow_up_status`, `select_one`, required): Select the follow-up status.
-* **Follow Up Comments** (`follow_up_comments`, `text`, required): Enter any comments about the follow-up.
-* **Follow Up Assigned To** (`follow_up_assigned_to`, `select_one`, required): Select the team assigned to follow up on the incident.
-* **Follow Up Status** (`follow_up_status`, `select_one`, required): Select the follow-up status.
+
+*   **Incident Date**: Enter the date the impact occurred.
+*   **Reported By**: Select whether the incident was reported by the marina, port authority, or boat crew.
+*   **Reporter Name**: Enter the name of the person who reported the incident.
+*   **Marina Name**: Enter the name of the marina where the incident occurred.
+*   **Location**: Enter the specific location, such as a berth, dock, or channel.
+*   **Boat Type**: Select the type of boat affected, such as Sail, Power, or Row.
+*   **Boat Name**: Enter the name or registration number of the affected boat.
+*   **Incident Type**: Select the type of incident, such as Grounding, Docking, or Collision.
+*   **Description**: Describe what happened and the conditions at the time of the impact.
+*   **Impact Type**: Select the level of impact to the vessel or dock.
+*   **Severity**: Select the overall severity of the incident.
+*   **Comments**: Add any additional observations about the incident.
+*   **Assigned To**: Select the team responsible for handling this incident.
+*   **Status**: Select the current status of this incident record, such as New, Ongoing, or Closed.
+*   **Follow-up Status**: Select the status of the follow-up work, such as New, In Progress, or Completed.
+*   **Follow-up Comments**: Add notes about the follow-up actions taken.
+*   **Follow-up Assigned To**: Select the team assigned to complete the follow-up.
+*   **Follow-up Due Date**: Enter the date the follow-up work should be completed.
+
+## Before Publishing
+
+*   An impact log documents incidents but does not assess fault, liability, or seaworthiness. Do not use it as a substitute for an official accident report or a formal damage survey, and note in your procedures who is responsible for those reports.
+*   Decide whether severe or major incidents should trigger immediate notification of the harbor master, insurer, or authorities, and make that routing explicit. This form only records the incident; it does not send alerts.
+*   Confirm the meaning of the Minor/Moderate/Major scale with your team so severity ratings are consistent across reports.
+*   If these records are used in insurance or legal claims, review how long logs must be retained and who can access them before publishing.

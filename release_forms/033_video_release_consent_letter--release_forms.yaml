@@ -4,115 +4,103 @@ inputSchema:
     title: Video Release Consent Letter
     pages:
     - id: 1
-      name: video_release_consent_letter
-      label: Video Release Consent Letter
-      hint: null
+      name: participant_name
+      label: Your Full Name
+      hint: Enter the full name of the person appearing in the video, exactly as it should appear in the release.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Release Forms
-      - Other
-      - Unknown
+      name: email
+      label: Email Address
+      hint: Optional. We use this only if we need to follow up about this release.
+      type: email
+      options: []
       required: false
     - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional. A number where the production team can reach you if needed.
       type: text
       options: []
       required: false
     - id: 4
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
+      name: production_name
+      label: Production or Project Name
+      hint: Enter the name of the video, film, or project that you are being recorded for.
+      type: text
       options: []
-      required: false
-    - id: 5
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
       required: true
-    - id: 6
-      name: output_file
-      label: Output File
-      hint: null
+    - id: 5
+      name: production_company
+      label: Production Company or Organization
+      hint: Enter the company or organization producing the video, if known.
       type: text
       options: []
       required: false
+    - id: 6
+      name: shoot_date
+      label: Recording Date
+      hint: Enter the date your appearance was recorded, if you know it.
+      type: date
+      options: []
+      required: false
     - id: 7
-      name: category
-      label: Category
-      hint: null
+      name: shoot_location
+      label: Recording Location
+      hint: Enter where the recording took place, such as the studio or venue name and city.
       type: text
       options: []
       required: false
     - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: assigned_to
-      label: Assigned To
-      hint: null
+      name: intended_uses
+      label: Where the Video May Be Used
+      hint: Select all the places the production may share your recorded appearance.
       type: select_multiple
       options:
-      - John
-      - Jane
-      - Bob
+      - Company Website
+      - Social Media
+      - Advertising and Marketing
+      - Internal Training
+      - News Coverage
+      - Other
       required: false
+    - id: 9
+      name: consent_confirmation
+      label: Consent Confirmation
+      hint: Confirm that you understand and agree to your appearance being recorded and used as described in the release letter.
+      type: select_one
+      options:
+      - I Agree to the Terms of This Release
+      - I Do Not Agree to Be Filmed
+      required: true
     - id: 10
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: age_category
+      label: Are You 18 or Older?
+      hint: If you are under 18, a parent or legal guardian must also complete this form.
+      type: select_one
+      options:
+      - 18 or Older
+      - Under 18
+      required: true
     - id: 11
-      name: created_at
-      label: Date Created
-      hint: null
-      type: date
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: If the participant is under 18, the parent or legal guardian enters their name here.
+      type: text
       options: []
       required: false
     - id: 12
-      name: updated_at
-      label: Date Updated
-      hint: null
+      name: signature
+      label: Signature
+      hint: Type your full name to confirm you have read and agree to this release. If you are signing for a minor, type your name and indicate your relationship.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: date_signed
+      label: Date Signed
+      hint: Enter today's date. This is the date this release takes effect.
       type: date
       options: []
-      required: false
-    - id: 13
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: form_description
-      label: Form Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: form_version
-      label: Form Version
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

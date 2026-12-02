@@ -38,16 +38,20 @@ This form is used to verify vehicle insurance information for the purpose of ver
 	+ **Liability Limits**: Select the coverage limits (State minimum, 25/50/25, 50/100/50, 100/300/100, 250/500/250, or Other).
 	+ **Deductible Amount**: Select the deductible amount ($0, $250, $500, $1000, $2000, or Other).
 	+ **Named Drivers**: Select the number of drivers on the policy (1, 2, 3, or 4 or more).
-	+ **Additional Driver Names**: If there are more than 4 drivers, provide their names.
+	+ **Additional Driver Names**: Enter the names of any other drivers listed on the policy (if applicable).
 * **Verification Details**
 	+ **Verification Purpose**: Select the reason for the verification (Vehicle registration, Accident claim, Traffic citation, Employment requirement, Personal records, Loan/Lease requirement, or Other).
 	+ **Requesting Entity**: Enter the name of the entity requesting the verification.
 	+ **Verification Deadline**: Enter the deadline for the verification process.
 	+ **Proof of Insurance Card**: Select whether you have the insurance card (Yes - will submit, Yes - already submitted, No - need replacement).
 	+ **Prior Insurance**: Select whether you had prior coverage (Yes - continuous coverage, Yes - with gap, No - first time insuring).
-	+ **Prior Carrier**: Enter the name of the previous insurance carrier.
+	+ **Prior Insurance Carrier**: Enter the name of the previous insurance carrier.
 	+ **Additional Comments**: Provide any other relevant information.
 	+ **Signature Confirmation**: Confirm that the information is accurate and complete.
 	+ **Verification Date**: Enter the current date.
 
-Note: This form is designed to gather accurate and complete information. Please fill it out carefully, and if you have any questions or concerns, do not hesitate to contact us.
+## Before publishing
+- This form collects insurance details for verification; do not present it as an official insurance card, proof of coverage, or a binding verification from an insurer or DMV.
+- Policy status and coverage fields are self-reported. Confirm with the insurer or the vehicle owner before relying on them for registration, lending, or claims decisions.
+- Comply with applicable privacy rules when handling policy numbers and driver information, and limit who can view the completed submissions.
+- Test the complete submission path, confirmation message, notification destination, and export with non-production data before sharing the public URL.

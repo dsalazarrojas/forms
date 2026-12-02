@@ -1,68 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: farmers_insurance_cancellation_form
+    title: Insurance Policy Cancellation Request
     pages:
     - id: 1
       name: policy_number
       label: Policy Number
-      hint: null
+      hint: The policy number exactly as it appears on your declarations page or billing statement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reason_for_cancellation
-      label: reason_for_cancellation
-      hint: null
-      type: select_multiple
-      options:
-      - Non-renewal
-      - Policyholder deceased
-      - Policyholder moved out
-      - Policyholder cancelled
-      - Policyholder relocated
-      - Policyholder no longer needs policy
-      - Other
-      required: false
-    - id: 3
-      name: name
+      name: policyholder_name
       label: Policyholder Name
-      hint: null
+      hint: The full name of the named insured on the policy.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number the cancellation team can call if they need to verify details.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: address
-      label: Policyholder Address
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Where the cancellation confirmation will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: phone
-      label: Policyholder Phone
-      hint: null
+      name: mailing_address
+      label: Mailing Address
+      hint: Optional - provide only if your refund check or confirmation letter should go to a different address.
       type: text
       options: []
       required: false
     - id: 6
-      name: email
-      label: Policyholder Email
-      hint: null
-      type: email
+      name: requested_end_date
+      label: Requested Coverage End Date
+      hint: The date you want coverage to stop. Leave blank to cancel as soon as processing allows.
+      type: date
       options: []
       required: false
     - id: 7
-      name: reason
-      label: Reason
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: cancellation_reason
+      label: Reason For Cancellation
+      hint: Choose the option that best describes why you are cancelling.
+      type: select_one
+      options:
+      - Switching to a new insurer
+      - Sold or no longer own the insured property
+      - Coverage no longer needed
+      - Premium is too high
+      - Found a better rate elsewhere
+      - Other
+      required: true
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: additional_details
+      label: Additional Details
+      hint: If you chose Other, or want us to know anything else, describe it here.
+      type: text
       options: []
       required: false

@@ -1,93 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: final_step_confirmation
+    title: Order Completion Confirmation Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: order_number
+      label: Order Number
+      hint: The order number being confirmed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: payment_details
-      label: Payment Details
-      hint: Provide payment information
+      name: customer_name
+      label: Customer Name
+      hint: Name of the customer for this order.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: order_total
+      label: Order Total
+      hint: The total amount of the order in your local currency.
+      type: number
+      options: []
+      required: true
+    - id: 4
+      name: payment_method
+      label: Payment Method
+      hint: How the customer paid for this order.
       type: select_one
       options:
       - Credit Card
       - Bank Transfer
+      - Cash
       - Other
-      required: false
-    - id: 3
-      name: order_confirmation
-      label: Order Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: order_summary
-      label: Order Summary
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: payment_terms
       label: Payment Terms
-      hint: null
+      hint: Leave blank if payment terms do not apply to this order.
       type: select_one
       options:
       - Net 30
+      - Net 60
       - Proforma
       - Other
       required: false
-    - id: 7
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Credit Card
-      - Bank Transfer
-      - Other
-      required: false
-    - id: 8
+    - id: 6
       name: payment_status
       label: Payment Status
-      hint: null
-      type: select_multiple
+      hint: Only mark Paid once the payment has been confirmed with the payment provider.
+      type: select_one
       options:
       - Paid
       - Pending Payment
       - Cancelled
-      required: false
-    - id: 9
+      required: true
+    - id: 7
       name: order_status
       label: Order Status
-      hint: null
+      hint: The current status of the order itself.
       type: select_one
       options:
       - Completed
       - Cancelled
       - Pending
-      required: false
-    - id: 10
+      required: true
+    - id: 8
       name: customer_approval
       label: Customer Approval
-      hint: null
-      type: select_multiple
+      hint: Whether the customer has approved the order as delivered.
+      type: select_one
       options:
       - Approved
       - Declined
       - Pending Approval
+      required: true
+    - id: 9
+      name: confirmation_date
+      label: Confirmation Date
+      hint: Today's date, when this confirmation is being recorded.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: notes
+      label: Notes
+      hint: Anything the team should note about this confirmation.
+      type: text
+      options: []
       required: false

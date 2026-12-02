@@ -1,75 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: spill_management_checklist
+    title: Spill Management Checklist
     pages:
     - id: 1
-      name: incident_report
-      label: Incident report
-      hint: null
-      type: text
+      name: incident_date
+      label: Incident Date
+      hint: Enter the date the spill was discovered.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: spill_details
-      label: Spill details
-      hint: null
-      type: text
+      name: incident_time
+      label: Incident Time
+      hint: Enter the time the spill was discovered.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 3
-      name: response_procedure
-      label: Response procedure
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: incident_location
-      label: Incident location
-      hint: null
+      label: Incident Location
+      hint: Enter the exact building, room, or outdoor area where the spill occurred.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: spill_material
+      label: Spilled Material
+      hint: Enter the name of the substance spilled, for example oil, chemical, or cleaning agent.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: spill_containment
-      label: Spill containment
-      hint: null
+      name: spill_volume
+      label: Estimated Spill Volume
+      hint: Enter the estimated amount spilled and include the unit, for example 5 liters.
       type: text
       options: []
       required: false
     - id: 6
-      name: cleanup_actions
-      label: Cleanup actions
-      hint: null
+      name: spill_cause
+      label: Cause of Spill
+      hint: Briefly describe what caused the spill.
       type: text
       options: []
       required: false
     - id: 7
-      name: response_team
-      label: Response team
-      hint: null
+      name: hazard_level
+      label: Hazard Level
+      hint: Select the hazard level based on your safety data sheet or supervisor guidance.
+      type: select_one
+      options:
+      - Low - Non-hazardous
+      - Medium - Irritant or Slip Hazard
+      - High - Toxic, Flammable, or Corrosive
+      - Unknown - Treat as High Until Assessed
+      required: true
+    - id: 8
+      name: spill_contained
+      label: Spill Contained
+      hint: Indicate whether the spill has been contained to prevent further spread.
+      type: select_one
+      options:
+      - Yes - Fully Contained
+      - No - Still Spreading
+      - Partially Contained
+      required: true
+    - id: 9
+      name: containment_actions
+      label: Containment Actions Taken
+      hint: Describe what was done to contain the spill, for example absorbent applied or area barricaded.
       type: text
       options: []
       required: false
-    - id: 8
-      name: incident_date
-      label: Incident Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: incident_time
-      label: Incident Time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 10
-      name: spill_volume
-      label: Spill volume
-      hint: null
-      type: number
+      name: cleanup_actions
+      label: Cleanup Actions Taken
+      hint: Describe the cleanup steps completed, including materials used and disposal method.
+      type: text
       options: []
       required: false
+    - id: 11
+      name: response_team
+      label: Response Team Members
+      hint: List the names of staff who responded to the spill.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: injuries_reported
+      label: Injuries or Exposures Reported
+      hint: Describe any injuries or exposures; enter None if no one was affected.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: reported_by
+      label: Report Completed By
+      hint: Enter your full name as the person completing this checklist.
+      type: text
+      options: []
+      required: true

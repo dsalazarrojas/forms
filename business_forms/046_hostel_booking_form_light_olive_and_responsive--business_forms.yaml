@@ -1,242 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: hostel_booking_form_light_olive_and_responsive
+    title: Hostel Room Booking Request
     pages:
     - id: 1
       name: checkin
-      label: Checkin
-      hint: null
+      label: Check-In Date
+      hint: Select your planned arrival date
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: checkout
-      label: Checkout
-      hint: null
+      label: Check-Out Date
+      hint: Select your planned departure date
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: room_type
       label: Room Type
-      hint: null
+      hint: Choose the room configuration you prefer
       type: select_one
       options:
-      - single
-      - double
-      - triple
-      required: false
+      - Single Bed
+      - Double Room
+      - Triple Room
+      - Dormitory Bed
+      required: true
     - id: 4
       name: room_number
-      label: Room Number
-      hint: null
-      type: number
+      label: Preferred Room Number
+      hint: Enter a preferred room number if you have one, otherwise leave blank
+      type: text
       options: []
       required: false
     - id: 5
       name: name
-      label: Name
-      hint: null
+      label: Guest Full Name
+      hint: Enter the full name for the reservation holder
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Guest Email
+      hint: Enter the email where booking confirmation should be sent
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: phone
-      label: Phone
-      hint: null
+      label: Guest Phone
+      hint: Enter a phone number for booking contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: arrival_date
-      label: Arrival Date
-      hint: null
-      type: date
+      name: arrival_time
+      label: Estimated Arrival Time
+      hint: Enter your expected arrival time on check-in day
+      type: time
       options: []
       required: false
     - id: 9
-      name: departure_date
-      label: Departure Date
-      hint: null
-      type: date
+      name: guest_count
+      label: Number of Guests
+      hint: Enter the total number of guests for this booking
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
       name: payment_method
       label: Payment Method
-      hint: null
-      type: select_multiple
+      hint: Select your preferred payment method
+      type: select_one
       options:
-      - card
-      - transfer
-      - other
+      - Credit Card
+      - Bank Transfer
+      - Pay in Person
+      - Other
       required: false
     - id: 11
       name: message
-      label: Message
-      hint: null
+      label: Special Requests
+      hint: Add any special requests, accessibility needs, or questions
       type: note
       options: []
       required: false
     - id: 12
-      name: confirm_phone
-      label: Confirm Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
       name: confirm_email
-      label: Confirm Email
-      hint: null
+      label: Confirm Email Address
+      hint: Re-enter your email to confirm it is correct
       type: email
       options: []
-      required: false
-    - id: 14
-      name: confirm_message
-      label: Confirm Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: confirm_arrival_date
-      label: Confirm Arrival Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: confirm_departure_date
-      label: Confirm Departure Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: confirm_arrival_date2
-      label: Confirm Arrival Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: confirm_departure_date2
-      label: Confirm Departure Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: confirm_arrival_date3
-      label: Confirm Arrival Date 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: confirm_departure_date3
-      label: Confirm Departure Date 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: confirm_arrival_date4
-      label: Confirm Arrival Date 4
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: confirm_departure_date4
-      label: Confirm Departure Date 4
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: confirm_arrival_date5
-      label: Confirm Arrival Date 5
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: confirm_departure_date5
-      label: Confirm Departure Date 5
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: confirm_arrival_date6
-      label: Confirm Arrival Date 6
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 27
-      name: confirm_departure_date6
-      label: Confirm Departure Date 6
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 28
-      name: confirm_arrival_date7
-      label: Confirm Arrival Date 7
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 29
-      name: confirm_departure_date7
-      label: Confirm Departure Date 7
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 30
-      name: confirm_arrival_date8
-      label: Confirm Arrival Date 8
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 31
-      name: confirm_departure_date8
-      label: Confirm Departure Date 8
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 32
-      name: confirm_arrival_date9
-      label: Confirm Arrival Date 9
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 33
-      name: confirm_departure_date9
-      label: Confirm Departure Date 9
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true

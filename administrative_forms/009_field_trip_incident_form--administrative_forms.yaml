@@ -1,65 +1,110 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: field_trip_incident_form
+    title: Field Trip Incident Report Form
     pages:
     - id: 1
-      name: field_trip_details
-      label: Field Trip Details
-      hint: null
+      name: field_trip_name
+      label: Field Trip Name
+      hint: Name of the field trip as listed on the permission slip or calendar.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date
-      label: date
-      hint: null
+      name: school_or_organization
+      label: School or Organization
+      hint: School, club, or program that organized the trip.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: incident_date
+      label: Incident Date
+      hint: Date the incident occurred.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: time
-      label: time
-      hint: null
+      required: true
+    - id: 4
+      name: incident_time
+      label: Incident Time
+      hint: Approximate time the incident occurred.
       type: time
       options: []
       required: false
-    - id: 4
-      name: location
-      label: location
-      hint: null
+    - id: 5
+      name: incident_location
+      label: Incident Location
+      hint: Where the incident happened (venue name, address, or area such as 'museum lobby').
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 6
+      name: reported_by
+      label: Reported By
+      hint: Full name of the staff member or chaperone submitting this report.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: reporter_email
+      label: Reporter Email
+      hint: Email where follow-up questions can be sent.
+      type: email
+      options: []
+      required: true
+    - id: 8
       name: incident_type
-      label: incident_type
-      hint: null
+      label: Incident Type
+      hint: Choose all categories that apply to this incident.
       type: select_multiple
       options:
-      - Incident
-      - Other
-      - Injury
+      - Student Injury
+      - Illness
       - Property Damage
-      - Lost or Stolen Items
-      - Vehicle Damage
-      - Other (please describe)
-      required: false
-    - id: 6
-      name: incident_description
-      label: incident_description
-      hint: null
+      - Lost or Stolen Item
+      - Vehicle / Transportation Issue
+      - Behavioral Incident
+      - Other
+      required: true
+    - id: 9
+      name: persons_involved
+      label: Persons Involved
+      hint: Names and roles of students, staff, or others directly involved. Use initials if privacy policy requires.
       type: text
       options: []
+      required: false
+    - id: 10
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened, in sequence, with objective facts. Include what led up to the incident.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: immediate_action_taken
+      label: Immediate Action Taken
+      hint: First aid, notifications, or other steps taken at the scene.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: parent_guardian_notified
+      label: Parent or Guardian Notified
+      hint: Was the parent/guardian contacted about this incident?
+      type: select_one
+      options:
+      - Yes - Contacted and Informed
+      - No - Not Yet Contacted
+      - Not Applicable - No Student Involved
+      required: true
+    - id: 13
+      name: follow_up_needed
+      label: Follow-Up Needed
+      hint: Select what should happen next.
+      type: select_one
+      options:
+      - No Further Action
+      - Follow Up With School Nurse or Counselor
+      - Administrative Review Required
+      - External Report Required (e.g., venue, transportation provider)
       required: false

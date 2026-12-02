@@ -1,198 +1,143 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: performance_arts_club_renewal_form
+    title: Performance Arts Club Membership Renewal
     pages:
     - id: 1
-      name: membership_details
-      label: Membership Details
-      hint: null
+      name: member_name
+      label: Member Full Name
+      hint: Enter the full name of the member whose membership is being renewed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_one
-      options:
-      - Payment by Credit Card
-      - Payment by Check
-      - Payment by Bank Transfer
-      - Payment by Cash
-      - Payment by PayPal
+      name: membership_number
+      label: Membership Number
+      hint: Enter the member's current membership number, if they have one.
+      type: number
+      options: []
       required: false
     - id: 3
-      name: payment_details
-      label: payment_details
-      hint: null
-      type: text
+      name: contact_email
+      label: Email
+      hint: Enter the email address where the renewal confirmation should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_terms_and_conditions
-      label: Payment Terms and Conditions
-      hint: null
-      type: note
+      name: contact_phone
+      label: Phone
+      hint: Enter a phone number where the club can reach the member.
+      type: text
       options: []
       required: false
     - id: 5
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: contact_address
+      label: Address
+      hint: Enter the member's current mailing address.
       type: text
       options: []
       required: false
     - id: 6
-      name: contact_email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: membership_level
+      label: Membership Level
+      hint: Select the membership level the member is renewing.
+      type: select_one
+      options:
+      - Basic
+      - Standard
+      - Premium
+      - Premium Plus
+      required: true
     - id: 7
-      name: contact_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: contact_address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: payment_total
-      label: Payment Total
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: payment_date
-      label: Payment Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: membership_type
-      label: Membership Type
-      hint: null
-      type: select_multiple
+      name: membership_period
+      label: Membership Period
+      hint: Select how long the renewed membership should last.
+      type: select_one
       options:
       - Monthly
       - Quarterly
       - Yearly
-      required: false
-    - id: 12
+      required: true
+    - id: 8
       name: membership_start_date
-      label: Membership Start Date
-      hint: null
+      label: Renewal Start Date
+      hint: Enter the date the renewed membership period begins.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: membership_end_date
+      label: Renewal End Date
+      hint: Enter the date the renewed membership period ends, if it is fixed.
       type: date
       options: []
       required: false
-    - id: 13
-      name: membership_end_date
-      label: Membership End Date
-      hint: null
+    - id: 10
+      name: payment_method
+      label: Payment Method
+      hint: Select how the renewal fee will be paid.
+      type: select_one
+      options:
+      - Credit Card
+      - Check
+      - Bank Transfer
+      - Cash
+      - PayPal
+      required: true
+    - id: 11
+      name: payment_amount
+      label: Payment Amount
+      hint: Enter the total amount being paid for this renewal.
+      type: number
+      options: []
+      required: true
+    - id: 12
+      name: payment_date
+      label: Payment Date
+      hint: Enter the date the payment was made or is scheduled.
       type: date
+      options: []
+      required: true
+    - id: 13
+      name: payment_details
+      label: Payment Details
+      hint: Provide any details needed to match the payment, such as a check number or transaction reference.
+      type: text
       options: []
       required: false
     - id: 14
-      name: payment_method_details
-      label: Payment Method Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: membership_level
-      label: Membership Level
-      hint: null
-      type: select_one
-      options:
-      - Basic
-      - Premium
-      - Premium Plus
-      - Standard
-      required: false
-    - id: 17
-      name: membership_status
-      label: Membership Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
-    - id: 18
-      name: reason_for_renewal
-      label: Reason for Renewal
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
       name: payment_status
       label: Payment Status
-      hint: null
+      hint: Select the current status of the renewal payment. Leave blank if you are the member paying.
       type: select_one
       options:
       - Paid
       - Pending
       - Unpaid
       required: false
-    - id: 20
-      name: additional_info
-      label: Additional Info
-      hint: null
+    - id: 15
+      name: reason_for_renewal
+      label: Reason for Renewal
+      hint: If the renewal is not a standard yearly renewal, tell us why.
       type: text
       options: []
       required: false
-    - id: 21
-      name: membership_number
-      label: Membership Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: membership_start_date
-      label: Membership Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: membership_end_date
-      label: Membership End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: membership_years_renewed
-      label: Membership Years Renewed
-      hint: null
+    - id: 16
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other information about the renewal, such as address changes or special requests.
       type: text
       options: []
       required: false

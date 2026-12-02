@@ -1,97 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: credit_card_statement_communication_form
+    title: Credit Card Statement Inquiry Form
     pages:
     - id: 1
       name: customer_name
-      label: customer name
-      hint: null
+      label: Customer Full Name
+      hint: Name as it appears on the credit card account
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: account_last_four
+      label: Account Number (Last 4 Digits)
+      hint: Enter only the last 4 digits for verification — do not enter the full number
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: transaction_date
-      label: transaction date
-      hint: null
+      label: Transaction Date
+      hint: Date shown on the statement for the transaction in question
       type: date
       options: []
-      required: false
-    - id: 3
-      name: account_number
-      label: account number
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: statement_description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: transaction_amount
-      label: transaction amount
-      hint: null
+      label: Transaction Amount
+      hint: Amount as shown on the statement, e.g., 42.50
       type: number
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: statement_description
+      label: Statement Description
+      hint: Merchant name or description exactly as it appears on the statement
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: dispute
-      label: dispute
-      hint: null
-      type: select_multiple
+      name: inquiry_type
+      label: Inquiry Type
+      hint: What kind of help you need with this statement entry
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Dispute a Charge
+      - Request Transaction Details
+      - Statement Copy Request
+      - Other Inquiry
+      required: true
     - id: 7
       name: dispute_reason
-      label: reason
-      hint: null
+      label: Reason for Dispute
+      hint: Briefly explain why you are disputing this charge, if applicable
       type: text
       options: []
       required: false
     - id: 8
-      name: customer_inquiry
-      label: customer inquiry
-      hint: null
-      type: select_one
-      options:
-      - Dispute
-      - Inquiry
-      - Other
-      required: false
-    - id: 9
       name: statement_frequency
-      label: statement frequency
-      hint: null
+      label: Preferred Statement Frequency
+      hint: How you would like to receive future statements
       type: select_one
       options:
       - Monthly
       - Bimonthly
       - Quarterly
+      - Paperless Only
       required: false
+    - id: 9
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How you would like us to respond to this inquiry
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Mail
+      required: true
     - id: 10
-      name: email
-      label: email
-      hint: null
+      name: contact_email
+      label: Email Address
+      hint: Email where we can send a response or statement copy
       type: email
       options: []
       required: false
     - id: 11
-      name: phone
-      label: phone
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: Best phone number to reach you about this inquiry
       type: text
       options: []
       required: false
     - id: 12
-      name: message
-      label: message
-      hint: null
+      name: additional_message
+      label: Additional Message
+      hint: Any other details that will help us resolve your inquiry
       type: text
       options: []
       required: false

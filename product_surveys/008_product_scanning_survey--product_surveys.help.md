@@ -1,109 +1,39 @@
 # Product Scanning Survey - Help Guide
+
 ## Purpose
-This form is designed to gather your feedback and insights on our product scanning services. Your input will help us improve our services to better meet your needs.
+This survey collects feedback from people who use a product scanning service, such as scanning a product in store or online to get information. Customers rate their experience with scanning, how easy it was to use, and how accurate the resulting information was. The results help the team improve the scanning feature and fix problems.
 
 ## How To Complete This Form
-1. Select the options that best match your experience with our product scanning services.
-2. Provide detailed answers for any text fields, such as "Additional Comments".
-3. You can skip any fields that do not apply to you.
+1. Answer the four required rating questions about your experience, ease of use, information accuracy, and overall impression.
+2. The remaining questions are optional. Use them to give context about how often you scan, which devices you use, and where you scan.
+3. Use the additional comments field for anything you want to say that the rating questions do not cover.
+4. Provide contact details only if you would like someone to follow up with you.
 
 ## Field-by-Field Explanation
+- **Product Scanning**: An open field where you can describe your experience with the scanning service.
+- **Scanning Experience**: Rate your overall experience with scanning (required).
+- **Ease Of Use**: Rate how easy or hard it was to use the scanning feature (required).
+- **Information Accuracy**: Rate how accurate the product information was after scanning (required).
+- **Overall Experience**: Rate your overall impression (required).
+- **Additional Comments**: Optional comments or suggestions about the service.
+- **How Often Do You Scan**: How often you use product scanning, from daily to never.
+- **How Do You Scan**: Which devices you use to scan - smartphone, tablet, laptop, desktop, or other.
+- **Scan Location**: Where you usually scan - in store, online, mobile, or other.
+- **How Would You Like To Be Contacted**: Your preferred contact channels, if you want to be contacted.
+- **Would You Like Someone To Follow Up With You**: Whether a team member may follow up about your feedback.
+- **Have You Ever Given Us Feedback Before**: Whether you have given feedback previously.
+- **Would You Like To Provide Feedback Again**: Whether you are open to being asked for feedback in the future.
+- **Email**: Optional email address for follow-up.
+- **Phone Number**: Optional phone number if a call is more convenient.
 
-* **Product Scanning** (Page 1)
-  * **Product Scanning** (`product_scanning_survey`, text, Optional): This field is where you can describe your overall experience with our product scanning services.
-* **Scanning Experience** (Page 2)
-  * **Scanning Experience** (`scanning_experience`, select_multiple, Optional): How would you rate your scanning experience? Select options that best match your feelings:
-    + Very Good
-    + Somewhat Good
-    + Not Very Good
-    + Not Good
-    + Very Bad
-* **Ease Of Use** (Page 2)
-  * **Ease Of Use** (`scanning_ease_of_use`, select_one, Optional): How easy or hard was it to scan?
-    + Very Easy
-    + Somewhat Easy
-    + Neutral
-    + Somewhat Hard
-    + Very Hard
-* **Information Accuracy** (Page 2)
-  * **Information Accuracy** (`information_accuracy`, select_multiple, Optional): How accurate was the information?
-    + Very Accurate
-    + Somewhat Accurate
-    + Somewhat Inaccurate
-    + Not Accurate
-    + Very Inaccurate
-* **Overall Experience** (Page 2)
-  * **Overall Experience** (`overall_experience`, select_one, Optional): What did you think of your overall experience?
-    + Very Good
-    + Somewhat Good
-    + Neutral
-    + Somewhat Bad
-    + Very Bad
-* **Additional Comments** (Page 3)
-  * **Additional Comments** (`additional_comments`, text, Optional): Do you have any additional comments or suggestions?
-* **Scanning Frequency** (Page 3)
-  * **Scanning Frequency** (`scanning_frequency`, select_one, Optional): How often do you scan?
-    + Daily
-    + Weekly
-    + Less than Weekly
-    + Rarely
-    + Never
-* **Scanning Method** (Page 3)
-  * **Scanning Method** (`scanning_method`, select_multiple, Optional): What device do you use to scan?
-    + Smartphone
-    + Tablet
-    + Laptop
-    + Desktop
-    + Other
-* **Scan Location** (Page 3)
-  * **Scan Location** (`scan_location`, select_multiple, Optional): Where do you usually scan?
-    + In Store
-    + Online
-    + Mobile
-    + Other
-* **Contact Info** (Page 3)
-  * **Contact Info** (`contact_info`, select_multiple, Optional): How would you like to be contacted?
-    + Phone
-    + Email
-    + Mail
-    + Other
-* **Follow Up** (Page 4)
-  * **Follow Up** (`follow_up`, select_one, Optional): Would you like to be followed up?
-    + True
-    + False
-* **Have You Ever Given Feedback** (Page 4)
-  * **Have You Ever Given Feedback** (`feedback`, select_one, Optional): Have you ever given feedback to us before?
-    + True
-    + False
-* **Repeat Feedback** (Page 4)
-  * **Repeat Feedback** (`repeat_feedback`, select_one, Optional): Would you like to repeat feedback?
-    + True
-    + False
-* **Email** (Page 4)
-  * **Email** (`email`, email, Optional): You can enter your email address here.
-* **Phone** (Page 4)
-  * **Phone** (`phone`, text, Optional): You can enter your phone number here.
-* **Note** (Page 4)
-  * **Note** (`note`, note, Optional): This is a text area for additional notes.
-* **Note** (Page 4)
-  * **Note** (`note`, note, Optional): This is another text area for additional notes.
-* **Note** (Page 4)
-  * **Note** (`note`, note, Optional): This is another text area for additional notes.
-* **Note** (Page 4)
-  * **Note** (`note`, note, Optional): This is another text area for additional notes.
-* **Note** (Page 4)
-  * **Note** (`note`, note, Optional): This is another text area for additional notes.
-* **Note** (Page 4)
-  * **Note** (`note`, note, Optional): This is another text area for additional notes.
-* **Note** (Page 4)
-  * **Note** (`note`, note, Optional): This is another text area for additional notes.
-* **Note** (Page 4)
-  * **Note** (`note`, note, Optional): This is another text area for additional notes.
-* **Note** (Page 4)
-  * **Note** (`note`, note, Optional): This is another text area for additional notes.
-* **Note** (Page 4)
-  * **Note** (`note`, note, Optional): This is another text area for additional notes.
-* **Note** (Page 4)
-  * **Note** (`note`, note, Optional): This is another text area for additional notes.
+## Before Publishing
+Before sharing this survey with customers:
+- **Agree on what happens with feedback.** Decide who reads the responses, how often, and how you will act on recurring issues. Tell respondents whether their answers are anonymous.
+- **Only request contact details you will actually use.** If you cannot commit to following up, remove or hide the contact and follow-up questions rather than collecting data you will ignore.
+- **Keep the questions tied to your actual feature.** "Product scanning" should match how your product is really used, so the rating scale reflects the experience you can act on.
+- **State how long responses are kept.** If you collect emails or phone numbers, tell respondents how the data is stored and how long it is retained.
 
-Please note that I have removed the excessive `note` fields as they were present multiple times. The final guide will be as above.
+## Tips
+- Answer honestly - a specific comment is far more useful than a rating alone.
+- You can skip any optional question that does not apply to you.
+- If you had a problem, mention the device or location where it happened so the team can reproduce it.

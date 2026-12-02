@@ -1,120 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: homemade_cake_order_form
+    title: Homemade Cake Order Form
     pages:
     - id: 1
-      name: order_details
-      label: Order Details
-      hint: null
+      name: customer_name
+      label: Your Name
+      hint: Enter your full name for this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: orderer
-      label: orderer
-      hint: null
+      name: customer_phone
+      label: Phone Number
+      hint: Enter the best number to reach you about this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: address
-      label: address
-      hint: null
-      type: text
+      name: customer_email
+      label: Email Address
+      hint: Enter your email for order confirmation and updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the full address if you need delivery; leave blank for pickup.
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
       name: order_type
-      label: order_type
-      hint: null
-      type: select_multiple
+      label: Order Type
+      hint: Select what you would like to order.
+      type: select_one
       options:
-      - cake
-      - cupcakes
-      - other
-      required: false
+      - Whole Cake
+      - Cupcakes (Dozen)
+      - Cake and Cupcakes
+      - Other — Describe in Notes
+      required: true
+    - id: 6
+      name: cake_flavor
+      label: Cake Flavor
+      hint: Select the primary flavor for this order.
+      type: select_one
+      options:
+      - Chocolate
+      - Vanilla
+      - Red Velvet
+      - Lemon
+      - Carrot
+      - Strawberry
+      - Other — Describe in Notes
+      required: true
     - id: 7
-      name: special_orders
-      label: Special Orders
-      hint: null
-      type: select_multiple
+      name: cake_size
+      label: Cake Size
+      hint: Select the size you need. Applies to whole cakes; skip for cupcakes only.
+      type: select_one
       options:
-      - chocolate
-      - fruit
-      - vanilla
-      - strawberry
-      - carrot
-      - red velvet
-      - lemon
-      - other
-      required: false
+      - 6-Inch (Serves 6-8)
+      - 8-Inch (Serves 10-12)
+      - 10-Inch (Serves 15-20)
+      - Cupcakes Only
+      required: true
     - id: 8
+      name: quantity
+      label: Quantity
+      hint: Enter the number of cakes or dozens of cupcakes.
+      type: number
+      options: []
+      required: true
+    - id: 9
       name: delivery_date
-      label: Delivery Date
-      hint: null
+      label: Delivery or Pickup Date
+      hint: Select the date you need this order.
       type: date
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 10
       name: delivery_time
-      label: Delivery Time
-      hint: null
+      label: Preferred Pickup or Delivery Time
+      hint: Select the time that works best for you.
       type: time
       options: []
       required: false
-    - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: note
+    - id: 11
+      name: dietary_notes
+      label: Dietary Needs or Allergies
+      hint: List any allergies or dietary needs, such as nut-free or gluten-free.
+      type: text
       options: []
       required: false
-    - id: 11
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_multiple
-      options:
-      - cash
-      - check
-      - bank transfer
-      required: false
     - id: 12
-      name: bakery
-      label: bakery
-      hint: null
+      name: message_on_cake
+      label: Message on Cake
+      hint: Enter the text you would like written on the cake, if any.
       type: text
       options: []
       required: false
     - id: 13
-      name: baker
-      label: baker
-      hint: null
+      name: special_instructions
+      label: Special Instructions
+      hint: Add decoration details, packaging requests, or anything else we should know.
       type: text
       options: []
       required: false
     - id: 14
-      name: order_status
-      label: order_status
-      hint: null
-      type: select_multiple
+      name: fulfillment_method
+      label: Fulfillment Method
+      hint: Select how you would like to receive your order.
+      type: select_one
       options:
-      - new
-      - pending
-      - completed
+      - Pickup
+      - Local Delivery
+      required: true
+    - id: 15
+      name: payment_method
+      label: Preferred Payment Method
+      hint: Select how you plan to pay. Payment is handled separately from this form.
+      type: select_one
+      options:
+      - Cash on Pickup
+      - Card on Pickup
+      - Bank Transfer
+      - Pay on Delivery
       required: false

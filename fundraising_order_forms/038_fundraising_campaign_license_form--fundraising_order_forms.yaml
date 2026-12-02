@@ -1,69 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: fundraising_campaign_license_form
+    title: Fundraising Campaign License Form
     pages:
     - id: 1
       name: form_id
-      label: Form ID
-      hint: null
+      label: Campaign ID
+      hint: Enter the campaign identification number assigned by your organization, if one exists.
       type: number
       options: []
       required: false
     - id: 2
       name: form_category
-      label: form_category
-      hint: null
-      type: select_multiple
+      label: Campaign Type
+      hint: Select the type of campaign you are licensing.
+      type: select_one
       options:
       - Fundraising
       - Order Forms
-      required: false
+      required: true
     - id: 3
       name: form_description
-      label: form_description
-      hint: null
+      label: Campaign Description
+      hint: Describe the fundraising campaign and what the funds will support.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: form_title
-      label: title
-      hint: null
+      label: Campaign Title
+      hint: Enter the title of the fundraising campaign you are licensing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: form_category
-      label: category
-      hint: null
-      type: select_multiple
+      name: license_type
+      label: License Type
+      hint: Select the type of license you are requesting for this campaign.
+      type: select_one
       options:
-      - Fundraising
-      - Order Forms
+      - Fundraising License
+      - Order Form License
+      - Other
       required: false
     - id: 6
-      name: form_description
-      label: description
-      hint: null
+      name: campaign_purpose
+      label: Campaign Purpose
+      hint: Explain the purpose of the campaign and how the proceeds will be used.
       type: text
       options: []
       required: false
     - id: 7
-      name: form_assigned_to
-      label: Assigned To
-      hint: null
-      type: select_multiple
+      name: assigned_organizer
+      label: Assigned Organizer
+      hint: Select Yes if an organizer has been assigned to manage this campaign, or No if one is still needed.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 8
-      name: form_output_file
-      label: Output File
-      hint: The filename for the generated output file.
-      type: select_multiple
+      name: license_status
+      label: License Status
+      hint: Select the current status of the campaign license.
+      type: select_one
       options:
-      - 038 fundraising campaign license form--fundraising order forms.yaml
-      - other
-      required: false
+      - Approved
+      - Pending
+      - Denied
+      required: true

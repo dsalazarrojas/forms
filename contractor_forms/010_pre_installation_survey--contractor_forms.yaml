@@ -1,137 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: pre_installation_survey
+    title: Pre-Installation Site Survey Form
     pages:
     - id: 1
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: customer_or_company_name
+      label: Customer or Company Name
+      hint: The account name the installation will be booked under.
       type: text
       options: []
       required: true
     - id: 2
-      name: project_info
-      label: Project Details
-      hint: null
+      name: site_contact_person
+      label: Site Contact Person
+      hint: The person on site who can answer questions during the survey visit.
       type: text
       options: []
       required: true
     - id: 3
-      name: contact_person
-      label: Contact Person
-      hint: null
+      name: site_contact_phone
+      label: Site Contact Phone
+      hint: Called if the surveyor has trouble finding the site or needs to reschedule.
       type: text
       options: []
       required: true
     - id: 4
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: number
+      name: site_contact_email
+      label: Site Contact Email
+      hint: Receives the confirmed survey appointment and any follow-up questions.
+      type: email
       options: []
       required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: installation_site_address
+      label: Installation Site Address
+      hint: The complete address where the work happens, including unit or suite number.
+      type: text
       options: []
       required: true
     - id: 6
-      name: company
-      label: Company Name
-      hint: null
-      type: text
-      options: []
+      name: installation_type
+      label: What Is Being Installed
+      hint: The main system or equipment involved. Choose Other and describe it in the notes if not listed.
+      type: select_one
+      options:
+      - HVAC System
+      - Solar Panels
+      - Security System
+      - Home Theater or AV
+      - Network and Cabling
+      - Kitchen or Appliance
+      - Other
       required: true
     - id: 7
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
+      name: property_type
+      label: Property Type
+      hint: Affects access rules, insurance requirements, and who we coordinate with on site.
+      type: select_one
+      options:
+      - Single-Family Home
+      - Multi-Unit Residential
+      - Commercial Office
+      - Retail Space
+      - Industrial Facility
       required: true
     - id: 8
-      name: installation_date
-      label: Installation Date
-      hint: null
+      name: existing_equipment_removal
+      label: Existing Equipment to Remove
+      hint: Optional. Removal adds time and disposal fees to the quote.
+      type: select_one
+      options:
+      - Yes, old equipment must be removed
+      - No removal needed
+      - Not Sure Yet
+      required: false
+    - id: 9
+      name: preferred_survey_date
+      label: Preferred Survey Date
+      hint: Your first-choice day for the 30-to-60-minute walkthrough.
       type: date
       options: []
       required: true
-    - id: 9
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: true
     - id: 10
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
+      name: preferred_time_window
+      label: Preferred Time Window
+      hint: When someone can be on site; we confirm the exact arrival window by email.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
       required: true
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: site_access_notes
+      label: Site Access Notes
+      hint: Optional. Parking, elevators, gate or door codes, guard check-in, or pets that could affect the visit.
+      type: text
       options: []
       required: false
     - id: 12
-      name: phone
-      label: Phone
-      hint: null
+      name: structural_or_electrical_concerns
+      label: Structural or Electrical Concerns
+      hint: Optional. Known issues such as older wiring, roof age, water leaks, or walls you believe are load-bearing.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: email2
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 14
-      name: company2
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: address2
-      label: Address 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: installation_type
-      label: Installation Type
-      hint: null
+      name: permits_or_approvals
+      label: Permits or Approvals Required
+      hint: Optional. Whether an HOA, landlord, or building management approval is needed before work starts.
       type: select_one
       options:
-      - Type 1
-      - Type 2
-      - Type 3
+      - 'Yes'
+      - 'No'
+      - Not Sure
       required: false
-    - id: 17
-      name: comments2
-      label: Comments 2
-      hint: null
-      type: note
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the surveyor should prepare for.
+      type: text
       options: []
-      required: false
-    - id: 18
-      name: installation_location
-      label: Installation Location
-      hint: null
-      type: select_multiple
-      options:
-      - Location 1
-      - Location 2
-      - Location 3
       required: false

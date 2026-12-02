@@ -1,143 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: supplier_compliance_verification_form
+    title: Supplier Compliance Verification Form
     pages:
     - id: 1
       name: supplier_name
-      label: reporter
-      hint: null
+      label: Supplier business name
+      hint: Legal business name as registered
       type: text
       options: []
       required: true
     - id: 2
-      name: address
-      label: contact_details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: supplier_type
-      label: supplier_type
-      hint: null
+      label: Supplier type
+      hint: How does your organization classify this supplier?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Goods provider
+      - Service provider
+      - Contractor
+      - Consultant
+      required: true
+    - id: 3
+      name: legal_status
+      label: Legal status
+      hint: The registered business structure of the supplier
+      type: select_one
+      options:
+      - Sole proprietorship
+      - LLC / Ltd
+      - Corporation
+      - Partnership
+      - Other
       required: true
     - id: 4
-      name: supplier_status
-      label: legal_status
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 5
       name: business_license_number
-      label: business_license
-      hint: null
+      label: Business license number
+      hint: Number shown on the supplier's license or registration document
       type: text
       options: []
       required: true
-    - id: 6
-      name: certificate_number
-      label: certification_number
-      hint: null
-      type: number
+    - id: 5
+      name: business_license_expiry
+      label: Business license expiry date
+      hint: When the license expires, if the document shows a date
+      type: date
       options: []
-      required: true
+      required: false
+    - id: 6
+      name: certification_number
+      label: Certification number
+      hint: Number of any industry certification the supplier holds, if applicable
+      type: text
+      options: []
+      required: false
     - id: 7
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
+      name: contact_name
+      label: Primary contact person
+      hint: Name of the person we should contact about compliance matters
+      type: text
       options: []
       required: true
     - id: 8
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact email
+      hint: Work email for compliance correspondence
+      type: email
       options: []
       required: true
     - id: 9
-      name: reporter2
-      label: reporter2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: contact_phone
+      label: Contact phone number
+      hint: Phone number for compliance follow-up
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: reporter2
-      label: reporter2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: registered_address
+      label: Registered address
+      hint: Official registered address of the supplier
+      type: text
+      options: []
+      required: true
     - id: 11
-      name: contact_address
-      label: contact_address
-      hint: null
+      name: contact_city
+      label: City
+      hint: City of the registered address
       type: text
       options: []
       required: false
     - id: 12
-      name: contact_city
-      label: contact_city
-      hint: null
+      name: contact_state
+      label: State or province
+      hint: State or province of the registered address
       type: text
       options: []
       required: false
     - id: 13
       name: contact_zip
-      label: contact_zip
-      hint: null
+      label: ZIP or postal code
+      hint: Postal code of the registered address
       type: text
       options: []
       required: false
     - id: 14
-      name: contact_state
-      label: contact_state
-      hint: null
+      name: contact_country
+      label: Country
+      hint: Country where the supplier is registered
       type: text
       options: []
       required: false
     - id: 15
-      name: contact_country
-      label: contact_country
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: compliance_documents
+      label: Compliance documents provided
+      hint: Select the documents the supplier has shared so far
+      type: select_multiple
+      options:
+      - Business license
+      - Tax registration
+      - Insurance certificates
+      - Industry certifications
+      - None provided yet
+      required: true
     - id: 16
       name: report_date
-      label: report_date
-      hint: null
+      label: Verification date
+      hint: The date this verification record is being submitted
       type: date
       options: []
       required: true
     - id: 17
-      name: report_time
-      label: report_time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 18
-      name: supplier_notes
-      label: notes
-      hint: null
+      name: notes
+      label: Notes
+      hint: Additional details the compliance team should know
       type: text
       options: []
-      required: true
+      required: false

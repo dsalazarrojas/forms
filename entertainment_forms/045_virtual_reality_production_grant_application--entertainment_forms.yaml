@@ -1,85 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: virtual_reality_production_grant_application
+    title: Virtual Reality Production Grant Application
     pages:
     - id: 1
       name: title
-      label: Virtual Reality Production Grant Application
-      hint: null
+      label: Project Title
+      hint: Short, descriptive working title of your VR project as it will appear on the jury list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: category
-      label: Category
-      hint: null
+      label: Project Category
+      hint: Which best describes what you are producing?
       type: select_one
       options:
-      - Arts
-      - Entertainment
+      - Immersive Art Installation
+      - VR Game or Interactive Experience
+      - Documentary or Journalism
+      - Education and Training
+      - Live Performance Capture
       - Other
-      required: false
+      required: true
     - id: 3
       name: description
-      label: Description
-      hint: null
+      label: Project Description
+      hint: In a few sentences, what the experience is, who it is for, and what makes it worth funding.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: organization
-      label: Organization
-      hint: null
+      label: Organization or Team Name
+      hint: Your studio, collective, or institution. Individual artists may enter "Independent Artist."
       type: text
       options: []
       required: false
     - id: 5
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: The person authorized to answer questions about this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: All correspondence about your application goes here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional, used only if email follow-ups go unanswered during review week.
       type: text
       options: []
       required: false
     - id: 8
       name: budget
-      label: Budget
-      hint: null
+      label: Total Estimated Budget (USD)
+      hint: The whole cost of completing the project, not just the amount you are requesting.
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
       name: budget_justification
-      label: Budget Justification
-      hint: null
-      type: note
+      label: Budget Breakdown and Justification
+      hint: List your major expense lines (development, art assets, hardware, talent, post) and justify the largest ones.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: files
-      label: Supporting Documents
-      hint: null
+      label: Supporting Materials Links
+      hint: Paste URLs to concept art, sizzle reel, prototype build, or team bios. Make sure shared-drive links are viewable by anyone with the link.
       type: text
       options: []
       required: false
     - id: 11
       name: submission_date
       label: Submission Date
-      hint: null
+      hint: Today's date. Applications received after the posted cycle deadline roll over to the next round.
       type: date
       options: []
       required: false

@@ -1,64 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: regional_operations_office_contact_form
+    title: Regional Operations Office Contact Form
     pages:
     - id: 1
       name: office_location
-      label: office_location
-      hint: null
+      label: Office Location
+      hint: City or branch name, e.g. Midwest — Chicago Office
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: region
-      label: region
-      hint: null
+      label: Region
+      hint: Select the region this office belongs to
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Northeast
+      - Southeast
+      - Midwest
+      - Southwest
+      - West
+      - International
+      required: true
     - id: 3
-      name: contact_person
-      label: contact_person
-      hint: null
+      name: inquiry_topic
+      label: Inquiry Topic
+      hint: What is your message about?
+      type: select_one
+      options:
+      - General Inquiry
+      - Operations Support
+      - Partnership or Vendor
+      - Facilities and Logistics
+      - Feedback
+      required: true
+    - id: 4
+      name: contact_name
+      label: Your Name
+      hint: Full name for our reply
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 5
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Email Address
+      hint: We will reply here, e.g. name@example.com
       type: email
       options: []
-      required: false
-    - id: 5
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_note
-      label: contact_note
-      hint: null
-      type: note
+      name: contact_phone
+      label: Phone Number
+      hint: Optional — if you prefer a callback
+      type: text
       options: []
       required: false
     - id: 7
-      name: office_note
-      label: office_note
-      hint: null
-      type: note
+      name: message
+      label: Message
+      hint: Briefly describe your request or question for the regional office
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: region_note
-      label: region_note
-      hint: null
-      type: note
-      options: []
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How should the office follow up?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either
       required: false

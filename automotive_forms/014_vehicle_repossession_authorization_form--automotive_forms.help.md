@@ -1,54 +1,23 @@
-# vehicle_repossession_authorization_form - Help Guide
+# Vehicle Repossession Authorization
+
 ## Purpose
-This form is used to collect and manage information about vehicles that are currently repossessed or are at risk of repossession.
+This form documents a lienholder's written authorization for a licensed recovery agent to repossess a specific vehicle under defined conditions. It is used by lenders when an account meets the contractual basis for recovery and by recovery agencies as proof of assignment, scope, and timing. The form captures vehicle identity, account basis, service type, and responsible parties.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the vehicle year.
-2. Indicate whether the vehicle make is 'Yes' or 'No'.
-3. Enter the Vehicle Identification Number (VIN).
-4. Enter the vehicle model.
-5. Enter the vehicle color.
-6. Enter the year the vehicle was purchased.
-7. Enter the current value of the vehicle.
-8. Enter the reason for repossession.
-9. Enter the date of repossession.
-10. Select the current repossession status: 'Active' or 'Inactive'.
-11. Enter the lender's name.
-12. Enter the lender's phone number.
-13. Enter any additional notes about the vehicle or repossession.
-14. Indicate whether repo service is required: 'Yes' or 'No'.
-15. Enter the name of the person assigned to handle the repossession.
-16. Enter the date the repossession was assigned to this person.
-17. (Optional) Enter the time the repossession was assigned to this person.
-18. Enter the lender's email address.
-19. (Optional) Select whether to report the repossession: 'Yes' or 'No'.
-20. Select the current status of the repossession: 'Active' or 'Inactive'.
-21. (Optional) Enter any additional notes from the lender.
-22. (Optional) Select whether comments are required: 'Yes' or 'No'.
+Enter the vehicle year, make, model, color, and 17-character VIN, along with the lender name, contact, and reason for repossession. Specify the requested recovery date, the type of service authorized, the assigned agency, and the assignment date and authorization status. Have the lender contact verify the details before the agent acts, and retain the signed authorization with the account file.
 
 ## Field-by-Field Explanation
+* **Vehicle Year, Make, Model, Color, VIN** (`vehicle_year`, `vehicle_make`, `vin`, `vehicle_model`, `vehicle_color`, required): Precise vehicle identity; VIN is the controlling identifier if other fields conflict.
+* **Date of Purchase or Loan Origination** (`vehicle_year_purchased`, date, optional): When the financing began, for account matching.
+* **Estimated Current Value** (`vehicle_current_value`, number, optional): Market estimate to help assess recovery cost versus value.
+* **Reason for Repossession** (`repossession_reason`, text, required): Factual contractual basis. Keep language objective.
+* **Requested Repossession Date, Assignment Date, Assignment Time** (`repossession_date`, `assigned_date`, `assigned_time`): Timeline of authorization and requested action.
+* **Current Account Status and Authorization Status** (`repo_status`, `repo_status2`, select_one, required): Two distinct fields — loan status versus whether this written authorization is active, on hold, or withdrawn.
+* **Lender or Lienholder Name, Phone, Email** (`lender_name`, `lender_phone`, `lender_email`, required): Contact of the party with legal authority to authorize recovery.
+* **Recovery Instructions and Lender Additional Notes** (`notes`, `lender_notes`, note, optional): Location limits, hours, safety notes, or conditions such as do not breach the peace.
+* **Type of Recovery Service Authorized** (`repo_service`, select_one, required): Scope — full repossession, field visit only, or voluntary surrender coordination.
+* **Assigned Agency or Agent** (`assigned_to`, text, required): Licensed entity that may act under this document.
+* **Reporting Required? and Agent Acknowledgment Required?** (`report`, `comments`, select_one, optional): Whether updates and written acceptance are expected.
 
-* **Vehicle Year**: Enter the year of the vehicle.
-* **Vehicle Make**: Indicate whether the vehicle make is 'Yes' or 'No'.
-* **VIN**: Enter the Vehicle Identification Number (VIN) of the vehicle.
-* **Vehicle Model**: Enter the model of the vehicle.
-* **Vehicle Color**: Enter the color of the vehicle.
-* **Year Purchased**: Enter the year the vehicle was purchased.
-* **Vehicle Current Value**: Enter the current value of the vehicle.
-* **Repossession Reason**: Enter the reason for repossession.
-* **Repossession Date**: Enter the date of repossession.
-* **Repo Status**: Select the current status of the repossession: 'Active' or 'Inactive'.
-* **Lender Name**: Enter the name of the lender.
-* **Lender Phone**: Enter the lender's phone number.
-* **Notes**: Enter any additional notes about the vehicle or repossession.
-* **Repo Service**: Indicate whether repo service is required: 'Yes' or 'No'.
-* **Assigned To**: Enter the name of the person assigned to handle the repossession.
-* **Assigned Date**: Enter the date the repossession was assigned to this person.
-* **Assigned Time**: (Optional) Enter the time the repossession was assigned to this person.
-* **Lender Email**: Enter the lender's email address.
-* **Report**: (Optional) Select whether to report the repossession: 'Yes' or 'No'.
-* **Repo Status 2**: Select the current status of the repossession: 'Active' or 'Inactive'.
-* **Lender Notes**: (Optional) Enter any additional notes from the lender.
-* **Comments**: (Optional) Select whether comments are required: 'Yes' or 'No'.
+## Before Publishing
+Repossession is heavily regulated and the rules differ by state and country — including requirements for licensed agents, notices to borrowers, prohibitions on breach of the peace, and handling of personal property. Have counsel review this template to match your jurisdiction's UCC and consumer protection requirements, and ensure you collect and retain proof of the borrower's default and the security interest separately. This form does not confer legal authority on its own and does not replace required pre- and post-repossession notices to the borrower. Limit access to this data, restrict distribution to licensed parties, and establish a clear process for withdrawing or cancelling the authorization in writing.

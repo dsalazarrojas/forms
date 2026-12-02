@@ -1,196 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: creative_characteristics_survey
+    title: Student Creativity Self-Assessment Survey
     pages:
     - id: 1
-      name: form_title
-      label: form_title
-      hint: null
+      name: student_name
+      label: Your Name (optional)
+      hint: Leave blank if you prefer to answer anonymously.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
-      name: introduction
-      label: introduction
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: grade_level
+      label: Grade Level
+      hint: Pick the range that includes your grade.
+      type: select_one
+      options:
+      - 4th to 5th grade
+      - 6th to 8th grade
+      - 9th to 12th grade
+      - College or adult education
+      required: true
     - id: 3
-      name: creative_traits
-      label: creative_traits
-      hint: null
-      type: select_multiple
+      name: enjoy_creative_activities
+      label: How Much Do You Enjoy Creative Activities?
+      hint: Things like drawing, writing stories, building, coding, or inventing.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
+      - A lot
+      - Somewhat
+      - Not much
+      - Not at all
+      required: true
     - id: 4
-      name: creativity_preference
-      label: creativity_preference
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 5
-      name: self_description
-      label: self_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: self_description_hint
-      label: self_description_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: creative_skills
-      label: creative_skills
-      hint: null
+      name: creative_traits
+      label: Which Statements Describe You?
+      hint: Select every statement that fits you most of the time.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 8
-      name: creative_characteristics
-      label: creative_characteristics
-      hint: null
+      - I am curious and ask lots of questions
+      - I like trying new approaches to problems
+      - I am comfortable making mistakes
+      - I daydream or imagine things often
+      - I prefer clear step-by-step instructions
+      required: true
+    - id: 5
+      name: favorite_subjects
+      label: Favorite Subjects
+      hint: Choose up to three subjects you enjoy most.
+      type: select_multiple
+      options:
+      - Art
+      - Music
+      - Writing and storytelling
+      - Science
+      - Math
+      - Building and making things
+      required: true
+    - id: 6
+      name: problem_solving_style
+      label: When You Face a Hard Problem, What Do You Usually Do First?
+      hint: Pick the response closest to what you really do.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Try an unusual idea first
+      - Follow steps that worked before
+      - Ask someone for suggestions
+      - Take a break and come back later
+      required: true
+    - id: 7
+      name: work_preference
+      label: Where Do You Do Your Best Creative Work?
+      hint: There is no right answer.
+      type: select_one
+      options:
+      - Working alone
+      - Working in a group
+      - It depends on the task
+      required: true
+    - id: 8
+      name: creative_confidence
+      label: "I Consider Myself a Creative Person."
+      hint: Rate how much you agree.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 9
-      name: self_description_2
-      label: self_description_2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: risk_taking
+      label: "I Am Willing to Try Something Even If It Might Fail."
+      hint: Rate how much you agree.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 10
-      name: self_description_3
-      label: self_description_3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: feedback_response
+      label: When Someone Critiques Your Work, What Usually Happens?
+      hint: Be honest — this helps teachers give better feedback.
+      type: select_one
+      options:
+      - I use it to improve my work
+      - I feel discouraged but keep going
+      - I prefer not to receive critique
+      required: true
     - id: 11
-      name: self_description_4
-      label: self_description_4
-      hint: null
+      name: recent_project
+      label: Describe Something Creative You Made Recently
+      hint: A drawing, story, invention, code project, recipe — anything you made yourself.
       type: text
       options: []
       required: false
     - id: 12
-      name: self_description_5
-      label: self_description_5
-      hint: null
+      name: what_helps
+      label: What Could Your Teacher Do to Help You Be More Creative?
+      hint: Ideas, changes to projects, more time, different materials — anything.
       type: text
-      options: []
-      required: false
-    - id: 13
-      name: self_description_6
-      label: self_description_6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: self_description_7
-      label: self_description_7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: self_description_8
-      label: self_description_8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: self_description_9
-      label: self_description_9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: self_description_10
-      label: self_description_10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: self_description_11
-      label: self_description_11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: self_description_12
-      label: self_description_12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: self_description_13
-      label: self_description_13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: self_description_14
-      label: self_description_14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: self_description_15
-      label: self_description_15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: self_description_16
-      label: self_description_16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: self_description_17
-      label: self_description_17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_submission
-      label: form_submission
-      hint: null
-      type: date
       options: []
       required: false

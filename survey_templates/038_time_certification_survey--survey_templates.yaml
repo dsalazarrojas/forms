@@ -1,21 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: time_certification_survey
+    title: Time Certification Survey
     pages:
     - id: 1
-      name: employee
-      label: Employee
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: employee_name
+      label: Employee Name
+      hint: Enter the full legal name of the employee whose time you are certifying.
+      type: text
+      options: []
+      required: true
     - id: 2
       name: time_period
-      label: Time period
-      hint: null
+      label: Time Period
+      hint: Select the month that contains the hours you are certifying.
       type: select_one
       options:
       - January
@@ -30,91 +28,55 @@ inputSchema:
       - October
       - November
       - December
-      required: false
+      required: true
     - id: 3
       name: certification_date
       label: Certification Date
-      hint: null
+      hint: Enter the date you are signing and submitting this certification.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: certification_type
-      label: Certification Type
-      hint: null
-      type: select_multiple
-      options:
-      - Type 1
-      - Type 2
-      - Type 3
       required: true
-    - id: 5
-      name: certification_hours
-      label: Certification Hours
-      hint: null
+    - id: 4
+      name: hours_worked
+      label: Hours Worked
+      hint: Enter the total number of hours the employee worked in the period above.
       type: number
       options: []
       required: true
+    - id: 5
+      name: accuracy_confirmation
+      label: I Confirm These Hours Are Accurate
+      hint: Answer No if any correction is still needed before this period is certified.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 6
-      name: notes
-      label: Notes
-      hint: null
+      name: employee_comments
+      label: Employee Comments
+      hint: Use this space to explain overtime, time off, or any exceptions to the hours above.
       type: text
       options: []
       required: false
     - id: 7
-      name: manager_notes
-      label: Manager Notes
-      hint: null
+      name: employee_signature
+      label: Employee Signature
+      hint: Type your full name to certify that the hours reported are true and accurate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: time_certification_survey_manager_comments
-      label: Time Certification Survey Manager Comments
-      hint: null
+      name: manager_comments
+      label: Manager Comments
+      hint: Optional — note any discrepancies or approval conditions here.
       type: text
       options: []
       required: false
     - id: 9
-      name: time_certification_survey_manager_comments_hint
-      label: Time Certification Survey Manager Comments Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: manager_signature
-      label: Manager Signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: manager_comments
-      label: Manager Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: time_certification_survey_manager_comments_hint
-      label: Time Certification Survey Manager Comments Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: employee_signature
-      label: Employee Signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: employee_comments
-      label: Employee Comments
-      hint: null
+      label: Manager Approval Signature
+      hint: Type your full name to approve this certification as the reviewing manager.
       type: text
       options: []
       required: false

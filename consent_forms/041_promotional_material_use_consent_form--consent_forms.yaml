@@ -1,59 +1,121 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: promotional_material_use_consent_form
+    title: Promotional Material Use Consent Form
     pages:
     - id: 1
-      name: business_name
-      label: business_name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Identifies whose words or image this consent covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Where we confirm receipt and reach you if you change your mind later.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional second way to contact you about your submission.
+      type: tel
       options: []
       required: false
     - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: testimonial_text
+      label: Your Testimonial
+      hint: Your words exactly as you want them used. Leave blank if consenting to photos only.
       type: text
       options: []
       required: false
     - id: 5
-      name: testimonial
-      label: testimonial
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: agreement
-      label: agreement
-      hint: null
+      name: name_display
+      label: How Your Name Appears
+      hint: How we identify you next to the material.
       type: select_one
       options:
-      - I agree
-      - I do not agree
-      required: false
-    - id: 7
-      name: images
-      label: images
-      hint: null
+      - Full name
+      - First name and last initial
+      - First name only
+      - Anonymous ("a customer")
+      required: true
+    - id: 6
+      name: materials_consent
+      label: Where We May Use It
+      hint: Check every channel you approve — anything unchecked stays off-limits.
       type: select_multiple
       options:
-      - I have not used any images
-      - I have used images on my own social media
-      - I have allowed business to use my images on social media
+      - Company website
+      - Social media posts
+      - Printed brochures and flyers
+      - Email newsletters
+      - In-store displays
+      - Paid advertising
+      required: true
+    - id: 7
+      name: photo_video_consent
+      label: Photos and Video
+      hint: Whether event or session photos may appear alongside your words.
+      type: select_one
+      options:
+      - Yes, my photos or video may be used
+      - No, testimonial text only
+      required: true
+    - id: 8
+      name: edits_allowed
+      label: Editing Permission
+      hint: What kind of changes we may make to your testimonial.
+      type: select_one
+      options:
+      - Minor edits for length and clarity are fine
+      - Use my words word-for-word only
+      required: true
+    - id: 9
+      name: consent_duration
+      label: Duration of Consent
+      hint: How long this permission lasts before a fresh consent is needed.
+      type: select_one
+      options:
+      - Two years
+      - Five years
+      - Until I withdraw it in writing
+      required: true
+    - id: 10
+      name: compensation_acknowledgment
+      label: Compensation Acknowledgment
+      hint: Confirms you know testimonials are voluntary and unpaid unless separately agreed.
+      type: select_one
+      options:
+      - I understand no payment is provided for this use
+      - Compensation was offered to me (describe below)
+      required: true
+    - id: 11
+      name: consent_confirmation
+      label: Consent Confirmation
+      hint: The final answer that makes everything above active or void.
+      type: select_one
+      options:
+      - I agree to the uses described above
+      - I do not agree
+      required: true
+    - id: 12
+      name: questions_comments
+      label: Questions or Comments
+      hint: Anything you want noted alongside your consent.
+      type: text
+      options: []
       required: false

@@ -1,113 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: trvfit_membership_change_request
+    title: TRVFIT Membership Change Request
     pages:
     - id: 1
-      name: membership_change_request
-      label: membership_change_request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: member_name
-      label: member_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: member_number
-      label: member_number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: membership_type
-      label: membership_type
-      hint: null
+      name: change_type
+      label: Requested Change Type
+      hint: Select the type of change you are requesting for this membership.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: membership_type_other
-      label: other_membership_type
-      hint: null
+      - Upgrade Membership
+      - Downgrade Membership
+      - Freeze Membership
+      - Cancel Membership
+      - Update Personal Information
+      - Transfer Membership
+      required: true
+    - id: 2
+      name: member_name
+      label: Member Full Name
+      hint: Enter the full name exactly as it appears on the membership.
       type: text
       options: []
+      required: true
+    - id: 3
+      name: member_number
+      label: Membership Number
+      hint: Enter your membership ID from your card or confirmation email.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: current_membership_type
+      label: Current Membership Type
+      hint: Select your current membership tier.
+      type: select_one
+      options:
+      - Basic
+      - Standard
+      - Premium
+      - Family
+      - Student
+      - Corporate
+      required: true
+    - id: 5
+      name: requested_membership_type
+      label: New Membership Type Requested
+      hint: If you are changing tiers, select the tier you want to move to. Choose Other if not listed and explain below.
+      type: select_one
+      options:
+      - Basic
+      - Standard
+      - Premium
+      - Family
+      - Student
+      - Corporate
+      - Other
       required: false
     - id: 6
       name: reason_for_change
-      label: reason_for_change
-      hint: null
+      label: Reason for Change
+      hint: Briefly explain why you are requesting this change.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: comments
-      label: comments
-      hint: null
+      name: additional_details
+      label: Additional Details
+      hint: Include relevant dates, preferences, or context staff should know.
       type: text
       options: []
       required: false
     - id: 8
-      name: submitter_name
-      label: submitter_name
-      hint: null
+      name: submitted_by
+      label: Request Submitted By
+      hint: Enter the name of the person submitting this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: submitter_email
-      label: submitter_email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: We will send confirmation and follow-up to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 10
-      name: submitter_phone
-      label: submitter_phone
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Daytime phone where we can reach you about this request.
       type: text
       options: []
       required: false
     - id: 11
-      name: submitter_department
-      label: submitter_department
-      hint: null
+      name: home_club_location
+      label: Home Club Location
+      hint: Enter the TRVFIT location where your membership is based.
       type: text
       options: []
       required: false
     - id: 12
-      name: submitter_job_title
-      label: submitter_job_title
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: relationship_to_member
+      label: Relationship to Member
+      hint: Select your relationship if you are submitting on behalf of someone else.
+      type: select_one
+      options:
+      - Self
+      - Parent or Guardian
+      - Spouse or Partner
+      - Authorized Representative
+      required: true
     - id: 13
-      name: submitter_date
-      label: submitter_date
-      hint: null
+      name: effective_date
+      label: Requested Effective Date
+      hint: When should this change take effect? Select a date at least 3 days in the future.
       type: date
       options: []
-      required: false
+      required: true
     - id: 14
-      name: submitter_time
-      label: submitter_time
-      hint: null
+      name: preferred_contact_time
+      label: Preferred Contact Time
+      hint: When is the best time to reach you to confirm the change?
       type: time
       options: []
       required: false
     - id: 15
-      name: submitter_comments
-      label: submitter_comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else the membership team should know before processing.
       type: text
       options: []
       required: false

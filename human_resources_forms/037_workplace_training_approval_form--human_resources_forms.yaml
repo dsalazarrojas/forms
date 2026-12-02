@@ -1,202 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: workplace_training_approval_form
+    title: Workplace Training Approval Form
     pages:
     - id: 1
-      name: training_request
-      label: Training Request
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Your full name, as you would like it to appear on the approval record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: training_details
-      label: Training Details
-      hint: null
-      type: text
+      name: employee_email
+      label: Work Email
+      hint: Your work email address, so the approver can reach you with a decision.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: training_duration
-      label: Training Duration
-      hint: null
-      type: number
+      name: department
+      label: Department
+      hint: Your team or department, so the request reaches the right approver.
+      type: text
       options: []
       required: false
     - id: 4
-      name: training_start_date
-      label: Training Start Date
-      hint: null
-      type: date
+      name: training_title
+      label: Training Title
+      hint: The exact name of the course, conference, or program you are requesting approval for.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: training_end_date
-      label: Training End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: approval_status
-      label: Approval Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Rejected
-      required: false
-    - id: 7
-      name: training_approver
-      label: Training Approver
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: training_type
-      label: Training Type
-      hint: null
-      type: select_one
-      options:
-      - On-the-Job
-      - Outside of Work
-      - Classroom
-      required: false
-    - id: 9
-      name: training_cost
-      label: Training Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: training_location
-      label: Training Location
-      hint: null
+      name: training_provider
+      label: Training Provider
+      hint: The organization, school, or instructor offering the training.
       type: text
       options: []
       required: false
-    - id: 11
-      name: training_attendance
-      label: Training Attendance
-      hint: null
-      type: select_multiple
+    - id: 6
+      name: training_type
+      label: Training Type
+      hint: Select the format of the training.
+      type: select_one
       options:
-      - Attended
-      - Not Attended
-      - No Answer
+      - On-the-Job
+      - Classroom
+      - Online
+      - Conference
+      - Other
+      required: true
+    - id: 7
+      name: training_details
+      label: Training Details
+      hint: Briefly describe the objectives and what you expect to learn or apply on the job.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: training_start_date
+      label: Training Start Date
+      hint: The date the training begins.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: training_end_date
+      label: Training End Date
+      hint: The date the training ends. Use the same date for a single-day training.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: training_duration
+      label: Training Duration (Hours)
+      hint: The total number of hours the training lasts, if known.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: training_cost
+      label: Training Cost
+      hint: The total cost of the training in your local currency, including any registration fees or travel.
+      type: number
+      options: []
       required: false
     - id: 12
-      name: training_notes
-      label: Training Notes
-      hint: null
+      name: training_location
+      label: Training Location
+      hint: Where the training will take place, or enter Online if it is remote.
       type: text
       options: []
       required: false
     - id: 13
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: email
+      name: justification
+      label: Justification
+      hint: Explain how this training supports your current role, your goals, or the needs of your team.
+      type: note
       options: []
-      required: false
-    - id: 14
-      name: submitted_on
-      label: Submitted On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: updated_on
-      label: Updated On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: created_by
-      label: Created By
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: created_on
-      label: Created On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: approval_by
-      label: Approval By
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: approved_date
-      label: Approved Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: approval_status
-      label: Approval Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Rejected
-      required: false
-    - id: 22
-      name: training_type_2
-      label: Training Type 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: training_type_3
-      label: Training Type 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: training_type_4
-      label: Training Type 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: training_type_5
-      label: Training Type 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

@@ -1,77 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: entertainment_news_interview_consent_form
+    title: Entertainment News Interview Consent Form
     pages:
     - id: 1
       name: media_professional
-      label: media_professional
-      hint: null
+      label: Media Outlet or Program
+      hint: The show, outlet, or platform conducting the interview.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: interview_details
-      label: interview_details
-      hint: null
+      label: Interview Topic and Intended Use
+      hint: What the conversation will cover and how it will appear — article quotes, video segment, podcast, or social clips.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: interview_agreement
-      label: interview_agreement
-      hint: null
+      label: Recording and Publication Consent
+      hint: Your decision on the terms described above; choose the option that matches what you actually agreed to.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - I consent to recording and publication as described
+      - I consent only with the restrictions noted in the topic field
+      - I do not consent
+      required: true
     - id: 4
       name: interview_date
-      label: interview_date
-      hint: null
+      label: Interview Date
+      hint: The day the interview is scheduled to take place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: start_time
-      label: start_time
-      hint: null
+      label: Scheduled Start Time
+      hint: When the recorder starts; plan to join five minutes early for sound checks.
       type: time
       options: []
-      required: false
+      required: true
     - id: 6
       name: end_time
-      label: end_time
-      hint: null
+      label: Expected End Time
+      hint: Your expected wrap time; interviews sometimes run long if the conversation goes well.
       type: time
       options: []
       required: false
     - id: 7
       name: interviewer_name
-      label: interviewer_name
-      hint: null
+      label: Interviewer Name
+      hint: The reporter or host who will conduct the interview.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: interviewee_name
-      label: interviewee_name
-      hint: null
+      label: Interviewee Name
+      hint: Your full name exactly as you want it credited on screen or in print.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Optional contact number for schedule changes or follow-up questions before air date.
       type: text
       options: []
       required: false
     - id: 10
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where we send your copy of this consent record and any published links afterward.
       type: email
       options: []
-      required: false
+      required: true

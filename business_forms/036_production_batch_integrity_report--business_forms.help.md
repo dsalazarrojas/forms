@@ -1,50 +1,24 @@
-# production_batch_integrity_report - Help Guide
+# Production Batch Integrity Report - Help Guide
 ## Purpose
-The production_batch_integrity_report form is used to document and report on the integrity of a production batch, ensuring accurate and comprehensive documentation of production-related information.
+This form documents the integrity of a specific production batch for internal quality control and handover. It is completed by the operator, quality technician, or shift lead responsible for the batch immediately after production or inspection. The form captures who is reporting, which batch and where it was produced, the quantity, the overall integrity result, any issues found, inspection detail, and corrective actions with ownership.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in the batch details, including batch number and batch size.
-2. Record the inspection results, if any.
-3. If issues occurred during production, select the relevant problems (Production Issues, Packaging Issues, or Quality Issues).
-4. Document the corrective actions taken.
-5. Enter the production date, time, location, and production shift.
-6. Provide information about the production machine and operator involved.
-7. Enter the production quality check result.
-8. Record the batch weight and weight tolerance.
-9. Enter the production shift start and end times.
-10. Sign the shift start and end signatures.
-11. Enter the production manager and supervisor's names.
-12. Add any additional notes, if needed.
+1. Enter your name, the batch number, production date, location, and line or machine if applicable.
+2. Select the integrity status and any issues found, then describe inspection details, corrective actions, who performed the quality check, and any additional notes.
 
 ## Field-by-Field Explanation
+* **Reporter Name** (`reporter_name`, text, required): The person submitting this report and accountable for its accuracy.
+* **Batch Number** (`batch_number`, text, required): The batch or lot identifier exactly as it appears on the production record. Text is used because batch codes are often alphanumeric.
+* **Production Date** (`production_date`, date, required): The date the batch was produced.
+* **Production Location** (`production_location`, text, required): The plant, building, or production area.
+* **Production Line or Machine** (`production_line`, text, optional): The specific line or equipment for traceability.
+* **Batch Size** (`batch_size`, number, optional): The declared quantity for the batch.
+* **Batch Integrity Status** (`integrity_status`, select_one, required): The overall disposition after inspection.
+* **Issues Found** (`issues_found`, select_multiple, optional): All defect or deviation categories observed. Select "No issues found" only if no defects were identified.
+* **Inspection Details** (`inspection_details`, text, optional): Sample size, test methods, instruments, and what was actually observed.
+* **Corrective Actions Taken or Planned** (`corrective_actions`, text, optional): Containment, rework, holds, notifications, and the responsible owner with a due date if applicable.
+* **Quality Check Performed By** (`quality_check_by`, text, optional): The person who performed the hands-on inspection if different from the reporter.
+* **Additional Notes** (`additional_notes`, text, optional): Referenced documents, photos, or handover items for the next shift.
 
-* **batch_details** (Text, Required): Enter a brief description of the batch being reported.
-* **inspection_results** (Text, Optional): Record any inspection results or findings related to the batch.
-* **issues** (Select Multiple, Optional): List any Production Issues, Packaging Issues, or Quality Issues that occurred during production.
-* **corrective_actions** (Text, Optional): Document any corrective actions taken to address issues.
-* **batch_number** (Number, Required): Enter the batch number.
-* **production_date** (Date, Required): Enter the production date.
-* **production_time** (Time, Required): Enter the production time.
-* **production_location** (Text, Optional): Enter the production location.
-* **production_shift** (Text, Optional): Enter the production shift.
-* **production_line** (Text, Optional): Enter the production line.
-* **production_machine** (Text, Optional): Enter the production machine involved.
-* **production_operator** (Text, Optional): Enter the production operator's name.
-* **production_quality_check** (Text, Optional): Record the production quality check result.
-* **batch_size** (Number, Optional): Enter the batch size.
-* **batch_weight** (Number, Optional): Enter the batch weight.
-* **batch_weight_units** (Text, Optional): Enter the unit of measurement for the batch weight.
-* **batch_weight_tolerance** (Text, Optional): Enter the batch weight tolerance.
-* **batch_weight_tolerance_range** (Text, Optional): Enter the batch weight tolerance range.
-* **production_shift_start** (Time, Required): Enter the production shift start time.
-* **production_shift_end** (Time, Required): Enter the production shift end time.
-* **shift_start_signature** (Text, Optional): Sign the shift start signature.
-* **shift_end_signature** (Text, Optional): Sign the shift end signature.
-* **production_manager** (Text, Optional): Enter the production manager's name.
-* **production_supervisor** (Text, Optional): Enter the production supervisor's name.
-* **notes** (Note, Optional): Add any additional notes about the production batch.
-
-## Tips
-Be thorough and accurate when filling out this form to ensure that production batches are properly documented and issues are properly identified and addressed.
+## Before publishing
+This is an internal operational record — it does not certify regulatory compliance, product release, or fitness for sale. Decisions to release, hold, rework, or scrap a batch must follow your separate quality-review and approval workflow, not this form alone. Restrict access to batch and quality data to authorized production and quality staff, retain submissions per your document-retention policy, and tell staff where to escalate urgent quality or safety deviations outside this form. Do not use typed names in this form as legally binding electronic signatures unless your e-signature controls are configured separately.

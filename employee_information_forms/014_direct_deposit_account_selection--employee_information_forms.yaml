@@ -1,86 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: direct_deposit_account_selection
+    title: Direct Deposit Account Selection Form
     pages:
     - id: 1
-      name: direct_deposit_account_selection_form
-      label: Direct Deposit Account Selection Form
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Choose or confirm the bank account where your paycheck will be deposited, and authorize the deposit below.
+      type: note
       options: []
       required: false
     - id: 2
       name: employee_id
       label: Employee ID
-      hint: null
+      hint: Your employee ID as shown on your pay stub or employee badge.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: employee_id
-      label: Employee ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: direct_deposit_account_selection
+      name: account_selection
       label: Direct Deposit Account Selection
-      hint: null
-      type: select_multiple
-      options:
-      - '12345'
-      - '67890'
-      required: false
-    - id: 5
-      name: bank_account_number
-      label: Bank Account Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: routing_number
-      label: Routing Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: direct_deposit_authorization
-      label: Direct Deposit Authorization
-      hint: null
+      hint: Choose the account type where your salary should be sent.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 8
-      name: date
-      label: Date
-      hint: null
+      - Checking Account
+      - Savings Account
+      - Joint Checking Account
+      required: true
+    - id: 4
+      name: bank_account_number
+      label: Bank Account Number
+      hint: The account number printed on your bank statement. Keep this exact so the deposit is not delayed.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: routing_number
+      label: Routing Number
+      hint: The 9-digit routing number for your bank, available on your checks or bank statement.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: deposit_authorization
+      label: Deposit Authorization
+      hint: Mark this to authorize your employer to electronically deposit your net pay when due.
+      type: select_one
+      options:
+      - Authorized
+      - Not Authorized Yet
+      required: true
+    - id: 7
+      name: effective_date
+      label: Effective Date
+      hint: The pay period or date this direct deposit selection should take effect.
       type: date
       options: []
       required: false
-    - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
+    - id: 8
+      name: notes
+      label: Notes
+      hint: Any request or note for the payroll team, such as account name changes or soon-to-close bank accounts.
+      type: text
       options: []
       required: false
     - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
       name: email
       label: Email
-      hint: null
+      hint: The email where your payroll confirmation statement is sent.
       type: email
       options: []
       required: false

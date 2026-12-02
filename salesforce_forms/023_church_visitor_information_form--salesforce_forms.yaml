@@ -6,105 +6,105 @@ inputSchema:
     - id: 1
       name: section_header_personal_info
       label: -- Personal Information --
-      hint: null
+      hint: Your contact details so we can follow up after your visit.
       type: note
       options: []
       required: false
     - id: 2
       name: visitor_name
       label: Full Name
-      hint: null
+      hint: Your full name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email Address
-      hint: null
+      hint: An email address we can use to stay in touch.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone Number
-      hint: null
+      hint: A phone number, if you prefer to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 5
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Optional. Share your date of birth only if you are comfortable doing so.
       type: date
       options: []
       required: false
     - id: 6
       name: section_header_address
       label: -- Address Information --
-      hint: null
+      hint: Where you live, so we can tell you about events nearby.
       type: note
       options: []
       required: false
     - id: 7
       name: street_address
       label: Street Address
-      hint: null
+      hint: Your street address.
       type: text
       options: []
       required: true
     - id: 8
       name: city
       label: City
-      hint: null
+      hint: Your city.
       type: text
       options: []
       required: true
     - id: 9
       name: state_province
       label: State or Province
-      hint: null
+      hint: Your state or province.
       type: text
       options: []
       required: true
     - id: 10
       name: zip_code
       label: ZIP or Postal Code
-      hint: null
+      hint: Your ZIP or postal code.
       type: text
       options: []
       required: true
     - id: 11
       name: country
       label: Country
-      hint: null
+      hint: Your country, if you are visiting from outside the usual area.
       type: text
       options: []
       required: false
     - id: 12
       name: section_header_visit_info
       label: -- Visit Information --
-      hint: null
+      hint: Details about your visit to our church.
       type: note
       options: []
       required: false
     - id: 13
       name: visit_date
       label: Date of Visit
-      hint: null
+      hint: The date of the service or event you attended.
       type: date
       options: []
       required: true
     - id: 14
       name: service_attended
       label: Service or Event Attended
-      hint: null
+      hint: Which service or event you came to.
       type: text
       options: []
       required: false
     - id: 15
       name: first_time_visitor
       label: Is This Your First Time Visiting
-      hint: null
+      hint: Select Yes if this was your first visit.
       type: select_one
       options:
       - 'Yes'
@@ -113,7 +113,7 @@ inputSchema:
     - id: 16
       name: visitor_source
       label: How Did You Hear About Our Church
-      hint: null
+      hint: How you first heard about our church.
       type: select_one
       options:
       - Friend or family
@@ -128,42 +128,42 @@ inputSchema:
     - id: 17
       name: section_header_family
       label: -- Family Information --
-      hint: null
+      hint: Let us know who came with you.
       type: note
       options: []
       required: false
     - id: 18
       name: family_members_visiting
       label: Number of Family Members Visiting
-      hint: null
+      hint: The number of family members who visited with you.
       type: number
       options: []
       required: false
     - id: 19
       name: children_count
       label: Number of Children with You
-      hint: null
+      hint: The number of children who came with you.
       type: number
       options: []
       required: false
     - id: 20
       name: children_ages
       label: Ages of Children
-      hint: null
+      hint: Ages of the children who came with you.
       type: text
       options: []
       required: false
     - id: 21
       name: section_header_interests
       label: -- Interests and Connections --
-      hint: null
+      hint: What you are looking for and how you would like to get involved.
       type: note
       options: []
       required: false
     - id: 22
       name: church_background
       label: Prior Church Experience
-      hint: null
+      hint: Your prior church experience, if any.
       type: select_one
       options:
       - Active church member
@@ -174,7 +174,7 @@ inputSchema:
     - id: 23
       name: spiritual_interests
       label: Spiritual Interests (Select all that apply)
-      hint: null
+      hint: Select everything you are interested in.
       type: select_multiple
       options:
       - Finding faith community
@@ -188,7 +188,7 @@ inputSchema:
     - id: 24
       name: volunteer_interest
       label: Interested in Volunteering
-      hint: null
+      hint: Whether you would like to volunteer.
       type: select_one
       options:
       - 'Yes'
@@ -198,21 +198,21 @@ inputSchema:
     - id: 25
       name: volunteer_skills
       label: Skills or Talents to Offer
-      hint: null
+      hint: Any skills or talents you could offer.
       type: text
       options: []
       required: false
     - id: 26
       name: section_header_communication
       label: -- Communication Preferences --
-      hint: null
+      hint: How we can stay in touch with you.
       type: note
       options: []
       required: false
     - id: 27
       name: contact_permission
       label: May We Contact You with Information About Our Church
-      hint: null
+      hint: Select Yes if we may contact you with information about the church.
       type: select_one
       options:
       - 'Yes'
@@ -221,7 +221,7 @@ inputSchema:
     - id: 28
       name: preferred_contact_method
       label: Preferred Contact Method
-      hint: null
+      hint: How you prefer to be contacted.
       type: select_one
       options:
       - Email
@@ -233,7 +233,7 @@ inputSchema:
     - id: 29
       name: newsletter_signup
       label: Sign Up for Our Newsletter
-      hint: null
+      hint: Select Yes to receive our newsletter.
       type: select_one
       options:
       - 'Yes'
@@ -242,14 +242,14 @@ inputSchema:
     - id: 30
       name: section_header_feedback
       label: -- Visitor Feedback --
-      hint: null
+      hint: A place for your honest feedback.
       type: note
       options: []
       required: false
     - id: 31
       name: first_impression
       label: What Was Your First Impression of Our Church
-      hint: null
+      hint: Share your first impression of our church, if you would like.
       type: text
       options: []
       required: false

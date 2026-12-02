@@ -1,224 +1,163 @@
 inputSchema:
   type: object
   properties:
-    title: Disciple Characteristics Assessment
+    title: Disciple Characteristics Self-Assessment
     pages:
     - id: 1
-      name: disciple_characteristics_assessment_1
-      label: Disciple Characteristics Assessment 1
-      hint: null
+      name: participant_name
+      label: Your Name (Optional)
+      hint: Leave blank for anonymous submission — used only if you want follow-up
       type: text
       options: []
       required: false
     - id: 2
-      name: reflection_of_god
-      label: Reflection of God
-      hint: null
-      type: note
-      options: []
+      name: life_stage
+      label: Life Stage
+      hint: Helps your group leader interpret responses in context
+      type: select_one
+      options:
+      - Student
+      - Young adult
+      - Adult
+      - Ministry leader
+      - Prefer not to say
       required: false
     - id: 3
-      name: relationship_with_jesus
-      label: Relationship with Jesus
-      hint: null
+      name: prayer_frequency
+      label: How often do you practice personal prayer?
+      hint: Honest reflection — not what you wish were true
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Daily
+      - Several times a week
+      - Weekly
+      - Occasionally
+      - Rarely or not currently
+      required: true
     - id: 4
-      name: prayer
-      label: Prayer
-      hint: null
+      name: scripture_engagement
+      label: How often do you read or study Scripture?
+      hint: Includes personal reading, group study, and listening
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Daily
+      - Several times a week
+      - Weekly
+      - Occasionally
+      - Rarely or not currently
+      required: true
     - id: 5
-      name: reading
-      label: Reading
-      hint: null
-      type: select_multiple
+      name: worship_practice
+      label: How regularly do you participate in corporate worship?
+      hint: In-person or online gathering with a faith community
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Weekly
+      - Two to three times a month
+      - Monthly
+      - Occasionally
+      - Not currently
+      required: true
     - id: 6
-      name: worship
-      label: Worship
-      hint: null
+      name: community_involvement
+      label: How would you describe your involvement in a faith community?
+      hint: Small group, serving team, fellowship, etc.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Deeply involved — regularly serve and connect
+      - Moderately involved
+      - Lightly involved
+      - Exploring or not yet connected
+      required: true
     - id: 7
-      name: community_involvement
-      label: Community Involvement
-      hint: null
+      name: service_to_others
+      label: How often do you serve others outside your immediate circle?
+      hint: Volunteering, acts of kindness, missions, mentoring
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - A few times a year
+      - Rarely
+      - Not currently
+      required: true
+    - id: 8
+      name: generosity
+      label: How do you practice generosity?
+      hint: Select all that apply this season
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: service_to_others
-      label: Service to Others
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      - Financial giving to my faith community
+      - Giving to people in need
+      - Sharing time and skills
+      - Hospitality and encouragement
+      - Still discerning what generosity looks like for me
       required: false
     - id: 9
-      name: giving
-      label: Giving
-      hint: null
+      name: spiritual_growth_desire
+      label: How strong is your desire to grow spiritually right now?
+      hint: Your current sense of hunger for growth
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very strong
+      - Moderate
+      - Mild
+      - Uncertain
+      - Not a current focus
+      required: true
     - id: 10
-      name: spiritual_growth
-      label: Spiritual Growth
-      hint: null
+      name: spiritual_disciplines
+      label: Which spiritual disciplines do you currently practice?
+      hint: Select all that you practice with some regularity
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Prayer
+      - Scripture reading or study
+      - Worship
+      - Fasting
+      - Journaling or reflection
+      - Serving
+      - Fellowship or accountability
       required: false
     - id: 11
-      name: emotional_maturity
-      label: Emotional Maturity
-      hint: null
+      name: relationships_believers
+      label: How would you describe your relationships with fellow believers?
+      hint: Honest self-perception
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Close, mutually encouraging friendships
+      - Friendly but not deep
+      - Limited or strained
+      - Isolated right now
+      required: true
     - id: 12
-      name: leadership_abilities
-      label: Leadership Abilities
-      hint: null
-      type: select_multiple
+      name: relationships_non_believers
+      label: How do you engage with people who do not share your faith?
+      hint: Everyday posture, not just organized outreach
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Intentionally build friendships and listen well
+      - Friendly when opportunities arise
+      - Limited interaction
+      - Prefer not to answer
       required: false
     - id: 13
-      name: personal_growth
-      label: Personal Growth
-      hint: null
+      name: growth_area
+      label: Where would you most like to grow next?
+      hint: Pick the area that feels most timely
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Consistency in prayer and worship
+      - Deeper understanding of Scripture
+      - Stronger community and relationships
+      - Serving and generosity
+      - Emotional and personal maturity
+      - Sharing faith with others
       required: false
     - id: 14
-      name: discipleship_growth
-      label: Discipleship Growth
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: discipleship_praxis
-      label: Discipleship Praxis
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: discipleship_theory
-      label: Discipleship Theory
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: spiritual_praxis
-      label: Spiritual Praxis
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: personal_intimacy_with_christ
-      label: Personal Intimacy with Christ
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: discipleship_theory
-      label: Discipleship Theory
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: discipleship_praxis
-      label: Discipleship Praxis
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: personal_intimacy_with_others
-      label: Personal Intimacy with Others
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: relationship_with_christians
-      label: Relationship with Christ-like People
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: relationship_with_non_beliebers
-      label: Relationship with Non-beliebers
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: spiritual_discipline
-      label: Spiritual Discipline
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: prayer_and_worship
-      label: Prayer and Worship
-      hint: null
-      type: note
+      name: support_needed
+      label: What support would help you grow?
+      hint: What would be most helpful from your faith community?
+      type: text
       options: []
       required: false

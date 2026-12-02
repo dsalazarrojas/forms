@@ -1,28 +1,29 @@
-# personal_trainer_appointment_reservation_form - Help Guide
+# Personal Trainer Appointment Reservation Form - Help Guide
+
 ## Purpose
-This form is designed to book a personal trainer appointment.
+This form lets clients reserve an appointment with a personal trainer at a gym or studio. It is used by clients to request a preferred trainer, session type, date, and time, and by training staff to confirm availability, prepare for the client's goals and any health considerations, and send session details. The form collects contact, scheduling, and training-preference information.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Enter your personal details (page 1).
-2. Provide appointment details (page 1).
-3. Select the time slot you would like to book for your appointment (page 2).
-4. Choose a date for your appointment (page 3).
-5. Confirm your appointment details by writing a message to your trainer (page 4).
-6. Double check that you have confirmed your appointment by selecting 'Yes' on the final page.
+Enter your full name, email, and phone number, then indicate any preferred trainer and the type of session you want. Describe your fitness goals briefly and choose your preferred date and time, adding an alternate availability window if you are flexible. Note any health conditions or injuries the trainer should know about, confirm the details are correct, and submit.
 
 ## Field-by-Field Explanation
-* **Personal Trainer Details** (`personal_trainer_details`, text, optional): Enter your personal details, such as name and email.
-* **Appointment Details** (`appointment_details`, text, optional): Enter any additional details about your appointment, such as any specific exercises or goals you want to focus on.
-* **Time Slots** (`time_slots`, select multiple, required): Select the time slot you would like to book for your appointment. Please choose from the available options: 09:00 AM - 10:00 AM, 10:00 AM - 11:00 AM, 11:00 AM - 12:00 PM, 01:00 PM - 02:00 PM, 02:00 PM - 03:00 PM, 03:00 PM - 04:00 PM, 04:00 PM - 05:00 PM, 05:00 PM - 06:00 PM, 06:00 PM - 07:00 PM.
-* **Availability** (`availability`, time, optional): Select your availability to accommodate the trainer's schedule.
-* **Message** (`message`, text, required): Write a message to your trainer with any specific details about your appointment.
-* **Confirm Message** (`confirm_message`, text, required): Repeat the message to confirm that you have read and understood the details of your appointment.
-* **Confirm Appointment** (`confirm_appointment`, select one, required): Select 'Yes' to confirm that you have read and understood the details of your appointment.
 
-**Tips**
+* **Your Full Name (text, required):** Name the booking will be held under.
+* **Email Address (email, required):** For confirmation and pre-session instructions.
+* **Phone Number (text, required):** For last-minute schedule changes.
+* **Preferred Trainer (text, optional):** Name of a specific trainer; leave blank for any available trainer.
+* **Session Type (select_one, required):** One-on-one, small group, online/virtual, or assessment/consultation only.
+* **Fitness Goals (text, optional):** Brief goals such as strength, weight loss, or mobility.
+* **Preferred Date (date, required):** Date you would like to train.
+* **Preferred Time (time, required):** Preferred start time.
+* **Alternate Availability (text, optional):** Other times that work if your first choice is unavailable.
+* **Health Conditions or Injuries to Be Aware Of (text, optional):** Anything the trainer should consider for safety; this is not a medical screening.
+* **I Confirm That the Details Above Are Correct (select_one, required):** Confirmation before submission.
 
-* Please make sure to select the time slot that best suits your schedule and the trainer's availability.
-* Be clear and concise in your message to ensure the trainer understands your needs and preferences.
-* Double check that you have confirmed your appointment to avoid any mistakes.
+## Before Publishing
+
+* **This is a request, not a guaranteed booking.** State response time, how confirmation is sent, and that no slot is held until staff confirm it. Show lead-time and remaining capacity if you operate a waitlist.
+* **Do not imply medical or fitness certification.** The health-notes field helps the trainer plan a safe session but is not a medical screen or clearance. Add a note that clients with significant conditions should consult a healthcare provider and that trainers operate within their scope.
+* **Make your cancellation and payment terms explicit.** Publish notice period, no-show fees, and whether payment is taken at booking or on site — do not collect card numbers in the form itself.
+* **Protect personal data.** Names, emails, phone numbers, and health information are sensitive — limit access to training staff, describe retention, and get consent before using contact details for marketing.
+* **Customise for your facility.** Replace generic session types with your actual offerings, hours, and trainer roster, and add your location, parking, and what to bring.

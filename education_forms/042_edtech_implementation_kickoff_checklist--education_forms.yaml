@@ -4,107 +4,125 @@ inputSchema:
     title: EdTech Implementation Kickoff Checklist
     pages:
     - id: 1
-      name: confirm_technology_readiness
-      label: confirm-technology-readiness
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: project_name
+      label: Project Name
+      hint: Name of the EdTech product or project being implemented
+      type: text
+      options: []
       required: true
     - id: 2
-      name: confirm_stakeholder_engagement
-      label: confirm-stakeholder-engagement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: school_organization
+      label: School or Organization
+      hint: The school or organization running the implementation
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: identify_implementation_roles
-      label: identify-implementation-roles
-      hint: null
+      name: lead_contact
+      label: Lead Contact
+      hint: Name of the main contact for this implementation
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: lead_contact_email
+      label: Lead Contact Email
+      hint: Email address of the main contact
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: kickoff_date
+      label: Kickoff Date
+      hint: Date of the kickoff meeting
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: tech_readiness
+      label: Technology Readiness Confirmed
+      hint: Has the organization confirmed that its devices, network, and systems can support the product?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 4
-      name: confirm_stakeholder_roles
-      label: confirm-stakeholder-roles
-      hint: null
-      type: select_multiple
+    - id: 7
+      name: stakeholder_engagement
+      label: Stakeholder Engagement Confirmed
+      hint: Have key stakeholders, such as teachers, administrators, and IT, been identified and engaged?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 5
-      name: confirm_technology_budget
-      label: confirm-technology-budget
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 6
-      name: confirm_technology_plan
-      label: confirm-technology-plan
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: confirm_project_schedule
-      label: confirm-project-schedule
-      hint: null
-      type: time
-      options: []
       required: true
     - id: 8
-      name: confirm_training_plan
-      label: confirm-training-plan
-      hint: null
-      type: select_multiple
+      name: implementation_roles
+      label: Implementation Roles Defined
+      hint: Have roles and responsibilities for the implementation team been defined?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 9
-      name: confirm_project_review
-      label: confirm-project-review
-      hint: null
-      type: time
-      options: []
+      name: budget_confirmed
+      label: Budget Confirmed
+      hint: Has the budget for the implementation been approved?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
-      name: confirm_technology_rollout
-      label: confirm-technology-rollout
-      hint: null
+      name: training_plan
+      label: Training Plan Confirmed
+      hint: Has a staff training plan been agreed?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 11
-      name: confirm_project_schedule
-      label: confirm-project-schedule
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 12
-      name: confirm_technical_support_plan
-      label: confirm-technical-support-plan
-      hint: null
-      type: select_multiple
+      name: technical_support_plan
+      label: Technical Support Plan Confirmed
+      hint: Is there a plan for technical support during and after rollout?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 13
-      name: confirm_project_review
-      label: confirm-project-review
-      hint: null
-      type: time
-      options: []
       required: true
+    - id: 12
+      name: rollout_ready
+      label: Rollout Ready
+      hint: Is the organization ready to begin the product rollout?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: project_schedule
+      label: Project Schedule Confirmed
+      hint: Have key milestones and dates been agreed?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 14
+      name: review_schedule
+      label: Review Schedule Confirmed
+      hint: Is there a schedule for reviewing progress after kickoff?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 15
+      name: notes
+      label: Notes
+      hint: Any additional notes about the kickoff
+      type: text
+      options: []
+      required: false

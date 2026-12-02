@@ -1,83 +1,96 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: w9-form
+    title: W-9 Taxpayer Information Form
     pages:
     - id: 1
-      name: w9_form_field_1
-      label: w9-form-field-1
-      hint: null
+      name: legal_name
+      label: Legal Name
+      hint: The name as it appears on the taxpayer's tax return. Do not use nicknames.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: w9_form_field_2
-      label: w9-form-field-2
-      hint: null
+      name: business_name
+      label: Business Name
+      hint: The registered business or entity name, if different from the legal name.
       type: text
       options: []
       required: false
     - id: 3
-      name: w9_form_field_3
-      label: w9-form-field-3
-      hint: null
+      name: tax_classification
+      label: Tax Classification
+      hint: Select the classification that matches how the taxpayer is structured for tax purposes.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Individual or sole proprietor
+      - C corporation
+      - S corporation
+      - Partnership
+      - Trust or estate
+      - Limited liability company
+      - Other
+      required: true
     - id: 4
-      name: w9_form_field_4
-      label: w9-form-field-4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: w9_form_field_5
-      label: w9-form-field-5
-      hint: null
-      type: date
+      name: mailing_address
+      label: Mailing Address
+      hint: The address where tax forms should be mailed, including street, city, state, and ZIP code.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: taxpayer_identification_number
+      label: Taxpayer Identification Number
+      hint: The TIN the payer needs for reporting - an SSN, EIN, or ITIN as applicable. Handle this like confidential data.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: w9_form_field_6
-      label: w9-form-field-6
-      hint: null
-      type: time
+      name: exemption_code
+      label: Exemption Code
+      hint: Enter the applicable FATCA or payee exemption code from the current IRS W-9 instructions, if any.
+      type: text
       options: []
       required: false
     - id: 7
-      name: w9_form_field_7
-      label: w9-form-field-7
-      hint: null
+      name: exemption_from_backup_withholding
+      label: Exempt From Backup Withholding
+      hint: Select yes only if the taxpayer is exempt from backup withholding under the IRS rules.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 8
-      name: w9_form_field_8
-      label: w9-form-field-8
-      hint: null
-      type: select_multiple
+      name: certification_confirmation
+      label: Certification Statement
+      hint: Confirm the information provided is accurate and that the taxpayer is not subject to backup withholding unless already exempt.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - I certify this information is accurate
       required: false
     - id: 9
-      name: w9_form_field_9
-      label: w9-form-field-9
-      hint: null
+      name: signature
+      label: Signature
+      hint: The taxpayer's signature authorizing the payer to report this information.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: w9_form_field_10
-      label: w9-form-field-10
-      hint: null
-      type: text
+      name: date_signed
+      label: Date Signed
+      hint: The date the taxpayer signs this form.
+      type: date
       options: []
-      required: false
+      required: true

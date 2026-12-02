@@ -1,120 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: nonprofit_board_governance_practices_survey
+    title: Nonprofit Board Governance Practices Survey
     pages:
     - id: 1
       name: field_1
-      label: Field 1
-      hint: null
+      label: Organization Name
+      hint: The legal name of your nonprofit organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: governing_board_composition
-      label: governing_board_composition
-      hint: null
+      label: Board Composition
+      hint: Select every statement that describes your board's current makeup.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Gender-diverse membership
+      - Ethnically or racially diverse membership
+      - Mix of generations
+      - Includes members with lived experience of the mission
+      - Mostly from one demographic group
       required: false
     - id: 3
       name: board_size
-      label: Board Size
-      hint: null
+      label: Number of Board Members
+      hint: How many directors are currently serving?
       type: number
       options: []
       required: false
     - id: 4
       name: board_meetings
-      label: board_meetings
-      hint: null
+      label: Meeting Frequency
+      hint: How often does the full board meet in a typical year?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Monthly or more often
+      - Quarterly
+      - Twice a year
+      - Annually
+      - As needed only
       required: false
     - id: 5
       name: board_meeting_length
-      label: board_meeting_length
-      hint: null
+      label: Typical Meeting Length
+      hint: Usual duration of a full board meeting, e.g. 90 minutes.
       type: text
       options: []
       required: false
     - id: 6
       name: meeting_minutes
-      label: meeting_minutes
-      hint: null
-      type: text
-      options: []
+      label: Minutes Practice
+      hint: How are meeting minutes handled?
+      type: select_one
+      options:
+      - Recorded and shared with all members
+      - Recorded but not routinely shared
+      - Not recorded
       required: false
     - id: 7
       name: board_debate
-      label: board_debate
-      hint: null
+      label: Level of Board Discussion
+      hint: Briefly describe how much genuine debate and dissent occurs at meetings.
       type: text
       options: []
       required: false
     - id: 8
       name: decision_making_process
-      label: decision_making_process
-      hint: null
+      label: Decision-Making Process
+      hint: Describe how major decisions are made, including voting and who is consulted.
       type: text
       options: []
       required: false
     - id: 9
       name: conflict_of_interest
-      label: conflict_of_interest
-      hint: null
+      label: Conflict-of-Interest Policy Status
+      hint: Does your board have a conflict-of-interest policy, and do members sign it regularly?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Yes, reviewed and signed annually by all members
+      - Yes, but not consistently maintained
+      - No policy
+      - Not sure
       required: false
     - id: 10
       name: board_evaluations
-      label: board_evaluations
-      hint: null
+      label: Evaluation Methods Used
+      hint: Select every method your board uses to evaluate its own performance.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Member self-evaluation survey
+      - Peer evaluation among members
+      - Review by an external facilitator
+      - Executive committee review
+      - We do not evaluate board performance
       required: false
     - id: 11
       name: evaluation_frequency
-      label: evaluation_frequency
-      hint: null
+      label: Evaluation Cadence
+      hint: How often does the board formally evaluate itself?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Annually
+      - Every two years
+      - Rarely
+      - Never
       required: false
     - id: 12
       name: board_evaluation_process
-      label: board_evaluation_process
-      hint: null
+      label: Evaluation Process Description
+      hint: Describe how an evaluation actually runs, from kickoff to results discussion.
       type: text
       options: []
       required: false
     - id: 13
       name: evaluation_comments
-      label: evaluation_comments
-      hint: null
+      label: Evaluation Effectiveness Comments
+      hint: Has board evaluation led to real changes? Comment on what worked or did not.
       type: text
       options: []
       required: false
     - id: 14
       name: evaluation_criteria
-      label: evaluation_criteria
-      hint: null
+      label: Evaluation Criteria
+      hint: What standards or criteria does your board measure itself against?
       type: text
       options: []
       required: false
     - id: 15
       name: evaluation_frequency_2
-      label: evaluation_frequency_2
-      hint: null
+      label: Governance Improvement Priority
+      hint: Which single governance practice does your board most want to strengthen this year?
       type: text
       options: []
       required: false

@@ -1,186 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: Visitas De Prospeco 2
+    title: Visitas de Prospecção
     pages:
     - id: 1
-      name: form_main
-      label: Visitas de Prospeco 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: loja_name
       label: Loja
-      hint: null
+      hint: Informe o nome da loja visitada.
       type: text
+      options: []
+      required: true
+    - id: 2
+      name: loja_email
+      label: E-mail da Loja
+      hint: Informe o e-mail da loja, se disponível.
+      type: email
       options: []
       required: false
     - id: 3
-      name: loja_email
-      label: Loja E-mail
-      hint: null
-      type: email
+      name: loja_telefone
+      label: Telefone da Loja
+      hint: Informe o telefone da loja, se disponível.
+      type: text
       options: []
       required: false
     - id: 4
-      name: loja_telefone
-      label: Loja Telefone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: parceiro_nome
       label: Nome do Parceiro
-      hint: null
+      hint: Informe o nome do parceiro ou cliente visitado.
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: parceiro_email
-      label: Parceiro E-mail
-      hint: null
+      label: E-mail do Parceiro
+      hint: Informe o e-mail do parceiro, se disponível.
       type: email
       options: []
       required: false
-    - id: 7
+    - id: 6
       name: parceiro_telefone
-      label: Parceiro Telefone
-      hint: null
+      label: Telefone do Parceiro
+      hint: Informe o telefone do parceiro, se disponível.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: parceiro_endereco
+      label: Endereço do Parceiro
+      hint: Informe o endereço do parceiro, se aplicável.
       type: text
       options: []
       required: false
     - id: 8
-      name: parceiro_endereco
-      label: Parceiro Endereço
-      hint: null
-      type: text
+      name: parceiro_obs
+      label: Observações do Parceiro
+      hint: Acrescente comentários ou informações relevantes sobre o parceiro.
+      type: note
       options: []
       required: false
     - id: 9
-      name: parceiro_obs
-      label: Parceiro Obervações
-      hint: null
-      type: note
+      name: visita_data
+      label: Data da Visita
+      hint: Informe a data da visita no formato AAAA-MM-DD.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 10
-      name: visita_ano
-      label: Ano da Visita
-      hint: null
-      type: text
+      name: visita_hora
+      label: Hora da Visita
+      hint: Informe a hora da visita.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 11
-      name: visita_mes
-      label: Mês da Visita
-      hint: null
+      name: responsavel
+      label: Responsável pela Visita
+      hint: Informe o nome do vendedor ou representante que realizou a visita.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: visita_dia
-      label: Dia da Visita
-      hint: null
-      type: text
+      name: visita_montante
+      label: Montante da Visita
+      hint: Informe o valor da negociação ou compra resultante da visita, se houver.
+      type: number
       options: []
       required: false
     - id: 13
-      name: visita_hora
-      label: Hora da Visita
-      hint: null
-      type: time
-      options: []
+      name: visita_satisfacao
+      label: Satisfação da Visita
+      hint: Informe se a visita foi satisfatória.
+      type: select_one
+      options:
+      - Sim
+      - Não
       required: false
     - id: 14
       name: visita_obs
-      label: Obervações da Visita
-      hint: null
+      label: Observações da Visita
+      hint: Acrescente comentários sobre como a visita ocorreu e os próximos passos.
       type: note
       options: []
-      required: false
-    - id: 15
-      name: visita_lojas
-      label: Lojas Visitas
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: parceiro_lojas
-      label: Parceiros Visitas
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: visita_data
-      label: Data da Visita
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: visita_hora
-      label: Hora da Visita
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: parceiro_hora
-      label: Hora do Parceiro
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: parceiro_data
-      label: Data do Parceiro
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: visita_ano
-      label: Ano da Visita
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: parceiro_ano
-      label: Ano do Parceiro
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: visita_montante
-      label: Montante da Visita
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: parceiro_montante
-      label: Montante do Parceiro
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: visita_satisfa_o
-      label: Satisfação da Visita
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

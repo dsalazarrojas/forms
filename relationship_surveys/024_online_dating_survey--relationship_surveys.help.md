@@ -1,84 +1,32 @@
-# online_dating_survey - Help Guide
+# Online Dating Habits and Preferences Survey - Help Guide
+
 ## Purpose
-The online_dating_survey form is designed to collect information about users' online dating habits and experiences.
+This survey collects information about how adults use online dating apps and websites. It asks about demographics, how often people date, why they use dating apps, and their overall experiences. The results are intended for research or market analysis on dating habits and are completed voluntarily by survey participants.
 
 ## How To Complete This Form
-1. Select a response for each question.
-2. Answer every question that applies to you.
-3. If unsure or do not find a matching option, you may select "No" or "Other" and provide details in the "Other" field.
+1. Answer the demographic questions at the start, choosing Prefer not to say if you would rather not share something.
+2. Answer whether you have ever used online dating apps or websites.
+3. The questions that follow are optional and can be skipped if they do not apply to you.
+4. Select all options that apply where the question asks you to, and use the text boxes only if you want to add detail.
+5. Submit the survey once you are finished.
 
 ## Field-by-Field Explanation
+* **Age Group**: The range that applies to you, or Prefer not to say.
+* **Gender**: How you describe your gender.
+* **Area You Live In**: The kind of area you live in.
+* **Relationship Status**: The option that best describes you.
+* **Have You Ever Used Online Dating Apps or Websites?**: Including any dating service used in the past.
+* **How Often Do You Use Dating Apps?**: Optional - only if you currently use dating apps.
+* **Why Do You Use Dating Apps? - Select All That Apply**: Optional - reasons such as meeting people or seeking a serious relationship.
+* **Overall Experience With Dating Apps**: Optional - whether your experience was positive, mixed, or negative.
+* **How Do You Use Dating Apps? - Select All That Apply**: Optional - ways such as browsing, messaging, or going on dates.
+* **Are Dating Apps Easy to Use on Your Phone?**: Optional - your view on mobile usability.
+* **How Did You Most Recently Meet a Partner or Date?**: Optional - how you last met someone.
+* **How Often Do You Currently Go on Dates?**: Optional - your current dating frequency.
+* **Do You Have Children?**: Yes, No, or Prefer not to say.
+* **What Are You Looking For Right Now?**: Optional - the kind of connection you are open to.
+* **Location Notes**: Optional - how where you live affects your dating life.
+* **Additional Comments**: Optional - anything else you would like to share.
 
-* **who_uses_dating_apps** (Select One, Required: False)
-	+ This question asks if you use online dating apps.
-	+ Please select "Yes" if you have used online dating apps in the past.
-* **why_dating_apps** (Select One, Required: False)
-	+ This question asks why you use online dating apps.
-	+ Please select the reason that best describes your experience.
-* **dating_app_experience** (Select Multiple, Required: False)
-	+ This question asks about your experience with online dating apps.
-	+ Select all that apply:
-		- Yes
-		- No
-* **how_dating_app** (Select Multiple, Required: False)
-	+ This question asks how you use online dating apps.
-	+ Select all that apply:
-		- Yes
-		- No
-* **mobile_friendly** (Select One, Required: False)
-	+ This question asks if online dating apps are mobile-friendly.
-	+ Please select "Yes" if you think online dating apps are easy to use on your mobile device.
-* **survey_completed** (Select One, Required: False)
-	+ This question asks if you have completed a survey about online dating.
-	+ Please select "Yes" if you have completed a survey about online dating.
-* **age_range** (Number, Required: False)
-	+ This question asks about your age range.
-	+ Please enter your age range, e.g., 20-30.
-* **age_range_other** (Text, Required: False)
-	+ This question asks for additional details about your age range.
-	+ Please provide a brief description of your age range.
-* **gender** (Select Multiple, Required: False)
-	+ This question asks about your gender.
-	+ Select all that apply:
-		- Yes
-		- No
-* **location** (Select One, Required: False)
-	+ This question asks about your location.
-	+ Please select "Yes" if you live in a specific location.
-* **relationship_status** (Select One, Required: False)
-	+ This question asks about your relationship status.
-	+ Please select "Active" if you are in a relationship.
-* **how_long_relationship** (Select One, Required: False)
-	+ This question asks how long you have been in a relationship.
-	+ Please select "Yes" if you have been in a relationship for a specific amount of time.
-* **how_dating** (Select One, Required: False)
-	+ This question asks how you find your partner.
-	+ Please select "Yes" if you find your partner through online dating.
-* **how_dating_other** (Text, Required: False)
-	+ This question asks for additional details about how you find your partner.
-	+ Please provide a brief description.
-* **have_children** (Select One, Required: False)
-	+ This question asks if you have children.
-	+ Please select "Yes" if you have children.
-* **have_children_other** (Text, Required: False)
-	+ This question asks for additional details about having children.
-	+ Please provide a brief description.
-* **how_long_relationship_other** (Text, Required: False)
-	+ This question asks about the length of your current or previous relationship.
-	+ Please provide a brief description.
-* **dating_frequency** (Select One, Required: False)
-	+ This question asks how often you go dating.
-	+ Please select "Yes" if you go dating regularly.
-* **how_meet_partner** (Select One, Required: False)
-	+ This question asks how you meet your partner.
-	+ Please select "Yes" if you meet your partner through online dating.
-* **how_meet_partner_other** (Text, Required: False)
-	+ This question asks for additional details about meeting your partner.
-	+ Please provide a brief description.
-* **how_find_partner** (Select One, Required: False)
-	+ This question asks how you find your partner.
-	+ Please select "Yes" if you find your partner through online dating.
-* **question24** (Select One, Required: False)
-	+ This question is not clearly explained in the provided YAML fields. 
-
-Note: This guide is based on the provided YAML fields, and some fields may have unclear or unsupported business logic. Please review and adjust according to your specific requirements.
+## Before publishing
+Before you publish this survey, decide who it is for and how the data will be used, and explain that in the survey introduction. Keep the survey anonymous or, if it is not, tell participants what you will do with their answers and follow your local data-protection rules. Make demographic questions optional or include Prefer not to say options, and avoid drawing conclusions about specific apps or services from the results, since this survey reflects only the people who complete it.

@@ -1,19 +1,45 @@
 inputSchema:
   type: object
   properties:
-    title: parking_lot_inspection_form
+    title: Parking Lot Condition Inspection Form
     pages:
     - id: 1
       name: general_information
-      label: general_information
-      hint: null
+      label: Facility and Lot Name
+      hint: The property name and which lot you inspected, e.g. "Riverside Plaza – North Lot".
       type: text
       options: []
       required: true
     - id: 2
+      name: inspector_name
+      label: Inspector Name
+      hint: The person performing this inspection.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: inspection_date
+      label: Inspection Date
+      hint: The date the lot was walked.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: weather_conditions
+      label: Weather During Inspection
+      hint: Conditions affect how the surface reads, e.g. rain hides cracks.
+      type: select_one
+      options:
+      - Clear
+      - Rain
+      - Snow
+      - Icy
+      - Other
+      required: false
+    - id: 5
       name: parking_lot_condition
-      label: parking_lot_condition
-      hint: null
+      label: Pavement Surface Condition
+      hint: Overall state of asphalt or concrete across the lot.
       type: select_one
       options:
       - Excellent
@@ -21,193 +47,135 @@ inputSchema:
       - Fair
       - Poor
       required: true
-    - id: 3
-      name: parking_lot_equipment
-      label: parking_lot_equipment
-      hint: null
-      type: text
+    - id: 6
+      name: potholes_and_cracks
+      label: Potholes and Cracks Noted
+      hint: Describe location and size of potholes, alligator cracking, or trip edges.
+      type: note
       options: []
-      required: true
-    - id: 4
-      name: safety_features
-      label: safety_features
-      hint: null
-      type: select_multiple
-      options:
-      - Fire Alarms
-      - Sprinkler System
-      - Emergency Exits
-      required: true
-    - id: 5
-      name: parking_lot_cleanliness
-      label: parking_lot_cleanliness
-      hint: null
+      required: false
+    - id: 7
+      name: striping_signage
+      label: Striping and Signage Visibility
+      hint: Are stall lines, arrows, stop signs, and speed bumps clearly visible?
       type: select_one
       options:
-      - Clean
-      - Dirty
-      required: true
-    - id: 6
-      name: parking_lot_condition_2
-      label: parking_lot_condition_2
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 7
-      name: parking_lot_equipment_2
-      label: parking_lot_equipment_2
-      hint: null
-      type: text
-      options: []
+      - Clearly visible
+      - Faded
+      - Missing in places
+      - Mostly missing
       required: true
     - id: 8
-      name: safety_features_2
-      label: safety_features_2
-      hint: null
-      type: select_multiple
+      name: lighting_condition
+      label: Lighting Condition
+      hint: State of pole lights at the time of inspection.
+      type: select_one
       options:
-      - Fire Alarm System
-      - Sprinkler System
+      - All working
+      - Some outages
+      - Most lights out
       required: true
     - id: 9
-      name: parking_lot_cleanliness_2
-      label: parking_lot_cleanliness_2
-      hint: null
+      name: drainage_condition
+      label: Drainage Condition
+      hint: How water behaves on the lot after rain or snowmelt.
       type: select_one
       options:
-      - Clean
-      - Other
-      required: true
+      - Drains properly
+      - Ponding water
+      - Blocked drains
+      required: false
     - id: 10
-      name: parking_lot_condition_3
-      label: parking_lot_condition_3
-      hint: null
-      type: number
-      options: []
+      name: accessibility_features
+      label: Accessibility Features Present
+      hint: Select every accessible feature you confirmed on site.
+      type: select_multiple
+      options:
+      - Accessible spaces marked
+      - Access aisles clear
+      - Curb ramps
+      - Accessible route to entrance
+      - None observed
       required: true
     - id: 11
-      name: parking_lot_equipment_3
-      label: parking_lot_equipment_3
-      hint: null
+      name: parking_lot_equipment
+      label: Gates and Entry Equipment
+      hint: Condition of gates, arms, ticket machines, or card readers.
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: safety_features_3
-      label: safety_features_3
-      hint: null
-      type: select_multiple
-      options:
-      - Fire Alarm System
-      - Sprinkler System
-      required: true
+      name: equipment_issues
+      label: Equipment Malfunctions Noted
+      hint: List anything broken or intermittent, e.g. "exit card reader resets".
+      type: note
+      options: []
+      required: false
     - id: 13
-      name: parking_lot_cleanliness_3
-      label: parking_lot_cleanliness_3
-      hint: null
+      name: parking_lot_cleanliness
+      label: Cleanliness Rating
+      hint: General litter, debris, and oil staining across the lot.
       type: select_one
       options:
       - Clean
-      - Other
+      - Minor litter
+      - Debris or oil stains
+      - Heavily soiled
       required: true
     - id: 14
-      name: parking_lot_equipment_4
-      label: parking_lot_equipment_4
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: trash_receptacles
+      label: Trash Receptacles
+      hint: Whether bins are present and not overflowing.
+      type: select_one
+      options:
+      - Adequate
+      - Insufficient
+      - None provided
+      required: false
     - id: 15
-      name: safety_features_4
-      label: safety_features_4
-      hint: null
-      type: select_multiple
-      options:
-      - Fire Alarm System
-      - Sprinkler System
-      required: true
-    - id: 16
-      name: parking_lot_cleanliness_4
-      label: parking_lot_cleanliness_4
-      hint: null
-      type: select_one
-      options:
-      - Clean
-      - Other
-      required: true
-    - id: 17
-      name: parking_lot_equipment_5
-      label: parking_lot_equipment_5
-      hint: null
-      type: text
+      name: hazards_noted
+      label: Safety Hazards Observed
+      hint: Anything posing immediate risk — exposed rebar, broken glass, sinkholes, dead wildlife.
+      type: note
       options: []
       required: false
-    - id: 18
-      name: safety_features_5
-      label: safety_features_5
-      hint: null
-      type: select_multiple
-      options:
-      - Fire Alarm System
-      - Sprinkler System
+    - id: 16
+      name: immediate_actions
+      label: Immediate Actions Required
+      hint: What must be fixed before the lot is safe, e.g. cone off pothole row B.
+      type: note
+      options: []
       required: false
-    - id: 19
-      name: parking_lot_cleanliness_5
-      label: parking_lot_cleanliness_5
-      hint: null
+    - id: 17
+      name: follow_up_needed
+      label: Follow-Up Work Order Needed?
+      hint: Whether this inspection should generate a repair ticket.
       type: select_one
       options:
-      - Clean
-      - Other
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 18
+      name: overall_rating
+      label: Overall Inspection Result
+      hint: The inspector's verdict for this visit.
+      type: select_one
+      options:
+      - Pass
+      - Pass with observations
+      - Fail
+      required: true
+    - id: 19
+      name: photos_links
+      label: Photo Links
+      hint: Paste links to photos of damage or issues, one per line.
+      type: text
+      options: []
       required: false
     - id: 20
-      name: parking_lot_equipment_6
-      label: parking_lot_equipment_6
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Anything else worth recording from this walk-through.
       type: text
       options: []
-      required: false
-    - id: 21
-      name: safety_features_6
-      label: safety_features_6
-      hint: null
-      type: select_multiple
-      options:
-      - Fire Alarm System
-      - Sprinkler System
-      required: false
-    - id: 22
-      name: parking_lot_cleanliness_6
-      label: parking_lot_cleanliness_6
-      hint: null
-      type: select_one
-      options:
-      - Clean
-      - Other
-      required: false
-    - id: 23
-      name: parking_lot_equipment_7
-      label: parking_lot_equipment_7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: safety_features_7
-      label: safety_features_7
-      hint: null
-      type: select_multiple
-      options:
-      - Fire Alarm System
-      - Other
-      required: false
-    - id: 25
-      name: parking_lot_cleanliness_7
-      label: parking_lot_cleanliness_7
-      hint: null
-      type: select_one
-      options:
-      - Clean
-      - Other
       required: false

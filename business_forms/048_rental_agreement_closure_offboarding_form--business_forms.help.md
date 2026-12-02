@@ -1,28 +1,24 @@
-# rental_agreement_closure_offboarding_form - Help Guide
+# Rental Agreement Closure and Offboarding Form - Help Guide
+
 ## Purpose
-The "Rental Agreement Closure Offboarding Form" is a document used to formalize the closure of a rental agreement between a landlord and a tenant. This form is intended to be completed by the tenant to provide necessary information and formalize the offboarding process.
+This form formalizes the end of a rental tenancy — the vacate date, forwarding address, and mutual acknowledgment — so landlord and tenant have a shared record of the closure. It is completed by the departing tenant and acknowledged by the landlord or property manager. It collects tenancy dates, property and forwarding addresses, and dated signatures.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1.  Ensure you have all required information and necessary documents before starting the form.
-2.  Review the form carefully to understand what information is required and why.
-3.  Fill in the required fields with accurate and complete information.
+1. Enter your full legal name, the property address, your move-in date, and the confirmed move-out and key-return date.
+2. Add your reason for moving and the forwarding address where the deposit statement should be sent.
+3. Enter the signature dates for both parties, the landlord or manager's printed name, and complete the tenant acknowledgment before submitting.
 
 ## Field-by-Field Explanation
-- **Tenant Details** (`tenant_details`, text, optional): Please enter your name, address, and any other relevant contact information.
-- **Property Address** (`property_address`, text, optional): Enter the property address where the rental agreement is to be closed.
-- **Move In Date** (`move_in_date`, date, optional): If applicable, enter the date you moved into the property.
-- **Move Out Date** (`move_out_date`, date, optional): If applicable, enter the date you plan to move out of the property.
-- **Move Reason** (`move_reason`, text, optional): Provide a clear explanation for why the rental agreement is to be closed.
-- **Contact Information** (`contact_information`, text, optional): Enter any relevant contact information for yourself or your representative.
-- **Landlord Signature Date** (`landlord_signature_date`, date, optional): The date the landlord signs this form.
-- **Landlord Signature** (`landlord_signature`, note, optional): The landlord's signature, which confirms they have reviewed and agreed to close the rental agreement.
-- **Tenant Signature Date** (`tenant_signature_date`, date, optional): The date you sign this form.
-- **Tenant Signature** (`tenant_signature`, note, optional): Your signature, which confirms you have reviewed and agreed to close the rental agreement.
+* **Tenant Full Name** (`tenant_name`, text, required): As it appears on the lease; avoids mismatches with the tenancy record.
+* **Property Address** (`property_address`, text, required): Full address including unit number if applicable.
+* **Move-In Date** (`move_in_date`, date, optional): Original start of the tenancy.
+* **Move-Out Date** (`move_out_date`, date, required): When you will vacate and return keys — check your lease for notice requirements.
+* **Reason for Moving** (`move_reason`, text, optional): e.g., end of term, relocation, or early termination.
+* **Forwarding Address** (`forwarding_address`, text, optional): For deposit reconciliation and future mail — leave blank only if you will provide it separately.
+* **Landlord Signature Date** (`landlord_signature_date`, date, optional): When the landlord or manager signs.
+* **Landlord or Manager Name** (`landlord_name`, text, optional): Printed name of the acknowledging party.
+* **Tenant Signature Date** (`tenant_signature_date`, date, required): When you sign.
+* **Tenant Acknowledgment** (`tenant_acknowledgment`, select_one, required): Confirm accuracy or indicate you need to revise before confirming.
 
-## Tips
-
-- Make sure to keep a copy of this form for your records.
-- Ensure the landlord reviews and signs this form before proceeding with the rental agreement closure.
-- If you have any questions or concerns, please contact the landlord or your representative.
+## Before Publishing
+This form records a mutual understanding — it is not a substitute for legal advice and does not by itself terminate statutory notice or deposit obligations, which vary by jurisdiction and lease. Keep a signed copy for both parties, reference the original lease for notice periods, keys, and deposit handling, and store tenant personal data with limited access. Do not collect bank account numbers for deposit returns on this form; handle refunds through your normal accounting process.

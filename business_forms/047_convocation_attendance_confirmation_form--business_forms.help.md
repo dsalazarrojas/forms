@@ -1,158 +1,67 @@
 # Convocation Attendance Confirmation Form - Help Guide
+
 ## Purpose
-The Convocation Attendance Confirmation Form is used to collect information from graduating students and their guests about their attendance and participation in convocation ceremonies and events. This form helps us prepare for the events and ensures a smooth experience for everyone involved.
+
+This form confirms your attendance at your university's convocation ceremony and collects everything the organizing team needs to plan around you: your degree details, whether you will attend, your guest count, regalia sizing and pickup, accessibility needs, parking, and reception attendance. It is completed by graduating students ahead of the ceremony. The form gathers your personal and contact details so the organizers can send updates and prepare seating, catering, and accommodations.
 
 ## How To Complete This Form
-1. Carefully review each field to understand what information is required.
-2. Fill out the form completely and accurately.
-3. If you need help or clarification, refer to the field-by-field explanation below.
+
+1. Start with your name, student ID, and the contact details where you want to receive updates.
+2. Enter the degree you are receiving, your major, and any honors.
+3. Confirm whether you will attend the ceremony, then add your guest count and names.
+4. Work through the regalia, accessibility, parking, and reception sections only if they apply to you.
+5. Review your answers, enter today's date as the confirmation date, and submit.
 
 ## Field-by-Field Explanation
-* **Graduate Full Name** (Page 1, 1)
-  * A text field to input your legal name.
-  * Example: John Doe.
-  * Required: Yes
-* **Student ID Number** (Page 1, 2)
-  * A text field for your university identification number.
-  * Example: ABC123.
-  * Required: Yes
-* **Email Address** (Page 1, 3)
-  * An email address for communication purposes.
-  * Example: [john.doe@example.com](mailto:john.doe@example.com).
-  * Required: Yes
-* **Phone Number** (Page 1, 4)
-  * A text field for your primary contact number.
-  * Example: 1234567890.
-  * Required: Yes
-* **Degree Information** (Page 1, 5)
-  * A note section with no specific fields.
-  * Example: Information about your degree details.
-  * Required: No
-* **Degree Program** (Page 1, 6)
-  * A text field to input your degree program.
-  * Example: Bachelor of Science in Computer Science.
-  * Required: Yes
-* **Major** (Page 1, 7)
-  * A text field to input your major.
-  * Example: Computer Science.
-  * Required: Yes
-* **Minor** (Page 1, 8)
-  * A text field to input your minor (if applicable).
-  * Example: English.
-  * Required: No
-* **Honors or Distinction** (Page 1, 9)
-  * A select-one field with options: Summa Cum Laude, Magna Cum Laude, Cum Laude, With Honors, None.
-  * Example: None.
-  * Required: No
-* **Convocation Details** (Page 1, 10)
-  * A note section with no specific fields.
-  * Example: Information about the convocation ceremony.
-  * Required: No
-* **Convocation Date** (Page 1, 11)
-  * A date field for the date of the ceremony.
-  * Example: 2022-06-01.
-  * Required: Yes
-* **Convocation Time** (Page 1, 12)
-  * A time field for the time of the ceremony.
-  * Example: 10:00 AM.
-  * Required: Yes
-* **Venue Location** (Page 1, 13)
-  * A text field for the location of the ceremony.
-  * Example: University Hall.
-  * Required: Yes
-* **Will you attend the convocation** (Page 1, 15)
-  * A select-one field with options: Yes - I will attend, No - I will not attend.
-  * Example: Yes - I will attend.
-  * Required: Yes
-* **Number of Guests** (Page 1, 16)
-  * A number field for how many guests will accompany you.
-  * Example: 2.
-  * Required: No
-* **Guest Names** (Page 1, 17)
-  * A text field for a list of guest names.
-  * Example: John, Jane.
-  * Required: No
-* **Regalia** (Page 1, 18)
-  * A note section with no specific fields.
-  * Example: Information about regalia details.
-  * Required: No
-* **Cap and Gown Size** (Page 1, 19)
-  * A select-one field with options: XS, S, M, L, XL, XXL, XXXL.
-  * Example: S.
-  * Required: No
-* **Regalia Pickup Preference** (Page 1, 20)
-  * A select-one field with options: Pick Up on Campus, Mail to Address, Already Have.
-  * Example: Pick Up on Campus.
-  * Required: No
-* **Accessibility** (Page 1, 21)
-  * A note section with no specific fields.
-  * Example: Information about any accessibility needs.
-  * Required: No
-* **Do you have any accessibility needs** (Page 1, 22)
-  * A select-one field with options: 'True', 'False'.
-  * Example: 'True'.
-  * Required: No
-* **Accessibility Details** (Page 1, 23)
-  * A text field for any accessibility details.
-  * Example: Information about your accessibility needs.
-  * Required: No
-* **Is wheelchair access required** (Page 1, 24)
-  * A select-one field with options: 'True', 'False'.
-  * Example: 'True'.
-  * Required: No
-* **Parking** (Page 1, 25)
-  * A note section with no specific fields.
-  * Example: Information about any parking needs.
-  * Required: No
-* **Will you need parking** (Page 1, 26)
-  * A select-one field with options: 'True', 'False'.
-  * Example: 'True'.
-  * Required: No
-* **Number of Vehicles** (Page 1, 27)
-  * A number field for how many vehicles need parking.
-  * Example: 1.
-  * Required: No
-* **Is disability parking required** (Page 1, 28)
-  * A select-one field with options: 'True', 'False'.
-  * Example: 'True'.
-  * Required: No
-* **Reception** (Page 1, 29)
-  * A note section with no specific fields.
-  * Example: Information about the reception details.
-  * Required: No
-* **Will you attend the reception** (Page 1, 30)
-  * A select-one field with options: 'True', 'False', Maybe.
-  * Example: 'True'.
-  * Required: No
-* **Number of Reception Guests** (Page 1, 31)
-  * A number field for how many guests will attend the reception.
-  * Example: 2.
-  * Required: No
-* **Dietary Requirements** (Page 1, 32)
-  * A select-one field with options: None, Vegetarian, Vegan, Gluten-Free, Kosher, Halal, Other.
-  * Example: None.
-  * Required: No
-* **Contact Preferences** (Page 1, 33)
-  * A note section with no specific fields.
-  * Example: Information about your contact preferences.
-  * Required: No
-* **Preferred Contact Method** (Page 1, 34)
-  * A select-one field with options: Email, Phone, SMS.
-  * Example: Email.
-  * Required: No
-* **Additional Information** (Page 1, 35)
-  * A note section with no specific fields.
-  * Example: Any other information.
-  * Required: No
-* **Special Requests** (Page 1, 36)
-  * A text field for any special requests.
-  * Example: Information about your special requests.
-  * Required: No
-* **Additional Comments** (Page 1, 37)
-  * A text field for any other comments.
-  * Example: Any other comments.
-  * Required: No
-* **Confirmation Date** (Page 1, 38)
-  * A date field for the date of this confirmation.
-  * Example: 2022-06-01.
-  * Required: Yes
+
+- **Graduate Full Name**: Your legal name as it appears on your graduation records.
+- **Student ID Number**: Your university identification number, exactly as shown on your records.
+- **Email Address**: The email address where you want convocation updates sent.
+- **Phone Number**: The phone number where you can be reached before the ceremony.
+- **Degree Information**: A section heading — no answer needed here.
+- **Degree Program**: The full name of the degree you are receiving (for example, Bachelor of Science in Computer Science).
+- **Major**: Your primary field of study (for example, Computer Science).
+- **Minor**: Your minor, if you have one.
+- **Honors or Distinction**: Any honors that will appear on your credential, or None.
+- **Convocation Details**: A section heading — no answer needed here.
+- **Convocation Date**: The date of the ceremony.
+- **Convocation Time**: The scheduled start time of the ceremony.
+- **Venue Location**: The building or hall where the ceremony will be held.
+- **Attendance Confirmation**: A section heading — no answer needed here.
+- **Will you attend the convocation?**: Select Yes if you will attend the ceremony in person.
+- **Number of Guests**: How many guests will accompany you to the ceremony.
+- **Guest Names**: The full names of your guests, one per line.
+- **Regalia**: A section heading — no answer needed here.
+- **Cap and Gown Size**: Your regalia size from the available range.
+- **Regalia Pickup Preference**: Whether you will pick up your regalia on campus, have it mailed, or already have it.
+- **Accessibility**: A section heading — no answer needed here.
+- **Do you have any accessibility needs?**: Select Yes if you need any accommodations so the team can arrange them.
+- **Accessibility Details**: Describe the accommodations you need, such as seating or assistance.
+- **Is wheelchair access required?**: Select Yes if you or a guest need wheelchair access to the venue.
+- **Parking**: A section heading — no answer needed here.
+- **Will you need parking?**: Select Yes if you will drive to the venue.
+- **Number of Vehicles**: How many vehicles will need parking spaces.
+- **Is disability parking required?**: Select Yes if you need a disability parking space.
+- **Reception**: A section heading — no answer needed here.
+- **Will you attend the reception?**: Select whether you plan to attend the post-ceremony reception.
+- **Number of Reception Guests**: The total number of people attending the reception, including yourself.
+- **Dietary Requirements**: The option that best fits your dietary needs so the catering team can plan.
+- **Contact Preferences**: A section heading — no answer needed here.
+- **Preferred Contact Method**: How you prefer to receive updates (Email, Phone, or SMS).
+- **Additional Information**: A section heading — no answer needed here.
+- **Special Requests**: Any special requirements for your ceremony experience.
+- **Additional Comments**: Anything else you want the organizers to know.
+- **Confirmation Date**: The date you are submitting this confirmation.
+
+## Before publishing
+
+- Confirm the ceremony date, time, and venue match your institution's published schedule before sharing, and adjust the honors list and dietary options to what your university actually offers.
+- Graduates submit personal data (name, student ID, phone); make sure the form follows your institution's data-protection rules and that responses are visible only to authorized organizers.
+- Route the accessibility, parking, dietary, and guest answers to the relevant teams (registrar, catering, facilities) rather than leaving them in a single shared inbox.
+- Test the confirmation flow with a sample graduate before the ceremony, because responses drive seating, regalia, and catering counts.
+
+## Tips
+
+* Use the same name, student ID, and email that are on file with your university so your record can be matched.
+* Complete the form as soon as you receive the invitation — regalia, guest, and catering numbers are often needed early.
+* If your plans change after submitting, contact the convocation office with your name and student ID rather than resubmitting the form.

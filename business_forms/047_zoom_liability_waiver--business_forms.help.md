@@ -1,30 +1,23 @@
-# zoom_liability_waiver - Help Guide
+# Zoom Liability Waiver - Help Guide
 ## Purpose
-This form is used to collect information for a participant in a Zoom meeting or other Zoom-related activity, including contact information and emergency contact information.
+This form records a participant's acknowledgment and basic contact information for a Zoom-based activity or virtual session that carries assumed risks. It is used by organizers who run remote sessions to collect the participant's identity, session date, and emergency contact before access is granted. The form documents who submitted the acknowledgment and when.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the **Participant Name** in the text field provided.
-2. Provide the **Participant Contact Info** in the text field.
-3. Enter the **Emergency Contact Name** in the text field.
-4. Provide the **Emergency Contact Phone** in the text field.
-5. Select the **Relationship** between the participant and the emergency contact from the dropdown list.
-6. If the relationship is not listed, you can specify **Other** in the text field and enter a brief description.
-7. Enter the **Phone** number for the emergency contact in the text field.
-8. Sign and date the **Participant Signature** field as an acknowledgment of the information provided.
+1. Enter your Participant Full Name and Participant Email Address exactly as you want them recorded.
+2. Select the Activity Date for the Zoom session this waiver covers.
+3. Add your Emergency Contact Name, Emergency Contact Phone, and Emergency Contact Relationship; if you chose Other, specify the relationship and add an alternate phone if useful.
+4. Read the Acknowledgment statement carefully, select the option that reflects your decision, and submit.
 
 ## Field-by-Field Explanation
-* **Participant Name** (`Participant Name`, text, required: false): Enter the name of the participant.
-* **Participant Contact Info** (`Participant Contact Info`, text, required: false): Enter the contact information for the participant.
-* **Emergency Contact Name** (`Emergency Contact Name`, text, required: false): Enter the name of the emergency contact.
-* **Emergency Contact Phone** (`Emergency Contact Phone`, text, required: false): Enter the phone number of the emergency contact.
-* **Relationship** (`Relationship`, select_one, required: false): Select the relationship between the participant and the emergency contact from the dropdown list.
-* **Other (if not listed above)** (`Other (if not listed above)`, text, required: false): If the relationship is not listed, enter a brief description.
-* **Phone** (`Phone`, text, required: false): Enter the phone number for the emergency contact.
-* **Participant Signature** (`Participant Signature`, note, required: false): Sign and date as an acknowledgment of the information provided.
+* **Participant Full Name** (`participant_name`, `text`, required): Legal name of the person participating.
+* **Participant Email Address** (`participant_email`, `email`, required): Email used for confirmation and session access.
+* **Activity Date** (`activity_date`, `date`, required): Date of the covered Zoom session.
+* **Emergency Contact Name** (`emergency_contact_name`, `text`, required): Person to reach if you need urgent help.
+* **Emergency Contact Phone** (`emergency_contact_phone`, `text`, required): Primary phone for that contact.
+* **Emergency Contact Relationship** (`emergency_contact_relationship`, `select_one`, required): Relationship to you — Parent, Guardian, Spouse or Partner, Family Member, Friend, or Other.
+* **If Other, Specify Relationship** (`emergency_contact_relationship_other`, `text`, optional): Free-text description when Other is selected.
+* **Alternate Emergency Phone** (`alternate_emergency_phone`, `text`, optional): Secondary number for the same contact.
+* **Acknowledgment** (`acknowledgment`, `select_one`, required): Statement that you have read the description and understand risks, or that you decline to sign.
 
-## Tips
-* Make sure to enter accurate and up-to-date information for the participant and emergency contact.
-* Use a pen to sign the **Participant Signature** field.
-* If you are unsure about any information, please contact the relevant authorities for clarification.
+## Before Publishing
+This template is a general information-gathering form, not legal advice and not a guarantee of enforceability or regulatory compliance. Have counsel review the underlying waiver language for your jurisdiction, activity type, and participant age requirements before collecting signatures; electronic acknowledgments may not satisfy all local requirements. Customize the Activity Date range, explain what risks are being assumed in your activity description outside this form, limit retention of emergency contact data, and ensure you handle participant information consistent with privacy commitments for virtual sessions.

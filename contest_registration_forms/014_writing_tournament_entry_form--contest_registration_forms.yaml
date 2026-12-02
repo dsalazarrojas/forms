@@ -1,70 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: writing_tournament_entry_form
+    title: Writing Tournament Entry Registration
     pages:
     - id: 1
-      name: user_name
-      label: User Name
-      hint: null
+      name: author_name
+      label: Author Name
+      hint: Your name or pen name as it should appear in the tournament program.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Used for your entry confirmation and all tournament announcements.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Optional number for day-of-tournament logistics only.
       type: text
       options: []
       required: false
     - id: 4
-      name: entry_title
-      label: entry_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: entry_category
-      label: entry_category
-      hint: null
+      name: division
+      label: Division
+      hint: The age division you are entering; judges score within divisions.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Adult (18+)
+      - Young Adult Writer (13-17)
+      - Youth Writer (Under 13)
+      required: true
+    - id: 5
+      name: entry_category
+      label: Entry Category
+      hint: The genre or format of the piece you are submitting.
+      type: select_one
+      options:
+      - Flash Fiction
+      - Short Story
+      - Poetry
+      - Personal Essay
+      - Novel Excerpt
+      required: true
     - id: 6
-      name: story_length
-      label: story_length
-      hint: null
+      name: entry_title
+      label: Entry Title
+      hint: The title of the piece exactly as it appears on the manuscript.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: manuscript
-      label: manuscript
-      hint: null
-      type: text
+      name: word_count
+      label: Word Count
+      hint: Total words of the piece, rounded to the nearest ten.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: manuscript_upload
-      label: upload_manuscript
-      hint: null
+      name: story_summary
+      hint: Two or three sentences describing what happens, without spoiling the ending.
+      label: Story Summary
       type: text
       options: []
       required: false
     - id: 9
-      name: story
-      label: story
-      hint: null
+      name: manuscript_link
+      label: Manuscript Link
+      hint: URL to your manuscript as a PDF or document that judges can open.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 10
+      name: original_work_acknowledgment
+      label: Original Work Confirmation
+      hint: Confirm the piece is your own unpublished work and meets the tournament rules.
+      type: select_one
+      options:
+      - 'Yes, I confirm'
+      - 'No'
+      required: true

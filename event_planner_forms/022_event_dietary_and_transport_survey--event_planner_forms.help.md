@@ -1,29 +1,28 @@
-# Event Dietary and Transport Survey - Help Guide
+# Attendee Dietary And Transportation Survey - Help Guide
+
 ## Purpose
-The event_dietary_and_transport_survey form is designed for event planners and organizers to collect information about attendees' dietary needs, transportation preferences, and contact details.
+If you're joining one of our catered events, this two-minute survey makes sure there's a meal you can actually eat and a seat that gets you there. Your meal preference and dietary restrictions go straight to our caterer for headcounts and safe alternatives, while your transportation answer tells us how many shuttle seats to run. Contact details let us reach you quickly if the menu or schedule changes before the event.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Review the form sections and understand the purpose and relevance to your event.
-2. Fill out the Introduction section if you wish to provide background information about the event.
-3. In the Preferences and Needs section, select your meal preferences and dietary needs.
-4. In the Contact Information section, enter your email address, phone number, and transport time.
+1. Enter your full name and email address so we can match your answers to the guest list.
+2. Choose the meal you'd like served.
+3. Select every dietary restriction or allergy that applies - pick "No Restrictions" if none do.
+4. Describe your transportation plans, including whether you want a shuttle seat.
+5. Add any extra details we should know, then include a phone number if you're comfortable.
+6. If you asked for a shuttle, tell us your preferred departure time.
 
 ## Field-by-Field Explanation
-### Page 1: Introduction
-* **Introduction** (`intro`, `text`, optional): A brief introduction to the event, if desired.
-### Page 2: Meal Preferences
-* **Meal Preferences** (`meal_preferences`, `select_one`, optional): Select your meal preferences from the available options.
-### Page 3: Dietary Needs
-* **Dietary Needs** (`dietary_needs`, `select_multiple`, optional): Select your dietary needs from the available options.
-### Page 4: Transport Details
-* **Transport Details** (`transport_details`, `text`, optional): Enter any specific transport details.
-### Page 5: Additional Info
-* **Additional Info** (`additional_info`, `note`, optional): Enter any additional information about your transport preferences.
-### Page 6: Email
-* **Email** (`email`, `email`, optional): Enter your email address.
-### Page 7: Phone
-* **Phone** (`phone`, `text`, optional): Enter your phone number.
-### Page 8: Transport Time
-* **Transport Time** (`transport_time`, `time`, optional): Enter your transport time.
+* **Full Name**: Appears on place cards and the caterer's seating list. Required.
+* **Email Address**: Used for your confirmation and any menu or schedule changes. Required.
+* **Meal Preference**: One main-plate choice per guest. Required.
+* **Dietary Restrictions And Allergies**: Multi-select; the caterer prepares alternatives for anything listed here. Required.
+* **Transportation Needs**: A sentence about how you're getting there and whether you need our shuttle. Required.
+* **Additional Details**: Optional space for allergy severity, pickup addresses, or mobility needs.
+* **Phone Number**: Optional, but the fastest way to reach you on event day.
+* **Preferred Shuttle Time**: Only needed if you requested a shuttle seat.
+
+## Before publishing
+- Add a line stating the kitchen handles common allergens and cannot guarantee zero cross-contact, and that this survey is a preference record, not a medical document.
+- Set a submission deadline tied to your final catering count (usually 5-7 days before the event) and say what happens to late responses.
+- Confirm shuttle capacity before collecting requests, and explain how guests with early or late times outside the scheduled runs will be handled.
+- Dietary and mobility details are health-related personal data - state who sees them (caterer, drivers) and when the responses will be deleted.

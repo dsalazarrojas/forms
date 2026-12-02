@@ -1,186 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: public_seating_structure_approval_application_form
+    title: Public Seating Structure Approval Application
     pages:
     - id: 1
-      name: first_page
-      label: First Page
-      hint: null
+      name: applicant_first_name
+      label: Applicant First Name
+      hint: Legal first name of the person submitting the application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: second_page
-      label: second_page
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: applicant_last_name
+      label: Applicant Last Name
+      hint: Legal last name of the person submitting the application.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: date_of_birth
-      label: date_of_birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: time_of_birth
-      label: time_of_birth
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: email
-      hint: null
+      name: applicant_email
+      label: Email Address
+      hint: Where the reviewing agency will send the decision letter.
       type: email
       options: []
       required: true
-    - id: 7
-      name: phone_number
-      label: phone_number
-      hint: null
+    - id: 4
+      name: applicant_phone
+      label: Phone Number
+      hint: Best number to resolve questions about the application.
       type: text
       options: []
       required: true
+    - id: 5
+      name: organization
+      label: Organization or Property Owner
+      hint: The business, association, or property on whose behalf seating is proposed.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: site_address
+      label: Site Address for Proposed Seating
+      hint: Street address where the seating structure would be installed.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: seating_type
+      label: Type of Seating Structure
+      hint: Choose the structure you are requesting approval for.
+      type: select_one
+      options:
+      - Fixed benches
+      - Movable chairs and tables
+      - Bleachers or tiered seating
+      - Parklet or platform seating
+      - Low walls or seat walls that double as seating
+      - Other (describe in project description)
+      required: true
     - id: 8
-      name: first_name
-      label: first_name
-      hint: null
+      name: project_description
+      label: Project Description and Materials
+      hint: Dimensions, materials, anchoring method, and how the structure relates to adjacent right-of-way or public space.
       type: text
       options: []
       required: true
     - id: 9
-      name: last_name
-      label: last_name
-      hint: null
+      name: seating_capacity
+      label: Estimated Seating Capacity
+      hint: Total number of people the structure is designed to seat at one time.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: installation_dates
+      label: Proposed Installation Period
+      hint: Start and end dates, or "Permanent" if the structure will remain year-round.
       type: text
       options: []
       required: true
-    - id: 10
-      name: middle_name
-      label: middle_name
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 11
-      name: suffix
-      label: suffix
-      hint: null
+      name: compliance_confirmation
+      label: Accessibility and Safety Compliance
+      hint: Confirm how the design addresses accessibility, clear passage, and structural safety requirements.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: title
-      label: title
-      hint: null
-      type: text
-      options: []
+      name: supporting_documents
+      label: Supporting Documents Included
+      hint: Check what you are attaching with this submission.
+      type: select_multiple
+      options:
+      - Site plan or location drawing
+      - Design drawings or product specifications
+      - Photos or renderings
+      - Engineering or safety letter (if required)
+      - Proof of insurance or liability coverage (if required)
+      - Permission from property owner (if you are not the owner)
       required: false
     - id: 13
-      name: department
-      label: department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: job_title
-      label: job_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: manager
-      label: manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: direct_superior
-      label: direct_superior
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: reporting_line
-      label: reporting_line
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: team_members
-      label: team_members
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: seating_plan
-      label: seating_plan
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: submission_date
-      label: submission_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 21
-      name: submission_time
-      label: submission_time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 22
-      name: submission_status
-      label: submission_status
-      hint: null
+      name: agreement_ack
+      label: I certify that the information is accurate and I will not install seating before receiving written approval.
+      hint: Installation without approval may require removal at your expense.
       type: select_one
       options:
-      - approved
-      - pending
-      - denied
+      - I certify and agree
       required: true
-    - id: 23
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: approval_date
-      label: approval_date
-      hint: null
-      type: date
-      options: []
-      required: false

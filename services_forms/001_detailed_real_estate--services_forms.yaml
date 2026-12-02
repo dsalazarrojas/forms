@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: Detailed Real Estate
+    title: Real Estate Client Contact and Follow-up Tracker
     pages:
     - id: 1
       name: intial_contact
       label: Initial Contact
-      hint: null
+      hint: Name or details of the person making first contact
       type: text
       options: []
       required: false
     - id: 2
       name: contact_type
       label: Contact Type
-      hint: null
+      hint: Select how this lead made first contact
       type: select_one
       options:
       - First Contact
@@ -24,7 +24,7 @@ inputSchema:
     - id: 3
       name: first_contact_date
       label: First Contact Date
-      hint: null
+      hint: Date the first contact was made
       type: date
       options: []
       required: false
@@ -43,7 +43,7 @@ inputSchema:
     - id: 5
       name: first_contact_source
       label: Source of First Contact
-      hint: null
+      hint: Select how the lead first reached you
       type: select_one
       options:
       - Email
@@ -55,21 +55,21 @@ inputSchema:
     - id: 6
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Lead's phone number
       type: text
       options: []
       required: false
     - id: 7
       name: email
       label: Email
-      hint: null
+      hint: Lead's email address
       type: email
       options: []
       required: false
     - id: 8
       name: contact_method
       label: Contact Method
-      hint: null
+      hint: Preferred way to reach the lead
       type: select_one
       options:
       - Voice
@@ -79,7 +79,7 @@ inputSchema:
     - id: 9
       name: lead_source
       label: Lead Source
-      hint: null
+      hint: Select where this lead came from
       type: select_one
       options:
       - Realtor Website
@@ -93,63 +93,63 @@ inputSchema:
     - id: 10
       name: agent_name
       label: Agent Name
-      hint: null
+      hint: Realtor handling this client
       type: text
       options: []
       required: false
     - id: 11
       name: agent_email
       label: Agent Email
-      hint: null
+      hint: Realtor's email address
       type: email
       options: []
       required: false
     - id: 12
       name: agent_phone_number
       label: Agent Phone Number
-      hint: null
+      hint: Realtor's phone number
       type: text
       options: []
       required: false
     - id: 13
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Name of the main contact person
       type: text
       options: []
       required: false
     - id: 14
       name: contact_person_phone
       label: Contact Person Phone Number
-      hint: null
+      hint: Contact person's phone number
       type: text
       options: []
       required: false
     - id: 15
       name: agent_note
       label: Agent Note
-      hint: null
+      hint: Notes on the agent's interactions with the client
       type: text
       options: []
       required: false
     - id: 16
       name: contact_note
       label: Contact Note
-      hint: null
+      hint: Notes from the contact itself
       type: text
       options: []
       required: false
     - id: 17
       name: realtor_note
       label: Realtor Note
-      hint: null
+      hint: Internal notes for the realtor
       type: text
       options: []
       required: false
     - id: 18
-      name: contact_type
+      name: follow_up_type
       label: Follow-up Type
-      hint: null
+      hint: Select which follow-up this is
       type: select_one
       options:
       - First Follow-up
@@ -160,7 +160,7 @@ inputSchema:
     - id: 19
       name: follow_up_frequency
       label: Follow-up Frequency
-      hint: How often prophets do you follow up?
+      hint: How often do you plan to follow up?
       type: select_one
       options:
       - Weekly
@@ -171,7 +171,7 @@ inputSchema:
     - id: 20
       name: follow_up_source
       label: Source of Follow-up
-      hint: null
+      hint: Select the channel used for the follow-up
       type: select_one
       options:
       - Email
@@ -182,7 +182,7 @@ inputSchema:
     - id: 21
       name: follow_up_method
       label: Follow-up Method
-      hint: null
+      hint: Select how the follow-up was made
       type: select_one
       options:
       - Voice
@@ -190,9 +190,9 @@ inputSchema:
       - Text
       required: false
     - id: 22
-      name: lead_source
+      name: follow_up_lead_source
       label: Follow-up Source
-      hint: null
+      hint: Select where the follow-up contact originated
       type: select_one
       options:
       - Realtor Website
@@ -206,21 +206,21 @@ inputSchema:
     - id: 23
       name: follow_up_person
       label: Follow-up Person
-      hint: null
+      hint: Name of the person who made the follow-up
       type: text
       options: []
       required: false
     - id: 24
       name: follow_up_person_phone
       label: Follow-up Person Phone Number
-      hint: null
+      hint: Follow-up person's phone number
       type: text
       options: []
       required: false
     - id: 25
       name: follow_up_note
       label: Follow-up Note
-      hint: null
+      hint: Notes from the follow-up
       type: text
       options: []
       required: false

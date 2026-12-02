@@ -1,85 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: sports_event_participation_release_form
+    title: Sports Event Participation Release Form
     pages:
     - id: 1
       name: participant_name
-      label: participant_name
-      hint: null
+      label: Participant's Full Name
+      hint: Enter the participant's full name as it should appear on event records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: parent_or_guardian
-      label: parent_or_guardian
-      hint: null
-      type: text
+      name: participant_dob
+      label: Participant's Date of Birth
+      hint: Select the participant's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: emergency_contact_info
-      label: emergency_contact
-      hint: null
+      name: parent_or_guardian
+      label: Parent or Guardian
+      hint: If the participant is under 18, enter the full name of the parent or legal guardian giving consent.
       type: text
       options: []
       required: false
     - id: 4
-      name: participant_dob
-      label: date_of_birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
       name: participant_address
-      label: participant_address
-      hint: null
+      label: Participant's Address
+      hint: Enter the participant's home address, including city and state.
       type: text
       options: []
       required: false
-    - id: 6
+    - id: 5
       name: participant_email
-      label: participant_email
-      hint: null
+      label: Participant's Email
+      hint: Enter an email address where the participant can be reached.
       type: email
       options: []
       required: false
-    - id: 7
+    - id: 6
       name: participant_phone
-      label: participant_phone
-      hint: null
+      label: Participant's Phone Number
+      hint: Enter a phone number where the participant can be reached on the day of the event.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: medical_conditions
+      label: Medical Conditions or Allergies
+      hint: List any medical conditions, allergies, or medications that event staff should know about. This helps staff keep the participant safe during the event.
       type: text
       options: []
       required: false
     - id: 8
-      name: participant_medical
-      label: participant_medical
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the full name of the person to contact in an emergency during the event.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Select how this person is related to the participant.
+      type: select_one
+      options:
+      - Parent/Guardian
+      - Sibling
+      - Spouse
+      - Other relative
+      - Friend
+      - Other
+      required: true
+    - id: 10
+      name: emergency_contact_phone
+      label: Emergency Contact Phone Number
+      hint: Enter a phone number where the emergency contact can be reached during the event.
+      type: text
+      options: []
+      required: true
+    - id: 11
       name: risk_acknowledgement
-      label: risk_acknowledgement
-      hint: null
+      label: Risk Acknowledgement
+      hint: Participation in sports events involves inherent risks, including the risk of injury. By submitting this form you acknowledge these risks and agree to follow the event's safety rules and the instructions of event staff.
       type: note
       options: []
       required: false
-    - id: 10
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
+    - id: 12
+      name: risk_acknowledgement_agreement
+      label: I Have Read and Understand the Risk Acknowledgement
+      hint: Select "Yes, I agree" to confirm that you (and, if the participant is a minor, the parent or guardian) have read and understood the risk acknowledgement above.
       type: select_one
       options:
-      - emergency contact
-      - emergency contact 2
-      - emergency contact 3
+      - Yes, I agree
+      - No, I do not agree
       required: true
-    - id: 11
-      name: emergency_contact_info
-      label: emergency_contact_info
-      hint: null
-      type: text
-      options: []
-      required: false

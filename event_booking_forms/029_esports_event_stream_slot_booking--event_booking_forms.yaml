@@ -1,120 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: esports_event_stream_slot_booking
+    title: Esports Event Stream Slot Booking
     pages:
     - id: 1
-      name: slot_booking
-      label: Slot Booking
-      hint: null
+      name: requester_name
+      label: Your Name
+      hint: Name of the organizer or staff member requesting this stream slot.
       type: text
       options: []
       required: true
     - id: 2
-      name: game_name
-      label: game_name
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where the schedule team sends confirmation or conflict notices about your slot.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: streamer_name
-      label: streamer_name
-      hint: null
+      name: game_title
+      label: Game Title
+      hint: Official title of the game featured in this slot.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: platform_name
-      label: platform_name
-      hint: null
+      name: streamer_name
+      label: Streamer or Team Name
+      hint: The channel, caster, or team that will host the stream.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
+      name: streaming_platform
+      label: Streaming Platform
+      hint: Where the slot will be broadcast live.
+      type: select_one
+      options:
+      - Twitch
+      - YouTube Live
+      - Kick
+      - Facebook Gaming
+      - Other (describe in notes)
+      required: true
+    - id: 6
       name: booking_date
-      label: booking_date
-      hint: null
+      label: Slot Date
+      hint: Calendar date you want for this broadcast.
       type: date
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 7
       name: booking_time
-      label: booking_time
-      hint: null
+      label: Start Time
+      hint: Requested start time in the event's local time zone as published on the main schedule.
       type: time
       options: []
-      required: false
-    - id: 7
-      name: slot_duration
-      label: slot_duration
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: streamers
-      label: Streamers
-      hint: null
-      type: select_multiple
+      name: slot_duration
+      label: Slot Duration
+      hint: How long you need the stream window. Slots longer than two hours need organizer approval.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - 30 minutes
+      - 1 hour
+      - 90 minutes
+      - 2 hours
+      - Longer than 2 hours (needs approval)
+      required: true
     - id: 9
-      name: platforms
-      label: Platforms
-      hint: null
-      type: select_multiple
+      name: segment_type
+      label: Segment Type
+      hint: What kind of content this slot will feature, so the schedule can group similar segments.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Gameplay showcase
+      - Tournament match
+      - Interview or panel
+      - Community night
+      - Other
       required: false
     - id: 10
-      name: event_schedule
-      label: Event Schedule
-      hint: null
+      name: production_needs
+      label: Production Needs
+      hint: Select everything your segment requires from the production crew.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Commentary desk
+      - Overlay and graphics
+      - Replay support
+      - On-site camera
+      - No production support needed
       required: false
     - id: 11
       name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: phone
-      label: Phone
-      hint: null
+      label: Special Requests or Notes
+      hint: Anything the schedule team should know - co-streams, stage requirements, or setup time needed before going live.
       type: text
       options: []
       required: false
-    - id: 14
-      name: game_platforms
-      label: Game Platforms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: game_streamers
-      label: Game Streamers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 12
+      name: phone
+      label: Phone Number
+      hint: Optional day-of contact in case a slot runs long or equipment fails.
+      type: text
+      options: []
       required: false

@@ -1,45 +1,32 @@
 # Research Study Group Availability - Help Guide
+
 ## Purpose
-The "Research Study Group Availability" form is designed to gather information from research group members about their availability and preferences for meetings.
+This form collects the availability of members in a research study group so the coordinator can schedule meetings and research sessions that most people can attend. It is filled out by study group members, who provide their preferred days, times, and meeting format. The form also gathers the group's availability window, preferred session length and frequency, and research goals so the coordinator can plan the term ahead.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-*   Go through each page and fill out the fields as needed.
-*   The form is divided into several pages, each covering different aspects of the research group's availability and preferences.
-*   Fill out the fields as accurately and concisely as possible, and make sure to answer all required fields.
-*   When you're done, review your answers carefully before submitting the form.
+Enter your name and contact details first, then select the days and time that suit you. Choose your preferred meeting format, set the start and end dates of your availability, and finish with any details about the sessions you would like to run.
 
 ## Field-by-Field Explanation
 
-*   **Member Schedules** (<member_schedules>): This field is not directly used in this form, as it seems to be a placeholder for a different type of field. You can ignore it.
-*   **Meeting Formats** (<meeting_formats>): Select the formats in which you are available to meet. You can choose from "Yes" or "No".
-*   **Contact Details** (<contact_details>): Please enter your contact details, including your email and phone number. This will help the project coordinator get in touch with you.
-*   **Preferred Meeting Time** (<preferred_meeting_time>): Enter your preferred meeting time. This is a date field, so make sure to use the correct format (YYYY-MM-DD).
-*   **Start Date** (<start_date>): Enter the start date of your availability. This is also a date field, so use the correct format (YYYY-MM-DD).
-*   **End Date** (<end_date>): Enter the end date of your availability. Again, use the correct format (YYYY-MM-DD).
-*   **Preferred Meeting Days** (<preferred_meeting_days>): Select the days you are available to meet. You can choose from "Yes" or "No".
-*   **Research Session Details** (<research_session_details>): Enter any additional details about your research sessions.
-*   **Research Session Time** (<research_session_time>): Enter the time of your research sessions.
-*   **Preferred Meeting Format** (<preferred_meeting_format>): Select the format you prefer for your meetings. You can choose from "Yes" or "No".
-*   **Meeting Location** (<meeting_location>): Enter the location where you would like to meet.
-*   **Research Session Length** (<research_session_length>): Enter the length of your research sessions.
-*   **Preferred Meeting Time** (<preferred_meeting_time>): Enter your preferred meeting time. This is a time field, so make sure to use the correct format (HH:MM).
-*   **Member Email** (<member_email>): Please enter your email address.
-*   **Member Phone** (<member_phone>): Enter your phone number.
-*   **Member Notes** (<member_notes>): Enter any additional notes about yourself.
-*   **Meeting Notes** (<meeting_notes>): Enter any notes about your meetings.
-*   **Lab Meeting Schedule** (<lab_meeting_schedule>): Enter your lab meeting schedule.
-*   **Lab Meeting Details** (<lab_meeting_details>): Enter any additional details about your lab meetings.
-*   **Lab Meeting Format** (<lab_meeting_format>): Select the format of your lab meetings. You can choose from "Yes" or "No".
-*   **Research Session Frequency** (<research_session_frequency>): Enter the frequency of your research sessions.
-*   **Research Session Frequency Details** (<research_session_frequency_details>): Enter any additional details about your research session frequency.
-*   **Meeting Day** (<meeting_day>): Select the days you are available to meet. You can choose from "Yes" or "No".
-*   **Meeting Time** (<meeting_time>): Enter the time of your meetings. This is a time field, so make sure to use the correct format (HH:MM).
-*   **Coordinator Email** (<coordinator_email>): Please enter the email address of the project coordinator.
+* **Member Name (Page 1)**: Enter your full name.
+* **Member Email (Page 1)**: Enter your email address so the coordinator can reach you.
+* **Member Phone (Page 1)**: Enter a phone number where you can be reached.
+* **Preferred Meeting Days (Page 1)**: Select the days of the week you are available to meet.
+* **Preferred Meeting Time (Page 1)**: Enter the time of day that works best for you.
+* **Preferred Meeting Format (Page 2)**: Select whether you prefer to meet in person, online, or a mix.
+* **Meeting Location (Page 2)**: Enter the room or location where you would like to meet in person.
+* **Availability Start Date (Page 2)**: Enter the date your availability for the study group begins.
+* **Availability End Date (Page 2)**: Enter the date your availability for the study group ends.
+* **Research Session Frequency (Page 3)**: Describe how often you would like to hold research sessions, such as weekly or twice a month.
+* **Research Session Length (Page 3)**: Enter how long each research session should last, such as 60 or 90 minutes.
+* **Research Session Details (Page 3)**: Describe the research topics or goals you want the study group to cover.
+* **Coordinator Email (Page 3)**: Enter the email address of the study group coordinator.
+* **Member Notes (Page 3)**: Add any other details about your schedule or preferences.
 
-**Tips**
+## Before publishing
+This form collects personal schedule information from group members. Before publishing, tell members how their availability data will be stored and who can see it, and follow your institution's policy for personal data. Confirm your term dates with the department before you set the availability start and end dates, and review the collected availability before the first scheduling email so the coordinator can plan a meeting time that works for the whole group.
 
-*   Make sure to answer all required fields.
-*   Be as accurate and concise as possible when filling out the form.
-*   Review your answers carefully before submitting the form.
+## Tips
+* Submit your availability as early as possible so the coordinator can schedule sessions before the term fills up.
+* Select more than one preferred day if your schedule is flexible.
+* Use the Member Notes field to flag any time conflicts you expect later in the term.

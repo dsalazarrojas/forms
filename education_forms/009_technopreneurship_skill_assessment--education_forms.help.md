@@ -1,65 +1,42 @@
-# Technopreneurship Skill Assessment - Help Guide
+# Technopreneurship Skill Assessment
 
 ## Purpose
-The Technopreneurship Skill Assessment is a tool to help you evaluate your skills and experiences in areas relevant to technopreneurship. It is designed to provide a focused assessment of your technical, business, and creative skills, helping you identify areas of strength and weakness. 
 
-## How To Complete This Form
-1. Read each question carefully and choose the answer that best reflects your level of experience or proficiency.
-2. Select multiple options for questions where applicable.
-3. Provide honest and accurate responses.
+This form is a self-assessment for people interested in technopreneurship, which combines technology skills with entrepreneurship. Students, program applicants, and participants in innovation or startup programs use it to rate their current skills across technical, business, and leadership areas. The form collects your education and experience background and your self-ratings on skills such as business planning, financial management, risk management, innovation, and teamwork.
 
-## Field-by-Field Explanation
+## Before you start
 
-* **Education Background**: Please describe your educational background relevant to technopreneurship.
-	+ This question is meant to gauge your level of education in fields related to technopreneurship, such as computer science, business, or entrepreneurship.
-* **Technopreneurship Background**: Please indicate whether you have experience in technopreneurship fields.
-	+ This question helps to identify your level of involvement in technopreneurship fields, such as tech entrepreneurship or innovation.
-* **Leadership Experience**: Please indicate whether you have leadership experience in technopreneurship fields.
-	+ This question is meant to gauge your level of leadership experience in technopreneurship fields, such as team management or decision-making.
-* **Skills Acquisition**: Please indicate whether you have experience acquiring new skills in technopreneurship fields.
-	+ This question helps to identify your ability to learn and acquire new skills relevant to technopreneurship.
-* **Innovation**: Please indicate whether you have experience innovating in technopreneurship fields.
-	+ This question is meant to gauge your ability to innovate and introduce new ideas in technopreneurship fields.
-* **Problem Solving**: Please select multiple options for your level of experience in problem-solving in technopreneurship fields.
-	+ This question helps to identify your ability to analyze and solve problems in technopreneurship fields.
-* **Business Planning**: Please select a single option for your level of experience in business planning in technopreneurship fields.
-	+ This question is meant to gauge your ability to create and execute business plans in technopreneurship fields.
-* **Financial Management**: Please select multiple options for your level of experience in financial management in technopreneurship fields.
-	+ This question helps to identify your ability to manage finances in technopreneurship fields.
-* **Risk Management**: Please select a single option for your level of experience in risk management in technopreneurship fields.
-	+ This question is meant to gauge your ability to assess and mitigate risks in technopreneurship fields.
-* **Decision Making**: Please select multiple options for your level of experience in decision making in technopreneurship fields.
-	+ This question helps to identify your ability to make informed decisions in technopreneurship fields.
-* **Communication**: Please select a single option for your level of experience in communication in technopreneurship fields.
-	+ This question is meant to gauge your ability to effectively communicate in technopreneurship fields.
-* **Time Management**: Please select a single option for your level of experience in time management in technopreneurship fields.
-	+ This question helps to identify your ability to prioritize tasks and manage your time effectively.
-* **Team Management**: Please select a single option for your level of experience in team management in technopreneurship fields.
-	+ This question is meant to gauge your ability to lead and manage teams in technopreneurship fields.
-* **Adaptability**: Please select multiple options for your level of experience in adaptability in technopreneurship fields.
-	+ This question helps to identify your ability to adapt to new situations and environments.
-* **Collaboration**: Please select multiple options for your level of experience in collaboration in technopreneurship fields.
-	+ This question helps to identify your ability to work effectively with others in technopreneurship fields.
-* **Critical Thinking**: Please select multiple options for your level of experience in critical thinking in technopreneurship fields.
-	+ This question helps to identify your ability to analyze and evaluate information in technopreneurship fields.
-* **Resource Allocation**: Please select a single option for your level of experience in resource allocation in technopreneurship fields.
-	+ This question is meant to gauge your ability to allocate resources effectively.
-* **Conflict Management**: Please select a single option for your level of experience in conflict management in technopreneurship fields.
-	+ This question is meant to gauge your ability to manage conflicts and disagreements.
-* **Negotiation**: Please select multiple options for your level of experience in negotiation in technopreneurship fields.
-	+ This question helps to identify your ability to negotiate effectively.
-* **Strategic Thinking**: Please select multiple options for your level of experience in strategic thinking in technopreneurship fields.
-	+ This question helps to identify your ability to think strategically.
-* **Emotional Intelligence**: Please select multiple options for your level of experience in emotional intelligence in technopreneurship fields.
-	+ This question helps to identify your ability to understand and manage emotions.
-* **Adaptable**: Please select multiple options for your level of experience in adaptability in technopreneurship fields.
-	+ This question helps to identify your ability to adapt to new situations.
-* **Self-Directed**: Please select multiple options for your level of experience in self-directed learning in technopreneurship fields.
-	+ This question helps to identify your ability to learn and develop skills independently.
-* **Continuous Learning**: Please select multiple options for your level of experience in continuous learning in technopreneurship fields.
-	+ This question helps to identify your ability to learn and adapt to new situations.
+Rate yourself honestly rather than how you think others would rate you. Your current level is the most useful result for building a personal development plan.
 
-## Tips
-1. Be honest and accurate with your responses.
-2. Select the option that best reflects your level of experience or proficiency.
-3. If you are unsure about any question, use your best judgment or seek clarification.
+## Completing the form
+
+Work through the fields in order. Each skill is rated on the same four-point scale, where Novice means limited or no experience, Developing means building the skill with support, Proficient means you can work independently, and Advanced means you can lead or teach others in it.
+
+* **Full Name** (optional): Your name, if you would like to include it. You can leave this blank for an anonymous assessment.
+* **Education Background** (required): Briefly describe your education background, especially in technology, business, or entrepreneurship.
+* **Technopreneurship Experience** (optional): Describe any experience starting, working in, or supporting technology ventures.
+* **Leadership** (required): Rate your ability to lead teams and initiatives.
+* **Innovation** (required): Rate your ability to generate new ideas and approaches.
+* **Problem Solving** (required): Rate your ability to analyze and resolve problems.
+* **Business Planning** (required): Rate your ability to create and execute business plans.
+* **Financial Management** (required): Rate your ability to manage budgets, costs, and finances.
+* **Risk Management** (required): Rate your ability to identify and mitigate risks.
+* **Marketing and Sales** (required): Rate your ability to market a product or service and win customers.
+* **Communication** (required): Rate your ability to communicate clearly with teams, customers, and partners.
+* **Team Collaboration** (required): Rate your ability to work effectively within a team.
+* **Adaptability** (required): Rate your ability to adjust when circumstances change.
+* **Strategic Thinking** (required): Rate your ability to think long term and set direction.
+* **Decision Making** (required): Rate your ability to make sound decisions under uncertainty.
+* **Self-Directed Learning** (required): Rate your ability to learn new skills independently.
+* **Additional Notes** (optional): Add anything else relevant to your assessment.
+
+Before submitting, make sure every skill rating reflects your current level, since the ratings are the main output of this assessment.
+
+## Before publishing
+
+Review the following before making this form live:
+
+- How results are used: this is a self-assessment, not a validated psychometric or aptitude test. Do not use it as the sole basis for admissions, hiring, or funding decisions, and do not claim it measures job readiness or startup success with any precision. Describe how responses will be used in the form description so participants know what to expect.
+- Confidentiality: if participants submit names, confirm whether responses will be shared with instructors, mentors, or program staff, and give participants the option to submit anonymously if that fits your program.
+- Scale consistency: the four-point scale (Novice, Developing, Proficient, Advanced) applies to every skill field. If your program prefers a different scale, update all skill options together so the answers stay comparable.
+- Follow-up: decide how the results feed a personal development plan or curriculum. If the assessment informs program placement, confirm the data is routed to the right people and retained according to your institution's policy.

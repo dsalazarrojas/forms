@@ -5,259 +5,155 @@ inputSchema:
     pages:
     - id: 1
       name: farmer_name
-      label: Farmer Name
-      hint: null
+      label: Your name
+      hint: Optional. Enter your name only if you would like the supplier to follow up with you.
       type: text
       options: []
       required: false
     - id: 2
       name: feed_type
-      label: Feed Type
-      hint: null
+      label: What type of feed do you purchase from this supplier?
+      hint: Select the feed type that best matches what you buy most often.
       type: select_one
       options:
       - Grain
       - Hay
       - Silage
-      required: false
+      - Pellets
+      - Mineral mix
+      - Other
+      required: true
     - id: 3
-      name: rating_quality
-      label: Feed Quality Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: delivery_service
-      label: Delivery Service
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: communication_effectiveness
-      label: Communication Effectiveness
-      hint: null
-      type: select_multiple
+      name: feed_quality_rating
+      label: How would you rate the overall quality of the feed?
+      hint: Consider freshness, condition, and how well the feed performs for your animals.
+      type: select_one
       options:
       - Excellent
       - Good
       - Fair
       - Poor
-      required: false
-    - id: 6
-      name: timeliness
-      label: Timeliness
-      hint: null
+      required: true
+    - id: 4
+      name: quality_consistency
+      label: How consistent is the feed quality between deliveries?
+      hint: Think about whether each batch matches the last one.
       type: select_one
       options:
-      - Always On Time
-      - Usually On Time
-      - Sometimes Late
-      - Rarely On Time
+      - Very consistent
+      - Mostly consistent
+      - Somewhat inconsistent
+      - Very inconsistent
+      required: true
+    - id: 5
+      name: delivery_timeliness
+      label: How often do deliveries arrive on time?
+      hint: Consider the scheduled delivery windows you have agreed on with the supplier.
+      type: select_one
+      options:
+      - Always on time
+      - Usually on time
+      - Sometimes late
+      - Often late
+      required: true
+    - id: 6
+      name: delivery_flexibility
+      label: How flexible is the supplier with delivery schedules?
+      hint: Consider how easily you can change an order time or quantity.
+      type: select_one
+      options:
+      - Very flexible
+      - Somewhat flexible
+      - Not flexible
       required: false
     - id: 7
       name: price_fairness
-      label: Price Fairness
-      hint: null
-      type: select_multiple
+      label: How fair do you consider the feed prices?
+      hint: Consider value for money relative to other suppliers you have used.
+      type: select_one
       options:
       - Excellent
       - Good
       - Fair
       - Poor
-      required: false
+      required: true
     - id: 8
-      name: delivery_cost
-      label: Delivery Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: communication_frequency
-      label: Communication Frequency
-      hint: null
+      name: communication_effectiveness
+      label: How effective is the supplier's communication with you?
+      hint: Consider how clearly they share order updates, availability, and price changes.
       type: select_one
       options:
-      - Frequently Enough
-      - Usually Enough
-      - Rarely Enough
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 9
+      name: communication_frequency
+      label: How often does the supplier keep you informed?
+      hint: Consider updates about stock, pricing, or delivery changes between orders.
+      type: select_one
+      options:
+      - Frequently enough
+      - Usually enough
+      - Rarely enough
       - Never
       required: false
     - id: 10
       name: customer_service
-      label: Customer Service
-      hint: null
+      label: How responsive is the supplier's customer service?
+      hint: Consider how quickly they answer questions and handle issues.
       type: select_one
       options:
       - Excellent
       - Good
       - Fair
       - Poor
-      required: false
+      required: true
     - id: 11
-      name: timeliness_punctuality
-      label: Timeliness / Punctuality
-      hint: null
+      name: issue_resolution
+      label: How satisfied are you with how problems or complaints are resolved?
+      hint: Consider the last time you raised a problem, if any.
       type: select_one
       options:
-      - Always On Time
-      - Usually On Time
-      - Sometimes Late
-      - Rarely On Time
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
       required: false
     - id: 12
-      name: communication_effectiveness
-      label: Communication Effectiveness
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 13
-      name: price_fairness_punctuality
-      label: Price Fairness / Punctuality
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 14
-      name: delivery_flexibility
-      label: Delivery Flexibility
-      hint: null
+      name: overall_satisfaction
+      label: Overall, how satisfied are you with this supplier?
+      hint: Give an overall rating of your experience as a customer.
       type: select_one
       options:
-      - Always On Time
-      - Usually On Time
-      - Sometimes Late
-      - Rarely On Time
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 13
+      name: would_recommend
+      label: Would you recommend this supplier to other livestock operations?
+      hint: Select the option that best matches your recommendation.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 14
+      name: delivery_cost
+      label: Approximate delivery cost for your most recent order
+      hint: Optional. Enter the delivery charge in your local currency if you remember it.
+      type: number
+      options: []
       required: false
     - id: 15
-      name: communication_frequency_punctuality
-      label: Communication Frequency / Punctuality
-      hint: null
-      type: select_one
-      options:
-      - Frequently Enough
-      - Usually Enough
-      - Rarely Enough
-      - Never
-      required: false
-    - id: 16
-      name: delivery_cost_fairness
-      label: Delivery Cost Fairness
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 17
-      name: customer_friendlyness
-      label: Customer Friendlyness
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 18
-      name: timeliness
-      label: On Time
-      hint: null
-      type: select_one
-      options:
-      - Always On Time
-      - Usually On Time
-      - Sometimes Late
-      - Rarely On Time
-      required: false
-    - id: 19
-      name: quality_punctuality
-      label: Quality / Punctuality
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 20
-      name: timeliness_adequacy
-      label: Timeliness / Adequacy
-      hint: null
-      type: select_one
-      options:
-      - Always On Time
-      - Usually On Time
-      - Sometimes Late
-      - Rarely On Time
-      required: false
-    - id: 21
-      name: quality_friendlyness
-      label: Quality / Friendlyness
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 22
-      name: timeliness_efficacy
-      label: Timeliness / Efficacy
-      hint: null
-      type: select_one
-      options:
-      - Always On Time
-      - Usually On Time
-      - Sometimes Late
-      - Rarely On Time
-      required: false
-    - id: 23
-      name: delivery_punctuality
-      label: Delivery / Punctuality
-      hint: null
-      type: select_one
-      options:
-      - Always On Time
-      - Usually On Time
-      - Sometimes Late
-      - Rarely On Time
-      required: false
-    - id: 24
-      name: price_friendlyness
-      label: Price / Friendlyness
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 25
-      name: communication_efficacy
-      label: Communication / Efficacy
-      hint: null
-      type: select_one
-      options:
-      - Frequently Enough
-      - Usually Enough
-      - Rarely Enough
-      - Never
+      name: comments
+      label: Additional comments
+      hint: Optional. Share any other feedback about the supplier's products or service.
+      type: text
+      options: []
       required: false

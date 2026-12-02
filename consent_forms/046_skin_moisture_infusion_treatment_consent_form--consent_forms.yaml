@@ -1,63 +1,63 @@
 inputSchema:
   type: object
   properties:
-    title: skin_moisture_infusion_treatment_consent_form
+    title: Skin Moisture Infusion Treatment Consent Form
     pages:
     - id: 1
-      name: skin_moisture_infusion_treatment_consent_form_details
-      label: skin_moisture_infusion_treatment_consent_form_details
-      hint: null
+      name: client_full_name
+      label: Full Name
+      hint: Your legal name, identifying who is giving consent for the treatment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: client_details
-      label: client_details
-      hint: null
+      label: Contact Information
+      hint: Phone or email used for appointment confirmation and aftercare follow-up.
       type: text
       options: []
       required: false
     - id: 3
       name: health_information
-      label: health_information
-      hint: null
+      label: Health and Allergy Disclosure
+      hint: List allergies, skin conditions, pregnancy, or medications that could affect treatment; write "none" if not applicable.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: consent
-      label: consent
-      hint: null
+      label: Consent Decision
+      hint: Select "I consent" only after the procedure and its possible effects have been explained to you.
       type: select_one
       options:
       - I consent
       - I do not consent
-      required: false
+      required: true
     - id: 5
       name: signed_by
-      label: signed_by
-      hint: null
+      label: Client Signature (Type Your Full Name)
+      hint: Typing your full name confirms you received and understood the explanation of the procedure.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: signature
-      label: signature
-      hint: null
+      label: Date of Signature
+      hint: The date consent was given.
       type: date
       options: []
       required: false
     - id: 7
       name: esthetician_signature
-      label: esthetician_signature
-      hint: null
+      label: Esthetician Signature
+      hint: Completed by the practitioner to confirm questions were answered before service.
       type: text
       options: []
       required: false
     - id: 8
       name: esthetician_name
-      label: esthetician_name
-      hint: null
+      label: Esthetician Name
+      hint: Documents which professional performed the treatment.
       type: text
       options: []
       required: false

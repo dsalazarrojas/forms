@@ -1,207 +1,222 @@
 inputSchema:
   type: object
   properties:
-    title: salon_rebooking_behavior_survey
+    title: Salon Client Rebooking Behavior Survey
     pages:
     - id: 1
       name: salon_rebooking_behavior_survey_1_page
-      label: first_page
-      hint: null
-      type: text
+      label: About This Survey
+      hint: Help us make booking your next visit easier. This takes about three minutes, and your answers shape how we handle reminders, online booking, and front-desk rebooking.
+      type: note
       options: []
       required: false
     - id: 2
       name: rebooking_habits
-      label: rebooking_habits
-      hint: null
+      label: How You Usually Book
+      hint: Select every way you have booked an appointment with us in the past year.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Rebooked at the front desk during my visit
+      - Called or texted after leaving
+      - Online booking website
+      - Walked in without an appointment
+      - Through social media
+      required: true
     - id: 3
       name: rebooking_motivations
-      label: rebooking_motivations
-      hint: null
+      label: What Makes You Rebook Sooner
+      hint: Select every factor that prompts you to book your next visit earlier.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - My stylist recommends a timeframe
+      - A special occasion is coming up
+      - Limited appointment availability
+      - A reminder from the salon
+      - A discount or promotion
       required: false
     - id: 4
       name: rebooking_preferences
-      label: rebooking_preferences
-      hint: null
+      label: Preferred Booking Channels
+      hint: Select every channel you would happily use to book or rebook.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - In person at the front desk
+      - Phone call
+      - Text message
+      - Mobile app
+      - Website
+      - Social media messaging
       required: false
     - id: 5
       name: note
-      label: note
-      hint: null
+      label: Privacy Note
+      hint: Your answers are used only to improve our scheduling and reminders. Contact details below are optional and never sold or shared.
       type: note
       options: []
       required: false
     - id: 6
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Optional. Only used if you ask us to send booking reminders.
       type: email
       options: []
       required: false
     - id: 7
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Mobile Number
+      hint: Optional. Only used if you prefer text-message reminders.
       type: text
       options: []
       required: false
     - id: 8
       name: rebooking_frequency
-      label: rebooking_frequency
-      hint: null
-      type: select_multiple
+      label: How Often You Visit
+      hint: Pick the interval that best matches your typical visit pattern.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Every 2-3 weeks
+      - Monthly
+      - Every 6-8 weeks
+      - Every 3 months
+      - A few times per year
       required: false
     - id: 9
       name: rebooking_frequency_frequency_type
-      label: rebooking_frequency_frequency_type
-      hint: null
+      label: Do You Rebook Before Leaving?
+      hint: When you finish an appointment, how often do you book your next one on the spot?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Always
+      - Sometimes
+      - Rarely
+      - Never
       required: false
     - id: 10
       name: rebooking_frequency_time
-      label: rebooking_frequency_time
-      hint: null
+      label: Date of Your Last Visit
+      hint: Approximately when did you last come in?
       type: date
       options: []
       required: false
     - id: 11
       name: rebooking_frequency_time_2
-      label: rebooking_frequency_time_2
-      hint: null
+      label: Preferred Appointment Time
+      hint: The time of day that usually works best, e.g. 10:00 AM or 5:30 PM.
       type: time
       options: []
       required: false
     - id: 12
       name: rebooking_frequency_time_3
-      label: rebooking_frequency_time_3
-      hint: null
+      label: Next Visit Already Booked For
+      hint: If you already have your next appointment, enter its date. Leave blank if not booked yet.
       type: date
       options: []
       required: false
     - id: 13
       name: rebooking_frequency_time_4
-      label: rebooking_frequency_time_4
-      hint: null
+      label: Least Convenient Time
+      hint: The time of day that almost never works for you, e.g. weekday mornings.
       type: time
       options: []
       required: false
     - id: 14
       name: rebooking_frequency_important
-      label: rebooking_frequency_important
-      hint: null
+      label: Importance of Seeing the Same Stylist
+      hint: How much does seeing your usual stylist affect when you book?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Very important
+      - Somewhat important
+      - Not important
       required: false
     - id: 15
       name: rebooking_frequency_important_2
-      label: rebooking_frequency_important_2
-      hint: null
+      label: What Would Remind You to Rebook
+      hint: Select every reminder that would genuinely help you book on time.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Text message reminder
+      - Email reminder
+      - Loyalty points about to expire
+      - Seasonal promotion
+      - Personal follow-up from my stylist
       required: false
     - id: 16
       name: rebooking_frequency_important_2_important
-      label: rebooking_frequency_important_2_important
-      hint: null
+      label: Why You Delay Rebooking
+      hint: Select every reason you put off booking your next visit.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - I forget until my hair needs it
+      - Hard to reach the salon by phone
+      - Scheduling conflicts
+      - Price concerns
+      - Wait times for appointments are too long
       required: false
     - id: 17
       name: rebooking_frequency_important_3
-      label: rebooking_frequency_important_3
-      hint: null
+      label: Preferred Booking Lead Time
+      hint: How far ahead do you like to have your next visit on the calendar?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Same week
+      - 1-2 weeks ahead
+      - 3-4 weeks ahead
+      - A month or more ahead
       required: false
     - id: 18
       name: rebooking_habits_frequency
-      label: rebooking_habits_frequency
-      hint: null
+      label: Visits Per Year
+      hint: Roughly how many salon visits do you make in a year?
       type: number
       options: []
       required: false
     - id: 19
       name: rebooking_preferences_frequency
-      label: rebooking_preferences_frequency
-      hint: null
+      label: Typical Weeks Between Visits
+      hint: On average, how many weeks pass between appointments?
       type: number
       options: []
       required: false
     - id: 20
       name: rebooking_preferences_important
-      label: rebooking_preferences_important
-      hint: null
+      label: Ease of Booking Rating (1-5)
+      hint: How easy is it to book with us today? 1 is very difficult, 5 is effortless.
       type: number
       options: []
       required: false
     - id: 21
       name: rebooking_preferences_important_2
-      label: rebooking_preferences_important_2
-      hint: null
+      label: Reminder Helpfulness Rating (1-5)
+      hint: How helpful are our current reminders? 1 is useless, 5 is perfectly timed.
       type: number
       options: []
       required: false
     - id: 22
       name: rebooking_preferences_important_3
-      label: rebooking_preferences_important_3
-      hint: null
+      label: Online Booking Rating (1-5)
+      hint: If you have used online booking, rate the experience. 1 is frustrating, 5 is excellent.
       type: number
       options: []
       required: false
     - id: 23
       name: rebooking_preferences_important_4
-      label: rebooking_preferences_important_4
-      hint: null
+      label: Likelihood to Recommend (1-5)
+      hint: How likely are you to recommend us to a friend? 1 is not at all, 5 is extremely likely.
       type: number
       options: []
       required: false
     - id: 24
       name: rebooking_preferences_frequency_important
-      label: rebooking_preferences_frequency_important
-      hint: null
+      label: Average Spend Per Visit (USD)
+      hint: Roughly what do you spend per visit, in whole dollars? This helps us plan value options.
       type: number
       options: []
       required: false
     - id: 25
       name: submit
-      label: submit
-      hint: null
+      label: Anything Else About Booking?
+      hint: Any other feedback about scheduling, reminders, or booking tools.
       type: text
       options: []
       required: false

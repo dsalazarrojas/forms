@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: ticket_order_form
+    title: Event Ticket Order Form
     pages:
     - id: 1
       name: event_details
-      label: Event Details
-      hint: null
+      label: Which Event Are You Attending?
+      hint: The event name, plus the venue if it hosts multiple events that day.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: select_package
-      label: Select Package
-      hint: null
+      label: Ticket Package
+      hint: Standard is general admission, Premium adds reserved seating, VIP includes front-row access and extras.
       type: select_one
       options:
       - Standard
@@ -22,122 +22,43 @@ inputSchema:
       required: true
     - id: 3
       name: quantity
-      label: Quantity
-      hint: null
+      label: Number of Tickets
+      hint: How many tickets you want, up to 10 per order. Larger groups should contact the box office directly.
       type: number
       options: []
       required: true
     - id: 4
-      name: ticket_type
-      label: Ticket Type
-      hint: null
-      type: select_multiple
-      options:
-      - Standard
-      - Premium
-      - VIP
-      required: false
-    - id: 5
       name: date
-      label: Date
-      hint: null
+      label: Event Date
+      hint: The date you plan to attend.
       type: date
       options: []
       required: true
-    - id: 6
+    - id: 5
       name: time
-      label: Time
-      hint: null
+      label: Event Start Time
+      hint: The start time shown on your ticket or the event listing.
       type: time
       options: []
       required: true
-    - id: 7
+    - id: 6
       name: note
-      label: Note
-      hint: null
-      type: note
+      label: Accessibility & Special Requests
+      hint: Wheelchair seating, hearing assistance, dietary needs for VIP catering, or anything else we should prepare.
+      type: text
       options: []
       required: false
-    - id: 8
+    - id: 7
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Your tickets and order confirmation are sent here.
       type: email
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 8
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Only used if we need to reach you quickly about your order.
       type: text
-      options: []
-      required: false
-    - id: 10
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 11
-      name: confirm_phone
-      label: Confirm Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: confirm_package
-      label: Confirm Package
-      hint: null
-      type: select_one
-      options:
-      - Standard
-      - Premium
-      - VIP
-      required: true
-    - id: 13
-      name: confirm_quantity
-      label: Confirm Quantity
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: confirm_ticket_type
-      label: Confirm Ticket Type
-      hint: null
-      type: select_multiple
-      options:
-      - Standard
-      - Premium
-      - VIP
-      required: false
-    - id: 15
-      name: confirm_ticket_note
-      label: Confirm Ticket Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: confirm_tickets
-      label: Confirm Tickets
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 17
-      name: confirm_tickets_2
-      label: Confirm Tickets 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: confirm_tickets_3
-      label: Confirm Tickets 3
-      hint: null
-      type: number
       options: []
       required: false

@@ -1,42 +1,30 @@
 # Game Highlights Release Form - Help Guide
+
 ## Purpose
-This form is used to collect game highlights release information from participants in sports-related activities.
+
+This form collects written permission to record, edit, and distribute game highlights featuring a named athlete or participant. It is used by leagues, schools, and media teams before publishing video or photos to broadcast, social media, or print. The form records who appears in the footage, which event it comes from, and exactly where it may be shared.
 
 ## How To Complete This Form
-1. Fill out all required fields marked with an asterisk (\*).
-2. Enter your participant's name and contact information accurately.
-3. Select the correct distribution method for your game highlights.
-4. Choose the distribution language for your game highlights.
-5. Sign and date your consent form.
-6. Enter the event ID number.
-7. Provide any additional comments or notes for your participant's consent.
+
+Enter the participant's full name and contact email, then add a parent or guardian name if the participant is under 18. Identify the event and date, select every approved distribution channel and scope, and indicate language approvals. Finally, confirm consent, type your signature name, and date the agreement.
 
 ## Field-by-Field Explanation
 
-* **Participant Name** (*): This is the name of the participant who is releasing their game highlights. 
-* **Participant Phone**: This is the contact phone number of the participant. 
-* **Parent Name (if applicable)**: If the participant is a minor, enter their parent's name.
-* **Email**: This is the participant's contact email address. 
-* **Participant Consent** (*): Check "Yes" to confirm you have obtained the participant's consent. 
-* **Distribution Method** (*): Choose how you want to distribute your game highlights, such as Radio/TV or Social Media. 
-* **Distribution Location** (*): Select where you want to distribute your game highlights, such as National or Regional. 
-* **Participant Photo**: Upload a photograph of the participant, if desired. 
-* **Participant Signature** (*): Sign your name to confirm you are the participant. 
-* **Parent Signature (if applicable)**: If the participant is a minor, sign your name as their parent or guardian. 
-* **Date** (*): Enter the date of the consent form. 
-* **Time** (*): Enter the time of the consent form. 
-* **Distribution Date** (*): Enter the date you plan to distribute the game highlights. 
-* **Distribution Time** (*): Enter the time of distribution. 
-* **Distribution Location** (*): Enter where you plan to distribute the game highlights, such as at a specific location. 
-* **Distribution Method (if Other)**: If you selected "Other" for the distribution method, enter the specific method. 
-* **Distribution Method (if Other Specify)**: Provide details about the distribution method you chose as "Other". 
-* **Parent Name (if not applicable)**: If the participant is an adult, enter your name if you are not a minor. 
-* **Event ID** (*): Enter the event ID number. 
-* **Participant Age**: Check "Yes" if the participant is above the age of majority. 
-* **Participant Gender**: Select the participant's gender, such as Male or Female. 
-* **Distribution Language** (*): Choose the language of the distribution, such as English or Spanish. 
-* **Participant Consent Note**: Add any additional comments about the participant's consent. 
-* **Participant Consent Signed** (*): Check "Yes" to confirm you have obtained the participant's consent. 
-* **Participant Consent Date** (*): Enter the date you obtained the participant's consent. 
+* **Participant Name** (text, required): Enter the athlete's legal name as it should appear in the release record.
+* **Participant Email** (email, required): Enter the address where a signed copy should be sent. Use an address you monitor.
+* **Participant Phone** (text, optional): Enter a phone number for follow-up about the release.
+* **Parent or Guardian Name** (text, optional): If the participant is a minor, enter the parent or guardian's full name. Leave blank for adults.
+* **Event or Game Name** (text, required): Enter the specific game or tournament name, for example Varsity Championship Final.
+* **Event Date** (date, required): Select the calendar date when the highlights were recorded.
+* **Approved Distribution Channels** (select multiple, required): Choose all channels that are approved, such as Broadcast TV or Radio, Social Media, or Online Video Platform. Select Other and describe it below if needed.
+* **Distribution Scope** (select multiple, required): Select Local, Regional, National, or Online to define geographic reach.
+* **Distribution Languages** (select multiple, optional): Select the languages approved for captions or commentary.
+* **Other Channel Details** (text, optional): Describe any other channel not listed above.
+* **Media Release Consent** (select one, required): Select Yes to grant permission or No to decline. Selecting No means the highlights cannot be distributed.
+* **Participant Signature** (text, required): Type your full legal name to constitute your electronic signature.
+* **Parent or Guardian Signature** (text, optional): A parent or guardian must sign here for any participant under 18.
+* **Agreement Date** (date, required): Select today's date as the signing date.
 
-Note: This form requires all fields with an asterisk (\*) to be filled out.
+## Before publishing
+
+This is a media release, not a legal guarantee — have counsel review language for your state, league rules, and minor-consent requirements before using it to publish highlights. For minors, require a verifiable parent or guardian signature and keep the signed form as your audit record; do not publish until the correct signature is on file. List only distribution channels you actually control and can honor if a participant withdraws consent later, and describe your revocation process in your privacy or media policy. Store completed forms securely with access limited to authorized staff, and do not collect more identifying information than needed to identify the footage.

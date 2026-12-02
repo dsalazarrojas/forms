@@ -1,38 +1,52 @@
 inputSchema:
   type: object
   properties:
-    title: t_shirt_request_form_template
+    title: Event T-Shirt Request Form
     pages:
     - id: 1
-      name: event_info
-      label: Event Info
-      hint: null
-      type: text
+      name: how_this_works
+      label: How This Works
+      hint: One request per person. Shirts are printed after the request window closes, then handed out at the event - we email you when yours is ready. Fields marked Required must be completed before you submit.
+      type: note
       options: []
       required: false
     - id: 2
-      name: name
-      label: name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Who this shirt is for - used on the handout list at pickup.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: email
+      label: Email
+      hint: We notify you here when printing is done and where to pick up your shirt.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: event_or_team
+      label: Event or Team Name
+      hint: Which event, team, or group is this request for? This routes your order to the right coordinator.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: shirt_size
-      label: shirt_size
-      hint: null
+      label: Shirt Size
+      hint: Between sizes? Note it in the comments at the bottom and we will advise before printing.
       type: select_one
       options:
-      - Large
-      - Medium
-      - Small
-      - X-Large
       - X-Small
-      required: false
-    - id: 4
+      - Small
+      - Medium
+      - Large
+      - X-Large
+      required: true
+    - id: 6
       name: shirt_color
-      label: shirt_color
-      hint: null
+      label: Shirt Color
+      hint: The shirt body color - the design prints in white or black ink depending on what reads best.
       type: select_one
       options:
       - Red
@@ -40,29 +54,45 @@ inputSchema:
       - Green
       - Yellow
       - Black
-      required: false
-    - id: 5
-      name: shirt_design
-      label: shirt_design
-      hint: null
+      required: true
+    - id: 7
+      name: design_type
+      label: Design Type
+      hint: What should be printed on the shirt?
       type: select_one
       options:
-      - Logo
-      - Text
-      - 'False'
-      - 'True'
-      required: false
-    - id: 6
-      name: name_on_shirt
-      label: name_on_shirt
-      hint: null
+      - Event logo only
+      - Custom text only
+      - Event logo plus custom text
+      required: true
+    - id: 8
+      name: custom_text
+      label: Custom Text (if applicable)
+      hint: Required if you chose custom text or logo plus text - exactly what you want printed, up to 20 characters including spaces.
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 9
+      name: text_placement
+      label: Text Placement (optional)
+      hint: Only matters if you are adding custom text - front chest is the default.
+      type: select_one
+      options:
+      - Front chest
+      - Back
+      - Left sleeve
+      required: false
+    - id: 10
       name: student_id
-      label: student_id
-      hint: null
+      label: Student ID Number (optional)
+      hint: Student-organization orders only - enter your school ID so your group can bill correctly.
       type: number
+      options: []
+      required: false
+    - id: 11
+      name: comments
+      label: Sizing or Order Notes
+      hint: Sizing questions, spelling confirmation for your text, or anything else about your request.
+      type: text
       options: []
       required: false

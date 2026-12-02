@@ -4,188 +4,68 @@ inputSchema:
     title: Open House Check In Form
     pages:
     - id: 1
-      name: open_house_checkin_form
+      name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it appears on your ID.
       type: text
       options: []
       required: true
     - id: 2
-      name: first_name
+      name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as it appears on your ID.
       type: text
       options: []
       required: true
     - id: 3
-      name: last_name
-      label: Email
-      hint: null
+      name: email
+      label: Email Address
+      hint: So the agent can send you listings that match your interest.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: email
-      label: Phone
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional, but helps the agent follow up with you after the open house.
       type: text
       options: []
       required: false
     - id: 5
-      name: first_name_label
-      label: Guest Type
-      hint: null
-      type: select_multiple
+      name: guest_type
+      label: I Am Visiting As
+      hint: Select the option that best describes why you are visiting.
+      type: select_one
       options:
-      - Guest
+      - Prospective Buyer
       - Realtor
+      - Neighbor
       - Other
       required: true
     - id: 6
-      name: guest_type
-      label: Guest Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: guest_comments
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: event_date
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: time
-      label: Agent Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: agent_comments
-      label: Referral Source
-      hint: null
+      name: referral_source
+      label: How Did You Hear About This Open House
+      hint: Select how you found out about this showing.
       type: select_one
       options:
       - Social Media
       - Online Listing
-      - Open House Flyer
+      - Open House Sign
+      - Flyer Or Mailer
+      - Word Of Mouth
       - Other
       required: true
-    - id: 11
-      name: referral_source
-      label: Referral Source Other
-      hint: null
+    - id: 7
+      name: referral_source_other
+      label: If Other, Please Specify
+      hint: Tell us how you heard about the open house if it is not listed above.
       type: text
       options: []
       required: false
-    - id: 12
-      name: source_other
-      label: Referral Source Other Description
-      hint: null
+    - id: 8
+      name: comments
+      label: Comments Or Questions
+      hint: Ask about the property or tell us what you are looking for in a home.
       type: text
-      options: []
-      required: false
-    - id: 13
-      name: source_other_description
-      label: Lead Follow-up Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: lead_follow_up_date
-      label: Lead Status
-      hint: null
-      type: select_one
-      options:
-      - New Lead
-      - Follow Up Needed
-      - Lead Qualified
-      - Lead Converted
-      required: true
-    - id: 15
-      name: lead_status
-      label: Lead Follow-up Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: lead_follow_up_notes
-      label: Event Details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: event_details
-      label: Agent Follow-up Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: agent_follow_up_notes
-      label: Agent Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: agent_name
-      label: Agent Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: agent_phone
-      label: Agent Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: agent_email
-      label: Agent Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: agent_address
-      label: Agent Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: agent_phone
-      label: Event ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: event_id
-      label: Agent Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: agent_comments
-      label: Total Visitors
-      hint: null
-      type: number
       options: []
       required: false

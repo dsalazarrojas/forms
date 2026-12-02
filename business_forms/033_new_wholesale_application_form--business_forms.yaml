@@ -1,58 +1,100 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: new_wholesale_application_form
+    title: New Wholesale Application Form
     pages:
     - id: 1
       name: business_name
       label: Business Name
-      hint: null
+      hint: Enter your legal business name exactly as it appears on your license or registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: business_info
-      label: business_information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: business_type
+      label: Business Type
+      hint: Choose the category that best describes your business.
+      type: select_one
+      options:
+      - Retail Store
+      - Online Store
+      - Distributor
+      - Restaurant or Cafe
+      - Salon or Spa
+      - Other
+      required: true
     - id: 3
-      name: intention
-      label: intention
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Enter the full name of the person responsible for this wholesale account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: resellers_permit
-      label: resellers_permit
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email where application updates should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: address_for_shipping
-      label: address_for_shipping
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where we can reach you about the application.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: business_address
+      label: Business Address
+      hint: Enter the full street address, city, state, and postal code of your primary business location.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the address for wholesale shipments if different from your business address. Leave blank if the same.
       type: text
       options: []
       required: false
-    - id: 6
-      name: business_license
-      label: business_license
-      hint: null
+    - id: 8
+      name: resellers_permit_number
+      label: Reseller or Tax Permit Number
+      hint: Enter your reseller permit or tax ID number as shown on the certificate. Leave blank if not yet issued and explain in the notes.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: business_description
+      label: Business Description
+      hint: Briefly describe what you sell, your target customers, and your sales channels.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: wholesale_intent
+      label: Wholesale Intent
+      hint: Tell us which products or lines you are interested in and your estimated opening order size.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: how_heard
+      label: How Did You Hear About Us
+      hint: Choose how you learned about our wholesale program.
+      type: select_one
+      options:
+      - Referral
+      - Website
+      - Social Media
+      - Trade Show
+      - Other
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else you want us to consider, such as timeline or special requirements. Leave blank if none.
       type: text
       options: []
       required: false

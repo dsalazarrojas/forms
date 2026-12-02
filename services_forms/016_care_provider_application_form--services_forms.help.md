@@ -1,127 +1,67 @@
 # Care Provider Application Form - Help Guide
+
 ## Purpose
-This form is for individuals seeking employment as a care provider with our organization. The form requires information about your personal and professional background, qualifications, and experience. Please complete the form carefully and accurately to ensure a smooth application process.
+This form is for individuals applying for a care provider position with our organization, such as a home health aide, personal care assistant, or certified nursing assistant. It collects your personal and contact details, the position and availability you are applying for, your certifications, experience, and training, and the consents required for the hiring process. The information is used to review your qualifications and determine the next steps in hiring.
 
 ## How To Complete This Form
-1. Start by filling in your full name, date of birth, and social security number. This information is required for background checks and identification purposes.
-2. Enter your current address, city, and zip code. This will help us verify your residence.
-3. Choose the position you are applying for from the dropdown menu. Select one or more from the options provided.
-4. Indicate your availability for work. Choose all the shifts and schedules you are available for, as well as any other special requirements.
-5. List your certifications and qualifications, including any specialized training or skills you have.
-6. Select the populations you have experience serving. Choose all that apply from the options provided.
-7. Confirm your transportation arrangements. Indicate whether you have reliable transportation, access to a vehicle, or need transportation assistance.
-8. If you have a driver's license, select 'True', otherwise, select 'False'.
-9. Confirm that you consent to background checks and drug screening. You will be asked for more information during the hiring process.
-10. Report on your health screening status. This includes any testing or vaccinations you have completed.
-11. Provide three professional references with contact information.
-12. Enter the name and contact information of an emergency contact.
-13. Explain why you are interested in this position.
-14. Share your greatest strengths as a caregiver.
-15. If applicable, describe any challenging situations you have handled in the past.
-16. Confirm that you agree to the terms and conditions of employment.
-17. Complete the form with your electronic signature and date of application.
+1. Start by filling in your full name, date of birth, and social security number. This information is required for identification and background check purposes.
+2. Enter your current address, city, state, ZIP code, phone number, and email address.
+3. Select the position you are applying for, your availability, and the certifications and training you hold.
+4. Enter your years of care experience and previous care employers, and select your highest level of education.
+5. Choose the specialized skills you have and the populations you have served.
+6. Confirm your transportation and driver's license status.
+7. Consent to the background check, drug screening, and terms and conditions, and report your health screening and vaccination status.
+8. Provide three professional references and an emergency contact.
+9. Answer the short questions about why you are interested and your strengths, then sign and date the form.
 
 ## Field-by-Field Explanation
-* **Full Name** (`applicant_full_name`, text, required): Enter your full name, including first, middle, and last name.
-* **Date of Birth** (`date_of_birth`, date, required): Enter your date of birth in MM/DD/YYYY format.
-* **Social Security Number** (`social_security_number`, text, required): Enter your social security number for background check purposes.
-* **Current Address** (`current_address`, text, required): Enter your full street address, including apartment number.
-* **City** (`city`, text, required): Enter the city where you reside.
-* **State** (`state`, text, required): Enter the state where you reside.
-* **ZIP Code** (`zip_code`, text, required): Enter your zip code for address verification.
-* **Phone Number** (`phone_number`, text, required): Enter your primary contact number.
-* **Email Address** (`email_address`, email, required): Enter your email address.
-* **Position Applied For** (`position_applied_for`, select_one, required): Select one or more of the following positions:
-	+ Home Health Aide
-	+ Personal Care Assistant
-	+ Certified Nursing Assistant
-	+ Companion Caregiver
-	+ Respite Care Provider
-	+ Live-in Caregiver
-	+ Pediatric Care Provider
-	+ Geriatric Care Provider
-	+ Disability Care Specialist
-* **Availability** (`availability`, select_multiple, required): Select all that apply from the following options:
-	+ Weekdays - mornings
-	+ Weekdays - afternoons
-	+ Weekdays - evenings
-	+ Weekends - mornings
-	+ Weekends - afternoons
-	+ Weekends - evenings
-	+ Overnight shifts
-	+ Live-in available
-	+ Flexible schedule
-* **Certifications Held** (`certifications`, select_multiple, required): Select all that apply from the following options:
-	+ CNA Certification
-	+ HHA Certification
-	+ CPR Certified
-	+ First Aid Certified
-	+ Medication Administration
-	+ Dementia Care Certification
-	+ Hospice Care Training
-	+ Disability Care Training
-	+ None
-* **Certification Numbers** (`certification_numbers`, text, optional): If applicable, enter your certification numbers and expiration dates.
-* **Years of Care Experience** (`years_of_experience`, select_one, required): Select one of the following options:
-	+ Less than 1 year
-	+ 1-2 years
-	+ 3-5 years
-	+ 6-10 years
-	+ More than 10 years
-* **Previous Care Experience** (`previous_employers`, text, required): List your previous care experiences, including employers and dates.
-* **Highest Level of Education** (`education_level`, select_one, required): Select one of the following options:
-	+ Less than high school
-	+ High school diploma or GED
-	+ Some college
-	+ Associate degree
-	+ Bachelor's degree
-	+ Graduate degree
-* **Specialized Training or Skills** (`specialized_training`, select_multiple, required): Select all that apply from the following options:
-	+ Alzheimer's and dementia care
-	+ Parkinson's disease care
-	+ Diabetes management
-	+ Mobility assistance
-	+ Tube feeding
-	+ Catheter care
-	+ Wound care
-	+ Medication management
-	+ Pediatric care
-	+ Mental health support
-	+ None
-* **Populations Served** (`population_served`, select_multiple, required): Select all that apply from the following options:
-	+ Elderly clients
-	+ Adults with disabilities
-	+ Children with special needs
-	+ Post-surgical patients
-	+ Chronically ill patients
-	+ Terminal illness patients
-	+ Mental health clients
-	+ Newborns and infants
-* **Transportation** (`transportation`, select_one, required): Select one of the following options:
-	+ Yes - own vehicle
-	+ Yes - access to vehicle
-	+ No - rely on public transportation
-	+ No - need transportation assistance
-* **Driver's License** (`drivers_license`, select_one, required): Select 'True' if you have a valid driver's license, otherwise select 'False'.
-* **Background Check Consent** (`background_check_consent`, select_one, required): Select 'True' if you consent to background checks, otherwise select 'False'.
-* **Drug Screening Consent** (`drug_screening_consent`, select_one, required): Select 'True' if you consent to drug screening, otherwise select 'False'.
-* **Health Screening Status** (`health_screening`, select_one, required): Select one of the following options:
-	+ Current - within past year
-	+ Will obtain upon hire
-	+ Not completed
-* **Vaccination Status** (`vaccination_status`, select_one, required): Select one of the following options:
-	+ Fully vaccinated
-	+ Partially vaccinated
-	+ Not vaccinated
-	+ Medical exemption
-	+ Religious exemption
-* **Professional References** (`references`, text, required): List three professional references with contact information.
-* **Emergency Contact Name** (`emergency_contact_name`, text, required): Enter the name of your emergency contact.
-* **Emergency Contact Phone** (`emergency_contact_phone`, text, required): Enter the phone number of your emergency contact.
-* **Emergency Contact Relationship** (`emergency_contact_relationship`, text, required): Describe your relationship with your emergency contact.
-* **Why Interested in This Position** (`why_interested`, text, required): Explain why you are interested in this position.
-* **Greatest Strengths as a Caregiver** (`strengths_as_caregiver`, text, required): Share your greatest strengths as a caregiver.
-* **Challenging Situations** (`challenging_situations`, text, optional): Describe any challenging situations you have handled in the past.
-* **Terms and Conditions** (`terms_and_conditions`, select_one, required): Select 'True' if you agree to the terms and conditions of employment.
-* **Application Date** (`application_date`, date, required): Enter the date of application.
-* **Electronic Signature** (`signature`, text, required): Enter your electronic signature with your full name.
+
+* **Full Name**: Enter your full name, including first, middle, and last name.
+* **Date of Birth**: Enter your date of birth, needed for identification and background checks.
+* **Social Security Number**: Enter your social security number for background check purposes.
+* **Current Address**: Enter your full street address, including apartment number.
+* **City**: Enter the city where you currently live.
+* **State**: Enter the state where you currently live.
+* **ZIP Code**: Enter your ZIP code for address verification.
+* **Phone Number**: Enter your primary contact number.
+* **Email Address**: Enter an email address where we can reach you about your application.
+* **Position Applied For**: Select the position you are applying for - for example home health aide, personal care assistant, or certified nursing assistant.
+* **Availability**: Select every shift or schedule you are available for, including weekends and overnight shifts if applicable.
+* **Certifications Held**: Select all certifications you hold, such as CNA, HHA, CPR, or first aid.
+* **Certification Numbers**: If you hold certifications, list the numbers and expiration dates.
+* **Years of Care Experience**: Select your total years of paid care experience.
+* **Previous Care Experience**: List your previous care employers and the dates you worked for them.
+* **Highest Level of Education**: Select your highest completed level of education.
+* **Specialized Training or Skills**: Select all the specialized care skills you have, such as dementia care, wound care, or medication management.
+* **Populations You Have Served**: Select all the populations you have cared for, such as elderly clients, children with special needs, or post-surgical patients.
+* **Do You Have Reliable Transportation**: How you will get to client homes or shifts.
+* **Do You Have a Valid Driver's License**: Select Yes if you hold a valid driver's license.
+* **I Consent to a Background Check**: Select Yes to consent to a background check as part of the hiring process.
+* **I Consent to Drug Screening**: Select Yes to consent to drug screening as part of the hiring process.
+* **Health Screening Status**: Your TB test, physical, and similar screening status.
+* **Vaccination Status**: Your vaccination status, including flu and COVID-19, and any exemption.
+* **Professional References**: List three professional references with their contact information.
+* **Emergency Contact Name**: The name of your emergency contact.
+* **Emergency Contact Phone**: The phone number of your emergency contact.
+* **Emergency Contact Relationship**: Your relationship to the emergency contact, such as spouse or sibling.
+* **Why Are You Interested in This Position**: Explain why you want this care position and what draws you to our organization.
+* **What Are Your Greatest Strengths as a Caregiver**: Describe your greatest strengths when caring for clients.
+* **Describe How You Handle Challenging Care Situations**: Give a brief example of how you handle difficult care situations.
+* **I Agree to the Terms and Conditions**: Select Yes if you agree to the terms and conditions of employment.
+* **Application Date**: The date you submit this application.
+* **Electronic Signature**: Type your full name as your electronic signature.
+
+## Before publishing
+This is an employment application and a first step in the hiring process; submitting it is not an offer of employment. Before you make it live:
+- The social security number, health screening status, and vaccination status are sensitive personal data. Confirm the legal basis for collecting them, how they are protected, and how long they are kept, and comply with the employment screening and privacy laws that apply to you.
+- Background check, drug screening, and vaccination questions are regulated in many places. Have legal counsel review the questions, the consent language, and the exemptions before use.
+- Make the consents genuine: the background check, drug screening, and terms fields must be answered by the applicant themselves, and a "No" answer should route to your hiring workflow rather than blocking the form.
+- Replace the placeholder position list, certifications, and health options with the roles and requirements your organization actually hires for.
+- Decide who reviews applications and how applicants are notified of the outcome.
+
+## Tips
+* Enter your legal name and social security number exactly as they appear on your documents.
+* List all certifications with their numbers and expiration dates so they can be verified.
+* Be specific in the references and previous experience fields - employers verify these.
+* Consent fields are required because the hiring process includes background and screening steps.
+* Review the whole form and sign it before submitting.

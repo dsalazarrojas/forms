@@ -1,64 +1,46 @@
-# tott_color_street_sample_request_form - Help Guide
+# Tott Color Street Sample Request Form - Help Guide
+
 ## Purpose
-The "tott_color_street_sample_request_form" is a form used to request samples of different colors for street lighting purposes. The form collects information from customers, including their contact information, sample color selection, and order details. This guide will walk you through the process of filling out this form.
+The Tott Color Street Sample Request Form lets customers and interior design professionals order physical color swatches from the Tott Color Street product line before committing to a full purchase. It collects the requester's contact and shipping details, the color they want to evaluate, and how many samples they need. The information is used only to prepare and ship the sample order.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Fill in your customer information, including your name, address, and contact email and phone number.
-2. Select the sample color you would like to request.
-3. Choose the quantity of samples you need.
-4. Fill in any additional comments or notes you would like to include.
-5. If you have any specific notes or requests for the customer, please enter them in the "Customer Notes" field.
-6. Finally, review your information and submit the form.
+1. Enter the full name of the person requesting the samples.
+2. Provide a valid email address so we can send your order confirmation and tracking updates.
+3. Add your shipping address (street, city, state, and ZIP code) where the swatches should be mailed.
+4. Select the sample color you want to receive and enter how many swatches you need.
+5. If you need expedited delivery, choose an order type and an optional desired delivery date.
+6. Review your details and submit the form.
 
 ## Field-by-Field Explanation
-* **Customer Info** (`customer_info`, `text`, required: false): Enter your name and contact information to help us get in touch with you.
-* **Address** (`address`, `text`, required: false): Provide your address so we can deliver the samples to you.
-* **Select Sample Color** (`color`, `select_one`, required: false): Choose the color of the sample you would like to request. Please select from the options below:
-	+ color1
-	+ color2
-	+ color3
-	+ color4
-	+ color5
-* **Quantity** (`quantity`, `number`, required: false): Select the number of samples you would like to request.
-* **Email** (`email`, `email`, required: false): Enter your email address so we can contact you with updates on your order.
-* **Phone** (`phone`, `text`, required: false): Enter your phone number so we can get in touch with you if needed.
-* **Date** (`date`, `date`, required: false): Enter the date you would like the samples to be delivered.
-* **Time** (`time`, `time`, required: false): Enter the time you would like the samples to be delivered.
-* **Notes** (`notes`, `text`, required: false): Add any additional notes or requests for your order.
-* **Comments** (`comments`, `text`, required: false): Add any comments or feedback on your experience.
-* **Assigned User** (`assigned_user`, `text`, required: false): Enter the name of the user assigned to your order.
-* **Customer Notes** (`customer_notes`, `text`, required: false): Enter any additional information or notes for the customer.
-* **Order Type** (`order_type`, `select_one`, required: false): Select the type of order you are making. Please choose from the options below:
-	+ type1
-	+ type2
-	+ type3
-* **Color Sample** (`color_sample`, `select_one`, required: false): Select the color of the sample you would like to request. Please select from the options below:
-	+ sample1
-	+ sample2
-	+ sample3
-* **Quantity Sample** (`quantity_sample`, `select_multiple`, required: false): Select the quantity of samples you would like to request. Please choose from the options below:
-	+ sample1
-	+ sample2
-	+ sample3
-* **Assigned Tool** (`assigned_tool`, `text`, required: false): Enter the name of the tool assigned to your order.
-* **Output File** (`output_file`, `text`, required: false): Enter the output file name for your order.
-* **Created By** (`created_by`, `text`, required: false): Enter the name of the user who created your order.
-* **Modified By** (`modified_by`, `text`, required: false): Enter the name of the user who modified your order.
-* **Created At** (`created_at`, `date`, required: false): Enter the date your order was created.
-* **Modified At** (`modified_at`, `date`, required: false): Enter the date your order was last modified.
-* **Deleted At** (`deleted_at`, `date`, required: false): Enter the date your order was deleted.
-* **Deleted By** (`deleted_by`, `text`, required: false): Enter the name of the user who deleted your order.
-* **Status** (`status`, `select_one`, required: false): Select the status of your order. Please choose from the options below:
-	+ active
-	+ inactive
-	+ draft
-* **Comments** (`comments`, `text`, required: false): Add any comments or feedback on your experience.
+
+* **Full Name** (`customer_name`, `text`, required): The name of the person the samples are being shipped to.
+* **Email** (`email`, `email`, required): The address where order confirmation and shipping updates are sent.
+* **Phone** (`phone`, `text`, optional): A contact number in case we need to clarify your shipping address.
+* **Shipping Address** (`address`, `text`, required): The full mailing address for the samples. Include street, city, state, and ZIP code.
+* **Sample Color** (`sample_color`, `select_one`, required): The color swatch you want to receive. Choose one:
+	+ Crimson Red
+	+ Ocean Blue
+	+ Emerald Green
+	+ Sunset Orange
+	+ Amethyst Purple
+* **Number of Samples** (`quantity`, `number`, required): How many swatches of the selected color you need. Orders over 10 may be subject to a small shipping fee.
+* **Order Type** (`order_type`, `select_one`, optional): How quickly the samples should arrive. Choose one:
+	+ Standard Order
+	+ Bulk Order
+	+ Priority Rush
+* **Desired Delivery Date** (`delivery_date`, `date`, optional): The date by which you would like to receive the samples. We will do our best to meet it.
+* **Additional Notes** (`notes`, `text`, optional): Any extra details, such as a project deadline or preferred contact time.
 
 ## Tips
 
-* Please make sure to fill in all required fields to ensure your order is processed correctly.
-* If you have any questions or concerns, please don't hesitate to contact us.
-* Review your information carefully before submitting the form to avoid errors.
+* Double-check your shipping address before submitting; an incorrect address will delay your samples.
+* Screens are not perfectly color-accurate, so review the physical swatch in natural light once it arrives.
+* Submit one form per color request to keep order records clean.
+
+## Before publishing
+
+- Confirm the color and quantity options in this form match the swatches you actually stock before enabling it.
+- State your sample shipping policy (free vs. paid, and the threshold for paid orders) in your help or FAQ so the "small shipping fee" note in this form is not a surprise.
+- If a bulk or trade pricing tier exists, update the Order Type options and link to your price sheet.
+- This form does not place an order for full-size product; it only requests samples, so keep its language distinct from your checkout flow.

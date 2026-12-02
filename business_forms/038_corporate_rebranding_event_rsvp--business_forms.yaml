@@ -1,96 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_rebranding_event_rsvp
+    title: Corporate Rebranding Event RSVP
     pages:
     - id: 1
-      name: event_name
-      label: Event Name
-      hint: null
+      name: attendee_name
+      label: Attendee Name
+      hint: Enter the full name of the person attending.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: guest_count
-      label: Guest Count
-      hint: null
-      type: number
+      name: company_name
+      label: Company Name
+      hint: Enter the company you represent, or enter None if attending as an individual.
+      type: text
       options: []
       required: false
     - id: 3
-      name: company_name
-      label: Company Name
-      hint: null
+      name: email
+      label: Email
+      hint: Enter the email where your event confirmation will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number for day-of contact if needed.
       type: text
       options: []
       required: false
-    - id: 4
-      name: role
-      label: Role
-      hint: null
+    - id: 5
+      name: attendance_status
+      label: Will You Attend?
+      hint: Select whether you plan to attend the rebranding event.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_multiple
-      options:
-      - Conference
-      - Meeting
-      - Seminar
-      - Training
-      - Other
-      required: false
+      - Yes, I will attend
+      - No, I cannot attend
+      - Maybe, tentative
+      required: true
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: guest_count
+      label: Number of Guests
+      hint: Enter the total number of people in your party, including yourself.
+      type: number
       options: []
       required: false
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
+      name: event_date_preference
+      label: Session or Date Preference
+      hint: If multiple sessions are offered, select your preferred date. Otherwise leave blank.
+      type: select_one
+      options:
+      - Main Launch Event
+      - Preview Reception
+      - Virtual Session
+      - No Preference
       required: false
     - id: 8
-      name: location
-      label: Location
-      hint: null
+      name: dietary_accessibility_needs
+      label: Dietary or Accessibility Needs
+      hint: Share any dietary restrictions or accessibility accommodations you need, or enter None.
       type: text
       options: []
       required: false
     - id: 9
-      name: special_request
-      label: Special Request
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: comments
-      label: Comments
-      hint: null
-      type: text
+      label: Comments or Questions
+      hint: Add any questions for the organizers or notes about your attendance.
+      type: note
       options: []
       required: false

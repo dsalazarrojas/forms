@@ -1,38 +1,63 @@
-This help guide is intended to provide a clear and concise explanation of the "cultural_performance_highlight_consent_form" form, ensuring that users understand its purpose, how to complete it, and what each field means.
+# Cultural Performance Highlight Consent Form — Help Guide
 
-# cultural_performance_highlight_consent_form - Help Guide
 ## Purpose
-
-The "cultural_performance_highlight_consent_form" form is designed to collect information from participants in a cultural performance event. The form aims to gather essential details from the participants to ensure that their images or performances are used correctly in the event's marketing and promotional materials.
+This form records your consent for the photos, video, and audio taken during cultural performances to be used in event highlights and promotional materials. Performers and participants complete it before the event; for anyone under 18, a parent or legal guardian completes the guardian section. You choose exactly what may be recorded, where it may appear, and for how long — and saying no never affects your place in the program.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Fill out the required fields with accurate and complete information about yourself.
-2. Review the Agreement field carefully, as it affects the usage of your image and performance.
-3. Make sure to select the correct options for the Agreement field based on your consent.
+1. Enter the performer's details and which performance this covers.
+2. Select the recording types you consent to and where they may be used.
+3. Choose how long the materials may circulate and how you want to be credited.
+4. Answer the final consent question, and complete the guardian section if the performer is under 18.
 
 ## Field-by-Field Explanation
 
-* **Participant Info** (`participant_info`, text, required: false): This field is for you to provide any additional information about yourself, if needed.
-* **name** (`name`, text, required: false): Enter your name as you would like it to be represented in the event's materials.
-* **email** (`email`, email, required: false): Provide your email address for contact purposes.
-* **phone** (`phone`, text, required: false): Enter your phone number for easy contact.
-* **Agreement** (`agreement`, select_multiple, required: false): Select "Yes" if you agree to the usage of your image or performance in the event's materials, or "No" if you do not. Please review the usage terms carefully.
-* **Performance Info** (`performance_info`, text, required: false): This field is for you to provide additional details about your performance or activity.
-* **Performance Name** (`performance_name`, text, required: false): Enter the name of your performance or activity.
-* **Performance Start Date** (`performance_start_date`, date, required: false): Enter the date when your performance started.
-* **Performance Start Time** (`performance_start_time`, time, required: false): Enter the start time of your performance.
-* **Performance End Date** (`performance_end_date`, date, required: false): Enter the date when your performance ended.
-* **Image Usage** (`image_usage`, text, required: false): Provide any additional information about the image(s) taken during your performance.
-* **Image Name** (`image_name`, text, required: false): Enter the name of the image(s) taken during your performance.
-* **Image Start Date** (`image_start_date`, date, required: false): Enter the date when the images were taken.
-* **Image End Date** (`image_end_date`, date, required: false): Enter the date when the images were taken.
-* **Image Usage Agreement** (`image_usage_agreement`, select_multiple, required: false): Select "Yes" if you agree to the usage of your image(s) in the event's materials, or "No" if you do not. Please review the usage terms carefully.
+### **Performer Full Name** (required)
+- **Text**: The participant whose image or performance may be recorded.
 
-## Tips
+### **Group or Troupe** (optional)
+- **Text**: If performing as part of a group, tell us which one.
 
-* Be accurate and complete when filling out the form to ensure correct representation in the event's materials.
-* Review the Agreement fields carefully to understand the terms of usage for your image and performance.
-* If you have any questions or concerns, contact the event organizers for clarification.
+### **Email Address** (required)
+- **Email**: We send a copy of your completed consent here.
+
+### **Phone Number** (optional)
+- **Text**: For quick questions about your consent choices.
+
+### **Performance or Act Name** (required)
+- **Text**: The piece or act you are performing in.
+
+### **Performance Date** (required)
+- **Date**: The date of the event this consent covers.
+
+### **Approximate Performance Time** (optional)
+- **Time**: Helps us match footage to the right act.
+
+### **What may be recorded?** (required)
+- **Select Multiple**: Photographs, Video Recording, Audio Recording, Live Stream. Select every type you consent to.
+
+### **Where may the recordings be used?** (required)
+- **Select One**: This Event's Promotion Only; Organization Website and Social Media; Print and Press Materials; or All Organizational Media. Choose the broadest use you are comfortable with.
+
+### **How long may we keep using them?** (required)
+- **Select One**: This Season Only, Up to Two Years, or Indefinite Until Withdrawn. After the period ends, materials retire from new promotions.
+
+### **How should we credit you, if at all?** (optional)
+- **Select One**: Full Name Credit, First Name Only, or No Credit.
+
+### **Do you consent to the recording and use described above?** (required)
+- **Select One**: I Consent, or I Do Not Consent. Declining does not affect participation.
+
+### **Is the participant under 18?** (required)
+- **Select One**: Yes or No. If yes, a parent or legal guardian must complete the remaining fields.
+
+### **Parent or Guardian Full Name** (optional)
+- **Text**: Required if the participant is under 18.
+
+### **Guardian Acknowledgment** (optional)
+- **Text**: The guardian types their name to confirm they approve these consent choices on the minor's behalf.
+
+## Before Publishing
+- Have legal counsel review the release language for your jurisdiction before launch — this form records preferences but is not a substitute for a lawyer-reviewed media release.
+- Cultural protocols in some communities restrict photography or recording of certain ceremonies. Offer an alternative way to participate in highlights, and brief camera operators on restricted acts.
+- Publish how consent can be withdrawn and be honest about the practical limit: future promotions stop, but material already printed or published may not be retrievable.
+- Keep completed consents with your event records for as long as you use the materials, and store guardian acknowledgments with the same care.

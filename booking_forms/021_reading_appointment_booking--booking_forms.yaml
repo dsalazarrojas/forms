@@ -1,102 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: reading_appointment_booking
+    title: Reading Appointment Booking Form
     pages:
     - id: 1
       name: book_title
       label: Book Title
-      hint: null
+      hint: Enter the title of the book you want to discuss in this session
       type: text
       options: []
       required: true
     - id: 2
       name: reader_name
       label: Reader Name
-      hint: null
+      hint: Your full name as it should appear on the appointment
       type: text
       options: []
       required: true
     - id: 3
       name: reader_email
-      label: Reader Email
-      hint: null
+      label: Email Address
+      hint: We will send confirmation and reminders to this address
       type: email
       options: []
       required: true
     - id: 4
       name: reader_phone
-      label: Reader Phone
-      hint: null
+      label: Phone Number
+      hint: Mobile number for day-of contact if plans change
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: reader_message
-      label: Message
-      hint: null
+      name: reading_level
+      label: Reading Level or Focus
+      hint: E.g., beginner, advanced, exam prep, book club discussion
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
       name: date
-      label: Date
-      hint: null
+      label: Preferred Date
+      hint: Choose your first-choice date for the reading session
       type: date
       options: []
       required: true
     - id: 7
       name: time
-      label: Time
-      hint: null
+      label: Preferred Time
+      hint: Choose your first-choice start time
       type: time
       options: []
       required: true
     - id: 8
       name: session_duration
       label: Session Duration
-      hint: null
-      type: text
-      options: []
+      hint: How long you would like the session to last
+      type: select_one
+      options:
+      - 30 minutes
+      - 45 minutes
+      - 60 minutes
+      - 90 minutes
       required: true
     - id: 9
       name: preferred_tutor
-      label: Preferred Tutor
-      hint: null
+      label: Preferred Tutor or Reader
+      hint: Choose a specific tutor if you have a preference, or select No Preference
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - No Preference
+      - Tutor A
+      - Tutor B
+      - Tutor C
       required: true
     - id: 10
       name: location
-      label: Location
-      hint: null
-      type: select_multiple
+      label: Session Location
+      hint: Where you would like to meet
+      type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - In Person — Library Reading Room
+      - In Person — Community Center
+      - Online — Video Call
+      - Phone Call
       required: true
     - id: 11
       name: additional_details
       label: Additional Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: confirm_message
-      label: Confirm Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: confirm_reader_message
-      label: Confirm Reader Message
-      hint: null
+      hint: Anything else we should know — goals, accessibility needs, or questions
       type: text
       options: []
       required: false

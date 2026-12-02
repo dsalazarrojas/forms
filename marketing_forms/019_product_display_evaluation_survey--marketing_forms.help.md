@@ -1,44 +1,50 @@
 # Product Display Evaluation Survey - Help Guide
 ## Purpose
-The purpose of this survey is to gather your feedback and opinions on the product display in our store. Your input will help us to improve and refine our product display to better meet your needs and expectations.
+This survey collects customer feedback on a specific product display in your store, including how eye-catching, helpful, and well-integrated it was. It is completed by shoppers who saw the display during a store visit. The form also asks a few questions about shopping habits — visit frequency, products purchased, and how you found the store — so we can understand the customer context behind the display ratings.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-
-1. Select the rating that best reflects your opinion for each question.
-2. Choose the options that best apply to your situation.
-3. Answer any open-ended questions in as much detail as possible.
+1. Answer the rating questions using the 1 to 5 scale shown on each question.
+2. Select the options that best match your shopping habits; you can choose more than one where indicated.
+3. Share any extra feedback in the comment field so we can understand your rating.
+4. Answer honestly — there are no right or wrong answers.
 
 ## Field-by-Field Explanation
 
-* **How would you rate the overall appearance of the product**: This question asks for your overall opinion on the appearance of the product display. Choose from 1 (Not At All) to 5 (Strongly) based on how visually appealing you found it.
-* **Was this product well-matched to its surroundings**: This question asks if you felt the product display was well-integrated with the store's surroundings. Choose from 1 (Not At All) to 5 (Strongly) based on how well you think it matched the store's aesthetic.
-* **How much do you feel the product display was eye-catching**: This question asks for your opinion on how eye-catching you found the product display. Choose from 1 (Not At All) to 5 (Strongly) based on how attention-grabbing you found it.
-* **How much did you find the product display helpful**: This question asks for your opinion on how helpful you found the product display. Choose from 1 (Not At All) to 5 (Strongly) based on how useful you found it in making a purchasing decision.
-* **What would you rate your overall experience with the product display**: This question asks for your overall opinion on your experience with the product display. Choose from 1 (Not At All) to 5 (Strongly) based on how positive or negative your experience was.
-* **How would you rate the effectiveness of the product display**: This question asks for your opinion on how effective you think the product display was in communicating product information. Choose from 1 (Not At All) to 5 (Strongly) based on how well you think it communicated product details.
-* **Do you have any additional comments regarding the product display**: This question is an open-ended question where you can provide any other comments or suggestions you have regarding the product display.
-* **What was the primary reason you visited this store**: This question asks for your reason for visiting the store. Choose from 1 (To purchase a product) to 5 (Other) based on why you visited the store.
-* **How many times have you visited this store in the last 30 days**: This question asks for the number of times you have visited the store in the past month.
-* **Do you plan to visit this store again in the next 30 days**: This question asks if you plan to visit the store again in the next month.
-* **How likely are you to recommend this store to a friend**: This question asks for your opinion on how likely you are to recommend the store to a friend. Choose from 1 (Not At All) to 5 (Strongly) based on how likely you think you are to recommend it.
-* **How long have you been visiting this store**: This question asks for the length of time you have been visiting the store. Choose from 1 (Less than 6 months) to 5 (More than 5 years) based on how long you have been visiting the store.
-* **What time of day do you usually visit this store**: This question asks for the time of day you usually visit the store. Choose from 1 (Early morning) to 5 (Evening) based on when you usually visit.
-* **What type of products do you usually purchase from this store**: This question asks for the type of products you usually purchase from the store. Choose from 1 (Food) to 5 (Other) based on the type of products you usually buy.
-* **How often do you visit this store**: This question asks for the frequency of your visits to the store. Choose from 1 (Daily) to 5 (Less than monthly) based on how often you visit.
-* **What would you rate the overall experience of this store**: This question asks for your overall opinion on your experience with the store. Choose from 1 (Not At All) to 5 (Strongly) based on how positive or negative your experience was.
-* **How likely are you to visit this store again**: This question asks for your opinion on how likely you are to visit the store again. Choose from 1 (Not At All) to 5 (Strongly) based on how likely you are to return.
-* **How likely are you to purchase a product from this store**: This question asks for your opinion on how likely you are to purchase a product from the store. Choose from 1 (Not At All) to 5 (Strongly) based on how likely you are to make a purchase.
-* **How would you rate the overall satisfaction of this store**: This question asks for your overall opinion on your satisfaction with the store. Choose from 1 (Not At All) to 5 (Strongly) based on how satisfied you are.
-* **How much do you trust this store**: This question asks for your opinion on how much you trust the store. Choose from 1 (Not At All) to 5 (Strongly) based on how much you trust the store.
-* **How often do you visit this store for a specific product**: This question asks for the frequency of your visits to the store for a specific product. Choose from 1 (Once) to 5 (Many times) based on how often you visit.
-* **What is the primary reason you visit this store**: This question asks for the reason why you visit the store. Choose from 1 (To get a product recommendation) to 5 (Other) based on why you visit the store.
-* **What do you usually use to find this store**: This question asks for how you usually find the store. Choose from 1 (Search Engine) to 5 (Other) based on how you find the store.
-* **How likely are you to recommend this store to a friend**: This question asks for your opinion on how likely you are to recommend the store to a friend. Choose from 1 (Not At All) to 5 (Strongly) based on how likely you are to recommend.
-* **What is the best way to contact this store**: This question asks for the best way to contact the store. Choose from 1 (Phone call) to 5 (In store) based on how you prefer to contact the store.
+### Product Display Ratings
+* **Overall Appearance Rating** (`display_appearance_rating`, `select_one`, required): Rate the overall appearance of the product display, from 1 (not at all appealing) to 5 (extremely appealing).
+* **Fit With Surroundings** (`display_surroundings_match`, `select_one`, required): Rate how well the product display fit in with its surroundings in the store.
+* **Eye-Catching Rating** (`display_eye_catching`, `number`, required): Rate how eye-catching the product display was, from 1 (not at all) to 5 (extremely).
+* **Helpfulness Rating** (`display_helpfulness`, `number`, required): Rate how helpful the product display was when making a purchasing decision, from 1 (not at all) to 5 (extremely).
+* **Overall Display Experience** (`display_experience_rating`, `select_one`, required): Rate your overall experience with the product display, from 1 (very poor) to 5 (excellent).
+* **Display Effectiveness** (`display_effectiveness`, `select_one`, required): Rate how effectively the product display communicated information about the product, from 1 (not at all) to 5 (extremely).
+* **Additional Display Comments** (`display_comments`, `text`, optional): Use this space for any other feedback or suggestions about the product display.
 
-# Tips
+### Shopping Habits
+* **Primary Reason for Visit** (`visit_reason`, `select_one`, required): Why did you visit the store today?
+* **Store Visits in the Last 30 Days** (`visits_last_30_days`, `number`, required): Enter how many times you have visited this store in the last 30 days.
+* **Plan to Return in the Next 30 Days** (`plan_to_return`, `select_one`, optional): Do you plan to visit this store again in the next 30 days?
+* **Recommendation Likelihood** (`recommend_likelihood`, `select_one`, required): How likely are you to recommend this store to a friend?
+* **Length of Patronage** (`patronage_length`, `select_one`, required): How long have you been visiting this store?
+* **Usual Visit Times** (`usual_visit_times`, `select_multiple`, required): Select all times of day when you usually visit this store.
+* **Products Usually Purchased** (`products_purchased`, `select_multiple`, required): Select all types of products you usually purchase from this store.
+* **Visit Frequency** (`visit_frequency`, `select_one`, required): How often do you visit this store?
+* **Overall Store Experience** (`store_experience_rating`, `number`, required): Rate your overall experience with this store, from 1 (poor) to 5 (excellent).
+* **Likelihood to Return** (`return_likelihood`, `number`, required): Rate how likely you are to visit this store again, from 1 (not at all) to 5 (extremely).
+* **Likelihood to Purchase** (`purchase_likelihood`, `number`, required): Rate how likely you are to purchase a product from this store, from 1 (not at all) to 5 (extremely).
+* **Overall Satisfaction** (`store_satisfaction`, `number`, required): Rate your overall satisfaction with this store, from 1 (very dissatisfied) to 5 (very satisfied).
+* **Trust Level** (`store_trust`, `number`, required): Rate how much you trust this store, from 1 (not at all) to 5 (completely).
+* **Visits for a Specific Product** (`specific_product_visits`, `number`, required): How often do you visit this store specifically for a particular product? Rate from 1 (rarely) to 5 (very often).
+* **Primary Visit Purpose** (`visit_purpose`, `select_one`, required): What is your primary purpose when you visit this store?
+* **How You Find the Store** (`discovery_method`, `select_one`, required): How do you usually find or reach this store?
+* **Preferred Contact Method** (`contact_method`, `select_one`, required): What is the best way to contact this store?
 
-* Please answer all questions honestly and in as much detail as possible.
-* The more specific and detailed your answers, the more accurate and useful the data will be for us.
-* If you have any additional comments or suggestions, please feel free to share them in the "Do you have any additional comments regarding the product display" field.
+### Tips
+* Be honest and specific — detailed ratings give us the most useful insight into how the display is working.
+* If you found the display unhelpful, use the comments field to explain what would have helped.
+* There are no right or wrong answers; base every answer on your actual experience.
+
+## Before Publishing
+* Make sure respondents know which product display the survey refers to — place the survey near the display or name the display clearly in the introduction so answers are about the right one.
+* Keep the 1 to 5 rating scale identical across all rating questions so the results can be compared; adjust the labels if a question needs a different scale.
+* This survey collects shopping-habit opinions, not personal identifiers. If you later add fields that collect contact details, review your privacy notice and data retention before publishing.
+* Pilot the survey with a few staff members first to confirm the display being rated is clear and the questions are easy to answer.

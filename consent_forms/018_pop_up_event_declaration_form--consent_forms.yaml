@@ -1,107 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: pop_up_event_declaration_form
+    title: Pop-Up Event Participant Declaration Form
     pages:
     - id: 1
       name: participant_information
-      label: Participant Information
-      hint: null
+      label: Emergency Contact for Event Day
+      hint: Name and phone number of someone to contact if you are involved in an incident during the event.
       type: text
       options: []
       required: true
     - id: 2
       name: participant_name
-      label: participant_name
-      hint: null
+      label: Participant Name
+      hint: Your full name as it should appear on badges, stall assignments, or sign-in sheets.
       type: text
       options: []
       required: true
     - id: 3
       name: participant_email
-      label: participant_email
-      hint: null
+      label: Participant Email
+      hint: Where confirmations, setup times, and schedule changes will be sent.
       type: email
       options: []
       required: true
     - id: 4
       name: participant_phone
-      label: participant_phone
-      hint: null
+      label: Participant Phone
+      hint: A number organizers can reach on event day if plans change last minute.
       type: text
       options: []
       required: true
     - id: 5
       name: participant_date_of_birth
-      label: participant_date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Confirms age eligibility for events with age restrictions.
       type: date
       options: []
       required: true
     - id: 6
       name: participant_address
-      label: participant_address
-      hint: null
+      label: Mailing Address
+      hint: Optional; needed only if the organizer mails passes, materials, or payments to you.
       type: text
       options: []
       required: false
     - id: 7
       name: event_information
-      label: Event Information
-      hint: null
+      label: Special Requirements or Notes
+      hint: Accessibility needs, equipment requests, or anything else organizers should prepare for.
       type: text
       options: []
       required: false
     - id: 8
       name: event_name
-      label: event_name
-      hint: null
+      label: Event Name
+      hint: The official name of the pop-up event you are declaring participation in.
       type: text
       options: []
       required: true
     - id: 9
       name: event_start_date
-      label: event_start_date
-      hint: null
+      label: Event Start Date
+      hint: First day you will take part.
       type: date
       options: []
       required: true
     - id: 10
       name: event_end_date
-      label: event_end_date
-      hint: null
+      label: Event End Date
+      hint: Last day you will take part. For a single-day pop-up, use the same date.
       type: date
       options: []
       required: true
     - id: 11
       name: event_location
-      label: event_location
-      hint: null
+      label: Event Location
+      hint: Venue name and street address where the pop-up takes place.
       type: text
       options: []
       required: true
     - id: 12
       name: event_type
-      label: event_type
-      hint: null
+      label: Event Format
+      hint: Which kind of pop-up are you participating in?
       type: select_one
       options:
-      - Pop-up event
-      - Non-pop-up event
+      - Pop-up market stall
+      - Pop-up shop or retail takeover
+      - Food or beverage pop-up
+      - Workshop or live demonstration
       required: true
     - id: 13
       name: participant_declaration
-      label: participant_declaration
-      hint: null
+      label: Declaration Statement
+      hint: Confirm in your own words that the details above are accurate and that you will follow venue rules and organizer instructions.
       type: text
       options: []
       required: true
     - id: 14
       name: participant_agreement
-      label: participant_agreement
-      hint: null
+      label: Agreements
+      hint: Select every statement you agree to. Each one is recorded individually.
       type: select_multiple
       options:
-      - I have read and agree to the terms and conditions
-      - Other
+      - I have read and accept the event terms and conditions
+      - I will follow all venue safety rules and staff instructions
+      - I consent to being photographed at the event for organizer promotion
+      - I agree to receive event updates by email
       required: true

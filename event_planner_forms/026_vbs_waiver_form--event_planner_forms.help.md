@@ -1,38 +1,36 @@
-# vbs-waiver-form - Help Guide
+# Vacation Bible School Waiver Form - Help Guide
+
 ## Purpose
-The vbs-waiver-form is used to collect information from users for various waiver forms.
+
+This form collects the waiver, consent, and emergency information parents or guardians need to provide before their child joins a Vacation Bible School program. The program coordinator uses it to confirm each child's registration, keep medical and emergency details on hand, and respect photo preferences. The form collects the parent or guardian's contact details, the child's basic information, medical and medication notes, emergency contacts, and a typed acknowledgement of the program's activity and liability information.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-*   Start by selecting the relevant waiver form type (VBS Waiver Form, VBS Waiver Form 1, or VBS Waiver Form 2) from the dropdown menu.
-*   For each of the remaining sections, fill in the required information:
-    *   If you need to select an option, choose from the list provided.
-    *   If you need to provide a text input, type your answer.
-    *   If you need to provide a date or time input, select the date or time from the provided calendar or clock.
-    *   Be sure to review and submit the form when you have completed all the required fields.
+1. Enter your name, your relationship to the child, and your contact details.
+2. Provide your child's full name, age, and grade or class if known.
+3. List any medical conditions, allergies, or medications staff should know about.
+4. Name someone we can call in an emergency if we cannot reach you.
+5. Choose a photo permission option and acknowledge the activity and liability information.
+6. Type your full name as your digital signature and confirm today's date, then submit.
 
 ## Field-by-Field Explanation
-*   **VBS Waiver Form** (`vbs_waiver_form_section`, select_multiple, required): Select the relevant waiver form type.
-*   **vbs-waiver-form-section** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-2** (`vbs_waiver_form_section`, select_one, required): Select the relevant option.
-*   **vbs-waiver-form-3** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-4** (`vbs_waiver_form_section`, date, required): Enter the date in the format MM/DD/YYYY.
-*   **vbs-waiver-form-4** (`vbs_waiver_form_section`, time, required): Enter the time in the format HH:MM AM/PM.
-*   **vbs-waiver-form-5** (`vbs_waiver_form_section`, email, required): Enter a valid email address.
-*   **vbs-waiver-form-6** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-7** (`vbs_waiver_form_section`, number, required): Enter a numerical value.
-*   **vbs-waiver-form-8** (`vbs_waiver_form_section`, number, required): Enter a numerical value.
-*   **vbs-waiver-form-9** (`vbs_waiver_form_section`, select_one, required): Select the relevant option.
-*   **vbs-waiver-form-10** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-11** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-12** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-13** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-14** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-15** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-16** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-17** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-18** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-19** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-20** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
-*   **vbs-waiver-form-21** (`vbs_waiver_form_section`, text, required): This field is for providing additional information.
+
+* **Parent or Guardian Full Name**: Your name as the responsible adult signing for your child.
+* **Relationship to Child**: How you are related to the child attending.
+* **Parent Email Address**: Where program updates and reminders are sent.
+* **Parent Phone Number**: The best number to reach you during program hours.
+* **Child's Full Name**: The child who will attend the program.
+* **Child's Age**: The child's age at the start of the program.
+* **Child's Grade or Class**: Optional; helps place your child in the right group.
+* **Medical Conditions or Allergies**: Anything staff should know to keep your child safe.
+* **Medications During Program Hours**: Any medication your child will take during the program and when.
+* **Emergency Contact Name**: A backup person to call if we cannot reach you.
+* **Emergency Contact Phone**: The phone number for the emergency contact.
+* **Photo Permission**: Whether staff may photograph your child during activities.
+* **Activity and Liability Acknowledgement**: Confirms you have read the program's activity and liability information.
+* **Parent or Guardian Digital Signature**: Your typed full name acknowledging the waiver.
+* **Date Signed**: Today's date.
+
+## Before Publishing
+
+Before you use this form for real registrations, have your church or organization's legal counsel review the activity and liability acknowledgement language, since waiver enforceability varies by jurisdiction and this template is not a substitute for legal advice. Keep the medical conditions, allergies, and medications answers confidential and shared only with staff who need them, and make sure your program has a written process for handling medication during program hours. If your policy requires a wet-ink signature or printed release, treat the digital signature on this form as an acknowledgement only and collect the signed paper copy separately. Staff must enforce the photo permission choice you collect here, and the emergency contact number should be carried by group leaders throughout the program.

@@ -1,80 +1,42 @@
-# Tattoo And Body Piercing Procedure Waiver - Help Guide
+# Tattoo And Body Piercing Procedure Waiver — Help Guide
+
 ## Purpose
 
-This form is designed to collect client information and consent for a tattoo or body piercing procedure. It is essential that clients understand the risks and aftercare instructions associated with the procedure before signing this waiver.
+This waiver is completed by clients before a tattoo or body piercing procedure. It collects the client's identity, the procedure requested, and health information that can affect how safely the procedure can be performed, and it records the client's informed consent and acknowledgement of aftercare. The signed form gives the studio a dated record that the client understood the procedure, its risks, and the aftercare required.
 
 ## How To Complete This Form
 
-1. Please provide your contact information (page 2) and any medical conditions that may impact your ability to receive a tattoo or piercing (page 3).
-2. Indicate your current medication use and any allergies (page 4).
-3. Specify if you have any previous tattoos or piercings (page 5).
-4. Choose the type of tattoo or piercing you are interested in (page 6).
-5. Provide emergency contact information for a person or persons you would like to be notified in case of an emergency (page 8).
-6. Specify if you are aware of and have read the aftercare instructions (pages 10-11).
-7. Sign and date the form to confirm your understanding and consent (pages 21-22).
+1. Enter your name, date of birth, and contact details. If you are under the legal age for the procedure, a parent or guardian must be present.
+2. Describe the procedure you want and who is performing it.
+3. Answer the health questions honestly — the artist needs this information to judge whether the procedure is safe for you.
+4. Provide an emergency contact, acknowledge the risks and aftercare instructions, then sign and date the form.
 
 ## Field-by-Field Explanation
 
-* **Client Information** (`page 1`, `text`, required: `false`): Please provide your name, email address, and phone number.
-* **Contact Details** (`page 2`, `text`, required: `false`): Enter your address and any additional contact information you would like to provide.
-* **Medical Conditions** (`page 3`, `select_multiple`, required: `false`): Select any medical conditions that may prevent you from receiving a tattoo or piercing.
-	+ None
-	+ Hypertension
-	+ Diabetes
-	+ Allergies
-	+ Other (please specify)
-* **Medication Use** (`page 4`, `select_one`, required: `false`): Indicate if you are currently taking any medications.
-	+ No
-	+ Yes
-* **Allergies** (`page 5`, `text`, required: `false`): List any allergies you may have.
-* **Previous Tattoos or Piercings** (`page 6`, `select_multiple`, required: `false`): Indicate if you have any previous tattoos or piercings.
-	+ Tattoo
-	+ Piercing
-	+ Both
-* **Tattoo Type** (`page 7`, `select_one`, required: `false`): Specify the type of tattoo you are interested in.
-	+ Tattoo
-	+ Piercing
-	+ Both
-* **Client Consent** (`page 8`, `text`, required: `false`): Please provide your consent to access your medical documentation.
-* **Artist Consent** (`page 9`, `text`, required: `false`): Please acknowledge that you have received and understood the information contained in this form.
-* **Client Acknowledgement** (`page 10`, `select_multiple`, required: `false`): Please acknowledge that you have read and understood the information contained in this form.
-	+ I have read and understood the information contained in this form
-	+ I have not read or understood the information
-* **Artist Acknowledgement** (`page 11`, `select_multiple`, required: `false`): Please acknowledge that you are aware of and have read the aftercare instructions.
-	+ I am aware of and have read the aftercare instructions
-	+ I am not aware of the aftercare instructions
-* **Artist Note** (`page 12`, `select_multiple`, required: `false`): Please acknowledge that you are aware that you may experience some discomfort or pain during the procedure.
-	+ I am aware that I may experience some discomfort during the procedure
-	+ I am aware that I may experience some pain during the procedure
-	+ Other (please specify)
-* **Client Note** (`page 13`, `select_multiple`, required: `false`): Please acknowledge that you are aware that you may experience some discomfort or pain during the procedure.
-	+ I am aware that I may experience some discomfort during the procedure
-	+ I am aware that I may experience some pain during the procedure
-	+ Other (please specify)
-* **Emergency Contacts** (`page 14`, `text`, required: `false`): Please provide the name and contact information for a person or persons you would like to be notified in case of an emergency.
-* **Tattoo Artist** (`page 15`, `text`, required: `false`): Please provide the name and contact information for your tattoo artist.
-* **Studio Address** (`page 16`, `text`, required: `false`): Please provide the address of your tattoo studio.
-* **Emergency Contacts Relationship** (`page 17`, `text`, required: `false`): Please specify your relationship with the emergency contact person.
-* **Emergency Contacts Phone** (`page 18`, `text`, required: `false`): Please provide the phone number of your emergency contact person.
-* **Emergency Contacts Email** (`page 19`, `text`, required: `false`): Please provide the email address of your emergency contact person.
-* **Client Awareness** (`page 20`, `note`, required: `false`): This field is intended for the artist to note any additional information.
-* **Artist Signature** (`page 21`, `note`, required: `false`): Please sign and date this form to confirm your understanding and consent.
-* **Client Signature** (`page 22`, `note`, required: `false`): Please sign and date this form to confirm your understanding and consent.
-* **Artist Acknowledgement** (`page 23`, `select_multiple`, required: `false`): Please acknowledge that you have read and understood the information contained in this form.
-	+ I am aware of and have read the aftercare instructions
-	+ I am not aware of the aftercare instructions
-* **Client Acknowledgement** (`page 24`, `select_multiple`, required: `false`): Please acknowledge that you have read and understood the information contained in this form.
-	+ I have read and understood the information contained in this form
-	+ I have not read or understood the information
-* **Artist Note** (`page 25`, `select_multiple`, required: `false`): Please acknowledge that you are aware that you may experience some discomfort or pain during the procedure.
-	+ I am aware that I may experience some discomfort during the procedure
-	+ I am aware that I may experience some pain during the procedure
-	+ Other (please specify)
+* **Full Name** — Your full legal name.
+* **Date of Birth** — Used to check age requirements; minors need a parent or guardian present.
+* **Email Address** — Where you want a copy of the waiver and aftercare reminders sent.
+* **Phone Number** — The best number to reach you for appointment updates.
+* **Procedure Type** — Whether you are getting a tattoo or a body piercing.
+* **Procedure and Placement** — A short description of the design or piercing placement requested.
+* **Artist Performing Procedure** — The artist who will perform the procedure.
+* **Studio Address** — Where the procedure will take place.
+* **Relevant Health Conditions** — Health conditions the artist should consider before proceeding. Answering honestly protects you; the list is a screening aid, not a medical diagnosis.
+* **Other Health Conditions** — Used to describe a condition selected as 'Other'.
+* **Current Medication Use** — Whether you take any medication; some medications affect bleeding or healing.
+* **Medication Details** — List medications, especially blood thinners.
+* **Allergies** — Particularly to latex, metals, or products used during procedures.
+* **Previous Tattoos or Piercings** — Whether you have had these procedures before.
+* **Emergency Contact Name / Phone / Relationship** — Who to contact in case of an emergency.
+* **Acknowledgement of Risks** — Your confirmation that the risks (infection, allergic reaction, scarring, and others) were explained and that you accept them.
+* **Aftercare Instructions** — Your confirmation that you received the aftercare instructions.
+* **Client Signature / Date Signed** — Your electronic signature and the date, which make the waiver effective.
+* **Artist Signature** — The artist's electronic signature witnessing the waiver.
 
-## Tips
+## Before publishing
 
-* Please answer all questions truthfully and thoroughly.
-* If you have any medical conditions or allergies, please list them in the Medical Conditions and Allergies fields.
-* If you have previously received tattoos or piercings, please indicate so in the Previous Tattoos or Piercings field.
-* Please provide accurate contact information for your emergency contacts.
-* Please sign and date this form to confirm your understanding and consent.
+- This form is a template, not legal advice, and does not guarantee legal protection. Have it reviewed by a lawyer who practices in your jurisdiction before using it with real clients.
+- Check the legal age of consent for tattoos and piercings in your area and make sure your process for parental or guardian consent matches it.
+- The health questions are a screening aid, not a medical assessment. Do not present them as medical advice or clearance, and make sure the artist knows to refuse a procedure when a condition makes it unsafe.
+- Health information is sensitive. Tell clients how their answers will be stored and who can see them, and follow your local data-protection rules.
+- Make sure you actually provide written aftercare instructions; the form's aftercare acknowledgement is only meaningful if clients receive them.

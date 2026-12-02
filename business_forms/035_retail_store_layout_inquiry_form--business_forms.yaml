@@ -1,124 +1,174 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: retail_store_layout_inquiry_form
+    title: Retail Store Layout Inquiry Form
     pages:
     - id: 1
-      name: retail_store_layout_inquiry_form_page_1
-      label: store_layout_preferences
-      hint: null
+      name: store_name
+      label: Store Name
+      hint: Enter the name of the store you are inquiring about.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: contact_name
+      label: Your Name
+      hint: The person submitting this inquiry - for example, the store manager or owner.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_email
+      label: Your Email
+      hint: We'll use this to send you the response to your inquiry.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: contact_phone
+      label: Your Phone Number
+      hint: Optional - a number we can call if we have follow-up questions.
       type: text
       options: []
       required: false
-    - id: 2
-      name: manager_details
-      label: manager_details
-      hint: null
-      type: select_one
-      options:
-      - manager1
-      - manager2
-      required: false
-    - id: 3
-      name: store_characteristics
-      label: store_characteristics
-      hint: null
-      type: select_multiple
-      options:
-      - store width
-      - store height
-      required: false
-    - id: 4
-      name: layout_preferences
-      label: layout_preferences
-      hint: null
-      type: select_one
-      options:
-      - preferred layout
-      - Other
-      required: false
     - id: 5
-      name: store_floor_plan
-      label: store_floor_plan
-      hint: null
-      type: note
+      name: store_location
+      label: Store Location
+      hint: The city or mall location of the store, so we can route your inquiry correctly.
+      type: text
       options: []
       required: false
     - id: 6
-      name: store_space_characteristics
-      label: store_space_characteristics
-      hint: null
-      type: number
+      name: store_format
+      label: Store Format
+      hint: Choose the format that best describes your store.
+      type: select_one
+      options:
+      - Fashion boutique
+      - Grocery or supermarket
+      - Electronics store
+      - Furniture or home improvement
+      - Convenience store
+      - Department store
+      - Other
+      required: true
+    - id: 7
+      name: products_sold
+      label: Departments or Products in the Store
+      hint: Select the main categories of goods you carry. Choose all that apply.
+      type: select_multiple
+      options:
+      - Clothing and accessories
+      - Food and groceries
+      - Electronics and appliances
+      - Furniture and decor
+      - Health and beauty
+      - Sport and outdoor
+      - Other
+      required: true
+    - id: 8
+      name: store_size
+      label: Approximate Store Size
+      hint: Enter the total floor area in square feet or meters, if known.
+      type: text
       options: []
       required: false
-    - id: 7
-      name: customer_traffic_flow
-      label: customer_traffic_flow
-      hint: null
-      type: select_multiple
-      options:
-      - preferred direction
-      - preferred direction 2
-      required: false
-    - id: 8
-      name: store_characteristics
-      label: store_characteristics
-      hint: null
-      type: select_multiple
-      options:
-      - store width
-      - store height
-      required: false
     - id: 9
-      name: floor_plan_options
-      label: floor_plan_options
-      hint: null
-      type: select_multiple
+      name: current_layout_type
+      label: Current Layout Type
+      hint: Which layout does the store use today?
+      type: select_one
       options:
-      - floor plan 1
-      - floor plan 2
-      required: false
+      - Straight aisles
+      - Perimeter and loop
+      - Open or free-flow
+      - Boutique zones
+      - Mixed layout
+      - Not sure
+      required: true
     - id: 10
-      name: manager_layout
-      label: manager_layout
-      hint: null
-      type: date
+      name: layout_concerns
+      label: Current Layout Concerns
+      hint: Tell us what is not working about the current layout, if anything.
+      type: text
       options: []
       required: false
     - id: 11
-      name: store_hours
-      label: store_hours
-      hint: null
-      type: select_multiple
+      name: preferred_layout
+      label: Preferred Layout Type
+      hint: If you already have a layout style in mind, choose it here.
+      type: select_one
       options:
-      - monday
-      - saturday
+      - Straight, open aisles
+      - Perimeter loop
+      - Boutique zones
+      - Open showroom floor
+      - Full remodel guidance from your team
       required: false
     - id: 12
-      name: customer_experience
-      label: customer_experience
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: peak_traffic
+      label: Peak Customer Traffic
+      hint: How much foot traffic does the busiest time of day bring?
+      type: select_one
+      options:
+      - Light
+      - Moderate
+      - Heavy
+      required: true
     - id: 13
-      name: manager_comments
-      label: manager_comments
-      hint: null
-      type: text
-      options: []
+      name: accessibility_needs
+      label: Accessibility Considerations
+      hint: Choose any that apply so the layout can be planned for them.
+      type: select_multiple
+      options:
+      - Wide aisles for wheelchairs and strollers
+      - Clear paths at entrance and exits
+      - Reachable shelving levels
+      - Visible emergency exits
+      - Step-free checkout areas
+      - No specific considerations
       required: false
     - id: 14
-      name: customer_comments
-      label: customer_comments
-      hint: null
+      name: design_goal
+      label: Design Goal
+      hint: In a sentence or two, what should the new layout achieve for your store?
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: manager_suggestions
-      label: manager_suggestions
-      hint: null
+      name: budget_range
+      label: Project Budget Range
+      hint: Choose a range that reflects what the layout project can spend, if known.
+      type: select_one
+      options:
+      - Under 5,000
+      - 5,000 to 20,000
+      - 20,000 to 50,000
+      - Over 50,000
+      - Not yet determined
+      required: false
+    - id: 16
+      name: target_completion
+      label: Target Completion Date
+      hint: When would you like the layout project to be finished, if known.
+      type: date
+      options: []
+      required: false
+    - id: 17
+      name: extra_notes
+      label: Additional Notes
+      hint: Anything else your design team should know about the store or this request.
       type: text
       options: []
       required: false

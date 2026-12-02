@@ -12,72 +12,94 @@
 inputSchema:
   type: object
   properties:
-    title: nonprofit-technology-adoption-survey
+    title: Nonprofit Technology Adoption Survey
     pages:
     - id: 1
-      name: nonprofit_technology_adoption_survey
-      label: Nonprofit Technology Adoption Survey
-      hint: null
-      type: text
+      name: introduction
+      label: About This Survey
+      hint: This survey maps how nonprofits adopt everyday technology — which tools, what obstacles, and what training would help. It takes about five minutes per organization.
+      type: note
       options: []
       required: false
     - id: 2
       name: nonprofit_adopted_technology
-      label: What tools have you adopted?
-      hint: null
+      label: Tools Your Organization Has Adopted
+      hint: Select every category of software your organization actively uses today, not tools you have merely tried or abandoned.
       type: select_multiple
       options:
-      - tool-1
-      - tool-2
-      - tool-3
-      required: false
+      - Donor Management / CRM
+      - Email Marketing
+      - Accounting Software
+      - Grant Management
+      - Volunteer Scheduling
+      - Case Management
+      - Website / CMS
+      - Collaboration Suite (Google Workspace or Microsoft 365)
+      - Project Management
+      - Other
+      required: true
     - id: 3
       name: technology_adopted_challenge
-      label: What challenges did you face when adopting this technology?
-      hint: null
-      type: note
+      label: Challenges Faced During Adoption
+      hint: Describe the biggest obstacle your organization hit when adopting its most recent tool — cost, staff time, data migration, training, or something else.
+      type: text
       options: []
       required: false
     - id: 4
       name: nonprofit_training_needs
-      label: What training needs do you have for technology?
-      hint: null
-      type: select_one
+      label: Training Needs
+      hint: Select every area where staff need training to get full value from your current tools.
+      type: select_multiple
       options:
-      - option-1
-      - option-2
+      - Data Entry and Cleanup
+      - Reporting and Dashboards
+      - Email Campaigns
+      - Admin and Configuration
+      - Connecting Tools to Each Other
+      - Basic Computer Skills
+      - No Training Needed
       required: false
     - id: 5
       name: nonprofit_implementation_time
-      label: How long did it take to implement the technology?
-      hint: null
+      label: Date Your Most Recent Tool Went Live
+      hint: Roughly when did the most recently adopted tool become part of daily work? This shows how recent each organization's adoption wave is.
       type: date
       options: []
       required: false
     - id: 6
       name: nonprofit_adopted_by
-      label: By whom was the technology adopted?
-      hint: null
+      label: Who Led the Most Recent Adoption?
+      hint: The person or group that championed and drove the most recent tool adoption internally.
       type: select_one
       options:
-      - option-1
-      - option-2
+      - Executive Director
+      - Operations or Office Manager
+      - Program Staff
+      - IT Staff or Contractor
+      - Board Member
+      - Whole Team Together
       required: false
     - id: 7
       name: nonprofit_organizational_level
-      label: Which organization level adopted the technology?
-      hint: null
+      label: Number of Paid Staff
+      hint: Current paid staff headcount, used to compare adoption patterns across organizations of similar size.
       type: select_one
       options:
-      - option-1
-      - option-2
-      required: false
+      - 1-5 Staff
+      - 6-15 Staff
+      - 16-50 Staff
+      - More Than 50 Staff
+      required: true
     - id: 8
       name: nonprofit_department_name
-      label: Which department adopted the technology?
-      hint: null
+      label: Department Where Adoption Started
+      hint: Which part of the organization first pushed for the most recent tool?
       type: select_one
       options:
-      - option-1
-      - option-2
+      - Programs
+      - Fundraising and Development
+      - Finance and Administration
+      - Communications
+      - Executive Office
+      - Multiple Departments
       required: false

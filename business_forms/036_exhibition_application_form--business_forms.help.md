@@ -1,41 +1,23 @@
 # Exhibition Application Form - Help Guide
 ## Purpose
-This form is designed to guide applicants through the process of applying for an exhibition, collecting information about their exhibitions, contact details, product information, and any additional details they might want to provide.
+This form collects applications from individuals and organizations seeking to exhibit at an event, gallery, or trade show. It is used by exhibitors proposing a display and by the organizing committee that reviews and juries applications. The form gathers applicant identity and contact details, the exhibition title and description, preferred dates and venue, and the products or services to be showcased along with technical and space needs.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Fill out the first page with your exhibition title and any relevant details.
-2. On the second page, provide your contact information, including your name, email, and phone number.
-3. On the third page, describe your exhibition in detail, including its theme, dates, and location.
-4. On the fourth page, provide information about your products or services, including their names, descriptions, and images.
-5. On the fifth page, add any additional information you think is relevant to your exhibition.
-6. Finally, review and submit your application.
+1. Enter your name or organization and your primary contact details.
+2. Provide the exhibition title, a clear description of the content and objectives, and your preferred dates and venue.
+3. Describe what you will exhibit, your space and technical requirements, and any additional information that supports your application before submitting.
 
 ## Field-by-Field Explanation
-### Page 1 - Exhibition
-* **Exhibition** (`exhibition_application_form_first_page`, text, required): Please enter your exhibition title and any other relevant details.
-* **Exhibition Application Form** (`exhibition_application_form_second_page`, text, optional): This is an optional field for any additional information you might want to provide.
-### Page 2 - Contact Info
-* **Name** (`contact_info`, text, required): Enter your name as it appears on your business cards or ID.
-* **Email** (`contact_info`, text, required): Enter your email address associated with your business or organization.
-* **Phone** (`contact_info`, text, required): Enter your business phone number.
-### Page 3 - Exhibition Details
-* **Exhibition Name** (`exhibition_details`, text, required): Enter your exhibition name or title.
-* **Exhibition Theme** (`exhibition_details`, text, optional): If your exhibition has a specific theme, please describe it here.
-* **Exhibition Dates** (`exhibition_details`, text, optional): Enter the dates of your exhibition.
-* **Exhibition Location** (`exhibition_details`, text, optional): Enter the location of your exhibition.
-### Page 4 - Product Info
-* **Product Name** (`product_info`, text, optional): Enter the name of your product.
-* **Product Description** (`product_info`, text, optional): Describe your product in detail.
-* **Product Image URL** (`product_info`, text, optional): If you have an image URL for your product, please enter it here.
-### Page 5 - Additional Info
-* **Additional Info** (`additional_info`, text, optional): Use this space to add any additional information about your exhibition.
-### Page 6 - Submission
-* **Exhibition Application Form** (`exhibition_application_form_sixth_page`, text, optional): Please review and confirm your application before submitting.
+* **Applicant or Organization Name** (`applicant_name`, text, required): The person or organization applying for exhibition space.
+* **Email Address** (`contact_email`, email, required): The main email for correspondence about the application.
+* **Phone Number** (`contact_phone`, text, required): A number the organizers can use for scheduling or clarification.
+* **Exhibition Title** (`exhibition_title`, text, required): The working or final title of the proposed exhibition.
+* **Exhibition Description** (`exhibition_description`, text, required): The theme, narrative, audience, and goals of the exhibition.
+* **Preferred Exhibition Dates** (`exhibition_dates`, text, optional): The dates or range you prefer, if the exhibition window is flexible.
+* **Preferred Venue or Space** (`venue_preference`, text, optional): The hall, gallery, or booth area you prefer, if applicable.
+* **Products or Services to Exhibit** (`product_or_service_type`, text, optional): What you will display, demonstrate, or sell.
+* **Space and Technical Requirements** (`space_requirements`, text, optional): Booth size, wall or table needs, power, lighting, AV, or staffing requirements.
+* **Additional Information** (`additional_information`, text, optional): Past exhibition experience, links to portfolios, or constraints the committee should know.
 
-## Tips
-* Make sure to double-check your information before submitting your application.
-* If you have any questions or concerns, contact form@gic.mx.
-* The form is designed to be simple and straightforward; if you need further assistance, reach out to the form administrators.
+## Before publishing
+Tailor the form to your actual call — link to the prospectus, eligibility rules, jury criteria, fees, insurance requirements, and hard deadlines alongside the form. Make clear that submitting an application is not a guarantee of space, and that acceptance is subject to jury review and availability. Retain applicant contact data only for the duration of the selection cycle and secure any portfolio links or attachments according to your data policy.

@@ -1,33 +1,25 @@
-# rfid_hotel_connection_form - Help Guide
+# RFID Key Card Connection Form - Help Guide
+
 ## Purpose
-The rfid_hotel_connection_form is used by hotel staff to connect a guest's RFID card to their stay in the hotel. This form is used to collect the necessary information to link a guest's RFID card to their stay.
+This form is used by front-desk staff to link an encoded RFID key card to a guest's stay. It records who the card was issued to, which room it opens, and the valid stay dates so access can be activated and later deactivated correctly. The person completing the form is a staff member, not the guest.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the hotel's RFID card number in the "Hotel Connect RFID Card" field.
-2. Select the checkin date for the guest's stay.
-3. Enter the guest's name.
-4. Select the start date of the guest's stay.
-5. Select the end date of the guest's stay.
-6. Enter the room number of the guest's room.
-7. Enter the key card ID (if applicable).
-8. Enter the guest's contact phone number.
-9. Enter the guest's contact email.
+1. Enter the guest name and room number from the reservation.
+2. Scan or type the RFID card number and confirm the card encodes correctly at the door lock.
+3. Enter the check-in and expected check-out dates that the card should be active.
+4. Record how many cards were issued and the staff member who encoded them.
+5. Add guest contact details only if the guest has provided them for this stay.
 
 ## Field-by-Field Explanation
-* **Hotel Connect RFID Card** (`hotel_connect_rfid_card_number`, `text`, required/optional): Enter the guest's RFID card number, which is used to identify the guest's RFID card.
-* **Checkin Date** (`checkin_date`, `date`, required/optional): Select the date the guest is checking in to the hotel.
-* **Guest Name** (`guest_name`, `text`, required/optional): Enter the guest's name as it appears on their RFID card.
-* **Stay Start Date** (`stay_start_date`, `date`, required/optional): Select the start date of the guest's stay.
-* **Stay End Date** (`stay_end_date`, `date`, required/optional): Select the end date of the guest's stay.
-* **Room Number** (`room_number`, `text`, required/optional): Enter the room number of the guest's room.
-* **Key Card ID** (`keycard_id`, `text`, required/optional): Enter the key card ID (if applicable).
-* **Guest Contact Phone** (`guest_contact_phone`, `text`, required/optional): Enter the guest's contact phone number.
-* **Guest Contact Email** (`guest_contact_email`, `email`, required/optional): Enter the guest's contact email.
+* **Guest Name** (text, required): Name on the reservation; use the primary guest.
+* **Room Number** (text, required): The room the card is programmed to open.
+* **RFID Card Number** (text, required): The identifier printed or encoded on the physical card.
+* **Check-In Date** (date, required): First night the card should grant access.
+* **Check-Out Date** (date, required): Expected departure date when access should expire.
+* **Number of Key Cards Issued** (number, optional): Total cards encoded for this room and stay.
+* **Guest Contact Phone** (text, optional): Phone provided voluntarily for stay-related contact.
+* **Guest Contact Email** (email, optional): Email provided voluntarily for confirmations.
+* **Issued By** (text, optional): Staff identifier for the issuing employee.
 
-## Tips
-* Make sure to enter the correct RFID card number to avoid any errors.
-* Double-check the dates to ensure they are correct.
-* Enter the guest's contact information to ensure they can be reached during their stay.
-* This form is for hotel staff use, so if you're not a staff member, please do not fill out this form.
+## Before Publishing
+Connect this form to your actual property-management and door-lock workflow: cards should be encoded and tested at the lock before the guest leaves the desk, and access must be revoked automatically at check-out or on early departure. Treat card numbers as room-access credentials — restrict who can view completed forms, do not expose card numbers in URLs or guest-facing confirmations, and follow your data-retention policy for guest contact details. Match your check-in/check-out times to your house rules so the card's active window aligns with what you tell the guest.

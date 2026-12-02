@@ -1,84 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: halloween_candy_gram_order_form
+    title: Halloween Candy Gram Order
     pages:
     - id: 1
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Your Name
+      hint: The buyer's name - it appears on the order confirmation, not on the gram itself unless you sign your message.
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Your Email
+      hint: Where we send your order confirmation and delivery updates.
       type: email
       options: []
       required: true
     - id: 3
       name: phone
-      label: phone
-      hint: null
+      label: Your Phone
+      hint: A number we can call if there's a problem with the delivery address.
       type: text
       options: []
       required: true
     - id: 4
       name: shipping_name
-      label: shipping_name
-      hint: null
+      label: Recipient's Name
+      hint: Who the candy gram is for - the person who will receive and open it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: shipping_address
-      label: shipping_address
-      hint: null
+      label: Delivery Address
+      hint: Street address where the gram should arrive - home, workplace, or school front office.
       type: text
       options: []
       required: true
     - id: 6
       name: shipping_city
-      label: shipping_city
-      hint: null
+      label: City
+      hint: City for the delivery address.
       type: text
       options: []
       required: true
     - id: 7
       name: shipping_zip
-      label: shipping_zip
-      hint: null
+      label: ZIP or Postal Code
+      hint: Postal code for the delivery address.
       type: text
       options: []
       required: true
     - id: 8
       name: shipping_date
-      label: shipping_date
-      hint: null
+      label: Preferred Delivery Date
+      hint: Pick a date on or just before Halloween - grams are not guaranteed to arrive on the exact day.
       type: date
       options: []
       required: true
     - id: 9
       name: candy_type
-      label: candy_type
-      hint: null
+      label: Candy Gram Package
+      hint: Choose which treat package comes with your card.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Classic Chocolate Bar Gram
+      - Gummy & Chewy Mix Bag
+      - Peanut-Free Chocolate Gram
+      - Mixed Treats Bag
       required: true
     - id: 10
       name: message
-      label: message
-      hint: null
+      label: Personal Message
+      hint: What we'll write on the gram card - keep it kind and tell us how to sign it (or stay anonymous).
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: quantity
-      label: quantity
-      hint: null
+      label: Number of Grams
+      hint: How many identical grams to send in this order - order again separately for different recipients or messages.
       type: number
       options: []
       required: true
+    - id: 12
+      name: delivery_notes
+      label: Delivery Notes
+      hint: Anything our delivery volunteer needs to know - apartment or room number, school office hours, gate codes, or recipient allergies.
+      type: text
+      options: []
+      required: false

@@ -1,116 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: personal-trainer-review-publication-consent-form
+    title: Personal Trainer Review Consent Form
     pages:
     - id: 1
-      name: personal_trainer_review_publication_consent_form_page_1
-      label: personal-trainer-review-publication-consent
-      hint: null
+      name: client_name
+      label: Your Full Name
+      hint: Your name as you want it to appear next to the published review.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
+      name: client_email
+      label: Your Email Address
+      hint: Used only to confirm and for questions about this consent. Not published.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: phone_number
-      label: phone-number
-      hint: null
+      name: client_phone
+      label: Your Phone Number
+      hint: Optional. Only for confirming this consent.
       type: text
       options: []
       required: false
     - id: 4
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: social_media_handle
+      label: Your Social Media Handle
+      hint: Optional. If you want to be tagged when the review is shared.
+      type: text
       options: []
       required: false
     - id: 5
-      name: social_media_handle
-      label: social-media-handle
-      hint: null
+      name: trainer_name
+      label: Personal Trainer
+      hint: The trainer your review is about, so the review is credited correctly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: testimonial
-      label: testimonial
-      hint: null
+      name: testimonial_text
+      label: Your Review or Testimonial
+      hint: Write the review you consent to have published. Keep it accurate and civil.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: ratings_rating
-      label: ratings-rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: ratings_stars
-      label: ratings-stars
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: publish_website_yes_or_no
-      label: publish-website
-      hint: null
+      name: rating
+      label: Rating
+      hint: Choose the star rating to publish alongside your review.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 1 Star
+      - 2 Stars
+      - 3 Stars
+      - 4 Stars
+      - 5 Stars
+      required: true
+    - id: 8
+      name: publish_channels
+      label: Where This May Be Published
+      hint: Select every channel where you allow your review to appear.
+      type: select_multiple
+      options:
+      - Website
+      - Google
+      - Facebook
+      - Instagram
+      - YouTube
+      - Other
+      required: true
+    - id: 9
+      name: publish_with_name
+      label: Show My Name With the Review
+      hint: Whether you allow your name and photo to appear with the review.
+      type: select_one
+      options:
+      - 'Yes - show my name'
+      - 'No - keep me anonymous'
+      required: true
     - id: 10
-      name: social_media_publishing_permission
-      label: social-media-publishing-permission
-      hint: null
-      type: select_multiple
+      name: consent_to_publish
+      label: I Consent to Publication
+      hint: Confirm you authorize the trainer and studio to publish this review on the selected channels.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - 'Yes, I consent'
+      - 'No, I do not consent'
+      required: true
     - id: 11
-      name: consent
-      label: consent
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 12
-      name: publication_consent_date
-      label: publication-consent-date
-      hint: null
+      name: consent_date
+      label: Consent Date
+      hint: The date you are authorizing this publication.
       type: date
       options: []
-      required: false
-    - id: 13
-      name: publication_consent_time
-      label: publication-consent-time
-      hint: null
+      required: true
+    - id: 12
+      name: consent_time
+      label: Consent Time
+      hint: The time this consent was given (24-hour format).
       type: time
       options: []
       required: false
-    - id: 14
-      name: publication_consent_form
-      label: publication-consent-form
-      hint: null
-      type: note
+    - id: 13
+      name: signature
+      label: Electronic Signature
+      hint: Type your full name to sign the consent electronically.
+      type: text
       options: []
-      required: false
-    - id: 15
-      name: publication_consent_notes
-      label: publication-consent-notes
-      hint: null
-      type: note
+      required: true
+    - id: 14
+      name: notes
+      label: Additional Notes or Requests
+      hint: Optional. Ask to see the final copy before publishing, or request edits.
+      type: text
       options: []
       required: false

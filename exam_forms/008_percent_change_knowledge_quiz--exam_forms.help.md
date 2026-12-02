@@ -1,55 +1,27 @@
-The goal of this form is to help users understand and compute percent changes between values. The form appears to be designed for users to input questions, answers, and related information for a percent change knowledge quiz. 
-
-Upon reviewing the form's structure and fields, it's clear that the form is intended to be completed by users who are familiar with percent change calculations. The form does not seem to be designed for users without prior knowledge of the topic. 
-
-To complete this form, users will need to input specific information about percent changes, including questions, answers, and related details. This will likely require some mathematical understanding and attention to detail.
-
-The form's fields seem to be a mix of text input fields for questions and answers, select_one and select_multiple fields for categorizing changes, and date and time fields for tracking completion dates and times.
-
-Please find the help guide below:
-
 # Percent Change Knowledge Quiz - Help Guide
+
 ## Purpose
-The Percent Change Knowledge Quiz form is designed to help users input and compute percent changes between values. This form is intended for users familiar with percent change calculations and provides a structured way to input specific information about percent changes.
+This quiz tests a student's understanding of percent change: how to compute it, how to read increase and decrease signs, and what the result means. Teachers assign it to students to check mastery of the formula (New Value - Old Value) / Old Value x 100 before moving on to more advanced topics. The form collects the student's name, their answers to seven multiple-choice questions, and the quiz date.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-- Select the percent change question you want to ask in the "What is the percent change question" field.
-- Enter the correct answer to the selected question in the "What is the correct answer" field.
-- Determine the type of change (increase, decrease, both, or neither) for the change in the "What type of change" field.
-- Input the new and old values for the change.
-- Select the correct type of change (increase, decrease) in the "Percent Change" field.
-- Optionally, input additional details such as score, time, date, and notes.
+1. Enter your name so the quiz can be matched to you.
+2. Read each question carefully and select the single best answer.
+3. Only one option is correct for each question; pick it and move on.
+4. Enter today's date at the end, then submit.
 
 ## Field-by-Field Explanation
-* **What is the percent change question** (`percent_change_question`, text, required): Enter the question related to the percent change calculation.
-* **What is the correct answer** (`correct_answer`, text, required): Enter the correct answer to the selected question.
-* **What type of change** (`increase_type`, select_one, optional): Determine the type of change (increase, decrease, both, or neither) for the change.
-* **What is the percent change value** (`change_value`, number, optional): Input the numeric value of the percent change.
-* **New Value** (`new_value`, number, optional): Input the new value related to the percent change.
-* **Old Value** (`old_value`, number, optional): Input the old value related to the percent change.
-* **Percent Change** (`percent_change`, select_one, optional): Select the correct type of change (increase, decrease) in the percent change calculation.
-* **Correct Type** (`correct_type`, select_one, optional): Select the correct type of change (increase, decrease) for the change.
-* **What is the type of change** (`change_type`, select_one, optional): Determine the type of change (increase, decrease) for the change.
-* **What is the type of increase** (`increase_type`, select_one, optional): Determine the type of increase for the change.
-* **What is the type of decrease** (`decrease_type`, select_one, optional): Determine the type of decrease for the change.
-* **What is the percent increase** (`percent_increase`, select_multiple, optional): Select the type of percent increase.
-* **What is the percent decrease** (`percent_decrease`, select_multiple, optional): Select the type of percent decrease.
-* **What is the correct answer 2** (`correct_answer`, text, optional): Enter the correct answer 2.
-* **Submit** (`submit_button`, text, optional): Submit the form for review.
-* **Score** (`score`, number, optional): Input the score related to the completion of the form.
-* **Time** (`time`, time, optional): Input the time when the form was completed.
-* **Date** (`date`, date, optional): Input the date when the form was completed.
-* **Date and Time** (`date_time`, date, optional): Input the date and time when the form was completed.
-* **Email** (`email`, email, optional): Input the email address for notifications or comments.
-* **Phone** (`phone`, text, optional): Input the phone number for further instructions or clarification.
-* **Note** (`note`, note, optional): Add any additional comments or remarks.
-* **Note 2** (`note_2`, note, optional): Add any additional comments or remarks 2.
-* **Note 3** (`note_3`, note, optional): Add any additional comments or remarks 3.
-* **Note 4** (`note_4`, note, optional): Add any additional comments or remarks 4.
+- **Student Name** (text, optional): Your name, used to record the score. Leave blank if the quiz is anonymous.
+- **Question 1: 50 to 60** (select one, required): The correct percent change is 20%, since the increase of 10 is one fifth of the original 50.
+- **Question 2: 80 to 60** (select one, required): The correct answer is 25% decrease, since the drop of 20 is one quarter of the original 80.
+- **Question 3: Formula** (select one, required): Percent change uses (New Value - Old Value) / Old Value x 100.
+- **Question 4: 40 to 50** (select one, required): The correct percent increase is 25%, since 10 is one quarter of 40.
+- **Question 5: 100% increase** (select one, required): A 100% increase means the new value is twice the old value.
+- **Question 6: 200 to 150** (select one, required): The correct percent decrease is 25%, since 50 is one quarter of 200.
+- **Question 7: Negative change** (select one, required): A negative percent change means the value decreased.
+- **Quiz Date** (date, optional): The date the quiz is taken.
 
-## Tips
-* Review each field carefully and ensure accurate input to avoid errors in percent change calculations.
-* Use the correct format for dates and times to avoid errors.
-* Input specific and accurate information for all fields, especially in percent change calculations.
-* If unsure about a field, refer to the provided options or seek guidance from a qualified professional.
+## Before Publishing
+- Confirm the answer choices and the stated correct answers before publishing, so scoring does not grade against the wrong key. The expected answers are: Q1 = 20%, Q2 = 25% decrease, Q3 = formula 1, Q4 = 25%, Q5 = twice the old value, Q6 = 25%, Q7 = value decreased.
+- Decide how scores are recorded. The form collects answers but does not calculate a score automatically; plan how the results will be graded.
+- If this is for a graded classroom assessment, check your school's policy on student data and how quiz responses are stored.
+- If student names are collected, do not publish responses where names can be paired with wrong answers unless you intend to.

@@ -4,195 +4,128 @@ inputSchema:
     title: Nail Technician Team Review Appointment Form
     pages:
     - id: 1
-      name: salon_details
-      label: Salon Details
-      hint: null
+      name: salon_name
+      label: Salon Name
+      hint: Enter the name of the salon or studio conducting the review.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: technician_details
-      label: Technician Details
-      hint: null
+      name: technician_name
+      label: Technician Name
+      hint: Enter the full name of the technician being reviewed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: appointment_date
-      label: Appointment Date
-      hint: null
+      name: review_date
+      label: Review Date
+      hint: Enter the date of the review meeting.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: appointment_time
-      label: Appointment Time
-      hint: null
-      type: time
+      name: review_period
+      label: Review Period
+      hint: Enter the period this review covers, for example Q3 2025 or July to September
+        2025.
+      type: text
       options: []
       required: false
     - id: 5
-      name: review_notes
-      label: Review Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: performance_rating
-      label: Performance Rating
-      hint: null
+      label: Overall Performance Rating
+      hint: Select the overall rating for the review period.
       type: select_one
       options:
+      - Exceeds expectations
+      - Meets expectations
+      - Needs improvement
+      required: true
+    - id: 6
+      name: service_quality_rating
+      label: Service Quality Rating
+      hint: Rate the quality of the technician's workmanship and service.
+      type: select_one
+      options:
+      - Excellent
       - Good
       - Fair
-      required: false
+      - Needs improvement
+      required: true
     - id: 7
-      name: next_steps
-      label: Next Steps
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: communication_rating
+      label: Communication Rating
+      hint: Rate how effectively the technician communicates with clients and teammates.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Needs improvement
+      required: true
     - id: 8
-      name: technician_comments
-      label: Technician Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: time_management_rating
+      label: Time Management Rating
+      hint: Rate how well the technician manages appointment schedules and workflow.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Needs improvement
+      required: true
     - id: 9
-      name: review_notes_manager
-      label: Review Notes - Manager
-      hint: null
-      type: text
-      options: []
+      name: client_feedback_rating
+      label: Client Feedback Rating
+      hint: Rate the technician based on recent client feedback and repeat business.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Needs improvement
       required: false
     - id: 10
-      name: review_notes_client
-      label: Review Notes - Client
-      hint: null
+      name: strengths
+      label: Strengths
+      hint: Note the technician's strengths to recognize and build on.
       type: text
       options: []
       required: false
     - id: 11
-      name: review_notes_manager
-      label: Review Notes - Manager
-      hint: null
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: Note any areas that need improvement, with specific examples where possible.
       type: text
       options: []
       required: false
     - id: 12
-      name: review_notes_client
-      label: Review Notes - Client
-      hint: null
+      name: action_items
+      label: Agreed Action Items
+      hint: List any goals or action items agreed with the technician before the next
+        review.
       type: text
       options: []
       required: false
     - id: 13
-      name: technician_awareness
-      label: Technician Awareness
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: next_review_date
+      label: Next Review Date
+      hint: Enter the date of the next scheduled review meeting.
+      type: date
+      options: []
       required: false
     - id: 14
-      name: communication
-      label: Communication
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: time_management
-      label: Time Management
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: problem_resolution
-      label: Problem Resolution
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: customer_service
-      label: Customer Service
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: review_status
-      label: Review Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 19
-      name: next_appointment
-      label: Next Appointment
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: next_appointment_time
-      label: Next Appointment Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: technician_name
-      label: Technician Name
-      hint: null
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Enter the name of the manager or reviewer completing this form.
       type: text
       options: []
-      required: false
-    - id: 22
-      name: technician_rating
-      label: Technician Rating
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 23
-      name: next_meeting_date
-      label: Next Meeting Date
-      hint: null
-      type: date
+      required: true
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other observations or context for this review.
+      type: text
       options: []
-      required: false
-    - id: 24
-      name: next_meeting_time
-      label: Next Meeting Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: meeting_frequency
-      label: Meeting Frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

@@ -1,206 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: Course Substitution Form
+    title: Course Substitution Request Form
     pages:
     - id: 1
-      name: course_id
-      label: Course Id
-      hint: null
-      type: number
+      name: student_name
+      label: Student Name
+      hint: Full name of the student requesting the substitution.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
+      name: student_id
+      label: Student ID
+      hint: Your student identification number.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
+      name: student_email
+      label: Student Email
+      hint: Your school email address for updates on this request.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: teacher_id
-      label: Teacher Id
-      hint: null
-      type: number
+      name: original_course_code
+      label: Course Code Being Replaced
+      hint: The catalog code of the required course you want to substitute for, such as ENG 101.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: teacher_substitution_id
-      label: Teacher Substitution
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: reason_for_substitution
-      label: Reason For Substitution
-      hint: null
-      type: note
+      name: original_course_title
+      label: Course Title Being Replaced
+      hint: The official title of the course listed above.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: replacement_course_code
+      label: Replacement Course Code
+      hint: The catalog code of the course you propose as the substitute.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: course_substitution_requesting_user
-      label: Course Substitution Requesting User
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: replacement_course_title
+      label: Replacement Course Title
+      hint: The official title of the replacement course.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: teacher_approval
-      label: Teacher Approval
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: replacement_school
+      label: Replacement Institution
+      hint: Optional. If the replacement course was taken at another school, name the institution.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: teacher_comments
-      label: Teacher Comments
-      hint: null
-      type: note
+      name: term_taken
+      label: Term Course Was Taken
+      hint: The term the replacement course was or will be completed, such as Fall 2026.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: student_id
-      label: Student Id
-      hint: null
-      type: number
+      name: reason_for_substitution
+      label: Reason for Substitution
+      hint: Explain why the required course cannot be used and why the replacement is equivalent.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: student_substitution_id
-      label: Student Substitution
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: supporting_documents
+      label: Supporting Documents
+      hint: Optional. Describe any attached documents such as a syllabus, transcript, or advisor letter.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: school_year
-      label: School Year
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: teacher_substitution_requesting_user
-      label: Teacher Substitution Requesting User
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: teacher_confirmation
-      label: Teacher Confirmation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: teacher_confirmation_comments
-      label: Teacher Confirmation Comments
-      hint: null
-      type: note
+      name: advisor_name
+      label: Academic Advisor Name
+      hint: Name of your academic advisor.
+      type: text
       options: []
+      required: true
+    - id: 13
+      name: advisor_email
+      label: Academic Advisor Email
+      hint: School email of your academic advisor.
+      type: email
+      options: []
+      required: true
+    - id: 14
+      name: submission_date
+      label: Submission Date
+      hint: The date this request is submitted.
+      type: date
+      options: []
+      required: true
+    - id: 15
+      name: review_status
+      label: Review Status
+      hint: Optional. Current status of this request as tracked by the department.
+      type: select_one
+      options:
+      - Pending
+      - Approved
+      - Denied
+      - More information needed
       required: false
     - id: 16
-      name: course_substitution_status
-      label: Course Substitution Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 17
-      name: teacher_comments
-      label: Teacher Comments
-      hint: null
-      type: note
+      name: reviewer_notes
+      label: Reviewer Notes
+      hint: Optional. Notes from the department chair or registrar reviewing the request.
+      type: text
       options: []
-      required: false
-    - id: 18
-      name: teacher_requesting_user
-      label: Teacher Requesting User
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: teacher_substitution_approvals
-      label: Teacher Substitution Approvals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: teacher_substitution_requesting_user
-      label: Teacher Substitution Requesting User
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: teacher_requesting_user
-      label: Teacher Requesting User
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: teacher_substitution_approvals_comments
-      label: Teacher Substitution Approvals
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: teacher_requesting_user_approvals_comments
-      label: Teacher Requesting User Approvals Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: teacher_requesting_user_comments
-      label: Teacher Requesting User Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: course_substitution_approvals
-      label: Course Substitution Approvals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

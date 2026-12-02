@@ -1,39 +1,34 @@
-# HistoricWalkingTourSignupForm - Help Guide
+# Historic Walking Tour Signup Form
+
 ## Purpose
-The Historic Walking Tour Signup Form is designed to collect information from participants for a historic walking tour. The form helps us to gather essential details such as participant names, dates, contact information, tour scheduling preferences, and other relevant details to ensure a smooth and enjoyable tour experience for all participants.
+This form books your place on one of our guided historic walking tours through the old town and riverside districts. It's used by visitors, families, and small groups who want a guide's eye on the city's history. A signup records your chosen date and time slot, how to reach you on tour day, your group size, and anything we should know about mobility or pacing. Places are limited per walk, so bookings are confirmed by email on a first-come basis.
 
 ## How To Complete This Form
-
-To complete this form, please follow these steps:
-
-1. Select the date you would like to go on the tour.
-2. Enter your name as you would like it to appear on the tour guide.
-3. Provide your email address so we can contact you with tour updates.
-4. Enter your phone number so we can contact you in case of any last-minute tour changes.
-5. Enter your address if you would like to be contacted at home or work.
-6. Add any additional notes or comments about your participation in the tour.
-7. Choose your preferred tour schedule (morning, afternoon, or all-day tour).
-8. Indicate the number of participants joining with you.
-9. Select the type of participant you are (adult, child, or senior).
-10. Enter the age of each participant.
-11. Select the age group of each participant (5-12, 13-59, or 60+).
+1. Pick the date of the walk you want in "Tour Date" — dates follow our published calendar.
+2. Enter your name as the booker; the guide will check you in against it.
+3. Give us an email address for your confirmation and weather updates.
+4. Add a mobile number we can use only on tour day.
+5. The postal address field is optional — just for our printed events programme if you want one.
+6. Tell us about any mobility needs or pacing concerns in the notes field so we can plan ahead.
+7. Choose your time slot: morning, afternoon, or the all-day tour with the riverside extension.
+8. Count everyone in your group in "Total Number Of Walkers", including yourself.
+9. Select who's coming — adults, children, seniors — to help the guide pitch the route.
 
 ## Field-by-Field Explanation
-
-* **Tour Date**: Choose the date you would like to go on the tour. Please note that we can accommodate only one submission per participant per date.
-* **Participant Name**: Enter your name as you would like it to appear on the tour guide.
-* **Email**: Enter your email address so we can contact you with tour updates.
-* **Phone**: Enter your phone number so we can contact you in case of any last-minute tour changes.
-* **Address**: Enter your address if you would like to be contacted at home or work.
-* **Participant Notes**: Add any additional notes or comments about your participation in the tour.
-* **Tour Scheduling**: Choose your preferred tour schedule (morning, afternoon, or all-day tour).
-* **Number of Participants**: Indicate the number of participants joining with you.
-* **Participant Type**: Select the type of participant you are (adult, child, or senior).
-* **Age of Participant**: Enter the age of each participant.
-* **Age Group**: Select the age group of each participant (5-12, 13-59, or 60+).
+* **Tour Date** (`tourdate`, `date`, required): Which scheduled day you're joining.
+* **Your Name** (`participantname`, `text`, required): The booking name used at check-in.
+* **Email Address** (`email`, `email`, required): Confirmation, meeting point, and updates go here.
+* **Mobile Phone** (`participantphone`, `text`, required): Tour-day contact only — delays, weather calls, or finding the group.
+* **Postal Address** (`participantaddress`, `text`, optional): Only if you'd like the printed programme mailed to you.
+* **Mobility Needs Or Questions** (`participantnotes`, `text`, optional): Accessibility or pacing details that help us look after you.
+* **Time Slot** (`tourscheduling`, `select_one`, required): Morning (9–11), afternoon (2–4), or all-day (9–4) including riverside.
+* **Total Number Of Walkers** (`participantcount`, `number`, required): Your full group size; 8+ should enquire about private tours instead.
+* **Who Is Coming** (`participanttype`, `select_multiple`, optional): Adults, children (5–12), seniors (60+) — helps the guide set pace and content.
 
 ## Tips
+* Book the all-day tour only if you're comfortable on your feet for about four hours of walking plus a lunch break.
+* Wear real walking shoes — the old-town route is cobbled and stays uneven after rain.
+* Arrive ten minutes early; guides wait at the meeting point for five minutes past the hour before setting off.
 
-* Please ensure that you submit only one form per participant per date.
-* If you have any special requirements or needs, please mention them in the "Participant Notes" field.
-* If you have any questions or concerns, please do not hesitate to contact us.
+## Before Publishing
+Publish the current meeting point, cancellation policy (what happens in heavy rain, and how refunds or rebooking work) directly beside this form — these are the first questions every booker asks and the notes field can't answer them for you. Confirm the capacity number your guides actually lead matches what this form allows per slot, and decide whether groups of 8+ really go to private-tour enquiry before you publish that rule. Be honest about the route's physical demands: if there are steps, cobbles, or long standing stops, say so near the form, since it also invites accessibility notes you'll then be expected to act on. Finally, check that tour dates shown wherever this form is embedded are still staffed for the coming season.

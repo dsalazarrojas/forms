@@ -37,7 +37,7 @@ To complete this form, follow the steps below:
 * **Emergency Contact Relationship** (`emergency_contact_relationship`, `text`, required): Describe the relationship between the player and the emergency contact.
 * **Uniform Size** (`uniform_size`, `select_one`, required): Select the player's uniform size. Options include: Youth small, Youth medium, Youth large, Adult small, Adult medium, Adult large, Adult XL, Adult XXL.
 * **Equipment Package Needed** (`equipment_needed`, `select_one`, required): Select whether the player needs an equipment package. Options include: Yes, full package, Yes, partial, No, have own equipment.
-* **Transportation Needs** (`transportation_needs`, `select_one`, required): Select whether the player needs transportation assistance. Options include: True, False.
+* **Transportation Needs** (`transportation_needs`, `select_one`, required): Select whether the player needs transportation assistance. Options include: Yes, No.
 * **Parent Volunteer Interest** (`volunteer_interest`, `select_one`, required): Select the parent's volunteer interest. Options include: Yes, as coach, Yes, as team parent, Yes, occasional, False.
 * **Photo and Video Consent** (`photo_consent`, `select_one`, required): Select whether the player consents to photos and videos being taken. Options include: Yes, I consent, No, I do not consent.
 * **Liability Waiver Agreement** (`waiver_agreement`, `select_one`, required): Select whether the player agrees to the liability waiver. Options include: I agree, I do not agree.
@@ -48,3 +48,11 @@ To complete this form, follow the steps below:
 - Ensure that all required fields are filled out before proceeding.
 - Review each page carefully before submitting the form.
 - If you have any questions or concerns, please contact the team administrator for assistance.
+
+## Before publishing
+
+* **Treat medical information as sensitive.** This form collects medical conditions, current medications, and insurance details for a minor. Store it securely, limit access to coaches and medical personnel who need it, and follow the privacy laws that apply where you operate. This information is not a substitute for a physician's clearance to play.
+* **Have the waiver reviewed first.** The liability waiver agreement is a legal document. Have it reviewed by your league's administrator or a qualified attorney before going live, and confirm that the person signing has the legal authority to consent for the player.
+* **Get consent before using photos.** The photo and video consent field determines whether the team may use images of the player. Respect the "No, I do not consent" answer, and follow any rules about minors' images that apply in your region.
+* **Confirm volunteer screening.** If parents can volunteer as coaches or team helpers, make sure your organization's background-check and child-safety policies are in place before you begin collecting volunteer interest.
+* **Keep emergency information current.** Registration often happens months before the season starts. Tell families how and when they can update emergency contacts and medical details.

@@ -1,62 +1,69 @@
 # COVID 19 Client Health Questionnaire - Help Guide
 ## Purpose
-This form collects information about a patient's health status, medical history, and contact information for COVID-19 assessment and treatment. It helps healthcare professionals gather essential data for patient care and risk assessment.
+This form collects a patient's health status, medical history, and contact information to support COVID-19 assessment and care. It gathers current symptoms, known exposure and travel history, vaccination status, underlying conditions, and household risk factors. Healthcare staff use it to prepare for a visit and to inform risk assessment and care planning.
 
 ## How To Complete This Form
-1. Fill in your personal details: Provide your full name, date of birth, email, phone number, address, city, state, and zip code.
-2. Select your gender.
-3. List your emergency contact name and phone number.
-4. Answer questions about your current symptoms, medical conditions, medications, and allergies.
-5. Provide information about your vaccination status and travel history.
-6. Select your healthcare worker status and essential worker status.
-7. Specify your living situation, household members, and potential high-risk household members.
-8. Choose your reason for visit and provide any additional health notes.
-9. Sign the form by typing your full name.
+1. Fill in your personal details: provide your full name, date of birth, gender, email, phone number, address, city, state, and ZIP code.
+2. List an emergency contact name and phone number.
+3. Provide your primary care physician and insurance details, if you have them.
+4. Answer the questions about your current symptoms, known exposure, recent travel, and COVID-19 vaccination status.
+5. List your underlying medical conditions, current medications, drug allergies, and smoking status.
+6. Enter your occupation and whether you are a healthcare or essential worker.
+7. Describe your living situation, household size, and whether anyone in your household is high risk.
+8. Choose your reason for visit, add any other health notes, and sign by typing your full name with today's date.
 
 ## Field-by-Field Explanation
 
-* **Patient Name** (`patient_name`, text, required): Enter your full legal name.
-* **Date of Birth** (`date_of_birth`, date, required): Enter your date of birth in MM-DD-YYYY format.
-* **Gender** (`gender`, select_one, required): Select your gender from Male, Female, Other, or Prefer Not to Say.
-* **Email Address** (`email_address`, email, required): Enter your email address for communication purposes.
-* **Phone Number** (`phone_number`, text, required): Enter your best contact number.
-* **Street Address** (`address`, text, required): Enter your complete address.
-* **City** (`city`, text, required): Enter the city where you reside.
-* **State** (`state`, text, required): Enter your state or province of residence.
-* **ZIP Code** (`zip_code`, text, required): Enter your postal code.
-* **Emergency Contact Name** (`emergency_contact_name`, text, required): Enter the full name of your emergency contact.
-* **Emergency Contact Phone** (`emergency_contact_phone`, text, required): Enter your contact phone number.
-* **Primary Care Physician** (`primary_care_physician`, text, not required): Enter your doctor's name, if applicable.
-* **Physician Phone** (`physician_phone`, text, not required): Enter your doctor's phone number, if applicable.
-* **Insurance Provider** (`insurance_provider`, text, not required): Enter your insurance company name, if applicable.
-* **Insurance ID** (`insurance_id`, text, not required): Enter your member ID number, if applicable.
-* **Questionnaire Date** (`questionnaire_date`, date, required): Enter the current date.
-* **Current Symptoms** (`current_symptoms`, select_multiple, required): Select all the symptoms that apply from the list.
-* **Symptom Severity** (`symptom_severity`, select_one, not required): If symptomatic, select the severity of your symptoms from Mild, Moderate, Severe, or Not Applicable.
-* **Known COVID-19 Exposure** (`known_exposure`, select_one, required): Select Yes - Confirmed case, Yes - Suspected case, False, or Unsure if you have known exposure in the past 14 days.
-* **Recent Travel** (`recent_travel`, select_one, required): Select No travel, Domestic travel, or International travel if you have traveled in the past 14 days.
-* **Travel Locations** (`travel_locations`, text, not required): Enter the locations you have visited, if applicable.
-* **Previous COVID-19 Infection** (`previous_covid_infection`, select_one, required): Select Yes - Confirmed by test, Yes - Suspected, False, or Unsure if you have had COVID-19.
-* **Infection Date** (`infection_date`, date, not required): Enter the date of your previous COVID-19 infection, if known.
-* **Vaccination Status** (`vaccination_status`, select_one, required): Select Not vaccinated, Partially vaccinated - 1 dose, Fully vaccinated - Primary series, Boosted, or Prefer not to say if you are not vaccinated.
-* **Vaccine Brand** (`vaccine_brand`, text, not required): Enter the brand of the COVID-19 vaccine you received, if applicable.
-* **Underlying Medical Conditions** (`medical_conditions`, select_multiple, required): Select all the medical conditions that apply from the list.
-* **Current Medications** (`current_medications`, text, not required): List all your current medications, if applicable.
-* **Allergies** (`allergies`, text, not required): List any allergies you have, if applicable.
-* **Smoking Status** (`smoking_status`, select_one, required): Select Never smoked, Former smoker, or Current smoker.
-* **Occupation** (`occupation`, text, required): Enter your current job.
-* **Healthcare Worker** (`healthcare_worker`, select_one, required): Select True or False if you are a healthcare worker.
-* **Essential Worker** (`essential_worker`, select_one, required): Select True or False if you are an essential worker.
-* **Living Situation** (`living_situation`, select_one, required): Select Single family home, Apartment, Dormitory, Group home, Long-term care facility, Homeless or shelter, or Other.
-* **Number of Household Members** (`household_members`, number, required): Enter the number of people living with you.
-* **High Risk Household Members** (`high_risk_household`, select_one, required): Select True, False, or Unsure if you have high-risk household members.
-* **Reason for Visit** (`reason_for_visit`, select_one, required): Select COVID-19 testing, Vaccination, Symptoms evaluation, Follow-up, or Other medical care.
-* **Additional Health Notes** (`additional_health_notes`, text, not required): Enter any other health information.
-* **Patient Signature** (`patient_signature`, text, required): Type your full name.
-* **Date Signed** (`date_signed`, date, required): Enter the current date.
+* **Patient Name**: Enter your full legal name.
+* **Date of Birth**: Enter your date of birth in MM-DD-YYYY format.
+* **Gender**: Select your gender from Male, Female, Other, or Prefer Not to Say.
+* **Email Address**: Enter your email address for communication purposes.
+* **Phone Number**: Enter your best contact number.
+* **Street Address**: Enter your complete address.
+* **City**: Enter the city where you reside.
+* **State**: Enter your state or province of residence.
+* **ZIP Code**: Enter your postal code.
+* **Emergency Contact Name**: Enter the full name of your emergency contact.
+* **Emergency Contact Phone**: Enter the phone number of your emergency contact.
+* **Primary Care Physician**: Enter your doctor's name, if applicable.
+* **Physician Phone**: Enter your doctor's phone number, if applicable.
+* **Insurance Provider**: Enter your insurance company name, if applicable.
+* **Insurance ID**: Enter your member ID number, if applicable.
+* **Questionnaire Date**: Enter the current date.
+* **Current Symptoms**: Select all symptoms that currently apply, or None.
+* **Symptom Severity**: If symptomatic, select the severity from Mild, Moderate, Severe, or Not Applicable.
+* **Known COVID-19 Exposure**: Select whether you had contact with a confirmed or suspected case in the past 14 days, or select No or Unsure.
+* **Recent Travel**: Select whether you have traveled domestically or internationally in the past 14 days.
+* **Travel Locations**: Enter the locations you visited, if applicable.
+* **Previous COVID-19 Infection**: Select whether you have previously had COVID-19, confirmed by test, suspected, not had it, or unsure.
+* **Infection Date**: Enter the date of your previous COVID-19 infection, if known.
+* **Vaccination Status**: Select the option that matches your current vaccination status (not vaccinated, partially vaccinated, fully vaccinated, boosted, or prefer not to say).
+* **Vaccine Brand**: Enter the brand of the COVID-19 vaccine you received, if known.
+* **Underlying Medical Conditions**: Select all medical conditions that apply, or None.
+* **Current Medications**: List all your current medications, if any.
+* **Drug Allergies**: List any allergies you have, if any.
+* **Smoking Status**: Select Never smoked, Former smoker, or Current smoker.
+* **Occupation**: Enter your current job.
+* **Healthcare Worker**: Select Yes if you work in healthcare.
+* **Essential Worker**: Select Yes if you work in a critical infrastructure role.
+* **Living Situation**: Select the type of residence (single family home, apartment, dormitory, group home, long-term care facility, homeless or shelter, or other).
+* **Number of Household Members**: Enter the number of people living with you.
+* **High Risk Household Members**: Select Yes if anyone in your household is elderly or immunocompromised.
+* **Reason for Visit**: Select why you are here today (COVID-19 testing, vaccination, symptoms evaluation, follow-up, or other medical care).
+* **Additional Health Notes**: Enter any other information relevant to your care.
+* **Patient Signature**: Type your full name to sign.
+* **Date Signed**: Enter today's date.
 
 ## Tips
-* Ensure you fill out the form accurately and honestly.
-* If you are unsure about any of the questions, select the corresponding option or enter the information as best as you can.
+* Fill out the form accurately and honestly — it is used for your care.
+* If you are unsure about any question, choose the Unsure option or give the information as best you can.
 * Review the form carefully before submitting it.
-* If you need assistance, please ask your healthcare professional for help.
+* If you need assistance, ask a healthcare professional for help.
+
+## Before publishing
+
+* This questionnaire supports care and risk assessment; it is not a diagnosis, and it does not certify a negative or positive COVID-19 status on its own. Test results and clinical judgment remain the responsibility of the treating clinician.
+* The information is health data and should be handled as protected health information. Confirm your organization's consent, authorization, and storage requirements, and limit access to the care team — do not imply compliance with HIPAA or any other regulation without confirming your obligations.
+* Screening questions and symptom lists should be kept consistent with current public health guidance, and should not be presented as clinical recommendations.
+* Signatures collected by typing a name are an acknowledgment, not necessarily a legally valid signature in every jurisdiction. Confirm the process with your legal or compliance team before relying on it.
+* Only collect the insurance details you actually need for billing, and keep them as secure as the rest of the health record.

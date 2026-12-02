@@ -4,108 +4,99 @@ inputSchema:
     title: Onboarding Feedback Questionnaire
     pages:
     - id: 1
-      name: onboarding_feedback_questionnaire_1
-      label: What can we improve on our onboarding process?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: onboarding_feedback_questionnaire_2
-      label: How would you rate the clarity of our onboarding process?
-      hint: null
+      name: clarity_rating
+      label: How would you rate the clarity of the onboarding process?
+      hint: Choose the option that best matches your experience.
       type: select_one
       options:
       - Very clear
       - Somewhat clear
       - Not very clear
       - Not at all clear
-      required: false
-    - id: 3
-      name: onboarding_feedback_questionnaire_3
-      label: What were some challenges you faced during onboarding?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: onboarding_feedback_questionnaire_4
+      required: true
+    - id: 2
+      name: engagement_rating
       label: How engaging was your onboarding experience?
-      hint: null
+      hint: Choose the option that best matches your experience.
       type: select_one
       options:
       - Engaging
       - Somewhat engaging
       - Not engaging
       - Not at all engaging
-      required: false
-    - id: 5
-      name: onboarding_feedback_questionnaire_5
-      label: What did we do well that was different from others?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: onboarding_feedback_questionnaire_6
-      label: How can we improve onboarding process communication?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: onboarding_feedback_questionnaire_7
-      label: Was your onboarding experience unique?
-      hint: null
-      type: select_one
-      options:
-      - Very unique
-      - Somewhat unique
-      - Not very unique
-      - Not at all unique
-      required: false
-    - id: 8
-      name: onboarding_feedback_questionnaire_8
-      label: What areas of the onboarding process did you find difficult to adjust
-        to?
-      hint: null
-      type: select_multiple
-      options:
-      - Adjusting to new technology
-      - Adjusting to new processes
-      - Building relationships
-      - Other
-      required: false
-    - id: 9
-      name: onboarding_feedback_questionnaire_9
-      label: What did we do well that was not typically part of our onboarding process?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: onboarding_feedback_questionnaire_10
-      label: How well did the onboarding process align with company values?
-      hint: null
+      required: true
+    - id: 3
+      name: values_alignment
+      label: How well did the onboarding process reflect company values?
+      hint: Think about how well the experience matched what the company says it stands for.
       type: select_one
       options:
       - Aligns closely
       - Somewhat aligns
       - Not very well
       - Not at all
+      required: true
+    - id: 4
+      name: challenge_areas
+      label: Which areas did you find difficult to adjust to?
+      hint: Select all that apply, or choose Other.
+      type: select_multiple
+      options:
+      - Adjusting to new technology
+      - Adjusting to new processes
+      - Building relationships
+      - Navigating company culture
+      - Other
       required: false
-    - id: 11
-      name: onboarding_feedback_questionnaire_11
-      label: How can we make onboarding duration more effective?
-      hint: null
+    - id: 5
+      name: challenges_text
+      label: What challenges did you face during onboarding?
+      hint: Describe any difficulties you ran into, or leave blank if none.
       type: text
       options: []
       required: false
-    - id: 12
-      name: onboarding_feedback_questionnaire_12
-      label: What suggestions do you have for us to improve the onboarding process
-        for future new employees?
-      hint: null
+    - id: 6
+      name: good_feedback
+      label: What did the company do well during your onboarding?
+      hint: Share what worked well so we can keep doing it.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: communication_improvement
+      label: How could onboarding communication have been better?
+      hint: Examples might include clearer timelines, contacts, or expectations.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: duration_rating
+      label: How would you rate the length of the onboarding process?
+      hint: Tell us whether the process felt too long, about right, or too short.
+      type: select_one
+      options:
+      - Too short
+      - About right
+      - Too long
+      required: false
+    - id: 9
+      name: overall_experience
+      label: How would you rate your overall onboarding experience?
+      hint: Rate from 1 (poor) to 5 (excellent).
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: improvement_suggestions
+      label: What suggestions do you have for future onboarding?
+      hint: Anything you would change to make onboarding better for the next new employee.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: department
+      label: Department
+      hint: Your department or team, if you are comfortable sharing it.
       type: text
       options: []
       required: false

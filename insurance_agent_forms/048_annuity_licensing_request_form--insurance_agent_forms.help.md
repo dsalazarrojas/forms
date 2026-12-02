@@ -51,3 +51,11 @@ This form is designed to collect information from insurance agents applying for 
 * **Applicant Signature** (38, text): Sign your name to submit the application.
 * **Signature Date** (39, date): Date of signature.
 * **Additional Comments** (40, text): Enter any additional comments or information.
+
+## Before Publishing
+
+- Completing this form collects the information your licensing team needs to review an annuity license application; it is not itself a filing with any state insurance regulator. Applicants must still complete the official licensing process (for example, through their state insurance department or NIPR) for a license to be granted.
+- This form gathers sensitive information — Social Security number, fingerprint status, criminal history, regulatory history, and payment details. Transmit and store it securely, and never ask applicants to email a completed copy.
+- Some states require an explicit authorization or disclosure before an applicant can be asked about criminal history or background checks. Confirm the rules for each licensing state before publishing.
+- Do not ask applicants to type full credit or debit card numbers into this form. Route payments through a PCI-compliant processor and use this form only to record the applicant's chosen payment method and fee amount.
+- Licensing requirements, exam requirements, and fees vary by state and change over time. Review them before publishing so the options match your current process, and note that submitting this form does not guarantee a license will be approved.

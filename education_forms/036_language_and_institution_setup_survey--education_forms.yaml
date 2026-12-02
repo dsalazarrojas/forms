@@ -4,222 +4,103 @@ inputSchema:
     title: Language And Institution Setup Survey
     pages:
     - id: 1
-      name: language_preferences
-      label: Language Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - English
-      - Spanish
-      - French
+      name: setup_intro
+      label: Language And Institution Setup Survey
+      hint: Help us set up your language and institution preferences so we can tailor content and communication to your needs.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: institutional_affiliations
-      label: Institutional Affiliations
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: respondent_name
+      label: Respondent Name
+      hint: Enter your full name.
+      type: text
+      options: []
       required: false
     - id: 3
       name: preferred_language
       label: Preferred Language
-      hint: null
+      hint: Select the language you prefer for communication and learning materials.
       type: select_one
       options:
       - English
       - Spanish
       - French
-      required: false
+      - Other
+      required: true
     - id: 4
-      name: institution_name
-      label: Institution Name
-      hint: null
-      type: text
-      options: []
+      name: additional_languages
+      label: Other Languages You Speak
+      hint: Select all other languages you speak or are learning.
+      type: select_multiple
+      options:
+      - English
+      - Spanish
+      - French
+      - Other
       required: false
     - id: 5
+      name: language_level
+      label: Language Proficiency Level
+      hint: Select your current proficiency level in your preferred language.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Fluent
+      required: true
+    - id: 6
+      name: institution_name
+      label: Institution Name
+      hint: Enter the name of the school, university, or organization you are associated with.
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: institution_type
       label: Institution Type
-      hint: null
+      hint: Select the type of institution you belong to.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: institution_level
-      label: Institution Level
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
+      - Elementary School
+      - Secondary School
+      - College Or University
+      - Language School
+      - Company Or Organization
+      - Other
+      required: true
+    - id: 8
       name: institution_location
       label: Institution Location
-      hint: null
+      hint: Enter the city and country where the institution is located.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: preferred_institution
-      label: Preferred Institution
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false
     - id: 9
-      name: language_skills
-      label: Language Skills
-      hint: null
-      type: select_multiple
-      options:
-      - Skill 1
-      - Skill 2
-      - Skill 3
-      required: false
-    - id: 10
-      name: language_level
-      label: Language Level
-      hint: null
+      name: role_at_institution
+      label: Your Role
+      hint: Select your role at the institution.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
+      - Student
+      - Teacher
+      - Staff
+      - Administrator
+      - Parent
+      - Other
+      required: true
+    - id: 10
       name: email_address
       label: Email Address
-      hint: null
+      hint: Enter the email address where you want to receive updates.
       type: email
       options: []
-      required: false
-    - id: 13
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: other_contact
-      label: Other Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
+      required: true
+    - id: 11
       name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Add any other information about your language needs or institution setup that we should know.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: institutional_affiliations_comments
-      label: Institutional Affiliations Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: language_preferences_comments
-      label: Language Preferences Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: preferred_language_comments
-      label: Preferred Language Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: institutional_affiliations
-      label: Institutional Affiliations
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: preferred_institution
-      label: Preferred Institution
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: language
-      label: Language
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 22
-      name: institutional_affiliations_1
-      label: Institutional Affiliations 1
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: institutional_affiliations_2
-      label: Institutional Affiliations 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 24
-      name: preferred_language_1
-      label: Preferred Language 1
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: preferred_language_2
-      label: Preferred Language 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false

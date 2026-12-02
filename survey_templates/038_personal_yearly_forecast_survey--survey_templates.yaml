@@ -4,207 +4,127 @@ inputSchema:
     title: Personal Yearly Forecast Survey
     pages:
     - id: 1
-      name: past_year
-      label: Past Year
-      hint: null
+      name: respondent_name
+      label: Your Name
+      hint: Enter your name or a nickname, you may leave this blank for an anonymous response
       type: text
       options: []
       required: false
     - id: 2
-      name: goals
-      label: Goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: respondent_email
+      label: Email for Forecast Summary
+      hint: Enter your email if you want a copy of your responses, otherwise leave blank
+      type: email
+      options: []
       required: false
     - id: 3
-      name: past_relationships
-      label: Past Relationships
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: reflection_year
+      label: Year You Are Reflecting On
+      hint: Enter the year you are reviewing, for example 2025
+      type: number
+      options: []
+      required: true
     - id: 4
-      name: current_relationships
-      label: Current Relationships
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: past_goals
-      label: Past Goals_goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: past_obstacles
-      label: Past Obstacles
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: next_year
-      label: Next Year
-      hint: null
+      name: past_year_highlight
+      label: Biggest Highlight From the Past Year
+      hint: Briefly describe your proudest moment or achievement from the past year
       type: text
       options: []
       required: false
-    - id: 8
-      name: next_goals
-      label: Next Goals
-      hint: null
+    - id: 5
+      name: past_year_challenges
+      label: Challenges You Faced Last Year
+      hint: Select the types of challenges you encountered
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Health
+      - Relationships
+      - Work or Studies
+      - Finances
+      - Time Management
+      - Other
       required: false
-    - id: 9
-      name: next_relationships
-      label: Next Relationships
-      hint: null
+    - id: 6
+      name: current_satisfaction
+      label: Current Life Satisfaction
+      hint: Select how satisfied you feel with your life overall right now
+      type: select_one
+      options:
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: false
+    - id: 7
+      name: next_year_goals
+      label: Goals for the Next Year
+      hint: Select the areas where you want to set goals
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Health and Wellness
+      - Career or Education
+      - Finances
+      - Relationships
+      - Personal Growth
+      - Travel or Adventure
+      required: true
+    - id: 8
+      name: primary_focus
+      label: Primary Focus for Next Year
+      hint: Choose the one area you most want to prioritize
+      type: select_one
+      options:
+      - Health and Wellness
+      - Career or Education
+      - Finances
+      - Relationships
+      - Personal Growth
+      - Travel or Adventure
+      required: true
+    - id: 9
+      name: habits_to_build
+      label: Habits You Want to Build
+      hint: Describe a habit you want to start, for example daily morning walks
+      type: text
+      options: []
       required: false
     - id: 10
-      name: next_obstacles
-      label: Next Obstacles
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: habits_to_change
+      label: Habits You Want to Change
+      hint: Describe a habit you want to reduce or let go of
+      type: text
+      options: []
       required: false
     - id: 11
-      name: self_care
-      label: Self Care
-      hint: null
+      name: support_needed
+      label: Support That Would Help You
+      hint: Select the kinds of support that would help you reach your goals
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Accountability Partner
+      - Mentorship or Coaching
+      - Financial Planning
+      - Community or Peer Group
+      - Health Resources
+      - None Needed
       required: false
     - id: 12
-      name: next_year_goals
-      label: Next Year Goals
-      hint: null
-      type: select_multiple
+      name: confidence_next_year
+      label: Confidence About Next Year
+      hint: Select how confident you feel about achieving your next-year goals
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very Confident
+      - Somewhat Confident
+      - Neutral
+      - Not Very Confident
+      - Not At All Confident
       required: false
     - id: 13
-      name: current_obstacles
-      label: Current Obstacles
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: next_year_obstacles
-      label: Next Year Obstacles
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: past_habits
-      label: Past Habits
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: next_habits
-      label: Next Habits
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: next_year_habits
-      label: Next Year Habits
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: past
-      label: Past
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: past
-      label: past_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: current_date
-      label: Current Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: next
-      label: Next
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: next_date
-      label: Next prophets_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: time
-      label: next_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: additional_thoughts
+      label: Anything Else You Would Like to Share
+      hint: Add any other reflections or hopes for the year ahead
+      type: text
       options: []
       required: false

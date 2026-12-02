@@ -1,192 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: monthly_mvp_voting_form
+    title: Monthly MVP Voting Form
     pages:
     - id: 1
-      name: select_mvp
-      label: Choose Mvp
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: nominee_name
-      label: Nominee Name
-      hint: null
-      type: text
+      name: voting_header
+      label: -- Voting Period --
+      hint: Section heading. No action needed.
+      type: note
       options: []
       required: false
+    - id: 2
+      name: voting_month
+      label: Voting Month
+      hint: The month this vote is for.
+      type: select_one
+      options:
+      - January
+      - February
+      - March
+      - April
+      - May
+      - June
+      - July
+      - August
+      - September
+      - October
+      - November
+      - December
+      required: true
     - id: 3
-      name: nominee_email
-      label: Email
-      hint: null
-      type: email
+      name: nominee_header
+      label: -- Nominee --
+      hint: Section heading. No action needed.
+      type: note
       options: []
       required: false
     - id: 4
-      name: nominee_job_title
-      label: Nominee Job Title
-      hint: null
+      name: nominee_name
+      label: Nominee Name
+      hint: The name of the team member you are nominating.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: nominee_contribution
-      label: Nominee Contribution
-      hint: Describe the nominee's contribution
-      type: text
+      name: nominee_email
+      label: Nominee Email
+      hint: The nominee's work email, if you have it.
+      type: email
       options: []
       required: false
     - id: 6
-      name: nominee_reason_for_nomination
-      label: Reason For Nomination
-      hint: Explain the reason for the nomination
+      name: nominee_job_title
+      label: Nominee Job Title
+      hint: The nominee's role or job title.
       type: text
       options: []
       required: false
     - id: 7
-      name: team_members_voted_for
-      label: Team Members Voted For
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: submit
-      label: Submit
-      hint: null
+      name: nominee_contribution
+      label: Nominee Contribution
+      hint: Describe what the nominee did that stands out this month.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: nominee_reason_for_nomination
+      label: Reason for Nomination
+      hint: Explain why this person deserves the MVP award.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: team_name
-      label: Team Name
-      hint: null
+      name: voter_name
+      label: Your Name
+      hint: Optional. Your name if you want to be credited with the vote.
       type: text
       options: []
       required: false
     - id: 10
-      name: team_email
-      label: Team Email
-      hint: null
-      type: email
+      name: team_name
+      label: Team Name
+      hint: The team you belong to (optional).
+      type: text
       options: []
       required: false
     - id: 11
-      name: month
-      label: Month
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: year
-      label: Year
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: time_of_day
-      label: Time of Day
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: vote
-      label: Vote
-      hint: Enter your vote for
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: vote_for
-      label: Vote For
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
       name: comments
-      label: Comments
-      hint: Enter comments about the nomination
+      label: Additional Comments
+      hint: Anything else to add about the nomination.
       type: text
-      options: []
-      required: false
-    - id: 19
-      name: submit_button
-      label: Submit Button
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: team_lead
-      label: Team Lead
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: nominee
-      label: Nominee
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: team
-      label: Team
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: mvp_form_submit
-      label: MVP Form Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: mvp_note
-      label: Note
-      hint: Additional notes about the submission
-      type: note
       options: []
       required: false

@@ -1,38 +1,36 @@
-# fleet_vehicle_requisition_form - Help Guide
+# Fleet Vehicle Requisition Form - Help Guide
+
 ## Purpose
-This form is used to request access to a company's fleet vehicle. It is intended to capture essential information about the vehicle and the reason for the request.
+This form lets employees request a company fleet vehicle for business travel. It is used by staff who need a car, van, or truck for field work, deliveries, client visits, or site inspections, and by fleet managers who schedule, approve, and track vehicle assignments. The form collects who needs the vehicle, when and where it will be used, what type is required, who will drive it, and the business justification.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Fill in the "Company Details" page with your company information.
-2. On the "Driver Details" page, select the applicable vehicle type.
-3. On the "Vehicle Type Details" page, select the applicable vehicle model.
-4. On the "Vehicle Year" page, select the year of the vehicle.
-5. On the "Vehicle Make" page, enter the vehicle make.
-6. On the "Vehicle Color" page, select the vehicle color.
-7. On the "Vehicle Registration" page, enter the vehicle registration number.
-8. In the "Reason for Request" field, explain the reason for the vehicle request.
-9. On the "Assigned Tool" page, enter the tool assigned for the vehicle request.
-10. On the "Assigned User" page, enter the user assigned for the vehicle request.
-11. In the "Notes" field, enter any additional comments or notes about the vehicle request.
-12. On the "Vehicle Requisition Status" page, select the current status of the vehicle request.
+1. Enter your name, department, email, and phone so the fleet team can reach you.
+2. Choose the vehicle type you need and note any preferred make, model, or cargo features.
+3. Enter the date needed and expected return date, plus the destination or route and the purpose of the trip.
+4. If someone other than you will drive, add the driver name and indicate whether their license is verified on file.
+5. Add any special notes (roof rack, accessibility, after-hours pickup) and submit with status set to Pending. Fleet staff will update the status after review.
 
 ## Field-by-Field Explanation
+* **Requester Name** (text, required): Full name of the person submitting the request.
+* **Department** (text, required): Department or cost center for tracking and chargeback.
+* **Email Address** (email, required): Work email for approval and pickup notifications.
+* **Phone Number** (text, optional): Daytime phone for coordination if the vehicle assignment changes.
+* **Fleet Manager or Approver** (text, optional): Name of the manager who should review this request, if known.
+* **Vehicle Type Needed** (select_one, required): Choose Sedan, SUV, Van, Pickup Truck, Box Truck, or Other.
+* **Preferred Make, Model, or Features** (text, optional): Specific vehicle or feature request. Leave blank for any available vehicle in that class.
+* **Date Needed** (date, required): First day you need the vehicle.
+* **Expected Return Date** (date, required): Planned return date for scheduling.
+* **Destination or Route** (text, required): City, facility, or route where the vehicle will be driven.
+* **Purpose of Trip** (text, required): Short business justification (e˜.g., "Deliver equipment to North Warehouse").
+* **Driver Name** (text, optional): Licensed driver if different from requester.
+* **Driver Holds Valid License on File?** (select_one, optional): Confirm license verification status with fleet management.
+* **Additional Notes** (text, optional): Equipment needs, accessibility, or pickup instructions.
+* **Request Status** (select_one, optional): Leave as Pending on submission; fleet staff will set Approved, Denied, Completed, or Cancelled.
 
-* **Company Details** (1): Enter your company details here.
-* **vehicle_type** (2): Select the type of vehicle you need access to (e.g., "Yes" or "No").
-* **Fleet Manager Details** (3): Enter the name and contact information of the fleet manager handling the request.
-* **Driver Details** (4): Select the drivers who will be driving the vehicle (e.g., "Yes" or "No").
-* **Vehicle Type Details** (5): Enter detailed information about the vehicle type (e.g., model, make, etc.).
-* **Vehicle Model** (6): Select the vehicle model (e.g., "Yes" or "No").
-* **Vehicle Year** (7): Select the year of the vehicle.
-* **Vehicle Make** (8): Enter the vehicle make.
-* **Vehicle Color** (9): Select the color of the vehicle.
-* **Vehicle Registration** (10): Enter the vehicle registration number.
-* **Reason for Request** (11): Explain the reason for the vehicle request.
-* **Assigned Tool** (12): Enter the tool assigned for the vehicle request.
-* **Assigned User** (13): Enter the user assigned for the vehicle request.
-* **Notes** (14): Enter any additional comments or notes about the vehicle request.
-* **Vehicle Requisition Status** (15): Select the current status of the vehicle request (e.g., "Active" or "Inactive").
+## Before Publishing
+Customize vehicle types to match your actual fleet — remove classes you do not operate and add any you do (e.g., EV, refrigerated van). Link this form to your real approval workflow: state who approves (fleet manager, supervisor, or both), expected turnaround, and how drivers show a valid license and insurance before keys are released. Do not imply that submitting the form guarantees a vehicle; availability depends on scheduling, maintenance, and eligibility. Keep driver license numbers and personal data out of this form unless your system is secured for it; verify licenses through your HR or fleet system instead. Review usage policies, mileage logging, and fuel or charging procedures so requesters know their responsibilities before they drive.
+
+## Tips
+* Submit requests at least 2–3 business days in advance when possible.
+* Double-check dates — return date must be on or after the date needed.
+* If you need special equipment, note it early so it can be installed or reserved.

@@ -1,40 +1,44 @@
 # Internal Audit Conference Registration - Help Guide
+
 ## Purpose
-The internal audit conference registration form is designed to collect essential information from attendees to ensure a smooth and successful event. Please follow this guide to fill out the form correctly.
+
+The Internal Audit Conference Registration form collects the details conference organizers need to register attendees for the event: who they are, their organization and job title, how they will attend (in person, virtual, or hybrid), and which sessions they prefer. It also gathers practical needs such as dietary and accessibility requirements and emergency contact details for in-person attendees. Organizers use the submissions to plan sessions, catering, accommodation, and attendee communications.
 
 ## How To Complete This Form
-1. Fill out the form with the required information (marked as required).
-2. If you're unsure about any field, please refer to the field-by-field explanation below.
-3. Review your form before submission to ensure accuracy and completeness.
+
+1. Enter your name, job title, organization, and work email so your badge and confirmation are correct.
+2. Choose your registration type and select the sessions you are interested in.
+3. List any dietary or accessibility requirements and whether you need accommodation help.
+4. If you are attending in person, add an emergency contact.
+5. Decide whether the organizers may share your name, title, and organization with sponsors and attendees, then type your name to confirm and enter today's date.
 
 ## Field-by-Field Explanation
-* **Attendee Details** (Required): Please fill out your name, title, and contact information (if available).
-* **Session Preferences** (Optional): Select the sessions you are interested in attending. You can select multiple sessions by holding down the Ctrl key while clicking on the sessions.
-* **Requirements** (Optional): If you have any specific requirements or requests, please fill this field with a brief description.
-* **Contact Information** (Optional): Provide your contact information for follow-up communication.
-* **Email** (Optional): Enter your email address, which will be used for communication and event updates.
-* **Phone** (Optional): Enter your phone number for further contact.
-* **Date** (Optional): Please enter the date of the event (if it's not already filled out).
-* **Time** (Optional): Enter the time of the event (if it's not already filled out).
-* **Note** (Optional): Write any additional notes about your registration or requirements.
-* **Attendee Session Preferences** (Optional): Confirm your interest in attending sessions.
-* **Session 1/2/3** (Optional): If you're interested in specific sessions, fill out the corresponding field with a brief description.
-* **Required Session Preference** (Optional): Indicate if you have any required session preference.
-* **Attendee Requirements** (Optional): If you have any special requirements, please describe them briefly.
-* **Additional Requirements** (Optional): If you have any additional requirements, please list them out.
-* **Special Requirements** (Optional): If you have any special requirements that don't fit in other fields, please describe them briefly.
-* **Attendee Notes** (Optional): Write any notes about your registration or requirements.
-* **Contact Person** (Optional): Provide the name of the contact person (if it's not already filled out).
-* **Contact Email** (Optional): Enter the contact person's email address (if it's not already filled out).
-* **Contact Phone** (Optional): Enter the contact person's phone number (if it's not already filled out).
-* **Contact Organization** (Optional): Enter the contact person's organization (if it's not already filled out).
-* **Contact Title** (Optional): Enter the contact person's title (if it's not already filled out).
-* **Contact Department** (Optional): Enter the contact person's department (if it's not already filled out).
-* **Contact Address** (Optional): Enter the contact person's address (if it's not already filled out).
-* **Contact City** (Optional): Enter the contact person's city (if it's not already filled out).
-* **Contact Country** (Optional): Enter the contact person's country (if it's not already filled out).
-* **Contact Zip** (Optional): Enter the contact person's zip code (if it's not already filled out).
-* **Contact State** (Optional): Enter the contact person's state (if it's not already filled out).
-* **Contact Notes** (Optional): Write any notes about the contact person (if it's not already filled out).
-* **Submit** (Required): Click this button to submit your registration.
-* **Cancel** (Optional): Click this button to cancel your registration and remove your information from the system.
+
+- **First Name / Last Name**: Your name as it should appear on your badge. (Required)
+- **Job Title / Organization / Department**: Who you are and where you work. (Required / Required / Optional)
+- **Work Email**: Where confirmation, agenda, and event updates are sent. (Required)
+- **Phone**: Optional number in case organizers need to reach you during the event. (Optional)
+- **Registration Type**: Whether you will attend in person, virtually, or in a hybrid format. (Required)
+- **Session Preferences**: The sessions you would like to attend; choose all that apply. (Optional)
+- **Dietary Requirements**: Food allergies or dietary needs for catering, or "None." (Optional)
+- **Accessibility or Special Requirements**: Any accommodations organizers should prepare. (Optional)
+- **Accommodation Needed**: Whether you need help arranging overnight accommodation. (Optional)
+- **Billing Email**: Only if your organization's billing contact differs from your work email. (Optional)
+- **Continuing Education Credit Interest**: Whether you would like CPE credit documentation for your sessions. (Optional)
+- **Emergency Contact Name / Phone**: Who organizers can contact on your behalf during an in-person event. (Optional)
+- **Special Notes or Requests**: Anything else organizers should know. (Optional)
+- **Consent to Share Registration Details**: Whether your name, title, and organization may be shared with sponsors and other attendees; declining does not stop you from attending. (Required)
+- **Attendee Name (Typed) / Registration Date**: Your typed name confirms the details; the date is today's date. (Required)
+
+## Before Publishing
+
+- Make the consent question meaningful: if you share attendee details with sponsors or a printed attendee list, state who will receive them and how to withdraw consent, and comply with the data-protection rules that apply where your attendees are located.
+- Replace the example session names in the Session Preferences field with your real agenda before sending the form; the current entries (Session A through E) are placeholders.
+- If you offer CPE credit, publish the accrediting body's rules and confirm which sessions qualify before promising credit; this form records interest but does not itself grant or guarantee continuing-education credit.
+- For in-person events, confirm your emergency-contact and accommodation questions match what your venue and logistics team can actually act on, and set a registration deadline so planning stays workable.
+
+## Tips
+
+- Use your work email, since confirmation and event communications go there.
+- Fill in dietary and accessibility needs even if they seem minor, so the organizers can plan ahead rather than react on the day.
+- If you are unsure whether a session qualifies for CPE credit, contact the organizers before registering rather than assuming.

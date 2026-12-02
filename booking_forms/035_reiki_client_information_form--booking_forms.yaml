@@ -1,94 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: reiki_client_information_form
+    title: Reiki Client Information Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your given name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: For appointment confirmation and follow-up
       type: email
       options: []
       required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Best number to reach you about your session
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Optional — helps tailor the session intake
       type: date
+      options: []
+      required: false
+    - id: 6
+      name: emergency_contact
+      label: Emergency Contact Name and Phone
+      hint: Name and number of someone we can contact if needed
+      type: text
       options: []
       required: false
     - id: 7
       name: reiki_practitioner
-      label: Reiki Practitioner
-      hint: null
+      label: Preferred Practitioner
+      hint: Choose a practitioner or leave as No Preference
       type: select_one
       options:
-      - Practitioner 1
-      - Practitioner 2
-      - Practitioner 3
-      required: true
+      - No Preference
+      - Practitioner A
+      - Practitioner B
+      - Practitioner C
+      required: false
     - id: 8
       name: client_type
       label: Client Type
-      hint: null
-      type: select_multiple
+      hint: Have you received Reiki here before?
+      type: select_one
       options:
       - New Client
-      - Existing Client
-      required: false
+      - Returning Client
+      required: true
     - id: 9
       name: session_length
       label: Session Length
-      hint: null
-      type: number
-      options: []
+      hint: How long you would like your session to be
+      type: select_one
+      options:
+      - 30 minutes
+      - 60 minutes
+      - 90 minutes
       required: false
     - id: 10
-      name: sessions_desired
-      label: Sessions Desired
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: date_and_time
-      label: Date and Time
-      hint: null
+      name: preferred_date
+      label: Preferred Date
+      hint: Your first-choice date for the session
       type: date
       options: []
       required: true
-    - id: 12
-      name: note
-      label: Note
-      hint: null
-      type: note
+    - id: 11
+      name: preferred_time
+      label: Preferred Time
+      hint: Your first-choice start time
+      type: time
       options: []
       required: false
+    - id: 12
+      name: health_notes
+      label: Health Notes and Intentions
+      hint: Anything you want the practitioner to know — areas of focus, injuries, comfort needs
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: consent_ack
+      label: I Understand This Is a Wellness Session, Not Medical Treatment
+      hint: Please confirm you understand before submitting
+      type: select_one
+      options:
+      - I understand and wish to book
+      required: true

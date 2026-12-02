@@ -5,95 +5,88 @@ inputSchema:
     pages:
     - id: 1
       name: name
-      label: name
-      hint: null
+      label: Full Name
+      hint: Enter the applicant's full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We will use this address for all correspondence about your application.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional. A number where we can reach you if email does not work.
       type: text
       options: []
       required: false
     - id: 4
       name: workshop_name
-      label: workshop_name
-      hint: null
+      label: Workshop Name
+      hint: Enter the name of the workshop you are applying to facilitate.
       type: text
       options: []
       required: true
     - id: 5
       name: start_date
-      label: start_date
-      hint: null
+      label: Proposed Start Date
+      hint: Enter the date the workshop is scheduled to begin.
       type: date
       options: []
       required: true
     - id: 6
       name: end_date
-      label: end_date
-      hint: null
+      label: Proposed End Date
+      hint: Enter the date the workshop is scheduled to end.
       type: date
       options: []
       required: true
     - id: 7
       name: group_name
-      label: group_name
-      hint: null
+      label: Group Name
+      hint: Optional. If the workshop is for a specific group or team, enter its name.
       type: text
       options: []
       required: false
     - id: 8
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: end_date
-      label: end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
       name: num_participants
-      label: num_participants
-      hint: null
+      label: Estimated Number of Participants
+      hint: Enter the expected number of people who will attend each session.
       type: number
       options: []
       required: true
-    - id: 11
-      name: additional_info
-      label: Additional Info
-      hint: null
+    - id: 9
+      name: facilitator_experience
+      label: Facilitation Experience
+      hint: Briefly describe any groups you have facilitated and how long you have done this work.
       type: text
       options: []
       required: false
-    - id: 12
+    - id: 10
+      name: additional_info
+      label: Additional Info
+      hint: Add anything else the review team should consider about you or the workshop.
+      type: text
+      options: []
+      required: false
+    - id: 11
       name: submitter
-      label: Submitter
-      hint: null
+      label: Application Submitter
+      hint: Tell us who this application is for.
       type: select_one
       options:
-      - submitting for
-      - submitting to
-      - both
+      - Myself
+      - Another person
+      - A group
       required: true
-    - id: 13
-      name: submit_comments
+    - id: 12
+      name: comments
       label: Comments
-      hint: null
+      hint: Enter any comments or additional details about your application.
       type: text
       options: []
       required: false

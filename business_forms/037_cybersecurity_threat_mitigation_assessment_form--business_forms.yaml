@@ -1,119 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: cybersecurity-threat-mitigation-assessment-form
+    title: Cybersecurity Threat Mitigation Assessment
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
+      name: assessment_header
+      label: About This Assessment
+      hint: Complete this form to document a potential cybersecurity threat and the steps planned or taken to reduce its risk.
       type: note
       options: []
       required: false
     - id: 2
       name: company_name
-      label: company-name
-      hint: null
+      label: Company Name
+      hint: Enter the organization name this assessment covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: contact_name
+      label: Contact Name
+      hint: Enter the name of the person submitting this assessment.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: email
       label: Email
-      hint: null
+      hint: Enter the best email to reach the submitter for follow-up.
       type: email
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 5
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Enter a phone number for urgent follow-up if needed.
       type: text
       options: []
       required: false
-    - id: 5
+    - id: 6
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this assessment was completed.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: threat_type
+      label: Threat Type
+      hint: Select the category that best describes the threat.
+      type: select_one
+      options:
+      - Phishing or Social Engineering
+      - Malware or Ransomware
+      - Insider Risk
+      - Data Breach or Exfiltration
+      - Denial of Service
+      - Third-Party or Supply Chain
+      - Other
+      required: true
+    - id: 8
       name: risk_level
       label: Risk Level
-      hint: null
+      hint: Select your current estimate of risk before mitigation.
       type: select_one
       options:
       - Low
       - Medium
       - High
-      required: false
-    - id: 6
+      - Critical
+      required: true
+    - id: 9
       name: threat_description
       label: Threat Description
-      hint: null
+      hint: Describe the threat, how it was identified, and which systems or data could be affected.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: mitigation_strategy
-      label: Mitigation Strategy
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: security_measures
-      label: Security Measures
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: security_controls
-      label: Security Controls
-      hint: null
-      type: select_multiple
-      options:
-      - Firewalls
-      - Vulnerability Scanning
-      - Incident Response
-      required: false
+      required: true
     - id: 10
       name: vulnerability_score
       label: Vulnerability Score
-      hint: null
+      hint: If you use a scoring model, enter the score here. Leave blank otherwise.
       type: number
       options: []
       required: false
     - id: 11
-      name: assessment_date
-      label: Assessment Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: next_step
-      label: Next Step
-      hint: null
+      name: mitigation_strategy
+      label: Mitigation Strategy
+      hint: Summarize the planned or completed steps to reduce this threat.
       type: text
       options: []
       required: false
+    - id: 12
+      name: security_controls
+      label: Security Controls in Place
+      hint: Select all controls relevant to this threat.
+      type: select_multiple
+      options:
+      - Firewall and Network Segmentation
+      - Endpoint Protection
+      - Vulnerability Scanning
+      - Multi-Factor Authentication
+      - Security Awareness Training
+      - Incident Response Plan
+      - Backup and Recovery
+      - Other
+      required: false
     - id: 13
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: next_steps
+      label: Next Steps
+      hint: List specific next actions, owners, and target dates.
+      type: text
       options: []
       required: false
     - id: 14
       name: review_date
       label: Review Date
-      hint: null
+      hint: Select the date for the next review of this assessment.
       type: date
       options: []
       required: false
     - id: 15
       name: reviewed_by
       label: Reviewed By
-      hint: null
+      hint: Select who reviewed or will review this assessment.
       type: select_one
       options:
-      - Manager
-      - Auditor
       - Security Officer
+      - IT Manager
+      - Auditor
+      - Department Manager
+      - Other
+      required: false
+    - id: 16
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any context not covered above.
+      type: text
+      options: []
       required: false

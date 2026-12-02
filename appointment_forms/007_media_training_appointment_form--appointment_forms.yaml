@@ -1,100 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: media_training_appointment_form
+    title: Media Training Appointment Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the first name of the person booking the session.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the last name of the person booking the session.
       type: text
       options: []
       required: true
     - id: 3
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will send the appointment confirmation and dial-in details to this email.
       type: email
       options: []
       required: true
-    - id: 5
+    - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional - a number where we can reach you if the session time changes.
       type: text
       options: []
+      required: false
+    - id: 5
+      name: training_focus
+      label: Training Focus
+      hint: Select the media skill you want to practice in the session.
+      type: select_one
+      options:
+      - On-Camera Interview Skills
+      - Crisis Communication
+      - Message Development
+      - Presentation Skills
+      - Other
       required: true
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: participant_count
+      label: Number of Participants
+      hint: How many people will take part in this session with you.
+      type: number
       options: []
       required: true
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: preferred_date
+      label: Preferred Date
+      hint: Pick the day you would like the training appointment to take place.
+      type: date
       options: []
       required: true
     - id: 8
+      name: preferred_time
+      label: Preferred Time
+      hint: Pick a start time for the session; we will confirm availability.
+      type: time
+      options: []
+      required: true
+    - id: 9
       name: time_zone
       label: Time Zone
-      hint: null
+      hint: Choose the time zone so we schedule the session correctly for your team.
       type: select_one
       options:
       - America/Chicago
-      - America/New York
+      - America/New_York
+      - America/Los_Angeles
       - Asia/Tokyo
       - Europe/London
       - UTC-08
       - UTC-05
       - UTC-04
       - UTC+01
-      required: false
-    - id: 9
-      name: time_zone2
-      label: Time Zone 2
-      hint: null
-      type: select_multiple
-      options:
-      - America/Chicago
-      - America/New York
-      - Asia/Tokyo
-      - Europe/London
-      - UTC-08
-      - UTC-05
-      - UTC-04
-      - UTC+01
-      required: false
+      required: true
     - id: 10
-      name: time_zone
-      label: Time Zone 3
-      hint: null
-      type: select_multiple
+      name: delivery_format
+      label: Delivery Format
+      hint: Whether the session will happen in person or online.
+      type: select_one
       options:
-      - America/Chicago
-      - America/New York
-      - Asia/Tokyo
-      - Europe/London
-      - UTC-08
-      - UTC-05
-      - UTC-04
-      - UTC+01
-      - UTC+08
+      - In Person
+      - Virtual
+      - Undecided
+      required: true
+    - id: 11
+      name: special_requests
+      label: Special Requests
+      hint: Add any preparation needs, accessibility requirements, or scheduling constraints.
+      type: text
+      options: []
       required: false

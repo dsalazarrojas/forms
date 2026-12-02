@@ -4,196 +4,143 @@ inputSchema:
     title: Job Offer Evaluation Checklist
     pages:
     - id: 1
-      name: job_offer_details
-      label: Job Offer Details
-      hint: null
+      name: company
+      label: Company Name
+      hint: Enter the name of the company making the offer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: job_type
-      label: Job Type
-      hint: null
-      type: select_one
-      options:
-      - Job Offer
-      - Internship
-      - Freelance
-      - Other
-      required: false
-    - id: 3
-      name: job_status
-      label: Job Status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - Closed
-      - Archived
-      - Pending
-      required: false
-    - id: 4
       name: job_title
       label: Job Title
-      hint: null
+      hint: Enter the title of the position offered.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: job_level
-      label: Job Level
-      hint: null
+      required: true
+    - id: 3
+      name: employment_type
+      label: Employment Type
+      hint: Select the type of employment offered.
       type: select_one
       options:
-      - Management
+      - Full-Time
+      - Part-Time
+      - Contract
+      - Internship
+      - Freelance
+      required: true
+    - id: 4
+      name: job_level
+      label: Job Level
+      hint: Select the seniority level of the role, if known.
+      type: select_one
+      options:
       - Entry-Level
       - Mid-Level
       - Senior
+      - Management
       - Director
       required: false
-    - id: 6
+    - id: 5
       name: job_location
       label: Job Location
-      hint: null
+      hint: Enter where the role is based, including whether it is remote, hybrid, or on-site.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: job_summary
+      label: Job Summary
+      hint: Briefly summarize the role and its main responsibilities as described in the offer.
       type: text
       options: []
       required: false
     - id: 7
-      name: job_description
-      label: Job Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: job_salary
-      label: Job Salary
-      hint: null
+      name: salary
+      label: Salary Offered
+      hint: Enter the salary amount offered. Leave blank if it was not stated.
       type: number
       options: []
       required: false
+    - id: 8
+      name: salary_frequency
+      label: Salary Frequency
+      hint: Select the period the salary is quoted for.
+      type: select_one
+      options:
+      - Per Hour
+      - Per Month
+      - Per Year
+      - Other
+      required: false
     - id: 9
-      name: job_salary_frequency
-      label: Job Salary Frequency
-      hint: null
+      name: benefits
+      label: Benefits and Perks
+      hint: List benefits mentioned in the offer, such as insurance, leave, or flexible hours.
       type: text
       options: []
       required: false
     - id: 10
-      name: job_start_date
-      label: Job Start Date
-      hint: null
+      name: start_date
+      label: Start Date
+      hint: Enter the proposed start date, if given.
       type: date
       options: []
       required: false
     - id: 11
-      name: job_end_date
-      label: Job End Date
-      hint: null
-      type: date
+      name: work_schedule
+      label: Work Schedule
+      hint: Note the expected hours or shift pattern, if specified.
+      type: text
       options: []
       required: false
     - id: 12
-      name: job_hours
-      label: Job Hours
-      hint: null
+      name: team
+      label: Team or Department
+      hint: Enter the team or department you would join.
       type: text
       options: []
       required: false
     - id: 13
-      name: job_type
-      label: Job Type
-      hint: null
+      name: reporting_manager
+      label: Reporting Manager
+      hint: Enter the name of the manager you would report to, if known.
       type: text
       options: []
       required: false
     - id: 14
-      name: job_status
-      label: Job Status
-      hint: null
+      name: offer_strengths
+      label: Key Strengths
+      hint: Note what makes this offer attractive, such as salary, growth, or location.
       type: text
       options: []
       required: false
     - id: 15
-      name: job_category
-      label: Job Category
-      hint: null
+      name: offer_concerns
+      label: Concerns or Trade-offs
+      hint: Note any drawbacks or open questions about the offer.
       type: text
       options: []
       required: false
     - id: 16
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: team
-      label: Team
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: team_leader
-      label: Team Leader
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: job_tags
-      label: Job Tags
-      hint: null
-      type: select_multiple
-      options:
-      - tag1
-      - tag2
-      - tag3
-      required: false
-    - id: 20
-      name: job_tags_description
-      label: Job Tags Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: job_tags_tags
-      label: Job Tags Tags
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: job_tags_tags_description
-      label: Job Tags Tags Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: job_tags_tags_tags
-      label: Job Tags Tags Tags
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: job_comments
-      label: Job Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: job_rating
-      label: Job Rating
-      hint: null
+      name: overall_assessment
+      label: Overall Assessment
+      hint: Rate the offer overall based on your evaluation.
       type: select_one
       options:
-      - High
-      - Low
-      - Medium
+      - Strong Offer
+      - Good Offer
+      - Neutral
+      - Weak Offer
+      required: true
+    - id: 17
+      name: decision
+      label: Decision
+      hint: Select your intended next step, or leave it blank if you are still deciding.
+      type: select_one
+      options:
+      - Accept
+      - Negotiate
+      - Decline
+      - Undecided
       required: false

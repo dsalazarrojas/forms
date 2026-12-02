@@ -47,7 +47,7 @@ inputSchema:
     - id: 6
       name: section_header_evaluation_type
       label: -- Evaluation Type --
-      hint: null
+      hint: Identify why this behavioral health evaluation is being conducted.
       type: note
       options: []
       required: false
@@ -71,13 +71,13 @@ inputSchema:
       hint: Have you had prior evaluations
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
       name: section_header_mental_health
       label: -- Mental Health Assessment --
-      hint: null
+      hint: These questions assess the service member's current mental health.
       type: note
       options: []
       required: false
@@ -143,7 +143,7 @@ inputSchema:
     - id: 15
       name: section_header_trauma
       label: -- Trauma and PTSD --
-      hint: null
+      hint: These questions ask about exposure to traumatic events and related symptoms.
       type: note
       options: []
       required: false
@@ -153,8 +153,8 @@ inputSchema:
       hint: Have you experienced traumatic events
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Prefer Not to Answer
       required: true
     - id: 17
@@ -183,7 +183,7 @@ inputSchema:
     - id: 19
       name: section_header_substance_use
       label: -- Substance Use --
-      hint: null
+      hint: These questions ask about alcohol and substance use.
       type: note
       options: []
       required: false
@@ -214,7 +214,7 @@ inputSchema:
     - id: 22
       name: section_header_relationships
       label: -- Relationships and Functioning --
-      hint: null
+      hint: These questions cover relationships and day-to-day functioning.
       type: note
       options: []
       required: false
@@ -258,7 +258,7 @@ inputSchema:
     - id: 26
       name: section_header_support
       label: -- Support and Treatment --
-      hint: null
+      hint: These questions cover current treatment, medication, support, and safety.
       type: note
       options: []
       required: false
@@ -268,8 +268,8 @@ inputSchema:
       hint: Are you receiving mental health treatment
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 28
       name: medication
@@ -277,8 +277,8 @@ inputSchema:
       hint: Psychiatric medication
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 29
       name: support_system
@@ -294,10 +294,11 @@ inputSchema:
     - id: 30
       name: suicidal_thoughts
       label: Suicidal Thoughts
-      hint: Current suicidal ideation
+      hint: Indicate whether you are currently having any thoughts of self-harm. Please
+        answer honestly — your safety is the priority.
       type: select_one
       options:
-      - 'False'
+      - None
       - Past Only
       - Rarely
       - Sometimes
@@ -306,7 +307,8 @@ inputSchema:
     - id: 31
       name: section_header_recommendations
       label: -- Evaluator Use Only --
-      hint: null
+      hint: Completed by the evaluator. This section records the assessment summary
+        and recommendations.
       type: note
       options: []
       required: false
@@ -330,8 +332,8 @@ inputSchema:
       hint: Is follow-up needed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 35
       name: evaluator_name

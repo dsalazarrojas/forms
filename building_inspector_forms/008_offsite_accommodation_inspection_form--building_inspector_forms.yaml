@@ -1,65 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: offsite_accommodation_inspection_form
+    title: Offsite Accommodation Inspection Form
     pages:
     - id: 1
-      name: page_1
-      label: Offsite Accommodation Inspection Form
-      hint: null
+      name: intro_note
+      label: Offsite Accommodation Inspection
+      hint: Complete this form on site during the inspection. Record what you observe; do not guess at conditions you cannot verify.
       type: note
       options: []
       required: false
     - id: 2
-      name: building_details
-      label: Building Details
-      hint: Building details
+      name: property_address
+      label: Property Address
+      hint: Enter the full address of the offsite accommodation being inspected, including postcode.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: property_manager
-      label: Property Manager
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Property Manager Name
+      hint: Enter the name of the property manager or primary contact for this site.
+      type: text
+      options: []
+      required: true
     - id: 4
       name: property_inspector
-      label: Property Inspector
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Inspector Name
+      hint: Enter your full name as the inspector completing this report.
+      type: text
+      options: []
+      required: true
     - id: 5
       name: date_inspected
-      label: Date Inspected
-      hint: null
+      label: Inspection Date
+      hint: Select the date you carried out the inspection.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: time_inspected
-      label: Time Inspected
-      hint: null
+      label: Inspection Time
+      hint: Enter the time you started the inspection on site.
       type: time
       options: []
       required: false
     - id: 7
+      name: accommodation_type
+      label: Accommodation Type
+      hint: Select the type of accommodation being inspected. Choose the closest match.
+      type: select_one
+      options:
+      - Shared House
+      - Self-Contained Flat
+      - Hostel or Shared Facility
+      - Hotel or Guest House
+      - Other
+      required: true
+    - id: 8
+      name: occupancy_status
+      label: Occupancy at Time of Visit
+      hint: Record whether the property was occupied, vacant, or partially occupied when you visited.
+      type: select_one
+      options:
+      - Occupied
+      - Vacant
+      - Partially Occupied
+      - Could Not Verify
+      required: false
+    - id: 9
+      name: overall_condition
+      label: Overall Condition
+      hint: Give your overall assessment of the accommodation's condition based on what you could observe.
+      type: select_one
+      options:
+      - Good — No Issues Noted
+      - Satisfactory — Minor Issues
+      - Poor — Significant Issues Require Action
+      - Unsafe — Immediate Action Required
+      required: true
+    - id: 10
       name: accommodation_details
-      label: Accommodation Details
-      hint: null
+      label: Key Observations
+      hint: Summarize the main findings — structure, cleanliness, fire safety, amenities, and any defects observed. Be specific and factual.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: issues_requiring_action
+      label: Issues Requiring Action
+      hint: List any issues that need repair, follow-up inspection, or management action. If none, write None observed.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 12
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Add any other relevant notes, such as tenant feedback shared during the visit or photos attached separately.
       type: text
       options: []
       required: false

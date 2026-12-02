@@ -1,135 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: publishing_partnership_agreement_form
+    title: Publishing Partnership Agreement Form
     pages:
     - id: 1
       name: form_title
-      label: Publishing Partnership Agreement Form
-      hint: null
+      label: Agreement Title
+      hint: Short reference title, e.g., Smith Memoir Publishing Agreement 2026
       type: text
       options: []
       required: false
     - id: 2
       name: author_name
       label: Author Name
-      hint: null
+      hint: Full legal name of the author as it will appear in the agreement
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: publisher_name
       label: Publisher Name
-      hint: null
+      hint: Full legal name of the publishing company or imprint
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: agreement_type
       label: Agreement Type
-      hint: null
+      hint: Select the partnership model you are establishing
       type: select_one
       options:
       - Publishing
       - Distribution
-      required: false
+      required: true
     - id: 5
       name: start_date
-      label: Start Date
-      hint: null
+      label: Agreement Start Date
+      hint: Date the partnership takes effect
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: end_date
-      label: End Date
-      hint: null
+      label: Agreement End Date
+      hint: Leave blank if open-ended or auto-renewing
       type: date
       options: []
       required: false
     - id: 7
       name: terms_and_conditions
-      label: Terms and Conditions
-      hint: null
+      label: Terms and Conditions Summary
+      hint: Key terms both parties have discussed — royalties, rights, territory, duration. Full legal text should be attached separately.
       type: note
       options: []
       required: false
     - id: 8
       name: submitter
-      label: Submitter
-      hint: null
-      type: select_multiple
+      label: Your Role
+      hint: Choose the party you represent for this submission
+      type: select_one
       options:
       - Author
       - Publisher
-      required: false
+      required: true
     - id: 9
       name: author_signature
       label: Author Signature
-      hint: null
+      hint: Type your full legal name to acknowledge you have read the summary above
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: publisher_signature
-      label: Publisher Signature
-      hint: null
+      label: Publisher Representative Signature
+      hint: Authorized representative — type full name and title
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: publish_date
-      label: Publish Date
-      hint: null
+      label: Expected Publication Date
+      hint: Target date for first publication, if known
       type: date
       options: []
       required: false
     - id: 12
       name: publish_time
-      label: Publish Time
-      hint: null
+      label: Expected Publication Time
+      hint: Optional — only if a specific launch time is planned
       type: time
       options: []
       required: false
     - id: 13
       name: email
-      label: Email
-      hint: null
+      label: Contact Email
+      hint: Best email for agreement correspondence
       type: email
       options: []
-      required: false
+      required: true
     - id: 14
       name: phone_number
-      label: Phone Number
-      hint: null
+      label: Contact Phone
+      hint: Include country code if outside the publisher's country
       type: text
       options: []
       required: false
     - id: 15
       name: address
-      label: Address
-      hint: null
+      label: Mailing Address
+      hint: Street address for formal notices
       type: text
       options: []
       required: false
     - id: 16
       name: city
       label: City
-      hint: null
+      hint: City for formal notices
       type: text
       options: []
       required: false
     - id: 17
       name: state
-      label: State
-      hint: null
+      label: State / Province
+      hint: State, province, or region
       type: text
       options: []
       required: false
     - id: 18
       name: zip_code
-      label: Zip Code
-      hint: null
+      label: ZIP / Postal Code
+      hint: Postal code for formal notices
       type: text
       options: []
       required: false

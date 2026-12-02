@@ -1,202 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: lash_studio_trial_session_appointment_form
+    title: Lash Studio Trial Session Appointment Form
     pages:
     - id: 1
-      name: trial_session
-      label: Trial Session
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: client_preferences
-      label: Client Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: allergies
-      label: Allergies
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: saloon_details
-      label: Saloon Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: lash_artist
-      label: Lash Artist
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: session_date
-      label: Session Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: session_time
-      label: Session Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: note
-      label: Note
-      hint: null
+      name: intro_note
+      label: Trial Session Information
+      hint: Request a trial lash session to preview styles and discuss care before booking a full appointment.
       type: note
       options: []
       required: false
-    - id: 9
-      name: email
-      label: Email
-      hint: null
+    - id: 2
+      name: client_name
+      label: Full Name
+      hint: Enter your full name
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: client_email
+      label: Email Address
+      hint: Enter the email where you want to receive appointment confirmation
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: client_phone
+      label: Phone Number
+      hint: Enter the best phone number to reach you about this appointment
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: session_date
+      label: Preferred Date
+      hint: Select your first-choice date for the trial session
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: session_time
+      label: Preferred Time
+      hint: Select your preferred time slot
+      type: time
+      options: []
+      required: true
+    - id: 7
+      name: session_duration
+      label: Expected Session Length
+      hint: Select how long you expect the trial session to take
+      type: select_one
+      options:
+      - 30 minutes
+      - 45 minutes
+      - 60 minutes
+      - 90 minutes
+      required: false
+    - id: 8
+      name: lash_style
+      label: Desired Lash Style
+      hint: Select the style you would like to preview during the trial
+      type: select_one
+      options:
+      - Natural
+      - Classic
+      - Volume
+      - Hybrid
+      - Not Sure - Need Consultation
+      required: true
+    - id: 9
+      name: allergies
+      label: Allergies or Sensitivities
+      hint: List any eye allergies, adhesive sensitivities, or prior reactions to lash extensions
+      type: text
       options: []
       required: false
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: eye_conditions
+      label: Eye Conditions
+      hint: Note any recent eye infections, surgeries, or conditions the technician should know about
       type: text
       options: []
       required: false
     - id: 11
-      name: saloon_location
-      label: Saloon Location
-      hint: null
+      name: studio_location
+      label: Preferred Studio Location
+      hint: Select the studio where you would like to have the trial session
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Downtown Studio
+      - Uptown Studio
+      - Either Location
       required: false
     - id: 12
-      name: saloon_hours
-      label: Saloon Hours
-      hint: null
-      type: select_multiple
+      name: referral_source
+      label: How Did You Hear About Us
+      hint: Select how you found the studio
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Social Media
+      - Friend or Family
+      - Search Engine
+      - Walk-In
+      - Other
       required: false
     - id: 13
-      name: saloon_services
-      label: Saloon Services
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any questions or requests for the lash artist
+      type: text
+      options: []
       required: false
     - id: 14
-      name: saloon_equipment
-      label: Saloon Equipment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: saloon_specialties
-      label: Saloon Specialties
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: saloon_license
-      label: Saloon License
-      hint: null
+      name: consent
+      label: Consent to Patch Test
+      hint: Confirm you understand the studio may perform a patch test and that results will be discussed at the appointment
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: saloon_certification
-      label: Saloon Certifications
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: saloon_insurance
-      label: Saloon Insurance
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: saloon_payment_method
-      label: Saloon Payment Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: session_duration
-      label: Session Duration
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: cancellation_fee
-      label: Cancellation Fee
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: client_signature
-      label: Client Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: saloon_signature
-      label: Saloon Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: saloon_license_number
-      label: Saloon License Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: saloon_address
-      label: Saloon Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      - I understand and consent to a patch test if recommended
+      - I have questions and would like the artist to contact me first
+      required: true

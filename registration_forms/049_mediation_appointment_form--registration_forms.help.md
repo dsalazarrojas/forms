@@ -1,33 +1,38 @@
-# mediation-appointment-form - Help Guide
+# Mediation Appointment Request Form - Help Guide
 ## Purpose
-The Mediation-Appointment-Form is used to schedule a mediation or arbitration appointment with our service. To get started, please follow the steps below.
+This form is used by individuals or organizations to request a mediation or arbitration appointment with our service. It is filled out by the person who wants to resolve a dispute, and it is reviewed by our coordinators, who use the details to schedule the session and prepare for it. The form collects contact information, the type of service requested, preferred scheduling, and an optional description of the matter so the right mediator or arbitrator can be assigned.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To complete this form, follow the instructions below:
 
-1. Select the date and time you would like to schedule your appointment.
-2. Choose the type of mediation or arbitration you require (Mediation, Arbitration, or both).
-3. Indicate your preferred time slot (Morning, Afternoon, or Evening).
-4. If necessary, specify the session length you require.
-5. Enter your preferred location (if different from our default location).
-6. Provide your email address or contact information so we can get in touch with you.
-7. If you have a preferred date, please indicate it in the form.
-8. Select your preferred time for the appointment (if different from the default time).
+1. Review the introduction on the first page, which explains how your details will be used.
+2. Enter your name and contact information so we can confirm the appointment with you.
+3. Choose the type of session you need, your preferred date, and the time of day that suits you.
+4. Add the expected session length and preferred meeting format if you know them.
+5. Optionally describe the matter and how many people will participate.
+6. Review your request and submit it; a coordinator will confirm the schedule with you directly.
 
 ## Field-by-Field Explanation
-* **Mediation appointment** (`1`, `text`, required/optional): This is the main field where you can enter any additional information about your mediation or arbitration appointment.
-* **Date** (`2`, `date`, required/optional): Enter the date you would like to schedule your appointment.
-* **Time** (`3`, `time`, required/optional): Enter the time you would like to schedule your appointment.
-* **Mediation-type** (`4`, `select_one`, required/optional): Choose the type of mediation or arbitration you require:
-	+ Mediation: A non-binding process to resolve conflicts between parties.
-	+ Arbitration: A binding process to resolve conflicts between parties.
-	+ Mediation/Arbitration: A combination of both processes.
-* **Preferred-time** (`5`, `select_multiple`, required/optional): Select your preferred time slot:
-	+ Morning: Appointments scheduled in the morning (typically between 9:00 AM and 12:00 PM).
-	+ Afternoon: Appointments scheduled in the afternoon (typically between 1:00 PM and 4:00 PM).
-	+ Evening: Appointments scheduled in the evening (typically between 5:00 PM and 8:00 PM).
-* **Session-length** (`6`, `number`, required/optional): If you have a specific session length, please enter it here (e.g., 1 hour, 2 hours).
-* **Location** (`7`, `text`, required/optional): Enter the location you prefer for your appointment (if different from our default location).
-* **Contact-details** (`8`, `email`, required/optional): Enter your email address so we can get in touch with you.
-* **Preferred-date** (`9`, `date`, required/optional): If you have a preferred date, please enter it here.
-* **Preferred-time** (`10`, `time`, required/optional): If you have a preferred time, please enter it here.
+* **About This Appointment Request** (Page 1, id: 1): A note explaining what happens after you submit the form and how your information is handled. No answer is needed here.
+* **Full Name** (Page 2, id: 2): Enter the name of the person requesting the appointment. **This field is required.**
+* **Email Address** (Page 3, id: 3): The email address where the appointment confirmation will be sent. **This field is required.**
+* **Phone Number** (Page 4, id: 4): Optional. A phone number we can use if we need to reach you about your appointment.
+* **Service Needed** (Page 5, id: 5): Choose Mediation, Arbitration, Mediation then Arbitration, or Not sure yet. If you are unsure which service fits, select "Not sure yet" and we will discuss it with you. **This field is required.**
+* **Preferred Date** (Page 6, id: 6): Pick the date you would like the session to take place. **This field is required.**
+* **Preferred Time of Day** (Page 7, id: 7): Choose the part of the day that works best for your schedule. **This field is required.**
+* **Expected Session Length** (Page 8, id: 8): Select how long you expect the session to last. Choose "Not sure" if you would like a recommendation based on your matter.
+* **Session Format** (Page 9, id: 9): Tell us whether you prefer to meet in person, by video conference, or by phone.
+* **Brief Description of the Matter** (Page 10, id: 10): Optional. A few sentences describing the issue so we can prepare for your session. Do not include sensitive details you would rather share only in the session.
+* **Number of Participants** (Page 11, id: 11): Enter how many people will take part in the session, including yourself.
+* **Additional Notes** (Page 12, id: 12): Any other information that might help us arrange your appointment.
+
+## Tips
+* Be honest about what you need, but you can leave sensitive details out of this form and share them during the session instead.
+* A confirmed appointment is not yet scheduled; a coordinator will contact you to lock in the final time and format.
+* If you are not sure which service to request, choose "Not sure yet" rather than guessing.
+
+## Before Publishing
+* Confirm with your coordinators which appointment slots are actually available before the form goes live, so the preferred date and time fields match what you can honor.
+* Add a confidentiality note that matches your real practice: this form asks for contact details and a brief summary, but nothing entered here is a confidential communication until you and your coordinator agree otherwise.
+* Do not claim that a session will resolve a legal dispute or that the service provides legal advice. State plainly that mediation and arbitration are alternatives to a court proceeding and that participants should seek independent legal advice if they want it.
+* If a phone number field collects personal data, review it against your organization's privacy and data-retention policies before publishing.

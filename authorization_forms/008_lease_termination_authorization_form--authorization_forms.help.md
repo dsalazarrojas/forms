@@ -1,19 +1,29 @@
-# leaseTerminationAuthorizationForm - Help Guide
+# Lease Termination Authorization Form - Help Guide
 
 ## Purpose
-The leaseTerminationAuthorizationForm is used to document the details of a lease termination, which is an essential step when a tenant's lease is being ended or modified.
+This form authorizes the end of a rental lease and creates a clear record of who agreed to terminate and when. It is used by tenants requesting to end a lease and by landlords or property managers documenting that request. The form captures the parties, property, dates, reason, forwarding address, and tenant acknowledgment.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-- Ensure you have all the necessary information and documents required for lease termination.
-- Select the correct page (form1, form2, etc.) and fill out the corresponding fields.
+1. Enter the tenant and landlord names and the full rental property address.
+2. Select the original lease start date (if known), the requested termination date, and the reason for termination, adding details if you select Other.
+3. Provide a forwarding address for the deposit statement, then type your full legal name and the signature date to submit the authorization.
 
 ## Field-by-Field Explanation
-* **form1** (`1`, `note`, required: false): This page serves as an introduction to the form.
-* **tenantName** (`2`, `text`, required: false): Enter the name of the tenant.
-* **landlordName** (`3`, `text`, required: false): Enter the name of the landlord.
-* **reasonForTermination** (`4`, `text`, required: false): Specify the reason for lease termination. This can include a brief explanation of the termination.
-* **form5** (`5`, `date`, required: false): Enter the date of lease termination.
-* **terminationDate** (`6`, `date`, required: false): Enter the date of termination of the lease.
-* **reasonForTermination** (`7`, `select_multiple`, required: false): Choose the reason for lease termination from the provided options (Yes, No).
-* **form7** (`7`, `text`, required: false): This field is likely redundant and not intended to be used.
+- **Tenant Name** (`tenant_name`, text, required): Legal name of the tenant making the request.
+- **Landlord or Property Manager Name** (`landlord_name`, text, required): Owner or management company for the property.
+- **Rental Property Address** (`property_address`, text, required): Full street address including unit or apartment number.
+- **Original Lease Start Date** (`lease_start_date`, date, optional): When the current lease began, from the signed agreement.
+- **Requested Termination Date** (`termination_date`, date, required): The date the tenancy should end. This should match any notice period in the lease.
+- **Reason for Termination** (`reason_for_termination`, select_one, required): Primary reason — end of term, relocation, financial hardship, property condition, mutual agreement, or other.
+- **Additional Details** (`reason_details`, text, optional): Brief context for the reason selected.
+- **Forwarding Address for Deposit and Notices** (`forwarding_address`, text, optional): Where to send the deposit accounting and future correspondence.
+- **Tenant Signature (Type Full Name)** (`tenant_signature`, text, required): Typed legal name confirming the request.
+- **Signature Date** (`signature_date`, date, required): Date the authorization was signed.
+
+## Tips
+- Check your lease for the required notice period before choosing a termination date.
+- Use the exact property address as written in the lease to avoid processing delays.
+- Keep a copy of the submitted form for your records until the deposit accounting is complete.
+
+## Before publishing
+This form collects an authorization request; it does not by itself end a lease or replace the written notice and procedures required by the lease and local landlord-tenant law. Have the form reviewed by your organization or legal counsel to confirm the language, notice periods, and deposit handling match your lease template and jurisdiction. A typed name is an acknowledgment, not a legally binding electronic signature unless your system provides compliant e-signature controls. Limit access to tenancy records and retain them only as long as your policy requires.

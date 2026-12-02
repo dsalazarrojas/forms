@@ -1,51 +1,29 @@
-# Nutrition And Lifestyle Assessment Form - Help Guide
+# Nutrition and Lifestyle Assessment - Help Guide
 
 ## Purpose
-This form is designed to collect information about a client's nutrition and lifestyle habits to help health professionals assess their overall health and create a personalized plan to improve their well-being.
+This questionnaire helps wellness coaches, dietitians, and other non-clinical professionals gather a client's current nutrition habits, activity levels, sleep patterns, and health goals before creating a personalized plan. It is used as an intake and conversation starter — not as a medical diagnosis or treatment. Clients describe their eating patterns, restrictions, and lifestyle factors so the practitioner can tailor general guidance and decide whether a referral to a clinician is appropriate.
 
 ## How To Complete This Form
-To complete this form, please answer each question as accurately and thoroughly as possible. You may need to refer to your medical records or consult with your healthcare provider if you have any doubts or concerns.
+1. Enter your name and email, then select your age range.
+2. Choose your health goals, eating pattern, restrictions, meal frequency, fruit and vegetable intake, exercise frequency, sleep hours and quality, and stress level.
+3. List any medications or supplements you want the practitioner to know about, choose a follow-up preference, and add optional notes before submitting.
 
 ## Field-by-Field Explanation
+* **Full Name** (`full_name`, text, required): Your name for the assessment record.
+* **Email Address** (`email`, email, required): Where your summary or next steps will be sent.
+* **Age Range** (`age_range`, select one, optional): Broad age bracket for tailoring general advice.
+* **What are your main health goals?** (`health_goals`, select multiple, required): All goals that apply.
+* **How would you describe your current eating pattern?** (`dietary_pattern`, select one, required): Your usual eating style.
+* **Dietary Restrictions or Allergies** (`dietary_restrictions`, select multiple, optional): Any food restrictions or allergies; select "None" if not applicable.
+* **How many meals per day?** (`meals_per_day`, select one, required): Typical number of meals.
+* **Daily Fruit and Vegetable Servings** (`fruit_veg_servings`, select one, required): Approximate combined daily servings.
+* **How often do you exercise?** (`exercise_frequency`, select one, required): Typical weekly physical activity.
+* **Average Hours of Sleep per Night** (`sleep_hours`, select one, required): Typical sleep duration.
+* **Sleep Quality** (`sleep_quality`, select one, optional): Self-rated sleep quality.
+* **Current Stress Level** (`stress_level`, select one, optional): Overall stress self-rating.
+* **Current Medications or Supplements** (`current_medications`, text, optional): What you currently take; write "None" if applicable.
+* **Follow-Up Preference** (`follow_up_preference`, select one, optional): How you would like to receive results.
+* **Additional Notes** (`additional_notes`, text, optional): Anything else that would help the practitioner support you.
 
-* **Contact Info** (`contact_info`, `email`, optional): Please provide your contact information so that we can get back to you with any follow-up questions or concerns.
-* **Medical History** (`medical_history`, `text`, optional): Describe any medical conditions, surgeries, or other health-related events that may impact your nutrition and lifestyle plan.
-* **Medical Tests** (`medical_tests`, `text`, optional): List any medical tests or exams you have undergone, including blood tests, imaging studies, or other diagnostic tests.
-* **Allergies** (`allergies`, `select_multiple`, optional): If you have any allergies, please select all that apply.
-* **Medical Conditions List** (`medical_conditions_list`, `select_multiple`, optional): If you have any medical conditions, please select all that apply.
-* **Medications List** (`medications_list`, `select_multiple`, optional): If you have any medications, please select all that apply.
-* **Medical Procedures** (`medical_procedures`, `text`, optional): List any medical procedures or surgeries you have undergone.
-* **Medical Tests List** (`medical_tests_list`, `text`, optional): List any medical tests or exams you have undergone.
-* **Medical Conditions** (`medical_conditions`, `select_multiple`, optional): If you have any medical conditions, please select all that apply.
-* **Medications** (`medications`, `select_multiple`, optional): If you have any medications, please select all that apply.
-* **Dietary Restrictions** (`dietary_restrictions`, `select_multiple`, optional): If you have any dietary restrictions, please select all that apply.
-* **Lifestyle Info** (`lifestyle_info`, `text`, optional): Provide information about your daily habits, including your work schedule, exercise routine, and any other relevant factors.
-* **Health Goals** (`health_goals`, `select_one`, optional): What are your health goals? Please select one of the following options.
-* **Dietary History** (`dietary_history`, `text`, optional): Describe your dietary history, including any significant changes or concerns.
-* **Exercise History** (`exercise_history`, `text`, optional): Describe your exercise history, including any regular activities or habits.
-* **Sleep Patterns** (`sleep_patterns`, `select_one`, optional): What are your sleep patterns like? Please select one of the following options.
-* **Nutrition Plan** (`nutrition_plan`, `text`, optional): Describe your current nutrition plan, including any specific diets or eating patterns.
-* **Follow Up** (`follow_up`, `text`, optional): Provide any additional information or feedback you have about your current health and wellness.
-* **Notes** (`notes`, `note`, optional): Any additional comments or concerns you'd like to share with your healthcare provider.
-* **Food Choices** (`food_choices`, `select_multiple`, optional): If you have any dietary preferences or restrictions, please select all that apply.
-* **Nutrition And Lifestyle Assessment Form Page 1** and **Nutrition And Lifestyle Assessment Form Page 2** (optional): This is where you can provide any additional information or comments you have about your current health and wellness.
-* **Dietary History** (`dietary_history`, `text`, optional): Describe your dietary history, including any significant changes or concerns.
-* **Sleep Patterns** (`sleep_patterns`, `select_one`, optional): What are your sleep patterns like? Please select one of the following options.
-* **Exercise History** (`exercise_history`, `text`, optional): Describe your exercise history, including any regular activities or habits.
-* **Follow Up** (`follow_up`, `text`, optional): Provide any additional information or feedback you have about your current health and wellness.
-* **Health Goals** (`health_goals`, `select_one`, optional): What are your health goals? Please select one of the following options.
-* **Nutrition Plan** (`nutrition_plan`, `text`, optional): Describe your current nutrition plan, including any specific diets or eating patterns.
-* **Dietary History** (`dietary_history`, `text`, optional): Describe your dietary history, including any significant changes or concerns.
-* **Food Choices** (`food_choices`, `select_multiple`, optional): If you have any dietary preferences or restrictions, please select all that apply.
-* **Nutrition And Lifestyle Assessment Form Page 2** and **Nutrition And Lifestyle Assessment Form Page 3** (optional): This is where you can provide any additional information or comments you have about your current health and wellness.
-* **Dietary History** (`dietary_history`, `text`, optional): Describe your dietary history, including any significant changes or concerns.
-* **Exercise History** (`exercise_history`, `text`, optional): Describe your exercise history, including any regular activities or habits.
-* **Medical Procedures** (`medical_procedures`, `text`, optional): List any medical procedures or surgeries you have undergone.
-* **Medical Tests List** (`medical_tests_list`, `text`, optional): List any medical tests or exams you have undergone.
-* **Medical Conditions List** (`medical_conditions_list`, `select_multiple`, optional): If you have any medical conditions, please select all that apply.
-* **Allergies** (`allergies`, `select_multiple`, optional): If you have any allergies, please select all that apply.
-* **Medications List** (`medications_list`, `select_multiple`, optional): If you have any medications, please select all that apply.
-* **Health Goals** (`health_goals`, `select_one`, optional): What are your health goals? Please select one of the following options.
-* **Nutrition Plan** (`nutrition_plan`, `text`, optional): Describe your current nutrition plan, including any specific diets or eating patterns.
-
-Note: This help guide is a general explanation of the form and its fields. Please refer to the actual form for any specific guidance on how to complete it.
+## Before Publishing
+This form is for general wellness information only — do not present it as a medical assessment, diagnosis, or prescription, and do not use responses to recommend specific dosages, treatments, or clinical plans without review by a qualified health professional. Have a licensed clinician review any nutrition or lifestyle plan that touches on medical conditions, allergies, or medications before it is delivered to a client. Keep health-related responses confidential and store them with access limited to staff who need them; explain in your privacy notice how long data is retained. Because the form asks about health habits, avoid making compliance or outcome claims (e.g., that completing the form or following general guidance guarantees weight loss or disease prevention). If you serve minors, add a guardian-consent step and make age-appropriate adjustments before publishing.

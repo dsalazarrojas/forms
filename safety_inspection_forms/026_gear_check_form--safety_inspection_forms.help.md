@@ -1,92 +1,28 @@
-# Gear Check Form - Help Guide
+# Gear Safety Inspection Form - Help Guide
+
 ## Purpose
-The Gear Check Form is a tool used to track and maintain information about gear equipment and issues associated with it. The form helps users to monitor and record the status of the equipment, report and track issues, and perform follow-up actions.
+This form records a safety inspection of personal protective equipment and work gear, such as harnesses, helmets, ropes, and tools. It is used by inspectors, safety officers, and team leaders to document the condition of each item, note defects, and track actions taken. The form collects inspection details, equipment identification, condition, defects, and follow-up.
 
 ## How To Complete This Form
-To complete the Gear Check Form, follow these steps:
-
-1. Fill in the required fields as prompted.
-2. Review the options in each field carefully to ensure accuracy.
-3. Ensure that you fill in all required fields.
-4. Review and update your submission before submitting.
+1. Enter the inspection date and your name as inspector.
+2. Identify the equipment with its asset tag and type, and add any descriptive details like brand or serial number.
+3. Assess the overall condition, select any defects found, and describe them in detail with a photo reference if available.
+4. Record the immediate action taken, assign follow-up if needed, and set a due date with outcome notes.
 
 ## Field-by-Field Explanation
-- **Equipment List**: This field allows you to select multiple equipment items associated with the issue.
-  - Type: `select_multiple`
-  - Required: `false`
+- **Inspection Date** (`inspection_date`, date, required): When the physical check was carried out.
+- **Inspector Name** (`inspector_name`, text, required): Person who performed the inspection and is accountable for the record.
+- **Equipment ID or Asset Tag** (`equipment_id`, text, required): The identifier that ties this record to a specific item in the register.
+- **Equipment Type** (`equipment_type`, select_one, required): Category of gear, e.g., harness, helmet, or rope.
+- **Equipment Description** (`equipment_description`, text, optional): Brand, model, serial, or other distinguishing detail.
+- **Overall Equipment Condition** (`equipment_condition`, select_one, required): Pass, Pass with Observations, Fail (remove from service), or Not Applicable.
+- **Defects or Issues Found** (`defects_found`, select_multiple, optional): All defects observed — wear, cracks, corrosion, missing labels, or expired certification.
+- **Issue Details** (`issue_details`, text, optional): Free-text description of where and how severe each defect is.
+- **Photo Reference** (`issue_photo`, text, optional): File name or link to supporting photos.
+- **Immediate Action Taken** (`action_taken`, select_one, required): What happened to the gear — returned to service, tagged for repair, quarantined, disposed, or referred.
+- **Assigned To for Follow-Up** (`assigned_to`, text, optional): Who owns the repair or re-inspection.
+- **Follow-Up Due Date** (`follow_up_date`, date, optional): Deadline for the next action.
+- **Follow-Up Notes** (`follow_up_notes`, text, optional): Result of repair or re-inspection and any closing comments.
 
-- **Issue Report**: This field allows you to report issues associated with the equipment.
-  - Type: `select_one`
-  - Required: `false`
-
-- **Issue Date**: This field captures the date of the issue.
-  - Type: `date`
-  - Required: `false`
-
-- **Issue Time**: This field captures the time of the issue.
-  - Type: `time`
-  - Required: `false`
-
-- **Issue Status**: This field captures the status of the issue.
-  - Type: `select_one`
-  - Required: `false`
-
-- **Assigned To**: This field captures the person or department assigned to follow-up on the issue.
-  - Type: `text`
-  - Required: `false`
-
-- **Comments**: This field allows you to add any additional comments or notes about the issue.
-  - Type: `text`
-  - Required: `false`
-
-- **Follow-Up Date**: This field captures the date of the follow-up action.
-  - Type: `date`
-  - Required: `false`
-
-- **Follow-Up Time**: This field captures the time of the follow-up action.
-  - Type: `time`
-  - Required: `false`
-
-- **Follow-Up Status**: This field captures the status of the follow-up action.
-  - Type: `select_one`
-  - Required: `false`
-
-- **Follow-Up Action**: This field allows you to select multiple follow-up actions associated with the issue.
-  - Type: `select_multiple`
-  - Required: `false`
-
-- **Follow-Up Comments**: This field allows you to add any additional comments or notes about the follow-up action.
-  - Type: `text`
-  - Required: `false`
-
-- **Issue Resolution**: This field allows you to describe the resolution of the issue.
-  - Type: `text`
-  - Required: `false`
-
-- **Issue Resolution Status**: This field captures the status of the issue resolution.
-  - Type: `select_one`
-  - Required: `false`
-
-- **Equipment ID**: This field captures the ID of the equipment associated with the issue.
-  - Type: `text`
-  - Required: `false`
-
-- **Equipment Status**: This field captures the status of the equipment associated with the issue.
-  - Type: `select_one`
-  - Required: `false`
-
-- **Follow-Up ID**: This field captures the ID of the follow-up action associated with the issue.
-  - Type: `text`
-  - Required: `false`
-
-- **Equipment Status 2**: This field captures the status of the equipment associated with the issue.
-  - Type: `select_one`
-  - Required: `false`
-
-- **Follow-Up Status 2**: This field captures the status of the follow-up action associated with the issue.
-  - Type: `select_one`
-  - Required: `false`
-
-- **Assigned Tool**: This field captures the tool used to perform the follow-up action.
-  - Type: `text`
-  - Required: `false`
+## Before Publishing
+This form documents a visual and functional inspection; it does not certify that gear meets any specific standard or regulation by itself. A "Pass" means the item passed this inspection only — it does not replace manufacturer service intervals, statutory inspections, or competent-person sign-off. Gear marked "Fail" must be physically tagged and removed from service until cleared; do not rely on the form alone to prevent use. Keep inspection records for the retention period required by your safety management system and restrict access to safety and management personnel. If your operation is subject to occupational safety regulations, have a qualified person review the inspection criteria before deployment.

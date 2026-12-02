@@ -1,59 +1,44 @@
-# soothing_oak_intake - Help Guide
+# Soothing Oak Massage Therapy Intake Form — Help Guide
+
 ## Purpose
-This form is designed to collect patient information for massage therapy appointments.
+This intake form is filled out by new and returning clients of Soothing Oak before their first (or updated) massage therapy session. It collects the client's contact details, emergency contact information, relevant health history, and their preferences for massage style, focus areas, session length, and scheduling. Your therapist uses this information to plan a session that is both comfortable and appropriate for you, so please answer as completely and honestly as you can.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To complete this form, please follow the instructions below:
 
-1. Provide your patient name.
-2. Briefly describe your medical history.
-3. Choose your preferred contact method (Phone, Email, or In-person).
-4. Enter your phone number (if applicable).
-5. Enter your email address (if applicable).
-6. Choose your preferred contact method (Phone, Email, or In-person).
-7. Schedule your appointment time.
-8. Specify the duration of your appointment.
-9. Choose your preferred contact day.
-10. Choose your preferred contact time.
-11. Specify your preferred contact frequency.
-12. Choose your preferred contact method (Phone, Email, or In-person).
-13. Indicate if you have medical insurance.
-14. List your medical provider (if applicable).
-15. Select your preferred massage style.
-16. Briefly describe your medical history.
-17. Choose your preferred appointment location (Home, Clinic, or Mobile).
-18. Select your medical specialties (Massage, Stretching, Acupuncture, or Cupping).
-19. Indicate if you have an appointment (Yes or No).
-20. Choose your payment method (Cash, Insurance, or Gift).
-21. Enter your insurance provider (if applicable).
-22. Schedule your appointment date.
-23. Choose the person you want to contact (You or Someone Else).
-24. Schedule your appointment end time.
-25. Specify the duration of your appointment end.
+1. Enter your name, email, and phone so we can confirm and manage your appointment.
+2. Choose your preferred contact method, and provide an emergency contact for the session.
+3. Describe your medical history, current medications, and any allergies honestly. This is not shared beyond your therapist and is essential for your safety.
+4. Tell us your goals for the session and select the massage styles you are interested in. Your therapist will confirm which are appropriate for your situation.
+5. Choose your session length, preferred location, and preferred appointment date and time.
+6. Tell us how you plan to pay, including whether you will use insurance.
+7. Review your answers and submit. Our team will contact you to confirm your appointment.
 
 ## Field-by-Field Explanation
-* **Patient Name** (`patient_name`, `text`, required: false): Please enter your name as you would like it to be used for your appointment.
-* **Medical History** (`medical_history`, `note`, required: false): Briefly describe any significant medical issues or conditions that may impact your massage experience.
-* **Preferred Contact Method** (`preferred_contact_method`, `select_one`, required: false): Choose your preferred method of contact (Phone, Email, or In-person).
-* **Phone Number** (`phone_number`, `text`, required: false): If you prefer to be contacted by phone, enter your phone number here.
-* **Email Address** (`email_address`, `email`, required: false): If you prefer to be contacted by email, enter your email address here.
-* **Preferred Contact Method** (`preferred_contact_method`, `select_one`, required: false): Choose your preferred method of contact (Phone, Email, or In-person).
-* **Schedule Time** (`schedule_time`, `date`, required: false): Select a specific time for your appointment.
-* **Schedule Duration** (`schedule_duration`, `number`, required: false): Specify the duration of your appointment.
-* **Preferred Contact Day** (`preferred_contact_day`, `select_multiple`, required: false): Choose the days you are available for contact.
-* **Preferred Contact Time** (`preferred_contact_time`, `time`, required: false): Choose a specific time for your contact.
-* **Preferred Contact Frequency** (`preferred_contact_frequency`, `number`, required: false): Specify how often you would like to be contacted.
-* **Preferred Contact Method** (`preferred_contact_method`, `select_one`, required: false): Choose your preferred method of contact (Phone, Email, or In-person).
-* **Medical Insurance** (`medical_insurance`, `select_multiple`, required: false): Indicate if you have medical insurance.
-* **Medical Provider** (`medical_provider`, `text`, required: false): If you have medical insurance, list your insurance provider here.
-* **Massage Style** (`massage_style`, `select_multiple`, required: false): Select your preferred massage style (Deep Tissue, Swedish, Sports, or Myofascial Release).
-* **Medical History** (`medical_history`, `note`, required: false): Briefly describe any medical conditions that may impact your massage experience.
-* **Preferred Location** (`preferred_location`, `select_one`, required: false): Choose your preferred appointment location (Home, Clinic, or Mobile).
-* **Medical Specialties** (`medical_specialties`, `select_multiple`, required: false): Select your areas of medical interest (Massage, Stretching, Acupuncture, or Cupping).
-* **Appointment Type** (`appointment_type`, `select_one`, required: false): Indicate if you have an appointment (Yes or No).
-* **Payment Method** (`payment_method`, `select_multiple`, required: false): Choose your payment method (Cash, Insurance, or Gift).
-* **Insurance Provider** (`insurance_provider`, `text`, required: false): If you use insurance, enter your insurance provider here.
-* **Appointment Date** (`appointment_date`, `date`, required: false): Schedule your appointment date.
-* **Preferred Contact Person** (`preferred_contact_person`, `select_one`, required: false): Choose who you want to contact (You or Someone Else).
-* **Schedule Time End** (`schedule_time_end`, `time`, required: false): Choose a time for your appointment end.
-* **Schedule Duration End** (`schedule_duration_end`, `number`, required: false): Specify the duration of your appointment end.
+
+* **Patient Name**: Your full name as it will be used for your appointment.
+* **Email Address**: Where we will send your confirmation and reminders.
+* **Phone Number**: A number where we can reach you about scheduling changes.
+* **Preferred Contact Method**: Whether we should contact you by phone, email, or text message.
+* **Emergency Contact Name**: Someone we can contact in an emergency during your visit.
+* **Emergency Contact Phone**: The phone number for your emergency contact.
+* **Medical History**: Injuries, surgeries, chronic conditions, or health concerns relevant to massage. Be thorough — this drives safety decisions.
+* **Current Medications**: Regular medications, particularly blood thinners or pain relievers, that could interact with massage.
+* **Allergies**: Any allergies to oils, lotions, or other products.
+* **Massage Goals**: What you hope to achieve, such as pain relief, relaxation, or recovery.
+* **Preferred Massage Style**: The styles you are interested in. Your therapist will confirm what is appropriate for you.
+* **Areas of Focus**: Specific body areas you would like emphasized.
+* **Previous Massage Experience**: Whether this is your first session, occasional, or a regular part of your routine.
+* **Session Length**: 30, 60, or 90 minutes.
+* **Preferred Location**: Clinic, home, or mobile visit.
+* **Preferred Appointment Date**: A preferred date for your session.
+* **Preferred Appointment Time**: A preferred time for your session.
+* **Do You Plan to Use Insurance?**: Whether payment will go through insurance.
+* **Insurance Provider**: Your provider's name, if using insurance.
+* **Payment Method**: Cash, card, or gift certificate.
+
+## Before Publishing
+- Massage therapy is not a substitute for medical treatment. This form gathers health history to guide safe session planning; it is not a medical evaluation, and completing it does not guarantee that every requested technique is safe for you.
+- Review your medical history answers for completeness before submitting. Omitting a serious condition, injury, or medication could affect your therapist's ability to adjust the session safely.
+- Health information on this form is sensitive. Confirm your intake process stores and shares it only with staff who need it for your care, and that you have a privacy policy in place.
+- Insurance coverage for massage varies by plan and provider. Clarify with your insurer whether a prescription or physician referral is required before the appointment.

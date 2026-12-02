@@ -1,42 +1,32 @@
-# listening-comprehension-form - Help Guide
+# Classroom Listening Comprehension Check - Help Guide
+
 ## Purpose
-The listening-comprehension-form is designed to measure the listening comprehension of users by asking a series of questions or prompts that require the user to respond accurately and thoroughly.
+
+This quiz checks how well students understand spoken English after listening to a short recorded story, "The Community Garden," which the teacher plays aloud twice. It is used by ESL and primary-school teachers at the end of a listening unit, and students fill it in on a classroom device right after listening. The questions collect a written summary answer, one multiple-choice detail answer, and quick feedback about what was hard to hear, so the teacher can see who followed the story and which parts of the lesson need reteaching.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Read the comprehension question carefully and respond accurately.
-2. Choose the most appropriate option from the response options provided.
-3. Enter your email address and other required contact information.
-4. Review your answers for accuracy and completeness before submitting the form.
+1. Listen to the recording the first time without writing anything.
+2. Listen again and take short notes about who did what and why.
+3. Answer both written questions in your own words — do not copy sentences from classmates.
+4. Choose one option for the multiple-choice question.
+5. Fill in your name, email, and the optional fields, then review everything before submitting.
 
 ## Field-by-Field Explanation
 
-* **intro-page**: A brief introduction to the form and its purpose.
-* **comprehension-question**: Answer the following question carefully and accurately:
-	+ **Please answer the following question:** (Text field for user response)
-* **listening-task**: This field is for the user to respond to the given prompt.
-	+ This is where you should demonstrate your listening skills by providing a clear and accurate response.
-* **response-options**: Choose the most appropriate option from the options provided:
-	+ Option 1, Option 2, Option 3 (Select multiple options)
-* **note**: This field is for any additional information or comments you'd like to provide.
-	+ You can use this field to add any additional details or clarifications.
-* **email**: Enter your email:
-	+ This is the contact information we'll use to get in touch with you.
-* **phone**: Enter your phone number:
-	+ This is optional, but it will help us contact you if needed.
-* **date**: Enter your date:
-	+ This is optional, but it will help us keep track of your responses.
-* **time**: Enter your time:
-	+ This is optional, but it will help us keep track of your responses.
-* **time-zone**: Enter your time zone:
-	+ This is optional, but it will help us adjust the time to your time zone.
-* **phone**: This field is currently not necessary but might be used in other contexts, so just put your phone number or "N/A" here, so it's clear the field is not needed.
-	+ Note that this field is currently redundant with the "email" field and might be removed or modified in the future.
+* **Before You Begin**: A short reminder of how the listening session works. You don't type anything here.
+* **Your Full Name**: Required, so your teacher can match the score to you on the class roster.
+* **In your own words...**: The main comprehension question. One or two complete sentences are enough; spelling matters less than showing you understood the story.
+* **Why did Maya miss the first gardening day?**: A multiple-choice detail check. Pick the single option that matches the recording.
+* **Which part of the recording was hardest to follow?**: Optional. Tell the teacher which words or moments were unclear so future lessons can be adjusted.
+* **Your Email Address**: Required. Results or feedback are sent to this address.
+* **Phone Number (optional)**: Only if your teacher needs to call you about your results.
+* **Date You Completed This Quiz**: Optional, useful if you finish on a different day than the rest of the class.
+* **How many times did you listen to the recording?**: Required. Teachers use this to see whether extra play-throughs were needed.
+* **Did anything make listening harder today?**: Optional feedback about noise, volume, speed, or vocabulary.
 
-**Tips**
+## Before publishing
 
-* Make sure to answer each question accurately and thoroughly.
-* If you need help or have questions, contact us.
-* The form is designed to be completed within a reasonable time frame, so please take your time and respond carefully.
+* The written questions and multiple-choice options reference the sample recording "The Community Garden." If you use a different passage, update those questions and options to match it before sharing the form.
+* This quiz measures classroom listening skills only. It is not a certified language-proficiency assessment, so don't use scores alone for placement or promotion decisions.
+* The form collects student names and email addresses. Share results only with the student and their guardians, in line with your school's privacy policy.

@@ -1,29 +1,31 @@
-# subscription_cancellation_claim_form - Help Guide
+# Subscription Cancellation Request Form
+
 ## Purpose
-The subscription cancellation claim form is used to request the cancellation of a subscription. This form will gather necessary information to process the cancellation and ensure a smooth transition for the customer.
+
+This form collects a customer's request to cancel an active subscription and the information needed to locate and close the account cleanly. It is used by subscribers who want to end recurring billing and by support or billing staff who process those requests. It captures account identification, subscription type, the requested cancellation date, and the reason for leaving.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill out the Cancellation Request field with a clear and concise description of your request.
-2. Provide the reason for your cancellation in the Reason for Cancellation field.
-3. Select the subscription type that you would like to cancel.
-4. Enter your customer email address in the Customer Email field.
-5. Enter your customer phone number in the Customer Phone field.
-6. Choose a date for the cancellation in the Cancellation Date field.
-7. Provide additional details for your cancellation reason in the Reason for Cancellation Details field.
-8. Enter your customer name in the Customer Name field.
-9. Enter your customer ID (if applicable) in the Customer ID field.
-10. Add any comments or notes in the Comments field.
-11. Finally, click the submit button to complete the form and initiate the cancellation process.
+
+Fill in your name and the email address tied to the subscription so we can confirm the cancellation. Choose the subscription type and the date you want the cancellation to take effect. State the primary reason for cancelling and add any details that explain the context. Include a subscription reference or customer ID if you have one, then submit.
 
 ## Field-by-Field Explanation
-* **Cancellation Request**: A field to enter a concise description of your cancellation request. 
-* **Reason for Cancellation**: A field to provide the reason you want to cancel your subscription. 
-* **Subscription Type**: A dropdown menu to select the type of subscription you wish to cancel (Monthly, Quarterly, Yearly).
-* **Customer Email**: A field to enter your customer email address.
-* **Customer Phone**: A field to enter your customer phone number.
-* **Cancellation Date**: A field to select a date for the cancellation.
-* **Reason for Cancellation Details**: A field to provide additional information about your cancellation reason.
-* **Customer Name**: A field to enter your customer name.
-* **Customer ID**: A field to enter your customer ID (if applicable).
-* **Comments**: A field to add any comments or notes about your cancellation.
+
+* **Cancellation Reference**: Enter a subscription ID, order number, or other identifier that helps us find your subscription. Leave blank if you do not have one — email and name are sufficient.
+* **Primary Reason for Cancellation**: Summarize the main reason, for example cost, duplicate service, or change in needs.
+* **Subscription Type**: Select Monthly, Quarterly, or Yearly to match the billing cycle you are cancelling.
+* **Customer Email**: Provide the email linked to the subscription. This is where the cancellation confirmation will be sent.
+* **Customer Phone**: Optional phone number for follow-up if we need to clarify details.
+* **Requested Cancellation Date**: Pick the effective date. Use today's date for immediate cancellation or a future date if you want to run to the end of the current period.
+* **Additional Details About the Reason**: Add context such as a specific billing issue, service experience, or competing offer.
+* **Customer Name**: Full name on the account.
+* **Additional Comments**: Any extra requests, such as asking for a refund review or a written confirmation.
+* **Customer ID**: Your account or customer number if available.
+
+## Before publishing
+
+Confirm your cancellation and refund policy is stated elsewhere on the site before publishing — this form does not itself grant refunds or determine whether a cancellation is immediate or end-of-cycle. Do not promise automatic pro-rated refunds in the form text; describe the actual policy you apply and link to it. Store submitted data securely and limit who can see it, since it contains contact details. Review entries against your billing system before closing accounts, and send a dated confirmation so both sides have a record. This form is an intake tool only and does not provide legal advice on consumer-contract requirements in your jurisdiction.
+
+## Tips
+
+* If the customer does not know the subscription ID, the combination of email and name is usually enough to locate the account.
+* Make the effective-date logic clear on the confirmation page so customers understand whether they retain access to the end of the billing period.

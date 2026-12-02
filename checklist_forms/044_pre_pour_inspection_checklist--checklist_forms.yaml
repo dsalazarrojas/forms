@@ -1,77 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: pre_pour_inspection_checklist
+    title: Pre-Pour Concrete Inspection Checklist
     pages:
     - id: 1
-      name: concrete_pour
-      label: Concrete Pour
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: pour_location
+      label: Pour Location
+      hint: Select what is being poured today so the record shows which element was inspected.
+      type: select_one
+      options:
+      - Building foundation
+      - Interior slab
+      - Driveway or road
+      - Sidewalk or curb
+      - Other
+      required: true
     - id: 2
-      name: foundation
-      label: Foundation
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: formwork_check
+      label: Formwork and Edge Forms
+      hint: Confirm forms are aligned, braced, and set to the planned grade and dimensions before any concrete arrives.
+      type: select_one
+      options:
+      - Approved
+      - Needs correction
+      - Not applicable
+      required: true
     - id: 3
-      name: building_foundation
-      label: Building Foundation
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reinforcement_embeds_check
+      label: Reinforcement and Embedded Items
+      hint: Verify rebar size, spacing, and cover match the drawings, chairs support the steel, and any sleeves, conduits, or anchor bolts are placed and secured.
+      type: select_one
+      options:
+      - Approved
+      - Needs correction
+      - Not applicable
+      required: true
     - id: 4
-      name: road
-      label: Road
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: subgrade_check
+      label: Subgrade Preparation
+      hint: Check that the subgrade is compacted, uniformly moist, and free of debris, and that vapor barrier or membrane is laid where required.
+      type: select_one
+      options:
+      - Approved
+      - Needs correction
+      - Not applicable
+      required: true
     - id: 5
-      name: sidewalk
-      label: Sidewalk
-      hint: null
+      name: weather_conditions
+      label: Weather and Site Conditions
+      hint: Note temperature, wind, and rain risk at pour time, plus any hot- or cold-weather precautions being taken.
       type: text
       options: []
       required: false
     - id: 6
-      name: inspector
-      label: Inspector
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: signature
-      label: Signature
-      hint: null
+      name: mix_design_verification
+      label: Concrete Mix Verification
+      hint: Record the mix ID and strength from the delivery ticket and confirm it matches the ordered design, including slump and any admixtures.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person who verified the items above.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: date
-      label: Date
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the pre-pour inspection was performed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: time
-      label: Time
-      hint: null
+      name: inspection_time
+      label: Inspection Time
+      hint: Time the inspection was completed - useful when several pours happen on the same day.
       type: time
       options: []
       required: false
     - id: 10
+      name: pour_decision
+      label: Pour Decision
+      hint: Final call after all checks - release the pour or hold until the listed corrections are made.
+      type: select_one
+      options:
+      - Approved to pour
+      - Hold - corrections needed
+      required: true
+    - id: 11
       name: notes
       label: Notes
-      hint: null
-      type: note
+      hint: Anything else worth recording, including details of any corrections required and who is responsible for them.
+      type: text
       options: []
       required: false

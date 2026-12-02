@@ -1,69 +1,32 @@
-# structural_development_assessment_form - Help Guide
+# Structural Development Assessment Form
+
 ## Purpose
-This form is designed to collect information about the structural development of a project. It assesses various aspects of the project, including site evaluation, structural development status, construction type, and more.
 
-## How To Complete This Form
-1. Review the project's current status and any relevant documentation before filling out this form.
-2. Select the relevant options for each field based on your knowledge and observations.
-3. Provide accurate and thorough information for each field.
+This form records a site assessment of a construction project at a point in time, for use by project managers, site supervisors, and field teams. It captures the project's identity, current construction phase and status, the materials and conditions observed during a site visit, and any issues that need follow-up. The results support project monitoring and documentation rather than replacing formal engineering review.
 
-## Field-by-Field Explanation
+## Field guide
 
-* **Site Evaluation** (`1`, `text`, required: false):
-	+ Enter a brief description of the site evaluation, including any relevant comments or observations.
-* **Structural Development Status** (`2`, `select_one`, required: false):
-	+ Select one of the following:
-		- Active
-		- Inactive
-* **Construction Type** (`3`, `select_multiple`, required: false):
-	+ Select all that apply:
-		- Yes
-		- No
-* **Project Location** (`4`, `text`, required: false):
-	+ Enter the location of the project.
-* **Date of Structural Evaluation** (`5`, `date`, required: false):
-	+ Enter the date of the structural evaluation.
-* **Site Visit Time** (`6`, `time`, required: false):
-	+ Enter the time spent on the site visit.
-* **Site Visit Date** (`7`, `date`, required: false):
-	+ Enter the date of the site visit.
-* **Structural Development Team Members** (`8`, `select_multiple`, required: false):
-	+ Select all that apply:
-		- Yes
-		- No
-* **Structural Development Issues** (`9`, `select_multiple`, required: false):
-	+ Select all that apply:
-		- Yes
-		- No
-* **Site Evaluations** (`10`, `select_multiple`, required: false):
-	+ Select all that apply:
-		- Yes
-		- No
-* **Findings** (`11`, `text`, required: false):
-	+ Enter any findings or observations from the site evaluation.
-* **Site Visit Frequency** (`12`, `select_one`, required: false):
-	+ Select one of the following:
-		- Yes
-		- No
-* **Construction Status** (`13`, `text`, required: false):
-	+ Enter the current construction status.
-* **Project Start Date** (`14`, `date`, required: false):
-	+ Enter the project start date.
-* **Project Finish Date** (`15`, `date`, required: false):
-	+ Enter the project finish date.
-* **Structural Development Phase** (`16`, `select_one`, required: false):
-	+ Select one of the following:
-		- Yes
-		- No
-* **Structural Development Stage** (`17`, `select_multiple`, required: false):
-	+ Select all that apply:
-		- Yes
-		- No
-* **Construction Type** (`18`, `text`, required: false):
-	+ Enter the construction type.
-* **Structural Development Method** (`19`, `text`, required: false):
-	+ Enter the structural development method used.
-* **Construction Materials** (`20`, `select_multiple`, required: false):
-	+ Select all that apply:
-		- Yes
-		- No
+- **Project Name / Project Location** — The name and site address or location reference of the project being assessed.
+- **Assessor Name** — The person completing this assessment.
+- **Assessment Date** — The date the site assessment was performed.
+- **Site Visit Time** — Optional — the time of day the site visit took place.
+- **Construction Type** — The category of construction (residential, commercial, industrial, infrastructure, renovation, or other).
+- **Construction Phase** — The phase the project was in at the time of the assessment (foundation, framing, rough-in, finishing, pre- or post-handover).
+- **Construction Status** — How the project is tracking against its schedule.
+- **Construction Materials** — Optional — the main structural materials used on the project.
+- **Observed Structural Conditions** — Select all conditions observed during the visit, or "No visible defects" if none were seen.
+- **Site Visit Notes** — Describe what was observed, including any concerns about the structure. Be specific about location within the site.
+- **Issues Identified** — Optional — any safety, material, workmanship, design, or schedule issues noted.
+- **Team Members Present** — Optional — names of the site or project team members present during the assessment.
+- **Project Start Date / Expected Project Finish Date** — Optional — the start and currently expected completion dates.
+- **Follow-Up Required? / Follow-Up Due Date** — Whether follow-up action is needed and by when.
+
+The identity, scheduling, and observation fields are required so the record is complete and traceable. Condition checklists and optional detail fields can be left blank when nothing applies.
+
+## Before publishing
+
+- This form records field observations — it is **not** a structural engineering inspection, a code-compliance review, or a certification. Any suspected structural issue must be assessed by a qualified, licensed professional before anyone acts on it; do not represent this form's results as an engineering opinion.
+- Confirm that the people who will complete the form have the required site-safety training and access for the sites they will visit. Completing the form does not itself authorize site access.
+- Follow your organization's procedures for reporting safety hazards and incidents separately from this form; check the appropriate boxes and notify the responsible parties promptly.
+- Store assessment records according to your project documentation and retention requirements — site assessments can contain sensitive and potentially legally relevant information.
+- Define in advance who reviews the "Issues Identified" and "Follow-Up Required" responses, so that flagged items actually reach the person who can act on them.

@@ -5,36 +5,36 @@ inputSchema:
     pages:
     - id: 1
       name: section_student_info
-      label: -- Student Profile --
-      hint: null
+      label: Student Profile
+      hint: Provide the child's basic details so we can set up their enrollment record.
       type: note
       options: []
       required: false
     - id: 2
       name: student_name
       label: Student Full Name
-      hint: null
+      hint: Enter the child's legal full name.
       type: text
       options: []
       required: true
     - id: 3
       name: student_nickname
       label: Nickname (if any)
-      hint: null
+      hint: Enter the name the child goes by, if different from their legal name.
       type: text
       options: []
       required: false
     - id: 4
       name: student_dob
       label: Date of Birth
-      hint: null
+      hint: Enter the child's date of birth.
       type: date
       options: []
       required: true
     - id: 5
       name: student_gender
       label: Gender
-      hint: null
+      hint: Select the child's gender, or choose to keep it private.
       type: select_one
       options:
       - Male
@@ -45,7 +45,7 @@ inputSchema:
     - id: 6
       name: grade_entering
       label: Grade Entering
-      hint: null
+      hint: Select the grade the child will be entering for the upcoming school year.
       type: select_one
       options:
       - Pre-K
@@ -58,110 +58,110 @@ inputSchema:
       required: true
     - id: 7
       name: section_guardian_contacts
-      label: -- Guardian and Emergency Contacts --
-      hint: null
+      label: Guardian and Emergency Contacts
+      hint: Provide contact details for the people responsible for the child.
       type: note
       options: []
       required: false
     - id: 8
       name: primary_guardian_name
       label: Primary Guardian Name
-      hint: null
+      hint: Enter the name of the parent or guardian we should contact first.
       type: text
       options: []
       required: true
     - id: 9
       name: primary_guardian_phone
       label: Primary Phone Number
-      hint: null
+      hint: Enter a phone number where the primary guardian can be reached during program hours.
       type: text
       options: []
       required: true
     - id: 10
       name: secondary_guardian_name
       label: Secondary Guardian Name
-      hint: null
+      hint: Enter a backup guardian's name, if there is one.
       type: text
       options: []
       required: false
     - id: 11
       name: emergency_contact_outside_home
       label: Emergency Contact (Person NOT living with child)
-      hint: Name and Phone
+      hint: Enter the name and phone number of an emergency contact who does not live with the child.
       type: text
       options: []
       required: true
     - id: 12
       name: section_medical_health
-      label: -- Health History and Doctor Info --
-      hint: null
+      label: Health History and Doctor Info
+      hint: Share the health information our staff need to care for the child safely.
       type: note
       options: []
       required: false
     - id: 13
       name: family_physician_name
       label: Family Physician Name
-      hint: null
+      hint: Enter the name of the child's primary care doctor.
       type: text
       options: []
       required: true
     - id: 14
       name: physician_phone
       label: Physician Phone Number
-      hint: null
+      hint: Enter the phone number of the child's doctor's office.
       type: text
       options: []
       required: true
     - id: 15
       name: medical_conditions_allergies
-      label: List any allergies or chronic medical conditions
-      hint: e.g. asthma, nut allergies, medications
+      label: Allergies or Chronic Medical Conditions
+      hint: List any allergies, chronic conditions, or medications the child has, for example asthma or nut allergies.
       type: text
       options: []
       required: true
     - id: 16
       name: dietary_restrictions
       label: Dietary Restrictions
-      hint: null
+      hint: Note any food allergies or dietary restrictions we should accommodate.
       type: text
       options: []
       required: false
     - id: 17
       name: section_enrollment_agreement
-      label: -- Enrollment Agreement --
-      hint: null
+      label: Enrollment Agreement
+      hint: Review and confirm the agreements below to complete the registration.
       type: note
       options: []
       required: false
     - id: 18
       name: consent_for_photos
       label: May we take photos of your child for program use?
-      hint: null
+      hint: Choose whether the program may take photos of your child for newsletters and activity boards.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 19
       name: liability_waiver_childcare
       label: I release the center from liability for normal play activities
-      hint: null
+      hint: Select "I Agree" to acknowledge that the center is not liable for injuries from normal supervised play.
       type: select_one
       options:
       - I Agree
-      - Other
+      - I Do Not Agree
       required: true
     - id: 20
       name: parent_signature_typed
       label: Parent / Guardian Electronic Signature
-      hint: null
+      hint: Type your full name to sign this registration electronically.
       type: text
       options: []
       required: true
     - id: 21
       name: submission_date
-      label: Date signed
-      hint: null
+      label: Date Signed
+      hint: Enter today's date as the date this form was signed.
       type: date
       options: []
       required: true

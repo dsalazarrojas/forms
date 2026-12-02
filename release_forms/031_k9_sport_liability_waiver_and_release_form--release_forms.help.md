@@ -1,75 +1,40 @@
-# K9 Sport Liability Waiver And Release Form - Help Guide
+# K9 Sport Liability Waiver and Release Form - Help Guide
+
 ## Purpose
-The K9 Sport Liability Waiver And Release Form is a document used to collect information and obtain waivers and releases from participants, hosts, and organizers for K9 sports events.
+
+This form collects a participant's information and records their acknowledgment of the risks and rules for a K9 sports event such as agility, dock diving, or obedience trials. It is completed by the person who will handle the dog on the course and is used by the event organizer to confirm the participant's identity, dog, emergency contacts, and agreement to the event's risk, release, and safety terms. One form per handler and dog combination.
 
 ## How To Complete This Form
-To complete this form, please follow the instructions below.
 
-1.  Fill in the general information section with your name, address, and other relevant details.
-2.  Provide event details, including the date, time, and venue of the event.
-3.  Complete the liability waiver section, which includes details about your understanding of the risks involved in the event and your agreement to waive liability.
-4.  Sign the release agreement, which includes your agreement to release the event organizers and hosts from liability.
-5.  Fill in the emergency contact information section with details of who to contact in case of an emergency.
-6.  Complete the event host details section, which includes the name, address, and contact information of the event host.
-7.  Fill in the version control section with the version numbers of the liability waiver and release agreement.
-8.  Sign and date the form to indicate your agreement and understanding of the terms and conditions.
+1. Enter your full name, email, and phone, and your dog's name and breed and age.
+2. Fill in the event name, date, and venue, and provide an emergency contact and a veterinary clinic if you have a preference.
+3. Read each acknowledgment carefully — you must select the agreement option for assumption of risk, release, and rules to proceed; these are not optional checkboxes to skip.
+4. Type your full legal name as a signature, enter today's date, and submit. Bring a photo ID to check-in if the organizer requires it.
 
 ## Field-by-Field Explanation
 
-*   **General Information** (`1`, `text`, `false`):
-    *   This section collects your general information, including your name, address, and other relevant details.
-*   **K9 Sport Event Details** (`2`, `text`, `false`):
-    *   This section collects event details, including the date, time, and venue of the event.
-*   **Liability Waiver** (`3`, `text`, `false`):
-    *   This section requires you to understand and agree to the risks involved in the event.
-*   **Release Agreement** (`4`, `text`, `false`):
-    *   This section requires you to agree to release the event organizers and hosts from liability.
-*   **Emergency Contact Information** (`5`, `text`, `false`):
-    *   This section collects the contact information of who to contact in case of an emergency.
-*   **K9 Sports Event Host** (`6`, `text`, `false`):
-    *   This section collects the details of the event host, including name and address.
-*   **K9 Sport Event Date** (`7`, `date`, `false`):
-    *   This section collects the date of the event.
-*   **K9 Sport Event Start Time** (`8`, `time`, `false`):
-    *   This section collects the start time of the event.
-*   **K9 Sport Event Venue** (`9`, `text`, `false`):
-    *   This section collects the venue of the event.
-*   **K9 Sport Event Address** (`10`, `text`, `false`):
-    *   This section collects the address of the event.
-*   **K9 Sport Event Organizer** (`11`, `text`, `false`):
-    *   This section collects the details of the event organizer.
-*   **K9 Sport Event Organizer Phone** (`12`, `text`, `false`):
-    *   This section collects the phone number of the event organizer.
-*   **K9 Sport Event Organizer Email** (`13`, `email`, `false`):
-    *   This section collects the email of the event organizer.
-*   **K9 Sport Event Host Emergency Contact** (`14`, `text`, `false`):
-    *   This section collects the emergency contact information of the event host.
-*   **K9 Sport Event Host Emergency Contact Phone** (`15`, `text`, `false`):
-    *   This section collects the phone number of the event host emergency contact.
-*   **K9 Sport Event Host Emergency Contact Email** (`16`, `email`, `false`):
-    *   This section collects the email of the event host emergency contact.
-*   **K9 Sport Liability Waiver Version** (`17`, `text`, `false`):
-    *   This section collects the version number of the liability waiver.
-*   **K9 Sport Release Agreement Version** (`18`, `text`, `false`):
-    *   This section collects the version number of the release agreement.
-*   **Medical Clearance** (`19`, `note`, `false`):
-    *   This section is used to note any medical clearance or requirements.
-*   **K9 Sport Liability Waiver Date** (`20`, `date`, `false`):
-    *   This section collects the date of the liability waiver.
-*   **K9 Sport Liability Waiver Version** (`21`, `text`, `false`):
-    *   This section collects the version number of the liability waiver.
-*   **K9 Sport Release Agreement Date** (`22`, `date`, `false`):
-    *   This section collects the date of the release agreement.
-*   **K9 Sport Release Agreement Version** (`23`, `text`, `false`):
-    *   This section collects the version number of the release agreement.
-*   **K9 Sport Event Host Address** (`24`, `text`, `false`):
-    *   This section collects the address of the event host.
-*   **K9 Sport Event Host Name** (`25`, `text`, `false`):
-    *   This section collects the name of the event host.
+* **Participant Full Name** (`participant_name`, text, required): Legal name of the handler.
+* **Email Address** (`participant_email`, email, required): Receives your copy and logistics.
+* **Phone Number** (`participant_phone`, text, required): Reachable on event day.
+* **Dog Name** (`dog_name`, text, required): Participating dog.
+* **Dog Breed and Age** (`dog_breed_age`, text, optional): Helps staff identify dogs and anticipate needs.
+* **Event Name** (`event_name`, text, required): Official event title.
+* **Event Date** (`event_date`, date, required): Your participation date.
+* **Event Venue and Address** (`event_location`, text, required): Where the event is held.
+* **Emergency Contact Name** (`emergency_contact_name`, text, required): Someone not on the course.
+* **Emergency Contact Phone** (`emergency_contact_phone`, text, required): Mobile for your emergency contact.
+* **Veterinary Clinic and Phone** (`veterinary_clinic`, text, optional): Preferred clinic for your dog if veterinary care is needed; write None if you have no preference.
+* **Assumption of Risk Acknowledgment** (`risk_acknowledgment`, select_one, required): Confirms you understand the activity carries risks of injury to person and dog.
+* **Release and Indemnity Agreement** (`release_consent`, select_one, required): Records your agreement to release organizers and venue from liability to the extent permitted by law.
+* **Event Rules and Safety Agreement** (`rules_acknowledgment`, select_one, required): Agreement to follow leash, vaccination, and safety rules.
+* **Participant Signature (Type Your Full Name)** (`signature`, text, required): Your typed legal name acting as acknowledgment of the terms above.
+* **Signature Date** (`signature_date`, date, required): Date of signing.
 
 ## Tips
-*   Before completing this form, please ensure that you have read and understood the terms and conditions of the event.
-*   Please complete all fields accurately and thoroughly.
-*   Review the form carefully before signing.
-*   Ensure that all necessary approvals and permissions have been obtained before proceeding with the event.
-*   If you are unsure about any section of the form, please do not hesitate to ask for clarification.
+
+* Read the full waiver text provided by the organizer at check-in or on the linked terms page before you sign — the form records your agreement, it does not replace the full document.
+* If you handle more than one dog, complete a separate waiver for each dog.
+
+## Before Publishing
+
+This template records a participant's acknowledgment but is not itself a legally sufficient waiver or release and does not create compliance with any regulation. Have an attorney licensed in your jurisdiction review and replace the acknowledgment and release language with your approved document, include your entity's full legal name, venue, governing law, and a clear statement of what risks are being assumed and what claims are being released. State that participation is voluntary and that the registrant should not participate if they or their dog are unfit, and publish your vaccination, supervision, and incident response requirements alongside the form. Collect only the minimum personal and canine information needed for safety and identification, store submissions securely with limited access, retain them per your counsel's advice, and for handlers under 18 require a parent or guardian to sign. Do not imply that the form creates insurance coverage or medical care.

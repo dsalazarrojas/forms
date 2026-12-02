@@ -1,90 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: executive_coaching_appointment_form
+    title: Executive Coaching Appointment Form
     pages:
     - id: 1
-      name: first_name
-      label: first_name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like it to appear on the appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: job_title
+      label: Job Title
+      hint: Enter your current job title or role.
+      type: text
       options: []
       required: true
     - id: 3
+      name: company
+      label: Company or Organization
+      hint: Enter the company or organization you represent.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: email
+      label: Email Address
+      hint: Enter a business email for confirmation and pre-session materials.
+      type: email
+      options: []
+      required: true
+    - id: 5
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where you can be reached about scheduling.
       type: text
       options: []
       required: true
-    - id: 4
-      name: meeting_type
-      label: meeting_type
-      hint: null
+    - id: 6
+      name: coaching_focus
+      label: Coaching Focus
+      hint: Select the primary area where you would like support.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Leadership and executive presence
+      - Communication and influence
+      - Strategy and decision-making
+      - Career transition
+      - Team management and performance
+      - Other
+      required: true
+    - id: 7
+      name: session_format
+      label: Preferred Session Format
+      hint: Choose how you would like to meet with the coach.
+      type: select_one
+      options:
+      - In person
+      - Video call
+      - Phone call
+      required: true
+    - id: 8
+      name: coaching_frequency
+      label: Desired Coaching Frequency
+      hint: Select how often you would like sessions.
+      type: select_one
+      options:
+      - One-time session
+      - Weekly
+      - Biweekly
+      - Monthly
       required: false
-    - id: 5
-      name: start_time
-      label: start_time
-      hint: null
+    - id: 9
+      name: preferred_date
+      label: Preferred Appointment Date
+      hint: Choose your preferred date for the coaching session.
       type: date
       options: []
       required: true
-    - id: 6
-      name: end_time
-      label: end_time
-      hint: null
+    - id: 10
+      name: preferred_time
+      label: Preferred Appointment Time
+      hint: Select your preferred start time.
       type: time
       options: []
       required: true
-    - id: 7
-      name: duration
-      label: duration
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: coaching_type
-      label: coaching_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: coaching_frequency
-      label: coaching_frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 11
-      name: confirm
-      label: confirm
-      hint: null
-      type: select_multiple
+      name: session_duration
+      label: Preferred Session Duration
+      hint: Select your preferred session length.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 30 minutes
+      - 60 minutes
+      - 90 minutes
+      required: true
+    - id: 12
+      name: goals
+      label: Goals for Coaching
+      hint: Briefly describe what you hope to achieve in this session or program.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: consent
+      label: Agreement to Coaching Terms
+      hint: Confirm you understand this is professional development coaching, not medical or legal advice.
+      type: select_one
+      options:
+      - Yes, I agree
+      - No, I do not agree
       required: true

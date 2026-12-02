@@ -4,60 +4,77 @@ inputSchema:
     title: Party Consent Form
     pages:
     - id: 1
-      name: party_details
-      label: Party Details
-      hint: null
+      name: attendee_name
+      label: Attendee Name
+      hint: The name of the child or person attending the party.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: permissions
-      label: Permissions
-      hint: null
-      type: select_multiple
-      options:
-      - Attendee
-      - Guardian
       required: true
-    - id: 4
-      name: special_instructions
-      label: Special Instructions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
+    - id: 2
       name: date_of_birth
       label: Date of Birth
-      hint: DD/MM/YY
+      hint: Used to confirm age and eligibility for age-restricted activities.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
+      required: true
+    - id: 3
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: The adult giving consent for the attendee.
+      type: text
       options: []
-      required: false
-    - id: 7
-      name: email
-      label: Email
-      hint: null
+      required: true
+    - id: 4
+      name: guardian_email
+      label: Parent or Guardian Email
+      hint: The consent confirmation is sent to this address.
       type: email
       options: []
-      required: false
-    - id: 8
-      name: phone
-      label: Phone
-      hint: null
+      required: true
+    - id: 5
+      name: guardian_phone
+      label: Parent or Guardian Phone
+      hint: The number to reach the parent or guardian during the party.
       type: text
+      options: []
+      required: true
+    - id: 6
+      name: emergency_contact
+      label: Backup Emergency Contact
+      hint: Name and phone of a second adult to reach if the parent or guardian is unavailable.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: party_details
+      label: Party Name, Date, and Location
+      hint: The specific party this consent applies to.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: permissions
+      label: I Consent To the Following
+      hint: Select every activity or arrangement you are giving permission for.
+      type: select_multiple
+      options:
+      - My child attending the party
+      - My child participating in supervised activities
+      - Photos of my child being taken at the party
+      - Basic first aid being administered in an emergency
+      - My child being released to the named emergency contact
+      required: true
+    - id: 9
+      name: special_instructions
+      label: Special Instructions
+      hint: Medical conditions, allergies, medication, or anything the hosts should know before the party.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: confirmation_note
+      label: This form records your consent for the party described above. In a medical emergency, the hosts will call emergency services first and then your contact numbers.
+      hint: ''
+      type: note
       options: []
       required: false

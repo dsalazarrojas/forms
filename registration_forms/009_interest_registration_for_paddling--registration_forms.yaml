@@ -5,183 +5,187 @@ inputSchema:
     pages:
     - id: 1
       name: first_name
-      label: first_name
-      hint: null
+      label: First Name
+      hint: Enter your first name as it appears on official documents.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter your last name as it appears on official documents.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We will send you event updates and your interest confirmation here.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional — used only if we need to reach you quickly about an event.
       type: text
       options: []
       required: false
     - id: 5
       name: interest
-      label: interest
-      hint: null
+      label: Are You Interested In Joining The Paddling Program?
+      hint: Select Yes if you want to receive information about upcoming paddling activities.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 6
-      name: comments
-      label: comments
-      hint: null
-      type: note
+      name: primary_interest_notes
+      label: Why Are You Interested?
+      hint: A few words about what draws you to paddling — great for us to tailor the events.
+      type: text
       options: []
       required: false
     - id: 7
       name: event_type
-      label: event_type
-      hint: null
+      label: Which Type Of Paddling Event Interests You?
+      hint: Pick the kind of activity you are likely to attend.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Social paddle
+      - Training / class
+      - Race or regatta
+      - Expedition
       required: false
     - id: 8
       name: event_date
-      label: event_date
-      hint: null
+      label: Preferred Event Date
+      hint: Pick a date you would generally be available to join an event.
       type: date
       options: []
-      required: true
+      required: false
     - id: 9
       name: event_time
-      label: event_time
-      hint: null
+      label: Preferred Event Time
+      hint: Choose a time of day that works best for you.
       type: time
       options: []
-      required: true
+      required: false
     - id: 10
       name: paddling_type
-      label: paddling_type
-      hint: null
+      label: Which Paddling Disciplines Interest You?
+      hint: Select all the paddling styles you want to try.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Kayaking
+      - Canoeing
+      - Stand-up paddle (SUP)
+      - Rowing
       required: false
     - id: 11
-      name: comments
-      label: comments
-      hint: null
-      type: note
+      name: general_comments
+      label: General Comments
+      hint: Anything else about your interest or questions for the team.
+      type: text
       options: []
       required: false
     - id: 12
       name: paddling_level
-      label: paddling_level
-      hint: null
+      label: Current Paddling Level
+      hint: Your general experience level, if you have paddled before.
       type: text
       options: []
       required: false
     - id: 13
       name: paddling_frequency
-      label: paddling_frequency
-      hint: null
+      label: How Often Would You Paddle?
+      hint: How frequently you would want to join (e.g., weekly, monthly, occasionally).
       type: text
       options: []
       required: false
     - id: 14
       name: paddling_location
-      label: paddling_location
-      hint: null
+      label: Preferred Paddling Location
+      hint: Which lake, river, or coast you would ideally paddle at.
       type: text
       options: []
       required: false
     - id: 15
       name: paddling_equipment
-      label: paddling_equipment
-      hint: null
+      label: Equipment You Have
+      hint: List kayak/canoe/SUP gear you own (board, paddle, PFD), or "none".
       type: text
       options: []
       required: false
     - id: 16
       name: paddling_interest
-      label: paddling_interest
-      hint: null
+      label: What Do You Hope To Get From Paddling?
+      hint: Fitness, relaxation, community, or competition — tell us what matters to you.
       type: text
       options: []
       required: false
     - id: 17
       name: paddling_notes
-      label: paddling_notes
-      hint: null
-      type: note
+      label: Special Needs Or Notes
+      hint: Note any accessibility or safety concerns our organizers should know.
+      type: text
       options: []
       required: false
     - id: 18
       name: other_notes
-      label: other_notes
-      hint: null
-      type: note
+      label: Anything Else?
+      hint: Open space for anything we did not ask about.
+      type: text
       options: []
       required: false
     - id: 19
       name: event_id
-      label: event_id
-      hint: null
+      label: Event ID (if known)
+      hint: If you are registering by a specific event flyer, enter its event code here.
       type: text
       options: []
       required: false
     - id: 20
       name: event_name
-      label: event_name
-      hint: null
+      label: Event Name (if known)
+      hint: Name of the event you are registering interest for.
       type: text
       options: []
       required: false
     - id: 21
-      name: event_date
-      label: event_date
-      hint: null
+      name: event_date_actual
+      label: Event Date
+      hint: Select the actual event date if one has been announced.
       type: date
       options: []
       required: false
     - id: 22
-      name: event_time
-      label: event_time
-      hint: null
+      name: event_time_actual
+      label: Event Time
+      hint: Select the actual event start time if one has been announced.
       type: time
       options: []
       required: false
     - id: 23
       name: event_location
-      label: event_location
-      hint: null
+      label: Event Location
+      hint: Where will the event be held, if known.
       type: text
       options: []
       required: false
     - id: 24
       name: event_organizer
-      label: event_organizer
-      hint: null
+      label: Organizer Group
+      hint: Which club or organization is hosting the event, if known.
       type: text
       options: []
       required: false
     - id: 25
-      name: submission
-      label: submission
-      hint: null
-      type: select_multiple
+      name: submission_confirmation
+      label: Confirm Submission
+      hint: Select Yes to confirm you want your details shared with the event organizers.
+      type: select_one
       options:
       - 'Yes'
       - 'No'

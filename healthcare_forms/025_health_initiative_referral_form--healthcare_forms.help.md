@@ -1,52 +1,55 @@
-# health_initiative_referral_form - Help Guide
+# Health Initiative Patient Referral Form - Help Guide
+
 ## Purpose
-The "health_initiative_referral_form" is designed for healthcare professionals to refer patients to various health initiatives, gathering necessary information for proper patient care and follow-up.
+Healthcare providers use this form to refer a patient to one or more health initiative programs, such as diabetes prevention, smoking cessation, nutrition counseling, or cardiovascular screening. It captures the patient's clinical context, the programs being referred to, and the follow-up preferences so the receiving team can schedule intake and stay in contact. Completed forms are shared with the program coordinators who run the selected initiatives.
 
 ## How To Complete This Form
 
 To complete this form, follow these steps:
 
-1. Enter the patient's name in the "patient_name" field.
-2. Describe the patient's medical conditions in the "medical_conditions" field.
-3. Provide a brief medical history for the patient in the "medical_history" field.
-4. Select the referral reason from the "referral_reason" field.
-5. Enter the healthcare provider's name and contact information in the "healthcare_provider" and "patient_contact_info" fields.
-6. Choose the follow-up method (e.g., phone, email, or mail) and frequency (e.g., daily, weekly, or monthly) in the "follow_up_method" and "follow_up_frequency" fields, respectively.
-7. Enter the follow-up location in the "follow_up_location" field.
-8. Provide any additional follow-up comments or method details in the "follow_up_comments" and "follow_up_method_details" fields.
-9. Select the health initiatives the patient will be referred to, providing details in the "healthcare_initiatives_details" field.
-10. Confirm the follow-up date and any further instructions or comments in the "follow_up_date" and "follow_up_comments" fields.
+1. Enter the patient's full name in the "Patient Name" field.
+2. List the patient's current medical conditions and any relevant medical history in the "Current Medical Conditions" and "Relevant Medical History" fields.
+3. Select the referral reason from the "Referral Reason" field and the programs being referred to in the "Health Initiative Programs" field.
+4. Enter the referring provider's name and the best way to reach the patient in the "Referring Healthcare Provider" and "Patient Contact Information" fields.
+5. Set the referral date, then note any follow-up preferences: method (phone, email, or mail), frequency, and location.
+6. Provide details about the follow-up method, frequency, and the suggested next follow-up date.
+7. Add any referral comments or next steps in the note fields before submitting.
 
 ## Field-by-Field Explanation
 
-* **patient_name** (text): Enter the patient's name.
-* **medical_conditions** (text): Describe the patient's medical conditions.
-* **medical_history** (text): Provide a brief medical history for the patient.
-* **referral_reason** (select_one): Select the reason for referral from the provided options (e.g., Health Initiative).
-* **healthcare_provider** (text): Enter the healthcare provider's name.
-* **patient_contact_info** (text): Enter the patient's contact information.
-* **referral_date** (date): Enter the referral date.
-* **follow_up_info** (text): Provide follow-up information or comments.
-* **next_steps** (note): Enter any next steps or instructions.
-* **referral_comments** (note): Enter any referral comments or notes.
-* **healthcare_initiatives** (select_multiple): Select the health initiatives the patient will be referred to.
-* **healthcare_initiatives_details** (text): Provide details about the selected health initiatives.
-* **follow_up_contact** (text): Enter the follow-up contact information.
-* **referral_source** (text): Enter the referral source or origin.
-* **follow_up_method** (select_one): Select the follow-up method (e.g., phone, email, or mail).
-* **follow_up_frequency** (select_one): Select the follow-up frequency (e.g., daily, weekly, or monthly).
-* **follow_up_location** (text): Enter the follow-up location.
-* **follow_up_method_details** (text): Provide follow-up method details.
-* **follow_up_frequency_details** (text): Provide follow-up frequency details.
-* **follow_up_contact_method** (select_one): Select the follow-up contact method.
-* **follow_up_contact_location** (text): Enter the follow-up contact location.
-* **follow_up_comments** (note): Enter any follow-up comments or notes.
-* **follow_up_date** (date): Enter the follow-up date.
-* **follow_up_method_details** (text): Provide follow-up method details.
-* **follow_up_location** (text): Enter the follow-up location.
+* **Patient Name** (text): Full legal name of the patient being referred.
+* **Current Medical Conditions** (text): Active diagnoses or conditions relevant to the referral.
+* **Relevant Medical History** (text): Past treatments or history that may affect participation.
+* **Referral Reason** (select_one): Main reason for the referral, such as a preventive care program, chronic condition management, or another reason.
+* **Referring Healthcare Provider** (text): Name of the provider or clinic submitting the referral.
+* **Patient Contact Information** (text): Best phone number or email to reach the patient.
+* **Referral Date** (date): Date the referral is submitted.
+* **Follow-Up Information** (text): Instructions the receiving team should know about coordinating follow-up.
+* **Next Steps** (note): Summary of expected steps after the referral is received.
+* **Referral Comments** (note): Additional notes for the receiving team.
+* **Health Initiative Programs** (select_multiple): Programs the patient should be referred to.
+* **Initiative Selection Details** (text): Why these programs were selected and any eligibility notes.
+* **Follow-Up Contact** (text): Name or department the patient should contact for their first appointment.
+* **Referral Source** (text): How the provider learned about the initiative.
+* **Preferred Follow-Up Method** (select_one): How the initiative should reach the patient (phone, email, or mail).
+* **Follow-Up Frequency** (select_one): How often the patient wants to be contacted (weekly, monthly, or as needed).
+* **Preferred Follow-Up Location** (text): Where the patient prefers to attend appointments.
+* **Follow-Up Method Details** (text): Specifics about the preferred method, such as best time of day to call.
+* **Follow-Up Frequency Details** (text): When the patient is available for check-ins.
+* **Follow-Up Comments** (note): Notes on how follow-up should be coordinated.
+* **Next Follow-Up Date** (date): Suggested date for the first follow-up contact.
+
+## Before Publishing
+
+This form collects potentially sensitive health information, so review it before you make it live:
+
+* Confirm that asking for medical conditions and history is necessary for the initiative's intake process, and remove any field that is not needed.
+* Check that your organization's consent and data-protection policies cover health data and that completed forms are stored securely and only shared with staff who need them.
+* Make sure patients are told why their information is being collected; do not use this form to imply any particular program is medically required or covered by insurance without confirming that with your own clinical and billing teams.
+* This form is a referral intake tool, not a substitute for a provider's formal clinical record or for regulatory requirements that apply to your jurisdiction.
 
 Tips:
 
-* Ensure all required fields are completed before submitting the form.
-* Double-check the accuracy of entered information to avoid errors.
-* If unsure about any field, refer to the provided options or seek guidance from a healthcare professional.
+* Complete the required fields before submitting, especially the patient's name, contact information, and the programs being referred to.
+* Double-check that the contact details you enter for the patient are the ones they prefer for scheduling.
+* If you are unsure whether a patient qualifies for a program, note it in the "Initiative Selection Details" field rather than leaving it blank.

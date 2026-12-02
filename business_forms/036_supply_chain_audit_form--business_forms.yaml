@@ -1,64 +1,106 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: supply_chain_audit_form
+    title: Supply Chain Audit Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
+      name: audit_date
+      label: Audit Date
+      hint: Date this audit was conducted.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: supplier_info
-      label: supplier_info
-      hint: null
+      name: auditor_name
+      label: Auditor Name
+      hint: Full name of the person conducting the audit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: assessment
-      label: assessment
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: supplier_name
+      label: Supplier Name
+      hint: Legal or trading name of the supplier being audited.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: compliance
-      label: compliance
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: supplier_contact
+      label: Supplier Contact Email
+      hint: Primary contact email for follow-up questions.
+      type: email
+      options: []
       required: false
     - id: 5
-      name: performance
-      label: performance
-      hint: null
+      name: audit_scope
+      label: Audit Scope
+      hint: Which part of the supply chain is being audited.
+      type: select_one
+      options:
+      - Raw Materials
+      - Manufacturing
+      - Logistics and Distribution
+      - Full Supply Chain
+      required: true
+    - id: 6
+      name: assessment_areas
+      label: Areas Assessed
+      hint: Check all areas reviewed during this audit.
+      type: select_multiple
+      options:
+      - Sourcing and Procurement
+      - Quality Control
+      - Inventory Management
+      - Delivery Performance
+      - Ethical and Environmental Practices
+      required: true
+    - id: 7
+      name: compliance_status
+      label: Compliance Status
+      hint: Overall compliance finding for this audit.
+      type: select_one
+      options:
+      - Compliant
+      - Compliant With Minor Observations
+      - Non-Compliant — Corrective Action Required
+      - Not Assessed
+      required: true
+    - id: 8
+      name: risk_rating
+      label: Risk Rating
+      hint: Auditor's judgment of supply chain risk.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: true
+    - id: 9
+      name: findings_summary
+      label: Summary of Findings
+      hint: Brief summary of strengths, gaps, and evidence reviewed.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: corrective_actions
+      label: Corrective Actions Required
+      hint: List any corrective actions and owners, or write None.
       type: text
       options: []
       required: false
-    - id: 6
-      name: notes
-      label: notes
-      hint: null
-      type: note
+    - id: 11
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: When the next review or corrective-action check is due.
+      type: date
       options: []
       required: false
+    - id: 12
+      name: auditor_signature
+      label: Auditor Signature
+      hint: Type your full name to confirm the audit record is accurate.
+      type: text
+      options: []
+      required: true

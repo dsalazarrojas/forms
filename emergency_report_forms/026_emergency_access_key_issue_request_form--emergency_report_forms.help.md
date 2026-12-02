@@ -1,45 +1,38 @@
-# emergency_access_key_issue_request_form - Help Guide
+# Emergency Access Key Issue Request Form - Help Guide
+
 ## Purpose
-The emergency_access_key_issue_request_form is used to report lost, stolen, or damaged access keys. Fill out this form to report an issue and provide the necessary details for resolution.
+This form is used to report a lost, stolen, or damaged access key so that security can revoke the affected key and arrange a replacement. It is filled out by any employee or staff member whose key is missing or no longer works. The form collects the reporter's identity and contact details, the type of issue, what happened and when, the key or access point affected, and the urgency of the situation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the type of access key issue you are reporting (Lost, Stolen, or Damaged).
-2. Provide your organization ID number.
-3. Enter your name, email address, and phone number.
-4. Describe the issue and its details.
-5. Select the category and assigned team member for the issue.
-6. Add any additional comments or notes.
-7. Set a due date for the issue.
-8. Set the issue priority (Low, Medium, or High).
-9. Enter the issue priority reason, if applicable.
-10. Enter any comments or additional information.
-11. Review and submit the form.
+1.  Enter your full name, work email, phone number, and organization ID so your identity can be verified.
+2.  Choose whether the key was lost, stolen, or damaged.
+3.  Describe what happened, including where and how, and give the date and time of the incident.
+4.  Tell us which key or access point is affected and set the priority based on what the key opens.
+5.  Submit the form and, if the key was lost or stolen, notify security immediately by phone so the key can be deactivated right away.
 
 ## Field-by-Field Explanation
 
-* **Organization ID** (`organization_id`, number, required): Enter your organization's unique ID number.
-* **Name** (`name`, text, required): Enter your full name.
-* **Email** (`email`, email, required): Enter your email address.
-* **Phone** (`phone`, text, required): Enter your phone number.
-* **Description** (`description`, text, required): Describe the issue and its details.
-* **Issue Date** (`issue_date`, date, required): Enter the date the issue occurred.
-* **Issue Time** (`issue_time`, time, required): Enter the time the issue occurred.
-* **Issue Type** (`issue_type`, select_one, required): Select the type of issue (Lost, Stolen, or Damaged).
-* **Issue Status** (`issue_status`, select_multiple, required): Select the status of the issue (Pending, Resolved, Closed).
-* **Assigned To** (`assigned_to`, select_one, required): Select the team member assigned to resolve the issue.
-* **Category** (`category`, text, required): Enter the category of the issue.
-* **Notes** (`notes`, note, required): Enter any additional comments or notes.
-* **Email Subject** (`email_subject`, text, required): Enter the subject of the email notification.
-* **Email Body** (`email_body`, text, required): Enter the body of the email notification.
-* **Submitter** (`submitter`, text, required): Enter your name.
-* **Submitted Date** (`submitted_at`, date, required): Enter the date the issue was submitted.
-* **Assigned Date** (`assigned_at`, date, required): Enter the date the issue was assigned to a team member.
-* **Due Date** (`due_date`, date, required): Enter the date by which the issue must be resolved.
-* **Issue Priority** (`issue_priority`, select_one, required): Select the priority of the issue (Low, Medium, or High).
-* **Issue Priority Reason** (`issue_priority_reason`, text, required): Enter the reason for the issue priority.
-* **Comments** (`comments`, text, required): Enter any additional comments or information.
-* **Submitted To** (`submitted_to`, text, required): Enter the team member or department to which the issue was submitted.
-* **Submitted From** (`submitted_from`, text, required): Enter your location or department.
-* **Notes** (`notes`, note, required): Enter any additional comments or notes.
+*   **Full Name**: Your name as shown on your employee record, used to verify who is making the request.
+*   **Email**: Your work email, where follow-up about the request will be sent.
+*   **Phone**: A phone number where security can reach you about this issue.
+*   **Organization ID**: Your employee or organization ID, used to confirm your identity.
+*   **Issue Type**: Whether the key was lost, stolen, or damaged. Theft is handled as a higher-priority security event.
+*   **Description**: What happened, including where and how the key was lost, stolen, or damaged.
+*   **Date Issue Occurred**: When the issue happened.
+*   **Time Issue Occurred**: The approximate time of the incident, if you know it.
+*   **Key or Access Point Affected**: Which key or access point is involved, such as the main entrance or a storage room.
+*   **Issue Priority**: How urgent the situation is, based on what the key can access.
+*   **Priority Reason**: Why you chose that priority, such as which areas the key opens.
+*   **Resolution Status**: Filled in by security staff as the request moves from pending to resolved to closed.
+*   **Assigned To**: Set by staff to show which team is handling the request.
+*   **Assigned Date**: Set by staff — the date the request was assigned.
+*   **Due Date**: Set by staff — the target date for issuing the replacement key.
+*   **Staff Notes**: Set by staff — notes about the replacement key and next steps.
+
+## Before Publishing
+
+*   Because access keys are security-sensitive, do not imply that submitting this form automatically deactivates the key. Tell staff to also notify security by phone for lost or stolen keys.
+*   Verify the reporter's identity before issuing a replacement, and store submissions so there is a record of who received a new key.
+*   Remind users not to include any other people's personal information or building security details in the description.
+*   Confirm who reviews new submissions and how urgent, high-priority requests are escalated, and route the form to that team before publishing.

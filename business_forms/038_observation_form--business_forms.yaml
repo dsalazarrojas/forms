@@ -1,72 +1,87 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: observation_form
+    title: Workplace Observation Form
     pages:
     - id: 1
-      name: employee_name
-      label: First Name
-      hint: null
+      name: observer_name
+      label: Observer Name
+      hint: Full name of the person conducting the observation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: employee_email
-      label: Employee Email
-      hint: null
+      name: observer_email
+      label: Observer Email
+      hint: Work email where follow-up questions can be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: manager_name
-      label: Manager Name
-      hint: null
+      name: observed_person
+      label: Person or Team Observed
+      hint: Name of the employee or team you observed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: observation_date
       label: Observation Date
-      hint: null
+      hint: Date the observation took place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: observation_time
       label: Observation Time
-      hint: null
+      hint: Approximate time the observation began.
       type: time
       options: []
       required: false
     - id: 6
-      name: feedback
-      label: Feedback
-      hint: null
+      name: observation_location
+      label: Location
+      hint: Where the observation took place, e.g., sales floor or meeting room.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: suggestions
-      label: Suggestions
-      hint: null
+      name: observation_type
+      label: Type of Observation
+      hint: Choose the category that best describes this observation.
+      type: select_one
+      options:
+      - Customer Service
+      - Safety and Compliance
+      - Training or Coaching
+      - Team Collaboration
+      - Other
+      required: true
+    - id: 8
+      name: observed_behaviors
+      label: Behaviors Observed
+      hint: Objectively describe what you saw and heard.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: strengths_noted
+      label: Strengths Noted
+      hint: Positive behaviors or practices worth reinforcing.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 10
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: Constructive observations about what could be improved.
+      type: text
+      options: []
+      required: false
+    - id: 11
       name: action_items
-      label: Action Items
-      hint: null
+      label: Action Items and Next Steps
+      hint: Specific follow-up actions, owners, and target dates.
       type: text
       options: []
       required: false

@@ -1,58 +1,75 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: email_drafting_guide_form
+    title: Email Drafting Guide Form
     pages:
     - id: 1
-      name: general_info
-      label: General Info
-      hint: null
+      name: sender_name
+      label: Your Name
+      hint: Enter your full name as it should appear in the email
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email_drafting_steps
-      label: Email Drafting Steps
-      hint: null
-      type: text
+      name: sender_email
+      label: Your Email Address
+      hint: Enter the email address you will send from
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email_content
-      label: Email Content
-      hint: null
+      name: recipient_name
+      label: Recipient Name
+      hint: Enter the name of the person you are writing to
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: send_email
-      label: Send Email
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: email_purpose
+      label: Email Purpose
+      hint: Select the main purpose of this email
+      type: select_one
+      options:
+      - Inquiry
+      - Follow-Up
+      - Thank You
+      - Request
+      - Announcement
+      - Other
+      required: true
     - id: 5
       name: email_subject
-      label: Email Subject
-      hint: null
+      label: Email Subject Line
+      hint: Enter a concise, specific subject line for the email
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: key_points
+      label: Key Points to Include
+      hint: List the main points or information the email should cover
       type: text
       options: []
       required: false
-    - id: 6
-      name: email_body
-      label: Email Body
-      hint: null
-      type: text
-      options: []
+    - id: 7
+      name: desired_tone
+      label: Desired Tone
+      hint: Select the tone you want the email to convey
+      type: select_one
+      options:
+      - Professional and Formal
+      - Friendly and Conversational
+      - Direct and Concise
+      - Warm and Appreciative
+      required: false
+    - id: 8
+      name: closing_preference
+      label: Preferred Closing
+      hint: Select how you would like to close the email
+      type: select_one
+      options:
+      - Best regards
+      - Thank you
+      - Sincerely
+      - Looking forward to hearing from you
       required: false

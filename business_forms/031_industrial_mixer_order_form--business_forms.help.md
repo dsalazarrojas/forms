@@ -1,27 +1,33 @@
-# industrial_mixer_order_form - Help Guide
+# Industrial Mixer Order Form
+
 ## Purpose
-This form is designed to help you place an order for industrial mixers from our company. Please fill out the form with your contact information, order details, and any special requirements you may have.
+
+This form lets buyers request a quote or place an order for industrial mixing equipment. It is used by purchasing managers, production leads, or business owners sourcing mixers for food, chemical, pharmaceutical, or construction applications. It captures who is ordering, which mixer type and capacity is needed, how many units are requested, and the shipping, delivery, and payment details required to prepare a proposal.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-1. Enter your contact information in the "Customer Details" field.
-2. Select the type of mixer you're interested in from the "Mixer Type" dropdown menu.
-3. Choose the size of the mixer you need from the list in the "Mixer Size" field.
-4. Enter the quantity of mixers you would like to order.
-5. Provide your shipping details in the "Shipping Details" field.
-6. If you have any special requirements or requests, type them in the "Customer Requirements" field.
-7. Select your preferred payment terms from the list in the "Payment Terms" field.
-8. Enter your billing details in the "Billing Details" field.
-9. Add any additional notes about your order in the "Notes" field.
+
+Enter your contact and company details so sales can confirm the order. Select the mixer type and capacity that matches your batch size and product, then enter the quantity. Choose your preferred delivery date and provide the full shipping address. Select requested payment terms and add any special build requirements before submitting.
 
 ## Field-by-Field Explanation
-* **Customer Details (Customer Details)**: Enter your name, email, and phone number so we can contact you to confirm your order.
-* **Mixer Type (Mixer Type)**: Select the type of mixer you're interested in ordering. This will help us ensure we have the right product for you.
-* **Mixer Size (Mixer Size)**: Choose the size of the mixer you need. Be sure to select the correct size to avoid any confusion.
-* **Order Quantity (Order Quantity)**: Enter the number of mixers you would like to order.
-* **Shipping Details (Shipping Details)**: Provide your shipping address and any specific delivery instructions.
-* **Customer Requirements (Customer Requirements)**: If you have any special requirements or requests, type them in this field. This is your chance to let us know about any specific needs or concerns you may have.
-* **Delivery Window (Delivery Window)**: Enter your desired delivery date or date range. This will help us ensure we can deliver your order on time.
-* **Payment Terms (Payment Terms)**: Select your preferred payment terms. Our standard payment terms are 30 days, but we also offer 60 days and net 30 options.
-* **Billing Details (Billing Details)**: Enter your billing information, including your company name and address.
-* **Notes (Notes)**: Add any additional notes or comments about your order. This is your chance to provide more information about your order or request special attention.
+
+* **Customer Name**: Person responsible for this order.
+* **Customer Email**: Where the confirmation and quote will be sent.
+* **Company Name**: Your organization, if applicable.
+* **Customer Phone**: For delivery scheduling or clarification about specifications.
+* **Mixer Type**: Ribbon, Paddle, Planetary, High Shear, or Conical Screw — pick the technology suited to your material.
+* **Mixer Capacity**: Working volume per batch. Choose Custom if you need a non-standard size and explain in the requirements field.
+* **Order Quantity**: Number of identical units in this order.
+* **Requested Delivery Date**: Preferred date. Actual lead time depends on configuration and will be confirmed after review.
+* **Shipping Address**: Complete delivery location with any site-access notes.
+* **Billing Address**: If different from shipping; otherwise leave blank.
+* **Payment Terms**: Requested schedule. Standard commercial review applies before approval.
+* **Special Requirements**: Voltage, stainless-steel grade, explosion-proofing, seals, controls, or certification needs.
+* **Additional Notes**: Anything else, like a site contact name or delivery-hour restrictions.
+
+## Before publishing
+
+Verify every mixer type and capacity option listed here exists in your catalog and price list — remove any Custom path if you do not offer bespoke builds. Delivery dates entered in this form are requests only; confirm lead times, freight, and installation requirements in your written quote. Do not collect full payment card or bank details in this form — handle payment through your invoicing or payment gateway. Confirm power, floor-loading, and safety compliance for the buyer's site before committing to a ship date, and make clear that specifications, warranties, and export controls are governed by your formal quotation and terms of sale.
+
+## Tips
+
+* If the buyer is unsure about type or capacity, ask for product viscosity, batch weight, and mixing time goals so engineering can recommend the right model.

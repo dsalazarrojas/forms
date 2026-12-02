@@ -1,31 +1,33 @@
-# wildlife_photographer_accommodation_form - Help Guide
+# Wildlife Photographer Accommodation Booking Form — Help Guide
+
 ## Purpose
-This form is for booking a photographer's accommodation for your specific photography-related needs. Please fill out this form carefully to ensure that your requirements are met.
+
+This form books lodging tailored for wildlife photographers working near a reserve, park, or field site. It is used by photographers who need accommodation close to shooting locations and by the hosting lodge or reserve team who needs dates, party size, lodging preference, and fieldwork needs to assign the right room and support.
 
 ## How To Complete This Form
-To fill out this form, please go through each page carefully and provide the required information.
+
+1. Enter your name, email, and phone for confirmation and arrival updates.
+2. Choose your arrival and departure dates and the number of guests.
+3. Select an accommodation type and tick any room and photography-specific needs, such as secure gear storage or early check-in for dawn shoots.
+4. Add dietary requirements and any special requests about your schedule, then submit.
 
 ## Field-by-Field Explanation
-* **Arrival Date** (`arrival_date`, date, required: false): Please select the date you plan to arrive at the accommodation.
-* **Arrival Time** (`arrival_time`, time, required: false): Select the time you plan to arrive at the accommodation.
-* **Accommodation Type** (`accommodation_type`, select_one, required: false): Choose whether you prefer a 'Yes' or 'No' accommodation type.
-* **Other Accommodation Type** (`accommodation_type_other`, text, required: false): If you have a specific accommodation type that is not listed, please enter it here.
-* **Accommodation Preferences** (`accommodation_preferences`, select_multiple, required: false): Please select your accommodation preferences. You can select multiple options.
-	+ **Private room** (`accommodation_preferences_1`, select_one, required: false): Select whether you prefer a private room.
-	+ **Shared room** (`accommodation_preferences_2`, select_one, required: false): Select whether you prefer a shared room.
-	+ **Accommodation Preferences 3** (`accommodation_preferences_3`, select_one, required: false): Select your preference for this option.
-	+ **Smoking allowed** (`accommodation_preferences_4`, select_one, required: false): Select whether smoking is allowed in the accommodation.
-	+ **Accommodation Preferences 5** (`accommodation_preferences_5`, select_one, required: false): Select your preference for this option.
-	+ **Pet allowed** (`accommodation_preferences_6`, select_one, required: false): Select whether pets are allowed in the accommodation.
-	+ **Accommodation Preferences 7** (`accommodation_preferences_7`, select_one, required: false): Select your preference for this option.
-	+ **Accommodation Preferences 8** (`accommodation_preferences_8`, select_one, required: false): Select your preference for this option.
-	+ **Accommodation Preferences 9** (`accommodation_preferences_9`, select_one, required: false): Select your preference for this option.
-	+ **Accommodation Preferences 10** (`accommodation_preferences_10`, select_one, required: false): Select your preference for this option.
-* **Special Requests** (`special_requests`, text, required: false): If you have any special requests, please enter them here.
-* **Special Requests Input** (`special_requests_input`, text, required: false): If you have any additional information about your special requests, please enter it here.
-* **Special Requests 1** (`special_requests_1`, select_one, required: false): Select whether this is a yes or no for this request.
-* **Special Requests 2** (`special_requests_2`, select_one, required: false): Select whether this is a yes or no for this request.
-* **Special Requests 3** (`special_requests_3`, select_one, required: false): Select whether this is a yes or no for this request.
-* **Special Requests 4** (`special_requests_4`, select_one, required: false): Select whether this is a yes or no for this request.
-* **Special Requests 5** (`special_requests_5`, select_one, required: false): Select whether this is a yes or no for this request.
-* **Special Requests 6** (`special_requests_6`, select_one, required: false): Select whether this is a yes or no for this request.
+
+* **Full Name** (`guest_name`, text, required): As on your ID for check-in.
+* **Email Address** (`email`, email, required): For confirmation and pre-arrival details.
+* **Phone Number** (`phone`, text, required): For urgent updates about your reservation.
+* **Arrival Date** (`arrival_date`, date, required): First night of your stay.
+* **Departure Date** (`departure_date`, date, required): Planned check-out day.
+* **Number of Guests** (`number_of_guests`, number, required): Total including yourself.
+* **Accommodation Type** (`accommodation_type`, select_one, required): Private lodge room, shared room, cabin, tented camp, or campsite.
+* **Room Preferences** (`room_preferences`, select_multiple, optional): Early check-in, late check-out, ground-floor gear access, quiet location, or editing workspace.
+* **Photography-Specific Needs** (`photography_needs`, select_multiple, optional): Gear storage, charging stations, vehicle or guide, hide access, or laundry.
+* **Dietary Requirements** (`dietary_requirements`, text, optional): Allergies or meal needs.
+* **Special Requests** (`special_requests`, text, optional): Schedule notes or anything else the host should know.
+
+## Before Publishing
+
+* **Confirm what is and is not included.** State clearly whether park or conservancy fees, guide and vehicle hire, hide access, and meals are included in the accommodation price or billed separately, so photographers can budget correctly.
+* **This is a request subject to availability.** Make clear that submission does not guarantee a room or a specific hide or vehicle slot — you will confirm by email. Include your cancellation, no-show, and refund window.
+* **Handle fieldwork expectations and safety rules.** Before going live, add or link your safety briefing, gear-storage policy, and quiet-hours or wildlife-distance rules. Do not present this lodging as a guarantee of sightings.
+* **Protect contact and dietary data.** Explain who sees guest data, how long you keep reservations, and that dietary or health notes will only be used for catering and room allocation.

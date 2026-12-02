@@ -1,116 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: equal-pay-calculator-for-collaborations
+    title: Equal Pay Calculator for Collaborations
     pages:
     - id: 1
       name: project_name
       label: Project Name
-      hint: null
+      hint: The client engagement or collaboration this fee split applies to.
       type: text
       options: []
       required: true
     - id: 2
       name: roles
-      label: Project Roles
-      hint: null
+      label: Roles Involved
+      hint: Tick every discipline contributing to this project.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Strategy or planning
+      - Design
+      - Development or production
+      - Writing or research
       required: true
     - id: 3
       name: roles_amounts
-      label: Roles Amounts
-      hint: null
+      label: Total Project Fee (USD)
+      hint: The entire amount the client is paying for this collaboration, before any split.
       type: number
       options: []
       required: true
     - id: 4
       name: total_amount
-      label: Total Amount
-      hint: null
+      label: Number of Collaborators
+      hint: How many people are sharing this fee.
       type: number
       options: []
       required: true
     - id: 5
       name: pay_method
-      label: Pay Method
-      hint: null
+      label: Split Method
+      hint: How the team agreed to divide the fee among collaborators.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Equal split for everyone
+      - Equal split after role-based adjustments
+      - Custom split documented in the notes field
       required: true
     - id: 6
       name: collaborators
-      label: Collaborators
-      hint: null
+      label: Collaborator Names and Contacts
+      hint: List each collaborator's name and email so everyone can confirm the split.
       type: text
       options: []
       required: true
     - id: 7
       name: notes
-      label: Notes
-      hint: null
+      label: Split Rationale Notes
+      hint: Explain any adjustments, such as extra hours, seniority, or expenses one person covered.
       type: note
       options: []
       required: false
     - id: 8
       name: preferred_email
-      label: Preferred Contact Email
-      hint: null
+      label: Team Lead Email
+      hint: The collaborator coordinating the split and answering questions about it.
       type: email
       options: []
       required: true
     - id: 9
       name: preferred_phone
-      label: Preferred Contact Phone
-      hint: null
+      label: Team Lead Phone
+      hint: Optional faster channel for the team lead.
       type: text
       options: []
       required: false
     - id: 10
       name: submission_email
-      label: Submission Email
-      hint: null
+      label: Client or Payer Email
+      hint: Whoever sends the payment, if different from the team lead.
       type: email
       options: []
       required: false
     - id: 11
       name: submission_phone
-      label: Submission Phone
-      hint: null
+      label: Client or Payer Phone
+      hint: Optional phone for the paying party.
       type: text
       options: []
       required: false
     - id: 12
       name: submission_date
-      label: Submission Date
-      hint: null
+      label: Agreement Date
+      hint: The date all collaborators accepted this split.
       type: date
       options: []
       required: true
     - id: 13
       name: submission_time
-      label: Submission Time
-      hint: null
+      label: Split Review Call Time
+      hint: If the team wants to walk through the numbers live, when that call happens.
       type: time
       options: []
-      required: true
+      required: false
     - id: 14
       name: submission_method
-      label: Submission Method
-      hint: null
+      label: Payment Routing
+      hint: How money moves once the client pays.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - One payment to the team lead, who redistributes
+      - Client pays each collaborator individually
+      - Through an agency or platform account
       required: true
     - id: 15
       name: submission_note
-      label: Submission Notes
-      hint: null
+      label: Payment Logistics Notes
+      hint: Invoice details, platform fees, or tax information the group should know about.
       type: note
       options: []
       required: false

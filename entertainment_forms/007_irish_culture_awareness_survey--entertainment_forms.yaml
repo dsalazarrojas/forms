@@ -1,85 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: irish_culture_awareness_survey
+    title: Irish Culture Awareness Survey
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
-      type: text
+      label: About This Survey
+      hint: 'Welcome! This short survey takes about 5 minutes. Your answers are anonymous unless you choose to leave an email at the end.'
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
       name: irish_culture_awareness_questions
-      label: irish culture awareness questions
-      hint: null
+      label: Which Areas of Irish Culture Interest You Most?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - History and archaeology
+      - Music and dance
+      - Food and drink
+      - Sport (GAA)
+      - Language
+      - Literature and folklore
+      - Travel
       required: true
     - id: 3
       name: irish_traditions
-      label: irish traditions
-      hint: null
+      label: How Familiar Are You With Irish Traditions?
+      hint: An honest answer helps us pitch future events at the right level.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Not at all
+      - A little - I know a few customs
+      - Somewhat familiar
+      - Very familiar
       required: true
     - id: 4
       name: cultural_events
-      label: cultural events
-      hint: null
+      label: Which Irish Cultural Events Have You Attended?
+      hint: Select everything you have personally been to. Leave empty if none apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - St. Patrick's Day parade
+      - Céilí or folk dance
+      - Traditional music session
+      - Film or literary festival
+      - Irish history lecture or exhibit
       required: false
     - id: 5
       name: irish_language
-      label: irish language
-      hint: null
+      label: Your Experience With the Irish Language
+      hint: Anything from recognizing words in songs to being a fluent speaker - a sentence is plenty.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
       name: cultural_leadership
-      label: cultural leadership
-      hint: null
+      label: Have You Ever Organized a Cultural Event or Activity?
+      hint: In any culture - we'd love to know who in our audience has event experience.
       type: select_one
       options:
-      - 'Yes'
+      - Yes, more than once
+      - Yes, once
+      - No, but I'm interested
       - 'No'
       required: true
     - id: 7
       name: irish_culture_awareness_goals
-      label: irish culture awareness goals
-      hint: null
+      label: What Would You Like to Learn or Try Next?
+      hint: Optional - topics, skills, or events you'd want us to offer.
       type: text
       options: []
-      required: true
+      required: false
     - id: 8
       name: irish_culture_awareness_impact
-      label: irish culture awareness impact
-      hint: null
+      label: How Could Local Events Better Celebrate Irish Culture?
+      hint: Optional - ideas for formats, venues, or partnerships.
       type: text
       options: []
-      required: true
+      required: false
     - id: 9
       name: irish_culture_awareness_barriers
-      label: irish culture awareness barriers
-      hint: null
+      label: What Keeps You From Taking Part?
+      hint: Optional - cost, timing, location, awareness, anything honest.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
       name: irish_culture_awareness_recommendations
-      label: irish culture awareness recommendations
-      hint: null
+      label: Would You Attend Future Irish Cultural Programming?
+      hint: Your overall appetite for more events like these.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Definitely
+      - Probably
+      - Unsure
+      - Probably not
       required: true
+    - id: 11
+      name: contact_email
+      label: Email for Event Announcements
+      hint: Only fill this in if you'd like to hear about upcoming events - leave blank to stay fully anonymous.
+      type: email
+      options: []
+      required: false

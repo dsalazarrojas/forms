@@ -6,107 +6,86 @@ inputSchema:
     - id: 1
       name: legal_client_first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name.
       type: text
       options: []
       required: true
     - id: 2
       name: legal_client_last_name
       label: Last Name
-      hint: null
+      hint: Enter your legal last name.
       type: text
       options: []
       required: true
     - id: 3
       name: legal_client_email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will use this address for all correspondence about your inquiry.
       type: email
       options: []
       required: true
     - id: 4
       name: legal_client_phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where the firm can reach you.
       type: text
       options: []
       required: true
     - id: 5
-      name: legal_client_agreed
-      label: Agreed
-      hint: Please select one of the options below.
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
+      name: legal_client_date_of_birth
+      label: Date of Birth
+      hint: Optional. Provide this only if it is relevant to the firm's conflict check.
+      type: date
+      options: []
+      required: false
     - id: 6
-      name: legal_client_agreed_other
-      label: Agreed Other
-      hint: null
+      name: legal_client_address
+      label: Street Address
+      hint: Optional. Enter your home or business street address.
       type: text
       options: []
       required: false
     - id: 7
-      name: legal_client_date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: legal_client_state
+      label: State
+      hint: Optional. Enter the state where you are located.
+      type: text
       options: []
       required: false
     - id: 8
-      name: legal_client_time_of_birth
-      label: Time of Birth
-      hint: null
-      type: time
+      name: legal_client_country
+      label: Country
+      hint: Optional. Enter the country where you are located.
+      type: text
       options: []
       required: false
     - id: 9
-      name: legal_client_address
-      label: Address
-      hint: null
+      name: legal_client_zip
+      label: ZIP Code
+      hint: Optional. Enter your ZIP or postal code.
       type: text
       options: []
       required: false
     - id: 10
-      name: legal_client_address
-      label: Address
-      hint: null
-      type: text
+      name: case_description
+      label: Describe Your Legal Matter
+      hint: Briefly describe the legal matter so the firm can determine whether it can help. Do not include information you consider confidential.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 11
-      name: legal_client_state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: agreed
+      label: Consent to Share Information
+      hint: Confirm that you consent to the firm contacting you about your inquiry and storing this information to evaluate the matter.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 12
-      name: legal_client_country
-      label: Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: legal_client_zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: legal_client_signature
-      label: Signature
-      hint: null
+      name: signature
+      label: Electronic Signature
+      hint: Type your full legal name to confirm the information above is accurate and truthful.
       type: note
       options: []
-      required: false
-    - id: 15
-      name: legal_client_signature
-      label: Signature
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true

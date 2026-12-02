@@ -1,94 +1,109 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: template_of_realtormlo_onboarding
+    title: Realtor MLO Onboarding Form
     pages:
     - id: 1
-      name: onboarding_form_page
-      label: Onboarding Form Page
-      hint: null
-      type: note
+      name: realtor_name
+      label: Realtor Name
+      hint: Enter the full name of the realtor being onboarded.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: realtor_mlo_onboarding
-      label: Realtor MLO Onboarding
-      hint: null
+      name: mlo_license_number
+      label: MLO License Number
+      hint: Enter the mortgage loan originator license number, if applicable.
       type: text
       options: []
       required: false
     - id: 3
-      name: realtor_mlo_onboarding_agreement
-      label: Realtor MLO Onboarding Agreement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: licensing_state
+      label: Licensing State
+      hint: Enter the state where the MLO license is held, if applicable.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: date_onboarded
-      label: Date Onboarded
-      hint: null
-      type: date
+      name: broker_or_agency
+      label: Broker or Agency
+      hint: Enter the brokerage or agency the realtor is being onboarded with.
+      type: text
       options: []
       required: false
     - id: 5
-      name: time_onboarded
-      label: Time Onboarded
-      hint: null
-      type: time
+      name: onboarding_date
+      label: Onboarding Date
+      hint: Select the date the realtor begins onboarding.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: training_completed
       label: Training Completed
-      hint: null
+      hint: Select Yes only if the required onboarding and compliance training has actually been completed.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 7
-      name: relocator_mlo_agreement
-      label: Realtor MLO Agreement
-      hint: null
+      name: mlo_agreement_signed
+      label: MLO Agreement Signed
+      hint: Select Yes if the realtor has signed the mortgage loan originator agreement.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 8
-      name: onboarding_status
-      label: Onboarding Status
-      hint: null
+      name: background_check_status
+      label: Background Check Status
+      hint: Select the status of the required background check, if one applies.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Pending
+      - Cleared
+      - Not Required
       required: false
     - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: assigned_tools
+      label: Assigned Tools
+      hint: Select the systems and tools the realtor has been given access to.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - MLS Access
+      - Transaction Management Platform
+      - CRM System
+      - Loan Origination System
+      - Marketing Platform
+      - None
       required: false
+    - id: 10
+      name: onboarding_status
+      label: Onboarding Status
+      hint: Select the current state of the onboarding process.
+      type: select_one
+      options:
+      - In Progress
+      - Completed
+      - On Hold
+      required: true
     - id: 11
-      name: onboarding_form_submitted
-      label: Onboarding Form Submitted
-      hint: null
+      name: notes
+      label: Onboarding Notes
+      hint: Record any follow-ups, issues, or next steps related to this onboarding.
       type: text
       options: []
       required: false

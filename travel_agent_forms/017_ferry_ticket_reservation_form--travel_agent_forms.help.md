@@ -1,54 +1,89 @@
-# ferry_ticket_reservation_form - Help Guide
+# Ferry Ticket Reservation Form - Help Guide
+
 ## Purpose
-The ferry ticket reservation form is designed for travel agents to collect essential information from passengers to facilitate the reservation process. This form helps gather details about the passenger and travel agent, ensuring accurate and efficient ferry ticket reservations.
+
+This form lets a travel agent reserve ferry tickets for a passenger and record everything the operator needs to issue the booking. Agents use it to capture the route, departure and arrival times, ferry type, number and categories of passengers, and the passenger's contact details. It also records the agent's and, when applicable, the customer's details so the reservation can be confirmed and tracked.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. **Form ID**: Enter the unique form ID to identify the reservation.
-2. **Departure City**: Enter the city of departure for the ferry.
-3. **Departure Time**: Select the time of departure for the ferry.
-4. **Destination City**: Enter the city of destination for the ferry.
-5. **Passenger Name**: Enter the name of the passenger(s) for whom the ticket is being reserved.
-6. **Passenger Phone**: Enter the phone number of the passenger(s).
-7. **Passenger Email**: Enter the email address of the passenger(s).
-8. **Ferry Type**: Select the type of ferry (Ferry, Bus, or Train) for the reservation.
-9. **Passenger Count**: Enter the number of passengers for the reservation.
-10. **Departure Date**: Enter the date of departure for the ferry.
-11. **Arrival Time**: Select the arrival time for the ferry.
-12. **Ferry Schedule**: Enter any additional notes or instructions about the ferry schedule.
-13. **Passenger Type**: Select the type(s) of passenger (Adult, Child, Senior).
-14. **Travel Agent Name**: Enter your name as the travel agent.
-15. **Travel Agent Email**: Enter your email address as the travel agent.
-16. **Travel Agent Phone**: Enter your phone number as the travel agent.
-17. **Travel Agent ID**: Enter your travel agent ID (optional).
-18. **Customer Name**: Enter the name of the customer (if different from the travel agent).
-19. **Customer Phone**: Enter the phone number of the customer (if different from the travel agent).
-20. **Customer Email**: Enter the email address of the customer (if different from the travel agent).
-21. **Customer ID**: Enter the customer ID (if different from the travel agent).
+1. Enter the trip details: departure and destination city, dates, and times.
+2. Select the ferry type, enter the number of passengers, and mark which passenger categories apply.
+3. Add the primary passenger's name and contact details, then your own details as the booking agent.
+4. Optionally add customer details and notes, then submit.
 
 ## Field-by-Field Explanation
 
-* **Form ID**: A unique identifier for this reservation form. (Required)
-* **Departure City**: The city where the passenger will depart from the ferry. (Required)
-* **Departure Time**: The time of departure for the ferry. (Required)
-* **Destination City**: The city where the passenger will arrive at the ferry. (Required)
-* **Passenger Name**: The name(s) of the passenger(s) for whom the ticket is being reserved. (Required)
-* **Passenger Phone**: The phone number of the passenger(s) for whom the ticket is being reserved. (Required)
-* **Passenger Email**: The email address of the passenger(s) for whom the ticket is being reserved. (Required)
-* **Ferry Type**: The type of ferry (Ferry, Bus, or Train) for the reservation. (Required)
-* **Passenger Count**: The number of passengers for the reservation. (Required)
-* **Departure Date**: The date of departure for the ferry. (Required)
-* **Arrival Time**: The time of arrival for the ferry. (Required)
-* **Ferry Schedule**: Any additional notes or instructions about the ferry schedule. (Required)
-* **Passenger Type**: The type(s) of passenger (Adult, Child, Senior) for the reservation. (Required)
-* **Travel Agent Name**: Your name as the travel agent. (Required)
-* **Travel Agent Email**: Your email address as the travel agent. (Required)
-* **Travel Agent Phone**: Your phone number as the travel agent. (Required)
-* **Travel Agent ID**: Your travel agent ID (optional).
-* **Customer Name**: The name of the customer (if different from the travel agent). (Optional)
-* **Customer Phone**: The phone number of the customer (if different from the travel agent). (Optional)
-* **Customer Email**: The email address of the customer (if different from the travel agent). (Optional)
-* **Customer ID**: The customer ID (if different from the travel agent). (Optional)
+### 1. departure_city (Text, Required)
+* **Departure City**: Enter the city where the ferry departs.
 
-Note: Fields marked as "Required" must be filled out for the form to be complete and valid.
+### 2. destination_city (Text, Required)
+* **Destination City**: Enter the city the ferry sails to.
+
+### 3. departure_date (Date, Required)
+* **Departure Date**: Enter the date of the ferry departure.
+
+### 4. departure_time (Time, Required)
+* **Departure Time**: Select the scheduled departure time.
+
+### 5. arrival_time (Time, Required)
+* **Arrival Time**: Select the scheduled arrival time.
+
+### 6. ferry_type (Select One, Required)
+* **Ferry Type**: Select the type of ferry service for this reservation.
+* Options: "Standard Ferry", "Fast Ferry", "Vehicle Ferry"
+
+### 7. passenger_count (Number, Required)
+* **Number of Passengers**: Enter how many passengers this reservation covers.
+
+### 8. passenger_type (Select Multiple, Required)
+* **Passenger Type(s)**: Select the passenger categories included in this booking, for example adult and child.
+* Options: "Adult", "Child", "Senior"
+
+### 9. passenger_name (Text, Required)
+* **Passenger Name**: Enter the full name of the primary passenger, or the names of all passengers.
+
+### 10. passenger_phone (Text, Required)
+* **Passenger Phone**: Enter a contact phone number for the passenger.
+
+### 11. passenger_email (Email, Required)
+* **Passenger Email**: Enter the passenger's email so the booking confirmation can be sent.
+
+### 12. travel_agent_name (Text, Required)
+* **Travel Agent Name**: Enter your name as the booking agent.
+
+### 13. travel_agent_email (Email, Required)
+* **Travel Agent Email**: Enter the email used for agent correspondence about this booking.
+
+### 14. travel_agent_phone (Text, Required)
+* **Travel Agent Phone**: Enter the phone number where the agent can be reached.
+
+### 15. travel_agent_id (Text, Optional)
+* **Travel Agent ID**: Optional. Enter your agency or agent identification number.
+
+### 16. customer_name (Text, Optional)
+* **Customer Name**: Optional. If the booking is made for a customer, enter their name.
+
+### 17. customer_phone (Text, Optional)
+* **Customer Phone**: Optional. Enter the customer's phone number.
+
+### 18. customer_email (Email, Optional)
+* **Customer Email**: Optional. Enter the customer's email if it differs from the passenger's.
+
+### 19. customer_id (Text, Optional)
+* **Customer ID**: Optional. Enter the customer's account or loyalty number.
+
+### 20. notes (Text, Optional)
+* **Notes**: Optional. Add any special requests or booking notes.
+
+## Before publishing
+
+* Confirm with the ferry operator that this form feeds their booking system and that the times and routes listed match their actual schedule before you share it.
+* This form does not take payment. Route any payment through the operator's secure payment system and keep this form for reservation details only.
+* The form collects passenger personal data, so tell passengers how their contact details will be used and follow the privacy rules that apply to your business.
+* Submitting this form does not guarantee a ticket; tickets are confirmed only when the operator acknowledges the reservation.
+
+## Tips
+
+* Double-check the departure and arrival times against the operator's schedule before submitting.
+* Use the passenger's email rather than your own so confirmation reaches the traveler.
+* Add any accessibility or special-request notes so the operator can prepare.

@@ -1,142 +1,147 @@
 inputSchema:
   type: object
   properties:
-    title: production_equipment_check_out_form
+    title: Production Equipment Check-Out Form
     pages:
     - id: 1
       name: rental_date
       label: Rental Date
-      hint: null
+      hint: Date the equipment is being checked out.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: equipment_type
       label: Equipment Type
-      hint: null
+      hint: Select the category of production equipment being checked out.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Camera and Lenses
+      - Lighting and Grip
+      - Audio and Sound
+      - Staging and Rigging
+      - Vehicles and Generators
+      - Other
+      required: true
     - id: 3
       name: equipment_name
       label: Equipment Name
-      hint: null
+      hint: Enter the specific item name or model (e.g., ARRI Alexa Mini LF).
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: equipment_serial_number
       label: Equipment Serial Number
-      hint: null
+      hint: Enter the serial or asset tag as printed on the equipment.
       type: text
       options: []
       required: false
     - id: 5
       name: rental_duration
-      label: Rental Duration
-      hint: null
+      label: Rental Duration (Days)
+      hint: Number of calendar days the equipment will be out.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: equipment_status
-      label: Equipment Status
-      hint: null
+      name: equipment_condition_out
+      label: Condition at Check-Out
+      hint: Select the equipment condition as inspected at hand-off.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - Excellent — No Issues
+      - Good — Minor Wear
+      - Needs Attention — Document Below
+      required: true
     - id: 7
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Condition Notes
+      hint: Describe any existing damage, missing accessories, or special handling instructions.
+      type: text
       options: []
       required: false
     - id: 8
       name: client_name
       label: Client Name
-      hint: null
+      hint: Full name of the person or production taking responsibility.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: client_contact
-      label: Client Contact
-      hint: null
+      label: Client Contact Method
+      hint: Preferred contact method for this rental (phone or email).
       type: text
       options: []
       required: false
     - id: 10
       name: client_email
-      label: Client E-Mail
-      hint: null
+      label: Client Email
+      hint: Email where check-out confirmation and return reminders will be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 11
       name: client_phone
       label: Client Phone
-      hint: null
+      hint: Mobile number with area code for day-of contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: client_address
       label: Client Address
-      hint: null
+      hint: Billing or production office address on file.
       type: text
       options: []
       required: false
     - id: 13
       name: client_company
-      label: Client Company
-      hint: null
+      label: Client Company or Production
+      hint: Company or production name, if applicable.
       type: text
       options: []
       required: false
     - id: 14
       name: rental_fee
       label: Rental Fee
-      hint: null
+      hint: Total fee agreed for this check-out period.
       type: number
       options: []
       required: false
     - id: 15
       name: client_note
-      label: Client Note
-      hint: null
-      type: note
+      label: Return Instructions
+      hint: Any return date, drop-off location, or after-hours instructions for the client.
+      type: text
       options: []
       required: false
     - id: 16
       name: staff_name
       label: Staff Name
-      hint: null
+      hint: Name of the staff member handling the check-out.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
       name: staff_contact
-      label: Staff Contact
-      hint: null
+      label: Staff Contact Method
+      hint: How the client should reach staff during the rental (desk phone or radio channel).
       type: text
       options: []
       required: false
     - id: 18
       name: staff_email
-      label: Staff E-Mail
-      hint: null
+      label: Staff Email
+      hint: Staff email for follow-up and damage reports.
       type: email
       options: []
       required: false
     - id: 19
       name: staff_phone
       label: Staff Phone
-      hint: null
+      hint: Direct staff phone for urgent equipment issues.
       type: text
       options: []
       required: false

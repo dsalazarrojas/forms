@@ -1,75 +1,57 @@
 inputSchema:
   type: object
   properties:
-    title: first_aid_kit_inspection_form
+    title: First Aid Kit Inspection Form
     pages:
     - id: 1
       name: location
-      label: location
-      hint: null
+      label: Inspection Location
+      hint: Enter where the first aid kit is located (for example, North Wing Kitchen or Warehouse 3).
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: first_aid_kit_location
-      label: first aid kit location
-      hint: null
+      label: Kit Location Details
+      hint: Describe where the kit is mounted or stored, such as on a wall in a cabinet or in a break room.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: kit_contents
-      label: kit contents
-      hint: null
+      label: Items Present in the Kit
+      hint: Select every item you found present and in good condition during the inspection.
       type: select_multiple
       options:
-      - Kit A
-      - Kit B
-      - Kit C
-      required: false
-    - id: 4
-      name: kit_contents_checklist
-      label: first aid kit contents
-      hint: null
-      type: select_one
-      options:
       - Bandages
+      - Adhesive tape
       - Antiseptic wipes
-      - Antihistamine
       - Antiseptic ointment
+      - Antihistamine
       - Cold packs
       - Eye wash
       - Thermometer
-      required: false
-    - id: 5
-      name: kit_contents_checklist
-      label: first aid kit contents
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: first_aid_kit_contents
-      label: first aid kit contents
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: date_checked
-      label: date-checked
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: checked_by
-      label: checked_by
-      hint: null
+      - Disposable gloves
+      - Scissors
+      required: true
+    - id: 4
+      name: missing_or_expired_items
+      label: Missing or Expired Items
+      hint: List any required items that are missing, expired, or damaged so they can be replaced.
       type: text
       options: []
       required: false
+    - id: 5
+      name: date_checked
+      label: Inspection Date
+      hint: Enter the date the inspection was performed.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: checked_by
+      label: Inspected By
+      hint: Enter the full name of the person who performed the inspection.
+      type: text
+      options: []
+      required: true

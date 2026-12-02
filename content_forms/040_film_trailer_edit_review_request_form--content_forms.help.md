@@ -1,44 +1,55 @@
-# film_trailer_edit_review_request_form - Help Guide
+# Film Trailer Edit Review Request - Help Guide
+
 ## Purpose
-This form is designed to collect and track feedback, review status updates, and associated files for editing film trailers.
+
+Post-production editors, assistant editors, and coordinators use this form to request a review of a specific film trailer cut. It records which project and cut version is being reviewed, where the current export can be watched, when feedback is due, and what kind of notes the editor needs. Reviewers then use the same record to log their feedback and decision, so every trailer version has one traceable review trail.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1.  Fill out the "Edit Notes" field with any general notes or comments about the film trailer.
-2.  Select the "Deadline Date" and "Deadline Time" fields to schedule the review deadline.
-3.  Provide any associated "Links" to relevant files or resources.
-4.  Attach "Reference Files" for further reference.
-5.  Select the "Review Request Status" to track the status of the review request.
-6.  Add "Review Request Notes" for any additional details about the review request.
-7.  Enter "Edit Requester" name for the person requesting the edit.
-8.  Enter "Reviewer Notes" for comments from the reviewer.
+1. Enter the **Trailer Or Project Title** so reviewers know exactly which film the request belongs to.
+2. Add the **Cut Version** label if your team tracks multiple versions.
+3. Fill in **Requested By** with your name and role.
+4. Describe in **Edit Notes** the feedback you need most, such as pacing or music choices.
+5. Set the **Deadline Date** (and time, if turnaround is tight) for the review.
+6. Paste the screening URL into **Links To Current Cut**.
+7. List any separately shared **Reference Files** by name.
+8. The reviewer sets **Review Status** and completes **Reviewer Notes** after watching; use **Review Request Notes** for anything reviewers should know up front.
 
 ## Field-by-Field Explanation
 
+### Trailer Or Project Title
+*   Text. Identifies the film or campaign whose trailer is under review. Required.
+
+### Cut Version
+*   Text. The version label of this edit, such as v3 or Director Cut B, so feedback stays attached to the right export.
+
+### Requested By
+*   Text. Name and role of the person requesting the review. Required.
+
 ### Edit Notes
-*   Edit Notes (text): A field for any general notes or comments about the film trailer.
+*   Text. The specific feedback areas you want covered, such as pacing, sound, or story clarity.
 
 ### Deadline Date
-*   Deadline Date (date): Select the date when the deadline for the review should be met.
+*   Date. When the review must be finished to keep the release schedule on track. Required.
 
 ### Deadline Time
-*   Deadline Time (time): Select the time when the deadline for the review should be met.
+*   Time. Exact due time, including time zone, if the deadline is same-day.
 
-### Links
-*   Links (text): For any associated links to relevant files or resources.
+### Links To Current Cut
+*   Text. URL of the screening link or review-platform page for this version. Required.
 
 ### Reference Files
-*   Reference Files (text): Attach any additional reference files.
+*   Text. Names of files shared outside the form, such as prior cuts or style guides.
 
-### Review Request Status
-*   Review Request Status (select one): Select the status of the review request, such as awaiting approval or feedback.
+### Review Status
+*   Select one. Pipeline stage of the request: New, In Review, Changes Requested, Approved, Rejected, or Completed.
 
 ### Review Request Notes
-*   Review Request Notes (text): For any additional comments or details about the review request.
-
-### Edit Requester
-*   Edit Requester (text): Enter the name of the person requesting the edit.
+*   Text. Context for reviewers, such as sections that are locked or known issues in this cut.
 
 ### Reviewer Notes
-*   Reviewer Notes (text): Enter comments from the reviewer.
+*   Text. Feedback and the reviewer's decision recorded after viewing the cut.
+
+## Before Publishing
+
+Align the **Review Status** options with the actual stages your post-production pipeline uses before going live, since teams differ on whether "Rejected" and "Changes Requested" are separate states. This form stores links, not video files, so decide where exports are hosted and confirm reviewers have access permissions to those links. Set an internal expectation for how quickly reviews are returned after the deadline passes, and decide who updates the status field once feedback lands. Never ask reviewers or editors to paste account credentials or unreleased asset downloads into this form; keep media delivery inside your approved distribution tool.

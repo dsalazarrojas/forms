@@ -1,28 +1,30 @@
-The purpose of this form is to collect information from individuals who are experiencing symptoms or have been exposed to COVID-19. This form is designed to gather relevant details from users in a structured and organized manner, ensuring that all necessary information is captured accurately. Please note that this form is not intended for medical diagnosis or treatment; if you have any concerns about your health, please consult a medical professional.
+# Coronavirus Self-Assessment Form for Heath Ryan Coaching Orange - Help Guide
 
-To ensure that the form is completed accurately and efficiently, please follow the instructions below.
+## Purpose
 
-## coronavirus-self-assessment-form-heath-ryan-coaching-orange - Help Guide
+This form is a daily COVID-19 self-screening for staff, members, and visitors before they enter Heath Ryan Coaching Orange. It collects the person's name and contact details, the screening date, and their answers about symptoms, exposure, recent positive tests, and international travel. The studio uses the results to decide who can enter and to support follow-up if a case is later reported.
 
-## How To Complete This Form
+## Before publishing
 
-1.  Read through each page carefully and fill out the form in its entirety.
-2.  Answer each question to the best of your ability.
-3.  If you need to provide additional information, you can do so in the "Note" field provided at the end of the form.
-4.  Review your answers before submitting to ensure accuracy.
+- This form is a self-reported screening record, not a medical diagnosis or a guarantee that a person is free of infection. State clearly that anyone with symptoms or a known exposure should follow current public health guidance and stay home.
+- Health information collected here must be kept confidential and stored with restricted access. Review your jurisdiction's requirements for handling personal health information before collecting it.
+- Do not use this form to make employment or access decisions beyond entry screening, and do not use it in place of workplace health and safety processes.
+- Re-check the symptom and exposure questions against current official public health guidance, since screening questions change as guidance changes.
 
-## Field-by-Field Explanation
+## How to complete this form
 
-*   **Form 1 (Text)** (`coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_1`, text, required: false): This field is a general text input for any additional comments or details you'd like to provide.
-*   **Form 2 (Number)** (`coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_2`, number, required: false): This field is for entering a numerical value, if applicable.
-*   **Form 3 (Select One)** (`coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_3`, select_one, required: false): Select one of the options provided to answer this question.
-*   **Form 4 (Select Multiple)** (`coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_4`, select_multiple, required: false): Select all applicable options to answer this question.
-*   **Form 5 (Date)** (`coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_5`, date, required: false): Enter the date relevant to your situation.
-*   **Form 6 (Time)** (`coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_6`, time, required: false): Enter the time relevant to your situation.
-*   **Form 7 (Note)** (`coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_7`, note, required: false): This field is for any additional comments or details you'd like to provide.
-*   **Form 8 (Email)** (`coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_8`, email, required: false): Enter your email address for contact purposes.
-*   **Form 9 (Text)** (`coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_9`, text, required: false): This field is another general text input for any additional comments or details.
-*   **Form 10 (Number)** (`coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_10`, number, required: false): This field is for entering a numerical value, if applicable.
-*   **Form 11 (Text)** (`coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_11`, text, required: false): This field is for any additional comments or details you'd like to provide.
+1. Enter your name, email, and phone number so the studio can contact you about the screening.
+2. Select the date you are completing the screening.
+3. Answer honestly about today's symptoms, close contact with a diagnosed person, and any positive test in the last 14 days.
+4. Note any international travel in the last 14 days if relevant, then submit.
 
-Please note that each field is optional, but it is recommended to complete the form as thoroughly as possible to ensure accurate information is captured.
+## Field guide
+
+- **Your full name / Email address**: Used to identify you and reach you about the screening result. Required.
+- **Phone number**: Optional quick contact detail.
+- **Assessment date**: The date of the screening. Required.
+- **Which symptoms do you have today?**: Select all that apply, or "None of these". Required.
+- **Close contact in the last 14 days**: Yes, No, or Not sure. Required.
+- **Positive test in the last 14 days**: Yes or No. Required.
+- **International travel in the last 14 days**: Optional.
+- **Additional notes**: Optional details about your health status today.

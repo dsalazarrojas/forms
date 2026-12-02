@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: daycare_child_arrival_check_in
+    title: Daycare Child Arrival Check-In
     pages:
     - id: 1
       name: arrival_details
-      label: Arrival Details
-      hint: null
-      type: text
+      label: Welcome — Arrival Check-In
+      hint: Complete one form per child at drop-off. Staff will verify the time.
+      type: note
       options: []
       required: false
     - id: 2
       name: child
-      label: Childประก
-      hint: null
+      label: Has the Child Taken Any Medication This Morning?
+      hint: Select Yes if medication was given today and add details in notes below.
       type: select_one
       options:
       - 'Yes'
@@ -21,59 +21,61 @@ inputSchema:
       required: false
     - id: 3
       name: drop_off_time
-      label: Drop off Time
-      hint: null
+      label: Drop-Off Time
+      hint: Enter the time you are handing the child to staff (e.g., 08:15 AM).
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
       name: caregiver_name
-      label: Caregiver Name
-      hint: null
+      label: Name of Person Dropping Off
+      hint: Enter the full name of the adult present at check-in.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone_number
-      label: Phone Number
-      hint: null
+      label: Best Contact Phone for Today
+      hint: Mobile number where you can be reached until pickup.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: arrival_time
-      label: Arrival Time
-      hint: null
+      label: Arrival Time Verified by Staff
+      hint: Staff confirms the clock-in time. Leave blank if staff will complete it.
       type: time
       options: []
       required: false
     - id: 7
       name: caregiver_relationship
-      label: Relationship
-      hint: null
+      label: Relationship to Child
+      hint: Choose the option that best describes the person dropping off.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Parent
+      - Legal Guardian
+      - Grandparent
+      - Other Authorized Adult
+      required: true
     - id: 8
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Health, Mood, or Special Instructions for Today
+      hint: Include allergies, naps, meals, mood, or anything staff should know. Leave blank if none.
+      type: text
       options: []
       required: false
     - id: 9
       name: pickup_time
-      label: Pickup Time
-      hint: null
+      label: Expected Pickup Time
+      hint: Estimated time the child will be collected today.
       type: time
       options: []
       required: false
     - id: 10
       name: child_name
-      label: Child Name
-      hint: null
+      label: Child's Full Name
+      hint: Enter the child's first and last name as registered with the daycare.
       type: text
       options: []
-      required: false
+      required: true

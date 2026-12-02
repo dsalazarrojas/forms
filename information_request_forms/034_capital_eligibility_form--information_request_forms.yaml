@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -5,79 +16,78 @@ inputSchema:
     pages:
     - id: 1
       name: intro_header
-      label: -- Capital Eligibility Check --
-      hint: null
+      label: Capital Eligibility Check
+      hint: "A short assessment of whether your business may qualify for capital funding."
       type: note
       options: []
       required: false
     - id: 2
       name: intro_text
-      label: Check your eligibility for capital funding. Provide your information
-        to determine if you qualify for financing.
-      hint: null
+      label: Check your eligibility for capital funding. Provide your information to determine if you qualify for financing.
+      hint: "Complete every section with accurate information so your eligibility can be reviewed."
       type: note
       options: []
       required: false
     - id: 3
       name: personal_info_header
-      label: -- Personal Information --
-      hint: null
+      label: Personal Information
+      hint: "About the owner or applicant."
       type: note
       options: []
       required: false
     - id: 4
       name: first_name
       label: First Name
-      hint: Your first name
+      hint: "Enter your first name as it appears on your government ID."
       type: text
       options: []
       required: true
     - id: 5
       name: last_name
       label: Last Name
-      hint: Your last name
+      hint: "Enter your last name as it appears on your government ID."
       type: text
       options: []
       required: true
     - id: 6
       name: date_of_birth
       label: Date of Birth
-      hint: Your birthday
+      hint: "Enter your date of birth."
       type: date
       options: []
       required: true
     - id: 7
       name: email_address
       label: Email Address
-      hint: Your email
+      hint: "Enter the email address where you want to be contacted about eligibility."
       type: email
       options: []
       required: true
     - id: 8
       name: phone_number
       label: Phone Number
-      hint: Contact number
+      hint: "Enter a phone number where you can be reached."
       type: text
       options: []
       required: true
     - id: 9
       name: company_info_header
-      label: -- Company Information --
-      hint: null
+      label: Company Information
+      hint: "About the business applying."
       type: note
       options: []
       required: false
     - id: 10
       name: company_name
       label: Company Name
-      hint: Your business name
+      hint: "Enter the full legal name of your business."
       type: text
       options: []
       required: true
     - id: 11
       name: business_type
       label: Business Type
-      hint: Select one
+      hint: "Select the legal structure of your business."
       type: select_one
       options:
       - Sole Proprietorship
@@ -91,70 +101,70 @@ inputSchema:
     - id: 12
       name: business_address
       label: Business Address
-      hint: Primary business location
+      hint: "Enter the primary address of your business."
       type: text
       options: []
       required: true
     - id: 13
       name: city
       label: City
-      hint: City
+      hint: "Enter the city where your business is located."
       type: text
       options: []
       required: true
     - id: 14
       name: state
       label: State/Province
-      hint: State or province
+      hint: "Enter the state or province where your business is located."
       type: text
       options: []
       required: true
     - id: 15
       name: zip_code
       label: ZIP or Postal Code
-      hint: ZIP code
+      hint: "Enter the ZIP or postal code of your business location."
       type: text
       options: []
       required: true
     - id: 16
       name: time_in_business_header
-      label: -- Time in Business --
-      hint: null
+      label: Time in Business
+      hint: "How long the business has been operating."
       type: note
       options: []
       required: false
     - id: 17
       name: years_in_business
       label: Years in Business
-      hint: How long operating
+      hint: "Enter how many years your business has been operating."
       type: number
       options: []
       required: true
     - id: 18
       name: start_date
       label: Business Start Date
-      hint: When business started
+      hint: "Enter the date your business started operating."
       type: date
       options: []
       required: true
     - id: 19
       name: revenue_info_header
-      label: -- Revenue Information --
-      hint: null
+      label: Revenue Information
+      hint: "About the business's revenue and profitability."
       type: note
       options: []
       required: false
     - id: 20
       name: annual_revenue
       label: Annual Revenue (Last Year)
-      hint: Dollar amount
+      hint: "Enter last year's annual revenue in dollars."
       type: number
       options: []
       required: true
     - id: 21
       name: revenue_trend
       label: Revenue Trend
-      hint: Select one
+      hint: "Select how your revenue has changed over the last year."
       type: select_one
       options:
       - Growing steadily
@@ -166,7 +176,7 @@ inputSchema:
     - id: 22
       name: profitability_status
       label: Profitability Status
-      hint: Select one
+      hint: "Select your business's current profitability."
       type: select_one
       options:
       - Highly profitable
@@ -177,15 +187,15 @@ inputSchema:
       required: true
     - id: 23
       name: credit_info_header
-      label: -- Credit Information --
-      hint: null
+      label: Credit Information
+      hint: "About the applicant's and the business's credit standing."
       type: note
       options: []
       required: false
     - id: 24
       name: personal_credit_score
       label: Personal Credit Score
-      hint: Approximate score
+      hint: "Select the range that best matches your approximate personal credit score."
       type: select_one
       options:
       - 750 plus
@@ -198,7 +208,7 @@ inputSchema:
     - id: 25
       name: business_credit_score
       label: Business Credit Score
-      hint: If available
+      hint: "Select your business credit score range, if your business has one."
       type: select_one
       options:
       - Strong
@@ -211,7 +221,7 @@ inputSchema:
     - id: 26
       name: credit_history
       label: Credit History
-      hint: Select one
+      hint: "Select the option that best describes your credit history."
       type: select_one
       options:
       - Excellent - No delinquencies
@@ -221,36 +231,36 @@ inputSchema:
       required: true
     - id: 27
       name: outstanding_debt_header
-      label: -- Outstanding Debt --
-      hint: null
+      label: Outstanding Debt
+      hint: "About the business's current debt."
       type: note
       options: []
       required: false
     - id: 28
       name: total_debt
       label: Total Outstanding Debt
-      hint: Dollar amount
+      hint: "Enter the total dollar amount of outstanding business debt."
       type: number
       options: []
       required: true
     - id: 29
       name: debt_obligations
       label: Monthly Debt Obligations
-      hint: Total monthly payments
+      hint: "Enter the total of your monthly debt payments in dollars."
       type: number
       options: []
       required: true
     - id: 30
       name: collateral_assets_header
-      label: -- Collateral and Assets --
-      hint: null
+      label: Collateral and Assets
+      hint: "Assets that could secure the capital."
       type: note
       options: []
       required: false
     - id: 31
       name: property_owned
       label: Do you own real estate or property?
-      hint: Select one
+      hint: "Select Yes if you own real estate or property that could be used as collateral."
       type: select_one
       options:
       - 'Yes'
@@ -259,35 +269,35 @@ inputSchema:
     - id: 32
       name: property_value
       label: Approximate Property Value
-      hint: If owned
+      hint: "Enter the approximate value of the property, if owned."
       type: number
       options: []
       required: false
     - id: 33
       name: other_collateral
       label: Other Collateral Available
-      hint: Vehicles, equipment, etc.
+      hint: "List other assets that could be offered as collateral, such as vehicles or equipment."
       type: text
       options: []
       required: false
     - id: 34
       name: capital_request_header
-      label: -- Capital Request --
-      hint: null
+      label: Capital Request
+      hint: "How much capital you need and how you will use it."
       type: note
       options: []
       required: false
     - id: 35
       name: capital_amount
       label: Capital Amount Requested
-      hint: Dollar amount
+      hint: "Enter the dollar amount of capital you are requesting."
       type: number
       options: []
       required: true
     - id: 36
       name: capital_purpose
       label: Purpose of Capital
-      hint: Select one
+      hint: "Select the main purpose of the capital."
       type: select_one
       options:
       - Working capital
@@ -302,14 +312,14 @@ inputSchema:
     - id: 37
       name: use_of_funds
       label: Detailed Use of Funds
-      hint: Describe how funds will be used
+      hint: "Describe in detail how the funds will be used."
       type: text
       options: []
       required: true
     - id: 38
       name: repayment_ability
       label: Expected Repayment Timeline
-      hint: Select one
+      hint: "Select how long you expect it will take to repay the capital."
       type: select_one
       options:
       - Less than 1 year

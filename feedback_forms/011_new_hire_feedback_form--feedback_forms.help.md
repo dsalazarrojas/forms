@@ -1,67 +1,34 @@
-# new_hire_feedback_form - Help Guide
-## Purpose
+# New Hire Onboarding Feedback Survey — Help Guide
 
-The new hire feedback form is designed to collect feedback and information about a new hire's performance, skills, and other relevant aspects of their onboarding process. This feedback will help HR or management assess their onboarding success and identify areas for improvement.
+## Purpose
+This survey collects feedback from employees who recently joined the company about how their onboarding actually went. It covers the hiring experience, first-week organization, equipment readiness, training sufficiency, role clarity, and buddy support, ending with an overall score and open comments. HR uses the results to fix recurring onboarding gaps before the next cohort arrives.
 
 ## How To Complete This Form
 
-1. Review the form carefully before starting to ensure you have all the necessary information to provide a thorough response.
-2. Answer each question as thoroughly as possible, as your feedback will help provide valuable insights for the new hire's onboarding process.
-3. Be honest and provide constructive feedback that will be helpful for the new hire's development and future references.
+1. Answer anonymously if you prefer — name and email are optional.
+2. Rate each part of onboarding using the options that match your real experience.
+3. Describe your single biggest obstacle concretely; one specific example beats general praise.
+4. Finish with an overall 1–5 score for the whole experience.
 
 ## Field-by-Field Explanation
 
-* **New Hire Form**
-	+ This field is the main title and section of the form.
-* **Feedback**
-	+ Select "Yes" or "No" to provide a quick overview of the new hire's feedback experience.
-* **New Hire Form Field 1**
-	+ This field is intended for providing more detailed feedback about the new hire. Please enter your response in a text format.
-* **New Hire Form Field 2**
-	+ Select "Yes" or "No" to indicate whether the new hire has certain skills or qualifications.
-* **New Hire Form Field 3**
-	+ Enter a numerical value to provide more specific feedback about the new hire's performance. This field is likely intended for metrics or scoring.
-* **New Hire Form Field 4**
-	+ Select "Yes" or "No" to indicate whether the new hire has achieved certain milestones or completed tasks.
-* **New Hire Form Field 5**
-	+ Enter a numerical value to provide more specific feedback about the new hire's performance.
-* **New Hire Form Field 6**
-	+ Enter a date to provide information about specific events or deadlines related to the new hire.
-* **New Hire Form Field 7**
-	+ Provide more detailed feedback about the new hire in a text format.
-* **New Hire Form Field 8**
-	+ Enter a numerical value to provide more specific feedback about the new hire's performance.
-* **New Hire Form Field 9**
-	+ Enter a numerical value to provide more specific feedback about the new hire's performance.
-* **New Hire Form Field 10**
-	+ Provide a numerical value to provide more specific feedback about the new hire's performance.
-* **New Hire Form Field 11**
-	+ Select "Yes" or "No" to indicate whether the new hire has achieved certain milestones or completed tasks.
-* **New Hire Form Field 12**
-	+ Select "Yes" or "No" to indicate whether the new hire has achieved certain milestones or completed tasks.
-* **New Hire Form Field 13**
-	+ Provide more detailed feedback about the new hire in a text format.
-* **New Hire Form Field 14**
-	+ Enter a numerical value to provide more specific feedback about the new hire's performance.
-* **New Hire Form Field 15**
-	+ Enter a time value to provide more specific feedback about the new hire's performance.
-* **New Hire Form Field 16**
-	+ Select "Yes" or "No" to indicate whether the new hire has achieved certain milestones or completed tasks.
-* **New Hire Form Field 17**
-	+ Select "Yes" or "No" to indicate whether the new hire has achieved certain milestones or completed tasks.
-* **New Hire Form Field 18**
-	+ Provide more detailed feedback about the new hire in a text format.
-* **New Hire Form Field 19**
-	+ Enter an email address or contact information for follow-up or further communication.
-* **New Hire Form Field 20**
-	+ Provide more detailed feedback about the new hire in a text format.
-* **New Hire Form Field 21**
-	+ Enter a numerical value to provide more specific feedback about the new hire's performance.
-* **New Hire Form Field 22**
-	+ Enter a time value to provide more specific feedback about the new hire's performance.
-* **New Hire Form Field 23**
-	+ Enter a numerical value to provide more specific feedback about the new hire's performance.
-* **New Hire Form Field 24**
-	+ Select "Yes" or "No" to indicate whether the new hire has achieved certain milestones or completed tasks.
-* **New Hire Form Field 25**
-	+ Select "Yes" or "No" to indicate whether the new hire has achieved certain milestones or completed tasks.
+* **What is your name?** (`hire_name`, text): Optional; anonymous responses are equally welcome.
+* **What is your work email address?** (`work_email`, email): Only if you consent to a direct follow-up from HR.
+* **When did you start?** (`start_date`, date): Your official first day, so trends can be tracked by cohort.
+* **How would you rate the hiring and interview process before your first day?** (`recruitment_experience`, select_one): Excellent to Poor — communication, scheduling, offer clarity.
+* **How well organized was your first week?** (`first_week_organization`, select_one): From very organized to disorganized.
+* **Were your equipment, accounts, and access ready on day one?** (`tools_readiness`, select_one): Everything ready, most things, or had to chase several items.
+* **Was the training you received enough to start doing your job?** (`training_adequacy`, select_one): More than enough to severely lacking.
+* **How clear were your responsibilities and goals after onboarding?** (`role_clarity`, select_one): Very clear to very unclear.
+* **If you had a buddy or mentor, how helpful were they?** (`buddy_support`, select_one): Very helpful to not assigned one.
+* **What worked well during your onboarding?** (`worked_well`, text): Anything worth keeping exactly as it is.
+* **What was your biggest obstacle in your first month?** (`biggest_obstacle`, text): The thing that slowed you down most.
+* **What one change would most improve onboarding for future hires?** (`improvement_suggestion`, text): Your top-priority suggestion.
+* **Overall, how would you rate your onboarding experience?** (`overall_score`, number): Required. 1 (very poor) to 5 (excellent).
+
+## Before publishing
+
+- Be truthful about anonymity: if submissions include names or work emails, they are not anonymous — say so plainly or strip identifiers in reporting.
+- Decide who sees raw responses. New hires answer more honestly when they know whether managers have access.
+- Do not promise individual fixes in the invitation; commit instead to sharing a summary of themes with the team.
+- Set a send time (for example, two to three weeks after start date) so answers reflect real experience rather than first-day impressions.

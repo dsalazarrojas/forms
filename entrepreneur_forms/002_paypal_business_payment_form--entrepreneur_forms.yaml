@@ -1,191 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: paypal_business_payment_form
+    title: PayPal Payment Page Setup
     pages:
     - id: 1
       name: form_title
-      label: Form Title
-      hint: null
+      label: Payment Page Title
+      hint: Shown at the top of your checkout page, e.g. "ACME Consulting — Invoice 1042".
       type: text
       options: []
       required: false
     - id: 2
       name: business_name
-      label: business_name
-      hint: null
+      label: PayPal Business Name
+      hint: The name registered on your PayPal business account, exactly as payers will see it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: business_email
-      label: business_email
-      hint: null
+      label: PayPal Business Email
+      hint: The email address of the PayPal account that will receive the money.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: business_phone
-      label: business_phone
-      hint: null
+      label: Business Phone Number
+      hint: Optional contact number displayed on the payment page for payer questions.
       type: text
       options: []
       required: false
     - id: 5
       name: description
-      label: description
-      hint: null
+      label: What Is This Payment For?
+      hint: One line the payer will recognize — the product, service, or invoice reference.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: price
-      label: price
-      hint: null
+      label: Amount to Charge
+      hint: The total in whole numbers or decimals, without currency symbols (e.g. 149.99).
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
       name: currency
-      label: currency
-      hint: null
+      label: Currency
+      hint: Must be a currency your PayPal account can accept.
       type: select_one
       options:
       - USD
       - EUR
+      - GBP
       - JPY
-      required: false
+      - CAD
+      required: true
     - id: 8
-      name: amount
-      label: amount
-      hint: null
-      type: number
+      name: form_description
+      label: Checkout Page Description
+      hint: Optional short paragraph shown under the title, e.g. payment terms or delivery timeline.
+      type: text
       options: []
       required: false
     - id: 9
-      name: form_button_label
-      label: form_button_label
-      hint: null
+      name: form_submit_button_label
+      label: Pay Button Label
+      hint: Text on the final button, e.g. "Pay $149.99 Now" or "Complete Purchase".
       type: text
       options: []
       required: false
     - id: 10
-      name: form_submit_button_label
-      label: form_submit_button_label
-      hint: null
+      name: button_color
+      label: Button Color
+      hint: Hex color code matching your brand, e.g. #0070BA. Leave blank for PayPal default gold.
       type: text
       options: []
       required: false
     - id: 11
-      name: form_cancel_button_label
-      label: form_cancel_button_label
-      hint: null
+      name: custom
+      label: Invoice or Reference Number
+      hint: Passed through to PayPal so payments reconcile with your records.
       type: text
       options: []
       required: false
     - id: 12
-      name: form_description
-      label: form_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: form_button
-      label: form_button
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: form_cancel_button
-      label: form_cancel_button
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: form_submit_button
-      label: form_submit_button
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: form_success_message
-      label: form_success_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_failure_message
-      label: form_failure_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: form_error_message
-      label: form_error_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: button_text
-      label: button_text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: button_color
-      label: button_color
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: payment_amount
-      label: payment_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: custom
-      label: custom
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
       name: email_to
-      label: email_to
-      hint: null
+      label: Notification Email
+      hint: Where completed-payment notifications are sent besides your PayPal inbox.
       type: email
       options: []
       required: false
-    - id: 25
+    - id: 13
       name: form_submit_url
-      label: form_submit_url
-      hint: null
+      label: Return URL After Payment
+      hint: The page on your website where buyers land after finishing payment, e.g. a thank-you page.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: form_success_message
+      label: Success Message
+      hint: Shown when payment completes, e.g. "Thanks! A receipt is on its way to your inbox."
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: form_failure_message
+      label: Failure Message
+      hint: Shown if payment fails or is cancelled, with what the buyer should do next.
       type: text
       options: []
       required: false

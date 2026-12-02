@@ -1,10 +1,7 @@
--thinking>
-To avoid duplication and ensure the form's relevance, we must first determine the form's purpose and intended users. This form appears to be a COVID-19 vaccination registration form, likely intended for individuals seeking vaccination. The form asks for demographic information, health status, and preferences for vaccination, which suggests it is designed for people who are eligible for or interested in receiving the COVID-19 vaccine. To confirm, let us continue with the form's explanation.
-
 # COVID 19 Vaccination E Registration Form - Help Guide
 ## Purpose
 
-This form is designed to collect information from individuals seeking the COVID-19 vaccine. The information collected will be used to determine eligibility and schedule appointments for vaccination.
+Pharmacy or health-department staff use this form to pre-register people for COVID-19 vaccination. It collects the registrant's contact and demographic details, work and insurance information, and self-reported medical history so staff can screen eligibility and schedule an appointment at a preferred pharmacy. It also captures the registrant's consent and the date of registration before a vaccination appointment is confirmed.
 
 ## How To Complete This Form
 
@@ -55,9 +52,9 @@ This form is designed to collect information from individuals seeking the COVID-
 * **Job Title** (`job_title`): Your job title.
 	+ Enter your position or title within your organization.
 * **Are you a healthcare worker** (`healthcare_worker`): If you are a healthcare worker.
-	+ If you are a healthcare worker, check "True".
+	+ Select "Yes" if you are a healthcare worker.
 * **Are you an essential worker** (`essential_worker`): If you are an essential worker.
-	+ If you are an essential worker, check "True".
+	+ Select "Yes" if you are an essential worker.
 * **What is your work setting** (`work_setting`): Your work environment.
 	+ Choose an option that best describes where you work.
 * **Age Group** (`age_group`): Your age range.
@@ -65,11 +62,11 @@ This form is designed to collect information from individuals seeking the COVID-
 * **Do you have any underlying medical conditions** (`underlying_conditions`): Any high-risk conditions you may have.
 	+ Check all conditions that apply to you.
 * **Do you have health insurance** (`insurance_status`): Your insurance status.
-	+ If you have insurance, check "True".
+	+ Select "Yes" if you have insurance.
 * **Insurance Provider** (`insurance_provider`): If applicable, enter your insurance provider.
-	+ If you selected "True" for `Do you have health insurance`, enter your insurance provider.
+	+ If you selected "Yes" for `Do you have health insurance`, enter your insurance provider.
 * **Have you previously tested positive for COVID-19** (`previous_covid_infection`): If you have previously tested positive for COVID-19.
-	+ If you have previously tested positive, check "True".
+	+ Select "Yes" if you have previously tested positive.
 * **What is your current vaccination status** (`vaccination_status`): Your current vaccination status.
 	+ Choose an option that best describes your current vaccination status.
 * **Preferred Pharmacy Location** (`preferred_pharmacy`): Where you would like to receive the vaccine.
@@ -88,3 +85,10 @@ This form is designed to collect information from individuals seeking the COVID-
 	+ Date and sign the form to confirm completion.
 
 This guide is meant to help you understand and complete the form accurately. Please ensure all fields are completed before submitting the form. If you have any questions or need assistance, please contact your healthcare provider or local health department.
+
+## Before publishing
+- This form collects protected health information: medical conditions, COVID-19 infection history, insurance details, and contact information. Make sure submissions are transmitted and stored securely, access is limited to staff who need it for scheduling and screening, and you can honor your privacy and data-retention obligations.
+- Selecting "I consent to receive the COVID-19 vaccine" is an intent to vaccinate, not a medical screening. Confirm that trained staff still perform the required pre-vaccination screening and eligibility review in person before any dose is given.
+- Vaccine brand availability varies by site and by supply. Treat the Vaccine Brand Preference answer as a preference, not a guarantee, and confirm your sites can actually offer the brands listed before publishing.
+- Eligibility rules and recommended age thresholds change over time. Re-check the Age Group and healthcare/essential worker answers against current state and federal guidance, and be ready to update the form when those rules change.
+- Organization registrations should not bypass individual consent. If you accept Organization registrations, make sure each person still provides their own consent before vaccination.

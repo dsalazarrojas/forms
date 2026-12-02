@@ -1,41 +1,40 @@
-# facilitator_evaluation_form - Help Guide
+# Workshop Facilitator Evaluation - Help Guide
+
 ## Purpose
-The facilitator_evaluation_form is a tool to help evaluate the effectiveness of a facilitator in an event or meeting. The form is designed to gather feedback from participants on the facilitator's performance, communication, and overall experience.
+Participants, observers, and organizers use this evaluation to assess how well a facilitator ran a session or workshop. It rates specific skills - communication clarity, time management, engagement, instruction quality, inclusivity, and group-dynamics handling - instead of collecting one vague impression. Program leads use the results for coaching conversations and to decide which facilitators to rebook.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the page number to navigate through the form's 20 pages.
-2. For each page, you'll find text fields where you can provide your feedback.
-3. Type your answers in the designated boxes.
-4. Make sure to fill out all fields on each page.
-5. Once you've completed all pages, submit the form.
+1. Name the session and facilitator and give the date it took place.
+2. Tell us your role - participant, observer or co-facilitator, or organizer.
+3. Rate each facilitation skill using the five-point dropdowns.
+4. Answer how difficult moments were handled and add the most valuable part of the session.
+5. Suggest one improvement, give an overall rating, and optionally leave your email.
 
 ## Field-by-Field Explanation
-* **First Page** (`facilitator_evaluation_form_first_page`): Start by providing a brief introduction or context about the event or meeting.
-* **Second Page** (`facilitator_evaluation_form_second_page`): What were your overall expectations from the event or meeting?
-* **Third Page** (`facilitator_evaluation_form_third_page`): How would you rate the facilitator's communication style? (Scale: 1-5)
-* **Fourth Page** (`facilitator_evaluation_form_fourth_page`): Were there any moments where you felt lost or confused during the event or meeting?
-* **Fifth Page** (`facilitator_evaluation_form_fifth_page`): How would you rate the facilitator's ability to manage time effectively? (Scale: 1-5)
-* **Sixth Page** (`facilitator_evaluation_form_sixth_page`): Were there any issues with the event or meeting facilities?
-* **Seventh Page** (`facilitator_evaluation_form_seventh_page`): How would you rate the facilitator's ability to create a safe and inclusive environment? (Scale: 1-5)
-* **Eighth Page** (`facilitator_evaluation_form_eighth_page`): Were there any technical issues or disruptions during the event or meeting?
-* **Ninth Page** (`facilitator_evaluation_form_ninth_page`): How would you rate the facilitator's ability to engage and motivate the group? (Scale: 1-5)
-* **Tenth Page** (`facilitator_evaluation_form_tenth_page`): Were there any moments where you felt unsupported or unheard during the event or meeting?
-* **Eleventh Page** (`facilitator_evaluation_form_eleventh_page`): How would you rate the facilitator's ability to address conflicts or difficult situations? (Scale: 1-5)
-* **Twelfth Page** (`facilitator_evaluation_form_twelfth_page`): Were there any issues with the event or meeting content or agenda?
-* **Thirteenth Page** (`facilitator_evaluation_form_thirteenth_page`): How would you rate the facilitator's ability to balance different perspectives and opinions? (Scale: 1-5)
-* **Fourteenth Page** (`facilitator_evaluation_form_fourteenth_page`): Were there any moments where you felt overwhelmed or stressed during the event or meeting?
-* **Fifteenth Page** (`facilitator_evaluation_form_fifteenth_page`): How would you rate the facilitator's ability to provide clear instructions and guidance? (Scale: 1-5)
-* **Sixteenth Page** (`facilitator_evaluation_form_sixteenth_page`): Were there any issues with the event or meeting materials or resources?
-* **Seventeenth Page** (`facilitator_evaluation_form_seventeenth_page`): How would you rate the facilitator's ability to handle challenging questions or topics? (Scale: 1-5)
-* **Eighteenth Page** (`facilitator_evaluation_form_eighteenth_page`): Were there any moments where you felt disconnected or left out during the event or meeting?
-* **Nineteenth Page** (`facilitator_evaluation_form_nineteenth_page`): How would you rate the facilitator's ability to manage group dynamics and interactions? (Scale: 1-5)
-* **Twentieth Page** (`facilitator_evaluation_form_twentieth_page`): Were there any other comments or suggestions you'd like to share about the facilitator's performance?
-* **Twenty-first Page** (`facilitator_evaluation_form_twentyfirst_page`): Were there any other issues or concerns you'd like to report?
-* **Twenty-second Page** (`facilitator_evaluation_form_twentysecond_page`): How would you rate the overall experience of the event or meeting? (Scale: 1-5)
-* **Twenty-third Page** (`facilitator_evaluation_form_twentythird_page`): Were there any other comments or suggestions you'd like to share about the event or meeting?
-* **Twenty-fourth Page** (`facilitator_evaluation_form_twentyfourth_page`): Were there any other issues or concerns you'd like to report?
-* **Twenty-fifth Page** (`facilitator_evaluation_form_twentyfifth_page`): Thank you for taking the time to provide feedback!
 
-Note: The rating scales (1-5) are used to measure the facilitator's performance in each area. A higher rating indicates a better performance.
+* **Session or Workshop Name** (`session_name`, text, required): The title of the session you attended.
+* **Facilitator's Name** (`facilitator_name`, text, required): Who led the session.
+* **Session Date** (`session_date`, date, required): When it took place.
+* **Your Role in the Session** (`respondent_role`, select one, optional): Participant, observer or co-facilitator, or event organizer; helps weigh feedback fairly.
+* **Communication Clarity** (`communication_rating`, select one, optional): How clearly ideas and expectations were explained.
+* **Time Management** (`time_management_rating`, select one, optional): Pacing, schedule discipline, and time given to exercises.
+* **Engagement and Energy** (`engagement_rating`, select one, optional): How well the group stayed involved and motivated.
+* **Clear Instructions and Guidance** (`instructions_rating`, select one, optional): Whether everyone knew what to do during activities.
+* **Inclusive and Supportive Environment** (`inclusion_rating`, select one, optional): Whether all participants felt able to contribute.
+* **Group Dynamics Handling** (`group_dynamics_rating`, select one, optional): Managing dominant voices, quiet participants, and side conversations.
+* **How Were Difficult Moments Handled?** (`challenge_handling`, select one, optional): Conflicts, off-topic questions, or challenging topics - or note that none arose.
+* **Most Valuable Part of the Session** (`most_valuable`, text, optional): The exercise or moment you got the most out of.
+* **One Thing to Improve** (`improvement_suggestion`, text, optional): A concrete change for next time.
+* **Overall Experience Rating** (`overall_rating`, select one, optional): Your bottom-line rating of the session.
+* **Email Address** (`email`, email, optional): Only if you're willing to discuss your feedback further; otherwise your submission stays anonymous.
+
+## Tips
+- Rate every skill you observed; skip only what genuinely wasn't visible from where you sat.
+- Judge the facilitation, not the content - if the material itself needs work, say so in the improvement box.
+- Give examples in the open-text fields ("kept us on schedule even when the demo failed") - they make coaching far more useful than numbers alone.
+
+## Before publishing
+- Decide whether submissions are anonymous in practice: if responses are collected through logged-in accounts or shared devices, say so near the email field.
+- Share results with facilitators before using them for booking decisions, and remove identifying comments if anonymity was promised.
+- Keep the same rating scale wording across all facilitator evaluations in your program so scores stay comparable over time.
+- If evaluations are used in performance reviews, have HR confirm the process first - this form is feedback collection, not an assessment instrument.

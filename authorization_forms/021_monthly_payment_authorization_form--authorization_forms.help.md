@@ -1,65 +1,34 @@
-<thinking>
+# Monthly Recurring Payment Authorization
 
-This form is used for authorizing monthly payments for a specific service. The form is divided into several sections to gather necessary information from the authorized individual, including payment method, payment terms, and payment schedule. This form is typically used by administrators or managers to process and track monthly payments for services such as subscription plans, membership fees, or other recurring expenses.
+## Purpose
+This form collects signed authorization to charge a payment method on a recurring schedule for memberships, subscriptions, or other ongoing services. It is used by the person authorizing the charge and the billing team that processes it, capturing the amount, frequency, payment method, and billing contact information. Each submission documents consent for one recurring payment plan so future charges have a clear audit trail.
 
-This form is used to collect data on a single instance of a monthly payment authorization. To complete this form, please follow these steps:
+## How to Complete This Form
+Select the authorization action and the service or services being covered, then enter the amount, first payment date, and frequency. Add your billing contact and address, the date and printed name of the authorized signer, and your electronic signature. Confirm the payment terms and submit — keep a copy for your records and notify the biller in writing to change or cancel.
 
-1. Select the monthly payment option that best describes the payment frequency for this service (Daily, Weekly, or Monthly).
-2. Choose the payment method (Credit Card, Debit Card, or ACH).
-3. Enter the amount of the recurring payment.
-4. Enter the date of the payment.
-5. Enter the end date of the payment.
-6. Enter the authorized individual's name, email, phone number, and address.
-7. Enter the authorized individual's title and email.
-8. Enter the authorized individual's signature.
-9. Enter the payment terms and the date of the payment terms.
+## Field-by-Field Explanation
 
-Please note that some fields are marked as required, meaning they must be filled out for the form to be completed successfully.
+* **Authorization Action** (`monthly_payment_authorization`, select one, required): New Authorization, Update Existing Authorization, or Cancel Existing Authorization.
+* **Account Holder or Member Name** (`member`, text, required): Full name as it appears on the account to be charged.
+* **Service(s) Covered by This Authorization** (`service`, select multiple, required): Membership Dues, Subscription Plan, Utility or Service Fee, Loan or Installment Payment, or Other.
+* **Payment Frequency** (`frequency`, select one, required): Monthly, Weekly, or Biweekly — choose how often charges will occur.
+* **Authorized Monthly Amount** (`amount`, number, required): Exact charge per period, e.g., 49.99.
+* **First Payment Date** (`date`, date, required): Date of the first charge under this plan.
+* **Authorization End Date or Until Canceled** (`end_date`, date, optional): Last scheduled charge or until-canceled if ongoing.
+* **Payment Method** (`payment_method`, select one, required): Credit Card, Debit Card, or ACH Bank Transfer.
+* **Additional Notes or Restrictions** (`notes`, text, optional): Limits, invoice numbers, or conditions the biller should honor.
+* **Billing Email Address** (`email`, email, required): Where receipts and decline notices are sent.
+* **Billing Phone Number** (`phone`, text, required): Number for billing verification.
+* **Street Address / City / State or Province / ZIP or Postal Code / Country** (`address`, `city`, `state`, `zip`, `country`, text, required): Full billing address on file for the payment method.
+* **Authorization Date** (`authorization_date`, date, required): Date you sign today.
+* **Authorized Signer's Full Name** (`authorized_by`, text, required): Person with authority to approve the charge.
+* **Signer's Title or Relationship to Account** (`authorized_title`, text, optional): Self, Authorized Representative, etc.
+* **Authorized Signer's Email / Phone** (`authorized_email`, email, optional; `authorized_phone`, text, optional): Contact for the signer if different from billing contact.
+* **Electronic Signature — Type Your Full Legal Name** (`authorized_signature`, text, required): Your typed signature authorizing future charges.
+* **Payment Terms Acknowledgment** (`payment_terms`, text, required): Type I agree to confirm you read the recurring billing terms.
+* **Terms Acceptance Date** (`payment_terms_date`, date, required): Date you accepted the terms.
+* **Internal Reference ID (Staff Use)** (`submission_id`, text, optional): Staff-assigned tracking number; leave blank if none.
 
-### monthly_payment_authorization_form - Help Guide
+## Before Publishing
 
-#### Purpose
-
-This form is used for authorizing monthly payments for a specific service. 
-
-#### How To Complete This Form
-
-1. Select the monthly payment option that best describes the payment frequency for this service.
-2. Choose the payment method (Credit Card, Debit Card, or ACH).
-3. Enter the amount of the recurring payment.
-4. Enter the date of the payment.
-5. Enter the end date of the payment.
-6. Enter the authorized individual's name, email, phone number, and address.
-7. Enter the authorized individual's title and email.
-8. Enter the authorized individual's signature.
-9. Enter the payment terms and the date of the payment terms.
-
-#### Field-by-Field Explanation
-
-* **Monthly Payment Option** (`1`, `select_one`, required): Choose the monthly payment option that best describes the payment frequency for this service.
-* **Member** (`2`, `text`, not required): Enter the name of the member or client being authorized.
-* **Service** (`3`, `select_multiple`, required): Choose the service(s) being authorized for this payment.
-* **Frequency** (`4`, `select_one`, required): Enter the frequency of the payment (Daily, Weekly, or Monthly).
-* **Amount** (`5`, `number`, required): Enter the amount of the recurring payment.
-* **Date** (`6`, `date`, required): Enter the date of the payment.
-* **End Date** (`7`, `date`, required): Enter the end date of the payment.
-* **Payment Method** (`8`, `select_one`, required): Choose the payment method (Credit Card, Debit Card, or ACH).
-* **Notes** (`9`, `note`, not required): Enter any additional comments or notes about the payment.
-* **Email** (`10`, `email`, required): Enter the email of the authorized individual.
-* **Phone** (`11`, `text`, required): Enter the phone number of the authorized individual.
-* **Address** (`12`, `text`, required): Enter the address of the authorized individual.
-* **City** (`13`, `text`, required): Enter the city of the authorized individual.
-* **State** (`14`, `text`, required): Enter the state of the authorized individual.
-* **Zip** (`15`, `text`, required): Enter the zip code of the authorized individual.
-* **Country** (`16`, `text`, required): Enter the country of the authorized individual.
-* **Authorization Date** (`17`, `date`, required): Enter the date when this authorization was given.
-* **Authorized By** (`18`, `text`, required): Enter the name of the person who authorized this payment.
-* **Authorized Title** (`19`, `text`, required): Enter the title of the person who authorized this payment.
-* **Authorized Email** (`20`, `email`, required): Enter the email of the person who authorized this payment.
-* **Authorized Phone** (`21`, `text`, required): Enter the phone number of the person who authorized this payment.
-* **Authorized Signature** (`22`, `text`, required): Enter the signature of the person who authorized this payment.
-* **Payment Terms** (`23`, `text`, required): Enter any special payment terms or conditions.
-* **Payment Terms Date** (`24`, `date`, required): Enter the date when these payment terms expire.
-* **Submission ID** (`25`, `text`, required): Enter a unique ID for this payment authorization. 
-
-Please note that all fields marked as required must be filled out for the form to be completed successfully.
+Replace service examples with your actual products and link to your full recurring billing terms, cancellation policy, and fee schedule. Do not collect full card numbers or bank account numbers through this form — use your payment processor's secure method and reference only the method type here. Keep signatures and billing addresses access-controlled, define how long authorizations are retained, and have counsel confirm the authorization language meets card-network and ACH authorization requirements in your jurisdiction. This form records consent; it does not guarantee funds or replace your processor's verification.

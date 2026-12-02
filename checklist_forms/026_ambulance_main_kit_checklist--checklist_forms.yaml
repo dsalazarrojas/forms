@@ -16,15 +16,15 @@ inputSchema:
     pages:
     - id: 1
       name: section_general_info
-      label: -- General Information --
-      hint: null
+      label: General Information
+      hint: ""
       type: note
       options: []
       required: false
     - id: 2
       name: checklist_date
       label: Checklist Date
-      hint: null
+      hint: The date this kit check is being completed.
       type: date
       options: []
       required: true
@@ -45,7 +45,7 @@ inputSchema:
     - id: 5
       name: shift
       label: Shift
-      hint: null
+      hint: Select the shift during which this check is being completed.
       type: select_one
       options:
       - Day Shift
@@ -54,8 +54,8 @@ inputSchema:
       required: true
     - id: 6
       name: section_airway_management
-      label: -- Airway Management Supplies --
-      hint: null
+      label: Airway Management Supplies
+      hint: ""
       type: note
       options: []
       required: false
@@ -132,7 +132,7 @@ inputSchema:
     - id: 14
       name: bougie
       label: Bougie/Intubating Stylet
-      hint: null
+      hint: Confirm adult and pediatric bougies are present.
       type: select_one
       options:
       - Present
@@ -140,8 +140,8 @@ inputSchema:
       required: true
     - id: 15
       name: section_oxygen_therapy
-      label: -- Oxygen Therapy Supplies --
-      hint: null
+      label: Oxygen Therapy Supplies
+      hint: ""
       type: note
       options: []
       required: false
@@ -188,7 +188,7 @@ inputSchema:
     - id: 20
       name: nebulizer_masks
       label: Nebulizer Masks/Tubing
-      hint: null
+      hint: Confirm mask and tubing sets are sealed and present.
       type: select_one
       options:
       - Adequate supply
@@ -197,8 +197,8 @@ inputSchema:
       required: true
     - id: 21
       name: section_iv_therapy
-      label: -- IV Therapy Supplies --
-      hint: null
+      label: IV Therapy Supplies
+      hint: ""
       type: note
       options: []
       required: false
@@ -245,7 +245,7 @@ inputSchema:
     - id: 26
       name: tourniquets
       label: Tourniquets
-      hint: null
+      hint: Confirm non-latex tourniquets are present and in usable condition.
       type: select_one
       options:
       - Adequate supply
@@ -255,7 +255,7 @@ inputSchema:
     - id: 27
       name: alcohol_prep_pads
       label: Alcohol Prep Pads
-      hint: null
+      hint: Count available packets for the next restock cycle.
       type: select_one
       options:
       - Adequate supply
@@ -265,7 +265,7 @@ inputSchema:
     - id: 28
       name: iv_dressings
       label: IV Dressings/Tegaderm
-      hint: null
+      hint: Confirm sealed, unexpired dressings are available.
       type: select_one
       options:
       - Adequate supply
@@ -284,8 +284,8 @@ inputSchema:
       required: true
     - id: 30
       name: section_wound_care
-      label: -- Wound Care Supplies --
-      hint: null
+      label: Wound Care Supplies
+      hint: ""
       type: note
       options: []
       required: false
@@ -302,7 +302,7 @@ inputSchema:
     - id: 32
       name: roller_gauze
       label: Roller Gauze
-      hint: null
+      hint: Confirm rolls are sealed and undamaged.
       type: select_one
       options:
       - Adequate supply
@@ -371,8 +371,8 @@ inputSchema:
       required: true
     - id: 39
       name: section_immobilization
-      label: -- Immobilization Supplies --
-      hint: null
+      label: Immobilization Supplies
+      hint: ""
       type: note
       options: []
       required: false
@@ -427,8 +427,8 @@ inputSchema:
       required: true
     - id: 45
       name: section_diagnostic
-      label: -- Diagnostic Equipment --
-      hint: null
+      label: Diagnostic Equipment
+      hint: ""
       type: note
       options: []
       required: false
@@ -445,7 +445,7 @@ inputSchema:
     - id: 47
       name: stethoscopes
       label: Stethoscopes
-      hint: null
+      hint: Confirm chest piece and tubing are intact and functional.
       type: select_one
       options:
       - Present and functional
@@ -484,7 +484,7 @@ inputSchema:
       required: true
     - id: 51
       name: section_medications
-      label: -- Medications --
+      label: Medications
       hint: Check expiration dates
       type: note
       options: []
@@ -542,7 +542,7 @@ inputSchema:
     - id: 57
       name: naloxone
       label: Naloxone (Narcan)
-      hint: null
+      hint: Confirm naloxone is present, unexpired, and in date.
       type: select_one
       options:
       - Present - Not expired
@@ -551,8 +551,8 @@ inputSchema:
       required: true
     - id: 58
       name: section_ppe
-      label: -- Personal Protective Equipment --
-      hint: null
+      label: Personal Protective Equipment
+      hint: ""
       type: note
       options: []
       required: false
@@ -590,7 +590,7 @@ inputSchema:
     - id: 62
       name: n95_masks
       label: N95 Respirators
-      hint: null
+      hint: Confirm sealed N95 respirators are available and unexpired.
       type: select_one
       options:
       - Adequate supply
@@ -620,7 +620,7 @@ inputSchema:
     - id: 65
       name: hand_sanitizer
       label: Hand Sanitizer
-      hint: null
+      hint: Confirm dispensers are full and accessible.
       type: select_one
       options:
       - Adequate supply
@@ -629,8 +629,8 @@ inputSchema:
       required: true
     - id: 66
       name: section_suction
-      label: -- Suction Supplies --
-      hint: null
+      label: Suction Supplies
+      hint: ""
       type: note
       options: []
       required: false
@@ -647,7 +647,7 @@ inputSchema:
     - id: 68
       name: suction_canisters
       label: Suction Canisters/Liners
-      hint: null
+      hint: Confirm canisters and liners are stocked for each unit.
       type: select_one
       options:
       - Adequate supply
@@ -656,15 +656,15 @@ inputSchema:
       required: true
     - id: 69
       name: section_miscellaneous
-      label: -- Miscellaneous Supplies --
-      hint: null
+      label: Miscellaneous Supplies
+      hint: ""
       type: note
       options: []
       required: false
     - id: 70
       name: scissors_shears
       label: Trauma Shears/Scissors
-      hint: null
+      hint: Confirm shears are clean, sharp, and functional.
       type: select_one
       options:
       - Present and functional
@@ -694,7 +694,7 @@ inputSchema:
     - id: 73
       name: biohazard_bags
       label: Biohazard Bags
-      hint: null
+      hint: Confirm red biohazard bags are stocked.
       type: select_one
       options:
       - Adequate supply
@@ -704,7 +704,7 @@ inputSchema:
     - id: 74
       name: trash_bags
       label: Trash Bags
-      hint: null
+      hint: Confirm waste bags are stocked.
       type: select_one
       options:
       - Adequate supply
@@ -713,15 +713,15 @@ inputSchema:
       required: true
     - id: 75
       name: section_overall
-      label: -- Overall Assessment --
-      hint: null
+      label: Overall Assessment
+      hint: ""
       type: note
       options: []
       required: false
     - id: 76
       name: kit_status
       label: Overall Kit Status
-      hint: null
+      hint: Select the overall readiness of the main kit after this check.
       type: select_one
       options:
       - Complete - Ready for service

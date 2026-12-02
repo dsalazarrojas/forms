@@ -1,65 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: knowledge-assessment-on-religious-figures
+    title: Knowledge Assessment on Religious Figures
     pages:
     - id: 1
-      name: form_questions
-      label: form-questions
-      hint: null
+      name: participant_name
+      label: Your Name
+      hint: Enter your full name for scoring and feedback.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: assessment_context
+      label: Course or Context
+      hint: Enter the class, training, or study group this assessment is for.
       type: text
       options: []
       required: false
-    - id: 2
-      name: religious_leaders
-      label: religious-leaders
-      hint: null
+    - id: 3
+      name: question_one
+      label: Which figure is traditionally regarded as the founder of Buddhism?
+      hint: Select the correct answer.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Siddhartha Gautama (the Buddha)
+      - Confucius
+      - Laozi
+      - Zoroaster
       required: true
-    - id: 3
-      name: form_sections
-      label: form-sections
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 4
-      name: section_one
-      label: section-one
-      hint: null
-      type: text
-      options: []
+      name: question_two
+      label: Which religious figure led the Exodus as described in the Hebrew Bible?
+      hint: Select the correct answer.
+      type: select_one
+      options:
+      - Moses
+      - Abraham
+      - David
+      - Solomon
       required: true
     - id: 5
-      name: question_one
-      label: question-one
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: correct_answer
-      label: correct-answer
-      hint: null
+      name: question_three
+      label: Who is regarded as the final prophet in Islam?
+      hint: Select the correct answer.
       type: select_one
       options:
-      - option-1
-      - option-2
+      - Muhammad
+      - Jesus
+      - Moses
+      - Buddha
+      required: true
+    - id: 6
+      name: question_four
+      label: Which figure is central to the concept of ahimsa in Jainism and influenced Gandhi?
+      hint: Select the correct answer.
+      type: select_one
+      options:
+      - Mahavira
+      - Guru Nanak
+      - Martin Luther
+      - Augustine
       required: true
     - id: 7
-      name: score
-      label: score
-      hint: null
-      type: text
-      options: []
+      name: question_five
+      label: How confident are you in your answers above?
+      hint: Select the option that best describes your confidence.
+      type: select_one
+      options:
+      - Very Confident
+      - Somewhat Confident
+      - Not Very Confident
+      - Guessing on Most Items
       required: false
     - id: 8
-      name: submit_button
-      label: submit-button
-      hint: null
+      name: additional_comments
+      label: Additional Comments or Questions
+      hint: Share any context about your study background or questions you would like to discuss.
       type: note
       options: []
       required: false

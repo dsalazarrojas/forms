@@ -4,97 +4,86 @@ inputSchema:
     title: Household Information Form
     pages:
     - id: 1
-      name: household_information_form
-      label: household_information
-      hint: null
+      name: household_name
+      label: Head of Household Name
+      hint: Enter the full name of the head of household.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: house_number
-      label: house_number
-      hint: null
-      type: number
+      label: House Number
+      hint: Enter the house or unit number of the residence.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: street_address
-      label: street_address
-      hint: null
+      label: Street Address
+      hint: Enter the street name and any apartment, floor, or unit details.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: city
-      label: city
-      hint: null
+      label: City
+      hint: Enter the city or town of the residence.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: state
-      label: state
-      hint: null
+      label: State or Province
+      hint: Enter the state or province, if applicable.
       type: text
       options: []
       required: false
     - id: 6
       name: zip_code
-      label: zip_code
-      hint: null
-      type: number
+      label: ZIP or Postal Code
+      hint: Enter the ZIP or postal code for the residence.
+      type: text
       options: []
       required: false
     - id: 7
       name: country
-      label: country
-      hint: null
+      label: Country
+      hint: Enter the country where the household is located.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: household_size
+      label: Number of People in Household
+      hint: Enter how many people live in the household.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: member_names
+      label: Names of Household Members
+      hint: List the first names (or initials) of the other people living in the household.
       type: text
       options: []
       required: false
-    - id: 8
-      name: household_members
-      label: household_members
-      hint: null
-      type: select_multiple
-      options:
-      - Member 1
-      - Member 2
-      - Member 3
-      - Member 4
-      - Member 5
-      - Member 6
-      - Member 7
-      - Member 8
-      - Member 9
-      - Member 10
-      - Member 11
-      - Member 12
-      - Member 13
-      - Member 14
-      - Member 15
-      - Member 16
-      - Member 17
-      - Member 18
-      - Member 19
-      - Member 20
-      - Member 21
-      - Member 22
-      - Member 23
-      - Member 24
-      - Member 25
-      required: false
-    - id: 9
+    - id: 10
+      name: contact_name
+      label: Primary Contact Name
+      hint: Enter the name of the person we should contact about this household.
+      type: text
+      options: []
+      required: true
+    - id: 11
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where the primary contact can be reached.
       type: email
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 12
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional - add a phone number if the primary contact prefers to be called.
       type: text
       options: []
       required: false

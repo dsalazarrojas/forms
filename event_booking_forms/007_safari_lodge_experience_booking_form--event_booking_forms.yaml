@@ -1,91 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: safari_lodge_experience_booking_form
+    title: Safari Lodge Experience Booking
     pages:
     - id: 1
-      name: safari_lodge_experience_booking_form
-      label: safari_lodge_experience_booking_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Lead guest's name exactly as it should appear on the booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: guest_details
-      label: guest_details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Your booking confirmation and pre-stay information will be sent here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: dates
-      label: dates
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional, but lets the lodge reach you quickly about availability or weather-related schedule changes.
       type: text
       options: []
       required: false
     - id: 4
-      name: activity_choice
-      label: activities
-      hint: null
+      name: check_in_date
+      label: Arrival Date
+      hint: The date you plan to check in at the lodge.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: check_out_date
+      label: Departure Date
+      hint: The date you plan to check out. Must be after your arrival date.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: party_size
+      label: Number of Guests
+      hint: Total guests in your party, including children.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: accommodation_type
+      label: Accommodation Type
+      hint: Pick your preferred style of lodging. Choose "Not sure" if you'd like a recommendation based on your party size.
+      type: select_one
+      options:
+      - Safari tent
+      - Standard chalet
+      - Family chalet
+      - Luxury lodge suite
+      - Not sure - please recommend
+      required: true
+    - id: 8
+      name: activities
+      label: Activities to Pre-Book
+      hint: Select every activity you would like reserved during your stay. The lodge confirms final times and availability before you arrive.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: payment_details
-      label: payment_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: confirmation
-      label: confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
+      - Morning game drive
+      - Sunset game drive
+      - Guided bush walk
+      - Birdwatching excursion
+      - Cultural village visit
+      - Stargazing dinner
       required: false
     - id: 9
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Allergies, vegetarian or vegan needs, or anything else the kitchen should know about for included meals. Leave blank if none.
+      type: text
       options: []
       required: false
     - id: 10
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
+      name: payment_preference
+      label: Payment Preference
+      hint: How you'd like to handle payment once the lodge confirms availability. Do not enter card details on this form - payment is arranged separately after confirmation.
+      type: select_one
+      options:
+      - Pay in full now
+      - Pay deposit only
+      - Pay on arrival
       required: false
     - id: 11
-      name: safari_booking_details
-      label: safari_booking_details
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Anything else the lodge should prepare for, such as accessibility needs, a celebration, or your expected arrival time. Requests are noted but not guaranteed.
       type: text
       options: []
       required: false
     - id: 12
-      name: safari_lodge_address
-      label: safari_lodge_address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: booking_confirmation
+      label: Booking Confirmation
+      hint: Confirm how you would like to proceed once the lodge responds to this request.
+      type: select_one
+      options:
+      - I confirm these details and accept the cancellation policy
+      - Please contact me before confirming
+      required: true

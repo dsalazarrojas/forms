@@ -1,61 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: environmental_audit_check_in_form
+    title: Environmental Audit Check-In Form
     pages:
     - id: 1
-      name: environmental_audit_check_in_form
-      label: Environmental Audit Check In
-      hint: null
+      name: audit_name
+      label: Audit or Project Name
+      hint: Name of the environmental audit this check-in belongs to
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: site_location
+      label: Site or Facility Location
+      hint: Building, campus, or area being audited
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: auditor_name
+      label: Auditor Name
+      hint: Person submitting this check-in
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: check_in_date
+      label: Check-In Date
+      hint: Date this progress update is being submitted
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: audit_phase
+      label: Audit Phase
+      hint: Which stage the audit is in at this check-in
+      type: select_one
+      options:
+      - Planning / Scoping
+      - Field Data Collection
+      - Findings Review
+      - Corrective Actions
+      - Follow-Up / Close-Out
+      required: true
+    - id: 6
+      name: progress_summary
+      label: Progress Summary
+      hint: 2–3 sentences on what was completed since the last check-in
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: environmental_impacts
+      label: Impact Areas Reviewed
+      hint: Select all environmental areas covered in this period
+      type: select_multiple
+      options:
+      - Energy Use
+      - Water Use and Discharge
+      - Waste and Materials
+      - Air Emissions
+      - Land / Biodiversity
+      - Chemical Storage and Handling
+      required: false
+    - id: 8
+      name: impact_assessment
+      label: Overall Impact Assessment
+      hint: Auditor's high-level judgment for this check-in period
+      type: select_one
+      options:
+      - Positive — Improvements observed
+      - Neutral — No significant change
+      - Negative — Issues requiring attention
+      - Mixed — Positives and issues both noted
+      required: true
+    - id: 9
+      name: sustainability_actions
+      label: Sustainability Actions Agreed
+      hint: Select actions assigned as a result of this check-in
+      type: select_multiple
+      options:
+      - Reduce Energy Consumption
+      - Reduce Water Consumption
+      - Reduce Waste / Improve Segregation
+      - Increase Recycling or Reuse
+      - Improve Monitoring or Metering
+      - Staff Training or Awareness
+      required: false
+    - id: 10
+      name: assigned_to
+      label: Assigned To
+      hint: Name or team responsible for the agreed actions
       type: text
       options: []
       required: false
-    - id: 2
-      name: check_in_date
-      label: Check In Date
-      hint: null
+    - id: 11
+      name: target_date
+      label: Target Completion Date
+      hint: When the assigned actions are due to be reviewed
       type: date
       options: []
       required: false
-    - id: 3
-      name: notes
-      label: Check In Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: environmental_impacts
-      label: Environmental Impacts
-      hint: null
-      type: select_one
-      options:
-      - positive
-      - negative
-      - neutral
-      required: false
-    - id: 5
-      name: environmental_impacts_other
-      label: Other Environmental Impacts
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: sustainability_actions
-      label: Sustainability Actions
-      hint: null
-      type: select_multiple
-      options:
-      - reduce energy consumption
-      - reduce water consumption
-      - reduce waste
-      - increase recycling
-      required: false
-    - id: 7
-      name: assigned_to
-      label: Assigned To
-      hint: null
+    - id: 12
+      name: additional_notes
+      label: Additional Notes or Risks
+      hint: Any blockers, resource needs, or risks to flag for the next check-in
       type: text
       options: []
       required: false

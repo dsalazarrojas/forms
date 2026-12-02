@@ -1,69 +1,27 @@
-# early_childhood_credential_pathways_survey - Help Guide
+# Early Childhood Credential Pathways Survey - Help Guide
+
 ## Purpose
-This form is designed to gather information about early childhood educational settings, credentials, and survey completion status.
 
-## How To Complete This Form
+This survey is for people who work in early childhood education and want to share their experience with professional credentials. It is filled out by lead teachers, assistants, directors, and home-based providers so a program or agency can understand which credentials are already held and which ones educators want to pursue. The survey collects your current role and work setting, your years of experience, the credentials you have earned, and the barriers that affect whether you can complete a credential pathway. Program planners use the results to design credential support, mentorship, and training that actually fits the educators who need it.
 
-*   Fill out the form in its entirety to ensure accurate and thorough submission.
-*   Ensure that all required fields are completed before submitting the form.
-*   Review the form carefully to ensure that your answers are accurate.
+## How to Use This Form
+
+Answer every required question based on your current experience. Where a question asks you to select multiple options, choose every option that is true for you. For the current credentials question, "None" is a valid answer - you do not need to hold a credential to take this survey. The form usually takes about three minutes to complete.
 
 ## Field-by-Field Explanation
 
-*   **Form Title** (`form_title`, text, optional): Enter the title of the survey, which will serve as the form's title.
-    *   This field is optional, but it's recommended to provide a clear and concise title for the survey.
-*   **Category** (`form_category`, select_one, required): Select the category that best fits the survey, which is currently set to "Education Surveys".
-    *   This field is required and should be set to the category "Education Surveys" for this specific form.
-*   **Description** (`form_description`, text, optional): Enter a brief description of the survey.
-    *   This field is optional, but it's recommended to provide additional context for the survey.
-*   **Education Level** (`form_education_level`, select_one, required): Select the level of education that best aligns with the survey, which can be "Preschool", "Elementary School", "Middle School", or "High School".
-    *   This field is required and should be set to one of the provided options based on the level of education being targeted.
-*   **Early Educator Type** (`form_early_educator_type`, select_multiple, required): Choose all applicable early educator types that best fit the survey, which can be "Head Start Educator", "Preschool Director", "Kindergarten Teacher", "Elementary School Teacher", or "Early Childhood Director".
-    *   This field is required and should be set to all applicable options based on the educator types being targeted.
-*   **Early Education Setting** (`form_early_education_setting`, select_one, required): Select the type of early education setting that best aligns with the survey, which can be "Public School", "Private School", "Non-Profit/Community Center", or "Head Start Program".
-    *   This field is required and should be set to one of the provided options based on the education setting being targeted.
-*   **Early Childhood Credential** (`form_early_childhood_credential`, select_multiple, required): Choose all applicable early childhood credentials that best fit the survey, which can be "Child Development Associate (CDA)" or "Child and Youth Care (CYC)".
-    *   This field is required and should be set to all applicable options based on the credentials being targeted.
-*   **Early Childhood Credential Status** (`form_early_childhood_credential_status`, select_multiple, required): Select the status of the early childhood credential that best aligns with the survey, which can be "Active", "Inactive", or "Expired".
-    *   This field is required and should be set to one of the provided options based on the credential status being targeted.
-*   **Early Childhood Credential Type** (`form_early_childhood_credential_type`, select_multiple, optional): Choose all applicable early childhood credential types that best fit the survey, which can be "Child Development Associate (CDA)", "Child and Youth Care (CYC)", or "Early Childhood Education and Care (ECEC)".
-    *   This field is optional, but it's recommended to provide additional details on the credential type.
-*   **Early Childhood Certificate Number** (`form_early_childhood_certificate_number`, number, required): Enter the number of the certificate.
-    *   This field is required and should be the unique ID number of the certificate.
-*   **Form Submitted by** (`form_form_submitted_by`, text, required): Enter the person who submitted this form.
-    *   This field is required and should be the name or username of the person submitting the form.
-*   **Survey Completed Date** (`form_survey_completed_date`, date, required): Enter the date of completion.
-    *   This field is required and should be the date and time of completion in the format "YYYY-MM-DD".
-*   **Survey Completed Time** (`form_survey_completed_time`, time, required): Enter the time of completion.
-    *   This field is required and should be the time of completion in 24-hour format "HH:MM".
-*   **Survey Completed By** (`form_survey_completed_by`, select_one, required): Select the type of user or system that completed the survey, which can be "User" or "Auto-generated".
-    *   This field is required and should be set to "User" or "Auto-generated".
-*   **Survey Status** (`form_survey_status`, select_multiple, required): Select the status of the survey, which can be "Completed", "Incomplete", or "Submitted".
-    *   This field is required and should be set to one of the provided options based on the survey status.
-*   **Survey Type** (`form_survey_type`, select_one, required): Select the type of survey, which can be "Form" or "Survey".
-    *   This field is required and should be set to "Form" or "Survey".
-*   **Form Submitted Time** (`form_form_submitted_time`, time, required): Enter the time of submission.
-    *   This field is required and should be the time of submission in 24-hour format "HH:MM".
-*   **Form Submitted Date** (`form_form_submitted_date`, date, required): Enter the date of submission.
-    *   This field is required and should be the date of submission in "YYYY-MM-DD" format.
-*   **Survey Completed** (`form_survey_completed`, select_one, required): Select whether the survey is completed, which can be "Yes" or "No".
-    *   This field is required and should be set to "Yes" or "No".
-*   **Survey Incomplete** (`form_survey_incomplete`, select_one, required): Select whether the survey is incomplete, which can be "Yes" or "No".
-    *   This field is required and should be set to "Yes" or "No".
-*   **Survey Submitted** (`form_survey_submitted`, select_one, required): Select whether the survey is submitted, which can be "Yes" or "No".
-    *   This field is required and should be set to "Yes" or "No".
-*   **Survey Status** (`form_survey_status`, select_one, required): Select the status of the survey, which can be "Completed", "Incomplete", or "Submitted".
-    *   This field is required and should be set to one of the provided options based on the survey status.
-*   **Survey Completed Date (UTC)** (`form_survey_completed_date_utc`, date, required): Enter the UTC date of completion.
-    *   This field is required and should be the date and time of completion in the format "YYYY-MM-DD".
-*   **Survey Completed Time (UTC)** (`form_survey_completed_time_utc`, time, required): Enter the UTC time of completion.
-    *   This field is required and should be the time of completion in 24-hour format "HH:MM".
-*   **Survey Completed By (UTC)** (`form_survey_completed_by_utc`, select_one, required): Select the type of user or system that completed the survey, which can be "User" or "Auto-generated".
-    *   This field is required and should be set to "User" or "Auto-generated".
+* **What is your current role?** (`educator_role`, `select_one`, required): Choose the role that best describes the work you do with children.
+* **Where do you work?** (`education_setting`, `select_one`, required): The type of program or facility where you currently work.
+* **How many years have you worked in early childhood education?** (`years_in_field`, `number`, required): Enter your total years of experience, e.g. 5.
+* **Which credentials do you currently hold?** (`current_credentials`, `select_multiple`, required): Select every credential you have earned, or "None" if you have not earned one yet.
+* **What is the current status of your main credential?** (`credential_status`, `select_one`, required): Whether your main credential is active, in process, or needs renewal.
+* **Which credential pathway are you most interested in pursuing?** (`credential_pathway_interest`, `select_multiple`, required): The credential or degree you want to work toward next.
+* **What has kept you from starting or completing a credential?** (`barrier`, `select_multiple`, required): Choose the barriers that apply so program planners can provide the right kind of support.
+* **What kind of support would help you the most?** (`needed_support`, `select_multiple`, required): Every type of assistance that would make completing a credential easier for you.
+* **Does your employer offer any credential support?** (`employer_support`, `select_one`, required): Whether your program currently helps with training or tuition.
+* **Would you enroll in a supported pathway?** (`enroll_likelihood`, `select_one`, required): How likely you would be to sign up for a credential program.
+* **Comments** (`comment`, `text`, optional): Anything else about credential pathways you would like to share.
 
-## Tips
+## Before Publishing
 
-*   Make sure to review the form carefully before submitting it.
-*   Enter accurate information for each field.
-*   Set the required fields to their correct values based on the provided options.
-*   Submit the form once you have filled out all required fields.
+Review the list of credentials (CDA, CYC, ECEC, and degree levels) against the credentials actually recognized in your state or region before publishing, and update the options if your program supports a different set. Decide whether the survey should continue to collect contact follow-up or stay fully anonymous, and make that clear to respondents. Let participants know in your privacy policy that their answers are used for planning, are stored securely, and are reported only in aggregate. If you plan to share results with a outside partner such as a funder or licensing agency, say so on the survey itself so participants give informed consent.

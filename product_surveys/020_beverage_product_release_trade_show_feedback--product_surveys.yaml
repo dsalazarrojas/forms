@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_header_attendee
       label: -- Attendee Information --
-      hint: null
+      hint: Your contact details so we can follow up after the event.
       type: note
       options: []
       required: false
@@ -27,7 +27,7 @@ inputSchema:
     - id: 4
       name: attendee_phone
       label: Phone Number
-      hint: null
+      hint: In case we need to reach you about your feedback
       type: text
       options: []
       required: true
@@ -48,7 +48,7 @@ inputSchema:
     - id: 7
       name: section_header_trade_show
       label: -- Trade Show Information --
-      hint: null
+      hint: Which event you attended and when.
       type: note
       options: []
       required: false
@@ -76,7 +76,7 @@ inputSchema:
     - id: 11
       name: section_header_product
       label: -- Product Information --
-      hint: null
+      hint: Which beverage you tasted at the event.
       type: note
       options: []
       required: false
@@ -105,7 +105,7 @@ inputSchema:
     - id: 14
       name: section_header_tasting
       label: -- Tasting Experience --
-      hint: null
+      hint: Rate what you saw, smelled, and tasted.
       type: note
       options: []
       required: false
@@ -160,7 +160,7 @@ inputSchema:
     - id: 19
       name: flavor_intensity
       label: Flavor Intensity
-      hint: null
+      hint: Is the flavor strength right for this type of drink?
       type: select_one
       options:
       - Too strong
@@ -172,7 +172,7 @@ inputSchema:
     - id: 20
       name: aftertaste_rating
       label: Aftertaste Rating
-      hint: null
+      hint: How does the flavor linger after you swallow?
       type: select_one
       options:
       - Excellent, pleasant
@@ -184,7 +184,7 @@ inputSchema:
     - id: 21
       name: section_header_overall
       label: -- Overall Assessment --
-      hint: null
+      hint: Your overall impression and how it compares with competitors.
       type: note
       options: []
       required: false
@@ -203,7 +203,7 @@ inputSchema:
     - id: 23
       name: compare_competitors
       label: Compared to Similar Products
-      hint: null
+      hint: How does this drink stack up against what is already on the shelf?
       type: select_one
       options:
       - Much better
@@ -222,14 +222,14 @@ inputSchema:
     - id: 25
       name: section_header_purchase
       label: -- Purchase Intent & Interest --
-      hint: null
+      hint: Tell us whether you would buy or stock this product.
       type: note
       options: []
       required: false
     - id: 26
       name: purchase_likelihood
       label: How Likely Are You to Purchase This Product
-      hint: null
+      hint: Estimate how likely you are to buy it when available
       type: select_one
       options:
       - Definitely will buy
@@ -241,7 +241,7 @@ inputSchema:
     - id: 27
       name: recommend_likelihood
       label: Would You Recommend This Product
-      hint: null
+      hint: How strongly you would recommend it to others
       type: select_one
       options:
       - Definitely would recommend
@@ -253,7 +253,7 @@ inputSchema:
     - id: 28
       name: wholesale_interest
       label: Are You Interested in Wholesale or Distribution
-      hint: null
+      hint: Indicate your interest in stocking or distributing it
       type: select_one
       options:
       - Yes, very interested
@@ -265,7 +265,7 @@ inputSchema:
     - id: 29
       name: section_header_feedback
       label: -- Detailed Feedback --
-      hint: null
+      hint: Open-ended notes on what worked and what could change.
       type: note
       options: []
       required: false
@@ -286,7 +286,7 @@ inputSchema:
     - id: 32
       name: follow_up_contact
       label: Would You Like Us to Follow Up With You
-      hint: null
+      hint: Choose how, or whether, we should get back in touch
       type: select_one
       options:
       - Yes, please contact me

@@ -1,109 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: natural_hazard_risk_assessment
+    title: Natural Hazard Risk Assessment
     pages:
     - id: 1
-      name: natural_hazard_risk_assessment_form
-      label: natural_hazard_risk_assessment_form
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the full name of the person completing this assessment.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: assessor_role
+      label: Role or Department
+      hint: Enter your role or department, for example, Facilities or Emergency Planning.
       type: text
       options: []
       required: false
-    - id: 2
-      name: natural_hazard_risk_type
-      label: natural_hazard_risk_type
-      hint: null
+    - id: 3
+      name: site_location
+      label: Site or Area Assessed
+      hint: Enter the site, campus, neighborhood, or geographic area this assessment covers.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this assessment was completed.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: hazard_types
+      label: Hazard Types Considered
+      hint: Select all natural hazards relevant to this site.
       type: select_multiple
       options:
-      - flood
-      - earthquake
-      - wildfire
-      required: false
-    - id: 3
-      name: hazard_impact_scale
-      label: hazard_impact_scale
-      hint: null
-      type: number
+      - Flood
+      - Earthquake
+      - Wildfire
+      - Severe storm or hurricane
+      - Landslide
+      - Drought or extreme heat
+      - Other
+      required: true
+    - id: 6
+      name: other_hazard_detail
+      label: Other Hazard Detail
+      hint: If you selected Other, describe the additional hazard here.
+      type: text
       options: []
       required: false
-    - id: 4
-      name: impact_frequency
-      label: hazard_impact_frequency
-      hint: null
+    - id: 7
+      name: likelihood
+      label: Estimated Likelihood
+      hint: Choose the overall likelihood of a significant event affecting this site in the planning horizon.
       type: select_one
       options:
       - Low
       - Medium
       - High
-      required: false
-    - id: 5
-      name: natural_hazard_risk_area
-      label: natural_hazard_risk_area
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: natural_hazard_risk_area_other
-      label: natural_hazard_risk_area_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: natural_hazard_risk_area_other_description
-      label: natural_hazard_risk_area_other_description
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: natural_hazard_risk_area_other_location
-      label: natural_hazard_risk_area_other_location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: impact_level
+      label: Estimated Impact if Event Occurs
+      hint: Choose the expected impact on people, operations, or property if the hazard occurs.
+      type: select_one
+      options:
+      - Low
+      - Moderate
+      - High
+      - Very high
+      required: true
     - id: 9
-      name: natural_hazard_risk_area_other_frequency
-      label: natural_hazard_risk_area_other_frequency
-      hint: null
-      type: number
+      name: vulnerable_assets
+      label: People and Assets Potentially Affected
+      hint: List the groups, buildings, or systems most exposed — for example, ground-floor operations or riverside storage.
+      type: text
       options: []
       required: false
     - id: 10
-      name: natural_hazard_risk_area_other_impact
-      label: natural_hazard_risk_area_other_impact
-      hint: null
-      type: number
+      name: existing_controls
+      label: Existing Controls and Mitigations
+      hint: Describe current measures such as drainage, retrofits, defensible space, or emergency plans.
+      type: text
       options: []
       required: false
     - id: 11
-      name: natural_hazard_risk_area_other_impact_scale
-      label: natural_hazard_risk_area_other_impact_scale
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: risk_rating
+      label: Overall Risk Rating
+      hint: Select the overall risk level combining likelihood and impact.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: true
     - id: 12
-      name: natural_hazard_risk_notes
-      label: natural_hazard_risk_notes
-      hint: null
+      name: recommended_actions
+      label: Recommended Actions
+      hint: List priority actions to reduce risk, such as mitigation projects, training, or further study.
       type: text
       options: []
       required: false
     - id: 13
-      name: natural_hazard_risk_notes_other
-      label: natural_hazard_risk_notes_other
-      hint: null
-      type: text
+      name: review_date
+      label: Next Review Date
+      hint: Select when this assessment should be reviewed or updated.
+      type: date
       options: []
       required: false
     - id: 14
-      name: natural_hazard_risk_type_other
-      label: natural_hazard_risk_type_other
-      hint: null
-      type: text
+      name: disclaimer_note
+      label: Assessment Scope Note
+      hint: This is an internal planning tool based on available information at the time. It is not a certified engineering or hazard forecast.
+      type: note
       options: []
       required: false

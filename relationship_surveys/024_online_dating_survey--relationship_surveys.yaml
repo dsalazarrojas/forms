@@ -1,223 +1,185 @@
 inputSchema:
   type: object
   properties:
-    title: online_dating_survey
+    title: Online Dating Habits and Preferences Survey
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: age_group
+      label: Age Group
+      hint: Choose the range that applies to you, or prefer not to say.
+      type: select_one
+      options:
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55 or older
+      - Prefer not to say
+      required: true
     - id: 2
-      name: question1
-      label: who_uses_dating_apps
-      hint: null
+      name: gender
+      label: Gender
+      hint: How do you describe your gender?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Woman
+      - Man
+      - Non-binary
+      - Prefer to self-describe
+      - Prefer not to say
+      required: true
     - id: 3
-      name: question2
-      label: why_dating_apps
-      hint: null
+      name: location_type
+      label: Area You Live In
+      hint: What kind of area do you live in?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Large city
+      - Small city or town
+      - Suburban area
+      - Rural area
+      required: true
     - id: 4
-      name: question3
-      label: dating_app_experience
-      hint: null
-      type: select_multiple
+      name: relationship_status
+      label: Relationship Status
+      hint: Choose the option that best describes you.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Single
+      - In a relationship
+      - Married
+      - Separated or divorced
+      - Widowed
+      - Prefer not to say
+      required: true
     - id: 5
-      name: question4
-      label: how_dating_app
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: question5
-      label: mobile_friendly
-      hint: null
+      name: used_dating_apps
+      label: Have You Ever Used Online Dating Apps or Websites?
+      hint: Include any dating service you have used in the past.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Not sure
+      required: true
+    - id: 6
+      name: dating_app_frequency
+      label: How Often Do You Use Dating Apps?
+      hint: Optional - only if you currently use dating apps.
+      type: select_one
+      options:
+      - Daily
+      - A few times a week
+      - A few times a month
+      - Rarely
+      - Not currently using
       required: false
     - id: 7
-      name: question6
-      label: survey_completed
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: question7
-      label: age_range
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: question8
-      label: age_range_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: question9
-      label: gender
-      hint: null
+      name: why_use_dating_apps
+      label: Why Do You Use Dating Apps? - Select All That Apply
+      hint: Optional - choose every reason that applies.
       type: select_multiple
       options:
+      - Meet new people
+      - Look for a serious relationship
+      - Casual dating
+      - Convenience
+      - After a breakup
+      - Other
+      required: false
+    - id: 8
+      name: dating_app_experience
+      label: Overall Experience With Dating Apps
+      hint: Optional - how would you describe your experience?
+      type: select_one
+      options:
+      - Positive
+      - Mixed
+      - Negative
+      - No strong opinion
+      required: false
+    - id: 9
+      name: how_you_use_apps
+      label: How Do You Use Dating Apps? - Select All That Apply
+      hint: Optional - choose every way you use them.
+      type: select_multiple
+      options:
+      - Swiping or browsing daily
+      - Messaging matches
+      - Going on dates with matches
+      - Video or phone calls first
+      - Other
+      required: false
+    - id: 10
+      name: mobile_friendly
+      label: Are Dating Apps Easy to Use on Your Phone?
+      hint: Optional - your view on how well they work on mobile.
+      type: select_one
+      options:
       - 'Yes'
       - 'No'
+      - Not sure
       required: false
     - id: 11
-      name: question10
-      label: location
-      hint: null
+      name: how_met_recent_partner
+      label: How Did You Most Recently Meet a Partner or Date?
+      hint: Optional - choose the closest match, or say you have not met anyone.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Online dating app or website
+      - Through friends or family
+      - At work or school
+      - Social event or hobby
+      - In person by chance
+      - Have not met anyone recently
+      - Other
       required: false
     - id: 12
-      name: question11
-      label: relationship_status
-      hint: null
+      name: dating_frequency
+      label: How Often Do You Currently Go on Dates?
+      hint: Optional - choose the option that best describes you.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Several times a week
+      - Weekly
+      - A few times a month
+      - Rarely
+      - Not dating right now
       required: false
     - id: 13
-      name: question12
-      label: how_long_relationship
-      hint: null
+      name: have_children
+      label: Do You Have Children?
+      hint: Choose the option that applies to you.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - Prefer not to say
+      required: true
     - id: 14
-      name: question13
-      label: how_dating
-      hint: null
+      name: looking_for
+      label: What Are You Looking For Right Now?
+      hint: Optional - what kind of connection you are open to.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - A serious relationship
+      - Casual dating
+      - Friends first
+      - Not sure yet
+      - Other
       required: false
     - id: 15
-      name: question13
-      label: how_dating
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: location_notes
+      label: Location Notes
+      hint: Optional - anything about how where you live affects your dating life.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: question14
-      label: have_children
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: question15
-      label: have_children_other
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional - anything else you would like to share about online dating.
       type: text
       options: []
-      required: false
-    - id: 18
-      name: question16
-      label: how_dating_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: question17
-      label: relationship
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: question18
-      label: relationship_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: question19
-      label: how_long_relationship_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: question20
-      label: dating_frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: question21
-      label: how_meet_partner
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: question22
-      label: how_meet_partner_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: question23
-      label: how_find_partner
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 26
-      name: question24
-      label: question24
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

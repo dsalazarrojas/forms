@@ -1,39 +1,36 @@
-# lease_policy_understanding_survey - Help Guide
+# Lease Policy Understanding Survey - Help Guide
+
 ## Purpose
-This form is designed to collect information about lease policies. It is used to gather data on various aspects of leases, including survey title, questions, landlord name, tenant name, lease start and end dates, lease policy URL, rent amount, lease term length, lease term unit, and lease term type.
+This survey records whether a tenant was walked through the key sections of their lease policy — rent and late fees, maintenance duties, notice periods, deposit terms, house rules, and utilities — and how well they understood what they reviewed. It is completed together by the tenant and the landlord or property manager, usually at lease signing or move-in. The result protects both sides: tenants get a chance to ask questions before committing, and property managers have a dated record of what was explained.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter a title for the survey in the "Survey Title" field.
-2. Select the relevant questions from the list provided in the "Survey Questions" field.
-3. Enter the name of the landlord in the "Landlord Name" field.
-4. Enter the name of the tenant in the "Tenant Name" field.
-5. Enter the start date of the lease in the "Lease Start Date" field.
-6. Enter the end date of the lease in the "Lease End Date" field.
-7. Enter the URL of the lease policy in the "Lease Policy URL" field.
-8. Enter the total rent amount for the lease in the "Rent Amount" field.
-9. Enter the length of the lease term in the "Lease Term Length" field.
-10. Select the unit of the lease term from the options provided in the "Lease Term Unit" field.
-11. Select the type of lease term from the options provided in the "Lease Term Type" field.
-12. Enter a description of the lease term in the "Lease Term Description" field.
+1. Enter the property address, tenant name, and (optionally) the landlord or property manager's name.
+2. Fill in the lease start date, end date (if fixed-term), monthly rent, and term length and type.
+3. Paste the link to the full written lease or policy document so the tenant can reread it later.
+4. Tick every policy topic that was actually reviewed with the tenant — only tick sections that were genuinely discussed.
+5. Ask the tenant to choose the understanding confirmation that matches their honest state: understood, has questions, or needs more time.
+6. Note any special clauses you discussed, then submit.
 
 ## Field-by-Field Explanation
 
-* **Survey Title** (`survey_title`, text, required/optional): Enter a title for the survey.
-* **Survey Questions** (`survey_questions`, select_multiple, required/optional): Select the questions that apply to the survey.
-* **Landlord Name** (`landlord_name`, text, required/optional): Enter the name of the landlord.
-* **Tenant Name** (`tenant_name`, text, required/optional): Enter the name of the tenant.
-* **Lease Start Date** (`lease_start_date`, date, required/optional): Enter the start date of the lease.
-* **Lease End Date** (`lease_end_date`, date, required/optional): Enter the end date of the lease.
-* **Lease Policy URL** (`lease_policy_url`, text, required/optional): Enter the URL of the lease policy.
-* **Rent Amount** (`rent_amount`, number, required/optional): Enter the total rent amount for the lease.
-* **Lease Term Length** (`lease_term_length`, number, required/optional): Enter the length of the lease term.
-* **Lease Term Unit** (`lease_term_unit`, select_one, required/optional): Select the unit of the lease term.
-* **Lease Term Type** (`lease_term_type`, select_multiple, required/optional): Select the type of lease term.
-* **Lease Term Description** (`lease_term_description`, text, required/optional): Enter a description of the lease term.
+* **Property Address**: Identifies the rental unit the lease and this review refer to.
+* **Tenant Name**: The person whose understanding is being confirmed.
+* **Landlord or Property Manager Name**: Optional. Who conducted the walkthrough on the owner's side.
+* **Lease Start Date**: First day of the tenancy.
+* **Lease End Date**: Last day for a fixed-term lease; leave blank for month-to-month arrangements.
+* **Monthly Rent Amount**: The recurring rent figure, excluding one-time deposits and fees.
+* **Lease Term Length**: How long the fixed term runs, as a number.
+* **Lease Term Unit**: Whether the term length is counted in months or years.
+* **Lease Term Type**: Whether the lease ends cleanly, auto-renews, or continues month-to-month.
+* **Lease Policy Document Link**: Where the tenant can access the complete written policy.
+* **Policy Topics Reviewed With Tenant**: Required multi-select of the sections actually covered in the walkthrough.
+* **Tenant Understanding Confirmation**: Required. The tenant's own assessment — never select "understand" on the tenant's behalf.
+* **Special Conditions or Notes**: Optional space for clauses unique to this tenancy.
 
-## Tips
-* Make sure to fill out all required fields before submitting the form.
-* Double-check the accuracy of the information you enter in each field.
-* If you are unsure about any of the fields, consult with the relevant parties or seek guidance from a knowledgeable person.
+## Before publishing
+
+- This record shows what was discussed and understood; it is not legal advice and does not replace reading the actual lease document.
+- Local landlord-tenant law controls regardless of what was reviewed here — do not present this survey as proof of legal compliance.
+- If the tenant selects "I Have Questions" or "I Need More Time," pause the signing process and schedule a follow-up before move-in.
+- Keep the completed survey with the executed lease so both parties can reference it if a dispute about notice periods, fees, or deposit terms arises later.

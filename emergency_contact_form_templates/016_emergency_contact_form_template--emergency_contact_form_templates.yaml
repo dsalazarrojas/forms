@@ -12,115 +12,85 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_contact_form_template
+    title: Emergency Contact Information Form
     pages:
     - id: 1
-      name: owner_name
-      label: Emergency Contact Name
-      hint: null
+      name: individual_name
+      label: Your Full Name
+      hint: The person this emergency contact record belongs to.
       type: text
       options: []
       required: true
     - id: 2
-      name: owner_phone
-      label: Owner Phone
-      hint: null
+      name: individual_phone
+      label: Your Phone Number
+      hint: Your primary phone number. This is for staff to reach you.
       type: text
       options: []
       required: true
     - id: 3
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
-      type: text
+      name: individual_email
+      label: Your Email Address
+      hint: An email where you can be reached, if one is available.
+      type: email
       options: []
       required: false
     - id: 4
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
+      name: street_address
+      label: Your Street Address
+      hint: Your home or primary address. Some services need this on file.
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: owner_email
-      label: Owner Email
-      hint: null
+      name: city_state_zip
+      label: City, State, ZIP
+      hint: Your city, state, and ZIP code.
       type: text
       options: []
       required: false
     - id: 6
-      name: emergency_contact_relationship
-      label: Relationship
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: The person we should call first in an emergency. Choose someone close to you, not yourself.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: emergency_contact_note
-      label: Emergency Contact Note
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: The contact's primary phone number. Include the area code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: emergency_contact_category
-      label: Emergency Contact Category
-      hint: null
+      name: emergency_contact_relationship
+      label: Relationship to You
+      hint: How this person is related to you - spouse, parent, friend, sibling.
       type: select_one
       options:
-      - Fire
-      - Police
-      - Medical
+      - Spouse or partner
+      - Parent
+      - Child
+      - Sibling
+      - Other relative
+      - Friend
+      - Other
       required: false
     - id: 9
-      name: emergency_contact_additional_info
-      label: Emergency Contact Additional Info
-      hint: null
+      name: emergency_contact_note
+      label: Emergency Contact Notes
+      hint: Anything staff should know, such as the best time to reach this person.
       type: text
       options: []
       required: false
     - id: 10
-      name: category
-      label: Category
-      hint: null
+      name: medical_designation
+      label: Who Should Be Contacted First?
+      hint: The priority order staff should use when contacting your people and services.
       type: select_one
       options:
-      - Business
-      - Residential
-      required: true
-    - id: 11
-      name: emergency_contact_address
-      label: Emergency Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: emergency_contact_city
-      label: Emergency Contact City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: emergency_contact_state
-      label: Emergency Contact State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: emergency_contact_zip
-      label: Emergency Contact Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: emergency_contact_relationship
-      label: Relationship
-      hint: null
-      type: text
-      options: []
+      - Emergency contact first
+      - Call 911 first, then my contact
+      - Contact my family member first
       required: false

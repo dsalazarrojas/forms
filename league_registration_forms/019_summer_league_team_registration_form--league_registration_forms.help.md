@@ -1,68 +1,40 @@
 # Summer League Team Registration Form - Help Guide
+
 ## Purpose
-The Summer League Team Registration Form is designed to collect information about your team for the summer league. This form helps us understand your team's details, including their name, contact information, coaches, players, division, and practice schedule.
+
+This form is used by team representatives to register their team for the summer league. It collects the team name, the contact person and coach, the division and skill level, and practice preferences. The league office uses this information to place the team, schedule games and practices, and communicate with the right people.
 
 ## How To Complete This Form
 
-1. **Team Name**: Enter your team's name in this text field.
-2. **Team Contact**: Enter your team's contact person's name and contact information for communication purposes (optional).
-3. **Team Email**: Enter your team's email address (optional).
-4. **Team Coaches**: Select your team's coaches from the list of options.
-5. **Team Players**: Select your team's players from the list of options.
-6. **Team Division**: Select your team's division from the list of options.
-7. **Team Level**: Select your team's level from the list of options.
-8. **Practice Field**: Select the field where your team will practice from the list of options.
-9. **Division Level**: Select your team's division level from the list of options.
-10. **Practice Schedule**: Select your team's practice schedule from the list of options.
-11. **Team Description**: Write a brief description of your team.
-12. **Team Image**: Upload a team image (optional).
-13. **Practice Date**: Enter the date of your team's practice (optional, but required for practice schedule planning).
-14. **Practice Time**: Enter the time of your team's practice (optional, but required for practice schedule planning).
-15. **Practice Duration**: Enter the duration of your team's practice (optional, but required for practice schedule planning).
-16. **Division**: Select your team's division from the list of options (note: this field might be redundant with "Team Division").
-17. **Division Level**: Select your team's division level from the list of options (note: this field might be redundant with "Team Level" and "Division").
-18. **Practice Field Type**: Select the type of field where your team will practice from the list of options.
-19. **Division Field**: Select the field where your team will practice from the list of options (note: this field might be redundant with "Practice Field" and "Division Level Field").
-20. **Division Level Field**: Select the level of field where your team will practice from the list of options (note: this field might be redundant with "Division Level" and "Team Level").
-21. **Practice Time**: Select the time of your team's practice from the list of options.
-22. **Division Time**: Select your team's division time from the list of options (note: this field might be redundant with "Practice Time" and "Division Level Time").
-23. **Division Field Type**: Select the type of field where your team will practice from the list of options (note: this field might be redundant with "Practice Field Type" and "Division Level Field Type").
-24. **Division Level Time**: Select your team's division level time from the list of options (note: this field might be redundant with "Practice Time" and "Division Level Field Time").
-25. **Division Field Time**: Select the time of your team's practice from the list of options (note: this field might be redundant with "Practice Time" and "Division Level Field Time").
-26. **Division Level Field Type**: Select the type of field where your team will practice from the list of options (note: this field might be redundant with "Practice Field Type" and "Division Level Field Type").
+1. Fill in all required fields, which are marked as "required".
+2. Use the contact person's details, since league communications go to them.
+3. Choose the division and skill level honestly so teams are placed fairly.
+4. Select a preferred practice day and time; the league will confirm the final schedule.
 
 ## Field-by-Field Explanation
 
-* **Team Name** (id: 1, **Team Name**, Text, Required): Enter the name of your team.
-* **Team Contact** (id: 2, **Team Contact**, Text, Optional): Enter your team's contact person's name and contact information for communication purposes.
-* **Team Email** (id: 3, **Team Email**, Email, Optional): Enter your team's email address.
-* **Team Coaches** (id: 4, **Team Coaches**, Select Multiple, Optional): Select your team's coaches from the list of options.
-* **Team Players** (id: 5, **Team Players**, Select Multiple, Optional): Select your team's players from the list of options.
-* **Team Division** (id: 6, **Team Division**, Select One, Optional): Select your team's division from the list of options.
-* **Team Level** (id: 7, **Team Level**, Select One, Optional): Select your team's level from the list of options.
-* **Practice Field** (id: 8, **Practice Field**, Select One, Optional): Select the field where your team will practice from the list of options.
-* **Division Level** (id: 9, **Division Level**, Select One, Optional): Select your team's division level from the list of options.
-* **Practice Schedule** (id: 10, **Practice Schedule**, Select One, Optional): Select your team's practice schedule from the list of options.
-* **Team Description** (id: 11, **Team Description**, Note, Optional): Write a brief description of your team.
-* **Team Image** (id: 12, **Team Image**, Text, Optional): Upload a team image (optional).
-* **Practice Date** (id: 13, **Practice Date**, Date, Optional, Required for practice schedule planning): Enter the date of your team's practice (optional, but required for practice schedule planning).
-* **Practice Time** (id: 14, **Practice Time**, Time, Optional, Required for practice schedule planning): Enter the time of your team's practice (optional, but required for practice schedule planning).
-* **Practice Duration** (id: 15, **Practice Duration**, Number, Optional, Required for practice schedule planning): Enter the duration of your team's practice (optional, but required for practice schedule planning).
-* **Division** (id: 16, **Division**, Select One, Optional): Select your team's division from the list of options (note: this field might be redundant with "Team Division").
-* **Division Level** (id: 17, **Division Level**, Select One, Optional): Select your team's division level from the list of options (note: this field might be redundant with "Team Level" and "Division Level").
-* **Practice Field Type** (id: 18, **Practice Field Type**, Select One, Optional): Select the type of field where your team will practice from the list of options.
-* **Division Field** (id: 19, **Division Field**, Select One, Optional): Select the field where your team will practice from the list of options (note: this field might be redundant with "Practice Field" and "Division Level Field").
-* **Division Level Field** (id: 20, **Division Level Field**, Select One, Optional): Select the level of field where your team will practice from the list of options (note: this field might be redundant with "Division Level" and "Team Level").
-* **Practice Time** (id: 21, **Practice Time**, Select Multiple, Optional): Select the time of your team's practice from the list of options.
-* **Division Time** (id: 22, **Division Time**, Select Multiple, Optional): Select your team's division time from the list of options (note: this field might be redundant with "Practice Time" and "Division Level Time").
-* **Division Field Type** (id: 23, **Division Field Type**, Select One, Optional): Select the type of field where your team will practice from the list of options (note: this field might be redundant with "Practice Field Type" and "Division Level Field Type").
-* **Division Level Time** (id: 24, **Division Level Time**, Select Multiple, Optional): Select your team's division level time from the list of options (note: this field might be redundant with "Practice Time" and "Division Level Field Time").
-* **Division Field Time** (id: 25, **Division Field Time**, Select Multiple, Optional): Select the time of your team's practice from the list of options (note: this field might be redundant with "Practice Time" and "Division Level Field Time").
-* **Division Level Field Type** (id: 26, **Division Level Field Type**, Select One, Optional): Select the type of field where your team will practice from the list of options (note: this field might be redundant with "Practice Field Type" and "Division Level Field Type").
-* **Division Level Field Time** (id: 27, **Division Level Field Time**, Select Multiple, Optional): Select the time of your team's practice from the list of options (note: this field might be redundant with "Practice Time" and "Division Level Field Time").
+* **Team Name** (`team_name`, `text`, required): The name your team will use in the league.
+* **Team Contact Person** (`contact_person`, `text`, required): Name of the person who will handle league communications.
+* **Contact Phone** (`contact_phone`, `text`, required): Best phone number for league communications.
+* **Contact Email** (`contact_email`, `email`, required): Best email address for league communications.
+* **Head Coach Name** (`coach_name`, `text`, required): Full name of the team's head coach.
+* **Coach Email** (`coach_email`, `email`, optional): Email for the coach, if different from the team contact.
+* **Team Division** (`team_division`, `select_one`, required): The division your team is registering for (men's, women's, or co-ed).
+* **Skill Level** (`skill_level`, `select_one`, required): The level that best describes your team's play.
+* **Preferred Practice Day** (`preferred_practice_day`, `select_one`, required): The day your team would prefer to practice.
+* **Preferred Practice Time** (`preferred_practice_time`, `select_one`, required): The time of day your team prefers to practice.
+* **Preferred Practice Location** (`preferred_practice_location`, `text`, optional): The field or facility your team would prefer, if known.
+* **Expected Number Of Players** (`roster_size`, `number`, required): How many players you expect to have on the roster.
+* **Uniform Color** (`uniform_color`, `text`, optional): Preferred uniform color, subject to availability.
+* **Special Requests Or Notes** (`special_requests`, `text`, optional): Any accommodations, scheduling conflicts, or notes for the league office.
 
 ## Tips
 
-* Make sure to fill out all the required fields.
-* Double-check your team's details for accuracy.
-* If you're unsure about any field, contact us for assistance.
+* Provide a contact person who will answer calls and emails throughout the season.
+* Register early, since divisions may fill up before the deadline.
+* Be realistic about your skill level so the league can place your team fairly.
+* Note any scheduling conflicts in the special requests field so the league can avoid them.
+
+## Before Publishing
+
+Before you make this form live, state the registration fee, payment deadline, and whether submission reserves a spot or simply places the team on a waitlist. If the league is open to minors, confirm that age eligibility is checked and that a parent or guardian consents to the registration. The league reserves the right to adjust the division placement based on roster experience. This form collects team and coach contact details; store them securely and use them only for league administration.

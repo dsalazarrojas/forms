@@ -1,6 +1,6 @@
 # Art Workshop Registration Form WorldPay UK Payment Form - Help Guide
 ## Purpose
-This form is for registering participants for an art workshop. Please fill out the form accurately and completely to ensure your registration is processed correctly.
+This form registers participants for an art workshop and collects payment through WorldPay UK. Attendees provide their contact details, choose the workshop, date, and time they want, and pick their materials and refreshments options. The form calculates the fees and VAT and captures the payment method and card details needed to complete the booking.
 
 ## How To Complete This Form
 1. Fill out the form with your personal information, including your name, email, phone number, and emergency contact information.
@@ -49,4 +49,11 @@ This form is for registering participants for an art workshop. Please fill out t
 * Please fill out the form accurately and completely to ensure your registration is processed correctly.
 * If you have any accessibility needs, please provide a brief description to ensure we can provide the necessary accommodations.
 * Please review and agree to the terms and conditions before proceeding with your registration.
-* If you have any questions or concerns, contact us at [insert contact information].
+* If you have any questions or concerns, contact the workshop organizer using the details on your booking confirmation or the event page.
+
+## Before Publishing
+* Confirm the Workshop Selection list, dates, and times match your actual class schedule, and that capacity limits are checked so you do not overbook a session.
+* Verify the fee and VAT calculations are correct for your pricing and that the card data is processed by a PCI-compliant payment provider (such as WorldPay) - never collect or store full card numbers in this form yourself.
+* Check that your terms and conditions, cancellation policy, and data protection wording are specific to your workshop and reviewed with the appropriate party; this form is not legal advice.
+* Set the accessibility needs option to capture real accommodations (the current form asks yes/no), and decide in advance how you will fulfil accessibility details requests.
+* Confirm the country list matches where you actually offer workshops and how you invoice participants.

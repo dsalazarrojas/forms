@@ -1,49 +1,29 @@
-# team_practice_session_booking_form - Help Guide
+# Team Practice Session Booking Form - Help Guide
 ## Purpose
-The team practice session booking form is designed for teams to book and manage their practice sessions. This form helps the team and coaches to gather important information about the practice session, such as date, time, location, and other relevant details.
+This form books a practice session for a sports team at a training facility or field. It is used by coaches and team managers to reserve time, specify the sport and team size, and communicate facility needs. The submission lets the venue confirm availability and prepare the space for the session.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the form fields as instructed below.
-2. Ensure you provide all required fields (indicated by *) are filled out.
-3. Review your form before submitting it for accuracy and completeness.
+Enter the team name and the responsible coach or manager's contact details. Select the sport and team level, enter the expected number of players, and provide the preferred facility and date. Choose the start and end times, select any additional facilities needed, describe the session focus, and add any other notes before submitting.
 
 ## Field-by-Field Explanation
-
-* **Team Practice Session Booking Form** (text, required): A text field for the team to provide a brief description of their practice session.
-* **Start Date** (date, required): The date of the practice session.
-* **Start Time** (time, required): The start time of the practice session (am or pm).
-* **End Date** (date, required): The end date of the practice session.
-* **End Time** (time, required): The end time of the practice session.
-* **Duration in Minutes** (number, required): The length of the practice session in minutes.
-* **Team Size** (number, optional): The number of team members attending the practice session.
-* **Practice Facilities** (select multiple, optional): Select the facilities that the team will be using during the practice session (field, field, other).
-* **Coach Name** (text, required): The name of the coach or instructor leading the practice session.
-* **Coach Email** (email, required): The email address of the coach or instructor.
-* **Coach Phone** (text, required): The phone number of the coach or instructor.
-* **Notes** (note, optional): Additional notes or comments about the practice session.
-* **Team Name** (text, optional): The name of the team.
-* **Team Email** (email, optional): The email address of the team.
-* **Team Phone** (text, optional): The phone number of the team.
-* **Practice Location** (text, optional): The location of the practice session.
-* **Practice Level** (select one, optional): The skill level of the practice session (beginner, intermediate, advanced).
-* **Practice Description** (text, optional): A brief description of the practice session.
-* **Practice Type** (select multiple, optional): Select the type of practice session (soccer, hockey, basketball).
-* **Start Time Am/Pm** (select one, optional): Select the am or pm of the practice session start time.
-* **Team Practice Time Zone** (select multiple, optional): Select the time zone of the practice session (field, Other).
-* **Team Practice Time Zone Option** (text, optional): Additional time zone information.
-* **Practice Days** (select multiple, optional): Select the days of the practice session (field, Other).
-* **Practice Days Option 1** (text, optional): Additional practice days information.
-* **Practice Days Option 2** (text, optional): Additional practice days information.
-* **Practice Days Option 3** (text, optional): Additional practice days information.
-* **Practice Days Option 4** (text, optional): Additional practice days information.
-* **Practice Days Option 5** (text, optional): Additional practice days information.
-* **Practice Days Option 6** (text, optional): Additional practice days information.
+* **Team Name** (`team_name`, text, required): Name of the team booking the session.
+* **Coach or Manager Name** (`coach_name`, text, required): Person responsible for the booking and day-of contact.
+* **Coach Email** (`coach_email`, email, required): Where confirmation is sent.
+* **Coach Phone** (`coach_phone`, text, optional): For day-of coordination.
+* **Sport** (`sport_type`, select_one, required): Which sport the session is for.
+* **Preferred Facility or Location** (`practice_location`, text, required): Field, court, or training area requested.
+* **Team Level** (`practice_level`, select_one, required): Competitive tier — helps staff allocate appropriate space.
+* **Number of Players Attending** (`team_size`, number, required): Expected attendance; used for capacity and safety planning.
+* **Practice Date** (`practice_date`, date, required): Date of the session.
+* **Start Time** (`start_time`, time, required): When the session begins.
+* **End Time** (`end_time`, time, required): When the session ends.
+* **Facilities Needed** (`facilities_needed`, select_multiple, optional): Additional spaces or equipment.
+* **Session Focus** (`practice_focus`, text, optional): What the team will work on (drills, scrimmage, etc.).
+* **Additional Notes** (`additional_notes`, text, optional): Other requests or context.
 
 ## Tips
+* Allow buffer time before and after your session for setup and warm-up — back-to-back bookings may not leave room for it.
+* Include accurate player counts so the facility can assign a space that meets your needs without overcrowding.
 
-* Please ensure that all required fields are filled out before submitting the form.
-* Be as detailed as possible when filling out the form to ensure accurate and complete information.
-* If you are unsure about any field, please ask your coach or instructor for guidance.
-* This form is for team practice session booking purposes only. If you have any other booking requests, please use the appropriate form for that purpose.
+## Before publishing
+Update the sport, facility, and level options to match your actual offerings and display hours, rates, cancellation and no-show policies, and any insurance or supervision requirements alongside this form. Confirm that requested times align with facility availability before sending a final confirmation. Do not imply that submission guarantees the requested slot — describe your approval workflow.

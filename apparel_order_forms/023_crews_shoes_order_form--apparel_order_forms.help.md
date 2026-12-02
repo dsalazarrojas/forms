@@ -1,45 +1,26 @@
-<thinking>
-To ensure consistency and accuracy, I'll need to understand the context and purpose of the form. The "crews_shoes_order_form" form appears to be a straightforward data collection form for ordering shoes. It seems to gather information from employees, which might include their preferences or requirements for shoes. The form includes fields for employee selection, size, quantity, shoe type, color, order date, order time, and notes. However, I'll review the form structure and field explanations to provide a clear and accurate help guide.
+# Crew Shoes Order Form - Help Guide
 
-Given the structure, I'll focus on the following fields:
-- **Employee** (employee, select_multiple, required: false): This field is likely to collect information about which employees are involved in the shoe order. The options seem to be binary, where an employee is either "Yes" or "No". This field might be for selecting employees who will receive the ordered shoes.
-- **Size** (size, number, required: false): This field is for specifying the size of the shoes ordered. Employees might be able to choose their preferred size.
-- **Quantity** (quantity, number, required: false): This field is to determine the number of shoes each employee wants to order.
-- **Shoe Type** (shoe_type, select_one, required: false): This field might be for selecting the type of shoe ordered, with options being either "Yes" or "No" for different types of shoes.
-- **Color** (color, select_multiple, required: false): This field is for choosing the color of the shoes ordered. Employees can select multiple colors.
-- **Order Date** (order_date, date, required: false): This field is for recording the date when the order was placed.
-- **Order Time** (order_time, time, required: false): This field might be for noting the time of the order, though it's not entirely clear without further context.
-- **Note** (note, note, required: false): This field is for any additional notes or comments regarding the order.
-
-Given this understanding, I'll create the help guide based on the provided YAML structure and field explanations.
-
-
-# crews_shoes_order_form - Help Guide
 ## Purpose
-The crews_shoes_order_form is a data collection form for ordering shoes. It's designed to gather information from employees about their shoe preferences or requirements.
+
+This form collects crew shoe orders so a coordinator can purchase and distribute the correct sizes and models. It is used by employees to request work-appropriate non-slip shoes and by supervisors or purchasing staff to consolidate orders and track fulfillment.
 
 ## How To Complete This Form
-To fill out this form, follow these steps:
-1. Select the employees who will receive the ordered shoes by choosing "Yes" or "No" for each employee.
-2. Choose the size of the shoes you wish to order.
-3. Specify the number of shoes you want to order for each employee.
-4. Select the type of shoes you want to order, with options for different types.
-5. Choose the colors of the shoes you wish to order. You can select multiple colors.
-6. Record the date and time of the order.
-7. Add any additional notes or comments about the order.
+
+Check the approved shoe list and sizing chart before you order, then complete one submission per person or consolidated order per location according to your manager's instructions. Select the exact model, size, and color, double-check the quantity, and add any delivery or billing notes so the coordinator does not need to follow up.
 
 ## Field-by-Field Explanation
-- **Employee** (select_multiple, required: false): Select the employees who will receive the ordered shoes by choosing "Yes" or "No".
-- **Size** (number, required: false): Specify the size of the shoes ordered.
-- **Quantity** (number, required: false): Choose the number of shoes each employee wants to order.
-- **Shoe Type** (select_one, required: false): Select the type of shoes ordered, with options for different types.
-- **Color** (select_multiple, required: false): Choose the colors of the shoes ordered. You can select multiple colors.
-- **Order Date** (date, required: false): Record the date when the order was placed.
-- **Order Time** (time, required: false): Note the time of the order, though this field's purpose might be clearer with additional context.
-- **Note** (note, required: false): Add any additional notes or comments regarding the order.
 
-## Tips
-- Please ensure that you select the correct employees, sizes, and quantities for the ordered shoes.
-- Double-check your selections for shoe type and color to ensure accuracy.
-- Be specific when recording the order date and time.
-- Use the note field for any additional information that might be helpful for the order process.
+- **Employee Full Name** (`employee_name`, text, required): Person the shoes are for, as listed on the schedule.
+- **Work Email** (`employee_email`, email, required): Receives the order confirmation and any follow-up questions.
+- **Department or Location** (`department`, text, optional): Helps sort bulk orders by team or site.
+- **Shoe Model** (`shoe_model`, select_one, required): Approved non-slip model for your role.
+- **Shoe Size** (`shoe_size`, select_one, required): US shoe size. Use the chart to convert from other sizing systems.
+- **Shoe Width** (`shoe_width`, select_one, optional): Leave at Regular if you have no width preference.
+- **Color** (`shoe_color`, select_one, required): Allowed color per dress code.
+- **Quantity** (`quantity`, number, required): Pairs requested now, typically one unless a replacement pair is authorized.
+- **Order Date** (`order_date`, date, required): Date of this request for cutoff tracking.
+- **Special Instructions** (`special_notes`, text, optional): Half-size conversions, delivery location, or cost-center information.
+
+## Before Publishing
+
+Replace the sample shoe models, colors, and sizes with your actual catalog and sizing chart, and clarify who pays, return or exchange rules, and delivery timelines. Set an order cutoff and confirm fulfillment responsibility so employees know when to expect shoes. Keep payment information out of this form and route it through your approved purchasing workflow instead.

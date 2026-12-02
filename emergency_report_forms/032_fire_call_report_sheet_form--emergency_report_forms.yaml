@@ -4,208 +4,141 @@ inputSchema:
     title: Fire Call Report Sheet Form
     pages:
     - id: 1
-      name: fire_call_date
-      label: Fire Call Date
-      hint: null
+      name: incident_number
+      label: Incident or Call Number
+      hint: The dispatch or run number assigned to this call, if available.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: incident_date
+      label: Incident Date
+      hint: The date of the incident.
       type: date
       options: []
-      required: false
-    - id: 2
-      name: fire_station
-      label: Fire Station
-      hint: null
-      type: select_one
-      options:
-      - Fire Station 1
-      - Fire Station 2
-      - Fire Station 3
-      required: false
+      required: true
     - id: 3
-      name: engine_company
-      label: Engine Company
-      hint: null
-      type: select_multiple
-      options:
-      - Engine 1
-      - Engine 2
-      - Engine 3
-      required: false
+      name: incident_time
+      label: Incident Time
+      hint: The time the alarm was received.
+      type: time
+      options: []
+      required: true
     - id: 4
-      name: fire_department
-      label: Fire Department
-      hint: null
-      type: select_one
-      options:
-      - Fire Department 1
-      - Fire Department 2
-      required: false
-    - id: 5
       name: incident_type
       label: Incident Type
-      hint: null
+      hint: The kind of incident the department responded to.
       type: select_one
       options:
       - Fire
+      - Medical assist
       - Rescue
-      - Medical
-      required: false
-    - id: 6
-      name: incident_status
-      label: Incident Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 7
-      name: incident_details
-      label: Incident Details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
+      - Hazardous materials
+      - Other
+      required: true
+    - id: 5
       name: incident_location
       label: Incident Location
-      hint: null
-      type: select_one
-      options:
-      - Location 1
-      - Location 2
-      - Location 3
-      required: false
-    - id: 9
-      name: reporting_officer_name
-      label: Reporting Officer Name
-      hint: null
+      hint: The full address or cross streets of the incident.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: units_dispatched
+      label: Units Dispatched
+      hint: The units and apparatus that responded, for example Engine 1, Ladder 2.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: fire_station
+      label: Responding Station
+      hint: The station that the responding units came from.
+      type: select_one
+      options:
+      - Station 1
+      - Station 2
+      - Station 3
+      required: true
+    - id: 8
+      name: officer_in_charge
+      label: Officer in Charge
+      hint: The officer supervising the response.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: reporting_officer
+      label: Reporting Officer
+      hint: The person completing this report.
+      type: text
+      options: []
+      required: true
     - id: 10
       name: reporting_officer_number
-      label: Reporting Officer Number
-      hint: null
-      type: number
+      label: Reporting Officer Badge or ID Number
+      hint: Optional. The badge or identification number of the reporting officer.
+      type: text
       options: []
       required: false
     - id: 11
-      name: reporting_date
-      label: Reporting Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: reporting_time
-      label: Reporting Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: incident_time
-      label: Incident Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: reporting_unit
-      label: Reporting Unit
-      hint: null
-      type: select_one
-      options:
-      - Unit 1
-      - Unit 2
-      - Unit 3
-      required: false
-    - id: 15
-      name: reporting_officer_notes
-      label: Reporting Officer Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: incident_notes
-      label: Incident Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: fire_callsheet_number
-      label: Fire Call Sheet Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: unit_status
-      label: Unit Status
-      hint: null
-      type: select_one
-      options:
-      - Available
-      - Busy
-      required: false
-    - id: 19
-      name: officer_in_charge
-      label: Officer in Charge
-      hint: null
-      type: select_one
-      options:
-      - Officer 1
-      - Officer 2
-      - Officer 3
-      required: false
-    - id: 20
-      name: unit_location
-      label: Unit Location
-      hint: null
-      type: select_one
-      options:
-      - Location 1
-      - Location 2
-      - Location 3
-      required: false
-    - id: 21
-      name: incident_date
-      label: Incident Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: incident_time
-      label: Incident Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: incident_reported
-      label: Incident Reported
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 24
       name: incident_status
       label: Incident Status
-      hint: null
+      hint: The final status of the incident.
       type: select_one
       options:
-      - Active
+      - Controlled
+      - Contained
+      - Under investigation
       - Resolved
+      required: true
+    - id: 12
+      name: injuries
+      label: Injuries or Casualties
+      hint: Whether anyone was hurt during the incident.
+      type: select_one
+      options:
+      - None
+      - Civilian injuries
+      - Firefighter injuries
+      - Fatalities
+      required: true
+    - id: 13
+      name: property_impact
+      label: Property Impact
+      hint: Optional. The degree of damage to property.
+      type: select_one
+      options:
+      - No damage
+      - Minor damage
+      - Major damage
+      - Total loss
       required: false
-    - id: 25
-      name: incident_reported_by
-      label: Incident Reported By
-      hint: null
+    - id: 14
+      name: cause
+      label: Suspected Cause
+      hint: Optional. A brief description of the suspected cause, if known.
       type: text
       options: []
       required: false
+    - id: 15
+      name: narrative
+      label: Incident Narrative
+      hint: A chronological summary of the call, the response, and the outcome.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: signature
+      label: Reporting Officer Signature
+      hint: Type your full name to confirm the report is accurate.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: signature_date
+      label: Date Completed
+      hint: The date the report is completed.
+      type: date
+      options: []
+      required: true

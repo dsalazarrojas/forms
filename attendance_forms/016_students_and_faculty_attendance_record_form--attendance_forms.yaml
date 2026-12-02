@@ -4,85 +4,71 @@ inputSchema:
     title: Students And Faculty Attendance Record Form
     pages:
     - id: 1
-      name: student_name
-      label: Student Name
-      hint: null
+      name: person_role
+      label: Person Type
+      hint: Whether this attendance record is for a student or a faculty member.
+      type: select_one
+      options:
+      - Student
+      - Faculty
+      required: true
+    - id: 2
+      name: attendee_name
+      label: Attendee Name
+      hint: Full name of the student or faculty member being recorded.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: student_id
-      label: Student ID
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 3
+      name: attendee_id
+      label: Student or Faculty ID
+      hint: ID number of the attendee, as shown on their school ID card.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: attendance_date
       label: Attendance Date
-      hint: null
+      hint: The date this attendance record applies to.
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 5
       name: attendance_status
       label: Attendance Status
-      hint: null
+      hint: Whether the person was present, absent, late, or excused on this date.
       type: select_one
       options:
       - Present
       - Absent
       - Late
-      required: false
-    - id: 5
-      name: faculty_name
-      label: Faculty Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Excused
+      required: true
     - id: 6
-      name: faculty_id
-      label: Faculty ID
-      hint: null
-      type: number
+      name: course_or_subject
+      label: Course or Subject
+      hint: Class or subject this attendance record is for, if applicable.
+      type: text
       options: []
       required: false
     - id: 7
-      name: attendance_date
-      label: Attendance Date
-      hint: null
-      type: date
+      name: contact_email
+      label: Contact Email
+      hint: Email address to notify about this attendance record, if needed.
+      type: email
       options: []
       required: false
     - id: 8
-      name: attendance_status
-      label: Attendance Status
-      hint: null
-      type: select_one
-      options:
-      - Present
-      - Absent
-      - Late
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number to notify about this attendance record, if needed.
+      type: text
+      options: []
       required: false
     - id: 9
       name: notes
       label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: phone_number
-      label: Phone Number
-      hint: null
+      hint: Any additional notes about this attendance record.
       type: text
       options: []
       required: false

@@ -1,196 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: credit_application_for_business_account_form
+    title: Business Account Credit Application Form
     pages:
     - id: 1
-      name: account_information
-      label: Enter Account Information
-      hint: null
+      name: business_name
+      label: Business Legal Name
+      hint: Enter the registered legal name of your business
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: owner
-      label: Owner
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: business_entity
-      label: Business Entity
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
       name: business_entity_type
       label: Business Entity Type
-      hint: null
+      hint: Select your business structure
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: business_entity_type_id
-      label: Business Entity Type ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
+      - Sole Proprietorship
+      - Partnership
+      - LLC
+      - Corporation
+      - Nonprofit
+      - Other
+      required: true
+    - id: 3
       name: tax_id_number
       label: Tax ID Number
-      hint: null
+      hint: Enter your EIN or business tax ID (kept confidential)
       type: text
       options: []
-      required: false
-    - id: 7
-      name: tax_id_type
-      label: Tax ID Type
-      hint: null
+      required: true
+    - id: 4
+      name: business_address
+      label: Business Address
+      hint: Enter the primary business street address
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: account_type
+      label: Requested Account Type
+      hint: Select the type of account you are applying for
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Business Checking
+      - Business Savings
+      - Business Credit Line
+      - Other
+      required: true
+    - id: 6
+      name: requested_credit_limit
+      label: Requested Credit Limit
+      hint: Enter the credit amount you are requesting (numbers only)
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: payment_term_preference
+      label: Preferred Payment Terms
+      hint: Select your preferred payment schedule
+      type: select_one
+      options:
+      - Net 15
+      - Net 30
+      - Net 60
+      - Custom — specify in notes
       required: false
     - id: 8
-      name: account_type
-      label: Account Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: annual_revenue
+      label: Annual Revenue
+      hint: Approximate annual business revenue (optional, helps review)
+      type: number
+      options: []
       required: false
     - id: 9
-      name: credit_limit
-      label: Credit Limit
-      hint: null
-      type: number
+      name: contact_name
+      label: Primary Contact Name
+      hint: Full name of the person responsible for this application
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: credit_term
-      label: Credit Term
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: payment_term
-      label: Payment Term
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: payment_term_id
-      label: Payment Term ID
-      hint: null
-      type: number
+      name: contact_email
+      label: Contact Email
+      hint: Email where application updates should be sent
+      type: email
       options: []
-      required: false
+      required: true
+    - id: 11
+      name: contact_phone
+      label: Contact Phone
+      hint: Best phone number for follow-up
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: account_status
+      label: Existing Customer Status
+      hint: Do you already have an account with us?
+      type: select_one
+      options:
+      - New Customer
+      - Existing Customer
+      required: true
     - id: 13
-      name: annual_fee
-      label: Annual Fee
-      hint: null
-      type: number
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else we should know about your application
+      type: text
       options: []
       required: false
     - id: 14
-      name: monthly_fee
-      label: Monthly Fee
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: minimum_renewal_fees
-      label: Minimum Renewal Fees
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: account_number
-      label: Account Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_email
-      label: Contact E-mail
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: credit_score
-      label: Credit Score
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: account_status
-      label: Account Status
-      hint: null
+      name: authorization_ack
+      label: Authorization Acknowledgement
+      hint: Confirm that information provided is accurate and you authorize review
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 23
-      name: status_date
-      label: Status Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
+      - I confirm the information is accurate and authorize review
+      - I do not authorize at this time
       required: true

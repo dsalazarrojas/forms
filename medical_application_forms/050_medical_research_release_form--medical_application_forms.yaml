@@ -1,189 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: Medical Research Release Form
+    title: Medical Research Participation Release Form
     pages:
     - id: 1
-      name: medical_research_release_form
-      label: medical_research_release_form_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: contact_information
-      label: contact_information_label
-      hint: null
+      name: participant_full_name
+      label: Participant Full Name
+      hint: Enter your legal first and last name as it appears on your ID.
       type: text
       options: []
       required: true
-    - id: 3
-      name: researcher_details
-      label: researcher_details_label
-      hint: null
-      type: text
+    - id: 2
+      name: participant_date_of_birth
+      label: Participant Date of Birth
+      hint: Enter your date of birth in MM/DD/YYYY format.
+      type: date
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: participant_contact_email
+      label: Contact Email Address
+      hint: We will use this only to send study updates and consent copies.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: study_details
-      label: study_details_label
-      hint: null
+      name: participant_contact_phone
+      label: Contact Phone Number
+      hint: Include area code, e.g., 555-123-4567.
       type: text
       options: []
       required: false
     - id: 5
-      name: study_informed_consent
-      label: study_informed_consent_label
-      hint: null
-      type: date
+      name: study_title
+      label: Study Title or Protocol Number
+      hint: Copy the title or number from the information sheet given to you.
+      type: text
       options: []
       required: true
     - id: 6
-      name: participant_signature
-      label: participant_signature_label
-      hint: null
-      type: number
+      name: principal_investigator
+      label: Principal Investigator Name
+      hint: Name of the lead researcher overseeing the study.
+      type: text
       options: []
       required: true
     - id: 7
-      name: researcher_signature
-      label: researcher_signature_label
-      hint: null
+      name: research_site
+      label: Research Site or Institution
+      hint: Hospital, university, or clinic where the research will take place.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: consent_understanding
+      label: I Have Read and Understood the Informed Consent Document
+      hint: Confirm you received, read, and had a chance to ask questions about the consent form.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Yes, I have read and understood it
+      - No, I need more information before deciding
       required: true
-    - id: 8
-      name: contact_person
-      label: contact_person_label
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 9
-      name: contact_information2
-      label: contact_information2_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: study_informed_consent2
-      label: study_informed_consent2_label
-      hint: null
-      type: select_multiple
+      name: data_sharing_permission
+      label: Permission to Use De-Identified Data for Future Research
+      hint: Choose whether your de-identified data may be used in future approved studies.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Yes, I allow future use of de-identified data
+      - No, use my data only for this study
+      required: true
+    - id: 10
+      name: risks_acknowledged
+      label: I Understand the Risks and Benefits Described
+      hint: Confirm that the researcher explained potential risks, benefits, and your right to withdraw.
+      type: select_one
+      options:
+      - Yes, I understand and still wish to participate
+      - No, I do not wish to participate at this time
+      required: true
     - id: 11
-      name: date_of_study
-      label: date_of_study_label
-      hint: null
+      name: participation_start_date
+      label: Intended Participation Start Date
+      hint: When you expect to begin study activities.
       type: date
       options: []
-      required: true
+      required: false
     - id: 12
-      name: study_length
-      label: study_length_label
-      hint: null
-      type: number
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Person to contact if needed during a study visit.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: study_frequency
-      label: study_frequency_label
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for your emergency contact.
       type: text
       options: []
       required: false
     - id: 14
-      name: study_dose
-      label: study_dose_label
-      hint: null
+      name: participant_signature_text
+      label: Participant Electronic Signature (Type Full Name)
+      hint: Typing your name acts as your electronic signature for this release.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: study_dose2
-      label: study_dose2_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: study_dose3
-      label: study_dose3_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: researcher_signature2
-      label: researcher_signature2_label
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 18
-      name: contact_information3
-      label: contact_information3_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_person2
-      label: contact_person2_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: participant_signature2
-      label: participant_signature2_label
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 21
-      name: date_of_study2
-      label: date_of_study2_label
-      hint: null
+      name: signature_date
+      label: Date of Signature
+      hint: Enter today's date.
       type: date
       options: []
       required: true
-    - id: 22
-      name: study_length2
-      label: study_length2_label
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 23
-      name: study_dose
-      label: study_dose_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_information4
-      label: contact_information4_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: study_informed_consent
-      label: study_informed_consent_label
-      hint: null
-      type: text
+    - id: 16
+      name: additional_questions
+      label: Additional Questions or Concerns
+      hint: Optional — list anything you want the research team to clarify before you sign.
+      type: note
       options: []
       required: false

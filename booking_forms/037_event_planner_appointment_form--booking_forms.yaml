@@ -1,84 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: event_planner_appointment_form
+    title: Event Planner Appointment Form
     pages:
     - id: 1
+      name: client_name
+      label: Client Full Name
+      hint: Enter your name as you would like it on the appointment.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: We will send appointment confirmation to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you about the appointment.
+      type: phone
+      options: []
+      required: true
+    - id: 4
+      name: event_type
+      label: Event Type
+      hint: What kind of event are you planning?
+      type: select_one
+      options:
+      - Wedding
+      - Corporate Event
+      - Birthday Party
+      - Social Celebration
+      - Fundraiser
+      - Other
+      required: true
+    - id: 5
       name: event_date
       label: Event Date
-      hint: null
+      hint: Tentative or confirmed date for your event.
       type: date
       options: []
       required: false
-    - id: 2
+    - id: 6
       name: event_time
-      label: Event Time
-      hint: null
+      label: Preferred Appointment Time
+      hint: When would you like to meet with the planner?
       type: time
       options: []
       required: false
-    - id: 3
-      name: client_name
-      label: Client Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: appointment_type
-      label: Appointment Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: attendees
-      label: Attendees
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: expected_guests
+      label: Expected Number of Guests
+      hint: Approximate guest count helps the planner prepare options.
+      type: number
       options: []
       required: false
     - id: 8
-      name: event_status
-      label: Event Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: venue_location
+      label: Venue or Location
+      hint: Venue name, city, or write To Be Decided if not yet chosen.
+      type: text
       options: []
       required: false
+    - id: 9
+      name: budget_range
+      label: Budget Range
+      hint: Choose the range you are comfortable discussing.
+      type: select_one
+      options:
+      - Under $5,000
+      - $5,000 - $15,000
+      - $15,000 - $50,000
+      - Over $50,000
+      required: false
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: message
+      label: Tell Us About Your Event
+      hint: Share your vision, must-haves, or questions for the planner.
       type: text
       options: []
       required: false

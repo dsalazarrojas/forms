@@ -4,216 +4,114 @@ inputSchema:
     title: Landing Page Review Checklist
     pages:
     - id: 1
-      name: landing_page_name
-      label: Landing Page Name
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Use this checklist to review a landing page before it goes live. Work through the questions based on what you see, and note any changes you recommend. It should take about five minutes per page.
+      type: note
       options: []
       required: false
     - id: 2
-      name: title
-      label: title
-      hint: null
+      name: page_name
+      label: Page URL or Name
+      hint: The web address or name of the landing page you are reviewing so the team knows which page this applies to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: headline
-      label: Headline
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: headline_clarity
+      label: Headline Clarity
+      hint: Does the headline clearly communicate the main offer or purpose of the page?
+      type: select_one
+      options:
+      - 'Yes'
+      - Somewhat
+      - 'No'
+      required: true
     - id: 4
-      name: subheading
-      label: Subheading
-      hint: null
-      type: text
-      options: []
+      name: headline_readability
+      label: Headline Readability
+      hint: Is the headline easy to read against the image or color behind it?
+      type: select_one
+      options:
+      - 'Yes, clear contrast'
+      - Somewhat, could be improved
+      - 'No, hard to read'
       required: false
     - id: 5
-      name: hero_section
-      label: Hero Section
-      hint: null
-      type: text
-      options: []
+      name: hero_section_issues
+      label: Hero Section Issues
+      hint: Select every issue you noticed in the top section of the page. Choose all that apply, or select None.
+      type: select_multiple
+      options:
+      - Image is blurry or low quality
+      - Text overlaps the background
+      - Hero area takes too long to load
+      - Hero pushes the main content below the fold
+      - No issues
       required: false
     - id: 6
-      name: headline_tagline
-      label: Headline Tagline
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: call_to_action
+      label: Call to Action
+      hint: Is there a clear call to action, and is it easy to find without scrolling past the hero?
+      type: select_one
+      options:
+      - 'Yes, clear and easy to find'
+      - 'No, missing or hard to find'
+      - Not applicable
+      required: true
     - id: 7
-      name: background_image
-      label: Background Image
-      hint: null
-      type: text
-      options: []
+      name: mobile_experience
+      label: Mobile Experience
+      hint: How does the page look and behave when viewed on a phone?
+      type: select_one
+      options:
+      - Good
+      - Acceptable, minor issues
+      - Poor
       required: false
     - id: 8
-      name: headline_font_size
-      label: Headline Font Size
-      hint: null
-      type: number
-      options: []
+      name: load_speed
+      label: Load Speed
+      hint: How would you rate how quickly the page finishes loading?
+      type: select_one
+      options:
+      - Fast
+      - Average
+      - Slow
       required: false
     - id: 9
-      name: headline_alignment
-      label: Headline Alignment
-      hint: null
-      type: select_one
+      name: accessibility_checks
+      label: Accessibility Checks Completed
+      hint: Select every accessibility check you performed on this page. Choose all that apply.
+      type: select_multiple
       options:
-      - left
-      - center
-      - right
+      - Text has sufficient color contrast
+      - Images have alt text
+      - Page can be navigated with a keyboard
+      - Font sizes are readable without zooming
+      - None of these were checked
       required: false
     - id: 10
-      name: headline_font_color
-      label: Headline Font Color
-      hint: null
-      type: select_one
-      options:
-      - black
-      - white
-      - red
+      name: suggested_changes
+      label: Suggested Changes
+      hint: Describe the specific changes you recommend, such as a different headline, a clearer button, or a faster image.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: headline_background_color
-      label: Headline Background Color
-      hint: null
+      name: review_status
+      label: Review Status
+      hint: Based on your review, what is your overall recommendation for this page?
       type: select_one
       options:
-      - black
-      - white
-      - gray
-      required: false
+      - Ready to publish
+      - Needs minor changes
+      - Needs major changes
+      required: true
     - id: 12
-      name: headline_font_weight
-      label: Headline Font Weight
-      hint: null
-      type: select_one
-      options:
-      - lighter
-      - normal
-      - bolder
-      required: false
-    - id: 13
-      name: headline_font_style
-      label: Headline Font Style
-      hint: null
-      type: select_multiple
-      options:
-      - normal
-      - italic
-      - underline
-      required: false
-    - id: 14
-      name: headline_font_family
-      label: Headline Font Family
-      hint: null
-      type: select_multiple
-      options:
-      - Open Sans
-      - Arial
-      - Courier New
-      required: false
-    - id: 15
-      name: hero_section_background_image
-      label: Hero Section Background Image
-      hint: null
-      type: select_multiple
-      options:
-      - no background image
-      - Other
-      required: false
-    - id: 16
-      name: hero_section_background_color
-      label: Hero Section Background Color
-      hint: null
-      type: select_one
-      options:
-      - white
-      - black
-      required: false
-    - id: 17
-      name: hero_section_height
-      label: Hero Section Height
-      hint: null
-      type: number
+      name: thank_you
+      label: Thank You
+      hint: Thank you for completing the review. Your notes will be shared with the design and development team.
+      type: note
       options: []
-      required: false
-    - id: 18
-      name: headline_tagline_font_size
-      label: Headline Tagline Font Size
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: headline_tagline_font_weight
-      label: Headline Tagline Font Weight
-      hint: null
-      type: select_one
-      options:
-      - lighter
-      - normal
-      - bolder
-      required: false
-    - id: 20
-      name: headline_tagline_font_family
-      label: Headline Tagline Font Family
-      hint: null
-      type: select_multiple
-      options:
-      - Open Sans
-      - Arial
-      - Courier New
-      required: false
-    - id: 21
-      name: headline_tagline_font_style
-      label: Headline Tagline Font Style
-      hint: null
-      type: select_multiple
-      options:
-      - normal
-      - italic
-      - underline
-      required: false
-    - id: 22
-      name: headline_background_image
-      label: Headline Background Image
-      hint: null
-      type: select_one
-      options:
-      - no background image
-      - yes background image
-      required: false
-    - id: 23
-      name: hero_section_background_color
-      label: Hero Section Background Color
-      hint: null
-      type: select_one
-      options:
-      - white
-      - black
-      required: false
-    - id: 24
-      name: hero_section_background_image
-      label: Hero Section Background Image
-      hint: null
-      type: select_one
-      options:
-      - no background image
-      - yes background image
-      required: false
-    - id: 25
-      name: hero_section_background_video
-      label: Hero Section Background Video
-      hint: null
-      type: select_one
-      options:
-      - no background video
-      - yes background video
       required: false

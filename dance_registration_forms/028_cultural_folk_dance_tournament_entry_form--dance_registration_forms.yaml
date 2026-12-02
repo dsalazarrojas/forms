@@ -1,63 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: cultural_folk_dance_tournament_entry_form
+    title: Cultural Folk Dance Tournament Entry Form
     pages:
     - id: 1
-      name: form_data
-      label: Team Data
-      hint: null
+      name: team_name
+      label: Team Name
+      hint: Enter the name of the dance team as it should appear in the program.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: entry_data
-      label: Entry Data
-      hint: null
+      name: team_captain
+      label: Team Captain's Name
+      hint: Name of the main contact who will receive updates about the entry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: upload_dance_file
-      label: Upload Dance File
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: We'll send entry confirmation and schedule details to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: upload_dance_video
-      label: Upload Dance Video
-      hint: null
+      name: contact_phone
+      label: Contact Phone (Optional)
+      hint: Only needed if organizers need to reach you on the day of the event.
       type: text
       options: []
       required: false
     - id: 5
-      name: entry_image
-      label: Entry Image
-      hint: null
-      type: text
+      name: number_of_dancers
+      label: Number of Dancers
+      hint: How many dancers will perform in this routine.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: entry_audio
-      label: Entry Audio
-      hint: null
+      name: age_category
+      label: Age Category
+      hint: Select the category that applies to your team.
+      type: select_one
+      options:
+      - Children (12 and under)
+      - Youth (13-17)
+      - Adult (18 and over)
+      - Mixed ages
+      required: true
+    - id: 7
+      name: dance_tradition
+      label: Dance Tradition or Style
+      hint: Which folk or cultural tradition is your routine based on, for example a specific regional dance.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: entry_other_media
-      label: Entry Other Media
-      hint: 'Allowed types: video, image, audio'
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false
     - id: 8
-      name: entry_other_media
-      label: Entry Other Media
-      hint: null
+      name: routine_description
+      label: Routine Description
+      hint: Briefly describe the routine, including the music and any special props or costumes.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: performance_length
+      label: Performance Length (Minutes)
+      hint: How long is your routine, in minutes?
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: video_link
+      label: Performance Video Link
+      hint: Paste a link (YouTube, Google Drive, or similar) to a video of the routine so judges can review it.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: costume_notes
+      label: Costume and Prop Notes
+      hint: Describe costumes, props, or staging needs so organizers can plan the stage and schedule.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: media_type
+      label: Media You're Submitting
+      hint: Let us know which types of media are included with this entry.
+      type: select_multiple
+      options:
+      - Video link
+      - Photo
+      - Audio track
+      - Other
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else organizers should know about your entry.
       type: text
       options: []
       required: false

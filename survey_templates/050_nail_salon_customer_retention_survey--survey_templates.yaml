@@ -4,307 +4,147 @@ inputSchema:
     title: Nail Salon Customer Retention Survey
     pages:
     - id: 1
-      name: salons_surveyed
-      label: salons_surveyed
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 2
-      name: salons_name
-      label: salons_name
-      hint: null
+      name: salon_name
+      label: Salon Name
+      hint: Enter the name of the salon you visited.
       type: text
       options: []
       required: false
-    - id: 3
-      name: visits_frequency
-      label: visits_frequency
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: services_received
-      label: services_received
-      hint: null
+    - id: 2
+      name: visit_frequency
+      label: How Often Do You Visit?
+      hint: Select how often you typically visit a nail salon.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: services_suggested
-      label: services_suggested
-      hint: null
+      - Once a week or more
+      - A few times a month
+      - About once a month
+      - Every few months
+      - Rarely or first visit
+      required: true
+    - id: 3
+      name: services_received
+      label: Services You Received
+      hint: Select all services you received during your visit.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Manicure
+      - Pedicure
+      - Nail art
+      - Acrylic or gel nails
+      - Paraffin wax treatment
+      - Foot or hand massage
+      - Other
+      required: true
+    - id: 4
+      name: satisfaction_score
+      label: Overall Satisfaction
+      hint: Rate your overall experience from 1 (very dissatisfied) to 5 (very satisfied).
+      type: select_one
+      options:
+      - '1 - Very dissatisfied'
+      - '2 - Dissatisfied'
+      - '3 - Neutral'
+      - '4 - Satisfied'
+      - '5 - Very satisfied'
+      required: true
+    - id: 5
+      name: recommendation_likelihood
+      label: Would You Recommend Us?
+      hint: Select how likely you are to recommend this salon to a friend or family member.
+      type: select_one
+      options:
+      - Yes, definitely
+      - Probably
+      - Not sure
+      - Probably not
+      - No, definitely not
+      required: true
     - id: 6
-      name: visit_habits
-      label: visit_habits
-      hint: null
-      type: number
+      name: recommendation_reasons
+      label: What Made You Recommend or Not?
+      hint: Briefly tell us why you would or would not recommend the salon.
+      type: text
       options: []
       required: false
     - id: 7
-      name: satisfaction_score
-      label: satisfaction_score
-      hint: null
-      type: number
-      options: []
-      required: true
+      name: services_suggested
+      label: Services You Would Like Added
+      hint: Select any services you wish the salon offered.
+      type: select_multiple
+      options:
+      - Gel manicure
+      - Dip powder nails
+      - Nail extensions
+      - Spa packages
+      - Organic or vegan polish
+      - Other
+      required: false
     - id: 8
-      name: feedback_comments
-      label: feedback_comments
-      hint: null
-      type: note
+      name: improvement_suggestions
+      label: How Can We Improve?
+      hint: Share any suggestions for improving your experience, or leave blank if none.
+      type: text
       options: []
       required: false
     - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: social_media
-      label: social_media
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 12
-      name: visit_frequency
-      label: visit_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 13
       name: visit_date
-      label: visit_date
-      hint: null
+      label: Date of Your Last Visit
+      hint: Enter the date of your most recent visit to the salon.
       type: date
       options: []
       required: false
-    - id: 14
-      name: visit_time
-      label: visit_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: visit_location
-      label: visit_location
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 16
+    - id: 10
       name: visit_time_of_day
-      label: visit_time_of_day
-      hint: null
+      label: When Did You Usually Visit?
+      hint: Select the time of day you typically visit the salon.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Morning
+      - Afternoon
+      - Evening
       required: false
-    - id: 17
-      name: services_offered
-      label: services_offered
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: services_offered_frequency
-      label: services_offered_frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: services_offered_satisfaction
-      label: services_offered_satisfaction
-      hint: null
+    - id: 11
+      name: social_media
+      label: How Did You Find Us?
+      hint: Select how you first heard about the salon.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Instagram
+      - Facebook
+      - TikTok
+      - Google search
+      - Friend or family recommendation
+      - Walked in
+      - Other
       required: false
-    - id: 20
-      name: services_offered_reasons
-      label: services_offered_reasons
-      hint: null
+    - id: 12
+      name: email
+      label: Email Address
+      hint: Enter your email so we can send a thank-you note and special offers, if you'd like.
+      type: email
+      options: []
+      required: false
+    - id: 13
+      name: phone
+      label: Phone Number
+      hint: Enter your phone number if you are open to a follow-up call about your feedback.
       type: text
       options: []
       required: false
-    - id: 21
-      name: services_offered_reasons_other
-      label: services_offered_reasons_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: salons_recommendation
-      label: salons_recommendation
-      hint: null
+    - id: 14
+      name: contact_consent
+      label: Permission to Contact You
+      hint: Confirm whether we may contact you about your feedback and future offers.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 23
-      name: salons_recommendation_reasons
-      label: salons_recommendation_reasons
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: salons_recommendation_reasons_other
-      label: salons_recommendation_reasons_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: salons_recommendation_reasons_why
-      label: salons_recommendation_reasons_why
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: salons_recommendation_reasons_why_other
-      label: salons_recommendation_reasons_why_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: salons_recommendation_reasons_why_other_reasons
-      label: salons_recommendation_reasons_why_other_reasons
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: salons_recommendation_reasons_why_other_reasons_other
-      label: salons_recommendation_reasons_why_other_reasons_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: salons_recommendation_reasons_why_other_reasons_other_reasons
-      label: salons_recommendation_reasons_why_other_reasons_other_reasons
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: salons_recommendation_reasons_why_other_reasons_other_reasons_why
-      label: salons_recommendation_reasons_why_other_reasons_other_reasons_why
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other
-      label: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other
-      label: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other
-      label: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other
-      label: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other_why
-      label: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other_why
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 36
-      name: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other_why_other
-      label: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other_why_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 37
-      name: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other_why_other_other
-      label: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other_why_other_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 38
-      name: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other_why_other_other_other
-      label: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other_why_other_other_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 39
-      name: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other_why_other_other_other_other
-      label: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other_why_other_other_other_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 40
-      name: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other_why_other_other_other_other_why
-      label: salons_recommendation_reasons_why_other_reasons_other_reasons_why_other_other_other_other_why_other_other_other_other_why
-      hint: null
+      - Yes, please contact me
+      - No, do not contact me
+      required: true
+    - id: 15
+      name: additional_comments
+      label: Additional Comments
+      hint: Share any other feedback about your experience.
       type: text
       options: []
       required: false

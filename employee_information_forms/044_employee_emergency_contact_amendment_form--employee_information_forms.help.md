@@ -1,47 +1,43 @@
 # Employee Emergency Contact Amendment Form - Help Guide
 ## Purpose
-This form is used to update or add new emergency contacts for an employee.
+This form lets an employee add, update, or replace the emergency contact details held in their personnel file. Employees submit it when their situation changes, such as a marriage, a move, or a new contact person, and HR staff use it to keep the emergency call list current. It collects the employee's identifying details, the full emergency contact information, the reason for the change, and both the employee's confirmation and any manager review.
 
 ## How To Complete This Form
-1. Ensure you have the employee's details, such as their Employee ID.
-2. Choose the correct relationship type for the emergency contact from the provided options.
-3. Fill out the emergency contact's details, including their name, address, and contact information.
-4. Select the correct contact type from the options provided.
-5. Date the form accurately.
-6. Sign the form to confirm you have filled it out correctly.
-7. Have the employee sign the form as well, and ensure it is dated.
+1. Enter your employee ID, job title, and name so HR can match the change to your record.
+2. Provide the emergency contact's first and last name and select their relationship to you. If you choose Other, describe the relationship.
+3. Give at least one working phone number for the contact. An address and email are helpful but optional.
+4. Explain the reason for the change, such as a new relationship, a move, or correcting an error.
+5. Type or sign your full name and date the form to confirm the information is accurate.
+6. Submit the form; a manager reviews it and adds any notes before the change is recorded.
 
 ## Field-by-Field Explanation
-
-* **Employee ID** (1, number, required/optional): Enter the employee's ID number. This is used to identify the employee in the system.
-* **Title** (2, text, required/optional): This is a text field for entering the title.
-* **First Name** (3, text, required/optional): Enter the emergency contact's first name.
-* **Last Name** (4, text, required/optional): Enter the emergency contact's last name.
-* **Relationship** (5, select_one, required/optional): Select the correct relationship type for the emergency contact, such as Spouse, Parent, Child, or Sibling.
-* **Email** (6, email, required/optional): Enter the emergency contact's email address.
-* **Phone Number** (7, text, required/optional): Enter the emergency contact's phone number.
-* **Address** (8, text, required/optional): Enter the emergency contact's address.
-* **Emergency Contact Relationship** (9, select_one, required/optional): Select the correct relationship type from the provided options.
-* **Emergency Contact First Name** (10, text, required/optional): Enter the emergency contact's first name.
-* **Emergency Contact Last Name** (11, text, required/optional): Enter the emergency contact's last name.
-* **Emergency Contact Phone Number** (12, text, required/optional): Enter the emergency contact's phone number.
-* **Emergency Contact Address** (13, text, required/optional): Enter the emergency contact's address.
-* **Emergency Contact Email** (14, email, required/optional): Enter the emergency contact's email address.
-* **Employee Signature Date** (15, date, required/optional): Date the employee's signature.
-* **Manager Signature Date** (16, date, required/optional): Date the manager's signature.
-* **Manager Signature** (17, note, required/optional): Sign the form to confirm the manager's approval.
-* **Reason** (18, text, required/optional): Enter the reason for updating the emergency contact information.
-* **Manager Notes** (19, text, required/optional): Enter any notes from the manager.
-* **Manager Comments** (20, text, required/optional): Enter any comments from the manager.
-* **Employee Signature** (21, note, required/optional): Sign the form to confirm the employee's approval.
-* **Date** (22, date, required/optional): Date the form accurately.
-* **Employee Comments** (23, text, required/optional): Enter any comments from the employee.
-* **Other** (24, text, required/optional): Enter any other relevant details.
-* **First Name** (25, text, required/optional): Enter the emergency contact's first name.
-* **Last Name** (26, text, required/optional): Enter the emergency contact's last name.
+* **Employee ID** (`employee_id`): Your employee ID number as shown on your ID badge or pay stub.
+* **Job Title** (`job_title`): Your current job title, if known.
+* **First Name** (`first_name`): Your first name.
+* **Last Name** (`last_name`): Your last name.
+* **Emergency Contact First Name** (`emergency_contact_first_name`): The first name of the person to be listed as your emergency contact.
+* **Emergency Contact Last Name** (`emergency_contact_last_name`): The last name of your emergency contact.
+* **Emergency Contact Relationship** (`emergency_contact_relationship`): Select how the contact is related to you (Spouse, Parent, Child, Sibling, or Other).
+* **Emergency Contact Relationship Other** (`emergency_contact_relationship_other`): If you selected Other above, describe the relationship here.
+* **Emergency Contact Phone Number** (`emergency_contact_phone_number`): A phone number where the contact can be reached in an emergency. This is the most important field for the emergency call list.
+* **Emergency Contact Address** (`emergency_contact_address`): The contact's mailing address, if you want it on file.
+* **Emergency Contact Email** (`emergency_contact_email`): The contact's email address, if available.
+* **Reason** (`reason`): Why you are updating your emergency contact, such as a marriage, a change of address, or a correction.
+* **Employee Signature** (`employee_signature`): Type or sign your full name to confirm the information is accurate.
+* **Employee Signature Date** (`employee_signature_date`): The date you completed the form.
+* **Employee Comments** (`employee_comments`): Any additional information you want HR to know about the change.
+* **Manager Notes** (`manager_notes`): Completed by the manager reviewing this request.
+* **Manager Comments** (`manager_comments`): Completed by the manager to record approval or follow-up.
+* **Manager Signature** (`manager_signature`): Completed by the manager to authorize the change.
+* **Manager Signature Date** (`manager_signature_date`): The date the manager approved the change.
 
 ## Tips
-* Make sure to double-check all fields for accuracy before submitting the form.
-* Use the correct relationship type for the emergency contact.
-* If the employee already has an existing record, review and update the information instead of filling out this form.
-* Date all fields accurately.
+* Confirm the change with the emergency contact before submitting, so the person on file actually wants to be listed and knows they may be called.
+* Review your existing record first; if you are correcting a small error, tell HR in the Reason field rather than filing a duplicate form.
+* Double-check the phone number, since it is the primary way you will be reached in an emergency.
+
+## Before publishing
+- This form collects personal data about both the employee and a third party (the emergency contact). Follow your organization's HR privacy and data retention policies, and only keep the contact's information for as long as the employment relationship requires.
+- Consider adding a line confirming the emergency contact has agreed to be listed, since they did not fill out this form themselves.
+- Before updating a live personnel system, verify the employee's identity (for example, by employee ID) so a request cannot be filed for someone else's record.
+- Keep the form's scope to emergency contact changes only; do not add fields requesting financial, health, or other sensitive data that this process does not need.

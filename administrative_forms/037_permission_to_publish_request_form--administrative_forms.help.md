@@ -1,35 +1,30 @@
 # Permission to Publish Request Form - Help Guide
 ## Purpose
-This form is for requesting permission to publish content that may require approval from a reviewer or editor. It collects information from the requestor and allows them to provide details about the content and approval status.
+The Permission to Publish Request Form is used by staff, contributors, or partners to request approval to publish organizational content. It collects the requester's contact information, the content's title, type, summary, intended channel and date, confirmation of rights and permissions, and any supporting links. Reviewers use it to verify accuracy, rights clearance, and channel fit before authorizing publication.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your contact information, including your name, email, and phone number.
-2. Provide a brief summary of the content you wish to publish.
-3. Specify the approval status of the content (Approved, Denied, or Pending).
-4. If the content is pending approval, provide the reason for the pending status.
-5. If you are a reviewer or editor, specify the review status of the content (Published, Pending, or Draft).
-6. If you are a reviewer or editor, enter your name.
+1. Enter your name, email, phone, and department or organization.
+2. Provide the content title, select the content type, and write a concise summary plus the intended publication channel and requested date.
+3. Confirm the rights and permissions status, add any draft links or supporting materials, and include notes on embargoes or credits before submitting.
 
 ## Field-by-Field Explanation
-
-* **Requestor** (`Requestor`): Enter your name as the person submitting the request.
-* **Contact Information** (`Contact Information`): Enter your email address and phone number so that we can get in touch with you.
-* **Email** (`Email`): Enter your email address where you can be reached.
-* **Phone** (`Phone`): Enter your phone number where you can be reached.
-* **Content Summary** (`Content Summary`): Provide a brief description of the content you wish to publish.
-* **Permission Details** (`Permission Details`): Specify the approval status of the content (Approved, Denied, or Pending).
-* **Approval Reason** (`Approval Reason`): If the content is pending approval, provide a reason for the pending status.
-* **Approval Date** (`Approval Date`): Enter the date when you expect the content to be approved or published.
-* **Publish Date** (`Publish Date`): Enter the date when you expect the content to be published.
-* **Review Status** (`Review Status`): If you are a reviewer or editor, specify the review status of the content (Published, Pending, or Draft).
-* **Reviewer Name** (`Reviewer Name`): If you are a reviewer or editor, enter your name.
-* **Submitter** (`Submitter`): Enter your name as the person submitting the request.
+* **Requester Name** (`requester_name`, text, required): Person submitting the request.
+* **Requester Email** (`requester_email`, email, required): For approval notification.
+* **Requester Phone** (`requester_phone`, text, optional): For follow-up.
+* **Department or Organization** (`department`, text, optional): Team affiliation.
+* **Content Title** (`content_title`, text, required): Working title.
+* **Content Type** (`content_type`, select_one, required): Article/Blog, Report/White Paper, Photo/Image, Video/Audio, Social Post, or Other.
+* **Content Summary** (`content_summary`, text, required): Topic, purpose, and intended audience.
+* **Intended Publication Channel** (`publication_channel`, text, optional): Website, newsletter, social, etc.
+* **Requested Publish Date** (`requested_publish_date`, date, optional): Desired live date.
+* **Rights and Permissions Confirmation** (`rights_confirmation`, select_one, required): Owned/licensed with consent, pending, or needs guidance.
+* **Supporting Materials or Links** (`supporting_materials`, text, optional): Draft URL or file reference.
+* **Additional Notes** (`additional_notes`, text, optional): Embargo, co-authors, or reviewer context.
 
 ## Tips
+* Attach or link the actual draft — reviewers cannot assess permissions from a title alone.
+* If any image, quote, or dataset involves a third party, note its source and license in Additional Notes.
+* Submitting this form does not schedule publication; wait for explicit written approval before publishing.
 
-* Please ensure that you have permission to use this form for your intended purpose.
-* This form is a general template and may require customization to fit your organization's specific requirements.
-* If you are a reviewer or editor, please only select one review status option (Published, Pending, or Draft).
-* If the content is pending approval, please provide a clear and concise reason for the pending status.
+## Before publishing
+This form initiates a review workflow and does not itself grant permission — make clear who the approver is (e.g., communications lead or legal reviewer) and that publication must wait for their explicit approval. Require requesters to confirm they own or have licensed the material and have consent from depicted or quoted persons; route anything marked "pending" or "needs guidance" for additional rights review. Review content for copyright, trademark, privacy, and defamation risk before approval, and retain approved requests and drafts per your content-retention policy. Do not collect full legal agreements or personal data of third parties in this intake; handle those through your formal rights-management process.

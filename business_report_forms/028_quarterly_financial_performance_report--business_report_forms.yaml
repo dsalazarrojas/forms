@@ -1,90 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: quarterly financial performance report
+    title: Quarterly Financial Performance Report
     pages:
     - id: 1
       name: quarter
       label: Quarter
-      hint: null
+      hint: Calendar quarter this report covers (Q1 ends March 31, Q2 June 30, Q3 September 30, Q4 December 31).
       type: select_one
       options:
       - Q1
       - Q2
       - Q3
       - Q4
-      required: false
+      required: true
     - id: 2
       name: financial_year
       label: Financial Year
-      hint: null
-      type: select_multiple
+      hint: Fiscal year the selected quarter belongs to. Use your company's fiscal calendar if it differs from the calendar year.
+      type: select_one
       options:
-      - FY2019
-      - FY2020
-      - FY2021
-      - FY2022
-      required: false
+      - FY2024
+      - FY2025
+      - FY2026
+      - FY2027
+      required: true
     - id: 3
       name: company_name
-      label: company name
-      hint: null
+      label: Company Name
+      hint: Legal or trading name of the business the figures refer to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: financial_period
-      label: Financial Period
-      hint: null
+      label: Period End Date
+      hint: Last day of the reporting quarter, e.g. 2026-03-31.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: sales
-      label: Sales
-      hint: null
+      label: Total Sales Revenue
+      hint: Gross revenue booked during the quarter, before any deductions.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: costs
-      label: Costs
-      hint: null
+      label: Total Costs
+      hint: Direct costs of goods sold and services delivered during the quarter.
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
       name: profit
-      label: Profit
-      hint: null
+      label: Gross Profit
+      hint: Total sales revenue minus total costs for the quarter.
       type: number
       options: []
       required: false
     - id: 8
       name: operating_expenses
       label: Operating Expenses
-      hint: null
+      hint: Overheads for the quarter such as rent, payroll, utilities, and software.
       type: number
       options: []
       required: false
     - id: 9
       name: operating_income
       label: Operating Income
-      hint: null
+      hint: Profit from core operations before interest and taxes.
       type: number
       options: []
       required: false
     - id: 10
       name: net_profit
       label: Net Profit
-      hint: null
+      hint: Final result after all expenses, interest, and tax. Enter a negative number for a loss.
       type: number
       options: []
-      required: false
+      required: true
     - id: 11
       name: financial_risk
-      label: Financial Risk
-      hint: null
+      label: Financial Risk Level
+      hint: Your overall assessment of financial risk for the quarter.
       type: select_one
       options:
       - Low
@@ -93,21 +93,22 @@ inputSchema:
       required: false
     - id: 12
       name: financial_performance
-      label: Financial Performance
-      hint: null
-      type: select_multiple
+      label: Overall Performance Rating
+      hint: How well results matched plan or expectations this quarter.
+      type: select_one
       options:
+      - Needs Improvement
+      - Satisfactory
       - Good
-      - Poor
       - Excellent
       required: false
     - id: 13
       name: financial_focus
-      label: Financial Focus
-      hint: null
+      label: Next Quarter Focus
+      hint: Planning horizons the business will prioritize next quarter. Select all that apply.
       type: select_multiple
       options:
-      - Short-Term
-      - Mid-Term
-      - Long-Term
+      - Short-Term Cash Flow
+      - Mid-Term Growth
+      - Long-Term Investment
       required: false

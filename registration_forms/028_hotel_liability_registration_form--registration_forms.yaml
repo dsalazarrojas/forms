@@ -12,180 +12,149 @@
 inputSchema:
   type: object
   properties:
-    title: hotel_liability_registration_form
+    title: Hotel Liability Registration Form
     pages:
     - id: 1
-      name: guest_details
-      label: Guest Details
-      hint: null
-      type: text
+      name: section_header_guest
+      label: -- Guest Information --
+      hint: Who is checking in
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Guest's first name as shown on their ID
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: accommodation_details
-      label: Accommodation Details
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Guest's last name as shown on their ID
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: signed_acknowledgments
-      label: Signed Acknowledgments
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where the hotel can send booking and stay confirmations
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: hotel_policies
-      label: Hotel Policies
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Best number to reach you during your stay
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: guest_agreement
-      label: Guest Agreement
-      hint: null
+      name: room_number
+      label: Room Number
+      hint: For front desk staff to record after check-in
       type: text
       options: []
       required: false
     - id: 7
-      name: emergency_contacts
-      label: Emergency Contacts
-      hint: null
-      type: text
+      name: check_in_date
+      label: Check-In Date
+      hint: Date you are arriving
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: special_requests
-      label: Special Requests
-      hint: null
-      type: text
+      name: check_out_date
+      label: Check-Out Date
+      hint: Date you plan to leave
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: accommodation_availability
-      label: Accommodation Availability
-      hint: null
-      type: text
+      name: section_header_acknowledgment
+      label: -- Liability and Safety Acknowledgment --
+      hint: Please review the hotel's terms before signing
+      type: note
       options: []
       required: false
     - id: 10
-      name: additional_info
-      label: Additional Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: accept_liability_terms
+      label: I understand and accept the hotel's liability and safety terms
+      hint: Select "Yes" to accept the terms shown at check-in
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: guest_signature
-      label: Guest Signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: valuables_declaration
+      label: I will store valuables in the room safe or front desk deposit box
+      hint: Select "Yes" if you agree to use the safe for valuables
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 12
-      name: accommodation_signature
-      label: Accommodation Signature
-      hint: null
-      type: text
+      name: section_header_emergency
+      label: -- Emergency Contact --
+      hint: Who the hotel should contact in an emergency
+      type: note
       options: []
       required: false
     - id: 13
-      name: hotel_signature
-      label: Hotel Signature
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Full name of your emergency contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: emergency_contact_signature
-      label: Emergency Contact Signature
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number of your emergency contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: guest_contact
-      label: Guest Contact
-      hint: null
+      name: emergency_contact_relation
+      label: Relationship to Guest
+      hint: For example, spouse, parent, or friend
       type: text
       options: []
       required: false
     - id: 16
-      name: accommodation_contact
-      label: Accommodation Contact
-      hint: null
-      type: text
+      name: section_header_signatures
+      label: -- Signatures --
+      hint: Signing confirms you completed this form
+      type: note
       options: []
       required: false
     - id: 17
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: guest_signature
+      label: Guest Signature
+      hint: Type your full name to sign
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: additional_contacts
-      label: Additional Contacts
-      hint: null
-      type: text
+      name: signature_date
+      label: Date Signed
+      hint: Today's date
+      type: date
       options: []
-      required: false
+      required: true
     - id: 19
-      name: accommodation_additional_info
-      label: Accommodation Additional Info
-      hint: null
+      name: hotel_signature
+      label: Hotel Representative Signature
+      hint: For front desk staff to sign when the form is reviewed
       type: text
       options: []
       required: false
     - id: 20
-      name: hotel_additional_info
-      label: Hotel Additional Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: guest_additional_info
-      label: Guest Additional Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: emergency_details
-      label: Emergency Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: special_request
-      label: Special Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: hotel_additional_details
-      label: Hotel Additional Details
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Accessibility needs or room preferences, if any
       type: text
       options: []
       required: false

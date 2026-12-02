@@ -1,199 +1,112 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Office And Hangar Sublease Form
     pages:
     - id: 1
-      name: office_and_hangar_sublease_form
-      label: Office And Hangar Sublease Form
-      hint: null
-      type: note
+      name: applicant_name
+      label: Full Name
+      hint: Your full legal name as the person requesting the sublease.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: sublease_term
-      label: sublease_term
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Optional. Use this if you are requesting the space on behalf of a company.
       type: text
       options: []
       required: false
     - id: 3
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
+      name: contact_email
+      label: Email Address
+      hint: Where we send updates about your application.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: end_date
-      label: end_date
-      hint: null
-      type: date
+      name: contact_phone
+      label: Phone Number
+      hint: Optional. A number where we can reach you about your application.
+      type: text
       options: []
       required: false
     - id: 5
-      name: sublease_term_frequency
-      label: frequency
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: property_type
+      label: Property Type
+      hint: Which space are you applying to sublease?
+      type: select_one
+      options:
+      - Office Space
+      - Hangar
+      - Both Office And Hangar
+      required: true
     - id: 6
-      name: notice_period
-      label: notice_period
-      hint: null
-      type: text
+      name: start_date
+      label: Desired Start Date
+      hint: The date you would like the sublease to begin.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: rent_frequency
-      label: rent_frequency
-      hint: null
-      type: text
+      name: end_date
+      label: Desired End Date
+      hint: The date you expect the sublease to end.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: sublease_application_status
-      label: status
-      hint: null
+      name: sublease_term
+      label: Term Length
+      hint: Optional. If a simple term makes sense, state it here, e.g. 6 months or 1 year.
       type: text
       options: []
       required: false
     - id: 9
-      name: sublease_request_comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: sublease_request
-      label: request
-      hint: null
+      name: rent_frequency
+      label: Rent Payment Frequency
+      hint: Optional. How often you expect to pay rent, so we can quote correctly.
       type: select_one
       options:
-      - Sublease
-      - Lease
-      - Lease to own
-      - Rent
+      - Monthly
+      - Quarterly
+      - Annually
       required: false
+    - id: 10
+      name: intended_use
+      label: Intended Use
+      hint: Describe how you plan to use the space, such as business offices, aircraft storage, or maintenance.
+      type: text
+      options: []
+      required: true
     - id: 11
-      name: sublease_request_date
-      label: date_request
-      hint: null
-      type: date
+      name: aircraft_details
+      label: Aircraft Details
+      hint: Required if the hangar is part of your application. Include make, model, and wingspan so we can confirm it fits.
+      type: text
       options: []
       required: false
     - id: 12
-      name: sublease_request_frequency
-      label: frequency_request
-      hint: null
-      type: text
-      options: []
+      name: notice_period
+      label: Notice Period
+      hint: Optional. How much notice you can give before ending the sublease.
+      type: select_one
+      options:
+      - 30 Days
+      - 60 Days
+      - 90 Days
       required: false
     - id: 13
-      name: sublease_request_period
-      label: period_request
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else we should know, such as utilities, parking, or access needs.
       type: text
       options: []
       required: false
     - id: 14
-      name: sublease_request_status
-      label: status_request
-      hint: null
+      name: signature
+      label: Applicant Signature
+      hint: Type your full name to confirm the information above is accurate.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: sublease_request_comments
-      label: comments_request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: sublease_request_frequency_comments
-      label: comments_frequency_request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: sublease_status_approved
-      label: approved
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: sublease_request
-      label: request_2
-      hint: null
-      type: select_one
-      options:
-      - Sublease
-      - Lease
-      - Lease to own
-      - Rent
-      required: false
-    - id: 19
-      name: sublease_request_date
-      label: date_request_2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: sublease_request_frequency
-      label: frequency_request_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: sublease_period_request
-      label: period_request_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: sublease_request_status
-      label: status_request_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: sublease_request_comments
-      label: comments_request_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: sublease_request_frequency_comments
-      label: comments_frequency_request_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: sublease_status_approved_2
-      label: approved_2
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

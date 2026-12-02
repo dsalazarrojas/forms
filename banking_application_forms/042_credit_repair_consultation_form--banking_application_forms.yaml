@@ -1,206 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: credit_repair_consultation_form
+    title: Credit Repair Consultation Request
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your legal last name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Email for consultation scheduling and follow-up
       type: email
       options: []
-      required: false
-    - id: 5
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: address
-      label: Address
-      hint: null
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Best phone to reach you for the consultation
       type: text
       options: []
-      required: false
-    - id: 7
-      name: account_type
-      label: Account Type
-      hint: null
+      required: true
+    - id: 5
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How would you like us to contact you?
       type: select_one
       options:
-      - Account A
-      - Account B
-      - Account C
+      - Email
+      - Phone
+      - Either
+      required: true
+    - id: 6
+      name: consultation_goal
+      label: Primary Goal for Consultation
+      hint: What do you most want help with?
+      type: select_one
+      options:
+      - Understand my credit report
+      - Address errors on my report
+      - Improve credit score over time
+      - Prepare for a loan or mortgage
+      - General financial education
+      required: true
+    - id: 7
+      name: credit_concerns
+      label: Credit Concerns
+      hint: Select any concerns that apply
+      type: select_multiple
+      options:
+      - Late payments
+      - Collections or charge-offs
+      - High balances or utilization
+      - Inquiries
+      - Inaccurate information
+      - Identity theft concerns
       required: false
     - id: 8
-      name: account_number
-      label: Account Number
-      hint: null
+      name: current_situation
+      label: Current Situation
+      hint: Briefly describe your current credit situation in your own words
       type: text
       options: []
       required: false
     - id: 9
-      name: credit_score
-      label: Credit Score
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: has_reviewed_report
+      label: Have You Reviewed Your Recent Credit Report?
+      hint: Select your current status
+      type: select_one
+      options:
+      - Yes, within the last 3 months
+      - Yes, but more than 3 months ago
+      - No, I have not reviewed it
+      - I am not sure how to obtain it
+      required: true
     - id: 10
-      name: credit_limit
-      label: Credit Limit
-      hint: null
-      type: number
+      name: preferred_date
+      label: Preferred Consultation Date
+      hint: Choose a date that works for you
+      type: date
       options: []
       required: false
     - id: 11
-      name: credit_utilization
-      label: Credit Utilization
-      hint: null
-      type: number
-      options: []
+      name: preferred_time
+      label: Preferred Consultation Time
+      hint: Choose a convenient time window
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
       required: false
     - id: 12
-      name: employment_status
-      label: Employment Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: income
-      label: Income
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: debt_ratio
-      label: Debt Ratio
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: credit_history
-      label: Credit History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: account_balance
-      label: Account Balance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: credit_recommender
-      label: Credit Recommender
-      hint: null
+      name: consent_acknowledgment
+      label: Consent to Contact
+      hint: Confirm you agree to be contacted about this consultation request
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: account_age
-      label: Account Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: account_type_2
-      label: Account Type 2
-      hint: null
-      type: select_multiple
-      options:
-      - Account B
-      - Account C
-      - Account D
-      required: false
-    - id: 20
-      name: account_type_3
-      label: Account Type 3
-      hint: null
-      type: select_one
-      options:
-      - Account E
-      - Account F
-      - Account G
-      required: false
-    - id: 21
-      name: account_type_4
-      label: Account Type 4
-      hint: null
-      type: select_multiple
-      options:
-      - Account H
-      - Account I
-      - Account J
-      required: false
-    - id: 22
-      name: account_type_5
-      label: Account Type 5
-      hint: null
-      type: select_multiple
-      options:
-      - Account K
-      - Account L
-      - Account M
-      required: false
-    - id: 23
-      name: account_type_6
-      label: Account Type 6
-      hint: null
-      type: select_multiple
-      options:
-      - Account N
-      - Account O
-      - Account P
-      required: false
-    - id: 24
-      name: account_type_7
-      label: Account Type 7
-      hint: null
-      type: select_one
-      options:
-      - Account Q
-      - Account R
-      - Account S
-      required: false
-    - id: 25
-      name: account_type_8
-      label: Account Type 8
-      hint: null
-      type: select_multiple
-      options:
-      - Account T
-      - Account U
-      - Account V
-      required: false
+      - I agree to be contacted about this consultation request
+      required: true

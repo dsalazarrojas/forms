@@ -40,3 +40,18 @@ The Building Occupancy Audit Registration form is designed to gather information
 *   **Follow-up Meeting or Presentation Needed** (`follow_up_meeting`): Select whether a follow-up meeting or presentation is needed.
 *   **Support for Remediation Planning** (`remediation_support`): Select the level of support needed for remediation planning.
 *   **Additional Information or Special Requests** (`additional_info`): Enter any additional information or special requests.
+
+## Before Publishing
+
+- This form registers a building for an audit — it does not, by itself, verify or certify that a building meets any code, fire, life-safety, or accessibility requirement. An audit is an assessment, and its results are only as authoritative as the auditor's qualifications and scope.
+- Confirm who will perform the audit and their credentials, and state in the form's instructions that results should be used to plan remediation, not treated as legal or regulatory certification.
+- Check that the compliance standards listed in the form match the codes that actually apply to the building's location. Local building and fire codes vary, and an incorrect list can cause the wrong standards to be assessed.
+- Decide who may submit registrations and who receives the audit report. Occupancy and building information can be sensitive — restrict access to authorized staff and follow your data retention policies.
+- If the audit is required by a regulatory authority, confirm the authority's name and requirements are captured correctly, since this can determine the audit scope and deliverables.
+
+## Tips
+
+- Have your building's square footage, floor count, occupancy figures, and occupancy permits ready before you start so the form can be completed accurately.
+- Be as specific as possible with your preferred audit dates and the access arrangements, since these drive the audit schedule.
+- If you have a copy of a prior audit report or open findings, mention them in the prior audit findings field — it helps the audit team follow up on known issues.
+- List all compliance standards you expect to be assessed; the auditor will confirm the applicable scope when scheduling.

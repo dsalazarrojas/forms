@@ -1,26 +1,25 @@
-# writing_center_appointment_request - Help Guide
+# Writing Center Appointment Request
 
 ## Purpose
-This form is used to request appointments for the writing center. It collects information from students to determine their writing needs and schedule an appointment with a suitable facilitator. The form is divided into two pages and requires basic information about the student, their preferred subject, and appointment details.
+This form lets students request a one-on-one appointment with the writing center. It is used by the student to share contact information, describe the course and assignment, and propose a preferred date and time. The writing center uses the details to match the student with an available tutor or specialist and to prepare appropriate feedback.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill out the first page with the requested information.
-2. Choose your preferred level of support (e.g., Writing Specialist, Writing Tutor, English Professor).
-3. Select the start and end dates and times for your appointment.
-4. Provide any additional comments or requests.
+## How to Complete This Form
+1. Enter your full name and school email address.
+2. Provide the course or subject and select the assignment type and areas where you need support.
+3. Choose your preferred date and start time, and an end time if you have a specific window.
+4. Select a facilitator preference or leave it as No Preference, add any additional details, and submit.
 
 ## Field-by-Field Explanation
+* **Full Name** (`full_name`, text, required): Your name as it appears in your student record.
+* **Email Address** (`email`, email, required): Your school email for confirmation and tutor messages.
+* **Course or Subject** (`course_subject`, text, required): The course code or subject area for the writing you need help with.
+* **Assignment Type** (`assignment_type`, select one, required): The kind of document — essay, research paper, resume, personal statement, or other.
+* **Type of Support Requested** (`support_needed`, select multiple, optional): Choose areas such as brainstorming, organization, grammar, citations, or revision.
+* **Preferred Appointment Date** (`preferred_date`, date, required): Your first-choice date.
+* **Preferred Start Time** (`preferred_start_time`, time, required): When you would like the session to begin.
+* **Preferred End Time** (`preferred_end_time`, time, optional): When you would like to end; leave blank for the default session length.
+* **Preferred Facilitator Type** (`preferred_facilitator`, select one, optional): Select a role preference or No Preference for the earliest available tutor.
+* **Additional Details or Questions** (`additional_comments`, text, optional): Note your draft status or specific questions for the tutor.
 
-* **student_info**: Enter a brief description of your needs or concerns about writing. This can be a general statement about your writing challenges or specific questions you have.
-* **subject**: Specify the subject or topic you need help with (e.g., essay writing, research paper, grammar).
-* **level**: Choose the level of support you require:
-	+ 0-2 (Beginner)
-	+ 2-4 (Intermediate)
-	+ 4-6 (Advanced)
-* **start_date** and **start_time**: Select the date and time you want to have your appointment. This is the start date and time for your appointment.
-* **end_time**: Select the date and time you want your appointment to end. This is the end date and time for your appointment.
-* **preferred_facilitator**: Choose one or more facilitators you prefer to work with from the list. You can select multiple facilitators, and they will work with you together.
-* **additional_comments**: If you have any additional comments or requests, enter them here. This is an opportunity to provide more information about your needs or concerns.
-
-Note that this form does not require any additional information and fields can be filled out in any order.
+## Before Publishing
+Customize assignment types, support categories, and session lengths to match your center's actual offerings and remove any facilitator role you do not staff. State the center's location (in-person, online, or both), scheduling hours, and cancellation or no-show policy next to the form, and make clear that the center provides feedback and coaching — it does not write, rewrite, or guarantee grades for students. Do not collect sensitive IDs or grades beyond what scheduling requires, and keep student data private in line with your school's education-records policy.

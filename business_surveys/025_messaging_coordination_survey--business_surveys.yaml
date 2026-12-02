@@ -1,98 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: messaging_coordination_survey
+    title: Team Messaging and Coordination Survey
     pages:
     - id: 1
       name: intro
-      label: Introduction
-      hint: null
-      type: text
+      label: About This Survey
+      hint: This short survey maps how our teams communicate day to day and where messages get lost. It takes about five minutes, and results go to the operations team that owns our collaboration tools.
+      type: note
       options: []
       required: false
     - id: 2
       name: tools_rating
-      label: tools_rating
-      hint: null
+      label: Current Messaging Tools Rating (1-5)
+      hint: Overall, how well do the messaging tools you use support your work? 1 is poorly, 5 is excellently.
       type: number
       options: []
       required: true
     - id: 3
       name: challenges
-      label: challenges
-      hint: null
+      label: Coordination Challenges
+      hint: Describe a recent situation where a message got lost, delayed, or duplicated between people or teams.
       type: text
       options: []
       required: false
     - id: 4
       name: improvements
-      label: improvements
-      hint: null
+      label: What Would Improve Coordination
+      hint: What single change to tools or habits would most reduce miscommunication for you?
       type: text
       options: []
       required: false
     - id: 5
       name: communication
-      label: communication
-      hint: null
+      label: How Your Team Communicates Today
+      hint: List the channels your team actually uses daily, e.g. chat for quick questions, email for approvals.
       type: text
       options: []
       required: false
     - id: 6
       name: collaboration
-      label: collaboration
-      hint: null
+      label: Cross-Team Collaboration
+      hint: How do you share information with other teams, and where does that handoff break down?
       type: text
       options: []
       required: false
     - id: 7
       name: suggestions
-      label: suggestions
-      hint: null
+      label: Tool or Process Suggestions
+      hint: Any specific tool, integration, or process change you would like considered.
       type: text
       options: []
       required: false
     - id: 8
       name: team_size
-      label: team_size
-      hint: null
+      label: Team Size
+      hint: How many people are on your immediate team?
       type: number
       options: []
       required: false
     - id: 9
       name: team_location
-      label: team_location
-      hint: null
+      label: Team Work Setup
+      hint: Where does your team work, e.g. fully remote, hybrid, one office, multiple sites?
       type: text
       options: []
       required: false
     - id: 10
       name: messaging_tool
-      label: messaging_tool
-      hint: null
+      label: Primary Messaging Tool
+      hint: Which tool carries most of your team's day-to-day messaging?
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Slack
+      - Microsoft Teams
+      - Google Chat
+      - Discord
+      - WhatsApp or another consumer chat app
+      - Email primarily
+      - Other
       required: true
     - id: 11
       name: email
-      label: email
-      hint: null
+      label: Work Email
+      hint: Optional. Only used if the operations team needs to ask a follow-up question about your answers.
       type: email
       options: []
-      required: true
+      required: false
     - id: 12
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Only if you would rather discuss your feedback by phone.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
       name: notes
-      label: notes
-      hint: null
+      label: Privacy Note
+      hint: Individual responses are seen only by the operations team; reported results are summarized so individuals are not identified.
       type: note
       options: []
       required: false

@@ -1,72 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: spa_session
+    title: Spa Session Booking Form
     pages:
     - id: 1
-      name: spa_session
-      label: Spa Session
-      hint: null
-      type: note
+      name: client_name
+      label: Client Name
+      hint: Enter your full name as it should appear on the booking
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: client_email
+      label: Email Address
+      hint: Enter your email address for booking confirmation
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: client_phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you about your appointment
+      type: text
       options: []
       required: false
-    - id: 2
+    - id: 4
       name: service_type
       label: Service Type
-      hint: null
+      hint: Select the spa service you would like to book
       type: select_one
       options:
       - Massage
       - Facial
       - Manicure
       - Pedicure
-      required: false
-    - id: 3
-      name: service_date
-      label: Service Date
-      hint: null
+      - Body Treatment
+      - Other
+      required: true
+    - id: 5
+      name: preferred_date
+      label: Preferred Date
+      hint: Select your preferred date for the session
       type: date
       options: []
-      required: false
-    - id: 4
-      name: service_time
-      label: Service Time
-      hint: null
+      required: true
+    - id: 6
+      name: preferred_time
+      label: Preferred Time
+      hint: Select your preferred time for the session
       type: time
       options: []
-      required: false
-    - id: 5
-      name: customer_name
-      label: Customer Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: customer_email
-      label: Customer E-mail
-      hint: null
-      type: email
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: customer_phone
-      label: Customer Phone
-      hint: null
+      name: preferred_therapist
+      label: Preferred Therapist
+      hint: Enter the name of your preferred therapist, or leave blank for any available
       type: text
       options: []
       required: false
     - id: 8
-      name: therapist
-      label: Therapist
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: service_details
-      label: Service Details
-      hint: null
+      name: special_requests
+      label: Special Requests or Health Notes
+      hint: Share any allergies, health conditions, or preferences the therapist should know about
       type: text
       options: []
       required: false

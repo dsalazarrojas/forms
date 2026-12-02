@@ -4,82 +4,106 @@ inputSchema:
     title: Distribution Plan Overview Form
     pages:
     - id: 1
-      name: distribution_plan_overview
-      label: Distribution Plan Overview
-      hint: null
+      name: plan_name
+      label: Plan Name
+      hint: A short name for this distribution plan so it is easy to reference.
       type: text
       options: []
       required: true
     - id: 2
+      name: distribution_goal
+      label: Distribution Goal
+      hint: What this plan is intended to achieve, such as moving a product or aid to a region by a target date.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: target_areas
       label: Target Areas
-      hint: null
+      hint: Select every region or area this plan will cover.
       type: select_multiple
       options:
       - North
       - South
       - East
       - West
-      required: true
-    - id: 3
-      name: resources
-      label: Resources
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Central
+      - Other
       required: true
     - id: 4
-      name: timelines
-      label: Timelines
-      hint: null
+      name: distribution_channel
+      label: Distribution Channels
+      hint: Choose the channels this plan uses to get goods where they need to go.
+      type: select_multiple
+      options:
+      - Direct Delivery
+      - Retail Partners
+      - Wholesale
+      - Warehousing
+      - Third-Party Logistics
+      - Online Orders
+      - Other
+      required: true
+    - id: 5
+      name: resources
+      label: Resources Needed
+      hint: Select the main resources required to carry out this plan.
+      type: select_multiple
+      options:
+      - Vehicles
+      - Warehouse Space
+      - Staff
+      - Packaging Materials
+      - Technology or Software
+      - Funding
+      - Other
+      required: true
+    - id: 6
+      name: start_date
+      label: Start Date
+      hint: The date this distribution plan begins.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: end_date
+      label: End Date
+      hint: The expected completion date, if one is set.
       type: date
       options: []
       required: false
-    - id: 5
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+    - id: 8
+      name: responsible_lead
+      label: Responsible Lead
+      hint: The person or team accountable for executing this plan.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: assigned_to
-      label: Assigned to
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - jane
-      - john
       required: true
     - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: text
+      name: budget
+      label: Budget
+      hint: The approved budget for this plan, if known. Leave blank if not set.
+      type: number
       options: []
       required: false
     - id: 10
-      name: distribution_plan_overview_form_comments
-      label: Distribution Plan Overview Form Comments
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: The email address to use for questions about this plan.
+      type: email
+      options: []
+      required: false
+    - id: 11
+      name: contact_phone
+      label: Contact Phone
+      hint: The phone number to use for urgent distribution issues.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: notes
+      label: Notes
+      hint: Additional details, risks, or assumptions worth recording about this plan.
       type: text
       options: []
       required: false

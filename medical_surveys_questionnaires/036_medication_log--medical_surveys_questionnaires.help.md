@@ -1,44 +1,35 @@
-# medication_log - Help Guide
+# Medication Log - Help Guide
 ## Purpose
-This form is for tracking medication usage and related information for healthcare professionals to monitor treatment efficacy and potential risks.
+This form helps you keep a clear record of a medication you take so you and
+your healthcare team can review your dosing history together. It is for anyone
+who takes a prescription or over-the-counter medication, or for a caregiver
+logging on behalf of someone else. It collects the medication name, dose,
+dosing schedule, start and end dates, reason for use, and any side effects you
+notice.
 
 ## How To Complete This Form
-1. Click on the "medication_log" form.
-2. Select a date for when you started taking the medication (medication_start_date).
-3. Select a date for when you plan to stop taking the medication (medication_end_date).
-4. Enter the dosage of the medication (medication_dose).
-5. Choose how often you take the medication (medication_frequency).
-6. Enter the units of the medication (dosage_units).
-7. Select any side effects you are experiencing (medication_side_effects).
-8. Enter any additional frequency information for taking the medication (medication_log_frequency).
-9. Provide a reason for taking the medication (reason_for_use).
+1. Enter the medication name exactly as it appears on the label or prescription.
+2. Enter the amount you take at each dose, then choose the unit (mg, mL, tablet, puff).
+3. Tell us how often you take it, for example "once daily" or "every 6 hours".
+4. Enter the date you started taking the medication. If you have stopped, add the end date.
+5. Optionally, explain why you take the medication.
+6. Select any side effects you have experienced. Leave this blank if you have not noticed any.
 
 ## Field-by-Field Explanation
-- **medication_log_form**: A text field for entering the medication name or description.
-- **medication_date**: Date field for selecting the start date of medication.
-  This field should be filled with a date in a standard format (e.g., MM/DD/YYYY).
-- **medication_dose**: A field for entering the dosage amount of the medication.
-  Enter a numerical value.
-- **medication_frequency**: A field for selecting how often the medication is taken.
-  Choose from standard units like "daily", "weekly", etc.
-- **start_date**: A date field for selecting the start date of medication.
-  This field should be filled with a date in a standard format (e.g., MM/DD/YYYY).
-- **end_date**: A date field for selecting the end date of medication.
-  This field should be filled with a date in a standard format (e.g., MM/DD/YYYY).
-- **how_often**: A field for selecting the frequency of medication.
-  Choose from options like "daily", "weekly", etc.
-- **units**: A field for selecting the units of measurement for the medication dosage.
-  Choose from standard units like "mg", "ml", etc.
-- **side_effects**: A field for selecting any experienced side effects.
-  Choose from provided options or add your own if not listed.
-- **frequency**: A field for entering additional information about the medication's frequency.
-  Enter text to describe how often you take the medication.
-- **reason_for_use**: A field for entering the reason for taking the medication.
-  Provide a brief description of why you are taking the medication.
-- **medication_side_effects**: A field for selecting any experienced side effects.
-  Choose from provided options or add your own if not listed.
-  
-# Tips
-* Make sure to accurately enter all required fields to ensure the form is complete and useful for healthcare professionals.
-* If a field is not required, feel free to add any relevant information that might be helpful.
-* Double-check that you've filled out all fields before submitting the form.
+- **Medication Name**: The name on the label or prescription. Be specific so the record stays accurate.
+- **Dose**: The amount taken at each dose, as a number, for example 25.
+- **Dose Units**: The unit that goes with the dose, such as mg, mL, tablet, or puff.
+- **How Often You Take It**: Your dosing schedule, for example "once daily" or "every 6 hours".
+- **Start Date**: When you began taking the medication.
+- **End Date**: When you stopped. Leave this blank if you are still taking the medication.
+- **Reason for Use**: Why the medication was prescribed or why you are taking it.
+- **Side Effects Experienced**: Any side effects you have noticed. You can select more than one.
+
+## Before publishing
+This form records personal health information. If you publish it for public
+use, host it on a secure connection and ask for only the minimum health
+details needed for the log to be useful. This form is a logging tool only: it
+does not provide medical advice, and a filled-in record is not a substitute
+for professional care. Tell users who will see their entries and how long the
+data will be kept, and remove identifiable details before sharing a completed
+log with anyone outside their care team.

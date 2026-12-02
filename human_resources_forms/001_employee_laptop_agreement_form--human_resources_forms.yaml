@@ -1,102 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: employee_laptop_agreement_form
+    title: Employee Laptop Agreement Form
     pages:
     - id: 1
-      name: laptop_agreement
-      label: Laptop Agreement
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: user_name
+      name: employee_name
       label: Employee Name
-      hint: null
+      hint: Enter the name of the employee receiving the laptop.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: employee_email
+      label: Employee Email
+      hint: Enter the employee's work email address.
+      type: email
+      options: []
+      required: true
     - id: 3
       name: department
       label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
+      hint: Select the department the employee belongs to.
+      type: select_one
+      options:
+      - Executive
+      - Finance
+      - Human Resources
+      - Information Technology
+      - Legal
+      - Marketing
+      - Operations
+      - Sales
+      - Other
+      required: true
     - id: 4
-      name: laptop_model
-      label: Laptop Model
-      hint: null
+      name: employee_title
+      label: Employee Title
+      hint: Enter the employee's job title, such as Software Engineer or Account Manager.
       type: text
       options: []
       required: false
     - id: 5
-      name: agreement_date
-      label: Agreement Date
-      hint: null
-      type: date
+      name: manager_name
+      label: Manager Name
+      hint: Enter the name of the employee's manager, if known.
+      type: text
       options: []
       required: false
     - id: 6
-      name: usage_period
-      label: Usage Period
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: employee_email
-      label: Employee Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: department_manager_email
-      label: Department Manager Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: department
-      label: Department
-      hint: null
+      name: laptop_make
+      label: Laptop Make
+      hint: Select the manufacturer of the laptop being issued.
       type: select_one
       options:
       - Apple
       - Dell
       - HP
-      required: false
-    - id: 10
-      name: employee_title
-      label: Employee Title
-      hint: null
+      - Lenovo
+      - Microsoft Surface
+      - Other
+      required: true
+    - id: 7
+      name: laptop_model
+      label: Laptop Model
+      hint: Enter the model of the laptop, such as MacBook Pro 14 or Latitude 5440.
       type: text
       options: []
-      required: false
-    - id: 11
-      name: manager_title
-      label: Manager Title
-      hint: null
+      required: true
+    - id: 8
+      name: laptop_serial_number
+      label: Laptop Serial Number
+      hint: Enter the serial number printed on the bottom of the laptop or on the box.
       type: text
+      options: []
+      required: true
+    - id: 9
+      name: laptop_condition
+      label: Laptop Condition
+      hint: Select the condition of the laptop at the time it is issued.
+      type: select_one
+      options:
+      - New
+      - Like new
+      - Used - good
+      - Used - fair
+      required: false
+    - id: 10
+      name: issue_date
+      label: Issue Date
+      hint: Select the date the laptop is being issued to the employee.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: expected_return_date
+      label: Expected Return Date
+      hint: Optional. Select the date the laptop is expected to be returned, if a return is planned.
+      type: date
       options: []
       required: false
     - id: 12
-      name: agreement_status
-      label: Agreement Status
-      hint: null
+      name: policy_acknowledgment
+      label: Laptop Usage Policy Acknowledgment
+      hint: Confirm that the employee has read and agrees to the company laptop usage and responsibility policy.
       type: select_one
       options:
-      - Approved
-      - Pending
-      - Denied
-      required: false
+      - I agree
+      - I do not agree
+      required: true
     - id: 13
-      name: laptop_serial_number
-      label: Laptop Serial Number
-      hint: null
+      name: notes
+      label: Notes
+      hint: Optional. Add any notes about the laptop or the agreement, such as accessories included.
       type: text
       options: []
       required: false

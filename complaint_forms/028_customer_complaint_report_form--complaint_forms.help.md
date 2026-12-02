@@ -1,49 +1,47 @@
-# customer_complaint_report_form - Help Guide
+# Customer Complaint Report Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect and document customer complaints, allowing for a thorough understanding of customer issues and concerns.
+
+This form is the internal record staff complete when a customer raises a complaint, by phone, email, in person, or chat. It captures who complained, what went wrong, which order is affected, and where the case stands from first contact through resolution. Filing every complaint the same way makes response times measurable and stops cases from stalling with one person.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1.  Fill in the **Customer Info** field with the customer's name, address, and contact information.
-2.  Select the **Complaint Type** that best describes the issue.
-3.  Describe the **Description of Complaint** in the **Description of Complaint** field.
-4.  Choose the **Contact Method** that the customer used to contact you.
-5.  Select the **Customer Complaint Status** to indicate the current status of the complaint.
-6.  Choose the **Response Status** to indicate the current response status.
-7.  Enter the **Response Date** for the response.
-8.  If needed, attach any **Attachments** related to the complaint.
-9.  Enter any **Additional Comments** regarding the complaint.
-10.  If necessary, repeat the above steps for **Customer Complaint Page 2**.
-11.  Sign and date your report with your **Signature** and **Date**.
-12.  Finally, enter your contact information with **Email** and **Phone Number**.
+1. Enter the order or invoice number if the customer has it.
+2. Categorize the issue and record the customer's name.
+3. Write what happened in the customer's own words, including dates and staff involved.
+4. Record how the complaint arrived and set its current status.
+5. Note any response already sent and its date.
+6. List supporting documents by file name or link, then add internal notes for colleagues.
+7. Sign off with your name, the report date, and the customer's preferred contact details.
 
 ## Field-by-Field Explanation
 
-* **Customer Info (1)**: Enter the customer's name, address, and contact information.
-* **Complaint Type (2)**: Select the type of complaint (e.g., Option 1, Option 2, or Option 3).
-* **Description of Complaint (3)**: Provide a detailed description of the complaint.
-* **Contact Method (4)**: Choose how the customer contacted you (e.g., Option 1, Option 2, or Option 3).
-* **Customer Complaint Status (5)**: Indicate the current status of the complaint.
-* **Response Status (6)**: Indicate the response status.
-* **Response Date (7)**: Enter the date of the response.
-* **Attachment (8)**: If necessary, attach any relevant documents or files.
-* **Additional Comments (9)**: Enter any additional comments or information regarding the complaint.
-* **Customer Complaint Page 2 (10)**: Repeat the above steps for this page.
-* **Customer Info 2 (11)**: Enter the customer's name, address, and contact information for this page.
-* **Description of Complaint 2 (12)**: Provide a detailed description of the complaint for this page.
-* **Contact Method 2 (13)**: Choose how the customer contacted you for this page.
-* **Customer Complaint Status 2 (14)**: Indicate the current status of the complaint for this page.
-* **Response Status 2 (15)**: Indicate the response status.
-* **Response Date 2 (16)**: Enter the date of the response.
-* **Attachment 2 (17)**: If necessary, attach any relevant documents or files.
-* **Additional Comments 2 (18)**: Enter any additional comments or information regarding the complaint.
-* **Customer Signature (19)**: Sign your report with your signature.
-* **Customer Signature (20)**: Sign the report with the customer's signature.
-* **Date (21)**: Enter the date of submission.
-* **Time (22)**: Enter the time of submission.
-* **Email (23)**: Enter your email address.
-* **Phone Number (24)**: Enter your phone number.
+* **Order or Invoice Number** (`customer_complaint_page`, `text`, optional): Ties the complaint to a specific transaction.
+* **Complaint Type** (`complaint_type`, `select_one`, required): Product quality, billing dispute, delivery problem, staff conduct, or other.
+* **Customer Name** (`customer_info`, `text`, required): The person raising the complaint.
+* **What Happened** (`complaint_description`, `text`, required): The customer's account plus dates and anyone involved.
+* **How the Complaint Was Received** (`contact_method`, `select_one`, required): Phone, email, in person, or live chat.
+* **Complaint Status** (`customer_complaint_status`, `select_one`, required): New, under investigation, awaiting customer reply, or resolved.
+* **Response Status** (`response_status`, `select_one`, optional): Whether a reply has been sent, the customer is satisfied, or it was escalated.
+* **Date of Latest Response** (`response_date`, `date`, optional): When our most recent reply went out.
+* **Supporting Document References** (`attachment`, `text`, optional): File names or links for receipts, photos, or email threads stored elsewhere.
+* **Internal Notes** (`additional_comments`, `text`, optional): Context for the next colleague; keep it professional because records can be disclosed.
+* **Reported By (Staff Name)** (`signature`, `text`, required): Who completed this report.
+* **Customer Acknowledgment** (`customer_signature`, `text`, optional): Typed name if the customer reviewed the record at closing.
+* **Date Reported** (`date`, `date`, required): When the complaint was logged.
+* **Time Reported** (`time`, `time`, optional): Approximate time of receipt.
+* **Customer Email** (`email`, `email`, required): Where updates and the resolution are sent.
+* **Customer Phone** (`phone_number`, `text`, optional): Daytime number for follow-up questions.
 
-This is just a basic guide, you can modify as necessary to suit your specific needs.
+## Tips
+
+* Log the complaint the same day it arrives; backdated reports lose details that matter in refund disputes.
+* Quote prices, dates, and order numbers exactly as the customer gave them before verifying against your system.
+* If the customer is angry, record facts rather than characterizations; this file may be read aloud later.
+
+## Before Publishing
+
+* Restrict this form to staff use; customers should have a separate intake form, since these fields include internal status tracking.
+* State your record-retention period for complaint files and follow your local data-protection rules when storing customer contact details.
+* Written responses should acknowledge the issue without admitting liability; have managers review responses to billing disputes and staff-conduct complaints before they are sent.
+* Make sure the escalation option in Response Status matches your real escalation path, including who gets notified.

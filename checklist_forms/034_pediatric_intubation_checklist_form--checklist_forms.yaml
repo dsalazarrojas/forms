@@ -12,196 +12,208 @@
 inputSchema:
   type: object
   properties:
-    title: pediatric_intubation_checklist_form
+    title: Pediatric Intubation Training and Audit Checklist
     pages:
     - id: 1
-      name: medical_history
-      label: Medical history
-      hint: null
-      type: text
+      name: session_date
+      label: Session date
+      hint: "When the simulation or recorded event took place."
+      type: date
       options: []
       required: true
     - id: 2
-      name: vital_signs
-      label: Vital signs
-      hint: null
-      type: text
+      name: session_time
+      label: Session time
+      hint: "Start time of the session or event."
+      type: time
       options: []
       required: true
     - id: 3
-      name: patient_info
-      label: Patient info
-      hint: null
-      type: text
-      options: []
+      name: setting
+      label: Setting
+      hint: "The context this record documents."
+      type: select_one
+      options:
+      - Simulation lab
+      - Training course station
+      - Retrospective log of a real event
       required: true
     - id: 4
-      name: allergies
-      label: Allergies
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: completer_role
+      label: Role of person completing
+      hint: "Your role in the session."
+      type: select_one
+      options:
+      - Physician
+      - Respiratory therapist
+      - Nurse
+      - Paramedic or EMS
+      - Other trainee
+      required: true
     - id: 5
-      name: medications
-      label: Medications
-      hint: null
-      type: text
-      options: []
+      name: experience_level
+      label: Experience level
+      hint: "Self-assessed level at the time of the session."
+      type: select_one
+      options:
+      - Novice
+      - Intermediate
+      - Advanced
       required: false
     - id: 6
-      name: physical_exam
-      label: Physical exam
-      hint: null
+      name: instructor_lead
+      label: Instructor or team lead
+      hint: "Who ran or supervised the session."
       type: text
       options: []
       required: true
     - id: 7
-      name: laboratory_tests
-      label: Laboratory tests
-      hint: null
-      type: text
-      options: []
+      name: patient_age_group
+      label: Patient age group
+      hint: "Age band only — never enter names, dates of birth, or other identifiers."
+      type: select_one
+      options:
+      - Neonate
+      - Infant
+      - Toddler
+      - Preschool age
+      - School age
+      - Adolescent
       required: true
     - id: 8
-      name: imaging_studies
-      label: Imaging studies
-      hint: null
-      type: text
-      options: []
+      name: weight_band
+      label: Weight band
+      hint: "The weight range used in the scenario or taken from the chart, recorded as a band."
+      type: select_one
+      options:
+      - Under 5 kg
+      - 5 to 10 kg
+      - Over 10 to 20 kg
+      - Over 20 to 40 kg
+      - Over 40 kg
       required: false
     - id: 9
-      name: procedure_steps
-      label: Procedure steps
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: complications
-      label: Complications
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: anesthesia
-      label: Anesthesia
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: intubation_success
-      label: Intubation success
-      hint: null
+      name: indication_category
+      label: Indication category
+      hint: "The general reason airway management was practiced or performed."
       type: select_one
       options:
-      - '1'
-      - '2'
+      - Airway obstruction
+      - Respiratory failure
+      - Reduced consciousness
+      - Scheduled procedure
+      - Other
+      required: false
+    - id: 10
+      name: equipment_verified
+      label: Equipment verified against local aid
+      hint: "Sizes and equipment checked against your institution's own resuscitation reference before starting."
+      type: select_one
+      options:
+      - Confirmed
+      - Not confirmed
+      - Not applicable
+      required: true
+    - id: 11
+      name: team_roles_briefed
+      label: Team roles briefed
+      hint: "Every participant knew their role before the scenario began."
+      type: select_one
+      options:
+      - Confirmed
+      - Not confirmed
+      - Not applicable
+      required: true
+    - id: 12
+      name: monitoring_attached
+      label: Monitoring attached
+      hint: "Monitoring applied and visible to the whole team."
+      type: select_one
+      options:
+      - Confirmed
+      - Not confirmed
+      - Not applicable
       required: true
     - id: 13
-      name: intubation_type
-      label: Intubation type
-      hint: null
-      type: select_multiple
+      name: backup_plan_discussed
+      label: Backup airway plan discussed
+      hint: "The team agreed aloud on the fallback plan before the first attempt."
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - Confirmed
+      - Not confirmed
+      - Not applicable
       required: true
     - id: 14
-      name: respiratory_support
-      label: Respiratory support
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
+      name: laryngoscopy_attempts
+      label: Laryngoscopy attempts
+      hint: "Total attempts made during the session."
+      type: number
+      options: []
       required: true
     - id: 15
-      name: ventilation_rate
-      label: Ventilation rate
-      hint: null
+      name: first_attempt_success
+      label: First attempt successful?
+      hint: "Whether the first attempt achieved the session's defined success criterion."
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 16
-      name: sedation
-      label: Sedation
-      hint: null
-      type: select_one
+      name: techniques_used
+      label: Techniques used
+      hint: "Every approach attempted during the session."
+      type: select_multiple
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: true
+      - Direct laryngoscopy
+      - Video laryngoscopy
+      - Supraglottic airway placed
+      - Surgical airway discussed
+      - None of these
+      required: false
     - id: 17
-      name: patient_status
-      label: Patient status
-      hint: null
-      type: text
-      options: []
+      name: difficulties_encountered
+      label: Difficulties encountered
+      hint: "Anything that went wrong or got harder; tick none if the session ran clean."
+      type: select_multiple
+      options:
+      - None
+      - Mask ventilation difficulty
+      - Poor view
+      - Tube placement issues
+      - Desaturation
+      - Equipment problems
+      - Other
       required: false
     - id: 18
-      name: patient_condition
-      label: Patient condition
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: debrief_held
+      label: Debrief held
+      hint: "Whether the team reviewed performance together afterwards."
+      type: select_one
+      options:
+      - Yes — full team
+      - Yes — partial
+      - 'No'
+      required: true
     - id: 19
-      name: patient_outcome
-      label: Patient outcome
-      hint: null
+      name: lessons_identified
+      label: Lessons identified
+      hint: "The specific improvements the team committed to for next time."
       type: text
       options: []
       required: false
     - id: 20
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: instructor_signoff
+      label: Reviewing instructor sign-off
+      hint: "Name of the instructor or reviewer confirming the record."
+      type: text
       options: []
       required: false
     - id: 21
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 22
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 23
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: staff
-      label: Staff
-      hint: null
+      name: additional_notes
+      label: Additional notes
+      hint: "Context worth keeping for program improvement."
       type: text
       options: []
       required: false
-    - id: 25
-      name: patient
-      label: Patient
-      hint: null
-      type: text
-      options: []
-      required: true

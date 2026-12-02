@@ -1,43 +1,36 @@
-# rma_form - Help Guide
+# Product Return Merchandise Authorization Form - Help Guide
+
 ## Purpose
-This form is used to collect information from customers for product return requests.
+This form is used by customers to request authorization to return a product they purchased, whether for a refund, a replacement, or a repair. It collects the customer's contact and shipping details, the order and product information needed to locate the purchase, and the reason for the return. Filling it out correctly gives a customer service or returns team what they need to approve the return and issue a return authorization number.
 
 ## How To Complete This Form
-1. Select the reason for return from the options provided in "Product Return Reason" field.
-2. Enter the reason description for return in the "Reason For Return" field.
-3. Fill in the customer's name, email, phone number, and address in the fields labeled "Customer Name", "Customer Email", "Customer Phone", and "Customer Address", respectively.
-4. Enter the order number for the product being returned.
-5. Check the status of the return request in the "Order Status" field.
-6. If applicable, enter the serial number, description, and reason description for the reason returned item.
-7. Check the status of whether the item was returned in the "Reason Returned Item Returned Status" field.
-8. Enter the date and any comments for the returned item.
-9. Check the box if the customer agrees with the return process.
-10. Sign the form digitally with the current date.
-11. Finally, click "Submit" to complete the form.
+To complete this form, provide your contact and shipping information, then identify the product being returned using the order number and product name. Enter the quantity, choose the action you want (refund, replacement, or repair), and explain the reason for the return. Confirm the return terms and sign with today's date before submitting.
 
 ## Field-by-Field Explanation
-- **Product Return Reason** (`Product Return Reason`, select multiple): Select the reason for return from the options provided.
-- **Reason For Return** (`Reason For Return`, text): Enter a brief description of the reason for return.
-- **Customer Name** (`Customer Name`, text): Enter the customer's name.
-- **Customer Email** (`Customer Email`, email): Enter the customer's email address.
-- **Customer Phone** (`Customer Phone`, text): Enter the customer's phone number.
-- **Customer Address** (`Customer Address`, text): Enter the customer's address.
-- **Order Number** (`Order Number`, number): Enter the order number for the product being returned.
-- **Reason For Return** (`Reason For Return`, text): Enter a brief description of the reason for return.
-- **Product Serial Number** (`Product Serial Number`, text): Enter the serial number of the product being returned.
-- **Customer Note** (`Customer Note`, text): Enter any notes from the customer about the return.
-- **Customer Signature** (`Customer Signature`, text): Enter the customer's signature.
-- **Customer Agreement** (`Customer Agreement`, text): Check the box if the customer agrees with the return process.
-- **RMA Form Completion Status** (`RMA Form Completion Status`, select one): Set the status of the form completion.
-- **Order Status** (`Order Status`, select one): Set the status of the order.
-- **Reason Returned Item ID** (`Reason Returned Item ID`, text): Enter the ID of the item being returned.
-- **Reason Returned Item Serial Number** (`Reason Returned Item Serial Number`, text): Enter the serial number of the item being returned.
-- **Reason Returned Item Description** (`Reason Returned Item Description`, text): Enter a description of the item being returned.
-- **Reason Returned Item Reason Description** (`Reason Returned Item Reason Description`, text): Enter a description of the reason for returning the item.
-- **Reason Returned Item Serial Number** (`Reason Returned Item Serial Number`, text): Enter the serial number of the item being returned.
-- **Reason Returned Item Returned Status** (`Reason Returned Item Returned Status`, select one): Set the status of whether the item was returned.
-- **Reason Returned Item Returned Date** (`Reason Returned Item Returned Date`, date): Enter the date the item was returned.
-- **Reason Returned Item Returned By** (`Reason Returned Item Returned By`, text): Enter the person who returned the item.
-- **Reason Returned Item Returned Comments** (`Reason Returned Item Returned Comments`, text): Enter any comments about the return of the item.
-- **Customer Signature Date** (`Customer Signature Date`, date): Enter the current date of the customer's signature.
-- **Reason Returned Item Return Status** (`Reason Returned Item Return Status`, select one): Set the status of the return of the item.
+### Customer Information
+- **Customer Full Name** (text, required): Enter the name of the person requesting the return. This should match the original purchase.
+- **Customer Email** (email, required): Provide the address where the return authorization and any tracking updates will be sent.
+- **Customer Phone** (text, optional): Enter a number in case the returns team needs to reach you.
+- **Customer Shipping Address** (text, required): Enter your full shipping address, which is used for return labels or a replacement shipment.
+
+### Product And Order Information
+- **Order Number** (text, required): Enter the order number the product was purchased under. If your order number has letters or dashes, that is fine — type it exactly as shown on your receipt.
+- **Product Name** (text, required): Enter the name of the product you are returning.
+- **Product Serial Number** (text, optional): If the product has a serial number (often on a label or sticker), enter it so the team can locate the exact unit.
+- **Quantity To Return** (number, required): Enter how many of this item you are returning.
+
+### Return Details
+- **Requested Action** (select, required): Choose what you would like done with the item: Return For Refund, Replacement, Repair, or Other.
+- **Reason For Return** (text, required): Briefly explain why you are returning the product, such as a defect, damage in shipping, or an incorrect size.
+- **Additional Notes** (text, optional): Add any other details or instructions about how you'd like the return handled.
+
+### Confirmation
+- **Customer Signature** (text, required): Type your full name to confirm this return request is accurate and authorized.
+- **Signature Date** (date, required): Enter the date you are submitting the request.
+- **Return Terms Agreement** (select, required): Choose Yes to confirm you read and agree to the return and restocking terms before you submit.
+
+## Before Publishing
+- This form authorizes a return, so confirm your actual return window, restocking-fee policy, and refund timeline are stated in your customer-facing return terms before publishing. Do not imply a policy you do not enforce.
+- The required action and reason fields drive how returns get processed, so make sure the Requested Action options match the options your team actually supports.
+- Customer name, email, and shipping address are personal data; tell customers how this information is used to process the return and how long it is retained.
+- Replacing "Enter a number" fields where order numbers can contain letters (such as the Order Number here) with text avoids frustrating users for entering valid alphanumeric IDs.

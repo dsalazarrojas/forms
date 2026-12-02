@@ -1,25 +1,22 @@
-# glacier_information_survey - Help Guide
+# Glacier Field Observation Survey
+
 ## Purpose
-The glacier information survey is a form used to collect data on glaciers, their locations, sizes, conditions, and other relevant information.
+This survey standardizes field and remote observations of glaciers for research or educational teams. It is used by observers, students, or field crews to record location, date, physical characteristics, and method for each glacier. Consistent records make it easier to compare observations over time and across sites.
 
-## How To Complete This Form
-
-1. To complete this form, simply select each field with the relevant information for the glacier you are surveying.
-2. Make sure to fill out all required fields, indicated by a star (*) at the end of the label.
-3. If a field is optional, fill it out if you have additional information that you believe will be helpful for the survey.
+## How to Complete This Form
+1. Select the glacier location and enter the observation date.
+2. Choose the size, condition, coloration, altitude, and method that best describe what you observed.
+3. Use the notes area for anything not covered by the structured fields, such as weather or access notes.
 
 ## Field-by-Field Explanation
+* **Glacier Location** (`glacier_location`, select_one): Region or range where the glacier was observed.
+* **Date of Observation** (`date_of_observation`, date): Date the observation was made.
+* **Glacier Size** (`glacier_size`, select_multiple): Estimated area range for the glacier.
+* **Additional Notes** (`prophets`, note): Free-form comments about the glacier or observation conditions.
+* **Glacier Condition** (`glacier_condition`, select_one): Current stability or dynamics observed.
+* **Glacier Coloration** (`glacier_coloration`, select_multiple): Dominant colors observed on the surface.
+* **Observation Method** (`observation_method`, select_one): How the observation was made (field visit, satellite, etc.).
+* **Glacier Altitude** (`glacier_altitude`, select_one): Elevation band where the glacier sits.
 
-* **Glacier Location** (1, select_one, required/optional): Choose the location of the glacier you are surveying, such as "Yes" or "No".
-* **Date of Observation** (2, date, required/optional): Enter the date you observed the glacier. This could be the date you visited the glacier or the date you received the information.
-* **Glacier Size** (3, select_multiple, required/optional): Indicate if the glacier is "Yes" or "No" in terms of size, such as its area or volume.
-* **Prophets** (4, note, required/optional): Add any additional information or comments about the glacier that are not included in other fields.
-* **Glacier Condition** (5, select_one, required/optional): Choose the condition of the glacier, such as "Yes" or "No", indicating its state or status.
-* **Glacier Coloration** (6, select_multiple, required/optional): Select "Yes" or "No" for each coloration of the glacier, such as white, blue, or black.
-* **Observation Method** (7, select_one, required/optional): Choose the method of how you observed the glacier, such as "Yes" or "No", indicating if it was done in person, via satellite, or other means.
-* **Glacier Altitude** (8, select_one, required/optional): Select the altitude of the glacier, "Yes" or "No", indicating its height or presence.
-
-## Tips
-* Make sure to be as specific as possible with your answers, as this will help provide the most accurate information for the survey.
-* If you are unsure about a field, leave it blank or contact the survey team for clarification. 
-* If you have any additional comments or information not included in this form, add them to the "Prophets" field.
+## Before Publishing
+This form supports general scientific documentation, not operational safety or hazard assessment. Remind field observers to follow local safety protocols and not to use form responses as a substitute for real-time avalanche, crevasse, or weather guidance. If data may be published, add a note about data accuracy, image rights, and that observations reflect a single point in time.

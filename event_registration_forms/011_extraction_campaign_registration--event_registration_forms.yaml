@@ -1,194 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: extraction_campaign_registration
+    title: Invasive Plant Extraction Campaign Registration Form
     pages:
     - id: 1
+      name: about_this_campaign
+      label: About This Campaign
+      hint: Join our volunteer crew removing invasive plants from local natural areas. No experience needed - tools, gloves, and on-site training are provided at every session. Fields marked Required must be completed before you submit.
+      type: note
+      options: []
+      required: false
+    - id: 2
       name: first_name
       label: First Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      hint: Enter your first name as you would like it to appear on our crew roster.
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: last_name
+      label: Last Name
+      hint: Enter your family name so we can match your waiver and sign-in sheet.
+      type: text
       options: []
       required: true
     - id: 4
-      name: campaign_type
-      label: Campaign Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: email
+      label: Email
+      hint: We send session confirmations, meeting-point maps, and cancellation notices here.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
+      name: phone
+      label: Phone Number
+      hint: A mobile number we can reach on session days if a site changes or a session is rained out.
+      type: text
       options: []
       required: true
     - id: 6
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: participant_details
-      label: Participant Details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: preferred_dates
-      label: Preferred Dates
-      hint: null
+      name: shifts
+      label: Sessions You Can Attend
+      hint: Choose every window that works for you - we build the crew schedule from these answers.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: consent
-      label: Consent
-      hint: null
+      - Weekday mornings (9 am - noon)
+      - Weekday afternoons (1 pm - 4 pm)
+      - Saturday mornings (9 am - noon)
+      - Sunday afternoons (1 pm - 4 pm)
+      required: true
+    - id: 7
+      name: volunteer_role
+      label: Preferred Volunteer Role
+      hint: Pick the job you want most; roles are confirmed at sign-in based on crew needs.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Ground crew (pulling, cutting, and bagging plants)
+      - Crew lead (for experienced volunteers comfortable guiding others)
+      - Registration and refreshments table
+      - Tool and gear checkout
+      required: true
+    - id: 8
+      name: experience_level
+      label: Prior Experience (optional)
+      hint: Helps us balance crews - choose the closest answer.
+      type: select_one
+      options:
+      - First extraction event
+      - 1-3 events attended
+      - Regular volunteer (4+ events)
+      required: false
+    - id: 9
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone not attending with you whom we can call if anything happens on site.
+      type: text
+      options: []
       required: true
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: The best number for your emergency contact during session hours.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: consent_waiver
+      label: Volunteer Waiver Agreement
+      hint: Read the volunteer waiver and safety guidelines linked from this form before answering.
+      type: select_one
+      options:
+      - I have read and agree to the volunteer waiver and safety guidelines
+      - I need a copy of the waiver sent to me before I can agree
+      required: true
+    - id: 12
+      name: photo_release
+      label: Photo Release (optional)
+      hint: We photograph work sessions for our newsletter and social media.
+      type: select_one
+      options:
+      - Yes, I consent to appear in event photos
+      - No, please exclude me from photos
+      required: false
+    - id: 13
+      name: physical_notes
+      label: Mobility, Allergies, or Health Notes (optional)
+      hint: Terrain is uneven and work is physical - tell us anything that helps us assign you a suitable station.
       type: text
       options: []
       required: false
-    - id: 11
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: true
-    - id: 12
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Event Registration Forms
-      - Other
-      required: true
-    - id: 13
-      name: output_file
-      label: Output File
-      hint: null
-      type: select_one
-      options:
-      - 011 extraction campaign registration--event registration forms
-      - other
-      required: true
     - id: 14
-      name: description
-      label: Description
-      hint: null
+      name: relevant_experience
+      label: Relevant Skills or Experience (optional)
+      hint: Plant identification, chain-of-custody bagging, first aid certification, group leadership - anything useful on site.
       type: text
       options: []
       required: false
     - id: 15
-      name: category_description
-      label: Category Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_description
-      label: Form Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: form_category
-      label: Form Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: form_category_description
-      label: Form Category Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: form_category_tags
-      label: Form Category Tags
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: form_tags
-      label: Form Tags
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_comments
-      label: Form Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_comments_required
-      label: Form Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_comments_text
-      label: Form Comments Text
-      hint: null
+      name: comments
+      label: Anything Else We Should Know?
+      hint: Questions about sites, rideshares, group sign-ups, or anything the fields above did not cover.
       type: text
       options: []
       required: false

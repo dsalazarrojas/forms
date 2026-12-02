@@ -1,30 +1,31 @@
 # Stock Forecasting Data Request Form - Help Guide
+
 ## Purpose
-This form is designed to collect information from users related to stock forecasting data requests. It gathers details about stock symbols, forecast periods, and the intended use of the data.
+
+This form is used by analysts, researchers, and trading teams to request stock forecasting data from a central data team. It tells the data team which stock or stocks you need forecasts for, how far into the future, how quickly it is needed, and how the data will be used. Collecting this information in one place lets the data team prioritize and deliver the right dataset in the right format.
 
 ## How To Complete This Form
 
-1. To complete this form, select the stock symbol you are interested in.
-2. Choose the forecast period for which you are requesting data.
-3. Indicate the urgency of your data request (Low, Medium, or High).
-4. Select the intended use of the data (Investment Decision Making, Data Analysis, or Other).
-5. If necessary, provide additional comments about your data request.
-6. If you have multiple stocks of interest, repeat steps 1-5 for each stock.
+1. Enter your **name**, **work email**, and an optional **department or team**.
+2. Provide the **stock symbol** you need forecast data for.
+3. Select the **forecast period** (for example, one week or one month) and the **urgency** of the request.
+4. Choose every **intended use** that applies to your request.
+5. If you need more than one symbol, list them in **Additional Symbols**.
+6. Choose a **delivery preference** and add any **comments** for the data team.
 
 ## Field-by-Field Explanation
 
-* **Stock Symbol** (`stock_symbol`, `text`, required): Enter the stock symbol (e.g., `AAPL` for Apple Inc.).
-* **Forecast Period** (`forecast_period`, `select_one`, true): Select the forecast period for which you are requesting data. Options are: One Day, Three Days, One Week, Two Weeks, or One Month.
-* **Urgency** (`urgency`, `select_one`, true): Indicate the urgency of your data request. Options are: Low, Medium, or High.
-* **Intended Use** (`intended_use`, `select_multiple`, false): Select the intended use of the data. Options are: Investment Decision Making, Data Analysis, or Other.
-* **Stock Forecast Data Request Comments** (`stock_forecast_data_request_form_comments`, `note`, false): Provide any additional comments about your data request.
-* **Stock 2** (`stock_symbol_2`, `text`, false): Enter the stock symbol for the second stock (if applicable).
-* **Intended Use 2** (`intended_use_2`, `select_multiple`, false): Select the intended use of the data for the second stock (if applicable).
-* **Stock Forecast Data Request Comments 2** (`stock_forecast_data_request_form_comments_2`, `note`, false): Provide any additional comments about the data request for the second stock (if applicable).
-* ... (similar fields for each stock)
+- **Requester Name** (required): Your full name, so the data team knows who to credit.
+- **Requester Email** (required): Where the data files and updates are sent.
+- **Department or Team** (optional): Helps the data team understand the context of your request.
+- **Stock Symbol** (required): The ticker symbol — for example, AAPL for Apple.
+- **Forecast Period** (required): The forecast horizon you need covered.
+- **Urgency** (required): Low for routine requests, Medium for this week, High for time-sensitive analysis.
+- **Intended Use** (required): Select all that apply. This helps the data team confirm the data is suitable for your purpose.
+- **Additional Symbols** (optional): Extra tickers for the same request, comma-separated.
+- **Delivery Preference** (required): How you would like to receive the data.
+- **Comments** (optional): Any extra context, such as specific date ranges or granularity.
 
-## Tips
+## Before Publishing
 
-* Make sure to fill out each field accurately to help us provide the best possible assistance.
-* If you have any further questions or concerns, please don't hesitate to reach out to us.
-* Thank you for using this form to communicate your stock forecasting data requests.
+Confirm with the data team which forecast periods and delivery options they can actually support before the form goes live, so requesters are not offered options you cannot fulfil. The form collects forecast data only — state that the data is provided for analysis and is not a recommendation to buy or sell any security, and let requesters know whether it is licensed for redistribution. Decide how long urgent requests take to fulfil and publish that expectation, so response times match what the form implies. Review access controls on the shared drive or API so only authorized requesters receive the data.

@@ -12,110 +12,82 @@
 inputSchema:
   type: object
   properties:
-    title: shipping_label_issue_contact_form
+    title: Shipping Label Issue Report
     pages:
     - id: 1
       name: contact_form
-      label: shipping_label_issue_contact_form
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: What's wrong with your label?
+      hint: Pick the closest match so your report reaches the right specialist.
+      type: select_one
+      options:
+      - Label won't print or download
+      - Wrong or garbled address on the label
+      - Label won't scan at drop-off
+      - Charged for a label I didn't use
+      - Label shows voided or expired
+      - Other
+      required: true
     - id: 2
       name: contact_person
-      label: contact_person
-      hint: null
+      label: Your name
+      hint: The person our support team should reply to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email_address
-      label: email_address
-      hint: null
+      label: Email address
+      hint: Where we'll send the fixed or reissued label.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone number (optional)
+      hint: Only if you'd like a call about this issue.
       type: text
       options: []
       required: false
     - id: 5
       name: shipping_order_id
-      label: shipping_order_id
-      hint: null
+      label: Order or shipment number
+      hint: From your confirmation email or account order history - this is how we pull up the exact label.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: issue_description
-      label: issue_description
-      hint: null
+      label: Describe what happened
+      hint: What you saw, what you expected, and whether any packages are stuck because of it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: attachments
-      label: attachments
-      hint: null
-      type: text
-      options: []
+      label: Which carrier were you using?
+      hint: Helps us route the fix - some carriers need different reprint steps.
+      type: select_one
+      options:
+      - USPS
+      - UPS
+      - FedEx
+      - DHL
+      - Other
       required: false
     - id: 8
       name: attachment_files
-      label: attachment_files
-      hint: null
-      type: text
+      label: When did you first notice the problem?
+      hint: Your best estimate is fine.
+      type: date
       options: []
       required: false
     - id: 9
       name: issue_priority
-      label: issue_priority
-      hint: null
+      label: How urgent is this?
+      hint: High = a package can't ship today; Medium = shipping is delayed but not today; Low = billing question or no immediate deadline.
       type: select_one
       options:
       - Low
       - Medium
       - High
-      required: false
-    - id: 10
-      name: follow_up_status
-      label: follow_up_status
-      hint: null
-      type: select_one
-      options:
-      - Not Followed Up
-      - Followed Up
-      - Followed Up - Scheduled
-      - Followed Up - Completed
-      required: false
-    - id: 11
-      name: follow_up_date
-      label: follow_up_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: follow_up_time
-      label: follow_up_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: customer_service_team
-      label: customer_service_team
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: customer_service_agent
-      label: customer_service_agent
-      hint: null
-      type: text
-      options: []
       required: false

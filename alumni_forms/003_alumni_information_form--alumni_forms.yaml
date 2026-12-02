@@ -6,28 +6,28 @@ inputSchema:
     - id: 1
       name: section_contact_info
       label: -- Contact Information --
-      hint: null
+      hint: Start here with your current contact details.
       type: note
       options: []
       required: false
     - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on your official records.
       type: text
       options: []
       required: true
     - id: 3
       name: middle_name
       label: Middle Name
-      hint: null
+      hint: Enter your middle name or initial, if you have one.
       type: text
       options: []
       required: false
     - id: 4
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it appears on your official records.
       type: text
       options: []
       required: true
@@ -41,63 +41,63 @@ inputSchema:
     - id: 6
       name: email_primary
       label: Primary Email Address
-      hint: null
+      hint: Enter the email address you check most often.
       type: email
       options: []
       required: true
     - id: 7
       name: email_secondary
       label: Secondary Email Address
-      hint: Optional backup email
+      hint: Optional backup email in case your primary address changes.
       type: email
       options: []
       required: false
     - id: 8
       name: phone_mobile
       label: Mobile Phone Number
-      hint: null
+      hint: Enter the mobile number we can use to reach you quickly.
       type: text
       options: []
       required: true
     - id: 9
       name: phone_home
       label: Home Phone Number
-      hint: null
+      hint: Enter your home phone number, if you have one.
       type: text
       options: []
       required: false
     - id: 10
       name: street_address
       label: Street Address
-      hint: null
+      hint: Enter your street address, including house or building number.
       type: text
       options: []
       required: true
     - id: 11
       name: city
       label: City
-      hint: null
+      hint: Enter the city or town where you live.
       type: text
       options: []
       required: true
     - id: 12
       name: state_province
       label: State/Province
-      hint: null
+      hint: Enter your state or province of residence.
       type: text
       options: []
       required: true
     - id: 13
       name: zip_postal
       label: ZIP/Postal Code
-      hint: null
+      hint: Enter your ZIP or postal code, without dashes.
       type: text
       options: []
       required: true
     - id: 14
       name: country
       label: Country
-      hint: null
+      hint: Select the country where you currently live.
       type: select_one
       options:
       - United States
@@ -109,21 +109,21 @@ inputSchema:
     - id: 15
       name: section_academic_record
       label: -- Academic Record --
-      hint: null
+      hint: Tell us about your time at the institution.
       type: note
       options: []
       required: false
     - id: 16
       name: graduation_year
       label: Graduation Year
-      hint: null
+      hint: Enter the year you graduated or the year you last attended.
       type: number
       options: []
       required: true
     - id: 17
       name: degree_type
       label: Degree Type
-      hint: null
+      hint: Select the highest degree you earned from the institution.
       type: select_one
       options:
       - Associate Degree
@@ -137,14 +137,14 @@ inputSchema:
     - id: 18
       name: major_primary
       label: Primary Major
-      hint: null
+      hint: Enter the primary field of study for your degree.
       type: text
       options: []
       required: true
     - id: 19
       name: major_secondary
       label: Secondary Major/Minor
-      hint: null
+      hint: Enter any additional major or minor you completed.
       type: text
       options: []
       required: false
@@ -158,14 +158,14 @@ inputSchema:
     - id: 21
       name: section_family_info
       label: -- Family Information --
-      hint: null
+      hint: Optional details that help us recognize alumni families.
       type: note
       options: []
       required: false
     - id: 22
       name: marital_status
       label: Marital Status
-      hint: null
+      hint: Select your current marital status, or choose not to say.
       type: select_one
       options:
       - Single
@@ -178,38 +178,38 @@ inputSchema:
     - id: 23
       name: spouse_name
       label: Spouse/Partner Name
-      hint: null
+      hint: Enter your spouse or partner's full name, if applicable.
       type: text
       options: []
       required: false
     - id: 24
       name: spouse_alumni
-      label: Is your spouse/partner also an alumnus
-      hint: null
+      label: Is your spouse/partner also an alumnus/alumna?
+      hint: Select 'Yes' if your spouse or partner also attended the institution.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Applicable
       required: false
     - id: 25
       name: children_count
       label: Number of Children
-      hint: null
+      hint: Enter the number of children you have, if any.
       type: number
       options: []
       required: false
     - id: 26
       name: section_employment
       label: -- Employment Information --
-      hint: null
+      hint: Optional career details used for alumni programs and mentorship.
       type: note
       options: []
       required: false
     - id: 27
       name: employment_status
       label: Current Employment Status
-      hint: null
+      hint: Select the option that best describes your current situation.
       type: select_one
       options:
       - Employed Full-time
@@ -223,49 +223,49 @@ inputSchema:
     - id: 28
       name: employer_name
       label: Employer/Organization Name
-      hint: null
+      hint: Enter the name of your current employer or organization.
       type: text
       options: []
       required: false
     - id: 29
       name: job_title
       label: Job Title/Position
-      hint: null
+      hint: Enter your current job title or position.
       type: text
       options: []
       required: false
     - id: 30
       name: industry_field
       label: Industry/Field
-      hint: null
+      hint: Enter the industry or field you work in.
       type: text
       options: []
       required: false
     - id: 31
       name: work_email
       label: Work Email Address
-      hint: null
+      hint: Enter your work email address, if you want to be contacted there.
       type: email
       options: []
       required: false
     - id: 32
       name: work_phone
       label: Work Phone Number
-      hint: null
+      hint: Enter your work phone number, if applicable.
       type: text
       options: []
       required: false
     - id: 33
       name: section_updates
       label: -- Updates and Preferences --
-      hint: null
+      hint: Choose how you would like to stay in touch.
       type: note
       options: []
       required: false
     - id: 34
       name: news_interest
       label: I would like to receive alumni news and updates
-      hint: null
+      hint: Choose whether and how you want to receive alumni news and updates.
       type: select_one
       options:
       - Yes - Email
@@ -276,11 +276,11 @@ inputSchema:
     - id: 35
       name: event_notifications
       label: I want to be notified about upcoming alumni events
-      hint: null
+      hint: Choose whether you want to hear about upcoming alumni events.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 36
       name: directory_listing
@@ -288,8 +288,8 @@ inputSchema:
       hint: This allows other alumni to connect with you
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 37
       name: additional_notes

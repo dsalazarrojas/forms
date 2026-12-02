@@ -1,45 +1,40 @@
-# real_estate_legally_binding_agreement_form - Help Guide
+# Real Estate Agent Agreement Form - Help Guide
+
 ## Purpose
-The Real Estate Legally Binding Agreement Form is a document used to create a formal agreement between a client and a real estate agent. This form outlines the terms and conditions of their representation, including client and agent information, agreement terms, termination, and fees.
+This form records the terms of a representation agreement between a client and a real estate agent, including the type and duration of the agreement, the agent's fee, and any termination conditions. Clients and agents use it to document their working relationship before a property transaction. It collects both parties' names and addresses, the agreement dates and fee details, and signatures to confirm both sides accept the terms.
 
 ## How To Complete This Form
-
-1.  Start by reviewing the form carefully to understand its purpose and scope.
-2.  Fill in the client and agent contact information (fields 2, 3, 4, 5).
-3.  Specify the start and end dates of the agreement (fields 6, 7).
-4.  Select the agreement term (field 8) and duration (field 9) that suits the transaction.
-5.  Define the notice period and unit of measurement for termination (fields 10, 11).
-6.  Specify the agent's fee and rate (fields 13, 14).
-7.  Indicate the client's fee (field 15).
-8.  Select the reason for termination (field 17).
-9.  Specify the termination date and notice period (fields 18, 20).
-10.  Fill in any additional termination reason details (field 21).
-11.  Sign the form with the client's and agent's signature (fields 22, 23).
-12.  Add any additional comments or notes about the agreement (field 25).
+1. Enter the full name and address of the client and the real estate agent.
+2. Set the agreement start and end dates.
+3. Select the agreement type and its duration.
+4. Enter the notice period and its unit of measurement, if a termination notice is required.
+5. Enter the agent fee and fee rate, plus any client fee.
+6. If the agreement is being terminated, select the reason, date, and notice period.
+7. Provide any termination details and notes.
+8. Both parties must sign before submitting.
 
 ## Field-by-Field Explanation
-* **client_name** (field 2): Enter the name of the client. This field is optional but recommended for formal identification purposes.
-* **client_address** (field 3): Enter the address of the client for communication purposes.
-* **real_estate_agent_name** (field 4): Enter the name of the real estate agent or company. This field is optional but recommended for identification purposes.
-* **real_estate_agent_address** (field 5): Enter the address of the real estate agent or company. This field is optional but recommended for communication purposes.
-* **start_date** (field 6): Specify the start date of the agreement.
-* **end_date** (field 7): Specify the end date of the agreement.
-* **real_estate_agreement_term** (field 8): Select the term of the agreement from the options provided. This will define the scope of the representation.
-* **real_estate_agreement_term_duration** (field 9): Select the duration of the agreement from the options provided. This will define the length of the agreement.
-* **notice_period** (field 10): Enter the notice period required for termination.
-* **notice_period_unit** (field 11): Select the unit of measurement for the notice period (e.g., days, months, years).
-* **notice_period_duration** (field 12): Enter the notice period duration.
-* **real_estate_agent_fee** (field 13): Enter the agent's fee for services.
-* **real_estate_agent_fee_rate** (field 14): Enter the fee rate or percentage for the agent's fee.
-* **client_fee** (field 15): Enter the client's fee for services.
-* **termination_reason** (field 17): Select the reason for termination from the options provided.
-* **termination_date** (field 18): Specify the termination date of the agreement.
-* **termination_notice_period** (field 20): Enter the termination notice period required for termination.
-* **termination_notice_period_unit** (field 21): Select the unit of measurement for the termination notice period.
-* **termination_reason_details** (field 21): Enter any additional details about the termination reason.
-* **client_signature** (field 22): Sign the form with the client's signature.
-* **agent_signature** (field 23): Sign the form with the agent's signature.
-* **termination_date_note** (field 24): Enter any additional comments or notes about the termination date.
-* **real_estate_agreement_form_notes** (field 25): Enter any additional comments or notes about the agreement.
+* **Client Name** (`client_name`, text, required): Enter the full legal name of the client entering this agreement.
+* **Client Address** (`client_address`, text, optional): Enter the client's mailing address for the agreement.
+* **Real Estate Agent Name** (`real_estate_agent_name`, text, required): Enter the full name of the real estate agent or the agent's company.
+* **Real Estate Agent Address** (`real_estate_agent_address`, text, optional): Enter the mailing address of the real estate agent or the agent's company.
+* **Agreement Start Date** (`start_date`, date, required): Enter the date on which the agreement takes effect.
+* **Agreement End Date** (`end_date`, date, required): Enter the date on which the agreement expires.
+* **Agreement Type** (`real_estate_agreement_term`, select one, required): Select the type of agency agreement being entered.
+* **Agreement Duration** (`real_estate_agreement_term_duration`, select one, required): Select the length of time the agreement will remain in effect.
+* **Notice Period** (`notice_period`, number, optional): Enter how much advance notice either party must give to end the agreement.
+* **Notice Period Unit** (`notice_period_unit`, select one, optional): Select whether the notice period is measured in days, weeks, or months.
+* **Agent Fee** (`real_estate_agent_fee`, number, required): Enter the fee amount the client will pay the agent for services.
+* **Agent Fee Rate** (`real_estate_agent_fee_rate`, text, required): Enter the fee rate or percentage that determines the agent's commission.
+* **Client Fee** (`client_fee`, number, optional): Enter any fee the client is responsible for, if applicable.
+* **Termination Reason** (`termination_reason`, select one, optional): Select the reason for terminating the agreement, if it is being ended early.
+* **Termination Date** (`termination_date`, date, optional): Enter the date the agreement is terminated.
+* **Termination Notice Period** (`termination_notice_period`, number, optional): Enter the notice period required for this termination, if any.
+* **Termination Notice Period Unit** (`termination_notice_period_unit`, select one, optional): Select whether the termination notice period is measured in days, weeks, or months.
+* **Termination Reason Details** (`termination_reason_details`, text, optional): Provide any additional details explaining the reason for termination.
+* **Client Signature** (`client_signature`, text, required): Enter the client's name as their signature.
+* **Agent Signature** (`agent_signature`, text, required): Enter the agent's name as their signature.
+* **Agreement Notes** (`real_estate_agreement_form_notes`, text, optional): Add any additional comments or notes about the agreement.
 
-Note: The actual labels and field names may vary based on the field id in the YAML provided.
+## Before Publishing
+This form is a general template, not legal advice, and completing it does not guarantee that an agreement is enforceable. Real estate agency requirements vary by state and jurisdiction, so have a licensed real estate attorney review the terms, fee structure, and termination clauses before using it. Text-based signature fields may not satisfy signing or notarization requirements, so confirm whether your transaction requires a witnessed or notarized signature. Do not present the completed form as a legally binding contract without professional review.

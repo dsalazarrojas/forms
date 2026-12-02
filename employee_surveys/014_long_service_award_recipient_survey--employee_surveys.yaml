@@ -1,198 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: long_service_award_recipient_survey
+    title: Long Service Award Recipient Survey
     pages:
     - id: 1
-      name: award_issuer
-      label: Award Issuer
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: employee_name
+      label: Employee Name
+      hint: Enter the full name of the employee receiving the long service award.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: award_year
-      label: Award Year
-      hint: null
-      type: number
+      name: department
+      label: Department
+      hint: Enter the department the employee works in.
+      type: text
       options: []
       required: true
     - id: 3
-      name: award_length
-      label: Award Length
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: employee_name
-      label: Employee Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
       name: recognition_date
       label: Recognition Date
-      hint: null
+      hint: Select the date the employee was recognized.
       type: date
       options: []
       required: true
+    - id: 4
+      name: award_year
+      label: Award Year
+      hint: Enter the year the long service award was granted.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: years_of_service
+      label: Years of Service Recognized
+      hint: Enter the service milestone the award recognizes, such as 5, 10, or 15 years.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: award_issuer
+      label: Award Issuer
+      hint: Select whether the award came from within the company or from an outside organization.
+      type: select_one
+      options:
+      - Internal
+      - External
+      required: true
     - id: 7
-      name: milestone_celebration_type
-      label: Milestone Celebration Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 8
-      name: employee_satisfaction
-      label: Employee Satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: true
-    - id: 9
       name: recognition_type
       label: Recognition Type
-      hint: null
+      hint: Select the type of recognition the employee received.
+      type: select_multiple
+      options:
+      - Certificate
+      - Gift
+      - Monetary Award
+      - Recognition Event
+      - Public Announcement
+      required: true
+    - id: 8
+      name: milestone_celebration_type
+      label: Celebration Type
+      hint: Select how the milestone was celebrated.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Individual Recognition
+      - Group Ceremony
+      - No Celebration
+      required: true
+    - id: 9
+      name: employee_satisfaction
+      label: Employee Satisfaction
+      hint: Select how satisfied the employee appeared with the recognition.
+      type: select_one
+      options:
+      - Satisfied
+      - Neutral
+      - Dissatisfied
       required: true
     - id: 10
+      name: celebration_budget
+      label: Celebration Budget
+      hint: Enter the amount spent on the recognition or celebration, if known.
+      type: number
+      options: []
+      required: false
+    - id: 11
       name: feedback
       label: Feedback
-      hint: null
+      hint: Add any comments about how the award or recognition went.
       type: text
       options: []
-      required: true
-    - id: 11
+      required: false
+    - id: 12
       name: suggestions
       label: Suggestions
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: milestone_celebration_frequency
-      label: Milestone Celebration Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
-      name: milestone_celebration_budget
-      label: Milestone Celebration Budget
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: employee_satisfaction_level
-      label: Employee Satisfaction Level
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: true
-    - id: 15
-      name: award_frequency
-      label: Award Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: milestone_celebration_budget_amount
-      label: Milestone Celebration Budget Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: milestone_celebration_frequency_other
-      label: Milestone Celebration Frequency Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: milestone_celebration_budget_other
-      label: Milestone Celebration Budget Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: award_issuer_satisfaction
-      label: Award Issuer Satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
-    - id: 20
-      name: award_issuer_satisfaction_other
-      label: Award Issuer Satisfaction Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: milestone_celebration_frequency_employees
-      label: Milestone Celebration Frequency Employees
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: milestone_celebration_frequency_employees_other
-      label: Milestone Celebration Frequency Employees Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: milestone_celebration_budget_employees
-      label: Milestone Celebration Budget Employees
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: milestone_celebration_budget_employees_other
-      label: Milestone Celebration Budget Employees Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: milestone_celebration_frequency_employees_other
-      label: Milestone Celebration Frequency Employees Other
-      hint: null
+      hint: Suggest any improvements to the long service award program.
       type: text
       options: []
       required: false

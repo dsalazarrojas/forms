@@ -1,34 +1,38 @@
-# shipper_intake_form - Help Guide
+# Shipper Intake Form - Help Guide
+
 ## Purpose
-The shipper_intake_form is a data collection tool used for tracking and managing package deliveries from shippers.
+Use this form to log incoming packages received from shipping carriers such as UPS, FedEx, DHL, or USPS. It is for receiving or warehouse staff who need to record each shipment as it arrives so packages can be tracked from the moment they enter the building. The form collects the carrier, tracking number, shipper contact details, and package measurements, along with notes on the package's condition.
 
 ## How To Complete This Form
-1. Review the form carefully and ensure you have all necessary information before starting.
-2. Complete each field accurately and thoroughly.
-3. Double-check your entries for errors and inconsistencies.
+To complete this form, follow these steps:
+1. Select the shipping carrier that delivered the package.
+2. Enter the tracking number printed on the shipping label.
+3. Enter the name of the company or person who sent the package.
+4. Optional: enter the shipper's phone number and email.
+5. Optional: enter the shipper's return address as shown on the label.
+6. Optional: enter the package weight and length, width, and height in inches.
+7. Optional: enter the pickup date and time from the label.
+8. Optional: enter the expected delivery date if it is shown on the label.
+9. Optional: note any visible damage, special handling, or other details.
+10. Optional: enter your name as the staff member logging the package.
+11. Submit the form to save the intake record.
 
 ## Field-by-Field Explanation
-* **Pickup Details**: Enter the pickup details of the package, including any relevant information about the pickup location or circumstances.
-* **Shipper Details**: Enter shipper details, including name, phone number, and email. 
-* **Package Details**: Enter package specifics, including weight, length, width, and height.
-* **Pickup Date**: Enter the date the package was picked up.
-* **Delivery Date**: Enter the date the package is expected to be delivered.
-* **Shipper Phone**: Enter the shipper's phone number.
-* **Shipper Email**: Enter the shipper's email address.
-* **Shipper Address**: Enter the shipper's business address or location.
-* **Package Weight**: Enter the package's weight in the required units.
-* **Shipper Company**: Select the shipper company from the options provided (e.g. UPS, FedEx, DHL, USPS).
-* **Shipper Contact Person**: Select the contact person responsible for the shipment.
-* **Package Length**: Enter the package's length in the required units.
-* **Package Width**: Enter the package's width in the required units.
-* **Package Height**: Enter the package's height in the required units.
-* **Package Notes**: Enter any additional notes or comments about the package.
-* **Pickup Time**: Enter the time the package was picked up.
-* **Delivery Time**: Enter the expected delivery time.
-* **Package Status**: Select the package status from the provided options (In Transit, Delivered, Undeliverable).
-* **Shipper Notes**: Enter any additional notes or comments from the shipper.
-* **Package Tracking Number**: Select whether the package tracking number is available.
-* **Shipper Signature**: Enter the shipper's signature (if applicable).
-* **Shipper Signature Date**: Enter the date of the shipper's signature.
-* **Shipper Signature Time**: Enter the time of the shipper's signature.
-* **Shipper Signature Note**: Enter any additional notes or comments from the shipper regarding the signature.
+* **Shipping Carrier** (Select One, required: true): The carrier that delivered the package.
+* **Tracking Number** (Text, required: true): The tracking number printed on the shipping label.
+* **Shipper Name** (Text, required: true): The company or person sending the package.
+* **Shipper Phone Number** (Text, required: false): A contact number for the shipper.
+* **Shipper Email** (Email, required: false): An email address for the shipper.
+* **Shipper Address** (Text, required: false): The return address shown on the label.
+* **Package Weight** (Number, required: false): Package weight in pounds.
+* **Package Length** (Number, required: false): Package length in inches.
+* **Package Width** (Number, required: false): Package width in inches.
+* **Package Height** (Number, required: false): Package height in inches.
+* **Pickup Date** (Date, required: false): When the carrier picked up the package.
+* **Pickup Time** (Time, required: false): When the carrier picked up the package.
+* **Expected Delivery Date** (Date, required: false): The delivery date shown on the label, if any.
+* **Package Notes** (Text, required: false): Damage, special handling, or other details.
+* **Received By** (Text, required: false): The staff member logging the package.
+
+## Before publishing
+If your intake process requires proof of receipt, capture signatures with a dedicated electronic signature tool rather than a free-text signature box, which is not a legally binding record. Check that the carrier list matches the carriers your facility actually receives, and add any regional or local carriers you use. Tracking numbers and shipper contact details are shipment data, so limit access to the receiving team and follow your organization's policy for how long intake records are kept.

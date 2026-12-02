@@ -1,119 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: insurance_policy_release_form
+    title: Insurance Policy Release Authorization
     pages:
     - id: 1
-      name: policyholder_info
-      label: policyholder_information
-      hint: null
-      type: note
+      name: policyholder_name
+      label: Policyholder Full Name
+      hint: Enter the full legal name of the policyholder as shown on the policy
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: policy_number
-      label: policy_number
-      hint: null
-      type: number
+      label: Policy Number
+      hint: Enter the policy number exactly as it appears on your documents
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: policy_date
-      label: policy_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: agent_info
-      label: agent_information
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: release_date
-      label: release_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: policy_status
-      label: policy_status
-      hint: null
+      name: policy_type
+      label: Policy Type
+      hint: Select the type of policy covered by this release
       type: select_one
       options:
-      - Active
-      - Inactive
-      - Canceled
-      required: false
+      - Auto
+      - Homeowners
+      - Life
+      - Health
+      - Commercial
+      required: true
+    - id: 4
+      name: policy_effective_date
+      label: Policy Effective Date
+      hint: Original effective date of the policy being released
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: release_date
+      label: Requested Release Date
+      hint: Date you are requesting the policy to be released
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: release_reason
+      label: Reason for Release
+      hint: Briefly explain why the policy is being released, e.g., new carrier or sale of property
+      type: note
+      options: []
+      required: true
     - id: 7
-      name: policy_notes
-      label: policy_notes
-      hint: null
+      name: recipient_name
+      label: Release Recipient Name
+      hint: Person or organization authorized to receive the policy information
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: recipient_organization
+      label: Release Recipient Organization
+      hint: Company or agency that will receive the release, if applicable
       type: text
       options: []
       required: false
-    - id: 8
-      name: policyholder_signature
-      label: policyholder_signature
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 9
-      name: agent_signature
-      label: agent_signature
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: policyholder_address
+      label: Policyholder Mailing Address
+      hint: Current mailing address of the policyholder
+      type: text
+      options: []
       required: false
     - id: 10
-      name: release_reason
-      label: release_reason
-      hint: null
+      name: policyholder_phone
+      label: Policyholder Phone
+      hint: Phone number where you can be reached about this release
       type: text
       options: []
       required: false
     - id: 11
-      name: policyholder_address
-      label: policyholder_address
-      hint: null
-      type: select_multiple
-      options:
-      - Home
-      - Office
-      - Other
-      required: false
-    - id: 12
-      name: agent_address
-      label: agent_address
-      hint: null
-      type: select_multiple
-      options:
-      - Home
-      - Office
-      - Other
-      required: false
-    - id: 13
-      name: release_notes
-      label: release_notes
-      hint: null
-      type: note
+      name: policyholder_email
+      label: Policyholder Email
+      hint: Email address for release confirmation and follow-up
+      type: email
       options: []
-      required: false
-    - id: 14
-      name: policy_type
-      label: policy_type
-      hint: null
+      required: true
+    - id: 12
+      name: authorization_acknowledgment
+      label: Authorization Acknowledgment
+      hint: Confirm you authorize release of the policy information as described
       type: select_one
       options:
-      - Type A
-      - Type B
-      - Type C
-      required: false
+      - I authorize release of the policy information described above
+      - I do not authorize at this time
+      required: true

@@ -1,214 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: functions_math_quiz
+    title: Functions Math Quiz
     pages:
     - id: 1
-      name: user_input_1
-      label: What_is_your_age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: user_input_2
-      label: What_is_your_gender
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: user_input_3
-      label: What_is_your_height
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: user_input_4
-      label: What_is_your_occupation
-      hint: null
+      name: student_name
+      label: Your Name
+      hint: Enter your full name so your results can be recorded correctly.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: user_input_5
-      label: How_much_do_you_like_math
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: user_input_6
-      label: What_do_you_know_about_functions
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 7
-      name: user_input_7
-      label: What_is_your_major
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: user_input_8
-      label: What_is_your_email
-      hint: null
+      required: true
+    - id: 2
+      name: student_email
+      label: Email Address
+      hint: Enter the email where you would like your results sent, if applicable.
       type: email
       options: []
       required: false
+    - id: 3
+      name: class_or_section
+      label: Class or Section
+      hint: Enter your class name or section number, for example Algebra 1 - Period 2.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: q1_function_definition
+      label: 'Question 1: Which of the following best defines a function?'
+      hint: Select the best answer.
+      type: select_one
+      options:
+      - Each input has exactly one output
+      - Each output has exactly one input
+      - Any set of ordered pairs
+      - A graph that is always a straight line
+      required: true
+    - id: 5
+      name: q2_vertical_line_test
+      label: 'Question 2: The vertical line test is used to determine what?'
+      hint: Select the best answer.
+      type: select_one
+      options:
+      - Whether a graph represents a function
+      - Whether a function is linear
+      - Whether a function is increasing
+      - Whether the domain is all real numbers
+      required: true
+    - id: 6
+      name: q3_domain
+      label: 'Question 3: What is the domain of f(x) = x squared, where x is any real number?'
+      hint: Select the best answer.
+      type: select_one
+      options:
+      - All real numbers
+      - Only positive numbers
+      - Only integers
+      - Only numbers greater than 1
+      required: true
+    - id: 7
+      name: q4_evaluate_function
+      label: 'Question 4: If f(x) = 2x + 3, what is f(4)?'
+      hint: Select the best answer.
+      type: select_one
+      options:
+      - f(4) = 11
+      - f(4) = 9
+      - f(4) = 8
+      - f(4) = 7
+      required: true
+    - id: 8
+      name: q5_range
+      label: 'Question 5: For the set {(1,2), (2,4), (3,6)}, what is the range?'
+      hint: Select the best answer.
+      type: select_one
+      options:
+      - '{2, 4, 6}'
+      - '{1, 2, 3}'
+      - '{(1,2), (2,4), (3,6)}'
+      - '{0, 1, 2}'
+      required: true
     - id: 9
-      name: user_input_9
-      label: What_is_your_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q6_not_a_function
+      label: 'Question 6: Which set of ordered pairs is NOT a function?'
+      hint: Select the best answer.
+      type: select_one
+      options:
+      - '{(1,2), (1,3), (2,4)}'
+      - '{(1,2), (2,3), (3,4)}'
+      - '{(0,0), (1,1), (2,4)}'
+      - '{(-1,1), (0,0), (1,1)}'
+      required: true
     - id: 10
-      name: user_input_10
-      label: What_do_you_like_to_study
-      hint: null
+      name: q7_composition
+      label: 'Question 7: If f(x) = x + 1 and g(x) = 2x, what is f(g(3))?'
+      hint: Select the best answer.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - f(g(3)) = 7
+      - f(g(3)) = 6
+      - f(g(3)) = 8
+      - f(g(3)) = 9
+      required: true
     - id: 11
-      name: user_input_11
-      label: When_do_you_like_to_study
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: q8_inverse
+      label: 'Question 8: Which statement about inverse functions is true?'
+      hint: Select the best answer.
+      type: select_one
+      options:
+      - The graph of an inverse is a reflection over the line y = x
+      - Every function has an inverse that is also a function
+      - Inverse functions always have the same domain as the original
+      - The inverse of a function is found by adding 1 to each output
+      required: true
     - id: 12
-      name: user_input_12
-      label: What_do_you_study
-      hint: null
+      name: confidence_level
+      label: How confident do you feel about functions after this quiz?
+      hint: Choose the option that best describes your confidence right now.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: user_input_13
-      label: user_input_13
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: user_input_14
-      label: user_input_14
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: user_input_15
-      label: user_input_15
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: user_input_16
-      label: user_input_16
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: user_input_17
-      label: user_input_17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: user_input_18
-      label: user_input_18
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: user_input_19
-      label: user_input_19
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: user_input_20
-      label: user_input_20
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: user_input_21
-      label: user_input_21
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: user_input_22
-      label: user_input_22
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: user_input_23
-      label: user_input_23
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: user_input_24
-      label: user_input_24
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: user_input_25
-      label: user_input_25
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      - Very confident
+      - Somewhat confident
+      - Not very confident
+      - Not at all confident — I would like more practice
       required: false

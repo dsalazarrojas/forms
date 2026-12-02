@@ -1,68 +1,37 @@
-# follow_up_visit_form - Help Guide
+# Follow-Up Visit Form - Help Guide
+
 ## Purpose
-This form is designed to capture information for follow-up visits with patients after an initial visit or treatment.
+This form records the clinical details of a patient's follow-up visit, so the practice has a consistent record of progress after an initial visit or procedure. Physicians, nurses, and clinical staff use it to document the patient's condition, medical history, medications, allergies, vital signs, and the plan for the next visit. It collects the patient's identifying details, clinical status, follow-up notes, and scheduling information for future appointments.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Enter the patient's name in the "patient name" field.
-2. Enter the patient's age in the "patient age" field.
-3. Provide any relevant medical history in the "medical history" field.
-4. List any medication allergies in the "medication allergies" field.
-5. Describe any medical procedures performed in the "medical procedure" field.
-6. Record the patient's vital signs in the "vital signs" field (note: this field is for free-formatted information).
-7. Select the patient's status from the "patient status" dropdown menu.
-8. Enter any follow-up notes for the patient in the "follow up notes" field.
-9. Select the date of the next visit in the "next visit" field.
-10. Select the doctor performing the follow-up visit in the "follow up doctor" field.
-11. Select the time of the next visit in the "follow up visit time" field.
-12. Repeat this process for any additional medical history, medications, contact information, and doctor notes as needed.
-13. Enter the date and time of the follow-up visit in the "follow up visit date" and "follow up visit time" fields, respectively.
-14. Select the doctor performing the follow-up visit in the "follow up doctor 2" field.
-15. Select the doctor performing the follow-up visit in the "follow up doctor 3" field.
-16. Select "yes" or "no" to indicate if the follow-up visit is with the same doctor in the "follow up doctor 4" field.
-17. Select the doctor performing the follow-up visit in the "follow up doctor 5" fields.
-18. Select the doctor performing the follow-up visit in the "follow up doctor 6" field.
-19. Select the doctor performing the follow-up visit in the "follow up doctor 7" field.
-20. Enter the date of the next visit in the "follow up visit date 2" field.
-21. Select the time of the next visit in the "follow up visit time 2" field.
-22. Enter the date of the next visit in the "follow up visit date 3" field.
+1.  Enter the patient's full name and age in the "Patient Name" and "Patient Age" fields.
+2.  Record the condition being monitored in "Patient Condition," and summarize relevant history and allergies in "Medical History" and "Medication Allergies."
+3.  List the patient's current medications and any procedure from the initial visit in "Current Medications" and "Medical Procedure" if applicable.
+4.  Record the patient's vital signs in the "Vital Signs" section, and select the best "Patient Status" option.
+5.  Add progress notes in "Follow-Up Notes" and any additional clinical observations in "Physician Notes."
+6.  Enter the next visit date and time in "Next Visit Date" and "Next Visit Time" if a follow-up is scheduled, and confirm the responsible provider in "Follow-Up Doctor."
+7.  Add patient contact details and the assisting nurse's name to complete the record.
 
 ## Field-by-Field Explanation
 
-* **patient name** (`patient_name`, text, required): The patient's name is entered in this field for identification purposes.
-* **patient age** (`patient_age`, number, optional): The patient's age is entered in this field.
-* **patient condition** (`patient_condition`, text, optional): This field is for any relevant medical conditions affecting the patient.
-* **medical history** (`medical_history`, text, optional): Any relevant medical history is entered in this field.
-* **medication allergies** (`medication_allergies`, text, optional): List any medication allergies in this field.
-* **medical procedure** (`medical_procedure`, text, optional): Describe any medical procedures performed on the patient.
-* **vital signs** (`vital_signs`, note, optional): Record any vital signs taken during the visit, such as blood pressure, heart rate, etc.
-* **patient status** (`patient_status`, select_one, optional): Select the patient's current status, such as "stable", "stable but requires close monitoring", etc.
-* **follow up notes** (`follow_up_notes`, text, optional): Enter any follow-up notes for the patient.
-* **next visit** (`next_visit`, date, optional): Enter the date of the next visit.
-* **follow up doctor** (`follow_up_doctor`, select_one, optional): Select the doctor performing the follow-up visit.
-* **follow up time** (`follow_up_time`, time, optional): Select the time of the next visit.
-* **medical history 2** (`medical_history2`, text, optional): Enter any additional medical history.
-* **medication 2** (`medication2`, text, optional): List any additional medications taken by the patient.
-* **contact** (`contact`, text, optional): Enter any contact information for the patient.
-* **physician notes** (`physician_notes`, text, optional): Enter any additional physician notes.
-* **follow up visit date** (`follow_up_visit_date`, date, optional): Enter the date of the next visit.
-* **contact 2** (`contact2`, text, optional): Enter any additional contact information.
-* **follow up visit time** (`follow_up_visit_time`, time, optional): Select the time of the next visit.
-* **doctor notes** (`doctor_notes`, text, optional): Enter any doctor's notes.
-* **nurse name** (`nurse_name`, text, optional): Enter the name of the nurse responsible for the visit.
-* **follow up doctor 2** (`follow_up_doctor2`, select_one, optional): Select the doctor performing the follow-up visit.
-* **follow up doctor 3** (`follow_up_doctor3`, select_one, optional): Select the doctor performing the follow-up visit.
-* **follow up doctor 4** (`follow_up_doctor4`, select_one, optional): Select "yes" or "no" to indicate if the follow-up visit is with the same doctor.
-* **follow up doctor 5** (`follow_up_doctor5`, select_one, optional): Select the doctor performing the follow-up visit.
-* **follow up doctor 6** (`follow_up_doctor6`, select_one, optional): Select the doctor performing the follow-up visit.
-* **follow up doctor 7** (`follow_up_doctor7`, select_one, optional): Select the doctor performing the follow-up visit.
-* **follow up visit date 2** (`follow_up_visit_date2`, date, optional): Enter the date of the next visit.
-* **follow up visit time 2** (`follow_up_visit_time2`, time, optional): Select the time of the next visit.
-* **follow up visit date 3** (`follow_up_visit_date3`, date, optional): Enter the date of the next visit.
+* **Patient Name** (`patient_name`, text, required): Enter the patient's full name. This identifies the record and links it to the patient's chart.
+* **Patient Age** (`patient_age`, number, optional): Enter the patient's age in years. Useful for context and for any age-related screening guidance.
+* **Patient Condition** (`patient_condition`, text, required): The condition or diagnosis this visit monitors. Be specific so follow-up notes stay tied to the right issue.
+* **Medical History** (`medical_history`, text, required): Relevant past conditions, surgeries, or treatments. This frames how the current condition is interpreted.
+* **Medication Allergies** (`medication_allergies`, text, required): Every known medication allergy, or "None." This is critical before any new prescription is considered.
+* **Current Medications** (`current_medications`, text, optional): Medications the patient currently takes, including dose if known, so interactions can be reviewed.
+* **Medical Procedure** (`medical_procedure`, text, optional): Any procedure from the initial visit that this follow-up reviews, such as a surgery or a test.
+* **Vital Signs** (`vital_signs`, note, optional): Record today's blood pressure, heart rate, temperature, and other vitals taken during the visit.
+* **Patient Status** (`patient_status`, select_one, required): Select the option that best describes the condition today: Stable, Stable, needs monitoring, Improved, or Worsened.
+* **Follow-Up Notes** (`follow_up_notes`, text, optional): Progress, symptoms, or concerns the patient raised, plus anything the provider wants flagged for the next visit.
+* **Next Visit Date** (`next_visit`, date, optional): The date of the next scheduled follow-up, if one is needed.
+* **Follow-Up Doctor** (`follow_up_doctor`, text, required): The name of the physician or provider responsible for this follow-up visit.
+* **Next Visit Time** (`follow_up_time`, time, optional): The scheduled time of the next visit, if it has been set.
+* **Patient Contact** (`contact`, text, optional): A phone number or email for scheduling or sharing results. Only enter what the patient has agreed to share.
+* **Physician Notes** (`physician_notes`, text, optional): Additional clinical notes from the treating physician, such as recommended treatment changes.
+* **Nurse Name** (`nurse_name`, text, optional): The nurse who recorded vital signs or assisted with the visit, for follow-up questions about the record.
 
-## Tips
-* Please ensure that all fields are completed accurately and thoroughly.
-* Double-check the information entered to prevent any errors or discrepancies.
-* If you are unsure about any field or its requirement, please consult with your supervisor or the patient's primary care provider.
-* This form is intended to be used in a medical setting, and the information gathered is confidential. Handle the data with care and respect patient privacy.
+## Before publishing
+This form collects protected health information, so confirm your practice's policy on storing, sharing, and retaining these records before using it, and make sure it complies with the privacy regulations that apply in your region (such as HIPAA in the United States). Do not use this form to make or document medical decisions that require a licensed clinician's judgment — it is a record-keeping tool, not a diagnostic or treatment instrument, and it does not replace the physician's assessment or your institution's own required clinical documentation. Before going live, verify the "Patient Status" options match how your practice describes visit outcomes, and check with your compliance officer if you plan to collect contact details for scheduling. Add any practice-specific fields (such as insurance or referring provider) only if your workflow requires them.

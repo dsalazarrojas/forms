@@ -1,43 +1,20 @@
-# interiorDetailingAssessmentForm - Help Guide
+# Vehicle Interior Detailing Assessment
+
 ## Purpose
-The interiorDetailingAssessmentForm is designed to assess the interior of a vehicle. It asks for information on various aspects of the vehicle's interior, including its condition and features.
+This form helps a detailer or service advisor systematically record the condition of a vehicle's interior before work begins. It is used by shop staff who inspect the cabin area by area to set expectations with the customer and scope labor and materials. The assessment covers vehicle identity, fabrics, odors, and specific zones from headliner to spare tire well.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the vehicle's interior carefully, taking note of any notable features or conditions.
-2. For each field, select the most accurate answer based on your evaluation.
-3. Ensure that you have a clear understanding of each field's purpose and the options provided.
+Start with the vehicle year, make, model, and trim, then walk around the interior and mark the condition of each area honestly. Choose the option that best matches what you see and smell at the time of inspection; add details in the notes for any damage or staining that may need customer sign-off. Complete one form per vehicle and have the customer acknowledge the findings before detailing starts.
 
 ## Field-by-Field Explanation
+* **Vehicle Make, Model, Year, Trim** (`vehicle_make`, `vehicle_model`, `vehicle_year`, `vehicle_trim`): Identifies the exact vehicle so the assessment matches the work order.
+* **Interior Material** (`vehicle_interior`, select_one): Primary upholstery type that determines cleaning method and products.
+* **Exterior/Interior Damage Present?** (`exterior_damage`, `interior_damage`, select_one): Quick yes/no check for damage that affects access, liability, or scope.
+* **Upholstery Condition** (`upholstery`, select_one, required): Overall seat and fabric state that drives labor estimate.
+* **General Odor, Smoke Odor, Chemical or Musty Odor, Excessive Wear** (`odor`, `smoke_odor`, `vehicle_odor`, `excessive_wear`, select_one): Separate odor sources since each needs a different treatment.
+* **Visible Stains and Upholstery Stains Detail** (`stains`, `upholstery_stains`, select_one): From presence to severity and location.
+* **Headliner, Carpet, Floor Mats, Cargo Area, Glove Box, Center Console, Dashboard** (`headliner`, `carpet`, `floor_matting`, `trunk`, `glove_box`, `console`, `dashboard`, select_one): Individual zone checks so nothing is missed and photos can be paired per area.
+* **Front Seats, Rear Seats, Rear Floor Area, Spare Tire Well** (`front_seat`, `rear_seat`, `rear_floor`, `trunk_area`, select_one): Seat-by-seat and floor-level detail including the often-overlooked spare tire well for moisture and odor.
 
-* **Vehicle Make** (`vehicle_make`, select_multiple, optional): Select the make of the vehicle being assessed. For example, Toyota, Ford, etc.
-* **Vehicle Model** (`vehicle_model`, text, optional): Enter the model of the vehicle being assessed. For example, Corolla, Mustang, etc.
-* **Vehicle Year** (`vehicle_year`, number, optional): Enter the year of the vehicle's manufacture. Please ensure the format is consistent (e.g., 2009, 2010, etc.).
-* **Vehicle Trim** (`vehicle_trim`, text, optional): Enter the trim level of the vehicle being assessed. For example, LX, EX, etc.
-* **Vehicle Interior** (`vehicle_interior`, select_multiple, optional): Select the interior features or conditions of the vehicle being assessed. For example, leather, cloth, etc.
-* **Exterior Damage** (`exterior_damage`, select_one, optional): Select the presence or absence of exterior damage on the vehicle.
-* **Interior Damage** (`interior_damage`, select_one, optional): Select the presence or absence of interior damage on the vehicle.
-* **Upholstery** (`upholstery`, select_one, optional): Select the type of upholstery used on the vehicle.
-* **Odor** (`odor`, select_one, optional): Select the presence or absence of a noticeable odor within the vehicle.
-* **Stains** (`stains`, select_one, optional): Select the presence or absence of stains on any interior surfaces.
-* **Smoke Odor** (`smoke_odor`, select_one, optional): Select the presence or absence of a smoke smell within the vehicle.
-* **Excessive Wear** (`excessive_wear`, select_multiple, optional): Select the presence or absence of excessive wear on various components of the vehicle's interior.
-* **Vehicle Odor** (`vehicle_odor`, select_one, optional): Select the presence or absence of a specific vehicle-related odor.
-* **Headliner** (`headliner`, select_one, optional): Select the condition and type of headliner in the vehicle.
-* **Carpet** (`carpet`, select_one, optional): Select the condition and type of carpet in the vehicle.
-* **Upholstery Stains** (`upholstery_stains`, select_one, optional): Select the presence or absence of stains on the upholstery.
-* **Floor Matting** (`floor_matting`, select_one, optional): Select the presence or absence of floor matting in the vehicle.
-* **Trunk** (`trunk`, select_one, optional): Select the presence or absence of notable features or conditions in the trunk area.
-* **Glove Box** (`glove_box`, select_one, optional): Select the presence or absence of notable features or conditions in the glove box.
-* **Console** (`console`, select_one, optional): Select the presence or absence of notable features or conditions on the console.
-* **Dashboard** (`dashboard`, select_one, optional): Select the presence or absence of notable features or conditions on the dashboard.
-* **Front Seat** (`front_seat`, select_one, optional): Select the presence or absence of notable features or conditions on the front seat.
-* **Rear Seat** (`rear_seat`, select_one, optional): Select the presence or absence of notable features or conditions on the rear seat.
-* **Rear Floor** (`rear_floor`, select_one, optional): Select the presence or absence of notable features or conditions on the rear floor.
-* **Trunk Area** (`trunk_area`, select_one, optional): Select the presence or absence of notable features or conditions in the trunk area.
-
-## Tips
-* Be thorough in your assessment to ensure accurate information is gathered.
-* Review each field carefully to ensure the most accurate selection.
-* If unsure, please seek clarification before submitting the form.
+## Before Publishing
+Photograph each flagged area and attach images to the work order before starting — this form is a record, not a quote or a guarantee that stains or odors can be fully removed. Adjust material options to the fabrics you actually service and add disclaimers about airbag zones, electronics, and biohazards that are outside your scope. Do not use this assessment as a safety inspection; if you find mold, sharp objects, or hazardous materials, stop and consult the customer and follow your shop's safety protocol.

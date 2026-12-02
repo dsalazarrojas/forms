@@ -1,191 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: expedition_preparation_survey
+    title: Expedition Preparation Survey
     pages:
     - id: 1
-      name: participant_experience
-      label: participant_experience
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: health_details
-      label: health_details
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Enter the full name of the person preparing for the expedition.
       type: text
+      options: []
+      required: true
+    - id: 2
+      name: participant_email
+      label: Participant Email
+      hint: Enter the participant's email address so the expedition team can send preparation updates.
+      type: email
       options: []
       required: false
     - id: 3
-      name: emergency_contacts
-      label: emergency_contacts
-      hint: null
-      type: select_multiple
-      options:
-      - Primary Contact
-      - Secondary Contact
-      required: false
+      name: health_details
+      label: Health Details
+      hint: Describe any health conditions, medications, or physical limitations the expedition team should know about. Enter None if there are none.
+      type: note
+      options: []
+      required: true
     - id: 4
-      name: medical_notes
-      label: medical_notes
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List any allergies, for example foods, medications, or insect stings. Enter None if there are none.
       type: text
       options: []
       required: false
     - id: 5
-      name: allergies
-      label: allergies
-      hint: null
-      type: select_one
-      options:
-      - Allergies
-      - Food
-      - Medical
+      name: medical_notes
+      label: Medical Notes
+      hint: Add any other medical information relevant to the expedition, such as dietary needs linked to a condition.
+      type: note
+      options: []
       required: false
     - id: 6
-      name: participant_experience
-      label: participant_experience2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: participant_experience2
-      label: participant_experience3
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the full name of the person to contact in case of an emergency during the expedition.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter a phone number where the emergency contact can be reached.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: participant_experience3
-      label: participant_experience4
-      hint: null
-      type: number
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Enter how the emergency contact is related to the participant, for example parent or spouse.
+      type: text
       options: []
       required: false
     - id: 9
-      name: participant_experience4
-      label: participant_experience5
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: participant_experience
+      label: Prior Expedition Experience
+      hint: Select the level of experience the participant has with expeditions or similar trips.
+      type: select_one
+      options:
+      - None
+      - Some Experience
+      - Experienced
+      - Very Experienced
+      required: true
     - id: 10
-      name: participant_experience5
-      label: participant_experience6
-      hint: null
-      type: date
-      options: []
+      name: fitness_level
+      label: Fitness Level
+      hint: Select the participant's current level of fitness for the demands of the expedition.
+      type: select_one
+      options:
+      - Low
+      - Moderate
+      - High
       required: false
     - id: 11
-      name: participant_experience6
-      label: participant_experience7
-      hint: null
+      name: equipment_ready
+      label: Equipment Ready
+      hint: Select whether the participant has all the required gear and equipment packed and ready.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - 'Yes'
+      - 'No'
+      - Partially
+      required: true
     - id: 12
-      name: participant_experience7
-      label: participant_experience8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: participant_experience8
-      label: participant_experience9
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: participant_experience9
-      label: participant_experience10
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: participant_experience10
-      label: participant_experience11
-      hint: null
+      name: training_completed
+      label: Training Completed
+      hint: Select whether the participant has completed the required pre-expedition training.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 16
-      name: participant_experience11
-      label: participant_experience12
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: participant_experience12
-      label: participant_experience13
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: participant_experience13
-      label: participant_experience14
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: participant_experience14
-      label: participant_experience15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: participant_experience15
-      label: participant_experience16
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 21
-      name: participant_experience16
-      label: participant_experience17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: participant_experience17
-      label: participant_experience18
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: participant_experience18
-      label: participant_experience19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: participant_experience19
-      label: participant_experience20
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: participant_experience20
-      label: participant_experience21
-      hint: null
-      type: date
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: comments
+      label: Additional Comments
+      hint: Add any other preparation notes the expedition team should know before departure.
+      type: note
       options: []
       required: false

@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -6,84 +17,91 @@ inputSchema:
     - id: 1
       name: business_name
       label: Business Name
-      hint: null
+      hint: The name of the business requesting the safety compliance appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: The person who coordinates the appointment on behalf of the business.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Used to send the appointment confirmation and any documents.
       type: email
       options: []
       required: true
     - id: 4
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: A phone number where the contact person can be reached.
       type: text
       options: []
       required: true
     - id: 5
       name: appointment_date
       label: Appointment Date
-      hint: null
+      hint: The preferred date for the compliance visit or meeting.
       type: date
       options: []
       required: true
     - id: 6
       name: appointment_time
       label: Appointment Time
-      hint: null
+      hint: The preferred time for the visit or meeting.
       type: time
       options: []
       required: true
     - id: 7
-      name: inspector
-      label: Inspector
-      hint: null
+      name: compliance_inspector
+      label: Compliance Inspector
+      hint: The inspector or reviewer handling this appointment, if already assigned.
       type: text
       options: []
       required: false
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: compliance_category
+      label: Compliance Category
+      hint: Select the main safety area this appointment covers.
+      type: select_one
+      options:
+      - General workplace safety
+      - Fire safety
+      - Electrical safety
+      - Hazardous materials
+      - Equipment and machinery
+      - Emergency preparedness
+      - Other
+      required: true
+    - id: 9
+      name: compliance_subcategory
+      label: Compliance Subcategory
+      hint: Specify the exact area or regulation being reviewed, if known.
+      type: text
       options: []
       required: false
-    - id: 9
-      name: category
-      label: Category
-      hint: null
+    - id: 10
+      name: site_address
+      label: Site Address
+      hint: The full address where the compliance visit will take place.
       type: text
       options: []
       required: true
-    - id: 10
-      name: sub_category
-      label: Sub Category
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 11
-      name: address
-      label: Address
-      hint: null
+      name: notes
+      label: Notes
+      hint: Any context or preparation details for the inspector.
       type: text
       options: []
       required: false
     - id: 12
-      name: safety_regulations
-      label: Safety Regulations
-      hint: null
+      name: applicable_regulations
+      label: Applicable Regulations
+      hint: List any regulations or standards the business believes apply to this appointment.
       type: text
       options: []
       required: false

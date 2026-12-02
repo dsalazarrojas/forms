@@ -1,192 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: interactive_exhibit_sponsorship_form
+    title: Interactive Exhibit Sponsorship Application
     pages:
     - id: 1
-      name: exhibition_date
-      label: exhibition_date
-      hint: null
-      type: date
+      name: introduction
+      label: Introduction
+      hint: Thank you for considering sponsoring our interactive exhibit. This form takes about 5 minutes and helps us understand your organization and what you would like to support.
+      type: note
       options: []
       required: false
     - id: 2
-      name: sponsor_details
-      label: sponsor_details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: sponsor_name
-      label: sponsor_name
-      hint: null
+      name: exhibition_name
+      label: Exhibition Name
+      hint: The name of the exhibit you want to sponsor, if you know it.
       type: text
+      options: []
+      required: true
+    - id: 3
+      name: exhibition_date
+      label: Exhibition Date
+      hint: The opening date of the exhibit you wish to sponsor. Leave blank if it is not yet announced.
+      type: date
       options: []
       required: false
     - id: 4
       name: organization_name
-      label: organization_name
-      hint: null
+      label: Organization Name
+      hint: The full legal name of the organization or individual providing the sponsorship.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: contact_name
-      label: contact_name
-      hint: null
+      label: Primary Contact Name
+      hint: The person our team should contact about this sponsorship.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: Where we send the sponsorship agreement and invoicing details.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: phone_number
-      label: phone_number
-      hint: null
-      type: number
+      label: Phone Number
+      hint: Optional. A number where the primary contact can be reached.
+      type: text
       options: []
       required: false
     - id: 8
-      name: sponsorship_amount
-      label: sponsorship_amount
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: sponsor_type
+      label: What type of organization are you?
+      hint: Choose the category that best describes your organization.
+      type: select_one
+      options:
+      - Business or Corporation
+      - Nonprofit
+      - Government Agency
+      - Individual
+      - Other
+      required: true
     - id: 9
-      name: sponsorship_details
-      label: sponsorship_details
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: sponsorship_level
+      label: Which sponsorship level are you interested in?
+      hint: Levels come with different recognition benefits. Choose the one that fits your budget, or select Custom if you want to discuss options.
+      type: select_one
+      options:
+      - Platinum
+      - Gold
+      - Silver
+      - Bronze
+      - Custom
+      required: true
     - id: 10
-      name: sponsorship_value
-      label: sponsorship_value
-      hint: null
+      name: sponsorship_amount
+      label: Proposed Sponsorship Amount
+      hint: Enter the total amount you are proposing to give, in the currency you will pay in.
       type: number
       options: []
-      required: false
+      required: true
     - id: 11
-      name: sponsorship_level
-      label: sponsorship_level
-      hint: null
+      name: support_type
+      label: What kind of support can you provide?
+      hint: Select all that apply. You can combine a financial gift with in-kind support.
       type: select_multiple
       options:
-      - High
-      - Low
+      - Financial contribution
+      - Products or services
+      - Staff time or volunteers
+      - Equipment
+      - Other
       required: false
     - id: 12
-      name: agreement_signed
-      label: agreement_signed
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: support_focus
+      label: What would you like your sponsorship to support?
+      hint: Optional. Tell us which part of the exhibit or programming you want to fund, such as an interactive station, opening night, or educational materials.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: sponsorship_status
-      label: sponsorship_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 15
-      name: sponsor_type
-      label: sponsor_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: sponsor_type_other
-      label: sponsor_type_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: sponsor_type_organization
-      label: sponsor_type_organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: sponsor_type_individual
-      label: sponsor_type_individual
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: sponsor_type_nonprofit
-      label: sponsor_type_nonprofit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: sponsor_type_government
-      label: sponsor_type_government
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: sponsor_type_other
-      label: sponsor_type_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: sponsorship_amount_min
-      label: sponsorship_amount_min
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: sponsorship_amount_max
-      label: sponsorship_amount_max
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: sponsorships
-      label: sponsorships
-      hint: null
+      name: recognition_preference
+      label: How would you like your organization recognized?
+      hint: Select all that apply. If you prefer no public recognition, choose the last option.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Logo on exhibit signage
+      - Logo and link on website
+      - Mention in press materials
+      - Social media recognition
+      - No public recognition
       required: false
-    - id: 25
-      name: sponsorships_other
-      label: sponsorships_other
-      hint: null
+    - id: 14
+      name: agreement_signed
+      label: Have you reviewed the sponsorship agreement terms?
+      hint: If you have not seen the agreement, our team will send it after you submit. Do not sign anything you are not comfortable with.
+      type: select_one
+      options:
+      - Yes, I have reviewed and agree to the terms
+      - Not yet, please send me the agreement
+      required: false
+    - id: 15
+      name: notes
+      label: Additional Notes
+      hint: Optional. Anything else our sponsorship team should know.
       type: text
       options: []
       required: false

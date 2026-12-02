@@ -1,71 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: warranty_registration_form
+    title: Product Warranty Registration Form
     pages:
     - id: 1
       name: warranty_details
-      label: Warranty Details
-      hint: null
+      label: Warranty Coverage Details
+      hint: Briefly describe the product and what the warranty covers, such as the model name and any included coverage terms.
       type: text
       options: []
       required: false
     - id: 2
       name: contact_info
-      label: contact_info
-      hint: null
+      label: Contact Information
+      hint: Enter your email address and phone number so we can reach you about your warranty.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: shipping_info
-      label: Shipping Info
-      hint: null
+      label: Shipping Address
+      hint: Provide the address where replacement parts or warranty documents should be shipped.
       type: text
       options: []
       required: false
     - id: 4
       name: warranty_terms
-      label: warranty_terms
-      hint: null
+      label: Warranty Terms
+      hint: Enter any specific warranty terms or conditions that apply, or leave blank if not applicable.
       type: text
       options: []
       required: false
     - id: 5
       name: contact_method
-      label: Contact Method
-      hint: null
+      label: Preferred Contact Method
+      hint: Choose how you would like to be contacted regarding your warranty.
       type: select_one
       options:
       - Phone
       - Email
       - Webchat
-      required: false
+      required: true
     - id: 6
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Customer Name
+      hint: Enter the full name of the person registering the warranty.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: warranty_start_date
-      label: warranty_start_date
-      hint: null
+      label: Warranty Start Date
+      hint: Select the date your warranty coverage begins, usually the purchase date.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: warranty_end_date
-      label: warranty_end_date
-      hint: null
+      label: Warranty End Date
+      hint: Select the date your warranty coverage expires.
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
       name: product_id
-      label: product_id
-      hint: null
+      label: Product ID
+      hint: Enter the product's model or serial number as shown on the label.
       type: number
       options: []
-      required: false
+      required: true

@@ -1,37 +1,43 @@
-# salmon_order_form - Help Guide
+# Salmon Order Form - Help Guide
+
 ## Purpose
-The salmon_order_form is a form used to collect information related to salmon orders, including details from suppliers and customers, payment terms, and order status.
+This order form is used by seafood buyers and sales teams to place and track salmon orders with suppliers. It collects customer contact details, the type and quantity of salmon ordered, delivery preferences, and agreed payment terms. Completed orders give the supplier everything needed to prepare, price, and deliver the shipment. This form is a business ordering record and not a quote, contract, or certificate of origin.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in the **Salmon Order Form** field with the name of the salmon order.
-2. Provide **Order Details** in the text field.
-3. Select a **Order Date** and **Delivery Date** using the date picker.
-4. Enter the **Supplier Name**, **Supplier Email**, and **Supplier Phone**.
-5. Enter the **Customer Name**, **Customer Phone**, and **Customer Email**.
-6. Select the **Payment Method** and **Payment Terms**.
-7. Enter any additional **Order Notes**, **Customer Notes**, and **Supplier Notes**.
+To complete this form, please follow these steps:
+
+1. Enter the customer and delivery details first, since they are required.
+2. Select the salmon product type and enter the quantity in kilograms.
+3. Record delivery preferences, payment terms, and the current order status, then add any special instructions as notes.
 
 ## Field-by-Field Explanation
 
-* **Salmon Order Form**: A text field to enter the name of the salmon order.
-* **Order Details**: A text field to enter any details related to the order.
-* **Order Date** (id: 3): Select a date for the order using the date picker.
-* **Order Time** (id: 4): Select a time for the order using the time picker.
-* **Supplier Name** (id: 5): Enter the supplier name.
-* **Supplier Email** (id: 6): Enter the supplier email address.
-* **Supplier Phone** (id: 7): Enter the supplier phone number.
-* **Supplier Status** (id: 12): Select the status of the supplier (Active or Inactive).
-* **Delivery Address** (id: 9): Enter the delivery address.
-* **Order Total** (id: 10): Enter the total cost of the order.
-* **Order Status** (id: 11): Select the status of the order (Active or Inactive).
-* **Delivery Date** (id: 13): Select a delivery date using the date picker.
-* **Delivery Time** (id: 14): Select a delivery time using the time picker.
-* **Payment Method** (id: 15): Select whether the payment method is Yes or No.
-* **Payment Terms** (id: 16): Select whether the payment terms are Yes or No.
-* **Customer Name** (id: 17): Enter the customer name.
-* **Customer Phone** (id: 18): Enter the customer phone number.
-* **Customer Email** (id: 19): Enter the customer email address.
-* **Customer Address** (id: 20): Enter the customer address.
-* **Order Note** (id: 22): Enter any additional notes related to the order.
-* **Customer Note** (id: 23): Enter any additional notes from the customer.
+* **Order Reference**: Optional - enter a reference code or name for this order, if you have one.
+* **Order Date**: Select the date the order was placed.
+* **Order Time**: Select the time the order was placed.
+* **Salmon Product Type**: Select the type of salmon product being ordered (Fresh whole, Fillet, Smoked, Frozen, or Other).
+* **Quantity (kg)**: Enter the total quantity being ordered in kilograms.
+* **Packaging**: Select the packaging required for this order (Standard, Ice pack, Vacuum sealed, or Custom).
+* **Delivery Date**: Select the requested delivery date.
+* **Delivery Time**: Select the requested delivery time.
+* **Delivery Address**: Enter the full delivery address, including any loading or gate instructions.
+* **Customer Name**: Enter the full name of the customer placing the order.
+* **Customer Phone**: Enter a phone number where the customer can be reached.
+* **Customer Email**: Enter the customer's email address for order confirmation.
+* **Supplier Name**: Enter the name of the salmon supplier fulfilling this order.
+* **Supplier Phone**: Enter a phone number for the supplier.
+* **Supplier Email**: Enter the supplier's email address for order communication.
+* **Order Total**: Enter the total value of the order in your local currency.
+* **Payment Method**: Select how this order will be paid (Invoice, Credit card, Bank transfer, or Cash).
+* **Payment Terms**: Select the payment terms agreed for this order (Due on receipt, Net 7, Net 15, or Net 30).
+* **Order Status**: Select the current status of this order (Pending, Confirmed, Shipped, Delivered, or Cancelled).
+* **Order Notes**: Add any notes about the order, such as special cuts or customer instructions.
+* **Customer Note**: Add any additional note provided by the customer.
+
+## Before Publishing
+
+* **Cold-chain and food safety**: This form moves perishable seafood. Make sure your process captures the refrigeration requirements and handling instructions that need to travel with the shipment.
+* **Confirm the legal status of the form**: This is an ordering record. Do not present it as a sales contract or certificate of origin unless you have added the required clauses and both parties have signed.
+* **Weight and pricing accuracy**: Quantity is entered in kilograms and the order total is manual. Double-check both before confirming, and state clearly which currency the total is in.
+* **Protect contact details**: The customer and supplier contact fields contain personal information. Confirm they are stored securely and used only to process and confirm the order.
+* **Allergen and processing information**: If the customer requires allergen or processing declarations, capture those in the notes rather than implying them from the product type.

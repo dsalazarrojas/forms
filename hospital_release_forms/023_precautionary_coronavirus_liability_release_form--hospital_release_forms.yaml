@@ -1,38 +1,37 @@
 inputSchema:
   type: object
   properties:
-    title: precautionary_coronavirus_liability_release_form
+    title: Precautionary Coronavirus Liability Release Form
     pages:
     - id: 1
-      name: customer_agreement
-      label: Customer Agreement
-      hint: null
+      name: customer_signature
+      label: Customer Name (Signature)
+      hint: Type your full name to confirm that you have read and agree to this form.
       type: text
       options: []
       required: true
     - id: 2
-      name: customer_agreement
-      label: Acknowledge that you understand the risk of COVID-19
-      hint: null
+      name: covid_risk_acknowledgments
+      label: Acknowledge That You Understand the Risk of COVID-19
+      hint: Select each statement that applies to confirm your understanding of the risks.
       type: select_multiple
       options:
       - I acknowledge that I am aware of the risks associated with COVID-19
-      - I am willing to acknowledge that I am aware of the risk of COVID-19
       - I understand that COVID-19 is contagious
       required: true
     - id: 3
       name: medical_condition
-      label: Medical Condition
-      hint: null
+      label: Do You Have Any Medical Conditions?
+      hint: Select Yes if you have any pre-existing medical conditions.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 4
       name: symptoms
       label: Symptoms
-      hint: null
+      hint: Select any symptoms you are currently experiencing.
       type: select_multiple
       options:
       - Fever
@@ -52,154 +51,152 @@ inputSchema:
       required: true
     - id: 5
       name: medical_condition_other
-      label: If you have any other medical condition, please list
-      hint: null
+      label: Other Medical Conditions
+      hint: If you have conditions not listed above, list them here.
       type: text
       options: []
       required: false
     - id: 6
       name: insurance
-      label: Do you have insurance?
-      hint: null
+      label: Do You Have Insurance?
+      hint: Select Yes if you have health insurance coverage.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: insurance_provider
       label: Insurance Provider
-      hint: null
+      hint: Enter the name of your insurance provider, if you have one.
       type: text
       options: []
       required: false
     - id: 8
       name: medical_history
-      label: Please list any medical history or health issues you are concerned about
-      hint: null
+      label: Medical History Concerns
+      hint: List any medical history or health issues you are concerned about.
       type: text
       options: []
       required: false
     - id: 9
       name: emergency_contact
       label: Emergency Contact
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
+      hint: Enter the name of a person to contact in an emergency.
+      type: text
+      options: []
       required: true
     - id: 10
       name: emergency_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Enter a phone number for your emergency contact, including the area code.
       type: text
       options: []
       required: false
     - id: 11
       name: medical_attention
-      label: Do you have any medical attention or assistance available?
-      hint: null
+      label: Do You Have Any Medical Attention or Assistance Available?
+      hint: Select Yes if you have access to medical attention or assistance if needed.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 12
       name: hospital_name
       label: Hospital Name
-      hint: null
+      hint: Enter the name of the hospital or facility involved.
       type: text
       options: []
       required: true
     - id: 13
       name: hospital_address
       label: Hospital Address
-      hint: null
+      hint: Enter the street address of the hospital or facility.
       type: text
       options: []
       required: false
     - id: 14
       name: doctor_name
       label: Doctor Name
-      hint: null
+      hint: Enter the name of the doctor involved in your care.
       type: text
       options: []
       required: true
     - id: 15
       name: doctor_license
-      label: Doctor License
-      hint: null
+      label: Doctor License Number
+      hint: Optional. Only enter this if you know the doctor's license number.
       type: text
       options: []
-      required: true
+      required: false
     - id: 16
       name: doctor_phone
       label: Doctor Phone
-      hint: null
+      hint: Enter the doctor's phone number if you have it.
       type: text
       options: []
-      required: true
+      required: false
     - id: 17
       name: doctor_email
       label: Doctor Email
-      hint: null
-      type: text
+      hint: Enter the doctor's email address if you have it.
+      type: email
       options: []
-      required: true
+      required: false
     - id: 18
       name: hospital_contact
       label: Hospital Contact
-      hint: null
+      hint: Enter the name of a contact person at the hospital if you know it.
       type: text
       options: []
-      required: true
+      required: false
     - id: 19
       name: hospital_fax
       label: Hospital Fax
-      hint: null
+      hint: Enter the hospital's fax number if needed.
       type: text
       options: []
       required: false
     - id: 20
       name: hospital_license
-      label: Hospital License
-      hint: null
+      label: Hospital License Number
+      hint: Optional. Only enter this if you know the facility's license number.
       type: text
       options: []
-      required: true
+      required: false
     - id: 21
       name: hospital_insurance_provider
       label: Hospital Insurance Provider
-      hint: null
+      hint: Optional. Only enter this if you know which insurer the hospital works with.
       type: text
       options: []
       required: false
     - id: 22
       name: hospital_address_2
       label: Alternate Hospital Address
-      hint: null
+      hint: Enter an alternate address for the hospital or facility, if applicable.
       type: text
       options: []
       required: false
     - id: 23
       name: hospital_phone
       label: Hospital Phone
-      hint: null
+      hint: Enter the hospital's phone number if you have it.
       type: text
       options: []
-      required: true
+      required: false
     - id: 24
       name: hospital_email
       label: Hospital Email
-      hint: null
-      type: text
+      hint: Enter the hospital's email address if you have it.
+      type: email
       options: []
-      required: true
+      required: false
     - id: 25
       name: date_signature
-      label: Date Signature
-      hint: null
+      label: Signature Date
+      hint: Select the date you are signing this form.
       type: date
       options: []
       required: true

@@ -12,75 +12,68 @@
 inputSchema:
   type: object
   properties:
-    title: town_hall_meeting_reservation_form
+    title: Town Hall Meeting Reservation Form
     pages:
     - id: 1
-      name: meeting_details
-      label: Meeting Details
-      hint: null
+      name: meeting_title
+      label: Meeting Title
+      hint: Enter the title or topic of the town hall meeting
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: meeting_location
-      label: Meeting Location
-      hint: null
+      name: meeting_purpose
+      label: Meeting Purpose
+      hint: Briefly describe the objective or agenda of the meeting
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: meeting_attendees
-      label: Meeting Attendees
-      hint: null
+      name: meeting_location
+      label: Requested Location
+      hint: Enter the room, hall, or building you are requesting
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: attendee_list
-      label: Attendee List
-      hint: null
-      type: select_multiple
-      options:
-      - attendee1
-      - attendee2
-      - attendee3
-      required: false
-    - id: 5
       name: reservation_date
       label: Reservation Date
-      hint: null
+      hint: Select the date you want to reserve the space
       type: date
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: start_time
+      label: Start Time
+      hint: Select the planned start time for the meeting
+      type: time
+      options: []
+      required: true
     - id: 6
-      name: attendee_details
-      label: Attendee Details
-      hint: null
-      type: text
+      name: expected_attendees
+      label: Expected Number of Attendees
+      hint: Enter the approximate number of people expected to attend
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: notes
-      label: Notes
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name as the person submitting this reservation
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: confirm_reservation
-      label: Confirm Reservation
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      name: requester_email
+      label: Requester Email
+      hint: Enter your email address for confirmation and updates
+      type: email
+      options: []
+      required: true
     - id: 9
-      name: confirm_attendance
-      label: Confirm Attendance
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: special_requirements
+      label: Special Requirements
+      hint: List any AV, seating, catering, or accessibility needs
+      type: text
+      options: []
       required: false

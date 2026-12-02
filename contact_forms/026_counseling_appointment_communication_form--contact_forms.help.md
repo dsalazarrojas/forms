@@ -1,44 +1,34 @@
-The form purpose is to enable efficient and effective communication between clients and therapists. This guide helps ensure that clients can provide necessary information for their counseling appointments, and therapists can respond promptly to their needs. This form is designed for internal use only, so please refrain from submitting duplicate or irrelevant requests.
+# Counseling Appointment Communication Form — Help Guide
 
-</thinking>
-
-# counseling_appointment_communication_form - Help Guide
 ## Purpose
-This form is used for clients to communicate with therapists regarding their counseling appointments. It provides an efficient way to share appointment details, purposes, and any concerns.
+
+Clients of a counseling practice use this form to handle scheduling-related communication with the office — requesting, rescheduling, or canceling appointments, and asking billing or paperwork questions. It captures who you are, which appointment the message concerns, and how you'd like to be reached back. Office staff triage the message by category and reply using your preferred method, usually within one business day. It keeps scheduling conversations out of ad-hoc emails so nothing gets lost between front desk and therapist.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter a brief title to describe the reason for the communication.
-2. Provide your name as the client.
-3. Enter your email address.
-4. Select the appointment date and time.
-5. Specify the purpose of the visit.
-6. Share any additional information or concerns through the message field.
-7. Enter your contact phone number.
-8. Choose your preferred contact method (Email, Phone, or Text Message) to receive updates or reminders.
+1. Summarize your request in one line under **Subject of Your Message**.
+2. Enter your full name, email address, and phone number.
+3. Pick the **Reason for Message** category that fits best.
+4. Give the **Appointment Date** your message is about, plus a preferred time if you're requesting or moving a session.
+5. Add any extra detail in **Message Details**, keeping it to scheduling matters.
+6. Choose your **Preferred Reply Method** and submit.
 
 ## Field-by-Field Explanation
-* **counseling_appointment_communication_form**:
-	+ This is the form title that should describe the reason for the communication.
-* **client_name**:
-	+ Enter your name as the client.
-* **email**:
-	+ Enter your email address so that we can contact you for further communication.
-* **appointment_date**:
-	+ Select the date of your appointment using the date picker.
-* **time**:
-	+ Select the time of your appointment using the time picker.
-* **purpose_of_visit**:
-	+ Explain the reason for your visit, helping us to prepare for your session.
-* **message**:
-	+ Share any additional information or concerns you have regarding your appointment.
-* **contact_phone**:
-	+ Enter your contact phone number so we can reach out to you.
-* **preferred_contact**:
-	+ Choose how you would like to be contacted (Email, Phone, or Text Message) for updates or reminders.
 
-## Tips
-- Ensure all required fields are filled out to avoid delays in processing your request.
-- Be as detailed as possible when providing information for the purpose of your visit.
-- Use the preferred contact method to receive updates or reminders from us.
+* **Subject of Your Message** (required): A one-line summary so staff can triage at a glance.
+* **Your Full Name** (required): The name your appointment is booked under.
+* **Email Address** (required): Where replies and confirmations are sent.
+* **Appointment Date** (required): The date of the existing appointment or the date you want to book.
+* **Preferred Time** (optional): For new or rescheduled sessions, the time of day that suits you.
+* **Reason for Message** (required): New appointment, reschedule/cancel, billing, records/paperwork, or general question.
+* **Message Details** (optional): Extra context the office needs; please keep clinical topics for your session, not this form.
+* **Phone Number** (required): Backup channel if a phone conversation is needed.
+* **Preferred Reply Method** (required): Email, phone, or text message — say in your message if voicemail or texts are acceptable.
+
+## Before Publishing
+
+* This form is not monitored around the clock — display crisis resources (such as the 988 Suicide & Crisis Lifeline or local emergency services) prominently wherever the form appears, and state clearly that it must not be used for urgent or emergency situations.
+* Publish your actual response window (for example, "replies within one business day") and honor it; clients relying on an unstated SLA is a real safety risk in this setting.
+* Standard email and SMS are not fully confidential channels — instruct clients to limit messages to scheduling logistics, and obtain documented consent before leaving voicemails or sending texts.
+* If your practice falls under HIPAA or comparable privacy law, deliver submissions through a compliant, access-controlled system rather than plain email forwarding, and retain them per your records policy.
+* Staff responding through this channel should stick to scheduling and administrative matters; clinical guidance belongs in sessions, not form replies.

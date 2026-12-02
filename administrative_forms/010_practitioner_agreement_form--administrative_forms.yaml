@@ -1,93 +1,112 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: practitioner_agreement_form
+    title: Practitioner Agreement Form
     pages:
     - id: 1
-      name: practitioner_agreement_form_1
-      label: form_label_1
-      hint: null
+      name: practitioner_name
+      label: Practitioner Full Name
+      hint: Enter your full legal name as it appears on your credential or license.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: practitioner_agreement_form_2
-      label: form_label_2
-      hint: null
-      type: text
+      name: practitioner_email
+      label: Practitioner Email
+      hint: Work email for agreement correspondence.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: practitioner_agreement_form_3
-      label: form_label_3
-      hint: null
+      name: practitioner_phone
+      label: Practitioner Phone
+      hint: Best phone number to reach you during business hours.
       type: text
       options: []
       required: false
     - id: 4
-      name: practitioner_agreement_form_4
-      label: form_label_4
-      hint: null
+      name: professional_title
+      label: Professional Title
+      hint: Your licensed title or role (e.g., Physical Therapist, Nurse Practitioner, Counselor).
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: practitioner_agreement_form_5
-      label: form_label_5
-      hint: null
+      name: license_number
+      label: License or Credential Number
+      hint: Professional license, certification, or registration number, if applicable.
       type: text
       options: []
       required: false
     - id: 6
-      name: form_label_6
-      label: form_label_6
-      hint: null
+      name: organization_name
+      label: Organization or Practice Name
+      hint: Clinic, hospital, or practice where you provide services.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: form_label_7
-      label: form_label_7
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: agreement_type
+      label: Agreement Type
+      hint: Select the type of agreement you are entering into.
+      type: select_one
+      options:
+      - Independent Contractor Agreement
+      - Employment Agreement
+      - Supervision or Collaboration Agreement
+      - Services Agreement
+      - Other
+      required: true
     - id: 8
-      name: form_label_8
-      label: form_label_8
-      hint: null
+      name: services_description
+      label: Description of Services
+      hint: Briefly describe the services or responsibilities covered by this agreement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: form_label_9
-      label: form_label_9
-      hint: null
-      type: text
+      name: agreement_start_date
+      label: Agreement Start Date
+      hint: Date the agreement takes effect.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 10
-      name: form_label_10
-      label: form_label_10
-      hint: null
-      type: text
+      name: agreement_end_date
+      label: Agreement End Date
+      hint: End date or review date. Leave blank if ongoing until terminated.
+      type: date
       options: []
       required: false
     - id: 11
-      name: form_label_11
-      label: form_label_11
-      hint: null
+      name: compensation_terms
+      label: Compensation Terms Acknowledgment
+      hint: Confirm you have reviewed and understood the compensation and payment terms.
+      type: select_one
+      options:
+      - I have reviewed and agree to the compensation terms
+      - I have questions about compensation terms
+      required: true
+    - id: 12
+      name: terms_acknowledgment
+      label: Terms and Conditions Acknowledgment
+      hint: Confirm you have read the full agreement document provided separately.
+      type: select_one
+      options:
+      - I have read and agree to the terms and conditions
+      - I do not agree - requesting changes
+      required: true
+    - id: 13
+      name: practitioner_signature
+      label: Practitioner Signature (Type Full Name)
+      hint: Type your full legal name as your acknowledgment signature.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 14
+      name: signature_date
+      label: Signature Date
+      hint: Date you are signing this acknowledgment.
+      type: date
+      options: []
+      required: true

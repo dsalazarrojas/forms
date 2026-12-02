@@ -1,110 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: retail_loss_prevention_incident_form
+    title: Retail Loss Prevention Incident Report
     pages:
     - id: 1
-      name: incident_details
-      label: Incident Details
-      hint: null
+      name: incident_title
+      label: Incident Title or Summary
+      hint: Enter a short descriptive title for this incident (e.g., Shoplifting - Electronics Aisle).
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Select the date the incident occurred or was discovered.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: Select the approximate time the incident took place.
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
       name: incident_location
-      label: Incident Location
-      hint: null
+      label: Store Location and Area
+      hint: Enter the store name or number and the specific area (e.g., Store 042 - Front Entrance).
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: suspect_details
-      label: Suspect Details
-      hint: null
+      name: incident_description
+      label: Detailed Incident Description
+      hint: Describe what happened in sequence — what was observed, actions taken, and outcome.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: suspect_address
-      label: Suspect Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: incident_type
+      label: Incident Type
+      hint: Select the category that best describes the loss event.
+      type: select_one
+      options:
+      - Shoplifting
+      - Employee Theft
+      - Fraud or Refund Abuse
+      - Vendor or Delivery Discrepancy
+      - Property Damage
+      - Other
+      required: true
     - id: 7
-      name: suspect_phone
-      label: Suspect Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: suspect_email
-      label: Suspect Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
       name: incident_loss_amount
-      label: Loss Amount
-      hint: null
+      label: Estimated Loss Amount
+      hint: Enter the estimated dollar value of merchandise, cash, or damage involved.
       type: number
       options: []
       required: false
-    - id: 10
+    - id: 8
       name: incident_loss_description
-      label: Loss Description
-      hint: null
+      label: Items or Assets Involved
+      hint: List the items, quantities, or assets affected (e.g., 2x wireless headphones, SKU 88471).
       type: text
       options: []
       required: false
-    - id: 11
-      name: suspect_image
-      label: Suspect Image
-      hint: null
+    - id: 9
+      name: suspect_details
+      label: Subject Description
+      hint: Enter observable details only (e.g., clothing, approximate height); do not include unverified identity claims.
       type: text
       options: []
+      required: false
+    - id: 10
+      name: reporting_staff
+      label: Reported By
+      hint: Enter your full name and role (e.g., Jane Smith - Floor Supervisor).
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: law_enforcement_notified
+      label: Law Enforcement Notified
+      hint: Indicate whether police or security was notified and a case number was assigned.
+      type: select_one
+      options:
+      - Yes - Report Filed
+      - Yes - No Report Filed
+      - 'No'
       required: false
     - id: 12
-      name: suspect_video
-      label: Suspect Video
-      hint: null
+      name: evidence_reference
+      label: Evidence Reference
+      hint: Enter camera, receipt, or file reference IDs for photos or video; do not upload sensitive images to this form.
       type: text
-      options: []
-      required: false
-    - id: 13
-      name: incident_description
-      label: Incident Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: suspect_details_additional
-      label: Suspect Details Additional
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: incident_location_map
-      label: Incident Location Map
-      hint: null
-      type: note
       options: []
       required: false

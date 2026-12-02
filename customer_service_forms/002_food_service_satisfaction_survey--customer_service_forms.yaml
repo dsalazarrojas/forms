@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: food_service_satisfaction_survey
+    title: Food Service Customer Satisfaction Survey
     pages:
     - id: 1
       name: food_service_survey
-      label: Food Service Survey
-      hint: null
+      label: Additional Comments
+      hint: Anything else about your visit — favorites, problems, suggestions. Optional.
       type: text
       options: []
       required: false
     - id: 2
       name: food_quality
       label: Food Quality
-      hint: null
+      hint: Taste and freshness of what you ordered.
       type: select_one
       options:
       - Excellent
@@ -24,8 +24,8 @@ inputSchema:
     - id: 3
       name: food_appearance
       label: Food Appearance
-      hint: null
-      type: select_multiple
+      hint: How the food looked when it reached your table.
+      type: select_one
       options:
       - Excellent
       - Good
@@ -35,7 +35,7 @@ inputSchema:
     - id: 4
       name: service_quality
       label: Service Quality
-      hint: null
+      hint: Speed and accuracy of your order from start to finish.
       type: select_one
       options:
       - Excellent
@@ -45,22 +45,29 @@ inputSchema:
       required: true
     - id: 5
       name: food_temperature
-      label: Food Temperature
-      hint: null
-      type: number
-      options: []
+      label: Food Temperature When Served
+      hint: Was your meal hot or cold the way it should be?
+      type: select_one
+      options:
+      - Just Right
+      - Lukewarm
+      - Cold When It Should Be Hot
+      - Not Applicable
       required: false
     - id: 6
       name: food_price
-      label: Food Price
-      hint: null
-      type: number
-      options: []
+      label: Value for Money
+      hint: Was the price fair for the portion and quality you received?
+      type: select_one
+      options:
+      - Excellent Value
+      - Fair Value
+      - Poor Value
       required: false
     - id: 7
       name: service_attitude
-      label: Service Attitude
-      hint: null
+      label: Staff Attitude
+      hint: How the team treated you during your visit.
       type: select_one
       options:
       - Positive
@@ -70,7 +77,7 @@ inputSchema:
     - id: 8
       name: overall_satisfaction
       label: Overall Satisfaction
-      hint: null
+      hint: Your bottom-line rating of this visit.
       type: select_one
       options:
       - Excellent

@@ -12,75 +12,125 @@
 inputSchema:
   type: object
   properties:
-    title: mathematics_diagnostic_assessment_form
+    title: Mathematics Diagnostic Assessment
     pages:
     - id: 1
-      name: question1
-      label: math readiness
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: math_readiness
+      label: I feel ready to start the new math material.
+      hint: Rate how much you agree with this statement.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
     - id: 2
-      name: question2
-      label: math skills
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: math_skills
+      label: My basic math skills are strong.
+      hint: Rate your confidence with everyday math skills.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
     - id: 3
-      name: question3
-      label: math knowledge
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: math_knowledge
+      label: I know the math concepts that were covered last term.
+      hint: Rate how well you remember the earlier material.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
     - id: 4
-      name: question4
-      label: math concepts
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: math_concepts
+      label: I can explain key math concepts in my own words.
+      hint: Rate how well you can describe what you have learned.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
     - id: 5
-      name: question5
-      label: problem solving
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: problem_solving
+      label: I am confident solving word problems.
+      hint: Rate your confidence with multi-step problems.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
     - id: 6
-      name: question6
-      label: math application
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: math_application
+      label: I can apply what I learn to real-life situations.
+      hint: Rate how well you connect math to daily life.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
     - id: 7
-      name: question7
-      label: time management
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: time_management
+      label: I manage my time well when doing math work.
+      hint: Rate how organized you are when working on math.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
     - id: 8
-      name: question8
-      label: math fluency
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: math_fluency
+      label: I can do calculations quickly without a calculator.
+      hint: Rate your speed with basic calculations.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
     - id: 9
-      name: question9
-      label: math anxiety
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: math_anxiety
+      label: I feel anxious when working on math problems.
+      hint: Rate how anxious you tend to feel during math.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
     - id: 10
-      name: question10
-      label: math self concept
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: math_self_concept
+      label: I see myself as good at math.
+      hint: Rate your overall self-confidence in math.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true

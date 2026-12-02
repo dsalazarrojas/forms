@@ -1,192 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_exit_light_inspection_form
+    title: Emergency Exit Light Inspection Checklist
     pages:
     - id: 1
-      name: emergency_exit_light_inspection_form_page_1
-      label: emergency_exit_light_inspection_form_page_1_label
-      hint: null
+      name: inspection_details_note
+      label: Inspection details
+      hint: Record who performed the inspection, where, and when before checking any units.
       type: note
       options: []
       required: false
     - id: 2
-      name: emergency_exit_lights
-      label: emergency_exit_lights
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: building_or_area
+      label: Building or area inspected
+      hint: Name or address of the facility, plus the floor, wing, or zone covered by this inspection.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: emergency_exit_light_inspection_form_page_1_questions_1
-      label: emergency_exit_light_inspection_form_page_1_question_1
-      hint: null
-      type: text
+      name: inspection_date
+      label: Inspection date
+      hint: Date you physically walked the area and tested the units.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: emergency_exit_light_inspection_form_page_1_questions_2
-      label: emergency_exit_light_inspection_form_page_1_question_2
-      hint: null
+      name: inspector_name
+      label: Inspector name
+      hint: Full name of the person who performed the walkthrough and tests.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: emergency_exit_light_inspection_form_page_1_questions_3
-      label: emergency_exit_light_inspection_form_page_1_question_3
-      hint: null
-      type: text
+      name: function_checks_note
+      label: Function checks
+      hint: Answer each check for every exit sign and emergency light in the selected area. If you could only test some units, say so in the notes at the end.
+      type: note
       options: []
       required: false
     - id: 6
-      name: emergency_exit_light_inspection_form_page_2
-      label: emergency_exit_light_inspection_form_page_2
-      hint: null
+      name: ac_power_illumination
+      label: Are all exit signs lit under normal power?
+      hint: Select No if any sign is dark, flickering, or running on only one lamp of a two-lamp head.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 7
-      name: emergency_exit_light_inspection_form_page_2_questions_1
-      label: emergency_exit_light_inspection_form_page_2_question_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: emergency_exit_light_inspection_form_page_2_questions_2
-      label: emergency_exit_light_inspection_form_page_2_question_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: emergency_exit_light_inspection_form_page_2_questions_3
-      label: emergency_exit_light_inspection_form_page_2_question_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: emergency_exit_light_inspection_form_page_3
-      label: emergency_exit_light_inspection_form_page_3
-      hint: null
+      name: battery_test_result
+      label: Did all units pass the battery test?
+      hint: Press each unit's test button (or briefly interrupt power) and confirm the lamps stay lit from the battery.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 8
+      name: visibility_check
+      label: Are all signs clean, legible, and unobstructed?
+      hint: Look for faded faces, peeling stickers, and stored goods or decor blocking the view of the sign.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: physical_damage_found
+      label: Is any unit physically damaged?
+      hint: Select Yes if you see cracked housings, broken lenses, loose mounting, or missing test switches.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: failures_note
+      label: Failures and follow-up
+      hint: Complete this section for every problem found above so repairs can be scheduled and tracked.
+      type: note
+      options: []
       required: false
     - id: 11
-      name: emergency_exit_light_inspection_form_page_3_questions_1
-      label: emergency_exit_light_inspection_form_page_3_question_1
-      hint: null
-      type: text
+      name: failed_unit_locations
+      label: Locations of failed or damaged units
+      hint: List each problem unit's location (for example, east stairwell, 2nd floor) and what is wrong. Leave blank if everything passed.
+      type: textarea
       options: []
       required: false
     - id: 12
-      name: emergency_exit_light_inspection_form_page_3_questions_2
-      label: emergency_exit_light_inspection_form_page_3_question_2
-      hint: null
-      type: text
+      name: corrective_actions
+      label: Corrective actions taken or needed
+      hint: Note lamps, batteries, or whole units replaced on the spot, and anything still awaiting repair.
+      type: textarea
       options: []
       required: false
     - id: 13
-      name: emergency_exit_light_inspection_form_page_4
-      label: emergency_exit_light_inspection_form_page_4
-      hint: null
+      name: follow_up_required
+      label: Is follow-up repair required?
+      hint: Select Yes if any unit remains out of service or needs a retest after repair.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 14
-      name: emergency_exit_light_inspection_form_page_4_questions_1
-      label: emergency_exit_light_inspection_form_page_4_question_1
-      hint: null
+      name: follow_up_owner
+      label: Person responsible for follow-up
+      hint: Name the maintenance lead, facility manager, or contractor who will close out the repairs. Leave blank if no follow-up is needed.
       type: text
       options: []
       required: false
     - id: 15
-      name: emergency_exit_light_inspection_form_page_4_questions_2
-      label: emergency_exit_light_inspection_form_page_4_question_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: emergency_exit_light_inspection_form_page_5
-      label: emergency_exit_light_inspection_form_page_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: emergency_exit_light_inspection_form_page_5_questions_1
-      label: emergency_exit_light_inspection_form_page_5_question_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: emergency_exit_light_inspection_form_page_5_questions_2
-      label: emergency_exit_light_inspection_form_page_5_question_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: emergency_exit_light_inspection_form_page_6
-      label: emergency_exit_light_inspection_form_page_6
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: emergency_exit_light_inspection_form_page_6_questions_1
-      label: emergency_exit_light_inspection_form_page_6_question_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: emergency_exit_light_inspection_form_page_6_questions_2
-      label: emergency_exit_light_inspection_form_page_6_question_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: emergency_exit_light_inspection_form_page_6_questions_3
-      label: emergency_exit_light_inspection_form_page_6_question_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: emergency_exit_light_inspection_form_page_7
-      label: emergency_exit_light_inspection_form_page_7
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: emergency_exit_light_inspection_form_page_7_questions_1
-      label: emergency_exit_light_inspection_form_page_7_question_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: emergency_exit_light_inspection_form_page_7_questions_2
-      label: emergency_exit_light_inspection_form_page_7_question_2
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional notes
+      hint: Anything else worth recording, such as units you could not test because the area was occupied.
+      type: textarea
       options: []
       required: false

@@ -1,208 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: executiveDirectorCandidateApplication
+    title: Executive Director Candidate Application
     pages:
     - id: 1
-      name: candidatename
-      label: Candidate Name
-      hint: null
+      name: candidate_name
+      label: Full name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: jobtitle
-      label: jobTitle
-      hint: null
-      type: text
+      name: email
+      label: Email address
+      hint: Use a professional email address for application correspondence.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: workexperience
-      label: workExperience
-      hint: null
+      name: phone
+      label: Phone number
+      hint: Optional. A number where the hiring committee can reach you.
       type: text
       options: []
       required: false
     - id: 4
-      name: contactinformation
-      label: contactInformation
-      hint: null
+      name: current_job_title
+      label: Current or most recent job title
+      hint: Optional. Enter your current or most recent job title.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: years_of_leadership_experience
+      label: Years of leadership experience
+      hint: Enter the number of years you have led teams or organizations.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: leadership_sectors
+      label: Sectors of leadership experience
+      hint: Select the sectors where you have worked in a leadership role.
       type: select_multiple
       options:
       - Nonprofit
       - Government
       - Private
-      required: false
-    - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: resume
-      label: Resume
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: coverletter
-      label: Cover Letter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: references
-      label: References
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: skills
-      label: relevantSkills
-      hint: null
+      name: relevant_skills
+      label: Relevant skills
+      hint: Select the skills that best match the Executive Director role.
       type: select_multiple
       options:
       - Leadership
+      - Strategic planning
+      - Fundraising
+      - Board relations
+      - Financial management
       - Communication
-      - Strategic Planning
-      required: false
-    - id: 11
+      required: true
+    - id: 8
       name: education
-      label: Education
-      hint: null
-      type: select_multiple
+      label: Highest education level
+      hint: Select your highest level of education.
+      type: select_one
       options:
       - Bachelor
       - Master
       - PhD
-      required: false
-    - id: 12
-      name: experience
-      label: leadershipExperience
-      hint: null
-      type: select_multiple
-      options:
-      - Nonprofit
-      - Government
-      - Private
-      required: false
-    - id: 13
-      name: workavailability
-      label: workAvailability
-      hint: null
-      type: select_multiple
+      - Other
+      required: true
+    - id: 9
+      name: work_availability
+      label: Work availability
+      hint: Select whether you can take the role full-time or part-time.
+      type: select_one
       options:
       - Full-time
       - Part-time
-      - Freelance
-      required: false
-    - id: 14
-      name: salaryrange
-      label: salaryRange
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: noticeperiod
-      label: noticePeriod
-      hint: null
+      required: true
+    - id: 10
+      name: desired_salary_range
+      label: Desired salary range
+      hint: Optional. Choose the salary range you are targeting for this role.
       type: select_one
       options:
+      - $50,000 - $75,000
+      - $76,000 - $100,000
+      - $101,000 - $150,000
+      - $151,000 or more
+      - Open to discussion
+      required: false
+    - id: 11
+      name: notice_period
+      label: Notice period
+      hint: Optional. Select how much notice you need before starting.
+      type: select_one
+      options:
+      - Immediate
+      - 2 weeks
       - 30 days
       - 60 days
       - 90 days
-      - 120 days
       required: false
-    - id: 16
-      name: employmentstatus
-      label: employmentStatus
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Resigned
-      - Retired
-      required: false
-    - id: 17
-      name: noticeperioddays
-      label: noticePeriodDays
-      hint: null
-      type: number
+    - id: 12
+      name: resume_link
+      label: Resume link
+      hint: Paste a link to your resume so the committee can review it.
+      type: text
       options: []
-      required: false
-    - id: 18
-      name: reasonforleaving
-      label: reasonForLeaving
-      hint: null
+      required: true
+    - id: 13
+      name: cover_letter_link
+      label: Cover letter link
+      hint: Optional. Paste a link to your cover letter.
       type: text
       options: []
       required: false
-    - id: 19
-      name: worktype
-      label: workType
-      hint: null
-      type: select_multiple
-      options:
-      - Nonprofit
-      - Government
-      - Private
-      required: false
-    - id: 20
-      name: jobtype
-      label: jobType
-      hint: null
+    - id: 14
+      name: references
+      label: Professional references
+      hint: Optional. Provide the names and contact details of two to three professional references.
       type: text
       options: []
       required: false
-    - id: 21
-      name: joblevel
-      label: jobLevel
-      hint: null
-      type: select_multiple
-      options:
-      - Entry-level
-      - Mid-level
-      - Senior
-      required: false
-    - id: 22
-      name: jobfunction
-      label: jobFunction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: joblocation
-      label: jobLocation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: yearsofexperience
-      label: yearsOfExperience
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: jobtitle
-      label: jobTitle
-      hint: null
+    - id: 15
+      name: why_interested
+      label: Why are you interested in this role?
+      hint: Optional. Briefly explain your interest and how your experience fits the position.
       type: text
       options: []
       required: false

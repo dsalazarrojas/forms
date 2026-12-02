@@ -1,30 +1,34 @@
-# project_plan_upload_form - Help Guide
+# Project Plan Submission Form - Help Guide
 
 ## Purpose
-The "Project Plan Upload Form" is a tool for project team members or stakeholders to upload project plans, providing essential details such as project descriptions, files, and status updates.
+This form is used by project team members and stakeholders to submit a project plan for review and storage. It captures the project identity, plan type, document location, version, and submitter details so reviewers can locate the file and track its status through approval.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter a brief description of your project in the "Project Description" field.
-2. Select the "Yes" or "No" option for "Select Project Plan File" to indicate whether you are uploading a file or not.
-3. If you are uploading a file, enter its size in the "File Size (MB)" field.
-4. Specify who uploaded the project plan in the "Uploaded By" field, by selecting "Yes" or "No".
-5. Enter the date of upload in the "Upload Date" field.
-6. Specify the time the project was uploaded in the "Upload Time" field.
-7. Provide additional comments about the project plan in the "Project Plan Comments" field.
-8. Enter your email address in the "Email" field.
-9. Enter your phone number in the "Phone" field.
-10. Finally, select the status of the project plan in the "Project Plan Status" field, using "Active" or "Inactive".
+1. Enter the project name, plan title, and a 2–3 sentence project description.
+2. Choose the plan type and paste the shared-drive or repository link to the file.
+3. Select the file format, enter the version number if applicable, and fill in your name, email, and submission date.
+4. Add any comments for reviewers and select the plan status, then submit.
 
 ## Field-by-Field Explanation
-* **Upload Project Plan (1)**: Enter a brief description of your project.
-* **Project Description (2)**: Describe your project in a few sentences.
-* **Select Project Plan File (3)**: Choose "Yes" if you are uploading a file, "No" otherwise.
-* **File Size (MB) (4)**: If you are uploading a file, enter its size in megabytes.
-* **Uploaded By (5)**: Specify who uploaded the project plan, by selecting "Yes" or "No".
-* **Upload Date (6)**: Enter the date the project plan was uploaded.
-* **Upload Time (7)**: Enter the time the project plan was uploaded.
-* **Project Plan Comments (8)**: Provide additional comments or notes about the project plan.
-* **Email (9)**: Enter your email address for contact purposes.
-* **Phone (10)**: Enter your phone number for contact purposes.
-* **Project Plan Status (11)**: Choose the status of the project plan, using "Active" or "Inactive".
+* **Project Name** (`project_name`, text, required): Official project name.
+* **Plan Title** (`plan_title`, text, required): Title of the specific plan.
+* **Project Description** (`description`, text, required): Purpose of the project in 2–3 sentences.
+* **Plan Type** (`plan_type`, select_one, required): Timeline, Budget, Scope, Risk, or Combined.
+* **Document Link or File Location** (`document_link`, text, required): Link or path where reviewers can open the file.
+* **File Format** (`file_format`, select_one, optional): PDF, Project, Excel, Word, or Other.
+* **Version Number** (`version_number`, text, optional): Version string.
+* **Submitted By** (`submitted_by`, text, required): Your full name.
+* **Email Address** (`email`, email, required): For review feedback.
+* **Submission Date** (`submission_date`, date, required): When you are submitting.
+* **Comments for Reviewers** (`comments`, text, optional): Focus areas or notes.
+* **Plan Status** (`plan_status`, select_one, required): Draft through Archived.
+
+## Tips
+* Verify the link permissions before submitting so reviewers can open the file without requesting access.
+* Use a consistent version number and update the status to Ready for Review only when the plan is complete.
+
+## Before publishing
+* Host the actual file in your managed document system and link to it — do not ask users to enter file sizes or Yes/No upload flags. Enforce access controls on the linked document and describe retention.
+* Make clear who reviews and approves plans and that submitting does not mean the plan is approved or funded.
+* Review any budget or personnel information in the linked file for sensitivity before granting broader access.
+

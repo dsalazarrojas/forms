@@ -1,33 +1,44 @@
 inputSchema:
   type: object
   properties:
-    title: provider_satisfaction_survey
+    title: Patient Provider Satisfaction Survey
     pages:
     - id: 1
       name: introduction
-      label: provider_satisfaction_survey
-      hint: null
+      label: Thank you for sharing your feedback about your recent experience with our providers and practice. Your responses help us understand what is working well and where we can improve.
+      hint: This survey takes about two minutes to complete. All ratings are anonymous unless you choose to share more about yourself.
       type: note
       options: []
       required: true
     - id: 2
-      name: provider_satisfaction_survey
-      label: how_do_you_rate_your_overall_satisfaction
-      hint: null
-      type: number
+      name: visit_date
+      label: When was your most recent visit with this provider?
+      hint: Select the date of your latest appointment or visit. If you do not remember the exact date, leave this blank.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 3
-      name: provider_satisfaction_survey
-      label: overall_satisfaction
-      hint: null
-      type: number
-      options: []
+      name: relationship
+      label: What best describes your relationship to this provider or practice?
+      hint: Choose the option that best matches how you interact with the provider.
+      type: select_one
+      options:
+      - Patient
+      - Family member or caregiver
+      - Referring provider
+      - Other
       required: true
     - id: 4
-      name: provider_satisfaction_survey
-      label: communication
-      hint: null
+      name: overall_satisfaction
+      label: How would you rate your overall satisfaction with this provider?
+      hint: Rate on a scale of 1 (very dissatisfied) to 5 (very satisfied).
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: communication
+      label: How would you rate how well your provider communicated with you?
+      hint: Consider clarity of explanations, listening, and whether you understood next steps.
       type: select_one
       options:
       - Excellent
@@ -36,11 +47,11 @@ inputSchema:
       - Fair
       - Poor
       required: true
-    - id: 5
-      name: provider_satisfaction_survey
-      label: responsiveness
-      hint: null
-      type: select_multiple
+    - id: 6
+      name: responsiveness
+      label: How would you rate how quickly your provider responded to your questions or concerns?
+      hint: Consider phone calls, messages, and follow-up between visits.
+      type: select_one
       options:
       - Excellent
       - Very Good
@@ -48,18 +59,11 @@ inputSchema:
       - Fair
       - Poor
       required: true
-    - id: 6
-      name: provider_satisfaction_survey
-      label: helpfulness
-      hint: null
-      type: number
-      options: []
-      required: true
     - id: 7
-      name: provider_satisfaction_survey
-      label: expertise
-      hint: null
-      type: select_multiple
+      name: helpfulness
+      label: How would you rate the helpfulness of your provider and their care team?
+      hint: Consider how supported you felt by the staff who assisted you.
+      type: select_one
       options:
       - Excellent
       - Very Good
@@ -68,9 +72,9 @@ inputSchema:
       - Poor
       required: true
     - id: 8
-      name: provider_satisfaction_survey
-      label: quality_of_care
-      hint: null
+      name: expertise
+      label: How would you rate your provider's knowledge and expertise?
+      hint: Consider your confidence in the care and advice you received.
       type: select_one
       options:
       - Excellent
@@ -80,10 +84,10 @@ inputSchema:
       - Poor
       required: true
     - id: 9
-      name: provider_satisfaction_survey
-      label: time_with_provider
-      hint: null
-      type: select_multiple
+      name: quality_of_care
+      label: How would you rate the overall quality of care you received?
+      hint: Consider the standard of care from your first contact through your latest visit.
+      type: select_one
       options:
       - Excellent
       - Very Good
@@ -92,10 +96,10 @@ inputSchema:
       - Poor
       required: true
     - id: 10
-      name: provider_satisfaction_survey
-      label: communication_with_staff
-      hint: null
-      type: select_multiple
+      name: time_with_provider
+      label: How would you rate the amount of time your provider spent with you?
+      hint: Consider whether you felt rushed or had enough time to discuss your concerns.
+      type: select_one
       options:
       - Excellent
       - Very Good
@@ -104,10 +108,10 @@ inputSchema:
       - Poor
       required: true
     - id: 11
-      name: provider_satisfaction_survey
-      label: cleanliness
-      hint: null
-      type: select_multiple
+      name: staff_communication
+      label: How would you rate communication with the office or front-desk staff?
+      hint: Consider scheduling, check-in, phone etiquette, and follow-up messages.
+      type: select_one
       options:
       - Excellent
       - Very Good
@@ -116,10 +120,10 @@ inputSchema:
       - Poor
       required: true
     - id: 12
-      name: provider_satisfaction_survey
-      label: facilities
-      hint: null
-      type: select_multiple
+      name: cleanliness
+      label: How would you rate the cleanliness of the facility and exam rooms?
+      hint: Consider the waiting area, restrooms, and the exam room where you were seen.
+      type: select_one
       options:
       - Excellent
       - Very Good
@@ -128,9 +132,9 @@ inputSchema:
       - Poor
       required: true
     - id: 13
-      name: provider_satisfaction_survey
-      label: overall_experience
-      hint: null
+      name: facilities
+      label: How would you rate the waiting area and overall facilities?
+      hint: Consider comfort, seating, temperature, and general condition of the space.
       type: select_one
       options:
       - Excellent
@@ -140,10 +144,10 @@ inputSchema:
       - Poor
       required: true
     - id: 14
-      name: provider_satisfaction_survey
-      label: provider_satisfaction_survey
-      hint: null
-      type: select_multiple
+      name: overall_experience
+      label: Overall, how satisfied are you with your experience with this provider?
+      hint: Choose the single rating that best reflects your whole experience.
+      type: select_one
       options:
       - Excellent
       - Very Good
@@ -151,3 +155,22 @@ inputSchema:
       - Fair
       - Poor
       required: true
+    - id: 15
+      name: recommend_provider
+      label: How likely are you to recommend this provider to family or friends?
+      hint: Select the option that best matches how you would describe this provider to others.
+      type: select_one
+      options:
+      - Extremely likely
+      - Likely
+      - Neutral
+      - Unlikely
+      - Extremely unlikely
+      required: true
+    - id: 16
+      name: additional_comments
+      label: Is there anything else you would like to share about your experience?
+      hint: Optional. Share any other feedback, concerns, or compliments. Please do not include personal health information or names of specific staff.
+      type: text
+      options: []
+      required: false

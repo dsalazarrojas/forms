@@ -1,144 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: event_planning_payment_form
+    title: Event Planning Payment Form
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
+      name: payer_name
+      label: Payer Full Name
+      hint: The person or account holder making this payment.
       type: text
       options: []
       required: true
     - id: 2
-      name: attendee_details
-      label: Attendee Details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 4
-      name: payment_details
-      label: Payment Details
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 6
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 7
-      name: attendee_name
-      label: Attendee Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: attendee_email
-      label: Attendee Email
-      hint: null
+      name: payer_email
+      label: Email
+      hint: Receives your payment confirmation and receipt.
       type: email
       options: []
       required: true
-    - id: 9
-      name: attendee_phone
-      label: Attendee Phone
-      hint: null
+    - id: 3
+      name: payer_phone
+      label: Phone (optional)
+      hint: Only if we need to reach you about this payment.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: event_details
+      label: Event Name
+      hint: The event these services are for, e.g. "Gomez–Reyes Wedding" or "Q3 Sales Retreat".
       type: text
       options: []
       required: true
-    - id: 10
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: note
+    - id: 5
+      name: event_date
+      label: Event Date
+      hint: The scheduled date of the event itself, not the payment date.
+      type: date
       options: []
       required: true
-    - id: 11
-      name: total_amount
-      label: Total Amount
-      hint: null
+    - id: 6
+      name: event_location
+      label: Event Venue or City (optional)
+      hint: Helps us match your payment to the right booking.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: payment_type
+      label: What This Payment Covers
+      hint: Choose the stage of payment that matches your agreement.
+      type: select_one
+      options:
+      - Booking deposit
+      - Scheduled installment
+      - Final balance
+      - Full payment up front
+      required: true
+    - id: 8
+      name: payment_amount
+      label: Amount Being Paid
+      hint: In your local currency, matching the amount on your invoice or agreement.
       type: number
       options: []
       required: true
+    - id: 9
+      name: total_amount
+      label: Invoice Total (optional)
+      hint: The full contract amount, so our records match yours — leave blank if unsure.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: payment_method
+      label: Payment Method
+      hint: How you are submitting this payment.
+      type: select_one
+      options:
+      - Credit or debit card (secure payment link)
+      - Bank transfer
+      - Check
+      - Cash (in person)
+      - Other (arranged with your planner)
+      required: true
+    - id: 11
+      name: billing_address
+      label: Billing Address (optional)
+      hint: Needed only if you would like a mailed receipt or your card requires it.
+      type: text
+      options: []
+      required: false
     - id: 12
-      name: event_description
-      label: Event Description
-      hint: null
+      name: organizer_info
+      label: Invoice or Quote Number (optional)
+      hint: From the paperwork your event planner sent you.
       type: text
       options: []
       required: false
     - id: 13
-      name: organizer_info
-      label: Organizer Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: event_location
-      label: Event Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: event_date_time
-      label: Event Date Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: event_start_time
-      label: Event Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: event_end_time
-      label: Event End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: attendee_start_time
-      label: Attendee Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: attendee_end_time
-      label: Attendee End Time
-      hint: null
-      type: time
+      name: payment_status
+      label: How Payments Are Confirmed
+      hint: This form records your payment submission only — card numbers are never entered here. Your planner confirms receipt by email once funds arrive.
+      type: note
       options: []
       required: false

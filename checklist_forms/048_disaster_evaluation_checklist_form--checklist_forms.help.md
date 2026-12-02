@@ -1,48 +1,40 @@
-# disaster_evaluation_checklist_form - Help Guide
+# Post-Disaster Damage Evaluation Checklist - Help Guide
+
 ## Purpose
-This form is designed for evaluating a disaster or emergency scenario. It is intended to gather information from individuals or organizations that have been affected by a disaster or emergency situation.
+
+Property owners, tenants, and response-team volunteers use this checklist right after a disaster or emergency to capture what happened and what is needed. It records the event date and time, visible hazards, utility status, injuries, safety actions already taken, and the kind of assistance the household or business needs. The completed checklist gives responders and insurers one clear picture of a single property's situation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the form carefully to ensure you understand each field and its purpose.
-2. Answer the questions truthfully and accurately, taking into account the options provided.
-3. Make sure to provide all required information, as indicated by the asterisk (*) symbol.
+1. Safety first: only fill this in once everyone is out of immediate danger — call emergency services before completing anything if people are hurt or hazards are active.
+2. Describe the event: date, approximate time, property address, the specific area affected, and a concrete damage description.
+3. Work through the condition checks (hazards, utilities, injuries, safety actions taken), then tick what assistance you need and leave an on-site contact.
 
 ## Field-by-Field Explanation
-* **Introduction**: This field provides an overview of the form and explains its purpose.
-* **Emergency Contact Numbers** (`emergency_contact_numbers`, `select_multiple`, optional):
-	+ Select "Yes" if you have emergency contact numbers available, and provide them in the following fields.
-* **Emergency Contact Names** (`emergency_contact_names`, `select_multiple`, optional):
-	+ Select "Yes" if you have emergency contact names available, and provide them below.
-* **Phone Number** (`phone_number`, `text`, optional):
-	+ Enter your phone number if you have one and want to share it.
-* **Email Address** (`email_address`, `email`, optional):
-	+ Enter your email address if you have one and want to share it.
-* **Address** (`address`, `text`, optional):
-	+ Enter your address if you want to share it.
-* **Location** (`location`, `text`, optional):
-	+ Enter your location if you want to share it.
-* **Description** (`description`, `text`, optional):
-	+ Provide a brief description of your situation.
-* **Date and Time** (`date_and_time`, `date`, optional):
-	+ Select the date and time of the disaster or emergency event.
-* **Time** (`time`, `time`, optional):
-	+ Select the time of the disaster or emergency event.
-* **Checklist Items** (`checklist_items`, `select_one`, optional):
-	+ Select "Yes" if you have completed the items on the checklist.
-* **Checklist Answers** (`checklist_answers`, `select_multiple`, optional):
-	+ Select all applicable answers from the checklist.
-* **Notes** (`notes`, `note`, optional):
-	+ Provide any additional notes or comments about your situation.
-* **Emergency Contacts** (`emergency_contacts`, `select_multiple`, optional):
-	+ Select "Yes" if you have emergency contacts available, and provide them below.
-* **Phone Contacts** (`phone_contacts`, `select_multiple`, optional):
-	+ Select "Yes" if you have phone contacts available, and provide them below.
-* **Contact Details** (`contact_details`, `text`, optional):
-	+ Enter any contact details if you want to share them.
+
+* **About This Checklist** (`introduction`, note): Reminder that safety comes first — call emergency services before filling anything in if anyone is in danger.
+* **Immediate Hazards Present** (`emergency_contact_numbers`, select multiple, optional): Tick every hazard you can see right now; choose None Observed if the area is clear.
+* **Utility Status** (`emergency_contact_names`, select multiple, optional): Tick every utility that is currently off or disrupted.
+* **Your Phone Number** (`phone_number`, text, optional): Number the response team can reach you on today.
+* **Your Email Address** (`email_address`, email, optional): Email for receiving the assessment summary and next steps.
+* **Property Address** (`address`, text, optional): Street address of the damaged property.
+* **Specific Area Affected** (`location`, text, optional): Which part of the property was hit, e.g. basement, unit 4B, west wing.
+* **Damage Description** (`description`, text, required): What happened and what is damaged — be as specific as you safely can.
+* **Event Date** (`date_and_time`, date, required): Date the disaster or emergency occurred.
+* **Approximate Event Time** (`time`, time, optional): Rough time the event started, if known.
+* **Is Anyone Injured?** (`checklist_items`, select one, optional): If yes, call emergency services first and record it here afterwards.
+* **Safety Actions Completed** (`checklist_answers`, select multiple, optional): Tick every action already taken on site, e.g. evacuated, first aid given, utilities turned off.
+* **Additional Notes** (`notes`, note): Anything else responders should know, e.g. pets on site, access codes, hazards hidden from view.
+* **Assistance Needed** (`emergency_contacts`, select multiple, optional): Tick every kind of help the household or business needs right now.
+* **Occupancy When Event Happened** (`phone_contacts`, select multiple, optional): Whether people were inside the property when the event occurred.
+* **On-Site Contact Person** (`contact_details`, text, optional): Name and phone number of someone who will be at or near the property.
 
 ## Tips
-* Make sure to review each field carefully to ensure you understand its purpose and requirement.
-* Provide accurate and true information about your situation.
-* If you are unsure about any field, feel free to ask for clarification or guidance.
+
+* Fill this in as soon as it is safe — details like exact hazard locations fade fast, and responders act on fresh information.
+* Be precise in the Damage Description ("ceiling collapsed in rear bedroom, roof exposed") rather than general ("house damaged").
+* If you cannot verify something (occupancy, injuries), choose Unknown instead of guessing — wrong assumptions can send responders into danger.
+
+## Before publishing
+
+This checklist supports your organization's internal response and recovery process; it does not replace calling emergency services, and submitting it does not file an insurance claim or trigger any official disaster declaration. Before deploying it, confirm with your local emergency-management authority which reporting channels they actually use so victims are not delayed by duplicate paperwork. If your team collects injury information and contact details through this form, store responses securely and share them only with responders who need them.

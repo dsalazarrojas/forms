@@ -4,211 +4,172 @@ inputSchema:
     title: Implicit Association Test Survey
     pages:
     - id: 1
-      name: intro_page
-      label: intro
-      hint: null
+      name: intro_note
+      label: About This Survey
+      hint: This survey asks about the associations you hold between everyday concepts. There are no right or wrong answers, and it is not a test of your abilities.
       type: note
       options: []
       required: false
     - id: 2
-      name: participant_info_page
-      label: participant_info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 3
-      name: iat_statement_page
-      label: iat_statement
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: iat_statement_page
-      label: iat_statement2
-      hint: null
+      name: consent_participate
+      label: Do you agree to participate in this survey?
+      hint: Participation is voluntary and you can stop at any time.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 5
-      name: iat_statement_page
-      label: iat_statement3
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 3
+      name: consent_research_use
+      label: May your anonymous responses be used in research analysis?
+      hint: Your answers will not be linked to your name unless you choose to share it.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 4
+      name: age_group
+      label: Age Group
+      hint: Select the age range that applies to you.
+      type: select_one
+      options:
+      - Under 18
+      - 18 to 24
+      - 25 to 34
+      - 35 to 44
+      - 45 to 54
+      - 55 or older
+      required: true
+    - id: 5
+      name: gender_identity
+      label: Gender Identity
+      hint: Select an option, or choose not to answer.
+      type: select_one
+      options:
+      - Male
+      - Female
+      - Non-binary
+      - Prefer not to say
       required: false
     - id: 6
-      name: iat_statement_page
-      label: iat_statement4
-      hint: null
+      name: education_level
+      label: Highest Education Level
+      hint: Select the highest level of education you have completed.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - High school or less
+      - Some college
+      - Bachelor's degree
+      - Graduate degree
+      required: false
     - id: 7
-      name: participant_consent_page
-      label: participant_consent
-      hint: null
+      name: flowers_pleasant
+      label: How strongly do you associate flowers with pleasant things?
+      hint: Choose the option that best reflects your instant impression.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very weakly
+      - Weakly
+      - Moderately
+      - Strongly
+      - Very strongly
       required: true
     - id: 8
-      name: participant_consent_page
-      label: participant_consent2
-      hint: null
-      type: select_multiple
+      name: insects_unpleasant
+      label: How strongly do you associate insects with unpleasant things?
+      hint: Choose the option that best reflects your instant impression.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very weakly
+      - Weakly
+      - Moderately
+      - Strongly
+      - Very strongly
       required: true
     - id: 9
-      name: participant_info_page
-      label: participant_info2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: participant_info_page
-      label: participant_info3
-      hint: null
+      name: young_positive
+      label: How strongly do you associate young people with positive traits?
+      hint: Choose the option that best reflects your instant impression.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very weakly
+      - Weakly
+      - Moderately
+      - Strongly
+      - Very strongly
+      required: true
+    - id: 10
+      name: older_positive
+      label: How strongly do you associate older people with positive traits?
+      hint: Choose the option that best reflects your instant impression.
+      type: select_one
+      options:
+      - Very weakly
+      - Weakly
+      - Moderately
+      - Strongly
+      - Very strongly
       required: true
     - id: 11
-      name: participant_info_page
-      label: participant_info4
-      hint: null
-      type: select_multiple
+      name: self_positive
+      label: How strongly do you associate yourself with positive traits?
+      hint: Choose the option that best reflects your instant impression.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very weakly
+      - Weakly
+      - Moderately
+      - Strongly
+      - Very strongly
       required: true
     - id: 12
-      name: demographic_info_page
-      label: demographic_info
-      hint: null
+      name: others_positive
+      label: How strongly do you associate other people with positive traits?
+      hint: Choose the option that best reflects your instant impression.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very weakly
+      - Weakly
+      - Moderately
+      - Strongly
+      - Very strongly
       required: true
     - id: 13
-      name: demographic_info_page
-      label: demographic_info2
-      hint: null
-      type: select_multiple
+      name: men_career
+      label: How strongly do you associate men with career roles?
+      hint: Choose the option that best reflects your instant impression.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very weakly
+      - Weakly
+      - Moderately
+      - Strongly
+      - Very strongly
       required: true
     - id: 14
-      name: demographic_info_page
-      label: demographic_info3
-      hint: null
+      name: women_family
+      label: How strongly do you associate women with family roles?
+      hint: Choose the option that best reflects your instant impression.
+      type: select_one
+      options:
+      - Very weakly
+      - Weakly
+      - Moderately
+      - Strongly
+      - Very strongly
+      required: true
+    - id: 15
+      name: debrief_note
+      label: About Your Responses
+      hint: Thank you for completing the survey. If you have questions about its purpose, contact the researcher named on your invitation.
       type: note
       options: []
-      required: false
-    - id: 15
-      name: demographic_info_page
-      label: demographic_info4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false
     - id: 16
-      name: demographic_info_page
-      label: demographic_info5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
-      name: demographic_info_page
-      label: demographic_info6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 18
-      name: finish_page
-      label: finish
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: finish_page
-      label: finish2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: finish_page
-      label: finish3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: finish_page
-      label: finish4
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: finish_page
-      label: finish5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: finish_page
-      label: finish6
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 24
-      name: finish_page
-      label: finish7
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 25
-      name: finish_page
-      label: finish8
-      hint: null
-      type: note
+      name: feedback_comments
+      label: Comments
+      hint: Optional — share any thoughts you had while completing the survey.
+      type: text
       options: []
       required: false

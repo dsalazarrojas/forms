@@ -1,37 +1,35 @@
-# summit_attendee_feedback_survey - Help Guide
+# Summit Attendee Feedback Survey - Help Guide
+
 ## Purpose
-This form is designed to collect feedback from attendees of the summit or conference on various aspects of the event. Your input will help organizers understand what worked well and what could be improved for future events.
+This survey collects feedback from attendees after the summit so organizers can see what worked and what fell flat. It asks for an overall rating plus focused ratings of the speakers, networking format, venue, and catering, along with open-ended suggestions. Results feed directly into planning next year's program, venue choice, and schedule.
 
 ## How To Complete This Form
-To complete this form, simply follow the instructions below:
-
-1. Review the form and ensure you have completed all fields that apply to your experience at the summit.
-2. Select the relevant options for each field, or provide a brief text description if a field allows it.
-3. Don't hesitate to provide any additional comments or suggestions in the "Additional comments" field.
+1. Start with your overall satisfaction rating - it takes two seconds.
+2. Tick every part of the program you found valuable.
+3. Rate the speakers, networking opportunities, venue, and food using the dropdown scales.
+4. Tell us the one change that would most improve the next summit, then add anything else in comments.
+5. Leave your email only if you want a reply or next year's dates, and tell us whether we may quote you.
 
 ## Field-by-Field Explanation
-### Session Feedback
-* **Feedback about the sessions** (`session_feedback`, `select_multiple`, required: false): Select all the sessions that you found valuable or impactful. You can choose as many or as few options as you like.
-### Speaker Performance
-* **Speaker** (`speaker_performance`, `number`, required: false): Rate the performance of the speakers, using the following scale: 1 (poor) - 10 (excellent).
-### Networking Opportunities
-* **Networking opportunities** (`networking_opportunities`, `number`, required: false): Rate the availability of networking opportunities, using the following scale: 1 (poor) - 10 (excellent).
-### Overall Satisfaction
-* **Overall Satisfaction** (`overall_satisfaction`, `text`, required: false): Describe your overall satisfaction with the event, including any comments or suggestions.
-### Event Facilities
-* **Event Facilities** (`event_facilities`, `text`, required: false): Describe the event facilities, such as the venue, accommodations, or amenities.
-### Food and Drink
-* **Food and Drink** (`food_and_drink`, `text`, required: false): Rate the quality and availability of food and drink options, using the following scale: 1 (poor) - 10 (excellent).
-### Recommendations
-* **Recommendations** (`recommendations`, `note`, required: false): Share any additional suggestions or comments about the event.
-### Email
-* **Email** (`email`, `email`, required: false): Enter your email address, so we can follow up with you if needed.
-### Phone
-* **Phone** (`phone`, `text`, required: false): Enter your phone number, so we can follow up with you if needed.
-### Additional Comments
-* **Additional comments** (`additional_comments`, `text`, required: false): Provide any additional comments or suggestions about the event.
+
+* **Overall Satisfaction** (`overall_satisfaction`, select one, required): Your bottom-line rating of the whole event, from Excellent to Very poor.
+* **Most Valuable Parts of the Program** (`session_feedback`, select multiple, optional): Which formats - keynotes, workshops, panels, networking breaks, exhibits - delivered value for you.
+* **Speaker Quality** (`speaker_performance`, select one, optional): Overall rating of the speakers across all sessions.
+* **Networking Opportunities** (`networking_opportunities`, select one, optional): Whether the format gave you enough chances to meet other attendees.
+* **Venue and Facilities** (`event_facilities`, select one, optional): Rates rooms, signage, audiovisual setup, and general comfort.
+* **Food and Drink** (`food_and_drink`, select one, optional): Rates quality, variety, and availability of catering.
+* **What Would You Improve?** (`recommendations`, text, optional): The single change that would most improve the next summit for you.
+* **Additional Comments** (`additional_comments`, text, optional): Anything else the organizers should hear - praise, complaints, or ideas.
+* **Email Address** (`email`, email, optional): Only needed if you'd like a reply about your comments or next year's details; leaving it blank keeps your submission anonymous.
+* **May We Quote Your Feedback?** (`quote_permission`, select one, optional): Whether organizers may share your words anonymously, with attribution, or not at all.
 
 ## Tips
-* Please be as specific as possible when providing feedback, as it will help us better understand your experience.
-* You can submit the form without selecting any options if you're not comfortable rating or commenting on certain aspects of the event.
-* If you have any technical difficulties or questions, feel free to contact us.
+- Be blunt - honest low ratings are more useful to planners than polite averages.
+- In "What Would You Improve?", concrete requests ("shorter keynotes", "more Q&A time") are easier to act on than general ones.
+- If multiple people from your organization attended, submit individually rather than agreeing on shared answers.
+
+## Before publishing
+- Decide and state whether email addresses are stored alongside responses or separated before results are shared with speakers and sponsors - attendees assume anonymity unless told otherwise.
+- Keep the rating scales identical everywhere you publish this survey (paper copies, kiosk version) so results stay comparable.
+- Do not tie survey completion to prizes in a way that pressures positive answers, and say when (or whether) a results summary will be published.
+- Update the program-part list if next year's summit adds or drops formats such as exhibitor booths.

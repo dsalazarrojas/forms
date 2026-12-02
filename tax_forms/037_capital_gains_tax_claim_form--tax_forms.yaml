@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: intro_header
       label: -- Capital Gains Tax Claim Form --
-      hint: null
+      hint: Report your capital gains and claim applicable tax deductions. Complete this form accurately for proper tax assessment.
       type: note
       options: []
       required: false
@@ -14,14 +14,14 @@ inputSchema:
       name: intro_text
       label: Report your capital gains and claim applicable tax deductions. Complete
         this form accurately for proper tax assessment.
-      hint: null
+      hint: Read this section before filling out the form.
       type: note
       options: []
       required: false
     - id: 3
       name: taxpayer_info_header
       label: -- Taxpayer Information --
-      hint: null
+      hint: Enter your identification and contact details.
       type: note
       options: []
       required: false
@@ -82,7 +82,7 @@ inputSchema:
     - id: 11
       name: asset_info_header
       label: -- Asset Information --
-      hint: null
+      hint: Describe the asset you sold and its purchase and sale details.
       type: note
       options: []
       required: false
@@ -148,7 +148,7 @@ inputSchema:
     - id: 19
       name: capital_gain_loss_header
       label: -- Capital Gain/Loss Calculation --
-      hint: null
+      hint: Enter your adjusted cost basis and selling costs so the gain or loss can be calculated.
       type: note
       options: []
       required: false
@@ -176,7 +176,7 @@ inputSchema:
     - id: 23
       name: expense_info_header
       label: -- Deductible Expenses --
-      hint: null
+      hint: List any capital improvements and deductible expenses related to the asset.
       type: note
       options: []
       required: false
@@ -197,7 +197,7 @@ inputSchema:
     - id: 26
       name: offset_loss_header
       label: -- Loss Carryover --
-      hint: null
+      hint: Report capital losses from prior or current years that can offset gains.
       type: note
       options: []
       required: false
@@ -211,14 +211,14 @@ inputSchema:
     - id: 28
       name: current_year_losses
       label: Current Year Capital Losses
-      hint: Other losses from 2024
+      hint: Other capital losses realized in the same tax year.
       type: number
       options: []
       required: false
     - id: 29
       name: exclusion_header
       label: -- Section 121 Exclusion (Primary Residence) --
-      hint: null
+      hint: Answer these questions if you sold your primary residence.
       type: note
       options: []
       required: false
@@ -262,7 +262,7 @@ inputSchema:
     - id: 34
       name: installment_header
       label: -- Installment Sale Information --
-      hint: null
+      hint: Answer these questions if you received payments over time instead of a single lump sum.
       type: note
       options: []
       required: false

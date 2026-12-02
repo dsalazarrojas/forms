@@ -1,12 +1,12 @@
 inputSchema:
   type: object
   properties:
-    title: medical_equipment_authorization_form
+    title: Medical Equipment Use Authorization Form
     pages:
     - id: 1
       name: medical_equipment_type
       label: Medical Equipment Type
-      hint: null
+      hint: Select the category that best describes the equipment being authorized.
       type: select_one
       options:
       - Cardiac
@@ -18,79 +18,80 @@ inputSchema:
     - id: 2
       name: name_of_medical_equipment
       label: Name of Medical Equipment
-      hint: Equipment name
+      hint: Make and model of the equipment (for example, a specific oxygen concentrator or blood pressure monitor).
       type: text
       options: []
       required: true
     - id: 3
       name: equipment_description
       label: Description
-      hint: Briefly describe the equipment
+      hint: Briefly describe what the equipment does and what it will be used for.
       type: text
       options: []
       required: true
     - id: 4
       name: usage_location
-      label: Location of Equipment
-      hint: Location where equipment will be used
+      label: Location Where Equipment Will Be Used
+      hint: Room, facility, or address where the equipment will be kept and used.
       type: text
       options: []
       required: true
     - id: 5
       name: usage_frequency
       label: Usage Frequency
-      hint: null
+      hint: How often the equipment will be used during the authorization period.
       type: select_one
       options:
       - Daily
-      - Less than 1 time a week
-      - Less than 1 time a month
+      - A few times a week
+      - A few times a month
+      - Less than once a month
       required: true
     - id: 6
       name: medical_staff_involvement
       label: Medical Staff Involvement
-      hint: null
+      hint: Select every type of staff who will supervise or assist with the equipment's use.
       type: select_multiple
       options:
       - Doctor
       - Nurse
-      - Both
+      - Other trained staff
       required: true
     - id: 7
       name: usage_start_date
       label: Usage Start Date
-      hint: null
+      hint: First day the equipment may be used under this authorization.
       type: date
       options: []
       required: true
     - id: 8
       name: usage_end_date
       label: Usage End Date
-      hint: null
+      hint: Last day the equipment may be used - submit a new form if you need to extend the period.
       type: date
       options: []
       required: true
     - id: 9
       name: signature
       label: Signature
-      hint: Authorized person's signature
+      hint: Type your full name - this acts as your electronic signature for this authorization.
       type: text
       options: []
       required: true
     - id: 10
       name: authorized_person
-      label: Authorized Person
-      hint: null
+      label: Authorizing Person's Role
+      hint: Select your role in authorizing this equipment's use.
       type: select_one
       options:
-      - Authorized Person 1
-      - Authorized Person 2
-      - Authorized Person 3
+      - Patient
+      - Caregiver or family member
+      - Healthcare provider
       required: true
     - id: 11
       name: comments
       label: Comments
-      hint: Additional comments
+      hint: Anything else the reviewing team should know - training needs, storage limits, or power requirements.
       type: text
       options: []
       required: false

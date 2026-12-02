@@ -4,114 +4,96 @@ inputSchema:
     title: Order Form For Equal Exchange
     pages:
     - id: 1
-      name: customer_details
-      label: Customer Details
-      hint: null
+      name: customer_name
+      label: Full Name
+      hint: The name of the person placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: select_products
-      label: Select Products
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: email_address
+      label: Email Address
+      hint: An email address for order confirmation and tracking.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: payment_info
-      label: Payment Information
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: An optional phone number so we can reach you about delivery.
       type: text
       options: []
       required: false
     - id: 4
-      name: order_total
-      label: Order Total
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
       name: shipping_address
       label: Shipping Address
-      hint: null
+      hint: The street address where your order should be delivered.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: city
+      label: City
+      hint: The city for the shipping address.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 7
-      name: shipping_method
-      label: Shipping Method
-      hint: null
+      name: state_province
+      label: State Or Province
+      hint: The state or province for the shipping address.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: zip_postal
+      label: ZIP Or Postal Code
+      hint: The postal code for the shipping address.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: order_comments
-      label: Order Comments
-      hint: null
-      type: note
+      name: country
+      label: Country
+      hint: The country for the shipping address.
+      type: text
       options: []
       required: false
     - id: 9
-      name: customer_notes
-      label: Customer Notes
-      hint: null
+      name: products
+      label: Products
+      hint: Select the products you would like to order. Choose all that apply.
+      type: select_multiple
+      options:
+      - Whole Bean Coffee
+      - Ground Coffee
+      - Loose Leaf Tea
+      - Tea Bags
+      - Chocolate Bars
+      - Gift Boxes
+      - Other
+      required: true
+    - id: 10
+      name: product_details
+      label: Product Details
+      hint: List the specific items and quantities you want for each product selected.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: order_status
-      label: Order Status
-      hint: null
+      required: true
+    - id: 11
+      name: shipping_method
+      label: Shipping Method
+      hint: Choose how quickly you would like your order shipped.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 11
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
-      options: []
-      required: false
+      - Standard
+      - Expedited
+      - Overnight
+      required: true
     - id: 12
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: shipping_cost
-      label: Shipping Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
       name: order_comments
       label: Order Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: order_total
-      label: Order Total
-      hint: null
-      type: number
+      hint: Add any special instructions or notes about your order.
+      type: text
       options: []
       required: false

@@ -1,28 +1,29 @@
-# skin_moisture_infusion_treatment_consent_form - Help Guide
+# Skin Moisture Infusion Treatment Consent Form
+
 ## Purpose
-This form is a client-facing consent form for skin moisturization treatments, designed to ensure that clients are aware of and agree to the treatment procedures.
+This form records a client's informed agreement before receiving a skin moisture infusion treatment, such as a hydrating facial or infusion-based service at a spa or skincare studio. The client completes their details and health disclosures, then signs to confirm the procedure, its common side effects, and the aftercare expectations were explained. The esthetician countersigns so the studio has a complete record of who performed the service and when.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the client details on page 1.
-2. Provide any relevant health information on page 3.
-3. Select whether you consent to the treatment on page 4.
-4. Sign and date the form on page 6.
-5. Have the esthetician sign and enter their name on page 7.
+1. Enter your full legal name and contact information.
+2. Complete the **Health and Allergy Disclosure** honestly — include allergies, sensitive-skin history, pregnancy, or any medication that affects your skin, even if it feels unrelated.
+3. Ask the esthetician any questions you have *before* selecting a consent option.
+4. Choose **I consent** only when you understand the procedure and its possible effects such as temporary redness or irritation.
+5. Type your full name as your signature and add today's date.
+6. Your esthetician completes the final two fields at the time of service.
 
 ## Field-by-Field Explanation
 
-* **skin_moisture_infusion_treatment_consent_form_details** (`text`, required: false): This is the main form section where you can provide any details relevant to your skin moisturization treatment.
-* **client_details** (`text`, required: false): Enter your contact information, such as your name, address, phone number, and email, so that we can communicate with you about your treatment.
-* **health_information** (`text`, required: false): Provide any relevant health information that may affect the treatment, such as allergies, medical conditions, etc.
-* **consent** (`select_one`, required: false): Please select "I consent" if you agree to the treatment procedures. If you do not agree, please contact us to discuss further.
-* **signed_by** (`text`, required: false): You can sign your name on this field to confirm your consent.
-* **signature** (`date`, required: false): Date and sign the form on this field.
-* **esthetician_signature** (`text`, required: false): The esthetician will sign this field after performing the treatment.
-* **esthetician_name** (`text`, required: false): Enter the name of the esthetician performing the treatment.
+* **Full Name** (text, required): Identifies who is giving consent for the treatment.
+* **Contact Information** (text, optional): Used for appointment confirmation and aftercare follow-up.
+* **Health and Allergy Disclosure** (text, required): Safety information the esthetician needs to adjust products or decline service; write "none" if nothing applies.
+* **Consent Decision** (select one, required): Your explicit yes or no to the treatment described.
+* **Client Signature (Type Your Full Name)** (text, required): Confirms you received and understood the explanation of the procedure.
+* **Date of Signature** (date, optional): When consent was given, useful if you return for repeat sessions.
+* **Esthetician Signature** (text, optional): Confirms the practitioner answered questions and performed the service as described.
+* **Esthetician Name** (text, optional): Documents which professional was responsible for the treatment.
 
-## Tips
-* Please note that this form is a requirement for all skin moisturization treatments. 
-* If you have any questions or concerns about the form or the treatment, please contact us prior to signing the form.
-* If you are unable to sign the form due to circumstances, please discuss with the esthetician and come to a mutually agreed solution.
+## Before Publishing
+- Have a licensed esthetician or the studio manager review the risk language so it matches what staff actually explain in person; this form documents consent but does not make the service medically validated or guarantee any outcome.
+- Check your state's cosmetology or esthetics board rules on record retention and whether minors require a parent or guardian to sign instead.
+- Describe realistic, temporary effects (redness, dryness, sensitivity) rather than promising results like "permanent hydration."
+- Include your patch-test policy before launch, since many studios require one before a first infusion treatment.

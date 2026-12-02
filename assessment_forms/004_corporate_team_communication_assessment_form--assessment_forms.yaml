@@ -4,195 +4,162 @@ inputSchema:
     title: Corporate Team Communication Assessment Form
     pages:
     - id: 1
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
+      name: introduction
+      label: About This Form
+      hint: This assessment helps your organization understand how effectively your team communicates. A manager or team lead typically completes it to identify communication strengths and areas for improvement.
+      type: note
       options: []
       required: false
     - id: 2
+      name: company_name
+      label: Company Name
+      hint: Enter the name of the company or organization being assessed.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: department
       label: Department
-      hint: null
+      hint: Optional. Enter the department or division the team belongs to.
       type: text
       options: []
       required: false
-    - id: 3
-      name: supervisor_name
-      label: Supervisor
-      hint: null
+    - id: 4
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the person completing this assessment.
       type: text
       options: []
-      required: true
-    - id: 4
-      name: team_members
-      label: Team Members
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: true
     - id: 5
-      name: communication_effectiveness
-      label: Communication Effectiveness
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: assessor_email
+      label: Assessor Email
+      hint: Enter your email address so the results can be sent to you or your HR contact.
+      type: email
+      options: []
+      required: false
     - id: 6
-      name: frequency_of_meetings
-      label: Frequency of Meetings
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: meeting_length
-      label: Meeting Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: meeting_frequency
-      label: Meeting Frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 9
-      name: communication_channels
-      label: Communication Channels
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 12
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: comments_email
-      label: Comments
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: comments_phone
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
       name: company_size
       label: Company Size
-      hint: null
+      hint: Select the range that best describes the size of the company.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: company_type
-      label: Company Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
+      - 1 to 10 employees
+      - 11 to 50 employees
+      - 51 to 200 employees
+      - 201 to 1000 employees
+      - More than 1000 employees
+      required: true
+    - id: 7
       name: industry
       label: Industry
-      hint: null
+      hint: Select the industry your company operates in.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
+      - Technology
+      - Finance and banking
+      - Manufacturing
+      - Healthcare
+      - Retail
+      - Education
+      - Government and nonprofit
+      - Other
+      required: true
+    - id: 8
       name: team_size
       label: Team Size
-      hint: null
+      hint: Enter the number of people on the team being assessed.
       type: number
       options: []
-      required: false
-    - id: 21
+      required: true
+    - id: 9
       name: team_location
       label: Team Location
-      hint: null
+      hint: Select the option that best describes where the team works.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: manager_location
-      label: Manager Location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
+      - Same building or office
+      - Different buildings or sites
+      - Fully remote
+      - Hybrid (mix of in-person and remote)
       required: true
+    - id: 10
+      name: communication_effectiveness
+      label: Overall Communication Effectiveness
+      hint: Rate how effective communication is within this team.
+      type: select_one
+      options:
+      - Highly effective
+      - Effective
+      - Neutral
+      - Ineffective
+      - Highly ineffective
+      required: true
+    - id: 11
+      name: meeting_frequency
+      label: Meeting Frequency
+      hint: Select how often this team holds regular meetings.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Every two weeks
+      - Monthly
+      - Rarely or never
+      required: true
+    - id: 12
+      name: meeting_length
+      label: Typical Meeting Length
+      hint: Select the typical length of the team's regular meetings.
+      type: select_one
+      options:
+      - Under 30 minutes
+      - 30 minutes to 1 hour
+      - 1 to 2 hours
+      - More than 2 hours
+      required: false
+    - id: 13
+      name: communication_channels
+      label: Communication Channels Used
+      hint: Select all channels the team regularly uses to communicate.
+      type: select_multiple
+      options:
+      - Email
+      - Instant messaging (e.g. Slack, Teams)
+      - Phone or video calls
+      - In-person meetings
+      - Project management tools
+      - Shared documents
+      required: true
+    - id: 14
+      name: communication_barriers
+      label: Common Communication Barriers
+      hint: Select all barriers that apply to this team's communication.
+      type: select_multiple
+      options:
+      - Unclear goals or priorities
+      - Too many meetings
+      - Information silos between teams
+      - Remote and in-person communication gaps
+      - Lack of timely feedback
+      - No clear channel for updates
+      - Other
+      required: true
+    - id: 15
+      name: feedback_frequency
+      label: How Often Do Team Members Receive Feedback?
+      hint: Select how regularly team members receive feedback on their work.
+      type: select_one
+      options:
+      - Regularly (weekly or more often)
+      - Occasionally (monthly)
+      - Rarely
+      - Never
+      required: true
+    - id: 16
+      name: comments
+      label: Additional Comments
+      hint: Optional. Add any additional observations about the team's communication that the questions above did not cover.
+      type: text
+      options: []
+      required: false

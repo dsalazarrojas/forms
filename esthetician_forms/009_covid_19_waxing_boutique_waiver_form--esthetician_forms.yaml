@@ -1,114 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: covid_19_waxing_boutique_waiver_form
+    title: COVID-19 Waxing Service Waiver And Screening Form
     pages:
     - id: 1
-      name: medical_conditions
-      label: medical conditions
-      hint: null
-      type: select_one
-      options:
-      - High Blood Pressure
-      - Diabetes
-      - Allergic Reaction
-      - None
+      name: client_full_name
+      label: Full Name
+      hint: Your legal name, as it should appear on the signed waiver.
+      type: text
+      options: []
       required: true
     - id: 2
-      name: medical_allergies
-      label: allergies
-      hint: null
+      name: mobile_phone
+      label: Mobile Phone Number
+      hint: Used for appointment confirmations and, if ever needed, contact tracing notifications.
       type: text
       options: []
       required: true
     - id: 3
-      name: medical_facility_name
-      label: doctor's name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: medical_facility_address
-      label: medical facility address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: medical_facility_phone
-      label: phone number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: medical_facility_email
-      label: email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Where your appointment confirmation and a copy of the signed waiver will be sent.
       type: email
       options: []
       required: true
-    - id: 7
-      name: medical_facility_license
-      label: license
-      hint: null
+    - id: 4
+      name: emergency_contact_name
+      label: Emergency Contact Name And Phone
+      hint: Who we should call in the unlikely event of a reaction during your service.
       type: text
       options: []
+      required: false
+    - id: 5
+      name: appointment_date
+      label: Appointment Date
+      hint: The date of your scheduled waxing service.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: preferred_appointment_time
+      label: Preferred Appointment Time
+      hint: Roughly what time of day your appointment is booked for, so we can plan staffing around peak hours.
+      type: time
+      options: []
+      required: false
+    - id: 7
+      name: covid_symptoms
+      label: Have You Experienced Any Covid 19 Symptoms In The Last 48 Hours
+      hint: For example fever, cough, shortness of breath, loss of taste or smell. Answer honestly - rescheduling is free if you are unwell.
+      type: select_one
+      options:
+      - 'No'
+      - 'Yes'
       required: true
     - id: 8
-      name: medical_facility_state_license
-      label: state license
-      hint: null
-      type: text
-      options: []
+      name: covid_exposure
+      label: Have You Had Close Contact With A Confirmed Covid 19 Case In The Last 10 Days
+      hint: Close contact means being within about six feet for 15 minutes or more, per public health definitions.
+      type: select_one
+      options:
+      - 'No'
+      - 'Yes'
       required: true
     - id: 9
-      name: medical_facility_city
-      label: city
-      hint: null
-      type: text
-      options: []
+      name: medical_conditions
+      label: Do Any Of These Health Conditions Apply To You
+      hint: Some conditions affect healing after waxing; pick the closest answer and give details in the allergies field if needed.
+      type: select_one
+      options:
+      - High Blood Pressure
+      - Diabetes
+      - Compromised Immune System
+      - None
       required: true
     - id: 10
-      name: medical_facility_zip
-      label: zip code
-      hint: null
+      name: medical_allergies
+      label: Allergies Or Skin Sensitivities
+      hint: List any reactions to waxes, oils, talcs, adhesives, or skincare products, plus any medication that thins skin.
       type: text
       options: []
       required: true
     - id: 11
-      name: medical_facility_country
-      label: country
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: vaccination_status
+      label: Covid 19 Vaccination Status
+      hint: Optional and used only for scheduling under any requirements that apply at the time of your visit.
+      type: select_one
+      options:
+      - Fully Vaccinated
+      - Partially Vaccinated
+      - Not Vaccinated
+      - Prefer Not To Say
+      required: false
     - id: 12
-      name: medical_facility_state
-      label: state
-      hint: null
-      type: text
-      options: []
+      name: risk_acknowledgment
+      label: Risk Acknowledgment
+      hint: Select this only after reading the waiver; it confirms you understand the nature of a close-contact personal care service.
+      type: select_one
+      options:
+      - I Understand Waxing Is A Close-Contact Service And I Voluntarily Accept The Associated Risks
       required: true
     - id: 13
-      name: medical_facility_federal_license
-      label: federal license
-      hint: null
-      type: text
-      options: []
+      name: waiver_consent
+      label: Waiver Consent
+      hint: Confirms you have read the boutique's waiver and COVID-19 policies provided with this form and agree to their terms.
+      type: select_one
+      options:
+      - I Have Read The Waiver And Agree To Its Terms
       required: true
     - id: 14
-      name: signature
-      label: signature
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: safety_protocol_consent
+      label: Safety Protocol Agreement
+      hint: Covers on-arrival practices such as hand sanitizing, mask requirements in effect, and notifying us promptly if you feel unwell.
+      type: select_one
+      options:
+      - I Agree To Follow The Boutique Safety Protocols During My Visit
+      required: true
     - id: 15
-      name: medical_facility_website
-      label: website
-      hint: null
+      name: signature
+      label: Client Signature
+      hint: Type your full legal name to sign this waiver electronically; typing your name has the same effect as a handwritten signature on this form.
       type: text
       options: []
       required: true

@@ -1,192 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: demo_test_sample_form
+    title: Business Demo and Sample Request Form
     pages:
     - id: 1
-      name: demo_test_sample_form_first_name
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name
       type: text
       options: []
       required: true
     - id: 2
-      name: demo_test_sample_form_last_name
-      label: last_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter your last name
       type: text
       options: []
       required: true
     - id: 3
-      name: demo_test_sample_form_email
-      label: email
-      hint: null
+      name: work_email
+      label: Work Email
+      hint: Enter your business email address
       type: email
       options: []
       required: true
     - id: 4
-      name: demo_test_sample_form_phone
-      label: phone
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter your phone number including country code if applicable
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: demo_test_sample_form_company
-      label: company
-      hint: null
+      name: company
+      label: Company Name
+      hint: Enter your company or organization name
       type: text
       options: []
       required: true
     - id: 6
-      name: demo_test_sample_form_address
-      label: address
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter your role or job title
       type: text
       options: []
       required: false
     - id: 7
-      name: demo_test_sample_form_city
-      label: city
-      hint: null
-      type: text
-      options: []
+      name: request_type
+      label: What Are You Requesting?
+      hint: Select the type of request
+      type: select_one
+      options:
+      - Product demo
+      - Free sample
+      - Trial access
+      - General information
       required: true
     - id: 8
-      name: demo_test_sample_form_state
-      label: state
-      hint: null
-      type: select_multiple
+      name: product_interest
+      label: Product of Interest
+      hint: Select the product or service you are interested in
+      type: select_one
       options:
-      - New York
-      - New Jersey
-      - California
-      required: false
-    - id: 9
-      name: demo_test_sample_form_zip
-      label: zip
-      hint: null
-      type: text
-      options: []
+      - Product A — Starter plan
+      - Product B — Professional plan
+      - Product C — Enterprise plan
+      - Not sure — please advise
       required: true
+    - id: 9
+      name: preferred_date
+      label: Preferred Demo Date
+      hint: Select your preferred date for a demo or sample delivery
+      type: date
+      options: []
+      required: false
     - id: 10
-      name: demo_test_sample_form_comments
-      label: comments
-      hint: null
-      type: note
+      name: preferred_time
+      label: Preferred Time
+      hint: Select your preferred time
+      type: time
       options: []
       required: false
     - id: 11
-      name: demo_test_sample_form_date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: true
+      name: company_size
+      label: Company Size
+      hint: Select the number of employees at your company
+      type: select_one
+      options:
+      - 1-10 employees
+      - 11-50 employees
+      - 51-200 employees
+      - 201 or more employees
+      required: false
     - id: 12
-      name: demo_test_sample_form_time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: true
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Select how you learned about our products
+      type: select_one
+      options:
+      - Search engine
+      - Social media
+      - Referral or word of mouth
+      - Event or webinar
+      - Other
+      required: false
     - id: 13
-      name: demo_test_sample_form_product
-      label: product
-      hint: null
-      type: select_one
-      options:
-      - product A
-      - product B
-      - product C
-      required: true
-    - id: 14
-      name: demo_test_sample_form_version
-      label: version
-      hint: null
+      name: message
+      label: Message or Requirements
+      hint: Tell us what you would like to see in the demo or sample
       type: text
-      options: []
-      required: true
-    - id: 15
-      name: demo_test_sample_form_status
-      label: status
-      hint: null
-      type: select_multiple
-      options:
-      - active
-      - pending
-      - inactive
-      required: true
-    - id: 16
-      name: demo_test_sample_form_priority
-      label: priority
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: demo_test_sample_form_language
-      label: language
-      hint: null
-      type: select_one
-      options:
-      - English
-      - Spanish
-      - French
-      required: true
-    - id: 18
-      name: demo_test_sample_form_timezone
-      label: timezone
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 19
-      name: demo_test_sample_form_note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 20
-      name: demo_test_sample_form_attachment
-      label: attachment
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: demo_test_sample_form_geo_location
-      label: geo_location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: demo_test_sample_form_geo_latitude
-      label: geo_latitude
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 23
-      name: demo_test_sample_form_geo_longitude
-      label: geo_longitude
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 24
-      name: demo_test_sample_form_geo_altitude
-      label: geo_altitude
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 25
-      name: demo_test_sample_form_geo_timezone
-      label: geo_timezone
-      hint: null
-      type: time
       options: []
       required: false

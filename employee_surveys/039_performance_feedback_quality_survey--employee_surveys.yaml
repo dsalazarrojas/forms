@@ -4,177 +4,177 @@ inputSchema:
     title: Performance Feedback Quality Survey
     pages:
     - id: 1
-      name: review_form
-      label: performance_feedback_form
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter the full name of the employee being reviewed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: rating_1
-      label: overall_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: rating_2
-      label: quality_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: rating_3
-      label: timeliness_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: rating_4
-      label: communication_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: rating_5
-      label: teamwork_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: rating_6
-      label: initiative_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: rating_7
-      label: communication_rating_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: rating_8
-      label: quality_of_work_rating_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: comments
-      label: comments
-      hint: null
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Enter your name as the person completing this review.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: reviewer_role
+      label: Your Role
+      hint: Choose your relationship to the employee being reviewed.
+      type: select_one
+      options: [Manager or Supervisor, Peer, Direct Report, HR Representative, Other]
+      required: true
+    - id: 4
+      name: review_period
+      label: Review Period
+      hint: Select the time period that this review covers.
+      type: select_one
+      options: [Quarterly, Mid-Year, Annual, Project-Based, Other]
+      required: true
+    - id: 5
+      name: overall_rating
+      label: Overall Performance Rating
+      hint: Rate the employee's overall performance during the review period.
+      type: select_one
+      options: ["1 - Poor", "2 - Below Expectations", "3 - Meets Expectations", "4 - Exceeds Expectations", "5 - Outstanding"]
+      required: true
+    - id: 6
+      name: quality_rating
+      label: Quality of Work
+      hint: Rate the accuracy and thoroughness of the work produced.
+      type: select_one
+      options: ["1 - Poor", "2 - Below Expectations", "3 - Meets Expectations", "4 - Exceeds Expectations", "5 - Outstanding"]
+      required: true
+    - id: 7
+      name: productivity_rating
+      label: Productivity
+      hint: Rate the volume of work completed relative to expectations.
+      type: select_one
+      options: ["1 - Poor", "2 - Below Expectations", "3 - Meets Expectations", "4 - Exceeds Expectations", "5 - Outstanding"]
+      required: true
+    - id: 8
+      name: timeliness_rating
+      label: Timeliness
+      hint: Rate the ability to meet deadlines and deliver on schedule.
+      type: select_one
+      options: ["1 - Poor", "2 - Below Expectations", "3 - Meets Expectations", "4 - Exceeds Expectations", "5 - Outstanding"]
+      required: true
+    - id: 9
+      name: communication_rating
+      label: Communication
+      hint: Rate the clarity and effectiveness of written and verbal communication.
+      type: select_one
+      options: ["1 - Poor", "2 - Below Expectations", "3 - Meets Expectations", "4 - Exceeds Expectations", "5 - Outstanding"]
+      required: true
+    - id: 10
+      name: teamwork_rating
+      label: Teamwork and Collaboration
+      hint: Rate how effectively the employee works with colleagues.
+      type: select_one
+      options: ["1 - Poor", "2 - Below Expectations", "3 - Meets Expectations", "4 - Exceeds Expectations", "5 - Outstanding"]
+      required: true
     - id: 11
-      name: rating_9
-      label: rating_6
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: initiative_rating
+      label: Initiative and Proactivity
+      hint: Rate the willingness to take on new challenges without being asked.
+      type: select_one
+      options: ["1 - Poor", "2 - Below Expectations", "3 - Meets Expectations", "4 - Exceeds Expectations", "5 - Outstanding"]
+      required: true
     - id: 12
-      name: rating_10
-      label: rating_7
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: problem_solving_rating
+      label: Problem Solving
+      hint: Rate the ability to resolve issues and make sound decisions.
+      type: select_one
+      options: ["1 - Poor", "2 - Below Expectations", "3 - Meets Expectations", "4 - Exceeds Expectations", "5 - Outstanding"]
+      required: true
     - id: 13
-      name: rating_11
-      label: rating_8
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: customer_service_rating
+      label: Customer Service
+      hint: Rate the quality of service provided to internal or external customers.
+      type: select_one
+      options: ["1 - Poor", "2 - Below Expectations", "3 - Meets Expectations", "4 - Exceeds Expectations", "5 - Outstanding"]
+      required: true
     - id: 14
-      name: rating_12
-      label: rating_9
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: attendance_rating
+      label: Attendance and Punctuality
+      hint: Rate the reliability of attendance and punctuality during the period.
+      type: select_one
+      options: ["1 - Poor", "2 - Below Expectations", "3 - Meets Expectations", "4 - Exceeds Expectations", "5 - Outstanding"]
+      required: true
     - id: 15
-      name: rating_13
-      label: rating_10
-      hint: null
-      type: number
+      name: strengths
+      label: Key Strengths
+      hint: List the employee's strongest qualities observed during the review period.
+      type: text
       options: []
       required: false
     - id: 16
-      name: rating_11
-      label: rating_11
-      hint: null
-      type: number
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: Describe specific areas where the employee could grow or develop.
+      type: text
       options: []
       required: false
     - id: 17
-      name: rating_12
-      label: rating_12
-      hint: null
-      type: number
+      name: training_needs
+      label: Training and Development Needs
+      hint: Note any training, coaching, or development the employee needs to succeed.
+      type: text
       options: []
       required: false
     - id: 18
-      name: rating_13
-      label: rating_13
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: goals_met
+      label: Were the Goals Met?
+      hint: Indicate how well the employee met the goals set for this period.
+      type: select_one
+      options: [Fully Met, Mostly Met, Partially Met, Not Met, No Goals Set]
+      required: true
     - id: 19
-      name: rating_14
-      label: rating_14
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: rating_accuracy
+      label: Rating Accuracy
+      hint: How accurately do the ratings above reflect the employee's performance?
+      type: select_one
+      options: [Very Accurate, Mostly Accurate, Somewhat Accurate, Not Accurate]
+      required: true
     - id: 20
-      name: rating_15
-      label: rating_15
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: review_discussed
+      label: Has the Review Been Discussed?
+      hint: Confirm whether the review has been shared with the employee yet.
+      type: select_one
+      options: ["Yes, discussed", "No, not yet", "Scheduled"]
+      required: true
     - id: 21
-      name: rating_16
-      label: rating_16
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: employee_acknowledgment
+      label: Employee Acknowledgment
+      hint: Has the employee acknowledged receipt of the review?
+      type: select_one
+      options: ["Yes", "No"]
+      required: true
     - id: 22
-      name: rating_17
-      label: rating_17
-      hint: null
-      type: number
+      name: follow_up_date
+      label: Follow-Up Review Date
+      hint: Optional date for the next follow-up discussion with the employee.
+      type: date
       options: []
       required: false
     - id: 23
-      name: rating_18
-      label: rating_18
-      hint: null
-      type: number
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other observations that were not covered by the questions above.
+      type: text
       options: []
       required: false
     - id: 24
-      name: rating_19
-      label: rating_19
-      hint: null
-      type: number
+      name: reviewer_signature
+      label: Reviewer Signature
+      hint: Type your full name to sign the review.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 25
-      name: rating_20
-      label: rating_20
-      hint: null
-      type: number
+      name: review_date
+      label: Review Date
+      hint: Enter the date the review was completed.
+      type: date
       options: []
-      required: false
+      required: true

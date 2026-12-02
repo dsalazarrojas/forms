@@ -1,29 +1,38 @@
-# music_video_collaboration_agreement - Help Guide
+# Music Video Collaboration Agreement - Help Guide
+
 ## Purpose
-The music_video_collaboration_agreement form is used to collect collaboration agreements for music and video projects. This form gathers information about project details, role allocation, start and end dates and times, location, and description to ensure that everyone is on the same page and aware of their responsibilities and commitments.
+
+This form puts the working terms of a music video collaboration in writing before anyone books a studio or calls action. Each collaborator completes it to record who they are, what they are contributing, how they are compensated, and the schedule everyone is working toward. Producers use the collected responses to align all parties and spot mismatches — say, two people expecting payment when the budget assumed credit-only — before they become disputes.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. **Select the project details**: Enter a brief description of the project in the `Project Details` field. This field is not required but helps keep track of the project's summary.
-2. **Choose roles**: Select the collaborators' roles in the project from the list of available options (`Yes` or `No`). This is a required field, so make sure to select a role for each collaborator.
-3. **Set project schedule**: Enter the start and end dates for the project. These fields are not required but help in scheduling and planning.
-4. **Specify start and end times**: Enter the start and end times for the project. These fields are not required but help in time-sensitive projects.
-5. **Enter location**: If the project location is important, enter it in the `Location` field. This field is not required but helps in project coordination.
-6. **Description**: Enter a brief description of the project, which can be used for reference or future project updates. This field is not required but helps in keeping track of project notes.
+1. Name the song and video project, then check every role you are performing.
+2. Enter your name, email, and phone so terms and updates reach the right person.
+3. Select the compensation arrangement as currently understood between you and the project lead.
+4. Add the planned dates, call time, and shooting locations if they are already scheduled.
+5. Describe your scope of work and deliverables concretely — what you provide, what you receive, and revision expectations.
+6. Note your credit and portfolio-use expectations, then complete the Terms Acknowledgment.
 
 ## Field-by-Field Explanation
-* **Project Details** (`project_details`, text, optional): Enter a brief description of the project.
-* **Role** (`role`, select_multiple, required): Select the collaborator's role in the project from the options provided.
-* **Start Date** (`start_date`, date, optional): Enter the start date of the project.
-* **Start Time** (`start_time`, time, optional): Enter the start time of the project.
-* **End Date** (`end_date`, date, optional): Enter the end date of the project.
-* **End Time** (`end_time`, time, optional): Enter the end time of the project.
-* **Location** (`location`, text, optional): Enter the project location.
-* **Description** (`description`, text, optional): Enter a brief description of the project for reference or future project updates.
 
-## Tips
-* Make sure to select a role for each collaborator to avoid incomplete agreements.
-* Use the project description field for reference or future project updates.
-* If the project location is important, ensure to enter it to avoid confusion.
-* Review and validate the data before sending it to collaborators to prevent duplication and errors.
+* **Music Video or Project Title** (`project_details`, text, required): The working title tying this agreement to a specific production.
+* **Your Role in the Project** (`role`, select_multiple, required): Every capacity you contribute in, from director to production assistant.
+* **Your Full Name** (`collaborator_name`, text, required): Your name as it should appear in credits and paperwork.
+* **Your Email Address** (`collaborator_email`, email, required): For finalized terms and production communications.
+* **Your Phone Number** (`collaborator_phone`, text, optional): Day-of-shoot coordination.
+* **How Is This Collaboration Compensated?** (`compensation_terms`, select_one, required): Paid, revenue share, credit-only, barter, or still under discussion. If it says still to be discussed, resolve it before shooting begins.
+* **Planned Start Date** (`start_date`, date, optional): First day of work on the video.
+* **Typical Call Time** (`start_time`, time, optional): Standard daily start once production runs.
+* **Target Completion Date** (`end_date`, date, optional): Expected delivery of the final cut.
+* **Primary Shooting Location or Locations** (`location`, text, optional): Where production happens, including multiple sites.
+* **Scope of Work and Deliverables** (`description`, text, required): Your concrete contributions, consideration, revisions, and deadlines in plain language.
+* **Credit and Usage Expectations** (`credit_expectations`, text, optional): On-screen credit wording and whether portfolio use of the footage is allowed.
+* **Terms Acknowledgment** (`agreement_acknowledgment`, select_one, required): Confirms your understanding of the terms above, or flags that terms are still being negotiated.
+
+## Before Publishing
+
+- This form records stated intent between collaborators; it is not a substitute for a written contract reviewed by a lawyer, especially where money, ownership of masters or footage, or distribution rights are involved — attach your standard collaboration contract separately.
+- Revenue-share arrangements need the actual percentages, accounting method, and payment schedule in writing elsewhere; a checkbox here does not define them.
+- Require sign-off from a parent or guardian before accepting acknowledgments from collaborators under 18.
+- Decide who receives completed submissions and how conflicts between collaborators' versions of the terms get resolved — name that person in your confirmation email.
+- Do not collect tax identifiers, bank details, or home addresses through this form; handle payments through invoicing after identities are verified.

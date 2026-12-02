@@ -1,37 +1,37 @@
 inputSchema:
   type: object
   properties:
-    title: dental_clinic_design_checklist
+    title: Dental Clinic Design Checklist
     pages:
     - id: 1
-      name: rooms
-      label: rooms
-      hint: null
+      name: rooms_and_layout
+      label: Rooms and Layout
+      hint: Describe the rooms in your clinic (treatment rooms, consultation room, sterilization room, and staff areas) and how they are laid out.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: equipment
-      label: equipment
-      hint: null
+      label: Equipment
+      hint: Are dental chairs, delivery units, suction, and instrument sterilization equipment present and in working order?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 3
       name: safety
-      label: safety
-      hint: null
+      label: Safety Features
+      hint: Confirm that fire alarms, first aid kits, and hazard signage are in place throughout the clinic.
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 4
       name: accessibility
-      label: accessibility
-      hint: null
+      label: Accessibility
+      hint: Are entrances, doorways, and restrooms accessible to patients with limited mobility?
       type: select_multiple
       options:
       - 'Yes'
@@ -39,188 +39,188 @@ inputSchema:
       required: false
     - id: 5
       name: renovation
-      label: renovation
-      hint: null
+      label: Recent Renovation Work
+      hint: Indicate whether the clinic has had renovations or repairs in the past few years.
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 6
-      name: rooms
-      label: emergency_exit
-      hint: null
+      name: emergency_exits
+      label: Emergency Exits
+      hint: Are exit routes clearly marked, unobstructed, and well-lit?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 7
-      name: rooms
-      label: handwashing
-      hint: null
+      name: handwashing_stations
+      label: Handwashing Stations
+      hint: Confirm that soap, paper towels, and running water are available at every handwashing station.
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 8
-      name: rooms
-      label: ventilation
-      hint: null
+      name: ventilation
+      label: Ventilation
+      hint: Are treatment and waiting areas adequately ventilated, with maintained air filtration?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 9
-      name: rooms
-      label: lighting
-      hint: null
+      name: lighting
+      label: Lighting
+      hint: Is there sufficient lighting in treatment rooms, corridors, and waiting areas?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 10
-      name: rooms
-      label: flooring
-      hint: null
+      name: flooring
+      label: Flooring
+      hint: Is flooring slip-resistant, easy to clean, and in good condition?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 11
-      name: rooms
-      label: electrical
-      hint: null
+      name: electrical_systems
+      label: Electrical Systems
+      hint: Confirm adequate outlets, circuit breakers, and backup power where dental equipment requires it.
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 12
-      name: rooms
-      label: plumbing
-      hint: null
+      name: plumbing
+      label: Plumbing
+      hint: Are sinks, toilets, and water supply in working order with no leaks?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 13
-      name: rooms
-      label: glazing
-      hint: null
+      name: windows_and_glazing
+      label: Windows and Glazing
+      hint: Are windows and glass partitions intact, safe, and appropriate for a clinical setting?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 14
-      name: rooms
-      label: fire_suppression
-      hint: null
+      name: fire_suppression
+      label: Fire Suppression
+      hint: Are fire extinguishers and any sprinkler systems accessible, inspected, and up to date?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 15
-      name: rooms
-      label: security
-      hint: null
+      name: security
+      label: Security
+      hint: Confirm locks on medicine and supply storage, and any alarm or camera systems.
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 16
-      name: rooms
-      label: storage
-      hint: null
+      name: storage
+      label: Storage
+      hint: Is there organized, labeled storage for supplies, instruments, and records?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 17
-      name: rooms
-      label: waste_disposal
-      hint: null
+      name: waste_disposal
+      label: Waste Disposal
+      hint: Are general, recycling, and clinical/medical waste containers provided and clearly labeled?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 18
-      name: rooms
-      label: patient_waiting_area
-      hint: null
+      name: patient_waiting_area
+      label: Patient Waiting Area
+      hint: Is there comfortable seating, lighting, and climate control for patients?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 19
-      name: rooms
-      label: reception_area
-      hint: null
+      name: reception_area
+      label: Reception Area
+      hint: Is there a check-in counter and a secure space for patient records?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 20
-      name: rooms
-      label: dental_station
-      hint: null
+      name: dental_stations
+      label: Dental Stations
+      hint: Are chairs, instruments, and supply storage at each treatment station in good working order?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 21
-      name: rooms
-      label: office
-      hint: null
+      name: office_space
+      label: Office Space
+      hint: Confirm staff office areas have adequate desks, seating, and storage.
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 22
-      name: rooms
-      label: break_room
-      hint: null
+      name: staff_break_room
+      label: Staff Break Room
+      hint: Is there a clean space with a kitchenette, fridge, and seating for staff?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 23
-      name: rooms
-      label: nurse_station
-      hint: null
+      name: clinical_support_station
+      label: Clinical Support Station
+      hint: Are supplies, equipment, and emergency procedures accessible at the nurse or assistant station?
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 24
-      name: rooms
-      label: waiting_area
-      hint: null
+      name: secondary_waiting_area
+      label: Secondary Waiting Area
+      hint: If present, confirm the secondary waiting space has seating, lighting, and climate control.
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 25
-      name: rooms
-      label: other
-      hint: null
+      name: other_features
+      label: Other Features
+      hint: Note any additional features or amenities not covered above.
       type: select_multiple
       options:
       - 'Yes'

@@ -1,188 +1,174 @@
 inputSchema:
   type: object
   properties:
-    title: forklift_operator_evaluation_form
+    title: Forklift Operator Evaluation Form
     pages:
     - id: 1
       name: operator_name
       label: Operator Name
-      hint: null
+      hint: Full name of the forklift operator being evaluated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: supervisor_name
-      label: Supervisor Name
-      hint: null
+      name: operator_id
+      label: Operator ID (Optional)
+      hint: Employee or badge number, if your site uses one.
       type: text
       options: []
       required: false
     - id: 3
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Name of the supervisor conducting the evaluation.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: evaluation_date
       label: Evaluation Date
-      hint: null
+      hint: Date the on-site evaluation was performed.
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 5
       name: evaluation_time
       label: Evaluation Time
-      hint: null
+      hint: Time the evaluation took place, if the site tracks shifts.
       type: time
       options: []
       required: false
-    - id: 5
-      name: evaluation_score
-      label: Evaluation Score
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 6
-      name: evaluation_comments
-      label: Evaluation Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: evaluation_rating
-      label: Evaluation Rating
-      hint: null
+      name: equipment_type
+      label: Equipment Type
+      hint: Type of lift truck the operator was evaluated on.
       type: select_one
       options:
-      - Forklift Operator is performing well
-      - Forklift Operator is performing average
-      - Forklift Operator is performing poorly
-      required: false
-    - id: 8
+      - Sit-Down Counterbalance
+      - Stand-Up Reach
+      - Order Picker
+      - Pallet Jack
+      - Other
+      required: true
+    - id: 7
       name: certification_status
       label: Certification Status
-      hint: null
-      type: select_multiple
+      hint: Current status of the operator's forklift certification.
+      type: select_one
       options:
       - Certified
       - Not Certified
       - Unknown
-      required: false
-    - id: 9
+      required: true
+    - id: 8
       name: training_status
       label: Training Status
-      hint: null
-      type: select_multiple
+      hint: Status of the operator's forklift training.
+      type: select_one
       options:
       - Completed
       - In Progress
       - Not Required
-      required: false
-    - id: 10
+      required: true
+    - id: 9
       name: observation_areas
-      label: Observed Areas
-      hint: null
+      label: Areas Observed
+      hint: Select the areas the evaluation covered.
       type: select_multiple
       options:
       - Forklift Operation
       - Safety Rules
+      - Load Handling
       - Equipment Maintenance
+      - Pedestrian Awareness
       required: false
-    - id: 11
-      name: evaluation_areas
-      label: Evaluation Areas
-      hint: null
-      type: select_multiple
+    - id: 10
+      name: safety_procedures_rating
+      label: Safety Procedures
+      hint: How well did the operator follow safety procedures during the evaluation?
+      type: select_one
       options:
-      - Safety Procedures
-      - Operating Environment
-      - Physical Abilities
-      required: false
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 11
+      name: operating_skill_rating
+      label: Operating Skill
+      hint: How would you rate the operator's control and maneuvering of the lift truck?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 12
-      name: physical_ability
-      label: Physical Ability
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: load_handling_rating
+      label: Load Handling
+      hint: How well did the operator pick up, transport, and set down loads?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 13
-      name: physical_condition
-      label: Physical Condition
-      hint: null
-      type: number
-      options: []
+      name: physical_ability_rating
+      label: Physical Ability
+      hint: How would you rate the operator's physical ability to perform the required work tasks?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
       required: false
     - id: 14
-      name: overall_performance
-      label: Overall Performance
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: overall_rating
+      label: Overall Rating
+      hint: Overall assessment of the operator's performance.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 15
-      name: evaluation_note
-      label: Evaluation Note
-      hint: null
+      name: evaluation_comments
+      label: Evaluation Comments
+      hint: Specific observations from the evaluation, both strengths and areas to improve.
       type: text
       options: []
       required: false
     - id: 16
-      name: evaluation_email
-      label: Evaluation Email
-      hint: null
-      type: email
+      name: supervisor_comments
+      label: Supervisor Comments
+      hint: Additional feedback from the supervisor.
+      type: text
       options: []
       required: false
     - id: 17
-      name: evaluation_phone
-      label: Evaluation Phone
-      hint: null
+      name: operator_comments
+      label: Operator Comments
+      hint: The operator's response to the evaluation, if they wish to add any.
       type: text
       options: []
       required: false
     - id: 18
-      name: supervisor_comments
-      label: Supervisor Comments
-      hint: null
-      type: text
+      name: certification_date
+      label: Certification Date
+      hint: Date the operator's current forklift certification was issued, if known.
+      type: date
       options: []
       required: false
     - id: 19
-      name: operator_comments
-      label: Operator Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: evaluation_date
-      label: Evaluation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: observation_date
-      label: Observation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: observation_time
-      label: Observation Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: certification_date
-      label: Certification Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
       name: training_date
       label: Training Date
-      hint: null
+      hint: Date the operator's forklift training was completed, if known.
       type: date
       options: []
       required: false

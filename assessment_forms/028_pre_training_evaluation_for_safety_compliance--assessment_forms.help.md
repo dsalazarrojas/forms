@@ -1,56 +1,30 @@
-# pre-training-evaluation-for-safety-compliance - Help Guide
-## Purpose
-The "pre-training-evaluation-for-safety-compliance" form is used to collect information about pre-training evaluations for safety compliance. It is used to assess the status of pre-training evaluations and ensure that employees have received the necessary training to perform their job tasks safely.
-## How To Complete This Form
-To complete this form, follow these steps:
+# Pre-Training Evaluation for Safety Compliance - Help Guide
 
-1. Review the form sections and ensure you understand what information is being collected.
-2. Enter your information in the required fields.
-3. Select the correct options for each multiple-choice field.
-4. Submit the form when complete.
+## Purpose
+
+This evaluation captures a participant's baseline knowledge and training history before a scheduled safety compliance session. It is used by employees preparing to attend training and by supervisors and trainers who need to tailor content to the group's readiness. The form records who will attend, what topic will be covered, and how confident participants already feel so gaps can be addressed during the session.
+
+## How To Complete This Form
+
+1. Enter your full name, job title, department, and the scheduled training date and location.
+2. Select the safety topic, indicate whether you have completed prior training on it, and rate your current knowledge and confidence.
+3. Write what you hope to learn and, if assigned by a supervisor, enter their name. Leave the supervisor review status for the supervisor to complete after review.
 
 ## Field-by-Field Explanation
-### Intro-Page (Page 1)
-* **Intro-page**: This page is an introduction to the form.
-### Training Date (Page 2)
-* **training-date**: Enter the date of the training event. This field is optional.
-### Safety Topic (Page 3)
-* **safety-topic: ** Select all the safety topics that apply to this training event. Options: Safety, Security, Compliance.
-### Training Status (Page 4)
-* **training-status: ** Select the current status of the training event. Options: Not Started, Completed, In Progress, Scheduled.
-### Training Duration (Page 5)
-* **training-duration**: Enter the duration of the training event. This field is optional.
-### Training Hours (Page 6)
-* **training-hours**: Enter the number of hours spent in training. This field is optional.
-### Employee Name (Page 7)
-* **employee-name**: Enter the name of the employee who received the training.
-### Manager Review Status (Page 8)
-* **manager-review-status: ** Select the status of the manager's review. Options: Completed, Not Started, In Progress.
-### Notes for Manager (Page 9)
-* **notes-for-manager: ** Enter any additional notes for the manager's review.
-### Manager Notes (Page 10)
-* **manager-notes: ** Enter any notes for the manager's review.
-### Completed Date (Page 11)
-* **completed-date**: Enter the date when the training was completed. This field is optional.
-### Training Locations (Page 12)
-* **training-locations: ** Select all locations where the training event was conducted. Options: Office, Onsite, Offsite, Online.
-### Training Locations Additional (Page 13)
-* **training-locations-additional: ** Enter any additional location information.
-### Training Locations Geo Coordinates (Page 14)
-* **training-locations-geo-coordinates: ** Enter the geographic coordinates of the training location.
-### Location Verified (Page 15)
-* **location-verified: ** Select whether the location was verified. Options: True, False, Maybe.
-### Training Completion Status (Page 16)
-* **training-completion-status: ** Select the status of the training completion. Options: Completed, Not Started, In Progress, Scheduled.
-### Training Completion Date (Page 17)
-* **training-completion-date: ** Enter the date when the training was completed. This field is optional.
-### Manager Completion Status (Page 18)
-* **manager-completion-status: ** Select the status of the manager's completion. Options: Completed, Not Started, In Progress, Scheduled.
-### Manager Completion Date (Page 19)
-* **manager-completion-date: ** Enter the date when the manager completed the review. This field is optional.
 
-## Tips
+* **Participant Full Name** (text, required): Your name as it should appear on the training record.
+* **Job Title** (text, required): Your current role.
+* **Department** (text, required): Your department or work unit.
+* **Safety Topic to Be Covered** (select_one, required): General Workplace Safety, Hazard Communication, PPE, Emergency Procedures, Equipment/Machinery Safety, or Other.
+* **Scheduled Training Date** (date, required): Date the training is scheduled.
+* **Training Location** (select_one, required): Onsite — Main, Onsite — Satellite/Field, Offsite, or Online/Virtual.
+* **Have You Completed Safety Training on This Topic Before?** (select_one, required): Within the Past Year, More Than a Year Ago, First Time, or Not Sure.
+* **Current Knowledge and Confidence** (select_one, required): Confident through No Prior Knowledge.
+* **What Do You Hope to Learn or Be Able to Do After This Training?** (text, optional): Your learning goals for the session.
+* **Supervisor or Manager Name** (text, optional): Supervisor who approved or assigned the training.
+* **Supervisor Review Status** (select_one, optional): Pending Review, Cleared to Attend, or Additional Steps Required.
+* **Additional Comments or Questions** (text, optional): Questions or context for the trainer.
 
-* Please ensure all required fields are completed before submitting the form.
-* If a field is not required, you can leave it blank if not applicable.
-* If you have any questions or need assistance, please contact the relevant personnel.
+## Before publishing
+
+This form captures self-reported readiness and does not itself demonstrate that any safety standard or regulatory training obligation has been met — completion is a planning input, not proof of competency or compliance. Confirm that the safety topics and location options match the training your organization actually delivers, and that the supervisor review step aligns with your approval workflow. Do not treat a submitted pre-evaluation as a substitute for the required training, assessment, or certification; a post-training verification step should be documented separately and stored under your safety-record retention policy.

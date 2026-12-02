@@ -12,117 +12,133 @@
 inputSchema:
   type: object
   properties:
-    title: drivers_license_class_registration
+    title: Driver's License Class Registration
     pages:
     - id: 1
       name: general_info
-      label: General Information
-      hint: null
+      label: Student Full Name
+      hint: The student's legal name as it should appear on the completion certificate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: schedule_preferences
-      label: Schedule Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Preferred Class Schedule
+      hint: When you can usually attend lessons.
+      type: select_one
+      options:
+      - Weekday evenings
+      - Weekday afternoons
+      - Weekend mornings
+      - Flexible
+      required: true
     - id: 3
       name: payment_details
-      label: Payment Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: How Would You Like to Pay?
+      hint: We will send a secure payment link after confirming your seat. Never enter card numbers on this form.
+      type: select_one
+      options:
+      - Pay in full online
+      - Deposit now, balance before first class
+      - Company or school voucher
+      - Pay at first class
+      required: true
     - id: 4
       name: student_details
-      label: Student Details
-      hint: null
-      type: text
+      label: Student Email Address
+      hint: Where your confirmation, schedule, and payment link will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: emergency_contact
       label: Emergency Contact
-      hint: null
+      hint: Name, relationship to the student, and phone number - required for behind-the-wheel lessons.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: driver_license_details
-      label: Driver License Details
-      hint: null
+      label: Learner's Permit Number (If Issued)
+      hint: Leave blank if you have not applied yet.
       type: text
       options: []
       required: false
     - id: 7
       name: upload_documents
-      label: Upload Documents
-      hint: null
+      label: Documents You Will Bring
+      hint: List what you plan to show at the first class, e.g. learner's permit, photo ID, guardian consent form.
       type: text
       options: []
       required: false
     - id: 8
       name: payment_status
-      label: Payment Status
-      hint: null
+      label: Student Phone Number
+      hint: A mobile number the instructor can reach on lesson days.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: payment_method
-      label: Payment Method
-      hint: null
+      label: Coupon or Referral Code
+      hint: Optional - if you have a discount code, enter it here and we will apply it to your invoice.
       type: text
       options: []
       required: false
     - id: 10
       name: confirm_payment
-      label: Confirm Payment
-      hint: null
+      label: Billing Name and Address (If Different)
+      hint: Only if someone other than the student is paying, e.g. a parent or employer.
       type: text
       options: []
       required: false
     - id: 11
       name: confirm_details
-      label: Confirm Details
-      hint: null
+      label: Notes or Questions for Your Instructor
+      hint: Anything we should know - nervousness, prior experience, accessibility needs.
       type: text
       options: []
       required: false
     - id: 12
       name: course_selection
-      label: Course Selection
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Course Package
+      hint: Choose the package that fits your goal.
+      type: select_one
+      options:
+      - Teen full course (classroom + behind-the-wheel)
+      - Adult beginner package
+      - Defensive driving refresher
+      - Behind-the-wheel practice only
+      - Classroom theory only
+      required: true
     - id: 13
       name: driver_license
-      label: Driver License
-      hint: null
-      type: text
-      options: []
+      label: Do You Already Hold a Learner's Permit?
+      hint: Helps your instructor plan your first lesson.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Applying now
       required: false
     - id: 14
       name: student_info
-      label: Student Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: schedule_date
-      label: Schedule Date
-      hint: null
+      label: Student Date of Birth
+      hint: Used to confirm age eligibility for the selected package.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 15
+      name: schedule_date
+      label: Preferred Start Week
+      hint: The Monday of the week you would like to begin.
+      type: date
+      options: []
+      required: true
     - id: 16
       name: start_date
-      label: Start Date
-      hint: null
+      label: Backup Start Week
+      hint: Optional - a second choice if your preferred week is full.
       type: date
       options: []
       required: false

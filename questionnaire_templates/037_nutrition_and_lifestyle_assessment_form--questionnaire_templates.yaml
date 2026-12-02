@@ -1,200 +1,165 @@
 inputSchema:
   type: object
   properties:
-    title: Nutrition And Lifestyle Assessment Form
+    title: Nutrition and Lifestyle Assessment
     pages:
     - id: 1
-      name: nutrition_and_lifestyle_assessment_form_page_1
-      label: First Page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: nutrition_and_lifestyle_assessment_form_page_2
-      label: Second Page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 3
-      name: client_health_info
-      label: Client Health Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name
       type: text
       options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Enter the email where we can send your assessment summary
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: age_range
+      label: Age Range
+      hint: Select your age range
+      type: select_one
+      options:
+      - Under 18
+      - 18-29
+      - 30-44
+      - 45-64
+      - 65 and over
+      - Prefer not to answer
       required: false
     - id: 4
-      name: dietary_restrictions
-      label: Dietary Restrictions
-      hint: null
+      name: health_goals
+      label: What are your main health goals?
+      hint: Select all goals that apply to you
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Improve Overall Nutrition
+      - Manage Weight
+      - Increase Energy
+      - Improve Fitness or Strength
+      - Better Sleep
+      - Manage a Health Condition
+      - Other
+      required: true
     - id: 5
-      name: lifestyle_info
-      label: Lifestyle Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: health_goals
-      label: Health Goals
-      hint: null
+      name: dietary_pattern
+      label: How would you describe your current eating pattern?
+      hint: Select the option that best fits your usual eating habits
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - No Specific Pattern
+      - Vegetarian
+      - Vegan
+      - Mediterranean-Inspired
+      - Low-Carb or High-Protein
+      - Other
+      required: true
+    - id: 6
+      name: dietary_restrictions
+      label: Dietary Restrictions or Allergies
+      hint: Select any restrictions or allergies that apply, or None if not applicable
+      type: select_multiple
+      options:
+      - None
+      - Dairy-Free or Lactose Intolerant
+      - Gluten-Free
+      - Nut Allergy
+      - Other Food Allergy
+      - Religious or Cultural Restrictions
+      - Other
       required: false
     - id: 7
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: medications
-      label: Medications
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: dietary_history
-      label: Dietary History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: exercise_history
-      label: Exercise History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: sleep_patterns
-      label: Sleep Patterns
-      hint: null
+      name: meals_per_day
+      label: How many meals do you typically eat per day?
+      hint: Select one option
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - One
+      - Two
+      - Three
+      - More than three
+      - It varies
+      required: true
+    - id: 8
+      name: fruit_veg_servings
+      label: Daily Fruit and Vegetable Servings
+      hint: Select your approximate daily servings of fruits and vegetables combined
+      type: select_one
+      options:
+      - Fewer than 2 servings
+      - 2-3 servings
+      - 4-5 servings
+      - More than 5 servings
+      required: true
+    - id: 9
+      name: exercise_frequency
+      label: How often do you exercise or do physical activity?
+      hint: Select one option for a typical week
+      type: select_one
+      options:
+      - Rarely or Never
+      - 1-2 times per week
+      - 3-4 times per week
+      - 5 or more times per week
+      required: true
+    - id: 10
+      name: sleep_hours
+      label: Average Hours of Sleep per Night
+      hint: Select your typical sleep duration
+      type: select_one
+      options:
+      - Fewer than 5 hours
+      - 5-6 hours
+      - 7-8 hours
+      - More than 8 hours
+      required: true
+    - id: 11
+      name: sleep_quality
+      label: How would you rate your sleep quality?
+      hint: Select one rating
+      type: select_one
+      options:
+      - Very Good
+      - Good
+      - Fair
+      - Poor
       required: false
     - id: 12
-      name: food_choices
-      label: Food Choices
-      hint: null
-      type: select_multiple
+      name: stress_level
+      label: Current Stress Level
+      hint: Select the option that best describes your current stress
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Low
+      - Moderate
+      - High
+      - Very High
       required: false
     - id: 13
-      name: nutrition_plan
-      label: Nutrition Plan
-      hint: null
+      name: current_medications
+      label: Current Medications or Supplements
+      hint: List any medications or supplements you take regularly, or write None (optional)
       type: text
       options: []
       required: false
     - id: 14
-      name: follow_up
-      label: Follow Up
-      hint: null
-      type: text
-      options: []
+      name: follow_up_preference
+      label: Follow-Up Preference
+      hint: How would you like to receive your results or next steps?
+      type: select_one
+      options:
+      - Email Summary
+      - Phone Call
+      - In-Person Consultation
+      - No Follow-Up Needed
       required: false
     - id: 15
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Share anything else about your nutrition or lifestyle that would help us support you (optional)
       type: text
       options: []
-      required: false
-    - id: 18
-      name: medical_tests
-      label: Medical Tests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: allergies
-      label: Allergies
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: medical_conditions_list
-      label: Medical Conditions List
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: medications_list
-      label: Medications List
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: medical_procedures
-      label: Medical Procedures
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: medical_tests_list
-      label: Medical Tests List
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: medications
-      label: Medications
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

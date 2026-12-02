@@ -1,36 +1,28 @@
-# ecumenical_councils_quiz - Help Guide
+# Ecumenical Councils Quiz — Help Guide
+
 ## Purpose
-This form is designed to gather information about a student's performance in an ecumenical councils quiz, including instructor and student details, quiz scheduling, and assessment and feedback.
+
+This quiz tests knowledge of the ecumenical councils of the Church, the major gatherings of church leaders that settled foundational questions of doctrine. It is intended for students in church-history, theology, or religious-studies classes. The form collects the student's name, quiz date, and instructor, and asks six multiple-choice questions covering the First Council of Nicaea, the Nicene Creed, the councils of Ephesus and Chalcedon, and the icon controversy.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the following required fields:
-   * Student Name: Enter your name as the student.
-   * School Name: Enter the name of your school.
-   * Quiz Date: Select the date of the quiz.
-   * Start Time: Select the start time of the quiz.
-   * Assessment: Choose whether or not you received assessment from the instructor.
-   * Feedback: Choose whether or not you received feedback from the instructor.
-   * Quiz Title: This field is not explicitly displayed, but make sure to fill it in with the name of your ecumenical councils quiz.
-2. You may also want to fill in the following non-required fields:
-   * Instructor Name: Enter the name of your instructor.
-   * Email: Enter your email address.
-   * Phone: Enter your phone number.
-   * Comments: Add any additional comments or remarks about the quiz.
+1. Enter your name and the date of the quiz, plus your instructor's name if asked.
+2. Answer each of the six multiple-choice questions by selecting the option you believe is correct.
+3. If you are unsure, choose your best guess — there are no penalties for guessing.
+4. Review your answers, then submit the form.
 
 ## Field-by-Field Explanation
-* **Instructor Name (3)** (`instructor_name`, `text`, optional): Enter the name of your instructor.
-* **Student Name (4)** (`student_name`, `text`, required): Enter your name as the student.
-* **School Name (5)** (`school_name`, `text`, optional): Enter the name of your school.
-* **Quiz Date (6)** (`quiz_date`, `date`, required): Select the date of the quiz.
-* **Start Time (7)** (`start_time`, `time`, required): Select the start time of the quiz.
-* **Finish Time (8)** (`finish_time`, `time`, optional): Select the finish time of the quiz (if necessary).
-* **Comments (9)** (`comments`, `note`, optional): Add any additional comments or remarks about the quiz.
-* **Assessment (12)** (`assessment`, `select_one`, required): Choose whether or not you received assessment from the instructor.
-* **Feedback (13)** (`feedback`, `select_multiple`, required): Choose whether or not you received feedback from the instructor.
-* **Quiz Title (1)** (`title`, `text`, not shown): Make sure to fill it in with the name of your ecumenical councils quiz.
-* **Email (10)** (`email`, `email`, optional): Enter your email address.
-* **Phone (11)** (`phone`, `text`, optional): Enter your phone number.
-* **Ecumenical Councils Quiz Questions (2)** (`ecumenical_councils_quiz_questions`, `select_multiple`, required): Select the options that apply to your quiz.
-* **Ecumenical Councils Quiz Questions (2)** (`ecumenical_councils_quiz_questions`, `select_multiple`, required): This is the same field as above, but with a longer label.
+
+* **Student Name** (text, required): Your name.
+* **Quiz Date** (date, required): The date the quiz is taken (MM/DD/YYYY).
+* **Instructor Name** (text, optional): Your instructor's name, if asked to include it.
+* **First Ecumenical Council** (select, required): Nicaea I (325 AD), Constantinople I (381 AD), Ephesus (431 AD), or Chalcedon (451 AD).
+* **Nicene Creed** (select, required): Which council first formulated the Nicene Creed.
+* **Arianism** (select, required): Which council condemned Arius's teaching that the Son is not fully divine.
+* **Theotokos** (select, required): How the Council of Ephesus (431 AD) declared the Virgin Mary to be.
+* **Two Natures** (select, required): Which council defined Christ as one person in two natures.
+* **Icon Controversy** (select, required): What the Second Council of Nicaea (787 AD) restored the veneration of.
+
+## Before publishing
+
+Confirm the answer key against your course's textbook or syllabus before grading, since historical dates and doctrinal formulations can be presented differently across traditions. This quiz presents standard church-history facts and is not an endorsement of any particular denomination's interpretation. If you publish student results publicly, get consent first, and consider running the quiz anonymously to protect student privacy.

@@ -1,53 +1,45 @@
-<thinking>...checking the internal reasoning...
+# Orientation Day Registration Form - Help Guide
 
-The form purpose is to collect information about students who are attending an orientation day event. This form will help gather necessary details about the students, including their contact information, medical conditions, and special needs, to ensure their safety and provide the best possible experience for them during the event.
-
-The form is structured into different sections, each with a specific focus, such as student information, guardian contact, medical information, and emergency contact.
-
-Before starting, please review the form carefully and ensure that all required fields are completed.
+## Purpose
+This form registers a student for an orientation day event and collects the details the event team needs to plan for their arrival. It gathers the student's and guardian's contact information, grade level, attendance plans, and any allergies, medical conditions, medications, or accommodations relevant to the day. The information is used to keep the student safe and prepared during the event.
 
 ## How To Complete This Form
+Follow these steps:
 
-Please complete the form in the following order:
-
-1. Fill in the student's name, email, and phone number.
-2. Provide the guardian's name, email, and phone number.
-3. Enter the student's address and grade level.
-4. Answer the question about emergency contact and relationship.
-5. If necessary, add any medical conditions, allergies, or special needs information.
-6. If the student takes medication, indicate whether they do or do not, and provide additional details about the medication.
-7. Review and complete any additional fields as needed.
+1. Enter the **Student Name**, optional student email and phone, and the student's **Grade Level**.
+2. Provide the **Guardian Name**, **Guardian Email**, and **Guardian Phone** so the school can confirm the registration and reach you on the day.
+3. Choose the **Attendance Status** and, if the student is attending, the **Number of Accompanying Guests**.
+4. List any **Allergies or Dietary Restrictions**, **Medical Conditions**, **Medications**, or **Special Needs or Accommodations** so the event team can prepare. Enter "None" where nothing applies.
+5. Provide an **Emergency Contact Name**, **Phone**, and **Relationship**.
+6. Type the guardian's full name in **Parent or Guardian Signature** to confirm the information is accurate, add any **Notes**, and submit.
 
 ## Field-by-Field Explanation
 
-### Student Information
+* **Student Name**: The full name of the student attending orientation day.
+* **Student Email**: The student's email address, if they have one.
+* **Student Phone**: The student's own phone number, if applicable.
+* **Grade Level**: The student's current grade level.
+* **Guardian Name**: The parent or guardian registering the student.
+* **Guardian Email**: Where confirmation and event updates are sent.
+* **Guardian Phone**: A phone number to reach the guardian during the event.
+* **Attendance Status**: Whether the student plans to attend.
+* **Number of Accompanying Guests**: How many additional guests will come with the student.
+* **Allergies or Dietary Restrictions**: Anything the event team must know about food or environment.
+* **Medical Conditions**: Conditions the event team should be aware of for safety.
+* **Medications**: Medications the student takes during the school day or event, if any.
+* **Special Needs or Accommodations**: Anything needed for the student to participate fully.
+* **Emergency Contact Name**: A person to contact if the guardian cannot be reached.
+* **Emergency Contact Phone**: The emergency contact's phone number.
+* **Emergency Contact Relationship**: How the emergency contact is related to the student.
+* **Parent or Guardian Signature**: The guardian's typed full name, confirming the registration is accurate.
+* **Notes**: Any other information the event team should know.
 
-* **Student Name**: A required field to collect the student's name.
-* **Email**: A required field to collect the student's email address.
-* **Phone**: An optional field to collect the student's phone number.
-* **Address**: An optional field to collect the student's address.
-* **Grade**: An optional field to collect the student's grade level.
-* **Grade Level**: An optional field to collect more detailed information about the student's grade level.
-* **Parent Signature**: An optional field for the parent or guardian to provide a signature.
-* **Emergency Contact**: A field to answer whether there is an emergency contact for the student, and if so, provide their name and relationship.
+## Before publishing
+- Registration forms for minors collect sensitive personal and medical information. Limit access to the responses to staff who need them for the event, keep them securely, and follow your school's student-records rules (such as FERPA in the United States) when deciding how long to keep them.
+- Make clear that the medical information collected here is for event-day safety and planning only, not an official school health record or medical record, and confirm that the guardian is the one consenting to the student's participation and data sharing.
+- Only make fields required that your event team genuinely needs. The emergency contact and guardian phone fields are essential for a safe event; the medical fields can be optional but should prompt the guardian to enter "None" when nothing applies.
+- Test the confirmation email flow so guardians receive a copy of the registration and know what they submitted.
 
-### Guardian Contact Information
-
-* **Guardian Name**: An optional field to collect the guardian's name.
-* **Email**: An optional field to collect the guardian's email address.
-* **Phone**: An optional field to collect the guardian's phone number.
-
-### Medical Information
-
-* **Allergies**: An optional field to collect any allergies or special dietary restrictions.
-* **Medical Condition**: An optional field to collect any medical conditions.
-* **Special Needs**: An optional field to collect any special needs information.
-* **Medications**: A field to answer whether the student takes any medications, and if so, provide additional details about the medication.
-* **Medication Frequency**: An optional field to collect the frequency of medication administration.
-* **Medication Time**: An optional field to collect the time of medication administration.
-* **Medication Dosage**: An optional field to collect the dosage of medication.
-
-### Additional Information
-
-* **Attend**: A field to answer whether the student will attend, and if so, provide additional details.
-* **Notes**: An optional field for any additional notes.
+## Tips
+* Double-check the guardian email and phone — these are the main ways the school reaches you about the event.
+* Be accurate in the medical and allergy fields; the event team uses them to keep the student safe.

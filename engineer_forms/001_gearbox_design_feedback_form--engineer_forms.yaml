@@ -1,66 +1,59 @@
 inputSchema:
   type: object
   properties:
-    title: gearbox_design_feedback_form
+    title: Gearbox Design Feedback Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: ratings
-      label: Rating
-      hint: null
-      type: number
+      name: email
+      label: Email Address
+      hint: Where we can reach you if we have questions about your feedback.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: comment
-      label: Comment
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional - only if you are happy to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 4
-      name: attachment
-      label: Attachment
-      hint: null
+      name: gearbox_model
+      label: Gearbox Model or Part Number
+      hint: The specific gearbox design this feedback refers to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: rating_scale
-      label: Rating scale
-      hint: null
+      name: overall_rating
+      label: Overall Rating
+      hint: Rate the gearbox design from 1 (poor) to 5 (excellent).
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very Good
+      - 5 - Excellent
+      required: true
     - id: 6
-      name: comment
-      label: Comment
-      hint: null
+      name: feedback_details
+      label: Feedback on the Design
+      hint: What worked well, what did not, and any suggestions for improvement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: phone
-      label: Phone
-      hint: null
+      name: supporting_reference
+      label: Supporting File or Link
+      hint: Optional - paste a link to a drawing, photo, or test report that supports your feedback.
       type: text
       options: []
       required: false

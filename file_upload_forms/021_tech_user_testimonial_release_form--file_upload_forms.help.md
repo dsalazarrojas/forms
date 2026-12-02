@@ -1,42 +1,31 @@
 # Tech User Testimonial Release Form - Help Guide
 ## Purpose
-The Tech User Testimonial Release Form is a tool for collecting feedback and testimonials from technical users about their experiences with a particular product or service. This form helps in capturing user insights, opinions, and testimonials that can be used to improve the product or service.
+This form collects a written testimonial from a technical user of your product or service and obtains that user's permission to publish it on your website, in marketing materials, or on social media. Marketing and customer-success teams send it to customers who have agreed to be featured. It captures the testimonial text, the author's name and contact details, any accompanying image, and the explicit consent needed to publish and use that material.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter a title for the testimonial, if desired.
-2. Upload an image related to the testimonial, if applicable.
-3. Provide a brief description of the testimonial.
-4. Indicate whether you consent to the publication of your testimonial.
-5. Choose the options for publishing the testimonial and its associated image.
-6. Enter your email address and phone number for contact information.
-7. Provide the URL for the testimonial image, image alt text, and image caption, if applicable.
-8. Confirm whether you wish to publish the testimonial on your website or social media.
+1. Enter a short title for your testimonial, if you'd like one.
+2. Provide your full name and a working email address so we can confirm publication details with you.
+3. Write your testimonial about the product or service. Be specific about what you used and how it helped.
+4. If you want an image to appear with your testimonial, paste the link to the image and add any alt text or caption.
+5. Answer the consent, image release, and terms questions. These must be completed before we can publish.
+6. Enter your preferred publish date if you have one; otherwise leave it blank.
 
 ## Field-by-Field Explanation
-* **form_title** (`form_title`, text, Optional): Enter a title for the testimonial, if desired. This field is not required.
-* **file_upload** (`file_upload`, text, Optional): Upload an image related to the testimonial, if applicable. This field accepts a file upload.
-* **testimonial** (`testimonial`, text, Optional): Provide a brief description of the testimonial. This field is not required.
-* **consent** (`consent`, select_one, Optional): Indicate whether you consent to the publication of your testimonial. Select 'True' to indicate consent and 'False' otherwise.
-* **publish_testimonial** (`publish_testimonial`, select_multiple, Optional): Choose the options for publishing the testimonial. Select 'True' to publish the testimonial.
-* **publish_testimonial_on** (`publish_testimonial_on`, date, Optional): Choose when you would like to publish the testimonial.
-* **testimonial_release** (`testimonial_release`, select_one, Optional): Confirm whether you release the testimonial. Select 'True' for release and 'False' otherwise.
-* **testimonial_image_upload** (`testimonial_image_upload`, text, Optional): Upload an image related to the testimonial, if applicable. This field accepts a file upload.
-* **release_image** (`release_image`, select_one, Optional): Confirm whether you release the image. Select 'True' for release and 'False' otherwise.
-* **publish_image_on** (`publish_image_on`, date, Optional): Choose when you would like to publish the image.
-* **testimonial_description** (`testimonial_description`, text, Optional): Provide a brief description of the testimonial. This field is not required.
-* **terms_and_conditions** (`terms_and_conditions`, select_multiple, Optional): Confirm whether you agree to the terms and conditions. Select 'Yes' to agree and 'No' otherwise.
-* **email_address** (`email_address`, email, Optional): Enter your email address for contact information. This field is required for publication and communication.
-* **phone_number** (`phone_number`, text, Optional): Enter your phone number for contact information. This field is not required.
-* **testimonial_image_url** (`testimonial_image_url`, text, Optional): Enter the URL for the testimonial image.
-* **testimonial_image_alt_text** (`testimonial_image_alt_text`, text, Optional): Enter the alternate text for the testimonial image.
-* **testimonial_image_caption** (`testimonial_image_caption`, text, Optional): Enter the caption for the testimonial image.
-* **publish_testimonial** (`publish_testimonial`, select_multiple, Optional): Confirm whether you publish the testimonial. Select 'True' for publication and 'False' otherwise.
-* **publish_testimonial_url** (`publish_testimonial_url`, text, Optional): Enter the URL for publishing the testimonial.
-* **testimonial_image_url** (`testimonial_image_url`, text, Optional): Enter the URL for the testimonial image.
-* **testimonial_image_alt_text_url** (`testimonial_image_alt_text_url`, text, Optional): Enter the URL for the alternate text of the testimonial image.
-* **testimonial_image_caption_url** (`testimonial_image_caption_url`, text, Optional): Enter the URL for the caption of the testimonial image.
-* **testimonial_image_tag_url** (`testimonial_image_tag_url`, text, Optional): Enter the URL for the tag of the testimonial image.
-* **testimonial_image_credit_url** (`testimonial_image_credit_url`, text, Optional): Enter the URL for the credit of the testimonial image.
-* **testimonial_image_source_url** (`testimonial_image_source_url`, text, Optional): Enter the URL for the source of the testimonial image.
+* **Testimonial Title** (`testimonial_title`): A short heading for your testimonial, such as "Helped us ship faster." Optional.
+* **Author Name** (`author_name`): Your full name, used to credit you as the author of the testimonial.
+* **Email Address** (`email_address`): Where we can confirm publication details and send you a copy of the release.
+* **Phone Number** (`phone_number`): An optional phone number if you prefer to be contacted that way.
+* **Testimonial** (`testimonial`): Your testimonial text. Describe your experience with the product or service and what it helped you accomplish.
+* **Testimonial Image URL** (`testimonial_image_url`): Link to an image you'd like to include with your testimonial, if any.
+* **Testimonial Image Alt Text** (`testimonial_image_alt_text`): A text description of the image for accessibility and search engines.
+* **Testimonial Image Caption** (`testimonial_image_caption`): An optional caption to display beneath the image.
+* **Consent** (`consent`): Select Yes to give us permission to publish your testimonial. Select No if you do not want it published.
+* **Publish Testimonial On** (`publish_testimonial_on`): Your preferred publication date, if you have one.
+* **Release Image** (`release_image`): Select Yes to allow us to use the image with your testimonial across our channels.
+* **Terms and Conditions** (`terms_and_conditions`): Select Yes to confirm you agree to the release terms. This is required before we can publish.
+
+## Before publishing
+- This form captures a legal release of publicity rights, not just a survey response. Have your counsel review the consent and terms wording before publishing so the language matches what your business actually needs.
+- Make the scope explicit to the person filling it out: where the testimonial may appear (website, social media, ads), for how long, and whether it can be edited for length and clarity.
+- If a contributor may be under 18, a parent or legal guardian must complete the release. Consider a separate age-verification question or guardian signature field.
+- Do not imply that submitting this form guarantees publication, payment, or any benefit. Publishing decisions remain with your team.

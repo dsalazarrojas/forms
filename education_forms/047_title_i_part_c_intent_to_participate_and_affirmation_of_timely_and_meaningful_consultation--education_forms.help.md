@@ -16,7 +16,7 @@ To complete this form, follow these steps:
 
 * **title** (`title`, text, required): The title of the consultation or project.
 * **participant name** (`participant name`, text, required): Your name as a participant in the project.
-* **intent to participate** (`intent to participatie`, select_one, optional): Select `True` if you intend to participate, `False` if you do not.
+* **intent to participate** (`intent to participatie`, select_one, optional): Select Yes if you intend to participate, No if you do not.
 * **affirmation of timely and meaningful consultation** (`affirmation of timely and meaningful consultation`, text, optional): A statement affirming your understanding of the consultation.
 * **participant signature** (`participant signature`, text, optional): Your signature as a participant in the project, if you have participated.
 * **date participation** (`date participation`, date, optional): The date you participated in the project.

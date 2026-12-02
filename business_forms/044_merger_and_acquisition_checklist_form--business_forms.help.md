@@ -1,123 +1,30 @@
-# Merger And Acquisition Checklist Form - Help Guide
+# Merger and Acquisition Checklist Form - Help Guide
+
 ## Purpose
-The Merger And Acquisition Checklist Form is designed to guide users through the process of completing a merger and acquisition process.
+This form helps a deal team record the key facts and diligence items of a planned merger or acquisition in one place. It is used by business development managers, financial analysts, and their advisors to capture the target company's details, the deal structure, valuation approach, and any risks identified. The form collects the acquisition price, due diligence findings, and risk assessment so the team has a common record to review before moving toward closing.
 
 ## How To Complete This Form
-To complete this form, simply go through each page and answer the questions according to the instructions below.
+Work through the pages in order. Each page captures one piece of the deal record, and most fields are required so the checklist is complete before it is reviewed.
 
 ## Field-by-Field Explanation
 
-* **Company Information (Page 1)**: Enter your company information, including the type of acquisition and target business location.
-  * Label: Company Information
-  * Type: Text
-  * Required: True
-* **Acquisition Type (Page 2)**: Choose the type of acquisition (Public, Private).
-  * Label: Acquisition Type
-  * Type: Select One
-  * Required: True
-  * Options: Public, Private
-* **Target Business Location (Page 3)**: Choose the target business location (Bangkok, Other).
-  * Label: Target Business Location
-  * Type: Select Multiple
-  * Required: True
-  * Options: Bangkok, Other
-* **Acquisition Price (Page 4)**: Enter the acquisition price.
-  * Label: Acquisition Price
-  * Type: Number
-  * Required: True
-  * Hint: Enter a valid number
-* **Deal Structuring (Page 5)**: Choose the deal structuring (Asset, Stock, Hybrid).
-  * Label: Deal Structuring
-  * Type: Select Multiple
-  * Required: True
-  * Options: Asset, Stock, Hybrid
-* **Valuation Method (Page 6)**: Choose the valuation method (Discounted Cash Flow, Relative, Market).
-  * Label: Valuation Method
-  * Type: Select One
-  * Required: True
-  * Options: Discounted Cash Flow, Relative, Market
-* **Deal Structure (Page 7)**: Choose the deal structure (Asset, Stock, Hybrid).
-  * Label: Deal Structure
-  * Type: Select Multiple
-  * Required: True
-  * Options: Asset, Stock, Hybrid
-* **Valuation (Page 8)**: Enter a brief description of the valuation.
-  * Label: Valuation
-  * Type: Text
-  * Required: True
-* **Valuation Report (Page 9)**: Enter a brief description of the valuation report.
-  * Label: Valuation Report
-  * Type: Text
-  * Required: True
-* **Financial Due Diligence (Page 10)**: Enter a brief description of the financial due diligence.
-  * Label: Financial Due Diligence
-  * Type: Text
-  * Required: True
-* **Financial Du (Page 11)**: Enter a brief description of the financial due diligence.
-  * Label: Financial Du
-  * Type: Text
-  * Required: True
-* **Tax Due Diligence (Page 12)**: Enter a brief description of the tax due diligence.
-  * Label: Tax Due Diligence
-  * Type: Text
-  * Required: True
-* **Risk Assessment (Page 13)**: Choose the risk assessment (Low, Medium, High).
-  * Label: Risk Assessment
-  * Type: Select Multiple
-  * Required: True
-  * Options: Low, Medium, High
-* **Risk Factors (Page 14)**: Choose the risk factors (Financial, Regulatory, Strategic).
-  * Label: Risk Factors
-  * Type: Select Multiple
-  * Required: True
-  * Options: Financial, Regulatory, Strategic
-* **Risk Factor Details (Page 15)**: Enter a brief description of the risk factor details.
-  * Label: Risk Factor Details
-  * Type: Text
-  * Required: True
-* **Valuation Methodology (Page 16)**: Choose the valuation methodology (Financial, Market, Asset).
-  * Label: Valuation Methodology
-  * Type: Select Multiple
-  * Required: True
-  * Options: Financial, Market, Asset
-* **Financial Model (Page 17)**: Enter a brief description of the financial model.
-  * Label: Financial Model
-  * Type: Text
-  * Required: True
-* **Valuation Model (Page 18)**: Enter a brief description of the valuation model.
-  * Label: Valuation Model
-  * Type: Text
-  * Required: True
-* **Valuation Basis (Page 19)**: Enter a brief description of the valuation basis.
-  * Label: Valuation Basis
-  * Type: Text
-  * Required: True
-* **Valuation Basis (Page 20)**: Enter a brief description of the valuation basis.
-  * Label: Valuation Basis
-  * Type: Text
-  * Required: True
-* **Valuation Basis e (Page 21)**: Enter a brief description of the valuation basis.
-  * Label: Valuation Basis e
-  * Type: Text
-  * Required: False
-* **Financial Model Bangkok (Page 22)**: Enter a brief description of the financial model.
-  * Label: Financial Model Bangkok
-  * Type: Text
-  * Required: False
-* **Valuation Model Bangkok (Page 23)**: Enter a brief description of the valuation model.
-  * Label: Valuation Model Bangkok
-  * Type: Text
-  * Required: False
-* **Valuation Basis e Bangkok (Page 24)**: Enter a brief description of the valuation basis.
-  * Label: Valuation Basis e Bangkok
-  * Type: Text
-  * Required: False
-* **Valuation Basis e Bangkok (Page 25)**: Enter a brief description of the valuation basis.
-  * Label: Valuation Basis e Bangkok
-  * Type: Text
-  * Required: False
+* **Company Information (Page 1)**: Enter the legal name of the company being acquired.
+* **Acquisition Type (Page 2)**: Select whether the target company is publicly listed or privately held. This affects the valuation and disclosure requirements for the deal.
+* **Target Business Location (Page 3)**: Select where the target business is primarily based. You can choose more than one if it operates across markets.
+* **Acquisition Price (Page 4)**: Enter the agreed acquisition price in your local currency. Use numbers only.
+* **Deal Structure (Page 5)**: Select whether the transaction will be an asset purchase, a stock purchase, or a hybrid of both.
+* **Valuation Method (Page 6)**: Select the primary method used to value the target: Discounted Cash Flow, Relative, or Market.
+* **Financial Due Diligence (Page 7)**: Summarize key findings from the financial review, such as revenue, profitability, and liabilities.
+* **Tax Due Diligence (Page 8)**: Note any tax exposures, carry-forward losses, or liabilities identified during due diligence.
+* **Risk Assessment (Page 9)**: Rate the overall risk level of the transaction as Low, Medium, or High.
+* **Risk Factors (Page 10)**: Select the categories of risk identified for the transaction: Financial, Regulatory, or Strategic.
+* **Risk Factor Details (Page 11)**: Describe the specific risks selected and the steps planned to address them.
+* **Approval Notes (Page 12)**: Add optional notes from the deal team or any conditions that must be met before closing.
+
+## Before publishing
+This form is an internal tracking checklist, not legal, tax, or financial advice. Before acting on a completed form, have the deal reviewed by qualified legal and financial advisors and confirm all regulatory and disclosure requirements for your jurisdiction are met. Keep the completed form confidential and only share the information it collects with people who need it for the transaction, in line with your organization's data protection policy. Review the captured acquisition price and due diligence findings for accuracy before sharing the record with any third party.
 
 ## Tips
-* Make sure to complete all the required fields before submitting the form.
-* If a field is not applicable, please leave it blank and move on to the next field.
-* If you are unsure about any field, please consult the relevant documentation or seek guidance from a supervisor.
+* Complete all required fields before submitting so the deal record is complete.
+* If a field does not apply to your deal, enter N/A or a short explanation instead of leaving it blank.
+* Recheck the acquisition price and deal structure before finalizing, as these drive most downstream decisions.

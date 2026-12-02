@@ -1,70 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: production_intelligence_certification_registration
+    title: Production Intelligence Certification Registration
     pages:
     - id: 1
-      name: application_details
-      label: Application Details
-      hint: null
+      name: applicant_full_name
+      label: Full Name
+      hint: Enter your full legal name as it should appear on the certificate
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email_address
+      label: Email Address
+      hint: Enter the email where registration confirmation and exam details should be sent
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: company_organization
+      label: Company or Organization
+      hint: Enter your employer or organization; leave blank if independent
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 4
+      name: job_title
+      label: Job Title
+      hint: Enter your current role, e.g., Production Analyst or Operations Manager
+      type: text
+      options: []
+      required: false
+    - id: 5
       name: certification_level
       label: Certification Level
-      hint: null
+      hint: Select the level you are registering for
       type: select_one
       options:
       - Basic
       - Advanced
       - Expert
       required: true
-    - id: 3
-      name: motivation
-      label: Motivation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: submission_details
-      label: Submission Details
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 6
-      name: submission_status
-      label: Submission Status
-      hint: null
+      name: experience_level
+      label: Experience with Production Intelligence
+      hint: Choose the range that best describes your hands-on experience
       type: select_one
       options:
-      - Pending
-      - Approved
-      - Rejected
-      required: true
+      - Less than 1 year
+      - 1-2 years
+      - 3-5 years
+      - More than 5 years
+      required: false
     - id: 7
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_multiple
-      options:
-      - chatjimmy
-      - other user1
-      - other user2
+      name: motivation
+      label: Motivation Statement
+      hint: In 2-3 sentences, explain why you are pursuing this certification
+      type: text
+      options: []
       required: true
     - id: 8
-      name: submission_comments
-      label: Submission Comments
-      hint: null
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: Select your preferred cohort or exam date if you have one
+      type: date
+      options: []
+      required: false
+    - id: 9
+      name: additional_notes
+      label: Additional Notes
+      hint: Add prerequisites completed, accessibility needs, or questions for the coordinator
       type: text
       options: []
       required: false

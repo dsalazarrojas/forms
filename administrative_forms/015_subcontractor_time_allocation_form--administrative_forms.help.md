@@ -1,32 +1,33 @@
-# subcontractor_time_allocation_form - Help Guide
+# Subcontractor Time Allocation Form - Help Guide
+
 ## Purpose
-This form is designed to record and manage time allocations for subcontractors working on various projects. It helps track hours worked, projects, and other relevant details for administrative and reporting purposes.
+
+This form records how a subcontractor's time is allocated to a project for tracking and billing. It is used by site supervisors, project managers, and subcontractors themselves after work is completed. The form captures who worked, on which project, for how long, and what was done.
 
 ## How To Complete This Form
-1. Fill in the required fields for each section to ensure accurate and complete information.
-2. Select the correct project(s) for the work done by the subcontractor.
-3. Enter the start and end dates of work.
-4. Provide the number of hours worked.
-5. Add any additional notes if necessary.
-6. Enter the name of the person submitting the record.
-7. Optionally, select a tool or system used to complete the work.
-8. Finally, confirm who created the record.
+
+Enter the subcontractor name and project, select the work type, and record the work date, times, and total hours while the details are fresh. Describe the work completed, indicate the rate type if it affects billing, and add your name as submitter before sending the record for approval.
 
 ## Field-by-Field Explanation
 
-* **Subcontractor Name**: Enter the name of the subcontractor who performed the work.
-* **Work Type**: Select the type of work done by the subcontractor (Hourly, Flat Rate, or Project).
-* **Project**: Select the project(s) the subcontractor worked on. You can choose one or more projects from the list.
-* **Start Date**: Enter the date when the work started.
-* **End Date**: Enter the date when the work ended.
-* **Hours Worked**: Enter the total hours worked by the subcontractor.
-* **Notes**: Add any additional comments or remarks about the work done.
-* **Submitted By**: Enter the name of the person submitting the record.
-* **Assigned Tool**: If a specific tool or system was used to complete the work, select it from the list.
-* **Created By**: Enter the name of the person who created the record.
+- **Subcontractor Name** (`subcontractor_name`, text, required): Individual or company name performing the work.
+- **Subcontractor ID** (`subcontractor_id`, text, optional): System ID for matching to vendor records.
+- **Project Name** (`project_name`, text, required): Project the hours should be charged to.
+- **Work Type** (`work_type`, select_one, required): Category of work performed.
+- **Work Date** (`work_date`, date, required): Date of the allocation.
+- **Start Time** (`start_time`, time, optional): When work started.
+- **End Time** (`end_time`, time, optional): When work ended.
+- **Hours Worked** (`hours_worked`, number, required): Total billable hours; use decimals for partial hours.
+- **Rate Type** (`rate_type`, select_one, optional): How the hours are billed.
+- **Work Description** (`work_description`, text, required): What was actually done.
+- **Submitted By** (`submitted_by`, text, required): Person submitting the record.
+- **Additional Notes** (`notes`, text, optional): Delays, approvals, or context.
 
 ## Tips
-- Make sure to fill out all required fields.
-- Double-check the accuracy of the information entered.
-- Use the correct work type and project(s) for each record.
-- Update existing records if the work details change.
+
+- Reconcile end minus start against hours worked to catch data entry errors.
+- Submit one record per subcontractor per date to keep approvals and payroll clear.
+
+## Before publishing
+
+This form creates an internal time and billing record — it is not itself an invoice, timesheet authorization, or proof of regulatory compliance. Customize work-type and rate-type options to match your contracts and confirm that hours submitted through this form go through your normal approval and payroll process. Because the form may contain contractor business information, restrict access and retain records per your financial and labor retention requirements.

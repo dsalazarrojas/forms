@@ -5,71 +5,71 @@ inputSchema:
     pages:
     - id: 1
       name: submit_request_form
-      label: Submit Request Form
-      hint: null
+      label: Request Reference Number
+      hint: Enter a ticket or reference number if this request continues an existing case; otherwise leave it blank.
       type: number
       options: []
-      required: true
+      required: false
     - id: 2
       name: machine_id
       label: Machine ID
-      hint: null
+      hint: Enter the asset or identification number printed on the machine's diagnostic label.
       type: number
       options: []
       required: true
     - id: 3
       name: issue_description
       label: Issue Description
-      hint: Briefly describe the issue
+      hint: Briefly describe the issue with the machine, including any error codes or warnings shown.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: diagnostic_visit_date
-      label: Diagnostic Visit Date
-      hint: null
+      label: Proposed Visit Date
+      hint: If a maintenance visit date has already been proposed for this issue, enter it here.
       type: date
       options: []
       required: false
     - id: 5
       name: preferred_visit_date
       label: Preferred Visit Date
-      hint: null
+      hint: Select the date you would prefer for the diagnostic visit.
       type: date
       options: []
       required: false
     - id: 6
       name: diagnostic_visit_time
-      label: Diagnostic Visit Time
-      hint: null
+      label: Preferred Visit Time
+      hint: Select the time of day that works best for the diagnostic visit.
       type: time
       options: []
       required: false
     - id: 7
       name: diagnostic_visit_duration
       label: Diagnostic Visit Duration
-      hint: null
+      hint: Enter the estimated duration of the visit in minutes.
       type: number
       options: []
       required: true
     - id: 8
       name: supporting_details
       label: Supporting Details
-      hint: Additional details about the issue
+      hint: Add any additional details about the issue that are not captured above.
       type: text
       options: []
       required: false
     - id: 9
       name: supporting_files
       label: Supporting Files
-      hint: null
+      hint: List the files you are attaching, such as photos, logs, or error reports, that will help the technician.
       type: text
       options: []
       required: true
     - id: 10
       name: assigned_technician
-      label: Assigned Technician
-      hint: null
+      label: Technician Assigned
+      hint: Select Yes if a technician has already been assigned to this request.
       type: select_one
       options:
       - 'Yes'
@@ -78,21 +78,21 @@ inputSchema:
     - id: 11
       name: scheduled_visit_time
       label: Scheduled Visit Time
-      hint: null
+      hint: Enter the time the diagnostic visit is scheduled to start.
       type: time
       options: []
       required: true
     - id: 12
       name: scheduled_visit_date
       label: Scheduled Visit Date
-      hint: null
+      hint: Enter the date the diagnostic visit is scheduled for.
       type: date
       options: []
       required: true
     - id: 13
       name: notes
       label: Notes
-      hint: Any comments about the visit?
+      hint: Use this space for any other comments about the visit request.
       type: note
       options: []
       required: false

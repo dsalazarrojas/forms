@@ -1,14 +1,3 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
@@ -17,214 +6,131 @@ inputSchema:
     - id: 1
       name: student_name
       label: Student Name
-      hint: null
+      hint: Your name, so your teacher can match this quiz to you.
       type: text
       options: []
       required: false
     - id: 2
-      name: question_1
-      label: question 1
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 3
-      name: question_2
-      label: question 2
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 4
-      name: question_3
-      label: question 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: question_4
-      label: question 4
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: question_5
-      label: question 5
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
       name: student_email
       label: Student Email
-      hint: null
+      hint: Your school email address, if your teacher requires it.
       type: email
       options: []
       required: false
+    - id: 3
+      name: question_1
+      label: What Is MakeCode Arcade Used For?
+      hint: Choose the best description of the MakeCode Arcade platform.
+      type: select_one
+      options:
+      - Creating retro-style arcade games using blocks or JavaScript
+      - Editing photos and images
+      - Writing word processing documents
+      - Building and hosting websites
+      required: true
+    - id: 4
+      name: question_2
+      label: Which Block Runs A Section Of Code Continuously?
+      hint: Pick the block that repeats its contents without stopping while the game runs.
+      type: select_one
+      options:
+      - forever
+      - on button A pressed
+      - on game update
+      - show long text
+      required: true
+    - id: 5
+      name: question_3
+      label: Which Block Starts Code When A Button Is Pressed?
+      hint: Pick the event block triggered by pressing a controller button.
+      type: select_one
+      options:
+      - on button A pressed
+      - on start
+      - forever
+      - game over
+      required: true
+    - id: 6
+      name: question_4
+      label: How Do You Detect When Two Sprites Touch?
+      hint: Choose the block that fires when sprites collide.
+      type: select_one
+      options:
+      - on sprite of kind Player overlaps of kind Enemy
+      - on start
+      - while condition
+      - if then else
+      required: true
+    - id: 7
+      name: question_5
+      label: Which Block Checks A Condition And Runs One Of Two Paths?
+      hint: Pick the decision block that chooses between two sets of steps.
+      type: select_one
+      options:
+      - if then else
+      - forever
+      - on game update
+      - on button pressed
+      required: true
     - id: 8
       name: question_6
-      label: question 6
-      hint: null
-      type: select_multiple
+      label: What Does A Sprite's X Position Control?
+      hint: Think about the two axes of the game screen.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - How far left or right the sprite is on the screen
+      - How far up or down the sprite is on the screen
+      - The sprite's speed
+      - The sprite's score
+      required: true
     - id: 9
       name: question_7
-      label: question 7
-      hint: null
-      type: select_multiple
+      label: Which Block Increases The Player's Score?
+      hint: Pick the block that adds to the score variable.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - change score by 1
+      - game over
+      - show long text
+      - set sprite kind to Player
+      required: true
     - id: 10
       name: question_8
-      label: question 8
-      hint: null
+      label: What Does The Game Over Block Do?
+      hint: Choose the best description of the game over block.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - Ends the game and shows a game over screen
+      - Restarts the current level
+      - Increases the score
+      - Pauses the game
+      required: true
     - id: 11
       name: question_9
-      label: question 9
-      hint: null
+      label: Which Blocks Can Change Where A Sprite Is On Screen?
+      hint: Select all the blocks that can change a sprite's position.
       type: select_multiple
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - change x by 10
+      - set x to 80
+      - change velocity x by 20
+      - set sprite image to
+      required: true
     - id: 12
       name: question_10
-      label: question 10
-      hint: null
-      type: note
-      options: []
-      required: false
+      label: What Is A Sprite In MakeCode Arcade?
+      hint: Choose the best definition of a sprite.
+      type: select_one
+      options:
+      - An image that moves and interacts within a game
+      - A block that plays music
+      - A background tile
+      - A type of button on the controller
+      required: true
     - id: 13
-      name: question_11
-      label: question 11
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: question_12
-      label: question 12
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: question_13
-      label: question 13
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 16
-      name: question_14
-      label: question 14
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 17
-      name: question_15
-      label: question 15
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 18
-      name: question_16
-      label: question 16
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: question_17
-      label: question 17
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 20
-      name: question_18
-      label: question 18
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 21
-      name: question_19
-      label: question 19
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: question_20
-      label: question 20
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 23
-      name: question_21
-      label: question 21
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: question_22
-      label: question 22
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 25
       name: submission_comment
-      label: Submission comments
-      hint: null
+      label: Anything Else You Would Like Your Teacher To Know
+      hint: Optional. Ask a question or note anything about the quiz or your project.
       type: text
       options: []
       required: false

@@ -15,23 +15,96 @@ inputSchema:
     title: Dental Loan Eligibility Assessment
     pages:
     - id: 1
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: patient_name
+      label: Patient Full Name
+      hint: Enter the full name of the person applying for financing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: patient_info
-      label: Patient Info
-      hint: null
+      name: patient_email
+      label: Email Address
+      hint: We will use this email to send your assessment results and any follow-up.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: patient_phone
+      label: Phone Number
+      hint: Optional. A phone number if we need to reach you about your assessment.
       type: text
       options: []
       required: false
-    - id: 3
-      name: loan_info
-      label: Loan Info
-      hint: null
+    - id: 4
+      name: desired_procedure
+      label: Treatment or Procedure
+      hint: Select the dental treatment you are seeking financing for.
+      type: select_one
+      options:
+      - Dental implants
+      - Crowns or bridges
+      - Braces or orthodontics
+      - Dentures
+      - Root canal
+      - Cosmetic dentistry
+      - Other
+      required: true
+    - id: 5
+      name: estimated_treatment_cost
+      label: Estimated Treatment Cost
+      hint: Enter the estimated total cost of the treatment in dollars.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: loan_amount_requested
+      label: Loan Amount Requested
+      hint: Optional. Enter the amount of financing you are requesting.
+      type: number
+      options: []
+      required: false
+    - id: 7
+      name: employment_status
+      label: Employment Status
+      hint: Select your current employment status.
+      type: select_one
+      options:
+      - Employed full time
+      - Employed part time
+      - Self-employed
+      - Unemployed
+      - Retired
+      - Student
+      required: true
+    - id: 8
+      name: income_range
+      label: Household Income Range
+      hint: Optional. Select a range so we can assess affordability.
+      type: select_one
+      options:
+      - Under $25,000
+      - $25,000 - $50,000
+      - $50,000 - $75,000
+      - $75,000 - $100,000
+      - Over $100,000
+      - Prefer not to say
+      required: false
+    - id: 9
+      name: credit_score_range
+      label: Credit Score Range
+      hint: Optional. Select your approximate credit score range if you know it.
+      type: select_one
+      options:
+      - Excellent (700+)
+      - Good (650 - 699)
+      - Fair (600 - 649)
+      - Poor (below 600)
+      - Not sure
+      required: false
+    - id: 10
+      name: additional_financing_notes
+      label: Additional Financing Notes
+      hint: Optional. Add anything else you want the lender or clinic to know about your situation.
       type: text
       options: []
       required: false

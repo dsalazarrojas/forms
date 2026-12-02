@@ -1,43 +1,42 @@
-<Thinking> 
-This form is likely used by hiring teams within a company to evaluate and compare different job offers received from various candidates. It's used to track and compare the details of each job offer, such as job title, salary, location, and job type. The form might be used to help identify trends or patterns in the offers, making it easier to determine which one to accept. The form should be filled out for each job offer received, ensuring that all relevant information is captured in a structured way. To avoid duplication, the form should not be used to store duplicate job offers. Only new, unique job offers should be evaluated and captured in the form. 
-</Thinking>
-
 # Job Offer Evaluation Checklist - Help Guide
-## Purpose
 
-This form is designed to collect and evaluate details about job offers from candidates. It helps hiring teams track and compare different job offers in an organized way.
+## Purpose
+This checklist helps a job seeker evaluate a job offer by recording the offer's key details and their own assessment of it. It captures the company, role, employment type, location, salary, benefits, start date, and the strengths and concerns of the offer. Filling one in for each offer you receive makes it easier to compare options side by side before deciding whether to accept, negotiate, or decline.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-1. Fill out this form for each new job offer you receive.
-2. Make sure to complete all required fields, marked with an asterisk (*).
-3. If a field is not required, you can leave it blank or provide a note explaining why it's not applicable.
-4. Use the form to compare and evaluate different job offers based on their details.
+1. Enter the name of the company and the job title in the first two fields.
+2. Select the employment type and, if known, the job level of the role.
+3. Enter the job location and, if useful, a short summary of the role.
+4. Enter the salary amount and frequency if they were stated, and list any benefits or perks.
+5. Note the proposed start date and expected work schedule if given.
+6. Add the team or department and the reporting manager, if known.
+7. Record what makes the offer attractive in "Key Strengths" and any drawbacks in "Concerns or Trade-offs".
+8. Select your overall assessment and, if you have decided, your intended next step, then submit.
 
 ## Field-by-Field Explanation
 
-* **Job Offer Details** (`job_offer_details`, text, optional): Briefly describe the job offer, including any relevant details that might be useful for comparison.
-* **Job Type** (`job_type`, select_one, optional): Choose the type of job offer, such as a full-time or freelance position.
-* **Job Status** (`job_status`, select_one, optional): Select the current status of the job offer, such as "Open", "Closed", or "Archived".
-* **Job Title** (`job_title`, text, optional): Enter the title of the job offer.
-* **Job Level** (`job_level`, select_one, optional): Select the level of the job offer, such as entry-level, mid-level, or senior-level.
-* **Job Location** (`job_location`, text, optional): Enter the location of the job offer.
-* **Job Description** (`job_description`, text, optional): Provide a brief description of the job offer.
-* **Job Salary** (`job_salary`, number, optional): Enter the salary of the job offer.
-* **Job Salary Frequency** (`job_salary_frequency`, text, optional): Specify the frequency of the salary, such as monthly or bi-weekly.
-* **Job Start Date** (`job_start_date`, date, optional): Enter the start date of the job offer.
-* **Job End Date** (`job_end_date`, date, optional): Enter the end date of the job offer.
-* **Job Hours** (`job_hours`, text, optional): Enter the number of job hours.
-* **Job Type** (`job_type`, text, optional): Enter the type of job.
-* **Job Status** (`job_status`, text, optional): Enter the status of the job.
-* **Job Category** (`job_category`, text, optional): Enter the category of the job.
-* **Company** (`company`, text, optional): Enter the name of the company.
-* **Team** (`team`, text, optional): Enter the name of the team.
-* **Team Leader** (`team_leader`, text, optional): Enter the name of the team leader.
-* **Job Tags** (`job_tags`, select_multiple, optional): Select multiple tags that describe the job offer.
-* **Job Tags Description** (`job_tags_description`, text, optional): Provide a brief description of the job tags.
-* **Job Tags Tags** (`job_tags_tags`, text, optional): Enter a description of the job tags.
-* **Job Tags Tags Description** (`job_tags_tags_description`, text, optional): Enter a description of job tags.
-* **Job Tags Tags Tags** (`job_tags_tags_tags`, text, optional): Enter a description of job tags.
-* **Job Comments** (`job_comments`, text, optional): Provide any additional comments about the job offer.
-* **Job Rating** (`job_rating`, select_one, optional): Select a rating for the job offer, such as "High", "Low", or "Medium".
+* **Company Name**: Enter the name of the company making the offer.
+* **Job Title**: Enter the title of the position offered.
+* **Employment Type**: Select the type of employment offered (Full-Time, Part-Time, Contract, Internship, Freelance).
+* **Job Level**: Select the seniority level of the role, if known.
+* **Job Location**: Enter where the role is based, including whether it is remote, hybrid, or on-site.
+* **Job Summary**: Briefly summarize the role and its main responsibilities as described in the offer.
+* **Salary Offered**: Enter the salary amount offered, or leave blank if it was not stated.
+* **Salary Frequency**: Select the period the salary is quoted for (Per Hour, Per Month, Per Year, Other).
+* **Benefits and Perks**: List benefits mentioned in the offer, such as insurance, leave, or flexible hours.
+* **Start Date**: Enter the proposed start date, if given.
+* **Work Schedule**: Note the expected hours or shift pattern, if specified.
+* **Team or Department**: Enter the team or department you would join.
+* **Reporting Manager**: Enter the name of the manager you would report to, if known.
+* **Key Strengths**: Note what makes this offer attractive, such as salary, growth, or location.
+* **Concerns or Trade-offs**: Note any drawbacks or open questions about the offer.
+* **Overall Assessment**: Rate the offer overall: Strong Offer, Good Offer, Neutral, or Weak Offer.
+* **Decision**: Select your intended next step (Accept, Negotiate, Decline, Undecided), or leave blank while you are still deciding.
+
+## Before publishing
+- This checklist is a personal evaluation aid, not legal or financial advice, so keep it out of any context that implies it recommends a course of action or values an offer.
+- Salary and benefit comparisons vary by location and market, so avoid adding fixed thresholds or benchmarks that could be misleading without a stated source and date.
+- Remind users that salary figures should be confirmed in writing with the employer before they are treated as final.
+- If the form is used by a team or agency, note that the assessment fields reflect personal judgment and should be treated as notes rather than decisions.

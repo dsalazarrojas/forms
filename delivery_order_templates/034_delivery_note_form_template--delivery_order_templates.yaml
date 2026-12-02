@@ -6,105 +6,77 @@ inputSchema:
     - id: 1
       name: consignee_info
       label: Consignee Info
-      hint: null
+      hint: Company or person receiving the goods, as shown on the packing list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pickup_time
-      label: Pickup Time
-      hint: null
-      type: date
+      name: delivery_address
+      label: Delivery Address
+      hint: Full street address where the goods will be delivered.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: delivery_time
-      label: Delivery Time
-      hint: null
-      type: time
+      name: contact_number
+      label: Contact Number
+      hint: Phone number of the person receiving the delivery, so the driver can call on arrival.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: delivery_date
       label: Delivery Date
-      hint: null
+      hint: Date the goods are scheduled to be delivered.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: change_of_address
-      label: Change of Address
-      hint: null
-      type: note
+      name: delivery_time
+      label: Delivery Time
+      hint: Expected time of arrival at the delivery address.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 6
-      name: signature_confirmation
-      label: Signature Confirmation
-      hint: null
-      type: number
+      name: pickup_time
+      label: Pickup Time
+      hint: Time the goods were picked up from the shipper.
+      type: time
       options: []
       required: false
     - id: 7
       name: delivery_person
       label: Delivery Person
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: contact_number
-      label: Contact Number
-      hint: null
+      hint: Name of the driver or courier making the delivery.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: special_instructions
-      label: Special Instructions
-      hint: null
+      required: true
+    - id: 8
+      name: change_of_address
+      label: Change of Address
+      hint: Note any change to the delivery address from the one on the original order.
       type: note
       options: []
       required: false
+    - id: 9
+      name: signature_confirmation
+      label: Signature Confirmation
+      hint: The receiver's name typed here confirms they received the goods. This is not a formal wet-ink signature.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: delivery_address
-      label: Delivery Address
-      hint: null
+      name: special_instructions
+      label: Special Instructions
+      hint: Any instructions such as call on arrival, leave with reception, or require ID on delivery.
       type: text
       options: []
       required: false
     - id: 11
       name: delivery_notes
       label: Delivery Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: delivery_note_date
-      label: Delivery Note Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: delivery_note_time
-      label: Delivery Note Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: delivery_note_note
-      label: Delivery Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: delivery_note_phone
-      label: Delivery Note Phone
-      hint: null
+      hint: Notes about the condition of the goods or anything unusual at delivery.
       type: text
       options: []
       required: false

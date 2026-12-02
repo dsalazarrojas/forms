@@ -1,39 +1,60 @@
-# graham_cracker_structure_ranking - Help Guide
+# Graham Cracker Structure Ranking Survey - Help Guide
 
 ## Purpose
-This form is designed to collect feedback on the structure of a Graham cracker, a type of cracker that is typically rectangular in shape and has a distinctive cracker shape.
+The Graham Cracker Structure Ranking Survey collects ratings and feedback after a graham cracker building challenge, a classroom or camp activity where teams build towers and bridges from crackers and other snacks. It is filled out by each team member after their build so judges can rank the structures fairly. The form collects the rater's and team's names, a photo link, numeric ratings for structure quality and challenge difficulty, and open-ended feedback about what worked and what to improve.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
+Wait until your build is finished and photographed before you start. Answer each question about your own team's structure.
 
-1. Please provide a rating for the structure of the Graham cracker.
-2. Provide feedback on the structure of the cracker.
-3. Select photos from the options that show the cracker organization (only applicable if "Photo Upload" is used).
-4. Upload photos of the cracker.
-5. Select the organizer(s) of the cracker (only one or multiple).
-6. Select the "Submit" option to submit the form.
+1. Enter your name and your team's name.
+2. If you have a photo of your finished structure, paste the link in the Photo of the Structure field.
+3. Rate the structure's quality and the challenge's difficulty on the 1-5 scales.
+4. Write one or two sentences in What Worked Well — your feedback helps judges rank entries.
+5. Select who organized the challenge and submit.
 
 ## Field-by-Field Explanation
 
-* **Graham Cracker Structure Rating** (`graham_cracker_rating`, number, required): Please rate the structure of the cracker from 1 to 5.
-* **Challenge Rating** (`graham_cracker_challenge_rating`, number, optional): Provide an optional rating for the cracker challenge, if applicable.
-* **Photo Upload** (`photo_upload`, text, optional): Upload photos of the cracker.
-* **Score 1** (`graham_cracker_rating_1`, number, optional): Provide a score for the first challenge.
-* **Score 2** (`graham_cracker_rating_2`, number, optional): Provide a score for the second challenge.
-* **Score 3** (`graham_cracker_rating_3`, number, optional): Provide a score for the third challenge.
-* **Score 4** (`graham_cracker_rating_4`, number, optional): Provide a score for the fourth challenge.
-* **Score 5** (`graham_cracker_rating_5`, number, optional): Provide a score for the fifth challenge.
-* **Organizer** (`graham_cracker_organizer`, select_one, required): Select the main organizer of the cracker.
-* **Co-Organizer** (`graham_cracker_organizer_1`, select_multiple, required): Select the co-organizers of the cracker.
-* **Photo Organization** (`graham_cracker_photo_organize`, select_multiple, optional): Select the photos to organize.
-* **Upload Photo** (`graham_cracker_upload_photo`, select_multiple, optional): Select the photo(s) to upload.
-* **Submit** (`graham_cracker_submit`, select_one, required): Confirm your submission.
-* **Organizer 1** (`graham_cracker_organizer_1`, select_multiple, required): Select the first co-organizer.
-* **Co-Organizer** (`graham_cracker_organizer_2`, select_multiple, required): Select the co-organizers.
-* **Organize** (`graham_cracker_organizer_3`, select_multiple, required): Select the second organizer.
-* **Upload** (`graham_cracker_upload_photo`, select_multiple, required): Select the photo(s) to upload.
-* **Upload 1** (`graham_cracker_upload_photo_1`, text, optional): Upload photo 1.
-* **Upload 2** (`graham_cracker_upload_photo_2`, text, optional): Upload photo 2.
-* **Upload 3** (`graham_cracker_upload_photo_3`, text, optional): Upload photo 3.
-* **Upload 4** (`graham_cracker_upload_photo_4`, text, optional): Upload photo 4.
-* **Upload 5** (`graham_cracker_upload_photo_5`, text, optional): Upload photo 5.
+### Your Name (1)
+* **Your Name**: Enter your full name so judges can credit your rating.
+* *This field is required.*
+
+### Team Name (2)
+* **Team Name**: Enter the name of the team that built the structure you are rating.
+* *This field is required.*
+
+### Structure Name (3)
+* **Structure Name**: The name your team gave the structure, if it has one. Optional.
+
+### Photo of the Structure (4)
+* **Photo of the Structure**: Paste a link to a photo of the finished structure so judges can inspect it after the event. Optional.
+
+### Structure Rating (5)
+* **Structure Rating**: Score the structure from 1 (collapsed or very wobbly) to 5 (stood tall and stable).
+* *This field is required.*
+
+### Challenge Difficulty (6)
+* **Challenge Difficulty**: Score how hard the challenge was from 1 (easy) to 5 (very difficult).
+* *This field is required.*
+
+### Skill Level (7)
+* **Skill Level**: Select how experienced your team was before this challenge. Optional, but it helps judges compare builds fairly.
+
+### What Worked Well (8)
+* **What Worked Well**: Describe what your team did well — a clever base, good load distribution, or smooth teamwork.
+* *This field is required.*
+
+### What Would You Improve (9)
+* **What Would You Improve**: Anything you would change about your build or your team's approach. Optional.
+
+### Challenge Organizer (10)
+* **Challenge Organizer**: Select who ran the challenge: a teacher, student leader, parent volunteer, or other.
+* *This field is required.*
+
+## Before Publishing
+Review these points before you share this survey:
+
+- Decide what happens to the numeric ratings — if judges combine them into a final score, set the scoring rule before the event and state it when you present the survey.
+- Photo links can contain personal content; ask teams to share only photos of their structures, not of themselves or other people.
+- Keep ratings anonymous if students are rating their classmates' work, so results stay fair.
+- If you use this in a classroom or camp, check that the activity and survey follow your organization's permission and privacy rules.
+- Adjust the options under Skill Level if your group's mix of experience is different from the defaults.

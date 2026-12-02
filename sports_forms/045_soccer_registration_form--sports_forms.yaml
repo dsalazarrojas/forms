@@ -1,194 +1,219 @@
 inputSchema:
   type: object
   properties:
-    title: soccer_registration_form
+    title: Soccer Club Player Registration Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: player_first_name
+      label: Player First Name
+      hint: Legal first name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 3
-      name: phone
-      label: Phone
-      hint: null
+      name: player_last_name
+      label: Player Last Name
+      hint: Legal last name
       type: text
       options: []
-      required: false
-    - id: 4
-      name: birth_date
-      label: Birth Date
-      hint: null
+      required: true
+    - id: 3
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to place the player in the correct age division
       type: date
       options: []
-      required: false
-    - id: 5
-      name: registration_number
-      label: Registration Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Adult
-      - Junior
-      - Youth
-      - Senior
       required: true
-    - id: 7
+    - id: 4
+      name: gender
+      label: Gender
+      hint: Select the player's gender
+      type: select_one
+      options:
+      - Female
+      - Male
+      - Non-binary
+      - Prefer not to say
+      required: true
+    - id: 5
+      name: age_group
+      label: Age Group
+      hint: Select the division you are registering for
+      type: select_one
+      options:
+      - U8 (ages 6-7)
+      - U10 (ages 8-9)
+      - U12 (ages 10-11)
+      - U14 (ages 12-13)
+      - U16 (ages 14-15)
+      - U19 (ages 16-18)
+      - Adult (18+)
+      required: true
+    - id: 6
       name: position
-      label: Position
-      hint: null
+      label: Preferred Position
+      hint: Select the position the player prefers, if known
       type: select_one
       options:
       - Goalkeeper
       - Defender
       - Midfielder
       - Forward
+      - No preference
+      required: true
+    - id: 7
+      name: email
+      label: Parent or Guardian Email
+      hint: Primary email for club communications
+      type: email
+      options: []
       required: true
     - id: 8
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: phone
+      label: Parent or Guardian Phone
+      hint: Primary contact number
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: address
+      label: Home Address
+      hint: Street address
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: city
+      label: City
+      hint: City of residence
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: state
+      label: State
+      hint: State or province of residence
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: zip_code
+      label: ZIP Code
+      hint: Home ZIP code
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: jersey_size
+      label: Jersey Size
+      hint: Select the jersey size for the season
       type: select_one
       options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 10
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: output_file_name
-      label: Output File Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: form_id_hint
-      label: Form Id Hint
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Youth Small
+      - Youth Medium
+      - Youth Large
+      - Adult Small
+      - Adult Medium
+      - Adult Large
+      - Adult XL
+      - Adult XXL
+      required: true
     - id: 14
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
+      name: previous_seasons
+      label: Previous Seasons Played
+      hint: Number of prior seasons with this club or another
+      type: select_one
+      options:
+      - None (new player)
+      - 1 season
+      - 2 seasons
+      - 3 or more seasons
       required: false
     - id: 15
-      name: category_2
-      label: Category 2
-      hint: null
-      type: select_multiple
-      options:
-      - Sports Forms
-      - other
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Full name of the emergency contact
+      type: text
+      options: []
       required: true
     - id: 16
-      name: form_title
-      label: Form Title
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number reachable during practice and games
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: assigned_tool_2
-      label: Assigned Tool 2
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 18
-      name: form_description
-      label: Form Description
-      hint: null
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Relationship to the player
       type: text
       options: []
-      required: false
+      required: true
+    - id: 18
+      name: medical_conditions
+      label: Medical Conditions
+      hint: List conditions the coach should know about, or None
+      type: text
+      options: []
+      required: true
     - id: 19
-      name: form_id_2
-      label: Form Id 2
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List allergies, including food and insect, or None
       type: text
       options: []
       required: false
     - id: 20
-      name: form_id_hint_2
-      label: Form Id Hint 2
-      hint: null
+      name: medication
+      label: Medication
+      hint: Medication the player takes on game days, or None
       type: text
       options: []
       required: false
     - id: 21
-      name: output_file_2
-      label: Output File 2
-      hint: null
+      name: insurance_provider
+      label: Insurance Provider
+      hint: Health insurance company name
       type: text
       options: []
-      required: false
+      required: true
     - id: 22
-      name: output_file_name_2
-      label: Output File Name 2
-      hint: null
+      name: insurance_policy_number
+      label: Insurance Policy Number
+      hint: Policy number, if you are willing to provide it
       type: text
       options: []
       required: false
     - id: 23
-      name: form_file_id
-      label: Form File ID
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: photo_consent
+      label: Photo Consent
+      hint: May the club use photos of the player in team and club materials?
+      type: select_one
+      options:
+      - Yes, I consent to photos
+      - No, please do not use photos
+      required: true
     - id: 24
-      name: assigned_form_id
-      label: Assigned Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: liability_acknowledgment
+      label: Liability Acknowledgment
+      hint: I understand that soccer involves risk of injury and I accept it
+      type: select_one
+      options:
+      - I agree
+      - I do not agree
+      required: true
     - id: 25
-      name: form_file
-      label: Form File
-      hint: null
+      name: guardian_signature
+      label: Parent or Guardian Signature
+      hint: Type your full name as the responsible adult's signature
       type: text
       options: []
-      required: false
+      required: true
+    - id: 26
+      name: signature_date
+      label: Date Signed
+      hint: Today's date
+      type: date
+      options: []
+      required: true

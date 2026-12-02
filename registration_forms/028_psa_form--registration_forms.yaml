@@ -1,282 +1,263 @@
 inputSchema:
   type: object
   properties:
-    title: Psa Form
+    title: Child School Registration Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
-      type: text
+      name: registration_intro
+      label: Child Registration
+      hint: Register one or more children at the school. Complete the parent or guardian section once, then add each child, then confirm the consents.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: The full name of the parent or guardian completing this registration.
       type: text
       options: []
       required: true
     - id: 3
-      name: date_of_birth
-      label: Date Of Birth
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 4
-      name: age
-      label: Age
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: email
-      label: Email
-      hint: null
+      name: parent_email
+      label: Parent or Guardian Email
+      hint: Email address for school communications about this registration.
       type: email
       options: []
       required: true
+    - id: 4
+      name: parent_phone
+      label: Parent or Guardian Phone
+      hint: Best phone number to reach the parent or guardian.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: parent_address
+      label: Parent or Guardian Address
+      hint: Home address used for school records and mailings.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Name of the person the school should contact in an emergency, if different from the parent or guardian.
+      type: text
+      options: []
+      required: false
     - id: 7
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for the emergency contact.
       type: text
       options: []
       required: false
     - id: 8
-      name: parent_name
-      label: Parent Name
-      hint: null
+      name: child_1_first_name
+      label: Child 1 - First Name
+      hint: First name of the first child being registered.
       type: text
       options: []
       required: true
     - id: 9
-      name: medical_declaration
-      label: Media Declaration
-      hint: null
+      name: child_1_last_name
+      label: Child 1 - Last Name
+      hint: Last name of the first child being registered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: terms_and_conditions
-      label: Terms And Conditions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: parent_agreement
-      label: Parent Agreement
-      hint: null
-      type: select_one
-      options:
-      - I confirm that the information I have entered is correct
-      - I do not confirm the information I have entered
-      required: true
-    - id: 12
-      name: add_another
-      label: Add Another
-      hint: null
-      type: select_multiple
-      options:
-      - Add another kid
-      - No more kids to add
-      required: false
-    - id: 13
-      name: kid_1_first_name
-      label: Kid 1 First Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: kid_1_last_name
-      label: Kid 1 Last Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: kid_1_date_of_birth
-      label: Kid 1 Date Of Birth
-      hint: null
+      name: child_1_date_of_birth
+      label: Child 1 - Date of Birth
+      hint: The first child's date of birth.
       type: date
       options: []
       required: true
-    - id: 16
-      name: kid_1_age
-      label: Kid 1 Age
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 17
-      name: kid_1_contact_number
-      label: Kid 1 Contact Number
-      hint: null
+    - id: 11
+      name: child_1_grade
+      label: Child 1 - Grade or Class
+      hint: The grade or class the first child is registering for.
       type: text
       options: []
       required: true
-    - id: 18
-      name: kid_1_email
-      label: Kid 1 Email
-      hint: null
-      type: email
+    - id: 12
+      name: child_1_medical_conditions
+      label: Child 1 - Medical Conditions
+      hint: Allergies, conditions, or medication needs the school should know about. Leave blank if none.
+      type: text
       options: []
-      required: true
+      required: false
+    - id: 13
+      name: child_2_first_name
+      label: Child 2 - First Name
+      hint: First name of the second child being registered, if any.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: child_2_last_name
+      label: Child 2 - Last Name
+      hint: Last name of the second child being registered, if any.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: child_2_date_of_birth
+      label: Child 2 - Date of Birth
+      hint: The second child's date of birth, if registering a second child.
+      type: date
+      options: []
+      required: false
+    - id: 16
+      name: child_2_grade
+      label: Child 2 - Grade or Class
+      hint: The grade or class the second child is registering for.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: child_2_medical_conditions
+      label: Child 2 - Medical Conditions
+      hint: Allergies, conditions, or medication needs for the second child. Leave blank if none.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: child_3_first_name
+      label: Child 3 - First Name
+      hint: First name of the third child being registered, if any.
+      type: text
+      options: []
+      required: false
     - id: 19
-      name: kid_1_medical_conditions
-      label: Kid 1 Medical Conditions
-      hint: null
+      name: child_3_last_name
+      label: Child 3 - Last Name
+      hint: Last name of the third child being registered, if any.
       type: text
       options: []
       required: false
     - id: 20
-      name: kid_2_first_name
-      label: Kid 2 First Name
-      hint: null
-      type: text
+      name: child_3_date_of_birth
+      label: Child 3 - Date of Birth
+      hint: The third child's date of birth, if registering a third child.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 21
-      name: kid_2_last_name
-      label: Kid 2 Last Name
-      hint: null
+      name: child_3_grade
+      label: Child 3 - Grade or Class
+      hint: The grade or class the third child is registering for.
       type: text
       options: []
-      required: true
+      required: false
     - id: 22
-      name: kid_2_date_of_birth
-      label: Kid 2 Date Of Birth
-      hint: null
-      type: date
+      name: child_3_medical_conditions
+      label: Child 3 - Medical Conditions
+      hint: Allergies, conditions, or medication needs for the third child. Leave blank if none.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 23
-      name: kid_2_age
-      label: Kid 2 Age
-      hint: null
-      type: number
+      name: child_4_first_name
+      label: Child 4 - First Name
+      hint: First name of the fourth child being registered, if any.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 24
-      name: kid_2_contact_number
-      label: Kid 2 Contact Number
-      hint: null
+      name: child_4_last_name
+      label: Child 4 - Last Name
+      hint: Last name of the fourth child being registered, if any.
       type: text
       options: []
-      required: true
+      required: false
     - id: 25
-      name: kid_3_first_name
-      label: Kid 3 First Name
-      hint: null
-      type: text
+      name: child_4_date_of_birth
+      label: Child 4 - Date of Birth
+      hint: The fourth child's date of birth, if registering a fourth child.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 26
-      name: kid_3_last_name
-      label: Kid 3 Last Name
-      hint: null
+      name: child_4_grade
+      label: Child 4 - Grade or Class
+      hint: The grade or class the fourth child is registering for.
       type: text
       options: []
-      required: true
+      required: false
     - id: 27
-      name: kid_3_date_of_birth
-      label: Kid 3 Date Of Birth
-      hint: null
-      type: date
+      name: child_4_medical_conditions
+      label: Child 4 - Medical Conditions
+      hint: Allergies, conditions, or medication needs for the fourth child. Leave blank if none.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 28
-      name: kid_3_age
-      label: Kid 3 Age
-      hint: null
-      type: number
+      name: child_5_first_name
+      label: Child 5 - First Name
+      hint: First name of the fifth child being registered, if any.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 29
-      name: kid_3_contact_number
-      label: Kid 3 Contact Number
-      hint: null
+      name: child_5_last_name
+      label: Child 5 - Last Name
+      hint: Last name of the fifth child being registered, if any.
       type: text
       options: []
-      required: true
+      required: false
     - id: 30
-      name: kid_4_first_name
-      label: Kid 4 First Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 31
-      name: kid_4_last_name
-      label: Kid 4 Last Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 32
-      name: kid_4_date_of_birth
-      label: Kid 4 Date Of Birth
-      hint: null
+      name: child_5_date_of_birth
+      label: Child 5 - Date of Birth
+      hint: The fifth child's date of birth, if registering a fifth child.
       type: date
       options: []
-      required: true
-    - id: 33
-      name: kid_4_age
-      label: Kid 4 Age
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 34
-      name: kid_4_contact_number
-      label: Kid 4 Contact Number
-      hint: null
+      required: false
+    - id: 31
+      name: child_5_grade
+      label: Child 5 - Grade or Class
+      hint: The grade or class the fifth child is registering for.
       type: text
       options: []
+      required: false
+    - id: 32
+      name: child_5_medical_conditions
+      label: Child 5 - Medical Conditions
+      hint: Allergies, conditions, or medication needs for the fifth child. Leave blank if none.
+      type: text
+      options: []
+      required: false
+    - id: 33
+      name: consents_note
+      label: Consents and Declarations
+      hint: Read the statements below and answer for each child being registered.
+      type: note
+      options: []
+      required: false
+    - id: 34
+      name: media_consent
+      label: Consent to Photo and Media Use
+      hint: Whether the school may use photos or recordings of the children in school materials.
+      type: select_one
+      options:
+      - Yes, I consent
+      - No, I do not consent
       required: true
     - id: 35
-      name: kid_5_first_name
-      label: Kid 5 First Name
-      hint: null
-      type: text
-      options: []
+      name: terms_acceptance
+      label: Acceptance of School Terms
+      hint: Acknowledges that you have read and accept the school's registration terms and conditions.
+      type: select_one
+      options:
+      - Yes, I accept
+      - No, I do not accept
       required: true
     - id: 36
-      name: kid_5_last_name
-      label: Kid 5 Last Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 37
-      name: kid_5_date_of_birth
-      label: Kid 5 Date Of Birth
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 38
-      name: kid_5_age
-      label: Kid 5 Age
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 39
-      name: kid_5_contact_number
-      label: Kid 5 Contact Number
-      hint: null
-      type: text
-      options: []
+      name: parent_agreement
+      label: Parent or Guardian Agreement
+      hint: Confirms that the information provided is accurate to the best of your knowledge.
+      type: select_one
+      options:
+      - Yes, I confirm the information is accurate
+      - No, I do not confirm
       required: true

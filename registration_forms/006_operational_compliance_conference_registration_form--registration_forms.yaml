@@ -12,47 +12,94 @@
 inputSchema:
   type: object
   properties:
-    title: operational_compliance_conference_registration_form
+    title: Operational Compliance Conference Registration
     pages:
     - id: 1
-      name: registration_form
-      label: Registration Form
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your given name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_info_form
-      label: Participant Information
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Your surname
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: payment_details_form
-      label: Payment Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We'll send your confirmation and conference updates here
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: session_preferences
-      label: Session Preferences
-      hint: null
+      name: organization
+      label: Organization or Company
+      hint: The organization you are attending on behalf of
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: participant_info_form
-      label: Participant Information
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your current role or title
       type: text
       options: []
       required: false
     - id: 6
-      name: payment_details
-      label: Payment Details
-      hint: null
+      name: registration_type
+      label: Registration Type
+      hint: Choose the registration option that fits you
+      type: select_one
+      options:
+      - Full Conference
+      - Single Day
+      - Virtual Attendee
+      - Student
+      required: true
+    - id: 7
+      name: session_track
+      label: Preferred Session Track
+      hint: Pick the track you'd like to follow
+      type: select_one
+      options:
+      - Operational Risk
+      - Regulatory Compliance
+      - Audit and Internal Controls
+      - Data Privacy and Security
+      required: true
+    - id: 8
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Let us know about any dietary needs for conference meals
       type: text
       options: []
       required: false
+    - id: 9
+      name: accommodation_needed
+      label: Do you need hotel accommodation?
+      hint: Select yes if you'd like help booking a room
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: false
+    - id: 10
+      name: special_requests
+      label: Special Requests or Accessibility Needs
+      hint: Any accommodations, such as wheelchair access or sign language interpretation
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: payment_consent
+      label: Do you agree to the registration fee and payment terms?
+      hint: Confirm you accept the fee for your registration type and agree to pay
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: true

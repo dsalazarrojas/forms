@@ -1,198 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: legalConsultationIntakeForm
+    title: Legal Consultation Intake Form
     pages:
     - id: 1
-      name: clientinfo
-      label: Client Info
-      hint: null
+      name: client_name
+      label: Full name
+      hint: Enter your first and last name so our office can identify you when you arrive or call.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: casedetails
-      label: case_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: legalspecialization
-      label: legal_specialization
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: contactinfo
-      label: contact_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: caseobjective
-      label: case_objective
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: casestatus
-      label: case_status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: contactmethod
-      label: contact_method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 8
-      name: contactperson
-      label: contact_person
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: casetype
-      label: case_type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: contactnumber
-      label: contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: contactemail
-      label: contact_email
-      hint: null
+      name: client_email
+      label: Email address
+      hint: We will use this to confirm your consultation and send you any documents you request.
       type: email
       options: []
-      required: false
-    - id: 12
-      name: casenotes
-      label: case_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: casepriority
-      label: case_priority
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: casedescription
-      label: case_description
-      hint: null
+      required: true
+    - id: 3
+      name: client_phone
+      label: Phone number
+      hint: Enter the phone number where you can be reached about your consultation.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: assignedlawyer
-      label: assigned_lawyer
-      hint: null
+      required: true
+    - id: 4
+      name: preferred_contact
+      label: Preferred contact method
+      hint: Choose how you would like our office to reach you.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Text Message
+      required: true
+    - id: 5
+      name: legal_area
+      label: Area of law
+      hint: Select the area of law that best matches your situation so we can match you with the right attorney.
+      type: select_one
+      options:
+      - Family Law
+      - Criminal Defense
+      - Personal Injury
+      - Employment Law
+      - Real Estate
+      - Estate Planning
+      - Business Law
+      - Immigration
+      - Other
+      required: true
+    - id: 6
+      name: matter_stage
+      label: Where is your matter now?
+      hint: Tell us whether this is a new concern, an ongoing case, or a general question.
+      type: select_one
+      options:
+      - New matter - I have not spoken to anyone yet
+      - Ongoing matter - I am already working with someone
+      - Just researching - I have a general question
+      - Other
+      required: true
+    - id: 7
+      name: case_description
+      label: Tell us about your matter
+      hint: Briefly describe your situation in your own words. Do not share passwords or account numbers here - you can share sensitive details later with your attorney.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: intakedate
-      label: intake_date
-      hint: null
+      required: true
+    - id: 8
+      name: urgency
+      label: How soon do you need help?
+      hint: Choose how urgent your matter is so we can schedule you appropriately.
+      type: select_one
+      options:
+      - Urgent - I need to speak with someone this week
+      - Within the next few weeks
+      - Just planning ahead
+      required: true
+    - id: 9
+      name: preferred_date
+      label: Preferred consultation date
+      hint: Pick a date that works best for your consultation. We will confirm availability with you.
       type: date
       options: []
       required: false
-    - id: 17
-      name: intaketime
-      label: intake_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: intakelocation
-      label: intake_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: casefilenumber
-      label: case_file_number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: casestatus
-      label: case_status
-      hint: null
+    - id: 10
+      name: preferred_time
+      label: Preferred time of day
+      hint: Select the time of day that works best for your consultation.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Morning (8am - 12pm)
+      - Afternoon (12pm - 5pm)
+      - Evening (5pm - 8pm)
       required: false
-    - id: 21
-      name: casefile
-      label: case_file
-      hint: null
-      type: text
-      options: []
+    - id: 11
+      name: how_did_you_hear
+      label: How did you hear about us?
+      hint: Tell us how you found our office so we can understand what works best.
+      type: select_one
+      options:
+      - Online search
+      - Referral
+      - Website
+      - Social Media
+      - Other
       required: false
-    - id: 22
-      name: casepriority
-      label: case_priority
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: assignedlawyername
-      label: assigned_lawyer_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: assignedparalegal
-      label: assigned_paralegal
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
+    - id: 12
+      name: consent_to_contact
+      label: May we contact you about your matter?
+      hint: Confirm you are giving our office permission to reach out using the contact details you provided.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

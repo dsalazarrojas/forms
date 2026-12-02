@@ -1,67 +1,88 @@
-# **employee_performance_reward_system_evaluation_form - Help Guide**
+# Employee Performance and Reward Evaluation Form - Help Guide
+## Purpose
+This form records a manager's evaluation of an employee's performance and any recommended reward. It is completed by a manager or reviewer and reviewed by HR before any reward decision is final. It captures the employee and reviewer identity, the evaluation period and methods, a performance rating, strengths and improvement areas, a reward recommendation, and approval status.
 
-## **Purpose**
+## How To Complete This Form
+To complete this form, follow these steps:
 
-This form is used to evaluate employee performance and reward systems, enabling managers to track and assess employee progress, provide constructive feedback, and make informed decisions for employee growth and development. The form is designed to guide users through a structured evaluation process, ensuring consistency and fairness.
+1. Enter the **Employee Name**, optionally the **Employee ID** and **Department**, and the **Reviewer Name**.
+2. Select the **Evaluation Period** and the **Overall Performance Rating**.
+3. Optionally select the **Evaluation Methods Used** and describe **Strengths** and **Areas for Improvement**.
+4. Select a **Reward Recommendation**.
+5. Add written feedback in **Evaluation Comments** and describe **Next Steps**.
+6. Select the **Review Date** and set the **Approval Status**, then submit for HR review.
 
-## **How To Complete This Form**
+## Field-by-Field Explanation
+- **Employee Name**: Enter the name of the employee being evaluated.
+  * Required: true
+  * Type: text
+  * Explanation: Identifies whose evaluation this is.
+- **Employee ID**: Optional. Enter the employee's personnel ID if one is assigned.
+  * Required: false
+  * Type: text
+  * Explanation: Links the evaluation to the personnel record.
+- **Department**: Optional. Enter the employee's department or team.
+  * Required: false
+  * Type: text
+  * Explanation: Provides context and supports reporting by team.
+- **Reviewer Name**: Enter the name of the manager or reviewer completing the evaluation.
+  * Required: true
+  * Type: text
+  * Explanation: Attributes the evaluation to the responsible reviewer.
+- **Evaluation Period**: Select the period this evaluation covers.
+  * Required: true
+  * Type: select_one
+  * Options: Quarterly, Semi-Annual, Annual
+  * Explanation: Defines the time frame the rating applies to.
+- **Overall Performance Rating**: Select the rating that best reflects the employee's overall performance this period.
+  * Required: true
+  * Type: select_one
+  * Options: Exceeds Expectations, Meets Expectations, Partially Meets Expectations, Below Expectations
+  * Explanation: The summary rating used in HR decisions.
+- **Evaluation Methods Used**: Select all methods that contributed to this evaluation.
+  * Required: false
+  * Type: select_multiple
+  * Options: Manager Review, Self-Review, Peer Review, Client or Stakeholder Feedback
+  * Explanation: Documents the basis for the rating.
+- **Strengths**: Optional. Describe the employee's strengths demonstrated during this period.
+  * Required: false
+  * Type: text
+  * Explanation: Provides examples that support the rating.
+- **Areas for Improvement**: Optional. Describe areas where the employee can grow.
+  * Required: false
+  * Type: text
+  * Explanation: Informs development conversations and plans.
+- **Reward Recommendation**: Select the reward or recognition recommended, if any.
+  * Required: true
+  * Type: select_one
+  * Options: Bonus, Recognition Award, Promotion Consideration, No Reward, Other
+  * Explanation: The recommended reward for HR to review and approve.
+- **Evaluation Comments**: Optional. Provide written feedback to support the rating and recommendation.
+  * Required: false
+  * Type: text
+  * Explanation: Detailed feedback that explains the rating.
+- **Next Steps**: Optional. Describe follow-up actions, such as a development plan or meeting.
+  * Required: false
+  * Type: text
+  * Explanation: Agreed actions to carry forward.
+- **Review Date**: Select the date the evaluation was completed.
+  * Required: true
+  * Type: date
+  * Explanation: Dates the evaluation for records and cycle tracking.
+- **Approval Status**: Select the approval status of this evaluation.
+  * Required: false
+  * Type: select_one
+  * Options: Pending Approval, Approved, Returned for Revision
+  * Explanation: Tracks where the evaluation is in the review workflow.
 
-1. **Page 1:** Start by filling out page 1 of the form, which includes basic employee information and performance criteria.
-2. **Page 2-4:** Progress through pages 2-4, which cover performance evaluation and reward systems, including evaluation method, frequency, and outcome.
-3. **Page 5:** Complete page 5 to record the final evaluation and comments.
-4. **Submission:** Once you've filled out all pages, review your answers and submit the form for review and approval.
+## Before Publishing
+- A reward recommendation on this form is a proposal, not a guarantee. Make clear that bonuses or rewards take effect only after HR and management approval.
+- State who reviews submissions and how an employee can view or contest the evaluation before a reward decision is finalized.
+- Keep evaluations confidential and restrict who can submit and view them; performance data is sensitive employee information.
+- Be consistent: evaluations should follow the organization's performance-review process and rating definitions so ratings are comparable across teams.
+- Do not imply that a rating or reward recommendation constitutes a legal or contractual entitlement.
 
-## **Field-by-Field Explanation**
-
-* **1. Employee Performance Reward System Evaluation Form Page 1**
-	+ **employee_performance_reward_system_evaluation_form_page_1_label** (`employee_performance_reward_system_evaluation_form_page_1_label`): This is the label for page 1 of the form. Please fill out the relevant information for your employee evaluation.
-* **2. Performance Criteria**
-	+ **performance_criteria_label** (`performance_criteria_label`): Select one of three performance criteria to evaluate the employee's performance.
-* **3. Evaluation Period**
-	+ **evaluation_period_label** (`evaluation_period_label`): Select the evaluation period for the employee's performance.
-* **4. Employee Performance Reward System Evaluation Form Page 2**
-	+ **employee_performance_reward_system_evaluation_form_page_2_label** (`employee_performance_reward_system_evaluation_form_page_2_label`): This is the label for page 2 of the form. Please fill out the relevant information for your employee evaluation.
-* **5. Rewards**
-	+ **rewards_label** (`rewards_label`): Select one of three reward options for the employee.
-* **6. Evaluation Method**
-	+ **evaluation_method_label** (`evaluation_method_label`): Select the evaluation method for the employee's performance.
-* **7. Evaluation Frequency**
-	+ **evaluation_frequency_label** (`evaluation_frequency_label`): Select the evaluation frequency for the employee's performance.
-* **8. Employee Performance Reward System Evaluation Form Page 3**
-	+ **employee_performance_reward_system_evaluation_form_page_3_label** (`employee_performance_reward_system_evaluation_form_page_3_label`): This is the label for page 3 of the form. Please fill out the relevant information for your employee evaluation.
-* **9. Review Process**
-	+ **review_process_label** (`review_process_label`): Fill out the review process for the employee evaluation.
-* **10. Evaluation Outcome**
-	+ **evaluation_outcome_label** (`evaluation_outcome_label`): Select one of three evaluation outcomes for the employee.
-* **11. Evaluation Comment**
-	+ **evaluation_comment_label** (`evaluation_comment_label`): Provide comments for the employee evaluation.
-* **12. Employee Performance Reward System Evaluation Form Page 4**
-	+ **employee_performance_reward_system_evaluation_form_page_4_label** (`employee_performance_reward_system_evaluation_form_page_4_label`): This is the label for page 4 of the form. Please fill out the relevant information for your employee evaluation.
-* **13. Final Evaluation**
-	+ **final_evaluation_label** (`final_evaluation_label`): This is the final evaluation for the employee.
-* **14. Evaluation Result**
-	+ **evaluation_result_label** (`evaluation_result_label`): Select one of three evaluation results for the employee.
-* **15. Next Steps**
-	+ **next_steps_label** (`next_steps_label`): Fill out the next steps for the employee evaluation.
-* **16. Evaluation Status**
-	+ **evaluation_status_label** (`evaluation_status_label`): Select one of three evaluation status options.
-* **17. Review Date**
-	+ **review_date_label** (`review_date_label`): Fill out the review date.
-* **18. Reviewed By**
-	+ **reviewed_by_label** (`reviewed_by_label`): Select one of three options for who reviewed the employee.
-* **19. Submitted By**
-	+ **submitted_by_label** (`submitted_by_label`): Select one of three options for who submitted the form.
-* **20. Submitted Date**
-	+ **submitted_date_label** (`submitted_date_label`): Fill out the submitted date.
-* **21. Submitted Time**
-	+ **submitted_time_label** (`submitted_time_label`): Fill out the submitted time.
-* **22. Submission Status**
-	+ **submission_status_label** (`submission_status_label`): Select one of three submission status options.
-* **23. Review Status**
-	+ **review_status_label** (`review_status_label`): Select one of three review status options.
-* **24. Approval Status**
-	+ **approval_status_label** (`approval_status_label`): Select one of three approval status options.
-* **25. Final Status**
-	+ **final_status_label** (`final_status_label`): This is the final status for the employee evaluation.
-
-Note: The above explanations are based on the provided YAML file and the best-effort interpretation of each field's label and type. If any field's label is unclear or missing, the explanation is provided based on the field type and available information.
+## Tips
+- Provide concrete examples in **Strengths** and **Areas for Improvement** so the rating is easy to justify.
+- Set the **Approval Status** to Pending Approval until HR confirms the result.
+- Discuss the evaluation with the employee before finalizing where your process requires it.

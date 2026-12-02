@@ -1,88 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: it_service_ticket_form
+    title: IT Service Ticket Form
     pages:
     - id: 1
-      name: description
-      label: description
-      hint: null
+      name: full_name
+      label: Your Name
+      hint: Enter your full name so the IT team knows who to contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - IT Forms
-      - Other
+      name: email
+      label: Work Email
+      hint: Enter your work email address so we can send you ticket updates.
+      type: email
+      options: []
       required: true
     - id: 3
-      name: priority
-      label: priority
-      hint: null
-      type: number
+      name: department
+      label: Department
+      hint: Optional. Enter the department or team you belong to.
+      type: text
       options: []
       required: false
     - id: 4
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other option
+      name: subject
+      label: Issue Subject
+      hint: Enter a short summary of the problem or request.
+      type: text
+      options: []
       required: true
     - id: 5
-      name: due_date
-      label: due_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: created_at
-      label: created_at
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: description_details
-      label: description_details
-      hint: null
+      name: issue_description
+      label: Description of the Issue
+      hint: Describe what happened, what you were doing, and any error messages you saw.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: status
-      label: status
-      hint: null
+      required: true
+    - id: 6
+      name: category
+      label: Category
+      hint: Select the category that best matches your issue or request.
       type: select_one
       options:
-      - Open
-      - Closed
+      - Hardware
+      - Software
+      - Network
+      - Account Access
+      - Email
+      - Other
       required: true
-    - id: 9
-      name: description
-      label: description
-      hint: null
+    - id: 7
+      name: priority
+      label: Priority
+      hint: Select how urgent this issue is for your work.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Urgent
+      required: true
+    - id: 8
+      name: location
+      label: Work Location
+      hint: Optional. Enter your desk number, floor, or site so we can find you or your equipment.
       type: text
+      options: []
+      required: false
+    - id: 9
+      name: requested_resolution_date
+      label: Requested Resolution Date
+      hint: Optional. Select a date by which you would like the issue resolved.
+      type: date
       options: []
       required: false
     - id: 10
       name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: resolution
-      label: resolution
-      hint: null
+      label: Additional Notes
+      hint: Optional. Add any extra context, such as steps already tried or who is affected.
       type: text
       options: []
       required: false

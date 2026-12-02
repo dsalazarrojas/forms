@@ -46,7 +46,13 @@ This form is designed to collect medical history information from patients befor
     *   **Tobacco Use** (tobacco_use): Do you use tobacco products?
     *   **Alcohol Consumption** (alcohol_consumption): How often do you consume alcohol?
     *   **Information Accuracy** (information_accuracy): I certify that all information provided is accurate.
-    *   **Patient Signature** (patient_signature): Type your full legal name as signature.
-    *   **Signature Date** (signature_date): Date of signing.
+*   **Patient Signature** (patient_signature): Type your full legal name as signature.
+*   **Signature Date** (signature_date): Date of signing.
 
-This guide is designed to provide a clear understanding of the form and its requirements. Please read the form carefully and answer all questions accurately. If you have any questions, don't hesitate to ask for clarification.
+### Before Publishing
+
+*   **Have a licensed clinician review the form**: Botulinum toxin injections are medical procedures. Confirm that this history form is reviewed and approved by the licensed medical professional who oversees treatments at your salon before you ask patients to complete it.
+*   **Never claim the form guarantees safety**: This form collects information for screening — it does not make an injection risk-free and it is not a substitute for a clinician's assessment. Avoid language on your site suggesting that filling out the form certifies the procedure as safe or appropriate for every patient.
+*   **Screen responses before booking treatment**: Assign a staff member to review every submission for contraindications (neuromuscular disorders, pregnancy, allergies to botulinum toxin, blood thinners, recent antibiotics) and require a clinician's approval before the patient is treated, rather than letting an automated system approve anyone who submits.
+*   **Protect the medical data**: This form collects sensitive health information (conditions, medications, pregnancy status, allergies). Store completed forms securely and restrict access to staff who need it to treat the patient, consistent with your organization's privacy practices.
+*   **Verify injection authorization matches your state rules**: Whether a salon or med-spa may administer botulinum toxin and who must perform the injection varies by jurisdiction. Confirm that your business is permitted to offer the service before putting this form in front of patients.

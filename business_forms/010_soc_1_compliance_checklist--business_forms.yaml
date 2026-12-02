@@ -1,96 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: soc-1-compliance-checklist
+    title: SOC 1 Compliance Readiness Checklist
     pages:
     - id: 1
       name: assessment_date
       label: Assessment Date
-      hint: null
+      hint: Select the date this readiness review was performed
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: risk_assessment
-      label: Risk Assessment
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Enter the name of the person completing the checklist
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: audit_finding
-      label: Audit Finding
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: system_or_service
+      label: System or Service in Scope
+      hint: Enter the system, application, or business process covered by this SOC 1 review
+      type: text
+      options: []
+      required: true
     - id: 4
       name: control_environment
-      label: Control Environment
-      hint: null
+      label: Control Environment Description
+      hint: Briefly describe the organizational structure and tone at the top for this service
       type: text
       options: []
       required: false
     - id: 5
-      name: audit_finding_1
-      label: Audit Finding 1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: audit_findings
-      label: Audit Findings
-      hint: null
+      name: control_objective
+      label: Control Objective
+      hint: Enter the specific control objective being assessed
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: control_activity
+      label: Control Activity
+      hint: Describe the actual control performed such as reconciliation, approval, or access review
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: risk_assessment_1
-      label: Risk Assessment 1
-      hint: null
+      name: control_owner
+      label: Control Owner
+      hint: Enter the person or role accountable for operating this control
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: control_frequency
+      label: Control Frequency
+      hint: How often is this control performed
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: risk_assessment_2
-      label: Risk Assessment 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Daily
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Annually
+      required: true
     - id: 9
-      name: risk_assessment_3
-      label: Risk Assessment 3
-      hint: null
+      name: operating_effectiveness
+      label: Operating Effectiveness
+      hint: Select your assessment of how the control operated during the period
+      type: select_one
+      options:
+      - Operating Effectively
+      - Operating With Exceptions
+      - Not Operating
+      - Not Tested
+      required: true
+    - id: 10
+      name: evidence_available
+      label: Evidence Available
+      hint: Indicate what evidence supports this assessment
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: risk_assessments
-      label: Risk Assessments
-      hint: null
-      type: text
-      options: []
+      - Policy or Procedure Document
+      - System Report or Log
+      - Signed Approval or Ticket
+      - Reconciliation File
+      - No Evidence Yet
       required: false
     - id: 11
-      name: assessment_1
-      label: Assessment 1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: findings
+      label: Findings and Gaps
+      hint: Describe any exceptions, gaps, or improvement items identified
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: remediation_plan
+      label: Remediation Plan
+      hint: Enter the planned action, owner, and target date for any gaps noted above
+      type: text
+      options: []
       required: false

@@ -1,78 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: premier_covid_testing_form
+    title: COVID-19 Testing Registration Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Enter the full name of the person being tested.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: patient_dob
+      label: Date of Birth
+      hint: Enter the patient's date of birth so the record can be matched correctly.
+      type: date
+      options: []
+      required: true
     - id: 3
       name: patient_phone
-      label: Patient Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where the testing site can reach you with the result.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: sample_type
-      label: Sample Type
-      hint: null
-      type: select_one
-      options:
-      - Blood
-      - Saliva
-      - Nose
-      required: false
+      name: patient_address
+      label: Home Address
+      hint: Enter the address where you can be reached.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: sample_collection_date
-      label: Sample Collection Date
-      hint: null
-      type: date
+      name: medical_clinic
+      label: Referring Clinic or Provider
+      hint: Optional. Enter the clinic or provider who referred you for testing, if any.
+      type: text
       options: []
       required: false
     - id: 6
-      name: sample_collection_time
+      name: sample_type
+      label: Sample Type
+      hint: Select the type of sample being collected.
+      type: select_one
+      options:
+      - Nasal swab
+      - Saliva
+      - Blood
+      required: true
+    - id: 7
+      name: collection_date
+      label: Sample Collection Date
+      hint: Select the date the sample is collected.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: collection_time
       label: Sample Collection Time
-      hint: null
+      hint: Select the time the sample is collected.
       type: time
       options: []
-      required: false
-    - id: 7
-      name: patient_address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: medical_clinic
-      label: Medical Clinic
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 9
-      name: test_result
-      label: Test Result
-      hint: null
-      type: text
-      options: []
+      name: symptoms
+      label: Current Symptoms
+      hint: Optional. Select any symptoms you are currently experiencing.
+      type: select_multiple
+      options:
+      - Fever
+      - Cough
+      - Sore throat
+      - Loss of taste or smell
+      - Shortness of breath
+      - None
       required: false
     - id: 10
-      name: test_result_interpretation
-      label: Test Result Interpretation
-      hint: null
+      name: test_result
+      label: Test Result
+      hint: For testing site staff. Select the result once it is available.
+      type: select_one
+      options:
+      - Negative
+      - Positive
+      - Invalid or inconclusive
+      - Pending
+      required: false
+    - id: 11
+      name: result_notes
+      label: Result Notes
+      hint: For testing site staff. Add any notes about the result, such as a recommended repeat test.
       type: text
       options: []
       required: false

@@ -1,57 +1,36 @@
-# pre_pour_inspection_checklist - Help Guide
+# Pre-Pour Concrete Inspection Checklist - Help Guide
+
 ## Purpose
-The pre_pour_inspection_checklist is a form designed to collect information for a pre-pour inspection of a construction site. This form helps prevent errors, delays, and potential safety hazards by ensuring that all necessary details are documented before concrete pours.
+This checklist is completed by a site inspector or supervisor immediately before a concrete pour on a construction project. It walks through the physical checks that matter most - formwork, reinforcement and embedded items, subgrade, weather, and the delivered mix - and ends with an explicit release-or-hold decision. A completed record protects the project against costly pour failures and gives every trade a dated reference for what was verified.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1.  Ensure you are in the correct location and have access to the form's required fields.
-2.  Select the correct pages to fill out the form.
-3.  For each page, read the label and instructions, and fill out the required information.
-4.  Use the available options for select fields to select the correct response.
-5.  Enter any additional notes or comments in the provided text fields.
+1. Start by selecting what is being poured today (foundation, slab, road, sidewalk, or other).
+2. Work through each inspection item and mark it Approved, Needs correction, or Not applicable - never leave a required item blank.
+3. Record the weather at pour time and verify the delivery ticket against the ordered mix design.
+4. Enter your name, the date, and (optionally) the time of the inspection.
+5. Make the final call: approve the pour, or hold and describe the corrections needed in Notes.
 
 ## Field-by-Field Explanation
-### Concrete Pour (id: 1)
-*   **Concrete Pour**: This field is not applicable to this form.
 
-### Foundation (id: 2)
-*   **Foundation**: This field is a text entry where you can input any information related to the foundation.
-*   Note: This field is not required.
-
-### Building Foundation (id: 3)
-*   **Building Foundation**: This field is also a text entry where you can input any information related to the building's foundation.
-*   Note: This field is not required.
-
-### Road (id: 4)
-*   **Road**: This field is a text entry where you can input any information related to the road.
-*   Note: This field is not required.
-
-### Sidewalk (id: 5)
-*   **Sidewalk**: This field is a text entry where you can input any information related to the sidewalk.
-*   Note: This field is not required.
-
-### Inspector (id: 6)
-*   **Inspector**: This field is a select menu where you can choose between 'Yes' or 'No'. It is not required.
-*   Choose 'Yes' if the inspector has checked the area, 'No' otherwise.
-
-### Signature (id: 7)
-*   **Signature**: This field is a text entry where you can input the inspector's or a representative's signature.
-*   Note: This field is not required.
-
-### Date (id: 8)
-*   **Date**: This field is a date input where you can select the date of the inspection.
-*   Note: This field is not required.
-
-### Time (id: 9)
-*   **Time**: This field is a time input where you can select the time of the inspection.
-*   Note: This field is not required.
-
-### Notes (id: 10)
-*   **Notes**: This field is a text entry for any additional comments or notes.
-*   Note: This field is not required.
+* **Pour Location** (`pour_location`, select_one, required) - Which element is being poured today; choose "Other" for anything not listed.
+* **Formwork and Edge Forms** (`formwork_check`, select_one, required) - Confirms forms are aligned, braced, and set to planned grade and dimensions.
+* **Reinforcement and Embedded Items** (`reinforcement_embeds_check`, select_one, required) - Confirms rebar size, spacing, and cover match the drawings and that sleeves, conduits, and anchor bolts are placed and secured.
+* **Subgrade Preparation** (`subgrade_check`, select_one, required) - Confirms the subgrade is compacted, moist, debris-free, with vapor barrier laid where required.
+* **Weather and Site Conditions** (`weather_conditions`, text, optional) - Temperature, wind, rain risk, and any hot- or cold-weather precautions in effect.
+* **Concrete Mix Verification** (`mix_design_verification`, text, required) - Mix ID and strength from the delivery ticket, confirmed against the ordered design including slump and admixtures.
+* **Inspector Name** (`inspector_name`, text, required) - Full name of the person who performed the checks above.
+* **Inspection Date** (`inspection_date`, date, required) - The date the inspection was carried out.
+* **Inspection Time** (`inspection_time`, time, optional) - When the inspection was completed; useful when several pours share a day.
+* **Pour Decision** (`pour_decision`, select_one, required) - "Approved to pour" or "Hold - corrections needed"; this is the release record for the pour.
+* **Notes** (`notes`, text, optional) - Anything else worth recording, especially details of corrections required and who is responsible for them.
 
 ## Tips
-- Ensure to double-check your entries for accuracy.
-- If you are unsure about any field, consult with a supervisor or colleague.
-- If you have any issues or concerns, contact the form administrator.
+* Inspect in person at the pour location - do not sign off from a description over the phone.
+* If any item is marked "Needs correction", the decision must be "Hold" until the fix is verified.
+* Photographs of problem areas referenced in Notes make resolution much faster.
+
+## Before publishing
+* Tailor the checklist items to your project specifications and engineering drawings - large pours often require additional checks such as post-tension ducts or waterstops that are not listed here.
+* Check whether your local building authority requires a separate or independent pre-pour inspection; this checklist documents your internal verification and does not replace any statutorily required inspection or sign-off.
+* Agree on the hold workflow before rollout: who is notified of a hold, who verifies corrections, and how the re-inspection is recorded.
+* Keep completed checklists with the project quality records - they are commonly requested during progress claims, defect disputes, and final handover.

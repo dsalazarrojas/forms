@@ -1,200 +1,137 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_iot_technology_fair_registration
+    title: Industrial IoT Technology Fair Registration
     pages:
     - id: 1
-      name: main_page
-      label: Registration
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: As it should appear on your visitor badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Full Name
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: For example, Plant Manager, Controls Engineer, or Procurement Lead.
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: Company Email
-      hint: Your company email is required for verification purposes
-      type: email
+      name: organization_name
+      label: Company or Organization
+      hint: The organization you are attending on behalf of.
+      type: text
       options: []
       required: true
     - id: 4
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
+      name: organization_type
+      label: What kind of organization do you represent?
+      hint: Helps exhibitors prepare relevant material for your visit.
+      type: select_one
+      options:
+      - Manufacturer or Industrial Operator
+      - Technology Vendor
+      - Systems Integrator or Consultant
+      - Utility or Energy Provider
+      - Academic or Research Institution
+      - Government or Public Agency
+      - Other
       required: true
     - id: 5
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
+      name: work_email
+      label: Work Email
+      hint: Your confirmation ticket and floor plan are sent here.
+      type: email
       options: []
       required: true
     - id: 6
-      name: industry
-      label: Industry Interests
-      hint: null
-      type: select_multiple
-      options:
-      - AI/Robotics
-      - Data Analytics
-      - Internet of Things
-      - Automation
-      - Energy Management
-      - Cyber Security
-      - Other (please specify)
-      required: true
-    - id: 7
-      name: other_interest
-      label: Other Interests (Optional)
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Used only if we need to reach you about your registration.
       type: text
       options: []
       required: false
-    - id: 8
-      name: how_did_you_hear
-      label: How did you hear about us?
-      hint: null
+    - id: 7
+      name: attendance_day
+      label: Which day will you attend?
+      hint: Check the fair program for what runs each day before choosing.
       type: select_one
       options:
-      - Social Media
-      - Word of Mouth
-      - Online Search
-      - Friend/Colleague
-      - Other (please specify)
+      - Day One Only
+      - Day Two Only
+      - Both Days
+      required: true
+    - id: 8
+      name: interest_areas
+      label: Which technology areas interest you?
+      hint: Select all that apply. We use this to route you to relevant exhibitors.
+      type: select_multiple
+      options:
+      - Industrial Sensors and Monitoring
+      - Predictive Maintenance
+      - Industrial AI and Robotics
+      - Edge Computing and Connectivity
+      - Energy Management
+      - OT Cybersecurity
+      - Other
       required: true
     - id: 9
-      name: how_can_we_follow_up
-      label: How can we follow up with you?
-      hint: null
-      type: select_one
-      options:
-      - Phone
-      - Email
-      - In Person
-      - Other (please specify)
-      required: true
+      name: demo_requests
+      label: Any vendors or demos you specifically want to see?
+      hint: Optional. We pass requests to exhibitors so they can prepare.
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: special_requests
-      label: Do you have any special requests or needs?
-      hint: null
+      name: accessibility_needs
+      label: Accessibility accommodations needed
+      hint: For example, step-free access, captioning, or guided routes. We confirm by email.
       type: text
       options: []
       required: false
     - id: 11
-      name: accept_terms
-      label: Terms and Conditions
-      hint: null
-      type: select_one
-      options:
-      - I accept the terms and conditions
-      - I do not accept the terms and conditions
-      required: true
-    - id: 12
-      name: consent
-      label: Consent
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
-      name: comments
-      label: Any additional comments?
-      hint: null
+      name: dietary_needs
+      label: Dietary requirements
+      hint: For catering at the fair. Leave blank if none.
       type: text
       options: []
       required: false
+    - id: 12
+      name: how_did_you_hear
+      label: How did you hear about the fair?
+      hint: Optional. This helps us plan future outreach.
+      type: select_one
+      options:
+      - Social Media
+      - Online Search
+      - Colleague or Friend
+      - Industry Newsletter
+      - Exhibitor Invitation
+      - Other
+      required: false
+    - id: 13
+      name: marketing_consent
+      label: May we email you about future events and industry news?
+      hint: Event-critical emails are sent regardless; this only covers marketing.
+      type: select_one
+      options:
+      - 'Yes, Send Me Updates'
+      - 'No, Event Information Only'
+      required: true
     - id: 14
-      name: event_attendee_count
-      label: Number of Event Attendees
-      hint: null
-      type: number
-      options: []
+      name: terms_acceptance
+      label: Do you accept the visitor terms and conditions?
+      hint: Includes the photography policy and badge-scanning notice linked on the event page.
+      type: select_one
+      options:
+      - I Accept
+      - I Do Not Accept
       required: true
     - id: 15
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 16
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 17
-      name: event_location
-      label: Event Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: note
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: event_type
-      label: Event Type
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: company_type
-      label: Company/University Type
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: representative_name
-      label: Representative Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: representative_email
-      label: Representative Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 23
-      name: representative_phone
-      label: Representative Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: number_of_representatives
-      label: Number of Representatives
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: representative_comments
-      label: Additional Comments
-      hint: null
+      name: comments
+      label: Anything else we should know?
+      hint: Group visits, press inquiries, or questions for the organizers.
       type: text
       options: []
       required: false

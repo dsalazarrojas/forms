@@ -4,191 +4,109 @@ inputSchema:
     title: Game Studio Public Relations Consent Form
     pages:
     - id: 1
-      name: game_studio_public_relations_consent_form
-      label: Game Studio Public Relations Consent Form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as you want it used in public relations materials.
       type: text
       options: []
       required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Sharing Consent Forms
-      - Other
-      required: true
-    - id: 3
-      name: description
-      label: Description
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We use this to send you a copy of your consent record.
+      type: email
       options: []
       required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional. Used only if the studio needs to reach you about this consent.
+      type: text
+      options: []
+      required: false
     - id: 4
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Optional. Used to confirm age. Participants under 18 need a parent or guardian to also complete this form.
       type: date
       options: []
       required: false
     - id: 5
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: role_relation
+      label: Your Role or Relationship to the Studio
+      hint: Tell us how you are connected to the studio, such as employee, contractor, community member, playtester, or voice actor.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: project_name
+      label: Project or Game This Consent Covers
+      hint: Optional. Name the specific game or project this consent applies to, if it is for one project only.
       type: text
       options: []
       required: false
-    - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
     - id: 7
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: media_consent
+      label: What May the Studio Use?
+      hint: Select everything you are consenting to the studio using in its public relations materials.
+      type: select_multiple
+      options:
+      - My Name
+      - Photos or Images of Me
+      - My Voice
+      - Video of Me
+      - My Statements or Quotes
+      - My Gameplay Captures
+      required: false
     - id: 8
-      name: contact_phone_number
-      label: Contact Phone Number
-      hint: null
-      type: text
-      options: []
+      name: usage_purposes
+      label: How May It Be Used?
+      hint: Select the purposes the studio may use your media for.
+      type: select_multiple
+      options:
+      - Press Releases
+      - Social Media
+      - Marketing and Trailers
+      - Interviews
+      - Community Features
+      - Other
       required: false
     - id: 9
-      name: contact_phone_type
-      label: Contact Phone Type
-      hint: null
+      name: age_category
+      label: Are You 18 or Older?
+      hint: If you are under 18, a parent or legal guardian must also complete this form.
       type: select_one
       options:
-      - Home
-      - Work
-      - Mobile
-      - Other
+      - 18 or Older
+      - Under 18
       required: true
     - id: 10
-      name: contact_phone_carrier
-      label: Contact Phone Carrier
-      hint: null
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: Required only if the participant is under 18. Enter the full name of the parent or legal guardian giving consent.
       type: text
       options: []
       required: false
     - id: 11
-      name: contact_phone_extension
-      label: Contact Phone Extension
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_agreement
+      label: Consent Agreement
+      hint: Confirm that you understand how the studio will use your name, image, voice, or statements and that you agree to those uses.
+      type: select_one
+      options:
+      - I Agree to the Terms of This Consent
+      - I Do Not Agree
+      required: true
     - id: 12
-      name: consent
-      label: Consent
-      hint: null
-      type: note
+      name: signature
+      label: Signature
+      hint: Type your full name as your electronic signature. If you are signing for a minor, type your name and indicate your relationship to the participant.
+      type: text
       options: []
       required: true
     - id: 13
-      name: agreement
-      label: Agreement
-      hint: null
-      type: select_one
-      options:
-      - I agree
-      - I do not agree
+      name: date_signed
+      label: Date Signed
+      hint: Enter today's date. This is when your consent takes effect.
+      type: date
+      options: []
       required: true
-    - id: 14
-      name: contact_information_2
-      label: Contact Information 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: contact_phone_2
-      label: Contact Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_phone_number_2
-      label: Contact Phone Number 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_phone_type_2
-      label: Contact Phone Type 2
-      hint: null
-      type: select_one
-      options:
-      - Home
-      - Work
-      - Mobile
-      - Other
-      required: false
-    - id: 19
-      name: contact_phone_carrier_2
-      label: Contact Phone Carrier 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: contact_phone_extension_2
-      label: Contact Phone Extension 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: consent_2
-      label: Consent 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: agreement_2
-      label: Agreement 2
-      hint: null
-      type: select_one
-      options:
-      - I agree
-      - I do not agree
-      required: false
-    - id: 23
-      name: contact_information_3
-      label: Contact Information 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false

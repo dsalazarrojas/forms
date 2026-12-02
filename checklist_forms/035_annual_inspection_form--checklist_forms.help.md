@@ -1,110 +1,75 @@
 # Annual Inspection Form - Help Guide
 ## Purpose
-The Annual Inspection Form is used to document the results of regular annual inspections of various facilities, including buildings, vehicles, equipment, and properties. The form is designed to be used for multiple types of facilities and properties, and it includes fields for rating different systems such as electrical, plumbing, HVAC, and foundation. The form also includes fields for tracking corrective actions required after inspection and the deadline for completion of those actions. Additionally, the form includes fields for the inspector's signature, additional comments, and reinspection requirements.
+The Annual Inspection Form documents a scheduled yearly inspection of a building, vehicle, equipment, facility, or property. It records the inspector's identity and the property details, then captures a rating for each major system (foundation, roof, electrical, plumbing, HVAC, fire safety, structure) plus any code violations, safety hazards, and the overall condition. The inspector uses it to record the inspection result, list corrective actions with a deadline, and decide whether a reinspection is needed. Completed forms serve as the official record of the annual inspection cycle for the property.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill in your name and contact information as the inspector.
-2. Select the type of inspection being performed (e.g. building, vehicle, equipment, property).
-3. Fill in the inspection date and year.
-4. Answer the questions regarding the overall condition of the facility and its different systems (e.g. electrical, plumbing, HVAC).
-5. Rate the condition of each system.
-6. Enter any issues or notes for each system.
-7. Determine if any corrective actions are required.
-8. Set a deadline for completion of the required actions.
-9. Determine if reinspection is required.
-10. Enter the reinspection date if scheduled.
-11. Sign and date the form.
+1. Fill in your name, contact information, and the company or department conducting the inspection.
+2. Enter the inspection date and year, then select the inspection and property type.
+3. Record the property address and owner, plus the building age and square footage if applicable.
+4. Rate the condition of each system (foundation, roof, electrical, plumbing, HVAC, fire safety, structural integrity) and add notes for anything observed.
+5. Record any code violations and safety hazards, and the overall condition.
+6. Set the inspection result and any corrective actions with a deadline.
+7. Decide whether reinspection is required and, if so, the follow-up date.
+8. Sign the form as the inspector and add any final comments.
 
 ## Field-by-Field Explanation
 
-* **Inspector Full Name**: This is the person conducting the inspection. Please enter your full name as the inspector. (type: text, required)
-	+ This is the name of the person performing the inspection.
-* **Email Address**: This is your contact email address. (type: email, required)
-	+ Please enter your work email address for contact purposes.
-* **Phone Number**: This is your best contact number. (type: text, optional)
-	+ Enter your work or personal phone number for contact purposes.
-* **Company Name**: This is the company or department inspecting. (type: text, required)
-	+ Enter the name of the company or department performing the inspection.
-* **Inspection Date**: This is the date of the inspection. (type: date, required)
-	+ Enter the date the inspection was performed.
-* **Inspection Year**: This is the year of the inspection. (type: select_one, required)
-	+ Choose the correct year for the inspection from the list of options.
-* **Inspection Type**: This is the type of inspection being performed. (type: select_one, required)
-	+ Choose the type of facility or property being inspected from the list of options.
-* **Property Address**: This is the address of the property being inspected. (type: text, required)
-	+ Enter the full address of the property being inspected.
-* **Property Owner**: This is the owner of the property being inspected. (type: text, optional)
-	+ If the property has an owner, enter their name. Otherwise, leave blank.
-* **Property Type**: This is the type of property being inspected. (type: select_one, required)
-	+ Choose the type of property from the list of options.
-* **Building Age**: This is the approximate age of the building. (type: text, optional)
-	+ Enter the approximate age of the building in years.
-* **Square Footage**: This is the total square footage of the property. (type: number, optional)
-	+ Enter the total square footage of the property.
-* **Foundation Condition**: This is the rate of the foundation condition. (type: select_one, required)
-	+ Rate the foundation condition from the list of options.
-* **Foundation Notes**: This is any issues or notes regarding the foundation. (type: text, optional)
-	+ Enter any issues or notes regarding the foundation.
-* **Roof Condition**: This is the rate of the roof condition. (type: select_one, required)
-	+ Rate the roof condition from the list of options.
-* **Roof Notes**: This is any issues or notes regarding the roof. (type: text, optional)
-	+ Enter any issues or notes regarding the roof.
-* **Electrical System**: This is the rate of the electrical system condition. (type: select_one, required)
-	+ Rate the electrical system condition from the list of options.
-* **Electrical Notes**: This is any issues or notes regarding the electrical system. (type: text, optional)
-	+ Enter any issues or notes regarding the electrical system.
-* **Plumbing System**: This is the rate of the plumbing system condition. (type: select_one, required)
-	+ Rate the plumbing system condition from the list of options.
-* **Plumbing Notes**: This is any issues or notes regarding the plumbing system. (type: text, optional)
-	+ Enter any issues or notes regarding the plumbing system.
-* **HVAC System**: This is the rate of the HVAC system condition. (type: select_one, required)
-	+ Rate the HVAC system condition from the list of options.
-* **HVAC Notes**: This is any issues or notes regarding the HVAC system. (type: text, optional)
-	+ Enter any issues or notes regarding the HVAC system.
-* **Fire Safety**: This is the rate of the fire safety condition. (type: select_one, required)
-	+ Rate the fire safety condition from the list of options.
-* **Fire Safety Notes**: This is any issues or notes regarding the fire safety. (type: text, optional)
-	+ Enter any issues or notes regarding the fire safety.
-* **Structural Integrity**: This is the rate of the structural condition. (type: select_one, required)
-	+ Rate the structural condition from the list of options.
-* **Structural Notes**: This is any issues or notes regarding the structure. (type: text, optional)
-	+ Enter any issues or notes regarding the structure.
-* **Accessibility Compliance**: This is whether the property complies with ADA or local regulations. (type: select_one, optional)
-	+ Check if the property complies or does not comply with accessibility regulations.
-* **Accessibility Notes**: This is any issues or notes regarding the accessibility. (type: text, optional)
-	+ Enter any issues or notes regarding the accessibility.
-* **Code Violations**: This is whether any code violations were found. (type: select_one, required)
-	+ Check if any code violations were found.
-* **Violation Details**: This is any details regarding the code violations. (type: text, optional)
-	+ Enter any details regarding the code violations.
-* **Safety Hazards**: This is whether any safety hazards were found. (type: select_one, required)
-	+ Check if any safety hazards were found.
-* **Hazard Details**: This is any details regarding the safety hazards. (type: text, optional)
-	+ Enter any details regarding the safety hazards.
-* **Overall Condition**: This is the rate of the overall condition. (type: select_one, required)
-	+ Rate the overall condition from the list of options.
-* **Inspection Result**: This is whether the inspection passed or failed. (type: select_one, required)
-	+ Check if the inspection passed, failed, or is conditional.
-* **Corrective Actions Required**: This is any corrective actions required. (type: text, optional)
-	+ Enter any corrective actions required after the inspection.
-* **Action Deadline**: This is when the corrective actions must be completed by. (type: date, optional)
-	+ Enter the date by which the corrective actions must be completed.
-* **Reinspection Required**: This is whether a reinspection is required. (type: select_one, required)
-	+ Check if a reinspection is required.
-* **Reinspection Date**: This is the date of the reinspection. (type: date, optional)
-	+ Enter the date of the reinspection if required.
-* **Inspector Signature**: This is the signature of the inspector. (type: text, required)
-	+ Enter your signature as the inspector.
-* **Additional Comments**: This is any additional comments or notes. (type: text, optional)
-	+ Enter any additional comments or notes regarding the inspection.
+* **Inspector Full Name**: The name of the person conducting the inspection. (required)
+* **Email Address**: The inspector's contact email. (required)
+* **Phone Number**: The inspector's best contact number. (optional)
+* **Company Name**: The company or department performing the inspection. (required)
+* **Inspection Date**: The date the inspection was performed. (required)
+* **Inspection Year**: The year this annual inspection covers (for example, 2026). (required)
+* **Inspection Type**: What is being inspected (building, vehicle, equipment, facility, property). (required)
+* **Property Address**: The full address of the property being inspected. (required)
+* **Property Owner**: The owner of the property, if applicable. (optional)
+* **Property Type**: The type of property (residential, commercial, industrial, institutional, mixed use). (required)
+* **Building Age**: The approximate age of the building. (optional)
+* **Square Footage**: The total square footage of the property. (optional)
+* **Foundation Condition**: Rate the foundation (Excellent, Good, Fair, Poor, Not Visible). (required)
+* **Foundation Notes**: Any issues observed with the foundation. (optional)
+* **Roof Condition**: Rate the roof (Excellent, Good, Fair, Poor, Not Accessible). (required)
+* **Roof Notes**: Any issues observed with the roof. (optional)
+* **Electrical System**: Rate the electrical system (Excellent, Good, Fair, Poor, Not Inspected). (required)
+* **Electrical Notes**: Any issues observed with the electrical system. (optional)
+* **Plumbing System**: Rate the plumbing system. (required)
+* **Plumbing Notes**: Any issues observed with the plumbing. (optional)
+* **HVAC System**: Rate the heating and cooling system. (required)
+* **HVAC Notes**: Any issues observed with the HVAC system. (optional)
+* **Fire Safety**: Rate fire safety (Excellent, Good, Fair, Poor, Not Applicable). (required)
+* **Fire Safety Notes**: Any issues observed with fire safety. (optional)
+* **Structural Integrity**: Rate the structure (Excellent, Good, Fair, Poor, Not Inspected). (required)
+* **Structural Notes**: Any issues observed with the structure. (optional)
+* **Accessibility Compliance**: Whether the property is compliant, partially compliant, or non-compliant with accessibility requirements. (optional)
+* **Accessibility Notes**: Any issues observed regarding accessibility. (optional)
+* **Code Violations**: Whether any code violations were found (None, Minor, Major, Critical). (required)
+* **Violation Details**: Details of any code violations found. (optional)
+* **Safety Hazards**: Whether any safety hazards were found (None, Minor, Moderate, Severe). (required)
+* **Hazard Details**: Details of any safety hazards found. (optional)
+* **Overall Condition**: The inspector's overall rating of the property. (required)
+* **Inspection Result**: Whether the inspection passed, failed, or is a conditional pass. (required)
+* **Corrective Actions Required**: What needs to be done to address findings. (optional)
+* **Action Deadline**: The date by which corrective actions must be completed. (optional)
+* **Reinspection Required**: Whether a reinspection is needed (Yes, No, Pending Review). (required)
+* **Reinspection Date**: The scheduled follow-up date, if required. (optional)
+* **Inspector Signature**: The inspector's typed name as their electronic signature. (required)
+* **Additional Comments**: Any other information about the inspection. (optional)
 
 ## Tips
 
-* Make sure to complete all required fields.
-* Enter accurate information.
-* Review and rate each system and overall condition carefully.
-* Enter any corrective actions required and the deadline for completion.
-* Determine if reinspection is required and enter the reinspection date if necessary.
-* Sign and date the form as the inspector.
+* Complete all required fields and rate each system carefully rather than defaulting to the same rating.
+* Describe issues in the notes fields so corrective actions are actionable.
+* Record the inspection result and set a realistic action deadline.
+* Confirm the reinspection decision and date before finalizing.
+* The inspector signs by typing their full name.
+
+## Before Publishing
+
+- The ratings and the Pass/Fail result are the inspector's recorded observations and should follow your organization's inspection criteria — the form itself is not a compliance certification, an official building-code inspection, or a statement of insurance approval.
+- This checklist covers safety-critical systems (electrical, fire safety, structure). Make sure inspectors hold the credentials your organization requires and that legally mandated licensed inspections are still performed separately; the form should not replace them.
+- "Accessibility Compliance" is an on-site rating, not a legal determination of ADA or local-code compliance — escalate any questionable findings to qualified accessibility assessors before acting on them.
+- Code violations or severe hazards recorded on this form may trigger reporting or correction obligations. Define who reviews the findings and how they are escalated before publishing.
+- Completed forms may be used as evidence in disputes or claims, so retain them according to your records policy and keep notes factual and specific.
+

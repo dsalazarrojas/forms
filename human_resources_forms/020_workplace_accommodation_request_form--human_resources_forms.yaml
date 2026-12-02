@@ -12,33 +12,47 @@
 inputSchema:
   type: object
   properties:
-    title: workplace_accommodation_request_form
+    title: Workplace Accommodation Request Form
     pages:
     - id: 1
-      name: workplace_accommodation_request_form_page
-      label: Request Form
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full legal name as it appears on your employee record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: workplace_accommodation_request_form_page
+      name: accommodation_type
       label: Accommodation Type
-      hint: null
-      type: text
-      options: []
-      required: false
+      hint: Select the accommodation that best fits your needs.
+      type: select_one
+      options:
+      - Flexible work schedule
+      - Remote work arrangement
+      - Ergonomic workstation or equipment
+      - Accessible workspace or parking
+      - Reduced workload or job restructuring
+      - Assistance animal in the workplace
+      - Other
+      required: true
     - id: 3
-      name: workplace_accommodation_request_form_page
-      label: Additional Information
-      hint: null
+      name: accommodation_reason
+      label: Reason for Accommodation Request
+      hint: Describe the condition or circumstances behind this request. Share only what you are comfortable disclosing; medical documentation can be submitted separately to HR.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: workplace_accommodation_request_form_page
-      label: Employee Signature
-      hint: null
+      name: additional_information
+      label: Additional Information
+      hint: Add any other details that would help HR evaluate your request, such as a preferred start date or a note that you are submitting supporting documentation.
       type: text
       options: []
       required: false
+    - id: 5
+      name: employee_signature
+      label: Employee Signature
+      hint: Type your full name to confirm the information above is accurate and complete.
+      type: text
+      options: []
+      required: true

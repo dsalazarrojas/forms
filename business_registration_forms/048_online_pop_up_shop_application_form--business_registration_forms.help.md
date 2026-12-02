@@ -1,29 +1,28 @@
-# online-pop-up-shop-application-form - Help Guide
+# Online Pop-Up Shop Application - Help Guide
+
 ## Purpose
-This is a help guide for the online-pop-up-shop-application-form. This form is designed to collect business information and shop details from applicants who want to open an online pop-up shop.
+
+This form lets small business owners and creators apply for a temporary online pop-up shop on a marketplace or event platform. It is used by applicants to describe their brand, products, and preferred dates, and by organizers to curate the lineup, schedule pop-ups, and coordinate promotion.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Provide your business information in the "Business Information" field.
-2. Enter your owner's information in the "Owner Information" field.
-3. Select the products you will be selling in the "Business Products" field.
-4. Enter your store's contact information in the "Contact Information" field.
-5. Specify your store's location in the "Store Location" field.
-6. Choose your application date in the "Application Date" field.
-7. Select your store's operating hours in the "Store Hours" field.
-8. Enter your store's operating hours in the "Store Hours Time" field.
-9. Provide any additional information about your store in the "Store Information" field.
-10. Add any notes or comments about your application in the "Notes" field.
+1. Enter your name, business name, email, and optional phone number.
+2. Select your product categories and write a brief shop description.
+3. Provide requested pop-up dates, where you will sell, and your website or social links; confirm the agreement before submitting.
 
 ## Field-by-Field Explanation
-- **Business Information** (`business_info`, text, not required): This field is used to enter your business name, address, and other relevant details.
-- **Owner Information** (`owner_info`, text, not required): This field is used to enter the owner's name, title, and other relevant information.
-- **Business Products** (`business_products`, select multiple, not required): Select all the products you will be selling in your online pop-up shop.
-- **Contact Information** (`contact_info`, text, not required): Enter your email address, phone number, and other relevant contact information.
-- **Store Location** (`store_location`, text, not required): Specify your store's location, including the address, city, state, and zip code.
-- **Application Date** (`application_date`, date, not required): Choose the date you would like to submit your application.
-- **Store Hours** (`store_hours`, select multiple, not required): Select the days your store will be open, e.g., Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.
-- **Store Hours Time** (`store_hours_time`, time, not required): Enter your store's operating hours in 24-hour format, e.g., 09:00, 12:00, 17:00.
-- **Store Information** (`store_info`, text, not required): Provide any additional information about your store, such as its description or features.
-- **Notes** (`notes`, note, not required): Add any comments or notes about your application.
+
+* **Applicant Name** (`applicant_name`, text, required): Person responsible for the pop-up and primary contact.
+* **Business Name** (`business_name`, text, required): Brand or business name as it will appear to shoppers.
+* **Contact Email** (`contact_email`, email, required): Address for acceptance, scheduling, and logistics updates.
+* **Contact Phone** (`contact_phone`, text, optional): Best number for day-of coordination.
+* **Product Category** (`product_category`, select multiple, required): Apparel/Accessories, Beauty/Wellness, Food/Beverage, Home/Lifestyle, Art/Handmade, or Other.
+* **Shop Description** (`shop_description`, note, required): 2–4 sentences about your brand and what you will sell.
+* **Requested Pop-Up Dates** (`requested_dates`, text, required): Preferred dates or the event window you are applying for (e.g., "Dec 10–17" or "Holiday Market Week").
+* **Where Will You Sell?** (`online_platform`, select one, required): Hosted Marketplace Page, Own Website, Social Media Shop, or Other.
+* **Website or Social Links** (`social_links`, text, optional): URLs reviewers can check to verify your brand and products.
+* **Agreement** (`agreement`, select one, required): Confirm you have the right to sell these products and will follow marketplace rules if accepted.
+
+## Before Publishing
+
+Map product categories, platform options, and date formats to your actual marketplace or event calendar — replace free-text dates with a date picker or dropdown of available pop-up windows if you have fixed slots. Clarify selection criteria, any fees or commission, and that submission is an application subject to review, not a guaranteed placement. Verify that applicants have the rights to sell what they list, and link to your seller terms and privacy notice so expectations on promotion, fulfillment, and data use are clear.

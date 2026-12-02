@@ -4,111 +4,118 @@ inputSchema:
     title: Student Trip Flight Information
     pages:
     - id: 1
-      name: student_trip_flight_form
-      label: Student Trip Flight Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: student_flight_departure_airport
-      label: Student Flight Departure Airports
-      hint: List departure airport for each student
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 3
-      name: student_flight_arrival_airport
-      label: Student Flight Arrival Airports
-      hint: List arrival airport for each student
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 4
-      name: student_flight_departure_date
-      label: Student Flight Departure Date
-      hint: Date of student flight departure
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: student_flight_arrival_date
-      label: Student Flight Arrival Date
-      hint: Date of student flight arrival
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: student_flight_vehicle
-      label: Student Flight Vehicle
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: student_trip_leaving
-      label: Student Trip Leaving
-      hint: null
+      name: introduction
+      label: Introduction
+      hint: Provide the flight and emergency contact details for the upcoming student trip. Trip leaders use this information to coordinate travel and to reach a family member quickly in an emergency. Fields marked as required must be completed before you can submit.
       type: note
       options: []
       required: false
+    - id: 2
+      name: student_full_name
+      label: Student Full Name
+      hint: The full name of the student this flight information applies to, as shown on the booking.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: departure_airport
+      label: Departure Airport
+      hint: The city or airport code where the student's flight departs, for example JFK or Boston.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: arrival_airport
+      label: Arrival Airport
+      hint: The city or airport code where the student's flight lands, for example LHR or Los Angeles.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: departure_date
+      label: Departure Date
+      hint: The date the student's flight leaves, in the format MM/DD/YYYY.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: departure_time
+      label: Departure Time
+      hint: The scheduled departure time of the flight, if it has been confirmed.
+      type: time
+      options: []
+      required: false
+    - id: 7
+      name: arrival_date
+      label: Arrival Date
+      hint: The date the student's flight is due to land. This may be a different day if the trip crosses time zones.
+      type: date
+      options: []
+      required: false
     - id: 8
-      name: student_trip_leaving
-      label: Student Trip Leaving
-      hint: null
+      name: arrival_time
+      label: Arrival Time
+      hint: The scheduled arrival time of the flight, if it has been confirmed.
       type: time
       options: []
       required: false
     - id: 9
-      name: student_flight_vehicle
-      label: Student Flight Vehicle
-      hint: null
+      name: airline_and_flight_number
+      label: Airline and Flight Number
+      hint: The airline and flight number for the booking, for example Delta 2044, if you have it.
       type: text
       options: []
       required: false
     - id: 10
-      name: student_trip_emergency_contact
-      label: Student Trip Emergency Contact
-      hint: null
-      type: text
-      options: []
+      name: transport_to_airport
+      label: Transport to Airport
+      hint: How the student will get to the departure airport. This helps trip leaders confirm everyone arrives on time.
+      type: select_one
+      options:
+      - School bus
+      - Private car
+      - Public transport
+      - Other
       required: false
     - id: 11
-      name: student_emergency_name
-      label: Student Emergency Name
-      hint: Emergency contact name
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Full name of the family member or guardian to reach in case of an emergency during the trip.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: student_emergency_phone
-      label: Student Emergency Phone
-      hint: Emergency contact phone number
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: The phone number to reach the emergency contact. Include the country code for international numbers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: student_emergency_email
-      label: Student Emergency Email
-      hint: Emergency contact email
+      name: emergency_contact_email
+      label: Emergency Contact Email
+      hint: An email address for the emergency contact, if you would like to provide one.
       type: email
       options: []
       required: false
     - id: 14
-      name: student_trip_emergency_notes
-      label: Student Trip Emergency Notes
-      hint: null
-      type: note
+      name: emergency_notes
+      label: Emergency Notes
+      hint: Medical conditions, allergies, or accessibility needs that trip leaders should know about in an emergency. Share only what is relevant to the trip.
+      type: text
       options: []
       required: false
     - id: 15
-      name: student_trip_travel_agent
-      label: Student Trip Travel Agent
-      hint: null
+      name: travel_agent_name
+      label: Travel Agent Name
+      hint: The name of the agent or coordinator who booked this flight, if applicable.
       type: text
+      options: []
+      required: false
+    - id: 16
+      name: thank_you
+      label: Thank You
+      hint: Thank you. This information will be shared with the trip leaders before departure.
+      type: note
       options: []
       required: false

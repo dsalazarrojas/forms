@@ -1,95 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: exam_preparation_resource_feedback_questionnaire
+    title: Exam Preparation Resource Feedback Questionnaire
     pages:
     - id: 1
-      name: introduction
+      name: respondent_role
       label: What is your role at the educational institution?
-      hint: null
+      hint: Select the role that best describes how you use the exam preparation resources.
       type: select_one
       options:
-      - role 1
-      - role 2
-      - role 3
-      required: false
+      - Student
+      - Teacher
+      - Teaching Assistant
+      - Course Coordinator
+      - Administrator
+      required: true
     - id: 2
-      name: introduction
-      label: introduction
-      hint: null
-      type: time
+      name: course_name
+      label: Course or Exam
+      hint: The course or exam this feedback refers to, so we can route it to the right team.
+      type: text
       options: []
       required: false
     - id: 3
       name: study_materials
       label: What study materials have you used for this course?
-      hint: null
+      hint: Select all materials you actually used while preparing for the exam.
       type: select_multiple
       options:
-      - study material 1
-      - study material 2
-      - study material 3
-      required: false
+      - Textbook
+      - Lecture slides
+      - Practice exams
+      - Online videos
+      - Study guides
+      - Past papers
+      - Flash cards
+      required: true
     - id: 4
-      name: resource_utility
+      name: resource_usefulness
       label: How useful were the resources provided?
-      hint: null
+      hint: Rate from 0 (not at all useful) to 5 (extremely useful).
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: resource_utility
-      label: resource_utility
-      hint: On a scale of 0-5, how satisfied are you with the resources provided?
+      name: resource_quality
+      label: How would you rate the overall quality of the materials?
+      hint: Rate from 0 (very poor) to 5 (excellent).
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: feedback
-      label: Do you have any additional feedback for the educators?
-      hint: null
-      type: note
+      name: missing_resources
+      label: What resources would have helped that were not provided?
+      hint: Name any material or tool you expected but could not find, or leave blank if nothing was missing.
+      type: text
       options: []
       required: false
     - id: 7
-      name: submission
-      label: submission
-      hint: null
-      type: text
+      name: feedback
+      label: Do you have any additional feedback for the educators?
+      hint: Share any other comments or suggestions to improve the exam preparation resources.
+      type: note
       options: []
       required: false
     - id: 8
       name: email
       label: Email
-      hint: null
+      hint: Optional. Add your email if you are happy to be contacted for follow-up questions.
       type: email
-      options: []
-      required: false
-    - id: 9
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: submission
-      label: submission
-      hint: null
-      type: text
       options: []
       required: false

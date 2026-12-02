@@ -1,27 +1,30 @@
-# equipment_borrowing_communication_form - Help Guide
+# Equipment Borrowing Request - Help Guide
+
 ## Purpose
-The "equipment_borrowing_communication_form" is used for users to request the use of equipment for a specific period. This form allows them to provide essential information about the equipment they need, the duration of the request, and the reason for the borrowing. It also enables them to choose a communication method for the borrowing process.
+This form lets staff, students, or other authorized users request to borrow equipment for a defined period. It is used by the borrower to initiate the request and by the equipment coordinator who approves and tracks loans. It collects who is requesting, what is needed, when it will be borrowed and returned, and why.
+
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter your User Request in the "User Request" field.
-2. Select the Equipment ID of the equipment you want to borrow.
-3. Choose the type of equipment you are requesting from the "Equipment Type" field.
-4. Provide the Start Date and End Date for the borrowing period.
-5. Specify the time you want to borrow the equipment in the "Borrowing Time" field.
-6. Select a Return Date for the equipment.
-7. Indicate the duration of the borrowing period in the "Borrowing Duration" field.
-8. Choose the reason for borrowing from the "Reason for Borrowing" field.
-9. Select a communication method from the "Communication Method" field.
+1. Enter your name and email and describe the specific equipment you need, including any asset ID if you know it.
+2. Choose the equipment category and explain the purpose of the borrowing.
+3. Select the borrowing start date, expected return date, and pickup time.
+4. Choose a preferred contact method, review the borrowing agreement, and submit.
 
 ## Field-by-Field Explanation
 
-* **User Request** (`user_request`, text, optional): Describe your request for equipment borrowing.
-* **Equipment ID** (`equipment_id`, number, optional): Enter the ID of the equipment you are requesting.
-* **Equipment Type** (`equipment_type`, select_one, optional): Choose the type of equipment you need, such as "Option 1", "Option 2", or "Option 3".
-* **Start Date** (`start_date`, date, optional): Enter the start date of the borrowing period.
-* **End Date** (`end_date`, date, optional): Enter the end date of the borrowing period.
-* **Borrowing Time** (`borrowing_time`, time, optional): Specify the time you want to borrow the equipment.
-* **Return Date** (`return_date`, date, optional): Select the date you expect to return the equipment.
-* **Borrowing Duration** (`borrowing_duration`, number, optional): Indicate the duration of the borrowing period.
-* **Reason for Borrowing** (`reason_for_borrowing`, select_multiple, optional): Choose the reason for borrowing from "Option 1", "Option 2", or "Option 3".
-* **Communication Method** (`communication_method`, select_one, optional): Select your preferred communication method, such as "Option 1", "Option 2", or "Option 3".
+* **Your Full Name** (`requester_name`, text, required): Person responsible for the borrowed item.
+* **Email Address** (`requester_email`, email, required): Where approval and return reminders will be sent.
+* **Equipment Requested** (`equipment_name`, text, required): Item name or asset ID — for example, "Projector A12" or "Microscope #4."
+* **Equipment Category** (`equipment_category`, select_one, required): Audio-visual, computer/tablet, lab/technical instrument, tools/machinery, sports/event gear, or Other.
+* **Borrowing Start Date** (`borrow_start_date`, date, required): First day you need the item.
+* **Expected Return Date** (`borrow_end_date`, date, required): Day you will return it. Must be on or after the start date.
+* **Pickup Time** (`pickup_time`, time, optional): Approximate pickup time.
+* **Purpose of Borrowing** (`borrowing_purpose`, text, required): Brief explanation — for example, "class presentation on Friday" or "field measurements."
+* **Preferred Contact Method** (`contact_method`, select_one, optional): Email, phone, or in person.
+* **Borrowing Agreement** (`agreement_note`, note): Acknowledgement that you will return the item on time, in good condition, and report damage.
+
+## Tips
+* Include the asset ID or inventory number if you know it — it avoids confusion when similar items share a name.
+* Check the expected return date against the coordinator's availability; late returns may affect the next borrower.
+
+## Before publishing
+Link this form to a real inventory list or catalogue so requesters can identify items correctly, and define your actual loan rules — maximum duration, approval requirement, late-return handling, and liability for loss or damage — before publishing. Show those rules near the form so submitters understand them before agreeing. Do not imply that submission guarantees availability; availability depends on current inventory and prior reservations.

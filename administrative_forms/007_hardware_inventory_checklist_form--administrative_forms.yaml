@@ -12,68 +12,81 @@
 inputSchema:
   type: object
   properties:
-    title: hardware_inventory_checklist_form
+    title: Hardware Inventory Checklist Form
     pages:
     - id: 1
-      name: hardware_inventory_checklist_form_1
-      label: checklist
-      hint: null
+      name: asset_name
+      label: Asset Name
+      hint: Enter the name or brief description of the hardware item (e.g., Dell Latitude 5540)
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: hardware_inventory_form_page_2
-      label: page_2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: asset_category
+      label: Asset Category
+      hint: Select the type of hardware this item belongs to
+      type: select_one
+      options:
+      - Laptop
+      - Desktop
+      - Monitor
+      - Printer
+      - Server
+      - Network Equipment
+      - Peripheral
+      - Other
+      required: true
     - id: 3
-      name: hardware_inventory_form_page_3
-      label: page_3
-      hint: null
+      name: asset_tag
+      label: Asset Tag Number
+      hint: Enter the organization asset tag or internal ID number
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: hardware_inventory_form_page_4
-      label: page_4
-      hint: null
+      name: serial_number
+      label: Serial Number
+      hint: Enter the manufacturer serial number found on the device label
       type: text
       options: []
       required: false
     - id: 5
-      name: hardware_inventory_form_page_5
-      label: page_5
-      hint: null
+      name: location
+      label: Storage Location
+      hint: Enter the building, floor, or room where the asset is currently located
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: hardware_inventory_form_page_6
-      label: page_6
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: condition
+      label: Current Condition
+      hint: Select the current physical and functional condition of the item
+      type: select_one
+      options:
+      - New
+      - Good
+      - Fair
+      - Needs Repair
+      - Retired
+      required: true
     - id: 7
-      name: hardware_inventory_form_page_7
-      label: page_7
-      hint: null
+      name: assigned_to
+      label: Assigned To
+      hint: Enter the name of the person currently responsible for this asset
       type: text
       options: []
       required: false
     - id: 8
-      name: hardware_inventory_form_page_8
-      label: page_8
-      hint: null
-      type: text
+      name: purchase_date
+      label: Purchase Date
+      hint: Select the date this asset was acquired
+      type: date
       options: []
       required: false
     - id: 9
-      name: hardware_inventory_form_page_9
-      label: page_9
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Add warranty, accessory, or maintenance history details if applicable
       type: text
       options: []
       required: false

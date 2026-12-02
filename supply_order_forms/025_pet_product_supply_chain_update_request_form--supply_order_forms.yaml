@@ -4,64 +4,91 @@ inputSchema:
     title: Pet Product Supply Chain Update Request Form
     pages:
     - id: 1
-      name: pet_product_supply_chain_update_request_form_page_1
-      label: Pet Product Supply Chain Update Request
-      hint: null
+      name: request_header
+      label: -- Request Details --
+      hint: ""
       type: note
       options: []
       required: false
     - id: 2
-      name: pet_product_supply_chain_update_request_form_page_2
-      label: Inventory Information
-      hint: null
-      type: number
+      name: requester_name
+      label: Your name
+      hint: Who is submitting this update request
+      type: text
       options: []
-      required: false
-    - id: 3
-      name: pet_product_supply_chain_update_request_form_page_3
-      label: Shipment Information
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: pet_product_supply_chain_update_request_form_page_4
-      label: Product Update Request
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: true
-    - id: 5
-      name: pet_product_supply_chain_update_request_form_page_5
-      label: Product Update Request Reason
-      hint: null
-      type: text
+    - id: 3
+      name: requester_email
+      label: Your email
+      hint: For confirmation and follow-up on this request
+      type: email
       options: []
-      required: false
-    - id: 6
-      name: pet_product_supply_chain_update_request_form_page_6
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: pet_product_supply_chain_update_request_form_page_7
-      label: Product Category
-      hint: null
+      required: true
+    - id: 4
+      name: product_category
+      label: Product category
+      hint: Which category does this update relate to?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Food and treats
+      - Toys
+      - Grooming supplies
+      - Health and wellness
+      - Accessories and bedding
+      - Other
       required: true
-    - id: 8
-      name: pet_product_supply_chain_update_request_form_page_8
-      label: Submit
-      hint: null
-      type: date
+    - id: 5
+      name: product_name
+      label: Product name or SKU
+      hint: Name or SKU of the product affected by the update
+      type: text
       options: []
       required: true
+    - id: 6
+      name: update_type
+      label: Type of update requested
+      hint: Select all the kinds of changes being requested
+      type: select_multiple
+      options:
+      - Inventory levels
+      - Shipment schedule
+      - Product details
+      - Pricing
+      - Discontinued item
+      - Other
+      required: true
+    - id: 7
+      name: current_value
+      label: Current value
+      hint: What is currently recorded, if you know it
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: requested_value
+      label: Requested change
+      hint: What the record should be updated to
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: reason
+      label: Reason for the update
+      hint: Briefly explain why this change is needed
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: effective_date
+      label: Desired effective date
+      hint: When the update should take effect
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: notes
+      label: Additional notes
+      hint: Anything else the supply chain team should know
+      type: text
+      options: []
+      required: false

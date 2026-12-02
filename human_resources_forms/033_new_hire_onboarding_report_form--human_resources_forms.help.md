@@ -1,31 +1,26 @@
 # New Hire Onboarding Report Form - Help Guide
+
 ## Purpose
-The New Hire Onboarding Report Form is used to capture essential information about new hires, facilitating a consistent and accurate onboarding process.
+HR coordinators and hiring managers use this form to record the essential details of a newly hired employee, including their name, job title, department, and key onboarding dates. It also captures the new hire's contact information, the team lead assigned to them, and whether a training schedule is in place. The completed report gives HR and the hiring manager one consolidated record to confirm each step of the onboarding process has been completed.
 
 ## How To Complete This Form
-To complete this form, follow the steps outlined above. The form is divided into multiple pages, each with its own set of fields. Fill out the required fields and submit the form when complete.
+1. Enter the new hire's name, job title, and the department they are joining.
+2. Record the start (hire) date and the date they attended orientation.
+3. Name the team lead or manager responsible for them and add their work email and phone number.
+4. Confirm whether a training schedule has been arranged, then add any relevant comments before submitting.
 
 ## Field-by-Field Explanation
 
-* **New Hire Details** (`new_hire_onboarding_report_form_page_1`, text, required/optional): Enter the new hire's name and job title.
-* **Job Title** (`job_title`, text, required/optional): Enter the new hire's job title.
-* **Page 2** (`new_hire_onboarding_report_form_page_2`, text, required/optional): This page is a placeholder for any additional information.
-* **New Hire Date** (`new_hire_onboarding_date`, date, required/optional): Enter the date the new hire was hired.
-* **Page 3** (`new_hire_onboarding_report_form_page_3`, text, required/optional): This page is a placeholder for any additional information.
-* **Training Schedule** (`training_schedule`, select_one, required/optional): Select if the new hire has a training schedule.
-* **Page 4** (`new_hire_onboarding_report_form_page_4`, text, required/optional): This page is a placeholder for any additional information.
-* **Department** (`department`, select_multiple, required/optional): Select the department(s) the new hire belongs to.
-* **Page 5** (`new_hire_onboarding_report_form_page_5`, text, required/optional): This page is a placeholder for any additional information.
-* **Team Lead Name** (`team_lead_name`, text, required/optional): Enter the team lead's name.
-* **Page 6** (`new_hire_onboarding_report_form_page_6`, text, required/optional): This page is a placeholder for any additional information.
-* **Orientation Date** (`orientation_date`, date, required/optional): Enter the date the new hire attended orientation.
-* **Page 7** (`new_hire_onboarding_report_form_page_7`, text, required/optional): This page is a placeholder for any additional information.
-* **New Hire Onboarding Report Comments** (`new_hire_onboarding_report_comments`, note, required/optional): Provide any relevant comments about the new hire's onboarding process.
-* **Page 8** (`new_hire_onboarding_report_form_page_8`, text, required/optional): This page is a placeholder for any additional information.
-* **Email Address** (`email_address`, email, required/optional): Enter the new hire's email address.
-* **Page 9** (`new_hire_onboarding_report_form_page_9`, text, required/optional): This page is a placeholder for any additional information.
-* **Job Title** (`job_title`, text, required/optional): Enter the new hire's job title.
-* **Page 10** (`new_hire_onboarding_report_form_page_10`, text, required/optional): This page is a placeholder for any additional information.
-* **Department** (`department`, select_multiple, required/optional): Select the department(s) the new hire belongs to.
-* **Page 11** (`new_hire_onboarding_report_form_page_11`, text, required/optional): This page is a placeholder for any additional information.
-* **Phone Number** (`phone_number`, text, required/optional): Enter the new hire's phone number.
+* **New Hire Name** (`new_hire_name`, text, required): The full legal name of the new employee.
+* **Job Title** (`job_title`, text, required): The position the new hire was hired into.
+* **Department** (`department`, select_one, required): The department the new hire will join.
+* **New Hire Date** (`hire_date`, date, required): The date the employee officially started with the company.
+* **Orientation Date** (`orientation_date`, date, required): The date the new hire attended orientation.
+* **Team Lead Name** (`team_lead_name`, text, required): The team lead or manager overseeing the new hire.
+* **Work Email Address** (`email_address`, email, required): The new hire's company email address.
+* **Phone Number** (`phone_number`, text, optional): The new hire's phone number for onboarding coordination.
+* **Training Schedule Confirmed** (`training_schedule_confirmed`, select_one, required): Whether a training schedule has been arranged.
+* **Onboarding Comments** (`onboarding_comments`, note, optional): Any notes about the onboarding process or outstanding follow-up items.
+
+## Before Publishing
+This form collects personal information about new employees, including their name, contact details, and department, so confirm before publishing that collecting it aligns with your organization's privacy practices and applicable data protection regulations. Keep submissions accessible only to HR staff and the hiring manager. This form is an internal record of the onboarding process and is not a substitute for legally required employment paperwork such as tax forms or eligibility verification, so continue using your official HR system for those steps.

@@ -1,64 +1,43 @@
-# mobile_app_approval_form - Help Guide
+# Mobile App Store Submission Approval Form - Help Guide
+
 ## Purpose
-This form is used to provide information about mobile apps for approval and review purposes. It gathers details such as app metadata, status, and other relevant information to facilitate the approval process.
+
+This form is used to request and record approval for a mobile app build before it is released to the Apple App Store or Google Play Store. It is completed by the developer or product manager submitting the build and then reviewed by the designated approver. The form collects the app identity, version and build numbers, target store, category and age rating, review status, and the approval decision so release tracking stays consistent.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Ensure you have all the necessary information about the mobile app.
-2. Fill out the form fields as follows:
-	* Mobile App Info: Enter the name and other relevant details about the app.
-	* Contact Info: Enter the contact information for the app's developer or distributor.
-	* App Version: Enter the current version number of the app.
-	* App Build Number: Enter the build number of the app.
-	* App Upload Date: Select the date the app was uploaded.
-	* App Status: Select the current status of the app (Apple Review Queue, Apple Review in Progress, Approved, Not Approved, or Not Reviewed).
-	* App Rejection Reason: If the app is not approved, enter the reason for rejection.
-	* Developer Info: Enter any additional information about the developer or distributor.
-	* App Store: Select the store where the app is or will be published (Apple App Store or Google Play Store).
-	* Submission Type: Select the type of submission (Apple, Google, or Both).
-	* Apple App ID: Enter the app's Apple ID.
-	* Apple App Status: Select the current status of the app on Apple App Store (Pending, Approved, Removed, or Unknown).
-	* Google App ID: Enter the app's Google ID.
-	* Google App Status: Select the current status of the app on Google Play Store (Pending, Approved, Removed, or Unknown).
-	* Notes: Enter any additional notes about the app or approval process.
-	* Approval Notes: Enter any notes about the approval process.
-	* Rejection Notes: Enter any notes about the rejection process.
-	* Approval Date: Select the date the app was approved.
-	* Rejection Date: Select the date the app was rejected.
-	* Approval Time: Enter the time the app was approved.
-	* Rejection Time: Enter the time the app was rejected.
-	* App Type: Select the type of app (Game or Non Game).
-	* App Category: Select the category of the app (Game or Non Game).
-	* App Rating: Select the rating of the app (4+, 3+, 2+, or 1+).
+1. Enter the app name, version string, and build number exactly as they appear in your build system.
+2. Select the target store(s), upload date, and current review status. Fill in the Apple App ID or Google package name for the store(s) you selected.
+3. Add the submitter's contact information and any reviewer notes about what changed in this version.
+4. The approver completes the Decision section — select the approval decision, date, and name. If the build was rejected, include the store reviewer's feedback in the Rejection Reason field.
 
 ## Field-by-Field Explanation
-- **Mobile App Info** (1, text, required/optional): This field is for entering the name and other relevant details about the app.
-- **Contact Info** (2, text, required/optional): Enter the contact information for the app's developer or distributor.
-- **App Version** (3, number, required/optional): Enter the current version number of the app.
-- **App Build Number** (4, number, required/optional): Enter the build number of the app.
-- **App Upload Date** (5, date, required/optional): Select the date the app was uploaded.
-- **App Status** (6, select_one, required/optional): Select the current status of the app (Apple Review Queue, Apple Review in Progress, Approved, Not Approved, or Not Reviewed).
-- **App Rejection Reason** (7, text, required/optional): If the app is not approved, enter the reason for rejection.
-- **Developer Info** (8, text, required/optional): Enter any additional information about the developer or distributor.
-- **App Store** (9, select_multiple, required/optional): Select the store where the app is or will be published (Apple App Store or Google Play Store).
-- **Submission Type** (10, select_one, required/optional): Select the type of submission (Apple, Google, or Both).
-- **Apple App ID** (11, text, required/optional): Enter the app's Apple ID.
-- **Apple App Status** (12, select_one, required/optional): Select the current status of the app on Apple App Store (Pending, Approved, Removed, or Unknown).
-- **Google App ID** (13, text, required/optional): Enter the app's Google ID.
-- **Google App Status** (14, select_one, required/optional): Select the current status of the app on Google Play Store (Pending, Approved, Removed, or Unknown).
-- **Notes** (15, note, required/optional): Enter any additional notes about the app or approval process.
-- **Approval Notes** (16, note, required/optional): Enter any notes about the approval process.
-- **Rejection Notes** (17, note, required/optional): Enter any notes about the rejection process.
-- **Approval Date** (18, date, required/optional): Select the date the app was approved.
-- **Rejection Date** (19, date, required/optional): Select the date the app was rejected.
-- **Approval Time** (20, time, required/optional): Enter the time the app was approved.
-- **Rejection Time** (21, time, required/optional): Enter the time the app was rejected.
-- **App Type** (22, select_one, required/optional): Select the type of app (Game or Non Game).
-- **App Category** (23, select_multiple, required/optional): Select the category of the app (Game or Non Game).
-- **App Rating** (24, select_one, required/optional): Select the rating of the app (4+, 3+, 2+, or 1+).
+
+* **App Name** (`app_name`, text, required): The public display name of the app as it will appear in the store.
+* **App Version** (`app_version`, text, required): Version string, e.g., 2.4.1. Use text so values like "2.4.1" are not truncated.
+* **Build Number** (`app_build_number`, text, required): Internal build number for this submission.
+* **Target Store** (`app_platform`, select_multiple, required): Where this build is being submitted — Apple App Store, Google Play Store, or both.
+* **Upload Date** (`app_upload_date`, date, required): When the build was uploaded for store review.
+* **Apple App ID** (`apple_app_id`, text, optional): Numeric Apple identifier; leave blank for Google Play only submissions.
+* **Google Play Package Name** (`google_package_name`, text, optional): Application ID such as com.example.myapp.
+* **App Category** (`app_category`, select_one, required): Primary store category.
+* **Age Rating** (`app_rating`, select_one, optional): Store-assigned age rating.
+* **Review Status** (`app_status`, select_one, required): Current status — Not Submitted, Waiting for Review, In Review, Approved, or Rejected.
+* **Rejection Reason** (`app_rejection_reason`, text, optional): Store reviewer feedback or guideline reference when rejected.
+* **Submitter Name** (`submitter_name`, text, required): Person requesting approval.
+* **Submitter Email** (`submitter_email`, email, required): Contact for status updates.
+* **Development Team** (`developer_team`, text, optional): Team or vendor that produced the build.
+* **Review Notes** (`review_notes`, note, optional): Context for the approver, such as changelog highlights.
+* **Approval Decision** (`approval_decision`, select_one, optional): Approver's decision — Approved for Release, Approved with Conditions, Rejected, or Needs More Information.
+* **Decision Date** (`approval_date`, date, optional): When the decision was recorded.
+* **Approver Name** (`approver_name`, text, optional): Person who made the decision.
 
 ## Tips
-* Ensure you have accurate and up-to-date information about the app before filling out the form.
-* Double-check your answers for correctness and consistency.
-* If the app is rejected, provide clear and concise rejection notes to facilitate the approval process.
+
+* Use the same version string and build number that your CI system generated — mismatches cause confusion when correlating rejections to builds.
+* Attach or link the store review feedback separately if it is longer than the Rejection Reason field allows.
+* For resubmissions after a rejection, create a new entry with the incremented build number rather than overwriting the previous record.
+
+## Before Publishing
+
+This form is an internal intake and approval tracker — it does not submit anything to Apple or Google and does not guarantee store approval. Store review criteria change frequently; always verify requirements directly in App Store Connect and Google Play Console. Keep approver decisions and reviewer feedback access-controlled, since they may contain pre-release information. Do not collect Apple or Google account passwords in this form. If you store submitter emails, handle them under your organization's privacy and retention policy.

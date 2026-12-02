@@ -6,213 +6,208 @@ inputSchema:
     - id: 1
       name: first_page
       label: Introduction
-      hint: null
-      type: text
+      hint: This survey asks ministers and their offices about the challenges faced during the posting process. Your responses help the support team improve how postings are handled.
+      type: note
       options: []
       required: false
     - id: 2
       name: posting_experiences
-      label: Posting Experiences
-      hint: null
+      label: How many postings have you held?
+      hint: Enter the number of official postings you have held, for example 3.
       type: number
       options: []
       required: true
     - id: 3
       name: challenges
-      label: Challenges
-      hint: null
+      label: Which challenges did you face during your posting?
+      hint: Select all that apply. If your main challenges are not listed, choose Other.
       type: select_multiple
       options:
-      - Challenge 1
-      - Challenge 2
-      - Challenge 3
+      - Delayed posting orders
+      - Inadequate accommodation
+      - Limited office resources
+      - Distance from family
+      - Unclear terms of reference
+      - Political interference
+      - Other
       required: true
     - id: 4
       name: needed_support
-      label: Needed Support
-      hint: null
+      label: What type of support did you need most?
+      hint: Choose the single most important type of support you needed.
       type: select_one
       options:
-      - Support 1
-      - Support 2
-      - Support 3
+      - Logistics and relocation support
+      - Administrative staff
+      - Budget and resources
+      - Training and orientation
+      - None
+      - Other
       required: true
     - id: 5
       name: posting_experiences_2
-      label: Posting Experiences 2
-      hint: null
+      label: Describe your posting experiences in more detail.
+      hint: Share the highs and lows of your posting experience, or leave blank.
       type: text
       options: []
       required: false
     - id: 6
       name: comments
-      label: Comments
-      hint: null
+      label: Do you have any additional comments about your posting?
+      hint: Add anything about the posting process you want the survey team to see.
       type: text
       options: []
       required: false
     - id: 7
       name: date_of_posting
-      label: Date of Posting
-      hint: null
+      label: What date did your posting begin?
+      hint: Select the date your current posting started, if you know it.
       type: date
       options: []
       required: false
     - id: 8
       name: time_of_posting
-      label: Time of Posting
-      hint: null
+      label: What time did your posting begin?
+      hint: "Optional: the time your posting started. Skip if you do not have a specific time."
       type: time
       options: []
       required: false
     - id: 9
       name: email
-      label: Email
-      hint: null
+      label: Email address
+      hint: We will only use this to contact you about your responses, not for any other purpose.
       type: email
       options: []
       required: true
     - id: 10
       name: phone
-      label: Phone
-      hint: null
+      label: Phone number
+      hint: "Optional: a number where we can reach you for follow-up, including the country code."
       type: text
       options: []
       required: false
     - id: 11
       name: additional_comments
-      label: Additional Comments
-      hint: null
+      label: Additional comments
+      hint: Anything else about the posting process you would like to add.
       type: text
       options: []
       required: false
     - id: 12
       name: onboarding_decision
-      label: Onboarding Decision
-      hint: null
+      label: What is your decision on the onboarding plan?
+      hint: Select the decision you want recorded for the onboarding plan.
       type: select_one
       options:
-      - Decision 1
-      - Decision 2
-      - Decision 3
+      - Approve
+      - Approve with changes
+      - Reject
+      - Under review
       required: true
     - id: 13
       name: onboarding_plan
-      label: Onboarding Plan
-      hint: null
+      label: Describe your onboarding plan.
+      hint: Outline the steps you or your office propose for onboarding into the posting.
       type: text
       options: []
       required: false
     - id: 14
       name: follow_up_action
-      label: Follow-up Action
-      hint: null
+      label: What follow-up action should be taken?
+      hint: Describe the next action your office should take on this posting.
       type: text
       options: []
       required: false
     - id: 15
       name: assigned_staff
-      label: Assigned Staff
-      hint: null
+      label: Which role should be assigned to handle this posting?
+      hint: Choose the role responsible for handling this posting.
       type: select_one
       options:
-      - Staff 1
-      - Staff 2
-      - Staff 3
+      - HR Officer
+      - Office Administrator
+      - Departmental Coordinator
+      - Other
       required: true
     - id: 16
       name: posting_status
-      label: Posting Status
-      hint: null
+      label: What is the current status of the posting?
+      hint: Select the option that best reflects where the posting process stands now.
       type: select_one
       options:
-      - Status 1
-      - Status 2
-      - Status 3
+      - Pending
+      - In progress
+      - On hold
+      - Completed
       required: true
     - id: 17
       name: additional_posting_info
-      label: Additional Posting Info
-      hint: null
+      label: Any additional information about the posting?
+      hint: Add reference numbers, dates, or notes that help the team locate this posting.
       type: text
       options: []
       required: false
     - id: 18
       name: posting_experience
-      label: Posting Experience
-      hint: null
+      label: Describe your overall posting experience.
+      hint: Summarize how the posting process went for you in a few sentences.
       type: text
       options: []
       required: false
     - id: 19
       name: comments_on_staff
-      label: Comments on Staff
-      hint: null
+      label: Comments on assigned staff
+      hint: Share feedback on the staff who handled your posting, or leave blank.
       type: text
       options: []
       required: false
     - id: 20
       name: follow_up_status
-      label: Follow-up Status
-      hint: null
+      label: What is the status of the follow-up action?
+      hint: Select where the follow-up action currently stands.
       type: select_one
       options:
-      - Status 1
-      - Status 2
-      - Status 3
+      - Pending
+      - In progress
+      - Completed
+      - Blocked
       required: true
     - id: 21
       name: follow_up_comments
-      label: Follow-up Comments
-      hint: null
+      label: Follow-up comments
+      hint: Add notes about the follow-up action taken so far.
       type: text
       options: []
       required: false
     - id: 22
       name: next_steps
-      label: Next Steps
-      hint: null
+      label: What are the next steps?
+      hint: List the next steps agreed for this posting, in order.
       type: text
       options: []
       required: false
     - id: 23
       name: follow_up_action_plan
-      label: Follow-up Action Plan
-      hint: null
+      label: Describe the follow-up action plan.
+      hint: Outline the plan for resolving any outstanding issues with this posting.
       type: text
       options: []
       required: false
     - id: 24
       name: follow_up_staff
-      label: Follow-up Staff
-      hint: null
+      label: Which role should handle the follow-up action?
+      hint: Choose the role responsible for the follow-up action.
       type: select_one
       options:
-      - Staff 1
-      - Staff 2
-      - Staff 3
+      - HR Officer
+      - Office Administrator
+      - Departmental Coordinator
+      - Other
       required: true
-    - id: 25
-      name: follow_up_status
-      label: Follow-up Status
-      hint: null
-      type: select_one
-      options:
-      - Status 1
-      - Status 2
-      - Status 3
-      required: true
-    - id: 26
-      name: follow_up_comments
-      label: Follow-up Comments
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 27
       name: last_page
-      label: Last Page
-      hint: null
+      label: Thank you
+      hint: Thank you for completing the survey. Your responses will be reviewed by the posting support team.
       type: note
       options: []
       required: false

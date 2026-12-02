@@ -6,42 +6,35 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Best email address for campaign coordination and payment details.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional phone number in case the campaign team needs to reach you quickly.
       type: text
       options: []
       required: false
     - id: 5
-      name: role
-      label: Role
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: social_media_platform
-      label: Social Media Platform
-      hint: null
+      label: Social Media Platforms
+      hint: Select every platform where you can post campaign content.
       type: select_multiple
       options:
       - Instagram
@@ -51,136 +44,100 @@ inputSchema:
       - Twitter
       - Facebook
       required: true
-    - id: 7
+    - id: 6
       name: social_media_handle
-      label: Social Media Handle
-      hint: null
+      label: Main Social Media Handle
+      hint: Your username on the primary platform, for example @username.
       type: text
+      options: []
+      required: true
+    - id: 7
+      name: audience_size
+      label: Total Audience Size
+      hint: Combined number of followers across your selected platforms.
+      type: number
       options: []
       required: false
     - id: 8
-      name: audience_size
-      label: Audience Size
-      hint: null
+      name: engagement_rate
+      label: Average Engagement Rate
+      hint: Typical percentage of your audience that engages with your posts, such as 3.5.
       type: number
       options: []
       required: false
     - id: 9
-      name: engagement_rate
-      label: Engagement Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
       name: content_type
-      label: Content Type
-      hint: null
+      label: Content Types You Create
+      hint: Describe the formats you produce, such as photos, short videos, reels, or stories.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 10
+      name: collaboration_type
+      label: Collaboration Type
+      hint: Choose the type of partnership you are interested in.
+      type: select_one
+      options:
+      - Sponsored Post
+      - Affiliate Partnership
+      - Product Seeding
+      - Long-Term Ambassadorship
+      required: true
     - id: 11
-      name: content_topic
-      label: Content Topic
-      hint: null
+      name: posting_frequency
+      label: Planned Posting Frequency
+      hint: How often you can publish campaign content, such as twice a month.
       type: text
       options: []
       required: false
     - id: 12
-      name: content_length
-      label: Content Length
-      hint: null
-      type: number
+      name: campaign_start_date
+      label: Campaign Start Date
+      hint: Date you can begin posting campaign content.
+      type: date
       options: []
       required: false
     - id: 13
-      name: content_quality
-      label: Content Quality
-      hint: null
-      type: number
+      name: campaign_end_date
+      label: Campaign End Date
+      hint: Date the campaign content is expected to run until.
+      type: date
       options: []
       required: false
     - id: 14
-      name: posting_frequency
-      label: Posting Frequency
-      hint: null
+      name: payment_amount
+      label: Payment Amount
+      hint: Agreed payment for the collaboration in your local currency.
       type: number
       options: []
       required: false
     - id: 15
-      name: collaboration_type
-      label: Collaboration Type
-      hint: null
+      name: payment_method
+      label: Preferred Payment Method
+      hint: How you would like to receive payment, such as bank transfer or PayPal.
       type: text
       options: []
       required: false
     - id: 16
-      name: collaboration_terms
-      label: Collaboration Terms
-      hint: null
+      name: payment_terms
+      label: Payment Terms
+      hint: Agreed schedule and conditions for payment, for example 50% upfront and 50% on delivery.
       type: text
       options: []
       required: false
     - id: 17
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: payment_frequency
-      label: Payment Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: payment_terms_agreement
-      label: Payment Terms Agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: agreement_to_terms
-      label: Agreement to Terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: collaboration_agreement
-      label: Collaboration Agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: collaboration_terms_agreement
-      label: Collaboration Terms Agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: terms_and_conditions
-      label: Terms and Conditions
-      hint: null
+      name: content_notes
+      label: Content Notes
+      hint: Links to relevant past posts or ideas you have for the campaign.
       type: note
       options: []
       required: false
+    - id: 18
+      name: agreement_to_terms
+      label: I Agree to the Collaboration Terms
+      hint: Confirm you have read and accept the collaboration terms and conditions.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

@@ -1,211 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: dermal_filler_client_intake_form
+    title: Dermal Filler Client Intake Form
     pages:
     - id: 1
-      name: dermal_filler_client_intake_form
-      label: dermal_filler_client_intake_form
-      hint: null
+      name: client_name
+      label: Full Name
+      hint: Your legal name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: client_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Used for appointment confirmation and pre-treatment instructions.
       type: email
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: The best number to reach you about your booking or results.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: date
-      label: appointment_date
-      hint: null
+      required: true
+    - id: 4
+      name: appointment_date
+      label: Preferred Appointment Date
+      hint: When you'd like to come in; we'll confirm availability by email or phone.
       type: date
       options: []
       required: false
-    - id: 6
-      name: time
-      label: appointment_time
-      hint: null
+    - id: 5
+      name: appointment_time
+      label: Preferred Appointment Time
+      hint: Morning or afternoon preference; exact times are confirmed after review.
       type: time
       options: []
       required: false
+    - id: 6
+      name: treatment_goals
+      label: Treatment Goals
+      hint: What would you like to achieve? Select all that apply — this shapes your consultation.
+      type: select_multiple
+      options:
+      - Restore volume in cheeks or smile lines
+      - Lip augmentation
+      - Define jawline or chin
+      - Smooth under-eye hollows
+      - Hand rejuvenation
+      - Not sure yet — want professional advice
+      required: false
     - id: 7
-      name: note
-      label: additional_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: dermal_filler_procedure
-      label: dermal_filler_procedure
-      hint: null
-      type: select_multiple
-      options:
-      - DermaFirma
-      - Restylu
-      - Xeomin
-      required: false
-    - id: 9
       name: dermal_filler_treatment_areas
-      label: dermal_filler_treatment_areas
-      hint: null
+      label: Areas You Want Treated
+      hint: Select every area you're considering so enough consultation time is reserved.
       type: select_multiple
       options:
-      - Face
-      - Neck
+      - Lips
+      - Cheeks
+      - Nasolabial folds (smile lines)
+      - Under-eye area
       - Chin
       - Jawline
-      - Lips
-      - Eyes
-      - Nose
-      - Ears
+      - Temples
       - Hands
-      - Feet
+      required: true
+    - id: 8
+      name: previous_filler_experience
+      label: Previous Filler Experience
+      hint: Have you had dermal filler treatments before?
+      type: select_one
+      options:
+      - First time
+      - Within the past year
+      - One or more years ago
       required: false
-    - id: 10
+    - id: 9
       name: medical_history
-      label: medical_history
-      hint: null
+      label: Relevant Medical History
+      hint: Conditions that affect healing or bleeding — such as bleeding disorders, autoimmune disease, recent surgery, or scarring tendencies. Enter "none" if not applicable.
       type: text
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 10
       name: medication
-      label: current_medications
-      hint: null
+      label: Current Medications and Supplements
+      hint: Include blood thinners, aspirin, isotretinoin (Accutane), and herbal supplements — these can affect bruising and healing. Enter "none" if not applicable.
       type: text
       options: []
-      required: false
-    - id: 12
+      required: true
+    - id: 11
       name: allergies
-      label: allergies
-      hint: null
+      label: Allergies
+      hint: Especially lidocaine, other "-caine" numbing agents, latex, or hyaluronic acid products. Enter "none" if not applicable.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 12
+      name: pregnant_nursing
+      label: Are You Currently Pregnant or Nursing?
+      hint: Standard screening question — most clinics postpone filler while pregnant or breastfeeding.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Prefer not to answer
+      required: true
     - id: 13
-      name: medical_condition
-      label: medical_condition
-      hint: null
-      type: text
-      options: []
+      name: numbing_preference
+      label: Numbing Preference
+      hint: How would you like the treated area managed for comfort?
+      type: select_one
+      options:
+      - Topical numbing cream
+      - Ice pack only
+      - No numbing needed
+      - Not sure — please advise me
       required: false
     - id: 14
       name: doctor_name
-      label: doctor_name
-      hint: null
+      label: Primary Care Physician
+      hint: Optional — helps us coordinate care if a follow-up with your own doctor is ever needed.
       type: text
       options: []
       required: false
     - id: 15
       name: doctor_phone
-      label: doctor_phone
-      hint: null
+      label: Physician's Phone Number
+      hint: Only shared with your written permission, and only if medically necessary.
       type: text
       options: []
       required: false
     - id: 16
-      name: dermal_filler_doctor
-      label: dermal_filler_doctor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: dermal_filler_nurse
-      label: dermal_filler_nurse
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: dermal_filler_technician
-      label: dermal_filler_technician
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: dermal_filler_anesthesia
-      label: dermal_filler_anesthesia
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Lidocaine
-      - Xylocaine
-      required: false
-    - id: 20
-      name: dermal_filler_facial
-      label: dermal_filler_facial
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Xylocaine
-      - Loxilene
-      required: false
-    - id: 21
-      name: dermal_filler_botox
-      label: dermal_filler_botox
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Xylocaine
-      - Loxilene
-      required: false
-    - id: 22
-      name: dermal_filler_chemical_peel
-      label: dermal_filler_chemical_peel
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Xylocaine
-      - Loxilene
-      required: false
-    - id: 23
-      name: dermal_filler_hydroliplic
-      label: dermal_filler_hydroliplic
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Xylocaine
-      - Loxilene
-      required: false
-    - id: 24
-      name: dermal_filler_radio_frequency
-      label: dermal_filler_radio_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Xylocaine
-      - Loxilene
-      required: false
-    - id: 25
-      name: dermal_filler_other
-      label: dermal_filler_other
-      hint: null
+      name: questions_concerns
+      label: Questions or Concerns
+      hint: Anything you want addressed before treatment — recovery time, risks, longevity of results.
       type: text
       options: []
       required: false

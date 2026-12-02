@@ -1,57 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: online_order_form_without_payment
+    title: Order Request Form With Payment on Confirmation
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name so we know who to confirm the order with.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Where we send your order confirmation and final total before you pay anything.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone_number
+      label: Phone Number
+      hint: Optional, but helpful if we need to reach you quickly about substitutions or timing.
       type: text
       options: []
       required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
+    - id: 5
       name: service
-      label: Service
-      hint: null
+      label: Order Type
+      hint: Pick the kind of order you are placing so we route it correctly.
       type: select_one
       options:
-      - Service 1
-      - Service 2
-      - Service 3
-      required: false
-    - id: 5
+      - Standard order
+      - Custom order
+      - Bulk or repeat order
+      required: true
+    - id: 6
+      name: items_ordered
+      label: What Would You Like to Order?
+      hint: List each item and the quantity, plus any size, color, or specification that applies.
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: date
-      label: Date
-      hint: null
+      label: Requested Date
+      hint: The day you want to pick up or receive the order.
       type: date
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 8
       name: time
-      label: Time
-      hint: null
+      label: Preferred Time Window
+      hint: When you would like pickup or delivery to happen; we confirm what is possible.
       type: time
       options: []
       required: false
-    - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: note
+    - id: 9
+      name: order_notes
+      label: Order Notes
+      hint: Anything else we should know — allergies, delivery address details, deadlines, or questions.
+      type: text
       options: []
       required: false

@@ -1,25 +1,32 @@
-# email_verification_form - Help Guide
+# Email Verification Form - Help Guide
+
 ## Purpose
-This form is used to verify a user's email address for account setup purposes.
+This form verifies that a new user's email address is real and belongs to them before they start using their account. It is filled out by anyone creating an account who needs to confirm their email address, along with optional contact details. The form collects your name, email address (entered twice to catch typos), phone number, and country of residence, then sends a one-time verification link to your inbox.
 
 ## How To Complete This Form
-1. Fill out the form with your first name, last name, email address, phone number, and country of residence.
-2. Confirm your email address to ensure accuracy.
-3. Confirm your phone number if you have provided it.
-4. Click the "Submit" button to complete the form.
+1. Enter your first and last name (both optional).
+2. Type your email address, then re-enter it in the confirmation box so we know it is correct.
+3. Optionally add a phone number and confirm it.
+4. Select your country of residence if you want to provide it.
+5. Click "Submit," then open the verification link we email you to activate your account.
 
 ## Field-by-Field Explanation
-* **First name** (First name, text, required/optional): Enter your first name as it appears on your identification documents.
-* **Last name** (Last name, text, required/optional): Enter your last name as it appears on your identification documents.
-* **Email** (Email, email, required/optional): Enter your email address. This will be used for account creation and future communication.
-* **Confirm email** (Confirm email, email, required/optional): Enter your email address again to confirm accuracy.
-* **Phone number** (Phone number, text, required/optional): Enter your phone number if you have one. This will be used for account verification purposes.
-* **Country** (Country, select_one, required/optional): Select your country of residence from the list of options.
-* **Confirm phone number** (Confirm phone number, text, required/optional): Enter your phone number again to confirm accuracy. This field is only required if you have provided a phone number.
-* **Verify email** (Verify email, note, required/optional): This field is for administrative purposes only and is not a required field.
- 
+* **First name** (text, optional): Enter your first name if you would like it added to your account.
+* **Last name** (text, optional): Enter your last name if you would like it added to your account.
+* **Email address** (email, required): Enter the email address you want to verify. The verification link will be sent here, so double-check it.
+* **Confirm email address** (email, required): Type the same email address again to catch typing mistakes.
+* **Phone number** (text, optional): Add your phone number if you want it on file. It is not required to verify your email.
+* **Confirm phone number** (text, optional): Re-enter your phone number only if you added one above.
+* **Country** (select, optional): Choose your country of residence from the list.
+* **Check your inbox** (note): After submitting, watch for the verification email and click the link it contains to finish setting up your account.
 
 ## Tips
-* Make sure to double-check your email address for accuracy before confirming it.
-* If you have provided a phone number, double-check it for accuracy before confirming it.
-* If you are unsure about any of the information, contact our support team for assistance.
+* Verification links expire after a short time, so click it as soon as the email arrives.
+* If you don't see the email, check your spam or promotions folder before requesting a new link.
+* Make sure the two email fields match — a mismatched address cannot be verified.
+
+## Before publishing
+* Test that the verification email actually sends before going live: confirm the link lands in the inbox (not the spam folder) and that SPF and DKIM records are configured for your sending domain.
+* Set a clear link-expiry window and decide what happens if a user submits an email different from the one already on their account.
+* Only collect phone number and country if your workflow actually uses them; if you keep them, treat them as personal data and store no more than you need for account setup.
+* If your users are in the EU or California, review how this form's data collection fits your published privacy notice before going live.

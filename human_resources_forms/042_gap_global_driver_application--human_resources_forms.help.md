@@ -1,33 +1,23 @@
-## gap_global_driver_application - Help Guide
-### Purpose
-This form is designed to collect information about a driver's application. It is meant to be used to gather data about the driver's name, email, job title, department, location, start date, end date, time, and various other details.
+# Driver Application Form
 
-### How To Complete This Form
-To complete this form, follow the steps below:
+## Purpose
 
-1. Fill in the driver's application form with the following information:
-	* Enter the driver's **Name** in the first field.
-	* Provide the driver's **Email** in the second field.
-	* Enter the driver's **Job Title** in the third field.
-	* Select the driver's **Department** from the options provided.
-	* Enter the driver's **Location** in the fourth field.
-	* Choose the **Start Date** of the driver's availability.
-	* Choose the **End Date** of the driver's availability.
-	* Select the time of the driver's availability.
-	* Enter any additional **Note** regarding the driver's application.
-	* For the **Selected Options** fields, choose the options that apply to the driver's application:
-		+ Option 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10 are all **Yes/No** questions.
+This form collects applications for driver positions, including contact details, availability, driving experience, and responses to standard qualification questions. It gives the hiring team the information needed to screen candidates and move qualified applicants to the interview and background-check stage. It is meant to be completed by anyone applying for a driver role, such as a delivery driver or van operator.
 
-### Field-by-Field Explanation
-* **Driver Application**: Enter the driver's name in this field.
-* **Name**: Enter the driver's name in this field.
-* **Email**: Enter the driver's email address in this field.
-* **Phone**: Enter the driver's phone number in this field.
-* **Job Title**: Enter the driver's job title in this field.
-* **Department**: Select the department the driver is working for in this field.
-* **Location**: Enter the location of the driver's work in this field.
-* **Start Date**: Choose the date the driver is available to start work in this field.
-* **End Date**: Choose the date the driver's availability ends in this field.
-* **Time**: Select the time of the driver's availability in this field.
-* **Note**: Enter any additional notes regarding the driver's application in this field.
-* **Option 1, 2, 3, 4, 5, 6, 7, 8, 9, 10**: Each of these fields is a **Yes/No** question regarding the driver's application.
+## How to complete the form
+
+- **Full Name**, **Email Address**, and **Phone Number** are how the hiring team will contact you about next steps, so double-check them before submitting.
+- **Position Applying For** names the role you want, and **Preferred Department** and **Preferred Work Location** help route your application to the right depot or route type.
+- Use **Available to Start** and **Availability Ends** to describe how soon you can begin and how long your availability lasts.
+- Answer each of the ten **Yes/No** qualification questions honestly. They cover licensing, driving record, commercial experience, scheduling flexibility, and the background and drug-screening steps that are part of the driver hiring process.
+- Provide your **Driver's License Number** and **Years of Driving Experience** so the team can verify your eligibility before scheduling an interview.
+
+## Before publishing
+
+- Confirm that the qualification questions reflect the actual requirements for the role and the laws that apply to driver hiring in your location. Do not treat the questions as a complete legal eligibility screen; verify each applicant's credentials during onboarding.
+- Have a documented process for the background check and drug test you mention in the form, and explain to applicants what happens after submission (interview, screening, then a decision).
+- Make it clear in your confirmation message that submitting this form is an application only and does not guarantee employment, and state how long applicants should expect to wait before hearing back.
+
+## Data handling
+
+- This form collects personal information including date of birth, contact details, and a driver's license number. Store submissions securely, limit access to your recruiting and HR staff, and follow the employment-data and retention rules that apply in your region when reviewing, exporting, or deleting applications.

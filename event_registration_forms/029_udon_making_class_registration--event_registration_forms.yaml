@@ -1,99 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: udon_making_class_registration
+    title: Udon Making Class Session Setup Form
     pages:
     - id: 1
       name: session_date
       label: Session Date
-      hint: Select a date for your session
+      hint: Calendar date on which this udon-making session will run.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: session_time
-      label: Session Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 3
-      name: instructor_name
-      label: Instructor Name
-      hint: Enter the name of your instructor
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: class_name
       label: Class Name
-      hint: null
+      hint: Title shown to students on the calendar, e.g., Hand-Pulled Udon Basics.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 3
       name: start_time
       label: Session Start Time
-      hint: Select your desired session start time
+      hint: Time the class begins.
       type: time
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 4
       name: end_time
       label: Session End Time
-      hint: Select your desired session end time
+      hint: Time the class ends, including cleanup.
       type: time
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 5
       name: class_capacity
       label: Class Capacity
-      hint: null
+      hint: Maximum number of students. Match this to your available workstations, not room size.
       type: number
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: class_enrollment
+      label: Enrollment Type
+      hint: How this session can be booked.
+      type: select_one
+      options:
+      - Public Enrollment
+      - Private Group Booking
+      - Corporate or Team Event
+      required: true
+    - id: 7
+      name: instructor_name
+      label: Instructor Name
+      hint: Instructor assigned to teach this session.
+      type: text
+      options: []
+      required: true
     - id: 8
       name: instructor_email
       label: Instructor Email
-      hint: null
+      hint: Used for schedule confirmations and last-minute changes.
       type: email
       options: []
       required: false
     - id: 9
       name: instructor_phone
       label: Instructor Phone
-      hint: null
+      hint: Day-of contact number for schedule changes or emergencies.
       type: text
       options: []
       required: false
     - id: 10
-      name: class_enrollment
-      label: Class Enrollment
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
       name: registration_fee
-      label: Registration Fee
-      hint: null
+      label: Student Registration Fee
+      hint: Price per student in dollars and cents. Enter 0 if the session is free.
       type: number
       options: []
       required: false
-    - id: 12
+    - id: 11
       name: registration_fee_label
-      label: Session Fee Label
-      hint: null
+      label: Fee Description
+      hint: Short explanation of what the fee covers, e.g., Includes ingredients and apron rental.
       type: text
       options: []
       required: false
-    - id: 13
+    - id: 12
       name: instructor_fee
       label: Instructor Fee
-      hint: Enter the instructor's fee
+      hint: Internal only — agreed teaching rate for this session. Never shown to students.
       type: number
       options: []
       required: false

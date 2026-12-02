@@ -1,54 +1,62 @@
 inputSchema:
   type: object
   properties:
-    title: paul_rhodes_bakery_order_form
+    title: Paul Rhodes Bakery Order Form
     pages:
     - id: 1
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Your Name
+      hint: Full name for the order and pickup.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: order_date
-      label: order_date
-      hint: null
+      name: customer_email
+      label: Email
+      hint: Confirmation and pickup updates will be sent here.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Phone
+      hint: Mobile number for same-day order questions.
+      type: phone
+      options: []
+      required: true
+    - id: 4
+      name: pickup_date
+      label: Pickup Date
+      hint: Requested pickup date. Orders require at least 48 hours notice.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: order_time
-      label: order_time
-      hint: null
+      required: true
+    - id: 5
+      name: pickup_time
+      label: Pickup Time
+      hint: Preferred pickup window during bakery hours.
       type: time
       options: []
       required: false
-    - id: 4
-      name: bakery_order
-      label: bakery_order
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 6
-      name: customer_phone
-      label: customer_phone
-      hint: null
+      name: order_items
+      label: Order Details
+      hint: 'List items, quantities, and any flavors or sizes. Example: 2x sourdough
+        loaves, 1 dozen almond croissants.'
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: dietary_notes
+      label: Dietary Requirements or Allergies
+      hint: Include allergies or dietary needs so we can confirm what we can accommodate.
       type: text
       options: []
       required: false
-    - id: 7
-      name: order_notes
-      label: order_notes
-      hint: null
-      type: note
+    - id: 8
+      name: special_instructions
+      label: Special Instructions
+      hint: Message on cake, slicing, gift note, or other requests.
+      type: text
       options: []
       required: false

@@ -1,36 +1,36 @@
 inputSchema:
   type: object
   properties:
-    title: decision_support_evaluation_form
+    title: Decision Support Process Evaluation Form
     pages:
     - id: 1
       name: decision_support_process_used
-      label: Decision Support Process Used
-      hint: null
+      label: Which Decision Support Process Was Used
+      hint: Name the framework, tool, or group that supported the decision, such as a data analytics review, steering committee briefing, or outside consultant recommendation.
       type: text
       options: []
       required: false
     - id: 2
       name: decision_process_description
-      label: Description
-      hint: null
+      label: How the Support Process Was Run
+      hint: Describe how the support actually unfolded, including key meetings, analyses, reports, or handoffs between teams.
       type: text
       options: []
       required: false
     - id: 3
       name: decision_support_level
-      label: Decision Support Level
-      hint: null
+      label: Level of Support You Received
+      hint: Select how much decision support you personally received while working on this decision.
       type: select_one
       options:
       - High
       - Medium
       - Low
-      required: false
+      required: true
     - id: 4
       name: decision_support_impact
-      label: Decision Support Impact
-      hint: null
+      label: Impact of the Support on Your Work
+      hint: Select every level of impact the support had on your part of the decision. Choose more than one if different pieces of support affected you differently.
       type: select_multiple
       options:
       - High
@@ -39,82 +39,82 @@ inputSchema:
       required: false
     - id: 5
       name: decision_making_process
-      label: Decision Making Process
-      hint: null
+      label: Steps Taken to Reach the Decision
+      hint: Outline the main steps from first request to final call, so reviewers can see where support helped or slowed things down.
       type: text
       options: []
       required: false
     - id: 6
       name: stakeholders_involved
       label: Stakeholders Involved
-      hint: null
+      hint: List the people, roles, departments, or external parties who took part in or were affected by the decision.
       type: text
       options: []
       required: false
     - id: 7
       name: decision_outcome
-      label: Decision Outcome
-      hint: null
-      type: time
+      label: Decision Outcome Summary
+      hint: Summarize what was finally decided and whether it is being implemented as planned.
+      type: text
       options: []
       required: false
     - id: 8
       name: evaluation_form
-      label: Evaluation Form
-      hint: null
+      label: About This Evaluation
+      hint: Your answers go to the operations team, who use them to improve how decision support is delivered before the next major decision cycle.
       type: note
       options: []
       required: false
     - id: 9
       name: evaluation_outcome
-      label: Evaluation Outcome
-      hint: null
+      label: Overall Assessment of the Support
+      hint: Rate the decision support you received overall, from very good to poor.
       type: select_one
       options:
       - Very Good
       - Good
       - Fair
       - Poor
-      required: false
+      required: true
     - id: 10
       name: recommendations_for_improvement
       label: Recommendations for Improvement
-      hint: null
+      hint: Suggest one or two concrete changes that would have made the support more useful, faster, or clearer.
       type: text
       options: []
       required: false
     - id: 11
       name: additional_comments
-      label: Additional Comments
-      hint: null
+      label: Additional Comments on the Decision
+      hint: Add anything else about the decision itself or the circumstances around it that reviewers should know.
       type: text
       options: []
       required: false
     - id: 12
       name: evaluation_form_comments
-      label: Evaluation Form Comments
-      hint: null
+      label: Feedback on This Evaluation Form
+      hint: Tell us if any question was confusing or missing, so we can improve the form itself.
       type: text
       options: []
       required: false
     - id: 13
       name: evaluation_process_time
-      label: Evaluation Process Time
-      hint: null
+      label: Time Spent Completing This Evaluation (Minutes)
+      hint: Enter roughly how many minutes it took you to fill out this form.
       type: number
       options: []
       required: false
     - id: 14
       name: evaluation_process_rating
-      label: Evaluation Process Rating
-      hint: null
+      label: Overall Rating (1-10)
+      hint: Give the decision support process a score from 1 (not useful at all) to 10 (extremely useful).
       type: number
       options: []
-      required: false
+      required: true
     - id: 15
       name: evaluation_form_version
-      label: Evaluation Form Version
-      hint: null
+      label: Form Version
+      hint: Enter the version shown on the form cover page, for example 2026-v1, so results stay comparable across cycles.
       type: text
       options: []
       required: false

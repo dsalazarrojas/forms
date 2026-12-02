@@ -1,37 +1,36 @@
-## Seminar Attendee Feedback Check In Form - Help Guide
-### Purpose
+# Seminar Attendee Check-In and Feedback Form - Help Guide
 
-This form is for seminar attendees to check in and provide feedback on their experience. It's used to track attendance and collect suggestions for improving future events.
+## Purpose
 
-### How To Complete This Form
+This form lets seminar attendees check in and share feedback on the event in a single submission. It is used by attendees to confirm that they were present, rate the content, speaker, and logistics, and suggest improvements that help organizers plan better future seminars.
 
-1. **To start, enter your First and Last names, email address, and confirm your attendance**. You can do this on the first page.
-2. **Fill out any additional pages as needed**. Depending on the form, you may be asked to provide further information.
+## How To Complete This Form
 
-### Field-by-Field Explanation
+Enter your name and email, then confirm the seminar date you attended and your attendance status. Rate the seminar overall and the individual aspects that apply to your experience, then add brief comments about what was most valuable and what could be improved. Choose how you would like to be contacted if follow-up is needed.
 
-* ****FirstName** (Text): Enter your first name
-* ****LastName** (Text): Enter your last name
-* ****Email** (Email): Enter your email address. This will help us keep in touch with you.
-* ****ConfirmedAttendance** (Number): If you have checked in, select 'Yes', otherwise select 'No'
-* ****Feedback** (Text): Share any thoughts or concerns you may have about the seminar.
-* ****Suggestions** (Text): If you have any ideas or suggestions for improving future events, enter them here.
-* ****ContactUs** (Text): If you have any questions or would like more information, feel free to reach out to us. If you would like to be contacted, select the relevant option.
-* ****Comments** (Text): Any additional comments you'd like to make about your experience.
-* ****Date** (Date): The date you attended the seminar.
-* ****Time** (Time): The time you attended the seminar.
-* ****ConfirmedDate** (Date): The date you confirmed your attendance.
-* ****ConfirmedTime** (Time): The time you confirmed your attendance.
-* ****HasConfirmedAttendence** (Select One): If you have confirmed attending, select 'Yes', otherwise select 'No'. 
-* ****CommentsConfirmed** (Text): Any comments about confirming your attendance. 
-* ****HasReceivedSuggestions** (Select One): If you have received any suggestions, select 'Yes', otherwise select 'No'. 
-* ****CommentsSuggestion** (Text): Any comments about receiving suggestions. 
-* ****ContactUs** (Text): If you would like to be contacted, enter your contact information here.
-* ****ContactMethod** (Text): If you would like to be contacted, enter the method of contact you prefer (e.g., email, phone).
-* ****ContactEmail** (Email): If you would like to be contacted via email, enter your email address.
-* ****ContactPhone** (Text): If you would like to be contacted via phone, enter your phone number.
-* ****ContactWebsite** (Text): If you have a website where you can be contacted, enter the URL.
-* ****HasConfirmedContact** (Select One): If you have confirmed you would like to be contacted, select 'Yes', otherwise select 'No'. 
-* ****CommentsContact** (Text): Any comments about being contacted. 
-* ****HasConfirmedWebsite** (Select One): If you have confirmed your website URL, select 'Yes', otherwise select 'No'. 
-* ****HasConfirmedPhone** (Select One): If you have confirmed your phone number, select 'Yes', otherwise select 'No'.
+## Field-by-Field Explanation
+
+* **First Name** (`first_name`, `text`, required): Your given name for attendance records.
+* **Last Name** (`last_name`, `text`, required): Your family name.
+* **Email Address** (`email`, `email`, required): For attendance confirmation and any certificate or follow-up materials.
+* **Phone Number** (`phone`, `text`, optional): For day-of contact only; not required for feedback.
+* **Seminar Date Attended** (`seminar_date`, `date`, required): The date of the session you attended.
+* **Attendance Confirmation** (`attendance_status`, `select_one`, required): Whether you attended in full, partially, or were registered but absent.
+* **Overall Seminar Rating** (`overall_rating`, `select_one`, required): Your overall assessment from Excellent to Poor.
+* **Quality of Content** (`content_rating`, `select_one`, optional): How useful and clear the material was.
+* **Speaker or Facilitator Rating** (`speaker_rating`, `select_one`, optional): Effectiveness of the presenter.
+* **Organization and Logistics** (`organization_rating`, `select_one`, optional): Venue, timing, and coordination of the event.
+* **Most Valuable Part of the Seminar** (`most_valuable`, `text`, optional): What you found most useful or memorable.
+* **Suggestions for Improvement** (`suggestions`, `text`, optional): Concrete ideas for future events.
+* **Topics You Would Like in Future Seminars** (`future_topics`, `text`, optional): Subjects you would like the organizer to cover next time.
+* **How Would You Like to Be Contacted?** (`contact_preference`, `select_one`, optional): Choose email, phone, or no follow-up.
+* **Additional Comments** (`additional_comments`, `text`, optional): Any other feedback not covered above.
+
+## Tips
+
+* Complete the form soon after the seminar while details are fresh; specific feedback about sessions or speakers is more actionable than a general rating.
+* If you attended only part of the seminar, note which sessions you missed in Additional Comments so ratings can be interpreted correctly.
+
+## Before Publishing
+
+Update the seminar title, date, and location in your event announcement and confirm that the date field reflects the actual event — not a generic placeholder. This form records attendance as self-reported; it does not by itself verify attendance for credit, certification, or compliance purposes, so decide whether a separate check-in or sign-in process is needed. Keep contact information collected here limited to event follow-up and handle it according to your privacy notice. Review optional follow-up preferences before using responses for marketing outreach.

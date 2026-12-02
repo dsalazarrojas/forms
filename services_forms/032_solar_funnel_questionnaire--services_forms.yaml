@@ -4,312 +4,247 @@ inputSchema:
     title: Solar Funnel Questionnaire
     pages:
     - id: 1
-      name: first_page
-      label: first_page
-      hint: null
-      type: text
+      name: section_contact
+      label: Contact Information
+      hint: How we can reach you about your solar project.
+      type: note
       options: []
       required: false
     - id: 2
-      name: select_one
-      label: Select One
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
+      name: full_name
+      label: Full Name
+      hint: Your first and last name.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
+      name: email_address
+      label: Email Address
+      hint: We'll send your solar estimate to this address.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: phone_number
+      label: Phone Number
+      hint: A number where we can reach you for a quick call.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: service_address
+      label: Service Address
+      hint: The property where the solar system would be installed.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: note
-      label: note
-      hint: null
+      name: section_property
+      label: Property Details
+      hint: A few questions about your roof so we can check suitability.
       type: note
       options: []
       required: false
     - id: 7
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: first_page_2
-      label: first_page_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: select_one_2
-      label: Select One 2
-      hint: null
+      name: home_ownership
+      label: Do You Own This Home?
+      hint: Solar panels usually require ownership of the property.
       type: select_one
       options:
-      - option 4
-      - option 5
-      - option 6
+      - Yes, I Own It
+      - No, I Rent
+      - Other
       required: true
-    - id: 11
-      name: select_multiple_2
-      label: Select Multiple 2
-      hint: null
-      type: select_multiple
+    - id: 8
+      name: roof_type
+      label: Roof Type
+      hint: What material is your roof made of.
+      type: select_one
       options:
-      - option 7
-      - option 8
-      - option 9
+      - Asphalt Shingle
+      - Metal
+      - Tile
+      - Flat
+      - Slate
+      - Not Sure
+      required: false
+    - id: 9
+      name: roof_age
+      label: Roof Age
+      hint: Roughly how old is your roof.
+      type: select_one
+      options:
+      - Less than 5 Years
+      - 5-10 Years
+      - 10-15 Years
+      - More Than 15 Years
+      - Not Sure
+      required: false
+    - id: 10
+      name: roof_shading
+      label: Shade on the Roof
+      hint: How much shade hits the roof during the day.
+      type: select_one
+      options:
+      - Minimal or No Shade
+      - Some Shade
+      - Heavy Shade
+      - Not Sure
+      required: false
+    - id: 11
+      name: section_energy
+      label: Energy Usage
+      hint: This helps us size your system and estimate savings.
+      type: note
+      options: []
       required: false
     - id: 12
-      name: date_2
-      label: date_2
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: monthly_bill
+      label: Average Monthly Electricity Bill
+      hint: Choose the range that best matches your typical monthly bill.
+      type: select_one
+      options:
+      - Under $100
+      - $100-$200
+      - $200-$300
+      - $300-$500
+      - Over $500
+      - Not Sure
+      required: true
     - id: 13
-      name: time_2
-      label: time_2
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: energy_goal
+      label: Main Goal for Going Solar
+      hint: What matters most to you.
+      type: select_one
+      options:
+      - Lower My Electric Bills
+      - Backup Power During Outages
+      - Reduce My Carbon Footprint
+      - Energy Independence
+      - Increase Home Value
+      required: true
     - id: 14
-      name: note_2
-      label: note_2
-      hint: null
+      name: section_system
+      label: System Preferences
+      hint: Tell us what you're thinking about for the system itself.
       type: note
       options: []
       required: false
     - id: 15
-      name: email_2
-      label: email_2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: phone_2
-      label: phone_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: first_page_3
-      label: first_page_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: select_one_3
-      label: Select One 3
-      hint: null
+      name: purchase_type
+      label: Preferred Purchase Type
+      hint: How you'd prefer to pay for the system.
       type: select_one
       options:
-      - option 10
-      - option 11
-      - option 12
-      required: true
-    - id: 19
-      name: select_multiple_3
-      label: Select Multiple 3
-      hint: null
-      type: select_multiple
+      - Buy Outright
+      - Finance a Loan
+      - Lease
+      - Power Purchase Agreement
+      - Not Sure Yet
+      required: false
+    - id: 16
+      name: battery_interest
+      label: Interested in Battery Backup
+      hint: Whether you want storage for outages and nighttime power.
+      type: select_one
       options:
-      - option 13
-      - option 14
-      - option 15
+      - 'Yes'
+      - Maybe
+      - 'No'
+      - Not Sure
       required: false
-    - id: 20
-      name: date_3
-      label: date_3
-      hint: null
-      type: date
-      options: []
+    - id: 17
+      name: timeline
+      label: When Are You Looking to Go Solar?
+      hint: How soon you'd like to start.
+      type: select_one
+      options:
+      - As Soon as Possible
+      - Within 1-3 Months
+      - Within 3-6 Months
+      - Within 6-12 Months
+      - Just Exploring for Now
+      required: true
+    - id: 18
+      name: roof_repairs
+      label: Do You Need Roof Repairs First?
+      hint: Solar is usually installed on a roof in good condition.
+      type: select_one
+      options:
+      - No Repairs Needed
+      - Yes, Minor Repairs
+      - Yes, Major Repairs
+      - Not Sure
       required: false
-    - id: 21
-      name: time_3
-      label: time_3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: note_3
-      label: note_3
-      hint: null
+    - id: 19
+      name: section_contact_pref
+      label: Contact Preferences
+      hint: How and when you'd like us to follow up.
       type: note
       options: []
       required: false
+    - id: 20
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How we should reach you first.
+      type: select_one
+      options:
+      - Email
+      - Phone Call
+      - Text Message
+      required: true
+    - id: 21
+      name: best_contact_time
+      label: Best Time to Reach You
+      hint: When is most convenient for a call.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - Weekends
+      - No Preference
+      required: false
+    - id: 22
+      name: heard_about
+      label: How Did You Hear About Us?
+      hint: Helps us improve our marketing.
+      type: select_one
+      options:
+      - Internet Search
+      - Social Media
+      - Referral From Someone I Know
+      - Mail or Flyer
+      - Radio or TV
+      - Other
+      required: false
     - id: 23
-      name: email_3
-      label: email_3
-      hint: null
-      type: email
+      name: section_final
+      label: Final Questions
+      hint: Anything else you'd like to tell us.
+      type: note
       options: []
       required: false
     - id: 24
-      name: phone_3
-      label: phone_3
-      hint: null
+      name: additional_comments
+      label: Questions or Comments
+      hint: Any details about your project we should know.
       type: text
       options: []
       required: false
     - id: 25
-      name: first_page_4
-      label: first_page_4
-      hint: null
-      type: text
+      name: preferred_start_date
+      label: Preferred Installation Start Date
+      hint: If you already have a rough timeline in mind.
+      type: date
       options: []
       required: false
     - id: 26
-      name: select_one_4
-      label: Select One 4
-      hint: null
+      name: contact_consent
+      label: I Consent to Be Contacted About Solar Options
+      hint: Required so we can follow up with your estimate.
       type: select_one
       options:
-      - option 17
-      - option 18
-      - option 19
+      - Yes, I Consent
+      - 'No'
       required: true
-    - id: 27
-      name: select_multiple_4
-      label: Select Multiple 4
-      hint: null
-      type: select_multiple
-      options:
-      - option 20
-      - option 21
-      - option 22
-      required: false
-    - id: 28
-      name: date_4
-      label: date_4
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 29
-      name: time_4
-      label: time_4
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 30
-      name: note_4
-      label: note_4
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 31
-      name: email_4
-      label: email_4
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 32
-      name: phone_4
-      label: phone_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: first_page_5
-      label: first_page_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: select_one_5
-      label: Select One 5
-      hint: null
-      type: select_one
-      options:
-      - option 22
-      - option 23
-      - option 24
-      required: true
-    - id: 35
-      name: select_multiple_5
-      label: Select Multiple 5
-      hint: null
-      type: select_multiple
-      options:
-      - option 25
-      - option 26
-      - option 27
-      required: false
-    - id: 36
-      name: date_5
-      label: date_5
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 37
-      name: time_5
-      label: time_5
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 38
-      name: note_5
-      label: note_5
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 39
-      name: email_5
-      label: email_5
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 40
-      name: phone_5
-      label: phone_5
-      hint: null
-      type: text
-      options: []
-      required: false

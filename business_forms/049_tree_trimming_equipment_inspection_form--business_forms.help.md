@@ -1,66 +1,34 @@
-# tree_trimming_equipment_inspection_form - Help Guide
+# Tree Trimming Equipment Inspection
+
 ## Purpose
-This form is designed to help inspect and track the condition of tree trimming equipment. It collects information about the equipment, its status, and the results of the inspection. This form is intended to be completed by the user who performs the inspection.
+This inspection form is for crew leads, safety officers, and field technicians who check tree-trimming equipment before and after use. It documents who inspected which piece of equipment, its condition, and whether it is safe to keep in service. The form collects identification, condition ratings, dated checks, and the final pass/fail decision for the equipment record.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Enter your user information in the "User Information" page.
-2. Select the type of equipment that is being inspected.
-3. Indicate the current status of the equipment (Active or Inactive).
-4. Select the condition of the equipment (Yes or No).
-5. Enter the serial number of the equipment, if applicable.
-6. Enter the date of the last inspection, if applicable.
-7. Enter the date of the next scheduled inspection, if applicable.
-8. Add any comments or notes about the inspection.
-9. Indicate if an inspector was assigned (Yes or No).
-10. Select the result of the inspection (Yes or No).
-11. Enter the date you signed the form.
-12. Sign your name to confirm that you have completed the inspection.
-13. Add any comments or notes about the inspection.
+1. Enter your name, the equipment name or asset ID, and select the equipment type.
+2. Record the current status, overall condition, serial number, and last and next inspection dates.
+3. Describe what you checked in Inspection Notes, mark any deficiencies, and select Pass, Pass with Minor Issues, or Fail.
+4. Enter the inspection date, type your name as signature, and add any follow-up actions needed.
 
 ## Field-by-Field Explanation
-### User Information
-* **User Information** (`user_information`, `text`, not required): Enter your name and contact information so that we can reach you for any further questions or follow-up actions.
 
-### Name
-* **Name** (`name`, `text`, not required): Enter the name of the equipment being inspected.
+- **Inspector Name** — The person who physically inspected the equipment. Use your legal name for the audit trail.
+- **Equipment Name or Asset ID** — How the shop tracks this item (e.g., "Chipper #3"). Be specific enough that another crew can find it.
+- **Equipment Type** — Choose the closest category; select Other and describe in notes if the item does not fit the list.
+- **Equipment Status** — Whether the item is currently in service or has been pulled for repair or retirement.
+- **Overall Condition** — Your rating today. Choose Poor — Do Not Use if any defect makes the equipment unsafe.
+- **Serial Number** — Manufacturer serial, if legible on the plate. Helps with warranty and recall checks.
+- **Last Inspection Date** — When this item was last inspected, if known.
+- **Next Inspection Due Date** — When the next scheduled inspection is due per your maintenance program.
+- **Inspection Notes** — Free text for what you checked (chain tension, guards, hydraulics, harness stitching, etc.) and what you found.
+- **Deficiencies Found** — Check all that apply. If you select Other, explain in Additional Comments.
+- **Inspection Result** — The binding outcome. Fail means tag the equipment and remove it from service immediately.
+- **Inspection Date** — Date of this inspection.
+- **Inspector Signature** — Type your full name to certify the inspection was performed as recorded.
+- **Additional Comments** — Parts to order, supervisor notified, photos attached elsewhere, or other follow-up.
+- **Certification Due Date** — For items requiring formal certification (e.g., aerial lift annual), the date certification expires.
 
-### Equipment Type
-* **Equipment Type** (`equipment_type`, `select_one`, not required): Select the type of equipment being inspected from the options provided.
-
-### Equipment Status
-* **Equipment Status** (`equipment_status`, `select_multiple`, not required): Indicate the current status of the equipment. You can select both Active and Inactive if the equipment is both.
-
-### Equipment Condition
-* **Equipment Condition** (`equipment_condition`, `select_multiple`, not required): Select the condition of the equipment. You can select both Yes and No if the equipment is in both conditions.
-
-### Serial Number
-* **Serial Number** (`serial_number`, `text`, not required): Enter the serial number of the equipment, if applicable.
-
-### Last Inspection Date
-* **Last Inspection Date** (`last_inspection_date`, `date`, not required): Enter the date of the last inspection, if applicable.
-
-### Next Inspection Date
-* **Next Inspection Date** (`next_inspection_date`, `date`, not required): Enter the date of the next scheduled inspection, if applicable.
-
-### Notes
-* **Notes** (`notes`, `note`, not required): Add any comments or notes about the inspection.
-
-### Assigned Inspector
-* **Assigned Inspector** (`assigned_inspector`, `select_one`, not required): Indicate if an inspector was assigned to perform the inspection (Yes or No).
-
-### Inspection Result
-* **Inspection Result** (`inspection_result`, `select_one`, not required): Select the result of the inspection (Yes or No).
-
-### Signature Date
-* **Signature Date** (`signature_date`, `date`, not required): Enter the date you signed the form.
-
-### Signature
-* **Signature** (`signature`, `select_multiple`, not required): Sign your name to confirm that you have completed the inspection.
-
-### Comments
-* **Comments** (`comments`, `text`, not required): Add any additional comments or notes about the inspection.
-
-### Certification Date
-* **Certification Date** (`certification_date`, `date`, not required): Enter the date of certification, if applicable.
+## Before publishing
+- This form records an inspection; it does not certify compliance with OSHA, ANSI Z133, or manufacturer requirements on its own. Keep operator training, manufacturer manuals, and any third-party certification records separately.
+- Failed equipment must be physically tagged and removed from service — a form entry alone does not prevent use. Add your lockout/tagout step to the workflow before publishing.
+- Customize the Equipment Type and Deficiencies lists to match your actual fleet, and set the Next Inspection Due Date to auto-calculate from your maintenance interval if your platform supports it.
+- Store completed inspections with maintenance logs for at least the period required by your insurer and safety program. Restrict editing after signature so the record cannot be altered without an audit entry.

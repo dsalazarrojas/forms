@@ -1,80 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: stripe_product_order_form
+    title: Stripe Product Order Entry
     pages:
     - id: 1
       name: order_product
-      label: Order A Product
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Customer Name
+      hint: The person or business placing the order, as they'd like it on the receipt.
+      type: text
+      options: []
+      required: true
     - id: 2
       name: customer_email
       label: Customer Email
-      hint: null
+      hint: Used to send the Stripe payment link and order confirmation.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: customer_phone
-      label: Customer Phone
-      hint: null
+      label: Customer Phone Number
+      hint: Optional backup contact if the email bounces or payment stalls.
       type: text
       options: []
       required: false
     - id: 4
       name: product_name
-      label: Product Name
-      hint: null
+      label: Product or SKU
+      hint: The exact product name or stock code so inventory matches the charge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: product_quantity
-      label: Product Quantity
-      hint: null
+      label: Quantity Ordered
+      hint: How many units the customer is buying.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: product_price
-      label: Product Price
-      hint: null
+      label: Unit Price
+      hint: Current listed price per unit, in numbers only (e.g. 24.99).
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
       name: total_cost
-      label: Total Cost
-      hint: null
+      label: Order Total
+      hint: Quantity times unit price, plus any shipping or tax you agreed with the customer.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: note
+      label: Special Instructions
+      hint: Gift wrapping, delivery window, color preference, or anything promised on the call.
+      type: text
       options: []
       required: false
     - id: 9
       name: order_status
       label: Order Status
-      hint: null
+      hint: Leave as Pending when logging the order; update as it moves through fulfillment.
       type: select_one
       options:
       - Pending
+      - Paid, awaiting shipment
       - Shipped
+      - Delivered
       - Cancelled
       required: false
     - id: 10
       name: order_date
       label: Order Date
-      hint: null
+      hint: The day the order was placed with the customer.
       type: date
       options: []
-      required: false
+      required: true

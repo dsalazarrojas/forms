@@ -1,197 +1,171 @@
 inputSchema:
   type: object
   properties:
-    title: coronavirus_intake_form_for_massage_therapy
+    title: Coronavirus Intake Form for Massage Therapy
     pages:
     - id: 1
-      name: coronavirus_intake_form
-      label: coronavirus_intake_form
-      hint: null
-      type: text
+      name: client_info
+      label: Client Information
+      hint: Your contact details so we can reach you about your appointment.
+      type: note
       options: []
       required: false
     - id: 2
-      name: massage_therapist_info
-      label: massage_therapist_info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name as it appears on your booking
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_conditions
-      label: medical_conditions
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Your email address
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: medical_history
-      label: medical_history
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A phone number where we can reach you
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: vaccination_status
-      label: vaccination_status
-      hint: null
-      type: select_one
-      options:
-      - Vaccinated
-      - Not vaccinated
-      - Prefer not to answer
+      name: health_screening
+      label: Health Screening
+      hint: Answer these questions honestly before your appointment.
+      type: note
+      options: []
       required: false
     - id: 6
-      name: fever
-      label: fever
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: cough
-      label: cough
-      hint: null
+      name: vaccination_status
+      label: Vaccination Status
+      hint: Your COVID-19 vaccination status
       type: select_one
       options:
-      - Mild
-      - Moderate
-      - Severe
-      required: false
-    - id: 8
-      name: difficulty_breathing
-      label: difficulty_breathing
-      hint: null
+      - Fully vaccinated
+      - Partially vaccinated
+      - Not vaccinated
+      - Prefer not to answer
+      required: true
+    - id: 7
+      name: current_symptoms
+      label: Current COVID-19 Symptoms
+      hint: Select any symptoms you have today
       type: select_multiple
       options:
       - None
-      - Mild
-      - Moderate
-      - Severe
-      required: false
+      - Fever
+      - Cough
+      - Difficulty breathing
+      - Sore throat
+      - Loss of taste or smell
+      - Fatigue
+      - Runny nose
+      required: true
+    - id: 8
+      name: recent_symptoms
+      label: Symptoms in the Last 14 Days
+      hint: Have you had any of these symptoms in the past two weeks
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: travel_history
-      label: travel_history
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: known_exposure
+      label: Known Exposure
+      hint: Have you been in close contact with someone diagnosed with COVID-19 in the last 14 days
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 10
-      name: medical_conditions
-      label: medical_conditions
-      hint: null
+      name: recent_travel
+      label: Recent Travel
+      hint: Any travel outside your local area in the last 14 days
       type: text
       options: []
       required: false
     - id: 11
-      name: medications
-      label: medications
-      hint: null
-      type: text
+      name: medical_history
+      label: Medical History
+      hint: Tell us about any conditions or concerns so we can adapt your session safely.
+      type: note
       options: []
       required: false
     - id: 12
-      name: allergies
-      label: allergies
-      hint: null
+      name: medical_conditions
+      label: Medical Conditions
+      hint: List any medical conditions your therapist should know about
       type: text
       options: []
       required: false
     - id: 13
-      name: health_insurance
-      label: health_insurance
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Prefer not to answer
+      name: medications
+      label: Current Medications
+      hint: List any medications you are currently taking
+      type: text
+      options: []
       required: false
     - id: 14
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List any allergies or sensitivities, including to oils or lotions
       type: text
       options: []
       required: false
     - id: 15
-      name: emergency_contact_number
-      label: emergency_contact_number
-      hint: null
+      name: recent_procedure
+      label: Recent Surgery or Procedure
+      hint: Any surgery, procedure, or major illness in the last six months
       type: text
       options: []
       required: false
     - id: 16
-      name: doctor_name
-      label: doctor_name
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name of someone to contact in an emergency
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: doctor_phone
-      label: doctor_phone
-      hint: null
+      name: emergency_contact_number
+      label: Emergency Contact Phone
+      hint: Phone number for your emergency contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: doctor_email
-      label: doctor_email
-      hint: null
-      type: email
+      name: doctor_name
+      label: Primary Care Doctor
+      hint: Name of your primary care physician, if you have one
+      type: text
       options: []
       required: false
     - id: 19
-      name: doctor_address
-      label: doctor_address
-      hint: null
+      name: doctor_phone
+      label: Primary Care Doctor Phone
+      hint: Phone number for your doctor's office
       type: text
       options: []
       required: false
     - id: 20
-      name: medical_history
-      label: medical_history
-      hint: null
-      type: text
+      name: consent
+      label: Consent
+      hint: Confirm you understand and agree to the intake and screening process.
+      type: note
       options: []
       required: false
     - id: 21
-      name: medical_history_details
-      label: medical_history_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_procedure
-      label: medical_procedure
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: medical_procedure_details
-      label: medical_procedure_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: consent
-      label: consent
-      hint: null
+      name: consent_choice
+      label: Consent to Screening and Treatment
+      hint: I confirm the information above is accurate and I consent to the intake and screening process
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: submit
-      label: submit
-      hint: null
-      type: select_one
-      options:
-      - Submit
-      - Cancel
-      required: false
+      - I consent
+      - I do not consent
+      required: true

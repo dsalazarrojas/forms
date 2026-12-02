@@ -1,35 +1,30 @@
 # Gaming System Order Form - Help Guide
+
 ## Purpose
-This form is designed to collect order-related information from customers for new orders.
+
+This form lets customers place an order for a gaming system, such as a PlayStation, Xbox, Nintendo Switch, or gaming PC. It is filled out by the customer placing the order and collects their contact and shipping details, which system and accessories they want, quantity, delivery method, and preferred payment method. The information is used by the retailer or reseller to prepare and fulfil the order and to get back in touch with the customer.
 
 ## How To Complete This Form
 
-1. Fill in the required fields with your information.
-2. Select your preferred payment method and game system.
-3. Optionally, provide any additional notes or comments.
+1. Enter your name, email, and shipping address first, since those are needed to process any order.
+2. Choose the system you want, add any accessories you would like, and enter the quantity.
+3. Select how you want the order delivered and how you plan to pay.
+4. Add anything important in the notes field before submitting.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`first_name`, `text`, required): Enter your first name.
-* **Last Name** (`last_name`, `text`, required): Enter your last name.
-* **Email** (`prophets_email`, `email`, optional): Enter a valid email address.
-* **Phone** (`phone`, `text`, optional): Enter your phone number.
-* **Order Details** (`order_details`, `text`, optional): Provide any additional details about your order.
-* **Payment Method** (`payment_method`, `select_one`, optional): Select your preferred payment method (Cash or Card).
-* **Payment Info** (`payment_info`, `text`, optional): If you have any specific payment instructions, enter them here.
-* **Game System** (`game_system`, `select_multiple`, optional): Select the game system you are interested in (PS4, Xbox, Switch).
-* **Date of Purchase** (`date_of_purchase`, `date`, optional): Enter the date you would like to purchase the game system.
-* **Time of Purchase** (`time_of_purchase`, `time`, optional): Enter the time you would like to purchase the game system.
-* **Note** (`note`, `note`, optional): Provide any additional comments or notes about your order.
-* **Submit** (`submit`, `text`, optional): Click to submit your order.
-* **First Name Check** (`first_name_check`, `select_multiple`, optional): Check if your first name is correct.
-* **Last Name Check** (`last_name_check`, `select_multiple`, optional): Check if your last name is correct.
-* **Email Check** (`email_check`, `select_multiple`, optional): Check if your email is correct.
-* **Phone Check** (`phone_check`, `select_multiple`, optional): Check if your phone number is correct.
-* **Order Details Check** (`order_details_check`, `select_multiple`, optional): Check if your order details are correct.
-* **Payment Method Check** (`payment_method_check`, `select_multiple`, optional): Check if your payment method is correct.
-* **Game System Check** (`game_system_check`, `select_multiple`, optional): Check if your game system selection is correct.
-* **Date of Purchase Check** (`date_of_purchase_check`, `select_multiple`, optional): Check if your date of purchase is correct.
-* **Time of Purchase Check** (`time_of_purchase_check`, `select_multiple`, optional): Check if your time of purchase is correct.
-* **Note Check** (`note_check`, `select_multiple`, optional): Check if your note is correct.
-* **Submit Check** (`submit_check`, `select_multiple`, optional): Check if your submit is correct.
+* **First Name / Last Name**: Your name, used to prepare and confirm the order.
+* **Email Address**: Where the order confirmation and updates are sent.
+* **Phone Number**: Optional, but useful if the store needs to call about delivery or pickup.
+* **Shipping Address**: The full address where the system should be delivered, or where pickup arrangements apply.
+* **Which gaming system would you like to order?**: The specific console or PC model being purchased.
+* **Would you like to add any accessories?**: Optional extras that can be added to the order.
+* **Quantity**: How many units are being ordered. This must be a whole number.
+* **Delivery method**: Whether the order is shipped home or collected from the store.
+* **Preferred order date**: The date the order should be placed or the item picked up, when this is arranged in advance.
+* **Payment method**: How the customer intends to pay, so the store can confirm what they accept.
+* **Additional notes**: Free-text space for anything else relevant, such as gift wrapping or special instructions.
+
+## Before publishing
+
+Before you make this form live, confirm that the gaming systems listed in the options are actually in stock and that your store accepts the payment methods shown, so customers are not promised something you cannot deliver. This form collects customer contact and address details, so make sure responses are stored securely and only used to fulfil orders — do not use this form to collect full card numbers or other sensitive payment data; take payments through a secure checkout instead. Check whether your pricing, shipping fees, and delivery options are stated elsewhere (such as your site or a product page) so the form itself does not have to hold prices that go stale.

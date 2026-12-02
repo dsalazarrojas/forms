@@ -1,34 +1,32 @@
 # Ethical Compliance Acknowledgement Form - Help Guide
+
 ## Purpose
-The Ethical Compliance Acknowledgement Form is a mandatory document that ensures all employees are aware of and acknowledge the company's ethical code of conduct.
+This form records that an employee has received, read, and acknowledged the organization's code of conduct or ethics policy. It is used by HR and compliance teams to document who acknowledged which version of the code, when, and whether the employee has questions or concerns. The form creates an auditable acknowledgement record; it does not itself constitute legal advice or replace required training.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
-
-1. Fill in your Employee Name in the field provided.
-2. Enter your Job Title.
-3. Enter your Company Address (if applicable).
-4. Enter your Department (if applicable).
-5. Enter your Date of Birth (if applicable).
-6. Enter your Email (if applicable).
-7. Enter your Phone Number.
-8. Read and understand the Employee Code of Conduct and select "Fully Understand" if you do so.
-9. Enter any comments you may have.
-10. Confirm that you have signed the form by selecting "Signed" and entering the current date and time.
+1. Enter your full name, employee ID, job title, and department exactly as they appear in HR records.
+2. Select the acknowledgement date and, if the code document shows a version or effective date, enter it in Code of Conduct Version.
+3. Read the code of conduct and select the acknowledgement statement that reflects your position. If you have questions or do not agree, use the comments field to explain.
+4. Enter your work email if requested, then type your full legal name as a signature and enter the signature date.
 
 ## Field-by-Field Explanation
 
-* **Employee Name** (`employee_name`, Text, **Required**): Please enter your full legal name as it appears on your identification documents.
-* **Job Title** (`job_title`, Text, **Required**): Enter your job title as it appears in the company's HR system.
-* **Company Address** (`company_address`, Text, **Optional**): If you are an employee with a work-from-home agreement, or if you are a remote worker, please enter your work address here. Otherwise, please leave blank.
-* **Department** (`department`, Text, **Optional**): If you wish to specify a department, please enter it here. Otherwise, please leave blank.
-* **Date of Birth** (`date_of_birth`, Date, **Optional**): If you wish to provide your date of birth, please enter it here. This field is not required for most employees.
-* **Email** (`email`, Email, **Optional**): If you wish to provide your work email, please enter it here. This field is not required for most employees.
-* **Phone Number** (`phone_number`, Text, **Required**): Please enter your work phone number.
-* **Employee Code of Conduct** (`employee_code_of_conduct`, Text, **Optional**): Read through the code of conduct and enter any comments or questions you may have.
-* **Acknowledgement Status** (`acknowledgement_status`, Select One, **Required**): Please select "Fully Understand" if you have read and understand the code of conduct.
-* **Comments** (`comments`, Text, **Optional**): Please enter any comments or questions you may have about the code of conduct.
-* **Signed** (`signed_at`, Time, **Required**): Confirm that you have signed the form by selecting the current date and time.
-* **Signed by** (`signed_by`, Text, **Required**): Please enter your name as it appears on your identification documents. 
+* **Employee Full Name** (`employee_name`, text, required): Your legal name for the acknowledgement record.
+* **Employee ID** (`employee_id`, text, required): Staff identifier for accurate filing.
+* **Job Title** (`job_title`, text, required): Role at the time of acknowledgement.
+* **Department** (`department`, text, required): Business unit for compliance tracking.
+* **Acknowledgement Date** (`acknowledgement_date`, date, required): When you completed the review.
+* **Code of Conduct Version Acknowledged** (`code_version`, text, optional): Version or effective date of the code you reviewed, for audit precision.
+* **Acknowledgement Statement** (`acknowledgement_status`, select_one, required): Your formal position on the code. Choose the option that honestly reflects your understanding.
+* **Questions or Comments** (`questions_or_comments`, text, optional): Space for questions, clarification requests, or reasons for non-agreement.
+* **Work Email** (`employee_email`, email, optional): Contact for follow-up from HR or compliance.
+* **Signature (Type Full Name)** (`signature_name`, text, required): Your typed legal name confirming the acknowledgement.
+* **Signature Date** (`signature_date`, date, required): Date of signature.
 
-Please note that this form is a requirement for all employees to acknowledge the company's code of conduct and ensure they understand their responsibilities. If you have any questions or concerns, please reach out to your HR representative.
+## Tips
+* Read the actual code of conduct document before selecting the acknowledgement statement; do not sign based on a summary.
+* If you select that you have questions or do not agree, be specific in Questions or Comments so HR can follow up appropriately.
+* Keep a copy of the code version you acknowledged for your own records.
+
+## Before publishing
+Have HR and legal counsel review the code of conduct and this acknowledgement workflow before deploying the form. This template records an employee's statement; it does not itself ensure compliance with any law, regulation, or ethics standard, and a signed acknowledgement does not prove that an employee fully understands or will comply with every provision. Store acknowledgements with access controls, retain them according to your personnel-records policy, and describe how questions or non-agreement will be handled and escalated. A typed name in this form is not necessarily a legally binding electronic signature in all jurisdictions; describe what form of signature your organization requires for formal acknowledgements. Do not collect unnecessary sensitive personal data such as date of birth in this form.

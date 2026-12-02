@@ -1,142 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: education-market-research-registration
+    title: Education Market Research Participant Registration
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Information
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Register to take part in our education market research study. We use your details only to contact you about this study.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: participant_name
+      label: Full Name
+      hint: Your name, so the research team can address you when scheduling.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: research_question
-      label: Research Question
-      hint: null
-      type: text
+      name: participant_email
+      label: Email
+      hint: Where we send study information and schedule your participation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: participant_availability
-      label: Participant Availability
-      hint: null
-      type: date
+      name: participant_phone
+      label: Phone Number
+      hint: Optional. Only used if email is not reaching you about your participation.
+      type: text
       options: []
       required: false
     - id: 5
-      name: follow_up_instructions
-      label: Follow-up Instructions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: participant_signup
-      label: Participant Signup
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: research_institution
-      label: Research Institution
-      hint: null
+      name: participant_background
+      label: Which best describes you?
+      hint: Choose the role that fits you. This helps the research team match you to the right study group.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Teacher or Educator
+      - Student
+      - Parent or Guardian
+      - School Administrator
+      - Education Policy or Advocacy
+      - Other
+      required: true
+    - id: 6
+      name: participant_availability
+      label: When are you available to participate?
+      hint: Select all time slots that work for you. The team will pick one and confirm by email.
+      type: select_multiple
+      options:
+      - Weekday Mornings
+      - Weekday Afternoons
+      - Weekday Evenings
+      - Weekends
+      required: true
+    - id: 7
+      name: preferred_format
+      label: How would you prefer to participate?
+      hint: Optional. Pick the format you are most comfortable with.
+      type: select_one
+      options:
+      - Online Video Interview
+      - In-Person Interview
+      - Online Survey
+      - Telephone Call
+      - No Preference
       required: false
+    - id: 8
+      name: consent_to_contact
+      label: I agree to be contacted about this study at the contact details I provided.
+      hint: Read our participant information sheet before agreeing. You can change your mind at any time.
+      type: select_one
+      options:
+      - Yes, I agree to be contacted
+      - No, I do not agree
+      required: true
     - id: 9
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
+      name: participant_questions
+      label: Questions for the Research Team
+      hint: Optional. Ask anything about the study, what participation involves, or how your data will be used.
+      type: text
       options: []
       required: false
     - id: 10
-      name: participant_phone
-      label: Participant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: participant_address
-      label: Participant Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: follow_up_questions
-      label: Follow-up Questions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
       name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Optional. Anything else the research team should know.
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: participant_questions
-      label: Participant Questions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: research_institution_questions
-      label: Research Institution Questions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: research_question
-      label: Research Question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: research_objective
-      label: Research Objective
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: research_methodology
-      label: Research Methodology
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: research_schedule
-      label: Research Schedule
-      hint: null
-      type: date
       options: []
       required: false

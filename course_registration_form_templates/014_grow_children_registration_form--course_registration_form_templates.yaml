@@ -1,192 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: grow_children_registration_form
+    title: Children's Program Registration Form
     pages:
     - id: 1
-      name: form_title
-      label: Grow Children Registration Form
-      hint: null
-      type: text
+      name: registration_intro
+      label: Register Your Child for Our Program
+      hint: Complete one form per child. This information stays with our check-in team and classroom leaders so we can care for your child safely - please allow about five minutes.
+      type: note
       options: []
       required: false
     - id: 2
-      name: student_first_name
-      label: student_first_name
-      hint: Student first name
+      name: child_first_name
+      label: Child's First Name
+      hint: The name your child goes by in class.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: student_last_name
-      label: student_last_name
-      hint: null
+      name: child_last_name
+      label: Child's Last Name
+      hint: Family name, used on check-in labels.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: student_email
-      label: student_email
-      hint: Student email
-      type: email
+      name: child_birthdate
+      label: Child's Date of Birth
+      hint: Used to place your child in the right age group.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: student_parent_name
-      label: student_parent_name
-      hint: Student parent name
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: student_class
-      label: student_class
-      hint: Student class
+      name: age_group
+      label: Age Group
+      hint: Pick the room that matches your child's age; we will confirm placement after checking the birthdate.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Nursery (under 3)
+      - Preschool (ages 3-5)
+      - Early elementary (ages 6-8)
+      - Upper elementary (ages 9-11)
+      - Middle school (ages 12-14)
+      required: true
+    - id: 6
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: The adult completing this registration.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: student_parent_email
-      label: student_parent_email
-      hint: Student parent email
+      name: relationship_to_child
+      label: Relationship to Child
+      hint: Choose the option that fits; if none do, pick Other and tell us in the notes.
+      type: select_one
+      options:
+      - Mother
+      - Father
+      - Grandparent
+      - Legal guardian
+      - Other
+      required: true
+    - id: 8
+      name: guardian_email
+      label: Email Address
+      hint: Where we send registration confirmation and program updates.
       type: email
       options: []
-      required: false
-    - id: 8
-      name: student_parent_phone
-      label: student_parent_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 9
-      name: student_parent_address
-      label: student_parent_address
-      hint: Student parent address
+      name: guardian_phone
+      label: Mobile Phone Number
+      hint: Called during class if your child needs you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: student_parent_phone_type
-      label: student_parent_phone_type
-      hint: null
-      type: select_one
-      options:
-      - home
-      - work
-      - mobile
+      name: home_address
+      label: Home Address
+      hint: Street, city, state, and ZIP.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: student_parent_phone_number
-      label: student_parent_phone_number
-      hint: Student parent phone number
+      name: emergency_contact
+      label: Emergency Contact (Name and Phone)
+      hint: An adult other than the guardian listed above who can pick up your child if needed.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: authorized_pickup
+      label: Adults Authorized for Pickup
+      hint: List everyone allowed to collect your child; staff will check ID at pickup.
       type: text
       options: []
       required: false
-    - id: 12
-      name: student_parent_relationship
-      label: student_parent_relationship
-      hint: Relationship with student
+    - id: 13
+      name: medical_allergies
+      label: Allergies or Medical Needs
+      hint: Allergies, medications, or conditions our leaders should know about; write "none" if not applicable.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: photo_permission
+      label: May We Photograph Your Child for Program Materials?
+      hint: Photos may appear in newsletters or displays; you can change this choice anytime by telling the check-in desk.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 13
-      name: student_parent_relationship_other
-      label: student_parent_relationship_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: student_notes
-      label: student_notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 15
-      name: course_title
-      label: course_title
-      hint: Course title
+      name: additional_notes
+      label: Anything Else We Should Know?
+      hint: Comfort items, friendships to consider when grouping, or other helpful details.
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: course_start_date
-      label: course_start_date
-      hint: Course start date
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: course_end_date
-      label: course_end_date
-      hint: Course end date
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: course_start_time
-      label: course_start_time
-      hint: Course start time
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: course_days
-      label: course_days
-      hint: null
-      type: select_multiple
-      options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      - Thursday
-      - Friday
-      required: false
-    - id: 20
-      name: course_location
-      label: course_location
-      hint: Course location
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: course_duration
-      label: course_duration
-      hint: Course duration
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: course_instructors
-      label: course_instructors
-      hint: Course instructors
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: course_fees
-      label: course_fees
-      hint: Course fees
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: course_additional_fees
-      label: course_additional_fees
-      hint: Course additional fees
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: course_notes
-      label: course_notes
-      hint: null
-      type: note
       options: []
       required: false

@@ -1,66 +1,26 @@
 # QA Event Registration Form - Help Guide
+
 ## Purpose
-The QA Event Registration Form is designed to gather information from attendees for QA events. This form ensures that attendees provide accurate and up-to-date information, which is essential for event organization and follow-up activities.
+This form registers attendees for a quality assurance (QA) professional event such as a workshop, conference, or meetup. It is used by event organizers to collect contact details, professional background, session interests, and logistics needs so they can confirm seats, plan rooms and materials, and send pre-event updates. Anyone interested in attending — from students to senior QA practitioners — can use it to request a spot.
 
 ## How To Complete This Form
-1. Read the guidelines above to ensure you have the correct information and haven't registered for a similar event previously.
-2. Fill in the form with accurate and complete information.
-3. Review your submissions to ensure that everything is correct before submitting.
+1. Enter your full name and email (required for confirmation), plus phone, company, and job title if you wish.
+2. Select your QA experience level and choose the sessions you are most interested in.
+3. Add any dietary or accessibility needs, tell us how you heard about the event, select your attendance type, acknowledge the terms, and submit.
 
 ## Field-by-Field Explanation
-* **Event Registration Details** (`event_registration_details`):
-	+ This field is used to provide a brief description of the event you are registering for.
-* **Session Preferences** (`session_preferences`):
-	+ This field allows you to specify your session preferences. Please select the options that apply to you.
-* **Attendee Needs** (`attendee_needs`):
-	+ This field is used to provide additional information about your needs for the event.
-* **Contact Information** (`contact_information`):
-	+ This field is used to provide your contact information for event organizers and administrators.
-* **Email** (`email`):
-	+ This field is used to provide your email address for event communication.
-* **Phone** (`phone`):
-	+ This field is used to provide your phone number for event communication.
-* **Attendee Name** (`attendee_name`):
-	+ This field is used to provide your name as the attendee.
-* **Attendee Email** (`attendee_email`):
-	+ This field is used to provide your email address as the attendee.
-* **Registration Date** (`registration_date`):
-	+ This field is used to provide the date of your registration for the event.
-* **Registration Time** (`registration_time`):
-	+ This field is used to provide the time of your registration for the event.
-* **Registration Status** (`registration_status`):
-	+ This field is used to indicate your status for the event registration.
-* **Session Preferences** (`session_preferences_2`):
-	+ This field allows you to specify your session preferences. Please select the options that apply to you.
-* **Attendee Needs** (`attendee_needs`):
-	+ This field is used to provide additional information about your needs for the event.
-* **Session Preferences 2** (`session_preferences_3`):
-	+ This field allows you to specify your session preferences. Please select the options that apply to you.
-* **Session Preferences 3** (`session_preferences_4`):
-	+ This field allows you to specify your session preferences. Please select the options that apply to you.
-* **Event Preferences** (`event_preferences`):
-	+ This field allows you to specify your event preferences. Please select the options that apply to you.
-* **QA Notes** (`qa_notes`):
-	+ This field is used to provide additional comments or notes for the QA team.
-* **Comments** (`comments`):
-	+ This field is used to provide any additional comments or feedback for the event organizers.
-* **Assigned Tool** (`assigned_tool`):
-	+ This field is used to provide information about the tool assigned to you for the event.
-* **Attendee Notes** (`attendee_notes`):
-	+ This field is used to provide additional comments or notes for the event organizers.
-* **Event Notes** (`event_notes`):
-	+ This field is used to provide additional comments or notes for the event organizers.
-* **Session Notes** (`session_notes`):
-	+ This field is used to provide additional comments or notes for the event organizers.
-* **Attendee Preferences** (`attendee_preferences`):
-	+ This field is used to specify your preferences as an attendee. Please select the options that apply to you.
-* **Session Preferences 4** (`session_preferences_4`):
-	+ This field allows you to specify your session preferences. Please select the options that apply to you.
-* **Event Preferences** (`event_preferences_2`):
-	+ This field allows you to specify your event preferences. Please select the options that apply to you.
+* **Full Name** (`full_name`, text, required): Name for your badge and registration record.
+* **Email Address** (`email`, email, required): Where confirmations and event updates will be sent.
+* **Phone Number** (`phone`, text, optional): For urgent event-day contact only.
+* **Company or Organization** (`company`, text, optional): Employer or affiliation.
+* **Job Title** (`job_title`, text, optional): Your current role.
+* **QA Experience Level** (`experience_level`, select one, required): Your overall QA experience, used for session planning.
+* **Session Preferences** (`session_preferences`, select multiple, optional): Topics you are most interested in — choose all that apply.
+* **Dietary or Accessibility Needs** (`dietary_needs`, text, optional): Any needs the venue or catering should accommodate.
+* **How Did You Hear About This Event?** (`how_heard`, select one, optional): Helps organizers understand outreach.
+* **Attendance Type** (`attendance_type`, select one, required): In person, virtual, or undecided (if the event offers both).
+* **Terms Acknowledgment** (`agree_to_terms`, select one, required): Confirm you have read the event terms and agree to be contacted about this event.
+* **Additional Comments** (`additional_comments`, text, optional): Questions or notes for the organizers.
 
-## Tips
-* Please ensure that you have read and understood the event guidelines before registering.
-* If you have any doubts or concerns, contact the event organizers for clarification.
-* Double-check your submissions before submitting to ensure accuracy and completeness.
-* If you need to make any changes, contact the event administrators for assistance.
+## Before Publishing
+Replace placeholder event details with your actual event name, date, venue, and registration deadline — this template does not include those, so add them to the page that hosts the form. Set a clear capacity and waitlist policy and state whether registration confirms a seat or is a request pending approval. Update the session list to match the real agenda; remove topics you are not offering. Keep attendee data limited to event administration (confirmations, logistics, and follow-up) and handle it according to your privacy notice — do not use it for unrelated marketing without separate consent. If you charge a fee, do not collect payment in this form; link to your ticketing or invoicing system instead.

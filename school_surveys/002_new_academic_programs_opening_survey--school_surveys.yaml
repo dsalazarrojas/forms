@@ -1,185 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: compose
+    title: New Academic Programs Opening Survey
     pages:
     - id: 1
-      name: course_of_study
-      label: course of study
-      hint: null
-      type: select_one
-      options:
-      - Computer Science
-      - Business Administration
-      - Arts and Humanities
-      required: false
+      name: institution_name
+      label: Institution Name
+      hint: Enter the full name of your school or institution.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: expected_start_date
-      label: expected start date
-      hint: null
-      type: date
+      name: respondent_role
+      label: Your Role
+      hint: Enter your position at the institution, such as Dean, Department Chair, or Program Coordinator.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: program_title
+      label: Proposed Program Title
+      hint: Enter the name you plan to give the new academic program.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_number
-      label: contact number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: school_name
-      label: school name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: program_of_study
-      label: program of study
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: graduation_date
-      label: graduation date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: degree
-      label: degree
-      hint: null
+      name: degree_level
+      label: Degree Level
+      hint: Select the level of the proposed program.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: field_of_study
-      label: field of study
-      hint: null
+      - Certificate
+      - Associate
+      - Bachelor's
+      - Master's
+      - Doctorate
+      - Non-degree / Continuing Education
+      required: true
+    - id: 5
+      name: proposed_start_date
+      label: Proposed Start Date
+      hint: Select the date you hope to enroll the first cohort.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: expected_enrollment
+      label: Expected First-Year Enrollment
+      hint: Estimate how many students you expect in the first cohort.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: rationale
+      label: Reasons For Offering
+      hint: Explain why this program is worth opening, considering student demand, industry need, and institutional goals.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: department
+      label: Hosting Department
+      hint: Enter the department or faculty that will house the program.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: faculty_readiness
+      label: Faculty Availability
+      hint: Select how ready your faculty are to teach this program.
+      type: select_one
+      options:
+      - Yes, we have enough qualified faculty
+      - Partially, we are hiring now
+      - No, we still need to recruit
+      required: true
+    - id: 10
+      name: budget_status
+      label: Budget Status
+      hint: Select where the funding for this program stands.
+      type: select_one
+      options:
+      - Funding is secured
+      - Partially funded, approval still pending
+      - No budget approved yet
+      required: true
     - id: 11
-      name: contact_person
-      label: contact person
-      hint: null
+      name: accreditation_notes
+      label: Accreditation And Approval Notes
+      hint: Note any internal approvals or accreditation requirements this program must meet. This field records information only; it does not grant approval.
       type: text
       options: []
       required: false
     - id: 12
-      name: contact_address
-      label: contact address
-      hint: null
+      name: target_students
+      label: Target Students
+      hint: Describe who this program is designed for, such as recent graduates, working professionals, or adult learners.
       type: text
       options: []
       required: false
     - id: 13
-      name: contact_number
-      label: contact number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: contact_email
-      label: contact email
-      hint: null
+      label: Contact Email
+      hint: Enter an email where the planning team can reach you about this program.
       type: email
       options: []
-      required: false
-    - id: 15
-      name: school_url
-      label: school url
-      hint: null
+      required: true
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Use this space for any other details about the proposed program.
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: school_description
-      label: school description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: expected_graduation_date
-      label: expected graduation date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: contact_phone2
-      label: contact phone2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_email2
-      label: contact email2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: field_of_study_2
-      label: field of study 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: expected_start_date_2
-      label: expected start date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: graduation_date_2
-      label: graduation date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: school_name_2
-      label: school name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_number_2
-      label: contact number 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: contact_email_2
-      label: contact email 2
-      hint: null
-      type: email
       options: []
       required: false

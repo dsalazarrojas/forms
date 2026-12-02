@@ -1,98 +1,58 @@
 inputSchema:
   type: object
   properties:
-    title: email_notification_settings
+    title: Email Notification Settings Form
     pages:
     - id: 1
-      name: general
-      label: email_address
-      hint: null
-      type: text
+      name: primary_email
+      label: Primary Email Address
+      hint: The address where you want to receive notifications.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 2
       name: email_frequency
-      label: How often do you want to receive emails?
-      hint: null
+      label: Notification Frequency
+      hint: How often you would like to receive email notifications.
       type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
+      - Immediately
+      - Daily Digest
+      - Weekly Digest
+      - Monthly Summary
+      - Never
+      required: true
     - id: 3
-      name: notification_type
-      label: email_type
-      hint: null
-      type: select_one
+      name: notification_types
+      label: Notification Types
+      hint: Choose which categories you want to hear about. Select all that apply.
+      type: select_multiple
       options:
-      - Send updates
-      - Send reminders
+      - System Updates
+      - Reminders
+      - Announcements
+      - Security Alerts
       required: false
     - id: 4
       name: email_format
-      label: Email format
-      hint: null
+      label: Email Format
+      hint: Preferred formatting for notification emails.
       type: select_one
       options:
-      - Plain text
-      - HTML format
+      - HTML
+      - Plain Text
       required: false
     - id: 5
-      name: cc_email
-      label: CC email address
-      hint: null
+      name: additional_recipients
+      label: Additional Recipients
+      hint: Other email addresses that should also receive these notifications, separated by commas.
       type: text
       options: []
       required: false
     - id: 6
-      name: bcc_email
-      label: BCC email address
-      hint: null
+      name: unsubscribe_note
+      label: Additional Notes
+      hint: Any preferences or notes for the administrator, such as topics to exclude.
       type: text
-      options: []
-      required: false
-    - id: 7
-      name: send_to
-      label: Email recipient
-      hint: null
-      type: select_multiple
-      options:
-      - Admin
-      - Staff
-      required: false
-    - id: 8
-      name: send_from
-      label: Email sender
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: send_to_email
-      label: Email recipient's email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: send_cc_email
-      label: Send Cc Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: email_subject
-      label: Email subject
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: email_body
-      label: Email body
-      hint: null
-      type: note
       options: []
       required: false

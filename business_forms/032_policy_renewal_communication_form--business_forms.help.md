@@ -1,44 +1,36 @@
-# policy-renewal-communication-form - Help Guide
+# Policy Renewal Communication Form - Help Guide
+
 ## Purpose
-This form is designed for policy renewal communication purposes, intended for use by policy owners, administrators, or agents to update and communicate policy information.
+
+This form lets insurance agents and renewal specialists log every customer conversation about an upcoming policy renewal in one place. By recording the policy number, the way the customer was reached, the renewal outcome, and any follow-up needed, the office keeps a reliable record of who was contacted and what was agreed. The form collects policy identifiers, contact channel, the renewal decision, premium changes, and scheduled next steps. It is an internal tracking tool, not a document that changes or creates a policy.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Ensure you have the required information and access to necessary fields.
-2. Complete each field with the appropriate information:
-	* **Customer Info**: Enter the customer's contact information.
-	* **Policy Number**: Enter the policy number, which is a required field.
-	* **Policy Date**: Enter the policy start date.
-	* **Contact Info**: Select the desired contact method for the customer (Option 1, Option 2, or Option 3).
-	* **Renewal Date**: Enter the policy renewal date.
-	* **Renewal Time**: Enter the policy renewal time. (Optional)
-	* **Notes**: Add any additional comments or notes about the policy.
-	* **Email**: Enter the customer's email address, which is a required field.
-	* **Phone**: Enter the customer's phone number, which is a required field.
-	* **Assigned Agent**: Select the agent assigned to the policy (Option 1, Option 2, or Option 3). (Required)
-	* **Policy Type**: Select the policy type (Option 1, Option 2, or Option 3). (Required)
-	* **Follow Up**: Select the desired follow-up method for the policy (Option 1, Option 2, or Option 3). (Required)
-	* **Next Step**: Select the next step for the policy (Option 1, Option 2, or Option 3). (Required)
-	* **Policy Owner**: Select the policy owner (Option 1, Option 2, or Option 3). (Required)
-	* **Policy Status**: Select the policy status (Option 1, Option 2, or Option 3). (Required)
-	* **Notes**: Add any additional comments or notes about the policy. (Optional)
-3. Review your completed form for accuracy and completeness before submitting.
+
+1. Have the policy number and the current term dates handy before you start.
+2. Identify the policy type and enter the policy owner's name.
+3. Record how you reached the customer and any email or phone number used.
+4. Note the outcome of the conversation and whether the premium changed.
+5. If a payment is due or more follow-up is needed, enter those dates.
+6. Add your name as the handling agent and any notes for the next person.
 
 ## Field-by-Field Explanation
-* **Customer Info**: Customer contact information.
-* **Policy Number**: The unique identifier for the policy, required for policy renewal communication.
-* **Policy Date**: The start date of the policy.
-* **Contact Info**: Select the contact method for the customer (e.g., phone, email, or in-person).
-* **Renewal Date**: The date to renew the policy.
-* **Renewal Time**: The time to renew the policy, optional. 
-* **Notes**: Additional comments or notes for the policy.
-* **Email**: The customer's email address, a required field for communication.
-* **Phone**: The customer's phone number, a required field.
-* **Assigned Agent**: The agent assigned to handle the policy, required.
-* **Policy Type**: The type of policy (e.g., insurance, loan, or contract).
-* **Follow Up**: The method to follow up on the policy (e.g., phone, email, or in-person).
-* **Next Step**: The next action or step to take on the policy.
-* **Policy Owner**: The owner of the policy.
-* **Policy Status**: The status of the policy (e.g., active, inactive, or pending).
-* **Notes**: Additional comments or notes about the policy. 
-* **Next Step**: This field is not visible in the form as it seems to be an extra field.
+
+* **Policy Number** (`policy_number`, Text, Required): The unique identifier on the renewal notice - needed so the record chains the right policy.
+* **Policyholder Name** (`policy_owner`, Text, Required): The person whose name the policy is held under.
+* **Policy Type** (`policy_type`, Select One, Required): The line of business, such as home, auto, health, or commercial.
+* **Policy Effective Date** (`effective_date`, Date, Required): The start day of the current term, used to judge the renewal timeline.
+* **Renewal Date** (`renewal_date`, Date, Required): The day the renewal becomes effective.
+* **Communication Channel** (`communication_channel`, Select One, Required): How the renewal was shared - by email, phone, text, mail, or in person.
+* **Customer Email** (`contact_email`, Email, Optional): The address used in this exchange, if you contacted by email.
+* **Customer Phone** (`contact_phone`, Text, Optional): The phone number used, if you contacted by phone or text.
+* **Renewal Outcome** (`renewal_outcome`, Select One, Required): The policyholder's decision: confirmed, declined, still pending, or cancellation requested.
+* **Premium Change** (`premium_change`, Select One, Required): Whether the upcoming term is unchanged, increased, or decreased; pick "Not yet determined" if a quote is outstanding.
+* **Payment Due Date** (`next_payment_date`, Date, Optional): When the payment for the renewal is due, if one applies.
+* **Follow-Up Needed** (`follow_up_required`, Select One, Required): "Yes" if another contact is still required before the renewal deadline.
+* **Follow-Up Date** (`follow_up_date`, Date, Optional): The scheduled day of that follow-up.
+* **Agent Name** (`assigned_agent`, Text, Required): The person who handled the renewal, so others know who owns the conversation.
+* **Renewal Notes** (`renewal_notes`, Text, Optional): Key details of the conversation, including anything the customer asked to revisit.
+
+## Before Publishing
+
+This form records conversations but does not confirm, cancel, or create coverage - make sure the page hosting the form also says it is not a substitute for a binding policy document. Do not imply that submitting this log meets any regulatory or insurer obligation for written renewal notices; check with your compliance team whether certain policy types require written confirmation. Do not collect or store payment card numbers here; a payment due date is enough for tracking. Because the form touches financial and personal contact data, restrict who can view completed renewal records and state how long you keep them. When a customer is marked "renewal declined" or "requests cancellation," make sure that decision is passed to the responsible billing or underwriting team.

@@ -1,46 +1,29 @@
-# social_media_performance_report_form - Help Guide
+# Social Media Performance Report Form - Help Guide
+
 ## Purpose
-The social media performance report form is used to collect data on social media platforms and allow users to provide additional comments.
+Use this form to submit a periodic performance report for your social media channels. It is designed for social media managers, marketing teams, and business owners who need to consolidate follower growth, reach, and engagement into a single record. The form captures the reporting window, which platforms are included, the core volume metrics for the period, and the insights that will guide the next period.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the social media platforms you wish to report on.
-2. Choose which metrics you want to report on (e.g., engagement, followers, reach, etc.).
-3. Enter the values for each selected metric.
-4. Provide any additional comments you have about your social media performance.
+1. Enter your name, contact email, and the start and end dates of the reporting period.
+2. Check each platform included in this report, then enter the numeric totals for followers, reach, impressions, engagement rate, and the breakdown of clicks, likes, comments, and shares or saves.
+3. Summarize key insights and any additional context about campaigns or data sources before submitting.
 
 ## Field-by-Field Explanation
-* **Social Media Platforms**: 
-    * Select one or more social media platforms you use (e.g., Instagram, Facebook, Twitter, TikTok).
-* **Which platform**: 
-    * Choose the platform you selected in the previous field.
-* **Engagement**: 
-    * Enter the engagement metric (e.g., number of likes, comments, shares).
-* **Followers**: 
-    * Enter the number of followers on the selected platform.
-* **Reach**: 
-    * Enter the reach metric (e.g., number of people who viewed your content).
-* **Impressions**: 
-    * Enter the number of impressions (e.g., number of times your content was viewed).
-* **Clicks**: 
-    * Enter the number of clicks on your content.
-* **Shares**: 
-    * Enter the number of shares on the selected platform.
-* **Comments**: 
-    * Enter the number of comments on the selected platform.
-* **Likes**: 
-    * Enter the number of likes on the selected platform.
-* **Saves**: 
-    * Enter the number of saves on the selected platform.
-* **Interactions**: 
-    * Enter the total number of interactions on the selected platform.
-* **Additional Comments**: 
-    * Provide any additional comments about your social media performance.
-* **Submit**: 
-    * Click to submit your report.
+* **Report Prepared By** (`Report Prepared By`, text, required): Person compiling the report.
+* **Contact Email** (`Contact Email`, email, required): Email for follow-up questions about the numbers.
+* **Reporting Period Start** (`Reporting Period Start`, date, required): First date in the reporting window.
+* **Reporting Period End** (`Reporting Period End`, date, required): Last date in the reporting window.
+* **Platforms Included** (`Platforms Included`, select multiple, required): Platforms covered — Instagram, Facebook, X (Twitter), TikTok, LinkedIn, or YouTube.
+* **Total Followers** (`Total Followers`, number, optional): Follower count at period end.
+* **Total Reach** (`Total Reach`, number, optional): Unique accounts that saw your content.
+* **Total Impressions** (`Total Impressions`, number, optional): Total displays including repeat views.
+* **Engagement Rate** (`Engagement Rate`, number, optional): Overall engagement rate as a percentage.
+* **Link Clicks** (`Link Clicks`, number, optional): Total clicks on links in posts or profile.
+* **Likes** (`Likes`, number, optional): Total likes across included platforms.
+* **Comments** (`Comments`, number, optional): Total comments received.
+* **Shares and Saves** (`Shares and Saves`, number, optional): Combined shares, reposts, and saves.
+* **Key Insights and Next Steps** (`Key Insights and Next Steps`, text, optional): What performed best, what underperformed, and planned actions.
+* **Additional Comments** (`Additional Comments`, text, optional): Campaign names, data sources, or other context.
 
-## Tips
-- Make sure to select relevant social media platforms and metrics.
-- Enter accurate values for each metric.
-- Provide clear and concise additional comments if needed.
+## Before Publishing
+Numbers entered here are self-reported and are not independently verified by the form platform. If this report will be shared with clients or leadership, confirm that all figures come from the native analytics of each platform for the same date window and that engagement rate uses a consistent formula across periods. Decide whether you want to require at least one volume metric, set the expected reporting cadence (e.g., weekly or monthly), and ensure only authorized team members can view or export reports that contain account performance data.

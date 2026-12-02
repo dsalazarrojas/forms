@@ -4,179 +4,101 @@ inputSchema:
     title: Longevity Protocol Intake Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on your ID.
       type: text
       options: []
       required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to verify your age and tailor your protocol plan.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: wellness_programs
-      label: Wellness Programs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: email
+      label: Email Address
+      hint: We will send your protocol plan and updates to this address.
+      type: email
+      options: []
       required: true
     - id: 4
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: The best number to reach you during the program.
       type: text
       options: []
       required: false
     - id: 5
-      name: medical_notes
-      label: Medical Notes
-      hint: null
-      type: note
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name and phone number of someone we can reach in an emergency.
+      type: text
       options: []
       required: false
     - id: 6
-      name: medical_notes
-      label: Medical Notes 2
-      hint: null
-      type: note
+      name: current_medications
+      label: Current Medications
+      hint: List any prescription or over-the-counter medications you currently take.
+      type: text
       options: []
       required: false
     - id: 7
-      name: medical_notes
-      label: Medical Notes 3
-      hint: null
-      type: note
+      name: current_supplements
+      label: Current Supplements
+      hint: List any vitamins, minerals, or supplements you take regularly.
+      type: text
       options: []
       required: false
     - id: 8
-      name: medical_notes
-      label: Medical Notes 4
-      hint: null
-      type: note
+      name: known_conditions
+      label: Known Conditions
+      hint: List any diagnosed conditions your health or coaching team should know about.
+      type: text
       options: []
       required: false
     - id: 9
-      name: medical_notes
-      label: Medical Notes 5
-      hint: null
-      type: note
+      name: allergies
+      label: Allergies
+      hint: List any allergies or sensitivities, including foods and medications.
+      type: text
       options: []
       required: false
     - id: 10
-      name: medical_notes
-      label: Medical Notes 6
-      hint: null
-      type: note
+      name: lifestyle_notes
+      label: Lifestyle Notes
+      hint: Tell us about your diet, exercise, sleep, stress, or daily routine.
+      type: text
       options: []
       required: false
     - id: 11
-      name: medical_notes
-      label: Medical Notes 7
-      hint: null
-      type: note
+      name: health_goals
+      label: Health Goals
+      hint: Describe what you hope to improve or achieve through this protocol.
+      type: text
       options: []
       required: false
     - id: 12
-      name: medical_notes
-      label: Medical Notes 8
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: current_programs
+      label: Current Wellness Programs
+      hint: Select any wellness programs you are already taking part in.
+      type: select_one
+      options:
+      - Fitness Training
+      - Nutrition Coaching
+      - Sleep Optimization
+      - Stress Management
+      - Dietary Support
+      - None of These
+      required: true
     - id: 13
-      name: medical_notes
-      label: Medical Notes 9
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: medical_notes
-      label: Medical Notes 10
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: medical_notes
-      label: Medical Notes 11
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: medical_notes
-      label: Medical Notes 12
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: medical_notes
-      label: Medical Notes 13
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: medical_notes
-      label: Medical Notes 14
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: medical_notes
-      label: Medical Notes 15
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: medical_history_2
-      label: Medical History 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_info_2
-      label: Contact Information 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_notes_2
-      label: Medical Notes 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: medical_notes_3
-      label: Medical Notes 3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: medical_notes_4
-      label: Medical Notes 4
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_share
+      label: Consent to Share Intake
+      hint: Do you consent to sharing this intake with your care provider?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

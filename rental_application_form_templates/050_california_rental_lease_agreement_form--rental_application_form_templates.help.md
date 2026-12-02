@@ -1,6 +1,6 @@
 # California Rental Lease Agreement Form - Help Guide
 ## Purpose
-The California Rental Lease Agreement Form is a comprehensive document that outlines the terms and conditions of a rental property in California. This form is designed to facilitate the rental process, ensuring that both landlords and tenants understand their responsibilities and rights.
+Landlords use this form to set out the terms of a residential lease for a property in California. It collects the landlord and tenant contact details, the property address and type, the lease dates and term, rent and deposit amounts, occupancy and pet rules, and the signatures of both parties. Completing it in full gives both sides a written record of what was agreed before the tenancy begins. This template records the agreed terms; it does not, by itself, make a lease legally enforceable.
 
 ## How To Complete This Form
 To fill out this form accurately:
@@ -27,7 +27,7 @@ To fill out this form accurately:
 * **Lease End Date** (`14`, `date`, **required**): Enter the date when the lease ends.
 * **Lease Type** (`15`, `select_one`, **required**): Select the type of lease agreement from the given options.
 * **Monthly Rent Amount** (`16`, `number`, **required**): Enter the rent amount in dollars.
-* **Rent Due Date** (`17`, `number`, **required**): Enter the date rent is due.
+* **Rent Due Date** (`17`, `number`, **required**): Enter the day of the month rent is due, as a number from 1 to 31.
 * **Security Deposit** (`18`, `number`, **required**): Enter the security deposit amount in dollars.
 * **Accepted Payment Methods** (`19`, `select_multiple`, not **required**): Select the methods by which tenant can pay rent.
 * **Late Fee** (`20`, `number`, not **required**): Enter the late fee amount.
@@ -46,8 +46,12 @@ To fill out this form accurately:
 * **Tenant Signature Date** (`33`, `date`, **required**): Enter the date of the signature.
 * **Additional Terms** (`34`, `text`, not **required**): Enter any special conditions or addendums.
 
-## Tips
-* Review the form carefully to ensure all required fields are filled in.
-* If you need help or clarification on any field, do not hesitate to reach out to the property manager or landlord.
-* Ensure all fields are filled in legibly and correctly.
-* This form must be signed by both the landlord and tenant.
+## Before Publishing
+This is a lease template, not legal advice. Before you use it as the agreement for an actual tenancy, review the following:
+
+- **Have an attorney review it.** California landlord-tenant law changes frequently and varies by local jurisdiction. Have a licensed California attorney confirm the form matches your situation before tenants sign.
+- **Do not imply legal compliance.** This form does not guarantee compliance with the California Civil Code, local rent control ordinances, or any other statute. Completing it is not a substitute for meeting every legal requirement that applies to your rental.
+- **Verify money amounts and dates.** Confirm the rent, due date, security deposit, and lease dates are the exact figures both parties agreed to, and that any late fee or grace period you enter is permitted in your jurisdiction.
+- **Check the deposit limit.** California law caps most security deposits; make sure the amount you enter fits within the limit that applies to your property type and rental.
+- **Cover the details in writing.** Fill in occupancy, pet, parking, utility, and smoking policies so the parties do not have to rely on a verbal understanding.
+- **Both parties must sign and date.** The form is not a complete agreement until both the landlord and the tenant have signed and dated it, and each party should keep a copy.

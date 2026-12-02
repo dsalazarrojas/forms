@@ -1,47 +1,65 @@
 inputSchema:
   type: object
   properties:
-    title: quarterly_financial_summary
+    title: Quarterly Financial Summary
     pages:
     - id: 1
       name: quarter
-      label: quarter
-      hint: null
+      label: Quarter Covered
+      hint: e.g., Q1 2026 or Jan–Mar 2026
+      type: select_one
+      options:
+      - Q1 — January to March
+      - Q2 — April to June
+      - Q3 — July to September
+      - Q4 — October to December
+      required: true
+    - id: 2
+      name: fiscal_year
+      label: Fiscal Year
+      hint: e.g., 2026
+      type: number
+      options: []
+      required: true
+    - id: 3
+      name: prepared_by
+      label: Prepared By
+      hint: Name of the person submitting this summary
       type: text
       options: []
-      required: false
-    - id: 2
-      name: income
-      label: income
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: expenses
-      label: expenses
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: profit
-      label: profit
-      hint: null
+      name: total_income
+      label: Total Income for the Quarter
+      hint: Gross revenue before expenses, in your reporting currency
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: total_expenses
+      label: Total Expenses for the Quarter
+      hint: All operating costs for the same period
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: net_profit
+      label: Net Profit or Loss
+      hint: Income minus expenses; use a negative number for a loss
       type: number
       options: []
       required: false
-    - id: 5
-      name: date
-      label: date
-      hint: null
+    - id: 7
+      name: summary_date
+      label: Summary Date
+      hint: Date this summary was prepared
       type: date
       options: []
-      required: false
-    - id: 6
-      name: description
-      label: description
-      hint: null
+      required: true
+    - id: 8
+      name: key_highlights
+      label: Key Highlights and Notes
+      hint: Major drivers, variances, or context for this quarter
       type: text
       options: []
       required: false

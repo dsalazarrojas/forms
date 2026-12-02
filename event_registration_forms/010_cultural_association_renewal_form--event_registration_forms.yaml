@@ -4,79 +4,74 @@ inputSchema:
     title: Cultural Association Renewal Form
     pages:
     - id: 1
-      name: membership_renewal_process
-      label: Membership Renewal Process
-      hint: null
+      name: first_name
+      label: Member First Name
+      hint: Enter your first name as it appears on your current membership.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: member_name
-      label: Member Name
-      hint: null
+      name: last_name
+      label: Member Last Name
+      hint: Enter your last name as it appears on your current membership.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We'll send your renewal confirmation and membership card to this email.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Optional. A number where the association can reach you about your renewal.
       type: text
       options: []
       required: false
     - id: 5
-      name: membership_details
-      label: Membership Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: membership_expiration_date
-      label: Membership Expiration Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: renewal_confirmation
-      label: Renewal Confirmation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
       name: membership_type
       label: Membership Type
-      hint: null
+      hint: Select the type of membership you are renewing.
       type: select_one
       options:
       - Individual
+      - Family
+      - Student
       - Organization
-      required: false
-    - id: 9
-      name: membership_status
-      label: Membership Status
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 6
+      name: renewal_period
+      label: Renewal Period
+      hint: Choose how long you want the renewed membership to last.
+      type: select_one
       options:
-      - Active
-      - Pending
-      - Inactive
+      - One Year
+      - Two Years
+      - Lifetime
+      required: true
+    - id: 7
+      name: expiration_date
+      label: Current Membership Expiration Date
+      hint: If you know it, enter when your current membership expires so we can check your record.
+      type: date
+      options: []
       required: false
-    - id: 10
-      name: submit_form
-      label: Submit Form
-      hint: null
-      type: text
+    - id: 8
+      name: renewal_confirmation
+      label: Renew My Membership
+      hint: Confirm whether you want to renew or cancel your membership.
+      type: select_one
+      options:
+      - 'Yes, renew my membership'
+      - 'No, cancel my membership'
+      required: true
+    - id: 9
+      name: notes
+      label: Notes
+      hint: Add any details the association should know, such as a change of address or a new email.
+      type: note
       options: []
       required: false

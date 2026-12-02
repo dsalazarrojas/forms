@@ -1,49 +1,30 @@
-# iv_access_assessment_form - Help Guide
+# IV Access Assessment Form - Help Guide
+
 ## Purpose
-The iv_access_assessment_form is designed to collect information for assessing patient's IV access experience. This form will be used to track and analyze patient's responses to various questions related to IV access, including medical history, pain rating, treatment received, medication administration, and patient outcome.
+
+This form captures a bedside assessment of a patient's peripheral or midline IV access at a single point in time. It is used by nurses and clinical staff to document site location, insertion details, site and dressing condition, patency, pain, and actions taken. The record supports safe monitoring for complications and continuity across shift handoffs.
 
 ## How To Complete This Form
-1. Select the site location from the provided list to indicate where the IV access was performed.
-2. Provide a brief medical history to help the healthcare team understand the patient's medical background.
-3. Rate the patient's pain level from 1-3, where 1 is low and 3 is high.
-4. Indicate the location of the patient's pain.
-5. Select the time when the patient's pain began.
-6. Choose the treatments received by the patient.
-7. Enter any medications administered to the patient.
-8. Rate the effectiveness of the medication given (if any).
-9. Select the patient's vital signs (e.g., blood pressure, heart rate, etc.).
-10. Choose the patient's outcome (e.g., improvement, worsening, etc.).
-11. (Optional) Enter additional medication administered and rate its effectiveness.
-12. (Optional) Select the patient's vital signs for the additional medication.
-13. (Optional) Choose the patient's outcome for the additional medication.
+
+Complete the form at the bedside after inspecting the site and testing patency, following your unit's hand hygiene and documentation standards. Record identifiers, site location, and insertion date first, then observe the site and dressing, flush as permitted, and mark the findings that match what you see. Select at least one action taken before signing with your name and credentials.
 
 ## Field-by-Field Explanation
 
-* **Site Location**: (`site_location`, text, required)
-  Enter the location where the IV access was performed.
-* **Medical History**: (`medical_history`, text, required)
-  Provide a brief summary of the patient's medical history.
-* **Pain Rating**: (`pain_rating`, number, required)
-  Rate the patient's pain level from 1 (low) to 3 (high).
-* **Pain Location**: (`pain_location`, text, required)
-  Indicate the location of the patient's pain.
-* **Time Pain Began**: (`time_pain_began`, time, required)
-  Select the time when the patient's pain began.
-* **Treatments**: (`treatment`, select multiple, required)
-  Choose any treatments received by the patient.
-* **Medication Administered**: (`medication_administered`, text, required)
-  Enter any medications administered to the patient.
-* **Medication Effectiveness**: (`medication_effectiveness`, number, required)
-  Rate the effectiveness of the medication given (if any).
-* **Vital Signs**: (`vital_signs`, select multiple, required)
-  Select the patient's vital signs (e.g., blood pressure, heart rate, etc.).
-* **Patient Outcome**: (`patient_outcome`, select one, required)
-  Choose the patient's outcome (e.g., improvement, worsening, etc.).
-* **Additional Medication Administered**: (`medication_administered_1`, text, optional)
-  Enter any additional medications administered to the patient.
-* **Additional Medication Effectiveness**: (`medication_effectiveness_1`, number, optional)
-  Rate the effectiveness of the additional medication given.
-* **Additional Vital Signs**: (`vital_signs_1`, select multiple, optional)
-  Select the patient's vital signs for the additional medication.
-* **Additional Patient Outcome**: (`patient_outcome_1`, select one, optional)
-  Choose the patient's outcome for the additional medication.
+* **Patient Name** (`patient_name`, text, required): Full name matching the wristband and medical record.
+* **Assessment Date** (`assessment_date`, date, required): Date of this bedside check.
+* **Assessment Time** (`assessment_time`, time, optional): Time the site was inspected.
+* **IV Site Location** (`site_location`, select_one, required): Choose the single anatomical site where the catheter currently sits; use Other and describe in notes if not listed.
+* **Catheter Gauge and Type** (`catheter_gauge`, text, optional): Gauge and catheter type as labeled on the device, for example 20G peripheral.
+* **Insertion Date** (`insertion_date`, date, optional): Date the current catheter was placed; leave blank if unknown and note that in assessor notes.
+* **Indication for IV Access** (`indication`, text, optional): Reason access is needed today.
+* **Site Condition** (`site_condition`, select_multiple, required): Check every observation that applies; include Clean/dry/intact only if no concerning signs are present.
+* **Pain at Site (0-10)** (`pain_rating`, number, optional): Standard 0-10 score; enter N/A in the next field's notes if the patient cannot report pain.
+* **Patency and Function** (`patency`, select_one, required): Single best description of flushing and blood return.
+* **Dressing Condition** (`dressing_condition`, select_one, optional): Condition of the transparent dressing and securement device.
+* **Action Taken** (`action_taken`, select_multiple, optional): Check all interventions performed during this check.
+* **Assessor Notes** (`assessor_notes`, text, optional): Any additional context, patient teaching, or provider notification details.
+* **Assessor Name and Credentials** (`assessor_name`, text, required): Name and credentials of the clinician accountable for this assessment.
+
+## Before publishing
+
+This form is a clinical documentation aid for bedside monitoring and does not replace clinical judgment, assessment of IV complications by a qualified provider, or your organization's vascular access policy. It does not establish diagnosis, prescribe treatment, or certify compliance with any infusion or infection-control standard; suspected phlebitis, infiltration, or infection must be escalated per protocol and documented in the medical record. Store completed forms as protected health information with access limited to the care team, and have your nursing education or quality team confirm that site-condition options and dwell-time rules match current evidence-based guidelines before routine use.

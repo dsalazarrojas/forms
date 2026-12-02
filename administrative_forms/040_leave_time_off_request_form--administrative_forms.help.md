@@ -1,61 +1,33 @@
-# leave_time_off_request_form - Help Guide
+# Leave Time Off Request Form - Help Guide
+
 ## Purpose
-The leave time off request form is used to submit a request for time off from work. It's a necessary step to track and manage leave requests, ensuring that all employees are aware of each other's schedules and can plan accordingly.
+
+This form lets employees submit a time-off request for manager review. It is used by staff across departments to request vacation, sick, personal, or bereavement leave, and by managers and HR to track who will be away and ensure coverage. The form collects who is requesting leave, what type and dates are needed, and how work will be covered.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Select your Employee ID from the list.
-2. Enter the date you want to start your time off from.
-3. Enter the date you want to end your time off from.
-4. Specify the reason for your time off.
-5. Choose the duration of your time off.
-6. Select the status of your request (Pending, Approved, or Denied).
-7. Add any additional notes about your request.
-8. Select who submitted this request (e.g., John Doe).
-9. Select who reviewed this request (e.g., John Smith).
-10. Select who this request was submitted to (e.g., Manager).
-11. Select who last updated this request (e.g., John Doe).
-12. Select who last updated this request (e.g., Jane Doe).
-13. Select who approved this request (e.g., John Smith).
-14. Select who denied this request (e.g., Jane Smith).
+1. Enter your full name and work email so approvals and questions reach you.
+2. Select your department and the type of leave you are requesting.
+3. Choose your start and end dates, then enter the total number of workdays requested.
+4. Briefly describe the reason for your leave and your coverage plan if applicable.
+5. Enter your manager's email and submit — your manager will be notified to review the request.
 
 ## Field-by-Field Explanation
 
-* **Employee ID** (`employee_id`, select_one):
-	+ Select your unique employee ID from the dropdown menu.
-* **Request Date** (`request_date`, date):
-	+ Enter the date you want to start your time off from.
-* **End Date** (`end_date`, date):
-	+ Enter the date you want to end your time off from.
-* **Reason** (`reason`, text):
-	+ Enter a brief description of why you are requesting time off.
-* **Duration** (`duration`, number):
-	+ Enter the number of days or hours you will be taking off.
-* **Status** (`status`, select_one):
-	+ Select the current status of your request (Pending, Approved, or Denied).
-* **Notes** (`notes`, note):
-	+ Add any additional comments or details about your request.
-* **Submitted By** (`submitted_by`, select_one):
-	+ Select who submitted this request (e.g., John Doe).
-* **Manager Reviewed** (`manager_reviewed`, select_one):
-	+ Select who reviewed this request (e.g., John Smith).
-* **Submitted To** (`submitted_to`, select_one):
-	+ Select who this request was submitted to (e.g., Manager).
-* **Submitted Date** (`submitted_date`, date):
-	+ Enter the date this request was submitted.
-* **Updated By** (`updated_by`, select_one):
-	+ Select who last updated this request (e.g., John Doe).
-* **Updated Date** (`updated_date`, date):
-	+ Enter the date this request was last updated.
-* **Approved By** (`approved_by`, select_one):
-	+ Select who approved this request (e.g., John Smith).
-* **Approved Date** (`approved_date`, date):
-	+ Enter the date this request was approved.
-* **Denied By** (`denied_by`, select_one):
-	+ Select who denied this request (e.g., Jane Smith).
-* **Denied Date** (`denied_date`, date):
-	+ Enter the date this request was denied.
+* **Employee Name** (`employee_name`, text, required): Your full name as listed in company records.
+* **Employee Email** (`employee_email`, email, required): Work email for approval notifications.
+* **Department** (`department`, select_one, required): The department you work in.
+* **Type of Leave** (`leave_type`, select_one, required): Vacation, sick, personal, bereavement, or other.
+* **Start Date** (`start_date`, date, required): First day away from work.
+* **End Date** (`end_date`, date, required): Last day away; must be on or after the start date.
+* **Total Days Requested** (`total_days`, number, required): Count of workdays requested.
+* **Reason for Leave** (`reason`, text, optional): Short explanation for the request.
+* **Work Coverage Plan** (`coverage_plan`, text, optional): Handover details or colleague covering your duties.
+* **Manager Email** (`manager_email`, email, required): Manager who will approve or discuss the request.
 
-Note: Fields with optional values will be blank or have a default value in the form.</thinking>
+## Before publishing
+
+* **Match your leave policy.** Confirm the leave types, required notice periods, and whether supporting documentation (such as a medical note) is needed for certain categories before the form goes live.
+* **Do not promise approval.** Submission creates a request, not an approved absence. Make clear that employees should wait for manager confirmation before making non-refundable plans.
+* **Handle data appropriately.** Dates and reasons are HR-sensitive. Limit who can view submissions and define how long records are retained.
+* **Coverage is coordination, not compliance.** This form records a coverage plan; it does not replace operational scheduling or verify that coverage is confirmed.

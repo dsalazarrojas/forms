@@ -1,40 +1,28 @@
-# production_intelligence_certification_registration - Help Guide
+# Production Intelligence Certification Registration
+
 ## Purpose
-The purpose of this form is to collect application details, certification level, motivation, contact details, submission details, submission status, assigned user, and submission comments from users for certification registration. This form is used by production intelligence team to verify the submitted applications and provide certification status.
+This registration is for professionals seeking certification in Production Intelligence — the use of data and analytics to monitor and improve manufacturing performance. It is used by the applicant to provide personal and professional background, select a certification level, and explain their motivation. The form collects registration details only and routes the request to the certification coordinator for eligibility review.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
-
-1.  Fill in the application details in the first field. This includes any relevant information about your application.
-2.  Select the correct certification level (Basic, Advanced, or Expert) for your application.
-3.  Enter your motivation for submitting this application.
-4.  Provide your contact details, including any relevant information about how to get in touch with you.
-5.  Enter any submission details, including any additional information about your submission.
-6.  Select the current submission status (Pending, Approved, or Rejected).
-7.  Select one or more users to be assigned to review your application.
-8.  Add any submission comments, if needed.
+1. Enter your full name, email, company, and job title.
+2. Select the certification level and your experience range.
+3. Write a brief motivation statement and choose a preferred start date if you have one.
+4. Add any additional notes and submit.
 
 ## Field-by-Field Explanation
-- **Application Details**: A text field to enter your application details.
-  - This is a free-text field for you to enter any relevant information about your application.
 
-- **Certification Level**: A dropdown menu to select your certification level.
-  - Select the level of certification that you feel you have achieved.
+- **Full Name** — Exactly as it should appear on the certificate and roster.
+- **Email Address** — Required for confirmation and exam logistics. Use an address you check regularly.
+- **Company or Organization** — Your employer; leave blank if you are registering independently.
+- **Job Title** — Your current role. Helps reviewers confirm the level is appropriate.
+- **Certification Level** — Basic covers fundamentals, Advanced requires applied project work, Expert requires demonstrated leadership. Choose the level that matches prerequisites listed on the program site.
+- **Experience with Production Intelligence** — Self-reported range. This does not disqualify you but helps place you in the right cohort.
+- **Motivation Statement** — Why this certification matters for your work. Two to three specific sentences are sufficient.
+- **Preferred Start Date** — Your ideal cohort or exam window. The coordinator will confirm availability.
+- **Additional Notes** — Prerequisites you have completed, accommodations needed, or questions about fees and schedule.
 
-- **Motivation**: A text field to enter your motivation for submission.
-  - Enter a brief statement explaining why you are submitting this application.
-
-- **Contact Details**: A text field to enter your contact details.
-  - Enter any relevant contact information, such as email or phone number.
-
-- **Submission Details**: A text field to enter any additional submission details.
-  - Enter any additional information about your submission that may be relevant.
-
-- **Submission Status**: A dropdown menu to select the current status of your submission.
-  - Select the current status of your submission from the list: Pending, Approved, or Rejected.
-
-- **Assigned User**: A multiselect field to select one or more users to assign your submission to.
-  - Select one or more users from the list provided to be assigned to review your application.
-
-- **Submission Comments**: A text field to add any comments on your submission.
-  - Enter any additional comments that may be relevant for the review process.
+## Before publishing
+- Registration does not guarantee certification or a specific cohort seat — eligibility, seat limits, and any assessment still apply. State prerequisites, fees, refund, and assessment criteria alongside the form and remove the former applicant-visible Submission Status and Assigned User fields from the public flow.
+- Store submissions with access limited to certification staff, and retain them per your records policy. Do not imply regulatory or industry accreditation beyond what the program actually holds.
+- Customize the Certification Level descriptions and Experience options to match the current program catalog, and link to the detailed syllabus and code of conduct before the submit button.
+- Do not collect payment information in this registration form; handle fees through your invoicing or enrollment system after eligibility is confirmed.

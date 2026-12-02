@@ -1,186 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_innovation_leadership_program_application
+    title: Corporate Innovation Leadership Program Application
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: Enter first name
+      hint: As it appears on official documents
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Family name for program records
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: Use your professional email, e.g. name@company.com
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Mobile or office number for interview contact
       type: text
       options: []
       required: false
     - id: 5
+      name: company_name
+      label: Current Company
+      hint: Employer or sponsoring organization
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: job_title
+      label: Current Job Title
+      hint: e.g. Product Manager, Director of Operations
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: experience_years
-      label: Experience in Years
-      hint: null
+      label: Years of Professional Experience
+      hint: Total years in a leadership or innovation-related role
       type: number
       options: []
       required: false
-    - id: 6
-      name: motivation
-      label: Motivation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: select_one
-      label: Job Category
-      hint: null
+    - id: 8
+      name: job_category
+      label: Primary Function
+      hint: Choose the area closest to your current role
       type: select_one
       options:
-      - Innovation Consultant
-      - Project Manager
-      - Operations Manager
-      required: true
-    - id: 8
-      name: select_multiple
-      label: Skills
-      hint: null
-      type: select_multiple
-      options:
-      - Leadership
-      - Communication
-      - Problem Solving
+      - Innovation and Strategy
+      - Product and Project Management
+      - Operations and Process
+      - Technology and Engineering
+      - Other
       required: true
     - id: 9
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
+      name: leadership_skills
+      label: Key Leadership Strengths
+      hint: Select up to three strengths you bring to the cohort
+      type: select_multiple
+      options:
+      - Strategic Leadership
+      - Communication and Influence
+      - Problem Solving and Experimentation
+      - Team Building
+      - Change Management
+      - Data-Driven Decision Making
       required: false
     - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: motivation
+      label: Why Do You Want to Join This Program?
+      hint: 3–5 sentences on your goals and what you hope to gain
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: note
-      label: Additional Comments
-      hint: null
-      type: note
+      name: program_goals
+      label: What Innovation Challenge Will You Bring?
+      hint: Describe a current challenge or opportunity at your organization
+      type: text
       options: []
       required: false
     - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: form_ids
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: output_file_2
-      label: Output File 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: assigned_tool_2
-      label: Assigned Tool 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: form_ids_2
-      label: Form IDs
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: output_file_3
-      label: Output File 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: description_2
-      label: Description 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: category_2
-      label: Category 2
-      hint: null
+      name: referral_source
+      label: How Did You Hear About the Program?
+      hint: e.g. manager referral, internal announcement, LinkedIn
       type: text
       options: []
       required: false

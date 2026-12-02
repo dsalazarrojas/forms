@@ -4,33 +4,38 @@ inputSchema:
     title: Team Member Engagement Survey
     pages:
     - id: 1
-      name: team_member_survey
-      label: What do you think of your manager?
-      hint: null
+      name: manager_feelings
+      label: What Do You Think of Your Manager?
+      hint: Share your overall impression of your manager in your own words.
       type: text
       options: []
       required: false
     - id: 2
-      name: team_member_survey
-      label: How often do you feel supported by your manager?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: manager_support_frequency
+      label: Support From Manager
+      hint: How often do you feel supported by your manager?
+      type: select_one
+      options:
+      - Frequently
+      - Sometimes
+      - Rarely
+      - Never
+      required: true
     - id: 3
-      name: team_member_survey
-      label: What opportunities do you have for growth and development?
-      hint: null
-      type: select_multiple
+      name: growth_opportunities
+      label: Growth and Development Opportunities
+      hint: What opportunities for growth and development are available to you in your role?
+      type: select_one
       options:
       - Growth opportunities
       - Development opportunities
+      - Both
       - Neither
-      required: false
+      required: true
     - id: 4
-      name: team_member_survey
-      label: Do you feel like you have a clear understanding of the team's objectives?
-      hint: null
+      name: team_objectives_clarity
+      label: Clear Understanding of Team Objectives
+      hint: Do you have a clear understanding of the team's objectives?
       type: select_one
       options:
       - 'Yes'
@@ -38,41 +43,45 @@ inputSchema:
       - Somewhat
       required: true
     - id: 5
-      name: team_member_survey
-      label: How satisfied are you with your work environment?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: work_environment_satisfaction
+      label: Work Environment Satisfaction
+      hint: How satisfied are you with your work environment?
+      type: select_one
+      options:
+      - Very satisfied
+      - Somewhat satisfied
+      - Neutral
+      - Somewhat dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 6
-      name: team_member_survey
-      label: Do you have a clear understanding of how your contributions fit into
-        the team's goals?
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: contributions_fit
+      label: Understanding How Your Contributions Fit
+      hint: Do you have a clear understanding of how your contributions fit into the team's goals?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Somewhat
+      required: true
     - id: 7
-      name: team_member_survey
-      label: What percentage of the time do you spend on work-related topics outside
-        of work hours?
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: team_member_survey
-      label: What percentage of your time at work do you spend on non-work related
-        activities?
-      hint: null
+      name: after_hours_work_percent
+      label: Time on Work Topics Outside Work Hours
+      hint: Enter an approximate percentage (0 to 100) of time you spend on work-related topics outside work hours.
       type: number
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: non_work_activities_percent
+      label: Time on Non-Work Activities at Work
+      hint: Enter an approximate percentage (0 to 100) of your time at work spent on non-work-related activities.
+      type: number
+      options: []
+      required: true
     - id: 9
-      name: team_member_survey
-      label: How often do you communicate with your team lead or manager about your
-        work-related concerns?
-      hint: null
+      name: concern_communication
+      label: Communication About Work Concerns
+      hint: How often do you communicate with your team lead or manager about work-related concerns?
       type: select_one
       options:
       - Frequently
@@ -81,10 +90,9 @@ inputSchema:
       - Never
       required: true
     - id: 10
-      name: team_member_survey
-      label: Can you freely share your views on the organization with your team lead
-        or manager without fear of judgment?
-      hint: null
+      name: share_views_freely
+      label: Share Views Without Fear of Judgment
+      hint: Can you freely share your views on the organization with your team lead or manager without fear of judgment?
       type: select_one
       options:
       - 'Yes'
@@ -92,9 +100,9 @@ inputSchema:
       - Somewhat
       required: true
     - id: 11
-      name: team_member_survey
-      label: Do you feel you are able to express your views freely in your role?
-      hint: null
+      name: express_views_role
+      label: Express Views Freely in Your Role
+      hint: Do you feel you are able to express your views freely in your role?
       type: select_one
       options:
       - 'Yes'
@@ -102,9 +110,9 @@ inputSchema:
       - Somewhat
       required: true
     - id: 12
-      name: team_member_survey
-      label: How often do you get recognition for your work or contributions?
-      hint: null
+      name: recognition_frequency
+      label: Recognition Frequency
+      hint: How often do you get recognition for your work or contributions?
       type: select_one
       options:
       - Frequently
@@ -113,9 +121,9 @@ inputSchema:
       - Never
       required: true
     - id: 13
-      name: team_member_survey
-      label: How often do you get support or resources you need to do your job?
-      hint: null
+      name: resource_support_frequency
+      label: Support and Resources for Your Job
+      hint: How often do you get the support or resources you need to do your job?
       type: select_one
       options:
       - Frequently
@@ -124,9 +132,9 @@ inputSchema:
       - Never
       required: true
     - id: 14
-      name: team_member_survey
-      label: How often do you feel that your time is well spent at work?
-      hint: null
+      name: time_well_spent
+      label: Time Well Spent at Work
+      hint: How often do you feel that your time at work is well spent?
       type: select_one
       options:
       - Frequently
@@ -135,9 +143,9 @@ inputSchema:
       - Never
       required: true
     - id: 15
-      name: team_member_survey
-      label: How often do you take breaks at work?
-      hint: null
+      name: break_frequency
+      label: Break Frequency
+      hint: How often do you take breaks at work?
       type: select_one
       options:
       - Frequently
@@ -146,9 +154,9 @@ inputSchema:
       - Never
       required: true
     - id: 16
-      name: team_member_survey
-      label: Do you feel that your workload is manageable?
-      hint: null
+      name: workload_manageable
+      label: Workload Manageable
+      hint: Do you feel that your workload is manageable?
       type: select_one
       options:
       - 'Yes'
@@ -156,53 +164,55 @@ inputSchema:
       - Somewhat
       required: true
     - id: 17
-      name: team_member_survey
-      label: How satisfied are you with your work environment?
-      hint: null
+      name: work_life_balance
+      label: Work-Life Balance Satisfaction
+      hint: How satisfied are you with your work-life balance?
       type: select_one
       options:
-      - Frequently
-      - Sometimes
-      - Rarely
-      - Never
+      - Very satisfied
+      - Somewhat satisfied
+      - Neutral
+      - Somewhat dissatisfied
+      - Very dissatisfied
       required: true
     - id: 18
-      name: team_member_survey
-      label: How satisfied are you with your work-life balance?
-      hint: null
+      name: job_satisfaction
+      label: Overall Job Satisfaction
+      hint: How satisfied are you with your overall job satisfaction and the role you are in?
       type: select_one
       options:
-      - Frequently
-      - Sometimes
-      - Rarely
-      - Never
+      - Very satisfied
+      - Somewhat satisfied
+      - Neutral
+      - Somewhat dissatisfied
+      - Very dissatisfied
       required: true
     - id: 19
-      name: team_member_survey
-      label: How satisfied are you with your overall job satisfaction?
-      hint: null
+      name: wellbeing_satisfaction
+      label: Overall Well-Being at Work
+      hint: How satisfied are you with your overall well-being at work?
       type: select_one
       options:
-      - Frequently
-      - Sometimes
-      - Rarely
-      - Never
+      - Very satisfied
+      - Somewhat satisfied
+      - Neutral
+      - Somewhat dissatisfied
+      - Very dissatisfied
       required: true
     - id: 20
-      name: team_member_survey
-      label: How satisfied are you with your overall well-being at work?
-      hint: null
+      name: clear_mind
+      label: Approach Work With a Clear Mind
+      hint: Do you feel that you can approach your work with a clear mind?
       type: select_one
       options:
-      - Frequently
-      - Sometimes
-      - Rarely
-      - Never
+      - 'Yes'
+      - 'No'
+      - Somewhat
       required: true
     - id: 21
-      name: team_member_survey
-      label: Do you feel that you can approach your work with a clear mind?
-      hint: null
+      name: be_yourself
+      label: Environment Allows You to Be Yourself
+      hint: Do you feel that your work environment allows you to be yourself?
       type: select_one
       options:
       - 'Yes'
@@ -210,9 +220,9 @@ inputSchema:
       - Somewhat
       required: true
     - id: 22
-      name: team_member_survey
-      label: Do you feel that your work environment allows you to be yourself?
-      hint: null
+      name: creativity
+      label: Work Allows You to Be Creative
+      hint: Do you feel that your work allows you to be creative?
       type: select_one
       options:
       - 'Yes'
@@ -220,9 +230,9 @@ inputSchema:
       - Somewhat
       required: true
     - id: 23
-      name: team_member_survey
-      label: Do you feel that your work allows you to be creative?
-      hint: null
+      name: learning_from_others
+      label: Learning From Others
+      hint: Do you feel that your work allows you to learn from others?
       type: select_one
       options:
       - 'Yes'
@@ -230,9 +240,9 @@ inputSchema:
       - Somewhat
       required: true
     - id: 24
-      name: team_member_survey
-      label: Do you feel that your work allows you to learn from others?
-      hint: null
+      name: professional_growth
+      label: Professional Growth
+      hint: Do you feel that your work allows you to grow professionally?
       type: select_one
       options:
       - 'Yes'
@@ -240,12 +250,9 @@ inputSchema:
       - Somewhat
       required: true
     - id: 25
-      name: team_member_survey
-      label: Do you feel that your work allows you to grow professionally?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Somewhat
-      required: true
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space to share anything else about your experience that you want leadership to know.
+      type: text
+      options: []
+      required: false

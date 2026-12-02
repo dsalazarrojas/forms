@@ -1,125 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: monthly_facility_inspection_report
+    title: Monthly Facility Inspection Report
     pages:
     - id: 1
-      name: facility
-      label: Facility
-      hint: null
+      name: facility_name
+      label: Facility Name
+      hint: Enter the name of the facility you inspected, for example Main Warehouse or Building A.
       type: text
       options: []
       required: true
     - id: 2
-      name: month
-      label: month
-      hint: null
+      name: facility_id
+      label: Facility ID
+      hint: Enter the facility's identification code or number from your asset register.
+      type: text
+      options: []
+      required: false
+    - id: 3
+      name: facility_area
+      label: Facility Area Inspected
+      hint: Describe the specific area or zone you inspected, such as loading dock, second floor, or storage room.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the inspection was performed.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: inspection_month
+      label: Inspection Month
+      hint: Select the calendar month this report covers.
+      type: select_one
+      options:
+      - January
+      - February
+      - March
+      - April
+      - May
+      - June
+      - July
+      - August
+      - September
+      - October
+      - November
+      - December
+      required: true
+    - id: 6
+      name: inspection_year
+      label: Inspection Year
+      hint: Enter the four-digit year this report covers, for example 2026.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the full name of the person who performed the inspection.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: facility_status
+      label: Overall Facility Status
+      hint: Select the overall condition of the facility at the time of inspection.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - Unsatisfactory
+      required: true
+    - id: 9
+      name: issue_description
+      label: Issues Found
+      hint: Describe any issues, hazards, or defects found during the inspection. Enter None if no issues were found.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: issue_date
+      label: Date Issue First Observed
+      hint: If you reported an issue above, select when it was first noticed. Leave blank if no issues were found.
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: maintenance_required
+      label: Maintenance Required
+      hint: Indicate whether corrective maintenance is needed as a result of this inspection.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 3
-      name: year
-      label: Year
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: issue_description
-      label: Issue Description
-      hint: null
+    - id: 12
+      name: maintenance_details
+      label: Maintenance Details
+      hint: If maintenance is needed, describe what work is required. Leave blank if no maintenance is needed.
       type: text
       options: []
-      required: true
-    - id: 5
-      name: issue_date
-      label: Issue Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 6
-      name: inspector_name
-      label: Inspector Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: facility_status
-      label: Facility Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
       required: false
-    - id: 8
-      name: maintenance_issues
-      label: Maintenance Issues
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
+    - id: 13
       name: repair_status
       label: Repair Status
-      hint: null
-      type: select_multiple
+      hint: Select the current status of any repairs linked to this inspection.
+      type: select_one
       options:
-      - Active
-      - Inactive
+      - Not Applicable
+      - Pending
+      - In Progress
+      - Completed
       required: true
-    - id: 10
-      name: comments
-      label: Comments
-      hint: null
+    - id: 14
+      name: assigned_to
+      label: Assigned To
+      hint: Enter the name or team responsible for follow-up repairs or maintenance.
       type: text
       options: []
       required: false
-    - id: 11
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: facility_id
-      label: Facility ID
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 13
-      name: inspection_date
-      label: Inspection Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 14
-      name: maintenance_completed
-      label: Maintenance Completed
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 15
-      name: completed
-      label: Completed
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add any other observations, safety notes, or context that did not fit above.
       type: text
       options: []
-      required: true
-    - id: 16
-      name: facility_area
-      label: Facility Area
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

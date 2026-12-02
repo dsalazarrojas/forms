@@ -1,93 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_pressure_test_report_form
+    title: Equipment Pressure Test Report
     pages:
     - id: 1
       name: general_info
-      label: General Information
-      hint: null
+      label: Test Summary
+      hint: One short paragraph covering the purpose and scope of this pressure test, such as post-repair verification or annual recertification support.
       type: text
       options: []
       required: false
     - id: 2
       name: pressure_test_info
-      label: Pressure Test Information
-      hint: null
+      label: Procedure Followed
+      hint: Name or reference number of the test procedure used, plus key parameters such as test medium, target pressure, and hold time.
       type: text
       options: []
       required: false
     - id: 3
       name: equipment_info
-      label: Equipment Information
-      hint: null
+      label: Equipment Identification
+      hint: Equipment name with its model and serial numbers, exactly as shown on the nameplate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: pressure_test_results
-      label: Pressure Test Results
-      hint: null
+      label: Readings And Observations
+      hint: The pressures actually reached and held, how long they were held, and anything observed such as leaks or deformation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: comments
       label: Comments
-      hint: null
+      hint: Anything else worth recording, including deviations from the planned procedure and recommended follow-up.
       type: text
       options: []
       required: false
     - id: 6
       name: signature
-      label: Signature
-      hint: null
+      label: Signature Status
+      hint: Indicates whether the authorized reviewer has signed the printed or electronic version of this report.
       type: select_one
       options:
-      - chatjimmy
-      - Other
+      - Signed - Report Approved
+      - Awaiting Reviewer Signature
       required: true
     - id: 7
       name: created_by
-      label: Created By
-      hint: null
+      label: Reported By Role
+      hint: Role of the person preparing this report.
       type: select_one
       options:
-      - chatjimmy
+      - Maintenance Technician
+      - Quality Inspector
+      - Contracted Testing Service
       - Other
       required: true
     - id: 8
       name: date
-      label: Date
-      hint: null
+      label: Report Date
+      hint: The date this report was written, which can differ from the day the test ran.
       type: date
       options: []
       required: false
     - id: 9
       name: time
-      label: Time
-      hint: null
+      label: Test Start Time
+      hint: Time of day the pressure test began, using a 24-hour clock if your site standard requires it.
       type: time
       options: []
       required: false
     - id: 10
       name: location
-      label: Location
-      hint: null
+      label: Test Location
+      hint: Building, bay, or test-cell identifier where the equipment was tested.
       type: text
       options: []
       required: false
     - id: 11
       name: pressure_test_number
       label: Pressure Test Number
-      hint: null
+      hint: Your site's unique identifier for this test, for example PT-2026-014, so the record can be cited later.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: test_date
-      label: Test Date
-      hint: null
+      label: Pressure Test Date
+      hint: The calendar date on which the physical test was performed.
       type: date
       options: []
-      required: false
+      required: true

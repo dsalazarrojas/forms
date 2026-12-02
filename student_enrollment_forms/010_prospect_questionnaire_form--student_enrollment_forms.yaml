@@ -1,123 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: Prospect Questionnaire Form
+    title: Student Enrollment Prospect Questionnaire
     pages:
     - id: 1
       name: first_name
-      label: First name
-      hint: null
+      label: First Name
+      hint: Your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: Last name
-      hint: null
+      label: Last Name
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: The email address where enrollment information should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone number
-      hint: null
+      label: Phone Number
+      hint: A phone number where the admissions team can reach you.
       type: text
       options: []
       required: false
     - id: 5
-      name: select_one
-      label: How did you hear about this opportunity?
-      hint: null
+      name: how_did_you_hear
+      label: How Did You Hear About Us?
+      hint: Let us know how you found out about this program.
       type: select_one
       options:
       - Friend
       - Social Media
       - Advertisement
+      - School Counselor
       - Other
       required: false
     - id: 6
-      name: select_multiple
-      label: Which of the following interests you?
-      hint: null
+      name: program_interest
+      label: Programs of Interest
+      hint: Select the program or programs you are interested in.
       type: select_multiple
       options:
-      - Interest 1
-      - Interest 2
-      - Interest 3
-      required: false
+      - Business
+      - Technology
+      - Health Sciences
+      - Arts and Design
+      - Not sure yet
+      required: true
     - id: 7
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
+      name: enrollment_term
+      label: Preferred Start Term
+      hint: The term you would like to begin studying.
+      type: select_one
+      options:
+      - Fall
+      - Spring
+      - Summer
+      - Not decided
       required: false
     - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: questions
+      label: Questions for Admissions
+      hint: Anything you would like the admissions team to answer about programs, tuition, or financial aid.
+      type: text
       options: []
       required: false
     - id: 9
-      name: note
-      label: Note
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Anything else you would like us to know.
       type: note
-      options: []
-      required: false
-    - id: 10
-      name: select_one
-      label: Select one of the following
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: select_multiple
-      label: Select multiple of the following
-      hint: null
-      type: select_multiple
-      options:
-      - Multiple 1
-      - Multiple 2
-      - Multiple 3
-      required: false
-    - id: 12
-      name: integer
-      label: Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: decimal
-      label: Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: phone
-      label: Phone
-      hint: null
-      type: text
       options: []
       required: false

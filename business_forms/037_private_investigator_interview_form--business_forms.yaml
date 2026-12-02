@@ -1,195 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: private_investigator_interview_form
+    title: Private Investigator Client Interview Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Information
-      hint: null
+      name: client_full_name
+      label: Client Full Name
+      hint: Your full legal name as the person requesting investigative services
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_preferences
-      label: Contact Preferences
-      hint: null
+      name: client_email
+      label: Client Email
+      hint: Email where updates about the case can be sent
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: client_phone
+      label: Client Phone
+      hint: Best phone number for confidential contact about this matter
       type: text
       options: []
-      required: false
-    - id: 3
-      name: contact_method
-      label: Contact Method
-      hint: null
+      required: true
+    - id: 4
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How you would like the investigator to reach you
       type: select_one
       options:
       - Phone
       - Email
       - Text Message
-      - Other
-      required: false
-    - id: 4
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Other — Explain in Notes
+      required: true
     - id: 5
-      name: investigator_info
-      label: Investigator Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: services_needed
-      label: Services Needed
-      hint: null
+      name: services_requested
+      label: Services Requested
+      hint: Select all investigative services you are considering
       type: select_multiple
       options:
       - Background Check
       - Surveillance
       - Witness Interview
+      - Missing Person Search
+      - Fraud Investigation
       - Other
-      required: false
+      required: true
+    - id: 6
+      name: case_description
+      label: Description of Matter
+      hint: Briefly describe the situation, persons involved, and what you hope to learn
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: case_info
-      label: Case Information
-      hint: null
+      name: investigation_objective
+      label: Investigation Objective
+      hint: What specific outcome or information are you seeking from this investigation?
       type: text
       options: []
       required: false
     - id: 8
-      name: case_status
-      label: Case Status
-      hint: Current status of the case (e.g. 'Active', 'Closed', 'Suspended')
+      name: key_dates
+      label: Relevant Dates
+      hint: Important dates related to the matter, such as when events occurred
       type: text
       options: []
       required: false
     - id: 9
-      name: client_name
-      label: Client Name
-      hint: null
+      name: subjects_involved
+      label: Subjects or Persons Involved
+      hint: Names or descriptions of persons central to the investigation, if known
       type: text
       options: []
       required: false
     - id: 10
-      name: investigator_name
-      label: Investigator Name
-      hint: null
+      name: prior_steps
+      label: Steps Already Taken
+      hint: Any prior investigation, legal action, or reports already made about this matter
       type: text
       options: []
       required: false
     - id: 11
-      name: investigation_start_date
-      label: Investigation Start Date
-      hint: Date the investigation started
-      type: date
-      options: []
+      name: budget_range
+      label: Estimated Budget Range
+      hint: Your approximate budget for investigative services
+      type: select_one
+      options:
+      - Under $1,000
+      - $1,000 – $5,000
+      - $5,000 – $10,000
+      - Over $10,000
+      - Prefer to Discuss
       required: false
     - id: 12
-      name: investigation_end_date
-      label: Investigation End Date
-      hint: null
-      type: date
-      options: []
+      name: urgency
+      label: Urgency
+      hint: How soon do you need the investigation to begin?
+      type: select_one
+      options:
+      - Immediate — Within 48 Hours
+      - Within One Week
+      - Within One Month
+      - No Specific Timeline
       required: false
     - id: 13
-      name: total_hours_worked
-      label: Total Hours Worked
-      hint: null
-      type: number
+      name: confidentiality_needs
+      label: Confidentiality Requirements
+      hint: Any special confidentiality or privacy considerations for this matter
+      type: text
       options: []
       required: false
     - id: 14
-      name: total_cost
-      label: Total Cost
-      hint: null
-      type: number
+      name: referral_source
+      label: How Did You Find Us
+      hint: How you learned about this investigator or agency
+      type: text
       options: []
       required: false
     - id: 15
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - Paid
-      - Not Paid
-      - Pending
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other information you want the investigator to know before the interview
+      type: text
+      options: []
       required: false
     - id: 16
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Confirm that the information provided is accurate to the best of your knowledge
       type: select_one
       options:
-      - Cash
-      - Check
-      - Credit Card
-      - Other
-      required: false
-    - id: 17
-      name: case_notes
-      label: Case Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: client_signature
-      label: Client Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: investigator_signature
-      label: Investigator Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: case_status_notes
-      label: Case Status Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: services_additional
-      label: Additional Services
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: services_additional_other
-      label: Other (Specify)
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: services_additional_cost
-      label: Additional Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: services_additional_notes
-      label: Additional Services Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: review_status
-      label: Review Status
-      hint: Final review status (e.g. 'Approved', 'Rejected', 'Needs Revision')
-      type: text
-      options: []
-      required: false
+      - I confirm the information above is accurate
+      - I need to provide additional details before confirming
+      required: true

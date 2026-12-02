@@ -1,28 +1,43 @@
-# vehicle_inspection_authorization_form - Help Guide
+# Vehicle Inspection Authorization Form - Help Guide
+
 ## Purpose
 
-The Vehicle Inspection Authorization Form is a document used to gather essential details about the vehicle and its owner to facilitate a smooth and efficient vehicle inspection process.
+A vehicle owner signs this form before a mechanic, dealership, or inspection station examines their car. It identifies the exact vehicle by year, make, model, and registration, states which type of inspection is being authorized, and records the owner's signed permission. Shops keep the completed form on file so there is no dispute later about what the owner asked for.
 
 ## How To Complete This Form
 
-1. Review the form carefully before filling it out.
-2. Ensure all required fields are completed accurately.
-3. Double-check the information entered before submission.
+1. Enter the owner's name and the vehicle's year, make, model, color, and registration exactly as they appear on the paperwork.
+2. Select the type of inspection you are authorizing and provide an email for the report.
+3. Confirm your authorization choice and date the form before handing over the keys.
 
 ## Field-by-Field Explanation
 
-* **Vehicle Owner Info** (`vehicle_owner_info`, text, optional): Enter the vehicle owner's name and contact information.
-* **Vehicle Year** (`vehicle_year`, number, optional): Enter the vehicle's year of manufacture.
-* **Vehicle Make** (`vehicle_make`, text, optional): Enter the vehicle's make (e.g., Toyota, Ford, etc.).
-* **Vehicle Model** (`vehicle_model`, text, optional): Enter the vehicle's model (e.g., Camry, Mustang, etc.).
-* **Vehicle Color** (`vehicle_color`, text, optional): Enter the vehicle's color.
-* **Vehicle Registration** (`vehicle_registration`, text, optional): Enter the vehicle's registration number.
-* **Vehicle Inspection Type** (`vehicle_inspection_type`, select_one, optional): Choose the type of inspection (e.g., Safety Inspection, Mechanical Inspection, etc.).
-* **Contact Info** (`contact_info`, text, optional): Enter the owner's contact information for follow-up purposes.
-* **Vehicle Notes** (`vehicle_notes`, note, optional): Add any additional notes about the vehicle for the inspector's reference.
+* **Vehicle Owner Name** (vehicle_owner_info, Text, required):
+	+ Enter the full name of the person who owns the vehicle being inspected.
+* **Vehicle Year** (vehicle_year, Number, required):
+	+ Enter the four-digit year the vehicle was manufactured.
+* **Vehicle Make** (vehicle_make, Text, required):
+	+ Enter the manufacturer, such as Toyota or Ford.
+* **Vehicle Model** (vehicle_model, Text, required):
+	+ Enter the model, such as Camry or Mustang.
+* **Vehicle Color** (vehicle_color, Text, optional):
+	+ Enter the exterior color to help the inspector identify the vehicle.
+* **Vehicle Registration** (vehicle_registration, Text, required):
+	+ Enter the license plate or registration number shown on the vehicle.
+* **Vehicle Inspection Type** (vehicle_inspection_type, Select One, required):
+	+ Choose the kind of inspection being authorized: pre-purchase, safety, emissions testing, insurance assessment, or other.
+* **Owner Email** (contact_info, Email, required):
+	+ Enter your email address so the shop can send the inspection report and reach you with questions.
+* **Vehicle Notes** (vehicle_notes, Note, optional):
+	+ A space for the inspector's reminders about the vehicle, such as known issues to check.
+* **Inspection Authorization** (inspection_authorization, Select One, required):
+	+ Select "I authorize this inspection" to give the shop permission to carry out the work described above.
+* **Signature Date** (signature_date, Date, required):
+	+ Enter the date you sign this authorization.
 
-## Tips
+## Before Publishing
 
-* Ensure the information entered is accurate and up-to-date.
-* If you need to make any changes to the form, please contact the relevant authorities.
-* If you have any questions or concerns, do not hesitate to reach out to us.
+- Attach or reference a written cost estimate for the inspection. Signing this form authorizes the inspection only and does not approve any repair costs.
+- This form does not replace any official government inspection certificate your state or province requires for registration or road use.
+- Keep the signed copy with the job record for as long as your business keeps customer files.
+- If your shop limits liability for damage during inspection, have that wording reviewed by a lawyer and included in the same document.

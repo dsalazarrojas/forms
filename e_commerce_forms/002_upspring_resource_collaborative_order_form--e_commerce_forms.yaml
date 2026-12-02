@@ -12,180 +12,103 @@
 inputSchema:
   type: object
   properties:
-    title: upspring_resource_collaborative_order_form
+    title: Upspring Resource Collaborative Order Form
     pages:
     - id: 1
-      name: family_info_form
-      label: Family Information Form
-      hint: null
-      type: text
+      name: order_intro
+      label: About This Order
+      hint: Use this form to order resources through the Upspring collaborative. We will confirm item availability, pricing, and delivery with you before your order is finalized.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: contact_info_form
-      label: Contact Information Form
-      hint: null
+      name: customer_name
+      label: Contact Name
+      hint: The name of the person placing the order, so we know who to reach with questions.
       type: text
       options: []
       required: true
     - id: 3
-      name: order_form
-      label: Order Form
-      hint: null
-      type: text
+      name: email
+      label: Contact Email
+      hint: We will send order confirmation and updates to this address.
+      type: email
       options: []
       required: true
     - id: 4
-      name: delivery_info_form
-      label: Delivery Information Form
-      hint: null
+      name: phone
+      label: Contact Phone
+      hint: Optional. A phone number in case the fulfillment team needs to reach you.
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: payment_method_form
-      label: Payment Method Form
-      hint: null
-      type: text
+      name: order_date
+      label: Order Date
+      hint: The date the order is being placed.
+      type: date
       options: []
       required: true
     - id: 6
-      name: item_details_form
-      label: Item Details Form
-      hint: null
+      name: resource_item
+      label: Item Requested
+      hint: Describe the resource you are ordering, for example Diapers, Size 3.
       type: text
       options: []
       required: true
     - id: 7
-      name: item_list_form
-      label: Item List Form
-      hint: null
-      type: text
+      name: quantity
+      label: Quantity
+      hint: How many of this item you would like to order.
+      type: number
       options: []
       required: true
     - id: 8
-      name: submit_form
-      label: Submit Form
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: The full street address where the resources should be delivered.
       type: text
       options: []
       required: true
     - id: 9
-      name: confirm_form
-      label: Confirm Form
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: shipping_method
+      label: Shipping Method
+      hint: Select how you would like the order delivered, if you have a preference.
+      type: select_one
+      options:
+      - Standard shipping
+      - Expedited shipping
+      - Local pickup
+      required: false
     - id: 10
-      name: review_form
-      label: Review Form
-      hint: null
+      name: delivery_instructions
+      label: Delivery Instructions
+      hint: Optional. Notes for the delivery, such as a loading dock or a contact at the address.
       type: text
       options: []
       required: false
     - id: 11
-      name: shipping_form
-      label: Shipping Form
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: payment_method
+      label: Payment Method
+      hint: Select how the order will be paid. Do not enter card or account numbers on this form — payment is arranged separately.
+      type: select_one
+      options:
+      - Credit card
+      - Bank transfer
+      - Purchase order
+      - Invoice
+      required: true
     - id: 12
-      name: order_review_form
-      label: Order Review Form
-      hint: null
+      name: payment_terms
+      label: Payment Terms
+      hint: Optional. For example, Net 30, if your organization has agreed terms.
       type: text
       options: []
       required: false
     - id: 13
-      name: payment_info_form
-      label: Payment Information Form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: order_status_form
-      label: Order Status Form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: shipping_status_form
-      label: Shipping Status Form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: refund_status_form
-      label: Refund Status Form
-      hint: null
+      name: notes
+      label: Notes
+      hint: Optional. Anything else the fulfillment team should know about this order.
       type: text
       options: []
       required: false
-    - id: 17
-      name: cancel_order_form
-      label: Cancel Order Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: return_order_form
-      label: Return Order Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: payment_method_form
-      label: Payment Method Form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: item_price_form
-      label: Item Price Form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: order_date_form
-      label: Order Date Form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: order_time_form
-      label: Order Time Form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: shipping_method_form
-      label: Shipping Method Form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: shipping_address_form
-      label: Shipping Address Form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: payment_terms_form
-      label: Payment Terms Form
-      hint: null
-      type: text
-      options: []
-      required: true

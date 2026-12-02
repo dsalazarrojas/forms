@@ -1,41 +1,47 @@
-# seo_content_request_form - Help Guide
+# SEO Content Request Form - Help Guide
+
 ## Purpose
-The SEO Content Request Form is a tool for marketing and content teams to collect information about the type of content they need to create. This form helps to streamline the content creation process by gathering essential details about the content request, including the type of content, target audience, and desired publication date.
+
+This form is for employees to request new SEO-focused content from the marketing or content team. Marketers, product managers, and sales staff use it to describe what content they need, who it is for, and where it will be published. It collects your contact details, the content type and topic, the goal, target audience, platforms, and any keywords or deadlines so the content team can scope and schedule the request.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1.  Review our existing content library to ensure you're not duplicating a request.
-2.  Choose the type of content you need (e.g., blog post, brand article).
-3.  Select the target audience for your content (e.g., new customers, existing customers).
-4.  Choose the posting platforms where you'd like your content published (e.g., website, social media, blog).
-5.  Enter your desired publish date for the content.
-6.  Select the length of the content.
-7.  Choose the type of submission you're making (e.g., brand story, product info, blog post).
-8.  Enter your contact information, including your email, phone number, company name, and any additional notes.
+1. Check the content calendar or library to avoid submitting a duplicate request.
+2. Enter your name, email, and department.
+3. Select the type of content you need and describe the topic and your main goal.
+4. Choose the target audience and where the content will be published.
+5. Optionally add a desired length, publish date, target keywords, and call to action.
+6. Add any notes or reference links, then submit.
 
 ## Field-by-Field Explanation
-* **Form Fields**: (Form Fields, text, optional) This field is where you'll describe the specific content you're requesting.
-* **Request For**: (Request For, text, optional) Briefly describe the purpose or objective of the content you're requesting.
-* **Type Of Content**: (Type Of Content, select multiple, optional) Choose the type of content you need, such as blog posts, brand articles, or product information.
-* **Topic**: (Topic, text, optional) Enter a brief description of the topic or subject of the content.
-* **Target Audience**: (Target Audience, select multiple, optional) Select the target audience for your content, such as new customers or existing customers.
-* **Posting Platforms**: (Posting Platforms, select multiple, optional) Choose the platforms where you'd like your content published, such as website, social media, or blog.
-* **Desired Publish Date**: (Desired Publish Date, date, optional) Enter the desired date for the content to be published.
-* **Content Length**: (Content Length, number, optional) Enter the expected length of the content.
-* **Submission Type**: (Submission Type, select one, optional) Choose the type of submission you're making, such as brand story, product info, or blog post.
-* **Submitter**: (Submitter, email, optional) Enter your email address so we can contact you about your request.
-* **Submitter Phone**: (Submitter Phone, text, optional) Enter your phone number so we can contact you about your request.
-* **Marketing Agency**: (Marketing Agency, select one, optional) Choose the marketing agency handling your content request.
-* **Submitter Company**: (Submitter Company, text, optional) Enter your company name.
-* **Submitter Notes**: (Submitter Notes, text, optional) Enter any additional notes or comments you have about your request.
-* **Submitter Title**: (Submitter Title, text, optional) Enter your title or position within your company.
-* **Submitter Department**: (Submitter Department, text, optional) Enter the department within your company you're representing.
-* **Submitter Job Title**: (Submitter Job Title, text, optional) Enter your job title within your company.
-* **Submitter Phone**: (Submitter Phone, text, optional) Enter your company phone number.
-* **Submitter Address**: (Submitter Address, text, optional) Enter your company's address.
-* **Submitter City**: (Submitter City, text, optional) Enter your company's city.
-* **Submitter State**: (Submitter State, text, optional) Enter your company's state or province.
-* **Submitter Postal**: (Submitter Postal, text, optional) Enter your company's postal code.
-* **Submitter Country**: (Submitter Country, text, optional) Enter your company's country.
-* **Submitter Notes**: (Submitter Notes, text, optional) Enter any additional notes or comments you have about your request.
+
+* **Your name**: The person submitting the request, so the content team knows who to contact.
+* **Your email address**: Where we confirm the request and send clarifying questions.
+* **Your department (optional)**: The department you are requesting content on behalf of.
+* **Type of content**: The format or formats you want, such as blog post, brand article, or landing page.
+* **Content topic**: What the content should be about, including any specific angle.
+* **Primary goal of the content**: The main outcome you want, such as search traffic or lead generation.
+* **Target audience**: Who the content is written for.
+* **Where will this be published?**: The platforms where the finished content should appear.
+* **Desired length**: Short, medium, or long, based on your preference.
+* **Desired publish date**: When you would like the content live.
+* **Target keywords (optional)**: The search terms the content should try to rank for.
+* **Desired call to action (optional)**: What you want readers to do at the end of the piece.
+* **Additional notes**: Reference links, examples, or anything else the writer should know.
+
+## Before Publishing
+
+Before this form goes live, review these points:
+
+* Confirm the content type, audience, and platform options match the channels your team actually writes for; remove any option your team does not produce.
+* Decide who receives the submissions and what happens when the desired publish date is too soon - the "Desired publish date" field is a request, not a promise, and the help text should say so.
+* If this is an internal form, confirm it is not publicly accessible and that requesters are identified by their company email.
+* Agree on a policy for duplicate requests (the form cannot detect them) and mention it in the "How To Complete" section.
+
+Tips:
+
+* Check the content calendar before submitting so you do not duplicate an existing request.
+* Be specific about the topic and goal - the clearer the brief, the fewer rounds of revisions.
+* Include target keywords and examples of content you like; they speed up the draft.

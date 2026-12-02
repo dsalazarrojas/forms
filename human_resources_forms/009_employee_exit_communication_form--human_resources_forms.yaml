@@ -4,65 +4,96 @@ inputSchema:
     title: Employee Exit Communication Form
     pages:
     - id: 1
-      name: employee_id
-      label: employee_id
-      hint: null
-      type: number
+      name: employee_name
+      label: Full Name
+      hint: Enter your full name.
+      type: text
       options: []
       required: true
     - id: 2
-      name: reason_for_departure
-      label: reason_for_departure
-      hint: null
-      type: text
-      options: []
+      name: department
+      label: Department
+      hint: Select the department you worked in.
+      type: select_one
+      options:
+      - Administration
+      - Finance
+      - Human Resources
+      - Information Technology
+      - Marketing
+      - Operations
+      - Sales
+      - Other
       required: false
     - id: 3
-      name: feedback
-      label: feedback
-      hint: null
+      name: position_title
+      label: Job Title
+      hint: Enter your most recent job title.
       type: text
       options: []
       required: false
     - id: 4
-      name: suggestions_for_improvement
-      label: suggestions_for_improvement
-      hint: null
-      type: text
+      name: exit_date
+      label: Last Day of Work
+      hint: Enter your last scheduled day of work.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: suggestions_for_improvement
-      label: suggestions_for_improvement
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reason_for_departure
+      label: Reason for Leaving
+      hint: Select the main reason you are leaving.
+      type: select_one
+      options:
+      - Voluntary Resignation
+      - Retirement
+      - End of Contract
+      - Layoff or Reduction in Force
+      - Health or Medical Reasons
+      - Relocation
+      - Other
+      required: true
     - id: 6
-      name: open_ended_questions
-      label: open_ended_questions
-      hint: null
+      name: reason_details
+      label: Reason Details
+      hint: Add any detail you are comfortable sharing about why you are leaving.
       type: text
       options: []
       required: false
     - id: 7
-      name: next_steps
-      label: next_steps
-      hint: null
+      name: feedback
+      label: Feedback About Your Time Here
+      hint: Share what went well during your time with the company.
       type: text
       options: []
       required: false
     - id: 8
-      name: employee_id
-      label: employee_id
-      hint: null
+      name: suggestions_for_improvement
+      label: Suggestions for Improvement
+      hint: Suggest anything the company could do better for employees.
       type: text
       options: []
       required: false
     - id: 9
-      name: exit_date
-      label: exit_date
-      hint: null
-      type: date
+      name: open_ended_questions
+      label: Questions or Open Comments
+      hint: Use this space for any other questions or comments.
+      type: text
       options: []
       required: false
+    - id: 10
+      name: next_steps
+      label: What Are Your Next Steps?
+      hint: Briefly describe what you plan to do after leaving, if you wish to share.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: consent_to_review
+      label: I Consent to HR Reviewing This Response
+      hint: Select Yes so HR can use your feedback to improve the workplace.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

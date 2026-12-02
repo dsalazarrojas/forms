@@ -6,66 +6,60 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on your professional license.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it appears on your professional license.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will send your training confirmation and materials to this email.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional - include a number if you prefer to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 5
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used to confirm your identity during attendance verification.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: time_of_birth
-      label: Time of Birth
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
       name: medical_license_number
       label: Medical License Number
-      hint: null
-      type: number
+      hint: Enter the license number you hold in your current state or country of practice.
+      type: text
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 7
       name: medical_license_type
       label: Medical License Type
-      hint: Please enter your medical license type
-      type: select_multiple
+      hint: Select the type of professional license you hold.
+      type: select_one
       options:
       - Physician
       - Nurse
-      - Other
-      required: false
-    - id: 9
+      - Pharmacist
+      - Other Healthcare Professional
+      required: true
+    - id: 8
       name: medical_specialty
       label: Medical Specialty
-      hint: null
+      hint: Choose the specialty you practice in, or select "Other" if it is not listed.
       type: select_one
       options:
       - Cardiovascular
@@ -80,71 +74,50 @@ inputSchema:
       - Rheumatology
       - Other
       required: false
-    - id: 10
+    - id: 9
       name: training_location
       label: Training Location
-      hint: null
+      hint: Select whether you will attend the training in person or online.
       type: select_one
       options:
-      - Virtual
       - On-site
-      - Other (please specify)
-      required: false
-    - id: 11
+      - Virtual
+      required: true
+    - id: 10
       name: training_language
-      label: Training Language
-      hint: Please select your preferred language
+      label: Preferred Training Language
+      hint: Select the language you are most comfortable learning in.
       type: select_one
       options:
       - English
       - Spanish
       - Other
-      required: false
-    - id: 12
+      required: true
+    - id: 11
       name: training_date
-      label: Training Date
-      hint: null
+      label: Preferred Training Date
+      hint: Pick the date you would like to attend the training, if you have one.
       type: date
       options: []
-      required: false
-    - id: 13
+      required: true
+    - id: 12
       name: training_time
-      label: Training Time
-      hint: null
+      label: Preferred Training Time
+      hint: Optional - add your preferred start time for the session.
       type: time
       options: []
       required: false
-    - id: 14
-      name: note
-      label: Note
-      hint: null
-      type: note
+    - id: 13
+      name: accommodation_requests
+      label: Accommodation or Special Requests
+      hint: Tell us about any access, seating, or learning needs we should plan for.
+      type: text
       options: []
       required: false
-    - id: 15
-      name: training_location
-      label: Training Location
-      hint: null
-      type: select_one
-      options:
-      - Virtual
-      - On-site
-      - Other (please specify)
-      required: false
-    - id: 16
-      name: training_language
-      label: Training Language
-      hint: null
-      type: select_one
-      options:
-      - English
-      - Spanish
-      - Other
-      required: false
-    - id: 17
-      name: note
-      label: Note
-      hint: null
-      type: note
+    - id: 14
+      name: additional_notes
+      label: Questions or Additional Notes
+      hint: Add anything else about your registration or the training itself.
+      type: text
       options: []
       required: false

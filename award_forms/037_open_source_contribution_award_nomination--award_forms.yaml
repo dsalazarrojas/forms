@@ -1,124 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: open_source_contribution_award_nomination
+    title: Open Source Contribution Award Nomination
     pages:
     - id: 1
       name: nomination_title
       label: Nomination Title
-      hint: null
+      hint: Short title for this nomination, e.g. Accessibility improvements to Project Atlas
       type: text
       options: []
       required: true
     - id: 2
       name: nomination_description
-      label: Nomination Description
-      hint: null
+      label: Contribution Description
+      hint: Summarize the contribution and its impact on the community in 2-4 sentences
       type: text
       options: []
       required: true
     - id: 3
       name: nominator_name
-      label: Nominator Name
-      hint: null
+      label: Your Name (Nominator)
+      hint: Enter your full name as the person submitting this nomination
       type: text
       options: []
       required: true
     - id: 4
       name: nominator_email
-      label: Nominator Email
-      hint: null
+      label: Your Email
+      hint: Email where the review team can reach you
       type: email
       options: []
       required: true
     - id: 5
       name: nominator_organization
-      label: Nominator Organization
-      hint: null
+      label: Your Organization
+      hint: Organization or community you represent, or Independent if none
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: nominator_title
-      label: Nominator Title
-      hint: null
+      name: nominee_name
+      label: Nominee Name
+      hint: Full name of the individual or team being nominated
       type: text
       options: []
       required: true
     - id: 7
-      name: nominator_phone
-      label: Nominator Phone
-      hint: null
-      type: text
+      name: nominee_email
+      label: Nominee Email
+      hint: Public contact email for the nominee, if known
+      type: email
       options: []
       required: false
     - id: 8
-      name: nominee_name
-      label: Nominee Name
-      hint: null
+      name: nominee_organization
+      label: Nominee Organization
+      hint: Organization or project affiliation of the nominee
       type: text
       options: []
-      required: true
+      required: false
     - id: 9
-      name: nominee_email
-      label: Nominee Email
-      hint: null
-      type: email
+      name: nominee_project
+      label: Project or Repository
+      hint: Name of the open source project and its main repository
+      type: text
       options: []
       required: true
     - id: 10
-      name: nominee_organization
-      label: Nominee Organization
-      hint: null
-      type: text
-      options: []
+      name: contribution_type
+      label: Type of Contribution
+      hint: Select the category that best fits this contribution
+      type: select_one
+      options:
+      - Code and Features
+      - Documentation and Tutorials
+      - Community and Mentorship
+      - Design and UX
+      - Maintenance and Review
       required: true
     - id: 11
-      name: nominee_title
-      label: Nominee Title
-      hint: null
+      name: nomination_link
+      label: Link to Contribution
+      hint: URL to pull requests, releases, or discussion showing the work
       type: text
       options: []
       required: true
     - id: 12
-      name: nominee_phone
-      label: Nominee Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: nomination_link
-      label: Nomination Link
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: nomination_reason
-      label: Nomination Reason
-      hint: null
+      label: Why This Contribution Deserves Recognition
+      hint: Explain in your own words why this work stands out
       type: text
       options: []
       required: true
-    - id: 15
+    - id: 13
       name: nomination_date
-      label: Nomination Date
-      hint: null
+      label: Date of Contribution
+      hint: When the work was completed or released
       type: date
       options: []
       required: true
-    - id: 16
-      name: reviewer_notes
-      label: Reviewer Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: nominator_address
-      label: Nominator Address
-      hint: null
+    - id: 14
+      name: consent_confirmation
+      label: Nomination Consent
+      hint: Confirm you have permission to share nominee contact details
+      type: select_one
+      options:
+      - I have the nominee's consent to share their details for this award
+      - I do not have direct consent but this information is public
+      required: true
+    - id: 15
+      name: additional_notes
+      label: Additional Supporting Information
+      hint: Any extra links, context, or endorsements you want to add
       type: text
       options: []
-      required: true
+      required: false

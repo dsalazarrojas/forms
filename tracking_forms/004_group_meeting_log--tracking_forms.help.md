@@ -15,7 +15,7 @@ The Group Meeting Log form is used to document and track the status of group mee
 * **Date** (`date`, date, optional): Enter the date the meeting took place. Use the format `YYYY-MM-DD`.
 * **Time** (`time`, time, optional): Enter the time the meeting took place. Use the format `HH:MM`.
 * **Ongoing** (`ongoing_item`, select_one, optional): Select `Yes` if the meeting's items are still ongoing, `No` otherwise.
-* **Finished** (`finished_item`, select_one, optional): Select `True` if the meeting's items are finished, `False` otherwise.
+* **Finished** (`finished_item`, select_one, optional): Select Yes if the meeting's items are finished, No otherwise.
 * **Absent Members** (`absent_member`, select_multiple, optional): Select the members who were absent from the meeting.
 * **Add Member** (`add_member`, select_one, optional): Select `Yes` if you need to add a new member to the meeting, `No` otherwise.
 * **Remove Member** (`remove_member`, select_one, optional): Select `Yes` if you need to remove a member from the meeting, `No` otherwise.

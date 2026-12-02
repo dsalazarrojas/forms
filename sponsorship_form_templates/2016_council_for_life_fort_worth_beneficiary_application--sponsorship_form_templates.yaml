@@ -9,9 +9,6 @@
 # forms derived from it - just give credit.
 # Contact: form@gic.mx
 
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-
 
 inputSchema:
   type: object
@@ -20,92 +17,92 @@ inputSchema:
     pages:
     - id: 1
       name: section_organization
-      label: '--- Organization Information ---'
-      hint: null
+      label: Organization Information
+      hint: Details about your organization and its leadership.
       type: note
       options: []
       required: false
     - id: 2
       name: organization_name
       label: Official Organization Name
-      hint: Enter the legal name as filed with the IRS
+      hint: Enter the legal name as filed with the IRS.
       type: text
       options: []
       required: true
     - id: 3
       name: tax_id_ein
       label: Federal Tax ID (EIN)
-      hint: 9-digit Employer Identification Number
+      hint: Enter your 9-digit Employer Identification Number.
       type: text
       options: []
       required: true
     - id: 4
       name: physical_address
       label: Primary Facility Address
-      hint: Street address where services are provided
+      hint: Enter the street address where services are provided.
       type: text
       options: []
       required: true
     - id: 5
       name: year_established
       label: Year Organization Established
-      hint: Four-digit year (e.g., 1995)
-      type: integer
+      hint: Enter a four-digit year, such as 1995.
+      type: number
       options: []
       required: true
     - id: 6
       name: executive_director
       label: Executive Director / CEO Name
-      hint: Current leadership
+      hint: Enter the name of your current leader.
       type: text
       options: []
       required: true
     - id: 7
       name: section_contact
-      label: '--- Primary Contact Information ---'
-      hint: null
+      label: Primary Contact Information
+      hint: Who should we contact about this application?
       type: note
       options: []
       required: false
     - id: 8
       name: contact_name
       label: Primary Contact Name
-      hint: Person responsible for this application
+      hint: Enter the person responsible for this application.
       type: text
       options: []
       required: true
     - id: 9
       name: contact_title
       label: Contact Title/Role
-      hint: e.g., Development Director, Board President
+      hint: For example, Development Director or Board President.
       type: text
       options: []
       required: true
     - id: 10
       name: contact_email
       label: Email Address
-      hint: Primary email for correspondence regarding this application
+      hint: Enter the primary email for correspondence about this application.
       type: email
       options: []
       required: true
     - id: 11
       name: contact_phone
       label: Phone Number
-      hint: Direct line or main office number
-      type: phone
+      hint: Enter a direct line or main office number.
+      type: text
       options: []
       required: true
     - id: 12
       name: section_application_type
-      label: '--- Application Details ---'
-      hint: null
+      label: Application Details
+      hint: Tell us what kind of application you are submitting.
       type: note
       options: []
       required: false
     - id: 13
       name: application_type
       label: Type of Application
-      hint: Select the category that applies to your organization
+      hint: Select the category that applies to your organization.
       type: select_one
       options:
       - New Applicant
@@ -117,28 +114,28 @@ inputSchema:
     - id: 14
       name: application_date
       label: Application Submission Date
-      hint: null
+      hint: Enter the date you are submitting this application.
       type: date
       options: []
       required: true
     - id: 15
       name: fiscal_year_end
       label: Fiscal Year End Date
-      hint: e.g., December 31 or June 30
+      hint: For example, December 31 or June 30.
       type: date
       options: []
       required: true
     - id: 16
       name: section_services
-      label: '--- Program Services & Statistics ---'
-      hint: Provide current information about your PRC services
+      label: Program Services & Statistics
+      hint: Provide current information about your PRC services.
       type: note
       options: []
       required: false
     - id: 17
       name: service_model
       label: Primary Service Model
-      hint: Select your organization's main operational focus
+      hint: Select your organization's main operational focus.
       type: select_one
       options:
       - Medical Clinic (with ultrasound)
@@ -150,14 +147,14 @@ inputSchema:
     - id: 18
       name: annual_client_volume
       label: Annual Client Volume (2015)
-      hint: Total unduplicated clients served last calendar year
-      type: integer
+      hint: Enter the total unduplicated clients served last calendar year.
+      type: number
       options: []
       required: true
     - id: 19
       name: services_provided
       label: Services Provided (Select All That Apply)
-      hint: Check all services currently offered at your facility
+      hint: Check all services currently offered at your facility.
       type: select_multiple
       options:
       - Pregnancy Testing
@@ -173,21 +170,21 @@ inputSchema:
     - id: 20
       name: primary_service_area
       label: Primary Service Area / Counties Served
-      hint: Geographic area your center primarily serves
+      hint: Enter the geographic area your center primarily serves.
       type: text
       options: []
       required: true
     - id: 21
       name: section_financial
-      label: '--- Financial Information ---'
-      hint: Budget and funding details for comparison and planning
+      label: Financial Information
+      hint: Budget and funding details for comparison and planning.
       type: note
       options: []
       required: false
     - id: 22
       name: operating_budget
       label: Current Annual Operating Budget
-      hint: Select the range for your current fiscal year
+      hint: Select the range for your current fiscal year.
       type: select_one
       options:
       - Under $100,000
@@ -200,21 +197,21 @@ inputSchema:
     - id: 23
       name: grant_amount_requested
       label: Grant Amount Requested from Council For Life
-      hint: Dollar amount requested for 2016 (numbers only, e.g., 15000)
+      hint: Enter the dollar amount requested for 2016 (numbers only, e.g., 15000).
       type: text
       options: []
       required: true
     - id: 24
       name: grants_anticipated
       label: Other Grants Anticipated for 2016
-      hint: List major grants expected or pending (source and amount)
+      hint: List major grants expected or pending (source and amount).
       type: text
       options: []
       required: false
     - id: 25
       name: funding_sources
       label: Current Funding Sources (Select All)
-      hint: Revenue streams currently supporting operations
+      hint: Select the revenue streams currently supporting operations.
       type: select_multiple
       options:
       - Individual Donors
@@ -228,15 +225,15 @@ inputSchema:
       required: true
     - id: 26
       name: section_compliance
-      label: '--- Accreditation & Compliance ---'
-      hint: Standards and affiliations
+      label: Accreditation & Compliance
+      hint: Standards and affiliations.
       type: note
       options: []
       required: false
     - id: 27
       name: accreditation_status
       label: Current Accreditation/Affiliation
-      hint: Select your primary network affiliation
+      hint: Select your primary network affiliation.
       type: select_one
       options:
       - Care Net Affiliate
@@ -250,7 +247,7 @@ inputSchema:
     - id: 28
       name: nonprofit_verified
       label: 501(c)(3) Status Verification
-      hint: Current tax-exempt status
+      hint: Select your current tax-exempt status.
       type: select_one
       options:
       - Verified Active 501(c)(3)
@@ -260,8 +257,8 @@ inputSchema:
       required: true
     - id: 29
       name: section_narrative
-      label: '--- Narrative Questions ---'
-      hint: Detailed responses for grant consideration
+      label: Narrative Questions
+      hint: Detailed responses for grant consideration.
       type: note
       options: []
       required: false
@@ -291,7 +288,7 @@ inputSchema:
     - id: 33
       name: additional_comments
       label: Additional Comments or Information
-      hint: Any other relevant details for the review committee
+      hint: Any other relevant details for the review committee.
       type: text
       options: []
       required: false

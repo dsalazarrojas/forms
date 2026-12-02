@@ -6,84 +6,84 @@ inputSchema:
     - id: 1
       name: participant_name
       label: Full Name
-      hint: First and last name
+      hint: Enter your first and last name.
       type: text
       options: []
       required: true
     - id: 2
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Enter your date of birth. Required for eligibility and program records.
       type: date
       options: []
       required: true
     - id: 3
       name: email
       label: Email Address
-      hint: Contact email
+      hint: Enter a contact email where the program can reach you.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone Number
-      hint: Contact phone
+      hint: Enter a contact phone number.
       type: text
       options: []
       required: true
     - id: 5
       name: address
       label: Street Address
-      hint: Current address
+      hint: Enter your current street address.
       type: text
       options: []
       required: true
     - id: 6
       name: city
       label: City
-      hint: null
+      hint: Enter the city where you live.
       type: text
       options: []
       required: true
     - id: 7
       name: state
       label: State or Province
-      hint: null
+      hint: Enter your state or province.
       type: text
       options: []
       required: true
     - id: 8
       name: zip_code
       label: ZIP or Postal Code
-      hint: null
+      hint: Enter your ZIP or postal code.
       type: text
       options: []
       required: true
     - id: 9
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: Full name
+      hint: Enter the full name of the person we should contact in an emergency.
       type: text
       options: []
       required: true
     - id: 10
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: Phone number
+      hint: Enter the emergency contact's phone number.
       type: text
       options: []
       required: true
     - id: 11
       name: emergency_contact_relationship
       label: Emergency Contact Relationship
-      hint: Relationship to participant
+      hint: Enter how the emergency contact is related to you.
       type: text
       options: []
       required: true
     - id: 12
       name: referral_source
       label: How Were You Referred to This Program
-      hint: null
+      hint: Select how you heard about or were referred to this program.
       type: select_one
       options:
       - Healthcare Provider
@@ -98,14 +98,15 @@ inputSchema:
     - id: 13
       name: referring_professional
       label: Referring Professional Name
-      hint: If applicable
+      hint: Optional. If you were referred by a professional, enter their name.
       type: text
       options: []
       required: false
     - id: 14
       name: program_type
       label: Type of Therapy Program
-      hint: Select preferred program
+      hint: Select the type of animal-assisted therapy program you are interested
+        in.
       type: select_one
       options:
       - Individual Animal-Assisted Therapy
@@ -118,7 +119,7 @@ inputSchema:
     - id: 15
       name: therapy_goals
       label: What Are Your Therapy Goals
-      hint: Select all that apply
+      hint: Select all the goals you hope to work toward in the program.
       type: select_multiple
       options:
       - Reduce Anxiety
@@ -135,7 +136,8 @@ inputSchema:
     - id: 16
       name: animal_preference
       label: Do You Have an Animal Preference
-      hint: null
+      hint: Select the animal you prefer to work with, or "No preference". Choose
+        the last option if you have concerns about certain animals.
       type: select_one
       options:
       - Dogs
@@ -149,14 +151,14 @@ inputSchema:
     - id: 17
       name: animal_concerns
       label: Please Describe Animal Concerns
-      hint: If applicable
+      hint: Optional. If you have concerns about certain animals, describe them here.
       type: text
       options: []
       required: false
     - id: 18
       name: animal_allergies
       label: Do You Have Any Animal Allergies
-      hint: null
+      hint: Select the level of any allergies you have to animals.
       type: select_one
       options:
       - No Allergies
@@ -167,14 +169,14 @@ inputSchema:
     - id: 19
       name: allergy_details
       label: Allergy Details
-      hint: Describe allergies
+      hint: Optional. If you have allergies, describe them and how they affect you.
       type: text
       options: []
       required: false
     - id: 20
       name: animal_experience
       label: Previous Experience with Animals
-      hint: null
+      hint: Select how much experience you have with animals.
       type: select_one
       options:
       - Extensive Experience
@@ -186,14 +188,14 @@ inputSchema:
     - id: 21
       name: experience_details
       label: Describe Your Experience
-      hint: Brief description
+      hint: Optional. Briefly describe your experience with animals.
       type: text
       options: []
       required: false
     - id: 22
       name: animal_fears
       label: Do You Have Any Fears Related to Animals
-      hint: null
+      hint: Select how you feel about animals, including any fears you have.
       type: select_one
       options:
       - No Fears
@@ -204,28 +206,29 @@ inputSchema:
     - id: 23
       name: fear_details
       label: Please Describe Your Fears
-      hint: If applicable
+      hint: Optional. If you have fears, describe them so we can plan support.
       type: text
       options: []
       required: false
     - id: 24
       name: medical_conditions
       label: Relevant Medical or Psychological Conditions
-      hint: That may affect participation
+      hint: Optional. Describe any medical or psychological conditions that may affect
+        your participation.
       type: text
       options: []
       required: false
     - id: 25
       name: current_medications
       label: Current Medications
-      hint: If relevant
+      hint: Optional. List medications that may be relevant to your participation.
       type: text
       options: []
       required: false
     - id: 26
       name: session_preference
       label: Preferred Session Time
-      hint: null
+      hint: Choose your preferred time of day for sessions.
       type: select_one
       options:
       - Morning
@@ -236,7 +239,7 @@ inputSchema:
     - id: 27
       name: preferred_days
       label: Preferred Days
-      hint: Select all that apply
+      hint: Select the days of the week you prefer for sessions.
       type: select_multiple
       options:
       - Monday
@@ -250,7 +253,7 @@ inputSchema:
     - id: 28
       name: session_frequency
       label: Desired Session Frequency
-      hint: null
+      hint: Select how often you would like to attend sessions.
       type: select_one
       options:
       - Weekly
@@ -262,46 +265,47 @@ inputSchema:
     - id: 29
       name: transportation_needs
       label: Do You Need Transportation Assistance
-      hint: null
+      hint: Select Yes if you need help getting to and from sessions.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 30
       name: accessibility_needs
       label: Do You Have Any Accessibility Requirements
-      hint: null
+      hint: Select Yes if you have accessibility requirements the program should plan
+        for.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 31
       name: accessibility_details
       label: Accessibility Details
-      hint: If yes describe
+      hint: Optional. If you selected Yes, describe your accessibility needs.
       type: text
       options: []
       required: false
     - id: 32
       name: insurance_info
       label: Insurance Provider
-      hint: If applicable
+      hint: Optional. Enter your insurance provider if you plan to use insurance.
       type: text
       options: []
       required: false
     - id: 33
       name: insurance_id
       label: Insurance ID Number
-      hint: If applicable
+      hint: Optional. Enter your insurance ID number only if you plan to bill insurance.
       type: text
       options: []
       required: false
     - id: 34
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Select how you plan to pay for the program.
       type: select_one
       options:
       - Insurance
@@ -313,7 +317,8 @@ inputSchema:
     - id: 35
       name: consent_to_treatment
       label: I Consent to Participate in Animal-Assisted Therapy
-      hint: null
+      hint: Select "Yes I Consent" to confirm you agree to participate in animal-assisted
+        therapy.
       type: select_one
       options:
       - Yes I Consent
@@ -322,7 +327,8 @@ inputSchema:
     - id: 36
       name: liability_waiver
       label: I Accept the Liability Waiver
-      hint: Understanding risks involved
+      hint: Select "Yes I Accept" to confirm you understand the risks involved in
+        working with animals.
       type: select_one
       options:
       - Yes I Accept
@@ -331,7 +337,8 @@ inputSchema:
     - id: 37
       name: confidentiality_agreement
       label: I Understand Confidentiality Policies
-      hint: null
+      hint: Select "Yes I Understand" to confirm you understand how your information
+        is kept confidential.
       type: select_one
       options:
       - Yes I Understand
@@ -340,21 +347,23 @@ inputSchema:
     - id: 38
       name: participant_signature
       label: Electronic Signature
-      hint: Type your full name
+      hint: Type your full name as your electronic signature.
       type: text
       options: []
       required: true
     - id: 39
       name: guardian_signature
       label: Guardian Signature
-      hint: If under 18
+      hint: Optional. If you are under 18, a parent or guardian must type their full
+        name here.
       type: text
       options: []
       required: false
     - id: 40
       name: registration_date
       label: Registration Date
-      hint: null
+      hint: The date this registration is submitted. Automatically set to today if
+        left blank.
       type: date
       options: []
       required: true

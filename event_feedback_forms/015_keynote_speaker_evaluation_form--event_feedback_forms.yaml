@@ -1,95 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: keynote_speaker_evaluation_form
+    title: Keynote Speaker Evaluation
     pages:
     - id: 1
       name: presentation_title
       label: Presentation Title
-      hint: null
+      hint: The title of the keynote you attended.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: speaker_name
       label: Speaker Name
-      hint: null
+      hint: Who delivered the keynote.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: speaker_rating
-      label: Rating
-      hint: null
-      type: number
+      name: event_date
+      label: Session Date
+      hint: The day the keynote was given.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: evaluation
-      label: Evaluation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: will_attend_again
-      label: Will Attend Again
-      hint: null
+      name: delivery_rating
+      label: Delivery and Stage Presence
+      hint: Voice, pacing, confidence, and connection with the audience.
       type: select_one
       options:
-      - Value 1
-      - Value 2
-      - Value 3
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: false
+    - id: 5
+      name: content_rating
+      label: Content Quality and Relevance
+      hint: How original, well-structured, and relevant the talk was for this audience.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: false
+    - id: 6
+      name: takeaways_rating
+      label: Practical Takeaways
+      hint: Did you leave with ideas or actions you can actually use?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
       required: false
     - id: 7
-      name: recommendation
-      label: Recommendation
-      hint: null
-      type: select_multiple
+      name: qa_rating
+      label: Q&A Handling
+      hint: How well the speaker handled audience questions.
+      type: select_one
       options:
-      - Value 1
-      - Value 2
-      - Value 3
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      - No Q&A held
       required: false
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: will_attend_again
+      label: Would You See This Speaker Again?
+      hint: Your likelihood of attending another talk by this speaker.
+      type: select_one
+      options:
+      - Definitely
+      - Probably
+      - Not sure
+      - 'No'
       required: false
     - id: 9
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
+      name: recommendation
+      label: What Made This Talk Stand Out?
+      hint: Select everything that impressed you about the presentation.
+      type: select_multiple
+      options:
+      - Storytelling
+      - Original research or data
+      - Actionable advice
+      - Humor
+      - Strong visuals or slides
+      - Great Q&A answers
       required: false
     - id: 10
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: comments
+      label: Comments for the Organizers
+      hint: Anything else about the keynote - what to repeat next year and what to avoid.
+      type: text
       options: []
       required: false
     - id: 11
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: email
+      label: Your Email Address
+      hint: Optional - only if you'd like organizers to follow up on your feedback.
+      type: email
       options: []
       required: false
     - id: 12
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
+      name: quote_permission
+      label: May We Share Your Feedback?
+      hint: Organizers pass useful comments along to speakers when planning future events.
+      type: select_one
+      options:
+      - Yes, with my name attached
+      - Yes, but keep me anonymous
+      - No, keep my feedback internal
       required: false

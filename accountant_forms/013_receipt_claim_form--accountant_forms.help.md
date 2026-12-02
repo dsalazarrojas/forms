@@ -1,38 +1,63 @@
 # Receipt Claim Form - Help Guide
+
 ## Purpose
 
-The Receipt Claim Form is used to claim business expenses for reimbursement. This form is designed to be completed by the employee who has incurred the expense, and it will help to process the reimbursement.
+This form lets an employee submit a business expense for reimbursement after paying for something on behalf of the company. It collects who is claiming, what the expense was for, when and how it was paid, and a copy of the receipt. The finance team uses the submitted form to check the expense against the expenses policy and process the reimbursement.
 
 ## How To Complete This Form
 
-1. Fill out the form with all required and optional fields as applicable to your situation.
-2. Ensure you are filling out the form accurately and truthfully.
-3. Make sure to attach any required supporting documents, such as receipts.
-4. Submit the form for processing.
+1. Enter your name and email, plus your department and employee ID if your company uses them.
+2. Select the date the expense was incurred and the category that best fits it.
+3. Describe the expense, name the vendor or merchant, and enter the total amount from the receipt along with the currency.
+4. Select how the expense was paid - company card, personal card, cash, or other.
+5. Provide a clear photo or scan of the receipt. The Receipt Image or Link field needs a readable copy; attach one that shows the date, vendor, and total.
+6. Add any context for the reviewer, then submit.
 
 ## Field-by-Field Explanation
 
-* **Business Expenses** (id: 2): Select all the business expenses you are claiming for reimbursement from the list of options provided.
-* **Date Submitted** (id: 3): Enter the date you submitted the claim.
-* **Submitted By** (id: 4): Select the person who submitted the claim.
-* **Receipt Image** (id: 5): Attach a clear image of the receipt.
-* **Total Amount** (id: 6): Enter the total amount of the claim.
-* **Reimbursed Amount** (id: 7): Enter the amount that has already been reimbursed.
-* **Remaining Amount** (id: 8): Enter the remaining amount to be reimbursed.
-* **Notes** (id: 9): Provide any additional information or comments about the claim.
-* **Submit Date** (id: 10): Enter the date the claim was submitted.
-* **Status** (id: 11): Select the current status of the claim.
-* **Assigned To** (id: 12): Select the person assigned to process the claim.
-* **Email** (id: 13): Enter your email address.
-* **Phone Number** (id: 14): Enter your phone number.
-* **Account Number** (id: 15): Enter your account number.
-* **Claim Date** (id: 16): Enter the date the expense was incurred.
-* **Receipt Description** (id: 17): Provide a brief description of the receipt.
-* **Claimant Name** (id: 18): Enter your name.
-* **Claimant Email** (id: 19): Enter your email address.
-* **Claimant Phone** (id: 20): Enter your phone number.
-* **Claimant Address** (id: 21): Enter your address.
-* **Claimant Status** (id: 22): Select your current status.
-* **Claimant Type** (id: 23): Select your claimant type.
-* **Assigned To** (id: 24): Select the person assigned to process the claim.
-* **Notes** (id: 25): Provide any additional information or comments about the claim.
+* **Full Name**: The name of the employee submitting the claim.
+	+ Type: Text
+	+ Required: True
+* **Email**: The address where updates about the claim are sent.
+	+ Type: Email
+	+ Required: True
+* **Department**: The department or team the employee belongs to.
+	+ Type: Text
+	+ Required: False
+* **Employee ID**: The company-assigned employee identifier, if used.
+	+ Type: Text
+	+ Required: False
+* **Expense Date**: The date the expense was incurred.
+	+ Type: Date
+	+ Required: True
+* **Expense Type**: The category that best describes the expense - travel, meals, office supplies, and so on.
+	+ Type: Select One
+	+ Required: True
+* **Expense Description**: A brief description of what the expense was for.
+	+ Type: Text
+	+ Required: True
+* **Vendor or Merchant**: The business where the purchase was made.
+	+ Type: Text
+	+ Required: True
+* **Total Amount**: The total amount shown on the receipt, in the local currency.
+	+ Type: Number
+	+ Required: True
+* **Currency**: The currency the expense was paid in.
+	+ Type: Select One
+	+ Required: True
+* **How Was It Paid?**: Whether the expense was paid with a company card, personal card, cash, or other.
+	+ Type: Select One
+	+ Required: True
+* **Receipt Image or Link**: A clear photo or scan of the receipt, provided as a link.
+	+ Type: Text
+	+ Required: True
+* **Notes for the Reviewer**: Context the finance team should know about the claim.
+	+ Type: Text
+	+ Required: False
+
+## Before Publishing
+
+- Submitting this form is a request for reimbursement, not a promise of payment. Make clear that claims are paid only after the finance team approves them against the expenses policy.
+- This form is an internal expense claim, not tax or accounting advice. Do not state or imply that any expense is tax-deductible or compliant with a specific tax law - that depends on each jurisdiction and the company's own policy.
+- Do not collect bank or payment account numbers on a public form. If reimbursement is paid by bank transfer, ask for payment details separately through a secure channel.
+- State the expense policy's rules (deadlines, approval limits, which expense types qualify) and confirm that claims may be rejected if the receipt is missing or unreadable.

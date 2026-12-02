@@ -1,76 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: duty_manager_daily_checklist
+    title: Duty Manager Daily Operations Checklist
     pages:
     - id: 1
-      name: daily_tasks
-      label: Daily Tasks
-      hint: null
+      name: manager_name
+      label: Duty Manager Name
+      hint: The manager completing this checklist for the shift.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: task_priority
-      label: Task Priority
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      - Not Prioritized
-      required: false
-    - id: 3
-      name: task_status
-      label: Task Status
-      hint: null
-      type: select_one
-      options:
-      - Assigned
-      - Due Today
-      - Overdue
-      - Not Started
-      required: false
-    - id: 4
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
+      name: property_name
+      label: Property Or Site Name
+      hint: Which building or site this shift covers.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: created_at
-      label: Created At
-      hint: null
+      required: true
+    - id: 3
+      name: shift_date
+      label: Shift Date
+      hint: Date the shift being reported took place.
       type: date
       options: []
+      required: true
+    - id: 4
+      name: shift_period
+      label: Shift Period
+      hint: Which part of the day you were on duty.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Night
+      required: false
+    - id: 5
+      name: handover_reviewed
+      label: Previous Handover Reviewed
+      hint: Whether you read the outgoing shift's handover at start of duty.
+      type: select_one
+      options:
+      - 'Yes'
+      - No, not available
+      required: false
+    - id: 6
+      name: areas_walked
+      label: Areas Walked
+      hint: Check every area you physically inspected during the shift.
+      type: select_multiple
+      options:
+      - Front desk and lobby
+      - Guest corridors
+      - Pool and gym
+      - Restaurant and kitchen
+      - Back of house
+      - Parking and exterior
+      - Plant and service rooms
+      required: false
+    - id: 7
+      name: safety_checks
+      label: Safety Checks Completed
+      hint: Check each routine safety verification you performed.
+      type: select_multiple
+      options:
+      - Fire panel showing normal
+      - Emergency exits clear
+      - First aid kit stocked
+      - Defibrillator indicator normal
+      - Incident log reviewed
       required: false
     - id: 8
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
+      name: incidents_found
+      label: Incidents Or Faults Found
+      hint: Overall outcome of your walkthroughs this shift.
+      type: select_one
+      options:
+      - None found
+      - Minor issues, logged for maintenance
+      - Major issue, escalated
       required: false
     - id: 9
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
+      name: incident_summary
+      label: Incident Summary
+      hint: Short description of what happened, where, and when.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: maintenance_requests
+      label: Maintenance Requests Raised
+      hint: How many maintenance jobs you logged during the shift.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: guest_feedback
+      label: Guest Feedback Received
+      hint: Notable compliments or complaints passed to you during the shift.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: staffing_notes
+      label: Staffing Notes
+      hint: Absences, late arrivals, or cover arrangements made.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: escalations
+      label: Escalations Made
+      hint: Who was contacted about serious issues, and when.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: handover_completed
+      label: Handover To Next Shift Completed
+      hint: Whether you briefed the incoming duty manager before leaving.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 15
+      name: notes
+      label: Additional Notes
+      hint: Anything else the next shift or your manager should know.
+      type: text
       options: []
       required: false

@@ -17,21 +17,76 @@ inputSchema:
     - id: 1
       name: candidate_name
       label: Candidate Name
-      hint: null
+      hint: Your full name.
       type: text
       options: []
       required: true
     - id: 2
       name: candidate_position
       label: Candidate Position
-      hint: null
+      hint: The research assistant position you are applying for, such as Research Assistant in Cognitive Neuroscience.
       type: text
       options: []
       required: true
     - id: 3
       name: candidate_email
       label: Candidate Email
-      hint: null
+      hint: Email address where the lab can contact you about your application.
       type: email
       options: []
       required: true
+    - id: 4
+      name: education_level
+      label: Highest Degree Completed
+      hint: Select the highest level of education you have completed.
+      type: select_one
+      options:
+      - High school diploma
+      - Bachelor's degree
+      - Master's degree
+      - Doctoral degree (PhD or MD)
+      - Other
+      required: true
+    - id: 5
+      name: research_experience
+      label: Research Experience
+      hint: Select the level of research experience you have, including coursework and projects.
+      type: select_one
+      options:
+      - None
+      - Some coursework or projects
+      - Several years in a lab
+      - Professional researcher
+      required: true
+    - id: 6
+      name: interests
+      label: Areas of Interest in Neuroscience
+      hint: Select the areas you are most interested in working on.
+      type: select_multiple
+      options:
+      - Cognitive neuroscience
+      - Behavioral neuroscience
+      - Computational modeling
+      - Neuroimaging (fMRI or EEG)
+      - Clinical research
+      required: false
+    - id: 7
+      name: skills
+      label: Relevant Skills
+      hint: Select the skills you can bring to the lab.
+      type: select_multiple
+      options:
+      - Data analysis (Python or R)
+      - Programming
+      - EEG or neuroimaging
+      - Lab techniques
+      - Literature review
+      - Scientific writing
+      required: true
+    - id: 8
+      name: availability
+      label: Availability
+      hint: When you could start and how many hours per week you are available.
+      type: text
+      options: []
+      required: false

@@ -1,59 +1,26 @@
-# recycling_facility_audit_consent_form - Help Guide
+# Recycling Facility Audit Consent Form - Help Guide
+
 ## Purpose
-This form is used to gather consent from facilities regarding an audit of their recycling processes.
+This form records a recycling facility's formal consent to an on-site audit of its recycling processes, whether for certification, customer due diligence, or internal review. It is completed by the facility manager or site owner and returned to the auditing organization. It captures the facility's details, preferred audit timing, on-site contacts, access permissions such as photography, and signed agreement to the audit's scope.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form carefully to understand the purpose and objectives of the audit.
-2. Answer each question honestly and accurately, taking into account your facility's current recycling processes and procedures.
-3. Select the preferred audit dates for the facility.
-4. Indicate whether you have a facility contact person for the audit.
-5. Provide any additional information or notes that may be relevant to the audit.
+1. Enter your facility's full name and street address.
+2. Choose the audit windows that work for your operation and propose a specific start date.
+3. Name the primary and secondary contacts who will host the auditors.
+4. Answer the photography question, then answer the Audit Consent question and submit.
 
 ## Field-by-Field Explanation
-* **Facility Details**: This field is used to collect information about the facility being audited.
-	+ Type: text
-	+ Required: No
-	+ Description: Please provide a brief description of the facility, including its name, address, and location.
-* **Preferred Audit Dates**: This field is used to select preferred dates for the audit.
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Select all the dates you prefer for the audit, in order of priority.
-* **Facility Contacts**: This field is used to indicate whether you have a facility contact person for the audit.
-	+ Type: select_one
-	+ Required: No
-	+ Description: Indicate if you have a facility contact person available for the audit.
-* **Facility Contacts 2**: This field is used to collect additional contact information for the facility.
-	+ Type: text
-	+ Required: No
-	+ Description: Provide any additional contact information for the facility, such as email addresses or phone numbers.
-* **Consent**: This field is used to indicate consent for the audit.
-	+ Type: note
-	+ Required: No
-	+ Description: Please acknowledge that you have reviewed and understood the audit's objectives, scope, and potential consequences.
-* **Preferred Audit Date**: This field is used to select a preferred date for the audit.
-	+ Type: date
-	+ Required: No
-	+ Description: Select a specific date for the audit, if possible.
-* **Facility Contact**: This field is used to provide the name and contact information of the facility contact person.
-	+ Type: text
-	+ Required: No
-	+ Description: Enter the name and contact information of the facility contact person, including their email address and phone number.
-* **Facility Contact 2**: This field is used to provide additional contact information for the facility.
-	+ Type: text
-	+ Required: No
-	+ Description: Enter any additional contact information for the facility, such as alternate contact persons or emergency contact numbers.
-* **Assigned Tool**: This field is used to indicate which tool is assigned to the facility for the audit.
-	+ Type: text
-	+ Required: No
-	+ Description: Enter the tool assigned to the facility for the audit, if any.
-* **Notes**: This field is used to provide any additional information or comments about the audit.
-	+ Type: note
-	+ Required: No
-	+ Description: Enter any additional information or comments you would like to provide about the audit.
 
-## Tips
-* Please answer all questions honestly and accurately.
-* If you are unsure about any question, please consult with your facility management team.
-* This form is part of the audit process, so please review it carefully before submitting.
+* **Facility Name and Address** (`facility_details`, text, required): The legal name and street address of the facility being audited.
+* **Preferred Audit Windows** (`preferred_audit_dates`, select_multiple, required): Which scheduling windows suit your operation — weekday mornings, weekday afternoons, weekends, or any day.
+* **On-Site Contact Available** (`facility_contacts`, select_one, required): Whether a staff member can accompany auditors throughout the visit.
+* **Photography Permitted** (`facility_contacts_2`, select_one, required): Whether auditors may photograph equipment, processes, and records during the audit.
+* **Audit Consent** (`consent`, select_one, required): Your agreement to the audit as described in the accompanying audit plan, including its objectives and scope.
+* **Proposed Audit Date** (`preferred_audit_date`, date, required): The specific date you propose for the audit to begin.
+* **Primary Facility Contact** (`facility_contact`, text, required): Name, role, phone, and email of the person coordinating the audit on site.
+* **Secondary Contact** (`facility_contact_2`, text, not required): A backup contact reachable if the primary contact is unavailable.
+* **Assigned Auditor** (`assigned_tool`, text, not required): Coordinator use only — the auditor assigned to conduct this audit.
+* **Additional Notes or Access Restrictions** (`notes`, text, not required): Safety requirements, restricted zones, PPE rules, or anything else auditors must know before arriving.
+
+## Before Publishing
+Consent to this audit does not replace regulatory inspections, environmental permits, or any reporting your jurisdiction requires — say so explicitly if facility managers might assume otherwise. Attach or link the written audit plan so consenters know exactly what they are agreeing to, and state how long audit records and photographs are kept and who may see them. Confirm with legal counsel whether your region requires advance written notice before third-party operational audits. Customize the audit windows and photography options to match how your audit teams actually schedule visits.

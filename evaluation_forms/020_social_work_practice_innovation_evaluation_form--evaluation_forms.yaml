@@ -1,26 +1,26 @@
 inputSchema:
   type: object
   properties:
-    title: social_work_practice_innovation_evaluation_form
+    title: Social Work Practice Innovation Evaluation
     pages:
     - id: 1
       name: program_name
       label: Program Name
-      hint: null
+      hint: Enter the official name of the social work program or initiative being evaluated
       type: text
       options: []
       required: true
     - id: 2
       name: program_location
       label: Program Location
-      hint: Enter the location where the program is located
+      hint: Enter the city, facility, or service area where the program operates
       type: text
       options: []
       required: true
     - id: 3
       name: program_type
       label: Program Type
-      hint: null
+      hint: Choose "New" if the program launched recently, or "Existing" if it has been running for more than a year
       type: select_one
       options:
       - New
@@ -29,14 +29,14 @@ inputSchema:
     - id: 4
       name: program_duration
       label: Program Duration
-      hint: Enter the length of the program in months
+      hint: Enter how many months the program has been running
       type: number
       options: []
       required: true
     - id: 5
       name: program_funding
       label: Program Funding
-      hint: null
+      hint: Select every funding source that applies to this program
       type: select_multiple
       options:
       - Government
@@ -45,8 +45,8 @@ inputSchema:
       required: false
     - id: 6
       name: program_outcome
-      label: Program Outcome
-      hint: null
+      label: Program Impact
+      hint: Select how significant the program's impact on clients or the community has been so far
       type: select_one
       options:
       - Significant
@@ -56,70 +56,70 @@ inputSchema:
     - id: 7
       name: program_rating
       label: Program Rating
-      hint: null
+      hint: Give an overall score from 1 (poor) to 5 (excellent)
       type: number
       options: []
       required: true
     - id: 8
       name: evaluator_name
       label: Evaluator's Name
-      hint: null
+      hint: Enter your full name
       type: text
       options: []
       required: true
     - id: 9
       name: evaluator_title
       label: Evaluator's Title
-      hint: null
+      hint: Enter your role, such as Program Coordinator or Clinical Supervisor
       type: text
       options: []
       required: true
     - id: 10
       name: evaluator_organization
       label: Evaluator's Organization
-      hint: null
+      hint: Enter the agency or institution you represent
       type: text
       options: []
       required: true
     - id: 11
       name: evaluation_date
       label: Evaluation Date
-      hint: null
+      hint: Enter the date you completed this evaluation
       type: date
       options: []
       required: true
     - id: 12
       name: evaluation_time
       label: Evaluation Time
-      hint: null
+      hint: Optional - enter the time of day the evaluation took place
       type: time
       options: []
       required: false
     - id: 13
       name: evaluation_notes
       label: Evaluation Notes
-      hint: null
+      hint: Optional - add background context about the program, such as its goals or target population
       type: note
       options: []
       required: false
     - id: 14
       name: evaluation_email
       label: Evaluator's Email
-      hint: null
+      hint: Optional - provide an email address if follow-up about this evaluation may be needed
       type: email
       options: []
       required: false
     - id: 15
       name: evaluation_phone
       label: Evaluator's Phone
-      hint: null
+      hint: Optional - include a direct number if you are open to follow-up questions
       type: text
       options: []
       required: false
     - id: 16
       name: evaluator_comments
       label: Evaluator's Comments
-      hint: null
+      hint: Optional - share observations, concerns, or recommendations that did not fit elsewhere
       type: text
       options: []
       required: false

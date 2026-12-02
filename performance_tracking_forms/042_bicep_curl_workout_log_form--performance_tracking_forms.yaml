@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_header_athlete
       label: -- Athlete Information --
-      hint: null
+      hint: "Identify who completed the workout so the log can be filed correctly."
       type: note
       options: []
       required: false
@@ -34,7 +34,7 @@ inputSchema:
     - id: 5
       name: section_header_session
       label: -- Workout Session Details --
-      hint: null
+      hint: "Record when the session took place and who supervised it."
       type: note
       options: []
       required: false
@@ -62,7 +62,7 @@ inputSchema:
     - id: 9
       name: section_header_exercise
       label: -- Bicep Curl Details --
-      hint: null
+      hint: "Log the exercise variation, weight, and results for each set."
       type: note
       options: []
       required: false
@@ -90,7 +90,7 @@ inputSchema:
     - id: 12
       name: weight_unit
       label: Weight Unit
-      hint: null
+      hint: "Select the unit you used for the weight entered above."
       type: select_one
       options:
       - Pounds
@@ -99,20 +99,20 @@ inputSchema:
     - id: 13
       name: section_header_set1
       label: -- Set 1 --
-      hint: null
+      hint: "Record the reps and difficulty for your first set."
       type: note
       options: []
       required: false
     - id: 14
       name: set1_reps
-      label: Reps Completed
+      label: Set 1 Reps Completed
       hint: Number of repetitions
       type: number
       options: []
       required: true
     - id: 15
       name: set1_difficulty
-      label: Difficulty Level
+      label: Set 1 Difficulty Level
       hint: How challenging was this set?
       type: select_one
       options:
@@ -126,20 +126,20 @@ inputSchema:
     - id: 16
       name: section_header_set2
       label: -- Set 2 --
-      hint: null
+      hint: "Record the reps and difficulty for your second set."
       type: note
       options: []
       required: false
     - id: 17
       name: set2_reps
-      label: Set2 Reps
+      label: Set 2 Reps Completed
       hint: Number of repetitions
       type: number
       options: []
       required: true
     - id: 18
       name: set2_difficulty
-      label: Set2 Difficulty
+      label: Set 2 Difficulty Level
       hint: How challenging was this set?
       type: select_one
       options:
@@ -153,20 +153,20 @@ inputSchema:
     - id: 19
       name: section_header_set3
       label: -- Set 3 --
-      hint: null
+      hint: "Record the reps and difficulty for your third set."
       type: note
       options: []
       required: false
     - id: 20
       name: set3_reps
-      label: Set3 Reps
+      label: Set 3 Reps Completed
       hint: Number of repetitions
       type: number
       options: []
       required: true
     - id: 21
       name: set3_difficulty
-      label: Set3 Difficulty
+      label: Set 3 Difficulty Level
       hint: How challenging was this set?
       type: select_one
       options:
@@ -180,14 +180,14 @@ inputSchema:
     - id: 22
       name: additional_sets
       label: Were Additional Sets Completed
-      hint: Any more sets beyond 3?
+      hint: "If you completed more than 3 sets, describe the extras here, including reps and difficulty."
       type: text
       options: []
       required: false
     - id: 23
       name: section_header_form
       label: -- Form and Technique --
-      hint: null
+      hint: "Rate your technique and note any form issues."
       type: note
       options: []
       required: false
@@ -220,7 +220,7 @@ inputSchema:
     - id: 27
       name: section_header_performance
       label: -- Performance and Recovery --
-      hint: null
+      hint: "Track how you felt during the workout and before it started."
       type: note
       options: []
       required: false
@@ -258,7 +258,7 @@ inputSchema:
     - id: 31
       name: section_header_progress
       label: -- Progress Notes --
-      hint: null
+      hint: "Note milestones such as new personal records for your records."
       type: note
       options: []
       required: false
@@ -271,7 +271,7 @@ inputSchema:
       - Yes, new PR for weight
       - Yes, new PR for reps
       - No, but close
-      - 'False'
+      - 'No'
       required: true
     - id: 33
       name: additional_notes

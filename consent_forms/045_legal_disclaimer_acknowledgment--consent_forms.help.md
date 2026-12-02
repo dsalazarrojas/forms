@@ -1,55 +1,61 @@
 # Legal Disclaimer Acknowledgment - Help Guide
+
 ## Purpose
-The Legal Disclaimer Acknowledgment form is used to collect legal disclaimers and acknowledgments from users for regulatory or contractual purposes.
+This form records that a person has reviewed and acknowledged a legal disclaimer associated with a product, service, or activity. Organizations use it to capture a dated, signed acknowledgment of liability terms for compliance or contractual records. It collects the person's name and email, the acknowledgment date, explicit confirmation that they read and understood the disclaimer, agreement to its terms, confirmation of capacity to agree, and an electronic signature.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To complete this form, follow the steps below:
 
-1. Enter your User Information (ID 1).
-2. Provide the required legal text for Legal Text 1 (ID 2).
-3. Provide the required legal text for Legal Text 2 (ID 3).
-4. Select one option from Checkbox 1 (ID 4).
-5. Select multiple options from Checkbox 2 (ID 5).
-6. Enter your Date (ID 6).
-7. Provide your Email (ID 9).
-8. If required, enter your Phone (ID 10).
-9. Provide the required legal text for Text 1 (ID 11).
-10. Provide the required legal text for Text 2 (ID 12).
-11. Select one option from Checkbox 3 (ID 13).
-12. Select multiple options from Checkbox 4 (ID 14).
-13. Select multiple options from Checkbox 5 (ID 15).
-14. Enter your additional Text 3 (ID 16).
-15. If required, enter a Date (ID 17).
-16. If required, enter your Email (ID 18).
-17. Select one option from Select 1 (ID 19).
-18. If not required, select one option from Select 2 (ID 20).
-19. Enter your additional Text 4 (ID 21).
-20. Enter your additional Text 5 (ID 22).
-21. If not required, enter a Date (ID 23).
-22. Enter your additional Text 6 (ID 24).
-23. Select multiple options from Checkbox 6 (ID 25).
+1. Enter your full name and email address.
+2. Enter today's date as the date of acknowledgment.
+3. Read the disclaimer text shown in the form carefully.
+4. Answer each confirmation question honestly. If you do not agree or have questions, select the corresponding "No" option and, if you wish, add a comment.
+5. Type your full name as your electronic signature and submit.
 
 ## Field-by-Field Explanation
-* **User Information (ID 1)** (`text`, required/optional): Enter your user information to identify yourself.
-* **Legal Text 1 (ID 2)** (`text`, optional/optional): Enter the required legal text for this section.
-* **Legal Text 2 (ID 3)** (`text`, optional/optional): Enter the required legal text for this section.
-* **Checkbox 1 (ID 4)** (`select_one`, optional/optional): Select one option from this checkbox.
-* **Checkbox 2 (ID 5)** (`select_multiple`, optional/optional): Select multiple options from this checkbox.
-* **Date (ID 6)** (`date`, optional/optional): Enter your date.
-* **Email (ID 9)** (`email`, optional/optional): Enter your email address.
-* **Phone (ID 10)** (`text`, optional/optional): If required, enter your phone number.
-* **Text 1 (ID 11)** (`text`, optional/optional): Enter the required legal text for this section.
-* **Text 2 (ID 12)** (`text`, optional/optional): Enter the required legal text for this section.
-* **Checkbox 3 (ID 13)** (`select_one`, optional/optional): Select one option from this checkbox.
-* **Checkbox 4 (ID 14)** (`select_multiple`, optional/optional): Select multiple options from this checkbox.
-* **Checkbox 5 (ID 15)** (`select_multiple`, optional/optional): Select multiple options from this checkbox.
-* **Text 3 (ID 16)** (`text`, optional/optional): Enter your additional text.
-* **Date (ID 17)** (`date`, optional/optional): If required, enter a date.
-* **Email (ID 18)** (`email`, optional/optional): If required, enter your email address.
-* **Select 1 (ID 19)** (`select_one`, optional/optional): Select one option from this select.
-* **Select 2 (ID 20)** (`select_one`, optional/optional): If not required, select one option from this select.
-* **Text 4 (ID 21)** (`text`, optional/optional): Enter your additional text.
-* **Text 5 (ID 22)** (`text`, optional/optional): Enter your additional text.
-* **Date (ID 23)** (`date`, optional/optional): If not required, enter a date.
-* **Text 6 (ID 24)** (`text`, optional/optional): Enter your additional text.
-* **Checkbox 6 (ID 25)** (`select_multiple`, optional/optional): Select multiple options from this checkbox.
+
+* **About This Form**:
+	+ (Note type field)
+	+ An introduction explaining that the form records acknowledgment of a legal disclaimer.
+* **Full Name**:
+	+ **Label:** Full Name
+	+ (Text type field)
+	+ Enter your full legal name as you would sign an acknowledgment.
+* **Email Address**:
+	+ **Label:** Email Address
+	+ (Email type field)
+	+ Enter the email address you want associated with this acknowledgment record.
+* **Date of Acknowledgment**:
+	+ **Label:** Date of Acknowledgment
+	+ (Date type field)
+	+ Enter today's date, which records when the acknowledgment was given.
+* **Disclaimer Text**:
+	+ **Label:** Disclaimer Text
+	+ (Note type field)
+	+ The disclaimer you are acknowledging. Read it carefully before confirming.
+* **I have read and understood the disclaimer**:
+	+ **Label:** I have read and understood the disclaimer
+	+ (Select One type field)
+	+ Confirm that you have read the disclaimer and understand its terms. Select "No, I have questions" if you do not.
+* **I agree to the terms described in the disclaimer**:
+	+ **Label:** I agree to the terms described in the disclaimer
+	+ (Select One type field)
+	+ Confirm your agreement to the terms. Select "No, I do not agree" if you do not agree.
+* **I confirm I am an adult or have the right to agree on my own behalf**:
+	+ **Label:** I confirm I am an adult or have the right to agree on my own behalf
+	+ (Select One type field)
+	+ Confirm that you have the legal capacity to accept the disclaimer.
+* **Electronic Signature**:
+	+ **Label:** Electronic Signature
+	+ (Text type field)
+	+ Type your full name to serve as your electronic signature.
+* **Additional Comments**:
+	+ **Label:** Additional Comments
+	+ (Text type field)
+	+ Optional. Add any questions or context you want recorded alongside this acknowledgment.
+
+## Before Publishing
+- Replace the placeholder "Disclaimer Text" field with the exact disclaimer wording your legal team has approved. This form only records acknowledgment — it does not itself create, change, or verify the legal validity of any contract, and it should not be presented as legal advice.
+- Have your legal counsel review the disclaimer and the acknowledgment questions before making the form live. The confirmation questions are a general starting point and may not satisfy the specific disclosure requirements of your jurisdiction or industry.
+- Decide whether an electronic signature and timestamped date are sufficient for your records. Some jurisdictions or contracts require additional verification, in-person signatures, or notarization — check before relying on this form alone.
+- Confirm whether the "No, I have questions" or "No, I do not agree" responses should block submission or simply be recorded. If a "No" answer must stop the workflow, configure that behavior; otherwise a person could submit a "No" acknowledgment that contradicts the required record.

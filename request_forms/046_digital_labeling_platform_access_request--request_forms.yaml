@@ -1,67 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: digital_labeling_platform_access_request
+    title: Digital Labeling Platform Access Request
     pages:
     - id: 1
-      name: project_name
-      label: prophets_name
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Full name of the person who needs access to the digital labeling platform.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: project_description
-      label: project_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: requester_email
-      label: email
-      hint: null
+      label: Work Email
+      hint: We will send the access confirmation and login instructions to this address.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: requester_phone
+      label: Phone Number
+      hint: A direct number in case the access team needs to reach you. Optional.
+      type: text
       options: []
       required: false
     - id: 4
-      name: requester_phone
-      label: phone
-      hint: null
+      name: department
+      label: Department or Team
+      hint: The team you work with, such as Production, Quality, or IT.
       type: text
       options: []
       required: false
     - id: 5
-      name: project_type
-      label: project_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: terms_and_conditions
-      label: i_agree_to_terms
-      hint: null
+      name: access_reason
+      label: Reason for Access
+      hint: Select why this access is needed.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: terms_consent
-      label: i_understand_and_accept
-      hint: null
-      type: select_multiple
+      - New employee onboarding
+      - Transfer or role change
+      - Contractor or vendor work
+      - Temporary project access
+      - Other
+      required: true
+    - id: 6
+      name: access_level
+      label: Access Level Requested
+      hint: Choose the level of access you need. Higher levels may require extra approval.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Viewer (view labels and reports)
+      - Editor (create and edit labels)
+      - Administrator (manage users and settings)
+      - Not sure
+      required: true
+    - id: 7
+      name: project_reference
+      label: Project or Task Reference
+      hint: If this access is for a specific project, list its name or work order number.
+      type: text
+      options: []
       required: false
     - id: 8
       name: project_description
-      label: project_description
-      hint: null
+      label: Description of Work
+      hint: Briefly describe what you will use the labeling platform for.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: manager_name
+      label: Approving Manager
+      hint: Name of the manager who can approve your access request.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: start_date
+      label: Access Needed From
+      hint: Select the date you need access to begin.
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: end_date
+      label: Access Needed Until
+      hint: For temporary access, select the date access should end. Leave blank for ongoing access.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: terms_acceptance
+      label: Terms Acceptance
+      hint: Access is only granted to users who agree to the platform terms and conditions.
+      type: select_one
+      options:
+      - I agree to the platform terms and conditions
+      - I do not agree
+      required: true
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the access or security team should know about this request.
       type: text
       options: []
       required: false

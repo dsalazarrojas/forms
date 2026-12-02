@@ -1,38 +1,31 @@
-# email_drafting_guide_form - Help Guide
+# Email Drafting Guide Form - Help Guide
 ## Purpose
 
-This form is designed to help you craft well-structured and comprehensive emails for various recipients and purposes. It guides you through the process of collecting all necessary information to create a professional and polished email.
+This form helps staff, volunteers, or anyone drafting work correspondence to assemble a complete, professional email before sending. Use it when you need to organize the subject, body, recipients, attachments, and follow-up details in one place rather than composing directly in your email client. It collects the content and context you need for review, approval, or template reuse.
 
 ## How To Complete This Form
 
-1. Review each field carefully and fill out the required information accurately.
-2. Start by inputting a clear and concise email subject in the "email subject" field.
-3. In the "email body" field, write a detailed and professional email content.
-4. Enter the recipient's email address in the "recipient email" field.
-5. Provide your own email address in the "sender email" field.
-6. If necessary, attach a file by selecting one of the available options (e.g. file, video, audio, image).
-7. Choose one or multiple priority levels for the email.
-8. Enter the due date for the email in the "due date" field.
-9. If applicable, indicate the time available for the email in the "time available" field.
-10. Optionally, fill out the sender's name, recipient's name, sender's company, recipient's company, sender's department, recipient's department, sender's location, and recipient's location fields.
+1. Start with the core message: write a specific subject line and draft the body with purpose, background, and the action you need.
+2. Enter sender and recipient email addresses and names so the greeting and signature render correctly.
+3. Select an attachment type if you plan to include a file, and set a priority and due date if the email is time-sensitive.
+4. Add optional context — company, department, location, and phone — only where it helps the recipient route or respond to the message.
 
 ## Field-by-Field Explanation
 
-* **email subject** (required): Enter a brief and descriptive subject that will grab the recipient's attention.
-* **email body** (required): Write a detailed and professional email content that includes all relevant information.
-* **recipient email** (required): Enter the recipient's email address to whom the email will be sent.
-* **sender email** (required): Enter your own email address that will be associated with the email.
-* **attachment** (optional): Attach a file, video, audio, or image to the email if necessary.
-* **priority** (optional): Select one or multiple priority levels (low, medium, high) for the email.
-* **due date** (required): Enter the date by which the email needs to be sent or received.
-* **time available** (optional): Indicate the time available for the email.
-* **sender name** (optional): Enter your name that will be associated with the email.
-* **recipient name** (optional): Enter the recipient's name to whom the email is being sent.
-* **sender company** (optional): Enter your company that will be associated with the email.
-* **recipient company** (optional): Enter the recipient's company to whom the email is being sent.
-* **sender department** (optional): Enter your department that will be associated with the email.
-* **recipient department** (optional): Enter the recipient's department to whom the email is being sent.
-* **sender location** (optional): Enter your location that will be associated with the email.
-* **recipient location** (optional): Enter the recipient's location to whom the email is being sent.
-* **sender phone** (optional): Enter your phone number that will be associated with the email.
-* **recipient phone** (optional): Enter the recipient's phone number to whom the email is being sent.
+* **Email Subject** (required): A concise subject that states the topic and action (e.g., "Request: Feedback on Draft Proposal by May 5").
+* **Email Body** (required): The full message text. Keep paragraphs short and end with a clear next step.
+* **Recipient Email** (required): The primary recipient's address. For multiple recipients, list the main contact here and add others in the body if needed.
+* **Sender Email** (required): The address the email will be sent from; use your work address for official correspondence.
+* **Attachment Type** (optional): Choose File, Image, Video, Audio, or None to indicate what you will attach outside this form.
+* **Email Priority** (optional): Mark Low for FYI messages, Medium for normal requests, High only when a rapid response is essential.
+* **Due Date** (optional): The date by which you need a reply or action; leave blank if there is no deadline.
+* **Time Available** (optional): Your availability window for a call or follow-up.
+* **Sender Name / Recipient Name** (optional): Names for the greeting and signature block.
+* **Sender Company / Recipient Company** (optional): Organization names for external correspondence.
+* **Sender Department / Recipient Department** (optional): Team or unit details that help with routing.
+* **Sender Location / Recipient Location** (optional): Office, campus, or city for distributed teams.
+* **Sender Phone / Recipient Phone** (optional): Phone numbers for urgent follow-up.
+
+## Before publishing
+
+This form collects email content but does not send email itself — you must copy the drafted text into your email client and attach files separately. Verify recipient addresses before sending; misaddressed email can expose confidential information. Remove any sensitive personal data that is not needed for the message purpose, and apply your organization's email retention and privacy policy to drafts stored in form responses. Customize the priority and due-date fields to match your team's escalation rules, and add a note if certain messages require supervisor approval before sending.

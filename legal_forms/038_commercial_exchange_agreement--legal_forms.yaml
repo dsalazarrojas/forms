@@ -20,7 +20,7 @@ inputSchema:
     - id: 3
       name: section_header_party_a
       label: -- Party A Information --
-      hint: null
+      hint: Enter the legal name and contact details of the first party.
       type: note
       options: []
       required: false
@@ -62,7 +62,7 @@ inputSchema:
     - id: 9
       name: section_header_party_b
       label: -- Party B Information --
-      hint: null
+      hint: Enter the legal name and contact details of the second party.
       type: note
       options: []
       required: false
@@ -104,7 +104,7 @@ inputSchema:
     - id: 15
       name: section_header_exchange_details
       label: -- Exchange Details --
-      hint: null
+      hint: Describe what each party is providing and how the exchange happens.
       type: note
       options: []
       required: false
@@ -171,18 +171,18 @@ inputSchema:
     - id: 23
       name: section_header_terms
       label: -- Terms and Conditions --
-      hint: null
+      hint: Set out any payment, warranty, returns, and dispute terms.
       type: note
       options: []
       required: false
     - id: 24
       name: payment_required
       label: Additional Payment Required
-      hint: Is cash payment needed
+      hint: Whether any cash payment is required on top of the exchange.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 25
       name: payment_amount
@@ -194,11 +194,11 @@ inputSchema:
     - id: 26
       name: warranty_included
       label: Warranty Included
-      hint: Is warranty provided
+      hint: Whether either party provides a warranty with the exchange.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 27
       name: warranty_terms
@@ -240,7 +240,7 @@ inputSchema:
     - id: 31
       name: section_header_signatures
       label: -- Signatures --
-      hint: null
+      hint: Have the authorized representatives of both parties sign and date the agreement.
       type: note
       options: []
       required: false

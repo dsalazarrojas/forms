@@ -1,191 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: travel_questionnaire_form
+    title: Travel Questionnaire Form
     pages:
     - id: 1
-      name: travel_details
-      label: Travel Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: trip_type
-      label: trip_type
-      hint: null
+      label: Trip Type
+      hint: What kind of trip is this?
       type: select_one
       options:
-      - outbound
-      - inbound
-      - return
-      - others
-      required: false
-    - id: 3
+      - Outbound
+      - Inbound
+      - Return
+      - Other
+      required: true
+    - id: 2
       name: departure_date
       label: Departure Date
-      hint: null
+      hint: The date you plan to leave
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: return_date
+      label: Return Date
+      hint: The date you plan to return (if applicable)
       type: date
       options: []
       required: false
     - id: 4
-      name: travel_agency
-      label: Travel Agency
-      hint: null
-      type: select_multiple
-      options:
-      - Agência
-      - Agência 2
-      - Agência 3
-      required: false
-    - id: 5
-      name: flight_number
-      label: Flight Number
-      hint: null
+      name: destination
+      label: Destination
+      hint: Where are you traveling to?
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: purpose_of_trip
+      label: Purpose of Trip
+      hint: For example, business meeting, conference, or personal travel
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: travel_document
-      label: Travel Document
-      hint: null
-      type: note
+      name: travel_agency
+      label: Travel Agency
+      hint: The agency handling your booking, if any
+      type: text
       options: []
       required: false
     - id: 7
       name: flight_number
       label: Flight Number
-      hint: null
+      hint: The airline and flight number for your main flight
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: travel_document_2
-      label: Travel Document 2
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: travel_document
+      label: Travel Documents
+      hint: Which travel document will you use for this trip?
+      type: select_one
+      options:
+      - Passport
+      - National ID
+      - Other
+      required: true
     - id: 9
+      name: traveler_name
+      label: Traveler Full Name
+      hint: The name as it appears on the travel document
+      type: text
+      options: []
+      required: true
+    - id: 10
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: The person to contact about this trip while you're away
       type: text
       options: []
-      required: false
-    - id: 10
-      name: contact_person_2
-      label: Contact Person 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 11
       name: contact_number
       label: Contact Number
-      hint: Contact Number
+      hint: A phone number where the contact person can be reached
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: contact_number_2
-      label: Contact Number 2
-      hint: Contact Number 2
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: An email address for the contact person
+      type: email
       options: []
       required: false
     - id: 13
-      name: contact_email
-      label: Contact E-mail
-      hint: Contact E-mail
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: contact_email_2
-      label: Contact E-mail 2
-      hint: Contact E-mail 2
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: travel_agency_2
-      label: Travel Agency 2
-      hint: null
-      type: select_multiple
-      options:
-      - Agência 2
-      - Agência 3
-      required: false
-    - id: 16
-      name: travel_details_2
-      label: Travel Details 2
-      hint: Travel Details 2
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: flight_details
-      label: Flight Details
-      hint: Flight Details
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: travel_details_3
-      label: Travel Details 3
-      hint: Travel Details 3
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: travel_agency_3
-      label: Travel Agency 3
-      hint: null
-      type: select_multiple
-      options:
-      - Agência 3
-      - Agência 2
-      required: false
-    - id: 20
-      name: contact_person_3
-      label: Contact Person 3
-      hint: Contact Person 3
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_email_3
-      label: Contact E-mail 3
-      hint: Contact E-mail 3
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: contact_number_3
-      label: Contact Number 3
-      hint: Contact Number 3
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_person_4
-      label: Contact Person 4
-      hint: Contact Person 4
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_person_5
-      label: Contact Person 5
-      hint: Contact Person 5
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: contact_number_4
-      label: Contact Number 4
-      hint: Contact Number 4
-      type: text
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else we should know, such as itinerary changes or special needs
+      type: note
       options: []
       required: false

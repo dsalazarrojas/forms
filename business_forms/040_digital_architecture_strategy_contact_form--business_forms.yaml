@@ -1,182 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: digital_architecture_strategy_contact_form
+    title: Digital Architecture Strategy Contact Form
     pages:
     - id: 1
-      name: name
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name.
       type: text
       options: []
       required: true
     - id: 2
-      name: name_last
-      label: last_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter your last name.
       type: text
       options: []
       required: true
     - id: 3
-      name: organisation
-      label: organisation
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: email
-      label: email
-      hint: null
+      name: work_email
+      label: Work Email
+      hint: Use the email you want our team to reply to.
       type: email
       options: []
       required: true
-    - id: 5
+    - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Add a number if you would like us to call you instead.
       type: text
       options: []
       required: false
+    - id: 5
+      name: company
+      label: Company or Organization
+      hint: Enter the name of the company or organization you represent.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: comments
-      label: comments
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Optional. Your role, so we can route the inquiry appropriately.
       type: text
       options: []
       required: false
     - id: 7
-      name: file
-      label: attachment
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: inquiry_type
+      label: What Is Your Inquiry About?
+      hint: Choose the topic that best matches your request.
+      type: select_one
+      options:
+      - Digital Architecture Strategy
+      - Cloud Migration
+      - Enterprise Platform Modernization
+      - Data and Analytics Architecture
+      - Other
+      required: true
     - id: 8
-      name: company
-      label: company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: role
-      label: role
-      hint: null
+      name: project_overview
+      label: Briefly Describe Your Project
+      hint: Summarize your goals and current situation so we can prepare before we talk.
       type: text
       options: []
       required: true
+    - id: 9
+      name: timeline
+      label: Target Timeline
+      hint: Optional. Tell us roughly when you need to start or finish.
+      type: select_one
+      options:
+      - Less Than 3 Months
+      - 3 to 6 Months
+      - 6 to 12 Months
+      - Longer or Not Sure
+      required: false
     - id: 10
-      name: department
-      label: department
-      hint: null
-      type: text
-      options: []
+      name: budget_range
+      label: Approximate Budget
+      hint: Optional. Helpful for scoping; this is not a commitment.
+      type: select_one
+      options:
+      - Under $50K
+      - $50K to $150K
+      - $150K to $500K
+      - Over $500K
+      - Not Determined
       required: false
     - id: 11
-      name: job_title
-      label: job_title
-      hint: null
-      type: text
-      options: []
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Optional. Helps us understand which channels work.
+      type: select_one
+      options:
+      - Referral
+      - Search Engine
+      - Conference or Event
+      - Social Media
+      - Other
       required: false
     - id: 12
-      name: team
-      label: team
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: project_name
-      label: project_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: project_manager
-      label: project_manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: manager_email
-      label: manager_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 17
-      name: manager_phone
-      label: manager_phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: manager_name
-      label: manager_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: manager_role
-      label: manager_role
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: project_lead_name
-      label: project_lead_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: project_lead_email
-      label: project_lead_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: project_lead_phone
-      label: project_lead_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: project_lead_role
-      label: project_lead_role
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: project_lead_location
-      label: project_lead_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: project_details
-      label: project_details
-      hint: null
+      name: comments
+      label: Additional Details
+      hint: Optional. Add anything else we should know about your request.
       type: text
       options: []
       required: false

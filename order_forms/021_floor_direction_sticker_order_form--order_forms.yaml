@@ -1,52 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: floor Direction Sticker Order Form
+    title: Floor Direction Sticker Order Form
     pages:
     - id: 1
-      name: delivery_information
-      label: delivery_information
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter the full name of the person placing the order.
       type: text
       options: []
       required: true
     - id: 2
-      name: contact_details
-      label: contact_details
-      hint: null
-      type: select_one
-      options:
-      - customer name
-      - contact details
-      required: false
+      name: email
+      label: Email Address
+      hint: We will send the order confirmation and tracking to this address.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: contact_details
-      label: contact_details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional. Use this number if the fulfillment team needs to reach you about your order.
       type: text
       options: []
       required: false
     - id: 4
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the address where the stickers should be shipped.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: sticker_products
+      label: Sticker Products
+      hint: Select every sticker design you want to order.
+      type: select_multiple
+      options:
+      - Arrow - Straight
+      - Arrow - Left
+      - Arrow - Right
+      - Arrow - Up
+      - Caution - Yellow
+      - Exit Direction
+      required: true
+    - id: 6
+      name: quantity
+      label: Quantity and Sizes
+      hint: For each selected sticker type, enter the quantity and size, for example "10 straight arrows, 6-inch".
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: order_details
-      label: order_details
-      hint: null
+      label: Order Details
+      hint: Add custom text, colors, or any special instructions for the stickers.
       type: text
       options: []
       required: false
-    - id: 5
-      name: products
-      label: products
-      hint: null
-      type: select_multiple
-      options:
-      - product 1
-      - product 2
-      - product 3
-      - product 4
-      - product 5
-      - product 6
-      - product 7
-      - product 8
-      - product 9
-      - product 10
-      required: true
+    - id: 8
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else the fulfillment team should know about your order.
+      type: text
+      options: []
+      required: false

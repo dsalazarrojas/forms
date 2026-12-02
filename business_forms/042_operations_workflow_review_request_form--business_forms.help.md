@@ -1,31 +1,36 @@
-# operations_workflow_review_request_form - Help Guide
+# Operations Workflow Review Request Form - Help Guide
+
 ## Purpose
-This form is designed to capture information about a specific business operation's status, priority level, and other relevant details for the operations workflow review process.
+
+This form lets any employee request a structured review of an operations workflow. It is used by the requester and the operations or process-improvement team to capture which workflow needs attention, why, and how urgently. It collects workflow identity, review focus, current status, priority, supporting context, and stakeholders so reviewers can scope, prioritize, and schedule the work.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the required fields (if any) and provide the necessary information.
-2. Select the correct status of the operation from the dropdown menu.
-3. Choose the appropriate priority level for the operation.
-4. Add any attachments or file descriptions if necessary.
-5. Enter the operation's date and time.
-6. Provide your contact information (email and phone number) if you'd like to be contacted for further clarification or updates.
-7. Add any comments or notes about the operation.
+1. Enter your name, email, department, workflow name, and any workflow ID you have.
+2. Select the type of review requested, the current workflow status, and the priority level.
+3. Describe the reasons for the review and the outcomes you hope to achieve.
+4. List the systems and tools involved and paste a link to any supporting documents such as process maps or SOPs.
+5. Enter a requested completion date, the stakeholders to include, an optional phone number, and any additional comments before submitting.
 
 ## Field-by-Field Explanation
 
-* **Workflow ID** (`workflow_id`, number, Optional): Enter the unique identifier for the business operation, which helps in tracking and referencing the specific process.
-* **Status** (`status`, select_one, Optional): Select the current status of the operation from the dropdown menu. This field helps stakeholders understand the operation's current state.
-* **Reasons** (`reasons`, text, Optional): Provide a brief description of the operation's objective, goals, or any other relevant details.
-* **Priority Level** (`priority_level`, select_one, Optional): Choose the priority level of the operation, which will aid in scheduling and resource allocation.
-* **Attachments** (`attachments`, note, Optional): Upload any relevant files or documents related to the operation, which will be shared with stakeholders.
-* **Attachment Description** (`attachment_description`, text, Optional): Briefly describe the attachment(s) you've uploaded, making it easier for others to understand its relevance.
-* **File** (`file`, text, Optional): Enter a short description of the file attached, if applicable.
-* **Date** (`date`, date, Optional): Enter the date the operation started or is due to be completed.
-* **Time** (`time`, time, Optional): Provide the scheduled or actual time for the operation.
-* **Email** (`email`, email, Optional): Enter your email address, which will be used for further communication and updates.
-* **Phone** (`phone`, text, Optional): Enter your phone number, which will be used for immediate contact.
-* **Comments** (`comments`, text, Optional): Add any additional comments or notes about the operation, which will help stakeholders understand its context.
+* **Requester Name** (`requester_name`, text, required): Your full name as the point of contact for this request.
+* **Requester Email** (`requester_email`, email, required): Where status updates and clarifying questions will be sent.
+* **Department or Business Unit** (`department`, text, required): The team that owns or uses the workflow.
+* **Workflow Name** (`workflow_name`, text, required): Plain-language name of the process to be reviewed.
+* **Workflow ID or Reference Number** (`workflow_id`, text, optional): ID from process documentation if one exists.
+* **Type of Review Requested** (`review_type`, select_one, required): The focus area — efficiency, compliance, cost, quality, automation, or other.
+* **Current Workflow Status** (`current_status`, select_one, required): Whether the workflow is active, in pilot, paused, under revision, or retired.
+* **Priority Level** (`priority_level`, select_one, required): Urgency for scheduling, from next planning cycle to immediate.
+* **Reasons for Review** (`review_reasons`, text, required): Concise description of pain points, risks, or improvement opportunities.
+* **Desired Outcomes** (`desired_outcomes`, text, optional): What success looks like after the review.
+* **Systems and Tools Involved** (`affected_systems`, text, optional): Applications and tools the workflow touches.
+* **Supporting Documents Link** (`supporting_documents`, text, optional): Link to maps, SOPs, or metrics that help reviewers prepare.
+* **Requested Completion Date** (`requested_completion_date`, date, optional): Target date for the review to be finished.
+* **Key Stakeholders to Include** (`stakeholders`, text, optional): People or roles who should be consulted.
+* **Contact Phone** (`contact_phone`, text, optional): Phone number for quick follow-up.
+* **Additional Comments** (`additional_comments`, text, optional): Any other context reviewers should have.
 
-Note: All fields are optional unless specified as required in the form schema.
+## Before Publishing
+
+Map each field to a real intake and triage owner — requests submitted without a defined reviewer queue will sit unaddressed. Align the review types, status values, and priority definitions with how your operations team actually prioritizes work, and publish expected turnaround times for each priority so requesters have accurate expectations. Store supporting document links with the same access controls as the underlying SOPs and process maps; do not paste sensitive system credentials or customer data into the reasons or comments fields — note where that detail can be shared securely instead. This form initiates a review request and does not itself certify compliance, approve a process change, or authorize system access. Review how long requests and stakeholder contact data are retained and who can view them.

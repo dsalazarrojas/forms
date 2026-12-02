@@ -4,207 +4,126 @@ inputSchema:
     title: Unity Event Registration
     pages:
     - id: 1
-      name: name
-      label: first_name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name as you would like it on your badge
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Confirmation and event updates will be sent here
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional phone for day-of contact
       type: text
       options: []
       required: false
-    - id: 2
-      name: email
-      label: email
-      hint: null
-      type: email
+    - id: 4
+      name: attendee_role
+      label: Your Role At the Event
+      hint: How you will participate
+      type: select_one
+      options:
+      - Participant
+      - Volunteer
+      - Organizer
+      - Speaker or Facilitator
+      required: true
+    - id: 5
+      name: organization
+      label: Organization or Community
+      hint: Group you are representing, if any
+      type: text
       options: []
       required: false
-    - id: 3
-      name: attendee_session_interests
-      label: session interests
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: accessibility_needs
-      label: accessibility needs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: role
-      label: role
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 6
-      name: role_options
-      label: role options
-      hint: null
+      name: event_type_interest
+      label: Event Format You Are Joining
+      hint: Select the format you plan to attend
       type: select_one
       options:
-      - participant
-      - organizer
-      - volunteer
+      - Workshop
+      - Conference
+      - Meetup
+      - Retreat
       required: false
     - id: 7
-      name: event_type
-      label: event type
-      hint: null
-      type: select_one
+      name: session_interests
+      label: Session Interests
+      hint: Select all topics or tracks you are interested in
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Community Building
+      - Leadership Development
+      - Mindfulness and Reflection
+      - Creative Arts
+      - Youth and Family Programs
+      - Other
       required: false
     - id: 8
-      name: event_type_options
-      label: event type options
-      hint: null
-      type: select_one
+      name: attendance_dates
+      label: Dates You Plan to Attend
+      hint: Select all days you expect to be present
+      type: select_multiple
       options:
-      - conference
-      - meetup
-      - workshop
+      - Full Event
+      - Opening Day Only
+      - Closing Day Only
+      - Specific Dates Noted in Comments
       required: false
     - id: 9
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: accessibility_needs
+      label: Accessibility or Dietary Needs
+      hint: Describe any accommodations that would help you participate fully
+      type: text
       options: []
       required: false
     - id: 10
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name and phone of someone we can contact during the event
+      type: text
       options: []
       required: false
     - id: 11
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
+      name: how_heard
+      label: How Did You Hear About This Event
+      hint: Optional, helps organizers reach more people
+      type: select_one
+      options:
+      - Friend or Community Member
+      - Social Media
+      - Email Newsletter
+      - Organization Website
+      - Other
       required: false
     - id: 12
-      name: confirm_email
-      label: confirm email
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the organizers should know
+      type: text
+      options: []
       required: false
     - id: 13
-      name: confirm_email_options
-      label: confirm email options
-      hint: null
+      name: photo_consent
+      label: Photo Consent
+      hint: Allow event photos that include you to be used in recaps and community updates
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes I Consent to Photos
+      - No Please Exclude Me From Published Photos
       required: false
     - id: 14
-      name: confirm_name
-      label: confirm name
-      hint: null
+      name: agreement
+      label: Agreement
+      hint: Confirm your information is accurate and you agree to the event code of conduct
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: confirm_name_options
-      label: confirm name options
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: confirm_email
-      label: confirm name
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: confirm_email_options
-      label: confirm email options
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: confirm_role
-      label: confirm role
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: confirm_role_options
-      label: confirm role options
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: confirm_event_type
-      label: confirm event type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: confirm_event_type_options
-      label: confirm event type options
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: confirm_date
-      label: confirm date
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: confirm_date_options
-      label: confirm date options
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: confirm_time
-      label: confirm time
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: confirm_time_options
-      label: confirm time options
-      hint: null
-      type: text
-      options: []
-      required: false
+      - I Confirm and Agree
+      required: true

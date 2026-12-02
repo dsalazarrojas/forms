@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: sponsor_company_information_section
       label: Sponsor Company Information
-      hint: null
+      hint: ''
       type: note
       options: []
       required: false
@@ -79,7 +79,7 @@ inputSchema:
     - id: 10
       name: sponsorship_package_section
       label: Sponsorship Package Selection
-      hint: null
+      hint: ''
       type: note
       options: []
       required: false
@@ -104,13 +104,13 @@ inputSchema:
         in the selected sponsorship package
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: branding_requirements_section
       label: Branding and Marketing Requirements
-      hint: null
+      hint: ''
       type: note
       options: []
       required: false
@@ -146,7 +146,7 @@ inputSchema:
     - id: 18
       name: presentation_opportunities_section
       label: Presentation and Speaking Opportunities
-      hint: null
+      hint: ''
       type: note
       options: []
       required: false
@@ -156,8 +156,8 @@ inputSchema:
       hint: Are you interested in presenting a technical session or keynote?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Maybe
       required: false
     - id: 20
@@ -182,7 +182,7 @@ inputSchema:
     - id: 22
       name: payment_information_section
       label: Payment Information
-      hint: null
+      hint: ''
       type: note
       options: []
       required: false
@@ -229,7 +229,7 @@ inputSchema:
     - id: 28
       name: contract_agreements_section
       label: Contract and Agreements
-      hint: null
+      hint: ''
       type: note
       options: []
       required: false
@@ -239,8 +239,8 @@ inputSchema:
       hint: I agree to the conference sponsorship terms and conditions
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 30
       name: cancellation_policy_acknowledged
@@ -248,8 +248,8 @@ inputSchema:
       hint: I acknowledge and agree to the sponsorship cancellation policy
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 31
       name: signature_authorization

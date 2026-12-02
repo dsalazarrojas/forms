@@ -4,201 +4,68 @@ inputSchema:
     title: Estimation Contest Entry Form
     pages:
     - id: 1
-      name: participant_guesses
-      label: How many do you think?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it should appear on your entry.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it should appear on your entry.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email where we can contact you if your entry wins or needs clarification.
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Optional. Enter a phone number in case we need to reach you about your entry.
+      type: text
       options: []
       required: false
     - id: 5
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
+      name: organization_name
+      label: Organization or Team Name
+      hint: Optional. Enter the name of the organization or team you are entering on behalf of, if this contest is team-based.
+      type: text
       options: []
       required: false
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: participant_phone
-      label: Participant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: guess
-      label: Your Guess
-      hint: null
+      name: your_guess
+      label: Your Estimate
+      hint: Enter your best estimate of the answer. Make sure it is a whole number within the allowed range described in the contest rules.
       type: number
       options: []
+      required: true
+    - id: 7
+      name: guess_category
+      label: Estimate Category
+      hint: Select the range that contains your estimate. This helps us group entries; your exact number is what is judged.
+      type: select_one
+      options:
+      - Under 10
+      - 10-20
+      - Over 20
       required: false
+    - id: 8
+      name: entry_date
+      label: Entry Date
+      hint: Select the date you are submitting your entry. Entries received after the contest deadline may be disqualified.
+      type: date
+      options: []
+      required: true
     - id: 9
-      name: entry_date
-      label: Entry Date
-      hint: null
-      type: date
+      name: rules_acknowledgement
+      label: Rules Acknowledgement
+      hint: By submitting, you confirm you have read the contest rules and are eligible to enter. Only one entry per person unless the rules say otherwise.
+      type: note
       options: []
-      required: false
-    - id: 10
-      name: entry_time
-      label: Entry Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: entry_time_hh_mm
-      label: Entry Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: entry_time_hh_mm_ss
-      label: Entry Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: participant_guesses_1
-      label: Participant Guesses 1
-      hint: null
-      type: select_one
-      options:
-      - Under 10
-      - 10-20
-      - Over 20
-      required: false
-    - id: 14
-      name: participant_guesses_2
-      label: Participant Guesses 2
-      hint: null
-      type: select_one
-      options:
-      - Under 10
-      - 10-20
-      - Over 20
-      required: false
-    - id: 15
-      name: participant_guesses_3
-      label: Participant Guesses 3
-      hint: null
-      type: select_one
-      options:
-      - Under 10
-      - 10-20
-      - Over 20
-      required: false
-    - id: 16
-      name: participant_guesses_4
-      label: Participant Guesses 4
-      hint: null
-      type: select_one
-      options:
-      - Under 10
-      - 10-20
-      - Over 20
-      required: false
-    - id: 17
-      name: participant_guesses_5
-      label: Participant Guesses 5
-      hint: null
-      type: select_one
-      options:
-      - Under 10
-      - 10-20
-      - Over 20
-      required: false
-    - id: 18
-      name: participant_guesses_6
-      label: Participant Guesses 6
-      hint: null
-      type: select_one
-      options:
-      - Under 10
-      - 10-20
-      - Over 20
-      required: false
-    - id: 19
-      name: participant_guesses_7
-      label: Participant Guesses 7
-      hint: null
-      type: select_one
-      options:
-      - Under 10
-      - 10-20
-      - Over 20
-      required: false
-    - id: 20
-      name: participant_guesses_8
-      label: Participant Guesses 8
-      hint: null
-      type: select_one
-      options:
-      - Under 10
-      - 10-20
-      - Over 20
-      required: false
-    - id: 21
-      name: organization_name
-      label: Organization Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: organization_phone
-      label: Organization Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: entry_date
-      label: Entry Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: entry_time
-      label: Entry Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      required: true

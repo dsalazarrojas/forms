@@ -4,192 +4,119 @@ inputSchema:
     title: Job Application Declaration Form
     pages:
     - id: 1
-      name: job_application_declaration_form
-      label: Job Application Declaration Form
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Your full legal name as it appears on your documents
       type: text
       options: []
       required: true
     - id: 2
-      name: job_applicant
-      label: Job Applicant
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: contact_email
-      label: Contact E-mail
-      hint: null
+      label: Contact Email
+      hint: Your email address
       type: email
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Your phone number
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: job_title
+      label: Job Title
+      hint: The title of the position you are applying for
       type: text
       options: []
       required: true
     - id: 5
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: job_description
-      label: Job Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
       name: job_category
       label: Job Category
-      hint: null
+      hint: Select the category of the position
       type: select_one
       options:
       - Management
       - Engineering
       - Sales
       required: true
-    - id: 8
+    - id: 6
       name: job_level
       label: Job Level
-      hint: null
-      type: select_multiple
+      hint: Select the level of the position
+      type: select_one
       options:
       - Intern
       - Full-time
       - Part-time
       required: true
-    - id: 9
+    - id: 7
       name: job_location
       label: Location
-      hint: null
+      hint: Select the work location for the position
       type: select_one
       options:
       - Local
       - Remote
       required: true
-    - id: 10
+    - id: 8
       name: job_type
       label: Job Type
-      hint: null
+      hint: Select the employment type for the position
       type: select_one
       options:
       - Contract
       - Permanent
       required: true
-    - id: 11
-      name: job_status
-      label: Job Status
-      hint: null
+    - id: 9
+      name: start_availability
+      label: Start Date
+      hint: The earliest date you can start
       type: date
       options: []
       required: true
-    - id: 12
-      name: job_start_date
-      label: Job Start Date
-      hint: null
-      type: date
+    - id: 10
+      name: resume_attachment
+      label: Resume
+      hint: Attach your resume or CV
+      type: note
       options: []
+      required: false
+    - id: 11
+      name: references
+      label: References
+      hint: Attach references or certificates if the posting requests them
+      type: note
+      options: []
+      required: false
+    - id: 12
+      name: declaration_statement
+      label: Declaration
+      hint: I confirm that the information in this application is true and complete to the best of my knowledge
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
-      name: job_end_date
-      label: Job End Date
-      hint: null
-      type: date
+      name: applicant_signature
+      label: Applicant Signature
+      hint: Type your full name to sign this declaration
+      type: text
       options: []
       required: true
     - id: 14
-      name: resume
-      label: Resume
-      hint: null
-      type: note
+      name: signature_date
+      label: Signature Date
+      hint: Today's date
+      type: date
       options: []
       required: true
     - id: 15
-      name: references
-      label: References
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 16
-      name: job_application_comments
-      label: Job Application Comments
-      hint: null
+      name: comments
+      label: Comments
+      hint: Anything else you want the hiring team to know
       type: text
       options: []
-      required: true
-    - id: 17
-      name: job_application_attachment
-      label: Job Application Attachment
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: job_application_status
-      label: Job Application Status
-      hint: null
-      type: select_one
-      options:
-      - Applied
-      - In Progress
-      required: true
-    - id: 19
-      name: job_rejection_reason
-      label: Job Rejection Reason
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: job_acceptance_reason
-      label: Job Acceptance Reason
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: job_application_declaration_form_comments
-      label: Job Application Declaration Form Comments
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: job_application_declaration_form_attachment
-      label: Job Application Declaration Form Attachment
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: job_application_declaration_form_status
-      label: Job Application Declaration Form Status
-      hint: null
-      type: select_one
-      options:
-      - Applied
-      - Accepted
-      - Rejected
-      required: true
-    - id: 24
-      name: job_application_declaration_form_comments
-      label: Job Application Declaration Form Comments
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: job_application_declaration_form_attachment
-      label: Job Application Declaration Form Attachment
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

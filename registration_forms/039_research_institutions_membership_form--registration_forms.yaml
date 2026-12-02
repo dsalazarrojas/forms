@@ -4,72 +4,72 @@ inputSchema:
     title: Research Institutions Membership Form
     pages:
     - id: 1
-      name: user_input
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name as it appears on your official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: user_input
-      label: last_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter your last name as it appears on your official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: user_input
-      label: email
-      hint: null
+      name: email
+      label: Email Address
+      hint: Enter a valid email address so the institution can contact you about your membership.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: user_input
-      label: phone
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where the institution can reach you, including your country code.
       type: text
       options: []
       required: false
     - id: 5
-      name: user_input
-      label: institution_name
-      hint: null
+      name: institution_name
+      label: Institution Name
+      hint: Enter the name of the research institution you are affiliated with.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: user_input
-      label: department
-      hint: null
+      name: department
+      label: Department or Unit
+      hint: Enter the department or unit within the institution you belong to.
       type: text
       options: []
       required: false
     - id: 7
-      name: user_input
-      label: job_title
-      hint: null
+      name: job_title
+      label: Job Title or Role
+      hint: Enter your job title or position within the institution.
       type: text
       options: []
       required: false
     - id: 8
-      name: user_input
-      label: member_since
-      hint: null
+      name: member_since
+      label: Member Since
+      hint: Select the date your membership began, if known.
       type: date
       options: []
       required: false
     - id: 9
-      name: user_input
-      label: member_since_hint
-      hint: null
-      type: time
+      name: research_focus
+      label: Research Focus
+      hint: Briefly describe your research focus or area of study.
+      type: text
       options: []
       required: false
     - id: 10
-      name: user_input
-      label: member_since_note
-      hint: null
-      type: note
+      name: membership_notes
+      label: Membership Notes
+      hint: Add any additional details relevant to your membership, such as special access needs or committee interest.
+      type: text
       options: []
       required: false

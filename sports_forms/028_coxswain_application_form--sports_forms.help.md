@@ -1,34 +1,36 @@
-# coxswain_application_form - Help Guide
+# Rowing Club Coxswain Application Form - Help Guide
+
 ## Purpose
-The coxswain application form is a multi-page form used to collect information from potential coxswains for the application process. It gathers details about the applicant's club, personal details, availability, experience, and emergency contacts. Please complete the form carefully to ensure that all necessary information is provided.
+
+This form collects applications for a coxswain position at a rowing club. Applicants provide their contact details, coxing experience, qualifications, and availability so the club can shortlist and schedule tryouts. It also collects an emergency contact for safety during on-water training.
 
 ## How To Complete This Form
-1. **Club Details**: Start by providing details about the club you are applying to be a coxswain for. This may include the club's name, location, and contact information.
-2. **Personal Details**: Enter your personal details such as name, email, phone number, and other relevant information.
-3. **Availability**: Select your availability for coxswain duties, including the options provided in the dropdown menu.
-4. **Experience**: Share your previous experience as a coxswain or relevant experience in sailing or boating.
-5. **Availability (Date and Time)**: Enter your availability for specific dates and times when you can perform coxswain duties.
-6. **Coxswain Details**: Provide additional details about your coxswain experience and qualifications.
-7. **Emergency Contacts**: Enter contact information for emergency contacts in case of any incidents.
-8. **Additional Comments**: Enter any additional comments or information that may support your application.
-9. **File Uploads**: Upload any relevant files that support your application.
-10. **Confirmation**: Confirm your application by selecting the correct option from the dropdown menu.
-11. **Confirmation Details**: Enter any further details about your confirmation.
-12. **Email and Phone**: Enter your email and phone number for contact purposes.
-13-23. **File Uploads**: Upload up to 12 additional files that support your application.
- 
+
+To complete this form, follow these steps:
+
+1.  Enter your name, email, and phone number in the "Full Name", "Email", and "Phone" fields.
+2.  Enter the name of the club you are applying to in the "Rowing Club" field.
+3.  Describe your coxing experience in the "Coxing Experience" field and any relevant training or certifications in the "Qualifications and Training" field.
+4.  Select when you are generally available in the "Availability" field and add any scheduling limits in the "Availability Notes" field.
+5.  Provide a name and phone number for the "Emergency Contact" field.
+6.  Optionally add anything else that supports your application in the "Additional Comments" field, and share links or file paths in the "Supporting Documents" field.
+
 ## Field-by-Field Explanation
-* **Club Details**: <club_details> (Text field): Enter the name of the club you are applying to be a coxswain for.
-* **Personal Details**: <personal_details> (Text field): Enter your personal details such as name, email, and phone number.
-* **Availability**: <availability> (Select One field): Choose your availability for coxswain duties from the dropdown menu.
-* **Experience**: <experience> (Text field): Share your previous experience as a coxswain or relevant experience in sailing or boating.
-* **Availability (Date and Time)**: <availability> (Time field): Enter your availability for specific dates and times when you can perform coxswain duties.
-* **Coxswain Details**: <coxswain_details> (Text field): Provide additional details about your coxswain experience and qualifications.
-* **Emergency Contacts**: <emergency_contacts> (Text field): Enter contact information for emergency contacts in case of any incidents.
-* **Additional Comments**: <additional_comments> (Text field): Enter any additional comments or information that may support your application.
-* **Email**: <email> (Email field): Enter your email address for contact purposes.
-* **Phone**: <phone> (Text field): Enter your phone number for contact purposes.
-* **File Uploads**: <file1> to <file12> (Text field): Upload any relevant files that support your application.
-* **Confirmation**: <confirm> (Select One field): Confirm your application by selecting the correct option from the dropdown menu.
-* **Confirmation Details**: <confirm_details> (Text field): Enter any further details about your confirmation.
-* **File Uploads**: <file2> to <file12> (Text field): Upload up to 12 additional files that support your application.
+
+* **Full Name** (Text): Your full name as it appears on your ID.
+* **Email** (Email): Your email address for all application correspondence.
+* **Phone** (Text): The best phone number to reach you.
+* **Rowing Club** (Text): The club you are applying to cox for.
+* **Coxing Experience** (Text): Your experience as a coxswain, including any boats or crews you have coxed.
+* **Qualifications and Training** (Text): Optional — certifications or training relevant to coxing, such as safety or first aid courses.
+* **Availability** (Select One): When you are generally available — weekday mornings, weekday evenings, weekends, or flexible.
+* **Availability Notes** (Text): Optional — times or days you cannot cover.
+* **Emergency Contact** (Text): Name and phone number of someone to reach in an emergency during training.
+* **Additional Comments** (Text): Optional — anything else that supports your application.
+* **Supporting Documents** (Text): Optional — links or file paths to supporting documents, such as a resume or references.
+
+## Before Publishing
+
+* Coxswains are responsible for crew safety on the water. Be explicit that your club verifies experience and relevant certifications before assigning anyone to a boat — this application form does not verify them.
+* On-water activity involves inherent risk. Make sure your club's waiver or liability process is in place separately from this application.
+* Keep applicant contact details and any health-related notes confidential and share them only with selection staff.

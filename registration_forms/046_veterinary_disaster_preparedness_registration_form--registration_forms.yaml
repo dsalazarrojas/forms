@@ -1,202 +1,164 @@
 inputSchema:
   type: object
   properties:
-    title: veterinary_disaster_preparedness_registration_form
+    title: Veterinary Disaster Preparedness Registration
     pages:
     - id: 1
-      name: owner_info
-      label: owner_info
-      hint: null
+      name: owner_name
+      label: Owner Name
+      hint: Enter the pet owner's full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: owner_contact
-      label: owner_contact
-      hint: null
+      name: owner_phone
+      label: Owner Phone
+      hint: Enter a phone number where you can be reached during an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: animal_info
-      label: animal_info
-      hint: null
-      type: text
+      name: owner_email
+      label: Owner Email
+      hint: Enter an email address for emergency updates, if you have one.
+      type: email
       options: []
       required: false
     - id: 4
-      name: animal_health
-      label: animal_health
-      hint: null
-      type: number
+      name: owner_address
+      label: Owner Address
+      hint: Enter your street address so responders can locate you and your pet.
+      type: text
       options: []
       required: false
     - id: 5
-      name: owner_phone
-      label: owner_phone
-      hint: null
+      name: owner_city
+      label: Owner City
+      hint: Enter your city.
       type: text
       options: []
       required: false
     - id: 6
-      name: owner_email
-      label: owner_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
+      name: owner_state
+      label: Owner State
+      hint: Enter your state or region.
       type: text
       options: []
       required: false
+    - id: 7
+      name: owner_zip
+      label: Owner ZIP Code
+      hint: Enter your ZIP or postal code.
+      type: number
+      options: []
+      required: false
     - id: 8
-      name: emergency_phone
-      label: emergency_phone
-      hint: null
+      name: animal_name
+      label: Animal Name
+      hint: Enter your pet's name.
       type: text
       options: []
       required: false
     - id: 9
-      name: emergency_email
-      label: emergency_email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: animal_type
+      label: Animal Type
+      hint: Select the type of animal you are registering.
+      type: select_one
+      options:
+      - Cat
+      - Dog
+      - Horse
+      - Rabbit
+      - Bird
+      - Other
+      required: true
     - id: 10
-      name: veterinary_clinic
-      label: veterinary_clinic
-      hint: null
+      name: animal_breed
+      label: Animal Breed
+      hint: Enter the breed, e.g. Labrador Retriever or Domestic Shorthair.
       type: text
       options: []
       required: false
     - id: 11
-      name: owner_notes
-      label: owner_notes
-      hint: null
-      type: note
+      name: animal_color
+      label: Animal Color and Markings
+      hint: Describe your pet's color and any identifying markings.
+      type: text
       options: []
       required: false
     - id: 12
-      name: animal_type
-      label: animal_type
-      hint: null
+      name: animal_size
+      label: Animal Size
+      hint: Select the size that best fits your pet.
       type: select_one
       options:
-      - cat
-      - dog
-      - horse
-      - other
+      - Small
+      - Medium
+      - Large
+      - Extra Large
       required: false
     - id: 13
-      name: animal_breed
-      label: animal_breed
-      hint: null
-      type: select_multiple
-      options:
-      - cat
-      - dog
-      - horse
-      - other
-      required: false
-    - id: 14
-      name: animal_color
-      label: animal_color
-      hint: null
-      type: select_multiple
-      options:
-      - brown
-      - black
-      - white
-      - other
-      required: false
-    - id: 15
-      name: animal_size
-      label: animal_size
-      hint: null
-      type: select_multiple
-      options:
-      - small
-      - medium
-      - large
-      - other
-      required: false
-    - id: 16
-      name: emergency_medical_condition
-      label: emergency_medical_condition
-      hint: null
-      type: select_one
-      options:
-      - heart condition
-      - other
-      required: false
-    - id: 17
-      name: owner_address
-      label: owner_address
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact Name
+      hint: Enter the name of someone we can reach if you cannot be contacted.
       type: text
       options: []
       required: false
-    - id: 18
-      name: owner_city
-      label: owner_city
-      hint: null
+    - id: 14
+      name: emergency_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of your emergency contact.
       type: text
+      options: []
+      required: false
+    - id: 15
+      name: veterinary_clinic
+      label: Veterinary Clinic
+      hint: Enter the name of your pet's regular veterinary clinic.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: medical_conditions
+      label: Known Medical Conditions
+      hint: Select all conditions your pet has, so responders can plan care.
+      type: select_multiple
+      options:
+      - Heart condition
+      - Diabetes
+      - Allergies
+      - Seizures
+      - Requires ongoing medication
+      - None known
+      required: false
+    - id: 17
+      name: vaccination_status
+      label: Vaccination Status
+      hint: Select the option that best describes your pet's vaccinations.
+      type: select_one
+      options:
+      - Up to date
+      - Not up to date
+      - Unknown
+      required: false
+    - id: 18
+      name: animal_health
+      label: Animal Health Rating
+      hint: Rate your pet's overall health from 1 (excellent) to 5 (poor).
+      type: number
       options: []
       required: false
     - id: 19
-      name: owner_state
-      label: owner_state
-      hint: null
+      name: special_care_notes
+      label: Special Care Notes
+      hint: Note any feeding, medication, or handling needs responders should know about.
       type: text
       options: []
       required: false
     - id: 20
-      name: owner_zip
-      label: owner_zip
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: owner_country
-      label: owner_country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: owner_date_of_visit
-      label: owner_date_of_visit
-      hint: null
+      name: last_vet_visit_date
+      label: Last Vet Visit Date
+      hint: Enter the date of your pet's most recent vet visit.
       type: date
-      options: []
-      required: false
-    - id: 23
-      name: owner_time_of_visit
-      label: owner_time_of_visit
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: animal_type
-      label: animal_type
-      hint: null
-      type: select_one
-      options:
-      - cat
-      - dog
-      - horse
-      - other
-      required: false
-    - id: 25
-      name: owner_vaccinations
-      label: owner_vaccinations
-      hint: null
-      type: number
       options: []
       required: false

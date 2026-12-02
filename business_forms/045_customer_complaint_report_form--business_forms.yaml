@@ -1,102 +1,99 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: customer_complaint_report_form
+    title: Customer Complaint Report
     pages:
     - id: 1
       name: customer_complaint
-      label: customer complaint
-      hint: null
+      label: Complaint Summary
+      hint: One-line summary of the issue, e.g. Damaged item received on order #1234
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_name
-      label: contact name
-      hint: null
+      label: Customer Full Name
+      hint: Name of the customer filing the complaint
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Customer Email Address
+      hint: Email where we can send a response and case number
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Customer Phone Number
+      hint: Phone number for urgent follow-up, include country code if outside the US
       type: text
       options: []
       required: false
     - id: 5
       name: description
-      label: description
-      hint: null
+      label: Detailed Description
+      hint: Describe what happened, when it happened, and what resolution you are seeking
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: category
-      label: category
-      hint: null
+      label: Complaint Category
+      hint: Choose the area that best fits your complaint
       type: select_one
       options:
-      - category1
-      - category2
-      - category3
-      required: false
+      - Product Quality
+      - Service Experience
+      - Billing and Payment
+      - Shipping and Delivery
+      - Website or App Issue
+      - Other
+      required: true
     - id: 7
       name: subcategory
-      label: subcategory
-      hint: null
+      label: Specific Issue
+      hint: Select all specific issues that apply
       type: select_multiple
       options:
-      - subcategory1
-      - subcategory2
-      - subcategory3
+      - Defective or Damaged Product
+      - Wrong Item Sent
+      - Late or Missing Delivery
+      - Incorrect Charge
+      - Rude or Unhelpful Staff
+      - Technical Error
       required: false
     - id: 8
       name: date
-      label: date
-      hint: null
+      label: Date of Incident
+      hint: When did the issue occur
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
       name: time
-      label: time
-      hint: null
+      label: Time of Incident
+      hint: Approximate time the issue occurred, if known
       type: time
       options: []
       required: false
     - id: 10
       name: assigned_to
-      label: assigned to
-      hint: null
+      label: Assigned To
+      hint: Team or person responsible for investigating and responding to this complaint
       type: select_one
       options:
-      - assigned1
-      - assigned2
-      - assigned3
+      - Customer Support Lead
+      - Quality Assurance
+      - Billing Team
+      - Operations Manager
+      - Unassigned
       required: false
     - id: 11
       name: notes
-      label: notes
-      hint: null
+      label: Internal Notes
+      hint: Add follow-up actions, resolution offered, or callback details — not visible to the customer
       type: note
       options: []
       required: false

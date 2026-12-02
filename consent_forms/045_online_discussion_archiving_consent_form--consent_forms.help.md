@@ -1,44 +1,46 @@
 # Online Discussion Archiving Consent Form - Help Guide
+
 ## Purpose
-The online discussion archiving consent form is a crucial document that provides consent for the archiving of discussions. It ensures that all relevant information about the discussion, including its title, location, and participants, is recorded correctly.
+
+This form records a participant's decision about whether an online discussion may be recorded and archived. Participants identify themselves and the discussion, choose to consent or withhold consent, and confirm they understand how the archived content will be handled and how to withdraw consent later. The signed record gives the organizers a clear, dated paper trail of each participant's choice.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Provide your name and email address in the designated fields.
-2. Describe the discussion details, including the title, date, time, and location (if applicable).
-3. Choose how you prefer the discussion to be archived (online or offline) and whether you agree to the archiving of your discussion (yes or no).
-4. Indicate your preference for data collection (once, ongoing, or periodically) and the method of archiving (automatic or manual).
-5. Confirm that you have completed the form correctly (complete or partial) and whether the archiving is complete (yes or no).
-6. Provide the time of submission.
-7. Verify the form completion and archiving completion.
+
+1. Answer the required fields, marked with an asterisk (*) after each label.
+2. Enter your name, email, and the details of the discussion this consent applies to.
+3. Choose whether you consent to archiving the discussion — you may select either option.
+4. Select each statement in What I Understand that reflects your understanding.
+5. Type your full name as your electronic signature, select today's date, and submit.
+6. Keep the confirmation copy if one is sent to your email; you may need it to withdraw consent later.
 
 ## Field-by-Field Explanation
-* **Submission Details** (`form_submission`, `text`, required/optional): Provide a brief description of your submission.
-* **Name** (`name`, `text`, required): Enter your name as it appears on your identification.
-* **Email** (`email`, `email`, required): Enter your email address.
-* **Discussion Details** (`discussion_details`, `text`, required/optional): Describe the discussion, including its title, date, time, and location (if applicable).
-* **Signed Consent** (`signed_consent`, `select_one`, required): Choose "I agree to the archiving of our discussion" to confirm your consent.
-* **Comments** (`comments`, `text`, optional): Add any additional comments about the discussion.
-* **Discussion Title** (`discussion_title`, `text`, required/optional): Enter the title of the discussion.
-* **Discussion ID** (`discussion_id`, `text`, required/optional): Enter the discussion ID.
-* **Discussion Type** (`discussion_type`, `select_multiple`, required): Indicate whether the discussion was online, offline, or in-person.
-* **Discussion Date** (`discussion_date`, `date`, required/optional): Enter the date of the discussion.
-* **Discussion Time** (`discussion_time`, `time`, required/optional): Enter the time of the discussion.
-* **Discussion Location** (`discussion_location`, `text`, required/optional): Enter the location of the discussion.
-* **Discussion Attendees** (`discussion_attendees`, `text`, required/optional): List the attendees of the discussion.
-* **Archiving Method** (`archiving_method`, `select_one`, required): Choose the archiving method (automatic or manual).
-* **Data Collection Period** (`data_collection_period`, `select_one`, required): Indicate the data collection period (once, ongoing, or periodically).
-* **Consent Form Type** (`consent_form_type`, `select_one`, required): Choose the consent form type (online or offline).
-* **Form Completion** (`form_completion`, `select_multiple`, required): Indicate whether the form is complete or partial.
-* **Archiving Completion** (`archiving_completion`, `select_one`, required): Confirm whether the archiving is complete (yes or no).
-* **Signed By** (`signed_by`, `text`, required/optional): Enter the name of the person signing the form.
-* **Form Submission** (`form_submission`, `text`, required/optional): Enter the submission details.
-* **Discussion URL** (`discussion_url`, `text`, required/optional): Enter the discussion URL.
-* **Submission Time** (`submission_time`, `time`, required): Enter the time of submission.
-* **Submitted At** (`submitted_at`, `time`, required): Enter the time of submission.
-* **Form ID** (`form_id`, `text`, required/optional): Enter the form ID.
 
-## Tips
-* Please ensure that you provide accurate and truthful information in all fields.
-* If you are unsure about any field, please ask for clarification before completing it.
-* If you have any questions or concerns, please contact form@gic.mx.
+* **Your Full Name** (`participant_name`, text, *required*):
+	+ Enter your full name as you want it recorded on the consent form.
+* **Your Email** (`participant_email`, email, *required*):
+	+ Enter the email address where a copy of this consent record should be sent.
+* **Discussion Title** (`discussion_title`, text, *required*):
+	+ Enter the title or topic of the discussion this consent applies to.
+* **Discussion ID** (`discussion_id`, text, *optional*):
+	+ Enter the discussion ID provided by the organizers, if one was assigned.
+* **Discussion Date** (`discussion_date`, date, *required*):
+	+ Select the date the discussion took place.
+* **Discussion Link** (`discussion_url`, text, *optional*):
+	+ Paste the link to the online discussion, if available.
+* **Consent Decision** (`consent_decision`, select_one, *required*):
+	+ Choose whether you give or withhold permission to archive the discussion. Selecting "I do not consent" is a valid answer and records that choice.
+* **What I Understand** (`archiving_understanding`, select_multiple, *required*):
+	+ Select each statement that reflects what you understand about the recording, storage, and withdrawal of consent.
+* **Comments** (`comments`, text, *optional*):
+	+ Add any conditions, questions, or comments about your consent.
+* **Signature** (`signature_name`, text, *required*):
+	+ Enter your typed full name as an electronic signature.
+* **Consent Date** (`consent_date`, date, *required*):
+	+ Select today's date as the date of your signature.
+
+## Before Publishing
+
+- This form records a participant's consent but does not, by itself, establish legal compliance with privacy or data-protection laws such as GDPR, CCPA, or PIPEDA. Review your archiving practice with legal counsel to confirm you have a lawful basis beyond a signed consent form.
+- Link your privacy and retention policy on the form or confirmation page so participants can see how long archives are kept and how to withdraw consent. Consent must be freely given and revocable — do not make participation in a discussion conditional on agreeing to archiving.
+- If the discussions may include minors, verify participants' ages or arrange for guardian consent, since minors generally cannot give valid consent on their own.
+- Both the consent and the refusal should be recorded in your records. Do not treat a non-response as consent.

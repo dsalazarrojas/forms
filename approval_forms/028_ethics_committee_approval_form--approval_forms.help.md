@@ -1,46 +1,38 @@
-# ethics_committee_approval_form - Help Guide
+# Ethics Committee Approval Request — Help Guide
+
 ## Purpose
-This form is designed for the Ethics Committee to review and approve research projects, ensuring that they adhere to ethical standards and guidelines. It collects information about the research project, including its purpose, duration, and involvement of human or animal subjects. The form also captures the committee's comments, recommendations, and approval decisions.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form requests review and approval from an ethics committee (or institutional review board) for research involving human participants, human data, or other ethically sensitive activity. It is used by principal investigators, student researchers, and research teams seeking permission to begin, amend, or renew a protocol. The form collects the investigator's details, project summary, participant and risk information, and the type of review requested so the committee can screen, assign, and schedule the proposal.
 
-1. Enter the title of the research project in the "Research Project" field.
-2. Describe the purpose of the research in the "Purpose of Research" field.
-3. List any human subjects involved in the research in the "Human Subjects" field.
-4. List any animal subjects involved in the research in the "Animal Subjects" field.
-5. Enter the expected duration of the research project in the "Research Duration" field.
-6. Select the committee members who have reviewed and approved the project in the "Approved By" field.
-7. Enter the date of approval in the "Date Approved" field.
-8. Provide any additional comments or notes in the "Notes" field.
-9. Select the principal investigator and their institution in the "Principal Investigator Name", "Principal Investigator Title", and "Principal Investigator Institution" fields.
-10. Enter the names and titles of team members in the "Research Team" field.
-11. Record the comments and recommendations of institutional reviewers in the "Institutional Reviewer Comments" and "Institutional Reviewer Recommendation" fields.
-12. Obtain the institutional reviewer's signature in the "Institutional Reviewer Signature" field.
-13. Enter the date of institutional review in the "Date Institutional Review" field.
-14. Select the ethics committee's approval decision in the "Ethics Committee Approval" field.
-15. Enter the approval date and time in the "Approval Date" and "Approval Time" fields.
-16. Enter any additional approval notes in the "Approval Note" field.
+## How to Complete This Form
+
+1. Enter the principal investigator's full name, email, and department or institution.
+2. Provide the project title and a concise summary of the purpose, research questions, and methods, then describe the participant population, ethical considerations, and data handling plan.
+3. Select the review type, add a requested timeline, check the supporting documents you are attaching, and submit the declaration that you will not begin work before approval.
 
 ## Field-by-Field Explanation
 
-* **Research Project**: Enter the title of the research project.
-* **Purpose of Research**: Describe the purpose of the research project.
-* **Human Subjects**: List any human subjects involved in the research project.
-* **Animal Subjects**: List any animal subjects involved in the research project.
-* **Research Duration**: Enter the expected duration of the research project.
-* **Approved By**: Select the committee members who have reviewed and approved the project.
-* **Date Approved**: Enter the date of approval.
-* **Notes**: Provide any additional comments or notes.
-* **Principal Investigator Name**: Enter the name of the principal investigator.
-* **Principal Investigator Title**: Enter the title of the principal investigator.
-* **Principal Investigator Institution**: Enter the institution of the principal investigator.
-* **Research Team**: Enter the names and titles of team members.
-* **Institutional Reviewer Comments**: Record the comments of the institutional reviewers.
-* **Institutional Reviewer Recommendation**: Record the recommendations of the institutional reviewers.
-* **Institutional Reviewer Signature**: Obtain the institutional reviewer's signature.
-* **Date Institutional Review**: Enter the date of institutional review.
-* **Ethics Committee Approval**: Select the ethics committee's approval decision.
-* **Approval Date**: Enter the approval date.
-* **Approval Time**: Enter the approval time.
-* **Approval Note**: Enter any additional approval notes.
+* **Principal Investigator Name** (required): The person legally responsible for the conduct of the research.
+* **Principal Investigator Email** (required): The committee's primary channel for the decision letter and follow-up questions.
+* **Department or Institution** (required): Your academic or organizational affiliation.
+* **Research Project Title** (required): The proposal title as it will appear in the committee's records.
+* **Purpose and Research Questions** (required): A short, plain-language summary of aims and approach sufficient for initial screening.
+* **Participants and Recruitment** (required): Who will be recruited, approximate number, inclusion criteria, and consent approach — not a full consent form.
+* **Ethical Considerations and Risk Mitigation** (required): Sensitivities, potential harms, and the safeguards you will apply, including provision for vulnerable participants if relevant.
+* **Data Collection and Confidentiality Plan** (required): Types of data, storage location, access controls, and how identifiers and de-identified data are handled.
+* **Type of Review Requested** (required): Choose the lane that fits the risk level; the committee makes the final assignment.
+* **Requested Review Timeline** (optional): When you hope to have a decision; the committee confirms its actual meeting schedule.
+* **Documents Attached** (optional): Check the materials submitted with this form — the protocol, consent forms, and other attachments reviewers will need.
+* **Funding Source** (optional): Sponsor or internal funding context, which may affect oversight requirements.
+* **Additional Notes for the Committee** (optional): Timing constraints, prior related submissions, or other context that helps the screeners.
+* **I confirm the information is accurate** (required): Declaration that you will not begin, amend, or continue regulated research activity before receiving written approval.
+
+## Before Publishing
+
+Tailor this request form to the actual ethics body that will receive it. Replace the generic review types and document checklist with your institution's specific submission categories, forms, deadlines, and meeting calendar, and name the office and contact that issues the decision. Do not imply that submitting the form constitutes approval, expedites review on request, or certifies ethical compliance of the work — the review outcome is issued separately in writing and may include conditions, revisions, or a requirement for full-board discussion. Handle submissions and attachments under your institution's privacy and data-protection rules; do not collect sensitive participant data through the form itself, and make clear that research activity must not begin, change, or continue under an expired protocol before the committee's written authorization.
+
+## Tips
+
+* Attach the full protocol and current consent forms — the committee cannot review a summary alone.
+* Describe recruitment and consent in concrete terms (where, how, and by whom) rather than generic "informed consent will be obtained."
+* If this is an amendment or renewal, state the prior approval reference and what has changed since the last review.

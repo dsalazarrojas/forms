@@ -4,130 +4,106 @@ inputSchema:
     title: Zimbabwe Nursing Application Form Template
     pages:
     - id: 1
-      name: name
-      label: Name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name as it appears on your official documents.
       type: text
       options: []
       required: true
     - id: 2
       name: surname
       label: Surname
-      hint: null
+      hint: Enter your surname as it appears on your official documents.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where you want to receive application updates.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where you can be reached.
       type: text
       options: []
       required: true
     - id: 5
-      name: name_2
-      label: Name 2
-      hint: null
-      type: text
-      options: []
+      name: nursing_license_country
+      label: Country of Nursing License
+      hint: Select the country where your nursing license is registered.
+      type: select_one
+      options:
+      - Zimbabwe
+      - South Africa
+      - United Kingdom
+      - Australia
+      - United States
+      - Other country
       required: true
     - id: 6
-      name: surname_2
-      label: Surname 2
-      hint: null
+      name: license_type
+      label: Nursing License Type
+      hint: Enter your registration category, such as Registered General Nurse, Registered Midwife, or Enrolled Nurse.
       type: text
       options: []
       required: true
     - id: 7
-      name: relationship
-      label: Relationship
-      hint: null
+      name: license_number
+      label: Nursing License Number
+      hint: Enter the number shown on your nursing license.
       type: text
       options: []
       required: true
     - id: 8
-      name: phone_2
-      label: Phone 2
-      hint: null
+      name: license_issued_by
+      label: License Issued By
+      hint: Enter the authority that issued your license, for example the Nurses Council of Zimbabwe.
       type: text
       options: []
       required: true
     - id: 9
-      name: medical_condition
-      label: Medical Condition
-      hint: null
-      type: text
+      name: license_issued_date
+      label: License Issue Date
+      hint: Enter the date your nursing license was issued.
+      type: date
       options: []
       required: true
     - id: 10
-      name: medication
-      label: Medication
-      hint: null
-      type: text
+      name: license_expiration_date
+      label: License Expiration Date
+      hint: Enter the date your nursing license expires.
+      type: date
       options: []
       required: true
     - id: 11
-      name: allergies
-      label: Allergies
-      hint: null
+      name: nursing_school
+      label: Nursing School or Training Institution
+      hint: Enter the name of the institution where you completed your nursing training.
       type: text
       options: []
       required: true
     - id: 12
-      name: medical_insurance
-      label: Medical Insurance
-      hint: null
+      name: qualification
+      label: Nursing Qualification and Year
+      hint: Enter your qualification and the year you earned it, such as Diploma in General Nursing, 2018.
       type: text
       options: []
       required: true
     - id: 13
-      name: signature
-      label: Signature
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the full name of the person to contact in an emergency.
       type: text
       options: []
       required: true
     - id: 14
-      name: e_signature
-      label: E-Signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: medical_license
-      label: Medical License
-      hint: null
-      type: select_one
-      options:
-      - Zimbabwe Nursing License
-      - American Medical License
-      - Australian Medical License
-      - British Medical License
-      required: true
-    - id: 16
-      name: medical_school
-      label: Medical School
-      hint: null
-      type: select_multiple
-      options:
-      - University of Medical Science
-      - University of Health Sciences
-      - University of Medicine
-      - University of Nursing
-      - University of Medicine and Surgery
-      required: true
-    - id: 17
       name: emergency_contact_relationship
       label: Emergency Contact Relationship
-      hint: null
+      hint: Select your relationship to the emergency contact.
       type: select_one
       options:
       - Parent
@@ -137,150 +113,59 @@ inputSchema:
       - Partner
       - Other
       required: true
-    - id: 18
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
+    - id: 15
+      name: emergency_contact_relationship_other
+      label: Relationship if Other
+      hint: If you selected Other, enter your relationship to the emergency contact.
       type: text
       options: []
-      required: true
-    - id: 19
+      required: false
+    - id: 16
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Enter a phone number where the emergency contact can be reached.
       type: text
       options: []
       required: true
+    - id: 17
+      name: emergency_contact_address
+      label: Emergency Contact Address
+      hint: Enter the street address of the emergency contact.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: medical_conditions
+      label: Medical Conditions
+      hint: Optional. List any medical conditions you wish to disclose that may be relevant to your nursing duties.
+      type: text
+      options: []
+      required: false
+    - id: 19
+      name: medications
+      label: Current Medications
+      hint: Optional. List any medications you currently take that may be relevant to your nursing practice.
+      type: text
+      options: []
+      required: false
     - id: 20
-      name: emergency_contact_relationship_2
-      label: Emergency Contact Relationship 2
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: Optional. List any allergies the employer should be aware of.
       type: text
       options: []
-      required: true
+      required: false
     - id: 21
-      name: medical_license_number
-      label: Medical License Number
-      hint: null
+      name: signature
+      label: Signature
+      hint: Type your full name to confirm the information you provided is accurate.
       type: text
       options: []
       required: true
     - id: 22
-      name: medical_license_expiration
-      label: Medical License Expiration
-      hint: null
+      name: signature_date
+      label: Signature Date
+      hint: Enter today's date.
       type: date
       options: []
       required: true
-    - id: 23
-      name: medical_license_issued
-      label: Medical License Issued
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 24
-      name: medical_school_attended
-      label: Medical School Attended
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: emergency_contact_surname
-      label: Emergency Contact Surname
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 26
-      name: medical_license_issued_by
-      label: Medical License Issued By
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 27
-      name: emergency_contact_phone_2
-      label: Emergency Contact Phone 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 28
-      name: emergency_contact_address
-      label: Emergency Contact Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 29
-      name: medical_license_status
-      label: Medical License Status
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 30
-      name: medical_license_type
-      label: Medical License Type
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 31
-      name: medical_license_issued_to
-      label: Medical License Issued To
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 32
-      name: emergency_contact_relationship_other
-      label: Emergency Contact Relationship Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: emergency_contact_phone_other
-      label: Emergency Contact Phone Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: medical_license_number_other
-      label: Medical License Number Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: medical_license_issued_by_other
-      label: Medical License Issued By Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 36
-      name: medical_license_issued_date_other
-      label: Medical License Issued Date Other
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 37
-      name: medical_license_expiration_other
-      label: Medical License Expiration Other
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 38
-      name: medical_license_type_other
-      label: Medical License Type Other
-      hint: null
-      type: text
-      options: []
-      required: false

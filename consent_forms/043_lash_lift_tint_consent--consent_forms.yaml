@@ -4,102 +4,92 @@ inputSchema:
     title: Lash Lift & Tint Consent
     pages:
     - id: 1
-      name: client_info
-      label: Client Info
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: services
-      label: Services
-      hint: null
-      type: select_multiple
-      options:
-      - Lash Lift
-      - Tint
-      - Lash Lift & Tint
+      name: contact_email
+      label: Email Address
+      hint: Your email for appointment reminders and updates.
+      type: email
+      options: []
       required: false
     - id: 3
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: email
+      name: contact_phone
+      label: Phone Number
+      hint: A phone number where you can be reached about your appointment.
+      type: text
       options: []
       required: false
     - id: 4
       name: services
       label: Services
-      hint: null
+      hint: Select the service or services you are booking.
       type: select_multiple
       options:
       - Lash Lift
       - Tint
       - Lash Lift & Tint
-      required: false
+      required: true
     - id: 5
-      name: appointment_time
-      label: Appointment Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
       name: appointment_date
       label: Appointment Date
-      hint: null
+      hint: The date of your appointment.
       type: date
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 6
       name: appointment_time
       label: Appointment Time
-      hint: null
+      hint: The time of your appointment.
       type: time
+      options: []
+      required: true
+    - id: 7
+      name: appointment_duration
+      label: Appointment Duration
+      hint: The expected length of the appointment, in minutes.
+      type: number
       options: []
       required: false
     - id: 8
-      name: appointment_duration
-      label: Appointment Duration
-      hint: null
+      name: service_cost
+      label: Service Cost
+      hint: The cost of the selected services.
       type: number
       options: []
       required: false
     - id: 9
-      name: payment_details
-      label: Payment Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: service_cost
-      label: Service Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: How you plan to pay for the service.
       type: select_multiple
       options:
       - Cash
       - Credit
       - Debit
-      required: false
-    - id: 12
+      required: true
+    - id: 10
+      name: medical_considerations
+      label: Medical Considerations
+      hint: Note any eye sensitivities, allergies, or health conditions the technician should know about before the procedure.
+      type: note
+      options: []
+      required: true
+    - id: 11
       name: client_signature
       label: Client Signature
-      hint: null
-      type: note
+      hint: Sign to confirm you consent to the lash lift and/or tint service.
+      type: text
       options: []
-      required: false
-    - id: 13
+      required: true
+    - id: 12
       name: staff_signature
       label: Staff Signature
-      hint: null
-      type: note
+      hint: The technician signs to confirm consent was obtained and the client was informed.
+      type: text
       options: []
-      required: false
+      required: true

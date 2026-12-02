@@ -194,8 +194,8 @@ inputSchema:
       hint: Will you live on campus
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Undecided
       required: true
     - id: 26
@@ -204,8 +204,8 @@ inputSchema:
       hint: Need-based aid
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Maybe
       required: true
     - id: 27
@@ -236,8 +236,8 @@ inputSchema:
       hint: Parents college education
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Prefer Not to Say
       required: true
     - id: 30
@@ -249,7 +249,7 @@ inputSchema:
       - Yes Veteran
       - Yes Active Duty
       - Yes Dependent of Veteran
-      - 'False'
+      - No Military Service
       required: false
     - id: 31
       name: transfer_student
@@ -257,8 +257,8 @@ inputSchema:
       hint: Previous college attendance
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 32
       name: previous_college
@@ -295,8 +295,8 @@ inputSchema:
       hint: Campus tour
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Planning To
       required: false
     - id: 36
@@ -317,8 +317,8 @@ inputSchema:
       hint: Do you need waiver
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 38
       name: certification
@@ -326,6 +326,6 @@ inputSchema:
       hint: I certify all information is true
       type: select_one
       options:
-      - Yes I Certify
-      - Other
+      - Yes, I Certify
+      - No, I Do Not Certify
       required: true

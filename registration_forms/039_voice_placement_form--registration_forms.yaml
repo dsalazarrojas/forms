@@ -1,40 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: voice_placement_form
+    title: Voice Placement Registration Form
     pages:
     - id: 1
-      name: submit_information
-      label: Submit Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: name
-      label: name
-      hint: null
+      label: Full Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter your email address so we can contact you about placement opportunities.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Enter a phone number if you prefer to be contacted by phone.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone_number
-      label: phone number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: voice_type
-      label: voice type
-      hint: null
+      label: Voice Work Type
+      hint: Select the type of voice work you are interested in or experienced with.
       type: select_one
       options:
       - Voice Over
@@ -42,144 +35,46 @@ inputSchema:
       - Dubbing
       - Singing
       - Voice Talent
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: years_of_experience
-      label: years of experience
-      hint: null
+      label: Years of Experience
+      hint: Enter the number of years you have worked in voice acting or related fields.
       type: number
+      options: []
+      required: true
+    - id: 6
+      name: previous_studios
+      label: Previous Studios or Productions
+      hint: Optional. List the studios, agencies, or production companies you have worked with.
+      type: text
       options: []
       required: false
     - id: 7
-      name: previous_studios
-      label: previous studios
-      hint: List previous studios or production companies
-      type: note
+      name: demo_reel_url
+      label: Demo Reel Link
+      hint: Optional. Paste a link to your demo reel.
+      type: text
       options: []
       required: false
     - id: 8
-      name: demo_reels
-      label: demo reels
-      hint: null
+      name: voice_samples_url
+      label: Voice Samples Link
+      hint: Optional. Paste a link to your voice samples or portfolio.
       type: text
       options: []
       required: false
     - id: 9
-      name: voice_samples
-      label: voice samples
-      hint: null
+      name: resume_url
+      label: Resume Link
+      hint: Optional. Paste a link to your resume or CV.
       type: text
       options: []
       required: false
     - id: 10
-      name: resume
-      label: resume
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Optional. Add any other information about your experience or availability.
       type: text
-      options: []
-      required: false
-    - id: 11
-      name: submit_button
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: cancel_button
-      label: Cancel
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: error_message
-      label: error_message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: success_message
-      label: success_message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: warning_message
-      label: warning_message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: voice_placement_form_comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: voice_placement_form_comments_hint
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: voice_placement_form_comments_hint
-      label: None
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: voice_placement_form_comments_hint_2
-      label: None
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: voice_placement_form_comments_hint_3
-      label: None
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: voice_placement_form_comments_hint_4
-      label: None
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: voice_placement_form_comments_hint_5
-      label: None
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: voice_placement_form_comments_hint_6
-      label: None
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: voice_placement_form_comments_hint_7
-      label: None
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: voice_placement_form_comments_hint_8
-      label: None
-      hint: null
-      type: note
       options: []
       required: false

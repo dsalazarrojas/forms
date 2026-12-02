@@ -1,66 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: UML And Use Case Quiz
+    title: UML and Use Case Concepts Quiz
     pages:
     - id: 1
-      name: uml_and_use_case_quiz
-      label: uml_and_use_case_quiz
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: uml_and_use_case_quiz
-      label: name
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: uml_and_use_case_quiz
-      label: use_case_quiz
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 4
-      name: uml_and_use_case_quiz
-      label: answer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: uml_and_use_case_quiz
-      label: submission_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: uml_and_use_case_quiz
-      label: submission_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: uml_and_use_case_quiz
-      label: submission
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 8
-      name: uml_and_use_case_quiz
-      label: email
-      hint: null
+      required: true
+    - id: 2
+      name: student_email
+      label: Email
+      hint: Your email address so your results can be returned to you.
       type: email
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: uml_definition
+      label: What Does UML Stand For?
+      hint: Choose the correct expansion of the acronym UML.
+      type: select_one
+      options:
+      - Unified Modeling Language
+      - Universal Markup Language
+      - Unified Markup Language
+      required: true
+    - id: 4
+      name: use_case_purpose
+      label: Purpose of a Use Case
+      hint: Choose the statement that best describes what a use case models.
+      type: select_one
+      options:
+      - How an actor interacts with a system to achieve a goal
+      - The physical layout of a network
+      - The internal database schema of a system
+      required: true
+    - id: 5
+      name: use_case_diagram_actor
+      label: Role of an Actor
+      hint: In a use case diagram, what does an actor represent?
+      type: select_one
+      options:
+      - A person or external system that interacts with the system
+      - An internal code module
+      - A hardware device inside the server
+      required: true
+    - id: 6
+      name: include_relationship
+      label: What Is an Include Relationship?
+      hint: Choose the best definition of an include relationship between use cases.
+      type: select_one
+      options:
+      - One use case always includes the behavior of another
+      - One use case is an optional alternative to another
+      - Two use cases can never be combined
+      required: true
+    - id: 7
+      name: uml_diagram_types
+      label: UML Diagram Types
+      hint: Select all of the following that are valid UML diagram types.
+      type: select_multiple
+      options:
+      - Sequence diagram
+      - Class diagram
+      - Use case diagram
+      - Invoice diagram
+      required: true
+    - id: 8
+      name: short_answer
+      label: Short Answer
+      hint: In one or two sentences, explain why a use case diagram is useful when gathering requirements.
+      type: text
+      options: []
+      required: true

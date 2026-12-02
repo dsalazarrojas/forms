@@ -15,203 +15,175 @@ inputSchema:
     title: Tattoo And Body Piercing Procedure Waiver
     pages:
     - id: 1
-      name: client_information
-      label: Client Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth. Clients under the legal age for tattoos or piercings will need a parent or guardian present.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_conditions
-      label: Medical Conditions
-      hint: Do you have any medical conditions that may prevent you from receiving
-        tattoos or piercings?
-      type: select_multiple
-      options:
-      - None
-      - Hypertension
-      - Diabetes
-      - Allergies
-      - Other (please specify)
-      required: false
+      name: email
+      label: Email Address
+      hint: Enter the email where you want to receive a copy of this waiver and any aftercare reminders.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: medication_use
-      label: Medication Use
-      hint: null
-      type: select_one
-      options:
-      - 'No'
-      - 'Yes'
-      required: false
-    - id: 5
-      name: allergies
-      label: Allergies
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter the best phone number to reach you for appointment updates.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: previous_tattoos_or_piercings
-      label: Previous Tattoos or Piercings
-      hint: null
-      type: select_multiple
-      options:
-      - Tattoo
-      - Piercing
-      - Both
-      required: false
-    - id: 7
-      name: tattoo_type
-      label: Tattoo Type
-      hint: Please specify the type of tattoo you are interested in.
+      required: true
+    - id: 5
+      name: procedure_type
+      label: Procedure Type
+      hint: Select whether you are getting a tattoo or a body piercing.
       type: select_one
       options:
       - Tattoo
-      - Piercing
-      - Both
-      required: false
+      - Body piercing
+      required: true
+    - id: 6
+      name: procedure_description
+      label: Procedure and Placement
+      hint: Briefly describe the tattoo design or the piercing placement you are requesting.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: artist_name
+      label: Artist Performing Procedure
+      hint: Enter the name of the artist who will perform the procedure.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: client_consent
-      label: Client Consent
-      hint: null
+      name: studio_address
+      label: Studio Address
+      hint: Enter the studio where the procedure will take place.
       type: text
       options: []
       required: false
     - id: 9
-      name: artist_consent
-      label: Artist Consent
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: medical_conditions
+      label: Relevant Health Conditions
+      hint: Select any conditions below that apply to you. This is a screening aid, not a medical diagnosis.
+      type: select_multiple
+      options:
+      - None
+      - High blood pressure
+      - Diabetes
+      - Allergies
+      - Heart condition
+      - Blood clotting or bleeding disorder
+      - Pregnancy
+      - Other (describe in the next field)
+      required: true
     - id: 10
-      name: client_acknowledgement
-      label: Client Acknowledgement
-      hint: null
+      name: medical_conditions_other
+      label: Other Health Conditions
+      hint: If you selected 'Other' above, describe the condition here.
       type: text
       options: []
       required: false
     - id: 11
-      name: artist_acknowledgement
-      label: Artist Acknowledgement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: medical_documentation
-      label: Medical Documentation
-      hint: Do you give permission to access your medical documentation?
+      name: medication_use
+      label: Current Medication Use
+      hint: Tell us if you are currently taking any medications.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 12
+      name: medications
+      label: Medication Details
+      hint: List any medications you take, especially blood thinners or anything that affects healing.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: emergency_contacts
-      label: Emergency Contacts
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List any allergies, particularly to latex, metals, or topical products used during procedures.
       type: text
       options: []
       required: false
     - id: 14
-      name: tattoo_artist
-      label: Tattoo Artist
-      hint: null
-      type: text
-      options: []
+      name: previous_procedures
+      label: Previous Tattoos or Piercings
+      hint: Select any tattoo or piercing procedures you have had before.
+      type: select_multiple
+      options:
+      - Tattoo
+      - Piercing
+      - Neither
       required: false
     - id: 15
-      name: studio_address
-      label: Studio Address
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone to contact in case of an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: emergency_contacts_relationship
-      label: Emergency Contacts Relationship
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter a phone number where the emergency contact can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: emergency_contacts_phone
-      label: Emergency Contacts Phone
-      hint: null
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: For example spouse, partner, parent, or friend.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: emergency_contacts_email
-      label: Emergency Contacts Email
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: risk_acknowledgement
+      label: Acknowledgement of Risks
+      hint: Confirm that the artist has explained the risks of the procedure, including infection, allergic reaction, and scarring.
+      type: select_one
+      options:
+      - I understand and accept the risks described to me
+      - I do not agree to the procedure
+      required: true
     - id: 19
-      name: client_awareness
-      label: Client Awareness
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: aftercare_acknowledgement
+      label: Aftercare Instructions
+      hint: Confirm that you have received the aftercare instructions for this procedure.
+      type: select_one
+      options:
+      - I have received and understand the aftercare instructions
+      - I have received the instructions but would like them explained again
+      required: true
     - id: 20
-      name: artist_signature
-      label: Artist Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
       name: client_signature
       label: Client Signature
-      hint: null
-      type: note
+      hint: Type your full name to serve as your electronic signature.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 21
+      name: date_signed
+      label: Date Signed
+      hint: Select today's date.
+      type: date
+      options: []
+      required: true
     - id: 22
-      name: artist_acknowledgement
-      label: Artist Acknowledgement
-      hint: null
-      type: select_multiple
-      options:
-      - I am aware of and have read the aftercare instructions
-      - I am not aware of the aftercare instructions
-      required: false
-    - id: 23
-      name: client_acknowledgement
-      label: Client Acknowledgement
-      hint: null
-      type: select_multiple
-      options:
-      - I have read and understood the information contained in this form
-      - I have not read or understood the information
-      required: false
-    - id: 24
-      name: artist_note
-      label: Artist Note
-      hint: null
-      type: select_multiple
-      options:
-      - I am aware that I may experience some discomfort during the procedure
-      - I am aware that I may experience some pain during the procedure
-      - Other (please specify)
-      required: false
-    - id: 25
-      name: client_note
-      label: Client Note
-      hint: null
-      type: select_multiple
-      options:
-      - I am aware that I may experience some discomfort during the procedure
-      - I am aware that I may experience some pain during the procedure
-      - Other (please specify)
+      name: artist_signature
+      label: Artist Signature
+      hint: Type your full name as the artist witnessing this waiver.
+      type: text
+      options: []
       required: false

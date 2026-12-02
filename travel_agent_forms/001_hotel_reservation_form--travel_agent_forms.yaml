@@ -1,91 +1,106 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: hotel_reservation_form
+    title: Hotel Reservation Form
     pages:
     - id: 1
-      name: reservation_details
-      label: reservation_details
-      hint: null
+      name: guest_name
+      label: Guest Name
+      hint: Full name of the guest who will stay at the hotel.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date_arrival
-      label: date_arrival
-      hint: null
+      name: arrival_date
+      label: Arrival Date
+      hint: The date the guest will check in.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: date_departure
-      label: date_departure
-      hint: null
+      name: departure_date
+      label: Departure Date
+      hint: The date the guest will check out.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: name_guest
-      label: name_guest
-      hint: null
-      type: text
-      options: []
+      name: room_type
+      label: Room Type
+      hint: Select the type of room the guest would like to book.
+      type: select_one
+      options:
+      - Standard Room
+      - Deluxe Room
+      - Suite
+      - Family Room
       required: false
     - id: 5
-      name: email_guest
-      label: email_guest
-      hint: null
-      type: email
+      name: number_of_guests
+      label: Number of Guests
+      hint: How many guests will stay in the room.
+      type: number
       options: []
       required: false
     - id: 6
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
+      name: guest_email
+      label: Guest Email
+      hint: Used to send the confirmation and any updates about the stay.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 7
-      name: hotel_name
-      label: hotel_name
-      hint: null
+      name: guest_phone
+      label: Guest Phone Number
+      hint: A phone number where the hotel can reach the guest about the reservation.
       type: text
       options: []
       required: false
     - id: 8
-      name: room_number
-      label: room_number
-      hint: null
-      type: number
+      name: hotel_name
+      label: Hotel Name
+      hint: Which hotel or property this reservation is for.
+      type: text
       options: []
       required: false
     - id: 9
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: special_requests
+      label: Special Requests
+      hint: Anything the guest needs, such as extra pillows, a high floor, or accessibility help.
+      type: text
       options: []
       required: false
     - id: 10
       name: confirm_reservation
-      label: confirm_reservation
-      hint: null
+      label: Confirm Reservation
+      hint: Choose whether to finalize this reservation now.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Confirm reservation
+      - Cancel reservation
       required: true
     - id: 11
-      name: special_requests
-      label: special_requests
-      hint: null
+      name: notes_for_staff
+      label: Notes for Staff
+      hint: Internal notes for hotel staff, such as payment handling or special billing.
       type: text
       options: []
       required: false
     - id: 12
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
+      name: booking_date
+      label: Booking Date
+      hint: The date this reservation is being made.
+      type: date
       options: []
       required: false

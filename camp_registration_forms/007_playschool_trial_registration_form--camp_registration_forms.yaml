@@ -1,113 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: playschool_trial_registration_form
+    title: Playschool Trial Registration Form
     pages:
     - id: 1
-      name: user_info
-      label: User Information
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Enter the full name of the parent or guardian registering the child.
       type: text
       options: []
       required: true
     - id: 2
-      name: child_info
-      label: Child Information
-      hint: null
+      name: parent_phone
+      label: Parent or Guardian Phone
+      hint: Enter a phone number where we can reach you about the trial session.
       type: text
       options: []
       required: true
     - id: 3
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
+      name: parent_email
+      label: Parent or Guardian Email
+      hint: Enter the email address where confirmation and session details should be sent.
+      type: email
       options: []
       required: true
     - id: 4
-      name: consent
-      label: Consent
-      hint: null
+      name: home_address
+      label: Home Address
+      hint: Enter your home address. Optional, but helpful if the school needs to contact you by mail.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: child_name
+      label: Child Name
+      hint: Enter the full name of the child attending the trial.
       type: text
       options: []
       required: true
-    - id: 5
-      name: user_phone
-      label: User Phone
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 6
-      name: user_email
-      label: User Email
-      hint: null
-      type: email
+      name: child_date_of_birth
+      label: Child Date of Birth
+      hint: Enter the child's date of birth so we can place them in the right age group.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: parent_phone
-      label: Parent Phone
-      hint: null
-      type: number
+      name: dietary_needs
+      label: Dietary Needs or Allergies
+      hint: Enter any food allergies or dietary requirements we should know about. Leave blank if none.
+      type: text
       options: []
       required: false
     - id: 8
-      name: parent_email
-      label: Parent Email
-      hint: null
-      type: email
+      name: trial_date
+      label: Trial Session Date
+      hint: Enter the date you would like to bring your child for the trial.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: emergency_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: assigned_user
-      label: Assigned User
-      hint: null
+      name: trial_session
+      label: Preferred Trial Session
+      hint: Select which session time works best for you.
       type: select_one
       options:
-      - User 1
-      - User 2
-      - User 3
+      - Morning Session
+      - Afternoon Session
+      - Flexible
       required: true
+    - id: 10
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of a person to contact if you cannot be reached during the session.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of the emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: photo_consent
+      label: Photo and Media Consent
+      hint: Choose whether photos or videos of your child may be taken during the trial session.
+      type: select_one
+      options:
+      - Yes, photos may be taken
+      - No, please do not photograph my child
+      required: true
+    - id: 13
+      name: participation_consent
+      label: Participation Consent
+      hint: Confirm that you allow your child to take part in the trial session.
+      type: select_one
+      options:
+      - Yes, I agree to participation
+      - 'No'
+      required: true
+    - id: 14
+      name: how_heard
+      label: How Did You Hear About Us
+      hint: Select how you found out about our playschool. Optional.
+      type: select_one
+      options:
+      - Referral
+      - Website
+      - Social Media
+      - Walk-in
+      - Other
+      required: false

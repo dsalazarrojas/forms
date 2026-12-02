@@ -1,42 +1,35 @@
-# offshore_wind_turbine_condition_monitoring_log - Help Guide
+# Offshore Wind Turbine Condition Monitoring Log - Help Guide
 
 ## Purpose
-The offshore wind turbine condition monitoring log is a form used to track and record the status of offshore wind turbines. This form is used to monitor the condition of the turbines and ensure timely maintenance and repair. It's an essential tool for wind farm operators to keep track of turbine performance, maintenance schedules, and inspection reports.
+This log records the condition of offshore wind turbines so operations and maintenance teams can track status, issues, and repair work over time. Wind farm operators, technicians, and inspectors use it to document the turbine's operating status, any detected issues and their resolution, maintenance scheduling and completion, and inspection findings. It collects the turbine's identifier, its status, issue and maintenance details, and inspection records.
 
 ## How To Complete This Form
-
 To complete this form, follow these steps:
 
-1. Select the status of the turbine from the options provided. If the turbine is currently offline, select "Offline." If it's being maintained, select "In Maintenance." If it's under repair, select "In Repair." If the turbine is online and functioning normally, select "Online."
-2. Provide any comments or notes about the turbine's condition in the comments field.
-3. Indicate whether any issues are present with the turbine by selecting "Yes" or "No" from the options.
-4. Enter the date when the issue occurred using the date picker.
-5. Provide a detailed description of the issue using the issue description field.
-6. Specify the resolution status of the issue by selecting "Not Resolved," "Resolved," or "In Progress."
-7. Identify who resolved the issue by selecting "None," "John Doe," or "Jane Doe" from the options.
-8. Indicate the priority level of the issue by selecting "Low," "Medium," or "High."
-9. Select the maintenance status of the turbine by choosing "Not Scheduled," "Scheduled," "In Progress," or "Done."
-10. Enter the date of the scheduled maintenance using the date picker.
-11. Provide a detailed description of the maintenance work done in the maintenance description field.
-12. Enter the date of the inspection using the date picker.
-13. Select the name of the inspector who performed the inspection from the options.
-14. Provide any notes from the inspection in the inspection notes field.
+1.  Enter the turbine's identifier and select its current operating status.
+2.  Add general comments about the turbine's condition in "General Comments."
+3.  If issues were detected, select every issue type in "Issues Detected," enter the issue date, and describe the issue in detail.
+4.  Set the resolution status and priority, and enter who resolved the issue once it is resolved.
+5.  Record the maintenance status, date, and a description of the work planned or performed.
+6.  If an inspection took place, enter the inspection date, the inspector's name, and the inspection notes.
 
 ## Field-by-Field Explanation
 
-* **turbine_status** (`turbine_status`, select_one, required): Select the status of the turbine from the options provided.
-* **comments** (`comments`, note, optional): Provide any comments or notes about the turbine's condition.
-* **issues** (`issues`, select_multiple, optional): Indicate whether any issues are present with the turbine by selecting "Yes" or "No" from the options.
-* **issue_date** (`issue_date`, date, required): Enter the date when the issue occurred using the date picker.
-* **issue_description** (`issue_description`, note, optional): Provide a detailed description of the issue.
-* **resolution_status** (`resolution_status`, select_one, required): Specify the resolution status of the issue by selecting "Not Resolved," "Resolved," or "In Progress."
-* **resolved_by** (`resolved_by`, select_one, required): Identify who resolved the issue by selecting "None," "John Doe," or "Jane Doe" from the options.
-* **issue_priority** (`issue_priority`, select_one, required): Indicate the priority level of the issue by selecting "Low," "Medium," "High."
-* **maintenance_status** (`maintenance_status`, select_one, required): Select the maintenance status of the turbine by choosing "Not Scheduled," "Scheduled," "In Progress," or "Done."
-* **maintenance_date** (`maintenance_date`, date, optional): Enter the date of the scheduled maintenance using the date picker.
-* **maintenance_description** (`maintenance_description`, note, optional): Provide a detailed description of the maintenance work done.
-* **inspection_date** (`inspection_date`, date, optional): Enter the date of the inspection using the date picker.
-* **inspector_name** (`inspector_name`, select_one, required): Select the name of the inspector who performed the inspection from the options.
-* **inspection_notes** (`inspection_notes`, note, optional): Provide any notes from the inspection.
-* **comments** (`comments`, note, optional): Provide any comments or notes about the turbine's condition.
-* **page_2** (`page_2`, text, optional): Enter any additional information or comments about the turbine.
+* **Turbine ID** (`turbine_id`, text, required): The identifier of the turbine being logged. Without it the record cannot be tied to a specific asset.
+* **Turbine Status** (`turbine_status`, select_one, required): Current operating status: Online, Offline, In Maintenance, or In Repair.
+* **General Comments** (`comments`, note, optional): Notes on overall condition that do not fit elsewhere.
+* **Issues Detected** (`issues`, select_multiple, optional): Every issue type found on the turbine, such as blade damage, gearbox vibration, or electrical fault. Leave blank if none.
+* **Issue Date** (`issue_date`, date, required): The date the issue was detected or reported.
+* **Issue Description** (`issue_description`, note, optional): A detailed description of the issue so a technician can act on it.
+* **Resolution Status** (`resolution_status`, select_one, required): Whether the issue is Not Resolved, In Progress, or Resolved.
+* **Resolved By** (`resolved_by`, text, optional): The person or crew who resolved the issue, once it is resolved.
+* **Issue Priority** (`issue_priority`, select_one, required): Urgency of the issue: Low, Medium, or High.
+* **Maintenance Status** (`maintenance_status`, select_one, required): Maintenance state: Not Scheduled, Scheduled, In Progress, or Done.
+* **Maintenance Date** (`maintenance_date`, date, optional): When maintenance is scheduled or was completed.
+* **Maintenance Description** (`maintenance_description`, note, optional): The maintenance work performed or planned.
+* **Inspection Date** (`inspection_date`, date, optional): When the turbine was inspected.
+* **Inspector Name** (`inspector_name`, text, optional): Who performed the inspection.
+* **Inspection Notes** (`inspection_notes`, note, optional): Findings from the inspection, including anything needing follow-up.
+
+## Before publishing
+This log supports internal condition monitoring — it is not a substitute for certified engineering inspections or the safety and compliance checks required by your wind farm's operating procedures, and it should not be described as such to anyone. Before going live, confirm with your operations team which turbine statuses and issue types your site actually uses so the log matches your maintenance workflow, and decide who is allowed to edit the record once an entry is saved. Keep the log accurate and dated, because it may be reviewed during maintenance planning or incident follow-up; if your site is subject to regulatory reporting for turbine condition or safety, verify with your compliance team whether this log satisfies any of those requirements before relying on it.

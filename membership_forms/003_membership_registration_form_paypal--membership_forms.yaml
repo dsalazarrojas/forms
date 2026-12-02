@@ -4,92 +4,115 @@ inputSchema:
     title: Membership Registration Form PayPal
     pages:
     - id: 1
-      name: name
-      label: Membership Name
-      hint: null
+      name: member_first_name
+      label: First Name
+      hint: Enter your first name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: address
-      label: Address
-      hint: null
+      name: member_last_name
+      label: Last Name
+      hint: Enter your last name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: member_email
+      label: Email Address
+      hint: Enter the email address associated with your PayPal account, so your payment can be matched to this registration.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: member_phone
+      label: Phone Number
+      hint: Enter a phone number the membership team can use to reach you about your registration.
       type: text
       options: []
       required: false
     - id: 5
-      name: occupation
-      label: Occupation
-      hint: null
+      name: mailing_address
+      label: Mailing Address
+      hint: Enter your street address for membership correspondence such as renewal notices.
       type: text
       options: []
       required: false
     - id: 6
-      name: skills
-      label: Special Skills
-      hint: null
+      name: city
+      label: City
+      hint: Enter the city of your mailing address.
       type: text
       options: []
       required: false
     - id: 7
-      name: options
-      label: Options
-      hint: null
-      type: select_multiple
-      options:
-      - Professional Associate
-      - Student Associate
+      name: state_province
+      label: State or Province
+      hint: Enter the state or province of your mailing address.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: options_1
-      label: Membership Options
-      hint: null
-      type: select_one
-      options:
-      - Professional Associate
-      - Student Associate
+      name: zip_postal_code
+      label: ZIP or Postal Code
+      hint: Enter the postal code of your mailing address.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: payment
-      label: PayPal
-      hint: null
-      type: number
+      name: country
+      label: Country
+      hint: Enter the country where you reside.
+      type: text
       options: []
       required: false
     - id: 10
-      name: payment_1
-      label: Pay With PayPal
-      hint: null
+      name: membership_type
+      label: Membership Type
+      hint: Select the membership category you are applying for.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Professional Associate
+      - Student Associate
+      - Individual Member
+      - Corporate Member
+      required: true
     - id: 11
-      name: name
-      label: Name
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: membership_duration
+      label: Membership Duration
+      hint: Choose how long you want the membership to run.
+      type: select_one
+      options:
+      - One year
+      - Two years
+      - Lifetime
+      required: true
     - id: 12
-      name: payment
-      label: Payment
-      hint: null
-      type: note
+      name: occupation
+      label: Occupation
+      hint: Optional. Enter your current occupation so we can tailor member benefits.
+      type: text
       options: []
       required: false
+    - id: 13
+      name: special_skills
+      label: Special Skills or Interests
+      hint: Optional. List skills or interests you would be willing to share with the community.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: payment_method
+      label: Payment Method
+      hint: Confirm that you will pay the membership fee through PayPal after submitting this form.
+      type: select_one
+      options:
+      - PayPal
+      required: true
+    - id: 15
+      name: consent_note
+      label: Payment and Registration Agreement
+      hint: By submitting, you agree to the membership terms and confirm that the registration will be completed when your PayPal payment is received.
+      type: note
+      options: []
+      required: true

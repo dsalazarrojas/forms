@@ -1,188 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: customer_service_request_information_form
+    title: Customer Service Request Form
     pages:
     - id: 1
-      name: customer_service_request_information_form_first_page
-      label: First Page
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Full name of the person submitting the request.
       type: text
       options: []
       required: true
     - id: 2
-      name: customer_service_request_information_form_first_page_section_1
-      label: Customer Information
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Email where we should send updates about your request.
+      type: email
       options: []
       required: true
     - id: 3
-      name: customer_service_request_information_form_first_page_section_1_customer_name
-      label: Customer Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: customer_service_request_information_form_first_page_section_1_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: customer_service_request_information_form_second_page
-      label: Second Page
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Phone number where we can reach you if needed.
       type: text
       options: []
       required: false
-    - id: 6
-      name: customer_service_request_information_form_second_page_section_1
-      label: Problem Description
-      hint: null
+    - id: 4
+      name: company_name
+      label: Company Name
+      hint: Your company or organization, if applicable.
       type: text
       options: []
-      required: true
-    - id: 7
-      name: customer_service_request_information_form_second_page_section_1_problem_description
-      label: Customer Service Request Information Form Second Page Section 1 Problem
-        Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: customer_service_request_information_form_second_page_section_1_request_type
+      required: false
+    - id: 5
+      name: request_type
       label: Request Type
-      hint: null
+      hint: Category that best describes your request.
       type: select_one
       options:
       - Service Request
       - Order Inquiry
-      - Order Issue
+      - Order Issue or Return
+      - Technical Support
+      - General Question
+      required: true
+    - id: 6
+      name: priority
+      label: Priority
+      hint: How urgent is this request?
+      type: select_one
+      options:
+      - Low
+      - Normal
+      - High
+      - Urgent
+      required: false
+    - id: 7
+      name: subject
+      label: Subject
+      hint: Short summary of your request.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: description
+      label: Description
+      hint: Describe your request or issue in detail, including any order or reference numbers.
+      type: text
+      options: []
       required: true
     - id: 9
-      name: customer_service_request_information_form_second_page_section_1_request_category
-      label: Request Category
-      hint: null
-      type: select_multiple
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How would you like us to follow up?
+      type: select_one
       options:
-      - Service Request
-      - Order Inquiry
-      - Order Issue
-      required: true
+      - Email
+      - Phone
+      - Either
+      required: false
     - id: 10
-      name: customer_service_request_information_form_second_page_section_1_request_date
-      label: Request Date
-      hint: null
-      type: date
+      name: order_reference
+      label: Order or Reference Number
+      hint: Related order or ticket number if you have one.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: customer_service_request_information_form_second_page_section_1_request_time
-      label: Request Time
-      hint: null
-      type: time
+      name: attachment_note
+      label: Attachment Note
+      hint: If you have a file to share, describe it here and attach it through your usual support channel.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: customer_service_request_information_form_second_page_section_1_requester
-      label: Requester
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: customer_service_request_information_form_second_page_section_1_requester_email
-      label: Requester Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 14
-      name: customer_service_request_information_form_second_page_section_1_requester_phone
-      label: Requester Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: customer_service_request_information_form_second_page_section_1_requester_location
-      label: Requester Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: customer_service_request_information_form_second_page_section_1_requester_company
-      label: Requester Company
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: customer_service_request_information_form_second_page_section_2
-      label: Customer Service Request Information Form Second Page Section 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: customer_service_request_information_form_second_page_section_2_additional_comments
+      name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Anything else we should know to help with your request.
       type: text
       options: []
       required: false
-    - id: 19
-      name: customer_service_request_information_form_second_page_section_2_requester_additional_notes
-      label: Additional Notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: customer_service_request_information_form_second_page_section_2_requester_attachment
-      label: File Attachment
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 21
-      name: customer_service_request_information_form_second_page_section_2_requester_attachment2
-      label: File Attachment 2
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 22
-      name: customer_service_request_information_form_third_page
-      label: Third Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: customer_service_request_information_form_third_page_section_1
-      label: Service Request
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: customer_service_request_information_form_third_page_section_1_service_request
-      label: Customer Service Request Information Form Third Page Section 1 Service
-        Request
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: customer_service_request_information_form_third_page_section_1_service_request_description
-      label: Service Request Description
-      hint: null
-      type: text
-      options: []
-      required: true

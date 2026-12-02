@@ -1,32 +1,33 @@
-# customer_feedback_data_request_form - Help Guide
+# Customer Feedback Data Request Form — Help Guide
 
 ## Purpose
-This form is used to collect feedback from customers about their experience with our products and services.
+This form standardizes how teams and approved partners request extracts of the customer feedback we have collected. You specify the period, sources, format, and whether you need individual or aggregated responses; the data team reviews, approves, and delivers the extract. It exists so feedback data is shared deliberately — with a recorded purpose — instead of through ad hoc requests.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the Customer Feedback Form with a brief description of your experience with our product or service.
-2. Choose the rating and comment options that best reflect your feelings about our product or service.
-3. Provide any additional information you feel is relevant to your feedback.
-4. Enter your contact information, including your email address.
-5. Optionally, select the Likert scale options (e.g., "Good", "Fair", "Very Good", etc.) to indicate your satisfaction with our product or service.
+1. Fill in your name and work email so we know who owns the request.
+2. State clearly what you will use the data for and pick the period you need.
+3. Choose your sources (surveys, NPS, support ratings, public reviews) and preferred output format.
+4. Tell us whether anonymized data is sufficient — those requests are usually approved faster.
 
 ## Field-by-Field Explanation
-* **Customer Feedback Form** (`customer_feedback_form`, text, required): This field is where you can provide a brief description of your experience with our product or service.
-* **Additional Info** (`additional_info`, text, optional): If you have any additional information that you would like to share with us, you can enter it in this field.
-* **Product Rating** (`product_rating`, number, optional): Use this field to rate your satisfaction with our product on a scale of 1-5.
-* **Product Comment** (`product_comment`, text, optional): If you have any comments or suggestions about our product, enter them here.
-* **Service Rating** (`service_rating`, number, optional): Use this field to rate your satisfaction with our service on a scale of 1-5.
-* **Service Comment** (`service_comment`, text, optional): If you have any comments or suggestions about our service, enter them here.
-* **Contact Info** (`contact_info`, text, optional): Enter your contact information, including your email address.
-* **Email** (`email`, email, optional): Enter your email address.
-* **Feedback** (`feedback`, text, optional): This field is for any additional feedback you would like to provide.
-* **Rating (Likert Scale)** (`rating_likert_scale`, select_one, optional): Select the option that best represents your satisfaction with our product or service.
-* **Select Likert Scale** (`select_likert_scale`, select_multiple, optional): Select all options that apply to your experience with our product or service.
-* **Time** (`time`, time, optional): Enter the time you spent interacting with our product or service.
-* **Date** (`date`, date, optional): Enter the date you interacted with our product or service.
-* **Select Time** (`select_time`, select_one, optional): Select the option that best represents your experience with the time spent interacting with our product or service.
-* **Select Date** (`select_date`, select_multiple, optional): Select all options that apply to your experience with the date you interacted with our product or service.
-* **Note** (`note`, note, optional): Enter any additional notes or comments you would like to provide.
-* **Select Note** (`select_note`, select_multiple, optional): Select all options that apply to your experience with our product or service.
+
+* **What is your name?** (`requester_name`, text): Required. The accountable person for this request.
+* **What is your work email address?** (`requester_email`, email): Required. Where the extract is delivered.
+* **Which team or organization are you requesting this for?** (`department`, select_one): Marketing, product, support, executive reporting, or external partner.
+* **What will you use the feedback data for?** (`data_purpose`, text): Required. A clear purpose is what approvers check first.
+* **Start date for the feedback period** (`range_start`, date): First day of responses to include.
+* **End date for the feedback period** (`range_end`, date): Last day of responses to include.
+* **Which feedback sources do you need?** (`feedback_channels`, select_multiple): Any combination of our collected survey, NPS, ticket-rating, and review data.
+* **What output format do you need?** (`format_needed`, select_one): CSV, Excel workbook, summary report, or raw JSON.
+* **Do you need individual responses or aggregates?** (`aggregation_level`, select_one): Individual rows, weekly, or monthly rollups.
+* **Do you need identifiable customer details, or is anonymized data sufficient?** (`contact_data_needed`, select_one): Required. Anonymized requests clear review fastest.
+* **By what date do you need the data?** (`deadline`, date): Standard turnaround is five business days from approval.
+* **Any extra detail that would help us prepare the extract?** (`notes`, text): Filters or caveats worth knowing up front.
+
+## Before publishing
+
+- Decide who approves requests before this form goes live — submissions without a named approver and turnaround will pile up unanswered.
+- This form does not by itself authorize disclosure: identifiable data should only ship after your usual privacy or partner-agreement checks are done.
+- Do not use this form to answer individuals asking for their own personal data; direct them to your official data-access channel instead.
+- Keep delivery of extracts logged alongside these requests so future audits can see who received what.

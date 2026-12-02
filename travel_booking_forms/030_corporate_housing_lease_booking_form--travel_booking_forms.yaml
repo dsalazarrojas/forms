@@ -12,33 +12,92 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_housing_lease_booking_form
+    title: Corporate Housing Lease Booking Form
     pages:
     - id: 1
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the employee's full name as shown on their ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: travel_info
-      label: Travel Information
-      hint: null
-      type: text
+      name: email
+      label: Work Email
+      hint: Enter the work email for booking confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: reservation_info
-      label: Reservation Information
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the name of the company that is booking the housing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_info
-      label: Payment Information
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where the employee can be reached during the stay.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: check_in_date
+      label: Check-In Date
+      hint: Select the date the unit is needed.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: check_out_date
+      label: Check-Out Date
+      hint: Select the date the unit will be vacated.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: unit_type
+      label: Unit Type
+      hint: Select the type of unit needed.
+      type: select_one
+      options:
+      - Studio
+      - 1-Bedroom
+      - 2-Bedroom
+      - 3-Bedroom
+      - Penthouse
+      required: true
+    - id: 8
+      name: number_of_occupants
+      label: Number of Occupants
+      hint: Enter how many people will stay in the unit.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: special_requests
+      label: Special Requests
+      hint: Describe any special requests, such as parking, pet needs, or accessibility.
       type: text
       options: []
       required: false
+    - id: 10
+      name: billing_method
+      label: Billing Method
+      hint: Select how the company will be billed for the stay.
+      type: select_one
+      options:
+      - Company Invoice
+      - Credit Card
+      - Purchase Order
+      required: true
+    - id: 11
+      name: terms_accepted
+      label: Terms Accepted
+      hint: Confirm that you accept the lease terms for the unit. Select 'Yes' to submit the booking.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

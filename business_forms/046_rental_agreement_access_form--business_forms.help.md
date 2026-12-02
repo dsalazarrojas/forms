@@ -1,54 +1,47 @@
 # Rental Agreement Access Form - Help Guide
+
 ## Purpose
-The Rental Agreement Access Form is a document used to collect and record information related to rental agreements between landlords and tenants. This form ensures that all necessary information is gathered and documented to facilitate smooth communication and payment processing.
+Landlords, property managers, and tenants use this form to record the key terms of a residential rental agreement in one place. It collects both parties' contact details, the property and lease dates, the rent and payment terms, and a record of the signed agreement. The completed form gives both sides a shared reference for the agreement and supports follow-up like issuing the lease document and managing move-in and move-out.
 
 ## How To Complete This Form
-
-1. To complete this form, start by filling out the Tenant Info section, which includes fields for your name, email, and phone number.
-2. Next, enter the Property Info section, where you can provide details about the rental property, including its address and type (e.g., apartment, house, or duplex).
-3. Move on to the Agreement Date field, which is used to specify the date of the rental agreement.
-4. For the Move-In Date field, enter the date you plan to move into the rental property.
-5. The Move-Out Date field is used to specify the date you plan to move out of the rental property.
-6. In the Tenant Signature field, sign your name to confirm that you have read and agree to the terms of the rental agreement.
-7. The Landlord Signature field is used for the landlord or property owner to sign and confirm their acceptance of the terms.
-8. The Rent Amount field is used to specify the monthly rent you will pay.
-9. Choose the Rent Term from the options provided, which determines the length of the rental agreement.
-10. In the Payment Method field, select the payment method you will use to pay rent (e.g., credit card, bank transfer, or cash).
-11. Enter your Tenant Phone number and email address in the respective fields.
-12. Enter your Landlord Phone number and email address in the respective fields.
-13. Finally, provide the property address in the Tenant Address and Property Address fields.
-14. Specify the type of property you are renting (e.g., apartment, house, or duplex) in the Property Type field.
-15. Choose the rent frequency from the options provided (e.g., weekly, bi-weekly, or monthly).
-16. In the Move-in Requirements field, note any specific requirements or conditions for moving into the property.
-17. In the Move-out Requirements field, note any specific requirements or conditions for moving out of the property.
-18. In the Rent Frequency field, specify how often you will pay rent (e.g., weekly, bi-weekly, or monthly).
+1. Fill in the tenant's and landlord's contact details and the property address.
+2. Enter the agreement, move-in, and move-out dates along with the lease term.
+3. Record the rent amount, rent frequency, payment method, and any security deposit.
+4. Answer the included-features questions (utilities, parking, pets) and note move-in or move-out requirements.
+5. Both tenant and landlord type their names as electronic signatures before submitting.
 
 ## Field-by-Field Explanation
-
-* **Tenant Info**: Enter your name, email, and phone number to identify yourself as the tenant.
-* **Property Info**: Enter details about the rental property, including its address.
-* **Agreement Date**: Enter the date the rental agreement was signed.
-* **Move-In Date**: Enter the date you plan to move into the rental property.
-* **Move-Out Date**: Enter the date you plan to move out of the rental property.
-* **Tenant Signature**: Sign your name to confirm that you have read and agree to the terms of the rental agreement.
-* **Landlord Signature**: The landlord or property owner signs and confirms their acceptance of the terms.
-* **Rent Amount**: Enter the monthly rent you will pay.
-* **Rent Term**: Choose the length of the rental agreement from the options provided.
-* **Payment Method**: Select the method you will use to pay rent (e.g., credit card, bank transfer, or cash).
-* **Tenant Phone**: Enter your phone number.
-* **Tenant Email**: Enter your email address.
-* **Landlord Phone**: Enter the landlord's phone number.
-* **Landlord Email**: Enter the landlord's email address.
-* **Tenant Address**: Enter your address.
-* **Property Address**: Enter the property's address.
-* **Property Type**: Choose the type of property you are renting (e.g., apartment, house, or duplex).
-* **Rent Frequency**: Specify how often you will pay rent (e.g., weekly, bi-weekly, or monthly).
-* **Move-in Requirements**: Note any specific requirements or conditions for moving into the property.
-* **Move-out Requirements**: Note any specific requirements or conditions for moving out of the property.
-* **Rent Frequency**: Specify how often you will pay rent (e.g., weekly, bi-weekly, or monthly).
+* **Tenant Full Name** (`tenant_full_name`, text, required): The tenant's full legal name.
+* **Tenant Email** (`tenant_email`, email, required): Where agreement correspondence is sent.
+* **Tenant Phone** (`tenant_phone`, text, required): A phone number for the tenant.
+* **Tenant Address** (`tenant_address`, text, required): The tenant's current mailing address.
+* **Property Address** (`property_address`, text, required): The full address of the rented property.
+* **Property Type** (`property_type`, select, required): Whether it is an apartment, house, duplex, or condo.
+* **Agreement Date** (`agreement_date`, date, required): The date the agreement is signed.
+* **Move-In Date** (`move_in_date`, date, required): When the tenant takes possession.
+* **Move-Out Date** (`move_out_date`, date, optional): When the lease ends, if fixed-term.
+* **Lease Term** (`lease_term_months`, number, optional): Lease length in months.
+* **Monthly Rent Amount** (`rent_amount`, number, required): The rent amount per month.
+* **Rent Frequency** (`rent_frequency`, select, required): Whether rent is weekly, bi-weekly, or monthly.
+* **Payment Method** (`payment_method`, select, required): How rent is paid.
+* **Security Deposit** (`security_deposit_amount`, number, optional): Deposit required at move-in.
+* **Landlord Full Name** (`landlord_full_name`, text, required): The landlord or property manager.
+* **Landlord Email** (`landlord_email`, email, required): Contact email for the landlord.
+* **Landlord Phone** (`landlord_phone`, text, optional): Contact phone for the landlord.
+* **Utilities Included** (`utilities_included`, select, required): Whether utilities are included in rent.
+* **Parking Included** (`parking_included`, select, optional): Whether parking is included.
+* **Pets Allowed** (`pets_allowed`, select, optional): Whether pets are permitted.
+* **Move-In Requirements** (`move_in_requirements`, text, optional): Conditions to meet before moving in.
+* **Move-Out Requirements** (`move_out_requirements`, text, optional): Conditions to meet when moving out.
+* **Tenant Signature** (`tenant_signature`, text, required): Tenant's typed name as their signature.
+* **Landlord Signature** (`landlord_signature`, text, required): Landlord's typed name as their signature.
 
 ## Tips
+- Verify dates and rent amounts against the actual lease before submitting.
+- Both parties should review the completed form before signing.
+- Keep a copy of the submitted form for your records and reference in the lease.
 
-* Make sure to fill out all required fields accurately and completely.
-* Double-check your information before submitting the form.
-* Keep a copy of the rental agreement for your records.
+## Before publishing
+- This form records agreement terms but is not a legal document on its own; make clear it is a record-keeping tool, not a replacement for a professionally reviewed lease.
+- Do not imply that submitting this form makes the agreement legally binding or compliant with local landlord-tenant law; advise both parties to have the final lease reviewed by a qualified person.
+- If you collect payment details or financial amounts, store them securely and limit who can view the responses.

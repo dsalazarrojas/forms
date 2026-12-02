@@ -1,37 +1,27 @@
-# recycling_bin_requisition_form - Help Guide
+# Recycling Bin Requisition Form
 
 ## Purpose
-The "recycling_bin_requisition_form" is used to request a recycling bin for a specific business unit. The form allows you to select the business unit, provide contact information, and specify the date and quantity of the bin requested.
+
+This form lets staff request recycling bins for a specific business unit or location. It is used by office managers, facilities coordinators, or employees who need bins for a workplace, warehouse floor, or retail site. It collects who is requesting, which unit needs service, what type and quantity of bins is needed, and when and where they should be delivered.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. **Select the business unit**: Choose the correct business unit from the dropdown list. This will ensure that the request is directed to the right team.
-2. **Provide contact information**: Fill out the "contact_name", "contact_email", and "contact_phone" fields with your name, email address, and phone number. This is the best way to get in touch with you.
-3. **Specify the date and quantity**: Enter the "date_ordered" and "quantity_ordered" fields with the desired date and number of recycling bins you need.
-4. **Add any additional notes or comments**: Use the "notes" field to provide any additional context or details about your request.
-5. **Save your changes**: Click "submit" to send your form.
+Select the business unit or location that needs bins and identify the contact who will receive them. Choose the bin type and enter the number of bins needed along with the date you need them by. Add delivery location details such as floor or dock, include any access notes, and submit.
 
 ## Field-by-Field Explanation
 
-* **Select Business Unit**: `select_business_unit` (select_one, required)
-	+ Select the specific business unit for which you are requesting a recycling bin.
-* **Contact Name**: `contact_name` (text, required: false)
-	+ Enter your name as the point of contact for this request.
-* **Contact Email**: `contact_email` (email, required: false)
-	+ Enter your email address so that we can get in touch with you.
-* **Contact Phone**: `contact_phone` (text, required: false)
-	+ Enter your phone number so that we can contact you if needed.
-* **Date Ordered**: `date_ordered` (date, required: false)
-	+ Enter the date you need the recycling bin by.
-* **Quantity Ordered**: `quantity_ordered` (number, required: false)
-	+ Enter the number of recycling bins you need.
-* **Notes**: `notes` (note, required: false)
-	+ Add any additional information about your request.
-* **Comments**: `comments` (text, required: false)
-	+ Add any additional comments or details about your request.
- 
+* **Business Unit or Location**: The site or department that will receive the bins. Choose Other only if your location is not listed and clarify in the notes.
+* **Contact Name / Email / Phone**: Person facilities should contact about delivery. All three are required for scheduling.
+* **Bin Type**: General Recycling, Paper and Cardboard, Plastics, Organic and Food Waste, or Mixed Recycling.
+* **Quantity Needed**: Number of bins. Enter a whole number.
+* **Date Needed**: Deadline for delivery. Submit earlier if you have site-access restrictions.
+* **Delivery Location Details**: Building, entrance, or room specifics so the delivery is not delayed.
+* **Additional Notes**: Access hours, storage constraints, or issues with existing bins.
+
+## Before publishing
+
+Confirm that the business unit and bin type options match what your facilities or waste vendor actually stocks — remove or rename any option you do not offer. Make clear that submission is a request, not a guaranteed delivery on that date, and that final timing depends on inventory and vendor schedules. Keep contact details visible only to the fulfillment team. If bins relate to regulated waste streams in your jurisdiction, include your waste-separation guidance alongside the form instead of implying that the form itself ensures compliance.
+
 ## Tips
-* Make sure to select the correct business unit to ensure the request is directed to the right team.
-* Enter accurate contact information so that we can get in touch with you.
-* Specify the date and quantity of recycling bins you need to ensure timely delivery.
+
+* If you are unsure which bin type to choose, describe the material you plan to collect in the notes and facilities will match it to the right stream.

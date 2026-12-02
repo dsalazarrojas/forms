@@ -4,99 +4,89 @@ inputSchema:
     title: Patient Reactivation Survey
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
+      name: patient_name
+      label: Patient Name
+      hint: Your name, so we can match your responses to your record. Optional.
+      type: text
       options: []
       required: false
     - id: 2
-      name: patient_feedback
-      label: Patient Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: retention_issue
-      label: Retention Issues
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: outreach_support
-      label: Outreach Support
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: email
       label: Email
-      hint: null
+      hint: Your email address, if you are happy for us to follow up about rebooking.
       type: email
       options: []
       required: false
-    - id: 7
+    - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: Your phone number, if you prefer to be contacted that way.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: last_visit
+      label: Last Visit
+      hint: Roughly how long it has been since your last visit with us.
+      type: select_one
+      options:
+      - Within the last 3 months
+      - 3 to 6 months ago
+      - 6 to 12 months ago
+      - More than a year ago
+      required: false
+    - id: 5
+      name: reason_for_gap
+      label: Reason You Have Not Visited Recently
+      hint: Why you have not visited recently. Select all that apply; being honest helps us improve.
+      type: select_multiple
+      options:
+      - Scheduling was difficult
+      - Cost or insurance concerns
+      - Moved to a new location
+      - I no longer need care
+      - I was unhappy with a previous visit
+      - Health concerns kept me away
+      - Other
+      required: true
+    - id: 6
+      name: reason_other
+      label: Other Reason
+      hint: If you selected Other above, tell us more here.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: feedback
+      label: Feedback
+      hint: Optional comments about your experience with our practice, or anything we could do better.
       type: text
       options: []
       required: false
     - id: 8
-      name: reactivation_plan
-      label: Reactivation Plan
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: follow_up
-      label: Follow Up
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: next_steps
-      label: Next Steps
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: closing
-      label: Closing
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: reactivation_survey_completion
-      label: Reactivation Survey Completion
-      hint: null
+      name: would_rebook
+      label: Would You Like to Rebook?
+      hint: Whether you would like to schedule an appointment with us.
       type: select_one
       options:
       - 'Yes'
+      - Not sure yet
       - 'No'
+      required: true
+    - id: 9
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How you would like us to reach you about rebooking.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Text message
+      required: false
+    - id: 10
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you want us to know.
+      type: text
+      options: []
       required: false

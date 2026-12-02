@@ -1,81 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: tire_repair_service_referral_form
+    title: Tire Repair Service Referral Form
     pages:
     - id: 1
-      name: form_info
-      label: Form Information
-      hint: null
-      type: text
+      name: referral_intro
+      label: Tire Repair Referral
+      hint: Refer a customer for tire repair — we will contact them to schedule service.
+      type: note
       options: []
       required: false
     - id: 2
-      name: client_info
-      label: Client Information
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: referring_name
+      label: Your Name
+      hint: Full name of the person making the referral.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: referring_business
+      label: Referring Business or Organization
+      hint: Shop, fleet, or organization you represent, if any.
       type: text
       options: []
       required: false
     - id: 4
-      name: lead_info
-      label: Lead Information
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: client_name
+      label: Customer Name
+      hint: Name of the customer who needs tire service.
+      type: text
+      options: []
       required: true
     - id: 5
-      name: date_of_visit
-      label: Date of Visit
-      hint: MM/dd/yyyy
-      type: date
+      name: client_phone
+      label: Customer Phone
+      hint: Best number to reach the customer, for example 555-123-4567.
+      type: text
       options: []
       required: true
     - id: 6
-      name: time_of_visit
-      label: Time of Visit
-      hint: null
-      type: time
+      name: client_email
+      label: Customer Email
+      hint: Email where the shop can send appointment details.
+      type: email
       options: []
-      required: true
+      required: false
     - id: 7
-      name: phone_number
-      label: Phone Number
-      hint: 123-123-1234
+      name: vehicle_info
+      label: Vehicle and Tire Information
+      hint: Year, make, model, and which tire or tires need attention.
       type: text
       options: []
       required: true
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 9
-      name: lead_status
-      label: Lead Status
-      hint: null
+      name: service_needed
+      label: Service Needed
+      hint: Select the service that best matches the issue.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Puncture Repair
+      - Replacement Needed
+      - Rotation and Balancing
+      - Pressure Check and Inflation
+      - Sidewall Damage Assessment
+      - Other — Describe in Notes
       required: true
+    - id: 9
+      name: urgency
+      label: Urgency
+      hint: How soon the customer needs service.
+      type: select_one
+      options:
+      - Same Day — Vehicle Not Drivable
+      - Within 2 Days
+      - Within a Week
+      - Flexible
+      required: false
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: preferred_shop
+      label: Preferred Shop Location
+      hint: Shop or area the customer prefers, if known.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: referral_notes
+      label: Additional Notes
+      hint: Any details about damage, prior attempts, or customer preferences.
+      type: text
       options: []
       required: false

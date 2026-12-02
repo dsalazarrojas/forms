@@ -12,30 +12,38 @@
 inputSchema:
   type: object
   properties:
-    title: general_health_survey
+    title: General Health Survey
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
-      type: text
-      options: []
+      name: age_group
+      label: Age Range
+      hint: Select your age range.
+      type: select_one
+      options:
+      - Under 18
+      - 18-34
+      - 35-49
+      - 50-64
+      - 65 or older
       required: false
     - id: 2
       name: health_habits
       label: Health Habits
-      hint: null
+      hint: Select the habits that apply to you.
       type: select_multiple
       options:
       - Smoking
-      - Exercise
-      - Healthy Eating
+      - Regular exercise
+      - Healthy eating
+      - Adequate sleep
+      - Limited alcohol
+      - None of these
       required: false
     - id: 3
-      name: health_habits
-      label: Sleep Patterns
-      hint: null
-      type: select_multiple
+      name: sleep_pattern
+      label: Typical Nightly Sleep
+      hint: Select your typical amount of sleep each night.
+      type: select_one
       options:
       - Less than 6 hours
       - 6-8 hours
@@ -45,127 +53,81 @@ inputSchema:
     - id: 4
       name: medical_conditions
       label: Medical Conditions
-      hint: null
+      hint: Select any conditions you have been diagnosed with.
       type: select_multiple
       options:
       - Diabetes
       - Hypertension
       - Asthma
+      - None of these
       required: false
     - id: 5
       name: medications
-      label: Medications
-      hint: null
+      label: Current Medications
+      hint: List any medications you currently take.
       type: text
       options: []
       required: false
     - id: 6
       name: allergies
       label: Allergies
-      hint: null
+      hint: List any known allergies.
       type: text
       options: []
       required: false
     - id: 7
-      name: medical_tests
-      label: Medical Tests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: medical_procedure
-      label: Medical Procedure
-      hint: null
+      name: had_surgery
+      label: Previous Surgery or Procedure
+      hint: Have you had a surgery or medical procedure?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 8
+      name: recent_test
+      label: Recent Medical Test
+      hint: Have you had a medical test in the past year?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 9
-      name: medical_procedure_details
-      label: Medical Procedure Details
-      hint: null
-      type: text
+      name: test_or_procedure_details
+      label: Test or Procedure Details
+      hint: If you answered yes to either question above, briefly describe the test or procedure and any follow-up.
+      type: note
       options: []
       required: false
     - id: 10
-      name: medical_procedure_type
-      label: Medical Procedure Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: medical_procedure_side_effects
-      label: Medical Procedure Side Effects
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: medical_procedure_outcome
-      label: Medical Procedure Outcome
-      hint: null
+      name: current_symptoms
+      label: Current Symptoms
+      hint: Select any symptoms you are currently experiencing.
       type: select_multiple
       options:
+      - None
+      - Fatigue
+      - Pain
+      - Fever
+      - Cough
+      - Other
+      required: false
+    - id: 11
+      name: overall_health
+      label: Overall Health Rating
+      hint: How would you rate your overall health?
+      type: select_one
+      options:
+      - Excellent
       - Good
       - Fair
       - Poor
       required: false
-    - id: 13
-      name: medical_procedure_outcome_comments
-      label: Medical Procedure Outcome Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: medical_procedure_further_info
-      label: Medical Procedure Further Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: medical_procedure_follow_up
-      label: Medical Procedure Follow Up
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: medical_test_results
-      label: Medical Test Results
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: medical_test_results_details
-      label: Medical Test Results Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: medical_test_results_comments
-      label: Medical Test Results Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: medical_test_results_follow_up
-      label: Medical Test Results Follow Up
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: other_medical_tests
-      label: Other Medical Tests
-      hint: null
-      type: text
+    - id: 12
+      name: comments
+      label: Additional Comments
+      hint: Anything else you would like to share about your health.
+      type: note
       options: []
       required: false

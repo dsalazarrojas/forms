@@ -1,43 +1,63 @@
 # Capital Investment Declaration Form - Help Guide
 ## Purpose
-The Capital Investment Declaration Form is designed to collect information about your investments for financial assessment and compliance purposes. It is essential to provide accurate and complete information to ensure that your declaration is processed correctly.
+
+This form collects a declaration of your capital investments for financial assessment and compliance purposes. It gathers identifying information about the declarant, a summary of total investments and the period covered, details of individual holdings, the sources of funds, and any returns received. Businesses and individuals use it when they need a structured, signed record of their investment positions, for example for financial reporting or compliance review. Complete it accurately, because you will be asked to certify that the information is true and complete before submitting.
 
 ## How To Complete This Form
 
-### Page 1: Introduction
-This page provides a brief overview of the form and its purpose. Please read it carefully before proceeding.
+1. Fill in your identifying information (name, tax ID, entity type, and contact details) in the Declarant Information section.
+2. Enter the total dollar amount of your investments and the reporting period they cover in the Investment Summary and Investment Period sections.
+3. Optionally break down your largest individual investments in the Investment Details section, then select every source of funds that applies.
+4. If you hold foreign investments, answer "Yes" and describe them. Report any returns in the Investment Returns section.
+5. Review the entire form, then confirm the certification statement to submit.
 
-### Page 2: Declarant Information
-- **First Name** (`first_name`, `text`, required): Enter your first name as it is written on your identification documents.
-- **Last Name** (`last_name`, `text`, required): Enter your last name as it is written on your identification documents.
-- **Tax ID or SSN** (`tax_id`, `text`, required): Enter your tax identification number or social security number as it is written on your identification documents.
-- **Email Address** (`email_address`, `email`, required): Enter your email address where you can be contacted for any further inquiries.
-- **Phone Number** (`phone_number`, `text`, required): Enter your contact phone number where you can be reached for any further inquiries.
+## Field-by-Field Explanation
 
-### Page 3: Investment Details
-- **Entity Type** (`entity_type`, `select_one`, required): Select the type of entity you are declaring for (Individual, Partnership, Corporation, LLC, Trust, or Other).
-- **Declaration Date** (`declaration_date`, `date`, required): Enter the date of the declaration.
-- **Tax Year** (`tax_year`, `text`, required): Enter the year for which the declaration is being made.
-- **Business Address** (`business_address`, `text`, required): Enter your business address if applicable.
+* **Introductory statement**: Explains that this declaration is collected for financial assessment and compliance purposes.
+* **Declarant Information** (section): Your identifying details.
+  * **First Name**: Your first name as shown on your identification documents.
+  * **Last Name**: Your last name as shown on your identification documents.
+  * **Tax ID or SSN**: Your tax identification number or Social Security number.
+  * **Entity Type**: Whether you declare as an Individual, Partnership, Corporation, LLC, Trust, or Other.
+  * **Email Address**: Where you can be contacted with follow-up questions.
+  * **Phone Number**: A phone number where you can be reached.
+  * **Declaration Date**: Today's date — when the declaration is made.
+  * **Tax Year**: The year this declaration covers.
+  * **Business Address**: The business address listed on the declaration.
+* **Investment Summary** (section): Overall figures.
+  * **Total Capital Investments**: The total dollar amount of all your capital investments.
+  * **Number of Individual Investments**: The total count of separate investments you hold.
+* **Investment Period** (section): The reporting period.
+  * **Investment Period Start**: The date the reporting period begins.
+  * **Investment Period End**: The date the reporting period ends.
+* **Investment Details** (section): Optional breakdown of your two largest investments.
+  * **Investment 1 / Investment 2 – Type**: What each investment is (stock, bond, real estate, business interest, cryptocurrency, mutual fund, or other).
+  * **Investment 1 / Investment 2 – Description**: A short description so the investment can be identified.
+  * **Investment 1 / Investment 2 – Amount**: The dollar amount invested.
+  * **Investment 1 / Investment 2 – Date**: When the investment was made.
+* **Source of Funds** (section): Where the money came from.
+  * **Source of Investment Funds**: Select all sources that apply (personal savings, business income, loan, inheritance, gift, refinancing, or other).
+  * **Any Foreign Investments?**: Answer "Yes" if you hold investments outside your home country.
+  * **Foreign Investment Details**: If you answered "Yes", describe your foreign investments.
+* **Investment Returns** (section): Income from your investments.
+  * **Total Investment Returns**: The total of any dividends, interest, and gains received during the period.
+  * **Type of Returns**: Select all types received, or "No returns".
+* **Financial Impact** (section): The effect on your business.
+  * **Impact on Business Operations**: How your investments affect your business, if at all.
+  * **Risk Assessment**: Your own assessment of the overall risk level of your portfolio (low to very high).
+* **Certification**: The statement confirming that all information provided is accurate and complete. Select "Yes, I confirm" to submit.
 
-### Page 4: Investment Summary
-- **Total Capital Investments** (`total_investments`, `number`, required): Enter the total dollar amount invested.
-- **Number of Individual Investments** (`number_of_investments`, `number`, required): Enter the count of investments made.
-- **Investment Period Start** (`investment_start_date`, `date`, required): Enter the start date of the investment period.
-- **Investment Period End** (`investment_end_date`, `date`, required): Enter the end date of the investment period.
+## Before Publishing
 
-### Page 5: Source of Funds
-- **Source of Investment Funds** (`funds_source`, `select_multiple`, required): Select all applicable sources of funds (Personal savings, Business income, Loan, Inheritance, Gift, Refinancing, Other).
-- **Any Foreign Investments?** (`foreign_investment`, `select_one`, required): Select 'Yes' if you have foreign investments, and 'No' otherwise.
-- **Foreign Investment Details** (`foreign_details`, `text`, required if 'Yes' is selected): If you selected 'Yes' for foreign investments, provide details about them.
-- **Total Investment Returns** (`total_returns`, `number`, required if 'Yes' is selected): Enter the total returns from foreign investments.
-- **Type of Returns** (`return_type`, `select_multiple`, required if 'Yes' is selected): Select all applicable types of returns (Dividends, Interest, Capital gains, Rental income, Other, No returns).
-- **Financial Impact** (`impact_on_business`, `text`, required if 'Yes' is selected): Describe the financial impact on your business operations if 'Yes' is selected.
+- This form collects sensitive personal and financial information (tax ID, Social Security number, investment holdings, sources of funds). Ensure you are legally permitted to collect it and that you have a secure storage and access policy before going live.
+- Do not describe the form as meeting any specific regulatory, tax, or securities-filing requirement on its own. This template is not legal, tax, or financial advice — a submission may need to be reviewed and accepted by your organization's compliance or legal team, and additional documentation may be required.
+- Consider whether the two individual-investment detail slots are enough for your declarants; if they commonly hold more, add additional investment slots or a free-text list before publishing.
+- Make the foreign-investment question relevant to your audience, and be ready to follow up when a declarant answers "Yes", since that may trigger additional reporting requirements you must handle.
+- Keep declarations for the retention period required by your own policies and laws, and only share them with staff who have a need to see them.
 
-### Page 6: Risk Assessment
-- **Risk Assessment** (`risk_assessment`, `select_one`, required if 'Yes' is selected): Select the risk level of your investments (Low risk, Moderate risk, High risk, Very high risk).
+## Tips
 
-### Final Page: Confirmation
-- **I Certify that all information is accurate and complete** (`confirmation`, `select_one`, required): Confirm that all information provided is accurate and complete.
-
-Remember to review all pages carefully before submitting the form. If you are unsure about any field, please refer back to this guide for clarification.
+- Have your investment statements and tax records on hand before you start so the figures you enter are accurate.
+- The total in the Investment Summary should match the sum of the individual investments you list in the details section.
+- If you hold more than two investments, list the two largest and confirm the total covers all of them.
+- If you are unsure what to enter in a field, contact the person or office that sent you this form rather than guessing — it is a signed declaration.

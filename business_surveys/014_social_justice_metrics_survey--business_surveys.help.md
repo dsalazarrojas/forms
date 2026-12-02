@@ -1,122 +1,40 @@
-<thinking>
-
-This form is designed to collect data on social justice metrics, which are used to measure the level of inclusion and equity within an organization or community. The purpose of this form is to gather information on individual experiences, perceptions, and awareness of social justice issues, as well as their impact and actions taken to address these issues.
-
-The form is divided into several sections, each focusing on different aspects of social justice metrics. The sections include awareness of equity, experiences of equity, perceptions of equity, and metric-related questions.
-
-To complete this form, follow these steps:
-
-1. Answer each question to the best of your ability, providing as much detail as possible.
-2. Be honest and accurate in your responses.
-3. If you are unsure about any question, do not hesitate to ask for clarification or guidance.
-
-The following is a field-by-field explanation of each question:
-
-* **Awareness of Equity** (`awareness_of_equity`): This question asks about your level of awareness of social justice issues.
-* **Experiences of Equity** (`experiences_of_equity`): This question is about your personal experiences related to social justice.
-* **Perceptions of Equity** (`perceptions_of_equity`): This question explores your perceptions of social justice issues.
-* **Date** (`date`): This question asks for the date you are submitting this form.
-* **Time** (`time`): This question asks for the time you are submitting this form.
-* **Note** (`note`): This is a free-text field for any additional comments or notes.
-* **Email** (`email`): This question asks for your email address.
-* **Phone** (`phone`): This question asks for your phone number.
-* **Awareness of Inclusion** (`awareness_of_inclusion`): This question asks about your level of awareness of inclusion.
-* **Experiences of Inclusion** (`experiences_of_inclusion`): This question is about your personal experiences related to inclusion.
-* **Perceptions of Inclusion** (`perceptions_of_inclusion`): This question explores your perceptions of inclusion.
-* **Metric Awareness** (`metric_awareness`): This question asks about your level of awareness of social justice metrics.
-* **Metric Experiences** (`metric_experiences`): This question is about your personal experiences related to social justice metrics.
-* **Metric Inclusion** (`metric_inclusion`): This question asks about your level of awareness of inclusion metrics.
-* **Metric Equity** (`metric_equity`): This question asks about your level of awareness of equity metrics.
-* **Metric Inclusion Impact** (`metric_inclusion_impact`): This question explores the impact of inclusion metrics.
-* **Metric Equity Impact** (`metric_equity_impact`): This question asks about the impact of equity metrics.
-* **Metric Inclusion Actions** (`metric_inclusion_actions`): This question asks about actions taken to address inclusion metrics.
-* **Metric Equity Actions** (`metric_equity_actions`): This question asks about actions taken to address equity metrics.
-* **Metric Inclusion Strategies** (`metric_inclusion_strategies`): This question is about strategies used to address inclusion metrics.
-* **Metric Equity Strategies** (`metric_equity_strategies`): This question asks about strategies used to address equity metrics.
-* **Metric Actions** (`metric_actions`): This question asks about actions taken to address metrics.
-* **Metric Equity Impact** (`metric_equity_impact`): This question asks about the impact of equity metrics.
-* **Metric Inclusion Impact** (`metric_inclusion_impact`): This question explores the impact of inclusion metrics.
-* **Metric Inclusion Level** (`metric_inclusion_level`): This question asks about the level of inclusion metrics.
-
-Please note that some of these questions have multiple options to choose from, and you should select the one that best answers your response.
-
 # Social Justice Metrics Survey - Help Guide
-## Purpose
-The purpose of this form is to collect data on social justice metrics, which are used to measure the level of inclusion and equity within an organization or community.
-## How To Complete This Form
-To complete this form, follow the instructions above and answer each question to the best of your ability, providing as much detail as possible.
-## Field-by-Field Explanation
-* **Awareness of Equity**:
-	+ This question asks about your level of awareness of social justice issues.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Experiences of Equity**:
-	+ This question is about your personal experiences related to social justice.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Perceptions of Equity**:
-	+ This question explores your perceptions of social justice issues.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Date**:
-	+ This question asks for the date you are submitting this form.
-* **Time**:
-	+ This question asks for the time you are submitting this form.
-* **Note**:
-	+ This is a free-text field for any additional comments or notes.
-* **Email**:
-	+ This question asks for your email address.
-* **Phone**:
-	+ This question asks for your phone number.
-* **Awareness of Inclusion**:
-	+ This question asks about your level of awareness of inclusion.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Experiences of Inclusion**:
-	+ This question is about your personal experiences related to inclusion.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Perceptions of Inclusion**:
-	+ This question explores your perceptions of inclusion.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Awareness**:
-	+ This question asks about your level of awareness of social justice metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Experiences**:
-	+ This question is about your personal experiences related to social justice metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Inclusion**:
-	+ This question asks about your level of awareness of inclusion metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Equity**:
-	+ This question asks about your level of awareness of equity metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Inclusion Impact**:
-	+ This question explores the impact of inclusion metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Equity Impact**:
-	+ This question asks about the impact of equity metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Inclusion Actions**:
-	+ This question asks about actions taken to address inclusion metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Equity Actions**:
-	+ This question asks about actions taken to address equity metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Inclusion Strategies**:
-	+ This question is about strategies used to address inclusion metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Equity Strategies**:
-	+ This question asks about strategies used to address equity metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Actions**:
-	+ This question asks about actions taken to address metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Equity Impact**:
-	+ This question asks about the impact of equity metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Inclusion Impact**:
-	+ This question explores the impact of inclusion metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
-* **Metric Inclusion Level**:
-	+ This question asks about the level of inclusion metrics.
-	+ Answer to the best of your ability, providing as much detail as possible.
 
-# Tips
-* Please answer each question to the best of your ability, providing as much detail as possible.
-* If you are unsure about any question, do not hesitate to ask for clarification or guidance.
+## Purpose
+This survey measures people's awareness, experiences, and perceptions of equity and inclusion within an organization or community. It is completed voluntarily by employees, students, or community members, and the aggregated results help leaders understand where equity gaps exist and what to improve. The form collects the respondent's role, their answers to questions about equity and inclusion, any barriers they have observed, and optional suggestions or contact details.
+
+## How To Complete This Form
+1. Select the role that best describes you (employee, manager, student, community member, or other).
+2. (Optional) Enter your email only if you would like to be contacted about the survey results.
+3. Enter the date you are completing the survey.
+4. Answer the awareness, experience, and perception questions for equity and for inclusion, selecting the single option that best matches your view.
+5. Under Observed Barriers, select every barrier you have observed. If you have seen few or none, select that option.
+6. (Optional) Suggest actions that would improve equity and inclusion, and add any other comments.
+7. Review your answers before submitting. There are no right or wrong answers; respond based on your own experience.
+
+## Field-by-Field Explanation
+
+* **Respondent Role** (`respondent_role`, required): Select the role that best describes you:
+	+ Employee
+	+ Manager or supervisor
+	+ Student
+	+ Community member
+	+ Other
+* **Contact Email** (`respondent_email`, optional): Your email address, only if you want to be contacted about the results. Leaving it blank keeps your response anonymous.
+* **Response Date** (`response_date`, required): The date you are completing the survey.
+* **Awareness of Equity** (`awareness_equity`, required): How aware you are of equity issues in your organization or community, from "Not aware" to "Very aware".
+* **Experiences of Equity** (`experiences_equity`, required): How fairly you feel people are treated here, from "Very unfairly" to "Very fairly".
+* **Perceptions of Equity** (`perceptions_equity`, required): Whether you believe opportunities are distributed equitably here, on a "Strongly disagree" to "Strongly agree" scale.
+* **Awareness of Inclusion** (`awareness_inclusion`, required): How aware you are of inclusion issues here, from "Not aware" to "Very aware".
+* **Experiences of Inclusion** (`experiences_inclusion`, required): How included you feel as part of your team or community, from "Very excluded" to "Very included".
+* **Perceptions of Inclusion** (`perceptions_inclusion`, required): Whether you feel different voices are listened to here, on a "Strongly disagree" to "Strongly agree" scale.
+* **Observed Barriers** (`observed_barriers`, required): Select every barrier you have observed, such as unequal access to opportunities, biased decision-making, lack of representation, or harassment or exclusion. Select "Few or no barriers" or "None of these" if that matches your experience.
+* **Improvement Suggestions** (`improvement_suggestions`, optional): Actions you think would most improve equity and inclusion here.
+* **Additional Comments** (`additional_comments`, optional): Any other feedback you want to share.
+
+## Before Publishing
+- **Voluntary and confidential.** Make clear that participation is optional and that responses will be reported only in aggregate so that no individual can be identified. Do not use the results to single out or discipline anyone based on their answers.
+- **Keep identifying details optional.** Do not require email, name, or department, since collecting identifying information can discourage honest answers and creates additional privacy obligations.
+- **Sensitive personal data.** Responses about equity, inclusion, and observed barriers can be sensitive. Restrict access to the people who analyze the results, store responses securely, and delete or anonymize them once the analysis is complete, in line with your organization's data policy.
+- **No compliance claims.** This survey gathers opinions to guide improvement; it does not establish compliance with any equal-opportunity, anti-discrimination, or regulatory standard, and it should not be described as doing so.
+- **Provide support.** Because respondents may describe experiences of harassment or exclusion, tell people how to report concerns through the appropriate channels and where they can find support, in addition to this survey.

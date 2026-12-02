@@ -1,191 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_access_key_issue_request_form
+    title: Emergency Access Key Issue Request Form
     pages:
     - id: 1
-      name: organization_id
-      label: Organization ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Your full name, as shown on your employee record.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: email
       label: Email
-      hint: null
+      hint: Your work email address for follow-up about this request.
       type: email
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: A phone number where security can reach you about this issue.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: organization_id
+      label: Organization ID
+      hint: Your employee or organization ID, used to verify your identity.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: issue_date
-      label: Issue Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: issue_time
-      label: Issue Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: issue_details
-      label: Issue Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: issue_type
       label: Issue Type
-      hint: null
+      hint: Choose whether the key was lost, stolen, or damaged.
       type: select_one
       options:
       - Lost
       - Stolen
       - Damaged
-      required: false
-    - id: 10
-      name: issue_status
-      label: Issue Status
-      hint: null
-      type: select_multiple
-      options:
-      - Pending
-      - Resolved
-      - Closed
-      required: false
-    - id: 11
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - ChatJimmy
-      - Support Team
-      required: false
-    - id: 12
+      required: true
+    - id: 6
+      name: description
+      label: Description
+      hint: Describe what happened, including where and how the key was lost, stolen, or damaged.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: issue_date
+      label: Date Issue Occurred
+      hint: The date the key was lost, stolen, or damaged.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: issue_time
+      label: Time Issue Occurred
+      hint: The approximate time the issue occurred, if known.
+      type: time
+      options: []
+      required: true
+    - id: 9
       name: category
-      label: Category
-      hint: null
+      label: Key or Access Point Affected
+      hint: Which key or access point is affected, for example the main entrance or a storage room.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: email_subject
-      label: Email Subject
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: email_body
-      label: Email Body
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: submitted_by
-      label: Submitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submitted_at
-      label: Submitted Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: assigned_at
-      label: Assigned Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: due_date
-      label: Due Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
+      required: true
+    - id: 10
       name: issue_priority
       label: Issue Priority
-      hint: null
+      hint: How urgent the situation is, based on what the key opens.
       type: select_one
       options:
       - Low
       - Medium
       - High
-      required: false
-    - id: 21
+      required: true
+    - id: 11
       name: issue_priority_reason
-      label: Issue Priority Reason
-      hint: null
+      label: Priority Reason
+      hint: Why you chose this priority, for example which areas the key can access.
       type: text
       options: []
       required: false
-    - id: 22
-      name: comments
-      label: Comments
-      hint: null
-      type: text
+    - id: 12
+      name: issue_status
+      label: Resolution Status
+      hint: Set by security staff as the request is processed.
+      type: select_one
+      options:
+      - Pending
+      - Resolved
+      - Closed
+      required: false
+    - id: 13
+      name: assigned_to
+      label: Assigned To
+      hint: Set by staff to show which team is handling the request.
+      type: select_one
+      options:
+      - Security Team
+      - Facilities Team
+      - Support Team
+      required: false
+    - id: 14
+      name: assigned_at
+      label: Assigned Date
+      hint: Set by staff — the date the request was assigned.
+      type: date
       options: []
       required: false
-    - id: 23
-      name: submitted_to
-      label: Submitted To
-      hint: null
-      type: text
+    - id: 15
+      name: due_date
+      label: Due Date
+      hint: Set by staff — the date by which the replacement should be issued.
+      type: date
       options: []
       required: false
-    - id: 24
-      name: submitted_from
-      label: Submitted From
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
+    - id: 16
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Staff Notes
+      hint: Set by staff — notes about the replacement key and next steps.
+      type: text
       options: []
       required: false

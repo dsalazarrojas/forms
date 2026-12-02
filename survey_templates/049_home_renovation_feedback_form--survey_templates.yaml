@@ -1,96 +1,146 @@
 inputSchema:
   type: object
   properties:
-    title: home_renovation_feedback_form
+    title: Home Renovation Feedback Form
     pages:
     - id: 1
-      name: home_renovation_feedback
-      label: Home Renovation Feedback
-      hint: null
+      name: customer_name
+      label: Your name
+      hint: Optional — leave blank if you prefer not to share it.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
-      name: overall_experience
-      label: overall_experience
-      hint: How would you rate your overall experience?
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: true
+      name: contact_email
+      label: Email address
+      hint: Optional — we may reach out if you report an issue that needs follow-up.
+      type: email
+      options: []
+      required: false
     - id: 3
-      name: renovation_services
-      label: renovation_services
-      hint: Select all the services you received during your renovation project
+      name: project_type
+      label: What type of renovation work did you have done?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Kitchen
+      - Bathroom
+      - Whole-home renovation
+      - Basement or attic
+      - Roofing or exterior
+      - Flooring
+      - Painting
+      - Electrical
+      - Plumbing
+      - Other
       required: true
     - id: 4
-      name: communication
-      label: communication
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 5
-      name: communication
-      label: communication
-      hint: null
-      type: text
+      name: project_completed
+      label: When was the project completed?
+      hint: An approximate date is fine.
+      type: date
       options: []
       required: false
+    - id: 5
+      name: overall_experience
+      label: How would you rate your overall experience?
+      hint: Consider the whole project, from the first quote to the final walkthrough.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: true
     - id: 6
-      name: project_manager_name
-      label: project_manager_name
-      hint: null
-      type: text
-      options: []
+      name: quality_of_work
+      label: How would you rate the quality of the finished work?
+      hint: Think about workmanship, materials, and the finishing details.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
       required: true
     - id: 7
-      name: project_manager_email
-      label: project_manager_email
-      hint: null
-      type: text
-      options: []
+      name: communication_rating
+      label: How well did the team keep you informed during the project?
+      hint: Consider updates, responsiveness, and how questions were handled.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
       required: true
     - id: 8
-      name: project_manager_phone
-      label: project_manager_phone
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: schedule_rating
+      label: How well did the project stay on the planned schedule?
+      hint: Choose the option that matches the final timeline.
+      type: select_one
+      options:
+      - Finished early
+      - On time
+      - Slightly delayed
+      - Significantly delayed
+      required: false
     - id: 9
-      name: project_manager_comments
-      label: project_manager_comments
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: cleanliness_rating
+      label: How would you rate the cleanliness of the site during the project?
+      hint: Consider daily tidy-up and the state of the work area.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      required: false
     - id: 10
       name: project_manager_rating
-      label: project_manager_rating
-      hint: null
-      type: number
-      options: []
+      label: How would you rate your project manager?
+      hint: Choose "No project manager assigned" if you did not have one.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - No project manager assigned
       required: false
     - id: 11
-      name: project_manager_rating
-      label: project_manager_rating
-      hint: null
-      type: number
-      options: []
-      required: true
+      name: issues_encountered
+      label: Did you encounter any of the following issues?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Budget overruns
+      - Delays in work
+      - Communication gaps
+      - Defects or rework needed
+      - Cleanliness concerns
+      - Permit or inspection problems
+      - None
+      - Other
+      required: false
     - id: 12
-      name: project_manager_rating_scale
-      label: project_manager_rating_scale
-      hint: null
-      type: number
-      options: []
+      name: recommend_to_others
+      label: Would you recommend this company to others?
+      hint: This is the single most useful signal for future customers.
+      type: select_one
+      options:
+      - 'Yes, definitely'
+      - Probably
+      - Not sure
+      - 'No'
       required: true
+    - id: 13
+      name: comments
+      label: Tell us more about your experience
+      hint: Share what went well and what could improve, with examples if possible.
+      type: text
+      options: []
+      required: false

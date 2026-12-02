@@ -1,98 +1,147 @@
 inputSchema:
   type: object
   properties:
-    title: quick_release_steering_wheel_installation_checklist
+    title: Quick Release Steering Wheel Installation Checklist
     pages:
     - id: 1
-      name: vehicle_details
-      label: Vehicle Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: driver_license
-      label: driver_license
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: vehicle_year
-      label: vehicle_year
-      hint: null
+      label: Vehicle year
+      hint: "Model year of the vehicle receiving the quick-release hub."
       type: number
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 2
       name: vehicle_make_model
-      label: vehicle_make_model
-      hint: null
+      label: Vehicle make and model
+      hint: "As shown on the registration, including trim if known."
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: installed_by
+      label: Installed by
+      hint: "Name of the technician or installer doing the work."
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: installation_date
+      label: Installation date
+      hint: "The day the work was performed."
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: vehicle_year_makes
-      label: vehicle_year_makes
-      hint: null
-      type: select_one
-      options:
-      - Chevrolet
-      - Dodge
-      - Ford
-      required: false
+      name: kit_brand_part_number
+      label: Kit brand and part number
+      hint: "Exactly as printed on the box, so future troubleshooting starts from the right instructions."
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: steering_wheel_type
-      label: steering_wheel_type
-      hint: null
-      type: select_multiple
-      options:
-      - Power
-      - Manual
-      - Electric
-      required: false
-    - id: 7
-      name: release_type
-      label: release_type
-      hint: null
+      name: airbag_equipped
+      label: Is the stock wheel airbag equipped?
+      hint: "If yes, any airbag work belongs to a qualified technician following the factory service manual."
       type: select_one
       options:
-      - Mechanical
-      - Hydraulic
-      - Electronic
+      - 'Yes'
+      - 'No'
+      - Handled by qualified technician
+      required: true
+    - id: 7
+      name: stock_wheel_retained
+      label: Original wheel retained?
+      hint: "Confirms the stock wheel is stored and labeled so the car can be returned to stock later."
+      type: select_one
+      options:
+      - 'Yes — stored and labeled'
+      - 'No'
       required: false
     - id: 8
-      name: installation_notes
-      label: installation_notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: battery_disconnected
+      label: Battery disconnected before work?
+      hint: "Required before touching clock spring or horn wiring."
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable — no electrical work
+      required: true
     - id: 9
-      name: customer_signature
-      label: customer_signature
-      hint: null
+      name: hub_torque_used
+      label: Hub fastener torque used
+      hint: "The torque value applied to the hub retaining hardware, taken from the kit instructions."
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: mechanic_signature
-      label: mechanic_signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: horn_status
+      label: Horn connection status
+      hint: "Whether the horn was rewired and actually tested."
+      type: select_one
+      options:
+      - Wired and tested working
+      - Left unconnected
+      - No horn circuit in this kit
+      required: true
     - id: 11
-      name: completed_by
-      label: completed_by
-      hint: null
+      name: release_engagement_check
+      label: Release mechanism engagement check
+      hint: "Wheel must seat fully, lock positively, and release smoothly on button press."
+      type: select_one
+      options:
+      - Verified
+      - Failed verification
+      required: true
+    - id: 12
+      name: play_wobble_check
+      label: Play and wobble check
+      hint: "A firm pull on the installed wheel should show no movement or rocking."
+      type: select_one
+      options:
+      - Verified
+      - Failed verification
+      required: true
+    - id: 13
+      name: signal_cancellation_check
+      label: Turn signal self-cancellation check
+      hint: "Signals should still cancel on their own; some vehicles lose this with an aftermarket hub."
+      type: select_one
+      options:
+      - Verified
+      - Failed verification
+      - Not applicable on this vehicle
+      required: false
+    - id: 14
+      name: road_test_result
+      label: Road test result
+      hint: "A short low-speed drive confirming the wheel stays secure."
+      type: select_one
+      options:
+      - Completed without issues
+      - Issues found — noted below
+      - Not performed
+      required: true
+    - id: 15
+      name: road_test_notes
+      label: Road test notes
+      hint: "Anything felt or heard — play, clicking, an off-center wheel."
       type: text
       options: []
       required: false
-    - id: 12
-      name: date_completed
-      label: date_completed
-      hint: null
-      type: date
+    - id: 16
+      name: owner_briefed
+      label: Owner briefed on removal procedure?
+      hint: "Confirms the owner was walked through releasing, refitting, and the system's limits."
+      type: select_one
+      options:
+      - 'Yes'
+      - Owner not present
+      required: false
+    - id: 17
+      name: final_notes
+      label: Final notes
+      hint: "Deviations from the kit instructions, substitute parts, or follow-up needed."
+      type: text
       options: []
       required: false

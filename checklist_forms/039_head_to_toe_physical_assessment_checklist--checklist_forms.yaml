@@ -17,33 +17,32 @@ inputSchema:
     - id: 1
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Enter the full name of the person being assessed.
       type: text
       options: []
       required: false
     - id: 2
       name: date_of_assessment
-      label: Date Of Assessment
-      hint: null
+      label: Date of Assessment
+      hint: Select the date this head-to-toe assessment is performed.
       type: date
       options: []
       required: true
     - id: 3
       name: head
       label: Head
-      hint: null
+      hint: Select the type of headache or head symptom the patient reports, or None if they report no head symptoms.
       type: select_one
       options:
-      - Idiosyncratic
       - Headache
       - Migraine
-      - Cervicogenic
+      - Neck-related headache
       - None
       required: true
     - id: 4
       name: right_ear
       label: Right Ear
-      hint: null
+      hint: Select all symptoms present in the right ear, such as pain, fullness, or discharge.
       type: select_multiple
       options:
       - Pain
@@ -54,7 +53,7 @@ inputSchema:
     - id: 5
       name: left_ear
       label: Left Ear
-      hint: null
+      hint: Select all symptoms present in the left ear, such as pain, fullness, or discharge.
       type: select_multiple
       options:
       - Pain
@@ -65,7 +64,7 @@ inputSchema:
     - id: 6
       name: nose
       label: Nose
-      hint: null
+      hint: Select all symptoms present in the nose, such as pain, discharge, or fullness.
       type: select_multiple
       options:
       - Pain
@@ -76,7 +75,7 @@ inputSchema:
     - id: 7
       name: mouth
       label: Mouth
-      hint: null
+      hint: Select all symptoms present in the mouth, such as fullness, discharge, or difficulty swallowing.
       type: select_multiple
       options:
       - Fullness
@@ -87,7 +86,7 @@ inputSchema:
     - id: 8
       name: neck
       label: Neck
-      hint: null
+      hint: Select all symptoms present in the neck, such as pain, fullness, or discharge.
       type: select_multiple
       options:
       - Pain
@@ -96,31 +95,31 @@ inputSchema:
       - None
       required: true
     - id: 9
-      name: right_arm
-      label: Right Arm
-      hint: null
+      name: right_shoulder
+      label: Right Shoulder
+      hint: Select all symptoms present in the right shoulder, such as pain, weakness, or limited range of motion.
       type: select_multiple
       options:
       - Pain
       - Weakness
-      - Numbness
+      - Limited range of motion
       - None
       required: true
     - id: 10
-      name: left_arm
-      label: Left Arm
-      hint: null
+      name: left_shoulder
+      label: Left Shoulder
+      hint: Select all symptoms present in the left shoulder, such as pain, weakness, or limited range of motion.
       type: select_multiple
       options:
       - Pain
       - Weakness
-      - Numbness
+      - Limited range of motion
       - None
       required: true
     - id: 11
-      name: right_forearm
-      label: Right Forearm
-      hint: null
+      name: right_arm
+      label: Right Arm
+      hint: Select all symptoms present in the right upper arm, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -129,9 +128,9 @@ inputSchema:
       - None
       required: true
     - id: 12
-      name: left_forearm
-      label: Left Forearm
-      hint: null
+      name: left_arm
+      label: Left Arm
+      hint: Select all symptoms present in the left upper arm, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -140,9 +139,9 @@ inputSchema:
       - None
       required: true
     - id: 13
-      name: right_hand
-      label: Right Hand
-      hint: null
+      name: right_forearm
+      label: Right Forearm
+      hint: Select all symptoms present in the right forearm, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -151,9 +150,9 @@ inputSchema:
       - None
       required: true
     - id: 14
-      name: left_hand
-      label: Left Hand
-      hint: null
+      name: left_forearm
+      label: Left Forearm
+      hint: Select all symptoms present in the left forearm, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -162,29 +161,31 @@ inputSchema:
       - None
       required: true
     - id: 15
-      name: right_elbow
-      label: Right Elbow
-      hint: null
+      name: right_hand
+      label: Right Hand
+      hint: Select all symptoms present in the right hand, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
-      - Limited range of motion
+      - Weakness
+      - Numbness
       - None
       required: true
     - id: 16
-      name: left_elbow
-      label: Left Elbow
-      hint: null
+      name: left_hand
+      label: Left Hand
+      hint: Select all symptoms present in the left hand, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
-      - Limited range of motion
+      - Weakness
+      - Numbness
       - None
       required: true
     - id: 17
-      name: right_wrist
-      label: Right Wrist
-      hint: null
+      name: right_elbow
+      label: Right Elbow
+      hint: Select all symptoms present in the right elbow, such as pain or limited range of motion.
       type: select_multiple
       options:
       - Pain
@@ -192,9 +193,9 @@ inputSchema:
       - None
       required: true
     - id: 18
-      name: left_wrist
-      label: Left Wrist
-      hint: null
+      name: left_elbow
+      label: Left Elbow
+      hint: Select all symptoms present in the left elbow, such as pain or limited range of motion.
       type: select_multiple
       options:
       - Pain
@@ -202,31 +203,29 @@ inputSchema:
       - None
       required: true
     - id: 19
-      name: right_hand_function
-      label: Right Hand Function
-      hint: null
+      name: right_wrist
+      label: Right Wrist
+      hint: Select all symptoms present in the right wrist, such as pain or limited range of motion.
       type: select_multiple
       options:
       - Pain
-      - Weakness
-      - Numbness
+      - Limited range of motion
       - None
       required: true
     - id: 20
-      name: left_hand_function
-      label: Left Hand Function
-      hint: null
+      name: left_wrist
+      label: Left Wrist
+      hint: Select all symptoms present in the left wrist, such as pain or limited range of motion.
       type: select_multiple
       options:
       - Pain
-      - Weakness
-      - Numbness
+      - Limited range of motion
       - None
       required: true
     - id: 21
-      name: right_fingers
-      label: Right Fingers
-      hint: null
+      name: right_hand_function
+      label: Right Hand Function
+      hint: Select all functional symptoms in the right hand, such as pain, weakness, or numbness affecting use.
       type: select_multiple
       options:
       - Pain
@@ -235,9 +234,9 @@ inputSchema:
       - None
       required: true
     - id: 22
-      name: left_fingers
-      label: Left Fingers
-      hint: null
+      name: left_hand_function
+      label: Left Hand Function
+      hint: Select all functional symptoms in the left hand, such as pain, weakness, or numbness affecting use.
       type: select_multiple
       options:
       - Pain
@@ -246,9 +245,9 @@ inputSchema:
       - None
       required: true
     - id: 23
-      name: right_thumb
-      label: Right Thumb
-      hint: null
+      name: right_fingers
+      label: Right Fingers
+      hint: Select all symptoms present in the right fingers, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -257,9 +256,9 @@ inputSchema:
       - None
       required: true
     - id: 24
-      name: left_thumb
-      label: Left Thumb
-      hint: null
+      name: left_fingers
+      label: Left Fingers
+      hint: Select all symptoms present in the left fingers, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -268,9 +267,9 @@ inputSchema:
       - None
       required: true
     - id: 25
-      name: right_pinky
-      label: Right Pinky
-      hint: null
+      name: right_thumb
+      label: Right Thumb
+      hint: Select all symptoms present in the right thumb, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -279,9 +278,9 @@ inputSchema:
       - None
       required: true
     - id: 26
-      name: left_pinky
-      label: Left Pinky
-      hint: null
+      name: left_thumb
+      label: Left Thumb
+      hint: Select all symptoms present in the left thumb, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -290,9 +289,9 @@ inputSchema:
       - None
       required: true
     - id: 27
-      name: right_index
-      label: Right Index
-      hint: null
+      name: right_index_finger
+      label: Right Index Finger
+      hint: Select all symptoms present in the right index finger, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -301,9 +300,9 @@ inputSchema:
       - None
       required: true
     - id: 28
-      name: left_index
-      label: Left Index
-      hint: null
+      name: left_index_finger
+      label: Left Index Finger
+      hint: Select all symptoms present in the left index finger, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -312,9 +311,9 @@ inputSchema:
       - None
       required: true
     - id: 29
-      name: right_middle
-      label: Right Middle
-      hint: null
+      name: right_middle_finger
+      label: Right Middle Finger
+      hint: Select all symptoms present in the right middle finger, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -323,9 +322,9 @@ inputSchema:
       - None
       required: true
     - id: 30
-      name: left_middle
-      label: Left Middle
-      hint: null
+      name: left_middle_finger
+      label: Left Middle Finger
+      hint: Select all symptoms present in the left middle finger, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -334,9 +333,9 @@ inputSchema:
       - None
       required: true
     - id: 31
-      name: right_ring
-      label: Right Ring
-      hint: null
+      name: right_ring_finger
+      label: Right Ring Finger
+      hint: Select all symptoms present in the right ring finger, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -345,9 +344,9 @@ inputSchema:
       - None
       required: true
     - id: 32
-      name: left_ring
-      label: Left Ring
-      hint: null
+      name: left_ring_finger
+      label: Left Ring Finger
+      hint: Select all symptoms present in the left ring finger, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -356,9 +355,9 @@ inputSchema:
       - None
       required: true
     - id: 33
-      name: right_pinky
-      label: Right Pinky
-      hint: null
+      name: right_pinky_finger
+      label: Right Pinky Finger
+      hint: Select all symptoms present in the right little finger, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -367,9 +366,9 @@ inputSchema:
       - None
       required: true
     - id: 34
-      name: left_pinky
-      label: Left Pinky
-      hint: null
+      name: left_pinky_finger
+      label: Left Pinky Finger
+      hint: Select all symptoms present in the left little finger, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -380,7 +379,7 @@ inputSchema:
     - id: 35
       name: right_toes
       label: Right Toes
-      hint: null
+      hint: Select all symptoms present in the right toes, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -391,7 +390,7 @@ inputSchema:
     - id: 36
       name: left_toes
       label: Left Toes
-      hint: null
+      hint: Select all symptoms present in the left toes, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -402,7 +401,7 @@ inputSchema:
     - id: 37
       name: right_big_toe
       label: Right Big Toe
-      hint: null
+      hint: Select all symptoms present in the right big toe, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -413,7 +412,7 @@ inputSchema:
     - id: 38
       name: left_big_toe
       label: Left Big Toe
-      hint: null
+      hint: Select all symptoms present in the left big toe, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -424,7 +423,7 @@ inputSchema:
     - id: 39
       name: right_second_toe
       label: Right Second Toe
-      hint: null
+      hint: Select all symptoms present in the right second toe, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -435,7 +434,7 @@ inputSchema:
     - id: 40
       name: left_second_toe
       label: Left Second Toe
-      hint: null
+      hint: Select all symptoms present in the left second toe, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -446,7 +445,7 @@ inputSchema:
     - id: 41
       name: right_third_toe
       label: Right Third Toe
-      hint: null
+      hint: Select all symptoms present in the right third toe, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -457,7 +456,7 @@ inputSchema:
     - id: 42
       name: left_third_toe
       label: Left Third Toe
-      hint: null
+      hint: Select all symptoms present in the left third toe, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -468,7 +467,7 @@ inputSchema:
     - id: 43
       name: right_fourth_toe
       label: Right Fourth Toe
-      hint: null
+      hint: Select all symptoms present in the right fourth toe, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -479,7 +478,7 @@ inputSchema:
     - id: 44
       name: left_fourth_toe
       label: Left Fourth Toe
-      hint: null
+      hint: Select all symptoms present in the left fourth toe, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -490,7 +489,7 @@ inputSchema:
     - id: 45
       name: right_small_toe
       label: Right Small Toe
-      hint: null
+      hint: Select all symptoms present in the right little toe, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain
@@ -501,7 +500,7 @@ inputSchema:
     - id: 46
       name: left_small_toe
       label: Left Small Toe
-      hint: null
+      hint: Select all symptoms present in the left little toe, such as pain, weakness, or numbness.
       type: select_multiple
       options:
       - Pain

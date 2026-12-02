@@ -1,199 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: festival_publicity_collaboration_request_form
+    title: Festival Publicity Collaboration Request Form
     pages:
     - id: 1
-      name: festival_publicity_collaboration_request_form_first_page
-      label: festival_publicity_collaboration_request_form_first_page
-      hint: null
+      name: organization_name
+      label: Organization name
+      hint: Name of the company, brand, or group requesting collaboration with the festival.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: publicity_request
-      label: publicity_request
-      hint: null
+      name: contact_person
+      label: Contact person
+      hint: Name of the main person the festival team should talk to.
       type: text
       options: []
       required: true
     - id: 3
-      name: collaboration_request
-      label: collaboration_request
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact email
+      hint: Email address for the festival team to reply to.
+      type: email
       options: []
       required: true
     - id: 4
-      name: festival_publicity_collaboration_request_form_second_page
-      label: festival_publicity_collaboration_request_form_second_page
-      hint: null
+      name: contact_phone
+      label: Contact phone
+      hint: Phone number, in case email is not convenient.
       type: text
       options: []
       required: false
     - id: 5
-      name: media_type
-      label: media_type
-      hint: null
-      type: select_one
+      name: collaboration_type
+      label: Collaboration type
+      hint: Select every kind of collaboration you are proposing.
+      type: select_multiple
+      options:
+      - Sponsorship
+      - Media partnership
+      - Co-hosted event
+      - Cross-promotion
+      - In-kind support
+      - Press coverage
+      - Other
+      required: true
+    - id: 6
+      name: media_channels
+      label: Preferred media channels
+      hint: Select the media channels you are most interested in for publicity.
+      type: select_multiple
       options:
       - Radio
       - Online
       - Print
       - TV
-      - Social Media
+      - Social media
       - Press
       - Other
-      - None
-      required: true
-    - id: 6
-      name: media_outlets
-      label: media_outlets
-      hint: null
-      type: select_multiple
-      options:
-      - Social Media
-      - Local Press
-      - Radio
-      - Online
-      - Print
-      - Other
-      - None
       required: true
     - id: 7
-      name: festival_publicity_collaboration_request_form_third_page
-      label: festival_publicity_collaboration_request_form_third_page
-      hint: null
+      name: publicity_goal
+      label: Publicity goal
+      hint: What you hope to achieve through this collaboration, such as brand awareness or ticket promotion.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: collaboration_details
+      label: Collaboration details
+      hint: Specific ideas about timing, target audiences, or deliverables.
       type: text
       options: []
       required: false
-    - id: 8
-      name: collaboration_details
-      label: collaboration_details
-      hint: null
+    - id: 9
+      name: target_media_outlets
+      label: Target media outlets
+      hint: List the specific outlets where you would like coverage or placement.
       type: text
       options: []
-      required: true
-    - id: 9
-      name: publicity_request_status
-      label: publicity_request_status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Pending
-      - Completed
-      - Cancelled
-      required: true
+      required: false
     - id: 10
-      name: publicity_request_notes
-      label: publicity_request_notes
-      hint: null
-      type: note
+      name: response_deadline
+      label: Response deadline
+      hint: Date by which you need an answer from the festival team.
+      type: date
       options: []
       required: false
     - id: 11
-      name: collaboration_request_notes
-      label: collaboration_request_notes
-      hint: null
-      type: note
+      name: contribution_details
+      label: Budget or in-kind contribution
+      hint: Budget range, assets, or in-kind resources your organization can contribute. Leave blank if none.
+      type: text
       options: []
       required: false
     - id: 12
-      name: publicity_request_deadline
-      label: publicity_request_deadline
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: previous_partnership
+      label: Previous partnership
+      hint: Has your organization collaborated with the festival before?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: publicity_request_time
-      label: publicity_request_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: request_status
+      label: Request status
+      hint: Review status of this request, updated by festival staff.
+      type: select_one
+      options:
+      - New
+      - In review
+      - Accepted
+      - Declined
+      - On hold
+      required: true
     - id: 14
-      name: publicity_request_date
-      label: publicity_request_date
-      hint: null
-      type: date
+      name: internal_notes
+      label: Internal notes
+      hint: Notes for festival staff only, such as agreements made or follow-up actions.
+      type: text
       options: []
       required: false
     - id: 15
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 16
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: contact_person
-      label: contact_person
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: festival_publicity_collaboration_request_form_fourth_page
-      label: festival_publicity_collaboration_request_form_fourth_page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: collaboration_request_date
-      label: collaboration_request_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: publicity_request_time
-      label: publicity_request_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: publicity_request_date
-      label: publicity_request_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: contact_information
-      label: contact_information
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
       name: additional_comments
-      label: additional_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: festival_publicity_collaboration_request_form_fifth_page
-      label: festival_publicity_collaboration_request_form_fifth_page
-      hint: null
+      label: Additional comments
+      hint: Anything else the festival team should know about this request.
       type: text
       options: []
       required: false

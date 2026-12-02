@@ -12,232 +12,105 @@
 inputSchema:
   type: object
   properties:
-    title: electrical_commissioning_checklist
+    title: Electrical Commissioning Checklist
     pages:
     - id: 1
-      name: general_information
-      label: general_information
-      hint: null
+      name: project_name
+      label: Project name
+      hint: Enter the name of the project or site being commissioned.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: equipment_installed
-      label: equipment_installed
-      hint: What equipment is installed?
+      name: project_location
+      label: Project location
+      hint: Optional. Enter the site address or location.
       type: text
       options: []
       required: false
     - id: 3
-      name: commissioning_team
-      label: commissioning_team
-      hint: null
+      name: engineer_name
+      label: Commissioning engineer
+      hint: Enter the name of the engineer completing this checklist.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: commissioning_planning
-      label: commissioning_planning
-      hint: null
-      type: text
+      name: completion_date
+      label: Commissioning date
+      hint: Select the date the commissioning work was completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: pre_operation_checklist
-      label: pre_operation_checklist
-      hint: null
+      name: equipment_installed
+      label: Equipment installed
+      hint: List the electrical equipment installed as part of this project.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: electrical_systems_testing
-      label: electrical_systems_testing
-      hint: null
-      type: select_multiple
-      options:
-      - Test and commissioning of electrical systems
-      - Functional testing of electrical systems
-      - Test of electrical systems
-      - Test and functional testing of electrical systems
+      name: commissioning_team
+      label: Commissioning team members
+      hint: Optional. List the personnel involved in commissioning and their roles.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: control_systems_testing
-      label: electrical_systems_control_testing
-      hint: null
+      name: pre_operation_checks
+      label: Pre-operation checks completed
+      hint: Select each pre-operation check that has been completed.
       type: select_multiple
       options:
-      - Test and commissioning of electrical systems control systems
-      - Functional testing of control systems
-      - Test of control systems
-      - Test and functional testing of control systems
-      required: false
+      - Visual inspection completed
+      - Equipment tags and IDs verified
+      - Connections checked and torqued
+      - Protective device ratings verified
+      - Grounding and bonding verified
+      - Labeling and signage in place
+      required: true
     - id: 8
-      name: electrical_systems_testing
-      label: electrical_systems_testing
-      hint: null
+      name: testing_performed
+      label: Testing performed
+      hint: Select the commissioning tests that were carried out.
       type: select_multiple
       options:
-      - Test and commissioning of electrical systems
-      - Functional testing of electrical systems
-      - Test of electrical systems
-      - Test and functional testing of electrical systems
-      required: false
+      - Insulation resistance testing
+      - Continuity testing
+      - Operational and functional testing
+      - Protection relay testing
+      - Load testing
+      required: true
     - id: 9
-      name: electrical_systems_testing_2
-      label: electrical_systems_testing_2
-      hint: null
-      type: select_multiple
+      name: test_results
+      label: Overall test results
+      hint: Summarize whether the systems met the specified requirements.
+      type: select_one
       options:
-      - Test and commissioning of electrical systems
-      - Functional testing of electrical systems
-      - Test of electrical systems
-      - Test and functional testing of electrical systems
-      required: false
+      - Passed
+      - Passed with findings
+      - Failed
+      required: true
     - id: 10
-      name: test_and_inspection
-      label: test_and_inspection
-      hint: null
+      name: issues_found
+      label: Issues or deficiencies
+      hint: Optional. Describe any findings or deficiencies that still need attention.
       type: text
       options: []
       required: false
     - id: 11
-      name: testing_and_verification
-      label: testing_and_verification
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: documentation_submitted
+      label: Documentation submitted
+      hint: Confirm whether test reports and as-built documentation have been submitted.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 12
-      name: commissioning_documentation
-      label: commissioning_documentation
-      hint: null
+      name: signoff_name
+      label: Authorizing signoff
+      hint: Enter the name of the person authorizing the commissioning signoff.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: commissioning_certification
-      label: commissioning_certification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: commissioning_signoff
-      label: commissioning_signoff
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: commissioning_review
-      label: commissioning_review
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: commissioning_approval
-      label: commissioning_approval
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: testing_and_testing_1
-      label: testing_and_testing_1
-      hint: null
-      type: select_one
-      options:
-      - Test and commissioning of electrical systems
-      - Functional testing of electrical systems
-      - Test of electrical systems
-      - Test and functional testing of electrical systems
-      required: false
-    - id: 18
-      name: testing_and_testing_2
-      label: testing_and_testing_2
-      hint: null
-      type: select_one
-      options:
-      - Test and commissioning of electrical systems
-      - Functional testing of electrical systems
-      - Test of electrical systems
-      - Test and functional testing of electrical systems
-      required: false
-    - id: 19
-      name: testing_and_testing_3
-      label: testing_and_testing_3
-      hint: null
-      type: select_one
-      options:
-      - Test and commissioning of electrical systems
-      - Functional testing of electrical systems
-      - Test of electrical systems
-      - Test and functional testing of electrical systems
-      required: false
-    - id: 20
-      name: testing_and_testing_4
-      label: testing_and_testing_4
-      hint: null
-      type: select_one
-      options:
-      - Test and commissioning of electrical systems
-      - Functional testing of electrical systems
-      - Test of electrical systems
-      - Test and functional testing of electrical systems
-      required: false
-    - id: 21
-      name: testing_and_testing_5
-      label: testing_and_testing_5
-      hint: null
-      type: select_one
-      options:
-      - Test and commissioning of electrical systems
-      - Functional testing of electrical systems
-      - Test of electrical systems
-      - Test and functional testing of electrical systems
-      required: false
-    - id: 22
-      name: testing_and_testing_6
-      label: testing_and_testing_6
-      hint: null
-      type: select_one
-      options:
-      - Test and commissioning of electrical systems
-      - Functional testing of electrical systems
-      - Test of electrical systems
-      - Test and functional testing of electrical systems
-      required: false
-    - id: 23
-      name: testing_and_testing_7
-      label: testing_and_testing_7
-      hint: null
-      type: select_one
-      options:
-      - Test and commissioning of electrical systems
-      - Functional testing of electrical systems
-      - Test of electrical systems
-      - Test and functional testing of electrical systems
-      required: false
-    - id: 24
-      name: commissioning_planning_2
-      label: commissioning_planning_2
-      hint: null
-      type: select_one
-      options:
-      - Test and commissioning of electrical systems
-      - Functional testing of electrical systems
-      - Test of electrical systems
-      - Test and functional testing of electrical systems
-      required: false
-    - id: 25
-      name: commissioning_planning_3
-      label: commissioning_planning_3
-      hint: null
-      type: select_one
-      options:
-      - Test and commissioning of electrical systems
-      - Functional testing of electrical systems
-      - Test of electrical systems
-      - Test and functional testing of electrical systems
-      required: false
+      required: true

@@ -1,38 +1,36 @@
-# Network And Camera Deployment Survey - Help Guide
+# Network and Camera Deployment Survey - Help Guide
+
 ## Purpose
-This form is used to document and track site-specific information for network and camera deployments.
+
+This survey collects the site details a deployment team needs to plan and schedule network and camera installations. Facilities staff or site contacts use it to describe the location, where cameras should go, what network and cabling is available, and when the site is ready for installation. Responses let the team prepare the right equipment, estimate cable and labor, and coordinate access.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Ensure you have the necessary permissions and approvals before filling out this form.
-2. Select the site details and address.
-3. Answer the questions about camera type, network type, and other relevant information.
-4. Provide any necessary contact details for the site and camera administrator.
+1. Identify the site by name, address, and a contact who can provide access.
+2. Mark where cameras are needed and which camera and network types apply.
+3. Describe network speed, cable type, estimated cable length, and whether power is available at the camera locations.
+4. Provide a preferred installation date and any extra notes about the building or access.
 
 ## Field-by-Field Explanation
-* **Site Details** (site_details, text, not required): Enter a brief description of the site.
-* **Site Address** (site_address, text, not required): Enter the address of the site.
-* **Camera Location** (camera_location, select_one, not required): Choose 'Yes' if cameras are deployed at this site.
-* **Camera Type** (camera_type, select_multiple, not required): Select multiple types of cameras deployed at the site.
-* **Network Type** (network_type, select_multiple, not required): Select multiple types of networks connected at the site.
-* **Network Speed** (network_speed, select_one, not required): Choose the type of network speed at the site.
-* **Cable Type** (cable_type, select_multiple, not required): Select multiple types of cables used at the site.
-* **Cable Length** (cable_length, number, not required): Enter the length of the cable used at the site.
-* **Install Time** (install_time, time, not required): Enter the estimated time for installation.
-* **Install Date** (install_date, date, not required): Enter the date of installation.
-* **Notes** (notes, note, not required): Enter any additional comments or notes about the site.
-* **Contact Email** (email_contact, email, not required): Enter the contact email for the site.
-* **Contact Phone** (phone_contact, text, not required): Enter the contact phone number for the site.
-* **Site Contact** (site_contact, text, not required): Enter the contact name and email for the site.
-* **Site Manager** (site_manager, select_one, not required): Choose 'Yes' if a site manager is available.
-* **Facility Manager** (facility_manager, select_multiple, not required): Select multiple facility managers for the site.
-* **Network Admin** (network_admin, select_multiple, not required): Select multiple network administrators for the site.
-* **Cable Admin** (cable_admin, select_multiple, not required): Select multiple cable administrators for the site.
-* **Install Status** (install_status, select_multiple, not required): Select the installation status of the site.
-* **Comments** (comments, note, not required): Enter any comments about the site.
-* **Site Notes** (site_notes, note, not required): Enter any additional notes about the site.
-* **Camera Notes** (camera_notes, note, not required): Enter any additional notes about the cameras.
-* **Notes** (notes, note, not required): Enter any additional comments about the site.
-* **Comments** (comments, note, not required): Enter any comments about the site.
-* **Site Status** (site_status, select_multiple, not required): Select the status of the site.
+
+* **Site Name**: Building or location name as your organization refers to it.
+* **Site Address**: Full street address to route the installation crew.
+* **Site Contact Name**: The person who can unlock the site and answer on-site questions.
+* **Site Contact Email**: Email for the site contact; optional if phone is preferred.
+* **Site Contact Phone**: Phone for day-of-installation coordination.
+* **Where Will Cameras Be Installed?**: All areas where coverage is needed — select every location that applies.
+* **Camera Type Needed**: Kind of camera suited to each area (dome for lobbies, bullet for perimeters, etc.).
+* **Network Connection Type**: How cameras will connect — wired, wireless, fiber, or over the existing LAN.
+* **Available Network Speed**: Approximate bandwidth at the site, if known.
+* **Cable Type**: What cabling is already in place or planned.
+* **Estimated Total Cable Length**: Your best guess at total cable needed; used for materials planning.
+* **Planned Installation Date**: When the site will be ready for the crew.
+* **Power Availability at Camera Locations**: Whether outlets or PoE are already where cameras will mount.
+* **Additional Notes**: Access instructions, ceiling height, ladder needs, or other site specifics.
+
+## Before Publishing
+
+* **Confirm this is a planning survey, not a work order.** Responses are used to estimate scope and schedule a site walk; they do not automatically authorize purchasing, drilling, or network changes. State the approval step that follows.
+* **Coordinate privacy and signage before cameras go live.** Camera placement must follow your organization's privacy policy, local recording laws, and any required notices to occupants. Do not rely on this survey alone to clear a location for recording.
+* **Validate technical answers on site.** Speed, cable length, and power availability are self-reported estimates — have the deployment team verify them during a walkthrough before ordering equipment.
+* **Protect site contact data.** Address and access details are sensitive; restrict who can view responses and avoid sharing them outside the deployment team.

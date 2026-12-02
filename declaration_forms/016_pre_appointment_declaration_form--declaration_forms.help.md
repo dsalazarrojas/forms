@@ -1,54 +1,51 @@
-# pre_appointment_declaration_form - Help Guide
+# Pre Appointment Medical Declaration Form - Help Guide
+
 ## Purpose
-The pre-appointment declaration form is used to collect information from patients before an appointment. This form gathers details about the patient's medical history, travel history, symptoms, and other relevant information to help healthcare professionals prepare for the appointment.
+This form is a pre-appointment declaration that patients complete before their scheduled visit so their care team can prepare appropriately. It collects basic visit information, current symptoms, recent travel and contact history, and known medical conditions, medications, allergies, and devices. Clinical staff review the declaration before the appointment to identify anything that may affect how the visit should be conducted.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Enter your Patient ID, which is usually provided by your healthcare provider.
-2. Provide your name as it should be listed on your medical records.
-3. Enter the date of your appointment.
-4. Specify the time of your appointment.
-5. Describe any symptoms you are experiencing.
-6. Provide any travel history, including recent travels.
-7. List any contact history, including recent contacts with other people.
-8. Check if you have any known medical conditions.
-9. Select any current medications you are taking.
-10. Indicate any allergies you have.
-11. Choose any medical devices you use.
-12. List any medical conditions you may have but are not aware of.
-13. Select any contact preferences for your appointment.
-14. Indicate any travel restrictions you have.
-15. Describe any other symptoms you are experiencing.
-16. List any other medical history you may have.
-17. Describe any other medical devices you use.
-18. List any other symptoms you are experiencing.
-19. Describe any other contacts you have had recently.
-20. List any other medical history you may have.
+1. Enter your Patient ID and your full name as they appear on your medical records.
+2. Enter the date and time of your upcoming appointment.
+3. List any symptoms you are currently experiencing.
+4. Provide your recent travel and contact history if either applies to you.
+5. Answer whether you are currently taking any medications.
+6. State whether you have any known allergies.
+7. Indicate whether you use any medical devices.
+8. Select any medical conditions you have been diagnosed with.
+9. Choose how you prefer to be contacted about your appointment.
+10. Indicate whether you are under any travel or quarantine restrictions.
+11. List any other symptoms or provide medical details for anything you answered "Yes" to.
+12. Review your answers before submitting the declaration.
 
 ## Field-by-Field Explanation
 
-* **Patient ID** (`Patient ID`, text, required): Enter your unique Patient ID, usually provided by your healthcare provider.
-* **Patient Name** (`patient_name`, text, required): Enter your full name as you'd like it to be listed on your medical records.
-* **Appointment Date** (`appointment_date`, date, required): Enter the date of your appointment, usually provided by your healthcare provider.
-* **Appointment Time** (`appointment_time`, time, required): Enter the time of your appointment, usually provided by your healthcare provider.
-* **Symptoms** (`symptoms`, text, required): Describe any symptoms you are experiencing or have experienced recently.
-* **Travel History** (`travel_history`, text, required): List any travel you've had recently, including any destinations or locations you've visited.
-* **Contact History** (`contact_history`, text, required): List any recent contacts with other people, such as family members or friends.
-* **Medical Conditions** (`medical_conditions`, select_multiple, required): Check if you have any known medical conditions.
-* **Medications** (`medications`, select_one, required): Select any current medications you are taking.
-* **Allergies** (`allergies`, select_multiple, required): Indicate any allergies you have.
-* **Medical Devices** (`medical_devices`, select_multiple, required): Choose any medical devices you use, such as hearing aids or oxygen tanks.
-* **Medical Conditions Other** (`medical_history_other`, text, required): List any other medical conditions you may have that are not listed above.
-* **Medical Devices Other** (`medical_devices_other`, select_multiple, required): Select any other medical devices you use.
-* **Symptoms Other 1** (`symptoms_other_1`, text, required): Describe any other symptoms you are experiencing.
-* **Symptoms Other 2** (`symptoms_other_2`, text, required): Describe any other symptoms you are experiencing.
-* **Symptoms Other 3** (`symptoms_other_3`, text, required): Describe any other symptoms you are experiencing.
-* **Medical History Other** (`medical_history_other`, text, required): List any other medical history you may have.
-* **Medical Devices Other 1** (`medical_devices_other_1`, text, required): Describe any other medical devices you use.
-* **Travel History Other** (`travel_history_other`, text, required): List any other travel history you may have.
-* **Contact History Other** (`contact_history_other`, text, required): List any other contacts you have had recently.
-* **Symptoms Other 1** (`symptoms_other_1`, text, required): Describe any other symptoms you are experiencing.
-* **Symptoms Other 2** (`symptoms_other_2`, text, required): Describe any other symptoms you are experiencing.
-* **Symptoms Other 3** (`symptoms_other_3`, text, required): Describe any other symptoms you are experiencing.
-* **Medical Devices Other** (`medical_devices_other`, select_multiple, required): Select any other medical devices you use.
+* **Patient ID** (page 1, required): Your unique patient ID, usually provided by your healthcare provider.
+* **Full Name** (page 2, required): Enter your full legal name as it appears on your medical records.
+* **Appointment Date** (page 3, required): Enter the date of your upcoming appointment.
+* **Appointment Time** (page 4, required): Enter the time of your upcoming appointment.
+* **Current Symptoms** (page 5, required): List any symptoms you are currently experiencing, such as fever, cough, or shortness of breath.
+* **Recent Travel History** (page 6, optional): List any travel you have taken in the past 14 days, including destinations.
+* **Recent Contact History** (page 7, optional): List anyone you have been in close contact with recently who was sick or tested positive for an infectious illness.
+* **Current Medications** (page 8, required, select one): Are you currently taking any prescription or over-the-counter medications? Choose "Yes" if you are, so the care team can review them.
+* **Known Allergies** (page 9, required, select one): Do you have any known allergies to medications, foods, or other substances?
+* **Medical Devices** (page 10, optional, select one): Do you use any medical devices, such as a pacemaker, insulin pump, or hearing aid?
+* **Known Medical Conditions** (page 11, required, select multiple): Select all medical conditions you have been diagnosed with. Choose "None of the above" if none apply.
+	+ **Diabetes**
+	+ **Heart disease**
+	+ **High blood pressure**
+	+ **Asthma**
+	+ **Chronic lung disease**
+	+ **None of the above**
+* **Preferred Contact Method** (page 12, optional, select multiple): Select how you would like to be contacted about your appointment.
+	+ **Phone call**
+	+ **Email**
+	+ **Text message**
+	+ **Mail**
+* **Travel or Quarantine Restrictions** (page 13, optional, select one): Are you currently under any travel, isolation, or quarantine restrictions?
+* **Other Symptoms** (page 14, optional): List any other symptoms you are experiencing that were not described above.
+* **Recent Surgeries or Hospitalizations** (page 15, optional, select one): Have you had any surgeries or hospital stays in the past year?
+* **Medical Details** (page 16, optional): Provide details for anything you answered "Yes" to or selected above, including medications, allergies, devices, conditions, and recent surgeries.
+* **Other Medical Devices** (page 17, optional): List any medical devices you use that were not covered by the question above.
+
+## Before Publishing
+This form collects health information, so review it with the responsible clinician or compliance officer before making it live. Confirm that its storage and handling comply with your local medical privacy regulations, and make sure patients are told who will see their answers and how long the records are kept. This is a screening declaration that helps staff prepare for a visit; it is not a diagnostic tool and does not replace a clinical assessment, so do not present it as one. Consider marking the travel and contact history questions as required during periods when infection control makes that information essential.

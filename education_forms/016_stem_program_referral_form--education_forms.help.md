@@ -1,47 +1,34 @@
-# stem_program_referral_form - Help Guide
+# STEM Program Student Referral Form - Help Guide
+
 ## Purpose
-The "stem_program_referral_form" is a comprehensive form used to collect information about a student for referrals or admissions purposes within the education sector.
+This form lets teachers, counselors, mentors, and parents refer a K-12 student to our STEM enrichment programs, which run as after-school sessions, weekend workshops, summer camps, and online tracks. It is filled out by the adult making the referral — not by the student. You'll share who you are, who the student is, which STEM areas excite them, and any support they'd need to participate. Coordinators use it to match students to the right program track and follow up with families.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in the General section with the student's information.
-2. Provide information about the student's education background, including the date of Education Background 1 and selecting the relevant options for Education Background 2 and Education Background 3.
-3. Choose the student's program preferences, selecting the relevant options for Program Preferences 1 and 2.
-4. Select the student's academic support needs for Academic Support 1.
-5. Answer the family-related questions, selecting the relevant options for Family 1 and 2.
-6. Ensure all required fields are completed before submitting the form.
+1. Enter your name, role, and email so we can confirm we received the referral.
+2. Tell us the student's name, grade band, and school.
+3. Select every STEM area the student is drawn to and explain why you're referring them.
+4. Note their preferred format and any support needs, answer the guardian-awareness question, then submit.
 
 ## Field-by-Field Explanation
 
-* **General** (`1`, `text`, required/optional): Enter the student's general information, including their name, contact details, etc.
-* **Student Information** (`2`, `text`, required/optional): Enter the student's personal details, such as their name, email, phone number, etc.
-* **Education Background** (`3`, `text`, required/optional): Provide information about the student's education background, including any relevant courses or qualifications.
-* **Program Preferences** (`4`, `text`, required/optional): Enter the student's preferences for programs, such as their interests or goals.
-* **Academic Support** (`5`, `text`, required/optional): Specify the student's academic support needs, such as tutoring or language classes.
-* **Family** (`6`, `text`, required/optional): Enter information about the student's family, including any relevant details.
-* **Emergency Contact** (`7`, `text`, required/optional): Provide the contact information for the student's emergency contact.
-* **Student Programs** (`8`, `text`, required/optional): Enter the student's programs or courses of interest.
-* **Other Programs** (`9`, `text`, required/optional): Specify any other programs the student is interested in or currently enrolled in.
-* **Submit** (`10`, `text`, required/optional): Confirm your submission.
-* **Submit Review** (`11`, `text`, required/optional): Review and confirm your submission before final submission.
-* **Review** (`12`, `text`, required/optional): Enter any additional comments or feedback about the form submission.
-* **Submit Confirmation** (`13`, `text`, required/optional): Confirm the submission confirmation.
-* **Student Programs 1** (`14`, `select_one`, required): Select the relevant option for the student's program(s) of interest.
-* **Student Programs 2** (`15`, `select_multiple`, required): Select multiple relevant options for the student's program(s) of interest.
-* **Education Background 1** (`16`, `date`, required): Enter the date of the student's education background.
-* **Education Background 2** (`17`, `select_one`, required): Select the relevant option for the student's education background.
-* **Education Background 3** (`18`, `select_multiple`, required): Select multiple relevant options for the student's education background.
-* **Education Background 4** (`19`, `select_one`, required): Select the relevant option for the student's education background.
-* **Program Preferences 1** (`20`, `select_one`, required): Select the relevant option for the student's program preferences.
-* **Program Preferences 2** (`21`, `select_multiple`, required): Select multiple relevant options for the student's program preferences.
-* **Academic Support 1** (`22`, `date`, required): Enter the date of the student's academic support.
-* **Academic Support 2** (`23`, `select_one`, required): Select the relevant option for the student's academic support needs.
-* **Family 1** (`24`, `select_multiple`, required): Select multiple relevant options for the student's family.
-* **Family 2** (`25`, `select_one`, required): Select the relevant option for the student's family.
+* **Your Name** (Your_Name, text, *): The teacher, counselor, or mentor making this referral.
+* **Your Role** (Your_Role, select one, *): How do you know the student?
+* **Your Email Address** (Your_Email_Address, email, *): Program coordinators will confirm receipt here.
+* **Student's Full Name** (Student_s_Full_Name, text, *): The student you are referring to the program.
+* **Student's Grade Level** (Student_s_Grade_Level, select one, *): Current grade band, used to match the right program track.
+* **Student's School** (Student_s_School, text, ): Optional — helps us coordinate with the school if needed.
+* **STEM Interest Areas** (STEM_Interest_Areas, select multiple, *): Choose every area the student has shown curiosity or talent in.
+* **Reason for Referral** (Reason_for_Referral, text, *): In a few sentences, why would this student thrive in the program?
+* **Preferred Program Format** (Preferred_Program_Format, select one, ): Which format works best for the student's schedule?
+* **Support Needs** (Support_Needs, select multiple, ): Select anything the program should arrange so the student can participate.
+* **Guardian Awareness** (Guardian_Awareness, select one, *): Has a parent or guardian agreed that we may contact them about this referral?
+* **Additional Notes** (Additional_Notes, text, ): Anything else the coordinators should know, such as scheduling conflicts.
 
-## Tips
+Note: The fields marked with \* are required to be filled out. The fields without \* are optional.
 
-* Ensure all required fields are completed before submitting the form.
-* Review and confirm each section carefully before final submission.
-* If you need help or clarification about any field, contact the relevant authority or support team.
+## Before Publishing
+- This referral is not family consent: staff must obtain documented parent/guardian permission before contacting any student directly, and should say when they'll do it.
+- Check your school district's student-data privacy rules before storing referrals — keep only what you need, restrict access to coordinators, and set a deletion date for unmatched referrals.
+- Publish program capacity and waitlist handling up front, and make clear that a referral does not guarantee placement.
+- If you offer fee assistance, link the application or criteria from the Support Needs hint rather than collecting financial details on this form.
+- Set an internal service standard (for example, acknowledge within five business days) and tell referrers what it is.

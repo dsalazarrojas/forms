@@ -5,74 +5,70 @@ inputSchema:
     pages:
     - id: 1
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Customer Name
+      hint: Enter the full name of the account holder giving consent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_email
-      label: customer_email
-      hint: null
+      label: Customer Email
+      hint: Email address where confirmation of the consolidation will be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: customer_phone
-      label: customer_phone
-      hint: null
+      label: Customer Phone
+      hint: Phone number for the account holder, used only if we need to verify this request.
       type: text
       options: []
       required: false
     - id: 4
       name: utility_service_provider
-      label: utility_service_provider
-      hint: null
+      label: Utility Service Provider
+      hint: Select the utility provider whose accounts you want to consolidate.
       type: select_one
       options:
       - Electricity
       - Gas
       - Water
       - Other
-      required: false
+      required: true
     - id: 5
       name: account_info
-      label: account_info
-      hint: null
+      label: Account Information
+      hint: This section collects the accounts that will be combined into a single account.
       type: note
       options: []
       required: false
     - id: 6
       name: account_numbers
-      label: account_numbers
-      hint: null
-      type: select_multiple
-      options:
-      - Account 1
-      - Account 2
-      - Account 3
-      - Account 4
-      required: false
+      label: Account Numbers to Consolidate
+      hint: Enter the account numbers you want to combine, separated by commas.
+      type: text
+      options: []
+      required: true
     - id: 7
       name: merge_accounts
-      label: merge_accounts
-      hint: null
-      type: select_multiple
+      label: Request Account Consolidation
+      hint: Confirm that you are requesting to combine the accounts listed above.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 8
       name: consent_statement
-      label: consent_statement
-      hint: null
-      type: text
+      label: Consent Statement
+      hint: By signing, you authorize the utility to combine the accounts listed above into one account and to apply your existing billing details to the consolidated account.
+      type: note
       options: []
       required: false
     - id: 9
       name: signature
-      label: signature
-      hint: null
+      label: Signature
+      hint: Type your full name to sign this consent. Submitting acts as your electronic signature.
       type: text
       options: []
-      required: false
+      required: true

@@ -1,33 +1,28 @@
-# Corporate Expense Disclosure Consent Form - Help Guide
+# Corporate Expense Disclosure Consent Form — Help Guide
+
 ## Purpose
-The Corporate Expense Disclosure Consent Form is a document designed to capture employee consent for reviewing and sharing business expenses. This form ensures that employees understand and agree to the disclosure of their business expenses, promoting transparency and compliance within the company.
+This form records an employee's explicit consent before their business expense records are reviewed and shared with others in the company, such as a manager, finance, internal audit, or a compliance team. It is filled out by the employee whose expenses are involved, and it collects the reason for the review, the expense period and categories of information covered, and a dated signature confirming the decision. Keeping the signed form on file documents that consent was obtained rather than assumed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter a brief title for the form.
-2. Select the correct category for the form.
-3. Enter a description of the form (optional).
-4. Read the instructions provided for guidance on capturing employee consent for reviewing and sharing business expenses.
-5. Enter the employee's name.
-6. Enter the employee's title.
-7. Enter the department the employee belongs to.
-8. Enter the manager's name.
-9. Enter the manager's title.
+1. Enter your name and, if applicable, your job title and department.
+2. Note the manager connected to the review, if any.
+3. Select why your expense records are being reviewed and the date range covered.
+4. Tick the categories of information you understand may be reviewed and shared.
+5. Choose your consent decision, then type your full name as your signature and add today's date.
+6. Only sign if you understand and agree to what is described; ask your manager or HR for details before signing if anything is unclear.
 
 ## Field-by-Field Explanation
-* **Corporate Expense Disclosure Consent Form** (`form_title`, text, required): Enter a brief title for the form.
-* **Business Forms** (`form_category`, text, required): Select the category for the form.
-* **Corporate Expense Disclosure Consent Form** (`form_description`, text, optional): Enter a description of the form (optional).
-* **Use the Corporate Expense Disclosure Consent Form from Jotform to capture employee consent for reviewing and sharing business expenses** (`form_instructions`, text, required): Read and understand the instructions provided.
-* **Capture employee consent for reviewing and sharing business expenses** (`form_capture_expenses`, text, required): Enter the employee's consent for reviewing and sharing business expenses.
-* **Employee Name** (`form_1`, text, required): Enter the employee's name.
-* **Employee Title** (`form_1`, text, required): Enter the employee's title.
-* **Department** (`form_1`, text, required): Enter the employee's department.
-* **Manager Name** (`form_1`, text, required): Enter the manager's name.
-* **Manager Title** (`form_1`, text, required): Enter the manager's title.
+* **Employee Name** (text, required): Your full name as it appears on company records.
+* **Job Title** (text, optional): Your current position.
+* **Department** (text, optional): The department you work in.
+* **Manager Name** (text, optional): The manager associated with this review, if any.
+* **Reason for This Review** (select one, required): Expense Reimbursement Review, Internal Audit, Compliance or Investigation, or Other.
+* **Expense Period Covered** (text, required): The date range of the expenses in scope, for example Jan 1 – Mar 31, 2026.
+* **Information That May Be Shared** (select multiple, required): The categories of records you understand may be shared — receipts and itemized details, vendor and travel information, approvals and justifications, and payment or card details.
+* **Consent Decision** (select one, required): Your explicit yes or no to the disclosure described.
+* **Employee Signature** (text, required): Your typed full name, entered only when you agree to the terms.
+* **Date Signed** (date, required): The date you sign the consent.
+* **Additional Notes** (text, optional): Anything else the reviewer should know.
 
-## Tips
-- Make sure to enter the employee's and manager's names and titles accurately to avoid any confusion.
-- Ensure that the employee understands the purpose and instructions of the form before obtaining their consent.
-- Store the completed form securely to maintain the confidentiality of sensitive information.
+## Before publishing
+Have your legal or HR team review the consent wording before this form goes live, because consent forms for employee data are subject to employment and privacy rules that vary by location. Completing and signing this form records that consent was requested — it does not by itself make any disclosure lawful, so make sure the underlying review is authorized and only the information needed is shared. Confirm how signed copies will be stored securely and how long they will be kept in line with your retention policy. If employees may decline without penalty, state that plainly to the team and make sure the workflow handles a "No, I Do Not Consent" response.

@@ -4,226 +4,99 @@ inputSchema:
     title: Website Analytics Filter Form
     pages:
     - id: 1
-      name: website_analytics_form
-      label: website_analytics_form
-      hint: null
+      name: website_url
+      label: Website URL
+      hint: Enter the URL of the website the filter should apply to.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: website_title
+      label: Website Title
+      hint: Optional. Enter the site's title to help us identify it.
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 3
+      name: filter_request_type
+      label: Filter Type
+      hint: Choose whether you want a segmentation or a data filter applied to your analytics.
+      type: select_one
+      options:
+      - Segmentation
+      - Data Filter
+      required: true
+    - id: 4
       name: analytics_segmentation_filter
-      label: analytics_segmentation_filter
-      hint: null
+      label: Segment By
+      hint: Choose what the filter should group the data by.
       type: select_one
       options:
       - Website
       - Pages
       - Keywords
-      required: false
-    - id: 3
-      name: filter_request_type
-      label: filter_request_type
-      hint: null
+      required: true
+    - id: 5
+      name: metrics
+      label: Metrics to Include
+      hint: Select the metrics you want to see in the filtered report.
+      type: select_multiple
+      options:
+      - Page Views
+      - Bounce Rate
+      - Clicks
+      - Conversions
+      - Sessions
+      required: true
+    - id: 6
+      name: frequency
+      label: Report Frequency
+      hint: Select how often you want the filtered report delivered.
       type: select_one
       options:
-      - Segmentation
-      - Filter
+      - Daily
+      - Weekly
+      - Monthly
       required: false
-    - id: 4
-      name: filter_request_date
-      label: filter_request_date
-      hint: null
+    - id: 7
+      name: start_date
+      label: Data Start Date
+      hint: Enter the first date of the data range to include.
       type: date
       options: []
       required: false
-    - id: 5
-      name: filter_request_time
-      label: filter_request_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: filter_request_frequency
-      label: filter_request_frequency
-      hint: null
-      type: select_one
-      options:
-      - -ประก Daily' -ประก Weekly' -ประก Monthly'
-      - Other
-      required: false
-    - id: 7
-      name: filter_request_description
-      label: filter_request_description
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 8
-      name: filter_request_email
-      label: filter_request_email
-      hint: null
-      type: email
+      name: end_date
+      label: Data End Date
+      hint: Enter the last date of the data range to include.
+      type: date
       options: []
       required: false
     - id: 9
-      name: filter_request_phone
-      label: filter_request_phone
-      hint: null
-      type: text
+      name: filter_request_description
+      label: Filter Description
+      hint: Describe what you want the filter to show and how you plan to use it.
+      type: note
       options: []
       required: false
     - id: 10
-      name: website_url
-      label: website_url
-      hint: null
-      type: text
+      name: email
+      label: Contact Email
+      hint: We will send the completed filter or report to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 11
-      name: website_title
-      label: website_title
-      hint: null
+      name: phone
+      label: Contact Phone
+      hint: Optional. Use this number if we need to clarify your request.
       type: text
       options: []
       required: false
     - id: 12
-      name: website_analytics_filter_form_segmentation_type
-      label: website_analytics_filter_form_segmentation_type
-      hint: null
-      type: select_multiple
-      options:
-      - Page Views
-      - Bounce Rate
-      - Clicks
-      required: false
-    - id: 13
-      name: website_analytics_filter_form_frequency
-      label: website_analytics_filter_form_frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 14
-      name: website_analytics_filter_form_segmentation_type_2
-      label: website_analytics_filter_form_segmentation_type_2
-      hint: null
-      type: select_multiple
-      options:
-      - Page Views
-      - Bounce Rate
-      - Clicks
-      required: false
-    - id: 15
-      name: filter_request_frequency_2
-      label: filter_request_frequency_2
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 16
-      name: filter_request_segmentation_type_2
-      label: filter_request_segmentation_type_2
-      hint: null
-      type: select_multiple
-      options:
-      - Page Views
-      - Bounce Rate
-      - Clicks
-      required: false
-    - id: 17
-      name: website_analytics_filter_form_segmentation_type_3
-      label: website_analytics_filter_form_segmentation_type_3
-      hint: null
-      type: select_multiple
-      options:
-      - Page Views
-      - Bounce Rate
-      - Clicks
-      required: false
-    - id: 18
-      name: filter_request_segmentation_type_3
-      label: filter_request_segmentation_type_3
-      hint: null
-      type: select_multiple
-      options:
-      - Page Views
-      - Bounce Rate
-      - Clicks
-      required: false
-    - id: 19
-      name: filter_request_segmentation_type_4
-      label: filter_request_segmentation_type_4
-      hint: null
-      type: select_multiple
-      options:
-      - Page Views
-      - Bounce Rate
-      - Clicks
-      required: false
-    - id: 20
-      name: filter_request_segmentation_type_4
-      label: filter_request_segmentation_type_4
-      hint: null
-      type: select_multiple
-      options:
-      - Page Views
-      - Bounce Rate
-      - Clicks
-      required: false
-    - id: 21
-      name: filter_request_segmentation_type_5
-      label: filter_request_segmentation_type_5
-      hint: null
-      type: select_multiple
-      options:
-      - Page Views
-      - Bounce Rate
-      - Clicks
-      required: false
-    - id: 22
-      name: filter_request_segmentation_type_5
-      label: filter_request_segmentation_type_5
-      hint: null
-      type: select_multiple
-      options:
-      - Page Views
-      - Bounce Rate
-      - Clicks
-      required: false
-    - id: 23
-      name: website_analytics_filter_form_frequency_2
-      label: website_analytics_filter_form_frequency_2
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 24
-      name: filter_request_frequency_3
-      label: filter_request_frequency_3
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 25
-      name: filter_request_frequency_4
-      label: filter_request_frequency_4
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else that will help us set up the filter correctly.
+      type: text
+      options: []
       required: false

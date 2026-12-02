@@ -4,191 +4,158 @@ inputSchema:
     title: Customer Pickup Consent Form
     pages:
     - id: 1
-      name: customer_pickup_consent_form_page
-      label: Pickup Consent Form
-      hint: null
+      name: customer_first_name
+      label: Customer First Name
+      hint: The name the order was placed under.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_pickup_consent_form_phone
-      label: Phone
-      hint: A phone number
+      name: customer_last_name
+      label: Customer Last Name
+      hint: The family name on the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: customer_pickup_consent_form_email
-      label: Email
-      hint: A email address
-      type: email
+      name: customer_id
+      label: Customer or Account ID
+      hint: Optional — your customer or account number if you have one.
+      type: text
       options: []
       required: false
     - id: 4
-      name: customer_pickup_consent_form_note
-      label: Note
-      hint: null
-      type: note
+      name: order_number
+      label: Order or Invoice Number
+      hint: The order or invoice number for the items being picked up.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: customer_pickup_consent_form_date
-      label: Pickup Date
-      hint: null
-      type: date
+      name: customer_phone
+      label: Customer Phone Number
+      hint: We may use this to verify your identity before releasing the order.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: customer_pickup_consent_form_time
-      label: Pickup Time
-      hint: null
-      type: time
+      name: customer_email
+      label: Customer Email
+      hint: Optional — used to send a pickup confirmation.
+      type: email
       options: []
       required: false
     - id: 7
-      name: customer_pickup_consent_form_select_one
-      label: Pickup Location
-      hint: null
+      name: authorized_first_name
+      label: Authorized Person First Name
+      hint: The first name of the person you are authorizing to pick up the order.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: authorized_last_name
+      label: Authorized Person Last Name
+      hint: The family name of the authorized person.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: authorized_relationship
+      label: Relationship to Customer
+      hint: How is the authorized person connected to you?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: customer_pickup_consent_form_select_multiple
-      label: Pickup Location Options
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: customer_pickup_consent_form_decimal
-      label: Pickup Fee
-      hint: A decimal number
-      type: number
-      options: []
-      required: false
+      - Family member
+      - Friend
+      - Colleague
+      - Other
+      required: true
     - id: 10
-      name: customer_pickup_consent_form_integer
-      label: Pickup ID
-      hint: A number
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: customer_pickup_consent_form_date
-      label: Pickup Date 2
-      hint: null
+      name: pickup_date
+      label: Pickup Date
+      hint: The date the order will be picked up.
       type: date
       options: []
-      required: false
-    - id: 12
-      name: customer_pickup_consent_form_time
-      label: Pickup Time 2
-      hint: null
+      required: true
+    - id: 11
+      name: pickup_time
+      label: Pickup Time
+      hint: Optional — the time you expect the pickup to happen.
       type: time
       options: []
       required: false
-    - id: 13
-      name: customer_pickup_consent_form_select_one
-      label: Pickup Location 2
-      hint: null
+    - id: 12
+      name: pickup_location
+      label: Pickup Location
+      hint: Where the order should be released.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: customer_pickup_consent_form_select_multiple
-      label: Pickup Location 2
-      hint: null
-      type: select_multiple
+      - Store pickup counter
+      - Curbside pickup
+      - Designated pickup area
+      - Other
+      required: true
+    - id: 13
+      name: authorized_person_id
+      label: Authorized Person's ID Method
+      hint: What form of ID the authorized person will show at pickup.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Photo ID
+      - Order confirmation
+      - Both photo ID and confirmation
+      - Other
+      required: true
+    - id: 14
+      name: balance_at_pickup
+      label: Balance Due at Pickup
+      hint: Will any amount be owed when the order is collected?
+      type: select_one
+      options:
+      - No balance due
+      - Yes, an outstanding balance
+      required: true
     - id: 15
-      name: customer_pickup_consent_form_decimal
-      label: Pickup Fee 2
-      hint: A decimal number
+      name: balance_amount
+      label: Outstanding Balance Amount
+      hint: Optional — the amount owed at pickup, so the authorized person knows in advance.
       type: number
       options: []
       required: false
     - id: 16
-      name: customer_pickup_consent_form_integer
-      label: Pickup ID 2
-      hint: A number
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: customer_pickup_consent_form_date
-      label: Pickup Date 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: customer_pickup_consent_form_time
-      label: Pickup Time 3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: customer_pickup_consent_form_select_one
-      label: Pickup Location 3
-      hint: null
+      name: pickup_consent
+      label: Pickup Authorization
+      hint: I authorize the person named above to pick up this order on my behalf.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 'Yes, I authorize this pickup'
+      - 'No, I do not authorize it'
+      required: true
+    - id: 17
+      name: customer_signature
+      label: Customer Signature
+      hint: Type your full name to confirm this authorization.
+      type: text
+      options: []
+      required: true
+    - id: 18
+      name: consent_date
+      label: Authorization Date
+      hint: The date you sign this authorization.
+      type: date
+      options: []
+      required: true
+    - id: 19
+      name: pickup_instructions
+      label: Pickup Instructions
+      hint: Optional — anything staff should know when the order is released.
+      type: text
+      options: []
       required: false
     - id: 20
-      name: customer_pickup_consent_form_select_multiple
-      label: Pickup Location 3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: customer_pickup_consent_form_decimal
-      label: Pickup Fee 3
-      hint: A decimal number
-      type: number
+      name: confirmation_email
+      label: Confirmation Email
+      hint: Optional — where the pickup confirmation should be sent if different from the customer email.
+      type: email
       options: []
-      required: false
-    - id: 22
-      name: customer_pickup_consent_form_integer
-      label: Pickup ID 3
-      hint: A number
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: customer_pickup_consent_form_date
-      label: Pickup Date 4
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: customer_pickup_consent_form_time
-      label: Pickup Time 4
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: customer_pickup_consent_form_select_one
-      label: Pickup Location 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

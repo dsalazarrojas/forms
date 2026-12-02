@@ -12,61 +12,66 @@
 inputSchema:
   type: object
   properties:
-    title: retail_price_adjustment_contact_form
+    title: Retail Price Adjustment Contact Form
     pages:
     - id: 1
-      name: page1
-      label: Page 1
-      hint: null
+      name: retailer_name
+      label: Retailer Name
+      hint: Enter the full name of your store or business as it appears on your retail account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: page2
-      label: Retailer Information
-      hint: null
+      name: contact_person
+      label: Contact Person
+      hint: Name of the person on your team who the pricing team should contact about this request.
       type: text
       options: []
       required: true
     - id: 3
-      name: page2
-      label: Pricing Information
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: We will confirm your request at this address and send you updates as it is reviewed.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: page2
-      label: Pricing Team Information
-      hint: null
+      name: product_description
+      label: Product Description
+      hint: Name or describe the product or products whose price needs adjusting, including the SKU or item number if you have it.
       type: text
       options: []
       required: true
     - id: 5
-      name: page2
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: page2
-      label: Supporting Document 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: page2
-      label: Supporting Document 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: page3
-      label: Review and Approval
-      hint: null
-      type: text
+      name: current_price
+      label: Current Price
+      hint: Enter the price that is currently listed or charged for this product.
+      type: number
       options: []
       required: true
+    - id: 6
+      name: requested_price
+      label: Requested Price
+      hint: Enter the new price you are requesting for this product.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: adjustment_reason
+      label: Reason for Adjustment
+      hint: Choose the option that best explains why this price needs to change.
+      type: select_one
+      options:
+      - Pricing error
+      - Supplier cost change
+      - Competitor pricing
+      - Promotional or seasonal change
+      - Other
+      required: true
+    - id: 8
+      name: additional_details
+      label: Additional Details
+      hint: Add any context that will help the pricing team review the request, such as a deadline, a sales record, or supporting document.
+      type: text
+      options: []
+      required: false

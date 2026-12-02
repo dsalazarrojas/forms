@@ -1,65 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: ประก Lighting Complaint Form
+    title: Street Lighting Complaint Form
     pages:
     - id: 1
-      name: user_input
-      label: user_input
-      hint: null
+      name: complainant_name
+      label: Your Name
+      hint: Enter your full name so we can follow up about this complaint.
       type: text
       options: []
       required: true
     - id: 2
-      name: address
-      label: address
-      hint: null
+      name: contact_number
+      label: Contact Phone Number
+      hint: A phone number where we can reach you for updates or clarification.
       type: text
       options: []
       required: true
     - id: 3
-      name: issue_description
-      label: issue_description
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Optional — for written updates about the complaint.
+      type: email
       options: []
-      required: true
+      required: false
     - id: 4
-      name: location
-      label: location
-      hint: null
+      name: complaint_address
+      label: Address of Lighting Issue
+      hint: Street address nearest to the faulty or inadequate light.
       type: text
       options: []
       required: true
     - id: 5
-      name: date_of_complaint
-      label: date_of_complaint
-      hint: null
-      type: date
+      name: location_details
+      label: Location Details
+      hint: Help us find it — e.g. pole number, intersection, or landmark.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: time_of_complaint
-      label: time_of_complaint
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 7
-      name: lighting_level
-      label: lighting_level
-      hint: null
+      name: issue_type
+      label: Type of Lighting Issue
+      hint: Choose the issue that best describes what you are experiencing.
       type: select_one
       options:
-      - Very Good
-      - Somewhat Good
-      - Fair
-      - Poor
+      - Light is out or not turning on
+      - Flickering or intermittent
+      - Dim or inadequate brightness
+      - Light stays on during the day
+      - Damaged or leaning pole or fixture
+      - Other
       required: true
-    - id: 8
-      name: contact_number
-      label: contact_number
-      hint: null
+    - id: 7
+      name: issue_description
+      label: Issue Description
+      hint: Briefly describe the problem and how long it has been occurring.
       type: text
       options: []
       required: true
+    - id: 8
+      name: date_noticed
+      label: Date First Noticed
+      hint: When did you first notice the lighting problem?
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: lighting_level
+      label: Current Lighting Level
+      hint: How would you describe the lighting at this location now?
+      type: select_one
+      options:
+      - Very poor — area feels unsafe
+      - Poor — noticeably dim
+      - Fair — somewhat dim but usable
+      - Good — adequately lit
+      required: true
+    - id: 10
+      name: photo_reference
+      label: Photo Reference
+      hint: Optional — if you have a photo, describe it or paste a shareable link.
+      type: text
+      options: []
+      required: false

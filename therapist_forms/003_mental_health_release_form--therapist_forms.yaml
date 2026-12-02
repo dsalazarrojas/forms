@@ -1,107 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: mental_health_release_form
+    title: Mental Health Information Release Form
     pages:
     - id: 1
-      name: mental_health_provider
-      label: Mental Health Provider
-      hint: null
+      name: patient_name
+      label: Patient Full Name
+      hint: Enter the patient's full legal name as it appears on medical records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: insurance_company
-      label: Insurance Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: mental_health_releae
-      label: Mental Health Release
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 4
-      name: mental_health_releae
-      label: Mental Health Release
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 5
-      name: date_of_release
-      label: Date of Release
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter the patient's date of birth to confirm their identity.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time_of_relese
-      label: Time of Release
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Optional. Provide an email where the practice can reach you about this release.
       type: email
       options: []
       required: false
-    - id: 9
+    - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Optional. Provide a phone number where the practice can reach you about this release.
       type: text
       options: []
       required: false
-    - id: 10
+    - id: 5
+      name: address
+      label: Mailing Address
+      hint: Optional. Enter a mailing address if one is needed for your records.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: mental_health_provider
+      label: Mental Health Provider
+      hint: Enter the name of the provider or practice that currently holds the records being released.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: insurance_company
+      label: Insurance Company
+      hint: Optional. Enter the insurance company, if any, that the records are being released to.
+      type: text
+      options: []
+      required: false
+    - id: 8
       name: medical_insurance_number
-      label: Medical Insurance Number
-      hint: null
+      label: Insurance ID Number
+      hint: Optional. Enter the patient's insurance ID number, if applicable.
       type: text
       options: []
       required: false
-    - id: 11
-      name: patient_name
-      label: Patient Name
-      hint: null
+    - id: 9
+      name: release_to
+      label: Release Records To
+      hint: Enter the name of the person, provider, or organization authorized to receive the records.
       type: text
+      options: []
+      required: true
+    - id: 10
+      name: information_to_release
+      label: Information to Release
+      hint: Select all categories of records you authorize the provider to release.
+      type: select_multiple
+      options:
+      - Diagnosis and treatment summary
+      - Psychotherapy notes
+      - Medication records
+      - Billing and payment records
+      - Other records
+      required: true
+    - id: 11
+      name: release_start_date
+      label: Release Valid From
+      hint: Optional. Enter the date this authorization takes effect.
+      type: date
       options: []
       required: false
     - id: 12
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
+      name: release_end_date
+      label: Release Valid Until
+      hint: Optional. Enter the date this authorization expires. Leave blank to use the standard expiration allowed by your jurisdiction.
       type: date
       options: []
       required: false
     - id: 13
-      name: address
-      label: Address
-      hint: null
+      name: date_of_release
+      label: Date Signed
+      hint: Enter today's date, the date this authorization is signed.
+      type: date
+      options: []
+      required: true
+    - id: 14
+      name: patient_signature
+      label: Patient Signature
+      hint: Type the patient's full name to acknowledge this authorization.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: date_of_death
-      label: Date of Death
-      hint: null
-      type: date
+      required: true
+    - id: 15
+      name: note
+      label: Note
+      hint: Optional. Add any additional comments or instructions about this release.
+      type: note
       options: []
       required: false

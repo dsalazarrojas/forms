@@ -1,69 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: intern onboarding accommodation form
+    title: Intern Accommodation Request Form
     pages:
     - id: 1
-      name: start
-      label: form introduction
-      hint: null
+      name: intern_name
+      label: Full Name
+      hint: Your name as it appears on your internship offer letter
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: first name
-      hint: Please enter your first name
-      type: text
+      name: intern_email
+      label: Contact Email
+      hint: Best email for accommodation updates
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: surname
-      label: last name
-      hint: null
+      name: internship_program
+      label: Internship Program or Department
+      hint: e.g., Marketing, Engineering, Finance
       type: text
       options: []
       required: false
     - id: 4
       name: accommodation_type
-      label: accommodation type
-      hint: null
-      type: select_multiple
-      options:
-      - house
-      - apartment
-      - hotel
-      required: false
-    - id: 5
-      name: preferred_location
-      label: preferred location
-      hint: null
+      label: Preferred Accommodation Type
+      hint: Select the option that best fits your needs
       type: select_one
       options:
-      - city1
-      - city2
-      - city3
-      - city4
-      - city5
+      - Shared Apartment
+      - Single Apartment
+      - University Residence
+      - Hotel or Short Stay
+      - No Accommodation Needed
+      required: true
+    - id: 5
+      name: preferred_location
+      label: Preferred Location
+      hint: Area, campus, or city you would like to be housed near
+      type: text
+      options: []
       required: false
     - id: 6
       name: check_in_date
-      label: check in date
-      hint: null
+      label: Check-In Date
+      hint: First night you need accommodation
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: check_out_date
-      label: check out date
-      hint: null
+      label: Check-Out Date
+      hint: Last night before departure
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
+      name: accessibility_needs
+      label: Accessibility or Special Requirements
+      hint: Mobility, allergy, or other needs we should plan for, or write None
+      type: text
+      options: []
+      required: false
+    - id: 9
       name: contact_number
-      label: contact number
-      hint: null
+      label: Contact Phone
+      hint: Mobile number for arrival-day coordination
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Roommate preference, budget range, or other context
       type: text
       options: []
       required: false

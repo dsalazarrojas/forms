@@ -1,12 +1,12 @@
 inputSchema:
   type: object
   properties:
-    title: Bea Quick Quote
+    title: Bea Private Jet Charter Quick Quote
     pages:
     - id: 1
       name: section_flight_details
-      label: -- Flight Details --
-      hint: Please provide information about your travel requirements
+      label: Flight Details
+      hint: Please provide information about your travel requirements.
       type: note
       options: []
       required: false
@@ -27,7 +27,7 @@ inputSchema:
     - id: 3
       name: trip_type
       label: Trip Type
-      hint: null
+      hint: Choose whether this is a one-way, round trip, or multi-city itinerary.
       type: select_one
       options:
       - One Way
@@ -51,7 +51,7 @@ inputSchema:
     - id: 6
       name: departure_date
       label: Departure Date
-      hint: null
+      hint: Select the date you plan to depart.
       type: date
       options: []
       required: true
@@ -65,35 +65,35 @@ inputSchema:
     - id: 8
       name: number_of_passengers
       label: Number of Passengers
-      hint: null
+      hint: Enter the total number of travelers, including yourself.
       type: number
       options: []
       required: true
     - id: 9
       name: section_contact_info
-      label: -- Contact Information --
-      hint: null
+      label: Contact Information
+      hint: Enter your details so we can send you the quote.
       type: note
       options: []
       required: false
     - id: 10
       name: full_name
       label: Full Name
-      hint: null
+      hint: Enter your full name.
       type: text
       options: []
       required: true
     - id: 11
       name: email_address
       label: Email Address
-      hint: null
+      hint: Enter the email address where you want to receive your quote.
       type: email
       options: []
       required: true
     - id: 12
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Enter the best phone number to reach you about your trip.
       type: text
       options: []
       required: true

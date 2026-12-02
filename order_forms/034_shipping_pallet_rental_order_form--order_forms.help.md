@@ -1,38 +1,39 @@
-# shipping_pallet_rental_order_form - Help Guide
+# Shipping Pallet Rental Order Form - Help Guide
 ## Purpose
-The shipping_pallet_rental_order_form is designed to collect information about a shipping pallet rental order. This form is intended to capture essential details necessary for the rental process, including order specifics, payment information, customer contact, delivery details, and other relevant data.
+
+This form lets warehouses, shippers, and businesses order reusable shipping pallets for a set rental period instead of buying pallets outright. The customer provides contact details, the number of pallets needed, and a delivery location so the rental company can quote freight and prepare an invoice. Collecting a delivery method, date, and payment preference up front avoids back-and-forth email before the rental is confirmed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-* Fill in the order details, payment information, customer contact, and delivery information as requested.
-* Make sure to select the correct delivery location and method from the dropdown options.
-* Provide accurate and complete information for each field to ensure smooth order processing.
+1. Enter the person's name, company, and job title so the order can be matched to the right account.
+2. Provide a working phone number and email address - these are used to send the rental confirmation and invoice.
+3. Set the order date and the number of pallets you need to rent.
+4. Choose the delivery location type and fill in the complete delivery address.
+5. Select the delivery method (Ground, Air, or Sea) and, if needed, a preferred delivery date and time.
+6. Choose a payment method and, if you have a quote, enter the estimated rental amount.
+7. Add any access or handling notes before submitting.
 
 ## Field-by-Field Explanation
-Here's a breakdown of each field in the form:
 
-* **Order Details** (`order_details`, text, optional): Enter any relevant information about the order.
-* **Payment Details** (`payment_details`, text, optional): Enter any payment-related details or instructions.
-* **Contact Info** (`contact_info`, text, optional): Provide the customer's contact information, including name, phone, and email.
-* **Delivery Details** (`delivery_details`, text, optional): Enter any additional information about the delivery process.
-* **Shipping Pallets** (`shipping_pallets`, text, optional): Enter any information related to the shipping pallets.
-* **Delivery Location** (`delivery_location`, select_one, optional): Choose the location for delivery (city, state, or zip).
-* **Delivery Method** (`delivery_method`, select_one, optional): Select the delivery method (Ground, Air, or Sea).
-* **Delivery Date** (`delivery_date`, date, optional): Enter the date for delivery.
-* **Delivery Time** (`delivery_time`, time, optional): Enter the time for delivery.
-* **Customer Name** (`customer_name`, text, optional): Enter the customer's name.
-* **Customer Phone** (`customer_phone`, text, optional): Enter the customer's phone number.
-* **Customer Email** (`customer_email`, text, optional): Enter the customer's email address.
-* **Delivery Address** (`delivery_address`, text, optional): Enter the delivery address.
-* **Delivery City** (`delivery_city`, text, optional): Enter the city for delivery.
-* **Delivery State** (`delivery_state`, text, optional): Enter the state for delivery.
-* **Delivery Zip** (`delivery_zip`, text, optional): Enter the zip code for delivery.
-* **Order Date** (`order_date`, date, optional): Enter the date of the order.
-* **Amount** (`amount`, number, optional): Enter the amount for the order.
-* **Customer Job Title** (`customer_job_title`, text, optional): Enter the customer's job title.
-* **Customer Company** (`customer_company`, text, optional): Enter the customer's company.
-* **Payment Method** (`payment_method`, text, optional): Enter the payment method.
-* **Shipping Pallets** (`shipping_pallets`, text, optional): Enter any information related to the shipping pallets.
+* **Customer Name**: Enter the full name of the person placing this pallet rental order.
+* **Customer Company**: If renting pallets for a business, enter the company name so we can match the order to the correct account.
+* **Customer Job Title**: Enter your role or title if you are ordering on behalf of a company.
+* **Customer Phone**: Provide the best phone number to reach you about this order, including the area code.
+* **Customer Email**: Enter a valid email address so we can send the rental confirmation and invoice.
+* **Order Date**: Select the date you are placing this order.
+* **Pallets Needed**: Enter the number of shipping pallets you need to rent.
+* **Delivery Location Type**: Choose the kind of location where the pallets should be delivered so we can confirm access.
+* **Delivery Address**: Enter the street address where the pallets should be delivered.
+* **Delivery City**: Enter the city for the delivery address.
+* **Delivery State**: Enter the state or province for the delivery address.
+* **Delivery Zip Code**: Enter the ZIP or postal code for the delivery address.
+* **Delivery Method**: Select how you want the pallets delivered - Ground, Air, or Sea freight.
+* **Delivery Date**: Select the date you need the pallets delivered, if a specific date is required.
+* **Delivery Time**: Select a preferred delivery time window, if one is required for your site.
+* **Payment Method**: Select how you will pay for this rental so we can prepare the correct invoice.
+* **Estimated Rental Amount**: Enter the estimated total rental amount for reference, if you have a quote.
+* **Additional Notes**: Share any other details we should know, such as access instructions, stacking preferences, or pickup of returned pallets.
 
-Note that all fields are optional, so you can fill in only the necessary information.
+## Before Publishing
+
+Before you make this form live, confirm which rental terms appear elsewhere on your site: rental duration and late-return fees, pallet damage liability, and deposit requirements are not collected here and must be stated in your terms or the confirmation email. Verify that the Ground, Air, and Sea freight options match the carriers you actually use, and that your team can quote delivery costs for the ZIP codes listed in the Delivery Zip Code field. Decide whether you want the Estimated Rental Amount field required - leaving it optional means your team will quote the total after submission. Make sure a staff member monitors submissions so rental confirmations and invoices are sent on the same day the form is received.

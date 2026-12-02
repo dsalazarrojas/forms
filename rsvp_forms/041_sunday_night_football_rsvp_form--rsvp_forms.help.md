@@ -1,34 +1,26 @@
-This form is designed for users to RSVP to Sunday Night Football events. It is intended for players to indicate whether or not they will be attending the event and provide relevant information such as their name, availability, and contact details. The form is not designed for players to select their availability multiple times, so please choose 'Yes' or 'No' for each of these fields. If a player selects 'Yes' for an availability option, it will be assumed that they are available for all relevant time slots. Please fill out this form honestly, as it will help us get an accurate headcount and plan the event accordingly.
+# Sunday Night Football RSVP - Help Guide
 
-# sunday-night-football-rsvp-form - Help Guide
 ## Purpose
-This form is designed for players to RSVP to Sunday Night Football events, allowing us to get an accurate headcount and plan the event accordingly.
+This form collects RSVPs from players for the weekly Sunday night football game so the organizer can get an accurate headcount and plan teams. It asks whether you will attend, how many guests you are bringing, and for your name and contact details. It also gives you a place to note availability constraints or other requests.
 
 ## How To Complete This Form
-1. Select 'Yes' or 'No' for each of the 'Availability' fields, indicating whether you will be available for the respective time slot(s).
-2. Enter your name in the 'player-name' field.
-3. Enter your email address in the 'email' field.
-4. Enter your phone number in the 'phone' field.
-5. Click the 'Submit' button to submit your RSVP.
+1. Enter your name and email address.
+2. Add a phone number if the organizer may need to reach you on game day.
+3. Select whether you will attend this week's game.
+4. Enter the number of guests, if guests are allowed and you are bringing any.
+5. Use the Availability Notes and Comments fields for anything else the organizer should know.
 
 ## Field-by-Field Explanation
-* **Player Information** (`player_information`, select_multiple, **Required**): 
-  * Select 'Yes' or 'No' to indicate whether you will be attending the event.
-* **Player Name** (`player_name`, text, **Required**):
-  * Enter your full name in the text field.
-* **Availability** (`availability`, date, **Optional**):
-  * Choose a date from the calendar to indicate your availability. If you don't have a specific date in mind, you can leave this field blank.
-* **Availability** (`availability`, time, **Optional**):
-  * Choose a specific time slot you are available. Please note that multiple time slots are not supported.
-* **Email** (`email`, email, **Required**):
-  * Enter your email address.
-* **Phone** (`phone`, text, **Required**):
-  * Enter your phone number.
-* **Availability** (`availability`, select_multiple, **Optional**):
-  * Select 'Yes' or 'No' to indicate whether you are available for each of the available time slots.
-* **Availability** (`availability`, select_one, **Optional**):
-  * Select 'Yes' or 'No' to indicate whether you are available for each of the available time slots.
+* **Player Name** (`player_name`, `text`, required): Your full name so the organizer knows who is responding.
+* **Email** (`email`, `email`, required): Email address for event updates and reminders.
+* **Phone Number** (`phone`, `text`, optional): A number the organizer can reach you at on game day, if needed.
+* **Will You Attend?** (`attending`, `select_one`, required): Whether you can make this week's game.
+* **Number of Guests** (`guests`, `number`, optional): How many people will be joining you, if guests are allowed.
+* **Availability Notes** (`availability_notes`, `text`, optional): Any time constraints, arrival time, or scheduling conflicts.
+* **Comments** (`comments`, `text`, optional): Anything else, such as a position preference or equipment needs.
 
-## Tips
-* Please fill out this form honestly, as it will help us get an accurate headcount and plan the event accordingly.
-* If you need to cancel your RSVP, please contact us as soon as possible so we can make necessary adjustments.
+## Before publishing
+- State an RSVP deadline in the form description and close the form before you need to finalize teams, or responses will keep coming in after you have planned the lineup.
+- Tell players whether guests are allowed and whether the attendance options include Maybe, so the headcount and team size stay accurate.
+- Contact details are collected so the organizer can send updates and reach players on game day. Tell players who can see this information and how long it will be kept.
+- If the game is a physical contact sport, consider a short note that players join at their own risk and should check with the organizer about rules, insurance, or equipment. Do not collect medical information unless the organizer actually needs it.

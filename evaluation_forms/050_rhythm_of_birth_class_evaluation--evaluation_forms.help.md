@@ -1,43 +1,54 @@
-# Rhythm Of Birth Class Evaluation - Help Guide
+# Rhythm of Birth Class Evaluation
+
 ## Purpose
-The Rhythm of Birth Class Evaluation form is designed to gather feedback from participants about their experience in the class. This form helps instructors and administrators understand what worked well and what didn't, allowing them to improve the class content and structure.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This evaluation form collects feedback from participants who completed a Rhythm of Birth class, so instructors and organizers can improve the class content, pacing, and teaching. Expectant parents and their birth partners fill it out after a session to rate the overall experience, describe what they learned, and comment on the instructor. The form gathers your class date, overall rating, the skills you gained, and any additional comments or suggestions.
 
-1. Review each page carefully and answer all questions relevant to your experience in the class.
-2. Make sure to provide detailed and thoughtful responses to each question.
-3. Indicate the required fields by answering "Yes" or providing a relevant answer.
+## How to fill it out
 
-## Field-by-Field Explanation
+### Full Name
 
-* **Class Evaluation** (`class_evaluation`, text, optional): Please provide a brief evaluation of the class, including your overall impression and any comments or suggestions.
-* **Class Learned** (`class_learnt`, text, required): Describe what you have learned from the class. Be specific about the skills or knowledge you gained.
-* **Class Mentor Evaluation** (`class_mentor_evaluation`, text, optional): Provide feedback about the class mentor or instructor. This will help us understand their effectiveness in guiding you through the class.
-* **Class Learned Total** (`class_learnt_total`, number, required): Report the total number of new skills or knowledge you gained from the class.
-* **Class Mission Achievements** (`class_mission_achievements`, select_one, required): Check off the missions you accomplished during the class:
-	+ Yes
-	+ No
-* **Class Mission Achievements Notes** (`class_mission_achievements_notes`, text, optional): Provide additional details about your mission achievements, if any.
-* **Class Evaluated** (`class_evaluated`, select_multiple, required): Answer the following questions with the corresponding number:
-	+ 1
-	+ 2
-	+ 3
-* **Class Evaluation Date** (`class_evaluation_date`, date, required): Enter the date you completed the evaluation.
-* **Class Evaluation Time** (`class_evaluation_time`, time, optional): Report the time you spent on the class evaluation.
-* **Class Evaluation Notes** (`class_evaluation_notes`, text, optional): Provide any additional comments or suggestions about the class.
-* **Class Evaluation Learnt** (`class_evaluation_learnt`, text, optional): Describe what you have learned from the class evaluation process.
-* **Class Evaluated Learnt** (`class_evaluated_learnt`, select_one, required): Answer the following question:
-	+ Yes
-	+ No
-* **Class Evaluation Time Of Day** (`class_evaluation_time_of_day`, time, optional): Report the time of day you spent on the class evaluation.
-* **Class Evaluation Time Of Day Of Week** (`class_evaluation_time_of_day_of_week`, time, optional): Report the time of day and day of week you spent on the class evaluation.
-* **Class Evaluation Time Of Day Of Week Day** (`class_evaluation_time_of_day_of_week_day`, text, optional): Provide additional details about the time of day and day of week you spent on the class evaluation.
-* **Class Evaluation Mission Achievements Date** (`class_evaluation_mission_achievements_date`, date, optional): Report the date you accomplished the mission achievements.
-* **Class Evaluation Mission Achievements Time** (`class_evaluation_mission_achievements_time`, time, optional): Report the time you spent on mission achievements.
-* **Class Evaluation Mission Achievements Notes** (`class_evaluation_mission_achievements_notes`, text, optional): Provide additional details about your mission achievements.
-* **Class Evaluation Mission Achievements Total** (`class_evaluation_mission_achievements_total`, number, optional): Report the total number of mission achievements.
-* **Class Mission Achievements** (`class_mission_achievements`, select_one, required): Answer the following question:
-	+ Yes
-	+ No
-* **Class Mission Achievements Total Notes** (`class_mission_achievements_total_notes`, text, optional): Provide any additional comments or suggestions about the mission achievements.
+Optional: enter your name if you would like the instructor to be able to follow up with you. Leave this blank if you prefer to submit anonymous feedback.
+
+### Email
+
+Optional: provide an email address if you are open to a follow-up conversation about your feedback.
+
+### Class Date
+
+Select the date of the class session you are evaluating.
+
+### Overall Rating
+
+Choose the option that best describes the class overall: **Excellent**, **Good**, **Fair**, or **Poor**.
+
+### What Did You Learn?
+
+Describe the most useful skills or knowledge you took away from the class — for example, breathing techniques, relaxation practice, or partner support skills.
+
+### Instructor Evaluation
+
+Share feedback about the instructor: what they did well and where they could improve their teaching or delivery.
+
+### Content Helpfulness
+
+Tell us how helpful the class content was for your birth preparation: **Very Helpful**, **Somewhat Helpful**, or **Not Helpful**.
+
+### Goals Achieved
+
+Select all the skills or goals you achieved during the class. Choose every option that applies — breathing techniques, relaxation practice, partner support skills, or pain management tools.
+
+### Additional Comments
+
+Use this space for any other feedback, questions, or suggestions for future classes.
+
+### Would You Recommend This Class?
+
+Select **Yes** if you would recommend this class to other expectant parents, or **No** if you would not.
+
+## Before publishing
+
+- Make clear in your class materials that this evaluation gathers educational feedback only and does not assess or guarantee any medical outcome of birth preparation.
+- Review how responses are stored and who has access, especially if participants are submitting by name or email.
+- Reuse the same class date option format across sessions so ratings can be compared over time.
+- Confirm the follow-up email address before going live, since "Would You Recommend This Class?" responses may need a coordinator response.

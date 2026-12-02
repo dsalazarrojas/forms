@@ -4,96 +4,96 @@ inputSchema:
     title: Gym Equipment Monthly Inspection Checklist Form
     pages:
     - id: 1
-      name: pump
-      label: pump
-      hint: null
-      type: select_one
-      options:
-      - good
-      - needs attention
-      - defective
-      required: false
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the name of the staff member performing the monthly inspection.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: cardio_equipment
-      label: cardio_equipment
-      hint: null
-      type: select_multiple
-      options:
-      - good
-      - needs attention
-      - defective
-      required: false
+      name: inspection_date
+      label: Inspection Date
+      hint: Enter the date this inspection is performed.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: electrical_equipment
-      label: electrical_equipment
-      hint: null
+      name: pump
+      label: Pumps and Compressors
+      hint: Check air pumps, water pumps, and compressors for leaks, damage, or loose connections.
       type: select_one
       options:
-      - good
-      - needs attention
-      - defective
-      required: false
+      - Good
+      - Needs Attention
+      - Defective
+      - Not Applicable
+      required: true
     - id: 4
-      name: air_equipment
-      label: air_equipment
-      hint: null
-      type: select_one
-      options:
-      - good
-      - needs attention
-      - defective
-      required: false
-    - id: 5
-      name: weights_machine_equipment
-      label: weights_machine_equipment
-      hint: null
-      type: select_one
-      options:
-      - good
-      - needs attention
-      - defective
-      required: false
-    - id: 6
-      name: free_weight_equipment
-      label: free_weight_equipment
-      hint: null
-      type: select_one
-      options:
-      - good
-      - needs attention
-      - defective
-      required: false
-    - id: 7
       name: cardio_equipment
-      label: cardio_equipment
-      hint: null
-      type: select_multiple
+      label: Cardio Equipment
+      hint: Check treadmills, ellipticals, exercise bikes, and rowing machines for worn belts, loose parts, and safe operation.
+      type: select_one
       options:
-      - good
-      - needs attention
-      - defective
-      required: false
+      - Good
+      - Needs Attention
+      - Defective
+      - Not Applicable
+      required: true
+    - id: 5
+      name: electrical_equipment
+      label: Electrical Equipment
+      hint: Check plugs, power strips, displays, and emergency switches for frayed wires, damage, or exposed connections.
+      type: select_one
+      options:
+      - Good
+      - Needs Attention
+      - Defective
+      - Not Applicable
+      required: true
+    - id: 6
+      name: air_equipment
+      label: Air and Ventilation Equipment
+      hint: Check fans, HVAC units, and ventilation for proper airflow, noise, and obvious damage.
+      type: select_one
+      options:
+      - Good
+      - Needs Attention
+      - Defective
+      - Not Applicable
+      required: true
+    - id: 7
+      name: weights_machine_equipment
+      label: Strength Machines
+      hint: Check plate-loaded and cable machines for worn cables, seized pulleys, and loose pins or bolts.
+      type: select_one
+      options:
+      - Good
+      - Needs Attention
+      - Defective
+      - Not Applicable
+      required: true
     - id: 8
       name: free_weight_equipment
-      label: free_weight_equipment
-      hint: null
-      type: select_multiple
+      label: Free Weights
+      hint: Check dumbbells, barbells, benches, and racks for cracked weights, damaged bars, and loose anchors.
+      type: select_one
       options:
-      - good
-      - needs attention
-      - defective
-      required: false
+      - Good
+      - Needs Attention
+      - Defective
+      - Not Applicable
+      required: true
     - id: 9
       name: other_equipment
-      label: other_equipment
-      hint: null
+      label: Other Equipment
+      hint: Describe any other equipment you inspected that is not listed above, with its condition.
       type: text
       options: []
       required: false
     - id: 10
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Notes
+      hint: Add any additional comments, follow-up actions, or items that need repair.
+      type: text
       options: []
       required: false

@@ -1,93 +1,45 @@
 # Canteen Subscription Form - Help Guide
 ## Purpose
-The Canteen Subscription Form is designed to collect information from students who want to enroll in the canteen's nutritious meal program. This form helps the canteen provide tailored meal experiences for enrolled students.
+This form enrolls a student in a school canteen's daily meal subscription program. It is filled out by the student together with a parent or guardian, who provides the student's details, family contact information, the chosen meal plan, dietary restrictions and food preferences, payment method, and the parental consent needed to participate. The canteen uses the collected information to plan menus, avoid allergens, generate invoices, and know who to contact if a food-related emergency arises.
 
 ## How To Complete This Form
-
-1.  Fill in your personal details, including your name, student ID, and grade level.
-2.  Provide your contact information, including email and phone number.
-3.  Choose your preferred meal plan and meal preferences.
-4.  Specify any dietary restrictions or allergies you may have.
-5.  Select your preferred payment method and subscription details.
-6.  Provide consent for your child to participate in the canteen's program.
-7.  Authorize the canteen to contact you in case of a food allergic reaction.
+1. Enter the student's name, school ID, and grade level.
+2. Provide the family's contact details, including the parent or guardian's name, email, and phone.
+3. Choose the subscription type and duration, and pick a start date.
+4. Tell us about dietary restrictions, allergies, meal type preferences, spice level, and foods to avoid.
+5. Choose a payment method and provide a billing address if invoices are needed.
+6. Review the parent consent and emergency-contact authorizations, then submit.
 
 ## Field-by-Field Explanation
-### 1.  **First Name** (`first_name`, `text`, required/optional)
 
-    *   Enter your first name.
-    ### 2.  **Last Name** (`last_name`, `text`, required/optional)
+* **First Name** (text, required): The student's first name.
+* **Last Name** (text, required): The student's last name.
+* **Student ID** (text, required): The school-issued student ID.
+* **Grade or Class Level** (select_one, required): Grade 1-3, Grade 4-6, Grade 7-9, Grade 10-12, College/University, or Other.
+* **Class or Section** (text, optional): The class or section, if your school uses it to sort meal deliveries.
+* **Email Address** (email, required): An email for subscription confirmations and updates.
+* **Phone Number** (text, optional): A phone number for the student or family.
+* **Parent or Guardian Name** (text, required): The name of the parent or guardian responsible for the subscription.
+* **Parent or Guardian Email** (email, required): The parent's email for billing and program updates.
+* **Parent or Guardian Phone** (text, required): The parent's phone, also used for emergency contact.
+* **Subscription Type** (select_one, required): Daily (5 meals per week), Three Days (3 meals per week), Two Days (2 meals per week), or Custom Plan.
+* **Subscription Duration** (select_one, required): Monthly, Quarterly, Semi-Annual, Annual, or Custom dates.
+* **Start Date** (date, required): The date the subscription begins.
+* **Dietary Restrictions or Allergies** (select_multiple, optional): Vegetarian, Vegan, Gluten-free, Dairy-free, Nut allergy, Shellfish allergy, Egg allergy, Soy allergy, Other allergies, or No restrictions.
+* **Detailed Allergy Information** (text, optional): More detail on any allergies, including severity, if useful to the kitchen.
+* **Preferred Meal Types** (select_multiple, optional): South Indian, North Indian, Continental, Chinese, Mexican, Italian, Asian Fusion, or Vegetarian Special.
+* **Spice Level Preference** (select_one, optional): Mild, Medium, Spicy, Very Spicy, or No preference.
+* **Foods to Avoid** (text, optional): Any foods the student dislikes or cannot eat.
+* **Special Meal Requests** (text, optional): Any special preparation requests.
+* **Subscription Cost (Display Only)** (number, optional): The calculated cost based on the selected plan — shown for reference, not entered by the family.
+* **Preferred Payment Method** (select_one, required): Online payment portal, Bank transfer, Credit/Debit card, Check, or Monthly invoice.
+* **Billing Address** (text, optional): The address for invoicing, if paying by invoice or check.
+* **I consent to my child participating in the canteen subscription program** (select_one, required): Yes, I consent or No.
+* **I authorize the canteen to contact me in case of food allergic reactions** (select_one, required): Yes, I authorize or No.
 
-    *   Enter your last name.
-    ### 3.  **Student ID** (`student_id`, `text`, required/optional)
+## Before publishing
 
-    *   Enter your school-issued ID.
-    ### 4.  **Grade Level** (`grade_level`, `select_one`, required/optional)
-
-    *   Select your grade level.
-    ### 5.  **Class or Section** (`class_section`, `text`, optional)
-
-    *   If applicable, enter your class or section.
-    ### 6.  **Email Address** (`email_address`, `email`, required/optional)
-
-    *   Enter your email address.
-    ### 7.  **Phone Number** (`phone_number`, `text`, optional)
-
-    *   Enter your contact phone number.
-    ### 8.  **Parent or Guardian Name** (`parent_name`, `text`, required/optional)
-
-    *   Enter your parent or guardian's name.
-    ### 9.  **Parent or Guardian Email** (`parent_email`, `email`, required/optional)
-
-    *   Enter your parent or guardian's email address.
-    ### 10. **Parent or Guardian Phone** (`parent_phone`, `text`, required/optional)
-
-    *   Enter your parent or guardian's contact phone number.
-    ### 11. **Subscription Type** (`subscription_type`, `select_one`, required/optional)
-
-    *   Select your subscription type (Daily, Three Days, Two Days, Custom Plan).
-    ### 12. **Subscription Duration** (`subscription_duration`, `select_one`, required/optional)
-
-    *   Select your subscription duration (Monthly, Quarterly, Semi-Annual, Annual, Custom dates).
-    ### 13. **Start Date** (`start_date`, `date`, required/optional)
-
-    *   Enter the start date of your subscription.
-    ### 14. **Dietary Restrictions or Allergies** (`dietary_restrictions`, `select_multiple`, optional)
-
-    *   Select all that apply (Vegetarian, Vegan, Gluten-free, Dairy-free, Nut allergy, Shellfish allergy, Egg allergy, Soy allergy, Other allergies, No restrictions).
-    ### 15. **Detailed Allergy Information** (`allergy_details`, `text`, optional)
-
-    *   Enter any additional allergy information (if needed).
-    ### 16. **Meal Type Preference** (`meal_type_preference`, `select_multiple`, optional)
-
-    *   Select your preferred meal types (South Indian, North Indian, Continental, Chinese, Mexican, Italian, Asian Fusion, Vegetarian Special).
-    ### 17. **Spice Level Preference** (`spice_level`, `select_one`, optional)
-
-    *   Select your preferred spice level (Mild, Medium, Spicy, Very Spicy, No preference).
-    ### 18. **Foods to Avoid** (`disliked_items`, `text`, optional)
-
-    *   List any food items you dislike.
-    ### 19. **Special Meal Requests** (`special_requests`, `text`, optional)
-
-    *   Enter any special meal requests.
-    ### 20. **Subscription Cost (Display Only)** (`subscription_cost`, `number`, optional)
-
-    *   This field displays your subscription cost (calculated based on your plan).
-    ### 21. **Preferred Payment Method** (`payment_method`, `select_one`, required/optional)
-
-    *   Select your preferred payment method (Online payment portal, Bank transfer, Credit/Debit card, Check, Monthly invoice).
-    ### 22. **Billing Address** (`billing_address`, `text`, optional)
-
-    *   Enter your billing address (for invoicing).
-    ### 23. **I Consent to my Child Participating in the Canteen Subscription Program** (`consent_agreement`, `select_one`, required/optional)
-
-    *   Select "Yes, I consent" to participate in the canteen's program.
-    ### 24. **I Authorize the Canteen to Contact Me in Case of a Food Allergic Reaction** (`emergency_notification`, `select_one`, required/optional)
-
-    *   Select "Yes, I authorize" for emergency contact.
-
-## Tips
-
-*   Please fill out the form carefully to ensure accurate and complete information.
-*   Ensure all required fields are completed to avoid any issues with your subscription.
-*   If you have any questions or need help, don't hesitate to contact the canteen staff.
+- **Parental consent:** the form's consent and emergency-contact fields are only meaningful if the parent or guardian actually completes the form. If a student can submit without parental involvement, the consent is not valid — decide how you verify the person submitting is the parent, and how you follow up when consent is missing.
+- **Allergy information is sensitive:** dietary restriction and allergy details are health-related personal data. Limit who in the canteen and school can see them, share them only with the staff who prepare or serve the student's meals, and follow your school's rules for storing and deleting this information after the subscription ends.
+- **Subscription cost is display-only:** the cost field is not calculated automatically in this form. Confirm that subscription pricing is set correctly in your billing system based on the chosen plan and duration, and tell the family on the confirmation page what they'll be charged so there are no surprises.
+- **Emergency contact follow-through:** the allergy-contact authorization is only useful if the canteen actually has a documented procedure for contacting parents during a reaction and staff know how to access the allergy information at serving time — confirm that process exists before publishing.

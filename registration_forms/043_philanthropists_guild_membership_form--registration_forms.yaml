@@ -4,187 +4,146 @@ inputSchema:
     title: Philanthropists Guild Membership Form
     pages:
     - id: 1
-      name: registration_form
-      label: registration_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as you would like it to appear on your membership records.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: We use this to send your membership confirmation and Guild updates.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional. We only call if we need to reach you about your application.
       type: text
       options: []
       required: false
-    - id: 2
-      name: address_form
-      label: address_form
-      hint: null
-      type: select_one
-      options:
-      - '0.0'
-      - '1.0'
-      required: true
-    - id: 3
-      name: city_form
-      label: city_form
-      hint: null
-      type: select_multiple
-      options:
-      - New York
-      - Los Angeles
-      - Chicago
-      - Austin
-      required: false
     - id: 4
-      name: state_form
-      label: state_form
-      hint: null
+      name: mailing_address
+      label: Mailing Address
+      hint: Your current street address where the Guild can send member correspondence.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: city
+      label: City
+      hint: Enter the city for your mailing address.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: state
+      label: State
+      hint: Select the state for your mailing address.
       type: select_one
       options:
       - New York
       - California
       - Illinois
       - Texas
-      required: false
-    - id: 5
-      name: zip_form
-      label: zip_form
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 6
-      name: email_form
-      label: email_form
-      hint: null
-      type: email
-      options: []
+      - Florida
+      - Pennsylvania
+      - Ohio
+      - Georgia
       required: true
     - id: 7
-      name: phone_form
-      label: phone_form
-      hint: null
+      name: zip_code
+      label: ZIP Code
+      hint: Enter the five-digit ZIP code for your mailing address.
       type: text
       options: []
       required: true
     - id: 8
-      name: notes_form
-      label: notes_form
-      hint: null
-      type: note
+      name: country
+      label: Country
+      hint: Select your country if you are applying from outside the United States.
+      type: text
       options: []
       required: false
     - id: 9
-      name: date_form
-      label: date_form
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 10
-      name: time_form
-      label: time_form
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 11
-      name: name_form
-      label: name_form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: organization_form
-      label: organization_form
-      hint: null
+      name: organization
+      label: Organization
+      hint: If you are applying on behalf of a company, foundation, or nonprofit, list its name here.
       type: text
       options: []
       required: false
+    - id: 10
+      name: role
+      label: Your Role
+      hint: Your title or role within the organization you listed above, if any.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: membership_level
+      label: Membership Level
+      hint: Select the level of membership you are applying for.
+      type: select_one
+      options:
+      - Individual Member
+      - Family Member
+      - Student Member
+      - Corporate Member
+      - Lifetime Member
+      required: true
+    - id: 12
+      name: philanthropy_interests
+      label: Areas of Philanthropy
+      hint: Select the causes you care most about so we can match you with the right Guild programs.
+      type: select_multiple
+      options:
+      - Education
+      - Health
+      - Environment
+      - Arts and Culture
+      - Poverty Relief
+      - Animal Welfare
+      - International Development
+      required: false
     - id: 13
-      name: role_form
-      label: role_form
-      hint: null
+      name: why_join
+      label: Why Do You Want to Join?
+      hint: Tell us briefly why you are interested in becoming a Guild member.
       type: text
       options: []
       required: false
     - id: 14
-      name: address_form
-      label: address_form
-      hint: null
-      type: text
-      options: []
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Select how you learned about the Philanthropists Guild.
+      type: select_one
+      options:
+      - Friend or Colleague
+      - Social Media
+      - Community Event
+      - Search Engine
+      - Other
       required: false
     - id: 15
-      name: zip_state_form
-      label: zip_state_form
-      hint: null
+      name: referral_name
+      label: Referred By
+      hint: If a current member referred you, enter their name so we can thank them.
       type: text
       options: []
       required: false
     - id: 16
-      name: zip_city_form
-      label: zip_city_form
-      hint: null
+      name: submitted_by
+      label: Submitted By
+      hint: Enter your name to confirm that the details above are accurate. If someone else submitted this form on your behalf, enter their name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: zip_country_form
-      label: zip_country_form
-      hint: null
-      type: text
+      name: application_date
+      label: Application Date
+      hint: Enter today's date. This is the date your application is considered submitted.
+      type: date
       options: []
-      required: false
-    - id: 18
-      name: zip_form
-      label: zip_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: zip_notes_form
-      label: zip_notes_form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: form_notes_form
-      label: form_notes_form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: user_notes_form
-      label: user_notes_form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: user_notes
-      label: user_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: form_notes
-      label: form_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: organization_notes
-      label: organization_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: submitted_by_form
-      label: submitted_by_form
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

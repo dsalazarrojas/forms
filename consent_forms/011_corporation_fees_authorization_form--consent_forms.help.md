@@ -1,34 +1,35 @@
-# Corporation Fees Authorization Form - Help Guide
+# Corporation Fee Payment Authorization Form - Help Guide
+
 ## Purpose
-The corporation fees authorization form is used to obtain authorization for corporation fees from the user.
+
+This form records a person's authorization for the corporation to pay fees to a vendor on their behalf, such as virtual office services or invoices from a small or new vendor. It is completed by the account holder or manager requesting the payment and reviewed by the corporation's billing team before any money moves. It captures the vendor's name and type, the exact fee, the maximum amount authorized, the effective date and time, and the business reason for the payment.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-* Fill in the required fields: vendor_name, and authorization_reason.
-* Select the vendor type that best describes the vendor.
-* Enter the fee amount and authorization amount, if applicable.
-* Choose whether you will be doing a credit build out or not.
-* Select the authorization date and time.
-* Enter the reason for authorization.
+1. Read the **Fee Authorization Request** note - it summarizes what you are authorizing.
+2. Select the **Vendor Type** that best describes who will be paid.
+3. Enter the **Fee Amount** - the exact fee on the vendor's invoice.
+4. Answer **Credit Build-Out Included?** - select Yes only if a credit build-out arrangement is part of this authorization.
+5. Enter the **Maximum Authorized Amount** - the total ceiling the corporation may pay under this authorization.
+6. Enter the **Authorization Date** and **Authorization Time** when the authorization takes effect.
+7. Explain in **Reason for Authorization** why these fees should be paid.
+8. Enter the **Vendor Name** exactly as it appears on the invoice.
 
 ## Field-by-Field Explanation
-* **vendor_type (Select One)**: Choose the type of vendor you are dealing with. This field has the following options:
-	+ Virtual Office
-	+ Small new vendor
 
-* **fee_amount (Number)**: If you are authorizing fees, this is where you enter the amount.
-* **credit_build_out (Select One)**: Choose whether you will be doing a credit build out or not.
-	+ Yes
-	+ No
+* **Fee Authorization Request** (`corporation_fees_authorization_form`, note): A summary of what completing this form authorizes.
+* **Vendor Type** (`vendor_type`, select_one, required): Category of the vendor being authorized - Virtual Office or Small new vendor.
+* **Fee Amount** (`fee_amount`, number, required): The exact fee to be paid to the vendor, in dollars (numbers only).
+* **Credit Build-Out Included?** (`credit_build_out`, select_one, required): Yes only if this authorization includes a credit build-out arrangement with the vendor.
+* **Maximum Authorized Amount** (`authorization_amount`, number, required): The highest total amount the corporation may pay under this authorization, in dollars.
+* **Authorization Date** (`authorization_date`, date, required): The date this authorization takes effect.
+* **Authorization Time** (`authorization_time`, time, required): The time of day this authorization takes effect.
+* **Reason for Authorization** (`authorization_reason`, text, required): Brief explanation of why the corporation should pay these fees (for example, monthly virtual office service).
+* **Vendor Name** (`vendor_name`, text, required): Full legal or trading name of the vendor receiving payment.
 
-* **authorization_amount (Number)**: If you are authorizing fees, this is where you enter the amount.
-* **authorization_date (Date)**: Enter the date of the authorization.
-* **authorization_time (Time)**: Enter the time of the authorization.
-* **authorization_reason (Text)**: Enter a brief reason for the authorization.
-* **vendor_name (Text)**: Enter the name of the vendor.
+## Before Publishing
 
-## Tips
-* Ensure that you fill in all required fields.
-* Enter the correct information for your vendor and authorization.
-* Review the form carefully before submitting it.
+* Confirm the fee amount and maximum authorized amount match the vendor's invoice and your company's spending limits before submitting - billing will reject authorizations that exceed your approval level.
+* Never include credit card numbers, bank account details, or passwords on this form; payments are processed through the corporation's billing system, not this form.
+* Keep a copy of the submitted authorization with your accounting records so recurring charges can be reconciled against it.
+* This form is an internal payment authorization only. It is not a contract with the vendor and does not replace any signed service agreement or procurement approval your company requires.

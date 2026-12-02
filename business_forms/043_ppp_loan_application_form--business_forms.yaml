@@ -1,180 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: ppp_loan_application_form
+    title: PPP Loan Application Intake
     pages:
     - id: 1
-      name: loan_application_form
-      label: loan_application_form
-      hint: null
+      name: business_legal_name
+      label: Business Legal Name
+      hint: As registered with the secretary of state
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: business_name
-      label: business_name
-      hint: null
+      name: dba_name
+      label: DBA Name If Different
+      hint: Leave blank if the operating name matches the legal name
       type: text
       options: []
       required: false
     - id: 3
       name: business_address
-      label: business_address
-      hint: null
+      label: Business Street Address
+      hint: Street, city, state, and ZIP
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: business_phone
-      label: business_phone
-      hint: null
+      label: Business Phone
+      hint: Best number to reach the authorized contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: business_email
-      label: business_email
-      hint: null
+      label: Business Email
+      hint: Application updates will be sent here
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: date_of_incorporation
-      label: date_of_incorporation
-      hint: null
+      label: Date Business Established
+      hint: Approximate formation date
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: business_website
-      label: business_website
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: business_structure
+      label: Business Structure
+      hint: Select the entity type
+      type: select_one
+      options:
+      - Sole Proprietorship
+      - Partnership
+      - LLC
+      - S Corporation
+      - C Corporation
+      - Nonprofit
+      - Independent Contractor / Self-Employed
+      required: true
     - id: 8
-      name: bank_account_number
-      label: bank_account_number
-      hint: null
-      type: text
+      name: employee_count
+      label: Number of Employees
+      hint: Current total including full-time and part-time
+      type: number
       options: []
-      required: false
+      required: true
     - id: 9
-      name: tax_id_number
-      label: tax_id_number
-      hint: null
-      type: text
+      name: loan_amount_requested
+      label: Loan Amount Requested
+      hint: Estimated amount, numbers only
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: owner_name
-      label: owner_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: intended_use
+      label: Intended Use of Funds
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Payroll and benefits
+      - Rent or lease payments
+      - Mortgage interest
+      - Utilities
+      - Other eligible business expenses
+      required: true
     - id: 11
-      name: owner_title
-      label: owner_title
-      hint: null
+      name: owner_name
+      label: Primary Owner Name
+      hint: Person authorized to apply on behalf of the business
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: owner_address
-      label: owner_address
-      hint: null
-      type: text
+      name: owner_email
+      label: Owner Email
+      hint: Direct contact for verification questions
+      type: email
       options: []
-      required: false
+      required: true
     - id: 13
       name: owner_phone
-      label: owner_phone
-      hint: null
+      label: Owner Phone
+      hint: Mobile or direct line
       type: text
       options: []
       required: false
     - id: 14
-      name: owner_email
-      label: owner_email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: supporting_docs_ready
+      label: Supporting Documents Ready
+      hint: Payroll, tax, and bank documents prepared for lender review
+      type: select_one
+      options:
+      - Yes — ready to provide to lender securely
+      - Partially ready
+      - Need guidance on what is required
+      required: true
     - id: 15
-      name: owner_tax_id_number
-      label: owner_tax_id_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: owner_business_relationship
-      label: owner_business_relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: owner_employer_name
-      label: owner_employer_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: owner_employer_phone
-      label: owner_employer_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: owner_employer_email
-      label: owner_employer_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: owner_dba_name
-      label: owner_dba_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: owner_dba_phone
-      label: owner_dba_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: owner_dba_email
-      label: owner_dba_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: owner_employees
-      label: owner_employees
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: owner_employees_employed
-      label: owner_employees_employed
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: owner_employees_employed_last_3_years
-      label: owner_employees_employed_last_3_years
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: certification_ack
+      label: Certification Acknowledgment
+      hint: Confirm you will provide true and complete information to the lender
+      type: select_one
+      options:
+      - I understand I must provide accurate, complete information and that the lender will verify eligibility
+      required: true

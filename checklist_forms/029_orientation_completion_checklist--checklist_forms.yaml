@@ -1,191 +1,122 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: orientation_completion_checklist
+    title: New Employee Orientation Completion Checklist
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Full name of the new hire who attended orientation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: completion_date
-      label: Completion Date
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: The role the new hire was hired into.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Team or department the new hire is joining, e.g. Operations, Sales.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: start_date
+      label: Employment Start Date
+      hint: The new hire's first day of work.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: completion_time
-      label: Completion Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: orientation_facilitator
-      label: Orientation Facilitator
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: orientation_location
-      label: Orientation Location
-      hint: null
-      type: text
+      name: orientation_date
+      label: Orientation Date
+      hint: Date the orientation session took place.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: orientation_topic_1
-      label: Orientation Topic 1
-      hint: null
+      name: facilitator
+      label: Facilitator Name
+      hint: Who led the orientation session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: orientation_topic_2
-      label: Orientation Topic 2
-      hint: null
-      type: text
-      options: []
+      name: location_or_format
+      label: Location Or Format
+      hint: How the session was delivered.
+      type: select_one
+      options:
+      - In person, main office
+      - In person, other site
+      - Virtual
+      - Hybrid
       required: false
     - id: 8
-      name: orientation_topic_3
-      label: Orientation Topic 3
-      hint: null
-      type: text
-      options: []
+      name: topics_covered
+      label: Topics Covered
+      hint: Check every orientation topic that was completed in the session.
+      type: select_multiple
+      options:
+      - Company history and values
+      - Workplace policies and code of conduct
+      - Benefits and payroll enrollment
+      - IT accounts and equipment setup
+      - Safety and emergency procedures
+      - Facility tour
+      - Team introductions
+      - Role-specific training overview
       required: false
     - id: 9
-      name: orientation_topic_4
-      label: Orientation Topic 4
-      hint: null
-      type: text
-      options: []
+      name: safety_review_completed
+      label: Safety Review Completed
+      hint: Whether the safety and emergency procedures portion was finished.
+      type: select_one
+      options:
+      - 'Yes'
+      - No, scheduled separately
+      - Not applicable
       required: false
     - id: 10
-      name: orientation_topic_5
-      label: Orientation Topic 5
-      hint: null
-      type: text
-      options: []
+      name: questions_addressed
+      label: Employee Questions Addressed
+      hint: Whether the new hire's questions during the session were resolved.
+      type: select_one
+      options:
+      - 'Yes'
+      - Follow-up needed
       required: false
     - id: 11
-      name: orientation_topic_6
-      label: Orientation Topic 6
-      hint: null
-      type: text
-      options: []
+      name: supervisor_notified
+      label: Supervisor Notified
+      hint: Whether the new hire's supervisor has been told orientation is complete.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 12
-      name: orientation_topic_7
-      label: Orientation Topic 7
-      hint: null
+      name: confirmed_by
+      label: Completion Recorded By
+      hint: Name of the HR staff member confirming this checklist.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: orientation_topic_8
-      label: Orientation Topic 8
-      hint: null
+      name: follow_up_items
+      label: Follow-Up Items
+      hint: Anything left open, such as pending badge pickup or benefits paperwork.
       type: text
       options: []
       required: false
     - id: 14
-      name: orientation_topic_9
-      label: Orientation Topic 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: orientation_topic_10
-      label: Orientation Topic 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: employee_name
-      label: Employee Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: employee_position
-      label: Employee Position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: supervisor_name
-      label: Supervisor Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: supervisor_department
-      label: Supervisor Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: supervisor_position
-      label: Supervisor Position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: orientation_completed_by
-      label: Orientation Completed By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: supervisor_job_title
-      label: Supervisor Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: notes
       label: Notes
-      hint: null
-      type: note
+      hint: Other comments about the session worth keeping on file.
+      type: text
       options: []
       required: false

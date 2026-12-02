@@ -1,56 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: inventory_management_form
+    title: Inventory Management Form
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
+      name: item_name
+      label: Item Name
+      hint: Enter the name of the inventory item being recorded.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_description
-      label: Form Description
-      hint: null
+      name: sku_part_number
+      label: SKU or Part Number
+      hint: Enter the item's SKU or part number as shown on the stock label.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: form_category
-      label: Form Category
-      hint: null
+      name: item_category
+      label: Item Category
+      hint: Select the category that best describes this item.
       type: select_one
       options:
-      - Manufacturing
-      - Other
-      required: false
+      - Raw Material
+      - Component
+      - Finished Good
+      - Packaging
+      - Supplies
+      required: true
     - id: 4
-      name: form_description
-      label: Description
-      hint: null
-      type: text
+      name: quantity_on_hand
+      label: Quantity on Hand
+      hint: Enter the current quantity of this item in stock.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: form_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: unit_of_measure
+      label: Unit of Measure
+      hint: Select the unit used to count this item.
+      type: select_one
+      options:
+      - Pieces
+      - Boxes
+      - Pallet
+      - Pounds
+      - Gallons
+      - Other
+      required: true
     - id: 6
-      name: form_time
-      label: Time
-      hint: null
-      type: time
+      name: reorder_level
+      label: Reorder Level
+      hint: Optional. Enter the quantity at which this item should be reordered.
+      type: number
       options: []
       required: false
     - id: 7
-      name: form_phone
-      label: Phone
-      hint: null
+      name: storage_location
+      label: Storage Location
+      hint: Optional. Enter the aisle, bin, or warehouse location where the item is stored.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: last_restock_date
+      label: Last Restock Date
+      hint: Optional. Select the date this item was last received or restocked.
+      type: date
+      options: []
+      required: false
+    - id: 9
+      name: notes
+      label: Notes
+      hint: Optional. Add any remarks about stock condition, quality issues, or ordering notes.
       type: text
       options: []
       required: false

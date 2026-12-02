@@ -1,45 +1,46 @@
-# customer_feedback_form_template - Help Guide
+# Customer Satisfaction Feedback Form - Help Guide
+
 ## Purpose
-This form is designed to collect feedback from customers about their experience with the company. It allows customers to provide information about themselves, their feedback, and their rating of the experience. This form should only be used when a customer has had a specific interaction with the company, such as a customer service experience or a product inquiry.
 
-## How To Complete This Form
+This form collects feedback from customers about their recent experience with our company. Customers use it to rate their satisfaction, share what went well or could be improved, and ask for follow-up if they'd like one. The responses help our team improve products, service, and the overall customer experience. You can fill it out anonymously by leaving your name and email blank.
 
-1.  To complete this form, follow the instructions below.
-2.  Fill out the **Customer Information** section with your name and email address.
-3.  In the **Customer Feedback** section, provide a detailed description of your experience.
-4.  In the **Rating** section, select a rating for your experience out of 5.
-5.  In the **Contact Us** section, select how you would like to be contacted for follow-up.
-6.  In the **Additional Information** section, provide any additional information you would like to share.
-7.  In the **Submit** section, select how you would like to submit your feedback.
-8.  Finally, submit the form by selecting the desired submit option.
+## How to Complete This Form
+
+To complete this form, follow these steps:
+
+1.  Add your name and email only if you'd like us to follow up — both are optional.
+2.  Tell us what your experience was about and when it happened.
+3.  Rate your satisfaction and let us know whether you'd recommend us.
+4.  Write your feedback, choose whether you'd like a follow-up, and submit.
 
 ## Field-by-Field Explanation
 
-*   **Customer Information** (`customer_info`, `text`, required: false): This section is for providing your name and email address. You can enter your name and email address in the provided fields.
-*   **Customer Name** (`customer_name`, `text`, required: false): This field is for entering your name.
-*   **Customer Email** (`customer_email`, `email`, required: false): This field is for entering your email address.
-*   **Customer Feedback** (`customer_feedback`, `note`, required: false): This field is for providing a detailed description of your experience.
-*   **Customer Rating** (`customer_rating`, `number`, required: false): This field is for rating your experience out of 5.
-*   **Contact Us** (`contact_us`, `select_one`, required: false): This field allows you to select how you would like to be contacted for follow-up.
-*   **Additional Information** (`customer_info_2`, `text`, required: false): This field is for providing any additional information you would like to share.
-*   **Name** (`customer_info_2_name`, `text`, required: false): This field is for entering a name.
-*   **Email** (`customer_info_2_email`, `email`, required: false): This field is for entering an email address.
-*   **Phone** (`customer_info_2_phone`, `text`, required: false): This field is for entering a phone number.
-*   **Info** (`customer_info_2_info`, `note`, required: false): This field is for providing any additional information you would like to share.
-*   **Address** (`customer_info_2_address`, `text`, required: false): This field is for entering an address.
-*   **Country** (`customer_info_2_country`, `select_one`, required: false): This field allows you to select a country.
-*   **City** (`customer_info_2_city`, `text`, required: false): This field is for entering a city.
-*   **State** (`customer_info_2_state`, `text`, required: false): This field is for entering a state.
-*   **ZIP/Postal** (`customer_info_2_postal`, `text`, required: false): This field is for entering a zip or postal code.
-*   **Submit** (`submit`, `select_multiple`, required: false): This field allows you to select how you would like to submit your feedback.
-*   **Rate** (`customer_info_2_rate`, `number`, required: false): This field is for rating your experience out of 5.
-*   **Rate Comment** (`customer_info_2_rate_comment`, `text`, required: false): This field is for providing a rate comment.
-*   **Submit** (`customer_info_2_submit`, `select_multiple`, required: false): This field allows you to select how you would like to submit your feedback.
+*   **Your Name (Optional)** (text, optional)
+    *   Add your name if you'd like us to follow up. Leave it blank to stay anonymous.
+*   **Email Address (Optional)** (email, optional)
+    *   Provide an email address only if you'd like a reply about your feedback.
+*   **What Was Your Experience About?** (select one, optional)
+    *   Choose the option that best matches the interaction you're providing feedback on.
+*   **Date of Your Experience (Optional)** (date, optional)
+    *   Select the day your experience happened, if you remember it.
+*   **How Satisfied Were You?** (select one, required)
+    *   Rate your overall satisfaction on the 1 to 5 scale.
+*   **Would You Recommend Us to Others?** (select one, required)
+    *   Let us know how likely you'd be to recommend us based on this experience.
+*   **Your Feedback** (text, required)
+    *   Tell us what you liked, what could be better, or what we could do differently.
+*   **Would You Like Someone to Follow Up?** (select one, optional)
+    *   Choose Yes if you'd like a response, and make sure your email address is filled in above.
 
 ## Tips
 
-*   Make sure to provide detailed feedback in the **Customer Feedback** field.
-*   Choose a rating that reflects your experience.
-*   Select the desired contact option in the **Contact Us** field.
-*   Enter accurate information in the **Customer Information** and **Additional Information** fields.
-*   Select the desired submit option in the **Submit** field.
+*   You can submit this form anonymously — just leave your name and email blank.
+*   Be specific in your feedback so we know exactly what to improve.
+*   If you'd like a reply, say Yes to follow-up and double-check your email address.
+
+## Before publishing
+
+*   This feedback form is not a substitute for a formal complaints process — don't imply that submitting it starts a refund, chargeback, or legal claim.
+*   If you allow anonymous feedback, keep name and email optional and state how the responses will be used.
+*   Decide who receives and responds to follow-up requests before launch, and set an honest expectation for how quickly someone will reply.
+*   If you plan to publish customer feedback as testimonials, get the customer's explicit consent first.

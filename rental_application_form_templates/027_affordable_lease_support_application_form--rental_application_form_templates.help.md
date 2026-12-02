@@ -1,60 +1,60 @@
 # Affordable Lease Support Application Form - Help Guide
 
 ## Purpose
-This form collects information from applicants for rental assistance programs, including demographics, household composition, income, and housing preferences.
+This form is for individuals and families applying for an affordable housing or lease support program. It collects your contact and household details, your income and current housing expenses, and what you are looking for in housing, so the program can check eligibility and match you to a suitable unit. The information you provide is used to determine whether you qualify for support and is verified with the documents you list.
 
 ## How To Complete This Form
-
-To complete this form, please follow these steps:
-
-1. Fill in your demographic information, including full name, date of birth, social security number, email address, phone number, and current address.
-2. Describe your current housing situation, including whether you are renting, staying with relatives/friends, temporarily housed, homeless, or have other arrangements.
-3. Provide information about your household composition, including the number of people in your household and their relationships.
-4. Report your income information, including primary source of income, monthly gross income, and other household income.
-5. Provide details about your current monthly rent and utilities costs.
-6. Specify your desired rent amount and preferred housing location.
-7. Choose the type of housing unit you are seeking.
-8. If applicable, indicate any accessibility needs and provide more details.
-9. Describe any special circumstances affecting your housing needs.
-10. Report your history of emergency assistance, eviction, and criminal background.
-11. Certify that you have provided accurate information and sign the form to submit your application.
+1. Fill in your personal details, including your legal name, date of birth, social security number, email, phone, and current address.
+2. Describe your current housing situation and your household, including household size, dependent children, and each member's age and relationship.
+3. Report your income - primary source, your own monthly gross income, other household income, and the combined total - and list the documents you can provide to verify it.
+4. Enter your current monthly rent and utilities, then set the rent amount you can afford and your housing preferences.
+5. Note any accessibility needs, special circumstances, and your history of emergency assistance, eviction, and criminal background.
+6. Complete the certifications and sign the form to submit your application.
 
 ## Field-by-Field Explanation
 
-* **Full Name** (`full_name`, `text`, required): Enter your complete legal name.
-* **Date of Birth** (`date_of_birth`, `date`, required): Enter the date of your birth.
-* **Social Security Number** (`social_security_number`, `text`, required): Enter your social security number for verification purposes.
-* **Email Address** (`email_address`, `email`, required): Enter your email address for communication about your application.
-* **Phone Number** (`phone_number`, `text`, required): Enter your primary phone number for contact.
-* **Current Address** (`current_address`, `text`, required): Enter your current residential address.
-* **Current Housing Situation** (`current_housing_situation`, `select_one`, required): Describe your current housing arrangement, choosing from the options provided.
-* **Household Size** (`household_size`, `number`, required): Enter the total number of people in your household.
-* **Dependent Children Count** (`dependent_children_count`, `number`, required): Enter the number of dependent children in your household.
-* **Household Member Details** (`household_member_details`, `text`, required): Describe the ages and relationships of all household members.
-* **Primary Income Source** (`primary_income_source`, `select_one`, required): Indicate your primary source of income from the options provided.
-* **Monthly Gross Income** (`monthly_gross_income`, `number`, required): Enter your total monthly income before taxes and deductions.
-* **Other Household Income** (`other_household_income`, `number`, required): Enter the monthly income of other household members.
-* **Total Monthly Household Income** (`total_household_income`, `number`, required): Enter the combined monthly income of all household members.
-* **Income Verification Documents** (`income_verification_documents`, `select_multiple`, required): Choose the documents you can provide to verify income, selecting from the options provided.
-* **Current Monthly Rent** (`current_monthly_rent`, `number`, required): Enter how much you currently pay for rent.
-* **Current Monthly Utilities** (`current_monthly_utilities`, `number`, required): Enter how much you currently pay for utilities.
-* **Housing Expense Hardship** (`housing_expense_hardship`, `select_one`, required): Indicate whether your current housing expenses are causing financial hardship, choosing from the options provided.
-* **Desired Rent Amount** (`desired_rent_amount`, `number`, required): Specify the maximum rent you can afford.
-* **Preferred Housing Location** (`preferred_housing_location`, `text`, required): Enter the area or neighborhood you are looking for housing in.
-* **Housing Unit Preference** (`housing_unit_preference`, `select_one`, required): Choose the type of housing unit you are seeking from the options provided.
-* **Accessibility Needs** (`accessibility_needs`, `select_one`, required): Indicate if you have any accessibility requirements, choosing from the options provided.
-* **Accessibility Details** (`accessibility_details`, `text`, optional): Provide more details about your accessibility needs if applicable.
-* **Special Circumstances** (`special_circumstances`, `text`, optional): Describe any special circumstances affecting your housing needs.
-* **Emergency Assistance History** (`emergency_assistance_history`, `select_one`, required): Indicate whether you have received emergency rental assistance before, choosing from the options provided.
-* **Eviction History** (`eviction_history`, `select_one`, required): Indicate whether you have been evicted from a rental property, choosing from the options provided.
-* **Criminal Background** (`criminal_background`, `select_one`, required): Indicate whether you have any criminal convictions that might affect rental eligibility, choosing from the options provided.
-* **Income Limit Compliance** (`income_limit_compliance`, `select_one`, required): Certify that your household income meets the program's income limits, choosing from the options provided.
-* **Information Accuracy Certification** (`information_accuracy_certification`, `select_one`, required): Certify that all information provided is true and accurate, choosing from the options provided.
-* **Electronic Signature** (`authorization_signature`, `text`, required): Sign your application electronically to submit it.
+* **Full Name**: Enter your complete legal name.
+* **Date of Birth**: Enter your date of birth.
+* **Social Security Number**: Enter your social security number for verification purposes.
+* **Email Address**: Enter an email address for communication about your application.
+* **Phone Number**: Enter your primary phone number for contact.
+* **Current Address**: Enter your current residential address.
+* **Current Housing Situation**: Select your current housing arrangement - renting, staying with relatives or friends, temporary housing, shelter, or other.
+* **Household Size**: Enter the total number of people in your household.
+* **Number of Dependent Children**: Enter how many dependent children live in your household.
+* **Household Member Details**: List the ages and relationships of all household members.
+* **Primary Income Source**: Select your main source of income - employment, self-employment, benefits, disability, retirement, unemployment, or other.
+* **Monthly Gross Income**: Enter your total monthly income before taxes and deductions.
+* **Other Household Income**: Enter the monthly income of other household members.
+* **Total Monthly Household Income**: Enter the combined monthly income of all household members.
+* **Income Verification Documents**: Select the documents you can provide to verify income, such as pay stubs, tax returns, bank statements, or award letters.
+* **Current Monthly Rent**: Enter how much you currently pay for rent.
+* **Current Monthly Utilities**: Enter how much you currently pay for utilities.
+* **Housing Expense Hardship**: Select Yes if your current housing expenses are causing financial hardship, or No if they are not.
+* **Desired Rent Amount**: Enter the maximum rent you can afford.
+* **Preferred Housing Location**: Enter the area or neighborhood you are looking for housing in.
+* **Housing Unit Preference**: Select the type of unit you are seeking - studio, or 1 to 4-plus bedrooms.
+* **Accessibility Needs**: Select Yes if you have accessibility requirements, or No if you do not.
+* **Accessibility Details**: If you answered Yes to accessibility needs, describe the specific requirements.
+* **Special Circumstances**: Describe any special circumstances affecting your housing needs.
+* **Emergency Assistance History**: Select Yes if you have received emergency rental assistance before, or No if you have not.
+* **Eviction History**: Select Yes if you have ever been evicted from a rental property, or No if you have not.
+* **Criminal Background**: Select Yes if you have criminal convictions that might affect rental eligibility, or No if you do not.
+* **Income Limit Compliance**: Select Yes to certify that your household income meets the program's income limits.
+* **Information Accuracy Certification**: Select Yes to certify that all information provided is true and accurate.
+* **Electronic Signature**: Enter your signature to submit the application.
+
+## Before publishing
+This form collects sensitive personal and financial information for a housing assistance program. Before you make it live:
+- The social security number, income, and housing details are highly sensitive. Confirm the legal basis for collecting them, who can access them, how they are stored and protected, and how long they are kept. Apply your jurisdiction's data-protection rules.
+- Submitting this form is not an approval or a guarantee of assistance. Make it clear that eligibility is determined only after income verification and review, and that providing false information can disqualify an application.
+- Screening questions such as eviction history and criminal background must comply with fair housing laws and local screening rules, including any "ban the box" restrictions. Have legal counsel review the questions before use.
+- Confirm the program's income limits and update the income-limit certification wording to match them.
+- Decide who verifies the listed documents and how applicants are notified of the decision.
 
 ## Tips
-
-* Please ensure all fields marked as required are filled out accurately and completely.
-* You can select multiple documents to verify income from the "Income Verification Documents" field.
-* If you have any accessibility needs, please provide more details to help us understand your requirements.
-* Remember to certify that all information provided is true and accurate.
+* Enter your legal name and social security number exactly as they appear on your documents.
+* Be accurate with income figures - the total monthly household income is what drives eligibility.
+* List every income verification document you can provide to avoid follow-up requests.
+* Answer the eviction and criminal background questions honestly; false information can affect your application.
+* Review your answers and sign the form before submitting.

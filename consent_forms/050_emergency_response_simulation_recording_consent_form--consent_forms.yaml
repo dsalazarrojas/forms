@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: emergency_response_simulation_role
       label: What is your role in the simulation?
-      hint: null
+      hint: Choose the role you are taking part in during the simulation.
       type: select_one
       options:
       - Simulation Participant
@@ -16,7 +16,7 @@ inputSchema:
     - id: 2
       name: emergency_response_simulation_role_team
       label: What is your role in the emergency response team?
-      hint: null
+      hint: If you are part of an emergency response team, choose your team role.
       type: select_one
       options:
       - Team Member
@@ -26,68 +26,64 @@ inputSchema:
     - id: 3
       name: date_of_birth
       label: What is your date of birth?
-      hint: null
+      hint: Enter your date of birth. It is used to confirm consent requirements.
       type: date
       options: []
       required: false
     - id: 4
       name: simulation_location
       label: What is the location of your role in the simulation?
-      hint: null
+      hint: Enter where the simulation will take place.
       type: text
       options: []
       required: false
     - id: 5
       name: simulation_date
       label: What is the date of the simulation?
-      hint: null
-      type: text
+      hint: Enter the date of the simulation.
+      type: date
       options: []
       required: false
     - id: 6
       name: simulation_time
       label: What is the time of the simulation?
-      hint: null
+      hint: Enter the time of the simulation.
       type: time
       options: []
       required: false
     - id: 7
       name: simulation_recording
       label: Are you aware that the simulation will be recorded?
-      hint: null
+      hint: Tick the box to confirm you know the simulation will be recorded.
       type: checkbox
-      options:
-      - Option A
-      - Option B
+      options: []
       required: false
     - id: 8
       name: agree_to_recording
       label: Do you agree to the recording?
-      hint: null
+      hint: Tick the box to give your consent to being recorded during the simulation.
       type: checkbox
-      options:
-      - I agree
-      - I do not agree
+      options: []
       required: true
     - id: 9
       name: simulation_duration
       label: What is the expected duration of the simulation?
-      hint: null
+      hint: Enter the expected length of the simulation in minutes.
       type: number
       options: []
       required: false
     - id: 10
       name: emergency_contact
       label: What is the contact number of your emergency contact?
-      hint: null
+      hint: Enter the phone number of your emergency contact.
       type: text
       options: []
       required: false
     - id: 11
       name: medical_conditions
       label: Do you have any medical conditions or concerns that may affect your participation?
-      hint: null
-      type: select_multiple
+      hint: Choose Yes or No so the instructors can plan for your safety.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
@@ -95,7 +91,7 @@ inputSchema:
     - id: 12
       name: supervisor_contact
       label: What is the contact number of your supervisor/parent/primary caregiver?
-      hint: null
+      hint: Enter the contact number of your supervisor, parent, or primary caregiver.
       type: text
       options: []
       required: false

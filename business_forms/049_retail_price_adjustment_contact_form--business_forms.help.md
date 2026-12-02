@@ -1,23 +1,31 @@
-# retail_price_adjustment_contact_form - Help Guide
+# Retail Price Adjustment Contact Form - Help Guide
+
 ## Purpose
-This form is for retailers to contact the pricing team regarding price adjustments for their retail products. It is used to gather information about products, pricing strategies, and any additional comments or supporting documents that may be relevant to the price adjustment.
+
+This form is for retailers to contact the pricing team and request a price adjustment on one or more of their products. It collects the retailer's identity and contact details, a description of the product, the current and requested prices, and the reason for the change so the pricing team can review and respond. This form is a request and contact channel only; submitting it does not change any price.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Select "Retailer Information" to provide your store name, address, and contact details.
-2. In "Pricing Information", describe the product(s) you are inquiring about, including the price adjustment you are seeking.
-3. In "Pricing Team Information", provide the contact details of the person responsible for pricing in your organization.
-4. In "Additional Comments", you can add any additional information or context that may be helpful for the pricing team.
-5. If you have any supporting documents such as sales records or product descriptions, attach them as "Supporting Document 1" and "Supporting Document 2" respectively.
+1. In "Retailer Name" and "Contact Person", enter the business name and the person who should receive the reply.
+2. Provide a working email address in "Contact Email" so the pricing team can confirm the request and send updates.
+3. In "Product Description", describe the product and include its SKU or item number if available.
+4. Enter the "Current Price" and the "Requested Price" exactly as you want them reviewed.
+5. In "Reason for Adjustment", choose the option that best explains the change.
+6. Use "Additional Details" to add deadline, sales, or supporting-document context the team should know.
 
 ## Field-by-Field Explanation
-* **Page 1**: 
-    * **Page 1**: This page is just for information purposes. Please do not fill this page. You will not need to enter any information here.
-* **Retailer Information** (required): Enter your store name, address, and contact details.
-* **Pricing Information** (required): Describe the product(s) you are inquiring about, including the price adjustment you are seeking.
-* **Pricing Team Information** (required): Provide the contact details of the person responsible for pricing in your organization.
-* **Additional Comments**: You can add any additional information or context that may be helpful for the pricing team.
-* **Supporting Document 1**: If you have any supporting documents such as sales records or product descriptions, attach them here.
-* **Supporting Document 2**: If you have any additional supporting documents, attach them here.
-* **Review and Approval** (required): This is a review and approval section for the pricing team to assess and validate the price adjustment request. Please provide any comments or feedback here.
+
+* **Retailer Name** (required): Enter the full name of your store or business as it appears on your retail account.
+* **Contact Person** (required): Name of the person on your team who the pricing team should contact about this request.
+* **Contact Email** (required): We will confirm your request at this address and send you updates as it is reviewed.
+* **Product Description** (required): Name or describe the product or products whose price needs adjusting, including the SKU or item number if you have it.
+* **Current Price** (required): Enter the price that is currently listed or charged for this product.
+* **Requested Price** (required): Enter the new price you are requesting for this product.
+* **Reason for Adjustment** (required): Choose the option that best explains why this price needs to change. Select "Other" and describe the situation in the details field if none of the options fit.
+* **Additional Details** (optional): Add any context that will help the pricing team review the request, such as a deadline, a sales record, or supporting document.
+
+## Before publishing
+
+Before you publish this form, confirm that the prices customers see are accurate and that any price change you mention is consistent with your current retail policy. Remember that this form only collects adjustment requests: do not present it as a binding price-change agreement or as a guarantee that a requested price will take effect. If you store retailer business contact details from submissions, make sure you can explain how that data is used and retained, and remove or anonymize it when it is no longer needed. Review the "Reason for Adjustment" options once a year so they still match the situations retailers actually contact you about.

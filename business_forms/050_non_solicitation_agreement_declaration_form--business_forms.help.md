@@ -1,34 +1,32 @@
-# non_solicitation_agreement_declaration_form - Help Guide
+# Non-Solicitation Agreement Declaration Form - Help Guide
+
 ## Purpose
-This form is a non-solicitation agreement declaration form used to document an individual's non-solicitation agreement with a business.
+
+This form captures a written declaration that an individual understands and agrees to non-solicitation restrictions tied to a business — typically not to solicit its employees, clients, or vendors for a defined period after employment or engagement ends. It is used by HR departments and business owners to document consent before or at the start of a working relationship. The completed form records who made the declaration, the scope agreed to, and the effective date.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. **Fill in Business Name**: Enter the name of the business you are affiliated with.
-2. **Enter Business Address**: Provide the address of the business.
-3. **Select Non-Solicitation Agreement**: Choose 'Yes' or 'No' to indicate whether you are entering into a non-solicitation agreement with the business.
-4. **List Employee Names**: Select the name of the employees involved in the agreement (e.g. John and Jane).
-5. **Enter Employee Titles**: Type in the job title of the employees.
-6. **Enter Dates of Service Start and End**: Fill in the start and end dates of the employee's service.
-7. **Enter Signature**: Sign the form as an acknowledgment of your agreement.
-8. **Enter Date and Time**: Fill in the current date and time.
+Enter your legal name and the company's legal name, select the relationship type that applies to you, and check each scope item you are agreeing to honor. Choose the restricted period as written in your underlying agreement, enter the effective start date, add any exceptions in the notes field, then sign and date the declaration.
 
 ## Field-by-Field Explanation
-- **Business Name** (`business_name`, text, required): Enter the name of the business you are affiliated with.
-- **Business Address** (`business_address`, text, required): Provide the address of the business.
-- **Non-Solicitation Agreement** (`solicitation_agreement`, select_one, required): Choose 'Yes' or 'No' to indicate whether you are entering into a non-solicitation agreement with the business.
-  - 'Yes': I am entering into a non-solicitation agreement with the business.
-  - 'No': I am not entering into a non-solicitation agreement with the business.
-- **Employee Names** (`employee_names`, select_multiple, required): Select the name(s) of the employee(s) involved in the agreement (e.g. John and Jane).
-- **Employee Titles** (`employee_titles`, text, required): Type in the job title of the employee(s) (e.g. Sales Representative).
-- **Dates of Service Start** (`employee_dates_of_service_start`, date, required): Enter the start date of the employee's service.
-- **Dates of Service End** (`employee_dates_of_service_end`, date, required): Enter the end date of the employee's service.
-- **Signature** (`signature`, text, required): Sign the form as an acknowledgment of your agreement.
-- **Date** (`date`, date, required): Fill in the current date.
-- **Time** (`time`, time, optional): Fill in the current time (optional).
+
+- **Important Notice** (`introduction`, note): Clarifies this is a record of your declaration and not legal advice; you should consult counsel before signing.
+- **Declarant Full Name** (`declarant_name`, text, required): Your full legal name. Use the name that matches your employment or contractor agreement.
+- **Business or Company Name** (`business_name`, text, required): Legal entity protected by the restriction. Example: "Acme Consulting LLC."
+- **Business Address** (`business_address`, text): Principal business address for identification. Optional if already on file.
+- **Your Relationship to the Business** (`relationship_type`, select_one, required): Choose the role that triggers the obligation — employee, contractor, partner, or applicant.
+- **Non-Solicitation Scope You Are Acknowledging** (`agreement_scope`, select_multiple, required): Check each restriction you accept: employees, clients, vendors, or indirect recruiting.
+- **Restricted Period** (`restricted_period`, select_one): Time window after separation. Match this exactly to the language in your signed agreement; choose Other and explain in notes if your period differs.
+- **Agreement Effective Start Date** (`effective_start_date`, date, required): When the obligation begins, usually the hire date or agreement signing date.
+- **Additional Details or Exceptions** (`additional_notes`, text): Exceptions, carve-outs, or geographic limits. Leave blank if the agreement has none.
+- **Declarant Signature** (`declarant_signature`, text, required): Type your full legal name as an electronic signature.
+- **Signature Date** (`signature_date`, date, required): Date you are signing.
+
+## Before publishing
+
+This template records a declaration; it does not create an enforceable non-solicitation agreement on its own and does not guarantee legal sufficiency or compliance with employment laws in any jurisdiction. Have employment counsel draft or review the actual restrictive language that this form references, and ensure enforceable elements like consideration, scope, duration, and geography comply with your state law. Customize the scope list and restricted-period options to mirror the operative agreement exactly, add your privacy and retention notice, and store signed declarations securely with limited access.
 
 ## Tips
-- Make sure to review the form carefully before submitting it.
-- Ensure the information is accurate and up-to-date.
-- Do not submit a duplicate or altered version of this form.
+
+- Always attach or hyperlink the full underlying agreement so the declarant can read the complete terms before signing — the form alone is not the agreement.
+- Keep the scope checklist narrow and accurate; checking a restriction here that is not in the signed agreement creates inconsistency.

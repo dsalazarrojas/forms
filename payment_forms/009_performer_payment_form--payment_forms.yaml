@@ -1,94 +1,95 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
-    title: performer_payment_form
+    title: Performer Payment Form
     pages:
     - id: 1
-      name: event_organizer
-      label: event_organizer
-      hint: null
+      name: performer_name
+      label: Performer name
+      hint: Enter the full name of the performer receiving payment.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: performer_email
+      label: Performer email
+      hint: Enter the performer's email address for payment confirmation.
+      type: email
+      options: []
+      required: false
+    - id: 3
+      name: engagement_name
+      label: Engagement or event
+      hint: Enter the event, show, or engagement this payment is for.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: engagement_date
+      label: Engagement date
+      hint: Choose the date the performance or engagement took place.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: invoice_reference
+      label: Invoice or reference number
+      hint: Enter an invoice, contract, or reference number, if one exists.
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 6
+      name: payment_amount
+      label: Payment amount
+      hint: Enter the amount to be paid for this engagement.
+      type: number
+      options: []
+      required: true
+    - id: 7
       name: payment_method
-      label: payment_method
-      hint: null
+      label: Payment method
+      hint: Choose how the payment will be made.
       type: select_one
       options:
-      - Visa
-      - Mastercard
-      - Amex
-      required: false
-    - id: 3
+      - Bank transfer
+      - Check
+      - Cash
+      - PayPal
+      - Venmo
+      - Zelle
+      - Other
+      required: true
+    - id: 8
       name: payment_status
-      label: payment_status
-      hint: null
-      type: select_multiple
+      label: Payment status
+      hint: Choose the current status of this payment.
+      type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 4
+      - Not yet paid
+      - Payment requested
+      - Processing
+      - Paid
+      - Partial payment
+      required: true
+    - id: 9
       name: payment_date
-      label: payment_date
-      hint: null
+      label: Payment date
+      hint: Choose the date the payment was made or is scheduled to be made.
       type: date
       options: []
       required: false
-    - id: 5
-      name: payment_amount
-      label: payment_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: payment_details
-      label: payment_details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: payment_status_note
-      label: payment_status_note
-      hint: null
-      type: select_one
-      options:
-      - Paid
-      - Not Paid
-      - Partially Paid
-      required: false
-    - id: 8
-      name: payment_method_type
-      label: payment_method_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 10
-      name: payment_amount
-      label: payment_amount
-      hint: null
-      type: number
+      name: approved_by
+      label: Approved by
+      hint: Enter the name of the approver, if approval is required before paying.
+      type: text
       options: []
       required: false
     - id: 11
-      name: payment_details
-      label: payment_details
-      hint: null
-      type: note
+      name: payment_notes
+      label: Payment notes
+      hint: Add any notes about the payment, such as deductions, fees, or agreements.
+      type: text
       options: []
       required: false

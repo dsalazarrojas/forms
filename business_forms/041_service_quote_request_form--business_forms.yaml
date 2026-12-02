@@ -1,88 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: service_quote_request_form
+    title: Service Quote Request Form
     pages:
     - id: 1
-      name: service_quote_form
-      label: Service Quote Request Form
-      hint: null
+      name: quote_intro
+      label: Request a Service Quote
+      hint: Tell us what you need — we will reply with a tailored quote and timeline.
       type: note
       options: []
       required: false
     - id: 2
-      name: company_name
-      label: company_name
-      hint: null
+      name: requester_name
+      label: Full Name
+      hint: Name of the person requesting the quote.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: company_name
+      label: Company or Organization
+      hint: Business you represent, or Individual if personal.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Email
+      hint: Address where we should send your quote.
       type: email
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 5
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Phone
+      hint: Number where we can reach you with questions.
       type: text
       options: []
       required: false
-    - id: 5
-      name: service_requests
-      label: service_requests
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 6
-      name: requested_services
-      label: requested_services
-      hint: null
+      name: service_type
+      label: Service Type
+      hint: Choose the service you would like a quote for.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Consulting
+      - Installation
+      - Maintenance and Repair
+      - Training
+      - Marketing and Creative
+      - Other — Describe Below
+      required: true
     - id: 7
-      name: estimated_time
-      label: estimated_time
-      hint: null
-      type: time
+      name: service_details
+      label: Service Details
+      hint: Describe the scope, goals, and any specific requirements.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: estimated_budget
-      label: estimated_budget
-      hint: null
-      type: number
+      name: desired_timeline
+      label: Desired Timeline
+      hint: When you need the work completed or started.
+      type: text
       options: []
       required: false
     - id: 9
-      name: service_type
-      label: service_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: estimated_budget
+      label: Estimated Budget
+      hint: Range you have in mind, for example 2000-5000, or Flexible.
+      type: text
+      options: []
       required: false
     - id: 10
       name: additional_comments
-      label: additional_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: business_name
-      label: business_name
-      hint: null
+      label: Additional Comments
+      hint: Anything else that will help us price the work accurately.
       type: text
       options: []
       required: false

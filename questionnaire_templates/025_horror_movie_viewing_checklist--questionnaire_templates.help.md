@@ -1,121 +1,36 @@
-thinking
-
-This form is designed to collect information about movies. It is intended to be used by users to provide details about a specific horror movie. The form is a collection of various fields that cover different aspects of the movie, such as genre, director, release year, rating, plot, and more. The fields are designed to be filled out by users who want to catalog or review horror movies.
-
-To ensure accuracy and consistency, please fill out the form completely and carefully. If you are unsure about any field or option, please refer to the field-by-field explanations below.
-
-</thinking>
-
 # Horror Movie Viewing Checklist - Help Guide
+
 ## Purpose
-This form is designed to collect information about horror movies.
+Use this checklist to catalog a horror movie you have watched and record your review for your personal watch history. It is meant for anyone keeping a log of films — a blogger, a reviewer, or a fan building a collection. It captures the movie's title, director, year, genre, rating, plot, atmosphere, and standout elements like effects, scenes, and performances. Fill it out right after watching so your notes stay fresh.
 
 ## How To Complete This Form
-- Take a few minutes to review each field carefully and provide accurate information about the movie.
-- Make sure to fill out each required field (marked as "required" in the field-by-field explanation below).
+1. Enter the movie's title, director, and release year.
+2. Give the movie a rating, select its genres, and note its runtime.
+3. Summarize the plot and describe the main character, setting, and atmosphere.
+4. Add your score, a best scene, any awards or notable cast, and any other notes.
+5. Review your entries and submit.
 
 ## Field-by-Field Explanation
-### Horror Genre (1)
-* **Horror Genre**: Select all applicable genres for the movie.
-	+ Options: 'Yes', 'No'
 
-### Director (2)
-* **Director**: Enter the director's name.
-	+ This is the person responsible for directing the movie.
+* **Movie Title** (`movie_title`, text, required): Enter the title of the horror movie you watched.
+* **Director** (`director`, text, required): Enter the name of the person who directed the movie.
+* **Release Year** (`release_year`, number, required): Enter the year the movie was released, for example 1973.
+* **Your Rating** (`rating`, select_one, required): Select the rating you would give this movie (Great, Good, Fair, or Poor).
+* **Genre** (`genre`, select_multiple, optional): Select the horror subgenres that apply. Choose all that apply.
+* **Runtime (Minutes)** (`runtime_minutes`, number, optional): Enter the movie's runtime in minutes, for example 112.
+* **Plot Summary** (`plot_summary`, note, required): Write a brief summary of the story. Keep it spoiler-free if you plan to share the list.
+* **Main Character** (`main_character`, text, optional): Enter the name of the main character or protagonist.
+* **Setting** (`setting`, text, optional): Enter where or when the movie takes place, such as a cabin in the woods or 1980s suburbia.
+* **Atmosphere** (`atmosphere`, select_multiple, optional): Select the words that best describe the movie's tone. Choose all that apply.
+* **Special Effects** (`special_effects`, select_one, optional): Select the type of effects the movie relies on most (Practical Effects, CGI, Mixed, or Minimal).
+* **Your Score (1-10)** (`score_out_of_10`, number, optional): Enter a score from 1 (worst) to 10 (best) to compare movies in your list.
+* **Best Scene** (`best_scene`, note, optional): Describe the scene that stood out most, or leave blank.
+* **Awards** (`awards`, text, optional): List any notable awards the movie has won, or leave blank.
+* **Cast Highlights** (`cast_highlights`, text, optional): List any performances worth remembering.
+* **Notes** (`notes`, note, optional): Add any other observations about the movie.
 
-### Release Year (3)
-* **Release Year**: Enter the release year of the movie.
-	+ Please enter a year in the format of "YYYY".
-
-### Rating (4)
-* **Rating**: Choose the rating for the movie.
-	+ Options: 'Good', 'Fair'
-
-### Plot (5)
-* **Plot**: Enter a brief description of the movie's plot.
-	+ This is the main storyline of the movie.
-
-### Main Character (6)
-* **Main Character**: Select if the movie has a main character.
-	+ Options: 'Yes', 'No'
-
-### Supporting Characters (7)
-* **Supporting Characters**: Select all applicable supporting characters.
-	+ Options: 'Yes', 'No'
-
-### Setting (8)
-* **Setting**: Select if the movie takes place in a specific setting.
-	+ Options: 'Yes', 'No'
-
-### Theme (9)
-* **Theme**: Select if the movie has a specific theme.
-	+ Options: 'Yes', 'No'
-
-### Atmosphere (10)
-* **Atmosphere**: Select the atmosphere of the movie.
-	+ Options: 'Yes', 'No'
-
-### Special Effects (11)
-* **Special Effects**: Select all applicable special effects.
-	+ Options: 'Yes', 'No'
-
-### Score (12)
-* **Score**: Enter the score of the movie.
-	+ Please enter a numerical value.
-
-### Length (13)
-* **Length**: Enter the length of the movie in minutes.
-	+ Please enter a numerical value.
-
-### Cast (14)
-* **Cast**: Select all applicable cast members.
-	+ Options: 'Yes', 'No'
-
-### Awards (15)
-* **Awards**: Select all applicable awards won by the movie.
-	+ Options: 'Yes', 'No'
-
-### Notes (16)
-* **Notes**: Enter any additional notes about the movie.
-	+ This is an optional field for extra details.
-
-### Director (17)
-* **Director**: Enter the director's name (same as field 2).
-	+ This field has been duplicated for consistency and ease of use.
-
-### Release Year (18)
-* **Release Year**: Enter the release year of the movie (same as field 3).
-	+ This field is identical to field 3 for consistency and ease of use.
-
-### Runtime (19)
-* **Runtime**: Enter the runtime of the movie.
-	+ Please enter a time value in the format of "HH:MM".
-
-### Cast & Crew (20)
-* **Cast & Crew**: Select all applicable cast and crew members.
-	+ Options: 'Yes', 'No'
-
-### Cinematographer (21)
-* **Cinematographer**: Select if the movie has a specific cinematographer.
-	+ Options: 'Yes', 'No'
-
-### Editors (22)
-* **Editors**: Select all applicable editors.
-	+ Options: 'Yes', 'No'
-
-### Sound (23)
-* **Sound**: Select the sound quality of the movie.
-	+ Options: 'Yes', 'No'
-
-### Music (24)
-* **Music**: Select all applicable music types.
-	+ Options: 'Yes', 'No'
-
-### Notes (25)
-* **Notes**: Enter any additional notes about the movie.
-	+ This is an optional field for extra details.
-
-## Tips
-- Make sure to fill out each required field carefully and accurately.
-- If you are unsure about any field or option, refer back to this help guide.
-- If you have any further questions or concerns, please reach out to [support email/phone number].
+## Before publishing
+- Make the rating options (Great, Good, Fair, Poor) and the 1-10 score match how you personally rate films, or the two will contradict each other.
+- Decide whether the checklist and its answers will be public or private; if public, tell contributors how their entries will be used.
+- Consider adding a content-warning or spoiler field if you share lists with other viewers.
+- This is a personal viewing checklist, not an official movie rating or review certification, so don't present scores as formal ratings.

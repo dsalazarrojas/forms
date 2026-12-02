@@ -1,214 +1,53 @@
 # Corporate Retreat Waiver Form - Help Guide
 ## Purpose
 
-This form is designed to collect information from participants attending a corporate retreat. The form is intended to ensure that participants understand and acknowledge the risks associated with the retreat, and provide necessary medical and emergency contact information.
+This form is for employees and guests attending a company-hosted corporate retreat. It collects the participant's contact details, emergency contact information, and any medical, dietary, or insurance details the organizers need to plan a safe event. It also captures each participant's acknowledgment of the risks of retreat activities and their signature on the liability release. Organizers use it before the retreat so staff, meals, and emergency plans can be prepared in advance.
 
 ## How To Complete This Form
 
-1. Review each page carefully and answer all questions truthfully.
-2. Provide accurate and up-to-date information about yourself and your emergency contact.
-3. Sign the Participant Declaration Agreement and Participant Risk Acknowledge Agreement forms to acknowledge that you have read and understood the risks and terms of the retreat.
+1. Work through the sections in order: participant information, emergency contact, medical information, insurance, then the waiver acknowledgements.
+2. Enter truthful, up-to-date details. Write 'None' rather than leaving medical questions blank if nothing applies.
+3. Read the Risk Acknowledgment and Liability Release Agreement statements carefully before answering — you are committing to them when you sign.
+4. Type your full legal name in the signature field and enter today's date to finish.
 
 ## Field-by-Field Explanation
 
-* **Participant Information Form**: 
-  * Label: Participant Information Form
-  * Type: text
-  * Hint: null
-  * Description: This form collects basic information about the participant, such as their name, address, and contact information.
-* **Waiver Form**:
-  * Label: Waiver Form
-  * Type: text
-  * Hint: null
-  * Description: This form is an agreement that releases the participant from liability for any damages or injuries sustained during the retreat.
-* **Emergency Contact Form**:
-  * Label: Emergency Contact Form
-  * Type: text
-  * Hint: null
-  * Description: This form collects information about the participant's emergency contact, such as their name, relationship, and contact number.
-* **Emergency Contact**:
-  * Label: Emergency Contact
-  * Type: text
-  * Hint: Provide emergency contact information
-  * Description: This is a text field where the participant can enter information about their emergency contact.
-* **Risk Acknowledgement**:
-  * Label: Risk Acknowledgement
-  * Type: text
-  * Hint: Read and acknowledge the risk acknowledgement form
-  * Description: This form is an agreement that the participant acknowledges and understands the risks associated with the retreat.
-* **Risk Acknowledgement Form**:
-  * Label: Risk Acknowledge Form
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their risk acknowledgement.
-* **Medical Information Form**:
-  * Label: Medical Information Form
-  * Type: text
-  * Hint: null
-  * Description: This form collects medical information about the participant, such as any medical conditions or medications they are taking.
-* **Medical Information**:
-  * Label: Medical Information
-  * Type: text
-  * Hint: Provide medical information
-  * Description: This is a text field where the participant can enter their medical information.
-* **Allergies**:
-  * Label: Allergies
-  * Type: text
-  * Hint: List any allergies
-  * Description: This form collects information about any allergies the participant has.
-* **Medical Conditions**:
-  * Label: Medical Conditions
-  * Type: text
-  * Hint: List any medical conditions
-  * Description: This form collects information about any medical conditions the participant has.
-* **Medications**:
-  * Label: Medications
-  * Type: text
-  * Hint: List any medications
-  * Description: This form collects information about any medications the participant is taking.
-* **Participant Medical Form**:
-  * Label: Participant Medical Form
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their medical information.
-* **Medical Form**:
-  * Label: Medical Form
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their medical information.
-* **Medical Declaration**:
-  * Label: Medical Declaration
-  * Type: text
-  * Hint: Provide medical declaration information
-  * Description: This is a text field where the participant can enter their medical declaration.
-* **Insurance Provider**:
-  * Label: Insurance Provider
-  * Type: text
-  * Hint: List your insurance provider
-  * Description: This form collects information about the participant's insurance provider.
-* **Participant Insurance Form**:
-  * Label: Participant Insurance Form
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their insurance information.
-* **Insurance Provider**:
-  * Label: Insurance Provider
-  * Type: select_one
-  * Hint: List your insurance provider
-  * Description: This form collects information about the participant's insurance provider.
-* **Participant Insurance**:
-  * Label: Participant Insurance
-  * Type: text
-  * Hint: null
-  * Description: This is a text field where the participant can enter their insurance information.
-* **Participant Insurance Number**:
-  * Label: Participant Insurance Number
-  * Type: text
-  * Hint: Provide participant insurance number
-  * Description: This form collects information about the participant's insurance number.
-* **Participant Insurance Provider**:
-  * Label: Participant Insurance Provider
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their insurance provider.
-* **Participant Insurance Provider Form**:
-  * Label: Participant Insurance Provider Form
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their insurance provider.
-* **Participant Insurance Plan**:
-  * Label: Participant Insurance Plan
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their insurance plan.
-* **Participant Insurance Plan Form**:
-  * Label: Participant Insurance Plan Form
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their insurance plan.
-* **Emergency Contact**:
-  * Label: Emergency Contact
-  * Type: text
-  * Hint: Provide emergency contact information
-  * Description: This is a text field where the participant can enter information about their emergency contact.
-* **Relationship**:
-  * Label: Relationship
-  * Type: select_multiple
-  * Hint: null
-  * Description: This form collects information about the participant's relationship with their emergency contact.
-* **Emergency Contact Number**:
-  * Label: Emergency Contact Number
-  * Type: text
-  * Hint: Provide emergency contact number
-  * Description: This form collects information about the participant's emergency contact number.
-* **Participant Declaration**:
-  * Label: Participant Declaration
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their declaration.
-* **Participant Declaration Form**:
-  * Label: Participant Declaration Form
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their declaration.
-* **Participant Signing Officer**:
-  * Label: Participant Signing Officer
-  * Type: text
-  * Hint: Sign this form
-  * Description: This form is a text field where the participant can sign the agreement.
-* **Participant Signing Officer Title**:
-  * Label: Participant Signing Officer Title
-  * Type: text
-  * Hint: Provide participant signing officer title
-  * Description: This form collects information about the participant's signing officer title.
-* **Participant Signing Officer Sign**:
-  * Label: Participant Signing Officer Sign
-  * Type: text
-  * Hint: Sign participant signing officer
-  * Description: This form is a text field where the participant can sign the agreement.
-* **Participant Signing Officer Form**:
-  * Label: Participant Signing Officer Form
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can sign the agreement.
-* **Participant Declaration Agreement**:
-  * Label: Participant Declaration Agreement
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their declaration agreement.
-* **Participant Declaration Agreement Form**:
-  * Label: Participant Declaration Agreement Form
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their declaration agreement.
-* **Risk Management**:
-  * Label: Risk Management
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter information about risk management.
-* **Risk Management Form**:
-  * Label: Risk Management Form
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter information about risk management.
-* **Participant Risk Acknowledge**:
-  * Label: Participant Risk Acknowledge
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their risk acknowledgement.
-* **Participant Risk Acknowledge Form**:
-  * Label: Participant Risk Acknowledge Form
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their risk acknowledgement.
-* **Participant Risk Acknowledge Agreement**:
-  * Label: Participant Risk Acknowledge Agreement
-  * Type: text
-  * Hint: null
-  * Description: This form is a text field where the participant can enter their risk acknowledgement agreement.
+* **Participant Information** (section): Start here with your basic details.
+  * **Full Name**: Your legal name as it appears on company records. This identifies you throughout the retreat.
+  * **Work Email Address**: The email where you can be reached during the retreat.
+  * **Mobile Phone Number**: The number you will have with you during the retreat, used for updates or emergencies.
+  * **Company / Organization**: The company that employs you.
+  * **Department or Team**: The team you belong to, if relevant for grouping.
+* **Emergency Contact** (section): Someone the organizers can reach if you are injured or unwell.
+  * **Emergency Contact Name**: The full name of your chosen contact person.
+  * **Relationship to You**: How this person is related to you (for example, spouse, parent, or friend).
+  * **Emergency Contact Phone Number**: A phone number where this person can be reached.
+* **Medical Information** (section): Details staff may need if you become unwell during the retreat.
+  * **Allergies**: Any allergies staff should know about.
+  * **Medical Conditions**: Any conditions that could affect your participation.
+  * **Medications**: Any medications you take that staff may need to know about.
+  * **Dietary Restrictions**: Food allergies or diet preferences so meals can be planned for you.
+* **Health Insurance** (section): In case medical care is needed.
+  * **Insurance Provider**: Your primary health insurance provider, if you have one.
+  * **Insurance Member ID**: Your policy or member ID number, if you know it.
+* **Waiver and Acknowledgements** (section): Read each statement before confirming.
+  * **Risk Acknowledgment**: Confirm you understand that retreat activities carry inherent risks, including the possibility of injury, and accept them.
+  * **Liability Release Agreement**: Confirm you agree to release the organizers from liability for injuries sustained during retreat activities. Participation requires agreement.
+  * **Photo Consent**: Choose whether the organizers may use photos taken of you during the retreat.
+  * **Participant Signature**: Type your full legal name as your signature.
+  * **Signature Date**: Today's date.
+
+## Before Publishing
+
+- Have a lawyer licensed in your jurisdiction review the waiver and release language before you collect signatures. This template is not legal advice, and no form can guarantee protection against all liability claims.
+- Confirm whether you intend to collect protected health information (medical conditions, medications) and, if so, tell participants how you will store, who will access, and how long you will keep it. Medical fields are optional by default — only make them required if your event genuinely needs that information.
+- Set your own policy for emergency contact and insurance data: who can view it, whether it is kept after the retreat, and how it is destroyed afterwards.
+- If your event involves alcohol, adventure activities, or minors, check whether you need additional waivers or permits beyond this form.
+- Verify the "Yes / No" acknowledgement questions are phrased so a "No" answer routes the participant to a coordinator rather than being silently accepted.
 
 ## Tips
 
-* Please ensure that you complete all sections of the form accurately and truthfully.
-* If you have any questions or concerns, do not hesitate to contact the retreat organizers.
-* By signing this form, you are acknowledging that you understand and agree to the terms and conditions of the retreat.
+- Complete the form before your travel date so the organizers can prepare accommodations, meals, and emergency plans in time.
+- Use the same spelling of your name across the form and your company records so you can be matched in registrations.
+- If you have questions about a waiver statement, contact the retreat coordinator before signing rather than leaving the form half-finished.
+- Keep a copy of your completed responses for your own records.

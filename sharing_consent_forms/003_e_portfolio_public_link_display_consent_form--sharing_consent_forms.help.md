@@ -1,42 +1,28 @@
-# e-portfolio-public-link-display-consent-form - Help Guide
+# E-Portfolio Public Link Consent - Help Guide
+
 ## Purpose
-This form is designed to obtain consent from users for displaying their e-portfolio in a public link.
+This form records a user's consent for their e-portfolio to be displayed publicly through a shareable link, such as on a school or program showcase page. It collects the user's name and email, the portfolio URL, and exactly which parts of it may be shown. The responses create a dated record that the display can be published under.
 
 ## How To Complete This Form
-
-To complete this form, please follow these steps:
-
-1. Ensure that you have reviewed and understood the purpose of this form.
-2. Fill in the required fields marked with an asterisk (\*). The fields that are marked with an asterisk are:
-   * participant info
-   * public link info
-   * portfolio link url
-   * assigned portfolio id
-   * assigned tool id
-   * assigned tool type
+1. Enter your full name and the email address where we can reach you about this consent.
+2. Provide the public URL of the e-portfolio being displayed and, optionally, a short title for the public page.
+3. Choose whether you consent to the public display, and select what parts of your portfolio may be shown.
+4. Enter the date of this consent, plus your school or organization if relevant, and any notes.
 
 ## Field-by-Field Explanation
+* **Full Name** (`user_name`, `text`, required): Your full name as it should appear on the consent record.
+* **Email Address** (`user_email`, `email`, required): The email address where we can reach you about this consent.
+* **Portfolio Link** (`portfolio_url`, `text`, required): The public URL of the e-portfolio being displayed.
+* **Portfolio Title** (`portfolio_title`, `text`, optional): A short title or name to show on the public page, if any.
+* **Consent to Public Display** (`display_consent`, `select_one`, required): Whether you allow your e-portfolio to be shown publicly.
+* **What May Be Displayed** (`display_scope`, `select_multiple`, optional): Everything you agree to have shown publicly.
+* **Consent Date** (`consent_date`, `date`, required): The date you are giving this consent.
+* **School or Organization** (`school_name`, `text`, optional): Your school or the organization hosting the public display, if applicable.
+* **Notes** (`notes`, `text`, optional): Anything else you want the person publishing the portfolio to know.
 
-* **participant info** (`participant_info`, text, required): Enter a brief description of the participant.
-* **public link info** (`public_link_info`, select_one, required): Select 'yes' to agree to display your e-portfolio in a public link.
-* **portfolio link url** (`portfolio_link_url`, text, required): Enter the URL of your e-portfolio.
-* **consent date** (`consent_date`, date, optional): If you wish to record the date of your consent.
-* **assigned portfolio id** (`assigned_portfolio_id`, number, required): Enter your portfolio ID.
-* **assigned tool id** (`assigned_tool_id`, select_one, required): Select 'chatjimmy' or 'other' as the tool ID.
-* **user email** (`user_email`, email, optional): Enter your email address (optional).
-* **user phone** (`user_phone`, text, optional): Enter your phone number (optional).
-* **user name** (`user_name`, text, optional): Enter your name (optional).
-* **user title** (`user_title`, text, optional): Enter your title (optional).
-* **school name** (`school_name`, text, optional): Enter your school name (optional).
-* **school url** (`school_url`, text, optional): Enter your school URL (optional).
-* **user password** (`user_password`, text, optional): Enter your password (optional).
-* **notes** (`notes`, note, optional): Add any additional comments or notes.
-* **assigned school id** (`assigned_school_id`, select_one, required): Select 'yes' to agree to display your school's information in the public link.
-* **assigned school name** (`assigned_school_name`, text, optional): Enter your school name (optional).
-* **assigned school url** (`assigned_school_url`, text, optional): Enter your school URL (optional).
-* **assigned tool name** (`assigned_tool_name`, text, optional): Enter your tool name (optional).
-* **assigned tool url** (`assigned_tool_url`, text, optional): Enter your tool URL (optional).
-* **assigned tool id** (`assigned_tool_id`, select_one, required): Select 'yes' to agree to display your tool in the public link.
-* **assigned tool type** (`assigned_tool_type`, text, optional): Enter your tool type (optional).
-* **assigned tool version** (`assigned_tool_version`, text, optional): Enter your tool version (optional).
-* **assigned tool domain** (`assigned_tool_domain`, text, optional): Enter your tool domain (optional).
+## Before publishing
+- Consent must be freely given, specific, informed, and unambiguous. Describe exactly what will be shown publicly before the user decides, and never use a pre-checked or hidden default for consent.
+- Keep a dated record of who consented, to which portfolio, and on what date and version, so you can show the consent later if asked. Do not claim this form on its own satisfies any specific law (such as privacy or data-protection regulations); have the wording reviewed by whoever handles legal or privacy matters for your organization.
+- Tell users how to withdraw consent after the fact, and honor withdrawal by removing their portfolio from public display promptly.
+- Never ask for passwords, account credentials, or other secrets on a consent form. If your organization's workflow needs them, fix the workflow instead of collecting them here.
+- If the person completing the form may be a minor, confirm that a parent or guardian must provide the consent and the form makes that requirement clear.

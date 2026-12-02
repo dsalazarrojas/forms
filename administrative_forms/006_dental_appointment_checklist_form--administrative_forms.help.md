@@ -1,35 +1,26 @@
--thinking>
-Dental Appointment Checklist Form - Help Guide
-=============================
+# Dental Appointment Checklist Form - Help Guide
 
 ## Purpose
-This form is used to gather information about patients and their dental appointments. It is designed to ensure that all necessary details are captured accurately and consistently. Completing this form will help our dental staff prepare for the patient's visit and provide the best possible care.
+This checklist helps front-desk staff and patients make sure all key details for a dental visit are captured before the appointment. It records patient contact information, the scheduled date and time, the assigned provider, the reason for the visit, and essential health notes so the clinical team can prepare appropriately.
 
 ## How To Complete This Form
-1. Fill in the required information for each section. If a field is not marked as required, you can leave it blank.
-2. Make sure to enter accurate and complete information about the patient.
-3. Review and update the information as needed.
+1. Enter the patient's name and contact details.
+2. Select the appointment date, time, and the dentist or provider assigned.
+3. Choose the reason for the visit and add allergies and current medications — write "None" if there are none.
+4. Enter insurance information if applicable and confirm that the details are accurate before submitting.
 
 ## Field-by-Field Explanation
+* **Patient Name** (text, required): Full name of the patient attending the appointment.
+* **Patient Phone** (text, optional): Contact number for reminders or schedule changes.
+* **Patient Email** (email, optional): Email for reminders if the patient consents to email contact.
+* **Appointment Date** (date, required): Calendar date of the visit.
+* **Appointment Time** (time, required): Scheduled arrival or procedure time.
+* **Dentist or Provider Name** (text, required): Clinician or hygienist assigned to the visit.
+* **Reason for Visit** (select_one, required): Primary purpose of the appointment.
+* **Allergies** (text, optional): Known allergies; write "None" if none.
+* **Current Medications** (text, optional): Medications currently taken; write "None" if none.
+* **Insurance Provider** (text, optional): Dental insurance name or "Self-Pay."
+* **Information Confirmation** (select_one, required): Attestation that the information provided is accurate.
 
-* **patient_info** (`patient_info`, `text`, optional): Enter a brief description of the patient's visit.
-* **patient name** (`patient_name`, `text`, optional): Enter the patient's name as they would like to be addressed.
-* **appointment date** (`appointment_date`, `date`, optional): Enter the date of the appointment.
-* **dentist info** (`dentist_info`, `text`, optional): Enter any relevant information about the dentist or the procedure.
-* **dentist name** (`dentist_name`, `text`, optional): Enter the name of the dentist or staff member performing the procedure.
-* **appointment time** (`appointment_time`, `time`, optional): Enter the time of the appointment.
-* **medical history** (`medical_history`, `text`, optional): Enter any relevant medical information about the patient.
-* **allergies** (`allergies`, `text`, optional): Enter any known allergies or sensitivities the patient has.
-* **medical procedure** (`medical_procedure`, `text`, optional): Enter a description of the procedure or treatment the patient is undergoing.
-* **medications** (`medications`, `text`, optional): Enter any medications the patient is currently taking.
-* **medical notes** (`medical_notes`, `note`, optional): Enter any additional notes about the patient's visit.
-* **patient email** (`patient_email`, `email`, optional): Enter the patient's email address (if applicable).
-* **patient phone** (`patient_phone`, `text`, optional): Enter the patient's phone number (if applicable).
-* **patient address** (`patient_address`, `text`, optional): Enter the patient's home address (if applicable).
-* **medical insurance** (`medical_insurance`, `text`, optional): Enter any relevant medical insurance information (if applicable).
-
-## Tips
-
-* Make sure to double-check the information for accuracy and completeness.
-* If you are unsure about any information, do not hesitate to contact the patient or their representative.
-* This form is designed to help our staff provide the best possible care for the patient. If you have any questions or concerns, please do not hesitate to contact us.
+## Before Publishing
+This form is a pre-visit administrative checklist, not a medical intake or diagnosis — keep detailed health history in your clinical record system rather than expanding this form. Collect only the minimum health information needed to prepare for the visit, restrict access to completed forms to staff who need it, and follow your jurisdiction's health-privacy requirements for storing patient contact and health notes. Confirm that appointment times, provider assignments, and insurance handling match your current scheduling and billing workflow before publishing.

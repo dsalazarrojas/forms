@@ -4,78 +4,95 @@ inputSchema:
     title: IT Satisfaction Survey
     pages:
     - id: 1
-      name: survey_page1
-      label: What is the overall quality of our service?
-      hint: null
-      type: select_one
-      options:
-      - excellent
-      - good
-      - poor
-      - very poor
+      name: introduction
+      label: Introduction
+      hint: This short survey asks about your experience with our IT support and services. Your answers help us improve response times, communication, and overall service quality. It should take about two minutes.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: survey_page2
-      label: How would you rate the speed of our service?
-      hint: null
+      name: overall_quality
+      label: Overall Quality of IT Service
+      hint: How would you rate the overall quality of the IT service you received?
       type: select_one
       options:
-      - very fast
-      - fast
-      - average
-      - slow
-      - very slow
-      required: false
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very Poor
+      required: true
     - id: 3
-      name: survey_page2
-      label: How would you rate the quality of our service?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: speed_of_service
+      label: Speed of Service
+      hint: How quickly did our team resolve your issue or complete your request?
+      type: select_one
+      options:
+      - Very Fast
+      - Fast
+      - Average
+      - Slow
+      - Very Slow
+      required: true
     - id: 4
-      name: survey_page3
-      label: What is the quality of our service?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: communication
+      label: Quality of Communication
+      hint: How well did our team keep you informed and explain what was being done?
+      type: select_one
+      options:
+      - Very Good
+      - Good
+      - Average
+      - Poor
+      - Very Poor
+      required: true
     - id: 5
-      name: survey_page4
-      label: How likely are you to recommend us?
-      hint: null
+      name: likelihood_to_recommend
+      label: Likelihood to Recommend
+      hint: How likely are you to recommend our IT services to a colleague or another company?
       type: select_one
       options:
-      - very likely
-      - likely
-      - not likely
-      - not at all likely
-      required: false
+      - Very Likely
+      - Likely
+      - Neither Likely nor Unlikely
+      - Unlikely
+      - Very Unlikely
+      required: true
     - id: 6
-      name: survey_page4
-      label: How likely are you to recommend our company?
-      hint: null
+      name: first_contact_resolution
+      label: Issue Resolved on First Contact
+      hint: Was your issue resolved the first time you reported it, or did it take multiple contacts?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Yes, resolved on first contact
+      - No, it took multiple contacts
+      - Not applicable
       required: false
     - id: 7
-      name: survey_page5
-      label: How would you rate our communication?
-      hint: null
-      type: select_one
-      options:
-      - very good
-      - good
-      - average
-      - slow
-      - very slow
+      name: what_worked_well
+      label: What Worked Well
+      hint: Tell us what our team did well, such as a helpful technician or a quick fix.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: survey_page6
-      label: How would you rate our communication?
-      hint: null
-      type: number
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: What could our team do better next time? Be as specific as you can.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: contact_email
+      label: Contact Email
+      hint: Optional. Enter your email only if you would like our team to follow up with you about this feedback.
+      type: email
+      options: []
+      required: false
+    - id: 10
+      name: thank_you
+      label: Thank You
+      hint: Thank you for your feedback. Your responses will be reviewed by our IT management team.
+      type: note
       options: []
       required: false

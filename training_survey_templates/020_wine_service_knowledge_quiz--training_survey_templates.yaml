@@ -4,243 +4,130 @@ inputSchema:
     title: Wine Service Knowledge Quiz
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: quiz_overview
+      label: Quiz Overview
+      hint: Answer each question based on your wine service training. One best answer per question.
       type: note
       options: []
       required: false
     - id: 2
-      name: wine_serve
-      label: Wine Serve
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: wine_serve_type
-      label: Wine Serve Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: wine_serve_awareness
-      label: Wine Serve Awareness
-      hint: null
-      type: number
+      name: server_name
+      label: Server Name
+      hint: Your name
+      type: text
       options: []
-      required: false
-    - id: 5
-      name: wine_serve_skill
-      label: Wine Serve Skill
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: wine_serve_level
-      label: Wine Serve Level
-      hint: null
+      required: true
+    - id: 3
+      name: quiz_date
+      label: Quiz Date
+      hint: Today's date
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: white_wine_temperature
+      label: At what temperature should white wine generally be served?
+      hint: Consider the effect of temperature on flavor and aroma
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Chilled, around 45-50°F
+      - Room temperature
+      - Boiling hot
+      required: true
+    - id: 5
+      name: red_wine_temperature
+      label: At what temperature should most red wines be served?
+      hint: Think about how warm is too warm for red wine
+      type: select_one
+      options:
+      - Slightly cool room temperature, around 60-65°F
+      - Ice cold
+      - Very warm, like summer heat
+      required: true
+    - id: 6
+      name: opening_the_bottle
+      label: How should you open a bottle of wine at the table?
+      hint: Think about the correct, safe technique
+      type: select_one
+      options:
+      - Remove the foil, wipe the lip, and use a corkscrew
+      - Shake the bottle to loosen the cork
+      - Saw off the cork with a knife
+      required: true
     - id: 7
-      name: wine_serve_know
-      label: Wine Serve Know
-      hint: null
-      type: select_multiple
+      name: showing_the_label
+      label: What should you do before pouring the wine?
+      hint: Guests should be able to identify what they ordered
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Show the label to the guest and confirm the bottle
+      - Pour immediately without showing the bottle
+      - Open and pour without saying anything
+      required: true
     - id: 8
-      name: wine_serve_knowledge
-      label: Wine Serve Knowledge
-      hint: null
-      type: select_multiple
+      name: standard_pour
+      label: What is a standard wine pour for a glass?
+      hint: A typical pour leaves room in the glass for aroma
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - About 5 ounces
+      - Fill the glass to the rim
+      - About 1 ounce
+      required: true
     - id: 9
-      name: wine_serve_knowledge2
-      label: Wine Serve Knowledge 2
-      hint: null
-      type: select_multiple
+      name: host_taste
+      label: Who should you offer a taste to first?
+      hint: Think about the standard service protocol
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - The person who ordered the wine
+      - Yourself, to check quality
+      - The last person to be served
+      required: true
     - id: 10
-      name: wine_serve_knowledge3
-      label: Wine Serve Knowledge 3
-      hint: null
-      type: select_multiple
+      name: pouring_order
+      label: How should you pour for the rest of the table?
+      hint: Service should be orderly and consistent
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Continue in the same direction around the table
+      - Jump around the table randomly
+      - Skip guests who have not ordered wine
+      required: true
     - id: 11
-      name: wine_serve_knowledge4
-      label: Wine Serve Knowledge 4
-      hint: null
-      type: select_multiple
+      name: glass_shapes
+      label: Why do different wines use different glass shapes?
+      hint: Consider how glass shape affects the wine in the mouth and nose
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - The shape directs the wine to the right area of the palate and preserves aroma
+      - The shape is purely decorative
+      - Only red wines need a specific glass shape
+      required: true
     - id: 12
-      name: wine_serve_knowledge5
-      label: Wine Serve Knowledge 5
-      hint: null
-      type: select_multiple
+      name: vintage_meaning
+      label: What does the vintage on a wine label mean?
+      hint: The vintage refers to a growing season
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - The year the grapes were harvested
+      - The year the bottle was purchased
+      - The year the winery opened
+      required: true
     - id: 13
-      name: wine_serve_knowledge6
-      label: Wine Serve Knowledge 6
-      hint: null
-      type: select_multiple
+      name: open_bottle_storage
+      label: How should an open bottle of wine be stored?
+      hint: Think about slowing down exposure to air
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Re-corked and refrigerated to slow oxidation
+      - Left open on the counter at room temperature
+      - Stored upside down with the cork removed
+      required: true
     - id: 14
-      name: wine_serve_knowledge7
-      label: Wine Serve Knowledge 7
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: wine_serve_knowledge8
-      label: Wine Serve Knowledge 8
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 16
-      name: wine_serve_knowledge9
-      label: Wine Serve Knowledge 9
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 17
-      name: wine_serve_knowledge10
-      label: Wine Serve Knowledge 10
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 18
-      name: wine_serve_knowledge11
-      label: Wine Serve Knowledge 11
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 19
-      name: wine_serve_knowledge12
-      label: Wine Serve Knowledge 12
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: wine_serve_knowledge13
-      label: Wine Serve Knowledge 13
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: wine_serve_knowledge14
-      label: Wine Serve Knowledge 14
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 22
-      name: wine_serve_knowledge15
-      label: Wine Serve Knowledge 15
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: wine_serve_knowledge16
-      label: Wine Serve Knowledge 16
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 24
-      name: wine_serve_knowledge17
-      label: Wine Serve Knowledge 17
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else you want your manager to know
       type: text
       options: []
       required: false

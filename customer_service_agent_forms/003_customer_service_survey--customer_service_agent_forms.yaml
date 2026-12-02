@@ -1,51 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: customer_service_survey
+    title: Customer Service Interaction Feedback Survey
     pages:
     - id: 1
       name: customer_survey_title
-      label: customer_service_survey
-      hint: null
+      label: Interaction Summary
+      hint: One line on what the contact was about, e.g. "billing dispute on invoice #88" or "setup help".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_survey_name
-      label: customer_name
-      hint: null
+      label: Customer Name
+      hint: The customer you spoke with, as they gave it.
       type: text
       options: []
       required: false
     - id: 3
       name: customer_survey_email
-      label: customer_email
-      hint: null
+      label: Customer Email
+      hint: Only if the customer agreed to be contacted about their feedback.
       type: email
       options: []
       required: false
     - id: 4
       name: customer_survey_phone
-      label: customer_phone
-      hint: null
+      label: Customer Phone
+      hint: Optional callback number, same consent rule applies.
       type: text
       options: []
       required: false
     - id: 5
       name: customer_survey_interaction_type
-      label: interaction_type
-      hint: null
+      label: Interaction Channels Used
+      hint: Select every channel this conversation touched.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Phone Call
+      - Live Chat
+      - Email
+      - In Person
+      - Social Media
       required: false
     - id: 6
       name: customer_survey_interaction_frequency
-      label: interaction_frequency
-      hint: null
+      label: How Often Does This Customer Contact Us?
+      hint: Your best sense of their history with us.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - First-Time Contact
+      - A Few Times a Year
+      - About Monthly
+      - Weekly or More Often
+      required: false
+    - id: 7
+      name: satisfaction_rating
+      label: Customer's Satisfaction With the Resolution
+      hint: Ask the customer directly and record their answer honestly — not your own guess.
+      type: select_one
+      options:
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
+    - id: 8
+      name: feedback_notes
+      label: Additional Feedback Notes
+      hint: Anything the customer praised, complained about, or asked for that we do not already track.
+      type: text
+      options: []
       required: false

@@ -1,139 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: str_guest_registration_request_form
+    title: Short-Term Rental Guest Registration Form
     pages:
     - id: 1
-      name: guest_info
-      label: guest_name
-      hint: null
+      name: guest_name
+      label: Guest Name
+      hint: Enter the full name under which the stay is booked.
       type: text
       options: []
       required: true
     - id: 2
-      name: id_copy
-      label: id_scan_copy
-      hint: null
-      type: text
+      name: guest_email
+      label: Email Address
+      hint: Enter your email address so the host can send booking confirmations and house rules.
+      type: email
       options: []
       required: true
     - id: 3
-      name: id_number
-      label: id_number
-      hint: null
-      type: number
+      name: contact_phone
+      label: Phone Number
+      hint: Optional. Provide a phone number if the host may need to reach you during your stay.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: stay_start_date
+      label: Stay Start Date
+      hint: Enter the date your stay begins.
+      type: date
       options: []
       required: true
-    - id: 4
-      name: agree_to_house_rules
-      label: agree_to_house_rules
-      hint: null
-      type: select_multiple
+    - id: 5
+      name: stay_end_date
+      label: Stay End Date
+      hint: Optional. Enter the date your stay ends, if known.
+      type: date
+      options: []
+      required: false
+    - id: 6
+      name: house_rules_agreement
+      label: House Rules Agreement
+      hint: Do you agree to follow the house rules for the property?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 7
-      name: agreement
-      label: agreement
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: id_type
+      label: Identification Type
+      hint: Select the type of identification document you will present.
+      type: select_one
+      options:
+      - Passport
+      - Driver's License
+      - National ID Card
+      - Other
+      required: true
     - id: 8
-      name: agreement_date
-      label: agreement_date
-      hint: null
-      type: date
+      name: id_number
+      label: Identification Number
+      hint: Enter the number printed on your identification document.
+      type: text
       options: []
       required: true
     - id: 9
-      name: agreement_time
-      label: agreement_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: upload_id
-      label: upload_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: upload_id_type
-      label: id_type
-      hint: null
-      type: select_one
-      options:
-      - id type options
-      - Other
-      required: true
-    - id: 13
-      name: upload_id_number
-      label: id_number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: upload_id_expire
-      label: id_expire
-      hint: null
-      type: select_one
-      options:
-      - id expire options
-      - Other
-      required: false
-    - id: 15
-      name: upload_id_expire
-      label: id_expire
-      hint: null
+      name: id_expiry
+      label: Identification Expiry Date
+      hint: Optional. Enter the expiry date shown on your identification document, if it has one.
       type: date
       options: []
       required: false
-    - id: 16
-      name: upload_id_scan
-      label: id_scan
-      hint: null
+    - id: 10
+      name: id_copy_reference
+      label: ID Copy Reference
+      hint: Optional. If your host requires a copy, paste a secure link to a scan of your identification document.
       type: text
       options: []
       required: false
-    - id: 17
-      name: upload_id_scan_type
-      label: id_scan_type
-      hint: null
+    - id: 11
+      name: terms_acknowledgement
+      label: Terms of Stay Acknowledgment
+      hint: I have read and agree to the house rules and terms of stay for this property.
       type: select_one
       options:
-      - upload id scan type
-      - Other
+      - 'Yes'
+      - 'No'
       required: true
-    - id: 18
-      name: terms
-      label: terms
-      hint: null
-      type: note
+    - id: 12
+      name: agreement_date
+      label: Agreement Date
+      hint: Enter today's date, which is the date you agreed to the terms of stay.
+      type: date
       options: []
-      required: false
+      required: true

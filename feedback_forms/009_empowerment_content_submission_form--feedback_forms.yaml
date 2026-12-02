@@ -1,138 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: empowerment_content_submission_form
+    title: Empowerment Content Submission Form
     pages:
     - id: 1
       name: contributor_name
-      label: First Name
-      hint: Your first name
+      label: Contributor First Name
+      hint: Enter your first name so we can credit your submission.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: organization
       label: Contributing Organization
-      hint: Name of your organization or company
+      hint: Enter the name of the organization or company you are contributing on behalf of, if any.
       type: text
       options: []
       required: false
     - id: 3
       name: title
-      label: Article Title
-      hint: Title of your article
+      label: Content Title
+      hint: Enter a title for your story, article, or media piece.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: story_type
-      label: What type of content you are submitting
-      hint: Choose from options below
+      label: Content Type
+      hint: Select the type of content you are submitting.
       type: select_one
       options:
-      - original story
-      - article
-      - media
+      - Original Story
+      - Article
+      - Media
       required: false
     - id: 5
       name: content_type
-      label: Type of media
-      hint: Choose from options below
+      label: Media Type
+      hint: If you are submitting media, select the types included. Choose all that apply.
       type: select_multiple
       options:
-      - story
-      - photo
-      - video
-      - audio
+      - Story
+      - Photo
+      - Video
+      - Audio
       required: false
     - id: 6
       name: story
-      label: Story
-      hint: null
+      label: Story Content
+      hint: Enter or paste the text of your story.
       type: text
       options: []
       required: false
     - id: 7
       name: article
-      label: Article
-      hint: null
+      label: Article Content
+      hint: Enter or paste the text of your article.
       type: text
       options: []
       required: false
     - id: 8
       name: media
-      label: Media
-      hint: null
+      label: Media Description
+      hint: Describe the media you are submitting, such as photo captions or video titles.
       type: text
       options: []
       required: false
     - id: 9
       name: story_media
-      label: Story or Media
-      hint: null
+      label: Story or Media Details
+      hint: Add any details that help us understand your story or media submission.
       type: text
       options: []
       required: false
     - id: 10
       name: submission_date
       label: Submission Date
-      hint: MM/DD/YYYY
+      hint: Enter the date you are submitting this content (MM/DD/YYYY).
       type: date
       options: []
       required: false
     - id: 11
       name: submission_time
       label: Submission Time
-      hint: null
+      hint: Enter the time of your submission if a specific time matters.
       type: time
       options: []
       required: false
     - id: 12
       name: submission_date_time
-      label: Submission Date/Time
-      hint: null
+      label: Submission Date and Time
+      hint: If you prefer, enter the submission date and time together as text.
       type: text
       options: []
       required: false
     - id: 13
       name: email
-      label: Email
-      hint: null
+      label: Contact Email
+      hint: Enter your email address so we can confirm receipt of your submission.
       type: email
       options: []
-      required: false
+      required: true
     - id: 14
       name: phone
       label: Phone
-      hint: null
+      hint: Enter a phone number where we can reach you if needed.
       type: text
       options: []
       required: false
     - id: 15
       name: note
-      label: Note
-      hint: Any additional comments
+      label: Additional Comments
+      hint: Add any additional comments or permissions notes about your submission.
       type: note
       options: []
       required: false
     - id: 16
-      name: story_type
-      label: What type of content you are submitting
-      hint: Choose from options below
+      name: content_category
+      label: Content Category
+      hint: Select the category that best fits your submission.
       type: select_one
       options:
-      - original story
-      - article
-      - media
+      - Empowerment Story
+      - Inspirational Article
+      - Community Media
+      - Other
       required: false
     - id: 17
-      name: content_type
-      label: Type of media
-      hint: Choose from options below
+      name: media_format
+      label: Media Format
+      hint: Select the media format you are providing. Choose all that apply.
       type: select_multiple
       options:
-      - story
-      - photo
-      - video
-      - audio
+      - Photo
+      - Video
+      - Audio
+      - Text
+      - Other
       required: false

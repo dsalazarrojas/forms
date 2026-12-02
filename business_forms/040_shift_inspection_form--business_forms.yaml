@@ -1,86 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: shift_inspection_form
+    title: Shift Inspection Form
     pages:
     - id: 1
-      name: shift_inspection_form_page_1
-      label: Employee
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Your full name as the person conducting this inspection.
       type: text
       options: []
       required: true
     - id: 2
-      name: shift_inspection_form_page_2
-      label: Performance
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: shift_inspection_form_page_3
-      label: Attendance
-      hint: null
-      type: number
+      name: inspection_date
+      label: Inspection Date
+      hint: The date this shift inspection was performed.
+      type: date
       options: []
       required: true
-    - id: 4
-      name: shift_inspection_form_page_4
-      label: Shift
-      hint: null
-      type: select_multiple
+    - id: 3
+      name: shift_type
+      label: Shift Inspected
+      hint: Which shift did you inspect?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Morning
+      - Afternoon
+      - Evening
+      - Night
+      required: true
+    - id: 4
+      name: department_or_area
+      label: Department or Area
+      hint: The department, line, or area inspected during this shift.
+      type: text
+      options: []
       required: true
     - id: 5
-      name: shift_inspection_form_page_5
-      label: Comments
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Name of the employee whose shift was inspected, if applicable.
       type: text
       options: []
       required: false
     - id: 6
-      name: shift_inspection_form_page_6
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: shift_inspection_form_page_7
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: shift_inspection_form_page_8
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: shift_inspection_form_page_9
-      label: Phone
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: The employee's ID number, if your site uses them.
       type: text
       options: []
       required: false
+    - id: 7
+      name: attendance_status
+      label: Attendance Status
+      hint: Was the employee or crew present and on time for the shift?
+      type: select_one
+      options:
+      - Present and on time
+      - Present but late
+      - Absent — notified
+      - Absent — no notice
+      required: true
+    - id: 8
+      name: performance_rating
+      label: Performance During Shift
+      hint: How did the employee or crew perform against expectations?
+      type: select_one
+      options:
+      - Exceeds expectations
+      - Meets expectations
+      - Needs improvement
+      - Unsatisfactory
+      required: true
+    - id: 9
+      name: issues_found
+      label: Issues Found
+      hint: Check any issues observed during this shift.
+      type: select_multiple
+      options:
+      - No issues
+      - Safety concern
+      - Quality concern
+      - Attendance or punctuality concern
+      - Equipment or housekeeping concern
+      - Other
+      required: true
     - id: 10
-      name: shift_inspection_form_page_10
-      label: notes
-      hint: null
-      type: note
+      name: corrective_action
+      label: Corrective Action Taken
+      hint: Describe any immediate action taken or follow-up required.
+      type: text
       options: []
       required: false
     - id: 11
-      name: shift_inspection_form_page_11
-      label: employee_id
-      hint: null
-      type: number
+      name: inspector_signature
+      label: Inspector Signature
+      hint: Type your full name to sign this inspection record.
+      type: text
       options: []
       required: true
+    - id: 12
+      name: notes
+      label: Additional Notes
+      hint: Any other observations or comments about this shift.
+      type: text
+      options: []
+      required: false

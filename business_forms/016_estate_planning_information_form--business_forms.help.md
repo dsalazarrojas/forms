@@ -1,47 +1,36 @@
-# estate_planning_information_form - Help Guide
+# Estate Planning Information Form - Help Guide
+
 ## Purpose
-The estate_planning_information_form is a tool used to collect data on estate planning details. This form is designed to assist individuals and organizations in gathering and managing essential information on their estate plans.
+This form collects general intake information from individuals who want to discuss estate planning with a planner or attorney. It is used by prospective clients to share their current planning stage, goals, family overview, and existing documents so the professional can prepare for an initial consultation. The form gathers context only — it does not create any estate documents.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-1. Review the form sections and identify the information that applies to your situation.
-2. Fill in the form with accurate and up-to-date information.
-3. Make sure to answer all required fields.
-4. Review your answers before submitting the form to ensure accuracy.
+1. Enter your full legal name, email, and optionally your phone number.
+2. Select your current planning stage and the primary goals that apply.
+3. Briefly describe your family and beneficiary overview and your general asset categories at a high level — do not include account numbers, balances, or precise values.
+4. Indicate which estate documents you already have, whether you work with an advisor, and your preferred consultation method.
+5. Add any additional general information and confirm the disclaimer before submitting.
 
 ## Field-by-Field Explanation
-### Estate Plan Details (1)
-* **Estate Plan Details**: This field is used to provide a brief description of your estate plan. Enter a clear and concise summary of your estate plan details.
+* **Full Name** (`full_name`, text, required): Your legal name.
+* **Email Address** (`email`, email, required): For consultation follow-up.
+* **Phone Number** (`phone`, text, optional): Best contact number.
+* **Current Planning Stage** (`planning_stage`, select_one, required): From Just Starting to Reviewing Existing Plan.
+* **Primary Goals** (`estate_goals`, select_multiple, optional): Family provision, guardians, taxes, incapacity, charity.
+* **Family and Beneficiary Overview** (`family_details`, text, optional): High-level description, no identifiers.
+* **General Asset Overview** (`asset_overview`, text, optional): Categories only, no values or account numbers.
+* **Existing Estate Documents** (`existing_documents`, select_multiple, optional): Will, Trust, POA, Directive, or None Yet.
+* **Advisor Status** (`advisor_status`, select_one, optional): Current relationship with an estate professional.
+* **Preferred Consultation Method** (`consultation_preference`, select_one, optional): Phone, Video, In Person.
+* **Additional Information** (`additional_notes`, text, optional): Anything else to share in general terms.
+* **Disclaimer Acknowledgment** (`acknowledge_disclaimer`, select_one, required): Confirms you understand the limits of this form.
 
-### Beneficiaries (2)
-* **Beneficiaries**: Select all beneficiaries who will receive assets from your estate. Multiple selections are allowed.
-  - Beneficiary 1
-  - Beneficiary 2
-  - Beneficiary 3
+## Tips
+* Keep details general — there is no need to list account numbers, balances, or property values on an intake form.
+* Select all goals that apply so the planner can tailor the first conversation to your priorities.
 
-### Assets (3)
-* **Assets**: Enter the value of your assets. This can include real estate, investments, and other valuable possessions.
+## Before publishing
+* This form is **general information only**. It does not provide legal, tax, or financial advice, does not create an attorney-client relationship, and does not create or execute a will, trust, or other instrument. State this clearly near the form and have submissions reviewed by a qualified estate professional before any action is taken.
+* **Do not collect sensitive financial data** such as account numbers, asset values, or identification numbers through this form. Keep the asset overview categorical and advise users not to include precise values or credentials.
+* Protect submissions as confidential, limit who can view them, describe retention, and comply with your jurisdiction's privacy and data-protection rules. Refer users to independent legal counsel for advice specific to their situation.
+* Laws vary by jurisdiction — do not imply that any plan described here is valid or sufficient in the user's location.
 
-### Estate Documents (4)
-* **Estate Documents**: List any relevant estate planning documents, such as wills and trusts. This can be a helpful reference for your estate plan.
-
-### Asset Distribution Plan (5)
-* **Asset Distribution Plan**: Select the plan that best suits your needs. This can include options like "Plan 1", "Plan 2", or "Plan 3".
-
-### Asset Values (6)
-* **Asset Values**: Enter the value of your assets. This can include real estate, investments, and other valuable possessions.
-
-### Asset Types (7)
-* **Asset Types**: Select all types of assets you own, such as real estate, investments, or other valuable possessions. Multiple selections are allowed.
-  - Type 1
-  - Type 2
-  - Type 3
-
-### Asset Locations (8)
-* **Asset Locations**: Enter a brief description of the locations of your assets.
-
-### Asset Value Range (9)
-* **Asset Value Range**: Enter the range of values for your assets.
-
-### Estate Plan Status (10)
-* **Estate Plan Status**: Select the current status of your estate plan. This can include options like "Status 1", "Status 2", or "Status 3".

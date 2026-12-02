@@ -4,64 +4,137 @@ inputSchema:
     title: Digital Literacy Workshop Participation Consent Form
     pages:
     - id: 1
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: section_header_participant
+      label: -- Participant Details --
+      hint: Who will be attending the workshop
+      type: note
       options: []
       required: false
     - id: 2
-      name: emergency_info
-      label: Emergency Info
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Full name of the person attending the workshop
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: accessibility_needs
-      label: Accessibility Needs
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Partially mobility impaired
-      - Wheel chair
-      - Other (please specify)
+      name: date_of_birth
+      label: Date of Birth
+      hint: Only if your program needs it to confirm eligibility
+      type: date
+      options: []
       required: false
     - id: 4
-      name: participation_consent
-      label: Participation Consent
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
+      name: section_header_contact
+      label: -- Contact Details --
+      hint: How the workshop coordinator can reach you
+      type: note
+      options: []
       required: false
     - id: 5
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where we'll send workshop dates and materials
+      type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you about the workshop
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: text
+      name: section_header_emergency
+      label: -- Emergency Contact --
+      hint: Only needed if we must reach someone on your behalf
+      type: note
       options: []
       required: false
     - id: 8
-      name: contact_other_contact_info
-      label: Other Contact Info
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Name of someone the coordinator can contact if needed
       type: text
       options: []
       required: false
+    - id: 9
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number of that emergency contact
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: section_header_accessibility
+      label: -- Accessibility Needs --
+      hint: So we can make the workshop work for you
+      type: note
+      options: []
+      required: false
+    - id: 11
+      name: accessibility_needs
+      label: Do You Have Any Accessibility Needs?
+      hint: Select the option that best describes your needs
+      type: select_one
+      options:
+      - None
+      - Mobility assistance
+      - Hearing assistance
+      - Visual assistance
+      - Other
+      required: true
+    - id: 12
+      name: accessibility_details
+      label: Describe Your Needs
+      hint: Share details so we can plan accommodations
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: section_header_consent
+      label: -- Participation Consent --
+      hint: Please read each statement before agreeing
+      type: note
+      options: []
+      required: false
+    - id: 14
+      name: participation_consent
+      label: I consent to participating in the digital literacy workshop
+      hint: Select "Yes" if you agree to take part
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 15
+      name: photo_consent
+      label: I consent to photos being taken during the workshop for program materials
+      hint: Optional — select "Yes" only if you are comfortable with photos
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 16
+      name: section_header_signature
+      label: -- Signature --
+      hint: Sign to confirm this form
+      type: note
+      options: []
+      required: false
+    - id: 17
+      name: signature
+      label: Participant Signature
+      hint: Type your full name to sign
+      type: text
+      options: []
+      required: true
+    - id: 18
+      name: signature_date
+      label: Date Signed
+      hint: Today's date
+      type: date
+      options: []
+      required: true

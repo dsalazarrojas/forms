@@ -1,65 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: online-consumer-complaint-and-demand-form
+    title: Consumer Complaint and Desired Resolution Form
     pages:
     - id: 1
       name: customer_complaint_and_demand
-      label: Customer Complaint and Demand
-      hint: null
+      label: Complaint Summary
+      hint: One or two sentences summing up what went wrong, e.g. "Order #1234 arrived damaged".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_service_need
-      label: What Services Do You Need
-      hint: null
+      label: What Outcome Do You Want?
+      hint: Pick the resolution that would satisfy you — we will tell you what is possible.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Refund or Credit
+      - Replacement or Repair
+      - Apology and Explanation
+      - Change to a Policy or Process
+      - Other
       required: false
     - id: 3
       name: complaint_type
-      label: What Type Of Complaint
-      hint: null
+      label: Complaint Categories
+      hint: Select all that apply so your complaint reaches the right team.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
+      - Product Quality
+      - Service Experience
+      - Billing or Pricing
+      - Delivery or Shipping
+      - Staff Conduct
+      - Website or App
+      - Other
       required: false
     - id: 4
       name: complaint_detail
-      label: Complaint Detail
-      hint: null
+      label: What Happened?
+      hint: Describe the issue in order — include order or invoice numbers, dates, staff names, and anything you were told at the time.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: email_address
       label: Email Address
-      hint: null
+      hint: We send our response and case updates here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Optional — only if you prefer we call you about this case.
       type: text
       options: []
       required: false
     - id: 7
       name: date
-      label: Date
-      hint: null
+      label: Date of Incident
+      hint: When the problem occurred, or the most recent occurrence if it happened more than once.
       type: date
       options: []
       required: false
     - id: 8
       name: time
-      label: Time
-      hint: null
+      label: Approximate Time of Incident
+      hint: Helps us match your complaint to transactions or call logs. Skip if unknown.
       type: time
       options: []
       required: false

@@ -4,186 +4,113 @@ inputSchema:
     title: Digital Transformation Workshop Registration Form
     pages:
     - id: 1
-      name: registration_form
-      label: Registration Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name as it should appear on the attendee badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: attendee_details
-      label: Attendee Details
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Email where confirmation and pre-workshop materials will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: payment_details
-      label: Payment Information
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Mobile number for day-of updates; optional.
       type: text
       options: []
       required: false
     - id: 4
-      name: preferences
-      label: Preferences
-      hint: null
+      name: company_organization
+      label: Company or Organization
+      hint: Employer or affiliation to print on your name tag.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your current role, for example Product Manager.
       type: text
       options: []
       required: false
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
+      name: role_focus
+      label: Primary Role Focus
+      hint: Choose the area closest to your work.
+      type: select_one
+      options:
+      - Leadership or Strategy
+      - Product or Engineering
+      - Operations
+      - Marketing or Sales
+      - IT or Data
+      - Other
       required: false
     - id: 7
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: workshop_date
+      label: Preferred Workshop Date
+      hint: Select the session you plan to attend.
+      type: select_one
+      options:
+      - Cohort A - Weekday morning
+      - Cohort B - Weekday afternoon
+      - Cohort C - Weekend intensive
+      required: true
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: attendance_mode
+      label: Attendance Mode
+      hint: How you will join the workshop.
+      type: select_one
+      options:
+      - In person
+      - Live online
+      required: true
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: experience_level
+      label: Experience With Digital Transformation
+      hint: Choose the level that best fits you.
+      type: select_one
+      options:
+      - New to the topic
+      - Some experience
+      - Experienced - leading initiatives
+      required: true
     - id: 10
-      name: company
-      label: Company
-      hint: null
+      name: learning_goals
+      label: What Do You Hope to Learn?
+      hint: Briefly describe one or two outcomes you want from the workshop.
       type: text
       options: []
       required: false
     - id: 11
-      name: role
-      label: Role
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: dietary_accessibility
+      label: Dietary or Accessibility Needs
+      hint: List any needs we should plan for; leave blank if none.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: location
-      label: Location
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: referral_source
+      label: How Did You Hear About This Workshop?
+      hint: Select the source.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Employer or colleague
+      - Email invitation
+      - Social media
+      - Website
+      - Other
       required: false
-    - id: 14
-      name: amount
-      label: Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: payment_date
-      label: Payment Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: payment_status
-      label: Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: company_address
-      label: Company Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: country
-      label: Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: email_confirmation
-      label: Email Confirmation
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: phone_confirmation
-      label: Phone Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
+    - id: 13
+      name: terms_acknowledgment
+      label: Terms Acknowledgment
+      hint: Confirm you have read the cancellation and data-use notice.
+      type: select_one
+      options:
+      - I acknowledge the workshop terms and privacy notice
+      required: true

@@ -1,32 +1,32 @@
-# employee_injury_report_form - Help Guide
+# Employee Injury Report Form - Help Guide
+
 ## Purpose
-This form is intended to collect information about employee injuries, including the details of the incident, the employee involved, and the report's submission.
+This form documents a workplace injury so that supervisors, HR, and safety teams can record what happened, ensure the employee receives appropriate care, and investigate corrective actions. It captures who was injured, when and where the incident occurred, the nature of the injury, and who reported it.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form pages and ensure you have all necessary information.
-2. Start by filling out the first page, "Employee Injuries", where you can provide any relevant details about the incident.
-3. Proceed to the second page, "Report Date", and input the date you are reporting the injury.
-4. On the third page, "Report Details", type in a brief description of what happened during the incident.
-5. Move on to the fourth page, "Report Time", and input the time you are reporting the incident.
-6. On the fifth page, "Report Date" (again, as the form is split across two pages), enter the date of the incident again.
-7. The next pages, "Employee", "Incident Date", "Incident Time", and "Incident Location", are all about the employee and the details of the incident. Fill out these fields accordingly.
-8. On the "Witness" page, provide any names or contact information of witnesses.
-9. On the "Description" page, write a detailed description of what happened.
-10. Finally, on the "Injury Type" page, select the type of injury that occurred from the provided options.
-11. End with the "Medical Report" page, where you can input any additional medical information.
+1. Enter the injured employee's name, the report date, and the incident date and time.
+2. Describe the location, how the injury occurred, the injury type, body part affected, and any witnesses.
+3. Note medical attention provided, who is filing the report, and whether the supervisor has been notified.
 
 ## Field-by-Field Explanation
-* **Employee Injuries**: A brief description of the incident and injuries sustained.
-* **Report Date**: The date when you are submitting this report.
-* **Report Time**: The time when you are submitting this report.
-* **Report Details**: A brief description of what happened during the incident.
-* **Incident Date**: The date of the incident.
-* **Incident Time**: The time of the incident.
-* **Incident Location**: The location where the incident occurred.
-* **Witness**: Any names or contact information of witnesses.
-* **Description**: A detailed description of what happened.
-* **Injury Type**: Select the type of injury that occurred from the provided options.
-* **Medical Report**: Any additional medical information related to the incident.
-</thinking>
+* **Employee Name** (`employee_name`, text, required): Full name of the injured employee.
+* **Report Date** (`report_date`, date, required): Date the report is filed.
+* **Incident Date** (`incident_date`, date, required): Date the injury occurred.
+* **Incident Time** (`incident_time`, time, optional): Approximate time of the incident.
+* **Incident Location** (`incident_location`, text, required): Specific location of the incident.
+* **Description of Injury and How It Occurred** (`injury_description`, text, required): Narrative of the incident and injury.
+* **Injury Type** (`injury_type`, select_one, required): Cut / Laceration, Sprain / Strain, Bruise / Contusion, Fracture, Burn, Repetitive Strain, or Other.
+* **Body Part Affected** (`body_part`, text, optional): Specific body part injured.
+* **Witness Name** (`witness`, text, optional): Witness or None.
+* **Medical Attention Provided** (`medical_attention`, text, optional): First aid or medical care details.
+* **Reported By** (`reported_by`, text, required): Person completing the report.
+* **Supervisor Notified?** (`supervisor_notified`, select_one, required): Yes or No — Will Notify Immediately.
+
+## Tips
+* File the report as soon as possible after the incident while details are still fresh.
+* Be factual and specific — describe what the employee was doing and what caused the injury without assigning blame.
+
+## Before Publishing
+* **This form is an internal record; it does not by itself satisfy regulatory or workers' compensation requirements.** Reportable injuries must still be handled through your organization's formal incident-reporting, OSHA, or workers' compensation process and by notifying the appropriate authorities within required time frames.
+* **Keep injury information confidential.** Store completed reports securely, limit access to HR, safety, and management personnel with a need to know, and do not use the form to collect more medical detail than needed for the initial report.
+* **Follow up with an investigation.** Use the report to trigger a safety review and corrective actions rather than filing it as a completed compliance step.

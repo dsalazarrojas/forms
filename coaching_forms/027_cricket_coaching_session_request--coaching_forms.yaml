@@ -1,190 +1,201 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: cricket_coaching_session_request
+    title: Cricket Coaching Session Request
     pages:
     - id: 1
       name: first_name
-      label: First name
-      hint: null
+      label: First Name
+      hint: Your first name if you are the player, or the parent/guardian's name if requesting for a child.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
-      label: Last name
-      hint: null
+      label: Last Name
+      hint: Family name, so we can match this request to any previous bookings.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send session confirmations and any schedule changes here.
       type: email
       options: []
       required: true
     - id: 4
       name: email_confirmation
       label: Confirm Email
-      hint: null
+      hint: Re-enter your email address to catch typos before submitting.
       type: email
       options: []
       required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: For day-of-session coordination, such as weather calls or ground changes.
       type: text
       options: []
       required: true
     - id: 6
-      name: participant_details
-      label: Participant details
-      hint: null
+      name: requesting_for
+      label: Who Is This Session For
+      hint: Lets the coach prepare appropriately, especially for junior players.
+      type: select_one
+      options:
+      - Myself
+      - My child
+      - A player I represent
+      required: true
+    - id: 7
+      name: participant_full_name
+      label: Player's Full Name
+      hint: The person who will be coached.
       type: text
       options: []
       required: true
-    - id: 7
-      name: coaching_type
-      label: Coaching type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 8
-      name: coaching_level
-      label: Coaching level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
+      name: participant_age
+      label: Player's Age
+      hint: Age in years at the time of the requested session.
+      type: number
+      options: []
       required: true
     - id: 9
-      name: session_date
-      label: Session date
-      hint: null
+      name: experience_level
+      label: Playing Experience
+      hint: Closest description of where the player is now.
+      type: select_one
+      options:
+      - New to cricket
+      - Casual or social player
+      - School or club team player
+      - Representative or higher level
+      required: true
+    - id: 10
+      name: coaching_focus
+      label: Areas To Work On
+      hint: Choose all the skills the player wants the session to cover.
+      type: select_multiple
+      options:
+      - Batting
+      - Pace bowling
+      - Spin bowling
+      - Fielding
+      - Wicket-keeping
+      - Fitness and conditioning
+      - Match tactics and game sense
+      required: true
+    - id: 11
+      name: session_format
+      label: Session Format
+      hint: One-on-one is individual attention; group formats share the coach across players.
+      type: select_one
+      options:
+      - One-on-one
+      - Small group (2-4 players)
+      - Team session
+      required: true
+    - id: 12
+      name: preferred_date
+      label: Preferred Date
+      hint: First-choice date for the session.
       type: date
       options: []
       required: true
-    - id: 10
-      name: session_time
-      label: Session time
-      hint: null
+    - id: 13
+      name: alternate_date
+      label: Alternate Date
+      hint: Backup date if the coach is already booked on your first choice.
+      type: date
+      options: []
+      required: false
+    - id: 14
+      name: preferred_time
+      label: Preferred Start Time
+      hint: When you would like the session to begin.
       type: time
       options: []
       required: true
-    - id: 11
+    - id: 15
       name: session_duration
-      label: Session duration
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 12
-      name: session_details
-      label: Session details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: coaching_fee
-      label: Coaching fee
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: coaching_fee_frequency
-      label: Coaching fee frequency
-      hint: null
+      label: Session Length
+      hint: How long you want the session to run.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: participant_age
-      label: Participant age
-      hint: null
-      type: number
-      options: []
+      - 30 minutes
+      - 60 minutes
+      - 90 minutes
       required: true
     - id: 16
-      name: participant_gender
-      label: Participant gender
-      hint: null
+      name: location_preference
+      label: Location Preference
+      hint: Where you would like the session held; final venue is confirmed by the coach.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Coach's regular venue
+      - My club or school ground
+      - Indoor training centre
+      - To be discussed with the coach
       required: true
     - id: 17
-      name: participant_grade
-      label: Participant grade
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: goals
+      label: Goals For The Session
+      hint: What the player most wants to improve, in a sentence or two.
+      type: text
+      options: []
       required: true
     - id: 18
-      name: participant_school
-      label: Participant school
-      hint: null
+      name: injuries_or_conditions
+      label: Injuries Or Conditions To Know About
+      hint: Anything that affects safe participation, such as a recent injury or asthma. Leave blank if none.
       type: text
       options: []
-      required: true
+      required: false
     - id: 19
-      name: participant_coach
-      label: Participant coach
-      hint: null
+      name: current_club_or_school
+      label: Current Club Or School
+      hint: Optional - helps the coach understand the player's current coaching environment.
       type: text
       options: []
-      required: true
+      required: false
     - id: 20
-      name: coach_name
-      label: Coach name
-      hint: null
-      type: text
-      options: []
+      name: guardian_consent
+      label: Consent Confirmation
+      hint: Players under 18 must have a parent or guardian submit this request.
+      type: select_one
+      options:
+      - I am the player and I am 18 or older
+      - I am the parent/guardian and I consent to this request
       required: true
     - id: 21
-      name: coach_experience
-      label: Coach experience
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: how_did_you_hear
+      label: How Did You Hear About Us
+      hint: Optional - helps us know which channels are working.
+      type: select_one
+      options:
+      - Web search
+      - Social media
+      - Friend or family referral
+      - Club or school notice
+      - Other
+      required: false
     - id: 22
-      name: coach_qualifications
-      label: Coach qualifications
-      hint: null
+      name: additional_questions
+      label: Anything Else
+      hint: Questions about availability, pricing, or equipment that you would like answered with the confirmation.
       type: text
       options: []
-      required: true
-    - id: 23
-      name: session_notes
-      label: Session notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: participant_agreement
-      label: Participant agreement
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: coaching_agreement
-      label: Coaching agreement
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

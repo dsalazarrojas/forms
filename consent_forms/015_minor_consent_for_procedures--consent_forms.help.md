@@ -1,41 +1,58 @@
-# minor_consent_for_procedures - Help Guide
+# Parental Consent for Minor Medical or Dental Procedures - Help Guide
+
 ## Purpose
-The minor_consent_for_procedures form is designed to obtain consent from parents or guardians for medical or dental procedures for minors. It is used to collect necessary information from the parent or guardian, ensuring they are aware of and agree to the procedures that will be performed on their child.
+
+This form records a parent's or legal guardian's written permission for a medical or dental procedure to be performed on a minor. It is completed by the parent or guardian before the scheduled date and given to the provider, school, camp, or youth program arranging the care. It collects the child's identity details, a description of the procedure, guardian contact information, emergency contacts, and the consenting adult's signature.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Enter the parent's name in the "Parent's Name" field.
-2. Select the procedure type from the "Consent Details" field.
-3. Select the school/camp/youth program the child is associated with from the "School/Camp/Youth Program" field (if applicable).
-4. Enter the date the procedure is scheduled to take place in the "Date of Procedure" field.
-5. Enter a brief description of the procedure in the "Procedure Description" field.
-6. Sign and date the form as the parent/guardian in the "Parent Signature", "Guardian Signature", and "Date of Signing" fields.
+1. Read the **Consent Overview** note so you know what you are authorizing.
+2. Enter your name in **Parent's Name** as it appears on your identification.
+3. Review the **Consent Statement** - it explains what your signature confirms.
+4. Select the **Type of Procedure** (Dental, Medical, or Emergency).
+5. In **Associated Program**, select any school, camp, or youth program setting that applies; leave blank if none does.
+6. Enter **Today's Date**.
+7. Describe the procedure in **Procedure Description** using the wording your provider gave you.
+8. Type your full name in **Parent Signature** - this acts as your electronic signature. If a legal guardian other than you is consenting, they also complete **Guardian Signature**.
+9. Enter the **Date of Signing**.
+10. Complete the child details: **Child's Full Name** and **Child's Date of Birth**.
+11. If someone other than the parent is the legal guardian, fill in **Legal Guardian's Name**, **Relationship to Child**, **Guardian Phone**, and **Guardian Email**; otherwise leave these blank.
+12. Name a primary **Emergency Contact Name**, choose their **Emergency Contact Relationship**, and provide their **Emergency Contact Phone**; add an **Alternate Emergency Contact Name** and email if you wish.
+13. If the procedure happens at a school, camp, or youth program, enter the **Program Address** and **School Name**.
+14. List allergies, medications, or special care instructions in **Additional Instructions or Precautions**.
+15. Enter the scheduled **Date of Procedure**.
 
 ## Field-by-Field Explanation
-* **Parent's Name** (`id: 2`, `type: text`, required): Enter the name of the parent or guardian as it appears on their identification.
-* **Consent Details** (`id: 4`, `type: select_one`, required): Select the type of procedure for which you are providing consent, such as "Dental", "Medical", or "Emergency".
-* **School/Camp/Youth Program** (`id: 5`, `type: select_multiple`, required): Select the school, camp, or youth program the child is associated with (if applicable).
-* **Date of Procedure** (`id: 25`, `type: date`, required): Enter the date the procedure is scheduled to take place.
-* **Procedure Description** (`id: 7`, `type: text`, required): Enter a brief description of the procedure.
-* **Parent Signature** (`id: 8`, `type: text`, required): Sign as the parent or guardian.
-* **Guardian Signature** (`id: 9`, `type: text`, required): Sign as the guardian (if applicable).
-* **Date of Signing** (`id: 10`, `type: date`, required): Enter the date you sign the form as the parent or guardian.
-* **Name of Child** (`id: 11`, `type: text`, required): Enter the name of the child.
-* **Birth Date** (`id: 12`, `type: date`, required): Enter the child's birth date.
-* **Name of Guardian** (`id: 13`, `type: text`, required): Enter the name of the guardian (if applicable).
-* **Relationship** (`id: 14`, `type: text`, required): Enter the relationship between the guardian and the child.
-* **Guardian Phone** (`id: 15`, `type: text`, required): Enter the guardian's phone number (if applicable).
-* **Guardian Email** (`id: 16`, `type: email`, required): Enter the guardian's email (if applicable).
-* **Emergency Contact Person** (`id: 17`, `type: text`, required): Enter the name of the emergency contact person.
-* **Emergency Contact Relationship** (`id: 18`, `type: select_one`, required): Select the relationship of the emergency contact person to the child.
-* **Emergency Contact** (`id: 19`, `type: text`, required): Enter the contact information for the emergency contact person.
-* **Emergency Contact Phone** (`id: 20`, `type: text`, required): Enter the emergency contact person's phone number (if applicable).
-* **Emergency Contact Email** (`id: 21`, `type: email`, required): Enter the emergency contact person's email (if applicable).
-* **School/Camp/Youth Program Address** (`id: 22`, `type: text`, required): Enter the address of the school, camp, or youth program (if applicable).
-* **Procedure Description Part 2** (`id: 23`, `type: text`, required): Enter additional details or instructions for the procedure.
-* **School Name** (`id: 24`, `type: text`, required): Enter the name of the school (if applicable).
-* **Date of Signing** (`id: 10`, `type: date`, required): Enter the date the form is signed by the parent or guardian.
-* **Name of Child** (`id: 11`, `type: text`, required): Enter the name of the child.
-* **Date of Procedure** (`id: 25`, `type: date`, required): Enter the date the procedure is scheduled to take place.
-* **Date of Signing** (`id: 10`, `type: date`, required): Enter the date the form is signed by the parent or guardian.
+
+* **Consent Overview** (`minor_consent_for_procedures_page`, note): Explains what completing this form authorizes.
+* **Parent's Name** (`parent_name`, text, required): Full name of the parent completing this form, as it appears on their identification.
+* **Consent Statement** (`signature`, note): Confirms the signer is the parent or legal guardian with authority to consent.
+* **Type of Procedure** (`consent_details`, select_one, required): The kind of procedure being consented to - Dental, Medical, or Emergency.
+* **Associated Program** (`school_camp_youth_program`, select_multiple, optional): Any school, camp, or youth program setting that applies to this procedure.
+* **Today's Date** (`date`, date, required): The date the form is being completed.
+* **Procedure Description** (`procedure_description`, text, required): Brief description of the procedure, using the provider's wording.
+* **Parent Signature** (`parent_signature`, text, required): Typed full name acting as the parent's electronic signature.
+* **Guardian Signature** (`guardian_signature`, text, optional): Typed full name of a legal guardian other than the parent, if one is consenting.
+* **Date of Signing** (`date_of_signing`, date, required): Date the parent or guardian signs the consent.
+* **Child's Full Name** (`name_of_child`, text, required): Full legal name of the child receiving the procedure.
+* **Child's Date of Birth** (`birth_date`, date, required): Used to verify the child's identity and age.
+* **Legal Guardian's Name** (`name_of_guardian`, text, optional): Full name of the legal guardian if different from the parent.
+* **Relationship to Child** (`relationship`, text, optional): How the named guardian is related to the child.
+* **Guardian Phone** (`guardian_phone`, text, optional): Daytime phone number for the named guardian.
+* **Guardian Email** (`guardian_email`, email, optional): Email address for the named guardian.
+* **Emergency Contact Name** (`emergency_contact_person`, text, required): Person to call if the parent or guardian cannot be reached.
+* **Emergency Contact Relationship** (`emergency_contact_relationship`, select_one, required): How the emergency contact is related to the child.
+* **Alternate Emergency Contact Name** (`emergency_contact`, text, optional): Second person to call if the first cannot be reached.
+* **Emergency Contact Phone** (`emergency_contact_phone`, text, required): Phone number for the primary emergency contact.
+* **Emergency Contact Email** (`emergency_contact_email`, email, optional): Optional email for the primary emergency contact.
+* **Program Address** (`school_camp_youth_program_address`, text, optional): Address of the school, camp, or program where the procedure happens.
+* **Additional Instructions or Precautions** (`procedure_description_part_2`, text, optional): Allergies, current medications, or special care instructions the provider should know.
+* **School Name** (`school_name`, text, optional): Name of the associated school, if applicable.
+* **Date of Procedure** (`date_of_procedure`, date, required): Scheduled date of the procedure.
+
+## Before Publishing
+
+* Consent rules for minors vary by jurisdiction - confirm with your provider or program who is legally allowed to sign before submitting, especially for guardianship or custody situations.
+* This form records permission only. It is not medical advice, and it does not replace the informed-consent discussion with the doctor or dentist performing the procedure - ask them about risks, benefits, and alternatives before signing.
+* For Emergency-type consents, check whether your provider requires additional authorization for treatment beyond the scope described here.
+* Keep a signed copy for your own records and give the original to the provider or program office; include any allergy and medication details in the precautions field so staff can respond correctly.

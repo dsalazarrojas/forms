@@ -1,84 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: legal_support_subscription_form
+    title: Legal Support Subscription Form
     pages:
     - id: 1
-      name: user_info
-      label: User Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name as it appears on the subscription.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Email for subscription confirmations and support requests.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: subscription_details
-      label: Subscription Details
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional phone number in case we need to reach you about your subscription.
       type: text
       options: []
       required: false
     - id: 4
-      name: billing_info
-      label: Billing Information
-      hint: null
+      name: company_name
+      label: Company or Business Name
+      hint: Business name if this subscription is for your company.
       type: text
       options: []
       required: false
     - id: 5
-      name: payment_info
-      label: Payment Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: plan_type
+      label: Subscription Plan
+      hint: Choose the support plan you want to subscribe to.
+      type: select_one
+      options:
+      - Personal
+      - Family
+      - Business
+      - Enterprise
+      required: true
     - id: 6
-      name: agreement
-      label: Agreement
-      hint: null
+      name: service_needs
+      label: What Support Do You Need?
+      hint: Briefly describe the kind of legal support you are looking for.
       type: text
       options: []
       required: false
     - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: confirm
-      label: Confirm
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 9
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: billing_address
+      label: Billing Address
+      hint: Address where invoices and billing statements should be sent.
       type: text
       options: []
       required: true
-    - id: 11
-      name: email
-      label: Email
-      hint: null
-      type: email
+    - id: 8
+      name: payment_method
+      label: Payment Method
+      hint: How you plan to pay for the subscription.
+      type: select_one
+      options:
+      - Credit Card
+      - ACH / Bank Transfer
+      - PayPal
+      required: true
+    - id: 9
+      name: terms_agreement
+      label: I Agree to the Terms of Service
+      hint: Confirm you have read and agree to the terms of service.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: notes
+      label: Additional Notes
+      hint: Anything else we should know about your subscription.
+      type: text
       options: []
       required: false

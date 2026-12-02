@@ -12,180 +12,200 @@
 inputSchema:
   type: object
   properties:
-    title: personal_injury_intake_form
+    title: Personal Injury Case Evaluation Intake
     pages:
     - id: 1
-      name: client_info
-      label: client_info
-      hint: null
+      name: full_name
+      label: Full Legal Name
+      hint: Your name as it appears on government-issued ID, so it matches the rest of your paperwork.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: case_details
-      label: case_details
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Used to send your evaluation summary and any follow-up questions from our intake team.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_info
-      label: medical_info
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: A daytime number where we can reach you, including area code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: witness_info
-      label: witness_info
-      hint: null
-      type: text
-      options: []
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How you would like our intake team to reach you first.
+      type: select_one
+      options:
+      - Phone call
+      - Text message
+      - Email
+      - Any method is fine
       required: false
     - id: 5
-      name: vehicle_info
-      label: vehicle_info
-      hint: null
-      type: text
-      options: []
+      name: best_time_to_reach
+      label: Best Time To Reach You
+      hint: Helps us schedule the first call at a time that works around work or treatment.
+      type: select_one
+      options:
+      - Morning (8am-12pm)
+      - Afternoon (12pm-5pm)
+      - Evening (5pm-8pm)
+      - Any time
       required: false
     - id: 6
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
+      name: injury_date
+      label: Date Of Injury
+      hint: The date the injury happened. If you are not sure of the exact day, give your best estimate.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: medical_provider_info
-      label: medical_provider_info
-      hint: null
-      type: text
-      options: []
+      name: incident_type
+      label: Type Of Incident
+      hint: Pick the option closest to how you were hurt.
+      type: select_one
+      options:
+      - Car, motorcycle, or truck accident
+      - Slip and fall / premises injury
+      - Workplace injury
+      - Defective product
+      - Dog bite or animal attack
+      - Other (describe below)
       required: false
     - id: 8
-      name: witness_list
-      label: witness_list
-      hint: null
+      name: incident_location
+      label: Where It Happened
+      hint: City and state, plus the specific place if relevant (intersection, store name, worksite).
       type: text
       options: []
       required: false
     - id: 9
-      name: witness_statement
-      label: witness_statement
-      hint: null
+      name: incident_description
+      label: What Happened
+      hint: In your own words, describe how the incident occurred, in the order events happened.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: vehicle_details
-      label: vehicle_details
-      hint: null
+      name: injury_description
+      label: Injuries Sustained
+      hint: List each injury and which body part it affects, as diagnosed or as you have experienced it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: vehicle_damage
-      label: vehicle_damage
-      hint: null
-      type: text
-      options: []
+      name: medical_treatment_status
+      label: Medical Treatment Status
+      hint: Whether and where you have been treated since the injury.
+      type: select_one
+      options:
+      - Treated in an emergency room
+      - Treated at urgent care or a clinic
+      - In ongoing treatment with a doctor
+      - Had surgery or hospitalization
+      - Have not seen a doctor yet
       required: false
     - id: 12
-      name: medical_expertise
-      label: medical_expertise
-      hint: null
+      name: treating_providers
+      label: Treating Providers And Facilities
+      hint: Names of hospitals, clinics, or doctors who have treated you, if any.
       type: text
       options: []
       required: false
     - id: 13
-      name: medical_treatment
-      label: medical_treatment
-      hint: null
-      type: text
-      options: []
+      name: medical_records_available
+      label: Medical Records Available
+      hint: Whether you can access records or imaging related to this injury.
+      type: select_one
+      options:
+      - Yes, I have copies
+      - Yes, available on request from the provider
+      - Not yet
+      - Not sure
       required: false
     - id: 14
-      name: insurance_info
-      label: insurance_info
-      hint: null
-      type: text
-      options: []
+      name: insurance_claim_filed
+      label: Insurance Claim Filed
+      hint: Whether any insurance claim has already been opened for this incident, with any insurer.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: false
     - id: 15
-      name: medical_records
-      label: medical_records
-      hint: null
-      type: text
-      options: []
+      name: work_impact
+      label: Time Missed From Work
+      hint: Time you missed (or expect to miss) because of the injury, if you were working.
+      type: select_one
+      options:
+      - None
+      - A few days
+      - More than a week
+      - Extended or ongoing absence
+      - I was not working at the time
       required: false
     - id: 16
-      name: contact_info_2
-      label: contact_info_2
-      hint: null
+      name: witnesses
+      label: Witnesses
+      hint: Names and contact details of anyone who saw the incident, if you know them.
       type: text
       options: []
       required: false
     - id: 17
-      name: contact_method
-      label: contact_method
-      hint: null
-      type: text
-      options: []
+      name: evidence_available
+      label: Photos Or Other Evidence
+      hint: Evidence you currently have, such as scene photos, videos, or damaged property.
+      type: select_multiple
+      options:
+      - Scene photos
+      - Video footage
+      - Damaged personal property
+      - Police or incident report number
+      - None yet
       required: false
     - id: 18
-      name: contact_method_2
-      label: contact_method_2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: currently_represented
+      label: Current Attorney Representation
+      hint: Whether another lawyer already represents you on this matter. Firms cannot evaluate a claim they would conflict with.
+      type: select_one
+      options:
+      - No, I am not represented
+      - Yes, I have an attorney for this matter
+      - Not sure
+      required: true
     - id: 19
-      name: contact_method_3
-      label: contact_method_3
-      hint: null
-      type: text
-      options: []
+      name: prior_consultation
+      label: Prior Consultation On This Claim
+      hint: Whether you have already spoken with another law firm about this incident.
+      type: select_one
+      options:
+      - 'No'
+      - Yes, consulted but did not hire
+      - Yes, hired another firm
       required: false
     - id: 20
-      name: contact_method_4
-      label: contact_method_4
-      hint: null
-      type: text
-      options: []
+      name: referral_source
+      label: How Did You Find Us
+      hint: Optional - helps us understand which outreach is working.
+      type: select_one
+      options:
+      - Web search
+      - Referral from friend or family
+      - Another professional (doctor, counselor)
+      - Social media
+      - Advertisement
+      - Other
       required: false
     - id: 21
-      name: contact_method_5
-      label: contact_method_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: contact_method_6
-      label: contact_method_6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_method_7
-      label: contact_method_7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_method_8
-      label: contact_method_8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: contact_method_9
-      label: contact_method_9
-      hint: null
+      name: additional_information
+      label: Anything Else We Should Know
+      hint: Anything the questions above did not cover that you think matters for the evaluation.
       type: text
       options: []
       required: false

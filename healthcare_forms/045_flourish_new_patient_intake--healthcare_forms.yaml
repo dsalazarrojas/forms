@@ -1,192 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: FLOURISH_New_Patient_Intake
+    title: Flourish New Patient Intake Form
     pages:
     - id: 1
-      name: personal_info
-      label: Personal Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Your date of birth so the clinic can match you to your records.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_history_details
-      label: Medical History Details
-      hint: null
+      name: email
+      label: Email
+      hint: The email address where the clinic should send appointment confirmations.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: A phone number where the clinic can reach you.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: patient_relationships
-      label: Patient Relationships
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 5
-      name: medications
-      label: Medications
-      hint: null
-      type: select_one
-      options:
-      - Acetaminophen
-      - Amoxicillin
+      name: address
+      label: Home Address
+      hint: Your current home address, used for your patient record.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: select_multiple
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How you would prefer the clinic to get in touch with you.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Phone
+      - Text Message
       required: false
     - id: 7
-      name: medical_history_notes
-      label: Medical History Notes
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: The name of someone the clinic can contact in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: patient_contact
-      label: Patient Contact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: practitioner
-      label: Practitioner
-      hint: null
+      name: emergency_contact_relationship
+      label: Relationship to Emergency Contact
+      hint: How the emergency contact is related to you.
       type: text
       options: []
       required: false
-    - id: 10
-      name: next_steps
-      label: Next Steps
-      hint: null
-      type: date
+    - id: 9
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A phone number for your emergency contact.
+      type: text
       options: []
       required: true
+    - id: 10
+      name: insurance_provider
+      label: Insurance Provider
+      hint: The name of your health insurance company, if you have one.
+      type: text
+      options: []
+      required: false
     - id: 11
-      name: followup_appointments
-      label: Follow-up Appointments
-      hint: null
-      type: date
+      name: insurance_member_id
+      label: Insurance Member ID
+      hint: The member or policy number on your insurance card, if available.
+      type: text
       options: []
       required: false
     - id: 12
-      name: followup_notes
-      label: Follow-up Notes
-      hint: null
-      type: text
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Tell us why you are coming in for your first appointment.
+      type: note
+      options: []
+      required: true
+    - id: 13
+      name: current_medications
+      label: Current Medications
+      hint: List any prescription or over-the-counter medications you take regularly.
+      type: note
       options: []
       required: false
-    - id: 13
-      name: insurance_info
-      label: Insurance Information
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 14
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Online
-      - Walk-in
-      required: true
+      name: medical_conditions
+      label: Known Medical Conditions
+      hint: List any ongoing health conditions the clinic should be aware of.
+      type: note
+      options: []
+      required: false
     - id: 15
-      name: billing_info
-      label: Billing Information
-      hint: null
-      type: text
+      name: allergies
+      label: Allergies
+      hint: List any medication, food, or other allergies you have.
+      type: note
       options: []
       required: false
     - id: 16
-      name: billing_date
-      label: Billing Date
-      hint: null
-      type: date
+      name: previous_practitioner
+      label: Previous Practitioner
+      hint: The name of a previous provider whose records you would like transferred, if any.
+      type: text
       options: []
       required: false
     - id: 17
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: how_did_you_hear
+      label: How Did You Hear About Us
+      hint: Choose how you learned about the clinic.
+      type: select_one
+      options:
+      - Friend or family
+      - Online search
+      - Social media
+      - Referred by another provider
+      - Other
+      required: false
     - id: 18
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: medical_info
-      label: Medical Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: medical_condition_1
-      label: Medical Condition 1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: medical_condition_2
-      label: Medical Condition 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: practitioner_notes
-      label: Practitioner Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: billing_date
-      label: Billing Date
-      hint: null
-      type: date
+      name: comments
+      label: Additional Comments
+      hint: Anything else you would like the clinic to know before your appointment.
+      type: note
       options: []
       required: false

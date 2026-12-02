@@ -1,99 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: team_manager_check_in_form
+    title: Team Manager Weekly Check-In
     pages:
     - id: 1
-      name: team_manager_check_in_form_page_1
-      label: team_update
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: team_update_date
-      label: update_date
-      hint: null
+      name: check_in_date
+      label: Check-In Date
+      hint: Date of this check-in meeting (MM/DD/YYYY)
       type: date
       options: []
-      required: false
-    - id: 3
-      name: team_update_time
-      label: update_time
-      hint: null
+      required: true
+    - id: 2
+      name: check_in_time
+      label: Check-In Time
+      hint: Scheduled start time for the check-in
       type: time
       options: []
       required: false
-    - id: 4
-      name: team_update_note
-      label: update_note
-      hint: null
-      type: note
+    - id: 3
+      name: manager_name
+      label: Manager Name
+      hint: Full name of the manager leading the check-in
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: team_members_present
+      label: Team Members Present
+      hint: List everyone who attended this check-in
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: team_manager_check_in_form_page_2
-      label: team_check_in
-      hint: null
+      name: check_in_purpose
+      label: Purpose of Check-In
+      hint: Briefly state the main goal for this meeting
       type: select_one
       options:
-      - Team Lead
-      - Team Member
-      - Team Admin
-      required: false
+      - Weekly Status Update
+      - Project Kickoff
+      - Performance Review
+      - Issue Resolution
+      required: true
     - id: 6
-      name: team_check_in_note
-      label: check_in_note
-      hint: null
-      type: note
+      name: topics_discussed
+      label: Topics Discussed
+      hint: Summarize key discussion points and decisions
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: team_manager_check_in_form_page_3
-      label: feedback
-      hint: null
+      name: progress_summary
+      label: Progress Summary
+      hint: What was accomplished since the last check-in
       type: text
       options: []
       required: false
     - id: 8
-      name: team_feedback_note
-      label: feedback_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: team_manager_check_in_form_page_4
-      label: team_check_in
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: team_member_name
-      label: team_member_name
-      hint: null
+      name: blockers
+      label: Blockers or Concerns
+      hint: Any obstacles, risks, or help needed — leave blank if none
       type: text
       options: []
       required: false
-    - id: 11
-      name: team_manager_check_in_form_page_5
-      label: team_status
-      hint: null
+    - id: 9
+      name: action_items
+      label: Action Items
+      hint: List follow-up tasks with owners and due dates
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: overall_status
+      label: Overall Team Status
+      hint: Current health of the team's workload and milestones
       type: select_one
       options:
       - On Track
-      - Behind
-      - Unknown
+      - At Risk
+      - Behind Schedule
+      - Completed
       required: true
+    - id: 11
+      name: next_check_in_date
+      label: Next Check-In Date
+      hint: When the team will meet next
+      type: date
+      options: []
+      required: false
     - id: 12
-      name: team_manager_check_in_form_page_6
-      label: team_status_note
-      hint: null
+      name: additional_feedback
+      label: Additional Feedback
+      hint: Any other comments for the record
       type: note
       options: []
       required: false

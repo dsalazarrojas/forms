@@ -1,47 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: thanksgiving_contact_form
+    title: Thanksgiving Contact Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name, so we can address you when we reply.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will send our reply here before and during the holiday week.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Helpful for time-sensitive requests during the holiday rush.
       type: text
       options: []
       required: false
     - id: 5
       name: message
       label: Message
-      hint: null
+      hint: Ask about holiday hours, dinner or event sign-ups, volunteer shifts, catering, or anything else Thanksgiving-related.
       type: note
       options: []
       required: false
     - id: 6
       name: date
-      label: Date
-      hint: null
+      label: Date Related to Your Request
+      hint: If your question is tied to a specific day, such as a dinner, pickup, or volunteer shift, tell us which one.
       type: date
       options: []
       required: false

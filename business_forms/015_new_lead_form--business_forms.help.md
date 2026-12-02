@@ -1,62 +1,33 @@
-# new_lead_form - Help Guide
+# New Sales Lead Form - Help Guide
+
 ## Purpose
-The "new_lead_form" is used for capturing lead details and other relevant information. It is a comprehensive form with multiple fields that helps users provide a complete picture of a lead.
+This form captures a new sales lead so the team can follow up quickly and track how the lead came in. Sales representatives and marketing staff use it to record the lead's contact details, what they are interested in, their budget and timeline if known, and the priority for the sales process. The completed record feeds your lead pipeline and gives the assigned sales owner everything they need for a first outreach.
 
 ## How To Complete This Form
-1. Fill out the required fields: 
-   - **Reference**: Enter a brief description of the lead.
-   - **Potential Behavior**: Select whether the lead has potential.
-   - **Lead Status**: Select the status of the lead.
-   - **Assigned Tool**: Select whether a tool is assigned to the lead.
-   - **Lead Status Id**: Enter the ID of the lead status.
-   - **Form Id**: Enter the ID of the form.
-   - **Lead Source**: Enter the source of the lead.
-   - **Lead Type**: Select the type of lead.
-   - **Customer**: Enter the customer name.
-   - **Customer Id**: Enter the customer ID.
-   - **Contact**: Enter the contact name.
-   - **Contact Id**: Enter the contact ID.
-   - **Company**: Enter the company name.
-   - **Company Id**: Enter the company ID.
-   - **Lead Owner**: Enter the lead owner name.
-   - **Lead Owner Id**: Enter the lead owner ID.
-   - **Created By**: Enter the name of the person who created the lead.
-   - **Created By Id**: Enter the ID of the person who created the lead.
-2. Fill out the optional fields:
-   - **Lead Details**: Enter a brief description of the lead.
-   - **Location**: Enter the location of the lead.
-   - **Notes**: Enter any additional notes about the lead.
-   - **Form Ids**: Select multiple form IDs.
-   - **Lead Source**: Enter the source of the lead.
-   - **Lead Type**: Select the type of lead.
-   - **Customer**: Enter the customer name.
-   - **Contact**: Enter the contact name.
-   - **Company**: Enter the company name.
-   - **Lead Owner**: Enter the lead owner name.
-   - **Created By**: Enter the name of the person who created the lead.
+1. Capture the lead's details at the moment of first contact, while the conversation is fresh.
+2. Complete every required field, marked with an asterisk (*).
+3. Only enter information the lead actually shared; leave budget, timeline, and notes blank rather than guessing.
+4. Choose every relevant option in "What Are They Interested In?" — a lead may want both a demo and pricing.
+5. Set the priority and status before assigning the lead to an owner.
 
 ## Field-by-Field Explanation
-* **Lead Details** (`Lead Details`, `text`, required/optional): A brief description of the lead.
-* **Reference** (`Reference`, `text`, required): A brief description of the lead.
-* **Location** (`Location`, `text`, optional): The location of the lead.
-* **Potential Behavior** (`Potential Behavior`, `select_one`, required): Select whether the lead has potential.
-* **Prophets** (`Prophets`, `select_multiple`, required): Select multiple prophets associated with the lead.
-* **Notes** (`Notes`, `note`, optional): Additional notes about the lead.
-* **Assigned Tool** (`Assigned Tool`, `select_one`, required): Select whether a tool is assigned to the lead.
-* **Assigned Tool Id** (`Assigned Tool Id`, `number`, required): Enter the ID of the assigned tool.
-* **Lead Status** (`Lead Status`, `select_one`, required): Select the status of the lead.
-* **Lead Status Id** (`Lead Status Id`, `number`, optional): Enter the ID of the lead status.
-* **Form Ids** (`Form Ids`, `select_multiple`, optional): Select multiple form IDs.
-* **Form Id** (`Form Id`, `number`, required): Enter the ID of the form.
-* **Lead Source** (`Lead Source`, `text`, optional): Enter the source of the lead.
-* **Lead Type** (`Lead Type`, `select_multiple`, optional): Select the type of lead.
-* **Customer** (`Customer`, `text`, optional): Enter the customer name.
-* **Customer Id** (`Customer Id`, `number`, optional): Enter the customer ID.
-* **Contact** (`Contact`, `text`, optional): Enter the contact name.
-* **Contact Id** (`Contact Id`, `number`, optional): Enter the contact ID.
-* **Company** (`Company`, `text`, optional): Enter the company name.
-* **Company Id** (`Company Id`, `number`, optional): Enter the company ID.
-* **Lead Owner** (`Lead Owner`, `text`, optional): Enter the lead owner name.
-* **Lead Owner Id** (`Lead Owner Id`, `number`, optional): Enter the lead owner ID.
-* **Created By** (`Created By`, `text`, optional): Enter the name of the person who created the lead.
-* **Created By Id** (`Created By Id`, `number`, optional): Enter the ID of the person who created the lead.
+
+* **First Name** (`1`, text, required): The lead's first name.
+* **Last Name** (`2`, text, required): The lead's last name.
+* **Email Address** (`3`, email, required): The work email where sales follow-up should be sent.
+* **Phone Number** (`4`, text, required): The best phone number to reach the lead.
+* **Company Name** (`5`, text, optional): The company the lead works for or represents.
+* **Job Title** (`6`, text, optional): The lead's role at their company.
+* **Country or Region** (`7`, text, optional): Where the lead is based.
+* **Where Did This Lead Come From?** (`8`, single-select, required): The channel that brought the lead in, such as website, referral, social media, email campaign, or an event.
+* **What Are They Interested In?** (`9`, multi-select, required): Select everything the lead asked about, from a demo or pricing to a partnership or support.
+* **Estimated Budget Range** (`10`, single-select, optional): The approximate budget only if the lead shared one; otherwise choose "Not Discussed".
+* **Purchase Timeline** (`11`, single-select, optional): How soon the lead is looking to buy, if they said.
+* **Lead Priority** (`12`, single-select, required): How important this lead is to pursue, from high to low.
+* **Lead Status** (`13`, single-select, required): Where the lead stands — new, contacted, qualified, or unqualified.
+* **Assigned Sales Owner** (`14`, text, optional): The salesperson responsible for following up.
+* **Message From the Lead** (`15`, text, optional): What the lead said they need help with, in their own words.
+* **Additional Notes** (`16`, text, optional): Anything else the sales team should know about this lead.
+
+## Before publishing
+Before you publish this form, confirm who will see the collected contact details and how long you will keep leads that do not convert, and apply access controls accordingly. The form collects personal data such as email, phone, company, and job title, so make sure your use is consistent with applicable privacy and marketing laws in the regions you operate, and include a consent notice if you plan to send marketing emails. A lead captured here is a request for information, not an order or a contract, so the confirmation message and help text should not present it as one.

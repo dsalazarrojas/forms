@@ -4,37 +4,92 @@ inputSchema:
     title: Helpdesk Ticket Resolution Report Form
     pages:
     - id: 1
-      name: customer_service_forms_form
-      label: Customer Service Forms Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: ticket_details
-      label: Ticket Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: ticket_id
       label: Ticket ID
-      hint: null
-      type: number
+      hint: Enter the helpdesk ticket number, including any letters, so this report can be matched to the right ticket.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: issue_summary
+      label: Issue Summary
+      hint: Briefly describe the problem the customer reported.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: resolution_description
+      label: Resolution Description
+      hint: Describe the steps you took to resolve the issue, including any workarounds or fixes applied.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: customer_service_form
-      label: Customer Service Form
-      hint: null
+      name: resolution_date
+      label: Resolution Date
+      hint: Enter the date the issue was resolved.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: resolution_time
+      label: Resolution Time
+      hint: Enter the time of resolution, for example 14:30.
       type: text
       options: []
       required: false
-    - id: 5
-      name: customer_service_forms_form
-      label: Customer Service Form
-      hint: null
+    - id: 6
+      name: resolution_category
+      label: Resolution Category
+      hint: Select the category that best describes the type of issue resolved.
+      type: select_one
+      options:
+      - Password or Account Access
+      - Software Issue
+      - Hardware Issue
+      - Network or Connectivity
+      - Training or How-To
+      - Other
+      required: false
+    - id: 7
+      name: ticket_resolved
+      label: Was the Ticket Resolved?
+      hint: Select whether the customer's issue was fully resolved, only partially, or not at all.
+      type: select_one
+      options:
+      - 'Yes'
+      - Partially
+      - 'No'
+      required: true
+    - id: 8
+      name: customer_notified
+      label: Customer Notified
+      hint: Select Yes if the customer was told the ticket was resolved.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: follow_up_needed
+      label: Follow-up Needed
+      hint: Select Yes if additional work or a follow-up contact is still required.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 10
+      name: technician_name
+      label: Technician Name
+      hint: Enter the name of the technician who worked the ticket.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else about the resolution or steps still pending.
       type: text
       options: []
       required: false

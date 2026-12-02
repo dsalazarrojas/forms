@@ -1,50 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_response_time_report_form
+    title: Emergency Response Time Report
     pages:
     - id: 1
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Enter the date the emergency incident occurred.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
+      name: incident_location
+      label: Incident Location
+      hint: Enter the address or location where the emergency occurred.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: end_time
-      label: End Time
-      hint: null
+      name: call_received_time
+      label: Call Received Time
+      hint: Enter the time the emergency call or alert was received.
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
-      name: duration
-      label: Duration
-      hint: null
-      type: number
+      name: dispatched_time
+      label: Dispatch Time
+      hint: Enter the time the response unit was dispatched.
+      type: time
       options: []
       required: false
     - id: 5
+      name: arrived_on_scene_time
+      label: Arrival On Scene Time
+      hint: Enter the time the response team arrived on scene.
+      type: time
+      options: []
+      required: true
+    - id: 6
+      name: cleared_scene_time
+      label: Cleared Scene Time
+      hint: Enter the time the team cleared the scene or completed the response.
+      type: time
+      options: []
+      required: false
+    - id: 7
       name: response_type
       label: Response Type
-      hint: null
+      hint: Select the type of emergency response provided.
       type: select_one
       options:
       - Medical Response
       - Fire Response
-      - Other Response
-      required: false
-    - id: 6
-      name: response_notes
-      label: Response Notes
-      hint: null
-      type: note
+      - Police or Security Response
+      - Hazardous Material Response
+      - Other Emergency Response
+      required: true
+    - id: 8
+      name: response_duration
+      label: Response Duration Minutes
+      hint: Enter the total response time in minutes, or leave blank if calculated from the times above.
+      type: number
       options: []
       required: false
+    - id: 9
+      name: response_team
+      label: Response Team or Unit
+      hint: Enter the team, unit, or agency that responded.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: response_outcome
+      label: Response Outcome
+      hint: Briefly describe the outcome or status at the time the team cleared the scene.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: reported_by
+      label: Reported By
+      hint: Enter your full name and role as the person completing this report.
+      type: text
+      options: []
+      required: true

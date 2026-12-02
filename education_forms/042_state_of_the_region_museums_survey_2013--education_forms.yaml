@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: state_of_the_region_museums_survey_2013
+    title: State of the Region Museums Visitor Survey
     pages:
     - id: 1
       name: page_1
-      label: About You
-      hint: null
+      label: Your Full Name
+      hint: Optional — leave blank if you'd rather respond anonymously.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
       name: page_2
       label: How did you hear about our museum?
-      hint: null
+      hint: Pick the one option that best describes how you first found us.
       type: select_one
       options:
       - I saw a social media post
@@ -25,37 +25,37 @@ inputSchema:
     - id: 3
       name: page_3
       label: Have you visited our museum before?
-      hint: null
+      hint: Answer Yes for any past visit, even one from years ago.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 4
       name: page_4
       label: How many times have you visited our museum in the last year?
-      hint: null
+      hint: Enter a whole number. If this was your first visit, enter 0.
       type: number
       options: []
       required: true
     - id: 5
       name: page_5
       label: When was your last visit to our museum?
-      hint: null
+      hint: Use the date picker. An approximate date is fine.
       type: date
       options: []
       required: true
     - id: 6
       name: page_6
       label: How long did you stay at the museum during your last visit?
-      hint: null
+      hint: Enter your best estimate in minutes (for example, 90 for an hour and a half).
       type: number
       options: []
       required: true
     - id: 7
       name: page_7
       label: What brought you to our museum last time you visited?
-      hint: null
+      hint: Select every reason that applied to that visit.
       type: select_multiple
       options:
       - Exhibits
@@ -66,21 +66,26 @@ inputSchema:
     - id: 8
       name: page_8
       label: What is your current occupation?
-      hint: null
+      hint: Optional — job title or field, used only to understand our audience.
       type: text
       options: []
       required: false
     - id: 9
       name: page_9
       label: What is your current level of education?
-      hint: null
-      type: text
-      options: []
+      hint: Optional demographic question, reported only in aggregate.
+      type: select_one
+      options:
+      - High school or equivalent
+      - Some college or trade school
+      - Bachelor's degree
+      - Graduate or professional degree
+      - Prefer not to say
       required: false
     - id: 10
       name: page_10
       label: How did you find our museum's facilities and exhibits?
-      hint: null
+      hint: Rate the overall condition and presentation of our galleries and spaces.
       type: select_one
       options:
       - Excellent
@@ -91,60 +96,54 @@ inputSchema:
     - id: 11
       name: page_11
       label: Would you recommend our museum to friends and family?
-      hint: null
+      hint: Choose the answer closest to how you feel.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
+      - Maybe
       required: true
     - id: 12
       name: page_12
       label: Why or why not?
-      hint: null
+      hint: A sentence or two helps us understand your recommendation.
       type: text
       options: []
       required: false
     - id: 13
       name: page_13
       label: Do you have any suggestions for improvement?
-      hint: null
+      hint: Exhibits, signage, pricing, events — anything you'd change.
       type: text
       options: []
       required: false
     - id: 14
       name: page_14
       label: How can we improve our museum's accessibility for visitors?
-      hint: null
+      hint: For example, wheelchair access, sensory-friendly hours, or large-print guides.
       type: text
       options: []
       required: false
     - id: 15
       name: page_15
       label: Would you like to be on our mailing list?
-      hint: null
+      hint: We send occasional event announcements. You can unsubscribe at any time.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 16
       name: page_16
-      label: Your contact information
-      hint: null
-      type: text
+      label: Your Email Address
+      hint: Needed only if you answered Yes to the mailing list question above.
+      type: email
       options: []
       required: false
     - id: 17
       name: page_17
       label: Additional comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: page_18
-      label: Additional comments (2)
-      hint: null
+      hint: Anything else you'd like us to know about your visit.
       type: text
       options: []
       required: false

@@ -1,91 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: lean_manufacturing_consultant_contact_form
+    title: Lean Manufacturing Consultant Contact Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email where the consultant should reply.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: company
-      label: Company
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached, if you prefer a call back.
       type: text
       options: []
       required: false
     - id: 5
-      name: message
-      label: Message
-      hint: null
+      name: company
+      label: Company Name
+      hint: Enter the name of your company or organization.
       type: text
       options: []
       required: false
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
+      name: company_website
+      label: Company Website
+      hint: Enter your company website address, if you have one.
       type: text
       options: []
       required: false
     - id: 7
-      name: company_website
-      label: Company Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: consultant_name
-      label: Consultant
-      hint: null
+      name: consultant_preference
+      label: Preferred Consultant
+      hint: Select the consultant you would like to work with, or choose No preference.
       type: select_one
       options:
+      - No preference
       - Jim
       - Jane
       required: false
-    - id: 9
+    - id: 8
       name: consultation_type
-      label: Consultation Type
-      hint: null
+      label: Type of Support Needed
+      hint: Select all types of support you are interested in.
       type: select_multiple
       options:
-      - Consulting
-      - Coaching
-      - Training
+      - Lean Assessment
+      - Coaching and Mentorship
+      - Training and Workshops
+      - Implementation Support
+      required: true
+    - id: 9
+      name: service_location
+      label: Preferred Service Location
+      hint: Select where you would like the service to take place.
+      type: select_one
+      options:
+      - On-site at our facility
+      - Remote or virtual
+      - Either is fine
       required: false
     - id: 10
-      name: service_location
-      label: Service Location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: service_language
-      label: Service Language
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: message
+      label: Tell Us About Your Needs
+      hint: Briefly describe your current challenges, goals, or what you hope to improve.
+      type: text
+      options: []
+      required: true

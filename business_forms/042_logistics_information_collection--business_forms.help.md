@@ -1,54 +1,27 @@
-<thinking>
-
-This form appears to be designed to collect logistics information, specifically for tracking and managing shipments. The purpose of this form is to gather details related to shipments, including shipping and delivery information, contacts, and status updates. This form likely serves as a centralized hub for logistics teams to record and track shipment data.
-
-Before proceeding, let's ensure that this form is relevant and not a duplicate of any existing form. It's essential to confirm that this form is not redundant and that the information collected will be used for a specific purpose.
-
-With the form's purpose and context understood, let's move on to creating the user-facing help guide.
-
-# logistics_information_collection - Help Guide
+# Logistics Shipment Information Collection Form - Help Guide
 ## Purpose
-The logistics information collection form is designed to gather details related to shipments, including shipping and delivery information, contacts, and status updates. This form helps logistics teams track and manage shipments efficiently.
+This form gives logistics teams a single record for each shipment's routing, contacts, and current status. It is used by warehouse, dispatch, and customer service staff to capture shipper and consignee details, dates, and service information at handoff. The collected data supports daily tracking and handovers without replacing the carrier's official system.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the necessary shipping details in the **Shipping Details** field.
-2. Provide the contact information for the shipping and delivery contacts in the **Contact Details** and **Shipping Contact** fields, respectively.
-3. Record the delivery details, including the delivery date and time in the **Delivery Date** and **Delivery Time** fields.
-4. Update the shipment status in the **Shipment Status** field.
-5. Select the delivery type from the options provided in the **Delivery Type** field.
-6. Enter any relevant delivery notes in the **Delivery Notes** field.
-7. Record the shipment weight, volume, cost, and value in the **Shipment Weight**, **Shipment Volume**, **Shipment Cost**, and **Shipment Value** fields, respectively.
-8. Enter the contact address and phone number in the **Contact Address** and **Contact Number** fields, respectively.
-9. Enter any additional shipment notes in the **Shipment Notes** field.
+Enter the carrier tracking or internal reference first so the record can be matched later. Complete shipper and consignee names with full addresses and the best phone for delivery contact. Choose the shipment and expected delivery dates, add weight and declared value if available, select the current status and delivery type, and add any access or handling notes before submitting.
 
 ## Field-by-Field Explanation
+* **Shipment Reference Number** (`shipment_reference`, required): Enter the tracking number from the carrier or your internal reference if no carrier number exists yet.
+* **Shipper Name** (`shipper_name`, required): Enter the sender's company or full personal name.
+* **Shipper Contact Details** (`shipper_contact`, required): Enter phone and email for the sender so issues at pickup can be resolved.
+* **Consignee Name** (`consignee_name`, required): Enter the recipient's company or full personal name.
+* **Consignee Phone Number** (`consignee_contact`, optional): Enter a mobile number for delivery updates and proof-of-delivery contact.
+* **Origin Address** (`origin_address`, required): Enter street, city, state or province, and postal code for the pickup point.
+* **Destination Address** (`destination_address`, required): Enter the complete delivery address.
+* **Shipment Date** (`shipment_date`, required): Select the date the shipment left origin or was tendered to the carrier.
+* **Expected Delivery Date** (`expected_delivery_date`, optional): Select the carrier's estimated delivery date.
+* **Shipment Weight** (`shipment_weight`, optional): Enter numeric weight in kilograms. Leave blank if weighed at the carrier.
+* **Declared Shipment Value** (`shipment_value`, optional): Enter numeric value for insurance or customs purposes.
+* **Shipment Status** (`shipment_status`, required): Choose the stage that best matches reality: Pending Pickup, In Transit, Out for Delivery, or Delivered.
+* **Delivery Type** (`delivery_type`, required): Choose Standard, Express, or Overnight as booked.
+* **Carrier or Service Provider** (`carrier_name`, optional): Enter the carrier name if it differs from the reference prefix.
+* **Delivery Notes** (`delivery_notes`, optional): Add gate codes, dock hours, or recipient instructions.
+* **Shipment Notes** (`shipment_notes`, optional): Add internal comments about contents, fragile handling, or customs documents.
 
-* **Shipping Details**: Enter the necessary shipping details, such as shipping carrier, tracking number, etc.
-* **Contact Details**: Enter the contact information for the shipping party.
-* **Delivery Details**: Enter the delivery date and time, as well as any other relevant details.
-* **Shipping Contact**: Enter the contact information for the shipping party.
-* **Tracking Details**: Enter the tracking number for the shipment.
-* **Delivery Date**: Enter the date of delivery.
-* **Delivery Time**: Enter the time of delivery.
-* **Shipment Date**: Enter the date the shipment was made.
-* **Shipment Time**: Enter the time the shipment was made.
-* **Contact Address**: Enter the contact address for the shipping party.
-* **Contact Number**: Enter the contact phone number for the shipping party.
-* **Delivery Notes**: Enter any additional notes related to the delivery.
-* **Shipment Notes**: Enter any additional notes related to the shipment.
-* **Shipment Status**: Select the current status of the shipment from the options provided.
-* **Delivery Status**: Select the current status of the delivery from the options provided.
-* **Delivery Type**: Select the type of delivery from the options provided.
-* **Delivery Location**: Enter the location where the delivery was made.
-* **Shipment Weight**: Enter the weight of the shipment.
-* **Shipment Volume**: Enter the volume of the shipment.
-* **Shipment Cost**: Enter the cost of the shipment.
-* **Shipment Value**: Enter the value of the shipment.
-* **Delivery Cost**: Enter the cost of delivery.
-* **Delivery Value**: Enter the value of delivery.
-* **Shipment Date Range**: Enter the date range for the shipment.
-* **Delivery Date Range**: Enter the date range for the delivery.
-
-Note: The form fields marked as required must be filled in order to proceed.
+## Before publishing
+Choose unit and date conventions before rollout — note whether weight is in kilograms or pounds and whether dates are local time — and update the field hints accordingly. This form is an internal information collection tool, not a carrier contract, proof of delivery, or customs declaration; keep carrier labels and customs paperwork as the source of truth. Avoid collecting unnecessary sensitive personal data beyond what is needed to deliver and track the shipment, restrict access to addresses and phone numbers, and set a retention period aligned with your records policy. For high-value or regulated goods, add a separate process to verify insurance and compliance rather than relying on this form alone.

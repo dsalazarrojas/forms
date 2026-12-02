@@ -1,137 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: last_will_and_testament_declaration_form
+    title: Last Will and Testament Declaration
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name exactly as it appears on government-issued identification.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name exactly as it appears on government-issued identification.
       type: text
       options: []
       required: true
     - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used to confirm your identity and that you are of legal age to make a declaration.
       type: date
       options: []
       required: true
     - id: 4
+      name: email
+      label: Email Address
+      hint: Used to send you a copy of this declaration and processing updates.
+      type: email
+      options: []
+      required: false
+    - id: 5
       name: occupation
       label: Occupation
-      hint: null
-      type: select_one
-      options:
-      - Manager
-      - Lawyer
-      - Engineer
-      - Doctor
-      required: true
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
+      hint: Optional — your current profession, for identification purposes.
+      type: text
       options: []
       required: false
     - id: 6
       name: assets_owned
-      label: Assets Owned
-      hint: null
+      label: Major Assets Owned
+      hint: Summarize the main assets in your estate (e.g., home address, vehicles, investment accounts, valuables).
       type: text
       options: []
       required: true
     - id: 7
-      name: beneficiaries
-      label: Beneficiaries
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 8
       name: assets_description
-      label: Assets Description
-      hint: null
+      label: Asset Distribution Notes
+      hint: Optional — any specific wishes about how particular assets should be allocated.
       type: text
+      options: []
+      required: false
+    - id: 8
+      name: assets_value
+      label: Approximate Estate Value (USD)
+      hint: Your best estimate of the total value of the estate. An estimate is acceptable.
+      type: number
       options: []
       required: false
     - id: 9
-      name: assets_value
-      label: Assets Value
-      hint: null
-      type: number
+      name: beneficiaries
+      label: Beneficiaries
+      hint: List each beneficiary by full name and their relationship to you (e.g., 'Samuel Ortiz, son').
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
+      name: executor_full_name
+      label: Executor Full Name
+      hint: The person you ask to carry out the wishes in this declaration, with their relationship to you.
+      type: text
+      options: []
+      required: true
+    - id: 11
       name: testament_date
-      label: Testament Date
-      hint: null
+      label: Declaration Date
+      hint: The date you are making this declaration.
       type: date
       options: []
-      required: false
-    - id: 11
-      name: will_signatures
-      label: Will Signatures
-      hint: null
-      type: select_one
-      options:
-      - Self
-      - Witness 1
-      - Witness 2
       required: true
     - id: 12
-      name: witness_signatures
-      label: Witness Signatures
-      hint: null
-      type: select_multiple
+      name: witness_plan
+      label: Witness Arrangement
+      hint: How the signing will be witnessed. Most jurisdictions require two adult witnesses who are not beneficiaries.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Two adult witnesses
+      - Other witness arrangement
+      - Not yet arranged
       required: true
     - id: 13
       name: notary_seal
-      label: Notary Seal
-      hint: null
+      label: Will This Declaration Be Notarized?
+      hint: Select Yes only if a notarization session is planned. Requirements vary by jurisdiction.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
+      - Unsure
+      required: false
     - id: 14
       name: notary_seal_location
-      label: Notary Seal Location
-      hint: null
+      label: Notarization Location
+      hint: If notarization is planned, the city and venue where it will take place.
       type: text
       options: []
-      required: true
+      required: false
     - id: 15
       name: notary_seal_number
-      label: Notary Seal Number
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 16
-      name: declaration_statement
-      label: Declaration Statement
-      hint: null
+      label: Notary Commission or Seal Number
+      hint: If known, the notary's commission or seal number. Leave blank until the notarization happens.
       type: text
       options: []
-      required: true
-    - id: 17
-      name: sign_off
-      label: Sign Off
-      hint: null
-      type: date
+      required: false
+    - id: 16
+      name: declaration_statement
+      label: Declaration
+      hint: I declare that I am of legal age and sound mind, and that this document states my wishes for the distribution of my estate.
+      type: note
       options: []
+      required: false
+    - id: 17
+      name: declaration_confirmation
+      label: Accuracy Confirmation
+      hint: Confirm before submitting that every answer above reflects your current wishes.
+      type: select_one
+      options:
+      - I confirm the information above is accurate and reflects my wishes
       required: true

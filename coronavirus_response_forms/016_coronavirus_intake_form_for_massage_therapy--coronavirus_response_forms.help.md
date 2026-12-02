@@ -1,38 +1,40 @@
-# coronavirus_intake_form_for_massage_therapy - Help Guide
+# Coronavirus Intake Form for Massage Therapy - Help Guide
+
 ## Purpose
-The coronavirus_intake_form_for_massage_therapy is a medical intake form designed to collect necessary information from patients who are interested in seeking massage therapy services. This form helps the medical professional reviewing it to assess the patient's medical history, current health status, and other relevant factors to provide safe and effective care.
+This intake form collects the health and contact information your massage therapist needs before your session, including COVID-19 screening questions, your medical history, and consent. It is completed by the client booking a massage therapy appointment. The form gathers screening answers about current and recent symptoms, exposure risk, and vaccination status, plus any medical conditions, allergies, and medications that could affect how the session is delivered.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in the required fields with accurate information.
-2. If a field is not required but relevant to your situation, fill it in if needed.
-3. Review and submit the form when ready.
+
+1.  Enter your name, email, and phone number.
+2.  Answer the COVID-19 screening questions honestly — they help keep you and your therapist safe.
+3.  List any medical conditions, medications, or allergies your therapist should know about.
+4.  Provide an emergency contact name and phone number.
+5.  Read the consent statement and choose whether you consent to the intake and screening process.
+6.  Review your answers and submit the form before your appointment.
 
 ## Field-by-Field Explanation
-* **coronavirus_intake_form** (`1`, `text`, required: `false`): A brief description of the patient's reason for seeking massage therapy services.
-* **massage_therapist_info** (`2`, `text`, required: `false`): Information about the patient's massage therapist, if applicable.
-* **medical_conditions** (`3`, `text`, required: `false`): A list of any medical conditions, allergies, or concerns the patient is currently experiencing.
-* **medical_history** (`4`, `text`, required: `false`): A brief description of the patient's medical history, including past illnesses, surgeries, or medical procedures.
-* **vaccination_status** (`5`, `select_one`, required: `false`): A selection of the patient's vaccination status, such as "Vaccinated", "Not vaccinated", or "Prefer not to answer".
-* **fever** (`6`, `number`, required: `false`): The patient's current fever status, if applicable.
-* **cough** (`7`, `select_one`, required: `false`): A selection of the patient's current cough status, such as "Mild", "Moderate", or "Severe".
-* **difficulty_breathing** (`8`, `select_multiple`, required: `false`): A selection of the patient's current difficulty breathing status, such as "None", "Mild", "Moderate", or "Severe".
-* **travel_history** (`9`, `text`, required: `false`): A brief description of the patient's recent travel history, including destinations and dates.
-* **medical_conditions** (`10`, `text`, required: `false`): Another field for listing any medical conditions, allergies, or concerns the patient is currently experiencing.
-* **medications** (`11`, `text`, required: `false`): A list of any medications the patient is currently taking.
-* **allergies** (`12`, `text`, required: `false`): A list of any allergies or sensitivities the patient is experiencing.
-* **health_insurance** (`13`, `select_one`, required: `false`): A selection of whether the patient has health insurance or prefers not to answer.
-* **emergency_contact** (`14`, `text`, required: `false`): Contact information for the patient's emergency contact person.
-* **emergency_contact_number** (`15`, `text`, required: `false`): The phone number of the patient's emergency contact person.
-* **doctor_name** (`16`, `text`, required: `false`): The name of the patient's primary care physician or doctor.
-* **doctor_phone** (`17`, `text`, required: `false`): The phone number of the patient's primary care physician or doctor.
-* **doctor_email** (`18`, `email`, required: `false`): The email address of the patient's primary care physician or doctor.
-* **doctor_address** (`19`, `text`, required: `false`): The address of the patient's primary care physician or doctor.
-* **medical_history** (`20`, `text`, required: `false`): Another field for describing the patient's medical history.
-* **medical_history_details** (`21`, `text`, required: `false`): A field for providing more detailed information about the patient's medical history.
-* **medical_procedure** (`22`, `text`, required: `false`): A field for listing any upcoming or recent medical procedures.
-* **medical_procedure_details** (`23`, `text`, required: `false`): A field for providing more information about the patient's medical procedures.
-* **consent** (`24`, `select_one`, required: `false`): A selection of whether the patient consents to treatment or not.
-* **submit** (`25`, `select_one`, required: `false`): A selection to submit or cancel the form.
 
-Please note that the fields marked with `required: false` are optional and may not be applicable to every patient.
+*   **Full Name**: Your name as it appears on your booking.
+*   **Email Address**: Where the clinic can confirm your appointment.
+*   **Phone Number**: A phone number the clinic can reach you at.
+*   **Vaccination Status**: Your COVID-19 vaccination status. Choose "Prefer not to answer" if you do not wish to share it.
+*   **Current COVID-19 Symptoms**: Select all symptoms you have today. Choose "None" if you have no symptoms.
+*   **Symptoms in the Last 14 Days**: Answer "Yes" if you have had any of the listed symptoms in the past two weeks.
+*   **Known Exposure**: Answer "Yes" if you have been in close contact with someone diagnosed with COVID-19 in the last 14 days.
+*   **Recent Travel**: Optional — describe any travel outside your local area in the last 14 days.
+*   **Medical Conditions**: Optional — list any conditions your therapist should consider when planning your session.
+*   **Current Medications**: Optional — list any medications you currently take.
+*   **Allergies**: Optional — list any allergies, including reactions to oils, lotions, or other products used in a session.
+*   **Recent Surgery or Procedure**: Optional — note any surgery, procedure, or major illness in the last six months.
+*   **Emergency Contact**: Name of someone the clinic can contact in an emergency.
+*   **Emergency Contact Phone**: A working phone number for that contact.
+*   **Primary Care Doctor**: Optional — your doctor's name, if you have one.
+*   **Primary Care Doctor Phone**: Optional — your doctor's office phone number.
+*   **Consent to Screening and Treatment**: Choose "I consent" to confirm your answers are accurate and you agree to the intake and screening process, or "I do not consent" if you do not.
+
+## Before Publishing
+
+*   This form is an intake and screening tool, not a medical diagnosis. Make sure no language on the published page suggests it assesses medical fitness or replaces advice from a healthcare professional.
+*   It asks for health information, so follow applicable privacy rules for collecting and storing health data. Tell clients how long this data is kept and who has access to it.
+*   Screening questions should follow current public-health guidance in your area. Review the symptoms and exposure questions regularly, since the recommended list changes.
+*   This form does not by itself create a compliant health-screening process — confirm your clinic's own policies for handling a "Yes" answer to the exposure or symptom questions (for example, rescheduling the appointment) before publishing.

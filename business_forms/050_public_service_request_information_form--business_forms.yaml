@@ -1,99 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: public_service_request_information_form
+    title: Public Service Request Information Form
     pages:
     - id: 1
-      name: public_service_request_information_form_page_1
-      label: Public_Service_Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: public_service_request_information_form_page_2
-      label: Public_Service_Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: public_service_request_information_form_page_2
-      label: Service_Request_Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: public_service_request_information_form_page_3
-      label: Service_Request_Dropdown
-      hint: null
+      name: request_category
+      label: Request Type
+      hint: Choose the category that best describes your request.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: public_service_request_information_form_page_4
-      label: Public_Service_Request_Date
-      hint: null
+      - Pothole or Street Repair
+      - Streetlight Out
+      - Trash or Recycling
+      - Water or Sewer Issue
+      - Graffiti
+      - Other
+      required: true
+    - id: 2
+      name: request_description
+      label: Describe the Issue
+      hint: Tell us what the problem is, including any details that would help a crew find and fix it.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: request_location
+      label: Location
+      hint: The street address or nearest landmark where the issue is located.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: request_date
+      label: Date Issue Was Noticed
+      hint: The date you first noticed the problem.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: public_service_request_information_form_page_5
-      label: Public_Service_Request_Time
-      hint: null
+      required: true
+    - id: 5
+      name: request_time
+      label: Time Issue Was Noticed
+      hint: Optional — the time of day you first noticed the problem.
       type: time
       options: []
       required: false
+    - id: 6
+      name: contact_name
+      label: Your Name
+      hint: Your full name so staff can follow up about the request.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: public_service_request_information_form_page_6
+      name: contact_email
       label: Email
-      hint: null
+      hint: Where we can send updates about your request.
       type: email
       options: []
-      required: false
+      required: true
     - id: 8
-      name: public_service_request_information_form_page_7
+      name: contact_phone
       label: Phone
-      hint: null
+      hint: Optional — a phone number in case we need more details.
       type: text
       options: []
       required: false
     - id: 9
-      name: public_service_request_information_form_page_8
-      label: Public_Service_Request_Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: public_service_request_information_form_page_9
-      label: Public_Service_Request_Hint
-      hint: null
+      name: additional_details
+      label: Additional Details
+      hint: Any other information that would help us handle your request.
       type: text
-      options: []
-      required: false
-    - id: 11
-      name: public_service_request_information_form_page_10
-      label: Public_Service_Request_Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: public_service_request_information_form_page_11
-      label: Public_Service_Request_Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: public_service_request_information_form_page_12
-      label: Public_Service_Request_Date
-      hint: null
-      type: date
       options: []
       required: false

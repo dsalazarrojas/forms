@@ -1,56 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: immunization_permission_form
+    title: Childhood Immunization Permission Form
     pages:
     - id: 1
       name: parent_name
-      label: Parent Name
-      hint: null
+      label: Parent or Guardian Name
+      hint: Full name of the parent or legal guardian giving permission.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: parent_email
-      label: Parent Email
-      hint: null
+      label: Parent or Guardian Email
+      hint: Used to send your confirmation and any updates from the school nurse.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: school_name
       label: School Name
-      hint: null
+      hint: Name of the school or program where the immunization will be given.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: consent_date
       label: Consent Date
-      hint: null
+      hint: The date you sign this permission.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: vaccination_schedule
-      label: Vaccination Schedule
-      hint: null
+      label: Vaccines You Approve
+      hint: Select every vaccine you approve for your child, or choose None to decline at this time.
       type: select_multiple
       options:
-      - None
-      - Other
-      required: false
+      - Routine childhood vaccines (for example MMR, DTaP, polio)
+      - Seasonal flu vaccine
+      - COVID-19 vaccine
+      - None - I do not give permission at this time
+      required: true
     - id: 6
       name: notes
-      label: Notes
-      hint: null
+      label: Permission Statement
+      hint: By submitting this form you confirm you are the child's parent or legal guardian and understand which vaccines you have approved.
       type: note
       options: []
       required: false
     - id: 7
       name: parent_phone
-      label: Parent Phone
-      hint: null
+      label: Parent or Guardian Phone
+      hint: Optional - lets the school nurse call you with questions before vaccinating.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: child_name
+      label: Child's Full Name
+      hint: Full name of the child who will receive the immunization.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: health_notes
+      label: Health Notes for the Nurse
+      hint: Allergies, current illness, or anything the nurse should know before vaccinating. Leave blank if none.
       type: text
       options: []
       required: false

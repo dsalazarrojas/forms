@@ -1,167 +1,43 @@
-# # pre_festival_survey - Help Guide
+# Pre-Festival Health Screening Survey - Help Guide
+
 ## Purpose
-This survey is designed to collect information about your experiences, habits, and health status in relation to COVID-19. Please be honest when answering the questions to help us understand your circumstances.
+
+This survey is part of the festival's pre-event health check. It is filled out by attendees before they arrive so organizers can understand the general health picture of the crowd. The survey collects self-reported symptoms, possible COVID-19 exposure, recent international travel, vaccination status, and hygiene habits. Please answer honestly so the organizers can plan accordingly.
 
 ## How To Complete This Form
-To complete this form, simply follow the instructions for each question and select the answer that best describes your situation. Make sure to answer all required questions and be accurate in your responses.
+
+To complete the form, follow these steps:
+
+1.  In the "Festival Details" section, tell us how many festivals you have attended in the last two years.
+2.  In the "Health Screening" section, answer each question by selecting the option that best describes your situation.
+3.  For the symptoms question, select all options that apply; if none apply, choose "None of the above".
+4.  If you traveled internationally in the last 14 days, use the optional field to list your destination.
+5.  Review your answers and submit the survey.
 
 ## Field-by-Field Explanation
 
-### 1. **Festival Details** (`intro`, `note`, not required)
-This field is just a note for festival details, but it's not required to be filled out.
+*   **Festival Details** (`intro`, `note`): Section heading. No action needed.
+*   **Festivals Attended in the Last 2 Years** (`festival_frequency`, `number`, optional): A whole number describing your festival attendance history.
+*   **Health Screening** (`health_header`, `note`): Section heading. No action needed.
+*   **Symptoms in the Last 14 Days** (`symptoms_last_14_days`, `select_multiple`, required): Select every symptom you have had in the last 14 days, or "None of the above".
+*   **Close Contact With COVID-19** (`covid_contact`, `select_one`, required): Whether you have been in close contact with someone who tested positive for COVID-19 in the last 14 days.
+*   **International Travel in the Last 14 Days** (`travel_history`, `select_one`, required): Whether you traveled outside your home country in the last 14 days.
+*   **Travel Destination** (`travel_destination`, `text`, optional): The country or region you visited, if you traveled internationally.
+*   **Vaccination Status** (`vaccination_status`, `select_one`, required): Your current COVID-19 vaccination status.
+*   **Planned Mask Use** (`mask_wearing`, `select_one`, required): How often you plan to wear a mask at the festival.
+*   **Hand Hygiene** (`handwashing`, `select_one`, required): How often you wash or sanitize your hands during a typical day.
+*   **Physical Distancing** (`social_distancing`, `select_one`, required): How often you practice physical distancing in crowded places.
+*   **Contactless Payment Preference** (`contactless_payment`, `select_one`, optional): Whether you prefer contactless payment at festival vendors.
 
-### 2. **How Many Festivals Attended In Last 2 Years** (`festival_frequency`, `number`, not required)
-Please answer how many festivals you have attended in the last 2 years.
+## Tips
 
-### 3. **How Do You Feel In The Last 24 Hours** (`feeling_temperature_checklist`, `select_multiple`, not required)
-Choose from the options how you feel in the last 24 hours.
-* `Yes`
-* `No`
+*   Answer the questions based on the last 14 days, which is the period the survey refers to.
+*   If you are unsure about a question, select "Not sure" rather than guessing.
+*   Complete the survey as close to the event date as possible so the information is current.
 
-### 4. **What Is Your Temperature** (`feeling_temperature_scale`, `select_one`, required)
-Choose your temperature level from the scale:
-* `Normal`
-* `Feverish`
-* `Feverish with chills`
-* `Feverish with difficulty breathing`
-* `Feverish with difficulty breathing and confusion`
+## Before Publishing
 
-### 5. **Have You Been Contacted With Someone With COVID-19** (`contact_tracking`, `select_multiple`, required)
-Choose how you have been contacted with someone with COVID-19.
-* `Yes - household member`
-* `Yes - friend/colleague/family member`
-* `Yes - Public transport`
-* `No`
-* `Other`
-
-### 6. **Have You Experienced Any Symptoms Last 2 Weeks** (`symptoms_last_2_weeks`, `select_multiple`, required)
-Choose from the list of symptoms you have experienced in the last 2 weeks.
-* `Fever`
-* `Cough`
-* `Fatigue`
-* `Shortness of breath`
-* `Headache`
-* `Sore throat`
-* `Runny nose`
-* `Muscle aches`
-* `Diarrhea`
-* `Nausea`
-* `Loss of appetite`
-
-### 7. **Have You Traveled Outside Your Country Last 2 Weeks** (`travel_history`, `select_multiple`, required)
-Choose how you have traveled outside your country in the last 2 weeks.
-* `Yes - International travel`
-* `Yes - Domestic travel`
-* `No`
-
-### 8. **Travel Destination** (`travel_details`, `text`, not required)
-If you have traveled, enter the destination you visited.
-
-### 9. **Have You Been Vaccinated Against COVID-19** (`vaccination_status`, `select_one`, required)
-Choose your vaccination status.
-* `Not vaccinated`
-* `Partially vaccinated`
-* `Fully vaccinated`
-* `Unknown`
-
-### 10. **Do You Wear Mask** (`mask`, `select_multiple`, required)
-Choose how often you wear a mask.
-* `Always`
-* `Sometimes`
-* `Never`
-
-### 11. **How Often Do You Wash Hands** (`handwashing`, `select_multiple`, required)
-Choose how often you wash your hands.
-* `Always`
-* `Sometimes`
-* `Rarely`
-
-### 12. **Have You Practiced Social Distancing** (`social_distancing`, `select_multiple`, required)
-Choose how often you practice social distancing.
-* `Always`
-* `Sometimes`
-* `Rarely`
-
-### 13. **How Often Do You Wash Hands** (`handwashing_frequency`, `select_multiple`, required)
-Choose how often you wash your hands.
-* `Before eating`
-* `After using the bathroom`
-* `After blowing nose, sneezing or coughing`
-* `After using the kitchen`
-* `After being outdoors`
-* `Before a meal`
-* `Before a drink`
-* `Before a nap`
-* `After petting an animal`
-* `After touching raw meat/poultry`
-
-### 14. **Do You Prefer Contactless Payment** (`contactless_payment`, `select_multiple`, required)
-Choose if you prefer contactless payment.
-* `Yes`
-* `No`
-
-### 15. **How Often Do You Practice Social Distancing** (`social_distancing_frequency`, `select_multiple`, required)
-Choose how often you practice social distancing.
-* `Always`
-* `Sometimes`
-* `Rarely`
-
-### 16. **How Often Do You Wash Hands 2** (`handwashing_frequency_2`, `select_multiple`, required)
-Choose how often you wash your hands in the 2nd case.
-* `Always`
-* `Sometimes`
-* `Rarely`
-
-### 17. **Have You Been Vaccinated Awaiting Vaccination** (`vaccination_availability`, `select_multiple`, required)
-Choose your vaccination status.
-* `Yes`
-* `No`
-* `Unknown`
-
-### 18. **Have You Been Vaccinated** (`have_you_been_vaccinated`, `select_multiple`, required)
-Choose if you have been vaccinated.
-* `Yes`
-* `No`
-* `Unknown`
-
-### 19. **Have You Been Vaccinated with The MRNA Vaccine** (`mask_availability`, `select_multiple`, required)
-Choose if you have been vaccinated with the mRNA vaccine.
-* `Yes`
-* `No`
-* `Unknown`
-
-### 20. **Have You Traveled Outside Your Area Last 2 Weeks** (`travel_history_1`, `select_multiple`, required)
-Choose if you have traveled outside your area in the last 2 weeks.
-* `Yes - International travel`
-* `Yes - Domestic travel`
-* `No`
-
-### 21. **How Often Do You Traveled Outside Your Area Last 2 Weeks** (`travel_frequency_1`, `select_multiple`, required)
-Choose how often you have traveled outside your area in the last 2 weeks.
-* `Always`
-* `Sometimes`
-* `Rarely`
-
-### 22. **Do You Wear Mask 1** (`mask`, `select_multiple`, required)
-Choose if you wear a mask.
-* `Always`
-* `Sometimes`
-* `Never`
-
-### 23. **How Often Do You Wash Hands 1** (`handwashing_1`, `select_multiple`, required)
-Choose how often you wash your hands.
-* `Always`
-* `Sometimes`
-* `Rarely`
-
-### 24. **How Often Do You Practice Social Distancing 1** (`social_distancing_1`, `select_multiple`, required)
-Choose how often you practice social distancing.
-* `Always`
-* `Sometimes`
-* `Rarely`
-
-### 25. **Have You Traveled Outside Your Area Last 2 Weeks** (`travel_history_2`, `select_multiple`, required)
-Choose if you traveled outside your area in the last 2 weeks.
-* `Yes - International travel`
-* `Yes - Domestic travel`
-* `No`
+*   This survey is a self-reported screening, not a medical assessment. Do not present it as a diagnosis, a certificate of fitness, or a guarantee that an attendee is infection-free.
+*   Check current public health guidance for gatherings and events in your area, and update the questions if official guidance changes.
+*   Health information is sensitive. Collect only what you need, restrict access to authorized staff, and delete responses after the event if you no longer have a reason to keep them.
+*   Do not use individual responses to make medical decisions about attendees. If someone reports concerning symptoms, refer them to public health guidance rather than giving medical advice.

@@ -1,89 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: customer_experience_audit_form
+    title: Customer Experience Audit
     pages:
     - id: 1
-      name: customer_experience_form
-      label: Customer Experience Form
-      hint: null
-      type: text
+      name: audit_date
+      label: Audit Date
+      hint: The date you are carrying out this review.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_satisfaction
-      label: customer_satisfaction
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: customer_service_quality
-      label: customer_service_quality
-      hint: null
+      name: reviewer_name
+      label: Reviewer Name
+      hint: The team lead or QA reviewer completing this audit.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: area_audited
+      label: Area Audited
+      hint: Which part of the customer journey this interaction belongs to.
+      type: select_one
+      options:
+      - Sales Enquiry
+      - Onboarding
+      - Support Ticket
+      - Billing Interaction
+      - Delivery Or Fulfilment
+      - Cancellation Or Win-Back
+      required: true
     - id: 4
-      name: customer_journey
-      label: customer_journey
-      hint: null
+      name: interaction_reference
+      label: Ticket Or Order Reference
+      hint: The reference number of the interaction being audited, so findings can be traced.
       type: text
       options: []
       required: false
     - id: 5
-      name: customer_feedback
-      label: customer_feedback
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: channel
+      label: Channel
+      hint: How the customer interacted with us.
+      type: select_one
+      options:
+      - Phone
+      - Email
+      - Live Chat
+      - In Person
+      - Social Media
+      required: true
     - id: 6
-      name: customer_experience_score
-      label: customer_experience_score
-      hint: null
-      type: number
-      options: []
+      name: first_response_met
+      label: First-Response Target Met
+      hint: Whether the reply came inside your published first-response target. Choose Not Recorded if timing was not logged.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Recorded
       required: false
     - id: 7
-      name: customer_satisfaction_score
-      label: customer_satisfaction_score
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: resolution_outcome
+      label: Resolution Outcome
+      hint: Where the interaction ended when you reviewed it.
+      type: select_one
+      options:
+      - Resolved At First Contact
+      - Resolved After Follow-Up
+      - Escalated To Another Team
+      - Still Unresolved
+      required: true
     - id: 8
-      name: customer_service_score
-      label: customer_service_score
-      hint: null
+      name: satisfaction_signal
+      label: Customer-Reported Satisfaction
+      hint: If the customer rated this interaction (1-5), enter their score. Leave blank if none was captured.
       type: number
       options: []
       required: false
     - id: 9
-      name: customer_journey_score
-      label: customer_journey_score
-      hint: null
-      type: number
-      options: []
+      name: tone_and_empathy
+      label: Tone And Empathy Rating
+      hint: How well the exchange matched your service standards for warmth and professionalism.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Adequate
+      - Needs Improvement
       required: false
     - id: 10
-      name: customer_feedback_comments
-      label: customer_feedback_comments
-      hint: null
-      type: text
-      options: []
+      name: accuracy_of_information
+      label: Accuracy Of Information Rating
+      hint: Whether the information given to the customer was correct and complete.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Adequate
+      - Needs Improvement
       required: false
     - id: 11
-      name: customer_service_comment
-      label: customer_service_comment
-      hint: null
+      name: process_adherence
+      label: Process Adherence
+      hint: Whether the documented process for this interaction type was followed.
+      type: select_one
+      options:
+      - Followed Fully
+      - Minor Deviations
+      - Major Deviations
+      - Not Assessable From Records
+      required: false
+    - id: 12
+      name: strengths
+      label: What Went Well
+      hint: Specific things worth recognizing or repeating in coaching.
       type: text
       options: []
       required: false
-    - id: 12
-      name: customer_satisfaction_comment
-      label: customer_satisfaction_comment
-      hint: null
+    - id: 13
+      name: improvement_actions
+      label: Improvement Actions
+      hint: Concrete next steps — what should change, who owns it, and by when. An audit with no actions has not finished its job.
       type: text
       options: []
+      required: true
+    - id: 14
+      name: follow_up_needed
+      label: Follow-Up Needed
+      hint: Whether anyone needs to revisit this interaction or contact the customer again.
+      type: select_one
+      options:
+      - 'Yes - Owner And Due Date Noted Above'
+      - 'No'
       required: false

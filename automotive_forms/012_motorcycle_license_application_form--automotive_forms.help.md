@@ -1,67 +1,31 @@
-# motorcycle_license_application_form - Help Guide
+# Motorcycle License Application
 
 ## Purpose
-The motorcycle license application form is designed to gather information from individuals who wish to obtain a motorcycle license. This form will be reviewed by licensing authorities to process the application.
+This form gathers the personal, license, insurance, and vehicle information needed to apply for a motorcycle credential. It is used by first-time and renewing applicants and by the licensing agency staff who verify eligibility and schedule tests. Each submission represents one person's application for a motorcycle license class, so information must be accurate and match supporting documents.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill out your **First Name** in the "First Name" field.
-2. Enter your **Last name** in the "Last name" field.
-3. Provide your **Date of Birth** in the "Date of Birth" field.
-4. Enter your **Address** in the "Address" field.
-5. Choose your **City** from the list of options.
-6. Choose your **State** from the list of options.
-7. Enter your **Zip Code** in the "Zip Code" field.
-8. Enter your **Phone Number** in the "Phone Number" field.
-9. Enter your **Email** in the "Email" field.
-10. Enter your **Rider License Number** in the "Rider License Number" field.
-11. Choose your **Motorcycle License Type** from the list of options.
-12. Choose your **Vehicle Class** from the list of options.
-13. Enter your **Motorcycle License Number** in the "Motorcycle License Number" field.
-14. Enter your **Motorcycle License Issue Date** in the "Motorcycle License Issue Date" field.
-15. Enter your **Motorcycle License Expiration Date** in the "Motorcycle License Expiration Date" field.
-16. Choose your **Motorcycle License Status** from the list of options.
-17. Choose your **Insurance Policy Status** from the list of options.
-18. Enter your **Insurance Policy Issue Date** in the "Insurance Policy Issue Date" field.
-19. Enter your **Insurance Policy Expiration Date** in the "Insurance Policy Expiration Date" field.
-20. Enter your **Vehicle Registration Date** in the "Vehicle Registration Date" field.
-21. Choose your **Vehicle Registration Status** from the list of options.
-22. Choose your **Vehicle License Renewal Status** from the list of options.
-23. Choose your **Vehicle License Cancellation Status** from the list of options.
-24. Enter your **Vehicle License Cancellation Date** in the "Vehicle License Cancellation Date" field.
+## How to Complete This Form
+Enter your legal name, birth date, address, and contact details exactly as on your ID. Provide existing license numbers only if you have them, select the motorcycle class and vehicle types you plan to ride, and fill in insurance and registration fields as they currently stand — leave dates blank where not yet applicable. Review everything against your documents before submitting and follow the confirmation page for testing or documentation next steps.
 
 ## Field-by-Field Explanation
-* **First Name** (id: 1, text, required): Enter your first name in this field.
-* **Last name** (id: 2, text, required): Enter your last name in this field.
-* **Date of Birth** (id: 3, date, required): Enter your date of birth in the format of month/day/year.
-* **Address** (id: 4, text, required): Enter your current address.
-* **City** (id: 5, text, required): Enter the city of your address.
-* **State** (id: 6, select_one, required): Choose the state of your address.
-* **Zip Code** (id: 7, number, required): Enter your zip code.
-* **Phone Number** (id: 8, text, required): Enter your contact phone number.
-* **Email** (id: 9, email, required): Enter your contact email.
-* **Rider License Number** (id: 10, text, required): Enter your rider's license number.
-* **Motorcycle License Type** (id: 11, select_one, required): Choose the type of motorcycle license you are applying for.
-* **Vehicle Class** (id: 12, select_multiple, required): Choose all applicable vehicle classes.
-* **Motorcycle License Number** (id: 13, text, required): Enter your motorcycle license number.
-* **Motorcycle License Issue Date** (id: 14, date, required): Enter the date the license was issued.
-* **Motorcycle License Expiration Date** (id: 15, date, required): Enter the date the license is set to expire.
-* **Motorcycle License Status** (id: 16, select_multiple, required): Choose your license status.
-* **Insurance Policy Status** (id: 17, select_multiple, required): Choose your insurance policy status.
-* **Insurance Policy Issue Date** (id: 18, date, required): Enter the date the insurance policy was issued.
-* **Insurance Policy Expiration Date** (id: 19, date, required): Enter the date the insurance policy is set to expire.
-* **Vehicle Registration Date** (id: 20, date, required): Enter the date the vehicle was registered.
-* **Vehicle Registration Status** (id: 21, select_multiple, required): Choose your vehicle registration status.
-* **Vehicle License Renewal Status** (id: 22, select_multiple, required): Choose your vehicle license renewal status.
-* **Vehicle License Cancellation Status** (id: 23, select_multiple, required): Choose your vehicle license cancellation status.
-* **Vehicle License Cancellation Date** (id: 24, date, required): Enter the date the vehicle license was cancelled.
 
-## Tips
-1. Please ensure that the information provided is accurate to avoid any issues with your license application.
-2. Ensure that all required fields are completed.
-3. Please review the information provided before submitting the form. 
+* **First Name** (`basic_info`, text, required): Legal first name.
+* **Last Name** (`last_name`, text, required): Legal last name.
+* **Date of Birth** (`date_of_birth`, date, required): YYYY-MM-DD; must meet age eligibility.
+* **Street Address / City / State / ZIP Code** (`address`, `city`, `state`, `zip_code`, required): Residential address for correspondence. State is California, New York, Texas, or Other.
+* **Phone Number** (`phone_number`, text, required): Best contact number.
+* **Email Address** (`email`, email, required): For application updates.
+* **Existing Driver License Number (If Any)** (`rider_license_number`, text, optional): Current driver license; leave blank if none.
+* **Motorcycle License Class Requested** (`motorcycle_license_type`, select one, required): Class M1, Class M2, or Endorsement Add-On.
+* **Vehicle Type(s) You Plan to Ride** (`vehicle_class`, select multiple, optional): Standard Motorcycle, Scooter, Moped, Three-Wheeled Motorcycle.
+* **Existing Motorcycle License Number / Issue / Expiration** (`motorcycle_license_number`, `motorcycle_license_issue_date`, `motorcycle_license_expiration_date`, optional): Only if renewing or transferring; otherwise blank.
+* **Current Motorcycle License Status (If Any)** (`motorcycle_license_status`, select one, optional): First Time Applicant, Active, Expired, or Suspended/Revoked.
+* **Motorcycle Insurance Status** (`insurance_policy_status`, select one, optional): Insured, Will Insure Before Riding, or Not Yet Applicable.
+* **Insurance Policy Start / Expiration Date** (`insurance_policy_issue_date`, `insurance_policy_expiration_date`, date, optional): Only if currently insured.
+* **Vehicle Registration Date and Status** (`vehicle_registration_date`, date, optional; `vehicle_registration_status`, select one, optional): Registered, Not Yet Registered, or Pending.
+* **Planned License Renewal or Test Date** (`vehicle_license_renewal_date`, date, optional): Scheduled test date if known.
+* **Where Are You in the Licensing Process?** (`vehicle_license_renewal_status`, select one, optional): Ready to Schedule, Scheduled, Awaiting Results, or Renewal.
+* **Prior Cancellation Date and Status** (`vehicle_license_cancellation_date`, date, optional; `vehicle_license_cancellation_status`, select one, optional): Not Applicable, Cancellation in Progress, or Cancellation Complete.
 
-Note: Fields with required status of "required: false" were not included in the explanation. 
+## Before Publishing
 
-Please be careful with the format as it is based on the provided YAML structure. If you find any errors, please let me know and I'll be happy to assist you in correcting them.
+Replace state options and license class names with those of the issuing jurisdiction — do not leave the three-state example if you operate elsewhere. Link to the official license manual, fee schedule, and testing requirements, and add a clear disclaimer that submitting this form does not guarantee approval and that all eligibility is determined by the licensing authority. Do not claim legal validity or reciprocity this form cannot provide; have counsel review the disclosure and ensure personal data is encrypted, access-controlled, and retained only as required by law. Clarify whether insurance or registration is required at application or only before riding on public roads in your jurisdiction.

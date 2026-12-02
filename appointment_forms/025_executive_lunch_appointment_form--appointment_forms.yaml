@@ -1,49 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: executive_lunch_appointment_form
+    title: Executive Lunch Appointment Request Form
     pages:
     - id: 1
-      name: meeting_request
-      label: Meeting Request
-      hint: null
+      name: requester_name
+      label: Your Name
+      hint: Enter your full name as the requester
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: meeting_date
-      label: Meeting Date
-      hint: null
-      type: date
+      name: requester_email
+      label: Your Email
+      hint: Where confirmation and calendar invite should be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: meeting_time
-      label: Meeting Time
-      hint: null
-      type: time
+      name: requester_phone
+      label: Phone Number
+      hint: Optional number for day-of coordination
+      type: text
       options: []
       required: false
     - id: 4
+      name: meeting_date
+      label: Preferred Date
+      hint: First choice for the lunch meeting
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: meeting_time
+      label: Preferred Time
+      hint: When you would like the lunch to start
+      type: time
+      options: []
+      required: true
+    - id: 6
       name: meeting_venue
-      label: Meeting Venue
-      hint: null
+      label: Restaurant or Venue
+      hint: Preferred restaurant or meeting location
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: attendees
+      label: Attendees
+      hint: List everyone expected to attend besides the executive
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: meeting_subject
+      label: Purpose of the Lunch
+      hint: Brief topic or objective for the meeting, e.g., partnership review
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: agenda_notes
+      label: Agenda or Talking Points
+      hint: Key items you plan to discuss so the executive can prepare
       type: text
       options: []
       required: false
-    - id: 5
-      name: attendees
-      label: Attendees
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: meeting_subject
-      label: Meeting Subject
-      hint: null
+    - id: 10
+      name: dietary_notes
+      label: Dietary or Accessibility Notes
+      hint: Allergies, dietary needs, or accessibility considerations for the venue
       type: text
       options: []
       required: false

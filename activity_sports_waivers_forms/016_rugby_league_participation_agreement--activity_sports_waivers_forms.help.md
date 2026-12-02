@@ -1,37 +1,33 @@
-# rugby_league_participation_agreement - Help Guide
+# Rugby League Participation Agreement - Help Guide
+
 ## Purpose
-This form is for registering a participant in a rugby league. It collects personal details, emergency contact information, medical information, and consents for participation.
+This agreement registers a participant with the rugby league club and collects the details needed to run the season safely. It records the participant's identity, emergency contact, and relevant medical information so coaches and medics can respond properly if needed, and captures the consent and signatures that confirm the participant can take part. Parents or legal guardians sign alongside the participant when the participant is under 18.
 
 ## How To Complete This Form
-1. Fill in the personal details section: first name, last name, date of birth, contact email, and contact phone number.
-2. Provide emergency contact information: emergency contact first name, emergency contact last name, relationship, address, and emergency contact phone number.
-3. Answer medical questions: medical conditions, allergies, and medications.
-4. Sign and date the form.
-5. Ensure all required fields are filled.
+1. Enter the participant's name, date of birth, and contact details.
+2. Provide the emergency contact name, relationship, and phone number.
+3. List any medical conditions, allergies, or medications the club should know about.
+4. Confirm participation by selecting "I agree" under Consent to Participation.
+5. Sign (type your full name) and add today's date. If the participant is under 18, a parent or guardian must also sign and date the form.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, text, required): Enter the participant's first name.
-* **Last Name** (`last_name`, text, required): Enter the participant's last name.
-* **Date of Birth** (`date_of_birth`, date, required): Enter the participant's date of birth in the format MM/DD/YYYY.
-* **Contact Email** (`contact_email`, email, required): Enter the participant's contact email address.
-* **Contact Phone** (`contact_phone`, text, required): Enter the participant's phone number.
-* **Medical Condition** (`medical_condition`, text, optional): If the participant has any medical conditions, enter them here.
-* **Medical Allergies** (`medical_allergies`, text, optional): If the participant has any medical allergies, enter them here.
-* **Medical Medications** (`medical_medication`, text, optional): If the participant takes any medical medications, enter them here.
-* **Emergency Contact First Name** (`emergency_contact_first_name`, text, optional): Enter the emergency contact's first name.
-* **Emergency Contact Last Name** (`emergency_contact_last_name`, text, optional): Enter the emergency contact's last name.
-* **Relationship to Participant** (`emergency_contact_relationship`, text, optional): Describe the relationship between the participant and the emergency contact.
-* **Emergency Contact Address** (`emergency_contact_address`, text, optional): Enter the emergency contact's address.
-* **Emergency Contact Phone** (`emergency_contact_phone`, text, optional): Enter the emergency contact's phone number.
-* **Relationship to Participant** (`emergency_contact_relationship`, text, optional): This field appears to be a duplicate of the previous "Relationship to Participant" field; please ignore this.
-* **Signature Date** (`signature_date`, date, required): Date and sign the form to confirm participation.
-* **Signature First Name** (`signature_first_name`, text, required): Enter your first name to sign the form.
-* **Signature Last Name** (`signature_last_name`, text, required): Enter your last name to sign the form.
-* **Signature Title** (`signature_title`, text, required): Enter your title to sign the form.
-* **Emergency Contact Signature Date** (`emergency_signature_date`, date, required): Date and sign the form to confirm emergency contact.
-* **Emergency Signature First Name** (`emergency_signature_first_name`, text, required): Enter the emergency contact's first name to sign the form.
-* **Emergency Signature Last Name** (`emergency_signature_last_name`, text, required): Enter the emergency contact's last name to sign the form.
-* **Emergency Signature Title** (`emergency_signature_title`, text, required): Enter the emergency contact's title to sign the form.
-* **Player Date of Birth** (`player_dob`, date, required): Enter the participant's date of birth in the format MM/DD/YYYY.
-* **Day of Birth** (`player_dob_day`, text, required): Enter the day of the participant's birth.
-* **Consent to Participation** (`consent_to_participation`, select_one, required): Confirm consent to participate by selecting "True" or "False".
+* **Participant First Name** (`first_name`, `text`, required): The participant's legal first name.
+* **Participant Last Name** (`last_name`, `text`, required): The participant's legal last name.
+* **Date of Birth** (`date_of_birth`, `date`, required): The participant's birth date in MM/DD/YYYY format.
+* **Contact Email** (`contact_email`, `email`, required): Email for team announcements and the signed copy of this agreement.
+* **Contact Phone** (`contact_phone`, `text`, required): Phone number where a coach can reach the participant or a parent.
+* **Emergency Contact Full Name** (`emergency_contact_name`, `text`, required): Person to contact in an emergency.
+* **Relationship to Participant** (`emergency_contact_relationship`, `text`, required): How that person is connected to the participant.
+* **Emergency Contact Phone** (`emergency_contact_phone`, `text`, required): A phone number that must work in an emergency.
+* **Medical Conditions** (`medical_condition`, `text`, optional): Conditions coaches should know (asthma, concussion history, etc.).
+* **Allergies** (`medical_allergies`, `text`, optional): Any allergies, especially severe ones.
+* **Current Medications** (`medical_medication`, `text`, optional): Medications that coaches or medics should know about.
+* **Consent to Participation** (`consent_to_participation`, `select_one`, required): Select "I agree" to grant consent.
+* **Participant Signature** (`participant_signature`, `text`, required): Typed name acting as the participant's signature.
+* **Signature Date** (`signature_date`, `date`, required): The day the participant signs.
+* **Parent or Guardian Signature** (`guardian_name`, `text`, optional): Required when the participant is under 18.
+* **Guardian Relationship** (`guardian_relationship`, `text`, optional): The guardian's relationship, used with their signature.
+* **Guardian Signature Date** (`guardian_signature_date`, `date`, optional): The day the guardian signs.
+
+## Before Publishing
+Have the agreement wording reviewed by legal counsel before publishing, because waiver and consent law varies by region and this form does not guarantee legal enforcement. Make clear that a typed signature is an electronic signature and confirm it is acceptable for your league and jurisdiction. State how medical information will be stored, who can see it, and when it will be deleted - and only promise what you actually do. Remember that the club cannot determine individual fitness for play; encourage participants to consult a doctor or health professional before starting contact sport if there are concerns.

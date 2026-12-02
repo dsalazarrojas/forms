@@ -1,52 +1,44 @@
-# Ethical Sourcing Awareness Forum Registration Form - Help Guide
+# Ethical Sourcing Awareness Forum Registration Form
+
 ## Purpose
-The Ethical Sourcing Awareness Forum Registration Form is designed to collect personal and professional contact information from interested parties. This data will be used to manage forum registrations and may also be used for marketing purposes.
 
-## How To Complete This Form
+This form registers attendees for an Ethical Sourcing Awareness Forum, an event for professionals who work with supply chains, procurement, and sustainability. Procurement officers, sustainability managers, and executives fill it out to reserve a place and tell the organizers which topics matter most to them. The form collects the attendee's name, work email, phone, company details, job function, preferred forum topics, and communication preferences.
 
-1. **First Name**: Enter your first name as it is written on your official identification documents.
-2. **Last Name**: Enter your last name as it is written on your official identification documents.
-3. **Email**: Enter a valid email address associated with your professional contact information.
-4. **Phone**: Enter your work phone number.
-5. **Company Name**: Enter your company's name as it is known in the market.
-6. **Job Title**: Enter your job title as it is listed on your official identification documents or your company's website.
-7. **Job Function**: Select 'Yes' or 'No' to indicate if your job function relates to sourcing or procurement.
-8. **Resources**: Select 'Yes' or 'No' to indicate if your company has resources related to sourcing or procurement.
-9. **Date**: (Optional) Enter the date you plan to participate in the forum.
-10. **Time**: (Optional) Enter the time you plan to participate in the forum.
-11. **Location**: Enter your company's location or the location where you will be participating in the forum.
-12. **Comments**: Provide any additional comments or information about your registration.
-13. **Goals**: Select 'Yes' or 'No' to indicate if you are interested in the forum's goals.
-14. **Company Website**: Enter your company's website.
-15. **Company Type**: Select 'Yes' or 'No' to indicate the type of company you represent.
-16. **Company Industry**: Enter your company's industry.
-17. **Company Location**: Enter your company's location.
-18. **Company Size**: Select 'Yes' or 'No' to indicate your company's size.
-19. **Company Sector**: Select 'Yes' or 'No' to indicate the sector your company operates in.
-20. **Job Function**: Enter your job function.
-21. **Company Website**: Enter your company's website.
-22. **Comments**: Provide any additional comments or information about your registration.
+## Before you start
 
-## Field-by-Field Explanation
-* **First Name**: Your first name as it is written on your official identification documents.
-* **Last Name**: Your last name as it is written on your official identification documents.
-* **Email**: A valid email address associated with your professional contact information.
-* **Phone**: Your work phone number.
-* **Company Name**: Your company's name as it is known in the market.
-* **Job Title**: Your job title as it is listed on your official identification documents or your company's website.
-* **Job Function**: Select 'Yes' if your job function relates to sourcing or procurement.
-* **Resources**: Select 'Yes' if your company has resources related to sourcing or procurement.
-* **Date**: If you plan to participate in the forum, enter the date.
-* **Time**: If you plan to participate in the forum, enter the time.
-* **Location**: Enter your company's location or the location where you will be participating in the forum.
-* **Comments**: Provide any additional comments or information about your registration.
-* **Goals**: Select 'Yes' if you are interested in the forum's goals.
-* **Company Website**: Enter your company's website.
-* **Company Type**: Select 'Yes' if you are representing a specific type of company.
-* **Company Industry**: Enter your company's industry.
-* **Company Location**: Enter your company's location.
-* **Company Size**: Select 'Yes' if you are interested in the forum's goals.
-* **Company Sector**: Select 'Yes' if your company operates in a specific sector.
-* **Job Function**: Enter your job function.
-* **Company Website**: Enter your company's website.
-* **Comments**: Provide any additional comments or information about your registration.
+Have this information ready before you begin:
+
+- Your name and work email.
+- The name of your company, your job title, and your function within it.
+- The topics you would most like the forum to cover, if you have a preference.
+- Whether you would like to receive the agenda and updates about future events.
+
+## Completing the form
+
+Work through the fields in order. Required fields must be filled in before the form can be submitted.
+
+* **First Name** (required): Your first name.
+* **Last Name** (required): Your last name.
+* **Work Email** (required): Your work email, where we will send your registration confirmation.
+* **Phone Number** (optional): A number where we can reach you about the forum, if needed.
+* **Company Name** (required): The name of the company you represent.
+* **Job Title** (required): Your current role at your company.
+* **Job Function** (required): Select the function that best matches your role.
+* **Company Industry** (optional): The industry your company operates in, if you would like to share it.
+* **Company Size** (optional): The approximate size of your company.
+* **Company Location** (optional): The city and country your company is based in.
+* **Company Website** (optional): Your company's website, if you would like to share it.
+* **Topics of Interest** (optional): Select the topics you would most like the forum to cover.
+* **Communication Preferences** (optional): Select the updates you would like to receive from the forum organizers.
+* **Additional Comments** (optional): Any questions or notes about your registration.
+
+Before submitting, confirm your work email is correct, since the confirmation and the agenda will be sent there.
+
+## Before publishing
+
+Review the following before you make this form live:
+
+- Event details: this form does not collect the forum date, time, or venue. Publish those details on your event page or in the confirmation message so attendees know when and where to go, and confirm the message goes out automatically after registration.
+- Data use and marketing: the Communication Preferences field makes marketing consent explicit rather than assumed. Make sure your confirmation message and privacy notice describe how the registration data will be used, and that updates about future events are only sent to attendees who opted in.
+- Capacity and confirmation: decide how the form handles a full event, for example by closing the form or keeping a waitlist, and state whether a seat is confirmed immediately or subject to approval.
+- Scope of the event: the forum raises awareness about ethical sourcing and does not certify or endorse attendees or their companies. Avoid wording that implies attending grants a certification, accreditation, or ethical-sourcing rating, and let speakers know what can and cannot be claimed about the sessions.

@@ -1,223 +1,111 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: fm_transmitter_license_inquiry_form
+    title: FM Transmitter License Inquiry Form
     pages:
     - id: 1
-      name: user_inquiry
-      label: Inquiry
-      hint: null
+      name: contact_name
+      label: Full Name
+      hint: Enter your name so we can follow up about your inquiry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: company_inquiry
-      label: Company Inquiry
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Use an address you check regularly for responses to your inquiry.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: product_details
-      label: Product Details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Include your country and area code if you are willing to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_person
-      label: Contact Person
-      hint: null
+      name: organization
+      label: Company or Organization
+      hint: If you are inquiring on behalf of a station or organization, enter its name.
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: transmitter_model
+      label: Transmitter Model
+      hint: Make and model of the transmitter you plan to use, if you already have one in mind.
+      type: text
       options: []
       required: false
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: transmitter_power
+      label: Transmitter Power (Watts)
+      hint: Enter the planned output power in watts, for example 5, 25, or 100.
+      type: integer
       options: []
       required: false
     - id: 7
-      name: supporting_documents
-      label: Supporting Documents
-      hint: null
-      type: text
+      name: desired_frequency
+      label: Desired Frequency (MHz)
+      hint: The FM frequency you would like to use, in MHz, if you have one in mind.
+      type: decimal
       options: []
       required: false
     - id: 8
-      name: technical_details
-      label: Technical Details
-      hint: null
-      type: text
+      name: antenna_height
+      label: Antenna Height (Meters)
+      hint: Height of the antenna above ground, in meters.
+      type: integer
       options: []
       required: false
     - id: 9
-      name: license_type
-      label: License Type
-      hint: null
-      type: select_one
-      options:
-      - FM Broadcast
-      - Internet
-      - TV Broadcast
-      - Other
+      name: site_location
+      label: Proposed Transmitter Site
+      hint: City and region, or a more precise site address, where you plan to operate.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: inquiry_date
-      label: Inquiry Date
-      hint: null
-      type: date
+      name: intended_use
+      label: Intended Use
+      hint: What you plan to broadcast, such as community programming, music, or emergency information.
+      type: text
       options: []
       required: false
     - id: 11
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: license_status
+      label: Current License Status
+      hint: Choose the option that best describes where you stand with a broadcast license.
+      type: select_one
+      options:
+      - No license yet
+      - Application pending
+      - Already licensed
+      - Not sure
+      required: true
     - id: 12
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - FM
-      - TV
-      - Internet
-      - Other
-      required: false
+      name: inquiry_details
+      label: Your Question
+      hint: Describe what you would like to know about obtaining or operating under an FM transmitter license.
+      type: text
+      options: []
+      required: true
     - id: 13
-      name: transmitter_power
-      label: Transmitter Power
-      hint: null
-      type: select_multiple
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 14
-      name: transmitter_frequency
-      label: Transmitter Frequency
-      hint: null
-      type: select_one
-      options:
-      - AM
-      - FM
-      - FM-Normal
-      - FM-HP
-      - FM-VHF
-      - TV
-      - Other
-      required: false
-    - id: 15
-      name: antenna_height
-      label: Antenna Height
-      hint: null
-      type: select_multiple
-      options:
-      - Low
-      - Medium
-      - High
-      - Very High
-      required: false
-    - id: 16
-      name: transmitter_type
-      label: Transmitter Type
-      hint: null
-      type: select_multiple
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 17
-      name: antenna_orientation
-      label: Antenna Orientation
-      hint: null
-      type: select_multiple
-      options:
-      - Horizontal
-      - Vertical
-      - Other
-      required: false
-    - id: 18
-      name: antenna_tilt
-      label: Antenna Tilt
-      hint: null
-      type: select_multiple
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 19
-      name: channel
-      label: Channel
-      hint: null
-      type: select_one
-      options:
-      - Analog
-      - Digital
-      required: false
-    - id: 20
-      name: modulation
-      label: Modulation
-      hint: null
-      type: select_one
-      options:
-      - Analog
-      - Digital
-      required: false
-    - id: 21
-      name: modulation_type
-      label: Modulation Type
-      hint: null
-      type: select_one
-      options:
-      - FM
-      - DAB
-      required: false
-    - id: 22
-      name: polarisation
-      label: Polarisation
-      hint: null
-      type: select_one
-      options:
-      - Vertical
-      - Horizontal
-      required: false
-    - id: 23
-      name: antenna_length
-      label: Antenna Length
-      hint: null
-      type: select_one
-      options:
-      - Long
-      - Short
-      required: false
-    - id: 24
-      name: polarisation_type
-      label: Polarisation Type
-      hint: null
-      type: select_one
-      options:
-      - Linear
-      - Circular
-      required: false
-    - id: 25
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: supporting_documents
+      label: Supporting Documents
+      hint: List any documents you plan to share, such as coverage studies or site plans.
+      type: text
       options: []
       required: false

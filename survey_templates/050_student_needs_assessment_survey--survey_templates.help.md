@@ -1,39 +1,34 @@
-# Student Needs Assessment Survey - Help Guide
+# Student Needs Assessment Survey — Help Guide
 
 ## Purpose
-The Student Needs Assessment Survey is designed to gather feedback from students on their needs and experiences within their program of study. This form helps us understand what challenges they face and what resources they need to succeed.
+The Student Needs Assessment Survey collects feedback from students about their program and the support they need to succeed. Students describe what they find challenging, how they feel about tutoring, and which resources have helped, then indicate the areas where they would like extra support. The results help the teaching and support teams plan tutoring, workshops, and new resources around actual student needs.
 
 ## How To Complete This Form
-
-To complete this form, please follow these steps:
-
-1. Answer each question to the best of your ability.
-2. Be honest and detailed in your responses.
-3. If you have any additional comments or suggestions, use the "Note" field to add them.
+1. Answer the open questions honestly — your program, the challenges you face, and what has worked well.
+2. Say whether you need additional support and, if so, select the areas where you need it.
+3. Optionally suggest topics you want to learn more about and whether you want updates.
+4. Leave your email or phone only if you are happy to be contacted, then submit.
 
 ## Field-by-Field Explanation
+* **Your Program of Study** (text, optional): The program or course you are enrolled in.
+* **What is the most challenging part of your program?** (text, optional): The biggest difficulty you face with your studies.
+* **How do you feel about our tutors?** (text, optional): Honest feedback about your experience with tutors.
+* **What has been most helpful to you?** (text, optional): Tools, resources, or teaching approaches that worked.
+* **Do you need additional support?** (select_one, required): Choose **Yes** or **No**.
+* **Which areas do you need support in?** (select_multiple, optional): Academic tutoring, study skills, time management, career guidance, well-being, financial aid, or technology access. Skip if you do not need support.
+* **What would you like to learn more about?** (text, optional): Topics, workshops, or tools you find useful.
+* **Would you like to receive updates on new resources and tools?** (select_one, optional): Choose **Yes** or **No**.
+* **Email Address (Optional)** (email, optional): Only if you are happy to be contacted about your responses.
+* **Phone Number (Optional)** (text, optional): Only if you prefer to be contacted that way.
+* **Additional Comments** (text, optional): Anything else the support team should know.
 
-* **What is the most challenging part of your current program of study?** (`student_needs_assessment_survey`, `text`, required: false)
-	+ This field is where you can describe the most challenging part of your program of study.
-* **How do you really feel about our tutors?** (`student_needs_assessment_survey`, `text`, required: false)
-	+ This field is where you can express your honest opinion about your experiences with our tutors.
-* **What did you find helpful in your teaching experience?** (`student_needs_assessment_survey`, `text`, required: false)
-	+ This field is where you can describe any resources or tools that have been helpful in your learning experience.
-* **Do you need help with anything?** (`student_needs_assessment_survey`, `select_one`, required: false)
-	+ This field offers a list of options (Yes/No) for you to indicate whether you need help with anything.
-* **What kind of help do you need?** (`student_needs_assessment_survey`, `select_multiple`, required: false)
-	+ This field allows you to select multiple areas where you need help (e.g., academic support, personal issues, etc.).
-* **Date of completion** (`student_needs_assessment_survey`, `date`, required: false)
-	+ This field is where you can select the date when you completed this form.
-* **Time of completion** (`student_needs_assessment_survey`, `time`, required: false)
-	+ This field is where you can select the time when you completed this form.
-* **Additional comments** (`student_needs_assessment_survey`, `note`, required: false)
-	+ This field is where you can add any additional comments or suggestions.
-* **Email** (`student_needs_assessment_survey`, `email`, required: false)
-	+ This field is where you can enter your email address.
-* **Phone** (`student_needs_assessment_survey`, `text`, required: false)
-	+ This field is where you can enter your phone number.
-* **What would you like to learn more about?** (`student_needs_assessment_survey`, `text`, required: false)
-	+ This field is where you can suggest topics or resources you would like to learn more about.
-* **Do you want to receive regular updates on new resources and tools?** (`student_needs_assessment_survey`, `select_one`, required: false)
-	+ This field allows you to select whether you want to receive updates on new resources and tools.
+## Before Publishing
+* State on the survey page how responses will be used and who will see them, and keep any contact details clearly optional so students can respond anonymously.
+* If students can report needs such as mental-health or financial challenges, make sure your team has a referral pathway (for example, counseling or financial aid) before collecting those responses, and do not promise services you do not currently offer.
+* Do not treat a small number of responses as representative of the whole student body; wait for enough responses before acting on the results.
+* Share the outcome — what changed as a result of the survey — with students so they know the feedback was read.
+
+## Tips
+* Be specific: naming a course or a tool helps the team act on your feedback.
+* You can submit without any contact details — your responses will still be read.
+* If you are not comfortable answering an optional question, simply leave it blank.

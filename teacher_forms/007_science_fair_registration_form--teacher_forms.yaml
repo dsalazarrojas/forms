@@ -1,105 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: science_fair_registration_form
+    title: Science Fair Project Registration Form
     pages:
     - id: 1
       name: participant_info
       label: Participant Information
-      hint: null
-      type: text
+      hint: Fill in the student's contact and school details below.
+      type: note
       options: []
       required: false
     - id: 2
-      name: project_info
-      label: Project Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: project_category
-      label: Select Category
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Full name of the student entering the fair.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: participant_email
+      label: Participant Email
+      hint: A valid email address where confirmation will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: participant_phone
+      label: Participant Phone
+      hint: A contact phone number, if one is needed.
       type: text
       options: []
       required: false
     - id: 5
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
+      name: participant_school
+      label: Participant School
+      hint: Name of the school the participant attends.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: participant_phone
-      label: Participant Phone
-      hint: null
+      name: participant_teacher
+      label: Participant Teacher
+      hint: The supervising teacher or sponsor, if there is one.
       type: text
       options: []
       required: false
     - id: 7
-      name: project_name
-      label: Project Name
-      hint: null
-      type: text
+      name: project_info
+      label: Project Information
+      hint: Describe the project the participant will present.
+      type: note
       options: []
       required: false
     - id: 8
+      name: project_name
+      label: Project Name
+      hint: The title of the science fair project.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: project_description
       label: Project Description
-      hint: null
+      hint: A short description of the project, including its question or hypothesis.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: participant_school
-      label: Participant School
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 10
-      name: participant_teacher
-      label: Participant Teacher
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: project_category
+      label: Project Category
+      hint: Choose the category that best fits the project.
+      type: select_one
+      options:
+      - Life Science
+      - Physical Science
+      - Engineering
+      - Computer Science
+      - Earth and Space Science
+      - Behavioral and Social Science
+      required: true
     - id: 11
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
+      name: science_fair
+      label: Additional Events
+      hint: Select any extra events the participant plans to enter (optional).
+      type: select_multiple
+      options:
+      - Poster presentation
+      - Live demonstration
+      - Special award judging
+      - Team showcase
       required: false
     - id: 12
-      name: science_fair
-      label: Science Fair
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
-      name: project_category
-      label: Select Category
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: submission_date
+      label: Submission Date
+      hint: The date this registration is submitted.
+      type: date
+      options: []
       required: false

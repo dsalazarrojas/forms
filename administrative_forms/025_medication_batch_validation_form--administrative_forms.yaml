@@ -1,85 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: medication_batch_validation_form
+    title: Medication Batch Validation Form
     pages:
     - id: 1
       name: batch_number
       label: Batch Number
-      hint: null
-      type: number
+      hint: Enter the batch or lot number exactly as printed on the packaging.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: medication_name
+      label: Medication Name
+      hint: Enter the generic and brand name of the medication in this batch.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: batch_status
       label: Batch Status
-      hint: null
+      hint: Select the current status of this batch.
       type: select_one
       options:
-      - Batch Complete
-      - Batch Incomplete
-      - Batch Not Started
-      required: false
-    - id: 3
+      - Complete and Ready for Release
+      - Incomplete
+      - Not Started
+      - On Hold for Review
+      required: true
+    - id: 4
       name: batch_date
-      label: Batch Date
-      hint: null
+      label: Manufacturing or Fill Date
+      hint: Select the date the batch was manufactured or filled.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: verification_signature
-      label: Verification Signature
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: verification_date
-      label: Verification Date
-      hint: null
+      name: expiry_date
+      label: Expiry Date
+      hint: Select the expiry date shown on the batch labeling.
       type: date
       options: []
       required: false
     - id: 6
-      name: verification_time
-      label: Verification Time
-      hint: null
-      type: time
+      name: quantity_in_batch
+      label: Quantity in Batch
+      hint: Enter the total number of units or doses in this batch.
+      type: number
       options: []
       required: false
     - id: 7
-      name: pharmacist_name
-      label: Pharmacist Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: validation_result
+      label: Validation Result
+      hint: Select the outcome of the validation check.
+      type: select_one
+      options:
+      - Passed
+      - Failed
+      - Conditional Pass with Observations
+      required: true
     - id: 8
-      name: pharmacist_license
-      label: Pharmacist License
-      hint: null
+      name: pharmacist_name
+      label: Validating Pharmacist Name
+      hint: Enter the name of the pharmacist performing the validation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: hospital_name
-      label: Hospital Name
-      hint: null
+      name: pharmacist_license
+      label: Pharmacist License Number
+      hint: Enter the license or registration number for verification.
       type: text
       options: []
       required: false
     - id: 10
-      name: hospital_address
-      label: Hospital Address
-      hint: null
+      name: verification_date
+      label: Verification Date
+      hint: Select the date the validation was performed.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: verification_time
+      label: Verification Time
+      hint: Select the time the validation was completed.
+      type: time
+      options: []
+      required: false
+    - id: 12
+      name: hospital_or_facility
+      label: Facility Name
+      hint: Enter the hospital, pharmacy, or facility where validation occurred.
       type: text
       options: []
       required: false
-    - id: 11
+    - id: 13
       name: batch_comments
-      label: Batch Comments
-      hint: null
+      label: Validation Notes
+      hint: Describe any observations, deviations, or corrective actions taken.
       type: text
       options: []
       required: false

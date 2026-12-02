@@ -154,7 +154,7 @@ inputSchema:
       - Yes - arrested
       - Yes - summoned
       - Yes - cited
-      - 'False'
+      - No - no arrest
       - Not applicable
       required: true
     - id: 18
@@ -254,7 +254,7 @@ inputSchema:
       options:
       - Yes - filed
       - Yes - pending filing
-      - 'False'
+      - No - not referred
       - Not applicable
       required: true
     - id: 27
@@ -271,7 +271,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - see below
-      - 'False'
+      - No - no related cases
       required: true
     - id: 29
       name: related_case_numbers

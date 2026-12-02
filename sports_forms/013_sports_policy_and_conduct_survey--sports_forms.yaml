@@ -1,216 +1,151 @@
 inputSchema:
   type: object
   properties:
-    title: sports_policy_and_conduct_survey
+    title: Sports Policy and Conduct Feedback Survey
     pages:
     - id: 1
-      name: introduction
-      label: What is the sport policy and conduct policy?
-      hint: null
-      type: text
-      options: []
+      name: role
+      label: What is your role within the sports program?
+      hint: Select the option that best describes your involvement.
+      type: select_one
+      options:
+      - Athlete
+      - Coach
+      - Team official or staff
+      - Parent or guardian
+      - Other
       required: true
     - id: 2
-      name: policy_awareness
-      label: What is your current awareness of the sport policy and conduct code?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: team_or_program
+      label: Which team or program are you involved with?
+      hint: Name the team, league, or program so responses can be grouped.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: feedback
-      label: What feedback do you have on the sport policy and conduct code?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: training_needs
-      label: What training needs do you have?
-      hint: null
+      name: policy_familiarity
+      label: How familiar are you with the current sports policy and code of conduct?
+      hint: Be honest — we want a true picture of awareness across the program.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Very familiar
+      - Somewhat familiar
+      - Not very familiar
+      - I have not seen it
+      required: true
+    - id: 4
+      name: read_code_of_conduct
+      label: Have you read the full code of conduct?
+      hint: This helps us see how well the code is actually being shared.
+      type: select_one
+      options:
+      - Yes, all of it
+      - Most of it
+      - Only part of it
+      - 'No'
+      required: true
     - id: 5
-      name: communication_needs
-      label: What communication needs do you have?
-      hint: null
+      name: policy_clarity
+      label: How clear is the policy and code of conduct to you?
+      hint: Consider whether the wording is easy to understand and follow.
+      type: select_one
+      options:
+      - Very clear
+      - Mostly clear
+      - Somewhat confusing
+      - Very confusing
+      required: true
+    - id: 6
+      name: policy_coverage
+      label: Which areas of the policy would you like to see improved or clarified?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: policy_referral
-      label: Can you refer us to the policy document?
-      hint: null
+      - Code of conduct and behaviour expectations
+      - Safety and injury procedures
+      - Anti-doping and fair play
+      - Eligibility and team selection
+      - Reporting and complaint process
+      - Appeals and disciplinary process
+      - Communication of policy changes
+      required: true
+    - id: 7
+      name: enforcement_fairness
+      label: In your experience, are the conduct rules applied fairly and consistently?
+      hint: Answer based on what you have observed on your team or in your program.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: code_of_conduct
-      label: What is the code of conduct?
-      hint: null
-      type: text
-      options: []
+      - Yes, always
+      - Usually
+      - Sometimes
+      - No, not consistently
+      - I have not seen them applied
       required: false
     - id: 8
-      name: policy_revision
-      label: Do you have any comments on the policy?
-      hint: null
+      name: feedback
+      label: What feedback do you have on the sports policy and code of conduct?
+      hint: Tell us what works well and anything that should change.
       type: text
       options: []
       required: false
     - id: 9
-      name: policy_revision_needs
-      label: What policy revision needs do you have?
-      hint: null
+      name: training_needs
+      label: What training or information would help you follow the policy more easily?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - New-member orientation on the code of conduct
+      - Workshop on reporting concerns
+      - Guidance on disciplinary procedures
+      - Refresher on safety rules
+      - A parent or guardian guide
+      - Nothing is needed
       required: false
     - id: 10
-      name: training_referral
-      label: Do you have any comments on the training?
-      hint: null
-      type: text
-      options: []
+      name: communication_preferences
+      label: How would you prefer to receive updates about policy changes?
+      hint: Pick the channel you check most often.
+      type: select_one
+      options:
+      - Email
+      - Team meetings
+      - Notice board or team app
+      - In-person orientation
+      - Other
       required: false
     - id: 11
-      name: training_needs
-      label: What training needs do you have?
-      hint: null
-      type: select_multiple
+      name: comfort_reporting
+      label: How comfortable would you feel reporting a conduct concern through the official process?
+      hint: Your answer helps us make the reporting route more approachable.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Very comfortable
+      - Somewhat comfortable
+      - Not very comfortable
+      - I do not know the process
       required: false
     - id: 12
-      name: communication_referral
-      label: Do you have any comments on the communication?
-      hint: null
-      type: text
-      options: []
+      name: revision_frequency
+      label: How often should the policy and code of conduct be reviewed?
+      hint: Select the review cycle you think fits the program.
+      type: select_one
+      options:
+      - Every year
+      - Every two years
+      - Only when something changes
+      - Not sure
       required: false
     - id: 13
-      name: communication_needs
-      label: What communication needs do you have?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 14
-      name: policy_revision_status
-      label: What is the status of policy revision?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: policy_revision_plan
-      label: Do you have any comments on policy revision plan?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: training_revision_plan
-      label: Do you have any comments on training revision plan?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: communication_revision_plan
-      label: Do you have any comments on communication revision plan?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: policy_revision_frequency
-      label: What is the revision frequency?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 19
-      name: policy_revision_scope
-      label: What is the revision scope?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: policy_revision_responsibilities
-      label: What are the responsibilities of policy revision?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: policy_revision_review
-      label: When do you plan to review the policy?
-      hint: null
+      name: revision_review_date
+      label: If you manage this policy, when is the next review scheduled?
+      hint: Leave this blank if you do not manage the policy.
       type: date
       options: []
       required: false
-    - id: 22
-      name: policy_revision_comment
-      label: Do you have any comments on the policy revision?
-      hint: null
+    - id: 14
+      name: additional_comments
+      label: Do you have any other comments or suggestions?
+      hint: Share anything not covered by the earlier questions.
       type: text
       options: []
-      required: false
-    - id: 23
-      name: policy_revision_recommendation
-      label: Do you have any recommendations for policy revision?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: training_revision_frequency
-      label: What is the revision frequency of training?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: communication_revision_scope
-      label: What is the revision scope of communication?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false

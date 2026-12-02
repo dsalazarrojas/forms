@@ -5,187 +5,88 @@ inputSchema:
     pages:
     - id: 1
       name: first_name
-      label: FirstName
-      hint: null
+      label: First Name
+      hint: Your first name, so we know who submitted the request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we can reach you about your request.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: design_description
-      label: DesignDescription
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: upload_wallpaper
-      label: WallpaperUpload
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: category
-      label: Category
-      hint: null
+      name: wallpaper_style
+      label: Wallpaper Style
+      hint: Select the style of wallpaper you would like.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 6
-      name: tags
-      label: Tags
-      hint: null
+      - Nature and Landscapes
+      - Minimalist
+      - Abstract
+      - Dark Mode Friendly
+      - Anime and Illustration
+      - Gaming
+      - Other
+      required: true
+    - id: 4
+      name: design_description
+      label: Design Description
+      hint: Describe the wallpaper you have in mind, including colors, subjects, mood, or any reference details.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: upload_reference
+      label: Upload a Reference Image
+      hint: "Attach a reference image if you have one. Accepted formats: .jpg or .png."
       type: text
       options: []
       required: false
+    - id: 6
+      name: resolution_preference
+      label: Resolution Preference
+      hint: Select the resolution you would like for the wallpaper.
+      type: select_one
+      options:
+      - 1920x1080
+      - 2560x1440
+      - 3840x2160
+      - No preference
+      required: false
     - id: 7
-      name: priority
-      label: Priority
-      hint: null
-      type: number
-      options: []
+      name: extension_platform
+      label: Browser or Platform
+      hint: The browser where you use the extension.
+      type: select_one
+      options:
+      - Chrome
+      - Firefox
+      - Edge
+      - Safari
+      - Opera
+      - Other
       required: false
     - id: 8
-      name: due_date
-      label: DueDate
-      hint: null
+      name: requested_due_date
+      label: Requested Delivery Date
+      hint: When you would like the wallpaper ready, if you have a deadline.
       type: date
       options: []
       required: false
     - id: 9
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Add any other details that will help us create your wallpaper.
+      type: text
       options: []
       required: false
     - id: 10
-      name: assigned_to
-      label: AssignedTo
-      hint: null
-      type: select_one
-      options:
-      - Jim
-      - Other
-      required: false
-    - id: 11
-      name: submitted_at
-      label: SubmittedAt
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Complete
-      required: false
-    - id: 13
-      name: status_note
-      label: StatusNote
-      hint: null
+      name: submit
+      label: Submit
+      hint: Submits your wallpaper request.
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: created_by
-      label: CreatedBy
-      hint: null
-      type: select_one
-      options:
-      - Chatjimmy
-      - Other
-      required: false
-    - id: 15
-      name: submitted_by
-      label: SubmittedBy
-      hint: null
-      type: select_one
-      options:
-      - Chatjimmy
-      - Other
-      required: false
-    - id: 16
-      name: category_tag
-      label: CategoryTag
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: due_date_time
-      label: DueDateTime
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: tags_list
-      label: TagsList
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: notes
-      label: AdditionalNotes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: submitted_date
-      label: SubmittedDate
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: assigned_to_note
-      label: AssignedToNote
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: status_note
-      label: StatusNote
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: category_note
-      label: CategoryNote
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: due_time
-      label: DueTime
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: submitted_time
-      label: SubmittedTime
-      hint: null
-      type: time
       options: []
       required: false

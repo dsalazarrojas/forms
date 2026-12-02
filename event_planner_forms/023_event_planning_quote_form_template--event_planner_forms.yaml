@@ -1,188 +1,160 @@
 inputSchema:
   type: object
   properties:
-    title: event_planning_quote_form_template
+    title: Event Planning Quote Request Form
     pages:
     - id: 1
-      name: event_planning_quote_form
-      label: Event Planning Quote Form
-      hint: null
+      name: event_type
+      label: Type of Event
+      hint: What kind of occasion are we planning?
+      type: select_one
+      options:
+      - Wedding
+      - Corporate Event
+      - Birthday Party
+      - Fundraising Gala
+      - Conference or Meeting
+      - Other Celebration
+      required: true
+    - id: 2
+      name: event_name
+      label: Working Title of Your Event
+      hint: A short name we can use in emails, e.g. "Rivera-Chen Wedding."
       type: text
       options: []
       required: false
-    - id: 2
-      name: event_name
-      label: event_name
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 3
       name: event_description
-      label: event_description
-      hint: null
-      type: text
+      label: Tell Us About Your Event
+      hint: The vibe, must-haves, approximate guest count, and anything that makes it unique.
+      type: note
       options: []
       required: false
     - id: 4
       name: event_date
-      label: event_date
-      hint: null
+      label: Preferred Event Date
+      hint: Your target date, or your best estimate if you are still flexible.
       type: date
       options: []
       required: false
     - id: 5
       name: event_time
-      label: event_time
-      hint: null
+      label: Expected Start Time
+      hint: Roughly when you picture the event beginning.
       type: time
       options: []
       required: false
     - id: 6
       name: event_location
-      label: event_location
-      hint: null
+      label: Event City or Venue
+      hint: The venue name, or just the city if a venue is not booked yet.
       type: text
       options: []
       required: false
     - id: 7
       name: event_planner
-      label: event_planner
-      hint: null
+      label: Have You Booked a Venue Yet?
+      hint: This changes how we quote venue-related services.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
+      - Deciding Between Venues
+      required: false
     - id: 8
-      name: event_planner_phone
-      label: event_planner_phone
-      hint: null
-      type: text
+      name: estimated_guest_count
+      label: Estimated Guest Count
+      hint: A ballpark number is fine at this stage.
+      type: number
       options: []
       required: false
     - id: 9
-      name: event_planner_email
-      label: event_planner_email
-      hint: null
-      type: email
-      options: []
+      name: budget_range
+      label: Budget Range
+      hint: An honest range lets us tailor the quote to what is realistic.
+      type: select_one
+      options:
+      - Under $2,000
+      - $2,000 - $5,000
+      - $5,000 - $10,000
+      - $10,000 - $25,000
+      - Over $25,000
+      - Not Sure Yet
       required: false
     - id: 10
-      name: event_planner_address
-      label: event_planner_address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: services_needed
+      label: Services You Need Quoted
+      hint: Select everything you would like included in the quote.
+      type: select_multiple
+      options:
+      - Full Planning
+      - Day-of Coordination
+      - Vendor Booking
+      - Catering Coordination
+      - Decor & Styling
+      - Venue Scouting
+      required: true
     - id: 11
       name: contact_name
-      label: contact_name
-      hint: null
+      label: Your Name
+      hint: Who we should address the quote to.
       type: text
       options: []
       required: true
     - id: 12
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Email Address
+      hint: Where we send your quote and any follow-up questions.
       type: email
       options: []
       required: true
     - id: 13
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Phone Number
+      hint: Optional, in case a quick call would speed things up.
       type: text
       options: []
-      required: true
+      required: false
     - id: 14
       name: contact_company
-      label: contact_company
-      hint: null
+      label: Company or Organization
+      hint: If this is a corporate or nonprofit function.
       type: text
       options: []
-      required: true
+      required: false
     - id: 15
       name: contact_note
-      label: contact_note
-      hint: null
+      label: Questions for the Planner
+      hint: Anything you want answered along with your quote.
       type: note
       options: []
       required: false
     - id: 16
       name: contact_accept
-      label: contact_accept
-      hint: null
-      type: select_multiple
+      label: Best Way to Reach You
+      hint: How you prefer we respond.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
-      name: contact_decline
-      label: contact_decline
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Phone Call
+      - Text Message
       required: false
-    - id: 18
-      name: quote_amount
-      label: quote_amount
-      hint: null
-      type: number
-      options: []
-      required: true
     - id: 19
       name: quote_terms
-      label: quote_terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: quote_notes
-      label: quote_notes
-      hint: null
+      label: Anything Else We Should Know
+      hint: Constraints, deadlines, or special circumstances worth knowing upfront.
       type: note
       options: []
       required: false
     - id: 21
       name: event_terms
-      label: event_terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_multiple
+      label: How Did You Hear About Us?
+      hint: Optional answer that helps us know what is working.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 23
-      name: payment_terms
-      label: payment_terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: additional_terms
-      label: additional_terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: terms_and_conditions
-      label: terms_and_conditions
-      hint: null
-      type: text
-      options: []
+      - Online Search
+      - Social Media
+      - Friend or Family
+      - Venue or Vendor Referral
+      - Repeat Client
       required: false

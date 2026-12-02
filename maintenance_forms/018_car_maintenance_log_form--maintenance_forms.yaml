@@ -231,7 +231,7 @@ inputSchema:
       options:
       - Yes - attached
       - Yes - will upload
-      - 'False'
+      - No - not attached
       required: false
     - id: 29
       name: fluid_levels_checked
@@ -241,10 +241,10 @@ inputSchema:
       options:
       - Yes - all good
       - Yes - some low
-      - 'False'
+      - 'No'
       required: false
     - id: 30
-      name: fluids_toped_up
+      name: fluids_topped_up
       label: Fluids Topped Up
       hint: Which fluids were added?
       type: select_multiple

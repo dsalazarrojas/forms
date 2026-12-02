@@ -1,41 +1,35 @@
-# The Christenberry Group VIP Profile - Help Guide
+# The Christenberry Group VIP Profile — Help Guide
+
 ## Purpose
-This form is used to register as a VIP member of The Christenberry Group. It collects various information about you, including your contact details, job-related information, and personal data. Completing this form will help us tailor our communication and services to meet your specific needs.
+
+This profile registers you in The Christenberry Group's VIP program and tells us what you want out of your membership. It is completed by the member (or their assistant) once, and collects contact details, location, and the kinds of invitations and offers you care about. We use it to tailor event invitations, early access, and member-only offers — and to reach you the way you prefer.
 
 ## How To Complete This Form
-1. Fill in the required fields, marked with an asterisk (\*) or a bold font.
-2. Select the correct options from the drop-down menus.
-3. Make sure to review your submission before submitting it.
+
+1. Enter your name and email, then re-enter the email to confirm it.
+2. Add your phone number, employer, and location if you would like them on your profile.
+3. Pick the interests you want to hear about and choose a preferred contact method.
+4. Accept the VIP program terms and submit.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`First Name`, text, *): Enter your first name as it appears on your official documents (e.g., ID, passport, etc.). Ensure it matches your government-issued ID for verification purposes.
-* **Last Name** (`Last Name`, text, *): Enter your last name as it appears on your official documents (e.g., ID, passport, etc.). Ensure it matches your government-issued ID for verification purposes.
-* **Phone** (`Phone`, text, *): Enter your primary phone number for communication with us.
-* **Email** (`Email`, email, *): Enter your official email address (e.g., work or personal email). This will be used as the primary contact point.
-* **Verify Email** (`Verify Email`, email, ): This field requires you to re-enter your email address for verification purposes.
-* **Company** (`Company`, text, ): If you represent a company, enter your company name here.
-* **Job Title** (`Job Title`, text, ): Enter your job title within your company (e.g., CEO, Manager, etc.).
-* **Department** (`Department`, text, ): Enter the department you belong to within your company (e.g., Sales, Marketing, etc.).
-* **Location** (`Location`, text, ): Enter your current location (e.g., city, state, country).
-* **Job Function** (`Job Function`, text, ): Enter a brief description of your job function or role.
-* **Job Type** (`Job Type`, select_one, ): Select the type of job you hold (CE0, Sales, Marketing, etc.).
-* **Job Category** (`Job Category`, select_multiple, ): Select all job categories that apply to your role (Software Development, Sales, Marketing, etc.).
-* **Job Level** (`Job Level`, select_one, ): Select your job level (Junior, Senior, Manager, etc.).
-* **Job Level 2** (`Job Level 2`, select_multiple, ): Select all job levels that apply to your role (Junior, Senior, Manager, etc.).
-* **Job Family** (`Job Family`, select_multiple, ): Select all job families that apply to your role (Software Development, Sales, Marketing, etc.).
-* **Job Family 2** (`Job Family 2`, select_multiple, ): Select all job families that apply to your role (Software Development, Sales, Marketing, etc.).
-* **Job Family 3** (`Job Family 3`, select_multiple, ): Select all job families that apply to your role (Software Development, Sales, Marketing, etc.).
-* **Job Family 4** (`Job Family 4`, select_multiple, ): Select all job families that apply to your role (Software Development, Sales, Marketing, etc.).
-* **Date of Birth** (`Date of Birth`, date, ): Enter your date of birth in the format `YYYY-MM-DD`.
-* **Date of Hire** (`Date of Hire`, date, ): Enter the date you started your current job.
-* **Time of Hire** (`Time of Hire`, time, ): Enter the time you started your current job (HH:MM AM/PM).
-* **Years of Service** (`Years of Service`, number, ): Enter the number of years you have been serving your current company.
-* **Years of Experience** (`Years of Experience`, number, ): Enter the number of years you have in your profession.
-* **Years in Role** (`Years in Role`, number, ): Enter the number of years you have been in your current role.
-* **Years Employed** (`Years Employed`, number, ): Enter the number of years you have been employed overall.
+* **First Name** (`first_name`, `text`, **required**): Your first name as you would like it to appear on your VIP profile.
+* **Last Name** (`last_name`, `text`, **required**): Your last name as you would like it to appear on your VIP profile.
+* **Email Address** (`email`, `email`, **required**): Your main email address. Invitations and member updates go here.
+* **Confirm Email Address** (`email_confirmation`, `email`, **required**): Re-enter the same address to catch typos before invitations go out.
+* **Mobile Phone Number** (`phone`, `text`, **optional**): Only used for time-sensitive notices such as same-day event changes. Leave blank if you prefer email only.
+* **Company Or Organization** (`company`, `text`, **optional**): Your employer, if you want it included on your profile.
+* **Job Title** (`job_title`, `text`, **optional**): Your role, where relevant to the events and offers we extend.
+* **City And State Or Region** (`location`, `text`, **optional**): Where you are based, so invitations are local to you.
+* **Date Of Birth** (`date_of_birth`, `date`, **optional**): Used only for birthday greetings and planning age-restricted events. Entirely optional.
+* **What Interests You Most** (`vip_interests`, `select_multiple`, **optional**): Choose any of exclusive events, early access to new releases, member-only discounts, networking opportunities, or behind-the-scenes updates. Pick everything that appeals; this shapes what we send you.
+* **Preferred Contact Method** (`preferred_contact`, `select_one`, **optional**): Whether we should reach you first by email, phone call, text message, or postal mail.
+* **VIP Program Terms** (`terms_acceptance`, `select_one`, **required**): You must accept the current VIP program terms and privacy policy for your profile to be activated. Selecting "I do not accept" stops activation.
 
-## Tips
-- Please ensure your submission is accurate and truthful.
-- If you are unsure about any field, contact us for assistance.
-- If you submit duplicate or incorrect information, it may cause delays or affect our communication with you.
+## Before publishing
+
+* Link the actual VIP program terms and privacy policy documents next to the acceptance field so members can read what they are accepting, and version them so you know which terms each member accepted.
+* State clearly in the program materials what VIP status actually entitles members to — this form collects preferences but does not itself guarantee any benefit, discount, or invitation.
+* Confirm your mailing/texting provider honors the preferred-contact choice, and that unsubscribing from marketing does not deactivate the membership.
+* Date of birth is sensitive: restrict who on staff can view it, and delete it if you decide not to run birthday or age-gated programming.
+* If assistants commonly complete profiles on behalf of members, note whether third-party submission is permitted under your privacy policy.

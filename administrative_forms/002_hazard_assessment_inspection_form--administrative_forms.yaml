@@ -1,71 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: hazard_assessment_inspection_form
+    title: Hazard Assessment Inspection Form
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
-      type: text
+      label: Hazard Assessment Inspection
+      hint: Document hazards and risks found in the workplace and the measures in place or planned to control them.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
       name: assessment_type
       label: Assessment Type
-      hint: null
+      hint: The kind of assessment you are recording.
       type: select_one
       options:
       - Hazard
       - Risk
       - Other
-      required: false
+      required: true
     - id: 3
       name: assessment_date
       label: Assessment Date
-      hint: null
+      hint: The date the inspection was carried out.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: assessor_name
       label: Assessor Name
-      hint: null
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: assessor_phone
       label: Assessor Phone
-      hint: null
+      hint: Optional. Phone number where you can be reached.
       type: text
       options: []
       required: false
     - id: 6
       name: assessor_title
       label: Assessor Title
-      hint: null
+      hint: Optional. Your job title or position.
       type: text
       options: []
       required: false
     - id: 7
       name: assessor_email
       label: Assessor Email
-      hint: null
+      hint: Optional. Email address for follow-up questions.
       type: email
       options: []
       required: false
     - id: 8
       name: assessor_organization
       label: Assessor Organisation
-      hint: null
+      hint: Optional. The company or organization you represent.
       type: text
       options: []
       required: false
     - id: 9
       name: workplace
       label: Workplace
-      hint: null
+      hint: Select the workplace areas where the hazard was observed.
       type: select_multiple
       options:
       - General Office
@@ -73,11 +73,11 @@ inputSchema:
       - Warehouse
       - Laboratory
       - Other
-      required: false
+      required: true
     - id: 10
       name: risk_category
       label: Risk Category
-      hint: null
+      hint: Select all categories that apply to the hazard.
       type: select_multiple
       options:
       - Electrical
@@ -85,119 +85,105 @@ inputSchema:
       - Fire
       - Heat/Flame
       - Other
-      required: false
+      required: true
     - id: 11
       name: risk_level
       label: Risk Level
-      hint: null
+      hint: Overall severity of the hazard.
       type: select_one
       options:
       - Low
       - Medium
       - High
-      required: false
+      required: true
     - id: 12
       name: risk_description
       label: Risk Description
-      hint: null
+      hint: What the hazard is, where it is, and how someone could be harmed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
       name: prevention_control_measures
       label: Prevention and Control Measures
-      hint: Please describe all prevention and control measures taken or recommended.
+      hint: Describe existing or recommended measures to reduce the hazard.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: corrective_action_plan
       label: Corrective Action Plan
-      hint: null
+      hint: Optional. Describe the actions planned or taken to fix the hazard.
       type: text
       options: []
       required: false
     - id: 15
       name: prevention_control_measures_completed
       label: Prevention and Control Measures Completed
-      hint: Please describe all prevention and control measures completed.
+      hint: Optional. Describe control measures that have already been completed.
       type: text
       options: []
       required: false
     - id: 16
       name: follow_up_date
-      label: Follow Up Date
-      hint: null
+      label: Follow-up Date
+      hint: Optional. When the hazard will be re-checked.
       type: date
       options: []
       required: false
     - id: 17
       name: follow_up_action_plan
       label: Follow-up Action Plan
-      hint: null
+      hint: Optional. Describe planned follow-up actions.
       type: text
       options: []
       required: false
     - id: 18
       name: follow_up
-      label: Follow-up
-      hint: null
+      label: Follow-up Notes
+      hint: Optional. Notes from the follow-up visit.
       type: text
       options: []
       required: false
     - id: 19
       name: assessor_comments
       label: Assessor Comments
-      hint: null
+      hint: Optional. Any further comments or concerns.
       type: text
       options: []
       required: false
     - id: 20
       name: workplace_address
       label: Workplace Address
-      hint: null
+      hint: Street address of the workplace being inspected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 21
       name: workplace_location
       label: Workplace Location
-      hint: null
+      hint: Optional. Room, floor, or area within the workplace.
       type: text
       options: []
       required: false
     - id: 22
       name: workplace_notes
       label: Workplace Notes
-      hint: null
+      hint: Optional. Any additional notes about the workplace.
       type: text
       options: []
       required: false
     - id: 23
       name: assessor_signature
       label: Assessor Signature
-      hint: null
+      hint: Type your full name to confirm the information is accurate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 24
       name: assessor_date
       label: Assessor Date
-      hint: null
+      hint: The date you sign the assessment.
       type: date
       options: []
-      required: false
-    - id: 25
-      name: assessor_title
-      label: Assessor Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: risk_description_2
-      label: Risk Description 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

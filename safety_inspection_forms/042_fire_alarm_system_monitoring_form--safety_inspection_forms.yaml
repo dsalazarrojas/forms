@@ -4,194 +4,174 @@ inputSchema:
     title: Fire Alarm System Monitoring Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: facility_name
       label: Facility Name
-      hint: null
+      hint: Enter the name of the building or site where the fire alarm system is installed.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: monitoring_system
+      label: Monitoring System
+      hint: Enter the make or model of the alarm monitoring panel or service used.
       type: text
       options: []
       required: false
     - id: 3
-      name: monitoring_system
-      label: Monitoring System
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: alarm_location
       label: Alarm Location
-      hint: null
+      hint: Enter the building, floor, and room or area where the alarm device is mounted.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: zone_description
+      label: Zone Description
+      hint: Describe the zone the alarm covers, such as a wing, floor, or group of rooms.
       type: text
       options: []
       required: false
     - id: 5
-      name: zone_description
-      label: Zone Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: alarm_type
       label: Alarm Type
-      hint: null
+      hint: Select the type of alarm device being monitored.
+      type: select_one
+      options:
+      - Smoke Detector
+      - Heat Detector
+      - Manual Pull Station
+      - Carbon Monoxide Detector
+      - Other
+      required: true
+    - id: 6
+      name: alarm_location_coordinates
+      label: Alarm Location Coordinates
+      hint: Enter the map or grid coordinates for the alarm location, if available.
       type: text
       options: []
       required: false
     - id: 7
-      name: alarm_location_coordinates
-      label: Alarm Location Coordinates
-      hint: null
+      name: alarm_description
+      label: Alarm Description
+      hint: Add notes about the alarm's function or any issues observed.
       type: text
       options: []
       required: false
     - id: 8
-      name: alarm_description
-      label: Alarm Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: last_test_date
       label: Last Test Date
-      hint: null
+      hint: Enter the date the system was last tested.
       type: date
       options: []
       required: false
-    - id: 10
+    - id: 9
       name: last_test_result
       label: Last Test Result
-      hint: null
+      hint: Select whether the system passed its most recent test.
       type: select_one
       options:
       - Working
       - Not Working
-      required: false
-    - id: 11
+      required: true
+    - id: 10
       name: next_test_date
       label: Next Test Date
-      hint: null
+      hint: Enter the date the next test is scheduled.
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: last_inspection_date
+      label: Last Inspection Date
+      hint: Enter the date of the most recent professional inspection.
       type: date
       options: []
       required: false
     - id: 12
-      name: last_inspection_date
-      label: Last Inspection Date
-      hint: null
+      name: next_inspection_date
+      label: Next Inspection Date
+      hint: Enter the date of the next scheduled inspection.
       type: date
       options: []
       required: false
     - id: 13
-      name: next_inspection_date
-      label: Next Inspection Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
       name: fire_alarm_system_certificate
       label: Fire Alarm System Certificate
-      hint: null
+      hint: Select whether the fire alarm system currently holds a valid certificate.
+      type: select_one
+      options:
+      - Certified
+      - Not Certified
+      required: false
+    - id: 14
+      name: fire_inspection_certificate
+      label: Fire Inspection Certificate
+      hint: Select whether the facility holds a valid fire inspection certificate.
       type: select_one
       options:
       - Certified
       - Not Certified
       required: false
     - id: 15
-      name: fire_inspection_certificate
-      label: Fire Inspection Certificate
-      hint: null
-      type: select_one
-      options:
-      - Certified
-      - Not Certified
-      required: false
-    - id: 16
-      name: fire_alarm_system_certificate
-      label: Fire Alarm System Certificate
-      hint: null
-      type: select_one
-      options:
-      - Certified
-      - Not Certified
-      required: false
-    - id: 17
-      name: fire_inspection_certificate
-      label: Fire Inspection Certificate
-      hint: null
-      type: select_one
-      options:
-      - Certified
-      - Not Certified
-      required: false
-    - id: 18
       name: comments
       label: Comments
-      hint: null
+      hint: Add any additional notes about the alarm system or monitoring status.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: signature
+      label: Signature
+      hint: Enter the full name of the person completing this form.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: reviewer_signature
+      label: Reviewer Signature
+      hint: Enter the full name of the reviewer who verified this form.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Enter the reviewer's name.
       type: text
       options: []
       required: false
     - id: 19
-      name: signature
-      label: Signature
-      hint: null
+      name: reviewer_title
+      label: Reviewer Title
+      hint: Enter the reviewer's job title or role.
       type: text
       options: []
       required: false
     - id: 20
-      name: reviewer_signature
-      label: Reviewer Signature
-      hint: null
-      type: text
+      name: reviewer_email
+      label: Reviewer Email
+      hint: Enter the reviewer's email address.
+      type: email
       options: []
       required: false
     - id: 21
-      name: reviewer_name
-      label: Reviewer Name
-      hint: null
+      name: reviewer_phone
+      label: Reviewer Phone
+      hint: Enter the reviewer's phone number.
       type: text
       options: []
       required: false
     - id: 22
-      name: reviewer_title
-      label: Reviewer Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: reviewer_email
-      label: Reviewer Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: reviewer_phone
-      label: Reviewer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: reviewer_date
       label: Reviewer Date
-      hint: null
+      hint: Enter the date the review was completed.
       type: date
       options: []
       required: false
-    - id: 26
+    - id: 23
       name: reviewer_time
       label: Reviewer Time
-      hint: null
+      hint: Enter the time the review was completed.
       type: time
       options: []
       required: false

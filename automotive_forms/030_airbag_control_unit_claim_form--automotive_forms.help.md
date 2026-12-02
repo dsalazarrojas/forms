@@ -1,16 +1,8 @@
-<thinking>
-
-This help guide will cover the Airbag Control Unit Claim Form, ensuring users understand its purpose, how to complete it, and what each field means.
-
-This form is used for individuals to report incidents involving airbag control units in vehicles. It's essential to accurately and completely fill out the form to help us assess and address the issue.
-
-Before proceeding, ensure you're reporting an incident that occurred on or after [insert date]. If you've already submitted a claim, this form is not intended for repeat submissions.
-
-**Airbag Control Unit Claim Form - Help Guide**
-
+# Airbag Control Unit Claim Form - Help Guide
 ## Purpose
+This form is for vehicle owners and drivers to report incidents involving a vehicle's airbag control unit (ACU), such as a failure to deploy, an unintended deployment, or a system malfunction. Manufacturer and repair-shop staff use the responses to assess the reported problem and determine how to proceed. It collects claimant contact details, vehicle and incident information, any symptoms or diagnostic codes observed, and the outcome the claimant is seeking.
 
-The Airbag Control Unit Claim Form is designed to gather information about incidents involving airbag control units in vehicles. This form helps us understand the incident's details, allowing us to assess the issue and provide the best possible resolution.
+This form is for reporting an incident once. If you have already submitted a claim, do not submit a duplicate; use the reference number from your original submission instead.
 
 ## How To Complete This Form
 
@@ -75,3 +67,11 @@ The Airbag Control Unit Claim Form is designed to gather information about incid
 * If you're unsure about any field, contact us for clarification.
 
 This guide should provide you with a clear understanding of the Airbag Control Unit Claim Form. If you have any further questions, please don't hesitate to reach out.
+
+## Before publishing
+
+- State clearly that submitting this form is a report, not a claim decision or a recall filing; it does not by itself create a warranty claim, insurance claim, or legal record.
+- Do not imply that the report confirms an airbag defect or that any replacement, repair, or refund is approved — outcomes are decided after review.
+- If you publish this form to collect recall-related or injury-related reports, route those submissions to the appropriate team and note that medical injuries should be evaluated by a health professional.
+- Point claimants to the vehicle manufacturer's recall and technical-service-bulletin resources so they can check whether their vehicle is already covered.
+- Handle injury-related submissions with care. If a claimant reports injuries, route the record to the appropriate safety team, keep supporting medical records confidential, and encourage the claimant to have injuries evaluated by a health professional. For safety-related issues, follow any applicable recall-reporting obligations in your jurisdiction.

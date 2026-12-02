@@ -4,234 +4,168 @@ inputSchema:
     title: STEM Aptitude Quiz
     pages:
     - id: 1
-      name: introduction
-      label: What is stem
-      hint: null
+      name: respondent_name
+      label: Your Name
+      hint: Optional. Enter your name if you would like the results attached to your profile.
       type: text
       options: []
       required: false
     - id: 2
-      name: question1
-      label: How many years did you study stem in school?
-      hint: null
-      type: number
+      name: respondent_email
+      label: Email Address
+      hint: Optional. Enter an email if you would like your quiz results sent to you.
+      type: email
       options: []
       required: false
     - id: 3
-      name: question2
-      label: What is your current stem field of study
-      hint: null
+      name: age_group
+      label: Age Group
+      hint: Select the age range that includes you.
       type: select_one
       options:
-      - Computer Science
-      - Engineering
-      - Math
-      - Physics
+      - Under 18
+      - 18 to 24
+      - 25 to 34
+      - 35 to 44
+      - 45 and older
       required: false
     - id: 4
-      name: question3
-      label: How many years do you have of work experience in stem related field?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: question4
-      label: What is your current work role in stem field?
-      hint: null
-      type: select_multiple
-      options:
-      - Software Developer
-      - Data Scientist
-      - Mathematician
-      - Physicist
-      required: false
-    - id: 6
-      name: question5
-      label: What is your highest level of education in stem related field?
-      hint: null
+      name: current_status
+      label: Current Status
+      hint: Select the option that best describes your situation right now.
       type: select_one
       options:
-      - High School Diploma
-      - Bachelor's Degree
-      - Master's Degree
-      - Ph.D.
-      required: false
+      - High school student
+      - College student
+      - Working professional
+      - Career changer
+      - Retired or other
+      required: true
+    - id: 5
+      name: math_comfort
+      label: How Comfortable Are You With Mathematics?
+      hint: Think about working with numbers, equations, or statistics in daily life.
+      type: select_one
+      options:
+      - Very comfortable
+      - Somewhat comfortable
+      - Neutral
+      - Somewhat uncomfortable
+      - Very uncomfortable
+      required: true
+    - id: 6
+      name: problem_solving_interest
+      label: Do You Enjoy Solving Technical Problems?
+      hint: Consider puzzles, logic problems, troubleshooting, or figuring out how things work.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 7
-      name: question6
-      label: How many years of experience do you have with programming languages?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: tinkering_frequency
+      label: How Often Do You Build or Tinker?
+      hint: Include building models, electronics projects, coding challenges, or repairing things.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
+      - Never
+      required: true
     - id: 8
-      name: question7
-      label: What programming languages do you use in your current job?
-      hint: null
+      name: favorite_subjects
+      label: Which Subjects Did or Do You Enjoy Most?
+      hint: Select all that apply, based on your school or college experience.
       type: select_multiple
       options:
-      - Python
-      - Java
-      - C++
-      - JavaScript
+      - Mathematics
+      - Physics
+      - Chemistry
+      - Biology
+      - Computer science
+      - Engineering or technology
       required: false
     - id: 9
-      name: question8
-      label: How many hours do you spend per week working on stem related projects?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: stem_experience
+      label: How Many Years of STEM Experience Do You Have?
+      hint: Count study, work, or self-directed projects in any science, technology, engineering, or math field.
+      type: select_one
+      options:
+      - None
+      - Under 1 year
+      - 1 to 3 years
+      - 4 to 7 years
+      - 8 or more years
+      required: true
     - id: 10
-      name: question9
-      label: How often do you take breaks?
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: data_comfort
+      label: How Comfortable Are You Interpreting Data?
+      hint: Consider reading charts, graphs, tables, or spreadsheets.
+      type: select_one
+      options:
+      - Very comfortable
+      - Somewhat comfortable
+      - Neutral
+      - Somewhat uncomfortable
+      - Very uncomfortable
+      required: true
     - id: 11
-      name: question10
-      label: What days of the week do you work?
-      hint: null
+      name: stem_career_interest
+      label: Which STEM Areas Interest You Most?
+      hint: Select all that you would consider studying or working in.
       type: select_multiple
       options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      - Thursday
-      - Friday
+      - Software development
+      - Data science
+      - Engineering
+      - Life sciences
+      - Physical sciences
+      - Mathematics
+      - Robotics or artificial intelligence
       required: false
     - id: 12
-      name: question11
-      label: What time of day do you usually start work?
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: hands_on_preference
+      label: Do You Prefer Hands-On Work or Desk Work?
+      hint: Think about whether you enjoy building and prototyping versus analysis and writing.
+      type: select_one
+      options:
+      - Strongly hands-on
+      - Somewhat hands-on
+      - Neutral
+      - Prefer desk work
+      required: true
     - id: 13
-      name: question12
-      label: What time of day do you usually end work?
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: persistence
+      label: How Persistent Are You With Difficult Problems?
+      hint: When you are stuck on a technical problem, how often do you keep working at it on your own?
+      type: select_one
+      options:
+      - Very persistent
+      - Somewhat persistent
+      - Neutral
+      - Give up quickly
+      required: true
     - id: 14
-      name: question13
-      label: How many hours do you usually work in a day?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: weekly_study_time
+      label: How Many Hours Per Week Could You Spend Learning?
+      hint: Estimate the time you could realistically dedicate to studying a STEM topic.
+      type: select_one
+      options:
+      - None
+      - 1 to 3 hours
+      - 4 to 7 hours
+      - 8 to 12 hours
+      - More than 12 hours
+      required: true
     - id: 15
-      name: question15
-      label: What is your current level of proficiency with Microsoft Excel?
-      hint: null
-      type: select_one
-      options:
-      - Basic
-      - Intermediate
-      - Advanced
-      - Expert
-      required: false
-    - id: 16
-      name: question16
-      label: What kind of work do you usually do in your current job?
-      hint: null
-      type: select_multiple
-      options:
-      - Development
-      - Analysis
-      - Engineering
-      - Scientific Research
-      required: false
-    - id: 17
-      name: question17
-      label: How often do you work with team members?
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Rarely
-      required: false
-    - id: 18
-      name: question18
-      label: What is your current salary range?
-      hint: null
-      type: select_one
-      options:
-      - $20,000 - $30,000
-      - $30,000 - $40,000
-      - $40,000 - $50,000
-      - $50,000 - $60,000
-      - $60,000 - $70,000
-      required: false
-    - id: 19
-      name: question19
-      label: What is your level of experience with SQL?
-      hint: null
-      type: select_one
-      options:
-      - Basic
-      - Intermediate
-      - Advanced
-      - Expert
-      required: false
-    - id: 20
-      name: question20
-      label: What kind of data do you usually analyze?
-      hint: null
-      type: select_multiple
-      options:
-      - Numerical Data
-      - Categorical Data
-      - Text Data
-      required: false
-    - id: 21
-      name: question21
-      label: How many years do you have experience with data visualization tools?
-      hint: null
-      type: number
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything about your background, goals, or motivation for taking this quiz.
+      type: text
       options: []
-      required: false
-    - id: 22
-      name: question22
-      label: What data visualization tool do you usually use?
-      hint: null
-      type: select_multiple
-      options:
-      - Tableau
-      - Power BI
-      - D3.js
-      - Matplotlib
-      required: false
-    - id: 23
-      name: question23
-      label: What is your highest level of education in a non-stem field?
-      hint: null
-      type: select_one
-      options:
-      - High School Diploma
-      - Bachelor's Degree
-      - Master's Degree
-      - Ph.D.
-      required: false
-    - id: 24
-      name: question24
-      label: How many hours do you spend per week on learning stem related courses?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: question25
-      label: How often do you participate in hackathons?
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Rarely
       required: false

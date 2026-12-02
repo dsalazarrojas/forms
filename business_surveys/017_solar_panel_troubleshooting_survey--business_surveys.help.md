@@ -1,23 +1,30 @@
-# solar-panel-troubleshooting-survey - Help Guide
+# Solar Panel Troubleshooting Survey - Help Guide
+
 ## Purpose
-The solar-panel-troubleshooting-survey form is designed to gather information from users about issues they are experiencing with their solar panels. This form will help our team identify and resolve problems, ensuring that your solar panel system runs smoothly and efficiently.
+This survey collects the details our support team needs to diagnose a solar panel problem remotely: what the system is doing, when it started, any error codes showing on equipment, and photos of the affected components. It is for system owners and site managers whose array underperforms, shows faults, or behaves unusually. A technician reviews each submission and follows up using your preferred contact method before any site visit is scheduled.
 
 ## How To Complete This Form
-1. Please fill out this form for each issue you are experiencing with your solar panel system.
-2. Provide a clear and concise description of the problem in the "issue-description" field.
-3. Attach photos of the issue by clicking on the "upload-photos" field.
-4. If applicable, provide your contact information (email, phone number, or other) in the "contact-info" field.
-5. Complete any other relevant fields as requested, such as describing the issue or providing additional information.
+1. Identify your system by name or site ID and describe what is going wrong, including any error messages.
+2. Add the start date, error codes from the inverter or monitoring app, and anything you already tried.
+3. Paste a link to photos and caption what each one shows - the inverter display is especially useful.
+4. Choose how you want to be contacted and include that contact detail plus the best times to reach you.
 
 ## Field-by-Field Explanation
-* **Troubleshooting Survey** (`solar_panel_troubleshooting_survey`): Please provide a brief description of the problem you are experiencing with your solar panel system.
-* **issue-description** (`issue-description`): Describe the issue you are experiencing with your solar panel system, including any error messages or symptoms you have noticed.
-* **photo-description** (`photo-description`): Attach photos of the issue to help our team better understand the problem.
-* **upload-photos** (`upload-photos`): Upload photos of the issue to provide our team with visual evidence.
-* **contact-info** (`contact-info`): If you are available and willing, provide your email address, phone number, or other contact information to allow us to follow up with you about your issue.
-* **email-address** (`email-address`): If you provided contact information, enter your email address here.
-* **phone-number** (`phone-number`): If you provided contact information, enter your phone number here.
-* **issue-report** (`issue-report`): Please provide any additional information about the issue you are experiencing.
-* **issue-report-2** (`issue-report-2`): If the issue is ongoing, please provide any additional information about the situation.
-* **issue-report-3** (`issue-report-3`): If the issue has been ongoing, please provide any additional information about the situation.
-* **submit-report** (`submit-report`): Click submit to send your report to our team. We will review and follow up with you as needed.
+
+* **System Name or Site ID** (`solar_panel_troubleshooting_survey`, text, required): The name or ID your system goes by - site address, installation reference, or monitoring account name.
+* **Describe the Issue** (`issue_description`, text, required): What is happening, when you first noticed it, and any error messages. Examples: output dropped after a storm, inverter beeping, panels not charging the battery.
+* **What Your Photos Show** (`photo_description`, text, optional): A short caption per photo so the reviewer knows which component they are looking at.
+* **Photo Link** (`photo_upload`, text, optional): A shareable URL to your photos on a cloud drive or album. Photograph only from safe, accessible positions.
+* **Preferred Contact Method** (`contact_info`, select_one, required): Email, phone, or another method - this is how the support team will follow up.
+* **Email Address** (`email_address`, email, optional): Needed if you chose email as your contact method.
+* **Phone Number** (`phone_number`, text, optional): Needed if you chose phone as your contact method.
+* **When Did the Issue Start?** (`issue_report`, date, optional): Approximate date it began, which helps correlate with weather events or recent work.
+* **Error Codes or Warning Lights** (`issue_report_2`, text, optional): Exact codes from the inverter, battery unit, or monitoring app - copy them character for character.
+* **Steps Already Tried** (`issue_report_3`, text, optional): What you attempted (restarting the inverter, checking breakers) and whether anything changed.
+* **Best Time to Contact** (`submit_report`, text, optional): Days and times that work for a call or site visit.
+
+## Before Publishing
+- Safety first: tell respondents not to climb roofs, open electrical enclosures, or touch wiring to gather information or photos for this form. Reading an inverter display from the ground is enough.
+- State clearly that this form is not an emergency channel. If anyone sees sparks, smoke, burning smells, or feels a shock, they should contact emergency services first, not submit a survey.
+- Make your actual response commitment explicit (for example "reviewed within two business days") and do not promise faster diagnosis than you can deliver.
+- Remote troubleshooting suggestions do not replace a licensed electrician or installer visit; say so wherever the form results are used to advise customers.

@@ -1,199 +1,142 @@
 inputSchema:
   type: object
   properties:
-    title: Derma Filler Consult Form
+    title: Dermal Filler Consultation Form
     pages:
     - id: 1
-      name: client_information
-      label: Client Information
-      hint: null
+      name: first_name
+      label: First name
+      hint: Your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: client_history
-      label: Client History
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 3
-      name: skin_condition
-      label: Skin Condition
-      hint: null
+      name: last_name
+      label: Last name
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: email
+      label: Email
+      hint: Your email address so the clinic can confirm your appointment.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: skin_condition_other
-      label: Other Skin Condition
-      hint: null
+      name: phone
+      label: Phone
+      hint: The best number to reach you at, if you prefer a call.
       type: text
       options: []
       required: false
     - id: 5
-      name: client_history
-      label: Client History
-      hint: null
-      type: note
+      name: date_of_birth
+      label: Date of birth
+      hint: Your date of birth, needed to assess your health history.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: client_history_other
-      label: Other Client History
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: consultation_goal
+      label: What is your main goal for this consultation?
+      hint: Choose the outcome you are hoping to discuss.
+      type: select_one
+      options:
+      - Soften lines and wrinkles
+      - Add volume to lips
+      - Restore facial volume
+      - Reshape the face
+      - General anti-aging
+      - Not sure yet
+      required: true
     - id: 7
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: previous_filler_treatment
+      label: Have you had dermal filler treatment before?
+      hint: Tell us about your prior experience with fillers, if any.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: previous_filler_details
+      label: Which areas and when?
+      hint: Optional. If you have had fillers before, list the areas and roughly when.
       type: text
       options: []
       required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
+      name: skin_concerns
+      label: Skin concerns you would like to discuss
+      hint: Optional. Describe anything you would like the practitioner to look at.
       type: text
       options: []
       required: false
     - id: 10
-      name: medical_info
-      label: Medical Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: medical_info_other
-      label: Other Medical Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: medical_conditions
-      label: Medical Conditions
-      hint: null
+      label: Do you have any of the following medical conditions?
+      hint: Select all that apply. This helps the practitioner assess your suitability.
       type: select_multiple
       options:
-      - High Blood Pressure
+      - High blood pressure
       - Diabetes
       - Asthma
+      - Autoimmune condition
+      - Blood clotting disorder
+      - Pregnancy or nursing
+      - None of these
       required: false
-    - id: 13
-      name: allergies
-      label: Allergies
-      hint: null
-      type: select_multiple
-      options:
-      - Penicillin
-      - Latex
-      - Codeine
-      required: false
-    - id: 14
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: medical_history_other
-      label: Other Medical History
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: surgical_history
-      label: Surgical History
-      hint: null
-      type: select_one
-      options:
-      - Heart Surgery
-      - Skin Surgery
-      - Knee Replacement
-      required: false
-    - id: 17
-      name: medical_surgical_other
-      label: Other Medical Surgical History
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: medical_history_note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
+    - id: 11
       name: medications
-      label: Medications
-      hint: null
+      label: Are you currently taking any of the following?
+      hint: Select all that apply. Some medications can affect treatment.
       type: select_multiple
       options:
       - Aspirin
+      - Blood thinners
       - Ibuprofen
       - Acetaminophen
+      - None of these
       required: false
-    - id: 20
-      name: medications_other
-      label: Other Medications
-      hint: null
+    - id: 12
+      name: allergies
+      label: Do you have any allergies?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Latex
+      - Lidocaine or local anesthetics
+      - Penicillin
+      - Other medications
+      - None known
       required: false
-    - id: 21
-      name: medications_note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: medical_conditions_note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: medications_note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: contact_note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
+    - id: 13
+      name: past_procedures
+      label: Have you had any of the following procedures?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - High Blood Pressure
-      - Diabetes
-      - Asthma
+      - Facial surgery
+      - Skin surgery
+      - Cosmetic injectable treatment
+      - Laser or skin treatment
+      - None of these
       required: false
+    - id: 14
+      name: medical_notes
+      label: Any other health information to share?
+      hint: Optional. Anything else the practitioner should know before the consultation.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: consent
+      label: May we review your health information for this consultation?
+      hint: Your answers will be seen only by our licensed practitioner.
+      type: select_one
+      options:
+      - I agree
+      - I do not agree
+      required: true

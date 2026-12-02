@@ -1,70 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: invoice_processing_authorization_consent_form
+    title: Invoice Processing Authorization and Consent Form
     pages:
     - id: 1
-      name: business_name
-      label: Business Name
-      hint: null
+      name: client_business_name
+      label: Client Business or Organization Name
+      hint: Enter the legal name of the business requesting the authorization
       type: text
       options: []
       required: true
     - id: 2
-      name: authorized_business_name
-      label: Authorized Business Name
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: client_contact_name
+      label: Client Contact Name
+      hint: Enter the name of the person authorized to sign on behalf of the client
+      type: text
+      options: []
       required: true
     - id: 3
-      name: authorized_business_address
-      label: Authorized Business Address
-      hint: null
+      name: authorized_processor_name
+      label: Authorized Invoice Processor Name
+      hint: Enter the name of the person or company authorized to process invoices
       type: text
       options: []
       required: true
     - id: 4
-      name: authorized_business_phone
-      label: Authorized Business Phone
-      hint: null
+      name: authorized_processor_address
+      label: Authorized Processor Address
+      hint: Enter the full business address of the authorized processor
       type: text
       options: []
       required: true
     - id: 5
-      name: authorized_business_email
-      label: Authorized Business Email
-      hint: null
+      name: authorized_processor_phone
+      label: Authorized Processor Phone
+      hint: Enter the phone number for the authorized processor
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: authorized_processor_email
+      label: Authorized Processor Email
+      hint: Enter the email address for the authorized processor
       type: email
       options: []
       required: true
-    - id: 6
-      name: invoice_frequency
-      label: Invoice Frequency
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 7
-      name: invoice_amount
-      label: Invoice Amount
-      hint: null
-      type: number
-      options: []
+      name: invoice_frequency
+      label: Invoice Processing Frequency
+      hint: Select how often invoices should be processed
+      type: select_one
+      options:
+      - Weekly
+      - Biweekly
+      - Monthly
+      - Quarterly
+      - As needed
       required: true
     - id: 8
-      name: authorized_business_notes
-      label: Authorized Business Notes
-      hint: null
-      type: note
+      name: invoice_amount_limit
+      label: Maximum Invoice Amount Authorized
+      hint: Enter the maximum dollar amount the processor may handle per invoice
+      type: number
       options: []
       required: false
     - id: 9
-      name: client_notes
-      label: Client Notes
-      hint: null
-      type: note
+      name: authorization_scope
+      label: Scope of Authorization
+      hint: Describe what the processor is authorized to do — submit, approve, or pay invoices
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: authorization_effective_date
+      label: Authorization Effective Date
+      hint: Select the date this authorization takes effect
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: authorization_end_date
+      label: Authorization End Date
+      hint: Select an end date or leave blank for ongoing authorization
+      type: date
       options: []
       required: false
+    - id: 12
+      name: consent_acknowledgment
+      label: Consent Acknowledgment
+      hint: Confirm you understand and authorize invoice processing as described above
+      type: select_one
+      options:
+      - I authorize invoice processing as described above
+      - I do not authorize at this time
+      required: true
+    - id: 13
+      name: signature_name
+      label: Authorized Signature (Type Full Name)
+      hint: Type your full legal name as your signature
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: signature_date
+      label: Signature Date
+      hint: Enter the date you are signing this authorization
+      type: date
+      options: []
+      required: true

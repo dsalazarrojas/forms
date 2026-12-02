@@ -1,191 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: hvac_preventive_maintenance_form
+    title: HVAC Preventive Maintenance Form
     pages:
     - id: 1
-      name: system_name
-      label: system_name
-      hint: null
+      name: technician_name
+      label: Technician Name
+      hint: Name of the technician performing the maintenance.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: maintenance_interval
-      label: maintenance_interval
-      hint: null
+      name: maintenance_date
+      label: Maintenance Date
+      hint: The date the maintenance work is performed.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: maintenance_time
+      label: Start Time
+      hint: The time the maintenance work began.
+      type: time
+      options: []
+      required: true
+    - id: 4
+      name: unit_location
+      label: Unit Location
+      hint: Building or room where the HVAC unit is installed, such as Roof, Unit 3.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: equipment_list
-      label: equipment_list
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 5
+      name: unit_id
+      label: Unit ID or Tag
+      hint: The equipment identifier from the asset tag, if one exists.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: maintenance_type
+      label: Maintenance Type
+      hint: What kind of maintenance is being performed?
+      type: select_one
+      options:
+      - Scheduled preventive
+      - Corrective repair
+      - Inspection only
+      - Seasonal start-up
+      - Seasonal shut-down
+      required: true
+    - id: 7
+      name: filter_replaced
+      label: Air Filter Replaced
+      hint: Whether a new filter was installed during this visit.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 4
-      name: maintenance_type
-      label: maintenance_type
-      hint: null
-      type: select_one
-      options:
-      - Planned
-      - Preventive
-      - Corrective
-      required: false
-    - id: 5
-      name: next_maintenance_date
-      label: next_maintenance_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: technician_name
-      label: technician_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: system_status
-      label: system_status
-      hint: null
+      name: coils_cleaned
+      label: Coils Cleaned
+      hint: Whether the evaporator and condenser coils were cleaned.
       type: select_one
       options:
-      - Operating
-      - Shut down
-      - Under maintenance
-      - Off line
-      - Out of order
-      - Other
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: condensate_drain_checked
+      label: Condensate Drain Checked
+      hint: Whether the condensate drain line was inspected and cleared.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 10
-      name: temperature_reading
-      label: temperature_reading
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: electrical_connections_checked
+      label: Electrical Connections Checked
+      hint: Whether wiring and connections were inspected for looseness or wear.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: humidity_reading
-      label: humidity_reading
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: system_status
+      label: System Status After Maintenance
+      hint: The condition of the system when you finished.
+      type: select_one
+      options:
+      - Operating normally
+      - Operating with deficiencies
+      - Shut down
+      - Out of order
+      required: true
     - id: 12
-      name: voltage_reading
-      label: voltage_reading
-      hint: null
+      name: supply_temperature
+      label: Supply Air Temperature
+      hint: Optional. Measured supply air temperature in degrees Fahrenheit.
       type: number
       options: []
       required: false
     - id: 13
-      name: amperage_reading
-      label: amperage_reading
-      hint: null
+      name: return_temperature
+      label: Return Air Temperature
+      hint: Optional. Measured return air temperature in degrees Fahrenheit.
       type: number
       options: []
       required: false
     - id: 14
-      name: pressure_reading
-      label: pressure_reading
-      hint: null
+      name: refrigerant_pressure
+      label: Refrigerant Pressure
+      hint: Optional. Record the system pressure reading, with the gauge used noted in comments.
       type: number
       options: []
       required: false
     - id: 15
-      name: water_level_reading
-      label: water_level_reading
-      hint: null
-      type: number
+      name: next_maintenance_due
+      label: Next Maintenance Due Date
+      hint: When the next scheduled maintenance visit should occur.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 16
-      name: other_reading
-      label: other_reading
-      hint: null
+      name: parts_and_services
+      label: Parts and Services Used
+      hint: Optional. List parts installed or services performed, such as belt replacement.
       type: text
       options: []
       required: false
     - id: 17
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: equipment_notes
-      label: equipment_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: temperature_reading2
-      label: temperature_reading2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: humidity_reading2
-      label: humidity_reading2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: assigned_tool2
-      label: assigned_tool2
-      hint: null
+      name: findings_notes
+      label: Findings and Notes
+      hint: Optional. Describe any issues found, repairs made, or follow-up needed.
       type: text
       options: []
       required: false

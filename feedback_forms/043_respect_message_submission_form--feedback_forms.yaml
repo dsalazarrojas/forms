@@ -1,217 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: respect_message_submission_form
+    title: Respect Message Submission Form
     pages:
     - id: 1
-      name: message
-      label: Message
-      hint: null
-      type: text
-      options: []
+      name: message_type
+      label: Message Type
+      hint: Select what kind of message you are submitting.
+      type: select_one
+      options:
+      - Recognition
+      - Feedback
+      - Concern
+      - Suggestion
       required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
+      name: recipient
+      label: Message Recipient
+      hint: Select who your message is directed to.
+      type: select_one
+      options:
+      - Individual
+      - Team
+      - Department
+      - Other
+      required: true
+    - id: 3
+      name: recipient_name
+      label: Recipient Name or Department
+      hint: If your message is for a specific person, team, or department, enter its name here.
       type: text
       options: []
       required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
+    - id: 4
+      name: subject
+      label: Subject
+      hint: Briefly describe what your message is about.
+      type: text
       options: []
       required: true
-    - id: 4
-      name: recognition
-      label: Recognition
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 5
-      name: feedback
-      label: Feedback
-      hint: null
+      name: message
+      label: Your Message
+      hint: Write your message in full. Be specific so the recipient can understand the situation.
       type: text
       options: []
       required: true
     - id: 6
-      name: message_type
-      label: Type of Message
-      hint: null
-      type: select_one
-      options:
-      - Message
-      - Recognition
-      - Feedback
-      required: true
-    - id: 7
-      name: message_for
-      label: Message For
-      hint: null
-      type: select_multiple
-      options:
-      - Team
-      - Department
-      - Individual
-      required: true
-    - id: 8
-      name: submit
-      label: Submit
-      hint: null
-      type: select_one
-      options:
-      - Submit
-      - Other
-      required: true
-    - id: 9
-      name: message_details
-      label: Message Details
-      hint: null
+      name: details
+      label: Additional Details
+      hint: Provide any extra context, examples, or background for your message.
       type: text
       options: []
       required: false
+    - id: 7
+      name: follow_up_requested
+      label: Follow-Up Requested
+      hint: Tell us whether you would like someone to follow up with you about your message.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: contact_method
+      label: Preferred Contact Method
+      hint: Select how you would prefer to be contacted if a follow-up is needed.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - In person
+      - No contact, thanks
+      required: false
+    - id: 9
+      name: email
+      label: Email Address
+      hint: Enter your email if you would like a reply or follow-up.
+      type: email
+      options: []
+      required: false
     - id: 10
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: name
+      label: Your Name
+      hint: Enter your name if you would like to be identified with your message.
       type: text
       options: []
       required: false
     - id: 11
-      name: follow_up
-      label: Follow Up
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 12
-      name: message_type_2
-      label: Type of Message 2
-      hint: null
+      name: submit_anonymously
+      label: Submit Anonymously
+      hint: Choose whether you want your identity kept private.
       type: select_one
       options:
-      - Message
-      - Recognition
-      - Feedback
-      required: false
-    - id: 13
-      name: message_type_3
-      label: Type of Message 3
-      hint: null
-      type: select_one
-      options:
-      - Message
-      - Recognition
-      - Feedback
-      required: false
-    - id: 14
-      name: message_type_4
-      label: Type of Message 4
-      hint: null
-      type: select_one
-      options:
-      - Message
-      - Recognition
-      - Feedback
-      required: false
-    - id: 15
-      name: message_type_5
-      label: Type of Message 5
-      hint: null
-      type: select_one
-      options:
-      - Message
-      - Recognition
-      - Feedback
-      required: false
-    - id: 16
-      name: message_type_6
-      label: Type of Message 6
-      hint: null
-      type: select_one
-      options:
-      - Message
-      - Recognition
-      - Feedback
-      required: false
-    - id: 17
-      name: message_type_7
-      label: Type of Message 7
-      hint: null
-      type: select_one
-      options:
-      - Message
-      - Recognition
-      - Feedback
-      required: false
-    - id: 18
-      name: message_type_8
-      label: Type of Message 8
-      hint: null
-      type: select_one
-      options:
-      - Message
-      - Recognition
-      - Feedback
-      required: false
-    - id: 19
-      name: message_type_9
-      label: Type of Message 9
-      hint: null
-      type: select_one
-      options:
-      - Message
-      - Recognition
-      - Feedback
-      required: false
-    - id: 20
-      name: message_type_10
-      label: Type of Message 10
-      hint: null
-      type: select_one
-      options:
-      - Message
-      - Recognition
-      - Feedback
-      required: false
-    - id: 21
-      name: message_details_2
-      label: Message Details 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: message_details_3
-      label: Message Details 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: message_details_4
-      label: Message Details 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: message_details_5
-      label: Message Details 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
+      - 'Yes, keep my identity private'
+      - 'No, I am okay being identified'
       required: true

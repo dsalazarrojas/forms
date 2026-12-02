@@ -1,118 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: healthcare-training-registration-form
+    title: Healthcare Training Registration Form
     pages:
     - id: 1
-      name: participant_information
-      label: participant information
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Enter your full name as it should appear on the registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: payment_details
-      label: payment details
-      hint: null
+      name: email
+      label: Email Address
+      hint: Enter an email address where the training coordinator can send you confirmations.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number where the training coordinator can reach you.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: training_program
-      label: training program
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 4
-      name: participant_agreement
-      label: participant agreement
-      hint: null
-      type: note
+      name: participant_address
+      label: Participant Address
+      hint: Enter your mailing address, if the training organization needs it.
+      type: text
       options: []
       required: false
     - id: 5
-      name: participant_agreement
-      label: participant agreement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: contact_person
-      label: contact person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: phone_number
-      label: phone number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: program_date
-      label: program date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: program_time
-      label: program time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: participant_type
-      label: participant type
-      hint: null
+      name: training_program
+      label: Enrolled in the Training Program
+      hint: Select "yes" if you are currently enrolled in the training program.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 6
+      name: program_date
+      label: Program Date
+      hint: Choose the date of your training session.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: program_time
+      label: Program Time
+      hint: Choose the time of your training session.
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: training_facility
+      label: Training Facility
+      hint: Enter the location or facility where the training session will be held.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: participant_type
+      label: Participant Type
+      hint: Select whether you are a new or returning participant.
+      type: select_one
+      options:
+      - New
+      - Returning
+      required: true
+    - id: 10
+      name: participant_level
+      label: Experience Level
+      hint: Select your experience level with the training topic.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: false
+    - id: 11
+      name: payment_details
+      label: Payment Details
+      hint: Describe how you will pay the program fee, such as by card, invoice, or employer sponsorship.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: participant_level
-      label: participant level
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
+      name: program_fee
+      label: Program Fee
+      hint: Enter the program fee you are paying for the training.
+      type: number
+      options: []
       required: false
     - id: 13
-      name: participant_address
-      label: participant address
-      hint: null
+      name: contact_person
+      label: Contact Person
+      hint: Enter the name of the person at the training organization handling your registration, if known.
       type: text
       options: []
       required: false
     - id: 14
-      name: training_facility
-      label: training facility
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: program_fee
-      label: program fee
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: participant_agreement
+      label: I Agree to the Participant Agreement
+      hint: Select "yes" to confirm you have read and agree to the training program's terms and conditions.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

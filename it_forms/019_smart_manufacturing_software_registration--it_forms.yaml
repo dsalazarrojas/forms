@@ -1,89 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: smart_manufacturing_software_registration
+    title: Smart Manufacturing Software Registration
     pages:
     - id: 1
-      name: form_info
-      label: Form Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: company_name
       label: Company Name
-      hint: null
+      hint: Enter the name of the company registering the software.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: contact_name
+      label: Contact Person
+      hint: Enter the name of the person completing this registration.
+      type: text
+      options: []
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: Enter a work email where we can confirm the registration.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Optional. Add a phone number if we need to reach you directly.
       type: text
       options: []
       required: false
     - id: 5
-      name: business_process
-      label: Business Process
-      hint: null
+      name: software_name
+      label: Software Name
+      hint: Enter the name of the smart manufacturing software being registered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: jotform_id
-      label: Jotform ID
-      hint: null
+      name: software_version
+      label: Software Version
+      hint: Optional. Enter the version number you are registering.
       type: text
       options: []
       required: false
     - id: 7
-      name: form_info_2
-      label: Additional Form Info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: company_info
-      label: Company Info
-      hint: null
+      name: business_process
+      label: Business Process
+      hint: Describe the manufacturing process this software supports, for example scheduling, quality control, or inventory tracking.
       type: text
+      options: []
+      required: true
+    - id: 8
+      name: users_count
+      label: Approximate Number of Users
+      hint: Optional. Enter how many users will access the software.
+      type: number
       options: []
       required: false
     - id: 9
-      name: process_info
-      label: Process Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: submit_to
-      label: Submit To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: submitted_date
-      label: Submitted Date
-      hint: null
+      name: registration_date
+      label: Registration Date
+      hint: Select the date of this registration.
       type: date
       options: []
-      required: false
+      required: true

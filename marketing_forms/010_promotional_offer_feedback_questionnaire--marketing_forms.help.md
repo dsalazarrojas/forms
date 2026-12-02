@@ -1,35 +1,49 @@
-# promotional_offer_feedback_questionnaire - Help Guide
+# Promotional Offer Feedback Questionnaire
+
 ## Purpose
-The promotional offer feedback questionnaire is used to collect feedback from customers after an offer. This form allows customers to provide details about the promotional offer they received, including any customer details, their feedback, and other relevant information such as email address and phone number.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+This questionnaire collects customer feedback about a promotional offer, such as a discount, coupon, free trial, or loyalty reward. It is intended for customers who have received the offer and want to tell the marketing team how it felt to them. The form asks how the customer received the offer, how valuable and clear it was, how likely they are to redeem it, and what could be improved, plus optional contact details for follow-up.
 
-1. Review the form and ensure you have all the necessary information before starting.
-2. Scroll down to the "Offer Details" page and provide a detailed description of the promotional offer.
-3. On the "Customer Details" page, select all that apply from the options provided.
-4. On the "Feedback" page, provide any additional comments or thoughts about the promotional offer.
-5. On the "Email" page, enter your email address (if you have one).
-6. If you have a phone number, enter it on the "Phone Number" page.
-7. On the "Date" page, select the date you received the promotional offer.
-8. On the "Time" page, select the time you received the promotional offer.
-9. If you have any additional comments or notes, enter them on the "Notes" page.
+## How to Complete the Form
 
-## Field-by-Field Explanation
+Answer the questions in the order shown. Fields marked with an asterisk are required; everything else is optional. If a question does not apply to you, leave it blank — your feedback is still valuable without it.
 
-* **Offer Details** (`offer_details`, text, required): Provide a detailed description of the promotional offer you received.
-* **Customer Details** (`customer_details`, select_multiple, optional): Select all that apply from the options provided to provide customer details.
-* **Feedback** (`feedback`, text, optional): Provide any additional comments or thoughts about the promotional offer.
-* **Email** (`email`, email, optional): Enter your email address if you have one.
-* **Phone Number** (`phone_number`, text, optional): Enter your phone number if you have one.
-* **Date** (`date`, date, optional): Select the date you received the promotional offer.
-* **Time** (`time`, time, optional): Select the time you received the promotional offer.
-* **Notes** (`notes`, note, optional): Provide any additional comments or notes about the promotional offer.
+### First Name
+Optional. You can answer anonymously. Add your name only if you are comfortable doing so.
 
-## Tips
+### Email (Optional)
+Optional. Include your email only if you would like the team to follow up with you about your feedback. It will not be used for other purposes unless you separately agree to that.
 
-* Make sure to select all that apply from the customer details options for a more thorough customer feedback.
-* If you have any additional comments or thoughts about the promotional offer, make sure to include them on the "Feedback" and "Notes" pages.
-* Double-check your contact information (email and phone number) for accuracy.
-* Select the correct date and time you received the promotional offer for accurate feedback.
-* If you have any further questions or concerns, contact us directly.
+### How Did You Receive This Offer?
+Optional. Choose where you first saw the offer. This helps us understand which channels work.
+
+### What Type of Offer Was It?
+Optional. Select the kind of offer you are giving feedback on so we can group responses by offer type.
+
+### How Would You Rate the Value of This Offer?
+Required. Choose how valuable the offer felt to you, from Excellent to Poor.
+
+### Was the Offer Clear and Easy to Understand?
+Required. Tell us whether the terms, dates, and redemption steps were easy to follow.
+
+### How Likely Are You to Redeem This Offer?
+Required. Choose the option that best reflects your plans, including "Already Redeemed" if you have used it.
+
+### What Did You Like Most About the Offer?
+Optional. Describe what worked well.
+
+### What Could We Improve?
+Optional. Tell us what would make the offer more appealing or easier to use.
+
+### Would You Like Similar Offers in the Future?
+Optional. Answering "Yes" helps us decide whether to keep running offers like this one. It is not a marketing sign-up.
+
+### Additional Feedback
+Optional. Add anything else you would like to share.
+
+## Before Publishing
+
+- Keep the form anonymous-friendly: name and email are optional, and the only required fields are the three ratings. Ask for more personal data only if you genuinely need it and can justify collecting it.
+- If you plan to use the email addresses for anything beyond following up on feedback (such as marketing emails), that requires separate, explicit opt-in consent — do not imply it from this questionnaire.
+- State clearly in any surrounding page what the feedback is used for and who reads it. Do not present the questionnaire as a contest entry or sweepstakes unless it actually is one, since prize-related promotions have their own legal requirements.
+- Decide the closing date and review process before publishing so responses are actually read and acted on.

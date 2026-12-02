@@ -1,130 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: resident_access_badge_renewal_consent_form
+    title: Resident Access Badge Renewal Consent Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: As it appears on your lease or residency record
       type: text
       options: []
       required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: For renewal confirmation and badge pickup notice
       type: email
       options: []
       required: true
-    - id: 4
-      name: phone_number
+    - id: 3
+      name: phone
       label: Phone Number
-      hint: null
+      hint: For urgent questions about your renewal
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: street_address
+      label: Street Address
+      hint: Building and street address on file
       type: text
       options: []
       required: true
     - id: 5
-      name: street_address
-      label: Street Address
-      hint: null
+      name: unit_number
+      label: Unit Number
+      hint: As listed on your lease
       type: text
       options: []
       required: true
     - id: 6
-      name: unit_number
-      label: Unit Number
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: For identity verification; not printed on the badge
+      type: date
       options: []
       required: true
     - id: 7
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
       name: badge_type
       label: Badge Type
-      hint: null
+      hint: Select the type of badge you are renewing
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Resident badge
+      - Household member badge
+      - Temporary or guest badge
+      required: true
+    - id: 8
+      name: badge_number
+      label: Current Badge Number
+      hint: Found on the back of your existing badge
+      type: text
+      options: []
       required: true
     - id: 9
-      name: badge_number
-      label: Badge Number
-      hint: null
-      type: text
+      name: expiration_date
+      label: Current Badge Expiration Date
+      hint: As printed on your badge
+      type: date
       options: []
       required: true
     - id: 10
-      name: badge_expiration_date
-      label: Badge Expiration Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 11
-      name: terms_and_conditions
-      label: Terms and Conditions
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
       name: reason_for_renewal
       label: Reason for Renewal
-      hint: null
-      type: select_multiple
+      hint: Select the reason that best fits
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Expiration — renewing before or after expiry
+      - Lost or stolen badge
+      - Damaged or malfunctioning badge
+      - Information change (name, unit, access level)
+      - Other
+      required: true
+    - id: 11
+      name: access_acknowledgement
+      label: Access Terms Acknowledgement
+      hint: Please read and confirm
+      type: select_one
+      options:
+      - I understand my badge is for my use only, must be returned if I move out, and misuse may result in deactivation
+      required: true
+    - id: 12
+      name: signature
+      label: Resident Signature
+      hint: Type your full legal name
+      type: text
+      options: []
       required: true
     - id: 13
-      name: signature
-      label: Signature
-      hint: null
-      type: text
+      name: signature_date
+      label: Date
+      hint: Today's date
+      type: date
       options: []
       required: true
     - id: 14
-      name: consent
-      label: Consent
-      hint: null
-      type: select_multiple
+      name: consent_to_processing
+      label: Consent to Data Processing
+      hint: Required to process your renewal
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: property_manager_signature
-      label: Property Manager Signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: property_manager_notes
-      label: Property Manager Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
+      - I consent to the use of my information to process this badge renewal and manage building access
       required: true

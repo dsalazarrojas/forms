@@ -1,50 +1,41 @@
-# public_transport_usage_change_report_form - Help Guide
+# Public Transport Usage Change Report - Help Guide
+
 ## Purpose
-This form is used to collect feedback from public transport users about their usage habits and preferences. It helps administrators or managers to understand how often users take public transport and what improvements they would like to see.
+This survey asks public transport riders how their travel habits have changed recently and what is driving that change. Transit agencies and urban planning teams use the responses to spot ridership trends, understand why passengers are riding more or less, and prioritize improvements. It collects your travel category, main mode of travel, usage frequency, the main reason for any recent change, and optional improvement suggestions and contact details.
 
 ## How To Complete This Form
 
 To complete this form, follow these steps:
 
-1. Choose the category that best describes your public transport usage:
-	* Public: This category applies to public transport such as buses, trains, and subways.
-	* Private: This category applies to private transport services such as taxis, ride-hailing, or carpooling.
-2. Select the mode of travel you prefer:
-	* Bus: Select this option if you often use buses.
-	* Train: Select this option if you often use trains.
-	* Bike: Select this option if you often use bicycles or walk.
-3. Indicate how often you use public transport:
-	* Often: Select this option if you use public transport frequently.
-	* Occasionally: Select this option if you use public transport occasionally.
-	* Rarely: Select this option if you rarely use public transport.
-4. (Optional) Provide any comments or suggestions for improvement:
-	* Enter any comments or suggestions you have about public transport services.
-5. Rate your overall experience:
-	* Agree: Select this option if you agree with your previous answers.
-	* Disagree: Select this option if you disagree with your previous answers.
-	* Neutral: Select this option if you have no strong feelings.
-6. Provide any additional comments:
-	* Enter any additional comments or thoughts you have about public transport services.
-7. Enter your contact information:
-	* Email: Enter your email address for future contact.
-	* Phone Number: Enter your phone number for future contact.
+1. Choose the **Travel Category** that best describes your travel setup:
+   * Public transport: buses, trains, subways, and similar shared services.
+   * Private transport: taxis, ride-hailing, carpooling, or your own vehicle.
+2. Select your **Main Mode of Travel** from Bus, Train, or Subway/metro.
+3. Indicate **how often** you use public transport (Daily, Several times a week, Occasionally, or Rarely).
+4. Tell us **how your usage has changed recently** — are you using it more, about the same, or less than before?
+5. If your usage changed, select the **Main Reason for This Change** (for example, cost, reliability, or a job location change).
+6. (Optional) Suggest one **Improvement** you would most like to see, such as more frequent service or lower fares.
+7. Rate your **Overall Experience** on a scale from 1 (poor) to 10 (excellent).
+8. (Optional) Enter your **Email Address** or **Phone Number** if you are willing to be contacted about your answers.
+9. (Optional) Add any other **Comments** about your experience.
 
 ## Field-by-Field Explanation
 
-* **Public Transport Usage Change Report** (`1`, `text`, required: false): This is the title of the form.
-* **Category** (`2`, `select_one`, required: false): Choose the category that best describes your public transport usage.
-* **Mode of Travel** (`3`, `select_one`, required: false): Select the mode of travel you prefer.
-* **How Often Do You Use Public Transport** (`4`, `select_multiple`, required: false): Indicate how often you use public transport.
-* **What Improvement** (`5`, `text`, required: false): Provide any comments or suggestions for improvement.
-* **Comments** (`6`, `note`, required: false): Enter any additional comments or thoughts you have about public transport services.
-* **Rider Rating** (`7`, `number`, required: false): Rate your overall experience.
-* **Email** (`8`, `email`, required: false): Enter your email address for future contact.
-* **Phone Number** (`9`, `text`, required: false): Enter your phone number for future contact.
-* **Rider Feedback** (`10`, `select_multiple`, required: false): Indicate your overall agreement or disagreement with your previous answers.
-* **Additional Comments** (`11`, `text`, required: false): Enter any additional comments or thoughts you have about public transport services.
-* **Comments** (`12`, `text`, required: false): This field is a duplicate of the "Comments" field.
-* **Feedback** (`13`, `text`, required: false): Enter any feedback or suggestions you have about public transport services.
-* **Additional Comments** (`14`, `text`, required: false): This field is a duplicate of the "Additional Comments" field.
-* **Additional Comments** (`15`, `text`, required: false): This is another duplicate of the "Additional Comments" field.
+* **Travel Category**: Whether you mostly use public or private transport. This groups responses into comparable segments.
+* **Main Mode of Travel**: Your primary transit mode, which helps the agency understand which service lines are most used.
+* **How Often Do You Use Public Transport?**: Your typical frequency of use. Combined with the change question, this shows both the current level and direction of usage.
+* **How Has Your Usage Changed Recently?**: Whether your ridership is increasing, steady, or declining.
+* **What Is the Main Reason for This Change?**: The single biggest factor behind your change in usage.
+* **What Improvement Would You Most Like to See?**: An open suggestion for how service could be better.
+* **Overall Experience Rating**: A numeric score reflecting how satisfied you are overall.
+* **Email Address** and **Phone Number**: Optional contact details for follow-up; leave blank if you prefer not to be contacted.
+* **Additional Comments**: Free space for anything else you want the agency to know.
 
-Note: This help guide is based on the provided YAML fields.
+## Before Publishing
+
+- Make the **rating scale clear** in any intro text: confirm 1 means poor and 10 means excellent before you publish, so scores are comparable across respondents.
+- The **usage change question compares against "recently."** If you want consistent answers, define the time window (for example, "compared with six months ago") in your survey intro or instructions.
+- Contact fields are **optional by default** so riders can respond anonymously. If your workflow requires reaching respondents, add a note explaining how their contact details will be used.
+- If you plan to publish the results, state that responses are aggregated and not attributed to individuals, and follow your organization's data privacy rules for collecting email and phone numbers.
+
+Note: This help guide reflects the current form fields. If you add or remove fields, update this guide to match.

@@ -1,98 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: portrait_questionnaire_for_women
+    title: Women's Portrait Session Questionnaire
     pages:
     - id: 1
-      name: photographer
-      label: Photographer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: name
-      label: Name
-      hint: null
+      name: client_name
+      label: Your Full Name
+      hint: Enter the name you would like on the booking and proofs
       type: text
       options: []
       required: true
-    - id: 3
+    - id: 2
       name: email
-      label: E mail
-      hint: null
+      label: Email Address
+      hint: Enter the email where we should send the session details and gallery link
       type: email
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a number we can use for day-of coordination
       type: text
       options: []
-      required: true
-    - id: 5
-      name: date
-      label: Date
-      hint: null
+      required: false
+    - id: 4
+      name: preferred_date
+      label: Preferred Session Date
+      hint: Choose the date you would like to schedule your portrait session
       type: date
       options: []
       required: true
-    - id: 6
-      name: time
-      label: Time
-      hint: null
+    - id: 5
+      name: preferred_time
+      label: Preferred Session Time
+      hint: Select the start time that works best for you
       type: time
       options: []
       required: true
-    - id: 7
-      name: location
-      label: Location
-      hint: null
+    - id: 6
+      name: location_preference
+      label: Session Location
+      hint: Where would you like the shoot to take place
       type: select_one
       options:
       - Studio
-      - On-site
-      - At client
+      - Outdoor Location
+      - Client Home
+      - No Preference - Advise Me
       required: true
-    - id: 8
-      name: equipment
-      label: Equipment
-      hint: null
-      type: select_multiple
-      options:
-      - Micro
-      - Macro
-      - Soft
-      required: true
-    - id: 9
-      name: style
-      label: Style
-      hint: null
+    - id: 7
+      name: portrait_style
+      label: Portrait Style
+      hint: Choose the style you are most drawn to
       type: select_one
       options:
-      - Natural
+      - Natural and Relaxed
       - Glamour
-      - Fashion
+      - Fashion Editorial
+      - Professional Headshot
       required: true
+    - id: 8
+      name: wardrobe_notes
+      label: Wardrobe and Styling Notes
+      hint: Describe outfits, colors, or looks you are considering and any guidance you would like
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: purpose
+      label: Purpose of the Portraits
+      hint: Tell us how you plan to use the images such as personal, professional, or gift
+      type: select_one
+      options:
+      - Personal Keepsake
+      - Professional Branding
+      - Family Gift
+      - Social Media
+      - Other
+      required: false
     - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: inspiration
+      label: Inspiration and Preferences
+      hint: Share any reference images, moods, poses, or concerns you would like the photographer to know
+      type: text
       options: []
       required: false
     - id: 11
-      name: photographer_notes
-      label: Photographer Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: model_notes
-      label: Model Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: consent_acknowledgment
+      label: Image Use Consent
+      hint: Choose how you would like your images to be used after the session
+      type: select_one
+      options:
+      - Private Gallery Only - Do Not Share
+      - Portfolio Use With My Approval
+      - Full Portfolio and Marketing Permission
+      required: true

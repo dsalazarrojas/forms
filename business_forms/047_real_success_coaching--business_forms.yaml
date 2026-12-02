@@ -1,87 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: real_success_coaching
+    title: Real Success Coaching Intake Form
     pages:
     - id: 1
-      name: form_title
-      label: form_title
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your first and last name.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: We will send confirmations and coaching materials to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional. We only use this if we need to reach you quickly about a session.
       type: text
       options: []
       required: false
-    - id: 2
-      name: form_category
-      label: form_category
-      hint: null
-      type: select_one
-      options:
-      - Category 1
-      - Category 2
-      required: false
-    - id: 3
-      name: form_description
-      label: form_description
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 4
-      name: form_assigned_tool
-      label: form_assigned_tool
-      hint: null
+      name: primary_goal
+      label: Primary Coaching Goal
+      hint: Choose the main outcome you want from coaching.
       type: select_one
       options:
-      - chatjimmy
-      - chatjimmy2
-      - chatjimmy3
-      required: false
+      - Career advancement
+      - Business growth
+      - Personal development
+      - Better work-life balance
+      - Financial confidence
+      required: true
     - id: 5
-      name: form_output_file
-      label: form_output_file
-      hint: null
+      name: current_role
+      label: Current Role or Company
+      hint: Tell us what you do now so your coach can tailor examples to your situation.
       type: text
       options: []
       required: false
     - id: 6
-      name: form_file_name
-      label: form_file_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: previous_coaching
+      label: Previous Coaching Experience
+      hint: Let us know whether you have worked with a coach before.
+      type: select_one
+      options:
+      - No, this is my first time
+      - Yes, in the past
+      - I am currently working with a coach
+      required: true
     - id: 7
-      name: form_id
-      label: form_id
-      hint: null
+      name: what_to_achieve
+      label: What Do You Hope to Achieve?
+      hint: Describe the specific goal or change you want in the next 90 days.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: form_ids
-      label: form_ids
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: session_format
+      label: Preferred Session Format
+      hint: Choose how you would like to meet with your coach.
+      type: select_one
+      options:
+      - Video call
+      - Phone call
+      - In person
+      - Unsure
+      required: true
     - id: 9
-      name: form_id
-      label: form_id
-      hint: null
-      type: text
-      options: []
+      name: preferred_times
+      label: Preferred Session Times
+      hint: Select the times that usually work best for you.
+      type: select_multiple
+      options:
+      - Mornings
+      - Afternoons
+      - Evenings
+      - Weekends
       required: false
     - id: 10
-      name: form_description
-      label: form_description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: privacy_consent
+      label: Consent to Share Information
+      hint: Confirm that your assigned coach may discuss the information you provide in this form.
+      type: select_one
+      options:
+      - Yes, I agree
+      - No, I do not agree
+      required: true
     - id: 11
-      name: form_ids
-      label: form_ids
-      hint: null
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Optional. This helps us understand which channels are reaching new clients.
+      type: select_one
+      options:
+      - Social media
+      - Google search
+      - Referral
+      - Advertisement
+      - Other
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Anything Else We Should Know?
+      hint: Optional. Add context that will help your coach prepare for the first session.
       type: text
       options: []
       required: false

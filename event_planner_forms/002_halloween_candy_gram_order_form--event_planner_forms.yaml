@@ -1,186 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: halloween_candy_gram_order_form
+    title: Halloween Candy Gram Order Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name, so we know who placed the order.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name.
       type: text
       options: []
       required: true
     - id: 3
       name: business_name
-      label: Business Name
-      hint: Enter business name
+      label: Business Or Organization Name
+      hint: The company, school, or organization ordering the candy grams.
       type: text
       options: []
       required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: A number we can call on delivery day if anything changes.
       type: text
       options: []
       required: true
     - id: 5
       name: business_email
-      label: Business Email
-      hint: Enter business email address
+      label: Email Address
+      hint: Where your order confirmation will be sent.
       type: email
       options: []
       required: true
     - id: 6
-      name: order_type
-      label: Order Type
-      hint: null
-      type: select_one
-      options:
-      - Halloween Gram
-      - Treat Gram
-      - Candy Gram
+      name: business_address
+      label: Delivery Street Address
+      hint: Street address where the candy grams should be delivered.
+      type: text
+      options: []
       required: true
     - id: 7
-      name: order_description
-      label: Order Description
-      hint: null
+      name: business_city
+      label: City
+      hint: City for the delivery address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: order_details
-      label: Order Details
-      hint: null
+      name: business_state
+      label: State
+      hint: State for the delivery address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
+      name: business_zip
+      label: ZIP Code
+      hint: ZIP code for the delivery address.
+      type: text
       options: []
       required: true
     - id: 10
-      name: delivery_time
-      label: Delivery Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 11
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: form_version
-      label: Form Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: created_at
-      label: Created At
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: status
-      label: Status
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: submitted_at
-      label: Submitted At
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 19
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: business_address
-      label: Business Address
-      hint: Enter business address
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: business_city
-      label: Business City
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: business_state
-      label: Business State
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: business_zip
-      label: Business Zip
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
       name: submitted_by_business
-      label: Submitted By Business
-      hint: null
-      type: select_multiple
+      label: Your Role
+      hint: Which best describes you at this organization?
+      type: select_one
       options:
       - Owner
       - Manager
       - Employee
+      - PTA Or Volunteer Organizer
+      - Other
+      required: false
+    - id: 11
+      name: order_type
+      label: Package Selection
+      hint: Pick the candy gram package you want.
+      type: select_one
+      options:
+      - Classic Candy Gram
+      - Deluxe Treat Basket
+      - Bulk Order (10 Or More)
       required: true
+    - id: 12
+      name: quantity
+      label: Quantity
+      hint: How many candy grams in total?
+      type: number
+      options: []
+      required: true
+    - id: 13
+      name: order_description
+      label: Recipient Name And Location
+      hint: Who should receive the gram, and where can they be found? For example, Front Desk - Acme Accounting. Leave blank for bulk orders with a recipient list to follow.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: order_details
+      label: Personal Message
+      hint: The short note you want written on the gram card, including how you would like it signed.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: delivery_date
+      label: Delivery Date
+      hint: The day you would like the grams delivered. Orders close 48 hours beforehand.
+      type: date
+      options: []
+      required: true
+    - id: 16
+      name: delivery_time
+      label: Preferred Delivery Window
+      hint: Optional. A rough time of day that works best, such as morning or after lunch.
+      type: time
+      options: []
+      required: false
+    - id: 17
+      name: notes
+      label: Delivery Instructions
+      hint: Anything our driver needs to know, such as front desk drop-off, suite number, or allergy considerations.
+      type: text
+      options: []
+      required: false

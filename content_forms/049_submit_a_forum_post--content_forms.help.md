@@ -1,35 +1,29 @@
-<thinking>
-The form "submit_a_forum_post" is a form designed for users to submit a new forum post. The purpose of this form is to collect information from users about their forum post submission, including the title of the post, tags, attachment description, consent, and rule consent. The form has a few sections: title, tags, attachment description, consent, rule consent, and submit button.
+# Forum Post Submission Form - Help Guide
 
-To complete this form, follow these steps:
-
-1. **Enter the title of your forum post in the "Forum Title" field**. This is the main title of your post.
-2. In the **"tags" field, select one or more options that best describe your post**. This helps categorize your post and make it easier for others to find.
-3. In the **"Attachment Description" field, provide a brief description of any attachments you are submitting**. This field is only required if you are attaching a file.
-4. In the **"consent" field, select whether or not you give consent to submit your post**. This is a legal requirement for posting on the forum.
-5. In the **"Rule Consent" field, select one or more options that best fit your post's content**. This helps ensure your post complies with the forum's rules.
-6. In the **"Rule Consent" field, select one or more options that best fit your post's content**. This is similar to the previous field but with a different set of options.
-7. Finally, click the **"Submit" button to submit your post**.
-
-Note that some fields are optional, but they are all important for a complete and accurate submission.
-
-## submit_a_forum_post - Help Guide
 ## Purpose
-The "submit_a_forum_post" form is designed to collect information from users about their forum post submission.
+
+Registered community members use this form to publish a new thread on the forum. It collects your post title, topic tags, a description of any attachments, and your consent to the forum's publishing and rule terms. Most threads appear immediately after you submit; moderators step in only when something gets flagged.
+
 ## How To Complete This Form
-To complete this form, follow the steps above.
+
+1. Write a specific **Post Title** — vague titles get fewer replies.
+2. Tag your post with every matching **Topic Tags** option so it reaches the right board.
+3. If you attached files, summarize them in one sentence under **Attachment Description**.
+4. Complete the three confirmation fields — **Posting Consent**, **Community Rules Confirmation**, and **Content Guidelines Confirmation** — then press Submit.
+
 ## Field-by-Field Explanation
 
-* **Forum Title (id: 1)** (`text`, `required: false`): Enter a brief title of your forum post.
-* **tags (id: 2)** (`select_multiple`, `required: false`): Select one or more options that best describe your post.
-* **Attachment Description (id: 3)** (`text`, `required: false`): Provide a brief description of any attachments you are submitting. This field is only required if you are attaching a file.
-* **consent (id: 4)** (`select_one`, `required: false`): Select whether or not you give consent to submit your post.
-* **Rule Consent (id: 5)** (`select_multiple`, `required: false`): Select one or more options that best fit your post's content.
-* **Rule Consent (id: 6)** (`select_multiple`, `required: false`): This field is similar to the previous field but with a different set of options.
-* **Submit (id: 7)** (`text`, `required: false`): Click this button to submit your post.
+* **Post Title** (`submit_a_forum_post`, text, required): A clear, specific headline — imagine what someone would search to find this thread.
+* **Topic Tags** (`forum_post_tag`, select_multiple, optional): Every topic that fits, so members browsing those boards see your post.
+* **Attachment Description** (`attachment_description`, text, optional): One sentence describing any files you attached.
+* **Posting Consent** (`consent`, select_one, required): Confirms the forum may publish this post under your username.
+* **Community Rules Confirmation** (`rule_consent`, select_multiple, required): Select "Yes" to confirm you have read the current community rules.
+* **Content Guidelines Confirmation** (`forum_post_rule_consent`, select_multiple, required): Select "Yes" to confirm your post contains no spam, harassment, or material you do not have rights to share.
+* **Ready to Post** (`submit_button`, text, optional): Nothing to type — when everything above looks right, press Submit to publish.
 
-## Tips
-* Make sure to complete all fields accurately and truthfully.
-* If you are attaching a file, make sure to provide a valid attachment description.
-* Review the rules and consent sections carefully to ensure your post complies with the forum's rules.
-* Click the submit button to complete your submission.
+## Before Publishing
+
+- Forum posts are public and can appear in search engine results, so leave out personal details like your address, phone number, or workplace.
+- Attachments are visible to every member — share only files you own or have permission to distribute.
+- Moderators may edit, move, or remove posts that break the community rules, and repeated violations can lead to account suspension.
+- Deleting a post later does not remove copies others may have saved or search engines may have cached, so only publish content you are comfortable standing behind.

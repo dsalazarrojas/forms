@@ -1,68 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: tattoo_booking_request
+    title: Tattoo Booking Request Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will use this to confirm your appointment.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Best number to reach you about scheduling.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: tattoo_design
-      label: Tattoo Design
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: date
-      label: Date
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: To verify you meet the minimum age requirement.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: artist
-      label: Artist
-      hint: null
+      required: true
+    - id: 6
+      name: tattoo_description
+      label: Tattoo Description
+      hint: Briefly describe the design, style, and size you have in mind.
       type: text
       options: []
+      required: true
+    - id: 7
+      name: placement
+      label: Placement on Body
+      hint: e.g., forearm, shoulder, ankle, back.
+      type: select_one
+      options:
+      - Arm / Forearm
+      - Shoulder / Upper Arm
+      - Leg / Ankle
+      - Back
+      - Chest
+      - Other (describe in message)
+      required: true
+    - id: 8
+      name: approximate_size
+      label: Approximate Size
+      hint: e.g., small (2-3 inches), medium (4-6 inches), large.
+      type: select_one
+      options:
+      - Small (under 3 inches)
+      - Medium (3-6 inches)
+      - Large (over 6 inches)
+      - Not Sure — Need Consultation
       required: false
     - id: 9
+      name: preferred_date
+      label: Preferred Date
+      hint: First-choice date for your session.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: preferred_time
+      label: Preferred Time
+      hint: Morning, afternoon, or a specific time.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - Flexible
+      required: false
+    - id: 11
+      name: preferred_artist
+      label: Preferred Artist
+      hint: Leave as 'No Preference' if you are open to any artist.
+      type: select_one
+      options:
+      - No Preference
+      - Artist 1 — Please Name in Message
+      - Artist 2 — Please Name in Message
+      required: false
+    - id: 12
+      name: previous_tattoo
+      label: Is This Your First Tattoo?
+      hint: Helps the artist plan consultation time.
+      type: select_one
+      options:
+      - Yes, First Tattoo
+      - No, I Have Other Tattoos
+      required: false
+    - id: 13
       name: message
-      label: Message
-      hint: null
+      label: Additional Details or Reference Images
+      hint: Describe references, mention if you will email images, or add questions.
       type: text
       options: []
       required: false
+    - id: 14
+      name: agree_to_age_policy
+      label: I Confirm I Meet the Minimum Age Requirement and Will Show Valid ID
+      hint: Studio will verify ID at the appointment; guardian consent may be required for minors where allowed.
+      type: select_one
+      options:
+      - I Confirm
+      required: true

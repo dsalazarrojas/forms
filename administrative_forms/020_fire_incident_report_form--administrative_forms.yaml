@@ -1,105 +1,150 @@
 inputSchema:
   type: object
   properties:
-    title: fire_incident_report_form
+    title: Fire Incident Report Form
     pages:
     - id: 1
-      name: fire_incident_date
-      label: Fire Incident Date
-      hint: null
+      name: report_date
+      label: Report Date
+      hint: Date you are filing this report
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: fire_incident_time
-      label: Fire Incident Time
-      hint: null
-      type: time
+      name: incident_date
+      label: Incident Date
+      hint: Date the fire occurred
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: incident_description
-      label: Incident Description
-      hint: null
-      type: text
+      name: incident_time
+      label: Incident Time
+      hint: Approximate time the fire was discovered (e.g., 14:30)
+      type: time
       options: []
       required: false
     - id: 4
       name: incident_location
       label: Incident Location
-      hint: null
+      hint: Building, floor, room, or address where the fire occurred
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: number_of_persons_involved
-      label: Number of Persons Involved
-      hint: null
-      type: number
+      name: reported_by_name
+      label: Reported By
+      hint: Your name and role (e.g., Jane Doe, Facilities Manager)
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: number_of_firefighters_involved
-      label: Number of Firefighters Involved
-      hint: null
-      type: number
+      name: reported_by_contact
+      label: Reporter Contact Email or Phone
+      hint: How to reach you for follow-up questions
+      type: text
       options: []
       required: false
     - id: 7
-      name: number_of_civilians_involved
-      label: Number of Civilians Involved
-      hint: null
-      type: number
+      name: incident_description
+      label: Incident Description
+      hint: What happened, in chronological order, including how the fire was discovered
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: number_of_injuries
-      label: Number of Injuries
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: number_of_fatalities
-      label: Number of Fatalities
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: cause_of_incident
-      label: Cause of Incident
-      hint: null
+      name: cause_of_fire
+      label: Suspected Cause
+      hint: Brief suspected cause if known; write Unknown if under investigation
       type: text
       options: []
       required: false
-    - id: 11
+    - id: 9
       name: fire_type
       label: Fire Type
-      hint: null
+      hint: Select the category that best fits
       type: select_one
       options:
-      - fire type option 1
-      - fire type option 2
-      - fire type option 3
+      - Structure / Building
+      - Electrical
+      - Kitchen / Cooking
+      - Heating Equipment
+      - Vehicle
+      - Wildland / Vegetation
+      - Trash / Rubbish
+      - Other
       required: false
-    - id: 12
-      name: fire_extinguish_method
-      label: Fire Extinguish Method
-      hint: null
+    - id: 10
+      name: extent_of_damage
+      label: Extent of Damage
+      hint: Select the overall severity
+      type: select_one
+      options:
+      - No Damage
+      - Minor (Cosmetic / Smoke Only)
+      - Moderate (Room or Area Damaged)
+      - Major (Multiple Rooms / Structural)
+      - Total Loss
+      required: false
+    - id: 11
+      name: extinguishing_method
+      label: How the Fire Was Extinguished
+      hint: Check all methods that were used
       type: select_multiple
       options:
-      - fire extinguish method option 1
-      - fire extinguish method option 2
-      - fire extinguish method option 3
+      - Portable Extinguisher
+      - Sprinkler System
+      - Fire Department / Hose
+      - Self-Extinguished
+      - Other
+      required: false
+    - id: 12
+      name: emergency_response
+      label: Emergency Services Called
+      hint: Which services responded, if any
+      type: select_multiple
+      options:
+      - Fire Department
+      - Emergency Medical Services
+      - Police
+      - None
       required: false
     - id: 13
-      name: incident_disposition
-      label: Incident Disposition
-      hint: null
+      name: injuries_count
+      label: Number of Injuries
+      hint: Enter 0 if none
+      type: number
+      options: []
+      required: false
+    - id: 14
+      name: fatalities_count
+      label: Number of Fatalities
+      hint: Enter 0 if none
+      type: number
+      options: []
+      required: false
+    - id: 15
+      name: persons_evacuated
+      label: Number of Persons Evacuated
+      hint: Total occupants evacuated, if applicable
+      type: number
+      options: []
+      required: false
+    - id: 16
+      name: incident_status
+      label: Current Status
+      hint: Where the incident stands now
       type: select_one
       options:
-      - incident disposition option 1
-      - incident disposition option 2
-      - incident disposition option 3
+      - Under Investigation
+      - Contained / Extinguished
+      - Closed — No Further Action
+      - Referred to Fire Marshal / Authorities
+      required: false
+    - id: 17
+      name: follow_up_actions
+      label: Follow-Up Actions Taken
+      hint: Repairs, inspections, notifications, or preventive steps
+      type: text
+      options: []
       required: false

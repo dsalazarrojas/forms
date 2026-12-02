@@ -1,26 +1,26 @@
 inputSchema:
   type: object
   properties:
-    title: retail_product_delivery_satisfaction_survey
+    title: Retail Product Delivery Satisfaction Survey
     pages:
     - id: 1
       name: delivery_experience
-      label: How was your delivery experience
-      hint: Tell us about your delivery experience
-      type: note
+      label: Overall Delivery Experience
+      hint: Tell us anything about your delivery worth sharing, good or bad, in your own words.
+      type: text
       options: []
       required: false
     - id: 2
       name: product_quality
-      label: What was the quality of the product
-      hint: null
+      label: Product Quality Rating
+      hint: Rate the quality of the product from 1 (poor) to 5 (excellent).
       type: number
       options: []
       required: false
     - id: 3
       name: product_satisfaction
-      label: How satisfied are you with the product
-      hint: null
+      label: Overall Product Satisfaction
+      hint: Pick the option that best sums up how you feel about the product overall.
       type: select_one
       options:
       - Very Satisfied
@@ -28,19 +28,22 @@ inputSchema:
       - Neutral
       - Somewhat Dissatisfied
       - Very Dissatisfied
-      required: false
+      required: true
     - id: 4
       name: delivery_speed
-      label: How fast was the delivery speed
-      hint: null
-      type: time
-      options: []
+      label: Delivery Speed
+      hint: Was your order delivered faster than expected, about what you expected, or slower than expected?
+      type: select_one
+      options:
+      - Faster than expected
+      - About what I expected
+      - Slower than expected
       required: false
     - id: 5
       name: communication
-      label: How clear were our communication
-      hint: null
-      type: select_multiple
+      label: Communication Clarity
+      hint: How clear were our order updates and notifications, from confirmation to delivery?
+      type: select_one
       options:
       - Very Clear
       - Somewhat Clear
@@ -50,26 +53,25 @@ inputSchema:
       required: false
     - id: 6
       name: product_price
-      label: How reasonable was the price
-      hint: null
+      label: Price Fairness
+      hint: Rate the value for money from 1 (poor value) to 5 (excellent value).
       type: number
       options: []
       required: false
     - id: 7
       name: delivery_punctuality
-      label: How fast was the delivery
-      hint: null
+      label: On-Time Arrival
+      hint: Did the order arrive within the promised delivery window?
       type: select_one
       options:
       - On Time
       - Late
-      - Not on Time
       required: false
     - id: 8
       name: product_reliability
-      label: How reliable is the product
-      hint: null
-      type: select_multiple
+      label: Product Reliability
+      hint: How has the product performed since you started using it?
+      type: select_one
       options:
       - Very Reliable
       - Somewhat Reliable
@@ -79,33 +81,32 @@ inputSchema:
       required: false
     - id: 9
       name: communication_frequency
-      label: How often did we contact you
-      hint: null
-      type: select_multiple
+      label: Update Frequency
+      hint: During fulfillment, did we contact you too often, about right, or too little?
+      type: select_one
       options:
-      - Very Often
-      - Somewhat Often
-      - Neutral
-      - Somewhat Not Often
-      - Not Often
+      - Too Often
+      - About Right
+      - Too Little
       required: false
     - id: 10
       name: product_quality_complaints
-      label: What was the quality of the product after using it
-      hint: null
-      type: select_multiple
+      label: Problems Since Purchase
+      hint: Have you had any problems with the product since receiving it?
+      type: select_one
       options:
-      - No Complaints
-      - Some Complaints
-      - Many Complaints
+      - No Problems
+      - Minor Issues
+      - Major Issues
       required: false
     - id: 11
       name: delivery_speed_complaints
-      label: How fast was the delivery after using the product
-      hint: null
+      label: Order Condition on Arrival
+      hint: Did everything arrive complete and undamaged? If not, tell us what went wrong.
       type: select_one
       options:
-      - On Time
-      - Late
-      - Not on Time
+      - Complete and undamaged
+      - Arrived damaged
+      - Items missing
+      - Damaged and missing items
       required: false

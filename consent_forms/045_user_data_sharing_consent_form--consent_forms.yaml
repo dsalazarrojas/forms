@@ -1,72 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: user_data_sharing_consent_form
+    title: User Data Sharing Consent
     pages:
     - id: 1
-      name: user_data_sharing_consent
-      label: User Data Sharing Consent
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: full_name
+      label: Full Name
+      hint: Your full name as it appears on your account
+      type: text
+      options: []
       required: true
     - id: 2
       name: email
-      label: Email
-      hint: example@example.com
+      label: Email Address
+      hint: you@example.com — we send a confirmation copy of your choices here
       type: email
       options: []
       required: true
     - id: 3
-      name: name
-      label: Name
-      hint: null
+      name: account_id
+      label: Account Or Member ID
+      hint: Optional — helps us locate your record without collecting extra personal data
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: data_categories
+      label: Data Categories You May Share
+      hint: Select every category you agree to let us share
+      type: select_multiple
+      options:
+      - Contact information
+      - Account preferences
+      - Usage and activity data
+      - Purchase history
+      - Support interactions
+      required: true
+    - id: 5
+      name: recipient_types
+      label: Types Of Recipients
+      hint: Select every kind of organization you allow us to share with
+      type: select_multiple
+      options:
+      - Service providers under contract
+      - Analytics providers
+      - Marketing platforms
+      - Affiliated companies
+      required: true
+    - id: 6
+      name: sharing_purpose
+      label: Primary Sharing Purpose
+      hint: Pick the main reason your data would be shared
+      type: select_one
+      options:
+      - Delivering requested services
+      - Product improvement
+      - Marketing communications
+      - Research and analytics
+      required: true
+    - id: 7
+      name: consent_duration
+      label: Consent Duration
+      hint: How long this permission stays in effect
+      type: select_one
+      options:
+      - Until I withdraw it
+      - 12 months from today
+      - While my account is active
+      required: true
+    - id: 8
+      name: withdrawal_ack
+      label: Withdrawal Acknowledgment
+      hint: Choose the statement that applies to you
+      type: select_one
+      options:
+      - I understand I can withdraw this consent at any time by contacting privacy support
+      - I need more information before agreeing
+      required: true
+    - id: 9
+      name: questions
+      label: Questions Or Restrictions
+      hint: Optional — any limits you want to place on sharing, or questions for our privacy team
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: signature
+      label: Typed Signature
+      hint: Typing your full name acts as your electronic signature
       type: text
       options: []
       required: true
-    - id: 4
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
+    - id: 11
+      name: consent_date
+      label: Date Of Consent
+      hint: Today's date
       type: date
       options: []
       required: true
-    - id: 5
-      name: phone
-      label: Phone
-      hint: 123-456-7890
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: social_security_number
-      label: Social Security Number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: consent
-      label: Consent
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: file_upload
-      label: File Upload
-      hint: null
-      type: text
-      options: []
-      required: false

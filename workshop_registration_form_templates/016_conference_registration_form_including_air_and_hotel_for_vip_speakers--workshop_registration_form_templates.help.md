@@ -45,6 +45,16 @@ This form is designed to collect information from VIP speakers for a conference 
 * **Special Requests or Notes** (`special_requests`, text, false): Any other requirements or notes.
 * **I Accept VIP Speaker Terms and Conditions** (`terms_accepted`, select_one, required): Accept the speaker agreement: I Accept, I Do Not Accept.
 
+## Before Publishing
+
+Review this form with your events and finance teams before going live:
+
+- **Booking cutoffs**: set and communicate a deadline for travel, hotel, and ground-transportation requests so the logistics team can actually book them. If you can't guarantee Business or First class, say so, or the option will set expectations you can't meet.
+- **Budget limits**: confirm the travel and hotel packages align with your event budget before speakers select them, and note any caps in the speaker agreement so the Honorarium and guest-arrangement fields don't imply costs your budget won't cover.
+- **Honorarium and tax**: the Honorarium Payment Details field may trigger tax or contract obligations. Route that information to finance and make sure it's handled under your organization's payment and tax rules, not left on the form for general staff.
+- **Recording consent**: keep the session-recording consent explicit and check it against your media release policy before publishing any recordings.
+- **Speaker data privacy**: the form collects travel, guest, and payment details. Store it securely and share it only with the staff who need it to arrange logistics.
+
 ## Tips
 - Double-check your answers for accuracy and completeness.
 - Use the provided options to make the best choice for each field.

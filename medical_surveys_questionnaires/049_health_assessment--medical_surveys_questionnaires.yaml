@@ -1,190 +1,165 @@
 inputSchema:
   type: object
   properties:
-    title: Health Assessment
+    title: Patient Health Assessment
     pages:
     - id: 1
-      name: general_info
-      label: General Info
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: health_questions
-      label: Questions
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter the patient's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where the patient can be reached, including the area code.
       type: text
       options: []
       required: false
     - id: 4
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email address for the patient if they use one.
+      type: email
+      options: []
+      required: false
+    - id: 5
+      name: current_medications
+      label: Current Medications
+      hint: List any medications the patient is currently taking, including doses if known.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: allergies
+      label: Allergies
+      hint: List any drug or food allergies, or enter None.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: chronic_conditions
+      label: Chronic Conditions
+      hint: Select any long-term conditions the patient has. Choose all that apply.
+      type: select_multiple
+      options:
+      - High blood pressure
+      - Diabetes
+      - Asthma
+      - Heart disease
+      - Arthritis
+      - None
+      - Other
+      required: false
+    - id: 8
+      name: previous_surgeries
+      label: Previous Surgeries
+      hint: List any surgeries the patient has had, or enter None.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: family_history
+      label: Family History
+      hint: Note any serious illnesses that run in the family, such as heart disease or diabetes.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: smoking_status
+      label: Smoking Status
+      hint: Select the patient's smoking status.
+      type: select_one
+      options:
+      - Never
+      - Former
+      - Current
+      required: false
+    - id: 11
+      name: alcohol_use
+      label: Alcohol Use
+      hint: Select how often the patient drinks alcohol.
+      type: select_one
+      options:
+      - Never
+      - Occasionally
+      - Regularly
+      required: false
+    - id: 12
+      name: activity_level
+      label: Physical Activity Level
+      hint: Select the patient's usual physical activity level.
+      type: select_one
+      options:
+      - Sedentary
+      - Light
+      - Moderate
+      - Active
+      required: false
+    - id: 13
+      name: current_symptoms
+      label: Current Symptoms
+      hint: Select any symptoms the patient is currently experiencing. Choose all that apply.
+      type: select_multiple
+      options:
+      - None
+      - Pain
+      - Fatigue
+      - Shortness of breath
+      - Headaches
+      - Dizziness
+      - Other
+      required: true
+    - id: 14
+      name: symptom_description
+      label: Symptom Description
+      hint: Describe the symptoms in more detail, including when they started and their severity.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: patient_questions
+      label: Questions or Concerns
+      hint: Note anything the patient would like to discuss with the clinician.
+      type: text
+      options: []
+      required: false
+    - id: 16
       name: physical_exam
-      label: Physical Exam
-      hint: null
+      label: Physical Exam Finding
+      hint: Select the overall finding from the physical examination.
       type: select_one
       options:
       - Good
       - Fair
       - Poor
       required: false
-    - id: 5
-      name: medical_history_2
-      label: More info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: medical_history_2
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: medical_history_3
-      label: More info 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: medical_history_4
-      label: Medical History 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: medical_history_5
-      label: Medical History 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: medical_history_6
-      label: Medical History 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: medical_history_7
-      label: Medical History 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: medical_history_8
-      label: Medical History 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: medical_history_9
-      label: Medical History 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: medical_history_10
-      label: Medical History 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: medical_history_11
-      label: Medical History 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: medical_history_12
-      label: Medical History 10
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 17
-      name: medical_history_13
-      label: Medical History 11
-      hint: null
+      name: exam_notes
+      label: Exam Notes
+      hint: Add any notes from the physical examination, including vital signs.
       type: text
       options: []
       required: false
     - id: 18
-      name: medical_history_12
-      label: Medical History 12
-      hint: null
+      name: clinician_notes
+      label: Clinician Notes
+      hint: Add any additional notes or next steps from the clinician.
       type: text
       options: []
       required: false
     - id: 19
-      name: medical_history_13
-      label: Medical History 13
-      hint: null
-      type: text
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter the date the health assessment was completed.
+      type: date
       options: []
-      required: false
-    - id: 20
-      name: medical_history_14
-      label: Medical History 14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: medical_history_15
-      label: Medical History 15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_history_16
-      label: Medical History 16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: medical_history_17
-      label: Medical History 17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: medical_history_18
-      label: Medical History 18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: medical_history_19
-      label: Medical History 19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: medical_history_20
-      label: Medical History 20
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

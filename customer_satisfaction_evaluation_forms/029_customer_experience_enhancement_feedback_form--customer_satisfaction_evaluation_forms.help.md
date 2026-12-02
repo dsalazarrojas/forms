@@ -1,35 +1,36 @@
-# customer_experience_enhancement_feedback_form - Help Guide
+# Customer Experience Improvement Feedback - Help Guide
+
 ## Purpose
-The customer experience enhancement feedback form is designed to collect feedback on the quality of our service, product, and overall experience. This feedback will help us identify areas for improvement and enhance our customer experience.
+
+This form collects honest feedback about your experience with our team and the product or service you purchased. It takes about two minutes and is read by the manager responsible for customer experience. Your ratings show us where we stand; your written comments tell us what to fix first.
 
 ## How To Complete This Form
-1. Select one or more options for the "customer_experience" section, depending on your feelings about our customer service:
-	* Terrible
-	* Bad
-	* Good
-	* Very Good
-	* Excellent
-2. For the "service_quality" section, rate the quality of our service on a scale of 1-5, with 1 being the lowest and 5 being the highest.
-3. In the "product_quality" section, select one option that best describes the quality of our product or service:
-	* Poor
-	* Fair
-	* Good
-	* Very Good
-	* Excellent
-4. In the "feedback" section, provide your thoughts on what we can improve. This is an optional but highly valued section, as it gives us valuable insights into your concerns.
-5. Enter your email address in the "Your email" field to allow us to follow up on your feedback, if needed.
-6. Enter your name in the "Your name" field for identification purposes.
-7. You can add additional comments in the "Additional comments" section.
-7. Finally, click "Submit" to send your feedback. You can also click "Cancel" to exit the form without submitting.
+
+1. Rate your overall experience with the team using the five-point scale.
+2. Add the staff helpfulness rating and product quality rating if you have a view on them.
+3. Tell us the one thing we should improve - this is the most valuable field on the form.
+4. Leave your name and email only if you would like a manager to follow up.
 
 ## Field-by-Field Explanation
 
-* **How do you feel about our customer service?** (`customer_experience`, select_multiple): This question asks you to rate your overall experience with our customer service. Select one or more options that best describe your feelings.
-* **How would you rate the quality of our service?** (`service_quality`, number): This question asks you to rate the quality of our service on a scale of 1-5. A higher score indicates a better experience.
-* **How would you rate the quality of our product or service?** (`product_quality`, select_one): This question asks you to rate the quality of our product or service. Select one option that best describes your experience.
-* **What can we improve?** (`feedback`, text): This question asks you to provide your thoughts on what we can improve. This is an optional but highly valued section, as it gives us valuable insights into your concerns.
-* **Your email** (`email`, email): Enter your email address to allow us to follow up on your feedback, if needed.
-* **Your name** (`name`, text): Enter your name for identification purposes.
-* **Additional comments** (`message`, note): Add any additional comments you'd like to share with us.
-* **Submit** (`submit`, text): Click this button to send your feedback.
-* **Cancel** (`cancel`, text): Click this button to exit the form without submitting.
+* **Overall Experience With Our Team** (`customer_experience`, select_one, required): Your bottom-line rating of the most recent interaction, from very poor to excellent.
+* **Staff Helpfulness Rating 1 To 5** (`service_quality`, number, optional): How helpful our staff were, where 1 is not at all helpful and 5 is extremely helpful.
+* **Product Quality** (`product_quality`, select_one, optional): Satisfaction with the product or service itself, separate from the service experience.
+* **Would You Recommend Us** (`recommend`, select_one, optional): Yes, maybe, or no - a quick signal of whether the experience earned your trust.
+* **What Should We Improve** (`feedback`, text, optional): The single change that would have made your experience better.
+* **Additional Comments** (`message`, text, optional): Anything else worth sharing: praise for a specific employee, details of a problem, or context.
+* **Your Name** (`name`, text, optional): Helps us connect feedback to your visit; skip it if you prefer to stay anonymous.
+* **Email Address** (`email`, email, optional): Only if you want a follow-up from a manager.
+
+## Tips
+
+* Be specific: "the checkout line took 20 minutes" helps more than "it was slow".
+* If an employee went above and beyond, name them in the comments - recognition gets passed on.
+* Negative feedback will not be held against you; submissions are reviewed by management, not front-line staff, before any follow-up.
+
+## Before publishing
+
+* Decide who reads submissions and how often, and only promise follow-ups if someone is actually staffed to send them - state the response window (for example "a manager replies within 2 business days") next to the email field.
+* If you plan to quote feedback in testimonials or marketing, get the customer's permission separately; submitting this form does not grant publication rights.
+* Keep the rating scales consistent across channels (in-store QR code, email receipt link) so results can be compared month over month.
+* After any field changes, regenerate the Excel export from this yaml rather than editing the spreadsheet by hand.

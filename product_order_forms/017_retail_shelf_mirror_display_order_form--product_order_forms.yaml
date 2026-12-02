@@ -4,186 +4,119 @@ inputSchema:
     title: Retail Shelf Mirror Display Order Form
     pages:
     - id: 1
-      name: store_info
-      label: Store Information
-      hint: null
+      name: store_name
+      label: Store Name
+      hint: Legal or trade name of the retail location receiving the display
       type: text
       options: []
-      required: false
-    - id: 2
-      name: product_details
-      label: Product Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: order_info
-      label: Order Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: order_date
-      label: Order Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: order_time
-      label: Order Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: product_id
-      label: Product Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: order_id
-      label: Order Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: product_type
-      label: Product Type
-      hint: null
-      type: select_one
-      options:
-      - Type A
-      - Type B
-      - Type C
       required: true
-    - id: 10
-      name: product_quantity
-      label: Product Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: shelf_number
-      label: Shelf Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
+    - id: 2
       name: store_address
       label: Store Address
-      hint: null
+      hint: Street, city, state, and ZIP where the display will be installed
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_name
+      label: Contact Name
+      hint: Person authorized to receive and confirm this order
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: contact_email
+      label: Contact Email
+      hint: For order confirmation and shipping updates
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: contact_phone
+      label: Contact Phone
+      hint: Best number for delivery coordination
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: mirror_type
+      label: Mirror Display Type
+      hint: Choose the exact display model you are ordering
+      type: select_one
+      options:
+      - Standard flat shelf mirror
+      - Convex wide-angle mirror
+      - Acrylic safety mirror
+      - Adjustable tilt mirror
+      - Custom size — describe in notes
+      required: true
+    - id: 7
+      name: mirror_size
+      label: Mirror Size
+      hint: Nominal dimensions — e.g., 12 x 36 inches
+      type: select_one
+      options:
+      - 12 x 24 inches
+      - 12 x 36 inches
+      - 12 x 48 inches
+      - 16 x 36 inches
+      - Custom
+      required: true
+    - id: 8
+      name: quantity
+      label: Quantity
+      hint: Number of mirror units ordered
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: shelf_location
+      label: Shelf Location
+      hint: e.g., Aisle 5 dairy, end cap, checkout lane 2
       type: text
       options: []
       required: false
+    - id: 10
+      name: mounting_type
+      label: Mounting Type
+      hint: How the mirror attaches to the shelf or fixture
+      type: select_one
+      options:
+      - Clip-on
+      - Adhesive mount
+      - Magnetic mount
+      - Bracket mount
+      - To be determined with installer
+      required: true
+    - id: 11
+      name: needed_by_date
+      label: Needed By Date
+      hint: Date you need the displays on site — does not guarantee delivery
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: shipping_method
+      label: Shipping Method
+      hint: Choose how you want the order shipped
+      type: select_one
+      options:
+      - Standard ground
+      - Expedited
+      - Freight — large quantity
+      - Store pickup if available
+      required: true
     - id: 13
-      name: order_notes
-      label: Order Notes
-      hint: null
+      name: purchase_order_number
+      label: Purchase Order Number
+      hint: Your internal PO, if required for invoicing — or write None
       type: text
       options: []
       required: false
     - id: 14
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: store_name
-      label: Store Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: order_date_format
-      label: Order Date Format
-      hint: null
-      type: select_one
-      options:
-      - mm/dd/yyyy
-      - mm/dd/yy
-      - mm/dd
-      - yy-mm-dd
-      required: true
-    - id: 18
-      name: store_id
-      label: Store Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: store_phone
-      label: Store Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: order_id
-      label: Order Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: order_status
-      label: Order Status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - Closed
-      required: true
-    - id: 22
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: store_address
-      label: Store Address
-      hint: null
+      name: order_notes
+      label: Order Notes
+      hint: Custom dimensions, installation notes, or special instructions
       type: text
       options: []
       required: false

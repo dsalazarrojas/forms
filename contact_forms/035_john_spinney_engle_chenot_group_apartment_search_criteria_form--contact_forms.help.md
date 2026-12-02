@@ -1,33 +1,39 @@
-# john_spinney_engle_chenot_group_apartment_search_criteria_form - Help Guide
+# Apartment Search Criteria Questionnaire — Help Guide
+
 ## Purpose
-This form is used to provide search criteria for apartments.
+This questionnaire tells our leasing team what you need in your next home so we can send you listings worth your time. It collects your contact details, target move-in date, budget, space requirements, preferred neighborhoods, and the features you consider non-negotiable. An agent matches your criteria against available units and emails you a curated list, usually within two business days. Anyone starting or refining an apartment search can use it — no lease commitment is involved.
 
 ## How To Complete This Form
-To complete this form, simply fill out the relevant fields with your desired search criteria. You can leave any field blank if you don't have a specific preference for it.
+1. Enter your name and email address; add a phone number if you want fast alerts about new units.
+2. Give us your target move-in date and the maximum monthly rent you can go up to.
+3. Choose the unit type and minimum bedroom count that would actually work for you.
+4. List the neighborhoods or commute anchors you want to live near.
+5. Pick your must-have features, tell us about pets or accessibility needs, add any final notes, and submit.
 
 ## Field-by-Field Explanation
-* **Apartment Address** (`apartment_address`, text, optional): Enter the address of the apartment you're looking for.
-* **Apartment Number** (`apartment_number`, number, optional): Enter the apartment number (if applicable).
-* **Unit Type** (`unit_type`, select_one, optional): Select the type of unit you're interested in (Apartment, Condo, or Townhouse).
-* **Number of Bedrooms** (`bedrooms`, number, optional): Enter the number of bedrooms you're looking for.
-* **Number of Bathrooms** (`baths`, number, optional): Enter the number of bathrooms you're looking for.
-* **Square Footage** (`square_footage`, number, optional): Enter the square footage of the apartment you're looking for.
-* **Rent** (`rent`, number, optional): Enter the monthly rent you're willing to pay.
-* **Lease Duration** (`lease_duration`, select_one, optional): Select the lease duration you're interested in (6 months, 12 months, 18 months, 24 months, 36 months, or Other).
-* **Pet Friendly** (`pet_friendly`, select_multiple, optional): Check the boxes if you have pets and are looking for a pet-friendly apartment.
-* **Smoking Policies** (`smoking_policies`, select_multiple, optional): Check the boxes if you're looking for a non-smoking building.
-* **Amenities** (`amenities`, select_multiple, optional): Check the boxes for the amenities you're interested in (e.g., "Yes" for a pool, "No" for no pool).
-* **Neighborhood** (`neighborhood`, text, optional): Enter the neighborhood you're looking for.
-* **Map URL** (`map_url`, text, optional): Enter the URL of the apartment's location on a map.
-* **Contact Name** (`contact_name`, text, optional): Enter the name of the contact person.
-* **Contact Email** (`contact_email`, email, optional): Enter the email of the contact person.
-* **Contact Phone** (`contact_phone`, text, optional): Enter the phone number of the contact person.
-* **Additional Comments** (`additional_comments`, text, optional): Enter any additional comments or notes about your search.
-* **Move In** (`move_in`, date, optional): Enter the date you plan to move in.
-* **Move Out** (`move_out`, date, optional): Enter the date you plan to move out.
-* **Price** (`price`, number, optional): Enter the price of the apartment you're looking for.
-* **Sq Ft** (`sqft`, number, optional): Enter the square footage of the apartment you're looking for.
-* **Beds** (`beds`, number, optional): Enter the number of bedrooms you're looking for.
-* **Baths** (`baths`, number, optional): Enter the number of bathrooms you're looking for.
-* **Stories** (`stories`, number, optional): Enter the number of stories (floors) in the building.
-* **Parking** (`parking`, select_multiple, optional): Check the boxes if you need parking.
+
+* **How This Works** (note): Explains what happens after you submit.
+* **Your Name** (required): Who we prepare the search for.
+* **Email Address** (required): Where your matched listings are sent.
+* **Phone Number** (optional): For quick alerts in a competitive market.
+* **Target Move-In Date** (required): Anchors which listings are realistic.
+* **Maximum Monthly Rent** (required): The ceiling we search under.
+* **Unit Type** (required): Apartment, condo, townhouse, house, or open to anything.
+* **Bedrooms Needed** (required): Your true minimum, not your ideal.
+* **Bathrooms Preferred** (optional): Minimum bathroom setup, if it matters to you.
+* **Preferred Neighborhoods** (required): Areas or commute anchors to focus the search.
+* **Lease Length You Want** (optional): Term length that fits your plans.
+* **Must-Have Features** (optional): Hard filters applied to every listing we send.
+* **Pets** (optional): Helps us screen building pet policies before wasting your time.
+* **Accessibility Requirements** (optional): Features the unit genuinely needs, not nice-to-haves.
+* **Anything Else?** (optional): Deal breakers and context for your agent.
+
+## Tips
+* Give your real maximum budget rather than an aspirational one — agents can only show you what exists in your range.
+* Be strict with must-have features and generous with everything else; too many hard filters shrinks the pool fast.
+
+## Before Publishing
+* Have your fair-housing compliance reviewer check this form and your follow-up process: never ask about familial status, religion, national origin, or other protected characteristics, and apply the same criteria to every applicant.
+* Keep the must-have feature list synchronized with the filters your listing database actually supports, so agents are not hand-filtering.
+* State on the page that submitting this form does not guarantee availability, approval, or any specific unit.
+* Explain how long you retain submissions and how renters can ask to be removed from your search list.

@@ -4,126 +4,88 @@ inputSchema:
     title: Handling Instructions Checklist
     pages:
     - id: 1
-      name: item_handling_steps
-      label: Item Handling Steps
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: special_instructions
-      label: Special Instructions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: confirmations
-      label: Confirmations
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: confirmations
-      label: Confirmations
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: warehouse_id
-      label: Warehouse
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: lab_id
-      label: Lab
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: manufacturer_id
-      label: Manufacturer
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: logistics_id
-      label: Logistics
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
       name: item_id
-      label: Item
-      hint: null
+      label: Item ID
+      hint: Enter the item ID or reference number.
       type: text
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 2
+      name: item_name
+      label: Item Name
+      hint: Enter the name of the item being handled.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: date
       label: Date
-      hint: null
+      hint: Enter the date these handling instructions are recorded.
       type: date
       options: []
-      required: false
-    - id: 11
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: item_status_id
-      label: Status
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 4
+      name: location
+      label: Item Location
+      hint: Select where the item is held or handled.
+      type: select_one
+      options:
+      - Warehouse
+      - Lab
+      - Manufacturer
+      - Logistics
+      - Other
+      required: true
+    - id: 5
+      name: item_status
+      label: Item Status
+      hint: Select whether the item is active or inactive.
+      type: select_one
       options:
       - Active
       - Inactive
+      required: true
+    - id: 6
+      name: handling_steps
+      label: Handling Steps
+      hint: Optional - list the steps required to handle this item correctly.
+      type: text
+      options: []
       required: false
-    - id: 13
-      name: warehouse_id
-      label: Warehouse
-      hint: null
+    - id: 7
+      name: special_instructions
+      label: Special Instructions
+      hint: Optional - enter any special instructions or notes about handling this item.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: item_weight
+      label: Weight
+      hint: Optional - enter the item's weight using the unit your team uses.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: item_width
+      label: Width
+      hint: Optional - enter the item's width using the unit your team uses.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: item_height
+      label: Height
+      hint: Optional - enter the item's height using the unit your team uses.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: confirmation
+      label: I confirm that I have reviewed these handling instructions.
+      hint: Select Yes to confirm you have reviewed the instructions for this item.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 14
-      name: item_weight
-      label: Weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: item_width
-      label: Width
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: item_height
-      label: Height
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true

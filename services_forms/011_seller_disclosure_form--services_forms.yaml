@@ -1,192 +1,157 @@
 inputSchema:
   type: object
   properties:
-    title: seller_disclosure_form
+    title: Used Item Seller Disclosure Form
     pages:
     - id: 1
-      name: seller_disclosure_form_page
-      label: seller_disclosure_form_page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: seller_disclosure
-      label: seller_disclosure
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: seller_disclosure_form_page_3
-      label: seller_disclosure_form_page_3
-      hint: null
+      name: item_description
+      label: Item Being Sold
+      hint: Describe the item you are selling, including brand, model, and any serial or identification numbers.
       type: text
       options: []
       required: true
-    - id: 4
-      name: seller_disclosure_form_page_4
-      label: seller_disclosure_form_page_4
-      hint: null
-      type: text
+    - id: 2
+      name: sale_price
+      label: Agreed Sale Price (USD)
+      hint: Enter the price the buyer has agreed to pay for this item.
+      type: number
       options: []
-      required: false
-    - id: 5
-      name: seller_disclosure_form_page_5
-      label: seller_disclosure_form_page_5
-      hint: null
+      required: true
+    - id: 3
+      name: ownership_length
+      label: How Long Have You Owned This Item?
+      hint: Choose the option that best describes how long you have owned the item.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - New, never used
+      - Less than 1 year
+      - 1 to 3 years
+      - 3 to 5 years
+      - More than 5 years
+      required: true
+    - id: 4
+      name: current_condition
+      label: Current Condition
+      hint: Select the overall condition of the item as you would honestly describe it to a buyer.
+      type: select_one
+      options:
+      - New
+      - Like New
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 5
+      name: known_defects
+      label: Known Defects or Damage
+      hint: Select all that apply. Leave blank if you are not aware of any defects.
+      type: select_multiple
+      options:
+      - Cosmetic damage
+      - Mechanical issue
+      - Electrical issue
+      - Water damage
+      - Missing parts
+      - Other
       required: false
     - id: 6
-      name: seller_disclosure_form_page_6
-      label: seller_disclosure_form_page_6
-      hint: null
+      name: defect_details
+      label: Details About Defects
+      hint: Describe each defect or damage you selected above in as much detail as you can.
       type: text
       options: []
       required: false
     - id: 7
-      name: seller_disclosure_form_page_7
-      label: seller_disclosure_form_page_7
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: repaired_or_modified
+      label: Has the Item Been Repaired or Modified?
+      hint: Tell the buyer if any repairs or modifications have been made since you acquired the item.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 8
-      name: seller_disclosure_form_page_8
-      label: seller_disclosure_form_page_8
-      hint: null
+      name: repair_details
+      label: Repairs or Modifications Details
+      hint: Describe what was repaired or modified, roughly when it was done, and by whom.
       type: text
       options: []
       required: false
     - id: 9
-      name: seller_disclosure_form_page_9
-      label: seller_disclosure_form_page_9
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: warranty_status
+      label: Is the Item Covered by an Active Warranty?
+      hint: Indicate whether a manufacturer or extended warranty is still in effect.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 10
-      name: seller_disclosure_form_page_10
-      label: seller_disclosure_form_page_10
-      hint: null
+      name: warranty_details
+      label: Warranty Details
+      hint: Give the warranty provider's name and the expiration date, if known.
       type: text
       options: []
       required: false
     - id: 11
-      name: seller_disclosure
-      label: seller_disclosure
-      hint: null
-      type: select_multiple
+      name: outstanding_liens
+      label: Are There Outstanding Loans or Liens on the Item?
+      hint: Disclose any unpaid loan, lease, or lien against the item that would affect ownership.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 12
-      name: seller_disclosure_form_page_12
-      label: seller_disclosure_form_page_12
-      hint: null
+      name: usage_reading
+      label: Odometer or Usage Reading
+      hint: Enter the current mileage or total hours of use, if the item tracks usage.
       type: text
       options: []
       required: false
     - id: 13
-      name: seller_disclosure_form_page_13
-      label: seller_disclosure_form_page_13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: seller_disclosure_form_page_14
-      label: seller_disclosure_form_page_14
-      hint: null
+      name: paperwork_available
+      label: Do You Have the Original Receipt or Paperwork?
+      hint: Tell the buyer whether the original receipt, manual, or title documents are available.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Partial
       required: false
-    - id: 15
-      name: seller_disclosure_form_page_15
-      label: seller_disclosure_form_page_15
-      hint: null
+    - id: 14
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else a buyer should know about the item that was not covered above.
       type: text
       options: []
       required: false
+    - id: 15
+      name: seller_name
+      label: Seller Name
+      hint: Enter the full legal name of the person completing this disclosure.
+      type: text
+      options: []
+      required: true
     - id: 16
-      name: seller_disclosure_form_page_16
-      label: seller_disclosure_form_page_16
-      hint: null
+      name: seller_phone
+      label: Seller Phone Number
+      hint: Provide a phone number where the buyer can reach you about the sale.
       type: text
       options: []
       required: false
     - id: 17
-      name: seller_disclosure_form_page_17
-      label: seller_disclosure_form_page_17
-      hint: null
-      type: text
+      name: seller_email
+      label: Seller Email Address
+      hint: Provide an email address where the buyer can reach you about the sale.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 18
-      name: seller_disclosure_form_page_18
-      label: seller_disclosure_form_page_18
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: seller_disclosure_form_page_19
-      label: seller_disclosure_form_page_19
-      hint: null
-      type: text
+      name: disclosure_date
+      label: Date of Disclosure
+      hint: Enter the date this disclosure form is completed.
+      type: date
       options: []
-      required: false
-    - id: 20
-      name: seller_disclosure_form_page_20
-      label: seller_disclosure_form_page_20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: seller_disclosure_form_page_21
-      label: seller_disclosure_form_page_21
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: seller_disclosure_form_page_22
-      label: seller_disclosure_form_page_22
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: seller_disclosure_form_page_23
-      label: seller_disclosure_form_page_23
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: seller_disclosure_form_page_24
-      label: seller_disclosure_form_page_24
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: seller_disclosure_form_page_25
-      label: seller_disclosure_form_page_25
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

@@ -1,41 +1,31 @@
-# hvac_preventive_maintenance_form - Help Guide
+# HVAC Preventive Maintenance Form
+
 ## Purpose
-This form is used to record and document information for preventive maintenance activities for HVAC systems and equipment. It helps maintain accurate records, track progress, and ensure that scheduled maintenance is performed on time.
 
-## How To Complete This Form
-1. Review the system's current status and identify the equipment that requires maintenance.
-2. Select the maintenance interval and type (Planned, Preventive, Corrective) as per the organization's policies.
-3. Indicate if the equipment is in operation or under maintenance.
-4. Fill in the reading values (temperature, humidity, voltage, amperage, pressure, water level) as applicable.
-5. Add any comments or notes relevant to the maintenance activity.
-6. Select the date and time of the maintenance activity.
-7. Enter the location and notes regarding the equipment.
-8. Add any comments or notes about the equipment.
+Facility technicians use this form to document each preventive maintenance visit on an HVAC unit. It records who did the work, when and where, which checks and tasks were completed, the system's condition afterwards, and when the next visit is due. The completed form becomes a maintenance history that helps facilities teams track equipment health, plan future service, and demonstrate that scheduled upkeep was performed.
 
-## Field-by-Field Explanation
+## How to fill it out
 
-* **System Name** (`system_name`, Text, Optional): Enter the name of the system being maintained.
-* **Maintenance Interval** (`maintenance_interval`, Text, Optional): Enter the interval at which maintenance is performed.
-* **Equipment List** (`equipment_list`, Select Multiple, Optional): Check the boxes indicating which equipment requires maintenance.
-* **Maintenance Type** (`maintenance_type`, Select One, Optional): Select the type of maintenance (Planned, Preventive, Corrective) as per organization's policies.
-* **Next Maintenance Date** (`next_maintenance_date`, Date, Optional): Record the date of the next scheduled maintenance.
-* **Technician Name** (`technician_name`, Text, Optional): Enter the name of the maintenance technician performing the work.
-* **Comments** (`comments`, Text, Optional): Add any comments or notes regarding the maintenance activity.
-* **Assigned Tool** (`assigned_tool`, Text, Optional): Record the tool or equipment used for maintenance.
-* **System Status** (`system_status`, Select One, Optional): Indicate the system's status (Operating, Shut down, Under maintenance, Off line, Out of order, Other).
-* **Temperature Reading** (`temperature_reading`, Number, Optional): Record the temperature reading as applicable.
-* **Humidity Reading** (`humidity_reading`, Number, Optional): Record the humidity reading as applicable.
-* **Voltage Reading** (`voltage_reading`, Number, Optional): Record the voltage reading as applicable.
-* **Amperage Reading** (`amperage_reading`, Number, Optional): Record the amperage reading as applicable.
-* **Pressure Reading** (`pressure_reading`, Number, Optional): Record the pressure reading as applicable.
-* **Water Level Reading** (`water_level_reading`, Number, Optional): Record the water level reading as applicable.
-* **Other Reading** (`other_reading`, Text, Optional): Record any other relevant reading not captured above.
-* **Notes** (`notes`, Note, Optional): Add any notes or comments regarding the equipment.
-* **Date** (`date`, Date, Optional): Record the date of the maintenance activity.
-* **Time** (`time`, Time, Optional): Record the time of the maintenance activity.
-* **Location** (`location`, Text, Optional): Enter the location of the equipment.
-* **Equipment Notes** (`equipment_notes`, Text, Optional): Add any notes or comments regarding the equipment.
-* **Comments** (`comments`, Text, Optional): Add any comments or notes regarding the activity.
-* **Temperature Reading 2** (`temperature_reading2`, Number, Optional): Record the temperature reading 2 as applicable.
-* **Humidity Reading 2** (`humidity_reading2`, Number, Optional): Record the humidity reading 2 as applicable.
-* **Assigned Tool 2** (`assigned_tool2`, Text, Optional): Record the tool or equipment used for maintenance 2.
+- **Technician Name** — Your name, so the maintenance record can be attributed correctly.
+- **Maintenance Date** — The date the work was performed.
+- **Start Time** — The time you began the maintenance visit.
+- **Unit Location** — Where the unit is installed, such as a building and room or roof area.
+- **Unit ID or Tag** — The equipment identifier from the asset tag, if the unit has one.
+- **Maintenance Type** — What kind of visit this is. Most scheduled upkeep is "Scheduled preventive."
+- **Air Filter Replaced** — Answer "Yes" only if a new filter was actually installed.
+- **Coils Cleaned** — Whether you cleaned the evaporator and condenser coils.
+- **Condensate Drain Checked** — Whether you inspected and cleared the condensate drain line.
+- **Electrical Connections Checked** — Whether wiring and connections were inspected for looseness or wear.
+- **System Status After Maintenance** — The condition of the system when you finished, including whether it was left running.
+- **Supply Air Temperature / Return Air Temperature** — Optional. Measured temperatures in degrees Fahrenheit, if your procedures call for them.
+- **Refrigerant Pressure** — Optional. Record the pressure reading you took; note the gauge or line in the comments.
+- **Next Maintenance Due Date** — The date of the next scheduled maintenance visit, based on your service interval.
+- **Parts and Services Used** — Optional. List any parts installed or services performed beyond the routine checks.
+- **Findings and Notes** — Optional. Describe issues found, repairs made, or follow-up items for a future visit.
+
+## Before publishing
+
+- Confirm that this checklist matches the actual preventive maintenance tasks your team performs; do not list checks that technicians will not complete.
+- Safety first: any work on electrical or refrigerant systems must follow your facility's lockout/tagout and technician qualification requirements, and this form should not imply that maintenance creates compliance with any specific regulation.
+- Decide how records will be stored and retained, and whether these forms feed a larger work-order or asset-management system.
+- Review the required fields with a lead technician so the form enforces the information your records actually need, such as filter and drain checks.

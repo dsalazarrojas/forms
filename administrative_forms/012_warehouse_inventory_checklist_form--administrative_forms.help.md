@@ -1,30 +1,31 @@
-# warehouse_inventory_checklist_form - Help Guide
+# Warehouse Inventory Checklist - Help Guide
+
 ## Purpose
-The warehouse inventory checklist form is used to track and manage individual items in the warehouse, including their descriptions, quantities, values, statuses, locations, and reorder dates. This form helps warehouse staff to accurately record and update item information, ensuring that the inventory is properly managed and accounted for.
+
+This checklist records the results of a physical inventory count in the warehouse. It is used by warehouse staff and inventory controllers during cycle counts or full stocktakes. The form captures what was counted, where it is stored, its condition, and whether replenishment is needed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Ensure you have access to the form and have reviewed the instructions carefully.
-2. Select the page with the relevant information for the item you are tracking (e.g., page 1).
-3. Fill out each field accordingly, starting with the item description field.
-4. Enter the item quantity in the quantity field.
-5. Select the item status from the status field (Active or Inactive).
-6. Select the item location from the location field (Yes or No).
-7. If applicable, select the item reorder date from the date field.
-8. Enter any relevant notes or comments about the item in the notes field.
+Complete one submission per item or location counted. Enter the inventory date, your name, and the warehouse zone first, then record the item description, quantity counted, unit, condition, storage location, and reorder assessment. Add notes about any discrepancies or damage before submitting.
 
 ## Field-by-Field Explanation
 
-* **item description** (text): Enter a brief description of the item being tracked, including any relevant identifying characteristics or codes.
-* **item quantity** (number): Enter the current quantity of the item in stock.
-* **item value** (number): Enter the monetary value of the item.
-* **item status** (select_one): Select the current status of the item (Active or Inactive).
-* **item location** (select_multiple): Select whether the item is located at a specific location (Yes or No).
-* **item reorder** (date): Enter the date when the item should be reordered or restocked.
-* **item notes** (note): Enter any relevant notes or comments about the item.
+- **Inventory Date** (`inventory_date`, date, required): Date of the physical count.
+- **Checked By** (`checked_by`, text, required): Name of the person who performed the count.
+- **Warehouse or Zone** (`warehouse_location`, text, required): Area counted.
+- **Item Description** (`item_description`, text, required): Item name or SKU.
+- **Quantity Counted** (`item_quantity`, number, required): Verified on-hand quantity.
+- **Unit of Measure** (`unit_of_measure`, select_one, required): How the quantity is measured.
+- **Item Condition** (`item_condition`, select_one, required): Observed condition of the stock.
+- **Storage Location** (`storage_location`, text, optional): Bin or rack identifier.
+- **Reorder Needed** (`reorder_needed`, select_one, required): Whether replenishment is triggered.
+- **Notes** (`item_notes`, text, optional): Discrepancies, damage, or follow-up actions.
 
 ## Tips
-* Ensure that all fields are completed accurately and thoroughly to maintain accurate inventory records.
-* If you are unsure about the status or location of an item, please research and verify before completing the form.
-* If you are entering a reorder date, use the format MM/DD/YYYY to ensure accurate date formatting.
+
+- Count blind where possible — check the shelf first, then compare to the system to reduce confirmation bias.
+- Report damaged or expired stock immediately rather than leaving it in the count location.
+
+## Before publishing
+
+This checklist is an internal stock record — it does not on its own ensure accounting accuracy or regulatory compliance. Set your reorder points, units, and condition categories to match the inventory system you actually use, and decide whether each line item should be a separate submission or a repeating batch. Restrict who can submit counts and reconcile physical counts against system quantities before adjusting inventory.

@@ -1,65 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: kyc_form
+    title: Know Your Customer Verification Form
     pages:
     - id: 1
-      name: customer_details
-      label: customer_details
-      hint: null
+      name: full_name
+      label: Full Legal Name
+      hint: Enter your full legal name as it appears on your ID
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: signature
-      label: signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 3
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Select your date of birth
       type: date
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 3
       name: nationality
-      label: nationality
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: customer_type
-      label: customer_type
-      hint: null
+      label: Nationality
+      hint: Enter your nationality or country of citizenship
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: id_type
+      label: ID Document Type
+      hint: Select the type of ID you will provide
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Passport
+      - National ID Card
+      - Driver's License
+      - Other Government-Issued ID
+      required: true
+    - id: 5
+      name: id_number
+      label: ID Document Number
+      hint: Enter the number from your selected ID document
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: address
+      label: Residential Address
+      hint: Enter your current residential address
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: contact_details
-      label: contact_details
-      hint: null
+      name: customer_type
+      label: Customer Type
+      hint: Select the category that best describes you
+      type: select_one
+      options:
+      - Individual
+      - Business Entity
+      - Joint Account
+      - Other
+      required: true
+    - id: 8
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email address for verification follow-up
+      type: email
+      options: []
+      required: true
+    - id: 9
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number for verification follow-up
       type: text
       options: []
       required: false
-    - id: 8
-      name: customer_id
-      label: customer_id
-      hint: null
-      type: number
-      options: []
-      required: false
+    - id: 10
+      name: declaration
+      label: Declaration
+      hint: Confirm that the information you provided is true and complete
+      type: select_one
+      options:
+      - I confirm the information is true and complete
+      required: true

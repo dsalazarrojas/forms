@@ -1,184 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: equal_opportunity_monitoring_form_template
+    title: Equal Opportunity Monitoring Form Template
     pages:
     - id: 1
-      name: employee_id
-      label: Employee ID
-      hint: null
-      type: number
-      options: []
+      name: monitoring_purpose
+      label: Purpose of Monitoring
+      hint: Select the recruitment or employment process this monitoring exercise covers.
+      type: select_one
+      options:
+      - Recruitment
+      - Promotion
+      - Training and development
+      - Pay and conditions
+      - Grievance or discipline
+      - Other
       required: true
     - id: 2
-      name: employee_name
-      label: employee_name
-      hint: null
-      type: text
+      name: monitoring_date
+      label: Monitoring Date
+      hint: Enter the date the monitoring exercise covers.
+      type: date
       options: []
       required: true
     - id: 3
-      name: job_title
-      label: job_title
-      hint: null
+      name: age_range
+      label: Age Range
+      hint: Optional. Select your age range. This is voluntary.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: true
+      - Under 25
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55-64
+      - 65 and over
+      - Prefer not to say
+      required: false
     - id: 4
-      name: department
-      label: department
-      hint: null
-      type: select_multiple
+      name: gender
+      label: Gender
+      hint: Optional. Select the option you identify with. This is voluntary.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: true
+      - Female
+      - Male
+      - Non-binary
+      - Other
+      - Prefer not to say
+      required: false
     - id: 5
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: true
+      name: ethnicity
+      label: Ethnicity
+      hint: Optional. Select the ethnic group you identify with. This is voluntary and will not affect any decisions about you.
+      type: select_one
+      options:
+      - White
+      - Black or African American
+      - Hispanic or Latino
+      - Asian
+      - American Indian or Alaska Native
+      - Native Hawaiian or Other Pacific Islander
+      - Two or More Races
+      - Other
+      - Prefer not to say
+      required: false
     - id: 6
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: true
+      name: disability_status
+      label: Disability Status
+      hint: Optional. Indicate whether you have a disability. This is voluntary and will not affect any decisions about you.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Prefer not to say
+      required: false
     - id: 7
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: department_location
+      label: Department or Location
+      hint: Optional. Enter the department or location this monitoring exercise covers.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 8
-      name: phone_number
-      label: phone_number
-      hint: null
+      name: comments
+      label: Comments
+      hint: Optional. Add any notes about the monitoring exercise.
       type: text
-      options: []
-      required: true
-    - id: 9
-      name: comment
-      label: comment
-      hint: null
-      type: note
       options: []
       required: false
-    - id: 10
-      name: submitter_name
-      label: submittor_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: submitter_email
-      label: submittor_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 12
-      name: submitter_phone
-      label: submittor_phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: date_submitted
-      label: date_submitted
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: time_submitted
-      label: time_submitted
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: submitter_comments
-      label: submittor_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: submitter_position
-      label: submittor_position
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: submitter_department
-      label: submittor_department
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: submitter_supervisor
-      label: submittor_supervisor
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: submitter_job_title
-      label: submittor_job_title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: submitter_diversity_group
-      label: submittor_diversity_group
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: submitter_ethnicity
-      label: submittor_ethnicity
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 22
-      name: submitter_race
-      label: submittor_race
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 23
-      name: submitter_disability
-      label: submittor_disability
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 24
-      name: submitter_comments
-      label: submittor_comments
-      hint: null
-      type: note
-      options: []
-      required: true

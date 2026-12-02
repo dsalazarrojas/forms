@@ -1,132 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: welding_inspection_form
+    title: Welding Inspection Report Form
     pages:
     - id: 1
-      name: welding_inspection_form_1
-      label: welding_inspection_form_1_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: inspection_date
-      label: inspection_date_label
-      hint: null
+      label: Inspection Date
+      hint: Select the date the inspection was performed
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: inspection_time
-      label: inspection_time_label
-      hint: null
+      label: Inspection Time
+      hint: Enter the time the inspection began
       type: time
       options: []
-      required: false
-    - id: 4
-      name: welders_name
-      label: welders_name_label
-      hint: null
+      required: true
+    - id: 3
+      name: project_name
+      label: Project or Job Name
+      hint: Enter the project, structure, or work order this inspection belongs to
       type: text
       options: []
-      required: false
-    - id: 5
-      name: welders_number
-      label: welders_number_label
-      hint: null
-      type: number
+      required: true
+    - id: 4
+      name: location
+      label: Inspection Location
+      hint: Enter the site, building, or shop where the weld was inspected
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: welder_name
+      label: Welder Name
+      hint: Enter the full name of the welder who performed the work
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: welders_id_number
-      label: welders_id_number_label
-      hint: null
-      type: number
+      name: welder_id_number
+      label: Welder ID or Certification Number
+      hint: Enter the welder's ID or qualification number if applicable
+      type: text
       options: []
       required: false
     - id: 7
-      name: production_process
-      label: production_process_label
-      hint: null
+      name: welding_process
+      label: Welding Process
+      hint: Select the welding process used for this joint
       type: select_one
       options:
-      - Saw
-      - Drill
-      - Laser
-      - Weld
+      - SMAW
+      - GMAW (MIG)
+      - FCAW
+      - GTAW (TIG)
+      - SAW
       - Other
-      required: false
+      required: true
     - id: 8
-      name: production_process_description
-      label: production_process_description_label
-      hint: null
+      name: joint_identification
+      label: Joint or Weld ID
+      hint: Enter the drawing, spool, or joint number being inspected
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: welder_id
-      label: welder_id_label
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: welder_type
-      label: welder_type_label
-      hint: null
+      name: inspection_method
+      label: Inspection Method
+      hint: Choose the method used for this inspection
       type: select_one
       options:
-      - MIG
-      - MAG
-      - FCA
-      - FCAW
-      - SECO
-      - SEF
-      required: false
+      - Visual (VT)
+      - Magnetic Particle (MT)
+      - Dye Penetrant (PT)
+      - Ultrasonic (UT)
+      - Radiographic (RT)
+      required: true
+    - id: 10
+      name: inspection_result
+      label: Inspection Result
+      hint: Select the overall result of the inspection
+      type: select_one
+      options:
+      - Accept
+      - Reject
+      - Repair Required
+      - Re-Inspect After Repair
+      required: true
     - id: 11
-      name: welder_rating
-      label: welder_rating_label
-      hint: null
+      name: defects_observed
+      label: Defects Observed
+      hint: Check any defects found or select No Defects if none
       type: select_multiple
       options:
-      - Poor
-      - Fair
-      - Good
-      - Excellent
+      - No Defects
+      - Porosity
+      - Undercut
+      - Lack of Fusion
+      - Cracks
+      - Incomplete Penetration
+      - Slag Inclusion
       required: false
     - id: 12
-      name: welder_comments
-      label: welder_comments_label
-      hint: null
+      name: inspection_notes
+      label: Inspection Notes
+      hint: Add measurements, photos referenced, or other observations
       type: text
       options: []
       required: false
     - id: 13
-      name: inspection_comments
-      label: inspection_comments_label
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the name of the person who performed the inspection
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: welder_supervisor_signature
-      label: welder_supervisor_signature_label
-      hint: null
+      name: inspector_signature
+      label: Inspector Signature
+      hint: Type your full name as your electronic signature for this report
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: production_supervisor_signature
-      label: production_supervisor_signature_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: quality_control_signature
-      label: quality_control_signature_label
-      hint: null
+      name: supervisor_signature
+      label: Supervisor Signature
+      hint: Type the reviewing supervisor's name if a second review was performed
       type: text
       options: []
       required: false

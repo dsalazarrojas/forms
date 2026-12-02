@@ -1,89 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: union_leader_information_form
+    title: Union Leader Information Form
     pages:
     - id: 1
-      name: union_leader_name
-      label: Union Leader Name
-      hint: null
+      name: leader_full_name
+      label: Full Name
+      hint: Legal name of the union leader.
       type: text
       options: []
       required: true
     - id: 2
-      name: union_leader_email
-      label: Union Leader Email
-      hint: null
+      name: leader_email
+      label: Email Address
+      hint: Work or union email for official correspondence.
       type: email
       options: []
       required: true
     - id: 3
-      name: union_leader_contact_number
-      label: Union Leader Phone
-      hint: null
+      name: leader_phone
+      label: Phone Number
+      hint: Best daytime phone number.
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: union_leadr_date_of_birth
-      label: Date of Birth
-      hint: YYYY-MM-DD
-      type: date
+      name: union_name
+      label: Union Name
+      hint: Full name of the union or local chapter.
+      type: text
       options: []
       required: true
     - id: 5
-      name: union_leader_title
-      label: Union Leader Title
-      hint: null
+      name: union_local_number
+      label: Union Local Number
+      hint: Local number or chapter identifier, if applicable.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: union_leadr_union
-      label: Union
-      hint: null
+      name: leadership_title
+      label: Leadership Title
+      hint: Your role (e.g., President, Vice President, Secretary, Steward).
       type: text
       options: []
       required: true
     - id: 7
-      name: union_leader_union_id
-      label: Union ID
-      hint: null
-      type: text
+      name: term_start_date
+      label: Term Start Date
+      hint: When your current leadership term began.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 8
-      name: union_leader_address
-      label: Union Leader Address
-      hint: null
+      name: mailing_address
+      label: Mailing Address
+      hint: Street address for official mail.
       type: text
       options: []
-      required: true
+      required: false
     - id: 9
-      name: union_leader_city
-      label: Union Leader City
-      hint: null
+      name: city
+      label: City
+      hint: City of the mailing address.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: union_leader_province
-      label: Union Leader Province
-      hint: null
+      name: province_or_state
+      label: Province or State
+      hint: Province, state, or region.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: union_leader_country
-      label: Union Leader Country
-      hint: null
+      name: postal_code
+      label: Postal or ZIP Code
+      hint: Postal or ZIP code for the mailing address.
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: union_leader_postal_code
-      label: Union Leader Postal Code
-      hint: null
+      name: country
+      label: Country
+      hint: Country of the mailing address.
       type: text
       options: []
-      required: true
+      required: false
+    - id: 13
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How should the organization contact you about union matters?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Mail
+      required: false
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional notes about your leadership role or availability.
+      type: text
+      options: []
+      required: false

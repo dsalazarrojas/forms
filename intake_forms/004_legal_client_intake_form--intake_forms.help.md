@@ -1,34 +1,43 @@
 # Legal Client Intake Form - Help Guide
+
 ## Purpose
-The Legal Client Intake Form is used to collect essential information from legal clients, enabling the legal team to understand their requirements and provide tailored services.
+The Legal Client Intake Form collects initial information from potential clients about the legal matter they need help with. Prospective clients provide their contact details and a description of their situation so the firm can screen the case for conflicts and fit. The firm uses the responses to decide whether to take on the matter and to prepare for an initial consultation.
 
 ## How To Complete This Form
-To fill out this form, please follow these steps:
-
-*   Fill in your First Name.
-*   Fill in your Last Name.
-*   Enter your Email address.
-*   Enter your Phone number.
-*   Select whether or not you have agreed to the terms and conditions. Please note that "Agreed" and "Agreed Other" are mutually exclusive options.
-*   (Optional) Enter your Date of Birth, Time of Birth, Address, State, Country, and Zip Code if you choose to provide them.
-*   Sign this form by placing your signature in the Signature field.
+1. Enter your name and contact details so the firm can reach you.
+2. Describe your legal matter in the notes field, keeping confidential details out of the form.
+3. Confirm your consent to the firm storing and using the information for this evaluation.
+4. Type your full legal name as an electronic signature, then submit.
 
 ## Field-by-Field Explanation
+### First Name
+* **First Name** (`text`, required): Enter your legal first name.
+### Last Name
+* **Last Name** (`text`, required): Enter your legal last name.
+### Email Address
+* **Email Address** (`email`, required): We will use this address for all correspondence about your inquiry.
+### Phone Number
+* **Phone Number** (`text`, required): Enter a phone number where the firm can reach you.
+### Date of Birth
+* **Date of Birth** (`date`, optional): Provide this only if it is relevant to the firm's conflict check.
+### Street Address
+* **Street Address** (`text`, optional): Enter your home or business street address.
+### State
+* **State** (`text`, optional): Enter the state where you are located.
+### Country
+* **Country** (`text`, optional): Enter the country where you are located.
+### ZIP Code
+* **ZIP Code** (`text`, optional): Enter your ZIP or postal code.
+### Describe Your Legal Matter
+* **Describe Your Legal Matter** (`note`, required): Briefly describe the legal matter so the firm can determine whether it can help. Do not include information you consider confidential.
+### Consent to Share Information
+* **Consent to Share Information** (`select_one`, required): Confirm that you consent to the firm contacting you about your inquiry and storing this information to evaluate the matter.
+### Electronic Signature
+* **Electronic Signature** (`note`, required): Type your full legal name to confirm the information above is accurate and truthful.
 
-*   **First Name** (`legal_client_first_name`, text, **required**): Please enter your first name here.
-*   **Last Name** (`legal_client_last_name`, text, **required**): Please enter your last name here.
-*   **Email** (`legal_client_email`, email, **required**): Enter your email address.
-*   **Phone** (`legal_client_phone`, text, **required**): Enter your phone number.
-*   **Agreed** (`legal_client_agreed`, select_one, **required**): Please select whether you have agreed to the terms and conditions.
-	+   **True**: You have agreed to the terms and conditions.
-	+   **False**: You have not agreed to the terms and conditions.
-*   **Agreed Other** (`legal_client_agreed_other`, text, optional): Please describe any other agreements or considerations here. (This field is not applicable if you selected "Agreed" above.)
-*   **Date of Birth** (`legal_client_date_of_birth`, date, optional): Enter your date of birth, if applicable.
-*   **Time of Birth** (`legal_client_time_of_birth`, time, optional): Enter your time of birth, if applicable.
-*   **Address** (second instance `legal_client_address`, text, optional): Enter your address, if applicable.
-*   **State** (`legal_client_state`, text, optional): Enter your state, if applicable.
-*   **Country** (`legal_client_country`, text, optional): Enter your country, if applicable.
-*   **Zip** (`legal_client_zip`, text, optional): Enter your zip code, if applicable.
-*   **Signature** (second instance `legal_client_signature`, note, optional): Place your signature here.
-
-Note: All fields marked "optional" can be left blank if not applicable or not provided.
+## Before Publishing
+- State clearly that completing this form does not create an attorney-client relationship and that no legal services are provided until the firm formally accepts the engagement.
+- Ask prospective clients not to submit privileged, confidential, or sensitive information in the form.
+- Confirm which jurisdiction the firm is licensed in and what types of matters it accepts before promoting the form.
+- Set expectations for how long the firm takes to respond to intake submissions.
+- Make sure the privacy and consent notice matches how the firm actually stores and uses the information, and who can access it.

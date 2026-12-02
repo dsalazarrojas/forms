@@ -1,95 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: credit_strategy_session_registration
+    title: Credit Strategy Session Registration
     pages:
     - id: 1
-      name: session_details
-      label: Session Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name as you would like it on the session materials.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_count
-      label: Session Participants
-      hint: null
-      type: select_one
-      options:
-      - Fewer than 5
-      - 5 or more
-      required: false
+      name: email
+      label: Email Address
+      hint: We will send calendar invite and session link to this address.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: participant_names
-      label: Participant Names
-      hint: null
-      type: text
+      name: phone
+      label: Phone Number
+      hint: Optional phone for session reminders.
+      type: phone
       options: []
       required: false
     - id: 4
-      name: participant_roles
-      label: Participant Roles
-      hint: null
+      name: organization
+      label: Organization
+      hint: Company or school you represent, if any.
       type: text
       options: []
       required: false
     - id: 5
-      name: session_date
-      label: Schedule Date
-      hint: null
-      type: date
+      name: role
+      label: Your Role
+      hint: For example, Small Business Owner, Finance Manager, or Student.
+      type: text
       options: []
       required: false
     - id: 6
+      name: session_date
+      label: Preferred Session Date
+      hint: Choose your first choice date for the session.
+      type: date
+      options: []
+      required: true
+    - id: 7
       name: session_time
-      label: Session Time
-      hint: null
+      label: Preferred Session Time
+      hint: Select your preferred start time in your local time zone.
       type: time
       options: []
-      required: false
-    - id: 7
-      name: session_notes
-      label: Session Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: credit_strategy
-      label: Credit Strategy
-      hint: null
-      type: select_multiple
+      name: session_format
+      label: Session Format
+      hint: How would you like to attend?
+      type: select_one
       options:
-      - Good
-      - Fair
-      required: false
+      - One-on-One Consultation
+      - Small Group Workshop
+      - Webinar
+      required: true
     - id: 9
-      name: credit_strategy_description
-      label: Credit Strategy Description
-      hint: null
+      name: goals
+      label: What Do You Want to Cover?
+      hint: Briefly describe what you hope to get from the session, for example building business credit or reviewing debt strategy.
       type: text
       options: []
       required: false
     - id: 10
       name: contact_method
       label: Preferred Contact Method
-      hint: null
+      hint: How should we reach you about scheduling?
       type: select_one
       options:
       - Email
       - Phone
-      required: false
-    - id: 11
-      name: additional_notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
+      - Either
       required: false

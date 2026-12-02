@@ -1,47 +1,54 @@
 # Science Center Evaluation Form - Help Guide
+
 ## Purpose
-The Science Center Evaluation Form is designed to gather feedback and evaluation from users about their experience at science centers. This form is used by science center staff or administrators to collect data on various aspects of their services, including the quality of exhibits, programs, and overall experience.
+
+This evaluation form collects feedback from visitors about their visit to the science center: when they came, how they would rate the overall experience and the exhibits, which programs they tried, and what they think could be improved. The visitor can fill it out at the end of a visit or at home. The center's staff and administrators use the responses to decide what to keep, fix, or expand in the exhibits and programs.
 
 ## How To Complete This Form
 
-1. The form is divided into multiple pages, each with several fields.
-2. Please answer each question carefully, making sure to provide as much detail as possible.
-3. If you have a comment or feedback for a particular question, please type it in the corresponding field.
-4. If you have no experience in a particular area, please choose "No" or select "None" as required.
-5. Make sure to fill out all fields that are marked as "required".
-6. Use the text fields to provide any additional comments or details that are not included in the select fields.
-7. Once you have filled out all the required fields, click the "submit" button to complete and submit the form.
+To complete this form, please follow these steps:
+
+1. Enter the date you visited the science center.
+2. Rate your overall experience and the exhibits honestly, using the rating options provided.
+3. Select every program or activity you actually tried, and tell us your favorite exhibit if you have one.
+4. Complete all required fields, denoted by an asterisk (\*) next to the field label.
+5. Leave name, email, and other optional fields blank if you prefer not to share them.
 
 ## Field-by-Field Explanation
 
-* **first_page**: This is the first page of the form. Please fill out this page first.
-* **second_page**: This is the second page of the form. If you are not asked to move on to the next page, please stay on this page.
-* **science_areas**: Please select all areas of science that you have experience in. If you have experience in other areas not listed, please type it in the **science_areas_other** field.
-* **science_areas_other**: If you have experience in other areas not listed, please select "Yes" and type in the text field.
-* **science_centers**: Please select all science centers you have experience in. If you have experience in other centers not listed, please type it in the **science_centers_other** field.
-* **overall_experience**: Please select your overall experience in science centers. If you have experience that does not fit into any of the options, please type it in the **overall_experience_other** field.
-* **exhibits**: Please select all exhibits that you have experience with. If you have experience in other exhibits not listed, please type it in the **exhibits_other** field.
-* **programs**: Please select all programs that you have experience with. If you have experience in other programs not listed, please type it in the **programs_other** field.
-* **recommendations**: Please select all recommendations that you have experience with. If you have experience in other recommendations not listed, please type it in the **recommendations_other** field.
-* **comments**: Please use this field to provide any additional comments or feedback about your experience at science centers.
-* **first_name**: Please type in your first name.
-* **email**: Please type in your email address.
-* **phone**: Please type in your phone number.
-* **submit**: This is the date and time you completed the form.
-* **submit_time**: This is the time you completed the form.
-* **science_areas_other_text**: If you selected "Yes" in the science_areas field, please type in the text field.
-* **overall_experience_other**: If you selected "Yes" in the overall_experience field, please type in the text field.
-* **exhibits_other**: If you selected "Yes" in the exhibits field, please type in the text field.
-* **programs_other**: If you selected "Yes" in the programs field, please type in the text field.
-* **recommendations_other**: If you selected "Yes" in the recommendations field, please type in the text field.
-* **science_areas_other_text**: If you selected "Yes" in the science_areas field, please type in the text field.
-* **overall_experience_other_text**: If you selected "Yes" in the overall_experience field, please type in the text field.
-* **exhibits_other_text**: If you selected "Yes" in the exhibits field, please type in the text field.
-* **programs_other_text**: If you selected "Yes" in the programs field, please type in the text field.
-* **recommendations_other_text**: If you selected "Yes" in the recommendations field, please type in the text field.
+### 1. Visit Date (\*)
+Enter the date you visited the science center, so the team can connect feedback to what was on display that day.
 
-## Tips
-* Please make sure to answer all questions carefully and truthfully.
-* If you need help or have any questions, don't hesitate to ask.
-* The form is designed to be completed in a few minutes, so please take your time and answer all questions thoroughly.
-* If you have any feedback or suggestions, please don't hesitate to share them with us.
+### 2. First Name (Optional)
+Enter your first name only if you want to. It is not required to leave feedback.
+
+### 3. Email Address (Optional)
+Enter an email only if you would like a response or follow-up from the center. You can leave it blank and still submit the form.
+
+### 4. Overall Experience (\*)
+Rate your overall visit from "Excellent" to "Very Poor."
+
+### 5. Likelihood to Recommend
+Choose how likely you are to recommend the science center to a friend or family, from "Definitely" to "Definitely Not."
+
+### 6. Rating of the Exhibits
+Rate the quality of the exhibits you saw from "Excellent" to "Poor."
+
+### 7. Programs or Activities You Tried
+Select every program or activity you took part in, such as hands-on science activities, live demonstrations, the planetarium show, guided tours, or workshops. Select "None" if you did not take part in any.
+
+### 8. Favorite Exhibit
+Tell the center which exhibit you enjoyed most, if you have a favorite.
+
+### 9. Areas to Improve
+Select any part of your visit you think the center could improve, such as exhibits, programs, cleanliness, staff helpfulness, parking, food, or the gift shop.
+
+### 10. Additional Comments
+Use this space for any other feedback about your visit.
+
+## Before publishing
+
+- This is a public feedback form, so keep identifying information optional and explain in the form that name and email are not required to submit feedback.
+- If visitors under 18 may complete it, do not collect more than necessary and avoid questions that could identify a child individually.
+- Tell visitors how the feedback will be used and how long responses will be kept, and limit access to the staff who analyze the results.
+- Do not imply that ratings or comments will be published or tied to any prize or discount unless you actually intend that; keep the stated use accurate.

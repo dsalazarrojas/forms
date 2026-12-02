@@ -1,39 +1,31 @@
-# customer_communication_preference_questionnaire - Help Guide
+# Customer Communication Preference Questionnaire - Help Guide
+
 ## Purpose
-This form collects information about customers' preferred communication methods, frequency, and language to help businesses tailor their communication strategy and build a stronger relationship with their customers.
+
+This questionnaire lets customers tell a business how, how often, and in what language they want to be contacted. Customers use it to set their communication preferences so they receive the messages they want and avoid the ones they do not. It collects the preferred contact method, frequency, message types, language, and any timing notes, which the marketing and support teams apply to their contact lists and campaigns.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Please select the preferred contact method(s) by choosing from the options: Email, Phone, Mail, or None.
-2. Choose the frequency of contact that suits you best: Daily, Weekly, Monthly, or Never.
-3. Select the preferred message type: Newsletter, Promotions, Transactional, or None.
-4. Choose your preferred language: English, Spanish, French, or None.
-5. Optionally, select the specific time for phone, email, or mail contacts.
-6. Enter any additional text in the text boxes (note_text_1 to note_text_6) if needed.
+1. Fill in the required fields marked with an asterisk (*): Email, Preferred Contact Method, Contact Frequency, and Message Types You Want.
+2. In Message Types You Want, select every type you are actually interested in. Leave out anything you do not want to receive.
+3. Choosing "Never" as a method or frequency means you do not want to be contacted that way — we will not use it. Submit once your choices reflect how you want us to reach you.
 
 ## Field-by-Field Explanation
 
-* **preferred_contact_method** (`preferred_contact_method`, select_one, optional): Select the method you prefer to be contacted through: Email, Phone, Mail, or None.
-* **preferred_contact_frequency** (`preferred_contact_frequency`, select_multiple, optional): Choose the frequency of contact that suits you best: Daily, Weekly, Monthly, or Never.
-* **preferred_channel** (`preferred_channel`, select_multiple, optional): Select the method(s) you prefer to receive contact through: Phone, Email, Mail, or None.
-* **preferred_message_type** (`preferred_message_type`, select_one, optional): Select the type of message you prefer to receive: Newsletter, Promotions, Transactional, or None.
-* **preferred_language** (`preferred_language`, select_one, optional): Choose your preferred language: English, Spanish, French, or None.
-* **preferred_contact_time** (`preferred_contact_time`, time, optional): Select the specific time for phone, email, or mail contacts.
-* **preferred_email_frequency** (`preferred_email_frequency`, select_multiple, optional): Choose the frequency of email contacts: Daily, Weekly, Monthly, or Never.
-* **preferred_phone_call_frequency** (`preferred_phone_call_frequency`, select_multiple, optional): Choose the frequency of phone calls: Daily, Weekly, Monthly, or Never.
-* **preferred_mail_frequency** (`preferred_mail_frequency`, select_multiple, optional): Choose the frequency of mail contacts: Daily, Weekly, Monthly, or Never.
-* **note_text_1** (`note_text_1`, text, optional): Enter any additional text if needed.
-* **note_text_2** (`note_text_2`, text, optional): Enter any additional text if needed.
-* **note_text_3** (`note_text_3`, text, optional): Enter any additional text if needed.
-* **note_text_4** (`note_text_4`, text, optional): Enter any additional text if needed.
-* **note_text_5** (`note_text_5`, text, optional): Enter any additional text if needed.
-* **note_text_6** (`note_text_6`, text, optional): Enter any additional text if needed.
-* **note_text_7** (`note_text_7`, text, optional): Enter any additional text if needed.
-* **note_text_8** (`note_text_8`, text, optional): Enter any additional text if needed.
+* **Customer Name** (`customer_name`, text, optional): Your name so the preferences can be attached to the right account.
+* **Email** (`customer_email`, email, required): The email linked to your account, so we can apply and confirm your choices. This is also the address used unless you choose another method.
+* **Preferred Contact Method** (`preferred_contact_method`, select_one, required): How you would most like us to reach you — Email, Phone, SMS, Postal Mail, or None.
+* **Contact Frequency** (`contact_frequency`, select_one, required): How often you are comfortable hearing from us: Weekly, Monthly, Occasionally, Only When Needed, or Never.
+* **Message Types You Want** (`message_types`, select_multiple, required): Every kind of message you are interested in — Product Updates, Promotions and Offers, Order or Account Updates, Newsletters, or Feedback Requests.
+* **Preferred Language** (`preferred_language`, select_one, optional): The language you prefer we write in — English, Spanish, or French. Leave blank if you have no preference.
+* **Preferred Contact Time** (`preferred_contact_time`, time, optional): If you would rather we only call or text at a specific time of day, choose it here. Ignore this for email.
+* **Additional Notes** (`additional_notes`, text, optional): Anything else about how we should or should not contact you, such as a work-hours restriction.
+* **Preference Notice** (`preference_notice`, note, optional): Information only — we use your choices to decide how we contact you, and you can update them at any time.
 
-## Tips
+## Before Publishing
 
-* Be as specific as possible when selecting your preferred contact methods, frequency, and language to help businesses tailor their communication strategy.
-* If you select "None" for any of the fields, it means you prefer not to be contacted through that method, frequency, or language.
-* Use the text boxes to add any additional comments or information that might be helpful for the businesses to know.
+* **Honor "Never" end to end**: Make sure a customer who selects "Never" or excludes a message type is actually removed from those lists in your marketing tools, not just recorded on this form. A preference form that is not wired to the sending lists is worse than no form.
+* **Keep compliance claims honest**: Do not state in the copy that the form makes your business compliant with marketing laws (such as GDPR, CAN-SPAM, or local opt-in rules) unless your privacy and consent process has been verified. Say instead that preferences are recorded and applied.
+* **Enforce in the CRM**: Confirm that the answers feed the contact records your campaigns read from, so Frequency and Message Types are not duplicated across disconnected systems.
+* **Update and unsubscribe path**: Tell customers how to change these preferences later or unsubscribe from a specific channel, and make the notice on the form match that real path.
+* **Language options**: Only list languages your team can actually communicate in. Listing French while your team writes only English sets expectations you will not meet.

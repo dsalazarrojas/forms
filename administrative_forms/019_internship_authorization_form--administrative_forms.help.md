@@ -1,38 +1,26 @@
-# internship_authorization_form - Help Guide
+# Internship Authorization Form
 
 ## Purpose
-The Internship Authorization Form is used to collect information about an internship placement, including user information, employer details, and internship specifics. This form is essential for tracking and managing internship placements.
+
+This form collects the information a school needs to authorize an internship for academic credit or program requirements. It is completed by the student, verified with the employer supervisor listed, and decided by the internship coordinator. The authorized record confirms the placement details, dates, and supervision plan before the student begins work.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your user information, including your name, email, and phone number.
-2. Provide details about your internship, such as the start and end dates, hours worked, job title, and internship site.
-3. Enter your employer's information, including their name, address, phone number, and email.
-4. Select the status of your internship (Active or Inactive).
-5. Enter any additional details, such as supervisor information and student ID.
+Enter your student details and program first, then the employer organization, address, and on-site supervisor contact. Add the internship title, worksite location, start and end dates, hours per week, and compensation type. Set Authorization Decision to Pending when you submit; the coordinator will update it after review. Keep a copy of any offer letter to attach separately if your program requires it.
 
 ## Field-by-Field Explanation
 
-* **User Information** (`user_info`, text, required): Enter your name, email, and phone number.
-* **Employer Information** (`employer_info`, text, required): Enter your employer's name, address, phone number, and email.
-* **Placement Details** (`placement_details`, text, required): Enter a brief description of your internship.
-* **Start Date** (`internship_start_date`, date, required): Enter the start date of your internship.
-* **End Date** (`internship_end_date`, date, required): Enter the end date of your internship.
-* **Hours Worked** (`hours_worked`, number, required): Enter the total hours worked during your internship.
-* **Job Title** (`job_title`, text, required): Enter your job title.
-* **Internship Site** (`internship_site`, text, required): Enter the site where you interned.
-* **Supervisor Information** (`supervisor_info`, text, required): Enter your supervisor's name and contact information.
-* **Intern Status** (`intern_status`, select_one, required): Select the status of your internship (Active or Inactive).
-* **Employer Name** (`employer_name`, text, required): Enter your employer's name.
-* **Employer Address** (`employer_address`, text, required): Enter your employer's address.
-* **Employer Phone** (`employer_phone`, text, required): Enter your employer's phone number.
-* **Employer Email** (`employer_email`, email, required): Enter your employer's email.
-* **Student Email** (`student_email`, email, required): Enter your email.
-* **Student Phone** (`student_phone`, text, required): Enter your phone number.
-* **Student Address** (`student_address`, text, required): Enter your address.
-* **Student Name** (`student_name`, text, required): Enter your name.
-* **Supervisor Name** (`supervisor_name`, text, required): Enter your supervisor's name.
-* **Student ID** (`student_id`, text, required): Enter your student ID.
-* **Employer ID** (`employer_id`, text, required): Enter your employer's ID.
-* **Supervisor ID** (`supervisor_id`, text, required): Enter your supervisor's ID.
+* **Student Full Name / Student ID / Student Email / Student Phone** — Your official enrollment identity and contact. Use your school email.
+* **Program or Major** — Your degree program so the coordinator can apply the correct credit rules.
+* **Employer Organization / Employer Address** — Legal host name and where the work will physically occur.
+* **Site Supervisor Name / Email / Phone** — The person accountable for day-to-day supervision; email is required for verification.
+* **Internship Title / Worksite Location** — Role title and location (write "Remote" if fully remote).
+* **Internship Start Date / End Date** — Must fall within the term for which you seek authorization.
+* **Hours Per Week** — Anticipated weekly commitment used to calculate credit load.
+* **Compensation Type** — Paid Hourly, Paid Stipend, Unpaid for Academic Credit, or Unpaid Volunteer; choose the one in the offer.
+* **Authorization Decision** — Leave as Pending; coordinators mark Approved, Conditionally Approved, or Not Approved.
+* **Student Acknowledgment** — Confirm you have read program requirements and request authorization.
+
+## Before publishing
+
+Customize this template to your program: add any required learning objectives, credit-hour formula, or prerequisite GPA check that your catalog requires, and remove fields you do not use. This form records a placement request — it is not an employment contract and does not guarantee academic credit, compensation, or work authorization; route compensation and visa/eligibility questions to the appropriate offices and state that clearly to students. Do not collect sensitive identifiers (SSN, full birthdate, or banking details) through this form; share those only through your institution's secure systems. Limit access to the student, supervisor, and authorizing office, match retention to your academic-records policy, and ensure supervisor verification happens out-of-band before marking Approved.

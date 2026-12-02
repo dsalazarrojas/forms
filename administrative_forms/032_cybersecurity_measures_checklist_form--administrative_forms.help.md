@@ -1,28 +1,31 @@
-# cybersecurity_measures_checklist_form - Help Guide
+# Cybersecurity Measures Checklist - Help Guide
+
 ## Purpose
-The "cybersecurity_measures_checklist_form" is used to assess and document the organization's current cybersecurity measures in place to protect against threats and vulnerabilities. This form helps identify areas of strength and weakness in the organization's cybersecurity posture, allowing for more effective risk management and mitigation efforts.
+This checklist is used by IT, security, or operations leads to document which cybersecurity measures are currently in place and where gaps remain. It captures the organization, assessment date, controls across prevention, access, detection, and response, along with training coverage and next review date, to support risk management and planning.
 
 ## How To Complete This Form
-1. Begin by entering the name of your organization in the "organization_name" field.
-2. In the "security_measures_used" field, select all the cybersecurity measures your organization currently uses, such as encryption, firewalls, and antivirus software.
-3. In the "security_controls_used" field, select all the security controls your organization has implemented, such as access controls, intrusion detection systems, and security information and event management systems.
-4. In the "access_controls" field, select all the access controls your organization uses, such as multi-factor authentication, role-based access control, and password policies.
-5. In the "incident_response" field, select the incident response process your organization follows, such as containment, eradication, and recovery.
-6. In the "risk_assessment" field, select the risk assessment methodology your organization uses, such as risk matrix, risk matrix with probability and impact, and threat and vulnerability assessment.
-7. In the "monitoring" field, enter any additional information regarding the organization's monitoring practices, such as the type of monitoring tools used and the frequency of monitoring.
-8. In the "training_programs" field, select all the training programs your organization offers to employees, such as phishing awareness, security awareness, and compliance training.
+1. Enter the organization name, assessment date, and your name and role.
+2. Check all security measures, access controls, monitoring capabilities, and training programs that are actively implemented.
+3. Select the incident response plan status and how often risk assessments are performed.
+4. Summarize gaps or priorities and set the next review date before submitting.
 
 ## Field-by-Field Explanation
-* **organization_name** (`organization_name`, text, required): Enter the name of your organization.
-* **security_measures_used** (`security_measures_used`, select_multiple, optional): Select all the cybersecurity measures your organization currently uses, such as encryption, firewalls, and antivirus software.
-* **security_controls_used** (`security_controls_used`, select_multiple, optional): Select all the security controls your organization has implemented, such as access controls, intrusion detection systems, and security information and event management systems.
-* **security_controls_used** (`access_controls`, select_multiple, optional): Select all the access controls your organization uses, such as multi-factor authentication, role-based access control, and password policies.
-* **security_controls_used** (`incident_response`, select_one, optional): Select the incident response process your organization follows, such as containment, eradication, or recovery.
-* **security_controls_used** (`risk_assessment`, select_one, optional): Select the risk assessment methodology your organization uses, such as risk matrix, risk matrix with probability and impact, or threat and vulnerability assessment.
-* **monitoring** (`monitoring`, text, optional): Enter any additional information regarding the organization's monitoring practices, such as the type of monitoring tools used and the frequency of monitoring.
-* **training_programs** (`training_programs`, select_multiple, optional): Select all the training programs your organization offers to employees, such as phishing awareness, security awareness, or compliance training.
+* **Organization Name** (text, required): Legal name of the organization.
+* **Assessment Date** (date, required): When this checklist is completed.
+* **Assessed By** (text, required): Person accountable for this assessment.
+* **Security Measures in Place** (multiple select, optional): Firewall, endpoint protection, email filtering, encryption, backups, patching.
+* **Access Controls** (multiple select, optional): MFA, RBAC, least privilege, password policy, access reviews.
+* **Monitoring and Detection** (multiple select, optional): SIEM, IDS/IPS, SOC coverage, alerting, log reviews.
+* **Incident Response Plan Status** (select one, required): From tested plan to no formal plan.
+* **Risk Assessment Frequency** (select one, required): Continuous, annually, biennially, or ad hoc.
+* **Security Training Programs** (multiple select, optional): Phishing, awareness, secure development, reporting, compliance.
+* **Gaps or Priorities Identified** (text, optional): Top improvements to address.
+* **Next Review Date** (date, optional): Scheduled follow-up.
 
 ## Tips
-* Make sure to answer each question thoroughly and accurately to ensure an accurate assessment of your organization's cybersecurity posture.
-* If unsure about any of the options, consult with the relevant teams or departments within your organization.
-* Review the form carefully before submitting it to ensure you haven't missed any important information.
+* Answer based on what is actively enforced and tested, not what is planned; use the gaps field for planned work.
+* Keep evidence links or control references in the gaps field if your audit process requires them.
+* Review with system owners before submitting to avoid overstating coverage.
+
+## Before publishing
+This checklist is a self-assessment aid — it does not certify compliance with any standard such as SOC 2, ISO 27001, NIST, or CMMC, and it does not guarantee security or regulatory sufficiency. Have your security owner confirm that the listed measures, status options, and frequencies align with your actual environment and policies. Tailor training and control options to what you truly offer, restrict access to completed checklists, and avoid collecting sensitive system details (credentials, architecture secrets) in this form. Review results with qualified security personnel before making risk or purchasing decisions.

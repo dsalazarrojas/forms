@@ -1,90 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: seo_audit_form
+    title: SEO Audit Request Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: requester_name
+      label: Your Name
+      hint: Enter your full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: requester_email
+      label: Contact Email
+      hint: Enter the email where audit results should be sent
+      type: email
+      options: []
+      required: true
+    - id: 3
       name: website_url
       label: Website URL
-      hint: null
+      hint: Enter the full URL of the website to be audited, e.g. https://example.com
       type: text
       options: []
-      required: false
-    - id: 3
-      name: search_engine
-      label: Search Engine
-      hint: null
+      required: true
+    - id: 4
+      name: search_engine_focus
+      label: Primary Search Engine
+      hint: Select the search engine you want to prioritize
       type: select_one
       options:
-      - google
-      - bing
-      - yahoo
+      - Google
+      - Bing
+      - Yahoo
       required: false
-    - id: 4
-      name: search_term
-      label: Search Term
-      hint: null
+    - id: 5
+      name: target_keywords
+      label: Target Keywords
+      hint: List the main keywords or phrases you want to rank for
       type: text
       options: []
       required: false
-    - id: 5
-      name: search_results
-      label: Search Results
-      hint: null
+    - id: 6
+      name: audit_scope
+      label: Audit Scope
+      hint: Select all areas you would like included in the audit
       type: select_multiple
       options:
-      - result 1
-      - result 2
-      - result 3
-      required: false
-    - id: 6
-      name: date_range
-      label: Date Range
-      hint: null
-      type: date
-      options: []
+      - On-Page SEO
+      - Technical SEO
+      - Backlink Profile
+      - Content Quality
+      - Local SEO
       required: false
     - id: 7
-      name: time_of_day
-      label: Time of Day
-      hint: null
-      type: time
+      name: competitor_urls
+      label: Competitor URLs
+      hint: Enter competitor website URLs for comparison, if any
+      type: text
       options: []
       required: false
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: audit_goals
+      label: Audit Goals
+      hint: Describe what you hope to achieve with this audit
       type: text
       options: []
       required: false
-    - id: 11
-      name: assigned
-      label: Assigned
-      hint: null
-      type: select_multiple
-      options:
-      - chatjimmy
-      - other
+    - id: 9
+      name: preferred_deadline
+      label: Preferred Deadline
+      hint: Select the date by which you would like results
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details that will help the auditor
+      type: text
+      options: []
       required: false

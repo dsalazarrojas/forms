@@ -1,35 +1,35 @@
-# if_u_received_this_i_liked_u_at_some_point_in_my_life - Help Guide
+# Alumni Memory and Reconnection Form - Help Guide
+
 ## Purpose
-This form is designed to collect and share memories and stories about recognizing someone in the past.
+
+This form is a friendly way for former classmates and acquaintances to share a memory and open the door to reconnecting. It is used by alumni who want to say hello, recall how they knew each other, and leave an update on where life has taken them. It collects just enough contact and context to make a warm, personal reply possible.
 
 ## How To Complete This Form
-To complete this form, simply follow the steps below:
 
-1. Fill in your First Name and Last Name in the corresponding fields.
-2. Enter your Email in the Email field.
-3. Select your Graduation Year from the dropdown list.
-4. Enter your Phone Number in the Phone field.
-5. Select how and why you recognized the person from the provided options.
-6. If you'd like to share additional details, enter them in the "Why I Recognized You" field.
-7. If you're an old classmate, select your grade from the dropdown list.
-8. Answer the question "If I Knew You" with a brief description.
-9. Answer the question "If I Recognized You Before" with a brief description.
-10. If you'd like to share any additional information, use the "Other Details" field.
+1. Enter your name, email, and graduation year so the recipient can place who you are.
+2. Choose how you knew each other and add a short memory or life update if you wish.
+3. Tell us whether you would like to reconnect and how you would like to be contacted, then add any final message before submitting.
 
 ## Field-by-Field Explanation
 
-* **First Name** (text, required): Enter your first name as you would like it to be displayed.
-* **Last Name** (text, required): Enter your last name as you would like it to be displayed.
-* **Email** (email, required): Enter your email address where you can be contacted.
-* **Graduation Date** (date, required): Select the year you graduated.
-* **Phone** (text, required): Enter your phone number where you can be contacted.
-* **If I Knew You At** (select_one, required): Select how you knew the person, e.g. "I was in school", "I met online", etc.
-* **If You Recognized Me At** (select_multiple, required): Select the locations where you recognized the person, e.g. "school", "at a party", etc.
-* **Why I Recognized You At** (text, required): Briefly describe why you recognized the person at that location.
-* **If I Was In Your Class** (select_one, required): Select the grade level you were in when you knew the person.
-* **If I Knew You** (text, required): Briefly describe how you knew the person.
-* **If I Recognized You Before** (select_multiple, required): Select whether you recognized the person before or after a certain event or milestone.
-* **If I Recognized You Before Other** (text, required): Briefly describe why you recognized the person before a certain event or milestone.
-* **If I Recognized You Before Other Details** (text, required): Provide any additional information about how you recognized the person before a certain event or milestone.
-* **Why I Recognized You Before** (select_one, required): Select the reason you recognized the person before a certain event or milestone.
-* **If I Recognized You Before Other** (text, required): Briefly describe why you recognized the person before a certain event or milestone.
+* **First Name** (`first_name`, text, required): Your first name. Use the name you went by in school if that helps with recognition.
+* **Last Name** (`last_name`, text, required): Your last name. Add your prior name in Additional Message if it has changed.
+* **Email Address** (`email`, email, required): Main contact for a reply. Double-check spelling.
+* **Phone Number** (`phone`, phone, optional): Only if you are comfortable receiving a text reply.
+* **Graduation Year** (`graduation_year`, number, required): Four-digit year you graduated or last attended.
+* **How We Knew Each Other** (`how_we_knew_each_other`, select_one, required): Pick the closest match. Choose Other and explain in the memory field if none fit.
+* **Favorite Memory Together** (`favorite_memory`, text, optional): One or two sentences is plenty.
+* **How You Are Doing Now** (`how_you_are_doing`, text, optional): Work, school, family, city, or whatever you want to share.
+* **Would You Like to Reconnect** (`reconnect_interest`, select_one, required): Honest answer is always fine; no hard feelings if you choose the memory-only option.
+* **Preferred Contact Method** (`contact_preference`, select_one, optional): Only needed if you said yes or maybe to reconnecting.
+* **Additional Message** (`additional_message`, text, optional): Anything else, including updated social handles or name-change notes.
+
+## Before Publishing
+
+This is a personal reconnection form, not an official alumni survey or records update. Keep submissions private to the recipient or a small organizing team, do not publish memories or contact details publicly, and delete or archive data that is no longer needed. Because memories are personal and may mention other people, moderate before sharing more widely and honor the contact preference exactly as marked. Make clear whether a reply is promised and how long it may take, so expectations stay friendly.
+
+## Tips
+
+* A specific memory ("your mixtape in 10th-grade art class") is more recognizable than a generic one.
+* If you are reaching out to many people at once, personalize at least the memory line so each message feels genuine.
+* Only share contact information you are comfortable having stored.

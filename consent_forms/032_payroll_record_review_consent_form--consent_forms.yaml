@@ -4,115 +4,103 @@ inputSchema:
     title: Payroll Record Review Consent Form
     pages:
     - id: 1
-      name: payroll_record_review_consent_form_page_1
-      label: What is your name?
-      hint: Please fill in your name
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full legal name.
       type: text
       options: []
       required: true
     - id: 2
-      name: payroll_record_review_consent_form_page_2
-      label: Have you reviewed your payroll records?
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 3
-      name: payroll_record_review_consent_form_page_3
-      label: How often do you review your payroll records?
-      hint: How many times in a month
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: payroll_record_review_consent_form_page_4
-      label: What is your date of birth?
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 5
-      name: payroll_record_review_consent_form_page_5
-      label: What time do you work?
-      hint: HH -MM 24h format
-      type: time
-      options: []
-      required: true
-    - id: 6
-      name: payroll_record_review_consent_form_page_6
-      label: What is your email address?
-      hint: your@email.com
+      name: employee_email
+      label: Employee Email
+      hint: Enter your work email address so HR can confirm this request.
       type: email
       options: []
       required: true
-    - id: 7
-      name: payroll_record_review_consent_form_page_7
-      label: Total hours worked last week?
-      hint: null
-      type: number
+    - id: 3
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID if you have one.
+      type: text
       options: []
-      required: true
-    - id: 8
-      name: payroll_record_review_consent_form_page_8
-      label: Hours worked last week by department?
-      hint: Select department name for each hour worked
-      type: number
-      options: []
-      required: true
-    - id: 9
-      name: payroll_record_review_consent_form_page_9
-      label: Do you want to receive updates on your time-off balance?
-      hint: Select one or more options
-      type: checkbox
-      options:
-      - 'True'
-      - 'False'
       required: false
-    - id: 10
-      name: payroll_record_review_consent_form_page_10
-      label: What is your job title?
-      hint: null
+    - id: 4
+      name: department
+      label: Department
+      hint: Enter the department or team you work in.
       type: text
       options: []
       required: true
+    - id: 5
+      name: purpose_of_review
+      label: Purpose of Review
+      hint: Select the reason you are requesting to review your payroll records.
+      type: select_one
+      options:
+      - Payroll discrepancy or dispute
+      - Record verification
+      - Audit or compliance
+      - Benefits or leave review
+      - Other
+      required: true
+    - id: 6
+      name: records_to_review
+      label: Records to Review
+      hint: Select the types of payroll records you consent to have reviewed.
+      type: select_multiple
+      options:
+      - Payslips or pay stubs
+      - Time and attendance records
+      - Tax and deduction records
+      - Leave and time-off records
+      - Other
+      required: true
+    - id: 7
+      name: review_period_start
+      label: Review Period Start Date
+      hint: Enter the start date of the pay period covered by this review.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: review_period_end
+      label: Review Period End Date
+      hint: Enter the end date of the pay period covered by this review.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: share_with_hr
+      label: Consent to Share With HR Department
+      hint: Confirm whether you consent to sharing the reviewed records with the HR
+        department.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: share_with_manager
+      label: Consent to Share With Reporting Manager
+      hint: Confirm whether you consent to sharing the reviewed records with your reporting
+        manager.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: payroll_record_review_consent_form_page_11
-      label: What is your department?
-      hint: Select department name
+      name: consent_signature
+      label: Consent Signature
+      hint: Type your full name to sign this consent. Submitting the form confirms that
+        you agree to the review described above.
       type: text
       options: []
       required: true
     - id: 12
-      name: payroll_record_review_consent_form_page_12
-      label: What is your reporting manager?
-      hint: Select manager name
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: payroll_record_review_consent_form_page_13
-      label: Do you consent to share your pay stub information with your manager?
-      hint: Select one or more options
-      type: radio
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 14
-      name: payroll_record_review_consent_form_page_14
-      label: What date was the last payday?
-      hint: Date format - 2024-09-01, 2024-09-15
+      name: consent_date
+      label: Date of Consent
+      hint: Enter today's date.
       type: date
       options: []
-      required: true
-    - id: 15
-      name: payroll_record_review_consent_form_page_15
-      label: Do you consent to share your payroll records with the HR department?
-      hint: Select one or more options
-      type: radio
-      options:
-      - 'True'
-      - 'False'
       required: true

@@ -1,53 +1,39 @@
-# Data Collection Survey - Help Guide
+# Business Contact Data Collection Survey — Guide
+
 ## Purpose
-The Data Collection Survey is designed to collect demographic and personal data from individuals or businesses. This form is meant to gather information about the respondent, including their name, contact details, preferences, and interests.
 
-## How To Complete This Form
-1. Begin by filling out the required fields (indicated by an asterisk (*) in the field label) as much as possible.
-2. For each field, follow the label and instructions provided:
-   - First Name: Enter your full first name.
-   - Email: Enter your business email address.
-   - Category: Select your category (Business or Feedback).
-   - Tags: Select one or more tags that best describe your area of expertise.
-   - Description: Provide a brief description of your business or feedback.
-   - Time: If applicable, enter the time you are most available or prefer to be contacted.
-   - Date: Enter your date of birth or anniversary.
-   - Salary: If applicable, enter your annual salary.
-   - Status: Select the status of your business (Pending, Approved, Rejected).
-   - Languages: Select one or more languages you are proficient in.
-   - Phone: Enter your phone number.
-   - Age: If applicable, enter your age.
-   - Education: Select your highest level of education (High School Diploma, College, University).
-   - Country: Select your country of residence.
-   - Hobbies: Select one or more hobbies you enjoy.
-   - Birthday: Enter your date of birth.
-   - Mobile: Enter your mobile phone number.
-   - Note: Provide any additional notes or comments.
+This survey collects business contact details from the people a company works with, such as partners, leads, and event attendees, so its records stay current and communications stay relevant. It is used by sales and marketing teams to build a contact directory and by the wider business to understand which industries and regions their contacts come from. The form gathers the respondent's name, company, business email, industry, and country, plus optional details like job title, company size, and purchasing role.
 
-## Field-by-Field Explanation
-* **First Name (1)** (`text`, required): Enter your full first name.
-* **Email (2)** (`email`, required): Enter your business email address.
-* **Company (3)** (`text`, optional): Enter your company name.
-* **Category (4)** (`select_one`, required): Select your category (Business or Feedback).
-* **Tags (5)** (`select_multiple`, optional): Select one or more tags that best describe your area of expertise.
-* **Description (6)** (`note`, optional): Provide a brief description of your business or feedback.
-* **Time (7)** (`time`, optional): If applicable, enter the time you are most available or prefer to be contacted.
-* **Date (8)** (`date`, optional): Enter your date of birth or anniversary.
-* **Salary (9)** (`number`, optional): If applicable, enter your annual salary.
-* **Status (11)** (`select_one`, optional): Select the status of your business (Pending, Approved, Rejected).
-* **Languages (12)** (`select_multiple`, optional): Select one or more languages you are proficient in.
-* **Phone (13)** (`text`, optional): Enter your phone number.
-* **Age (14)** (`number`, optional): If applicable, enter your age.
-* **Education (15)** (`select_multiple`, optional): Select your highest level of education (High School Diploma, College, University).
-* **Country (16)** (`select_one`, optional): Select your country of residence.
-* **Hobbies (17)** (`select_multiple`, optional): Select one or more hobbies you enjoy.
-* **Birthday (18)** (`date`, optional): Enter your date of birth.
-* **Time (19)** (`time`, optional): Enter your preferred time of day.
-* **Gender (20)** (`select_one`, optional): Select your gender (Male, Female, Other).
-* **Mobile (21)** (`text`, optional): Enter your mobile phone number.
-* **Note (22)** (`note`, optional): Provide any additional notes or comments.
-* **Age (23)** (`number`, optional): If applicable, enter your age.
-* **Height (24)** (`number`, optional): If applicable, enter your height.
-* **Anniversary (25)** (`date`, optional): Enter your anniversary date.
+## How the form works
 
-Note: This guide is based on the provided YAML fields and is subject to change if the form structure changes.
+The form is one page of short questions. Full name, company, business email, industry, country, and the consent question are required; everything else is optional. The explicit consent question is what makes the collected data usable, so it should be answered honestly by the respondent.
+
+- Provide a work email, since that is the address the business will use for follow-up.
+- The industry and country questions group contacts for reporting, so pick the option that best fits your company.
+- The preferred contact time only matters if you answered "Yes" to the consent question; otherwise it is ignored.
+
+## Before publishing
+
+- This form collects personal data (names, emails, and optional phone numbers). Confirm with your data-protection lead which consent language, records, and deletion processes your business is required to have, and make the privacy notice they require available on the form page.
+- Do not claim GDPR, CCPA, or any specific compliance on the form itself unless your legal team has confirmed it. Keep the consent question and a clear "you can ask us to delete your data" statement instead.
+- Only keep the optional fields you will actually use. A contact survey full of fields nobody reads produces worse data quality than a shorter one.
+- Review the industry and region options against your actual customer base once a year, and add the categories that keep appearing in real submissions.
+
+## Questions and response options
+
+Below is the full field list for this form.
+
+| Field | Label | Type |
+| --- | --- | --- |
+| full_name | Full name | Text |
+| company | Company or organization | Text |
+| job_title | Job title | Text (optional) |
+| business_email | Business email | Email |
+| phone_number | Phone number | Text (optional) |
+| industry | Industry | Choice |
+| company_size | Company size | Choice (optional) |
+| country_region | Country or region | Choice |
+| purchasing_role | What best describes your role in purchasing decisions? | Choice (optional) |
+| consent_to_contact | May we store your details and contact you about our products and services? | Choice (Yes/No) |
+| preferred_contact_time | Preferred time to be contacted | Time (optional) |
+| additional_info | Anything else you would like us to know? | Text (optional) |

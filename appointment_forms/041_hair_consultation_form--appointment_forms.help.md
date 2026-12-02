@@ -1,42 +1,35 @@
 # Hair Consultation Form - Help Guide
+
 ## Purpose
-The Hair Consultation Form is designed to gather essential information from clients for a one-time hair consultation. It helps the staff in understanding the client's needs, preferences, and availability for the consultation.
+
+This form books a one-time hair consultation at the salon. Clients use it to share their contact details, the service they are interested in, and their hair concerns or goals, so the stylist can prepare before the appointment. The salon uses the preferred date, time, and stylist to schedule the consultation and confirm it by email.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Enter the client's information in the "Client Details" field, including their name and any relevant details.
-2. Select the services you would like to consult about from the "Services Selected" dropdown menu.
-3. Specify your schedule request in the "Schedule Request" field, including your preferred date and time.
-4. Choose your preferred staff member for the consultation from the "Preferred Staff" dropdown menu.
-5. Enter your preferred date and time for the consultation in the "Preferred Date" and "Preferred Time" fields.
-6. Specify your availability for the consultation in the "Available Date" and "Available Time" fields.
-7. Indicate your preferred appointment duration in the "Appointment Duration" field.
-8. Select the unit of measurement for the appointment duration from the "Appointment Duration Unit" dropdown menu.
-9. Specify any additional notes or details in the "Notes" field.
-10. Provide your email address and mobile number for communication.
+To complete this form, follow these steps:
+
+1. Enter your **Full Name** and **Email Address**; both are required so we can confirm the appointment.
+2. Optionally add a **Mobile Number** in case we need to reach you quickly.
+3. Select the **Service You're Interested In**: Coloring, Cut and Style, Extensions, Treatments, Wedding or Event Styling, or Other.
+4. Use **Hair Concerns or Goals** to tell us what you'd like to discuss.
+5. Pick a **Preferred Date** and **Preferred Time** for the consultation. We'll confirm the exact slot.
+6. Optionally name a **Preferred Stylist** if you have one in mind.
+7. Estimate the **Appointment Duration** in minutes if you know it.
+8. Add **Additional Notes** with anything else the stylist should know, then submit.
+
 ## Field-by-Field Explanation
 
-* **Client Information** (`hair_consultation_form`, text, optional): Enter your client's name and any relevant details.
-* **Services Selected** (`services_selected`, select_multiple, optional): Select the services you would like to consult about.
-* **Client Details** (`client_details`, text, optional): Enter any additional details about your client.
-* **Schedule Request** (`schedule_request`, text, optional): Specify your schedule request, including your preferred date and time.
-* **Preferred Staff** (`preferred_staff`, select_one, optional): Choose your preferred staff member for the consultation.
-* **Preferred Date** (`preferred_date`, date, optional): Enter your preferred date for the consultation.
-* **Preferred Time** (`preferred_time`, time, optional): Enter your preferred time for the consultation.
-* **Available Date** (`available_date`, date, optional): Specify your availability for the consultation.
-* **Available Time** (`available_time`, time, optional): Specify your availability for the consultation.
-* **Notes** (`notes`, note, optional): Enter any additional notes or details.
-* **Email Address** (`email_address`, email, optional): Enter your email address for communication.
-* **Mobile Number** (`mobile_number`, text, optional): Enter your mobile number for communication.
-* **Preferred Appointment Type** (`preferred_appointment_type`, select_one, optional): Select your preferred appointment type.
-* **Preferred Appointment Time Block** (`preferred_time_block`, time, optional): Select your preferred time block for the consultation.
-* **Appointment Duration** (`appointment_duration`, number, optional): Specify your appointment duration in minutes.
-* **Appointment Duration Unit** (`appointment_duration_unit`, select_one, optional): Select the unit of measurement for the appointment duration.
-* **Staff** (`staff`, select_multiple, optional): Choose your preferred staff member for the consultation.
-* **Schedule Request Details** (`schedule_request_details`, text, optional): Enter any additional details about your schedule request.
-* **Available Staff** (`available_staff`, select_one, optional): Choose your available staff member for the consultation.
-* **Available Staff Details** (`available_staff_details`, text, optional): Enter any additional details about your available staff.
-* **Appointment Type** (`appointment_type`, select_one, optional): Select your appointment type.
-* **Preferred Appointment Type** (`preferred_appointment_type`, select_one, optional): Select your preferred appointment type.
-* **Mobile Staff Details** (`mobile_number`, text, optional): Enter any additional details about your mobile staff.
+* **Full Name** (`client_name`): Your name as it should appear on the appointment. Required.
+* **Email Address** (`email_address`): Where we will send the appointment confirmation. Required.
+* **Mobile Number** (`mobile_number`): Optional. Only used if we need to reach you about the consultation.
+* **Service You're Interested In** (`service_type`): The hair service you'd like to consult about. Required.
+* **Hair Concerns or Goals** (`hair_concerns`): Optional. Damage, color goals, or a new look you'd like to discuss.
+* **Preferred Date** (`preferred_date`): The date you'd like for the consultation. Required.
+* **Preferred Time** (`preferred_time`): A time that works for you; the exact slot is confirmed by us. Required.
+* **Preferred Stylist** (`preferred_staff`): Optional. Name a specific stylist if you have one.
+* **Appointment Duration** (`appointment_duration`): Optional. Estimated length of the consultation in minutes.
+* **Additional Notes** (`notes`): Anything else the stylist should know before the consultation.
+
+## Before Publishing
+
+If consultations are paid or require a deposit, state the fee and any cancellation policy in the form description so clients know before they submit. Confirm the service list matches what the salon actually offers and keep the preferred-date options in sync with the booking calendar. Avoid promising specific results for treatments or coloring — a consultation is an evaluation, not a guarantee. If clients may attach photos or share sensitive hair or health information, tell them how that information will be used and stored. Set expectations for how quickly a confirmation email will arrive.

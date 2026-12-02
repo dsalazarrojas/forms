@@ -1,88 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: WAS
+    title: Weekly Accomplishment Summary Form
     pages:
     - id: 1
-      name: weekly_accomplishment_form_1
-      label: team_work
-      hint: null
+      name: employee_name
+      label: Your Name
+      hint: Enter your full name as the person submitting this summary.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: director_name
-      label: directors_name
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: team_name
+      label: Team or Department
+      hint: Enter your team or department name.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: created_by
-      label: created_by
-      hint: null
+      name: reporting_week_start
+      label: Reporting Week Start Date
+      hint: Select the Monday or first day of the week you are reporting on.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: reporting_week_end
+      label: Reporting Week End Date
+      hint: Select the last day of the reporting week.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: accomplishments
+      label: Key Accomplishments This Week
+      hint: List your main accomplishments, one per line or as bullet points.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: in_progress_items
+      label: Work In Progress
+      hint: List tasks you started but have not yet completed.
       type: text
       options: []
       required: false
-    - id: 4
-      name: submission_date
-      label: submission_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: submission_time
-      label: submission_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: team_members
-      label: team_members
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: challenges
+      label: Challenges or Blockers
+      hint: Describe any issues that slowed progress and what help you need.
+      type: text
       options: []
       required: false
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: plans_next_week
+      label: Plans for Next Week
+      hint: List your priorities for the coming week.
+      type: text
       options: []
       required: false
     - id: 9
-      name: phone
-      label: phone
-      hint: null
+      name: director_name
+      label: Director or Manager Name
+      hint: Enter the name of the director or manager reviewing this summary.
       type: text
       options: []
       required: false
     - id: 10
-      name: was_submitter
-      label: submitter
-      hint: null
+      name: director_comments
+      label: Director Comments
+      hint: Directors only — add feedback or guidance here.
       type: text
       options: []
       required: false
     - id: 11
-      name: directors_comments
-      label: directors_comments
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: contact_email
+      label: Contact Email
+      hint: Enter your email so the reviewer can follow up if needed.
+      type: email
+      options: []
       required: false

@@ -1,27 +1,30 @@
-# medical-marijuana-consent-form - Help Guide
+# Medical Marijuana Treatment Consent Form - Help Guide
+
 ## Purpose
-This form is designed to collect information from patients about their medical history, conditions, and consent to use medical marijuana for treatment. It is essential for medical professionals to assess the patient's eligibility and suitability for medical marijuana treatment.
+
+This form records a patient's informed consent to use medical marijuana as part of a treatment plan discussed with their doctor. Patients (or their legal representatives) complete it before starting or continuing treatment so the clinic has a signed record of who is being treated, which doctor is involved, and what safety acknowledgments the patient made. It collects the patient's identity, diagnosis status, certifying doctor's contact details, relevant medical history, and four consent acknowledgments.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Provide patient information: Enter the patient's name, date of birth, and contact details in the first page of the form.
-2. Indicate medical conditions: Select 'Yes' or 'No' to indicate if the patient has any of the listed medical conditions.
-3. Provide doctor information: Enter the name and contact details of the patient's doctor in the third page of the form.
-4. Share medical history: Provide a detailed account of the patient's medical history in the fourth page of the form.
-5. Give consent: Select all the relevant options to indicate the patient's consent for medical marijuana treatment.
-6. Sign the form: Provide your signature as the patient or representative in the final page of the form.
+1. Enter your **Patient Name and Date of Birth** exactly as shown on your identification.
+2. Answer **Diagnosed Qualifying Condition?** - select Yes only if a doctor has actually diagnosed the condition being treated.
+3. Provide the **Certifying Doctor's Name and Contact** - name, clinic, and phone number.
+4. Summarize your **Relevant Medical History**: current medications, allergies, and previous treatments for the condition.
+5. In **Consent Acknowledgments**, select every statement you understand and agree with - all four are required to complete the form.
+6. Type your full name in **Signature (Type Your Full Name)**; a legal representative may sign on the patient's behalf.
 
 ## Field-by-Field Explanation
 
-* **Patient Info** (`patient_info`, `text`, required/optional): Enter the patient's name, date of birth, and contact details.
-* **Medical Conditions** (`medical_conditions`, `select_one`, required/optional): Select 'Yes' if the patient has any of the listed medical conditions, or 'No' otherwise.
-* **Doctor Info** (`doctor_info`, `text`, required/optional): Enter the name and contact details of the patient's doctor.
-* **Medical History** (`medical_history`, `text`, required/optional): Provide a detailed account of the patient's medical history, including previous treatments, allergies, and current medications.
-* **Consent** (`consent`, `select_multiple`, required/optional): Select all the relevant options to indicate the patient's consent for medical marijuana treatment.
-* **Signature** (`signature`, `text`, required/optional): Provide your signature as the patient or representative, confirming that you have read and understood the form's instructions.
+* **Patient Name and Date of Birth** (`patient_info`, text, required): Full legal name and date of birth as they appear on identification.
+* **Diagnosed Qualifying Condition?** (`medical_conditions`, select_one, required): Yes if a doctor has diagnosed the condition being treated with medical marijuana; No otherwise.
+* **Certifying Doctor's Name and Contact** (`doctor_info`, text, required): Name, clinic, and phone of the doctor who diagnoses or treats your condition.
+* **Relevant Medical History** (`medical_history`, text, required): Current medications, allergies, and previous treatments related to the condition.
+* **Consent Acknowledgments** (`consent`, select_multiple, required): Confirm each statement - risks/benefits discussion with your doctor, no driving or machinery use afterward, secure storage away from children, and understanding this is not emergency care.
+* **Signature (Type Your Full Name)** (`signature`, text, required): Typed full name of the patient or legal representative acting as the electronic signature.
 
-## Tips
-- Please ensure that you have read and understood the form's instructions and explanations before filling it out.
-- If you are unsure about any of the questions or fields, please ask your doctor or medical professional for clarification.
-- This form is only for patients who have not been previously evaluated or treated for medical marijuana.
+## Before Publishing
+
+* Medical marijuana laws differ by state and country - confirm with the clinic that your condition qualifies and that you hold any required registry card or certification before relying on this form.
+* This form records your consent and safety acknowledgments only. It is not a prescription, not medical advice, and does not itself establish eligibility - eligibility is determined by your doctor under your jurisdiction's rules.
+* Answer the diagnosis question honestly; selecting Yes without an actual diagnosis can create legal problems for you and the clinic.
+* Keep a copy of the signed form with your medical records, and tell the clinic if your medications or condition change so your treatment plan can be reviewed.

@@ -1,109 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_maintenance_monitoring_form
+    title: Vehicle Maintenance Monitoring Form
     pages:
     - id: 1
       name: vehicle_number
-      label: Vehicle Number
-      hint: null
+      label: Vehicle Number / License Plate
+      hint: Enter the fleet ID or license plate, e.g. CA-1234-AB
       type: text
       options: []
       required: true
     - id: 2
       name: vehicle_model
-      label: vehicle_model
-      hint: null
+      label: Vehicle Make and Model
+      hint: Enter year, make and model, e.g. 2020 Toyota Hiace
       type: text
       options: []
       required: true
     - id: 3
       name: maintenance_tasks
-      label: Maintenance Tasks
-      hint: null
+      label: Current Maintenance Needs
+      hint: Briefly describe what needs attention now
       type: text
       options: []
       required: true
     - id: 4
       name: service_history
-      label: Service History
-      hint: null
+      label: Recent Service History
+      hint: Summarize the last 1-2 services performed
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
       name: repair_schedules
-      label: Repair Schedules
-      hint: null
+      label: Upcoming Repair Schedule
+      hint: List scheduled repairs or leave blank if none
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
       name: last_service_date
       label: Last Service Date
-      hint: null
+      hint: Select the date of the most recent service
       type: date
       options: []
       required: true
     - id: 7
       name: next_service_date
-      label: Next Service Date
-      hint: null
+      label: Next Service Due Date
+      hint: Select the next scheduled service date
       type: date
       options: []
       required: true
     - id: 8
       name: vehicle_mileage
-      label: Vehicle Mileage
-      hint: null
-      type: text
+      label: Current Mileage / Odometer
+      hint: Enter current odometer reading in miles or km
+      type: number
       options: []
       required: true
     - id: 9
       name: vehicle_condition
-      label: Vehicle Condition
-      hint: null
-      type: text
-      options: []
+      label: Overall Vehicle Condition
+      hint: Select the current condition
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Needs Attention
       required: false
     - id: 10
       name: maintenance_frequency
       label: Maintenance Frequency
-      hint: null
+      hint: How often is this vehicle routinely serviced?
       type: select_one
       options:
-      - Daily
       - Weekly
       - Monthly
+      - Quarterly
+      - As Needed
       required: true
     - id: 11
       name: maintenance_type
-      label: Maintenance Type
-      hint: null
+      label: Maintenance Types Required
+      hint: Select all types that apply
       type: select_multiple
       options:
-      - oil change
-      - tire rotation
-      - brake check
+      - Oil Change
+      - Tire Rotation
+      - Brake Check
+      - Fluid Check
+      - General Inspection
       required: true
     - id: 12
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Add any other details for the service team
+      type: text
       options: []
       required: false
     - id: 13
       name: email
-      label: Email
-      hint: null
+      label: Contact Email
+      hint: Email for service reminders and updates
       type: email
       options: []
       required: false
     - id: 14
       name: phone
-      label: Phone
-      hint: null
+      label: Contact Phone
+      hint: Phone number for scheduling follow-up
       type: text
       options: []
       required: false

@@ -13,14 +13,14 @@ inputSchema:
     - id: 2
       name: requestor_email
       label: Email Address
-      hint: null
+      hint: Enter a work email where we can reach you about this request
       type: email
       options: []
       required: true
     - id: 3
       name: requestor_phone
       label: Phone Number
-      hint: null
+      hint: Enter a phone number where you can be reached, if you prefer a call
       type: text
       options: []
       required: false
@@ -100,7 +100,7 @@ inputSchema:
     - id: 11
       name: budget_range
       label: Estimated Budget Range
-      hint: null
+      hint: Select the budget range approved for this effort, if known
       type: select_one
       options:
       - Under $5,000
@@ -113,7 +113,7 @@ inputSchema:
     - id: 12
       name: timeline_flexibility
       label: How flexible is your timeline?
-      hint: null
+      hint: Select how soon you need support to begin
       type: select_one
       options:
       - Very tight - need immediate help
@@ -125,7 +125,7 @@ inputSchema:
     - id: 13
       name: existing_security_programs
       label: Do you have existing security programs in place?
-      hint: null
+      hint: Select how much of your security program is already established
       type: select_one
       options:
       - None
@@ -137,7 +137,7 @@ inputSchema:
     - id: 14
       name: regulatory_compliance
       label: Other Compliance Requirements
-      hint: Select if applicable
+      hint: Select any other compliance frameworks that apply to your work
       type: select_multiple
       options:
       - NIST SP 800-171
@@ -158,7 +158,7 @@ inputSchema:
     - id: 16
       name: preferred_contact_method
       label: Preferred Contact Method
-      hint: null
+      hint: Select how you prefer to be contacted
       type: select_one
       options:
       - Email

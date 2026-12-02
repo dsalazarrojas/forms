@@ -1,192 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: fleet_maintenance_requisition_form
+    title: Fleet Maintenance Requisition Form
     pages:
     - id: 1
-      name: general
-      label: fleet_maintenance_requisition_form
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name as the person submitting this requisition.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_number
-      label: vehicle_number
-      hint: null
-      type: number
+      name: requester_email
+      label: Requester Email
+      hint: Work email where maintenance updates should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: service_request
-      label: service_request
-      hint: null
-      type: text
+      name: requester_phone
+      label: Requester Phone
+      hint: Best phone number to reach you about this request.
+      type: phone
       options: []
       required: false
     - id: 4
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
+      name: department
+      label: Department
+      hint: Department or cost center responsible for this vehicle.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: service_type
-      label: service_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: vehicle_identifier
+      label: Vehicle Number or License Plate
+      hint: Fleet number, unit ID, or license plate — exactly as listed in the fleet roster.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: description
-      label: description
-      hint: null
+      name: vehicle_make_model
+      label: Vehicle Make and Model
+      hint: 'Example - Ford Transit 2021 or Toyota Hilux. Helps the shop pull correct parts.'
       type: text
       options: []
       required: false
     - id: 7
-      name: cost_estimate
-      label: cost_estimate
-      hint: null
+      name: current_mileage
+      label: Current Mileage or Hours
+      hint: Odometer reading or engine hours at time of request.
       type: number
       options: []
       required: false
     - id: 8
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: select_multiple
+      name: service_type
+      label: Service Type
+      hint: Choose the category that best matches the work needed.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Preventive Maintenance
+      - Corrective Repair
+      - Safety Inspection
+      - Tire Service
+      - Emergency Breakdown
+      - Other
+      required: true
     - id: 9
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: priority
+      label: Priority
+      hint: Routine is scheduled; Urgent needs service this week; Critical means vehicle is out of service.
+      type: select_one
+      options:
+      - Routine
+      - Urgent
+      - Critical — Vehicle Out of Service
+      required: true
     - id: 10
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: email
+      name: issue_description
+      label: Description of Issue or Service Requested
+      hint: 'Be specific - symptoms, warning lights, noises, or the preventive service interval due.'
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: submitted_date
-      label: submitted_date
-      hint: null
+      name: requested_service_date
+      label: Requested Service Date
+      hint: When you would like the work performed. Final scheduling is confirmed by maintenance.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: service_due_date
-      label: service_due_date
-      hint: null
-      type: date
+      name: vehicle_location
+      label: Current Vehicle Location
+      hint: Yard, job site, or address where the vehicle can be accessed.
+      type: text
       options: []
       required: false
     - id: 13
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
+      name: cost_estimate
+      label: Estimated Cost
+      hint: If known, enter the quoted or budgeted amount. Leave blank if the shop will quote.
+      type: number
       options: []
       required: false
     - id: 14
-      name: vehicle_status
-      label: vehicle_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: preferred_vendor
+      label: Preferred Vendor or Shop
+      hint: Leave blank to let fleet maintenance assign the approved vendor.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: vehicle_status_other
-      label: vehicle_status_other
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Attachments, purchase order numbers, or other details for the maintenance coordinator.
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: location
-      label: location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: location_other
-      label: location_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: department
-      label: department
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: department_other
-      label: department_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: service_request_date
-      label: service_request_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: service_request_time
-      label: service_request_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: service_request_notes
-      label: service_request_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: vehicle_maintenance_type
-      label: vehicle_maintenance_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: vehicle_maintenance_type_other
-      label: vehicle_maintenance_type_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: service_request_comments
-      label: service_request_comments
-      hint: null
-      type: note
       options: []
       required: false

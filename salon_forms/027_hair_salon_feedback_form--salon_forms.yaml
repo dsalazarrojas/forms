@@ -1,30 +1,35 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Hair Salon Feedback Form
     pages:
     - id: 1
-      name: form_start
-      label: Form Start
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: customer_feedback
-      label: Customer Feedback
-      hint: null
+      name: visit_satisfaction
+      label: Overall Satisfaction
+      hint: Choose the option that best describes how satisfied you were with
+        your visit.
       type: select_one
       options:
       - Highly Satisfied
       - Somewhat Satisfied
       - Somewhat Dissatisfied
       - Highly Dissatisfied
-      required: false
-    - id: 3
-      name: hair_services
+      required: true
+    - id: 2
+      name: services_received
       label: What Services Did You Receive?
-      hint: null
+      hint: Select every service you received during this visit.
       type: select_multiple
       options:
       - Hair Cut
@@ -36,10 +41,10 @@ inputSchema:
       - Nail Services
       - Waxing
       required: false
-    - id: 4
-      name: staff_feedback
+    - id: 3
+      name: stylist_rating
       label: How Would You Rate Your Stylist?
-      hint: null
+      hint: Rate the stylist who served you, from excellent to poor.
       type: select_one
       options:
       - Excellent
@@ -47,156 +52,27 @@ inputSchema:
       - Good
       - Fair
       - Poor
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: comments
       label: Comments
-      hint: null
+      hint: Tell us what went well or what we could improve. Leave blank if you
+        have nothing to add.
       type: text
       options: []
       required: false
-    - id: 6
+    - id: 5
       name: email
       label: Email
-      hint: null
+      hint: Optional. Enter your email if you would like a response to your feedback.
       type: email
       options: []
       required: false
-    - id: 7
+    - id: 6
       name: phone
       label: Phone
-      hint: null
+      hint: Optional. Enter your phone number only if a call is more convenient
+        for a follow-up.
       type: text
-      options: []
-      required: false
-    - id: 8
-      name: staff_rating
-      label: Rate Your Experience
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Very Good
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 9
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: form_end
-      label: Form End
-      hint: null
-      type: note
       options: []
       required: false

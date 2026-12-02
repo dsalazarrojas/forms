@@ -1,70 +1,44 @@
-# Reflexology Consultation Form - Help Guide
+# Reflexology Consultation Health Intake - Help Guide
 
 ## Purpose
-This form is designed to collect information about a client's health status and medical history in relation to reflexology consultations.
+
+This intake form registers a new client for a reflexology consultation and collects the health background the practitioner needs before a first session. It is filled out by the client (or their caregiver) when booking, and reviewed by the reflexologist ahead of the appointment. It captures contact details, scheduling preferences, the client's main health concern, and screening answers such as relevant conditions, medications, and any medical clearance note.
 
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1. Carefully read each section and field to ensure you understand its purpose and relevance.
-2. Fill in the form with accurate and complete information.
-3. Be thorough in your responses, as this information will help the reflexologist provide the best possible care.
+1. Start with your contact details and preferred date and time so the studio can confirm your booking.
+2. Describe your primary health concern in your own words - there is no need for medical terminology.
+3. Answer the screening questions honestly; they exist to keep your session safe, not to judge your answers.
+4. If you have a doctor's clearance note, fill in who issued it, when, and its reference number.
 
 ## Field-by-Field Explanation
 
-* **Client Health Problem** (`client_health_problem`, text, optional):
-  This field is for the client to describe their health problem or concern.
-* **Client Medical History** (`client_medical_history`, text, optional):
-  This field is for the client to provide their medical history, if any.
-* **Reflexologist Experience** (`reflexologist_experience`, text, optional):
-  This field is for the client to describe their experience with reflexology.
-* **Medical Certificate** (`medical_certificate`, select_one, optional):
-  This field is for the client to select which medical certificate they have.
-* **Doctor Recommended** (`doctor_recommended`, text, optional):
-  This field is for the client to report if their doctor has recommended reflexology.
-* **Doctor Recommendation** (`doctor_recommendation`, select_multiple, optional):
-  This field is for the client to report any doctor recommendations.
-* **Client Pain Level** (`client_pain_level`, text, optional):
-  This field is for the client to report their pain level.
-* **Client Diet** (`client_diet`, select_one, optional):
-  This field is for the client to select their diet.
-* **Therapist Note** (`therapist_note`, note, optional):
-  This field is for the therapist to add any notes.
-* **Medical Condition** (`medical_condition`, select_one, optional):
-  This field is for the client to report their medical condition.
-* **Medical Certificate Issued By** (`medical_certificate_issued_by`, select_one, optional):
-  This field is for the client to report who issued their medical certificate.
-* **Medical Certificate Issue Date** (`medical_certificate_issue_date`, date, optional):
-  This field is for the client to report the date of their medical certificate.
-* **Medical Certificate Expiration Date** (`medical_certificate_expiration_date`, date, optional):
-  This field is for the client to report the expiration date of their medical certificate.
-* **Medical Certificate Number** (`medical_certificate_number`, number, optional):
-  This field is for the client to report their medical certificate number.
-* **Reflexology Consultation Form Category** (`reflexology_consultation_form_category`, text, optional):
-  This field is for the client to report the reflexology consultation form category.
-* **Doctor Recommended Reflexologist** (`doctor_recommended_reflexologist`, text, optional):
-  This field is for the client to report their doctor's recommended reflexologist.
-* **Medical History** (`medical_history`, text, optional):
-  This field is for the client to report their medical history.
-* **Reflexologist Recommended** (`reflexologist_recommended`, text, optional):
-  This field is for the client to report their reflexologist's recommendation.
-* **Doctor Recommended Reflexologist Experience** (`doctor_recommended_reflexologist_experience`, text, optional):
-  This field is for the client to report their doctor's recommended reflexologist experience.
-* **Medical Certificate Relevance** (`medical_certificate_relevance`, text, optional):
-  This field is for the client to report the relevance of their medical certificate.
-* **Medical Certificate Relevance Description** (`medical_certificate_relevance_description`, text, optional):
-  This field is for the client to describe the relevance of their medical certificate.
-* **Medical Certificate Relevance Issued By** (`medical_certificate_relevance_issued_by`, text, optional):
-  This field is for the client to report who issued their medical certificate relevance.
-* **Reflexologist Note** (`reflexologist_note`, note, optional):
-  This field is for the reflexologist to add any notes.
-* **Doctor Reflexologist Experience** (`doctor_reflexologist_experience`, text, optional):
-  This field is for the client to report their doctor's reflexologist experience.
-* **Medical Certificate Relevance Description Description** (`medical_certificate_relevance_description_description`, text, optional):
-  This field is for the client to describe the relevance of their medical certificate relevance description.
+* **Full Name** (`full_name`, text, required): Your name as it should appear on your consultation record.
+* **Phone Number** (`phone_number`, text, required): Used to confirm your appointment time and follow up on anything you flagged.
+* **Email Address** (`email_address`, email, required): Where your booking confirmation and preparation instructions are sent.
+* **Preferred Consultation Date** (`preferred_date`, date, optional): The day you would like to come in. The studio confirms actual availability by phone.
+* **Preferred Time of Day** (`preferred_time`, select_one, optional): Morning, afternoon, or evening preference.
+* **Primary Health Concern** (`client_health_problem`, text, required): What you would like the sessions to focus on - foot pain, tension, sleep trouble, and so on.
+* **Current Pain Level** (`client_pain_level`, select_one, optional): Your typical week-to-week discomfort: none, mild, moderate, or severe.
+* **Relevant Health Conditions** (`medical_condition`, select_multiple, optional): Conditions your reflexologist should know about beforehand, such as diabetes, circulation problems, pregnancy, recent foot injury or surgery, or epilepsy.
+* **Medications And Medical History** (`client_medical_history`, text, optional): Current medications and diagnoses related to your feet, circulation, or nervous system.
+* **Previous Reflexology Experience** (`reflexologist_experience`, text, optional): Whether you have had reflexology before and how your body responded.
+* **Doctor Recommendation** (`doctor_recommended`, select_one, optional): Whether a healthcare provider suggested reflexology for you.
+* **Medical Clearance Provided By** (`medical_certificate_issued_by`, select_one, optional): Who issued your clearance note, if you were asked to get one.
+* **Clearance Note Date** (`medical_certificate_issue_date`, date, optional): When that note was issued.
+* **Clearance Note Reference Number** (`medical_certificate_number`, text, optional): The reference number printed on the note, if any.
+* **Dietary Considerations** (`client_diet`, select_one, optional): Diet can affect circulation and foot health, so pick what best describes yours.
+* **What Happens Next** (`therapist_note`, note, optional): A reminder that the reflexologist reviews your answers before the visit and may call you to discuss anything you flagged.
 
 ## Tips
-* Please be thorough and accurate in your responses to ensure the reflexologist provides the best possible care.
-* If you are unsure about any field, please ask a medical professional for guidance.
-* This form is designed to be completed by the client, so please answer honestly and to the best of your ability.
+
+* Answer the screening questions as fully as you can - incomplete histories are the most common reason a first session gets rescheduled.
+* If you are unsure whether a condition is relevant, mention it anyway and let the reflexologist decide.
+* Bring your clearance note with you if you listed one, in case the studio wants to see the original.
+
+## Before publishing
+
+* This form collects health information, so make sure your privacy policy explains how intake answers are stored, who sees them, and how long records are kept before you publish.
+* Do not add copy promising diagnosis, treatment, or cure of any condition. Reflexology is complementary care, and this form is an intake and scheduling tool only - keep claims about outcomes out of the page title, description, and confirmation emails.
+* Decide your studio's rule for flagged conditions (for example pregnancy, recent foot surgery, or epilepsy) before going live: does the client need a doctor's note first, and who calls them? The form surfaces the answers but does not make that decision.
+* If you edit the field list, regenerate the Excel export from this yaml rather than editing the spreadsheet by hand, so the two stay in sync.

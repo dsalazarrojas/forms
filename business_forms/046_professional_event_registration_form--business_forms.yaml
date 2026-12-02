@@ -1,76 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: professional_event_registration_form
+    title: Professional Event Registration
     pages:
     - id: 1
       name: event_details
-      label: Event Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Registration Type
+      hint: Select how you will attend this professional event
+      type: select_one
+      options:
+      - In-Person Attendee
+      - Virtual Attendee
+      - Speaker or Panelist
+      - Sponsor Representative
+      required: true
     - id: 2
       name: event_name
-      label: event_name
-      hint: null
+      label: Event Name
+      hint: Full name of the event you are registering for
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: event_date
-      label: event_date
-      hint: null
+      label: Event Date
+      hint: Primary date of the event or first day for multi-day events
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: event_time
-      label: event_time
-      hint: null
+      label: Arrival or Session Time
+      hint: Time you plan to arrive or your preferred session start
       type: time
       options: []
       required: false
     - id: 5
       name: event_location
-      label: event_location
-      hint: null
+      label: Event Location or Venue
+      hint: City and venue, or Online if virtual
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: event_organizers
-      label: event_organizers
-      hint: null
+      label: How Did You Hear About This Event?
+      hint: Select the channel that led you to register
       type: select_one
       options:
-      - Organizers Option 1
-      - Organizers Option 2
+      - Employer or Colleague
+      - Professional Association
+      - Social Media
+      - Email Invitation
+      - Past Attendee
       required: false
     - id: 7
       name: event_attendees
-      label: event_attendees
-      hint: null
+      label: Additional Guests
+      hint: Select any accompanying needs for your registration
       type: select_multiple
       options:
-      - Attendee Option 1
-      - Attendee Option 2
-      - Attendee Option 3
+      - No Additional Guests
+      - One Guest
+      - Accessibility Accommodation Requested
+      - Dietary Requirement to Note
       required: false
     - id: 8
       name: event_registrations
-      label: event_registrations
-      hint: null
+      label: Number of Tickets
+      hint: How many tickets or seats you are registering for, including yourself
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
       name: event_registrations_count
-      label: event_registrations_count
-      hint: null
+      label: Payment Status
+      hint: Current status of your registration payment
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - Pay Now
+      - Pay at Event
+      - Invoice My Organization
+      - Complimentary or Sponsored
       required: false

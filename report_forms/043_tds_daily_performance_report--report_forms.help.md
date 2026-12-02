@@ -1,61 +1,32 @@
-# Tds Daily Performance Report - Help Guide
+# TDS Daily Performance Report - Help Guide
+
 ## Purpose
-The Tds Daily Performance Report form is designed to provide a daily report of the Tds system's performance. This form is intended for administrators or users to report any issues or concerns they've encountered during the day.
+
+This form captures a concise end-of-day summary for TDS (Territory/Team Delivery and Sales) staff. It is used by field representatives, sales associates, or delivery team members to log daily activity, and by supervisors to track productivity and spot trends across territories. The report collects activity counts, revenue, standout products, challenges, and next-day priorities in one place.
 
 ## How To Complete This Form
 
-1. Select the correct "category" for your report, such as "Report Forms".
-2. Provide a brief "description" of the issue or concern.
-3. Choose the "assignedTool" responsible for the issue (if applicable).
-4. Enter the "output_file" if necessary.
-5. Optionally, select the "last_updated_by" and "form_status" fields, depending on your role in the system.
-6. Review the form's metadata fields, such as "form_id", "created_by", and "last_updated_time", for reference.
+1. Start with the Report Date, your Employee Name, and Territory or Team — these identify the report for review and filtering.
+2. Select the Shift Period Covered and enter numeric counts for calls, meetings, sales, and revenue. Leave numeric fields blank if they do not apply to your role today.
+3. Add context in the text fields: top product sold, challenges encountered, and priorities for tomorrow. Be specific but brief.
+4. Enter your Supervisor Name and set Report Status to Submitted when ready for review (use Draft if you plan to finish later).
 
 ## Field-by-Field Explanation
 
-* **category** (`category`, select_one, required: false):
-	+ Select the relevant category for your report (e.g., "Report Forms").
-* **description** (description, text, required: false):
-	+ Briefly describe the issue or concern you've encountered.
-* **assignedTool** (assignedTool, select_one, required: false):
-	+ Choose the tool or system component responsible for the issue (e.g., "chatjimmy").
-* **output_file** (output_file, text, required: false):
-	+ If applicable, provide the output file related to the issue.
-* **form_id** (form_id, select_one, required: false):
-	+ Select "Yes" or "No" to confirm the form status.
-* **created_by** (created_by, text, required: false):
-	+ View the creator's name.
-* **last_updated** (last_updated, date, required: false):
-	+ View the last update time.
-* **last_updated_by** (last_updated_by, select_one, required: false):
-	+ Select the last updater's identity (e.g., "admin", "moderator", "user").
-* **form_id_original** (form_id_original, text, required: false):
-	+ View the original form ID.
-* **form_title** (form_title, text, required: false):
-	+ View the form title.
-* **form_description** (form_description, text, required: false):
-	+ View the form description.
-* **created_by_original** (created_by_original, select_one, required: false):
-	+ View the original creator's identity (e.g., "admin", "moderator", "user").
-* **form_version** (form_version, text, required: false):
-	+ View the form version.
-* **form_version_original** (form_version_original, text, required: false):
-	+ View the original form version.
-* **created_time** (created_time, time, required: false):
-	+ View the creation time.
-* **updated_time** (updated_time, time, required: false):
-	+ View the last update time.
-* **updated_by** (updated_by, select_one, required: false):
-	+ Select the last updater's identity (e.g., "admin", "moderator", "user").
-* **last_updated_time** (last_updated_time, time, required: false):
-	+ View the last update time.
-* **form_status** (form_status, select_one, required: false):
-	+ Select the form status (e.g., "published", "draft", "deleted").
-* **form_status_original** (form_status_original, select_one, required: false):
-	+ View the original form status.
-* **last_updated_by_original** (last_updated_by_original, select_one, required: false):
-	+ View the original last updater's identity.
-* **version** (version, number, required: false):
-	+ View the form version.
-* **category** (category, select_one, required: false):
-	+ Select the category (e.g., "Report Forms").
+* **Report Date** (`report_date`, date, required): The calendar date this report covers. Select the correct day before entering other data.
+* **Employee Name** (`employee_name`, text, required): Your full name as it appears in team records.
+* **Territory or Team** (`territory_or_team`, text, required): Your assigned region or team (e.g., "North Zone" or "Retail Team A").
+* **Shift Period Covered** (`shift_period`, select_one, required): Choose Morning, Afternoon, Full Day, or Night Shift — the window the numbers below refer to.
+* **Total Calls Made** (`total_calls_made`, number, optional): Count of outbound or inbound customer calls handled today.
+* **Meetings Held** (`meetings_held`, number, optional): Number of client meetings, store visits, or huddles completed.
+* **Sales Closed** (`sales_closed`, number, optional): Deals, orders, or conversions closed during the shift.
+* **Revenue Generated (USD)** (`revenue_generated`, number, optional): Total dollar amount closed today; enter numbers only.
+* **Top Product or Service Sold** (`top_product_or_service`, text, optional): Best-performing offering today, if any.
+* **Challenges Encountered** (`challenges_encountered`, text, optional): Short note on delays, stock issues, or customer concerns.
+* **Priorities for Next Day** (`next_day_priorities`, text, optional): 1–3 concrete next steps or follow-ups.
+* **Supervisor Name** (`supervisor_name`, text, optional): The manager who should review this submission.
+* **Report Status** (`report_status`, select_one, required): Draft while editing; Submitted when complete; Reviewed or Needs Follow-Up is typically set by the supervisor.
+
+## Before Publishing
+
+Tailor the territory list, shift periods, and currency label to your organization before publishing — "Revenue Generated (USD)" should be changed to your local currency if needed. This form is an internal tracking tool only; do not add sensitive personal data, payment card numbers, or performance-based disciplinary language. If you store reports over time, set a retention period and limit access to managers who need the data. Avoid implying that submission of this form constitutes a formal performance evaluation — keep evaluation workflows in your HR system, not in this daily log.

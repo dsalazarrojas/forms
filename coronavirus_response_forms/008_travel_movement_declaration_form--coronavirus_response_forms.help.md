@@ -1,45 +1,29 @@
-# travel_movement_declaration_form - Help Guide
+# COVID-19 Travel And Movement Declaration Form - Help Guide
+
 ## Purpose
-The travel movement declaration form is used to declare individual travel movements to ensure public health safety measures are in place. It is essential to fill out this form when you have traveled outside.
+This form is used by an organization — such as a workplace, school, or residential facility — to keep a record of travel its members have taken outside their local area during the COVID-19 pandemic. Staff, students, residents, or visitors fill it out once per trip so the organization knows who has traveled, where, and when. It also captures a daily temperature reading and any notes that help the organization follow its own screening process.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Answer each question thoroughly and accurately to the best of your ability.
-2. Make sure to fill out the form for the correct reason and only once for each travel event.
+1. Enter your full name so the declaration is tied to you.
+2. Record your most recent temperature reading in the "Temperature Check" field, or enter "Not taken".
+3. Answer whether you have traveled outside your local area in the past 14 days.
+4. If you traveled, add the departure date, destination type, return time, reason, and how many trips you have taken recently.
+5. Use "Notes" for specific destinations, transport, or anything else relevant.
+6. Submit the form once per trip — do not resubmit for a trip you have already declared.
 
 ## Field-by-Field Explanation
-### Daily health temperature checks
-* **Daily health temperature checks** (`daily_health_temperature_check`, text, not required): This field is not required, but please note any health checks or symptoms you may have experienced during your trip.
+* **Full Name** (`full_name`, required): The name of the person making this declaration.
+* **Temperature Check** (`daily_health_temperature_check`, optional): Your most recent temperature reading today (for example 36.8C or 98.6F). Enter "Not taken" if you have not measured it.
+* **Have You Traveled Outside Your Local Area In The Past 14 Days?** (`have_you_traveled_outside`, required): Answer "Yes" or "No" for any trip beyond your usual daily routine.
+* **Travel Date** (`travel_date`, optional): The date you left on your most recent trip. Leave blank if you did not travel.
+* **Destination Type** (`travel_location`, optional): Choose the option closest to where you traveled (within your region, domestic, or international), then give the specific place in the Notes field.
+* **Return Time** (`return_time`, optional): The time you returned, or plan to return, from your most recent trip.
+* **Reason For Travel** (`reason_for_travel`, optional): Briefly describe why you traveled, for example work, family care, or an essential errand.
+* **Trips In The Past 14 Days** (`travel_frequency`, optional): Roughly how many separate trips outside your local area you have taken in the past two weeks.
+* **Notes** (`notes`, optional): Destinations, cities or countries visited, transport used, or anything else relevant to this declaration.
 
-### Have you traveled outside?
-* **Have you traveled outside** (`have_you_traveled_outside`, select_one, required): Please select the option that best describes your travel experience:
-	+ Option 1
-	+ Option 2
-	+ Option 3
-
-### Travel date
-* **Travel date** (`travel_date`, date, not required): This field is not required, but if you traveled on a specific date, please enter it.
-
-### Travel location
-* **Travel location** (`travel_location`, select_one, required): Please select the option that best describes your travel location:
-	+ Option 1
-	+ Option 2
-	+ Option 3
-
-### Return time
-* **Return time** (`return_time`, time, not required): This field is not required, but if you traveled for multiple days, please enter the time you returned.
-
-### Reason for travel
-* **Reason for travel** (`reason_for_travel`, text, not required): This field is not required, but if you would like to provide a reason for your travel, please do so.
-
-### Travel frequency
-* **Travel frequency** (`travel_frequency`, text, not required): This field is not required, but if you would like to provide information on how often you travel, please do so.
-
-### Notes
-* **Notes** (`notes`, note, not required): This field is not required, but if you have any additional comments or information about your travel, please enter them.
-
-## Tips
-* Please fill out the form accurately and thoroughly.
-* If you have already filled this form for a travel event, please do not resubmit it.
-* If you are unsure about any of the questions, please contact our support team for assistance.
+## Before Publishing
+- Review this form against the current guidance from your local public health authority and adjust the questions (for example the lookback period) to match your own policy — this form alone does not satisfy any government reporting requirement.
+- State clearly on the page how long temperature and travel records are kept, who can see them, and how they are protected, since health information is sensitive.
+- Explain what happens after submission (for example whether someone will contact the person about quarantine or testing) so respondents are not left guessing; any such direction should come from health officials, not from this form.
+- If your organization requires one declaration per person per week rather than per trip, say so explicitly to avoid duplicate submissions.

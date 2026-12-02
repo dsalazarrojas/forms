@@ -1,25 +1,25 @@
-# online_screen_addiction_survey - Help Guide
+# Online Screen Use Habits Survey - Help Guide
+
 ## Purpose
-The online_screen_addiction_survey is a tool designed to assess your online screen use habits, focusing on both time spent and potential harms associated with excessive screen use.
+This survey gathers information about how people use screens and how that use relates to daily routines, sleep, and well-being. It is used by wellness teams, researchers, or educators to understand habits and plan education or support resources. The survey is for reflection and program planning, not for personal analysis by the form itself.
 
 ## How To Complete This Form
-1. Answer each question as accurately and honestly as possible.
-2. Please select all options that apply to your online behaviors.
-3. Do not leave any questions blank, even if you feel unsure or uncomfortable answering them.
-4. Take your time, but be as concise as possible in your answers.
+Answer based on your typical habits over the past month. Choose the option that fits best; where multiple choices are allowed, select all that apply. Leave the optional family and comment fields blank if you prefer not to share. There are no right or wrong answers.
 
 ## Field-by-Field Explanation
-- **Screen Use** (`screen_use`, number, required: false): Please report the average amount of time you spend on screens per day, including time spent on computers, smartphones, tablets, gaming consoles, and televisions.
-- **Screen Type** (`screen_type`, select_multiple, required: false): Check all types of screens you regularly use, including computers, smartphones, tablets, gaming consoles, and televisions.
-- **Time Spent** (`time_spent`, number, required: false): Report the total time you typically spend on screens per day, including work, entertainment, social media, and other activities.
-- **Screen Use Harms** (`screen_use_harms`, select_one, required: false): Check the potential harms you experience or are concerned about due to screen use, such as Screen addiction, Social media addiction, Online game addiction, Mobile phone addiction, Internet addiction, Video game addiction, or Computer addiction.
-- **Other screen addiction** (`screen_use_harms`, select_one, required: false): If you do not experience any of the listed harms or are unsure, please check "Other screen addiction" and describe the specific issue you are concerned about.
-- **Online Behaviors** (`online_behaviors`, note, required: false): If you would like to elaborate on your online behaviors or provide any additional information not covered in previous questions, please use this field.
-- **Family Involvement** (`family_involvement`, text, required: false): If you would like to report how your family members are involved in your online activities or how they might be affected by your screen use, please provide a brief description.
+- **About This Survey** (`introduction`, note, optional): Context that this is a general habits survey, not a diagnostic tool.
+- **Age Group** (`age_group`, select_one, optional): Age range for aggregate analysis. Choose "Prefer not to say" if you wish.
+- **Devices You Use Regularly** (`primary_devices`, select_multiple, optional): Devices you use several times a week or more.
+- **Average Daily Screen Time (Outside Work or School)** (`daily_screen_time`, select_one, required): Leisure screen time estimate on a typical day.
+- **Main Online Activities** (`main_activities`, select_multiple, optional): Activities that take the most of your screen time.
+- **Difficulty Reducing Screen Time** (`control_difficulty`, select_one, required): How often you find it harder than you would like to cut back.
+- **Impact on Sleep** (`sleep_impact`, select_one, optional): Whether screen use affects sleep length or quality.
+- **Impact on Daily Life** (`daily_life_impact`, select_multiple, optional): Areas where screen use may interfere with other priorities.
+- **Concerns You Experience** (`concerns`, select_multiple, optional): Common concerns; select "No concerns" if none apply.
+- **Strategies You Already Use** (`coping_strategies`, select_multiple, optional): Existing management strategies.
+- **Family or Household Involvement** (`family_involvement`, text, optional): How others in your household relate to your screen habits.
+- **Interest in Support or Resources** (`support_interest`, select_one, optional): Whether you would like tips or referrals.
+- **Additional Comments** (`additional_comments`, text, optional): Open field for anything not captured above.
 
-## Tips
-- If you are unsure or uncomfortable answering any questions, feel free to ask for help or clarification.
-- If you would like to report any specific screen-related issues or concerns not covered in this form, please use the "Online Behaviors" field.
-- If you would like to provide additional information or ask questions, please use the "Online Behaviors" field.
-
-Note: This guide is for the online_screen_addiction_survey form. Please keep in mind that it is not a definitive diagnostic tool for screen addiction, but rather a general assessment tool to promote healthy online habits.
+## Before publishing
+This survey does not diagnose, treat, or assess any medical or mental-health condition and must not be described as a screening, assessment, or evidence of addiction. If your audience may need help, list local support resources and crisis contacts separately from the form and make clear that the survey is anonymous or, if not, who can see responses and how long they are kept. Avoid collecting names or contact details unless you have a specific, consented follow-up plan; if you do collect them, store them securely and separately from aggregate results where possible. Have a clinician or qualified reviewer check any program materials that interpret the results.

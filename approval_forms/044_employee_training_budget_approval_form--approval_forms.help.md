@@ -1,32 +1,33 @@
-# employee_training_budget_approval_form - Help Guide
+# Employee Training Budget Approval Request - Help Guide
+
 ## Purpose
-The Employee Training Budget Approval Form is used to request approval for employee training needs. It is a tool to help employees submit their requests and approvers review and manage these requests.
+This form is used when an employee requests budget approval for an external course, certification, or development program. It is completed by the requesting employee and reviewed by their manager or budget holder. It collects the training details, cost, business justification, and approval decision so finance and HR have a clear audit trail for each request.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill out the form completely, including your name, department, position, and reason for the training request.
-2. Provide detailed information about the training course, including the name of the course, start and end dates, duration, location, and cost.
-3. Select the approver's name, department, and position from the available options.
-4. Specify the approval status of the request.
-5. Add any additional comments or notes about the request.
-6. Enter your email and phone number for contact information.
+1. Enter a descriptive request title and your personal details (name, department, job title) so the approver can identify you.
+2. Provide full training details: course name, provider and location, start and end dates, duration, and total cost including fees and materials.
+3. Write a concise business justification explaining how the training aligns with your current role, team objectives, or required skills.
+4. Enter your approving manager's name and details, then submit. Leave the Approval Decision and Additional Comments for the reviewer to complete. Provide your email and optional phone for follow-up.
 
 ## Field-by-Field Explanation
-- **Training Requester** (`training_requester_name`): Enter the name of the person requesting the training.
-- **Department** (`training_requester_department`): Select the department of the person requesting the training.
-- **Position** (`training_requester_position`): Enter the position of the person requesting the training.
-- **Course** (`training_course_name`): Enter the name of the training course requested.
-- **Start Date** (`training_course_start_date`): Enter the start date of the training course.
-- **End Date** (`training_course_end_date`): Enter the end date of the training course.
-- **Duration** (`training_course_duration`): Enter the duration of the training course in hours or days.
-- **Location** (`training_course_venue`): Enter the location where the training course will be held.
-- **Cost** (`training_course_cost`): Enter the cost of the training course.
-- **Reason** (`training_request_reason`): Enter a brief explanation of why the training is needed.
-- **Approver** (`training_request_approver_name`): Select the name of the approver for the training request.
-- **Approver Department** (`training_request_approver_department`): Select the department of the approver for the training request.
-- **Approver Position** (`training_request_approver_position`): Enter the position of the approver for the training request.
-- **Approval Status** (`training_approval_status`): Select the current status of the training request (Active or Inactive).
-- **Comments** (`notes`): Add any additional comments or notes about the request.
-- **Contact Information** (`email`, `phone`): Enter your email and phone number for contact purposes.
+- **Request Title** (`request_title`): A short, specific name for this request to help finance track it. Example: "PMP Certification - John Smith - June 2026".
+- **Requester Full Name** (`training_requester_name`): Your full legal name as it appears in HR records.
+- **Requester Department** (`training_requester_department`): Choose the department you belong to. Select "Other" if yours is not listed and clarify in comments.
+- **Requester Job Title** (`training_requester_position`): Your current role, e.g. "Senior Marketing Analyst".
+- **Training Course or Program Name** (`training_course_name`): The official name of the course as listed by the provider.
+- **Course Start Date** (`training_course_start_date`): The first day of instruction. Use the calendar picker.
+- **Course End Date** (`training_course_end_date`): The final day of instruction or exam date.
+- **Duration in Hours** (`training_course_duration`): Total instructional hours. Leave blank if unknown.
+- **Training Provider and Location** (`training_course_venue`): Provider name plus city or "Online / Virtual" if remote.
+- **Total Cost (Including Fees and Materials)** (`training_course_cost`): All-in cost including tuition, materials, travel, and exam fees. Enter numbers only.
+- **Business Justification for Training** (`training_request_reason`): 2-3 sentences on the skill gap this closes or the project it supports.
+- **Approving Manager Name** (`training_request_approver_name`): The person with budget authority for your team.
+- **Approver Department** (`training_request_approver_department`): The approver's department, if different from yours.
+- **Approver Job Title** (`training_request_approver_position`): The approver's role, e.g. "Head of Operations".
+- **Approval Decision** (`training_approval_status`): For the reviewer only: mark as Pending Review, Approved, Conditionally Approved, or Not Approved. Do not fill this in as the requester.
+- **Additional Comments** (`notes`): Attach context such as a link to the course page, budget code, or alternative dates.
+- **Requester Email** (`email`): Your work email where the decision notice will be sent.
+- **Requester Phone** (`phone`): Optional phone for urgent clarification.
 
-Note: Please ensure that you fill out this form completely and accurately to ensure that your training request is properly reviewed and approved.
+## Before publishing
+Tailor the department lists to match your organization's actual structure before publishing — the default list is generic and may not reflect your teams. Confirm the approval workflow: this form documents a request and a manager's decision but does not by itself authorize a purchase or transfer funds; connect it to your procurement or expense system separately. If you handle training data for regulated roles, avoid collecting sensitive personal data in the justification field and review retention with HR. Set the cost field to your local currency and decide whether travel and accommodation should be itemized in a separate expense form instead of bundled here.

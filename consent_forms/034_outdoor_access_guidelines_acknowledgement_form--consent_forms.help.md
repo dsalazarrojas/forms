@@ -1,28 +1,26 @@
-# outdoor_access_guidelines_acknowledgement_form - Help Guide
+# Outdoor Access Guidelines Acknowledgement Form - Help Guide
+
 ## Purpose
-The purpose of this form is to record the user's acknowledgement of outdoor access guidelines. It's used to ensure that users have read and understood the guidelines for accessing outdoor areas. Please ensure that you have filled out this form correctly before submitting it. This form should only be filled out once and by the same user. If you've already filled out this form, please do not repeat it.
+This form records that a visitor has read the posted outdoor access guidelines and agrees to follow them while using the property. It is completed by the person responsible for each visit — hikers, cyclists, dog walkers, or group leaders — before entering managed outdoor areas. It captures who is visiting, when and for how long, how large the party is, and a signed acknowledgement of the rules.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your User Information: Enter your name and any other relevant user information in the User Information field.
-2. Add your signature: Add your electronic or handwritten signature to confirm that you've read and understood the guidelines.
-3. Provide Contact Details: Enter any contact details you'd like us to have in case we need to reach you while you're accessing the outdoor areas.
-4. Select your Access Date: Choose the date you plan to access the outdoor areas.
-5. Choose your Access Time: Select the time you plan to access the outdoor areas.
-6. Mention the Duration of Visit: Enter the length of time you plan to spend accessing the outdoor areas.
-7. Contact Phone: Enter your contact phone number.
-8. Contact Email: Enter your contact email.
-9. Other Details: Add any other relevant information that might be useful to us.
+1. Enter your full name and contact details so rangers can reach you if needed.
+2. Give your access date, arrival time, expected duration, and total party size.
+3. Note vehicles, boats, dogs, or equipment staff should expect.
+4. Answer the Guidelines Acknowledgement question and type your full name as your signature.
 
 ## Field-by-Field Explanation
 
-* **User Information**: This is where you enter your personal details to help us identify you. Please enter your name and any other relevant information.
-* **User Signature**: This is where you add your electronic or handwritten signature to confirm that you've read and understood the guidelines. Please make sure that your signature is clear and legible.
-* **Contact Details**: This is where you enter any contact details we might need to reach you while you're accessing the outdoor areas. Please be as specific as possible.
-* **Access Date**: This is where you select the date you plan to access the outdoor areas. Please choose a date when you'll be able to access the areas without interruptions.
-* **Access Time**: This is where you select the time you plan to access the outdoor areas. Please choose a time that suits you best.
-* **Duration of Visit**: This is where you enter the length of time you plan to spend accessing the outdoor areas. Please be realistic about the time you'll need.
-* **Contact Phone**: This is where you enter your contact phone number. We might need to reach you if we have any questions or concerns.
-* **Contact Email**: This is where you enter your contact email. We might need to reach you if we have any further questions or need to send you information.
-* **Other Details**: This is where you can add any other relevant information that might be helpful to us. Please be as specific as possible.
+* **Full Name** (`user_info`, text, required): The person responsible for this visit and for everyone in the party.
+* **Signature (Type Full Name)** (`user_signature`, text, required): Typing your full legal name signs this acknowledgement.
+* **Party Size** (`contact_details`, number, required): Total number of people in your group, including yourself.
+* **Access Date** (`access_date`, date, required): The day you plan to enter the outdoor areas.
+* **Arrival Time** (`access_time`, time, not required): When you expect to arrive on site.
+* **Expected Duration (Hours)** (`duration_of_visit`, number, not required): Roughly how long you plan to stay.
+* **Phone Number** (`contact_phone`, text, required): A number reachable while you are on site.
+* **Email Address** (`contact_email`, email, required): Where closure notices and guideline updates are sent.
+* **Vehicles and Equipment** (`other_details`, text, not required): Vehicles needing parking, boats, dogs, or other gear rangers should know about.
+* **Guidelines Acknowledgement** (`guidelines_acknowledgement`, select_one, required): Your confirmation that you have read the posted outdoor access guidelines and will follow them during your visit.
+
+## Before Publishing
+Acknowledging guidelines does not make the trails safe, guarantee access in all conditions, or shift responsibility away from visitors for their own decisions — do not present it as a safety certification. If you intend this record to function as a liability waiver, have local counsel review it first, since enforceability of recreational waivers varies by jurisdiction. Link the actual guidelines document directly beside this form so nobody acknowledges rules they cannot read, and state clearly that weather or wildlife closures override any acknowledged booking. Update the guidelines text whenever site rules change so acknowledgements always reference the current version.

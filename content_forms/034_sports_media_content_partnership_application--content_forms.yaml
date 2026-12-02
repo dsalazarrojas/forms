@@ -1,98 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: sports_media_content_partnership_application
+    title: Sports Media Content Partnership Application
     pages:
     - id: 1
-      name: partnership_application
-      label: Sports Media Content Partnership Application
-      hint: null
+      name: applicant_name
+      label: Applicant Or Organization Name
+      hint: The company, channel, or creator name applying for the partnership.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: category
-      label: Category
-      hint: null
+      label: Sports You Cover
+      hint: Select every sport your content regularly covers.
       type: select_multiple
       options:
       - Football
       - Basketball
       - Baseball
-      required: false
+      - Soccer
+      - Hockey
+      - Tennis
+      - Golf
+      - Motorsports
+      - Other Sports
+      required: true
     - id: 3
-      name: name
-      label: Name
-      hint: null
+      name: contact_name
+      label: Contact Person Name
+      hint: The person our partnerships team should reply to about this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send application decisions and any follow-up questions to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Only used if we need to schedule an intro call.
       type: text
       options: []
       required: false
     - id: 6
-      name: date
-      label: Date
-      hint: null
+      name: start_date
+      label: Earliest Start Date
+      hint: When you could begin delivering partnership content, if approved.
       type: date
       options: []
       required: false
     - id: 7
-      name: time
-      label: Time
-      hint: null
+      name: best_time
+      label: Best Time To Reach You
+      hint: Your preferred window for a call, in your local time.
       type: time
       options: []
       required: false
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: portfolio_link
+      label: Link To Your Work
+      hint: Paste the URL of your site, channel, or social profile, ideally showing your best sports content.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: select_one
-      label: Select One
-      hint: null
+      name: partnership_type
+      label: Partnership Type
+      hint: Pick the collaboration model you are proposing.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Co-Produced Series
+      - Sponsored Content
+      - Content Licensing
+      - Guest Contributor
+      - Advertising Placement
+      - Other
+      required: true
     - id: 10
-      name: select_multiple
-      label: Select Multiple
-      hint: null
+      name: content_formats
+      label: Formats You Produce
+      hint: Select all the formats you can deliver as part of this partnership.
       type: select_multiple
       options:
-      - Option A
-      - Option B
-      - Option C
-      required: false
+      - Written Articles
+      - Video
+      - Podcast
+      - Social Media Posts
+      - Live Streams
+      - Photography
+      - Email Newsletter
+      required: true
     - id: 11
-      name: decimal
-      label: Decimal
-      hint: null
+      name: audience_reach
+      label: Monthly Audience Reach
+      hint: Approximate unique audience per month across all platforms, as a plain number (for example 25000).
       type: number
       options: []
       required: false
     - id: 12
-      name: time_zone
-      label: Time Zone
-      hint: null
-      type: time
+      name: audience_region
+      label: Primary Audience Region
+      hint: Where most of your audience is located, for example US Southwest or UK and Ireland.
+      type: text
       options: []
       required: false

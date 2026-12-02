@@ -1,30 +1,19 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: project_documentation_consent_form
+    title: Project Documentation Consent Form
     pages:
     - id: 1
       name: participant_information
-      label: Participant Information
-      hint: null
+      label: Your Name and Role
+      hint: Full name plus your role on the project, such as volunteer, staff, or contractor.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: consent_type
-      label: What type of consent will be obtained?
-      hint: null
+      label: Documentation Type
+      hint: Which kind of project documentation this consent covers.
       type: select_one
       options:
       - Educational
@@ -33,58 +22,67 @@ inputSchema:
       required: false
     - id: 3
       name: photo_consent
-      label: Will you be photographed?
-      hint: null
+      label: Photo Documentation You Allow
+      hint: Tick every kind of photograph you permit; leave blank to decline all photos.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - Photos of my work
+      - Group photos including me
+      - Individual portraits of me
+      - Before-and-after comparison photos
       required: false
     - id: 4
       name: video_consent
-      label: Will you be recorded?
-      hint: null
+      label: Video Recording You Allow
+      hint: Tick every kind of video capture you permit; leave blank to decline all video.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - Background footage only
+      - Recorded interviews with me
+      - Testimonial clips featuring me
+      - Livestream coverage
       required: false
     - id: 5
       name: project_materials_consent
-      label: Will you grant permission for your project materials to be shared?
-      hint: null
+      label: Project Materials You Allow Shared
+      hint: Tick every category of your work that may be distributed; leave blank to decline all.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - My written contributions
+      - My artwork or designs
+      - Data I collected
+      - Screenshots that include my name
       required: false
     - id: 6
       name: educational_purpose
-      label: For educational purposes, what will the materials be used for?
-      hint: null
+      label: Educational Uses Permitted
+      hint: If this documentation is educational, tick where the materials may appear.
       type: select_multiple
       options:
-      - Teaching
-      - Research
-      - Project presentation
+      - Classroom teaching
+      - Student coursework
+      - Conference presentations
+      - Published case studies
       required: false
     - id: 7
       name: research_purpose
-      label: For research purposes, what will the materials be used for?
-      hint: null
+      label: Research Uses Permitted
+      hint: If this documentation is research, tick how the materials may be used.
       type: select_multiple
       options:
-      - Study
-      - Analysis
-      - Presentation
+      - Internal analysis
+      - Published research
+      - Grant reporting
+      - Archival records
       required: false
     - id: 8
       name: promotional_purpose
-      label: For promotional purposes, what will the materials be used for?
-      hint: null
+      label: Promotional Uses Permitted
+      hint: If this documentation is promotional, tick the channels that may carry it.
       type: select_multiple
       options:
-      - Social media
-      - Website
-      - Print materials
+      - Social media posts
+      - Organization website
+      - Print brochures
+      - Press releases
       required: false

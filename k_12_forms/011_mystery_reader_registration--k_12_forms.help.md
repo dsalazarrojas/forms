@@ -1,33 +1,40 @@
 # Mystery Reader Registration - Help Guide
 ## Purpose
-The Mystery Reader Registration form is designed to collect information from volunteers who wish to participate in the Mystery Reader program.
+This form registers volunteers for a school's Mystery Reader program, where a parent or community member visits a classroom and reads a book to students. Volunteers use it to share their contact details, choose the date and time they can read, select the age group and language they prefer, and tell the school how often they are available.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To complete this form, please follow these steps:
 
-1. Fill out the "Volunteer Details" section with your basic information.
-2. Provide your availability details, including preferred dates and times.
-3. Select your preferred age groups to read with and how often you are willing to volunteer.
-4. Add any additional comments or notes about your volunteering experience and language proficiency.
-5. Finally, review your information and submit the form.
+1. Enter your name, email, and phone number so the school can schedule and confirm your visit.
+2. Optionally add your organization or connection to the school and how you would like to be introduced.
+3. Choose your preferred reading date and time.
+4. If you are available across a range of dates, add your availability start and end dates.
+5. Select the age group you would like to read to and the language or languages you can read in.
+6. Tell the school how many times you can volunteer, then add any comments or additional information.
 
 ## Field-by-Field Explanation
 
-* **Volunteer Name** (`Volunteer Name`, required): Enter your name as you would like it to be displayed on our records.
-* **Volunteer Phone** (`Volunteer Phone`, required): Enter your phone number so we can contact you efficiently.
-* **Volunteer Email** (`Volunteer Email`, required): Enter your email address so we can send you updates and information.
-* **Availability Date** (`Availability Date`, required): Choose your preferred date to start volunteering.
-* **Reading Time** (`Reading Time`, required): Select your preferred time to read.
-* **Volunteer Title** (`Volunteer Title`, required): Indicate your role or position in your organization.
-* **Early Bird** (`Early Bird`, required): Select your preferred time to start volunteering, between 6 AM and 7 AM.
-* **Late Night** (`Late Night`, not required): Select your preferred time to end volunteering, between 9 PM and 12 AM.
-* **Saturdays and Sundays** (`Saturdays and Sundays`, not required): Check if you are available to volunteer on weekends.
-* **Reading Preferences** (`Reading Preferences`, required): Select your preferred age group to read with.
-* **Frequency** (`Frequency`, required): Choose how often you are willing to volunteer.
-* **Status** (`Status`, required): Indicate your current status as an active or inactive volunteer.
-* **Comments** (`Comments`, not required): Add any additional comments or notes about your volunteering experience.
-* **Language** (`Language`, not required): Select the languages you are proficient in.
-* **Notes** (`Notes`, not required): Add any additional information about your volunteering experience.
-* **Additional Info** (`Additional Info`, not required): Add any other relevant information about yourself.
+* **Volunteer Name (1)**: Your full name as it will appear on the reading schedule.
+* **Volunteer Email (2)**: Your email address, so the school can confirm your reading date.
+* **Volunteer Phone (3)**: A phone number, including area code, in case the school needs to reach you.
+* **Organization or Connection (4)**: Any organization you represent or your connection to the school, such as parent or community member.
+* **Title or Preferred Name (5)**: How you would like to be introduced to the class, such as Mr. or Ms. Smith.
+* **Preferred Reading Date (6)**: The date you would like to read to a class.
+* **Preferred Reading Time (7)**: The time you would like to read.
+* **Availability Start Date (8)**: The first date you could read, if you are available across a range of dates.
+* **Availability End Date (9)**: The last date you are available to read.
+* **Reader Audience (10)**: The age group you prefer. Options: Children (5-10 years), Pre-teens (11-15 years), Teens (16-18 years).
+* **Reading Language (11)**: The language or languages you can read in. Select all that apply: English, French, Spanish.
+* **How Often You Can Volunteer (12)**: How many times you can come in to read. Options: 1 time, 2 times, 3 times, 4 or more times.
+* **Comments (13)**: Any comments about your reading style, favorite books, or special requests.
+* **Additional Information (14)**: Anything else the school should know before scheduling your visit.
 
-Please ensure to fill out each field accurately and thoroughly to ensure a smooth experience.
+## Tips
+
+* Choose a reading date and time you can definitely keep, since classrooms plan around the schedule.
+* The book is kept a mystery from the students, so avoid revealing the title in your comments.
+* If you are flexible, list a range of dates in the availability fields so the school can fill open slots more easily.
+
+## Before publishing
+
+This form is used to bring volunteers into classrooms with children, so before publishing make sure your school's volunteer policy is followed, including any required vetting or background checks, and do not imply that this form performs that screening. Collect only the personal details needed to schedule the visit, and keep responses where only authorized school staff can see them. Confirm the age groups and languages listed match the grades and languages offered by your school, and update the form if your program changes.

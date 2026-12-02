@@ -1,26 +1,42 @@
-# legal_compliance_workshop_attendance_form - Help Guide
+# Legal Compliance Workshop Attendance Form - Help Guide
+
 ## Purpose
-This form is used to register your interest in attending a legal compliance workshop. It will help us track your attendance and provide you with information about the workshop.
+
+The Legal Compliance Workshop Attendance Form registers attendees for a compliance or legal-awareness workshop run by an organization, training provider, or firm. It collects the attendee's name, organization, role, contact details, the workshop date, time, and location, how they will attend, and their reason for attending. The organizers use the completed form to plan seating, catering, and online access, and to keep an attendance record of who took part.
 
 ## How To Complete This Form
-1. Fill out the registration information section with your contact details.
-2. Provide your attendance details, such as the date and time you plan to attend.
-3. Select one option from the "Select One" field, which might be your preferred option or role within the workshop.
-4. Choose multiple options from the "Select Multiple" field, which might be relevant to your attendance or participation in the workshop.
-5. If you have any additional notes or comments, you can add them to the "Note" fields.
-6. Finally, review your information and submit the form.
+
+* Enter your name, organization, and role first, then your email and phone so the organizers can confirm your place.
+* Confirm the workshop date, time, and location so the organizers know which session you are registering for.
+* Choose how you will attend (in person, online, or hybrid) and your reason for attending.
+* Select the compliance topics you are most interested in, if the organizers asked for input on the agenda.
+* Type your full name in the Registration Confirmation field to finalize your registration.
 
 ## Field-by-Field Explanation
-* **Registration Info (1)**: Enter your registration details, such as your name, organization, or other relevant information.
-* **Contact Info (2)**: Provide your contact information, including your email address and phone number.
-* **Attendance Info (3)**: Enter the date and time you plan to attend the workshop.
-* **Date (4)**: Enter the date you plan to attend the workshop.
-* **Time (5)**: Enter the time you plan to attend the workshop.
-* **Location (6)**: Enter the location of the workshop, if applicable.
-* **Organization (7)**: Enter the name of your organization.
-* **Role (8)**: Select the role you will be playing at the workshop.
-* **Email (9)**: Enter your email address.
-* **Phone (10)**: Enter your phone number.
-* **Select One (11)**: Choose one option that best describes your reason for attending the workshop.
-* **Select Multiple (12)**: Choose multiple options that apply to your attendance or participation in the workshop.
-* **Note (13, 14, 15, 16, 17, 18)**: Enter any additional comments or notes about your attendance or participation in the workshop.
+
+* **Attendee Name**: Your full name for the registration and attendance record.
+* **Organization**: The company or organization you represent.
+* **Job Role or Title**: Your role or title at the organization.
+* **Email Address**: Where confirmations and workshop materials are sent.
+* **Phone Number**: A contact number for last-minute changes.
+* **Workshop Date**: The date of the session you are attending.
+* **Workshop Time**: The time the session begins.
+* **Workshop Location**: The room, venue address, or virtual meeting link.
+* **How Will You Attend?**: In person, online, or hybrid.
+* **Reason for Attending**: Required for your role, professional development, or personal interest.
+* **Topics of Interest**: The compliance topics you most want covered.
+* **Dietary Requirements**: Any food needs for in-person attendees.
+* **Accessibility Needs**: Accommodations such as captions, seating, or alternative materials.
+* **Additional Comments**: Anything else the organizers should know.
+* **Registration Confirmation**: Your typed name confirming the registration details.
+
+## Tips
+
+* Register with the email you actually check - workshop materials and any follow-up are usually sent there.
+* If your employer requires the workshop for compliance purposes, keep your confirmation email as a record of attendance.
+* Note any accessibility needs well in advance so the organizers have time to arrange them.
+* If you find an error in this form, report it to [insert contact email].
+
+## Before Publishing
+
+This form registers attendance at a workshop; it does not certify that any attendee is legally compliant, and attending a session does not make an organization compliant with any law or regulation. Workshop content about legal topics is educational and is not legal advice, and it should not be presented as a substitute for advice from a qualified professional. Before publishing, confirm the date, time, location, and agenda fields match your actual session details, replace the placeholder contact email, and check whether you need consent wording if you will collect photos or recordings. Attendance records may contain personal data, so store them securely and follow the privacy rules that apply where you operate.

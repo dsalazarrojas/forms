@@ -1,50 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: yoni Therapys Vaginal Steam Intake Form
+    title: Yoni Therapys Vaginal Steam Intake and Consent Form
     pages:
     - id: 1
       name: patient_information
-      label: Patient Information
-      hint: null
+      label: Full Name
+      hint: Your name as it should appear on the booking record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: client_email
+      label: Email Address
+      hint: Where your confirmation and pre-session instructions are sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: treatment_details
-      label: Treatment Details
-      hint: null
+      name: client_phone
+      label: Phone Number
+      hint: Used only if the studio needs to reach you about your appointment.
       type: text
       options: []
       required: false
     - id: 4
-      name: consent
-      label: Consent
-      hint: null
-      type: select_multiple
+      name: age_confirmation
+      label: Are you 18 years of age or older?
+      hint: Sessions are only offered to adults.
+      type: select_one
       options:
-      - Patient
-      - Provider
-      - Other
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 5
-      name: consent_date
-      label: Consent Date
-      hint: null
-      type: date
-      options: []
+      name: previous_experience
+      label: Have you done vaginal steaming before?
+      hint: First-time clients receive extra walkthrough guidance.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 6
+      name: medical_history
+      label: Do any of the following currently apply to you?
+      hint: Any of these means the session must wait. If none apply, choose the last option.
+      type: select_multiple
+      options:
+      - Pregnant or possibly pregnant
+      - Bleeding or menstruating today
+      - IUD or contraceptive device in place
+      - Active irritation, sore, or rash in the pelvic area
+      - Pelvic surgery or childbirth within the last 6 weeks
+      - None of these apply
+      required: true
+    - id: 7
       name: steam_information
-      label: Steam Information
-      hint: null
+      label: Health Notes for Your Practitioner
+      hint: Allergies, heat or herb sensitivities, or anything affecting your comfort.
       type: text
       options: []
       required: false
+    - id: 8
+      name: treatment_details
+      label: What would you like from your session?
+      hint: Optional. Helps tailor the room, for example relaxation, warmth, or quiet time.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: consent
+      label: Which statements do you confirm?
+      hint: All four statements are expected before your booking can be accepted.
+      type: select_multiple
+      options:
+      - I have read the service description and understand what a steam session involves
+      - I understand this is a wellness service, not a medical treatment, and that no health outcomes are promised
+      - I will tell my practitioner immediately if I feel pain, burning, or discomfort during the session
+      - I agree to the cancellation and rescheduling policy
+      required: true
+    - id: 10
+      name: signature_confirmation
+      label: Do you sign this intake and consent form?
+      hint: Selecting Yes applies the full name entered above as your signature.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 11
+      name: consent_date
+      label: Date of Consent
+      hint: The date you submit this form.
+      type: date
+      options: []
+      required: true

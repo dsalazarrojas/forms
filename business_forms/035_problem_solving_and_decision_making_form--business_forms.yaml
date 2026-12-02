@@ -6,125 +6,70 @@ inputSchema:
     - id: 1
       name: problem_statement
       label: Problem Statement
-      hint: null
+      hint: Describe the problem you are trying to solve in one or two clear sentences.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: solutions
-      label: Solutions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: problem_impact
+      label: Problem Impact
+      hint: Who is affected by this problem, and what happens if it is not solved?
+      type: text
+      options: []
       required: false
     - id: 3
-      name: chosen_solution
-      label: Chosen Solution
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: solution_prophets
-      label: Solution Prophets
-      hint: null
+      name: root_cause
+      label: Root Cause Analysis
+      hint: What do you believe is causing the problem? Include any evidence you have gathered.
       type: text
       options: []
       required: false
+    - id: 4
+      name: possible_solutions
+      label: Possible Solutions
+      hint: List every solution you are considering, one per line. Do not filter ideas yet.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: goals_and_actions
-      label: Goals And Actions
-      hint: Plan your goals and actions for solving the problem.
-      type: note
+      name: evaluation_criteria
+      label: Evaluation Criteria
+      hint: What factors will you use to compare the options (cost, time, effort, risk, impact)?
+      type: text
       options: []
       required: false
     - id: 6
-      name: problem_analysis
-      label: Problem Analysis
-      hint: Analyze the problem with the chosen solution.
+      name: chosen_solution
+      label: Chosen Solution
+      hint: Which solution did you decide to move forward with, and why did you pick it?
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: implementation_actions
+      label: Implementation Actions
+      hint: What specific actions will you take to put the chosen solution in place, and by when?
       type: text
       options: []
       required: false
-    - id: 7
-      name: outcomes
-      label: Outcomes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 8
-      name: tracked_outcomes
-      label: Tracked Outcomes
-      hint: null
-      type: text
+      name: decision_date
+      label: Decision Date
+      hint: Enter the date this decision was made.
+      type: date
       options: []
       required: false
     - id: 9
-      name: problem_solving_and_decision_making_form
-      label: Problem Solving and Decision Making Form
-      hint: null
+      name: decision_owner
+      label: Decision Owner
+      hint: Who is responsible for carrying out the chosen solution?
       type: text
       options: []
       required: false
     - id: 10
-      name: problem_prophets
-      label: Problem Prophets
-      hint: Who or what is the problem?
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: problem_description
-      label: Problem Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: solutions_description
-      label: Solutions Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: chosen_solution_description
-      label: Chosen Solution Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: solution_prophets_description
-      label: Solution Prophets Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: problem_solving_and_decision_making_form_description
-      label: Problem Prophets and Decision Making Form Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: problem_description
-      label: Problem
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: solution_prophets
-      label: Solution
-      hint: null
+      name: expected_outcomes
+      label: Expected Outcomes
+      hint: How will you measure success? What outcomes do you expect within the next month?
       type: text
       options: []
       required: false

@@ -1,57 +1,31 @@
-# home_insurance_declaration_form - Help Guide
+# Home Insurance Declaration Form
+
 ## Purpose
-The "home_insurance_declaration_form" is a comprehensive form for declaring insurance information related to a vehicle. This form is used to collect detailed information about the policyholder, their vehicle, and other relevant details.
 
-## How To Complete This Form
+This declaration form collects the policyholder and property information an insurer needs to identify the insured dwelling and the coverage being requested. It is used by homeowners and renters to declare the property address, type, occupancy, and coverage scope so an agent can verify the details and prepare a quote or policy endorsement.
 
-To complete the form, follow these steps:
+## How to Complete
 
-1. Start by filling in the **Policyholder Information** section:
-	* Enter the **Policyholder Information** (field 1) as the policyholder's name.
-	* Enter the **Address** (field 2) of the policyholder.
-	* Enter the **Address Line 1** (field 3) and **Address Line 2** (field 4) for the policyholder's address.
-2. Move on to the **Vehicle Information** section:
-	* Enter the **Vehicle Make** (field 10) and **Year** (field 11) of the vehicle.
-	* Select the **Vehicle Type** (field 12) from the provided options (Car, SUV, Truck, Motorcycle, or RV).
-	* Enter the **Vehicle Value** (field 13).
-3. Continue with the **Additional Details** section:
-	* Enter the **Vehicle Registration Number** (field 15).
-	* Enter the **Vehicle Insurance Provider** (field 16).
-	* Enter the **Policyholder Date of Birth** (field 17).
-4. If applicable, fill in the **Policyholder Gender** (field 18), **Marital Status** (field 19), **Policyholder Anniversary Date** (field 20), **Anniversary Month** (field 21), **Anniversary Year** (field 22), **Policyholder Anniversary Date** (field 23), **Place of Marriage** (field 24), and **Number of Children** (field 25).
+1. Enter your full legal name, email, and phone number for policy communications.
+2. Provide the complete property address — street, city, state, and ZIP — along with the property type, year built, and how the dwelling is occupied.
+3. Select the **Coverage Type Requested**, indicate prior claims, then confirm the declaration is true and complete and add the **Declaration Date** before submitting.
 
-## Field-by-Field Explanation
+## Field Guide
 
-* **Policyholder Information** (`title`, text, required: false): Enter the policyholder's name.
-* **Address** (`address`, text, required: false): Enter the policyholder's address.
-* **Address Line 1** (`address_line_1`, text, required: false): Enter the first line of the policyholder's address.
-* **Address Line 2** (`address_line_2`, text, required: false): Enter the second line of the policyholder's address.
-* **City** (`city`, text, required: false): Enter the city of the policyholder's address.
-* **State** (`state`, select_one, required: false): Select the state from the provided options.
-* **Zip** (`zip`, number, required: false): Enter the policyholder's zip code.
-* **Policyholder Phone** (`policyholder_phone`, text, required: false): Enter the policyholder's phone number.
-* **Policyholder Email** (`policyholder_email`, email, required: false): Enter the policyholder's email address.
-* **Vehicle Make** (`vehicle_make`, text, required: false): Enter the vehicle's make.
-* **Year** (`vehicle_year`, text, required: false): Enter the vehicle's year.
-* **Vehicle Type** (`vehicle_type`, select_one, required: false): Select the type of vehicle from the provided options (Car, SUV, Truck, Motorcycle, or RV).
-* **Vehicle Value** (`vehicle_value`, number, required: false): Enter the vehicle's value.
-* **Year Made** (`vehicle_year_made`, text, required: false): Enter the year the vehicle was made.
-* **Vehicle Registration Number** (`vehicle_registration_number`, text, required: false): Enter the vehicle's registration number.
-* **Vehicle Insurance Provider** (`vehicle_insurance_provider`, text, required: false): Enter the vehicle's insurance provider.
-* **Policyholder Date of Birth** (`policyholder_dob`, date, required: false): Enter the policyholder's date of birth.
-* **Policyholder Gender** (`policyholder_gender`, select_one, required: false): Select the policyholder's gender from the provided options (Male, Female, Other).
-* **Marital Status** (`policyholder_marital_status`, select_multiple, required: false): Select the policyholder's marital status from the provided options (Single, Married, Divorced, Separated).
-* **Policyholder Anniversary Date** (`policyholder_anniversary_date`, date, required: false): Enter the policyholder's anniversary date.
-* **Anniversary Month** (`policyholder_anniversary_month`, select_one, required: false): Select the anniversary month from the provided options.
-* **Anniversary Year** (`policyholder_anniversary_year`, text, required: false): Enter the anniversary year.
-* **Date of Marriage** (`policyholder_anniversary_place_of_marriage`, date, required: false): Enter the date of marriage.
-* **Place of Marriage** (`policyholder_anniversary_place_of_marriage`, text, required: false): Enter the place of marriage.
-* **Number of Children** (`policyholder_anniversary_number_of_children`, text, required: false): Enter the number of children.
+- **Policyholder Name / Email Address / Phone Number** — Required contact information for the declaration.
+- **Property Address / City / State / ZIP Code** — Full address of the dwelling to be insured; this determines rating territory and must match official records.
+- **Property Type** — Dwelling category; affects eligibility and replacement-cost calculation.
+- **Year Built** — Construction year; helps assess condition and materials risk.
+- **Coverage Type Requested** — Scope of protection: structure only, plus contents, plus liability, or renters contents.
+- **Occupancy Status** — Whether the home is owner-occupied, rented, vacant, or seasonal; vacant and seasonal homes carry different terms.
+- **Prior Claims in Last 5 Years** — Claims history affects underwriting; answer accurately.
+- **Declaration Confirmation / Declaration Date** — Required attestation that the information is true and complete, with the date of signing.
+
+## Before Publishing
+
+Map **Coverage Type Requested** and **Property Type** options to the products you actually offer — remove any you do not write. This form is a customer declaration for underwriting, not a binder or proof of coverage; do not imply that submission creates or changes insurance. Limit data collection to what is needed for quoting — this version intentionally avoids sensitive add-on fields such as marital history, number of children, or vehicle data that appeared in the prior draft. Handle personal data under your privacy policy and applicable insurance regulations, store declarations with restricted access, and have a licensed agent review the declaration before any coverage is bound.
 
 ## Tips
 
-* Please ensure that you provide accurate and complete information about the policyholder and their vehicle.
-* If unsure about any field, please refer to the provided instructions or contact the relevant authority.
-* Double-check your entries for correct formatting and spelling.
-* If you are unable to complete a field, please leave it blank or enter 'N/A' if applicable.
-* If you have any further questions or concerns, please don't hesitate to contact us.
+- Have your property tax record or prior declarations page handy to ensure the address and year built are accurate.
+- If you are unsure about **Coverage Type Requested**, choose the closest option and note questions in a follow-up message to your agent rather than overstating coverage.

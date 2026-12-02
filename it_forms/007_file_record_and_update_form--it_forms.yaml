@@ -1,77 +1,87 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: file_record_and_update_form
+    title: File Record and Update Log
     pages:
     - id: 1
       name: file_name
       label: File Name
-      hint: null
+      hint: Enter the name of the file this record refers to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: prophets
+      name: file_type
       label: File Type
-      hint: null
+      hint: Select the type of file being recorded.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Document
+      - Spreadsheet
+      - Presentation
+      - Image
+      - Video
+      - PDF
+      - Archive
+      - Other
       required: true
     - id: 3
       name: date_updated
       label: Date Updated
-      hint: null
+      hint: Enter the date the file was last updated. Leave blank if this is a new record.
       type: date
       options: []
       required: false
     - id: 4
       name: updated_by
       label: Updated By
-      hint: null
+      hint: Enter the name or username of the person who made the last update.
       type: text
       options: []
       required: false
     - id: 5
       name: change_details
       label: Change Details
-      hint: null
+      hint: Describe what changed in this update, for example the sections or values that were modified.
       type: text
       options: []
       required: false
     - id: 6
       name: updated_at
-      label: Updated At
-      hint: null
+      label: Update Time
+      hint: Enter the time of the last update, if a specific timestamp is needed.
       type: time
       options: []
       required: false
     - id: 7
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: time
+      name: comments
+      label: Comments
+      hint: Add any additional notes about the file or this update.
+      type: text
       options: []
       required: false
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
       name: version
-      label: Version
-      hint: null
+      label: Current Version
+      hint: Enter the current version number of the file, such as 1 or 2.3.
       type: number
       options: []
       required: false
-    - id: 10
+    - id: 9
       name: updated_version
       label: Updated Version
-      hint: null
+      hint: Enter the version number of the file after this update.
       type: number
       options: []
       required: false

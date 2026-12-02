@@ -1,30 +1,37 @@
-# dj_appointment_form - Help Guide
+# DJ Appointment Form - Help Guide
 ## Purpose
-This form is for clients to book a DJ appointment or event with relevant details.
+This form is for clients to book a DJ for a wedding, party, corporate event, or other occasion. It collects the client's contact details, the event type, date, start time, and location, plus the client's notes about the event and music. The responses give the DJ what they need to check their calendar, confirm availability, and prepare a set that fits the occasion.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Enter the event details, including the event type and any other relevant information in the first field.
-2. Provide your email address in the second field.
-3. Add the event location and any additional details about the event in the third field.
-4. In the fourth field, enter your phone number for easier contact.
-5. In the fifth field, select whether the event is a "Yes" or "No" event type.
-6. Provide any notes or additional comments about the event in the sixth field.
-7. Add any client notes about the specific event in the seventh field.
-8. Indicate the DJ's availability by selecting "Yes" or "No" in the eighth field.
-9. If desired, provide your scheduling preferences in the ninth field.
-10. Finally, enter any additional information about the event that is not covered in the previous fields.
+1. Enter your name, email, and phone number so the DJ can confirm the booking.
+2. Select the event type and enter the event date, start time, and location.
+3. Describe the event in the "Event Details" field - occasion, guest count, and the general vibe.
+4. Add your music preferences, including any must-play or do-not-play songs.
+5. Note any scheduling requirements, such as set length or arrival time.
+6. Add any other details the DJ should know, then submit.
 
 ## Field-by-Field Explanation
 
-* **Event Details (event_details)**: Enter a brief description of the event or booking request. This field is required.
-* **Email (client_email)**: Enter your email address to be contacted about the booking and any updates or queries.
-* **Location (event_location)**: This field is not required, but it's recommended that you provide the location where the event will take place for the DJ's benefit.
-* **Phone (client_phone)**: Enter your phone number so the DJ can easily reach you to discuss the booking.
-* **Event Type (event_type)**: Select "Yes" if this is a recurring event or "No" if it's a one-time booking.
-* **Event Details (event_details)**: A note field for adding any additional comments or information about the event.
-* **Client Notes (client_notes)**: A note field for you to add any specific details about the event that the DJ should know.
-* **DJ Availability (dj_availability)**: Indicate if the DJ is available for the event by selecting "Yes" or "No".
-* **Scheduling Preferences (scheduling_preferences)**: Enter any specific preferences for scheduling, such as time slots or availability.
-* **Additional Info (additional_info)**: Enter any extra information that is not covered by the previous fields.
+* **Client Name** (text, required): Your full name so the DJ knows who to contact.
+* **Email Address** (email, required): Where the booking confirmation and any questions should be sent.
+* **Phone Number** (text, required): A number the DJ can reach you at to discuss the booking.
+* **Event Type** (select_one, required): What kind of event you are booking the DJ for.
+* **Event Date** (date, required): The date of the event.
+* **Event Start Time** (time, required): The time the DJ should be ready to play from.
+* **Event Location** (text, required): The venue name and address for the event.
+* **Event Details** (text, optional): Describe the event, such as the occasion, guest count, and the general vibe you are going for.
+* **Music Preferences** (text, optional): Genres you want, songs that must be played, and anything the DJ should avoid.
+* **Scheduling Notes** (text, optional): Anything about timing, such as set length, arrival time, or breaks during the event.
+* **Additional Info** (text, optional): Any other details the DJ should know that are not covered above.
+
+## Tips
+
+* Provide a realistic start time - if the DJ needs to set up beforehand, mention that in the scheduling notes.
+* List any songs that must be played or explicitly avoided so there are no surprises on the day.
+* Share the venue name and address even if it is a private residence, so the DJ can plan travel.
+* Submit the form early; popular dates book out quickly.
+
+## Before publishing
+Before publishing this form, decide how the DJ confirms bookings - this form collects a request but does not reserve a date or form a contract on its own. State your booking terms clearly, including deposits, cancellation and rescheduling policies, and how the DJ confirms availability before the client treats the date as secured. Music licensing for public performance can vary by location and event type; be aware of the rules that apply where the event is held. Contact information submitted through this form should be used only for booking-related communication and handled according to your privacy practices.

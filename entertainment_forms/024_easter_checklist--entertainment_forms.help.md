@@ -1,39 +1,37 @@
-# easter_checklist - Help Guide
+# Easter Celebration Planning Checklist - Help Guide
+
 ## Purpose
-The easter_checklist form is designed to help users plan and organize Easter celebrations. It collects information about Easter dates, times, locations, guests, games, activities, and other relevant details. The form is likely used for internal planning and organization purposes within an organization or group.
+This checklist keeps an Easter gathering organized from first idea to clean-up, whether you are hosting a family brunch, a neighborhood egg hunt, or a community event. The host or co-hosts fill it in as plans firm up: when and where the event runs, who is coming, which games and dishes are planned, and what still needs to be bought. It is a working planning record, not an invitation — guests still receive their own invite. Updating the status field as tasks finish gives everyone involved a quick view of how ready the event is.
 
 ## How To Complete This Form
-To use this form, follow these steps:
-
-1. Start by entering the Easter date in the **Easter Date** field.
-2. Next, select the Easter time in the **Easter Time** field.
-3. Enter the location of the Easter celebration in the **Easter Location** field.
-4. List the host(s) of the Easter celebration in the **Host** field.
-5. Select the guests attending the event in the **Guests** field.
-6. Choose the games or activities to be held during the celebration in the **Games** field.
-7. Optionally, enter any Easter cooking details in the **Easter Cooking** field.
-8. Describe any decorations or other relevant details in the **Decorations** field.
-9. Enter any invitation information in the **Invites** field.
-10. Mention any favors or gifts given during the celebration in the **Favors** field.
-11. Add any notes or additional information in the **Notes** field.
-12. Decide if attachments are required or not in the **Attachments** field.
-13. Enter any comments or feedback about the celebration in the **Comments** field.
-14. Finally, select the status of the celebration in the **Status** field.
+1. Set the celebration date and start time so all other planning has a deadline to hang off.
+2. Enter the location, noting indoor or outdoor if weather could force a change.
+3. List every host or co-host so responsibilities can be split.
+4. Keep the guest list current with names, headcount, and children joining the egg hunt.
+5. Select each game or activity you plan to run; anything unusual goes in the notes field.
+6. Write out the menu with dish assignments and cooking timing for the day.
+7. Note decorations needed, how invitations go out, your RSVP deadline, and favor counts.
+8. Attach recipes or inspiration photos if you have them, then update Planning Status as work gets done.
 
 ## Field-by-Field Explanation
-* **Easter Date**: Enter the date of the Easter celebration (e.g., April 12, 2022).
-* **Easter Time**: Select the time of the Easter celebration (e.g., 12:00 PM).
-* **Easter Location**: Enter the location of the Easter celebration (e.g., park, home, or restaurant).
-* **Host**: List the host(s) of the Easter celebration (e.g., John, Jane, or multiple names).
-* **Guests**: Select the guests attending the event (e.g., Guest 1, Guest 2, or multiple selections).
-* **Games**: Choose the games or activities to be held during the celebration (e.g., Game 1, Game 2, or multiple selections).
-* **Easter Cooking**: Optionally, enter any Easter cooking details (e.g., menu items, recipes, or cooking instructions).
-* **Decorations**: Describe any decorations or other relevant details (e.g., balloons, eggs, or flowers).
-* **Invites**: Enter any invitation information (e.g., invitation message, RSVP deadline, or invitation format).
-* **Favors**: Mention any favors or gifts given during the celebration (e.g., small gifts, treats, or personalized items).
-* **Notes**: Add any notes or additional information about the celebration (e.g., special requests, important details, or reminders).
-* **Attachments**: Decide if attachments are required or not (e.g., photos, videos, or documents).
-* **Comments**: Enter any comments or feedback about the celebration (e.g., positive feedback, suggestions, or concerns).
-* **Status**: Select the status of the celebration (e.g., planned, pending, or completed).
 
-This form guides users through planning and organizing an Easter celebration, providing a simple and straightforward way to gather necessary information.
+* **Celebration Date** (Date): The day of your gathering (Easter Sunday 2026 falls on April 5).
+* **Start Time** (Time): When guests should arrive; brunch events usually start mid-morning, dinners late afternoon.
+* **Location** (Text): Address or venue name, plus indoor or outdoor if weather could matter.
+* **Host or Hosts** (Text): Who is running the event; list every co-host so tasks can be divided clearly.
+* **Guest List** (Text): Names and headcount of expected attendees, including any children joining the egg hunt.
+* **Games and Activities Planned** (Select Multiple): Select every activity you want to run so supplies can be gathered ahead of time.
+* **Menu and Cooking Plan** (Text): Dishes you are serving, who brings what, and oven or grill timing for the day.
+* **Decorations Plan** (Text): What you need to set up, such as table settings, banners, baskets, or outdoor signage.
+* **Invitations and RSVPs** (Text): How invites are going out and the RSVP deadline you asked guests to meet.
+* **Party Favors and Prizes** (Text): Treat bags, small gifts, or game prizes, and how many you still need to buy or assemble.
+* **Planning Notes** (Text): Anything not covered above, such as allergies among guests, rain backups, or shopping reminders.
+* **Reference Files Attached** (Select One): Have you attached recipes, a seating sketch, or inspiration photos to this record?
+* **Planning Status** (Select One): Update as you go so co-hosts can see how ready the event is at a glance.
+
+## Before Publishing
+- Tailor the games-and-activities options to your real venue: drop outdoor races for indoor-only spaces and add options like crafts tables if that is what you actually run.
+- Collect allergy information in the notes field before finalizing the menu, and label dishes on the day rather than relying on this checklist alone.
+- Decide who can edit the record; a shared checklist works only if co-hosts update their own sections instead of duplicating entries.
+- This is an internal planning tool — it does not send invitations or collect RSVPs, so keep guest contact details in whatever system actually reaches them.
+- If the checklist will be reused across events, clear last year's menu, guest list, and status before starting a fresh one.

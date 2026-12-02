@@ -4,67 +4,37 @@ inputSchema:
     title: Online Appointment Reservation Form
     pages:
     - id: 1
-      name: page_1
-      label: Page 1
-      hint: null
-      type: note
+      name: patient_name
+      label: Patient Name
+      hint: Enter your full name so we can confirm the appointment.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: page_2
-      label: Select Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: page_2
-      label: select_multiple
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: page_2
-      label: phone
-      hint: Enter phone number
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: page_2
-      label: text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: page_2
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: page_3
-      label: Page 3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: page_3
-      label: email
-      hint: Enter email
+      name: email
+      label: Email Address
+      hint: We will send your appointment confirmation to this address.
       type: email
       options: []
-      required: false
-    - id: 9
-      name: page_3
-      label: select_one
-      hint: Select a time
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: The best number to reach you about this appointment.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: appointment_date
+      label: Appointment Date
+      hint: Pick the day you would like to book.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: appointment_time
+      label: Preferred Time Slot
+      hint: Choose a time slot that works for you.
       type: select_one
       options:
       - 9:00 AM
@@ -76,11 +46,29 @@ inputSchema:
       - 3:00 PM
       - 4:00 PM
       - 5:00 PM
+      required: true
+    - id: 6
+      name: appointment_type
+      label: Appointment Type
+      hint: Choose the type of appointment you are booking.
+      type: select_one
+      options:
+      - Initial Consultation
+      - Follow-up Visit
+      - Wellness Check
+      - Other
+      required: true
+    - id: 7
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: A brief description of why you are booking the appointment.
+      type: text
+      options: []
       required: false
-    - id: 10
-      name: page_3
-      label: text
-      hint: null
+    - id: 8
+      name: additional_information
+      label: Additional Information
+      hint: Anything else the provider should know in advance.
       type: text
       options: []
       required: false

@@ -1,51 +1,31 @@
-<thinking>
+# Packaging Materials Testing Registration Form
 
-**Form Purpose:**
-The purpose of this form is to register packaging materials testing results, which is essential for ensuring the quality and safety of products. It allows users to input their name, contact information, and details about the testing process, including the test type, location, and date of submission.
+## Purpose
 
-To complete this form, follow these steps:
+This form registers a batch of packaging material for laboratory testing. It collects who is making the request, the name and material family of the packaging, which test is needed, whether samples have been provided, and where testing should happen. The details let the lab assign the work, prepare the right method, and report back to the right person once the results are ready.
 
-1.  Enter your name and other contact information (email, phone number).
-2.  Indicate whether the product underwent any testing (test type) or not.
-3.  Provide a brief location for the testing (location).
-4.  Record any additional details about the testing (test details) if applicable.
-5.  Enter any notes, if any.
-6.  Specify who submitted this form (submitted by).
-7.  Identify the organization or entity to whom this form was submitted (submitted to).
-8.  Enter the date the form was submitted (submitted at).
-9.  Note the date the form was submitted by (submitted by at).
-10.  Provide the date and time of submission (submission date time).
-11.  Specify the time of submission (submission time at).
-12.  Record the date and time the form was received (submission date time at).
-13.  Identify who submitted this form (submission by).
-14.  Enter the date the form was received (submission at).
+## How to fill it out
 
-**Field-by-Field Explanation:**
+Required fields are marked; the rest can be left blank if they do not apply.
 
-* **Name (full_name)**: Enter your full name for contact purposes.
-* **Email (email)**: Enter your email address for contact purposes.
-* **Phone (phone)**: Enter your phone number for contact purposes.
-* **Date of Birth (date_of_birth)**: This field is not required and does not seem to be relevant to this form.
-* **Date of Submission (date_of_submission)**: This field is not required and does not seem to be relevant to this form.
-* **Test Type (test_type)**: Choose 'Yes' if the product underwent testing, and 'No' otherwise.
-* **Location (location)**: Choose from the provided options to specify where the testing took place.
-* **Test Details (test_details)**: Enter any additional details about the testing process if applicable.
-* **Notes (notes)**: Enter any additional information or comments about the submission.
-* **Submitted by (submitted_by)**: Enter the person or organization submitting this form.
-* **Submitted to (submitted_to)**: Identify the entity to whom this form was submitted.
-* **Submitted at (submitted_at)**: Enter the date this form was submitted.
-* **Submitted by at (submitted_by_at)**: Enter the date the form was submitted by.
-* **Submission Date (submission_date)**: Enter the date the submission was made.
-* **Submission Time (submission_time)**: Enter the time of submission.
-* **Submission Date and Time at (submission_date_time_at)**: Enter the date and time of submission.
-* **Submission Time at (submission_time_at)**: Enter the time of submission.
-* **Submission Date (submission_date_at)**: Enter the date this form was received.
-* **Submission by (submission_by)**: Enter the person or organization submitting the form.
-* **Submission at (submission_at)**: Enter the date this form was received.
-* **Submission Date and Time (submission_date_time)**: This field is likely a duplicate of other fields and may not be relevant.
+- **Registrant Name:** The person requesting the test. Required.
+- **Email:** Where the lab sends progress updates and the final report. Required — double-check the address.
+- **Phone:** An optional number in case the lab needs to confirm sample or shipping details.
+- **Company Name:** Your organization, if the request is made on behalf of a company.
+- **Material or Product Name:** What the sample actually is, for example "Laminated PET tray" or "Corrugated box, 3 mm". Required.
+- **Material Type:** The main material family, such as plastic, paper and board, metal, glass, or multi-layer. Required.
+- **Test Type:** Which test you are registering for, such as migration, mechanical, chemical analysis, or shelf-life. Required.
+- **Test Standard or Reference:** Any standard to test against (for example EN 1186) or a customer specification, so the lab runs the right method.
+- **Sample Quantity:** How many samples you are providing.
+- **Samples Provided?:** Whether the samples have already been sent to the lab. Required.
+- **Testing Location:** Which site or facility should run the work, if there is more than one.
+- **Submission Date:** The date the registration is submitted. Usually filled automatically.
+- **Notes:** Batch numbers, packaging conditions, or anything the lab should know before starting.
+- **Submitted To:** The lab or department the registration is addressed to.
 
-**Tips:**
-- Make sure to fill in all the required fields accurately.
-- Review your form carefully before submitting.
-- Double-check the details for accuracy.
-- If you need any help, contact your administrator or the form owner.
+## Before publishing
+
+- Make it clear that this form registers a test request and that it does not certify the material or grant any compliance mark. Any certification or certificate of conformity comes from the lab's report after testing, and only if your process supports it.
+- Confirm which test types your lab actually offers, and keep the Test Type options in sync, so a registrant never picks a test that cannot be run.
+- State the sample-return and disposal policy for samples that are not used, so registrants know what happens to their material after testing.
+- Check whether you need a materials or data-processing agreement with the registrant before accepting their samples, and add that agreement link to the intro text.

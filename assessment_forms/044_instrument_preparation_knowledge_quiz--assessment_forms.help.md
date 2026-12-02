@@ -1,76 +1,49 @@
-The purpose of this form is to gather information from participants about their instrument preparation, which can include questions about their instrument of choice, procedure, and any other relevant information. This form is likely used in educational or research settings to collect data from individuals who are preparing instruments for use in a specific context.
-
-Before we dive into the form, let's ensure that this form is relevant to your use case. This form seems to be designed to collect various types of information from participants, including their instrument preparation, procedure, and personal information. If you're not preparing instruments or collecting personal information, you might not need to use this form.
-
-Now, let's assume this form is relevant to your use case. Here's a step-by-step guide on how to complete it:
-
-## Instrument Preparation Knowledge Quiz - Help Guide
+# Instrument Preparation Knowledge Quiz - Help Guide
 
 ## Purpose
-The purpose of this form is to collect information about your instrument preparation.
+
+This quiz checks whether students understand how to get an instrument ready to play — from assembling and warming up to cleaning and storing it. It is filled out by students in a music program after instruction on instrument care, and it covers hand hygiene, pre-play routines, cleaning schedules, and troubleshooting sticky keys or valves. Instructors use the answers to see which preparation steps students have not yet mastered and review them in class.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Answer each question carefully and accurately.
-2. Fill out the form in its entirety, but only answer questions that are relevant to your instrument preparation.
-3. Review your answers for accuracy before submitting the form.
+1. Answer the required fields, marked with an asterisk (*) after each label.
+2. Enter your name and today's date first so your results can be attributed correctly.
+3. Read each question fully before answering — some ask you to select one answer and others to select all that apply.
+4. Write your own words for the short-answer questions; there are no set phrases you need to match.
+5. Add your email only if you want your scored results returned to you, then submit.
 
 ## Field-by-Field Explanation
-### 1. **Instrument Preparation** (`instrument_prep_1`, text, optional)
-This field is for you to describe your instrument preparation.
-### 2. **Question 1** (`questions_1`, select_one, optional)
-Select one of the options provided.
-### 3. **Question 2** (`question_2`, select_multiple, optional)
-Select multiple options that apply to your instrument preparation.
-### 4. **Question 3** (`question_3`, text, optional)
-This field is for you to provide additional information about your instrument preparation.
-### 5. **Question 4** (`question_4`, time, optional)
-Fill in the time required for your instrument preparation.
-### 6. **Question 5** (`question_5`, number, optional)
-Enter a number that represents your instrument preparation.
-### 7. **Date** (`date`, date, optional)
-This field is for you to input the date of your instrument preparation.
-### 8. **Instrument Preparation 2** (`instrument_prep_2`, text, optional)
-This field is for you to describe your instrument preparation.
-### 9. **Participant Information** (`participant_info`, email, optional)
-This field is for you to input your email address.
-### 10. **Instrument Preparation Procedure** (`instrument_prep_procedure`, select_one, optional)
-Select one of the options provided.
-### 11. **Question 6** (`question_6`, text, optional)
-This field is for you to provide additional information about your instrument preparation.
-### 12. **Question 7** (`question_7`, select_multiple, optional)
-Select multiple options that apply to your instrument preparation.
-### 13. **Question 8** (`question_8`, text, optional)
-This field is for you to provide more information about your instrument preparation.
-### 14. **Question 9** (`question_9`, time, optional)
-Fill in the time required for your instrument preparation.
-### 15. **Question 10** (`question_10`, number, optional)
-Enter a number that represents your instrument preparation.
-### 16. **Instrument Preparation 3** (`instrument_prep_3`, text, optional)
-This field is for you to describe your instrument preparation.
-### 17. **Instrument Preparation 4** (`instrument_prep_4`, text, optional)
-This field is for you to describe your instrument preparation.
-### 18. **Instrument Preparation 5** (`instrument_prep_5`, text, optional)
-This field is for you to describe your instrument preparation.
-### 19. **Instrument Preparation Procedure 2** (`instrument_prep_procedure_2`, select_one, optional)
-Select one of the options provided.
-### 20. **Participant Information 2** (`participant_info_2`, email, optional)
-This field is for you to input your email address.
-### 21. **Instrument Preparation 6** (`instrument_prep_6`, text, optional)
-This field is for you to describe your instrument preparation.
-### 22. **Instrument Preparation 7** (`instrument_prep_7`, text, optional)
-This field is for you to describe your instrument preparation.
-### 23. **Participant Information 3** (`participant_info_3`, email, optional)
-This field is for you to input your email address.
-### 24. **Instrument Preparation 8** (`instrument_prep_8`, text, optional)
-This field is for you to describe your instrument preparation.
-### 25. **Instrument Preparation Procedure** (`instrument_prep_procedure`, select_one, optional)
-Select one of the options provided.
-### 26. **Participant Information** (`participant_info`, text, optional)
-This field is for you to input your email address.
 
-## Tips
-* Answer each question accurately and thoroughly.
-* Review your answers for consistency and accuracy before submitting the form.
-* If you have any questions or need help, feel free to ask.
+* **Your Name** (`participant_name`, text, *required*):
+	+ Enter your full name so your quiz results can be returned to you.
+* **Your Email** (`participant_email`, email, *optional*):
+	+ Enter your email if you want your quiz results sent to you.
+* **Quiz Date** (`quiz_date`, date, *required*):
+	+ Select today's date.
+* **What should you do first before assembling a woodwind instrument?** (`question_1`, select_one, *required*):
+	+ Choose the best first step — washing your hands protects the pads and keys.
+* **Which steps are part of preparing a brass instrument to play?** (`question_2`, select_multiple, *required*):
+	+ Select every step that belongs in a brass pre-play routine; one option describes something you should not do.
+* **Why is it important to warm up your instrument before a performance?** (`question_3`, text, *required*):
+	+ Explain how warming up affects the instrument's tone and tuning.
+* **What should you do immediately after assembling your instrument?** (`question_4`, select_one, *required*):
+	+ Choose the first thing to do once the instrument is fully assembled.
+* **How should you store your instrument when you are not playing it?** (`question_5`, text, *required*):
+	+ Describe the correct way to keep your instrument safe between sessions.
+* **How often should you clean your instrument's mouthpiece?** (`question_6`, select_one, *required*):
+	+ Choose the cleaning schedule that keeps a mouthpiece hygienic and functional.
+* **Which items belong in a basic instrument cleaning kit?** (`question_7`, select_multiple, *required*):
+	+ Select every item that is part of a standard cleaning kit; one option is not.
+* **How many times a year should you schedule a professional instrument service?** (`question_8`, number, *required*):
+	+ Enter the recommended number of professional services per year.
+* **What should you do if a key sticks while you are playing?** (`question_9`, text, *required*):
+	+ Describe what to do safely if a key becomes stuck mid-song.
+* **What is one maintenance habit that keeps your instrument in good condition?** (`question_10`, text, *optional*):
+	+ Name a simple habit that helps an instrument last longer.
+
+## Before Publishing
+
+- This quiz is a training assessment, not a formal certification. Do not use the results to imply professional qualification unless the quiz has been validated for that purpose by your program.
+- Make sure the scoring logic (if you use any) is configured and that the expected answers are documented for graders — especially the numeric answer to question 8 — before the quiz goes live.
+- Confirm the questions match the instruments your program actually teaches. If you do not teach brass instruments, remove question 2 so students are not tested on skills outside the curriculum.
+- If students taking the quiz are minors, follow your institution's data-collection rules for student information and only collect email addresses if students or guardians have agreed to receive results that way.

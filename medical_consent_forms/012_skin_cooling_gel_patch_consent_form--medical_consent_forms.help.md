@@ -1,112 +1,31 @@
 # Skin Cooling Gel Patch Consent Form - Help Guide
+
 ## Purpose
-This form is used to obtain consent from users for the use of skin cooling gel patches. It collects contact information, medical conditions, and other relevant details from users.
+This form records informed consent for the application of a skin cooling gel patch, typically used in a clinic, physiotherapy, or esthetic setting to provide localized cooling. It is completed by the patient (or a parent or guardian for a minor) before the first application. It collects contact details, known medical conditions, allergies, current medications, and a dated acknowledgment of consent.
 
 ## How To Complete This Form
-1. Read the instructions carefully and understand the purpose of the form.
-2. Fill out the form accurately and completely.
-3. Answer all required questions truthfully.
-4. Review and submit the form to confirm your consent.
+1. Review the treatment explanation provided by your clinician or practitioner before starting.
+2. Enter the patient's name, a contact email, and any known medical conditions or allergies accurately.
+3. List any medications you are currently taking, especially topical skin products.
+4. Answer honestly whether you have had a reaction to this product before.
+5. Confirm your consent. If the patient is under 18, the parent or guardian provides their name as well.
+6. Enter the date and time so the consent is valid at the point of treatment.
 
 ## Field-by-Field Explanation
-### Parent Consent (id: 1)
-* **Parent Consent**: A required field that asks the user to confirm their consent for the use of the skin cooling gel patch.
-* Please enter your parental consent to continue.
+* **Patient Full Name** (`patient_name`): The patient's full legal name.
+* **Contact Email** (`contact_information`): An email address where the clinic can reach you about this treatment.
+* **Known Medical Conditions** (`medical_conditions`): List any conditions that could affect your skin or how it reacts, such as eczema, dermatitis, or circulation issues.
+* **Known Allergies** (`allergies`): List any allergies, especially skin or adhesive allergies.
+* **Current Medications** (`medications`): List any medications you are currently taking, especially topical skin products.
+* **Previous Reaction to This Product** (`prior_reaction`): Answer Yes if you have ever had redness, itching, or irritation after using a cooling gel patch before.
+* **Consent Acknowledgment** (`consent_statement`): Confirm that you understand the treatment and agree to the application as explained by your provider. Select No if you do not consent.
+* **Parent or Guardian Name** (`guardian_name`): If the patient is under 18, the consenting parent or guardian's full name.
+* **Date of Consent** (`consent_date`): The date this consent is given.
+* **Time of Consent** (`consent_time`): The time this consent is given.
 
-### Contact Information (id: 2)
-* **Contact Information**: An optional field for users to provide their contact details.
-* Enter your contact information for follow-up purposes.
-
-### Medical Conditions (id: 3)
-* **Medical Conditions**: A required field where users are asked to list their medical conditions.
-* Enter a detailed description of your medical conditions.
-
-### Medications (id: 4)
-* **Medications**: An optional field that asks users if they are currently taking any medications.
-* Answer "Yes" or "No" according to your current medication status.
-
-### Date of Consent (id: 5)
-* **Date of Consent**: A required field that asks for the date of consent.
-* Enter the date in mm/dd/yy format (e.g., 02/15/2023).
-
-### Time of Consent (id: 6)
-* **Time of Consent**: A required field that asks for the time of consent.
-* Enter the time in 24-hour format (e.g., 14:30).
-
-### Assigned Tool (id: 7)
-* **Assigned Tool**: A required field that asks for the assigned tool.
-* Enter the name of the assigned tool.
-
-### Form ID (id: 8)
-* **Form ID**: A required field that asks for the form ID.
-* Enter the form ID number.
-
-### Output File (id: 9)
-* **Output File**: An optional field that asks for the output file.
-* Enter the name of the output file.
-
-### Description (id: 10)
-* **Description**: A required field that asks for a description.
-* Enter a detailed description of the skin cooling gel patch.
-
-### Categories (id: 11)
-* **Categories**: A required field that asks users to select categories.
-* Choose "Yes" or "No" from the provided options.
-
-### Form IDs (id: 12)
-* **Form IDs**: A required field that asks for form IDs.
-* Enter the form ID number.
-
-### Assigned Tool (id: 13)
-* **Assigned Tool**: An optional field that asks for the assigned tool.
-* Enter the name of the assigned tool.
-
-### Form Description (id: 14)
-* **Form Description**: A required field that asks for a description.
-* Enter a detailed description of the skin cooling gel patch form.
-
-### Form Title (id: 15)
-* **Form Title**: A required field that asks for a title.
-* Enter a short and catchy title for the form.
-
-### Form Category (id: 16)
-* **Form Category**: A required field that asks for a category.
-* Enter a category that best describes the form.
-
-### Form Tags (id: 17)
-* **Form Tags**: An optional field that asks for tags.
-* Enter relevant tags for the form.
-
-### Form Description (id: 18)
-* **Form Description**: A required field that asks for a description.
-* Enter a detailed description of the skin cooling gel patch form.
-
-### Form Version (id: 19)
-* **Form Version**: A required field that asks for a version.
-* Enter the current version of the skin cooling gel patch form.
-
-### Created Date (id: 20)
-* **Created Date**: An optional field that asks for the created date.
-* Enter the date in mm/dd/yy format (e.g., 02/15/2023).
-
-### Created Time (id: 21)
-* **Created Time**: An optional field that asks for the created time.
-* Enter the time in 24-hour format (e.g., 14:30).
-
-### Updated Date (id: 22)
-* **Updated Date**: An optional field that asks for the updated date.
-* Enter the date in mm/dd/yy format (e.g., 02/15/2023).
-
-### Updated Time (id: 23)
-* **Updated Time**: An optional field that asks for the updated time.
-* Enter the time in 24-hour format (e.g., 14:30).
-
-### User ID (id: 24)
-* **User ID**: A required field that asks for the user ID.
-* Enter the user ID number.
-
-### Assigned Username (id: 25)
-* **Assigned Username**: An optional field that asks for the assigned username.
-* Enter the name of the assigned username.
-
-Please review and fill out this form carefully, and do not hesitate to reach out to the assigned tool administrator if you have any questions or concerns.
+## Before Publishing
+- **Not a substitute for clinical review**: This form documents consent but does not replace a qualified provider's assessment of whether the patch is appropriate for the patient. Have a clinician confirm eligibility before treatment.
+- **Review by qualified staff or legal counsel**: Medical consent requirements vary by region and setting. Have the final wording reviewed before publishing, and do not present it as legal or medical advice.
+- **Skin safety**: Advise patients to report any redness, itching, or discomfort promptly and to remove the patch if irritation occurs. Do not claim the product is safe for all skin types.
+- **Minor patients**: If the form is used for minors, confirm that parental or guardian consent is required and that the guardian's name is captured.
+- **Record retention**: Keep completed consent records for the period required by your jurisdiction's regulations.

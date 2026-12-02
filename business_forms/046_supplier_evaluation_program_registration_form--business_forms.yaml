@@ -1,114 +1,116 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: supplier_evaluation_program_registration_form
+    title: Supplier Evaluation Program Registration
     pages:
     - id: 1
       name: supplier_name
-      label: Supplier Name
-      hint: null
+      label: Supplier Legal Name
+      hint: Enter the supplier's legal business name as it appears on official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_reported_to
-      label: Contact Reported To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: contact_reported_by
-      label: Contact Reported By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: supplier_type
-      label: Supplier Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
+      label: Supplier Category
+      hint: Select the category that best describes what this supplier provides.
+      type: select_one
+      options:
+      - Raw Materials
+      - Components or Parts
+      - Finished Goods
+      - Professional Services
+      - Logistics or Distribution
+      - Technology or Software
+      - Other
+      required: true
+    - id: 3
       name: supplier_location
       label: Supplier Location
-      hint: null
+      hint: Enter the primary city and country where the supplier operates.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: contact_reported_by
+      label: Submitted By
+      hint: Enter your full name and job title.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: contact_reported_to
+      label: Program Owner
+      hint: Enter the name of the evaluation program owner or procurement lead.
       type: text
       options: []
       required: false
     - id: 6
       name: business_details
-      label: Business Details
-      hint: null
+      label: Business Relationship Summary
+      hint: Briefly describe what the supplier provides and how your organization uses it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: documentation
-      label: Documentation
-      hint: null
+      name: documentation_link
+      label: Supporting Documents
+      hint: Paste a link to the supplier profile, certifications, or leave blank and attach separately.
       type: text
       options: []
       required: false
     - id: 8
-      name: supplier_status
-      label: Supplier Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: evaluation_status
-      label: Evaluation Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: evaluation_period
       label: Evaluation Period
-      hint: null
-      type: text
+      hint: Select the start date for the evaluation window.
+      type: date
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 9
       name: evaluation_cycle
       label: Evaluation Cycle
-      hint: null
-      type: text
-      options: []
+      hint: Select how often this supplier will be evaluated.
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Semi-Annual
+      - Annual
+      required: true
+    - id: 10
+      name: evaluation_criteria
+      label: Evaluation Focus Areas
+      hint: Select all criteria that will be assessed for this supplier.
+      type: select_multiple
+      options:
+      - Quality and Compliance
+      - Delivery and Lead Time
+      - Cost and Value
+      - Communication and Responsiveness
+      - Sustainability and Ethics
+      - Risk and Business Continuity
       required: false
-    - id: 12
+    - id: 11
       name: consent_to_participate
       label: Consent to Participate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
+      hint: Confirm the supplier has been informed and consents to this evaluation.
+      type: select_one
+      options:
+      - Yes, Supplier Has Consented
+      - Consent Pending
+      - N/A - Internal Registration Only
+      required: true
+    - id: 12
       name: vendor_manager_name
       label: Vendor Manager Name
-      hint: null
+      hint: Enter the full name of the manager responsible for this supplier relationship.
       type: text
       options: []
-      required: false
-    - id: 14
+      required: true
+    - id: 13
       name: vendor_manager_email
       label: Vendor Manager Email
-      hint: null
+      hint: Enter the vendor manager's work email address.
       type: email
       options: []
-      required: false
+      required: true

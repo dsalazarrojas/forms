@@ -1,44 +1,37 @@
-# editable_monthly_calendar - Help Guide
+# Monthly Calendar Event Form - Help Guide
+
 ## Purpose
-The editable_monthly_calendar form is used to create or edit events that can be repeated over time. This form is intended for managing recurring events.
+The Monthly Calendar Event Form lets a user add or edit an event on a shared monthly calendar, including one-time and repeating events. Team members, event organizers, and schedulers use it to publish meetings, appointments, deadlines, and social events so everyone sees them on the calendar. The form collects the event title, type, date and time, location, attendees, repetition rules, and reminders.
 
 ## How To Complete This Form
-To complete the editable_monthly_calendar form, follow these steps:
+To complete this form, follow these steps:
 
-1. Select the event type from the "Event Type" field. This field allows you to choose the type of event you are creating or editing.
-2. Provide a description of the event in the "Description" field.
-3. Enter the date of the event in the "Date" field.
-4. Specify the time of the event in the "Time" field.
-5. Choose whether the event is located at a physical site by selecting "Yes" or "No" from the "Location" field.
-6. Indicate whether attendees are required or not by selecting "Yes" or "No" from the "Attendees" field.
-7. Specify if the event is an all-day event by entering "Yes" or "No" in the "All Day Event" field.
-8. Enter the start date of the event in the "Start Date" field.
-9. Enter the end date of the event in the "End Date" field.
-10. Specify the end time of the event in the "End Time" field.
-11. Enter the start time of the event in the "Start Time" field.
-12. Set the repeat frequency of the event by selecting "Yes" or "No" from the "Repeat Frequency" field.
-13. Specify whether the event repeats by selecting "Yes" or "No" from the "Repeat" field.
-14. Choose how often the event repeats by selecting "Yes" or "No" from the "Repeat Until" field.
-15. Enter the repeat time of the event in the "Repeat Time" field.
-16. Enter any additional notes about the event in the "Notes" field.
-17. Specify whether the event repeats by day of the week by selecting "Yes" or "No" from the "Repeat By" field.
+1. Enter a short event title and choose the event type.
+2. Add a description if you want people to know more about the event.
+3. Enter the date, start time, and end time, and indicate whether it is an all-day event.
+4. Add the location and list the attendees.
+5. Choose how often the event repeats and, if it repeats, the last date it should occur.
+6. Set a reminder if you would like one, and add any notes.
+7. Review your entries and save the event to the calendar.
 
 ## Field-by-Field Explanation
-* **Event Type** (`event_type`, select_multiple, required: false): Choose the type of event you are creating or editing.
-* **Description** (`description`, text, required: false): Enter a brief description of the event.
-* **Date** (`date`, date, required: false): Enter the date of the event.
-* **Time** (`time`, time, required: false): Enter the time of the event.
-* **Location** (`location`, select_one, required: false): Choose whether the event is located at a physical site.
-* **Attendees** (`attendees`, select_multiple, required: false): Indicate whether attendees are required or not.
-* **All Day Event** (`all_day_event`, text, required: false): Specify if the event is an all-day event.
-* **Start Date** (`start_date`, date, required: false): Enter the start date of the event.
-* **End Date** (`end_date`, date, required: false): Enter the end date of the event.
-* **End Time** (`end_time`, time, required: false): Specify the end time of the event.
-* **Start Time** (`start_time`, time, required: false): Enter the start time of the event.
-* **Repeat** (`repeat`, select_multiple, required: false): Set the repeat frequency of the event.
-* **Repeat Until** (`repeat_until`, select_multiple, required: false): Choose how often the event repeats.
-* **Repeat Time** (`repeat_time`, time, required: false): Enter the repeat time of the event.
-* **Repeat Frequency** (`repeat_frequency`, select_one, required: false): Set the repeat frequency of the event.
-* **Notes** (`notes`, note, required: false): Enter any additional notes about the event.
-* **Repeat By** (`repeat_by`, select_multiple, required: false): Specify whether the event repeats by day of the week.
-* **Start Date** (`start_date`, date, required: false): Enter the start date of the event.
+
+* **Event Title** (`1`, `text`, required): Enter a short name for the event, such as "Team stand-up".
+* **Event Type** (`2`, `select_one`, required): Choose the kind of event you are adding to the calendar.
+* **Description** (`3`, `text`, optional): Add a short description of what the event is about.
+* **Date** (`4`, `date`, required): Enter the date of the event.
+* **Start Time** (`5`, `time`, required): Enter the time the event starts.
+* **End Time** (`6`, `time`, optional): Enter the time the event ends. Leave blank for a deadline or open-ended event.
+* **All Day Event** (`7`, `select_one`, required): Choose whether the event lasts the whole day.
+* **Location** (`8`, `text`, optional): Enter where the event takes place, such as a room, address, or online link.
+* **Attendees** (`9`, `text`, optional): List the people invited or required to attend.
+* **Repeats** (`10`, `select_one`, required): Choose how often the event repeats, if it is recurring.
+* **Repeat Until** (`11`, `date`, optional): Enter the last date the event should repeat, if it is recurring.
+* **Reminder** (`12`, `select_one`, optional): Choose how far in advance you would like a reminder.
+* **Notes** (`13`, `text`, optional): Add any other details about the event.
+
+## Before publishing
+
+- Confirm the Event Type and Repeats options match the calendar's use, and update them if your team schedules kinds of events not listed here.
+- Decide whether End Time should stay optional, since deadlines and all-day events may not need one.
+- If attendees receive invitations automatically, verify the notification wording so event invitations are not sent before the organizer confirms the event.

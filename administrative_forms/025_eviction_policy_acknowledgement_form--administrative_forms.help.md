@@ -1,42 +1,33 @@
-# eviction_policy_acknowledgement_form - Help Guide
+# Eviction Policy Acknowledgement Form - Help Guide
+
 ## Purpose
-The Eviction Policy Acknowledgement Form is a document used to record the eviction process and gather acknowledgment and agreement from tenants. 
+
+This form records a tenant's acknowledgement that they received and had an opportunity to read the property's eviction policy. Residential tenants use it at move-in, renewal, or when the policy is updated, and management files it with the lease records. It collects who is acknowledging, which property and policy version is covered, and a typed signature confirming receipt — not consent to any specific eviction.
 
 ## How To Complete This Form
-This form consists of 7 fields, each with a specific purpose. Please review the following instructions carefully:
 
-1. **Tenant Acknowledgment** (Text Field):
-This field is used to record the tenant's acknowledgment of the eviction process. Please write a brief statement explaining the reason for the eviction.
+Enter your name and rental address exactly as they appear on your lease, and copy the policy version or effective date printed at the top of the policy document. Read the two acknowledgement statements carefully and choose the option that matches your situation; if you need a copy or have questions, select that option so management contacts you. Type your full legal name and date to complete the acknowledgement, then keep the confirmation copy for your records.
 
-2. **Policy Agreement** (Text Field):
-This field is used to gather the tenant's agreement to the policy. Please have the tenant sign this field to acknowledge they understand the policy.
+## Field-by-Field Explanation
 
-3. **Communication Method** (Select One):
-This field is used to determine how the tenant would like to be contacted. Please select one of the options provided: Email, Phone, or In Person.
+* **Tenant Full Name** (`tenant_full_name`, required): Printed legal name matching the lease so the acknowledgement files to the correct tenancy.
+* **Rental Property Address** (`property_address`, required): Full unit address the policy applies to.
+* **Lease or Account Reference** (`lease_reference`, optional): Lease ID or unit number if your community uses one — helps filing if the address format varies.
+* **Policy Version or Date** (`policy_version`, required): Version label or effective date shown on the policy handout so you and management can tell which version was acknowledged.
+* **I Have Received and Read the Eviction Policy** (`received_policy`, required): Select whether you have the policy in hand or need a copy sent to you first.
+* **Understanding of the Policy** (`understanding`, required): Whether you understand as written or would like a conversation with management about the policy.
+* **Preferred Contact Method** (`preferred_contact`, optional): How you prefer management to reach you about policy questions or notices.
+* **Questions or Comments** (`questions`, optional): Any clarification you are seeking — this will be routed to the property team for follow-up.
+* **Tenant Signature** (`tenant_signature`, required): Type your full legal name. On a digital form this is an acknowledgement, not a handwritten or cryptographic signature.
+* **Date** (`acknowledgement_date`, required): Date you are submitting the acknowledgement.
+* **Staff Initials** (`staff_initials`, optional): Office use — staff member who witnessed or filed the form.
 
-4. **Agreement Date** (Date Field):
-This field is used to record the date of the agreement. Please select a date after the date of the acknowledgment.
+## Before publishing
 
-5. **Signature Date** (Date Field):
-This field is used to record the date of the signature. Please ensure that this date is after the agreement date.
-
-6. **Landlord Signature** (Text Field):
-This field is used for the landlord's or property manager's signature. Please have them sign this field to confirm the agreement.
-
-7. **Tenant Signature** (Text Field):
-This field is used for the tenant's signature. Please have them sign this field to confirm the agreement.
-
-8. **Reason for Eviction** (Text Field):
-This field is used to record the reason for the eviction. Please be specific and provide details.
-
-9. **Additional Comments** (Text Field):
-This field is used for any additional comments or information. Please provide any relevant details.
+This acknowledgement confirms receipt of a policy — it does not create or waive any legal right, and an eviction itself must follow the statutes, notice periods, and court process of your state and locality. Have local counsel review both the underlying eviction policy and this acknowledgement before you publish, and do not present a typed name field as a legally sufficient or notarized signature if your jurisdiction requires more. Provide the actual policy document alongside the form (link or handout) so the acknowledgement is tied to a specific version, and store completed acknowledgements with the lease file under access controls, not on a public page. Do not use this form to solicit or record reasons for a specific eviction — that information, when needed, belongs in a separate, non-public process with its own notices.
 
 ## Tips
-- Always ensure that the form is filled out by a landlord or property manager.
-- Review local and national laws regarding evictions before using this form.
-- Use this form in a controlled environment.
-- Be clear and concise when asking the tenant for acknowledgment and agreement.
-- Always have the tenant sign the agreement and acknowledgment fields. 
-- Review the reason for eviction carefully and ensure it is accurate. 
-- Use this form as a template and customize it according to your needs.
+
+* Give tenants the real policy text before asking them to acknowledge it — an acknowledgement without distribution has little value.
+* If a tenant selects "need a copy" or "have questions," pause filing and follow up — a completed acknowledgement should only be filed after those needs are met.
+* Keep one acknowledgement per adult leaseholder so each person on the lease is individually on record.

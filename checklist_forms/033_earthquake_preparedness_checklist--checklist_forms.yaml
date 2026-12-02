@@ -1,194 +1,185 @@
 inputSchema:
   type: object
   properties:
-    title: earthquake_preparedness_checklist
+    title: Earthquake Preparedness Checklist
     pages:
     - id: 1
-      name: earthquake_preparedness_checklist_page_1
-      label: emergency_contact_info
-      hint: null
-      type: note
+      name: assessment_date
+      label: Assessment date
+      hint: "When you took this snapshot, so you can compare against later reviews."
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: earthquake_preparedness_checklist_page_2
-      label: emergency_contact_info_2
-      hint: null
-      type: note
+      name: people_in_household
+      label: People in household
+      hint: "Everyone who lives here full time, including children — supply quantities depend on it."
+      type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: earthquake_preparedness_checklist_page_3
-      label: contact_info
-      hint: null
+      name: pets_in_home
+      label: Pets in the home?
+      hint: "Pets need their own food, water, and carrier plans."
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 4
-      name: earthquake_preparedness_checklist_page_4
-      label: contact_info
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: earthquake_preparedness_checklist_page_5
-      label: contact_info_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: earthquake_preparedness_checklist_page_6
-      label: contact_info_2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: earthquake_preparedness_checklist_page_7
-      label: contact_info_3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: earthquake_preparedness_checklist_page_8
-      label: contact_info_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: earthquake_preparedness_checklist_page_9
-      label: contact_info_5
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: earthquake_preparedness_checklist_page_10
-      label: contact_info_6
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: earthquake_preparedness_checklist_page_11
-      label: contact_info_7
-      hint: null
+      name: overall_preparedness_level
+      label: Overall preparedness level
+      hint: "Your honest starting point for this review."
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: earthquake_preparedness_checklist_page_12
-      label: contact_info_8
-      hint: null
-      type: select_multiple
+      - Just getting started
+      - Partially prepared
+      - Fully prepared — reviewing
+      required: true
+    - id: 5
+      name: family_communication_plan
+      label: Family communication plan
+      hint: "Everyone knows the out-of-area contact to text when local calls fail."
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Done
+      - In progress
+      - Not started
+      required: true
+    - id: 6
+      name: meeting_points_established
+      label: Meeting points established
+      hint: "One spot near the home and one outside the neighborhood, agreed by everyone."
+      type: select_one
+      options:
+      - Done
+      - In progress
+      - Not started
+      required: true
+    - id: 7
+      name: utility_shutoff_knowledge
+      label: Utility shutoff knowledge
+      hint: "Adults know how and when to turn off gas, water, and electricity, and a wrench is attached to the gas meter."
+      type: select_one
+      options:
+      - Done
+      - In progress
+      - Not started
+      required: true
+    - id: 8
+      name: documents_copied
+      label: Important documents copied
+      hint: "Insurance policies, IDs, and medical information saved digitally or in the go-bag."
+      type: select_one
+      options:
+      - Done
+      - In progress
+      - Not started
+      required: true
+    - id: 9
+      name: water_stored
+      label: Water stored
+      hint: "At least several days' worth for every person and pet, stored away from sunlight."
+      type: select_one
+      options:
+      - Stocked
+      - Partially stocked
+      - Missing
+      required: true
+    - id: 10
+      name: food_supply
+      label: Shelf-stable food supply
+      hint: "Food that needs no cooking, rotated so it stays in date."
+      type: select_one
+      options:
+      - Stocked
+      - Partially stocked
+      - Missing
+      required: true
+    - id: 11
+      name: first_aid_kit
+      label: First aid kit
+      hint: "A complete kit everyone can find, with any personal items added."
+      type: select_one
+      options:
+      - Stocked
+      - Partially stocked
+      - Missing
+      required: true
+    - id: 12
+      name: flashlights_batteries
+      label: Flashlights and batteries
+      hint: "One light per person plus spares, reachable in the dark."
+      type: select_one
+      options:
+      - Stocked
+      - Partially stocked
+      - Missing
+      required: true
     - id: 13
-      name: earthquake_preparedness_checklist_page_13
-      label: contact_info_9
-      hint: null
-      type: date
-      options: []
+      name: medication_supply
+      label: Medication supply
+      hint: "Extra days of prescription medication where feasible, marked for rotation before expiry."
+      type: select_one
+      options:
+      - Stocked
+      - Partially stocked
+      - Missing
+      - Not applicable
       required: false
     - id: 14
-      name: earthquake_preparedness_checklist_page_14
-      label: contact_info_10
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: go_bags_packed
+      label: Go-bags packed
+      hint: "Bags with basics packed and stored near an exit for evacuation situations."
+      type: select_one
+      options:
+      - Stocked
+      - Partially stocked
+      - Missing
+      required: true
     - id: 15
-      name: earthquake_preparedness_checklist_page_15
-      label: contact_info_11
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: furniture_anchored
+      label: Tall furniture anchored
+      hint: "Bookcases, wardrobes, and the water heater strapped to wall studs."
+      type: select_one
+      options:
+      - Done
+      - In progress
+      - Not started
+      required: true
     - id: 16
-      name: earthquake_preparedness_checklist_page_16
-      label: contact_info_12
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: heavy_items_secured
+      label: Heavy items secured
+      hint: "Items above beds and sofas moved lower or fastened down."
+      type: select_one
+      options:
+      - Done
+      - In progress
+      - Not started
+      required: true
     - id: 17
-      name: earthquake_preparedness_checklist_page_17
-      label: contact_info_13
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: last_drill
+      label: Last earthquake drill
+      hint: "When the household last practiced drop, cover, and hold on together."
+      type: select_one
+      options:
+      - Within the last year
+      - More than a year ago
+      - Never
+      required: true
     - id: 18
-      name: earthquake_preparedness_checklist_page_18
-      label: contact_info_14
-      hint: null
+      name: insurance_reviewed
+      label: Insurance reviewed in the last year?
+      hint: "Checked what your renter's or homeowner's policy does and does not cover."
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 19
-      name: earthquake_preparedness_checklist_page_19
-      label: contact_info_15
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: earthquake_preparedness_checklist_page_20
-      label: contact_info_16
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: earthquake_preparedness_checklist_page_21
-      label: contact_info_17
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: earthquake_preparedness_checklist_page_22
-      label: contact_info_18
-      hint: null
+      name: notes_next_steps
+      label: Notes and next steps
+      hint: "What to buy, fix, or practice before the next review."
       type: text
       options: []
-      required: false
-    - id: 23
-      name: earthquake_preparedness_checklist_page_23
-      label: contact_info_19
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: earthquake_preparedness_checklist_page_24
-      label: contact_info_20
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: earthquake_preparedness_checklist_page_25
-      label: contact_info_21
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

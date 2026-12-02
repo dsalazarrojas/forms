@@ -4,37 +4,37 @@ inputSchema:
     title: Stage Performers Network Membership Form
     pages:
     - id: 1
-      name: performer_details
-      label: Performer Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: performer_name
+      label: Full Name
+      hint: Your name as it appears on your identification or business registration.
       type: text
       options: []
       required: true
-    - id: 3
-      name: phone_number
-      label: Phone Number
-      hint: null
+    - id: 2
+      name: stage_name
+      label: Stage Name
+      hint: Optional. Your professional or stage name, if it differs from your legal name.
       type: text
       options: []
       required: false
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Where the network sends membership updates and booking opportunities.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: performance_history
-      label: Performance History
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional. A number where the network can reach you about bookings.
       type: text
       options: []
       required: false
     - id: 5
-      name: select_one
+      name: membership_type
       label: Membership Type
-      hint: null
+      hint: Choose the type of membership you are applying for.
       type: select_one
       options:
       - Individual
@@ -42,148 +42,43 @@ inputSchema:
       - Company
       required: true
     - id: 6
-      name: select_multiple
-      label: Additional Members
-      hint: null
-      type: select_multiple
-      options:
-      - John
-      - Jane
-      - Bob
+      name: ensemble_members
+      label: Additional Member Names
+      hint: Required for ensembles and companies. List the names of everyone covered by this membership.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: note
-      label: Additional Information
-      hint: null
-      type: note
-      options: []
+      name: performance_genre
+      label: Performance Genres
+      hint: Optional. Select the types of performance you do so we can match you to the right opportunities.
+      type: select_multiple
+      options:
+      - Theater
+      - Music
+      - Dance
+      - Comedy
+      - Opera
+      - Spoken Word
       required: false
     - id: 8
-      name: email_verification
-      label: Verify Email
-      hint: null
-      type: email
+      name: performance_history
+      label: Performance History
+      hint: Optional. Describe your experience, including notable performances, credits, or awards.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 9
-      name: date
-      label: Date
-      hint: null
+      name: availability_date
+      label: First Available Date
+      hint: Optional. The date you are first available to accept performances or events.
       type: date
       options: []
       required: false
     - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: note
+      name: additional_notes
       label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: note
-      label: Additional Information
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: note
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: note
-      label: Additional Notes 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: phone_number
-      label: Phone Number 2
-      hint: null
+      hint: Anything else the network should know about your application.
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: note
-      label: Additional Notes 3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: select_one
-      label: Membership Status
-      hint: null
-      type: select_one
-      options:
-      - New Member
-      - Existing Member
-      - Suspended Member
-      required: true
-    - id: 18
-      name: note
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: note
-      label: Additional Information
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: note
-      label: Additional Notes 4
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: note
-      label: Notes 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: email
-      label: Email 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: note
-      label: Additional Notes 5
-      hint: null
-      type: note
       options: []
       required: false

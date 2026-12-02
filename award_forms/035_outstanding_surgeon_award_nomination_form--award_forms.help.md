@@ -1,33 +1,34 @@
-<Thinking> 
-The purpose of this form is to collect information for the Outstanding Surgeon Award Nomination, which aims to recognize and honor exceptional surgeons who have demonstrated remarkable achievements and contributions to the field of surgery. To ensure the form is completed accurately and efficiently, please verify that you are submitting a nomination for a deserving surgeon and that the submission is not a duplicate. Please note that the fields on this form are designed to gather specific information about the nominee, their work, and the reasons for the nomination. This form is typically used by administrators, HR personnel, or peers to nominate surgeons for this prestigious award.
+# Outstanding Surgeon Award Nomination - Help Guide
 
-</Thinking>
-
-# Outstanding Surgeon Award Nomination Form - Help Guide
 ## Purpose
-The purpose of this form is to collect information for the Outstanding Surgeon Award Nomination, which aims to recognize and honor exceptional surgeons who have demonstrated remarkable achievements and contributions to the field of surgery.
+
+This form collects nominations for the Outstanding Surgeon Award, which recognizes surgeons who have made exceptional contributions to clinical care, surgical innovation, education, or service. It is used by colleagues, department leaders, trainees, and administrators to submit a peer nomination for review. The form gathers nominator and nominee details, the award category, and the evidence that justifies the honor.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
 
-1. Fill out the required fields (marked as "required" in the form) with accurate and detailed information about the nominee.
-2. Review and provide supporting evidence for the nomination, if applicable.
-3. Ensure that the information provided is accurate and truthful.
+1. Enter your own name, email, phone, and relationship to the nominee so the selection committee can verify the nomination if needed.
+2. Provide the nominee's full name, specialty, institution, and optional contact email exactly as they should appear in award materials.
+3. Enter the nomination date and choose the award category that best matches the achievement you are highlighting.
+4. Write a concise reason for nomination (150-400 words) focused on specific accomplishments, then summarize supporting evidence such as publications, outcomes, leadership, or honors.
+5. Use the final note field to list any attachments you will send through the designated channel, such as a CV or letters of support, and confirm the accuracy attestation.
 
 ## Field-by-Field Explanation
-* **Nomination Form** (`surgeon_nomination`, text, required: false): This section is an optional description of the nomination.
-* **Contact Information** (`contact_information`, text, required: false): Provide any relevant contact information about yourself, in case the nominee needs to be reached for further inquiries.
-* **Nomination Date** (`date_nomination_made`, date, required: false): The date on which this nomination was made.
-* **Surgeon Information** (`surgeon_information`, text, required: false): Briefly describe the nominee's work, achievements, and contributions to the field of surgery.
-* **Surgeon Name** (`surgeon_name`, text, required: false): The name of the surgeon being nominated.
-* **Surgeon Specialty** (`surgeon_specialty`, select_one, required: false): Select 'Yes' if the nominee's specialty is relevant to the award criteria.
-* **Award Nomination Reason** (`award_nomination_reason`, text, required: false): Provide a brief reason for nominating the surgeon.
-* **Supporting Evidence** (`supporting_evidence`, text, required: false): Upload supporting evidence for the nomination, such as articles, presentations, or other relevant documents.
-* **Supporting Evidence Attachment** (`supporting_evidence_attachment`, select_multiple, required: false): Select 'Yes' if supporting evidence is attached.
-* **Nominee Contact Information** (`nominee_contact_information`, text, required: false): Provide the contact information for the nominee, in case they need to be reached for further questions.
-* **Name** (`nominee_name`, text, required: false): The name of the nominee.
 
-## Tips
-- Please ensure that all fields are completed accurately and truthfully.
-- If you are unsure about any field, please ask for clarification or guidance.
-- Supporting evidence should be attached whenever possible, to provide a comprehensive understanding of the nominee's work and achievements.
+* **Your Full Name (Nominator)** (`nominator_full_name`, text, required): The person submitting the nomination, not the nominee.
+* **Your Email** (`nominator_email`, email, required): Contact for follow-up questions from the committee.
+* **Your Phone** (`nominator_phone`, text, optional): Daytime number if the committee prefers a call.
+* **Your Relationship to the Nominee** (`nominator_relationship`, select_one, required): Helps the committee assess the nominator's perspective.
+* **Nominee Full Name** (`nominee_full_name`, text, required): Legal or professional name as it should appear on certificates or programs.
+* **Nominee Surgical Specialty** (`nominee_specialty`, select_one, required): The nominee's primary board-recognized specialty.
+* **Nominee Hospital or Institution** (`nominee_institution`, text, required): Primary affiliation at the time of nomination.
+* **Nominee Contact Email** (`nominee_email`, email, optional): Used only for verification; the nominee is not automatically notified.
+* **Nomination Date** (`nomination_date`, date, required): When you are submitting the form.
+* **Award Category** (`award_category`, select_one, required): Choose one category that best captures the main contribution being recognized.
+* **Reason for Nomination** (`nomination_reason`, text, required): Specific, factual description of achievements. Avoid vague praise; cite cases, programs, teaching, or service with dates and outcomes where possible.
+* **Supporting Evidence Summary** (`supporting_evidence_summary`, text, required): Key facts the committee can verify, such as peer-reviewed work, complication rates, training programs built, or humanitarian missions led.
+* **Supporting Documents** (`supporting_documents_note`, note, optional): Reminder to send attachments separately. Do not paste sensitive personal data or full patient records here.
+* **Attestation** (`attest_accuracy`, select_one, required): Confirmation that you prepared the nomination independently and that the details are accurate to your knowledge.
+
+## Before publishing
+
+Nominations are peer recommendations, not employment evaluations or clinical validations, and this form does not confer any medical credential or certify surgical competence. Keep nominations confidential, collect only information the nominee has already made public or that you have permission to share, and route CVs, letters, and outcome summaries through a secure, access-controlled channel rather than storing them as form attachments. Set a clear submission deadline, explain how nominees are notified and whether they must consent, and publish the selection criteria and timeline so submitters understand that a nomination does not guarantee selection. Do not imply endorsement by a medical board or regulator.

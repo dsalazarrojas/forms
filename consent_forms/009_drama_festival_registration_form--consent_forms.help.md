@@ -1,45 +1,37 @@
-# drama_festival_registration_form - Help Guide
+# Drama Festival Registration Form - Help Guide
 
 ## Purpose
-The drama festival registration form is a collection of fields to gather information from participants. Fill out the form accurately to ensure a smooth registration process and to help us manage the festival effectively.
+This form registers performers, crew, volunteers, and group coordinators for the drama festival and captures the details organizers need to build the schedule. It is completed by each participant (or a group coordinator on behalf of their group) before the registration deadline. It collects your identity and contact details, your role, performance information, availability window, technical or accessibility needs, and your consent decision for photography and video recording.
 
 ## How To Complete This Form
-To complete this form:
 
-1. Fill in your first name and last name for identification.
-2. Enter your contact email to ensure we can reach you.
-3. Select your role in the festival from the options provided.
-4. If applicable, fill in your group name and group type.
-5. Specify your availability for the festival, including start and end times.
-6. Provide a brief description of your participation, including any production details.
-7. If necessary, submit your scheduling requests.
-8. Enter your entry fee, if applicable.
-9. Select your payment method.
-10. Confirm your payment status.
-11. Add any additional notes about your participation.
+1. Enter your name and contact details so we can confirm your registration.
+2. Select your role at the festival; add your group name and group type if you are registering with one.
+3. If you are performing, give the title and approximate duration of your piece.
+4. Tell us the earliest and latest times you can be at the venue so we can slot you realistically.
+5. Note any staging, props, AV, or accessibility needs — late requests may not be accommodatable.
+6. Make your photography and recording consent choice and submit.
 
 ## Field-by-Field Explanation
 
-* **First Name (First Name)**: A text field to collect your personal name.
-* **Last Name (Last Name)**: A text field to collect your family name.
-* **Contact Email (Contact Email)**: A field to collect your email address so we can contact you.
-* **Role (Role)**: A dropdown menu where you can select your participation role, such as Performer, Crew, or Volunteer.
-* **Group Name (Group Name)**: A text field to enter your group name, if you're part of a group.
-* **Group Type (Group Type)**: A dropdown menu to categorize your group type, such as Dance, Theater, or Music.
-* **Start Time (Start Time)**: A field to specify your available start time for the festival.
-* **End Time (End Time)**: A field to specify your available end time for the festival.
-* **Description (Description)**: A text area to describe your participation, including any relevant production details.
-* **Scheduling Request (Scheduling Request)**: A dropdown menu to select your scheduling preferences, such as Early, Late, or Flexible.
-* **Production Details (Production Details)**: A text field to provide any additional information about your production.
-* **Entry Fee (Entry Fee)**: A numeric field to submit the amount you're willing to pay to participate.
-* **Payment Method (Payment Method)**: A dropdown menu to choose your payment method, such as Credit, Debit, or Online.
-* **Payment Status (Payment Status)**: A dropdown menu to confirm your payment status, such as Paid, Partial, or Not Paid.
-* **Notes (Notes)**: A text area to add any additional comments about your participation.
+* **Participant First Name / Last Name** (`text`, required): Your name as it should appear on the festival program.
+* **Contact Email** (`email`, required): Used for your confirmation email and all schedule updates.
+* **Phone Number** (`text`, optional): Used only for urgent schedule changes during the festival.
+* **Role at the Festival** (`select_one`, required): How you are taking part — performer, crew, volunteer, director or teacher, or group coordinator.
+* **Group Name** (`text`, optional): Your troupe or club's name; leave blank if entering as an individual.
+* **Group Type** (`select_one`, optional): The style of your group, such as theater, musical theater, dance, improv, or a school drama club.
+* **Performance Title** (`text`, optional): The name of the piece you will perform, if applicable.
+* **Performance Duration (Minutes)** (`number`, optional): Approximate running time in minutes, including scene changes.
+* **Earliest / Latest Availability Time** (`time`, required): The daily window in which you can be present, used to assign your slot.
+* **Scheduling Preference** (`select_one`, optional): A preferred slot time of day; honored where possible but not guaranteed.
+* **Technical or Accessibility Needs** (`text`, optional): Staging, props, audio-visual, or accessibility accommodations you require.
+* **Photography and Recording Consent** (`select_one`, required): Whether you consent to being photographed or filmed, performances only, or not at all.
+* **Additional Notes** (`text`, optional): Anything else the organizers should know.
 
-**Tips**
+## Before Publishing
 
-* Make sure to double-check your contact information for accuracy.
-* Be clear about your availability and participation details.
-* Confirm your payment status to avoid any confusion.
-* Add any relevant notes to help us better understand your needs.
-* Review your submission carefully before submitting to ensure accuracy and completeness.
+- Publish the fee schedule and payment instructions separately — this form does not collect payment, so do not promise "pay by form" anywhere it is linked.
+- If minors participate, recording consent must also be given by a parent or guardian; add a guardian-consent step or paper form before accepting youth registrations.
+- Confirm your venue's actual load-in, tech-rehearsal, and accessibility capacity before promising accommodations in the confirmation emails.
+- State how long registration data is kept and who receives the participant list (for example, stage managers and front-of-house staff only).
+- Keep the recording-consent answers with your media team so published photos and videos match what each participant agreed to.

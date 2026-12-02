@@ -18,5 +18,5 @@ To complete this form, follow the instructions below:
 * **Owner Email** (`owner_email`, email, optional): Enter your email address to receive notifications and updates from the HOA.
 * **Owner Phone** (`owner_phone`, text, optional): Enter your phone number to receive calls or text messages from the HOA.
 * **Owner Note** (`owner_note`, note, optional): This field is for any additional information or notes you would like to share with the HOA.
-* **HOA Communication Preferences** (`hoa_communication_preferences`, select_one, optional): If you would like to receive emails from the HOA, select `True`. If you would like to opt-out, select `False`.
+* **HOA Communication Preferences** (`hoa_communication_preferences`, select_one, optional): If you would like to receive emails from the HOA, select Yes. If you would like to opt-out, select No.
 * **Property ID** (`property_id`, number, optional): This field is not currently used and is left empty.

@@ -4,65 +4,70 @@ inputSchema:
     title: Social Media Contest Registration Form
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Information
-      hint: null
+      name: participant_name
+      label: Full Name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: email
-      hint: null
+      name: participant_email
+      label: Email Address
+      hint: Enter your email address so we can notify you if you win.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: participant_phone
+      label: Phone Number
+      hint: Enter your phone number if you are willing to be contacted by phone.
+      type: text
       options: []
       required: false
     - id: 4
-      name: participant_info
-      label: participant
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: social_media_platform
+      label: Contest Platform
+      hint: Select the social media platform where the contest was held.
+      type: select_one
+      options:
+      - Instagram
+      - Facebook
+      - X (formerly Twitter)
+      - TikTok
+      - Other
+      required: true
     - id: 5
-      name: phone
-      label: phone
-      hint: null
+      name: social_media_handle
+      label: Social Media Handle
+      hint: Enter the username you used to enter the contest (for example, @yourname).
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: participant_info
-      label: participant
-      hint: null
+      name: entry_post_url
+      label: Entry Post URL
+      hint: Paste the link to your contest entry post, if applicable.
       type: text
       options: []
       required: false
     - id: 7
-      name: social_media_info
-      label: social media
-      hint: null
-      type: text
-      options: []
+      name: how_heard
+      label: How Did You Hear About This Contest?
+      hint: Select how you learned about the contest.
+      type: select_one
+      options:
+      - Social media post
+      - Friend or family
+      - Email newsletter
+      - Website
+      - Other
       required: false
     - id: 8
-      name: participant_info
-      label: participant
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: additional_info
-      label: additional info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: contact_consent
+      label: Consent to Contact About the Contest
+      hint: Do you agree to be contacted by email or phone about the contest and prize delivery?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

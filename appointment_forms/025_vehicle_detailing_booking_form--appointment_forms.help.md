@@ -1,28 +1,27 @@
-# vehicle_detailing_booking_form - Help Guide
-## Purpose
-The vehicle_detailing_booking_form is used to book a vehicle detailing service for customers. Customers can choose the type of detailing service they need and provide their contact information to schedule an appointment.
+# Vehicle Detailing Booking Form
 
-## How To Complete This Form
-To complete this form, follow these steps:
-1. Choose the type of detailing service you need for your vehicle from the "Vehicle Detailing" page.
-2. Enter your contact information, including your name, email, and contact number.
-3. Provide the vehicle's registration number, year made, and model.
-4. Select the date and time for your appointment.
+## Purpose
+This form lets vehicle owners book a detailing appointment for interior, exterior, or full-service cleaning. It is used by the customer to specify the desired package, provide contact and vehicle details, and propose a date and time. The detailer uses the information to confirm availability, estimate time and materials, and prepare for the appointment.
+
+## How to Complete This Form
+1. Select your detailing package and any additional services.
+2. Enter your full name, email address, and phone number.
+3. Provide your vehicle's make and model, year, and license plate if available.
+4. Choose your preferred appointment date and time window.
+5. Add any special requests or notes about the vehicle's condition, then submit.
 
 ## Field-by-Field Explanation
-* **Vehicle Detailing** (`vehicle_detailing_booking_form_page_1`, select_one): Choose the type of detailing service you need, such as Vehicle Detailing, Interior Detailing, or Exterior Detailing.
-* **Customer Name** (`customer_name`, text): Enter your full name as it appears on your ID.
-* **Email** (`email`, email): Enter your email address that we can use to contact you about your appointment.
-* **Vehicle Registration Num** (`vehicle_registration_num`, text): Enter your vehicle's registration number for identification purposes.
-* **Year Made** (`vehicle_year_made`, number): Enter the year your vehicle was made.
-* **Vehicle Model** (`vehicle_model`, text): Enter the make and model of your vehicle for identification purposes.
-* **Contact Number** (`contact_number`, text): Enter your contact number so we can reach you about your appointment.
-* **Appointment Date** (`appointment_date`, date): Select the date you would like to schedule your appointment.
-* **Appointment Time** (`appointment_time`, time): Select the time you would like to schedule your appointment.
-* **Service Description** (`service_description`, select_multiple): Choose the services you would like to book, such as Full detailing, Interior detailing, or Exterior detailing.
+* **Detailing Package** (`detailing_package`, select one, required): The main service — Full Detailing, Interior Only, Exterior Only, or Maintenance Wash.
+* **Full Name** (`full_name`, text, required): The person to contact about the booking.
+* **Email Address** (`email`, email, required): For confirmation and any schedule updates.
+* **Phone Number** (`phone`, text, required): A number where you can be reached on the appointment day.
+* **Vehicle Make and Model** (`vehicle_make_model`, text, required): Example: Honda Civic, BMW X5.
+* **Vehicle Year** (`vehicle_year`, number, optional): Model year to help estimate products and time.
+* **License Plate or Registration Number** (`license_plate`, text, optional): Helps identify the vehicle on arrival; leave blank if you prefer.
+* **Preferred Appointment Date** (`appointment_date`, date, required): Your first-choice date.
+* **Preferred Appointment Time** (`appointment_time`, time, optional): Preferred start time; final time will be confirmed.
+* **Additional Services** (`additional_services`, select multiple, optional): Optional add-ons such as wax, ceramic coating, or pet hair removal.
+* **Special Requests or Notes** (`special_requests`, text, optional): Mention stains, odors, or areas needing extra attention.
 
-## Tips
-- Make sure to choose the correct type of detailing service for your vehicle.
-- Enter your contact information accurately so we can reach you about your appointment.
-- Select the correct date and time for your appointment.
-- Choose the services you need to book for your vehicle.
+## Before Publishing
+Update the package names, add-on list, and prices to match your actual menu — remove any service you do not offer. State your location (shop, mobile, or both), estimated duration by package, and your cancellation and late-arrival policy so customers have correct expectations. This form is for cosmetic cleaning only; do not imply paint correction, mechanical repair, or guaranteed stain or odor removal, and make clear that heavily soiled vehicles may incur an additional fee after inspection. Confirm the final price and time before starting work and keep contact and plate data private.

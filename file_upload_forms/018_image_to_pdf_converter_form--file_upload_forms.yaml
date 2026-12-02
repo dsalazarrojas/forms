@@ -5,126 +5,63 @@ inputSchema:
     pages:
     - id: 1
       name: upload_image
-      label: upload_image
-      hint: null
+      label: Image File
+      hint: Paste a link or file path to the image you want to convert (JPEG, PNG, BMP, or TIFF).
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: upload_additional_images
+      label: Additional Images
+      hint: Optional. Paste links to more images to combine them into a single PDF.
       type: text
       options: []
       required: false
-    - id: 2
-      name: select_format
-      label: select_format
-      hint: null
-      type: select_one
-      options:
-      - JPEG, JPG, PNG
-      - BMP
-      - TIFF
-      - PDF
-      required: false
     - id: 3
       name: convert_pdf
-      label: convert_pdf
-      hint: null
-      type: select_multiple
+      label: Color Mode
+      hint: Choose whether the PDF keeps the image colors or converts everything to black and white.
+      type: select_one
       options:
       - Color
       - Black And White
       required: true
     - id: 4
-      name: upload_file
-      label: upload_file
-      hint: null
-      type: text
-      options: []
+      name: page_size
+      label: Page Size
+      hint: Optional. Choose the PDF page size. Pick Original to match each image's own dimensions.
+      type: select_one
+      options:
+      - Letter
+      - A4
+      - Legal
+      - Original
       required: false
     - id: 5
-      name: upload_file
-      label: upload_file_2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: save_to_file
+      label: Save Destination
+      hint: Where the converted PDF should be saved after it is ready.
+      type: select_one
+      options:
+      - Save to folder
+      - Save to Dropbox
+      - Save to Google Drive
+      - Save to OneDrive
+      - Save to Box
+      - Save to iCloud
+      - Save to Evernote
+      required: true
     - id: 6
-      name: upload_file
-      label: upload_file_3
-      hint: null
+      name: output_name
+      label: Output File Name
+      hint: Optional. Give the PDF a clear name so it is easy to identify, e.g. invoice-scan.pdf.
       type: text
       options: []
       required: false
     - id: 7
-      name: upload_file
-      label: upload_file_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: convert_image_to_pdf
-      label: convert_image_to_pdf
-      hint: null
-      type: note
+      name: contact_email
+      label: Email Address
+      hint: Where we send the finished PDF or a download link.
+      type: email
       options: []
       required: true
-    - id: 9
-      name: save_to_file
-      label: save_to_file
-      hint: null
-      type: select_multiple
-      options:
-      - Save to folder
-      - Save to Dropbox
-      required: false
-    - id: 10
-      name: save_to_file
-      label: save_to_file_2
-      hint: null
-      type: select_multiple
-      options:
-      - Save to folder
-      - Save to Google Drive
-      required: false
-    - id: 11
-      name: save_to_file
-      label: save_to_file_3
-      hint: null
-      type: select_multiple
-      options:
-      - Save to folder
-      - Save to One Drive
-      required: false
-    - id: 12
-      name: save_to_file
-      label: save_to_file_4
-      hint: null
-      type: select_multiple
-      options:
-      - Save to folder
-      - Save to Box
-      required: false
-    - id: 13
-      name: save_to_file
-      label: save_to_file_5
-      hint: null
-      type: select_multiple
-      options:
-      - Save to folder
-      - Save to iCloud
-      required: false
-    - id: 14
-      name: save_to_file
-      label: save_to_file_6
-      hint: null
-      type: select_multiple
-      options:
-      - Save to folder
-      - Save to Evernote
-      required: false
-    - id: 15
-      name: save_to_file
-      label: save_to_file_7
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false

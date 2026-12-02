@@ -1,216 +1,118 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: faq_submission_form
+    title: Submit A Question To The FAQ Team
     pages:
     - id: 1
-      name: faq_title
-      label: faq_title
-      hint: null
-      type: text
+      name: how_this_works
+      label: What Happens After You Submit
+      hint: Our support team reviews new questions on business days, emails you a direct answer, and may add the question and answer to our public FAQ page.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: faq_description
-      label: faq_description
-      hint: null
+      name: submitter_name
+      label: Your Name
+      hint: First and last name so we know who to reply to.
       type: text
       options: []
       required: true
     - id: 3
-      name: faq_category
-      label: faq_category
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: We send your answer here, so double-check it for typos.
+      type: email
       options: []
       required: true
     - id: 4
-      name: faq_tags
-      label: faq_tags
-      hint: null
+      name: question_summary
+      label: Question Summary
+      hint: One short line describing your question, for example "Can I change my delivery address after ordering?"
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: faq_tags_2
-      label: faq_tags_2
-      hint: null
+      name: question_details
+      label: Your Question In Detail
+      hint: Include any context that would help us give you a complete answer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: faq_tags_3
-      label: faq_tags_3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: topic_area
+      label: Topic Area
+      hint: Pick the area your question fits best so it reaches the right team faster.
+      type: select_one
+      options:
+      - Account and billing
+      - Orders and shipping
+      - Product information
+      - Technical support
+      - Policies and procedures
+      - Other
+      required: true
     - id: 7
-      name: faq_tags_4
-      label: faq_tags_4
-      hint: null
-      type: text
-      options: []
+      name: checked_existing_faq
+      label: Have You Checked Our Existing FAQ Page?
+      hint: This helps us spot gaps in the current FAQ content.
+      type: select_one
+      options:
+      - 'Yes, and my question is not answered there'
+      - 'Yes, but the answer was unclear'
+      - 'No, I have not looked yet'
       required: false
     - id: 8
-      name: faq_submit
-      label: faq_submit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: attempted_solutions
+      label: What Have You Already Tried?
+      hint: Optional steps you took before submitting, so we do not repeat them.
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: faq_submit_2
-      label: faq_submit_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: reference_number
+      label: Account Or Order Number
+      hint: Only if your question relates to a specific order or account. Never share passwords or full card numbers.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: faq_submit_3
-      label: faq_submit_3
-      hint: null
+      name: urgency
+      label: How Urgent Is Your Question?
+      hint: Helps us prioritize, though urgent issues are always better handled by phone.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - No rush, whenever you can
+      - Within the next few days
+      - Time-sensitive
       required: false
     - id: 11
-      name: faq_submit_4
-      label: faq_submit_4
-      hint: null
-      type: select_multiple
+      name: reply_preference
+      label: Preferred Reply Method
+      hint: How would you like to receive your answer?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Email reply
+      - Add it to the FAQ page only
+      - Either is fine
       required: false
     - id: 12
-      name: faq_submit_5
-      label: faq_submit_5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: faq_submit_6
-      label: faq_submit_6
-      hint: null
+      name: publish_permission
+      label: May We Publish Your Question?
+      hint: If selected, we may add your question to the public FAQ page.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: faq_submit_7
-      label: faq_submit_7
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: faq_submit_8
-      label: faq_submit_8
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: faq_submit_9
-      label: faq_submit_9
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: faq_submit_10
-      label: faq_submit_10
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: faq_submit_11
-      label: faq_submit_11
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: faq_submit_12
-      label: faq_submit_12
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: faq_submit_13
-      label: faq_submit_13
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: faq_submit_14
-      label: faq_submit_14
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: faq_submit_15
-      label: faq_submit_15
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: faq_submit_16
-      label: faq_submit_16
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: faq_submit_17
-      label: faq_submit_17
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: faq_submit_18
-      label: faq_submit_18
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      - 'Yes, with my first name'
+      - 'Yes, anonymously'
+      - 'No, please reply privately'
       required: false

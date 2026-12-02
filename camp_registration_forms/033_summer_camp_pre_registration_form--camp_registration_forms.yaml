@@ -12,68 +12,102 @@
 inputSchema:
   type: object
   properties:
-    title: summer_camp_pre_registration_form
+    title: Summer Camp Pre-Registration
     pages:
     - id: 1
-      name: camper_details
-      label: Camper Details
-      hint: null
+      name: camper_full_name
+      label: Camper's Full Name
+      hint: Enter the camper's first and last name exactly as it appears on their registration records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: camper_date_of_birth
+      label: Camper's Date Of Birth
+      hint: Used to place the camper in the correct age group.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: guardian_info
-      label: Guardian Info
-      hint: null
+      name: guardian_name
+      label: Parent Or Guardian Name
+      hint: The adult we should contact about this registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
+      name: guardian_email
+      label: Parent Or Guardian Email
+      hint: We send the placement confirmation and camp updates to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: medical_history_form
-      label: Medical History Form
-      hint: null
+      name: guardian_phone
+      label: Parent Or Guardian Phone
+      hint: A daytime phone number we can reach during camp hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: medical_form
-      label: Medical Form
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone other than the guardian who can pick up the camper if needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: release_of_liability
-      label: Release of Liability
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A phone number answered during camp hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: payment_info
-      label: Payment Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: camp_session
+      label: Camp Session
+      hint: Choose the week(s) you want to reserve. Dates shown are examples - adjust before publishing.
+      type: select_one
+      options:
+      - Week 1 (June 8-12)
+      - Week 2 (June 15-19)
+      - Both weeks
+      required: true
     - id: 9
-      name: refund_policy
-      label: Refund Policy
-      hint: null
+      name: tshirt_size
+      label: T-Shirt Size
+      hint: One camp t-shirt is included with each reserved week.
+      type: select_one
+      options:
+      - Youth Small
+      - Youth Medium
+      - Youth Large
+      - Adult Small
+      - Adult Medium
+      - Adult Large
+      required: false
+    - id: 10
+      name: medical_notes
+      label: Allergies Or Medical Notes
+      hint: Share any allergies, medications, or conditions camp staff should know about. Leave blank if none.
       type: text
       options: []
       required: false
+    - id: 11
+      name: photo_permission
+      label: Photo Permission
+      hint: Camp photos may appear in newsletters and on our website.
+      type: select_one
+      options:
+      - Yes, I grant photo permission
+      - No, do not photograph my child
+      required: true
+    - id: 12
+      name: liability_acknowledgement
+      label: Release Of Liability Acknowledgement
+      hint: Check the box matching your decision after reading the camp's release of liability.
+      type: select_one
+      options:
+      - I have read and agree to the release of liability
+      - I do not agree
+      required: true

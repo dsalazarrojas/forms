@@ -4,195 +4,128 @@ inputSchema:
     title: Trademark Infringement Report Form
     pages:
     - id: 1
-      name: trademark_infringement_report_form
-      label: Report Form
-      hint: null
+      name: reported_party
+      label: Reported Party Name
+      hint: Enter the name of the person or company allegedly using the trademark without permission.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reported_party
-      label: Reported Party
-      hint: null
+      name: reported_party_address
+      label: Reported Party Address
+      hint: Enter the address of the reported party, if known.
       type: text
       options: []
       required: false
     - id: 3
-      name: reported_party_address
-      label: Reported Party Address
-      hint: null
+      name: trademark_name
+      label: Trademark Name
+      hint: Enter the name or mark that you believe is being infringed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: trademark
-      label: Trademark
-      hint: null
-      type: select_one
-      options:
-      - Trademark 1
-      - Trademark 2
-      - Trademark 3
+      name: trademark_registration_number
+      label: Trademark Registration Number
+      hint: Enter the registration or application number of the trademark, if you have it.
+      type: text
+      options: []
       required: false
     - id: 5
       name: trademark_type
       label: Trademark Type
-      hint: null
+      hint: Select the type of trademark protection that applies.
       type: select_multiple
       options:
       - Goods
       - Service
-      - Service & Goods
+      - Goods and Service
       required: false
     - id: 6
-      name: reported_date
-      label: Reported Date
-      hint: null
-      type: date
-      options: []
+      name: trademark_status
+      label: Trademark Status
+      hint: Select the current legal status of the trademark.
+      type: select_one
+      options:
+      - Registered
+      - Published
+      - Renewal
+      - Applied
+      - Abandoned
+      - Canceled
+      - Dead
       required: false
     - id: 7
-      name: reported_time
-      label: Reported Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: reported_time_zone
-      label: Reported Time Zone
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: reporting_party
-      label: Reporting Party
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: reporting_party_address
-      label: Reporting Party Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: trademark_image
-      label: Trademark Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: reported_item_description
-      label: Reported Item Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: trademark_description
-      label: Trademark Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: reported_item_image
-      label: Reported Item Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: reported_item_url
-      label: Reported Item URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: reported_infringement_type
+      name: infringement_type
       label: Reported Infringement Type
-      hint: null
+      hint: Select the type of infringement you are reporting.
       type: select_one
       options:
       - Counterfeiting
       - Dilution
       - Use as a Service Mark
       - Other
-      required: false
-    - id: 17
-      name: infringement_details
-      label: Infringement Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: trademark_status
-      label: Trademark Status
-      hint: null
-      type: select_one
-      options:
-      - Registered
-      - Applied
-      - Abandoned
-      - Canceled
-      - Dead
-      - Published
-      - Renewal
-      - Renewal/Dead
-      required: false
-    - id: 19
-      name: reported_date_time
-      label: Reported Date/Time
-      hint: null
+      required: true
+    - id: 8
+      name: infringement_date
+      label: Date of Infringement
+      hint: Enter the date the infringement was first noticed or occurred.
       type: date
       options: []
       required: false
-    - id: 20
-      name: reported_time_zone
-      label: Reported Time Zone
-      hint: null
-      type: number
+    - id: 9
+      name: infringement_details
+      label: Infringement Details
+      hint: Describe what the alleged infringer is doing and how it violates the trademark.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: reported_item_description
+      label: Reported Item Description
+      hint: Describe the product or service that is infringing the trademark.
+      type: text
       options: []
       required: false
-    - id: 21
+    - id: 11
+      name: reported_item_url
+      label: Reported Item URL
+      hint: Paste the web address where the infringing item or listing can be found, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: trademark_image_url
+      label: Trademark Image URL
+      hint: Paste a link to an image of the trademark, if you have one.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: reporting_party
+      label: Reporting Party Name
+      hint: Enter your name or the name of your organization.
+      type: text
+      options: []
+      required: true
+    - id: 14
       name: reporting_party_email
       label: Reporting Party Email
-      hint: null
+      hint: Enter your email address so we can follow up about this report.
       type: email
       options: []
-      required: false
-    - id: 22
+      required: true
+    - id: 15
       name: reporting_party_phone
       label: Reporting Party Phone
-      hint: null
+      hint: Enter your phone number if you are willing to be contacted by phone.
       type: text
       options: []
       required: false
-    - id: 23
-      name: reporting_party_fax
-      label: Reporting Party Fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
+    - id: 16
       name: reporting_party_address
       label: Reporting Party Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: trademark_registration_number
-      label: Trademark Registration Number
-      hint: null
+      hint: Enter your mailing address, if required by your reporting process.
       type: text
       options: []
       required: false

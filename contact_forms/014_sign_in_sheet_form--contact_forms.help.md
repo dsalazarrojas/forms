@@ -1,35 +1,33 @@
-The purpose of the sign_in_sheet_form is to collect contact information and other relevant details from users. This form is designed to be used for general contact purposes and may be used in various contexts such as customer service, sales, or marketing.
+# Visitor Sign-In Sheet
 
-This form has several fields that need to be filled out in order to complete it. Please follow the steps below:
+## Purpose
 
-### How To Complete This Form
+This form records who visits your office, event, or facility so your front desk and security staff always know who is on site. A receptionist or the visitor themselves fills it in at check-in, recording the visitor's name, how to reach them, and the company they represent. It collects contact details, the date and time of the visit, and any notes the host should know.
 
-1. Enter your **First Name** in the "First Name" field. This is a required field, but it is not mandatory to fill it out. If you don't have a first name, you can leave it blank.
-2. Enter your **Last Name** in the "Last Name" field. Like the "First Name" field, this is also not mandatory to fill out.
-3. Enter your **Email** in the "Email" field. This field is for entering a valid email address that can be used to contact you.
-4. Enter your **Phone** in the "Phone" field. This is for entering a phone number that can be used to contact you.
-5. Enter your **Company** in the "Company" field. This is optional and only necessary if you are representing a company.
-6. Enter your **Role** in the "Role" field. This is optional and can be left blank if not applicable.
-7. Select a valid **Date** in the "Date" field using the date picker. This is optional.
-8. Select a valid **Time** in the "Time" field using the time picker. This is optional.
-9. Enter a brief **Note** in the "Note" field. This is also optional and can be used to provide additional information about your submission.
+## How To Complete This Form
+
+1. Enter your **First Name** in the "First Name" field.
+2. Enter your **Last Name** in the "Last Name" field.
+3. Enter your **Email** in the "Email" field if you would like the host to be able to follow up with you after the visit.
+4. Enter your **Phone** in the "Phone" field if you want to be reachable during the visit.
+5. Enter your **Company** in the "Company" field if you are visiting on behalf of an organization.
+6. Enter your **Role** in the "Role" field if it helps the host know who you are, such as Manager or Consultant.
+7. Select the **Date** of your visit using the date picker.
+8. Select the **Time** you arrived using the time picker.
+9. Use the **Note** field to tell the front desk anything else they should know, such as the person you are here to meet.
 
 ### Field-by-Field Explanation
 
-* **First Name**: This is the first name of the individual filling out the form. (required/optional, text)
-* **Last Name**: This is the last name of the individual filling out the form. (required/optional, text)
-* **Email**: This is the email address of the individual filling out the form. (required/optional, email)
-* **Phone**: This is the phone number of the individual filling out the form. (required/optional, text)
-* **Company**: This is the company represented by the individual filling out the form. (optional, text)
-* **Role**: This is the role or position of the individual filling out the form. (optional, text)
-* **Date**: This is the date of the submission. The field is a date picker. (optional, date)
-* **Time**: This is the time of the submission. The field is a time picker. (optional, time)
-* **Note**: This is a brief note or comment about the submission. (optional, note)
+* **First Name** (required): Your first name as you would like to be addressed.
+* **Last Name** (required): Your last name as shown on your ID.
+* **Email** (optional): An email address the host can use to reach you after the visit.
+* **Phone** (optional): A phone number where you can be reached during your visit.
+* **Company** (optional): The organization you represent, if you are here on business.
+* **Role** (optional): Your title or position, if applicable.
+* **Date** (optional): The date you are visiting.
+* **Time** (optional): The time you arrived.
+* **Note** (optional): Any additional details the front desk should know.
 
-### Tips
+## Before publishing
 
-* Make sure to enter your email address correctly to ensure that it can be used to contact you.
-* If you are representing a company, please enter the company name correctly.
-* If you are unsure about any of the fields, feel free to ask for clarification.
-* The form is for general contact purposes and may be used in various contexts.
-* Please fill out the form carefully and accurately to ensure that your submission is processed correctly.
+Before you make this form live, confirm who will review the entries. If you collect names and contact details, tell visitors what the sign-in log is used for and who can see it, and keep completed records only as long as your retention policy allows. If you rely on this sheet for an emergency evacuation roster, make sure every visitor signs in on arrival and signs out when they leave so the on-site count stays accurate. Update the wording in the "Note" hint if your front desk uses a different process, such as printing visitor badges.

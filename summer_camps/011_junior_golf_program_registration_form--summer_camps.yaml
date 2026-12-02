@@ -4,196 +4,168 @@ inputSchema:
     title: Junior Golf Program Registration Form
     pages:
     - id: 1
-      name: personal_info
-      label: personal info
-      hint: null
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: Full name of the parent or guardian completing this registration.
       type: text
       options: []
       required: true
     - id: 2
-      name: participant_info
-      label: participant
-      hint: null
-      type: text
-      options: []
+      name: guardian_relationship
+      label: Relationship to Participant
+      hint: How the person completing the form is related to the registered child.
+      type: select_one
+      options:
+      - Mother
+      - Father
+      - Guardian
+      - Grandparent
+      - Other
       required: true
     - id: 3
-      name: emergency_contact
-      label: emergency contact
-      hint: null
-      type: text
+      name: guardian_email
+      label: Parent or Guardian Email
+      hint: We'll send enrollment confirmation and program updates to this address.
+      type: email
       options: []
       required: true
     - id: 4
-      name: medical_conditions
-      label: medical conditions
-      hint: null
-      type: select_multiple
-      options:
-      - Diabetes
-      - Epilepsy
-      - Hypothyroidism
-      required: false
+      name: guardian_phone
+      label: Parent or Guardian Phone
+      hint: A phone number where we can reach you during program hours.
+      type: text
+      options: []
+      required: true
     - id: 5
       name: participant_name
-      label: participant name
-      hint: Participant Name
+      label: Participant Name
+      hint: Full name of the child enrolling in the program.
       type: text
       options: []
       required: true
     - id: 6
-      name: participant_age
-      label: participant age
-      hint: null
-      type: number
+      name: participant_dob
+      label: Participant Date of Birth
+      hint: Used to confirm the child is within the program's eligible age range.
+      type: date
       options: []
       required: true
     - id: 7
-      name: participant_email
-      label: participant email
-      hint: null
-      type: email
+      name: participant_address
+      label: Participant Street Address
+      hint: Home address of the registered child.
+      type: text
       options: []
       required: true
     - id: 8
-      name: participant_phone
-      label: participant phone
-      hint: null
+      name: participant_city
+      label: City
+      hint: The city portion of the participant's home address.
       type: text
       options: []
       required: true
     - id: 9
-      name: emergency_name
-      label: emergency contact name
-      hint: null
+      name: participant_state
+      label: State
+      hint: The state or province portion of the participant's home address.
       type: text
       options: []
       required: true
     - id: 10
-      name: emergency_phone
-      label: emergency contact phone
-      hint: null
+      name: participant_zip
+      label: ZIP or Postal Code
+      hint: The ZIP or postal code for the participant's home address.
       type: text
       options: []
       required: true
     - id: 11
-      name: emergency_email
-      label: emergency contact email
-      hint: null
-      type: email
+      name: emergency_name
+      label: Emergency Contact Name
+      hint: Someone we can reach immediately if the child is injured or unwell at the program.
+      type: text
       options: []
       required: true
     - id: 12
-      name: medical_notes
-      label: medical notes
-      hint: null
+      name: emergency_relationship
+      label: Emergency Contact Relationship
+      hint: How the emergency contact is related to the participant.
+      type: select_one
+      options:
+      - Mother
+      - Father
+      - Grandparent
+      - Sibling
+      - Other
+      required: true
+    - id: 13
+      name: emergency_phone
+      label: Emergency Contact Phone
+      hint: A working phone number for the emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: emergency_address
+      label: Emergency Contact Address
+      hint: Optional — useful if the emergency contact cannot be reached by phone.
       type: text
       options: []
       required: false
-    - id: 13
+    - id: 15
+      name: medical_conditions
+      label: Medical Conditions
+      hint: Check any conditions our coaches should be aware of, or "None" if there are none.
+      type: select_multiple
+      options:
+      - Asthma
+      - Diabetes
+      - Epilepsy
+      - Heart Condition
+      - None
+      - Other
+      required: false
+    - id: 16
       name: allergies
-      label: allergies
-      hint: null
+      label: Allergies
+      hint: Check any allergies staff should know about, or "None" if there are none.
       type: select_multiple
       options:
       - Food Allergy
       - Latex Allergy
-      - Shellfish Allergy
+      - Bee Sting Allergy
+      - None
+      - Other
       required: false
-    - id: 14
-      name: participant_dob
-      label: participant dob
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 15
-      name: emergency_address
-      label: emergency contact address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: participant_address
-      label: participant address
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 17
-      name: participant_city
-      label: participant city
-      hint: null
+      name: medical_notes
+      label: Medical Notes
+      hint: Anything else our coaches or staff should know to keep your child safe during the program.
       type: text
       options: []
-      required: true
+      required: false
     - id: 18
-      name: participant_state
-      label: participant state
-      hint: null
+      name: medication_info
+      label: Medication Information
+      hint: Optional — any medications your child carries or takes during program hours.
       type: text
       options: []
-      required: true
+      required: false
     - id: 19
-      name: participant_zip
-      label: participant zip
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: emergency_relationship
-      label: emergency contact relationship
-      hint: null
-      type: select_multiple
-      options:
-      - Brother
-      - Mother
-      - Father
-      required: true
-    - id: 21
-      name: participant_gender
-      label: participant gender
-      hint: null
+      name: hear_about_program
+      label: How Did You Hear About This Program?
+      hint: Optional — helps us understand which channels reach families.
       type: select_one
       options:
-      - Male
-      - Female
-      required: true
-    - id: 22
-      name: participant_race
-      label: participant race
-      hint: null
-      type: select_multiple
-      options:
-      - Asian
-      - Caucasian
-      - African American
-      required: true
-    - id: 23
-      name: participant_ethnicity
-      label: participant ethnicity
-      hint: null
-      type: select_multiple
-      options:
-      - American Indian/Alaska Native
-      - Asian
-      - Hispanic or Latino
-      required: true
-    - id: 24
-      name: participant_handedness
-      label: participant handedness
-      hint: null
-      type: select_multiple
-      options:
-      - Right-Handed
-      - Left-Handed
-      required: true
-    - id: 25
-      name: signature
-      label: participant signature
-      hint: null
+      - Word of mouth
+      - Social media
+      - School
+      - Golf club
+      - Other
+      required: false
+    - id: 20
+      name: guardian_signature
+      label: Parent or Guardian Signature
+      hint: Type your full name to confirm the information is accurate and to agree to the program waiver and rules.
       type: text
       options: []
       required: true

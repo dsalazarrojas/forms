@@ -1,14 +1,6 @@
->thinking
-This help guide is intended for end users to understand the purpose, completion process, and specifics of the Birthday Party Form.
-The form is designed to gather information about attendees' details for a birthday party, including birthday celebrant, party date and time, location, and other preferences.
-It's crucial to ensure that the information is accurate and comprehensive.
-This guide will provide a detailed explanation of each field to ensure that users fill out the form correctly.
-It is essential to review the form carefully before proceeding.
-</thinking>
-
 # Birthday Party Form - Help Guide
 ## Purpose
-The Birthday Party Form is designed to gather information about you and your guests for the birthday party. Please take a few minutes to review the form carefully to ensure that your responses are accurate and comprehensive.
+The Birthday Party Form collects RSVPs from guests invited to a birthday party so the host can plan seating, food, and activities with an accurate headcount. Invited guests use it to say whether they can attend, how many people are coming, and what the host should know about dietary needs, allergies, and other preferences. It gathers the guest's contact details, attendance response and party size, dietary and special requests, and final confirmation.
 
 ## How To Complete This Form
 To complete the form, follow these steps:
@@ -46,3 +38,9 @@ To complete the form, follow these steps:
 * **Special Message or Note for Birthday Person** (`special_occasion_note`, `text`, optional): Write a special message or note for the birthday person.
 * **I Confirm** (`confirmation_message`, `select_one`, required): Check "I Confirm" to confirm that the information provided is accurate.
 * **May We Contact You to Confirm** (`contact_permission`, `select_one`, optional): Select "Yes, Contact Me" to allow the party host to confirm your attendance.
+
+## Before publishing
+- Confirm the party date, time, and location shown in the "Party Details" section match the actual event before the invite goes out — guests plan around these fields, and a wrong date is the most common reason for broken RSVPs.
+- Decide how RSVP responses are delivered and who reviews them; if this is a shared link, note that guests' contact details and dietary/allergy information will be visible to the host, and only collect what the host actually needs.
+- The allergy field is safety-relevant: tell the host to confirm with the kitchen or venue that the stated allergies (peanuts, gluten, dairy, etc.) can actually be accommodated rather than treating the field as advisory only.
+- If you use this form for multiple parties or repeated invites, add a question or note to prevent duplicate submissions and make clear which event the RSVP applies to.

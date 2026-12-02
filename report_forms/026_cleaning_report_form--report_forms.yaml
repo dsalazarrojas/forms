@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_header_basics
       label: -- Report Information --
-      hint: null
+      hint: Start with when and where the service happened.
       type: note
       options: []
       required: false
@@ -55,14 +55,14 @@ inputSchema:
     - id: 8
       name: section_header_service
       label: -- Service Details --
-      hint: null
+      hint: What work was performed and where.
       type: note
       options: []
       required: false
     - id: 9
       name: service_type
       label: Type of Service Performed
-      hint: null
+      hint: Select the kind of cleaning done
       type: select_one
       options:
       - Regular Cleaning
@@ -100,14 +100,14 @@ inputSchema:
     - id: 12
       name: section_header_completion
       label: -- Work Completion --
-      hint: null
+      hint: How much of the planned work was finished.
       type: note
       options: []
       required: false
     - id: 13
       name: work_completed
       label: Was all planned work completed?
-      hint: null
+      hint: Select how much of the job was finished
       type: select_one
       options:
       - Yes, fully completed
@@ -132,54 +132,54 @@ inputSchema:
     - id: 16
       name: section_header_details
       label: -- Task Completion Details --
-      hint: null
+      hint: Confirm the status of each area.
       type: note
       options: []
       required: false
     - id: 17
       name: kitchen_completed
       label: Kitchen cleaning completed
-      hint: null
+      hint: Whether the kitchen was cleaned
       type: select_one
       options:
-      - 'True'
-      - Partial
-      - 'False'
+      - Completed
+      - Partially
+      - Not Completed
       - Not Applicable
       required: true
     - id: 18
       name: bathroom_completed
       label: Bathroom cleaning completed
-      hint: null
+      hint: Whether the bathrooms were cleaned
       type: select_one
       options:
-      - 'True'
-      - Partial
-      - 'False'
+      - Completed
+      - Partially
+      - Not Completed
       - Not Applicable
       required: true
     - id: 19
       name: floor_cleaning_completed
       label: Floor cleaning completed
-      hint: null
+      hint: Whether the floors were cleaned
       type: select_one
       options:
-      - 'True'
-      - Partial
-      - 'False'
+      - Completed
+      - Partially
+      - Not Completed
       - Not Applicable
       required: true
     - id: 20
       name: section_header_issues
       label: -- Issues and Problems --
-      hint: null
+      hint: Note anything that went wrong.
       type: note
       options: []
       required: false
     - id: 21
       name: any_issues
       label: Were there any issues during service?
-      hint: null
+      hint: Select whether any problems occurred
       type: select_one
       options:
       - No issues
@@ -196,10 +196,10 @@ inputSchema:
     - id: 23
       name: damage_reported
       label: Any damage to property reported?
-      hint: null
+      hint: Whether any damage to the property occurred
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes - Minor
       - Yes - Significant
       required: true
@@ -213,7 +213,7 @@ inputSchema:
     - id: 25
       name: section_header_quality
       label: -- Quality and Satisfaction --
-      hint: null
+      hint: Rate the work and the client's reaction.
       type: note
       options: []
       required: false
@@ -251,7 +251,7 @@ inputSchema:
     - id: 29
       name: section_header_supplies
       label: -- Supplies and Equipment --
-      hint: null
+      hint: Note what was used and anything needed.
       type: note
       options: []
       required: false
@@ -265,17 +265,17 @@ inputSchema:
     - id: 31
       name: equipment_issues
       label: Any equipment problems or needs?
-      hint: null
+      hint: Describe any equipment problems or needs
       type: text
       options: []
       required: false
     - id: 32
       name: follow_up_needed
       label: Follow-up cleaning needed?
-      hint: null
+      hint: Whether a follow-up visit is needed
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes - Minor
       - Yes - Major
       required: true

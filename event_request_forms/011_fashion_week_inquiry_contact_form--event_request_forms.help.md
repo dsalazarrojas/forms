@@ -1,36 +1,39 @@
-# fashion_week_inquiry_contact_form - Help Guide
+# Fashion Week Inquiry Contact Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information from users who have inquiries or requests related to the fashion week event. It is intended to help our team understand your needs and provide accurate information to assist with your query.
+This contact form lets attendees, designers, press, and partners send questions about a fashion week event — such as tickets, schedules, participation, or media access. The fashion week team uses the information collected (who is asking, which event, and what they need) to route each inquiry to the right team and respond. The form gathers contact details, the event being asked about, the type of inquiry, and any additional context.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill in the required fields with accurate and complete information.
-2. Review your submission before submitting to ensure all required fields are filled out.
-3. Submit the form to send your inquiry to our team.
+1. Enter your name and a working email address so the team can reply to you.
+2. Add a phone number only if you prefer to be contacted by phone.
+3. Enter the name and date of the fashion week event your inquiry is about.
+4. Select an Inquiry Type so your question reaches the right team (tickets, participation, press, or sponsorship).
+5. Describe your inquiry and add any extra details that will help the team answer accurately.
+6. Review and submit the form.
 
 ## Field-by-Field Explanation
-* **event_name** (`event_name`, text, required): Enter the name of the event you are inquiring about.
-* **event_date** (`event_date`, date, required): Enter the date of the event.
-* **event_time** (`event_time`, time, required): Enter the time of the event.
-* **contact_name** (`contact_name`, text, required): Enter your name as the contact person.
-* **contact_email** (`contact_email`, email, required): Enter your email address so we can contact you.
-* **contact_phone** (`contact_phone`, text, optional): Enter your phone number if you wish to be contacted by phone.
-* **event_description** (`event_description`, text, optional): Provide a brief description of the event if necessary.
-* **event_details** (`event_details`, text, optional): Provide any additional details about the event.
-* **fashion_week_inquiries_attachment** (`fashion_week_inquiries_attachment`, text, optional): Attach any relevant documents or images to your inquiry.
-* **fashion_week_inquiries_note** (`fashion_week_inquiries_note`, note, optional): Add any additional notes or comments to your inquiry.
-* **fashion_week_inquiries_select_one** (`fashion_week_inquiries_select_one`, select_one, optional): Select "Yes" if you have any specific requests or requirements for the event.
-* **fashion_week_inquiries_select_multiple** (`fashion_week_inquiries_select_multiple`, select_multiple, optional): Select "Yes" if you have any additional information or requests for the event.
-* **fashion_week_inquiries_date** (`fashion_week_inquiries_date`, date, optional): Enter the date you would like to attend the event.
-* **fashion_week_inquiries_time** (`fashion_week_inquiries_time`, time, optional): Enter the time you would like to attend the event.
-* **fashion_week_inquiries_email** (`fashion_week_inquiries_email`, email, optional): Enter an email address if you have any email-specific requests.
-* **fashion_week_inquiries_phone** (`fashion_week_inquiries_phone`, text, optional): Enter a phone number if you have any phone-specific requests.
-* **fashion_week_inquiries_attachment** (`fashion_week_inquiries_attachment`, text, optional): Attach any additional documents or images to your inquiry.
-* **fashion_week_inquiries_note** (`fashion_week_inquiries_note`, note, optional): Add any additional notes or comments to your inquiry.
-* **fashion_week_inquiries_text** (`fashion_week_inquiries_text`, text, optional): Provide any additional information about your inquiry.
-* **fashion_week_inquiries_text_2** (`fashion_week_inquiries_text_2`, text, optional): Provide any additional information about your second inquiry.
-* **fashion_week_inquiries_date_2** (`fashion_week_inquiries_date_2`, date, optional): Enter the date of your second inquiry.
-* **fashion_week_inquiries_time_2** (`fashion_week_inquiries_time_2`, time, optional): Enter the time of your second inquiry.
-* **fashion_week_inquiries_email_2** (`fashion_week_inquiries_email_2`, email, optional): Enter an email address for your second inquiry.
-* **fashion_week_inquiries_phone_2** (`fashion_week_inquiries_phone_2`, text, optional): Enter a phone number for your second inquiry.
+* **Contact Name** (`contact_name`, text, required): Your full name.
+* **Contact Email** (`contact_email`, email, required): Email address where the fashion week team can reply to your inquiry.
+* **Contact Phone** (`contact_phone`, text, optional): Phone number, if you prefer to be contacted by phone.
+* **Event Name** (`event_name`, text, required): Name of the fashion week event or show your inquiry is about.
+* **Event Date** (`event_date`, date, required): Date of the event you are asking about.
+* **Event Time** (`event_time`, time, optional): Time of the event, if relevant to your inquiry.
+* **Inquiry Type** (`inquiry_type`, select_one, optional): Select the topic of your inquiry — general question, tickets, participation or showcase, press and media, or sponsorship.
+* **Event Description** (`event_description`, text, optional): Describe your inquiry and the information you need from the team.
+* **Event Details** (`event_details`, text, optional): Add extra context, such as number of attendees or a specific request.
+
+Note that all fields with an asterisk (\*) mark are required fields.
+
+## Before publishing
+* Route submissions to the right team based on Inquiry Type (tickets, press, sponsorships) so responses are not delayed.
+* Publish an expected response time so inquirers know when to expect a reply.
+* Only collect the contact details you actually use, and state how the data is stored and who can see it.
+* Confirm that the Event Name and Event Date options match your published schedule so inquiries reference the correct shows.
+
+## Tips
+* Double-check your email address — that is how the team will reach you.
+* Mention the specific show or date in your inquiry so it can be answered faster.
+* Use the Inquiry Type list to help route your question to the most relevant team.
+* If your question is time-sensitive, say so in the Event Details field.

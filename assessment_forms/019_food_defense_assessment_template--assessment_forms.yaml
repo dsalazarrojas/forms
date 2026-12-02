@@ -4,193 +4,139 @@ inputSchema:
     title: Food Defense Assessment Template
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: facility_name
+      label: Facility name
+      hint: The facility or site covered by this assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: strengths
-      label: Food Defense Strengths
-      hint: null
+      name: assessor
+      label: Assessor name and role
+      hint: Who completed the assessment and what their role is.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: weaknesses
-      label: Food Defense Weaknesses
-      hint: null
-      type: text
+      name: assessment_date
+      label: Assessment date
+      hint: The date this assessment was completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: risk_factors
-      label: Risk Factors
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: control_points
-      label: Control Points
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: assessment_comments
-      label: Assessment Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: food_defense_program
-      label: Food Defense Program
-      hint: null
+      name: program_status
+      label: Current status of the food defense program
+      hint: Overall implementation status at this facility.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Active
+      - In development
+      - Not yet implemented
+      required: true
+    - id: 5
+      name: security_measures
+      label: Which facility security measures are in place?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Secured entry points
+      - Visitor sign-in and escort
+      - Surveillance cameras
+      - Locked storage for ingredients
+      - Personnel identification badges
+      - Restricted access to production areas
+      - Alarm or intrusion detection
+      - None of these
+      required: false
+    - id: 6
+      name: personnel_screening
+      label: Is background screening conducted for personnel with access to the food supply?
+      hint: Pick the option that best matches current practice.
+      type: select_one
+      options:
+      - Yes, for all relevant staff
+      - For some roles only
+      - Not currently
+      - Not applicable
+      required: false
+    - id: 7
+      name: monitoring_systems
+      label: Which monitoring systems are in place to detect tampering?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Tamper-evident packaging checks
+      - Logs and audits of storage access
+      - Routine line and storage inspections
+      - Video review procedures
+      - Seal checks on bulk shipments
+      - None currently
       required: false
     - id: 8
-      name: program_goals
-      label: Program Goals
-      hint: null
+      name: known_vulnerabilities
+      label: Known vulnerabilities identified
+      hint: Note specific points where intentional contamination could occur.
       type: text
       options: []
       required: false
     - id: 9
-      name: risk_assessment
-      label: Risk Assessment
-      hint: null
-      type: date
+      name: strengths
+      label: Current strengths
+      hint: What is already working well in the food defense program.
+      type: text
       options: []
       required: false
     - id: 10
-      name: next_steps
-      label: Next Steps
-      hint: null
+      name: weaknesses
+      label: Areas needing improvement
+      hint: Gaps or weaknesses the assessment revealed.
       type: text
       options: []
       required: false
     - id: 11
-      name: food_defense_practices
-      label: Food Defense Practices
-      hint: null
+      name: risk_factors
+      label: Risk factors relevant to this facility
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Large-scale ingredient storage
+      - Open or shared facilities
+      - High employee turnover
+      - Visitor or contractor traffic
+      - Prior contamination incidents
+      - Remote or unattended sites
+      - Other
       required: false
     - id: 12
-      name: assessment_frequency
-      label: Assessment Frequency
-      hint: null
-      type: time
+      name: action_plan
+      label: Action plan
+      hint: The specific steps to close the gaps identified, and who will do them.
+      type: text
       options: []
       required: false
     - id: 13
-      name: evaluation_form
-      label: Evaluation Form
-      hint: null
+      name: follow_up_frequency
+      label: How often should follow-up assessments occur?
+      hint: Choose the review cadence that fits the facility.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Monthly
+      - Quarterly
+      - Annually
+      - When a change occurs
       required: false
     - id: 14
-      name: assessment_comments
-      label: Assessment Comments
-      hint: null
-      type: note
+      name: next_review_date
+      label: Date of next assessment
+      hint: When this assessment should be repeated.
+      type: date
       options: []
       required: false
     - id: 15
-      name: food_defense_plan
-      label: Food Defense Plan
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: follow_up_comments
-      label: Follow Up Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: follow_up_frequency
-      label: Follow Up Frequency
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: food_defense_program_status
-      label: Food Defense Program Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Not Implemented
-      required: false
-    - id: 19
-      name: next_follow_up_frequency
-      label: Next Follow Up Frequency
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: assessment_date
-      label: Assessment Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: follow_up_date
-      label: Follow Up Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: follow_up_time
-      label: Follow Up Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: program_effectiveness
-      label: Program Effectiveness
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: assessment_frequency
-      label: Assessment Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: food_defense_practices
-      label: Food Defense Practices
-      hint: null
+      name: comments
+      label: Additional comments
+      hint: Anything else relevant to the assessment.
       type: text
       options: []
       required: false

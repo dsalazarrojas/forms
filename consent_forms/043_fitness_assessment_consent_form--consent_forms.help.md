@@ -1,24 +1,39 @@
-# fitness_assessment_consent_form - Help Guide
+# Fitness Assessment Consent Form - Help Guide
+
 ## Purpose
-This form is used to obtain informed consent from clients before undergoing a fitness assessment. It ensures the client has been informed about the risks and consequences of the assessment process.
+
+Trainers and gyms run baseline fitness assessments — resting measures, body composition, endurance, strength, and flexibility tests — before writing a training program. Because exercise testing pushes your body under observation, you sign this form first: it lists which assessments you will complete, flags health conditions the tester must know about, names who to call in an emergency, and states plainly that testing carries some physical risk. Signing confirms you understand what will happen and that you can stop any test at any time.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Review the form carefully and ensure you understand all the questions and fields.
-2. Answer all required fields accurately and truthfully.
-3. Sign and date the form, indicating your agreement to the terms and conditions outlined.
+1. Enter your name and phone number.
+2. Give us an emergency contact — name, relationship, and phone.
+3. Check every assessment you are agreeing to complete.
+4. Disclose known health conditions, injuries, and medications, or write "None."
+5. Answer the physician-clearance question honestly.
+6. Read the risk and stop-rights statements, confirm both, then add the assessor's details, sign, and date.
 
 ## Field-by-Field Explanation
-* **Client Informed Consent** (`client_informed_consent`, text, required): Please provide a written statement indicating that you have been informed about the risks and consequences of the fitness assessment process.
-* **Risks and Consequences** (`risks_and_consequences`, text, optional): This is an optional field for you to describe any risks or consequences you are aware of or concerned about related to the fitness assessment.
-* **Signature Date** (`signature_date`, date, required): Please enter the date you sign this form.
-* **Signature Time** (`signature_time`, time, required): Please enter the time you sign this form.
-* **Client Signature** (`client_signature`, note, required): This is a space for you to sign your name, indicating your agreement to the terms and conditions.
-* **Client Name** (`client_name`, text, required): Please provide your full name as it appears on your identification documents.
-* **Fitness Professional Name** (`fitness_professional_name`, text, required): Please provide the name of the fitness professional performing the assessment.
-* **Organization** (`organization`, text, required): Please provide the name of the organization providing the fitness assessment services.
-* **Contact Info** (`contact_info`, text, optional): This is an optional field for you to provide contact information for the organization or fitness professional.
-* **Client Phone** (`client_phone`, text, required): Please provide your phone number for contact purposes.
-* **Emergency Contact** (`emergency_contact`, select_one, required): Please select who your emergency contact is (spouse, parent, other).
-* **Emergency Contact Phone** (`emergency_contact_phone`, text, optional): Please provide the phone number of your emergency contact (if selected).
+
+* **Client Full Name** (required): Whose consent and results this record covers.
+* **Phone Number** (required): To confirm your appointment and follow up on results.
+* **Emergency Contact Name and Relationship** (required): The person we call if something happens during testing.
+* **Emergency Contact Phone** (required): The number for that person, answered during business and evening hours if possible.
+* **Assessments You Will Complete** (required): Each test you consent to — you may leave some unchecked and still do others.
+* **Known Health Conditions** (required): Heart or lung conditions, asthma, diabetes, recent injuries, pregnancy, and relevant medications all change how tests are run. Write "None" if none apply.
+* **Physician Clearance** (required): Some conditions require a doctor's written OK before vigorous testing; tell us where you stand.
+* **Risks Acknowledgment** (required): Confirms you understand possible effects such as muscle strain, dizziness, fatigue, and — rarely — more serious cardiac events during exertion.
+* **Right to Stop** (required): Confirms you know you may pause, stop, or decline any individual test at any moment without giving a reason.
+* **Fitness Professional Name** (required): Who is conducting the assessment and supervising the tests.
+* **Facility or Organization** (required): Where the assessment takes place and who holds this record.
+* **Assessment Date** (required): When the testing session is scheduled.
+* **Client Signature** (required): Typing your name signs this consent.
+* **Date Signed** (required): The date of signing; consents are refreshed periodically.
+
+## Before publishing
+
+- This form records informed consent for fitness testing; it is not medical clearance and does not replace pre-participation screening. Route higher-risk clients to their physician per recognized screening guidelines rather than letting the form clear them.
+- Do not present assessment results as medical diagnosis — they indicate fitness baselines only, and the surrounding copy should say so.
+- If any client is a minor, a parent or legal guardian must sign alongside the client.
+- Confirm how long signed consents are retained and set a re-consent interval (annually is common practice).
+- Have counsel review the risk wording against your jurisdiction and insurance requirements before publishing.

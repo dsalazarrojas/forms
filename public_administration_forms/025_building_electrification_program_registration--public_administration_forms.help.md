@@ -1,6 +1,6 @@
 # Building Electrification Program Registration - Help Guide
 ## Purpose
-This form helps the Building Electrification Program understand your building's needs and your interest in participating in the program. The information you provide will help us tailor our support and resources to your specific situation.
+This form lets property owners register their building for the Building Electrification Program. Homeowners, landlords, businesses, non-profits, and municipal building managers complete it so the program can understand each building's current systems and gauge interest in electrification. It collects contact details, property information, the building's existing heating and cooking systems, and preferences for incentives, financing, and contractor support. Submitting the form expresses interest only and does not guarantee eligibility for any incentive or rebate.
 
 ## How To Complete This Form
 
@@ -122,3 +122,9 @@ This form helps the Building Electrification Program understand your building's 
 * **Do you already have a contractor?**: This question helps us understand if you have already selected a contractor.
 * **Would you like contractor referrals?**: Please indicate if you would like contractor referrals or not.
 * **Additional information or questions**: This is a space for you to provide any additional information or questions you have.
+
+## Before publishing
+- Confirm the actual incentives, rebates, and support types offered by your program and update the option lists so the form does not promise support that is not available.
+- Review any applicable privacy rules before collecting owner contact details and property information, and state how the data will be used and stored.
+- Make clear on the form and in your responses that registration is not an application for funding and does not guarantee eligibility, so applicants are not misled about financial assistance.
+- Assign a staff member or mailbox to review submissions and set expectations for response times before the form goes live.

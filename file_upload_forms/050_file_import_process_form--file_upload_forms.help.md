@@ -1,51 +1,36 @@
-# file_import_process_form - Help Guide
+# File Import Process Form - Help Guide
+
 ## Purpose
-The `file_import_process_form` is designed to process and import files in a business or organizational setting. It allows users to upload files, confirm the import process, and update the status of the upload.
+
+The File Import Process Form requests that a data file be loaded into the organization's system, for example a batch of customer, product, or order records. It is filled out by the employee or analyst who prepared the data and needs it imported. The form captures the requester's contact details, what the file contains and its format, the preferred import date, and a confirmation that the file has been reviewed and approved.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. **Select a file to upload**:
-   In this section, you will select the file to be processed. This section is labeled "File Upload Form Section" and contains no specific instructions. Please upload a relevant file.
-
-2. **Confirm the file upload**:
-   Once you have selected a file, you will see the "Import File" section with two options: "Confirm" and "Cancel". Choose "Confirm" to finalize the upload.
-
-3. **Check the upload confirmation**:
-   After confirming the upload, you will be directed to the "Confirm Import" section. Here, you can select the relevant options to confirm the import process.
-
-4. **Update the status of the upload**:
-   This form also has several sections to update the status of the upload. These sections include "Upload Status Update", "Confirm Upload Status Update", "Upload Error Status Update", "Confirm Upload Error Status Update", "Confirm Upload Status Update", "Upload Status Update Reason", "Confirm Upload Error Status Update Reason", "Upload Status Update Message", "Confirm Upload Status Update Message", "Upload Status Update Description", "Confirm Upload Status Update Description", "Confirm Upload Status Update Note", "Upload Success Status Update Note", and "Confirm Upload Success Status Update Note". Each of these sections is used to provide a clear status update of the upload process. Please fill out the relevant sections as needed.
-
-5. **Submit the form**:
-   Once all necessary sections are filled out, click the "Submit" button to complete the form.
+1. Enter your name, email, and department if applicable.
+2. Select the import type and what the file contains.
+3. Give the exact file name and format, plus the approximate record count.
+4. Choose a preferred import date if timing matters, and add any notes about how the file was prepared.
+5. Confirm you have reviewed the file and that you understand the import will run as submitted.
 
 ## Field-by-Field Explanation
 
-* **File Upload Form Section** (`id: 1`): This section is where you select the file to be processed. Please upload a relevant file.
-* **Import File** (`id: 2`): This section is used to confirm the file upload. Choose "Confirm" to finalize the upload.
-* **Confirm Import** (`id: 3`): This section is used to select the relevant options to confirm the import process.
-* **Import File Date** (`id: 5`): This section is used to select the date for the import process.
-* **Confirm Import Date** (`id: 6`): This section is used to select the date for the confirmation of the import process.
-* **Confirm Import Time** (`id: 7`): This section is used to select the time for the confirmation of the import process.
-* **File Import Date and Time** (`id: 8`): This section provides a note for the date and time of the import process.
-* **Confirm Upload** (`id: 9`): This section is used to select the relevant option to confirm the upload process.
-* **Confirm Upload Confirmation** (`id: 10`): This section is used to select the option to confirm the upload confirmation.
-* **Upload Status Update** (`id: 11`): This section is used to provide a status update of the upload process.
-* **Confirm Upload Status Update** (`id: 12`): This section is used to provide a confirmation of the status update.
-* **Upload Error Status Update** (`id: 13`): This section is used to select the relevant option to update the status of the upload.
-* **Confirm Upload Error Status Update** (`id: 14`): This section is used to select the option to confirm the upload error status update.
-* **Confirm Upload Status Update** (`id: 15`): This section is used to provide a confirmation of the status update.
-* **Upload Status Update Reason** (`id: 16`): This section is used to provide a reason for the status update.
-* **Confirm Upload Error Status Update Reason** (`id: 17`): This section is used to select the option to confirm the upload error status update reason.
-* **Upload Status Update Message** (`id: 18`): This section is used to provide a message for the status update.
-* **Confirm Upload Status Update Message** (`id: 19`): This section is used to select the option to confirm the upload status update message.
-* **Upload Status Update Description** (`id: 20`): This section is used to provide a description for the status update.
-* **Confirm Upload Status Update Description** (`id: 21`): This section is used to select the option to confirm the upload status update description.
-* **Confirm Upload Status Update Note** (`id: 22`): This section is used to provide a note for the upload status update.
-* **Upload Success Status Update Note** (`id: 23`): This section is used to provide a note for the upload success status update.
-* **Confirm Upload Success Status Update Note** (`id: 24`): This section is used to select the option to confirm the upload success status update note.
-* **Form Submitted By** (`id: 25`): This section is used to select the person who submitted the form.
+* **Your Full Name** (required): Your first and last name.
+* **Email Address** (required): We'll use this email to confirm the import.
+* **Department or Team** (optional): Your team or department, if applicable.
+* **Import Type** (required): What kind of import this is (one-time, recurring, or a bulk data correction).
+* **What the File Contains** (required): Select the type of data in the file.
+* **File Name** (required): The exact name of the file to import, including its extension.
+* **File Format** (required): The format of the file being imported.
+* **Approximate Record Count** (optional): The rough number of rows or records in the file.
+* **Preferred Import Date** (optional): When you would like the import to run, if timing matters.
+* **Import Notes** (optional): Anything the team should know, such as how the file was prepared.
+* **File Reviewed** (required): Confirm you have reviewed the file before requesting the import.
+* **Import Acknowledgement** (required): Confirm you understand the import will run as submitted.
 
-This help guide is intended to be concrete, concise, and practical. It explains each field in the form, including its purpose and usage instructions. Please follow these instructions to complete the `file_import_process_form` form accurately and effectively.
+## Before Publishing
+
+- This form captures the file name and details, not the file itself, because it has no file-upload control. If you need the actual file, add an upload step to your pipeline or have submitters deliver the file by link or email and reference the file name here.
+- If an import can update or overwrite existing records, say so in the form instructions and make sure your import tooling has a review step and rollback plan before the import runs.
+- Uploaded data may be sensitive. Confirm the submission storage location has access controls and a retention policy, and only allow authorized staff to see submissions.
+- Check that the file formats and data categories listed here match what your import tool actually accepts.
+- Treat this form as a request, not an authorization: whoever receives a submission should verify the file and approve the import before it runs.

@@ -1,131 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: email_drafting_guide_form
+    title: Email Drafting Guide Form
     pages:
     - id: 1
       name: email_subject
-      label: email subject
-      hint: null
+      label: Email Subject
+      hint: Enter a clear, concise subject line (e.g., Q3 Budget Review Request)
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email_body
-      label: email body
-      hint: null
+      label: Email Body
+      hint: Draft the main message; include purpose, key details, and requested action
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: recipient_email
-      label: recipient email
-      hint: null
+      label: Recipient Email
+      hint: Enter the primary recipient's email address
       type: email
       options: []
       required: true
     - id: 4
       name: sender_email
-      label: sender email
-      hint: null
+      label: Sender Email
+      hint: Enter the email address the message will be sent from
       type: email
       options: []
       required: true
     - id: 5
       name: attachment
-      label: attachment
-      hint: attach an optional file to your email
+      label: Attachment Type
+      hint: Select the type of file to attach, if any
       type: select_one
       options:
-      - file
-      - video
-      - audio
-      - image
+      - File
+      - Image
+      - Video
+      - Audio
+      - None
       required: false
     - id: 6
       name: priority
-      label: priority
-      hint: select multiple priority levels
-      type: select_multiple
+      label: Email Priority
+      hint: Select the urgency level for this email
+      type: select_one
       options:
-      - low
-      - medium
-      - high
+      - Low
+      - Medium
+      - High
       required: false
     - id: 7
       name: due_date
-      label: due date
-      hint: null
+      label: Due Date
+      hint: Select the date by which a reply or action is needed
       type: date
       options: []
-      required: true
+      required: false
     - id: 8
       name: time_available
-      label: time available
-      hint: null
+      label: Time Available
+      hint: Enter the time window you are available for follow-up (optional)
       type: time
       options: []
       required: false
     - id: 9
       name: sender_name
-      label: sender name
-      hint: null
+      label: Sender Name
+      hint: Enter your full name as it should appear in the signature
       type: text
       options: []
       required: false
     - id: 10
       name: recipient_name
-      label: recipient name
-      hint: null
+      label: Recipient Name
+      hint: Enter the recipient's full name for the greeting line
       type: text
       options: []
       required: false
     - id: 11
       name: sender_company
-      label: sender company
-      hint: null
+      label: Sender Company
+      hint: Enter your organization name (optional)
       type: text
       options: []
       required: false
     - id: 12
       name: recipient_company
-      label: recipient company
-      hint: null
+      label: Recipient Company
+      hint: Enter the recipient's organization name (optional)
       type: text
       options: []
       required: false
     - id: 13
       name: sender_department
-      label: sender department
-      hint: null
+      label: Sender Department
+      hint: Enter your department or team (optional)
       type: text
       options: []
       required: false
     - id: 14
       name: recipient_department
-      label: recipient department
-      hint: null
+      label: Recipient Department
+      hint: Enter the recipient's department, if known
       type: text
       options: []
       required: false
     - id: 15
       name: sender_location
-      label: sender location
-      hint: null
+      label: Sender Location
+      hint: Enter your office or city (optional)
       type: text
       options: []
       required: false
     - id: 16
       name: recipient_location
-      label: recipient location
-      hint: null
+      label: Recipient Location
+      hint: Enter the recipient's office or city (optional)
       type: text
       options: []
       required: false
     - id: 17
       name: sender_phone
-      label: sender phone
-      hint: null
+      label: Sender Phone
+      hint: Enter your contact phone number for follow-up
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: recipient_phone
+      label: Recipient Phone
+      hint: Enter the recipient's phone number, if known (optional)
       type: text
       options: []
       required: false

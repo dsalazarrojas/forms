@@ -1,45 +1,36 @@
-# health_check_up_appointment_form - Help Guide
+# Health Check-Up Appointment Request — Help Guide
+
 ## Purpose
-The health check up appointment form is used for scheduling and confirming appointments with a healthcare provider, taking into account various aspects of the appointment such as doctor preferences, time slots, and status updates.
 
-## How To Complete This Form
-To complete this form, please follow the following steps:
+This form lets patients request a routine health check-up, annual physical, or follow-up visit with a clinic or primary-care practice. It is used by patients or caregivers booking for a dependent and collects the minimum contact and scheduling information needed to confirm a visit, along with visit type and any special needs. The request is not a confirmed appointment until the clinic responds.
 
-* Fill in your personal details such as First Name, Last Name, Date of Birth, Email, and Phone.
-* Select your preferred Doctor's Name, Medical Record Number, and Medical Condition.
-* Choose your preferred Time of Last Checkup and Date of Last Checkup.
-* Select your preferred Doctor for the appointment (if applicable).
-* Choose your preferred Time and Date for the appointment.
-* Select your preferred Medical Specialty and Appointment Type.
-* Update the appointment status as required.
-* Add any additional notes if needed.
+## How to Complete This Form
+
+1. Enter your full name, date of birth, email, and phone so the clinic can identify you and send a confirmation.
+2. Choose your preferred date and a time slot, then select the visit type and specialty if you have a preference.
+3. Add an optional reason for the visit, insurance note, and any accessibility or language needs, then acknowledge that the appointment requires confirmation.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`1`, `text`, required/optional): Please enter your first name as it appears on your identification documents.
-* **Last Name** (`2`, `text`, required/optional): Please enter your last name as it appears on your identification documents.
-* **Date of Birth** (`3`, `date`, required/optional): Please enter your date of birth in the format MM/DD/YYYY.
-* **Email** (`4`, `email`, required/optional): Please enter your valid email address.
-* **Phone** (`5`, `text`, required/optional): Please enter your contact phone number.
-* **Doctor's Name** (`6`, `text`, required/optional): Please select the doctor you prefer to see.
-* **Medical Record Number** (`7`, `text`, required/optional): If applicable, please enter your medical record number.
-* **Date of Last Checkup** (`8`, `date`, required/optional): Please enter the date of your last checkup.
-* **Time of Last Checkup** (`9`, `time`, required/optional): Please enter the time of your last checkup.
-* **Medical Condition** (`10`, `text`, required/optional): Please describe your current medical condition.
-* **Preferred Doctor** (`11`, `select_one`, required/optional): Select your preferred doctor.
-* **Preferred Time** (`12`, `select_multiple`, required/optional): Select your preferred time for the appointment.
-* **Preferred Date** (`13`, `select_multiple`, required/optional): Select your preferred date for the appointment.
-* **Medical Specialty** (`14`, `select_one`, required/optional): Select the medical specialty you require.
-* **Appointment Type** (`15`, `select_multiple`, required/optional): Select the type of appointment you prefer.
-* **Appointment Status** (`16`, `select_one`, required/optional): Update the appointment status as required.
-* **Notes** (`17`, `note`, required/optional): Add any additional notes about your appointment.
-* **Assigned Doctor** (`18`, `select_one`, required/optional): If applicable, select the doctor assigned to you.
-* **Confirm Doctor** (`19`, `select_one`, required/optional): Select the doctor who confirmed your appointment.
-* **Confirm Date** (`20`, `select_multiple`, required/optional): Select the confirmed date of the appointment.
-* **Confirm Time** (`21`, `select_multiple`, required/optional): Select the confirmed time of the appointment.
-* **Confirm Status** (`22`, `select_multiple`, required/optional): Select the confirm status of the appointment.
-* **Confirm Reason** (`23`, `text`, required/optional): Provide a reason for any confirm status changes.
-* **Confirm Notes** (`24`, `note`, required/optional): Add any additional confirm notes.
-* **Confirm Appointment** (`25`, `select_one`, required/optional): Confirm or reject the appointment as required.
+* **First Name / Last Name** (required): Legal name for the patient record.
+* **Date of Birth** (required): Used only to match or create the correct patient record.
+* **Email Address / Phone Number** (required): Where the clinic will send or call to confirm, reschedule, or cancel.
+* **Preferred Date** (required): First-choice date for the check-up.
+* **Preferred Time** (optional): Time window that works best; choose "Flexible" if any time that day is acceptable.
+* **Visit Type** (required): Annual check-up, follow-up, new patient, or other — helps staff allocate the right appointment length.
+* **Specialty or Department Requested** (optional): Choose primary care or a specialty; leave as general check-up if unsure.
+* **Preferred Clinician** (optional): Name one clinician if desired; otherwise the next available clinician will be assigned.
+* **Reason for Visit** (optional): Brief, non-urgent description — this helps the clinic prepare but is not a triage tool.
+* **Insurance or Payment Method** (optional): Helps front-desk verify coverage in advance.
+* **Accessibility or Language Needs** (optional): Interpreter, mobility, or other accommodations.
+* **I understand this is a request** (required): Confirmation that you know the time is not guaranteed until the clinic replies.
 
-This form is designed to be flexible, so please feel free to adjust the fields according to your needs.
+## Before Publishing
+
+This is an appointment-request flow, not a medical triage or emergency tool. Do not collect full medical history, medical record numbers, detailed conditions, or urgency flags that would imply clinical review of the submission. Add a visible notice directing urgent or emergency concerns to call the clinic or emergency services, and ensure contact details and availability are accurate so a request is never mistaken for a confirmed visit. Store personal and health-related responses securely under your clinic's privacy policy (and HIPAA or equivalent, where applicable) and do not imply that submitting the form establishes a clinician-patient relationship or guarantees a specific clinician or time.
+
+## Tips
+
+* If fasting labs are likely, request a morning slot and ask the clinic for preparation instructions when they confirm.
+* Use "Reason for Visit" for a short summary; save detailed history for the in-person intake.
+* Double-check your email and phone — confirmations go only to what you enter here.

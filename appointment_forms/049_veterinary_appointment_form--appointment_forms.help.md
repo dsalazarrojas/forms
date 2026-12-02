@@ -1,63 +1,27 @@
-# veterinary_appointment_form - Help Guide
+# Veterinary Appointment Booking Form
+
 ## Purpose
-The veterinary_appointment_form is used to schedule appointments with a veterinarian. Please fill out this form to provide necessary information for the appointment.
 
-## How To Complete This Form
-1. Fill out the form completely, including all required fields.
-2. Enter accurate and up-to-date information to ensure a successful appointment.
+This form is for pet owners to request an appointment at a veterinary clinic. The owner provides their pet's basic details, their own contact information, the reason for the visit, and a preferred date and time. The clinic staff use this to book a suitable slot, confirm the appointment, and prepare the vet for what the visit involves.
 
-## Field-by-Field Explanation
-* **Pet Information** (`pet_info`, text, required):
-	+ Enter the pet's name, age, and any relevant medical history.
-* **Appointment Date** (`appointment_date`, date, required):
-	+ Enter the date of the appointment.
-* **Appointment Time** (`appointment_time`, time, required):
-	+ Enter the time of the appointment.
-* **Reason for Visit** (`reason_for_visit`, text, required):
-	+ Describe the reason for the appointment.
-* **Veterinarian** (`veterinator`, select_one, required):
-	+ Select "Yes" if the owner is available for the appointment.
-* **Pet Type** (`pet_type`, select_one, required):
-	+ Select "Yes" if the pet is of the type that requires a specific procedure.
-* **Owner Name** (`owner_name`, text, required):
-	+ Enter the owner's name.
-* **Contact Information** (`contact_info`, text, required):
-	+ Enter the owner's contact information.
-* **Special Requests** (`special_requests`, text, required):
-	+ Enter any special requests or instructions for the appointment.
-* **Additional Notes** (`additional_notes`, note, required):
-	+ Enter any additional comments or information.
-* **Payment Method** (`payment_method`, select_one, required):
-	+ Select "Yes" if the payment method is available.
-* **Estimated Time** (`estimated_time`, number, required):
-	+ Enter the estimated time for the appointment.
-* **Payment Status** (`payment_status`, select_one, required):
-	+ Select "Active" if the payment is active.
-* **Payment Date** (`payment_date`, date, required):
-	+ Enter the date of the payment.
-* **Payment Method Details** (`payment_method_details`, text, required):
-	+ Enter details about the payment method.
-* **Payment Amount** (`payment_amount`, number, required):
-	+ Enter the payment amount.
-* **Payment Notes** (`payment_notes`, text, required):
-	+ Enter any payment notes.
-* **Schedule** (`schedule`, select_multiple, required):
-	+ Select "Yes" if the appointment is scheduled.
-* **Notes** (`notes`, text, required):
-	+ Enter any additional comments or information.
-* **Client Signature** (`client_signature`, text, required):
-	+ Enter the client's signature.
-* **Staff Signature** (`staff_signature`, text, required):
-	+ Enter the staff signature.
-* **Confirm Appointment** (`confirm_appointment`, select_one, required):
-	+ Select "Yes" if the appointment is confirmed.
-* **Reschedule Request** (`reschedule_request`, select_one, required):
-	+ Select "Yes" if a reschedule request is needed.
-* **Cancel Request** (`cancel_request`, select_one, required):
-	+ Select "Yes" if a cancel request is needed.
-* **Payment Amount** (`payment_amount`, number, required):
-	+ Enter the payment amount.
-* **Additional Fields** (`additional_fields`, select_multiple, required):
-	+ Select "Yes" if there are additional fields to be filled out.
+## Field guide
 
-Please make sure to review the form carefully and provide accurate information to ensure a successful appointment.
+- **Pet Name** — Your pet's name so the clinic can pull up the right record.
+- **Pet Type** — Select Dog, Cat, Bird, or Other so the clinic can assign the right care team.
+- **Breed** — The breed, if you know it, which can be relevant to the exam.
+- **Pet Age** — Your pet's age in years, if you know it.
+- **Owner Name** — The name of the adult responsible for the appointment.
+- **Owner Phone** — The best number for the clinic to reach you about scheduling or changes.
+- **Owner Email** — Where appointment confirmations and reminders are sent.
+- **Reason for Visit** — Whether this is a routine checkup, a vaccine, or a specific concern, so the vet can schedule the right visit length. If the reason is urgent, call the clinic instead of relying on this form.
+- **Appointment Date** — Your preferred date; the clinic confirms the actual slot.
+- **Appointment Time** — Your preferred time of day.
+- **Preferred Veterinarian** — A specific doctor if you have one, or "First available vet."
+- **Special Requests** — Mobility help, anxiety handling, or any other needs the staff should know.
+- **Additional Notes** — Anything else the vet should know before the visit.
+
+## Before publishing
+
+- State that submitting this form requests an appointment but doesn't guarantee the exact time; the clinic confirms by email or phone. If a request requires immediate care, direct the client to call, because a form submission is not an emergency channel.
+- Collect owner contact and animal condition information, and tell clients how you will store their personal data and whether you share it with a referral or lab partner. Confirm this aligns with the consent your clinic uses for treatment of an animal.
+- If the clinic took a pet's photos, describe in the help text what is and isn't photographed and who can see it, and keep the collection limited to what the care workflow needs.

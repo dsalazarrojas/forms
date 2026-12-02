@@ -4,78 +4,120 @@ inputSchema:
     title: Production Process Work Order
     pages:
     - id: 1
-      name: production_process_work_order
-      label: Production Process Work Order
-      hint: null
+      name: work_order_intro
+      label: About This Work Order
+      hint: This work order documents a production run so the team knows what to produce, when, and how. Complete it before the run starts and update the status as the run progresses.
       type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: production_process_work_order_production_type
-      label: Production Type
-      hint: null
-      type: select_one
-      options:
-      - Type 1
-      - Type 2
-      required: false
-    - id: 3
-      name: production_process_work_order_production_status
-      label: Production Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 4
-      name: production_process_work_order_production_start_date
-      label: Production Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: production_process_work_order_production_end_date
-      label: Production End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: production_process_work_order_assigned_to
-      label: Assigned To
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: production_process_work_order_priority
-      label: Priority
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      required: false
-    - id: 8
-      name: production_process_work_order_comments
-      label: Comments
-      hint: null
+      name: work_order_number
+      label: Work Order Number
+      hint: The tracking number for this job, if your facility assigns one
       type: text
+      options: []
+      required: true
+    - id: 3
+      name: product_name
+      label: Product Name
+      hint: The product or item to be produced
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: production_type
+      label: Production Type
+      hint: Select whether this is an initial run, a repeat order, a pilot, or a custom job
+      type: select_one
+      options:
+      - Initial production run
+      - Repeat order
+      - Pilot run
+      - Custom or one-off job
+      required: true
+    - id: 5
+      name: production_quantity
+      label: Production Quantity
+      hint: The number of units to produce
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: priority
+      label: Priority
+      hint: How urgent this job is relative to other work
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Urgent
+      required: true
+    - id: 7
+      name: production_status
+      label: Production Status
+      hint: The current state of the run
+      type: select_one
+      options:
+      - Not started
+      - In progress
+      - On hold
+      - Completed
+      - Cancelled
+      required: true
+    - id: 8
+      name: production_start_date
+      label: Production Start Date
+      hint: The planned date the run begins
+      type: date
       options: []
       required: true
     - id: 9
-      name: production_process_work_order_production_process_details
-      label: Production Process Details
-      hint: null
+      name: production_end_date
+      label: Production End Date
+      hint: Optional. The planned date the run finishes
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: scheduled_start_time
+      label: Scheduled Start Time
+      hint: Optional. Start time if it differs from the normal shift
+      type: time
+      options: []
+      required: false
+    - id: 11
+      name: assigned_to
+      label: Assigned To
+      hint: The operator or team responsible for the run
       type: text
       options: []
       required: true
-    - id: 10
-      name: production_process_work_order_production_start_time
-      label: Production Start Time
-      hint: Optional
-      type: time
+    - id: 12
+      name: materials_needed
+      label: Materials Needed
+      hint: Optional. List the materials and quantities required
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: process_details
+      label: Process Details
+      hint: Step-by-step instructions or specifications for the run
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: quality_checks
+      label: Quality Checks
+      hint: Optional. Required inspections, tolerances, or quality specifications
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: comments
+      label: Comments
+      hint: Optional. Anything else the operator should know
+      type: text
       options: []
       required: false

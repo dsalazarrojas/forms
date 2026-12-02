@@ -1,33 +1,59 @@
-# treasury_system_enhancement_survey - Help Guide
+# Treasury System Enhancement Survey - Help Guide
+
 ## Purpose
-This form is designed to gather feedback and suggestions from users on how to enhance the treasury system.
+
+This internal survey gathers user input to shape the next round of enhancements to the company's treasury management system. It is completed by anyone who uses the system — treasury analysts, accountants, finance operations staff — or by those who avoid it because of its pain points. Responses identify how often the system is used, overall satisfaction, which functional areas need work, and specific tasks that are slow or error-prone. The systems team turns the results into a prioritized enhancement roadmap.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
 
-1. Start by reading the introduction page, which provides a brief overview of the purpose and context of the form.
-2. Answer the questions on the following pages, which will guide you through the areas where the treasury system can be improved.
-3. For each question, select the best answer from the options provided or type in your comments and feedback.
-4. Fill out your name and email address in the required fields.
-5. If you're not sure about any of the questions, please answer "No" and provide a brief explanation in the comments section.
+1. Read the introduction note.
+2. Tell us how often you use the treasury system (required).
+3. Rate your overall satisfaction on the five-point scale (required).
+4. Select every area that needs improvement — payment processing, reconciliation, forecasting, interface, approvals, integrations, mobile access, or reporting (required).
+5. Describe specific pain points in your own words; concrete examples carry the most weight in planning.
+6. Add your name, department, and work email so we can follow up.
+7. Let us know if you would join a short working session to walk through your feedback.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (`Introduction`, note, required: false): This page provides a brief overview of the form and its purpose.
-* **systemUsage** (`systemUsage`, select_one, required: true): Please select whether you use the treasury system:
-	+ 'Yes': I regularly use the system.
-	+ 'No': I do not use the system or only occasionally.
-* **Satisfaction** (`Satisfaction`, select_multiple, required: true): Please select your level of satisfaction with the treasury system:
-	+ Satisfied: The system meets my needs.
-	+ Dissatisfied: The system does not meet my needs.
-* **improvement_areas** (`improvementAreas`, select_multiple, required: true): Please select areas where you think the treasury system can be improved:
-	+ 'Yes': This area needs improvement.
-	+ 'No': This area is satisfactory.
-* **Comments** (`Comments`, text, required: false): If you have any additional comments or feedback, please type them in this field.
-* **name** (`name`, text, required: true): Please enter your name.
-* **department** (`department`, text, required: false): If you're completing this form on behalf of your department, please enter the department name.
-* **email** (`email`, email, required: true): Please enter your email address.
-* **phone** (`phone`, text, required: false): If you'd like to be contacted for further discussion, please enter your phone number.
-* **assigned_to** (`assignedTo`, select_one, required: true): Please select whether you've been assigned to someone for this form:
-	+ 'Yes': I'm the assigned person.
-	+ 'No': I'm not the assigned person.
+### 1. **About This Survey** (note)
+* Explains that answers directly influence the enhancement roadmap.
+
+### 2. **Treasury System Usage** (required, select one)
+* How often you use the system: daily, weekly, monthly or less, or never.
+
+### 3. **Overall Satisfaction** (required, select one)
+* Five-point scale from very satisfied to very dissatisfied.
+
+### 4. **Areas Needing Improvement** (required, select all that apply)
+* The functional areas needing work, from payment speed to reporting and exports.
+
+### 5. **Detailed Feedback** (optional)
+* Specific slow, confusing, or error-prone tasks and what better would look like.
+
+### 6. **Your Name** (required)
+* So we can follow up on specific feedback.
+
+### 7. **Department or Team** (optional)
+* Your team, e.g. treasury, accounting, finance operations.
+
+### 8. **Work Email** (required)
+* Used for enhancement updates and clarifying your feedback.
+
+### 9. **Phone Number** (optional)
+* If you prefer discussing feedback by phone.
+
+### 10. **Willing to Join a Follow-Up Session?** (select one)
+* Whether the systems team may invite you to a working session about your feedback.
+
+## Tips
+
+* "Never used it" is a valuable answer — if you avoid the system, the improvement areas question is especially important.
+* In detailed feedback, name the exact screen or task ("reconciling the operating account takes 40 clicks") rather than general frustration.
+* Select multiple improvement areas freely; frequency analysis across respondents drives the roadmap order.
+
+## Before Publishing
+
+* Do not enter confidential financial figures, account numbers, or counterparty names in the comments field — this survey routes to the systems team, not through secure financial channels.
+* Collecting this feedback does not commit the systems team to any delivery date; share the resulting roadmap separately so expectations stay realistic.
+* Send the invitation to both power users and occasional users — enhancement plans built only from daily users' input systematically miss the friction that keeps occasional users away.

@@ -4,213 +4,109 @@ inputSchema:
     title: Treasury Record Export Request Form
     pages:
     - id: 1
-      name: purpose
-      label: What is the purpose of this request?
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name so the treasury team knows who submitted the request.
       type: text
       options: []
       required: true
     - id: 2
+      name: purpose
+      label: What is the purpose of this request?
+      hint: Explain why you need the records, for example a monthly reconciliation, an audit, or a budget review.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: record_type
       label: What type of record do you need to export?
-      hint: null
+      hint: Select the kind of treasury record you need, such as the general ledger or transaction history.
       type: select_one
       options:
       - General Ledger
       - Account Balance
       - Transaction History
       required: true
-    - id: 3
-      name: start_date
-      label: Start date
-      hint: null
-      type: date
-      options: []
-      required: true
     - id: 4
-      name: end_date
-      label: End date
-      hint: null
+      name: start_date
+      label: Start Date
+      hint: Select the first date covered by the export. Leave empty if you are using a preset date range.
       type: date
       options: []
-      required: true
+      required: false
     - id: 5
-      name: date_range
-      label: Date range
-      hint: null
-      type: select_multiple
-      options:
-      - Last 7 days
-      - Last 30 days
-      - Last 90 days
+      name: end_date
+      label: End Date
+      hint: Select the last date covered by the export. It should be on or after the start date.
+      type: date
+      options: []
       required: false
     - id: 6
+      name: date_range
+      label: Preset Date Range
+      hint: Instead of custom dates, you can pick a preset window. This takes priority over start and end dates if both are filled in.
+      type: select_one
+      options:
+      - Last 7 Days
+      - Last 30 Days
+      - Last 90 Days
+      - Custom Range
+      required: false
+    - id: 7
       name: output_format
-      label: Output format
-      hint: null
+      label: Output Format
+      hint: Choose the format you need the exported records in. Excel and CSV work well for analysis; PDF suits printed reports.
       type: select_one
       options:
       - Excel
       - CSV
       - PDF
       required: true
-    - id: 7
-      name: review_status
-      label: Has review status been assigned?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
     - id: 8
-      name: review_date
-      label: Review date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: review_time
-      label: Review time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: notes
-      label: Additional notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
       name: email_address
-      label: Email address
-      hint: null
+      label: Delivery Email
+      hint: Enter the email address where the exported file should be sent.
       type: email
       options: []
       required: true
-    - id: 12
+    - id: 9
       name: phone_number
-      label: Phone number
-      hint: null
+      label: Phone Number
+      hint: Optional. A contact number in case the treasury team has questions about your request.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: assigned_department
+      label: Reviewing Department
+      hint: Select which department should review and fulfill this request.
+      type: select_one
+      options:
+      - Finance
+      - Audit
+      - Operations
+      required: true
+    - id: 11
+      name: review_status
+      label: Review Status
+      hint: Leave this at "Pending" unless you are a reviewer updating the request after review.
+      type: select_one
+      options:
+      - Pending
+      - Approved
+      - Rejected
+      required: false
+    - id: 12
+      name: review_comments
+      label: Review Comments
+      hint: Optional. Notes from the reviewer about the decision or any changes to the export.
       type: text
       options: []
       required: false
     - id: 13
-      name: review_comment
-      label: Review comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: review_status
-      label: Review status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Rejected
-      - In Progress
-      required: false
-    - id: 15
-      name: review_type
-      label: Review type
-      hint: null
-      type: select_multiple
-      options:
-      - Internal
-      - External
-      - Both
-      required: false
-    - id: 16
-      name: export_date
-      label: Export date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: export_time
-      label: Export time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: export_file
-      label: Export file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: assigned_tool
-      label: Assigned to
-      hint: null
-      type: select_one
-      options:
-      - Chatjimmy
-      - ChatJimmy
-      - Default
-      required: true
-    - id: 20
-      name: review_by
-      label: Reviewed by
-      hint: null
-      type: select_one
-      options:
-      - Finance
-      - Audit
-      - Operations
-      required: true
-    - id: 21
-      name: review_by
-      label: Reviewed by
-      hint: null
-      type: select_one
-      options:
-      - Finance
-      - Audit
-      - Operations
-      required: true
-    - id: 22
-      name: review_comments
-      label: Review comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: review_comment
-      label: Review comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: export_status
-      label: Export status
-      hint: null
-      type: select_one
-      options:
-      - Exported
-      - Not Exported
-      - Pending
-      required: true
-    - id: 25
-      name: export_file_name
-      label: Export file name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: export_path
-      label: Export path
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Add anything else that helps the treasury team, such as file naming preferences or a deadline.
+      type: note
       options: []
       required: false

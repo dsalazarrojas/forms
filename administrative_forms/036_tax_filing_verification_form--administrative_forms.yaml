@@ -1,131 +1,166 @@
 inputSchema:
   type: object
   properties:
-    title: tax_filing_verification_form
+    title: Tax Filing Verification Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Info
-      hint: null
-      type: text
+      name: client_information
+      label: Client Information
+      hint: Start with the client's details so the filing can be identified.
+      type: note
       options: []
       required: false
     - id: 2
       name: client_name
-      label: client_name
-      hint: null
+      label: Client Full Name
+      hint: Enter the client's name as shown on their tax return.
       type: text
       options: []
       required: true
     - id: 3
-      name: tax_year
-      label: tax_year
-      hint: null
-      type: number
+      name: client_email
+      label: Email Address
+      hint: Enter the client's email address for correspondence.
+      type: email
       options: []
       required: true
     - id: 4
-      name: tax_return_status
-      label: tax_return_status
-      hint: null
-      type: select_one
-      options:
-      - pending
-      - submitted
-      - received
-      - rejected
+      name: client_phone
+      label: Phone Number
+      hint: Enter a phone number where the client can be reached.
+      type: text
+      options: []
       required: false
     - id: 5
       name: client_address
-      label: client_address
-      hint: null
+      label: Mailing Address
+      hint: Enter the client's mailing address as shown on their return.
       type: text
       options: []
       required: true
     - id: 6
-      name: tax_return_documents
-      label: tax_return_documents
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: client_phone
-      label: client_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: client_email
-      label: client_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: tax_submission_date
-      label: tax_submission_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: tax_return_amount
-      label: tax_return_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: tax_return_filing_fee
-      label: tax_return_filing_fee
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 12
-      name: tax_return_filing_date
-      label: tax_return_filing_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: tax_submission_status
-      label: tax_submission_status
-      hint: null
-      type: select_multiple
-      options:
-      - pending
-      - submitted
-      - received
-      - rejected
-      required: false
-    - id: 14
-      name: note
-      label: note
-      hint: null
+      name: filing_details
+      label: Filing Details
+      hint: Record the tax year, filing status, and where the return stands.
       type: note
       options: []
       required: false
-    - id: 15
-      name: additional_documents
-      label: additional_documents
-      hint: null
+    - id: 7
+      name: tax_year
+      label: Tax Year
+      hint: Enter the tax year this filing is for.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: filing_status
+      label: Filing Status
+      hint: Select the client's filing status for the year.
+      type: select_one
+      options:
+      - Single
+      - Married Filing Jointly
+      - Married Filing Separately
+      - Head of Household
+      - Qualifying Widow(er)
+      required: true
+    - id: 9
+      name: return_status
+      label: Return Status
+      hint: Select where the return currently stands in your workflow.
+      type: select_one
+      options:
+      - Not Started
+      - In Progress
+      - Ready for Review
+      - Submitted
+      - Accepted
+      - Rejected
+      - Needs Corrections
+      required: true
+    - id: 10
+      name: submission_date
+      label: Submission Date
+      hint: Enter the date the return was submitted, if it has been.
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: refund_amount
+      label: Expected Refund Amount
+      hint: Enter the expected refund amount if known; leave blank if the client owes.
+      type: number
+      options: []
+      required: false
+    - id: 12
+      name: document_verification
+      label: Document Verification
+      hint: Confirm which documents you have received and which are still missing.
+      type: note
+      options: []
+      required: false
+    - id: 13
+      name: documents_received
+      label: Documents Received
+      hint: Select all documents you have received from the client so far.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - W-2
+      - 1099 Forms
+      - Prior Year Return
+      - Bank Statements
+      - Mortgage Interest Statement
+      - Business Records
+      - Other
+      required: true
+    - id: 14
+      name: documents_missing
+      label: Documents Still Missing
+      hint: Select any required documents that have not been provided yet.
+      type: select_multiple
+      options:
+      - W-2
+      - 1099 Forms
+      - Prior Year Return
+      - Bank Statements
+      - Mortgage Interest Statement
+      - Business Records
+      - Other
+      required: false
+    - id: 15
+      name: verification_notes
+      label: Verification Notes
+      hint: Add notes about the documents received or any discrepancies found.
+      type: textarea
+      options: []
       required: false
     - id: 16
-      name: tax_return_documents
-      label: tax_return_documents
-      hint: null
-      type: select_multiple
+      name: processing
+      label: Processing
+      hint: Record the fee and any internal follow-up needed.
+      type: note
+      options: []
+      required: false
+    - id: 17
+      name: filing_fee
+      label: Filing Fee
+      hint: Enter the fee charged for preparing and filing this return.
+      type: number
+      options: []
+      required: true
+    - id: 18
+      name: fee_paid
+      label: Fee Paid
+      hint: Has the client paid the filing fee?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 19
+      name: internal_notes
+      label: Internal Notes
+      hint: Add notes for the preparation team; keep client-facing information out of this field.
+      type: textarea
+      options: []
       required: false

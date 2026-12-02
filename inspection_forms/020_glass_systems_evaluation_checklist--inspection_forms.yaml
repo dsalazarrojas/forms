@@ -15,30 +15,126 @@ inputSchema:
     title: Glass Systems Evaluation Checklist
     pages:
     - id: 1
-      name: glass_systems_condition
-      label: Glass Systems Condition
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the name of the person performing the inspection.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: hardware_performance
-      label: Hardware Performance
-      hint: null
-      type: text
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the inspection was performed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: maintenance_needs
-      label: Maintenance Needs
-      hint: null
+      name: building_or_location
+      label: Building or Location
+      hint: Enter the building, room, or zone where the glass systems are installed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: notes
-      label: Notes
-      hint: null
+      name: glass_system_type
+      label: Glass Systems Inspected
+      hint: Select all types of glass systems covered by this inspection.
+      type: select_multiple
+      options:
+      - Windows
+      - Curtain wall or storefront
+      - Skylight
+      - Glass railing or balustrade
+      - Interior partition
+      - Glass door
+      - Other
+      required: true
+    - id: 5
+      name: glass_condition
+      label: Overall Glass Condition
+      hint: Rate the general condition of the glass surfaces inspected.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 6
+      name: glass_defects
+      label: Defects Observed in Glass
+      hint: Select all defects found in the glass itself.
+      type: select_multiple
+      options:
+      - None
+      - Chips or cracks
+      - Scratches
+      - Clouding or delamination
+      - Sealant failure
+      - Condensation between panes
+      - Other
+      required: true
+    - id: 7
+      name: hardware_condition
+      label: Hardware Condition
+      hint: Rate the condition of hinges, handles, locks, and other hardware.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 8
+      name: hardware_defects
+      label: Hardware Defects Observed
+      hint: Select all hardware problems found during the inspection.
+      type: select_multiple
+      options:
+      - None
+      - Broken or missing hardware
+      - Worn hinges or handles
+      - Locking problems
+      - Corrosion
+      - Other
+      required: false
+    - id: 9
+      name: sealant_condition
+      label: Sealant or Weatherproofing Condition
+      hint: Rate the condition of sealants and weatherproofing around the glass.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      required: false
+    - id: 10
+      name: safety_concerns
+      label: Safety Concerns
+      hint: Describe any immediate hazards, such as loose or falling-glass risks.
+      type: note
+      options: []
+      required: false
+    - id: 11
+      name: maintenance_recommendations
+      label: Maintenance Recommendations
+      hint: List the repairs or maintenance the findings require.
+      type: note
+      options: []
+      required: true
+    - id: 12
+      name: action_priority
+      label: Recommended Action Priority
+      hint: Select how urgently the recommended work should be scheduled.
+      type: select_one
+      options:
+      - Immediate
+      - Within 30 days
+      - Next scheduled maintenance
+      - No action needed
+      required: true
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other observations relevant to the evaluation.
       type: note
       options: []
       required: false

@@ -4,161 +4,107 @@ inputSchema:
     title: Eco Friendly Bag Restock Order Form
     pages:
     - id: 1
-      name: contact_details
-      label: contact_details
-      hint: null
+      name: requester_full_name
+      label: Requester Full Name
+      hint: Name of the person placing the restock order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_email
-      label: customer_email
-      hint: null
+      name: requester_email
+      label: Contact Email Address
+      hint: Where to send order confirmation and tracking.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: customer_phone
-      label: customer_phone
-      hint: null
+      name: requester_phone
+      label: Contact Phone Number
+      hint: Optional — for delivery questions, e.g., 555-123-4567.
       type: text
       options: []
       required: false
     - id: 4
-      name: delivery_address
-      label: delivery_address
-      hint: null
+      name: store_or_location
+      label: Store or Location Name
+      hint: Which shop, warehouse, or branch is being restocked.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: delivery_notes
-      label: delivery_notes
-      hint: null
+      name: delivery_address
+      label: Delivery Address
+      hint: Full street, city, state, and ZIP for delivery.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: delivery_instructions
+      label: Delivery Instructions
+      hint: Gate codes, dock hours, or 'leave at reception' notes.
       type: note
       options: []
       required: false
-    - id: 6
-      name: order_date
-      label: order_date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 7
-      name: order_type
-      label: order_type
-      hint: null
-      type: select_multiple
+      name: bag_type
+      label: Bag Type to Restock
+      hint: Choose the product line you need.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Organic cotton tote
+      - Recycled canvas tote
+      - Jute shopping bag
+      - Hemp market bag
+      - Recycled PET mesh bag
+      required: true
     - id: 8
-      name: product_id
-      label: product_id
-      hint: null
-      type: number
-      options: []
+      name: bag_size
+      label: Bag Size
+      hint: Select the size for this restock line.
+      type: select_one
+      options:
+      - Small
+      - Medium
+      - Large
+      - Extra Large
       required: false
     - id: 9
       name: quantity_ordered
-      label: quantity_ordered
-      hint: null
+      label: Quantity Ordered
+      hint: Number of bags of the selected type and size.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
       name: reorder_reason
-      label: reorder_reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: order_status
-      label: order_status
-      hint: null
+      label: Reason for Reorder
+      hint: Why you are restocking at this time.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Regular inventory replenishment
+      - Low stock alert
+      - Seasonal promotion or event
+      - New store opening
+      - Replacing damaged stock
+      required: false
+    - id: 11
+      name: needed_by_date
+      label: Needed By Date
+      hint: When you need the stock on hand. Leave blank if flexible.
+      type: date
+      options: []
       required: false
     - id: 12
-      name: order_due_date
-      label: order_due_date
-      hint: null
-      type: date
+      name: budget_or_po_reference
+      label: Purchase Order or Budget Reference
+      hint: PO number or cost center for invoicing, if applicable.
+      type: text
       options: []
       required: false
     - id: 13
-      name: reorder_date
-      label: reorder_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: next_reorder_date
-      label: next_reorder_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: order_date_range
-      label: order_date_range
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: customer_message
-      label: customer_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: order_total
-      label: order_total
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: customer_name
-      label: customer_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: customer_phone_number
-      label: customer_phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: delivery_notes
-      label: delivery_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: customer_note
-      label: customer_note
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional Order Notes
+      hint: Color, print, or packaging requests for this restock.
+      type: note
       options: []
       required: false

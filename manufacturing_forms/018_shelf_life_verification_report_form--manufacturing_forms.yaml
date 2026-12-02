@@ -1,197 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: shelf_life_verification_report_form
+    title: Shelf Life Verification Report Form
     pages:
     - id: 1
-      name: batch_info
-      label: Batch Info
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the name of the person performing the verification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: shelf_life_dates
-      label: Shelf Life Dates
-      hint: null
+      name: inspector_role
+      label: Inspector Role or Department
+      hint: Optional. Enter the department or role the inspector belongs to.
       type: text
       options: []
       required: false
     - id: 3
+      name: batch_id
+      label: Batch ID
+      hint: Enter the batch identifier for the products being verified.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: product_name
+      label: Product Name
+      hint: Enter the name of the product or material covered by this report.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: production_date
+      label: Production Date
+      hint: Enter the date the batch was produced.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: shelf_life_period
+      label: Stated Shelf Life Period
+      hint: Optional. Enter the shelf life stated on the product, e.g. 12 months.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: expiration_date
+      label: Expected Expiration Date
+      hint: Optional. Enter the expected expiration date for the batch.
+      type: date
+      options: []
+      required: false
+    - id: 8
+      name: inspection_date
+      label: Inspection Date
+      hint: Enter the date the shelf life verification was performed.
+      type: date
+      options: []
+      required: true
+    - id: 9
       name: inspection_result
       label: Inspection Result
-      hint: null
+      hint: Select the outcome of the shelf life verification.
       type: select_one
       options:
       - Passed
       - Failed
-      required: false
-    - id: 4
-      name: evidence_attached
-      label: Evidence Attached
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: date_inspected
-      label: Date Inspected
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: batch_number
-      label: Batch Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: batch_id
-      label: Batch Id
-      hint: null
+      required: true
+    - id: 10
+      name: observations
+      label: Observations
+      hint: Optional. Describe what you inspected and any findings.
       type: text
       options: []
       required: false
-    - id: 8
-      name: production_date
-      label: Production Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: manufacturing_date
-      label: Manufacturing Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: shelf_life_verified
-      label: Shelf Life Verified
-      hint: null
-      type: select_multiple
-      options:
-      - Passed
-      - Failed
-      required: false
     - id: 11
+      name: evidence_attached
+      label: Evidence Attached
+      hint: Select Yes if supporting documents are attached to this report.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 12
+      name: evidence_details
+      label: Evidence Details
+      hint: Optional. List the documents attached or where they are stored.
+      type: text
+      options: []
+      required: false
+    - id: 13
       name: batch_status
       label: Batch Status
-      hint: null
+      hint: Optional. Select the record status to apply to this batch.
       type: select_one
       options:
       - Active
       - Inactive
       - Archived
       required: false
-    - id: 12
+    - id: 14
       name: notes
       label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: production_status
-      label: Production Status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Complete
-      - Pending
-      required: false
-    - id: 14
-      name: batch_id_number
-      label: Batch Id Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: batch_id_number_2
-      label: Batch Id Number 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: batch_id_number_3
-      label: Batch Id Number 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: batch_id_number_4
-      label: Batch Id Number 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: production_date_time
-      label: Production Date And Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: batch_id_number_5
-      label: Batch Id Number 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: batch_id_number_6
-      label: Batch Id Number 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: batch_id_number_7
-      label: Batch Id Number 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: production_date_time
-      label: Production Date And Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: batch_id_number_8
-      label: Batch Id Number 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: production_date_time_2
-      label: Production Date And Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: batch_id_number_9
-      label: Batch Id Number 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: batch_id_number_10
-      label: Batch Id Number 10
-      hint: null
+      hint: Optional. Add any other information relevant to this verification.
       type: text
       options: []
       required: false

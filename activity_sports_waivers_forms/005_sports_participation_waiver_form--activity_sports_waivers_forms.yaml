@@ -1,66 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: sports_participation_waiver_form
+    title: Youth Sports Participation Waiver and Release
     pages:
     - id: 1
-      name: participant_information
-      label: participant_information
-      hint: null
+      name: participant_name
+      label: Participant Full Name
+      hint: Full legal name of the athlete as it appears on ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: contact_information
-      hint: null
-      type: text
+      name: participant_dob
+      label: Participant Date of Birth
+      hint: Used to verify age eligibility for the program.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: parent_or_guardian_information
-      label: parent_or_guardian_information
-      hint: null
+      name: parent_guardian_name
+      label: Parent or Guardian Full Name
+      hint: Required if the participant is under 18. Enter your full legal name.
       type: text
       options: []
       required: false
     - id: 4
+      name: parent_email
+      label: Parent or Guardian Email
+      hint: Email where confirmations and safety notices will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: parent_phone
+      label: Emergency Phone Number
+      hint: Mobile number reachable during practices and events.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: A second contact if the parent or guardian cannot be reached.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: How this person is related to the participant, such as aunt, coach, or neighbor.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: activity_type
-      label: activity_type
-      hint: null
+      label: Sport or Activity
+      hint: Choose the program the participant is registering for.
       type: select_one
       options:
       - Soccer
       - Volleyball
       - Tennis
-      required: false
-    - id: 5
-      name: participant_agreement
-      label: participant_agreement
-      hint: This waiver acknowledges that the participant has read, understood and
-        agreed to these rules and conditions
+      - Other (specify in notes)
+      required: true
+    - id: 9
+      name: medical_conditions
+      label: Relevant Medical Conditions or Allergies
+      hint: List asthma, allergies, or conditions the staff should know about. Write "none known" if applicable.
       type: text
       options: []
       required: false
-    - id: 6
-      name: parent_guardian_agreement
-      label: parent_guardian_agreement
-      hint: This waiver acknowledges that the parent or legal guardian has read, understood
-        and agreed to these rules and conditions
+    - id: 10
+      name: participant_acknowledgment
+      label: Participant Acknowledgment
+      hint: By typing your full name, you confirm you have read the program rules and accept the risks of participation.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: parent_acknowledgment
+      label: Parent or Guardian Acknowledgment
+      hint: If the participant is under 18, type your full name to confirm you are the legal guardian and consent to participation and to emergency care if needed.
       type: text
       options: []
       required: false
-    - id: 7
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
-      type: text
+    - id: 12
+      name: signature_date
+      label: Date of Acknowledgment
+      hint: Date you are signing this waiver.
+      type: date
       options: []
-      required: false
-    - id: 8
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

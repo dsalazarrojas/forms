@@ -1,29 +1,29 @@
 inputSchema:
   type: object
   properties:
-    title: water_design_discovery_survey
+    title: Water Design Discovery Survey
     pages:
     - id: 1
       name: project_details
       label: Project Details
-      hint: null
+      hint: Tell us about the project you would like us to help design.
       type: note
       options: []
       required: false
     - id: 2
       name: project_type
-      label: project_type
-      hint: null
+      label: Project Type
+      hint: Choose the type of water design project you are planning.
       type: select_one
       options:
       - Residential
       - Commercial
       - Public
-      required: false
+      required: true
     - id: 3
       name: project_location
-      label: project_location
-      hint: null
+      label: Project Location
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Urban
@@ -32,25 +32,25 @@ inputSchema:
       required: false
     - id: 4
       name: project_priority
-      label: project_priority
-      hint: null
+      label: Project Priority
+      hint: Let us know how urgent this project is for you.
       type: select_one
       options:
       - High
       - Medium
       - Low
-      required: false
+      required: true
     - id: 5
       name: budget
-      label: budget
-      hint: null
+      label: Estimated Budget
+      hint: Enter an approximate budget for the project so we can plan accordingly.
       type: number
       options: []
       required: false
     - id: 6
       name: stakeholders
-      label: stakeholders
-      hint: null
+      label: Stakeholders Involved
+      hint: Select everyone who will be part of the project decisions.
       type: select_multiple
       options:
       - Client
@@ -59,15 +59,15 @@ inputSchema:
       required: false
     - id: 7
       name: client_preferences
-      label: client_preferences
-      hint: null
+      label: Client Preferences
+      hint: Help us understand your priorities for this project.
       type: note
       options: []
       required: false
     - id: 8
       name: budget_allocation
-      label: budget_allocation
-      hint: null
+      label: Budget Allocation
+      hint: Select the areas where your budget will be focused.
       type: select_multiple
       options:
       - Infrastructure
@@ -76,35 +76,39 @@ inputSchema:
       required: false
     - id: 9
       name: timeline
-      label: timeline
-      hint: null
-      type: date
+      label: Expected Timeline
+      hint: Tell us your expected timeline, for example 6 to 9 months.
+      type: text
       options: []
       required: false
     - id: 10
-      name: priority
-      label: priority
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 11
       name: design_preferences
-      label: design_preferences
-      hint: null
+      label: Design Priorities
+      hint: Select the factors that matter most for the design.
       type: select_multiple
       options:
       - Water Quality
       - Budget Friendliness
       - Aesthetics
-      required: false
+      required: true
+    - id: 11
+      name: contact_name
+      label: Contact Name
+      hint: Enter the name of the person we should follow up with.
+      type: text
+      options: []
+      required: true
     - id: 12
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email address where we can reach you with questions or a proposal.
+      type: email
+      options: []
+      required: true
+    - id: 13
       name: project_manager
-      label: project_manager
-      hint: null
+      label: Project Manager
+      hint: Name of the project manager on your side, if one is already assigned.
       type: text
       options: []
       required: false

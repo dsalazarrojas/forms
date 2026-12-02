@@ -5,204 +5,82 @@ inputSchema:
     pages:
     - id: 1
       name: user_name
-      label: first_name
-      hint: null
+      label: Your Name
+      hint: Enter your name so your food log can be identified.
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: Provide an email if you want your log linked to your account. This is optional.
       type: email
       options: []
       required: false
     - id: 3
-      name: food_item
-      label: food item
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: quantity
-      label: quantity
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
       name: date
-      label: date
-      hint: null
+      label: Date
+      hint: Enter the date this food entry was consumed.
       type: date
       options: []
       required: true
+    - id: 4
+      name: meal_type
+      label: Meal Type
+      hint: Select which meal or eating occasion this entry belongs to.
+      type: select_one
+      options:
+      - Breakfast
+      - Lunch
+      - Dinner
+      - Snack
+      - Post-workout
+      required: true
+    - id: 5
+      name: food_item
+      label: Food Item
+      hint: Enter the name of the food or drink you consumed.
+      type: text
+      options: []
+      required: true
     - id: 6
+      name: quantity
+      label: Quantity
+      hint: Enter how much of this item you consumed.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: unit
+      label: Unit
+      hint: Select the unit for the quantity, or choose Other to specify.
+      type: select_one
+      options:
+      - Grams
+      - Millilitres
+      - Cups
+      - Pieces
+      - Servings
+      - Other
+      required: false
+    - id: 8
       name: time
-      label: time
-      hint: null
+      label: Time of Consumption
+      hint: Enter what time you ate this item. This is optional.
       type: time
       options: []
       required: false
-    - id: 7
-      name: note
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: select_option_one
-      label: what did you do today?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 9
-      name: select_option_multiple
-      label: what else did you do today?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: calories
+      label: Estimated Calories
+      hint: Enter the estimated calorie count if you know it. This is optional.
+      type: number
+      options: []
       required: false
     - id: 10
-      name: note_2
-      label: note 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: phone
-      label: phone
-      hint: null
+      name: notes
+      label: Notes
+      hint: Add any notes, such as how you felt after eating or the food prep method. This is optional.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: select_option_one_2
-      label: what did you do yesterday?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: select_option_multiple_2
-      label: what else did you do yesterday?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: select_option_three
-      label: what will you do tomorrow?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: select_option_multiple_3
-      label: what else will you do tomorrow?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: note_3
-      label: note 3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: select_option_one_3
-      label: what did you do last week?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: select_option_multiple_3
-      label: what else did you do last week?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: select_option_four
-      label: what will you do last week?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: select_option_multiple_4
-      label: what else will you do last week?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: note_4
-      label: note 4
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: select_option_one_4
-      label: what did you do last month?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: select_option_multiple_4
-      label: what else did you do last month?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: select_option_five
-      label: what will you do last month?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: select_option_multiple_5
-      label: what else will you do last month?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

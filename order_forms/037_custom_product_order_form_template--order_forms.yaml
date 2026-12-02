@@ -4,109 +4,100 @@ inputSchema:
     title: Custom Product Order Form Template
     pages:
     - id: 1
-      name: custom_product_order_form_template
-      label: custom_product_order_form_template
-      hint: null
-      type: text
+      name: order_intro
+      label: About This Order Form
+      hint: Use this form to place a custom product order. We will confirm your order details and pricing by email before we begin production.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 2
-      name: product_details
-      label: product_details
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter the name of the person placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: custom_product_order_form_template_hint
-      label: product_name
-      hint: null
-      type: text
+      name: customer_email
+      label: Email Address
+      hint: Enter the email where we should send order confirmation and updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: custom_product_order_form_template_hint
-      label: product_price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: custom_product_order_form_template_hint
-      label: product_description
-      hint: null
+      name: customer_phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you if we have questions about the order.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: product_name
+      label: Product Name
+      hint: Enter the name of the custom product you are ordering.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: custom_product_order_form_template_hint
-      label: quantity
-      hint: null
+      name: unit_price
+      label: Unit Price
+      hint: Enter the agreed unit price for this custom product, if you have a quote. Leave blank to request a quote.
       type: number
       options: []
       required: false
     - id: 7
-      name: custom_product_order_form_template_hint
-      label: order_total
-      hint: null
+      name: product_description
+      label: Product Description
+      hint: Describe the custom product, including materials, colors, size, and any specific details.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: quantity
+      label: Quantity
+      hint: Enter how many units you want to order.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: order_total
+      label: Estimated Order Total
+      hint: If you received a quote, enter the total amount for this order; leave blank if you want us to confirm the total.
       type: number
       options: []
       required: false
-    - id: 8
-      name: custom_product_order_form_template
-      label: delivery_date
-      hint: null
+    - id: 10
+      name: delivery_date
+      label: Delivery Date
+      hint: Select the date by which you need the order delivered.
       type: date
       options: []
-      required: false
-    - id: 9
-      name: custom_product_order_form_template_hint
-      label: order_status
-      hint: null
-      type: select_one
-      options:
-      - Processing
-      - On Hold
-      - Delivered
-      - Cancelled
-      required: false
-    - id: 10
-      name: custom_product_order_form_template
-      label: customer_email
-      hint: null
-      type: email
-      options: []
-      required: false
+      required: true
     - id: 11
-      name: custom_product_order_form_template_hint
-      label: customer_phone
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the full shipping address for this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: custom_product_order_form_template
-      label: shipping_address
-      hint: null
+      name: order_notes
+      label: Order Notes
+      hint: Add any special instructions, such as packaging or delivery preferences.
       type: text
       options: []
       required: false
     - id: 13
-      name: custom_product_order_form_template_hint
-      label: order_notes
-      hint: null
-      type: note
+      name: company_name
+      label: Company or Organization
+      hint: If this order is for a business, enter the company name; otherwise leave blank.
+      type: text
       options: []
       required: false
     - id: 14
-      name: custom_product_order_form_template
-      label: custom_fields
-      hint: null
-      type: select_multiple
-      options:
-      - custom field 1
-      - custom field 2
-      - custom field 3
-      - custom field 4
-      - custom field 5
+      name: promo_code
+      label: Discount or Promo Code
+      hint: Enter any discount or promo code you have been given.
+      type: text
+      options: []
       required: false

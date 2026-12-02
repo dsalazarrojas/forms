@@ -1,19 +1,28 @@
-# customer_service_form - Help Guide
+# Customer Service Contact Form - Help Guide
+
 ## Purpose
-The customer_service_form is a tool for customers to submit their queries or feedback to the customer service team.
+This form lets customers reach the customer service team with a question, an issue, or feedback about a product or service. It is filled out by anyone who needs help or wants to send a comment to support. The form collects the customer's name and contact information, a subject line, a detailed message, and their preferred way to be contacted.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Select one of the contact methods: Phone, Email, or Chat.
-2. Enter your contact details, if applicable.
-3. Type in your message to describe the issue or concern you have.
+
+1.  Enter your name and an email address where we can reply.
+2.  Add a phone number if you prefer to be contacted by phone.
+3.  Write a short subject line that summarizes your question or issue.
+4.  Describe the problem or feedback in detail, including any order or account numbers if relevant.
+5.  Choose your preferred contact method, then submit the form.
 
 ## Field-by-Field Explanation
-* **Contact Method** (Phone, Email, Chat): Choose how you want to be contacted by the customer service team.
-* **Contact Details** (text, optional): If you selected Phone as your contact method, fill in your phone number in this field. If you selected Email, fill in your email address.
-* **Message** (text, optional): Type in the message you want to send to the customer service team.
-* **Customer Name** (text, optional): If you prefer to be known by a name while communicating with us, fill it in here.
-* **Customer Email** (email, optional): If you selected Email as your contact method, fill in your email address here. If not, this field will be blank.
-* **Customer Phone** (text, optional): If you selected Phone as your contact method, fill in your phone number here.
-* **Customer Subject** (text, optional): Briefly describe the subject or issue you are contacting us about.
-* **Message** (text, optional): Type in a detailed message describing the issue or concern you are experiencing.
+
+*   **Your Name**: Your full name, so we can address you correctly in our reply.
+*   **Email**: The address where we will send our response.
+*   **Phone**: Optional — a phone number if you would rather be called.
+*   **Subject**: A short summary of what you are contacting us about.
+*   **Message**: The full details of your question, issue, or feedback. Include anything that will help us resolve it faster.
+*   **Preferred Contact Method**: How you would like us to reach you — by phone, email, or chat. If you leave this blank, we will reply by email.
+
+## Before Publishing
+
+*   Confirm the submitted messages are routed to the customer service team that actually handles replies, and check the inbox regularly once the form is live.
+*   Do not promise a specific response time in the form or its confirmation message unless your team can meet it.
+*   Remind customers not to include sensitive or confidential information in the message, and state how their contact details will be used.
+*   Make sure the contact method options match the channels your support team actually monitors, such as email, phone, or live chat.

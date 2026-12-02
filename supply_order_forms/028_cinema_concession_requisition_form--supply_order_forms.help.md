@@ -1,6 +1,6 @@
 # Cinema Concession Requisition Form - Help Guide
 ## Purpose
-This form is used to request concessions such as popcorn kernels, popcorn oil, butter topping, and other snack and beverage items for a cinema or movie theater.
+This form is used by cinema staff to request concession supplies - popcorn kernels and oil, beverages, candy, snacks, and packaging - for a specific theater location. The requester selects the location, lists the quantity of each item needed, and sets a delivery deadline so the purchasing team can place the order in time. It works best as the standard supply request channel for a single theater or a small chain.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -37,3 +37,11 @@ To complete this form, follow these steps:
 * **Cleaning Supplies (specify items)**: Enter the type and quantity of cleaning supplies needed.
 * **Special or Limited-Time Items**: Enter any special or limited-time items needed.
 * **Delivery or Special Instructions**: Enter any delivery or special instructions for the order.
+
+## Before publishing
+
+- **Requisition workflow**: Decide who reviews and approves these requests before they are turned into purchase orders, and make sure the approval owner is notified whenever a new form is submitted. A request submitted with the form is not itself a confirmed order.
+- **Required by date**: Set expectations with staff that the "required by date" is a target, not a guarantee - lead times for concession suppliers vary, so a short deadline does not ensure the items arrive in time.
+- **Quantities**: The quantity fields are plain numbers with no unit conversion or validation. Add clear guidance (or a separate packing/case count) so requesters enter accurate amounts and don't confuse individual units with cases.
+- **Location codes**: If location codes are used, confirm they match your internal system so the warehouse or supplier can route the order correctly. Keep the location list in the form in sync with your current theaters.
+- **Consumables tracking**: Popcorn oil, syrup, and cleaning supplies have storage and shelf-life considerations. If your sites have food-safety requirements, ensure the quantities requested fit within storage capacity and rotation practices.

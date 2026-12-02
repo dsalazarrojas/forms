@@ -6,349 +6,293 @@ inputSchema:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: This survey asks about your experience with hybrid learning, which combines in-person classes with online learning. Answer honestly - there are no right or wrong answers.
       type: note
       options: []
       required: false
     - id: 2
-      name: demographic
+      name: grade_level
       label: What is your current grade level?
-      hint: null
+      hint: Helps us understand how experiences vary across grade levels
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Elementary school
+      - Middle school
+      - High school
+      - College or university
+      - Not a student
       - Other
-      required: false
+      required: true
     - id: 3
-      name: question1
+      name: most_important
       label: What do you think is most important in hybrid learning?
-      hint: null
+      hint: Examples include flexible schedules, teacher feedback, access to materials, or social connection
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: question2
-      label: How do you feel about hybrid learning?
-      hint: null
+      name: feelings
+      label: How do you feel about hybrid learning? Select all that apply.
+      hint: Choose every statement that describes your experience
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      - It gives me flexibility
+      - I learn better this way
+      - It is convenient
+      - It is isolating
+      - It is harder to stay focused
+      - I am not sure
+      required: true
     - id: 5
-      name: question3
+      name: participated
       label: Have you participated in hybrid learning?
-      hint: null
+      hint: Whether you have taken at least one hybrid class
       type: select_one
       options:
-      - 'Yes'
+      - 'Yes, fully'
+      - 'Yes, partially'
       - 'No'
-      - Other
-      required: false
+      required: true
     - id: 6
-      name: question4
-      label: How do you feel about using technology in school?
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: question5
-      label: Question5
-      hint: null
+      name: tech_comfort
+      label: How comfortable are you using technology for schoolwork?
+      hint: How confident you feel using devices and online tools for class
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 8
-      name: question6
+      - Very comfortable
+      - Comfortable
+      - Neutral
+      - Uncomfortable
+      - Very uncomfortable
+      required: true
+    - id: 7
+      name: likes_dislikes
       label: What do you like or dislike about hybrid learning?
-      hint: null
+      hint: Share what worked well and what did not work for you
       type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: overall_satisfaction
+      label: Overall, how satisfied are you with hybrid learning?
+      hint: Your overall impression of your hybrid learning experience
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      - I have not tried it
+      required: true
     - id: 9
-      name: question7
-      label: Have you ever been satisfied with hybrid learning?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 10
-      name: question8
+      name: like_idea
       label: Do you like the idea of hybrid learning?
-      hint: null
+      hint: Whether the concept appeals to you
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      - Other
-      required: false
-    - id: 11
-      name: question9
+      - Not sure
+      required: true
+    - id: 10
+      name: vle_use
       label: Have you ever used a virtual learning environment?
-      hint: null
-      type: select_multiple
+      hint: Such as Google Classroom, Canvas, or Moodle
+      type: select_one
       options:
-      - 'Yes'
+      - 'Yes, regularly'
+      - 'Yes, occasionally'
       - 'No'
-      - Other
-      required: false
-    - id: 12
-      name: question10
-      label: How do you rate hybrid learning?
-      hint: null
+      required: true
+    - id: 11
+      name: rating
+      label: How do you rate hybrid learning overall?
+      hint: Rate from 1 (poor) to 5 (excellent)
       type: number
       options: []
-      required: false
-    - id: 13
-      name: question11
+      required: true
+    - id: 12
+      name: recommend
       label: Would you recommend hybrid learning to others?
-      hint: null
+      hint: Whether you would suggest it to a friend or colleague
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      - Other
-      required: false
+      - Not sure
+      required: true
+    - id: 13
+      name: impact_student_engagement
+      label: Do you think hybrid learning increases or decreases student engagement?
+      hint: Your opinion on how hybrid learning affects engagement
+      type: select_one
+      options:
+      - Increases it
+      - Decreases it
+      - No change
+      - Not sure
+      required: true
     - id: 14
-      name: question12
-      label: Question12
-      hint: null
+      name: impact_student_motivation
+      label: Do you think hybrid learning increases or decreases student motivation?
+      hint: Your opinion on how hybrid learning affects motivation
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      - Increases it
+      - Decreases it
+      - No change
+      - Not sure
+      required: true
     - id: 15
-      name: question13
-      label: Do you think hybrid learning will increase or decrease student engagement?
-      hint: null
+      name: impact_student_satisfaction
+      label: Do you think hybrid learning increases or decreases student satisfaction?
+      hint: Your opinion on how hybrid learning affects satisfaction
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      - Increases it
+      - Decreases it
+      - No change
+      - Not sure
+      required: true
     - id: 16
-      name: question14
-      label: Do you think hybrid learning will increase or decrease student motivation?
-      hint: null
+      name: impact_student_performance
+      label: Do you think hybrid learning increases or decreases student performance?
+      hint: Your opinion on how hybrid learning affects academic performance
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      - Increases it
+      - Decreases it
+      - No change
+      - Not sure
+      required: true
     - id: 17
-      name: question15
-      label: Do you think hybrid learning will increase or decrease student satisfaction?
-      hint: null
+      name: impact_student_retention
+      label: Do you think hybrid learning increases or decreases student retention?
+      hint: Your opinion on how hybrid learning affects whether students stay enrolled
       type: select_one
       options:
-      - Very satisfied
-      - Neutral
-      - Dissatisfied
-      required: false
+      - Increases it
+      - Decreases it
+      - No change
+      - Not sure
+      required: true
     - id: 18
-      name: question16
-      label: Do you think hybrid learning will increase or decrease student performance?
-      hint: null
+      name: impact_teacher_engagement
+      label: Do you think hybrid learning increases or decreases teacher engagement?
+      hint: Your opinion on how hybrid learning affects teachers
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      - Increases it
+      - Decreases it
+      - No change
+      - Not sure
+      required: true
     - id: 19
-      name: question17
-      label: Do you think hybrid learning will increase or decrease student retention?
-      hint: null
+      name: impact_teacher_motivation
+      label: Do you think hybrid learning increases or decreases teacher motivation?
+      hint: Your opinion on how hybrid learning affects teacher motivation
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      - Increases it
+      - Decreases it
+      - No change
+      - Not sure
+      required: true
     - id: 20
-      name: question18
-      label: Question18
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: impact_teacher_satisfaction
+      label: Do you think hybrid learning increases or decreases teacher satisfaction?
+      hint: Your opinion on how hybrid learning affects teacher satisfaction
+      type: select_one
+      options:
+      - Increases it
+      - Decreases it
+      - No change
+      - Not sure
+      required: true
     - id: 21
-      name: question19
-      label: Do you have any comments or suggestions about hybrid learning?
-      hint: null
+      name: impact_teacher_performance
+      label: Do you think hybrid learning increases or decreases teacher performance?
+      hint: Your opinion on how hybrid learning affects teaching effectiveness
+      type: select_one
+      options:
+      - Increases it
+      - Decreases it
+      - No change
+      - Not sure
+      required: true
+    - id: 22
+      name: impact_teacher_retention
+      label: Do you think hybrid learning increases or decreases teacher retention?
+      hint: Your opinion on how hybrid learning affects whether teachers stay in the profession
+      type: select_one
+      options:
+      - Increases it
+      - Decreases it
+      - No change
+      - Not sure
+      required: true
+    - id: 23
+      name: lms_usage
+      label: How often do you use learning management systems (LMS) in school?
+      hint: Such as Google Classroom, Canvas, or Moodle
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
+      - Never
+      required: true
+    - id: 24
+      name: virtual_meetings
+      label: How often do you attend virtual classes or video meetings for school?
+      hint: Live online sessions held with your class or teacher
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
+      - Never
+      required: true
+    - id: 25
+      name: learning_apps
+      label: Do you use learning apps in school?
+      hint: Apps such as quiz tools, study apps, or educational games
+      type: select_one
+      options:
+      - 'Yes, often'
+      - 'Yes, sometimes'
+      - Rarely
+      - 'No'
+      required: true
+    - id: 26
+      name: flexibility_importance
+      label: How important is it that hybrid learning is flexible?
+      hint: Whether having control over where and when you learn matters to you
+      type: select_one
+      options:
+      - Very important
+      - Somewhat important
+      - Neutral
+      - Not very important
+      - Not important
+      required: true
+    - id: 27
+      name: training
+      label: Have you attended training on how to use hybrid learning tools?
+      hint: Orientations or tutorials on the online platforms used for class
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 28
+      name: suggestions
+      label: What improvements would you suggest for hybrid learning?
+      hint: Anything that would make hybrid learning work better for you
       type: text
       options: []
-      required: false
-    - id: 22
-      name: question20
-      label: Have you ever used a virtual learning environment in a class?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 23
-      name: question21
-      label: Do you think hybrid learning will increase or decrease class engagement?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 24
-      name: question22
-      label: Do you think hybrid learning will increase or decrease class motivation?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 25
-      name: question23
-      label: Do you think hybrid learning will increase or decrease class satisfaction?
-      hint: null
-      type: select_one
-      options:
-      - Very satisfied
-      - Neutral
-      - Dissatisfied
-      required: false
-    - id: 26
-      name: question24
-      label: Do you think hybrid learning will increase or decrease class performance?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 27
-      name: question25
-      label: Do you think hybrid learning will increase or decrease class retention?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 28
-      name: question26
-      label: Do you think hybrid learning will increase or decrease teacher engagement?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 29
-      name: question27
-      label: Do you think hybrid learning will increase or decrease teacher motivation?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 30
-      name: question28
-      label: Do you think hybrid learning will increase or decrease teacher satisfaction?
-      hint: null
-      type: select_one
-      options:
-      - Very satisfied
-      - Neutral
-      - Dissatisfied
-      required: false
-    - id: 31
-      name: question29
-      label: Do you think hybrid learning will increase or decrease teacher performance?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 32
-      name: question30
-      label: Do you think hybrid learning will increase or decrease teacher retention?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 33
-      name: question31
-      label: Have you ever been to a hybrid learning training?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 34
-      name: question32
-      label: How often do you use learning management systems (LMS) in school?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 35
-      name: question33
-      label: How often do you use virtual meetings in school?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 36
-      name: question34
-      label: Do you use learning apps in school?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 37
-      name: question35
-      label: How important is it to you that hybrid learning is flexible?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
       required: false

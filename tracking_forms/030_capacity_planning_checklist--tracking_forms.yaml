@@ -1,12 +1,12 @@
 inputSchema:
   type: object
   properties:
-    title: Capacity Planning Checklist
+    title: Data Backup and Recovery Strategy Checklist
     pages:
     - id: 1
       name: intro_header
-      label: -- Capacity Planning and Backup Strategy --
-      hint: null
+      label: -- Backup and Recovery Strategy --
+      hint: Use this checklist to review your organization's backup and recovery setup
       type: note
       options: []
       required: false
@@ -14,14 +14,14 @@ inputSchema:
       name: intro_text
       label: Complete this checklist to establish and track data backup and recovery
         strategies for your organization.
-      hint: null
+      hint: Read this before starting the assessment
       type: note
       options: []
       required: false
     - id: 3
       name: organization_info_header
       label: -- Organization Information --
-      hint: null
+      hint: Who this assessment is for
       type: note
       options: []
       required: false
@@ -63,7 +63,7 @@ inputSchema:
     - id: 9
       name: infrastructure_header
       label: -- Infrastructure Assessment --
-      hint: null
+      hint: Storage capacity and expected growth
       type: note
       options: []
       required: false
@@ -91,7 +91,7 @@ inputSchema:
     - id: 13
       name: hardware_assessment_header
       label: -- Hardware Assessment --
-      hint: null
+      hint: Server hardware inventory and refresh needs
       type: note
       options: []
       required: false
@@ -123,7 +123,7 @@ inputSchema:
     - id: 17
       name: backup_strategy_header
       label: -- Backup Strategy --
-      hint: null
+      hint: How backups are created, stored, and tested
       type: note
       options: []
       required: false
@@ -177,7 +177,7 @@ inputSchema:
     - id: 22
       name: recovery_strategy_header
       label: -- Recovery Strategy --
-      hint: null
+      hint: How and how quickly you can restore after an outage
       type: note
       options: []
       required: false
@@ -217,7 +217,7 @@ inputSchema:
     - id: 26
       name: data_classification_header
       label: -- Data Classification --
-      hint: null
+      hint: How data is sorted by importance
       type: note
       options: []
       required: false
@@ -244,7 +244,7 @@ inputSchema:
     - id: 29
       name: redundancy_header
       label: -- Redundancy and Failover --
-      hint: null
+      hint: Backup paths and failover readiness
       type: note
       options: []
       required: false

@@ -17,180 +17,95 @@ inputSchema:
     - id: 1
       name: project_title
       label: Project Title
-      hint: null
+      hint: Give your project a working title so the writer can refer to it during the consultation.
       type: text
       options: []
       required: true
     - id: 2
       name: author_name
-      label: Author Name
-      hint: null
+      label: Your Name
+      hint: Full name of the person requesting the consultation.
       type: text
       options: []
       required: true
     - id: 3
       name: writer_email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: The writer will use this address to confirm the consultation and send any preparation notes.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
+      name: phone_number
+      label: Phone Number (Optional)
+      hint: Only add this if you would also like to be reached by phone or text.
+      type: text
+      options: []
+      required: false
+    - id: 5
       name: project_description
       label: Project Description
-      hint: null
+      hint: Describe the project and what you need help with, including topic, target audience, and desired length.
       type: text
       options: []
       required: true
-    - id: 5
-      name: support_level
-      label: Support Level
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
     - id: 6
-      name: project_start_date
-      label: Project Start Date
-      hint: null
-      type: date
-      options: []
+      name: project_category
+      label: Project Category
+      hint: Choose the closest match so the writer can prepare relevant examples and questions.
+      type: select_one
+      options:
+      - Blog Content
+      - Fiction
+      - Nonfiction
+      - Technical Writing
+      - Marketing Copy
+      - Academic Writing
+      - Other
       required: true
     - id: 7
-      name: project_end_date
-      label: Project End Date
-      hint: null
-      type: date
-      options: []
+      name: support_level
+      label: Support Needed
+      hint: Select every type of help you want from the consultation.
+      type: select_multiple
+      options:
+      - Full Draft Writing
+      - Editing and Feedback
+      - Outline and Structure
+      - Research Support
       required: true
     - id: 8
-      name: project_budget
-      label: Project Budget
-      hint: null
-      type: text
+      name: project_start_date
+      label: Project Start Date
+      hint: The date you plan to begin working on the project.
+      type: date
       options: []
       required: true
     - id: 9
-      name: project_category
-      label: Project Category
-      hint: null
-      type: text
+      name: project_end_date
+      label: Project End Date
+      hint: Your target completion date or deadline.
+      type: date
       options: []
       required: true
     - id: 10
-      name: project_status
-      label: Project Status
-      hint: null
+      name: project_budget
+      label: Project Budget
+      hint: Your budget range in your local currency (for example, $500-$1,500). Leave blank if you want a quote first.
       type: text
       options: []
-      required: true
-    - id: 11
-      name: project_priority
-      label: Project Priority
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: writer_message
-      label: Writer Message
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: writer_support
-      label: Writer Support
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chatjimmy-1
       required: false
-    - id: 15
-      name: writer_comment
-      label: Writer Comment
-      hint: null
+    - id: 11
+      name: preferred_consultation_date
+      label: Preferred Consultation Date
+      hint: Pick a date that works for you for a call or video meeting.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the writer should know before the consultation, such as links to previous work or sample chapters.
       type: text
       options: []
-      required: true
-    - id: 16
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: form_category
-      label: Form Category
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: form_description
-      label: Form Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: form_version
-      label: Form Version
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: form_status
-      label: Form Status
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: form_assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: form_last_updated
-      label: Last Updated
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: form_created
-      label: Created
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: form_created_by
-      label: Created by
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

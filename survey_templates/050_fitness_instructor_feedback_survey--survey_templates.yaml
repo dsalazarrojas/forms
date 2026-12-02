@@ -4,140 +4,117 @@ inputSchema:
     title: Fitness Instructor Feedback Survey
     pages:
     - id: 1
-      name: survey_title
-      label: Title
-      hint: null
+      name: participant_name
+      label: Your Name
+      hint: Optional — leave blank to respond anonymously.
       type: text
       options: []
       required: false
     - id: 2
-      name: instructor_name
-      label: Instructor Name
-      hint: null
-      type: text
+      name: participant_email
+      label: Email Address
+      hint: Optional — only if you want a follow-up about your feedback.
+      type: email
       options: []
       required: false
     - id: 3
-      name: instructor_rating
-      label: Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: instructor_comments
-      label: Comments
-      hint: null
+      name: class_name
+      label: Class or Program Name
+      hint: Which class did you attend? e.g., HIIT, Yoga, Spin.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: instructor_name
+      label: Instructor Name
+      hint: Name of the instructor you are evaluating.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: program_date
-      label: Program Date
-      hint: 'Format: MM/DD/YYYY'
+      name: class_date
+      label: Date of Class
+      hint: When you attended this session.
       type: date
       options: []
       required: false
     - id: 6
-      name: program_name
-      label: Program Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: program_level
-      label: Program Level
-      hint: null
+      name: class_level
+      label: Class Level
+      hint: Level of the session you attended.
       type: select_one
       options:
       - Beginner
       - Intermediate
       - Advanced
+      - All levels
+      required: false
+    - id: 7
+      name: class_format
+      label: Class Format
+      hint: How the class was delivered.
+      type: select_one
+      options:
+      - In-person group
+      - One-on-one personal training
+      - Small group training
+      - Online live
+      - On-demand video
       required: false
     - id: 8
-      name: instructor_rating
-      label: Rating
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_rating
+      label: Overall Rating for This Instructor
+      hint: Your general impression of this session.
+      type: select_one
+      options:
+      - 5 - Excellent
+      - 4 - Good
+      - 3 - Average
+      - 2 - Below average
+      - 1 - Poor
+      required: true
     - id: 9
-      name: instructor_experience
-      label: Instructor Experience
-      hint: 'Format: Number of years'
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: instructor_feedback
-      label: Instructor Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: program_type
-      label: Program Type
-      hint: null
+      name: instructor_strengths
+      label: What Did the Instructor Do Well?
+      hint: Select all strengths that apply.
       type: select_multiple
       options:
-      - Bootcamp
-      - Private Session
-      - Group Session
+      - Clear instruction and cueing
+      - Motivating and energetic
+      - Corrected form and ensured safety
+      - Welcoming to all fitness levels
+      - Well-structured workout
+      - Good use of music and pacing
+      required: false
+    - id: 10
+      name: areas_to_improve
+      label: What Could Be Improved?
+      hint: Select any areas for improvement, or 'Nothing — great class'.
+      type: select_multiple
+      options:
+      - Pacing or intensity
+      - Variety of exercises
+      - Clearer modifications for beginners
+      - More individual attention
+      - Time management
+      - Music or atmosphere
+      - Nothing — great class
+      required: false
+    - id: 11
+      name: likelihood_to_return
+      label: How Likely Are You to Take This Instructor's Class Again?
+      hint: Likelihood of returning.
+      type: select_one
+      options:
+      - Very likely
+      - Somewhat likely
+      - Not very likely
+      - Not at all likely
       required: false
     - id: 12
-      name: instructor_satisfaction
-      label: Instructor Satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Neutral
-      - Dissatisfied
-      required: false
-    - id: 13
-      name: instructor_comments
-      label: Comments
-      hint: Comments about the instructor
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: program_satisfaction
-      label: Program Satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Neutral
-      - Dissatisfied
-      required: false
-    - id: 15
-      name: instructor_phone
-      label: Phone Number
-      hint: 'Format: 123-456-7890'
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: instructor_email
-      label: Email
-      hint: 'Format: jimmy@example.com'
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: instructor_address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: comments
-      label: Comments
-      hint: null
+      name: written_feedback
+      label: Additional Feedback for the Instructor
+      hint: Optional — share specifics in your own words.
       type: note
       options: []
       required: false

@@ -1,42 +1,27 @@
 # Home Inspection Booking Form - Help Guide
+
 ## Purpose
-The Home Inspection Booking Form is used to collect information from the user for a home inspection. This form is meant to be filled out by individuals or entities requesting an inspection of a specific property.
+This form books a residential home inspection. It is used by homebuyers, sellers, and agents to request a date and describe the property, and by the inspection company to schedule the visit and prepare the report. The form collects contact details, property address and type, preferred scheduling, and the scope of inspection requested.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill out the "User Details" field with your name and contact information.
-2. Select a preferred date for the inspection in the "Preferred Date" field.
-3. Provide your "Contact Info" in the "Contact Info" field.
-4. Enter the "Inspection Details" in the "Inspection Details" field.
-5. (Optional) Select "Yes" or "No" in the "Select Option" field.
-6. (Optional) Select "Yes" or "No" in the "Another Select Option" field.
-7. Enter your email address in the "Email" field.
-8. Enter your phone number in the "Phone" field.
-9. (Optional) Enter a note in the "Note" field.
-10. Enter the "Home Address" of the property to be inspected.
+Enter your contact information and the full property address first. Choose the property type and inspection type, then pick your preferred date and time window. Add square footage and any access instructions or specific concerns in Additional Details before submitting. You will receive a confirmation with the final time, fee, and what is included.
 
 ## Field-by-Field Explanation
-### User Details
-* **User Details (text)**: Please enter your name and any additional contact information you'd like to provide.
-### Preferred Date
-* **Preferred Date (date)**: Select the date on which you would like the inspection to be conducted. Please note that the inspection will be scheduled on the selected date if possible.
-### Contact Info
-* **Contact Info (text)**: Provide your contact information so we can get in touch with you.
-### Inspection Details
-* **Inspection Details (text)**: Enter any additional information about the property you would like the inspector to be aware of.
-### Notes
-* **Notes (text)**: (Optional) Enter any additional notes or comments for the inspector.
-### Select Option
-* **Select Option (select_multiple)**: Select "Yes" if you have specific requirements or requests for the inspection, or "No" if you don't have any specific requirements.
-### Another Select Option
-* **Another Select Option (select_multiple)**: Select "Yes" if you have specific requirements or requests for the inspection, or "No" if you don't have any specific requirements.
-### Email
-* **Email (email)**: Enter your email address so we can get in touch with you.
-### Phone
-* **Phone (text)**: Enter your phone number so we can contact you.
-### Note
-* **Note (note)**: This is a space to enter any additional information or comments.
-### Home Address
-* **Home Address (text)**: Enter the address of the property you would like to be inspected.
-### Select Option
-* **Select Option (select_multiple)**: Select "Yes" if you have specific requirements or requests for the inspection, or "No" if you don't have any specific requirements.
+
+* **Full Name**: Booking contact. Required.
+* **Email Address**: For confirmation and report delivery. Required.
+* **Phone Number**: For scheduling and access coordination. Required.
+* **Property Address**: Street, city, and zip of the home. Required.
+* **Property Type**: Single Family Home, Condo, Townhouse, Multi-Family, or New Construction.
+* **Preferred Inspection Date**: First-choice date. The company will confirm availability.
+* **Preferred Time**: Morning, Afternoon, or Flexible.
+* **Inspection Type**: Standard Home Inspection, Pre-Listing Inspection, New Construction Phase, or Re-Inspection.
+* **Approximate Square Footage**: Number only, e.g., 1800. Used for quoting.
+* **Additional Details**: Age of home, gate codes, or areas of concern.
+
+## Before publishing
+State clearly what the inspection covers and what it does not, and that the report is an opinion based on visible conditions at the time of inspection — not a warranty, code compliance certification, or guarantee of future condition. Publish your fee basis, cancellation policy, and how you handle access to occupied properties. Do not imply licensing or regulatory compliance beyond what your inspectors actually hold in that jurisdiction, and handle address and contact data under your privacy policy.
+
+## Tips
+* Include lockbox or gate code instructions in Additional Details to avoid rescheduling.
+* If you need ancillary services such as radon or sewer scope, add them as separate options before publishing rather than asking clients to write them in.

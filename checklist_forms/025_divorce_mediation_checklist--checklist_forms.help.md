@@ -1,146 +1,72 @@
 # Divorce Mediation Checklist - Help Guide
+
 ## Purpose
-This form is designed to gather essential information from clients regarding their divorce mediation process. The information collected will be used to guide the mediation sessions and help reach a fair and satisfactory resolution for all parties involved.
+
+This checklist is used by a mediator or mediation practice to prepare for a divorce mediation session and make sure nothing important is overlooked. Either party can complete it ahead of a session so the mediator can tailor the agenda to their goals, concerns, and level of readiness. It collects the parties' mediation goals, the topics they want covered, any relevant court filings or financial concerns, and how ready each side is to negotiate.
 
 ## How To Complete This Form
+
 To complete this form, please follow these steps:
 
-1. Review each page carefully and answer the questions accurately and thoroughly.
-2. Fill out all required fields, denoted by an asterisk (\*) next to the field label.
-3. For select multiple fields, choose all relevant options that apply to your situation.
-4. Use the text fields to provide detailed information as requested.
-5. If you have any questions or concerns, please don't hesitate to contact us.
+1. Answer each question honestly; the checklist is most useful when it reflects the real situation.
+2. Complete all required fields, denoted by an asterisk (\*) next to the field label.
+3. For "select all that apply" fields, check every option that fits your situation, not just the first one.
+4. Use the text fields to add specifics such as case numbers, court filings, or financial concerns.
+5. If a question does not apply to you, you can leave it blank unless it is required.
 
 ## Field-by-Field Explanation
 
-### 1. Client Information (\*)
-Provide your name, contact information, and any other relevant details about yourself.
+### 1. Your Full Name (\*)
+Enter the name of the person completing this checklist so the mediator can match it to the case file.
 
-*   **Client Information**: This is the first page of the form, where you'll provide your name, contact information, and any other relevant details about yourself.
+### 2. Your Email Address (\*)
+Provide the email where the mediator can reach you with session updates.
 
-### 2. Mediation Goals (\*)
-Choose all relevant goals for the mediation process.
+### 3. Mediation Goals (\*)
+Select everything you hope to accomplish through mediation, such as reaching a written agreement, improving communication, clarifying the financial picture, deciding parenting arrangements, or avoiding court litigation.
 
-*   **Mediation Goals**: This field is essential as it helps the mediator understand what you hope to achieve through the mediation process. Select all relevant goals that apply to your situation, such as "Reach Agreement," "Understand Needs," or "Clarify Expectations."
+### 4. Topics to Address (\*)
+Check every issue the mediation should cover, including child custody and parenting time, child support, spousal support, property division, debt division, or retirement accounts. Choose "Other" if something important is not listed.
 
-### 3. Session Details (Optional)
-Please provide any relevant details about the mediation session.
+### 5. Preferred Custody Arrangement
+Choose the parenting arrangement you hope mediation will produce, such as joint legal and physical custody, or primary custody with one parent. Select "Undecided" if you are still weighing your options.
 
-*   **Session Details**: This field is used to gather additional information about the mediation session. Provide any relevant details about the session that may be helpful for the mediator.
+### 6. Financial Documents Collected
+Check each financial document already gathered for the session, such as tax returns, bank statements, pay stubs, mortgage statements, or credit card statements. Select "None Yet" if documents have not been collected.
 
-### 4. Client Readiness (Optional)
-Indicate your level of readiness for the mediation process.
+### 7. Level of Conflict
+Rate the current level of conflict between the parties: low, moderate, or high. This helps the mediator plan how to structure the session.
 
-*   **Client Readiness**: This field helps the mediator understand your level of readiness for the mediation process. Choose "High," "Medium," or "Low" to indicate your level of readiness.
+### 8. Communication Style
+Describe how the parties prefer to communicate during sessions, such as open and collaborative, guided by the mediator, or limited direct contact.
 
-### 5. Legal Information (Optional)
-Please provide any relevant legal information about your situation.
+### 9. Readiness to Mediate
+Indicate how ready the parties are to negotiate in good faith today: ready, partially ready, or not yet ready.
 
-*   **Legal Information**: This field is used to gather information about any legal aspects of your situation. Provide any relevant legal details as requested.
+### 10. Emotional State Entering Mediation
+Select the words that best describe how either party is feeling today, such as anxious, angry, sad, hopeful, calm, or overwhelmed. This helps the mediator pace the session sensitively.
 
-### 6. Financial Information (Optional)
-Please provide any relevant financial information about your situation.
+### 11. Legal Representation (\*)
+Let the mediator know who has a lawyer available to review the final agreement, so expectations about review time are clear.
 
-*   **Financial Information**: This field is used to gather information about any financial aspects of your situation. Provide any relevant financial details as requested.
+### 12. Existing Court Orders or Filings
+List any pending court filings, temporary orders, or case numbers relevant to mediation, so the mediator can account for deadlines.
 
-### 7. Communication Style (Optional)
-Choose your preferred communication style during the mediation process.
+### 13. Financial Concerns
+Briefly describe the main financial concerns mediation should address, such as support levels, property, or debts.
 
-*   **Communication Style**: This field helps the mediator understand how you prefer to communicate during the mediation process. Select "Open," "Closed," or "Collaborative" to indicate your preferred communication style.
+### 14. Next Session Date
+Enter the date of the upcoming mediation session or the date you would like to schedule.
 
-### 8. Conflict Level (Optional)
-Indicate the level of conflict in your situation.
+### 15. Session Notes
+Add any details about the session, such as location, attendance, or the agenda.
 
-*   **Conflict Level**: This field helps the mediator understand the level of conflict in your situation. Choose "High," "Medium," or "Low" to indicate the conflict level.
+### 16. Additional Notes
+Use this space for any other observations or follow-up items that do not fit the fields above.
 
-### 9. Priority Issues (Optional)
-Choose all relevant priority issues for the mediation process.
+## Before publishing
 
-*   **Priority Issues**: This field is essential as it helps the mediator understand the key issues that need to be addressed during the mediation process. Select all relevant priority issues that apply to your situation, such as "Emotional," "Practical," "Spiritual," or "Financial."
-
-### 10. Client Emotions (Optional)
-Indicate your current emotional state.
-
-*   **Client Emotions**: This field helps the mediator understand your current emotional state. Choose "Angry," "Sad," "Scared," or "Hopeful" to indicate your current emotional state.
-
-### 11. Client Expectations (Optional)
-Choose all relevant expectations for the mediation process.
-
-*   **Client Expectations**: This field helps the mediator understand your expectations for the mediation process. Select all relevant expectations that apply to your situation, such as "Joint Custody," "Custody of One Parent," "Financial Support," or "Other."
-
-### 12. Mediation Process (Required)
-Choose the type of mediation process you prefer.
-
-*   **Mediation Process**: This field helps the mediator understand the type of mediation process you prefer. Select "Facilitative," "Evaluative," or "Evaluative Facilitative" to indicate your preferred mediation process.
-
-### 13. Mediation Goals 2 (Required)
-Choose all relevant goals for the second mediation process.
-
-*   **Mediation Goals 2**: This field is essential as it helps the mediator understand what you hope to achieve through the second mediation process. Select all relevant goals that apply to your situation, such as "Reach Agreement," "Understand Needs," or "Clarify Expectations."
-
-### 14. Communication Style 2 (Optional)
-Choose your preferred communication style during the second mediation process.
-
-*   **Communication Style 2**: This field helps the mediator understand how you prefer to communicate during the second mediation process. Select "Open," "Closed," or "Collaborative" to indicate your preferred communication style.
-
-### 15. Conflict Level 2 (Optional)
-Indicate the level of conflict in your second mediation process.
-
-*   **Conflict Level 2**: This field helps the mediator understand the level of conflict in your second mediation process. Choose "High," "Medium," or "Low" to indicate the conflict level.
-
-### 16. Priority Issues 2 (Optional)
-Choose all relevant priority issues for the second mediation process.
-
-*   **Priority Issues 2**: This field is essential as it helps the mediator understand the key issues that need to be addressed during the second mediation process. Select all relevant priority issues that apply to your situation, such as "Emotional," "Practical," "Spiritual," or "Financial."
-
-### 17. Client Emotions 2 (Optional)
-Indicate your current emotional state during the second mediation process.
-
-*   **Client Emotions 2**: This field helps the mediator understand your current emotional state during the second mediation process. Choose "Angry," "Sad," "Scared," or "Hopeful" to indicate your current emotional state.
-
-### 18. Client Expectations 2 (Optional)
-Choose all relevant expectations for the second mediation process.
-
-*   **Client Expectations 2**: This field helps the mediator understand your expectations for the second mediation process. Select all relevant expectations that apply to your situation, such as "Joint Custody," "Custody of One Parent," "Financial Support," or "Other."
-
-### 19. Session Details 2 (Optional)
-Please provide any relevant details about the second mediation session.
-
-*   **Session Details 2**: This field is used to gather additional information about the second mediation session. Provide any relevant details about the session that may be helpful for the mediator.
-
-### 20. Notes (Optional)
-Add any additional comments or notes about your situation.
-
-*   **Notes**: This field is used to gather any additional comments or notes about your situation. Provide any relevant details that may be helpful for the mediator.
-
-### 21. Client Readiness 2 (Optional)
-Indicate your level of readiness for the second mediation process.
-
-*   **Client Readiness 2**: This field helps the mediator understand your level of readiness for the second mediation process. Choose "High," "Medium," or "Low" to indicate your level of readiness.
-
-### 22. Legal Information 2 (Optional)
-Please provide any relevant legal information about your situation.
-
-*   **Legal Information 2**: This field is used to gather information about any legal aspects of your situation. Provide any relevant legal details as requested.
-
-### 23. Financial Information 2 (Optional)
-Please provide any relevant financial information about your situation.
-
-*   **Financial Information 2**: This field is used to gather information about any financial aspects of your situation. Provide any relevant financial details as requested.
-
-### 24. Communication Style 2 (Optional)
-Choose your preferred communication style during the second mediation process.
-
-*   **Communication Style 2**: This field helps the mediator understand how you prefer to communicate during the second mediation process. Select "Open," "Closed," or "Collaborative" to indicate your preferred communication style.
-
-### 25. Conflict Level 2 (Optional)
-Indicate the level of conflict in your second mediation process.
-
-*   **Conflict Level 2**: This field helps the mediator understand the level of conflict in your second mediation process. Choose "High," "Medium," or "Low" to indicate the conflict level.
-
-### 25. Priority Issues 2 (Optional)
-Choose all relevant priority issues for the second mediation process.
-
-*   **Priority Issues 2**: This field is essential as it helps the mediator understand the key issues that need to be addressed during the second mediation process. Select all relevant priority issues that apply to your situation, such as "Emotional," "Practical," "Spiritual," or "Financial."
-
-Please note that fields 1-12 are for the initial mediation process, and fields 13-25 are for the second mediation process. Please answer all required fields (denoted by \*) and provide as much detail as possible for non-required fields.
+- This form collects sensitive family and financial information. Store responses securely, limit access to the mediation team, and follow your jurisdiction's data protection rules before making the form live.
+- Mediation is confidential, but a completed checklist may still become part of the case record if shared. Advise parties not to include information they would not want disclosed to the other side or a court.
+- The form is a preparation aid, not legal advice and not a substitute for independent counsel. Include a notice that nothing in this checklist creates an attorney-client relationship and that parties should have any final agreement reviewed by a lawyer.
+- Add your practice's confidentiality and conflict-of-interest statements to the form introduction so parties know how their answers will be handled before they submit.

@@ -1,85 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: customer_experience_enhancement_feedback_form
+    title: Customer Experience Improvement Feedback
     pages:
     - id: 1
       name: customer_experience
-      label: How do you feel about our customer service?
-      hint: null
-      type: select_multiple
+      label: Overall Experience With Our Team
+      hint: Thinking about your most recent visit or interaction, how would you rate it overall?
+      type: select_one
       options:
-      - Terrible
-      - Bad
+      - Very poor
+      - Poor
+      - Fair
       - Good
-      - Very Good
       - Excellent
-      required: false
+      required: true
     - id: 2
       name: service_quality
-      label: How would you rate the quality of our service?
-      hint: null
+      label: Staff Helpfulness Rating 1 To 5
+      hint: Rate how helpful our staff were, where 1 means not at all helpful and 5 means extremely helpful.
       type: number
       options: []
       required: false
     - id: 3
       name: product_quality
-      label: How would you rate the quality of our product or service?
-      hint: null
+      label: Product Quality
+      hint: How satisfied are you with the product or service you purchased?
       type: select_one
       options:
       - Poor
       - Fair
       - Good
-      - Very Good
+      - Very good
       - Excellent
       required: false
     - id: 4
+      name: recommend
+      label: Would You Recommend Us
+      hint: Based on today's experience, would you send a friend our way?
+      type: select_one
+      options:
+      - 'Yes'
+      - Maybe
+      - 'No'
+      required: false
+    - id: 5
       name: feedback
-      label: What can we improve?
-      hint: null
+      label: What Should We Improve
+      hint: Tell us the one thing that would have made your experience better.
       type: text
       options: []
       required: false
-    - id: 5
-      name: email
-      label: Your email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 6
-      name: name
-      label: Your name
-      hint: null
+      name: message
+      label: Additional Comments
+      hint: Anything else you would like us to know - praise, complaints, or details we missed.
       type: text
       options: []
       required: false
     - id: 7
-      name: phone
-      label: Your phone
-      hint: null
+      name: name
+      label: Your Name
+      hint: Optional - helps us connect your feedback to your visit.
       type: text
       options: []
       required: false
     - id: 8
-      name: message
-      label: Additional comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: cancel
-      label: Cancel
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Only needed if you would like a manager to follow up with you.
+      type: email
       options: []
       required: false

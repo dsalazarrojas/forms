@@ -1,89 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: state_football_championship_t_shirt_order_form
+    title: State Football Championship T-Shirt Order Form
     pages:
     - id: 1
-      name: user_info
-      label: User Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name for the order
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: custom_shirt_info
-      label: Custom Shirt Info
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter an email address for order confirmation
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: team_info
-      label: Team Info
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached (optional)
       type: text
       options: []
       required: false
     - id: 4
-      name: t_shirt_size
-      label: T-Shirt Size
-      hint: null
-      type: select_one
-      options:
-      - Small
-      - Medium
-      - Large
-      - X-Large
-      - XX-Large
-      required: false
-    - id: 5
-      name: t_shirt_color
-      label: T-Shirt Color
-      hint: null
-      type: select_one
-      options:
-      - Blue
-      - Red
-      - Green
-      - Yellow
-      - White
-      required: false
-    - id: 6
-      name: t_shirt_text
-      label: T-Shirt Text
-      hint: null
+      name: team_name
+      label: Team Name
+      hint: Enter the team name to print on the shirt
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: t_shirt_size
+      label: T-Shirt Size
+      hint: Select your preferred t-shirt size
+      type: select_one
+      options:
+      - Youth Small
+      - Youth Medium
+      - Youth Large
+      - Adult Small
+      - Adult Medium
+      - Adult Large
+      - Adult X-Large
+      - Adult XX-Large
+      required: true
+    - id: 6
+      name: t_shirt_color
+      label: T-Shirt Color
+      hint: Select the shirt color
+      type: select_one
+      options:
+      - Navy
+      - Red
+      - Royal Blue
+      - White
+      - Black
+      - Gray
+      required: true
     - id: 7
-      name: t_shirt_number
-      label: T-Shirt Number
-      hint: null
+      name: t_shirt_text
+      label: Custom Text
+      hint: Enter the custom text to print (e.g., player name or slogan, optional)
       type: text
       options: []
       required: false
     - id: 8
-      name: order_quantity
-      label: Order Quantity
-      hint: null
-      type: number
+      name: t_shirt_number
+      label: Jersey Number
+      hint: Enter the jersey number to print, if any (optional)
+      type: text
       options: []
       required: false
     - id: 9
+      name: order_quantity
+      label: Order Quantity
+      hint: Enter how many shirts you would like to order
+      type: number
+      options: []
+      required: true
+    - id: 10
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Select how you would like to pay
       type: select_one
       options:
       - Cash
       - Credit Card
       - PayPal
-      - Apple Pay
-      required: false
-    - id: 10
-      name: order_details
-      label: Order Details
-      hint: null
-      type: note
+      - Other
+      required: true
+    - id: 11
+      name: pickup_or_delivery
+      label: Pickup or Delivery
+      hint: Select how you would like to receive your order
+      type: select_one
+      options:
+      - Pickup at Event
+      - Ship to Address
+      required: true
+    - id: 12
+      name: special_instructions
+      label: Special Instructions
+      hint: Add any special requests for your order (optional)
+      type: text
       options: []
       required: false

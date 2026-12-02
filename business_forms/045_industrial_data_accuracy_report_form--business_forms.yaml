@@ -1,79 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_data_accuracy_report_form
+    title: Industrial Data Accuracy Report
     pages:
     - id: 1
       name: form_header
-      label: Form
-      hint: null
+      label: Report Title
+      hint: Short title for this report, e.g. Line 3 sensor variance — Q2 batch
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: data_discrepancy_type
       label: Discrepancy Type
-      hint: null
+      hint: Select the nature of the data issue
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      required: false
+      - Measurement Error
+      - Missing Records
+      - Duplicate or Conflicting Entry
+      - Calculation or Formula Error
+      - System Sync Failure
+      - Other
+      required: true
     - id: 3
       name: severity_rating
       label: Severity Rating
-      hint: null
+      hint: Assess impact on operations, safety, or reporting
       type: select_one
       options:
-      - Critical
-      - Moderate
-      - Minor
-      required: false
+      - Critical — Immediate action required
+      - Moderate — Affects accuracy, workaround available
+      - Minor — Cosmetic or low-impact
+      required: true
     - id: 4
       name: data_discrepancy_description
       label: Data Discrepancy Description
-      hint: Please describe the discrepancy.
+      hint: Describe what is wrong, expected vs actual values, affected system and date range
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: evidence_attachment
-      label: Evidence Attachment
-      hint: null
+      label: Evidence Reference
+      hint: List attached files or links, e.g. screenshot names, log IDs, or spreadsheet references
       type: text
       options: []
       required: false
     - id: 6
       name: corrective_action
-      label: Corrective Action
-      hint: null
+      label: Corrective Action Taken
+      hint: Describe steps already taken or planned to correct the data
       type: text
       options: []
       required: false
     - id: 7
       name: corrective_action_status
       label: Corrective Action Status
-      hint: null
+      hint: Current state of the correction effort
       type: select_one
       options:
       - Open
       - In Progress
-      - Closed
-      required: false
+      - Closed — Verified
+      required: true
     - id: 8
       name: form_submitted_by
-      label: Form Submitted By
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Submitted By
+      hint: Full name of the person filing this report
+      type: text
+      options: []
+      required: true
     - id: 9
       name: form_completed_date
-      label: Form Completed Date
-      hint: null
+      label: Report Date
+      hint: Date this report was completed
       type: date
       options: []
-      required: false
+      required: true

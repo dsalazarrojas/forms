@@ -12,180 +12,167 @@
 inputSchema:
   type: object
   properties:
-    title: workplace_culture_quiz
+    title: Workplace Culture Quiz
     pages:
     - id: 1
-      name: employee_satisfaction
-      label: employee_satisfaction
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: role_tenure
+      label: How long have you worked here?
+      hint: Choose the range that best matches how long you have been with the company.
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1 to 3 years
+      - 4 to 6 years
+      - More than 6 years
+      required: true
     - id: 2
-      name: company_values
-      label: company_values
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: employee_satisfaction
+      label: I am satisfied with my job overall.
+      hint: Choose the answer that best matches how you feel.
+      type: select_one
+      options:
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
     - id: 3
-      name: mission_alignment
-      label: mission_alignment
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: company_values
+      label: My company puts its stated values into practice every day.
+      hint: Choose the answer that best matches how you feel.
+      type: select_one
+      options:
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
     - id: 4
-      name: culture_fidelity
-      label: culture_fidelity
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: mission_alignment
+      label: I understand how my daily work connects to the company mission.
+      hint: Choose the answer that best matches how you feel.
+      type: select_one
+      options:
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
     - id: 5
-      name: company_mission
-      label: company_mission
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: team_spirit
-      label: team_spirit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
+      label: I feel a strong sense of team spirit with my work group.
+      hint: Choose the answer that best matches how you feel.
+      type: select_one
+      options:
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
+    - id: 6
       name: leadership_support
-      label: leadership_support
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
+      label: My manager supports me and my professional growth.
+      hint: Choose the answer that best matches how you feel.
+      type: select_one
+      options:
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
+    - id: 7
       name: collaboration
-      label: collaboration
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: People here collaborate well across departments.
+      hint: Choose the answer that best matches how you feel.
+      type: select_one
+      options:
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
+    - id: 8
+      name: communication
+      label: I am kept informed about decisions that affect my work.
+      hint: Choose the answer that best matches how you feel.
+      type: select_one
+      options:
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
     - id: 9
-      name: innovation
-      label: innovation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: communication
-      label: communication
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: trust_and_teamwork
-      label: trust_and_teamwork
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: job_satisfaction
-      label: job_satisfaction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: diversity_equity
-      label: diversity_equity
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: inclusion
-      label: inclusion
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: growth_and_development
-      label: growth_and_development
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
       name: recognition
-      label: recognition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: feedback_and_comments
-      label: feedback_and_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
+      label: Good work is recognized and appreciated here.
+      hint: Choose the answer that best matches how you feel.
+      type: select_one
+      options:
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
+    - id: 10
       name: work_life_balance
-      label: work_life_balance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
+      label: I can maintain a healthy balance between work and life.
+      hint: Choose the answer that best matches how you feel.
+      type: select_one
+      options:
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
+    - id: 11
       name: job_security
-      label: job_security
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: company_fulfillment
-      label: company_fulfillment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: team_satisfaction
-      label: team_satisfaction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: company_image
-      label: company_image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: leadership_clarity
-      label: leadership_clarity
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: communication
-      label: communication
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: feedback
-      label: feedback
-      hint: null
+      label: I feel secure in my current position.
+      hint: Choose the answer that best matches how you feel.
+      type: select_one
+      options:
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
+    - id: 12
+      name: diversity_equity
+      label: My company values diverse perspectives and treats employees fairly.
+      hint: Choose the answer that best matches how you feel.
+      type: select_one
+      options:
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
+    - id: 13
+      name: growth_and_development
+      label: I have opportunities to learn and grow in my role.
+      hint: Choose the answer that best matches how you feel.
+      type: select_one
+      options:
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
+    - id: 14
+      name: feedback_and_comments
+      label: Additional feedback about our workplace culture.
+      hint: Share any examples, suggestions, or concerns you would like leadership to hear.
       type: text
       options: []
       required: false

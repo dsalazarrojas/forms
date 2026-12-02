@@ -1,33 +1,35 @@
-# customer_complaint_report_form - Help Guide
+# Customer Complaint Report — Help Guide
+
 ## Purpose
-The purpose of this form is to collect and document customer complaints in a structured manner, allowing businesses to identify and address issues promptly.
+
+This form captures customer complaints in a structured way so they can be investigated and resolved quickly. It is used by customers to report an issue and by support, quality, or billing staff to log complaints received by phone, email, or in person. The form collects contact details, a clear description of the problem, incident timing, and categorization so the right team can take ownership.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter the customer's complaint in the first field.
-2. Provide the customer's contact information, including their name and email address.
-3. If applicable, add the customer's phone number for further communication.
-4. Choose a category and subcategory that best describes the complaint.
-5. Select the person or team member assigned to handle the complaint.
-6. Add any relevant notes or comments.
+
+1. Enter the customer's name, email, and phone, then write a one-line summary and a detailed description of what went wrong.
+2. Select the complaint category and any specific issues that apply, and enter the date and time the incident occurred.
+3. Leave Assigned To and Internal Notes for the team handling the case — assign the right owner and record follow-up steps and the resolution offered.
 
 ## Field-by-Field Explanation
 
-* **Customer Complaint** (`customer_complaint`, text, required): Enter a brief description of the customer's complaint.
-* **Contact Name** (`contact_name`, text, optional): Enter the customer's name, if provided.
-* **Email** (`email`, email, optional): Enter the customer's email address, if provided.
-* **Phone** (`phone`, text, optional): Enter the customer's phone number, if provided.
-* **Description** (`description`, text, optional): Provide a detailed description of the complaint.
-* **Category** (`category`, select_one, optional): Select a category that best describes the complaint (e.g., Product, Service, Billing, etc.).
-* **Subcategory** (`subcategory`, select_multiple, optional): Select one or more subcategories related to the complaint.
-* **Date** (`date`, date, optional): Enter the date when the complaint was received.
-* **Time** (`time`, time, optional): Enter the time when the complaint was received.
-* **Assigned To** (`assigned_to`, select_one, optional): Select the person or team member assigned to handle the complaint.
-* **Notes** (`notes`, note, optional): Add any relevant notes or comments for follow-up actions.
+* **Complaint Summary** (required): One-line summary of the issue. Example: "Charged twice for order #8841 on Jan 4."
+* **Customer Full Name** (required): The complainant's name as it should appear in correspondence.
+* **Customer Email Address** (required): Valid email for sending the case number and follow-up.
+* **Customer Phone Number** (optional): Best number for urgent callback. Include country code for international numbers.
+* **Detailed Description** (required): Full account of what happened, impact on the customer, and desired outcome. Include order numbers or receipt references if available.
+* **Complaint Category** (required): Choose Product Quality, Service Experience, Billing and Payment, Shipping and Delivery, Website or App Issue, or Other.
+* **Specific Issue** (optional): Check any that apply: Defective or Damaged Product, Wrong Item Sent, Late or Missing Delivery, Incorrect Charge, Rude or Unhelpful Staff, or Technical Error.
+* **Date of Incident** (required): Date the problem occurred or was first noticed.
+* **Time of Incident** (optional): Approximate time, useful for service or staffing issues.
+* **Assigned To** (optional): Person or team now responsible for investigation. Front-line staff should leave as Unassigned if unsure.
+* **Internal Notes** (optional): Private tracking notes, callbacks, and resolution details — not shared with the customer.
+
+## Before Publishing
+
+Customize the category and specific-issue lists to match your actual products, services, and escalation paths — delete options you never use and add any missing ones. Decide who owns each category so complaints do not stall after submission. This form is an intake and tracking tool only; it does not guarantee a specific outcome or timeframe, so set expectations in your auto-reply. Retain complaint data only as long as your privacy and retention policies allow, and restrict Internal Notes to staff. If you collect complaints in a regulated industry, have legal review your retention and acknowledgment language before publishing.
 
 ## Tips
-* Make sure to keep the complaint description concise and clear.
-* Use the category and subcategory fields to ensure that the complaint is properly documented.
-* Use the select_one fields (Category and Assigned To) to choose the most relevant options.
-* Use the select_multiple field for Subcategory to select multiple relevant options if necessary.
-* Use the note field for Notes for any additional information or follow-up actions.
+
+* Ask the customer to include order ID, invoice number, or photos where relevant — it cuts investigation time in half.
+* Acknowledge receipt within one business day even if you cannot resolve immediately.
+* Use Internal Notes to log every contact attempt and the final resolution so you have a complete audit trail.

@@ -1,78 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: writing_center_appointment_request
+    title: Writing Center Appointment Request
     pages:
     - id: 1
-      name: first_page
-      label: writing_center_appointment_request
-      hint: null
-      type: note
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as enrolled.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: student_info
-      label: student_info
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter your school email where we can send the appointment confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: subject
-      label: subject
-      hint: null
+      name: course_subject
+      label: Course or Subject
+      hint: Enter the course code or subject for this appointment (e.g., ENG 101, History 210).
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: level
-      label: level
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: assignment_type
+      label: Assignment Type
+      hint: Select the type of writing you need help with.
+      type: select_one
+      options:
+      - Essay or academic paper
+      - Research paper or literature review
+      - Resume or cover letter
+      - Personal statement or application
+      - Other
+      required: true
     - id: 5
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: start_time
-      label: start_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: end_time
-      label: end_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: preferred_facilitator
-      label: preferred_facilitator
-      hint: null
+      name: support_needed
+      label: Type of Support Requested
+      hint: Select all areas where you would like feedback.
       type: select_multiple
       options:
-      - Writing Specialist
-      - Writing Tutor
-      - English Professor
+      - Brainstorming and ideas
+      - Structure and organization
+      - Grammar, style, and clarity
+      - Citations and formatting
+      - Revision and final review
       required: false
-    - id: 9
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: text
+    - id: 6
+      name: preferred_date
+      label: Preferred Appointment Date
+      hint: Choose your first-choice date for the appointment.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: preferred_start_time
+      label: Preferred Start Time
+      hint: Select the time you would like the appointment to begin.
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: preferred_end_time
+      label: Preferred End Time
+      hint: Select when you would like the appointment to end, if known.
+      type: time
       options: []
       required: false
+    - id: 9
+      name: preferred_facilitator
+      label: Preferred Facilitator Type
+      hint: Choose a preference, or select No Preference if any tutor can help.
+      type: select_one
+      options:
+      - No preference
+      - Writing Tutor
+      - Writing Specialist
+      - English Professor
+      required: false
     - id: 10
-      name: first_page_2
-      label: first_page_2
-      hint: null
-      type: note
+      name: additional_comments
+      label: Additional Details or Questions
+      hint: Briefly describe your draft status, specific concerns, or what you would like to focus on.
+      type: text
       options: []
       required: false

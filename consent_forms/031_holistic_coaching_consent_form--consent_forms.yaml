@@ -1,193 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: holistic_coaching_consent_form
+    title: Holistic Life Coaching Client Consent Form
     pages:
     - id: 1
-      name: coaching_goals
-      label: Coaching Goals
-      hint: null
+      name: client_full_name
+      label: Client Full Name
+      hint: Your full legal name, as it should appear on the signed agreement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: consent_date
-      label: Consent Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: coaching_approach
-      label: Coaching Approach
-      hint: null
-      type: select_one
-      options:
-      - options1
-      - options2
-      - options3
-      required: false
-    - id: 4
-      name: email_address
+      name: client_email
       label: Email Address
-      hint: null
+      hint: Used for session confirmations, worksheets, and program updates.
       type: email
       options: []
-      required: false
-    - id: 5
-      name: phone_number
+      required: true
+    - id: 3
+      name: client_phone
       label: Phone Number
-      hint: null
+      hint: Optional. A number your coach may use to confirm or reschedule sessions.
       type: text
       options: []
       required: false
-    - id: 6
-      name: onboarding_date
-      label: Onboarding Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
+    - id: 4
       name: emergency_contact
       label: Emergency Contact
-      hint: null
+      hint: Name and phone number of a person to contact if an emergency occurs
+        during a session.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: consent_type
-      label: Consent Type
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 5
+      name: coaching_goals
+      label: Coaching Goals
+      hint: In your own words, what you want to achieve through coaching over the
+        next few months.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: coaching_approach
+      label: Preferred Session Format
+      hint: How you would like to meet for your coaching sessions.
+      type: select_one
       options:
-      - I agree
-      - I do not agree
-      required: false
+      - Virtual video sessions
+      - Phone sessions
+      - In-person sessions
+      required: true
+    - id: 7
+      name: onboarding_date
+      label: First Session Date
+      hint: The date of your first scheduled session.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: onboarding_time
+      label: First Session Time
+      hint: The start time of your first session, in your local time zone.
+      type: time
+      options: []
+      required: true
     - id: 9
-      name: onboarding_details
-      label: Onboarding Details
-      hint: null
+      name: onboarding_location
+      label: Session Location
+      hint: The meeting address or video-call link for your sessions. Leave blank
+        for phone sessions.
       type: text
       options: []
       required: false
     - id: 10
-      name: onboarding_time
-      label: Onboarding Time
-      hint: null
-      type: time
-      options: []
+      name: consent_type
+      label: Consents Given
+      hint: Select every item you agree to. You can change these choices later in
+        writing.
+      type: select_multiple
+      options:
+      - Keep written session notes for my coaching record
+      - Send me email reminders between sessions
+      - Send me occasional program updates and offers
       required: false
     - id: 11
+      name: client_consent
+      label: Coaching Agreement Consent
+      hint: Your decision on the coaching agreement, including its cancellation
+        policy.
+      type: select_one
+      options:
+      - I agree to the coaching agreement and cancellation policy
+      - I do not agree
+      required: true
+    - id: 12
       name: consent_confirmation
-      label: Consent Confirmation
-      hint: null
+      label: What Signing Means
+      hint: Coaching supports personal growth and accountability but is not
+        therapy, medical treatment, or financial advice. What you share stays
+        confidential except where disclosure is required by law.
       type: note
       options: []
       required: false
-    - id: 12
-      name: onboarding_method
-      label: Onboarding Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
     - id: 13
-      name: onboarding_location
-      label: Onboarding Location
-      hint: null
-      type: text
+      name: consent_date
+      label: Consent Date
+      hint: The date you sign this form.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 14
       name: client_signature
       label: Client Signature
-      hint: null
-      type: note
+      hint: Type your full legal name to sign this consent form.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 15
       name: coach_signature
       label: Coach Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: client_phone
-      label: Client Phone
-      hint: null
+      hint: The coach types their full name to countersign after reviewing the
+        form with the client.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: client_email
-      label: Client Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: onboarding_time_2
-      label: Onboarding Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: onboarding_date_2
-      label: Onboarding Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: emergency_contact_2
-      label: Emergency Contact 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: onboarding_method_2
-      label: Onboarding Method 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 22
-      name: onboarding_status
-      label: Onboarding Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: onboarding_location_2
-      label: Onboarding Location 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: client_consent
-      label: Client Consent
-      hint: null
-      type: select_multiple
-      options:
-      - I agree
-      - I do not agree
-      required: false
-    - id: 25
-      name: consent_date_2
-      label: Consent Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true

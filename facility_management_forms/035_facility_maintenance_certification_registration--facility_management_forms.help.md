@@ -1,90 +1,39 @@
-# facility_maintenance_certification_registration - Help Guide
+# Facility Maintenance Certification Registration - Help Guide
 ## Purpose
-The facility maintenance certification registration form is used to register facility maintenance certification. It captures information about the participant, employer, and certification session.
+This form registers facility maintenance professionals for a certification training session. Technicians, or coordinators registering on their behalf, use it to reserve a spot and provide the training provider with their contact details, employer, and experience level. The form collects the participant's name and contact information, their employer, the certification program, a preferred session date, and any accommodations they need.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Enter your participant details in the **Participant Details** section.
-2. Provide your employer details in the **Employer Details** section.
-3. Enter session details in the **Session Details** section.
-4. Select your certification status in the **Participant Certification** section.
-5. Update your certification status in the **Certification Session Status Update** section.
-6. Enter your facility manager's name and email in the **Facility Manager** section if applicable.
-7. Select your schedule and certification session status in the **Schedule** and **Certification Session Status** sections.
-8. Enter your availability in the **Availability** section.
-9. Select your training provider and employer type in the **Training Provider** and **Employer Type** sections.
-10. Update your certification status in the **Certification Status** section.
-11. Select your participant status in the **Participant Status** section.
-12. Select the type and status of the certification session in the **Certification Session Type** and **Certification Session Status Update** sections.
-13. Enter your facility manager's name if applicable.
-14. Enter notes for the certification session status update in the **Certification Session Status Update Notes** section.
-15. Enter any additional comments in the **Participant Comments**, **Employer Comments**, and **Certification Session Status Update Notes** sections.
+1. Enter your full legal name in the "Full Name" field.
+2. Enter your email address and phone number so the training coordinator can confirm your registration.
+3. Enter your employer's name in the "Employer Name" field, and your job title if you like.
+4. Enter the name of the certification program you are registering for in the "Certification Program" field.
+5. Choose the session date you would like to attend in the "Preferred Session Date" field.
+6. Enter where the session will be held in the "Session Location" field (optional).
+7. Choose your years of maintenance experience and prior certification status from the dropdown menus (optional).
+8. Add any accommodations you may need in the "Accommodations Needed" field.
+9. Provide emergency contact details (optional), then submit the form.
 
 ## Field-by-Field Explanation
 
-- **Participant Details (Participant Details)** (`id: 1`, `type: text`, `required: false`): Enter your name, ID, and other relevant information.
+* **Full Name** (text, required): Enter your full legal name.
+* **Email** (email, required): Enter the email address where session confirmations will be sent.
+* **Phone Number** (text, required): Enter a phone number where the training coordinator can reach you.
+* **Employer Name** (text, required): Enter the company or organization that employs you.
+* **Job Title** (text, optional): Enter your current job title or role.
+* **Certification Program** (text, required): Enter the name of the certification or training program you are registering for.
+* **Preferred Session Date** (date, required): Enter the date of the certification session you would like to attend.
+* **Session Location** (text, optional): Describe whether the session is on-site or online, and where it will be held.
+* **Years of Maintenance Experience** (select_one, optional): Choose the range that best matches your facility maintenance experience.
+* **Prior Certification Status** (select_one, optional): Choose whether you already hold a certification in this area.
+* **Accommodations Needed** (note, optional): Describe any accessibility, language, or scheduling accommodations you may need.
+* **Emergency Contact Name** (text, optional): Enter the name of someone to contact in an emergency during the session.
+* **Emergency Contact Phone** (text, optional): Enter a phone number for your emergency contact.
+* **Additional Comments** (note, optional): Add anything else the training coordinator should know about your registration.
 
-- **Employer Details (Employer Details)** (`id: 2`, `type: text`, `required: false`): Enter your employer's name, contact information, and other relevant details.
-
-- **Session Details (Session Details)** (`id: 3`, `type: text`, `required: false`): Enter session details such as date, time, and location.
-
-- **Participant Certification (Participant Certification)** (`id: 4`, `type: select_multiple`, `required: false`): Select Certified or Not certified.
-
-- **Certification Session Status (Certification Session Status)** (`id: 5`, `type: select_one`, `required: false`): Select Certified, Not Certified, or Certified pending.
-
-- **Employer Comments (Employer Comments)** (`id: 6`, `type: text`, `required: false`): Enter any comments from the employer.
-
-- **Participant Comments (Participant Comments)** (`id: 7`, `type: text`, `required: false`): Enter any additional comments from the participant.
-
-- **Facility Manager (Facility Manager)** (`id: 8`, `type: text`, `required: false`): Enter facility manager's name if applicable.
-
-- **Facility Email (Facility Email)** (`id: 9`, `type: text`, `required: false`): Enter facility manager's email if applicable.
-
-- **Participant Schedule (Participant Schedule)** (`id: 10`, `type: select_multiple`, `required: false`): Select Yes or No.
-
-- **Certification Session (Certification Session)** (`id: 11`, `type: select_multiple`, `required: false`): Select Yes or No.
-
-- **Employer Schedule (Employer Schedule)** (`id: 12`, `type: select_multiple`, `required: false`): Select Yes or No.
-
-- **Participant Availability (Participant Availability)** (`id: 13`, `type: date`, `required: false`): Enter your availability.
-
-- **Facility Manager Availability (Facility Manager Availability)** (`id: 14`, `type: date`, `required: false`): Enter facility manager's availability if applicable.
-
-- **Certification Session Availability (Certification Session Availability)** (`id: 15`, `type: date`, `required: false`): Enter certification session availability.
-
-- **Training Provider (Training Provider)** (`id: 16`, `type: select_multiple`, `required: false`): Select Yes or No.
-
-- **Employer Type (Employer Type)** (`id: 17`, `type: select_multiple`, `required: false`): Select Yes or No.
-
-- **Certification Session Status Update (Certification Session Status Update)** (`id: 18`, `type: select_one`, `required: false`): Select Certified, Not Certified, or Certified pending.
-
-- **Certification Status (Certification Status)** (`id: 19`, `type: select_one`, `required: false`): Select Active or Inactive.
-
-- **Participant Status (Participant Status)** (`id: 20`, `type: select_one`, `required: false`): Select Active or Inactive.
-
-- **Certification Session Type (Certification Session Type)** (`id: 21`, `type: select_one`, `required: false`): Select Yes or No.
-
-- **Certification Session Status Update Type (Certification Session Status Update Type)** (`id: 22`, `type: select_one`, `required: false`): Select Active or Inactive.
-
-- **Certification Session Status Update Date (Certification Session Status Update Date)** (`id: 23`, `type: date`, `required: false`): Enter the date of the certification session status update.
-
-- **Certification Session Status Update Time (Certification Session Status Update Time)** (`id: 24`, `type: time`, `required: false`): Enter the time of the certification session status update.
-
-- **Certification Session Status Update Notes (Certification Session Status Update Notes)** (`id: 25`, `type: text`, `required: false`): Enter notes for the certification session status update.
-
-- **Certification Session Status Update Facility Manager (Certification Session Status Update Facility Manager)** (`id: 26`, `type: text`, `required: false`): Enter facility manager's name if applicable.
-
-- **Participant Certification Status Update (Participant Certification Status Update)** (`id: 27`, `type: text`, `required: false`): Enter participant's certification status update.
-
-- **Employer Certification Status Update (Employer Certification Status Update)** (`id: 28`, `type: text`, `required: false`): Enter employer's certification status update.
-
-- **Certification Session Status Update Facility (Certification Session Status Update Facility)** (`id: 29`, `type: text`, `required: false`): Enter facility's certification status update.
-
-- **Certification Session Status Update Notes (Certification Session Status Update Notes)** (`id: 30`, `type: text`, `required: false`): Enter notes for the certification session status update.
-
-- **Certification Session Status Update Facility Manager (Certification Session Status Update Facility Manager)** (`id: 31`, `type: text`, `required: false`): Enter facility manager's name if applicable.
-
-- **Participant Certification Status (Participant Certification Status)** (`id: 32`, `type: select_one`, `required: false`): Select Active or Inactive.
-
-- **Certification Session Status Update Participant (Certification Session Status Update Participant)** (`id: 33`, `type: text`, `required: false`): Enter participant's certification status update.
+## Before Publishing
+* Completing this registration does not itself certify anyone. Certification is awarded by the training provider after successful completion of the program, so make sure the form and any confirmation emails make that clear.
+* Confirm session dates, locations, and pricing with the training provider before publishing so applicants are not given outdated information.
+* This template is for collecting registrations only and should not be used to imply that the training provider is accredited or that the credential is recognized by any specific authority unless that is verified and true.
+* Decide who receives the submissions and how far in advance registrations must be received, and communicate any deadlines on your site.

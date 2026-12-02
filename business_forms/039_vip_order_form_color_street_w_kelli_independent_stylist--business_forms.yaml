@@ -12,74 +12,92 @@
 inputSchema:
   type: object
   properties:
-    title: vip order form color street w kelli independent stylist
+    title: VIP Order Form - Color Street With Kelli
     pages:
     - id: 1
-      name: vip_order_form
-      label: vip order form
-      hint: null
-      type: text
+      name: order_intro
+      label: VIP Nail Strip Order
+      hint: Order Color Street nail strips through independent stylist Kelli — choose your sets below.
+      type: note
       options: []
       required: false
     - id: 2
-      name: name
-      label: Name
-      hint: null
+      name: customer_name
+      label: Full Name
+      hint: Name for shipping and order confirmation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
-      type: text
+      hint: Address where your order confirmation will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Mobile number for shipping updates or questions about your order.
       type: text
       options: []
       required: false
     - id: 5
-      name: select_one_5
-      label: Color
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Street, city, state, and ZIP where your order should be sent.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: preferred_sets
+      label: Preferred Sets or Collections
+      hint: List the specific Color Street set names you want, one per line.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: finish_preference
+      label: Finish Preference
+      hint: Choose the finish you prefer most — your stylist will help match sets.
       type: select_one
       options:
-      - Red
-      - Blue
-      - Green
-      required: false
-    - id: 6
-      name: select_multiple_6
-      label: Colors
-      hint: null
-      type: select_multiple
-      options:
-      - Red
-      - Blue
-      - Green
-      required: false
-    - id: 7
-      name: date
-      label: Date
-      hint: mm/dd/yyyy
-      type: date
-      options: []
+      - Glitter
+      - Solid
+      - Design
+      - French
+      - No Preference
       required: false
     - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: quantity
+      label: Estimated Quantity
+      hint: How many sets would you like to order?
+      type: number
       options: []
       required: false
     - id: 9
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How should Kelli reach you about your order?
+      type: select_one
+      options:
+      - Email
+      - Text Message
+      - Phone Call
+      required: false
+    - id: 10
+      name: vip_opt_in
+      label: Join VIP List
+      hint: Get early access to new launches and exclusive VIP offers.
+      type: select_one
+      options:
+      - Yes, Add Me to the VIP List
+      - No, One-Time Order Only
+      required: false
+    - id: 11
+      name: order_notes
+      label: Order Notes
+      hint: Any special requests, gift messages, or shade questions for Kelli.
+      type: text
       options: []
       required: false

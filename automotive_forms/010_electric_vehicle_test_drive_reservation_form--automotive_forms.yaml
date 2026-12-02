@@ -1,120 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: electric_vehicle_test_drive_reservation_form
+    title: Electric Vehicle Test Drive Reservation
     pages:
     - id: 1
       name: customer_name
-      label: Enter Customer Name
-      hint: null
+      label: Customer Name
+      hint: Enter your full name as it appears on your driver's license.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
       label: Customer Email
-      hint: null
+      hint: We will send the confirmation and details to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Best number to reach you about the reservation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: test_vehicle_make
-      label: Test Vehicle Make
-      hint: null
+      label: Vehicle Make
+      hint: Choose the electric vehicle make you would like to test drive.
       type: select_one
       options:
       - Audi
       - BMW
-      - Mercedes
+      - Mercedes-Benz
       - Toyota
       - Honda
       - Ford
-      - Dodge
       - Tesla
-      required: false
+      - Other
+      required: true
     - id: 5
       name: test_vehicle_model
-      label: Test Vehicle Model
-      hint: null
-      type: select_multiple
+      label: Vehicle Model
+      hint: Choose the electric model you would like to test drive, if listed.
+      type: select_one
       options:
-      - A4
-      - 5 series
-      - GLE
-      - CR-V
-      - Accord
-      - Focus
-      - Charger
+      - e-tron
+      - i4
+      - EQE
+      - bZ4X
+      - Prologue
+      - Mustang Mach-E
       - Model 3
-      required: false
+      - Model Y
+      - Not sure
+      required: true
     - id: 6
       name: test_drive_date
       label: Test Drive Date
-      hint: null
+      hint: Choose the date you would like to test drive.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: test_drive_time
       label: Test Drive Time
-      hint: null
+      hint: Choose the time that works best for you.
       type: time
       options: []
-      required: false
+      required: true
     - id: 8
       name: test_drive_location
       label: Test Drive Location
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: sales_rep
-      label: Sales Rep
-      hint: null
+      hint: Select the dealership location for your test drive.
       type: select_one
       options:
+      - Downtown showroom
+      - North location
+      - South location
+      - Airport location
+      required: true
+    - id: 9
+      name: sales_rep
+      label: Sales Representative
+      hint: If you have a preferred sales representative, select them.
+      type: select_one
+      options:
+      - No preference
       - Sales Rep 1
       - Sales Rep 2
       - Sales Rep 3
       - Sales Rep 4
       - Sales Rep 5
       required: false
+    - id: 10
+      name: driver_license_confirmation
+      label: Valid Driver's License
+      hint: A valid driver's license is required for the test drive.
+      type: select_one
+      options:
+      - Yes, I will bring a valid license
+      - No, I will not drive myself
+      required: true
     - id: 11
       name: preferred_contact_method
       label: Preferred Contact Method
-      hint: null
+      hint: How would you like us to confirm the reservation?
       type: select_one
       options:
       - Phone
       - Email
-      - In Person
-      required: false
+      - Text message
+      required: true
     - id: 12
-      name: test_drive_timeframe
-      label: Test Drive Timeframe
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
       name: customer_notes
       label: Customer Notes
-      hint: null
+      hint: Anything we should know, such as range questions or a trade-in.
       type: note
       options: []
       required: false

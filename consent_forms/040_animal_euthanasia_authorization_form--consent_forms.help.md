@@ -1,96 +1,66 @@
 # Animal Euthanasia Authorization Form - Help Guide
 ## Purpose
-The Animal Euthanasia Authorization Form is a document that allows pet owners to provide informed consent for the humane euthanasia of their pets. This form is a critical part of the process, as it ensures that the owner understands the procedure and agrees to it.
+This form documents a pet owner's informed consent for the humane euthanasia of their pet. The owner provides their contact details, the pet's information, the medical reason for the decision, and confirmation that they discussed the procedure and alternatives with a veterinarian. It also records the chosen aftercare, financial responsibility, and signatures from the owner, a witness, and the attending veterinarian so the clinic has a complete, dated record of consent.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1.  Fill in your full name and contact information (owner_name, owner_email, owner_phone).
-2.  Provide your pet's information, including its name (pet_name), species (pet_species), age (pet_age), and medical condition (medical_condition).
-3.  Specify the reason for the euthanasia (diagnosis) and prognosis (prognosis).
-4.  Discuss your pet's medical condition with your veterinarian and indicate whether you have understood the explanation (vet_explanation).
-5.  Indicate whether alternatives to euthanasia have been discussed (alternatives_discussed) and considered (alternatives_considered).
-6.  Provide a statement of authorization for humane euthanasia (consent_euthanasia).
-7.  Confirm that you understand the procedure is irreversible (understand_irreversible) and will be performed humanely (understand_humane).
-8.  Select your preferred aftercare options (aftercare_choice).
-9.  Specify any memorial items you would like to commemorate your pet (memorial_items).
-10. Decide whether you want to be present during the procedure (present_during).
-11. Confirm that you accept financial responsibility for the procedure (financial_responsibility).
-12. Sign the form with your full name and date of signature (owner_signature, signature_date).
-13. Have a clinic staff member sign as witness (witness_name).
-14. The veterinarian responsible for the procedure will sign as well (veterinarian_signature).
+1. Enter your legal name, email, phone, and address.
+2. Record the date and provide your pet's details (name, species, breed, age, weight, color).
+3. Describe the medical condition or reason for euthanasia and the veterinary diagnosis.
+4. Select the main reason for the decision from the list.
+5. Confirm that the veterinarian has explained the procedure and that alternatives were discussed; list the alternatives considered if you discussed any.
+6. Read the authorization statements carefully and select "Yes" only if you understand and agree to each one.
+7. Choose your aftercare preference and any memorial items you want.
+8. Indicate whether you want to be present, confirm financial responsibility, and note the estimated cost.
+9. Ask any remaining questions, then sign and date the form. A clinic staff member should witness it, and the attending veterinarian signs before the procedure.
 
 ## Field-by-Field Explanation
-### 1. **Pet Owner Full Name** (owner_name)
-*   This field requires your legal name.
-### 2. **Email Address** (owner_email)
-*   Please enter your contact email address.
-### 3. **Phone Number** (owner_phone)
-*   Enter your contact phone number.
-### 4. **Address** (owner_address)
-*   Provide your street address, city, state, and zip code.
-### 5. **Authorization Form**
-*   This is an introductory note that explains the purpose of the form.
-### 6. **Date** (date)
-*   Enter the current date.
-### 7. **Pet Information** (pet_information)
-*   This field is an optional note for you to provide any additional information about your pet.
-### 8. **Pet's Name** (pet_name)
-*   Enter your pet's name.
-### 9. **Species** (pet_species)
-*   Choose the species of your pet from the provided options.
-### 10. **Age** (pet_age)
-*   Enter your pet's age in years.
-### 11. **Weight** (pet_weight)
-*   Enter your pet's weight in pounds.
-### 12. **Color and Markings** (pet_color)
-*   Provide a description of your pet's color and any notable markings.
-### 13. **Medical Condition or Reason** (medical_condition)
-*   Explain the medical condition or reason for the euthanasia.
-### 14. **Diagnosis** (diagnosis)
-*   Enter the veterinary diagnosis.
-### 15. **Prognosis** (prognosis)
-*   Choose the expected outcome from the options provided.
-### 16. **Veterinarian Discussion** (veterinarian_discussion)
-*   This field is an optional note for you to describe your discussions with your veterinarian.
-### 17. **Has the Veterinarian Explained the Procedure?** (vet_explanation)
-*   Indicate whether the veterinarian fully or partially explained the procedure.
-### 18. **Have Alternatives Been Discussed?** (alternatives_discussed)
-*   Indicate whether alternatives to euthanasia have been discussed.
-### 19. **Have Alternatives Been Considered?** (alternatives_considered)
-*   Specify whether alternatives were considered.
-### 20. **Authorization Statement** (authorization_statement)
-*   Select "Yes, I authorize" to indicate your consent.
-### 21. **I Understand This Procedure Is Irreversible?** (understand_irreversible)
-*   Confirm that you understand the procedure is irreversible.
-### 22. **I Understand the Procedure Will Be Performed Humanely?** (understand_humane)
-*   Confirm that you understand the procedure will be performed humanely.
-### 23. **Aftercare Options** (aftercare_options)
-*   This field is an optional note for you to describe the aftercare options you prefer.
-### 24. **Aftercare Preference** (aftercare_choice)
-*   Select your preferred aftercare option.
-### 25. **Memorial Items** (memorial_items)
-*   Select any memorial items you would like to commemorate your pet.
-### 26. **Do You Wish to Be Present During the Procedure?** (present_during)
-*   Decide whether you want to be present during the procedure.
-### 27. **Financial Responsibility** (financial_responsibility)
-*   Confirm that you accept financial responsibility for the procedure.
-### 28. **Estimated Cost** (estimated_cost)
-*   Enter the estimated cost of the procedure.
-### 29. **Do You Have Any Questions?** (questions)
-*   You can ask any questions you have here.
-### 30. **Owner Signature** (owner_signature)
-*   Sign the form with your full legal name.
-### 31. **Date of Signature** (signature_date)
-*   Enter the date of your signature.
-### 32. **Witness Name** (witness_name)
-*   Enter the name of the witness.
-### 33. **Veterinarian Signature** (veterinarian_signature)
-*   Enter the signature of the attending veterinarian.
+
+* **Pet Owner Full Name**: Enter your legal name.
+* **Email Address**: Enter your contact email address.
+* **Phone Number**: Enter your contact phone number.
+* **Address**: Provide your street address, city, state, and zip code.
+* **Animal Euthanasia Authorization Form**: An introductory note explaining that this form documents your consent.
+* **Date**: Enter today's date.
+* **Pet Information**: A section for the details of your pet.
+* **Pet's Name**: Enter your pet's name.
+* **Species**: Select your pet's species (Dog, Cat, Bird, Rabbit, Horse, or Other).
+* **Breed**: Enter the breed or mix, if known.
+* **Age**: Enter your pet's age in years.
+* **Weight**: Enter your pet's weight in pounds, if known.
+* **Color and Markings**: Describe your pet's color and any notable markings.
+* **Medical Condition or Reason**: Explain the medical condition or reason this decision is being considered.
+* **Diagnosis**: Enter the veterinary diagnosis.
+* **Reason for Euthanasia**: Select the main reason for this decision (for example, terminal illness, poor quality of life, untreatable pain, or severe behavioral issues).
+* **Veterinarian Discussion**: A section for confirming the conversation with your veterinarian.
+* **Has the Veterinarian Explained the Procedure**: Select whether the procedure was fully explained, partially explained, or whether you need more information.
+* **Have Alternatives Been Discussed**: Select whether alternatives to euthanasia were discussed.
+* **What Alternatives Were Considered**: If alternatives were discussed, list the options that were considered.
+* **Authorization Statement**: Read this section carefully before consenting.
+* **I Hereby Authorize and Request Humane Euthanasia for My Pet**: Select "Yes - I authorize" to give your consent.
+* **I Understand This Procedure Is Irreversible**: Confirm you understand the procedure cannot be reversed.
+* **I Understand the Procedure Will Be Performed Humanely**: Confirm you understand the procedure will be performed humanely.
+* **Aftercare Options**: A section for what happens after the procedure.
+* **Aftercare Preference**: Select your preferred aftercare (for example, private cremation with ashes returned, home burial, or clinic disposal).
+* **Memorial Items**: Select any memorial items you want (for example, paw print or lock of fur).
+* **Do You Wish to Be Present During the Procedure**: Select whether you will be present.
+* **I Accept Financial Responsibility for This Procedure**: Select "Yes - I accept" to confirm you will pay for the procedure.
+* **Estimated Cost**: Enter the estimated cost provided by the clinic.
+* **Do You Have Any Questions**: Write any questions you have before the procedure.
+* **Owner Signature**: Type your full legal name as your signature.
+* **Date of Signature**: Enter today's date.
+* **Witness Name**: Enter the name of the clinic staff member witnessing the consent.
+* **Veterinarian Signature**: The attending veterinarian signs before the procedure.
 
 ## Tips
 
-*   Please fill out the form carefully and accurately.
-*   Ensure that you have a clear understanding of the procedure and its implications.
-*   Ask questions if you are unsure about any part of the form.
-*   Review the form carefully before signing it.
+* Take your time and ask the veterinarian anything you are unsure about before consenting.
+* Only mark "Yes" on the authorization statements if you truly understand and agree — they are not just formalities.
+* Review your aftercare choice and memorial items with the clinic so they can prepare.
+* Keep a copy of the signed form for your own records.
+
+## Before Publishing
+- This is a consent document for a medical procedure, not a substitute for an in-person conversation. The clinic must confirm the person completing the form is the legal owner (or an authorized representative) before relying on it, and should always pair the form with a veterinarian discussion.
+- Have the clinic's legal counsel review the consent statements so they match your jurisdiction's requirements for veterinary euthanasia consent, and confirm whether the attending veterinarian's signature must be a physical or typed signature.
+- The reason list is meant to reflect real clinical situations. Review the options with your veterinarians and remove or adjust any that do not match your practice's policy — be especially careful with a "Financial constraints" option, which must not be presented as a clinical justification.
+- This form collects the owner's contact details and sensitive medical information about their pet. Store signed forms securely, limit access to clinic staff who need them, and follow your local data-protection rules for client records.
+- Do not imply that submitting this form guarantees the procedure will take place — the attending veterinarian makes the final determination about humane euthanasia.

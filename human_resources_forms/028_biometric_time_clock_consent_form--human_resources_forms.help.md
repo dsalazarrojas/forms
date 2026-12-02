@@ -1,6 +1,6 @@
 # Biometric Time Clock Consent Form - Help Guide
 ## Purpose
-This form is intended to obtain your consent for the use of biometric data collection, storage, and usage for the biometric time clock system.
+This form records an employee's informed, voluntary consent before their biometric data (fingerprint, facial recognition, hand geometry, or similar) is collected and used by the company's time clock system. Employees complete it to confirm which biometric type will be used, how the data will be stored and retained, and whether it may be shared, and to select an alternative time-tracking method if they decline biometrics. It also documents the employee's acknowledgment of their privacy rights, their right to withdraw consent, and the electronic signature and date that make the consent effective.
 
 ## How To Complete This Form
 
@@ -51,3 +51,11 @@ This form is intended to obtain your consent for the use of biometric data colle
 * **HR Contact Name** (`hr_contact_name`, text, optional): Enter the name of an HR representative for questions.
 * **HR Contact Email** (`hr_contact_email`, email, optional): Enter the email of an HR representative for questions.
 * **HR Contact Phone** (`hr_contact_phone`, text, optional): Enter the phone number of an HR representative for questions.
+
+## Before Publishing
+
+* **Verify this form against applicable law**: Biometric consent requirements vary by jurisdiction (for example, notice-and-consent and retention rules). Have your legal counsel review this form before deployment so the storage, retention, and sharing options match what your organization actually does and what your local law requires.
+* **Make the system description accurate**: The Biometric System Information note on this form must describe the real system in use — the biometric type, storage location, retention period, and third parties — because employees are consenting to what that note says.
+* **Offer and confirm alternatives**: Make sure the Alternative Methods choices reflect real options for employees who decline biometrics, and that the withdrawal-rights language matches your actual process for revoking consent.
+* **Assign a single HR owner**: Complete the HR contact fields and route signed forms to one person or system so an employee can later ask about their data, request deletion, or withdraw consent without guessing who to contact.
+* **Keep the form's claims true**: Do not add statements about encryption, security, or compliance beyond what the system actually provides; an employee's signature on inaccurate statements weakens the form's value.

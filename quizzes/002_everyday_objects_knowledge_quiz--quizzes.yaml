@@ -1,188 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: everyday_objects_knowledge_quiz
+    title: Everyday Objects Knowledge Quiz
     pages:
     - id: 1
-      name: questions
-      label: Questions
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 2
-      name: option_1
-      label: Option 1
-      hint: null
+      name: q1
+      label: What is the glowing filament inside a traditional incandescent light bulb made of?
+      hint: Think about the metal inside the bulb that gets hot enough to glow.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Tungsten
+      - Copper
+      - Silver
+      - Nichrome
+      required: true
+    - id: 2
+      name: q2
+      label: Which kitchen appliance was invented by Josephine Cochrane in 1886?
+      hint: It was one of the first machines built to clean dirty dishes.
+      type: select_one
+      options:
+      - Dishwasher
+      - Washing machine
+      - Toaster
+      - Microwave oven
       required: true
     - id: 3
-      name: option_2
-      label: Option 2
-      hint: null
-      type: select_multiple
+      name: q3
+      label: How many keys are on a standard piano?
+      hint: Count the white and black keys on any full-size piano.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 88 keys
+      - 61 keys
+      - 76 keys
+      - 108 keys
       required: true
     - id: 4
-      name: answer
-      label: Answer
-      hint: null
-      type: text
-      options: []
+      name: q4
+      label: What material is a typical soda can made from?
+      hint: It is the same lightweight metal that recycling centers sort separately.
+      type: select_one
+      options:
+      - Aluminum
+      - Steel
+      - Plastic
+      - Glass
       required: true
     - id: 5
-      name: answer_2
-      label: Answer 2
-      hint: null
-      type: text
-      options: []
+      name: q5
+      label: Which everyday object keeps time using a vibrating quartz crystal?
+      hint: You wear it on your wrist.
+      type: select_one
+      options:
+      - Wristwatch
+      - Refrigerator
+      - Doorbell
+      - Wall mirror
       required: true
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: q6
+      label: Which everyday item is usually made of borosilicate glass so it can move from the oven to the refrigerator without shattering?
+      hint: Think of glass cookware used for baking and storing leftovers.
+      type: select_one
+      options:
+      - Oven-safe glass baking dish
+      - Window pane
+      - Drinking glass
+      - Wine bottle
+      required: true
     - id: 7
-      name: note
-      label: Note
-      hint: null
+      name: respondent_name
+      label: Your name
+      hint: Optional. Leave blank if you prefer to stay anonymous.
       type: text
       options: []
       required: false
     - id: 8
       name: email
       label: Email
-      hint: null
+      hint: Optional. So we can send you your results.
       type: email
       options: []
-      required: true
+      required: false
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 11
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 14
-      name: tag
-      label: Tag
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: tag_2
-      label: Tag 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: rating
-      label: Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
       name: comments
       label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: score
-      label: Score
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 19
-      name: rating_2
-      label: Rating 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: comments_2
-      label: Comments 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: score_2
-      label: Score 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: name_2
-      label: Name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: description_2
-      label: Description 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: category_2
-      label: Category 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 25
-      name: tag_2
-      label: Tag 2
-      hint: null
-      type: text
+      hint: Tell us how you did, or suggest a question for the next quiz.
+      type: note
       options: []
       required: false

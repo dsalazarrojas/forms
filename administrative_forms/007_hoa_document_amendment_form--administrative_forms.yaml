@@ -12,61 +12,61 @@
 inputSchema:
   type: object
   properties:
-    title: hoa_document_amendment_form
+    title: HOA Document Amendment Request Form
     pages:
     - id: 1
-      name: proposed_amendment
-      label: Proposed Amendment
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: Enter your full legal name as it appears on HOA records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reason_for_amendment
-      label: Reason For Amendment
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Street address and unit number within the community.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: proposed_changes
-      label: Proposed Changes
-      hint: null
+      name: document_title
+      label: Governing Document to Amend
+      hint: E.g., CC&Rs, Bylaws, Rules and Regulations — include article or section number if known.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: document_title
-      label: Document Title
-      hint: null
+      name: old_document_text
+      label: Current Text (If Applicable)
+      hint: Copy the existing language you propose to change, or write Not applicable if adding new language.
       type: text
       options: []
       required: false
     - id: 5
-      name: old_document_text
-      label: Old Document Text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: new_document_text
-      label: New Document Text
-      hint: null
+      label: Proposed New Text
+      hint: Write the exact replacement language you are proposing.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: reason_for_amendment
+      label: Reason for Amendment
+      hint: Briefly explain why the change is needed and what problem it solves.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: comments
-      label: Comments
-      hint: null
+      name: expected_impact
+      label: Expected Impact
+      hint: Describe who is affected and any cost, enforcement, or maintenance implications.
       type: text
       options: []
       required: false
     - id: 8
-      name: submit
-      label: Submit
-      hint: null
-      type: date
+      name: supporting_documents
+      label: Supporting Information
+      hint: List any attachments, such as a redlined draft or board correspondence.
+      type: text
       options: []
       required: false

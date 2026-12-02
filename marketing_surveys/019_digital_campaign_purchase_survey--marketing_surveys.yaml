@@ -4,29 +4,42 @@ inputSchema:
     title: Digital Campaign Purchase Survey
     pages:
     - id: 1
-      name: page_1
-      label: purchase
-      hint: null
+      name: campaign_purchase
+      label: Did a Digital Campaign Influence Your Purchase?
+      hint: Let us know whether a digital campaign (email, social ad, search ad, or similar) influenced your decision to buy.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 2
-      name: page_2
-      label: satisfaction
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: purchase_satisfaction
+      label: How Satisfied Are You With Your Purchase?
+      hint: Rate your overall satisfaction with the product or service you purchased.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 3
-      name: page_3
-      label: buying_channels
-      hint: null
+      name: buying_channels
+      label: Which Buying Channels Did You Use?
+      hint: Select all the channels you used to complete your purchase.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Company website
+      - Mobile app
+      - In-store
+      - Phone order
+      - Online marketplace
+      required: false
+    - id: 4
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Share any additional thoughts about the campaign or your purchase.
+      type: note
+      options: []
       required: false

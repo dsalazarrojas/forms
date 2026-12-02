@@ -15,177 +15,117 @@ inputSchema:
     title: Dental Anesthesia Complications Survey
     pages:
     - id: 1
-      name: survey_page_1
-      label: Page 1
-      hint: null
+      name: dentist_name
+      label: Dentist Name
+      hint: Your full name
       type: text
       options: []
       required: true
     - id: 2
-      name: survey_page_2
-      label: Page 2
-      hint: null
+      name: clinic_name
+      label: Clinic or Practice Name
+      hint: The clinic or practice where the procedure was performed
       type: text
       options: []
       required: true
     - id: 3
-      name: survey_page_3
-      label: Page 3
-      hint: null
-      type: text
+      name: procedure_date
+      label: Procedure Date
+      hint: Date of the dental procedure
+      type: date
       options: []
       required: true
     - id: 4
-      name: survey_page_4
-      label: Page 4
-      hint: null
-      type: text
-      options: []
+      name: procedure_type
+      label: Procedure Type
+      hint: Type of dental procedure performed
+      type: select_one
+      options:
+      - Extraction
+      - Root canal
+      - Crown
+      - Implant
+      - Periodontal surgery
+      - Other
       required: true
     - id: 5
-      name: survey_page_5
-      label: Page 5
-      hint: null
+      name: anesthesia_type
+      label: Anesthesia Type
+      hint: Type of anesthesia used during the procedure
+      type: select_multiple
+      options:
+      - Local anesthesia
+      - Nitrous oxide (sedation)
+      - Oral sedation
+      - IV sedation
+      - General anesthesia
+      required: true
+    - id: 6
+      name: patient_age_group
+      label: Patient Age Group
+      hint: Age group of the patient
+      type: select_one
+      options:
+      - Child
+      - Adolescent
+      - Adult
+      - Senior
+      required: false
+    - id: 7
+      name: complication
+      label: Complication Observed
+      hint: The complication observed in connection with the anesthesia
+      type: select_one
+      options:
+      - Prolonged numbness
+      - Paresthesia (tingling or altered sensation)
+      - Allergic reaction
+      - Hematoma
+      - Infection at injection site
+      - Nausea or vomiting
+      - Cardiovascular event
+      - Respiratory event
+      - Other
+      required: true
+    - id: 8
+      name: complication_description
+      label: Complication Description
+      hint: Describe what happened and when it was first noticed
       type: text
       options: []
       required: true
-    - id: 6
-      name: survey_page_6
-      label: Page 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: survey_page_7
-      label: Page 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: survey_page_8
-      label: Page 8
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 9
-      name: survey_page_9
-      label: Page 9
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: severity
+      label: Severity
+      hint: Severity of the complication
+      type: select_one
+      options:
+      - Mild
+      - Moderate
+      - Severe
+      required: true
     - id: 10
-      name: survey_page_10
-      label: Page 10
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: patient_outcome
+      label: Patient Outcome
+      hint: How the complication resolved
+      type: select_one
+      options:
+      - Recovered without intervention
+      - Required additional treatment
+      - Referred to hospital
+      - Other
+      required: true
     - id: 11
-      name: question_1
-      label: Question 1
-      hint: null
+      name: actions_taken
+      label: Actions Taken
+      hint: What steps were taken to manage the complication
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: question_2
-      label: Question 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: question_3
-      label: Question 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: question_4
-      label: Question 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: question_5
-      label: Question 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: question_6
-      label: Question 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: question_7
-      label: Question 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: question_8
-      label: Question 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: question_9
-      label: Question 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: question_10
-      label: Question 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: question_11
-      label: Question 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: question_12
-      label: Question 12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: question_13
-      label: Question 13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: question_14
-      label: Question 14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: question_15
-      label: Question 15
-      hint: null
+      name: follow_up_notes
+      label: Follow-Up Notes
+      hint: Any recommended follow-up for the patient
       type: text
       options: []
       required: false

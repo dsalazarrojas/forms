@@ -1,36 +1,36 @@
-# work_item_evaluation_survey - Help Guide
+# Work Item Evaluation Survey - Help Guide
+
 ## Purpose
-The "work_item_evaluation_survey" form is designed to collect feedback on projects, evaluating aspects like project effectiveness, quality, ease of use, value, and satisfaction. 
+This survey collects structured feedback on a completed project, work item, or task so the team can see what is working and what needs to change. Team members, reviewers, or stakeholders fill it out to rate a specific piece of work across effectiveness, quality, ease of use, value, and overall satisfaction. It collects who is evaluating (optionally, for anonymous responses), what item is being evaluated, a rating for each of the five dimensions with room for comments, whether they would recommend the work, and any overall feedback.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-- Click on the "Submit" button to start filling out the form.
-- Select the project you want to evaluate from the dropdown options (only if you are a project member).
-- Fill out each field according to your thoughts and experiences about the project.
-- Select the appropriate options for each field, if available.
-- Use the text fields to provide more detailed comments.
-- Click "Submit" again to send your evaluation form.
+1. Enter the **Evaluator Name** if you are comfortable being identified; leave it blank for an anonymous response.
+2. Name the **Project or Work Item** you are evaluating and choose its **Item Type**.
+3. Rate the item on each of the five dimensions — **Effectiveness**, **Quality**, **Ease of Use**, **Value**, and **Overall Satisfaction** — as High, Medium, or Low.
+4. Add a comment for any dimension where you want to explain your rating.
+5. Choose whether you **Would You Recommend This Work**, and add anything else in **Overall Comments**.
 
 ## Field-by-Field Explanation
+* **Evaluator Name** (`evaluator_name`, `text`, required: false): Your name so the team can follow up. Leave blank for an anonymous response.
+* **Project or Work Item** (`project_name`, `text`, required: true): The name of the item being evaluated, so the team can match feedback to the right work.
+* **Item Type** (`item_type`, `select_one`, required: true): Whether you are evaluating a project, work item, task, sub-task, process, or something else.
+* **Effectiveness** (`effectiveness`, `select_one`, required: true): How well the item achieved its intended goal.
+* **Effectiveness Comments** (`effectiveness_comment`, `text`, required: false): What worked well or fell short on effectiveness.
+* **Quality** (`quality`, `select_one`, required: true): Your rating of the quality of the delivered work.
+* **Quality Comments** (`quality_comment`, `text`, required: false): Detail on what made the quality strong or weak.
+* **Ease of Use** (`ease_of_use`, `select_one`, required: true): How easy the item was to use, understand, or work with.
+* **Ease of Use Comments** (`ease_of_use_comment`, `text`, required: false): What could make it easier.
+* **Value** (`value`, `select_one`, required: true): How valuable the item was to the team or business.
+* **Value Comments** (`value_comment`, `text`, required: false): Why you saw value, or why it was limited.
+* **Overall Satisfaction** (`satisfaction`, `select_one`, required: true): Your overall satisfaction with the item.
+* **Satisfaction Comments** (`satisfaction_comment`, `text`, required: false): Anything else about your overall experience.
+* **Would You Recommend This Work?** (`would_recommend`, `select_one`, required: false): Whether you would suggest this work item or approach again.
+* **Overall Comments** (`overall_comment`, `note`, required: false): Any other feedback, suggestions, or context for the team.
 
-* **Project Name** (`project_name`, text, optional): Enter the name of the project you are evaluating.
-* **Evaluation Item Type** (`evaluation_item_type`, select_one, optional): Choose the type of evaluation item you are evaluating (e.g., Project, Work Item, Task, etc.).
-* **Evaluation Scale** (`evaluation_scale`, select_multiple, optional): Select one or more scales to evaluate (e.g., Very Good, Fair, Poor, Good, Excellent).
-* **Evaluation Item** (`evaluation_item`, text, optional): Enter a brief description of the item being evaluated (e.g., project, task, feature, etc.).
-* **Evaluation Scale Item** (`evaluation_scale_item`, text, optional): Enter comments about the evaluation scale (e.g., why you chose this scale, how it applies, etc.).
-* **Evaluation Scale Item Rating** (`evaluation_scale_item_rating`, number, optional): Rate the evaluation scale from 1-5 (if rating is available).
-* **Evaluation Scale Item Comment** (`evaluation_scale_item_comment`, text, optional): Add comments about the rating.
-* **Evaluation Time** (`evaluation_time`, time, optional): Enter the time you spent evaluating the project.
-* **Evaluation Comment** (`evaluation_comment`, text, optional): Add comments about your overall evaluation.
-* **Evaluation Time Scale** (`evaluation_time_scale`, select_one, optional): Choose the time scale (e.g., High, Medium, Low).
-* **Evaluation Time Scale Comment** (`evaluation_time_scale_comment`, text, optional): Add comments about the time scale.
-* **Evaluation Project Effectiveness** (`evaluation_project_effectiveness`, select_multiple, optional): Select one or more scales to evaluate project effectiveness (e.g., High, Medium, Low).
-* **Evaluation Project Effectiveness Comment** (`evaluation_project_effectiveness_comment`, text, optional): Add comments about project effectiveness.
-* **Evaluation Project Quality** (`evaluation_project_quality`, select_multiple, optional): Select one or more scales to evaluate project quality (e.g., High, Medium, Low).
-* **Evaluation Project Quality Comment** (`evaluation_project_quality_comment`, text, optional): Add comments about project quality.
-* **Evaluation Project Ease of Use** (`evaluation_project_ease_of_use`, select_multiple, optional): Select one or more scales to evaluate project ease of use (e.g., High, Medium, Low).
-* **Evaluation Project Ease of Use Comment** (`evaluation_project_ease_of_use_comment`, text, optional): Add comments about project ease of use.
-* **Evaluation Project Value** (`evaluation_project_value`, select_multiple, optional): Select one or more scales to evaluate project value (e.g., High, Medium, Low).
-* **Evaluation Project Value Comment** (`evaluation_project_value_comment`, text, optional): Add comments about project value.
-* **Evaluation Project Satisfaction** (`evaluation_project_satisfaction`, select_multiple, optional): Select one or more scales to evaluate project satisfaction (e.g., High, Medium, Low).
-* **Evaluation Project Satisfaction Comment** (`evaluation_project_satisfaction_comment`, text, optional): Add comments about project satisfaction.
+## Before Publishing
+- The **Evaluator Name** field is optional so responses can be anonymous. If you plan to keep responses anonymous, say so on the page and make sure the form settings do not force a login or record identities — otherwise people will be reluctant to give honest feedback.
+- Keep the five dimension ratings required, but leave every comment field optional. Forcing a comment on each rating creates friction and lowers response rates.
+- Decide in advance how the results will be used and by whom, and state it briefly (for example, "used by the project leads to plan improvements"). Feedback surveys that do not explain their purpose get fewer useful answers.
+- This is an internal evaluation tool; do not use individual responses as a formal performance review or for employment decisions without telling respondents that is how the data will be used.

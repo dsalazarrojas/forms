@@ -1,23 +1,27 @@
-# weekly_schedule_availability_form - Help Guide
+# Weekly Schedule Availability Form - Help Guide
+
 ## Purpose
-This form is used to collect your weekly schedule availability for meetings, which will help in scheduling meetings effectively and efficiently.
+This form collects a person's available days and times for the upcoming week so a scheduler can book meetings without back-and-forth emails. It is used by the individual stating their availability and by the organizer or assistant who builds the weekly schedule around those windows. The form records the week covered, preferred time blocks, meeting length, and acceptable meeting types.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Provide your meeting availability information by filling in the required fields.
-2. Ensure you provide your start time and end time accurately.
-3. Specify your meeting duration in hours.
-4. Select your meeting frequency from the options provided.
-5. Choose the type of meeting you are available for from the options provided.
-6. If you have any additional comments or special requests, use the "Meeting Availability Comments" field.
+Start with your name, email, and the week this availability covers, then check each day you can be booked and enter the earliest and latest times you are free across those days. Choose your preferred meeting length, how often you want to meet, the types of meetings you accept, and your time zone before adding any blackout times or constraints in the comments field. Submit one form per week and update it if your availability changes.
 
 ## Field-by-Field Explanation
-- **Meeting Availability** (`meeting_availability`, text, optional): Describe your meeting availability in a concise manner, including any specific dates or times you are free for meetings.
-- **Start Time** (`start_time`, time, required): Enter the start time of your availability in 24-hour format (HH:MM).
-- **End Time** (`end_time`, time, required): Enter the end time of your availability in 24-hour format (HH:MM).
-- **Meeting Duration** (`meeting_duration`, number, required): Specify the duration of your meetings in hours (e.g., 1, 2, etc.).
-- **Meeting Frequency** (`meeting_frequency`, select_one, required): Select the frequency of your meetings from the options provided (Daily, Weekly, Bi-Weekly, or Monthly).
-- **Other (Specify)** (`meeting_frequency_other`, text, optional): If your meeting frequency is not listed, use this field to specify your frequency (e.g., Quarterly, Bi-Monthly, etc.).
-- **Type of Meeting** (`meeting_type`, select_multiple, required): Select the type of meeting you are available for from the options provided (Meetings, Calls, or Interviews).
-- **Meeting Availability Comments** (`meeting_availability_comments`, text, optional): Add any additional comments or special requests you have regarding your meeting availability.
+* **Full Name** (`full_name`, text, required): Name to display on the schedule.
+* **Email Address** (`email_address`, email, required): Where confirmations and invites will be sent.
+* **Week Starting** (`week_start_date`, date, required): First day of the week this availability covers.
+* **Days You Are Available** (`available_days`, select_multiple, required): Check each weekday you can be scheduled; leave unavailable days unchecked.
+* **Earliest Start Time** (`start_time`, time, required): Earliest you can begin on your available days.
+* **Latest End Time** (`end_time`, time, required): Latest you can be scheduled until on those days.
+* **Preferred Meeting Length** (`meeting_duration`, select_one, required): Typical length for each booking, such as 30 or 60 minutes.
+* **How Often Can You Meet?** (`meeting_frequency`, select_one, required): How frequently you want to be booked that week.
+* **Meeting Types You Can Attend** (`meeting_type`, select_multiple, required): Formats you accept, such as video calls or in-person meetings.
+* **Time Zone** (`time_zone`, select_one, required): Zone for the times entered above so the scheduler avoids mismatches.
+* **Additional Comments or Constraints** (`additional_comments`, text, optional): Blackout windows, travel, or other constraints within your available days.
+
+## Tips
+* Keep your start and end times consistent across the days you checked; use the comments field for day-specific exceptions instead of submitting multiple forms.
+* If your week varies a lot, submit early and note in comments which days are firm versus tentative.
+
+## Before Publishing
+This form records stated availability; it does not itself book meetings or guarantee any slot will be scheduled. Decide whether submissions are commitments or preferences, how far in advance schedules are finalized, and how changes after submission are handled, and communicate that alongside the form. Confirm the week definition your team uses, such as Monday to Sunday and the relevant time zone convention, so all respondents answer on the same basis. Handle submitted contact and schedule data as internal scheduling information with the retention and access limits your policy requires.

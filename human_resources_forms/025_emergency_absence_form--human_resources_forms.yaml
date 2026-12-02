@@ -1,180 +1,119 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: emergency_absence_form
+    title: Emergency Absence Form
     pages:
     - id: 1
-      name: emergency_absence_form
-      label: emergency_absence_form
-      hint: null
+      name: employee_name
+      label: Employee Full Name
+      hint: Enter your full name as it appears on your employment records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reason_for_absence
-      label: reason_for_absence
-      hint: null
-      type: text
+      name: employee_email
+      label: Work Email
+      hint: Use your work email so the team can reach you about your absence.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
+      name: department
+      label: Department
+      hint: The department or team you work in.
+      type: text
       options: []
       required: false
     - id: 4
-      name: end_date
-      label: end_date
-      hint: null
+      name: absence_type
+      label: Reason for Absence
+      hint: Choose the closest match. You do not need to share medical details.
+      type: select_one
+      options:
+      - Illness
+      - Family emergency
+      - Medical appointment
+      - Bereavement
+      - Other
+      required: true
+    - id: 5
+      name: start_date
+      label: First Day of Absence
+      hint: The date your absence began.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: expected_return
+      label: Expected Return Date
+      hint: When you expect to be back at work, if you know it yet.
       type: date
       options: []
       required: false
-    - id: 5
-      name: reason_for_absence
-      label: reason_for_absence
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 7
-      name: assigned_to
-      label: assigned_to
-      hint: null
+      name: supervisor
+      label: Supervisor Name
+      hint: The name of your manager or supervisor.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: assigned_to_first_name
-      label: assigned_to_first_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: assigned_to_last_name
-      label: assigned_to_last_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: assigned_to_email
-      label: assigned_to_email
-      hint: null
+      name: supervisor_email
+      label: Supervisor Email
+      hint: Your supervisor's email address, if you know it.
       type: email
       options: []
       required: false
+    - id: 9
+      name: reachable
+      label: Will You Be Reachable During Your Absence?
+      hint: Let the team know whether they can contact you while you are away.
+      type: select_one
+      options:
+      - Yes, I can be contacted
+      - Only for true emergencies
+      - No, I will be unavailable
+      required: true
+    - id: 10
+      name: contact_method
+      label: Preferred Contact Method
+      hint: How you prefer to be reached if needed.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Text message
+      - Do not contact
+      required: false
     - id: 11
-      name: emergency_contact_person
-      label: emergency_contact_person
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Optional. A person we could reach if you are not available.
       type: text
       options: []
       required: false
     - id: 12
-      name: emergency_contact_relation
-      label: emergency_contact_relation
-      hint: null
+      name: emergency_contact_number
+      label: Emergency Contact Phone
+      hint: Include your country and area code.
       type: text
       options: []
       required: false
     - id: 13
-      name: emergency_contact_number
-      label: emergency_contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: supervisor
-      label: supervisor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: supervisor_first_name
-      label: supervisor_first_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: supervisor_last_name
-      label: supervisor_last_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: supervisor_email
-      label: supervisor_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: supervisor_phone
-      label: supervisor_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: emergency_contact_method
-      label: emergency_contact_method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: emergency_contact_method_other
-      label: emergency_contact_method_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: emergency_contact_person_other
-      label: emergency_contact_person_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: supervisor_contact_method
-      label: supervisor_contact_method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: supervisor_contact_method_other
-      label: supervisor_contact_method_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_comments
-      label: form_comments
-      hint: null
+      name: additional_details
+      label: Additional Details (Optional)
+      hint: Share as much or as little as you are comfortable with. Medical details are not required.
       type: text
       options: []
       required: false

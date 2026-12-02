@@ -1,74 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: sports_media_interview_consent_form
+    title: Sports Media Interview Consent Form
     pages:
     - id: 1
       name: interview_details
-      label: Interview Details
-      hint: null
+      label: Interview Topic
+      hint: What the conversation will cover, in a sentence or two.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Name of the person being interviewed, as it should appear in credits.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_info
-      label: Contact Info
-      hint: null
+      label: Team or Organization
+      hint: Club, school, or organization you are representing in this interview.
       type: text
       options: []
       required: false
     - id: 4
       name: email_address
       label: Email Address
-      hint: null
+      hint: Where the producer sends scheduling details and a link after publication.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Daytime number for day-of logistics such as finding the set.
       type: text
       options: []
       required: false
     - id: 6
       name: consent_statement
-      label: Consent Statement
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Recording Consent
+      hint: Your permission to be recorded and for the content to be edited and published by the outlets listed here.
+      type: select_one
+      options:
+      - I Consent
+      - I Do Not Consent
+      required: true
     - id: 7
       name: media_outlet
-      label: Media Outlet
-      hint: null
+      label: Media Outlets Involved
+      hint: The kinds of outlets producing this interview. Select all that apply.
       type: select_multiple
       options:
-      - Sports Illustrated
-      - ESPN
-      - NBC Sports
-      - CBS Sports
-      - Fox Sports
-      - Other
-      required: false
+      - TV broadcast
+      - Radio
+      - Podcast
+      - Newspaper or magazine
+      - Online publication
+      - Team or league media
+      required: true
     - id: 8
       name: recording_details
-      label: Recording Details
-      hint: null
+      label: Agreed Topics
+      hint: Topics the interviewer will cover; anything not listed stays off the agenda unless you agree on the day.
       type: text
       options: []
       required: false
     - id: 9
       name: recording_format
       label: Recording Format
-      hint: null
+      hint: How the interview will be captured.
       type: select_one
       options:
       - Video Only
@@ -76,39 +78,43 @@ inputSchema:
       - Photo Only
       - Video and Audio
       - Video, Audio, and Photo
-      required: false
+      required: true
     - id: 10
       name: interview_date
       label: Interview Date
-      hint: null
+      hint: The day the interview takes place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
       name: interview_time
       label: Interview Time
-      hint: null
+      hint: When recording starts.
       type: time
       options: []
-      required: false
+      required: true
     - id: 12
       name: location
-      label: Location
-      hint: null
+      label: Interview Location
+      hint: Facility, field, or studio address where the interview happens.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
       name: recording_location
-      label: Recording Location
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Publishing Platforms
+      hint: Where the recorded content may appear. Select all that apply.
+      type: select_multiple
+      options:
+      - Team website
+      - Social media
+      - Broadcast TV or radio
+      - Print or online article
+      required: true
     - id: 14
       name: recording_notes
-      label: Recording Notes
-      hint: null
+      label: Restrictions and Notes
+      hint: Anything that must stay off the record, or conditions on how clips may be used.
       type: text
       options: []
       required: false

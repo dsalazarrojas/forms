@@ -1,163 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: fire_hazard_report_contact_form
+    title: Fire Hazard Report
     pages:
     - id: 1
-      name: form_data
-      label: Contact Form
-      hint: null
+      name: reporter_name
+      label: Your Name
+      hint: Enter the full name of the person submitting this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: location
-      label: Location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: reporter_email
+      label: Your Email
+      hint: Enter the email where follow-up about this report should be sent.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: reporter_phone
+      label: Your Phone
+      hint: Enter a phone number where you can be reached urgently if needed.
+      type: text
       options: []
       required: false
     - id: 4
-      name: time
-      label: Time
-      hint: null
+      name: hazard_location
+      label: Location of Hazard
+      hint: Describe the building, floor, room, or outdoor area where the hazard was observed. Be as specific as possible.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: hazard_date
+      label: Date Observed
+      hint: Select the date you observed the hazard.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: hazard_time
+      label: Time Observed
+      hint: Enter the approximate time the hazard was observed.
       type: time
       options: []
       required: false
-    - id: 5
-      name: incident_type
-      label: Incident Type
-      hint: null
-      type: select_multiple
+    - id: 7
+      name: hazard_type
+      label: Type of Fire Hazard
+      hint: Select the category that best describes the hazard you observed.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: description
-      label: Description
-      hint: null
+      - Blocked exit or evacuation route
+      - Faulty wiring or electrical equipment
+      - Flammable materials stored improperly
+      - Missing or expired fire extinguisher
+      - Smoke detector or alarm issue
+      - Other
+      required: true
+    - id: 8
+      name: hazard_description
+      label: Description of Hazard
+      hint: Describe what you saw, why it is a fire risk, and any immediate danger to people or property.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: report_reason
-      label: Report Reason
-      hint: null
+      required: true
+    - id: 9
+      name: photos_available
+      label: Photos Available
+      hint: Indicate whether you have photos of the hazard that can be shared with facilities or safety staff.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 8
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
       required: false
     - id: 10
-      name: contact_ext_phone
-      label: Contact Phone Extension
-      hint: null
+      name: urgency
+      label: Urgency Level
+      hint: Choose the urgency based on immediate risk to people.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Immediate danger — needs urgent attention
+      - Potential hazard — should be addressed soon
+      - Low risk — for routine review
+      required: true
     - id: 11
-      name: contact_ext_name
-      label: Contact Name
-      hint: null
+      name: action_taken
+      label: Immediate Action Taken
+      hint: Describe any action already taken, such as notifying a supervisor or clearing the area. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 12
-      name: contact_ext_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
+      name: contact_for_followup
+      label: May we contact you for follow-up?
+      hint: Choose whether safety staff may contact you for more details about this report.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 13
-      name: fire_department
-      label: Fire Department
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: reporting_officer
-      label: Reporting Officer
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: reporting_date
-      label: Reporting Date
-      hint: null
-      type: date
+      name: safety_notice
+      label: Safety Notice
+      hint: If anyone is in immediate danger, call emergency services first. This form is for reporting and does not replace emergency response.
+      type: note
       options: []
-      required: false
-    - id: 16
-      name: incident_reported
-      label: Incident Reported
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: incident_description
-      label: Incident Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: incident_location
-      label: Incident Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: incident_status
-      label: Incident Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 20
-      name: incident_severity
-      label: Incident Severity
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

@@ -1,83 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: field-services-job-registration
+    title: Field Services Job Registration Form
     pages:
     - id: 1
-      name: client_info
-      label: client-info
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: The client's full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: service_info
-      label: service-info
-      hint: null
+      name: client_phone
+      label: Client Phone
+      hint: A phone number where the client can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: service_details
-      label: service-details
-      hint: null
-      type: text
+      name: client_email
+      label: Client Email
+      hint: The client's email, used for updates and invoicing.
+      type: email
       options: []
       required: false
     - id: 4
-      name: service_date
-      label: service-date
-      hint: null
-      type: date
+      name: service_address
+      label: Service Address
+      hint: The street address where the service will be performed.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: requested_by
-      label: requested-by
-      hint: null
+      name: service_type
+      label: Service Type
+      hint: Select the type of work requested.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Installation
+      - Repair
+      - Maintenance
+      - Inspection
+      - Emergency
+      - Other
+      required: true
     - id: 6
-      name: requested_by_date
-      label: requested-by-date
-      hint: null
+      name: service_description
+      label: Service Description
+      hint: Describe the problem or the work that needs to be done.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: service_date
+      label: Scheduled Service Date
+      hint: The date the service visit is scheduled.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: assigned_representative
-      label: assigned-representative
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 8
-      name: service_status
-      label: service-status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
+      name: service_time
+      label: Scheduled Service Time
+      hint: The scheduled time of the visit, if known.
+      type: time
+      options: []
       required: false
     - id: 9
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
       name: requested_by
       label: Requested By
-      hint: null
+      hint: The name of the person who requested the service.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: requested_date
+      label: Request Date
+      hint: The date the job was requested.
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: assigned_representative
+      label: Assigned Representative
+      hint: The technician or representative assigned to the job, if already known.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: priority
+      label: Priority
+      hint: How urgent is this job?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Low
+      - Normal
+      - High
+      - Urgent
+      required: false
+    - id: 13
+      name: service_status
+      label: Service Status
+      hint: The current status of the job.
+      type: select_one
+      options:
+      - New
+      - Scheduled
+      - In Progress
+      - Completed
+      - On Hold
+      - Cancelled
+      required: true
+    - id: 14
+      name: notes
+      label: Notes
+      hint: Any additional notes for the dispatch or field team.
+      type: text
+      options: []
       required: false

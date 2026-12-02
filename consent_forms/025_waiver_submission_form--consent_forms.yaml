@@ -1,72 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: waiver_submission_form
+    title: Activity Participation Waiver
     pages:
     - id: 1
       name: activity_name
-      label: Activity Name
-      hint: null
+      label: Activity Or Event Name
+      hint: The specific activity this waiver covers, e.g. Intro Climbing Session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date_of_activity
-      label: Date Of Activity
-      hint: null
+      name: activity_date
+      label: Activity Date
+      hint: Date the participant takes part.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: participant_name
-      label: Participant Name
-      hint: null
+      label: Participant Full Name
+      hint: The person participating in the activity.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: participant_phone
-      label: Participant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: participant_signature
-      label: Participant Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: risk_acknowledgement
-      label: Risk Acknowledgement
-      hint: null
-      type: select_multiple
-      options:
-      - Acknowledge risks and understand the activity rules
-      - Do not acknowledge risks
-      required: false
-    - id: 8
-      name: waiver_signed
-      label: Waiver Signed By
-      hint: null
+      name: participant_is_minor
+      label: Participant Under 18
+      hint: If yes, a parent or legal guardian must sign below.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 9
-      name: date_signed
-      label: Date Signed
-      hint: null
-      type: date
+      required: true
+    - id: 5
+      name: guardian_name
+      label: Parent Or Guardian Name
+      hint: Required only when the participant is a minor.
+      type: text
       options: []
       required: false
+    - id: 6
+      name: contact_email
+      label: Contact Email
+      hint: For confirmation and delivery of your signed copy.
+      type: email
+      options: []
+      required: true
+    - id: 7
+      name: contact_phone
+      label: Contact Phone
+      hint: Number reachable during the activity.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: An adult not attending who can be reached in an emergency.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: That person's direct number.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: health_notes
+      label: Health Notes For Staff
+      hint: Brief allergy, injury, or condition notes instructors should know. Keep it short.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: rules_acknowledgment
+      label: Rules Acknowledgment
+      hint: Confirms you have read the posted activity rules.
+      type: select_one
+      options:
+      - I have read the rules and agree to follow them
+      - I need the rules explained first
+      required: true
+    - id: 12
+      name: risk_acknowledgment
+      label: Risk Acknowledgment
+      hint: Confirms voluntary acceptance of the activity's inherent risks.
+      type: select_one
+      options:
+      - I understand the risks and voluntarily participate
+      - I need the risks explained first
+      required: true
+    - id: 13
+      name: release_acknowledgment
+      label: Liability Release Acknowledgment
+      hint: Confirms you read the organizer's release terms in full.
+      type: select_one
+      options:
+      - I have read and accept the liability release terms
+      - I need the release terms explained first
+      required: true
+    - id: 14
+      name: signer_role
+      label: Signer Role
+      hint: Your relationship to the participant.
+      type: select_one
+      options:
+      - I am the participant (adult)
+      - Parent of the participant
+      - Legal guardian of the participant
+      required: true
+    - id: 15
+      name: signer_name
+      label: Electronic Signature
+      hint: Type your full legal name to sign this waiver.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: signature_date
+      label: Signature Date
+      hint: Date you signed this waiver.
+      type: date
+      options: []
+      required: true

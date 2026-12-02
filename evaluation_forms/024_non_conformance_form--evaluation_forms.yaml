@@ -16,43 +16,50 @@ inputSchema:
     pages:
     - id: 1
       name: non_conformance_form_page_1
-      label: non_conformance_form_label_1
-      hint: null
+      label: Your name
+      hint: Enter your name so the quality team knows who reported this issue and can follow up with you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: non_conformance_form_page_2
-      label: conformance_details
-      hint: null
+      label: Non-conformance details
+      hint: Describe what went wrong — the product, process, or work step involved and what you observed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: non_conformance_form_page_3
-      label: corrective_action_taken
-      hint: null
+      label: Corrective action taken
+      hint: Describe any correction already applied, or the corrective action you propose to fix the issue.
       type: text
       options: []
       required: false
     - id: 4
       name: non_conformance_form_page_4
-      label: impact_assessed
-      hint: null
+      label: Impact assessed
+      hint: Explain how this issue affects the product, process, customers, or any requirements it touches.
       type: text
       options: []
       required: false
     - id: 5
       name: non_conformance_form_page_5
-      label: root_cause_identified
-      hint: null
+      label: Root cause identified
+      hint: State the suspected or confirmed root cause, for example a machine setting, material, or procedure.
       type: text
       options: []
       required: false
     - id: 6
       name: non_conformance_form_page_6
-      label: corrective_action_status
-      hint: null
+      label: Corrective action status
+      hint: Describe the current status of the fix — for example open, in progress, completed, or verified.
       type: text
+      options: []
+      required: false
+    - id: 7
+      name: submit
+      label: Submit report
+      hint: Review your entries, then press submit to send the non-conformance report to the quality team.
+      type: submit
       options: []
       required: false

@@ -1,196 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: volunteer_participation_report_form
+    title: Volunteer Participation Report
     pages:
     - id: 1
-      name: event_id
-      label: event_id
-      hint: null
-      type: number
+      name: form_intro
+      label: Volunteer Participation Report
+      hint: Completed by a volunteer coordinator or shift supervisor to record each volunteer's participation at an event. The details below are used to track hours and contributions for recognition, reporting, and records.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: volunteer_id
-      label: volunteer_id
-      hint: null
-      type: number
+      name: event_name
+      label: Event name
+      hint: The name of the event the volunteer helped with, for example Spring Festival 2026.
+      type: text
       options: []
       required: true
     - id: 3
       name: event_date
-      label: event_date
-      hint: null
+      label: Event date
+      hint: The date of the event or shift, in YYYY-MM-DD format.
       type: date
       options: []
       required: true
     - id: 4
-      name: shift_start_time
-      label: shift_start_time
-      hint: null
-      type: time
+      name: volunteer_name
+      label: Volunteer name
+      hint: Full name of the volunteer whose participation is being reported.
+      type: text
       options: []
       required: true
     - id: 5
-      name: shift_end_time
-      label: shift_end_time
-      hint: null
+      name: volunteer_email
+      label: Volunteer email
+      hint: The volunteer's email address, so they can receive confirmation or acknowledgment.
+      type: email
+      options: []
+      required: false
+    - id: 6
+      name: volunteer_role
+      label: Volunteer role
+      hint: The main role the volunteer performed during the event.
+      type: select_one
+      options:
+      - Set-up
+      - Registration
+      - Guest services
+      - Food service
+      - Clean-up
+      - Other
+      required: true
+    - id: 7
+      name: shift_start_time
+      label: Shift start time
+      hint: The time the volunteer's shift began, in HH:MM format.
       type: time
       options: []
       required: true
-    - id: 6
-      name: volunteer_hours
-      label: volunteer_hours
-      hint: null
+    - id: 8
+      name: shift_end_time
+      label: Shift end time
+      hint: The time the volunteer's shift ended, in HH:MM format.
+      type: time
+      options: []
+      required: true
+    - id: 9
+      name: hours_volunteered
+      label: Hours volunteered
+      hint: Total hours volunteered for this shift, for example 4.5.
       type: number
       options: []
       required: true
-    - id: 7
-      name: volunteer_comments
-      label: volunteer_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: volunteer_supervisor_comments
-      label: supervisor_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: event_organizers
-      label: event_organizers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 10
-      name: volunteer_organizers
-      label: volunteer_organizers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: tasks_completed
+      label: Tasks completed
+      hint: Briefly list what the volunteer did during their shift, if known.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: number
-      options: []
+      name: attendance_status
+      label: Attendance
+      hint: Whether the volunteer completed the full shift.
+      type: select_one
+      options:
+      - Completed full shift
+      - Completed partial shift
+      - Other
       required: true
     - id: 12
-      name: event_type
-      label: event_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: supervisor_name
+      label: Supervisor name
+      hint: The coordinator or supervisor who oversaw this volunteer's shift.
+      type: text
+      options: []
       required: true
     - id: 13
-      name: event_status
-      label: event_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 14
-      name: submitted_on
-      label: submitted_on
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 15
-      name: volunteer_role
-      label: volunteer_role
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: volunteer_type
-      label: volunteer_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: shift_notes
-      label: shift_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: volunteer_supervisors
-      label: supervisors
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: volunteer_status
-      label: volunteer_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 21
-      name: volunteer_hours_in
-      label: volunteer_hours_in
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 22
-      name: volunteer_hours_out
-      label: volunteer_hours_out
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 23
       name: volunteer_comments
-      label: comments
-      hint: null
+      label: Volunteer comments
+      hint: Anything the volunteer shared about the experience.
       type: text
       options: []
       required: false
-    - id: 24
-      name: event_comments
-      label: event_comments
-      hint: null
+    - id: 14
+      name: coordinator_notes
+      label: Coordinator notes
+      hint: Internal notes about the shift, such as recognition or follow-up items.
       type: text
       options: []
       required: false
-    - id: 25
-      name: form_submitted_by
-      label: submitted_by
-      hint: null
-      type: number
+    - id: 15
+      name: reported_by
+      label: Reported by
+      hint: Your name — the person submitting this participation report.
+      type: text
       options: []
-      required: false
+      required: true

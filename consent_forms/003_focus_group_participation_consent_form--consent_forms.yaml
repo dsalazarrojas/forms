@@ -4,60 +4,83 @@ inputSchema:
     title: Focus Group Participation Consent Form
     pages:
     - id: 1
-      name: focus_group_participation_consent_form
-      label: focus_group_participation_consent_form
-      hint: null
+      name: participant_name
+      label: Full Name
+      hint: Enter your full name as you would like it to appear on the consent record.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: focus_group_participation_form_id
-      label: focus_group_participation_form_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: focus_group_participant_consent
-      label: focus_group_participant_consent
-      hint: null
-      type: select_one
-      options:
-      - Participant agrees to participate in the focus group
-      - Participant does not agree to participate in the focus group
       required: true
-    - id: 4
-      name: focus_group_participation_duration
-      label: focus_group_participation_duration
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: focus_group_participation_time
-      label: focus_group_participation_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: focus_group_participation_date
-      label: focus_group_participation_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
+    - id: 2
       name: email_address
-      label: email_address
-      hint: null
+      label: Email Address
+      hint: The email where we will send your session invitation and a copy of this consent form.
       type: email
       options: []
+      required: true
+    - id: 3
+      name: contact_number
+      label: Phone Number (Optional)
+      hint: Provide a phone number only if you are happy to be contacted about scheduling changes.
+      type: text
+      options: []
       required: false
+    - id: 4
+      name: focus_group_topic
+      label: Focus Group Topic
+      hint: Enter the topic of the focus group session you are consenting to join.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: session_date
+      label: Session Date
+      hint: The date the focus group session will take place.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: session_time
+      label: Session Time
+      hint: The time the session is scheduled to start.
+      type: time
+      options: []
+      required: true
+    - id: 7
+      name: session_duration
+      label: Expected Session Length
+      hint: How long the session is expected to run, for example "90 minutes".
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: participation_consent
+      label: Do you agree to participate in the focus group?
+      hint: Select "I agree" to confirm you understand what participation involves and agree to join.
+      type: select_one
+      options:
+      - I agree to participate
+      - I do not agree to participate
+      required: true
+    - id: 9
+      name: recording_consent
+      label: Recording and Use of Your Responses
+      hint: Tell us whether the session may be audio-recorded and your responses used for research or improvement purposes.
+      type: select_one
+      options:
+      - I consent to being recorded and to my responses being used for research
+      - I do not consent to being recorded
+      required: true
+    - id: 10
+      name: signature
+      label: Electronic Signature
+      hint: Type your full name to sign this consent form.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: signature_date
+      label: Date Signed
+      hint: The date you are signing this consent form.
+      type: date
+      options: []
+      required: true

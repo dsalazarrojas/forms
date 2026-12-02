@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -5,8 +16,8 @@ inputSchema:
     pages:
     - id: 1
       name: claimant_info_header
-      label: -- Claimant Information --
-      hint: null
+      label: Claimant Information
+      hint: ""
       type: note
       options: []
       required: false
@@ -40,8 +51,8 @@ inputSchema:
       required: true
     - id: 6
       name: accident_details_header_claim
-      label: -- Accident Details --
-      hint: null
+      label: Accident Details
+      hint: ""
       type: note
       options: []
       required: false
@@ -68,8 +79,8 @@ inputSchema:
       required: true
     - id: 10
       name: injury_details_header
-      label: -- Injury Details --
-      hint: null
+      label: Injury Details
+      hint: ""
       type: note
       options: []
       required: false
@@ -83,12 +94,12 @@ inputSchema:
     - id: 12
       name: medical_treatment_status
       label: Have you sought medical treatment?
-      hint: null
+      hint: Select the option that matches your current treatment status.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Pending
+      - 'Yes'
+      - 'No'
+      - Pending Treatment
       required: true
     - id: 13
       name: medical_facility_name
@@ -106,8 +117,8 @@ inputSchema:
       required: false
     - id: 15
       name: compensation_details_header
-      label: -- Compensation Details --
-      hint: null
+      label: Compensation Details
+      hint: ""
       type: note
       options: []
       required: false
@@ -121,11 +132,11 @@ inputSchema:
     - id: 17
       name: lost_wages_claim
       label: Are you claiming lost wages?
-      hint: null
+      hint: Select yes if you lost income because of the accident.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 18
       name: lost_wages_amount
@@ -136,8 +147,8 @@ inputSchema:
       required: false
     - id: 19
       name: claim_verification_header_passenger
-      label: -- Verification --
-      hint: null
+      label: Verification
+      hint: ""
       type: note
       options: []
       required: false
@@ -153,7 +164,7 @@ inputSchema:
     - id: 21
       name: signature_confirmation_passenger
       label: Type your name for compensation claim confirmation
-      hint: null
+      hint: Type your full legal name to confirm this claim submission.
       type: text
       options: []
       required: true

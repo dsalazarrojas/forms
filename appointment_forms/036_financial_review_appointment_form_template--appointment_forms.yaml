@@ -1,81 +1,96 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: financial_review_appointment_form_template
+    title: Financial Review Appointment Form
     pages:
     - id: 1
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: client_name
+      label: Full Name
+      hint: Enter your full name as it should appear on the appointment
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: appointment_details
-      label: Appointment Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where to send confirmation and preparation materials
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: comments
-      label: Comments
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you to confirm the appointment
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: purpose
-      label: Purpose
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: purpose_of_appointment
-      label: Purpose of Appointment
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: appointment_type
       label: Appointment Type
-      hint: null
+      hint: Select how you would like the review conducted
       type: select_one
       options:
-      - Self
-      - Someone Else
+      - In Person
+      - Video Call
+      - Phone Call
+      required: true
+    - id: 5
+      name: for_whom
+      label: This Appointment Is For
+      hint: Choose whether the review is for you or someone you represent
+      type: select_one
+      options:
+      - Myself
+      - My Spouse or Partner
+      - My Business
+      - A Family Member
+      required: true
+    - id: 6
+      name: preferred_date
+      label: Preferred Date
+      hint: Your first choice for the review session
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: preferred_time
+      label: Preferred Time
+      hint: When you would like the session to start
+      type: time
+      options: []
       required: true
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: purpose
+      label: Purpose of the Review
+      hint: What you want the review to focus on, e.g., retirement, investments, budget
+      type: select_one
+      options:
+      - Retirement Planning
+      - Investment Review
+      - Budget and Cash Flow
+      - Tax Planning
+      - Estate Planning
+      - Other
+      required: true
     - id: 9
-      name: additional_comments
-      label: Additional Comments
-      hint: null
+      name: advisor_name
+      label: Preferred Advisor (Optional)
+      hint: Name of the advisor you would like to meet with, if you have a preference
       type: text
       options: []
       required: false
+    - id: 10
+      name: notes
+      label: Additional Notes
+      hint: Anything else the advisor should know before the meeting
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: consent
+      label: I confirm my information is correct and I agree to be contacted to schedule this review
+      hint: Check to confirm and allow follow-up about your appointment
+      type: select_one
+      options:
+      - Yes, confirmed
+      required: true

@@ -5,194 +5,323 @@ inputSchema:
     pages:
     - id: 1
       name: address_line_1
-      label: Address Line 1
-      hint: null
+      label: Street Address
+      hint: Number and street name where you live.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: address_line_2
       label: Address Line 2
-      hint: null
+      hint: Apartment, unit, or suite number, if applicable.
       type: text
       options: []
       required: false
     - id: 3
       name: city
       label: City
-      hint: null
+      hint: City where you live.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: state
       label: State
-      hint: null
+      hint: Select the state where you live.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Alabama
+      - Alaska
+      - Arizona
+      - Arkansas
+      - California
+      - Colorado
+      - Connecticut
+      - Delaware
+      - District of Columbia
+      - Florida
+      - Georgia
+      - Hawaii
+      - Idaho
+      - Illinois
+      - Indiana
+      - Iowa
+      - Kansas
+      - Kentucky
+      - Louisiana
+      - Maine
+      - Maryland
+      - Massachusetts
+      - Michigan
+      - Minnesota
+      - Mississippi
+      - Missouri
+      - Montana
+      - Nebraska
+      - Nevada
+      - New Hampshire
+      - New Jersey
+      - New Mexico
+      - New York
+      - North Carolina
+      - North Dakota
+      - Ohio
+      - Oklahoma
+      - Oregon
+      - Pennsylvania
+      - Rhode Island
+      - South Carolina
+      - South Dakota
+      - Tennessee
+      - Texas
+      - Utah
+      - Vermont
+      - Virginia
+      - Washington
+      - West Virginia
+      - Wisconsin
+      - Wyoming
+      required: true
     - id: 5
       name: zip_code
-      label: Zip Code
-      hint: null
-      type: number
+      label: ZIP Code
+      hint: Your five- or nine-digit ZIP code.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used to verify identity and calculate your rate.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we'll send your quote and follow-up messages.
       type: email
       options: []
-      required: false
+      required: true
     - id: 8
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Best number to reach you during business hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: vehicle_year
       label: Vehicle Year
-      hint: null
+      hint: Year your vehicle was manufactured, for example 2019.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
       name: vehicle_make
       label: Vehicle Make
-      hint: null
+      hint: Brand of your vehicle, for example Toyota.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: vehicle_model
       label: Vehicle Model
-      hint: null
+      hint: Model of your vehicle, for example Camry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: insurance_type
       label: Insurance Type
-      hint: null
+      hint: Select the type of coverage you'd like a quote for.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Auto
+      - Home
+      - Renters
+      - Life
+      - Business
+      required: true
     - id: 13
-      name: coverage_area
-      label: Coverage Area
-      hint: null
+      name: coverage_types
+      label: Coverage Types
+      hint: Check each coverage you'd like included in your quote.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Liability
+      - Collision
+      - Comprehensive
+      - Uninsured/Underinsured Motorist
+      - Medical Payments
+      - Roadside Assistance
+      required: true
     - id: 14
       name: coverage_amount
       label: Coverage Amount
-      hint: null
+      hint: Desired coverage limit in dollars, for example 250000 for $250,000.
       type: number
       options: []
-      required: false
+      required: true
     - id: 15
       name: coverage_start_date
       label: Coverage Start Date
-      hint: null
+      hint: Date you'd like coverage to begin, usually within 30-60 days.
       type: date
       options: []
-      required: false
+      required: true
     - id: 16
       name: driver_license_state
       label: Driver License State
-      hint: null
+      hint: State that issued your driver's license.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Alabama
+      - Alaska
+      - Arizona
+      - Arkansas
+      - California
+      - Colorado
+      - Connecticut
+      - Delaware
+      - District of Columbia
+      - Florida
+      - Georgia
+      - Hawaii
+      - Idaho
+      - Illinois
+      - Indiana
+      - Iowa
+      - Kansas
+      - Kentucky
+      - Louisiana
+      - Maine
+      - Maryland
+      - Massachusetts
+      - Michigan
+      - Minnesota
+      - Mississippi
+      - Missouri
+      - Montana
+      - Nebraska
+      - Nevada
+      - New Hampshire
+      - New Jersey
+      - New Mexico
+      - New York
+      - North Carolina
+      - North Dakota
+      - Ohio
+      - Oklahoma
+      - Oregon
+      - Pennsylvania
+      - Rhode Island
+      - South Carolina
+      - South Dakota
+      - Tennessee
+      - Texas
+      - Utah
+      - Vermont
+      - Virginia
+      - Washington
+      - West Virginia
+      - Wisconsin
+      - Wyoming
+      required: true
     - id: 17
       name: vehicle_license_state
-      label: Vehicle License State
-      hint: null
+      label: Vehicle Plate State
+      hint: State that issued your vehicle's registration or plate.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Alabama
+      - Alaska
+      - Arizona
+      - Arkansas
+      - California
+      - Colorado
+      - Connecticut
+      - Delaware
+      - District of Columbia
+      - Florida
+      - Georgia
+      - Hawaii
+      - Idaho
+      - Illinois
+      - Indiana
+      - Iowa
+      - Kansas
+      - Kentucky
+      - Louisiana
+      - Maine
+      - Maryland
+      - Massachusetts
+      - Michigan
+      - Minnesota
+      - Mississippi
+      - Missouri
+      - Montana
+      - Nebraska
+      - Nevada
+      - New Hampshire
+      - New Jersey
+      - New Mexico
+      - New York
+      - North Carolina
+      - North Dakota
+      - Ohio
+      - Oklahoma
+      - Oregon
+      - Pennsylvania
+      - Rhode Island
+      - South Carolina
+      - South Dakota
+      - Tennessee
+      - Texas
+      - Utah
+      - Vermont
+      - Virginia
+      - Washington
+      - West Virginia
+      - Wisconsin
+      - Wyoming
       required: false
     - id: 18
       name: driver_license_number
       label: Driver License Number
-      hint: null
+      hint: Number shown on your driver's license.
       type: text
       options: []
-      required: false
+      required: true
     - id: 19
       name: vehicle_license_number
-      label: Vehicle License Number
-      hint: null
+      label: Vehicle Plate Number
+      hint: Number shown on your vehicle's license plate, if available.
       type: text
       options: []
       required: false
     - id: 20
       name: coverage_end_date
       label: Coverage End Date
-      hint: null
+      hint: If you need coverage for a set period, enter the end date; otherwise leave blank.
       type: date
       options: []
       required: false
     - id: 21
-      name: vehicle_year_made
-      label: Vehicle Year Made
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
       name: driver_gender
-      label: Driver Gender
-      hint: null
+      label: Gender
+      hint: Optional rating factor; answer only if you're comfortable doing so.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Female
+      - Male
+      - Non-binary
+      - Prefer not to say
       required: false
-    - id: 23
+    - id: 22
       name: vehicle_color
       label: Vehicle Color
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: vehicle_make
-      label: Vehicle Make
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: vehicle_model
-      label: Vehicle Model
-      hint: null
+      hint: Color of your vehicle, if known.
       type: text
       options: []
       required: false

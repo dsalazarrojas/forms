@@ -1,198 +1,133 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: sales_agent_or_broker_application_form
+    title: Sales Agent or Broker Application
     pages:
     - id: 1
-      name: first_page
-      label: First Page
-      hint: null
+      name: applicant_name
+      label: Applicant Full Name
+      hint: Name exactly as it appears on your license.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: select_one
-      options:
-      - Mr
-      - Ms
-      - Other
+      name: applicant_email
+      label: Applicant Email
+      hint: Primary contact for application updates and interview scheduling.
+      type: email
+      options: []
       required: true
     - id: 3
-      name: contact_address
-      label: Contact Address
-      hint: null
+      name: applicant_phone
+      label: Applicant Phone
+      hint: Daytime number including area code.
       type: text
       options: []
       required: true
     - id: 4
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
+      name: application_type
+      label: Application Type
+      hint: Which situation applies to you.
+      type: select_one
+      options:
+      - New agent, first affiliation
+      - Licensed agent transferring brokerages
+      - Broker seeking affiliation
       required: true
     - id: 5
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: license_state
+      label: License State
+      hint: State or jurisdiction that issued your real estate license.
+      type: text
       options: []
       required: true
     - id: 6
-      name: broker_info
-      label: Broker Information
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
       name: license_number
       label: License Number
-      hint: null
+      hint: Leave blank if you are still awaiting exam results.
       type: text
       options: []
+      required: false
+    - id: 7
+      name: license_status
+      label: Current License Status
+      hint: Status as of today.
+      type: select_one
+      options:
+      - Active
+      - Inactive
+      - Exam scheduled or results pending
       required: true
     - id: 8
-      name: broker_experience
-      label: Broker Experience
-      hint: null
+      name: years_experience
+      label: Years of Experience
+      hint: Total years in real estate sales or brokerage; enter 0 if just starting.
       type: number
       options: []
       required: true
     - id: 9
-      name: broker_specialty
-      label: Broker Specialty
-      hint: null
+      name: specialty
+      label: Areas of Specialty
+      hint: Select every area you actively work in or plan to focus on.
       type: select_multiple
       options:
-      - Commercial
-      - Residential
-      - Both
+      - Residential sales
+      - Commercial sales
+      - Property management
+      - Leasing
+      - New development
       required: true
     - id: 10
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 11
-      name: date_of_application
-      label: Date of Application
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
-      name: broker_licenses
-      label: Broker Licenses
-      hint: null
+      name: current_brokerage
+      label: Current or Previous Brokerage
+      hint: Where you are or were most recently affiliated; leave blank if none.
       type: text
+      options: []
+      required: false
+    - id: 11
+      name: production_history
+      label: Recent Production Summary
+      hint: Brief summary of transactions or volume over the last twelve months.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: requested_start_date
+      label: Requested Start Date
+      hint: Earliest date you could begin under the new affiliation.
+      type: date
       options: []
       required: true
     - id: 13
-      name: broker_status
-      label: Broker Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Suspended
-      required: true
+      name: referral_source
+      label: How You Found Us
+      hint: Optional — helps the recruiting team understand what outreach works.
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: additional_licenses
-      label: Additional Licenses
-      hint: null
-      type: select_multiple
-      options:
-      - Series 3
-      - Series 4
-      - Series 6
-      required: false
-    - id: 15
-      name: broker_agency
-      label: Broker Agency
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: broker_agency_status
-      label: Broker Agency Status
-      hint: null
+      name: certification
+      label: Accuracy Certification
+      hint: Confirms the truthfulness of your answers and your understanding of the process.
       type: select_one
       options:
-      - Active
-      - Inactive
-      - New
+      - I certify this information is accurate and understand this application is not an offer of affiliation
       required: true
-    - id: 17
-      name: broker_agency_type
-      label: Broker Agency Type
-      hint: null
-      type: select_multiple
-      options:
-      - Individual
-      - Partnership
-      - Corporation
-      required: true
-    - id: 18
-      name: broker_termination_date
-      label: Broker Termination Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: broker_renewal_date
-      label: Broker Renewal Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: broker_termination_reason
-      label: Broker Termination Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: additional_documentation
-      label: Additional Documentation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: broker_agency_address
-      label: Broker Agency Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: broker_agency_phone
-      label: Broker Agency Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: broker_agency_email
-      label: Broker Agency Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: broker_agency_license_number
-      label: Broker Agency License Number
-      hint: null
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the recruiting team should know about your candidacy.
       type: text
       options: []
       required: false

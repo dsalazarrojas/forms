@@ -1,57 +1,62 @@
 inputSchema:
   type: object
   properties:
-    title: Postages Order Form
+    title: Postage Order Form
     pages:
     - id: 1
       name: customer_info_en
-      label: First Name (English)
-      hint: null
+      label: First Name
+      hint: Enter your first name as it appears on your account or identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: customer_info_zh
-      label: Customer Info (Chinese)
-      hint: null
+      label: Name in Chinese Characters
+      hint: Optional. If you prefer to be addressed or identified in Chinese, enter
+        your name in Chinese characters.
       type: text
       options: []
       required: false
     - id: 4
       name: customer_email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will send your order confirmation and any delivery updates to this
+        address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: customer_phone_en
-      label: Phone Number (English)
-      hint: null
+      label: Phone Number
+      hint: A phone number in case our team needs to confirm your order or delivery
+        details.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: customer_info
       label: Country of Residence
-      hint: null
+      hint: Select the country where you live. This helps us confirm international
+        postage options and rates.
       type: select_one
       options:
       - USA
       - Canada
       - China
-      required: false
+      - Other
+      required: true
     - id: 7
       name: customer_language
-      label: Language
-      hint: null
+      label: Preferred Contact Language
+      hint: Select the language or languages you prefer we use for order updates.
       type: select_multiple
       options:
       - English
@@ -60,36 +65,38 @@ inputSchema:
       required: false
     - id: 8
       name: customer_date
-      label: Date
-      hint: null
+      label: Order Date
+      hint: The date you are placing this order. If blank, today's date is used.
       type: date
       options: []
       required: false
     - id: 9
       name: customer_time
-      label: Time
-      hint: null
+      label: Order Time
+      hint: The time you are placing this order. Optional.
       type: time
       options: []
       required: false
     - id: 10
       name: customer_address
-      label: Address
-      hint: null
+      label: Delivery Address
+      hint: Enter the full street address where your postage or order should be delivered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: notes
       label: Notes
-      hint: null
+      hint: Optional. Add any special instructions, such as apartment numbers or
+        delivery preferences.
       type: text
       options: []
       required: false
     - id: 12
       name: customer_type
-      label: Customer Type
-      hint: null
+      label: Are You a Returning Customer?
+      hint: Select Yes if you have ordered from us before. This helps us speed up
+        your order.
       type: select_one
       options:
       - 'Yes'

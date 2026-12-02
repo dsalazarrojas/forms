@@ -1,49 +1,35 @@
-# Web Theme Order Form - Help Guide
+# Web Theme Order Form — Help Guide
+
 ## Purpose
-The Web Theme Order Form is designed to collect information about the desired web theme, its specifications, and the user's contact details for the web designer.
+This form lets a client order a custom web theme from a designer by describing what they need up front: theme type, visual style, color scheme, page count, and any custom elements. The designer uses the answers to prepare a quote and a first draft without a long back-and-forth. It also collects the client's contact details so the designer can follow up with pricing and deliverables.
 
 ## How To Complete This Form
-1. Select the type of web theme you want from the "theme-type" field.
-2. Choose the color scheme for your theme from the "color-scheme" field.
-3. Select the size of your theme from the "theme-size" field.
-4. Pick the custom elements you want to include in your theme from the "custom-elements" field.
-5. Choose the design style for your theme from the "design-style" field.
-6. Enter your email address in the "web-designer-email" field.
-7. Enter your phone number in the "web-designer-phone" field.
-8. Enter your name in the "web-designer-name" field.
-9. Enter any custom message for your theme in the "custom-message" field.
-10. Review your selections before submitting the form.
+1. Describe the theme first — type, design style, colors, and the number of pages it should support.
+2. Select the custom elements you want and describe any specific design requests.
+3. Enter your name and email (and phone if you prefer), plus a deadline or budget if you have one.
+4. Add any final message, then submit. The designer will respond with a quote and next steps.
 
 ## Field-by-Field Explanation
+* **Theme Type** (select_one, required): Business, portfolio, e-commerce, blog, or landing page.
+* **Design Style** (select_one, required): The overall look — modern, minimalist, classic, bold, or hand-drawn.
+* **Color Scheme** (select_multiple, required): Select the colors or moods you want in the theme.
+* **Custom Elements** (select_multiple, optional): Features to include, such as a contact form, gallery, store, or newsletter signup.
+* **Number of Pages** (select_one, required): How many pages the theme should support.
+* **Custom Design Requests** (text, optional): Describe custom layouts or features you specifically want.
+* **Your Name** (text, required): So the designer knows who to address.
+* **Your Email** (email, required): Where the designer can send the quote and drafts.
+* **Your Phone** (text, optional): A phone number if you prefer to be contacted that way.
+* **Project Deadline** (date, optional): When you need the theme ready, if you have a date.
+* **Budget Range** (select_one, optional): A rough range so the designer can propose a fitting plan.
+* **Additional Message** (text, optional): Anything else the designer should know.
 
-* **Theme-type** (`theme-type`, select_one): Choose the type of web theme you want. Options are theme-1, theme-2, and theme-3.
-* **Color Scheme** (`color-scheme`, select_multiple): Select multiple colors for your theme from color-1, color-2, and color-3.
-* **Theme Size** (`theme-size`, number): Enter the size of your theme. (Note: The label is different from field 13, but they are the same field.)
-* **Custom Elements** (`custom-elements`, select_multiple): Select multiple custom elements for your theme from element-1, element-2, and element-3.
-* **Design Style** (`design-style`, select_one): Choose the design style for your theme from style-1, style-2, and style-3.
-* **Web Designer Email** (`web-designer-email`, email): Enter your email address so the web designer can contact you.
-* **Web Designer Phone** (`web-designer-phone`, text): Enter your phone number so the web designer can contact you.
-* **Web Designer Name** (`web-designer-name`, text): Enter your name so the web designer can contact you.
-* **Custom Message** (`custom-message`, text): Enter any custom message for your theme.
-* **Theme Size (2)** (`theme-size-2`, number): This field is similar to theme-size, but with a different label. Please ignore this field.
-* **Color Scheme (2)** (`color-scheme-2`, select_multiple): This field is similar to color-scheme, but with a different label. Please ignore this field.
-* **Custom Elements (2)** (`custom-elements-2`, select_multiple): This field is similar to custom-elements, but with a different label. Please ignore this field.
-* **Design Style (2)** (`design-style-2`, select_one): This field is similar to design-style, but with a different label. Please ignore this field.
-* **Web Designer Email (2)** (`web-designer-email-2`, email): This field is similar to web-designer-email, but with a different label. Please ignore this field.
-* **Web Designer Phone (2)** (`web-designer-phone-2`, text): This field is similar to web-designer-phone, but with a different label. Please ignore this field.
-* **Web Designer Name (2)** (`web-designer-name-2`, text): This field is similar to web-designer-name, but with a different label. Please ignore this field.
-* **Custom Message (2)** (`custom-message-2`, text): This field is similar to custom-message, but with a different label. Please ignore this field.
-* **Theme Size (3)** (`theme-size-3`, number): Another duplicate field with a different label. Please ignore this field.
-* **Custom Elements (3)** (`custom-elements-3`, select_multiple): Another duplicate field with a different label. Please ignore this field.
-* **Design Style (3)** (`design-style-3`, select_one): Another duplicate field with a different label. Please ignore this field.
-* **Custom Message (3)** (`custom-message-3`, text): Another duplicate field with a different label. Please ignore this field.
-* **Color Scheme (3)** (`color-scheme-3`, select_multiple): Another duplicate field with a different label. Please ignore this field.
+## Before Publishing
+* Tell clients what the form response leads to — a quote and a first draft — and how long they should expect to wait, so expectations match the workflow.
+* Confirm what the theme order includes (license, number of revisions, source files) before collecting orders, and make pricing transparent.
+* You are collecting contact details and project preferences; add a short privacy note about how the designer will store and use them, and keep responses accessible only to the design team.
+* If you collect a budget range, treat it as guidance for quoting, not a binding commitment to deliver at that price.
 
 ## Tips
-* Make sure to select the correct theme type and size for your theme.
-* Choose a color scheme that suits your theme's style.
-* Select custom elements that fit your theme's theme type.
-* Choose a design style that matches your theme's color scheme.
-* Enter a valid email address and phone number for the web designer to contact you.
-* Enter your name so the web designer can address you personally.
-* Enter any custom message for your theme if necessary.
+* Be specific in the design requests; reference sites or themes you like if you can.
+* Pick a deadline only if you have a real one — rushed quotes usually cost more.
+* Double-check your email so the quote does not go astray.

@@ -1,80 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: Mystery Data Collection Form
+    title: Mystery Shopper Store Visit Report
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: shopper_name
+      label: Shopper Name
+      hint: Enter your name as the mystery shopper completing this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email Address
-      hint: null
+      name: shopper_email
+      label: Shopper Email
+      hint: Enter your email so the evaluation team can contact you about this visit.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: email
-      label: Phone Number
-      hint: null
+      required: true
+    - id: 3
+      name: store_name
+      label: Store Name
+      hint: Enter the name of the store you visited.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: store_location
+      label: Store Location
+      hint: Enter the store address or branch location.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: date_field
-      label: Date
-      hint: null
+      name: visit_date
+      label: Visit Date
+      hint: Enter the date of your visit.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: time_field
-      label: Time
-      hint: null
+      name: visit_time
+      label: Visit Time
+      hint: Enter the time you visited.
       type: time
       options: []
-      required: false
+      required: true
     - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: note
-      label: Additional Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: select_one
-      label: What is your favorite food?
-      hint: null
+      name: store_cleanliness
+      label: Store Cleanliness
+      hint: Rate how clean the store appeared during your visit.
       type: select_one
       options:
-      - Apple
-      - Banana
-      - Cherry
-      required: false
-    - id: 10
-      name: select_multiple
-      label: Which of the following is correct?
-      hint: null
-      type: select_multiple
+      - Spotless
+      - Mostly clean
+      - Acceptable
+      - Somewhat messy
+      - Very dirty
+      required: true
+    - id: 8
+      name: staff_helpfulness
+      label: Staff Helpfulness
+      hint: Rate how helpful and welcoming the staff were during your visit.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: true
+    - id: 9
+      name: product_availability
+      label: Product Availability
+      hint: Rate how well stocked the shelves and products were.
+      type: select_one
+      options:
+      - Fully stocked
+      - Mostly stocked
+      - Partially stocked
+      - Many items missing
+      - Largely empty
+      required: true
+    - id: 10
+      name: visit_summary
+      label: Visit Summary
+      hint: Describe what you experienced, including how you were greeted, how long you waited, and any issues you noticed.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other observations or recommendations from your visit.
+      type: note
+      options: []
       required: false

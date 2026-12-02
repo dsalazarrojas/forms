@@ -1,206 +1,165 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: new_tenant_leaserealtor
+    title: New Tenant Lease Agreement Details
     pages:
     - id: 1
-      name: start_date
-      label: start date
-      hint: null
-      type: date
+      name: tenant_name
+      label: Tenant Full Name
+      hint: Enter the full legal name of the person who will be on the lease.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: end_date
-      label: end date
-      hint: null
-      type: date
+      name: tenant_email
+      label: Tenant Email
+      hint: Enter the email address where the tenant should receive lease documents and notices.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: lease_start_date
-      label: lease start date
-      hint: null
-      type: date
+      name: tenant_phone
+      label: Tenant Phone
+      hint: Enter a phone number where the tenant can be reached.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: rent
-      label: rent
-      hint: null
-      type: number
+      name: tenant_address
+      label: Current Address
+      hint: Enter the tenant's current address if it differs from the rental property.
+      type: text
       options: []
       required: false
     - id: 5
-      name: lease_term
-      label: lease term
-      hint: null
+      name: property_address
+      label: Rental Property Address
+      hint: Enter the full address of the property being leased.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: unit_type
+      label: Unit Type
+      hint: Select the type of unit being leased.
       type: select_one
       options:
-      - 30 days
-      - 60 days
-      - 90 days
-      required: false
-    - id: 6
-      name: move_in_date
-      label: move in date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Studio
+      - 1 Bedroom
+      - 2 Bedroom
+      - 3 Bedroom
+      - 4+ Bedroom
+      required: true
     - id: 7
-      name: move_out_date
-      label: move out date
-      hint: null
+      name: lease_start_date
+      label: Lease Start Date
+      hint: Enter the date the lease term begins.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: unit_type
-      label: unit type
-      hint: null
-      type: select_multiple
-      options:
-      - 1 bedroom unit
-      - 2 bedroom unit
-      - 3 bedroom unit
+      name: lease_end_date
+      label: Lease End Date
+      hint: Enter the date the lease term ends. Leave blank for a month-to-month lease.
+      type: date
+      options: []
       required: false
     - id: 9
-      name: unit_size
-      label: unit size
-      hint: null
-      type: select_multiple
-      options:
-      - 1-2 rooms
-      - 3-4 rooms
-      - 5-6 rooms
-      required: false
-    - id: 10
-      name: rent_frequency
-      label: rent frequency
-      hint: null
+      name: lease_term
+      label: Lease Term
+      hint: Select the length of the lease term.
       type: select_one
       options:
-      - weekly
-      - monthly
-      - bi-weekly
-      required: false
+      - Month-to-Month
+      - 6 Months
+      - 12 Months
+      - 24 Months
+      required: true
+    - id: 10
+      name: move_in_date
+      label: Move-In Date
+      hint: Enter the date the tenant plans to move in.
+      type: date
+      options: []
+      required: true
     - id: 11
-      name: move_in_condition
-      label: move in condition
-      hint: null
-      type: select_multiple
-      options:
-      - vacant
-      - furnished
-      - partially furnished
-      required: false
+      name: monthly_rent
+      label: Monthly Rent
+      hint: Enter the agreed monthly rent amount in your local currency.
+      type: number
+      options: []
+      required: true
     - id: 12
-      name: lease_amount
-      label: lease amount
-      hint: null
+      name: rent_due_day
+      label: Rent Due Day
+      hint: Enter the day of the month rent is due, for example 1.
       type: number
       options: []
       required: false
     - id: 13
-      name: deposit
-      label: deposit
-      hint: null
+      name: security_deposit
+      label: Security Deposit
+      hint: Enter the security deposit amount agreed for this lease.
       type: number
       options: []
-      required: false
+      required: true
     - id: 14
-      name: rent_frequency_frequency
-      label: rent frequency (frequency)
-      hint: null
+      name: move_in_condition
+      label: Condition on Move-In
+      hint: Select the condition of the unit at move-in.
+      type: select_one
+      options:
+      - Furnished
+      - Partially Furnished
+      - Unfurnished
+      required: false
+    - id: 15
+      name: utilities_included
+      label: Utilities Included in Rent
+      hint: Select which utilities are included in the monthly rent, if any.
+      type: select_multiple
+      options:
+      - Water
+      - Electricity
+      - Gas
+      - Internet
+      - None
+      required: false
+    - id: 16
+      name: pet_policy
+      label: Pets Allowed
+      hint: Select whether pets are allowed in the unit.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 15
-      name: rent_frequency_interval
-      label: rent frequency (interval)
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: tenant_id
-      label: tenant id
-      hint: null
-      type: number
-      options: []
+      - With Deposit
       required: false
     - id: 17
-      name: property_id
-      label: property id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: lease_id
-      label: lease id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: landlord_id
-      label: landlord id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: rent_frequency_type
-      label: rent frequency type
-      hint: null
+      name: parking_included
+      label: Parking Included
+      hint: Select whether parking is included with the unit.
       type: select_one
       options:
-      - weekly
-      - monthly
-      - bi-weekly
+      - 'Yes'
+      - 'No'
+      - Extra Fee
       required: false
-    - id: 21
-      name: unit_type
-      label: unit type
-      hint: null
-      type: select_multiple
-      options:
-      - 1 bedroom unit
-      - 2 bedroom unit
-      - 3 bedroom unit
-      required: false
-    - id: 22
-      name: unit_size
-      label: unit size
-      hint: null
-      type: select_multiple
-      options:
-      - 1-2 rooms
-      - 3-4 rooms
-      - 5-6 rooms
-      required: false
-    - id: 23
-      name: tenant_address
-      label: tenant address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: property_address
-      label: property address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
+    - id: 18
       name: notes
-      label: notes
-      hint: null
+      label: Additional Notes
+      hint: Add any additional lease details, such as included appliances or special agreements.
       type: text
       options: []
       required: false

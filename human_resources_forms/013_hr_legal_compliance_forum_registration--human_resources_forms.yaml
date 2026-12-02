@@ -1,248 +1,111 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: hr_legal_compliance_forum_registration
+    title: HR Legal Compliance Forum Registration
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like it to appear on your registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: attendee_info
-      label: Attendee Info
-      hint: null
-      type: text
+      name: work_email
+      label: Work Email
+      hint: Enter your work email so we can send your confirmation and event updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: event_preferences
-      label: Event Preferences
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number if you would like to be reached by phone about the event.
       type: text
       options: []
       required: false
     - id: 4
-      name: consent
-      label: Consent
-      hint: We will only use your info to follow up on your registration and share
-        event updates.
+      name: company
+      label: Company or Organization
+      hint: Enter the company or organization you represent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter your current job title.
       type: text
       options: []
       required: false
     - id: 6
-      name: email_address
-      label: Email Address
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the team or department you work in, if applicable.
       type: text
       options: []
       required: false
     - id: 7
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: email_type
-      label: Email Type
-      hint: null
+      name: attendance_mode
+      label: How Will You Attend?
+      hint: Select whether you plan to attend in person, online, or are still deciding.
       type: select_one
       options:
-      - Work
-      - Personal
-      - Other
-      - None
+      - In Person
+      - Online
+      - Undecided
+      required: true
+    - id: 8
+      name: preferred_session_date
+      label: Preferred Session Date
+      hint: Select the forum date you would like to attend, if a choice is available.
+      type: date
+      options: []
       required: false
     - id: 9
-      name: job_title
-      label: Job Title
-      hint: null
+      name: dietary_or_access_needs
+      label: Dietary or Access Needs
+      hint: If attending in person, list any dietary or access requirements so we can arrange them.
       type: text
       options: []
       required: false
     - id: 10
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
+      name: topics_of_interest
+      label: Topics You Want Covered
+      hint: Select the topics you most want the forum to address.
+      type: select_multiple
+      options:
+      - HR Policies and Procedures
+      - Employment Law Updates
+      - Workplace Harassment Prevention
+      - Payroll and Compensation Compliance
+      - Employee Records and Privacy
+      - Other
       required: false
     - id: 11
-      name: role
-      label: Role
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_contact
+      label: Consent to Be Contacted
+      hint: Select Yes if we may use your details to confirm your registration and send event updates.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 12
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: job_function
-      label: Job Function
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: reporting_manager
-      label: Reporting Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: reporting_team
-      label: Reporting Team
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: timezone
-      label: Timezone
-      hint: null
-      type: select_multiple
-      options:
-      - America/New York
-      - America/Los Angeles
-      - America/Chicago
-      - UTC-12:00
-      - UTC-08:00
-      - UTC-07:00
-      - UTC-06:00
-      - UTC-05:00
-      - UTC-04:00
-      - UTC-03:00
-      - UTC-02:00
-      - UTC-01:00
-      - UTC+00:00
-      - UTC+01:00
-      - UTC+02:00
-      - UTC+03:00
-      - UTC+04:00
-      - UTC+05:00
-      - UTC+06:00
-      - UTC+07:00
-      - UTC+08:00
-      - UTC+09:00
-      - UTC+10:00
-      - UTC+11:00
-      - UTC+12:00
-      - UTC+13:00
-      - UTC+14:00
-      - UTC+15:00
-      - UTC+16:00
-      - UTC+17:00
-      - UTC+18:00
-      - UTC+19:00
-      required: false
-    - id: 18
-      name: time_zone
-      label: Time Zone
-      hint: null
-      type: select_multiple
-      options:
-      - America/New York
-      - America/Los Angeles
-      - America/Chicago
-      - UTC-12:00
-      - UTC-08:00
-      - UTC-07:00
-      - UTC-06:00
-      - UTC-05:00
-      - UTC-04:00
-      - UTC-03:00
-      - UTC-02:00
-      - UTC-01:00
-      - UTC+00:00
-      - UTC+01:00
-      - UTC+02:00
-      - UTC+03:00
-      - UTC+04:00
-      - UTC+05:00
-      - UTC+06:00
-      - UTC+07:00
-      - UTC+08:00
-      - UTC+09:00
-      - UTC+10:00
-      - UTC+11:00
-      - UTC+12:00
-      - UTC+13:00
-      - UTC+14:00
-      - UTC+15:00
-      - UTC+16:00
-      - UTC+17:00
-      - UTC+18:00
-      required: false
-    - id: 19
-      name: event_dates
-      label: Event Dates
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: recurrence
-      label: Recurrence
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: event_type
-      label: Event Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: event_topics
-      label: Event Topics
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: company
-      label: Company
-      hint: null
+      name: additional_questions
+      label: Questions or Special Requests
+      hint: Add any questions for the organizers or special requests related to your registration.
       type: text
       options: []
       required: false

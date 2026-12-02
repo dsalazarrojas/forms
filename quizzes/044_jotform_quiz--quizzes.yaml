@@ -1,187 +1,143 @@
 inputSchema:
   type: object
   properties:
-    title: Jotform Quiz
+    title: General Knowledge Quiz
     pages:
     - id: 1
-      name: personal_information
-      label: Personal Information
-      hint: null
+      name: about_you
+      label: About You
+      hint: Tell us your name if you would like your results saved to you.
+      type: note
+      options: []
+      required: false
+    - id: 2
+      name: respondent_name
+      label: Your Name
+      hint: Enter your name so we can share your results, or leave blank to stay anonymous.
       type: text
       options: []
-      required: true
-    - id: 2
-      name: quiz_section
-      label: Quiz
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false
     - id: 3
-      name: score_section
-      label: Score
-      hint: null
-      type: number
+      name: quiz_questions
+      label: Quiz Questions
+      hint: Answer each question by choosing the best option.
+      type: note
       options: []
       required: false
     - id: 4
-      name: submit_section
-      label: Submit
-      hint: null
+      name: q_capital
+      label: What is the capital of France?
+      hint: Choose the best answer.
       type: select_one
       options:
-      - Submit
-      - Retake Quiz
-      required: false
+      - Paris
+      - Lyon
+      - Marseille
+      - Nice
+      required: true
     - id: 5
-      name: feedback_section
-      label: Feedback
-      hint: null
-      type: text
-      options: []
+      name: q_red_planet
+      label: Which planet is known as the Red Planet?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Mars
+      - Venus
+      - Jupiter
+      - Saturn
       required: true
     - id: 6
-      name: submit_comment
-      label: Comment
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: submit_feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: submit_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: submit_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: submit_score
-      label: Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: submit_status
-      label: Status
-      hint: null
+      name: q_boiling_point
+      label: At what temperature does water boil at sea level?
+      hint: Choose the best answer.
       type: select_one
       options:
-      - In Progress
-      - Completed
-      - Not Started
-      required: false
+      - 100 degrees Celsius
+      - 90 degrees Celsius
+      - 110 degrees Celsius
+      - 120 degrees Celsius
+      required: true
+    - id: 7
+      name: q_sunlight
+      label: About how long does it take sunlight to reach Earth?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - 8 minutes
+      - 8 seconds
+      - 8 hours
+      - 8 days
+      required: true
+    - id: 8
+      name: q_largest_ocean
+      label: Which is the largest ocean on Earth?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Pacific Ocean
+      - Atlantic Ocean
+      - Indian Ocean
+      - Arctic Ocean
+      required: true
+    - id: 9
+      name: q_mona_lisa
+      label: Who painted the Mona Lisa?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Leonardo da Vinci
+      - Pablo Picasso
+      - Vincent van Gogh
+      - Claude Monet
+      required: true
+    - id: 10
+      name: q_continents
+      label: How many continents are there on Earth?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - 7 continents
+      - 5 continents
+      - 6 continents
+      - 8 continents
+      required: true
+    - id: 11
+      name: q_heart
+      label: Which organ pumps blood around the body?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Heart
+      - Lungs
+      - Liver
+      - Kidneys
+      required: true
     - id: 12
-      name: submit_user_info
-      label: User Info
-      hint: null
-      type: text
-      options: []
+      name: q_language
+      label: Which language has the most native speakers?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Mandarin Chinese
+      - English
+      - Spanish
+      - Hindi
       required: true
     - id: 13
-      name: submit_name
-      label: Name
-      hint: null
-      type: text
-      options: []
+      name: q_math
+      label: What is 7 multiplied by 8?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Fifty-six
+      - Fifty-four
+      - Sixty-four
+      - Forty-eight
       required: true
     - id: 14
-      name: submit_english
-      label: English
-      hint: null
-      type: text
+      name: quiz_feedback
+      label: Quiz Feedback
+      hint: Tell us what you thought of the quiz, or leave blank.
+      type: textarea
       options: []
-      required: true
-    - id: 15
-      name: submit_math
-      label: Math
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: submit_science
-      label: Science
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: submit_social_studies
-      label: Social Studies
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: submit_sports
-      label: Sports
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: submit_technology
-      label: Technology
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: submit_art
-      label: Art
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: submit_music
-      label: Music
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: submit_history
-      label: History
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: submit_geography
-      label: Geography
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: submit_english_1
-      label: English 1
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: submit_english_2
-      label: English 2
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

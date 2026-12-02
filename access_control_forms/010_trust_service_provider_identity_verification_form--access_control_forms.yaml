@@ -1,61 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: trust_service_provider_identity_verification_form
+    title: Trust Service Provider Identity Verification Form
     pages:
     - id: 1
-      name: trust_service_provider_info
-      label: trust service provider info
-      hint: null
+      name: provider_name
+      label: Trust Service Provider Name
+      hint: Legal name of the trust service provider being verified
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
+      name: applicant_full_name
+      label: Your Full Name
+      hint: Enter your full legal name as shown on your identity document
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: email
-      hint: null
+      name: applicant_email
+      label: Email Address
+      hint: Work email where verification updates can be sent
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: address
-      label: address
-      hint: null
+      name: applicant_address
+      label: Mailing Address
+      hint: Street, city, and postal code for correspondence
       type: text
       options: []
       required: false
     - id: 5
-      name: phone_number
-      label: phone number
-      hint: null
+      name: applicant_phone
+      label: Phone Number
+      hint: Mobile or office number including country code
       type: text
       options: []
       required: false
     - id: 6
       name: date_of_birth
-      label: date of birth
-      hint: null
+      label: Date of Birth
+      hint: As shown on your identity document — used only to match the record
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: identity_document
-      label: identity document
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: identity_document_type
+      label: Identity Document Type
+      hint: Select the document you will present for verification
+      type: select_one
+      options:
+      - Passport
+      - National ID Card
+      - Driver's License
+      - Residence Permit
+      - Other Government-Issued Photo ID
+      required: true
     - id: 8
-      name: trust_service_provider_id
-      label: trust service provider id
-      hint: null
+      name: identity_document_number
+      label: Identity Document Number
+      hint: Number exactly as printed on the document — redact scans if your policy requires
       type: text
       options: []
-      required: false
+      required: true

@@ -1,25 +1,29 @@
-# pr_campaign_permission_form - Help Guide
+# PR Campaign Permission Form
+
 ## Purpose
-This form is designed to collect information and obtain consent for a public relations campaign. It is meant to be filled out by individuals participating in or associated with the campaign.
+This form records your permission — or refusal — to appear in our public relations campaign materials. It's completed by customers, members, or partners who have been asked to be featured, and it puts on record exactly what you allow: name only, name with photos or video, or quotes as well. Your answers go to the campaign team, who check them before any material is published. Nothing about you gets used without this record.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your participant name in the "Participant Name" field.
-2. Provide your participant email address in the "Participant Email" field.
-3. If applicable, enter your Public Relations Campagne ID in the "Public Relations Campagne ID" field.
-4. Select the date and time you gave consent for the campaign in the "Consent Date" and "Consent Time" fields.
-5. If necessary, add any additional notes about your consent in the "Consent Note" field.
+1. Enter your name the way you'd want it to appear in campaign materials.
+2. Give us an email address so we can send you a copy of your permission record.
+3. If your invitation included a Campaign ID, enter it here so we match your permission to the right campaign.
+4. Choose under "What You Are Permitting" how far your permission goes — including "I do not give permission" if that's your answer.
+5. Date the form; add a time if your organisation logs exact consent times.
+6. Use "Notes Or Restrictions" for any conditions, such as channels where you don't want to appear.
 
 ## Field-by-Field Explanation
-* **Participant Name** (`participant_name`, text, required): Enter your name as it should be displayed in public communications related to the campaign.
-* **Participant Email** (`participant_email`, email, required): Enter your email address where we can reach you for updates and information about the campaign.
-* **Public Relations Campagne ID** (`public_relations_campagne_id`, text, not required): If you have a Public Relations Campagne ID, enter it here. This is not typically required.
-* **Consent Date** (`consent_date`, date, not required): Select the date you gave consent to participate in the campaign.
-* **Consent Time** (`consent_time`, time, not required): Select the time you gave consent to participate in the campaign.
-* **Consent Note** (`consent_note`, note, not required): Add any additional notes about your consent here, if necessary.
+* **Your Name** (`participant_name`, `text`, required): The version of your name approved for public use.
+* **Email Address** (`participant_email`, `email`, required): Where your copy of this record and relevant updates are sent.
+* **Campaign ID** (`pr_campaign_id`, `text`, optional): The reference code linking your permission to a specific campaign.
+* **What You Are Permitting** (`usage_permission`, `select_one`, required): The scope of your permission, from name only through full use, or a clear no.
+* **Date Given** (`consent_date`, `date`, required): When you gave this permission.
+* **Time Given** (`consent_time`, `time`, optional): Exact time of consent, where such logging is practised.
+* **Notes Or Restrictions** (`consent_note`, `text`, optional): Conditions attached to your permission, in your own words.
 
 ## Tips
-* Please ensure the information provided is accurate and up-to-date.
-* If you're unsure about any field, contact the relevant party for assistance.
-* If you're filling out this form for someone else, please ensure you have their permission to do so.
+* Choose the narrowest option you're comfortable with — you can always grant more later, but published material can't be unpublished.
+* Write restrictions concretely: "not on social media" works better for our team than "keep it low profile".
+* Keep the confirmation email you receive; it's your receipt of what was agreed and when.
+
+## Before Publishing
+This form records permissions but is not legal advice or a substitute for it: have counsel review the consent wording against the privacy and data-protection rules that apply to your organisation and audience before launch. Publish a link to your privacy notice beside the form explaining how submission data is stored, who can access it, and how long it is kept — consent forms collected without that context are weaker, not stronger. For anyone under the age of majority in your region, require a parent or guardian to complete this form rather than the minor themselves, and say so on the page. Finally, decide and document how someone can withdraw permission after submitting (a contact address is enough) and make sure the campaign team actually checks this form's results before every publication run.

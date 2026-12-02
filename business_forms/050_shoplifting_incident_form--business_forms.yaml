@@ -1,110 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: shoplifting_incident_form
+    title: Shoplifting Incident Report
     pages:
     - id: 1
-      name: witness_details
-      label: Witness Details
-      hint: null
+      name: reporter_name
+      label: Reporter Full Name
+      hint: Enter your full name as the person completing this report.
       type: text
       options: []
       required: true
     - id: 2
-      name: suspect_info
-      label: Suspect Info
-      hint: null
+      name: suspect_overview
+      label: Suspect Overview
+      hint: Briefly describe the suspect using only factual, observable details you directly witnessed.
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
-      name: incident_report
-      label: Incident Report
-      hint: null
+      name: incident_description
+      label: Detailed Incident Description
+      hint: Describe what happened, in chronological order, including what was taken and how the incident unfolded.
       type: text
       options: []
       required: true
     - id: 4
-      name: suspect_address
-      label: Suspect Address
-      hint: null
+      name: suspect_address_if_known
+      label: Suspect Address if Known
+      hint: Enter only if the address is already known to the business (e.g., from a prior verified record). Do not investigate or guess. Leave blank if unknown.
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
       name: witness_statement
       label: Witness Statement
-      hint: null
+      hint: Enter the witness account in their own words, or write Not Applicable if there were no additional witnesses.
       type: text
       options: []
       required: false
     - id: 6
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Select the date the incident occurred.
       type: date
       options: []
       required: true
     - id: 7
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: Enter the approximate time the incident began.
       type: time
       options: []
       required: true
     - id: 8
       name: shop_name
-      label: Shop Name
-      hint: null
+      label: Store or Location Name
+      hint: Enter the store name and location (e.g., Main Street Branch, Aisle 4).
       type: text
       options: []
       required: true
     - id: 9
-      name: witness_phone
-      label: Witness Phone
-      hint: null
+      name: reporter_phone
+      label: Reporter Phone Number
+      hint: Enter a contact number where you can be reached for follow-up.
       type: text
       options: []
       required: false
     - id: 10
-      name: suspect_age
-      label: Suspect Age
-      hint: null
+      name: estimated_age
+      label: Estimated Age
+      hint: Enter an approximate age range based only on direct observation, or leave blank if unsure.
       type: number
       options: []
-      required: true
+      required: false
     - id: 11
-      name: suspect_description
-      label: Suspect Description
-      hint: null
+      name: clothing_description
+      label: Clothing and Appearance
+      hint: Describe what the individual was wearing and other distinctive clothing features.
       type: text
       options: []
       required: false
     - id: 12
       name: witness_name
-      label: Witness Name
-      hint: null
+      label: Witness Full Name
+      hint: Enter the name of any additional witness, or leave blank if you are the sole witness.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: suspect_height
-      label: Suspect Height
-      hint: null
-      type: number
+      name: estimated_height
+      label: Estimated Height
+      hint: Enter estimated height only if you can make a reasonable observation (e.g., approximately 5 ft 8 in). Leave blank if unsure.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 14
-      name: suspect_weight
-      label: Suspect Weight
-      hint: null
-      type: number
+      name: estimated_weight
+      label: Estimated Build
+      hint: Describe build in general terms (e.g., slim, medium, heavy build) or leave blank if unsure.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 15
-      name: suspect_eye_color
-      label: Suspect Eye Color
-      hint: null
+      name: eye_color
+      label: Eye Color if Observed
+      hint: Select eye color only if clearly observed at close range. Otherwise select Other or leave blank.
       type: select_one
       options:
       - Blue
@@ -113,12 +113,12 @@ inputSchema:
       - Hazel
       - Green
       - Gray
-      - Other
+      - Other or Not Observed
       required: false
     - id: 16
-      name: suspect_hair_color
-      label: Suspect Hair Color
-      hint: null
+      name: hair_color
+      label: Hair Color if Observed
+      hint: Select hair color only if clearly observed. Otherwise select Other or leave blank.
       type: select_one
       options:
       - Black
@@ -126,80 +126,86 @@ inputSchema:
       - Brown
       - Gray
       - Red
-      - Other
+      - Other or Not Observed
       required: false
     - id: 17
-      name: witness_gender
-      label: Witness Gender
-      hint: null
+      name: reporter_role
+      label: Reporter Role
+      hint: Select your role at the time of the incident.
       type: select_one
       options:
-      - Male
-      - Female
+      - Staff Member
+      - Store Manager
+      - Security or Loss Prevention
+      - Customer Witness
       - Other
       required: false
     - id: 18
-      name: suspect_race
-      label: Suspect Race
-      hint: null
+      name: distinctive_clothing
+      label: Distinctive Clothing or Accessories
+      hint: Select any distinctive clothing or accessories observed. Choose Other or leave blank if none stood out.
       type: select_multiple
       options:
-      - Asian
-      - Black
-      - White
+      - Hat or Cap
+      - Hooded Top
+      - Backpack or Bag
+      - Glasses
+      - Mask or Face Covering
       - Other
-      required: true
+      required: false
     - id: 19
-      name: witness_nationality
-      label: Witness Nationality
-      hint: null
-      type: select_multiple
+      name: police_notified
+      label: Was Law Enforcement Notified?
+      hint: Indicate whether police were contacted about this incident.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Pending
       required: false
     - id: 20
-      name: suspect_age_group
-      label: Suspect Age Group
-      hint: null
-      type: select_multiple
+      name: age_group
+      label: Estimated Age Group
+      hint: Select the most appropriate age group based on observation, or leave blank if unsure.
+      type: select_one
       options:
-      - Teenager
+      - Youth
       - Adult
-      - Elder
-      required: true
+      - Older Adult
+      - Unknown
+      required: false
     - id: 21
-      name: suspect_distinguishing_features
-      label: Suspect Distinguishing Features
-      hint: null
+      name: distinguishing_features
+      label: Distinguishing Features if Observed
+      hint: Note any clearly observed features such as tattoos or scars only if directly seen. Do not speculate. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 22
-      name: suspect_distinguishing_features_2
-      label: Suspect Distinguishing Features 2
-      hint: null
+      name: items_involved
+      label: Items or Merchandise Involved
+      hint: List items taken or involved, with quantity and estimated value if known.
       type: text
       options: []
       required: false
     - id: 23
-      name: witness_hair_description
-      label: Witness Hair Description
-      hint: null
+      name: action_taken
+      label: Action Taken
+      hint: Describe what staff did during and after the incident (e.g., monitored, contacted manager, did not approach).
       type: text
       options: []
       required: false
     - id: 24
-      name: witness_eye_description
-      label: Witness Eye Description
-      hint: null
+      name: police_reference
+      label: Police Reference or Report Number
+      hint: Enter the reference number provided by law enforcement, if any. Leave blank if not yet assigned.
       type: text
       options: []
       required: false
     - id: 25
-      name: witness_note
-      label: Witness Note
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other factual details not covered above. Stick to what you directly observed.
       type: note
       options: []
       required: false

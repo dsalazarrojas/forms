@@ -1,62 +1,34 @@
-# student_support_team_referral_form - Help Guide
+# Student Support Team Referral Form — Help Guide
+
 ## Purpose
-The student support team referral form is designed to facilitate referrals for students who require support from the school's student support team. This form helps in documenting student referrals and their related information for efficient tracking and follow-up.
+
+This form lets teachers, counselors, administrators, and other school staff refer a student to the school's student support team for extra help. It collects the referring staff member's contact details, the student's identifying information, the areas of concern, and the reason for the referral so the team can respond with the right support. The form also captures how urgent the situation is and whether a parent or guardian has already been notified.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the school from the list of options provided in the `school_id` field.
-2. Enter the student's name in the `student_name` field.
-3. Provide the student's email address in the `student_email` field.
-4. Explain the reason for referral in the `referral_reason` field.
-5. Choose whether the referral source is 'Yes' or 'No' in the `referral_source` field.
-6. Select the support team member(s) responsible for handling the referral in the `support_team_member` field.
-7. Choose whether the referral is related to a resource in the `resource_id` field.
-8. Enter the name of the resource in the `resource_name` field (if applicable).
-9. Add any additional comments or explanations in the `additional_comments` field.
-10. Choose whether the student submitted the referral in the `submitted_by` field.
-11. Date the referral was submitted in the `submitted_on` field (if applicable).
-12. Choose whether the referral was updated by someone else in the `updated_by` field.
-13. Date the referral was updated in the `updated_on` field (if applicable).
-14. Select the current status of the referral in the `status` field.
-15. Enter any comments or feedback related to the referral in the `comments` field.
-16. Choose whether the referral was submitted by the school in the `submitted_by_school` field.
-17. Choose whether the referral was updated by the school in the `updated_by_school` field.
-18. Enter the school's ID in the `school_id` field (if applicable).
-19. Choose whether the referral is related to a student's school in the `student_school_id` field.
-20. Choose whether the referral is related to a resource at the student's school in the `resource_school_id` field.
-21. Choose whether the referral was submitted by someone else in the `submitted_by_id` field.
-22. Choose whether the referral was updated by someone else in the `updated_by_id` field.
-23. Choose whether the referral was submitted by the school in the `submitted_by_school_id` field.
-24. Choose whether the referral was updated by the school in the `updated_by_school_id` field.
+1. Enter your full name, email, and role as the person making the referral.
+2. Provide the student's name and, if you have it, their grade or class and school email.
+3. Enter today's date as the referral date.
+4. Select every area of concern that applies, then describe the reason for the referral with specific examples.
+5. Indicate how urgent the request is and whether a parent or guardian has been notified.
+6. If support has already been tried, list what was attempted, then add any final comments.
 
 ## Field-by-Field Explanation
-- **school** (`school_id`, number, required: false): Select the school from the list of options provided.
-- **Student Name** (`student_name`, text, required: false): Enter the student's name.
-- **Student Email** (`student_email`, email, required: false): Provide the student's email address.
-- **Referral Reason** (`referral_reason`, text, required: false): Explain the reason for referral.
-- **Referral Source** (`referral_source`, select_one, required: false): Choose whether the referral source is 'Yes' or 'No'.
-- **Support Team Member** (`support_team_member`, select_multiple, required: false): Select the support team member(s) responsible for handling the referral.
-- **Resource** (`resource_id`, select_one, required: false): Choose whether the referral is related to a resource.
-- **Resource Name** (`resource_name`, text, required: false): Enter the name of the resource (if applicable).
-- **Additional Comments** (`additional_comments`, note, required: false): Add any additional comments or explanations.
-- **Submitted By** (`submitted_by`, select_one, required: false): Choose whether the student submitted the referral.
-- **Submission Date** (`submitted_on`, date, required: false): Date the referral was submitted (if applicable).
-- **Updated By** (`updated_by`, select_one, required: false): Choose whether the referral was updated by someone else.
-- **Update Date** (`updated_on`, date, required: false): Date the referral was updated (if applicable).
-- **Status** (`status`, select_one, required: false): Select the current status of the referral.
-- **Comments** (`comments`, text, required: false): Enter any comments or feedback related to the referral.
-- **Submitted By School** (`submitted_by_school`, select_one, required: false): Choose whether the referral was submitted by the school.
-- **Updated By School** (`updated_by_school`, select_one, required: false): Choose whether the referral was updated by the school.
-- **School ID** (`school_id`, number, required: false): Enter the school's ID (if applicable).
-- **Student School ID** (`student_school_id`, select_one, required: false): Choose whether the referral is related to a student's school.
-- **Resource School ID** (`resource_school_id`, select_one, required: false): Choose whether the referral is related to a resource at the student's school.
-- **Submitted By ID** (`submitted_by_id`, select_one, required: false): Choose whether the referral was submitted by someone else.
-- **Updated By ID** (`updated_by_id`, select_one, required: false): Choose whether the referral was updated by someone else.
-- **Submitted By School ID** (`submitted_by_school_id`, select_one, required: false): Choose whether the referral was submitted by the school.
-- **Updated By School ID** (`updated_by_school_id`, select_one, required: false): Choose whether the referral was updated by the school.
 
-## Tips
-- Make sure to fill out all required fields before submitting the form.
-- Double-check your entries for accuracy and completeness.
-- Review the form carefully before submitting it to ensure you have provided all necessary information.
+* **Your Name (Referrer)** (text, required): Your full name as the person submitting this referral.
+* **Your Email** (email, required): A working email so the support team can follow up with you.
+* **Your Role** (select, required): Teacher, Counselor, Administrator, Support Staff, Parent or Guardian, or Other.
+* **Student Name** (text, required): Full name of the student you are referring.
+* **Student Grade or Class** (text, optional): Grade level, homeroom, or class to help locate the student.
+* **Student Email** (email, optional): The student's school email address, if you have it.
+* **Referral Date** (date, required): The date this referral is submitted (MM/DD/YYYY).
+* **Areas of Concern** (select, required): All areas that apply, such as Academic, Behavioral, Social-Emotional, Attendance, or Physical Health.
+* **Describe the Reason for Referral** (text, required): The situation in your own words, with specific examples you have observed.
+* **Urgency** (select, required): Low (routine review), Medium (respond this week), or High (as soon as possible).
+* **Has a Parent or Guardian Been Notified?** (select, required): Yes, No, or Not sure.
+* **Support Already Tried** (text, optional): Any classroom supports, conversations, or strategies already attempted.
+* **Additional Comments** (text, optional): Anything else the support team should know.
+
+## Before publishing
+
+This form shares personal student information with the school support team, so route it to a mailbox or process that only authorized staff can access and store submissions in line with your district's student-privacy rules. Confirm with your school how referrals are triaged and who is responsible for contacting families before you publish. This form starts a support conversation and is not a formal evaluation, diagnosis, or documentation of a disability — avoid using it to imply any eligibility determination or compliance with special-education requirements.

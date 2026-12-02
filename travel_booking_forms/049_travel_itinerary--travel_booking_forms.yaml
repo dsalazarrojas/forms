@@ -1,103 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: travel_itinerary
+    title: Travel Itinerary Submission Form
     pages:
     - id: 1
       name: destination
       label: Destination
-      hint: null
+      hint: Enter the city and country you are traveling to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: travel_date
-      label: Travel Date
-      hint: null
+      label: Departure Date
+      hint: Enter the date you plan to leave for your trip.
       type: date
       options: []
       required: true
     - id: 3
-      name: travel_date_end
+      name: return_date
       label: Return Date
-      hint: null
+      hint: Enter the date you plan to return, if this is not a one-way trip.
       type: date
       options: []
       required: false
     - id: 4
       name: travel_time
-      label: Travel Time
-      hint: null
+      label: Departure Time
+      hint: Enter the time of your departure, if you know it.
       type: time
       options: []
       required: false
     - id: 5
-      name: travel_type
-      label: Travel Type
-      hint: null
+      name: trip_type
+      label: Trip Type
+      hint: Select whether this is a one-way, round-trip, or multi-city itinerary.
       type: select_one
       options:
-      - outbound
-      - inbound
-      - round trip
+      - One way
+      - Round trip
+      - Multi-city
       required: true
     - id: 6
-      name: travel_type
-      label: Travel Type
-      hint: null
-      type: select_multiple
-      options:
-      - business
-      - leisure
-      - holiday
-      required: false
-    - id: 7
-      name: travel_type
-      label: Travel Type
-      hint: null
-      type: select_multiple
-      options:
-      - business
-      - leisure
-      - holiday
-      required: false
-    - id: 8
-      name: travel_document
-      label: Travel Document
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: travel_document
-      label: Travel Document
-      hint: null
+      name: travel_purpose
+      label: Purpose of Travel
+      hint: Select the main purpose of your trip.
       type: select_one
       options:
-      - passport
-      - id
+      - Business
+      - Leisure
+      - Holiday
+      - Visiting family
+      - Other
       required: true
-    - id: 10
+    - id: 7
+      name: travel_document
+      label: Travel Document
+      hint: Select the document you will use for this trip.
+      type: select_one
+      options:
+      - Passport
+      - National ID
+      - Other
+      required: true
+    - id: 8
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your email so we can send you the itinerary and any updates.
       type: email
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 9
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter your phone number for emergency contact during the trip.
       type: text
       options: []
       required: false
-    - id: 12
+    - id: 10
       name: address
-      label: Address
-      hint: null
-      type: select_one
-      options:
-      - street
-      - apartment
-      - house
+      label: Home Address
+      hint: Enter your home address for the travel records.
+      type: text
+      options: []
       required: false

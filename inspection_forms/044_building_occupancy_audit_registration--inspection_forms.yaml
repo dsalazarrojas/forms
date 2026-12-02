@@ -13,63 +13,63 @@ inputSchema:
     - id: 2
       name: facility_manager
       label: Facility manager or contact name
-      hint: null
+      hint: Enter the name of the person responsible for the building or the audit contact.
       type: text
       options: []
       required: true
     - id: 3
       name: manager_email
       label: Email address
-      hint: null
+      hint: Enter the email where the audit team can reach the contact person.
       type: email
       options: []
       required: true
     - id: 4
       name: manager_phone
       label: Phone number
-      hint: null
+      hint: Enter a phone number for the audit contact person.
       type: text
       options: []
       required: true
     - id: 5
       name: organization
       label: Organization name
-      hint: null
+      hint: Enter the name of the organization that owns or manages the building.
       type: text
       options: []
       required: true
     - id: 6
       name: building_info
       label: -- Building Information --
-      hint: null
+      hint: Describe the building being registered for the audit.
       type: note
       options: []
       required: false
     - id: 7
       name: building_name
       label: Building name
-      hint: null
+      hint: Enter the name of the building, if it has one.
       type: text
       options: []
       required: true
     - id: 8
       name: building_address
       label: Building address
-      hint: null
+      hint: Enter the street address of the building.
       type: text
       options: []
       required: true
     - id: 9
       name: city_state_zip
       label: City, state, and ZIP code
-      hint: null
+      hint: Enter the city, state, and ZIP code of the building's location.
       type: text
       options: []
       required: true
     - id: 10
       name: building_type
       label: Building type
-      hint: null
+      hint: Select the type of building from the list.
       type: select_one
       options:
       - Office building
@@ -85,28 +85,28 @@ inputSchema:
     - id: 11
       name: square_footage
       label: Total square footage
-      hint: null
+      hint: Enter the total square footage of the building.
       type: number
       options: []
       required: true
     - id: 12
       name: number_floors
       label: Number of floors
-      hint: null
+      hint: Enter the number of floors in the building.
       type: number
       options: []
       required: true
     - id: 13
       name: current_occupancy
       label: Current occupancy (persons)
-      hint: Daily average
+      hint: Enter the daily average number of people occupying the building.
       type: number
       options: []
       required: false
     - id: 14
       name: occupancy_type
       label: Occupancy type
-      hint: null
+      hint: Select all occupancy arrangements that apply.
       type: select_multiple
       options:
       - Owner-occupied
@@ -118,14 +118,14 @@ inputSchema:
     - id: 15
       name: audit_scope
       label: -- Audit Scope --
-      hint: null
+      hint: Tell the audit team what the audit should cover.
       type: note
       options: []
       required: false
     - id: 16
       name: audit_type
       label: Type of occupancy audit requested
-      hint: null
+      hint: Select the type of occupancy audit you need.
       type: select_one
       options:
       - Comprehensive occupancy audit
@@ -140,7 +140,7 @@ inputSchema:
     - id: 17
       name: focus_areas
       label: Focus areas for audit
-      hint: null
+      hint: Select all areas the audit should focus on.
       type: select_multiple
       options:
       - Space utilization
@@ -157,14 +157,14 @@ inputSchema:
     - id: 18
       name: specific_concerns
       label: Specific concerns or issues
-      hint: null
+      hint: Describe any specific concerns or issues you want the audit to address.
       type: text
       options: []
       required: false
     - id: 19
       name: prior_audits
       label: Prior occupancy audits completed
-      hint: null
+      hint: Select when the building last had an occupancy audit, if ever.
       type: select_one
       options:
       - Yes, within last year
@@ -175,28 +175,28 @@ inputSchema:
     - id: 20
       name: audit_history
       label: Prior audit findings or issues
-      hint: null
+      hint: Note any findings or issues from prior audits that are still open.
       type: text
       options: []
       required: false
     - id: 21
       name: scheduling
       label: -- Scheduling --
-      hint: null
+      hint: Choose when and how the audit should be scheduled.
       type: note
       options: []
       required: false
     - id: 22
       name: preferred_dates
       label: Preferred audit dates
-      hint: Date range or specific dates
+      hint: Enter a date range or specific dates you would prefer.
       type: text
       options: []
       required: true
     - id: 23
       name: timing_flexibility
       label: Flexibility with scheduling
-      hint: null
+      hint: Select how flexible you are with the audit schedule.
       type: select_one
       options:
       - Fixed date required
@@ -207,7 +207,7 @@ inputSchema:
     - id: 24
       name: audit_duration
       label: Expected audit duration
-      hint: null
+      hint: Select how long you expect the audit to take.
       type: select_one
       options:
       - Half day - 4 hours
@@ -218,7 +218,7 @@ inputSchema:
     - id: 25
       name: access_arrangement
       label: Building access during audit
-      hint: null
+      hint: Select the level of access the audit team will have to the building.
       type: select_one
       options:
       - Full access available
@@ -230,7 +230,7 @@ inputSchema:
     - id: 26
       name: occupant_coordination
       label: Occupant and staff coordination
-      hint: null
+      hint: Select how you can coordinate occupants and staff during the audit.
       type: select_one
       options:
       - Will arrange staff presence
@@ -241,21 +241,21 @@ inputSchema:
     - id: 27
       name: audit_details
       label: -- Audit Details --
-      hint: null
+      hint: Provide the details the audit team needs to prepare.
       type: note
       options: []
       required: false
     - id: 28
       name: audit_purpose
       label: Primary purpose of audit
-      hint: null
+      hint: Explain the main reason the audit is being requested.
       type: text
       options: []
       required: true
     - id: 29
       name: occupancy_data
       label: Current occupancy data available
-      hint: null
+      hint: Select how much current occupancy data you have available.
       type: select_one
       options:
       - Yes, current records
@@ -266,7 +266,7 @@ inputSchema:
     - id: 30
       name: permits_documentation
       label: Occupancy permits and documentation
-      hint: null
+      hint: Select how complete your occupancy permits and documentation are.
       type: select_one
       options:
       - Complete documentation
@@ -277,14 +277,14 @@ inputSchema:
     - id: 31
       name: regulations_standards
       label: -- Regulations and Standards --
-      hint: null
+      hint: Tell the audit team which standards should be assessed.
       type: note
       options: []
       required: false
     - id: 32
       name: compliance_standards
       label: Compliance standards to be assessed
-      hint: null
+      hint: Select all codes and standards the audit should assess.
       type: select_multiple
       options:
       - Local building codes
@@ -299,21 +299,21 @@ inputSchema:
     - id: 33
       name: regulatory_authority
       label: Regulatory authority requiring audit
-      hint: null
+      hint: Enter the regulatory authority requesting or requiring the audit, if any.
       type: text
       options: []
       required: false
     - id: 34
       name: deliverables
       label: -- Deliverables and Follow-up --
-      hint: null
+      hint: Tell the audit team what output and follow-up you need.
       type: note
       options: []
       required: false
     - id: 35
       name: report_format
       label: Preferred report format
-      hint: null
+      hint: Select how you would like the audit results delivered.
       type: select_one
       options:
       - Detailed written report
@@ -326,7 +326,7 @@ inputSchema:
     - id: 36
       name: report_distribution
       label: Report distribution
-      hint: null
+      hint: Select who should receive the audit report.
       type: select_multiple
       options:
       - Facility manager
@@ -339,7 +339,7 @@ inputSchema:
     - id: 37
       name: follow_up_meeting
       label: Follow-up meeting or presentation needed
-      hint: null
+      hint: Select whether you need a follow-up meeting or presentation of the results.
       type: select_one
       options:
       - Yes, required
@@ -350,7 +350,7 @@ inputSchema:
     - id: 38
       name: remediation_support
       label: Support for remediation planning
-      hint: null
+      hint: Select the level of remediation support you expect after the audit.
       type: select_one
       options:
       - Yes, guidance needed
@@ -361,7 +361,7 @@ inputSchema:
     - id: 39
       name: additional_info
       label: Additional information or special requests
-      hint: null
+      hint: Add any other information or special requests for the audit team.
       type: text
       options: []
       required: false

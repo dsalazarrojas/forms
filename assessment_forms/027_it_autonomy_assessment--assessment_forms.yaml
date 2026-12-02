@@ -1,102 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: it_autonomy_assessment
+    title: IT Autonomy Assessment
     pages:
     - id: 1
-      name: intro_page
-      label: Intro
-      hint: null
+      name: introduction
+      label: About This Assessment
+      hint: Read how your responses will be used before you begin
       type: note
       options: []
       required: false
     - id: 2
-      name: manager_rating
-      label: Manager Rating
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 3
-      name: self_service_page
-      label: Self-Service
-      hint: null
-      type: select_one
-      options:
-      - Highly
-      - Moderately
-      - Not At All
-      required: false
-    - id: 4
-      name: training_page
-      label: Training History
-      hint: null
-      type: select_one
-      options:
-      - Highly
-      - Moderately
-      - Not At All
-      required: false
-    - id: 5
-      name: training_plan
-      label: Training Plan
-      hint: What specific training will you require in the next 6 months?
+      name: respondent_name
+      label: Your Name
+      hint: Enter your name, or write Anonymous if you prefer
       type: text
       options: []
       required: false
-    - id: 6
-      name: it_skills_page
-      label: IT Skills
-      hint: null
-      type: select_multiple
+    - id: 3
+      name: role_and_team
+      label: Your Role and Team
+      hint: Enter your job title and department or team
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: autonomy_overall
+      label: Overall, how independently can you complete your IT tasks?
+      hint: Choose one level that best fits your current work
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - I need frequent guidance
+      - I need occasional guidance
+      - I work independently on routine tasks
+      - I work independently and help others
+      required: true
+    - id: 5
+      name: self_service_comfort
+      label: How comfortable are you using self-service tools to solve IT issues?
+      hint: For example, knowledge base, ticketing portal, or password reset
+      type: select_one
+      options:
+      - Not at all comfortable
+      - Slightly comfortable
+      - Moderately comfortable
+      - Comfortable
+      - Very comfortable
+      required: false
+    - id: 6
+      name: training_received
+      label: What training or guidance have you received recently?
+      hint: Briefly describe training, onboarding, or mentoring in the past 12 months
+      type: text
+      options: []
       required: false
     - id: 7
-      name: technical_skills
-      label: Technical Skills
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: training_plan
+      label: What training would help in the next six months?
+      hint: List specific topics or formats you would find useful (optional)
+      type: text
+      options: []
       required: false
     - id: 8
-      name: communication_skills
-      label: Communication Skills
-      hint: null
-      type: select_multiple
+      name: confidence_troubleshooting
+      label: Confidence troubleshooting basic IT issues on your own
+      hint: Rate from 1 (Not confident) to 5 (Very confident)
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 1 - Not confident
+      - 2 - Slightly confident
+      - 3 - Moderately confident
+      - 4 - Confident
+      - 5 - Very confident
       required: false
     - id: 9
-      name: collaboration_skills
-      label: Collaboration Skills
-      hint: null
-      type: select_multiple
+      name: confidence_security_practices
+      label: Confidence following IT security practices
+      hint: Such as passwords, phishing awareness, and data handling
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 1 - Not confident
+      - 2 - Slightly confident
+      - 3 - Moderately confident
+      - 4 - Confident
+      - 5 - Very confident
       required: false
     - id: 10
-      name: problem_solving_skills
-      label: Problem Solving Skills
-      hint: null
-      type: select_multiple
+      name: confidence_collaboration_tools
+      label: Confidence using collaboration tools effectively
+      hint: Such as email, chat, video, and file sharing
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 1 - Not confident
+      - 2 - Slightly confident
+      - 3 - Moderately confident
+      - 4 - Confident
+      - 5 - Very confident
       required: false
     - id: 11
-      name: adaptability_skills
-      label: Adaptability Skills
-      hint: null
-      type: select_multiple
+      name: biggest_barrier
+      label: What most limits your ability to work independently?
+      hint: Select the main barrier, or choose None if nothing major
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Access or permissions
+      - Knowledge or training
+      - Tools or systems
+      - Unclear processes
+      - Need for approval before acting
+      - None — I can work independently
+      required: false
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Share anything else that would help us understand your needs (optional)
+      type: text
+      options: []
       required: false

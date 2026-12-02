@@ -4,200 +4,110 @@ inputSchema:
     title: Course Session Report Form
     pages:
     - id: 1
-      name: student_information
-      label: Student Information
-      hint: null
+      name: instructor_name
+      label: Instructor Name
+      hint: Enter the full name of the instructor who led the session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: session_details
-      label: Session Details
-      hint: null
+      name: course_title
+      label: Course Title
+      hint: Enter the course or training program this session belongs to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: session_notes
-      label: Session Notes
-      hint: null
-      type: note
+      name: session_date
+      label: Session Date
+      hint: Select the date the session took place.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: session_outcomes
-      label: Session Outcomes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: session_topic
+      label: Session Topic or Agenda
+      hint: Summarize the main topic, lesson, or agenda items covered during the session.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: session_attendance
-      label: Session Attendance
-      hint: null
+      name: session_format
+      label: Session Format
+      hint: Choose how the session was delivered.
+      type: select_one
+      options:
+      - In person
+      - Online live
+      - Asynchronous / recorded
+      - Hybrid
+      required: true
+    - id: 6
+      name: number_of_participants
+      label: Number of Participants
+      hint: Enter the number of students or participants who attended.
       type: number
       options: []
-      required: false
-    - id: 6
-      name: session_participants
-      label: Session Participants
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 7
-      name: session_evaluations
-      label: Session Evaluations
-      hint: null
+      name: participant_engagement
+      label: Participant Engagement
+      hint: Rate how engaged participants appeared during the session.
+      type: select_one
+      options:
+      - High
+      - Moderate
+      - Low
+      required: true
+    - id: 8
+      name: objectives_met
+      label: How Well Were the Learning Objectives Met?
+      hint: Assess progress against the objectives planned for this session.
+      type: select_one
+      options:
+      - Fully met
+      - Mostly met
+      - Partially met
+      - Not met
+      required: true
+    - id: 9
+      name: activities_used
+      label: Activities Used
+      hint: Select all learning activities used during the session.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Lecture / direct instruction
+      - Group discussion
+      - Hands-on activity
+      - Q&A session
+      - Assessment or quiz
+      - Guest speaker
       required: false
-    - id: 8
-      name: session_comments
-      label: Session Comments
-      hint: null
+    - id: 10
+      name: key_observations
+      label: Key Observations
+      hint: Note standout moments, strong questions, or areas where participants struggled.
       type: note
       options: []
       required: false
-    - id: 9
-      name: session_recommendations
-      label: Session Recommendations
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: session_attachments
-      label: Session Attachments
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 11
-      name: session_outcomes_comments
-      label: Session Outcomes Comments
-      hint: null
+      name: issues_challenges
+      label: Issues or Challenges
+      hint: Describe any technical, logistical, or engagement problems encountered.
       type: note
       options: []
       required: false
     - id: 12
-      name: session_next_steps
-      label: Session Next Steps
-      hint: null
+      name: follow_up_actions
+      label: Follow-Up Actions
+      hint: List any next steps, such as catch-up sessions, homework, or content adjustments.
       type: note
       options: []
       required: false
     - id: 13
-      name: session_outcome_comments
-      label: Session Outcome Comments
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: session_suggestions
-      label: Session Suggestions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: session_discussion
-      label: Session Discussion
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: session_agenda
-      label: Session Agenda
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: session_resources
-      label: Session Resources
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: session_outcome_notes
-      label: Session Outcome Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: session_evaluation
-      label: Session Evaluation
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: session_follow_up
-      label: Session Follow-up
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: session_next_action
-      label: Session Next Action
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: session_recommendations
-      label: Session Recommendations
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: session_outcome
-      label: Session Outcome
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: session_comments
-      label: Session Comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other feedback you want recorded about this session.
       type: note
       options: []
       required: false

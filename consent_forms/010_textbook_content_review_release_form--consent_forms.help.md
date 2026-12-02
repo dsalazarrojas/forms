@@ -1,50 +1,37 @@
-# textbook_content_review_release_form - Help Guide
-## Purpose
+# Textbook Content Review Release Form - Help Guide
 
-This form is designed to gather information from individuals who review textbook content. It helps to evaluate and provide feedback on the content, ensuring it aligns with the institution's standards and requirements.
+## Purpose
+This form captures a reviewer's evaluation of a proposed textbook and records how that evaluation may be shared during the adoption process. Teachers, specialists, and committee members use it to document what they examined, their overall recommendation, and any conflicts of interest. The release choice at the end puts the reviewer in control of whether their review circulates with a name attached, anonymously, or stays confidential to the committee.
 
 ## How To Complete This Form
-
-1. Review the provided textbook content carefully.
-2. Evaluate the content using the options provided (Accept without modification, Accept with modification, or Reject).
-3. Enter any comments or observations about the content.
-4. Provide your name and contact information (email and phone number).
-5. Enter the name, email, and phone number of the person who requested the review (Reviewee).
-6. Enter any additional comments or observations.
-7. Enter the name of the person submitting the form (Submitted By).
-8. Enter the email and phone number of the person submitting the form.
-9. Optionally, enter the school ID, school district name, and other relevant details if applicable.
+1. Identify the material: title, publisher, publication year, and edition.
+2. Check every content area you actually reviewed, then give your overall recommendation.
+3. Summarize strengths and, separately, specific concerns with chapter or page references.
+4. Choose your Release of Review option — named, anonymous, or confidential.
+5. Disclose any conflicts of interest, sign with your full name, and submit.
 
 ## Field-by-Field Explanation
+* **Content Areas Reviewed** (`select_multiple`, required): Facts accuracy, standards alignment, age appropriateness, bias and representation, readability, images, and citations — select all you examined.
+* **Strengths of the Material** (`text`, optional): What works well.
+* **Overall Recommendation** (`select_one`, required): Adopt as is; adopt with minor revisions; major revisions required; or do not adopt.
+* **Date of Review** (`date`, required) and **Time of Review** (`time`, optional): When you finished the review.
+* **Reviewer Full Name / Email / Phone** (`text`/`email`/`text`, name and email required): Who performed the review and how to follow up.
+* **Publisher** (`text`, required): Publisher of the material under review.
+* **School District or Institution** (`text`, optional) and **Curriculum Committee or Team** (`text`, optional): Who is running the adoption.
+* **Textbook Title** (`text`, required), **Publication Year** (`number`, optional), **Edition** (`text`, optional): Exact identification of the material.
+* **Review Requested By (Name / Email / Phone)** (`text`/`email`/`text`, optional): The coordinator who assigned this review, if any.
+* **Concerns or Required Changes** (`text`, optional): Specific problems with page or chapter references.
+* **Release of Review** (`select_one`, required): Named release, anonymous release, or confidential committee input; changeable via the committee chair before the decision is published.
+* **Conflicts of Interest** (`text`, optional): Paid work, royalties, or relationships with the publisher or authors; enter None if none.
+* **Electronic Signature (Type Full Name)** (`text`, required): Confirms the review is your own honest assessment.
+* **Time Submitted** (`time`, optional): Recorded at submission; the office timestamps the official copy.
+* **School or Site Code** (`text`, optional): Internal building code if used.
+* **Additional Notes for the Committee** (`text`, optional): Samples reviewed, pilots run, or other context.
 
-* **Textbook Evaluation**: Evaluate the content using one of the provided options (Accept without modification, Accept with modification, or Reject).
-* **Comments**: Provide any comments or observations about the content.
-* **Submitted By**: Enter your name for identification purposes.
-* **Submitted Email**: Enter your email address for contact information.
-* **Submitted Phone**: Enter your phone number for contact information.
-* **Reviewee Name**: Enter the name of the Reviewee who requested the review.
-* **Reviewee Email**: Enter the email address of the Reviewee.
-* **Reviewee Phone**: Enter the phone number of the Reviewee.
-* **Comments**: Provide any additional comments or observations.
-* **School ID**: Enter the school ID if applicable.
-* **School District Name**: Enter the name of the school district if applicable.
-* **Textbook Title**: Enter the title of the textbook.
-* **Textbook Year**: Enter the year of the textbook.
-* **Textbook Edition**: Enter the edition of the textbook.
-* **User Name**: Enter your name for identification purposes.
-* **Email**: Enter your email address for contact information.
-* **Phone**: Enter your phone number for contact information.
-* **Publisher Name**: Enter the name of the publisher.
-* **School District**: Enter the name of the school district.
-* **Curriculum Team**: Enter the name of the curriculum team.
-* **Date Completed**: Date and time of completion, in the format `YYYY-MM-DD HH:MM:SS`.
-* **Time Completed**: Time of completion.
-* **Date Submitted**: Date and time of submission, in the format `YYYY-MM-DD HH:MM:SS`.
-* **Time Submitted**: Time of submission.
-* **Submitted By**: Enter your name for identification purposes.
-* **Submitted Email**: Enter your email address for contact information.
-* **Submitted Phone**: Enter your phone number for contact information.
-* **School District Name**: Enter the name of the school district.
-* **School ID**: Enter the school ID.
+## Tips
+* Note page numbers for every concern — committees act faster on verifiable references.
+* Review only the areas you are comfortable defending; unselected areas tell the committee you did not examine them.
+* Keep a personal copy of your recommendation in case the committee follows up after the adoption vote.
 
-Note: Please make sure to review the fields carefully and fill them out accurately to ensure that the form is completed correctly.
+## Before publishing
+This form records professional opinion for an internal adoption decision; it is not a legal clearance, an endorsement of instructional quality, or a substitute for your district's formal adoption procedures and public-notice requirements. Honor the Release of Review choice exactly: reviews marked confidential must not appear in public packets, and anonymous releases must be redacted before circulation. Confirm who may change a release election and by when, then publish that deadline to reviewers. Require the conflict-of-interest disclosure for anyone with publisher ties before weighting their review. Finally, decide retention (adoption records often have multi-year retention rules) and strip reviewer contact details from any summary shared outside the committee.

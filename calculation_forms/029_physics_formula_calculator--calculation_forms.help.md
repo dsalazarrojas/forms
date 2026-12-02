@@ -1,66 +1,33 @@
-# physics_formula_calculator - Help Guide
+# Physics Formula Calculator - Help Guide
+
 ## Purpose
-The **physics_formula_calculator** is a tool to calculate various physical quantities such as force, speed, energy, and more.
+This calculator works out a physics quantity from the values you already know, such as force, speed, work, or energy. Students, teachers, and anyone doing a quick mechanics check use it by entering the known values and selecting the quantity they want. It collects the inputs for the common Newtonian mechanics formulas in SI units and produces the result on the generated spreadsheet.
 
 ## How To Complete This Form
-To use this form, follow these steps:
-
-1. Select the type of calculation you want to perform from the options provided (e.g. calculate force, speed, energy, etc.)
-2. Fill out the required fields with the correct units and values for each calculation
-3. Submit the form to receive the calculated result
+1. Choose the quantity you want to calculate in the first field.
+2. Enter only the values you have for that calculation. For example, to find force you need mass and acceleration; to find work you need force and distance.
+3. Use SI units throughout (meters, seconds, kilograms, newtons) so the result is correct.
+4. Add a note if you want to keep context about the problem, then submit.
 
 ## Field-by-Field Explanation
 
-* **calculate force (mass)** (id: 1, select_one, required: false):
-	+ This field is used to select the type of force you want to calculate (mass).
-	+ Please choose from the options provided.
-* **calculate speed (distance)** (id: 2, select_multiple, required: false):
-	+ This field is used to select the type of speed you want to calculate (distance).
-	+ Please choose from the options provided.
-* **calculate energy (number)** (id: 3, number, required: true):
-	+ This field is used to input the energy value for the calculation.
-	+ Please fill out this field with a numerical value.
-* **calculate potential energy (number)** (id: 4, number, required: true):
-	+ This field is used to input the potential energy value for the calculation.
-	+ Please fill out this field with a numerical value.
-* **calculate momentum (number)** (id: 5, number, required: true):
-	+ This field is used to input the momentum value for the calculation.
-	+ Please fill out this field with a numerical value.
-* **calculate kinetic energy (number)** (id: 6, number, required: true):
-	+ This field is used to input the kinetic energy value for the calculation.
-	+ Please fill out this field with a numerical value.
-* **calculate impulse (number)** (id: 7, number, required: true):
-	+ This field is used to input the impulse value for the calculation.
-	+ Please fill out this field with a numerical value.
-* **calculate work (number)** (id: 8, number, required: true):
-	+ This field is used to input the work value for the calculation.
-	+ Please fill out this field with a numerical value.
-* **calculate power (number)** (id: 9, number, required: true):
-	+ This field is used to input the power value for the calculation.
-	+ Please fill out this field with a numerical value.
-* **calculate force constant (mass constant)** (id: 10, select_multiple, required: false):
-	+ This field is used to select the type of force constant (mass constant).
-	+ Please choose from the options provided.
-* **calculate force (number)** (id: 11, number, required: true):
-	+ This field is used to input the force value for the calculation.
-	+ Please fill out this field with a numerical value.
-* **calculate momentum constant (constant '1')** (id: 12, select_one, required: false):
-	+ This field is used to select the type of momentum constant (constant '1').
-	+ Please choose from the options provided.
-* **calculate speed constant (constant speed)** (id: 13, select_one, required: false):
-	+ This field is used to select the type of speed constant (constant speed).
-	+ Please choose from the options provided.
-* **calculate energy constant (constant '1')** (id: 14, select_one, required: false):
-	+ This field is used to select the type of energy constant (constant '1').
-	+ Please choose from the options provided.
-* **calculate potential energy (number)** (id: 15, number, required: true):
-	+ This field is used to input the potential energy value for the calculation.
-	+ Please fill out this field with a numerical value.
-* **calculate angular momentum (number)** (id: 16, number, required: false):
-	+ This field is used to input the angular momentum value for the calculation.
-	+ Please fill out this field with a numerical value.
+* **About This Calculator** (`1`, `note`): Read this guidance before entering values.
+* **Quantity to Calculate** (`2`, `select_one`, required): Force, Speed, Acceleration, Work, Power, Kinetic energy, Potential energy, or Momentum.
+* **Mass** (`3`, `number`, required): The mass in kilograms (kg). Feeds F = m x a, momentum (p = m x v), and kinetic energy (KE = 1/2 m v^2).
+* **Acceleration** (`4`, `number`): Acceleration in meters per second squared (m/s^2).
+* **Distance** (`5`, `number`): Distance in meters (m). Feeds work (W = F x d) and gravitational potential energy (PE = m x g x h).
+* **Time** (`6`, `number`, required): Time in seconds (s). Feeds speed (v = d / t), acceleration (a = (v2 - v1) / t), and power (P = W / t).
+* **Initial Velocity** (`7`, `number`): Starting velocity in meters per second (m/s).
+* **Final Velocity** (`8`, `number`): Final velocity in meters per second (m/s).
+* **Force** (`9`, `number`): Force in newtons (N).
+* **Height** (`10`, `number`): Height above the reference point in meters (m).
+* **Gravitational Acceleration** (`11`, `number`): Use 9.8 m/s^2 for problems on Earth.
+* **Spring Constant** (`12`, `number`): Spring constant in newtons per meter (N/m).
+* **Spring Displacement** (`13`, `number`): How far the spring is stretched or compressed, in meters (m).
+* **Calculation Notes** (`14`, `text`): Optional context about the problem or where the values came from.
 
-## Tips
-* Make sure to fill out all required fields before submitting the form.
-* Double-check your units and values to ensure accuracy.
-* If you are unsure about any field, please refer to the options provided or consult with a physics expert.
+## Before Publishing
+- **Confirm the spreadsheet computes each result**: This form collects inputs; the generated spreadsheet must actually contain the formulas (for example, F = m x a). Before publishing, test each quantity in the list and confirm a result comes out.
+- **State the unit expectations clearly**: The hints assume SI units. Add a visible note in the intro if your users commonly work in different units, since a unit mismatch makes every result wrong.
+- **This is a learning and quick-check tool**: Results are for homework, study, and rough checks. Do not present it as engineering-grade or safety-critical calculation software; verify important values independently.
+- **Update the formula list as needed**: The quantity list covers common mechanics problems. Add or remove quantities so the form matches the formulas your users actually need.

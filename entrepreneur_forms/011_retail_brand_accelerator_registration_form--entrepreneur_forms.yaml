@@ -1,194 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: retail_brand_accelerator_registration_form
+    title: Retail Brand Accelerator Program Registration
     pages:
     - id: 1
       name: application_form
-      label: Application Form
-      hint: null
+      label: Founder Full Name
+      hint: The primary founder or owner who will attend program sessions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: brand_details
-      label: Brand Details
-      hint: null
+      label: Brand Name and Website
+      hint: Your brand exactly as it appears on products or packaging, plus the URL of your main storefront or site.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: business_stage
       label: Business Stage
-      hint: null
+      hint: Where the brand stands today; pick the closest fit.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Idea stage
+      - Pre-launch, product in development
+      - Launched less than a year ago
+      - One to three years selling
+      - More than three years selling
+      required: true
     - id: 4
       name: goals
-      label: Goals
-      hint: null
+      label: What You Want From the Program
+      hint: The two or three outcomes that matter most to you, such as landing your first wholesale accounts or fixing margins.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send application updates and interview invitations.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional; used only if email bounces or interviews need quick rescheduling.
       type: text
       options: []
       required: false
     - id: 7
       name: business_type
-      label: Business Type
-      hint: null
+      label: Product Category
+      hint: What you make or sell, such as apparel, home goods, beauty, food, or accessories.
       type: text
       options: []
       required: false
     - id: 8
       name: business_model
-      label: Business Model
-      hint: null
+      label: Sales Channels Today
+      hint: Where revenue comes from now — your own site, pop-ups, markets, wholesale, or marketplaces.
       type: text
       options: []
       required: false
     - id: 9
       name: retail_programs
-      label: Retail Programs
-      hint: null
+      label: Current Retail Presence
+      hint: Stores, boutiques, or chains that carry your products today, if any.
       type: text
       options: []
       required: false
     - id: 10
       name: retail_location
-      label: Retail Location
-      hint: null
+      label: Business Location
+      hint: City and state or region where the brand operates.
       type: text
       options: []
       required: false
     - id: 11
       name: retail_type
-      label: Retail Type
-      hint: null
+      label: Do You Sell Wholesale Now?
+      hint: Whether other retailers buy your products at wholesale terms today.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 12
-      name: retail_stage
-      label: Retail Stage
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: retail_goals
-      label: Retail Goals
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: retail_program_stage
-      label: Retail Program Stage
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: retail_programs_participated
-      label: Retail Programs Participated
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      - In progress
       required: false
     - id: 16
       name: retail_partners
-      label: Retail Partners
-      hint: null
+      label: Retail Partners You Work With
+      hint: Names of retailers, marketplaces, or distributor relationships in place or being negotiated.
       type: text
       options: []
       required: false
     - id: 17
-      name: retail_programs_participated_details
-      label: Retail Programs Participated Details
-      hint: null
+      name: previous_programs
+      label: Previous Programs and Accelerators Completed
+      hint: Any incubator, accelerator, grant program, or retail mentorship you have completed, with the year and one-line outcome.
       type: text
-      options: []
-      required: false
-    - id: 18
-      name: retail_programs_participated_duration
-      label: Retail Programs Participated Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: retail_partners_participated
-      label: Retail Partners Participated
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: retail_partners_participated_details
-      label: Retail Partners Participated Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: retail_partners_participated_duration
-      label: Retail Partners Participated Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: retail_accelerators_participated
-      label: Retail Accelerators Participated
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: retail_accelerators_participated_details
-      label: Retail Accelerators Participated Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: retail_accelerators_participated_duration
-      label: Retail Accelerators Participated Duration
-      hint: null
-      type: number
       options: []
       required: false
     - id: 25
-      name: retail_programs_funds
-      label: Retail Programs Funds
-      hint: null
+      name: funding_raised
+      label: Outside Funding Raised to Date
+      hint: Total grants, loans, or investment dollars raised so far, in USD; enter 0 if bootstrapped.
       type: number
       options: []
       required: false

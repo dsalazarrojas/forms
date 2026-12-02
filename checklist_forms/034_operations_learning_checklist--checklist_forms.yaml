@@ -1,53 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: operations_learning_checklist
+    title: Operations Team Member Training Checklist
     pages:
     - id: 1
-      name: checklist_progress
-      label: Checklist Progress
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: employee_name
+      label: Employee Name
+      hint: Who this training record belongs to.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: team_leadership
-      label: Team Leadership
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: role
+      label: Role Or Position
+      hint: The job this training prepares the employee for.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: confidence_level
-      label: Confidence Level
-      hint: null
-      type: number
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Who owns and tracks the training plan.
+      type: text
       options: []
       required: true
     - id: 4
-      name: supervisor_feedback
-      label: Supervisor Feedback
-      hint: null
+      name: start_date
+      label: Training Start Date
+      hint: When onboarding began.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: modules_completed
+      label: Training Modules Completed
+      hint: Check each module only after it was taught and demonstrated back.
+      type: select_multiple
+      options:
+      - Company safety orientation
+      - Standard operating procedures
+      - Equipment operation and care
+      - Quality control basics
+      - Inventory and stock handling
+      - Order processing workflow
+      - Customer communication standards
+      - Incident and escalation reporting
+      required: false
+    - id: 6
+      name: equipment_verified
+      label: Equipment Use Verified By Supervisor
+      hint: Whether hands-on equipment competence was observed, not just taught.
+      type: select_one
+      options:
+      - Verified by supervisor
+      - In progress
+      - Not started
+      required: false
+    - id: 7
+      name: shadowing_shifts
+      label: Shadowing Shifts Completed
+      hint: Number of supervised shifts worked so far.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: knowledge_check_result
+      label: Knowledge Check Result
+      hint: Score or outcome of the formal knowledge check, e.g. Pass, 85%.
       type: text
       options: []
       required: false
-    - id: 5
-      name: date_completed
-      label: Date Completed
-      hint: null
-      type: date
+    - id: 9
+      name: confidence_level
+      label: Employee Self-Rated Confidence
+      hint: The employee's own view of their readiness.
+      type: select_one
+      options:
+      - Not confident yet
+      - Somewhat confident
+      - Confident with support nearby
+      - Fully independent
+      required: false
+    - id: 10
+      name: strengths
+      label: Strengths Observed
+      hint: Skills already performing well.
+      type: text
       options: []
       required: false
-    - id: 6
-      name: time_completed
-      label: Time Completed
-      hint: null
-      type: time
+    - id: 11
+      name: support_areas
+      label: Areas Needing Support
+      hint: What still needs coaching before full independence.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: supervisor_feedback
+      label: Supervisor Feedback
+      hint: Overall assessment and agreed next steps.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: signed_off_by
+      label: Signed Off By
+      hint: The accountable supervisor confirming completion.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: completion_date
+      label: Checklist Completion Date
+      hint: When this record was finalized.
+      type: date
       options: []
       required: false

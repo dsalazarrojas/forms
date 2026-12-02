@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: health_equity_awards_nomination_form
+    title: Health Equity Awards Nomination Form
     pages:
     - id: 1
       name: nominator_name
-      label: Nominator Name
-      hint: null
+      label: Nominator Full Name
+      hint: Enter your full name as the person submitting this nomination
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: nominator_email
       label: Nominator Email
-      hint: null
+      hint: Enter the email where organizers can reach you about this nomination
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: nominator_organization
       label: Nominator Organization
-      hint: null
+      hint: Enter your organization or affiliation (or write Independent if none)
       type: text
       options: []
       required: false
     - id: 4
-      name: nominee_name
-      label: Nominee Name
-      hint: null
+      name: nominator_title
+      label: Nominator Title or Role
+      hint: Enter your job title or role (e.g., Program Director, Community Organizer)
       type: text
       options: []
       required: false
     - id: 5
-      name: nominee_title
-      label: Nominee Title
-      hint: null
+      name: nominee_name
+      label: Nominee Full Name
+      hint: Enter the full name of the person or team being nominated
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: nominee_organization
-      label: Nominee Organization
-      hint: null
+      name: nominee_title
+      label: Nominee Title or Role
+      hint: Enter the nominee's current title or role
       type: text
       options: []
       required: false
     - id: 7
-      name: contribution_description
-      label: Contribution Description
-      hint: Briefly describe the nominee's contributions to health equity.
+      name: nominee_organization
+      label: Nominee Organization
+      hint: Enter the nominee's organization or community affiliation
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: category
-      label: Category
-      hint: null
+      label: Award Category
+      hint: Select the category that best fits the nominee's work
       type: select_one
       options:
       - Community Organization
@@ -65,74 +65,70 @@ inputSchema:
       - Healthcare System
       - Researcher
       - Other
-      required: false
+      required: true
     - id: 9
       name: category_other
-      label: Other Category
-      hint: If none of the above, please specify the category of the nominee's work.
+      label: If Other, Specify Category
+      hint: Briefly describe the category if you selected Other
       type: text
       options: []
       required: false
     - id: 10
-      name: nomination_date
-      label: Nomination Date
-      hint: Date of Nomination
-      type: date
+      name: contribution_description
+      label: Description of Contributions to Health Equity
+      hint: Describe the nominee's specific contributions, impact, and outcomes (aim for 150-400 words)
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: nomination_time
-      label: Nomination Time
-      hint: Time of Nomination
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: nomination_time_hint
-      label: Nomination Time Hint
-      hint: null
+      name: impact_evidence
+      label: Evidence of Impact
+      hint: Share measurable results, community feedback, or links to supporting documentation (optional but strengthens the nomination)
       type: text
       options: []
       required: false
+    - id: 12
+      name: nomination_date
+      label: Date of Nomination
+      hint: Select the date you are submitting this nomination
+      type: date
+      options: []
+      required: true
     - id: 13
-      name: nominator_comments
-      label: Nominator Comments
-      hint: null
+      name: contact_name
+      label: Additional Contact Name
+      hint: Enter an alternate contact who can speak to the nominee's work (optional)
       type: text
       options: []
       required: false
     - id: 14
-      name: nominator_signature
-      label: Nominator Signature
-      hint: null
+      name: contact_phone
+      label: Additional Contact Phone
+      hint: Enter the phone number for the additional contact
       type: text
       options: []
       required: false
     - id: 15
-      name: nominator_title
-      label: Nominator Title
-      hint: null
-      type: text
+      name: contact_email
+      label: Additional Contact Email
+      hint: Enter the email for the additional contact
+      type: email
       options: []
       required: false
     - id: 16
-      name: contact_name
-      label: Contact Name
-      hint: null
+      name: nominator_comments
+      label: Additional Comments
+      hint: Add any other context the selection committee should know
       type: text
       options: []
       required: false
     - id: 17
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: consent_confirmation
+      label: Nomination Consent
+      hint: Confirm the nominee is aware of this nomination or that you have permission to nominate them
+      type: select_one
+      options:
+      - The nominee is aware and consents to this nomination
+      - I have permission from the nominee's organization to submit this
+      - I have not yet notified the nominee — organizers may contact me first
+      required: true

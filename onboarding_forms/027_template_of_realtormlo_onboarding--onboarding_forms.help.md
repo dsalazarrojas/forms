@@ -1,44 +1,28 @@
-# template_of_realtormlo_onboarding - Help Guide
+# Realtor MLO Onboarding Form - Help Guide
 ## Purpose
-This form is designed to help track the onboarding progress of realtors with their MLO agreements. It captures information about the realtor's status, training completion, and access to assigned tools.
+This form tracks the onboarding of realtors who also hold mortgage loan originator (MLO) credentials, so a broker or agency can confirm each onboarding step is complete. A broker, compliance coordinator, or office manager fills it out to record the realtor's license details, signed agreements, training completion, and assigned tools. It collects the realtor's name, license and state, onboarding date, and the status of each onboarding requirement.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
 
-1. Fill in the relevant information for each field, as indicated by the label.
-2. Select the correct option for each field, as shown in the Field-by-Field Explanation section.
+* Enter the realtor's full name and, if applicable, their MLO license number and the state where it is held.
+* Add the broker or agency name and the date onboarding begins.
+* Confirm whether required training is complete and whether the MLO agreement has been signed, selecting Yes only for steps that have actually happened.
+* Record the background check status, the tools the realtor was given access to, and the overall onboarding status.
+* Add any follow-up notes and submit the form.
 
 ## Field-by-Field Explanation
+* **Realtor Name** (`1`, text, required): The full name of the realtor being onboarded.
+* **MLO License Number** (`2`, text, optional): The mortgage loan originator license number, if applicable.
+* **Licensing State** (`3`, text, optional): The state where the MLO license is held, if applicable.
+* **Broker or Agency** (`4`, text, optional): The brokerage or agency the realtor is being onboarded with.
+* **Onboarding Date** (`5`, date, required): The date the realtor begins onboarding.
+* **Training Completed** (`6`, select, required): Whether required onboarding and compliance training has been completed.
+* **MLO Agreement Signed** (`7`, select, required): Whether the mortgage loan originator agreement has been signed.
+* **Background Check Status** (`8`, select, optional): The status of the required background check, if one applies.
+* **Assigned Tools** (`9`, select multiple, optional): The systems and tools the realtor has been given access to.
+* **Onboarding Status** (`10`, select, required): The current state of the onboarding process, from In Progress to On Hold.
+* **Onboarding Notes** (`11`, text, optional): Follow-ups, issues, or next steps related to this onboarding.
 
-* **Onboarding Form Page** (`onboarding_form_page`, `note`, required: false):
-	+ This field is not required but provides additional information about the form.
-* **Realtor MLO Onboarding** (`realtor_mlo_onboarding`, `text`, required: false):
-	+ Enter a brief description or notes about the realtor's MLO onboarding.
-* **Realtor MLO Onboarding Agreement** (`realtor_mlo_onboarding_agreement`, `select_multiple`, required: false):
-	+ Select whether the realtor has accepted or declined the MLO agreement.
-	+ Options: 'Yes', 'No'
-* **Date Onboarded** (`date_onboarded`, `date`, required: false):
-	+ Enter the date the realtor was onboarded.
-* **Time Onboarded** (`time_onboarded`, `time`, required: false):
-	+ Enter the time the realtor was onboarded.
-* **Training Completed** (`training_completed`, `select_one`, required: false):
-	+ Select whether the realtor has completed training.
-	+ Options: 'Yes', 'No'
-* **Realtor MLO Agreement** (`relocator_mlo_agreement`, `select_one`, required: false):
-	+ Select whether the realtor has agreed to the MLO agreement.
-	+ Options: 'Yes', 'No'
-* **Onboarding Status** (`onboarding_status`, `select_one`, required: false):
-	+ Select the onboarding status of the realtor.
-	+ Options: Active, Inactive
-* **Assigned Tool** (`assigned_tool`, `select_one`, required: false):
-	+ Select whether the realtor has been assigned a tool.
-	+ Options: 'Yes', 'No'
-* **Assigned Tool** (`assigned_tool`, `select_multiple`, required: false):
-	+ Select which tool(s) the realtor has been assigned.
-* **Onboarding Form Submitted** (`onboarding_form_submitted`, `text`, required: false):
-	+ Enter any additional information or comments about the onboarding form submission.
-
-## Tips
-- Make sure to fill in all required fields.
-- Use the correct format for date and time entries (MM/DD/YYYY, 12:00 PM).
-- If you are unsure about any field, please ask your supervisor for assistance.
+## Before publishing
+This form is an internal tracking tool and does not verify or grant mortgage licensing. MLO licenses are issued and renewed by state authorities, so do not present this form, or a "Completed" status in it, as proof that a realtor is licensed or in good standing. The Yes and No answers here are self-reported checkbox entries, not verified records, so confirm training, agreement, and background-check items against the actual documentation before relying on them. Keep license numbers and background check status confidential and restrict the form to internal use. If the signed MLO agreement is collected through this form, confirm whether it meets your process's requirements for electronic signatures before treating it as legally binding.

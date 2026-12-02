@@ -1,35 +1,28 @@
-# Postages Order Form - Help Guide
+# Postage Order Form - Help Guide
 ## Purpose
-
-The Postages Order Form is used to collect customer information for a postages order. It is a form with multiple fields to gather details such as customer name, email, phone number, address, and language preference. The form is designed to be completed by customers to provide their information for the order.
+This form collects the customer details needed to place a postage order, including name, contact information, country of residence, language preference, and a delivery address. It is used by the postage service to confirm the order, prepare the postage or mailing, and arrange delivery. Customers complete it with their own details so the team can process the order and send confirmations.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Fill in your first name in the "First Name (English)" field.
-2. Enter your last name in the "Last Name" field.
-3. Enter your email address in the "Email" field.
-4. Enter your phone number in the "Phone Number (English)" field.
-5. Select your country of residence from the "Country of Residence" dropdown menu.
-6. Select your preferred language(s) from the "Language" dropdown menu.
-7. Enter the date of your order in the "Date" field in the format MM/DD/YYYY.
-8. Enter the time of your order in the "Time" field in the format HH:MM.
-9. Enter your address in the "Address" field.
-10. Enter any additional notes or comments in the "Notes" field.
-11. If you are a customer who has ordered before, select "Yes" in the "Customer Type" field. Otherwise, select "No".
+1. Enter your first name and last name, plus your name in Chinese characters if you prefer to be addressed in Chinese.
+2. Provide your email address and phone number so we can confirm your order.
+3. Select your country of residence and your preferred contact language.
+4. Enter the date and time of your order if you wish, and the full delivery address.
+5. Add any notes, then indicate whether you are a returning customer.
 
 ## Field-by-Field Explanation
 
-* **First Name (English)** (`customer_info_en`, text, required/optional): Enter your first name in English.
-* **Last Name** (`customer_last_name`, text, required/optional): Enter your last name.
-* **Customer Info (Chinese)** (`customer_info_zh`, text, required/optional): Enter your customer information in Chinese.
-* **Email** (`customer_email`, email, required/optional): Enter your email address. Please use the format `example@example.com`.
-* **Phone Number (English)** (`customer_phone_en`, text, required/optional): Enter your phone number in English.
-* **Country of Residence** (`customer_info`, select_one, required/optional): Select your country of residence from the list.
-* **Language** (`customer_language`, select_multiple, required/optional): Select your preferred language(s) from the list.
-* **Date** (`customer_date`, date, required/optional): Enter the date of your order in the format MM/DD/YYYY.
-* **Time** (`customer_time`, time, required/optional): Enter the time of your order in the format HH:MM.
-* **Address** (`customer_address`, text, required/optional): Enter your address.
-* **Notes** (`notes`, text, required/optional): Enter any additional notes or comments.
-* **Customer Type** (`customer_type`, select_one, required/optional): If you are a customer who has ordered before, select "Yes". Otherwise, select "No".
+* **First Name (Required)**: Your first name as it appears on your account or identification.
+* **Last Name (Required)**: Your last name.
+* **Name in Chinese Characters (Optional)**: Your name written in Chinese characters if you prefer bilingual handling.
+* **Email Address (Required)**: Where we send the order confirmation and delivery updates.
+* **Phone Number (Required)**: Used to confirm order or delivery details by phone.
+* **Country of Residence (Required)**: Helps confirm international postage options and rates.
+* **Preferred Contact Language (Optional)**: The language or languages you want us to use for updates.
+* **Order Date (Optional)**: The date the order is placed; today's date is assumed if left blank.
+* **Order Time (Optional)**: The time the order is placed.
+* **Delivery Address (Required)**: The full street address where your order should be delivered.
+* **Notes (Optional)**: Special instructions such as apartment numbers or delivery preferences.
+* **Are You a Returning Customer? (Optional)**: Whether you have ordered before, to help us process the order faster.
+
+## Before publishing
+This form collects contact details and a delivery address, so confirm how those details are stored, who can access them, and when they are deleted before going live. Tell customers what happens after they submit — whether they receive a confirmation email automatically or only after a staff member reviews the order. Do not promise delivery timelines the service cannot guarantee, and note any additional charges for international orders or customs where applicable. If the form is used for international shipping, verify the country list and postal rules for the regions you actually serve, and make sure the email and phone fields are monitored so confirmations are not missed.

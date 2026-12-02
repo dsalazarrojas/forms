@@ -1,59 +1,34 @@
 # Network Device Order Form - Help Guide
+
 ## Purpose
-The Network Device Order Form is used to collect information about network devices, including their type, quantity, and other relevant details, for the purpose of tracking and managing network devices within an organization.
+The Network Device Order Form collects requests from staff who need new network hardware for their department or site. It is used by IT and procurement teams to review, approve, and fulfill orders for routers, switches, firewalls, and access points. The form captures requester details, device specifications, quantity, justification, delivery location, and priority so purchasing can be accurately routed and tracked.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the type of network device you are ordering (e.g., Routers, Switches, Other).
-2. Enter the number of devices you are ordering.
-3. Provide the model of the network device (e.g., Cisco 3500, Juniper SRX320).
-4. Enter the requester's name or department responsible for the order.
-5. Enter the department or team responsible for the device's location.
-6. Enter a brief reason for ordering the device.
-7. Provide a detailed description of the equipment.
-8. Select the date the device was purchased (if known).
-9. Enter the cost of the device (if known).
-10. Select the location where the device will be deployed (e.g., Location 1, Location 2, Location 3).
-11. Enter the priority level of the device (e.g., 1, 2, 3).
-12. Select the status of the device (e.g., Active, Inactive, Pending).
-13. Enter any additional comments or notes about the device.
-14. Enter the date the order was placed (if known).
-15. Select the status of the order (e.g., Pending, Rejected, Approved).
-16. Enter any comments about the order.
-17. Select the status of the purchase (e.g., Pending, In Progress, Completed).
-18. Enter the date the purchase was completed (if known).
-19. Enter the name of the vendor or supplier.
-20. Enter any additional comments about the device.
+1. Enter your name, email, and department so procurement can contact you about the order.
+2. Select the device type and enter the model or part number if you have a specific requirement; choose Other and describe in notes if unsure.
+3. Enter the quantity and explain the business justification for the request.
+4. Provide the delivery or installation location and your required date.
+5. Select the priority level, add budget and vendor information if needed, and submit.
 
 ## Field-by-Field Explanation
-* **Network Device Type** (`network_device_type`): Select the type of network device you are ordering (e.g., Routers, Switches, Other).
-* **Network Device Count** (`network_device_count`): Enter the number of devices you are ordering.
-* **Network Device Model** (`network_device_model`): Provide the model of the network device (e.g., Cisco 3500, Juniper SRX320).
-* **Network Device Requester** (`network_device_requester`): Enter the name or department responsible for ordering the device.
-* **Network Device Department** (`network_device_department`): Enter the department or team responsible for the device's location.
-* **Network Device Reason** (`network_device_reason`): Enter a brief reason for ordering the device.
-* **Network Device Equipment Description** (`network_device_equipment_description`): Provide a detailed description of the equipment.
-* **Network Device Purchase Date** (`network_device_purchase_date`): Enter the date the device was purchased (if known).
-* **Network Device Cost** (`network_device_cost`): Enter the cost of the device (if known).
-* **Network Device Location** (`network_device_location`): Select the location where the device will be deployed (e.g., Location 1, Location 2, Location 3).
-* **Network Device Priority** (`network_device_priority`): Enter the priority level of the device (e.g., 1, 2, 3).
-* **Network Device Status** (`network_device_status`): Select the status of the device (e.g., Active, Inactive, Pending).
-* **Network Device Notes** (`network_device_notes`): Enter any additional comments or notes about the device.
-* **Network Device Order Date** (`network_device_order_date`): Enter the date the order was placed (if known).
-* **Network Device Order By** (`network_device_order_by`): Enter the name of the person or department placing the order.
-* **Network Device Approval** (`network_device_approval`): Select the status of the order (e.g., Approved, Rejected, Approved with Conditions).
-* **Network Device Comments** (`network_device_comments`): Enter any comments about the order.
-* **Network Device Approval Date** (`network_device_approval_date`): Enter the date the order was approved (if known).
-* **Network Device Order Status** (`network_device_order_status`): Select the status of the order (e.g., Pending, Rejected, Approved).
-* **Network Device Order Comments** (`network_device_order_comments`): Enter any comments about the order.
-* **Network Device Purchase Status** (`network_device_purchase_status`): Select the status of the purchase (e.g., Pending, In Progress, Completed).
-* **Network Device Purchase Date** (`network_device_purchase_date`): Enter the date the purchase was completed (if known).
-* **Network Device Vendor** (`network_device_vendor`): Enter the name of the vendor or supplier.
-* **Network Device Comments** (`network_device_comments`): Enter any additional comments about the device.
+* **Requester Name** (`requester_name`, text, required): Your full name as the order requester.
+* **Requester Email** (`requester_email`, email, required): Work email for confirmations and status updates.
+* **Department or Team** (`department`, text, required): The team or cost center requesting the equipment.
+* **Device Type** (`device_type`, select_one, required): Choose Router, Switch, Firewall, Wireless Access Point, Network Controller, or Other.
+* **Device Model or Part Number** (`device_model`, text, optional): Specific model if known; leave blank if you need help selecting one.
+* **Quantity** (`quantity`, number, required): Number of units requested.
+* **Business Justification** (`justification`, text, required): Reason for the order, such as new site, capacity expansion, or hardware replacement.
+* **Delivery or Installation Location** (`delivery_location`, text, required): Where the devices should be delivered or installed.
+* **Required Delivery Date** (`required_date`, date, optional): Target date; procurement will confirm availability.
+* **Priority Level** (`priority`, select_one, required): Standard, High, or Urgent — use Urgent only for service-impacting needs.
+* **Budget Code or Cost Center** (`budget_code`, text, optional): Accounting code to charge, if your organization uses one.
+* **Preferred Vendor** (`vendor_preference`, text, optional): Suggested supplier; procurement may substitute based on contracts.
+* **Additional Notes** (`additional_notes`, text, optional): Configuration requirements, rack details, or references to attached quotes.
 
 ## Tips
-* Make sure to fill out each field accurately and completely.
-* If you are unsure about a field, refer to your supervisor or colleague for guidance.
-* Review the form carefully before submitting it to ensure all required information is included.
-* If you need to make any changes to the form, please contact the form administrator.
+* Check with your IT network team before ordering to confirm compatibility and available stock.
+* Be specific about model and quantity — vague requests delay quoting.
+* Use the notes field to mention power, rack space, or licensing needs.
+
+## Before publishing
+Tailor the Device Type options and vendor field to your actual catalog and contracts — remove types you don't purchase. Connect submissions to your real approval workflow and do not treat this intake form as a purchase order or budget approval on its own. Set a clear fulfillment and delivery timeline and display it near the form. Keep budget codes, emails, and location details access-controlled and retain them only as long as your purchasing policy requires.

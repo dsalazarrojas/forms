@@ -1,96 +1,117 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: interpreter_skills_assessment
+    title: Interpreter Skills Assessment
     pages:
     - id: 1
-      name: general_knowledge
-      label: General Knowledge
-      hint: null
+      name: candidate_name
+      label: Candidate Name
+      hint: Enter the full name of the interpreter being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: listening_skills
-      label: Listening Skills
-      hint: null
-      type: text
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter the date this assessment is being completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: reading_speed
-      label: Reading Speed
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the person conducting the assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: speaking_skills
-      label: Speaking Skills
-      hint: null
+      name: language_pair
+      label: Language Pair
+      hint: Enter the working languages for this assignment, for example English to Spanish.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: cultural_understanding
-      label: Cultural Understanding
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: technical_knowledge
-      label: Technical Knowledge
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: communication_skills
-      label: Communication Skills
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: problem_solving
-      label: Problem Solving
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: language_skills
-      label: Language Skills
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: assessment_results
-      label: Assessment Results
-      hint: null
-      type: select_multiple
+      name: interpretation_mode
+      label: Interpretation Mode Assessed
+      hint: Select the mode evaluated in this session.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
-      - Option 10
+      - Consecutive
+      - Simultaneous
+      - Sight translation
+      - Whispered (chuchotage)
+      required: true
+    - id: 6
+      name: listening_comprehension
+      label: Listening Comprehension
+      hint: Rate the interpreter's accuracy understanding the source message, including nuance and detail.
+      type: select_one
+      options:
+      - Needs development
+      - Developing — grasps main ideas, misses some detail
+      - Proficient — accurately captures message and nuance
+      - Exemplary
+      required: true
+    - id: 7
+      name: accuracy_and_fidelity
+      label: Accuracy and Fidelity to Source
+      hint: Rate how faithfully the interpretation reflects the source meaning without additions or omissions.
+      type: select_one
+      options:
+      - Needs development
+      - Developing
+      - Proficient
+      - Exemplary
+      required: true
+    - id: 8
+      name: fluency_and_delivery
+      label: Fluency and Delivery
+      hint: Rate smoothness, pace, hesitations, and clarity of delivery in the target language.
+      type: select_one
+      options:
+      - Needs development
+      - Developing
+      - Proficient
+      - Exemplary
+      required: true
+    - id: 9
+      name: vocabulary_and_terminology
+      label: Vocabulary and Terminology
+      hint: Rate word choice, register, and handling of specialized terminology.
+      type: select_one
+      options:
+      - Needs development
+      - Developing
+      - Proficient
+      - Exemplary
+      required: true
+    - id: 10
+      name: cultural_mediation
+      label: Cultural Mediation and Professional Conduct
+      hint: Rate management of cultural nuances, neutrality, confidentiality, and professional ethics.
+      type: select_one
+      options:
+      - Needs development
+      - Developing
+      - Proficient
+      - Exemplary
+      required: true
+    - id: 11
+      name: overall_result
+      label: Overall Assessment Result
+      hint: Select the overall outcome for this assessment.
+      type: select_one
+      options:
+      - Not yet meeting standard — further training required
+      - Meeting standard with supervision
+      - Meeting standard — may work independently
+      - Exceeding standard — may mentor others
+      required: true
+    - id: 12
+      name: assessor_comments
+      label: Assessor Comments and Development Plan
+      hint: Describe specific strengths, areas to improve, and recommended next steps or training.
+      type: text
+      options: []
       required: false

@@ -1,219 +1,151 @@
 inputSchema:
   type: object
   properties:
-    title: digital_document_management_application_form
+    title: Digital Document Management Application Form
     pages:
     - id: 1
-      name: user_request
-      label: User Request
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your name, or the name of the person submitting this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: user_needs
-      label: User Needs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: requester_email
+      label: Requester Email
+      hint: Email address for updates about this request.
+      type: email
+      options: []
       required: true
     - id: 3
-      name: implementation_details
-      label: Implementation Details
-      hint: null
-      type: note
+      name: user_request
+      label: Request Description
+      hint: Briefly describe what you need, such as system access, document migration, or a new document workflow.
+      type: text
       options: []
       required: true
     - id: 4
-      name: document_system_request
-      label: Document System Request
-      hint: null
-      type: select_one
+      name: user_needs
+      label: What Do You Need?
+      hint: Select everything that applies to your request.
+      type: select_multiple
       options:
-      - Request 1
-      - Request 2
-      - Request 3
+      - Access to the document system
+      - Migrate existing documents
+      - Version control
+      - Approval workflow
+      - Advanced search
+      - Retention and archiving
       required: true
     - id: 5
       name: document_type
       label: Document Type
-      hint: null
+      hint: Select the type of documents this request covers.
       type: select_one
       options:
-      - Document 1
-      - Document 2
-      - Document 3
+      - Contract
+      - Invoice
+      - Report
+      - Policy
+      - Procedure
+      - Other
       required: true
     - id: 6
-      name: document_size
-      label: Document Size
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 7
-      name: document_status
-      label: Document Status
-      hint: null
-      type: select_one
-      options:
-      - Status 1
-      - Status 2
-      - Status 3
-      required: true
-    - id: 8
-      name: review_notes
-      label: Review Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: onboarding_details
-      label: Onboarding Details
-      hint: null
-      type: select_one
-      options:
-      - Onboarding 1
-      - Onboarding 2
-      - Onboarding 3
-      required: true
-    - id: 10
-      name: review_comments
-      label: Review Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: document_id
-      label: Document ID
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 12
-      name: document_version
-      label: Document Version
-      hint: null
-      type: select_one
-      options:
-      - Version 1
-      - Version 2
-      - Version 3
-      required: true
-    - id: 13
-      name: implementation_plan
-      label: Implementation Plan
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 14
-      name: implementation_team
-      label: Implementation Team
-      hint: null
-      type: select_one
-      options:
-      - Team 1
-      - Team 2
-      - Team 3
-      required: true
-    - id: 15
-      name: document_url
-      label: Document URL
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 17
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Status 1
-      - Status 2
-      - Status 3
-      required: true
-    - id: 18
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: review_by
-      label: Reviewed By
-      hint: null
-      type: select_one
-      options:
-      - Reviewed By 1
-      - Reviewed By 2
-      - Reviewed By 3
-      required: true
-    - id: 20
-      name: document_owner
-      label: Document Owner
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: document_location
-      label: Document Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: document_version_date
-      label: Document Version Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 23
       name: document_category
       label: Document Category
-      hint: null
+      hint: Select the business area the documents belong to.
       type: select_one
       options:
-      - Category 1
-      - Category 2
-      - Category 3
+      - Finance
+      - Human Resources
+      - Legal
+      - Operations
+      - Information Technology
+      - Other
       required: false
-    - id: 24
-      name: document_type_version
-      label: Document Type Version
-      hint: null
+    - id: 7
+      name: document_size
+      label: Approximate Document Volume
+      hint: Estimate how many documents this request involves.
       type: select_one
       options:
-      - Version 1
-      - Version 2
-      - Version 3
+      - Fewer than 50 documents
+      - 50 to 500 documents
+      - 500 to 5,000 documents
+      - More than 5,000 documents
       required: true
-    - id: 25
-      name: document_status
-      label: Document Status
-      hint: null
+    - id: 8
+      name: document_owner
+      label: Document Owner
+      hint: Name of the person or team responsible for the documents.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: implementation_team
+      label: Implementation Team
+      hint: Select who will carry out the implementation work.
       type: select_one
       options:
-      - Status 1
-      - Status 2
-      - Status 3
+      - Information Technology Department
+      - Records Management
+      - External Vendor
+      - Internal Project Team
       required: true
+    - id: 10
+      name: implementation_plan
+      label: Implementation Support Needed
+      hint: Select any additional support you will need during implementation.
+      type: select_multiple
+      options:
+      - Training
+      - Data migration
+      - System configuration
+      - Support documentation
+      required: false
+    - id: 11
+      name: onboarding_details
+      label: Onboarding Notes
+      hint: Anything the implementation team should know about getting you started.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: review_date
+      label: Request Review Date
+      hint: Date the request will be reviewed.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: reviewed_by
+      label: Reviewed By
+      hint: Name of the person who reviews this request.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: review_comments
+      label: Review Comments
+      hint: Notes from the review of this request.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: status
+      label: Request Status
+      hint: Current status of this request.
+      type: select_one
+      options:
+      - Submitted
+      - In Progress
+      - Approved
+      - Denied
+      required: true
+    - id: 16
+      name: comments
+      label: Additional Comments
+      hint: Anything else the document management team should know.
+      type: text
+      options: []
+      required: false

@@ -1,32 +1,27 @@
 # Team Celebration Feedback Form - Help Guide
 ## Purpose
-This form is designed to gather feedback about a team celebration, helping us better understand what worked well and what could be improved.
+This form collects feedback from team members after a company or group celebration, such as a holiday party, team dinner, or milestone event. The organizing team uses the responses to understand what people enjoyed, what fell flat, and what to change for the next event. It gathers favorite moments, enjoyed activities, an overall rating, and suggestions for improvement.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-* Answer the questions and prompts on each page to the best of your knowledge and experience.
-* Be as detailed as possible to help us understand your thoughts and feelings.
-* For the "favorite participants" questions, you can select one or more options from the list of provided choices.
-* When rating the celebration overall, use the scale of 1-5, where 1 is "not satisfactory" and 5 is "outstanding".
+* Answer the questions honestly and in your own words; there are no right or wrong answers.
+* Select every activity you enjoyed in the "Which activities did you enjoy the most?" question.
+* Rate the celebration on the 1 to 5 scale, where 1 is "not enjoyable" and 5 is "outstanding".
 
 ## Field-by-Field Explanation
-### Page 1: Celebration
-* **Celebration** (`team_celebration_feedback_form`, text, optional): Describe your favorite moment(s) from the celebration.
+* **What were your favorite moments of the celebration?**: Describe the highlights that stood out to you, such as a speech, game, or conversation.
+* **Which activities did you enjoy the most?**: Select all the parts of the celebration you liked best. Choose "Other" if your favorite was not listed.
+* **What did you take away from the celebration?**: Mention anything new you learned or appreciated about your teammates during the event.
+* **How would you rate the celebration overall?**: Rate the whole event from 1 (not enjoyable) to 5 (outstanding). This field is required so the team has a baseline to compare events over time.
+* **How could we improve future celebrations?**: Suggest changes to activities, food, timing, or location that would make the next event better.
+* **Anything else you would like to share?**: Optional. Use this space for any extra thoughts you did not fit elsewhere.
 
-### Page 2: Questions
-* **What were your favorite moments?** (`feedback_questions`, text, optional): Share about your favorite moments from the celebration.
-* **What did you learn from the celebration?** (`feedback_questions`, text, optional): Think about any new skills or insights you gained from the celebration.
+## Before Publishing
+Before you share this form, review the following:
 
-### Page 3: Feedback
-* **How could we improve the celebration?** (`team_celebration_feedback_form`, text, optional): Suggest any changes or improvements that could make future celebrations even better.
-* **Favorite participants** (`favorite_participants`, select_multiple, optional): Choose the participants that made the celebration stand out to you.
-* **Favorite participants** (`favorite_participants_2`, select_multiple, optional): (This field is a duplicate of the previous one, please select the same participants as before.)
-
-### Page 4: Rating
-* **How would you rate the celebration overall?** (`team_celebration_feedback_form`, number, optional): Use the scale of 1-5 to rate how well the celebration met your expectations.
-
-## Tips
-* Be honest and sincere in your feedback, as it will help us create more enjoyable and engaging celebrations in the future.
-* If you have any additional comments or suggestions, feel free to include them in the "how could we improve" field.
-* Thank you for taking the time to provide your feedback!
+* If you plan to name specific people in the "favorite moments" question, keep responses anonymous or get consent from those named before sharing the results publicly.
+* Decide how long responses stay open after the event. Closing feedback within a few days captures fresher memories and gives the team time to act on the results.
+* If you share a summary of the feedback internally, remove any comments that identify individual team members negatively; keep the report constructive and focused on the event, not the people.
+* Confirm the overall rating question matches any event score you already track, so the data lines up with past celebrations.
+* Remind respondents that feedback is read by the organizing team, and let them know roughly when they will see results, so expectations stay clear.

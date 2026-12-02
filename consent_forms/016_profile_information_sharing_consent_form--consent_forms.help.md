@@ -1,40 +1,32 @@
-## profile_information_sharing_consent_form - Help Guide
+# Profile Information Sharing Consent Form - Help Guide
 
 ## Purpose
-This form is designed to collect user information for profile sharing purposes. It is used to gather consent from users regarding the sharing of their personal information, such as email, phone number, and address. The form also requests permission to share the user's date of birth.
+
+This form records exactly which personal details a member agrees to let an organization share, and with whom. Membership coordinators, community managers, and club administrators use it when someone joins a directory, network, or activity program where profiles are visible beyond the staff. It collects the member's contact details once, then captures their sharing decision so nobody has to guess later.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. **Profile Information Sharing Consent**: Check the box next to "Yes" to indicate your consent to share your profile information.
-2. **Email Sharing**: Select all the email addresses you are comfortable sharing your profile information with.
-3. **Date of Birth**: Enter your date of birth in the format MM/DD/YYYY.
-4. **Email**: Enter your email address.
-5. **Phone**: Enter your phone number.
-6. **Address**: Enter your address.
-7. **Name**: Enter your name.
+1. Enter your **Full Name** as you want it to appear on shared profiles.
+2. Add your **Email Address**, and optionally your **Phone Number** and **Mailing Address**.
+3. Enter your **Date of Birth** if the program has age requirements.
+4. Answer **May We Share Your Profile Information?** — this is your overall decision.
+5. If you answered Yes, tick every audience under **Where May We Share Your Email?**
+6. Use **Sharing Notes or Restrictions** for anything more specific, like "email only, never my phone number."
 
 ## Field-by-Field Explanation
 
-* **Profile Information Sharing Consent**:
-	+ <label>Profile Information Sharing Consent</label> (1, text, optional): Check the box to indicate your consent to share your profile information.
-* **Sharing Consent**:
-	+ <label>Sharing Consent</label> (2, select_one, optional): Choose "Yes" to allow sharing of your profile information, or "No" to decline.
-* **Email Sharing**:
-	+ <label>Email Sharing</label> (3, select_multiple, optional): Select "Yes" to share your email address.
-* **Date of Birth**:
-	+ <label>Date of Birth</label> (4, date, optional): Enter the date of your birth in MM/DD/YYYY format.
-* **Email**:
-	+ <label>Email</label> (5, email, optional): Enter your email address.
-* **Phone**:
-	+ <label>Phone</label> (6, text, optional): Enter your phone number.
-* **Address**:
-	+ <label>Address</label> (7, text, optional): Enter your address.
-* **Name**:
-	+ <label>Name</label> (8, text, optional): Enter your name.
+* **Sharing Notes or Restrictions** (`profile_information_sharing_consent`): Optional free-text limits that override defaults — for example, allowing your name in the directory but not your contact details.
+* **May We Share Your Profile Information?** (`sharing_consent`): The master switch. *Yes* lets the organization share what you listed; *No* keeps everything visible to administrators only.
+* **Where May We Share Your Email?** (`email_sharing`): Pick all that apply — Member directory, Event organizers, Newsletter and announcements, or Partner organizations. Leaving it blank means your email stays internal.
+* **Date of Birth** (`date_of_birth`): Confirms age eligibility for programs with minimum ages; it is not shared unless you explicitly permit it.
+* **Email Address** (`email`): The address this consent covers — use one you actually check.
+* **Phone Number** (`phone`): Optional; include it only if you're comfortable with it being on file.
+* **Mailing Address** (`address`): Optional; useful only if the organization ships materials or badges to members.
+* **Full Name** (`name`): Your display name for shared contexts — nickname or formal name, whichever you prefer.
 
-## Tips
-* Make sure to carefully review your selections before submitting the form.
-* You can select multiple email addresses to share your profile information with.
-* The date of birth field should be entered in MM/DD/YYYY format.
-* The email and phone fields should be formatted as per standard email and phone number formats.
+## Before Publishing
+
+* Only ask for details your organization will actually use — every extra collected field is a privacy liability even if the member says Yes.
+* Your privacy promise must match reality: if you publish this form, your data practices (who sees what, how long you keep it) need to line up with the choices it offers, and the form alone does not make you compliant with GDPR, CCPA, or other privacy laws.
+* Tell members how to change their mind — name the channel (email, member portal) and commit to how quickly withdrawals take effect.
+* Store completed forms with their submission date so you can prove which version of the consent a member agreed to, and re-request consent if your sharing practices change.

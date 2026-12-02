@@ -1,85 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: parking_fee_refund_form
+    title: Parking Fee Refund Request Form
     pages:
     - id: 1
-      name: customer_info
-      label: customer_info
-      hint: null
+      name: requester_name
+      label: Full Name
+      hint: Enter your full name as it appears on the parking receipt or permit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: parking_info
-      label: parking_info
-      hint: null
-      type: text
+      name: requester_email
+      label: Email Address
+      hint: Enter the email where the refund decision should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: refund_request
-      label: refund_request
-      hint: null
+      name: requester_phone
+      label: Phone Number
+      hint: Enter a phone number for follow-up questions about your request.
       type: text
       options: []
       required: false
     - id: 4
-      name: confirm
-      label: confirm_refund
-      hint: null
+      name: parking_location
+      label: Parking Location
+      hint: Enter the lot, garage, or address where you parked.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: confirm_refund_date
-      label: confirm_refund_date
-      hint: null
+      name: parking_date
+      label: Parking Date
+      hint: Select the date of the parking session you are requesting a refund for.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: refund_amount
-      label: refund_amount
-      hint: null
-      type: number
+      name: receipt_or_ticket_number
+      label: Receipt or Ticket Number
+      hint: Enter the receipt, ticket, or transaction number if you have it.
+      type: text
       options: []
       required: false
     - id: 7
-      name: refund_method
-      label: refund_method
-      hint: null
+      name: refund_reason
+      label: Reason for Refund
+      hint: Select the reason that best describes why you are requesting a refund.
       type: select_one
       options:
-      - bank transfer
-      - check
-      - credit card
-      required: false
+      - Duplicate or Incorrect Charge
+      - Overpayment or Wrong Rate
+      - Machine or Payment Error
+      - Early Departure or Unused Time
+      - Other
+      required: true
     - id: 8
-      name: refund_address
-      label: refund_address
-      hint: null
+      name: reason_details
+      label: Details
+      hint: Briefly explain the circumstances of the refund request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: submit_refund
-      label: submit_refund
-      hint: null
-      type: text
+      name: refund_amount
+      label: Refund Amount Requested
+      hint: Enter the amount you are requesting back.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: upload_document
-      label: upload_document
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: refund_method
+      label: Preferred Refund Method
+      hint: Select how you would like to receive the refund if approved.
+      type: select_one
+      options:
+      - Original Payment Method
+      - Bank Transfer
+      - Check by Mail
+      - Account Credit
+      required: true
     - id: 11
-      name: upload_additional_document
-      label: upload_additional_document
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: confirmation
+      label: Confirmation
+      hint: Confirm that the information provided is accurate and you are the payer.
+      type: select_one
+      options:
+      - I confirm the information above is accurate and I am authorized to request this refund
+      required: true

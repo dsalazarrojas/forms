@@ -1,67 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: local_experience_house_booking_form
+    title: Local Experience House Booking Form
     pages:
     - id: 1
-      name: guest_details
-      label: Guest Details
-      hint: null
+      name: guest_name
+      label: Guest Full Name
+      hint: As it should appear on the booking
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: stay_dates
-      label: Stay Dates
-      hint: null
-      type: text
+      name: guest_count
+      label: Number of Guests
+      hint: Total including yourself
+      type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: special_requests
-      label: Special Requests
-      hint: null
-      type: text
+      name: check_in_date
+      label: Check-In Date
+      hint: When you plan to arrive
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: booking_status
-      label: Booking Status
-      hint: null
-      type: select_one
-      options:
-      - New Booking
-      - Already Booked
-      - Booking Status
-      required: false
+      name: check_out_date
+      label: Check-Out Date
+      hint: When you plan to depart
+      type: date
+      options: []
+      required: true
     - id: 5
       name: booking_type
-      label: Booking Type
-      hint: null
+      label: Accommodation Type
+      hint: Choose what you want to book
+      type: select_one
+      options:
+      - Entire House
+      - Private Room
+      - Shared Room
+      required: true
+    - id: 6
+      name: local_interests
+      label: Local Experiences of Interest
+      hint: Select all that interest you
       type: select_multiple
       options:
-      - House
-      - Room
-      - Booking Type
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
+      - Cooking Class
+      - Walking Tour
+      - Artisan Workshop
+      - Market Visit
+      - Nature Excursion
       required: false
     - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: special_requests
+      label: Special Requests
+      hint: Dietary needs, accessibility, or other notes
+      type: text
       options: []
       required: false
     - id: 8
-      name: stay_dates_start
-      label: Stay Dates Start
-      hint: null
-      type: date
+      name: email
+      label: Email Address
+      hint: For booking confirmation
+      type: email
+      options: []
+      required: true
+    - id: 9
+      name: phone
+      label: Phone Number
+      hint: For arrival coordination, with country code if needed
+      type: text
       options: []
       required: false

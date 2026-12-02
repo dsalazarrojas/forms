@@ -1,32 +1,36 @@
-# customer_service_appointment_request_form - Help Guide
+# Customer Service Appointment Request — Help Guide
+
 ## Purpose
-This form is used to capture customer service requests, including their appointment preferences and availability. It helps customers communicate their needs to your company's customer service team.
+This form lets customers reserve a dedicated time slot with the customer service team instead of waiting in a general queue. It collects your contact details, the way you want to meet (in person, phone, or video), your preferred date and time, and a short description of the issue so the right specialist is assigned. A coordinator confirms your slot by email or phone within one business day. Use it whenever your question needs more than a quick written reply.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Determine if you would like to schedule an appointment with our customer service team. If yes, select "Yes" from the first dropdown menu.
-2. Select a date for the appointment from the calendar.
-3. Choose a preferred time for the appointment.
-4. Enter your name and phone number so we can contact you.
-5. Describe your service request in detail.
-6. Let us know if you have any preferred hours of operation for the appointment.
-7. If you prefer a specific time, select "Yes" for preferred hours and enter the preferred time.
-8. Enter your email address and any additional message or comments.
-9. Click the submit button to send in your request.
+1. Enter your name and email address; add a phone number if you are easy to reach that way.
+2. Choose whether you want an in-person visit, a phone call, or a video call.
+3. Pick your preferred date and start time, plus a backup window in case the slot is taken.
+4. Select the reason for your appointment and describe briefly what you need help with.
+5. Add an order or account number if one applies, note anything we should prepare for, and submit.
 
 ## Field-by-Field Explanation
 
-* **Customer Service Form**: Select "Yes" if you would like to schedule an appointment with our customer service team, and "No" if you just have a question or need general information.
-* **appointment_date**: Enter the date you would like to schedule the appointment. The calendar will show available dates.
-* **appointment_time**: Choose the time you would like to schedule the appointment.
-* **customer_name**: Enter your name as it appears on your identification or driver's license.
-* **customer_phone**: Enter your phone number so we can contact you.
-* **service_request**: Describe the service you need in as much detail as possible.
-* **available_hours**: If you are available to schedule an appointment outside of regular business hours, select "Yes".
-* **preferred_hours**: If you have a preferred time of day to schedule the appointment, select "Yes" and enter the preferred time.
-* **preferred_time**: If you have a specific time you would like to schedule the appointment, enter it here.
-* **customer_email**: Enter your email address so we can contact you.
-* **customer_message**: Enter any additional comments or messages you would like to include with your request.
-* **service_request_description**: Enter any additional details about your service request.
-* **assigned_tool**: This field is not currently used, so you do not need to enter anything here.
+* **How Scheduling Works** (note): Explains confirmation timing before you begin.
+* **Your Name** (required): The name the appointment is booked under.
+* **Email Address** (required): Where your confirmation goes.
+* **Phone Number** (optional): For fast contact about your slot.
+* **Appointment Type** (required): In-person, phone, or video meeting.
+* **Preferred Date** (required): Your first-choice day.
+* **Preferred Time** (required): Your first-choice start time.
+* **Backup Availability** (optional): Alternatives if your first choice is unavailable.
+* **Reason For Appointment** (required): Routes you to the right specialist.
+* **What Do You Need Help With?** (required): Context so the specialist can prepare.
+* **Order Or Account Number** (optional): For order- or account-related visits.
+* **Additional Notes** (optional): Accessibility needs, documents to bring, or anything else.
+
+## Tips
+* Arrive five minutes early for in-person appointments; for calls, keep your order number handy.
+* If your issue becomes urgent before your slot, contact our main support line rather than waiting.
+
+## Before Publishing
+* Connect this form to a live availability calendar or have staff confirm slots manually before promising times; the form itself does not check real-time availability.
+* Keep the backup-availability options aligned with the hours your team actually staffs, including any evening or Saturday coverage.
+* Do not collect payment card details through this form; billing matters should be resolved through your secure payment portal.
+* State clearly how far in advance customers must request a slot and how late they can reschedule or cancel.

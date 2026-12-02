@@ -1,68 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: material_delivery_validation_form
+    title: Material Delivery Validation Record
     pages:
     - id: 1
-      name: delivery_date
-      label: delivery date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 2
-      name: material_id
-      label: material id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: received_quantity
-      label: received quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: material_condition
-      label: material condition
-      hint: null
+      name: po_number
+      label: Purchase Order Number
+      hint: Ties this record to the original order.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: supplier_name
+      label: Supplier Name
+      hint: Vendor responsible for the shipment.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: delivery_date
+      label: Delivery Date
+      hint: Date the goods physically arrived on site.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: material_id
+      label: Material Or SKU Code
+      hint: Item code or SKU exactly as shown on the packing slip.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: received_by
-      label: received by
-      hint: null
+      name: material_description
+      label: Material Description
+      hint: Short description confirming the right line item was checked.
       type: text
       options: []
       required: false
     - id: 6
-      name: delivered_by
-      label: delivered by
-      hint: null
-      type: text
+      name: ordered_quantity
+      label: Ordered Quantity
+      hint: Quantity the purchase order promised.
+      type: number
       options: []
       required: false
     - id: 7
-      name: verified_by
-      label: verified by
-      hint: null
+      name: received_quantity
+      label: Received Quantity
+      hint: Quantity actually counted at receiving.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: unit_of_measure
+      label: Unit Of Measure
+      hint: Unit used for both the ordered and received quantities.
+      type: select_one
+      options:
+      - Each
+      - Box
+      - Case
+      - Pallet
+      - Kilograms
+      - Pounds
+      - Liters
+      - Gallons
+      required: false
+    - id: 9
+      name: condition_on_arrival
+      label: Condition On Arrival
+      hint: State of packaging and product before put-away.
+      type: select_one
+      options:
+      - Undamaged and sealed
+      - Packaging damaged, product intact
+      - Product damaged
+      - Cannot assess yet
+      required: true
+    - id: 10
+      name: discrepancies_found
+      label: Discrepancies Found
+      hint: Any mismatch between the packing slip, the PO, and what arrived.
+      type: select_multiple
+      options:
+      - None
+      - Quantity short
+      - Over shipment
+      - Wrong item
+      - Damaged goods
+      - Missing paperwork
+      required: false
+    - id: 11
+      name: received_by
+      label: Received By
+      hint: Team member who counted the delivery.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: delivered_by
+      label: Delivered By
+      hint: Driver or carrier name on the delivery paperwork.
       type: text
       options: []
       required: false
-    - id: 8
-      name: notes
-      label: notes
-      hint: null
-      type: note
+    - id: 13
+      name: verified_by
+      label: Verified By
+      hint: Supervisor or second checker who confirmed the count.
+      type: text
       options: []
       required: false
-    - id: 9
-      name: email
-      label: email
-      hint: null
+    - id: 14
+      name: reporter_email
+      label: Reporter Email
+      hint: Email of the person submitting this record, for follow-up questions.
       type: email
+      options: []
+      required: false
+    - id: 15
+      name: notes
+      label: Notes
+      hint: Seal numbers, temperature readings, photo file references, or other evidence details.
+      type: note
       options: []
       required: false

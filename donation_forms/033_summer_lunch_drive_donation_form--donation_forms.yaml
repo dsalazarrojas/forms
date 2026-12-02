@@ -17,112 +17,112 @@ inputSchema:
     - id: 1
       name: summer_lunch_program
       label: Summer Lunch Program
-      hint: null
+      hint: Name of the Summer Lunch Drive program or meal site your donation should support.
       type: text
       options: []
       required: true
     - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Your Name
+      hint: Your full name so we can acknowledge your donation.
       type: text
       options: []
       required: false
     - id: 3
       name: organization
       label: Organization
-      hint: null
+      hint: If you are donating on behalf of an organization or business, enter its name.
       type: text
       options: []
       required: true
     - id: 4
       name: amount_donated
-      label: Amount Donated
-      hint: null
+      label: Donation Amount
+      hint: Enter the amount you are donating, for example 25 or 50.00.
       type: text
       options: []
       required: true
     - id: 5
       name: donation_frequency
       label: Donation Frequency
-      hint: null
+      hint: Tell us whether this is a one-time gift or a recurring donation (for example, monthly).
       type: text
       options: []
       required: false
     - id: 6
       name: donation_date
       label: Donation Date
-      hint: null
+      hint: The date the donation was made or is scheduled for.
       type: date
       options: []
       required: true
     - id: 7
       name: donation_time
       label: Donation Time
-      hint: null
+      hint: If you are dropping off a gift in person, the time you plan to arrive.
       type: time
       options: []
       required: false
     - id: 8
       name: comments
       label: Comments
-      hint: null
+      hint: Anything else you would like us to know about your donation.
       type: text
       options: []
       required: false
     - id: 9
       name: email
       label: Email
-      hint: null
+      hint: Where we can send your donation receipt and any follow-up questions.
       type: email
       options: []
       required: false
     - id: 10
       name: phone
       label: Phone
-      hint: null
+      hint: A phone number where we can reach you if we have questions about your gift.
       type: text
       options: []
       required: false
     - id: 11
       name: address
       label: Address
-      hint: null
+      hint: Street address for a mailed acknowledgment, if you would like one.
       type: text
       options: []
       required: false
     - id: 12
       name: city
       label: City
-      hint: null
+      hint: Your city.
       type: text
       options: []
       required: false
     - id: 13
       name: state
       label: State
-      hint: null
+      hint: Your state, province, or region.
       type: text
       options: []
       required: false
     - id: 14
       name: zip
-      label: Zip
-      hint: null
+      label: ZIP Code
+      hint: Your ZIP or postal code.
       type: text
       options: []
       required: false
     - id: 15
-      name: comments
-      label: Comments
-      hint: null
+      name: recipient_comments
+      label: Recipient Comments
+      hint: Notes about the person or meal site that should receive credit for this donation.
       type: text
       options: []
       required: false
     - id: 16
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: How you plan to pay. Select all that apply.
       type: select_multiple
       options:
       - Cash
@@ -130,65 +130,65 @@ inputSchema:
       - Credit Card
       required: true
     - id: 17
-      name: comments
+      name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Any other details about your donation that were not covered above.
       type: text
       options: []
       required: false
     - id: 18
       name: name_of_donor
       label: Name of Donor
-      hint: null
+      hint: If someone other than you made the donation, enter their name for the acknowledgment.
       type: text
       options: []
       required: false
     - id: 19
       name: name_of_organization
       label: Name of Organization
-      hint: null
+      hint: The organization this donation should be credited to, if different from the one above.
       type: text
       options: []
       required: false
     - id: 20
       name: name_of_contact
       label: Name of Contact
-      hint: null
+      hint: The contact person at that organization we should follow up with.
       type: text
       options: []
       required: false
     - id: 21
       name: name_of_designate
       label: Name of Designate
-      hint: null
+      hint: The specific person or site you are designating to receive this donation.
       type: text
       options: []
       required: false
     - id: 22
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Phone number for the contact person listed above.
       type: text
       options: []
       required: false
     - id: 23
       name: contact_email
       label: Contact Email
-      hint: null
-      type: text
+      hint: Email address for the contact person listed above.
+      type: email
       options: []
       required: false
     - id: 24
       name: contact_address
       label: Contact Address
-      hint: null
+      hint: Mailing address for the designated recipient.
       type: text
       options: []
       required: false
     - id: 25
-      name: name
-      label: Name
-      hint: null
+      name: acknowledgment_name
+      label: Name for Acknowledgment
+      hint: The name to print on the donation acknowledgment letter or receipt.
       type: text
       options: []
       required: false

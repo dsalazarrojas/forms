@@ -1,47 +1,28 @@
-# daily_schedule_overview - Help Guide
+# Daily Schedule Overview - Help Guide
+
 ## Purpose
-The daily schedule overview form helps managers and team leads to track and organize team members' schedules, meetings, and other activities.
+
+This form lets each team member share their plan for the day in one place. Managers use it to coordinate coverage, spot conflicts, and keep handovers smooth. You will record the date, your tasks and meetings, planned start and end times, and any time away.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Fill out the "Schedule Priority" field with the priority of your tasks (if applicable).
-2. Select whether you have any meetings or appointments scheduled using the "Meetings" field.
-3. Enter any notes or comments you want to share with your team using the "Notes" field.
-4. Provide your email and phone contact information in the "Email" and "Phone" fields (if applicable).
-5. Indicate if you will be taking a time off using the "Time Off" field.
-6. Select whether you will have an early start or late finish using the "Early Start" and "Late Finish" fields (if applicable).
-7. Select whether you will be taking a lunch break using the "Lunch Break" field.
-8. Enter any other schedule details in the "Others" field (if applicable).
-9. Enter any additional comments or notes in the "Comments" field (if applicable).
-10. Fill out any additional contact information in the "Email 2", "Phone 2", "Email 3", "Phone 3", "Email 4", "Phone 4", "Email 5", "Phone 5", "Email 6", "Phone 6", "Email 7", "Phone 7", "Email 8", "Phone 8" fields (if applicable).
+Fill out the form at the start of your workday, or the evening before if your team prefers. List tasks and meetings concretely with times, choose a priority level, and note any time off or adjusted hours. Keep notes brief and actionable so teammates can quickly understand your availability.
 
 ## Field-by-Field Explanation
 
-* **Schedule Priority** (`schedule_priority`, number, optional): Enter the priority of your tasks, where 1 is high and 9 is low.
-* **Meetings** (`schedule_meetings`, select_multiple, optional): Select whether you have any meetings scheduled.
-* **Tasks** (`schedule_tasks`, text, optional): Enter any tasks you need to complete.
-* **Notes** (`schedule_notes`, note, optional): Enter any notes or comments you want to share with your team.
-* **Email** (`schedule_email`, text, optional): Enter your email address.
-* **Phone** (`schedule_phone`, text, optional): Enter your phone number.
-* **Time Off** (`schedule_time_off`, select_one, optional): Indicate if you will be taking a time off.
-* **Early Start** (`schedule_early_start`, select_multiple, optional): Select whether you will have an early start.
-* **Lunch Break** (`schedule_lunch_break`, select_one, optional): Select whether you will be taking a lunch break.
-* **Late Finish** (`schedule_late_finish`, select_one, optional): Select whether you will have a late finish.
-* **Others** (`schedule_others`, note, optional): Enter any other schedule details.
-* **Comments** (`schedule_comments`, text, optional): Enter any additional comments or notes.
-* **Phone 2** (`schedule_phone_2`, text, optional): Enter your phone number 2.
-* **Email 2** (`schedule_email_2`, text, optional): Enter your email address 2.
-* **Phone 3** (`schedule_phone_3`, text, optional): Enter your phone number 3.
-* **Email 3** (`schedule_email_3`, text, optional): Enter your email address 3.
-* **Phone 4** (`schedule_phone_4`, text, optional): Enter your phone number 4.
-* **Email 4** (`schedule_email_4`, text, optional): Enter your email address 4.
-* **Phone 5** (`schedule_phone_5`, text, optional): Enter your phone number 5.
-* **Email 5** (`schedule_email_5`, text, optional): Enter your email address 5.
-* **Phone 6** (`schedule_phone_6`, text, optional): Enter your phone number 6.
-* **Email 6** (`schedule_email_6`, text, optional): Enter your email address 6.
-* **Phone 7** (`schedule_phone_7`, text, optional): Enter your phone number 7.
-* **Email 7** (`schedule_email_7`, text, optional): Enter your email address 7.
-* **Phone 8** (`schedule_phone_8`, text, optional): Enter your phone number 8.
-* **Email 8** (`schedule_email_8`, text, optional): Enter your email address 8.
+* **Schedule Date** (`schedule_date`, date, required): The workday this overview describes.
+* **Employee Name** (`employee_name`, text, required): Your name as it appears in the team roster.
+* **Tasks for Today** (`schedule_tasks`, text, required): The 3–6 most important items you will work on today.
+* **Meetings and Appointments** (`meetings`, text, optional): Each meeting with time and who you are meeting, one per line.
+* **Overall Priority for the Day** (`schedule_priority`, select_one, optional): High for deadline-driven days, Medium for normal workload, Low for light or catch-up days.
+* **Time Off Today** (`schedule_time_off`, select_one, optional): Whether you are away for none, part, or all of the day.
+* **Planned Start Time** (`schedule_start_time`, time, optional): Your expected start time.
+* **Planned End Time** (`schedule_end_time`, time, optional): Your expected end time.
+* **Lunch Break Planned** (`lunch_break`, select_one, optional): Whether you have a lunch break scheduled.
+* **Contact Email** (`schedule_email`, email, optional): Best email to reach you about schedule changes.
+* **Contact Phone** (`schedule_phone`, text, optional): Phone for urgent schedule changes.
+* **Notes** (`schedule_notes`, text, optional): Blockers, dependencies, or handover context.
+
+## Before Publishing
+
+This is an internal coordination tool, not a time-and-attendance or payroll record — connect it to your official timekeeping system if you need auditable hours. Keep entries concise and avoid putting sensitive personal details in the free-text fields. If your team uses a shared calendar, remind submitters that this overview does not replace calendar invites; confirm coverage for time-off entries through your normal approval process.

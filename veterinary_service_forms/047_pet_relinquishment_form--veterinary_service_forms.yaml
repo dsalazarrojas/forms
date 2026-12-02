@@ -6,45 +6,45 @@ inputSchema:
     - id: 1
       name: pet_type
       label: Pet Type
-      hint: null
+      hint: Select the species that best describes this pet.
       type: select_one
       options:
       - cat
       - dog
       - other
-      required: false
+      required: true
     - id: 2
       name: pet_name
       label: Name
       hint: Pet name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: reason_for_relinquishment
       label: Reason For Relinquishment
-      hint: Reason for pet relinquishment
+      hint: Short reason you can no longer keep the pet (for example, moving or cost).
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: owner_name
       label: Owner Name
       hint: Owner name
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: owner_phone
       label: Owner Phone
-      hint: null
+      hint: Enter the best phone number to reach you about this pet.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: email
       label: Email
-      hint: null
+      hint: Enter an email address where we can send confirmation of this surrender.
       type: email
       options: []
       required: false
@@ -58,56 +58,56 @@ inputSchema:
     - id: 8
       name: date_last_seen
       label: Date Last Seen
-      hint: null
+      hint: The last date you or your family cared for the pet.
       type: date
       options: []
       required: false
     - id: 9
       name: date_available
       label: Date Available
-      hint: null
+      hint: The date the pet can be dropped off at the shelter or clinic.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
       name: time_available
       label: Time Available
-      hint: null
+      hint: Preferred time to bring the pet in.
       type: time
       options: []
       required: false
     - id: 11
       name: notes
       label: Notes
-      hint: null
+      hint: Anything else the shelter or clinic should know about this pet.
       type: note
       options: []
       required: false
     - id: 12
       name: reason_for_relinquishment_details
       label: Reason For Relinquishment Details
-      hint: Reason for pet relinquishment details
+      hint: Add any background that will help us place the pet well in a new home.
       type: text
       options: []
       required: false
     - id: 13
       name: medical_conditions
       label: Medical Conditions
-      hint: Medical conditions of pet
+      hint: Current medical problems or injuries the pet has now.
       type: text
       options: []
       required: false
     - id: 14
       name: medical_history
       label: Medical History
-      hint: Medical history of pet
+      hint: Past illnesses, surgeries, or treatments the pet has received to share with our vet team.
       type: text
       options: []
       required: false
     - id: 15
       name: behavior_issues
       label: Behavior Issues
-      hint: Behavior issues of pet
+      hint: Any behavior concerns (such as aggression or fear) the intake team should know.
       type: text
       options: []
       required: false
@@ -120,8 +120,8 @@ inputSchema:
       required: false
     - id: 17
       name: microchip_type
-      label: Microchip Type
-      hint: null
+      label: Is This Pet Microchipped?
+      hint: Select Yes if the pet has an implanted microchip.
       type: select_one
       options:
       - 'yes'
@@ -130,7 +130,7 @@ inputSchema:
     - id: 18
       name: microchip_provider
       label: Microchip Provider
-      hint: Microchip provider
+      hint: The company where the microchip is registered, if you know it.
       type: text
       options: []
       required: false

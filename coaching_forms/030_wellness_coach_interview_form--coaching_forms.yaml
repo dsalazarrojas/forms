@@ -12,89 +12,106 @@
 inputSchema:
   type: object
   properties:
-    title: wellness_coach_interview_form
+    title: Wellness Coaching Client Intake Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: The name your coach should use when speaking with you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: goals_and_objectives
-      label: Goals And Objectives
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Used for session confirmations and follow-up resources.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: wellness_history
-      label: Wellness History
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Only used if you ask for phone reminders or your coach needs to reach you urgently.
       type: text
       options: []
       required: false
     - id: 4
-      name: wellness_coach_referral
-      label: Wellness Coach Referral
-      hint: null
+      name: referral_source
+      label: Who referred you, if anyone?
+      hint: Leave blank if you found us on your own.
       type: text
       options: []
       required: false
     - id: 5
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: primary_goals
+      label: What are your main goals for wellness coaching?
+      hint: For example, better energy, stress management, weight goals, or building an exercise habit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: mental_health_history
-      label: Mental Health History
-      hint: null
+      name: wellness_history
+      label: Have you worked on these goals before?
+      hint: Briefly describe past wellness programs, classes, or coaching and how they went.
       type: text
       options: []
       required: false
     - id: 7
-      name: medical_history_2
-      label: Medical History 2
-      hint: null
+      name: current_medications
+      label: Are you currently taking any medications?
+      hint: List names only if you are comfortable sharing. Your coach may adjust session intensity based on this.
       type: text
       options: []
       required: false
     - id: 8
-      name: medical_history_3
-      label: Medical History 3
-      hint: null
+      name: allergies_and_conditions
+      label: Do you have any allergies or ongoing health conditions?
+      hint: Include anything a coach should know during sessions, such as asthma, diabetes, or food allergies.
       type: text
       options: []
       required: false
     - id: 9
-      name: medical_history_4
-      label: Medical History 4
-      hint: null
+      name: injuries_or_surgeries
+      label: Any recent injuries, surgeries, or physical limitations?
+      hint: Note anything that affects movement, even old injuries that still flare up.
       type: text
       options: []
       required: false
     - id: 10
-      name: health_risk_factors
-      label: Health Risk Factors
-      hint: null
+      name: wellbeing_notes
+      label: Is there anything you would like to share about stress, sleep, or mental well-being?
+      hint: Optional and confidential. Sharing helps your coach plan realistic sessions.
       type: text
       options: []
       required: false
     - id: 11
-      name: wellness_coach_info
-      label: Wellness Coach Info
-      hint: null
+      name: health_risk_factors
+      label: Any other health factors you are concerned about?
+      hint: Family history, lifestyle habits, or environmental factors you want your coach to keep in mind.
       type: text
       options: []
       required: false
     - id: 12
-      name: wellness_coach_experience
-      label: Wellness Coach Experience
-      hint: null
+      name: activity_clearance
+      label: Has a healthcare provider cleared you for physical activity?
+      hint: If you are unsure or have a significant medical condition, we recommend asking your provider before starting.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Yet Asked
+      required: true
+    - id: 13
+      name: emergency_contact
+      label: Emergency Contact Name and Phone
+      hint: Someone we can call during sessions if needed. Format as Name followed by phone number.
       type: text
       options: []
       required: false
+    - id: 14
+      name: coaching_acknowledgment
+      label: Type "I understand" to acknowledge that wellness coaching is not medical care
+      hint: Your coach provides guidance on habits, fitness, and lifestyle. They do not diagnose, treat, or prescribe.
+      type: text
+      options: []
+      required: true

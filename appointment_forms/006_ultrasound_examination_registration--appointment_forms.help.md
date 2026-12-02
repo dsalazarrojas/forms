@@ -1,34 +1,74 @@
-The form is designed for patients, medical staff, or healthcare providers to register an ultrasound examination in a medical setting. It may be used by medical professionals or institutions to document and track patient information, medical history, contact details, examination details, and other relevant data. 
-
-This form can be filled out by anyone, but its primary purpose is to serve as a template for medical professionals. However, it might also be used by patients or individuals as a reference guide or a starting point for gathering personal data for medical appointments. It's not intended to be a comprehensive medical questionnaire but rather a structured format for collecting and organizing specific information.
-
-Please proceed below for the detailed explanation of the form's structure and usage.
-
 # Ultrasound Examination Registration - Help Guide
-## Purpose
 
-The Ultrasound Examination Registration form is designed to streamline and standardize the collection of patient information, medical history, and examination details during an ultrasound examination. It aims to enhance the efficiency and accuracy of the medical process by structuring the data collection process.
+## Purpose
+This form registers a patient for an ultrasound examination so the imaging department can schedule and prepare for the appointment. Patients, or medical staff completing it on a patient's behalf, use it to provide the patient's identifying details, relevant medical history, the type and reason for the exam, and preferred appointment dates. The information captured lets the department book the exam, confirm patient details, and prepare appropriate imaging protocols.
 
 ## How To Complete This Form
+To complete this form, follow the steps below:
 
-To fill out the form, follow these steps:
-
-*   Enter the patient's basic information under "Patient Information."
-*   Provide a brief medical history under "Medical History."
-*   Fill in the contact details for the patient, including their address and any preferred contact method.
-*   Enter the appointment details.
-*   Document the examination details, including the examination date, time, and any relevant notes.
-*   Obtain the patient's consent for the examination.
-*   Select the doctor responsible for the examination from the available options.
+1. Enter the patient's full name, date of birth, and a phone number for appointment communication.
+2. Optionally add an email for reminders and the patient's relevant medical history.
+3. Select the type of ultrasound examination and describe the reason it was requested.
+4. Choose a preferred appointment date and, optionally, a preferred time.
+5. If known, name the referring physician.
+6. Confirm the patient's consent and add any final comments, then submit.
 
 ## Field-by-Field Explanation
 
-*   **Patient Information** (`patient_info`, text, required/optional): This is the section where you can enter the patient's name, date of birth, and any other relevant identifying information.
-*   **Medical History** (`medical_history`, text, required/optional): This section allows you to document the patient's medical history, including any previous medical conditions, allergies, or medications.
-*   **Contact Details** (`contact_details`, text, required/optional): Enter the patient's contact details, such as their name, phone number, and email.
-*   **Contact** (`contact`, email, required/optional): If applicable, enter the patient's email address.
-*   **Appointment Details** (`appointment_details`, text, required/optional): This section is for recording the appointment date, time, and any other relevant details.
-*   **Examination Details** (`examination_details`, text, required/optional): Describe the type of examination, its purpose, and any other relevant notes.
-*   **Consent** (`consent`, note, required/optional): Obtain the patient's consent for the examination by typing a statement indicating they understand and agree to the examination.
-*   **Doctor's Information** (`doctor_info`, text, required/optional): Enter the doctor's name, title, or any other relevant details.
-*   **Doctor** (`doctor_info`, select one, required/optional): Select the doctor responsible for the examination from the available options.
+* **About This Form**:
+	+ (Note type field)
+	+ An introduction explaining the purpose of the registration form.
+* **Patient Full Name**:
+	+ **Label:** Patient Full Name
+	+ (Text type field)
+	+ Enter the patient's full name as it appears on their identification and medical records.
+* **Date of Birth**:
+	+ **Label:** Date of Birth
+	+ (Date type field)
+	+ Enter the patient's date of birth.
+* **Patient Email**:
+	+ **Label:** Patient Email
+	+ (Email type field)
+	+ Optional. Enter the email where appointment reminders and results notifications may be sent.
+* **Patient Phone Number**:
+	+ **Label:** Patient Phone Number
+	+ (Text type field)
+	+ Enter a phone number where the imaging department can reach the patient about the appointment.
+* **Relevant Medical History**:
+	+ **Label:** Relevant Medical History
+	+ (Text type field)
+	+ Optional. Describe any conditions, allergies, or medications the imaging team should know about before the exam.
+* **Ultrasound Examination Type**:
+	+ **Label:** Ultrasound Examination Type
+	+ (Select One type field)
+	+ Select the type of ultrasound being scheduled, such as abdominal, pelvic, obstetric, cardiac, breast, or thyroid.
+* **Reason for Examination**:
+	+ **Label:** Reason for Examination
+	+ (Text type field)
+	+ Describe the reason the ultrasound was requested, as provided by the referring clinician.
+* **Preferred Appointment Date**:
+	+ **Label:** Preferred Appointment Date
+	+ (Date type field)
+	+ Enter your preferred date for the examination.
+* **Preferred Appointment Time**:
+	+ **Label:** Preferred Appointment Time
+	+ (Time type field)
+	+ Optional. Enter your preferred time of day for the appointment.
+* **Referring Physician**:
+	+ **Label:** Referring Physician
+	+ (Text type field)
+	+ Optional. Enter the name of the doctor or clinic that requested the ultrasound.
+* **Patient Consent**:
+	+ **Label:** Patient Consent
+	+ (Select One type field)
+	+ Confirm that the patient understands and agrees to undergo the examination as described by the attending staff.
+* **Additional Comments**:
+	+ **Label:** Additional Comments
+	+ (Text type field)
+	+ Optional. Add any other information the imaging department should know when scheduling.
+
+## Before Publishing
+- This is a scheduling and registration form, not a clinical order or a substitute for a physician's requisition. The imaging department should still confirm the examination is medically authorized and that the "Reason for Examination" matches a valid request before booking.
+- The form collects health-related personal information. Confirm that responses are stored in line with your health data obligations (for example, HIPAA in the United States or your jurisdiction's equivalent) and that patient records are kept confidential.
+- Review the consent question with your compliance team. Recording "Yes, I consent to the examination" here is an acknowledgment captured for scheduling; if your facility requires a separate signed consent form before the exam, keep this registration and that consent document distinct.
+- Update the "Ultrasound Examination Type" options to match the studies your department actually performs. If some exam types require a referral or prior authorization, note that in the introduction so patients know what to bring.

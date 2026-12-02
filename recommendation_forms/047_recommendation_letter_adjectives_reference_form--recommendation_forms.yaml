@@ -6,181 +6,84 @@ inputSchema:
     - id: 1
       name: candidate_name
       label: Candidate Name
-      hint: null
+      hint: Name of the person the recommendation letter describes.
       type: text
       options: []
       required: true
     - id: 2
-      name: candidate_name_hint
-      label: Suggest a name for the candidate
-      hint: null
+      name: candidate_role
+      label: Candidate Role or Position
+      hint: Optional. The role, program, or position the candidate is applying for.
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
       name: evaluator_name
-      label: Evaluator Name
-      hint: null
+      label: Your Name
+      hint: Your name, as the person writing the recommendation.
       type: text
       options: []
       required: true
     - id: 4
       name: evaluator_position
-      label: Evaluator Position
-      hint: null
+      label: Your Position or Title
+      hint: Your title and organization, for example "Director of Engineering, Acme Corp."
       type: text
       options: []
       required: true
     - id: 5
+      name: evaluator_relationship
+      label: Relationship to the Candidate
+      hint: Optional. How you know the candidate, such as supervisor, professor, or colleague.
+      type: text
+      options: []
+      required: false
+    - id: 6
       name: letter_date
       label: Letter Date
-      hint: null
+      hint: The date this reference information is being provided.
       type: date
       options: []
       required: true
-    - id: 6
-      name: evaluation_score
-      label: Evaluation Score
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 7
-      name: evaluation_comments
-      label: Evaluation Comments
-      hint: null
-      type: text
-      options: []
+      name: descriptive_adjectives
+      label: Adjectives That Describe the Candidate
+      hint: Select the qualities that best describe the candidate from your experience with them.
+      type: select_multiple
+      options:
+      - Reliable
+      - Hardworking
+      - Creative
+      - Collaborative
+      - Detail-Oriented
+      - Communicative
+      - Proactive
+      - Adaptable
+      - Honest
+      - Organized
+      - Leadership Qualities
+      - Other
       required: true
     - id: 8
-      name: recommendation_letter
-      label: Recommendation Letter
-      hint: null
+      name: key_strengths
+      label: Key Strengths
+      hint: Optional. The candidate's strongest qualities, in your own words, to highlight in the letter.
       type: text
       options: []
       required: false
     - id: 9
-      name: evaluator_signature
-      label: Evaluator Signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 11
-      name: evaluator_department
-      label: Evaluator Department
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Anything else that helps the letter writer, such as examples of the candidate's work.
       type: text
       options: []
       required: false
-    - id: 12
-      name: evaluation_scale
-      label: Evaluation Scale
-      hint: null
+    - id: 10
+      name: consent
+      label: Consent to Use This Information
+      hint: Whether the information you provide may be used in the recommendation letter for the candidate.
       type: select_one
       options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: true
-    - id: 13
-      name: evaluation_score_hint
-      label: Evaluation Score Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: evaluation_comments_hint
-      label: Evaluation Comments Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: evaluator_name_hint
-      label: Evaluator Name Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: evaluator_position_hint
-      label: Evaluator Position Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: letter_date_hint
-      label: Letter Date Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: evaluation_scale_hint
-      label: Evaluation Scale Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: evaluation_score_hint
-      label: Evaluation Score Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: evaluation_comments_hint
-      label: Evaluation Comments Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: evaluator_department_hint
-      label: Evaluator Department Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: recommendation_letter_hint
-      label: Recommendation Letter Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: date_hint
-      label: Date Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: evaluator_signature_hint
-      label: Evaluator Signature Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit_button
-      label: Submit
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
+      - 'Yes, I Consent'
       - 'No'
       required: true

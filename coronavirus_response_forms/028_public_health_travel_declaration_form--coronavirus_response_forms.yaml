@@ -1,99 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: public_health_travel_declaration_form
+    title: Public Health Travel Declaration Form
     pages:
     - id: 1
-      name: travel_history
-      label: travel_history
-      hint: null
-      type: number
+      name: full_name
+      label: Full Name
+      hint: Your full name, as shown on your travel documents.
+      type: text
       options: []
       required: true
     - id: 2
-      name: travel_details
-      label: travel_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: contact_info
-      label: contact_info
-      hint: null
+      name: email
+      label: Email
+      hint: Where public health staff can reach you if needed.
       type: email
       options: []
       required: true
+    - id: 3
+      name: phone
+      label: Phone
+      hint: A phone number for contact tracing follow-up.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: medical_info
-      label: medical_info
-      hint: null
+      name: international_travel
+      label: Did You Travel Internationally
+      hint: Whether your recent trip included travel outside the country.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 5
+      name: travel_origin
+      label: Countries or Cities Visited
+      hint: List the places you visited, most recent first.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: travel_date
+      label: Date of Return or Arrival
+      hint: The date you arrived back from your trip.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: travel_type
+      label: Mode of Travel
+      hint: How you traveled, for example by air, land, or sea. Select all that apply.
+      type: select_multiple
+      options:
+      - Air
+      - Land
+      - Sea
+      required: true
+    - id: 8
+      name: recent_symptoms
+      label: Are You Experiencing Symptoms
+      hint: Whether you currently have symptoms such as fever, cough, or shortness of breath.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: symptoms_description
+      label: Describe Your Symptoms
+      hint: Optional — list the symptoms and when they started.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: medical_attention
+      label: Have You Sought Medical Attention
+      hint: Whether you have visited a health care provider about your symptoms.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 5
-      name: medical_attention
-      label: medical_attention
-      hint: null
+    - id: 11
+      name: medical_attention_date
+      label: Date of Medical Visit
+      hint: The date you were seen by a health care provider, if you were.
       type: date
       options: []
       required: false
-    - id: 6
-      name: medical_symptoms
-      label: medical_symptoms
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: travel_documents
-      label: travel_documents
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: contact_trace
-      label: contact_trace
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: travel_history_notes
-      label: travel_history_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: travel_details_notes
-      label: travel_details_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: travel_documents_notes
-      label: travel_documents_notes
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 12
-      name: medical_info_notes
-      label: medical_info_notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: close_contact
+      label: Close Contact With a Confirmed Case
+      hint: Whether you have been in close contact with someone who tested positive for a contagious illness.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: travel_risk_assessment
-      label: travel_risk_assessment
-      hint: null
-      type: select_multiple
+      name: risk_assessment
+      label: Exposure Risk
+      hint: Set by public health staff based on this declaration and any guidance in force.
+      type: select_one
       options:
       - Low
       - Moderate
@@ -101,91 +110,9 @@ inputSchema:
       - Critical
       required: false
     - id: 14
-      name: travel_risk_assessment_notes
-      label: travel_risk_assessment_notes
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Any other information relevant to your declaration.
       type: text
-      options: []
-      required: false
-    - id: 15
-      name: travel_history_id
-      label: travel_history_id
-      hint: null
-      type: select_one
-      options:
-      - Domestic
-      - International
-      required: false
-    - id: 16
-      name: travel_history_type
-      label: travel_history_type
-      hint: null
-      type: select_multiple
-      options:
-      - Air
-      - Land
-      - Sea
-      required: false
-    - id: 17
-      name: contact_info_notes
-      label: contact_info_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: contact_trace_notes
-      label: contact_trace_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: travel_risk_assessment_notes
-      label: travel_risk_assessment_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: medical_history_notes
-      label: medical_history_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: other_travel_history
-      label: other_travel_history
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: other_travel_details
-      label: other_travel_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: travel_restrictions
-      label: travel_restrictions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submit_travel_form
-      label: submit_travel_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit_travel_form_notes
-      label: submit_travel_form_notes
-      hint: null
-      type: note
       options: []
       required: false

@@ -1,190 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: user-profile-settings-survey
+    title: User Profile Settings Satisfaction Survey
     pages:
     - id: 1
-      name: user_profile_settings
-      label: user-profile-settings
-      hint: null
-      type: note
+      name: user_email
+      label: Email (Optional)
+      hint: Only add your email if you are open to a follow-up about your feedback.
+      type: email
       options: []
       required: false
     - id: 2
-      name: user_preferences
-      label: user-preferences
-      hint: null
-      type: select_multiple
-      options:
-      - User Preference 1
-      - User Preference 2
-      - User Preference 3
-      required: false
-    - id: 3
-      name: user_settings
-      label: user-settings
-      hint: null
-      type: select_one
-      options:
-      - Setting 1
-      - Setting 2
-      - Setting 3
-      required: false
-    - id: 4
-      name: user_experience
-      label: user-experience
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: user_feedback
-      label: user-feedback
-      hint: null
+      name: product_name
+      label: Product or Service
+      hint: Name of the product whose profile and settings you are reviewing.
       type: text
       options: []
       required: false
+    - id: 3
+      name: usage_duration
+      label: How Long Have You Used It?
+      hint: Select how long you have been using the product or service.
+      type: select_one
+      options:
+      - Less than a month
+      - 1-6 months
+      - 6-12 months
+      - Over a year
+      required: true
+    - id: 4
+      name: finding_settings_ease
+      label: Finding the Right Setting
+      hint: How easy was it to locate the profile and settings options you needed?
+      type: select_one
+      options:
+      - Very Difficult
+      - Difficult
+      - Neutral
+      - Easy
+      - Very Easy
+      required: true
+    - id: 5
+      name: profile_update_ease
+      label: Updating Your Profile
+      hint: How easy was it to update your personal details (name, photo, contact info)?
+      type: select_one
+      options:
+      - Very Difficult
+      - Difficult
+      - Neutral
+      - Easy
+      - Very Easy
+      required: true
     - id: 6
-      name: platform_functionality
-      label: platform-functionality
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: settings_completeness
+      label: Settings Completeness
+      hint: Did the available settings cover what you expected to be able to control?
+      type: select_one
+      options:
+      - Missing key options
+      - Slightly incomplete
+      - Sufficient
+      - Comprehensive
+      required: true
     - id: 7
-      name: user_profile_settings_survey_description
-      label: user-profile-settings-survey-description
-      hint: null
+      name: missing_setting
+      label: Missing Setting (Optional)
+      hint: Is there a setting you expected but could not find? Describe it here.
       type: text
       options: []
       required: false
     - id: 8
-      name: user_profile_settings_survey_category
-      label: user-profile-settings-survey-category
-      hint: null
-      type: text
-      options: []
+      name: notification_channels
+      label: Notification Channels You Use
+      hint: Select all the ways you receive notifications from the product.
+      type: select_multiple
+      options:
+      - Email
+      - Push notifications
+      - SMS
+      - In-app messages
+      - None
       required: false
     - id: 9
-      name: form_id
-      label: form-id
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: help_clarity
+      label: Help and Explanations
+      hint: Were the help links and explanations near each setting clear enough to understand?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 10
-      name: assigned_tool
-      label: assigned-tool
-      hint: null
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: How satisfied are you overall with the profile and settings experience? 1 is very dissatisfied, 5 is very satisfied.
       type: select_one
       options:
-      - chatjimmy
-      - Other
-      required: false
+      - 1 - Very Dissatisfied
+      - 2 - Dissatisfied
+      - 3 - Neutral
+      - 4 - Satisfied
+      - 5 - Very Satisfied
+      required: true
     - id: 11
-      name: category
-      label: category
-      hint: null
+      name: recommendation
+      label: Would You Recommend Us?
+      hint: Based on your overall experience, how likely are you to recommend the product?
       type: select_one
       options:
-      - Customer Satisfaction Evaluation Forms
-      - Other
-      required: false
+      - Definitely not
+      - Probably not
+      - Not sure
+      - Probably yes
+      - Definitely yes
+      required: true
     - id: 12
-      name: output_file
-      label: output-file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: output_path
-      label: output-path
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: title
-      label: title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: form_id
-      label: form-id-1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_id_2
-      label: form-id-2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: form_id_3
-      label: form-id-3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: form_id_4
-      label: form-id-4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: form_id_5
-      label: form-id-5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: form_id_6
-      label: form-id-6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: form_id_7
-      label: form-id-7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_id_8
-      label: form-id-8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_id_9
-      label: form-id-9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_id_10
-      label: form-id-10
-      hint: null
+      name: suggestions
+      label: Suggestions
+      hint: Share anything else that would improve the profile or settings experience.
       type: text
       options: []
       required: false

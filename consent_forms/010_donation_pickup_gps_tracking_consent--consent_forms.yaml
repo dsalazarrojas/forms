@@ -1,123 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: donation_pickup_gps_tracking_consent
+    title: Donation Pickup GPS Tracking Consent
     pages:
     - id: 1
-      name: donation_pickup_gps_tracking_consent_page
-      label: Donor
-      hint: null
+      name: donor_confirmation
+      label: Are you the donor requesting this pickup?
+      hint: If you are not the donor, please contact the charity office instead of completing this form.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: The donor's first name, as given when the pickup was arranged.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: last_name
       label: Last Name
-      hint: null
+      hint: The donor's last name, so drivers can confirm they are at the right stop.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: street_number
-      label: Street Number
-      hint: null
+      label: Street Address
+      hint: Street number and name where the donation will be collected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: unit_number
-      label: Unit Number
-      hint: null
+      label: Apartment or Unit Number
+      hint: Include only if your address has one.
       type: text
       options: []
       required: false
     - id: 6
       name: email
       label: Email
-      hint: null
+      hint: Your pickup confirmation and, if requested, the live tracking link are sent here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: phone
       label: Phone
-      hint: null
+      hint: Day-of-pickup contact number in case the driver needs directions or access.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: zip
-      label: Zip
-      hint: null
+      label: ZIP Code
+      hint: Helps dispatch assign the nearest collection route.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: pickup_address
-      label: Pickup Address
-      hint: null
+      name: pickup_instructions
+      label: Access Instructions
+      hint: Gate codes, parking notes, or where items will be waiting (porch, garage, lobby).
       type: text
       options: []
       required: false
     - id: 10
       name: pickup_date
-      label: Pickup Date
-      hint: null
+      label: Preferred Pickup Date
+      hint: The day you would like your items collected.
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
       name: pickup_time
-      label: Pickup Time
-      hint: null
+      label: Preferred Pickup Time
+      hint: Approximate time that works best. The final window is confirmed by email.
       type: time
       options: []
       required: false
     - id: 12
-      name: pickup_location
-      label: Pickup Location
-      hint: null
+      name: item_description
+      label: Items to Be Collected
+      hint: List furniture, boxes, and bags with approximate counts so the right vehicle is sent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: reason
-      label: Reason for pickup
-      hint: null
+      name: reason_for_donating
+      label: Reason for Donating
+      hint: Optional. Some donors dedicate a gift in memory or honor of someone.
       type: text
       options: []
       required: false
     - id: 14
-      name: donor_info
-      label: Donor Information
-      hint: null
+      name: donation_notes
+      label: Additional Donation Details
+      hint: Anything else the collection team should know about the items or location.
       type: text
       options: []
       required: false
     - id: 15
-      name: consent
-      label: Consent to GPS tracking
-      hint: null
+      name: gps_tracking_consent
+      label: Do you consent to GPS tracking of the pickup vehicle on its route to and from your address?
+      hint: Tracking covers the vehicle route only and is used to give you accurate arrival times.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 16
-      name: tracking_data
-      label: GPS Data
-      hint: null
+      name: tracking_link_opt_in
+      label: Would you like a live tracking link on pickup day?
+      hint: We email or text a map link showing the truck's approach. You can decline and still get pickups.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true

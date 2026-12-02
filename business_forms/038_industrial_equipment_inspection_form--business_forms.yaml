@@ -1,145 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_equipment_inspection_form
+    title: Industrial Equipment Inspection Form
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
+      name: equipment_id
+      label: Equipment ID
+      hint: Enter the asset tag or ID number for the equipment
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: equipment_id
-      label: equipment_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
       name: equipment_type
-      label: equipment_type
-      hint: null
+      label: Equipment Type
+      hint: Select the type of equipment being inspected
       type: select_one
       options:
-      - Equipment A
-      - Equipment B
-      - Equipment C
-      required: false
-    - id: 4
+      - Forklift
+      - Conveyor System
+      - Press or Stamping Machine
+      - Compressor
+      - Generator
+      - Other
+      required: true
+    - id: 3
       name: inspection_date
-      label: inspection_date
-      hint: null
+      label: Inspection Date
+      hint: Date the inspection was performed
       type: date
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: inspection_time
-      label: inspection_time
-      hint: null
+      label: Inspection Time
+      hint: Time the inspection started
       type: time
       options: []
       required: false
-    - id: 6
+    - id: 5
       name: inspector_name
-      label: inspector_name
-      hint: null
+      label: Inspector Name
+      hint: Full name of the person who performed the inspection
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: location
+      label: Equipment Location
+      hint: Building, line, or area where the equipment is located
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: overall_condition
+      label: Overall Condition
+      hint: Select the overall condition found during inspection
+      type: select_one
+      options:
+      - Pass - No Issues Found
+      - Pass with Minor Issues
+      - Fail - Corrective Action Required
+      - Out of Service
+      required: true
+    - id: 8
+      name: defects_found
+      label: Defects or Issues Found
+      hint: Describe any defects, wear, leaks, or safety concerns observed
       type: text
       options: []
       required: false
-    - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 9
-      name: phone
-      label: phone
-      hint: null
+      name: corrective_action
+      label: Corrective Action Required
+      hint: What needs to be done before the equipment is returned to service?
       type: text
       options: []
       required: false
     - id: 10
-      name: category
-      label: category
-      hint: null
-      type: select_multiple
-      options:
-      - Business Forms
-      - Other Forms
+      name: inspector_email
+      label: Inspector Email
+      hint: Email for follow-up about this inspection
+      type: email
+      options: []
       required: false
     - id: 11
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chatjimmy2
-      required: false
-    - id: 12
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: assigned_user
-      label: assigned_user
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: created_by
-      label: created_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: updated_by
-      label: updated_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: created_at
-      label: created_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: updated_at
-      label: updated_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: deleted_by
-      label: deleted_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: deleted_at
-      label: deleted_at
-      hint: null
+      name: next_inspection_date
+      label: Next Inspection Due
+      hint: When should this equipment next be inspected?
       type: date
       options: []
       required: false

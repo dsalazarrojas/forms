@@ -5,73 +5,99 @@ inputSchema:
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: Introduction
+      hint: This quiz checks your understanding of Z-scores in statistics. Answer each question and review your answers before submitting.
       type: note
       options: []
       required: false
     - id: 2
       name: z_score_definition
-      label: what_is_a_z_score
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: standard_normal_distribution
-      label: standard_normal_distribution
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: z_score_calculator
-      label: calculate_the_z_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: z_score_example
-      label: z_score_example
-      hint: null
+      label: What does a Z-score measure?
+      hint: Choose the statement that best describes what a Z-score tells you.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - How many standard deviations a value is from the mean
+      - The average of a data set
+      - The range of a data set
+      - The most common value in a data set
+      required: true
+    - id: 3
+      name: standard_normal_distribution
+      label: What is the mean and standard deviation of a standard normal distribution?
+      hint: A standard normal distribution has specific values for its mean and standard deviation.
+      type: select_one
+      options:
+      - Mean 0, standard deviation 1
+      - Mean 1, standard deviation 0
+      - Mean 100, standard deviation 15
+      - Mean 0, standard deviation 100
+      required: true
+    - id: 4
+      name: z_score_calculator
+      label: What is the Z-score of a value of 85 when the mean is 70 and the standard deviation is 5?
+      hint: Use the formula Z = (value - mean) / standard deviation. Enter a single number.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: z_score_example
+      label: If a value is below the mean, what sign will its Z-score have?
+      hint: Think about whether subtracting a larger mean from a smaller value gives a positive or negative result.
+      type: select_one
+      options:
+      - Negative
+      - Positive
+      - Zero
+      - It depends on the sample size
+      required: true
     - id: 6
       name: z_score_concept
-      label: z_score_concept
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: What does a Z-score of 0 indicate?
+      hint: Consider what value produces a numerator of zero in the Z-score formula.
+      type: select_one
+      options:
+      - The value equals the mean
+      - The value is one standard deviation above the mean
+      - The value is one standard deviation below the mean
+      - The value is the median of the data set
+      required: true
     - id: 7
       name: z_score_formula
-      label: z_score_formula
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Which formula correctly calculates a Z-score?
+      hint: Select the standard formula using the value, the mean, and the standard deviation.
+      type: select_one
+      options:
+      - Z = (X - μ) / σ
+      - Z = (μ - X) / σ
+      - Z = (X + μ) / σ
+      - Z = σ / (X - μ)
+      required: true
     - id: 8
       name: z_score_normal_distribution
-      label: normal_distribution
-      hint: null
-      type: date
-      options: []
-      required: false
+      label: What does a Z-score tell you about where a value sits in a normal distribution?
+      hint: Choose the statement about the value's position relative to the distribution.
+      type: select_one
+      options:
+      - Its position relative to the mean in units of standard deviation
+      - Its exact position in the middle of the data
+      - The percentage of data below the median
+      - The difference between the highest and lowest values
+      required: true
     - id: 9
       name: z_score_normal_distribution_formula
-      label: z_score_formula
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: If a value equals the mean, what is its Z-score?
+      hint: Substitute the value equal to the mean into the formula Z = (X - μ) / σ.
+      type: select_one
+      options:
+      - '0'
+      - '1'
+      - '-1'
+      - Cannot be determined
+      required: true
     - id: 10
       name: review
-      label: review
-      hint: null
+      label: Review
+      hint: Check your answers once more before submitting the quiz. Your instructor or study group may discuss the results.
       type: note
       options: []
       required: false

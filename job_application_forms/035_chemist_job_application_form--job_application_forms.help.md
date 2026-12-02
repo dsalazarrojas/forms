@@ -1,7 +1,7 @@
 # Chemist Job Application Form - Help Guide
 ## Purpose
 
-The Chemist Job Application Form is a collection of fields that helps us get to know you better as a potential candidate for a chemist position. This form is designed to gather information about your background, qualifications, and experience in chemistry. By providing accurate and honest answers, you will help us evaluate your suitability for the position and make the hiring process smoother and more efficient.
+Use this form to apply for a chemist position at our organization. It collects your contact details, education and graduation history, laboratory and instrumentation skills, certifications, and work authorization status, along with consent to a background check and drug screening if you advance. Hiring managers review your answers to match you against the position's technical requirements. Submit only after confirming every required field with accurate information.
 
 ## How To Complete This Form
 
@@ -14,10 +14,10 @@ To complete this form, please follow these steps:
 
 ## Field-by-Field Explanation
 
-### 1. First Name (<name>): 
+### 1. First Name:
 * **First Name** (text, Required): Please enter your first name.
 
-### 2. Last Name (<name>): 
+### 2. Last Name:
 * **Last Name** (text, Required): Please enter your last name.
 
 ### 3. Email Address 
@@ -135,3 +135,11 @@ To complete this form, please follow these steps:
 * **Applicant Signature** (select_one, Required): Please select "Yes, I certify" to confirm all information is true and accurate.
 
 Please review each field carefully and ensure that you have answered all required fields before submitting the form. If you have any questions or concerns, please do not hesitate to reach out to the hiring team.
+
+## Before Publishing
+
+- Confirm which chemist credentials matter for the role (degree level, lab-safety certifications such as HAZWOPER, state licensure where required) and make sure the form's required fields match them before you go live.
+- The applicant signature is a self-attestation, not a legally binding signature. If the position requires a signed offer letter or regulatory paperwork, collect that through your e-signature or contract tooling.
+- Only ask about background checks and drug screening if your jurisdiction allows them and the role requires them, and obtain separate, compliant consent before running any checks.
+- Work authorization questions must comply with local hiring law — do not use this form as a substitute for the legally required employment eligibility verification process.
+- Store applicant information securely and delete it after the retention period your privacy policy requires; this form does not transmit or encrypt data on its own.

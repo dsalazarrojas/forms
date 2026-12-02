@@ -1,29 +1,29 @@
-# School Booking Form - Help Guide
+# School Appointment Booking Form - Help Guide
+
 ## Purpose
-This form is used to schedule appointments or meetings at a school. It collects information from the user to confirm or request a meeting with a specific resource such as a teacher, staff member, or facility.
+This form lets parents, guardians, and students request an appointment with a teacher, counselor, administrator, or school facility. It is used by the requester to propose a date, time, and purpose, and by school staff to review and confirm the booking. The form collects contact details and the reason for the visit to help the school prepare for the meeting.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
-
-1. Enter your name in the "Name" field. This is the name of the person requesting the booking.
-2. Enter your email address in the "Email" field. This is the email address of the person requesting the booking.
-3. Enter your phone number in the "Phone" field. This is the phone number of the person requesting the booking.
-4. Select a date for the booking in the "Date" field. Please use the date in the format `YYYY-MM-DD`.
-5. Select a time for the booking in the "Time" field. Please use the 24-hour format `HH:MM`.
-6. Enter the duration of the booking in the "Duration" field. This is the length of time required for the meeting or event.
-7. Select the resource you wish to book (e.g., teacher, staff member, or facility). This field is used to select the person or facility you want to meet with.
-8. If necessary, enter a message to provide additional information about the booking. This is optional.
-9. Review the "Terms and Conditions" field. This is a note for the user to review any relevant policies or agreements.
-10. Confirm your booking selection by selecting the relevant options in the "Confirm" field. This is optional but recommended.
+1. Enter your full name, email address, and optional phone number, plus the student's name if relevant.
+2. Select your preferred date and time, estimate how long you will need, and choose who or what you would like to meet.
+3. Describe the purpose of your visit, name a specific person or room if you have one in mind, and confirm the acknowledgement to submit.
 
 ## Field-by-Field Explanation
-* **Name** (`form_data_name`, text, required): Enter your name as the person requesting the booking.
-* **Email** (`form_data_email`, email, required): Enter your email address so that the resource can contact you.
-* **Phone** (`form_data_phone`, text, required): Enter your phone number so that the resource can contact you.
-* **Date** (`form_data_date`, date, required): Select a date for the booking in the format `YYYY-MM-DD`.
-* **Time** (`form_data_time`, time, required): Select a time for the booking in the 24-hour format `HH:MM`.
-* **Duration** (`form_data_duration`, number, required): Enter the length of time needed for the meeting or event.
-* **Resource** (`form_data_resource`, select_one, required): Select the person or facility you wish to book with.
-* **Message** (`form_data_message`, text, optional): If needed, enter additional information about the booking.
-* **Terms and Conditions** (`form_data_terms`, note, optional): Review the terms and conditions of the booking.
-* **Confirm** (`form_data_confirm`, select_multiple, optional): Confirm your booking by selecting the relevant options.
+* **Your Name** (`requester_name`, text, required): Your full name as the person requesting the appointment.
+* **Email Address** (`requester_email`, email, required): Where the school can send booking confirmation.
+* **Phone Number** (`requester_phone`, text, optional): An additional number where you can be reached.
+* **Student Name** (`student_name`, text, optional): The student the appointment relates to, if applicable.
+* **Requested Date** (`booking_date`, date, required): Your preferred date for the appointment.
+* **Requested Time** (`booking_time`, time, required): Your preferred time for the appointment.
+* **Estimated Duration** (`duration`, number, optional): How long you expect to need, in minutes (for example 30).
+* **Who or What Would You Like to Meet?** (`resource_type`, select_one, required): Whether you are booking a teacher, counselor, administrator, facility, or other resource.
+* **Specific Person or Resource** (`resource_name`, text, optional): The name of the teacher, counselor, or room if known.
+* **Purpose of Visit** (`purpose`, text, required): A brief description of what you would like to discuss.
+* **Acknowledgement** (`acknowledgement`, select_one, required): Confirm you understand bookings depend on availability and require confirmation.
+
+## Before Publishing
+This is a request form — submission does not guarantee a booking, and staff should confirm availability before the requester is told the appointment is set. Update the resource options to match the roles and facilities your school actually offers for booking, and publish expected response times and any visitor policies alongside the form. Store contact and student information securely and retain it only as long as your scheduling process requires.
+
+## Tips
+* Requesting a time at least a few days in advance makes it easier for staff to accommodate you.
+* Include the student's year or class in the purpose field if it helps staff direct your request.

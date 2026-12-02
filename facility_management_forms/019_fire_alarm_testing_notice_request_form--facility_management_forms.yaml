@@ -1,241 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: fire_alarm_testing_notice_request_form
+    title: Fire Alarm Testing Notice Request Form
     pages:
     - id: 1
-      name: requester_details
-      label: Requester Details
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name.
       type: text
       options: []
       required: true
     - id: 2
-      name: property_address
-      label: Property Address
-      hint: null
+      name: requester_company
+      label: Requester Company
+      hint: The property or facility you are requesting testing on behalf of.
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
-      name: preferred_testing_dates
-      label: Preferred Testing Dates
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
+      name: requester_email
+      label: Requester Email
+      hint: Where we will send the testing confirmation and any scheduling updates.
+      type: email
+      options: []
       required: true
     - id: 4
-      name: test_type
-      label: Test Type
-      hint: null
-      type: select_one
-      options:
-      - Smoke
-      - Fire
-      - Both
-      required: true
+      name: requester_phone
+      label: Requester Phone
+      hint: The best number to reach you on the day of testing.
+      type: text
+      options: []
+      required: false
     - id: 5
-      name: test_frequency
-      label: Test Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Monthly
+      name: property_address
+      label: Property Address
+      hint: Full street address of the building where the fire alarm system is installed.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: testing_schedule
-      label: Testing Schedule
-      hint: null
-      type: date
+      name: system_type
+      label: Fire Alarm System Type
+      hint: e.g., addressable, conventional, or wireless - check the panel if you are unsure.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: system_location
+      label: Fire Alarm System Location
+      hint: Where the alarm panel and devices are located, such as a floor or wing of the building.
+      type: text
       options: []
       required: true
-    - id: 7
-      name: testing_duration
-      label: Testing Duration
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 8
-      name: testing_frequency
-      label: Testing Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: fire_alarm_system_description
-      label: Fire Alarm System Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: fire_alarm_system_type
-      label: Fire Alarm System Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: fire_alarm_system_location
-      label: Fire Alarm System Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: fire_alarm_system_status
-      label: Fire Alarm System Status
-      hint: null
+      name: test_type
+      label: Test Type
+      hint: Select which components need to be tested.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Smoke Detector Test
+      - Fire Alarm Test
+      - Both
       required: true
-    - id: 13
-      name: fire_alarm_testing_frequency
-      label: Fire Alarm Testing Frequency
-      hint: null
-      type: select_multiple
+    - id: 9
+      name: testing_frequency
+      label: Testing Frequency
+      hint: How often you want this testing repeated, if this is a recurring request.
+      type: select_one
       options:
-      - Daily
-      - Weekly
+      - One-Time
       - Monthly
+      - Quarterly
+      - Annually
       required: true
-    - id: 14
-      name: fire_alarm_testing_schedule
-      label: Fire Alarm Testing Schedule
-      hint: null
+    - id: 10
+      name: preferred_testing_date
+      label: Preferred Testing Date
+      hint: Pick the date you would like the test scheduled.
       type: date
       options: []
       required: true
-    - id: 15
-      name: fire_alarm_testing_duration
-      label: Fire Alarm Testing Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: fire_alarm_testing_frequency
-      label: Fire Alarm Testing Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: testing_location
-      label: Testing Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: testing_note
-      label: Testing Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: fire_alarm_testing_date
-      label: Fire Alarm Testing Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 20
-      name: fire_alarm_testing_time
-      label: Fire Alarm Testing Time
-      hint: null
+    - id: 11
+      name: preferred_testing_time
+      label: Preferred Testing Time
+      hint: A time window when occupants are least likely to be disturbed by the alarms.
       type: time
       options: []
       required: false
-    - id: 21
-      name: fire_alarm_testing_status
-      label: Fire Alarm Testing Status
-      hint: null
+    - id: 12
+      name: occupant_notification
+      label: Occupant Notification Required
+      hint: Tell us whether building occupants have been told alarms will sound during the test.
       type: select_one
       options:
-      - In Progress
-      - Complete
-      - Not Started
+      - 'Yes'
+      - 'No'
       required: true
-    - id: 22
-      name: fire_alarm_testing_result
-      label: Fire Alarm Testing Result
-      hint: null
-      type: select_one
-      options:
-      - Pass
-      - Fail
-      required: true
-    - id: 23
-      name: fire_alarm_testing_comments
-      label: Fire Alarm Testing Comments
-      hint: null
+    - id: 13
+      name: testing_notes
+      label: Testing Notes
+      hint: Access instructions, alarm zones to include, or anything the testing technician should know.
       type: text
       options: []
       required: false
-    - id: 24
-      name: contact_person_name
-      label: Contact Person Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
+    - id: 14
       name: contact_name
-      label: Contact Person's Name
-      hint: null
+      label: On-Site Contact Name
+      hint: The person who will meet the testing technician at the property.
       type: text
       options: []
-      required: false
-    - id: 26
+      required: true
+    - id: 15
       name: contact_email
-      label: Contact Person Email
-      hint: null
+      label: On-Site Contact Email
+      hint: Where the technician can reach the on-site contact if needed.
       type: email
       options: []
       required: false
-    - id: 27
+    - id: 16
       name: contact_phone
-      label: Contact Person Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: contact_person_title
-      label: Contact Person Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: contact_company
-      label: Contact Person's Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: contact_department
-      label: Contact Person's Department_goals
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: contact_address
-      label: Contact Person's Address
-      hint: null
+      label: On-Site Contact Phone
+      hint: The on-site contact's phone number for the day of testing.
       type: text
       options: []
       required: false

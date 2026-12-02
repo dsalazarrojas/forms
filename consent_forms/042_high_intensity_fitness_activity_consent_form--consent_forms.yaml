@@ -1,194 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: high_intensity_fitness_activity_consent_form
+    title: High Intensity Fitness Activity Consent Form
     pages:
     - id: 1
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Enter the full name of the person taking part in the activity.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: participant_email
-      label: participant_email
-      hint: Enter participant email
+      label: Email Address
+      hint: The email where a copy of this consent form will be sent.
       type: email
       options: []
       required: true
     - id: 3
       name: participant_phone
-      label: participant_phone
-      hint: null
+      label: Phone Number
+      hint: A phone number where the facility can reach you in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: emergency_contact_name
-      label: emergency_contact_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: medical_condition
-      label: medical_condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: medication
-      label: medications
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: allergies
-      label: allergies
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: consent_date
-      label: consent_date
-      hint: YYYY-MM-YYYY
+      name: participant_date_of_birth
+      label: Date of Birth
+      hint: Used to confirm age and eligibility for the activity.
       type: date
       options: []
       required: true
-    - id: 10
-      name: fitness_professional_name
-      label: fitness_professional_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: high_intensity_risks
-      label: high_intensity_risks
-      hint: List high intensity workout risks
-      type: text
-      options: []
-      required: true
-    - id: 12
+    - id: 5
       name: fitness_level
-      label: fitness_level
-      hint: Select level of fitness
+      label: Current Fitness Level
+      hint: Choose the option that best describes your current training experience.
       type: select_one
       options:
-      - beginner
-      - intermediate
-      - advanced
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
+    - id: 6
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone the facility should contact in an emergency.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: How are they related to you?
+      type: select_one
+      options:
+      - Parent
+      - Spouse or Partner
+      - Sibling
+      - Friend
+      - Other
+      required: true
+    - id: 8
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A working phone number for the emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: health_conditions
+      label: Health Conditions We Should Know About
+      hint: List any medical conditions that could affect your ability to exercise, or write "None".
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: medications
+      label: Current Medications (Optional)
+      hint: List medications relevant to exercise, or leave blank.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: allergies
+      label: Allergies (Optional)
+      hint: List any allergies, for example to latex or cleaning products, or leave blank.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: risk_acknowledgment
+      label: Risk Acknowledgment
+      hint: Confirm that the risks of high-intensity exercise have been explained to you and that you understand them.
+      type: select_one
+      options:
+      - I understand the risks and agree to participate
+      - I have questions before I can consent
       required: true
     - id: 13
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: select_multiple
-      options:
-      - Parent
-      - Spouse or Partner
-      - Other
-      required: false
-    - id: 14
       name: medical_clearance
-      label: medical_clearance
-      hint: null
+      label: Medical Clearance
+      hint: Confirm whether you have been cleared by a physician to take part in high-intensity exercise.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Doctor's note required
+      - Yes, I have physician clearance
+      - No, I have not obtained clearance
+      required: true
+    - id: 14
+      name: participant_signature
+      label: Participant Signature
+      hint: Type your full name to sign this consent form.
+      type: text
+      options: []
       required: true
     - id: 15
-      name: medical_clearance_note
-      label: medical_clearance_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: select_multiple
-      options:
-      - Parent
-      - Spouse or Partner
-      - Other
-      required: false
-    - id: 18
-      name: emergency_contact_relationship_other
-      label: emergency_contact_relationship_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: participant_signature
-      label: participant_signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: fitness_professional_signature
-      label: fitness_professional_signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: emergency_contact_signature
-      label: emergency_contact_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_provider_signature
-      label: medical_provider_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_date_of_birth
-      label: participant_date_of_birth
-      hint: null
+      name: consent_date
+      label: Date Signed
+      hint: The date this consent form is signed.
       type: date
       options: []
-      required: false
-    - id: 24
-      name: participant_age
-      label: participant_age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: participant_height
-      label: participant_height
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true

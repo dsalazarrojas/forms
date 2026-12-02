@@ -4,58 +4,44 @@ inputSchema:
     title: Art Collective Collaboration Theme Voting
     pages:
     - id: 1
-      name: section_member_info
-      label: -- Member Information --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: member_name
       label: Member Name
-      hint: null
+      hint: Your full name as listed in the collective.
       type: text
       options: []
       required: true
-    - id: 3
+    - id: 2
       name: member_id
       label: Member ID
-      hint: null
+      hint: Collective ID if you have one; leave blank if not applicable.
       type: text
       options: []
       required: false
-    - id: 4
+    - id: 3
       name: member_email
       label: Email Address
-      hint: null
+      hint: Email where voting results and project updates should be sent.
       type: email
       options: []
       required: true
-    - id: 5
+    - id: 4
       name: voting_date
       label: Voting Date
-      hint: null
+      hint: Date you are casting your vote.
       type: date
       options: []
       required: true
-    - id: 6
-      name: section_project_info
-      label: -- Project Information --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
+    - id: 5
       name: project_name
       label: Project Name
-      hint: What is the collective project called
+      hint: Name of the collective project this vote applies to.
       type: text
       options: []
       required: true
-    - id: 8
+    - id: 6
       name: collaboration_type
       label: Type of Collaboration
-      hint: null
+      hint: Select the format for this project.
       type: select_one
       options:
       - Group exhibition
@@ -65,103 +51,93 @@ inputSchema:
       - Public installation
       - Other
       required: true
-    - id: 9
+    - id: 7
       name: project_timeline
       label: Project Timeline or Deadline
-      hint: null
+      hint: Expected deadline or exhibition window, if known.
       type: date
       options: []
       required: false
-    - id: 10
-      name: section_theme_voting
-      label: -- Theme Selection Voting --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: theme_option_1
-      label: Theme Option 1 - Description
-      hint: null
+    - id: 8
+      name: theme_option_1_desc
+      label: Theme Option 1 Description
+      hint: Read the curatorial note for the first proposed theme.
       type: text
       options: []
+      required: true
+    - id: 9
+      name: theme_1_vote
+      label: Your Vote on Theme Option 1
+      hint: Choose your position on this theme.
+      type: select_one
+      options:
+      - Yes - I support this theme
+      - No - I do not support this theme
+      - Abstain
+      required: true
+    - id: 10
+      name: theme_option_2_desc
+      label: Theme Option 2 Description
+      hint: Read the curatorial note for the second proposed theme.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: theme_2_vote
+      label: Your Vote on Theme Option 2
+      hint: Choose your position on this theme.
+      type: select_one
+      options:
+      - Yes - I support this theme
+      - No - I do not support this theme
+      - Abstain
       required: true
     - id: 12
-      name: theme_1_vote
-      label: Do you vote for Theme Option 1
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Abstain
-      required: true
-    - id: 13
-      name: theme_option_2
-      label: Theme Option 2 - Description
-      hint: null
+      name: theme_option_3_desc
+      label: Theme Option 3 Description
+      hint: Optional third proposal; leave blank if only two themes were presented.
       type: text
       options: []
-      required: true
-    - id: 14
-      name: theme_2_vote
-      label: Do you vote for Theme Option 2
-      hint: null
+      required: false
+    - id: 13
+      name: theme_3_vote
+      label: Your Vote on Theme Option 3
+      hint: Choose your position if a third theme was presented.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes - I support this theme
+      - No - I do not support this theme
       - Abstain
-      required: true
+      required: false
+    - id: 14
+      name: preferred_theme
+      label: Which Theme Are You Most Excited About?
+      hint: Pick the one you would most like to see move forward.
+      type: select_one
+      options:
+      - Theme Option 1
+      - Theme Option 2
+      - Theme Option 3
+      - No preference
+      required: false
     - id: 15
-      name: theme_option_3
-      label: Theme Option 3 - Description
-      hint: null
+      name: execution_ideas
+      label: How Would You Execute This Theme?
+      hint: Briefly share a medium, approach, or idea you could contribute.
       type: text
       options: []
       required: false
     - id: 16
-      name: theme_3_vote
-      label: Do you vote for Theme Option 3
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Abstain
+      name: role_interest
+      label: Role or Contribution You Are Interested In
+      hint: For example coordinator, exhibiting artist, designer, installer.
+      type: text
+      options: []
       required: false
     - id: 17
-      name: section_feedback
-      label: -- Member Feedback --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: theme_preference
-      label: Which theme are you most excited about
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: execution_ideas
-      label: How would you execute this theme
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: role_interest
-      label: Role or contribution you are interested in
-      hint: Coordinator, artist, designer, etc.
-      type: text
-      options: []
-      required: false
-    - id: 21
       name: commitment_level
       label: Commitment Level
-      hint: null
+      hint: How much time you can realistically offer for this project.
       type: select_one
       options:
       - High - lead role
@@ -169,10 +145,10 @@ inputSchema:
       - Low - supporting role
       - Limited - minimal participation
       required: true
-    - id: 22
+    - id: 18
       name: additional_comments
       label: Additional Comments or Suggestions
-      hint: null
+      hint: Any other thoughts for the curatorial team; optional.
       type: text
       options: []
       required: false

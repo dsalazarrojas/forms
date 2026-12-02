@@ -1,44 +1,63 @@
-# industrial_iot_technology_fair_registration - Help Guide
+# Industrial IoT Technology Fair Registration — Help Guide
+
 ## Purpose
-The purpose of this form is to collect registration details from individuals and organizations interested in attending the industrial IoT technology fair. This includes contact information, event specifics, and representative details if applicable.
+This form registers visitors for the Industrial IoT Technology Fair, a two-day exhibition of sensors, automation, and connected-industry technology. It is for manufacturers, vendors, integrators, researchers, and public-sector professionals planning to attend. Your registration covers your badge, session routing, and catering counts — the fair dates, venue, and program are published on the event page, so you do not enter them here.
 
 ## How To Complete This Form
-
-1. Fill out the form completely and accurately with your information.
-2. Select the relevant options for Industry Interests and How you heard about us.
-3. Choose how you would like us to follow up with you.
-4. Confirm your acceptance of the terms and conditions.
-5. Review the form before submitting.
+1. Enter your name, title, organization, and work email so we can issue your ticket.
+2. Choose your attendance day and the technology areas you want to explore.
+3. Add accessibility or dietary needs and any exhibitors you want to meet.
+4. Answer the marketing question, accept the visitor terms, and submit.
 
 ## Field-by-Field Explanation
 
-* **Full Name** (`2`, `text`, required): This is the field where you can enter your full name.
-* **Company Email** (`3`, `email`, required): Please enter your company email address. This is required for verification purposes.
-* **Phone Number** (`4`, `text`, required): Enter your company's phone number.
-* **Company Name** (`5`, `text`, required): Type in your company name.
-* **Industry Interests** (`6`, `select_multiple`, required): Select all industries that interest you, including AI/Robotics, Data Analytics, Internet of Things, Automation, Energy Management, Cyber Security, and Other (please specify).
-* **Other Interests (Optional)** (`7`, `text`, required): If your industry is not listed, you can specify other interests here.
-* **How did you hear about us?** (`8`, `select_one`, required): Select how you heard about the fair, such as Social Media, Word of Mouth, Online Search, Friend/Colleague, or Other (please specify).
-* **How can we follow up with you?** (`9`, `select_one`, required): Choose your preferred method of follow up, which can be via Phone, Email, In Person, or Other (please specify).
-* **Do you have any special requests or needs?** (`10`, `text`, required): If you have any specific requests or requirements, please mention them here.
-* **Terms and Conditions** (`11`, `select_one`, required): Confirm your acceptance of the terms and conditions by selecting "I accept the terms and conditions".
-* **Consent** (`12`, `select_one`, required): Confirm your consent by selecting "Yes".
-* **Any additional comments?** (`13`, `text`, required): If you have any further comments or concerns, please mention them here.
-* **Number of Event Attendees** (`14`, `number`, required): Enter the number of attendees you will be bringing.
-* **Event Date** (`15`, `date`, required): Select the date of the event.
-* **Event Time** (`16`, `time`, required): Select the time of the event.
-* **Event Location** (`17`, `text`, required): Enter the location of the event.
-* **Event Type** (`19`, `text`, required): Type in the type of event you are attending.
-* **Company/University Type** (`20`, `text`, required): Type in your company or university type.
-* **Representative Name** (`21`, `text`, required): Enter the name of the representative.
-* **Representative Email** (`22`, `email`, required): Enter the email of the representative.
-* **Representative Phone** (`23`, `text`, required): Enter the phone number of the representative.
-* **Number of Representatives** (`24`, `number`, required): Enter the number of representatives attending.
-* **Additional Comments** (`25`, `text`, required): If you have any further comments, mention them here.
+### **Full Name** (required)
+- **Text**: As it should appear on your visitor badge.
 
-## Tips
+### **Job Title** (required)
+- **Text**: For example, Plant Manager, Controls Engineer, or Procurement Lead.
 
-- Make sure to review the form carefully before submitting.
-- Ensure that all required fields are filled out accurately and completely.
-- If you have any special requests or needs, mention them in the "Do you have any special requests or needs?" field.
-- Confirm your acceptance of the terms and conditions and consent before submitting.
+### **Company or Organization** (required)
+- **Text**: The organization you are attending on behalf of.
+
+### **What kind of organization do you represent?** (required)
+- **Select One**: Manufacturer or Industrial Operator, Technology Vendor, Systems Integrator or Consultant, Utility or Energy Provider, Academic or Research Institution, Government or Public Agency, or Other.
+
+### **Work Email** (required)
+- **Email**: Your confirmation ticket and floor plan are sent here.
+
+### **Phone Number** (optional)
+- **Text**: Used only if we need to reach you about your registration.
+
+### **Which day will you attend?** (required)
+- **Select One**: Day One Only, Day Two Only, or Both Days.
+
+### **Which technology areas interest you?** (required)
+- **Select Multiple**: Industrial Sensors and Monitoring, Predictive Maintenance, Industrial AI and Robotics, Edge Computing and Connectivity, Energy Management, OT Cybersecurity, or Other.
+
+### **Any vendors or demos you specifically want to see?** (optional)
+- **Text**: We pass requests to exhibitors so they can prepare for your visit.
+
+### **Accessibility accommodations needed** (optional)
+- **Text**: Step-free access, captioning, guided routes, or anything else. We confirm arrangements by email before the fair.
+
+### **Dietary requirements** (optional)
+- **Text**: For catering at the fair. Leave blank if none.
+
+### **How did you hear about the fair?** (optional)
+- **Select One**: Social Media, Online Search, Colleague or Friend, Industry Newsletter, Exhibitor Invitation, or Other.
+
+### **Marketing consent** (required)
+- **Select One**: Yes, Send Me Updates, or No, Event Information Only. Event-critical emails are sent regardless; this covers marketing only.
+
+### **Visitor terms acceptance** (required)
+- **Select One**: I Accept, or I Do Not Accept. This includes the photography policy and badge-scanning notice linked on the event page.
+
+### **Anything else we should know?** (optional)
+- **Text**: Group visits, press inquiries, or questions for the organizers.
+
+## Before Publishing
+- Exhibitors and general visitors follow different paths — link the exhibitor booking form separately instead of reusing this one.
+- Publish the photography policy and badge-scanning notice at their linked location before launch; this form asks attendees to accept both.
+- If attendee contact details are shared with sponsors or exhibitors, that must be stated on the event page and covered by the marketing-consent answer — never share beyond what was consented.
+- Set an accessibility-request deadline that leaves time to actually arrange accommodations with the venue.

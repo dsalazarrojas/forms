@@ -1,87 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: pony_club_incident_report
+    title: Pony Club Incident Report
     pages:
     - id: 1
-      name: club_id
-      label: Club Id
-      hint: null
-      type: number
+      name: club_name
+      label: Club Name
+      hint: Enter the full name of the pony club where the incident occurred.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Enter the date the incident happened.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: Enter the time the incident happened.
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
-      name: incident_description
-      label: Incident Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: incident_location
       label: Incident Location
-      hint: null
+      hint: Enter where the incident happened, for example arena, stable, or trail.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: incident_participants
-      label: Incident Participants
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 5
       name: incident_type
       label: Incident Type
-      hint: null
-      type: select_multiple
+      hint: Select the category that best describes what happened.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Fall From Horse
+      - Horse-Related Kick or Bite
+      - Equipment Failure
+      - Collision
+      - Illness or Medical Event
+      - Property Damage
+      - Near Miss
+      - Other
+      required: true
+    - id: 6
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened in clear, factual detail.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: participants
+      label: People and Horses Involved
+      hint: List the riders, members, horses, and any witnesses by name.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: incident_outcome
-      label: Incident Outcome
-      hint: null
+      name: injuries
+      label: Injuries Sustained
+      hint: Describe any injuries to people or horses; enter None if there were no injuries.
       type: text
       options: []
       required: false
     - id: 9
       name: action_taken
-      label: Action Taken
-      hint: null
+      label: Immediate Action Taken
+      hint: Describe first aid, veterinary care, or other steps taken right after the incident.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: incident_status
-      label: Incident Status
-      hint: null
+      label: Report Status
+      hint: Select the current status of this report.
       type: select_one
       options:
-      - Active
-      - Completed
-      - Pending
+      - Under Review
+      - Follow-Up Required
+      - Closed - No Further Action
       required: false
     - id: 11
-      name: assigned_to
-      label: Assigned To
-      hint: null
+      name: reported_by
+      label: Reported By
+      hint: Enter your full name and role, for example Instructor or Club Secretary.
       type: text
+      options: []
+      required: true
+    - id: 12
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email address where follow-up questions can be sent.
+      type: email
       options: []
       required: false

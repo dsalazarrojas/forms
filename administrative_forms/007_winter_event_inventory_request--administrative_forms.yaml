@@ -1,63 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: winter_event_inventory_request
+    title: Winter Event Inventory Request
     pages:
     - id: 1
       name: event_name
       label: Event Name
-      hint: null
+      hint: Name of the winter event as it appears on the calendar or invitation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: event_date
       label: Event Date
-      hint: null
+      hint: Date the event will take place.
       type: date
       options: []
       required: true
     - id: 3
-      name: event_item_type
-      label: Event Item Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: items_needed
-      label: Items Needed
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: event_location
       label: Event Location
-      hint: null
+      hint: Venue name and address where items should be delivered.
       type: text
       options: []
       required: true
-    - id: 6
-      name: event_manager_name
-      label: Event Manager Name
-      hint: null
+    - id: 4
+      name: requester_name
+      label: Requester Name
+      hint: Full name of the person submitting this inventory request.
       type: text
       options: []
       required: true
-    - id: 7
-      name: event_manager_email
-      label: Event Manager Email
-      hint: null
+    - id: 5
+      name: requester_email
+      label: Requester Email
+      hint: Work email for confirmation and delivery coordination.
       type: email
       options: []
       required: true
+    - id: 6
+      name: inventory_category
+      label: Inventory Category
+      hint: Choose the type of items you need for this winter event.
+      type: select_one
+      options:
+      - Decorations and Lighting
+      - Heating and Outdoor Comfort
+      - Food and Beverage Service
+      - Signage and Displays
+      - Winter Apparel and Giveaways
+      - Audio / Visual Equipment
+      - Other
+      required: true
+    - id: 7
+      name: items_requested
+      label: Items Requested
+      hint: List each item and quantity, one per line (e.g., '20 patio heaters, 50 blankets').
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: event_description
-      label: Event Description
-      hint: null
+      name: quantity_needed
+      label: Estimated Total Quantity
+      hint: Approximate total number of individual items requested.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: needed_by_date
+      label: Needed By Date
+      hint: When do you need the inventory on site?
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: pickup_or_delivery
+      label: Pickup or Delivery
+      hint: How would you like to receive the inventory?
+      type: select_one
+      options:
+      - Delivery to Event Location
+      - Pickup from Warehouse
+      - Either Option Works
+      required: true
+    - id: 11
+      name: budget_code
+      label: Budget Code or Cost Center
+      hint: Code to charge for this inventory, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Special handling, storage needs, or delivery instructions.
       type: text
       options: []
       required: false

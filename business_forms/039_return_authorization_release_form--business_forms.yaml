@@ -1,56 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: return_authorization_release_form
+    title: Return Authorization and Release Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: customer_full_name
+      label: Customer Full Name
+      hint: Enter your full name as it appears on the original order
       type: text
       options: []
-      required: false
-    - id: 2
-      name: order_details
-      label: Order Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: return_reason
-      label: Return Reason
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: true
-    - id: 4
-      name: product_info
-      label: Product Information
-      hint: null
+    - id: 2
+      name: customer_email
+      label: Customer Email
+      hint: Enter the email address associated with your order
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter a phone number where we can reach you about the return
       type: text
       options: []
       required: false
-    - id: 5
-      name: return_shipping
-      label: Return Shipping
-      hint: null
+    - id: 4
+      name: order_number
+      label: Order Number
+      hint: Enter the order or invoice number for the purchase
       type: text
+      options: []
+      required: true
+    - id: 5
+      name: order_date
+      label: Original Order Date
+      hint: Select the date you placed the original order
+      type: date
       options: []
       required: false
     - id: 6
-      name: shipping_info
-      label: Shipping Information
-      hint: null
+      name: product_name
+      label: Product Name or SKU
+      hint: Enter the product name, model, or SKU you are returning
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: return_reason
+      label: Reason for Return
+      hint: Select the primary reason you are requesting a return
+      type: select_one
+      options:
+      - Defective or damaged
+      - Wrong item shipped
+      - No longer needed
+      - Did not match description
+      - Other
+      required: true
+    - id: 8
+      name: return_reason_detail
+      label: Return Details
+      hint: Briefly describe the issue or reason for the return
       type: text
       options: []
       required: false
-    - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
+    - id: 9
+      name: product_condition
+      label: Product Condition
+      hint: Select the current condition of the product
+      type: select_one
+      options:
+      - Unopened and unused
+      - Opened but unused
+      - Used — in original packaging
+      - Used — packaging missing or damaged
+      required: true
+    - id: 10
+      name: return_shipping_method
+      label: Preferred Return Shipping Method
+      hint: How do you plan to send the item back?
+      type: select_one
+      options:
+      - Prepaid return label
+      - Self-shipped
+      - In-store drop-off
       required: false
+    - id: 11
+      name: refund_preference
+      label: Refund Preference
+      hint: How would you like to receive your refund or credit?
+      type: select_one
+      options:
+      - Original payment method
+      - Store credit
+      - Exchange for another item
+      required: false
+    - id: 12
+      name: release_acknowledgment
+      label: Release Acknowledgment
+      hint: Confirm you understand that returned items must meet the return policy conditions
+      type: select_one
+      options:
+      - I confirm the information is accurate and I accept the return policy terms
+      - I need more information before confirming
+      required: true

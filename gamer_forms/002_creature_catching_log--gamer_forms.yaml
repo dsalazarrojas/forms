@@ -4,78 +4,108 @@ inputSchema:
     title: Creature Catching Log
     pages:
     - id: 1
-      name: creature_catching_log_form
-      label: creature catching log form
-      hint: null
+      name: trainer_name
+      label: Trainer Name
+      hint: Your name or trainer tag
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: species
-      label: species
-      hint: null
-      type: select_multiple
-      options:
-      - species 1
-      - species 2
-      - species 3
-      required: false
+      name: creature_name
+      label: Creature Name
+      hint: The name you call this creature
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: species
+      label: Species
+      hint: What species the creature belongs to
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: details
-      label: details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: photo_url
-      label: photo url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: observation
-      label: observation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: species_id
-      label: species id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
       name: species_type
-      label: species type
-      hint: null
+      label: Type
+      hint: The creature's type or element
       type: select_one
       options:
-      - type 1
-      - type 2
-      - type 3
+      - Fire
+      - Water
+      - Grass
+      - Electric
+      - Psychic
+      - Rock
+      - Flying
+      - Normal
+      - Other
+      required: true
+    - id: 5
+      name: catch_date
+      label: Catch Date
+      hint: When you caught it
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: catch_time_of_day
+      label: Time of Day Caught
+      hint: The part of the day you found it
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - Night
+      required: false
+    - id: 7
+      name: location
+      label: Location
+      hint: Where you found the creature
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: capture_method
+      label: Capture Method
+      hint: How you caught it
+      type: select_one
+      options:
+      - Standard ball
+      - Great ball
+      - Ultra ball
+      - Master ball
+      - Traded from another trainer
+      - Gift
+      - Other
+      required: false
+    - id: 9
+      name: rare_variant
+      label: Rare Variant
+      hint: Whether this is a shiny or other rare variant
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 10
+      name: photo_url
+      label: Photo or Screenshot Link
+      hint: A link to a photo or screenshot of the creature
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: observations
+      label: Observations
+      hint: Anything notable about this creature or how it behaved
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: notes
+      label: Notes
+      hint: Any extra notes for your log
+      type: text
+      options: []
       required: false

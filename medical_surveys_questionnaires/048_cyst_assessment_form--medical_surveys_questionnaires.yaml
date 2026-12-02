@@ -1,114 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: Cyst Assessment Form
+    title: Cyst Assessment and Medical History Form
     pages:
     - id: 1
       name: patient_name
       label: First Name
-      hint: null
+      hint: Your first name as it appears on your medical chart.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as it appears on your medical chart.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Your date of birth, used to keep this assessment attached to the correct patient record.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: date_of_visit
       label: Date of Visit
-      hint: null
+      hint: The date of the appointment during which this assessment was completed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: physician_name
-      label: Physician Name
-      hint: null
+      label: Examining Physician
+      hint: The doctor who examined the cyst and is completing this assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: physician_specialty
       label: Physician Specialty
-      hint: null
+      hint: Choose the specialty of the physician completing this assessment.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Dermatology
+      - Family Medicine
+      - General Practice
+      - Internal Medicine
+      - General Surgery
+      - Other
       required: false
     - id: 7
       name: cyst_type
       label: Cyst Type
-      hint: null
+      hint: Select all types that match what was found during the examination.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Epidermoid (sebaceous) cyst
+      - Pilar (trichilemmal) cyst
+      - Ganglion cyst
+      - Mucous cyst
+      - Dermoid cyst
+      - Pilonidal cyst
+      - Not determined
+      - Other
       required: false
     - id: 8
       name: cyst_location
       label: Cyst Location
-      hint: null
+      hint: Where on the body the cyst is located, for example upper left back or right wrist.
       type: text
       options: []
       required: false
     - id: 9
       name: cyst_size
-      label: Cyst Size
-      hint: null
+      label: Cyst Size (cm)
+      hint: Approximate largest diameter in centimeters, for example 1.5.
       type: number
       options: []
       required: false
     - id: 10
       name: cyst_description
       label: Cyst Description
-      hint: null
+      hint: Describe appearance, texture, tenderness, changes over time, and any discharge.
       type: text
       options: []
       required: false
     - id: 11
       name: medical_history
       label: Medical History
-      hint: null
+      hint: Section for health history that may be relevant to this cyst assessment.
       type: note
       options: []
       required: false
     - id: 12
-      name: doctor_name
-      label: Doctor Name
-      hint: null
+      name: medical_history_details
+      label: Medical History Details
+      hint: List conditions, medications, or past procedures that may relate to the cyst, such as a history of cysts or skin conditions.
       type: text
       options: []
       required: false
     - id: 13
-      name: doctor_title
-      label: Doctor Title
-      hint: null
+      name: doctor_name
+      label: Primary Care Doctor Name
+      hint: The patient's primary care or referring doctor, if different from the examining physician.
       type: text
       options: []
       required: false
     - id: 14
-      name: doctor_phone
-      label: Doctor Phone
-      hint: null
+      name: doctor_title
+      label: Primary Care Doctor Title
+      hint: The doctor's title, such as MD or DO.
       type: text
       options: []
       required: false
     - id: 15
+      name: doctor_phone
+      label: Primary Care Doctor Phone
+      hint: Phone number to reach the primary care or referring doctor.
+      type: text
+      options: []
+      required: false
+    - id: 16
       name: doctor_email
-      label: Doctor Email
-      hint: null
+      label: Primary Care Doctor Email
+      hint: Email address for the primary care or referring doctor, if you have it.
       type: email
       options: []
       required: false

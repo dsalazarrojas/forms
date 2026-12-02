@@ -1,101 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: skincare_facial_consent_form
+    title: Skincare Facial Consent Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Information
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: upcoming_visit
-      label: Upcoming Visit
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where we can send a copy of this consent form and appointment reminders.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: service_expectations
-      label: Service Expectations
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A number to reach you about your appointment.
       type: text
       options: []
       required: false
     - id: 4
-      name: note
-      label: Notes
-      hint: null
-      type: note
+      name: treatment_date
+      label: Treatment Date
+      hint: The date of your facial treatment.
+      type: date
       options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: select_one_esthetician_form
-      label: Which service did you come from?
-      hint: null
-      type: select_one
-      options:
-      - Microderm
-      - Chemical Peel
-      - Derma-Peel
-      - LED Therapy
       required: true
-    - id: 8
-      name: select_multiple_esthetician_form
-      label: Which of the following services will you be receiving today?
-      hint: null
+    - id: 5
+      name: treatment_time
+      label: Treatment Time
+      hint: The start time of your appointment.
+      type: time
+      options: []
+      required: true
+    - id: 6
+      name: services_received
+      label: Which services will you be receiving today?
+      hint: Select every treatment you are booked for.
       type: select_multiple
       options:
       - Microderm
       - Chemical Peel
       - Derma-Peel
       - LED Therapy
+      - Other
+      required: true
+    - id: 7
+      name: skin_concerns
+      label: Skin Concerns and Focus Areas
+      hint: Any concerns you want the esthetician to focus on, such as dryness or congestion.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: allergies
+      label: Allergies and Skin Sensitivities
+      hint: Include any known allergies to skincare ingredients, fragrances, or latex.
+      type: text
+      options: []
       required: true
     - id: 9
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: current_treatments
+      label: Current Medications or Skincare Products
+      hint: Products or medications you are currently using, so we can avoid interactions.
+      type: text
       options: []
       required: false
     - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: service_expectations
+      label: Service Expectations
+      hint: What you hope the treatment achieves and any questions you want answered before we begin.
+      type: text
       options: []
       required: false
     - id: 11
-      name: select_one_time
-      label: What time of day is your visit scheduled for?
-      hint: null
+      name: consent_acknowledgment
+      label: Consent to Treatment
+      hint: By consenting, you confirm you have read and understood the treatment plan and its risks.
       type: select_one
       options:
-      - 9:00 AM
-      - 11:00 AM
-      - 2:00 PM
-      - 4:00 PM
+      - I Consent to the Treatment Described
+      - I Do Not Consent
       required: true
-    - id: 12
-      name: note
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false

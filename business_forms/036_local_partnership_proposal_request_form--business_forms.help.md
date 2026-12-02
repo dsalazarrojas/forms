@@ -1,63 +1,24 @@
-To ensure that your local partnership proposal request form is completed accurately and efficiently, please take a moment to review the form's purpose and fields.
-
-This form is designed to gather information about your local partnership proposal, including business details, contact information, proposal title, and submission details. The form is intended to be completed by businesses or organizations seeking to establish a partnership with our company. We kindly request that you complete the form accurately and thoroughly, ensuring that all required fields are filled in.
-
-Please note that while this form is designed to be completed once, we may contact you for additional information or clarification if needed.
-
-Before starting, we also recommend that you have the following information at hand:
-
-* Your business's official name and address
-* Your contact information, including email and phone number
-* A brief description of your proposal
-* Your proposal title
-* The type of partnership you are seeking (e.g., local, national, regional)
-* The type of business you represent
-* The industry your business is in
-* Any relevant files or attachments for your proposal
-
-Now, let's go through the form fields:
-
-# local_partnership_proposal_request_form - Help Guide
+# Local Partnership Proposal Request Form - Help Guide
 ## Purpose
-This form is designed to gather information about your local partnership proposal, including business details, contact information, proposal title, and submission details.
+This form lets local businesses and organizations propose a partnership to your team. It is used by a prospective partner initiating the idea and by your partnerships or outreach staff who evaluate and respond. The form collects who is proposing, what the partnership would involve, the mutual benefits, preferred type and timeline, and how to reach the proposer.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Enter your business's official name in the "business_name" field.
-2. Provide your contact information, including email and phone number, in the "contact_info" field.
-3. Describe your proposal in the "proposal_description" field.
-4. Enter a title for your proposal in the "proposal_title" field.
-5. Select the type of partnership you are seeking (e.g., local, national, regional) in the "partnership_type" field.
-6. Enter the type of business you represent in the "business_type" field.
-7. Specify the industry your business is in in the "business_industry" field.
-8. Enter your partner's name in the "partner_name" field.
-9. Provide your partner's contact information, including email and phone number, in the "partner_email" and "partner_phone" fields.
-10. Enter your partner's address in the "partner_address" field.
-11. Enter the proposal submission date and time in the "submit_date", "submit_time", and "submit_date_time_zone" fields.
-12. Add any additional submission notes in the "submission_notes" field.
-13. Enter your submitter's name in the "submitter_name" field.
-14. Attach any relevant files or documents to the "proposal_file" field.
+1. Enter your organization name, primary contact, and contact details including address and organization type.
+2. Provide a proposal title, a clear description with mutual benefits, the partnership type, your desired timeline, and any additional links or notes before submitting.
 
 ## Field-by-Field Explanation
+* **Organization Name** (`organization_name`, text, required): The legal or commonly used name of your business or organization.
+* **Primary Contact Name** (`contact_name`, text, required): The person who will manage partnership discussions on your side.
+* **Email Address** (`contact_email`, email, required): The primary email for follow-up correspondence.
+* **Phone Number** (`contact_phone`, text, optional): A callback number for the primary contact.
+* **Business Address** (`organization_address`, text, optional): Where your organization is primarily located.
+* **Organization Type** (`organization_type`, select_one, optional): The category that best fits your organization.
+* **Industry** (`industry`, text, optional): Your primary sector or line of business.
+* **Proposal Title** (`proposal_title`, text, required): A concise title for the partnership.
+* **Proposal Description** (`proposal_description`, text, required): The idea, activities, audience, expected outcomes, and why it benefits both sides.
+* **Partnership Type** (`partnership_type`, select_one, required): The structure of collaboration you envision.
+* **Desired Timeline** (`desired_timeline`, text, optional): The ideal start date and any milestones or event dates.
+* **Additional Information** (`additional_notes`, text, optional): Supporting links, prior partnership examples, or constraints not covered above.
 
-* **Business Name** (`business_name`, text, required): Enter your business's official name.
-* **Contact Info** (`contact_info`, text, required): Provide your contact information, including email and phone number.
-* **Proposal Description** (`proposal_description`, text, required): Describe your proposal.
-* **Proposal Title** (`proposal_title`, text, required): Enter a title for your proposal.
-* **Business Email** (`business_email`, email, required): Enter your business's email address.
-* **Business Phone** (`business_phone`, text, required): Enter your business's phone number.
-* **Business Address** (`business_address`, text, required): Enter your business's address.
-* **Partner Name** (`partner_name`, text, required): Enter your partner's name.
-* **Partner Email** (`partner_email`, email, required): Enter your partner's email address.
-* **Partner Phone** (`partner_phone`, text, required): Enter your partner's phone number.
-* **Partner Address** (`partner_address`, text, required): Enter your partner's address.
-* **Partnership Type** (`partnership_type`, select_multiple, required): Select the type of partnership you are seeking (e.g., local, national, regional).
-* **Business Type** (`business_type`, text, required): Enter the type of business you represent.
-* **Business Industry** (`business_industry`, text, required): Specify the industry your business is in.
-* **Proposal File** (`proposal_file`, text, required): Attach any relevant files or documents.
-* **Submit Date** (`submit_date`, date, required): Enter the proposal submission date.
-* **Submit Time** (`submit_time`, time, required): Enter the proposal submission time.
-* **Submit Date Time Zone** (`submit_date_time_zone`, select_one, required): Select the time zone for your proposal submission (e.g., EST, EDT, CDT).
-* **Submission Notes** (`submission_notes`, note, required): Add any additional submission notes.
-* **Submitter Name** (`submitter_name`, text, required): Enter your submitter's name.
+## Before publishing
+Align the industry and partnership-type options with the kinds of partnerships you actually consider, and link to your partnership guidelines, decision timeline, and criteria alongside the form. Make clear that submitting a proposal does not create a partnership or guarantee a response within a fixed period — state your review process and typical turnaround. Limit access to contact data to staff who evaluate proposals, and avoid implying exclusivity, endorsement, or funding until a formal agreement is signed.

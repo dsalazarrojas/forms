@@ -1,65 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: software_settings_form
+    title: Software Settings Change Request
     pages:
     - id: 1
-      name: form_title
-      label: software_settings_form
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: email
+      label: Email
+      hint: Your work email address so IT can confirm the change with you.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: description
-      label: description
-      hint: null
+      name: department
+      label: Department
+      hint: The department or team you work in.
       type: text
       options: []
       required: false
     - id: 4
-      name: form_description
-      label: form_description
-      hint: null
+      name: software_name
+      label: Software Name
+      hint: The name of the software whose settings you need changed.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: current_setting
+      label: Current Setting
+      hint: Describe the setting you currently have, if you know it.
       type: text
       options: []
       required: false
-    - id: 5
-      name: category_name
-      label: category_name
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 6
-      name: form_title
-      label: form_title
-      hint: null
+      name: requested_setting
+      label: Requested Setting Change
+      hint: Describe exactly which setting you need changed and to what value.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: reason_for_change
+      label: Reason for the Change
+      hint: Explain why this setting change is needed, such as a new workflow or access requirement.
+      type: note
+      options: []
+      required: true
+    - id: 8
+      name: requested_completion_date
+      label: Requested Completion Date
+      hint: The date by which you need the change to be in place.
       type: date
       options: []
       required: false
-    - id: 7
-      name: form_description_2
-      label: form_description_2
-      hint: null
-      type: note
-      options: []
+    - id: 9
+      name: environment
+      label: Environment
+      hint: Choose the environment where the change applies, if you know it.
+      type: select_one
+      options:
+      - Production
+      - Development
+      - Test
+      - Not sure
       required: false
-    - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+    - id: 10
+      name: approval_status
+      label: Approval Required
+      hint: Choose whether this change needs a manager's approval before IT can apply it.
+      type: select_one
+      options:
+      - 'Yes, manager approval is needed'
+      - 'No, I am authorized to request this change'
+      - Not sure
+      required: true
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else the IT team should know about this request.
+      type: note
       options: []
       required: false

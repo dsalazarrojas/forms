@@ -6,170 +6,170 @@ inputSchema:
     - id: 1
       name: participant_info
       label: Participant Information
-      hint: Your personal details
+      hint: Enter your personal details here.
       type: note
       options: []
       required: false
     - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as shown on your identification.
       type: text
       options: []
       required: true
     - id: 3
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as shown on your identification.
       type: text
       options: []
       required: true
     - id: 4
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Enter your date of birth.
       type: date
       options: []
       required: true
     - id: 5
       name: email
       label: Email Address
-      hint: null
+      hint: Enter the email where you can be reached about the service activity.
       type: email
       options: []
       required: true
     - id: 6
       name: phone
       label: Phone Number
-      hint: null
+      hint: Enter a phone number where you can be reached.
       type: text
       options: []
       required: true
     - id: 7
       name: address
       label: Street Address
-      hint: null
+      hint: Enter your street address, including house or building number.
       type: text
       options: []
       required: true
     - id: 8
       name: city
       label: City
-      hint: null
+      hint: Enter the city where you live.
       type: text
       options: []
       required: true
     - id: 9
       name: state
       label: State
-      hint: null
+      hint: Enter the state or province where you live.
       type: text
       options: []
       required: true
     - id: 10
       name: zip_code
       label: ZIP Code
-      hint: null
+      hint: Enter your ZIP or postal code.
       type: text
       options: []
       required: true
     - id: 11
       name: emergency_contact
       label: Emergency Contact Information
-      hint: Name and phone
+      hint: Enter the name and phone number of someone to contact in an emergency.
       type: text
       options: []
       required: true
     - id: 12
       name: service_info
       label: Service Information
-      hint: About the activity
+      hint: Tell us about the service activity you are participating in.
       type: note
       options: []
       required: false
     - id: 13
       name: organization_name
       label: Organization Name
-      hint: null
+      hint: Enter the organization hosting or coordinating the service activity.
       type: text
       options: []
       required: true
     - id: 14
       name: service_activity
       label: Service Activity
-      hint: What will you be doing
+      hint: Describe the service activity you will be participating in.
       type: text
       options: []
       required: true
     - id: 15
       name: service_date
       label: Service Date
-      hint: null
+      hint: Enter the date of the service activity.
       type: date
       options: []
       required: true
     - id: 16
       name: service_location
       label: Service Location
-      hint: Where will it take place
+      hint: Enter the location where the service activity will take place.
       type: text
       options: []
       required: true
     - id: 17
       name: health_info
       label: Health Information
-      hint: For safety
+      hint: Share only the health details needed to keep you safe during the activity.
       type: note
       options: []
       required: false
     - id: 18
       name: medical_conditions
       label: Medical Conditions or Allergies
-      hint: We should know about
+      hint: List any medical conditions or allergies the organizers should know about.
       type: text
       options: []
       required: false
     - id: 19
       name: medications
       label: Current Medications
-      hint: If relevant
+      hint: List any medications you take that may be relevant during the activity.
       type: text
       options: []
       required: false
     - id: 20
       name: physical_limitations
       label: Physical Limitations
-      hint: That may affect participation
+      hint: List any physical limitations that may affect your participation.
       type: text
       options: []
       required: false
     - id: 21
       name: insurance
       label: Do You Have Health Insurance
-      hint: null
+      hint: Select 'Yes' or 'No' to indicate whether you have health insurance.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 22
       name: insurance_provider
       label: Insurance Provider
-      hint: If yes
+      hint: If you have health insurance, enter the provider's name.
       type: text
       options: []
       required: false
     - id: 23
       name: waiver_section
       label: Waiver and Release
-      hint: Important legal information
+      hint: Read this section carefully — it contains important legal information.
       type: note
       options: []
       required: false
     - id: 24
       name: risk_acknowledgment
       label: I Understand There Are Risks
-      hint: I acknowledge potential risks
+      hint: Confirm you understand there are potential risks associated with the activity.
       type: select_one
       options:
       - Yes - I Understand
@@ -178,7 +178,7 @@ inputSchema:
     - id: 25
       name: voluntary_participation
       label: My Participation Is Voluntary
-      hint: I am participating willingly
+      hint: Confirm you are participating in the activity willingly.
       type: select_one
       options:
       - Yes - I Agree
@@ -187,7 +187,7 @@ inputSchema:
     - id: 26
       name: liability_release
       label: I Release the Organization from Liability
-      hint: To the extent permitted by law
+      hint: Confirm you agree to release the organization from liability to the extent permitted by law.
       type: select_one
       options:
       - Yes - I Agree
@@ -196,7 +196,7 @@ inputSchema:
     - id: 27
       name: medical_treatment
       label: I Consent to Emergency Medical Treatment
-      hint: If needed during activity
+      hint: Confirm you consent to emergency medical treatment if needed during the activity.
       type: select_one
       options:
       - Yes - I Consent
@@ -205,7 +205,7 @@ inputSchema:
     - id: 28
       name: photo_release
       label: Photo and Video Release
-      hint: Organization may take photos
+      hint: Confirm whether the organization may take photos or video of you.
       type: select_one
       options:
       - Yes - I Consent
@@ -214,7 +214,7 @@ inputSchema:
     - id: 29
       name: rules_agreement
       label: I Agree to Follow All Rules
-      hint: Safety and conduct rules
+      hint: Confirm you agree to follow the activity's safety and conduct rules.
       type: select_one
       options:
       - Yes - I Agree
@@ -223,7 +223,7 @@ inputSchema:
     - id: 30
       name: accuracy_statement
       label: I Certify This Information Is Accurate
-      hint: null
+      hint: Confirm that all information you provided is accurate.
       type: select_one
       options:
       - Yes - I Certify
@@ -232,58 +232,58 @@ inputSchema:
     - id: 31
       name: participant_signature
       label: Participant Signature
-      hint: Type your full name
+      hint: Type your full name to serve as your signature.
       type: text
       options: []
       required: true
     - id: 32
       name: signature_date
       label: Date of Signature
-      hint: null
+      hint: Enter today's date.
       type: date
       options: []
       required: true
     - id: 33
       name: guardian_section
       label: Parent or Guardian Consent
-      hint: If participant is under 18
+      hint: Complete this section if the participant is under 18.
       type: note
       options: []
       required: false
     - id: 34
       name: is_minor
       label: Is Participant Under 18
-      hint: null
+      hint: Select 'Yes' if the participant is under 18 years old.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 35
       name: guardian_first_name
       label: Guardian First Name
-      hint: If applicable
+      hint: If the participant is under 18, enter the guardian's first name.
       type: text
       options: []
       required: false
     - id: 36
       name: guardian_last_name
       label: Guardian Last Name
-      hint: null
+      hint: If the participant is under 18, enter the guardian's last name.
       type: text
       options: []
       required: false
     - id: 37
       name: guardian_signature
       label: Guardian Signature
-      hint: Type full name
+      hint: If the participant is under 18, the guardian types their full name here.
       type: text
       options: []
       required: false
     - id: 38
       name: guardian_date
       label: Guardian Date
-      hint: null
+      hint: If the participant is under 18, enter today's date.
       type: date
       options: []
       required: false

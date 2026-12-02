@@ -1,212 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: open_forum_feedback_form
+    title: Open Forum Feedback Form
     pages:
     - id: 1
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Enter your name (optional).
       type: text
       options: []
       required: false
     - id: 2
-      name: feedback_rating
-      label: Feedback Rating
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 3
-      name: comment
-      label: Comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
       name: email
       label: Email
-      hint: null
+      hint: Enter your email address if you would like a follow-up on your feedback.
       type: email
       options: []
       required: false
+    - id: 3
+      name: event_name
+      label: Event Name
+      hint: Select the open forum session you are giving feedback on.
+      type: select_one
+      options: [Weekly Open Forum, Monthly Town Hall, Annual Meeting, Workshop, Other]
+      required: true
+    - id: 4
+      name: event_date
+      label: Event Date
+      hint: Select the date of the forum session.
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      name: feedback_rating
+      label: Overall Rating
+      hint: Rate your overall experience of the forum, where 1 is poor and 5 is excellent.
+      type: select_one
+      options: [1 - Poor, 2 - Fair, 3 - Good, 4 - Very Good, 5 - Excellent]
+      required: true
+    - id: 6
+      name: participant_satisfaction
+      label: Satisfaction With the Session
+      hint: Select how satisfied you were with the session overall.
+      type: select_one
+      options: [Dissatisfied, Neutral, Satisfied]
+      required: true
+    - id: 7
+      name: feedback_category
+      label: Feedback Topics
+      hint: Select all topics your feedback covers.
+      type: select_multiple
+      options: [Event organization, Speakers, Venue, Content, Logistics]
+      required: false
+    - id: 8
+      name: speaker_name
+      label: Speaker Name
+      hint: If your feedback is about a specific speaker, enter their name.
       type: text
       options: []
       required: false
-    - id: 6
-      name: feedback_category
-      label: Feedback Category
-      hint: null
-      type: select_multiple
-      options:
-      - event
-      - speaker
-      - venue
-      required: false
-    - id: 7
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 9
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - event
-      - feedback
-      - evaluation
+      name: speaker_rating
+      label: Speaker Rating
+      hint: Rate the speaker, where 1 is poor and 5 is excellent.
+      type: select_one
+      options: [1 - Poor, 2 - Fair, 3 - Good, 4 - Very Good, 5 - Excellent]
       required: false
     - id: 10
-      name: participant_rating
-      label: Participant Rating
-      hint: null
-      type: number
-      options: []
+      name: venue_rating
+      label: Venue Rating
+      hint: Rate the venue and facilities, where 1 is poor and 5 is excellent.
+      type: select_one
+      options: [1 - Poor, 2 - Fair, 3 - Good, 4 - Very Good, 5 - Excellent]
       required: false
     - id: 11
-      name: participant_satisfaction
-      label: Participant Satisfaction
-      hint: null
+      name: would_attend_again
+      label: Would You Attend Again?
+      hint: Select whether you would attend a future forum.
       type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      options: ['Yes', 'No', Not sure]
+      required: true
     - id: 12
-      name: rating
-      label: Rating
-      hint: null
+      name: comments
+      label: Comments
+      hint: Share what worked well and what could be improved.
       type: text
       options: []
       required: false
     - id: 13
-      name: feedback
-      label: Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: event_name
-      label: Event Name
-      hint: null
-      type: select_one
-      options:
-      - event 1
-      - event 2
-      - event 3
-      required: false
-    - id: 15
-      name: speaker_name
-      label: Speaker Name
-      hint: null
+      name: recommendations
+      label: Suggestions for Improvement
+      hint: Suggest anything that would make future forums better.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: participant_rating
-      label: Participant Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: participant_satisfaction_2
-      label: Participant Satisfaction 2
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 18
-      name: feedback_2
-      label: Feedback 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: participant_rating_2
-      label: Participant Rating 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: category_2
-      label: Category 2
-      hint: null
-      type: select_multiple
-      options:
-      - event
-      - feedback
-      - evaluation
-      required: false
-    - id: 21
-      name: event_name_2
-      label: Event Name 2
-      hint: null
-      type: select_one
-      options:
-      - event 1
-      - event 2
-      - event 3
-      required: false
-    - id: 22
-      name: speaker_name_2
-      label: Speaker Name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_rating_3
-      label: Participant Rating 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: category_3
-      label: Category 3
-      hint: null
-      type: select_multiple
-      options:
-      - event
-      - feedback
-      - evaluation
-      required: false
-    - id: 25
-      name: participant_satisfaction_3
-      label: Participant Satisfaction 3
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
       required: false

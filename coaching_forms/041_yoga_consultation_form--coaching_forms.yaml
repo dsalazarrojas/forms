@@ -1,108 +1,166 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: yogaConsultationForm
+    title: Yoga Consultation And Health Screening
     pages:
     - id: 1
-      name: clientdetails
-      label: Client Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: The name you would like your instructor to use.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medicalconditions
-      label: Medical Conditions
-      hint: null
-      type: select_multiple
-      options:
-      - diabetes
-      - heartDisease
-      - highBloodPressure
-      - other
-      required: false
+      name: email
+      label: Email Address
+      hint: Used to send your consultation summary and recommended classes.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: allergies
-      label: Allergies
-      hint: null
-      type: select_multiple
-      options:
-      - nuts
-      - shellfish
-      - soy
-      - other
-      required: false
+      name: phone
+      label: Phone Number
+      hint: Only used if we need to reach you quickly about your booking.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: currenthealth
-      label: Current Health
-      hint: null
+      name: yoga_experience
+      label: Yoga Experience
+      hint: How long you have been practicing, if at all.
       type: select_one
       options:
-      - excellent
-      - good
-      - fair
-      - poor
-      required: false
+      - Complete beginner
+      - Less than 1 year
+      - 1-3 years
+      - More than 3 years
+      required: true
     - id: 5
-      name: medicalhistory
-      label: Medical History
-      hint: null
-      type: text
-      options: []
+      name: practice_goals
+      label: What You Want From Your Practice
+      hint: Choose everything that applies; this shapes the plan your instructor builds.
+      type: select_multiple
+      options:
+      - Flexibility
+      - Strength and tone
+      - Stress relief and relaxation
+      - Better sleep
+      - Balance and mobility
+      - Support while recovering from injury
+      - Deepen an existing practice
       required: false
     - id: 6
-      name: previousinjuries
-      label: Previous Injuries
-      hint: null
-      type: text
-      options: []
+      name: preferred_styles
+      label: Styles Of Interest
+      hint: Pick any that appeal; choose "Not sure yet" and your instructor will suggest where to start.
+      type: select_multiple
+      options:
+      - Hatha
+      - Vinyasa
+      - Yin
+      - Restorative
+      - Ashtanga
+      - Prenatal
+      - Not sure yet
       required: false
     - id: 7
-      name: medicationusage
-      label: Medication Usage
-      hint: null
-      type: text
-      options: []
+      name: current_health_rating
+      label: How Would You Rate Your Current Health
+      hint: A quick self-assessment; there is no wrong answer.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
       required: false
     - id: 8
-      name: medicaldevices
-      label: Medical Devices
-      hint: null
-      type: text
-      options: []
+      name: medical_conditions
+      label: Relevant Conditions
+      hint: Select anything that applies so poses can be adapted safely. This stays confidential with your instructor.
+      type: select_multiple
+      options:
+      - High blood pressure
+      - Heart condition
+      - Diabetes
+      - Glaucoma or eye pressure concerns
+      - Back or spine condition
+      - Joint replacement or chronic joint pain
+      - Recent surgery (last 12 months)
+      - Pregnant or recently postpartum
+      - None of these
       required: false
     - id: 9
-      name: emergencycontact
-      label: Emergency Contact
-      hint: null
+      name: conditions_detail
+      label: Condition Details
+      hint: Briefly describe anything selected above, including severity and any guidance from your doctor.
       type: text
       options: []
       required: false
     - id: 10
-      name: emergencycontactname
-      label: Emergency Contact Name
-      hint: null
+      name: previous_injuries
+      label: Past Injuries
+      hint: Old injuries that still affect movement, such as knees, shoulders, or wrists.
       type: text
       options: []
       required: false
     - id: 11
-      name: emergencycontactphone
-      label: Emergency Contact Phone
-      hint: null
+      name: medications
+      label: Current Medications
+      hint: Optional - only if they affect balance, flexibility, or exercise (for example blood pressure medication).
       type: text
       options: []
       required: false
     - id: 12
-      name: emergencycontactalternatephone
-      label: Alternate Phone
-      hint: null
+      name: medical_devices
+      label: Medical Devices
+      hint: For example a pacemaker, insulin pump, or prosthetic, so heat and pressure-based poses can be planned around them.
       type: text
       options: []
       required: false
     - id: 13
-      name: emergencycontactemail
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone we can call in case of an incident during class.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Their relationship to you - partner, parent, friend, and so on.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A number that is answered during class hours.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: emergency_contact_email
       label: Emergency Contact Email
-      hint: null
+      hint: Optional backup contact method.
       type: email
+      options: []
+      required: false
+    - id: 17
+      name: questions_for_instructor
+      label: Questions For Your Instructor
+      hint: Anything you would like answered at your consultation.
+      type: text
       options: []
       required: false

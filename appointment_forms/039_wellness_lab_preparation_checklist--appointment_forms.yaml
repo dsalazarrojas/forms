@@ -4,201 +4,111 @@ inputSchema:
     title: Wellness Lab Preparation Checklist
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: The full name of the patient being prepared for the lab visit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: lab_details
-      label: Lab Details
-      hint: null
+      name: patient_id
+      label: Patient ID
+      hint: The patient's ID or record number, so results are matched correctly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: appointment_info
-      label: Appointment Information
-      hint: null
-      type: text
+      name: appointment_date
+      label: Appointment Date
+      hint: The date of the lab appointment.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: pre_lab_steps
-      label: Pre-Lab Steps
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Other
+      name: appointment_time
+      label: Appointment Time
+      hint: The time of the lab appointment.
+      type: time
+      options: []
       required: true
     - id: 5
-      name: lab_results
-      label: Lab Results
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Other
+      name: ordering_physician
+      label: Ordering Physician
+      hint: The physician who ordered the lab tests for this visit.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: physician_info
-      label: Physician Information
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Other
+      name: lab_tests
+      label: Tests Ordered
+      hint: List the lab tests ordered for this visit, exactly as they appear on the order.
+      type: text
+      options: []
       required: true
     - id: 7
-      name: patient_history
-      label: Patient History
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: fasting_required
+      label: Fasting Required
+      hint: Did the ordering physician require fasting for any of these tests?
       type: select_one
       options:
-      - None
-      - Other
+      - 'Yes'
+      - 'No'
+      - Not Specified
+      required: true
+    - id: 8
+      name: fasting_completed
+      label: Patient Fasted
+      hint: Confirm the patient has completed the required fast before collection.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
-      name: test_results
-      label: Test Results
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: medications_taken
+      label: Medications Taken
+      hint: Optional. List any medications the patient has taken recently that could affect the results.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: pre_lab_steps
+      label: Pre-Lab Steps Completed
+      hint: Check each preparation step that has been completed for this patient.
+      type: select_multiple
+      options:
+      - Identification Confirmed
+      - Consent Reviewed
+      - Fasting Instructions Reviewed
+      - Hydration Instructions Reviewed
+      - Prior Results Available
+      required: true
+    - id: 11
+      name: test_results_reviewed
+      label: Prior Results Reviewed
+      hint: Were previous lab results reviewed as part of this preparation?
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 11
-      name: lab_tests
-      label: Lab Tests
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Not Applicable
+      required: true
     - id: 12
-      name: test_results_notes
-      label: Test Results Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
       name: lab_status
       label: Lab Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 14
-      name: contact_info
-      label: Contact Information
-      hint: null
+      hint: Where the patient's lab visit stands right now.
       type: select_one
       options:
-      - None
-      - Other
+      - Scheduled
+      - Ready For Collection
+      - Collected
+      - Results Pending
+      - Results Received
       required: true
-    - id: 15
-      name: physician_comments
-      label: Physician Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: lab_info
-      label: Lab Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: test_results_status
-      label: Test Results Status
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Other
-      required: true
-    - id: 18
-      name: lab_report
-      label: Lab Report
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: patient_info
-      label: Patient Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: physician_info
-      label: Physician Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: lab_status_update
-      label: Lab Status Update
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: contact
-      label: Contact
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Other
-      required: true
-    - id: 24
-      name: test_results_notes
-      label: Test Results Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: additional_info
-      label: Additional Info
-      hint: null
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything the lab or ordering physician should know before collection.
       type: text
       options: []
       required: false

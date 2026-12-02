@@ -4,156 +4,122 @@ inputSchema:
     title: Gaming Community Network Membership Form
     pages:
     - id: 1
-      name: membership_form_1
+      name: welcome_note
       label: Welcome to the Gaming Community
-      hint: null
-      type: text
+      hint: Fill out this form to apply for membership in the Gaming Community Network. It takes about five minutes.
+      type: note
       options: []
       required: false
     - id: 2
-      name: name
-      label: Name
-      hint: Your name
+      name: full_name
+      label: Full Name
+      hint: Enter your full name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Use an email you check regularly — this is how we send membership updates.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
-      type: text
+      label: Phone Number
+      hint: Optional, but useful if we need to reach you quickly.
+      type: phone
       options: []
-      required: true
+      required: false
     - id: 5
       name: username
-      label: Username
-      hint: null
+      label: Desired Username
+      hint: Choose the name you want to be known by in the community.
       type: text
       options: []
       required: true
     - id: 6
-      name: password
-      label: Password
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: membership_status
-      label: Membership Status
-      hint: null
+      name: membership_type
+      label: Membership Type
+      hint: Pick the membership you are applying for.
       type: select_one
       options:
-      - Member
-      - Not Member
-      - Member in Progress
+      - Standard Member
+      - Premium Member
+      - Community Leader
+      - Not sure yet
       required: true
-    - id: 8
+    - id: 7
       name: gaming_experience
       label: Gaming Experience
-      hint: null
+      hint: How long have you been gaming?
       type: select_one
       options:
+      - Less than 1 year
       - 1-2 years
       - 3-5 years
       - More than 5 years
-      - Not a gamer
+      - I'm new and just starting
       required: true
+    - id: 8
+      name: favorite_game
+      label: Favorite Game
+      hint: Tell us the game you enjoy most right now.
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: gaming_experience
-      label: Gaming Experience
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: game
-      label: Favorite Game
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: game
-      label: Favorite Game
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
       name: game_genre
       label: Favorite Game Genre
-      hint: null
+      hint: Choose the type of games you usually play.
       type: select_one
       options:
       - RPG
       - FPS
-      - RTS
-      - Strategy
+      - RTS / Strategy
       - Sports
+      - Battle Royale
+      - Indie / Casual
+      - Other
+      required: false
+    - id: 10
+      name: desired_role
+      label: Role You're Interested In
+      hint: Optional. Tell us if you want to help lead or moderate events.
+      type: select_one
+      options:
+      - Member
+      - Event Moderator
+      - Community Leader
+      - Just here to play
+      required: false
+    - id: 11
+      name: community_of_interest
+      label: Community You Want to Join
+      hint: Enter the name of the specific gaming community or clan you want to join, if any.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: preferred_join_date
+      label: Preferred Start Date
+      hint: When would you like your membership to begin?
+      type: date
+      options: []
       required: false
     - id: 13
-      name: game_genre
-      label: Favorite Game Genre
-      hint: null
-      type: note
+      name: how_you_heard
+      label: How Did You Hear About Us?
+      hint: For example, a friend, social media, or a gaming event.
+      type: text
       options: []
       required: false
     - id: 14
-      name: role
-      label: Role in the Gaming Community
-      hint: null
+      name: agree_to_rules
+      label: I Agree to the Community Rules and Code of Conduct
+      hint: Membership requires following the community's rules and treating other players with respect.
       type: select_one
       options:
-      - Leader
-      - Moderator
-      - Member
-      - Other
-      required: false
-    - id: 15
-      name: role
-      label: Role in the Gaming Community
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: gaming_community
-      label: Gaming Community
-      hint: null
-      type: select_one
-      options:
-      - Community1
-      - Community2
-      - Community3
-      required: false
-    - id: 17
-      name: gaming_community
-      label: Gaming Community
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: join_date
-      label: Join Date
-      hint: null
-      type: date
-      options: []
+      - 'Yes, I agree'
+      - 'No'
       required: true
-    - id: 19
-      name: join_date
-      label: Join Date
-      hint: null
-      type: time
-      options: []
-      required: false

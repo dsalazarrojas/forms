@@ -5,141 +5,132 @@ inputSchema:
     pages:
     - id: 1
       name: patient_safety_risks
-      label: What are the perceived safety risks to the patient?
-      hint: null
+      label: What safety risks did you notice during your care?
+      hint: Describe any safety concerns you noticed while receiving care.
       type: text
       options: []
       required: false
     - id: 2
       name: patient_safety_suggestions
-      label: How would you suggest patient safety protocols?
-      hint: null
+      label: How would you improve our patient safety protocols?
+      hint: Share your ideas for improving patient safety.
       type: text
       options: []
       required: false
     - id: 3
       name: patient_safety_response
-      label: How safe do you feel when receiving care from our healthcare team?
-      hint: null
-      type: date
-      options: []
+      label: How safe did you feel while receiving care?
+      hint: Choose the option that best matches how safe you felt.
+      type: select_one
+      options:
+      - Very Safe
+      - Safe
+      - Neutral
+      - Unsafe
+      - Very Unsafe
       required: false
     - id: 4
       name: patient_safety_team_interactions
-      label: How safe do you feel when interacting with our healthcare team?
-      hint: null
+      label: How safe did you feel when interacting with our healthcare team?
+      hint: Choose how often you felt safe during your interactions.
       type: select_one
       options:
       - Always
+      - Most of the time
       - Sometimes
       - Rarely
+      - Never
       required: false
     - id: 5
       name: safety_incidents
       label: Have you experienced any safety incidents or near misses?
-      hint: null
-      type: checkbox
+      hint: Select Yes if you experienced any safety incident or near miss during your care.
+      type: select_one
       options:
-      - Option A
-      - Option B
+      - 'Yes'
+      - 'No'
+      - Not Sure
       required: false
     - id: 6
       name: patient_safety_training
       label: Do you feel we provide adequate training on patient safety?
-      hint: null
+      hint: Choose the option that matches your opinion.
       type: select_one
       options:
+      - Strongly Agree
       - Agree
-      - Disagree
       - Neutral
+      - Disagree
+      - Strongly Disagree
       required: false
     - id: 7
       name: safety_issues
       label: Have you noticed any safety-related issues or concerns?
-      hint: null
+      hint: Describe any safety issues you noticed during your care.
       type: text
       options: []
       required: false
     - id: 8
       name: patient_safety_perception
       label: What is your overall perception of patient safety in our healthcare setting?
-      hint: null
-      type: text
-      options: []
+      hint: Choose the option that best reflects your overall impression.
+      type: select_one
+      options:
+      - Excellent
+      - Very Good
+      - Good
+      - Fair
+      - Poor
       required: false
     - id: 9
       name: patient_safety_suggestions_improve
-      label: What is your experience with reporting safety incidents in our healthcare
-        setting?
-      hint: null
+      label: What is your experience with reporting safety incidents in our healthcare setting?
+      hint: Describe how easy or difficult it was to report a safety concern.
       type: text
       options: []
       required: false
     - id: 10
       name: patient_safety_protocol_implement
       label: What safety protocols do you suggest we implement to prevent future incidents?
-      hint: null
+      hint: Share any protocols or processes you would like to see added.
       type: text
       options: []
       required: false
     - id: 11
       name: patient_safety_response_time
-      label: Patient Safety Response Time
-      hint: null
-      type: time
-      options: []
+      label: How quickly did our team respond to your safety concerns?
+      hint: Choose how long it took to get a response.
+      type: select_one
+      options:
+      - Within 15 minutes
+      - Within an hour
+      - Within a day
+      - More than a day
+      - Not applicable
       required: false
     - id: 12
       name: patient_safety_suggestions_improvement
       label: Do you have any safety-related suggestions for improvement?
-      hint: null
+      hint: Share any suggestions for improving patient safety.
       type: text
       options: []
       required: false
     - id: 13
-      name: patient_safety_reporting
-      label: Patient Safety Reporting
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: patient_safety_response_protocol
       label: How do you feel about our response to patient safety concerns?
-      hint: null
-      type: select_multiple
+      hint: Choose how responsive our team was to your concerns.
+      type: select_one
       options:
-      - Always
-      - Mostly
-      - Sometimes
-      - Rarely
-      - Never
+      - Always responsive
+      - Mostly responsive
+      - Sometimes responsive
+      - Rarely responsive
+      - Never responsive
       required: false
-    - id: 15
+    - id: 14
       name: patient_safety_suggestions_improve_incident
       label: What safety-related incidents have you noticed?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: patient_safety_suggestions_improvement_incident
-      label: Patient Safety Suggestions Improvement Incident
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: patient_safety_response_time_protocol
-      label: Patient Safety Response Time Protocol
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: patient_safety_response_concerns
-      label: What is your feedback on our response to patient safety concerns?
-      hint: null
+      hint: Describe any safety incidents or near misses you observed.
       type: text
       options: []
       required: false

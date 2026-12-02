@@ -1,196 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_agent_service_experience_survey
+    title: Real Estate Agent Service Experience Survey
     pages:
     - id: 1
+      name: agent_name
+      label: Agent Name
+      hint: Enter the name of the agent who helped you, if you remember.
+      type: text
+      options: []
+      required: false
+    - id: 2
+      name: transaction_type
+      label: Transaction Type
+      hint: Choose the kind of transaction your agent handled for you.
+      type: select_one
+      options:
+      - Buying
+      - Selling
+      - Renting
+      - Both buying and selling
+      required: false
+    - id: 3
       name: first_interaction
       label: First Interaction
-      hint: null
-      type: select_multiple
+      hint: Rate your first contact with the team.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 2
-      name: communication
-      label: Communication
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: response_to_inquiries
-      label: Response to Inquiries
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
       required: true
     - id: 4
-      name: service_quality
-      label: Service Quality
-      hint: null
-      type: select_multiple
+      name: communication
+      label: Communication
+      hint: Rate how well the agent kept you informed throughout the process.
+      type: select_one
       options:
-      - Good
-      - Poor
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
       required: true
     - id: 5
-      name: knowledge
-      label: Knowledge
-      hint: null
-      type: select_multiple
+      name: response_to_inquiries
+      label: Response to Inquiries
+      hint: Rate how quickly your questions were answered.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very Fast
+      - Fast
+      - Average
+      - Slow
+      - Very Slow
       required: true
     - id: 6
-      name: professionalism
-      label: Professionalism
-      hint: null
-      type: select_multiple
+      name: knowledge
+      label: Market Knowledge
+      hint: Rate the agent's knowledge of the market and local area.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Excellent
+      - Good
+      - Average
+      - Below Average
+      - Poor
       required: true
     - id: 7
-      name: overall_experience
-      label: Overall Experience
-      hint: null
-      type: select_multiple
+      name: professionalism
+      label: Professionalism
+      hint: Rate the agent's professionalism throughout the process.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Excellent
+      - Good
+      - Average
+      - Below Average
+      - Poor
       required: true
     - id: 8
+      name: overall_experience
+      label: Overall Experience
+      hint: Rate your overall experience with our team.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Below Average
+      - Poor
+      required: true
+    - id: 9
       name: would_recommend
-      label: Would Recommend
-      hint: null
-      type: select_multiple
+      label: Would You Recommend Us?
+      hint: Let us know whether you would recommend our services to others.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
-    - id: 9
-      name: feedback
-      label: Additional Feedback
-      hint: null
-      type: note
-      options: []
+      - Not sure
       required: true
     - id: 10
-      name: email
-      label: Email
-      hint: Enter your email address
-      type: email
+      name: feedback
+      label: Additional Feedback
+      hint: Share what we did well or where we could improve.
+      type: text
       options: []
       required: false
     - id: 11
-      name: contact_number
-      label: Contact Number
-      hint: Enter your contact number
+      name: your_name
+      label: Your Name
+      hint: Optional — your name helps us follow up on your feedback.
       type: text
       options: []
       required: false
     - id: 12
-      name: feedback_email
-      label: Email
-      hint: Enter your email address
+      name: your_email
+      label: Your Email
+      hint: Optional — we will only use this to follow up on your feedback.
       type: email
       options: []
-      required: true
-    - id: 13
-      name: feedback_contact_number
-      label: Contact Number
-      hint: Enter your contact number
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: feedback_name
-      label: Name
-      hint: Enter your name
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: feedback_company
-      label: Company
-      hint: Enter your company name
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: feedback_position
-      label: Position
-      hint: Enter your position
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: feedback_department
-      label: Department
-      hint: Enter your department
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: feedback_date
-      label: Date
-      hint: Enter the date
-      type: date
-      options: []
-      required: true
-    - id: 19
-      name: feedback_time
-      label: Time
-      hint: Enter the time
-      type: time
-      options: []
-      required: true
-    - id: 20
-      name: feedback_duration
-      label: Duration
-      hint: Enter the duration of the interaction
-      type: time
-      options: []
-      required: true
-    - id: 21
-      name: feedback_comments
-      label: Comments
-      hint: Enter your comments
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: feedback_rating
-      label: Rating
-      hint: Enter your rating (1-5)
-      type: number
-      options: []
-      required: true
-    - id: 23
-      name: feedback_score
-      label: Feedback Score
-      hint: Enter your feedback score
-      type: number
-      options: []
-      required: true
-    - id: 24
-      name: feedback_suggestions
-      label: Suggestions
-      hint: Enter your suggestions
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: submitted
-      label: Submitted
-      hint: Enter the date the feedback was submitted
-      type: date
-      options: []
-      required: true
+      required: false

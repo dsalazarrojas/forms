@@ -1,61 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: valentines_day_cookie_class_enrollment_form
+    title: Valentine's Day Cookie Class Enrollment
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: The name you go by - it will be on your place setting and take-home box.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 3
-      name: participant_phone
-      label: Participant Phone
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Your last name so we can match you to the right reservation.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: participant_email
-      label: Participant Email
-      hint: null
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Where we send your confirmation, supply list, and any schedule changes.
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: participant_phone
+      label: Phone Number
+      hint: Optional - useful only if a class is rescheduled at short notice.
+      type: text
       options: []
       required: false
     - id: 5
-      name: participant_address
-      label: Participant Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: participant_email
+      label: Session Preference
+      hint: Pick the time that works best for you - exact dates are listed on the class page.
+      type: select_one
+      options:
+      - Morning session
+      - Afternoon session
+      - Evening session
+      required: true
     - id: 6
-      name: participant_city
-      label: Participant City
-      hint: null
+      name: participant_address
+      label: Street Address
+      hint: Only needed if you requested a mailed take-home decorating kit. Leave blank otherwise.
       type: text
       options: []
       required: false
     - id: 7
-      name: participant_state
-      label: Participant State
-      hint: null
+      name: participant_city
+      label: City
+      hint: City for your kit delivery, if applicable.
       type: text
       options: []
       required: false
     - id: 8
-      name: participant_zip
-      label: Participant Zip
-      hint: null
-      type: number
+      name: participant_state
+      label: State or Region
+      hint: State or region for your kit delivery, if applicable.
+      type: text
       options: []
       required: false
+    - id: 9
+      name: participant_zip
+      label: ZIP or Postal Code
+      hint: Postal code for your kit delivery, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: dietary_restrictions
+      label: Food Allergies or Dietary Restrictions
+      hint: Select everything that applies so we can adjust what's on your workstation. Choose "None" if there are none.
+      type: select_multiple
+      options:
+      - None
+      - Nuts
+      - Dairy
+      - Eggs
+      - Gluten
+      - Other (noted below)
+      required: true
+    - id: 11
+      name: experience_level
+      label: Decorating Experience
+      hint: Helps the instructor pace the demos - pick whichever feels closest.
+      type: select_one
+      options:
+      - Complete beginner
+      - Decorated a few times
+      - Confident home baker
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Allergy details beyond the list above, seating requests, or questions about the class.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: agreement
+      label: Class Policy Acknowledgment
+      hint: Confirm you have read the class policies. This acknowledgment is not a legal signature.
+      type: select_one
+      options:
+      - I understand seats are confirmed on a first-paid basis and fees are non-refundable within 72 hours of class
+      required: true

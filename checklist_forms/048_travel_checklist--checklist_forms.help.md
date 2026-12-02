@@ -1,37 +1,39 @@
-# travel_checklist - Help Guide
+# Trip Preparation and Travel Details Checklist - Help Guide
 
 ## Purpose
-The travel_checklist form is designed to collect and document travel information, including pre-trip planning, flight details, travel documents, and other relevant data. This form helps ensure that all necessary information is captured and recorded for administrative purposes.
+This checklist helps a traveler (or a travel coordinator booking on someone's behalf) pull the key details of an upcoming trip into one place before departure day. It records where you are going, when, how, and where you are staying, then walks through the documents and essentials that most often get forgotten. Completed once per trip, it doubles as a leave-behind summary for family or colleagues who need to reach you.
 
 ## How To Complete This Form
-1. Review the form carefully and ensure you have all the necessary information before proceeding.
-2. Select the options relevant to your travel needs for each field.
-3. Fill out the form accordingly, and make sure to enter accurate and clear information for each field.
+1. Start with the basics: traveler name, destination, and departure location and date.
+2. Add flight or service numbers, accommodation details, and your return date if the trip is round-trip.
+3. Work through the Travel Documents Confirmed list and tick only what you have actually located and verified.
+4. Use the Packing Checklist as you pack - it covers the categories travelers most often miss.
+5. Enter an emergency contact, plus any agency details, special requests, and final notes.
 
 ## Field-by-Field Explanation
 
-* **Pre Trip Planning (1, select_multiple)**: Select Yes or No to indicate if pre-trip planning has been done.
-* **flight_details (2, select_multiple)**: Select Yes or No to indicate if flight details are available.
-* **Travel Documents (3, select_multiple)**: Select Yes or No to indicate if travel documents are required or available.
-* **Flight Numbers (4, select_multiple)**: Select Yes or No to indicate if flight numbers are available.
-* **Flight Dates (5, select_multiple)**: Select Yes or No to indicate if flight dates are available.
-* **Travel Agency Info (6, select_multiple)**: Select Yes or No to indicate if travel agency information is available.
-* **Contact Info (7, select_multiple)**: Select Yes or No to indicate if contact information is available.
-* **Travel Type (8, select_multiple)**: Select Yes or No to indicate if travel type is available.
-* **travel_dates_time (9, select_multiple)**: Select Yes or No to indicate if travel dates and time are available.
-* **travel_destination (10, text)**: Enter the destination of your travel.
-* **departure_port (11, text)**: Enter the departure port or airport code.
-* **flight_number (12, text)**: Enter the flight number.
-* **flight_number1 (13, text)**: Enter an alternative flight number (if applicable).
-* **travel_time (14, text)**: Enter the travel time.
-* **travel_date (15, date)**: Enter the travel date.
-* **travel_date1 (16, date)**: Enter an alternative travel date (if applicable).
-* **travel_date2 (17, date)**: Enter another travel date (if applicable).
-* **travel_date3 (18, date)**: Enter another travel date (if applicable).
-* **travel_time1 (19, time)**: Enter the travel time for your first destination.
-* **travel_time2 (20, time)**: Enter the travel time for your second destination (if applicable).
-* **travel_time3 (21, time)**: Enter the travel time for your third destination (if applicable).
-* **travel_note (22, note)**: Enter any additional travel notes or comments.
-* **travel_note1 (23, note)**: Enter an alternative travel note (if applicable).
-* **travel_note2 (24, note)**: Enter another travel note (if applicable).
-* **Assigned To (25, select_one)**: Select Yes or No to indicate if the travel is assigned to someone else.
+* **Traveler Name** (`traveler_name`, text, required) - Who is taking the trip; match the name on your ID for bookings.
+* **Destination** (`trip_destination`, text, required) - The city and country (or cities) on this trip.
+* **Departure Location** (`departure_location`, text, required) - Where the journey starts.
+* **Departure Date** (`departure_date`, date, required) - The day you leave.
+* **Departure Time** (`departure_time`, time, optional) - Scheduled departure time in local time at the departure point.
+* **Return Date** (`return_date`, date, optional) - When you come back; skip it for one-way travel.
+* **Flight or Service Numbers** (`flight_numbers`, text, optional) - Each leg's number in order, including connections.
+* **Accommodation Details** (`accommodation_details`, text, optional) - Where you are staying, with address and confirmation number.
+* **Travel Documents Confirmed** (`travel_documents`, select_multiple, required) - Every document you have verified for this trip, from passport to car-rental license.
+* **Packing Checklist** (`packed_essentials`, select_multiple, optional) - Categories to tick off as you pack: adapters, medications, clothing, toiletries, payment methods, document copies.
+* **Emergency Contact** (`emergency_contact`, text, required) - Who should be contacted if something happens during the trip.
+* **Booking Agent or Agency** (`travel_agency_info`, text, optional) - Who arranged the trip and how to reach them.
+* **Special Requests or Accessibility Needs** (`special_requests`, text, optional) - Anything pre-arranged with carriers or hotels.
+* **Notes** (`travel_notes`, text, optional) - Practical extras like airport parking, pet care, or mail holds while away.
+
+## Tips
+* Verify document validity rules before ticking them off - many destinations require a passport valid for six months beyond your return date, and visa rules change often; check official government sources.
+* Keep digital copies of confirmed documents separate from the originals when traveling.
+* Share the completed checklist with your emergency contact so they know your itinerary.
+
+## Before publishing
+* Customize the Travel Documents Confirmed options for your audience - domestic travelers rarely need visas, while international trips may require entry permits or health certificates depending on destination rules at the time of travel.
+* Consider adding company-specific items (expense approval, travel authorization number) if this will be used for business travel.
+* Entry requirements, health certificates, and travel advisories change frequently - link this form to your official government travel guidance rather than baking advice into the form itself.
+* Decide whether completed checklists are stored (personal use versus HR/travel-file retention) and tell users which before rollout.

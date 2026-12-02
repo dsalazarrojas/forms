@@ -1,31 +1,30 @@
-# journeys_team_group_bookings_form - Help Guide
+# Journeys Team Group Booking Request - Help Guide
+
 ## Purpose
-This form is used to create a new group booking for a team within the organization. It is intended for booking team activities or events, such as meetings, workshops, or training sessions.
+This form lets organizations and group leaders request a team journey or group experience with Journeys. The bookings team uses it to collect group size, preferred dates, journey type, and contact details so they can check availability, prepare logistics, and confirm the reservation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide the team's group name.
-2. Select the start date of the booking.
-3. Select the end date of the booking.
-4. Choose the start time of the booking.
-5. Choose the end time of the booking.
-6. Identify the team leader or person in charge of the group.
-7. Enter the email address of the team leader or contact person.
-8. Provide the phone number of the team leader or contact person.
+1. Enter your team or group name and the primary contact's name, email, and phone.
+2. Indicate the number of participants, journey type, and preferred start and end dates, adding an alternative date if you are flexible.
+3. Set a preferred start time if relevant, note any special requirements, and add any additional context before submitting.
 
 ## Field-by-Field Explanation
-
-* **Team Group Name (team_group_name)**: A text field for the name of the team group making the booking. Enter the name of the team you represent.
-* **Start Date (start_date)**: A date field for selecting the date when the activity or event will start. Use the date picker to choose the correct date.
-* **End Date (end_date)**: A date field for selecting the date when the activity or event will end. Use the date picker to choose the correct date.
-* **Booking Start Time (booking_start_time)**: A time field for selecting the start time of the activity or event. Use the time picker to choose the correct start time.
-* **Booking End Time (end_time)**: A time field for selecting the end time of the activity or event. Use the time picker to choose the correct end time.
-* **Team Leader (team_leader)**: A text field to identify the person in charge of the team making the booking.
-* **Email (email)**: A field for entering the email address of the team leader or contact person.
-* **Phone (phone)**: A field for entering the phone number of the team leader or contact person.
+- **Team or Group Name** (`group_name`, text, required): Name of the team, department, or organization requesting the booking.
+- **Contact Person** (`contact_person`, text, required): Person authorized to confirm the booking.
+- **Contact Email** (`contact_email`, email, required): Email for confirmations and pre-journey information.
+- **Contact Phone** (`contact_phone`, text, required): Phone for day-of logistics.
+- **Number of Participants** (`number_of_participants`, number, required): Total headcount including group leaders.
+- **Journey Type** (`journey_type`, select_one, required): Day Journey, Overnight Journey, Multi-Day Expedition, Workshop or Training, or Other.
+- **Preferred Start Date** (`preferred_start_date`, date, required): First-choice start date.
+- **Preferred End Date** (`preferred_end_date`, date, required): End date; use the same date for single-day journeys.
+- **Alternative Date (If First Choice Unavailable)** (`alternative_date`, text, optional): Backup date range if you are flexible.
+- **Preferred Start Time** (`start_time`, time, optional): Desired start time on the first day.
+- **Special Requirements or Accessibility Needs** (`special_requirements`, text, optional): Dietary, mobility, or medical needs the team should prepare for.
+- **Additional Notes** (`additional_notes`, text, optional): Goals for the journey or other context that will help the team tailor the experience.
 
 ## Tips
-- Ensure all required fields are completed accurately to avoid form submission issues.
-- Use the correct date and time format as provided in the date and time pickers.
-- Verify your team group details and contact information before submitting the form.
+- Book as early as possible — group journeys need lead time for staffing and permits.
+- Provide an accurate headcount; fees and equipment are based on participant numbers and last-minute changes may affect availability.
+
+## Before Publishing
+Submitting this form requests availability only — it does not guarantee a date, price, or booking until the Journeys team confirms in writing. Publish the cancellation, payment, and refund terms alongside the form, confirm real calendar availability before confirming, and avoid implying the journey is risk-free — outdoor and team activities carry inherent physical demands so advise participants to disclose relevant health conditions. Keep group contact data limited to operations staff and handle any health or accessibility information with extra privacy care.

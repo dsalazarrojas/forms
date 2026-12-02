@@ -5,57 +5,57 @@ inputSchema:
     pages:
     - id: 1
       name: first_name
-      label: First name
-      hint: null
+      label: First Name
+      hint: Your first name.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
-      label: Last name
-      hint: null
+      label: Last Name
+      hint: Your last name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: We'll send your seminar confirmation and materials to this address.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Optional. Only used if organizers need to reach you about the seminar.
       type: text
       options: []
       required: false
     - id: 5
       name: job_title
-      label: Job title
-      hint: null
+      label: Job Title
+      hint: Your current job title or position.
       type: text
       options: []
       required: true
     - id: 6
       name: company
       label: Company
-      hint: null
+      hint: The company or organization you work for.
       type: text
       options: []
       required: true
     - id: 7
-      name: department
-      label: Department
-      hint: null
+      name: industry
+      label: Industry
+      hint: Optional. The industry your company operates in (for example, retail or SaaS).
       type: text
       options: []
       required: false
     - id: 8
       name: role
-      label: Role
-      hint: null
+      label: Work Areas
+      hint: Select all areas your work touches so we can tailor the seminar content.
       type: select_multiple
       options:
       - Sales
@@ -66,51 +66,9 @@ inputSchema:
       - Other
       required: true
     - id: 9
-      name: job_description
-      label: Job description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: job_function
-      label: Job function
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: industry
-      label: Industry
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
       name: event_type
-      label: Event type
-      hint: null
+      label: Session Format
+      hint: Choose the format of the session you're registering for.
       type: select_one
       options:
       - Webinar
@@ -119,79 +77,40 @@ inputSchema:
       - Workshop
       - Other
       required: true
-    - id: 16
+    - id: 10
       name: event_date
-      label: Event date
-      hint: null
+      label: Session Date
+      hint: Pick the date of the session you'll attend.
       type: date
       options: []
       required: true
-    - id: 17
+    - id: 11
       name: event_time
-      label: Event time
-      hint: null
+      label: Session Time
+      hint: Pick the time of the session you'll attend.
       type: time
       options: []
       required: true
-    - id: 18
-      name: segment
-      label: Segment
-      hint: null
-      type: select_multiple
-      options:
-      - Sales
-      - Marketing
-      - Product
-      - Customer
-      - Finance
-      - Other
-      required: true
-    - id: 19
-      name: follow_up
-      label: Follow-up
-      hint: null
+    - id: 12
+      name: learning_goals
+      label: Learning Goals
+      hint: Optional. What do you hope to take away from the seminar?
       type: text
       options: []
-      required: true
-    - id: 20
+      required: false
+    - id: 13
       name: agree_terms
-      label: Agree terms
-      hint: null
-      type: text
-      options: []
+      label: Terms Agreement
+      hint: Confirm you accept the seminar's terms and conditions.
+      type: select_one
+      options:
+      - I agree to the terms and conditions
+      - I don't agree to the terms and conditions
       required: true
-    - id: 21
+    - id: 14
       name: notes
       label: Notes
-      hint: null
+      hint: Optional. Anything else the organizers should know.
       type: note
       options: []
       required: false
-    - id: 22
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 23
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: confirm_email
-      label: Confirm email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 25
-      name: confirm_phone
-      label: Confirm phone
-      hint: null
-      type: text
-      options: []
-      required: true

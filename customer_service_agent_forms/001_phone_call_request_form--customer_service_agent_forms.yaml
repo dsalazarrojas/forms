@@ -1,77 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: phone_call_request_form
+    title: Customer Call-Back Request
     pages:
     - id: 1
       name: contact_info
-      label: Contact Information
-      hint: null
+      label: Full Name
+      hint: Enter your name so we know who to ask for when we call.
       type: text
       options: []
       required: true
     - id: 2
       name: reason
-      label: reason_for_phone_call
-      hint: null
-      type: text
-      options: []
+      label: Reason for Call
+      hint: Pick the general topic of your call so we route it to the right team.
+      type: select_one
+      options:
+      - Billing question
+      - Technical support
+      - Order status
+      - Product question
+      - Complaint
+      - Other
       required: true
     - id: 3
       name: customer_request
-      label: Reason for Phone Call
-      hint: null
+      label: Describe Your Request
+      hint: Add a sentence or two of detail. The more you share, the better prepared we will be.
       type: text
       options: []
       required: true
     - id: 4
       name: notes
-      label: Notes
-      hint: null
+      label: Additional Notes
+      hint: Optional. Account numbers, order numbers, or anything else worth knowing before the call.
       type: text
       options: []
       required: false
     - id: 5
       name: contact_info_email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Optional. Where we send the confirmation and any follow-up in writing.
       type: email
       options: []
       required: false
     - id: 6
       name: customer_service_agent
-      label: Customer Service Agent
-      hint: null
+      label: How Soon Do You Need the Call?
+      hint: Tell us whether this is urgent, can wait a few days, or is flexible.
       type: select_one
       options:
-      - Agent 1
-      - Agent 2
+      - As soon as possible
+      - Within a few days
+      - Flexible
       required: true
     - id: 7
       name: customer_service_agent_phone
-      label: Customer Service Agent Phone
-      hint: null
+      label: Your Phone Number
+      hint: Enter the number we should dial, including country or area code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: date
-      label: Date
-      hint: null
+      label: Preferred Call Date
+      hint: Pick the date you would like to hear from us.
       type: date
       options: []
       required: true
     - id: 9
       name: time
-      label: Time
-      hint: null
+      label: Preferred Call Time
+      hint: Pick the time you would like the call, in your local time zone.
       type: time
-      options: []
-      required: true
-    - id: 10
-      name: confirm_date
-      label: Confirm Date
-      hint: null
-      type: date
       options: []
       required: true

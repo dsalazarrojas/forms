@@ -4,48 +4,113 @@ inputSchema:
     title: Workplace Safety Audit Survey
     pages:
     - id: 1
-      name: general_safety_questions
-      label: General Safety Questions
-      hint: null
+      name: auditor_name
+      label: Auditor name
+      hint: Enter the name of the person completing this audit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: workplace_safety_procedure
-      label: Workplace Safety Procedure
-      hint: null
+      name: department_area
+      label: Department or work area being audited
+      hint: Enter the department, floor, or area this audit covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: incident_report
-      label: Incident Report
-      hint: null
-      type: note
+      name: audit_date
+      label: Date of audit
+      hint: Enter the date the audit is performed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: hazards_identified
-      label: Hazards Identified
-      hint: null
-      type: select_multiple
+      name: walkway_safety
+      label: Are walkways, aisles, and exits clear of obstructions?
+      hint: Check that nothing blocks walkways or emergency exits.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - Not applicable
+      required: true
     - id: 5
-      name: corrective_action
-      label: Corrective Action
-      hint: null
+      name: hazardous_chemicals
+      label: Are hazardous chemicals stored and labeled correctly?
+      hint: Verify containers are properly labeled and stored in approved areas.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 6
-      name: employee_comments
-      label: Employee Comments
-      hint: null
-      type: note
+      name: emergency_equipment
+      label: Are fire extinguishers and first-aid kits accessible and in date?
+      hint: Confirm equipment is reachable, unobstructed, and within its service window.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 7
+      name: ppe_usage
+      label: Are employees wearing the required personal protective equipment?
+      hint: Confirm PPE is being worn where the work requires it.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 8
+      name: machine_guards
+      label: Are machine guards and safety devices in place?
+      hint: Check that all machinery has the required guards fitted.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: false
+    - id: 9
+      name: electrical_safety
+      label: Are electrical cords and outlets in good condition, with no visible damage or overloaded sockets?
+      hint: Look for frayed cords, exposed wiring, and overloaded power strips.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: false
+    - id: 10
+      name: hazards_identified
+      label: Describe any hazards identified during this audit
+      hint: List each hazard you found and its location. Leave blank if none were found.
+      type: text
       options: []
       required: false
+    - id: 11
+      name: corrective_action
+      label: Corrective action taken or planned
+      hint: Describe the action taken now or scheduled to fix any hazards found.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: follow_up_date
+      label: Follow-up date for corrective actions
+      hint: Enter the date by which the corrective actions should be completed, if applicable.
+      type: date
+      options: []
+      required: false
+    - id: 13
+      name: auditor_signoff
+      label: I confirm the information above is accurate to the best of my knowledge.
+      hint: Choose 'Yes, I confirm' to complete the audit.
+      type: select_one
+      options:
+      - Yes, I confirm
+      - 'No'
+      required: true

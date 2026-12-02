@@ -1,168 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: risk_control_maturity_survey
+    title: Risk Control Maturity Self-Assessment
     pages:
     - id: 1
-      name: risk_control_maturity
-      label: Risk Control Maturity
-      hint: null
-      type: number
+      name: organization_name
+      label: Organization Name
+      hint: Enter the legal name of the organization being assessed
+      type: text
       options: []
       required: true
     - id: 2
-      name: organizational_level
-      label: Organizational Level
-      hint: null
-      type: select_one
-      options:
-      - level 1
-      - level 2
-      - level 3
-      required: false
+      name: respondent_name
+      label: Your Name
+      hint: Enter your name as the person completing this assessment
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: risk_control_practices
-      label: Risk Control Practices
-      hint: null
-      type: note
+      name: respondent_role
+      label: Your Role
+      hint: Enter your position, such as Risk Manager or Compliance Lead
+      type: text
       options: []
       required: true
     - id: 4
-      name: risk_management_approach
-      label: Risk Management Approach
-      hint: null
-      type: note
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter the date you are completing this self-assessment
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: process_maturity
-      label: Process Maturity
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: organizational_level
+      label: Overall Maturity Level
+      hint: Select the level that honestly describes practice today, not what is planned
+      type: select_one
+      options:
+      - Initial (ad hoc, undocumented)
+      - Developing (documented but inconsistent)
+      - Defined (standardized across most units)
+      - Managed (measured and monitored)
+      - Optimized (continuously improving)
+      required: true
     - id: 6
-      name: risk_control_capabilities
-      label: Risk Control Capabilities
-      hint: null
+      name: documented_policies
+      label: Policy Documentation
+      hint: Select how far risk policy documentation has progressed
+      type: select_one
+      options:
+      - Formal policy approved by leadership
+      - Policy in draft
+      - No documented policy
+      required: true
+    - id: 7
+      name: control_activities
+      label: Control Activities in Place
+      hint: Tick every activity that genuinely runs on a regular basis today
       type: select_multiple
       options:
-      - control 1
-      - control 2
-      - control 3
-      - control 4
-      - control 5
-      - control 6
-      required: false
-    - id: 7
-      name: risk_management_process
-      label: Risk Management Process
-      hint: null
-      type: select_one
-      options:
-      - process 1
-      - process 2
-      - process 3
-      required: false
+      - Maintained risk register
+      - Periodic access reviews
+      - Incident reporting process
+      - Vendor due diligence checks
+      - Insurance coverage review
+      - Internal audits
+      required: true
     - id: 8
-      name: risk_assessment
-      label: Risk Assessment
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: risk_management_plan
-      label: Risk Management Plan
-      hint: null
+      name: incident_tracking
+      label: Incident Tracking
+      hint: Select how incidents and near-misses are recorded
       type: select_one
       options:
-      - plan 1
-      - plan 2
-      - plan 3
+      - Central system with follow-up actions
+      - Ad hoc records in various places
+      - Not tracked
+      required: true
+    - id: 9
+      name: last_review_date
+      label: Last Formal Review Date
+      hint: Optional - enter when risk control practices were last formally reviewed
+      type: date
+      options: []
       required: false
     - id: 10
-      name: risk_control_measures
-      label: Risk Control Measures
-      hint: null
-      type: select_multiple
-      options:
-      - measure 1
-      - measure 2
-      - measure 3
-      - measure 4
-      - measure 5
-      required: false
-    - id: 11
-      name: review_and_update
-      label: Review and Update
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: risk_control_review
-      label: Risk Control Review
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: risk_control_evaluation
-      label: Risk Control Evaluation
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: risk_control_comment
-      label: Risk Control Comment
-      hint: null
+      name: key_strengths
+      label: Key Strengths
+      hint: Optional - briefly note what your organization's risk control does well right now
       type: text
       options: []
       required: false
-    - id: 15
-      name: risk_control_score
-      label: Risk Control Score
-      hint: null
-      type: number
+    - id: 11
+      name: improvement_priorities
+      label: Improvement Priorities
+      hint: Optional - list the gaps you would address first if resources allowed
+      type: text
       options: []
       required: false
-    - id: 16
-      name: risk_control_rating
-      label: Risk Control Rating
-      hint: null
+    - id: 12
+      name: overall_confidence
+      label: Confidence in Answers
+      hint: Select how confident you are that these answers reflect reality rather than intention
       type: select_one
       options:
-      - rating 1
-      - rating 2
-      - rating 3
-      required: false
-    - id: 17
-      name: risk_control_recommendation
-      label: Risk Control Recommendation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: risk_control_score_1
-      label: Risk Control Score 1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: risk_control_score_2
-      label: Risk Control Score 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: risk_control_score_3
-      label: Risk Control Score 3
-      hint: null
-      type: number
-      options: []
-      required: false
+      - High
+      - Medium
+      - Low
+      required: true

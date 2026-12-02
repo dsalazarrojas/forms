@@ -1,58 +1,40 @@
-<thinking>
+# Meet Up Performance Application
 
-This form is used to manage applications for meet-up performances, where users can submit their application with details such as performer information, act details, and performance status.
+## Purpose
 
-To avoid duplicating efforts, users should not submit multiple applications with the same status.
+This form lets performers apply to appear at a meetup or open-mic event. Performers use it to introduce themselves, describe their act, and share a sample so the organizers can review and select the lineup. The form collects the performer's contact details, the type and length of their act, any technical needs, and their preferred date.
 
-**Meet Up Performance Application - Help Guide**
+## How to Complete This Form
 
-**Purpose**
----------------
+1. Enter your name and email address so the organizers can respond to your application.
+2. Name and describe your act, select its type, and enter how long it runs.
+3. Add a link to a sample of your act if you have one, and note your preferred date.
+4. List any experience or technical needs, then submit.
 
-This form is used to collect information from meet-up performers to manage their applications.
+## Field-by-Field Guide
 
-**How To Complete This Form**
----------------------------
+* **Performer Name** (text, required): Enter your full name or stage name.
+* **Performer Email** (email, required): Enter an email address where the organizers can reach you about your application.
+* **Performer Phone** (text, optional): Enter a phone number where you can be reached on the day of the event.
+* **Name of Act** (text, required): Enter the name of your act or performance.
+* **Type of Performance** (single choice, required): Select the category that best describes your act.
+* **Description of Act** (text, required): Describe your act so the organizers know what to expect and can introduce you to the audience.
+* **Act Length (Minutes)** (number, required): Enter how long your act runs, in minutes.
+* **Sample of Your Act** (text, optional): Paste a link to a video or audio sample of your act, if you have one.
+* **Preferred Performance Date** (date, optional): Select your preferred performance date if the meetup spans multiple dates.
+* **Prior Performing Experience** (text, optional): Briefly describe any prior performing experience, if you have any.
+* **Technical or Equipment Needs** (text, optional): List any needs such as a microphone, keyboard, projector, or specific stage space.
+* **Additional Notes** (text, optional): Add anything else the organizers should know about your application.
 
-1. Fill in the required fields with accurate information about your performance.
-2. Select the correct status of your application.
-3. Submit your application.
+## Tips
 
-**Field-by-Field Explanation**
------------------------------
+* Keep your act description to a few sentences that capture the tone of the performance — it is also how you will be introduced.
+* Be realistic about act length so the organizers can build a lineup that fits the event's running order.
+* If your act needs specific equipment, mention it now rather than on the day of the event.
 
-* **Meet Up Application** (`meet_up_performance_application_form`, text, required: false): This is the title of your application.
-* **Performer Info** (`performer_details`, text, required: false): Enter your name and contact information.
-* **Act Details** (`act_details`, text, required: false): Provide a brief description of your act.
-* **Sample Act** (`sample_act`, text, required: false): Attach a sample of your performance.
-* **Review Sample Act** (`review_sample_act`, text, required: false): This field is not currently used.
-* **Manage Applications** (`manage_applications`, text, required: false): This field is not currently used.
-* **Application Status** (`application_status`, select multiple, required: true): Select the status of your application from the options:
-	+ Active
-	+ Inactive
-* **Contact Info** (`contact_info`, number, required: false): Enter your contact phone number.
-* **Email** (`email`, email, required: false): Enter your email address.
-* **Phone** (`phone`, text, required: false): Enter your contact phone number.
-* **Submit** (`submit`, text, required: false): This button submits your application.
-* **Back to Previous Page** (`back_to_previous_page`, text, required: false): Navigate back to the previous page.
-* **Save Draft** (`save_draft`, text, required: false): Save your application as a draft.
-* **Delete Draft** (`delete_draft`, text, required: false): Delete your draft application.
-* **Manage Drafts** (`manage_drafts`, text, required: false): This field is not currently used.
-* **Manage Draft** (`manage_draft`, text, required: false): This field is not currently used.
-* **Draft** (`draft`, text, required: false): This field is not currently used.
-* **Save Draft** (`save_draft`, text, required: false): Save your application as a draft.
-* **Back to Drafts** (`back_to_drafts`, text, required: false): Navigate back to drafts.
-* **Draft Status** (`draft_status`, select multiple, required: true): Select the status of your draft from the options:
-	+ Active
-	+ Inactive
-* **Performance Details** (`performance_details`, text, required: false): Enter your performance details.
-* **Performance Info** (`performance_info`, text, required: false): Enter your performance information.
-* **Performance Status** (`performance_status`, select multiple, required: true): Select the status of your performance from the options:
-	+ Active
-	+ Inactive
-* **Performance Date** (`performance_date`, select multiple, required: false): Select the date of your performance from the options:
-	+ Yes
-	+ No
-* **Performance Time** (`performance_time`, number, required: false): Enter your performance time.
+## Before Publishing
 
-Note: This guide is for reference purposes only and might not cover all possible fields or options.
+* Tell applicants whether applying guarantees a slot. If selection is based on the lineup or available time, state that on the confirmation page.
+* If performers under 18 may apply, add an age or guardian-consent requirement appropriate for your event.
+* Confirm whether the sample link and contact details will be shared beyond the organizing team, and link your privacy notice.
+* Add your event's content guidelines (for example, language or theme limits) so applicants can self-select before applying.

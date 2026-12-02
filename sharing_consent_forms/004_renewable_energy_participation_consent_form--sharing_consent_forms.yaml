@@ -4,81 +4,96 @@ inputSchema:
     title: Renewable Energy Participation Consent Form
     pages:
     - id: 1
-      name: participant_details
-      label: Participant Details
-      hint: null
+      name: participant_name
+      label: Full Name
+      hint: Legal name of the person giving consent
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_details
-      label: Participant Details
-      hint: null
+      name: email
+      label: Email
+      hint: Email for program updates and notices
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone
+      hint: Contact number, if you are willing to provide it
       type: text
       options: []
-      required: false
-    - id: 3
-      name: participant_consent
-      label: Participant Consent
-      hint: null
-      type: select_one
-      options:
-      - I consent to participate in the program
-      - I do not consent to participate in the program
       required: false
     - id: 4
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: service_address
+      label: Service Address
+      hint: Address where the energy service or program applies
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: program
+      label: Program
+      hint: Which renewable energy program are you consenting to?
+      type: select_one
+      options:
+      - Community Solar
+      - Net Metering
+      - Green Power Purchase
+      - Demand Response
+      required: true
     - id: 6
-      name: signature
-      label: Participant Signature
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: participation_consent
+      label: Participation Consent
+      hint: I confirm I want to participate in this program
+      type: select_one
+      options:
+      - I consent to participate
+      - I do not consent
+      required: true
     - id: 7
-      name: participant_signature
-      label: Participant Signature
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: data_sharing_consent
+      label: Data Sharing Consent
+      hint: May the program share my participation and usage data with the program administrator?
+      type: select_one
+      options:
+      - Yes, I consent to data sharing
+      - No, please do not share my data
+      required: true
     - id: 8
-      name: signature
-      label: Signature
-      hint: null
-      type: date
-      options: []
+      name: marketing_consent
+      label: Marketing Consent
+      hint: May the program contact me about other energy programs?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 9
-      name: participant_signature
+      name: signature
       label: Participant Signature
-      hint: null
-      type: note
+      hint: Type your full legal name as your signature
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: participant_signature_2
-      label: Participant Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
       name: signature_date
       label: Signature Date
-      hint: null
+      hint: Today's date
       type: date
+      options: []
+      required: true
+    - id: 11
+      name: guardian_signature
+      label: Guardian Signature
+      hint: Required if the participant is under 18
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: notes
+      label: Notes
+      hint: Anything the program coordinator should know
+      type: text
       options: []
       required: false

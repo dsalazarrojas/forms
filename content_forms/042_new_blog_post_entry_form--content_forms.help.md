@@ -1,47 +1,24 @@
-# new_blog_post_entry_form - Help Guide
+# New Blog Post Entry Form - Help Guide
 
 ## Purpose
-This form is designed for users to create new blog posts. It gathers information about the blog post's title, categories, description, author, and tags. The form is intended to be a simple and straightforward way to submit blog posts for publication.
+This form is the intake point for submitting a new blog post to the site's editorial team. Contributors use it to register a draft they want published: their contact details, the working title, a short summary, and how the post should be categorized and credited. Editors use these submissions to plan the publishing calendar and route each piece to the right reviewer. Submitting here does not publish anything on its own; every post still goes through editorial review.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the `first_name` field with your first name.
-2. Enter a valid `email` address.
-3. Enter the `blog_post_title` of your new blog post.
-4. Select one or more categories for your blog post from the `blog_post_categories` dropdown menu.
-5. Write a brief `blog_post_description` of your new blog post.
-6. Choose a date for the post's `publish_date` using the calendar icon.
-7. Select the `author` of your blog post from the dropdown menu.
-8. Choose one or more tags for your blog post from the `blog_post_tags` dropdown menu.
-9. Click the `submit` button to submit your form.
+1. Enter your first name and email so editors can contact you about the post.
+2. Give the post a clear working title and a one-or-two sentence description of what it covers.
+3. Pick the category that best fits the post, and add tags if they help describe the topic.
+4. Choose who should be credited as author, and suggest a publish date if you have one in mind.
+5. Review your entries, then submit the form.
 
 ## Field-by-Field Explanation
-### **first_name** (Text, Optional)
-A field to enter your first name.
+* **First Name** (required): Your first name, so reviewers know who submitted the post.
+* **Email Address** (required): The address editors will use for questions, edit requests, and your publication date.
+* **Blog Post Title** (required): The working headline for the post. It can change during editing, but give it your best version.
+* **Post Categories** (required): The content type that fits best. Pick every one that applies if the post genuinely spans several.
+* **Short Description** (required): One or two sentences summarizing what the reader will get out of the post. This often becomes the preview text.
+* **Post Tags** (optional): Topic tags that help readers find the post later. Add whichever apply.
+* **Requested Publish Date** (optional): The date you would like the post to go live. Editors confirm the final date based on the calendar.
+* **Author** (required): Who should be credited. Choose yourself, another team member, or guest contributor as appropriate.
 
-### **email** (Email, Optional)
-Enter a valid email address associated with your account.
-
-### **blog_post_title** (Text, Optional)
-Enter a title for your new blog post.
-
-### **blog_post_categories** (Select Multiple, Optional)
-Select one or more categories for your blog post from the available options.
-
-### **blog_post_description** (Text, Optional)
-Write a brief description of your new blog post.
-
-### **publish_date** (Date, Optional)
-Choose a date for your blog post using the calendar icon.
-
-### **author** (Select One, Optional)
-Select the author of your blog post from the available options.
-
-### **blog_post_tags** (Select Multiple, Optional)
-Choose one or more tags for your blog post from the available options.
-
-### **submit** (Time, Optional)
-Not applicable in this context. This field was likely incorrectly labeled as "Time", but appears to be a submit button. 
-
-Please select the submit button to complete and submit your form.
+## Before Publishing
+This form collects metadata only, so images, drafts, and attachments need to come through whatever channel your editorial team specifies. Check that no existing post already uses your title before submitting; duplicates confuse readers and search engines. If you selected another team member or a guest contributor as author, get their agreement before you submit. Your requested publish date is a suggestion, not a booking, and the description you write may be reused as the post's preview text. All submissions are subject to editorial review and standard style guidelines before anything goes live.

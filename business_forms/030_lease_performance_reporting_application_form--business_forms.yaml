@@ -1,28 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: lease-performance-reporting-application-form
+    title: Lease Performance Reporting Form
     pages:
     - id: 1
-      name: form_section_1
-      label: form-section-1
-      hint: null
-      type: note
+      name: company_name
+      label: Reporting Company
+      hint: Enter the landlord or property management company name.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: lease_performance
-      label: lease-performance
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: reporter_name
+      label: Reporter Name
+      hint: Enter your name.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: reporting_period
-      label: reporting-period
-      hint: null
+      name: reporter_email
+      label: Reporter Email
+      hint: Where we can contact you about this report.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: reporting_month
+      label: Reporting Month
+      hint: Select the month this report covers.
       type: select_one
       options:
       - Jan
@@ -37,160 +42,97 @@ inputSchema:
       - Oct
       - Nov
       - Dec
-      required: false
-    - id: 4
-      name: reporting_date
-      label: reporting-date
-      hint: null
+      required: true
+    - id: 5
+      name: reporting_year
+      label: Reporting Year
+      hint: Enter the four-digit year this report covers, for example 2026.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: reporting_period_start
+      label: Reporting Period Start
+      hint: Enter the first day of the reporting period.
       type: date
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 7
+      name: reporting_period_end
+      label: Reporting Period End
+      hint: Enter the last day of the reporting period.
+      type: date
+      options: []
+      required: true
+    - id: 8
       name: lease_type
-      label: lease-type
-      hint: null
+      label: Lease Type
+      hint: Select the type of lease you are reporting on.
       type: select_one
       options:
       - Residential
       - Commercial
       - Industrial
-      required: false
-    - id: 6
+      required: true
+    - id: 9
       name: lease_term
-      label: lease-term
-      hint: null
+      label: Lease Term
+      hint: Select the length of the lease term.
       type: select_one
       options:
       - 6-12 months
       - 1-2 years
       - 2-5 years
       - 5+ years
-      required: false
-    - id: 7
+      required: true
+    - id: 10
       name: lease_status
-      label: lease-status
-      hint: null
+      label: Lease Status
+      hint: Select the current status of the lease.
       type: select_one
       options:
       - Active
       - Inactive
       - Terminated
-      required: false
-    - id: 8
-      name: lease_performance_score
-      label: lease-performance-score
-      hint: null
+      required: true
+    - id: 11
+      name: performance_score
+      label: Lease Performance Score
+      hint: Rate the lease's performance on a scale of 1 to 10, where 10 is excellent.
       type: number
       options: []
-      required: false
-    - id: 9
-      name: lease_performance_comment
-      label: lease-performance-comment
-      hint: null
+      required: true
+    - id: 12
+      name: performance_comment
+      label: Performance Notes
+      hint: Add comments or observations about the lease's performance.
       type: text
       options: []
       required: false
-    - id: 10
-      name: reporting_date_start
-      label: reporting-date-start
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: reporting_date_end
-      label: reporting-date-end
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: form_section_2
-      label: form-section-2
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 13
-      name: reporting_period_2
-      label: reporting-period-2
-      hint: null
+      name: rent_payment_status
+      label: Rent Payment Status
+      hint: Select the current rent payment status for this lease.
       type: select_one
       options:
-      - Jan
-      - Feb
-      - Mar
-      - Apr
-      - May
-      - Jun
-      - Jul
-      - Aug
-      - Sep
-      - Oct
-      - Nov
-      - Dec
+      - On time
+      - Partial
+      - Delinquent
       required: false
     - id: 14
-      name: reporting_date
-      label: reporting-date
-      hint: null
-      type: date
-      options: []
+      name: renewal_consideration
+      label: Renewal Consideration
+      hint: Select your current outlook on renewing this lease.
+      type: select_one
+      options:
+      - Likely to renew
+      - Undecided
+      - Likely not to renew
       required: false
     - id: 15
-      name: lease_type_2
-      label: lease-type-2
-      hint: null
-      type: select_one
-      options:
-      - Residential
-      - Commercial
-      - Industrial
-      required: false
-    - id: 16
-      name: lease_term_2
-      label: lease-term-2
-      hint: null
-      type: select_one
-      options:
-      - 6-12 months
-      - 1-2 years
-      - 2-5 years
-      - 5+ years
-      required: false
-    - id: 17
-      name: lease_status_2
-      label: lease-status-2
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Terminated
-      required: false
-    - id: 18
-      name: form_section_3
-      label: form-section-3
-      hint: null
-      type: note
+      name: notes
+      label: Additional Notes
+      hint: Anything else relevant to this report.
+      type: text
       options: []
-      required: false
-    - id: 19
-      name: reporting_period_3
-      label: reporting-period-3
-      hint: null
-      type: select_one
-      options:
-      - Jan
-      - Feb
-      - Mar
-      - Apr
-      - May
-      - Jun
-      - Jul
-      - Aug
-      - Sep
-      - Oct
-      - Nov
-      - Dec
       required: false

@@ -1,36 +1,53 @@
 # Church Visitor Information Form - Help Guide
+
 ## Purpose
-The Church Visitor Information Form is designed to collect information from visitors about their personal details, visit experience, interests, and communication preferences. This form will help us understand how to serve and engage with our community more effectively.
+This form is for visitors to share their contact details, visit experience, interests, and communication preferences so the church can welcome them and point them to what might interest them. It collects the visitor's name and contact information, where they live, details of the visit, and what they are looking for - such as a faith community, programs, or volunteering. The responses help the church follow up with each visitor appropriately and keep visitor records organized.
 
 ## How To Complete This Form
-1. Please fill out all required fields (marked as required).
-2. For optional fields, provide as much detail as possible.
-3. Make sure to answer each question truthfully and accurately.
-4. If you are visiting with family or group, fill out the form for each person separately.
+1. Fill in the personal information section with your name, email, and phone number if you wish.
+2. Enter your address so we can tell you about events near you, and your date of birth only if you are comfortable sharing it.
+3. In the visit information section, tell us which service or event you attended and how you heard about the church.
+4. Add family details, your interests, and whether you would like to volunteer.
+5. Choose how we may contact you, sign up for the newsletter if you want it, and leave feedback if you would like.
+6. Review your answers and submit the form.
 
 ## Field-by-Field Explanation
 
-* **Full Name** (`visitor_name`, text, required): This is your full name, including any middle names or titles (e.g., Mr., Mrs., Ms., Dr.).
-* **Email Address** (`email`, email, required): Please enter your active email address where we can contact you.
-* **Phone Number** (`phone`, text, optional): If you prefer to be contacted by phone, enter your phone number here.
-* **Date of Birth** (`date_of_birth`, date, optional): If you are comfortable sharing your date of birth, please enter it here.
-* **Street Address** (`street_address`, text, required): Enter your street address where you can be contacted or visited.
-* **City** (`city`, text, required): Enter the city where you can be contacted or visited.
-* **State or Province** (`state_province`, text, required): Enter the state or province where you can be contacted or visited.
-* **ZIP or Postal Code** (`zip_code`, text, required): Enter the postal code or ZIP where you can be contacted or visited.
-* **Country** (`country`, text, optional): If you are visiting from outside the country, please enter your country of origin.
-* **Date of Visit** (`visit_date`, date, required): Enter the date of your visit.
-* **Service or Event Attended** (`service_attended`, text, optional): If you attended a specific service or event, please describe it here.
-* **Is This Your First Time Visiting** (`first_time_visitor`, select_one, required): Indicate whether this is your first time visiting our church.
-* **How Did You Hear About Our Church** (`visitor_source`, select_one, required): Choose how you heard about our church.
-* **Number of Family Members Visiting** (`family_members_visiting`, number, optional): If you are visiting with family, please specify the number of family members with you.
-* **Number of Children with You** (`children_count`, number, optional): If you are visiting with children, please specify the number of children with you.
-* **Ages of Children** (`children_ages`, text, optional): If you are visiting with children, please describe their ages here.
-* **Prior Church Experience** (`church_background`, select_one, optional): If you have prior church experience, choose how you would describe it.
-* **Spiritual Interests** (`spiritual_interests`, select_multiple, optional): Select all the spiritual interests that apply to you.
-* **Interested in Volunteering** (`volunteer_interest`, select_one, optional): Indicate whether you are interested in volunteering.
-* **Skills or Talents to Offer** (`volunteer_skills`, text, optional): If you are interested in volunteering, describe your skills or talents here.
-* **May We Contact You with Information About Our Church** (`contact_permission`, select_one, required): Indicate whether we can contact you with information about our church.
-* **Preferred Contact Method** (`preferred_contact_method`, select_one, optional): Choose your preferred contact method (email, phone, text message, or mail).
-* **Sign Up for Our Newsletter** (`newsletter_signup`, select_one, optional): Indicate whether you would like to sign up for our newsletter.
-* **What Was Your First Impression of Our Church** (`first_impression`, text, optional): If you would like to share your first impression of our church, describe it here.
+* **Full Name**: Your full name.
+* **Email Address**: An email address we can use to stay in touch.
+* **Phone Number**: A phone number, if you prefer to be contacted by phone.
+* **Date of Birth**: Optional. Share your date of birth only if you are comfortable doing so.
+* **Street Address**: Your street address, so we can tell you about nearby events.
+* **City**: Your city.
+* **State or Province**: Your state or province.
+* **ZIP or Postal Code**: Your ZIP or postal code.
+* **Country**: Your country, if you are visiting from outside the usual area.
+* **Date of Visit**: The date of the service or event you attended.
+* **Service or Event Attended**: Which service or event you came to, if you remember.
+* **Is This Your First Time Visiting**: Select Yes if this was your first visit.
+* **How Did You Hear About Our Church**: How you first heard about the church - through a friend, an internet search, social media, signage, or another way.
+* **Number of Family Members Visiting**: The number of family members who visited with you.
+* **Number of Children with You**: The number of children who came with you.
+* **Ages of Children**: The ages of the children who came with you, so we can point you to age-appropriate programs.
+* **Prior Church Experience**: Your prior church experience, if any.
+* **Spiritual Interests (Select all that apply)**: Everything you are interested in, such as spiritual growth, music and worship, community service, or children's and youth programs.
+* **Interested in Volunteering**: Whether you would like to volunteer.
+* **Skills or Talents to Offer**: Any skills or talents you could offer as a volunteer.
+* **May We Contact You with Information About Our Church**: Select Yes if we may contact you with information about the church.
+* **Preferred Contact Method**: How you prefer to be contacted - email, phone, text, mail, or no preference.
+* **Sign Up for Our Newsletter**: Select Yes to receive our newsletter.
+* **What Was Your First Impression of Our Church**: Share your first impression, if you would like.
+
+## Before publishing
+This form collects personal details about visitors, including contact information and, optionally, dates of birth and children's ages. Before you make it live:
+- Make consent genuine: the date-of-birth question and the newsletter signup must be clearly optional, and contacting visitors should only happen if they selected Yes for contact permission.
+- Children's ages and dates of birth are sensitive. Decide who can see them and how they are stored, and follow the data-protection rules that apply in your location.
+- Confirm who in the church reviews visitor records, how long they are kept, and how visitors can ask to be removed from the contact list.
+- Filling in this form is a welcome and follow-up tool, not a membership commitment. Do not present it as an enrollment, joining, or donation request.
+- If the form feeds a visitor-tracking system, make sure the newsletter and contact preferences map to the correct fields so opt-out choices are respected.
+
+## Tips
+* Fill in the fields you are comfortable sharing - the optional ones are genuinely optional.
+* Be honest about your first impression and interests so the follow-up can be helpful.
+* Only select Yes for contact permission if you actually want to be contacted.
+* If you visit as a family, you can use one form per person, or one form with the family section completed.

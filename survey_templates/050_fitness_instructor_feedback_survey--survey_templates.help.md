@@ -1,49 +1,31 @@
-This is a block explaining the purpose and relevance of the form:
-
-This form is a feedback survey designed to collect information from fitness instructors about their experience and satisfaction with a program. The form asks for the instructor's name, rating, comments, and other information about their experience with the program. This feedback will help us understand the strengths and weaknesses of our programs and improve the overall quality of instruction. 
-
-Please ensure that you are filling out this form for the right purpose and do not duplicate your feedback. If you have already submitted feedback, please do not resubmit. Your input is valuable to us, and we appreciate your time and honesty.
-
-</thinking>
-
 # Fitness Instructor Feedback Survey - Help Guide
+
 ## Purpose
-This guide is to help fitness instructors complete the Fitness Instructor Feedback Survey form accurately and effectively.
+This survey collects participant feedback on a fitness instructor and their class. It is used by gym members and studio clients to rate instruction quality, structure, and overall experience so managers can recognize strong teaching and identify coaching needs. Responses cover a single class session rather than a general membership opinion.
 
 ## How To Complete This Form
-1. Start by filling out the form title at the top.
-2. Provide your name and email address.
-3. Rate your experience with the program.
-4. Share any comments about your experience with the program.
-5. Specify the date you attended the program.
-6. Mention the name of the program you attended.
-7. Choose the level of the program you attended.
-8. Select the type of program you attended.
-9. Rate your satisfaction with the program.
-10. Provide any additional comments about the program.
+Start by naming the class and instructor you attended and when, then give an overall rating and check the strengths and improvement areas that match your experience. Indicate how likely you are to return and use the final open box for any details the checklist did not capture. You can leave your name and email blank for anonymous feedback.
 
 ## Field-by-Field Explanation
-* **Title** (`survey_title`, `text`, required: false): Enter a brief title for your feedback.
-* **Instructor Name** (`instructor_name`, `text`, required: false): Enter your name.
-* **Rating** (`instructor_rating`, `number`, required: false): Rate your experience with the program on a scale (we assume 1-5).
-* **Comments** (`instructor_comments`, `text`, required: false): Share any comments about your experience with the program.
-* **Program Date** (`program_date`, `date`, required: false): Enter the date you attended the program in the format MM/DD/YYYY.
-* **Program Name** (`program_name`, `text`, required: false): Enter the name of the program you attended.
-* **Program Level** (`program_level`, `select_one`, required: false): Choose the level of the program you attended (Beginner, Intermediate, Advanced).
-* **Program Type** (`program_type`, `select_multiple`, required: false): Select the type of program you attended (Bootcamp, Private Session, Group Session).
-* **Instructor Rating** (`instructor_rating`, `text`, required: false): Rate your experience with the instructor.
-* **Instructor Experience** (`instructor_experience`, `number`, required: false): Enter the number of years you've been working with the instructor.
-* **Instructor Feedback** (`instructor_feedback`, `note`, required: false): Provide any feedback about the instructor.
-* **Instructor Satisfaction** (`instructor_satisfaction`, `select_one`, required: false): Rate your satisfaction with the instructor (Satisfied, Neutral, Dissatisfied).
-* **Instructor Comments** (`instructor_comments`, `text`, required: false): Share any comments about the instructor.
-* **Program Satisfaction** (`program_satisfaction`, `select_one`, required: false): Rate your satisfaction with the program (Satisfied, Neutral, Dissatisfied).
-* **Phone Number** (`instructor_phone`, `text`, required: false): Enter your phone number.
-* **Email** (`instructor_email`, `email`, required: false): Enter your email address.
-* **Address** (`instructor_address`, `text`, required: false): Enter your address.
-* **Comments** (`comments`, `note`, required: false): Share any comments about the program.
 
-**Tips**
-* Be honest and accurate when filling out the form.
-* Double-check your answers to ensure they are correct.
-* If you have any additional comments, please include them in the comments fields.
-* If you have any questions or concerns, please don't hesitate to reach out to us.
+* **Your Name** (`participant_name`, text, optional): Leave blank to stay anonymous.
+* **Email Address** (`participant_email`, email, optional): Only if you want a follow-up.
+* **Class or Program Name** (`class_name`, text, required): Title of the class you attended.
+* **Instructor Name** (`instructor_name`, text, required): Instructor being evaluated.
+* **Date of Class** (`class_date`, date, optional): Date of the session.
+* **Class Level** (`class_level`, select_one, optional): Difficulty level of the session.
+* **Class Format** (`class_format`, select_one, optional): Delivery format such as group or personal training.
+* **Overall Rating for This Instructor** (`overall_rating`, select_one, required): General impression on a 5-point scale.
+* **What Did the Instructor Do Well?** (`instructor_strengths`, select_multiple, optional): Strengths like cueing, motivation, and safety.
+* **What Could Be Improved?** (`areas_to_improve`, select_multiple, optional): Improvement areas or "Nothing — great class."
+* **How Likely Are You to Take This Instructor's Class Again?** (`likelihood_to_return`, select_one, optional): Return intent.
+* **Additional Feedback for the Instructor** (`written_feedback`, note, optional): Open-ended comments in your own words.
+
+## Before Publishing
+
+Clarify who will see responses — whether feedback is shared directly with instructors, summarized by management, or kept anonymous — and state the retention period. Do not collect sensitive health data such as injury history or medical conditions through this survey; keep questions focused on the instructional experience. Remind respondents to keep comments respectful and free of personal attacks or protected-characteristic remarks, and explain how anonymous submissions are handled. Aggregate results before sharing with staff so no single anonymous respondent is identifiable.
+
+## Tips
+
+* Focus on observable behaviors — "clear cues for modifications" is more actionable than "good class."
+* Submit one survey per class session rather than bundling weeks of visits into one response.

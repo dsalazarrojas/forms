@@ -1,58 +1,37 @@
 # Podcast Production Survey - Help Guide
+
 ## Purpose
-The purpose of this survey is to help our production team understand the needs and requirements of your podcast show in order to provide tailored services. This information will enable us to better assist you with content development, editing, distribution, and other related services.
+This survey is filled out by podcast creators who are interested in production support. It helps a production team understand a show so they can tailor services such as editing, equipment, distribution, and promotion. The survey collects the creator's contact details, the basics of the show (name, description, genre, format, language, length, and release frequency), and the services and budget they are considering.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
+To fill out this survey, follow these steps:
 
-1.  Provide general information about your podcast show in the "Show Details" section.
-2.  Specify whether your podcast targets a specific audience or demographic in the "Show Target Audience" section.
-3.  Select the status of your podcast in the "Show Status" section.
-4.  Choose how you would like to be contacted in the "Contact Info" section.
-5.  Identify the services you are seeking from our team in the "Service Needs" section.
-6.  Describe your podcast in 100 words or less in the "Show Description" section.
-7.  Estimate the size of your target audience in the "Target Audience Size" section.
-8.  Specify the frequency of your podcast episodes in the "Episodes Per Month" section.
-9.  Assess your current engagement strategy in the "Engagement Strategy" section.
-10. Choose the production level required for your podcast in the "Production Level" section.
-11.  Specify the platform you use for recording in the "Recording Platform" section.
-12. Specify the desired outcome or goal of your podcast in the "Desired Outcome" section.
-13. Choose the budget for your podcast production in the "Show Budget" section.
-14.  Specify your preferred method of contact in the "Contact Method" section.
-15.  Choose your preferred method of communication in the "Preferred Communication" section.
-16. Add any additional notes about your podcast in the "Additional Notes" section.
-17.  Specify the genre of your podcast in the "Show Genre" section.
-18.  Specify the style of your podcast in the "Show Style" section.
-19.  Choose the niche or topic of your podcast in the "Show Niche" section.
-20.  Specify the format of your podcast in the "Show Format" section.
-21.  Re-specify the status of your podcast in the "Show Status" section (same as above).
+1. Enter your name, email address, and optionally a phone number.
+2. Provide the name of your podcast and a short description of the show.
+3. Choose the show genre, format, and language.
+4. Enter how many episodes you release per month and choose the typical episode length.
+5. Describe your target audience and, optionally, your approximate audience size per episode.
+6. Choose your current stage and select the production services you are considering.
+7. Optionally, choose a budget range and add any additional notes about your goals.
 
 ## Field-by-Field Explanation
 
-*   **Show Details**: Provide general information about your podcast show. This can include the title, format, and duration.
-*   **Show Target Audience**: Specify whether your podcast targets a specific audience or demographic.
-*   **Show Status**: Choose the status of your podcast: Active or Inactive.
-*   **Contact Info**: Choose how you would like to be contacted: Yes, No, or specify a preferred method.
-*   **Service Needs**: Identify the services you are seeking from our team: Yes, No, or specify the services required.
-*   **Show Description**: Describe your podcast in 100 words or less.
-*   **Target Audience Size**: Estimate the size of your target audience.
-*   **Episodes Per Month**: Specify the frequency of your podcast episodes.
-*   **Engagement Strategy**: Assess your current engagement strategy: Good, Fair, or Poor.
-*   **Production Level**: Choose the production level required for your podcast: High, Low.
-*   **Recording Platform**: Specify the platform you use for recording.
-*   **Desired Outcome**: Specify the desired outcome or goal of your podcast: Yes, No, or specify the outcome.
-*   **Show Budget**: Choose the budget for your podcast production.
-*   **Contact Method**: Specify your preferred method of contact: Yes, No, or specify the method.
-*   **Preferred Communication**: Choose how you prefer to be contacted: Yes, No, or specify the communication method.
-*   **Additional Notes**: Add any additional information about your podcast.
-*   **Show Genre**: Specify the genre of your podcast.
-*   **Show Style**: Specify the style of your podcast.
-*   **Show Niche**: Choose the niche or topic of your podcast: Yes, No, or specify the topic.
-*   **Show Format**: Specify the format of your podcast.
-*   **Show Status**: Re-specify the status of your podcast.
+* **Your Name** (`contact_name`, `text`, required): Your full name.
+* **Email Address** (`contact_email`, `email`, required): An email address where we can reach you about your podcast.
+* **Phone Number** (`contact_phone`, `text`, optional): An optional phone number where we can reach you.
+* **Podcast Show Name** (`show_name`, `text`, required): The name of your podcast show.
+* **Show Description** (`show_description`, `text`, required): Describe your podcast show in 100 words or less.
+* **Show Genre** (`show_genre`, `select_one`, required): Choose the genre that best describes your podcast.
+* **Show Format** (`show_format`, `select_one`, required): Choose the format of your episodes.
+* **Show Language** (`show_language`, `text`, optional): The primary language of your podcast.
+* **Episodes Per Month** (`episodes_per_month`, `number`, required): How many episodes do you release per month?
+* **Typical Episode Length** (`episode_length`, `select_one`, required): Choose the typical length of your episodes.
+* **Target Audience** (`target_audience`, `text`, required): Describe who your podcast is for and what you want to reach them.
+* **Audience Size Per Episode** (`audience_size`, `number`, optional): Approximately how many people listen to each episode?
+* **Current Stage** (`current_stage`, `select_one`, required): Where is your podcast in its development right now?
+* **Production Services Needed** (`production_needs`, `select_multiple`, optional): Select the services you are looking for.
+* **Budget Range** (`budget_range`, `select_one`, optional): Choose the budget range you have in mind for production support.
+* **Additional Notes** (`additional_notes`, `text`, optional): Add any other details about your show or goals.
 
-## Tips
-
-*   Be as detailed and specific as possible when filling out this form to ensure that our team can best understand your needs.
-*   If you are unsure about any of the options or questions, please feel free to reach out to our team for guidance.
-*   The information collected in this form will only be used to better assist you with your podcast production needs.
+## Before Publishing
+This form collects contact details and business information from prospective clients, so add a privacy note explaining how you will use and store the information. Confirm the budget ranges and production services match what your team actually offers, and review the genre and format lists so they reflect the kinds of shows you can support. Avoid promising specific production outcomes or audience growth in the survey copy or follow-up, since results vary by show.

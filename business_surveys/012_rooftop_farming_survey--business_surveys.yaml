@@ -1,227 +1,237 @@
 inputSchema:
   type: object
   properties:
-    title: rooftop_farming_survey
+    title: Rooftop Farming Experience Survey
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: About This Survey
+      hint: This survey takes about 10 minutes and covers your background, your setup, and your views on rooftop farming
       type: note
       options: []
       required: false
     - id: 2
       name: grower_experience
       label: What is your experience with rooftop farming?
-      hint: null
+      hint: Briefly describe how you got started and what you grow today
       type: text
       options: []
       required: true
     - id: 3
       name: grower_methods
       label: What methods do you use for rooftop farming?
-      hint: null
+      hint: For example raised beds, containers, hydroponics, or trellising
       type: text
       options: []
       required: true
     - id: 4
       name: grower_challenges
-      label: What are some of the biggest challenges you face with rooftop farming?
-      hint: null
+      label: What are the biggest challenges you face with rooftop farming?
+      hint: For example structural load limits, water access, wind, permits, or cost
       type: text
       options: []
       required: true
     - id: 5
       name: benefits
-      label: What benefits do you see with rooftop farming?
-      hint: null
+      label: What benefits have you seen from rooftop farming?
+      hint: Outcomes you have experienced, such as harvests, cooling, or community interest
       type: text
       options: []
       required: true
     - id: 6
       name: community_programs
-      label: How do you see the community playing a role with rooftop farming?
-      hint: null
+      label: How does or could your community play a role in your rooftop farm?
+      hint: Volunteers, shared harvests, school visits, neighborhood support, or funding programs
       type: text
       options: []
       required: true
     - id: 7
       name: research
-      label: How do you see research playing a role with rooftop farming?
-      hint: null
+      label: What role could research play in rooftop farming?
+      hint: Topics you wish researchers studied, such as yields, substrates, or water use
       type: text
       options: []
       required: true
     - id: 8
       name: urban_planning
-      label: How will you use rooftop farming insights for urban planning?
-      hint: null
+      label: How could rooftop farming insights inform urban planning?
+      hint: Zoning, incentives, building codes, or green-space policy you think should change
       type: text
       options: []
       required: true
     - id: 9
       name: additional_information
-      label: Is there any additional information about your experience that you would
-        like to share?
-      hint: null
-      type: note
+      label: Anything else about your rooftop farming experience?
+      hint: Details that did not fit the earlier questions
+      type: text
       options: []
       required: false
     - id: 10
       name: rooftop_farm_size
-      label: How large is your rooftop farm?
-      hint: null
+      label: How many separate rooftop sites do you grow on?
+      hint: Count each building or roof as one site
       type: number
       options: []
       required: true
     - id: 11
       name: rooftop_farm_locations
-      label: Where are your rooftop farms?
-      hint: null
-      type: select_one
-      options:
-      - North
-      - South
-      - East
-      - West
+      label: Where are your rooftop farms located?
+      hint: City, neighborhood, or area - general location only, no street addresses
+      type: text
+      options: []
       required: true
     - id: 12
       name: rooftop_farm_types
       label: What type of rooftop farm do you have?
-      hint: null
+      hint: Pick the system that describes most of your growing area
       type: select_one
       options:
       - Hydroponic
       - Aquaponic
       - Aeroponic
-      - Others
+      - Soil-based beds or containers
+      - Mixed or other
       required: true
     - id: 13
       name: grower_age
       label: What is your age?
-      hint: null
+      hint: In years - you may skip this if you prefer
       type: number
       options: []
-      required: true
+      required: false
     - id: 14
       name: years_in_rooftop_farming
-      label: How many years have you been doing rooftop farming?
-      hint: null
+      label: How many years have you been rooftop farming?
+      hint: Whole years, rounded to the nearest year
       type: number
       options: []
       required: true
     - id: 15
       name: grower_employment
       label: What is your employment status?
-      hint: null
+      hint: Your situation outside the farm, if any
       type: select_one
       options:
-      - Employed
-      - Unemployed
+      - Employed full-time
+      - Employed part-time
+      - Self-employed
       - Retired
-      - Self-Employed
-      required: true
+      - Student
+      - Prefer not to say
+      required: false
     - id: 16
       name: farm_size
-      label: How many square feet of farm do you farm?
-      hint: null
+      label: Roughly how many square feet is your total growing area?
+      hint: Across all your rooftop sites combined
       type: number
       options: []
       required: true
     - id: 17
       name: grower_education
       label: What is your highest level of education completed?
-      hint: null
+      hint: Optional demographic question
       type: select_one
       options:
-      - High School
-      - Some College
-      - Bachelor's
-      - Post-Graduate
-      - Others
-      required: true
+      - High school
+      - Some college
+      - Bachelor's degree
+      - Post-graduate degree
+      - Prefer not to say
+      required: false
     - id: 18
       name: grower_language
-      label: What language do you speak?
-      hint: null
+      label: What languages do you speak?
+      hint: Select all that apply
       type: select_multiple
       options:
       - English
       - Spanish
       - French
       - German
-      - Others
-      required: true
+      - Other
+      required: false
     - id: 19
       name: grower_contact_method
-      label: How do you prefer to be contacted for this survey?
-      hint: null
+      label: How would you prefer to be contacted about this survey?
+      hint: Choose No contact please if you want your answers kept anonymous
       type: select_multiple
       options:
       - Email
       - Phone
       - Mail
-      - Others
-      required: true
+      - No contact please
+      required: false
     - id: 20
       name: rooftop_farm_insurance
       label: Do you have farm insurance?
-      hint: null
+      hint: Any policy that covers your rooftop farming activity
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: true
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: false
     - id: 21
       name: rooftop_farm_equipment
       label: What equipment do you use for rooftop farming?
-      hint: null
+      hint: Select all that apply
       type: select_multiple
       options:
-      - Water pumps
-      - Pumps and pipes
       - Irrigation system
-      - Greenhouse or Hoophouse
-      - Tractors
-      - Others
-      required: true
+      - Water pumps and piping
+      - Greenhouse or hoophouse
+      - Raised beds or containers
+      - Hand tools
+      - Shade cloth or netting
+      - Other
+      required: false
     - id: 22
       name: rooftop_farming_certifications
-      label: Do you have any farm certifications?
-      hint: null
+      label: Do you hold any farm certifications?
+      hint: Select all that apply, or None yet
       type: select_multiple
       options:
-      - USDA
-      - Organic certification
-      - Others
-      required: true
+      - USDA Organic
+      - Certified Naturally Grown
+      - State or local certification
+      - Food safety certification (GAP)
+      - None yet
+      required: false
     - id: 23
       name: farm_insurance_provider
-      label: Which farm insurance provider do you use?
-      hint: null
+      label: What kind of provider covers your farm insurance?
+      hint: Select all that describe where your coverage comes from
       type: select_multiple
       options:
-      - Company A
-      - Company B
-      - Company C
-      - Others
-      required: true
+      - National insurer
+      - Regional or local insurer
+      - Specialty farm insurer
+      - Added to a homeowners or business policy
+      - Not sure
+      required: false
     - id: 24
       name: farm_insurance_coverage
-      label: What farm insurance coverage do you have?
-      hint: null
+      label: What does your farm insurance cover?
+      hint: Select all that apply, or Not sure
       type: select_multiple
       options:
       - Liability
       - Crop
       - Property
       - Equipment
-      - Others
-      required: true
+      - Not sure
+      required: false
     - id: 25
       name: additional_comments
-      label: Is there anything else you would like to comment on?
-      hint: null
-      type: note
+      label: Is there anything else you would like to tell us?
+      hint: Open comment space for anything the survey missed
+      type: text
+      options: []
+      required: false
+    - id: 26
+      name: grower_contact_info
+      label: Contact Details
+      hint: If you chose email, phone, or mail above, share the address or number we should use
+      type: text
       options: []
       required: false

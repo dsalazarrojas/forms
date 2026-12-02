@@ -12,180 +12,117 @@
 inputSchema:
   type: object
   properties:
-    title: neoplasia_assessment_form
+    title: Neoplasia Assessment
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Full name of the patient being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: patient_dob
+      label: Date of Birth
+      hint: The patient's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_history_1
-      label: Medical History 1
-      hint: null
+      name: medical_record_number
+      label: Medical Record Number
+      hint: The patient's medical record number, if your facility uses one.
       type: text
       options: []
       required: false
     - id: 4
-      name: physical_exam
-      label: Physical Exam
-      hint: null
+      name: assessing_clinician
+      label: Assessing Clinician
+      hint: Name and role of the healthcare professional completing this assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: physical_exam_1
-      label: Physical Exam 1
-      hint: null
-      type: text
+      name: assessment_date
+      label: Assessment Date
+      hint: The date the assessment was carried out.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: diagnosis
-      label: Diagnosis
-      hint: null
+      name: presenting_symptoms
+      label: Presenting Symptoms
+      hint: The symptoms the patient reported, such as a lump, pain, bleeding, or unexplained weight loss.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: diagnosis_1
-      label: Diagnosis 1
-      hint: null
+      name: symptom_duration
+      label: Duration of Symptoms
+      hint: How long the symptoms have been present, for example 3 weeks or 2 months.
       type: text
       options: []
       required: false
     - id: 8
-      name: treatment
-      label: Treatment
-      hint: null
+      name: medical_history
+      label: Relevant Medical History
+      hint: Previous conditions or treatments relevant to the current presentation.
       type: text
       options: []
       required: false
     - id: 9
-      name: treatment_1
-      label: Treatment 1
-      hint: null
+      name: medication_history
+      label: Current Medications
+      hint: Medications the patient is currently taking.
       type: text
       options: []
       required: false
     - id: 10
-      name: test_results
-      label: Test Results
-      hint: null
+      name: family_history
+      label: Family History of Cancer
+      hint: Any history of cancer or related conditions in close relatives.
       type: text
       options: []
       required: false
     - id: 11
-      name: test_results_1
-      label: Test Results 1
-      hint: null
+      name: physical_exam_findings
+      label: Physical Exam Findings
+      hint: Notable findings from the physical examination.
       type: text
       options: []
       required: false
     - id: 12
-      name: test_results_2
-      label: Test Results 2
-      hint: null
+      name: suspected_diagnosis
+      label: Suspected or Differential Diagnosis
+      hint: The clinician's working diagnosis or differential, if one has been formed.
       type: text
       options: []
       required: false
     - id: 13
-      name: test_results_3
-      label: Test Results 3
-      hint: null
+      name: test_results
+      label: Test and Imaging Results
+      hint: Relevant laboratory, biopsy, or imaging results, with dates if known.
       type: text
       options: []
       required: false
     - id: 14
-      name: test_results_4
-      label: Test Results 4
-      hint: null
+      name: treatment_plan
+      label: Recommended Next Steps
+      hint: Planned investigations, referrals, or treatment next steps.
       type: text
       options: []
       required: false
     - id: 15
-      name: test_results_5
-      label: Test Results 5
-      hint: null
-      type: text
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: The date of the planned follow-up, if scheduled.
+      type: date
       options: []
       required: false
     - id: 16
-      name: test_results_6
-      label: Test Results 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: test_results_7
-      label: Test Results 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: test_results_8
-      label: Test Results 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: test_results_9
-      label: Test Results 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: medical_history_2
-      label: Medical History 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: physical_exam_1_1
-      label: Physical Exam 1 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: physical_exam_1_1_1
-      label: Physical Exam 1 1 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: physical_exam_1_1_1
-      label: Physical Exam 1 1 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: diagnosis_2
-      label: Diagnosis 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: additional_info
-      label: Additional Info
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other information relevant to the assessment.
       type: text
       options: []
       required: false

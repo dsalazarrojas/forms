@@ -1,36 +1,30 @@
-# iso_container_inspection_checklist - Help Guide
+# ISO Container Inspection Checklist - Help Guide
+
 ## Purpose
-The iso_container_inspection_checklist form is designed to gather information about the condition and features of a container, particularly for inspection purposes in various industries.
+This checklist helps inspectors record the physical condition of an ISO shipping container during a routine or pre-trip examination. It is completed by a trained inspector or building and facilities team member and used to document container identity, overall condition, exterior and interior findings, door operation, and CSC safety-plate status. Results support maintenance and release decisions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide general information about the container, including any relevant details.
-2. Choose the condition of the container from the options provided.
-3. Select all applicable handling and support options.
-4. Choose all applicable safety features for the container.
-5. Choose all applicable security features for the container.
-6. Select all applicable documentation and certification options.
-7. Choose all applicable general conditions for the container.
-8. Select all applicable special equipment for the container.
-9. Choose all applicable other items related to the container.
-10. Provide any additional remarks about the container.
+1. Record the inspection date, container number, size and type, and your name.
+2. Assess overall condition and complete the exterior, interior, doors and seals, and safety sections — tick only items you inspected and found satisfactory.
+3. Describe any deficiencies, damage, or corrective actions required in the text fields.
+4. Add additional remarks or photo references before submitting.
 
 ## Field-by-Field Explanation
-* **General information** (General information, note, required/optional): Enter any relevant details about the container.
-* **Container condition** (Container condition, select_one, required/optional): Choose the condition of the container from the options provided.
-* **Handling and support** (Handling and support, select_multiple, required/optional): Select all applicable options for handling and support features.
-* **Safety features** (Safety features, select_multiple, required/optional): Choose all applicable safety features for the container.
-* **Security features** (Security features, select_multiple, required/optional): Select all applicable security features for the container.
-* **Documentation and certification** (Documentation and certification, select_multiple, required/optional): Choose all applicable documentation and certification options.
-* **General conditions** (General conditions, select_multiple, required/optional): Select all applicable general conditions for the container.
-* **Special equipment** (Special equipment, select_multiple, required/optional): Choose all applicable special equipment options.
-* **Other items** (Other items, select_multiple, required/optional): Select all applicable other items related to the container.
-* **Remarks** (Remarks, note, required/optional): Enter any additional remarks or comments about the container.
+* **Inspection Date** — When the inspection took place. Required.
+* **Container Number** — 11-character ISO identifier. Required.
+* **Container Size and Type** — 20GP, 40GP, 40HC, reefer, or other. Required.
+* **Inspector Name** — Person responsible for this record. Required.
+* **Overall Container Condition** — Single best assessment after inspection. Required.
+* **Exterior Checks** — Roof, walls, doors, corners, understructure, markings.
+* **Interior Checks** — Floor, lining, light-leak, odour, lashing points.
+* **Doors and Seals** — Whether doors operate and seal weathertight. Required.
+* **Safety and CSC Compliance** — CSC plate, examination date, markings.
+* **Deficiencies and Corrective Actions** — Free text for defects and required repairs.
+* **Additional Remarks** — Other observations or photo references.
 
-## Tips
-* Be honest and accurate when answering the questions.
-* Make sure to choose the correct options for each field.
-* If you're unsure about any option, choose the one that best fits the situation.
-* Enter any additional remarks or comments about the container if necessary.
-* Make sure to review your answers before submitting the form.
+## Before publishing
+* This checklist is an operational aid and does not replace a formal CSC examination or certify a container as seaworthy, cargo-worthy, or compliant with any classification society — use qualified personnel and your organisation's inspection procedure for those determinations.
+* Train inspectors before use: they should understand CSC plate interpretation, light-leak testing, and when to quarantine a container.
+* Photographs and repair records should be filed alongside this form, not stored only in the form data.
+* Retain completed checklists per your asset-management retention schedule and restrict editing to the inspector or supervisor; this form is not a substitute for statutory safety reporting.
+* Do not imply regulatory approval by using this checklist alone.

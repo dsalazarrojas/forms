@@ -4,189 +4,103 @@ inputSchema:
     title: Virtual Town Hall Meeting RSVP Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Name as you would like it to appear to other attendees
       type: text
       options: []
       required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: Please enter your last name
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Meeting link and updates will be sent here
       type: email
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: phone
-      label: Phone
-      hint: Please enter your phone number
+      label: Phone Number
+      hint: Optional, for urgent meeting updates
       type: text
       options: []
-      required: true
-    - id: 5
+      required: false
+    - id: 4
       name: organization
-      label: Organization
-      hint: null
+      label: Organization or Community Affiliation
+      hint: E.g., neighborhood association, company, or school
       type: text
       options: []
-      required: true
-    - id: 6
+      required: false
+    - id: 5
       name: role
-      label: Role
-      hint: null
+      label: Your Role at the Meeting
+      hint: Helps organizers plan Q&A and breakout groups
       type: select_one
       options:
-      - Administrator
-      - Speaker
-      - Participant
-      - Moderator
-      - Organizer
+      - Community member or resident
+      - Speaker or panelist
+      - Moderator or organizer
+      - Elected official or representative
+      - Media
+      - Other
+      required: true
+    - id: 6
+      name: attending
+      label: Will You Be Attending?
+      hint: Let us know your plans
+      type: select_one
+      options:
+      - Yes, I will attend live
+      - Maybe — I will try to attend
+      - No, but please send a recording
       required: true
     - id: 7
-      name: attending
-      label: Attending
-      hint: null
-      type: select_multiple
+      name: timezone
+      label: Time Zone
+      hint: So calendar invites show the correct local time
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Maybe
+      - Eastern (ET)
+      - Central (CT)
+      - Mountain (MT)
+      - Pacific (PT)
+      - Alaska (AKT)
+      - Hawaii (HST)
+      - Other
       required: true
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: questions_for_hosts
+      label: Questions or Topics You Would Like Discussed
+      hint: Optional — these will be shared with moderators in advance
+      type: text
       options: []
       required: false
     - id: 9
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: E.g., captions, ASL interpretation, large-print materials
+      type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 11
-      name: timezone
-      label: Timezone
-      hint: null
+      name: how_heard
+      label: How Did You Hear About This Town Hall?
+      hint: Select one
       type: select_one
       options:
-      - PST
-      - EST
-      - CST
-      - MST
-      required: true
-    - id: 12
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
+      - Email invitation
+      - Social media
+      - Organization or community newsletter
+      - Word of mouth
+      - News coverage
+      - Other
       required: false
-    - id: 14
-      name: special_requests
-      label: Special Requests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: rsvp
-      label: RSVP
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: message
-      label: Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: message_to
-      label: Message To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: message_from
-      label: Message From
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: subject
-      label: Subject
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: cc
-      label: Cc
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: bcc
-      label: Bcc
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: reply_to
-      label: Reply To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: reply_cc
-      label: Reply Cc
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: message
-      label: Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: message_body
-      label: Message Body
-      hint: null
-      type: text
-      options: []
+    - id: 11
+      name: consent_to_recording
+      label: Recording and Photo Consent
+      hint: Virtual town halls are often recorded
+      type: select_one
+      options:
+      - I understand the meeting may be recorded and my participation may be captured
+      - Please do not include me in any recording — I will keep camera and mic off
       required: false

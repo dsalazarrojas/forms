@@ -1,91 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: historicWalkingTourSignupForm
+    title: Historic Walking Tour Signup Form
     pages:
     - id: 1
       name: tourdate
       label: Tour Date
-      hint: null
+      hint: The date of the walk you want to join. Check the calendar for scheduled dates.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: participantname
-      label: Participant Name
-      hint: null
+      label: Your Name
+      hint: Name of the person booking; guides use it at check-in.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send your confirmation, the meeting point, and any weather updates here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: participantphone
-      label: Phone
-      hint: null
+      label: Mobile Phone
+      hint: Used only on tour day if plans change or we need to find each other.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: participantaddress
-      label: Address
-      hint: null
+      label: Postal Address
+      hint: Only needed if you'd like our printed events programme by mail.
       type: text
       options: []
       required: false
     - id: 6
       name: participantnotes
-      label: Participant Notes
-      hint: null
-      type: note
+      label: Mobility Needs Or Questions
+      hint: Steps, cobbles, standing time, or pacing concerns — tell us and we'll plan around them.
+      type: text
       options: []
       required: false
     - id: 7
       name: tourscheduling
-      label: Tour Scheduling
-      hint: null
+      label: Time Slot
+      hint: Morning and afternoon walks cover the old town; the all-day tour adds the riverside district.
       type: select_one
       options:
-      - morning walk 9am-11am
-      - afternoon walk 2pm-4pm
-      - all day tour 9am-4pm
+      - Morning Walk (9am-11am)
+      - Afternoon Walk (2pm-4pm)
+      - All-Day Tour (9am-4pm)
       required: true
     - id: 8
       name: participantcount
-      label: Number of Participants
-      hint: null
+      label: Total Number Of Walkers
+      hint: Everyone in your group, including yourself. Groups of 8 or more should book privately.
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
       name: participanttype
-      label: Participant Type
-      hint: null
+      label: Who Is Coming
+      hint: Select all that apply so your guide can pitch stories and pace to the group.
       type: select_multiple
       options:
-      - Adult
-      - Child (5-12)
-      - Senior
-      required: false
-    - id: 10
-      name: participantage
-      label: Age of Participant
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: participantagegroup
-      label: Age Group
-      hint: null
-      type: select_multiple
-      options:
-      - 5-12
-      - 13-59
-      - 60+
+      - Adults
+      - Children (5-12)
+      - Seniors (60+)
       required: false

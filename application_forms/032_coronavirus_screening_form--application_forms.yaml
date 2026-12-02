@@ -1,58 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: coronavirus_screening_form
+    title: Coronavirus Screening Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Full name of the person being screened.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: symptoms
-      label: Symptoms
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Best phone number to reach you about screening results.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: health_status
-      label: Health Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
+      name: contact_email
+      label: Contact Email
+      hint: Email for follow-up communication if needed.
+      type: email
+      options: []
       required: false
     - id: 4
-      name: travel_history
-      label: Travel History
-      hint: null
+      name: symptoms
+      label: Current Symptoms
+      hint: Describe any symptoms such as fever, cough, or shortness of breath, or write 'No symptoms'.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: contact_history
-      label: Contact History
-      hint: null
+      name: recent_travel
+      label: Recent Travel History
+      hint: List any travel outside your local area in the past 14 days, or write 'No recent travel'.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: test_date
-      label: Test Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: test_result
-      label: Test Result
-      hint: null
+      name: contact_history
+      label: Contact with Confirmed Cases
+      hint: Have you been in close contact with someone confirmed positive? Explain briefly.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Unsure
+      required: true
+    - id: 7
+      name: contact_details
+      label: Contact Details
+      hint: If yes above, when and where the contact occurred.
+      type: text
+      options: []
       required: false
+    - id: 8
+      name: test_date
+      label: Last Test Date
+      hint: Date of your most recent coronavirus test, if any.
+      type: date
+      options: []
+      required: false
+    - id: 9
+      name: test_result
+      label: Last Test Result
+      hint: Result of your most recent test, if tested.
+      type: select_one
+      options:
+      - Positive
+      - Negative
+      - Pending
+      - Not Tested
+      required: false
+    - id: 10
+      name: consent
+      label: Information Accuracy Confirmation
+      hint: Confirm that the information provided is accurate to the best of your knowledge.
+      type: select_one
+      options:
+      - I confirm the information is accurate
+      required: true

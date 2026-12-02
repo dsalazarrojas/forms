@@ -1,194 +1,156 @@
 inputSchema:
   type: object
   properties:
-    title: sports_club_member_experience_survey
+    title: Sports Club Member Experience Survey
     pages:
     - id: 1
-      name: programs
-      label: programs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: facilities
-      label: facilities
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: service_quality
-      label: service quality
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Poor
-      required: false
-    - id: 4
-      name: programs
-      label: what_do_you_enjoy
-      hint: null
+      name: membership_length
+      label: How long have you been a member?
+      hint: Choose the option that best describes how long you have belonged to the club.
       type: select_one
       options:
-      - Program 1
-      - Program 2
-      - Program 3
+      - Less than 6 months
+      - 6 months to 1 year
+      - 1 to 2 years
+      - More than 2 years
       required: false
-    - id: 5
-      name: facilities
-      label: facilities_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: service_quality
-      label: service_quality_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: overall_experience
-      label: overall_experience
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: would_renew
-      label: would_renew
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: programs
-      label: other_programs
-      hint: null
+    - id: 2
+      name: programs_used
+      label: Which programs have you participated in?
+      hint: Select all programs you have taken part in.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Swimming
+      - Gym and fitness
+      - Group fitness classes
+      - Youth sports
+      - Tennis
+      - Personal training
+      - Other
+      required: true
+    - id: 3
+      name: facilities_used
+      label: Which facilities do you use?
+      hint: Select all facilities you regularly use.
+      type: select_multiple
+      options:
+      - Pool
+      - Gym
+      - Fitness studio
+      - Courts
+      - Fields
+      - Locker rooms
+      - Other
+      required: true
+    - id: 4
+      name: program_satisfaction
+      label: How satisfied are you with the programs offered?
+      hint: Think about class schedules, variety, and instructors.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 5
+      name: facility_satisfaction
+      label: How satisfied are you with the facilities?
+      hint: Think about cleanliness, equipment, and maintenance.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 6
+      name: staff_service
+      label: How would you rate the service from our staff?
+      hint: Consider the front desk, instructors, and coaches.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      required: true
+    - id: 7
+      name: value_for_money
+      label: How would you rate the value of your membership?
+      hint: Consider what you pay against what the club offers.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      required: true
+    - id: 8
+      name: overall_experience
+      label: How would you rate your overall experience?
+      hint: Use a scale of 1 to 10, where 1 is very poor and 10 is outstanding.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: would_renew
+      label: How likely are you to renew your membership?
+      hint: Tell us how you feel about staying with the club next term.
+      type: select_one
+      options:
+      - Very likely
+      - Likely
+      - Not sure
+      - Unlikely
+      - Very unlikely
+      required: true
+    - id: 10
+      name: would_recommend
+      label: How likely are you to recommend the club to a friend?
+      hint: Tell us how you feel about recommending us to others.
+      type: select_one
+      options:
+      - Very likely
+      - Likely
+      - Neutral
+      - Unlikely
+      - Very unlikely
+      required: true
+    - id: 11
+      name: improvement_areas
+      label: What would most improve your experience?
+      hint: Select anything that matters most to you.
+      type: select_multiple
+      options:
+      - Longer opening hours
+      - More classes
+      - New equipment
+      - Better facility maintenance
+      - More parking
+      - Faster front desk
+      - Other
+      required: false
+    - id: 12
+      name: comments
+      label: Anything else you would like to share?
+      hint: Optional. Share additional feedback or suggestions with the club.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: facilities
-      label: facilities_label_2
-      hint: null
+      name: first_name
+      label: First name
+      hint: Optional. Helps us follow up on your feedback if you want us to.
       type: text
       options: []
       required: false
     - id: 14
-      name: service_quality
-      label: service_quality_label_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: overall_experience
-      label: overall_experience_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: comments
-      label: comments_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
       name: email
-      label: email_2
-      hint: null
+      label: Email address
+      hint: Optional. Only if you would like the club to follow up with you.
       type: email
-      options: []
-      required: false
-    - id: 18
-      name: phone
-      label: phone_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: programs
-      label: programs_2
-      hint: null
-      type: select_one
-      options:
-      - Program 1
-      - Program 2
-      - Program 3
-      required: false
-    - id: 20
-      name: facilities
-      label: facilities_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: service_quality
-      label: service_quality_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: overall_experience
-      label: overall_experience_3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: comments
-      label: comments_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: email
-      label: email_3
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: phone
-      label: phone_3
-      hint: null
-      type: text
       options: []
       required: false

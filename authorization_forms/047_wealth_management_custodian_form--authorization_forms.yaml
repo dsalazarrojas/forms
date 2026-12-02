@@ -1,124 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: wealth_management_custodian_form
+    title: Wealth Management Custodian Agreement
     pages:
     - id: 1
       name: onboarding_details
-      label: Onboarding Details
-      hint: null
-      type: text
+      label: About This Custodian Agreement
+      hint: Read this overview. You will enter personal and account details on the following fields.
+      type: note
       options: []
       required: false
     - id: 2
       name: onboarding_details_0
       label: First Name
-      hint: null
+      hint: Enter your legal first name as it appears on your government ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: onboarding_details_1
       label: Last Name
-      hint: null
+      hint: Enter your legal last name as it appears on your government ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: onboarding_details_2
       label: Date of Birth
-      hint: null
+      hint: Enter your date of birth in YYYY-MM-DD format.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: onboarding_details_3
-      label: Address
-      hint: null
+      label: Residential Address
+      hint: Street address, city, state or province, and ZIP or postal code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: onboarding_details_4
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Address where custodial statements and notices will be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: onboarding_details_5
       label: Phone Number
-      hint: null
+      hint: Mobile or day phone where you can be reached about your account.
       type: text
       options: []
       required: false
     - id: 8
       name: onboarding_details_6
-      label: Relationship Status
-      hint: null
+      label: Marital or Partnership Status
+      hint: Choose the option that best describes your current status.
       type: select_one
       options:
       - Single
       - Married
-      - Common Law
-      required: true
+      - Common-Law Partnership
+      - Prefer Not to Say
+      required: false
     - id: 9
       name: onboarding_details_7
-      label: Employment Status
-      hint: null
+      label: Employment Situation
+      hint: Select all that currently apply to you.
       type: select_multiple
       options:
       - Employed
       - Self-Employed
       - Retired
-      required: true
+      - Not Currently Employed
+      required: false
     - id: 10
       name: onboarding_details_8
-      label: Income
-      hint: null
+      label: Approximate Annual Income (Optional)
+      hint: Enter a number in your local currency, or leave blank if you prefer not to say.
       type: number
       options: []
       required: false
     - id: 11
       name: onboarding_details_9
-      label: Financial Information
-      hint: null
+      label: Financial Situation Overview
+      hint: This section summarizes the account details that follow. No input needed here.
       type: note
       options: []
       required: false
     - id: 12
       name: onboarding_details_10
-      label: Assets
-      hint: null
+      label: Asset Types You Hold or Plan to Transfer
+      hint: Select all asset types relevant to this custodial relationship.
       type: select_multiple
       options:
-      - Cash
-      - Stock
-      - Mutual Funds
-      required: true
+      - Cash and Cash Equivalents
+      - Stocks and Equities
+      - Mutual Funds and ETFs
+      - Bonds or Fixed Income
+      - Other (Describe in Comments)
+      required: false
     - id: 13
       name: onboarding_details_11
-      label: Beneficiary
-      hint: null
-      type: select_multiple
+      label: Primary Beneficiary Designation
+      hint: Choose who should be listed as primary beneficiary for this account.
+      type: select_one
       options:
       - Self
-      - Spouse
-      - Trust
-      required: true
+      - Spouse or Partner
+      - Trust or Estate
+      - To Be Designated Later With Custodian
+      required: false
     - id: 14
       name: onboarding_details_12
-      label: Custodian Agreement
-      hint: null
-      type: select_multiple
+      label: Do You Agree to the Custodian Terms?
+      hint: Select I Agree to proceed, or I Do Not Agree if you wish to stop and contact us.
+      type: select_one
       options:
-      - I agree
-      - I do not agree
+      - I Agree to the Custodian Terms
+      - I Do Not Agree
       required: true
     - id: 15
       name: onboarding_details_13
-      label: Additional Comments
-      hint: null
-      type: note
+      label: Additional Comments or Questions
+      hint: Optional. Add anything you want the advisor or custodian to know before setup.
+      type: text
       options: []
       required: false

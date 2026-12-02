@@ -1,87 +1,56 @@
-# submit_your_fca_toronto_profile - Help Guide
+# FCA Toronto Profile Submission Form - Help Guide
+
 ## Purpose
-The submit_your_fca_toronto_profile form is used to collect detailed information for an FCA Toronto profile. This form is designed to provide a comprehensive overview of the user's background and expertise.
+This form is how members and contributors give the FCA Toronto team everything needed to build their profile page. It collects your display name, a short bio, links to photos and social media accounts, and supporting documents such as a resume. The profile team reviews each submission and follows the publishing preference you choose at the end of the form.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-1. Fill in the required fields, including contact information (email, phone number, and website).
-2. Select up to 6 images for your profile.
-3. Optionally, fill in additional documents such as resume and cover letter.
-4. Confirm your social media links.
-5. Review and submit the form for completion.
+1. Enter your name, email address, and any other contact details you want on file.
+2. Add your website, social media platforms, and the matching profile links.
+3. Write your bio and headline, then paste links to up to 6 photos you have the right to share.
+4. Optionally add a resume or other supporting documents.
+5. Choose your publishing preference and submit.
 
 ## Field-by-Field Explanation
-### Profile Details (1)
-* **Profile Details** (`profile_details`, text, required: false): Fill in your profile details, such as your bio and any other relevant information.
+### Full Name
+* **Full Name** (`full_name`, text, required): The name shown on your public profile, exactly as you want it displayed.
 
-### Select Images (2)
-* **Select Images** (`select_images`, select_multiple, required: false): Select up to 6 images for your profile by choosing from the options provided.
+### Email Address
+* **Email Address** (`email_address`, email, required): How the profile team contacts you about your submission. This address stays internal and is not published on your profile.
 
-### Upload Image (3)
-* **Upload Image** (`upload_image`, text, required: false): Upload an image for your profile.
+### Phone Number
+* **Phone Number** (`phone_number`, text, optional): Only needed if you would like the team to be able to reach you by phone while preparing your profile.
 
-### Bio (4)
-* **Bio** (`bio`, text, required: false): Enter your bio, which should provide a brief overview of your background and expertise.
+### Website or Portfolio URL
+* **Website or Portfolio URL** (`website_or_portfolio_url`, text, optional): A site visitors can be linked to from your profile, such as a portfolio or business page.
 
-### Contact Info (5)
-* **Contact Info** (`contact_info`, text, required: false): Enter your email or phone number for contact purposes.
+### Social Media Platforms to Feature
+* **Social Media Platforms to Feature** (`social_media_platforms`, select_multiple, optional): Tick every platform for which you will provide a link in the next field.
 
-### Website (6)
-* **Website** (`website`, text, required: false): Enter your website URL for easy access to your online presence.
+### Social Media Links
+* **Social Media Links** (`social_media_links`, text, optional): The actual web addresses for the platforms you ticked, one per line.
 
-### Social Media (7)
-* **Social Media** (`social_media`, select_one, required: false): Choose the social media link you wish to share (Facebook, Instagram, Twitter, YouTube).
+### Profile Bio
+* **Profile Bio** (`profile_bio`, text, required): A 50-to-150-word introduction covering who you are, what you do, and what visitors should know about you.
 
-### Confirm Email (8)
-* **Confirm Email** (`confirm_email`, email, required: false): Confirm your email address.
+### Profile Headline or Role
+* **Profile Headline or Role** (`profile_headline`, text, optional): A one-line descriptor shown under your name, such as Photographer or Community Volunteer.
 
-### Confirm Phone (9)
-* **Confirm Phone** (`confirm_phone`, text, required: false): Confirm your phone number.
+### Profile Images
+* **Profile Images** (`profile_images`, text, optional): Links to or file names of up to 6 photos for your page. Only submit images of yourself or images you have permission to use.
 
-### Confirm Website (10)
-* **Confirm Website** (`confirm_website`, text, required: false): Confirm your website URL.
+### Resume or CV Link
+* **Resume or CV Link** (`resume_or_cv_link`, text, optional): An online resume or CV that supports your profile, if you want it considered.
 
-### Confirm Social Media (11)
-* **Confirm Social Media** (`confirm_social_media`, select_multiple, required: false): Confirm the social media link you wish to share.
+### Additional Documents or Links
+* **Additional Documents or Links** (`additional_documents_link`, text, optional): Any other material the profile team should review, one link per line.
 
-### Resume (12)
-* **Resume** (`resume`, text, required: false): Upload your resume for your profile.
+### Publishing Preference
+* **Publishing Preference** (`publishing_preference`, select_one, required): Whether your profile goes live once approved, goes to you for a preview first, or is held until you decide later.
 
-### Cover Letter (13)
-* **Cover Letter** (`cover_letter`, text, required: false): Upload your cover letter for your profile.
-
-### Additional Documents (14)
-* **Additional Documents** (`additional_documents`, text, required: false): Upload any additional documents.
-
-### Submit (15)
-* **Submit** (`submit`, text, required: false): Click to submit the form.
-
-### Confirm Submit (16)
-* **Confirm Submit** (`confirm_submit`, text, required: false): Confirm that the form has been submitted successfully.
-
-### Confirm Profile Completion (17)
-* **Confirm Profile Completion** (`confirm_profile_completion`, text, required: false): Confirm that the profile has been completed.
-
-### Confirm Image Upload (18)
-* **Confirm Image Upload** (`confirm_image_upload`, text, required: false): Confirm that the images have been uploaded.
-
-### Confirm Profile Completion Success (19)
-* **Confirm Profile Completion Success** (`confirm_profile_completion_success`, text, required: false): Confirm that the profile completion was successful.
-
-### Confirm Profile Completion Failure (20)
-* **Confirm Profile Completion Failure** (`confirm_profile_completion_failure`, text, required: false): Confirm that the profile completion was not successful.
-
-### Confirm Form Completion (21)
-* **Confirm Form Completion** (`confirm_form_completion`, text, required: false): Confirm that the form has been completed.
-
-### Confirm Upload Image (22)
-* **Confirm Upload Image** (`confirm_upload_image`, text, required: false): Confirm that an image has been uploaded.
-
-### Confirm Upload Additional Docs (23)
-* **Confirm Upload Additional Docs** (`confirm_upload_additional_docs`, text, required: false): Confirm that additional documents have been uploaded.
-
-### Confirm Cover Letter Upload (24)
-* **Confirm Cover Letter Upload** (`confirm_cover_letter_upload`, text, required: false): Confirm that a cover letter has been uploaded.
-
-### Confirm Resume Upload (25)
-* **Confirm Resume Upload** (`confirm_resume_upload`, text, required: false): Confirm that a resume has been uploaded.
+## Before Publishing
+- Verify the submitter's identity (the email address should match the person named) before any profile goes live; profiles are user-submitted content, not verified credentials.
+- Check image rights before using submitted photos: confirm the submitter owns or has licensed them and that any identifiable third parties have consented to appear.
+- Publish only the contact details the submitter intended to be public. The email and phone collected here are for the profile team's use unless the bio or links explicitly include them.
+- Honor the Publishing Preference field exactly; if the submitter asked for a preview or a hold, do not publish until they confirm.
+- Keep the original submission and preference choice on file so you can show what the person agreed to, and delete stored submissions after your stated retention period.
+- Do not imply that a published profile constitutes an endorsement, certification, or background check of the person listed.

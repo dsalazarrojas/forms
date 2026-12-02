@@ -1,193 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: file_import_process_form
+    title: File Import Process Form
     pages:
     - id: 1
-      name: file_upload_form_section
-      label: File Upload Form Section
-      hint: null
-      type: text
+      name: section_about
+      label: About This Request
+      hint: Use this form to request that a data file be imported into the system.
+      type: note
       options: []
       required: false
     - id: 2
-      name: import_file_form_section
-      label: Import File
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
+      name: requester_name
+      label: Your Full Name
+      hint: Your first and last name.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: confirm_import_form_section
-      label: Confirm Import
-      hint: null
-      type: select_multiple
-      options:
-      - option 3
-      - option 4
-      - option 5
-      required: false
+      name: requester_email
+      label: Email Address
+      hint: We'll use this email to confirm the import.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: confirm_import_form_section
-      label: Confirm Import
-      hint: null
-      type: note
+      name: department
+      label: Department or Team
+      hint: Your team or department, if applicable.
+      type: text
       options: []
       required: false
     - id: 5
-      name: import_file_date
-      label: Import File Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: confirm_import_date
-      label: Confirm Import Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: confirm_import_time
-      label: Confirm Import Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: file_import_date_time
-      label: File Import Date and Time
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: confirm_upload
-      label: Confirm Upload
-      hint: null
+      name: import_type
+      label: Import Type
+      hint: What kind of import is this.
       type: select_one
       options:
-      - Confirm
-      - Cancel
+      - One-Time Import
+      - Recurring Import
+      - Bulk Data Correction
+      required: true
+    - id: 6
+      name: data_category
+      label: What the File Contains
+      hint: Select the type of data in the file.
+      type: select_one
+      options:
+      - Customers
+      - Products
+      - Orders
+      - Inventory
+      - Employees
+      - Financial Records
+      - Other
+      required: true
+    - id: 7
+      name: file_name
+      label: File Name
+      hint: The exact name of the file to import, including its extension.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: file_format
+      label: File Format
+      hint: The format of the file being imported.
+      type: select_one
+      options:
+      - CSV
+      - Excel (XLSX)
+      - TSV
+      - JSON
+      - XML
+      - Other
+      required: true
+    - id: 9
+      name: record_count
+      label: Approximate Record Count
+      hint: The rough number of rows or records in the file.
+      type: number
+      options: []
       required: false
     - id: 10
-      name: confirm_upload_confirmation
-      label: Confirm Upload Confirmation
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: import_date
+      label: Preferred Import Date
+      hint: When you would like the import to run, if timing matters.
+      type: date
+      options: []
       required: false
     - id: 11
-      name: upload_status_update
-      label: Upload Status Update
-      hint: null
+      name: import_notes
+      label: Import Notes
+      hint: Anything the team should know, such as how the file was prepared.
       type: text
       options: []
       required: false
     - id: 12
-      name: confirm_upload_status_update
-      label: Confirm Upload Status Update
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: file_reviewed
+      label: File Reviewed
+      hint: Confirm you have reviewed the file before requesting the import.
+      type: select_one
+      options:
+      - Yes, I Reviewed the File
+      - No, Not Yet
+      required: true
     - id: 13
-      name: upload_error_status_update
-      label: Upload Error Status Update
-      hint: null
+      name: acknowledgement
+      label: Import Acknowledgement
+      hint: Confirm you understand the import will run as submitted.
       type: select_one
       options:
-      - Successful
-      - Not Successful
-      required: false
-    - id: 14
-      name: confirm_upload_error_status_update
-      label: Confirm Upload Error Status Update
-      hint: null
-      type: select_one
-      options:
-      - Successful
-      - Not Successful
-      required: false
-    - id: 15
-      name: confirm_upload_status_update
-      label: Confirm Upload Status Update
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: upload_status_update_reason
-      label: Upload Status Update Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: confirm_upload_error_status_update_reason
-      label: Confirm Upload Error Status Update Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: upload_status_update_message
-      label: Upload Status Update Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: confirm_upload_status_update_message
-      label: Confirm Upload Status Update Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: upload_status_update_description
-      label: Upload Status Update Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: confirm_upload_status_update_description
-      label: Confirm Upload Status Update Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: confirm_upload_status_update_note
-      label: Confirm Upload Status Update Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: upload_success_status_update_note
-      label: Upload Success Status Update Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: confirm_upload_success_status_update_note
-      label: Confirm Upload Success Status Update Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: form_submitted_by
-      label: Form Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Yes, I Understand
+      - No, I Do Not Understand
+      required: true

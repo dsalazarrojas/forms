@@ -1,192 +1,197 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: flower_seeds_order_form
+    title: Flower Seeds Order Form
     pages:
     - id: 1
       name: customer_name
-      label: customer name
-      hint: null
+      label: Customer Name
+      hint: Enter your full name as it appears on your payment method.
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter your email address so we can send you order and shipping updates.
       type: email
       options: []
       required: true
     - id: 3
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where we can reach you if there is a delivery question.
       type: text
       options: []
       required: true
     - id: 4
       name: seed_type
-      label: seed type
-      hint: null
+      label: Seed Type
+      hint: Select the type of flower seeds you want to order.
       type: select_one
       options:
       - Petunia
       - Viola
       - Daffodil
+      - Marigold
+      - Sunflower
+      - Other
       required: true
     - id: 5
       name: quantity
-      label: quantity
-      hint: null
+      label: Quantity
+      hint: Enter how many packs of seeds you are ordering.
       type: number
       options: []
       required: true
     - id: 6
       name: shipping_address
-      label: shipping address
-      hint: null
+      label: Shipping Address
+      hint: Enter the full address where your seeds should be shipped.
       type: text
       options: []
       required: true
     - id: 7
       name: order_date
-      label: order date
-      hint: null
+      label: Order Date
+      hint: Enter today's date, or the date you are placing the order if different.
       type: date
       options: []
       required: true
     - id: 8
       name: payment_method
-      label: payment method
-      hint: null
+      label: Payment Method
+      hint: Select how you will pay for this order.
       type: select_one
       options:
       - Credit Card
       - PayPal
+      - Bank Transfer
       required: true
     - id: 9
       name: note
-      label: note
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Add any special instructions for your order, such as a gift message or delivery preferences.
+      type: text
       options: []
       required: false
     - id: 10
       name: flower_type
-      label: flower type
-      hint: null
+      label: Flower Type
+      hint: If you are ordering a specific flower variety, tell us which one.
       type: text
       options: []
       required: false
     - id: 11
       name: seed_color
-      label: seed color
-      hint: null
+      label: Seed Color
+      hint: Enter the bloom color you prefer, such as pink, white, or mixed.
       type: text
       options: []
       required: false
     - id: 12
       name: flower_size
-      label: flower size
-      hint: null
+      label: Flower Size
+      hint: Enter the expected plant or flower size if the variety offers options.
       type: text
       options: []
       required: false
     - id: 13
       name: seed_count
-      label: seed count
-      hint: null
+      label: Seeds per Pack
+      hint: Enter the number of seeds you expect in each pack if the listing varies.
       type: number
       options: []
       required: false
     - id: 14
       name: delivery_date
-      label: delivery date
-      hint: null
+      label: Preferred Delivery Date
+      hint: Enter a date you would like the order delivered, if you have a deadline.
       type: date
       options: []
       required: false
     - id: 15
       name: delivery_time
-      label: delivery time
-      hint: null
+      label: Preferred Delivery Time
+      hint: Enter a time window for delivery if your courier offers one.
       type: time
       options: []
       required: false
     - id: 16
       name: delivery_address
-      label: delivery address
-      hint: null
+      label: Delivery Address
+      hint: If delivery should go somewhere other than your shipping address, enter it here.
       type: text
       options: []
       required: false
     - id: 17
       name: delivery_method
-      label: delivery method
-      hint: null
+      label: Delivery Method
+      hint: Select how you would like the order delivered.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Standard Shipping
+      - Express Shipping
+      - Local Pickup
       required: false
     - id: 18
       name: seed_price
-      label: seed price
-      hint: null
+      label: Seed Price
+      hint: Enter the unit price per pack if you are tracking pricing on this order.
       type: number
       options: []
       required: false
     - id: 19
       name: total_price
-      label: total price
-      hint: null
+      label: Total Price
+      hint: Enter the total amount for the order if it is not calculated automatically for you.
       type: number
       options: []
-      required: true
+      required: false
     - id: 20
       name: payment_status
-      label: payment status
-      hint: null
-      type: select_multiple
-      options:
-      - Paid
-      - Partially paid
-      - Unpaid
-      required: true
-    - id: 21
-      name: status
-      label: status
-      hint: null
+      label: Payment Status
+      hint: Select the current payment status of this order. Leave blank if you are the customer placing the order.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: true
+      - Paid
+      - Partially Paid
+      - Unpaid
+      required: false
+    - id: 21
+      name: status
+      label: Order Status
+      hint: Select the fulfillment status of this order. This is usually completed by the shop, not the customer.
+      type: select_one
+      options:
+      - Pending
+      - Confirmed
+      - Shipped
+      - Delivered
+      - Cancelled
+      required: false
     - id: 22
       name: seed_weight
-      label: seed weight
-      hint: null
+      label: Seed Weight
+      hint: Enter the weight per pack, such as 10 grams, if it matters for your order.
       type: text
       options: []
       required: false
     - id: 23
       name: seed_length
-      label: seed length
-      hint: null
+      label: Seed Length
+      hint: Enter the seed size in millimeters if it helps identify the variety you want.
       type: text
-      options: []
-      required: false
-    - id: 24
-      name: seed_count
-      label: seed count
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: order_date
-      label: order date
-      hint: null
-      type: date
       options: []
       required: false

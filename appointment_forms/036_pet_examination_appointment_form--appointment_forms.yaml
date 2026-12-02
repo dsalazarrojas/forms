@@ -1,82 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: pet_examination_appointment_form
+    title: Pet Examination Appointment Form
     pages:
     - id: 1
-      name: user_input
-      label: pet_examination_form_input
-      hint: null
+      name: owner_name
+      label: Owner Full Name
+      hint: Enter your full name as the pet owner or authorized contact.
       type: text
       options: []
       required: true
     - id: 2
-      name: examination_notes
-      label: examination_notes
-      hint: null
+      name: email
+      label: Email Address
+      hint: Enter an email for your appointment confirmation.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you about the appointment.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: veterinarian_signature
-      label: veterinarian_signature
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: veterinarian_name
-      label: veterinarian_name
-      hint: null
+      name: pet_name
+      label: Pet Name
+      hint: Enter your pet's name.
       type: text
       options: []
       required: true
     - id: 5
-      name: veterinarian_phone
-      label: veterinarian_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: species
+      label: Species
+      hint: Select the type of pet for this examination.
+      type: select_one
+      options:
+      - Dog
+      - Cat
+      - Bird
+      - Small mammal (rabbit, hamster, guinea pig)
+      - Reptile
+      - Other
+      required: true
     - id: 6
-      name: veterinarian_email
-      label: veterinarian_email
-      hint: null
-      type: email
+      name: breed
+      label: Breed
+      hint: Enter the breed if known (e.g., Labrador, Siamese).
+      type: text
       options: []
       required: false
     - id: 7
-      name: practice_name
-      label: practice_name
-      hint: null
+      name: pet_age
+      label: Pet Age
+      hint: Enter approximate age (e.g., 3 years, 6 months).
       type: text
       options: []
-      required: true
+      required: false
     - id: 8
-      name: practice_address
-      label: practice_address
-      hint: null
-      type: text
-      options: []
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Select the main reason for the examination.
+      type: select_one
+      options:
+      - Routine check-up
+      - Vaccination
+      - Illness or symptoms
+      - Injury
+      - Follow-up visit
+      - Other
       required: true
     - id: 9
-      name: practice_phone
-      label: practice_phone
-      hint: null
+      name: symptoms_notes
+      label: Symptoms or Concerns
+      hint: Briefly describe any symptoms, behavior changes, or concerns to help us prepare.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: practice_email
-      label: practice_email
-      hint: null
-      type: email
+      name: preferred_date
+      label: Preferred Appointment Date
+      hint: Choose your preferred date for the examination.
+      type: date
       options: []
       required: true
     - id: 11
-      name: practice_license
-      label: practice_license
-      hint: null
+      name: preferred_time
+      label: Preferred Appointment Time
+      hint: Select your preferred time window.
+      type: time
+      options: []
+      required: false
+    - id: 12
+      name: special_instructions
+      label: Special Instructions
+      hint: Note handling needs, carrier use, or if the pet is anxious or aggressive.
       type: text
       options: []
       required: false

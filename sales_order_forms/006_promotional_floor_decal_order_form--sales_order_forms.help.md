@@ -1,35 +1,37 @@
-# promotional_floor_decal_order_form - Help Guide
+# Promotional Floor Decal Order Form - Help Guide
 
 ## Purpose
-This form is designed to collect information for custom floor decals orders, including artwork details, shipping details, and customer contact information.
+This form lets a customer order custom printed floor decals for a business or event. The customer provides their contact details, chooses the decal type, size, quantity, and placement, describes their artwork, and enters a shipping address so the order can be produced and delivered. The printer uses each submission to prepare a proof, confirm the details, and begin production.
 
 ## How To Complete This Form
-1. Fill out the **Order Details** page with the basic order information, including any customer notes.
-2. On the **Customer Info** page, enter the customer's contact details.
-3. On the **Artwork Selections** page, choose the type and size of the decal and select the color and quantity.
-4. On the **Shipping Info** page, fill out the shipping address and select the shipping method (not visible in the YAML).
-5. Review the **Order Summary** page to ensure all details are correct before submitting the order.
-6. Enter any additional **Customer Notes** on the last page.
+
+1. Enter your name, email, and business details so we can confirm the order and send proofs.
+2. Choose the decal type, size, quantity, and colors, and say where the decal will be placed.
+3. Tell us whether you will provide artwork or need design help, describe the design, and enter the shipping address before submitting.
 
 ## Field-by-Field Explanation
 
-* **Order Details** (`order_details`, text, not required): Enter a brief description of the order.
-* **Customer Info** (`customer_info`, text, not required): Enter the customer's name, phone number, and email.
-* **Artwork Selections** (`artwork_selections`, text, not required): Choose the type of decal you want to order (Vinyl Sticker, Vinyl Decal, Magnetic Decal, Printed Decal).
-* **Artwork Size** (`artwork_size`, select_multiple, not required): Select the size of the decal (2in x 2in, 4in x 4in, 6in x 6in, 8in x 8in).
-* **Artwork Color** (`artwork_color`, select_multiple, not required): Select the color(s) of the decal (Red, Blue, Green, Yellow).
-* **Artwork Quantity** (`artwork_quantity`, number, not required): Enter the quantity of decal(s) to order.
-* **Shipping Name** (`shipping_name`, text, not required): Enter the shipping name.
-* **Shipping Address 1** (`shipping_address1`, text, not required): Enter the shipping address line 1.
-* **Shipping Address 2** (`shipping_address2`, text, not required): Enter the shipping address line 2.
-* **Shipping City** (`shipping_city`, text, not required): Enter the shipping city.
-* **Shipping State** (`shipping_state`, text, not required): Enter the shipping state.
-* **Shipping Zip** (`shipping_zip`, text, not required): Enter the shipping zip code.
-* **Shipping Country** (`shipping_country`, text, not required): Enter the shipping country.
-* **Decal Type** (`decal_type`, select_one, not required): Choose the type of decal you want to order (Vinyl Decal, Magnetic Decal, Printed Decal).
-* **Decal Size** (`decal_size`, select_multiple, not required): Select the size of the decal (6in x 6in, 8in x 8in, 10in x 10in, 12in x 12in).
-* **Decal Quantity** (`decal_quantity`, number, not required): Enter the quantity of decal(s) to order.
-* **Customer Notes** (`customer_notes`, text, not required): Enter any additional customer notes.
-* **Submit Order** (`submit_order`, text, not required): Review and submit the order.
+* **Full Name**: The person placing the order. Required.
+* **Email Address**: Where we send the order confirmation and proofs. Required.
+* **Phone Number**: Best number to reach you about the order. Optional.
+* **Company or Business Name**: Your business name, if this is a business order. Optional.
+* **Decal Type**: The kind of floor decal — vinyl, magnetic, printed graphic, or non-slip sticker. Required.
+* **Decal Size**: The closest standard size, or Custom Size. Required.
+* **Custom Size Details**: Your exact dimensions if you chose Custom Size. Optional.
+* **Quantity**: Number of decals to order. Required.
+* **Colors Used**: Which colors appear in the design. Select all that apply. Optional.
+* **Where the Decal Will Be Placed**: Whether it will go on an indoor floor, outdoor pavement, or both. Required.
+* **Artwork Provided**: Whether you will upload finished artwork or need design help. Required.
+* **Artwork Description**: A description of the design so we can prepare a proof. Optional.
+* **Shipping Contact Name**: Name for the shipping label. Required.
+* **Shipping Address**: Street address for delivery. Required.
+* **City**: City for shipping. Required.
+* **State or Province**: State or province for shipping. Required.
+* **ZIP or Postal Code**: Postal code for shipping. Required.
+* **Country**: Country for shipping. Optional.
+* **Special Instructions**: Surface type, installation needs, or anything else we should know. Optional.
+* **Additional Order Notes**: Any other details about the order. Optional.
 
-Note: The form has many fields with similar labels, which may cause confusion. It would be better to re-label or re-design some fields for clarity and consistency.
+## Before publishing
+
+This form collects order and shipping details, not card numbers, so run the actual payment on a secure payment provider page. Confirm your real decal types, standard sizes, minimum quantities, and production timelines before going live, and state how proofs are approved and how artwork files should be submitted. Mention whether prices include setup or installation, since floor decal production often has setup costs. This template is for order intake only; have your terms and refund policy reviewed before making them binding.

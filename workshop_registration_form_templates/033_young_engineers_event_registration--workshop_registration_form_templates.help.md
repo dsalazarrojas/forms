@@ -1,54 +1,70 @@
-# young_engineers_event_registration - Help Guide
-## How To Complete This Form
-To complete this form, please follow these steps:
+# Young Engineers Event Registration - Help Guide
 
-*   Click on the "Participant Details" page.
-*   Fill in your name in the "Name" field.
-*   Enter your email address in the "Email" field.
-*   Select your session preferences from the "Session Choices" dropdown menu.
-*   Enter your phone number in the "Phone" field.
-*   Provide any additional details about your participation and session choices in the "Participant Details Session Choices" field (optional).
-*   Confirm your consent in the "Consent" field (not required but recommended).
-*   If applicable, provide your school name in the "School Name" field and school ID in the "School ID" field.
-*   Enter the date of the event in the "Event Date" field.
-*   Select the start and end times for the event in the "Event Start Time" and "Event End Time" fields.
-*   Enter the session start and end times in the "Session Start" and "Session End" fields.
-*   Enter the session duration in the "Session Duration" field.
-*   If applicable, select the type of event in the "Event Type" field.
-*   Enter the name of the workshop in the "Workshop Name" field.
-*   If applicable, enter the event date again in the "Event Date 2" field and the event start and end times in the "Event Start Time" and "Event End Time" fields.
-*   Enter the session start and end times in the "Session Start 2" and "Session End 2" fields.
-*   Select your session preferences again in the "Session Choices 2" dropdown menu.
-*   Enter any additional comments about your participation and session choices in the "Additional Comments" field (optional).
+## Purpose
+
+This form registers a young person for a young engineers event or workshop, such as a robotics, coding, or design session. Parents, guardians, and teachers use it to provide the participant's details, choose which sessions they will attend, and confirm parental consent. It also collects a contact email and phone, school information, and event details so organizers can prepare and communicate.
+
+## How To Complete This Form
+
+1. Enter the participant's full name and the name of the adult registering them.
+2. Provide a contact email and phone number, then select the sessions the participant wants to attend.
+3. Confirm parent or guardian consent, add school and event details as needed, and submit.
 
 ## Field-by-Field Explanation
-*   **Participant Details** (`participant_details`, text, **required**): This is the page where you fill in your basic details.
-*   **Name** (`name`, text, **required**): Fill in your name as you would like to be addressed during the event.
-*   **Email** (`email`, email, **required**): Enter your email address so we can keep in touch with you about the event.
-*   **Session Choices** (`session_choices`, select\_multiple, **required**): Select which sessions you would like to attend. Please choose wisely, as this will help us plan the event effectively.
-*   **Phone** (`phone`, number, **required**): Enter your phone number so we can contact you if needed.
-*   **Participant Details Session Choices** (`participant_details_session_choices`, note, **optional**): If you have any specific requests or comments about your session choices, please enter them here.
-*   **Consent** (`consent`, text, **optional**): This is a confirmation of your consent to participate in the event. While not required, it's highly recommended.
-*   **School Name** (`school_name`, text, **optional**): If you are affiliated with a school, please enter its name here.
-*   **School ID** (`school_id`, text, **optional**): Enter your school ID for identification purposes.
-*   **Event Date** (`event_date`, date, **optional**): Enter the date of the event.
-*   **Event Start Time** (`event_start_time`, time, **optional**): Select the start time of the event.
-*   **Event End Time** (`event_end_time`, time, **optional**): Select the end time of the event.
-*   **Session Start** (`session_start`, text, **optional**): Enter the start time of your session.
-*   **Session End** (`session_end`, text, **optional**): Enter the end time of your session.
-*   **Session Duration** (`session_duration`, text, **optional**): Enter the duration of your session.
-*   **Event Type** (`event_type`, text, **optional**): Select the type of event you are attending.
-*   **Workshop Name** (`workshop_name`, text, **optional**): Enter the name of the workshop.
-*   **Event Date 2** (`event_date_2`, date, **optional**): Enter the date of the event (if different from the first).
-*   **Event Start Time** (`event_start_time`, time, **optional**): Select the start time of the event (if different from the first).
-*   **Event End Time** (`event_end_time`, time, **optional**): Select the end time of the event (if different from the first).
-*   **Session Start 2** (`session_start_2`, text, **optional**): Enter the start time of your session (if different from the first).
-*   **Session End 2** (`session_end_2`, text, **optional**): Enter the end time of your session (if different from the first).
-*   **Session Duration 2** (`session_duration_2`, text, **optional**): Enter the duration of your session.
-*   **Session Choices 2** (`session_choices_2`, select\_multiple, **optional**): Select your session preferences again.
-*   **Additional Comments** (`additional_comments`, text, **optional**): Enter any additional comments about your participation and session choices.
+
+### 1. participant_details (Text, Required)
+* **Participant Full Name**: Enter the participant's full name.
+
+### 2. name (Text, Required)
+* **Registered By**: Enter the name of the person registering, such as a parent, guardian, or teacher.
+
+### 3. email (Email, Required)
+* **Contact Email**: Enter the email where confirmation and event updates should be sent.
+
+### 4. phone (Text, Required)
+* **Contact Phone**: Enter a phone number for day-of-event contact.
+
+### 5. session_choices (Select Multiple, Required)
+* **Sessions You'd Like to Attend**: Select the sessions or tracks the participant wants to join.
+* Options: "Robotics Workshop", "Coding Workshop", "Design Challenge", "Bridge Building", "Science Fair Prep"
+
+### 6. consent (Select One, Required)
+* **Parent/Guardian Consent**: Confirm that a parent or guardian consents to the participant taking part in this event.
+* Options: "Yes, I consent", "No, I do not consent"
+
+### 7. school_name (Text, Optional)
+* **School Name**: Optional. Enter the participant's school or program name.
+
+### 8. school_id (Text, Optional)
+* **School ID**: Optional. Enter the participant's school or student ID if your program requires it.
+
+### 9. event_date (Date, Required)
+* **Event Date**: Enter the date of the event the participant is registering for.
+
+### 10. start_time (Time, Optional)
+* **Event Start Time**: Optional. Enter the scheduled start time.
+
+### 11. end_time (Time, Optional)
+* **Event End Time**: Optional. Enter the scheduled end time.
+
+### 12. event_type (Text, Optional)
+* **Event Type**: Optional. Note the type of event, such as a workshop or a competition.
+
+### 13. workshop_name (Text, Optional)
+* **Workshop Name**: Optional. Enter the specific workshop name if the event has multiple options.
+
+### 14. additional_comments (Text, Optional)
+* **Additional Comments**: Optional. Add any notes such as allergies, accessibility needs, or special requests.
+
+## Before publishing
+
+* This event involves minors, so confirm that a real parent or guardian consent process backs this form and that organizers follow their safeguarding and supervision procedures.
+* Make sure the event date, times, and session list are correct before sharing, and set a registration cutoff so capacity is managed.
+* The form collects children's personal details, so follow the data protection rules that apply to your region, keep responses limited to what organizers need, and decide who can access them.
+* If the event will photograph or film participants, add a separate photo or media permission question before publishing.
 
 ## Tips
-*   Please make sure to fill in all required fields to ensure your registration is complete.
-*   Be accurate when selecting your session preferences to help us plan the event effectively.
-*   If you have any questions or concerns, don't hesitate to contact us.
+
+* Provide an adult's phone and email rather than the participant's so organizers can reach you on the day.
+* Double-check the event date matches the session dates you selected.
+* List allergies or accessibility needs in the comments so organizers can plan for them.

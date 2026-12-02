@@ -1,123 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: project_resource_allocation_amendment_form
+    title: Project Resource Allocation Amendment Form
     pages:
     - id: 1
-      name: project_resource_allocation_form
-      label: Project Resource Allocation Form
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: Name of the project whose resources are being amended
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: resource_id
-      label: Resource ID
-      hint: null
-      type: number
+      name: project_id
+      label: Project ID
+      hint: Project code or reference number
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: resource_name
       label: Resource Name
-      hint: null
+      hint: Name of the resource being amended
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: resource_type
       label: Resource Type
-      hint: null
+      hint: Select the category this resource belongs to
       type: select_one
       options:
-      - Resource
-      - Material
+      - People / Staffing
+      - Materials
       - Equipment
-      required: false
+      - Budget / Funding
+      - Other
+      required: true
     - id: 5
-      name: resource_quantity
-      label: Resource Quantity
-      hint: null
+      name: current_quantity
+      label: Current Quantity
+      hint: Quantity currently allocated to this project
       type: number
       options: []
       required: false
     - id: 6
-      name: resource_cost
-      label: Resource Cost
-      hint: null
+      name: new_quantity
+      label: Requested New Quantity
+      hint: Quantity you are requesting after the amendment
       type: number
       options: []
       required: false
     - id: 7
-      name: reason_for_change
-      label: Reason for Change
-      hint: null
-      type: text
+      name: current_cost
+      label: Current Allocated Cost
+      hint: Cost currently allocated for this resource
+      type: number
       options: []
       required: false
     - id: 8
-      name: new_resource_quantity
-      label: New Resource Quantity
-      hint: null
+      name: new_cost
+      label: Requested New Cost
+      hint: Cost you are requesting after the amendment
       type: number
       options: []
       required: false
     - id: 9
-      name: new_resource_cost
-      label: New Resource Cost
-      hint: null
-      type: number
+      name: reason_for_change
+      label: Reason for Change
+      hint: Briefly explain why this amendment is needed
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: resource_status
-      label: Resource Status
-      hint: null
-      type: select_multiple
+      label: Requested Resource Status
+      hint: Status you are requesting for this resource
+      type: select_one
       options:
       - Active
-      - Inactive
+      - On hold
+      - Reassigned
       - Archived
-      required: false
+      required: true
     - id: 11
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: email
+      name: requested_by
+      label: Requested By
+      hint: Your full name
+      type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: project_id
-      label: Project ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
       name: resource_description
       label: Resource Description
-      hint: null
+      hint: Short description of the resource and its role on the project
       type: text
       options: []
       required: false
-    - id: 14
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: date_updated
-      label: Date Updated
-      hint: null
+    - id: 13
+      name: effective_date
+      label: Requested Effective Date
+      hint: When this amendment should take effect
       type: date
       options: []
-      required: false
-    - id: 16
-      name: time_updated
-      label: Time Updated
-      hint: null
-      type: time
+      required: true
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the approver should know
+      type: text
       options: []
       required: false

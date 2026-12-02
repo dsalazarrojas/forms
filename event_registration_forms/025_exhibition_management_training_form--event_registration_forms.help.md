@@ -1,45 +1,43 @@
-# exhibition_management_training_form - Help Guide
+# Exhibition Management Training Registration - Help Guide
+
 ## Purpose
-The "Exhibition Management Training Form" is a tool used to collect and manage information about training sessions, participants, and events. This form is essential for event organizers to track and manage participant data, session details, and event specifics.
+
+This form enrolls you in our exhibition management training, a practical course for people who run or want to run trade shows, gallery exhibitions, and public expos. It captures your background, preferred course format and cohort, and the topics you most want covered so instructors can tailor each group's sessions. You'll receive an enrollment confirmation by email once your cohort is verified.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the correct "Event Details" page.
-2. Fill in the required and optional fields as needed.
-3. Move to the "Participant Info" page.
-4. Complete the participant information (name, email, phone, etc.).
-5. Fill in the "Training Session Details" page.
-6. Complete the session details (title, description, start and end dates and times, etc.).
-7. Review and submit the form.
+1. Enter your **Full Name** and **Email Address**; add a phone if you want day-of change alerts.
+2. Tell us your **Organization or Venue** (or write "Independent") and pick the **Your Role** option closest to what you do.
+3. Rate your **Exhibition Experience So Far** honestly - cohorts are deliberately mixed.
+4. Choose your **Course Format**, then copy the **Cohort or Start Date** exactly from the published training calendar.
+5. Pick up to three **Topics You Most Want to Cover**, and note any **Accessibility or Dietary Needs** for in-person formats.
+6. Say whether you need a **Completion Letter**, accept the **Enrollment Terms**, and submit.
 
 ## Field-by-Field Explanation
 
-* **Event Details**: Enter event-specific information, such as the event title and description.
-* **Event Details**: This field is used to collect the main event details.
-* **Participant Info**: Enter participant information, such as name, email, phone, etc.
-* **Participant Info**: This field is used to collect participant information.
-* **Session Info**: Enter training session details, such as title and description.
-* **Session Info**: This field is used to collect session information.
-* **Training Session Details**: Enter training session details, such as start and end dates and times, etc.
-* **Training Session Details**: This field is used to collect session details.
-* **Participant Status**: Select the participant status (Active or Inactive).
-* **Participant Status**: This field is used to indicate participant status.
-* **Participant Type**: Select the participant type (Paid, Free, or Trial).
-* **Participant Type**: This field is used to categorize participants.
-* **Participant Category**: Enter a category for the participant.
-* **Participant Category**: This field is used to collect participant category.
-* **Notes**: Add any additional notes about the participant.
-* **Notes**: This field is used to store additional participant notes.
-* **Comments**: Add any comments about the participant.
-* **Comments**: This field is used to collect comments about the participant.
-* **Image**: Upload participant image.
-* **Image**: This field is used to collect participant image.
-* **Image Alt Text**: Enter alternative text for the participant image.
-* **Image Alt Text**: This field is used to provide alternative text for the image.
-* **Image Caption**: Enter caption for the participant image.
-* **Image Caption**: This field is used to collect image caption.
-* **Additional Info**: Enter any additional information about the participant.
-* **Additional Info**: This field is used to collect additional participant information.
-* **Additional Notes**: Add any additional notes about the participant.
-* **Additional Notes**: This field is used to store additional participant notes.
+* **Full Name** (`full_name`, `text`, required): Appears on your roster and completion letter.
+* **Email Address** (`email_address`, `email`, required): Gets your confirmation, workbook, and joining instructions.
+* **Phone Number** (`phone_number`, `text`, optional): For last-minute changes such as room swaps.
+* **Organization or Venue** (`organization_name`, `text`, optional): Your employer or volunteering context; "Independent" works too.
+* **Your Role** (`job_role`, `select_one`, required): Helps instructors pitch examples to the room.
+* **Exhibition Experience So Far** (`experience_level`, `select_one`, required): From none to seasoned organizer; used only for balance, never rejection.
+* **Course Format** (`course_format`, `select_one`, required): Two-day intensive, four evening sessions, or self-paced online with Q&A.
+* **Cohort or Start Date** (`cohort_choice`, `text`, required): Which scheduled cohort you're joining.
+* **Topics You Most Want to Cover** (`priority_topics`, `select_multiple`, required): Up to three topics from budgeting through post-event reporting.
+* **Accessibility or Dietary Needs** (`accessibility_needs`, `text`, optional): Adjustments or catering needs for in-person formats.
+* **Do You Need a Completion Letter?** (`completion_letter_needed`, `select_one`, optional): For employer professional-development records.
+* **Enrollment Terms Acceptance** (`terms_acceptance`, `select_one`, required): Accepts the transfer, cancellation, and refund policy.
+
+## Tips
+
+- In-person intensives cap at 24 seats; online cohorts are larger but Q&A slots go early.
+- Review the sample agenda on the training page before picking topics.
+- Employer-sponsored? Have billing details ready for the follow-up invoice.
+
+## Before Publishing
+
+- Publish the full training calendar with prices before opening registration; applicants copy cohort names directly from it.
+- Collect tuition through your secure payment process after enrollment - never card details on this form.
+- Describe the credential accurately: participants receive a certificate of completion, not professional certification or accreditation, and nothing here guarantees employment outcomes.
+- Confirm every accommodation listed in the accessibility hint (step-free access, catering adjustments) can actually be delivered at your chosen venues before launch.
+- Keep the health-and-safety module clearly labeled as an overview; it does not replace licensed safety training where regulations require it.

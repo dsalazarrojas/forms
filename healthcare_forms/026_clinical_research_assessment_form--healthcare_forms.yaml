@@ -6,71 +6,70 @@ inputSchema:
     - id: 1
       name: form_header
       label: Clinical Research Assessment Form
-      hint: This form collects patient eligibility and medical history data for clinical
-        trial participation
+      hint: This form collects patient eligibility and medical history data for clinical trial participation.
       type: note
       options: []
       required: false
     - id: 2
       name: study_id
       label: Study ID or Protocol Number
-      hint: null
+      hint: The unique identifier assigned to the clinical study or protocol.
       type: text
       options: []
       required: true
     - id: 3
       name: study_title
       label: Study Title
-      hint: null
+      hint: The official title of the clinical study.
       type: text
       options: []
       required: true
     - id: 4
       name: assessment_date
       label: Assessment Date
-      hint: null
+      hint: The date the eligibility assessment is performed.
       type: date
       options: []
       required: true
     - id: 5
       name: assessor_name
       label: Assessor Name
-      hint: null
+      hint: The name of the person completing the assessment.
       type: text
       options: []
       required: true
     - id: 6
       name: assessor_credentials
       label: Assessor Credentials
-      hint: MD RN etc.
+      hint: The assessor's professional credentials, such as MD or RN.
       type: text
       options: []
       required: false
     - id: 7
       name: patient_id
       label: Patient ID or MRN
-      hint: null
+      hint: The patient's unique identifier or medical record number.
       type: text
       options: []
       required: true
     - id: 8
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: The patient's full name.
       type: text
       options: []
       required: true
     - id: 9
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: The patient's date of birth.
       type: date
       options: []
       required: true
     - id: 10
       name: gender
       label: Gender
-      hint: null
+      hint: Select the patient's gender, as recorded for the study.
       type: select_one
       options:
       - Male
@@ -81,7 +80,7 @@ inputSchema:
     - id: 11
       name: ethnicity
       label: Ethnicity
-      hint: null
+      hint: Select the patient's ethnicity if collected for the study.
       type: select_one
       options:
       - Hispanic or Latino
@@ -91,7 +90,7 @@ inputSchema:
     - id: 12
       name: race
       label: Race
-      hint: null
+      hint: Select the patient's race if collected for the study.
       type: select_one
       options:
       - American Indian or Alaska Native
@@ -105,161 +104,161 @@ inputSchema:
     - id: 13
       name: height_cm
       label: Height in cm
-      hint: null
+      hint: The patient's height in centimeters.
       type: number
       options: []
       required: false
     - id: 14
       name: weight_kg
       label: Weight in kg
-      hint: null
+      hint: The patient's weight in kilograms.
       type: number
       options: []
       required: false
     - id: 15
       name: bmi
       label: BMI
-      hint: Calculated
+      hint: Calculated from height and weight.
       type: number
       options: []
       required: false
     - id: 16
       name: vital_signs_bp_systolic
       label: Blood Pressure Systolic
-      hint: mmHg
+      hint: Systolic blood pressure in mmHg.
       type: number
       options: []
       required: false
     - id: 17
       name: vital_signs_bp_diastolic
       label: Blood Pressure Diastolic
-      hint: mmHg
+      hint: Diastolic blood pressure in mmHg.
       type: number
       options: []
       required: false
     - id: 18
       name: vital_signs_heart_rate
       label: Heart Rate
-      hint: bpm
+      hint: Heart rate in beats per minute.
       type: number
       options: []
       required: false
     - id: 19
       name: vital_signs_temperature
       label: Temperature
-      hint: Celsius
+      hint: Body temperature in degrees Celsius.
       type: number
       options: []
       required: false
     - id: 20
       name: vital_signs_respiratory_rate
       label: Respiratory Rate
-      hint: breaths per minute
+      hint: Respiratory rate in breaths per minute.
       type: number
       options: []
       required: false
     - id: 21
       name: primary_diagnosis
       label: Primary Diagnosis
-      hint: null
+      hint: The patient's primary diagnosis relevant to the study.
       type: text
       options: []
       required: true
     - id: 22
       name: diagnosis_date
       label: Date of Diagnosis
-      hint: null
+      hint: The date of the primary diagnosis.
       type: date
       options: []
       required: false
     - id: 23
       name: disease_stage
       label: Disease Stage or Severity
-      hint: If applicable
+      hint: The disease stage or severity, if applicable to the study.
       type: text
       options: []
       required: false
     - id: 24
       name: current_medications
       label: Current Medications
-      hint: List all with dosages
+      hint: List all current medications with dosages.
       type: text
       options: []
       required: true
     - id: 25
       name: medication_allergies
       label: Medication Allergies
-      hint: null
+      hint: List any known medication allergies.
       type: text
       options: []
       required: true
     - id: 26
       name: other_allergies
       label: Other Allergies
-      hint: Food latex etc.
+      hint: List other allergies, such as food or latex.
       type: text
       options: []
       required: false
     - id: 27
       name: medical_history
       label: Relevant Medical History
-      hint: Past surgeries conditions etc.
+      hint: Describe past surgeries, conditions, or other relevant history.
       type: text
       options: []
       required: true
     - id: 28
       name: family_medical_history
       label: Family Medical History
-      hint: If relevant to study
+      hint: Note family history if it is relevant to the study.
       type: text
       options: []
       required: false
     - id: 29
       name: social_history
       label: Social History
-      hint: Smoking alcohol drug use
+      hint: Note smoking, alcohol, or drug use as relevant to the study.
       type: text
       options: []
       required: false
     - id: 30
       name: lab_results_recent
       label: Recent Laboratory Results
-      hint: Date and values
+      hint: List recent lab results with dates and values.
       type: text
       options: []
       required: false
     - id: 31
       name: inclusion_criteria_met
       label: Inclusion Criteria Met
-      hint: null
+      hint: Select how many inclusion criteria the patient meets.
       type: select_one
       options:
-      - Yes All
-      - Yes Most
+      - Yes, all
+      - Yes, most
       - Some
-      - 'False'
+      - None
       required: true
     - id: 32
       name: exclusion_criteria_present
       label: Any Exclusion Criteria Present
-      hint: null
+      hint: Select whether any exclusion criteria are present.
       type: select_one
       options:
       - None
-      - Yes One
-      - Yes Multiple
+      - Yes, one
+      - Yes, multiple
       required: true
     - id: 33
       name: exclusion_criteria_details
       label: Exclusion Criteria Details
-      hint: If any describe
+      hint: Describe any exclusion criteria present.
       type: text
       options: []
       required: false
     - id: 34
       name: eligibility_status
       label: Eligibility Status
-      hint: null
+      hint: Select the patient's overall eligibility status.
       type: select_one
       options:
       - Eligible
@@ -270,7 +269,7 @@ inputSchema:
     - id: 35
       name: consent_status
       label: Informed Consent Status
-      hint: null
+      hint: Select the current informed consent status.
       type: select_one
       options:
       - Signed
@@ -281,14 +280,14 @@ inputSchema:
     - id: 36
       name: consent_date
       label: Consent Date
-      hint: If signed
+      hint: The date informed consent was signed, if applicable.
       type: date
       options: []
       required: false
     - id: 37
       name: baseline_assessments_completed
       label: Baseline Assessments Completed
-      hint: null
+      hint: Select how complete the baseline assessments are.
       type: select_one
       options:
       - All Complete
@@ -298,17 +297,17 @@ inputSchema:
     - id: 38
       name: randomization_eligible
       label: Eligible for Randomization
-      hint: null
+      hint: Select whether the patient is eligible for randomization.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Applicable
       required: false
     - id: 39
       name: assessor_recommendation
       label: Assessor Recommendation
-      hint: null
+      hint: Select the assessor's recommendation for enrollment.
       type: select_one
       options:
       - Enroll Immediately
@@ -319,7 +318,7 @@ inputSchema:
     - id: 40
       name: additional_notes
       label: Additional Notes
-      hint: Any other relevant information
+      hint: Any other relevant information about eligibility or medical history.
       type: text
       options: []
       required: false

@@ -1,6 +1,6 @@
 # COVID 19 Booster Shot Registration Form - Help Guide
 ## Purpose
-This form is designed for patients to register for the COVID-19 booster shot. The form will collect relevant information to ensure the patient receives the correct vaccine and medical guidance. Please ensure you have reviewed the form carefully to provide accurate and up-to-date information.
+Patients use this form to register for a COVID-19 booster vaccination appointment at your clinic. It collects contact and insurance details, prior vaccination history, and a short health screening (allergies, recent infection, current symptoms) so the clinical team can prepare for the visit and recommend the appropriate vaccine. Completing this form does not guarantee an appointment — a clinic staff member will contact you to confirm a time.
 
 ## How To Complete This Form
 
@@ -45,10 +45,8 @@ This form is designed for patients to register for the COVID-19 booster shot. Th
 
 ### Step 6: Medical Status
 
-*   **Pregnancy Status**: Select your current pregnancy status.
-*   **Immunocompromised Status**: Select whether you have a weakened immune system.
-*   **Medical Conditions**: If you have a weakened immune system, list the conditions causing it.
-*   **Booster Preference**: If you have a weakened immune system, select your preferred vaccine brand.
+*   **Pregnancy Status**: Select your current pregnancy status so the clinic can follow current vaccination guidance.
+*   **Immunocompromised Status**: Select whether you have a weakened immune system. This helps the clinic recommend the right booster and timing for you.
 
 ### Step 7: Appointment and Language Preference
 
@@ -64,4 +62,10 @@ This form is designed for patients to register for the COVID-19 booster shot. Th
 *   **Parent or Guardian Signature**: If you are under 18, sign your full name with a parent or guardian's signature.
 *   **Date Signed**: Enter the date you signed the form.
 
-Note: This form is for registration purposes only. The information you provide will be used to ensure the correct vaccine is administered and to provide medical guidance. Your consent is required to receive the booster shot.
+## Before publishing
+
+*   This is a medical intake form, so have a clinician or compliance lead review the screening questions (allergies, prior reactions, immunocompromised status, pregnancy) before launch. Screening answers must be verified by staff — this form is for registration and triage, not a clinical assessment.
+*   The eligibility categories and vaccine-brand options are examples. Update them to match your current COVID-19 vaccine eligibility guidance and the brands your clinic actually stocks.
+*   If your organization is covered by HIPAA, confirm this online form meets your privacy and data-retention policies before collecting patient health information.
+*   A typed signature here is for registration only. Check whether your jurisdiction requires an in-person or witnessed consent process before administering the vaccine, and do not rely on this form to satisfy that requirement.
+*   Note: This form is for registration purposes only. The information you provide is used to prepare your vaccination visit and to provide medical guidance. Your consent is required to receive the booster.

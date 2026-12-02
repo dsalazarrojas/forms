@@ -1,40 +1,39 @@
-# sports_trading_card_royalty_tracking_checklist - Help Guide
+# Sports Trading Card Royalty Tracking Checklist - Help Guide
+
 ## Purpose
-This form is designed to track royalty payments for sports trading cards. It's intended to help users record and manage various aspects of royalty payment processes, including licensing periods, reporting progress, royalty payment status, and other related information.
+
+This checklist tracks one licensee's royalty obligations for a single quarter of a sports trading card license. A royalties team member uses it to confirm the quarterly sales statement arrived on time and complete, record the reported royalty figure, log whether payment actually landed, and flag anything suspicious for follow-up. Completed checklists give the licensing team a quarter-by-quarter paper trail per athlete or property, so patterns like chronic lateness are visible before they become disputes. File one checklist per licensee, per property, per quarter.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in the required fields, such as contact name and phone number (though they're not required for now, it's best to fill them out for completeness sake).
-2. Update the licensing periods, reporting progress, and other relevant fields as needed.
-3. Select the relevant status for royalty payment and reporting from the dropdown options.
-4. Add any additional comments or explanations in the "Comments" and "Additional Comments" fields.
-5. Enter the reporting date and time, and any other relevant details.
+
+1. Name the licensee company, the license agreement number if you track one, and the athlete or property involved.
+2. Select the quarter and year being reviewed.
+3. Enter when the statement was contractually due, then mark whether it arrived complete.
+4. Record the date received and the royalty amount from the statement.
+5. Set the payment status honestly — partially paid and disputed quarters must not be marked paid.
+6. Tick every audit flag that applies, or none if everything checks out.
+7. Choose the follow-up action, sign with your name and the review date, and add notes for next quarter.
 
 ## Field-by-Field Explanation
 
-* **Licensing Periods**: Enter the current licensing periods for the sports trading cards.
-* **Reporting Progress**: Enter a brief description of the current reporting progress.
-* **Royalty Payment Status**: Select the status of the royalty payment, such as "Active" or "Inactive".
-* **Reporting Status Date**: Enter the date of the last reporting status update.
-* **Reporting Status Time**: Enter the time of the last reporting status update.
-* **Reporting Status**: Select the current reporting status, such as "Active" or "Inactive".
-* **Payment Status**: Select the current payment status, such as "Active" or "Inactive".
-* **Comments**: Add any comments or explanations about the royalty payment process.
-* **Additional Comments**: Add any additional comments or explanations about the royalty payment process.
-* **Reporting Date**: Enter the date of the last reporting update.
-* **Reporting Time**: Enter the time of the last reporting update.
-* **Email Address**: Enter the email address of the contact person.
-* **Phone Number**: Enter the phone number of the contact person.
-* **Contact Name**: Enter the name of the contact person.
-* **Contact Number**: Enter the number of the contact person.
-* **Contact Email**: Enter the email address of the contact person.
-* **Contact Phone**: Enter the phone number of the contact person.
-* **Contact Title**: Enter the title of the contact person.
-* **Contact Name2**: Enter the name of the second contact person.
-* **Contact Name3**: Enter the name of the third contact person.
-* **Contact Name4**: Enter the name of the fourth contact person.
-* **Contact Name5**: Enter the name of the fifth contact person.
-* **Contact Name6**: Enter the name of the sixth contact person.
-* **Contact Name7**: Enter the name of the seventh contact person.
-* **Contact Name8**: Enter the name of the eighth contact person.
-* **Contact Name**: This field is likely for the name of the contact person in charge of royalty payments, but its unclear if it's the main contact or an alternate one.
+* **Licensee Company Name** (required): The manufacturer whose obligations you are checking.
+* **License Agreement Number**: Links this checklist to the governing contract in your files.
+* **Athlete Or Licensed Property** (required): Identifies which royalty stream within multi-property licenses.
+* **Reporting Quarter** (required) and **Reporting Year** (required): The exact period under review.
+* **Report Due Date** (required): The contractual deadline, which decides whether lateness flags apply.
+* **Sales Report Received?** (required): Complete, incomplete, or missing — judge by whether all licensed products are covered, not just page count.
+* **Report Received Date**: Actual arrival date; blank means still outstanding.
+* **Royalty Amount Reported**: The dollar figure claimed by the licensee, before your own reconciliation.
+* **Payment Status** (required): What actually cleared. Disputes stay flagged as disputes until resolved in writing.
+* **Payment Date**: When funds cleared, once they do.
+* **Audit Flags**: Late submissions, figures inconsistent with prior quarters, missing product samples, suspected unauthorized use — tick all that apply.
+* **Follow-Up Action Needed** (required): The concrete next step so nothing stalls silently.
+* **Reviewed By** (required) and **Review Date** (required): Who checked and when, for internal accountability.
+* **Notes**: Promises made, context, or watch-items for next quarter's reviewer.
+
+## Before Publishing
+
+- This is an internal tracking tool: restrict it to the royalties/licensing team, since it exposes contract and payment details that should not be publicly reachable.
+- It supports internal oversight only — it is not an accounting reconciliation and does not create or enforce any contractual right. Enforcement runs through the license agreement and legal counsel, not through this form.
+- Quarter definitions vary by contract (some licenses run on fiscal years). Confirm the Q1–Q4 labels here match the agreement's own definitions before relying on due-date comparisons.
+- If audit flags ever support an accusation of unauthorized use, route the finding through counsel before contacting the licensee — the checklist records suspicion, it does not establish it.

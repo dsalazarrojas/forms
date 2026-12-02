@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: intro_header
       label: -- Canvas Print Order --
-      hint: null
+      hint: Order a custom canvas print by choosing a size, uploading your image, and selecting finishing options.
       type: note
       options: []
       required: false
@@ -14,14 +14,14 @@ inputSchema:
       name: intro_text
       label: Order custom canvas prints today. Select your size, upload your image,
         and choose finishing options.
-      hint: null
+      hint: Fill in your details, then choose your canvas size, material, and finish.
       type: note
       options: []
       required: false
     - id: 3
       name: customer_header
       label: -- Customer Details --
-      hint: null
+      hint: Your contact and delivery information for this order.
       type: note
       options: []
       required: false
@@ -84,7 +84,7 @@ inputSchema:
     - id: 12
       name: canvas_specifications_header
       label: -- Canvas Specifications --
-      hint: null
+      hint: Choose the dimensions and quantity for your print.
       type: note
       options: []
       required: false
@@ -126,7 +126,7 @@ inputSchema:
     - id: 17
       name: canvas_material_header
       label: -- Canvas Material Selection --
-      hint: null
+      hint: Pick the fabric, weight, and stretching you prefer.
       type: note
       options: []
       required: false
@@ -169,7 +169,7 @@ inputSchema:
     - id: 21
       name: finish_option_header
       label: -- Finish and Options --
-      hint: null
+      hint: Choose the surface finish, edge, and lamination details.
       type: note
       options: []
       required: false
@@ -211,7 +211,7 @@ inputSchema:
     - id: 25
       name: image_information_header
       label: -- Image Information --
-      hint: null
+      hint: Describe the image and tell us its file format and color profile.
       type: note
       options: []
       required: false
@@ -242,15 +242,16 @@ inputSchema:
       hint: Select one
       type: select_one
       options:
-      - RGB
+      - sRGB
+      - Adobe RGB
       - CMYK
-      - Color space
+      - Other
       - Unsure
       required: false
     - id: 29
       name: special_instructions_header
       label: -- Special Instructions --
-      hint: null
+      hint: Add any corrections, requests, or notes for our production team.
       type: note
       options: []
       required: false

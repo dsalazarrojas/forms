@@ -4,136 +4,111 @@ inputSchema:
     title: Trade Association Standards Voting Form
     pages:
     - id: 1
-      name: committee_review
-      label: Committee Review
-      hint: Review committee members
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: committee_rating
-      label: Committee Rating
-      hint: null
-      type: number
+      name: voter_full_name
+      label: Voter Full Name
+      hint: Enter your full name as listed on the committee roster.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: organization_name
+      label: Organization or Company Name
+      hint: Enter the member organization you represent.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: standards_rating
-      label: Standards Rating
-      hint: Rate these standards
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: false
+      name: voter_email
+      label: Email Address
+      hint: Confirmation of your vote will be sent here.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: committee_rating
-      label: Standards Committee
-      hint: null
-      type: date
+      name: voter_phone
+      label: Phone Number
+      hint: Optional. Best number if the standards committee needs to clarify your vote.
+      type: text
       options: []
       required: false
     - id: 5
-      name: committee_rating
-      label: Standards Committee
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
       name: committee_name
       label: Committee Name
-      hint: null
-      type: note
+      hint: Enter the committee or working group this vote belongs to.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: standard_title
+      label: Standard Title
+      hint: Enter the full title of the standard being voted on.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: committee_email
-      label: Committee Email
-      hint: null
-      type: email
+      name: standard_version
+      label: Standard Version or Draft Number
+      hint: e.g., v2.1 Draft, 2025-03 Ballot Draft, or Final Draft.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: committee_phone
-      label: Committee Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: review_status
+      label: Review Confirmation
+      hint: Confirm you have reviewed the draft and supporting materials.
+      type: select_one
+      options:
+      - I have reviewed the draft and all supporting materials
+      - I have not yet completed review - do not count this vote
+      required: true
     - id: 9
-      name: committee_address
-      label: Committee Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: standards_rating
+      label: Overall Assessment
+      hint: Your overall evaluation of the draft.
+      type: select_one
+      options:
+      - Strongly Support
+      - Support
+      - Support with Minor Comments
+      - Do Not Support - Needs Revision
+      required: true
     - id: 10
-      name: committee_city
-      label: Committee City
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: vote
+      label: Formal Vote
+      hint: This is your official vote on adoption of the standard as presented.
+      type: select_one
+      options:
+      - Approve
+      - Approve with Comments
+      - Abstain
+      - Negative with Comments - Do Not Approve
+      required: true
     - id: 11
-      name: committee_country
-      label: Committee Country
-      hint: null
+      name: vote_rationale
+      label: Rationale for Vote
+      hint: Briefly explain your vote. Required if voting Approve with Comments or Negative.
       type: text
       options: []
       required: false
     - id: 12
-      name: committee_zipcode
-      label: Committee Zipcode
-      hint: null
-      type: number
+      name: technical_comments
+      label: Technical Comments
+      hint: Section-by-section comments, with clause or page references if applicable.
+      type: text
       options: []
       required: false
     - id: 13
-      name: committee_rating_note
-      label: Committee Rating Note
-      hint: null
-      type: text
+      name: submission_date
+      label: Submission Date
+      hint: Enter today's date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 14
-      name: committee_review_note
-      label: Committee Review Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: committee_rating_rating_note
-      label: Committee Rating Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: committee_review_rating_note
-      label: Committee Review Rating Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: committee_standards_voting_form
-      label: Committee Standards Voting Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: committee_review_voting_form
-      label: Committee Review Voting Form
-      hint: null
-      type: select_multiple
+      name: attestation
+      label: Attestation
+      hint: Confirm this vote is your own and has not been duplicated.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - I attest this is my individual vote as a designated member
+      required: true

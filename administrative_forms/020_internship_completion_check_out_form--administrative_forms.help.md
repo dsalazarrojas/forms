@@ -1,19 +1,31 @@
-# internship_completion_check_out_form - Help Guide
+# Internship Completion Check-Out Form - Help Guide
+
 ## Purpose
-This form is designed for interns to provide feedback and confirm the completion of their internship experience. It helps program administrators or supervisors collect data on their internship program's effectiveness and satisfaction.
+This form is used when an intern finishes their placement and needs to close out administrative requirements. It is completed by the intern — and reviewed by their supervisor or program coordinator — to record the internship dates, confirm equipment and access have been returned, capture the completion status, and collect feedback on the experience. The data supports final sign-off, certificate issuance, and program improvement.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Answer the required fields, marked as *required*.
-2. Fill out the form completely, providing as much detail as possible.
-3. Review your answers carefully before submitting the form.
+1. Enter your full name, email, department or program, and supervisor name exactly as listed in your internship record.
+2. Enter your start and end dates, then select the completion status that matches your situation.
+3. Indicate whether all equipment, badges, and access have been returned, and note any items still outstanding.
+4. Share feedback on your experience and provide a forwarding address if you would like to receive a certificate or follow-up.
+5. Review for accuracy and submit; your supervisor will be notified to review and countersign if required.
 
 ## Field-by-Field Explanation
-* **Feedback** (`feedback`, text, *required*): This field is where you can provide any comments or feedback about your internship experience. Please be as specific and honest as possible so that the program can improve for future interns.
-* **Confirm Completion** (`confirm_completion`, text, *optional*): If you've already confirmed your completion, please enter the confirmation in this field. If not, you can leave this field blank.
-* **Submit** (`submit`, text, *optional*): Enter any relevant information about submitting your completed form, like your confirmation number or any other relevant details.
-* **Submitter** (`submitter`, text, *optional*): If there is a specific person who submitted this form on your behalf, please enter their name or title.
-* **Submitting Time** (`submitting_time`, time, *required*): Choose the date and time when you submitted your completed form, including the exact time.
-* **Confirm Completed Date** (`confirm_completed_date`, date, *required*): Enter the date when you completed your internship, as accurately as possible.
-* **Confirm Completed Location** (`confirm_completed_location`, text, *optional*): If you completed your internship in a specific location, enter that here.
-* **Confirm Completed Supervisor** (`confirm_completed_supervisor`, text, *optional*): Enter the name of your supervisor or the person who oversaw your internship.
+* **Intern Full Name** (text, required): Your full legal name as it appears in HR or program records.
+* **Email Address** (email, required): Email for completion confirmation and follow-up correspondence.
+* **Department or Program** (text, required): Unit where you interned (e.g., Marketing, Engineering Lab).
+* **Supervisor Name** (text, required): Person who directly supervised your work.
+* **Internship Start Date** (date, required): Official first day of the internship.
+* **Internship End Date** (date, required): Official last day, even if you finished early with approval.
+* **Completion Status** (select_one, required): Choose Completed — All Requirements Met, Completed with Outstanding Items, Early Completion — Approved, or Did Not Complete.
+* **Equipment and Access Returned?** (select_one, required): Confirm whether badges, keys, laptops, and system access have been returned or deprovisioned.
+* **Feedback on Your Internship Experience** (text, optional): Honest reflections on learning, mentorship, and suggestions for improvement.
+* **Forwarding Address or Contact for Follow-Up** (text, optional): Address or alternate contact for certificates, reference letters, or alumni updates.
+
+## Before Publishing
+Set a clear review workflow before placing this form online: decide who reviews submissions (supervisor, HR, or program coordinator), how incomplete check-outs are flagged, and what happens to outstanding equipment or system access. Ensure the internship dates and department options match the records in your HR or student system so entries can be verified. Do not use feedback submitted here as a formal performance evaluation or as a guarantee of future employment or academic credit — state that explicitly if your program offers certificates. Store personal contact information securely, limit access to authorized staff, and define how long completed forms are retained.
+
+## Tips
+* Complete the form on or shortly after your last day so dates and equipment status are accurate.
+* If anything is still outstanding, describe it clearly so your supervisor can help close it out.
+* Keep a copy of your submission for your personal records.

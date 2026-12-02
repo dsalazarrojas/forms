@@ -1,76 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: it_service_request_form
+    title: IT Service Request Form
     pages:
     - id: 1
-      name: form_title
-      label: it_service_request_form
-      hint: null
+      name: requester_name
+      label: Full name
+      hint: Your full name so the IT team can reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: category
-      hint: null
+      name: requester_email
+      label: Work email
+      hint: Your work email, where request updates will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: The department you work in.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: description
-      label: description
-      hint: null
+      - HR
+      - IT
+      - Finance
+      - Marketing
+      - Sales
+      - Operations
+      - Legal
+      - Other
+      required: true
+    - id: 4
+      name: service_category
+      label: Service category
+      hint: The type of IT help you need.
+      type: select_one
+      options:
+      - Hardware issue
+      - Software issue
+      - Account or access
+      - Network or connectivity
+      - New equipment
+      - Email and collaboration
+      - Other
+      required: true
+    - id: 5
+      name: urgency
+      label: Urgency
+      hint: How quickly the request needs attention.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: true
+    - id: 6
+      name: subject
+      label: Short summary
+      hint: One line describing the issue or request.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: form_category
-      label: form_category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 7
       name: description
-      label: description
-      hint: null
+      label: Detailed description
+      hint: Describe the problem, what you were doing, and any error messages you saw.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: output_file
-      label: output_file
-      hint: null
+      name: affected_equipment
+      label: Equipment or software involved
+      hint: Device name, model, or application affected, if you know it.
       type: text
       options: []
       required: false
     - id: 9
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: preferred_contact_time
+      label: Best time to contact
+      hint: A preferred time for IT to reach you, if it matters.
+      type: time
+      options: []
+      required: false
+    - id: 10
+      name: additional_comments
+      label: Additional comments
+      hint: Anything else that will help the IT team resolve this faster.
+      type: text
+      options: []
       required: false

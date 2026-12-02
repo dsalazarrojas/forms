@@ -1,99 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: smart_home_feature_value_survey
+    title: Smart Home Feature Value Survey
     pages:
     - id: 1
       name: feature_interest
       label: How interested are you in the feature?
-      hint: null
-      type: select_multiple
+      hint: Select the option that best matches your interest in this smart home feature.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Not interested
+      - Somewhat interested
+      - Interested
+      - Very interested
+      required: true
     - id: 2
       name: feature_importance
       label: How important is the feature to you?
-      hint: null
-      type: number
-      options: []
-      required: false
+      hint: Choose the rating that reflects how important this feature is to you.
+      type: select_one
+      options:
+      - 1 - Not important
+      - 2
+      - 3 - Neutral
+      - 4
+      - 5 - Very important
+      required: true
     - id: 3
-      name: feature_pricing
-      label: What are your expectations on the pricing?
-      hint: null
+      name: feature_awareness
+      label: Are you aware of this feature?
+      hint: Tell us whether you already know about this feature.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 4
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: how_often_used
+      label: How often do you use the feature?
+      hint: Estimate how frequently you use it.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
+      - Never
+      required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: how_satisfied
+      label: How satisfied are you with the feature?
+      hint: If you have used the feature, rate your satisfaction. Choose "Have not used it" if you haven't.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      - Have not used it
       required: false
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
+      name: feature_pricing
+      label: How should the feature be priced?
+      hint: Share what you think would be a fair price for this feature.
+      type: select_one
+      options:
+      - Lower than current
+      - About the same
+      - More is fine if valuable
+      - Not sure
+      required: true
+    - id: 7
+      name: feature_expectation
+      label: What do you expect from the feature?
+      hint: Describe the behaviors or benefits you'd expect this feature to deliver.
       type: text
       options: []
       required: false
-    - id: 7
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add anything else about the feature's value to you.
+      type: text
       options: []
       required: false
     - id: 9
-      name: feature_awareness
-      label: Are you aware of this feature?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: email
+      label: Email
+      hint: Optional. Enter your email if you'd like to be contacted about your feedback.
+      type: email
+      options: []
       required: false
     - id: 10
-      name: how_often_used
-      label: How often do you use the feature?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: how_satisfied
-      label: How satisfied are you with the feature?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: feature_expectation
-      label: What do you expect from this feature?
-      hint: null
+      name: phone
+      label: Phone
+      hint: Optional. Enter your phone number if you prefer to be reached by phone.
       type: text
       options: []
       required: false

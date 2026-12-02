@@ -1,31 +1,28 @@
-# lease_agreement_billing_form - Help Guide
+# Lease Agreement Billing Record — Help Guide
+
 ## Purpose
-This form is designed to collect and record lease agreement billing details for a tenant's lease. It helps property managers or administrators to accurately track and report on lease payments.
+This form records a single lease-billing entry so property managers and tenants share a clear, auditable history of what was charged, when, and how it was paid. It is used by leasing offices, owner-operators, and accounting staff to track rent due per period without pulling the full lease document. Each submission captures tenant, unit, dates, amount, method, and payment status for one billing period.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the **Tenant ID** to identify the tenant's account.
-2. Enter the **Unit ID** to specify the unit number associated with the lease.
-3. Enter the **Landlord Name** if it's available or leave it optional.
-4. Select the **Lease Start Date** and **Lease End Date** of the agreement.
-5. Enter the **Rent Amount** due for the lease.
-6. Choose the **Payment Method** used for the lease payment (e.g., Cash, Credit Card, Check).
-7. Select the **Payment Status** of the lease (e.g., Paid, Partially Paid, Unpaid).
-8. Add any additional **Notes** about the lease agreement.
+1. Enter the Tenant ID and Unit ID exactly as they appear in your property system.
+2. Add the landlord or management company if the name should appear on the record, then set lease start and end dates and the billing period label.
+3. Enter the rent amount due, choose the payment method and current status, add the payment due date if applicable, and note any adjustments or invoice references.
 
 ## Field-by-Field Explanation
-* **Tenant Id** (Number, Required): Enter the tenant's ID to identify their account.
-* **Unit Id** (Number, Required): Enter the unit number associated with the lease.
-* **Landlord Name** (Text, Optional): Enter the name of the landlord or leave blank if not available.
-* **Lease Start Date** (Date, Optional): Enter the start date of the lease agreement.
-* **Lease End Date** (Date, Optional): Enter the end date of the lease agreement.
-* **Rent Amount** (Number, Required): Enter the total rent amount due for the lease.
-* **Payment Method** (Select One, Required): Choose the payment method used for the lease payment (e.g., Cash, Credit Card, Check).
-* **Payment Status** (Select One, Required): Select the payment status of the lease (e.g., Paid, Partially Paid, Unpaid).
-* **Notes** (Text Area, Optional): Add any additional comments or notes about the lease agreement.
 
-## Tips
-* Make sure to fill out all required fields (Tenant ID, Unit ID, Rent Amount, Payment Method, and Payment Status).
-* Double-check the dates entered for the lease start and end dates.
-* Use the correct payment method and status to accurately record the lease agreement.
+* **Tenant ID** (`tenant_id`, text, required): Unique tenant account code.
+* **Unit ID** (`unit_id`, text, required): Unit or suite identifier.
+* **Landlord or Management Company** (`landlord_name`, text, optional): Payee name on record.
+* **Lease Start Date** (`lease_start_date`, date, required): Lease term start.
+* **Lease End Date** (`lease_end_date`, date, required): Lease term end.
+* **Billing Period** (`billing_period`, text, required): Month or period invoiced.
+* **Rent Amount Due** (`rent_amount`, number, required): Numeric amount for this period.
+* **Payment Method** (`payment_method`, select_one, required): Bank transfer, card, check, cash, or portal.
+* **Payment Status** (`payment_status`, select_one, required): Paid, partial, due, overdue, or waived.
+* **Payment Due Date** (`due_date`, date, optional): When funds must arrive.
+* **Billing Notes** (`notes`, note, optional): Late fees, credits, or reference numbers.
+
+## Before publishing
+
+Confirm this billing record matches your lease language on due dates, late fees, and acceptable payment methods, and have counsel review any automated late-fee or overdue wording. This is an internal tracking record and does not replace the signed lease or create a legal invoice on its own — customize amounts, taxes, and disclosures per property. Restrict access to tenant IDs and payment details, avoid collecting full bank account numbers here, and retain entries per your accounting retention schedule.
+

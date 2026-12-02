@@ -1,41 +1,39 @@
-# Post Test On Safety And Performance - Help Guide
+# Post Test on Safety and Performance - Help Guide
+
 ## Purpose
-The Post Test On Safety And Performance form is designed to evaluate an employee's safety awareness and performance during a post-test assessment. It helps in identifying areas of improvement and ensures that the employee is aware of their safety responsibilities and performance levels.
+This form is a post-training assessment that checks whether an employee understands the safety procedures for their role and how they rate their own performance. Supervisors and HR use the responses to confirm that required safety training has been completed, to identify employees who need follow-up training, and to surface safety concerns in the workplace. The form collects the employee's name, department, test date, their answers on safety procedures and training, any safety concerns, and a self-rating of performance.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Fill out the form page by page, using the navigation buttons to move forward or backward.
-2. For select fields, choose the correct option from the list.
-3. Use the "Save Draft" function to save your progress and return later.
-4. Review each field before submitting to ensure accurate and complete information.
-5. Once you have completed the form, you can submit or save your answers.
+1. Enter your **Employee Name**, **Department**, and today's **Test Date**.
+2. Answer **Do You Understand the Safety Procedures for Your Role?** — Yes, No, or Not sure.
+3. Tell us whether you **Always Follow the Required Safety Procedures**.
+4. Confirm whether you have **Access to the Required Safety Equipment** and have **Completed the Required Safety Training**.
+5. Tell us whether you have any **Safety Concerns**; if yes, describe them in **Safety Concern Details**.
+6. **Rate Your Overall Performance** using the labeled options from Excellent to Needs improvement.
+7. (Optional) Add any **Additional Comments**.
 
 ## Field-by-Field Explanation
 
-* **Post Test On Safety And Performance**: This is the title of the form. Please enter a brief description or summary of the assessment.
-* **Employee Safety Knowledge**: Please select "Yes" if you have a good understanding of safety procedures, or "No" if you are unsure.
-* **Employee Confidence**: Select "Yes" if you feel confident in your ability to follow safety procedures, or "No" if you do not.
-* **Safety Concerns**: If you have safety concerns, select "Yes", or "No" if you do not.
-* **Safety Procedure**: Please select "Yes" if you follow safety procedures, or "No" if you do not.
-* **Safety Equipment**: If you have access to safety equipment, please select "Yes", or "No" if you do not.
-* **Safety Training**: Select "Yes" if you have received safety training, or "No" if you have not.
-* **Additional Comments**: This field is for any additional comments or concerns you may have regarding your safety and performance.
-* **Email**: Please enter your email address if you would like to receive updates or notifications.
-* **Phone Number**: Enter your phone number if you would like to be contacted for further information.
-* **Submit**: This is the final step to submit your assessment. Make sure to review each field before submitting.
-* **Cancel**: Use this option if you do not want to submit your assessment. However, your progress will not be saved.
-* **Back**: Navigate back to the previous page.
-* **Next**: Move forward to the next page.
-* **Save Draft**: Save your progress and return later.
-* **Clear Answers**: Delete all your answers and start over.
-* **Save and Submit**: Save your answers and submit the form.
-* **Submit and Save**: Submit your answers and save your progress.
-* **Save and Clear**: Save your answers and clear all fields.
-* **Save**: Save your answers without submitting or saving progress.
-* **Cancel/Submit**: Use this option to cancel or submit your assessment.
-* **Save/Submit**: Save and submit your answers.
-* **Save and Exit**: Save your answers and exit the form.
-* **Save**: Save your answers without submitting or saving progress.
+* **Employee Name**: Who is completing the assessment, so results can be attributed.
+* **Department**: The work area, so training gaps can be analyzed by team.
+* **Test Date**: When the assessment was taken, to track when follow-up is due.
+* **Do You Understand the Safety Procedures for Your Role?**: Self-reported understanding of the safety rules.
+* **Do You Always Follow the Required Safety Procedures?**: How consistently the employee follows procedures.
+* **Do You Have Access to the Required Safety Equipment?**: Whether the needed equipment is available, which can point to a supply or access problem.
+* **Have You Completed the Required Safety Training?**: Confirms the training requirement is met.
+* **Do You Have Any Safety Concerns? / Safety Concern Details**: Flags issues in the work area and captures what they are.
+* **Rate Your Overall Performance**: The employee's self-assessment of their performance.
+* **Additional Comments**: Open space for anything else.
 
-Note: Please review each field carefully before submitting to ensure accurate and complete information. If you have any questions or concerns, please contact your supervisor or HR representative.
+## Before Publishing
+
+- **This form records self-reported answers; it is not a certification of compliance.** Do not present completion of this form as proof that an employee is fully trained or that the workplace meets any regulatory safety standard.
+- **Confirm the required training matches your real program.** The question "Have you completed the required safety training?" assumes there is a defined training requirement — align the question with your organization's actual training matrix before publishing.
+- **Decide how reported concerns are handled.** Make it clear who reviews safety concerns and how quickly they are addressed, so employees know the field has a real owner.
+- **Keep the follow-up process defined.** Since the assessment is meant to catch employees who answer "No" or "Not sure," decide who is notified and what retraining step follows for those responses.
+- **Handle the self-rating appropriately.** The performance rating is self-reported and not a supervisor evaluation; make clear in the intro that it is for awareness, not a formal review.
+
+Note: This help guide reflects the current form fields. If you add or remove fields, update this guide to match.

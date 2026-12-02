@@ -1,51 +1,58 @@
 inputSchema:
   type: object
   properties:
-    title: email_sign_up_form
+    title: Email Newsletter Sign-Up Form
     pages:
     - id: 1
-      name: name
-      label: email_address
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your first and last name as you would like them on our mailing list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: user_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Use an email address you check regularly; we send your confirmation and newsletters here.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Only needed if you would also like text updates.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone_number
-      label: phone
-      hint: null
-      type: text
-      options: []
+      name: newsletter_topics
+      label: What Interests You?
+      hint: Select all topics you would like to hear about.
+      type: select_multiple
+      options:
+      - New Product Launches
+      - Tips and How-To Guides
+      - Events and Webinars
+      - Special Offers and Discounts
       required: false
     - id: 5
-      name: name
-      label: user_name
-      hint: null
+      name: how_you_heard
+      label: How Did You Hear About Us?
+      hint: Optional. Helps us understand which channels reach our subscribers.
+      type: select_one
+      options:
+      - Search Engine
+      - Social Media
+      - Word of Mouth
+      - Advertisement
+      - Other
+      required: false
+    - id: 6
+      name: email_consent
+      label: I Consent to Receive Email Communications
+      hint: Choose "Yes" to confirm you want to join our email list. You can unsubscribe at any time.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 6
-      name: name
-      label: user_name
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true

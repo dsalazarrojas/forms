@@ -1,143 +1,143 @@
 inputSchema:
   type: object
   properties:
-    title: lawn_mower_inspection_checklist_checklist_forms
+    title: Lawn Mower Inspection Checklist
     pages:
     - id: 1
       name: model_number
-      label: model_number
-      hint: null
-      type: number
+      label: Mower Model Number
+      hint: 'The model number printed on your mower''s build plate, if you can reach it. Leave blank if you cannot find a plate.'
+      type: string
       options: []
       required: false
     - id: 2
       name: location
-      label: location
-      hint: null
+      label: Mower Location
+      hint: 'Where is this mower kept or parked (e.g., Workshop B, rental garage, customer lot 3)?'
       type: text
       options: []
       required: false
     - id: 3
       name: oil_level
-      label: oil_level
-      hint: null
-      type: select_multiple
+      label: Engine Oil Level
+      hint: 'With the mower cold and level, pull the dipstick and wipe it. Is the oil level high or low?'
+      type: select_one
       options:
       - High
       - Low
-      required: false
+      required: true
     - id: 4
       name: air_filter_clean
-      label: air_filter_clean
-      hint: null
+      label: Air Filter Is Clean
+      hint: 'Open the air filter cover and inspect the foam or paper element. Is it free of heavy dust and grass buildup?'
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 5
       name: sparkplug_worn
-      label: sparkplug_worn
-      hint: null
+      label: Spark Plug Is Worn
+      hint: 'Unscrew the spark plug and look at the electrode. Is it burned, oily, or heavily corroded?'
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 6
       name: sparkplug_gapped
-      label: sparkplug_gapped
-      hint: null
+      label: Spark Plug Gap Is Correct
+      hint: 'Measure the gap with a feeler gauge. Does it match the gap listed in your mower''s manual?'
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 7
       name: cutting_edge_condition
-      label: cutting_edge_condition
-      hint: null
+      label: Cutting Edge Condition
+      hint: 'Rate the blade edge from 1 (dull) to 5 (shaving sharp). Dull blades tear grass instead of cutting it.'
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: blade_clean
-      label: blade_clean
-      hint: null
+      label: Blade Is Clean
+      hint: 'Is the underside of the mower deck clear of packed grass and debris that can block airflow?'
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 9
       name: drive_system
-      label: drive_system
-      hint: null
+      label: Drive System Works
+      hint: 'Does the self-propel drive engage smoothly and roll the mower forward without slipping?'
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 10
       name: tire_condition
-      label: tire_condition
-      hint: null
+      label: Tires Are In Good Condition
+      hint: 'Do the tires have cracks, dry rot, or flat spots that would affect a level, even cut?'
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 11
       name: tire_tread
-      label: tire_tread
-      hint: null
+      label: Tire Tread Is Adequate
+      hint: 'Does each tire still have usable tread, or is it worn smooth to the wear bar?'
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 12
       name: tire_inflated
-      label: tire_inflated
-      hint: null
+      label: Tires Are Inflated
+      hint: 'Are the tires pumped near the recommended pressure? A soft tire can tilt the deck and cause an uneven cut.'
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 13
       name: oil_change
-      label: oil_change
-      hint: null
+      label: Oil Changed Recently
+      hint: 'Has the engine oil been changed according to the schedule in the owner''s manual hours of use?'
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 14
-      name: blade_sherp
-      label: blade_sherp
-      hint: null
+      name: blade_sharpened
+      label: Blade Sharpened Recently
+      hint: 'Has the blade been sharpened this season so it cuts cleanly rather than shredding grass?'
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 15
-      name: air_filter_clean
-      label: air_filter_clean
-      hint: null
+      name: air_filter_cleaned_recently
+      label: Air Filter Cleaned Recently
+      hint: 'Has the air filter been cleaned or replaced this season?'
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 16
       name: sparkplug_replaced
-      label: sparkplug_replaced
-      hint: null
+      label: Spark Plug Replaced Recently
+      hint: 'Has the spark plug been replaced according to the manual''s service interval?'
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true

@@ -1,236 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: halloween_costume_quiz
+    title: Halloween Costume Preference Quiz
     pages:
     - id: 1
-      name: name
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Optional. Enter your first name so we can personalize your results.
       type: text
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: last_name
-      hint: null
-      type: text
+      name: age
+      label: Age
+      hint: Optional. Enter your age if you are comfortable sharing it.
+      type: number
       options: []
       required: false
     - id: 3
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: favorite_costume
+      label: Favorite Halloween Costume
+      hint: Select the costume you would most like to wear this Halloween.
+      type: select_multiple
+      options:
+      - Ghost
+      - Vampire
+      - Witch
+      - Zombie
+      - Mummy
+      - Werewolf
+      - Superhero
+      - Other
+      required: true
     - id: 4
-      name: birthday
-      label: birthday
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: costume_style
+      label: Preferred Costume Style
+      hint: What kind of look are you going for?
+      type: select_one
+      options:
+      - Scary
+      - Funny
+      - Classic
+      - Glamorous
+      - Homemade
+      - Store-bought
+      - Other
+      required: true
     - id: 5
-      name: favorite_fruit
-      label: favorite_fruit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: favorite_color
-      label: favorite_color
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: size
-      label: size
-      hint: null
-      type: select_one
-      options:
-      - small
-      - medium
-      - large
-      required: false
-    - id: 8
-      name: favorite_food
-      label: favorite_food
-      hint: null
-      type: select_multiple
-      options:
-      - pizza
-      - burger
-      - taco
-      required: false
-    - id: 9
-      name: favorite_drink
-      label: favorite_drink
-      hint: null
-      type: select_multiple
-      options:
-      - water
-      - juice
-      - soda
-      required: false
-    - id: 10
-      name: party_type
-      label: party_type
-      hint: null
-      type: select_one
-      options:
-      - school
-      - home
-      - public
-      required: false
-    - id: 11
-      name: favorite_animal
-      label: favorite_animal
-      hint: null
-      type: select_multiple
-      options:
-      - cat
-      - dog
-      - elephant
-      required: false
-    - id: 12
-      name: favorite_holiday
-      label: favorite_holiday
-      hint: null
-      type: select_multiple
-      options:
-      - halloween
-      - christmas
-      - thanksgiving
-      required: false
-    - id: 13
-      name: favorite_day
-      label: favorite_day
-      hint: null
-      type: select_multiple
-      options:
-      - saturday
-      - sunday
-      - monday
-      required: false
-    - id: 14
-      name: favorite_time
-      label: favorite_time
-      hint: null
-      type: select_multiple
-      options:
-      - morning
-      - afternoon
-      - evening
-      required: false
-    - id: 15
-      name: favorite_season
-      label: favorite_season
-      hint: null
-      type: select_multiple
-      options:
-      - fall
-      - winter
-      - summer
-      required: false
-    - id: 16
-      name: favorite_month
-      label: favorite_month
-      hint: null
-      type: select_multiple
-      options:
-      - october
-      - june
-      - december
-      required: false
-    - id: 17
-      name: favorite_day
-      label: favorite_day
-      hint: null
-      type: select_multiple
-      options:
-      - tuesday
-      - saturday
-      - monday
-      required: false
-    - id: 18
-      name: favorite_year
-      label: favorite_year
-      hint: null
-      type: select_multiple
-      options:
-      - spring
-      - summer
-      - winter
-      required: false
-    - id: 19
-      name: favorite_food_item
-      label: favorite_food_item
-      hint: null
-      type: select_one
-      options:
-      - apple
-      - banana
-      - cake
-      required: false
-    - id: 20
       name: favorite_movie
-      label: favorite_movie
-      hint: null
-      type: select_multiple
+      label: Favorite Halloween Movie
+      hint: Pick the Halloween movie you enjoy the most.
+      type: select_one
       options:
-      - the shawshank redemption
-      - the goonies
-      - the matrix
-      required: false
-    - id: 21
-      name: favorite_book
-      label: favorite_book
-      hint: null
-      type: select_multiple
-      options:
-      - harry potter
-      - the hobbit
-      - the illusionist
-      required: false
-    - id: 22
-      name: favorite_band
-      label: favorite_band
-      hint: null
-      type: select_multiple
-      options:
-      - led zepplin
-      - queen
-      - u2
-      required: false
-    - id: 23
-      name: favorite_game
-      label: favorite_game
-      hint: null
-      type: select_multiple
-      options:
-      - fortnite
+      - Hocus Pocus
+      - The Nightmare Before Christmas
+      - Halloween
+      - Beetlejuice
+      - Casper
       - Other
       required: false
-    - id: 24
-      name: favorite_music
-      label: favorite_music
-      hint: null
+    - id: 6
+      name: favorite_candy
+      label: Favorite Halloween Candy
+      hint: Select the candy you hope to find in your treat bag.
       type: select_multiple
       options:
-      - rock
-      - electronic
-      - classical
+      - Chocolate
+      - Candy corn
+      - Gummy candy
+      - Sour candy
+      - Caramel
+      - Peanut butter cups
+      - Other
       required: false
-    - id: 25
-      name: favorite_halloween_costume
-      label: favorite_halloween_costume
-      hint: null
+    - id: 7
+      name: favorite_activity
+      label: Favorite Halloween Activity
+      hint: Select the activity you enjoy most during Halloween.
       type: select_multiple
       options:
-      - ghost
-      - vampire
-      - mummy
+      - Haunted houses
+      - Costume parties
+      - Pumpkin carving
+      - Trick-or-treating
+      - Horror movies
+      - Other
+      required: false
+    - id: 8
+      name: event_type
+      label: Type of Event
+      hint: Select the kind of Halloween event you are attending or planning.
+      type: select_one
+      options:
+      - School event
+      - Home party
+      - Community or public event
+      - Virtual event
+      - Other
+      required: false
+    - id: 9
+      name: email
+      label: Email Address
+      hint: Optional. Enter your email if you would like your quiz results sent to you.
+      type: email
+      options: []
       required: false

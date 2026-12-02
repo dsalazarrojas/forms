@@ -4,77 +4,64 @@ inputSchema:
     title: Logistics Delivery Employment Feedback Form
     pages:
     - id: 1
-      name: delivery_form_page
-      label: delivery_form_page
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: overall_experience
+      label: Overall Experience
+      hint: Select the option that best describes your experience working in delivery.
+      type: select_one
+      options:
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
     - id: 2
-      name: feedback_form_page
-      label: feedback_form_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 3
-      name: job_experience
-      label: job_experience
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: improvement_opportunities
-      label: improvement_opportunities
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: job_experience
-      label: job_experience
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: improvement_opportunities
-      label: improvement_opportunities
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
       name: delivery_operations
-      label: delivery_operations
-      hint: null
+      label: Delivery Operations
+      hint: Describe how delivery routes, scheduling, and dispatch are working for you.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 3
       name: team_communication
-      label: team_communication
-      hint: null
+      label: Team Communication Rating
+      hint: Rate communication within your team from 1 (very poor) to 10 (excellent).
       type: number
       options: []
       required: false
-    - id: 9
-      name: feedback
-      label: feedback
-      hint: null
+    - id: 4
+      name: improvement_areas
+      label: Improvement Areas
+      hint: Select the areas where you see the most room for improvement.
+      type: select_multiple
+      options:
+      - Route Planning
+      - Vehicle Condition
+      - Load Safety
+      - Scheduling
+      - Communication
+      - Pay and Hours
+      - Training
+      - Other
+      required: true
+    - id: 5
+      name: safety_support
+      label: Safety Support
+      hint: Rate how well supported you feel on safety from 1 (not at all) to 10 (fully).
+      type: number
+      options: []
+      required: false
+    - id: 6
+      name: suggested_changes
+      label: Suggested Changes
+      hint: Describe any specific changes you would recommend to your job or the team.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: additional_feedback
+      label: Additional Feedback
+      hint: Add any other feedback or comments for management.
       type: text
       options: []
       required: false

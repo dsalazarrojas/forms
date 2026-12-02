@@ -1,202 +1,114 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: exclusive_color_phone_pre_order_form
+    title: Exclusive Color Phone Pre-Order Form
     pages:
     - id: 1
-      name: pre_order_details
-      label: pre order details
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: shipping_details
-      label: shipping details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: payment_details
-      label: payment details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: shipping_option
-      label: shipping option
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
-    - id: 5
-      name: payment_option
-      label: payment option
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: true
-    - id: 6
-      name: color_preorder
-      label: color preorder
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: true
-    - id: 7
-      name: shipping_address
-      label: shipping address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: shipping_city
-      label: shipping city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: shipping_country
-      label: shipping country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: shipping_zip
-      label: shipping zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: shipping_phone
-      label: shipping phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: shipping_email
-      label: shipping email
-      hint: null
+      name: customer_email
+      label: Customer Email
+      hint: Enter your email address so we can confirm your pre-order.
       type: email
       options: []
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter a phone number where we can reach you about your order.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: color_preorder
+      label: Phone Color
+      hint: Select the exclusive color you would like to pre-order.
+      type: select_one
+      options:
+      - Midnight Black
+      - Aurora Blue
+      - Sunset Orange
+      - Forest Green
+      required: true
+    - id: 5
+      name: pre_order_details
+      label: Pre-Order Details
+      hint: Enter any extra details about your pre-order, such as storage size or model.
+      type: text
+      options: []
       required: false
-    - id: 13
+    - id: 6
+      name: shipping_option
+      label: Shipping Option
+      hint: Select the shipping speed you prefer.
+      type: select_one
+      options:
+      - Standard
+      - Express
+      - Overnight
+      required: true
+    - id: 7
+      name: payment_option
+      label: Payment Option
+      hint: Select how you plan to pay for your pre-order.
+      type: select_one
+      options:
+      - Credit Card
+      - PayPal
+      - Bank Transfer
+      - Cash on Delivery
+      required: true
+    - id: 8
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the street address where the phone should be delivered.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: shipping_city
+      label: City
+      hint: Enter the delivery city.
+      type: text
+      options: []
+      required: true
+    - id: 10
       name: shipping_state
-      label: shipping state
-      hint: null
+      label: State / Province
+      hint: Enter the delivery state or province.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: shipping_zip
+      label: ZIP / Postal Code
+      hint: Enter the delivery ZIP or postal code.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: shipping_country
+      label: Country
+      hint: Enter the delivery country.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: shipping_note
+      label: Shipping Note
+      hint: Add any delivery instructions, such as a preferred delivery time.
       type: text
       options: []
       required: false
     - id: 14
-      name: shipping_note
-      label: shipping note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: shipping_option
-      label: shipping option
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 16
-      name: payment_method
-      label: payment method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: payment_card_type
-      label: payment card type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: payment_cc_number
-      label: payment cc number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: payment_expires
-      label: payment expires
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: customer_name
-      label: customer name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: customer_phone
-      label: customer phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: customer_email
-      label: customer email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
       name: customer_note
-      label: customer note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: customer_option
-      label: customer option
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 25
-      name: form_submission
-      label: form submission
-      hint: null
+      label: Order Note
+      hint: Add any other notes about your pre-order.
       type: text
       options: []
       required: false

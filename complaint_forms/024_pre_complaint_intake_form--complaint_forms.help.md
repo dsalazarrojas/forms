@@ -1,32 +1,54 @@
-# pre-complaint-intake-form - Help Guide
+# Pre-Complaint Intake Form — Help Guide
+
 ## Purpose
-This form is designed to collect incident details from customers or staff members to facilitate a swift and effective resolution process.
+This form captures a problem at the earliest stage, before it becomes a formal complaint. Customers, staff, contractors, and vendors use it to describe what happened so the right team can try to fix it quickly and informally. If the issue cannot be resolved at this stage, your intake record carries over into the formal complaint process without you starting over.
 
 ## How To Complete This Form
-To complete this form, please fill out all required fields and provide as much detail as possible in the optional fields. The form is divided into the following sections:
-
-1. Incident Details
-2. Incident Date and Time
-3. Incident Reporter Information
-4. Description and Resolution Outcome
-5. Contact Information
+1. Give us your name and email so we can acknowledge and follow up.
+2. Tell us whether you are reporting as a customer, staff member, contractor, or other.
+3. Date the issue, say where it happened, and describe it in your own words.
+4. Let us know if it is ongoing, what would resolve it, and whether you have already raised it with anyone.
 
 ## Field-by-Field Explanation
-### 1. Incident Details
-* **Incident Details (incident_details)**: Provide a brief description of the incident, including any relevant details such as the location and type of incident.
-### 2. Incident Date and Time
-* **Date Incident Happened (date_incident_happened)**: Enter the date the incident occurred.
-* **Time Incident Happened (time_incident_happened)**: Enter the time the incident occurred.
-### 3. Incident Reporter Information
-* **Report Who Reported (report_who_reported)**: Identify who reported the incident (e.g., customer, staff member).
-### 4. Description and Resolution Outcome
-* **Description (description)**: Provide a detailed description of the incident, including any relevant background information.
-* **Resolution Outcome (resolution_outcome)**: Select the current status of the incident: resolved, ongoing, or pending.
-### 5. Contact Information
-* **Customer Contact Info (customer_contact_info)**: Provide contact information for the customer, if applicable.
-* **Staff Contact Info (staff_contact_info)**: Provide contact information for the staff member reporting the incident, if applicable.
 
-## Tips
-* Make sure to fill out all required fields to ensure a complete and accurate incident report.
-* If you're unsure about any field, contact the incident management team for guidance.
-* If you've already reported this incident, please do not report it again.
+### **Your Name** (required)
+- **Text**: Who should we contact about this issue?
+
+### **Email Address** (required)
+- **Email**: We acknowledge your report and follow up here.
+
+### **Phone Number** (optional)
+- **Text**: If you would rather discuss by phone.
+
+### **Are you reporting as a customer or a staff member?** (required)
+- **Select One**: Customer or Client, Employee or Staff Member, Contractor or Vendor, or Other. This routes your report to the right team.
+
+### **When did the issue happen?** (required)
+- **Date**: The most recent occurrence, or the first one if it has repeated.
+
+### **Roughly what time did it happen?** (optional)
+- **Time**: Your best estimate is fine.
+
+### **Where did this happen?** (optional)
+- **Text**: Which branch, department, website page, or phone line was involved?
+
+### **What happened?** (required)
+- **Text**: Describe the problem in your own words, including what was said or done and how it affected you.
+
+### **Is this issue still happening?** (required)
+- **Select One**: Yes, It Is Ongoing; No, It Was a One-Time Issue; or Not Sure. Ongoing issues get faster attention.
+
+### **What would resolve this for you?** (optional)
+- **Text**: For example, an apology, a refund, a policy change, or simply being heard.
+
+### **Have you already spoken to someone about this?** (optional)
+- **Text**: Who you contacted, when, and what response you received, if any.
+
+### **Are there witnesses or evidence we should know about?** (optional)
+- **Text**: Witness names, receipts, photos, screenshots, or reference numbers.
+
+## Before Publishing
+- Publish this form next to your formal complaint process and explain the difference: intake is for quick informal fixes, and nobody is required to go through intake before filing formally.
+- State a follow-up commitment (for example, acknowledgment within one business day) and who owns the response.
+- Safety-critical reports — injuries, harassment, discrimination, or threats — must not wait in an intake queue. Add routing that sends those straight to the responsible channel.
+- Intake records are not legal notices and do not create statutory rights; keep that framing consistent in your confirmation messages.

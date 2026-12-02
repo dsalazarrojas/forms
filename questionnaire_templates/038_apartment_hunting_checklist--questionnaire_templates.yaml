@@ -116,7 +116,7 @@ inputSchema:
       required: true
     - id: 13
       name: pet_ownership
-      label: Do you have pets
+      label: Do you have pets?
       hint: Pet ownership status
       type: select_one
       options:
@@ -285,12 +285,12 @@ inputSchema:
       required: true
     - id: 27
       name: guarantor_needed
-      label: Will you need a guarantor
+      label: Will you need a guarantor?
       hint: Co-signer requirement
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'Yes'
+      - 'No'
       - Maybe
       required: true
     - id: 28
@@ -321,12 +321,12 @@ inputSchema:
       required: true
     - id: 30
       name: real_estate_agent
-      label: Are you working with an agent
+      label: Are you working with an agent?
       hint: Real estate agent
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Considering it
       required: true
     - id: 31

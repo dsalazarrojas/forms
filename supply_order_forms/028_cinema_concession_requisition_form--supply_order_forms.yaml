@@ -6,14 +6,14 @@ inputSchema:
     - id: 1
       name: section_header_location_info
       label: -- Location Information --
-      hint: null
+      hint: Choose the theater location this requisition is for.
       type: note
       options: []
       required: false
     - id: 2
       name: cinema_location
       label: Cinema Location
-      hint: null
+      hint: Select the theater location where the concession items will be used.
       type: select_one
       options:
       - Downtown theater
@@ -25,203 +25,203 @@ inputSchema:
     - id: 3
       name: location_code
       label: Location Code
-      hint: null
+      hint: Enter the code used internally for this theater location, if your company uses one.
       type: text
       options: []
       required: true
     - id: 4
       name: section_header_request_info
       label: -- Requisition Information --
-      hint: null
+      hint: Tell us who is requesting these supplies and when they are needed.
       type: note
       options: []
       required: false
     - id: 5
       name: request_date
       label: Request Date
-      hint: null
+      hint: The date this requisition is being submitted.
       type: date
       options: []
       required: true
     - id: 6
       name: requested_by
       label: Requested By (Name)
-      hint: null
+      hint: Full name of the person submitting the requisition.
       type: text
       options: []
       required: true
     - id: 7
       name: position_title
       label: Position Title
-      hint: Concession Manager, Assistant Manager, etc
+      hint: Your role at the theater, e.g. Concession Manager or Assistant Manager.
       type: text
       options: []
       required: false
     - id: 8
       name: required_by_date
       label: Required by Date
-      hint: When do you need these supplies
+      hint: The date by which these supplies must arrive at the location.
       type: date
       options: []
       required: true
     - id: 9
       name: section_header_popcorn
       label: -- Popcorn and Kernels --
-      hint: null
+      hint: Enter quantities for popcorn and related items.
       type: note
       options: []
       required: false
     - id: 10
       name: popcorn_kernels_quantity
       label: Popcorn Kernels (pounds)
-      hint: null
+      hint: How many pounds of popcorn kernels are needed.
       type: number
       options: []
       required: false
     - id: 11
       name: popcorn_oil_quantity
       label: Popcorn Oil (gallons)
-      hint: null
+      hint: How many gallons of popcorn oil are needed.
       type: number
       options: []
       required: false
     - id: 12
       name: butter_topping_quantity
       label: Butter Topping (gallons)
-      hint: null
+      hint: How many gallons of butter topping are needed.
       type: number
       options: []
       required: false
     - id: 13
       name: popcorn_bags_quantity
       label: Popcorn Bags or Containers (units)
-      hint: null
+      hint: How many popcorn bags or containers are needed.
       type: number
       options: []
       required: false
     - id: 14
       name: section_header_beverages
       label: -- Beverages --
-      hint: null
+      hint: Enter quantities for beverages and drink supplies.
       type: note
       options: []
       required: false
     - id: 15
       name: soda_syrup_quantity
       label: Soda Syrup (units)
-      hint: null
+      hint: How many units of soda syrup are needed.
       type: number
       options: []
       required: false
     - id: 16
       name: soda_cups_quantity
       label: Soda Cups - Various Sizes (units)
-      hint: null
+      hint: How many soda cups are needed across all sizes.
       type: number
       options: []
       required: false
     - id: 17
       name: water_bottles_quantity
       label: Bottled Water (cases)
-      hint: null
+      hint: How many cases of bottled water are needed.
       type: number
       options: []
       required: false
     - id: 18
       name: juice_quantity
       label: Juice or Other Beverages (units)
-      hint: null
+      hint: How many units of juice or other beverages are needed.
       type: number
       options: []
       required: false
     - id: 19
       name: section_header_candy_snacks
       label: -- Candy and Snacks --
-      hint: null
+      hint: Enter quantities for candy, nachos, and snack items.
       type: note
       options: []
       required: false
     - id: 20
       name: candy_boxes_quantity
       label: Candy Boxes (select types)
-      hint: Specify quantities of each candy type
+      hint: List each candy type and the quantity you need, e.g. "Milk Duds x4, Buncha Crunch x2".
       type: text
       options: []
       required: false
     - id: 21
       name: nachos_quantity
       label: Nachos (units or cases)
-      hint: null
+      hint: How many units or cases of nachos are needed.
       type: number
       options: []
       required: false
     - id: 22
       name: hot_dogs_quantity
       label: Hot Dogs or Sausages (units)
-      hint: null
+      hint: How many hot dogs or sausages are needed.
       type: number
       options: []
       required: false
     - id: 23
       name: pretzel_quantity
       label: Pretzels (units or cases)
-      hint: null
+      hint: How many units or cases of pretzels are needed.
       type: number
       options: []
       required: false
     - id: 24
       name: section_header_supplies
       label: -- Supplies and Packaging --
-      hint: null
+      hint: Enter quantities for packaging and cleaning supplies.
       type: note
       options: []
       required: false
     - id: 25
       name: napkins_quantity
       label: Napkins (cases)
-      hint: null
+      hint: How many cases of napkins are needed.
       type: number
       options: []
       required: false
     - id: 26
       name: straws_quantity
       label: Straws (boxes)
-      hint: null
+      hint: How many boxes of straws are needed.
       type: number
       options: []
       required: false
     - id: 27
       name: condiments_quantity
       label: Condiments - Ketchup, Mustard, etc (units)
-      hint: null
+      hint: How many units of ketchup, mustard, or other condiments are needed.
       type: number
       options: []
       required: false
     - id: 28
       name: cleaning_supplies_quantity
       label: Cleaning Supplies (specify items)
-      hint: null
+      hint: List the cleaning supplies needed and the quantity of each.
       type: text
       options: []
       required: false
     - id: 29
       name: section_header_special
       label: -- Special Requests --
-      hint: null
+      hint: Add any special, seasonal, or limited-time items here.
       type: note
       options: []
       required: false
     - id: 30
       name: special_items
       label: Special or Limited-Time Items
-      hint: Seasonal or promotional concession items
+      hint: List seasonal or promotional concession items and the quantity needed.
       type: text
       options: []
       required: false
     - id: 31
       name: delivery_notes
       label: Delivery or Special Instructions
-      hint: null
+      hint: Add delivery instructions or notes for the warehouse or supplier.
       type: text
       options: []
       required: false

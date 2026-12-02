@@ -1,56 +1,37 @@
 # Distribution Center Incident Report Form - Help Guide
+
 ## Purpose
-This form is to be used by distribution centers to document and report incidents that have occurred within their facilities or affecting their assets. Please fill out this form to provide detailed information about the incident and help us track and manage incident reports.
+Distribution center staff use this form to document incidents that happen in or around the facility, such as equipment damage, spills, safety events, or product loss. It collects when and where the incident occurred, a description of what happened, the people and areas involved, and how urgent it is. The report gives supervisors and safety teams the information they need to investigate and decide on follow-up actions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-*   Select the date and time of the incident in the "Incident Date" and "Incident Time" fields.
-*   In the "Incident Description" field, provide a detailed description of what occurred.
-*   Select the location where the incident took place in the "Incident Location" field.
-*   Choose which asset was affected by the incident in the "Asset Affected" field.
-*   Enter the name of any employees or individuals involved in the incident in the "Employee Involved" field.
-*   If there were any witnesses, enter their names and comments in the "Witness" field.
-*   Select the type of incident that occurred in the "Incident Type" field.
-*   If applicable, attach any relevant images, videos, or documents related to the incident in the "Incident Image", "Incident Video", and "Incident Attachment" fields.
-*   Choose the level of damage to the asset affected in the "Asset Damage" field.
-*   Select the status of the incident in the "Incident Status" field.
-*   Enter any comments or updates related to the incident in the "Incident Comment" field.
-*   Enter your name as the reporter of the incident in the "Incident Reporter" field.
-*   Select the status of the asset affected in the "Asset Location Status" field.
-*   If the incident has been resolved, select the date and time of resolution in the "Incident Report Date" and "Incident Report Time" fields.
-*   Choose the priority level of the incident in the "Incident Priority" field.
+1. Fill in the date, time, and location of the incident as soon as you can, while details are fresh.
+2. Describe what happened in the Incident Description field, including any equipment or materials involved.
+3. Select the incident type and priority, add any names of people involved, and submit.
 
 ## Field-by-Field Explanation
 
-*   <u>Incident Date</u> (<font color="green">required</font>): The date of the incident.
-*   <u>Incident Time</u> (<font color="green">required</font>): The time of the incident.
-*   <u>Incident Description</u> (<font color="green">required</font>): A detailed description of what happened.
-*   <u>Incident Location</u> (<font color="green">required</font>): The location where the incident took place.
-*   <u>Asset Affected</u> (<font color="green">required</font>): The asset that was affected by the incident. This could be a specific warehouse or piece of equipment.
-*   <u>Employee Involved</u> (<font color="green">optional</font>): The names of any employees or individuals involved in the incident.
-*   <u>Witness</u> (<font color="green">optional</font>): The names of any witnesses to the incident.
-*   <u>Incident Type</u> (<font color="green">required</font>): The type of incident that occurred (e.g. Equipment, Environmental, Human).
-*   <u>Incident Image</u> (<font color="green">optional</font>): Attach any relevant images related to the incident.
-*   <u>Incident Video</u> (<font color="green">optional</font>): Attach any relevant videos related to the incident.
-*   <u>Incident Attachment</u> (<font color="green">optional</font>): Attach any relevant documents or files related to the incident.
-*   <u>Asset Damage</u> (<font color="green">required</font>): The level of damage to the asset (Minor, Significant).
-*   <u>Incident Status</u> (<font color="green">required</font>): The current status of the incident (New, In Progress, Resolved).
-*   <u>Incident Comment</u> (<font color="green">optional</font>): Any comments or updates related to the incident.
-*   <u>Incident Reporter</u> (<font color="green">required</font>): The name of the person reporting the incident.
-*   <u>Incident Review Status</u> (<font color="green">optional</font>): The current status of the incident review.
-*   <u>Asset Location Status</u> (<font color="green">optional</font>): The current status of the asset location.
-*   <u>Incident Report Date</u> (<font color="green">optional</font>): The date the incident was reported.
-*   <u>Incident Report Time</u> (<font color="green">optional</font>): The time the incident was reported.
-*   <u>Incident Priority</u> (<font color="green">optional</font>): The level of priority of the incident (Low, Medium, High).
-*   <u>Incident Attachment</u> (<font color="green">optional</font>): Attach any relevant documents or files related to the incident.
-*   <u>Witness Comment</u> (<font color="green">optional</font>): Any comments from the witness.
-*   <u>Asset Status</u> (<font color="green">optional</font>): The current status of the asset.
+* **Incident Date** (`incident_date`, date, required): Enter the date the incident occurred.
+* **Incident Time** (`incident_time`, time, required): Enter the time the incident occurred.
+* **Incident Location** (`incident_location`, text, required): Where in the facility did it happen? Include the zone, aisle, or bay if known.
+* **Incident Type** (`incident_type`, select_one, required): Select the category that best describes what occurred. Options are Equipment, Environmental, Human, Safety, and Other.
+* **Incident Description** (`incident_description`, text, required): Describe what happened in order, including any equipment or materials involved.
+* **Employees Involved** (`employee_involved`, text, optional): Enter the names of any employees directly involved in the incident.
+* **Witnesses** (`witnesses`, text, optional): Enter the names of anyone who saw the incident, with a brief note on what they saw.
+* **Affected Area** (`affected_area`, select_one, optional): Select the area of the facility where the incident took place. Options are Warehouse 1, Warehouse 2, Loading Dock, Yard, and Other.
+* **Asset Damage** (`asset_damage`, select_one, optional): Select the extent of damage to equipment or product, if any. Options are None, Minor, and Significant.
+* **Incident Priority** (`incident_priority`, select_one, required): Select how urgent this incident is so it can be handled in the right order. Options are Low, Medium, High, and Critical.
+* **Incident Status** (`incident_status`, select_one, optional): Leave as New unless the incident has already been worked. Options are New, In Progress, and Resolved.
+* **Reported By** (`incident_reporter`, text, required): Enter your name so we can follow up with questions if needed.
+* **Supporting Files** (`incident_attachments`, text, optional): Paste a link to any relevant photos, videos, or documents.
+* **Additional Comments** (`incident_comment`, text, optional): Add any other details that will help with the investigation.
+
+## Before publishing
+- If someone is injured, first follow your facility's emergency response protocol and get medical help before filling out this form. This form documents the incident afterward; it is not a substitute for an emergency response.
+- Decide who should be notified for High and Critical priority submissions and make sure that routing is set up before going live, so urgent reports reach the right person immediately.
+- If reports are used for compliance or insurance purposes, verify with your safety department that this form captures everything those records require, and don't describe it as regulatory-compliant unless that has been confirmed.
+- Tell staff to fill out the form promptly after an incident, while details and witness accounts are still reliable.
 
 ## Tips
-
-*   Make sure to provide as much detail as possible in the "Incident Description" field.
-*   If the incident has already been resolved, select "Resolved" as the status of the incident.
-*   If there are any attachments or images, please ensure they are relevant and related to the incident.
-*   If an incident is still in progress, do not select "Resolved" as the status of the incident.
-*   Please enter your name as the reporter of the incident in the "Incident Reporter" field.
+* Provide as much detail as you can in the Incident Description field; vague descriptions are hard to investigate.
+* Add the names of witnesses, since their accounts can be important later.
+* Attach links to photos or documents that support the report, such as damage photos or maintenance logs.

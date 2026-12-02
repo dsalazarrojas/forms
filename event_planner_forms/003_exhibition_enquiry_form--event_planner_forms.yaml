@@ -5,138 +5,134 @@ inputSchema:
     pages:
     - id: 1
       name: exhibition_name
-      label: exhibition_name
-      hint: null
+      label: Exhibition Name
+      hint: Enter the name of the exhibition or event you are enquiring about.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: first_name
-      label: first_name
-      hint: null
+      label: First Name
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter an email address where we can reach you.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: company
-      label: company
-      hint: null
+      label: Company or Organization
+      hint: Enter the name of your company or organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: position
-      label: position
-      hint: null
+      label: Your Position
+      hint: Enter your job title or role within the organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where we can reach you during the event.
       type: text
       options: []
       required: false
     - id: 8
-      name: event_type
-      label: event_type
-      hint: null
+      name: enquiry_purpose
+      label: Purpose of Enquiry
+      hint: Select the main reason for your enquiry.
       type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      options: [Booking a Booth, Sponsoring the Event, Speaking Opportunity, Attending as a Visitor, Partnership or Media, Other]
+      required: true
     - id: 9
       name: event_date
-      label: event_date
-      hint: null
+      label: Preferred Event Date
+      hint: Select your preferred date for the exhibition.
       type: date
       options: []
       required: false
     - id: 10
       name: event_time
-      label: event_time
-      hint: null
+      label: Preferred Event Time
+      hint: Select your preferred time for the exhibition.
       type: time
       options: []
       required: false
     - id: 11
-      name: location
-      label: location
-      hint: null
+      name: venue
+      label: Venue
+      hint: Enter the venue or location you are interested in.
       type: text
       options: []
       required: false
     - id: 12
       name: booth_number
-      label: booth_number
-      hint: null
+      label: Booth or Stand Number
+      hint: Enter the booth or stand number if one has been assigned to you.
       type: number
       options: []
       required: false
     - id: 13
-      name: number_people
-      label: number_people
-      hint: null
+      name: attendees
+      label: Estimated Number of Attendees
+      hint: Enter approximately how many people from your organization will attend.
       type: number
       options: []
       required: false
     - id: 14
       name: contact_number
-      label: contact_number
-      hint: null
+      label: Secondary Contact Number
+      hint: Enter an alternate phone number, if you have one.
       type: text
       options: []
       required: false
     - id: 15
       name: company_name
-      label: company_name
-      hint: null
+      label: Billing Company Name
+      hint: Enter the legal name of the company for billing purposes.
       type: text
       options: []
       required: false
     - id: 16
       name: company_address
-      label: company_address
-      hint: null
+      label: Company Address
+      hint: Enter the mailing address of your company.
       type: text
       options: []
       required: false
     - id: 17
       name: website
-      label: website
-      hint: null
+      label: Company Website
+      hint: Enter your company website, if you have one.
       type: text
       options: []
       required: false
     - id: 18
-      name: enquiry_type
-      label: enquiry_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
       name: enquiry_description
-      label: enquiry_description
-      hint: null
+      label: Enquiry Details
+      hint: Describe your enquiry in detail so we can help you effectively.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 19
+      name: best_contact_method
+      label: Preferred Contact Method
+      hint: Choose how you would like us to contact you.
+      type: select_one
+      options: [Email, Phone, SMS]
+      required: true

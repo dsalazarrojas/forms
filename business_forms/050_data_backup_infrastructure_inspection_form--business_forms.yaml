@@ -12,19 +12,19 @@
 inputSchema:
   type: object
   properties:
-    title: data_backup_infrastructure_inspection_form
+    title: Data Backup Infrastructure Inspection Form
     pages:
     - id: 1
       name: it_department
-      label: It Department
-      hint: null
+      label: Team Responsible for Backups
+      hint: The internal team or external vendor that runs your backups, e.g. "IT Operations" or "Acme Managed Services".
       type: text
       options: []
       required: true
     - id: 2
       name: backup_frequency
-      label: Backup Frequency
-      hint: null
+      label: Backup Schedules in Use
+      hint: Select every schedule currently running across your systems.
       type: select_multiple
       options:
       - Daily
@@ -32,11 +32,11 @@ inputSchema:
       - Monthly
       - Quarterly
       - Yearly
-      required: false
+      required: true
     - id: 3
       name: data_retention_policy
-      label: Data Retention Policy
-      hint: null
+      label: Retention Periods Applied
+      hint: How long backed-up data is kept before deletion; select all periods you apply.
       type: select_multiple
       options:
       - 3 Months
@@ -46,58 +46,62 @@ inputSchema:
       required: false
     - id: 4
       name: backup_location
-      label: Backup Location
-      hint: null
+      label: Primary Backup Location
+      hint: Where the main backup copy lives.
       type: select_one
       options:
       - Onsite
       - Offsite
-      required: false
+      - Both onsite and offsite
+      required: true
     - id: 5
       name: backup_method
-      label: Backup Method
-      hint: null
+      label: Primary Backup Method
+      hint: The technology used for the main backup copy.
       type: select_one
       options:
       - Tape
       - Disk
       - Cloud
-      required: false
+      - Other
+      required: true
     - id: 6
       name: backup_media
-      label: Backup Media
-      hint: null
+      label: Primary Backup Media
+      hint: The physical or virtual medium that stores the primary copy.
       type: select_one
       options:
       - Hard Disk
       - Tape
       - SSD
+      - Cloud storage
+      - Other
       required: false
     - id: 7
       name: backup_schedule
-      label: Backup Schedule
-      hint: null
+      label: Date of Last Successful Backup
+      hint: The date of the most recent backup that completed without errors.
       type: date
       options: []
       required: false
     - id: 8
       name: backup_window
-      label: Backup Window
-      hint: null
+      label: Usual Backup Start Time
+      hint: The time of day backups normally begin, e.g. 02:00.
       type: time
       options: []
       required: false
     - id: 9
       name: backup_prophets
-      label: Backup Prophets
-      hint: null
+      label: Inspector Notes
+      hint: Observations from this inspection, such as failed jobs, missing documentation, or risks spotted.
       type: note
       options: []
       required: false
     - id: 10
       name: backup_frequency_2
-      label: Backup Frequency 2
-      hint: null
+      label: Critical Systems Backup Cadence
+      hint: How often your most critical system (ERP, database, email) is backed up.
       type: select_one
       options:
       - Daily
@@ -106,50 +110,56 @@ inputSchema:
       required: false
     - id: 11
       name: backup_location_2
-      label: Backup Location 2
-      hint: null
+      label: Secondary Copy Location
+      hint: Where the second backup copy is kept, if one exists.
       type: select_one
       options:
       - Onsite
       - Offsite
+      - No secondary copy
       required: false
     - id: 12
       name: backup_method_2
-      label: Backup Method 2
-      hint: null
+      label: Secondary Copy Method
+      hint: The technology used for the second copy, if one exists.
       type: select_one
       options:
       - Tape
       - Disk
       - Cloud
+      - Not applicable
       required: false
     - id: 13
       name: backup_media_2
-      label: Backup Media 2
-      hint: null
+      label: Secondary Copy Media
+      hint: The medium that stores the second copy, if one exists.
       type: select_one
       options:
       - Hard Disk
       - Tape
       - SSD
+      - Cloud storage
+      - Not applicable
       required: false
     - id: 14
       name: backup_frequency_3
-      label: Backup Frequency 3
-      hint: null
+      label: Restore Test Cadence
+      hint: How often you test that backups can actually be restored.
       type: select_multiple
       options:
-      - Daily
-      - Weekly
       - Monthly
+      - Quarterly
+      - Yearly
+      - Never tested
       required: false
     - id: 15
       name: backup_frequency_4
-      label: Backup Frequency 4
-      hint: null
+      label: Overall Backup Readiness
+      hint: The inspector's verdict after reviewing the setup.
       type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
+      - Fully operational
+      - Partially operational
+      - Failures noted
+      - Unable to assess
       required: false

@@ -1,39 +1,36 @@
 # Emergency Response Simulation Recording Consent Form - Help Guide
+
 ## Purpose
-The "Emergency Response Simulation Recording Consent Form" is used to gather information from participants in emergency response simulations. This form is essential to ensure that all participants are aware that the simulation will be recorded and that they understand the implications of this recording. It also helps to identify any medical conditions or concerns that may affect their participation.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form records consent from people taking part in an emergency response simulation that will be captured on video or audio. It is filled out by each simulation participant, observer, or instructor before the drill begins, and it confirms that the person is aware the simulation will be recorded and agrees to it. It also collects basic simulation details and contact information so the organizers can reach the participant or their supervisor, parent, or emergency contact if needed.
 
-1. Select your role in the simulation from the options provided (Simulation Participant, Simulation Observer, or Simulation Instructor).
-2. If you are a member of an emergency response team, select your role within the team (Team Member, Team Leader, or Supervisor).
-3. If applicable, enter your date of birth to help us understand any medical conditions that may affect your participation.
-4. Enter the location of your role in the simulation.
-5. Enter the date and time of the simulation.
-6. Indicate if you are aware that the simulation will be recorded and if you agree to it.
-7. If you have any medical conditions or concerns that may affect your participation, select the relevant options.
-8. If you have an emergency contact, enter their contact number.
-9. If you have any medical conditions or concerns that may affect your participation, select the relevant options.
+## How to complete this form
 
-## Field-by-Field Explanation
+1. Choose your role in the simulation, and, if you are part of an emergency response team, your role on that team.
+2. Enter your date of birth, the simulation location, date, and time, and the expected duration.
+3. Tick the box to confirm you are aware the simulation will be recorded, and tick the consent box to agree to the recording. The form cannot be submitted without the consent box checked.
+4. Provide an emergency contact number and, where applicable, the number of your supervisor, parent, or primary caregiver.
+5. Tell us whether you have any medical conditions or concerns that could affect your participation. If you do, let the instructor know directly before the drill starts.
 
-* **What is your role in the simulation?** (`emergency_response_simulation_role`): Select your role in the simulation from the options provided.
-* **What is your role in the emergency response team?** (`emergency_response_simulation_role_team`): If you are part of a team, select your role within the team.
-* **What is your date of birth?** (`date_of_birth`): Enter your date of birth if you have any medical conditions that may affect your participation.
-* **What is the location of your role in the simulation?** (`simulation_location`): Enter the location where you will be performing your role in the simulation.
-* **What is the date of the simulation?** (`simulation_date`): Enter the date of the simulation.
-* **What is the time of the simulation?** (`simulation_time`): Enter the time of the simulation.
-* **Are you aware that the simulation will be recorded?** (`simulation_recording`): Indicate if you are aware that the simulation will be recorded.
-* **Do you agree to the recording?** (`agree_to_recording`): Select "I agree" if you consent to the recording.
-* **What is the expected duration of the simulation?** (`simulation_duration`): Enter the expected duration of the simulation.
-* **What is the contact number of your emergency contact?** (`emergency_contact`): Enter the contact number of your emergency contact.
-* **Do you have any medical conditions or concerns that may affect your participation?** (`medical_conditions`): Select all the options that apply to you.
-* **What is the contact number of your supervisor/parent/primary caregiver?** (`supervisor_contact`): Enter the contact number of your supervisor, parent, or primary caregiver.
+## Field guide
 
-## Tips
+- **What is your role in the simulation?** (`emergency_response_simulation_role`, select, required): Simulation Participant, Simulation Observer, or Simulation Instructor.
+- **What is your role in the emergency response team?** (`emergency_response_simulation_role_team`, select, required): Team Member, Team Leader, or Supervisor.
+- **What is your date of birth?** (`date_of_birth`, date, optional): Used to confirm consent requirements.
+- **What is the location of your role in the simulation?** (`simulation_location`, text, optional): Where the simulation takes place.
+- **What is the date of the simulation?** (`simulation_date`, date, optional): The date of the drill.
+- **What is the time of the simulation?** (`simulation_time`, time, optional): The start time of the drill.
+- **Are you aware that the simulation will be recorded?** (`simulation_recording`, checkbox, optional): Tick to confirm you know the session is recorded.
+- **Do you agree to the recording?** (`agree_to_recording`, checkbox, required): Tick to give your consent to being recorded. This must be checked to submit.
+- **What is the expected duration of the simulation?** (`simulation_duration`, number, optional): Expected length in minutes.
+- **What is the contact number of your emergency contact?** (`emergency_contact`, text, optional): A number to reach in an emergency.
+- **Do you have any medical conditions or concerns that may affect your participation?** (`medical_conditions`, select, optional): Yes or No.
+- **What is the contact number of your supervisor/parent/primary caregiver?** (`supervisor_contact`, text, optional): A number for your supervisor, parent, or primary caregiver.
 
-* Be honest about your role in the simulation and your role within the team.
-* If you have any medical conditions or concerns, select all the options that apply to you.
-* If you are unsure about the date or time of the simulation, please check with your instructor or team leader.
-* Make sure you are aware that the simulation will be recorded and select the correct option.
-* If you have any medical conditions or concerns, please inform your instructor or team leader before participating in the simulation.
+## Before publishing
+
+- This form records consent for recording, but a signed form alone is not a full legal consent process. Check your organization's policy on recording people and, where recording laws require it, verify the form and its retention rules are reviewed by whoever is responsible for privacy or legal compliance before use.
+- Handle the medical-condition answers as confidential health information: restrict who can view submissions, store them securely, and do not share them beyond the staff who need them to run the drill safely.
+- Decide in advance how long recordings and consent forms are kept and who can access them, and say so in the form's guidance if required by your organization.
+- If any participant is a minor, obtain consent from a parent or guardian, not just the participant, and keep the supervisor/parent/caregiver contact fields for that purpose.
+- Test the submission path, notification recipient, and consent-record export with non-production data before sharing.

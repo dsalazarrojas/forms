@@ -1,164 +1,35 @@
-# Course Session Report Form - Help Guide
+# Course Session Report Form — Help Guide
+
 ## Purpose
-The Course Session Report Form is a tool used to collect and analyze data on the effectiveness and quality of a course session. It is designed to facilitate the collection of feedback, attendance, and outcomes from participants.
+
+This form lets instructors and facilitators file a short, consistent record after each class session. Use it to capture what was covered, how many participants attended, how engaged they were, and whether the session's learning objectives were met. The reports you collect support course progress tracking, teaching reviews, and planning follow-up sessions for participants who need extra help.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the relevant sections and fields that apply to your session.
-2. Fill in the required fields with accurate and complete information.
-3. Review and edit your responses to ensure accuracy and consistency.
+1. Fill in the instructor and course details first so each report is easy to identify later.
+2. Enter the session date, topic, and format, then the number of participants.
+3. Rate participant engagement and objective progress, and select the activities you used.
+4. Add notes on observations, challenges, and follow-up actions before submitting.
 
 ## Field-by-Field Explanation
 
-* **Student Information**:
-	+ Label: Student Information
-	+ Type: text
-	+ Required: No
-	+ Description: Enter the student's name, ID, or other identifying information.
+* **Instructor Name** — Enter the full name of the person who led the session.
+* **Course Title** — The course or training program this session belongs to.
+* **Session Date** — The calendar date the session was held.
+* **Session Topic or Agenda** — A one-line summary of the main lesson or agenda items.
+* **Session Format** — How the session was delivered: in person, online live, asynchronous/recorded, or hybrid.
+* **Number of Participants** — How many people attended, entered as a whole number.
+* **Participant Engagement** — Your overall sense of how involved participants appeared during the session.
+* **How Well Were the Learning Objectives Met?** — Your judgment of progress against the objectives planned for this session.
+* **Activities Used** — All learning activities that took place, so you can review what worked.
+* **Key Observations** — Notable moments, strong questions, or struggles worth recording.
+* **Issues or Challenges** — Any technical, logistical, or engagement problems encountered.
+* **Follow-Up Actions** — Next steps such as catch-up sessions, homework, or content adjustments.
+* **Additional Comments** — Any other feedback you want recorded about the session.
 
-* **Session Details**:
-	+ Label: Session Details
-	+ Type: text
-	+ Required: No
-	+ Description: Enter the session's details, such as date, time, and location.
+## Before publishing
 
-* **Session Notes**:
-	+ Label: Session Notes
-	+ Type: note
-	+ Required: No
-	+ Description: Enter any additional notes or comments about the session.
-
-* **Session Outcomes**:
-	+ Label: Session Outcomes
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Indicate the session's outcomes, such as whether the students achieved the desired goals.
-
-* **Session Attendance**:
-	+ Label: Session Attendance
-	+ Type: number
-	+ Required: No
-	+ Description: Record the number of students who attended the session.
-
-* **Session Participants**:
-	+ Label: Session Participants
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Indicate the students who participated in the session.
-
-* **Session Evaluations**:
-	+ Label: Session Evaluations
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Enter the session's evaluations, such as ratings or reviews.
-
-* **Session Comments**:
-	+ Label: Session Comments
-	+ Type: note
-	+ Required: No
-	+ Description: Enter any comments or feedback from participants.
-
-* **Session Recommendations**:
-	+ Label: Session Recommendations
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Suggest areas for improvement or next steps for future sessions.
-
-* **Session Attachments**:
-	+ Label: Session Attachments
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Attach any relevant files or documents to the session.
-
-* **Session Outcomes Comments**:
-	+ Label: Session Outcomes Comments
-	+ Type: note
-	+ Required: No
-	+ Description: Enter any comments or feedback on the session's outcomes.
-
-* **Session Next Steps**:
-	+ Label: Session Next Steps
-	+ Type: note
-	+ Required: No
-	+ Description: Enter any next steps or follow-up actions to take.
-
-* **Session Outcome Comments**:
-	+ Label: Session Outcome Comments
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Enter any comments or feedback on the session's outcomes.
-
-* **Session Suggestions**:
-	+ Label: Session Suggestions
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Suggest areas for improvement or next steps for future sessions.
-
-* **Session Discussion**:
-	+ Label: Session Discussion
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Enter any discussion or feedback from participants.
-
-* **Session Agenda**:
-	+ Label: Session Agenda
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Enter the session's agenda or topics covered.
-
-* **Session Resources**:
-	+ Label: Session Resources
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Attach any relevant resources or materials used during the session.
-
-* **Session Outcome Notes**:
-	+ Label: Session Outcome Notes
-	+ Type: note
-	+ Required: No
-	+ Description: Enter any notes or comments on the session's outcomes.
-
-* **Session Evaluation**:
-	+ Label: Session Evaluation
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Enter any evaluations or ratings of the session.
-
-* **Session Follow-up**:
-	+ Label: Session Follow-up
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Suggest any next steps or follow-up actions to take.
-
-* **Session Next Action**:
-	+ Label: Session Next Action
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Suggest any next actions or steps to take after the session.
-
-* **Session Recommendations**:
-	+ Label: Session Recommendations
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Suggest any recommendations or next steps for future sessions.
-
-* **Session Outcome**:
-	+ Label: Session Outcome
-	+ Type: select_multiple
-	+ Required: No
-	+ Description: Enter any comments or feedback on the session's outcome.
-
-* **Session Comments**:
-	+ Label: Session Comments
-	+ Type: note
-	+ Required: No
-	+ Description: Enter any comments or feedback on the session.
-
-## Tips
-
-* Review and edit your responses to ensure accuracy and consistency.
-* Use clear and concise language when completing the form.
-* Attach relevant files or documents to support your responses.
-* Use the form's structure and sections to help guide your responses.
-* Consider using the form as a template for future sessions.
+- Confirm who completes this form each session (lead instructor, co-facilitator, or teaching assistant) and make the required fields match that workflow.
+- If you plan to compare sessions over time, keep the topic and objective wording consistent across reports instead of free-typing new phrasings each time.
+- Decide how long reports are kept and who can see them; if reports will include identifiable student information, review your institution's data-handling guidance first.
+- Re-check the engagement and objectives options each term so they still match the actual learning goals of your course before you send the link.

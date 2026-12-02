@@ -1,121 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: service_status_record
+    title: Service Status Record
     pages:
     - id: 1
-      name: request_date
-      label: Request Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 2
-      name: request_date_time
-      label: Request Date
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 3
-      name: request_time
-      label: Request Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: status_update_frequency
-      label: Status Update Frequency
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - Closed
-      required: false
-    - id: 5
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Full name of the customer for this service
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 2
       name: customer_email
-      label: Customer E-mail
-      hint: null
+      label: Customer Email
+      hint: Email where status updates will be sent
       type: email
       options: []
       required: false
-    - id: 7
+    - id: 3
       name: customer_phone
       label: Customer Phone
-      hint: null
+      hint: Best phone number for service follow-up
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 4
+      name: request_date
+      label: Request Date
+      hint: Date the service was originally requested
+      type: date
+      options: []
+      required: true
+    - id: 5
       name: service_type
       label: Service Type
-      hint: null
+      hint: Select the category of service being tracked
       type: select_one
       options:
-      - Service A
-      - Service B
-      - Service C
-      required: false
-    - id: 9
+      - Installation
+      - Repair and Maintenance
+      - Consultation
+      - Support and Troubleshooting
+      - Other
+      required: true
+    - id: 6
       name: service_status
       label: Service Status
-      hint: null
+      hint: Current state of this service request
       type: select_one
       options:
       - Pending
       - In Progress
-      - Resolved
-      required: false
-    - id: 10
+      - Waiting on Customer
+      - Completed
+      - Cancelled
+      required: true
+    - id: 7
       name: request_details
       label: Request Details
-      hint: null
+      hint: Briefly describe what the customer requested
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: assigned_to
+      label: Assigned To
+      hint: Staff member currently responsible for this service
       type: text
       options: []
       required: false
+    - id: 9
+      name: status_update
+      label: Latest Status Update
+      hint: Summarize the most recent progress or next step
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: update_date
+      label: Last Update Date
+      hint: When was this status last updated?
+      type: date
+      options: []
+      required: false
     - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: next_follow_up
+      label: Next Follow-Up Date
+      hint: When should the next check-in or update happen?
+      type: date
       options: []
       required: false
     - id: 12
-      name: service_status_update_frequency
-      label: Service Status Update Frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 13
-      name: service_status_update_date
-      label: Service Status Update Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: service_status_update_time
-      label: Service Status Update Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: last_update
-      label: Last Update
-      hint: null
-      type: date
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other relevant notes about this service
+      type: text
       options: []
       required: false

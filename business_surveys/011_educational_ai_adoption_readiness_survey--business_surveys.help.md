@@ -1,26 +1,18 @@
-# Educational AI Adoption Readiness Survey - Help Guide
+# Educational AI Adoption Readiness Survey
+
 ## Purpose
-The purpose of this form is to help your organization assess its readiness to adopt educational AI technologies.
+This survey helps an educational organization gauge how prepared it is to adopt AI tools. It is filled out by a teacher, administrator, or edtech staff member who knows how their school or program currently works. The results show current AI usage, planned use cases, infrastructure readiness, and the training or concerns that need to be addressed before adoption.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+## Field guide
+- **Your role**: Choose the option that best describes your role in your organization.
+- **Type of institution**: Select the setting where you work with learners.
+- **Current AI usage**: Choose how much your organization currently uses AI tools in education.
+- **Planned AI use cases**: Mark every area where your organization plans to use AI.
+- **Overall readiness**: Rate how ready your organization is to adopt AI tools today.
+- **Staff training needed**: Indicate whether staff would need training before AI tools are adopted.
+- **Technology infrastructure**: Consider devices, internet access, and data systems available to staff and students.
+- **Main concerns**: Mark any concerns that could slow AI adoption in your organization.
+- **Additional comments**: Add anything else about your organization's AI adoption plans.
 
-1. Select the category that best describes your educational AI project or initiative.
-2. Provide a brief description of your project or initiative.
-3. Indicate whether you have already implemented chatbots or similar technologies in your project.
-4. Specify the file name and format you prefer for the output file.
-
-## Field-by-Field Explanation
-### 1. Business Surveys/ Education Surveys
-* **Business Surveys**/ **Education Surveys**: Select the category that best describes your educational AI project or initiative. Please choose one of the two options.
-
-### 2. Description
-* **Description**: Please provide a brief description of your project or initiative. This should be a short paragraph explaining what your project is about and what it aims to achieve.
-
-### 3. chatjimmy_assigned
-* **chatjimmy_assigned**: Indicate whether you have already implemented chatbots or similar technologies in your project. Please select one of the two options, 'Yes' or 'No'.
-
-### 4. Output File
-* **Output File**: Specify the file name and format you prefer for the output file. This will help us understand your preferences for the output format. 
-
-Note: Please ensure that you only fill out this form once for each unique educational AI initiative or project. If you have any questions or concerns, please don't hesitate to ask.
+## Before publishing
+Before you publish this survey, review whether any question collects personal or student data — for example, if you add open-ended fields, tell respondents what will happen to their answers and keep them anonymous unless identifying information is truly needed. Be clear in your intro or results how responses will be used, and do not present the survey as a compliance or certification tool; it measures self-reported readiness only. If you publish results publicly, aggregate them so individual schools or respondents cannot be identified.

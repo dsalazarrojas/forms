@@ -4,301 +4,191 @@ inputSchema:
     title: Nanny Reference Request Form
     pages:
     - id: 1
-      name: employer_info
-      label: Employer Info
-      hint: null
-      type: text
+      name: note_introduction
+      label: About This Request
+      hint: You have been listed as a reference for a nanny. Your honest feedback helps a family or agency make an informed hiring decision. Please answer based on your direct experience working with this person.
+      type: note
       options: []
       required: false
     - id: 2
-      name: reference_request_date
-      label: Request Date
-      hint: null
+      name: nanny_full_name
+      label: Nanny's Full Name
+      hint: Enter the full name of the nanny who listed you as a reference.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: requesting_party
+      label: Requesting Family or Agency
+      hint: Enter the name of the family or agency that requested this reference.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: reference_relationship
+      label: Your Relationship to the Nanny
+      hint: Enter your relationship, for example "former employer", "supervisor", or "nanny agency coordinator".
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: employment_start_date
+      label: Employment Start Date
+      hint: Select the date the nanny's employment with you began.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: reference_request_time
-      label: Request Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: nanny_name
-      label: Nanny Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: email
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: nanny_phone
-      label: Nanny Phone
-      hint: null
-      type: text
+      name: employment_end_date
+      label: Employment End Date
+      hint: Select the date the nanny's employment with you ended, if it has.
+      type: date
       options: []
       required: false
     - id: 7
-      name: employer_phone
-      label: Employer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: reference_info
-      label: Reference Info
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Other
-      required: false
-    - id: 9
-      name: job_type
-      label: Job Type
-      hint: null
+      name: employment_type
+      label: Employment Type
+      hint: Select the arrangement that best matches how the nanny worked for you.
       type: select_one
       options:
-      - Full Time
-      - Part Time
+      - Full time
+      - Part time
+      - Live-in
       - Temporary
-      required: false
+      required: true
+    - id: 8
+      name: children_supervised
+      label: Number of Children Supervised
+      hint: Enter how many children the nanny was responsible for at one time.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: children_ages
+      label: Ages of Children
+      hint: Enter the ages of the children, for example "1, 4, and 6".
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: number_of_children
-      label: Number of Children
-      hint: null
-      type: number
+      name: primary_duties
+      label: Primary Duties
+      hint: Describe the nanny's main responsibilities, such as childcare, school pickups, meal prep, or light housekeeping.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: age_range
-      label: Age Range
-      hint: null
-      type: select_multiple
+      name: reliability_rating
+      label: Reliability and Punctuality
+      hint: Rate how reliable and punctual the nanny was.
+      type: select_one
       options:
-      - 0-12
-      - 13-18
-      - 19-23
-      required: false
+      - Excellent
+      - Good
+      - Average
+      - Below average
+      required: true
     - id: 12
-      name: job_start_date
-      label: Job Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: job_duration
-      label: Job Duration
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: job_end_date
-      label: Job End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: pay_info
-      label: Pay Info
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: pay_frequency
-      label: Pay Frequency
-      hint: null
-      type: select_multiple
+      name: safety_rating
+      label: Safety Awareness
+      hint: Rate the nanny's awareness and handling of child safety.
+      type: select_one
       options:
-      - Hourly
-      - Bi-Weekly
-      - Monthly
-      - Weekly
+      - Excellent
+      - Good
+      - Average
+      - Below average
+      required: true
+    - id: 13
+      name: communication_rating
+      label: Communication With Parents
+      hint: Rate how well the nanny communicated with you about the children's day and any issues.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Below average
+      required: true
+    - id: 14
+      name: would_rehire
+      label: Would You Rehire This Nanny?
+      hint: Select "Yes" if you would employ this nanny again.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Unsure
+      required: true
+    - id: 15
+      name: strengths
+      label: Greatest Strengths
+      hint: Describe the nanny's greatest strengths in your experience.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: Describe any areas where the nanny could improve, if any.
+      type: text
+      options: []
       required: false
     - id: 17
-      name: job_status
-      label: Job Status
-      hint: null
-      type: select_one
-      options:
-      - Available
-      - Not Available
+      name: concerns
+      label: Any Concerns for the Hiring Family?
+      hint: Optional. Describe any behavior, performance, or reliability concerns a hiring family should be aware of.
+      type: text
+      options: []
       required: false
     - id: 18
-      name: reference_status
-      label: Reference Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Completed
-      required: false
+      name: reference_full_name
+      label: Your Full Name
+      hint: Enter your full name.
+      type: text
+      options: []
+      required: true
     - id: 19
-      name: comments
-      label: Comments
-      hint: null
+      name: reference_phone
+      label: Your Phone Number
+      hint: Enter a phone number where you can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 20
-      name: reference_date
-      label: Reference Date
-      hint: null
-      type: date
+      name: reference_email
+      label: Your Email Address
+      hint: Enter an email address where you can be reached.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 21
-      name: reference_time
-      label: Reference Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: reference_location
-      label: Reference Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: reference_type
-      label: Reference Type
-      hint: null
+      name: follow_up_consent
+      label: May We Contact You for Follow-Up?
+      hint: Select "Yes" if the requesting family or agency may contact you with follow-up questions.
       type: select_one
       options:
-      - In-person
-      - Phone
-      - Video
-      required: false
-    - id: 24
-      name: job_notes
-      label: Job Notes
-      hint: null
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 22
+      name: reference_signature
+      label: Your Signature
+      hint: Type your full name as your electronic signature to confirm the information is accurate.
       type: text
       options: []
-      required: false
-    - id: 25
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: employer_signature
-      label: Employer Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: nanny_signature
-      label: Nanny Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: date
-      label: Date
-      hint: null
+      required: true
+    - id: 23
+      name: reference_completed_date
+      label: Date Completed
+      hint: Select today's date.
       type: date
       options: []
-      required: false
-    - id: 29
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 30
-      name: reference_signature
-      label: Reference Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: employer_title
-      label: Employer Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: nanny_title
-      label: Nanny Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 36
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 37
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 38
-      name: zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 39
-      name: reference_info_2
-      label: Reference Info 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 40
-      name: note
-      label: Note
-      hint: null
-      type: text
+      required: true
+    - id: 24
+      name: note_privacy
+      label: Confidentiality
+      hint: Your responses will be shared only with the requesting family or agency for the purpose of evaluating this nanny for employment.
+      type: note
       options: []
       required: false

@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: shift_information_section
       label: -- Shift Information --
-      hint: null
+      hint: Use this section to record when and where the shift handoff takes place.
       type: note
       options: []
       required: false
@@ -20,28 +20,28 @@ inputSchema:
     - id: 3
       name: business_location
       label: Business Location
-      hint: null
+      hint: Store, branch, or location name.
       type: text
       options: []
       required: true
     - id: 4
       name: register_number
       label: Cash Register Number
-      hint: null
+      hint: Number or ID printed on the cash register.
       type: text
       options: []
       required: true
     - id: 5
       name: outgoing_cashier_section
       label: -- Outgoing Cashier Information --
-      hint: null
+      hint: Details of the cashier finishing the shift.
       type: note
       options: []
       required: false
     - id: 6
       name: outgoing_cashier_name
       label: Outgoing Cashier Name
-      hint: null
+      hint: Full name of the cashier completing the shift.
       type: text
       options: []
       required: true
@@ -62,21 +62,21 @@ inputSchema:
     - id: 9
       name: incoming_cashier_section
       label: -- Incoming Cashier Information --
-      hint: null
+      hint: Details of the cashier starting the next shift.
       type: note
       options: []
       required: false
     - id: 10
       name: incoming_cashier_name
       label: Incoming Cashier Name
-      hint: null
+      hint: Full name of the cashier taking over the shift.
       type: text
       options: []
       required: true
     - id: 11
       name: cash_count_section
       label: -- Cash Count Report --
-      hint: null
+      hint: Verify the cash in the drawer matches the register records.
       type: note
       options: []
       required: false
@@ -90,21 +90,21 @@ inputSchema:
     - id: 13
       name: total_sales
       label: Total Sales for Shift
-      hint: null
+      hint: Total sales recorded on the register for this shift.
       type: number
       options: []
       required: true
     - id: 14
       name: returns_refunds
       label: Returns or Refunds
-      hint: null
+      hint: Total value of returns and refunds processed this shift.
       type: number
       options: []
       required: false
     - id: 15
       name: cash_drops
       label: Cash Drops or Deposits
-      hint: null
+      hint: Total cash removed as drops or deposits during the shift.
       type: number
       options: []
       required: false
@@ -118,7 +118,7 @@ inputSchema:
     - id: 17
       name: actual_cash_count_section
       label: -- Actual Cash Count --
-      hint: null
+      hint: Physically count the cash in the drawer at handoff.
       type: note
       options: []
       required: false
@@ -146,14 +146,14 @@ inputSchema:
     - id: 21
       name: register_condition_section
       label: -- Register and Equipment Condition --
-      hint: null
+      hint: Note any problems with the register or equipment.
       type: note
       options: []
       required: false
     - id: 22
       name: register_status
       label: Cash Register Status
-      hint: null
+      hint: Report the working condition of the register.
       type: select_one
       options:
       - Good Working Order
@@ -164,14 +164,14 @@ inputSchema:
     - id: 23
       name: equipment_issues
       label: Any Equipment Issues to Report?
-      hint: null
+      hint: Describe any malfunction or damage in detail.
       type: text
       options: []
       required: false
     - id: 24
       name: general_notes_section
       label: -- General Notes --
-      hint: null
+      hint: Pass on anything the next cashier should know.
       type: note
       options: []
       required: false

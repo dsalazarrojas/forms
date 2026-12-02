@@ -1,27 +1,24 @@
-# driving_license_renewal_verification_form - Help Guide
+# Driving License Renewal Verification Form - Help Guide
 
 ## Purpose
-The driving license renewal verification form is a crucial document used to confirm an individual's driving license status. This form helps authorities and organizations verify the authenticity of a driver's license and gather accurate information about their driving privileges.
+This form is used by drivers to verify their identity and license details when requesting a renewal. It is completed by the license holder and collects identification, license number and dates, and contact information so the issuing authority can confirm eligibility and process the renewal.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the form with accurate and up-to-date information about your driver's license.
-2. Ensure that all fields are correctly filled out, especially the license expiration date and issue date.
-3. Verify your vehicle's make and model if applicable.
-4. Double-check your contact information for accuracy.
+Enter your legal name and license number, select your current license status and the issue and expiration dates as shown on your card, and add your date of birth if requested. Provide your current address and contact details, enter vehicle class if applicable, and confirm the accuracy declaration before submitting.
 
 ## Field-by-Field Explanation
 
-* **Applicant Information (Page 1)** (`applicant_info`, `text`, required/optional): This section asks for personal information about the driver. Please fill out the correct details about yourself, including your name, address, and contact information.
-* **License Status (Page 1)** (`license_status`, `select_one`, required/optional): Choose the correct status of your driving license from the provided options: Active, Expired, or Cancelled.
-* **License Expiration Date (Page 1)** (`license_expiration_date`, `date`, required/optional): Enter the date your driving license is set to expire.
-* **Vehicle Information (Page 2)** (`vehicle_info`, `text`, required/optional): If you drive a vehicle, please provide the make and model of your vehicle.
-* **Vehicle Make (Page 2)** (`vehicle_make`, `text`, required/optional): Enter the make of your vehicle.
-* **Vehicle Model (Page 2)** (`vehicle_model`, `text`, required/optional): Enter the model of your vehicle.
-* **License Number (Page 2)** (`license_number`, `text`, required/optional): Enter your driver's license number.
-* **License Issue Date (Page 3)** (`license_issue_date`, `date`, required/optional): Enter the date your license was issued.
-* **Address (Page 3)** (`address`, `text`, required/optional): Enter your current address.
-* **Email (Page 3)** (`email`, `email`, required/optional): Enter your email address.
-* **Phone (Page 3)** (`phone`, `text`, required/optional): Enter your phone number.
-* **License Status Confirmation (Page 4)** (`license_status_confirmation`, `select_multiple`, required/optional): Confirm your license status by selecting either "I confirm that my license status is as reported above." or "I am unsure about my license status."
+* **Applicant Full Name** (`applicant_name`, text, required): Legal name as on your license.
+* **License Number** (`license_number`, text, required): Number printed on your license.
+* **Current License Status** (`license_status`, select_one, required): Active, Expired, Suspended, or Cancelled.
+* **License Issue Date** (`license_issue_date`, date, optional): Date current license was issued.
+* **License Expiration Date** (`license_expiration_date`, date, required): Expiration date on the card.
+* **Date of Birth** (`date_of_birth`, date, optional): For identity verification.
+* **Current Address** (`address`, text, required): Residential address for renewal mail.
+* **Email Address** (`email`, email, optional): Email for renewal updates.
+* **Phone Number** (`phone`, text, optional): Phone for follow-up.
+* **Vehicle Class** (`vehicle_class`, text, optional): Class or category on your license.
+* **Accuracy Declaration** (`declaration`, select_one, required): Confirm information is true and accurate.
+
+## Before publishing
+This form collects information to support a renewal request; it does not itself renew a license, extend driving privileges, or verify legal status — final eligibility is determined by the issuing motor-vehicle authority under applicable law. Customize field requirements to match your jurisdiction's actual renewal rules and do not request sensitive identifiers beyond what that authority requires (avoid collecting full SSN, photos of the license, or payment data here). Verify that license-status options reflect the statuses your office actually processes, store personal data securely, and direct applicants to the official renewal channel for submission and fees.

@@ -1,182 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: marion_county_school_graduation_parade_registration_form
+    title: Marion County Graduation Parade Registration
     pages:
     - id: 1
-      name: school_name
-      label: School Name
-      hint: null
-      type: text
+      name: introduction
+      label: Parade Registration
+      hint: Use this form to register your school's participation in the Marion County graduation parade. A school administrator fills it out with the group's contact, size, transport, and any special needs so the parade organizers can plan for your unit.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
       name: school_name
       label: School Name
-      hint: null
+      hint: Enter the full name of your school.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: graduation_parade_date
-      label: Graduation Parade Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: graduation_parade_time
-      label: Graduation Parade Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
       name: school_address
       label: School Address
-      hint: null
+      hint: Enter the street address of your school, used for muster and pickup planning.
       type: text
       options: []
+      required: true
+    - id: 4
+      name: school_level
+      label: School Level
+      hint: Choose the level of your school.
+      type: select_one
+      options:
+      - Elementary
+      - Middle school
+      - High school
+      - Other
       required: false
+    - id: 5
+      name: contact_name
+      label: Parade Contact Name
+      hint: Enter the name of the staff member who coordinates your school's parade participation.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: graduation_parade_location
-      label: Graduation Parade Location
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email where parade updates should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 7
-      name: graduation_parade_start_time
-      label: Graduation Parade Start Time
-      hint: null
-      type: time
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number for the contact person on the day of the parade.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: graduation_parade_end_time
-      label: Graduation Parade End Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: participation_type
+      label: Participation Type
+      hint: Choose what your school's unit will be.
+      type: select_one
+      options:
+      - Walking unit
+      - Vehicle float
+      - Marching band
+      - Combined
+      - Other
+      required: true
     - id: 9
-      name: graduation_parade_route
-      label: Graduation Parade Route
-      hint: null
-      type: text
+      name: student_count
+      label: Number of Graduates
+      hint: Enter the number of graduating students taking part.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: graduation_parade_organizer
-      label: Graduation Parade Organizer
-      hint: null
-      type: text
+      name: chaperone_count
+      label: Number of Chaperones
+      hint: Enter how many staff or chaperones will accompany the students.
+      type: number
       options: []
       required: false
     - id: 11
-      name: graduation_parade_organizer_email
-      label: Graduation Parade Organizer Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: bus_transport
+      label: Bus Transport
+      hint: Choose how your group will get to and from the parade.
+      type: select_one
+      options:
+      - Yes - district buses
+      - Yes - contracted buses
+      - No - own transport
+      required: true
     - id: 12
-      name: graduation_parade_organizer_phone
-      label: Graduation Parade Organizer Phone
-      hint: null
-      type: text
+      name: bus_count
+      label: Number of Buses
+      hint: Optional. If your group needs buses, enter how many.
+      type: number
       options: []
       required: false
     - id: 13
-      name: graduation_parade_organizer_name
-      label: Graduation Parade Organizer Name
-      hint: null
-      type: text
-      options: []
+      name: early_release
+      label: Early Release Needed
+      hint: Choose whether the parade requires an early school release for your school.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
       required: false
     - id: 14
-      name: graduation_parade_sponsor
-      label: Graduation Parade Sponsor
-      hint: null
+      name: special_needs
+      label: Accessibility or Special Needs
+      hint: Optional. Note any accessibility or medical needs the parade organizers should plan for, such as wheelchairs or first-aid stops.
       type: text
       options: []
       required: false
     - id: 15
-      name: graduation_parade_sponsor_phone
-      label: Graduation Parade Sponsor Phone
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Optional. Add anything else the organizers should know about your school's participation.
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: graduation_parade_sponsor_name
-      label: Graduation Parade Sponsor Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: graduation_parade_school_class
-      label: Graduation Parade School Class
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: graduation_parade_parent_name
-      label: Graduation Parade Parent Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: graduation_parade_parent_email
-      label: Graduation Parade Parent Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: graduation_parade_parent_phone
-      label: Graduation Parade Parent Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: graduation_parade_parent_name
-      label: Graduation Parade Parent Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: graduation_parade_total_students
-      label: Graduation Parade Total Students
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: graduation_parade_bus_count
-      label: Graduation Parade Bus Count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: graduation_parade_early_release
-      label: Graduation Parade Early Release
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: graduation_parade_comments
-      label: Graduation Parade Comments
-      hint: null
-      type: note
       options: []
       required: false

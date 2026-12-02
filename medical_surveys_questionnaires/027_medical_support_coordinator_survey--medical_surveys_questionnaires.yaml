@@ -4,250 +4,200 @@ inputSchema:
     title: Medical Support Coordinator Survey
     pages:
     - id: 1
-      name: medical_support_coordinator_survey_form
-      label: What was your experience with our Medical Support Team
-      hint: Please provide a detailed response.
+      name: survey_date
+      label: Survey Date
+      hint: The date you completed this survey. Leave blank to use today's date.
+      type: date
+      options: []
+      required: false
+    - id: 2
+      name: first_name
+      label: First Name
+      hint: Optional — only needed if you request a follow-up.
       type: text
       options: []
-      required: true
-    - id: 2
-      name: medical_support_team_member_sensitivity
-      label: How sensitive is your interaction with our Medical Support Team
-      hint: null
-      type: number
-      options: []
-      required: true
+      required: false
     - id: 3
-      name: medical_support_team_member_response_time
-      label: How long did you have to wait for your call to be answered
-      hint: null
-      type: time
+      name: last_name
+      label: Last Name
+      hint: Optional — only needed if you request a follow-up.
+      type: text
       options: []
       required: false
     - id: 4
-      name: call_quality
-      label: How would you rate the quality of our call
-      hint: null
-      type: select_multiple
-      options:
-      - Very poor
-      - Fair
-      - Good
-      - Excellent
-      - Not applicable
-      required: true
-    - id: 5
-      name: medical_support_team_member_knowledge
-      label: How confident are you that our support team had the necessary knowledge
-        to address your question
-      hint: null
-      type: select_one
-      options:
-      - Very confident
-      - Somewhat confident
-      - Neutral
-      - Somewhat unconfident
-      - Not confident at all
-      required: true
-    - id: 6
-      name: communication_effectiveness
-      label: How would you rate the communication effectiveness of our support team
-        member
-      hint: null
-      type: select_multiple
-      options:
-      - Very poor
-      - Fair
-      - Good
-      - Excellent
-      - Not applicable
-      required: true
-    - id: 7
-      name: follow_up_contact
-      label: How quickly would you like to be contacted for follow-up on your issue
-      hint: null
-      type: select_multiple
-      options:
-      - Always
-      - Sometimes
-      - Never
-      - Only if the issue is urgent
-      required: true
-    - id: 8
-      name: medical_support_team_member_care_plan
-      label: How confident are you that we took your medical needs into account
-      hint: null
-      type: select_multiple
-      options:
-      - Very confident
-      - Somewhat confident
-      - Neutral
-      - Somewhat unconfident
-      - Not confident at all
-      required: true
-    - id: 9
-      name: follow_up_call
-      label: Would you like to receive a follow-up call from us
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Not applicable
-      required: true
-    - id: 10
-      name: medical_support_team_member_care_plan
-      label: How likely are you to recommend our services to a friend or family member
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 11
-      name: overall_experience
-      label: What is your overall experience with us
-      hint: null
-      type: select_multiple
-      options:
-      - Very poor
-      - Fair
-      - Good
-      - Excellent
-      - Not applicable
-      required: true
-    - id: 12
-      name: additional_comments
-      label: Do you have any additional comments or feedback
-      hint: null
-      type: note
+      name: email
+      label: Email Address
+      hint: Only needed if you would like a follow-up. It will not be used for anything else.
+      type: email
       options: []
       required: false
-    - id: 13
-      name: patient_satisfaction
-      label: How would you rate your overall satisfaction with our care team
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: contact_details
-      label: How would you like to be contacted
-      hint: null
-      type: select_multiple
+    - id: 5
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How you would prefer to be reached for a follow-up.
+      type: select_one
       options:
       - Email
       - Phone
       - Text message
-      - Not applicable
-      required: true
-    - id: 15
-      name: contact_frequency
-      label: How often would you like to be contacted
-      hint: null
-      type: select_multiple
+      - No preference
+      required: false
+    - id: 6
+      name: interaction_type
+      label: Type of Interaction
+      hint: How did you interact with our support team?
+      type: select_one
       options:
-      - Always
-      - Sometimes
-      - Rarely
-      - Never
-      - Not applicable
-      required: true
-    - id: 16
-      name: medical_support_team_member_sensitivity
-      label: How sensitive is your issue to contact frequency
-      hint: null
-      type: select_multiple
+      - Phone call
+      - Online chat
+      - In-person visit
+      - Email
+      - Other
+      required: false
+    - id: 7
+      name: response_time
+      label: Response Wait Time
+      hint: How long did you wait before a team member responded?
+      type: select_one
       options:
-      - Very sensitive
-      - Somewhat sensitive
-      - Not sensitive at all
+      - Under 5 minutes
+      - 5 to 15 minutes
+      - 15 to 30 minutes
+      - More than 30 minutes
+      - No response yet
       required: true
-    - id: 17
-      name: medical_support_team_member_satisfaction
-      label: How satisfied are you with the support team member
-      hint: null
-      type: select_multiple
+    - id: 8
+      name: interaction_quality
+      label: Interaction Quality
+      hint: How would you rate the quality of the call, chat, or visit?
+      type: select_one
       options:
-      - Very satisfied
-      - Somewhat satisfied
-      - Neutral
-      - Somewhat dissatisfied
-      - Not satisfied at all
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very poor
       required: true
-    - id: 18
-      name: medical_support_team_member_knowledge
-      label: How knowledgeable do you think the support team member was
-      hint: null
-      type: select_multiple
+    - id: 9
+      name: team_knowledge
+      label: Team Member Knowledge
+      hint: How knowledgeable did the support team member seem about your question?
+      type: select_one
       options:
       - Very knowledgeable
       - Somewhat knowledgeable
       - Neutral
-      - Somewhat unconfident
-      - Not confident at all
+      - Somewhat unknowledgeable
+      - Not knowledgeable at all
       required: true
-    - id: 19
-      name: follow_up_call_frequency
-      label: How often would you like to be contacted for follow-up on your issue
-      hint: null
-      type: select_multiple
+    - id: 10
+      name: communication_effectiveness
+      label: Communication Effectiveness
+      hint: How clearly did the team member communicate with you?
+      type: select_one
       options:
-      - Always
-      - Sometimes
-      - Rarely
-      - Never
-      - Not applicable
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very poor
       required: true
-    - id: 20
-      name: medical_support_team_member_satisfaction
-      label: How satisfied are you with your call
-      hint: null
-      type: select_multiple
+    - id: 11
+      name: medical_needs_addressed
+      label: Medical Needs Addressed
+      hint: How well did the team take your medical needs into account?
+      type: select_one
+      options:
+      - Very well
+      - Somewhat well
+      - Neutral
+      - Not very well
+      - Not at all
+      required: true
+    - id: 12
+      name: overall_experience
+      label: Overall Experience
+      hint: How would you describe your overall experience?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very poor
+      required: true
+    - id: 13
+      name: team_satisfaction
+      label: Satisfaction With Support Team Member
+      hint: Overall, how satisfied are you with the support team member you spoke with?
+      type: select_one
       options:
       - Very satisfied
       - Somewhat satisfied
       - Neutral
       - Somewhat dissatisfied
-      - Not satisfied at all
+      - Very dissatisfied
       required: true
-    - id: 21
-      name: follow_up_survey
-      label: Would you like to receive follow-up surveys
-      hint: null
-      type: select_multiple
+    - id: 14
+      name: likelihood_recommend
+      label: Likelihood to Recommend
+      hint: How likely are you to recommend our services to a friend or family member?
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Not applicable
+      - Very likely
+      - Likely
+      - Neutral
+      - Unlikely
+      - Very unlikely
       required: true
-    - id: 22
-      name: follow_up_contact_details
-      label: How would you like to be contacted for follow-up
-      hint: null
-      type: select_multiple
-      options:
-      - Email
-      - Phone
-      - Text message
-      - Not applicable
-      required: true
-    - id: 23
-      name: medical_support_member_response_time
-      label: How long did you have to wait for your call to be answered
-      hint: null
-      type: time
+    - id: 15
+      name: what_went_well
+      label: What Went Well
+      hint: Tell us what worked well in your interaction.
+      type: text
       options: []
       required: false
-    - id: 24
+    - id: 16
+      name: improvements
+      label: What Could Be Improved
+      hint: Suggest anything that would make your next interaction better.
+      type: text
+      options: []
+      required: false
+    - id: 17
       name: additional_comments
-      label: Do you have any additional comments or feedback
-      hint: null
-      type: note
+      label: Additional Comments
+      hint: Anything else you would like to share. Do not include sensitive medical details here.
+      type: text
       options: []
       required: false
-    - id: 25
-      name: overall_satisfaction
-      label: How would you rate your overall satisfaction with our care team
-      hint: null
-      type: number
-      options: []
+    - id: 18
+      name: follow_up_requested
+      label: Follow-Up Requested
+      hint: Would you like a team member to contact you about this survey?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
+    - id: 19
+      name: issue_sensitivity
+      label: Issue Sensitivity
+      hint: Optional — how sensitive is the issue you raised? Your answer stays confidential.
+      type: select_one
+      options:
+      - Very sensitive
+      - Somewhat sensitive
+      - Not sensitive at all
+      - Prefer not to say
+      required: false
+    - id: 20
+      name: follow_up_frequency
+      label: Follow-Up Frequency
+      hint: How often would you like to be contacted about your issue?
+      type: select_one
+      options:
+      - Once
+      - Only if urgent
+      - Not at all
+      required: false

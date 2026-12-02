@@ -1,105 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_vehicle_rental_quote_request
+    title: Corporate Vehicle Rental Quote Request
     pages:
     - id: 1
-      name: rental_date
-      label: Rent From
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the company that will be billed or contracted.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: contact_first_name
+      label: Contact First Name
+      hint: First name of the person requesting the quote.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_last_name
+      label: Contact Last Name
+      hint: Last name of the person requesting the quote.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: contact_email
+      label: Contact Email
+      hint: We will send the quote to this email address.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: contact_phone
+      label: Contact Phone
+      hint: Best number to reach the contact person.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: rental_start_date
+      label: Rental Start Date
+      hint: Date the rental period begins.
       type: date
       options: []
-      required: false
-    - id: 2
+      required: true
+    - id: 7
+      name: rental_end_date
+      label: Rental End Date
+      hint: Date the rental period ends.
+      type: date
+      options: []
+      required: true
+    - id: 8
       name: rental_type
       label: Type of Rental
-      hint: null
+      hint: Choose the rental arrangement you need.
       type: select_one
       options:
-      - One-Way
-      - Return
-      - Both
-      required: false
-    - id: 3
+      - One-way
+      - Round trip
+      - Open-ended
+      required: true
+    - id: 9
       name: vehicle_type
-      label: Vehicle Type
-      hint: null
+      label: Vehicle Types Needed
+      hint: Select the types of vehicles your company needs. Select all that apply.
       type: select_multiple
       options:
       - Car
       - Van
       - Truck
-      required: false
-    - id: 4
-      name: rental_start_date
-      label: Rent To
-      hint: null
-      type: date
+      - SUV
+      required: true
+    - id: 10
+      name: vehicle_quantity
+      label: Number of Vehicles
+      hint: How many vehicles does the quote cover?
+      type: number
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 11
       name: rental_location
-      label: Location
-      hint: null
+      label: Pickup Location
+      hint: Select the pickup location for the vehicles.
       type: select_one
       options:
-      - Location 1
-      - Location 2
-      - Location 3
-      required: false
-    - id: 6
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: company_email
-      label: Company Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Airport location
+      - Downtown location
+      - Delivery to site
+      required: true
     - id: 12
-      name: contact_first_name
-      label: First Name
-      hint: null
+      name: additional_requirements
+      label: Additional Requirements
+      hint: Note any extras such as GPS, child seats, or driver requirements.
       type: text
       options: []
       required: false
     - id: 13
-      name: contact_last_name
-      label: Last Name
-      hint: null
-      type: text
+      name: comments
+      label: Comments
+      hint: Any other details that should be included in the quote.
+      type: note
       options: []
       required: false

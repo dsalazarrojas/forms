@@ -4,101 +4,87 @@ inputSchema:
     title: Festival Partner Appreciation Night RSVP Form
     pages:
     - id: 1
-      name: festival_partner_appreciation_night_rsvp_form
+      name: partner_name
       label: Festival Partner Name
-      hint: null
+      hint: The name of your organization or company, as it is known to the festival.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: A contact email where the festival can send confirmation and event updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: partner_since
-      label: Since
-      hint: null
+      label: Partner Since
+      hint: The year or season your organization became a festival partner.
       type: text
       options: []
       required: false
     - id: 4
       name: role
       label: Role
-      hint: null
+      hint: How your organization takes part in the festival.
       type: select_one
       options:
-      - artist
-      - performer
-      - vendor
+      - Artist
+      - Performer
+      - Vendor
       required: false
     - id: 5
       name: attending_with
       label: Attending With
-      hint: null
+      hint: Select who from your organization will be coming with you.
       type: select_multiple
       options:
-      - Self
-      - Others
-      - Group
+      - Spouse or partner
+      - Family
+      - Colleagues or team
       required: false
     - id: 6
       name: contact_number
       label: Contact Number
-      hint: null
+      hint: A phone number in case the organizers need to reach you on the night.
       type: text
       options: []
       required: false
     - id: 7
       name: rsvp
-      label: RSVP
-      hint: Yes/No
+      label: Will You Attend?
+      hint: Let the organizers know whether you can make it.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 8
       name: number_of_attendees
       label: Number of Attendees
-      hint: null
+      hint: How many people from your organization will attend, so seating and food can be planned.
       type: number
       options: []
       required: false
     - id: 9
       name: comment
-      label: Comment
-      hint: null
-      type: note
+      label: Comments or Special Requests
+      hint: Dietary needs, seating preferences, or anything else the organizers should know.
+      type: text
       options: []
       required: false
     - id: 10
       name: date
-      label: Date
-      hint: null
+      label: Date Attending
+      hint: The night of the appreciation event you plan to attend.
       type: date
       options: []
       required: false
     - id: 11
       name: time
-      label: Time
-      hint: null
+      label: Expected Arrival Time
+      hint: The time you expect to arrive, so seating can be planned in advance.
       type: time
-      options: []
-      required: false
-    - id: 12
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
       options: []
       required: false

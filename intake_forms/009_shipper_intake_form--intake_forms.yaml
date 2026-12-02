@@ -4,188 +4,138 @@ inputSchema:
     title: Shipper Intake Form
     pages:
     - id: 1
-      name: pickup_details
-      label: pickup_details
-      hint: null
-      type: note
+      name: company_name
+      label: Company Name
+      hint: The company sending the shipment, as it should appear on your records.
+      type: text
       options: []
       required: true
     - id: 2
-      name: delivery_details
-      label: delivery_details
-      hint: null
+      name: contact_name
+      label: Contact Person
+      hint: Name of the person who coordinates shipments for this company.
       type: text
       options: []
       required: true
     - id: 3
-      name: shipper_type
-      label: shipper_type
-      hint: null
-      type: select_one
-      options:
-      - Shipper 1
-      - Shipper 2
-      - Shipper 3
-      required: false
+      name: contact_email
+      label: Contact Email
+      hint: A working email where this person can be reached about shipments.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: shipper_status
-      label: shipper_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number where this person can be reached during business hours.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: shipper_notes
-      label: shipper_notes
-      hint: null
+      name: pickup_address
+      label: Pickup Address
+      hint: Street address where the goods will be picked up.
       type: text
       options: []
       required: true
     - id: 6
-      name: shipper_email
-      label: shipper_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 7
-      name: shipper_phone
-      label: shipper_phone
-      hint: null
+      name: pickup_city
+      label: Pickup City
+      hint: The city for the pickup address.
       type: text
       options: []
       required: true
+    - id: 7
+      name: pickup_state
+      label: Pickup State or Province
+      hint: The state or province for the pickup address, if applicable.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: shipper_address
-      label: shipper_address
-      hint: null
+      name: pickup_zip
+      label: Pickup ZIP or Postal Code
+      hint: The postal code for the pickup address. Letters are fine for non-US addresses.
       type: text
       options: []
       required: false
     - id: 9
-      name: shipper_city
-      label: shipper_city
-      hint: null
+      name: delivery_address
+      label: Delivery Address
+      hint: Street address where the goods should be delivered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: shipper_state
-      label: shipper_state
-      hint: null
+      name: delivery_city
+      label: Delivery City
+      hint: The city for the delivery address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: shipper_zip
-      label: shipper_zip
-      hint: null
-      type: number
+      name: delivery_state
+      label: Delivery State or Province
+      hint: The state or province for the delivery address, if applicable.
+      type: text
       options: []
       required: false
     - id: 12
-      name: shipper_country
-      label: shipper_country
-      hint: null
+      name: delivery_zip
+      label: Delivery ZIP or Postal Code
+      hint: The postal code for the delivery address.
       type: text
       options: []
       required: false
     - id: 13
-      name: assigned_user
-      label: assigned_user
-      hint: null
+      name: shipment_type
+      label: Shipment Type
+      hint: The type of transport this company will typically use.
+      type: select_one
+      options:
+      - Full Truckload
+      - Less-Than-Truckload
+      - Parcel Delivery
+      - Air Freight
+      - Ocean Freight
+      - Rail
+      - Other
+      required: true
+    - id: 14
+      name: commodity
+      label: Commodity Description
+      hint: What is being shipped, in plain terms. For example, "ceramic tiles on pallets."
       type: text
       options: []
-      required: false
-    - id: 14
-      name: assigned_date
-      label: assigned_date
-      hint: null
+      required: true
+    - id: 15
+      name: preferred_pickup_date
+      label: Preferred Pickup Date
+      hint: The date you would like the first pickup to happen, if it is already scheduled.
       type: date
       options: []
       required: false
-    - id: 15
-      name: shipper_comments
-      label: shipper_comments
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 16
-      name: shipper_signature
-      label: shipper_signature
-      hint: null
+      name: declared_value
+      label: Declared Value
+      hint: Optional. Approximate value of a typical shipment in USD, if you want it recorded on the intake.
       type: text
       options: []
       required: false
     - id: 17
-      name: shipper_company
-      label: shipper_company
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: hazmat
+      label: Hazardous Materials
+      hint: Does this company's freight contain hazardous materials as defined by transport regulations?
+      type: select_one
+      options:
+      - 'No'
+      - 'Yes'
+      - Not Sure
+      required: true
     - id: 18
-      name: shipper_title
-      label: shipper_title
-      hint: null
+      name: special_instructions
+      label: Special Instructions
+      hint: Anything pickup and delivery drivers should know, such as liftgate needs, dock hours, or access codes.
       type: text
-      options: []
-      required: false
-    - id: 19
-      name: shipper_notes
-      label: shipper_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: shipper_image
-      label: shipper_image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: report_type
-      label: report_type
-      hint: null
-      type: select_one
-      options:
-      - Report 1
-      - Report 2
-      - Report 3
-      required: false
-    - id: 22
-      name: shipper_type
-      label: shipper_type
-      hint: null
-      type: select_one
-      options:
-      - Report 1
-      - Report 2
-      - Report 3
-      required: false
-    - id: 23
-      name: shipper_report
-      label: shipper_report
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: shipper_report_date
-      label: shipper_report_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: shipper_report_time
-      label: shipper_report_time
-      hint: null
-      type: time
       options: []
       required: false

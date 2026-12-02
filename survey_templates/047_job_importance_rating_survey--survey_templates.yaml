@@ -1,202 +1,164 @@
 inputSchema:
   type: object
   properties:
-    title: job_importance_rating_survey
+    title: Job Importance Rating Survey
     pages:
     - id: 1
-      name: job_importance_question
-      label: What is the most important question
-      hint: null
+      name: department
+      label: Which department do you work in?
+      hint: Optional. Choose the department that best matches your team.
       type: select_one
       options:
-      - Very Important
-      - Not Important
+      - Accounting
+      - Engineering
+      - Human Resources
+      - Marketing
+      - Operations
+      - Sales
+      - Other
       required: false
     - id: 2
-      name: job_satisfaction_survey
-      label: job_satisfaction_survey
-      hint: null
-      type: select_multiple
+      name: tenure
+      label: How long have you worked at the organization?
+      hint: Optional. Choose how long you have been with the organization.
+      type: select_one
       options:
-      - Satisfied
-      - Dissatisfied
+      - Less than 1 year
+      - 1 to 3 years
+      - 4 to 6 years
+      - 7 to 10 years
+      - More than 10 years
       required: false
     - id: 3
-      name: job_importance_rating
-      label: job_importance_rating
-      hint: null
+      name: compensation_importance
+      label: How important is compensation and benefits to you in a job?
+      hint: Rate how much this factor matters to you.
       type: select_one
       options:
-      - Very Important
-      - Not Important
-      required: false
+      - Not important
+      - Slightly important
+      - Neutral
+      - Important
+      - Very important
+      required: true
     - id: 4
-      name: job_performance_rating
-      label: job_performance_rating
-      hint: null
-      type: select_multiple
+      name: work_life_balance_importance
+      label: How important is work-life balance to you in a job?
+      hint: Rate how much this factor matters to you.
+      type: select_one
       options:
-      - Good
-      - Fair
-      required: false
+      - Not important
+      - Slightly important
+      - Neutral
+      - Important
+      - Very important
+      required: true
     - id: 5
-      name: job_importance_comment
-      label: job_importance_comment
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: career_growth_importance
+      label: How important is career growth to you in a job?
+      hint: Rate how much this factor matters to you.
+      type: select_one
+      options:
+      - Not important
+      - Slightly important
+      - Neutral
+      - Important
+      - Very important
+      required: true
     - id: 6
-      name: job_satisfaction_comment
-      label: job_satisfaction_comment
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: job_security_importance
+      label: How important is job security to you in a job?
+      hint: Rate how much this factor matters to you.
+      type: select_one
+      options:
+      - Not important
+      - Slightly important
+      - Neutral
+      - Important
+      - Very important
+      required: true
     - id: 7
-      name: job_importance_frequency
-      label: job_importance_frequency
-      hint: null
+      name: workplace_culture_importance
+      label: How important is workplace culture to you in a job?
+      hint: Rate how much this factor matters to you.
       type: select_one
       options:
-      - Very Important
-      - Not Important
-      required: false
+      - Not important
+      - Slightly important
+      - Neutral
+      - Important
+      - Very important
+      required: true
     - id: 8
-      name: job_satisfaction_frequency
-      label: job_satisfaction_frequency
-      hint: null
+      name: recognition_importance
+      label: How important are recognition and feedback to you in a job?
+      hint: Rate how much this factor matters to you.
       type: select_one
       options:
-      - Satisfied
-      - Dissatisfied
-      required: false
+      - Not important
+      - Slightly important
+      - Neutral
+      - Important
+      - Very important
+      required: true
     - id: 9
-      name: job_importance_rating_scale
-      label: job_importance_rating_scale
-      hint: null
+      name: manager_relationship_importance
+      label: How important is your relationship with your manager to you in a job?
+      hint: Rate how much this factor matters to you.
       type: select_one
       options:
-      - Very Important
-      - Not Important
-      required: false
+      - Not important
+      - Slightly important
+      - Neutral
+      - Important
+      - Very important
+      required: true
     - id: 10
-      name: job_satisfaction_rating_scale
-      label: job_satisfaction_rating_scale
-      hint: null
+      name: workload_importance
+      label: How important is a manageable workload to you in a job?
+      hint: Rate how much this factor matters to you.
       type: select_one
       options:
-      - Satisfied
-      - Dissatisfied
-      required: false
+      - Not important
+      - Slightly important
+      - Neutral
+      - Important
+      - Very important
+      required: true
     - id: 11
-      name: job_importance_comments
-      label: job_importance_comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: most_important_factor
+      label: Which of these factors matters most to you?
+      hint: Choose the single factor you would prioritize above the others.
+      type: select_one
+      options:
+      - Compensation and benefits
+      - Work-life balance
+      - Career growth
+      - Job security
+      - Workplace culture
+      - Recognition and feedback
+      - Relationship with manager
+      - Manageable workload
+      required: true
     - id: 12
-      name: job_satisfaction_comments
-      label: job_satisfaction_comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: least_important_factor
+      label: Which of these factors matters least to you?
+      hint: Choose the single factor you would be most willing to give up.
+      type: select_one
+      options:
+      - Compensation and benefits
+      - Work-life balance
+      - Career growth
+      - Job security
+      - Workplace culture
+      - Recognition and feedback
+      - Relationship with manager
+      - Manageable workload
+      required: true
     - id: 13
-      name: job_importance_other
-      label: job_importance_other
-      hint: null
+      name: comments
+      label: Anything else about what matters to you in a job?
+      hint: Optional. Add any factor not listed here or explain your answers.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: job_satisfaction_other
-      label: job_satisfaction_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: job_importance_frequency_other
-      label: job_importance_frequency_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: job_satisfaction_frequency_other
-      label: job_satisfaction_frequency_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: job_importance_other_details
-      label: job_importance_other_details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: job_satisfaction_other_details
-      label: job_satisfaction_other_details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: job_importance_other_comments
-      label: job_importance_other_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: job_satisfaction_other_comments
-      label: job_satisfaction_other_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: job_importance_other_frequency
-      label: job_importance_other_frequency
-      hint: null
-      type: select_one
-      options:
-      - Very Important
-      - Not Important
-      required: false
-    - id: 22
-      name: job_satisfaction_other_frequency
-      label: job_satisfaction_other_frequency
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
-    - id: 23
-      name: job_importance_other_comments
-      label: job_importance_other_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: job_satisfaction_other_comments
-      label: job_satisfaction_other_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: job_importance_other_rating_scale
-      label: job_importance_other_rating_scale
-      hint: null
-      type: select_one
-      options:
-      - Very Important
-      - Not Important
       required: false

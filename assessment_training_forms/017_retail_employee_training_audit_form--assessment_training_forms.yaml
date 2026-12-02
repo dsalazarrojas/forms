@@ -1,186 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: retail_employee_training_audit_form
+    title: Retail Employee Training Audit Form
     pages:
     - id: 1
-      name: retail_manager_id
-      label: retail_manager
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter the full name of the retail employee being audited
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: training_date
-      label: training_date
-      hint: null
-      type: date
+      name: employee_id
+      label: Employee ID
+      hint: Enter the employee's ID or badge number, or write N/A if not assigned
+      type: text
       options: []
       required: false
     - id: 3
-      name: trainer_name
-      label: trainer_name
-      hint: null
+      name: store_location
+      label: Store Location
+      hint: Enter the store name or address where the training took place
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
+      name: training_date
+      label: Training Date
+      hint: Select the date the training was delivered
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: trainer_name
+      label: Trainer Name
+      hint: Enter the name of the person who delivered the training
+      type: text
+      options: []
+      required: true
+    - id: 6
       name: training_type
-      label: training_type
-      hint: null
+      label: Training Type
+      hint: Select the type of training that was audited
       type: select_one
       options:
-      - Retail Management
-      - Product Knowledge
-      - Technical Skills
-      required: false
-    - id: 5
-      name: training_outcome
-      label: training_outcome
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Needs Improvement
-      - Unsatisfactory
-      required: false
-    - id: 6
-      name: location_id
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Product knowledge
+      - Customer service
+      - Point of sale and operations
+      - Health, safety, and loss prevention
+      required: true
     - id: 7
+      name: training_outcome
+      label: Training Outcome
+      hint: Select the overall outcome observed during the audit
+      type: select_one
+      options:
+      - Satisfactory - meets expectations
+      - Needs improvement - follow-up required
+      - Unsatisfactory - retraining required
+      required: true
+    - id: 8
       name: evaluation_date
-      label: evaluation_date
-      hint: null
+      label: Evaluation Date
+      hint: Select the date this audit evaluation is being recorded
       type: date
       options: []
       required: false
-    - id: 8
+    - id: 9
       name: evaluation_score
-      label: evaluation_score
-      hint: null
+      label: Evaluation Score
+      hint: Enter the audit score from 0 to 100, if a numeric score is used
       type: number
       options: []
       required: false
-    - id: 9
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 10
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: audit_findings
+      label: Audit Findings
+      hint: Summarize what was observed, including strengths and gaps against the training standard
+      type: text
       options: []
       required: false
     - id: 11
-      name: phone
-      label: phone
-      hint: null
+      name: corrective_actions
+      label: Corrective Actions Required
+      hint: List any follow-up coaching, retraining, or resources needed, or write None
       type: text
       options: []
       required: false
     - id: 12
-      name: category
-      label: category
-      hint: null
+      name: auditor_name
+      label: Auditor Name
+      hint: Enter the name of the person completing this audit
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: assigned_user
-      label: assigned_user
-      hint: null
-      type: text
+      name: auditor_email
+      label: Auditor Email
+      hint: Enter the auditor's email for follow-up questions about this audit
+      type: email
       options: []
       required: false
     - id: 14
-      name: assigned_group
-      label: assigned_group
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: form_id
-      label: form_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: created_time
-      label: created_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: created_date
-      label: created_date
-      hint: null
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Select the date for the follow-up check, if one is required
       type: date
-      options: []
-      required: false
-    - id: 19
-      name: modified_date
-      label: modified_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: modified_time
-      label: modified_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: deleted_date
-      label: deleted_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: deleted_time
-      label: deleted_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: created_by
-      label: created_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: updated_by
-      label: updated_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: deleted_by
-      label: deleted_by
-      hint: null
-      type: text
       options: []
       required: false

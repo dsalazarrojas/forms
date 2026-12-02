@@ -12,40 +12,33 @@
 inputSchema:
   type: object
   properties:
-    title: kitchen_quality_control_form
+    title: Kitchen Quality Control Form
     pages:
     - id: 1
-      name: kitchen_quality_control_form_page_1
-      label: kitchen_quality_control_form_page_1_label
-      hint: null
-      type: text
+      name: date_of_visit
+      label: Date of Visit
+      hint: Enter the date the kitchen inspection was performed.
+      type: date
       options: []
       required: true
     - id: 2
-      name: date_of_visit
-      label: date_of_visit
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
       name: restaurant_name
-      label: restaurant_name
-      hint: null
+      label: Restaurant Name
+      hint: Enter the name of the restaurant or kitchen being inspected.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: kitchen_manager_name
+      label: Kitchen Manager Name
+      hint: Enter the name of the kitchen manager or responsible staff member on site.
       type: text
       options: []
       required: true
     - id: 4
-      name: kitchen_manager_name
-      label: kitchen_manager_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: food_standard_measured
-      label: food_standard_measured
-      hint: null
+      name: food_standard_rating
+      label: Overall Food Standard Rating
+      hint: Select the rating that best reflects the overall food handling standard observed.
       type: select_one
       options:
       - Excellent
@@ -53,172 +46,125 @@ inputSchema:
       - Fair
       - Poor
       required: true
-    - id: 6
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: kitchen_area_inspected
-      label: kitchen_area_inspected
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: issues_found
-      label: issues_found
-      hint: null
-      type: select_multiple
+    - id: 5
+      name: staff_training
+      label: Staff have completed food safety training.
+      hint: Answer Yes if staff show evidence of current food safety training.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      - Not Applicable
+      required: true
+    - id: 6
+      name: food_temperature
+      label: Food is stored and served at proper temperatures.
+      hint: Answer Yes if hot and cold foods are held at safe temperatures.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 7
+      name: refrigerated_storage
+      label: Refrigerated storage is clean and running at the correct temperature.
+      hint: Answer Yes if refrigerators and freezers are clean and within safe temperature ranges.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: food_labeling
+      label: Food items are labeled and date-stamped.
+      hint: Answer Yes if stored food is labeled with contents and dates.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
-      name: action_taken
-      label: action_taken
-      hint: null
-      type: text
-      options: []
+      name: hand_washing
+      label: Staff follow proper hand-washing practices.
+      hint: Answer Yes if staff are observed washing hands correctly and washing stations are stocked.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
-      name: follow_up_action
-      label: follow_up_action
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: cleanliness
+      label: Kitchen surfaces and equipment are clean and sanitized.
+      hint: Answer Yes if work surfaces, equipment, and utensils are visibly clean.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: next_visit
-      label: next_visit
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: pest_control
+      label: Pest control measures are in place.
+      hint: Answer Yes if there are no signs of pests and pest control measures are active.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 12
-      name: kitchen_staff_training
-      label: kitchen_staff_training
-      hint: null
-      type: select_multiple
+      name: waste_disposal
+      label: Waste is disposed of properly.
+      hint: Answer Yes if waste bins are managed, covered, and emptied regularly.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 13
-      name: food_handling_safety_certification
-      label: food_handling_safety_certification
-      hint: null
-      type: select_multiple
+      name: food_handling
+      label: Safe food handling practices are followed.
+      hint: Answer Yes if practices prevent cross-contamination between raw and ready-to-eat foods.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 14
-      name: food_temperature_check
-      label: food_temperature_check
-      hint: null
+      name: issues_found
+      label: Which issues were found during the inspection?
+      hint: Select all issues that apply from the checklist above.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Food temperature issues
+      - Food labeling issues
+      - Cleanliness issues
+      - Staff training gaps
+      - Pest control issues
+      - Waste management issues
       required: true
     - id: 15
-      name: refrigerated_storage
-      label: refrigerated_storage
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: action_taken
+      label: Action Taken
+      hint: Describe the immediate action taken to correct any issues found.
+      type: text
+      options: []
       required: true
     - id: 16
-      name: food_labels_and_date_stamps
-      label: food_labels_and_date_stamps
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: follow_up_action
+      label: Follow-Up Action
+      hint: Optional - describe any follow-up action planned after the inspection.
+      type: text
+      options: []
       required: false
     - id: 17
-      name: food_handling_safety_practices
-      label: food_handling_safety_practices
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: next_visit_date
+      label: Next Visit Date
+      hint: Optional - enter the date of the next scheduled inspection.
+      type: date
+      options: []
+      required: false
     - id: 18
-      name: pest_control_measures
-      label: pest_control_measures
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: waste_disposal
-      label: waste_disposal
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 20
-      name: cleanliness_standards
-      label: cleanliness_standards
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 21
-      name: proper_hand_washing
-      label: proper_hand_washing
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: food_storage
-      label: food_storage
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: food_temperature_checklist
-      label: food_temperature_checklist
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: kitchen_hygiene
-      label: kitchen_hygiene
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: follow_up_action
-      label: follow_up_action
-      hint: null
+      name: comments
+      label: Comments
+      hint: Optional - add any other observations from the inspection.
       type: text
       options: []
       required: false

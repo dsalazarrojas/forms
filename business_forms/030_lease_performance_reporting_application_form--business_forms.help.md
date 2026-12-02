@@ -1,73 +1,36 @@
-# lease-performance-reporting-application-form - Help Guide
+# Lease Performance Reporting Form - Help Guide
 ## Purpose
-This form is designed to gather information about lease performance data for landlords or property managers to analyze and make informed decisions about tenant relationships, property management, and potential lease renewals.
+The Lease Performance Reporting Form lets a landlord or property manager report on how an individual lease is performing for a given period. Staff use it to record the lease type, term, and status, rate performance, and note rent payment status and the outlook on renewal. The collected data supports internal analysis of tenant relationships, property management, and renewal decisions.
+
 ## How To Complete This Form
-1. Select the lease performance response:
-   - If yes, proceed to the next fields.
-   - If no, skip to the next step.
-2. Select the reporting period:
-   - Choose one of the 12 months or seasons.
-3. Enter the reporting date (start and end):
-   - Fill in the start and end dates for the reporting period.
-4. Select the lease type:
-   - Choose between residential, commercial, or industrial.
-5. Select the lease term:
-   - Choose the lease term from 6-12 months, 1-2 years, 2-5 years, or 5+ years.
-6. Select the lease status:
-   - Choose between active, inactive, or terminated.
-7. Enter the lease performance score:
-   - Input a numerical value to represent the lease's performance level.
-8. Enter any additional comments about the lease performance:
-   - Provide any notes or observations about the lease's performance.
-9. (Optional) Select the reporting period for the next section:
-   - Choose one of the 12 months or seasons.
-10. (Optional) Enter the reporting date for the next section:
-    - Fill in the start and end dates for the next reporting period.
-11. (Optional) Select the lease type for the next section:
-    - Choose between residential, commercial, or industrial.
-12. (Optional) Select the lease term for the next section:
-    - Choose the lease term from 6-12 months, 1-2 years, 2-5 years, or 5+ years.
-13. (Optional) Select the lease status for the next section:
-    - Choose between active, inactive, or terminated.
-14. Enter any comments or observations about the lease performance for the next section:
-    - Provide any additional notes or comments about the lease's performance.
-14. Submit the form.
+1. Enter the reporting company and your name and email.
+2. Select the month and year the report covers, and enter the start and end dates of the reporting period.
+3. Select the lease type, lease term, and current lease status.
+4. Rate the lease's performance from 1 to 10 and add any performance notes.
+5. Optionally record the rent payment status and your outlook on renewal.
 
 ## Field-by-Field Explanation
-
-* **lease-performance** (Select Multiple, required): 
-    - This field helps to identify if the lease is performing well or poorly.
-* **reporting-period** (Select One, required): 
-    - This field helps determine when the lease performance data is being reported. Please select one of the 12 months or seasons.
-* **lease-type** (Select One, required): 
-    - This field helps identify the type of lease (residential, commercial, or industrial).
-* **lease-term** (Select One, required): 
-    - This field helps determine the length of time of the lease (6-12 months, 1-2 years, 2-5 years, or 5+ years).
-* **lease-status** (Select One, required): 
-    - This field helps determine the status of the lease (active, inactive, or terminated).
-* **lease-performance-score** (Number, required): 
-    - This field is used to input the lease's performance level.
-* **lease-performance-comment** (Text, required): 
-    - Provide any comments or observations about the lease's performance.
-* **reporting-date-start** and **reporting-date-end** (Date, required): 
-    - Fill in the start and end dates for the reporting period.
-* **lease-performance-reporting-period-2** (Select One, optional): 
-    - This field is used for the next reporting period's data.
-* **lease-type-2** (Select One, optional): 
-    - This field is used to select the lease type for the next section.
-* **lease-term-2** (Select One, optional): 
-    - This field is used to select the lease term for the next section.
-* **lease-status-2** (Select One, optional): 
-    - This field is used to select the lease status for the next section.
-* **lease-performance-score-2** (Number, optional): 
-    - This field is used to input the lease's performance level for the next section.
-* **lease-performance-comment-2** (Text, optional): 
-    - This field is used for additional comments or observations about the lease's performance for the next section.
-* **reporting-date-start** and **reporting-date-end** (Date, optional): 
-    - This field is used for the start and end dates of the next reporting period.
+* **Reporting Company** (`company_name`, text, required): Enter the landlord or property management company name.
+* **Reporter Name** (`reporter_name`, text, required): Your name, so the report can be traced to its author.
+* **Reporter Email** (`reporter_email`, email, required): Where we can contact you about this report.
+* **Reporting Month** (`reporting_month`, select, required): Select the month this report covers.
+* **Reporting Year** (`reporting_year`, number, required): Enter the four-digit year this report covers, for example 2026.
+* **Reporting Period Start** (`reporting_period_start`, date, required): Enter the first day of the reporting period.
+* **Reporting Period End** (`reporting_period_end`, date, required): Enter the last day of the reporting period.
+* **Lease Type** (`lease_type`, select, required): Select whether the lease is Residential, Commercial, or Industrial.
+* **Lease Term** (`lease_term`, select, required): Select the length of the lease term, for example 1-2 years.
+* **Lease Status** (`lease_status`, select, required): Select the current status - Active, Inactive, or Terminated.
+* **Lease Performance Score** (`performance_score`, number, required): Rate the lease's performance on a scale of 1 to 10, where 10 is excellent.
+* **Performance Notes** (`performance_comment`, text, optional): Add comments or observations about the lease's performance.
+* **Rent Payment Status** (`rent_payment_status`, select, optional): Select whether rent is currently On time, Partial, or Delinquent.
+* **Renewal Consideration** (`renewal_consideration`, select, optional): Select your outlook - Likely to renew, Undecided, or Likely not to renew.
+* **Additional Notes** (`notes`, text, optional): Anything else relevant to this report.
 
 ## Tips
-* Ensure that you have filled in all required fields before submitting the form.
-* If a field is not applicable or not relevant to your situation, you can leave it blank.
-* Double-check your entries for accuracy before submitting the form.
-* If you are unsure about any field or have questions, please contact the form's administrator or support team.
+* Agree on the 1 to 10 scoring scale with your team before reporting, so scores are consistent.
+* Report on a regular schedule, such as monthly or quarterly, so trends are visible over time.
+* Be accurate with rent payment status - it directly affects renewal and management decisions.
+* Keep performance notes factual and specific rather than vague.
+
+## Before publishing
+Before you publish this form, agree internally on what the performance score means and publish that definition to the people who will fill it in. This form is for internal lease analysis and is not a legal document, so it does not replace rent ledgers, lease agreements, or regulatory reports - keep those records separate. If the report includes financial or tenant data, restrict access to the responses and comply with your data protection obligations. If you report on multiple leases, consider whether you need one form per lease or a different setup, and make that clear to your team.

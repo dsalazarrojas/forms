@@ -1,47 +1,32 @@
-<Thinking>
-We need to create a help guide for a form called "hospital_administrator_recommendation_form". This form is likely used to collect information about hospital administrators and their experiences, skills, and job details. The form is divided into multiple pages, and each page contains various fields such as text boxes, select boxes, and checkboxes. We need to ensure that the form is filled out correctly to provide accurate information for administrative purposes.
+# Hospital Administrator Candidate Recommendation - Help Guide
 
-The form is likely used to collect data for internal use, so we should check that the information provided is up-to-date and accurate. We should also double-check that the form is not duplicated in the system.
-
-Before starting this form, the user should ensure that they have access to the required fields, and the correct information. They should also check that they have the necessary permissions to fill out the form.
-
-The form is likely to be filled out by hospital administrators or their representatives.
-
-</Thinking>
-# hospital_administrator_recommendation_form - Help Guide
 ## Purpose
-This form is used to collect information about hospital administrators and their experiences, skills, and job details for administrative purposes.
+This form collects structured recommendations for candidates being considered for hospital administrator roles. It is used by supervisors, peers, and hiring committees to evaluate a candidate's experience, leadership strengths, and suitability for administrative responsibility.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Ensure that you have access to the required fields and information.
-2. Double-check that you have the necessary permissions to fill out the form.
-3. Review each field carefully to ensure that you provide accurate and up-to-date information.
+1. Enter your own name and contact information as the recommender.
+2. Provide the candidate's full name, current title, department, and facility.
+3. Describe your relationship to the candidate and how long you have known them.
+4. Select an overall recommendation strength and explain the candidate's leadership strengths in detail.
+5. Note any development areas and add optional supporting comments before submitting.
 
 ## Field-by-Field Explanation
-* **candidate_information** (`candidate_information`, text, optional): Enter the name of the candidate or individual being recommended.
-* **name** (`name`, text, optional): Enter the full name of the candidate or individual being recommended.
-* **email** (`email`, email, optional): Enter the email address of the candidate or individual being recommended.
-* **phone** (`phone`, text, optional): Enter the phone number of the candidate or individual being recommended.
-* **job_title** (`job_title`, text, optional): Enter the job title of the candidate or individual being recommended.
-* **reporting_manager** (`reporting_manager`, select_one, optional): Select the reporting manager of the candidate or individual being recommended.
-* **reporting_director** (`reporting_director`, select_multiple, optional): Select the reporting directors of the candidate or individual being recommended.
-* **reporting_executive** (`reporting_executive`, select_multiple, optional): Select the reporting executives of the candidate or individual being recommended.
-* **years_of_service** (`years_of_service`, number, optional): Enter the number of years of service of the candidate or individual being recommended.
-* **date_joined** (`date_joined`, date, optional): Enter the date the candidate or individual joined the hospital.
-* **current_job_title** (`current_job_title`, text, optional): Enter the current job title of the candidate or individual being recommended.
-* **reporting_supervisor** (`reporting_supervisor`, select_one, optional): Select the reporting supervisor of the candidate or individual being recommended.
-* **reporting_committee** (`reporting_committee`, select_multiple, optional): Select the reporting committee of the candidate or individual being recommended.
-* **years_of_service_2** (`years_of_service_2`, number, optional): Enter the number of years of service of the candidate or individual being recommended (second page).
-* **date_joined_2** (`date_joined_2`, date, optional): Enter the date the candidate or individual joined the hospital (second page).
-* **department** (`department`, text, optional): Enter the department of the candidate or individual being recommended.
-* **job_description** (`job_description`, text, optional): Enter a brief description of the job or position of the candidate or individual being recommended.
-* **job_status** (`job_status`, select_one, optional): Select the status of the candidate or individual being recommended (Active or Retired).
-* **job_status_2** (`job_status_2`, select_one, optional): Select the status of the second job or position of the candidate or individual being recommended (Active or Retired).
-* **work_location** (`work_location`, text, optional): Enter the work location of the candidate or individual being recommended.
-* **job_category** (`job_category`, select_one, optional): Select the category of the job or position of the candidate or individual being recommended (Manager, Supervisor, Coordinator, Specialist, Technician, Clerk).
-* **job_category_2** (`job_category_2`, select_multiple, optional): Select the category of the second job or position of the candidate or individual being recommended (Manager, Supervisor, Coordinator, Specialist, Technician, Clerk).
-* **shift_worked** (`shift_worked`, select_multiple, optional): Select the shifts worked by the candidate or individual being recommended (1st shift, 2nd shift, 3rd shift).
-* **shift_worked_2** (`shift_worked_2`, select_multiple, optional): Select the shifts worked by the candidate or individual being recommended (second page).
-* **signature** (`signature`, note, optional): This field is for administrative use only and should not be filled out by the user.
+* **Recommender Full Name** (`recommender_name`, text, required): Your legal name as the person endorsing the candidate.
+* **Recommender Email Address** (`recommender_email`, email, required): Work email for verification or follow-up.
+* **Recommender Phone Number** (`recommender_phone`, text, optional): Best phone to reach you.
+* **Candidate Full Name** (`candidate_name`, text, required): Candidate's legal name.
+* **Candidate Current Title and Department** (`candidate_current_title`, text, required): Title, department, and hospital or facility.
+* **Candidate Email Address** (`candidate_email`, email, optional): Candidate contact if known.
+* **Relationship to Candidate** (`relationship_to_candidate`, text, required): E.g., direct supervisor, peer, or collaborator — explain context.
+* **Years Known** (`years_known`, number, optional): Number of years known professionally.
+* **Recommendation Strength** (`recommendation_strength`, select_one, required): Overall endorsement level.
+* **Leadership and Administrative Strengths** (`leadership_strengths`, text, required): Specific examples of operational, financial, or people leadership.
+* **Areas for Development** (`areas_for_development`, text, optional): Constructive growth areas; enter None if none.
+* **Additional Supporting Comments** (`additional_comments`, text, optional): Any other relevant context.
+
+## Before publishing
+This form gathers opinions and does not certify clinical competence, licensure, or regulatory compliance. Route recommendations through HR and verify credentials, references, and background checks separately per your institutional policy. Ensure privacy — limit access to the hiring committee and define retention. Replace placeholder routing with your real reviewer list before going live.
+
+## Tips
+* Be specific with examples rather than general praise.
+* Keep recommendation language factual and observable.

@@ -1,63 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: informed_consent_phone_text_and_video_form_ilp
+    title: Phone Text And Video Contact Informed Consent Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it should appear on our records.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
       required: true
     - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: Enter the mobile number you can be reached at for calls or text messages.
       type: text
       options: []
       required: true
     - id: 4
       name: email
       label: Email
-      hint: null
+      hint: Enter the email address used for video call invitations and confirmations.
       type: email
       options: []
       required: true
     - id: 5
       name: informed_consent_date
-      label: Date of Video Conference
-      hint: null
+      label: Appointment Date
+      hint: Enter the date of your next scheduled call or video appointment.
       type: date
       options: []
       required: true
     - id: 6
       name: informed_consent_time
-      label: Time of Video Conference
-      hint: null
+      label: Appointment Time
+      hint: Enter the time of that appointment, including your time zone if it differs from ours.
       type: time
       options: []
       required: true
     - id: 7
       name: video_conference_details
-      label: Video Conference Details
-      hint: null
+      label: Contact Preferences And Notes
+      hint: Tell us the best times to reach you, languages you prefer, or any limits on when we may call or text.
       type: text
       options: []
       required: false
     - id: 8
       name: consent
-      label: I Consent
-      hint: null
+      label: Informed Consent Acknowledgment
+      hint: Select "I agree" to confirm you understand which channels you have approved and that you can withdraw permission at any time.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - I agree
+      - I do not agree
+      required: true
+    - id: 9
+      name: preferred_channels
+      label: Approved Contact Channels
+      hint: Select every method you approve. We will only use the ones you tick.
+      type: select_multiple
+      options:
+      - Phone call
+      - Text message
+      - Video call
       required: true

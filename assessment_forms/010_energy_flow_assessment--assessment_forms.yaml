@@ -1,160 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: energy_flow_assessment
+    title: Energy Flow Assessment
     pages:
     - id: 1
-      name: energy_flow_assessment_1
-      label: energy_flow_assessment_1
-      hint: null
-      type: number
+      name: facility_name
+      label: Facility Name
+      hint: Name of the building or site being assessed.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: energy_flow_assessment_2
-      label: flow_sources_1
-      hint: null
+      name: facility_type
+      label: Facility Type
+      hint: Select the type that best describes this facility.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Office Building
+      - Manufacturing Plant
+      - Warehouse or Distribution Center
+      - School or Campus
+      - Healthcare Facility
+      - Other
+      required: true
     - id: 3
-      name: energy_flow_assessment_3
-      label: facility_type_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: energy_flow_assessment_4
-      label: energy_sources_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: energy_flow_assessment_5
-      label: energy_flow_1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: energy_flow_assessment_6
-      label: energy_flow_2
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Name of the person conducting the assessment.
       type: text
+      options: []
+      required: true
+    - id: 4
+      name: assessment_date
+      label: Assessment Date
+      hint: Date the energy flow data was collected or reviewed.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: energy_sources
+      label: Energy Sources in Use
+      hint: Select all energy sources currently supplying this facility.
+      type: select_multiple
+      options:
+      - Grid Electricity
+      - Natural Gas
+      - On-Site Solar
+      - Wind
+      - Diesel or Fuel Oil
+      - District Heating or Cooling
+      - Other
+      required: true
+    - id: 6
+      name: monthly_consumption
+      label: Average Monthly Consumption
+      hint: Approximate total energy use per month in kilowatt-hours (kWh).
+      type: number
       options: []
       required: false
     - id: 7
-      name: energy_flow_assessment_7
-      label: energy_flow_3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: energy_flow_assessment_8
-      label: notes_1
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: energy_flow_assessment_9
-      label: energy_flow_4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: energy_flow_assessment_10
-      label: energy_flow_5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: energy_flow_assessment_11
-      label: energy_flow_6
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: energy_flow_assessment_12
-      label: energy_flow_7
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: energy_flow_assessment_13
-      label: energy_flow_8
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: energy_flow_assessment_14
-      label: energy_flow_9
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: energy_flow_assessment_15
-      label: energy_flow_10
-      hint: null
+      name: peak_demand
+      label: Peak Demand
+      hint: Highest recorded power demand in kilowatts (kW), if known.
       type: number
       options: []
       required: false
-    - id: 16
-      name: energy_flow_assessment_16
-      label: energy_flow_11
-      hint: null
-      type: select_one
+    - id: 8
+      name: primary_energy_use
+      label: Primary Energy Uses
+      hint: Select the main ways energy is used in this facility.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Heating
+      - Cooling and Ventilation
+      - Lighting
+      - Process Equipment or Machinery
+      - IT and Office Equipment
+      - Hot Water
       required: false
-    - id: 17
-      name: energy_flow_assessment_17
-      label: energy_flow_12
-      hint: null
+    - id: 9
+      name: flow_measurement_method
+      label: How Was Energy Flow Measured
+      hint: e.g., utility bills, sub-meters, energy management system, estimates.
       type: text
       options: []
       required: false
-    - id: 18
-      name: energy_flow_assessment_18
-      label: goals_1
-      hint: null
+    - id: 10
+      name: known_losses
+      label: Known Energy Losses or Inefficiencies
+      hint: Describe any known losses, e.g., poor insulation, idle equipment, leaks.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: efficiency_rating
+      label: Overall Energy Efficiency Rating
+      hint: Your judgment of current efficiency for this facility.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very Efficient
+      - Moderately Efficient
+      - Somewhat Inefficient
+      - Very Inefficient
+      - Unknown
       required: false
-    - id: 19
-      name: energy_flow_assessment_19
-      label: goals_2
-      hint: null
+    - id: 12
+      name: improvement_goals
+      label: Improvement Goals
+      hint: Select the goals for energy flow improvement at this facility.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Reduce Total Consumption
+      - Shift to Renewable Sources
+      - Improve Equipment Efficiency
+      - Reduce Peak Demand
+      - Improve Monitoring or Metering
+      - Other
+      required: false
+    - id: 13
+      name: planned_actions
+      label: Planned Actions
+      hint: Briefly describe the next steps or actions planned, if any.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other observations about energy flow at this facility.
+      type: text
+      options: []
       required: false

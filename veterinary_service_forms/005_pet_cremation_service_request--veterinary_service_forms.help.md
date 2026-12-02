@@ -1,44 +1,36 @@
 # Pet Cremation Service Request - Help Guide
 ## Purpose
-This form is used to request cremation services for a deceased pet. It will guide you through the necessary steps to provide the required information and help ensure that the cremation process goes smoothly.
+This form lets a pet owner request cremation services for a pet that has passed away. It collects the pet's details, the disposition preference, and the owner's contact information so the service can be arranged with care. Complete it at your own pace, and contact the service directly if you have questions about pricing or timing.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide the name of the pet.
-2. Enter the pet's breed.
-3. Enter the age of the pet.
-4. Select the cremation date.
-5. Choose the burial location.
-6. Select the cremation service provider.
-7. Enter any additional cremation preferences.
-8. Enter any other cremation preferences or services required.
-9. Enter your contact information as the pet owner.
-10. Confirm the cremation service request.
+1. Enter your pet's name, breed, and age.
+2. Select the preferred date (and time, if offered) for the service.
+3. Choose the disposition preference for your pet's remains.
+4. Select a service package if you have one in mind, or choose "Help Me Choose".
+5. Enter the facility name if you have a specific crematorium in mind.
+6. Note where you plan to scatter ashes or place a memorial, if you know yet.
+7. Enter your name, email, phone, and relationship to the pet.
+8. Confirm the authorization statements, add any special requests, and submit.
 
 ## Field-by-Field Explanation
+* **Pet's Name** (`pet_cremation_service_request_form`, text, required): Enter your pet's name.
+* **Breed** (`pet_breed`, text, optional): Enter your pet's breed, if known.
+* **Pet's Age** (`pet_age`, text, optional): Enter your pet's age in years, if known.
+* **Preferred Date** (`cremation_date`, date, required): Select the preferred date for the service.
+* **Preferred Time** (`cremation_service_time`, time, optional): Select a preferred time, if the service offers time slots.
+* **Disposition Preference** (`cremation_preferences`, select_one, required): Choose how you want your pet's remains handled.
+* **Service Package** (`cremation_service`, select_one, optional): Select a service package, or "Help Me Choose".
+* **Crematorium** (`cremation_service_provider`, text, optional): Name the facility handling the cremation, if you have a preference.
+* **Memorial or Scattering Location** (`burial_location`, text, optional): Tell us where you plan to scatter ashes or place a memorial.
+* **Your Name** (`pet_owner_contact_name`, text, required): Enter your full name.
+* **Email Address** (`pet_owner_contact_email`, email, required): Enter the best email for confirmation and follow-up.
+* **Phone Number** (`pet_owner_phone`, text, required): Enter a phone number where you can be reached.
+* **Your Relationship to the Pet** (`pet_owner_relationship`, text, optional): For example, pet owner, or a relative arranging the service.
+* **Authorization** (`authorization_confirmation`, select_multiple, required): Confirm you have authority to make this request and understand fees are confirmed separately.
+* **Special Requests** (`special_requests`, text, optional): Note things like keeping a hair sample or arranging a specific urn.
 
-* **Pet Name**: This is the name of the pet that requires cremation services.
-* **Pet Breed**: Enter the breed of the pet to help the cremation service provider understand the pet's identity.
-* **Pet Age**: Enter the age of the pet to help the cremation service provider understand the pet's size and weight.
-* **Cremation Date**: Select the date for the cremation service.
-* **Burial Location**: Enter the location where the cremation service will take place.
-* **Authorization Confirmation**: Confirm if the pet owner is authorized to request cremation services on behalf of the pet's owner.
-* **Cremation Preferences**: Select the type of cremation service desired (Cremation, Burial, or Resomation).
-* **Cremation Service Provider**: Select the cremation service provider of choice.
-* **Cremation Preferences Other**: Enter any additional cremation preferences that are not listed.
-* **Cremation Preferences Other Comments**: Enter any comments related to the additional cremation preferences.
-* **Cremation Service**: Select the type of service required (Service 1, Service 2, Service 3, Service 4).
-* **Cremation Service Other**: Enter any other cremation services required.
-* **Cremation Service Other Comments**: Enter any comments related to the other cremation services required.
-* **Pet Owner Contact Name**: Enter your name as the pet owner.
-* **Pet Owner Contact Email**: Enter your email address as the pet owner.
-* **Pet Owner Phone**: Enter your phone number as the pet owner.
-* **Pet Owner Relationship**: Enter your relationship with the pet.
-* **Cremation Service Confirmation**: Confirm that you have requested cremation services for the pet.
-* **Cremation Service Confirmation Comments**: Enter any comments related to the cremation service confirmation.
-* **Cremation Service Date**: Select the date for the cremation service.
-* **Cremation Service Time**: Select the time for the cremation service.
-* **Cremation Service Other**: Enter any other cremation services required.
-* **Cremation Service Other Comments**: Enter any comments related to the other cremation services required.
-* **Cremation Service Other Other Comments**: Enter any other comments related to the other cremation services required.
+## Before Publishing
+- This form deals with the loss of a pet, so keep the language calm and respectful and let people know they will receive a direct confirmation before anything is scheduled.
+- Do not imply licensing, certification, or regulatory approval that the service does not hold; verify with the operating facility that it complies with local laws governing the disposal of animal remains before going live.
+- Pricing and service packages are confirmed separately, so avoid printing fees on the form unless you are prepared to keep them current.
+- Review the disposition options (cremation types, burial) against what this service actually provides, and remove any that are not offered.

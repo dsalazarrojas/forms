@@ -6,56 +6,56 @@ inputSchema:
     - id: 1
       name: non_profit_organization_feedback_survey_form
       label: Nonprofit Organization Feedback Survey Form
-      hint: null
+      hint: Share your feedback about the services you receive to help the organization keep improving.
       type: note
       options: []
       required: false
     - id: 2
       name: name
       label: Name
-      hint: null
+      hint: Your name — leave blank to keep the response anonymous.
       type: text
       options: []
       required: false
     - id: 3
       name: email
       label: Email
-      hint: null
-      type: text
+      hint: An email address so we can follow up with you (optional).
+      type: email
       options: []
       required: false
     - id: 4
       name: feedback
       label: Feedback
-      hint: What are some areas we can improve?
+      hint: Tell us what worked well and what areas we can improve. Required.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: rating
       label: Rating (1-5)
-      hint: How would you rate our services?
+      hint: How would you rate our services, from 1 (poor) to 5 (excellent)? Required.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: non_profit_organization_feedback_survey_form_submitter_name
       label: Submitted By
-      hint: null
+      hint: Name of the person entering the response if completing it on behalf of someone else (optional).
       type: text
       options: []
       required: false
     - id: 7
       name: submitted_at
       label: Date
-      hint: null
+      hint: Date the feedback was submitted (auto-filled where available).
       type: date
       options: []
       required: false
     - id: 8
       name: non_profit_organization_feedback_survey_form_submit
       label: Submit
-      hint: null
+      hint: Select Submit to send your feedback, or Cancel to close the form.
       type: select_one
       options:
       - Submit

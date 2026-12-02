@@ -1,48 +1,34 @@
-# Hospitality Dining Experience Assessment - Help Guide
+# Hospitality Dining Experience Assessment — Help Guide
+
 ## Purpose
-This form is designed to help us assess your overall dining experience at our establishment. Your feedback will help us improve our services and provide a better experience for our customers.
+This form collects guest feedback on the dining experience at a restaurant or hospitality establishment. Restaurant managers use it to track satisfaction across food quality, service, cleanliness, and value for money, and to spot repeat issues or standout staff members. It gathers numeric ratings, open-ended comments, visit details, and an optional contact email for follow-up. Responses are intended to guide service improvements rather than serve as a formal complaint channel.
 
 ## How To Complete This Form
-Please answer the questions honestly, and try to provide as much detail as possible. You can select only one option for multiple-choice questions, unless otherwise specified. If you have any issues or questions, don't hesitate to contact us.
+Rate each numbered question on a scale of 1 (poor) to 5 (excellent) unless the field gives you specific choices. For multiple-choice questions, choose the single option that best matches your experience. Fill in the text boxes in your own words — specific examples are far more useful than general statements. Fields marked optional can be left blank if they do not apply.
 
 ## Field-by-Field Explanation
 
-* **Overall Satisfaction (1)**: Please rate your overall satisfaction with our service, from 1 to 5.
-* **Quality Of Service (2)**: Please describe your experience of our service quality.
-* **Food Quality (3)**: Please rate the quality of the food you had during your visit, from 1 to 5.
-* **Ambiance (4)**: Please select if our ambiance was Good, Fair, or Bad.
-* **Recommend to a Friend (5)**: Please select if you would recommend our establishment to a friend.
-* **Feedback (6)**: Please provide any additional feedback you have about your visit.
-* **Contact Info (7)**: Please enter your email address so we can contact you for further discussion.
-* **Phone Number (8)**: Please enter your phone number so we can contact you for further discussion.
-* **Visit Date (9)**: Please select the date you visited our establishment.
-* **Visit Time (10)**: Please select the time you visited our establishment.
-* **Helpfulness Of Staff (11)**: Please rate how helpful our staff was during your visit, from 1 to 5.
-* **Cleanliness (12)**: Please rate the cleanliness of our establishment, from 1 to 5.
-* **Food Cost (13)**: Please rate the value for money of the food, from 1 to 5.
-* **Service Cost (14)**: Please rate the value for money of the service, from 1 to 5.
-* **Overall Cost (15)**: Please rate the overall value for money of your visit, from 1 to 5.
-* **Value For Money (16)**: Please rate if you felt that the value for money of our food and service was good, fair, or bad.
-* **Will Recommend (17)**: Please select if you will recommend our establishment to a friend.
-* **Will Return (18)**: Please select if you will return to our establishment.
-* **Will Return Again (19)**: Please select if you will return to our establishment again.
-* **Visit Frequency (20)**: Please select how frequently you visit our establishment.
-* **Friendliness Of Staff (21)**: Please rate how friendly our staff was during your visit, from 1 to 5.
-* **Parking Quality (22)**: Please select if our parking quality was Good, Fair, or Bad.
-* **Will Spend Money (23)**: Please select if you will spend money at our establishment.
-* **Visit Reason (24)**: Please select the reason for your visit.
-* **Recommend Staff (25)**: Please select if you will recommend our staff to a friend.
-* **Visit Frequency Again (26)**: Please select how frequently you will visit our establishment again.
-* **Visit Duration (27)**: Please select how long your visit was.
-* **Staff Hired (28)**: Please select if our staff was helpful in hiring you.
-* **Staff Hire Duration (29)**: Please select the duration of our staff hire.
-* **Staff Hire Frequency (30)**: Please select how frequently our staff is hired.
-* **Food Quality Score (31)**: Please rate the quality of the food, from 1 to 5.
-* **Staff Quality Score (32)**: Please rate the quality of our staff, from 1 to 5.
-* **Value Score (33)**: Please rate the overall value of your visit, from 1 to 5.
-* **Cleanliness Score (34)**: Please rate the cleanliness of our establishment, from 1 to 5.
-* **Overall Score (35)**: Please rate your overall experience, from 1 to 5.
-* **Food Cost Score (36)**: Please rate the cost of the food, from 1 to 5.
-* **Service Cost Score (37)**: Please rate the cost of the service, from 1 to 5.
-* **Overall Cost Score (38)**: Please rate the overall cost of your visit, from 1 to 5.
-* **Will Use Again (39)**: Please rate if you will use our establishment again, from 1 to 5.
+* **Overall Satisfaction (1)**: Your overall impression of the whole visit, from 1 (poor) to 5 (excellent).
+* **Service Quality (2)**: In your own words, what went well and what could be improved about the service you received.
+* **Food Quality (3)**: Rate the quality and taste of your meal, from 1 (poor) to 5 (excellent).
+* **Ambiance Rating (4)**: How would you describe the atmosphere, lighting, music, and overall setting?
+* **Would You Recommend Us? (5)**: Choose Yes or No based on whether you would recommend this restaurant to family or friends.
+* **Staff Helpfulness (6)**: Rate how helpful and attentive the staff were, from 1 (poor) to 5 (excellent).
+* **Cleanliness (7)**: Rate the overall cleanliness of the dining area and restrooms, from 1 (poor) to 5 (excellent).
+* **Value For Money (8)**: Rate how fair you found the prices relative to the food and service, from 1 (poor) to 5 (excellent).
+* **Reason For Visit (9)**: Select the meal that best matches why you visited.
+* **How Often Do You Visit? (10)**: Select how frequently you dine with us.
+* **Visit Date (11)**: The date you visited.
+* **Visit Time (12)**: The time of your visit, if you remember it.
+* **Parking Quality (13)**: Rate the parking experience near or at our location; choose Not Applicable if you did not drive.
+* **Additional Feedback (14)**: Anything else you would like us to know, such as a favorite dish or a suggestion.
+* **Contact Information (15)**: Optional. Your email address if you would like us to follow up about your feedback.
+
+## Before Publishing
+Before you make this form live, review the following:
+
+- **Keep the rating scale consistent.** Every numbered question should use the same 1 to 5 scale described in its hint so responses are comparable when you review them.
+- **Decide on contact information.** The email field is optional by design — only collect it if you genuinely plan to follow up, and let respondents know what it will be used for.
+- **Privacy obligations.** If your restaurant operates under local privacy rules (such as GDPR or CCPA), confirm that collecting email addresses is covered by your existing privacy notice, and avoid asking for any sensitive personal data you do not need.
+- **Do not frame it as a complaint channel.** This survey is for service improvement; direct customers with serious complaints or safety concerns to your direct resolution process instead.
+- **Check your data before promoting the form.** After the first few real submissions, confirm that ratings and free-text answers are being captured correctly before you share the link widely.

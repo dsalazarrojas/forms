@@ -1,35 +1,26 @@
-# monitoring_responsibility_and_area_form - Help Guide
+# Monitoring Responsibility and Area Assignment - Help Guide
 ## Purpose
-The "monitoring_responsibility_and_area_form" is used to track and monitor responsibilities and areas within an organization. It captures various details about monitoring responsibilities, including zones, start and end dates, responsibility name, and type, as well as the assigned user's name, email, and phone number.
+This form assigns responsibility for monitoring a specific area, zone, or function and records who is accountable, for how long, and how often monitoring should occur. It is used by supervisors, operations managers, and coordinators to create a clear record of coverage and handover. Each submission defines one assignment so responsibilities and gaps are visible in one place.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Fill in the "Monitoring Zone Id" field with the ID of the monitoring zone you are tracking.
-2. Enter the "Monitoring Responsibility" text in the space provided.
-3. Choose a start date for the monitoring responsibility from the date picker.
-4. Choose an end date for the monitoring responsibility from the date picker.
-5. Select the type of monitoring responsibility from the options provided (Zone, Region, Department).
-6. Select the monitoring frequency from the options provided (Daily, Weekly, Monthly).
-7. Select the monitoring status from the options provided (In Progress, Complete, Not Started).
-8. Enter any additional notes about the monitoring responsibility in the "Monitoring Responsibility Notes" field.
-9. Select the assigned user(s) from the options provided.
-10. Enter the assigned user's email address in the "Assigned User Email" field.
-11. Enter the assigned user's phone number in the "Assigned User Phone" field.
+Give the assignment a clear title and identify the area being monitored, then name the person responsible and their contact details. Set the start and end dates, choose the monitoring frequency and current status, and add any notes about scope or reporting.
 
 ## Field-by-Field Explanation
+* **Assignment Title** (Text, required): Short title for the assignment.
+* **Monitoring Area** (Text, required): Area, zone, or location being monitored.
+* **Responsibility Type** (Select One, required): Type of monitoring responsibility.
+* **Assigned Person** (Text, required): Name of the person accountable for this area.
+* **Assigned Person Email** (Email, optional): Email for the assignee.
+* **Assigned Person Phone** (Text, optional): Phone for the assignee.
+* **Start Date** (Date, required): When responsibility begins.
+* **End Date** (Date, optional): When responsibility ends; leave blank if ongoing.
+* **Monitoring Frequency** (Select One, required): How often monitoring should occur.
+* **Monitoring Status** (Select One, optional): Current state of the assignment.
+* **Additional Notes** (Note, optional): Scope, handover, or reporting details.
 
-* **Monitoring Zone Id**: Enter the ID of the monitoring zone being tracked.
-* **Monitoring Responsibility**: Enter the name of the monitoring responsibility.
-* **Start Date**: Choose a start date for the monitoring responsibility.
-* **End Date**: Choose an end date for the monitoring responsibility.
-* **Monitoring Responsibility Name**: Enter the name of the monitoring responsibility.
-* **Monitoring Responsibility Area**: Enter the area of the monitoring responsibility.
-* **Monitoring Responsibility Type**: Select the type of monitoring responsibility (Zone, Region, Department).
-* **Monitoring Frequency**: Select the frequency of monitoring (Daily, Weekly, Monthly).
-* **Monitoring Status**: Select the status of the monitoring responsibility (In Progress, Complete, Not Started).
-* **Monitoring Responsibility Notes**: Enter any additional notes about the monitoring responsibility.
-* **Assigned User**: Select the assigned user(s) to the monitoring responsibility.
-* **Assigned User Email**: Enter the assigned user's email address.
-* **Assigned User Phone**: Enter the assigned user's phone number.
+## Tips
+* Use a consistent naming pattern for areas and titles so assignments can be sorted and searched reliably.
+* Set an end date for temporary coverage and update the status when responsibility is handed over to avoid gaps.
+
+## Before Publishing
+Align responsibility types, frequency options, and status values with how your team actually schedules and reports monitoring work, and connect submissions to wherever assignments are tracked so owners see their tasks. Make clear who can reassign coverage and how handover is confirmed. Handle assignee contact details as personal data and limit access to those who need it.

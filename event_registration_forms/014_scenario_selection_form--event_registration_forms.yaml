@@ -1,188 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: scenario_selection_form
+    title: Emergency Preparedness Exercise Scenario Selection Form
     pages:
     - id: 1
-      name: user_input_1
-      label: first_name
-      hint: null
-      type: text
+      name: about_the_exercise
+      label: About This Exercise
+      hint: A half-day community drill where small groups walk through realistic emergency situations - deciding, communicating, and problem-solving together. You will be placed in one scenario group based on your choices below. Fields marked Required must be completed before you submit.
+      type: note
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: last_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Used on your participant badge and group roster.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: last_name
+      label: Last Name
+      hint: Matches you against the sign-in sheet on exercise day.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: Your scenario assignment, arrival instructions, and any schedule changes are sent here.
       type: email
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 5
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number (optional)
+      hint: Only used on exercise day if a start time or room changes.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: select_one_1
-      label: select_one
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
       required: false
     - id: 6
-      name: select_multiple_1
-      label: select_multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
+      name: neighborhood_or_group
+      label: Neighborhood, Workplace, or Group (optional)
+      hint: Which community are you signing up with? Facilitators use this to mix or keep groups together.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: first_choice
+      label: First Choice Scenario
+      hint: Which situation do you most want to work through?
+      type: select_one
+      options:
+      - House fire evacuation
+      - Flash flood response
+      - Earthquake damage check
+      - Winter storm sheltering
+      - Extended power outage
+      required: true
     - id: 8
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: second_choice
+      label: Second Choice Scenario
+      hint: Groups fill quickly - give us a backup so we can place everyone well.
+      type: select_one
+      options:
+      - House fire evacuation
+      - Flash flood response
+      - Earthquake damage check
+      - Winter storm sheltering
+      - Extended power outage
+      - Any scenario is fine
+      required: true
     - id: 9
-      name: note
-      label: note
-      hint: null
-      type: text
-      options: []
+      name: role_preference
+      label: Preferred Role in Your Group
+      hint: Every scenario needs each role; pick what sounds most useful or comfortable.
+      type: select_one
+      options:
+      - Decision-maker
+      - Responder
+      - Timekeeper or note-taker
+      - Observer
+      - No preference
       required: false
     - id: 10
-      name: event_id
-      label: event_id
-      hint: null
-      type: number
-      options: []
+      name: prior_experience
+      label: Prior Drill Experience
+      hint: Helps facilitators balance each group between newcomers and veterans.
+      type: select_one
+      options:
+      - This is my first drill
+      - 1-2 drills before
+      - Regular participant
       required: false
     - id: 11
-      name: scenario
-      label: select_one_scenarios
-      hint: null
-      type: select_one
-      options:
-      - scenerio1
-      - scenerio2
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Mobility, hearing, visual, or other accommodations we should have ready.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: assigned_user
-      label: assigned_user
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 14
-      name: user_input_2
-      label: user_input_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: note_1
-      label: note_1
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: note_2
-      label: note_2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: phone_1
-      label: phone_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: phone_2
-      label: phone_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: email_1
-      label: email_1
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: email_2
-      label: email_2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: time_1
-      label: time_1
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: time_2
-      label: time_2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: event_id_1
-      label: event_id_1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: event_id_2
-      label: event_id_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: user_input_3
-      label: user_input_3
-      hint: null
+      name: questions
+      label: Questions for the Organizers
+      hint: About venues, timing, bringing family members, or anything else.
       type: text
       options: []
       required: false

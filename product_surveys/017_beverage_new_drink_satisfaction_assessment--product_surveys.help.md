@@ -1,60 +1,48 @@
 # Beverage New Drink Satisfaction Assessment - Help Guide
 ## Purpose
-This form is designed to gather feedback on a new drink, including demographics, taste, and purchase intentions. The feedback will help manufacturers and producers understand consumer preferences and satisfaction levels with their products.
+The Beverage New Drink Satisfaction Assessment collects structured feedback on a new beverage that's being tested or launched. It's filled out by people who have just tasted the drink, usually at a tasting event, focus group, or product test, and covers their impressions of appearance, aroma, taste, and how the drink compares to familiar products. The results help product teams understand what consumers like, what they'd change, and whether they'd buy or recommend the drink.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your name and email address in the "Your Name" and "Email Address" fields.
-2. Select your age group from the "Age Group" dropdown menu.
-3. Enter the location where you tasted the drink in the "Where Are You Tasting This Beverage" field.
-4. Provide the date of your drink tasting experience in the "Date of Tasting" field.
-5. Enter the name of the drink you're providing feedback on in the "Beverage Name" field.
-6. Choose the category of the drink from the "Beverage Category" dropdown menu.
-7. Describe the color of the drink in the "Color of Beverage" field.
-8. Answer the questions about your first impression of the drink's appearance.
-9. Describe the drink's aroma in the "What Did the Drink Smell Like" field.
-10. Answer the questions about the appeal of the drink's smell.
-11. Rate your overall taste impression of the drink and describe its flavor profile in the "Overall Taste Impression" and "Describe the Flavor Profile" fields.
-12. Answer the questions about the drink's sweetness, tartness, and aftertaste quality.
-13. Choose whether the flavor is authentic or not.
-14. If you've tried similar products, enter them in the "What Existing Products is This Similar To" field.
-15. Rate how the new drink compares to similar products in the "Compared to Similar Products" field.
-16. If you have any suggestions for improvement, type them in the "What Could Be Improved About This Drink" field.
-17. Rate your willingness to repurchase the drink and whether you'd recommend it to friends.
-18. If you could pay a fair price for the drink, enter your answer in the "What Would Be a Fair Price for This Drink" field.
-19. Provide any other comments or feedback in the "Any Other Comments or Feedback" field.
+Start by telling us about yourself, then name the drink you're evaluating and what kind it is. Work through the sections in order: first impression (appearance and aroma), taste assessment (flavor, sweetness, tartness, aftertaste, authenticity), and comparison to similar products. Finish by rating your purchase and recommendation intentions and adding any suggestions. Answer every rating question even if you only tried one sip, and use the text boxes to describe the flavor, aroma, and what stands out. Required fields are marked in the form; optional fields can be left blank if they don't apply.
 
 ## Field-by-Field Explanation
-* **Your Name** (`respondent_name`, text, required): Enter your full name.
-* **Email Address** (`respondent_email`, email, required): Enter your email address for follow-up communication.
-* **Age Group** (`age_group`, select_one, required): Select your age group from 18-25, 26-35, 36-45, 46-55, 56-65, or 65+.
-* **Where Are You Tasting This Beverage** (`tasting_location`, text, optional): Enter the location where you tasted the drink.
-* **Date of Tasting** (`tasting_date`, date, required): Enter the date when you tried this drink.
-* **Beverage Name** (`drink_name`, text, required): Enter the name of the drink.
-* **Beverage Category** (`drink_category`, select_one, required): Select the category of the drink: Soft drink, Energy drink, Juice or smoothie, Sports drink, Coffee beverage, Tea beverage, Flavored water, or Other.
-* **Color of Beverage** (`drink_color`, text, optional): Describe the color of the drink.
-* **Was the Appearance Appealing** (`appearance_appeal`, select_one, required): Rate the drink's appearance as Very appealing, Appealing, Neutral, Not very appealing, or Not appealing.
-* **What Did the Drink Smell Like** (`aroma`, text, optional): Describe the aroma of the drink.
-* **Was the Smell Appealing** (`aroma_satisfaction`, select_one, required): Rate the drink's smell as Very appealing, Appealing, Neutral, Not appealing, or Not appealing at all.
-* **Overall Taste Impression** (`overall_taste`, select_one, required): Rate the drink's taste as Excellent, Good, Okay, Not good, or Poor.
-* **Describe the Flavor Profile** (`flavor_profile`, text, required): Describe the flavor profile of the drink.
-* **Sweetness Level** (`sweetness`, select_one, required): Rate the drink's sweetness level as Much too sweet, Too sweet, Just right, Not sweet enough, or Not sweet at all.
-* **Is There an Appropriate Level of Tartness** (`tartness`, select_one, required): Rate the drink's tartness level as Much too tart, Too tart, Just right, Not tart enough, or Not tart.
-* **Aftertaste Quality** (`aftertaste_quality`, select_one, required): Rate the drink's aftertaste quality as Pleasant aftertaste, Neutral aftertaste, Unpleasant aftertaste, or No aftertaste.
-* **How Authentic is the Flavor** (`flavor_authenticity`, select_one, required): Rate the drink's flavor as Very authentic, Mostly authentic, Somewhat authentic, Not authentic, or Completely artificial.
-* **What Existing Products is This Similar To** (`similar_products`, text, optional): Enter any similar products or brands you've tried.
-* **Compared to Similar Products** (`vs_competitors`, select_one, required): Rate the new drink as Much better, Better, About the same, Worse, or Much worse.
-* **What Makes This Drink Unique or Special** (`unique_aspect`, text, optional): Describe what makes this drink unique or special.
-* **Would You Buy This Drink Again** (`repurchase_likelihood`, select_one, required): Rate your willingness to repurchase the drink as Definitely would buy, Probably would buy, Might buy, Probably would not buy, or Would not buy.
-* **Would You Recommend This to Friends** (`recommend_likelihood`, select_one, required): Rate your willingness to recommend the drink to friends as Definitely would recommend, Probably would recommend, Might recommend, Probably would not recommend, or Would not recommend.
-* **What Would Be a Fair Price for This Drink** (`price_acceptable`, text, optional): Enter your perceived fair price for the drink.
-* **What Could Be Improved About This Drink** (`improvements`, text, optional): Suggest any improvements.
-* **When Would You Most Likely Buy This Drink** (`purchase_occasion`, text, optional): Describe when you would most likely buy the drink (e.g., morning, afternoon, workout).
-* **Any Other Comments or Feedback** (`additional_comments`, text, optional): Provide any other feedback about the drink.
+
+* **Your Name**: Your first and last name, so we can follow up if we have questions about your answers. (required)
+* **Email Address**: Your email address, used only for follow-up about your feedback. (required)
+* **Age Group**: Select the range that includes your age. This helps us understand how the drink lands across different audiences. (required)
+* **Where Are You Tasting This Beverage**: The location or event where you tasted the drink. (optional)
+* **Date of Tasting**: The date you tried the drink. (required)
+* **Beverage Name**: The name of the new drink you're evaluating. (required)
+* **Beverage Category**: Select what kind of drink it is, such as soft drink, energy drink, or coffee beverage. (required)
+* **Color of Beverage**: Describe the color of the drink. (optional)
+* **Was the Appearance Appealing**: Rate how the drink looked, from very appealing to not appealing. (required)
+* **What Did the Drink Smell Like**: Describe the aroma of the drink. (optional)
+* **Was the Smell Appealing**: Rate how the drink smelled. (required)
+* **Overall Taste Impression**: Rate the overall taste, from excellent to poor. (required)
+* **Describe the Flavor Profile**: Describe the flavor, such as sweet, sour, fruity, or bitter. (required)
+* **Sweetness Level**: Rate the sweetness, from much too sweet to not sweet at all. (required)
+* **Is There an Appropriate Level of Tartness**: Rate the tart or sour level. (required)
+* **Aftertaste Quality**: Describe the aftertaste, such as pleasant, neutral, unpleasant, or none. (required)
+* **How Authentic is the Flavor**: Rate whether the flavor tastes real or artificial. (required)
+* **What Existing Products is This Similar To**: List similar products or brands the drink reminds you of. (optional)
+* **Compared to Similar Products**: Rate how the new drink compares to those products. (required)
+* **What Makes This Drink Unique or Special**: Describe anything that stands out about it. (optional)
+* **Would You Buy This Drink Again**: Rate your likelihood to repurchase it. (required)
+* **Would You Recommend This to Friends**: Rate your likelihood to recommend it. (required)
+* **What Would Be a Fair Price for This Drink**: Enter a price you'd consider fair for it. (optional)
+* **What Could Be Improved About This Drink**: Suggest any improvements you'd make. (optional)
+* **When Would You Most Likely Buy This**: Describe when you'd buy it, such as morning, after a workout, or socially. (optional)
+* **Any Other Comments or Feedback**: Add anything else you'd like to share. (optional)
+
+## Before publishing
+* Collect only the personal data you actually need — name and email should be optional to fill for anyone who wants to give anonymous feedback, unless a follow-up is essential to the research.
+* Age group and tasting location are demographic context; keep them optional where possible and combine or report them only in aggregate so individual respondents aren't identifiable from a single response.
+* Survey responses are research data, not a guarantee of market success or product safety — don't present ratings as evidence that a drink is healthier, safer, or validated.
+* Publish a short privacy note before the form explaining what the feedback is used for and who to contact to have a response removed.
+* If you plan to use quotes from feedback in marketing, get separate consent to quote respondents rather than assuming the form grants permission.
 
 ## Tips
-* Please answer questions as honestly and accurately as possible.
-* Take as much time as you need to complete the form.
-* If you have any questions, do not hesitate to ask.
+* Answer each rating question honestly, even if you only had one sip — partial data is still useful.
+* Use the flavor profile box to name specific flavors, since that detail drives product decisions.
+* Mention similar products in the comparison question so we understand what you're measuring against.
 * Thank you for taking the time to help us improve the new drink!

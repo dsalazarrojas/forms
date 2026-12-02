@@ -1,58 +1,38 @@
-# win-a-dinner-for-two-entry-form - Help Guide
+# Win a Dinner for Two Entry Form — Guide
+
 ## Purpose
-The "win-a-dinner-for-two-entry-form" is designed to capture information from users for a dinner giveaway contest. It has three pages with fields that ask for personal details, preferences, and confirmation of entry.
 
-## How To Complete This Form
-To complete this form, navigate through the pages and fill out the fields as follows:
+This form captures entries for a "dinner for two" restaurant giveaway. It is filled out by people who want to take part in the promotion and collects the contact details needed to notify a winner, plus a self-attestation that the entrant meets the eligibility requirements in the official rules. The extra questions about restaurant preference and how the entrant heard about the promotion are optional and are used only to tailor the prize and evaluate marketing channels.
 
-1. **Enter your name**
-	* This is a text field where you can enter your name.
-	* Please provide your real name as it will be used for notification and communication purposes.
-2. **Enter your email**
-	* This is an email field where you can enter your email address.
-	* Please provide a valid email address that you have access to and check for updates.
-3. **Confirm your email**
-	* This is another email field where you can confirm your email address.
-	* Please enter the same email address you provided in the previous field.
-4. **Select your prize preference**
-	* This is a selection field where you can choose the size of your party.
-	* Select the size of your party (Dinner for 2, Dinner for 4, or Dinner for 6).
-5. **Confirm prize preference**
-	* This is another selection field where you can confirm your prize preference.
-	* Please select the same preference you chose in the previous field.
-6. **Select a date**
-	* This is a date field where you can select a date for the dinner reservation.
-	* Please enter the date in the format MM/DD/YYYY.
-7. **Select a time**
-	* This is a time field where you can select a time for the dinner reservation.
-	* Please enter the time in 24-hour format (HH:MM).
-8. **Select a restaurant**
-	* This is a multiple selection field where you can choose one or more restaurants.
-	* Please select at least one restaurant.
-9. **Win a prize**
-	* This is a note field with a checkbox.
-	* Please check this box to confirm that you would like to win a prize.
-10. **Additional comments**
-	* This is an optional text field where you can provide additional comments.
-	* Please feel free to provide any additional information about your preferences.
-11. **Confirm your entry**
-	* This is a selection field with multiple options.
-	* Please select "Yes" to confirm your entry.
-12. **Confirm your entry (again)**
-	* This is another selection field with multiple options.
-	* Please select "Yes" to confirm your entry and agree to the terms and conditions of the contest.
+## How the form works
 
-## Field-by-Field Explanation
+The entry is a single page of short questions. Name, a verified email address, an age confirmation, and an agreement to the official rules are required; everything else is optional. The email address is asked twice to reduce typos, since that is the main way a winner will be contacted.
 
-* **Enter your name** (Text, Optional): Enter your real name for notification and communication purposes.
-* **Enter your email** (Email, Required): Enter a valid email address that you have access to and check for updates.
-* **Confirm your email** (Email, Required): Confirm the email address you provided in the previous field.
-* **Select your prize preference** (Selection, Required): Choose the size of your party (Dinner for 2, Dinner for 4, or Dinner for 6).
-* **Confirm prize preference** (Selection, Required): Confirm your prize preference.
-* **Select a date** (Date, Required): Enter the date for the dinner reservation in MM/DD/YYYY format.
-* **Select a time** (Time, Required): Enter the time for the dinner reservation in 24-hour format (HH:MM).
-* **Select a restaurant** (Multiple Selection, Required): Choose one or more restaurants.
-* **Win a prize** (Note, Required): Check the box to confirm that you would like to win a prize.
-* **Additional comments** (Text, Optional): Provide any additional comments about your preferences.
-* **Confirm your entry** (Selection, Required): Select "Yes" to confirm your entry.
-* **Confirm your entry (again)** (Selection, Required): Select "Yes" to confirm your entry and agree to the terms and conditions of the contest.
+- One entry per person is allowed; the form does not enforce this, so the promotion page should say it in the rules.
+- The age and rules questions are self-declarations, not identity checks. You select "Yes" to confirm you meet the requirements.
+- Submitting the form does not guarantee a prize; a winner is drawn at the end of the promotion period.
+
+## Before publishing
+
+- Publish or link the official rules before the form goes live, and make sure the age requirement and entry limits in the rules match what this form asks. Where your local rules require more than a self-declaration of age, add a birth-date field or a verification step.
+- The form collects names, emails, and optionally phone numbers. Your privacy notice should state how this data is used, who sees it, and how long it is kept after the winner is announced.
+- If a public winners list is required or planned, say so in the rules so entrants know their names may be shared.
+- Do not advertise a specific prize value, odds, or number of prizes unless you can stand behind those figures. Tell entrants when the draw happens and how they will be notified.
+
+## Questions and response options
+
+Below is the full field list for this form.
+
+| Field | Label | Type |
+| --- | --- | --- |
+| first_name | First name | Text |
+| last_name | Last name | Text |
+| email_address | Email address | Email |
+| confirm_email_address | Confirm your email address | Email |
+| phone_number | Phone number | Text (optional) |
+| age_eligibility | Are you 18 years of age or older? | Choice (Yes/No) |
+| preferred_cuisine | If you win, which type of restaurant would you prefer? | Choice (optional) |
+| how_heard | How did you hear about this giveaway? | Choice (optional) |
+| agree_to_rules | Do you agree to the official rules of this giveaway? | Choice (Yes/No) |
+| promotional_consent | May we email you about future promotions and offers? | Choice (optional) |
+| additional_comments | Anything else you would like to add? | Text (optional) |

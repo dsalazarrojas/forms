@@ -1,6 +1,6 @@
 # Apartment Information Request Form - Help Guide
 ## Purpose
-This form is used to gather information from potential customers or clients who are interested in apartments or rental properties. It helps the property management team understand their needs and provide relevant information and services.
+Property management and leasing teams use this form to capture a prospect's inquiry about an apartment before any application is filed. Prospective renters fill it out to ask about availability, pricing, amenities, and viewings, and to share their household details, budget, and move-in timeline. The form collects contact information, housing preferences, household and pet information, and optional financial details that help the team tailor its reply. It is an information-request and lead-capture form, not a rental application.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
@@ -35,9 +35,7 @@ To complete this form, please follow these steps:
 28. Select if you would like to schedule a viewing.
 29. Choose your preferred viewing time.
 30. Select where you heard about us.
-31. Enter your name and the name of the assigned agent (for internal use only).
-32. Select the status of your inquiry (for internal use only).
-33. Add internal notes for staff use (for internal use only).
+31. The remaining fields (agent assigned, inquiry status, internal notes) are for staff use only and are not required for public submitters.
 
 ## Field-by-Field Explanation
 
@@ -58,9 +56,9 @@ To complete this form, please follow these steps:
 * **Number of Occupants** (`number_of_occupants`, number, required): Enter the number of people who will live in the apartment.
 * **Number of Adults** (`adults_count`, number, required): Enter the number of adults in your household (18+ years old).
 * **Number of Children** (`children_count`, number, optional): If you have children under 18, enter their count.
-* **Do you have Pets?** (`pet_ownership`, select_one, required): Indicate if you have pets.
+* **Do You Have Pets** (`pet_ownership`, select_one, required): Indicate if you have pets.
 * **Pet Details** (`pet_details`, text, optional): If you have pets, specify their type, size, and breed.
-* **Do you own a Vehicle?** (`vehicle_ownership`, select_one, required): If you own a vehicle, select the number of vehicles you own.
+* **Do You Own a Vehicle** (`vehicle_ownership`, select_one, required): If you own a vehicle, select the number of vehicles you own.
 * **Parking Requirement** (`parking_requirement`, select_one, required): Choose your parking needs.
 * **Employment Status** (`employment_status`, select_one, required): Select your current employment status.
 * **Monthly Household Income** (`monthly_income`, select_one, required): Select your approximate monthly household income.
@@ -69,9 +67,16 @@ To complete this form, please follow these steps:
 * **Reason for Moving** (`reason_for_moving`, text, optional): Enter the reason for your move.
 * **Special Requirements** (`special_requirements`, text, optional): Enter any special requirements.
 * **Additional Questions** (`additional_questions`, text, optional): If you have additional questions, enter them here.
-* **Would you like to schedule a Viewing?** (`viewing_request`, select_one, required): Select if you would like to schedule a viewing.
+* **Would You Like to Schedule a Viewing** (`viewing_request`, select_one, required): Select if you would like to schedule a viewing.
 * **Preferred Viewing Time** (`preferred_viewing_time`, select_multiple, optional): Choose your preferred viewing time.
-* **How did you hear about us?** (`how_did_you_hear`, select_one, required): Select where you heard about us.
+* **How Did You Hear About Us** (`how_did_you_hear`, select_one, required): Select where you heard about us.
 * **Agent Assigned** (`agent_assigned`, text, optional): For internal use only.
 * **Inquiry Status** (`inquiry_status`, select_one, optional): For internal use only.
 * **Internal Notes** (`notes`, text, optional): For internal use only.
+
+## Before publishing
+- This is an information-request and lead-capture form, not a rental application: make sure prospects still submit a full application through your official application process, and say so on the page where the form appears.
+- The form asks for income, employment, and credit-score information. If your team plans to use these answers to screen or rank prospects, confirm with legal counsel that the practice complies with applicable fair-housing and credit rules; otherwise, keep these fields optional so they stay informational.
+- Household-composition and pet questions (number of children, pets) can be sensitive under fair-housing law. Treat the answers as informational and do not use them for discriminatory screening; consider whether your public page needs to state that pets and assistance animals are handled under your published pet policy.
+- Budget ranges, bedroom/bathroom options, parking and EV-charging options, and pet options should match the properties you actually list and should be updated as availability changes.
+- The internal-use fields (Agent Assigned, Inquiry Status, Internal Notes) are for staff; confirm they are not required or visible to public submitters, and restrict access to team members who need them.

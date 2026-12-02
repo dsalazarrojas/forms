@@ -1,48 +1,36 @@
-# kids-monopoly-game-registration - Help Guide
+# Kids Monopoly Game Registration Form - Help Guide
 
 ## Purpose
-
-This form is designed to collect registration information from parents/guardians and kids for a Monopoly game event. It includes contact details, consent, medical conditions, and preferred game sessions. The form helps event organizers gather essential information to accommodate the participant's needs and ensure a smooth event experience.
+This form registers children for a supervised Monopoly game afternoon with capped tables of six players. A parent or guardian completes it once per child, choosing a session, giving permission to participate, and arranging drop-off and pickup. It collects the child's name and age group, guardian contact details, allergy notes, and photo permission so organizers can run the day safely.
 
 ## How To Complete This Form
-
-1. Fill out the form completely and accurately.
-2. Ensure you have permission from the kid to participate.
-3. Select the preferred game sessions for your kid.
-4. Provide any necessary medical conditions or allergies.
-5. Confirm your consent for your kid to participate.
-6. Enter your contact information and kid's contact information.
-7. Add any additional comments or questions.
+1. Enter your child's name and age group - we seat similar ages together where we can.
+2. Add your name, your relationship to the child, and the email and phone we should use for confirmations and session-day contact.
+3. Choose one of the three game sessions; each table seats six players, so popular slots fill first.
+4. Answer the permission question (guardians only) and tell us your drop-off and pickup plan.
+5. Note any allergies or medical needs - snacks are served at the break - and tell us whether your child may appear in event photos.
+6. Add any questions or comments, such as the name of another pickup adult or a waiting-list request.
 
 ## Field-by-Field Explanation
+* **Game Day Information**: An organizer note covering ages, supervision, and table size; nothing to fill in.
+* **Child's Full Name**: Used on the player list and name tag.
+* **Child's Age Group**: 6-8, 9-10, or 11-12 years; helps with table seating.
+* **Guardian's Full Name**: The parent or guardian completing this form.
+* **Relationship to Child**: Mother, Father, Grandparent, other family member, or legal guardian.
+* **Email Address**: Confirmation, session reminder, and schedule changes go here.
+* **Mobile Phone**: Session-day contact only, for example for early pickup.
+* **Preferred Session**: Saturday morning, Saturday afternoon, or Sunday afternoon; six players per table.
+* **Participation Permission**: Guardian-only yes/no decision on the child taking part.
+* **Drop-Off and Pickup Plan**: Self pickup, another named adult, or walking home alone.
+* **Allergies or Medical Notes**: Snack-time safety information; write "none" if not applicable.
+* **Photo Permission**: Whether your child may appear in newsletter photos; "photograph around my child" is a real option we honor.
+* **How Did You Hear About This?**: Optional planning question.
+* **Questions or Comments**: Pickup names, waiting lists, accessibility needs, anything else.
 
-* **Parent Info**: Enter your name, email, and phone number as the parent/guardian.
-* **Kid Info**: Enter your kid's name, date, and time as required.
-* **Event Sessions**: Select the preferred game sessions for your kid.
-* **Guardian Questions**: Answer the three questions regarding kid participation.
-* **Kid Consent**: Confirm your consent for your kid to participate.
-* **Preferred Sessions**: Select the preferred game sessions for your kid.
-* **Guardian Contact**: Enter your contact information.
-* **Kid Contact**: Enter your kid's contact information.
-* **Guardian Note**: Add any comments or notes from the guardian.
-* **Kid Note**: Add any comments or notes from the kid.
-* **Email**: Enter your email address.
-* **Phone**: Enter your phone number.
-* **Address**: Enter your address.
-* **Event Date**: Enter the event date.
-* **Event Time**: Enter the event time.
-* **Event Location**: Enter the event location.
-* **Event Questions**: Answer the two questions regarding the event.
-* **Event Comments**: Add any comments or questions regarding the event.
-* **Guardian Comments**: Add any comments or questions from the guardian.
-* **Kid Comments**: Add any comments or questions from the kid.
-* **Guardian Relationship**: Enter the relationship between the guardian and the kid.
-* **Kid Relationship**: Enter the relationship between the kid and the guardian.
-* **Submitted**: The form submission date.
-
-## Tips
-
-* Double-check your information for accuracy before submission.
-* Ensure you have permission from the kid to participate in the game.
-* Be honest and complete in your answers.
-* Review the form carefully before submission.
+## Before Publishing
+- Monopoly is a Hasbro trademark: if this event is public, commercial, or ticketed, check how you name and promote it before launch; a private community game afternoon carries different considerations than advertised branded events.
+- Confirm the supervision ratio matches what you promise in the intro note before opening registration, and cap sign-ups at real table capacity.
+- Honor photo opt-outs literally - brief volunteers on which children are excluded before the session starts.
+- Collect allergy notes only if you will actually act on them (label snacks, brief volunteers); otherwise remove the field rather than collecting unused health data.
+- Delete children's details after the event season unless your child-data policy says otherwise, and keep guardian consent records as long as your policy requires.
+- If a child will walk home alone, decide your minimum-age rule now; this form records the plan but cannot verify it is allowed.

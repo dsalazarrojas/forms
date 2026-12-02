@@ -1,44 +1,33 @@
-# service_status_record - Help Guide
+# Service Status Record - Help Guide
+
 ## Purpose
-The Service Status Record form is used to track and manage the status of services provided to customers. It helps to keep a record of requests, their corresponding status updates, and other relevant details. This form is essential for maintaining an accurate and up-to-date record of service requests and their resolutions.
+
+This form tracks the status of a customer service request from intake through completion. It is used by service teams, support staff, and managers to keep a single, up-to-date record of who requested what, what type of service is involved, where it stands, and what happens next. Each submission tracks one request — update the record as the work progresses.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the Request Date field with the date the service request was made.
-2. Fill in the Request Time field with the time the service request was made.
-3. Select the Status Update Frequency from the options provided to indicate how often status updates are provided for this service.
-4. Fill in the Customer Name field with the customer's name.
-5. Enter the Customer E-mail field with the customer's email address.
-6. Enter the Customer Phone field with the customer's phone number.
-7. Select the Service Type from the options provided to indicate the type of service.
-8. Select the Service Status from the options provided to indicate the current status of the service.
-9. Enter the Request Details field with a brief description of the request.
-10. Enter any additional Notes about the request.
-11. Select the Service Status Update Frequency to indicate how often status updates are provided for this service.
-12. Fill in the Service Status Update Date and Service Status Update Time fields with the date and time of the last status update.
+1. Enter the customer's name and contact details along with the original request date.
+2. Select the service type, current status, and describe the request in the details field.
+3. Add who the request is assigned to, the latest status update, and the dates for the last update and next follow-up. Use the notes field for anything else the team should know.
 
 ## Field-by-Field Explanation
 
-* **Request Date** (`request_date`, `date`, optional): Enter the date the service request was made.
-* **Request Date/Time** (`request_date_time`, `date` and `time`, optional): Enter the date and time the service request was made.
-* **Request Time** (`request_time`, `time`, optional): Enter the time the service request was made (not required if Request Date/Time is filled in).
-* **Status Update Frequency** (`status_update_frequency`, `select_one`, optional): Select how often status updates are provided for this service.
-* **Customer Name** (`customer_name`, `text`, optional): Enter the customer's name.
-* **Customer E-mail** (`customer_email`, `email`, optional): Enter the customer's email address.
-* **Customer Phone** (`customer_phone`, `text`, optional): Enter the customer's phone number.
-* **Service Type** (`service_type`, `select_one`, optional): Select the type of service provided.
-* **Service Status** (`service_status`, `select_one`, optional): Select the current status of the service.
-* **Request Details** (`request_details`, `text`, optional): Enter a brief description of the request.
-* **Notes** (`notes`, `note`, optional): Enter any additional notes about the request.
-* **Service Status Update Frequency** (`service_status_update_frequency`, `select_one`, optional): Select how often status updates are provided for this service.
-* **Service Status Update Date** (`service_status_update_date`, `date`, optional): Enter the date of the last status update.
-* **Service Status Update Time** (`service_status_update_time`, `time`, optional): Enter the time of the last status update.
-* **Last Update** (`last_update`, `date`, optional): Not currently used, likely intended for future development.
+* **Customer Name** (`customer_name`, text, required): Who the service is for.
+* **Customer Email** (`customer_email`, email, optional): For sending status updates.
+* **Customer Phone** (`customer_phone`, text, optional): For direct follow-up.
+* **Request Date** (`request_date`, date, required): When the service was first requested.
+* **Service Type** (`service_type`, select_one, required): Category of service.
+* **Service Status** (`service_status`, select_one, required): Current state of the request.
+* **Request Details** (`request_details`, text, required): Summary of what was requested.
+* **Assigned To** (`assigned_to`, text, optional): Staff member responsible for the next step.
+* **Latest Status Update** (`status_update`, text, optional): Most recent progress or decision.
+* **Last Update Date** (`update_date`, date, optional): When the status was last changed.
+* **Next Follow-Up Date** (`next_follow_up`, date, optional): Scheduled next check-in.
+* **Additional Notes** (`additional_notes`, text, optional): Any other relevant information.
 
-## Tips
+## Before Publishing
 
-* Ensure that all required fields are completed before submitting the form.
-* If a field is not required, fill it in only if necessary to provide additional context.
-* Use clear and concise language when filling in fields for better tracking and searching.
-* Regularly review and update the form to maintain accurate and up-to-date records.
+* This form is a status-tracking record, not a work-order or contract system. It does not by itself authorize work, commit to a timeline, or create a service-level guarantee — communicate commitments through your actual service agreement.
+* Customize the service-type and status options to match the workflow your team already uses, and remove any you do not need so updates stay consistent.
+* Keep customer contact information access-controlled and retain status records per your support and privacy policies. Do not collect payment or sensitive personal data in this tracking form.
+* Decide who can update the status and how updates are communicated to the customer — a record that is never updated or never shared has limited value, so pair this form with a clear update routine.

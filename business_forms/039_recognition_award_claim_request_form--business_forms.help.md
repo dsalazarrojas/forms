@@ -1,54 +1,33 @@
-# recognition_award_claim_request_form - Help Guide
+# Recognition Award Claim Request Form - Help Guide
+
 ## Purpose
-The recognition award claim request form is used to request recognition and awards within the company. This form is used to submit requests for recognition and awards for work performed.
+
+This form lets employees submit a claim for a company recognition award when they or a colleague have made a noteworthy contribution. It is used by individual contributors, team leads, and managers who want a formal review for categories such as teamwork, innovation, or customer impact. Each submission collects who you are, what you achieved, and who can confirm it so a review committee can decide consistently.
 
 ## How To Complete This Form
-1. Select the award type that best describes the reason for your request.
-2. Provide a justification for your award request.
-3. Drag-and-drop supporting documents relevant to your request and add any additional notes.
-4. Enter the date and time you submitted the request.
-5. Enter your employee ID and name.
-6. Enter your manager's name, email address, and department.
-7. Enter your contact email address and phone number.
-8. Enter the department and team you belong to.
-9. Enter your manager's email address, phone number, and title.
-10. Select whether the manager is a team lead.
-11. Enter your manager's location and team.
-12. Enter the title of your manager.
-13. Enter the recognition date.
-14. Select the recognition status.
-15. Add any additional notes.
-16. Select whether you are the submitter of the request.
+
+Enter your identity and department so the claim can be routed, then describe the achievement — select the award type, name the specific award if you know it, and write a concise justification with measurable impact. Add links or references to supporting documents, record the date the achievement occurred, and provide your manager's contact for confirmation before submitting.
 
 ## Field-by-Field Explanation
-* **Award Type** (`award_type`, select_multiple): Select one or more types of awards that best describe the reason for your request.
-* **Justification** (`justification`, select_one): Provide a brief explanation of why you are requesting recognition and an award.
-* **Supporting Documents** (`supporting_documents`, text): Drag-and-drop supporting documents relevant to your request and add any additional notes to help explain your submission.
-* **Date Submitted** (`date_submitted`, date): Enter the date you submitted this form.
-* **Time Submitted** (`time_submitted`, time): Enter the time you submitted this form (optional).
-* **Name** (`name`, text): Enter your name.
-* **Employee ID** (`employee_id`, text): Enter your employee ID number.
-* **Manager Name** (`manager_name`, text): Enter your manager's name.
-* **Contact E-mail** (`contact_email`, email): Enter your contact email address.
-* **Contact Phone** (`contact_phone`, text): Enter your contact phone number.
-* **Department** (`department`, text): Enter the department you belong to.
-* **Manager Department** (`manager_department`, text): Enter your manager's department.
-* **Location** (`location`, text): Enter your location.
-* **Team** (`team`, text): Enter the team you belong to.
-* **Manager E-mail** (`manager_email`, email): Enter your manager's email address.
-* **Manager Phone** (`manager_phone`, text): Enter your manager's phone number.
-* **Team Lead** (`team_lead`, select_one): Select whether your manager is a team lead.
-* **Manager Location** (`manager_location`, text): Enter your manager's location.
-* **Manager Team** (`manager_team`, text): Enter your manager's team.
-* **Manager Title** (`manager_title`, text): Enter your manager's title.
-* **Recognition Award** (`recognition_award`, text): Enter the recognition award you are requesting.
-* **Recognition Date** (`recognition_date`, date): Enter the date of the recognition award.
-* **Recognition Status** (`recognition_status`, select_one): Select the recognition status of the award.
-* **Notes** (`notes`, note): Add any additional notes to help explain your submission.
-* **Submitter** (`submitter`, select_one): Select whether you are the submitter of the request.
 
-## Tips
-- Ensure that you have the necessary supporting documents before submitting this form.
-- Check that your manager's information is accurate before submitting the form.
-- Ensure that you select the correct award type and justification for your request.
-- Add any additional notes to help explain your submission.
+* **Recognition Award Claim** (note): Header — no input needed; submit one claim per award.
+* **Your Full Name** (text, required): Name as listed in the HR directory.
+* **Employee ID** (text, required): Badge or HR-system ID for matching your record.
+* **Contact Email** (email, required): Work email for status updates.
+* **Contact Phone** (text, optional): Best number for follow-up questions.
+* **Department** (text, required): Department you belong to.
+* **Team** (text, optional): Team or unit within that department.
+* **Work Location** (text, optional): Office, site, or remote location.
+* **Award Type** (select one, required): Category that fits the contribution — above-and-beyond, innovation, teamwork, customer impact, leadership, service, or other.
+* **Recognition Award Title** (text, optional): Specific award name if known, such as Quarterly Star.
+* **Justification** (text, required): What you did, the outcome, and why it merits recognition — a few sentences with concrete results.
+* **Supporting Documents** (text, optional): Links or file names for evidence such as emails, metrics, or photos; one per line.
+* **Date of Achievement** (date, required): When the work happened.
+* **Manager Name** (text, required): Manager who can verify the claim.
+* **Manager Email** (email, required): That manager's work email.
+* **Date Submitted** (date, required): Today's filing date.
+* **Additional Notes** (text, optional): Context the reviewers should know.
+
+## Before publishing
+
+Customize the award-type list to match your actual program and link the published eligibility rules and review timeline near the form so expectations are clear. This form initiates an internal review; submitting it does not guarantee an award, bonus, or policy exception, and it does not create an employment-contract obligation. Limit access to claims to the review committee and HR, apply your data-retention schedule, and do not use recognition decisions as a substitute for performance, compensation, or disciplinary processes. Confirm that any supporting documents you request comply with privacy and document-handling policies.

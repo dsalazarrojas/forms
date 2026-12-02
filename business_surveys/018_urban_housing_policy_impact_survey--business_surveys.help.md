@@ -1,38 +1,34 @@
 # Urban Housing Policy Impact Survey - Help Guide
 
 ## Purpose
-This survey aims to understand the effects of urban housing policies on individuals and communities in terms of their opinions, experiences, and perceptions. Your input will help policymakers create more effective policies that meet the needs of everyone.
+Use this survey to collect resident opinions on a specific urban housing policy and how it has affected their lives. It is filled out by residents and community members, and it gathers how long they have lived in the city, their housing situation and neighborhood concerns, and their awareness, support, and satisfaction with the policy. Local government or community organizations use the answers to understand public reaction before deciding next steps on the policy.
 
 ## How To Complete This Form
-1. Fill out the form completely and honestly, taking your time to answer each question carefully.
-2. Start with your name and email, which are required fields.
-3. Answer the questions about your housing experiences and perceptions, including how long you live in the city, the effect of city policies, and your current housing status.
-4. Express your opinions on the city's housing policies, including how much they affect you and what they impact you.
-5. Finally, provide demographic information, including your organization or group affiliation, job title, phone number, and address.
+1. Answer the questions about the specific housing policy named in the survey introduction.
+2. For multi-choice questions, select every option that applies to you.
+3. If you haven't been affected by the policy, choose "I haven't been affected" rather than guessing.
+4. The contact fields are optional; leave them blank if you'd rather respond anonymously.
 
 ## Field-by-Field Explanation
+* **How Long You Have Lived in the City** (`length_of_residence`, select_one, required): How long you've been a resident.
+* **Current Housing Status** (`housing_status`, select_one, required): Whether you rent, own, or have another arrangement.
+* **Most Pressing Housing Problems in Your Neighborhood** (`housing_conditions`, select_multiple, required): The neighborhood issues that concern you most.
+* **How Aware You Are of This Policy** (`policy_awareness`, select_one, required): How familiar you are with the policy.
+* **How This Policy Has Affected You or Your Household** (`policy_impact`, select_multiple, required): Ways the policy has touched your housing situation.
+* **Overall Support for This Policy** (`policy_support`, select_one, required): Whether you support the policy overall.
+* **Satisfaction With Implementation** (`policy_satisfaction`, select_one, required): How satisfied you are with how it's been carried out.
+* **How Relevant the Policy Is to Your Daily Life** (`policy_relevance`, select_one, required): How much it affects your day-to-day life.
+* **Additional Comments on This Policy** (`policy_comment`, text, optional): Anything else you want to share.
+* **Your Name** (`contact_name`, text, optional): Only if you want to be contacted about your responses.
+* **Email Address** (`contact_email`, email, optional): Only if you want follow-up.
+* **Organization or Community Group** (`contact_organization`, text, optional): A group you belong to, if relevant.
 
-* **Contact Name** (`contact_name`, `text`, **required**): Enter your full name as it appears on your identification documents.
-* **Email** (`contact_email`, `email`, **required**): Enter your personal or professional email address.
-* **How long do you live in the city** (`survey_start`, `number`, **required**): Answer this question to help us understand your connection to the city and its policies.
-* **How much effect does the city policy have** (`policy_effect`, `select_multiple`, **optional**): Rate the impact of the city's policies on a scale of 1-5.
-* **What is your current housing status** (`housing_status`, `select_one`, **required**): Choose your current housing status (Renting, Home ownership, or Other).
-* **What are the most pressing housing conditions in your neighborhood** (`housing_conditions`, `select_multiple`, **required**): Rate the most pressing housing conditions in your area (Poor maintenance, Unaffordable housing, Lack of affordable housing, or Other).
-* **How likely are you to fill out this survey in the future** (`survey_finish`, `time`, **required**): Rate your likelihood of filling out this survey again.
-* **How relevant is this survey to you** (`policy_relevance`, `number`, **required**): Rate the relevance of this survey to your personal experiences.
-* **How much do you feel that this policy will affect you** (`policy_effect`, `select_multiple`, **optional**): Rate your personal experience with the policy.
-* **What do you think this policy will impact** (`policy_impact`, `select_multiple`, **optional**): Rate the impact of the policy on your opinions.
-* **Other policy impacts** (`other_impact`, `text`, **optional**): Share any other effects you feel the policy has on you.
-* **How aware of this policy are you** (`policy_awareness`, `number`, **required**): Rate your awareness of the policy.
-* **How much do you support this policy** (`policy_support`, `number`, **required**): Rate your support for the policy.
-* **What is your opinion on this policy** (`policy_opinion`, `select_one`, **required**): Choose your opinion on the policy (Strongly Opposed, Neutral, Strongly in favor, or Other).
-* **Would you recommend this policy** (`policy_recommend`, `select_one`, **required**): Choose whether you would recommend the policy (Strongly oppose, Neutral, Strongly recommend, or Other).
-* **Do you have any comments on this policy** (`policy_comment`, `text`, **optional**): Share any additional thoughts or concerns about the policy.
-* **How satisfied are you with this policy** (`policy_satisfaction`, `select_one`, **required**): Rate your satisfaction with the policy (Very dissatisfied, Somewhat dissatisfied, Neutral, Somewhat satisfied, or Very satisfied).
-* **Any other comments on this policy** (`policy_impact_comment`, `text`, **optional**): Share any other thoughts or concerns about the policy.
-* **Organization/Group you are part of** (`contact_organization`, `text`, **required**): Enter your current organization or group affiliation.
-* **Job** (`contact_job`, `text`, **optional**): Enter your job title or position.
-* **Phone** (`contact_phone`, `text`, **optional**): Enter your contact phone number.
-* **Email** (`contact_email`, `text`, **optional**): Enter your contact email address.
-* **Address** (`contact_address`, `text`, **optional**): Enter your contact address.
-* **City** (`contact_city`, `text`, **optional**): Enter your city or region.
+## Tips
+* Be specific in the comments field; examples from your own experience are most useful to policymakers.
+* If you are not sure whether a change in your housing was caused by the policy, say so in the comments rather than guessing.
+* Answer for your own household, not for your whole neighborhood.
+
+## Before publishing
+* State clearly in the survey introduction which policy, in which area, the questions refer to, so all respondents answer about the same thing.
+* Results are self-reported opinions, not a statistical measurement of the policy's effect; do not present them as evidence of impact without a proper sampling and analysis approach.
+* Contact fields are optional to keep responses anonymous. If you want to use them for follow-up, include a short privacy note explaining how names and emails will be used and stored.

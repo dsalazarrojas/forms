@@ -1,213 +1,153 @@
 inputSchema:
   type: object
   properties:
-    title: pet_spa_media_publication_consent_form
+    title: Pet Spa Media Publication Consent Form
     pages:
     - id: 1
-      name: owner_name
-      label: Owner Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
-      name: owner_email
-      label: Owner Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 3
-      name: pet_name
-      label: Pet Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: photo_release
-      label: Photo Release
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: true
-    - id: 5
-      name: video_release
-      label: Video Release
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: true
-    - id: 6
-      name: consent_date
-      label: Consent Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: publication_channel
-      label: Publication Channel
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: true
-    - id: 8
-      name: social_media_channels
-      label: Social Media Channels
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      required: true
-    - id: 9
-      name: note
-      label: Notes
-      hint: null
+      name: pet_and_owner_information
+      label: Pet and Owner Information
+      hint: Tell us who is giving consent and which pet the media shows.
       type: note
       options: []
       required: false
-    - id: 10
-      name: owner_signature
-      label: Owner Signature
-      hint: null
+    - id: 2
+      name: owner_name
+      label: Owner Full Name
+      hint: Enter the full name of the pet owner giving consent.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: owner_email
+      label: Owner Email
+      hint: Email address where the spa can contact you about your consent.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: owner_phone
+      label: Owner Phone Number
+      hint: A phone number where the spa can reach you if needed.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: pet_name
+      label: Pet Name
+      hint: Enter the name of the pet whose photos or videos will be used.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: media_permission
+      label: Media Permission
+      hint: Choose exactly how the spa may use photos and videos of your pet.
       type: note
       options: []
+      required: false
+    - id: 7
+      name: photo_release
+      label: Photo Permission
+      hint: Choose how the spa may use photos of your pet.
+      type: select_one
+      options:
+      - Yes, I give permission for photos to be published
+      - No, I do not give permission for photos to be published
+      - Only with my written consent each time
+      required: true
+    - id: 8
+      name: video_release
+      label: Video Permission
+      hint: Choose how the spa may use videos of your pet.
+      type: select_one
+      options:
+      - Yes, I give permission for videos to be published
+      - No, I do not give permission for videos to be published
+      - Only with my written consent each time
+      required: true
+    - id: 9
+      name: usage_purpose
+      label: Intended Use
+      hint: Select where the photos and videos may be used.
+      type: select_multiple
+      options:
+      - Social media posts
+      - Website gallery
+      - Printed materials
+      - Advertising and promotions
+      - Before and after transformations
+      required: true
+    - id: 10
+      name: usage_duration
+      label: Usage Duration
+      hint: Choose how long the spa may use the media.
+      type: select_one
+      options:
+      - One-time use
+      - For 6 months
+      - For 1 year
+      - Until I revoke this consent
       required: true
     - id: 11
-      name: business_signature
-      label: Business Signature
-      hint: null
+      name: spa_details
+      label: Spa Details
+      hint: Confirm which spa is requesting this consent.
       type: note
       options: []
-      required: true
+      required: false
     - id: 12
       name: business_name
       label: Business Name
-      hint: null
+      hint: Enter the name of the pet spa using the media.
       type: text
       options: []
       required: true
     - id: 13
       name: business_address
       label: Business Address
-      hint: null
+      hint: Enter the business mailing address for the consent record.
       type: text
       options: []
       required: true
     - id: 14
       name: contact_number
       label: Contact Number
-      hint: null
+      hint: Enter a phone number where the owner can reach the spa.
       type: text
       options: []
       required: true
     - id: 15
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Enter an email address where the owner can send a revocation.
       type: email
       options: []
       required: true
     - id: 16
-      name: fax_number
-      label: Fax Number
-      hint: null
-      type: text
+      name: consent
+      label: Consent
+      hint: Sign and date to confirm your permission.
+      type: note
       options: []
       required: false
     - id: 17
-      name: business_fax
-      label: Business Fax
-      hint: null
-      type: text
+      name: consent_date
+      label: Consent Date
+      hint: Select the date this consent is given.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 18
-      name: business_website
-      label: Business Website
-      hint: null
+      name: owner_signature
+      label: Owner Signature
+      hint: Type or enter your full name to sign this consent.
       type: text
       options: []
       required: true
     - id: 19
-      name: business_contact
-      label: Business Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: business_license
-      label: Business License
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: media_channels
-      label: Media Channels
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      required: true
-    - id: 22
-      name: publication_date
-      label: Publication Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: consent_type
-      label: Consent Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: true
-    - id: 24
-      name: consent_version
-      label: Consent Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: note
+      name: consent_notes
       label: Notes
-      hint: null
-      type: note
+      hint: Add any questions, conditions, or limitations on your consent.
+      type: textarea
       options: []
       required: false

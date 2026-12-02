@@ -1,51 +1,34 @@
-# daily-restaurant-operations-report - Help Guide
+# Daily Restaurant Operations Sales Report
+
 ## Purpose
-The daily-restaurant-operations-report form is used to collect and report on daily sales data, employee information, and cash handling details for a specific restaurant location.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form is used by a shift manager or restaurant owner at closing to record the day's sales, cash count, staffing, and any problems at a single location. The person running the shift fills it in with the date, the staff who worked, the shift times, and the cash and sales totals for the close-out. The finished form becomes the daily record the restaurant keeps for owners, accountants, or area supervisors.
 
-1. Select the date of the sales period you are reporting on.
-2. Enter the name of the sales captain responsible for the sales period.
-3. Choose the restaurant location being reported on.
-4. Enter the sales region, if applicable.
-5. Identify the sales cashier, sales shift manager, sales restaurant owner, restaurant manager, restaurant assistant manager, and restaurant superintendent, if applicable.
-6. Report on the total hours worked by employees during the sales period.
-7. Enter the start and end times of the sales shift.
-8. Report on the total number of employees present during the sales shift.
-9. Enter the amount of cash in, cash out, and cash remaining during the sales period.
-10. Report on the tips and sales shift tips received during the sales period.
-11. Enter the gross sales and net profit for the sales period.
+## Field guide
 
-## Field-by-Field Explanation
+- **Report Date** — The calendar date this report covers, usually the day of the closing shift.
+- **Restaurant Location** — Name or address of the location being reported, so results aren't mixed between sites.
+- **Sales Region** — The region label your company uses, when multiple regions share one reporting sheet.
+- **Sales Captain** — The lead or captain for the shift, if your restaurant assigns one.
+- **Sales Cashier** — Who ran the register, so cash variances can be traced to a person.
+- **Shift Manager** — The manager on duty who is responsible for the close-out.
+- **Restaurant Manager** — The store manager, if separate from the shift manager.
+- **Assistant Manager** — The assistant manager on duty, if applicable.
+- **Restaurant Superintendent** — The district or area supervisor, if your org has that role.
+- **Shift Start Time / Shift End Time** — When the shift started and ended, used to reconcile hours.
+- **Total Shift Hours** — The sum of hours worked by everyone on the shift.
+- **Total Employees On Shift** — Head count of employees scheduled and present.
+- **Cash In** — All cash taken in during the shift, including sales and any slip.
+- **Cash Out** — Cash paid out (voids, change, petty cash) during the shift.
+- **Cash Remaining** — Cash left in the drawer at close, after the count.
+- **Cash Handling Issues** — Flag over/short amounts or anything odd found while counting.
+- **Tips Received** — Total tips pooled or distributed for the shift.
+- **Gross Sales** — Sales before discounts, taxes, and refunds.
+- **Net Profit** — The shift profit figure after costs, if your location reports it daily.
+- **Notes** — Incidents, staffing notes, or anything the owner should see.
 
-* **Sales Date** (`sales_date`, date, required): Enter the date of the sales period being reported on.
-* **Sales Captain** (`sales_captain`, text, optional): Enter the name of the sales captain responsible for the sales period.
-* **Restaurant Location** (`restaurant_location`, select_one, optional): Choose the restaurant location being reported on.
-* **Restaurant Location** (`restaurant_location`, text, optional): This field is a duplicate of the previous field and is likely a mistake in the form design.
-* **Sales Region** (`sales_region`, text, optional): Enter the sales region, if applicable.
-* **Sales Cashier** (`sales_cashier`, text, optional): Enter the name of the sales cashier responsible for the sales period.
-* **Sales Shift Manager** (`sales_shift_manager`, text, optional): Enter the name of the sales shift manager.
-* **Sales Restaurant Owner** (`sales_restaurant_owner`, text, optional): Enter the name of the sales restaurant owner.
-* **Restaurant Manager** (`restaurant_manager`, text, optional): Enter the name of the restaurant manager.
-* **Restaurant Assistant Manager** (`restaurant_assistant_manager`, text, optional): Enter the name of the restaurant assistant manager.
-* **Restaurant Superintendent** (`restaurant_superintendent`, text, optional): Enter the name of the restaurant superintendent.
-* **Sales Cash Handling** (`sales_cash_handling`, text, optional): Report on any issues or comments regarding cash handling during the sales period.
-* **Sales Shift Cashier** (`sales_shift_cashier`, text, optional): Enter the name of the sales shift cashier.
-* **Sales Total Shift Hours** (`sales_total_shift_hours`, number, optional): Report on the total hours worked by employees during the sales shift.
-* **Sales Shift Start Time** (`sales_shift_start_time`, time, optional): Enter the start time of the sales shift.
-* **Sales Shift End Time** (`sales_shift_end_time`, time, optional): Enter the end time of the sales shift.
-* **Sales Total Employees** (`sales_total_employees`, number, optional): Report on the total number of employees present during the sales shift.
-* **Sales Cash In** (`sales_cash_in`, number, optional): Enter the amount of cash in during the sales period.
-* **Sales Cash Out** (`sales_cash_out`, number, optional): Enter the amount of cash out during the sales period.
-* **Sales Cash Remaining** (`sales_cash_remaining`, number, optional): Enter the amount of cash remaining during the sales period.
-* **Sales Tips** (`sales_tips`, number, optional): Report on any tips received during the sales period.
-* **Sales Shift Tips** (`sales_shift_tips`, number, optional): Report on any shift tips received during the sales period.
-* **Sales Gross Sales** (`sales_gross_sales`, number, optional): Enter the gross sales for the sales period.
-* **Sales Net Profit** (`sales_net_profit`, number, optional): Enter the net profit for the sales period.
+## Before publishing
 
-## Tips
-- Double-check your entries for accuracy before submitting the form.
-- Make sure to enter the correct sales date and shift start and end times to ensure accurate reporting.
-- If you have any issues or concerns about cash handling, report them in the Sales Cash Handling field.
-- If you have any questions or need assistance with this form, contact your sales manager or restaurant management.
+- The cash tally is what reconciles the record: the Cash Remaining figure should match the physical drawer count at close, and staff should use Cash Handling Issues to record any variance. State that variances are reviewed before the day is signed off.
+- If a location needs multiple reviewers, keep the decision on who can record the final gross sales and net profit ahead of publishing, so entry doesn't get overwritten by a lower tier.
+- Because sales and cash are sensitive, note in your upload how the daily reports are stored, who may see them, and how long they are kept for your company's own bookkeeping needs, referencing your actual policy rather than claiming any specific compliance.

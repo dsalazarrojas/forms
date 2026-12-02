@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_employee_information
       label: -- Employee Information --
-      hint: null
+      hint: Start here with your personal details and job assignment.
       type: note
       options: []
       required: false
@@ -62,7 +62,7 @@ inputSchema:
     - id: 9
       name: section_emergency_contact
       label: -- Emergency Contact --
-      hint: null
+      hint: Provide someone we can reach if you cannot be reached during an emergency.
       type: note
       options: []
       required: false
@@ -90,7 +90,7 @@ inputSchema:
     - id: 13
       name: section_equipment_access
       label: -- Equipment and Access --
-      hint: null
+      hint: Tell us which lab spaces, equipment, and software your role requires.
       type: note
       options: []
       required: false
@@ -102,7 +102,7 @@ inputSchema:
       options:
       - Yes - Full Access
       - Yes - Limited Access
-      - 'False'
+      - 'No'
       required: true
     - id: 15
       name: equipment_assignment
@@ -127,7 +127,7 @@ inputSchema:
     - id: 17
       name: section_training
       label: -- Training Requirements --
-      hint: null
+      hint: Confirm which safety trainings you have completed and which still need to be scheduled.
       type: note
       options: []
       required: false
@@ -178,7 +178,7 @@ inputSchema:
     - id: 22
       name: section_acknowledgments
       label: -- Safety Acknowledgments --
-      hint: null
+      hint: Read each statement and confirm the safety policies that apply to laboratory work.
       type: note
       options: []
       required: false
@@ -239,7 +239,7 @@ inputSchema:
     - id: 29
       name: section_policies
       label: -- Company Policies --
-      hint: null
+      hint: Confirm you have received the company's conduct, confidentiality, and data policies.
       type: note
       options: []
       required: false
@@ -264,7 +264,7 @@ inputSchema:
     - id: 32
       name: data_protection
       label: I will comply with data protection and privacy policies
-      hint: GDPR, HIPAA, and internal policies
+      hint: Confirm your commitment to the company's data privacy and confidentiality policies.
       type: select_one
       options:
       - I Agree
@@ -273,7 +273,7 @@ inputSchema:
     - id: 33
       name: section_final
       label: -- Completion --
-      hint: null
+      hint: Finish with the sign-off that closes out the onboarding record.
       type: note
       options: []
       required: false

@@ -4,194 +4,158 @@ inputSchema:
     title: Healthy Shake Request Form
     pages:
     - id: 1
-      name: pickup_type
+      name: customer_name
+      label: Customer Name
+      hint: Your full name, so we can call out or confirm your order.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: customer_email
+      label: Customer Email
+      hint: Used only for order confirmation and updates about your order.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Customer Phone
+      hint: Used to contact you if we have a question about your order.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: order_type
       label: Pickup or Delivery
-      hint: null
+      hint: How would you like to receive your shake?
       type: select_one
       options:
       - Pickup
       - Delivery
-      required: false
-    - id: 2
-      name: customer_name
-      label: customer_name
-      hint: Customer Name
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 4
-      name: customer_phone
-      label: Customer Phone
-      hint: null
-      type: text
-      options: []
       required: true
     - id: 5
+      name: delivery_address
+      label: Delivery Address
+      hint: Street address for delivery. Only needed if you chose Delivery.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: delivery_city
+      label: Delivery City
+      hint: City for delivery. Only needed if you chose Delivery.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: delivery_zip
+      label: Delivery Zip Code
+      hint: Zip or postal code for delivery. Only needed if you chose Delivery.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: shake_type
+      label: Shake Type
+      hint: The base of your shake.
+      type: select_one
+      options:
+      - Yogurt
+      - Fruit
+      - Milkshake
+      - Protein
+      required: true
+    - id: 9
       name: shake_flavor
       label: Shake Flavor
-      hint: null
-      type: select_multiple
+      hint: Your preferred flavor for this shake.
+      type: select_one
       options:
       - Vanilla
       - Strawberry
       - Banana
       - Mango
-      required: false
-    - id: 6
+      - Chocolate
+      required: true
+    - id: 10
       name: shake_size
       label: Shake Size
-      hint: null
+      hint: Choose the size that fits your appetite.
       type: select_one
       options:
       - Small
       - Medium
       - Large
       - Extra Large
-      required: false
-    - id: 7
-      name: order_time
-      label: Order Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 8
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Cash
-      - Card
-      - Other
-      required: false
-    - id: 10
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
-      options: []
       required: true
     - id: 11
-      name: customer_address
-      label: Customer Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: customer_city
-      label: Customer City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: customer_zip
-      label: Customer Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: customer_state
-      label: Customer State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: customer_country
-      label: Customer Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: customer_phone
-      label: Customer Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 18
-      name: pickup_time
-      label: Pickup Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 19
-      name: shake_type
-      label: Shake Type
-      hint: null
-      type: select_one
-      options:
-      - Yogurt
-      - Fruit
-      - Milkshake
-      required: false
-    - id: 20
       name: shake_toppings
       label: Shake Toppings
-      hint: null
+      hint: Choose any toppings you would like on top of your shake.
       type: select_multiple
       options:
-      - Strawberries
-      - Banana
+      - Fresh Strawberries
+      - Banana Slices
       - Raspberries
       - Granola
+      - Chia Seeds
       required: false
-    - id: 21
-      name: shake_extra_ingredients
-      label: Shake Extra Ingredients
-      hint: null
+    - id: 12
+      name: extra_ingredients
+      label: Extra Ingredients
+      hint: Choose any extras blended into your shake.
       type: select_multiple
       options:
       - Vanilla Extract
       - Cinnamon
       - Stevia
       - Honey
+      - Peanut Butter
       required: false
-    - id: 22
-      name: shake_preferred_time
-      label: Shake Preferred Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: customer_signature
-      label: Customer Signature
-      hint: null
-      type: text
+    - id: 13
+      name: pickup_date
+      label: Pickup or Delivery Date
+      hint: The date you want your shake ready.
+      type: date
       options: []
       required: true
-    - id: 24
-      name: customer_agreement
-      label: Customer Agreement
-      hint: null
+    - id: 14
+      name: pickup_time
+      label: Pickup or Delivery Time
+      hint: The time you want your shake ready.
+      type: time
+      options: []
+      required: true
+    - id: 15
+      name: payment_method
+      label: Payment Method
+      hint: How you plan to pay when your order is ready.
+      type: select_one
+      options:
+      - Cash on Pickup
+      - Card on Pickup
+      - Mobile Payment
+      required: false
+    - id: 16
+      name: allergies
+      label: Allergies or Dietary Notes
+      hint: Please list any allergies, intolerances, or dietary requests. We cannot guarantee against cross-contamination.
       type: text
       options: []
+      required: false
+    - id: 17
+      name: notes
+      label: Additional Notes
+      hint: Any special requests or instructions for your order.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: customer_agreement
+      label: Order Confirmation
+      hint: Confirm that the order details above are correct before submitting.
+      type: select_one
+      options:
+      - 'Yes - I confirm my order'
+      - 'No - I need to review'
       required: true

@@ -1,65 +1,28 @@
 # Digital Competency Mapping Workshop Registration Form - Help Guide
 ## Purpose
-This guide explains the Digital Competency Mapping Workshop Registration Form. It will walk you through the steps and fields required to complete the form accurately and efficiently.
+This form registers a participant for a digital competency mapping workshop, where attendees identify and build the computer and online skills they need. It is for individuals signing up for themselves, as well as teachers or supervisors registering on behalf of a student or staff member. The form collects the participant's contact details, the workshop topic they prefer, their current skill level, and the specific skills they want to improve.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Select a workshop from the available options.
-2. Provide your name and email address.
-3. Choose a time zone for your workshop.
-4. Confirm your participant type (e.g., Yes/No).
-5. Optionally, provide additional comments or information about your participation.
+1. Enter the participant's full name and email, plus a phone number if helpful.
+2. Optionally name the organization or school the participant is attending on behalf of.
+3. Choose the workshop topic you want to attend and, if you have a preference, the date, time, and time zone.
+4. Indicate your current digital skill level and select all the skills you want to build.
+5. Add any preferences or questions, then submit the registration.
 
 ## Field-by-Field Explanation
+* **Participant Full Name** (text, required): The person registering for the workshop.
+* **Email** (email, required): Where the confirmation and workshop details will be sent.
+* **Phone Number** (text, optional): A way to reach you about the workshop.
+* **Organization or School** (text, optional): The employer, school, or organization you attend on behalf of.
+* **Workshop Topic** (select, required): The workshop you want to attend.
+* **Preferred Workshop Date** (date, optional): A date that works best for you.
+* **Preferred Workshop Time** (time, optional): A start time that works best for you.
+* **Time Zone** (select, optional): The time zone of your preferred time.
+* **Workshop Location** (text, optional): The venue or online platform where you expect to attend.
+* **Current Digital Skill Level** (select, required): Beginner, Intermediate, or Advanced.
+* **Skills You Want to Build** (select, required): The areas you want to improve, such as basic computer use, online safety, or spreadsheets.
+* **Participant Preferences** (text, optional): Accessibility, scheduling, or learning preferences.
+* **Comments or Questions** (text, optional): Anything else the organizers should know.
 
-* **Select a Workshop** (`workshop_selection`, `select_one`, required: false): This field allows you to choose which workshop you wish to attend. Please select "Yes" next to the workshop that interests you the most.
-
-* **Workshop Date** (`workshop_date`, `date`, required: false): This field is reserved for workshop dates but is currently not required due to its status. You can provide it if needed.
-
-* **Participant Name** (`participant_name`, `text`, required: false): Please enter your name as the participant in this field.
-
-* **Email** (`email`, `email`, required: false): Enter your email address in this field for contact purposes.
-
-* **Phone** (`phone`, `text`, required: false): Enter your phone number to enable easy communication regarding the workshop.
-
-* **Additional Information** (`note`, `note`, required: false): This field allows you to add any additional details about your participation or requirements you may need during the workshop.
-
-* **Workshop Category** (`workshop_category`, `select_one`, required: false): Indicate whether you're a workshop participant by selecting "Yes".
-
-* **Time Zone** (`time_zone`, `time`, required: false): Select your time zone to help with scheduling and planning.
-
-* **Participant Type** (`participant_type`, `select_one`, required: false): Confirm your participant type by choosing "Yes".
-
-* **Registration Time** (`registration_time`, `time`, required: false): Enter your registration time for this workshop.
-
-* **Registration Date** (`registration_date`, `date`, required: false): Enter your registration date for this workshop.
-
-* **Workshop Start Date** (`workshop_start_date`, `date`, required: false): Reserve this field for workshop start dates but is not currently required.
-
-* **Workshop Location** (`workshop_location`, `text`, required: false): Enter the location of the workshop if needed.
-
-* **Participant Email** (`participant_email`, `email`, required: false): Enter your email address again for reference.
-
-* **Participant Phone** (`participant_phone`, `text`, required: false): Enter your phone number for contact.
-
-* **Additional Information** (`note`, `note`, required: false): Add any extra details or preferences in this field.
-
-* **Workshop Notes** (`workshop_notes`, `note`, required: false): Enter notes about your workshop participation.
-
-* **Workshop Capacity** (`workshop_capacity`, `text`, required: false): This field is not currently required but may be used to track capacity.
-
-* **Participant Name** (`participant_name`, `text`, required: false): Enter your name again as the participant.
-
-* **Registration Status** (`registration_status`, `select_one`, required: false): Choose your registration status by selecting "Active" or "Inactive".
-
-* **Time Zone** (`time_zone`, `time`, required: false): Select your time zone for this workshop.
-
-* **Participant Category** (`participant_category`, `select_one`, required: false): Confirm your participant category by choosing "Yes".
-
-* **Workshop Participant Type** (`workshop_participant_type`, `select_one`, required: false): Indicate your workshop participant type by choosing "Yes".
-
-* **Participant Preferences** (`participant_preferences`, `text`, required: false): Enter any preferences or requirements you may have for the workshop.
-
-* **Comments** (`participant_comments`, `text`, required: false): Enter any comments about your participation in the workshop.
-
-Please fill out the form accurately and completely to ensure a smooth registration process.
+## Before publishing
+This form collects personal data for event registration, so confirm your privacy notice explains how you store and use it and who can see it. Set your workshop capacity and cancellation policy before sharing the form so late registrations and no-shows are handled consistently, and check whether the skill-level and skills questions match the content of each workshop you offer. If you run the workshop for participants under 18, confirm whether you need a parent or guardian consent step before publishing. Registering for the workshop does not grant a certificate or formal qualification, so avoid implying one.

@@ -1,99 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: rescue_application_form
+    title: Animal Rescue Adoption Application
     pages:
     - id: 1
-      name: adopters_application
-      label: Adopts Application
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Enter your full legal name
       type: text
       options: []
       required: true
     - id: 2
-      name: animal_id
-      label: Animal
-      hint: null
-      type: number
+      name: applicant_email
+      label: Email Address
+      hint: Enter a valid email address for follow-up
+      type: email
       options: []
       required: true
     - id: 3
-      name: rescue_date
-      label: Rescue Date
-      hint: null
-      type: date
+      name: contact_number
+      label: Contact Number
+      hint: Enter the best phone number to reach you
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: animal_id
+      label: Animal ID
+      hint: Enter the ID of the animal you are applying to adopt (from the listing)
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: adopter_message
-      label: Adopter Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: animal_type
       label: Animal Type
-      hint: null
+      hint: Select the type of animal you are applying for
       type: select_one
       options:
       - Dog
       - Cat
       - Other
       required: true
+    - id: 6
+      name: housing_type
+      label: Housing Type
+      hint: Select the type of home where the animal will live
+      type: select_one
+      options:
+      - House with Yard
+      - Apartment
+      - Other
+      required: true
     - id: 7
-      name: animal_color
-      label: Animal Color
-      hint: null
-      type: select_multiple
+      name: has_yard
+      label: Do You Have a Secure Outdoor Space?
+      hint: Select whether you have a secure yard or outdoor area
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 8
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: household_members
+      label: Household Members
+      hint: Briefly describe who lives in your household (adults, children, other pets)
       type: text
       options: []
       required: true
     - id: 9
-      name: adopter_details
-      label: Adopter Details
-      hint: null
+      name: adoption_experience
+      label: Prior Pet Ownership Experience
+      hint: Briefly describe your experience caring for pets
       type: text
       options: []
       required: false
     - id: 10
-      name: rescue_location
-      label: Rescue Location
-      hint: null
-      type: select_one
-      options:
-      - Home
-      - Office
-      - Other
-      required: false
-    - id: 11
-      name: adopter_signature
-      label: Adopter Signature
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: adopter_message
+      label: Why Do You Want to Adopt?
+      hint: Tell us why you would like to adopt this animal
       type: text
       options: []
+      required: true
+    - id: 11
+      name: rescue_location_preference
+      label: Preferred Adoption Location
+      hint: Select where you would like to meet or collect the animal
+      type: select_one
+      options:
+      - At the Shelter
+      - At a Foster Home
+      - Other
       required: false
+    - id: 12
+      name: adopter_signature
+      label: Applicant Signature
+      hint: Type your full name to confirm the information you provided is accurate
+      type: text
+      options: []
+      required: true

@@ -1,49 +1,33 @@
-# practitioner_agreement_form - Help Guide
+# Practitioner Agreement Form - Help Guide
+
 ## Purpose
-The "practitioner_agreement_form" is a form designed to collect information from practitioners. It is intended for use by healthcare professionals, researchers, or any individuals who work with patients. The purpose of this form is to obtain agreement from practitioners for certain activities or services.
+
+This form collects a practitioner's identifying and professional information and records their acknowledgment of an agreement governing their services with an organization. It is used by healthcare, education, or social-service organizations when onboarding or renewing a practitioner relationship. The form captures who is agreeing, to what, and for what period, so both parties have a clear written record before work begins.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the form fields with your details.
-2. Review each field carefully to ensure that you are providing accurate information.
-3. Submit the form once you have completed all required fields.
+1. Enter your full legal name, work email, phone, professional title, license number if applicable, and your organization or practice name.
+2. Select the agreement type and describe the services or responsibilities it covers.
+3. Enter the start date and, if known, the end or review date of the agreement.
+4. Review the compensation and full terms provided in the separate agreement document, select your acknowledgment choices, then type your name as a signature and date it.
 
 ## Field-by-Field Explanation
-### Field 1: form_label_1
-* **form_label_1** (`practitioner_agreement_form_1`, text, optional): Enter your name as it appears on your identification documents.
 
-### Field 2: form_label_2
-* **form_label_2** (`practitioner_agreement_form_2`, text, optional): Enter your professional title or position.
+* **Practitioner Full Name** (text, required): Legal name as on your credential or ID.
+* **Practitioner Email** (email, required): Work email for correspondence about the agreement.
+* **Practitioner Phone** (text, optional): Best daytime contact number.
+* **Professional Title** (text, required): Licensed title such as Physical Therapist, Nurse Practitioner, or Counselor.
+* **License or Credential Number** (text, optional): Professional license or certification number.
+* **Organization or Practice Name** (text, required): Employer, clinic, or practice.
+* **Agreement Type** (select_one, required): Independent contractor, employment, supervision/collaboration, services, or other.
+* **Description of Services** (text, required): Brief summary of duties covered.
+* **Agreement Start Date** (date, required): Effective date.
+* **Agreement End Date** (date, optional): End or review date; leave blank if open-ended.
+* **Compensation Terms Acknowledgment** (select_one, required): Confirm you have reviewed and agree, or flag questions.
+* **Terms and Conditions Acknowledgment** (select_one, required): Confirm you have read the full separate agreement document.
+* **Practitioner Signature (Type Full Name)** (text, required): Typed legal name as acknowledgment.
+* **Signature Date** (date, required): Date of acknowledgment.
 
-### Field 3: form_label_3
-* **form_label_3** (`practitioner_agreement_form_3`, text, optional): Describe your relationship with the patient or subject of the study.
+## Before publishing
 
-### Field 4: form_label_4
-* **form_label_4** (`practitioner_agreement_form_4`, text, optional): Specify the type of activity or service you are agreeing to.
-
-### Field 5: form_label_5
-* **form_label_5** (`practitioner_agreement_form_5`, text, optional): Enter the date of the activity or service start.
-
-### Field 6: form_label_6
-* **form_label_6** (`practitioner_agreement_form_6`, text, optional): Enter the expected completion date of the activity or service.
-
-### Field 7: form_label_7
-* **form_label_7** (`practitioner_agreement_form_7`, text, optional): List any other relevant details about the activity or service.
-
-### Field 8: form_label_8
-* **form_label_8** (`practitioner_agreement_form_8`, text, optional): Describe any risks or concerns associated with the activity or service.
-
-### Field 9: form_label_9
-* **form_label_9** (`practitioner_agreement_form_9`, text, optional): List any other relevant details or comments.
-
-### Field 10: form_label_10
-* **form_label_10** (`practitioner_agreement_form_10`, text, optional): Confirm that you have read and understand the terms of the agreement.
-
-### Field 11: form_label_11
-* **form_label_11** (`practitioner_agreement_form_11`, text, optional): Provide any other comments or feedback about the form.
-
-## Tips
-* Please ensure that you are providing accurate and truthful information.
-* Review the form carefully before submission to avoid errors.
-* If you are unsure about any field, consult the form's original creator or maintainer.
+This form records an acknowledgment — it is not itself a binding employment or contractor contract, and a typed name is not a qualified electronic signature unless your jurisdiction and process make it one. Have legal or HR review the underlying agreement document for your jurisdiction, compensation structure, and credentialing requirements, and do not use this form to collect sensitive background, health, or financial information beyond what the agreement requires. Store completed forms as confidential personnel records with restricted access, and make clear how and when either party may request changes or terminate. Avoid any language implying that submission alone guarantees engagement or credentialing.

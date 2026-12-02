@@ -1,66 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: independent_consultant_customer_information_form
+    title: Independent Consultant Client Intake
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name, as you would like it to appear in our records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Your primary business email — where we will send your welcome information.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Best daytime number, e.g. (555) 123-4567.
       type: text
       options: []
       required: false
     - id: 5
       name: company
-      label: Company
-      hint: null
+      label: Company or Practice Name
+      hint: The business name you operate under. Leave blank if you work under your own name.
       type: text
       options: []
       required: false
     - id: 6
       name: job_title
-      label: Job Title
-      hint: null
+      label: Professional Title
+      hint: How you describe yourself professionally, e.g. "Management Consultant" or "Freelance Designer".
       type: text
       options: []
       required: false
     - id: 7
       name: role
-      label: Role
-      hint: null
+      label: Role in Your Business
+      hint: Which best describes your position?
       type: select_one
       options:
-      - CEO
-      - Partner
       - Owner
+      - Partner
       - Manager
       - Employee
+      - Contractor
       required: false
     - id: 8
       name: job_function
-      label: Job Function
-      hint: null
+      label: Areas You Work In
+      hint: Select all the functions your work covers.
       type: select_multiple
       options:
       - Sales
@@ -68,143 +68,85 @@ inputSchema:
       - Finance
       - Operations
       - Development
+      - Other
       required: false
     - id: 9
       name: address
-      label: Address
-      hint: null
+      label: Street Address
+      hint: Street and number of your business or mailing address.
       type: text
       options: []
       required: false
     - id: 10
       name: city
       label: City
-      hint: null
+      hint: City where you are based.
       type: text
       options: []
       required: false
     - id: 11
       name: state
-      label: State
-      hint: null
-      type: select_one
-      options:
-      - AK
-      - AL
-      - AR
-      - AZ
-      - '... (all 50 states) ...'
+      label: State or Province
+      hint: State, province, or region — spell it out or use the standard abbreviation.
+      type: text
+      options: []
       required: false
     - id: 12
       name: postal_code
       label: Postal Code
-      hint: null
+      hint: ZIP code or postal code for your address.
       type: text
       options: []
       required: false
     - id: 13
       name: country
       label: Country
-      hint: null
+      hint: Country where your business is located.
       type: text
       options: []
       required: false
     - id: 14
       name: website
-      label: Website
-      hint: null
+      label: Website or Portfolio Link
+      hint: A URL where we can see your work, e.g. https://example.com. Optional.
       type: text
       options: []
       required: false
     - id: 15
       name: industry
       label: Industry
-      hint: null
+      hint: The industry you primarily serve or consult in, e.g. healthcare, retail, technology.
       type: text
       options: []
       required: false
     - id: 16
-      name: job_function_2
-      label: Job Function 2
-      hint: null
-      type: select_multiple
-      options:
-      - Sales
-      - Marketing
-      - Finance
-      - Operations
-      - Development
-      required: false
-    - id: 17
-      name: job_title_2
-      label: Job Title 2
-      hint: null
-      type: select_one
-      options:
-      - CEO
-      - Partner
-      - Owner
-      - Manager
-      - Employee
-      required: false
-    - id: 18
-      name: job_title_3
-      label: Job Title 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: job_title_4
-      label: Job Title 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
       name: company_type
-      label: Company Type
-      hint: null
+      label: Business Structure
+      hint: How your business is legally organized, if applicable.
       type: select_one
       options:
       - LLC
       - Corporation
       - Sole Proprietor
       - Partnership
+      - Not Yet Registered
       - Other
       required: false
-    - id: 21
+    - id: 17
       name: company_size
-      label: Company Size
-      hint: null
-      type: text
-      options: []
+      label: Team Size
+      hint: Including yourself — pick the closest range.
+      type: select_one
+      options:
+      - Just Me
+      - 2 to 10 People
+      - 11 to 50 People
+      - More Than 50 People
       required: false
-    - id: 22
+    - id: 18
       name: annual_revenue
-      label: Annual Revenue
-      hint: null
+      label: Approximate Annual Revenue (USD)
+      hint: A rough figure helps us suggest the right level of service. Entirely optional.
       type: number
-      options: []
-      required: false
-    - id: 23
-      name: job_title_5
-      label: Job Title 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: job_title_6
-      label: Job Title 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: job_title_7
-      label: Job Title 7
-      hint: null
-      type: text
       options: []
       required: false

@@ -1,64 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: daily_activity_log_form
+    title: Entertainment Program Daily Activity Log
     pages:
     - id: 1
       name: activity_log_form
-      label: Daily Activity Log Form
-      hint: null
+      label: Logged By
+      hint: Name of the staff member completing this log entry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: date_logged
       label: Date Logged
-      hint: null
+      hint: The program day this activity belongs to.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: activity_name
       label: Activity Name
-      hint: null
+      hint: What ran, for example Face Painting Booth or Opening Ceremony Rehearsal.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: activity_type
       label: Activity Type
-      hint: null
+      hint: Pick the category that best fits the session.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Performance
+      - Game or Contest
+      - Workshop or Class
+      - Craft Session
+      - Meet and Greet
+      - Other
+      required: true
     - id: 5
       name: start_time
       label: Start Time
-      hint: null
+      hint: When the activity actually began, not when it was scheduled.
       type: time
       options: []
-      required: false
+      required: true
     - id: 6
       name: end_time
       label: End Time
-      hint: null
+      hint: When the last participant left or the session was closed down.
       type: time
       options: []
       required: false
     - id: 7
       name: location
       label: Location
-      hint: null
+      hint: Stage, room, tent, or area where the activity took place.
       type: text
       options: []
       required: false
     - id: 8
       name: notes
-      label: Notes
-      hint: null
+      label: Attendance, Highlights, and Issues
+      hint: Rough headcount, what went well, and any problems or safety concerns.
       type: note
       options: []
       required: false

@@ -1,127 +1,51 @@
-# Dance Studio COVID 19 Release Form - Help Guide
+# Dance Studio COVID-19 Release Form - Help Guide
+
 ## Purpose
-The Dance Studio COVID 19 Release Form is a document that helps the dance studio staff assess the risk of COVID-19 exposure and take necessary precautions to protect the health and safety of students, faculty, and staff.
+
+The Dance Studio COVID-19 Release Form is completed by students, faculty, staff, and visiting faculty before they enter the studio, so the studio can screen for recent COVID-19 symptoms, exposure, and travel. It also collects emergency contact details and captures the participant's (or a parent or guardian's) consent to the studio's release terms and to seeking emergency medical care if needed. The studio uses this information to keep its classes, rehearsals, and facilities safer and to have the contact details it needs in an emergency.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in your first name and last name in the respective fields.
-2. Enter your email address to ensure we can contact you in case of any issues.
-3. Provide your birth date to help us understand your age.
-4. Enter your phone number so we can contact you if needed.
-5. Indicate your vaccination status regarding COVID-19.
-6. Answer the questions about your travel history and symptoms.
-7. Provide information about your emergency contact.
-8. Sign and date the form to confirm your understanding and consent.
+1. Enter your full legal name, birth date, and contact details so the studio can identify you and reach you.
+2. Choose the role that best describes you (student, faculty, staff, visiting faculty, or a parent or guardian completing the form for a minor).
+3. Provide the name, phone, and relationship of your emergency contact.
+4. Answer the COVID-19 screening questions honestly, based on your current symptoms, recent exposure, and travel.
+5. List any medications, allergies, or medical conditions staff should know about.
+6. Choose whether you authorize emergency medical treatment, confirm any parental consent for a minor, and agree to the release terms.
+7. Type your full name as your signature and enter today's date.
 
 ## Field-by-Field Explanation
-- **First Name**: Enter your first name as it appears on your ID or passport.
-  - Type: text
-  - Required: true
-- **Last Name**: Enter your last name as it appears on your ID or passport.
-  - Type: text
-  - Required: true
-- **Email**: Enter your email address where you can be reached.
-  - Type: email
-  - Required: true
-- **Birth Date**: Enter your birth date in MM/DD/YYYY format (e.g., 01/01/1999).
-  - Type: date
-  - Required: true
-- **Phone**: Enter your phone number where we can reach you.
-  - Type: text
-  - Required: true
-- **First Name (Emergency Contact)**: Enter the first name of the emergency contact person.
-  - Type: text
-  - Required: true
-- **Last Name (Emergency Contact)**: Enter the last name of the emergency contact person.
-  - Type: text
-  - Required: true
-- **Phone (Emergency Contact)**: Enter the phone number of the emergency contact person.
-  - Type: text
-  - Required: true
-- **Guardian Consent**: Indicate if you are the parent or legal guardian of the minor.
-  - Type: select_one
-  - Required: true
-- **Adult Consent**: Indicate if you are the adult responsible for this minor.
-  - Type: select_one
-  - Required: true
-- **Faculty Consent**: Indicate if you are a faculty member.
-  - Type: select_one
-  - Required: true
-- **Visiting Faculty Consent**: Indicate if you are a visiting faculty member.
-  - Type: select_one
-  - Required: true
-- **Vaccination Status**: Indicate your vaccination status regarding COVID-19.
-  - Type: select_one
-  - Required: true
-- **Have you had any COVID-19 symptoms?**: Check if you have experienced any COVID-19 symptoms.
-  - Type: select_multiple
-  - Required: true
-- **Have you tested negative for COVID-19?**: Check if you have tested negative for COVID-19.
-  - Type: select_multiple
-  - Required: true
-- **Travel History (past 10 days)**: Describe your travel history in the past 10 days.
-  - Type: text
-  - Required: true
-- **Country of Last Travel**: Enter the country where you last traveled.
-  - Type: text
-  - Required: false
-- **Last Travel Date**: Enter the date of your last travel.
-  - Type: date
-  - Required: true
-- **Exposure History (past 14 days)**: Describe any close contact with anyone diagnosed with COVID-19 in the past 14 days.
-  - Type: text
-  - Required: true
-- **Location of Last Exposure**: Describe the location of your last exposure.
-  - Type: text
-  - Required: false
-- **Have you had close contact with anyone diagnosed with COVID-19?**: Check if you had close contact with anyone diagnosed with COVID-19.
-  - Type: select_multiple
-  - Required: true
-- **Symptoms**: Check any COVID-19 symptoms you are experiencing.
-  - Type: select_multiple
-  - Required: true
-- **Medication or Allergies**: List any medications or allergies you have.
-  - Type: text
-  - Required: false
-- **Emergency Services**: Describe any emergency services you need.
-  - Type: text
-  - Required: true
-- **Date**: Sign and date the form to confirm your understanding and consent.
-  - Type: date
-  - Required: true
-- **Student Consent**: Indicate if you understand and agree to the terms.
-  - Type: select_one
-  - Required: true
-- **Adult Consent 2**: Indicate if you are the adult responsible.
-  - Type: select_one
-  - Required: false
-- **Relationship to Minor**: Describe your relationship to the minor.
-  - Type: text
-  - Required: true
-- **Emergency Contact Address**: Enter the address of the emergency contact person.
-  - Type: text
-  - Required: false
-- **Phone (Emergency Contact)**: Enter the phone number of the emergency contact person.
-  - Type: text
-  - Required: true
-- **Email (Emergency Contact)**: Enter the email address of the emergency contact person.
-  - Type: email
-  - Required: false
-- **Relationship to Emergency Contact**: Describe your relationship to the emergency contact person.
-  - Type: text
-  - Required: true
-- **Guardian Consent 2**: Indicate if you are the guardian.
-  - Type: select_one
-  - Required: true
-- **Phone (Emergency Contact 2)**: Enter the phone number of the emergency contact person.
-  - Type: text
-  - Required: false
-- **Email (Emergency Contact 2)**: Enter the email address of the emergency contact person.
-  - Type: email
-  - Required: false
+
+- **First Name / Last Name**: Your legal name as shown on your government-issued ID. (Required)
+- **Birth Date**: Your date of birth, used to confirm whether parental consent is needed for a minor. (Required)
+- **Email**: Where the studio can send you a copy of the completed release. (Required)
+- **Phone**: A number where the studio can reach you during class hours. (Required)
+- **Role at the Studio**: Whether you are a student, faculty, staff, visiting faculty, or a parent or guardian completing the form for a minor. (Required)
+- **Emergency Contact First Name / Last Name / Relationship to Participant**: Who the studio should contact in an emergency and how they are related to you. (Required)
+- **Emergency Contact Phone**: A number where the emergency contact can be reached right away. (Required)
+- **Emergency Contact Email / Address**: Optional ways to reach the emergency contact. (Optional)
+- **Vaccination Status**: Used to follow the studio's own indoor-safety policies. You may select "Prefer not to say." (Required)
+- **Are You Currently Experiencing Any COVID-19 Symptoms?** and **Symptoms You Are Experiencing**: Screens for symptoms on the day you enter the studio; list all that apply or leave blank. (Required / Optional)
+- **Have You Recently Tested Negative for COVID-19?**: Indicates whether you have a recent negative test result to share. (Required)
+- **Have You Had Close Contact With Anyone Diagnosed With COVID-19?**: Close contact means being within about 6 feet of someone for 15 minutes or more in the past 14 days. (Required)
+- **Exposure History / Location of Last Exposure**: Describe any known exposure, or write "None." (Optional)
+- **Travel History (Past 10 Days) / Country of Last Travel / Last Travel Date**: Destinations and dates only if you traveled. (Optional)
+- **Medications, Allergies, and Medical Conditions**: Anything staff should know to help you in an emergency. (Optional)
+- **Emergency Medical Authorization**: Whether you allow studio staff to call for emergency services and seek care for you if you cannot consent. (Required)
+- **Parent or Guardian Consent**: Confirms you are a parent or legal guardian of a minor participant. (Required)
+- **Acknowledgment and Release Consent**: Confirms you have read the release terms and agree to them. (Required)
+- **Full Name (Typed Signature) / Date Signed**: Your typed full name acts as your signature; the date is today's date. (Required)
+
+## Before Publishing
+
+- This form collects health-related screening information (symptoms, vaccination status, and exposure). Keep these answers confidential and restrict access to staff who need them, and follow your local rules for storing and destroying health and personal information.
+- Review the release and emergency-medical-authorization language with a lawyer before publishing. This form is a template and does not itself make the studio legally compliant or immune from liability.
+- This form is a screening tool, not a medical evaluation, and does not guarantee a COVID-free environment. Do not imply that it replaces current public-health guidance from local or national health authorities.
+- Do not use vaccination status to discriminate against participants in a way that violates local or national anti-discrimination or privacy law. Check what is permitted in your jurisdiction before acting on it.
+- Because it covers minors, confirm the age threshold in your jurisdiction and make sure a parent or legal guardian (not just any adult) completes the consent questions for a minor.
 
 ## Tips
-- Please answer all questions honestly and accurately.
-- If you are unsure about any question, please ask the staff for clarification.
-- If you have any concerns or questions, please do not hesitate to contact us.
+
+- Answer the screening questions honestly; the form works only if the information is accurate on the day you attend class.
+- If you are unsure how to answer a question, ask studio staff before submitting.
+- If you develop symptoms after submitting, contact the studio rather than simply attending class.

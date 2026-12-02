@@ -12,75 +12,75 @@
 inputSchema:
   type: object
   properties:
-    title: private_prayer_request_form
+    title: Private Prayer Request Form
     pages:
     - id: 1
       name: name
-      label: Name
-      hint: null
+      label: Your Name
+      hint: First and last name, seen only by the prayer team.
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Your Email Address
+      hint: Only used if the prayer team wants to follow up with you personally.
       type: email
       options: []
       required: true
     - id: 3
       name: prayer_request
-      label: Prayer Request
-      hint: null
+      label: Your Prayer Request
+      hint: Share as much or as little detail as you are comfortable with.
       type: text
       options: []
       required: true
     - id: 4
       name: prayer_request_date
-      label: Prayer Request Date
-      hint: null
+      label: Date Submitted
+      hint: Today's date — when you are sending this request.
       type: date
       options: []
       required: true
     - id: 5
       name: prayer_response
-      label: Prayer Response
-      hint: null
+      label: Prayer Team Follow-Up Notes
+      hint: For prayer team use — notes from any call, visit, or follow-up conversation.
       type: text
       options: []
       required: false
     - id: 6
       name: prayer_response_date
-      label: Prayer Response Date
-      hint: null
+      label: Follow-Up Date
+      hint: For prayer team use — date of the most recent follow-up.
       type: date
       options: []
       required: false
     - id: 7
       name: church
-      label: Church
-      hint: null
+      label: Your Church or Congregation
+      hint: Which campus or congregation you attend, if any.
       type: text
       options: []
       required: true
     - id: 8
       name: prayer_requestor
-      label: Prayer Requestor
-      hint: null
+      label: Requesting On Behalf Of
+      hint: Leave blank if the request is for yourself; otherwise write the person's name, with their knowledge.
       type: text
       options: []
-      required: true
+      required: false
     - id: 9
       name: assigned_to
-      label: Assigned to
-      hint: null
+      label: Assigned Prayer Partner
+      hint: For prayer team use — which member will be praying for and following up on this request.
       type: text
       options: []
       required: false
     - id: 10
       name: assigned_date
-      label: Assigned Date
-      hint: null
+      label: Assignment Date
+      hint: For prayer team use — date the request was assigned.
       type: date
       options: []
       required: false

@@ -15,136 +15,98 @@ inputSchema:
     title: Student Artwork Submission Form Template
     pages:
     - id: 1
-      name: student_artwork_submission_form
-      label: Student Artwork Submission Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: name
+      name: student_name
       label: Student Name
-      hint: null
+      hint: Enter the student's full name as it should appear on the submission.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: artwork_title
       label: Artwork Title
-      hint: null
+      hint: Give the artwork a title.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: artwork_description
+      label: Artwork Description
+      hint: Describe the medium, concept, or process behind the work.
       type: text
       options: []
       required: false
     - id: 4
       name: category
-      label: Category
-      hint: null
+      label: Art Category
+      hint: Select the category that best fits the artwork.
       type: select_one
       options:
-      - Art 1
-      - Art 2
-      - Art 3
-      required: false
+      - Painting
+      - Drawing
+      - Photography
+      - Digital Art
+      - Sculpture
+      - Mixed Media
+      - Other
+      required: true
     - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: image
+      label: Image or File Link
+      hint: Paste a link to the artwork image or file, or enter the location where a physical piece was dropped off.
+      type: text
       options: []
       required: false
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: artwork_description
-      label: Artwork Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: image
-      label: Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: submission_type
       label: Submission Type
-      hint: null
+      hint: Choose how the artwork is being submitted.
       type: select_one
       options:
       - Online Submission
       - Physical Submission
-      required: false
-    - id: 10
+      required: true
+    - id: 7
       name: submission_date
       label: Submission Date
-      hint: null
+      hint: Enter the date the artwork was submitted.
       type: date
       options: []
       required: false
-    - id: 11
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: school_name
-      label: School Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: teacher_name
-      label: Teacher Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
+    - id: 8
       name: student_grade
       label: Student Grade
-      hint: null
+      hint: Select the student's grade range.
       type: select_one
       options:
       - 9th - 12th
       - 6th - 8th
       - Other
       required: false
-    - id: 15
-      name: teacher_name
-      label: Teacher Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: student_artwork_id
-      label: Student Artwork ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
+    - id: 9
       name: school_name
       label: School Name
-      hint: null
+      hint: Enter the name of the student's school.
       type: text
       options: []
       required: false
-    - id: 18
+    - id: 10
+      name: teacher_name
+      label: Teacher Name
+      hint: Enter the name of the referring or supervising teacher.
+      type: text
+      options: []
+      required: false
+    - id: 11
       name: teacher_email
       label: Teacher Email
-      hint: null
+      hint: Enter the teacher's email address for follow-up questions.
       type: email
+      options: []
+      required: false
+    - id: 12
+      name: student_artwork_id
+      label: Artwork ID
+      hint: Enter the reference ID assigned to this artwork, if one was provided.
+      type: text
       options: []
       required: false

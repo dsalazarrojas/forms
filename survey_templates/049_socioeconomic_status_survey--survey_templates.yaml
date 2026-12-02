@@ -1,52 +1,63 @@
 inputSchema:
   type: object
   properties:
-    title: socioeconomic_status_survey
+    title: "Socioeconomic Status Survey"
     pages:
     - id: 1
       name: household_income
-      label: household_income
-      hint: null
-      type: number
-      options: []
+      label: Household Income
+      hint: Select the total annual income for your household before taxes.
+      type: select_one
+      options:
+      - Under $25,000
+      - $25,000 - $49,999
+      - $50,000 - $74,999
+      - $75,000 - $99,999
+      - $100,000 or more
+      - Prefer not to say
       required: true
     - id: 2
       name: education_level
-      label: education_level
-      hint: null
+      label: Education Level
+      hint: Select the highest level of education completed by an adult in your household.
       type: select_one
       options:
       - Less than High School
-      - High School Diploma
+      - High School Diploma or GED
+      - Some College
+      - Associate Degree
+      - Bachelor's Degree
       - Postgraduate Degree
-      - Other
+      - Prefer not to say
       required: true
     - id: 3
       name: household_type
-      label: household_type
-      hint: null
-      type: select_multiple
+      label: Household Type
+      hint: Choose the option that best describes your household structure.
+      type: select_one
       options:
-      - Single Parent
-      - Single Couple
-      - Multi-parent
-      - Couple
+      - Single parent
+      - Couple with children
+      - Couple without children
+      - Single adult
+      - Multi-generational
       - Other
       required: true
     - id: 4
       name: family_size
-      label: family_size
-      hint: null
+      label: Family Size
+      hint: Enter how many people live in your household, including yourself.
       type: number
       options: []
       required: false
     - id: 5
       name: employment_status
-      label: employment_status
-      hint: null
+      label: Employment Status
+      hint: Select the employment status of the household's primary earner.
       type: select_one
       options:
-      - Employed
+      - Employed full-time
+      - Employed part-time
       - Unemployed
       - Student
       - Retired
@@ -54,8 +65,8 @@ inputSchema:
       required: true
     - id: 6
       name: household_language
-      label: household_language
-      hint: null
+      label: Primary Language Spoken at Home
+      hint: Select the main language spoken by your household.
       type: select_one
       options:
       - English
@@ -66,15 +77,23 @@ inputSchema:
       required: true
     - id: 7
       name: household_age
-      label: household_age
-      hint: null
-      type: number
-      options: []
+      label: Age Range
+      hint: Select the age range of the household's primary earner.
+      type: select_one
+      options:
+      - Under 18
+      - 18 - 24
+      - 25 - 34
+      - 35 - 44
+      - 45 - 54
+      - 55 - 64
+      - 65 or older
+      - Prefer not to say
       required: true
     - id: 8
       name: household_occupation
-      label: household_occupation
-      hint: null
+      label: Occupation Type
+      hint: Select the occupation types that apply to the adults in your household.
       type: select_multiple
       options:
       - Blue Collar
@@ -85,19 +104,12 @@ inputSchema:
       required: true
     - id: 9
       name: household_location
-      label: household_location
-      hint: null
+      label: Household Location
+      hint: Select the type of area where your household is located.
       type: select_one
       options:
       - City
       - Suburbs
       - Rural
       - Other
-      required: true
-    - id: 10
-      name: household_income
-      label: household_income
-      hint: null
-      type: number
-      options: []
       required: true

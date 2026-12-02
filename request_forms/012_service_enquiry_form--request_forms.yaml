@@ -5,122 +5,83 @@ inputSchema:
     pages:
     - id: 1
       name: first_name
-      label: First name
-      hint: null
+      label: First Name
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: Last name
-      hint: null
+      label: Last Name
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your email so we can reply to your enquiry.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: service_type
-      label: Service type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: enquiry_message
-      label: Enquiry message
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number where we can reach you if needed.
       type: text
       options: []
       required: false
+    - id: 5
+      name: service_type
+      label: Service You Are Interested In
+      hint: Select the service you would like to learn more about.
+      type: select_one
+      options:
+      - Consultation
+      - Installation
+      - Maintenance and Repair
+      - Training
+      - Quote Request
+      - Other
+      required: true
     - id: 6
       name: service_location
-      label: Service location
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      label: Service Location
+      hint: Enter the address or location where you need the service.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: phone_number
-      label: Phone number
-      hint: null
-      type: text
+      name: preferred_date
+      label: Preferred Date
+      hint: Select a preferred date for the service, if applicable.
+      type: date
       options: []
       required: false
     - id: 8
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: service_time
-      label: Service time
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: service_date
-      label: Service date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: service_time
-      label: Service time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
       name: service_frequency
-      label: Service frequency
-      hint: null
+      label: How Often Do You Need This Service?
+      hint: Select how frequently you expect to need this service.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - One-time
+      - Weekly
+      - Monthly
+      - Ongoing
       required: false
-    - id: 14
-      name: enquiry_details
-      label: Enquiry details
-      hint: null
+    - id: 9
+      name: enquiry_message
+      label: Tell Us More About Your Enquiry
+      hint: Describe your request, questions, or requirements in a few sentences.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: assigned_tool
-      label: Assigned tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: report
-      label: Report
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
+    - id: 10
+      name: contact_consent
+      label: I agree to be contacted about my enquiry
+      hint: Select Yes to allow us to contact you regarding this request.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

@@ -12,38 +12,70 @@
 inputSchema:
   type: object
   properties:
-    title: theme-park-attraction-inquiry-form
+    title: Theme Park Attraction Inquiry Form
     pages:
     - id: 1
-      name: theme_park_attraction_inquiry_form_page1
-      label: theme-park-attraction-inquiry-form-page1-label
-      hint: null
-      type: select_one
-      options:
-      - Ride 1
-      - Ride 2
-      - Ride 3
-      - Ride 4
-      - Ride 5
-      required: false
-    - id: 2
-      name: theme_park_attraction_inquiry_form_page1
-      label: theme-park-attraction-inquiry-form-page1-label
-      hint: null
+      name: attraction_name
+      label: Attraction or Ride Name
+      hint: Enter the name of the attraction or ride your inquiry is about.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: theme_park_attraction_inquiry_form_page1
-      label: theme-park-attraction-inquiry-form-page1-label
-      hint: null
+      required: true
+    - id: 2
+      name: visit_date
+      label: Visit Date
+      hint: Select the date you visited the park, or the date you plan to visit.
       type: date
       options: []
       required: false
+    - id: 3
+      name: inquiry_type
+      label: Type of Inquiry
+      hint: Choose the category that best describes your message so it reaches the right team.
+      type: select_one
+      options:
+      - General Question
+      - Complaint or Concern
+      - Suggestion
+      - Lost or Found Item
+      - Accessibility Question
+      - Other
+      required: true
     - id: 4
-      name: theme_park_attraction_inquiry_form_page1
-      label: theme-park-attraction-inquiry-form-page2-label
-      hint: null
+      name: inquiry_details
+      label: Your Inquiry
+      hint: Describe your question, concern, or suggestion in as much detail as possible.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: contact_name
+      label: Your Name
+      hint: Enter your full name so we can address your inquiry properly.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: contact_email
+      label: Email Address
+      hint: Enter an email address if you would like a written response.
+      type: email
+      options: []
+      required: false
+    - id: 7
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number if you prefer to be contacted by phone.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: preferred_contact
+      label: How Should We Contact You?
+      hint: Select how you would like guest services to follow up, if at all.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - No Contact Needed
       required: false

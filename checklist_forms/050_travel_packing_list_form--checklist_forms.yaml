@@ -12,85 +12,96 @@
 inputSchema:
   type: object
   properties:
-    title: travel_packing_list_form
+    title: Travel Packing List Planner
     pages:
     - id: 1
       name: destination
       label: Destination
-      hint: null
+      hint: Where you are headed - the climate and activities there drive what you need to pack.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: travel_date
-      label: Travel Date
-      hint: null
+      label: Departure Date
+      hint: The day you leave - close dates mean less room for last-minute shopping.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: travel_time
-      label: Travel Time
-      hint: null
-      type: time
+      name: trip_duration
+      label: Trip Length
+      hint: How many days and nights you will be away - this sets how much of everything to pack.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: packing_list
-      label: Packing List
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: trip_type
+      label: Trip Type
+      hint: Pick the style of trip so the rest of the list matches what you will actually be doing.
+      type: select_one
+      options:
+      - Beach and warm weather
+      - City sightseeing
+      - Business
+      - Camping and outdoors
+      - Winter sports
+      - Other
+      required: true
     - id: 5
       name: items_to_pack
-      label: Items to Pack
-      hint: null
+      label: Everyday Essentials
+      hint: Tick each essential as it goes into the bag.
       type: select_multiple
       options:
-      - item1
-      - item2
-      - item3
+      - Toiletries kit
+      - Phone charger and power adapter
+      - Medications
+      - Sunscreen and insect repellent
+      - Reusable water bottle
+      - Travel document wallet
+      - Entertainment (books or downloads)
+      - Laundry bag
       required: false
     - id: 6
       name: clothing
-      label: Clothing
-      hint: null
+      label: Clothing Plan
+      hint: List the clothing pieces you plan to bring, roughly one outfit per day plus one spare.
       type: text
       options: []
       required: false
     - id: 7
       name: shoes
       label: Shoes
-      hint: null
+      hint: Note the pairs you are taking - worn pairs travel in your day bag, spare pairs in the suitcase.
       type: text
       options: []
       required: false
     - id: 8
       name: accessories
       label: Accessories
-      hint: null
+      hint: Hats, belts, jewelry, sunglasses, umbrellas, or anything seasonal your destination calls for.
       type: text
       options: []
       required: false
     - id: 9
       name: documents
       label: Documents
-      hint: null
+      hint: ID, tickets, reservations, insurance details, and any health documents your destination requires.
       type: text
       options: []
       required: false
     - id: 10
       name: electronics
       label: Electronics
-      hint: null
+      hint: Devices you are bringing, with their chargers, adapters, and batteries counted separately.
       type: text
       options: []
       required: false
     - id: 11
       name: miscellaneous
       label: Miscellaneous
-      hint: null
+      hint: Everything else - snacks, first-aid extras, gifts, or gear specific to your trip type.
       type: text
       options: []
       required: false

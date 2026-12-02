@@ -12,61 +12,77 @@
 inputSchema:
   type: object
   properties:
-    title: union_membership_exit_offboarding_form
+    title: Union Membership Exit Offboarding Form
     pages:
     - id: 1
       name: member_id
       label: Member ID
-      hint: null
+      hint: Enter your union membership ID as it appears on your membership card or statement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reason_for_leaving
-      label: reason_for_leaving
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name so we can match this request to your membership record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: date_last_active
-      label: date_last_active
-      hint: null
-      type: date
+      name: contact_email
+      label: Contact Email
+      hint: Optional. Provide an email address where we can send a confirmation that your request was received.
+      type: email
       options: []
       required: false
     - id: 4
-      name: time_last_active
-      label: time_last_active
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: last_active_time
-      label: last_active_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: reason_for_membership_cancellation
-      label: reason_for_membership_cancellation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: last_active_date
-      label: last_active_date
-      hint: null
+      name: submission_date
+      label: Date Submitted
+      hint: Select today's date, the day you are submitting this request.
       type: date
+      options: []
+      required: true
+    - id: 5
+      name: effective_date
+      label: Desired Membership End Date
+      hint: Select the date you want your union membership to end. Dues may be owed through this date.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: leaving_reason
+      label: Reason for Leaving
+      hint: Select the option that best describes why you are ending your union membership.
+      type: select_one
+      options:
+      - Retirement
+      - Change of employer
+      - Job loss or layoff
+      - Relocation
+      - Dissatisfaction with union representation
+      - Financial hardship
+      - Other
+      required: true
+    - id: 7
+      name: reason_details
+      label: Additional Details
+      hint: Optional. Add any detail about your reason for leaving that you want the union to know.
+      type: text
       options: []
       required: false
     - id: 8
-      name: reason_for_cancellation
-      label: reason_for_cancellation
-      hint: null
-      type: text
+      name: last_dues_date
+      label: Last Dues Payment Date
+      hint: Optional. Enter the date of your most recent dues payment so we can reconcile your account.
+      type: date
       options: []
       required: false
+    - id: 9
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Select "Yes, I understand" to confirm you understand that membership ends on the date you chose and that any dues owed through that date remain payable.
+      type: select_one
+      options:
+      - Yes, I understand
+      - I have questions
+      required: true

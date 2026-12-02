@@ -1,22 +1,45 @@
-# short_story_contest_voting - Help Guide
+# Short Story Contest Voting Ballot - Help Guide
+
 ## Purpose
-The short_story_contest_voting form is designed to collect user feedback and ratings for a short story contest. It allows users to vote and rate submissions, providing an easy way for contest participants to engage with each other and help determine the winning story.
+
+Readers of the contest's published shortlist use this ballot to vote for their favorite story and rate it on a five-point scale. Each ballot records who voted, which entry number and title they chose, and any feedback they want passed along to the author. Organizers use the ballots to award the reader-choice prize and to confirm that each reader submitted only one vote.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the form completely, including all required fields (none are currently marked as required).
-2. For fields with options, select one or multiple options that apply to you.
-3. Enter your email address and phone number (if you wish to provide them).
-4. Share your feedback and comments in the "Feedback" and "Reader Comments" fields.
-5. Click the "Submit Vote" button to confirm your vote.
+1. Enter **Your Name** and **Email Address** so organizers can verify your ballot.
+2. Find the story you want on the official reading list and enter its **Story Entry Number**.
+3. Type the **Story Title** as a cross-check against the entry number.
+4. Choose your **Overall Rating** from five (Outstanding) down to one (Poor).
+5. Optionally leave **Feedback For The Author** describing what worked in the story.
+6. Choose whether to receive results in the **Results And Updates Opt-In**.
+7. Answer the **Ballot Confirmation** honestly, then submit.
 
 ## Field-by-Field Explanation
-* **Vote For Story**: This field allows you to select one story to vote for.
-* **Vote Rating**: Rate the selected story from 1 to 100.
-* **Feedback**: Share any feedback or comments about the stories you've voted for.
-* **Email Address**: Enter your email address if you wish to be contacted with contest updates or results.
-* **Phone Number**: Enter your phone number if you wish to be contacted for any reason related to the contest (optional).
-* **Reader Comments**: Share any comments or feedback about the stories you've voted for.
-* **Has Reader Voted**: Select all options that apply to you, indicating that you have voted for this story.
-* **Submit Vote**: Confirm your vote by selecting one option from the list. This does not affect the contest outcome, it's just for tracking purposes.
+
+### Your Name
+*   Text. Identifies you on the eligible voter list. Required.
+
+### Email Address
+*   Email. Confirms one ballot per reader; also used for results if you opt in. Required.
+
+### Story Entry Number
+*   Number. The entry number printed beside the story on the reading list. Required.
+
+### Story Title
+*   Text. The title of your chosen story, used to catch typos in the entry number.
+
+### Overall Rating
+*   Select one. Five-point scale from 5 - Outstanding to 1 - Poor. Required.
+
+### Feedback For The Author
+*   Text. A short comment about the story, shared with authors anonymously if at all.
+
+### Results And Updates Opt-In
+*   Select one. Yes or No — whether you want winner announcements by email.
+
+### Ballot Confirmation
+*   Select one. Confirms you read the full story and are casting only this one ballot. Required.
+
+## Before Publishing
+
+Update the help text each round to point at the current reading list so entry numbers match what voters see, since mismatched numbering is the most common ballot error. Decide how one-vote-per-reader is enforced — duplicate email checks or manual review — and state it publicly to deter repeat voting. Set a rule for judges, contest entrants, and their households, and say whether ballots are kept private until winners are announced. If you plan to publish reader comments, moderate them first; keep voter email addresses out of any public results, and delete ballots after the retention period you announce.

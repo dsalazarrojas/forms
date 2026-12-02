@@ -1,64 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: scd_contact_form
+    title: SCD Contact and Feedback Form
     pages:
     - id: 1
       name: name
-      label: First name
-      hint: null
+      label: First Name
+      hint: Your first name, so we know who to reply to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: Last name
-      hint: null
+      label: Last Name
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: address1
-      label: address
-      hint: null
+      label: Street Address
+      hint: Optional. Only needed if your comment concerns a specific location or service address.
       type: text
       options: []
       required: false
     - id: 4
       name: address2
-      label: address2
-      hint: null
+      label: Apartment, Suite, or Unit
+      hint: Optional. Any additional address details.
       type: text
       options: []
       required: false
     - id: 5
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We will send our response to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Include it if you would like a call back.
       type: text
       options: []
       required: false
     - id: 7
       name: type
-      label: Type of comment
-      hint: null
+      label: Type of Comment
+      hint: Choose the category that best fits so your message reaches the right team.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - General Question
+      - Feedback or Suggestion
+      - Complaint
+      - Billing Question
+      - Other
+      required: true
     - id: 8
       name: comments
-      label: comments
-      hint: null
+      label: Your Comments
+      hint: Tell us the details — what happened, when, and what resolution you are hoping for.
       type: text
       options: []
-      required: false
+      required: true

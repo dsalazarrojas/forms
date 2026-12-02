@@ -6,23 +6,46 @@ inputSchema:
     - id: 1
       name: teacher_name
       label: Teacher Name
-      hint: null
+      hint: Enter your name as the teacher completing this form.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: teacher_title
+      label: Teacher Title
+      hint: Enter your role, such as classroom teacher, special education teacher, or teaching assistant.
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 3
+      name: school_name
+      label: School Name
+      hint: Enter the name of the school where you work with this student.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: student_name
+      label: Student Name
+      hint: Enter the full name of the student this input is about.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: student_id
-      label: student id
-      hint: null
-      type: number
+      label: Student ID
+      hint: Enter the student's ID number, if your school uses one.
+      type: text
       options: []
       required: false
-    - id: 3
+    - id: 6
       name: student_grade_level
-      label: student grade level
-      hint: null
+      label: Student Grade Level
+      hint: Select the student's current grade level, or Other if it does not appear in the list.
       type: select_one
       options:
+      - Pre-K
+      - Kindergarten
       - 1st
       - 2nd
       - 3rd
@@ -35,164 +58,58 @@ inputSchema:
       - 10th
       - 11th
       - 12th
-      - postgraduate
-      - other
-      required: false
-    - id: 4
-      name: student_grade_level_other
-      label: other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
+      - Other
+      required: true
+    - id: 7
       name: learning_style
-      label: learning style
-      hint: null
+      label: Learning Style
+      hint: Select all learning styles that describe how the student learns best.
       type: select_multiple
       options:
-      - hands-on
-      - visual
-      - auditory
-      - kinesthetic
-      required: false
-    - id: 6
-      name: iep_goal
-      label: iep goal
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: iep_objective
-      label: iep objective
-      hint: null
-      type: text
-      options: []
+      - Hands-On
+      - Visual
+      - Auditory
+      - Kinesthetic
       required: false
     - id: 8
-      name: iep_interventions
-      label: iep interventions
-      hint: null
+      name: student_strengths
+      label: Student Strengths
+      hint: Describe the student's academic and personal strengths.
       type: text
       options: []
       required: false
     - id: 9
-      name: iep_recommendations
-      label: iep recommendations
-      hint: null
+      name: iep_goal
+      label: IEP Goal
+      hint: Describe the current IEP goal this input supports, if the student has one.
       type: text
       options: []
       required: false
     - id: 10
-      name: comments
-      label: comments
-      hint: null
+      name: iep_objective
+      label: IEP Objective
+      hint: Describe the objectives tied to the current goal, if the student has one.
       type: text
       options: []
       required: false
     - id: 11
-      name: date_ended
-      label: date ended
-      hint: null
-      type: date
+      name: iep_interventions
+      label: IEP Interventions
+      hint: Describe the interventions you are using and how they are working.
+      type: text
       options: []
       required: false
     - id: 12
-      name: date_started
-      label: date started
-      hint: null
-      type: date
+      name: iep_recommendations
+      label: IEP Recommendations
+      hint: List your recommendations for the educational plan.
+      type: text
       options: []
       required: false
     - id: 13
-      name: time_ended
-      label: time ended
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: time_started
-      label: time started
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: fax
-      label: fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_preferred
-      label: contact preferred
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: email_preferred
-      label: email preferred
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
       name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: teacher_signature
-      label: teacher signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: student_signature
-      label: student signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: teacher_name
-      label: teacher name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: teacher_title
-      label: teacher title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: school_name
-      label: school name
-      hint: null
+      label: Additional Comments
+      hint: Add any other observations you want the team to consider for the educational plan.
       type: text
       options: []
       required: false

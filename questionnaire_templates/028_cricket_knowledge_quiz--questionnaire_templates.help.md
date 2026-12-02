@@ -1,37 +1,30 @@
-<Thinking>
-We need to ensure that the 'cricket_knowledge_quiz' form is used correctly. Let's start by checking if this form is not already created or has any existing form with the same title. If it is, we should not proceed further. We should also check if the form has all the necessary fields to complete its purpose. If any of these checks fail, we will not proceed further.
-</Thinking>
-
-# cricket_knowledge_quiz - Help Guide
+# Cricket Knowledge Quiz - Help Guide
 ## Purpose
 
-The 'cricket_knowledge_quiz' form is designed to collect participant details and assess their knowledge about the 2021-2022 ICL season. This form is used for internal evaluation and educational purposes.
+This form collects participant contact details and the answers to a short multiple-choice quiz that tests general cricket knowledge. Organizers of cricket events, clubs, or community programs use it to run a quick knowledge check, identify cricket fans, and record a score out of five for each participant. It collects the participant's name, an optional email address, answers to five cricket questions, and the participant's final score.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Fill in the 'Participant Details' page with your name and any other relevant contact information.
-2. On the 'Quiz Questions' page, select your answer to the question about the 2021-2022 ICL season.
-3. Enter your score if you think you scored well in the quiz.
-4. Optionally, provide your email address and phone number for further contact.
-5. Add any additional notes if you have any.
+1. Enter your full name in the 'Full Name' field.
+2. Optionally, provide an email address if you would like to receive your score by email.
+3. Answer each of the five quiz questions by selecting the option you believe is correct. Each question has exactly one correct answer.
+4. In 'Your Score', enter the number of questions you answered correctly, from 0 to 5.
+5. Optionally, use 'Additional Notes' to add any comments about the quiz or your answers.
 
 ## Field-by-Field Explanation
 
-* **Participant Details** (Participant Details, text, optional):
-    This page is used to collect your name and contact information. Enter your name, and optionally, your email address and phone number.
-* **Quiz Questions** (Quiz Questions, select multiple, optional):
-    Select 'Yes' if you think you scored well in the quiz, or 'No' if not.
-* **Participant Score** (Participant Score, number, optional):
-    If you answered the quiz questions well, enter your score here. This will help us understand your knowledge level.
-* **What is the current season of the 2021-2022 ICL?** (Participant Score Hint, select one, optional):
-    Select the correct season from the options provided. You can choose from '2021-2022', '2020-2021', or '2019-2020'.
-* **Score** (Participant Score Hint, text, optional):
-    Add a brief description if you want to provide more information about your score.
-* **Email** (Email, email, optional):
-    Enter your email address for further contact if you wish.
-* **Phone** (Phone, text, optional):
-    Enter your phone number for further contact if you wish.
-* **Note** (Note, note, optional):
-    Add any additional notes if you want to provide more context.
+* **Full Name** (text, required): Enter your full name so your result can be credited to you.
+* **Email** (email, optional): Provide an email address if you would like to receive your score by email.
+* **How many players are on a cricket team?** (select one, required): The correct answer is '11 players'.
+* **What is a century in cricket?** (select one, required): The correct answer is "A batter scoring 100 runs in a single innings."
+* **How many overs are in a standard Twenty20 (T20) innings?** (select one, required): The correct answer is '20 overs'.
+* **What does LBW stand for?** (select one, required): The correct answer is "Leg Before Wicket."
+* **Which of these is not a recognized cricket format?** (select one, required): The correct answer is "Powerplay" - Test and Twenty20 are both recognized formats.
+* **Your Score** (number, required): Enter the number of questions you answered correctly, from 0 to 5.
+* **Additional Notes** (note, optional): Add any comments about the quiz or your answers.
+
+## Before Publishing
+
+- Verify the answer key before you publish: the correct answers are 11 players, "A batter scoring 100 runs in a single innings," 20 overs, "Leg Before Wicket," and "Powerplay." If you change or reorder any question, update the answer key here and any score sheet you distribute.
+- Decide who enters the score. If an organizer grades the quiz after submission rather than having participants self-grade, tell participants how the score will be recorded, or adjust the required setting on 'Your Score'.
+- Confirm the questions are factually accurate and age-appropriate for the group you are sending the quiz to. These questions are general cricket knowledge; if you replace them with league-specific questions, verify those answers yourself before publishing.

@@ -1,199 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: mental_health_team
+    title: Mental Health Team Referral Form
     pages:
     - id: 1
-      name: referral_form
-      label: Referral Form
-      hint: null
+      name: referrer_name
+      label: Referrer Full Name
+      hint: Enter the full name of the person making this referral.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: referral_type
-      label: ReferralType
-      hint: null
+      name: referrer_email
+      label: Referrer Email
+      hint: Enter a work email address so the team can reach you with questions about this referral.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: referrer_role
+      label: Referrer Role
+      hint: Select your role relative to the person being referred, such as Clinician, Teacher, or Family Member.
       type: select_one
       options:
-      - Psychiatric
-      - Mental Health
+      - Clinician
+      - School Counselor
+      - Teacher
+      - Family Member
+      - Self
       - Other
-      required: false
-    - id: 3
-      name: mental_health_referral
-      label: mentalHealthReferral
-      hint: null
+      required: true
+    - id: 4
+      name: patient_name
+      label: Patient Name
+      hint: Enter the full name of the person being referred for mental health support.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: mental_health_referral_date
-      label: mentalHealthReferralDate
-      hint: null
+      required: true
+    - id: 5
+      name: patient_dob
+      label: Patient Date of Birth
+      hint: Enter the date of birth so the team can identify the correct record.
       type: date
       options: []
-      required: false
-    - id: 5
-      name: mental_health_referral_time
-      label: mentalHealthReferralTime
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: mental_health_provider
-      label: mentalHealthProvider
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: mental_health_department
-      label: mentalHealthDepartment
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: mental_health_urgent
-      label: mentalHealthUrgent
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: referral_reason
-      label: ReferralReason
-      hint: null
+      name: patient_phone
+      label: Patient Contact Phone
+      hint: Enter a phone number where the patient or their guardian can be reached for follow-up.
       type: text
       options: []
       required: false
+    - id: 7
+      name: referral_type
+      label: Type of Support Needed
+      hint: Select the type of support you believe would help, such as counseling or a psychiatric evaluation.
+      type: select_one
+      options:
+      - Mental Health Counseling
+      - Psychiatric Evaluation
+      - Medication Management
+      - Group Therapy
+      - Not Sure
+      - Other
+      required: true
+    - id: 8
+      name: referral_urgency
+      label: Referral Urgency
+      hint: Choose Routine if follow-up can wait a few weeks, or Urgent if the team should reach out within a couple of days. Do not use this form for a crisis that needs immediate help.
+      type: select_one
+      options:
+      - Routine
+      - Urgent
+      required: true
+    - id: 9
+      name: referral_reason
+      label: Reason for Referral
+      hint: Describe the concerns, symptoms, or situations that led you to make this referral.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: patient_name
-      label: PatientName
-      hint: null
+      name: previous_services
+      label: Previous Mental Health Care
+      hint: List any prior counseling, therapy, or treatment the patient has received, if known.
       type: text
       options: []
       required: false
     - id: 11
-      name: patient_age
-      label: PatientAge
-      hint: null
-      type: number
+      name: known_conditions
+      label: Known Conditions or Medications
+      hint: Note any diagnoses or medications you are aware of that are relevant to this referral.
+      type: text
       options: []
       required: false
     - id: 12
-      name: referral_date
-      label: ReferralDate
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: consent_acknowledged
+      label: Permission to Share Information
+      hint: Confirm that you have authorization (the patient's own, or a guardian's) to share this information with the mental health team.
+      type: select_one
+      options:
+      - Yes, I have permission to share this information
+      - No, permission has not been obtained yet
+      required: true
     - id: 13
-      name: referral_time
-      label: ReferralTime
-      hint: null
-      type: time
+      name: preferred_contact_time
+      label: Preferred Follow-Up Time
+      hint: Enter the best days or times for the team to contact the patient or their guardian.
+      type: text
       options: []
       required: false
     - id: 14
-      name: mental_health_form
-      label: MentalHealthForm
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: mental_health_department_name
-      label: MentalHealthDepartmentName
-      hint: null
+      name: referral_notes
+      label: Additional Notes
+      hint: Add any other details that may help the team triage and prepare for this referral.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: mental_health_referral_status
-      label: mentalHealthReferralStatus
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 17
-      name: mental_health_referral_comments
-      label: mentalHealthReferralComments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: referral_status
-      label: ReferralStatus
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 19
-      name: mental_health_follow_up_date
-      label: mentalHealthFollowUpDate
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: mental_health_form_completed
-      label: mentalHealthFormCompleted
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: mental_health_referral_id
-      label: MentalHealthReferralID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: mental_health_referral_notes
-      label: mentalHealthReferralNotes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: mental_health_referral_date_end
-      label: mentalHealthReferralDateEnd
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: mental_health_referral_time_end
-      label: mentalHealthReferralTimeEnd
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: mental_health_referral_status
-      label: mentalHealthReferralStatus
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
       required: false

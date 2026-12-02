@@ -1,55 +1,41 @@
-# student_ministry_volunteer_application - Help Guide
+# Student Ministry Volunteer Application - Help Guide
+
 ## Purpose
-This form is for students to apply for volunteer roles within the ministry. It is designed to gather information about the student's qualifications, availability, and preferences for various volunteer roles.
+This application lets students apply to volunteer in a student ministry area — outreach, worship, or education. It collects the applicant's contact details, preferred ministry area, relevant qualifications, and availability so the ministry coordinator can review the application. The coordinator then records the application status on the same form.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Enter your first name in the "first_name" field.
-2. Enter your last name in the "last_name" field.
-3. Enter your email address in the "email" field.
-4. Enter your phone number in the "phone" field.
-5. Select your preferred volunteer role from the "volunteer_role" dropdown menu.
-6. Provide a brief description of your qualifications in the "qualifications" field.
-7. Enter the date of your availability in the "availability" field.
-8. Select the current status of your application from the "application_status" dropdown menu.
-9. Enter the date of submission in the "date_of_application" field.
-10. If assigned, enter your assigned tool in the "assigned_tool" field.
-11. Enter your assigned user ID in the "assigned_user_id" field.
-12. Enter your assigned tool user ID in the "assigned_tool_user_id" field.
-13. Add any additional comments in the "comments" field.
-14. Review the form for any errors before submitting.
+1. Enter your first and last name exactly as they appear on your documents.
+2. Provide an email address (required) and, if you wish, a phone number.
+3. Select the ministry area you would like to volunteer with from the Volunteer Role list.
+4. Briefly describe any relevant qualifications, experience, or training.
+5. Enter the date you would be available to start volunteering, if you know it yet.
+6. Leave the Application Status field as is — the ministry coordinator updates it after review.
+7. Add any comments, then submit the form.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, `text`, required): Enter your first name as it appears on your documents.
-* **Last Name** (`last_name`, `text`, required): Enter your last name as it appears on your documents.
-* **Email** (`email`, `email`, required): Enter your email address.
-* **Phone** (`phone`, `text`, required): Enter your phone number.
-* **Volunteer Role** (`volunteer_role`, `select_one`, optional): Select the volunteer role you are interested in:
-	+ Ministry of Outreach
-	+ Ministry of Worship
-	+ Ministry of Education
-* **Qualifications** (`qualifications`, `text`, optional): Briefly describe your qualifications or experience relevant to the volunteer role.
-* **Availability** (`availability`, `date`, optional): Enter the date you are available to start volunteering.
-* **Application Status** (`application_status`, `select_one`, optional): Select the current status of your application:
-	+ Pending
-	+ Approved
-	+ Denied
-* **Date of Application** (`date_of_application`, `date`, optional): Enter the date you submitted your application.
-* **Assigned Tool** (`assigned_tool`, `text`, optional): If assigned, enter the tool you have been assigned.
-* **Assigned User ID** (`assigned_user_id`, `number`, optional): If assigned, enter your assigned user ID.
-* **Assigned Tool User ID** (`assigned_tool_user_id`, `number`, optional): If assigned, enter your assigned tool user ID.
-* **Comments** (`comments`, `note`, optional): Add any additional comments or information.
-* **Created At** (`created_at`, `time`, required): This field is automatically generated and not editable.
-* **Updated At** (`updated_at`, `time`, required): This field is automatically generated and not editable.
-* **User Name** (`user_name`, `text`, optional): Enter your name.
-* **Application Form URL** (`application_form_url`, `text`, optional): Enter the URL of the application form.
-* **User Email** (`user_email`, `email`, optional): Enter your email address.
-* **User Phone** (`user_phone`, `text`, optional): Enter your phone number.
+* **First Name** (`first_name`, text, required): Enter your first name as it appears on your documents.
+* **Last Name** (`last_name`, text, required): Enter your last name as it appears on your documents.
+* **Email** (`email`, email, required): Enter an email address where the ministry can reach you.
+* **Phone** (`phone`, text, optional): Enter a phone number, if you would like to be contacted by phone.
+* **Volunteer Role** (`volunteer_role`, select_one, required): Select the ministry area you would like to volunteer with — Outreach, Worship, or Education.
+* **Qualifications** (`qualifications`, text, optional): Briefly describe any relevant experience, skills, or training you have.
+* **Availability** (`availability`, date, optional): Enter the date you would be available to begin volunteering.
+* **Application Status** (`application_status`, select_one, optional): Set by the ministry coordinator after review (Pending, Approved, or Denied). Applicants do not need to change this.
+* **Date of Application** (`date_of_application`, date, optional): Date this application is being submitted, usually today.
+* **Comments** (`comments`, text, optional): Add any additional comments or information for the ministry coordinator.
 
-**Tips**
+Note that all fields with an asterisk (\*) mark are required fields.
 
-* Make sure to fill out the form accurately and completely.
-* Review the form for errors before submitting.
-* If you have any questions or concerns, contact the relevant authorities.
-* This guide is intended to be a general help guide and might not cover every possible scenario. If you have specific questions or need further clarification, please contact the form's administrators.
+## Before publishing
+* If volunteers will work with minors, publish your safeguarding policy and follow your organization's screening and training requirements (for example, background checks or references) before approving any applicant.
+* State how applicants' personal data will be used and stored, who has access to it, and how applicants can update or withdraw their information.
+* Decide who reviews applications and sets the Application Status, and route new submissions to that person automatically.
+* Confirm that the Approved and Denied statuses match your real workflow, and communicate decisions to applicants directly rather than only changing a status field.
+
+## Tips
+* Double-check your email address — it is the main way the ministry will contact you.
+* Be honest and specific in the Qualifications field so the coordinator can match you to a suitable role.
+* If your availability is flexible, still give your best estimated start date and mention flexibility in the Comments field.
+* Contact the ministry coordinator if you have questions about the role or the application.

@@ -6,70 +6,70 @@ inputSchema:
     - id: 1
       name: store_name
       label: Store Name
-      hint: null
+      hint: Enter the name of the store or location where the count is being done.
       type: text
       options: []
       required: true
     - id: 2
       name: item_description
       label: Item Description
-      hint: Describe the item
+      hint: Briefly describe the item, including name, brand, or model so it is easy to identify later.
       type: text
       options: []
       required: false
     - id: 3
       name: purchase_price
       label: Purchase Price
-      hint: null
+      hint: Optional. The price the store paid when the item was purchased.
       type: number
       options: []
       required: false
     - id: 4
       name: report_date
       label: Report Date
-      hint: null
+      hint: The date this inventory count or update is being recorded.
       type: date
       options: []
       required: false
     - id: 5
       name: store_id
       label: Store ID
-      hint: null
+      hint: Enter the internal ID or code assigned to this store.
       type: number
       options: []
       required: true
     - id: 6
       name: item_id
       label: Item ID
-      hint: null
+      hint: Enter the internal ID or SKU used to track this item.
       type: number
       options: []
       required: true
     - id: 7
       name: purchase_date
       label: Purchase Date
-      hint: null
+      hint: Optional. The date the item was purchased.
       type: date
       options: []
       required: false
     - id: 8
       name: quantity_in_stock
       label: Quantity in Stock
-      hint: null
+      hint: Enter the current number of units of this item available in stock.
       type: number
       options: []
       required: true
     - id: 9
       name: purchase_location
       label: Purchase Location
-      hint: null
+      hint: Where the item was purchased from, if that information is tracked.
       type: text
       options: []
       required: true
     - id: 10
       name: item_status
       label: Item Status
-      hint: null
+      hint: Whether this item is currently active in your inventory.
       type: select_one
       options:
       - Active
@@ -78,8 +78,8 @@ inputSchema:
     - id: 11
       name: store_status
       label: Store Status
-      hint: null
-      type: select_multiple
+      hint: Whether this store is currently active or inactive.
+      type: select_one
       options:
       - Active
       - Inactive
@@ -87,7 +87,7 @@ inputSchema:
     - id: 12
       name: store_category
       label: Store Category
-      hint: null
+      hint: Select all product categories this store carries.
       type: select_multiple
       options:
       - Electronics
@@ -106,28 +106,28 @@ inputSchema:
     - id: 13
       name: store_address
       label: Store Address
-      hint: null
+      hint: Street address of the store.
       type: text
       options: []
       required: true
     - id: 14
       name: item_notes
       label: Item Notes
-      hint: null
+      hint: Optional. Any additional notes about this item, such as condition or restock needs.
       type: text
       options: []
       required: false
     - id: 15
       name: store_phone
       label: Store Phone
-      hint: null
+      hint: Main phone number for the store.
       type: text
       options: []
       required: true
     - id: 16
       name: item_tags
       label: Item Tags
-      hint: null
+      hint: Select the descriptive attributes you track for this item.
       type: select_multiple
       options:
       - Brand
@@ -139,114 +139,77 @@ inputSchema:
     - id: 17
       name: item_weight
       label: Item Weight
-      hint: null
+      hint: Optional. Weight of the item if it matters for shipping or storage.
       type: number
       options: []
       required: false
     - id: 18
       name: store_email
       label: Store Email
-      hint: null
+      hint: Main email address for the store.
       type: email
       options: []
       required: true
     - id: 19
       name: item_image
       label: Item Image
-      hint: null
+      hint: Optional. Upload or provide a reference for a photo of the item.
       type: text
       options: []
       required: false
     - id: 20
       name: store_manager
       label: Store Manager
-      hint: null
+      hint: Name of the manager responsible for this store's inventory.
       type: text
       options: []
       required: true
     - id: 21
       name: item_image_url
       label: Item Image URL
-      hint: null
+      hint: Optional. Direct URL of the item's photo, if one is hosted online.
       type: text
       options: []
-      required: true
+      required: false
     - id: 22
       name: store_notes
       label: Store Notes
-      hint: null
+      hint: Optional. Any internal notes about the store that staff should know.
       type: text
       options: []
-      required: true
+      required: false
     - id: 23
       name: item_image_alt
       label: Item Image Alt
-      hint: null
+      hint: Optional. Short text describing the item photo for accessibility and search.
       type: text
       options: []
       required: false
     - id: 24
       name: store_image
       label: Store Image
-      hint: null
+      hint: Optional. Upload or provide a reference for a photo of the store.
       type: text
       options: []
       required: false
     - id: 25
       name: store_image_url
       label: Store Image URL
-      hint: null
+      hint: Optional. Direct URL of the store's photo, if one is hosted online.
       type: text
       options: []
       required: false
     - id: 26
       name: item_price
       label: Item Price
-      hint: null
+      hint: Optional. Current selling price of the item.
       type: number
       options: []
       required: false
     - id: 27
       name: store_location
       label: Store Location
-      hint: null
+      hint: Optional. City, state, or region of the store for reporting purposes.
       type: text
       options: []
-      required: false
-    - id: 28
-      name: item_status_2
-      label: Item Status 2
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 29
-      name: store_status_2
-      label: Store Status 2
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 30
-      name: store_category_2
-      label: Store Category 2
-      hint: null
-      type: select_multiple
-      options:
-      - Electronics
-      - Clothing
-      - Furniture
-      - Books
-      - Toys
-      - Sports Equipment
-      - Home
-      - Beauty and Wellness
-      - Food and Beverage
-      - Automotive
-      - Health and Beauty
-      - Other
       required: false

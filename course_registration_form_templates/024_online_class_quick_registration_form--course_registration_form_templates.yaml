@@ -5,60 +5,39 @@ inputSchema:
     pages:
     - id: 1
       name: student_name
-      label: student_name
-      hint: null
+      label: Full Name
+      hint: Your name as you would like it listed in the course records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: email_address
-      hint: null
+      label: Email Address
+      hint: We will send your enrollment details and course links here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Optional. A number where we can reach you if there are changes to the course.
       type: text
       options: []
       required: false
     - id: 4
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: note
-      label: additional_info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: select_one
-      label: course_type
-      hint: null
+      name: course_type
+      label: Course Type
+      hint: The format you are registering for.
       type: select_one
       options:
       - Class
       - Tutorial
       - Workshop
-      required: false
-    - id: 8
-      name: select_multiple
-      label: interested_areas
-      hint: null
+      required: true
+    - id: 5
+      name: interested_areas
+      label: Areas of Interest
+      hint: Pick the subjects you are interested in studying.
       type: select_multiple
       options:
       - Math
@@ -67,84 +46,64 @@ inputSchema:
       - English
       - Computer Science
       required: true
-    - id: 9
-      name: date
-      label: start_date
-      hint: null
+    - id: 6
+      name: start_date
+      label: Preferred Start Date
+      hint: The date you would like the course to begin.
       type: date
       options: []
-      required: false
-    - id: 10
-      name: time
-      label: start_time
-      hint: null
+      required: true
+    - id: 7
+      name: start_time
+      label: Preferred Start Time
+      hint: Optional. The time of day that works best for live sessions.
       type: time
       options: []
       required: false
-    - id: 11
-      name: select_one
-      label: registration_method
-      hint: null
+    - id: 8
+      name: enrollment_method
+      label: How Would You Like to Enroll?
+      hint: How much support you want alongside the course material.
       type: select_one
       options:
-      - Self
+      - Self-paced
       - Assisted
       - Coached
-      required: false
-    - id: 12
-      name: select_multiple
-      label: select_topics
-      hint: null
+      required: true
+    - id: 9
+      name: course_topics
+      label: Topics of Interest
+      hint: Optional. Select topics you would like the course to cover.
       type: select_multiple
       options:
       - Data
       - Algorithms
       - Database
       - Networking
-      required: true
-    - id: 13
-      name: select_multiple
-      label: select_facilitators
-      hint: null
-      type: select_multiple
-      options:
-      - John
-      - Mary
-      - Doe
       required: false
-    - id: 14
-      name: select_one
-      label: select_teachers
-      hint: null
-      type: select_one
-      options:
-      - Jane
-      - Joe
-      - Doe
-      required: false
-    - id: 15
-      name: date
-      label: end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: select_one
-      label: select_level
-      hint: null
+    - id: 10
+      name: experience_level
+      label: Experience Level
+      hint: Optional. Your current experience with the subject so we can place you appropriately.
       type: select_one
       options:
       - Beginner
       - Intermediate
       - Advanced
       required: false
-    - id: 17
-      name: select_one
-      label: select_duration
-      hint: null
+    - id: 11
+      name: study_commitment
+      label: Study Commitment
+      hint: How much time you plan to dedicate to the course.
       type: select_one
       options:
       - Full-time
       - Part-time
+      required: false
+    - id: 12
+      name: questions
+      label: Questions or Comments
+      hint: Optional. Anything you want to ask before your enrollment is confirmed.
+      type: text
+      options: []
       required: false

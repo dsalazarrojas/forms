@@ -1,33 +1,30 @@
-# roc_performance_therapy_client_consent_form - Help Guide
+# Performance Therapy Client Consent and Screening Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information from clients regarding their medical conditions, treatment plans, and consent to receive services for performance therapy.
+This form collects what a performance therapy clinic needs before your first session: your contact and emergency contact details, relevant health background, current illness symptoms, insurance information, and your explicit consent to receive services. It is filled out by new clients (or a parent or guardian) and reviewed by clinic staff before treatment begins. The symptom question doubles as a quick screening step so anyone feeling unwell can reschedule instead of coming into the clinic.
 
 ## How To Complete This Form
-To complete this form, follow the instructions below:
-
-1. Please fill out each section as thoroughly and accurately as possible.
-2. Be sure to review the form before submitting to ensure all required fields are completed.
-3. If you are unsure about any section, ask your healthcare provider for clarification.
+1. Enter your **full name**, **phone number and email**, and **home address**.
+2. Provide an **emergency contact** with their phone number and your **relationship** to them.
+3. Answer the **medical condition** question; if yes, describe it in the details field along with any current medications, therapies, or treatment programs.
+4. Answer today's **illness symptom** question honestly - if you select yes, expect a call to reschedule.
+5. Add your **insurance provider and policy number** if you are using coverage, or leave it blank for self-pay.
+6. Select your choice under **consent to receive performance therapy services**.
+7. Use the final notes field for goals, concerns, or accessibility needs, then submit.
 
 ## Field-by-Field Explanation
+* **Full Name**: Your legal name, used on your client record.
+* **Phone Number and Email**: Preferred contact channels for scheduling and updates.
+* **Home Address**: Optional; helps with records and billing.
+* **Emergency Contact Name and Phone**: Who staff should call in an urgent situation during your session.
+* **Relationship to Emergency Contact**: How the two of you are connected, such as spouse or parent.
+* **Do You Have Any Medical Conditions We Should Know About?**: A yes/no safety question about conditions that could affect exercise participation.
+* **Medical Condition Details**: Short description of the condition and what staff should watch for.
+* **Current Medications, Therapies, or Treatment Programs**: Anything else you are undergoing that overlaps with therapy sessions.
+* **Are You Currently Experiencing Fever, Cough, Shortness of Breath, or Other Illness Symptoms?**: Same-day screening so symptomatic clients reschedule rather than visit the clinic.
+* **Insurance Provider and Policy Number**: Needed only if you are billing insurance.
+* **Consent to Receive Performance Therapy Services**: Your explicit yes or no; consent can be withdrawn at any time by telling staff.
+* **Anything Else We Should Know?**: Open space for anything not covered above.
 
-* **Client Consent** (`14`, `select_one`, required): This field provides an opportunity for you to choose one of the following options regarding your consent:
-	+ Client Consent Form 1
-	+ Client Consent Form 2
-	+ Client Consent Form 3
-* **Client Name** (`4`, `text`, required): Please enter your name as it appears on your identification documents.
-* **Contact Information** (`5`, `text`, required): Please provide your contact information, including your address and any other relevant contact details.
-* **Emergency Contact** (`7`, `text`, required): Please enter the name and contact information of an emergency contact who can be reached in case of an emergency.
-* **Emergency Contact Relationship** (`8`, `text`, required): Please describe your relationship with the emergency contact (e.g., spouse, parent, or friend).
-* **Medical Condition** (`9`, `text`, required): If you have any medical conditions, please describe them in this field.
-* **Medical Condition Details** (`10`, `text`, required): Please provide more information about your medical conditions, including any relevant medical history or symptoms.
-* **Treatement Plan** (`11`, `text`, required): Please describe your treatment plan, including any medications or therapies you are currently undergoing.
-* **Treatement Plan Details** (`12`, `text`, required): Please provide more information about your treatment plan, including any specific goals or objectives.
-* **Insurance Information** (`13`, `text`, required): Please provide your insurance information, including your policy number and provider.
-* **Client Notes** (`15`, `text`, required): Please provide any relevant notes or information about your condition or treatment plan that you would like to share with your healthcare provider.
-
-## Tips
-
-* Please be honest and thorough when filling out this form.
-* If you are unsure about any field, ask your healthcare provider for clarification.
-* Please review the form carefully before submitting to ensure all required fields are completed.
+## Before publishing
+This form documents consent and self-reported screening only - it does not replace a professional evaluation, and nothing in it should be presented as medical advice or a diagnosis. Before publishing, have the clinic's supervising therapist confirm the medical and symptom questions match your intake policy, and update the symptom list whenever local public health guidance changes so the screening stays current. If you collect health information through this form, make sure your storage and privacy practices comply with the regulations that apply to your practice, and state them plainly in your client paperwork. Finally, decide whether consent should be re-signed annually or at intake only, and adjust the intro note accordingly.

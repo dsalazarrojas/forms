@@ -1,124 +1,36 @@
-# Live Performance Equipment Adjustment Request - Help Guide
+# Live Performance Equipment Adjustment Request — Help Guide
+
 ## Purpose
-This form is used to request adjustments or changes to live performance equipment, such as sound or lighting systems. Please fill out this form to submit your request for approval.
+This form is for performers, stage managers, and production staff to request a change to live performance equipment — lighting, sound, video, or stage systems — ahead of an event. It tells the production and AV team who is asking, which event and venue it affects, exactly what equipment is involved, and what adjustment is needed. Submitting it in advance gives the crew time to review and schedule the change before load-in.
 
 ## How To Complete This Form
-To fill out this form, follow these steps:
-
-1. Enter the title of your request in the "Live Performance Equipment Adjustment Request" field.
-2. Select the category of your request from the "Category" dropdown menu.
-3. Provide a brief description of your request in the "Description" field.
-4. Select the venue where the request is being made from the "Venue" dropdown menu.
-5. Enter the date and time you are requesting the adjustment or change.
-6. Select the person who requested the equipment from the "Requester" dropdown menu.
-7. Enter any additional information or notes regarding your request in the "Equipment Request Note" field.
-8. Select the status of your request from the "AV Request Status" dropdown menu.
-9. Set the priority of your request from the "AV Request Priority" dropdown menu.
-10. Enter the date you are requesting the change from the "AV Request Date" field.
-11. Enter the time you are requesting the change from the "Equipment Request Time" field.
+1. Enter your **Requester Name**, **Email Address**, and optionally a **Phone Number** so the production team can confirm the request with you.
+2. Give the **Event Name**, **Venue Name**, and **Performance Date** so the request lands on the right production.
+3. Select the **Equipment Type** and name the **Equipment or System** involved in plain terms.
+4. Describe the **Adjustment Requested** specifically — what you need moved, changed, or set and to what state.
+5. Optionally explain the **Reason for Adjustment**, and say when the change should be in place under **When the Adjustment Should Apply**.
+6. Answer **Involves Rigging or Flown Equipment** honestly. If you are not sure, choose "Not Sure" — the crew will check.
+7. Add anything else in **Additional Notes**.
 
 ## Field-by-Field Explanation
-- **Live Performance Equipment Adjustment Request** (1): Enter the title of your request.
-  * Type: Text
-  * Required: True
-  * Hint: Briefly describe the purpose of your request.
-- **Category** (2): Select the category of your request from the dropdown menu.
-  * Type: Select Multiple
-  * Required: False
-  * Hint: Choose a category from the dropdown menu.
-- **Description** (3): Enter a brief description of your request.
-  * Type: Text
-  * Required: True
-  * Hint: Be as specific as possible with the equipment change you need.
-- **Venue** (4): Select the venue where the request is being made from the dropdown menu.
-  * Type: Select One
-  * Required: False
-  * Hint: Choose the correct venue from the dropdown menu.
-- **Adjustment Request Date** (5): Enter the date you are requesting the change.
-  * Type: Date
-  * Required: True
-  * Hint: Format is MM/DD/YYYY.
-- **Requester** (6): Select the person who made the request from the dropdown menu.
-  * Type: Select One
-  * Required: False
-  * Hint: Choose the correct requester from the dropdown menu.
-- **Equipment Request Note** (7): Enter any additional information or notes regarding your request.
-  * Type: Text
-  * Required: False
-  * Hint: Be as specific as possible with the equipment change you need.
-- **AV Contact** (8): Select the contact person from the AV team from the dropdown menu.
-  * Type: Select One
-  * Required: False
-  * Hint: Choose the correct contact person from the dropdown menu.
-- **AV Contact Phone** (9): Enter the phone number of the AV contact.
-  * Type: Text
-  * Required: False
-  * Hint: Format is XXX-XXX-XXXX.
-- **AV Contact Email** (10): Enter the email of the AV contact.
-  * Type: Email
-  * Required: False
-  * Hint: Format is example@example.com.
-- **AV Note** (11): Enter any additional information or notes regarding your request.
-  * Type: Text
-  * Required: False
-  * Hint: Be as specific as possible with the equipment change you need.
-- **AV Request Status** (12): Select the status of your request from the dropdown menu.
-  * Type: Select One
-  * Required: False
-  * Hint: Choose the correct status from the dropdown menu.
-- **AV Request Priority** (13): Set the priority of your request from the dropdown menu.
-  * Type: Select One
-  * Required: False
-  * Hint: Choose the correct priority from the dropdown menu.
-- **AV Request Note** (14): Enter any additional information or notes regarding your request.
-  * Type: Text
-  * Required: False
-  * Hint: Be as specific as possible with the equipment change you need.
-- **AV Request Date** (16): Enter the date you are requesting the change.
-  * Type: Date
-  * Required: True
-  * Hint: Format is MM/DD/YYYY.
-- **Equipment Requester** (17): Select the person who requested the equipment from the dropdown menu.
-  * Type: Select One
-  * Required: False
-  * Hint: Choose the correct requester from the dropdown menu.
-- **Equipment Request Note** (18): Enter any additional information or notes regarding your request.
-  * Type: Text
-  * Required: False
-  * Hint: Be as specific as possible with the equipment change you need.
-- **Equipment Status** (19): Select the status of the equipment from the dropdown menu.
-  * Type: Select One
-  * Required: False
-  * Hint: Choose the correct status from the dropdown menu.
-- **Equipment Priority** (20): Set the priority of the equipment from the dropdown menu.
-  * Type: Select One
-  * Required: False
-  * Hint: Choose the correct priority from the dropdown menu.
-- **Equipment Note** (21): Enter any additional information or notes regarding your request.
-  * Type: Text
-  * Required: False
-  * Hint: Be as specific as possible with the equipment change you need.
-- **Equipment Request Date** (22): Enter the date you are requesting the change.
-  * Type: Date
-  * Required: True
-  * Hint: Format is MM/DD/YYYY.
-- **Equipment Request Time** (23): Enter the time you are requesting the change.
-  * Type: Time
-  * Required: True
-  * Hint: Format is 12:00 AM.
-- **Equipment AV Status** (24): Select the AV status of the equipment from the dropdown menu.
-  * Type: Select One
-  * Required: False
-  * Hint: Choose the correct status from the dropdown menu.
-- **Equipment AV Note** (25): Enter any additional information or notes regarding your request.
-  * Type: Text
-  * Required: False
-  * Hint: Be as specific as possible with the equipment change you need.
+- **Requester Name**: Your name, so the crew knows who asked for the change and who to confirm with.
+- **Email Address / Phone Number**: Contact details for confirmation or follow-up questions.
+- **Event Name**: The show or event this request belongs to.
+- **Venue Name**: The venue hosting the performance. Production teams often work several venues at once.
+- **Performance Date**: The date of the performance, so the crew can plan around the load-in schedule.
+- **Equipment Type**: The production area your adjustment affects, which routes the request to the right crew.
+- **Equipment or System**: The specific gear — naming the actual system avoids ambiguity about what is being changed.
+- **Adjustment Requested**: What you want done. The more precise you are (for example, "raise the downstage truss two feet" rather than "change the stage"), the faster the crew can act.
+- **Reason for Adjustment**: Optional. Context such as a blocking or sight-line issue helps the crew evaluate the request.
+- **When the Adjustment Should Apply**: The point in the production timeline the change must be live.
+- **Involves Rigging or Flown Equipment**: Whether the change affects anything suspended overhead. This determines whether specialized rigging staff must be involved.
+- **Additional Notes**: Optional. Anything else, such as a second contact or access timing.
 
-## Tips
+## Before Publishing
+Equipment changes on a live-performance stage carry real safety stakes, especially anything suspended overhead.
 
-* Please ensure you have a valid reason for requesting the equipment change.
-* Duplicate requests will be rejected.
-* Make sure to enter all required fields.
-* Format dates as MM/DD/YYYY and times as 12:00 AM.
-* Choose the correct status and priority for your request.
+- **Rigging changes require qualified crew.** A request that touches flown or rigged equipment is not authorization to alter the rig — only qualified rigging staff may perform or approve those changes. Route any "Yes" answers through your venue's rigging lead.
+- **This form does not approve the change.** Submitting a request is not the same as it being approved. Let the production team confirm before treating the adjustment as confirmed, and keep the request on record with its outcome.
+- **Electrical and audio work stays with technicians.** Adjustments to power, cabling, or equipment settings should be made by the venue's technical staff, not by performers or crew without training.
+- **Confirm timing against the production schedule.** The requested timing in this form must be reconciled with load-in and rehearsal schedules before the change is locked in, so it does not collide with other departments' work.
+- **Do not overload or exceed equipment ratings.** Requests that push systems past their designed capacity (for example, brighter than the rig's rating) must be reviewed by the technical lead rather than accepted as submitted.

@@ -1,77 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: security_access_control_form
+    title: Security Access Control Request
     pages:
     - id: 1
-      name: access_request
-      label: Access Request
-      hint: null
+      name: requestor_name
+      label: Requestor Full Name
+      hint: Enter your full legal name as it appears on your ID badge
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: request_type
-      label: Request Type
-      hint: null
+      name: requestor_email
+      label: Requestor Email
+      hint: Work email where approval updates will be sent
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department or Team
+      hint: e.g., Facilities, IT, Operations
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: access_area
+      label: Area or Resource Requested
+      hint: Building, floor, room, system, or door you need access to
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: access_level
+      label: Access Level Requested
+      hint: Choose the minimum level needed for your duties
       type: select_one
       options:
-      - Request
-      - Approval
-      - Deny
-      required: false
-    - id: 3
-      name: access_level
-      label: Access Level
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 4
-      name: date
-      label: Date
-      hint: null
+      - Standard — Business hours only
+      - Extended — Evenings and weekends included
+      - High Security — Restricted areas with escort required
+      required: true
+    - id: 6
+      name: access_reason
+      label: Reason for Access
+      hint: Briefly explain your job need for this access
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: request_date
+      label: Date Access Needed From
+      hint: First day you need the access to be active
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: access_end_date
+      label: Access End Date
+      hint: Leave blank if ongoing; otherwise the last day access is needed
       type: date
       options: []
       required: false
-    - id: 5
-      name: time
-      label: Time
-      hint: null
-      type: time
+    - id: 9
+      name: supervisor_name
+      label: Supervisor or Approver Name
+      hint: Manager who can authorize this request
+      type: text
       options: []
-      required: false
-    - id: 6
-      name: requestor
-      label: Requestor
-      hint: null
+      required: true
+    - id: 10
+      name: badge_number
+      label: Badge or Employee ID
+      hint: Your existing badge or employee number, if you have one
       type: text
       options: []
       required: false
-    - id: 7
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Denied
-      required: false
-    - id: 8
-      name: comments
-      label: Comments
-      hint: Please provide a detailed description of the access request
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: form_id
-      label: Form ID
-      hint: Unique identifier for this form instance
-      type: number
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the security team should know
+      type: text
       options: []
       required: false

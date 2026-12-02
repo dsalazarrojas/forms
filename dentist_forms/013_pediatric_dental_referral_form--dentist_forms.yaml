@@ -4,114 +4,102 @@ inputSchema:
     title: Pediatric Dental Referral Form
     pages:
     - id: 1
-      name: patient_information
-      label: Patient Information
-      hint: null
+      name: referring_clinician_name
+      label: Referring Clinician Name
+      hint: Enter the full name of the dentist or physician making the referral.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 3
-      name: dental_history
-      label: Dental History
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: referral_info
-      label: Referral Info
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 5
-      name: doctor_info
-      label: Doctor Info
-      hint: null
+      name: referring_clinician_phone
+      label: Referring Clinician Phone
+      hint: A phone number where the pediatric dental office can reach you.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: patient_dosage
-      label: Patient Dosage
-      hint: null
-      type: number
+      required: true
+    - id: 3
+      name: referring_clinician_email
+      label: Referring Clinician Email
+      hint: The email where the referral confirmation and records will be sent.
+      type: email
       options: []
-      required: false
-    - id: 7
-      name: doctor_signature
-      label: Doctor Signature
-      hint: null
-      type: select_one
-      options:
-      - Signature 1
-      - Signature 2
-      required: false
-    - id: 8
-      name: patient_signature
-      label: Patient Signature
-      hint: null
-      type: select_one
-      options:
-      - Signature 1
-      - Signature 2
-      required: false
-    - id: 9
-      name: date
-      label: Date
-      hint: null
+      required: true
+    - id: 4
+      name: patient_name
+      label: Child's Full Name
+      hint: Enter the full name of the child being referred.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: patient_date_of_birth
+      label: Child's Date of Birth
+      hint: The child's date of birth, used to confirm age and care needs.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: Enter the name of the parent or guardian who can give consent.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: parent_guardian_phone
+      label: Parent or Guardian Phone
+      hint: A phone number where the parent or guardian can be reached.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: parent_guardian_email
+      label: Parent or Guardian Email
+      hint: The email where the parent or guardian should receive appointment information.
+      type: email
+      options: []
+      required: true
+    - id: 9
+      name: reason_for_referral
+      label: Reason for Referral
+      hint: Describe the condition or concern that led to this referral.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: clinical_findings
+      label: Relevant Clinical Findings
+      hint: Summarize any examination findings or imaging results the pediatric dentist should know about.
+      type: text
       options: []
       required: false
     - id: 11
-      name: doctor_phone
-      label: Doctor Phone
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
+      name: known_conditions
+      label: Known Medical Conditions or Allergies
+      hint: List any medical conditions, medications, or allergies relevant to dental care, or enter "None".
+      type: text
+      options: []
       required: false
     - id: 12
-      name: doctor_email
-      label: Doctor Email
-      hint: null
+      name: referral_priority
+      label: Referral Priority
+      hint: Select whether the child should be seen as a routine or urgent case.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - Routine
+      - Urgent
+      required: true
     - id: 13
-      name: patient_phone
-      label: Patient Phone
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
+      name: referral_date
+      label: Referral Date
+      hint: The date this referral is being written.
+      type: date
+      options: []
+      required: true
     - id: 14
-      name: patient_email
-      label: Patient Email
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
+      name: referring_clinician_signature
+      label: Referring Clinician Signature
+      hint: Type your full name to confirm this referral is accurate.
+      type: text
+      options: []
+      required: true

@@ -1,217 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: rapid_covid_19_testing_purchase_form
+    title: Rapid COVID-19 Test Kit Order Form
     pages:
     - id: 1
-      name: appointment
-      label: Patient Appointment
-      hint: null
+      name: order_intro
+      label: Rapid COVID-19 Test Kit Order
+      hint: Use this form to order rapid COVID-19 test kits for delivery. After you submit, we email your order summary and a secure payment link - never enter card details into this form.
       type: note
       options: []
       required: false
     - id: 2
-      name: appointment_time
-      label: Select Appointment Time
-      hint: Select from 8am-10pm
-      type: select_one
-      options:
-      - 8am
-      - 9am
-      - 10am
-      - 11am
-      - 12pm
-      - 1pm
-      - 2pm
-      - 3pm
-      - 4pm
-      - 5pm
-      - 6pm
-      - 7pm
-      - prophets 8am
-      - prophets 9am
-      - prophets 10am
-      - 8pm
-      - 9pm
-      - 10pm
-      required: false
-    - id: 3
-      name: testing_location
-      label: Testing Location
-      hint: null
-      type: select_one
-      options:
-      - location1
-      - location2
-      - location3
-      required: false
-    - id: 4
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - method1
-      - method2
-      - method3
-      required: false
-    - id: 5
-      name: card_number
-      label: Card Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: cvv
-      label: CVV
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: name
-      label: Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Name for the order and delivery label.
       type: text
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send your order confirmation, receipt, and secure payment link.
       type: email
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Used only if there is a problem with your delivery address or stock availability.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: kit_type
+      label: Test Kit Type
+      hint: Choose the kit you want. Each option lists how many individual tests are included.
+      type: select_one
+      options:
+      - Rapid antigen self-test kit (2 tests)
+      - Rapid antigen self-test kit (5 tests)
+      - PCR home collection kit (lab return included)
+      required: true
+    - id: 6
+      name: quantity
+      label: How Many Kits?
+      hint: Number of kits, not individual tests. Bulk orders of 6 or more - add a note below for pricing.
+      type: select_one
+      options:
+      - 1 kit
+      - 2 kits
+      - 3 kits
+      - 4 kits
+      - 5 kits
+      required: true
+    - id: 7
+      name: shipping_address
+      label: Shipping Address
+      hint: Street address, city, state, and any apartment or unit number.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: shipping_zip
+      label: ZIP Code
+      hint: Used to calculate delivery time.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: delivery_instructions
+      label: Delivery Instructions
+      hint: Optional - gate codes, leave-at-door preferences, or mailbox restrictions.
       type: text
       options: []
       required: false
     - id: 10
+      name: payment_method
+      label: Payment Method
+      hint: We email a secure checkout link for card payments; your card details are never collected on this form.
+      type: select_one
+      options:
+      - Credit or debit card (secure payment link by email)
+      - Pay on delivery (where available)
+      required: true
+    - id: 11
       name: billing_address
       label: Billing Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: shipping_address
-      label: Shipping Address
-      hint: null
+      hint: Only needed if your billing address differs from the shipping address.
       type: text
       options: []
       required: false
     - id: 12
-      name: zip
-      label: ZIP
-      hint: null
-      type: number
+      name: promo_code
+      label: Promo Code
+      hint: Enter a discount code if you have one; it will be applied to your secure payment link.
+      type: text
       options: []
       required: false
     - id: 13
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: age
-      label: Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: height
-      label: Height
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: gender
-      label: Gender
-      hint: null
-      type: select_one
-      options:
-      - male
-      - female
-      - other
-      required: false
-    - id: 18
-      name: occupation
-      label: Occupation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: income
-      label: Income
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: marital_status
-      label: Marital Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: cvv2
-      label: CVV2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: payment
-      label: Payment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: card_number2
-      label: Card Number 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: name2
-      label: Name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: email2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 26
-      name: phone2
-      label: Phone 2
-      hint: null
+      name: order_notes
+      label: Order Notes
+      hint: Anything else about your order, including bulk requests or questions.
       type: text
       options: []
       required: false

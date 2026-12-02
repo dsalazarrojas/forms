@@ -1,43 +1,34 @@
-# kayleighs_lipsense_order_form_final - Help Guide
+# LipSense Order Form - Help Guide
+
 ## Purpose
-The kayleighs_lipsense_order_form_final form is used to collect order information from customers for various types of orders.
+
+This form lets customers order LipSense and related beauty products from an independent distributor. It is used by shoppers to specify shades, gloss and remover add-ons, shipping information, and payment preference. It collects everything needed to confirm availability, calculate a total, and ship the order.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your name and contact information in the "customer_details" page.
-2. Add shipping information, including address, in the "shipping_address" page.
-3. Select a delivery date for your order in the "delivery_date" page.
-4. Choose your payment method (Cash, Bank Transfer, Credit Card, or Other) and enter any relevant details in the "payment_method" page.
-5. List the items you wish to purchase in the "items_to_buy" page.
-6. Enter the quantity of each item in the "quantity" page.
-7. Add any additional comments or notes about your order in the "order_notes" page.
-8. Enter any discount code or additional information in the "discount_code" page.
-9. Review and submit your order for processing.
+1. Enter your name, email, phone, and shipping address so the order can be confirmed and shipped.
+2. List the LipSense colors and quantities you want, select any gloss or remover add-ons, and choose your payment method.
+3. Add a discount code or order notes if needed, then submit and wait for a confirmation with the final total and shipping details.
 
 ## Field-by-Field Explanation
-- **Customer Details** (`customer_details`, text, required/optional): Enter your name and contact information, such as email and phone number.
-- **Shipping Address** (`shipping_address`, text, required/optional): Provide your shipping address, including street, city, and state.
-- **Delivery Date** (`delivery_date`, text, required/optional): Select a delivery date for your order.
-- **Payment Method** (`payment_method`, select_one, required/optional): Choose from the following options:
-  * Cash
-  * Bank Transfer
-  * Credit Card
-  * Other
-- **Items to Buy** (`items_to_buy`, text, required/optional): List the items you wish to purchase.
-- **Quantity** (`quantity`, number, required/optional): Enter the quantity of each item.
-- **Comments** (`order_notes`, note, required/optional): Add any additional comments or notes about your order.
-- **Discount Code** (`discount_code`, text, required/optional): Enter any discount code or additional information.
-- **Order Notes** (`order_notes`, note, required/optional): Add any additional comments or notes about your order.
-- **Assigned Sales Person** (`assigned_salesperson`, text, required/optional): Identify the sales person assigned to your order.
-- **Order Subtotal** (`order_subtotal`, number, required/optional): Review and enter the order subtotal.
-- **Items Subtotal** (`items_subtotal`, number, required/optional): Review and enter the items subtotal.
-- **Grand Total** (`grand_total`, number, required/optional): Review and enter the grand total.
-- **Items 1-10** (`items_ordered_1`, `items_ordered_2`, ..., `items_ordered_10`, text, required/optional): List each item you wish to purchase, with quantity if applicable.
-- **Additional Items** (`items_ordered_11`, `items_ordered_12`, ..., `items_ordered_20`, text, required/optional): Enter any additional items not listed above.
-- **Order Notes** (`order_notes`, note, required/optional): Add any additional comments or notes about your order.
+
+* **Full Name** (`customer_name`, text, required): Name for the order and shipping label.
+* **Email Address** (`customer_email`, email, required): For order confirmation and tracking.
+* **Phone Number** (`customer_phone`, phone, required): For quick questions about shades or delivery.
+* **Shipping Address** (`shipping_address`, text, required): Complete address including apartment or suite if applicable.
+* **Preferred Delivery Date** (`preferred_delivery_date`, date, optional): Only if you need arrival by a specific date. Availability still governs timing.
+* **LipSense Colors Ordered** (`lipsense_colors`, text, required): Shade names and quantities, e.g., "Bella x1, Napa x1."
+* **Gloss and Remover Add-Ons** (`gloss_and_remover`, select_multiple, optional): Check what to add. Choose None if ordering color only.
+* **Payment Method** (`payment_method`, select_one, required): Selected method will be confirmed with instructions after review.
+* **Discount Code** (`discount_code`, text, optional): Enter exactly as provided. It will be verified before the total is finalized.
+* **Order Notes** (`order_notes`, text, optional): Allergies, shade questions, gift wrap requests, or alternate payment details.
+
+## Before Publishing
+
+Update shade and gloss options to match what you actually have in stock and publish current pricing, shipping costs, and return policies alongside this form — submitting the form is a request, not a guaranteed shipment. Do not collect full card numbers or bank credentials in form fields; use a proper payment processor and link to it after confirmation. Do not promise allergy safety or cosmetic outcomes; recommend customers check ingredient lists and patch-test if sensitive. Keep order data private and confirm the final total including shipping and any discount before charging.
 
 ## Tips
-- Ensure you enter accurate information for all fields.
-- Double-check your order details before submitting.
-- If you have any questions or concerns, contact the sales team.
+
+* Copy shade names exactly as shown in the catalog to avoid fulfillment errors.
+* If a shade is time-sensitive for an event, note the date in Order Notes and wait for written confirmation that it can be met.
+* Double-check your shipping address before submitting — redirected beauty shipments can be costly to reroute.

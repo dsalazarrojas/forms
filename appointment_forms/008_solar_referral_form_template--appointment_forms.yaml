@@ -12,26 +12,87 @@
 inputSchema:
   type: object
   properties:
-    title: solar_referral_form_template
+    title: Solar Referral Form
     pages:
     - id: 1
-      name: name
-      label: John Smith
-      hint: null
+      name: referrer_name
+      label: Your Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
+      name: referrer_phone
+      label: Your Phone Number
+      hint: Enter a phone number where we can reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: date_of_birth
-      label: date_of_birth
-      hint: null
-      type: date
+      name: referrer_email
+      label: Your Email Address
+      hint: Enter your email address.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: referred_name
+      label: Referred Person's Name
+      hint: Enter the full name of the person you are referring.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: referred_phone
+      label: Referred Person's Phone Number
+      hint: Enter the phone number of the person you are referring.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: referred_email
+      label: Referred Person's Email Address
+      hint: Enter their email address, if you have it.
+      type: email
+      options: []
+      required: false
+    - id: 7
+      name: relationship
+      label: How Do You Know Them?
+      hint: Select how you are connected to the person you are referring.
+      type: select_one
+      options:
+      - Family member
+      - Friend
+      - Neighbor
+      - Colleague
+      - Other
+      required: false
+    - id: 8
+      name: interest_area
+      label: What Are They Interested In?
+      hint: Select all the areas they may be interested in.
+      type: select_multiple
+      options:
+      - Rooftop solar
+      - Battery storage
+      - Commercial solar
+      - A free consultation
+      - Not sure
+      required: false
+    - id: 9
+      name: contact_permission
+      label: May We Contact Them?
+      hint: Confirm whether the person you are referring knows about this referral.
+      type: select_one
+      options:
+      - Yes, they are expecting to hear from us
+      - No, please keep this referral confidential
+      required: true
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else we should know about the referral.
+      type: text
       options: []
       required: false

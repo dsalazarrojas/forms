@@ -1,15 +1,25 @@
-# frequently_asked_questions_faq - Help Guide
+# FAQ Question Submission Form - Help Guide
+
 ## Purpose
-This form is designed to collect feedback and inquiries from users in an efficient and user-friendly way.
+This form collects questions from customers and visitors who could not find an answer on the public FAQ page. It is for anyone with an order, account, billing, or general product inquiry, and it routes each question to the team responsible for the topic you select. You provide your contact details, a short summary of what you want to know, any supporting context, and whether we may add your question anonymously to the FAQ page.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-1. Click on the "Common Inquiries" field and type your question or feedback.
-2. Click on the "Receive Answers" field and type the answer to the question you just submitted.
-3. (Optional) If you'd like to submit a new question, click on the "Submit Question" field and type your question. (Note: This field is not required.)
+1. Enter your full name and the email address where you would like to receive the answer.
+2. Choose the topic that best matches your question, then write a one-sentence summary of it.
+3. Add supporting details if they help - order numbers, error messages, or what you have already tried all speed up the answer.
+4. Tell us whether we may publish your question anonymously on the FAQ page, then submit.
 
 ## Field-by-Field Explanation
 
-* **Common Inquiries** (`Common Inquiries`, `text`, **required**): This is the main field where you can type your question or feedback. Please make sure to provide a clear and concise description of your inquiry.
-* **Receive Answers** (`Receive Answers`, `text`, **required**): This field is where you can type the answer to the question you just submitted. Please provide a clear and concise answer to the best of your knowledge.
-* **Submit Question** (`Submit Question`, `text`, **optional**): This field is optional, but if you'd like to submit a new question, you can type it here. Please note that this field is not required, and you can always submit questions in the "Common Inquiries" field instead.
+* **Full Name** (`text`, **required**): The name we should use when replying to you. This is how we match your question to any existing account or order records.
+* **Email Address** (`email`, **required**): Where the answer will be sent. Double-check for typos, since an incorrect address means we cannot reply.
+* **Question Topic** (`select_one`, **required**): The area your question falls under, such as Orders and Shipping or Billing and Payments. This determines which team reviews your question first.
+* **Question Summary** (`text`, **required**): Your main question in one short sentence. A focused summary gets routed and answered faster than a long paragraph.
+* **Question Details** (`text`, optional): Extra context such as an order number, the exact error message you saw, or steps you already tried. Include only what helps us answer accurately.
+* **May We Publish This Question on the FAQ Page?** (`select_one`, **required**): Your choice about anonymous publication. If you agree, your question (without your name) may appear in the public FAQ; either way, you get a direct reply by email.
+
+## Before Publishing
+- Confirm every topic option in the Question Topic list matches a real inbox or team; a question routed to "Something Else" still needs a named owner who checks it daily.
+- Publish your target reply time alongside the form (for example, two business days) so submitters know what to expect, and make sure the published figure is one the support team can actually meet.
+- Strip names, order numbers, and account references before adding any question to the public FAQ page, and honor the submitter's publish choice exactly as recorded.
+- Do not ask for passwords, payment card numbers, or government IDs anywhere on this form; if an answer requires account verification, handle that through your signed-in support channel instead.

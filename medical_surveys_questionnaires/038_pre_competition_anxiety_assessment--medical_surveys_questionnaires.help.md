@@ -1,40 +1,31 @@
-# pre-competition-anxiety-assessment - Help Guide
+# Pre-Competition Anxiety Assessment - Help Guide
+
 ## Purpose
-The "pre-competition-anxiety-assessment" form is used to assess a user's anxiety levels before a competition or challenging event.
+This form is a self-report questionnaire for athletes and performers to describe how they feel in the lead-up to a competition. Coaches, trainers, or support staff use it to understand a participant's nervousness, confidence, physical symptoms, and recurring thoughts before an event. It collects an honest snapshot of the participant's current state so the support team can offer appropriate encouragement or coping strategies.
 
 ## How To Complete This Form
-To complete this form, simply follow the instructions below:
-
-1. Answer each question honestly and to the best of your ability.
-2. For text fields, type your answer in the space provided.
-3. For numerical fields, select the number that best describes your current anxiety level.
-4. For select_one, select one option from the list.
-5. For select_multiple, select all applicable options.
-6. For date and time fields, select the correct date and time from the options provided.
+To complete this form, answer each question about how you feel right now, honestly and without overthinking. Rate your anxiety and confidence on the numbered scales, select the physical symptoms and thoughts that apply, and describe your main sources of stress and goals in your own words. Leave the name and email fields blank if you prefer to respond anonymously.
 
 ## Field-by-Field Explanation
+### About You
+- **Athlete Or Participant Name** (text, optional): Enter your name if you want your responses linked to you. Leave it blank to keep your answers anonymous.
+- **Email Address** (email, optional): Provide your email if you would like to receive your results or follow-up. Leave blank otherwise.
+- **Competition Or Event Name** (text, optional): Enter the name of the competition you are preparing for.
+- **Competition Date** (date, optional): Select the date of the upcoming event if it is scheduled.
 
-* **How do you feel right now**: Please type a brief description of your current emotional state.
-* **How do you feel right now**: This field is a duplicate of "How do you feel right now" and is intended for internal validation purposes.
-* **What are your goals**: Describe your goals or objectives for the competition or event.
-* **pre-competition-anxiety-assessment-3**: Rate your current anxiety level on a scale of 1-10, with 1 being very low and 10 being very high.
-* **competition-level**: Rate your level of competitiveness on a scale of 1-10, with 1 being not competitive at all and 10 being highly competitive.
-* **stress_level_6**: Describe any stressors or factors that are contributing to your anxiety level.
-* **7**: Select the time of day when you feel most anxious.
-* **8**: Select the time of day when you feel most relaxed or calm.
-* **9**: Rate your current energy level on a scale of 1-10, with 1 being very low and 10 being very high.
-* **11**: Select one option that best describes your current physical sensations.
-* **email**: Enter your email address to receive any follow-up questions or results from the survey.
-* **13**: Select all options that describe your current thoughts or self-statements.
-* **14**: Select all options that describe your current physical sensations.
-* **15**: Select all options that are true for you.
-* **16**: Select the date of the competition or event.
-* **17**: Select the time of the competition or event.
-* **18**: Select the date of the last time you experienced anxiety similar to this.
-* **19**: Select the time of day when you usually feel anxious.
-* **20**: Select the time of day when you usually feel relaxed or calm.
-* **21**: Select the date of the next competition or event.
-* **22**: Select the time of the next competition or event.
-* **23**: Select the date of the last time you experienced anxiety similar to this.
-* **24**: Select the time of day when you usually feel anxious.
-* **25**: Select one option that best describes your current self-statement.
+### How You Feel Right Now
+- **How Do You Feel Right Now** (text, required): Describe your current emotional state in a sentence, for example "nervous," "calm but focused," or "excited."
+- **Current Anxiety Level** (number, required): Rate your current anxiety from 1 to 10, where 1 is no anxiety and 10 is extreme.
+- **Current Confidence Level** (number, required): Rate how confident you feel about performing, from 1 (not at all) to 10 (completely).
+- **Physical Symptoms** (select multiple, required): Select any physical signs you are experiencing, such as a racing heart, sweaty palms, nausea, muscle tension, or shaking.
+- **Recurring Thoughts** (select multiple, required): Select any anxious or self-critical thoughts present for you, such as self-doubt or fear of failure.
+- **Main Sources Of Stress** (text, optional): Briefly describe what is most stressful about this competition for you.
+- **What Are Your Goals** (text, optional): Describe your goals or what you want to achieve in the event.
+- **Use Of Relaxation Techniques** (select, optional): Indicate whether you use relaxation or breathing techniques to manage nerves.
+- **Additional Notes** (note, optional): Add anything else you would like the coaching or support team to know.
+
+## Before Publishing
+- This questionnaire asks about feelings and symptoms but is not a medical or diagnostic tool. Do not present it as a clinical anxiety assessment or as a way to diagnose any condition, and do not claim its results are medically valid. Frame it as a self-report check-in for coaching support.
+- Responses describe a participant's mental and physical state, which is sensitive personal information. Only share individual results with the participant and the staff who need them, and tell participants how the data will be used and whether it will be kept confidential.
+- If a participant reports very high anxiety or distress, your process should have a clear path to recommend speaking with a qualified professional. Make sure staff are prepared to respond to that rather than treating the form as the final answer.
+- The numbered scales rely on the instructions in each hint (1 to 10), so keep those labels in the field hints so every participant interprets the scale the same way.

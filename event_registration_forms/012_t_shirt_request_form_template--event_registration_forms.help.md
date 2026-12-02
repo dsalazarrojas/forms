@@ -1,25 +1,39 @@
-<thinking>...checking if this form is for event registration and non-duplication checking...thinking>
+# Event T-Shirt Request Form - Help Guide
 
-# t_shirt_request_form_template - Help Guide
 ## Purpose
-This form is designed to collect information for custom t-shirt requests for events. It ensures that each event participant's preferences are accurately recorded for order fulfillment.
+This form collects one t-shirt request per person for event participants - the sizes, colors, and printed designs needed to place a single accurate print order. Attendees and team members use it to reserve their shirt and specify any custom text; coordinators use the responses to tally sizes, brief the printer, and manage pickup at the event. Requests are confirmed by email, and shirts are handed out when printing finishes. It takes under two minutes to complete.
 
 ## How To Complete This Form
-To complete this form, please provide the following information:
-1. Enter a brief description of the event in the "Event Info" field.
-2. Enter your name as you would like it to be printed on your t-shirt.
-3. Select your preferred t-shirt size: Large, Medium, Small, X-Large, or X-Small.
-4. Choose the t-shirt color: Red, Blue, Green, Yellow, or Black.
-5. Select the type of design you would like on your t-shirt: Logo, Text, or a combination of the two (False/True).
-6. If desired, enter your name as it should be printed on the t-shirt.
-7. Enter your student ID (if applicable).
-8. Please ensure that the information you provide is accurate and complete.
+1. Enter your name and email so your request can be confirmed and you can be told when the shirt is ready.
+2. Name the event or team this order belongs to so it reaches the right coordinator.
+3. Pick your size and color from the lists shown.
+4. Choose what should be printed: the event logo, your own text, or both.
+5. If you chose custom text, type it exactly as it should appear (20 characters max) and pick a placement.
+6. Add a student ID if your group bills through a school, then submit.
 
 ## Field-by-Field Explanation
-* **Event Info**: This field is where you describe the event you are participating in.
-* **name**: Enter your name as you would like it to be printed on your t-shirt. This will be used as the text for your name on the custom t-shirt.
-* **shirt_size**: Select your preferred t-shirt size from the list.
-* **shirt_color**: Choose your preferred t-shirt color.
-* **shirt_design**: Select the type of design you would like on your t-shirt. Options include Logo, Text, or a combination of the two.
-* **name_on_shirt**: If you have a preferred name to be printed on the t-shirt, enter it here. If left blank, the name you entered in the "name" field will be used.
-* **student_id**: Enter your student ID if you are a student participating in the event. This is not required.
+
+* **How This Works** (note): One shirt per person; printing happens after the window closes. Nothing to fill in here.
+* **Full Name** (text, required): The person this shirt is for - matched against the pickup list.
+* **Email** (email, required): Where readiness and pickup notifications are sent.
+* **Event or Team Name** (text, required): Routes your request to the right coordinator's tally.
+* **Shirt Size** (select_one, required): X-Small through X-Large.
+* **Shirt Color** (select_one, required): The body color of your shirt.
+* **Design Type** (select_one, required): Logo only, custom text only, or logo plus text.
+* **Custom Text (if applicable)** (text): Exactly what gets printed if you chose a text option - check spelling carefully, it prints as typed.
+* **Text Placement (optional)** (select_one): Front chest (default), back, or left sleeve for text designs.
+* **Student ID Number (optional)** (number): For school-billed group orders only.
+* **Sizing or Order Notes** (text): Between-size advice requests, spelling confirmations, or special instructions.
+
+**Tips:**
+
+* Type custom text exactly as you want it printed - capitalization and spelling are reproduced as entered.
+* Choose "Logo plus custom text" if you want your name on an otherwise standard event shirt.
+* No student ID? Leave that field blank - only school-billed groups need it.
+
+## Before publishing
+* Edit the size, color, and placement option lists to match your actual stock and printer's capabilities before sharing - the current lists are starting points, and offering options you cannot fulfill creates complaints at pickup.
+* State the request deadline clearly wherever you link this form; orders close when the window closes, not at the printer.
+* This form does not collect payment - if shirts cost anything, link your payment step in the confirmation email or say how payment is handled at pickup.
+* Only offer the event logo design if you actually hold or have permission for the artwork; do not accept custom text requests that reproduce third-party trademarks or slogans.
+* Tally requests by size column before ordering, and consider adding a small overage per size - someone always swaps after seeing a fit.

@@ -23,7 +23,7 @@ This form helps us understand your preferences and needs for birdwatching group 
 * **New Member or Renewal** (membership_renewal, select_one, required): Indicate whether this is your first membership or a renewal. This will help us tailor our communication and services.
 * **Birdwatching Experience Level** (experience_level, select_one, required): Tell us about your birdwatching experience: Beginner, Intermediate, Advanced, or Expert.
 * **Favorite Bird Species** (favorite_birds, text, optional): Indicate which bird species interest you most.
-* **Binoculars and Equipment** (binoculars_equipment, select_one, required): Specify whether you have observation gear: Yes, Have Good Equipment, Yes, Have Basic Equipment, No, But Plan to Get, or No.
+* **Binoculars and Equipment** (binoculars_equipment, select_one, required): Specify whether you have observation gear: Yes, Have Good Equipment, Yes, Have Basic Equipment, No, But Plan to Get, or No, Don't Have Equipment.
 * **Interested in Group Excursions** (interested_in_excursions, select_one, required): Indicate whether you're interested, very interested, or not interested in joining our group excursions.
 * **Preferred Excursion Type** (preferred_excursion_type, select_multiple, optional): Select the types of excursions you'd like to join: Local Parks, Hiking Trails, Wetlands and Water Areas, Mountain Regions, Coastal Areas, Early Morning Walks, Weekend Trips, or Multi-Day Trips.
 * **Mobility Considerations** (mobility_considerations, select_one, required): Tell us about any mobility needs or limitations: No Special Considerations, Prefer Shorter Walks, Need Wheelchair Access, or Other Accommodations Needed.
@@ -41,3 +41,10 @@ This form helps us understand your preferences and needs for birdwatching group 
 * **I Acknowledge the Risks** (liability_acknowledgment, select_one, required): Confirm that you understand the risks of outdoor activities: I Acknowledge, I Do Not Acknowledge.
 * **Preferred Communication Method** (preferred_communication, select_one, required): Choose how you'd like to be contacted: Email, Phone, SMS Text, or Mail.
 * **Subscribe to Newsletters** (newsletter_consent, select_one, optional): Indicate whether you'd like to receive club newsletters and updates: Yes, Subscribe, No, Thank You.
+
+## Before publishing
+
+- **Liability and safety:** the "I acknowledge the risks" field records the member's consent to the risks of outdoor excursions, but it is not a substitute for a signed waiver. Before going live, confirm with your club's insurer or legal contact that a standalone membership form plus an in-person waiver (or an e-signature flow for the excursion itself) meets your requirements, and that emergency-contact and medical-condition fields are handled per your privacy policy.
+- **Privacy:** this form collects medical conditions, emergency contact details, and a full mailing address. Decide who can view these fields internally, how long the data is retained, and whether addresses are stored at all if you only need email for communication.
+- **Communication consent:** the newsletter opt-in and preferred communication method are the only consent fields. If your club sends marketing by SMS, check that your country's rules (e.g. TCPA, GDPR, or PECR) are satisfied, since a voluntary opt-in on a membership form may not be enough.
+- **Required fields:** name, email, phone, mailing address, emergency contact, and the risk acknowledgment are required. If you want to keep a lighter membership entry path, consider making the mailing address and phone optional before launching.

@@ -1,38 +1,30 @@
-# Simple Job Application Form White And Responsive - Help Guide
+# Simple Job Application Form - Help Guide
 ## Purpose
-The Simple Job Application Form White And Responsive is designed to collect information about job seekers and their preferences for employment. This form is used to help us better match job openings with the right candidates.
+This form collects the information needed to consider a candidate for an open position. Job seekers use it to submit their contact details, the role they want, their education, and their work experience in one place. The hiring team uses the responses to review candidates and decide who to contact for the next step in the hiring process.
 
 ## How To Complete This Form
-1. Click on the "Start" button to begin the form.
-2. Fill out each field as instructed, using the provided explanations for guidance.
-3. Submit the completed form to proceed with your job application.
+Fill in every required field and as many optional fields as apply to you. The position you select should match the job you are actually applying for. Double-check your contact details, because that is how the hiring team will reach you. Select "Yes" on the final confirmation only after you have reviewed your answers.
 
 ## Field-by-Field Explanation
+* **Full Name**: Enter your legal first and last name as it appears on official documents.
+* **Email Address**: Enter the email where you want to receive updates about your application.
+* **Phone Number**: Enter a phone number where you can be reached during business hours.
+* **Current Address**: Enter your current mailing address.
+* **Position You Are Applying For**: Enter the exact title of the role you are applying for.
+* **Earliest Available Start Date**: Select the earliest date you could begin work.
+* **Highest Level of Education Completed**: Select the highest level of education you have completed.
+* **Years of Relevant Work Experience**: Select the number of years of experience you have related to this position.
+* **Current Employment Status**: Select the option that best describes your current situation.
+* **Relevant Skills**: List the skills you have that are relevant to this position, separated by commas.
+* **Professional References**: Enter the names and contact details of one or two people who can speak to your work.
+* **I Confirm the Information Provided Is Accurate**: Select "Yes" to confirm the information in this application is true and complete to the best of your knowledge.
 
-* **Contact** (`contact`, email, optional): Enter your contact information, such as your email address, so we can reach you about your application.
-* **Name** (`name`, text, optional): Provide your name, if you wish to be contacted.
-* **Address** (`address`, text, optional): Enter your physical address for our records.
-* **Phone** (`phone`, text, optional): Enter your phone number, if you wish to be contacted by phone.
-* **Job Title** (`job_title`, text, optional): Enter the title of the job you are applying for.
-* **Job Status** (`job status`, select_one, optional): Select the current status of your job, whether it's Active or Inactive.
-* **Job Type** (`job type`, select_one, optional): Choose whether you have a job or not.
-* **Skills** (`skills`, select_multiple, optional): Check all the skills you have that match the job requirements.
-* **Work Experience** (`work experience`, select_one, optional): Choose whether you have experience in the job or not.
-* **Job Level** (`job level`, select_one, optional): Select the level of your job, whether High or Low.
-* **Job Status** (`job status`, select_one, optional): Select the status of your job, whether Active or Inactive.
-* **Job Education** (`job education`, select_one, optional): Choose whether you have a job-related education or not.
-* **Job Salary** (`job salary`, select_one, optional): Select whether you receive a salary for your job.
-* **Job Employment Status** (`job employment status`, select_one, optional): Choose whether you are employed or not.
-* **Job Industry** (`job industry`, text, optional): Enter the industry of your job.
-* **Job Job Type** (`job job type`, select_one, optional): Choose whether you have a job or not.
-* **Job Work Location** (`job work location`, text, optional): Enter the location of your job.
-* **Job Availability** (`job availability`, date, optional): Enter the date you are available to start work.
-* **Job Shift** (`job shift`, select_one, optional): Choose your work shift, whether Yes or No.
-* **Job Start Date** (`job start date`, date, optional): Enter the date you started your current job.
-* **Job End Date** (`job end date`, date, optional): Enter the date you ended your current job.
-* **Job Notes** (`job notes`, text, optional): Enter any additional information about your job.
-* **Job References** (`job references`, text, optional): Enter the names of people who can vouch for your work experience.
-* **Job Agreed Terms** (`job agreed terms`, select_one, optional): Choose whether you have agreed to the terms of your employment.
-* **Job Education** (`job education`, text, optional): Enter information about your education related to your job.
- 
-Please note that some fields are optional and can be left blank if you do not have the necessary information. Fill out the form accurately and completely to ensure the best possible matches for job openings.
+## Before Publishing
+- Review the questions with your hiring team to make sure the fields match what you actually need to screen candidates for this role.
+- Check that the questions you ask are allowed under the employment laws that apply to your location; this form is not legal advice.
+- Update the list of positions and options if your hiring needs change, so applicants are not choosing from outdated choices.
+
+# Tips
+* Be honest about your experience; employers verify the details you provide.
+* Have your resume and a list of references handy before you start.
+* Review your answers before submitting so you do not need a correction later.

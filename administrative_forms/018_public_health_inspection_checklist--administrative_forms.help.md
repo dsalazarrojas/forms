@@ -1,27 +1,34 @@
-# public_health_inspection_checklist - Help Guide
+# Public Health Inspection Checklist - Help Guide
+
 ## Purpose
-This form is used by authorized personnel or designated inspectors to collect information about the public health and safety status of a facility. It's essential for identifying and addressing potential risks and issues that could impact public health.
+
+This checklist is used by authorized inspectors to document routine public health inspections of facilities such as food-service, childcare, and recreational sites. It records where and when the inspection occurred, which regulation areas were reviewed, what deficiencies were found, and what corrective status was assigned. The form creates a consistent inspection record for compliance tracking and follow-up.
 
 ## How To Complete This Form
-1. Select the "Facility Information" section and enter the facility's name and address.
-2. Choose the type of facility being inspected.
-3. Select the inspection date.
-4. In the "Regulations" section, select all applicable health and safety regulations that apply to the facility.
-5. In the "Deficiencies" section, choose "Observed" if you have seen any issues or non-compliances. If not, select "Not Observed".
-6. In the "Corrective Action Needed" section, choose "True" if the facility requires immediate corrective action, otherwise select "False".
-7. In the "Facility Status" section, select the current status of the facility. If the facility is not currently open, select "Closed" or "Under Renovation".
-8. In the "Additional Comments" section, add any further observations or concerns.
+
+1. Enter the facility name, address, type, and the specific area inspected, along with the inspection date.
+2. Record the inspector's name and phone and the on-site facility contact present.
+3. Select all regulation areas reviewed, then choose the observed deficiencies level and whether corrective action is required.
+4. Describe any deficiencies in detail, select the facility status after inspection, set a re-inspection date if needed, and add additional comments.
 
 ## Field-by-Field Explanation
 
-* **Facility Name (2)**: Enter the name of the facility being inspected.
-* **Facility Address (3)**: Enter the address of the facility.
-* **Inspection Date (4)**: Enter the date of the inspection.
-* **Facility Type (7)**: Select the type of facility being inspected.
-* **Inspection Area (8)**: This field may be completed by the facility owner.
-* **Facility Contact (9)**: Enter the contact information of the facility owner.
-* **Facility Status (13)**: Select the status of the facility after the inspection.
-* **Regulations (10)**: Select all applicable health and safety regulations that apply to the facility.
-* **Observed Deficiencies (11)**: Choose "Observed" if you have seen any issues or non-compliances during the inspection.
-* **Corrective Action Needed (12)**: Choose "True" if the facility requires immediate corrective action.
-* **Additional Comments (14)**: Record any further observations or concerns during the inspection.
+* **Facility Name** (text, required): Official name of the facility.
+* **Facility Address** (text, required): Street address inspected.
+* **Facility Type** (select_one, required): Restaurant, school/childcare, healthcare, lodging, retail, recreational, or other.
+* **Inspection Date** (date, required): Date of the inspection.
+* **Inspector Name** (text, required): Authorized inspector's full name.
+* **Inspector Phone** (text, optional): Contact phone for facility follow-up.
+* **Inspection Area** (text, optional): Department or zone inspected (e.g., Kitchen, Pool).
+* **Facility Contact Name** (text, optional): On-site manager or operator present.
+* **Regulations Reviewed** (select_multiple, required): Food safety, environmental, sanitation, fire, waste, hazardous materials, or other.
+* **Observed Deficiencies** (select_one, required): None, minor, or major deficiencies observed.
+* **Corrective Action Required** (select_one, required): Immediate, within 30 days, or none.
+* **Deficiencies Details** (text, optional): Specific description with location and regulation reference.
+* **Facility Status After Inspection** (select_one, required): Open-compliant, conditionally open, closed pending re-inspection, or under renovation.
+* **Re-Inspection Date** (date, optional): Follow-up date if corrective action was ordered.
+* **Additional Comments** (text, optional): Observations or recommendations.
+
+## Before publishing
+
+This checklist supports field documentation and internal tracking — it does not by itself confer regulatory compliance, licensure, or closure authority, which depend on your jurisdiction's official process and sign-off. Have qualified staff confirm the regulation list and deficiency criteria match local public-health codes before use, and ensure inspectors are trained and authorized to assign facility status. Restrict access to completed inspections, retain records per your health-department retention schedule, and avoid implying that submission through this form substitutes for any required official filing or enforcement action.

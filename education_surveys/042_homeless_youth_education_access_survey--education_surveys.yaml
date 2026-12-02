@@ -4,193 +4,104 @@ inputSchema:
     title: Homeless Youth Education Access Survey
     pages:
     - id: 1
-      name: barriers_to_education
-      label: Barriers to Education
-      hint: null
-      type: text
-      options: []
+      name: respondent_role
+      label: Who Is Completing This Survey?
+      hint: Select the option that best describes who is filling out this survey.
+      type: select_one
+      options:
+      - A Youth Experiencing Homelessness
+      - A Parent or Guardian
+      - A Service Provider or Shelter Staff
+      - Other
       required: true
     - id: 2
-      name: support_needs
-      label: Support Needs
-      hint: null
+      name: respondent_name
+      label: Your Name (Optional)
+      hint: Enter your name only if you are comfortable doing so.
+      type: text
+      options: []
+      required: false
+    - id: 3
+      name: respondent_email
+      label: Contact Email (Optional)
+      hint: Enter an email only if you would like a program to reach you about supports.
+      type: email
+      options: []
+      required: false
+    - id: 4
+      name: currently_enrolled
+      label: Currently Enrolled in School
+      hint: Are you currently enrolled in any school program?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 3
-      name: contact_preferences
-      label: Contact Preferences
-      hint: null
+    - id: 5
+      name: barriers_to_education
+      label: Barriers to Education
+      hint: Select every challenge that has made it harder for you to continue your education.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Transportation Problems
+      - Lack of a Stable Address
+      - Missing School Records
+      - Cost of Supplies or Fees
+      - Lack of a Safe Place to Study
+      - Health or Mental Health Issues
+      - Work Responsibilities
+      - None
+      - Other
       required: true
-    - id: 4
-      name: barriers_section
-      label: Barriers Section
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: support_section
-      label: Support Section
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 6
-      name: contact_section
-      label: Contact Section
-      hint: null
+      name: biggest_barrier
+      label: Biggest Challenge
+      hint: In your own words, what is the biggest challenge to continuing your education?
       type: text
       options: []
       required: false
     - id: 7
-      name: barriers_to_education_2
-      label: Barriers to Education 2
-      hint: null
-      type: text
-      options: []
+      name: support_needs
+      label: Support You Need
+      hint: Select the kinds of help that would make the biggest difference for you.
+      type: select_multiple
+      options:
+      - Help Enrolling in School
+      - Transportation Support
+      - School Supplies
+      - Tutoring or Academic Help
+      - Counseling or Mental Health Support
+      - Help Getting Records
+      - Financial Aid Guidance
+      - Other
       required: true
     - id: 8
-      name: support_needs_2
-      label: Support Needs 2
-      hint: null
+      name: contact_preferences
+      label: How You Prefer to Be Contacted
+      hint: Select how a program may reach you, if you would like to be contacted.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - Email
+      - Text Message
+      - Phone Call
+      - Through a Support Worker
+      - Do Not Contact Me
+      required: false
     - id: 9
-      name: contact_preferences_2
-      label: Contact Preferences 2
-      hint: null
-      type: select_multiple
+      name: preferred_contact_time
+      label: Best Time to Contact
+      hint: Choose the time of day that works best if a program reaches out to you.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - Morning
+      - Afternoon
+      - Evening
+      - Any Time
+      required: false
     - id: 10
-      name: barriers_section_2
-      label: Barriers Section 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: support_section
-      label: Support Section
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: contact_section
-      label: Contact Section
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: barriers_to_education_3
-      label: Barriers to Education 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: support_needs_3
-      label: Support Needs 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: contact_preferences_3
-      label: Contact Preferences 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: barriers_section_3
-      label: Barriers Section 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: support_section_2
-      label: Support Section 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_section_2
-      label: Contact Section 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: barriers_to_education_4
-      label: Barriers to Education 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: support_needs_4
-      label: Support Needs 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: contact_preferences_4
-      label: Contact Preferences 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: barriers_section_4
-      label: Barriers Section 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: support_section_3
-      label: Support Section 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_section_3
-      label: Contact Section 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: barriers_to_education_5
-      label: Barriers to Education 5
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else you would like the program to know about your situation.
       type: text
       options: []
       required: false

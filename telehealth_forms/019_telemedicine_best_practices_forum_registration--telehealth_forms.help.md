@@ -1,42 +1,32 @@
 # Telemedicine Best Practices Forum Registration - Help Guide
 
 ## Purpose
-This form is designed for registering users for the Telemedicine Best Practices Forum. It is intended for healthcare professionals interested in or required to attend the forum.
+
+This form registers healthcare professionals and related staff for the Telemedicine Best Practices Forum. It is used by attendees to provide contact and professional details, indicate topics of interest and experience level, and share any accessibility needs so organizers can manage attendance and tailor the program.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your name as it appears on your badge.
-2. Enter your email address.
-3. Confirm your email address.
-4. Select all topics that interest you.
-5. Enter your phone number.
-6. Confirm your phone number.
-7. Enter any comments or additional information.
+Enter your full name as it should appear on your badge, your email, and your organization and role. Select the topics you are most interested in and your experience with telemedicine, add any dietary or accessibility needs, and confirm the registration acknowledgment before submitting.
 
 ## Field-by-Field Explanation
 
-* **Attendee Name** (`attendee_name`, text, required): Enter your name as it appears on your badge.
-* **Email** (`email`, email, required): Enter your email address.
-* **Confirm Email** (`confirm_email`, select_one, required): Confirm your email address.
-* **Topic interests** (`topic_interests`, select_multiple, required): Select all topics that interest you.
-* **Phone** (`phone`, text, required): Enter your phone number.
-* **Confirm Phone** (`confirm_phone`, select_one, required): Confirm your phone number.
-* **Comments** (`comments`, text, optional): Enter any comments or additional information.
-* **Topic interests 2** (`topic_interests_2`, select_multiple, optional): Select all topics that interest you 2.
-* **Confirm Comments** (`confirm_comments`, select_one, optional): Confirm your comments.
-* **Comments 2** (`comments_2`, text, optional): Enter any comments or additional information.
-* **Confirm Phone 2** (`confirm_phone_2`, select_one, optional): Confirm your phone number 2.
-* **Email 2** (`email_2`, email, optional): Enter your email address 2.
-* **Confirm Email 2** (`confirm_email_2`, select_one, optional): Confirm your email address 2.
-* **Comments 3** (`comments_3`, text, optional): Enter any comments or additional information.
-* **Confirm Comments 2** (`confirm_comments_2`, select_one, optional): Confirm your comments 2.
-* **Comments 4** (`comments_4`, text, optional): Enter any comments or additional information.
-* **Confirm Comments 3** (`confirm_comments_3`, select_one, optional): Confirm your comments 3.
-* **Comments 5** (`comments_5`, text, optional): Enter any comments or additional information.
-* **Comments 6** (`comments_6`, text, optional): Enter any comments or additional information.
-* **Comments 7** (`comments_7`, text, optional): Enter any comments or additional information.
-* **Comments 8** (`comments_8`, text, optional): Enter any comments or additional information.
-* **Confirm Comments 4** (`confirm_comments_4`, select_one, optional): Confirm your comments 4.
+* **Full Name** (`attendee_name`, `text`, required): Your name for the attendee list and badge.
+* **Email Address** (`email`, `email`, required): Where your registration confirmation and event updates will be sent.
+* **Phone Number** (`phone`, `text`, optional): For urgent day-of contact only.
+* **Organization or Practice** (`organization`, `text`, required): Your employer, clinic, or institution.
+* **Professional Role** (`professional_role`, `select_one`, required): Your primary role, such as physician, nurse, telehealth coordinator, or student.
+* **Topics of Interest** (`topic_interests`, `select_multiple`, optional): Areas you would like the forum to cover.
+* **Experience With Telemedicine** (`experience_level`, `select_one`, optional): Your current exposure to telemedicine delivery.
+* **Dietary or Accessibility Needs** (`dietary_accessibility`, `text`, optional): Any accommodations organizers should plan for.
+* **How Did You Hear About the Forum?** (`how_heard`, `select_one`, optional): Helps organizers understand outreach effectiveness.
+* **Registration Acknowledgment** (`consent_acknowledgment`, `select_one`, required): Confirm you understand this is a request to register and that confirmation details will follow.
+* **Additional Comments or Questions** (`additional_comments`, `text`, optional): Any other questions for the organizers.
 
-Note: The "Confirm" and "No confirm" options are used to confirm or deny the information entered in the corresponding field.
+## Tips
+
+* Use an email you check regularly — confirmation, agenda updates, and any pre-forum materials will go there.
+* If you need accessibility accommodations, be specific about what will help you participate fully so organizers can prepare.
+
+## Before Publishing
+
+This form collects registrations for an educational forum, not clinical consultations or telehealth services. Do not imply that attendance provides certification, licensure, continuing education credit, or compliance with any telehealth regulation unless you have verified the accreditation and state requirements and will state them explicitly. Confirm the event date, venue, capacity, and cancellation policy in the announcement that links to this form, and handle attendee information according to your privacy notice with retention limited to event management. If continuing education credits are offered, describe eligibility and documentation separately after verification.

@@ -1,26 +1,33 @@
-# pac - Help Guide
+# Service Request and Scheduling Form - Help Guide
+
 ## Purpose
-The pac form is a service request form designed to gather information from customers or clients who are requesting a service or support. This form collects basic contact and service-related information, which will be used to assess and fulfill the service request.
+This form lets customers and clients request a service and choose when and where they want it. It is filled out by anyone needing installation, maintenance, inspection, consultation, or other support, and it collects their contact details, the type of service requested, the preferred location, and a preferred date and time so the team can schedule and confirm the appointment.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Determine if you are requesting a service (Service Type field).
-2. Enter your full name (Name field).
-3. Provide your email address (Email field) so we can get in touch with you.
-4. Enter your phone number (Phone field) if you wish to be contacted.
-5. Select a service location (Service Location field, if applicable) where the service will be provided or where you need the service.
-6. Enter your preferred date and time for the service (Date/Time fields).
-7. Optionally, include any additional notes or comments in the Note field.
-8. Optionally, enter your address for service delivery or pickup (Address field).
+- Select the type of service you need and where you want it provided, then pick your preferred date.
+- Provide a valid email address so we can send your confirmation and any updates about your request.
+- Add a service address only if the service will be performed at your home or business; it is not needed for remote or center-based service.
 
 ## Field-by-Field Explanation
-* **Service Type (1)** (`Service Type`, `select_one`): Please select 'Yes' if you are requesting a service, 'No' otherwise.
-* **Full Name (2)** (`name`, `text`, `required`: false): Enter your full name for service request purposes.
-* **Email (3)** (`email`, `text`, `required`: false): Enter your email address so we can get in touch with you.
-* **Phone (4)** (`phone`, `text`, `required`: false): Enter your phone number, if you wish to be contacted.
-* **Date (5)** (`date`, `date`, `required`: false): Select your preferred date for the service.
-* **Time (6)** (`time`, `time`, `required`: false): Select your preferred time for the service.
-* **Note (7)** (`note`, `note`, `required`: false): Add any additional comments or notes about your service request.
-* **Address (8)** (`address`, `text`, `required`: false): Enter your address for service delivery or pickup, if applicable.
-* **Service Location (9)** (`service_location`, `select_multiple`, `required`: false): Select where the service will be provided or where you need the service.
+- **Service Type** (id: 1): Select the service you are requesting. Required.
+- **Full Name** (id: 2): Your full name so we can address your request. Required.
+- **Email Address** (id: 3): Where we send confirmation and updates about your request. Required.
+- **Phone Number** (id: 4): A phone number where we can reach you if needed. Optional.
+- **Service Location** (id: 5): Select where the service should be provided. Required.
+- **Service Address** (id: 6): Street address where the service will be performed, if it is on-site. Optional; leave blank for remote or center-based service.
+- **Preferred Date** (id: 7): Select the date you would like the service to take place. Required.
+- **Preferred Time** (id: 8): Select a preferred time slot, if you have one. Optional.
+- **Request Details** (id: 9): Describe the service or support you need so we can prepare. Optional, but recommended so we can send the right technician or materials.
+- **Additional Notes** (id: 10): Anything else we should know before confirming your request. Optional.
+
+## Tips
+- Choose "Other" under Service Type if the service you need is not listed, and describe it in the Request Details field.
+- Give a preferred date that works for you; we will confirm an exact time when we schedule the appointment.
+- Double-check your email address before submitting, since all confirmations are sent to it.
+- If your request is urgent, mention that in Request Details so the scheduling team can prioritize it.
+
+## Before publishing
+- Confirm how submitted requests are routed and how quickly customers should expect a response, and state that expected turnaround on the form so it sets the right expectations.
+- Make sure the Service Type and Service Location options match what you actually provide and the areas you cover; update them whenever your coverage or offerings change.
+- The form asks for a service address, so confirm that the person filling it out consents to providing that location for the requested service.
+- This form collects scheduling details only. If you later add payment or credit card fields, route them through a PCI-compliant processor rather than collecting card data in this form.

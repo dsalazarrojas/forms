@@ -1,57 +1,59 @@
 inputSchema:
   type: object
   properties:
-    title: Worker Registration Form
+    title: Handyman Worker Registration Form
     pages:
     - id: 1
       name: first_name
-      label: first_name
-      hint: null
+      label: First Name
+      hint: Your legal first name as shown on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Your legal last name as shown on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We'll send your job assignments and pay summaries to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Best number to reach you about same-day job assignments.
       type: text
       options: []
       required: false
     - id: 5
       name: assigned_tool
-      label: assigned_tool
-      hint: null
+      label: Assigned Tool
+      hint: Select the company tool you'll be issued for your jobs, or pick "None, I'll use my own tools".
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Cordless drill and bits
+      - Hammer and tool kit
+      - Paint sprayer
+      - Ladder set
+      - None, I'll use my own tools
       required: false
     - id: 6
       name: job_description
-      label: job_description
-      hint: null
+      label: Job Description
+      hint: Describe the work you'll handle, such as furniture assembly, painting, or plumbing repairs.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: job_title
-      label: job_title
-      hint: null
+      label: Job Title
+      hint: Your position, for example Handyman, Painter, Plumber, or Carpenter.
       type: text
       options: []
-      required: false
+      required: true

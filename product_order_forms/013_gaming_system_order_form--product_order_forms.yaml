@@ -6,202 +6,100 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on your payment method.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: prophets_email
-      label: Email
-      hint: Enter a valid email
+      name: email
+      label: Email Address
+      hint: Enter a valid email address so we can send your order confirmation.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where we can reach you about this order.
       type: text
       options: []
       required: false
     - id: 5
-      name: order_details
-      label: Order Details
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the full address where the system should be delivered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: game_system
+      label: Which gaming system would you like to order?
+      hint: Select the system you want to purchase.
       type: select_one
       options:
-      - Cash
-      - Card
-      required: false
+      - PS4
+      - PS5
+      - Xbox Series X
+      - Nintendo Switch
+      - Gaming PC
+      required: true
     - id: 7
-      name: payment_info
-      label: Payment Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: game_system
-      label: Game System
-      hint: null
+      name: accessories
+      label: Would you like to add any accessories?
+      hint: Select all accessories you want to add to your order, or choose 'None'.
       type: select_multiple
       options:
-      - PS4
-      - Xbox
-      - Switch
+      - Extra controller
+      - Charging dock
+      - Extra storage
+      - HDMI cable
+      - None
       required: false
+    - id: 8
+      name: quantity
+      label: Quantity
+      hint: Enter how many units you want to order.
+      type: number
+      options: []
+      required: true
     - id: 9
-      name: date_of_purchase
-      label: Date of Purchase
-      hint: null
+      name: delivery_method
+      label: Delivery method
+      hint: Choose how you would like the order delivered.
+      type: select_one
+      options:
+      - Home delivery
+      - In-store pickup
+      required: true
+    - id: 10
+      name: order_date
+      label: Preferred order date
+      hint: Enter the date you would like the order placed or the item picked up, if applicable.
       type: date
       options: []
       required: false
-    - id: 10
-      name: time_of_purchase
-      label: Time of Purchase
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 11
-      name: note
-      label: NotechartInstance
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: payment_method
+      label: Payment method
+      hint: Choose how you plan to pay.
+      type: select_one
+      options:
+      - Credit or debit card
+      - PayPal
+      - Cash on pickup
+      - Store financing
+      required: true
     - id: 12
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: first_name_check
-      label: First Name Check
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 14
-      name: last_name_check
-      label: Last Name Check
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 15
-      name: email_check
-      label: Email Check
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 16
-      name: phone_check
-      label: Phone Check
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 17
-      name: order_details_check
-      label: Order Details Check
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: payment_method_check
-      label: Payment Method Check
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: game_system_check
-      label: Game System Check
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 20
-      name: date_of_purchase_check
-      label: Date of Purchase Check
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 21
-      name: time_of_purchase_check
-      label: Time of Purchase Check
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 22
-      name: note_check
-      label: Note Check
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 23
-      name: submit_check
-      label: Submit Check
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 24
-      name: first_name
-      label: First Name
-      hint: Enter your first name
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: last_name
-      label: Last Name
-      hint: Enter your last name
+      name: notes
+      label: Additional notes
+      hint: Optional. Add anything else we should know about your order.
       type: text
       options: []
       required: false

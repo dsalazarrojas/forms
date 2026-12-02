@@ -1,50 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: health insurance premium authorization
+    title: Health Insurance Premium Authorization Form
     pages:
     - id: 1
-      name: user_info
-      label: User Information
-      hint: null
+      name: employee_name
+      label: Employee Full Name
+      hint: Enter your full legal name as it appears on payroll
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: policy_details
-      label: Policy Details
-      hint: null
-      type: select_one
-      options:
-      - Individual
-      - Group
-      - Family
-      required: false
+      name: employee_id
+      label: Employee ID
+      hint: Your employee or member ID number
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: payment_info
-      label: Payment Information
-      hint: null
+      name: department
+      label: Department
+      hint: Your department or work location
       type: text
       options: []
       required: false
     - id: 4
-      name: signature
-      label: Signature
-      hint: null
-      type: note
+      name: contact_email
+      label: Contact Email
+      hint: Email for benefits correspondence
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: policy_type
+      label: Coverage Type Requested
+      hint: Select the coverage level you are authorizing
+      type: select_one
+      options:
+      - Employee Only
+      - Employee and Spouse
+      - Employee and Children
+      - Family
+      required: true
+    - id: 6
+      name: plan_name
+      label: Plan Name
+      hint: Enter the plan name as listed in enrollment materials
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: payroll_deduction
+      label: Payroll Deduction Authorization
+      hint: Confirm you authorize payroll deduction for your share of the premium
+      type: select_one
+      options:
+      - I authorize payroll deduction for my share of the premium
+      - I do not authorize at this time and wish to discuss options
+      required: true
+    - id: 8
+      name: premium_amount
+      label: Estimated Premium Amount
+      hint: Enter the per-pay-period amount from your benefits worksheet, if known
+      type: number
       options: []
       required: false
-    - id: 5
-      name: date
-      label: Date
-      hint: null
+    - id: 9
+      name: effective_date
+      label: Requested Effective Date
+      hint: When you want this authorization to take effect
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
+      required: true
+    - id: 10
+      name: signature_name
+      label: Typed Signature
+      hint: Type your full legal name as your signature
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: signature_date
+      label: Signature Date
+      hint: Date of this authorization
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Any notes for HR or Benefits about this authorization
+      type: text
       options: []
       required: false

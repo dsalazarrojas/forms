@@ -1,37 +1,36 @@
-# factory accident incident form - Help Guide
+# Factory Accident and Incident Report - Help Guide
+
 ## Purpose
-The factory accident incident form is used to report incidents that occurred in a factory setting, such as injuries or illnesses sustained by employees. This form is essential for ensuring that proper measures are taken to prevent similar incidents in the future and to provide support to affected employees.
+
+This form records accidents and near misses that occur in a factory so they can be investigated and prevented from recurring. It is used by the person who witnessed or discovered the incident, the injured employee's supervisor, and the safety team. The form captures when and where the incident happened, what occurred, and what was done immediately afterward.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-*   Fill in the required fields, marked with an asterisk (\*).
-*   For fields with options, select the relevant option that best describes the incident.
-*   If you're unsure about any field, contact the relevant authority for clarification.
+Complete the form as soon as the area is safe and any injured person has received first aid. Enter the date, time, location, and incident type, write a factual description, and note injuries, damage, cause, and witnesses. Record the immediate action taken, your contact details, and whether the supervisor was notified before indicating what follow-up is required.
 
 ## Field-by-Field Explanation
-* **Accident Details** (`Accident Details`, text, required): Describe the incident in detail, including what happened, where it occurred, and any other relevant information.
-* **Employee Injured** (`Employee Injured`, select\_one, required): Indicate if an employee was injured during the incident. Options: Yes, No.
-* **Incident Description** (`Incident Description`, note, optional): Provide a detailed description of the incident, including any relevant circumstances or conditions.
-* **Date** (`Date`, date, required): Enter the date the incident occurred.
-* **Time** (`Time`, time, required): Enter the time the incident occurred.
-* **Incident Location** (`Incident Location`, text, required): Specify the location where the incident occurred.
-* **Reported By** (`Reported By`, select\_multiple, required): Indicate who reported the incident. Options: Yes, No.
-* **Incident Cause** (`Incident Cause`, text, required): Provide a detailed description of the reason or cause of the incident.
-* **Injuries** (`Injuries`, text, optional): Describe any injuries sustained during the incident.
-* **Illnesses** (`Illnesses`, text, optional): Describe any illnesses sustained during the incident.
-* **Damage** (`Damage`, text, optional): Describe any property damage caused by the incident.
-* **Property Damage** (`Property Damage`, text, optional): Describe any property damage caused by the incident.
-* **Investigation** (`Investigation`, select\_one, required): Indicate if an investigation has been conducted into the incident. Options: Yes, No.
-* **Outcome** (`Outcome`, select\_one, required): Indicate the outcome of the incident. Options: Yes, No.
-* **Follow-up** (`Follow-up`, select\_multiple, required): Indicate what follow-up action is required for the incident. Options: Yes, No.
-* **Comments** (`Comments`, note, optional): Provide any additional comments or information about the incident.
-* **Attachments** (`Attachments`, select\_multiple, optional): Attach any relevant documents or evidence to the incident report.
-* **Other Details** (`Other Details`, text, optional): Provide any other relevant details about the incident.
-* **Reported By Email** (`Reported By Email`, email, optional): Enter the email address of the person who reported the incident.
-* **Reported By Phone** (`Reported By Phone`, text, optional): Enter the phone number of the person who reported the incident.
-* **Reported By Other** (`Reported By Other`, text, optional): Enter any other information about the person who reported the incident.
-* **Reported By Other Other** (`Reported By Other Other`, text, optional): Enter any additional information about the person who reported the incident.
-* **Reported By Other Details** (`Reported By Other Details`, text, optional): Enter any other details about the person who reported the incident.
-* **Reported By Phone Number** (`Reported By Phone Number`, text, optional): Enter the phone number of the person who reported the incident.
-* **Illnesses Injured** (`Illnesses Injured`, text, optional): Describe any illnesses sustained during the incident.
+
+- **Incident Date** (`incident_date`, date, required): Date the incident occurred.
+- **Incident Time** (`incident_time`, time, required): Time the incident occurred.
+- **Incident Location** (`incident_location`, text, required): Specific factory area.
+- **Incident Type** (`incident_type`, select_one, required): Category of the event.
+- **Incident Description** (`incident_description`, text, required): Factual account of what happened.
+- **Was Anyone Injured** (`employee_injured`, select_one, required): Whether an injury resulted.
+- **Injury Details** (`injury_details`, text, optional): Nature of injuries; write None if not applicable.
+- **Property or Equipment Damage** (`property_damage`, text, optional): Damage description; write None if none.
+- **Immediate Cause** (`incident_cause`, text, optional): Contributing factor as understood at reporting time.
+- **Witnesses** (`witnesses`, text, optional): Names of witnesses or None.
+- **Immediate Action Taken** (`immediate_action`, text, required): First aid, shutdown, or area control.
+- **Reported By** (`reported_by`, text, required): Name and title of the person filing the report.
+- **Reported By Email** (`reported_by_email`, email, optional): Contact for follow-up.
+- **Supervisor Notified** (`supervisor_notified`, select_one, required): Notification status.
+- **Follow-Up Required** (`follow_up_required`, select_one, required): Next steps needed.
+
+## Tips
+
+- Stick to observable facts and avoid assigning fault in the description — the investigation will determine root cause.
+- Attach photos only if your safety policy allows it and the scene is safe to photograph.
+
+## Before publishing
+
+This form is an internal incident record — it does not satisfy OSHA, workers' compensation, or other regulatory reporting obligations on its own, and it does not determine liability or compliance. Link the form to your formal incident investigation, medical treatment, and regulatory reporting procedures and confirm that HR, safety, and legal review incidents involving injury or significant damage. Because the form may contain health and personnel information, restrict access, store submissions securely, and retain them per your record-retention and privacy requirements.

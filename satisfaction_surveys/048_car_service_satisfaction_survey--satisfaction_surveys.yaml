@@ -156,7 +156,7 @@ inputSchema:
       - Knowledgeable
       - Somewhat knowledgeable
       - Not knowledgeable
-      - Clueless
+      - Not at all knowledgeable
       required: true
     - id: 18
       name: service_advisor_rating
@@ -224,8 +224,8 @@ inputSchema:
       hint: Yes or no
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 24
       name: time_to_complete

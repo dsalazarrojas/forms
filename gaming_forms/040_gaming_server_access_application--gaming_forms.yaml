@@ -1,81 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: gaming_server_access_application
+    title: Gaming Server Access Application Form
     pages:
     - id: 1
-      name: gaming_server_access_application
-      label: Gaming Server Access Application
-      hint: null
+      name: applicant_name
+      label: Full Name
+      hint: Enter your real name so the server team can verify your application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: applicant_details
-      label: Applicant Details
-      hint: null
+      name: gamer_tag
+      label: Gamer Tag
+      hint: Enter the gamer tag or username you use on the servers.
       type: text
       options: []
       required: true
     - id: 3
+      name: applicant_email
+      label: Email Address
+      hint: Enter your email address so we can notify you about your application status.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: age_range
+      label: Age Range
+      hint: Optional. Select your age range so we can apply any age-based server rules.
+      type: select_one
+      options:
+      - Under 18
+      - 18-25
+      - 26-35
+      - 36+
+      required: false
+    - id: 5
       name: gaming_experience
       label: Gaming Experience
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: gaming_servers
-      label: Gaming Servers
-      hint: null
-      type: select_multiple
-      options:
-      - Server 1
-      - Server 2
-      - Server 3
-      required: true
-    - id: 5
-      name: gaming_servers_other
-      label: Other Gaming Servers
-      hint: null
+      hint: Optional. Briefly describe your gaming background and the games you play.
       type: text
       options: []
       required: false
     - id: 6
-      name: how_did_you_find_us
-      label: How did you find us
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: why_do_you_want_to_join
-      label: Why do you want to join
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: what_gaming_platforms
-      label: What gaming platforms
-      hint: null
+      name: gaming_platforms
+      label: Gaming Platforms
+      hint: Optional. Select the platforms you play on.
       type: select_multiple
       options:
       - Steam
       - Xbox
       - PlayStation
+      - Nintendo Switch
+      - PC
+      - Other
+      required: false
+    - id: 7
+      name: requested_servers
+      label: Servers You Want to Access
+      hint: Select the servers you are applying to access.
+      type: select_multiple
+      options:
+      - Main Server
+      - Competitive Server
+      - Casual Server
+      - Events Server
+      - Other
+      required: true
+    - id: 8
+      name: other_servers
+      label: Other Servers
+      hint: Optional. If you selected Other, list the specific servers you want to access.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: gaming_servers_other
-      label: Other gaming servers
-      hint: null
+      name: how_did_you_find_us
+      label: How Did You Find Us?
+      hint: Optional. Tell us how you learned about the servers.
       type: text
       options: []
       required: false
     - id: 10
-      name: submit
-      label: Submit
-      hint: null
+      name: why_do_you_want_to_join
+      label: Why Do You Want to Join?
+      hint: Describe why you want access to the servers.
       type: text
       options: []
+      required: true
+    - id: 11
+      name: rules_acknowledgement
+      label: Rules Acknowledgment
+      hint: I have read and agree to follow the server rules and code of conduct.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true

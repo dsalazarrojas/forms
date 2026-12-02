@@ -1,109 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: virtual real estate consultation form
+    title: Virtual Real Estate Consultation Booking
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: How we'll greet you on the call.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Used on your confirmation email.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Where your video-call link and confirmation go.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Backup if the video connection fails.
       type: text
       options: []
       required: false
     - id: 5
-      name: date_of_consultation
-      label: Date of Consultation
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: consultation_reason
+      label: What Would You Like to Discuss?
+      hint: Books you with the right specialist.
+      type: select_one
+      options:
+      - Buying my first home
+      - Buying my next home
+      - Selling a property
+      - Investing in rental property
+      - Relocating to the area
+      - Market value of my property
+      - General advice
+      required: true
     - id: 6
-      name: time_of_consultation
-      label: Time of Consultation
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: reason_for_consultation
-      label: Reason for Consultation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: property_type
-      label: Property Type
-      hint: null
+      name: property_type_interest
+      label: Property Types You're Considering
+      hint: Check all that apply; "not sure yet" is a perfectly good answer.
       type: select_multiple
       options:
-      - Apartment
-      - House
+      - Single-family house
       - Condo
       - Townhouse
+      - Apartment
+      - Multi-family
       - Land
-      - Other
+      - Not sure yet
+      required: false
+    - id: 7
+      name: property_location
+      label: Target Location
+      hint: City, neighborhood, or zip code — vague is fine. This assigns your agent.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: price_range
+      label: Price Range
+      hint: Rough planning range so the conversation starts in the right market.
+      type: select_one
+      options:
+      - Under $200,000
+      - '$200,000 - $400,000'
+      - '$400,000 - $600,000'
+      - '$600,000 - $1,000,000'
+      - Over $1,000,000
+      - Not sure yet
       required: false
     - id: 9
-      name: property_location
-      label: Property Location
-      hint: null
-      type: text
+      name: preferred_date
+      label: Preferred Date
+      hint: Your first-choice day for the call. We confirm by email since popular times fill up fast.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 10
-      name: real_estate_agent
-      label: Real Estate Agent
-      hint: null
-      type: text
+      name: preferred_time
+      label: Preferred Time
+      hint: Your first-choice start time.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 11
-      name: agent_contact_info
-      label: Agent Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: timezone
+      label: Your Time Zone
+      hint: Critical for virtual meetings — 3 PM means very different things in New York and Los Angeles.
+      type: select_one
+      options:
+      - Eastern
+      - Central
+      - Mountain
+      - Pacific
+      - Alaska
+      - Hawaii
+      - Outside North America
+      required: true
     - id: 12
-      name: client_notes
-      label: Client Notes
-      hint: null
-      type: note
-      options: []
+      name: how_did_you_hear
+      label: How Did You Hear About Us?
+      hint: Helps us know what's working.
+      type: select_one
+      options:
+      - Google search
+      - Social media
+      - Referral from friend or family
+      - Drove past an office or sign
+      - Zillow or another listing site
+      - Other
       required: false
     - id: 13
-      name: real_estate_agent_notes
-      label: Real Estate Agent Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: follow_up_notes
-      label: Follow Up Notes
-      hint: null
-      type: note
+      name: client_notes
+      label: Notes for Your Agent
+      hint: Must-haves, timelines, financing status, questions you already know you'll ask.
+      type: text
       options: []
       required: false

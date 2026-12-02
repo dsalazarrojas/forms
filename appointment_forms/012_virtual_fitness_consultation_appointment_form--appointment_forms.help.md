@@ -1,25 +1,29 @@
-# virtual_fitness_consultation_appointment_form - Help Guide
-## Purpose
-This form is intended to collect information for virtual fitness consultations, including the type of consultation, appointment details, location, fitness professional's information, and any additional notes or messages. Please fill out this form carefully to ensure accurate scheduling.
-## How To Complete This Form
-To complete this form, please follow these steps:
+# Virtual Fitness Consultation Appointment - Help Guide
 
-1. Review the form to make sure it's for the correct purpose and not a duplicate.
-2. Fill out the "Appointment Type" field by selecting the type of virtual consultation you need.
-3. Enter the "Appointment Date" in the format of MM/DD/YYYY.
-4. Enter the "Appointment Time" in the format of HH:MM AM/PM.
-5. Enter the "Appointment Location" where you will be attending the virtual consultation.
-6. Select the "Fitness Professional" who will be conducting the virtual consultation.
-7. Leave any additional "Appointment Notes" if necessary.
-8. Enter any "Client Message" if you have something to communicate to the fitness professional.
+## Purpose
+This form books virtual fitness consultations by video or phone, matching clients with the right professional. It is used by clients and fitness staff to arrange one-on-one training consults, wellness reviews, mobility sessions, or program design reviews at a mutually available time.
+
+## How To Complete This Form
+1. Enter your full name, email, and optional phone number.
+2. Select the consultation type that matches your goal.
+3. Choose your preferred date and start time.
+4. Pick a preferred fitness professional or leave it as No Preference.
+5. Describe your goals and any health notes, then add an optional message before submitting.
+
 ## Field-by-Field Explanation
-* **Appointment Type** (`appointment_type`, select_multiple, required): Select the type of virtual consultation you need. This will help the fitness professional prepare for your appointment.
-* **Appointment Date** (`appointment_date`, date, required): Enter the date of your virtual consultation in the format of MM/DD/YYYY.
-* **Appointment Time** (`appointment_time`, time, required): Enter the time of your virtual consultation in the format of HH:MM AM/PM.
-* **Appointment Location** (`appointment_location`, text, required): Enter the location where you will be attending the virtual consultation.
-* **Fitness Professional** (`fitness_professional`, select_one, required): Select the fitness professional who will be conducting your virtual consultation.
-* **Appointment Notes** (`appointment_notes`, note, optional): Leave any additional notes or comments about your virtual consultation.
-* **Message** (`client_message`, text, optional): Enter any messages or comments you have for the fitness professional.
+* **Client Full Name** (`client_full_name`, text, required): Your legal name for the booking.
+* **Email Address** (`client_email`, email, required): Where the video link and confirmation will be sent.
+* **Phone Number** (`client_phone`, text, optional): For day-of contact if needed.
+* **Consultation Type** (`consultation_type`, select_one, required): Primary focus of the session.
+* **Preferred Date** (`appointment_date`, date, required): First-choice date.
+* **Preferred Time** (`appointment_time`, time, required): First-choice start time.
+* **Preferred Fitness Professional** (`fitness_professional`, select_one, required): Trainer choice or No Preference.
+* **Fitness Goals and Health Notes** (`fitness_goals`, text, required): Goals, limitations, or injuries so the trainer can prepare safely.
+* **Additional Message** (`client_message`, text, optional): Any other context or questions.
+
+## Before publishing
+This form schedules a consultation and does not provide medical diagnosis, and it does not guarantee a specific trainer or time slot until staff confirms — ensure confirmations reflect actual availability. Advise clients to consult a qualified medical professional before starting new programs if they have health conditions. Confirm time zone handling for virtual links and define cancellation handling before going live.
+
 ## Tips
-* Double-check all fields before submitting the form to ensure accurate information.
-* Review each field carefully and make sure to follow the required fields to ensure accurate scheduling.
+* Include equipment you have at home so the trainer can tailor the session.
+* Mention relevant injuries or clearance notes so the session stays safe and productive.

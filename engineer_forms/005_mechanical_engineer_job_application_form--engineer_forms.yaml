@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: mechanical_engineer_job_application_form
+    title: Mechanical Engineer Job Application Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your legal last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: We will use this address to contact you about your application.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: A number where the hiring team can reach you during the process.
       type: text
       options: []
       required: false
     - id: 5
       name: resume
-      label: Resume
-      hint: null
+      label: Resume Link
+      hint: Paste a link to your resume (Google Drive, Dropbox, or a company portal link).
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: experience
-      label: Experience
-      hint: null
-      type: text
+      label: Relevant Experience
+      hint: Summarize your mechanical engineering experience, including industries and project types.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 7
       name: qualifications
-      label: Qualifications
-      hint: null
-      type: text
+      label: Qualifications and Certifications
+      hint: List any relevant certifications, licenses, or specialized skills (for example, CAD software, FEA tools).
+      type: note
       options: []
       required: false
     - id: 8
       name: mechanical_engineer_role
-      label: Mechanical Engineer Role
-      hint: null
+      label: Position Applying For
+      hint: Select the position you are applying for.
       type: select_one
       options:
       - Mechanical Engineer
@@ -65,78 +65,63 @@ inputSchema:
       - Research Engineer
       required: true
     - id: 9
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: years_of_experience
       label: Years of Experience
-      hint: null
+      hint: Enter your total years of professional mechanical engineering experience.
       type: number
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 10
       name: education
-      label: Education
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: job_type
-      label: Job Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: desired_location
-      label: Desired Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: notice_period
-      label: Notice Period
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: work_status
-      label: Work Status
-      hint: null
+      label: Highest Education Level
+      hint: Select your highest completed level of education.
+      type: select_one
+      options:
+      - High School Diploma
+      - Associate Degree
+      - Bachelor's Degree
+      - Master's Degree
+      - Doctorate
+      required: true
+    - id: 11
+      name: employment_type
+      label: Employment Type
+      hint: Select the type of employment you are seeking.
       type: select_one
       options:
       - Full-time
       - Part-time
       - Freelance
+      - Contract
       required: true
-    - id: 16
-      name: available_to_relocate
-      label: Available To Relocate
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Undecided
-      required: true
-    - id: 17
+    - id: 12
+      name: desired_location
+      label: Desired Location
+      hint: Enter the city or region where you would like to work, if you are location-flexible.
+      type: text
+      options: []
+      required: false
+    - id: 13
       name: notice_period
       label: Notice Period
-      hint: null
-      type: time
+      hint: How much notice do you need to give your current employer (for example, two weeks)?
+      type: text
       options: []
-      required: false
-    - id: 18
+      required: true
+    - id: 14
+      name: available_to_relocate
+      label: Available to Relocate
+      hint: Tell us whether you are willing to relocate for this role.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Undecided
+      required: true
+    - id: 15
       name: available_start_date
       label: Available Start Date
-      hint: null
+      hint: Pick the earliest date you would be available to start.
       type: date
       options: []
-      required: false
+      required: true

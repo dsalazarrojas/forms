@@ -1,34 +1,27 @@
-# IPhone-Photography-Workshop-Registration - Help Guide
+# iPhone Photography Workshop Registration - Help Guide
+
 ## Purpose
-This form is designed to help you register for the IPhone-Photography-Workshop. Please fill out this form carefully to ensure that you are registered correctly.
+This form registers attendees for an iPhone photography workshop. It captures the attendee's contact details, the session they are booking, how many people are attending together, and their current experience level so the instructor can tailor the class. It is filled out by anyone signing up for the workshop before the session date.
 
 ## How To Complete This Form
-1. Review the form carefully and ensure that you have all the necessary information to fill out.
-2. Fill out each field with the required information.
-3. If a field is marked as optional, you can skip it if it does not apply to you.
-4. Submit the form once you have filled out all the required fields.
+1. Enter your name and the email where you want to receive the confirmation and class materials.
+2. Choose the session date and start time you plan to attend.
+3. Enter the total number of people registering together, then select your photography experience level.
+4. Add any questions or accessibility notes before submitting.
 
 ## Field-by-Field Explanation
-* **Session Time** (`session_time`, select_one, required/optional): Please select "Yes" if you are attending the session or "No" if you are not.
-* **Attendee Details** (`attendee_details`, text, required/optional): Enter the details of the attendees who are registering for the workshop.
-* **Contact Details** (`contact_details`, text, required/optional): Enter your contact details for communication purposes.
-* **Preferred Time** (`preferred_time`, date, required/optional): Select your preferred time for the session.
-* **Email** (`email`, email, required/optional): Enter your email address for communication purposes.
-* **Phone** (`phone`, text, required/optional): Enter your phone number for communication purposes.
-* **Note** (`note`, note, required/optional): Enter any additional notes or comments about your registration.
-* **Session Date** (`session_date`, date, required/optional): Select the date of the session you are attending.
-* **Session Time** (`session_time`, time, required/optional): Select the time of the session you are attending.
-* **Preferred Session Time** (`preferred_session_time`, select_multiple, required/optional): Select your preferred session time.
-* **Preferred Session Date** (`preferred_session_date`, select_multiple, required/optional): Select your preferred session date.
-* **Attendee List** (`attendee_list`, text, required/optional): Enter the list of attendees for your session.
-* **Attendee List 2** (`attendee_list_2`, text, required/optional): Enter the list of attendees for your session.
-* **Attendee List 3** (`attendee_list_3`, text, required/optional): Enter the list of attendees for your session.
-* **Attendee List 4** (`attendee_list_4`, text, required/optional): Enter the list of attendees for your session.
-* **Attendee List 5** (`attendee_list_5`, text, required/optional): Enter the list of attendees for your session.
-* **Attendee List 6** (`attendee_list_6`, text, required/optional): Enter the list of attendees for your session.
-* **Attendee List 7** (`attendee_list_7`, text, required/optional): Enter the list of attendees for your session.
-* **Attendee List 8** (`attendee_list_8`, text, required/optional): Enter the list of attendees for your session.
-* **Attendee List 9** (`attendee_list_9`, text, required/optional): Enter the list of attendees for your session.
-* **Attendee List 10** (`attendee_list_10`, text, required/optional): Enter the list of attendees for your session.
 
-Please note that this form is designed to handle multiple attendees, and you can fill out multiple attendee lists accordingly.
+* **Full Name** (text, required): Your name as it should appear on the workshop roster.
+* **Email Address** (email, required): Where confirmation and class materials should be sent.
+* **Phone Number** (text, optional): A number the instructor can reach in case of last-minute changes.
+* **Session Date** (date, required): The date of the workshop session you plan to attend.
+* **Session Time** (time, required): The start time of the session.
+* **Number of Attendees** (number, required): How many people are registering together, including yourself.
+* **Photography Experience** (select, required): Beginner, Intermediate, or Advanced, so the instructor can set the right level.
+* **Questions or Notes** (text, optional): Anything the instructor should know before the workshop.
+
+## Before Publishing
+* Confirm the session dates and times listed in the form match your actual published schedule, and set capacity so the Number of Attendees field cannot exceed open seats.
+* Decide before sending how you will handle payments or waitlists — if the workshop is paid, state the fee and deadline on the confirmation page, not just in the form.
+* Add your session locations or virtual meeting links to the confirmation email so attendees know where to go.
+* Recheck the wording "iPhone" so capitalization and branding are consistent across the form and your event listing.

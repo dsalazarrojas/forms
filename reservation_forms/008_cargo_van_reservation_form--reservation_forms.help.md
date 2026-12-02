@@ -1,48 +1,37 @@
-# Cargo Van Reservation Form - Help Guide
+# Cargo Van Reservation Form — Help Guide
+
 ## Purpose
-This form is used to create a reservation for a cargo van. It gathers information about the reservation date, customer details, vehicle type, and other necessary information to ensure a smooth and efficient reservation process.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill out the required fields marked as "required".
-2. Choose the correct van type and pickup and return locations from the provided options.
-3. Enter the correct pickup and return dates and times.
-4. Select the purpose of your rental and any additional services you need.
-5. Choose your payment method and any special requests or comments you have.
+Collect dates, driver, cargo, location, and assistance needs so a fleet team can confirm the right van and handoff plan.
 
-## Field-by-Field Explanation
+## What it collects
 
-* **Reservation Number** (`reservation_number`, text, optional): A confirmation number for future reference, if you are modifying a reservation.
-* **Reservation Date** (`reservation_date`, date, required): The date of the booking.
-* **Customer Information** (`customer_info`, note, optional): A note about the primary renter's details.
-* **Full Name** (`customer_name`, text, required): The legal name of the renter.
-* **Email Address** (`customer_email`, email, required): The email address for reservation confirmation.
-* **Phone Number** (`customer_phone`, text, required): The primary contact number of the renter.
-* **Street Address** (`customer_address`, text, required): The complete address of the renter.
-* **City** (`customer_city`, text, required): The city name.
-* **State or Province** (`customer_state`, text, required): The state or province where the renter resides.
-* **Zip or Postal Code** (`customer_zip`, text, required): The postal code.
-* **Date of Birth** (`date_of_birth`, date, required): Must meet the minimum age requirement for renting a van.
-* **Driver License Information** (`driver_license`, note, optional): A note about the driver's license.
-* **Driver License Number** (`license_number`, text, required): The license number.
-* **License State or Province** (`license_state`, text, required): The state or province where the license was issued.
-* **License Expiration Date** (`license_expiry`, date, required): Must be current.
-* **Rental Details** (`rental_details`, note, optional): A note about the reservation specifics.
-* **Pickup Location** (`pickup_location`, select_one, required): The location where you will collect the van.
-* **Pickup Date** (`pickup_date`, date, required): The date you want to collect the van.
-* **Pickup Time** (`pickup_time`, time, required): The preferred time for collection.
-* **Return Location** (`return_location`, select_one, required): The location where you will return the van.
-* **Return Date** (`return_date`, date, required): The date you want to return the van.
-* **Return Time** (`return_time`, time, required): The preferred return time.
-* **Van Type Needed** (`van_type`, select_one, required): The size of the cargo van you need.
-* **Purpose of Rental** (`rental_purpose`, select_one, required): The reason you are renting the van.
-* **Will There Be Additional Drivers** (`additional_drivers`, select_one, required): If there are additional drivers, select "True".
-* **Additional Driver Names** (`additional_driver_names`, text, optional): List the names of additional drivers.
-* **Insurance Information** (`insurance_info`, note, optional): A note about the insurance coverage.
-* **Insurance Coverage Type** (`insurance_type`, select_one, required): The type of insurance coverage you have.
-* **Insurance Provider Name** (`insurance_provider`, text, optional): The company name of the insurance provider.
-* **Policy Number** (`policy_number`, text, optional): The insurance policy number.
-* **Additional Services** (`additional_services`, select_multiple, optional): Optional services you may need.
-* **Payment Information** (`payment_info`, note, optional): A note about the billing method.
-* **Payment Method** (`payment_method`, select_one, required): The method of payment.
-* **Special Requests or Comments** (`special_requests`, text, optional): Any special requests or comments.
+The template contains 14 focused fields. Required questions cover the facts needed to act on a submission; optional questions provide context without blocking someone who does not have every detail yet. Labels, hints, and choice lists are written for the respondent rather than as internal placeholders.
+
+## When to use it
+
+Use for reservation requests; fleet staff should still verify vehicle availability, driver eligibility, and load limits before approval.
+
+## Field guide
+
+- **Requester name** (`requester_name`): Enter the person responsible for this reservation. Type: `text`; required.
+- **Email address** (`email`): Confirmation and pickup instructions will be sent here. Type: `email`; required.
+- **Phone number** (`phone`): Enter a number reachable during the reservation. Type: `text`; required.
+- **Pickup date** (`pickup_date`): Choose the requested pickup date. Type: `date`; required.
+- **Pickup time** (`pickup_time`): Enter the requested local pickup time. Type: `time`; required.
+- **Return date** (`return_date`): Choose the expected return date. Type: `date`; required.
+- **Return time** (`return_time`): Enter the expected local return time. Type: `time`; required.
+- **Trip purpose** (`trip_purpose`): Briefly explain the route or work the van will support. Type: `text`; required.
+- **Cargo category** (`cargo_category`): Choose the closest category; list restrictions below. Type: `select_one`; required. Choices: Boxes or supplies, Equipment, Furniture, Event materials, Other.
+- **Estimated cargo weight** (`estimated_weight`): Enter an approximate weight in the unit your fleet uses. Type: `decimal`; optional.
+- **Loading assistance** (`loading_assistance`): Tell the fleet team whether special handling is required. Type: `select_one`; required. Choices: Not needed, Cart or dolly, Lift assistance, Not sure.
+- **Driver name** (`driver_name`): Enter the person expected to drive the vehicle. Type: `text`; required.
+- **Driver eligibility** (`license_confirmation`): Confirm the driver will meet the published license and authorization requirements. Type: `select_one`; required. Choices: Confirmed, Needs verification.
+- **Route, parking, or cargo notes** (`route_notes`): Include destinations, access restrictions, oversized items, or a second acceptable time. Type: `text`; optional.
+
+## Before publishing
+
+- Publish vehicle capacity, prohibited cargo, mileage, fuel, and cancellation rules.
+- Verify licenses through your approved process rather than requesting identity-document images here.
+- Make clear that submission is a request until the fleet team confirms it.
+- Tell requesters what the driver must present at pickup (for example, a valid driver's license matching the reservation) so they can plan ahead.

@@ -1,66 +1,27 @@
-# market_research_survey_for_study_spaces - Help Guide
+# Market Research Survey for Study Spaces - Help Guide
+
 ## Purpose
-This form is designed to collect market research data for a study on study spaces, gathering information on user demographics, preferences, and habits related to study spaces.
+This survey gathers market research about how people use study spaces and what they value in them. Students, researchers, and professionals who study in shared spaces use it to describe their habits, preferences, and willingness to pay. The answers help the team decide what kind of study space to offer and how to price it.
 
 ## How To Complete This Form
-
-1. Review the form carefully to understand the questions and fields.
-2. Answer each question truthfully and thoroughly.
-3. For select-one and select-multiple fields, choose the most accurate options.
-4. Enter text fields as instructed in the hints.
-5. Date and time fields should be filled in the required formats (dd/mm/yyyy and hh:mm AM/PM).
+1. Answer the background questions about your age group and current status.
+2. Tell us how often you use study spaces, where you usually study, and roughly how many hours you spend in them each week.
+3. Select the features that matter most to you and the environment you prefer.
+4. If you would use a paid study space, choose how much you would be willing to pay per month.
+5. Add your email only if you are open to follow-up research, and share any final thoughts in the feedback field.
+6. All questions are optional, so answer as many as you are comfortable with.
 
 ## Field-by-Field Explanation
+* **Age Group** (Select One, Optional): Your age range.
+* **Current Status** (Select One, Optional): Whether you are a student, a professional, or other.
+* **How Often Do You Use Study Spaces?** (Select One, Optional): How frequently you use them.
+* **Where Do You Usually Study?** (Select Multiple, Optional): All the places where you study.
+* **Hours per Week in Study Spaces** (Select One, Optional): Roughly how much time you spend there.
+* **What Matters Most in a Study Space?** (Select Multiple, Optional): The features you care about, such as quiet, Wi-Fi, or late hours.
+* **Preferred Environment** (Select One, Optional): Quiet and private, open plan, or group-friendly.
+* **Willingness to Pay a Monthly Fee** (Select One, Optional): How much you would pay per month, if anything.
+* **Email** (Email, Optional): Only for follow-up research contact.
+* **Additional Feedback** (Text, Optional): Any other thoughts.
 
-* **study_areas** (Select Multiple, required: false): Choose all the areas you've studied or interested in.
-	+ This field allows you to select multiple areas you've studied or are interested in.
-* **user_demographics** (Number, required: true): Provide your age or any other demographic information as a number.
-	+ This field requires a numerical value for demographic information.
-* **contact_info** (Text, required: false): Enter your contact information as instructed in the hint.
-	+ This field should be used to enter any additional contact information.
-* **study_space_preferences** (Select One, required: false): Choose how you prefer to use study spaces.
-	+ This field helps us understand your study space preferences.
-* **submit_survey** (Select One, required: false): Choose whether you're ready to submit your survey.
-	+ This is a flag to indicate whether you're ready to submit your responses.
-* **feedback** (Text, required: false): Provide any additional feedback or comments.
-	+ This field is for any additional information you'd like to share.
-* **date** (Date, required: true): Enter the date in the format dd/mm/yyyy.
-	+ Enter the date in the required format.
-* **time** (Time, required: true): Enter the time in the format hh:mm AM/PM.
-	+ Enter the time in the required format.
-* **study_areas_preferences** (Select Multiple, required: false): Choose the areas you prefer to study.
-	+ This field helps us understand your preferences for study areas.
-* **email** (Email, required: false): Enter your email address.
-	+ This field is for your email address.
-* **phone** (Text, required: false): Enter your phone number or any other contact information.
-	+ This field is for your phone number or additional contact information.
-* **additional_questions** (Text, required: false): Provide any additional questions or comments.
-	+ This field is for any additional questions or comments.
-* **survey_comments** (Note, required: false): Enter any comments or feedback for the survey.
-	+ This field is for comments or feedback on the survey.
-* **submit_button** (Select One, required: false): Choose whether you're ready to submit your survey again.
-	+ This is another flag to indicate whether you're ready to submit your survey.
-* **submit** (Text, required: true): Re-enter your name for submission.
-	+ This is a required field for submission.
-* **page** (Note, required: false): Enter any comments or feedback for the page.
-	+ This field is for comments or feedback on the page.
-* **study_spaces** (Select One, required: false): Choose whether you use study spaces.
-	+ This field helps us understand your use of study spaces.
-* **study_time** (Time, required: false): Enter the time you spend in study spaces.
-	+ This field helps us understand your study time in study spaces.
-* **study_space_possibilities** (Select Multiple, required: false): Choose the study space possibilities you prefer.
-	+ This field helps us understand your preferred study space possibilities.
-* **study_area** (Select One, required: false): Choose the study area you prefer.
-	+ This field helps us understand your preferred study area.
-* **study_area_possibilities** (Select Multiple, required: false): Choose the study area possibilities you prefer.
-	+ This field helps us understand your preferred study area possibilities.
-* **study_area_comments** (Note, required: false): Enter any comments or feedback for study areas.
-	+ This field is for comments or feedback on study areas.
-* **study_room** (Select Multiple, required: false): Choose the study room you prefer.
-	+ This field helps us understand your preferred study room.
-* **study_room_possibilities** (Select Multiple, required: false): Choose the study room possibilities you prefer.
-	+ This field helps us understand your preferred study room possibilities.
-* **submit_button_two** (Text, required: true): Re-enter your name for submission.
-	+ This is a required field for submission.
-
-Please fill out the form carefully and thoroughly to provide valuable insights for our market research study on study spaces.
+## Before publishing
+Survey responses are opinions, so do not present the results as statistically representative findings unless you describe the sample and method. Keep responses anonymous or aggregate them before sharing, and only collect email addresses if you genuinely plan follow-up research. Tell respondents how long the survey takes and what the data will be used for.

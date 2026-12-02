@@ -1,69 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: lymphatic_drainage_knowledge_quiz
+    title: Lymphatic Drainage Knowledge Check
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Enter your full name for the completion record
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: participant_email
+      label: Email Address
+      hint: Enter the email where you would like your results sent
+      type: email
+      options: []
+      required: false
+    - id: 3
+      name: role_or_program
+      label: Role or Study Program
+      hint: Example Massage therapy student, nursing student, continuing education participant
       type: text
       options: []
       required: false
-    - id: 2
-      name: lymphatic_system
-      label: lymphatic_system
-      hint: null
+    - id: 4
+      name: q1_lymphatic_system_role
+      label: What is the primary role of the lymphatic system?
+      hint: Select the best answer
       type: select_one
       options:
-      - a
-      - b
-      - c
-      required: true
-    - id: 3
-      name: lymphatic_drainage
-      label: lymphatic_drainage
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: lymphatic_drainage_pathways
-      label: lymphatic_drainage_pathways
-      hint: null
-      type: text
-      options: []
+      - Transport lymph and support immune function
+      - Pump oxygenated blood to the body
+      - Produce digestive enzymes
       required: true
     - id: 5
-      name: lymphatic_circulation
-      label: lymphatic_circulation
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: lymphatic_drainage_system_dysfunction
-      label: lymphatic_drainage_system_dysfunction
-      hint: null
+      name: q2_drainage_technique
+      label: Which description best fits manual lymphatic drainage?
+      hint: Select the best answer
       type: select_one
       options:
-      - a
-      - b
-      - c
+      - Gentle, rhythmic skin-stretching movements following lymph pathways
+      - Deep, vigorous muscle kneading
+      - High-frequency electrical stimulation
+      required: true
+    - id: 6
+      name: q3_pathways
+      label: Lymph is ultimately returned to the bloodstream near which area?
+      hint: Select the best answer
+      type: select_one
+      options:
+      - Near the junction of the jugular and subclavian veins
+      - In the capillaries of the hands and feet
+      - In the renal arteries
       required: true
     - id: 7
-      name: assessment
-      label: assessment
-      hint: null
-      type: select_multiple
+      name: q4_contraindications
+      label: Which is a commonly taught contraindication for lymphatic drainage?
+      hint: Select the best answer; answer reflects general training, not personal medical advice
+      type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Acute infection or fever
+      - Mild seasonal allergies
+      - General muscle soreness after exercise
       required: true
     - id: 8
-      name: submit
-      label: submit
-      hint: null
-      type: time
-      options: []
+      name: q5_assessment_methods
+      label: Which methods are commonly discussed for assessing edema or lymphedema?
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Circumferential measurement and visual inspection
+      - Patient history and symptom review
+      - Palpation for tissue texture and pitting
       required: true
+    - id: 9
+      name: q6_open_response
+      label: In one or two sentences, describe a key safety practice when performing lymphatic drainage
+      hint: Briefly describe a safety or hygiene practice you have learned
+      type: text
+      options: []
+      required: false

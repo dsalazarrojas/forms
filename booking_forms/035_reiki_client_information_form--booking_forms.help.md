@@ -1,31 +1,35 @@
-# reiki_client_information_form - Help Guide
+# Reiki Client Information Form — Help Guide
+
 ## Purpose
-The reiki_client_information_form is used to collect client information for Reiki sessions. Please fill out this form to provide us with your details so we can tailor the experience to your needs.
+
+This form collects intake information for a Reiki wellness session. It is used by clients who want to book a session and by the practitioner who needs contact details, scheduling preferences, and any health notes or intentions to prepare a comfortable, client-centered visit.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your First Name, Last Name, and Email.
-2. Enter your Phone Number so we can contact you.
-3. Provide your Address to ensure we can reach you.
-4. If you have a preferred Date of Birth, please enter it. If not, it's optional.
-5. Select your preferred Reiki Practitioner from the list.
-6. Choose your Client Type (New or Existing).
-7. If you want, provide the length and number of Sessions Desired.
-8. Select a Date and Time for your Reiki sessions.
-9. Finally, add any additional notes or comments in the Note section.
+1. Enter your first and last name, email, and a phone number if you want a call or text confirmation.
+2. Optionally add your date of birth and an emergency contact, then choose a preferred practitioner and whether you are a new or returning client.
+3. Select your preferred session length, date, and time, and share any health notes or intentions for the session.
+4. Confirm that you understand this is a wellness session and submit.
 
 ## Field-by-Field Explanation
 
-* **First Name** (text, required): Enter your first name as per your official identification.
-* **Last Name** (text, required): Enter your last name as per your official identification.
-* **Email** (email, required): Enter a valid email address that you regularly check.
-* **Phone Number** (text, required): Enter your phone number where you can be reached.
-* **Address** (text, required): Enter your current address for us to contact you.
-* **Date of Birth** (date, optional): If you want to share your date of birth, this is the place to do it.
-* **Reiki Practitioner** (select_one, required): Choose your preferred Reiki Practitioner from the list.
-* **Client Type** (select_multiple, optional): Choose whether you are a New or Existing client.
-* **Session Length** (number, optional): If you want to specify the length of your Reiki sessions, this is where you can do it.
-* **Sessions Desired** (number, optional): If you want to let us know how many Reiki sessions you want, provide this information here.
-* **Date and Time** (date, required): Select a date and time for your Reiki sessions.
-* **Note** (note, optional): Add any additional notes or comments about your preferences or needs.
+* **First Name** (`first_name`, text, required): Your given name.
+* **Last Name** (`last_name`, text, required): Your family name.
+* **Email Address** (`email`, email, required): For confirmation and follow-up.
+* **Phone Number** (`phone_number`, text, optional): Best number for questions about your booking.
+* **Date of Birth** (`date_of_birth`, date, optional): Optional intake detail — leave blank if you prefer not to share.
+* **Emergency Contact Name and Phone** (`emergency_contact`, text, optional): Someone we can contact during your visit if needed.
+* **Preferred Practitioner** (`reiki_practitioner`, select_one, optional): Choose a practitioner or No Preference.
+* **Client Type** (`client_type`, select_one, required): New or returning client.
+* **Session Length** (`session_length`, select_one, optional): 30, 60, or 90 minutes.
+* **Preferred Date** (`preferred_date`, date, required): First-choice date.
+* **Preferred Time** (`preferred_time`, time, optional): First-choice start time.
+* **Health Notes and Intentions** (`health_notes`, text, optional): Injuries, comfort needs, or areas you want to focus on.
+* **Wellness Acknowledgment** (`consent_ack`, select_one, required): Confirms you understand the nature of the session.
+
+## Before Publishing
+
+* **No medical claims.** Reiki is a wellness and relaxation practice; this form does not diagnose, treat, or prevent any condition and is not a substitute for medical care. Do not describe the session as therapy, treatment, or a cure, and encourage clients to consult qualified health professionals for medical concerns.
+* **Customize practitioner names and avoid therapeutic promises.** Replace placeholder practitioner labels (Practitioner A/B/C) with real names and remove any language suggesting guaranteed outcomes such as pain relief, healing, or stress-disorder treatment.
+* **Handle health notes and contact data carefully.** You collect optional health-related notes and contact details. Store them securely, limit access to the assigned practitioner, and explain retention and deletion. Do not make address collection required — it is not needed to book a wellness session.
+* **This is a booking request, not a confirmed appointment.** State that submission requests a session and that confirmation, cancellation, and refund policies will be communicated after review. Include consent-to-contact if you will send marketing follow-ups.

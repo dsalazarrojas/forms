@@ -1,83 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: covid-19 consentwaiver
+    title: COVID-19 Test Disclosure Consent Waiver
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: Introduction
+      hint: Please read before signing. This form reports a positive COVID-19 test and records your consent to share that information with the organization so it can arrange your return.
       type: note
       options: []
       required: false
     - id: 2
       name: contact_info
-      label: contact info
-      hint: null
+      label: Contact Email
+      hint: Enter the email address the organization should use to reach you about this waiver.
       type: email
       options: []
       required: true
     - id: 3
       name: date_tested_positive
-      label: date-tested-positive
-      hint: null
+      label: Date Tested Positive
+      hint: Enter the date of your positive COVID-19 test. If you used an at-home test, enter the date you took it.
       type: date
       options: []
       required: true
     - id: 4
       name: symptoms
-      label: symptoms
-      hint: null
-      type: select_multiple
+      label: Current Symptoms
+      hint: Select whether you are currently experiencing COVID-19 symptoms such as fever, cough, or shortness of breath.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 5
       name: travel_histories
-      label: travel histories
-      hint: null
-      type: select_multiple
+      label: Recent Travel
+      hint: Select whether you have traveled outside your local area in the last 14 days.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 6
       name: exposure_histories
-      label: exposure histories
-      hint: null
-      type: select_multiple
+      label: Known Exposure
+      hint: Select whether you have had close contact with anyone who tested positive for COVID-19 in the last 14 days.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 7
       name: consent_date
-      label: consent date
-      hint: null
+      label: Consent Date
+      hint: Enter the date you are signing this waiver.
       type: date
       options: []
       required: true
     - id: 8
       name: consent_time
-      label: consent-time
-      hint: null
+      label: Consent Time
+      hint: Enter the approximate time you are signing this waiver.
       type: time
       options: []
       required: true
     - id: 9
-      name: assigned_tool
-      label: assigned-tool
-      hint: null
+      name: consent_acknowledgment
+      label: Consent Acknowledgment
+      hint: Confirm that you agree to share your COVID-19 test information with the organization and accept the terms described above.
       type: select_one
       options:
-      - chatjimmy
-      - other
+      - I agree
+      - I do not agree
       required: true
     - id: 10
-      name: other_tool
-      label: other-tool
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Use this space for anything else the organization should know, such as when your symptoms started or when you expect to return.
       type: text
       options: []
       required: false

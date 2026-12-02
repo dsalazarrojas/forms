@@ -1,68 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: workforce_agility_benchmark_survey
+    title: Workforce Agility Benchmark Survey
     pages:
     - id: 1
       name: company_awareness
-      label: Company Awareness
-      hint: null
+      label: How You Learned About This Benchmark
+      hint: How did your organization hear about this workforce agility benchmark study?
       type: text
       options: []
       required: false
     - id: 2
       name: team_adaptability
-      label: Team Adaptability
-      hint: null
+      label: Team Adaptability Description
+      hint: In a few sentences, describe how your team responds when priorities or plans change unexpectedly.
       type: text
       options: []
       required: false
     - id: 3
       name: change_management
-      label: Change Management
-      hint: null
+      label: Change Management Approach
+      hint: Describe how your department handles planned change such as restructuring, new tools, or policy updates.
       type: text
       options: []
       required: false
     - id: 4
       name: communication
-      label: Communication
-      hint: null
+      label: Communication During Change
+      hint: Describe how information about changes is shared in your department, including meetings, updates, and feedback loops.
       type: text
       options: []
       required: false
     - id: 5
       name: employee_engagement
-      label: Employee Engagement
-      hint: null
+      label: Employee Engagement Observations
+      hint: How invested are employees in their work and in decisions that affect them? Share recent examples.
       type: text
       options: []
       required: false
     - id: 6
       name: adaptability
-      label: Adaptability
-      hint: null
+      label: Adaptability Self-Rating (1-10)
+      hint: Rate your department's overall adaptability, where 1 is very rigid and 10 is highly adaptive.
       type: number
       options: []
       required: false
     - id: 7
       name: leadership
-      label: Leadership
-      hint: null
+      label: Leadership Support for Agility
+      hint: Describe how department leaders encourage experimentation, learning, and fast decision-making.
       type: text
       options: []
       required: false
     - id: 8
       name: feedback
-      label: Feedback
-      hint: null
-      type: note
+      label: Suggestions for the Benchmark Program
+      hint: What would make this benchmark more useful to your organization next time?
+      type: text
       options: []
       required: false
     - id: 9
       name: challenges
-      label: Challenges
-      hint: null
+      label: Biggest Agility Challenges
+      hint: Select every area where your department currently struggles; these frame the rest of your benchmark entry.
       type: select_multiple
       options:
       - Adaptation and learning
@@ -76,119 +76,123 @@ inputSchema:
       required: true
     - id: 10
       name: departmental_adaptability
-      label: Departmental Adaptability
-      hint: null
+      label: Departmental Adaptability Level
+      hint: Your overall judgment of the department's adaptability on a five-level scale.
       type: select_one
       options:
+      - Very high
       - High
+      - Moderate
       - Low
-      - None
+      - Very low
       required: true
     - id: 11
       name: departmental_adaptability_score
-      label: Departmental Adaptability Score
-      hint: null
+      label: Departmental Adaptability Score (1-10)
+      hint: A numeric rating to go with the level above, where 1 is very rigid and 10 is highly adaptive.
       type: number
       options: []
       required: false
     - id: 12
       name: departmental_leadership
-      label: Departmental Leadership
-      hint: null
+      label: Departmental Leadership Level
+      hint: Your overall judgment of how well leaders support agility, on a five-level scale.
       type: select_one
       options:
+      - Very high
       - High
+      - Moderate
       - Low
-      - None
+      - Very low
       required: true
     - id: 13
       name: departmental_leadership_score
-      label: Departmental Leadership Score
-      hint: null
+      label: Departmental Leadership Score (1-10)
+      hint: A numeric rating of leadership support for agility, where 1 is poor and 10 is excellent.
       type: number
       options: []
       required: false
     - id: 14
       name: overall_adaptability
-      label: Overall Adaptability
-      hint: null
+      label: Organization-Wide Adaptability Score (1-10)
+      hint: Considering all departments, rate the whole organization's adaptability.
       type: number
       options: []
       required: false
     - id: 15
       name: overall_leadership
-      label: Overall Leadership
-      hint: null
+      label: Organization-Wide Leadership Score (1-10)
+      hint: Considering all departments, rate leadership support for agility across the organization.
       type: number
       options: []
       required: false
     - id: 16
       name: overall_score
-      label: Overall Score
-      hint: null
+      label: Composite Agility Score (0-100)
+      hint: Average your five numeric scores (self-rating, departmental adaptability and leadership, organization-wide adaptability and leadership), then multiply by 10.
       type: number
       options: []
       required: false
     - id: 17
       name: action_plan
-      label: Action Plan
-      hint: null
+      label: Top Priority Action Plan
+      hint: Based on this assessment, what is the single change your department will make next quarter?
       type: text
       options: []
       required: false
     - id: 18
       name: departmental_adaptability_scale
-      label: Departmental Adaptability Scale
-      hint: null
+      label: Evidence for Adaptability Ratings
+      hint: Give one concrete example that justifies your adaptability level and score.
       type: text
       options: []
       required: false
     - id: 19
       name: departmental_leadership_scale
-      label: Departmental Leadership Scale
-      hint: null
+      label: Evidence for Leadership Ratings
+      hint: Give one concrete example that justifies your leadership level and score.
       type: text
       options: []
       required: false
     - id: 20
       name: overall_adaptability_scale
-      label: Overall Adaptability Scale
-      hint: null
+      label: Peer Comparison Notes
+      hint: How does your organization compare with industry peers on agility, as far as you know?
       type: text
       options: []
       required: false
     - id: 21
       name: overall_leadership_scale
-      label: Overall Leadership Scale
-      hint: null
+      label: Strengths to Build On
+      hint: Which agility-related strengths should the organization protect and grow?
       type: text
       options: []
       required: false
     - id: 22
       name: departmental_adaptability_score_2
-      label: Departmental Adaptability Score 2
-      hint: null
+      label: Target Departmental Adaptability Score (12 Months)
+      hint: Where do you want your departmental adaptability score to be in one year?
       type: number
       options: []
       required: false
     - id: 23
       name: overall_leadership_score_2
-      label: Overall Leadership Score
-      hint: null
+      label: Target Organization-Wide Leadership Score (12 Months)
+      hint: Where do you want the organization-wide leadership score to be in one year?
       type: number
       options: []
       required: false
     - id: 24
       name: overall_score_2
-      label: Overall Score 2
-      hint: null
+      label: Target Composite Agility Score (12 Months)
+      hint: Your composite score goal for next year's benchmark round.
       type: number
       options: []
       required: false
     - id: 25
       name: overall_score_3
-      label: Overall Score 3
-      hint: null
+      label: Previous Year Composite Score
+      hint: If you participated last year, enter your composite score from that round for year-over-year comparison.
       type: number
       options: []
       required: false

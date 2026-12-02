@@ -4,207 +4,89 @@ inputSchema:
     title: Flu Mask Compliance Form
     pages:
     - id: 1
-      name: employee_id
-      label: Employee ID
-      hint: null
-      type: number
+      name: compliance_intro
+      label: Flu Mask Compliance Form
+      hint: Complete this form to record your flu vaccination status and mask compliance for the current flu season. This information is used by occupational health to track staff compliance.
+      type: note
       options: []
       required: false
     - id: 2
-      name: flu_status
-      label: Has The Flu
-      hint: null
-      type: select_one
-      options:
-      - Flu
-      - Not Flu
-      required: false
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID number as shown on your badge.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: wear_mask
-      label: Wear A Mask
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: wear_vaccination_tag
-      label: Wear Vaccination Tag
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the department or unit where you work.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: flu_vaccination_status
+      label: Flu Vaccination Status
+      hint: Select whether you received a flu vaccination this season.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 5
+      - Vaccinated
+      - Not Vaccinated
+      required: true
+    - id: 6
       name: flu_vaccination_date
       label: Flu Vaccination Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: flu_last_vaccination
-      label: Flu Last Vaccination
-      hint: null
+      hint: Enter the date you received your flu vaccination, if you were vaccinated.
       type: date
       options: []
       required: false
     - id: 7
-      name: last_flu_vaccination_status
-      label: Last Flu Vaccination Status
-      hint: null
+      name: vaccine_exemption
+      label: Vaccination Exemption
+      hint: Select whether you have an approved medical or religious exemption on file.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - None
+      - Medical Exemption
+      - Religious Exemption
       required: false
     - id: 8
-      name: last_flu_vaccination_date
-      label: Last Flu Vaccination Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: currently_wearing_mask
+      label: Currently Wearing A Mask
+      hint: Indicate whether you are wearing a mask in the patient care area right now.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: flu_last_vaccination_status_2
-      label: Last Flu Vaccination Status 2
-      hint: null
+      name: current_flu_symptoms
+      label: Current Flu Symptoms
+      hint: Indicate whether you have any flu-like symptoms such as fever, cough, or body aches.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - No Symptoms
+      - Mild Symptoms
+      - Fever Or Severe Symptoms
+      required: true
     - id: 10
-      name: flu_vaccination_date_2
-      label: Flu Vaccination Date 2
-      hint: null
+      name: compliance_date
+      label: Compliance Check Date
+      hint: Select the date this compliance check was completed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: flu_status_2
-      label: Has The Flu 2
-      hint: null
-      type: select_one
-      options:
-      - Flu
-      - Not Flu
-      required: false
-    - id: 12
-      name: wear_mask_2
-      label: Wear A Mask 2
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 13
-      name: wear_vaccination_tag_2
-      label: Wear Vaccination Tag 2
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 14
-      name: flu_vaccination_date_3
-      label: Flu Vaccination Date 3
-      hint: null
-      type: date
+      name: comments
+      label: Comments
+      hint: Add any notes about your vaccination status or mask compliance that occupational health should know.
+      type: text
       options: []
-      required: false
-    - id: 15
-      name: last_flu_vaccination_status_3
-      label: Last Flu Vaccination Status 3
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 16
-      name: last_flu_vaccination_date_3
-      label: Last Flu Vaccination Date 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: last_flu_vaccination_status_3
-      label: Last Flu Vaccination Status 3
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: last_flu_vaccination_status_4
-      label: Last Flu Vaccination Status 4
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: last_flu_vaccination_date_4
-      label: Last Flu Vaccination Date 4
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: last_flu_status_4
-      label: Last Flu Status 4
-      hint: null
-      type: select_one
-      options:
-      - Flu
-      - Not Flu
-      required: false
-    - id: 21
-      name: last_flu_vaccination_date_5
-      label: Last Flu Vaccination Date 5
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: last_flu_vaccination_status_5
-      label: Last Flu Vaccination Status 5
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 23
-      name: last_flu_vaccination_status_6
-      label: Last Flu Vaccination Status 6
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 24
-      name: last_flu_vaccination_date_6
-      label: Last Flu Vaccination Date 6
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: last_flu_vaccination_status_6
-      label: Last Flu Vaccination Status 6
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
       required: false

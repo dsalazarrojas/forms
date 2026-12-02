@@ -1,29 +1,23 @@
-# personal_ruby_ribbon_fit_form - Help Guide
+# Personal Ruby Ribbon Fit Appointment Form - Help Guide
+
 ## Purpose
-The "personal_ruby_ribbon_fit_form" is a form used to gather information about a specific type of appointment or form related to Ruby Ribbons.
+This form lets customers book a personal fitting appointment with a Ruby Ribbon stylist. It is used by clients to request a time and share what they are looking for, and by stylists to prepare and confirm the appointment. It collects contact details, preferred date and time, and fit preferences.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the form title to describe the purpose of the form.
-2. Select the category for the appointment or form from the drop-down menu.
-3. Enter a brief description of the appointment or form.
-4. Choose the assigned tool for the appointment or form.
-5. Select the input method for the appointment or form (e.g., in person, phone, or email).
-6. Add any additional comments about the appointment or form.
-7. Enter the email address of the person or organization associated with the appointment or form.
-8. Enter the phone number of the person or organization associated with the appointment or form (if applicable).
-9. Enter the form ID (if applicable).
-10. Select any additional categories for the appointment or form (if applicable).
+1. Enter your name and email (plus phone if you want a text confirmation).
+2. Choose your preferred date, time, and whether you want an in-person, virtual, or phone fitting.
+3. Briefly describe the styles or fit concerns you want help with.
+4. Add any questions or accessibility needs and submit — your stylist will confirm the appointment.
 
 ## Field-by-Field Explanation
-- **form_title** (Text, Required: False): Enter a short title or name for the form.
-- **Category** (Select One, Required: False): Choose the category for the appointment or form (e.g., Ruby, Emerald, Sapphire).
-- **Description** (Text, Required: False): Enter a brief description of the appointment or form.
-- **Assigned Tool** (Text, Required: False): Choose the tool assigned for the appointment or form (e.g., specific equipment or software).
-- **Input Method** (Select One, Required: False): Select how the appointment or form will be inputted (e.g., In Person, Phone, Email).
-- **Comments** (Note, Required: False): Add any additional comments or notes about the appointment or form.
-- **Email** (Email, Required: False): Enter the email address of the person or organization associated with the appointment or form.
-- **Phone** (Text, Required: False): Enter the phone number of the person or organization associated with the appointment or form (if applicable).
-- **Form ID** (Text, Required: False): Enter a unique ID for the form (if required).
-- **Category 2** (Select Multiple, Required: False): Choose any additional categories for the appointment or form (e.g., Select 1, Select 2, Select 3).
+* **Full Name**: Your name for the appointment record.
+* **Email Address**: For confirmation and follow-up from your stylist.
+* **Phone Number**: Best number to reach you if timing changes (optional).
+* **Preferred Date**: Date you would like the fitting.
+* **Preferred Time**: Time you would like the fitting.
+* **Appointment Type**: In person, virtual, or phone consultation.
+* **What Are You Looking For?**: Styles, sizes, or fit concerns you want help with (e.g., support, comfort).
+* **Additional Notes**: Questions or accessibility needs.
+
+## Before publishing
+Show your stylist's availability, cancellation terms, and privacy notice alongside the form. This form requests an appointment — it does not guarantee a slot until the stylist confirms, and it does not collect payment. Avoid medical or body-image claims; keep the focus on fit and style preference. Explain how client contact data will be used (appointment only vs. marketing) and honor opt-out requests.

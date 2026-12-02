@@ -15,72 +15,112 @@ inputSchema:
     title: Item Entry And Exit Form
     pages:
     - id: 1
-      name: item_entry
-      label: Item Entry
-      hint: null
+      name: item_name
+      label: Item Name
+      hint: Name or short description of the item moving in or out of storage.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: item_exit
-      label: Item Exit
-      hint: null
+      name: sku_or_item_code
+      label: SKU / Item Code
+      hint: Internal code used to identify the item, if one exists.
       type: text
       options: []
       required: false
     - id: 3
-      name: storekeeper_forms
-      label: Storekeeper Forms
-      hint: null
-      type: text
-      options: []
+      name: item_category
+      label: Item Category
+      hint: Pick the category that best fits the item.
+      type: select_one
+      options:
+      - Consumables
+      - Raw Material
+      - Finished Goods
+      - Equipment
+      - Tools
+      - Office Supplies
+      - Other
       required: false
     - id: 4
-      name: form_submission_records
-      label: Form Submission Records
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: movement_type
+      label: Movement Type
+      hint: Is the item coming in, going out, coming back, or being adjusted?
+      type: select_one
+      options:
+      - Item In
+      - Item Out
+      - Return
+      - Stock Adjustment
+      required: true
     - id: 5
-      name: storekeeper_forms_description
-      label: Storekeeper Forms Description
-      hint: null
-      type: text
+      name: quantity
+      label: Quantity
+      hint: How many units are moving in this transaction.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: form_builder
-      label: Jotform Form Builder
-      hint: null
-      type: text
-      options: []
+      name: unit_of_measure
+      label: Unit of Measure
+      hint: The unit the quantity refers to.
+      type: select_one
+      options:
+      - Pieces
+      - Boxes
+      - Packs
+      - Kilograms
+      - Liters
+      - Meters
+      - Pallets
+      - Other
       required: false
     - id: 7
-      name: drag_and_drop_interface
-      label: Drag-and-drop Interface
-      hint: null
-      type: text
+      name: movement_date
+      label: Movement Date
+      hint: The date the item moved in or out.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: standardize_data_collection
-      label: Standardize Data Collection
-      hint: null
-      type: text
+      name: movement_time
+      label: Movement Time
+      hint: Optional — useful if stock moves at several points during the day.
+      type: time
       options: []
       required: false
     - id: 9
-      name: inventory_movement
-      label: Inventory Movement
-      hint: null
+      name: vendor_or_recipient
+      label: Supplier / Recipient
+      hint: Who the item came from (for entries) or who it went to (for exits).
       type: text
       options: []
       required: false
     - id: 10
-      name: form_submission
-      label: Form Submission
-      hint: null
+      name: reference_number
+      label: Reference Number
+      hint: PO, invoice, delivery note, or work order number tied to this movement.
       type: text
       options: []
       required: false
+    - id: 11
+      name: storage_location
+      label: Storage Location
+      hint: Bin, shelf, or warehouse area where the item belongs.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: notes
+      label: Notes
+      hint: Anything unusual about the condition, count, or handling of the item.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: recorded_by
+      label: Recorded By
+      hint: Name of the storekeeper who handled this movement.
+      type: text
+      options: []
+      required: true

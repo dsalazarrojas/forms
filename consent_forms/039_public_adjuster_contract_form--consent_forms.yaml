@@ -12,61 +12,127 @@
 inputSchema:
   type: object
   properties:
-    title: public_adjuster_contract_form
+    title: Public Adjuster Contract Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: policyholder_name
+      label: Policyholder Full Name
+      hint: The named insured engaging the adjuster. Other named insureds may also need to sign the full contract.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: The damaged property this claim covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
-      type: text
+      hint: How the adjuster reaches you during the claim.
+      type: tel
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: email_address
       label: Email Address
-      hint: null
+      hint: Where estimates, photos, and correspondence will be delivered.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: insurance_company
+      label: Insurance Company
+      hint: The carrier the adjuster will negotiate with.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: address
-      label: Address
-      hint: null
+      name: policy_number
+      label: Policy Number
+      hint: From your declarations page.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: loss_type
+      label: Type of Loss
+      hint: What caused the damage being claimed.
+      type: select_one
+      options:
+      - Fire or smoke
+      - Water or flood
+      - Wind or hail
+      - Theft or vandalism
+      - Other (describe below)
+      required: true
+    - id: 8
+      name: date_of_loss
+      label: Date of Loss
+      hint: When the damage occurred, as you reported it to your insurer.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: loss_description
+      label: Loss Description
+      hint: A short summary of the damage for the first inspection; the detailed proof of loss comes later.
       type: text
       options: []
       required: false
-    - id: 7
-      name: start_date
-      label: Start Date
-      hint: null
+    - id: 10
+      name: adjuster_license
+      label: Adjuster Name and License Number
+      hint: Verify the license with your state before signing.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: fee_structure
+      label: Fee Structure
+      hint: How the adjuster will charge for the work.
+      type: select_one
+      options:
+      - Percentage of settlement
+      - Flat fee
+      - Hourly rate
+      required: true
+    - id: 12
+      name: fee_details
+      label: Fee Details
+      hint: The exact percentage or amount as it will appear in the contract. Never leave this blank.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: cancellation_acknowledgment
+      label: Cancellation Acknowledgment
+      hint: Confirms you saw the cancellation terms in the full written contract.
+      type: select_one
+      options:
+      - I have read the cancellation rights section of the contract
+      - I need a copy of the full contract before signing
+      required: true
+    - id: 14
+      name: engagement_start_date
+      label: Engagement Start Date
+      hint: When the adjuster may begin work and begin earning fees.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: end_date
-      label: End Date
-      hint: null
+      required: true
+    - id: 15
+      name: policyholder_signature
+      label: Policyholder Signature
+      hint: Type your full legal name to sign this record alongside the written contract.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: date_signed
+      label: Date Signed
+      hint: The signature date — most statutory cancellation clocks start here.
       type: date
       options: []
-      required: false
+      required: true

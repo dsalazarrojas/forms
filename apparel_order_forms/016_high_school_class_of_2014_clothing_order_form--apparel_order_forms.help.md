@@ -1,24 +1,26 @@
-# High School Class Of 2014 Clothing Order Form - Help Guide
+# High School Class of 2014 Clothing Order Form - Help Guide
+
 ## Purpose
-This form is designed to collect information for ordering merchandise related to the high school class of 2014. You can use this form to select the type of clothing you want to order, along with your preferred color and size.
+This form collects orders for class of 2014 clothing such as shirts and hoodies. Graduates, family members, and reunion organizers use it to choose sizes and colors and to say how many items they want. The order information is then used to place the bulk order with the apparel supplier and to contact buyers about payment and pickup.
 
 ## How To Complete This Form
-To fill out this form correctly, follow these steps:
-
-1. Enter your class year in the "Class Year" field.
-2. Select your desired shirt size and color.
-3. Choose your preferred hoodie size and color.
-4. Decide on the quantity of clothing you'd like to order.
-5. Select the type of order (e.g., Class of, School, Team).
-6. Add any comments or additional information in the "Comments" field (optional).
+1. Enter your name and email so we can confirm the order.
+2. Choose a shirt size and color and a hoodie size and color.
+3. Enter the number of items you want to order.
+4. Select the order type and add any comments about sizing or customization.
+5. Submit the form once the details are correct.
 
 ## Field-by-Field Explanation
+* **Full Name**: Your name so we can match this order to you.
+* **Email Address**: Where the order confirmation will be sent.
+* **Phone Number**: Optional - a phone number in case we need to reach you about your order.
+* **Shirt Size**: Size for your class shirt.
+* **Shirt Color**: Color for your class shirt.
+* **Hoodie Size**: Size for your class hoodie.
+* **Hoodie Color**: Color for your class hoodie.
+* **Quantity**: How many shirts or hoodies you would like to order.
+* **Order Type**: Whether this is a class, school, or team order.
+* **Comments**: Optional - notes about sizing, customization, or delivery.
 
-* **Class Year** (`class_year`, text, required/optional): Enter the year of your high school graduation (2014).
-* **Shirt Size** (`shirt_size`, select_one, optional): Choose the size of your shirt (Small, Medium, Large).
-* **Shirt Color** (`shirt_color`, select_one, optional): Select the color of your shirt (Black, White, Grey, Blue, Red).
-* **Hoodie Size** (`hoodie_size`, select_one, optional): Choose the size of your hoodie (Small, Medium, Large).
-* **Hoodie Color** (`hoodie_color`, select_one, optional): Select the color of your hoodie (Black, White, Grey, Blue, Red).
-* **Order Type** (`order_type`, select_one, optional): Choose the type of order you'd like to place (Class of, School, Team).
-* **Quantity** (`order_quantity`, number, optional): Enter the number of items you'd like to order.
-* **Comments** (`order_comments`, text, optional): Add any additional comments or information about your order.
+## Before publishing
+Before you publish this form, confirm the actual items, sizes, and colors the supplier can provide so the options match what will be produced. State the order deadline, how payment will be collected, and how and when buyers will get their items. If there is a minimum order quantity, say so up front, and let buyers know how their contact details will be used for order and delivery updates.

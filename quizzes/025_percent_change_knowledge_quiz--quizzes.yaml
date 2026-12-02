@@ -1,111 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: percent_change_knowledge_quiz
+    title: Percent Change Knowledge Quiz
     pages:
     - id: 1
       name: percent_change_increase
-      label: Percent Change Increase
-      hint: null
-      type: select_multiple
+      label: Percent Change Is an Increase
+      hint: Select "yes" if the value in this scenario went up in percent.
+      type: select_one
       options:
       - 'yes'
       - 'no'
-      required: false
+      required: true
     - id: 2
       name: percent_change_decrease
-      label: Percent Change Decrease
-      hint: null
-      type: select_multiple
+      label: Percent Change Is a Decrease
+      hint: Select "yes" if the value in this scenario went down in percent.
+      type: select_one
       options:
       - 'yes'
       - 'no'
-      required: false
+      required: true
     - id: 3
       name: percent_change_no_change
-      label: Percent Change No Change
-      hint: null
-      type: select_multiple
+      label: Percent Change Is No Change
+      hint: Select "yes" if the value in this scenario stayed the same.
+      type: select_one
       options:
       - 'yes'
       - 'no'
-      required: false
+      required: true
     - id: 4
       name: percent_change_unknown
-      label: Percent Change Unknown
-      hint: null
-      type: select_multiple
+      label: Percent Change Is Unknown
+      hint: Select "yes" if the percent change for this scenario cannot be determined.
+      type: select_one
       options:
       - 'yes'
       - 'no'
-      required: false
+      required: true
     - id: 5
       name: percent_change_label
-      label: Label
-      hint: null
+      label: Scenario Label
+      hint: Enter a short label that identifies the percent change scenario you are describing, for example "Quarterly Sales".
       type: text
       options: []
       required: false
     - id: 6
       name: percent_change_value_increase_1
-      label: Percent Change Value Increase 1
-      hint: null
+      label: Percent Increase Value (Scenario 1)
+      hint: Enter the percentage by which the value increased in the first scenario, if the change was an increase.
       type: number
       options: []
       required: false
     - id: 7
       name: percent_change_value_decrease_1
-      label: Percent Change Value Decrease 1
-      hint: null
+      label: Percent Decrease Value (Scenario 1)
+      hint: Enter the percentage by which the value decreased in the first scenario, if the change was a decrease.
       type: number
       options: []
       required: false
     - id: 8
       name: percent_change_value_invert_1
-      label: Percent Change Value Invert 1
-      hint: null
+      label: Reversed Percent Change (Scenario 1)
+      hint: Enter the percent change of the first scenario when the two values are reversed.
       type: number
       options: []
       required: false
     - id: 9
       name: percent_change_value_increase_2
-      label: Percent Change Value Increase 2
-      hint: null
+      label: Percent Increase Value (Scenario 2)
+      hint: Enter the percentage by which the value increased in the second scenario, if the change was an increase.
       type: number
       options: []
       required: false
     - id: 10
       name: percent_change_value_decrease_2
-      label: Percent Change Value Decrease 2
-      hint: null
+      label: Percent Decrease Value (Scenario 2)
+      hint: Enter the percentage by which the value decreased in the second scenario, if the change was a decrease.
       type: number
       options: []
       required: false
     - id: 11
       name: percent_change_value_invert_2
-      label: Percent Change Value Invert 2
-      hint: null
+      label: Reversed Percent Change (Scenario 2)
+      hint: Enter the percent change of the second scenario when the two values are reversed.
       type: number
       options: []
       required: false
     - id: 12
       name: percent_change_value_1
-      label: Percent Change Value 1
-      hint: null
+      label: Starting Value (Scenario 1)
+      hint: Enter the original value for the first scenario that the percent change is calculated from.
       type: number
       options: []
       required: false
     - id: 13
       name: percent_change_value_2
-      label: Percent Change Value 2
-      hint: null
+      label: Starting Value (Scenario 2)
+      hint: Enter the original value for the second scenario that the percent change is calculated from.
       type: number
-      options: []
-      required: false
-    - id: 14
-      name: percent_change_label
-      label: Label
-      hint: null
-      type: text
       options: []
       required: false

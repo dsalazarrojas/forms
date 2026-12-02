@@ -1,49 +1,78 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
-    title: website_accessibility_feedback_form
+    title: Website Accessibility Feedback Form
     pages:
     - id: 1
-      name: feedback_type
-      label: what_was_wrong
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Other
-      required: false
-    - id: 2
-      name: description
-      label: what_do_you_want_us_to_improve
-      hint: null
+      name: name
+      label: Your name
+      hint: Enter your name if you would like to be identified with your feedback.
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email address
+      hint: Enter your email if you would like a response about your feedback.
       type: email
       options: []
       required: false
+    - id: 3
+      name: website_or_page
+      label: Page URL
+      hint: Enter the address of the page you had trouble with.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: website
-      label: website
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: issue_type
+      label: Type of accessibility issue
+      hint: Choose the option that best describes the problem you experienced.
+      type: select_one
+      options:
+      - Screen reader issues
+      - Keyboard navigation
+      - Color or contrast
+      - Text size or readability
+      - Forms or buttons
+      - Captions or transcripts
+      - Other
+      required: true
     - id: 5
-      name: comment
-      label: comment
-      hint: null
+      name: issue_description
+      label: What happened
+      hint: Describe the problem and what you expected to happen instead.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: device_used
+      label: Device and assistive technology
+      hint: Enter the device, browser, and assistive technology you used, if you know them.
       type: text
       options: []
       required: false
-    - id: 6
-      name: name
-      label: your_name
-      hint: null
+    - id: 7
+      name: improvement_suggestion
+      label: Suggested improvement
+      hint: Describe how we could make this part of the site work better for you.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: contact_permission
+      label: May we contact you
+      hint: Choose Yes if the web team may follow up with you about this issue.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: additional_comments
+      label: Additional comments
+      hint: Add any other feedback about the accessibility of the site.
       type: text
       options: []
       required: false

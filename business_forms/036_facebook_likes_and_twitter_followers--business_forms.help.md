@@ -1,39 +1,43 @@
-# Facebook Likes And Twitter Followers - Help Guide
+# Facebook Likes And Twitter Followers Request
+
 ## Purpose
-This form is used to collect information about a business's Facebook likes and Twitter followers. It's a simple and straightforward form designed to gather relevant data about a company's online presence.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form lets a business request additional Facebook likes and Twitter followers for its social media pages. Business owners and marketing staff use it to specify which pages or accounts to boost, how many likes or followers they want, and how they would like to pay. The form collects the business name and type, the Facebook page URL and Twitter handle, the requested engagement amounts, contact details, delivery preference, and payment method.
 
-1. Enter a title for the form in the "Form Title" field.
-2. Select "Yes" or "No" in the "Twitter Followers" field to indicate the presence or absence of Twitter followers.
-3. Enter a description of the business in the "Description" field (there are two identical fields, please fill in the first one).
-4. Select "Yes" or "No" in the "Business Type" field to indicate the type of business (this is likely to be used to categorize businesses).
-5. Enter the business name in the "Business Name" field.
-6. Enter the contact email in the "Contact Email" field.
-7. Enter the contact phone number in the "Contact Phone" field.
-8. Select "Yes" or "No" in the "Payment Method" field to indicate if the business uses a payment method.
-9. Enter any additional notes about the business in the "Notes" field.
+## Before you start
 
-## Field-by-Field Explanation
-* **Form Title** (`form_title`, `text`, required: false): Enter a brief and descriptive title for this entry in the form.
-* **Twitter Followers** (`twitter_followers`, `select_multiple`, required: false): Select "Yes" to indicate that the business has Twitter followers, or "No" to indicate otherwise.
-* **Description** (`form_description`, `text`, required: false): Enter a description of the business. This can be any information about the business that you want to track.
-* **Business Type** (`business_type`, `select_one`, required: false): Select "Yes" to indicate that the business is of a certain type, or "No" to indicate otherwise.
-* **Business Name** (`business_name`, `text`, required: false): Enter the name of the business.
-* **Contact Email** (`contact_email`, `email`, required: false): Enter the contact email of the business.
-* **Contact Phone** (`contact_phone`, `text`, required: false): Enter the contact phone number of the business.
-* **Payment Method** (`payment_method`, `select_one`, required: false): Select "Yes" to indicate that the business uses a payment method, or "No" to indicate otherwise.
-* **Notes** (`form_notes`, `select_multiple`, required: false): Select "Yes" to indicate that you have any additional notes about the business, or "No" to indicate otherwise.
-* **Category** (`form_category`, `text`, required: false): Enter the category of the business. 
-* **Notes** (`form_notes`, `select_multiple`, required: false): Select "Yes" to indicate that you have any additional notes about the business, or "No" to indicate otherwise.
-* **Note** (`form_note`, `note`, required: false): Enter any additional notes about the business. 
+Have this information ready before you begin:
 
-Note that some fields may be identical but serve a different purpose, and some may not be clearly named or typed. This guide is an effort to explain their intent in a clear and concise manner. 
+- The exact URL of your Facebook page and the handle of your Twitter account.
+- How many Facebook likes and Twitter followers you are requesting.
+- A contact email address for confirmation and updates.
+- Your preferred payment method.
 
-## Tips
+## Completing the form
 
-- If you have any additional notes about the business, make sure to select "Yes" in the "Notes" field.
-- Double-check the "Twitter Followers" field to ensure it accurately reflects the business's online presence.
-- Enter a clear and descriptive title for the form to make it easily identifiable.
-- Make sure to enter the correct contact email and phone number for the business.
+Work through the fields in order. Required fields must be filled in before the form can be submitted.
+
+* **Business Name** (required): The name of your business or brand.
+* **Business Type** (required): Select the type of business you run.
+* **Facebook Page URL** (required): Paste the full URL of the Facebook page you want likes added to. Double-check the URL so engagement is not added to the wrong page.
+* **Facebook Likes Requested** (required): Choose how many Facebook likes you want added to your page.
+* **Twitter Handle** (optional): Your Twitter handle without the @ symbol, if applicable.
+* **Twitter Followers Requested** (required): Choose how many Twitter followers you want added to your account.
+* **Contact Name** (required): The name of the person we should contact about this request.
+* **Contact Email** (required): The email address where we should send confirmation and updates.
+* **Contact Phone** (optional): A phone number in case we need to reach you.
+* **Preferred Delivery Timeframe** (optional): How quickly you want the engagement delivered.
+* **Payment Method** (required): Select how you would like to pay for this service.
+* **Additional Comments** (optional): Add any special instructions for your request.
+
+Before submitting, verify the Facebook page URL and Twitter handle belong to you or to accounts you are authorized to manage, and confirm the requested amounts and payment method are correct.
+
+## Before publishing
+
+Review the following before you make this form live:
+
+- Be honest about results: do not promise guaranteed or organic growth in the form description or any confirmation message unless your service actually delivers it. Purchased likes and followers may not be real customers and can be flagged by the platforms, so set expectations clearly.
+- Platform policies: check the current terms of service of Facebook and Twitter before offering engagement services. Account activity that violates platform rules can result in page or account penalties; make the responsible party for compliance clear in your team.
+- Page ownership: confirm that the person submitting the form is the owner of the page or account, or has permission to manage it. Consider adding a confirmation step or a required consent checkbox if you do not verify ownership manually.
+- Payment details: if you collect payment information through this form, confirm it is handled through a secure, compliant payment flow rather than by asking customers to type card details into plain text fields.
+- Delivery expectations: align the options in the Preferred Delivery Timeframe list with the turnaround your team can actually meet, and update the list if those timeframes change.

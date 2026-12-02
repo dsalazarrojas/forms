@@ -1,99 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: data_privacy_compliance_assessment_form
+    title: Data Privacy Compliance Self-Assessment Form
     pages:
     - id: 1
-      name: user_name
-      label: User Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as it should appear on the assessment record.
       type: text
       options: []
       required: true
     - id: 2
-      name: company_name
-      label: company_name
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Enter your company, division, or organization name.
       type: text
       options: []
       required: true
     - id: 3
-      name: data_types
-      label: data_types
-      hint: null
-      type: select_one
+      name: data_types_collected
+      label: Types of Personal Data Collected
+      hint: Select all categories of personal data your team collects or processes.
+      type: select_multiple
       options:
-      - Data types
-      - Sensitive data
-      - Personal data
-      - Special Category data
+      - Personal Data
+      - Sensitive Personal Data
+      - Financial Data
+      - Health-Related Data
+      - Children's Data
       required: true
     - id: 4
       name: data_subjects
-      label: data_subjects
-      hint: null
+      label: Whose Data Do You Handle
+      hint: Select all groups whose data you handle in your role.
       type: select_multiple
       options:
-      - Data subjects
-      - Special Category subjects
-      - Sensitive data subjects
-      - Personal data subjects
+      - Customers or Clients
+      - Employees
+      - Vendors or Partners
+      - Minors
+      - General Public
       required: true
     - id: 5
-      name: data_handling
-      label: data_handling
-      hint: null
-      type: number
-      options: []
+      name: handling_frequency
+      label: How Often Do You Handle Personal Data
+      hint: Choose how frequently you access, collect, or process personal data.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Occasionally
       required: true
     - id: 6
-      name: data_protection
-      label: data_protection
-      hint: null
+      name: current_protections
+      label: Current Data Protections
+      hint: Briefly describe the safeguards you use, e.g., encryption, access controls, retention limits, training.
       type: text
       options: []
       required: true
     - id: 7
-      name: output
-      label: output
-      hint: null
+      name: intended_data_use
+      label: Intended Data Use
+      hint: Select all ways this data is used or shared.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - Internal Use Only
+      - Shared with Service Providers Under Contract
+      - Shared with Third Parties
+      - Used for Marketing or Analytics
       required: true
     - id: 8
-      name: comments
-      label: comments
-      hint: null
-      type: note
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any context, gaps, or risks you want the privacy team to review. Optional.
+      type: text
       options: []
       required: false
     - id: 9
-      name: contact_person
-      label: contact_person
-      hint: null
+      name: privacy_contact_person
+      label: Privacy Contact Person
+      hint: If someone else should be contacted about this assessment, enter their name. Otherwise leave blank.
       type: text
       options: []
       required: false
     - id: 10
       name: department
-      label: department
-      hint: null
+      label: Department or Team
+      hint: Enter your department or team name, e.g., Marketing, Engineering, Support.
       type: text
       options: []
       required: true
     - id: 11
       name: email
-      label: email
-      hint: null
+      label: Work Email Address
+      hint: Enter your work email for follow-up about this assessment.
       type: email
       options: []
       required: true
     - id: 12
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where you can be reached if clarification is needed. Optional.
       type: text
       options: []
-      required: true
+      required: false

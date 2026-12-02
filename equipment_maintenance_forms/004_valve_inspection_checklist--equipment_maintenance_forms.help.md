@@ -1,31 +1,38 @@
-# valve_inspection_checklist - Help Guide
+# Valve Inspection Checklist - Help Guide
+
 ## Purpose
-The valve_inspection_checklist form is designed to standardize the inspection process for valves, ensuring that all relevant details are captured and compared over time.
+This checklist records the condition of individual valves during routine plant or facility inspections. Maintenance technicians fill it out after visually checking each valve for wear, corrosion, and leaks. Each submission captures the valve's tag number, overall condition rating, leak status, date and time, and any photos or follow-up actions, so a valve's condition can be compared between inspection rounds and problems escalated before they become failures.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the condition of the valve (Excellent, Good, Poor, Very Poor).
-2. Check if the valve has any leaks (False or True).
-3. Record the date and time of the inspection.
-4. Check if photo evidence is present (True or False).
-5. Select whether or not to attach a photo evidence file (True or False).
-6. Enter any additional notes regarding the inspection (optional).
-7. Enter the name of the person assigned to follow-up on the inspection (optional).
+1. Enter the valve's ID or tag number exactly as printed on the valve.
+2. Rate the overall condition (Excellent, Good, Poor, Very poor).
+3. Select the leak status observed at the body, stem, or connections.
+4. Record the date and time of the inspection.
+5. Indicate whether photos were taken and list their references if so.
+6. Describe any corrective action taken or recommended.
+7. Name the person responsible for follow-up, if any.
+8. Add any other observations in the notes field.
 
 ## Field-by-Field Explanation
-* **Valve Condition** (`valve_condition`, select_one, required): Select the current condition of the valve from the dropdown menu, indicating its overall performance level.
-* **Valve Leak** (`valve_leak`, select_multiple, required): Check if the valve has any leaks by selecting True or False from the dropdown menu.
-* **Inspection Date** (`inspection_date`, date, required): Enter the date of the inspection in the format MM/DD/YYYY.
-* **Inspection Time** (`inspection_time`, time, required): Enter the time of the inspection in the format HH:MM AM/PM.
-* **Photo Evidence** (`photo_evidence`, select_multiple, required): Check if photo evidence is present by selecting True or False from the dropdown menu.
-* **Photo Evidence File** (`photo_evidence_file`, select_multiple, required): Select whether or not to attach a photo evidence file.
-* **Assigned To** (`assigned_to`, text, optional): Enter the name of the person assigned to follow-up on the inspection (if applicable).
-* **Notes** (`notes`, text, optional): Enter any additional notes regarding the inspection (if necessary).
-* **Notes 2** (`notes_2`, text, optional): Enter any additional notes regarding the inspection (if necessary).
+* **Valve ID or tag number** (`valve_id`, text, required): Identifies exactly which valve was inspected so history stays tied to the right asset.
+* **Overall valve condition** (`valve_condition`, select_one, required): Rate the valve's general state based on visual checks for wear, corrosion, and smooth operation.
+* **Leak status** (`valve_leak`, select_one, required): Describes leakage at the valve body, stem, or connections — none, a minor drip, or an active leak.
+* **Inspection date** (`inspection_date`, date, required): The calendar day the valve was physically inspected.
+* **Inspection time** (`inspection_time`, time, required): Approximate time of the inspection, useful when several valves are checked in one walkdown.
+* **Were photos taken?** (`photo_evidence`, select_one, optional): Lets reviewers know whether photographic evidence exists for this inspection.
+* **Photo reference** (`photo_reference`, text, optional): Filenames or reference numbers of the photos so they can be matched to this record later.
+* **Action taken or recommended** (`corrective_action`, text, optional): Any immediate fix applied on the spot or follow-up work you recommend.
+* **Follow-up assigned to** (`assigned_to`, text, optional): The person or team accountable for outstanding follow-up on this valve.
+* **Additional notes** (`notes`, text, optional): Other observations such as operating pressure, unusual noise, or accessibility problems.
 
 ## Tips
-* Take note of any specific issues or observations during the inspection and document them in the notes field.
-* Attach photo evidence when it will help facilitate the inspection process or document any findings.
-* Complete all required fields to ensure accurate and comprehensive inspection reports.
-* Store the form for reference and future inspection planning purposes.
+* Fill in one submission per valve rather than combining several valves into a single record.
+* Take photos whenever you rate a valve Poor or Very poor — they make the follow-up conversation much easier.
+* Be specific in the notes ("stem drips when half-open") instead of writing generic comments.
+* Submit the form the same day as the walkdown while details are fresh.
+
+## Before publishing
+* Confirm this checklist matches your facility's own maintenance program before rollout — if your valves require recorded test pressures or torque values, add those prompts to the notes field or extend the form.
+* Decide whether photos should be mandatory for Poor or Very poor ratings; they are currently optional.
+* If valves at your site fall under process-safety or plumbing-code inspection regimes, this internal record does not replace the legally mandated certification procedure — pair it with whatever your jurisdiction requires.
+* Agree internally how long completed records are kept so condition trends can actually be compared over time.

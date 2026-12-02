@@ -145,8 +145,8 @@ inputSchema:
       hint: Statement of truth
       type: select_one
       options:
-      - I Verify This Information Is True and Correct
-      - Other
+      - Yes - I verify the information is true and correct
+      - No - I cannot verify
       required: true
     - id: 20
       name: claimant_signature
@@ -189,8 +189,8 @@ inputSchema:
       hint: Is notarization needed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 26
       name: notary_name

@@ -1,185 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: remote_boiler_monitoring_log_form
+    title: Remote Boiler Monitoring Log Form
     pages:
     - id: 1
-      name: boiler_location
-      label: Boiler Location
-      hint: null
+      name: site_location
+      label: Site Location
+      hint: The building or site where the boiler is installed, for example "Plant 2 – Boiler Room".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: boiler_status
-      label: Boiler Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
+      name: boiler_identifier
+      label: Boiler ID or Asset Number
+      hint: The boiler's asset number, tag, or serial number so it can be matched to the equipment record.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: maintenance_date
-      label: Maintenance Date
-      hint: null
-      type: date
+      name: boiler_model
+      label: Boiler Model
+      hint: Optional. The manufacturer's model number if known.
+      type: text
       options: []
       required: false
     - id: 4
-      name: maintenance_time
-      label: Maintenance Time
-      hint: null
+      name: monitoring_status
+      label: Boiler Status
+      hint: The status observed during this remote monitoring check.
+      type: select_one
+      options:
+      - Active
+      - Standby
+      - In Maintenance
+      - Out of Service
+      required: true
+    - id: 5
+      name: monitoring_date
+      label: Monitoring Date
+      hint: The date this monitoring check was performed.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: monitoring_time
+      label: Monitoring Time
+      hint: The time this monitoring check was performed.
       type: time
       options: []
-      required: false
-    - id: 5
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: reported_pressure
+      label: Reported Pressure
+      hint: Optional. The pressure reading from the remote monitoring system, in the unit your system uses.
+      type: number
       options: []
       required: false
     - id: 8
-      name: serial_number
-      label: Serial Number
-      hint: null
-      type: text
+      name: reported_temperature
+      label: Reported Temperature
+      hint: Optional. The temperature reading from the remote monitoring system, in the unit your system uses.
+      type: number
       options: []
       required: false
     - id: 9
-      name: boiler_capacity
-      label: Boiler Capacity
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: maintenance_frequency
+      label: Scheduled Maintenance Frequency
+      hint: How often this boiler is due for scheduled maintenance.
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Semiannually
+      - Annually
+      - After Alarms or Events
+      required: true
     - id: 10
-      name: maintenance_cost
-      label: Maintenance Cost
-      hint: null
-      type: number
+      name: last_maintenance_date
+      label: Last Maintenance Date
+      hint: Optional. The date of the most recent completed maintenance.
+      type: date
       options: []
       required: false
     - id: 11
-      name: maintenance_frequency
-      label: Maintenance Frequency
-      hint: /resources/maintenance_frequencies.csv
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      name: next_maintenance_date
+      label: Next Maintenance Due Date
+      hint: Optional. The date the next maintenance is scheduled to be performed.
+      type: date
+      options: []
+      required: false
     - id: 12
-      name: comments
-      label: Comments
-      hint: null
-      type: text
+      name: maintenance_cost
+      label: Maintenance Cost
+      hint: Optional. The cost of the last maintenance activity, if known, in the site's currency.
+      type: number
       options: []
       required: false
     - id: 13
-      name: location
-      label: Location
-      hint: null
+      name: technician_name
+      label: Technician Name
+      hint: The name of the person completing this log entry.
       type: text
       options: []
       required: false
     - id: 14
-      name: asset_number
-      label: Asset Number
-      hint: null
-      type: text
-      options: []
+      name: action_required
+      label: Follow-Up Action
+      hint: Select what follow-up, if any, this check requires.
+      type: select_one
+      options:
+      - None
+      - Schedule Maintenance
+      - Request Inspection
+      - Take Boiler Offline
       required: false
     - id: 15
-      name: boiler_model
-      label: Boiler Model
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: boiler_type
-      label: Boiler Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: last_maintenance
-      label: Last Maintenance
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: next_maintenance
-      label: Next Maintenance
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: maintenance_hours
-      label: Maintenance Hours
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: maintenance_cost_currency
-      label: Maintenance Cost Currency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: maintenance_cost_amount
-      label: Maintenance Cost Amount
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: maintenance_cost
-      label: Maintenance Cost
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: asset_tag
-      label: Asset Tag
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: asset_status
-      label: Asset Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: asset_category
-      label: Asset Category
-      hint: null
+      name: observations
+      label: Observations and Notes
+      hint: Describe any readings, alarms, or anomalies observed, and any action already taken.
       type: text
       options: []
       required: false

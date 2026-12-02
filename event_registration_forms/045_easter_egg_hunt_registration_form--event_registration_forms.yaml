@@ -4,44 +4,79 @@ inputSchema:
     title: Easter Egg Hunt Registration Form
     pages:
     - id: 1
-      name: easter_egg_hunt_details
-      label: Easter Egg Hunt Details
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: The name of the egg hunt event, e.g. Spring Park Egg Hunt 2026. Usually already filled in.
       type: text
       options: []
       required: false
     - id: 2
-      name: event_name
-      label: event_name
-      hint: null
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: Your full name - the parent or guardian registering the child.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: participant_name
-      label: participant_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: participant_email
-      label: participant_email
-      hint: null
+      name: guardian_email
+      label: Parent or Guardian Email
+      hint: We will send your confirmation, event details, and any weather updates here.
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: guardian_phone
+      label: Parent or Guardian Phone
+      hint: Optional. A number to reach you during the event if needed.
+      type: text
       options: []
       required: false
     - id: 5
-      name: participant_phone
-      label: participant_phone
-      hint: null
+      name: child_first_name
+      label: Child's First Name
+      hint: The first name of the child participating, for name tags and age groups.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: child_date_of_birth
+      label: Child's Date of Birth
+      hint: Used to assign the child to the correct age group.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: age_group
+      label: Child's Age Group
+      hint: Pick the group the child will hunt in. This should match their date of birth.
+      type: select_one
+      options:
+      - 0-3 years
+      - 4-6 years
+      - 7-9 years
+      - 10-12 years
+      - 13+ years
+      required: true
+    - id: 8
+      name: number_of_children
+      label: Number of Children Attending
+      hint: How many children total will be at the event, if more than the child named above.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: allergies_or_notes
+      label: Allergies or Medical Notes
+      hint: List any food allergies or medical needs so our volunteers can prepare. Optional.
       type: text
       options: []
       required: false
-    - id: 6
-      name: participant_date_of_birth
-      label: participant_date_of_birth
-      hint: null
-      type: date
-      options: []
-      required: false
+    - id: 10
+      name: photo_consent
+      label: Photo Consent
+      hint: The event may take photos and videos for our website and social media. Please choose how you would like your child handled.
+      type: select_one
+      options:
+      - Yes, I consent to photos
+      - No, please exclude us from photos
+      required: true

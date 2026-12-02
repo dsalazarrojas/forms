@@ -1,57 +1,35 @@
-# health_app_analytics_research_consent_form - Help Guide
+# Health App Analytics Research Consent Form - Help Guide
+
 ## Purpose
-This form is used to collect participant information for research studies.
+This form records informed consent from an adult taking part in a research study that analyzes health app usage data, such as step counts, sleep logs, or screen-time summaries. It is completed by the participant at enrollment, with a few study-detail fields filled in by the research coordinator. It captures who is participating, which app data they agree to share, how long the study runs, and their signature confirming voluntary participation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in your participant details, including any relevant information about your participation in the study.
-2. Provide consent details, if applicable.
-3. Select the study institution that is conducting the research.
-4. Enter the research goals of the study, if applicable.
-5. Enter any additional participant info that is required or relevant.
-6. Enter your email address for contact purposes.
-7. Enter the date of your participation in the study.
-8. Enter the start date of the study.
-9. Enter the name of the research coordinator.
-10. Enter the contact person for the study.
-11. Enter the study duration.
-12. Enter the date the study is expected to be completed.
-13. Provide your informed consent for participating in the study.
-14. Enter any additional research aims.
-15. Enter the name of the study instrument being used.
+1. Enter your full legal name and confirm the health app and data types covered by your consent.
+2. Review the study purpose, site, duration, and dates the coordinator has described, and ask questions before signing.
+3. Provide your email address (and optionally a phone number) so the team can send your signed copy and updates.
+4. Indicate whether you want to receive a summary of the study results.
+5. Sign by typing your full legal name at the end.
 
 ## Field-by-Field Explanation
-* **Participant Details** (`participant_details`, text, required: false): 
-Enter your name, address, phone number and other details that identify you as a participant.
-* **Consent Details** (`consent_details`, text, required: false): 
-This is where you can provide any additional details about your consent for participating in the study.
-* **Study Institution** (`study_institution`, select_one, required: false): 
-Select the institution conducting the study.
-* **Research Goals** (`research_goals`, text, required: false): 
-Enter any information about the research goals of the study.
-* **Participant Info** (`participant_info`, text, required: false): 
-Enter any additional information about yourself as a participant.
-* **Email** (`email`, email, required: false): 
-Enter your email address for contact purposes.
-* **Date of Participation** (`date_of_participation`, date, required: false): 
-Enter the date of your participation in the study.
-* **Study Start Date** (`study_start_date`, date, required: false): 
-Enter the start date of the study.
-* **Research Coordinator** (`research_coordinator`, text, required: false): 
-Enter the name of the research coordinator.
-* **Contact Person** (`contact_person`, text, required: false): 
-Enter the name of the contact person for the study.
-* **Study Duration** (`study_duration`, text, required: false): 
-Enter the expected duration of the study.
-* **Study Completion Date** (`study_completion_date`, date, required: false): 
-Enter the date the study is expected to be completed.
-* **Participant Informed Consent** (`participant_informed_consent`, note, required: false): 
-Please sign below to confirm you have read and understood this consent form.
-* **Research Aims** (`research_aims`, text, required: false): 
-Enter any additional information about the research aims.
-* **Study Instrument** (`study_instrument`, text, required: false): 
-Enter the name of the study instrument being used.
-* **Please sign below to confirm you have read and understood this consent form.** (`participant_informed_consent`, note, required: false): 
-Please sign below to confirm you have read and understood this consent form.
-* **Research Coordinator** (`research_coordinator`, text, required: false): 
-Enter the name of the research coordinator.
+* **Full Name** (`participant_details`, text): Your legal name, as it should appear on the signed consent record.
+* **Health App and Data Covered** (`consent_details`, text): The health app you use and the specific usage data you agree to share with the research team.
+* **Study Site** (`study_institution`, select_one): The type of organization running this study — university, hospital or clinic, commercial, or community program.
+* **Study Purpose** (`research_goals`, text): A short description of what the study examines, provided by the research coordinator.
+* **Phone Number** (`participant_info`, text): Optional contact number for appointment or update calls.
+* **Email Address** (`email`, email): Where the team sends your signed consent copy and study updates.
+* **Consent Date** (`date_of_participation`, date): The date you sign this form.
+* **Study Start Date** (`study_start_date`, date): When data collection begins, entered by the coordinator.
+* **Research Coordinator** (`research_coordinator`, text): The person responsible for your enrollment and day-to-day questions.
+* **Contact for Questions** (`contact_person`, text): Who to contact about the study or your rights as a participant.
+* **Participation Duration** (`study_duration`, text): How long your participation lasts, e.g. 12 weeks of app data collection.
+* **Expected Completion Date** (`study_completion_date`, date): When the study is expected to end on the current schedule.
+* **Voluntary Participation Agreement** (`participant_informed_consent`, note): Confirms you read the form, had questions answered, and may withdraw at any time without penalty.
+* **Results Summary Requested** (`research_aims`, select_one): Whether you want an emailed summary of the study results.
+* **Participant Signature** (`study_instrument`, text): Typing your full legal name signs this consent form.
+
+## Before publishing
+- Obtain your ethics board or IRB approval before collecting any signatures. This form documents a participant's consent; it is not itself regulatory approval and does not replace your institution's approved consent process.
+- Replace the Study Site options with the actual sites or partner organizations involved in your study.
+- Give participants the full participant information sheet covering data storage, retention periods, and who can access their data before they sign.
+- If the study involves covered health information, have your compliance or privacy officer review the data-handling plan. Signing this form does not by itself satisfy HIPAA authorization or GDPR consent requirements.
+- Keep executed copies according to your institution's record-retention policy, and honor withdrawal requests by stopping data collection promptly.

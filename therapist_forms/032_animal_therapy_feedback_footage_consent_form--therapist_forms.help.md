@@ -120,4 +120,14 @@ To complete this form, please follow these steps:
     *   Finalize by accepting all the terms of the form.
     *   This is a required field to confirm your agreement.
 
+## Before Publishing
+
+Review this form with your program's privacy and legal team before going live:
+
+- **Recording consent under law**: animal therapy sessions may count as health records or protected communications depending on your jurisdiction (for example HIPAA-covered information in the U.S.). Confirm with legal that your recording consent language is sufficient and that clients understand recordings are being made, and get consent separately from any broad terms-and-conditions checkbox.
+- **Minors**: if a client is under 18, a parent or guardian must sign the recording and use consents, not just the client. Make the Parent or Guardian fields required for under-18 participants in your review workflow.
+- **Anonymization limits**: the Anonymization for Public Use field records intent, but anonymization is not guaranteed legal de-identification. Do not describe it as such to clients or in promotional material.
+- **Scope of use**: each recording-use consent (therapy review, research, education, social media) should map to a real use your organization actually makes. Don't leave options active for purposes you don't perform.
+- **Storage and retention**: recordings of therapy sessions are sensitive; store them securely, limit access, and follow your data-retention policy for how long they are kept.
+
 By carefully reading and understanding each field, you'll be well-equipped to complete the "Animal Therapy Feedback Footage Consent Form" effectively and confidently.

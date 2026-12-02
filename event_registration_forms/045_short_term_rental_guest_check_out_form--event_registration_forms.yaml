@@ -4,138 +4,116 @@ inputSchema:
     title: Short Term Rental Guest Check Out Form
     pages:
     - id: 1
-      name: guest_feedback
-      label: Guest Feedback
-      hint: null
+      name: check_out_intro
+      label: Guest Check Out
+      hint: Complete this form when a short-term rental guest checks out to record the check-out details and finalize their payment.
       type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: check_out_time
-      label: Check Out Time
-      hint: null
-      type: time
+      name: guest_name
+      label: Guest Name
+      hint: Enter the full name of the guest checking out.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: check_out_date
-      label: Check Out Date
-      hint: null
-      type: date
+      name: guest_email
+      label: Guest Email
+      hint: Enter the email address we used to book the stay.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: additional_charges
-      label: Additional Charges
-      hint: null
-      type: number
+      name: contact_phone
+      label: Guest Phone
+      hint: Enter a phone number where the guest can be reached if needed.
+      type: text
       options: []
       required: false
     - id: 5
-      name: guest_name
-      label: Guest Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: guest_email
-      label: Guest Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 7
-      name: contact_phone
-      label: Guest Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: host_name
-      label: Host Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: host_email
-      label: Host Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - Paid
-      - Partially Paid
-      - Unpaid
-      required: true
-    - id: 12
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: payment_date
-      label: Payment Date
-      hint: null
+      name: check_out_date
+      label: Check Out Date
+      hint: Select the date the guest checked out.
       type: date
       options: []
-      required: false
-    - id: 14
-      name: payment_time
-      label: Payment Time
-      hint: null
+      required: true
+    - id: 6
+      name: check_out_time
+      label: Check Out Time
+      hint: Enter the time the guest returned the keys and left the property.
       type: time
       options: []
       required: false
-    - id: 15
-      name: additional_comments
-      label: Additional Comments
-      hint: null
+    - id: 7
+      name: host_name
+      label: Host Name
+      hint: Enter the name of the host completing the check-out.
       type: text
       options: []
       required: false
-    - id: 16
-      name: payment_total
-      label: Total Amount Paid
-      hint: null
+    - id: 8
+      name: additional_charges
+      label: Additional Charges
+      hint: Enter any extra charges for the stay, such as cleaning or damage fees. Leave blank if there are none.
       type: number
       options: []
       required: false
-    - id: 17
+    - id: 9
       name: payment_status
       label: Payment Status
-      hint: null
+      hint: Select whether the guest's stay is fully paid, partially paid, or unpaid.
       type: select_one
       options:
       - Paid
       - Partially Paid
       - Unpaid
       required: true
-    - id: 18
+    - id: 10
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Select how the guest paid for their stay.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Cash
+      - Credit Card
+      - Debit Card
+      - Bank Transfer
+      - Payment App
+      - Other
+      required: false
+    - id: 11
+      name: payment_date
+      label: Payment Date
+      hint: Enter the date the payment was made.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: payment_time
+      label: Payment Time
+      hint: Enter the time the payment was made.
+      type: time
+      options: []
+      required: false
+    - id: 13
+      name: payment_total
+      label: Total Amount Paid
+      hint: Enter the total amount the guest paid, including any additional charges.
+      type: number
+      options: []
+      required: false
+    - id: 14
+      name: guest_feedback
+      label: Guest Feedback
+      hint: Summarize any feedback the guest shared about their stay.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: comments
+      label: Comments
+      hint: Add any notes about the check-out, such as property condition or key return.
+      type: text
+      options: []
       required: false

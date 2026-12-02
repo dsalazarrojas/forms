@@ -1,25 +1,28 @@
-The purpose of this form is to collect information for group bookings in an escape room. This form is likely used for customers or clients who are interested in booking an escape room experience for a group, and the form will help the customer provide details and preferences for the booking. This form might be used by a business or organization that offers escape room experiences and needs to collect relevant information from potential customers before confirming the booking.
+# Escape Room Group Booking Form - Help Guide
 
-# escape_room_group_booking_form - Help Guide
 ## Purpose
-The purpose of this form is to collect information for group bookings in an escape room.
+This form lets customers request a group booking for an escape room experience by providing contact details, group size, preferred date and time, and any special requests. Your team uses it to check availability, assign a room, and confirm the reservation. It gathers everything needed to prepare for a group visit without requiring repeated back-and-forth.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter the **Group Details** for the booking. This is a free-form text field where you can provide any relevant information about the group.
-2. Select a **Preferred Date** for the booking. This is a date field where you can choose a specific date for the escape room experience.
-3. If the group has any **Special Requests**, please describe them in the **Group Booking Request** field. This is a text field where you can provide any additional information or requests for the group.
-4. Choose the **Group Details** options that apply to the group. This is a selection field where you can choose one or more options.
-5. Enter the **Email** of the person making the booking, as well as any additional email addresses for the group members.
-6. Provide the **Phone** number of the person making the booking, and any additional phone numbers for the group members.
-7. Select a **Preferred Date 2** for the booking. This is a date field where you can choose an alternate date for the escape room experience.
+1. Enter the contact person's name, email, and phone number so the booking team can confirm your reservation.
+2. Indicate your group size and select your preferred date and start time, plus an alternate date if you have flexibility.
+3. Choose a room or theme preference if you have one, add any special requests, and submit.
 
 ## Field-by-Field Explanation
-* **Group Details**: Enter a brief description of the group that is making the booking. This could include their name, purpose of the visit, or any special requests.
-* **Preferred Date**: Choose the date that the group would like to book the escape room experience. This is a date field, so you can select a date in the format MM/DD/YYYY.
-* **Special Requests 2**: If the group has any special requests, such as "no gluten-free options" or "no smoking", please describe them here.
-* **Group Booking Request**: Enter any additional information or requests for the group that are not covered in the previous fields.
-* **Group Details 2**: Choose one or more options that apply to the group. These options are not described in the provided YAML, so their purpose and meaning are unknown.
-* **Email**: Enter the email address of the person making the booking, as well as any additional email addresses for the group members. This is a required field.
-* **Phone**: Enter the phone number of the person making the booking, as well as any additional phone numbers for the group members. This is a text field.
-* **Preferred Date 2**: Choose an alternate date for the escape room experience. This is a date field, so you can select a date in the format MM/DD/YYYY.
+* **Contact Name** (`contact_name`, text, required): Full name of the person making the booking.
+* **Email Address** (`contact_email`, email, required): Where the booking confirmation will be sent.
+* **Phone Number** (`contact_phone`, text, required): Best number for questions about your booking.
+* **Group Size** (`group_size`, number, required): Total number of participants.
+* **Preferred Date** (`preferred_date`, date, required): First-choice date for the visit.
+* **Preferred Time** (`preferred_time`, time, required): Preferred start time on that date.
+* **Alternate Date** (`alternate_date`, date, optional): Second-choice date if your first choice is unavailable.
+* **Room or Theme Preference** (`room_preference`, select_one, optional): No Preference, Mystery Mansion, Laboratory Escape, Prison Break, or Treasure Hunt. Replace these with your actual room names before publishing.
+* **Special Requests** (`special_requests`, text, optional): Accessibility needs, birthday or corporate-event notes, or other requests.
+
+## Tips
+* Book early for weekends and large groups — popular slots fill quickly.
+* Count all participants, including observers who will enter the room.
+* Mention accessibility or age-related needs in Special Requests so staff can prepare appropriately.
+
+## Before publishing
+Replace the example room/theme names with your actual offerings and note each room's minimum and maximum group size and age guidance. State clearly that submitting this form is a request, not a confirmed booking — explain how and when the customer will receive confirmation and your cancellation or rescheduling policy. Keep contact details private and do not publish group information. If you require a deposit, describe payment only on a separate secure step — do not collect card details through this form.

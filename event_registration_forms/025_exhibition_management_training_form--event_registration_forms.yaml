@@ -1,185 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: exhibition_management_training_form
+    title: Exhibition Management Training Registration
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: The name that will appear on your class roster and completion letter.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_info
-      label: Participant Info
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Receives your enrollment confirmation, workbook, and joining instructions.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: session_info
-      label: Session Info
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional - for day-of changes like room swaps.
       type: text
       options: []
       required: false
     - id: 4
-      name: training_session_details
-      label: Training Session Details
-      hint: null
+      name: organization_name
+      label: Organization or Venue
+      hint: Where you work or volunteer, if relevant. Write "Independent" if none.
       type: text
       options: []
       required: false
     - id: 5
-      name: participant_details
-      label: Participant Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: job_role
+      label: Your Role
+      hint: What you do today - event coordinator, venue staff, small-business owner, student, and so on.
+      type: select_one
+      options:
+      - Event coordinator or planner
+      - Venue or gallery staff
+      - Small business owner or marketer
+      - Student or career changer
+      - Volunteer or committee member
+      - Other
+      required: true
     - id: 6
-      name: participant_address
-      label: Participant Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: experience_level
+      label: Exhibition Experience So Far
+      hint: Be honest - groups are balanced across experience levels.
+      type: select_one
+      options:
+      - None yet
+      - Helped at 1-3 exhibitions
+      - Organized 1-3 exhibitions
+      - Seasoned organizer
+      required: true
     - id: 7
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: course_format
+      label: Course Format
+      hint: How you'd like to take the training.
+      type: select_one
+      options:
+      - Two-day intensive, in person
+      - Four weekly evening sessions
+      - Online self-paced with live Q&A
+      required: true
     - id: 8
-      name: participant_phone
-      label: Participant Phone
-      hint: null
+      name: cohort_choice
+      label: Cohort or Start Date
+      hint: Write it exactly as listed on the published training calendar.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: priority_topics
+      label: Topics You Most Want to Cover
+      hint: Choose up to three; instructors weight sessions toward popular picks.
+      type: select_multiple
+      options:
+      - Budgeting and sponsorships
+      - Floor planning and vendor logistics
+      - Marketing and attendee acquisition
+      - Staffing and volunteer coordination
+      - Health, safety, and insurance basics
+      - Post-event evaluation and reporting
+      required: true
     - id: 10
-      name: training_session_title
-      label: Title
-      hint: null
+      name: accessibility_needs
+      label: Accessibility or Dietary Needs
+      hint: For in-person formats - step-free access, seating, dietary restrictions at catered breaks.
       type: text
       options: []
       required: false
     - id: 11
-      name: training_session_description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: training_session_start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: training_session_start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: training_session_end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: training_session_end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: participant_status
-      label: Status
-      hint: null
+      name: completion_letter_needed
+      label: Do You Need a Completion Letter?
+      hint: Some employers require one for professional-development records.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - 'Yes'
+      - 'No'
       required: false
-    - id: 17
-      name: participant_type
-      label: Type
-      hint: null
-      type: select_multiple
+    - id: 12
+      name: terms_acceptance
+      label: Enrollment Terms Acceptance
+      hint: Confirms you've read the transfer, cancellation, and refund policy linked on this page.
+      type: select_one
       options:
-      - Paid
-      - Free
-      - Trial
-      required: false
-    - id: 18
-      name: participant_category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: participant_notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: participant_comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: participant_image
-      label: Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: participant_image_alt_text
-      label: Image Alt Text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_image_caption
-      label: Image Caption
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: participant_additional_info
-      label: Additional Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: participant_additional_notes
-      label: Additional Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      - I accept the enrollment terms
+      - I do not accept
+      required: true

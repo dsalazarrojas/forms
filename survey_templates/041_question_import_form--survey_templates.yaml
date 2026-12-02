@@ -4,189 +4,78 @@ inputSchema:
     title: Question Import Form
     pages:
     - id: 1
-      name: question_import_form_1
-      label: Upload File
-      hint: null
+      name: import_file
+      label: Question File
+      hint: Paste a link or file path to your question file (CSV or XLSX).
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: question_bank_name
       label: Question Bank Name
-      hint: null
+      hint: A clear name for this question bank, e.g. Customer Service Onboarding.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: question_bank_description
-      label: Question Bank Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: file_upload
-      label: Question Bank File Upload
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: question_bank_details
-      label: Question Bank Details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: author_details
-      label: Author Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: created_date
-      label: Created Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: published_at
-      label: Published At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
       name: question_bank_type
       label: Question Bank Type
-      hint: null
+      hint: Choose what this bank of questions will be used for.
       type: select_one
       options:
       - Assessments
       - Training
       - Surveys
+      required: true
+    - id: 4
+      name: question_bank_description
+      label: Question Bank Description
+      hint: Optional. What this bank covers and who it is meant for.
+      type: text
+      options: []
       required: false
-    - id: 11
+    - id: 5
       name: categories
       label: Categories
-      hint: null
-      type: select_multiple
-      options:
-      - Category 1
-      - Category 2
-      - Category 3
+      hint: Optional. Comma-separated categories, e.g. Customer Service, Quality Assurance.
+      type: text
+      options: []
       required: false
-    - id: 12
+    - id: 6
       name: tags
       label: Tags
-      hint: null
+      hint: Optional. Comma-separated tags to make the bank easy to find, e.g. onboarding, level-1.
       type: text
       options: []
       required: false
-    - id: 13
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: published_by
-      label: Published By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Published
-      - Draft
-      - Private
-      required: false
-    - id: 17
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: published_at
-      label: Published At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: categories_tags
-      label: Categories/Tags
-      hint: null
-      type: select_multiple
-      options:
-      - Tag 1
-      - Tag 2
-      - Tag 3
-      required: false
-    - id: 21
+    - id: 7
       name: author_name
       label: Author Name
-      hint: null
+      hint: Your name, so the bank can be attributed correctly.
       type: text
       options: []
       required: false
-    - id: 22
+    - id: 8
       name: author_email
       label: Author Email
-      hint: null
+      hint: Where we send confirmation once the import completes.
       type: email
       options: []
-      required: false
-    - id: 23
-      name: author_phone
-      label: Author Phone
-      hint: null
+      required: true
+    - id: 9
+      name: question_bank_status
+      label: Question Bank Status
+      hint: Start as Draft unless the questions are ready for everyone to see.
+      type: select_one
+      options:
+      - Draft
+      - Private
+      - Published
+      required: true
+    - id: 10
+      name: import_notes
+      label: Import Notes
+      hint: Optional. Anything we should know, such as the file's column layout or encoding.
       type: text
-      options: []
-      required: false
-    - id: 24
-      name: author_location
-      label: Author Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: author_note
-      label: Author Note
-      hint: null
-      type: note
       options: []
       required: false

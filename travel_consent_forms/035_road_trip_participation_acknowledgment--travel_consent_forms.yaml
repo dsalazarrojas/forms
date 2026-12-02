@@ -1,82 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: road_trip_participation_acknowledgment
+    title: Road Trip Participation Acknowledgment
     pages:
     - id: 1
       name: participant_details
-      label: participant_details
-      hint: null
+      label: Full Name
+      hint: Enter your full legal name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: emergency_contacts
-      label: emergency_contacts
-      hint: null
+      label: Emergency Contact
+      hint: Name, phone number, and relationship of a person to reach if you cannot be contacted during the trip.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: health_notes
-      label: health_notes
-      hint: null
+      label: Health Notes
+      hint: Optional. List allergies, conditions, or medications the trip organizers should know about to help you in an emergency.
       type: text
       options: []
       required: false
     - id: 4
       name: consent
-      label: consent
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: I Acknowledge the Risks and Rules
+      hint: Confirm that you have read and accept the trip's rules, risks, and responsibilities before departure.
+      type: select_one
+      options:
+      - Yes, I acknowledge and agree
+      - No, I do not agree
+      required: true
     - id: 5
       name: participant_goals
-      label: participant_goals
-      hint: null
+      label: Optional Notes or Goals
+      hint: Optional. Share anything else the organizers should know, including what you hope to get out of the trip.
       type: text
       options: []
       required: false
     - id: 6
       name: trip_details
-      label: trip_details
-      hint: null
+      label: Trip Details
+      hint: Describe the planned itinerary, including the route and stops.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: departure_date
-      label: departure_date
-      hint: null
+      label: Departure Date
+      hint: Enter the date the trip departs.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: return_date
-      label: return_date
-      hint: null
+      label: Return Date
+      hint: Enter the date you expect to return from the trip.
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
       name: trip_duration
-      label: trip_duration
-      hint: null
+      label: Trip Duration (Days)
+      hint: Enter the expected number of days the trip will last.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
       name: trip_distance
-      label: trip_distance
-      hint: null
+      label: Trip Distance (Miles)
+      hint: Enter the approximate total distance of the route.
       type: number
       options: []
       required: false
     - id: 11
       name: participant_phone
-      label: participant_phone
-      hint: null
+      label: Participant Phone Number
+      hint: Enter a phone number where you can be reached during the trip.
       type: text
       options: []
-      required: false
+      required: true

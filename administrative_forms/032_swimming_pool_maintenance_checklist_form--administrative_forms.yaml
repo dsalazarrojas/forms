@@ -1,99 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: swimming_pool_maintenance_checklist_form
+    title: Swimming Pool Maintenance Checklist
     pages:
     - id: 1
-      name: main_page
-      label: main_page
-      hint: null
+      name: facility_name
+      label: Facility or Property Name
+      hint: Name of the building, club, or residence with the pool
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: inspection_date
+      label: Inspection Date
+      hint: Date this checklist is completed
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person performing maintenance
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: pool_area
+      label: Pool Area
+      hint: Which pool or spa this checklist covers
+      type: select_one
+      options:
+      - Main Pool
+      - Wading or Kiddie Pool
+      - Spa or Hot Tub
+      - Multiple Bodies of Water
+      required: true
+    - id: 5
+      name: cleaning_tasks
+      label: Cleaning Tasks Completed
+      hint: Check all cleaning performed this visit
+      type: select_multiple
+      options:
+      - Skimmed surface and emptied baskets
+      - Vacuumed floor
+      - Brushed walls and steps
+      - Cleaned tile waterline
+      required: true
+    - id: 6
+      name: water_testing
+      label: Water Tests Performed
+      hint: Check each test completed
+      type: select_multiple
+      options:
+      - pH level tested
+      - Free chlorine tested
+      - Alkalinity tested
+      - Cyanuric acid stabilizer tested
+      required: true
+    - id: 7
+      name: chemical_adjustments
+      label: Chemical Adjustments Made
+      hint: List chemicals added and amounts, or write None
       type: text
       options: []
       required: false
-    - id: 2
-      name: maintenance_tasks
-      label: maintenance_tasks
-      hint: null
-      type: select_one
-      options:
-      - Water Quality
-      - Equipment Function
-      - Pool Chemistry
-      - Pool Circulation
-      required: false
-    - id: 3
-      name: pool_cleaning
-      label: pool_cleaning
-      hint: null
-      type: select_multiple
-      options:
-      - Clean the pool floor
-      - Clean the pool walls
-      - Clean the pool steps
-      required: false
-    - id: 4
-      name: water_testing
-      label: water_testing
-      hint: null
-      type: select_one
-      options:
-      - PH Level
-      - Alkalinity
-      - Stabilizer
-      required: false
-    - id: 5
-      name: water_balance
-      label: water_balance
-      hint: null
-      type: select_multiple
-      options:
-      - Adjust Chemical Levels
-      - Check for Imbalances
-      required: false
-    - id: 6
-      name: equipment_check
-      label: equipment_check
-      hint: null
-      type: select_multiple
-      options:
-      - Test Pumps
-      - Test Filters
-      - Test Valves
-      required: false
-    - id: 7
-      name: maintenance_schedule
-      label: maintenance_schedule
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 8
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: equipment_checks
+      label: Equipment Checks
+      hint: Check each system inspected
+      type: select_multiple
+      options:
+      - Pump and motor inspected
+      - Filter pressure checked and backwashed if needed
+      - Valves and plumbing checked for leaks
+      - Heater and controls checked
+      required: true
     - id: 9
-      name: email
-      label: contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: safety_check
+      label: Safety Items Checked
+      hint: Check all safety items verified
+      type: select_multiple
+      options:
+      - Safety signage and depth markers in place
+      - Rescue equipment accessible
+      - Gate and fencing secure
+      - Lighting and GFCI tested
+      required: true
     - id: 10
-      name: phone
-      label: contact_phone
-      hint: null
+      name: issues_found
+      label: Issues or Repairs Needed
+      hint: Describe any problems found or write None if all clear
       type: text
       options: []
       required: false
     - id: 11
-      name: review
-      label: review
-      hint: null
-      type: select_one
-      options:
-      - Complete
-      - Partial
+      name: next_service_date
+      label: Next Service Date
+      hint: Scheduled date for the next routine service
+      type: date
+      options: []
       required: false
+    - id: 12
+      name: inspector_signature
+      label: Inspector Signature
+      hint: Type your full name as confirmation
+      type: text
+      options: []
+      required: true

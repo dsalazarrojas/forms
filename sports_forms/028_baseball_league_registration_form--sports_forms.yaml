@@ -173,14 +173,14 @@ inputSchema:
     - id: 19
       name: medical_conditions
       label: Medical Conditions or Allergies
-      hint: Any conditions we should know
+      hint: List any medical conditions or allergies, or type None
       type: text
       options: []
       required: false
     - id: 20
       name: medications
       label: Current Medications
-      hint: List any medications
+      hint: List any medications the player takes, or type None
       type: text
       options: []
       required: false
@@ -236,20 +236,20 @@ inputSchema:
     - id: 28
       name: sibling_enrolled
       label: Sibling Also Enrolling
-      hint: Any siblings joining
+      hint: Are any of the player's siblings also enrolling
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 29
       name: transportation_needs
       label: Transportation Assistance Needed
-      hint: Do you need help with rides
+      hint: Does the family need help arranging rides to games
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 30
       name: volunteer_interest
@@ -281,7 +281,7 @@ inputSchema:
     - id: 32
       name: registration_fee
       label: Registration Fee Payment
-      hint: Fee amount acknowledgment
+      hint: Select how you will pay the registration fee
       type: select_one
       options:
       - Paid in full

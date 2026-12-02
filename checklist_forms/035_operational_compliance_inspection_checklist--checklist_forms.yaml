@@ -1,95 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: operational_compliance_inspection_checklist
+    title: Operational Compliance Inspection Checklist
     pages:
     - id: 1
-      name: title
-      label: operational_compliance_inspection
-      hint: null
+      name: inspection_title
+      label: Inspection Title
+      hint: A short name for the inspection, for example Fire Safety Audit Q3.
       type: text
       options: []
       required: true
     - id: 2
       name: description
-      label: compliance_inspection_checklist
-      hint: null
+      label: Inspection Description
+      hint: Briefly describe what the inspection covers and the scope of the check being performed.
       type: text
       options: []
       required: true
     - id: 3
       name: date
-      label: date_of_inspection
-      hint: null
+      label: Inspection Date
+      hint: The date the inspection was carried out.
       type: date
       options: []
       required: false
     - id: 4
       name: location
-      label: location
-      hint: null
+      label: Inspection Location
+      hint: The site, department, or building where the inspection took place.
       type: text
       options: []
       required: false
     - id: 5
       name: time
-      label: time_of_inspection
-      hint: null
+      label: Inspection Time
+      hint: The time of day the inspection was carried out.
       type: time
       options: []
       required: false
     - id: 6
       name: findings
-      label: findings
-      hint: null
+      label: Findings
+      hint: Describe what you observed, including any issues or non-conformities found during the inspection.
       type: text
       options: []
       required: true
     - id: 7
       name: assigned_to
-      label: assigned_to
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Assigned To
+      hint: The name of the person responsible for carrying out the inspection or resolving the findings.
+      type: text
+      options: []
+      required: true
     - id: 8
       name: comments
-      label: comments
-      hint: null
-      type: note
+      label: Comments
+      hint: Any additional notes about the inspection that are not covered by the other fields.
+      type: text
       options: []
       required: false
     - id: 9
       name: email
-      label: email
-      hint: null
+      label: Contact Email
+      hint: The email address of the responsible person, if follow-up is needed.
       type: email
       options: []
       required: false
     - id: 10
       name: phone
-      label: phone
-      hint: null
+      label: Contact Phone
+      hint: A phone number for the responsible person, if follow-up is needed.
       type: text
       options: []
       required: false
     - id: 11
       name: assigned_tool
-      label: assigned_tool
-      hint: null
+      label: Inspection Tool or Method
+      hint: The tool or method used to carry out the inspection, if one applies.
       type: select_one
       options:
-      - chatjimmy
+      - Paper checklist
+      - Digital app
+      - Measurement device
+      - Camera or photos
       - Other
-      required: true
-    - id: 12
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

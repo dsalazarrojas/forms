@@ -1,171 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: Supplier Contract Renewal Form
+    title: "Supplier Contract Renewal Form"
     pages:
     - id: 1
-      name: supplier_contract_renewal_form
-      label: Supplier Contract Renewal Form
-      hint: null
-      type: note
+      name: supplier_name
+      label: Supplier Name
+      hint: Enter the full legal name of the supplier.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: supplier_id
-      label: supplier id
-      hint: null
+      label: Supplier ID or Code
+      hint: Enter the supplier's internal ID or code, if one is assigned.
       type: text
       options: []
       required: false
     - id: 3
       name: contact_person
-      label: contact person
-      hint: null
+      label: Supplier Contact Person
+      hint: The name of the person at the supplier you are coordinating with.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contract_number
-      label: contract number
-      hint: null
-      type: number
+      name: supplier_email
+      label: Supplier Email
+      hint: The email address for the supplier contact.
+      type: email
       options: []
       required: false
     - id: 5
-      name: contract_date
-      label: contract date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: contract_status
-      label: contract status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: supplier_name
-      label: supplier name
-      hint: null
+      name: supplier_phone
+      label: Supplier Phone
+      hint: A phone number for the supplier contact.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 6
+      name: contract_number
+      label: Current Contract Number
+      hint: The reference number of the contract being renewed, if available.
+      type: text
+      options: []
+      required: false
+    - id: 7
       name: contract_start_date
-      label: contract start date
-      hint: null
+      label: Current Contract Start Date
+      hint: The start date of the existing contract.
       type: date
       options: []
       required: false
-    - id: 9
+    - id: 8
       name: contract_end_date
-      label: contract end date
-      hint: null
+      label: Current Contract End Date
+      hint: The date the existing contract expires.
       type: date
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 9
       name: renewal_term
-      label: renewal term
-      hint: null
+      label: Renewal Term (months)
+      hint: How long the renewal period should last, in months.
       type: number
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 10
       name: renewal_start_date
-      label: renewal start date
-      hint: null
+      label: Requested Renewal Start Date
+      hint: The date the renewed contract should begin.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: renewal_end_date
+      label: Requested Renewal End Date
+      hint: The date the renewed contract should end, if known.
       type: date
       options: []
       required: false
     - id: 12
-      name: renewal_end_date
-      label: renewal end date
-      hint: null
-      type: date
+      name: contract_value
+      label: Contract Value
+      hint: The estimated value of the contract over the renewal term, in your local currency.
+      type: number
       options: []
       required: false
     - id: 13
-      name: contract_type
-      label: contract type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: renewal_reason
+      label: Reason for Renewal
+      hint: Explain why this supplier contract should be renewed, including any changes in scope or pricing.
+      type: text
+      options: []
+      required: true
     - id: 14
-      name: contract_category
-      label: contract category
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: contract_value
-      label: contract value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: contract_term
-      label: contract term
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: supplier_address
-      label: supplier address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: supplier_email
-      label: supplier email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: supplier_phone
-      label: supplier phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: contract_status
-      label: contract status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: reported_date
-      label: reported date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: supplier_name
-      label: supplier name
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other details the procurement team should know about this renewal.
       type: text
       options: []
       required: false

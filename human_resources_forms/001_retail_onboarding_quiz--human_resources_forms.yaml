@@ -5,209 +5,129 @@ inputSchema:
     pages:
     - id: 1
       name: sales_experience
-      label: What sales experience have you had?
-      hint: null
+      label: Describe your retail sales experience
+      hint: Summarize your past or current retail roles, how long you worked in them, and what you handled (for example register, floor sales, or merchandising).
       type: text
       options: []
       required: true
     - id: 2
-      name: marketing_familiarity
-      label: Marketing familiarity
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 3
       name: retail_environment
-      label: What retail environment do you work in?
-      hint: null
+      label: What type of retail environment do you work in?
+      hint: Choose the setting that best matches where you are employed, such as a supermarket, apparel store, or big-box retailer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: sales_training
-      label: Have you received sales training?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
+      - Grocery or Supermarket
+      - Apparel and Footwear
+      - Electronics
+      - Big-Box Department Store
+      - Specialty or Boutique
+      - Other
       required: true
-    - id: 5
-      name: time_commitment
-      label: What is your time commitment for this role?
-      hint: null
-      type: time
+    - id: 3
+      name: sales_training
+      label: Have you received formal sales training?
+      hint: Select "Yes" if you completed a structured sales or customer-service training program, whether in a previous job or as a course.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 4
+      name: product_knowledge
+      label: Which products are you most knowledgeable about?
+      hint: List the categories or brands you know well, such as cosmetics, kitchen appliances, or electronics. Write "none" if you are starting fresh.
+      type: text
       options: []
       required: false
+    - id: 5
+      name: marketing_familiarity
+      label: Which marketing and promotion areas are you familiar with?
+      hint: Select everything you have seen or worked with before. This helps us pair you with in-store campaigns.
+      type: select_multiple
+      options:
+      - Social Media Promotion
+      - Email Newsletters
+      - In-Store Displays
+      - Loyalty Programs
+      - Seasonal Sales Events
+      - None Yet
+      required: false
     - id: 6
+      name: branding_familiarity
+      label: How familiar are you with our store's brand and values?
+      hint: Be honest. New hires often answer "Not familiar yet" and learn the brand during onboarding.
+      type: select_one
+      options:
+      - Very Familiar
+      - Somewhat Familiar
+      - Not Familiar Yet
+      required: true
+    - id: 7
+      name: communication_skills
+      label: How would you rate your customer-facing communication skills?
+      hint: Choose the rating that best describes how you speak with customers and explain products.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Needs Improvement
+      required: true
+    - id: 8
+      name: customer_interaction
+      label: What kinds of customer interactions have you handled?
+      hint: Select all that apply from your previous retail, service, or volunteer roles.
+      type: select_multiple
+      options:
+      - Checkout and Register
+      - Customer Inquiries
+      - Returns and Exchanges
+      - Upselling and Cross-Selling
+      - Fitting Room Assistance
+      - None Yet
+      required: false
+    - id: 9
+      name: sales_strategy
+      label: Which selling techniques do you feel comfortable using?
+      hint: Select the techniques you have practiced, such as suggesting a matching accessory or handling a hesitant customer.
+      type: select_multiple
+      options:
+      - Suggestive Selling
+      - Product Comparison
+      - Handling Objections
+      - Building Repeat Customers
+      - None Yet
+      required: false
+    - id: 10
+      name: time_commitment
+      label: What is your weekly availability for this role?
+      hint: Pick the schedule that best matches when you can reliably work each week.
+      type: select_one
+      options:
+      - Weekdays Only
+      - Weekends Only
+      - Weekdays and Weekends
+      - Evenings Only
+      - Open Availability
+      required: true
+    - id: 11
       name: email
       label: Email
-      hint: null
+      hint: Enter the email address you want us to use for onboarding paperwork and scheduling.
       type: email
       options: []
       required: true
-    - id: 7
+    - id: 12
       name: phone
       label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: branding_familiarity
-      label: Branding familiarity
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 9
-      name: sales_familiarity
-      label: What sales experience have you had?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: marketing_training
-      label: Marketing training
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 11
-      name: sales_strategy
-      label: Sales strategy
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 12
-      name: retail_awareness
-      label: Retail awareness
-      hint: null
+      hint: Enter a phone number where we can reach you about your onboarding schedule.
       type: text
       options: []
       required: false
     - id: 13
-      name: product_knowledge
-      label: What product knowledge do you have?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 14
-      name: sales_knowledge
-      label: Sales knowledge
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 15
-      name: communication_skills
-      label: What communication skills do you have?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 16
-      name: sales_focus
-      label: What sales focus do you have?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 17
-      name: retail_familiarity
-      label: What retail familiarity do you have?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 18
-      name: sales_product
-      label: What sales product do you have?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: marketing_focus
-      label: What marketing focus do you have?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 20
-      name: branding_training
-      label: Branding training
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 21
-      name: customer_interaction
-      label: Customer interaction
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 22
-      name: product_training
-      label: Product knowledge
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 23
-      name: communication_skills
-      label: Communication skills
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: sales_focus
-      label: Sales focus
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 25
-      name: time_commitment
-      label: Time commitment
-      hint: null
-      type: time
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Tell your manager anything else useful, such as previous store names or a preferred shift pattern.
+      type: note
       options: []
       required: false

@@ -4,130 +4,71 @@ inputSchema:
     title: Halloween Costume Contest Voting Form
     pages:
     - id: 1
-      name: name
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your first name. Leave blank to vote anonymously.
       type: text
       options: []
       required: false
     - id: 2
-      name: name
-      label: last_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Your last name. Leave blank to vote anonymously.
       type: text
       options: []
       required: false
     - id: 3
-      name: age
-      label: age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: select_one
-      label: best_costume
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: select_multiple
-      label: other_costumes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: date
-      label: voting_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: time
-      label: voting_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: note
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
       name: email
-      label: email
-      hint: Enter an email address
+      label: Email Address
+      hint: Only used to contact you if your ballot is drawn or the contest rules require a verifiable vote.
       type: email
       options: []
       required: false
-    - id: 10
-      name: phone
-      label: phone_number
-      hint: null
-      type: text
+    - id: 4
+      name: age
+      label: Age
+      hint: Your age, for contest demographic reporting.
+      type: number
       options: []
       required: false
-    - id: 11
-      name: select_one
-      label: best_category
-      hint: null
+    - id: 5
+      name: best_costume
+      label: Best Costume
+      hint: Choose the costume that deserves the top prize.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: select_multiple
-      label: other_characters
-      hint: null
+      - Scariest Costume
+      - Funniest Costume
+      - Most Creative Costume
+      - Best Overall Costume
+      required: true
+    - id: 6
+      name: other_costumes
+      label: Other Costumes You Liked
+      hint: Select any other costumes that caught your eye.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Scariest Costume
+      - Funniest Costume
+      - Most Creative Costume
+      - Best Overall Costume
       required: false
-    - id: 13
-      name: name
-      label: favorite_color
-      hint: null
-      type: select_multiple
+    - id: 7
+      name: best_category
+      label: Best Entrant Category
+      hint: Pick the entrant category that impressed you most.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Kids
+      - Teens
+      - Adults
+      - Groups
+      - Pets
       required: false
-    - id: 14
-      name: name
-      label: favorite_haunted_house
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: name
-      label: least_favorite_haunted_house
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: name
-      label: least_favorite_costume
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 8
+      name: notes
+      label: Additional Comments
+      hint: Add any other feedback about the contest or the costumes.
+      type: text
+      options: []
       required: false

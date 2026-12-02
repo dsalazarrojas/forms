@@ -1,62 +1,33 @@
-# sleepover_party_booking_form - Help Guide
+# Sleepover Party Booking Form — Help Guide
+
 ## Purpose
-The sleepover_party_booking_form is designed to collect information from users who want to book a sleepover party. It is used to gather event details, guest details, party details, payment information, and sleepover specifics.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form collects booking requests for a children's sleepover or slumber party package. It is used by parents or guardians planning a birthday or celebration who need to share the date, guest count, venue, and theme. The organizer uses the details to check availability, prepare the setup, and confirm supervision and safety arrangements.
 
-1. Fill in the event details (page 1).
-2. Provide guest details (page 2).
-3. Enter party details (page 3).
-4. Enter payment details (page 4).
-5. Choose a payment method (page 5).
-6. Fill in additional party details (page 6).
-7. Enter sleepover specifics (page 7).
-8. Confirm event finish time (page 8).
-9. Fill in the event finish report (page 9).
-10. Enter more sleepover details (page 10).
-11. Confirm event finish time (page 11).
-12. Fill in the sleepover finish report (page 12).
-13. Confirm event start time (page 13).
-14. Fill in the event start report (page 14).
-15. Enter final sleepover details (page 15).
-16. Confirm the event finish time (page 16).
+## How to Complete This Form
+
+1. Enter the parent or guardian’s full name, email address, and phone number, plus the birthday child’s name and age.
+2. Choose the preferred date, start time, and end or pickup time, and enter the expected number of guests and the party venue.
+3. Select a theme, note any food allergies or dietary needs, choose entertainment add-ons, add special instructions, and confirm that you are the responsible parent or guardian before submitting.
 
 ## Field-by-Field Explanation
 
-* **Event Details** (page 1)
-  * This is the first step in filling out the form. Enter all the necessary details about the event you want to book.
-* **Guest Details** (page 2)
-  * Enter all the information about the guests who will be attending the event.
-* **Party Details** (page 3)
-  * This section is used to provide more information about the party.
-* **Payment Details** (page 4)
-  * Enter all the payment information for the event.
-* **Payment Method** (page 5)
-  * Choose the payment method you want to use for the event.
-* **Party Details 2** (page 6)
-  * Enter any additional information about the party.
-* **Sleepover Details** (page 7)
-  * Enter all the details about the sleepover specifics.
-* **Sleepover Details 2** (page 8)
-  * Enter any additional information about the sleepover.
-* **Event Finish Time** (page 9)
-  * Enter the time when the event will finish.
-* **Event Finish Report** (page 10)
-  * Fill in the event finish report with all the necessary information.
-* **Sleepover Details 3** (page 11)
-  * Enter any additional information about the sleepover.
-* **Sleepover Party Booking Form 12** (page 12)
-  * This field is used to confirm the party booking.
-* **Sleepover Details 4** (page 13)
-  * Enter any additional information about the sleepover.
-* **Sleepover Finish Report** (page 14)
-  * Fill in the sleepover finish report with all the necessary information.
-* **Event Start Report** (page 15)
-  * Fill in the event start report with all the necessary information.
-* **Sleepover Details 5** (page 16)
-  * Enter any additional information about the sleepover.
-* **Event Finish** (page 17)
-  * Enter the time when the event will finish.
-* **Event Start** (page 18)
-  * Enter the time when the event will start.
+* **Parent or Guardian Full Name** (`parent_name`, text, required): Adult responsible for the booking and for guests on the day.
+* **Email Address** (`email`, email, required): Where confirmation and setup details will be sent.
+* **Phone Number** (`phone`, text, required): Best number for day-of coordination.
+* **Birthday Child's Name** (`child_name`, text, required): First name of the child the party is for.
+* **Birthday Child's Age** (`child_age`, number, required): Age on the party date, used for age-appropriate planning.
+* **Preferred Party Date** (`party_date`, date, required): First-choice date for the sleepover.
+* **Party Start Time** (`start_time`, time, required): Guest arrival time.
+* **Party End or Pickup Time** (`end_time`, time, required): Morning pickup or end time.
+* **Number of Guests** (`number_of_guests`, number, required): Expected number of children attending.
+* **Party Venue** (`venue`, select_one, required): At home, venue/hall, hotel/provider site, or other.
+* **Party Theme** (`theme`, select_one, optional): Pajama, spa, movie night, glow, or custom.
+* **Food and Allergy Information** (`catering_needs`, text, optional): Allergies, dietary needs, or catering requests — be specific.
+* **Entertainment or Add-Ons** (`entertainment_addons`, select_multiple, optional): Tents, decorations, games, photo booth, or none.
+* **Special Instructions** (`special_instructions`, text, optional): Access, pets, house rules, or other notes.
+* **I Confirm I Am the Parent or Guardian and Accept the Booking Terms** (`agree_to_terms`, select_one, required): Confirms supervisory responsibility for guests.
+
+## Before Publishing
+
+Because this is a children’s event, publish your supervision, pickup, and allergy-handling policies alongside the form: who supervises overnight, required adult-to-child ratio, pickup authorization (who may collect each child), and how allergy and medical information is used and then deleted. Require that the booker be a parent or legal guardian and, if the venue is not your own site, clarify whether the booking covers the venue or the guest must arrange it separately. Do not present the form as guaranteeing a date until you have confirmed availability in writing, and keep any health or allergy information access-restricted and retained only as long as needed for the event.

@@ -1,92 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: tech_tutoring_appointment_form
+    title: Tech Tutoring Appointment Form
     pages:
     - id: 1
-      name: appointment_date
-      label: appointment_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 2
       name: student_name
-      label: student_name
-      hint: null
+      label: Student Full Name
+      hint: Learner who will attend the tutoring session.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: student_email
+      label: Student Email Address
+      hint: For session confirmation and learning materials.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: tutor_name
-      label: tutor_name
-      hint: null
+      name: student_phone
+      label: Student Phone Number
+      hint: Optional, for day-of contact about the session.
       type: text
       options: []
       required: false
     - id: 4
-      name: start_time
-      label: start_time
-      hint: null
-      type: time
+      name: parent_email
+      label: Parent or Guardian Email (If Student Is Under 18)
+      hint: Leave blank if not applicable.
+      type: email
       options: []
       required: false
     - id: 5
-      name: end_time
-      label: end_time
-      hint: null
+      name: appointment_date
+      label: Preferred Session Date
+      hint: Date you would like to meet with the tutor.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: start_time
+      label: Preferred Start Time
+      hint: Local time for the session start.
       type: time
       options: []
-      required: false
-    - id: 6
-      name: appointment_time
-      label: total_time
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: session_type
-      label: session_type
-      hint: null
-      type: select_one
-      options:
-      - tech support
-      - other
-      - other other
-      required: false
+      name: end_time
+      label: Preferred End Time
+      hint: When you would like the session to finish.
+      type: time
+      options: []
+      required: true
     - id: 8
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: phone
-      hint: null
+      name: tutoring_topic
+      label: Topic or Skill You Need Help With
+      hint: E.g., Python basics, Excel formulas, photo editing.
       type: text
       options: []
+      required: true
+    - id: 9
+      name: session_format
+      label: Session Format
+      hint: How you would like to meet.
+      type: select_one
+      options:
+      - In Person
+      - Video Call
+      - Phone Call
+      required: true
+    - id: 10
+      name: experience_level
+      label: Your Current Experience Level
+      hint: Helps the tutor prepare the right material.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
       required: false
     - id: 11
-      name: student_email
-      label: student_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: student_phone
-      label: student_phone
-      hint: null
+      name: additional_notes
+      label: Additional Notes for the Tutor
+      hint: Goals, device you will use, or accessibility needs.
       type: text
       options: []
       required: false

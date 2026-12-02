@@ -1,172 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: entertainment industry gala rsvp
+    title: Entertainment Industry Gala RSVP
     pages:
     - id: 1
-      name: event_name
-      label: Event Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: guest_name
       label: Guest Name
-      hint: null
+      hint: Your full name as it should appear on the guest list.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: email
+      label: Email
+      hint: Your email address, used to send event details and confirmations.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: job_title
-      label: Job Title
-      hint: null
+      name: phone
+      label: Phone
+      hint: Optional. A number where the organizers can reach you.
       type: text
       options: []
       required: false
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: company_name
+      label: Company or Production
+      hint: The company, studio, or production you are representing, if any.
+      type: text
       options: []
       required: false
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your role or title, if you want it shown on the guest list.
       type: text
       options: []
       required: false
     - id: 6
-      name: headcount
-      label: Headcount
-      hint: Number of guests attending
+      name: attendance_status
+      label: Attendance Status
+      hint: Whether you will attend the gala.
+      type: select_one
+      options:
+      - Attending
+      - Not Attending
+      - Maybe
+      required: true
+    - id: 7
+      name: number_of_guests
+      label: Number of Guests
+      hint: Total number of people in your party, including yourself.
       type: number
       options: []
+      required: true
+    - id: 8
+      name: plus_one_name
+      label: Plus-One Name
+      hint: The name of your guest, if you are bringing one.
+      type: text
+      options: []
       required: false
-    - id: 7
-      name: dietary_restriction
-      label: Dietary Restriction
-      hint: null
-      type: select_one
+    - id: 9
+      name: dietary_restrictions
+      label: Dietary Restrictions
+      hint: Select all that apply so catering can accommodate you.
+      type: select_multiple
       options:
       - Vegan
       - Vegetarian
-      - Gluten-free
-      - None
-      required: false
-    - id: 8
-      name: food_preference
-      label: Food Preference
-      hint: null
-      type: select_multiple
-      options:
-      - Appetizer
-      - Main Course
-      - Dessert
-      - None
-      required: false
-    - id: 9
-      name: arrival_time
-      label: Arrival Time
-      hint: null
-      type: time
-      options: []
+      - Gluten-Free
+      - Nut Allergy
+      - No Restrictions
       required: false
     - id: 10
-      name: arrival_date
-      label: Arrival Date
-      hint: null
-      type: date
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Let us know about any access or mobility needs so we can prepare.
+      type: text
       options: []
       required: false
     - id: 11
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: arrival_date
+      label: Arrival Date
+      hint: The date you expect to arrive at the venue, if known.
+      type: date
       options: []
       required: false
     - id: 12
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
+      name: arrival_time
+      label: Arrival Time
+      hint: The time you expect to arrive, if known.
+      type: time
       options: []
       required: false
     - id: 13
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: job_function
-      label: Job Function
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: job_department
-      label: Job Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: job_level
-      label: Job Level
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_method
-      label: Contact Method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: confirm
-      label: Confirm
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
       name: arrival_mode
       label: Arrival Mode
-      hint: null
+      hint: How you plan to get to the venue.
       type: select_one
       options:
       - By Car
-      - By Public Transportation
-      - By Walk
+      - Rideshare or Taxi
+      - Public Transportation
+      - Walking
+      - Other
       required: false
-    - id: 20
-      name: parking_info
-      label: Parking Info
-      hint: null
-      type: text
-      options: []
+    - id: 14
+      name: parking_needed
+      label: Parking Needed
+      hint: Whether you will need parking at the venue.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
-    - id: 21
-      name: arrival_info
-      label: Arrival Info
-      hint: null
-      type: text
-      options: []
+    - id: 15
+      name: contact_preference
+      label: Contact Preference
+      hint: How you prefer to receive updates about the event.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either
       required: false
-    - id: 22
-      name: additional_info
-      label: Additional Info
-      hint: null
+    - id: 16
+      name: special_requests
+      label: Special Requests
+      hint: Anything else, such as seating preferences or dietary details, that the organizers should know.
       type: text
       options: []
       required: false

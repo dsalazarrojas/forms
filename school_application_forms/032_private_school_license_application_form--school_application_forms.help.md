@@ -1,53 +1,38 @@
-# private_school_license_application_form - Help Guide
+# Private School License Application Form - Help Guide
+
 ## Purpose
-This form is designed to collect information from a private school applying for a license. It is meant to gather necessary details about the school, including its name, type, and license status.
+This form is for a private school applying to obtain or renew a license to operate. It is filled out by the school's director, principal, administrator, or other authorized representative, and it collects the school's identifying information, the type of application being submitted, and contact details so the licensing office can process the application and follow up if needed.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Fill in your first and last name as they appear on your official documents.
-2. Provide your street address, zip code, and phone number for communication purposes.
-3. Enter your email address for verification and communication.
-4. Select the type of school you are applying for (Elementary, High, Middle, or Private).
-5. Choose the type of license you are applying for (Charter, Public, Private, or Religious).
-6. Indicate the current license status (Pending, Approved, or Denied).
-7. If applicable, enter the start and end dates of your license.
-8. You can add any additional notes or comments if necessary.
-9. Fill in the category and description of your school (if applicable).
-10. If you submitted the form, enter the name of the person who submitted it and the date and time of submission.
-11. If the form has been updated, indicate the name of the person who updated it and the date and time of update.
-12. If the form has been deleted, indicate the name of the person who deleted it and the date and time of deletion.
+- Fill out the required fields first: your name and email, the school's legal name and type, its address, and the type of application you are submitting.
+- Use the school's official legal name and current address so the application matches your registration documents.
+- Check with the licensing office about any supporting documents they require; this form collects application details but does not replace their full filing process.
 
 ## Field-by-Field Explanation
-
-* **First name** (`First name`, text, required/optional): Enter your first name as it appears on your official documents.
-* **Last name** (`Last name`, text, required/optional): Enter your last name as it appears on your official documents.
-* **Street address** (`Street address`, text, required/optional): Enter the address of your school.
-* **Zip code** (`Zip code`, text, required/optional): Enter the zip code of your school's location.
-* **Phone number** (`Phone number`, text, required/optional): Enter the contact phone number of your school.
-* **Email** (`Email`, email, required/optional): Enter the email address of your school.
-* **School name** (`School name`, text, required/optional): Enter the name of your school.
-* **School type** (`School type`, select_multiple, required): Select the type of school you are applying for (Elementary, High, Middle, or Private).
-* **License type** (`License type`, select_one, required): Choose the type of license you are applying for (Charter, Public, Private, or Religious).
-* **License status** (`License status`, select_one, required): Indicate the current license status (Pending, Approved, or Denied).
-* **Start date** (`Start date`, date, required/optional): Enter the start date of your license (if applicable).
-* **End date** (`End date`, date, required/optional): Enter the end date of your license (if applicable).
-* **Note** (`Note`, note, required/optional): Add any additional notes or comments about your school.
-* **Category** (`Category`, text, required/optional): Enter the category of your school (if applicable).
-* **Description** (`Description`, text, required/optional): Enter a brief description of your school (if applicable).
-* **Submitted by** (`Submitted by`, text, required/optional): Enter the name of the person who submitted the form.
-* **Submitted date** (`Submitted date`, date, required/optional): Enter the date the form was submitted.
-* **Submitted time** (`Submitted time`, time, required/optional): Enter the time the form was submitted.
-* **Updated by** (`Updated by`, text, required/optional): Enter the name of the person who updated the form.
-* **Updated date** (`Updated date`, date, required/optional): Enter the date the form was updated.
-* **Updated time** (`Updated time`, time, required/optional): Enter the time the form was updated.
-* **Deleted by** (`Deleted by`, text, required/optional): Enter the name of the person who deleted the form.
-* **Deleted date** (`Deleted date`, date, required/optional): Enter the date the form was deleted.
-* **Deleted time** (`Deleted time`, time, required/optional): Enter the time the form was deleted.
+- **Applicant Full Name** (id: 1): Name of the person submitting this application. Required.
+- **Role or Title** (id: 2): Your role at the school, such as Director, Principal, or Administrator. Optional.
+- **Applicant Email** (id: 3): Where the licensing office will send correspondence about this application. Required.
+- **Applicant Phone** (id: 4): A phone number where the licensing office can reach you. Optional.
+- **School Name** (id: 5): The legal name of the school applying for a license. Required.
+- **School Type** (id: 6): Select the type of school. Required.
+- **School Address** (id: 7): Street address where the school is located. Required.
+- **City** (id: 8): City where the school is located. Required.
+- **State or Province** (id: 9): State or province where the school is located. Required.
+- **Zip or Postal Code** (id: 10): ZIP or postal code of the school's location. Optional.
+- **Application Type** (id: 11): Select the type of application you are submitting, such as a new license, renewal, amendment, or provisional license. Required.
+- **Requested Effective Date** (id: 12): When you would like the license to take effect, if applicable. Optional.
+- **School Description** (id: 13): Briefly describe the school, its programs, and the grades or ages it serves. Optional.
+- **Additional Notes** (id: 14): Any other information the licensing office should consider. Optional.
 
 ## Tips
-- Please ensure that all required fields are filled in correctly.
-- Double-check the accuracy of the information provided.
-- If you are unsure about any field, you can consult with the relevant authorities or school administration.
-- Remember to submit the form accurately and honestly.
+- Confirm with your licensing authority which application type fits your situation before submitting, since a renewal uses a different process than a new license.
+- Provide a current email address and check it regularly, since correspondence about the application is sent there.
+- Keep a copy of the completed application and your confirmation for your records.
+- If your school operates at multiple locations, name the specific campus this application covers in the School Description.
+
+## Before publishing
+- License requirements for private schools vary by state or country, so verify that this form matches the actual process and requirements in your jurisdiction before publishing, and do not present it as an official filing.
+- Make clear on the form that submitting it does not grant or guarantee a license; it only collects application information for review.
+- Confirm whether your licensing authority requires supporting documents, such as financial statements, background checks, or facility inspections, and link to that guidance rather than collecting them in this form.
+- Have the form reviewed by the licensing authority or an attorney before going live, since it captures school and applicant information that may be subject to local record-keeping and privacy rules.
+- The form collects personal and school contact details, so make sure the applicable privacy policy is referenced on the form.

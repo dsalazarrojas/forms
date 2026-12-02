@@ -1,25 +1,30 @@
-# survey_communication_form - Help Guide
+# Survey Follow-Up Communication Preference Form — Help Guide
+
 ## Purpose
-This form is designed to collect feedback and communication information from users. It is used to gather data on how to contact the user and their preferred method of communication. This form is only necessary for users who want to provide feedback or report an issue.
+This form captures how — and whether — you want to be contacted after giving feedback through one of our surveys. You choose your preferred channel, the best time to reach you, and what your comments were about, so any follow-up lands with the right team without repeated questions. Selecting "No contact" is a fully supported choice; your feedback still counts.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
 
-1. Select the "communication method" option that best suits your needs.
-2. Enter your email address in the "email address" field if you want to receive email communication.
-3. Enter your contact number if you want to receive a phone call or text message.
-4. Share any additional comments or feedback in the "additional comments" field.
-5. Select the date and time you completed the survey.
-6. If applicable, enter the person you would like to contact.
+1. Give us your name and, depending on your chosen channel, an email or phone number.
+2. Pick your preferred contact method and the time window that suits you.
+3. Tell us what your feedback is about and summarize it in a couple of sentences.
+4. Choose how (or whether) we may share your comments with the team involved.
 
 ## Field-by-Field Explanation
 
-* **Communication Method** (communication_method, select_one, required): Choose your preferred method of communication. This will determine how we contact you.
-	+ Select one of the options: email, phone, or in person.
-* **Email Address** (email_address, email, optional): Enter your email address if you want to receive email communication. 
-* **Contact Number** (contact_number, text, optional): Enter your contact number if you want to receive a phone call or text message.
-* **Additional Comments** (additional_comments, text, optional): Share any additional comments or feedback about your experience. 
-* **Survey Response Time** (survey_response_time, time, optional): Enter the time it took you to complete the survey. 
-* **Date Survey Completed** (date_survey_completed, date, optional): Enter the date and time you completed the survey.
-* **Survey Completed** (survey_completed, text, optional): Enter a brief description of what was surveyed. 
-* **Contact Person** (contact_person, text, optional): If you would like to be contacted, enter the name of the person you would like to contact.
+* **What is your name?** (`full_name`, text): Required. Who we ask for when following up.
+* **What is your email address?** (`email_address`, email): Required only if email is your preferred method.
+* **What is your phone number?** (`contact_number`, text): Required only for calls or text messages.
+* **How would you prefer we contact you, if at all?** (`preferred_method`, select_one): Required. Email, phone call, text message, or no contact.
+* **When are you usually easiest to reach?** (`best_time_to_reach`, select_one): Morning, afternoon, evening, or anytime.
+* **What is your feedback about?** (`feedback_topic`, select_one): Routes your summary to purchase, support, product, website/app, or general teams.
+* **Briefly summarize your feedback or issue** (`feedback_summary`, text): Required. Two or three sentences with any reference numbers.
+* **May we share your comments with the team involved?** (`internal_sharing_consent`, select_one): With your name, anonymized, or not at all.
+* **Anything else we should know before contacting you?** (`additional_notes`, text): Anything that makes follow-up easier.
+
+## Before publishing
+
+- Honor "No contact" selections absolutely — contacting people who opted out destroys trust and may violate consent rules in your jurisdiction.
+- Store these preferences where every outreach team can see them, or people will be re-asked by each department separately.
+- Do not add these contacts to marketing lists: this form covers feedback follow-up only, and marketing needs its own explicit opt-in.
+- Publish a realistic response window (for example "within three business days") next to the submit button, and meet it.

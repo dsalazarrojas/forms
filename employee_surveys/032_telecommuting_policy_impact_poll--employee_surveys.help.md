@@ -1,75 +1,37 @@
-# telecommuting_policy_impact_poll - Help Guide
+# Telecommuting Policy Impact Poll - Help Guide
+
 ## Purpose
-This form is designed to gather information about the impact of telecommuting policies on employees and teams. It's meant to be used by HR departments or managers to assess the effectiveness of their current telecommuting policies and to gather feedback from employees about their experiences with remote work arrangements.
+This poll gathers employee feedback on how the current telecommuting policy affects work-life balance, productivity, job satisfaction, and team communication. Human resources and managers use the results to decide whether the policy should be adjusted for different roles and teams. The form collects a department (optional), telecommuting frequency, preferred arrangement, and ratings of how telecommuting has changed key areas of work.
 
 ## How To Complete This Form
-To complete this form, simply answer the questions by selecting the most relevant options from the provided lists. Please make sure to answer all the questions that apply to you.
+1. Optionally select your department so results can be grouped by team.
+2. Answer how often you currently telecommute and which arrangement you prefer.
+3. Rate your work-life balance, job satisfaction, productivity, and communication under the current policy.
+4. Use the optional multi-select questions to note the tools you use and the challenges you face.
+5. Add any suggestions for the policy in the final text box, then submit.
 
 ## Field-by-Field Explanation
-
-* **Remote Work Location**: Choose where you typically work remotely from the list of options. This will help us understand the different locations where people prefer to work from.
-	+ Options: Home office, Coffee shop, Co-working space, Other (please specify)
-* **Work Hours**: Select the hours you usually work during the day from the list of options. This will help us understand the flexibility in your work schedule.
-	+ Options: 08:00-16:00, 08:00-17:00, 08:00-18:00, 09:00-17:00, 09:00-18:00, Other (please specify)
-* **Communication Channels**: Choose the channels you prefer to communicate with your team or colleagues from the list of options. This will help us understand how you prefer to stay in touch with others.
-	+ Options: Email, Instant Messaging, Phone calls, Video calls, Web chats
-* **Collaboration Tools**: Select the tools you use for collaboration from the list of options. This will help us understand what tools are being used by different teams and departments.
-	+ Options: Slack, Asana, Google Drive, Microsoft Teams, Other (please specify)
-* **Job Type**: Choose the type of job you have from the list of options. This will help us understand the different job types and their corresponding telecommuting policies.
-	+ Options: Full-time, Part-time, Contract
-* **Team Size**: Select the size of your team from the list of options. This will help us understand the dynamics of different team sizes and their needs.
-	+ Options: Small (1-5), Medium (6-10), Large (11-20), Other (please specify)
-* **Telecommuting Frequencies**: Choose how often you telecommute from the list of options. This will help us understand how often employees take advantage of telecommuting options.
-	+ Options: Always, Frequently, Occasionally, Rarely
-* **Work Arrangements**: Select the arrangements you have for work from the list of options. This will help us understand the flexibility in different work arrangements.
-	+ Options: Home office, Co-working space, Coffee shop, Other (please specify)
-* **Communication Preferences**: Choose how you prefer to communicate from the list of options. This will help us understand individual preferences for communication.
-	+ Options: Email, Instant messaging, Phone calls, Video calls, Web chats
-* **Collaboration Preferences**: Select the tools you prefer to use for collaboration from the list of options. This will help us understand the tools being used for collaboration.
-	+ Options: Slack, Asana, Google Drive, Microsoft Teams, Other (please specify)
-* **Work from Home**: Select if you work from home or not. This will help us understand the prevalence of remote work arrangements.
-	+ Options: True, False
-* **Flexible Start Time**: Select if you have flexible start time or not. This will help us understand the flexibility in work schedules.
-	+ Options: True, False
-* **Core Hours**: Select your core hours from the list of options. This will help us understand the core hours of work for different teams and departments.
-	+ Options: 08:00-17:00, 09:00-18:00
-* **Work Life Balance**: Select how you rate your work life balance from the list of options. This will help us understand individual perceptions of work life balance.
-	+ Options: Excellent, Good, Fair, Poor
-* **Job Satisfaction**: Select how you rate your job satisfaction from the list of options. This will help us understand individual perceptions of job satisfaction.
-	+ Options: Excellent, Good, Fair, Poor
-* **Team Satisfaction**: Select how you rate your team satisfaction from the list of options. This will help us understand team dynamics and morale.
-	+ Options: Excellent, Good, Fair, Poor
-* **Productivity**: Select how you rate your productivity from the list of options. This will help us understand individual perceptions of productivity.
-	+ Options: Excellent, Good, Fair, Poor
-* **Work Life Satisfaction**: Select how you rate your work life satisfaction from the list of options. This will help us understand individual perceptions of work life satisfaction.
-	+ Options: Excellent, Good, Fair, Poor
-* **Job Urgency**: Select how urgent you find your job from the list of options. This will help us understand individual perceptions of job urgency.
-	+ Options: High, Low
-* **Work Urgency**: Select how urgent you find your work from the list of options. This will help us understand individual perceptions of work urgency.
-	+ Options: High, Low
-* **Work Stress**: Select how stressed you feel about work from the list of options. This will help us understand individual perceptions of work stress.
-	+ Options: High, Low
-* **Work Environment**: Select the environment you work in from the list of options. This will help us understand individual preferences for work environments.
-	+ Options: Open office space, Home office, Co-working space, Other (please specify)
-* **Work Life Balance Flexibility**: Select how you rate your flexibility in work life balance from the list of options. This will help us understand individual perceptions of work life balance flexibility.
-	+ Options: High, Low
-* **Job Flexibility**: Select how flexible you find your job from the list of options. This will help us understand individual perceptions of job flexibility.
-	+ Options: High, Low
-* **Employee Engagement**: Select how engaged you feel in your job from the list of options. This will help us understand individual feelings of engagement.
-	+ Options: High, Low
-* **Job Satisfaction Impact**: Select the impact of your job on your satisfaction from the list of options. This will help us understand individual perceptions of job satisfaction impact.
-	+ Options: High, Low
-* **Work Life Satisfaction Impact**: Select the impact of your work on your life satisfaction from the list of options. This will help us understand individual perceptions of work life satisfaction impact.
-	+ Options: High, Low
-* **Employee Engagement Impact**: Select the impact of your job on your engagement from the list of options. This will help us understand individual feelings of engagement impact.
-	+ Options: High, Low
-* **Job Satisfaction Impact**: Select the impact of your job on your satisfaction from the list of options. This will help us understand individual perceptions of job satisfaction impact.
-	+ Options: High, Low
-* **Team Satisfaction Impact**: Select the impact of your team on your satisfaction from the list of options. This will help us understand team dynamics and morale.
-	+ Options: High, Low
+* **Department**: Optional. Select your department so results can be grouped by team.
+* **How Often Do You Telecommute?**: Select how often you currently work away from the office, from Never to Always.
+* **Preferred Work Arrangement**: Choose the arrangement that works best for you: Fully Remote, Hybrid, or In Office.
+* **Where Do You Work When Not in the Office?**: Optional. Select all the places you typically work from.
+* **How Flexible Is Your Current Schedule?**: Rate how much control you have over your working hours.
+* **Work-Life Balance**: Rate your current work-life balance as Excellent, Good, Fair, or Poor.
+* **Effect of Telecommuting on Work-Life Balance**: Tell us whether telecommuting has improved, not changed, or worsened your work-life balance.
+* **Effect of Telecommuting on Productivity**: Tell us whether telecommuting has improved, not changed, or worsened how productive you feel.
+* **Job Satisfaction**: Rate your overall satisfaction with your job.
+* **Effect of Telecommuting on Job Satisfaction**: Tell us whether telecommuting has changed your job satisfaction.
+* **Communication With Colleagues**: Rate how effectively you communicate with your team under the current policy.
+* **Tools You Use to Communicate**: Optional. Select the tools you rely on most to stay in touch with your team.
+* **Tools You Use to Collaborate**: Optional. Select the collaboration tools you use most.
+* **Biggest Challenges**: Optional. Select the challenges that affect you most when telecommuting.
+* **Do You Have the Equipment and Support You Need?**: Tell us whether your equipment and technical support meet your needs when telecommuting.
+* **Suggestions for the Telecommuting Policy**: Optional. Share any changes you would like to see in the telecommuting policy.
 
 ## Tips
+* Answer honestly so the results reflect real experience with the policy.
+* Where a rating question feels in between, pick the option that is closest to your experience.
+* If you want to be fully anonymous, leave the Department field blank and avoid details in the suggestions box that would identify you.
 
-- Make sure to answer all the questions that apply to you.
-- If you're unsure about any of the options, please select the one that best fits your situation.
-- You can always contact us if you have any questions or need further clarification about any of the questions.
+## Before Publishing
+Before you publish this poll, tell employees whether their responses are anonymous or confidential and how the results will be used, since this affects what people are willing to share. Make clear that this is a policy feedback poll, not a performance review, and that the answers will not be used to evaluate individual employees. Decide who will see the raw responses versus the aggregated results, and keep the raw data only for as long as the policy review needs it. Avoid wording that implies the company is required to adopt specific telecommuting arrangements; the poll informs, but does not by itself change, the policy.

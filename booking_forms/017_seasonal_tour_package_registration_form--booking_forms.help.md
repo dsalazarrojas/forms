@@ -1,29 +1,27 @@
 # Seasonal Tour Package Registration Form - Help Guide
 ## Purpose
-This form is used to register for a seasonal tour package. The form collects information for the package, traveler, payment, and other relevant details.
+This form registers travelers for a seasonal guided tour package — such as spring highlights, summer adventure, autumn colors, or winter escapes. It is used by guests to provide party details, travel dates, package and lodging preferences, and emergency contact information so the operator can confirm availability and prepare logistics. Each submission registers one party for one departure.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the package details in the first section.
-2. Provide traveler information in the second section.
-3. Select the package options for the tour.
-4. Enter payment details and package price.
-5. If applicable, enter package discount and discount type.
-6. Select the package status.
-7. Add any additional notes or comments.
-8. Enter contact information (email and phone number).
+Enter the lead traveler name, email, and phone, add the number of travelers and your preferred departure date, then choose the tour package and accommodation preference. List any dietary or accessibility needs, add an emergency contact, confirm the terms acknowledgment, and include any remaining notes before submitting.
 
 ## Field-by-Field Explanation
-* **Package Details**: Enter a brief description of the seasonal tour package.
-* **Traveler Information**: Provide your name and any other relevant information about yourself as a traveler.
-* **Package Options**: Select the options you want to book for the tour (e.g. Tour A, Tour B, Tour C).
-* **Payment Details**: Enter your payment method and any additional payment information.
-* **Package Price**: Enter the price of the package you want to book.
-* **Package Discount**: Enter any applicable discount for the package.
-* **Package Discount Type**: Select the type of discount you want to apply (e.g. percentage, fixed amount).
-* **Package Status**: Select the status of the package (e.g. available, sold out, reserved).
-* **Assigned Tool**: Enter any specific tool or equipment assigned to the package.
-* **Notes**: Add any additional notes or comments about the package.
-* **Email**: Enter your email address.
-* **Phone**: Enter your phone number.
+- **Full Name** (required): Lead traveler for correspondence and check-in.
+- **Email Address** (required): For confirmation and itinerary updates.
+- **Phone Number** (required): For last-minute scheduling changes.
+- **Number of Travelers** (required): Total participants for capacity and rooming.
+- **Preferred Travel Dates** (required): First-choice departure date — availability is confirmed after submission.
+- **Tour Package** (required): Seasonal package you want to join.
+- **Accommodation Preference** (required): Lodging type — subject to availability for that departure.
+- **Dietary or Accessibility Needs** (optional): Needs the operator should plan for, e.g., vegetarian, wheelchair access.
+- **Emergency Contact** (required): Reachable contact during the tour.
+- **Terms Acknowledgment** (required): Confirms you have read tour terms, cancellation, and refund policy.
+- **Additional Notes** (optional): Extra context — e.g., traveling with a related party, celebration.
+
+## Tips
+- Book early for peak seasonal departures; dates are confirmed only after staff reply.
+- Double-check passport or age requirements linked from the tour description before registering.
+- Contact the operator directly if you need to change party size after submitting.
+
+## Before publishing
+This registration is a request subject to availability, minimum group size, and weather or supplier conditions — it does not guarantee a departure until confirmed and, where applicable, paid. Replace the sample packages and lodging options with your actual seasonal catalog and link the real terms, cancellation, and refund policy before publishing. Do not collect payment card details on this form — use a secure payment step after confirmation. Dietary and emergency-contact information is sensitive — limit access to trip staff, state retention limits, and do not use it beyond safety and logistics for this tour.

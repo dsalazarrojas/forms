@@ -1,32 +1,22 @@
-# Halloween Cookie Decorating Kit Order Form - Help Guide
+# Halloween Cookie Decorating Kit Order Form
+
 ## Purpose
-The purpose of this form is to collect information about your Halloween cookie decorating kit order.
+This form collects orders for Halloween cookie decorating kits sold by a bakery or seasonal shop. It is used by customers placing an order and by staff fulfilling it, capturing kit options, quantity, and contact details. The responses create a clear order record that can be used to prepare, price, and ship or hold the kit for pickup.
 
 ## How to Complete This Form
-To complete this form, follow these steps:
-
-1. Select your holiday theme preference.
-2. Choose the type of cookies you want to order.
-3. Indicate the quantity of cookies you want to order.
-4. Select your color scheme preference.
-5. Choose your decoration type.
-6. Indicate whether you want to ship your order.
-7. Provide any special instructions for your order.
-8. Enter your contact name.
+1. Choose your holiday theme, cookie type, color scheme, and decoration type from the provided options.
+2. Enter the quantity of kits you want and select your preferred fulfillment method.
+3. Add any special instructions, such as allergy notes, gift messages, or delivery requests, then enter your contact name and submit.
 
 ## Field-by-Field Explanation
+* **Holiday Theme** (`holiday_theme`, select_one): Choose the Halloween theme for your kit, such as Classic Halloween or Spooky Cute.
+* **Cookie Type** (`cookie_type`, select_one): Select the cookie base included in the kit.
+* **Quantity** (`quantity`, number): Enter how many kits you want to order.
+* **Color Scheme** (`color_scheme`, select_one): Pick the icing color palette for your kit.
+* **Decoration Type** (`decoration_type`, select_one): Choose the decoration style included, such as sprinkles or royal icing.
+* **Shipping** (`shipping`, select_one): Select pickup or a shipping method.
+* **Special Instructions** (`special_instructions`, note): Add allergy information, custom requests, or delivery notes.
+* **Contact Name** (`contact_name`, text): Enter the name staff should use to confirm your order.
 
-* **Holiday Theme** (`holiday_theme`, select_one, required/optional): Select "Yes" if you want a holiday theme included with your cookie decorating kit.
-* **Cookie Type** (`cookie_type`, select_one, required/optional): Select "Yes" if you want a specific type of cookie, such as a certain flavor or shape, included with your kit.
-* **Quantity** (`quantity`, number, required/optional): Enter the number of kits you want to order.
-* **Color Scheme** (`color_scheme`, select_one, required/optional): Select "Yes" if you want a specific color scheme for your kit.
-* **Decoration Type** (`decoration_type`, select_one, required/optional): Select "Yes" if you want a specific decoration type, such as a certain design or style, included with your kit.
-* **Shipping** (`shipping`, select_one, required/optional): Select "Yes" if you want to ship your kit.
-* **Special Instructions** (`special_instructions`, note, required/optional): Enter any special instructions or requests you have for your order.
-* **Contact Name** (`contact_name`, text, required/optional): Enter your name and contact information so we can get in touch with you about your order.
-
-Tips:
-
-* Make sure to select at least one holiday theme and one color scheme to make your order more interesting.
-* If you have specific decoration or cookie type requests, be sure to select those as well.
-* If you have any special instructions, such as a gift message or special delivery request, be sure to include those in the special instructions field.
+## Before Publishing
+This is an order form, not a payment or contract. Confirm pricing, kit contents, lead times, and pickup/shipping coverage before publishing, and add your cancellation and allergy-disclosure policy to the listing where the form is embedded. If you collect phone or email for order updates, include a brief privacy note about how you will use that contact information and do not imply FDA or food-safety certification through the form itself.

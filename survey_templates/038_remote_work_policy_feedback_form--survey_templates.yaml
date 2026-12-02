@@ -1,200 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: remote_work_policy_feedback_form
+    title: Remote Work Policy Feedback Form
     pages:
     - id: 1
-      name: remote_work_title
-      label: Remote Work Title
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name as the person providing feedback.
       type: text
       options: []
       required: true
     - id: 2
-      name: manager_name
-      label: manager_name
-      hint: null
-      type: text
+      name: employee_email
+      label: Employee Email
+      hint: Enter your work email address so the team can follow up on your feedback.
+      type: email
       options: []
       required: true
     - id: 3
-      name: manager_email
-      label: manager_email
-      hint: null
-      type: email
+      name: employee_department
+      label: Department
+      hint: Enter your department or team, if you are comfortable sharing it.
+      type: text
       options: []
       required: false
     - id: 4
-      name: employee_department
-      label: employee_department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: feedback_date
-      label: feedback_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: feedback_time
-      label: feedback_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: feedback_hours
-      label: feedback_hours
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: feedback_location
-      label: feedback_location
-      hint: null
+      name: manager_name
+      label: Manager Name
+      hint: Enter the name of your manager, who will receive a copy of this feedback.
       type: text
       options: []
       required: true
+    - id: 5
+      name: manager_email
+      label: Manager Email
+      hint: Enter your manager's email address so they can receive the feedback.
+      type: email
+      options: []
+      required: false
+    - id: 6
+      name: remote_work_title
+      label: Feedback Title
+      hint: Enter a short title that summarizes your feedback about the remote work policy.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: feedback_date
+      label: Feedback Date
+      hint: Select the date you are providing this feedback.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: feedback_location
+      label: Work Location
+      hint: Enter where you are working from, for example your home office or the company site.
+      type: text
+      options: []
+      required: false
     - id: 9
       name: feedback_comment
-      label: feedback_comment
-      hint: null
-      type: note
+      label: Your Feedback
+      hint: Describe your experiences and concerns about the remote work policy in detail.
+      type: text
       options: []
       required: true
     - id: 10
       name: feedback_satisfaction
-      label: feedback_satisfaction
-      hint: null
+      label: Satisfaction with the Remote Work Policy
+      hint: Select how satisfied you are with the current remote work policy.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
     - id: 11
       name: feedback_important_issues
-      label: feedback_important_issues
-      hint: null
+      label: Important Issues
+      hint: Select any issues that are most important to you about working remotely.
       type: select_multiple
       options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
+      - Work-life balance
+      - Communication and collaboration
+      - Technology and equipment
+      - Workload and expectations
+      - Career development
+      - Management support
       required: false
     - id: 12
-      name: feedback_comments
-      label: feedback_comments
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: employee_name
-      label: employee_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: employee_email
-      label: employee_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 15
-      name: employee_department
-      label: employee_department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: submission_date
-      label: submission_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: submission_time
-      label: submission_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: submission_hours
-      label: submission_hours
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: submission_location
-      label: submission_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submission_comment
-      label: submission_comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
       name: feedback_important_issues_comments
-      label: feedback_important_issues_comments
-      hint: null
+      label: Comments on Important Issues
+      hint: Add more detail about the issues you selected above.
       type: text
       options: []
       required: false
-    - id: 22
-      name: submission_important_issues
-      label: submission_important_issues
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 23
-      name: submission_important_issues_comments
-      label: submission_important_issues_comments
-      hint: null
+    - id: 13
+      name: feedback_comments
+      label: Additional Comments
+      hint: Add any other comments, concerns, or suggestions about the remote work policy.
       type: text
-      options: []
-      required: false
-    - id: 24
-      name: submission_satisfaction
-      label: submission_satisfaction
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 25
-      name: submission_comments
-      label: submission_comments
-      hint: null
-      type: note
       options: []
       required: false

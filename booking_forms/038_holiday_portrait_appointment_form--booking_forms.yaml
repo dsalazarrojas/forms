@@ -1,5 +1,5 @@
 # AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
+# Not affiliated with, endorsed by, derived from any form platform
 # This form was created by AI using only public survey topic metadata
 # (title + industry/category) as inspiration. It is an original adaptation
 # and does not copy, extract, or use proprietary content from Jotform,
@@ -15,64 +15,90 @@ inputSchema:
     title: Holiday Portrait Appointment Form
     pages:
     - id: 1
-      name: holiday_portrait_appointment_form
-      label: holiday_portrait_appointment
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Your full name, so the studio can confirm the appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: holiday_portrait_appointment
-      label: select_date
-      hint: null
-      type: select_multiple
-      options:
-      - '2022-11-01'
-      - '2022-11-02'
-      - '2022-11-03'
-      required: false
+      name: customer_email
+      label: Email Address
+      hint: Used to send the appointment confirmation.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: holiday_portrait_appointment
-      label: select_time
-      hint: null
-      type: select_multiple
-      options:
-      - 08:00
-      - 09:00
-      - '600'
+      name: customer_phone
+      label: Phone Number
+      hint: A number the studio can reach you at if scheduling needs to change.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: holiday_portrait_appointment
-      label: select_session_type
-      hint: null
-      type: select_one
-      options:
-      - family
-      - couple
-      - individual
-      - group
-      required: false
+      name: preferred_date
+      label: Preferred Date
+      hint: Pick a date for your portrait session.
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: holiday_portrait_session_details
-      label: holiday_portrait_session_details
-      hint: null
-      type: text
+      name: preferred_time
+      label: Preferred Time
+      hint: Pick the time of day that works best for your session.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 6
-      name: holiday_portrait_session_details
-      label: holiday_portrait_session_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: holiday_portrait_appointment
-      label: select_photo_package
-      hint: null
+      name: session_type
+      label: Session Type
+      hint: Select the kind of portrait session you are booking.
       type: select_one
       options:
-      - '30'
-      - '45'
-      - '60'
+      - Family
+      - Couple
+      - Individual
+      - Group
+      required: true
+    - id: 7
+      name: session_duration
+      label: Session Duration
+      hint: Select how long you would like the session to run.
+      type: select_one
+      options:
+      - 30 minutes
+      - 45 minutes
+      - 60 minutes
+      required: true
+    - id: 8
+      name: number_of_people
+      label: Number of People
+      hint: How many people will be in the portraits.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: session_details
+      label: Session Details
+      hint: Anything the photographer should know, such as location, props, or outfit plans.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: photo_package
+      label: Photo Package
+      hint: Select the package you are interested in, if you have decided.
+      type: select_one
+      options:
+      - Digital only
+      - Digital plus prints
+      - Custom package
+      - Not sure yet
+      required: false
+    - id: 11
+      name: additional_requests
+      label: Additional Requests
+      hint: Any other requests, such as specific poses, backdrops, or timing needs.
+      type: text
+      options: []
       required: false

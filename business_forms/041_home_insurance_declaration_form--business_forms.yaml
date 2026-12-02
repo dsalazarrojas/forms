@@ -1,53 +1,53 @@
 inputSchema:
   type: object
   properties:
-    title: home_insurance_declaration_form
+    title: Home Insurance Declaration Form
     pages:
     - id: 1
-      name: policyholder
-      label: Policyholder Information
-      hint: null
+      name: policyholder_name
+      label: Policyholder Name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: address
-      label: Address
-      hint: null
-      type: text
+      name: policyholder_email
+      label: Email Address
+      hint: Enter your email for policy communications.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: policyholder_address_line_1
-      label: Address Line 1
-      hint: null
+      name: policyholder_phone
+      label: Phone Number
+      hint: Enter your daytime phone number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: policyholder_address_line_2
-      label: Address Line 2
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Enter the street address of the insured property.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: city
       label: City
-      hint: null
+      hint: Enter the city where the property is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: state
       label: State
-      hint: null
+      hint: Select the state of the insured property.
       type: select_one
       options:
       - AL
       - AK
-      - AR
       - AZ
+      - AR
       - CA
       - CO
       - CT
@@ -55,29 +55,29 @@ inputSchema:
       - FL
       - GA
       - HI
-      - IA
       - ID
       - IL
       - IN
+      - IA
       - KS
       - KY
       - LA
-      - MA
-      - MD
       - ME
+      - MD
+      - MA
       - MI
       - MN
-      - MO
       - MS
+      - MO
       - MT
-      - NC
-      - ND
       - NE
+      - NV
       - NH
       - NJ
       - NM
-      - NV
       - NY
+      - NC
+      - ND
       - OH
       - OK
       - OR
@@ -88,167 +88,84 @@ inputSchema:
       - TN
       - TX
       - UT
-      - VA
       - VT
+      - VA
       - WA
-      - WI
       - WV
+      - WI
       - WY
-      required: false
+      required: true
     - id: 7
-      name: zip
-      label: Zip
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: policyholder_phone
-      label: Policyholder Phone
-      hint: null
+      name: zip_code
+      label: ZIP Code
+      hint: Enter the 5-digit ZIP code.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: property_type
+      label: Property Type
+      hint: Select the type of dwelling being insured.
+      type: select_one
+      options:
+      - Single Family Home
+      - Condo
+      - Townhouse
+      - Multi-Family
+      - Mobile Home
+      required: true
     - id: 9
-      name: policyholder_email
-      label: Policyholder Email
-      hint: null
-      type: email
+      name: year_built
+      label: Year Built
+      hint: Enter the year the structure was built.
+      type: text
       options: []
       required: false
     - id: 10
-      name: vehicle_make
-      label: Vehicle Make
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: vehicle_year
-      label: Year
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: vehicle_type
-      label: Vehicle Type
-      hint: null
+      name: coverage_type
+      label: Coverage Type Requested
+      hint: Select the coverage you are declaring or requesting.
       type: select_one
       options:
-      - Car
-      - SUV
-      - Truck
-      - Motorcycle
-      - RV
+      - Dwelling Only
+      - Dwelling and Contents
+      - Dwelling, Contents and Liability
+      - Renters Contents Only
+      required: true
+    - id: 11
+      name: occupancy_status
+      label: Occupancy Status
+      hint: Indicate how the property is occupied.
+      type: select_one
+      options:
+      - Owner Occupied
+      - Tenant Occupied
+      - Vacant
+      - Seasonal Use
+      required: true
+    - id: 12
+      name: prior_claims
+      label: Prior Claims in Last 5 Years
+      hint: Indicate prior home insurance claims.
+      type: select_one
+      options:
+      - None
+      - One Claim
+      - Two or More Claims
       required: false
     - id: 13
-      name: vehicle_value
-      label: Vehicle Value
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: declaration_confirmation
+      label: Declaration Confirmation
+      hint: Confirm the information is true and complete.
+      type: select_one
+      options:
+      - I Confirm All Information Is True and Complete
+      - I Need to Review Before Confirming
+      required: true
     - id: 14
-      name: vehicle_year_made
-      label: Year Made
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: vehicle_registration_number
-      label: Vehicle Registration Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: vehicle_insurance_provider
-      label: Vehicle Insurance Provider
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: policyholder_dob
-      label: Policyholder Date of Birth
-      hint: null
+      name: signature_date
+      label: Declaration Date
+      hint: Select the date you are signing this declaration.
       type: date
       options: []
-      required: false
-    - id: 18
-      name: policyholder_gender
-      label: Policyholder Gender
-      hint: null
-      type: select_one
-      options:
-      - Male
-      - Female
-      - Other
-      required: false
-    - id: 19
-      name: policyholder_marital_status
-      label: Marital Status
-      hint: null
-      type: select_multiple
-      options:
-      - Single
-      - Married
-      - Divorced
-      - Separated
-      required: false
-    - id: 20
-      name: policyholder_anniversary_date
-      label: Policyholder Anniversary Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: policyholder_anniversary_month
-      label: Anniversary Month
-      hint: null
-      type: select_one
-      options:
-      - January
-      - February
-      - March
-      - April
-      - May
-      - June
-      - July
-      - August
-      - September
-      - October
-      - November
-      - December
-      required: false
-    - id: 22
-      name: policyholder_anniversary_year
-      label: Anniversary Year
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: policyholder_anniversary_date_of_marriage
-      label: Date of Marriage
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: policyholder_anniversary_place_of_marriage
-      label: Place of Marriage
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: policyholder_anniversary_number_of_children
-      label: Number of Children
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

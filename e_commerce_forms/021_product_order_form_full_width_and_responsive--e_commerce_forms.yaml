@@ -1,26 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: product_order_form_full_width_and_responsive
+    title: Product Order Form
     pages:
     - id: 1
-      name: product_order_form_full_width_and_responsive_page_1
-      label: product_order_form_full_width_and_responsive_page_1_label
-      hint: null
+      name: form_full_name
+      label: Full Name
+      hint: Enter the name of the person placing the order.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: form_email
+      label: Email Address
+      hint: We will send the order confirmation and tracking information to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: form_phone
+      label: Phone Number
+      hint: Optional phone number in case we need to contact you about your delivery.
       type: text
       options: []
       required: false
-    - id: 2
-      name: product_order_form_full_width_and_responsive_page_2
-      label: product_order_form_full_width_and_responsive_page_2_label
-      hint: null
-      type: number
+    - id: 4
+      name: form_shipping_address
+      label: Shipping Address
+      hint: Enter your street address where the order should be delivered.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: form_city
+      label: City
+      hint: Enter the city for the shipping address.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: form_state
+      label: State or Province
+      hint: Enter your state or province, if your country uses one.
+      type: text
       options: []
       required: false
-    - id: 3
-      name: product_order_form_full_width_and_responsive_page_3
-      label: product_order_form_full_width_and_responsive_page_3_label
-      hint: null
-      type: number
+    - id: 7
+      name: form_zip
+      label: Postal or ZIP Code
+      hint: Enter the postal or ZIP code for the shipping address.
+      type: text
       options: []
       required: false
+    - id: 8
+      name: form_country
+      label: Country
+      hint: Select the country the order will be shipped to.
+      type: select_one
+      options:
+      - United States
+      - Canada
+      - United Kingdom
+      - Australia
+      - Other
+      required: true
+    - id: 9
+      name: form_product_name
+      label: Product Name
+      hint: Enter the name of the product you are ordering, for example "Cotton T-Shirt".
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: form_product_sku
+      label: Product SKU or Code
+      hint: If the product has an SKU or item code, enter it here to avoid mix-ups.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: form_product_variant
+      label: Product Variant
+      hint: Add the size, color, or other variant you want, if the product comes in options.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: form_quantity
+      label: Quantity
+      hint: Enter how many units you want to order.
+      type: number
+      options: []
+      required: true
+    - id: 13
+      name: form_shipping_method
+      label: Shipping Method
+      hint: Choose how you want the order shipped. Faster options may cost more.
+      type: select_one
+      options:
+      - Standard
+      - Express
+      - Next Day
+      required: false
+    - id: 14
+      name: form_delivery_date
+      label: Preferred Delivery Date
+      hint: Optional date you would prefer the order to arrive. Availability depends on the shipping method.
+      type: date
+      options: []
+      required: false
+    - id: 15
+      name: form_payment_method
+      label: Payment Method
+      hint: Tell us how you plan to pay. Payment is completed separately and securely.
+      type: select_one
+      options:
+      - Credit Card
+      - PayPal
+      - Bank Transfer
+      - Cash on Delivery
+      required: true
+    - id: 16
+      name: form_notes
+      label: Order Notes
+      hint: Add delivery instructions or anything else we should know about your order.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: form_agree_terms
+      label: I Agree to the Terms and Conditions
+      hint: Orders require agreement to our published terms, including the returns policy.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

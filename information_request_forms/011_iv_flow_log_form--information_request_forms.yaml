@@ -1,95 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: ประก IV Flow Log Form
+    title: IV Flow Log Form
     pages:
     - id: 1
-      name: patient_id
-      label: Patient ID
-      hint: null
-      type: number
+      name: form_intro
+      label: IV Flow Log
+      hint: Completed by nursing or clinical staff to document an IV fluid administration. Record the patient, the fluid ordered, the prescribed rate, and the actual volume infused.
+      type: note
       options: []
       required: false
     - id: 2
       name: patient_name
-      label: patient_name
-      hint: null
+      label: Patient name
+      hint: The patient's full name, for example Ana G. Torres.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: patient_id
+      label: Patient identifier
+      hint: The patient's medical record or hospital number used in your system.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: iv_date
-      label: IV Date
-      hint: null
+      label: Administration date
+      hint: The date the IV fluid was administered, in YYYY-MM-DD format.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: nurse_id
-      label: nurse_id
-      hint: null
-      type: select_one
-      options:
-      - '12345'
-      - '67890'
-      - '11111'
-      required: false
+      required: true
     - id: 5
-      name: iv_fluid
-      label: IV Fluid
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: rate
-      label: rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: volume
-      label: Volume
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
       name: start_time
-      label: Start Time
-      hint: null
+      label: Start time
+      hint: The time the infusion started, in HH:MM format.
+      type: time
+      options: []
+      required: true
+    - id: 6
+      name: end_time
+      label: End time
+      hint: The time the infusion ended or was stopped, in HH:MM format. Leave blank if still in progress.
       type: time
       options: []
       required: false
+    - id: 7
+      name: nurse_name
+      label: Nurse name
+      hint: The nurse who set up and monitored the infusion.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: iv_fluid
+      label: IV fluid type
+      hint: The type and composition of the fluid, for example Normal Saline 0.9% or Lactated Ringer's.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: total
-      label: Total
-      hint: null
+      name: prescribed_rate
+      label: Prescribed rate
+      hint: The ordered infusion rate in mL per hour, for example 100.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: prescribed_volume
+      label: Prescribed volume
+      hint: The total volume ordered in mL, for example 1000.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 11
-      name: status
-      label: Status
-      hint: null
+      name: volume_infused
+      label: Volume infused
+      hint: The actual volume infused so far or at completion, in mL.
+      type: number
+      options: []
+      required: true
+    - id: 12
+      name: infusion_status
+      label: Infusion status
+      hint: The current status of this infusion.
       type: select_one
       options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
-    - id: 12
+      - Ongoing
+      - Completed
+      - Interrupted
+      - Stopped
+      required: true
+    - id: 13
       name: comments
       label: Comments
-      hint: null
+      hint: Any observations relevant to the infusion, such as patient response or site issues.
       type: text
       options: []
       required: false

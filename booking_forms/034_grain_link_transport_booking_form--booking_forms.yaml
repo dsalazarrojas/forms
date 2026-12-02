@@ -15,51 +15,115 @@ inputSchema:
     title: Grain Link Transport Booking Form
     pages:
     - id: 1
-      name: grain_link_transport_booking_form_first_page
-      label: booking_form
-      hint: null
+      name: company_name
+      label: Company name
+      hint: The company requesting the grain transport.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: grain_link_transport_booking_form_second_page
-      label: contact_details
-      hint: null
+      name: contact_name
+      label: Contact person
+      hint: The person we should contact about this booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: grain_link_transport_booking_form_third_page
-      label: transport_details
-      hint: null
-      type: text
+      name: contact_email
+      label: Email address
+      hint: We will send the booking confirmation here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: grain_link_transport_booking_form_fourth_page
-      label: booking_details
-      hint: null
+      name: contact_phone
+      label: Phone number
+      hint: A number where we can reach you on the day of pickup.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: grain_link_transport_booking_form_fifth_page
-      label: payment_details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: grain_type
+      label: Grain type
+      hint: Select the type of grain to be transported.
+      type: select_one
+      options:
+      - Wheat
+      - Corn (maize)
+      - Soybeans
+      - Barley
+      - Oats
+      - Sunflower seed
+      - Canola
+      - Other
+      required: true
     - id: 6
-      name: grain_link_transport_booking_form_sixth_page
-      label: booking_confirmation
-      hint: null
+      name: quantity_tons
+      label: Estimated quantity (tons)
+      hint: How much grain needs to be moved.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: pickup_location
+      label: Pickup location
+      hint: Farm, elevator, or facility address where the grain is loaded.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: delivery_location
+      label: Delivery location
+      hint: Destination address or port/elevator where the grain is unloaded.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: pickup_date
+      label: Preferred pickup date
+      hint: The date you want the load picked up.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: preferred_time
+      label: Preferred pickup time
+      hint: Optional — time of day you prefer.
+      type: time
+      options: []
+      required: false
+    - id: 11
+      name: truck_requirements
+      label: Truck or trailer requirements
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Standard hopper trailer
+      - Tarped trailer
+      - End-dump trailer
+      - Live-floor trailer
+      - Weather protection (tarp)
+      - Temperature-controlled
+      - Other
+      required: false
+    - id: 12
+      name: moisture_content
+      label: Moisture content (optional)
+      hint: If known, the grain's moisture percentage for handling planning.
+      type: number
+      options: []
+      required: false
+    - id: 13
+      name: special_handling
+      label: Special handling instructions
+      hint: Anything the driver needs to know, such as access restrictions or loading equipment.
       type: text
       options: []
       required: false
-    - id: 7
-      name: grain_link_transport_booking_form_seventh_page
-      label: review
-      hint: null
+    - id: 14
+      name: notes
+      label: Additional notes
+      hint: Any other details for the transport team.
       type: text
       options: []
       required: false

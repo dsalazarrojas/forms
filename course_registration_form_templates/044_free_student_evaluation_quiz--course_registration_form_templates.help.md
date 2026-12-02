@@ -1,38 +1,27 @@
-# free_student_evaluation_quiz - Help Guide
+# Free Student Skills Evaluation Quiz - Help Guide
+
 ## Purpose
-The free_student_evaluation_quiz form is a tool for students to provide their evaluation and feedback on their performance in a quiz.
+This free evaluation gives parents a quick, no-pressure read on where a student stands in math, reading, and writing. A parent or guardian answers a few background questions while the student works through five short sample questions, which takes about ten minutes in total. A tutor reviews the answers, emails a summary of strengths and gaps within two business days, and suggests next steps only if you want them - nothing is graded on record.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter your name in the "Student Name" field.
-2. Enter your instructor's name in the "Instructor Name" field.
-3. Select the course you are evaluating by entering the "Course ID" number.
-4. Choose the date and time of the quiz from the "Quiz Date Time" field.
-5. Select the score you received in the "Score" field.
-6. Optionally, provide any additional notes in the "Notes" field.
-7. Enter your email address in the "Email" field (if you want to receive feedback).
-8. Enter your phone number in the "Phone" field (if you want to receive feedback).
-9. If applicable, select the tools used during the quiz from the "Assigned Tool" field and the "Selected Tool" field.
+1. Enter the **student's name** and their **grade band** for this year.
+2. Fill in the **parent or guardian name** and the **email address** where results should go.
+3. Select which **subjects you want evaluated** - math, reading, writing, or all three.
+4. Have the student answer each selected subject's question on their own, with no help; "Not sure yet" is always an acceptable answer.
+5. Estimate weekly **homework hours** and describe what you would like your student to **improve**.
+6. Submit and watch for the results email within two business days.
 
 ## Field-by-Field Explanation
+* **Student's Name / Grade Level**: Identifies the student and tells tutors which level to expect.
+* **Parent or Guardian Name / Email for Results**: Who receives the summary and follow-up call.
+* **Subjects You Want Evaluated**: Determines which questions to answer.
+* **Math Questions 1-3**: Sample problems at increasing difficulty; answer without a calculator.
+* **Reading Question**: Vocabulary check - pick the antonym of "ancient".
+* **Writing Question**: Punctuation check - find the correctly punctuated sentence.
+* **"Not sure yet"**: A valid answer everywhere; guessing defeats the purpose of the evaluation.
+* **Homework Hours**: Context for how much support the current workload needs.
+* **What Would You Like Your Student to Improve?**: Guides the tutor's recommendations.
+* **What Happens Next**: Explains the review process - read it so you know when to expect contact.
 
-* **Student Name** (`student_name`, text, required): Enter your name as you would like it to be displayed in the evaluation.
-* **Instructor Name** (`instructor_name`, text, required): Enter the name of your instructor.
-* **Course ID** (`course_id`, number, required): Enter the unique ID of your course.
-* **Quiz Date Time** (`quiz_datetime`, date, required): Choose the date and time of the quiz.
-* **Quiz Date** (`quiz_date`, date, required): Choose the date of the quiz.
-* **Quiz Time** (`quiz_time`, time, required): Choose the time of the quiz.
-* **Score** (`score`, number, required): Enter your score for the quiz.
-* **Notes** (`notes`, note, optional): Provide any additional comments or feedback you may have about the quiz.
-* **Email** (`email`, email, optional): Enter your email address if you want to receive feedback from your instructor.
-* **Phone** (`phone`, text, optional): Enter your phone number if you want to receive feedback from your instructor.
-* **Student Email** (`student_email`, email, optional): Enter the email address of your student (if different from yours).
-* **Instructor Email** (`instructor_email`, email, optional): Enter the email address of your instructor (if different from yours).
-* **Assigned Tool** (`assigned_tool`, select_one, optional): Select the tool that was assigned to you for the quiz.
-* **Selected Tool** (`selected_tool`, select_multiple, optional): Select the tools you used during the quiz.
-
-## Tips
-* Make sure to fill out all required fields to ensure that your evaluation is complete and accurate.
-* Double-check your information before submitting the form to avoid errors.
-* If you have any feedback or comments, use the "Notes" field to provide them.
-* If you have any questions or concerns, contact your instructor for assistance.
+## Before publishing
+Before offering this quiz publicly, replace the sample questions with a question bank matched to each grade band - three fixed questions cannot place every student from kindergarten to high school, so consider branching forms per band or rotating questions by term. State plainly that the evaluation is genuinely free and describe exactly what families receive, since vague free-offer language erodes trust fast. Explain who sees the answers (tutors and office staff only) and how long you keep them, especially because responses touch on a minor's educational information. Be careful not to present results as a formal diagnostic assessment of learning disabilities or similar - this is a tutoring placement tool, and anything beyond that belongs with qualified professionals.

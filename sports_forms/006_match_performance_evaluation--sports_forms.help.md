@@ -1,54 +1,56 @@
-# match_performance_evaluation - Help Guide
+# Match Performance Evaluation — Help Guide
+
 ## Purpose
-The purpose of this form is to evaluate the performance of a sports match, providing a structured and comprehensive way to collect data on various aspects of the match.
+
+This form is used by coaches and evaluators to assess a player's and team's performance after a sports match. It records the match information — date, location, weather, duration, and outcome — along with the player's position, score, and rating. The evaluation notes, coach comments, and recommended actions capture what went well and what to work on before the next match.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the match ID to identify the match being evaluated.
-2. Select the player ID of the player being evaluated.
-3. Enter the match details, including the match outcome (e.g., Team Won, Team Lost, Draw).
-4. Enter the match outcome (a numerical value).
-5. Enter the player's score.
-6. Enter any match notes or observations.
-7. Evaluate the team's performance by selecting the relevant options.
-8. Evaluate the player's position on the field.
-9. Enter the player's performance notes.
-10. Enter any evaluation notes or comments.
-11. Enter any recommended actions.
-12. Enter any coach comments or feedback.
-13. Enter any team comments or feedback.
-14. Enter the team's rating.
-15. Enter the match date and time.
-16. Enter the match duration.
-17. Enter the match location.
-18. Select the weather conditions during the match.
-19. Enter any match notes or observations.
-20. Enter the team name.
-21. Enter the player name.
+1. Enter the **Match ID**, **Team Name**, and **Match Date** to identify the match.
+2. Add the **Match Time**, **Location**, **Weather**, **Duration**, and **Match Details** as available.
+3. Select the **Match Outcome** (Team Won, Team Lost, or Draw) and record the **Team Score**.
+4. Enter the **Player Name**, **Player Position**, and **Player Score** for the player being evaluated.
+5. Add notes on **Player Performance** and **Team Performance**.
+6. Rate the team overall in **Team Rating (1-5)**.
+7. Add **Match Notes**, **Evaluation Notes**, and **Recommended Actions**.
+8. Include any **Coach Comments** or **Team Comments**.
 
 ## Field-by-Field Explanation
 
-* **Match ID** (`match_id`, text, required/optional): Enter the unique ID of the match being evaluated.
-* **Player ID** (`player_id`, text, required/optional): Select the ID of the player being evaluated.
-* **Match Details** (`match_details`, text, required/optional): Enter a brief description of the match.
-* **Match Outcome** (`match_performance`, select_multiple, required/optional): Select the outcome of the match (e.g., Team Won, Team Lost, Draw).
-* **Match Outcome** (`match_outcome`, number, required/optional): Enter a numerical value representing the match outcome.
-* **Player Score** (`player_score`, number, required/optional): Enter the player's score.
-* **Match Notes** (`match_notes`, note, required/optional): Enter any notes or observations about the match.
-* **Team Performance** (`team_performance`, text, required/optional): Evaluate the team's performance by selecting relevant options.
-* **Player Position** (`player_position`, select_one, required/optional): Select the player's position on the field.
-* **Player Performance** (`player_performance`, text, required/optional): Enter any notes or observations about the player's performance.
-* **Evaluation Notes** (`evaluation_notes`, text, required/optional): Enter any evaluation notes or comments.
-* **Recommended Actions** (`recommended_actions`, text, required/optional): Enter any recommended actions or changes.
-* **Coach Comments** (`coach_comments`, text, required/optional): Enter any coach comments or feedback.
-* **Team Comments** (`team_comments`, text, required/optional): Enter any team comments or feedback.
-* **Team Rating** (`team_rating`, text, required/optional): Enter the team's rating.
-* **Match Date** (`match_date`, date, required/optional): Enter the date of the match.
-* **Match Time** (`match_time`, time, required/optional): Enter the time of the match.
-* **Match Duration** (`match_duration`, text, required/optional): Enter the duration of the match.
-* **Match Location** (`match_location`, text, required/optional): Enter the location of the match.
-* **Match Weather** (`match_weather`, select_one, required/optional): Select the weather conditions during the match.
-* **Match Notes** (`match_notes`, note, required/optional): Enter any match notes or observations.
-* **Team Name** (`team_name`, text, required/optional): Enter the team name.
-* **Player Name** (`player_name`, text, required/optional): Enter the player's name.
+* **Match ID** (match_id) - Required. Unique identifier for the match being evaluated.
+* **Team Name** (team_name) - Required. Name of the team being evaluated.
+* **Match Date** (match_date) - Required. The date the match was played.
+* **Match Time** (match_time) - The time the match was played.
+* **Match Location** (match_location) - Where the match took place.
+* **Match Weather** (match_weather) - Weather conditions during the match:
+  + Sunny
+  + Cloudy
+  + Windy
+  + Rainy
+* **Match Duration (Minutes)** (match_duration) - Length of the match in minutes.
+* **Match Details** (match_details) - Brief description of the match, such as the competition or round.
+* **Match Outcome** (match_outcome) - Required. The result of the match: Team Won, Team Lost, or Draw.
+* **Team Score** (team_score) - The team's final score in the match.
+* **Player Name** (player_name) - Required. Name of the player being evaluated.
+* **Player Position** (player_position) - The player's position during the match:
+  + Goalkeeper
+  + Defender
+  + Midfielder
+  + Forward
+* **Player Score** (player_score) - Required. Rating for this player's performance, for example 1-10.
+* **Player Performance** (player_performance) - Notes on the player's performance during the match.
+* **Team Performance** (team_performance) - Notes on the team's overall performance.
+* **Team Rating (1-5)** (team_rating) - Rate the team's overall performance, from 1 (poor) to 5 (excellent).
+* **Match Notes** (match_notes) - General observations about the match.
+* **Evaluation Notes** (evaluation_notes) - Additional notes from the evaluator.
+* **Recommended Actions** (recommended_actions) - Steps or changes recommended after the match.
+* **Coach Comments** (coach_comments) - Feedback from the coach on the match.
+* **Team Comments** (team_comments) - Feedback from the team on the match.
+
+## Before publishing
+
+- Player performance evaluations can influence coaching decisions, playing time, and development plans. Keep individual evaluations private and share them only with the player, their parents or guardians when the player is a minor, and relevant coaching staff.
+- For youth sports, be aware of safeguarding expectations around individual performance data for minors and follow your league's or organization's policies.
+- The rating fields reflect subjective coach judgment, not a standardized or certified assessment. Do not present them as an official measurement.
+- Confirm the **Player Score** and **Team Rating** scales in the hints (for example, 1-10 and 1-5) so evaluations are comparable between coaches.
+- Review the **Match Weather** and **Player Position** options and update them if your sport uses different terms.

@@ -1,189 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: coring_and_cutting_project_proposal
+    title: Coring and Cutting Project Proposal Form
     pages:
     - id: 1
       name: project_title
       label: Project Title
-      hint: null
+      hint: Enter a short, descriptive title for the coring and cutting work, such as the site and scope.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: company
-      label: Company
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the name of the company submitting the proposal.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: project_description
       label: Project Description
-      hint: null
+      hint: Summarize the scope, including type of cutting or coring, materials, and quantities.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: project_location
       label: Project Location
-      hint: null
+      hint: Enter the full site address and any specific floor, wing, or area where work will occur.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: project_start_date
-      label: Project Start Date
-      hint: null
+      label: Proposed Start Date
+      hint: Choose your ideal start date. Final scheduling will be confirmed after site review.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: project_end_date
-      label: Project End Date
-      hint: null
+      label: Proposed End Date
+      hint: Choose the target completion date. Complex cores or approvals may shift this date.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: project_budget
-      label: Project Budget
-      hint: null
+      name: estimated_budget
+      label: Estimated Budget
+      hint: Enter the budget range or approved funding amount for this phase, in your local currency.
       type: number
       options: []
       required: false
     - id: 8
-      name: project_status
-      label: Project Status
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: scope_of_work
+      label: Scope of Work
+      hint: Select the primary work type covered by this proposal.
+      type: select_one
+      options:
+      - Core Drilling
+      - Saw Cutting
+      - Wall Sawing
+      - Wire Sawing
+      - Demolition and Removal
+      - Combined Coring and Cutting
+      required: true
     - id: 9
       name: project_manager
       label: Project Manager
-      hint: null
+      hint: Enter the name of the person managing the proposal on the submitting company's side.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Enter the best phone number for site coordination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Enter the email where proposal feedback and scheduling updates should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 12
-      name: project_notes
-      label: Project Notes
-      hint: null
-      type: note
+      name: client_name
+      label: Client Name
+      hint: Enter the name of the client or owner who will approve the proposal.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: project_comments
-      label: Project Comments
-      hint: null
+      name: client_company
+      label: Client Company
+      hint: Enter the client's organization, if different from the project owner.
       type: text
       options: []
       required: false
     - id: 14
-      name: client_name
-      label: Client Name
-      hint: null
+      name: client_phone
+      label: Client Phone
+      hint: Enter the client's phone number for approvals.
       type: text
       options: []
       required: false
     - id: 15
-      name: client_company
-      label: Client Company
-      hint: null
-      type: text
+      name: client_email
+      label: Client Email
+      hint: Enter the client's email for proposal correspondence.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 16
-      name: client_address
-      label: Client Address
-      hint: null
+      name: safety_requirements
+      label: Safety and Access Requirements
+      hint: Note permits, dust control, noise restrictions, utilities locates, or site access needs.
       type: text
       options: []
       required: false
     - id: 17
-      name: client_phone
-      label: Client Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: client_email
-      label: Client Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: client_notes
-      label: Client Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: project_file_upload
-      label: Project File Upload
-      hint: null
-      type: select_multiple
-      options:
-      - file 1
-      - file 2
-      - file 3
-      required: false
-    - id: 21
-      name: file_name
-      label: File Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: file_description
-      label: File Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: file_size
-      label: File Size
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: file_type
-      label: File Type
-      hint: null
-      type: select_one
-      options:
-      - pdf
-      - docx
-      - doc
-      - jpg
-      - txt
-      - csv
-      required: false
-    - id: 25
-      name: file_link
-      label: File Link
-      hint: null
+      name: project_notes
+      label: Additional Notes
+      hint: Add anything else the reviewer should know, such as drawings references or constraints.
       type: text
       options: []
       required: false

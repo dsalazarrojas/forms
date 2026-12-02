@@ -1,82 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: Parent Satisfaction Survey
+    title: Parent Satisfaction Survey for School Program
     pages:
     - id: 1
-      name: parent_satisfaction_survey_title
-      label: Parent Satisfaction Survey
-      hint: null
+      name: program_name
+      label: Program or Class Name
+      hint: Which program is your child enrolled in? e.g., Grade 3, After-School Art.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: parent_program_rating
-      label: parent_program_rating
-      hint: null
-      type: number
-      options: []
+      name: relationship_to_child
+      label: Your Relationship to the Child
+      hint: Choose the option that best describes you.
+      type: select_one
+      options:
+      - Parent or guardian
+      - Grandparent
+      - Other caregiver
       required: false
     - id: 3
-      name: parent_satisfaction_score
-      label: parent_satisfaction_score
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: overall_satisfaction
+      label: Overall, How Satisfied Are You With the Program?
+      hint: Consider teaching, communication, and your child's experience.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 4
-      name: parent_satisfaction_comments
-      label: parent_satisfaction_comments
-      hint: null
+      name: teaching_quality_rating
+      label: How Would You Rate the Quality of Teaching?
+      hint: Clarity, engagement, and support from teachers.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very poor
+      required: false
+    - id: 5
+      name: communication_rating
+      label: How Would You Rate Communication From Staff?
+      hint: Updates, responsiveness, and clarity of information.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very poor
+      required: false
+    - id: 6
+      name: child_progress_satisfaction
+      label: How Satisfied Are You With Your Child's Progress?
+      hint: Academic, social, or developmental growth this term.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: false
+    - id: 7
+      name: likelihood_to_recommend
+      label: How Likely Are You to Recommend This Program to Other Parents?
+      hint: Would you suggest it to friends or family?
+      type: select_one
+      options:
+      - Very likely
+      - Somewhat likely
+      - Not very likely
+      - Not at all likely
+      required: false
+    - id: 8
+      name: most_valued_aspect
+      label: What Do You Value Most About the Program?
+      hint: Select up to two that matter most to you.
+      type: select_multiple
+      options:
+      - Caring teachers
+      - Strong curriculum
+      - Safe and welcoming environment
+      - Good communication
+      - Convenient schedule or location
+      - Affordable cost
+      required: false
+    - id: 9
+      name: improvement_suggestions
+      label: What Could We Improve?
+      hint: Optional — share specific suggestions.
       type: note
       options: []
       required: false
-    - id: 5
-      name: parent_program_rating_important
-      label: parent_program_rating_important
-      hint: null
-      type: select_one
-      options:
-      - 1 - Excellent
-      - 2 - Good
-      - 3 - Fair
-      - 4 - Poor
-      - 5 - Very Poor
-      required: false
-    - id: 6
-      name: parent_recommendation
-      label: parent_recommendation
-      hint: null
-      type: select_multiple
-      options:
-      - Very Likely
-      - Somewhat Likely
-      - Not Likely
-      - Not at All Likely
-      required: false
-    - id: 7
-      name: parent_satisfaction_comments
-      label: parent_satisfaction_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: parent_program_rating_important
-      label: parent_program_rating_important
-      hint: null
-      type: select_one
-      options:
-      - 1 - Excellent
-      - 2 - Good
-      - 3 - Fair
-      - 4 - Poor
-      - 5 - Very Poor
-      required: false
-    - id: 9
-      name: parent_satisfaction_survey_date
-      label: parent_satisfaction_survey_date
-      hint: null
-      type: date
+    - id: 10
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other feedback you would like to share.
+      type: note
       options: []
       required: false

@@ -1,52 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: gap_analysis_survey
+    title: Gap Analysis Survey
     pages:
     - id: 1
-      name: current_performance
-      label: current_performance
-      hint: null
-      type: number
+      name: introduction
+      label: About This Survey
+      hint: Read how your responses will be used before you begin
+      type: note
       options: []
       required: false
     - id: 2
-      name: goals
-      label: goals
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: current_performance
+      label: Current Performance Rating
+      hint: Rate current performance on a scale of 1 (Poor) to 10 (Excellent)
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2
+      - 3
+      - 4
+      - 5 - Average
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10 - Excellent
+      required: true
     - id: 3
-      name: performance_gap
-      label: performance_gap
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: desired_performance
+      label: Desired Performance Level
+      hint: What rating would represent success for the next review period?
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2
+      - 3
+      - 4
+      - 5 - Average
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10 - Excellent
+      required: true
     - id: 4
-      name: stakeholder_feedback
-      label: stakeholder_feedback
-      hint: null
+      name: performance_gap_description
+      label: What Is the Main Gap?
+      hint: In one or two sentences, describe the gap between current and desired performance
       type: text
       options: []
       required: false
     - id: 5
-      name: strategic_improvements
-      label: strategic_improvements
-      hint: null
+      name: goals
+      label: Goals and Objectives
+      hint: List the key goals you are trying to achieve this quarter or year
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: stakeholder_feedback
+      label: Stakeholder Feedback Summary
+      hint: Summarize feedback from colleagues, clients, or stakeholders about current performance
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: root_causes
+      label: Likely Causes of the Gap
+      hint: What factors do you think are creating the gap?
       type: select_multiple
       options:
-      - Improvement 1
-      - Improvement 2
-      - Improvement 3
+      - Skills or Training Gap
+      - Processes or Tools
+      - Resources or Staffing
+      - Communication or Alignment
+      - Market or External Factors
+      - Other
       required: false
-    - id: 6
-      name: improvements
-      label: improvements
-      hint: null
+    - id: 8
+      name: strategic_improvements
+      label: Priority Improvements
+      hint: Select the improvements you believe would most help close the gap
+      type: select_multiple
+      options:
+      - Training and Development
+      - Process Improvement
+      - Technology or Tools
+      - Hiring or Resourcing
+      - Communication and Collaboration
+      - Quality Standards or Review
+      required: false
+    - id: 9
+      name: most_important_improvement
+      label: Most Important Improvement
+      hint: Choose the single improvement you would tackle first
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Training and Development
+      - Process Improvement
+      - Technology or Tools
+      - Hiring or Resourcing
+      - Communication and Collaboration
+      - Quality Standards or Review
+      required: false
+    - id: 10
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other context that would help interpret your answers (optional)
+      type: text
+      options: []
       required: false

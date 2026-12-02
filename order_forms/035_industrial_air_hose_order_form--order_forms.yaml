@@ -1,51 +1,79 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: industrial_air_hose_order_form
+    title: Industrial Air Hose Order Form
     pages:
     - id: 1
-      name: contact_details
-      label: contact_details
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the company placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: delivery_address
-      label: delivery_address
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Enter the name of the person placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: product_selection
-      label: product_selection
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number for order follow-up.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: special_instructions
-      label: special_instructions
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email address for the order confirmation and invoice.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the full address where the hoses should be delivered.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: submit
-      label: submit
-      hint: null
+      required: true
+    - id: 6
+      name: hose_type
+      label: Hose Type
+      hint: Choose the type of industrial air hose you need.
+      type: select_one
+      options:
+      - Rubber
+      - PVC
+      - Polyurethane
+      - Hybrid
+      required: true
+    - id: 7
+      name: hose_length_feet
+      label: Hose Length (Feet)
+      hint: Enter the total length of hose needed in feet.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: hose_diameter_inches
+      label: Hose Diameter (Inches)
+      hint: Enter the inside diameter of the hose in inches.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: quantity
+      label: Quantity
+      hint: Enter how many hoses you want to order.
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: special_instructions
+      label: Special Instructions
+      hint: Note any fittings, end connections, or other specifications the order must meet.
       type: text
       options: []
       required: false

@@ -1,37 +1,35 @@
 # Permaculture Design Course Registration - Help Guide
+
 ## Purpose
-The Permaculture Design Course Registration form serves as a central hub for capturing essential data for the course administration and participant management. The form captures vital information for registration, payment, and participant status.
+
+This form registers a participant in the Permaculture Design Certificate course and records their enrollment and payment details in one place. It captures the participant's contact information, the course and training location they are joining, the amount paid and how, and their current enrollment status. Course administrators use the status field to track who has enrolled, who still owes payment, and who has completed the course.
 
 ## How To Complete This Form
 
-1. Enter your details in the **Registration** page.
-2. Choose your payment method if you're paying for the course.
-3. Fill out your name, email, and phone number accurately.
-4. Provide information about yourself as a participant.
-5. Enter course details, name, and training location.
-6. Select relevant dates for registration and payment.
-7. Confirm payment receipt.
-8. Enter payment amount and method.
-9. Choose your participant status.
-10. Optionally, provide additional information about your participant status.
+1. Enter the participant's full name and email address, plus a phone number if available.
+2. Name the course and training location, and note the course start and registration dates.
+3. Record the payment amount, payment date, and how payment was made.
+4. Confirm whether the full payment has been received.
+5. Set the participant's current status, and add any extra notes that will help with course administration.
 
 ## Field-by-Field Explanation
 
-* **Registration**: Enter your name for the course registration.
-* **Payment Method**: Select whether you've paid for the course (Yes/No).
-* **Name**: Enter your full name accurately.
-* **Email**: Enter your valid email address.
-* **Phone**: Enter your phone number.
-* **Participant**: Briefly describe yourself as a participant.
-* **Participant Number**: Enter your participant number (if any).
-* **Participant Info**: Provide any additional information about yourself as a participant.
-* **Course Details**: Enter the details of the course you're enrolling in.
-* **Course Name**: Enter the name of the course.
-* **Training Location**: Enter the location where the course is being held.
-* **Registration Date**: Select the date of your registration.
-* **Payment Date**: Select the date of payment receipt.
-* **Payment Received**: Confirm that you've received payment for the course.
-* **Payment Amount**: Enter the total payment amount.
-* **Payment Method**: Select how you've made payment (Yes/No).
-* **Participant Status**: Choose whether you're Active or Inactive.
-* **Participant Status Other Info 1-7**: Optionally, provide more information about your participant status.
+* **Permaculture Design Course Registration**: An introduction to the registration form — you will record participant, course, and payment details.
+* **Participant Name**: The full name of the person enrolling in the course.
+* **Email Address**: The participant's email, used for course communications.
+* **Phone Number**: A phone number where the participant can be reached.
+* **Participant Number**: The participant's assigned ID number, if one has been issued.
+* **Course Name**: The name of the permaculture course, for example "Permaculture Design Certificate (PDC)".
+* **Training Location**: Where the course is held, such as the training site or online platform.
+* **Course Start Date**: The date the course begins.
+* **Registration Date**: The date the participant registered.
+* **Payment Amount**: The amount paid for the course, in your local currency.
+* **Payment Date**: The date payment was received.
+* **Payment Method**: How payment was made.
+* **Payment Received**: Whether the full payment has been received.
+* **Participant Status**: The participant's current enrollment status.
+* **Additional Notes**: Any other notes about this registration.
+
+## Before Publishing
+
+Only record the payment method and amount on this form — never collect card numbers or other sensitive payment details through it. Confirm the course name, location, and start date match the real schedule so participants are not given incorrect details. If the course issues a certificate, do not claim the certificate is accredited unless that accreditation actually exists; describe it accurately. Keep participant contact information internal to the course team and tell participants how their data will be used.

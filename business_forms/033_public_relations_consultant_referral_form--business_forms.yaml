@@ -1,61 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: public_relations_consultant_referral_form
+    title: Public Relations Consultant Referral Form
     pages:
     - id: 1
-      name: company
-      label: Company
-      hint: null
+      name: referrer_name
+      label: Your Full Name
+      hint: Person making the referral so we can thank you and follow up.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: referrer_email
+      label: Your Email Address
+      hint: Where we can reach you about this referral.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: referrer_phone
+      label: Your Phone Number
+      hint: Optional phone for follow-up if email is not ideal.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: consultant_name
+      label: Consultant or Firm Being Referred
+      hint: Full name of the PR consultant or agency you are recommending.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: address
-      label: Address
-      hint: null
-      type: text
+      name: consultant_email
+      label: Consultant Email
+      hint: Best email to reach the consultant or firm.
+      type: email
       options: []
       required: false
     - id: 6
-      name: city
-      label: City
-      hint: null
+      name: consultant_phone
+      label: Consultant Phone
+      hint: Phone number if you have it.
       type: text
       options: []
       required: false
     - id: 7
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
+      name: consultant_specialty
+      label: Consultant Specialty
+      hint: What this consultant does best.
+      type: select_one
+      options:
+      - Media Relations
+      - Crisis Communications
+      - Brand and Reputation
+      - Digital and Social Media
+      - Event and Campaign PR
+      - Other
       required: false
     - id: 8
-      name: zip_code
-      label: Zip Code
-      hint: null
+      name: relationship_to_consultant
+      label: Your Relationship to the Consultant
+      hint: How you know this consultant and in what context you worked together.
       type: text
       options: []
       required: false
+    - id: 9
+      name: reason_for_referral
+      label: Reason for Referral
+      hint: In a sentence or two, why you are recommending this consultant.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: referral_permission
+      label: Permission to Mention Your Name
+      hint: May we tell the consultant who referred them.
+      type: select_one
+      options:
+      - Yes, you may share my name
+      - Please keep my referral anonymous
+      - Ask me first before contacting them
+      required: true

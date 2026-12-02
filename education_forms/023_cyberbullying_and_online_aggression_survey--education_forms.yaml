@@ -1,228 +1,160 @@
 inputSchema:
   type: object
   properties:
-    title: cyberbullying_and_online_aggression_survey
+    title: Student Cyberbullying and Online Aggression Survey
     pages:
     - id: 1
-      name: section1
-      label: introduction
-      hint: null
-      type: text
+      name: introduction
+      label: About This Survey
+      hint: This survey is anonymous. You can skip any question, and there are no right or wrong answers. If anything you're dealing with feels urgent, talk to a school counselor or a trusted adult — you don't need to wait for a survey.
+      type: note
       options: []
       required: false
     - id: 2
-      name: section_2
-      label: what_have_you_heard
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: section_3
-      label: what_have_i_had
-      hint: null
+      name: grade_level
+      label: Grade Level
+      hint: Pick your current grade band.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - 6th to 8th grade
+      - 9th to 10th grade
+      - 11th to 12th grade
+      - Other or prefer not to say
+      required: true
+    - id: 3
+      name: daily_screen_time
+      label: Time Spent Online Outside Schoolwork
+      hint: Your best estimate on a typical day.
+      type: select_one
+      options:
+      - Under 1 hour
+      - 1 to 3 hours
+      - 3 to 5 hours
+      - More than 5 hours
+      required: true
     - id: 4
-      name: section_4
-      label: have_i_had_an_experience
-      hint: null
+      name: platforms_used
+      label: Where Do You Spend Most of Your Online Time?
+      hint: Select every place you use regularly.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Social media apps
+      - Group messaging chats
+      - Online games with chat
+      - Video calls
+      - School learning platforms
+      required: true
     - id: 5
-      name: section_5
-      label: have_i_experienced
-      hint: null
-      type: select_multiple
+      name: witnessed_aggression
+      label: In the Past Year, How Often Have You Seen Someone Being Mean, Threatening, or Excluding Others Online?
+      hint: Witnessed, not necessarily directed at you.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Never
+      - Once or twice
+      - About monthly
+      - Weekly or more
+      - Prefer not to say
+      required: true
     - id: 6
-      name: section_6
-      label: have_i_told
-      hint: null
-      type: select_multiple
+      name: experienced_aggression
+      label: In the Past Year, How Often Has This Happened to You Personally?
+      hint: Being repeatedly insulted, threatened, humiliated, or shut out online.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Never
+      - Once or twice
+      - About monthly
+      - Weekly or more
+      - Prefer not to say
+      required: true
     - id: 7
-      name: section_7
-      label: have_i_told_2
-      hint: null
+      name: aggression_types
+      label: If It Happened to You, What Forms Did It Take?
+      hint: Select all that apply, or choose the last option.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Insulting or hateful comments
+      - Spreading rumors about me
+      - Deliberately excluding me from chats or groups
+      - Threats or intimidation
+      - Sharing my private information or images without permission
+      - Pretending to be me online
+      - This has not happened to me / prefer not to say
       required: false
     - id: 8
-      name: section_8
-      label: have_i_told_3
-      hint: null
-      type: select_multiple
+      name: told_someone
+      label: If You Experienced This, Did You Tell Anyone?
+      hint: Choose what actually happened.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - An adult at school
+      - A parent or family member
+      - A friend
+      - I told no one
+      - This has not happened to me / prefer not to say
       required: false
     - id: 9
-      name: section_9
-      label: have_i_told_4
-      hint: null
-      type: select_multiple
+      name: reporting_confidence
+      label: How Confident Are You That Reporting Online Bullying to School Staff Would Help?
+      hint: Based on what you've seen or heard, even secondhand.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very confident
+      - Somewhat confident
+      - Not very confident
+      - Not confident at all
+      - Unsure
+      required: true
     - id: 10
-      name: section10
-      label: have_i_told_5
-      hint: null
-      type: select_multiple
+      name: felt_safe
+      label: Overall, How Safe Do You Feel in Your Online Life?
+      hint: There is no wrong answer.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very safe
+      - Mostly safe
+      - Sometimes unsafe
+      - Often unsafe
+      - Prefer not to say
+      required: true
     - id: 11
-      name: section11
-      label: have_i_told_6
-      hint: null
-      type: select_multiple
+      name: bystander_action
+      label: When You See Online Meanness, What Do You Usually Do?
+      hint: Most people do more than one of these depending on the situation.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Report it to the platform or an adult
+      - Reach out privately to the person targeted
+      - Speak up publicly in the moment
+      - Stay out of it
+      - It depends on the situation
+      required: true
     - id: 12
-      name: section12
-      label: have_i_told_7
-      hint: null
-      type: select_multiple
+      name: school_response
+      label: How Well Does Our School Handle Online Conflicts When They're Reported?
+      hint: Your impression from experience or from what you've heard.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very well
+      - Adequately
+      - Poorly
+      - I don't know of any cases
+      required: true
     - id: 13
-      name: section13
-      label: have_i_told_8
-      hint: null
-      type: select_multiple
+      name: support_awareness
+      label: Do You Know Where to Get Help at School if Online Harassment Happens to You or a Friend?
+      hint: For example, a counselor, advisor, or reporting channel.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Yes, I know exactly where to go
+      - Roughly, but not exactly
+      - No, I wouldn't know where to start
+      required: true
     - id: 14
-      name: section14
-      label: have_i_told_9
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: section15
-      label: have_i_told_10
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: section16
-      label: section16_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: section17
-      label: section_17_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: section18
-      label: section_18_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: section19
-      label: section_19_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: section20
-      label: section20_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: section21
-      label: section21_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: section22
-      label: section22_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: section23
-      label: section23_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: section24
-      label: section24_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: section25
-      label: section25_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: suggestions
+      label: What Could Our School Do to Make Students Safer Online?
+      hint: Ideas for lessons, rules, support, or anything else.
+      type: text
+      options: []
       required: false

@@ -1,184 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: my_favorite_things_questionnaire--questionnaire_templates
+    title: My Favorite Things Questionnaire
     pages:
     - id: 1
-      name: intro
-      label: introduction
-      hint: null
-      type: text
+      name: introduction
+      label: About This Questionnaire
+      hint: Share a little about your favorite things so we can get to know each other better. It is a relaxed, low-stakes questionnaire with no right or wrong answers. Fill in as much or as little as you like.
+      type: note
       options: []
       required: false
     - id: 2
+      name: your_name
+      label: Your Name
+      hint: Enter your name so people know who shared these answers.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: favorite_color
-      label: favorite_color
-      hint: null
+      label: What is your favorite color?
+      hint: Choose the color you like best, or pick Other to tell us your own.
       type: select_one
       options:
       - Red
       - Blue
       - Green
-      required: false
-    - id: 3
-      name: favorite_food
-      label: favorite_food
-      hint: null
-      type: select_multiple
-      options:
-      - Pizza
-      - Burger
-      - Tacos
+      - Yellow
+      - Purple
+      - Pink
+      - Orange
+      - Black
+      - White
+      - Other
       required: false
     - id: 4
-      name: favorite_book
-      label: favorite_book
-      hint: null
+      name: favorite_food
+      label: What is your favorite food?
+      hint: Type the dish you could eat again and again.
       type: text
       options: []
       required: false
     - id: 5
-      name: favorite_author
-      label: favorite_author
-      hint: null
-      type: select_one
-      options:
-      - Austen
-      - Dickens
-      - Tolstoy
+      name: favorite_book
+      label: What is your favorite book?
+      hint: Type the title of a book that has stayed with you.
+      type: text
+      options: []
       required: false
     - id: 6
       name: favorite_movie
-      label: favorite_movie
-      hint: null
+      label: What is your favorite movie?
+      hint: Type the name of a film you can watch on repeat.
       type: text
       options: []
       required: false
     - id: 7
-      name: favorite_music
-      label: favorite_music
-      hint: null
+      name: favorite_music_genres
+      label: Which music genres do you enjoy?
+      hint: Select every genre you like to listen to.
       type: select_multiple
       options:
       - Rock
       - Pop
       - Jazz
+      - Hip-Hop
+      - Classical
+      - Country
+      - Electronic
+      - Other
       required: false
     - id: 8
-      name: favorite_book_series
-      label: favorite_book_series
-      hint: null
-      type: select_multiple
+      name: favorite_animal
+      label: What is your favorite animal?
+      hint: Pick your favorite, or choose Other and tell us your own.
+      type: select_one
       options:
-      - Series 1
-      - Series 2
-      - Series 3
+      - Dog
+      - Cat
+      - Bird
+      - Fish
+      - Horse
+      - Other
       required: false
     - id: 9
-      name: favorite_thing
-      label: favorite_thing
-      hint: null
+      name: favorite_hobby
+      label: What do you like to do in your free time?
+      hint: Tell us about a hobby or activity you enjoy.
       type: text
       options: []
       required: false
     - id: 10
-      name: favorite_thing_type
-      label: favorite_thing_type
-      hint: null
-      type: select_one
-      options:
-      - Animal
-      - Object
-      - Food
-      required: false
-    - id: 11
       name: favorite_place
-      label: favorite_place
-      hint: null
-      type: select_multiple
-      options:
-      - City
-      - Town
-      - Village
-      required: false
-    - id: 12
-      name: favorite_food_2
-      label: favorite_food_2
-      hint: null
-      type: select_multiple
-      options:
-      - Ice Cream
-      - Chocolate
-      - Cake
-      required: false
-    - id: 13
-      name: favorite_animal
-      label: favorite_animal
-      hint: null
-      type: select_multiple
-      options:
-      - Dog
-      - Cat
-      - Elephant
-      required: false
-    - id: 14
-      name: favorite_time
-      label: favorite_time
-      hint: null
-      type: time
+      label: What is your favorite place to visit?
+      hint: It could be a city, a beach, a mountain, or anywhere that makes you happy.
+      type: text
       options: []
       required: false
-    - id: 15
+    - id: 11
+      name: favorite_time_of_day
+      label: What time of day do you like best?
+      hint: Choose the part of the day you enjoy the most.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - Night
+      required: false
+    - id: 12
       name: favorite_day_of_week
-      label: favorite_day
-      hint: null
+      label: What is your favorite day of the week?
+      hint: Pick the day you look forward to the most.
       type: select_one
       options:
       - Monday
       - Tuesday
       - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
       required: false
-    - id: 16
-      name: favorite_time_of_day
-      label: favorite_time_of_day
-      hint: null
-      type: select_multiple
-      options:
-      - Morning
-      - Afternoon
-      - Evening
-      required: false
-    - id: 17
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: phone
-      label: phone
-      hint: null
+    - id: 13
+      name: interesting_fact
+      label: Share one interesting thing about yourself
+      hint: Optional. A fun fact, a hidden talent, or something people would be surprised to learn about you.
       type: text
       options: []
       required: false
-    - id: 19
-      name: favorite_food
-      label: favorite_food
-      hint: null
-      type: select_multiple
-      options:
-      - Pizza
-      - Sushi
-      - Tacos
-      required: false
-    - id: 20
-      name: favorite_thing_type_2
-      label: favorite_thing_type_2
-      hint: null
-      type: select_multiple
-      options:
-      - Toy
-      - Game
-      - Tool
+    - id: 14
+      name: email
+      label: Email Address (Optional)
+      hint: Optional. Provide your email only if you would like someone to follow up with you about your answers.
+      type: email
+      options: []
       required: false

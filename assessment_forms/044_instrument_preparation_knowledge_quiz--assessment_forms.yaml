@@ -4,204 +4,113 @@ inputSchema:
     title: Instrument Preparation Knowledge Quiz
     pages:
     - id: 1
-      name: instrument_prep_1
-      label: Instrument Preparation
-      hint: null
+      name: participant_name
+      label: Your Name
+      hint: Enter your full name so your quiz results can be returned to you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: questions_1
-      label: Question 1
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: participant_email
+      label: Your Email
+      hint: Enter your email if you want your quiz results sent to you.
+      type: email
+      options: []
       required: false
     - id: 3
-      name: question_2
-      label: Question 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 4
-      name: question_3
-      label: Question 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: question_4
-      label: Question 4
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: question_5
-      label: Question 5
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: date
-      label: Date
-      hint: null
+      name: quiz_date
+      label: Quiz Date
+      hint: Select today's date.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: instrument_prep_2
-      label: Instrument Preparation 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: participant_info
-      label: Participant Information
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: instrument_prep_procedure
-      label: Instrument Preparation Procedure
-      hint: null
+      required: true
+    - id: 4
+      name: question_1
+      label: What should you do first before assembling a woodwind instrument?
+      hint: Choose the best first step for getting a woodwind instrument ready.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: question_6
-      label: Question 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: question_7
-      label: Question 7
-      hint: null
+      - Wash and dry your hands
+      - Tune the instrument
+      - Oil the keys
+      - Nothing, just start playing
+      required: true
+    - id: 5
+      name: question_2
+      label: Which steps are part of preparing a brass instrument to play?
+      hint: Select every step that belongs in the pre-play routine for a brass instrument.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 13
-      name: question_8
-      label: Question 8
-      hint: null
+      - Attach the mouthpiece
+      - Apply valve or slide oil
+      - Warm up by buzzing
+      - Leave it in the case until the teacher arrives
+      required: true
+    - id: 6
+      name: question_3
+      label: Why is it important to warm up your instrument before a performance?
+      hint: Explain how warming up affects the instrument and your playing.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: question_9
-      label: Question 9
-      hint: null
-      type: time
+      required: true
+    - id: 7
+      name: question_4
+      label: What should you do immediately after assembling your instrument?
+      hint: Choose the first thing to do once the instrument is fully assembled.
+      type: select_one
+      options:
+      - Tune it
+      - Put it back in the case
+      - Wash the mouthpiece
+      - Nothing
+      required: true
+    - id: 8
+      name: question_5
+      label: How should you store your instrument when you are not playing it?
+      hint: Describe the correct way to keep your instrument safe between sessions.
+      type: text
       options: []
-      required: false
-    - id: 15
-      name: question_10
-      label: Question 10
-      hint: null
+      required: true
+    - id: 9
+      name: question_6
+      label: How often should you clean your instrument's mouthpiece?
+      hint: Choose the cleaning schedule that keeps a mouthpiece hygienic and functional.
+      type: select_one
+      options:
+      - After every use
+      - Once a month
+      - Once a semester
+      - Never
+      required: true
+    - id: 10
+      name: question_7
+      label: Which items belong in a basic instrument cleaning kit?
+      hint: Select every item that is part of a standard cleaning kit.
+      type: select_multiple
+      options:
+      - Cleaning cloth
+      - Mouthpiece brush
+      - Valve oil
+      - Sandpaper
+      required: true
+    - id: 11
+      name: question_8
+      label: How many times a year should you schedule a professional instrument service?
+      hint: Enter the recommended number of professional services per year.
       type: number
       options: []
-      required: false
-    - id: 16
-      name: instrument_prep_3
-      label: Instrument Preparation 3
-      hint: null
+      required: true
+    - id: 12
+      name: question_9
+      label: What should you do if a key sticks while you are playing?
+      hint: Describe what to do safely if a key on your instrument becomes stuck.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: instrument_prep_4
-      label: Instrument Preparation 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: instrument_prep_5
-      label: Instrument Preparation 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: instrument_prep_procedure_2
-      label: Instrument Preparation Procedure 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: participant_info_2
-      label: Participant Information 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: instrument_prep_6
-      label: Instrument Preparation 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: instrument_prep_7
-      label: Instrument Preparation 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_info_3
-      label: Participant Information 3
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: instrument_prep_8
-      label: Instrument Preparation 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: instrument_prep_procedure
-      label: Instrument Preparation Procedure
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 26
-      name: participant_info
-      label: Participant Information
-      hint: null
+      required: true
+    - id: 13
+      name: question_10
+      label: What is one maintenance habit that keeps your instrument in good condition?
+      hint: Name a simple habit that helps an instrument last longer.
       type: text
       options: []
       required: false

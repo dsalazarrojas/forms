@@ -4,237 +4,138 @@ inputSchema:
     title: Online Job Application Form
     pages:
     - id: 1
-      name: job_application_form
-      label: job_application_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your first and last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: job_title
-      label: job_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: job_description
-      label: job_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: job_location
-      label: job_location
-      hint: null
-      type: select_one
-      options:
-      - Location 1
-      - Location 2
-      required: false
-    - id: 5
-      name: contact_email
-      label: contact_email
-      hint: null
+      name: email
+      label: Email Address
+      hint: Where we should send updates about your application.
       type: email
       options: []
-      required: false
-    - id: 6
-      name: contact_phone
-      label: contact_phone
-      hint: null
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: A number where we can reach you about scheduling an interview.
       type: text
       options: []
+      required: true
+    - id: 4
+      name: position_applied
+      label: Position Applied For
+      hint: The job title of the role you are applying for.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: location_preference
+      label: Preferred Work Location
+      hint: How you would like to work in this role.
+      type: select_one
+      options:
+      - Remote
+      - On-Site
+      - Hybrid
+      - Open to Any
       required: false
+    - id: 6
+      name: start_date
+      label: Earliest Start Date
+      hint: The earliest date you would be available to start, if hired.
+      type: date
+      options: []
+      required: true
     - id: 7
       name: resume
-      label: resume
-      hint: null
+      label: Resume Link or Summary
+      hint: Provide a link to your resume, or paste a short summary of your background.
       type: text
       options: []
       required: false
     - id: 8
-      name: job_start_date
-      label: job_start_date
-      hint: null
-      type: date
+      name: work_experience
+      label: Work Experience
+      hint: Briefly describe your most recent roles and the experience relevant to this position.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: job_end_date
-      label: job_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: job_status
-      label: job_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 11
-      name: job_skills
-      label: job_skills
-      hint: null
+      name: skills
+      label: Key Skills
+      hint: Optional. List the skills most relevant to the role, separated by commas.
       type: text
       options: []
       required: false
+    - id: 10
+      name: education
+      label: Highest Education Level
+      hint: Select the highest level of education you have completed.
+      type: select_one
+      options:
+      - High School Diploma
+      - Trade or Vocational Certification
+      - Associate Degree
+      - Bachelor's Degree
+      - Master's Degree
+      - Doctoral Degree
+      - Other
+      required: false
+    - id: 11
+      name: availability
+      label: Availability
+      hint: The schedule you are able to work.
+      type: select_one
+      options:
+      - Full-Time
+      - Part-Time
+      - On-Call
+      - Flexible
+      required: false
     - id: 12
-      name: work_experience
-      label: work_experience
-      hint: null
+      name: reference1_name
+      label: Reference Name 1
+      hint: Optional. Name of a professional reference.
       type: text
       options: []
       required: false
     - id: 13
-      name: education
-      label: education
-      hint: null
-      type: select_multiple
-      options:
-      - High School
-      - College
+      name: reference1_contact
+      label: Reference Contact 1
+      hint: Phone number or email where that reference can be reached.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: work_hours
-      label: work_hours
-      hint: null
-      type: time
+      name: reference2_name
+      label: Reference Name 2
+      hint: Optional. Name of a second professional reference.
+      type: text
       options: []
       required: false
     - id: 15
-      name: job_reference1
-      label: job_reference1
-      hint: null
-      type: select_one
-      options:
-      - Person 1
-      - Person 2
+      name: reference2_contact
+      label: Reference Contact 2
+      hint: Phone number or email where the second reference can be reached.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: job_reference2
-      label: job_reference2
-      hint: null
+      name: authorization
+      label: Reference and Background Check Authorization
+      hint: Whether you authorize the hiring team to contact your references and conduct a background check if you are considered for the role.
       type: select_one
       options:
-      - Person 1
-      - Person 2
-      required: false
+      - Yes, I Authorize Reference and Background Checks
+      - No, Please Contact Me First
+      required: true
     - id: 17
-      name: job_reference3
-      label: job_reference3
-      hint: null
-      type: select_one
-      options:
-      - Person 1
-      - Person 2
-      required: false
-    - id: 18
-      name: job_reference4
-      label: job_reference4
-      hint: null
-      type: select_one
-      options:
-      - Person 1
-      - Person 2
-      required: false
-    - id: 19
-      name: job_note
-      label: job_note
-      hint: null
-      type: note
+      name: additional_info
+      label: Additional Information
+      hint: Optional. Anything else you would like the hiring team to consider.
+      type: text
       options: []
-      required: false
-    - id: 20
-      name: job_application_status
-      label: job_application_status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      required: false
-    - id: 21
-      name: job_reference5
-      label: job_reference5
-      hint: null
-      type: select_one
-      options:
-      - Person 1
-      - Person 2
-      required: false
-    - id: 22
-      name: job_reference6
-      label: job_reference6
-      hint: null
-      type: select_one
-      options:
-      - Person 1
-      - Person 2
-      required: false
-    - id: 23
-      name: job_reference7
-      label: job_reference7
-      hint: null
-      type: select_one
-      options:
-      - Person 1
-      - Person 2
-      required: false
-    - id: 24
-      name: job_reference8
-      label: job_reference8
-      hint: null
-      type: select_one
-      options:
-      - Person 1
-      - Person 2
-      required: false
-    - id: 25
-      name: job_reference9
-      label: job_reference9
-      hint: null
-      type: select_one
-      options:
-      - Person 1
-      - Person 2
-      required: false
-    - id: 26
-      name: job_reference10
-      label: job_reference10
-      hint: null
-      type: select_one
-      options:
-      - Person 1
-      - Person 2
-      required: false
-    - id: 27
-      name: job_note
-      label: job_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 28
-      name: job_application_status
-      label: job_application_status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      required: false
-    - id: 29
-      name: job_reference11
-      label: job_reference11
-      hint: null
-      type: select_one
-      options:
-      - Person 1
-      - Person 2
       required: false

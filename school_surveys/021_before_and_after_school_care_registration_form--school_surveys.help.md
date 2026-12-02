@@ -1,6 +1,6 @@
 # Before And After School Care Registration Form - Help Guide
 ## Purpose
-The Before and After School Care Registration Form is designed to gather essential information from parents or guardians for the efficient and secure care of their child during school hours. It is used to ensure that the program meets the child's specific needs and provides a safe and enjoyable experience.
+The Before and After School Care Registration Form is used by school and childcare program coordinators to enroll a child in before- or after-school care. Parents and guardians provide their contact details, the child's schedule and transportation preferences, and the names of people authorized to pick the child up. The form also collects medical, dietary, and emergency information so staff can keep each child safe while in their care.
 
 ## How To Complete This Form
 1. Fill out the form accurately and completely, taking care to answer all required fields.
@@ -38,8 +38,14 @@ The Before and After School Care Registration Form is designed to gather essenti
 * **Health Insurance** (26): (Optional) Enter your child's health insurance provider and policy number.
 * **Special Needs or Accommodations** (27): (Optional) Enter any special needs or accommodations your child requires.
 * **Behavioral Notes** (28): (Optional) Enter any behavioral considerations for your child.
-* **Program Fee Acknowledgment** (29): (Optional) Select whether you understand the program fees.
+* **Program Fee Acknowledgment** (29): Confirm that you understand the program fees before submitting.
 * **Terms and Conditions Acceptance** (30): Select whether you agree to all program terms and conditions.
-* **Registration Date** (31): (Optional) This field is automatically populated with today's date.
+* **Registration Date** (31): This field is automatically populated with today's date.
 
 Note: Please ensure that you understand and agree to all terms and conditions before submitting the form.
+
+## Before Publishing
+* Review this form against your state or province's childcare licensing rules and your own program policies (staff-to-child ratios, hours, and fees) before you make it live.
+* Confirm how you will securely store and limit access to the children's medical, dietary, and emergency-contact data this form collects, and check applicable child-data privacy obligations (for example, COPPA in the U.S.) with your school district or legal advisor.
+* Make sure your authorized-pickup and medication policies match what the form asks for, and that program staff are trained to act on the medical and allergy details parents submit.
+* The medical, dietary, and behavioral fields are for care coordination only. This form does not replace a healthcare provider's advice or fulfill any licensing requirement beyond what your program already meets.

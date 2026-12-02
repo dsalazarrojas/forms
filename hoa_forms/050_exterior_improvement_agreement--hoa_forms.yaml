@@ -1,185 +1,166 @@
 inputSchema:
   type: object
   properties:
-    title: Exterior Improvement Agreement
+    title: HOA Exterior Improvement Agreement
     pages:
     - id: 1
+      name: homeowner_name
+      label: Homeowner Name
+      hint: Enter the full name of the homeowner requesting the exterior improvement.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: property_address
+      label: Property Address
+      hint: Enter the street address of the property where the work will take place.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: project_details
       label: Project Details
-      hint: null
+      hint: Describe the exterior improvement, including the work to be done and the materials planned.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: project_location
+      label: Project Location
+      hint: Enter where on the property the work will occur, such as front yard, backyard, or roof.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: guidelines_acknowledgement
+      label: Acknowledge HOA Guidelines
+      hint: Confirm that you have read and agree to the HOA's exterior improvement guidelines.
+      type: select_one
+      options:
+      - I have read and agree to the HOA guidelines
+      - I need to review the guidelines first
+      required: true
+    - id: 6
+      name: project_budget
+      label: Project Budget
+      hint: Enter the total approved budget for the project in dollars.
+      type: number
+      options: []
+      required: false
+    - id: 7
+      name: project_cost_estimate
+      label: Project Cost Estimate
+      hint: Enter the contractor's cost estimate for the project in dollars.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: project_starting_price
+      label: Project Starting Price
+      hint: Enter the quoted starting price of the project before any change orders.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: project_completion_price
+      label: Project Completion Price
+      hint: Enter the final price at project completion after all change orders.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: project_start_date
+      label: Project Start Date
+      hint: Enter the date the exterior improvement work is scheduled to begin.
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: project_end_date
+      label: Project End Date
+      hint: Enter the estimated date the work will be completed.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: project_manager
+      label: Project Manager
+      hint: Enter the name of the person managing the project for the homeowner or contractor.
       type: text
       options: []
       required: false
-    - id: 2
-      name: guidelines_acknowledgement
-      label: Acknowledge HOA Guidelines
-      hint: null
-      type: select_one
-      options:
-      - HOA Guidelines
-      - I Acknowledge
-      required: false
-    - id: 3
-      name: signature_capture
-      label: Signature Capture
-      hint: null
-      type: note
+    - id: 13
+      name: project_image
+      label: Project Image
+      hint: Provide a link to a photo or rendering of the proposed improvement.
+      type: text
       options: []
       required: false
-    - id: 4
+    - id: 14
+      name: project_documents
+      label: Project Documents
+      hint: Provide a link to supporting documents such as plans, permits, or quotes.
+      type: text
+      options: []
+      required: false
+    - id: 15
       name: project_status
       label: Project Status
-      hint: null
+      hint: Select the current approval or construction status of the project.
       type: select_one
       options:
       - Pending
       - In Progress
       - Approved
-      required: false
-    - id: 5
-      name: signature_date
-      label: Signature Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: project_notes
-      label: Project Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: homeowner_name
-      label: Homeowner Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: property_address
-      label: Property Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: project_image
-      label: Project Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: project_documents
-      label: Project Documents
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: signature_image
-      label: Signature Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: project_budget
-      label: Project Budget
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: project_cost_estimate
-      label: Project Cost Estimate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: project_start_date
-      label: Project Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: project_end_date
-      label: Project End Date
-      hint: null
-      type: date
-      options: []
+      - Denied
+      - Completed
       required: false
     - id: 16
-      name: project_manager
-      label: Project Manager
-      hint: null
+      name: project_status_update
+      label: Project Status Update
+      hint: Enter the latest update on the project's progress or approval.
       type: text
       options: []
       required: false
     - id: 17
-      name: project_status_comment
-      label: Project Status Comment
-      hint: null
+      name: project_status_update_frequency
+      label: Project Status Update Frequency
+      hint: Enter how often status updates should be provided, such as weekly or monthly.
       type: text
       options: []
       required: false
     - id: 18
-      name: signature_capture_comment
-      label: Signature Capture Comment
-      hint: null
+      name: project_status_comment
+      label: Project Status Comment
+      hint: Add any comments about the current project status for the HOA review.
       type: text
       options: []
       required: false
     - id: 19
-      name: project_location
-      label: Project Location
-      hint: null
+      name: signature_image
+      label: Signature Image
+      hint: Provide a link to the homeowner's signed copy of the agreement.
       type: text
       options: []
       required: false
     - id: 20
-      name: project_status_update_frequency
-      label: Project Status Update Frequency
-      hint: null
-      type: text
+      name: signature_date
+      label: Signature Date
+      hint: Enter the date the homeowner signed the agreement.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 21
-      name: signature_date_format
-      label: Signature Date Format
-      hint: null
+      name: signature_capture_comment
+      label: Signature Capture Comment
+      hint: Add any notes about the signing or approval process.
       type: text
       options: []
       required: false
     - id: 22
-      name: project_starting_price
-      label: Project Starting Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: project_completion_price
-      label: Project Completion Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: project_notes
-      label: Project Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: project_status_update
-      label: Project Status Update
-      hint: null
+      name: additional_project_notes
+      label: Additional Project Notes
+      hint: Add any other information about the project that the HOA should know.
       type: text
       options: []
       required: false

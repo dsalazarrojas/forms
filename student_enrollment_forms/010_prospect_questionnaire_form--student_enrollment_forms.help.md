@@ -1,51 +1,28 @@
-# Prospect Questionnaire Form - Help Guide
+# Student Enrollment Prospect Questionnaire - Help Guide
+
 ## Purpose
-The Prospect Questionnaire Form is designed to collect information from prospects who are interested in learning more about a particular opportunity. This form will help us understand your needs and preferences, making it easier to tailor the opportunity to you.
+
+This questionnaire is for prospective students who are interested in enrolling at a school, college, or training institution. It captures the basics of who the prospect is, which programs interest them, and when they would like to start, so the admissions team can follow up with the right information. It collects contact details, program interest, a preferred start term, and any questions the prospect has about admissions.
 
 ## How To Complete This Form
-1. Please fill in your **First name**.
-2. Enter your **Last name**.
-3. Provide your **Email** address.
-4. Enter your **Phone number**.
-5. Select how you heard about this opportunity from the options:
-	* **Friend**
-	* **Social Media**
-	* **Advertisement**
-	* **Other**
-6. Choose the interests that resonate with you from the list:
-	* **Interest 1**
-	* **Interest 2**
-	* **Interest 3**
-7. Enter the date (if applicable).
-8. Select a time (if applicable).
-9. Add any additional notes about your interest in this opportunity.
-10. Select one of the following options (if applicable):
-	* **Option 1**
-	* **Option 2**
-	* **Option 3**
-11. Choose multiple options from the list:
-	* **Multiple 1**
-	* **Multiple 2**
-	* **Multiple 3**
-12. Enter a number (if applicable).
-13. Enter a price (if applicable).
-14. Enter your email (if you have not already done so).
-15. Enter your phone number (if you have not already done so).
+
+1. Enter your **first name**, **last name**, and the **email** where you want enrollment information sent.
+2. Provide a **phone number** if you are happy to be contacted by phone.
+3. Tell us **how you heard** about the school and select the **programs you are interested in**.
+4. Choose a **preferred start term** if you have one in mind.
+5. Write any **questions for admissions** and add notes if you like.
 
 ## Field-by-Field Explanation
 
-* **First name**: Enter your first name for reference.
-* **Last name**: Enter your last name for reference.
-* **Email**: Enter your email address so we can get in touch with you.
-* **Phone number**: Enter your phone number for easy communication.
-* **How did you hear about this opportunity?**: Select the option that best describes how you found out about this opportunity.
-* **Which of the following interests you?**: Choose one or multiple interests that resonate with you.
-* **Date**: Enter the date (if applicable).
-* **Time**: Select a time (if applicable).
-* **Note**: Add any additional notes about your interest in this opportunity.
-* **Select one of the following**: Choose one of the options provided.
-* **Select multiple of the following**: Choose multiple options provided.
-* **Number**: Enter a number (if applicable).
-* **Price**: Enter a price (if applicable).
-* **Email**: Enter your email address (if you have not already done so).
-* **Phone**: Enter your phone number (if you have not already done so).
+- **First Name** / **Last Name** (required): Your name as used in correspondence.
+- **Email** (required): Where the admissions team sends program details and next steps.
+- **Phone Number** (optional): A direct number for follow-up calls.
+- **How Did You Hear About Us?** (optional): Helps the school understand which outreach channels work.
+- **Programs of Interest** (required): Select every program you want to learn more about; choose "Not sure yet" if you are still exploring.
+- **Preferred Start Term** (optional): The term you hope to begin classes in.
+- **Questions for Admissions** (optional): Raise questions about tuition, financial aid, course loads, or application deadlines here.
+- **Additional Notes** (optional): Anything else the admissions team should know.
+
+## Before Publishing
+
+Confirm which **programs and start terms** are genuinely available before the form goes live, so prospects do not select options the school does not offer in the current cycle. Agree with the admissions team on a response-time expectation and let prospects know when they will hear back after submitting. Review your school's privacy policy for handling prospective student contact information, and give prospects a way to opt out of further contact. If you collect a phone number, make sure you have consent to call or text under your local rules.

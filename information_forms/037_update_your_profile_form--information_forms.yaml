@@ -1,118 +1,69 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: update_your_profile_form
+    title: Update Your Profile Form
     pages:
     - id: 1
-      name: form_title
-      label: Update Your Profile Form
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name as it appears on your account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - Online
-      - Offline
-      - Other
-      required: false
+      name: last_name
+      label: Last Name
+      hint: Enter your last name as it appears on your account.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: description
-      label: description
-      hint: null
+      name: display_name
+      label: Display Name (Optional)
+      hint: The name other users will see. It defaults to your first name if left blank.
       type: text
       options: []
       required: false
     - id: 4
-      name: category_other
-      label: other
-      hint: null
+      name: email
+      label: Email Address
+      hint: We'll send a confirmation to this address before applying the change.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: phone
+      label: Phone Number (Optional)
+      hint: Only needed if you want to receive account alerts by text message.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: form_category
-      label: Form Category
-      hint: null
-      type: select_one
-      options:
-      - Information Forms
-      - Other Forms
       required: false
     - id: 6
-      name: form_description
-      label: Form Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: timezone
+      label: Time Zone
+      hint: Choose your local time zone so reminders and schedules are correct.
       type: select_one
       options:
-      - chatjimmy
-      - other
+      - Pacific Time
+      - Mountain Time
+      - Central Time
+      - Eastern Time
+      - Other
+      required: true
+    - id: 7
+      name: notification_preferences
+      label: How Would You Like to Hear From Us?
+      hint: Pick the channels where you want to receive updates about your account.
+      type: select_multiple
+      options:
+      - Email
+      - Text message
+      - In-app notifications
       required: false
     - id: 8
-      name: form_id
-      label: Form ID
-      hint: null
+      name: about
+      label: About You (Optional)
+      hint: A short bio that appears on your public profile, if you have one.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: required_check
-      label: Required Check
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 11
-      name: form_ids
-      label: Form IDs
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: form_description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: required
-      label: Required
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
       required: false

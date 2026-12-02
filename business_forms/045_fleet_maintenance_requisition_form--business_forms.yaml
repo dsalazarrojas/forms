@@ -1,26 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: fleet_maintenance_requisition_form
+    title: Fleet Maintenance Requisition
     pages:
     - id: 1
-      name: form_data
-      label: form_data
-      hint: null
+      name: vehicle_number
+      label: Vehicle Number / Fleet ID
+      hint: Enter the license plate or fleet ID (e.g. FL-0421)
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_number
-      label: vehicle_number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
       name: maintenance_type
-      label: maintenance_type
-      hint: null
+      label: Maintenance Type
+      hint: Select the type of service required
       type: select_one
       options:
       - oil change
@@ -28,42 +21,42 @@ inputSchema:
       - brakes replacement
       - engine replacement
       - other
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: description
-      label: description
-      hint: null
-      type: text
+      label: Work Description
+      hint: Describe the issue or work needed in detail
+      type: note
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: schedule_date
-      label: schedule_date
-      hint: null
+      label: Preferred Service Date
+      hint: Choose the date you want the maintenance performed
       type: date
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: schedule_time
-      label: schedule_time
-      hint: null
+      label: Preferred Service Time
+      hint: Choose the time window for the appointment
       type: time
       options: []
       required: false
-    - id: 7
+    - id: 6
       name: service_provider
-      label: service_provider
-      hint: null
+      label: Service Provider
+      hint: Select who should perform the work
       type: select_one
       options:
       - mechanic
       - dealer
       - external
       required: false
-    - id: 8
+    - id: 7
       name: notes
-      label: notes
-      hint: null
+      label: Additional Notes
+      hint: Add any extra instructions, urgency level, or reference numbers
       type: note
       options: []
       required: false

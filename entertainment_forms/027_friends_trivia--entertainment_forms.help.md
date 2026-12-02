@@ -1,44 +1,47 @@
 # Friends Trivia - Help Guide
 
 ## Purpose
-
-The Friends Trivia form is a fun and engaging tool designed to test your knowledge about friends. The form asks a series of questions about friends, covering various categories. This form is a great way to assess your friends' knowledge and create friendly competition among your social circle.
+Friends Trivia is a fun guessing game for social circles, families, and friend groups. One person fills it out with their best guesses about a friend's preferences, then compares answers with the friend to see how well they know each other. It collects the names of both players and five multiple-choice guesses about the friend's favorite drink, movie genre, weekend routine, snack, and dream travel destination.
 
 ## How To Complete This Form
-
-To complete the Friends Trivia form, follow these steps:
-
-1. Answer each question with the best response that comes to mind.
-2. Fill in the answer fields provided for each question.
-3. Review the form carefully to ensure you've answered all the questions.
-4. Submit the form to get your results.
+Enter your name and the name of the friend the quiz is about. For each question, choose the answer you think best matches your friend. If none of the options fit, choose "Something else." When you finish, share the form with your friend so they can answer the same questions and you can compare your guesses.
 
 ## Field-by-Field Explanation
 
-* **form_name** (`text`, required/optional): This is the name of the form.
-* **question_1** (`text`, required/optional): This is the first question about a friend. Try to provide a descriptive answer.
-* **answer_1** (`text`, required/optional): This is where you provide your answer to question 1.
-* **question_2** (`text`, required/optional): This is the second question about a friend. Think carefully before answering.
-* **answer_2** (`text`, required/optional): This is where you provide your answer to question 2.
-* **question_3** (`text`, required/optional): This is the third question about a friend. Be specific and honest.
-* **answer_3** (`text`, required/optional): This is where you provide your answer to question 3.
-* **question_4** (`text`, required/optional): This is the fourth question about a friend. Remember, only one answer is allowed.
-* **answer_4** (`text`, required/optional): This is where you provide your answer to question 4.
-* **question_5** (`text`, required/optional): This is the final question about a friend. Be accurate.
-* **answer_5** (`text`, required/optional): This is where you provide your answer to question 5.
-* **category** (`text`, required/optional): This is the category of the form.
-* **form_id** (`text`, required/optional): This is the ID of the form.
-* **form_name** (`text`, required/optional): This is the name of the form.
-* **form_title** (`text`, required/optional): This is the title of the form.
-* **form_description** (`text`, required/optional): This is the description of the form.
-* **form_category** (`text`, required/optional): This is the category of the form.
-* **form_assigned** (`text`, required/optional): This is the assigned tool for the form.
-* **form_output_file** (`text`, required/optional): This is the output file for the form.
-* **form_assigned_tool** (`text`, required/optional): This is the tool assigned to the form.
-* **form_id** (`text`, required/optional): This is the unique ID for the form.
-* **form_version** (`text`, required/optional): This is the version of the form.
-* **form_created_date** (`text`, required/optional): This is the date the form was created.
-* **form_modified_date** (`text`, required/optional): This is the date the form was last modified.
-* **category_id** (`text`, required/optional): This is the ID of the category.
+### 1. Introduction
+* **Introduction** (`note`, not required): A short welcome message. No action is needed on this page.
 
-Note: Each question and answer field is optional, which means you don't have to answer all of them. However, the more questions you answer, the more accurate your results will be.
+### 2. Your Name
+* **Your Name** (`text`, required): Your name, so your friend knows who made the guesses.
+
+### 3. Friend's Name
+* **Friend's Name** (`text`, required): The name of the friend this trivia quiz is about.
+
+### 4. Go-To Drink Order
+* **Go-To Drink Order** (`select_one`, required): Guess what your friend usually orders at a coffee shop or cafe. Choose "Something else" if the options do not fit.
+
+### 5. Favorite Movie Genre
+* **Favorite Movie Genre** (`select_one`, required): Guess which movie genre your friend enjoys most.
+
+### 6. Typical Free Weekend
+* **Typical Free Weekend** (`select_one`, required): Guess how your friend usually spends a free weekend.
+
+### 7. Go-To Snack
+* **Go-To Snack** (`select_one`, required): Guess what kind of snack your friend reaches for most often.
+
+### 8. Dream Travel Destination
+* **Dream Travel Destination** (`select_one`, required): Guess where your friend would most want to travel if money were no object.
+
+### 9. Anything Else You Know About Them
+* **Anything Else You Know About Them** (`text`, not required): Add any other fun fact or guess you want to share.
+
+### 10. Thank You
+* **Thank You** (`note`, not required): Confirmation that your answers were submitted. No further action is needed.
+
+## Before publishing
+Review these points before sharing this quiz:
+- Replace the sample questions if you want a different theme. The multiple-choice options are examples, so update them to match your friend group's inside jokes or interests before sending the quiz around.
+- Decide whether to share results publicly or privately. The form collects personal preference guesses, so tell players whether their answers stay between you and their friend.
+- If you plan to score the quiz, agree on how many correct answers count as "you know them well" and mention it in the introduction or your message accompanying the form.
+- Consider adding a rule that players should answer without asking the friend for hints, so the game stays fun and fair.
+- The "Something else" options keep the guesses fair when the sample choices do not apply, so do not remove them unless you replace the whole question set.

@@ -1,7 +1,7 @@
 # Brain Chase Escape Room Summer Camp - Staker Version - Help Guide
 ## Purpose
 
-This form is designed to collect registration information for the Brain Chase Escape Room Summer Camp - Staker Version. Please fill out the form accurately and completely to ensure a smooth and safe experience for the camper.
+This registration form is used by camp coordinators to enroll campers in the Brain Chase Escape Room Summer Camp - Staker Version. Parents or guardians provide the camper's personal and school details, medical and allergy information, and their choices for camp session, activities, and payment. The form also collects the consents required to run the camp safely - medical treatment authorization, photo and video consent, liability waiver, and camp rules agreement.
 
 ## How To Complete This Form
 
@@ -57,3 +57,10 @@ This form is designed to collect registration information for the Brain Chase Es
 *   Save your progress and come back later if needed.
 *   Review each page carefully to avoid missing any required fields.
 *   If you have any questions or concerns, contact the camp organizers.
+
+## Before Publishing
+*   Replace the sample Camp Session dates (Week 1 through Week 6) with your actual camp schedule before the form goes live, and update them each season.
+*   Have your legal advisor or insurance provider review the Medical Treatment Authorization and Liability Waiver wording before publishing - this form does not provide legal advice, and waivers must be valid in your jurisdiction.
+*   Honor the Photo and Video Consent choice: never use a camper's photos or videos for marketing unless the parent selected "Yes, for marketing too."
+*   Keep campers' medical, allergy, and contact information confidential and limit who can access it. Check applicable child-data privacy rules (for example, COPPA in the U.S.) before storing submissions.
+*   Decide how the Sibling Discount and Early Bird Discount fields will be verified before you offer them, so parents are not promised a discount they don't qualify for.

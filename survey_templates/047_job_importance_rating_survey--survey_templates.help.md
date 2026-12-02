@@ -1,85 +1,35 @@
-# job_importance_rating_survey - Help Guide
+# Job Importance Rating Survey - Help Guide
+
 ## Purpose
-The job_importance_rating_survey form is designed to evaluate the importance and satisfaction of jobs or tasks. It helps gather feedback and ratings on various aspects, such as frequency, rating scale, and comments, which can inform organizational decisions and improve job satisfaction.
+This survey asks employees to rate how important different aspects of a job are to them, so leaders understand what people value most. It is filled out by staff across the organization, and it collects ratings for compensation, work-life balance, career growth, job security, culture, recognition, the manager relationship, and workload. The results help shape retention efforts, benefit decisions, and workplace priorities.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the most important question from the options provided.
-2. Rate your job satisfaction and importance using the provided rating scale.
-3. If necessary, provide comments or additional information in the provided text fields.
+1. Optionally tell us your department and how long you have worked here.
+2. Rate how important each of the eight job factors is to you.
+3. Choose which single factor matters most and which matters least.
+4. Add any comments, then submit.
 
 ## Field-by-Field Explanation
-### job_importance_question (id: 1)
-* **What is the most important question** (`select_one`, required: false): This field asks you to select the most critical aspect of the job or task.
+* **Which department do you work in?** (single select, optional): Choose the department that best matches your team. Used to compare priorities across teams.
+* **How long have you worked at the organization?** (single select, optional): Choose your tenure. Used to see how priorities change with time on the job.
+* **How important is compensation and benefits to you in a job?** (rating, required): Rate how much pay and benefits matter to you.
+* **How important is work-life balance to you in a job?** (rating, required): Rate how much balance between work and personal life matters.
+* **How important is career growth to you in a job?** (rating, required): Rate how much advancement and development matter.
+* **How important is job security to you in a job?** (rating, required): Rate how much stability and certainty matter.
+* **How important is workplace culture to you in a job?** (rating, required): Rate how much team culture and values matter.
+* **How important are recognition and feedback to you in a job?** (rating, required): Rate how much appreciation and feedback matter.
+* **How important is your relationship with your manager to you in a job?** (rating, required): Rate how much the manager relationship matters.
+* **How important is a manageable workload to you in a job?** (rating, required): Rate how much having a reasonable workload matters.
+* **Which of these factors matters most to you?** (single select, required): Pick the single factor you would prioritize above the others.
+* **Which of these factors matters least to you?** (single select, required): Pick the single factor you would be most willing to give up.
+* **Anything else about what matters to you in a job?** (text, optional): Add any factor not listed or explain your answers.
 
-* **Very Important** (`select_one`, options: Very Important, Not Important): Choose this option if the question is very crucial to the job or task.
-* **Not Important** (`select_one`, options: Very Important, Not Important): Choose this option if the question is not essential to the job or task.
+## Tips
+* Answer each rating independently — there is no "right" set of priorities.
+* If several factors matter equally, still pick the single most and least important ones; that trade-off is the most useful signal.
+* Skip the department and tenure questions if you prefer to keep your response anonymous.
 
-### job_satisfaction_survey (id: 2)
-* **job_satisfaction_survey** (`select_multiple`, required: false): This field asks you to rate your job satisfaction.
-* **Satisfied** (`select_multiple`, options: Satisfied, Dissatisfied): Choose this option if you are satisfied with your job or task.
-* **Dissatisfied** (`select_multiple`, options: Satisfied, Dissatisfied): Choose this option if you are dissatisfied with your job or task.
-
-### job_importance_rating (id: 3)
-* **job_importance_rating** (`select_one`, required: false): This field asks you to rate the importance of the job or task.
-* **Very Important** (`select_one`, options: Very Important, Not Important): Choose this option if the job or task is very crucial.
-* **Not Important** (`select_one`, options: Very Important, Not Important): Choose this option if the job or task is not essential.
-
-### job_performance_rating (id: 4)
-* **job_performance_rating** (`select_multiple`, required: false): This field asks you to rate the performance of the job or task.
-* **Good** (`select_multiple`, options: Good, Fair): Choose this option if the performance is good.
-* **Fair** (`select_multiple`, options: Good, Fair): Choose this option if the performance is fair.
-
-### job_importance_comment (id: 5)
-* **job_importance_comment** (note, required: false): This field is for providing additional comments or information about the importance of the job or task.
-
-### job_satisfaction_comment (id: 6)
-* **job_satisfaction_comment** (note, required: false): This field is for providing additional comments or information about job satisfaction.
-
-### job_importance_frequency (id: 7)
-* **job_importance_frequency** (`select_one`, required: false): This field asks you to rate the frequency of the job or task.
-* **Very Important** (`select_one`, options: Very Important, Not Important): Choose this option if the job or task is frequently important.
-* **Not Important** (`select_one`, options: Very Important, Not Important): Choose this option if the job or task is infrequently important.
-
-### job_satisfaction_frequency (id: 8)
-* **job_satisfaction_frequency** (`select_one`, required: false): This field asks you to rate the frequency of job satisfaction.
-* **Satisfied** (`select_one`, options: Satisfied, Dissatisfied): Choose this option if you are satisfied with the job or task frequently.
-* **Dissatisfied** (`select_one`, options: Satisfied, Dissatisfied): Choose this option if you are dissatisfied with the job or task infrequently.
-
-### job_importance_rating_scale (id: 9)
-* **job_importance_rating_scale** (`select_one`, required: false): This field asks you to rate the rating scale for the job or task.
-* **Very Important** (`select_one`, options: Very Important, Not Important): Choose this option if the rating scale is very important.
-* **Not Important** (`select_one`, options: Very Important, Not Important): Choose this option if the rating scale is not essential.
-
-### job_satisfaction_rating_scale (id: 10)
-* **job_satisfaction_rating_scale** (`select_one`, required: false): This field asks you to rate the rating scale for job satisfaction.
-* **Satisfied** (`select_one`, options: Satisfied, Dissatisfied): Choose this option if the rating scale is satisfied.
-* **Dissatisfied** (`select_one`, options: Satisfied, Dissatisfied): Choose this option if the rating scale is dissatisfied.
-
-### job_importance_other (id: 13)
-* **job_importance_other** (text, required: false): This field is for providing additional comments or information about the importance of the job or task.
-
-### job_satisfaction_other (id: 14)
-* **job_satisfaction_other** (text, required: false): This field is for providing additional comments or information about job satisfaction.
-
-### job_importance_other_frequency (id: 21)
-* **job_importance_other_frequency** (`select_one`, required: false): This field asks you to rate the frequency of the other job or task aspects.
-* **Very Important** (`select_one`, options: Very Important, Not Important): Choose this option if the job or task aspects are frequently important.
-* **Not Important** (`select_one`, options: Very Important, Not Important): Choose this option if the job or task aspects are infrequently important.
-
-### job_satisfaction_other_frequency (id: 22)
-* **job_satisfaction_other_frequency** (`select_one`, required: false): This field asks you to rate the frequency of job satisfaction.
-* **Satisfied** (`select_one`, options: Satisfied, Dissatisfied): Choose this option if you are satisfied with the job or task aspects frequently.
-* **Dissatisfied** (`select_one`, options: Satisfied, Dissatisfied): Choose this option if you are dissatisfied with the job or task aspects infrequently.
-
-### job_importance_other_comments (id: 23)
-* **job_importance_other_comments** (note, required: false): This field is for providing additional comments or information about the importance of the job or task.
-
-### job_satisfaction_other_comments (id: 24)
-* **job_satisfaction_other_comments** (note, required: false): This field is for providing additional comments or information about job satisfaction.
-
-### job_importance_other_rating_scale (id: 25)
-* **job_importance_other_rating_scale** (`select_one`, required: false): This field asks you to rate the importance of the other job or task aspects rating scale.
-* **Very Important** (`select_one`, options: Very Important, Not Important): Choose this option if the rating scale is very important.
-* **Not Important** (`select_one`, options: Very Important, Not Important): Choose this option if the rating scale is not essential.
+## Before publishing
+* Make it clear to respondents whether the survey is anonymous and how the results will be used — employees answer more honestly when they trust the follow-up.
+* Present this as an internal listening tool, not a validated engagement survey or an HR/legal instrument; the ratings are opinions about job factors, not a measure of workplace compliance.
+* Decide in advance who will act on the results and share the takeaways back with staff, so the survey leads to visible changes rather than feeling like a dead end.

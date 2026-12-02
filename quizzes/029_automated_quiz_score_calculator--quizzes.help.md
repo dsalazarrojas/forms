@@ -62,3 +62,11 @@ This form is designed to allow participants to complete a quiz and receive their
 * **Additional Comments**: Any notes you may want to add about the quiz.
 * **Academic Honesty**: Confirm that you completed the quiz honestly.
 * **Participant Signature**: Sign your digital signature.
+
+## Before Publishing
+
+* **Set the scoring rules you actually use**: The Pass/Fail field implies a 70 percent threshold, and the bonus questions (Section 4) are optional. Decide whether bonus points count toward the final percentage and how ties or near-misses are handled, then document it so scores are awarded consistently.
+* **Confirm the answer key**: Before publishing, verify each question's correct answer and that no two options are the same; a wrong key or a duplicated option silently skews every score the calculator produces.
+* **Decide who computes the score**: The Scoring Information fields (Total Questions, Correct Answers, Percentage) are entered manually in this form. Clarify whether they are filled by the participant, an instructor, or auto-calculated by your system so the form isn't submitted empty.
+* **Keep the quiz honest**: The Academic Honesty confirmation and participant signature rely on the quiz being administered in a supervised setting or as an honor-system exercise. State the rules for using outside materials on the page that links to this form.
+* **Make the questions your own**: This template ships with generic general-knowledge, science, and math questions. Swap in questions relevant to your course or organization before use, and keep the Quiz Name field in sync with the actual quiz title.

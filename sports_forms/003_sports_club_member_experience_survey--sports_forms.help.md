@@ -1,40 +1,37 @@
-# sports_club_member_experience_survey - Help Guide
+# Sports Club Member Experience Survey - Help Guide
+
 ## Purpose
-The sports_club_member_experience_survey is designed to gather feedback from sports club members about their experience with the club. This feedback will help the club's management understand what they are doing well and what they need to improve.
+This survey collects feedback from members about their experience at the sports club. Club management uses it to understand how members feel about programs, facilities, staff, and overall value, and to spot what needs improvement before renewal season. It gathers program and facility usage, satisfaction ratings, renewal and recommendation likelihood, and optional comments plus contact details for follow-up.
 
-## How To Complete This Form
+## How to Complete This Form
+Share your honest experience with the club in about five minutes:
 
-1.  Please answer all questions honestly and to the best of your ability.
-2.  Make sure to select all that apply for multi-select fields (e.g., "programs", "facilities", etc.).
-3.  For "select_one" fields, please choose only one option that best describes your experience.
-4.  Fill out the form completely before submitting it.
+1. Answer the satisfaction and rating questions based on your recent experience over the past few months.
+2. For the multi-select questions, choose all options that apply.
+3. If you would like the club to follow up on your feedback, leave your first name and email. They are optional.
 
 ## Field-by-Field Explanation
 
-* **programs**: Please select all programs that you have participated in (e.g., "Yes" for "Program 1", "Yes" for "Program 2", etc.).
-* **facilities**: Select all facilities that you have used (e.g., "Yes" for "Pool", "Yes" for "Gym", etc.).
-* **service quality**: Please rate the service quality of our programs and facilities (e.g., "Good" for "Good", "Poor" for "Poor", etc.).
-* **what_do_you_enjoy**: Please select one program that you enjoy the most.
-* **facilities_label**: Please describe any other facilities that are not listed but that you have used.
-* **service_quality_label**: Please describe any other service quality aspect that is not listed but that you have experienced.
-* **overall_experience**: Please rate your overall experience with our club (1-10).
-* **would_renew**: How likely are you to renew your membership (1-10)?
-* **comments**: Please provide any comments about your experience.
-* **email**: Please enter a valid email address.
-* **phone**: Please enter your phone number.
-* **other_programs**: Select all other programs that you have participated in (e.g., "Yes" for "Program 1", "Yes" for "Program 2", etc.).
-* **facilities_label_2**: Please describe any other facilities that are not listed but that you have used.
-* **service_quality_2**: Please describe any other service quality aspect that is not listed but that you have experienced.
-* **overall_experience_2**: Please rate your overall experience with our club (1-10).
-* **comments_2**: Please provide any comments about your experience.
-* **email_2**: Please enter a valid email address.
-* **phone_2**: Please enter your phone number.
-* **programs_2**: Please select one program that you enjoy the most.
-* **facilities_2**: Please describe any other facilities that are not listed but that you have used.
-* **service_quality_2**: Please describe any other service quality aspect that is not listed but that you have experienced.
-* **overall_experience_3**: Please rate your overall experience with our club (1-10).
-* **comments_3**: Please provide any comments about your experience.
-* **email_3**: Please enter a valid email address.
-* **phone_3**: Please enter your phone number.
+* **How long have you been a member?** (select_one, optional): Choose the option that best describes how long you have belonged to the club.
+* **Which programs have you participated in?** (select_multiple, required): Select all programs you have taken part in.
+* **Which facilities do you use?** (select_multiple, required): Select all facilities you regularly use.
+* **How satisfied are you with the programs offered?** (select_one, required): Think about class schedules, variety, and instructors.
+* **How satisfied are you with the facilities?** (select_one, required): Think about cleanliness, equipment, and maintenance.
+* **How would you rate the service from our staff?** (select_one, required): Consider the front desk, instructors, and coaches.
+* **How would you rate the value of your membership?** (select_one, required): Consider what you pay against what the club offers.
+* **How would you rate your overall experience?** (number, required): Use a scale of 1 to 10, where 1 is very poor and 10 is outstanding.
+* **How likely are you to renew your membership?** (select_one, required): Tell us how you feel about staying with the club next term.
+* **How likely are you to recommend the club to a friend?** (select_one, required): Tell us how you feel about recommending us to others.
+* **What would most improve your experience?** (select_multiple, optional): Select anything that matters most to you.
+* **Anything else you would like to share?** (text, optional): Share additional feedback or suggestions with the club.
+* **First name** (text, optional): Helps us follow up on your feedback if you want us to.
+* **Email address** (email, optional): Only if you would like the club to follow up with you.
 
-Note: Please make sure to fill out all required fields before submitting the form.
+## Before publishing
+Review these points before making this survey live:
+
+- **Promise follow-up only if you can deliver**: If you invite members to leave contact details for follow-up, make sure a staff member is assigned to respond; otherwise, make the fields clearly optional and informational.
+- **Use the data, then act on it**: Decide who reads the responses and how findings feed into club decisions. A survey with no owner or action plan will not improve member experience.
+- **Keep renewal questions non-binding**: The renewal and recommendation questions are opinion questions, not commitments. Do not present them as an opt-in or a contract, and do not act on an answer as if a member made a financial commitment.
+- **Privacy for contact details**: If email addresses are collected, update your privacy notice to state how they are used and how long they are kept, and do not share them with partners without consent.
+- **Test the survey**: Submit a test response to confirm required fields and that all select options display correctly on mobile devices.

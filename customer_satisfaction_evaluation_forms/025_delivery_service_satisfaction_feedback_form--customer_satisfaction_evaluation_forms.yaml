@@ -1,62 +1,64 @@
 inputSchema:
   type: object
   properties:
-    title: delivery_service_satisfaction_feedback_form
+    title: Delivery Service Satisfaction Feedback Form
     pages:
     - id: 1
       name: delivery_service_satisfaction_feedback_form_page
-      label: What was the quality of the service you received
-      hint: null
+      label: Service Quality
+      hint: Describe the quality of your most recent delivery — was it on time, complete, and in good condition?
       type: text
       options: []
       required: false
     - id: 2
       name: delivery_service_satisfaction_feedback_form_rating
-      label: How would you rate our service
-      hint: null
+      label: Overall Rating
+      hint: Rate your delivery from very dissatisfied to very satisfied.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
+      - Very dissatisfied
+      - Dissatisfied
+      - Neutral
+      - Satisfied
+      - Very satisfied
+      required: true
     - id: 3
       name: delivery_service_satisfaction_feedback_form_comments
-      label: What was your experience with the delivery
-      hint: null
-      type: note
+      label: Delivery Experience Details
+      hint: Tell us what happened — delivery date, time window, package condition, and anything unusual.
+      type: text
       options: []
       required: false
     - id: 4
       name: delivery_service_satisfaction_feedback_form_improvement
-      label: How can we improve our service
-      hint: null
+      label: How Can We Improve
+      hint: One concrete change that would have made this delivery better.
       type: text
       options: []
       required: false
     - id: 5
       name: delivery_service_satisfaction_feedback_form_category
-      label: Which category best describes your experience
-      hint: null
+      label: Feedback Topics
+      hint: Select every aspect your feedback covers.
       type: select_multiple
       options:
-      - courier
-      - retail
-      - logistics
+      - Delivery Speed
+      - Package Condition
+      - Courier Professionalism
+      - Tracking Accuracy
+      - Communication
       required: false
     - id: 6
       name: delivery_service_satisfaction_feedback_form_email
-      label: What is your email
-      hint: null
+      label: Email Address
+      hint: Optional — include it if you would like a follow-up from our team.
       type: email
       options: []
       required: false
     - id: 7
       name: delivery_service_satisfaction_feedback_form_phone
-      label: What is your phone number
-      hint: null
+      label: Phone Number
+      hint: Optional — only if you prefer to discuss your feedback by phone.
       type: text
       options: []
       required: false

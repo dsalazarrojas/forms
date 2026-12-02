@@ -4,216 +4,180 @@ inputSchema:
     title: Technopreneurship Skill Assessment
     pages:
     - id: 1
-      name: education_background
-      label: Education Background
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name, if you would like to include it. You can leave this blank for an anonymous assessment.
       type: text
       options: []
       required: false
     - id: 2
-      name: technopreneurship_background
-      label: Technopreneurship Background
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: education_background
+      label: Education Background
+      hint: Briefly describe your education background, especially in technology, business, or entrepreneurship.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: leadership_experience
-      label: Leadership Experience
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: technopreneurship_experience
+      label: Technopreneurship Experience
+      hint: Describe any experience starting, working in, or supporting technology ventures.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: skills_acquisition
-      label: Skills Acquisition
-      hint: null
-      type: select_multiple
+      name: leadership
+      label: Leadership
+      hint: Rate your ability to lead teams and initiatives.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
     - id: 5
       name: innovation
       label: Innovation
-      hint: null
+      hint: Rate your ability to generate new ideas and approaches.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
     - id: 6
       name: problem_solving
       label: Problem Solving
-      hint: null
-      type: select_multiple
+      hint: Rate your ability to analyze and resolve problems.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
     - id: 7
       name: business_planning
       label: Business Planning
-      hint: null
+      hint: Rate your ability to create and execute business plans.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
     - id: 8
       name: financial_management
       label: Financial Management
-      hint: null
-      type: select_multiple
+      hint: Rate your ability to manage budgets, costs, and finances.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
     - id: 9
       name: risk_management
       label: Risk Management
-      hint: null
+      hint: Rate your ability to identify and mitigate risks.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
     - id: 10
-      name: decision_making
-      label: Decision Making
-      hint: null
-      type: select_multiple
+      name: marketing_and_sales
+      label: Marketing and Sales
+      hint: Rate your ability to market a product or service and win customers.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
     - id: 11
       name: communication
       label: Communication
-      hint: null
+      hint: Rate your ability to communicate clearly with teams, customers, and partners.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
     - id: 12
-      name: time_management
-      label: Time Management
-      hint: null
+      name: team_collaboration
+      label: Team Collaboration
+      hint: Rate your ability to work effectively within a team.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
     - id: 13
-      name: team_management
-      label: Team Management
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
       name: adaptability
       label: Adaptability
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: collaboration
-      label: Collaboration
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: problem_solving
-      label: Critical Thinking
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: resource_allocation
-      label: Resource Allocation
-      hint: null
+      hint: Rate your ability to adjust when circumstances change.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: conflict_management
-      label: Conflict Management
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: negotiation
-      label: Negotiation
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
+    - id: 14
       name: strategic_thinking
       label: Strategic Thinking
-      hint: null
-      type: select_multiple
+      hint: Rate your ability to think long term and set direction.
+      type: select_one
       options:
-      - Good
-      - Fair
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
+    - id: 15
+      name: decision_making
+      label: Decision Making
+      hint: Rate your ability to make sound decisions under uncertainty.
+      type: select_one
+      options:
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
+    - id: 16
+      name: self_directed_learning
+      label: Self-Directed Learning
+      hint: Rate your ability to learn new skills independently.
+      type: select_one
+      options:
+      - Novice
+      - Developing
+      - Proficient
+      - Advanced
+      required: true
+    - id: 17
+      name: notes
+      label: Additional Notes
+      hint: Add anything else relevant to your assessment.
+      type: text
+      options: []
       required: false
-    - id: 21
-      name: emotional_intelligence
-      label: Emotional Intelligence
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: adaptability
-      label: Adaptable
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: self_directed
-      label: Self-Directed
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: continuous_learning
-      label: Continuous Learning
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 18
+      name: submit
+      label: Submit
+      hint: Submits your skill assessment.
+      type: text
+      options: []
       required: false

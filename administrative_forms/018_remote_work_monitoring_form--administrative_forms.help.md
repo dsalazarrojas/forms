@@ -1,64 +1,30 @@
-# remote_work_monitoring_form - Help Guide
+# Remote Work Monitoring Form
+
 ## Purpose
-The remote work monitoring form is used to report remote work schedule and status to the management team.
+
+This form captures a structured check-in between a remote employee and their manager. It is completed by the employee at the end of each monitoring period and reviewed by the manager to track where work was performed, what was accomplished, and whether the arrangement is working. The data supports coaching and workload planning, not covert surveillance.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill out the form for each day you work remotely.
-2. Make sure to fill out all required fields.
-3. Choose the correct options for each field as needed.
+
+Complete one submission per monitoring period (typically weekly or biweekly). Enter your name, email, and manager, then the dates and location for the period. List the key tasks you completed and any blockers you encountered, select your approved work arrangement and check-in frequency, and add goals for the next period. Your manager will add feedback before closing the record.
 
 ## Field-by-Field Explanation
 
-* **Remote Work Days** (1, Remote work days, `required`: Yes)
-	+ Enter the number of remote work days for the current period.
-* **Completed Tasks** (2, Completed tasks, `required`: Yes)
-	+ Select all tasks that you have completed during the remote work period.
-* **Challenges Faced** (3, Challenges faced, `required`: No)
-	+ Describe any challenges you faced during the remote work period.
-* **Time Spent** (4, Time spent, `required`: Yes)
-	+ Enter the total time spent on remote work during the current period.
-* **Notes** (5, Notes, `required`: No)
-	+ Enter any additional notes about the remote work period.
-* **Assigned Tool** (6, Assigned tool, `required`: Yes)
-	+ Select the tool assigned to you for remote work.
-* **Chat ID** (7, Chat ID, `required`: No)
-	+ Enter the chat ID assigned to you.
-* **Assigned Manager** (8, Assigned manager, `required`: Yes)
-	+ Select your assigned manager.
-* **Remote Work Start Time** (9, Remote work start time, `required`: No)
-	+ Enter the start time of the remote work period.
-* **Remote Work End Time** (10, Remote work end time, `required`: Yes)
-	+ Enter the end time of the remote work period.
-* **Remote Work Break Time** (11, Remote work break time, `required`: Yes)
-	+ Enter the total break time taken during the remote work period.
-* **Remote Work Location** (12, Remote work location, `required`: Yes)
-	+ Enter the location where you worked remotely.
-* **Remote Work Comments** (13, Remote work comments, `required`: Yes)
-	+ Enter any comments about the remote work period.
-* **Manager Comments** (14, Manager comments, `required`: No)
-	+ Enter any comments from your manager.
-* **Remote Work Employees** (15, Remote work employees, `required`: Yes)
-	+ Select all employees who worked remotely with you.
-* **Manager Approvals** (16, Manager approvals, `required`: No)
-	+ Select all manager approvals for the remote work period.
-* **Remote Work Monitoring Manager** (17, Remote work monitoring manager, `required`: Yes)
-	+ Select the manager who monitors remote work.
-* **Monitoring Period** (18, Monitoring period, `required`: Yes)
-	+ Select the monitoring period for remote work.
-* **Monitoring Frequency** (19, Monitoring frequency, `required`: Yes)
-	+ Select the monitoring frequency for remote work.
-* **Remote Work Status** (20, Remote work status, `required`: Yes)
-	+ Select the status of the remote work period.
-* **Manager Status** (21, Manager status, `required`: Yes)
-	+ Select the status of the remote work period from the manager's perspective.
-* **Remote Work Notes** (22, Remote work notes, `required`: No)
-	+ Enter any additional notes about the remote work period.
-* **Manager Notes** (23, Manager notes, `required`: No)
-	+ Enter any notes from the manager.
-* **Remote Work Form Status** (24, Remote work form status, `required`: Yes)
-	+ Select the status of the remote work form.
-* **Comments** (25, Comments, `required`: No)
-	+ Enter any additional comments about the remote work period.
+* **Employee Name** — Your full name as in HR records.
+* **Work Email** — Your company email so your manager can follow up.
+* **Department** — Your team or department (e.g., Marketing, Engineering).
+* **Manager Name** — Your direct supervisor who will review this submission.
+* **Remote Work Location** — City/state or country where you worked; update if it changed during the period.
+* **Monitoring Period Start Date / End Date** — The inclusive date range this report covers.
+* **Work Arrangement** — The formally approved arrangement for the period (Fully Remote, Hybrid 3 Days Remote, etc.).
+* **Days Worked Remotely** — Count only days you actually worked off-site.
+* **Key Tasks Completed** — 3–5 concrete deliverables (e.g., "Shipped Q2 dashboard; led 4 standups").
+* **Challenges or Blockers** — Connectivity, tool access, or collaboration issues. Enter "None" if none.
+* **Check-In Frequency** — How often you and your manager connected (Daily, Twice Weekly, Weekly, As Needed).
+* **Manager Feedback** — Manager-only field to note productivity, communication, or next steps.
+* **Goals for Next Period** — 1–3 planned outcomes for the upcoming period.
+* **Acknowledgment** — Confirm accuracy or flag that you will revise and resubmit.
 
-Note: This form has been designed to collect specific data about remote work. Please fill it out accurately and completely to ensure that the management team can track remote work hours, monitor progress, and make informed decisions.
+## Before publishing
+
+Tailor the monitoring period to your policy (weekly vs. monthly) and remove any fields you do not need. This form is a self-report and coaching record — it is not employee-surveillance software and does not log keystrokes, screenshots, or location tracking. If your organization does use monitoring tools, disclose them separately and obtain any required consent; do not collect that data through this form. Keep access limited to the employee, their manager, and HR, apply your normal retention schedule, and avoid asking for sensitive personal information beyond what is needed to manage the remote arrangement. Language and arrangement options should match your handbook so the form cannot be used to imply an unapproved status.

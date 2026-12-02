@@ -1,68 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_evacuation_drill_evaluation_form
+    title: Emergency Evacuation Drill Evaluation
     pages:
     - id: 1
       name: emergency_evacuation_drill
-      label: Emergency Evacuation Drill
-      hint: null
+      label: Drill Name or Identifier
+      hint: A short label distinguishing this drill, e.g. Q3 Full-Building Drill.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: drill_participants_attended
-      label: Drill Participants Attended
-      hint: null
+      label: Participants Who Took Part
+      hint: Headcount from muster-point roll call where available.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: emergency_evacuation_drill_date
-      label: Emergency Evacuation Drill Date
-      hint: null
+      label: Drill Date
+      hint: The date the drill took place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: emergency_evacuation_drill_time
-      label: Emergency Evacuation Drill Time
-      hint: null
+      label: Drill Start Time
+      hint: Local time the alarm was triggered.
       type: time
       options: []
-      required: false
+      required: true
     - id: 5
       name: emergency_evacuation_drill_facilitator
-      label: Emergency Evacuation Drill Facilitator
-      hint: null
+      label: Drill Coordinator
+      hint: Person who planned and ran this drill.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: emergency_evacuation_drill_facilitator_experience
-      label: Facilitator Experience
-      hint: null
+      label: Coordinator Overall Assessment
+      hint: Alarm audibility, route usage, and approximate total evacuation time from the coordinator's perspective.
       type: text
       options: []
       required: false
     - id: 7
       name: emergency_evacuation_drill_facilitator_comments
-      label: Facilitator Comments
-      hint: null
+      label: Problems Observed During the Drill
+      hint: Confusion at exits, bottlenecks, missed roll calls, or equipment faults.
       type: text
       options: []
       required: false
     - id: 8
       name: emergency_evacuation_drill_participant_comments
-      label: Participant Comments
-      hint: null
+      label: Participant Feedback Summary
+      hint: Recurring comments heard from participants during the debrief.
       type: text
       options: []
       required: false
     - id: 9
       name: emergency_evacuation_drill_suggestions
       label: Suggestions for Improvement
-      hint: null
+      hint: Specific changes to timing, routes, signage, communication, or training before the next drill.
       type: text
       options: []
       required: false

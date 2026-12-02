@@ -1,64 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: pre-complaint-intake-form
+    title: Pre-Complaint Intake Form
     pages:
     - id: 1
-      name: incident_details
-      label: Incident Details
-      hint: null
+      name: reporter_name
+      label: Your Name
+      hint: Who should we contact about this issue?
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date_incident_happened
-      label: Date Incident Happened
-      hint: null
-      type: date
+      name: reporter_email
+      label: Email Address
+      hint: We will acknowledge your report and follow up here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: time_incident_happened
-      label: Time Incident Happened
-      hint: null
-      type: time
+      name: reporter_phone
+      label: Phone Number
+      hint: Optional, if you would rather discuss by phone.
+      type: text
       options: []
       required: false
     - id: 4
-      name: report_who_reported
-      label: Report Who Reported
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: resolution_outcome
-      label: Resolution Outcome
-      hint: null
+      name: reporting_as
+      label: Are you reporting as a customer or a staff member?
+      hint: This helps us route your report to the right team.
       type: select_one
       options:
-      - resolved
-      - ongoing
-      - pending
+      - Customer or Client
+      - Employee or Staff Member
+      - Contractor or Vendor
+      - Other
       required: true
+    - id: 5
+      name: incident_date
+      label: When did the issue happen?
+      hint: The most recent occurrence, or the first one if it has repeated.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: incident_time
+      label: Roughly what time did it happen?
+      hint: Your best estimate is fine.
+      type: time
+      options: []
+      required: false
     - id: 7
-      name: customer_contact_info
-      label: Customer Contact Info
-      hint: null
+      name: location_or_channel
+      label: Where did this happen?
+      hint: Which branch, department, website page, or phone line was involved?
       type: text
       options: []
       required: false
     - id: 8
-      name: staff_contact_info
-      label: Staff Contact Info
-      hint: null
+      name: issue_summary
+      label: What happened?
+      hint: Describe the problem in your own words. Include what was said or done and how it affected you.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: issue_status
+      label: Is this issue still happening?
+      hint: This tells us how urgently to act.
+      type: select_one
+      options:
+      - 'Yes, It Is Ongoing'
+      - 'No, It Was a One-Time Issue'
+      - Not Sure
+      required: true
+    - id: 10
+      name: desired_resolution
+      label: What would resolve this for you?
+      hint: For example, an apology, a refund, a policy change, or simply being heard.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: prior_contact
+      label: Have you already spoken to someone about this?
+      hint: Tell us who you contacted, when, and what response you received, if any.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: witnesses_or_evidence
+      label: Are there witnesses or evidence we should know about?
+      hint: Names of witnesses, receipts, photos, screenshots, or reference numbers. List them here.
       type: text
       options: []
       required: false

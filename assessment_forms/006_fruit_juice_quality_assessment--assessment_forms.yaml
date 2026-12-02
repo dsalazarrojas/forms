@@ -1,190 +1,149 @@
 inputSchema:
   type: object
   properties:
-    title: fruit_juice_quality_assessment
+    title: Fruit Juice Quality Assessment
     pages:
     - id: 1
-      name: intro
-      label: fruit_juice_quality_assessment
-      hint: null
-      type: note
+      name: sample_name
+      label: Sample or Product Name
+      hint: The name or code of the fruit juice batch being assessed.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: fruit_juice_name
-      label: fruit_juice_name
-      hint: null
+      name: batch_number
+      label: Batch or Lot Number
+      hint: The production batch or lot this sample came from, if you have it.
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
-      name: color
-      label: color
-      hint: null
-      type: select_one
-      options:
-      - Apple
-      - Banana
-      - Orange
-      required: false
-    - id: 4
-      name: aroma
-      label: aroma
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: taste
-      label: taste
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: appearance
-      label: appearance
-      hint: null
-      type: select_multiple
-      options:
-      - Clean
-      - Cloudy
-      - Dirty
-      required: false
-    - id: 7
-      name: texture
-      label: texture
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: consistency
-      label: consistency
-      hint: null
-      type: select_one
-      options:
-      - Firm
-      - Soft
-      required: true
-    - id: 9
-      name: quality
-      label: quality
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: fruit_juice_date
-      label: fruit_juice_date
-      hint: null
+      name: sample_date
+      label: Sample Collection Date
+      hint: The date the sample was collected for assessment.
       type: date
       options: []
-      required: false
-    - id: 12
-      name: fruit_juice_time
-      label: fruit_juice_time
-      hint: null
+      required: true
+    - id: 4
+      name: sample_time
+      label: Sample Collection Time
+      hint: The time the sample was collected, if it matters for your records.
       type: time
       options: []
       required: false
-    - id: 13
-      name: fruit_juice_email
-      label: fruit_juice_email
-      hint: null
-      type: email
+    - id: 5
+      name: appearance
+      label: Appearance
+      hint: What the juice looks like in the container.
+      type: select_one
+      options:
+      - Clear
+      - Slightly cloudy
+      - Cloudy
+      - Sediment present
+      - Other
+      required: true
+    - id: 6
+      name: color_assessment
+      label: Color Assessment
+      hint: Describe the expected color for this juice and whether the sample matches it.
+      type: text
       options: []
       required: false
+    - id: 7
+      name: aroma
+      label: Aroma
+      hint: The smell of the juice compared with what is typical for this product.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Acceptable
+      - Poor
+      - Unacceptable
+      required: true
+    - id: 8
+      name: taste
+      label: Taste
+      hint: Flavor balance and whether any off-flavors are present.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Acceptable
+      - Poor
+      - Unacceptable
+      required: true
+    - id: 9
+      name: texture_consistency
+      label: Texture and Consistency
+      hint: The mouthfeel and thickness of the juice.
+      type: select_one
+      options:
+      - Smooth and uniform
+      - Slightly pulpy
+      - Thick or gelatinous
+      - Thin or watery
+      - Gritty
+      - Other
+      required: true
+    - id: 10
+      name: quality_rating
+      label: Overall Quality Rating
+      hint: Your overall rating of the sample against the expected standard.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Acceptable
+      - Poor
+      - Unacceptable
+      required: true
+    - id: 11
+      name: defects
+      label: Observed Defects
+      hint: Select any defects you noticed in the sample.
+      type: select_multiple
+      options:
+      - None observed
+      - Off-flavor
+      - Discoloration
+      - Separation
+      - Packaging damage
+      - Contamination suspected
+      - Other
+      required: true
+    - id: 12
+      name: corrective_action
+      label: Corrective Action Needed
+      hint: What should happen to this batch based on the assessment.
+      type: select_one
+      options:
+      - None
+      - Quarantine batch
+      - Rework
+      - Discard
+      - Re-test required
+      - Other
+      required: false
+    - id: 13
+      name: assessor_name
+      label: Assessor Name
+      hint: The person who performed the assessment.
+      type: text
+      options: []
+      required: true
     - id: 14
-      name: fruit_juice_phone
-      label: fruit_juice_phone
-      hint: null
+      name: assessor_contact
+      label: Assessor Contact
+      hint: Email or extension where the assessor can be reached, if needed.
       type: text
       options: []
       required: false
     - id: 15
-      name: email_sent
-      label: email_sent
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: phone_sent
-      label: phone_sent
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: submitted_at
-      label: submitted_at
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 19
       name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submitter_email
-      label: submited_by_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 21
-      name: submitter_phone
-      label: submited_by_phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: submitter_name
-      label: submited_by_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: submitted
-      label: submitted
-      hint: null
-      type: select_one
-      options:
-      - Not Submitted
-      - Submitted
-      required: true
-    - id: 24
-      name: fruit_juice_rating
-      label: fruit_juice_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: comments_2
-      label: comments_2
-      hint: null
+      label: Comments
+      hint: Any additional observations about the sample or the assessment.
       type: text
       options: []
       required: false

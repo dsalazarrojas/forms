@@ -1,92 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: ethical_compliance_acknowledgement_form
+    title: Ethical Compliance Acknowledgement Form
     pages:
     - id: 1
       name: employee_name
-      label: Employee Name
-      hint: null
+      label: Employee Full Name
+      hint: Enter your full legal name as it appears in HR records.
       type: text
       options: []
       required: true
     - id: 2
-      name: job_title
-      label: Job Title
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID or staff number.
       type: text
       options: []
       required: true
     - id: 3
-      name: company_address
-      label: Company Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter your current job title.
       type: text
       options: []
       required: true
+    - id: 4
+      name: department
+      label: Department
+      hint: Enter your department or business unit.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: acknowledgement_date
+      label: Acknowledgement Date
+      hint: Select the date you are completing this acknowledgement.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: code_version
+      label: Code of Conduct Version Acknowledged
+      hint: Enter the version or effective date of the code you reviewed, if shown on the document.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: acknowledgement_status
+      label: Acknowledgement Statement
+      hint: Confirm your understanding of the code of conduct.
+      type: select_one
+      options:
+      - I have read, understood, and agree to comply with the Code of Conduct
+      - I have read the Code and have questions I would like to discuss
+      - I do not agree to the Code as written
+      required: true
     - id: 8
-      name: employee_code_of_conduct
-      label: Employee Code of Conduct
-      hint: null
+      name: questions_or_comments
+      label: Questions or Comments
+      hint: Use this space to note any questions about the code or to explain why you cannot agree, if applicable.
       type: text
       options: []
       required: false
     - id: 9
-      name: acknowledgement_status
-      label: Acknowledgement Status
-      hint: null
-      type: select_one
-      options:
-      - Fully Understand
-      - Partially Understand
-      - Not At All
-      required: true
-    - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: text
+      name: employee_email
+      label: Work Email
+      hint: Enter your work email for acknowledgement records.
+      type: email
       options: []
       required: false
-    - id: 11
-      name: signed_at
-      label: Signed
-      hint: null
-      type: time
+    - id: 10
+      name: signature_name
+      label: Signature (Type Full Name)
+      hint: Type your full legal name to confirm this acknowledgement.
+      type: text
       options: []
       required: true
-    - id: 12
-      name: signed_by
-      label: Signed by
-      hint: null
-      type: text
+    - id: 11
+      name: signature_date
+      label: Signature Date
+      hint: Select the date you are signing.
+      type: date
       options: []
       required: true

@@ -1,44 +1,33 @@
-# label_adhesion_quality_report_form - Help Guide
+# Label Adhesion Quality Report Form - Help Guide
 
 ## Purpose
-The Label Adhesion Quality Report Form is designed to collect data on the adhesion quality of a product's label. This form gathers information on the label's adhesion to the product, including the category, product description, test results, and testing details.
+This form documents the results of a label adhesion quality test for a specific product and label combination. Quality technicians and packaging teams use it to record the product, label and surface materials, test method, outcome, and who performed the test so failures can be traced and corrected.
 
 ## How To Complete This Form
-1. Begin by entering the category of the product being tested in the "Category" field.
-2. If applicable, provide a product description in the "Product Description" field.
-3. Indicate whether the label adhesion test was performed ("Yes" or "No") in the "Location of Label Adhesion Test" field.
-4. Specify the result of the test ("Yes" or "No") in the "Label Adhesion Test Result" field. If applicable, provide a detailed description of the test result in the "Label Adhesion Test Result Description" field.
-5. Enter the size of the product label in the "Product Label Size" field.
-6. Enter the color of the product label in the "Product Label Color" field (optional).
-7. Select the person who performed the test in the "Tested By" field, and enter the date the test was performed in the "Tested On" field.
-8. Enter the title of the person who performed the test in the "Tested By Title" field (optional).
-9. Select the department of the person who performed the test in the "Tested By Department" field (optional).
-10. If the product was tested by multiple individuals, select the relevant options in the "Prophets" field.
-11. Provide any comments or notes in the "Comments" field.
-12. If relevant, upload an attachment in the "Attachment" field, and specify its type and size in the "Attachment Type", "Attachment Url", "Attachment Size", "Attachment Data" fields.
-13. Enter any additional notes or details in the "Notes" field.
+1. Identify the product and label — enter the product name, category, label size, and label and surface materials.
+2. Select the test method used and record the overall result; add details about what was observed.
+3. Enter the tester's name, test date, and department, then describe any corrective action and add comments if needed.
 
 ## Field-by-Field Explanation
+* **Product Name** (`product_name`, text, required): Exact product name as printed on the label.
+* **Product Category** (`product_category`, text, optional): General category such as beverage or cosmetic packaging.
+* **Label Size** (`label_size`, text, required): Dimensions of the label, e.g., 50 x 80 mm.
+* **Label Material** (`label_material`, text, optional): Substrate of the label itself, e.g., BOPP or paper.
+* **Surface Material** (`surface_material`, text, required): Substrate the label is adhered to, e.g., glass or PET.
+* **Test Method** (`test_method`, select_one, required): Peel Test, Cross-Cut Test, Loop Tack Test, Visual Inspection, or Other.
+* **Test Result** (`test_result`, select_one, required): Pass, Fail, or Conditional Pass.
+* **Result Details** (`result_details`, text, optional): Observed behavior such as edge lift, bubbling, or residue.
+* **Tested By** (`tested_by`, text, required): Name of the tester for traceability.
+* **Test Date** (`test_date`, date, required): When the test was conducted.
+* **Department** (`department`, text, optional): Lab or department responsible.
+* **Corrective Action Taken** (`corrective_action`, text, optional): Follow-up for failed or conditional results.
+* **Additional Comments** (`comments`, text, optional): Extra context not captured above.
 
-* **Category** (`category`, text, required): Enter the category of the product being tested.
-* **Location of Label Adhesion Test** (`label_adhesion_test_location`, select_one, required): Indicate whether the label adhesion test was performed.
-* **Label Adhesion Test Result** (`label_adhesion_test_result`, select_multiple, required): Specify the result of the test.
-* **Product Description** (`product_description`, text, optional): Provide a product description (if applicable).
-* **Product Label Size** (`product_label_size`, text, required): Enter the size of the product label.
-* **Product Label Color** (`product_label_color`, text, optional): Enter the color of the product label (if applicable).
-* **Tested By** (`tested_by`, text, required): Select the person who performed the test.
-* **Tested On** (`tested_on`, date, required): Enter the date the test was performed.
-* **Tested By Title** (`tested_by_title`, text, optional): Enter the title of the person who performed the test.
-* **Tested By Department** (`tested_by_department`, text, optional): Select the department of the person who performed the test.
-* **Prophets** (`prophets`, select_multiple, required): Select the individuals who tested the product.
-* **Comments** (`comments`, text, optional): Provide any comments or notes.
-* **Attachment** (`attachment`, text, optional): Upload an attachment (if applicable).
-* **Attachment Type** (`attachment_type`, text, optional): Specify the type of attachment.
-* **Attachment Url** (`attachment_url`, text, optional): Enter the URL of the attachment.
-* **Attachment Size** (`attachment_size`, text, optional): Enter the size of the attachment.
-* **Attachment Data** (`attachment_data`, text, optional): Enter any data related to the attachment.
-* **Notes** (`notes`, text, optional): Enter any additional notes or details.
-* **Label Adhesion Test Notes** (`label_adhesion_test_notes`, text, optional): Enter any notes or details related to the label adhesion test.
-* **Attachment Url Type** (`attachment_url_type`, text, optional): Specify the type of attachment URL.
-* **Attachment Data Type** (`attachment_data_type`, text, optional): Enter any data related to the attachment.
-* **Attachment Size Type** (`attachment_size_type`, text, optional): Enter the type of attachment size.
+## Tips
+* Record one label-product combination per submission so results stay traceable.
+* Be specific in result details — "slight edge lift after 24 hours at 40 C" is more useful than "failed."
+
+## Before Publishing
+* **A Pass result is not a blanket certification.** It reflects only the tested sample, method, and conditions described — do not present it as a guarantee of adhesion across all batches, environments, or shelf lives.
+* **Keep testing reproducible.** Define the test method, dwell time, temperature, and humidity in a separate procedure and reference it from this report rather than relying on the form alone.
+* **Route failures, not just file them.** Require that Fail and Conditional Pass results trigger a documented corrective action and, where applicable, a hold on shipment until re-testing is complete.

@@ -1,197 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: minors_covid_19_liability_release_waiver
+    title: Minor COVID-19 Liability Release Waiver
     pages:
     - id: 1
-      name: minors_covid_19_liability
-      label: minor_covid_19_liability
-      hint: null
+      name: minor_name
+      label: Minor Full Name
+      hint: Full legal name of the child this waiver covers.
       type: text
       options: []
       required: true
     - id: 2
-      name: consent
-      label: consent
-      hint: null
-      type: text
+      name: minor_dob
+      label: Minor Date of Birth
+      hint: Used to confirm the participant is a minor and that the signer is authorized.
+      type: date
       options: []
       required: true
     - id: 3
-      name: contact_information
-      label: contact_information
-      hint: null
-      type: select_multiple
-      options:
-      - Parent Name
-      - Parent Email
-      - Parent Phone
-      - Minor Name
-      - Minor Date of Birth
-      - Guardian Name
-      - Guardian Phone
-      - Emergency Contact Name
-      - Emergency Contact Phone
-      required: false
-    - id: 4
-      name: medical_conditions
-      label: medical_conditions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: insurance
-      label: insurance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: vaccine_info
-      label: vaccine_info
-      hint: null
+      name: guardian_name
+      label: Parent or Guardian Full Name
+      hint: Must be a parent or legal guardian authorized to sign on the minor's behalf.
       type: text
       options: []
       required: true
+    - id: 4
+      name: activity
+      label: Program or Activity Covered
+      hint: Name the camp, class, league, or event the minor will attend, plus session dates if known.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: covid_status
+      label: COVID-19 Vaccination Status
+      hint: Optional. Some programs collect this for planning only; you may decline to answer.
+      type: select_one
+      options:
+      - Fully vaccinated
+      - Partially vaccinated
+      - Not vaccinated
+      - Prefer not to answer
+      required: false
+    - id: 6
+      name: symptom_check
+      label: Current Symptom Check
+      hint: Answer for how the minor feels today. Anyone with symptoms should stay home regardless of this waiver.
+      type: select_one
+      options:
+      - No symptoms
+      - Symptoms present
+      - Unsure
+      required: true
     - id: 7
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
+      name: health_conditions
+      label: Health Conditions Staff Should Know About
+      hint: Conditions that raise COVID-19 risk, such as asthma or diabetes. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 8
-      name: emergency_contact_info
-      label: emergency_contact_info
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: An adult other than the signing guardian who can pick up the minor if needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: medical_info
-      label: medical_info
-      hint: null
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Relationship to the minor, such as grandparent, aunt, or neighbor.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: insurance_info
-      label: insurance_info
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A phone number staff can reach during program hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: select_multiple
-      options:
-      - Parent Name
-      - Parent Email
-      - Parent Phone
+      name: insurance
+      label: Insurance Provider
+      hint: Optional. Insurer name only. Do not enter policy or member ID numbers.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: minor_covid_status
-      label: minor_covid_status
-      hint: null
+      name: risk_acknowledgment
+      label: Risk Acknowledgement
+      hint: Confirm only after reading the program's written COVID-19 safety notice. A copy must be available to you before signing.
       type: select_one
       options:
-      - 'No'
-      - 'Yes'
-      - Unknown
-      required: false
+      - I acknowledge the COVID-19 risks described in the program notice
+      - I have not read the notice yet
+      required: true
     - id: 13
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: emergency_contact_emergency_contact_name
-      label: emergency_contact_emergency_contact_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: vaccine_side_effects
-      label: vaccine_side_effects
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: emergency_contact_address
-      label: emergency_contact_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: emergency_contact_relationship_name
-      label: emergency_contact_relationship_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: minor_covid_19_vaccine
-      label: minor_covid_19_vaccine
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: minor_covid_19_vaccine_dose
-      label: minor_covid_19_vaccine_dose
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: vaccine_info_2
-      label: vaccine_info_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: minor_covid_vaccine_doses
-      label: minor_covid_vaccine_doses
-      hint: null
-      type: select_multiple
+      name: release_agreement
+      label: Release of Claims
+      hint: Agreeing means you give up certain legal claims related to COVID-19 exposure during the activity. Read the full waiver text before deciding.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - I agree to the release of claims
+      - I do not agree
+      required: true
+    - id: 14
+      name: signature
+      label: Parent or Guardian Signature
+      hint: Type your full legal name exactly as entered above. Typing your name acts as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: signature_date
+      label: Date Signed
+      hint: The date you signed this waiver.
+      type: date
+      options: []
+      required: true
+    - id: 16
+      name: guardian_questions
+      label: Questions or Notes for Staff
+      hint: Anything the program should know, such as pickup restrictions or accommodation requests.
+      type: text
+      options: []
       required: false
-    - id: 23
-      name: minor_covid_19_dose_number
-      label: minor_covid_19_dose_number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: minor_covid_19_vaccine_type
-      label: minor_covid_19_vaccine_type
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: minor_covid_19_dosage
-      label: minor_covid_19_dosage
-      hint: null
-      type: number
-      options: []
-      required: true

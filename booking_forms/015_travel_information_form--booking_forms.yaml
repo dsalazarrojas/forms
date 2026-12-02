@@ -1,198 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: travel-information-form
+    title: Travel Information Form
     pages:
     - id: 1
-      name: trip_details
-      label: Trip Details
-      hint: null
+      name: traveler_name
+      label: Traveler Full Name
+      hint: Enter the full name of the person traveling
       type: text
       options: []
       required: true
     - id: 2
-      name: trip_date
-      label: Trip Date
-      hint: null
+      name: traveler_email
+      label: Traveler Email
+      hint: Enter the email for travel confirmations and updates
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: traveler_phone
+      label: Traveler Phone
+      hint: Enter a phone number for travel-day coordination
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: trip_purpose
+      label: Purpose of Travel
+      hint: Briefly describe why you are traveling (e.g., business meeting, conference, training)
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: destination
+      label: Destination
+      hint: Enter the city or location you are traveling to
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: departure_date
+      label: Departure Date
+      hint: Select your departure date
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: return_date
+      label: Return Date
+      hint: Select your return date (leave flexible if one-way)
       type: date
       options: []
       required: false
-    - id: 3
-      name: trip_duration
-      label: Duration
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: destination
-      label: Destination
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: travel_purpose
-      label: Travel Purpose
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: travel_agency
-      label: Travel Agency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: travel_method
-      label: Travel Method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
     - id: 8
-      name: traveler_contact_info
-      label: Traveler Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: travel_method
+      label: Method of Travel
+      hint: Select how you will travel
+      type: select_one
+      options:
+      - Air
+      - Rail
+      - Car / Rental Car
+      - Bus
+      - Other
+      required: true
     - id: 9
-      name: travel_documents
-      label: Travel Documents
-      hint: null
+      name: travel_agency
+      label: Travel Agency or Booker
+      hint: Enter the agency or person handling bookings, if any
       type: text
       options: []
       required: false
     - id: 10
-      name: trip_leader
-      label: Trip Leader
-      hint: null
-      type: text
-      options: []
+      name: accommodation_needed
+      label: Accommodation Needed
+      hint: Select whether you need help arranging lodging
+      type: select_one
+      options:
+      - Yes — please arrange accommodation
+      - No — I will arrange my own
+      - Not sure yet
       required: false
     - id: 11
-      name: trip_status
-      label: Trip Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: estimated_cost
+      label: Estimated Travel Cost
+      hint: Enter the estimated total cost for this trip
+      type: number
+      options: []
       required: false
     - id: 12
-      name: trip_category
-      label: Trip Category
-      hint: null
-      type: text
-      options: []
+      name: currency
+      label: Currency
+      hint: Select the currency for the estimated cost
+      type: select_one
+      options:
+      - USD
+      - EUR
+      - GBP
+      - CAD
+      - Other
       required: false
     - id: 13
-      name: travel_cost
-      label: Travel Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: travel_currency
-      label: Travel Currency
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: travel_destination
-      label: Travel Destination
-      hint: null
+      name: trip_notes
+      label: Additional Trip Details
+      hint: Add passport, visa, accessibility, or itinerary notes relevant to the trip
       type: text
       options: []
-      required: false
-    - id: 16
-      name: travel_duration2
-      label: Duration 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: travel_duration3
-      label: Duration 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: travel_duration4
-      label: Duration 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: travel_duration5
-      label: Duration 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: trip_date_1
-      label: Trip Date 1
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: trip_date_2
-      label: Trip Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: trip_duration_2
-      label: Trip Duration 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: trip_duration_3
-      label: Trip Duration 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: trip_status_2
-      label: Trip Status 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: trip_status_3
-      label: Trip Status 3
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false

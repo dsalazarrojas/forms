@@ -1,193 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: r_and_r_form
+    title: Rewards and Recognition Nomination Form
     pages:
     - id: 1
       name: employee_name
-      label: employee_name
-      hint: null
+      label: Employee Name
+      hint: Enter the full name of the employee being nominated.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: employee_id
+      label: Employee ID
+      hint: Enter the employee's ID number, if known.
       type: text
       options: []
       required: false
-    - id: 2
-      name: award_date
-      label: award_date
-      hint: null
-      type: date
-      options: []
-      required: true
     - id: 3
+      name: employee_title
+      label: Job Title
+      hint: Enter the nominee's current job title.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: employee_department
+      label: Department
+      hint: Enter the department or team name.
+      type: text
+      options: []
+      required: false
+    - id: 5
       name: award_type
-      label: award_type
-      hint: null
+      label: Award Type
+      hint: Choose the award category for this nomination.
       type: select_one
       options:
       - Team Lead Award
       - Manager Award
       - President's Award
-      required: true
-    - id: 4
-      name: award_justification
-      label: award_justification
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: employee_id
-      label: employee_id
-      hint: null
-      type: number
-      options: []
+      - Peer Recognition Award
       required: true
     - id: 6
-      name: manager_name
-      label: manager_name
-      hint: null
+      name: award_justification
+      label: Reason for Nomination
+      hint: Describe the achievement or behavior being recognized in 2-4 sentences.
       type: text
-      options: []
-      required: false
-    - id: 7
-      name: employee_title
-      label: employee_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: manager_email
-      label: manager_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: employee_department
-      label: employee_department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: award_value
-      label: award_value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: nomination_date
-      label: nomination_date
-      hint: null
-      type: date
       options: []
       required: true
-    - id: 12
-      name: nomination_status
-      label: nomination_status
-      hint: null
+    - id: 7
+      name: award_recipient_type
+      label: Recipient Type
+      hint: Is this award for an individual, a team, or a department?
       type: select_one
       options:
-      - Pending
-      - Approved
-      - Denied
-      required: true
-    - id: 13
-      name: manager_comments
-      label: manager_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: employee_comments
-      label: employee_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: award_recipient
-      label: award_recipient
-      hint: null
-      type: select_multiple
-      options:
-      - Employee
+      - Individual
       - Team
       - Department
       required: true
-    - id: 16
-      name: recognition_date
-      label: recognition_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
+    - id: 8
       name: recognition_type
-      label: recognition_type
-      hint: null
+      label: Recognition Type
+      hint: Choose whether the recognition is monetary or non-monetary.
       type: select_one
       options:
       - Monetary
       - Non-Monetary
-      required: true
-    - id: 18
-      name: recognition_value
-      label: recognition_value
-      hint: null
-      type: number
-      options: []
       required: false
-    - id: 19
-      name: recognition_status
-      label: recognition_status
-      hint: null
-      type: select_one
-      options:
-      - Not Yet Recognized
-      - Already Recognized
-      required: false
-    - id: 20
-      name: form_submitted_by
-      label: form_submitted_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: form_submitted_by_email
-      label: form_submitted_by_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: form_completed_by
-      label: form_completed_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_completed_by_email
-      label: form_completed_by_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: date_completed
-      label: date_completed
-      hint: null
+    - id: 9
+      name: nomination_date
+      label: Nomination Date
+      hint: Date you are submitting this nomination.
       type: date
       options: []
       required: true
-    - id: 25
-      name: form_version
-      label: form_version
-      hint: null
+    - id: 10
+      name: manager_name
+      label: Nominator Name
+      hint: Enter your full name as the person submitting this nomination.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: manager_email
+      label: Nominator Email
+      hint: Enter your work email so the review team can contact you.
+      type: email
+      options: []
+      required: true
+    - id: 12
+      name: manager_comments
+      label: Additional Comments
+      hint: Add any supporting details or examples not covered above.
       type: text
       options: []
       required: false

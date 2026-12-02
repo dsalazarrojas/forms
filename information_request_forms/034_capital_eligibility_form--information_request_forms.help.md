@@ -1,46 +1,58 @@
 # Capital Eligibility Form - Help Guide
+
 ## Purpose
-The Capital Eligibility Form is a tool used to determine if your business qualifies for capital funding. It will ask you for information about your business operations, financial history, and capital requirements.
+
+This form is a screening tool that collects the information a lender or investor needs to assess whether your business may qualify for capital funding: who owns the business, how long it has operated, its revenue and profitability, credit standing, existing debt, and available collateral. It is completed by the business owner or the applicant seeking financing. The form gathers your financial information and the amount and purpose of the capital you are requesting so your eligibility can be reviewed.
 
 ## How To Complete This Form
 
-1. **Read the form carefully**: Before starting, review the form to understand what information is required and why.
-2. **Fill in your personal and business information**: Provide your first name, last name, date of birth, email address, phone number, and other personal details.
-3. **Enter your business details**: Provide your business name, type, address, city, state, zip code, and years in business.
-4. **Provide financial information**: Enter your annual revenue, revenue trend, profitability status, personal credit score, business credit score, and total outstanding debt.
-5. **Describe your financial situation**: Select your credit history, outstanding debt, and other financial details.
-6. **Specify your capital needs**: Choose a purpose for the capital you're seeking and describe how you plan to use the funds.
-7. **Submit your application**: Once you've filled out all the required fields, click the submit button to review and submit your application.
+1. Read the form through first so you know what information to gather.
+2. Enter your personal details (name, date of birth, email, and phone) as they appear on your identification.
+3. Provide your business details: company name, business type, address, and how long the business has been operating.
+4. Enter your financial information: last year's annual revenue, revenue trend, profitability, credit scores, and credit history.
+5. List your outstanding debt and any assets that could be used as collateral.
+6. State the capital amount you are requesting, the purpose, a detailed use of funds, and your expected repayment timeline, then submit.
 
 ## Field-by-Field Explanation
 
-* **First Name**: Enter your first name as it appears on your government ID.
-* **Last Name**: Enter your last name as it appears on your government ID.
-* **Date of Birth**: Enter your birthdate (mm/dd/yyyy).
-* **Email Address**: Enter your email address where you can be contacted.
-* **Phone Number**: Enter your contact phone number.
-* **Company Name**: Enter your business name.
-* **Business Type**: Select the type of business you have (e.g., Sole Proprietorship, Partnership, LLC, etc.).
-* **Business Address**: Enter your business address.
-* **City**: Enter the city where your business is located.
-* **State/Province**: Enter the state or province where your business is located.
-* **Zip/Postal Code**: Enter the zip code of your business location.
-* **Years in Business**: Enter the number of years your business has been in operation.
-* **Business Start Date**: Enter the date your business started.
-* **Annual Revenue (Last Year)**: Enter the dollar amount of your business's revenue for the previous year.
-* **Revenue Trend**: Select the trend of your revenue (e.g., Growing steadily, Growing rapidly, Stable, Declining, Uncertain).
-* **Profitability Status**: Select your profit status (e.g., Highly Profitable, Profitable, Break-even, Minor losses, Significant losses).
-* **Personal Credit Score**: Select your credit score (e.g., 750 plus, 700-749, 650-699, etc.).
-* **Business Credit Score**: If available, select your business credit score (e.g., Strong, Good, Fair, Poor).
-* **Credit History**: Select your credit history (e.g., Excellent - No delinquencies, Good - Minor issues resolved, Fair - Some late payments, etc.).
-* **Total Outstanding Debt**: Enter the dollar amount of your outstanding debt.
-* **Monthly Debt Obligations**: Enter the total monthly payments you make on your debt.
-* **Property Owned**: Select if you own property or not.
-* **Approximate Property Value**: If you own property, enter the approximate value.
-* **Other Collateral**: If you have other collateral, describe it.
-* **Capital Amount Requested**: Enter the dollar amount of capital you are seeking.
-* **Purpose of Capital**: Select the purpose of the capital you are seeking (e.g., Working capital, Equipment purchase, etc.).
-* **Detailed Use of Funds**: Describe how you plan to use the capital funds.
-* **Expected Repayment Timeline**: Select the expected time it will take to repay the capital amount.
+- **First Name**: Your first name as it appears on your government ID.
+- **Last Name**: Your last name as it appears on your government ID.
+- **Date of Birth**: Your date of birth.
+- **Email Address**: The email address where you want to be contacted about eligibility.
+- **Phone Number**: A phone number where you can be reached.
+- **Company Name**: The full legal name of your business.
+- **Business Type**: The legal structure of your business (Sole Proprietorship, Partnership, LLC, S-Corporation, C-Corporation, Non-profit, or Other).
+- **Business Address**: The primary address of your business.
+- **City**: The city where your business is located.
+- **State/Province**: The state or province where your business is located.
+- **ZIP or Postal Code**: The ZIP or postal code of your business location.
+- **Years in Business**: How many years your business has been operating.
+- **Business Start Date**: The date your business started operating.
+- **Annual Revenue (Last Year)**: Last year's annual revenue in dollars.
+- **Revenue Trend**: How your revenue has changed over the last year.
+- **Profitability Status**: Your business's current profitability.
+- **Personal Credit Score**: The range that best matches your approximate personal credit score.
+- **Business Credit Score**: Your business credit score range, if your business has one.
+- **Credit History**: The option that best describes your credit history.
+- **Total Outstanding Debt**: The total dollar amount of outstanding business debt.
+- **Monthly Debt Obligations**: The total of your monthly debt payments in dollars.
+- **Do you own real estate or property?**: Whether you own real estate or property that could be used as collateral.
+- **Approximate Property Value**: The approximate value of the property, if owned.
+- **Other Collateral Available**: Other assets that could be offered as collateral, such as vehicles or equipment.
+- **Capital Amount Requested**: The dollar amount of capital you are requesting.
+- **Purpose of Capital**: The main purpose of the capital (Working capital, Equipment purchase, Expansion, Debt consolidation, Inventory, Marketing, Payroll, or Other).
+- **Detailed Use of Funds**: How the funds will be used, in detail.
+- **Expected Repayment Timeline**: How long you expect it will take to repay the capital.
 
-Note: This guide is intended to be a general help guide and may require additional guidance based on the specific requirements of the financial institution or entity providing the capital.
+## Before publishing
+
+- This form is an intake and screening tool only. Completing it does not guarantee eligibility or approval for capital, and the form does not imply that any lender, investor, or regulator endorses it or your application.
+- Revenue, credit scores, debt, and collateral are self-reported in this form and must be verified with supporting documents before any funding decision; adjust the form or its instructions to require those documents in your workflow.
+- Make clear who is collecting the information, how it will be used, and how long it will be retained, and follow the financial-privacy rules that apply in your jurisdiction before storing sensitive financial data.
+- The form is not legal, tax, or investment advice; recommend that applicants consult a qualified advisor if they need guidance on their situation.
+
+## Tips
+
+* Gather your business and financial records before you start so you can answer accurately in one sitting.
+* Be honest about credit, debt, and revenue — inaccurate figures are usually discovered during verification and can hurt your application.
+* If you are unsure about a credit score or financial figure, use the Unsure option or leave a note rather than guessing.

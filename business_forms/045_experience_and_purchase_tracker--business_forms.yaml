@@ -1,84 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: experience_and_purchase_tracker
+    title: Customer Experience and Purchase Tracker
     pages:
     - id: 1
       name: customer_info
-      label: Customer Info
-      hint: null
+      label: Customer Name
+      hint: Enter the customer's full name for this visit record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: experience_date
-      label: Experience Date
-      hint: null
+      label: Visit Date
+      hint: Date when the customer experience occurred
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: purchase_amount
       label: Purchase Amount
-      hint: null
+      hint: Total amount spent, numbers only without currency symbol
       type: number
       options: []
       required: false
     - id: 4
       name: purchase_details
-      label: Purchase Details
-      hint: null
+      label: Items or Services Purchased
+      hint: List what was purchased, for example 2x monthly plan or Blue Jacket Size M
       type: text
       options: []
       required: false
     - id: 5
       name: customer_experience
-      label: Customer Experience
-      hint: null
+      label: Experience Summary
+      hint: Brief summary of the interaction, for example quick in-store pickup or long wait for support
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: purchase_type
-      label: Purchase Type
-      hint: null
+      label: Purchase Completed?
+      hint: Did the customer complete a purchase during this interaction?
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Browse only
       required: false
     - id: 7
       name: sales_person
-      label: Sales Person
-      hint: null
+      label: Assisted By
+      hint: Name of the staff member who handled this customer
       type: text
       options: []
       required: false
     - id: 8
       name: customer_feedback
       label: Customer Feedback
-      hint: null
+      hint: Direct quote or paraphrase of what the customer said about the experience
       type: text
       options: []
       required: false
     - id: 9
       name: notes
-      label: Notes
-      hint: null
+      label: Internal Notes
+      hint: Follow-up actions or context for the team, not shown to the customer
       type: note
       options: []
       required: false
     - id: 10
       name: experience_time
-      label: Experience Time
-      hint: null
+      label: Visit Time
+      hint: Approximate time of the experience
       type: time
       options: []
       required: false
     - id: 11
       name: experience_location
-      label: Experience Location
-      hint: null
+      label: Location or Channel
+      hint: Where the experience happened, for example Main Store, Website Chat, or Phone
       type: text
       options: []
       required: false

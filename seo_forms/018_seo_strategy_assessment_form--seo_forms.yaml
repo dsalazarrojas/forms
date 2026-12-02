@@ -1,222 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: seo_strategy_assessment_form
+    title: SEO Strategy Assessment Form
     pages:
     - id: 1
-      name: user_input
-      label: user_input
-      hint: null
+      name: business_name
+      label: Business Name
+      hint: Enter the name of the company or website the assessment is for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: seo_audit
-      label: seo_audit
-      hint: null
-      type: select_multiple
-      options:
-      - keyword research
-      - technical audit
-      - content audit
-      required: false
-    - id: 3
-      name: website_performance
-      label: website_performance
-      hint: null
-      type: number
+      name: contact_email
+      label: Contact Email
+      hint: We will send the assessment results and any follow-up questions to this address.
+      type: email
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: website_url
+      label: Website URL
+      hint: Paste the full address of the site you want assessed, for example https://www.example.com.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: keyword_research
-      label: keyword_research
-      hint: null
-      type: select_multiple
-      options:
-      - keyword1
-      - keyword2
-      - keyword3
+      name: industry
+      label: Industry or Niche
+      hint: Optional. Describe your business area, such as home services, e-commerce, or healthcare, so the review can use relevant examples.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: technical_audits
-      label: technical_audits
-      hint: null
+      name: primary_goals
+      label: Primary SEO Goals
+      hint: Select the outcomes that matter most to your business. Choose all that apply.
       type: select_multiple
       options:
-      - audit1
-      - audit2
-      - audit3
-      required: false
+      - Increase organic traffic
+      - More leads or sales
+      - Brand awareness
+      - Local search visibility
+      - Online store sales
+      - Other
+      required: true
     - id: 6
-      name: content_audits
-      label: content_audits
-      hint: null
-      type: select_multiple
+      name: current_organic_traffic
+      label: Current Monthly Organic Traffic
+      hint: Estimate how many visits your site gets from search results each month. Select the closest option.
+      type: select_one
       options:
-      - audit1
-      - audit2
-      - audit3
+      - Under 1,000 visits
+      - 1,000 to 10,000 visits
+      - 10,000 to 100,000 visits
+      - Over 100,000 visits
+      - Not sure
       required: false
     - id: 7
-      name: website_structure
-      label: website_structure
-      hint: null
-      type: text
-      options: []
+      name: keyword_strategy
+      label: Current Keyword Strategy
+      hint: Tell us how you currently approach the search terms you want to rank for.
+      type: select_one
+      options:
+      - We have a documented keyword list
+      - We have a few keyword ideas
+      - We have no keyword plan yet
       required: false
     - id: 8
-      name: keyword_clustering
-      label: keyword_clustering
-      hint: null
+      name: technical_seo
+      label: Technical SEO Status
+      hint: Choose the option that best describes the technical health of your site.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - We have not checked for technical issues
+      - We have run a technical audit before
+      - We have an ongoing technical SEO process
       required: false
     - id: 9
-      name: content_clustering
-      label: content_clustering
-      hint: null
-      type: select_one
+      name: content_efforts
+      label: Content You Currently Publish
+      hint: Select the types of content you regularly publish. Choose all that apply.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Blog posts
+      - Product or service pages
+      - Landing pages
+      - Guides or resources
+      - We publish no regular content
       required: false
     - id: 10
-      name: meta_tags
-      label: meta_tags
-      hint: null
-      type: select_multiple
+      name: local_listing
+      label: Google Business Profile
+      hint: Optional. Do you have a Google Business Profile for local search visibility?
+      type: select_one
       options:
-      - tag1
-      - tag2
-      - tag3
+      - Yes, claimed and kept updated
+      - Yes, claimed but not updated recently
+      - 'No'
+      - Not applicable
       required: false
     - id: 11
-      name: meta_description
-      label: meta_description
-      hint: null
-      type: text
-      options: []
+      name: analytics_installed
+      label: Analytics Setup
+      hint: Select the tool you use to measure site traffic and performance.
+      type: select_one
+      options:
+      - Google Analytics (GA4)
+      - Another analytics tool
+      - None or not sure
       required: false
     - id: 12
-      name: title_tags
-      label: title_tags
-      hint: null
-      type: select_multiple
+      name: past_seo_spend
+      label: Past SEO Investment
+      hint: Optional. Roughly how much have you spent on SEO per month, if anything?
+      type: select_one
       options:
-      - tag1
-      - tag2
-      - tag3
+      - We have never hired for SEO
+      - Under $500 per month
+      - $500 to $2,000 per month
+      - Over $2,000 per month
       required: false
     - id: 13
-      name: header_tags
-      label: header_tags
-      hint: null
-      type: select_multiple
+      name: assessment_timeline
+      label: When Do You Need Results?
+      hint: Let us know how quickly you would like the assessment delivered.
+      type: select_one
       options:
-      - tag1
-      - tag2
-      - tag3
+      - As soon as possible
+      - Within a month
+      - Just gathering information for now
       required: false
     - id: 14
-      name: footer_tags
-      label: footer_tags
-      hint: null
-      type: select_multiple
-      options:
-      - tag1
-      - tag2
-      - tag3
-      required: false
-    - id: 15
-      name: alt_tags
-      label: alt_tags
-      hint: null
-      type: select_multiple
-      options:
-      - tag1
-      - tag2
-      - tag3
-      required: false
-    - id: 16
-      name: image_tags
-      label: image_tags
-      hint: null
-      type: select_multiple
-      options:
-      - tag1
-      - tag2
-      - tag3
-      required: false
-    - id: 17
-      name: content_optimization
-      label: content_optimization
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: internal_linking
-      label: internal_linking
-      hint: null
-      type: select_multiple
-      options:
-      - link1
-      - link2
-      - link3
-      required: false
-    - id: 19
-      name: content_distribution
-      label: content_distribution
-      hint: null
-      type: select_multiple
-      options:
-      - link1
-      - link2
-      - link3
-      required: false
-    - id: 20
-      name: alt_tags
-      label: alt_tags
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: canonical_tags
-      label: canonical_tags
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: hreflang
-      label: hreflang
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: internal_linking_score
-      label: internal_linking_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: content_distribution_score
-      label: content_distribution_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: content_clustering_score
-      label: content_clustering_score
-      hint: null
-      type: number
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Share anything else that could help the review, such as known problem pages or a target audience.
+      type: note
       options: []
       required: false

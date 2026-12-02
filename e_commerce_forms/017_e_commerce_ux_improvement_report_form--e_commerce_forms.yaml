@@ -1,19 +1,49 @@
 inputSchema:
   type: object
   properties:
-    title: e_commerce_ux_improvement_report_form
+    title: E-Commerce Store UX Improvement Report
     pages:
     - id: 1
-      name: e_commerce_ux_improvement_report_form_page_1
-      label: form_title
-      hint: null
-      type: text
+      name: introduction
+      label: Thank you for helping us improve our online store. This report captures what worked, what was frustrating, and where the shopping experience broke down, so the product team can fix the right things first.
+      hint: You can fill in as little or as much as you like. Descriptions are most helpful when they mention the exact page or step where a problem happened.
+      type: note
+      options: []
+      required: true
+    - id: 2
+      name: reporter_role
+      label: What best describes you?
+      hint: This helps us tell customer feedback apart from internal testing reports.
+      type: select_one
+      options:
+      - Customer
+      - Store team member
+      - UX or QA reviewer
+      - Other
+      required: true
+    - id: 3
+      name: interaction_date
+      label: When did you use the store?
+      hint: Optional. Select the day you had the experience you are reporting.
+      type: date
       options: []
       required: false
-    - id: 2
-      name: e_commerce_ux_improvement_report_form_page_2
-      label: form_question_1
-      hint: null
+    - id: 4
+      name: device_used
+      label: Which device were you using?
+      hint: Choose the device where the issue occurred.
+      type: select_one
+      options:
+      - Desktop computer
+      - Laptop
+      - Mobile phone
+      - Tablet
+      - Other
+      required: false
+    - id: 5
+      name: overall_satisfaction
+      label: Overall, how satisfied were you with your shopping experience?
+      hint: Pick the rating that best matches your last visit.
       type: select_one
       options:
       - Very satisfied
@@ -21,170 +51,146 @@ inputSchema:
       - Neutral
       - Somewhat dissatisfied
       - Dissatisfied
-      required: false
-    - id: 3
-      name: e_commerce_ux_improvement_report_form_page_2
-      label: form_question_2
-      hint: null
+      required: true
+    - id: 6
+      name: problem_areas
+      label: Which areas of the store gave you the most trouble?
+      hint: Select all that apply. If an area worked fine, leave it unselected.
       type: select_multiple
       options:
       - Navigation
       - Search
-      - Product
+      - Product pages
+      - Cart
       - Checkout
+      - Payment
+      - Account or login
+      - Mobile experience
       - Other
-      required: false
-    - id: 4
-      name: e_commerce_ux_improvement_report_form_page_2
-      label: form_question_3
-      hint: What specific issues did you encounter while using our store?
+      required: true
+    - id: 7
+      name: navigation_issue
+      label: What was confusing or difficult about navigating the store?
+      hint: Optional. Mention the page you were on and what you were trying to find.
       type: text
       options: []
       required: false
-    - id: 5
-      name: e_commerce_ux_improvement_report_form_page_2
-      label: form_question_4
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: e_commerce_ux_improvement_report_form_page_1
-      label: form_question_5
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_6
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 8
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_7
-      hint: null
-      type: note
+      name: search_issue
+      label: What went wrong with search?
+      hint: Optional. Examples include missing results, slow results, or filters that did not work.
+      type: text
       options: []
       required: false
     - id: 9
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_8
-      hint: null
+      name: product_page_issue
+      label: What was missing or unclear on product pages?
+      hint: Optional. Think about photos, descriptions, sizes, pricing, or stock information.
       type: text
       options: []
       required: false
     - id: 10
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_9
-      hint: null
-      type: email
+      name: checkout_issue
+      label: Where did checkout fail or feel unclear?
+      hint: Optional. Describe the step where you got stuck or had to start over.
+      type: text
       options: []
       required: false
     - id: 11
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_10
-      hint: null
+      name: payment_issue
+      label: Describe any payment problems you encountered.
+      hint: Optional. For example, an error during payment, a method that was missing, or unexpected fees.
       type: text
       options: []
       required: false
     - id: 12
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_11
-      hint: null
+      name: account_issue
+      label: Describe any login or account problems.
+      hint: Optional. For example, resetting a password, signing in, or saved payment details not appearing.
       type: text
       options: []
       required: false
     - id: 13
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_12
-      hint: null
+      name: mobile_issue
+      label: What felt broken or awkward on your device?
+      hint: Optional. Only answer if you used a phone or tablet, and describe what happened.
       type: text
       options: []
       required: false
     - id: 14
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_13
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: abandoned_purchase
+      label: Did you have to abandon a purchase before completing it?
+      hint: Pick the option that matches what happened.
+      type: select_one
+      options:
+      - Yes, I could not complete it
+      - Yes, but I later completed it
+      - No, I had no problem completing a purchase
+      required: true
     - id: 15
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_14
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: ease_of_use
+      label: How easy was it to find what you were looking for?
+      hint: Consider menus, filters, and how obvious the path to a product was.
+      type: select_one
+      options:
+      - Very easy
+      - Easy
+      - Neutral
+      - Hard
+      - Very hard
+      required: true
     - id: 16
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_15
-      hint: null
-      type: text
-      options: []
+      name: page_speed_rating
+      label: How would you rate page loading speed?
+      hint: Optional. Estimate from the pages you visited.
+      type: select_one
+      options:
+      - Fast
+      - Acceptable
+      - Slow
+      - Very slow
       required: false
     - id: 17
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_16
-      hint: null
+      name: biggest_frustration
+      label: In one or two sentences, what was your biggest frustration?
+      hint: Keep it short; this gets read first by the product team.
       type: text
       options: []
       required: false
     - id: 18
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_17
-      hint: null
+      name: what_worked_well
+      label: What worked well and should be kept as is?
+      hint: Optional. Positive notes help the team avoid breaking what already works.
       type: text
       options: []
       required: false
     - id: 19
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_18
-      hint: null
+      name: improvement_suggestion
+      label: What single change would most improve your experience?
+      hint: Optional. One concrete idea is more useful than several vague ones.
       type: text
       options: []
       required: false
     - id: 20
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_19
-      hint: null
+      name: error_details
+      label: Paste any error message or describe the page where the problem happened.
+      hint: Optional. Exact error text or a page name speeds up diagnosis.
       type: text
       options: []
       required: false
     - id: 21
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_20
-      hint: null
-      type: text
+      name: follow_up_email
+      label: What email address may we use to follow up about this report?
+      hint: Optional. Only needed if you are willing to be contacted about your feedback.
+      type: email
       options: []
       required: false
     - id: 22
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_21
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_22
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_23
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: e_commerce_ux_improvement_report_form
-      label: form_question_24
-      hint: null
-      type: text
-      options: []
+      name: follow_up_consent
+      label: Would you like someone to follow up with you about your feedback?
+      hint: Choose No if you only want to submit the report.
+      type: select_one
+      options:
+      - Yes, please follow up
+      - No, this report is enough
       required: false

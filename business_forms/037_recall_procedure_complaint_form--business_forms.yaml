@@ -1,203 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: recall-procedure-complaint-form
+    title: Product Recall and Complaint Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Enter your full name as it appears on the order or account.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: customer_email
+      label: Customer Email
+      hint: Enter the best email for follow-up about this complaint.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter a phone number where you can be reached if needed.
       type: text
       options: []
       required: false
     - id: 4
-      name: product_name
-      label: Product Name
-      hint: null
+      name: order_id
+      label: Order ID
+      hint: Enter the order number from your receipt or confirmation email.
       type: text
       options: []
       required: false
     - id: 5
-      name: product_description
-      label: Product Description
-      hint: null
+      name: product_name
+      label: Product Name
+      hint: Enter the name of the product involved.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: reason_for_return
-      label: Reason for Return
-      hint: null
-      type: select_one
-      options:
-      - No longer needed
-      - Incorrect product received
-      - Damaged or defective
-      - Defective product
+      name: product_sku
+      label: Product SKU or ID
+      hint: Enter the SKU, model number, or product ID if available.
+      type: text
+      options: []
       required: false
     - id: 7
       name: date_of_purchase
       label: Date of Purchase
-      hint: null
+      hint: Select the date you purchased the product.
       type: date
       options: []
       required: false
     - id: 8
-      name: method_of_return
-      label: Method of Return
-      hint: null
+      name: complaint_type
+      label: Type of Issue
+      hint: Choose the category that best describes the problem.
       type: select_one
       options:
-      - In-store return
-      - Online return
-      - Refund only
-      required: false
+      - Recall-Related Concern
+      - Defective or Damaged Product
+      - Incorrect Product Received
+      - Safety Concern
+      - Other
+      required: true
     - id: 9
-      name: customer_photos
-      label: Customer Photos
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: issue_description
+      label: Description of the Issue
+      hint: Describe what happened, when you noticed it, and any safety impact.
+      type: note
+      options: []
+      required: true
     - id: 10
-      name: additional_comments
-      label: Additional Comments
-      hint: null
+      name: product_condition
+      label: Current Product Condition
+      hint: Briefly describe the current condition of the product, for example unopened, used once, or visibly damaged.
       type: text
       options: []
       required: false
     - id: 11
-      name: return_status
-      label: Return Status
-      hint: null
-      type: select_multiple
-      options:
-      - Open
-      - In progress
-      - Closed
-      required: false
-    - id: 12
-      name: assigned_technician
-      label: Assigned Technician
-      hint: null
+      name: requested_action
+      label: Requested Action
+      hint: Select what you would like to happen next.
       type: select_one
       options:
-      - Technician 1
-      - Technician 2
+      - Replacement
+      - Refund
+      - Repair or Inspection
+      - Information Only
+      required: false
+    - id: 12
+      name: return_method
+      label: Preferred Return Method
+      hint: Choose how you would prefer to return the product if applicable.
+      type: select_one
+      options:
+      - In-Store Return
+      - Mail Return with Prepaid Label
+      - Pickup by Carrier
+      - No Return Needed
       required: false
     - id: 13
-      name: customer_contact
-      label: Customer Contact
-      hint: null
+      name: shipping_tracking_number
+      label: Tracking Number
+      hint: Enter the return shipment tracking number if you have already shipped the product.
       type: text
       options: []
       required: false
     - id: 14
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other details, attachments references, or photos note.
+      type: note
       options: []
-      required: false
-    - id: 15
-      name: return_receipt_date
-      label: Return Receipt Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: shipping_tracking_number
-      label: Shipping Tracking Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: product_sku
-      label: Product SKU
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: product_id
-      label: Product ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: return_reason_detail
-      label: Reason for Return
-      hint: null
-      type: select_multiple
-      options:
-      - No longer needed
-      - Incorrect product received
-      - Damaged or defective
-      - Defective product
-      required: false
-    - id: 20
-      name: order_id
-      label: Order ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: order_date
-      label: Order Date
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: product_condition
-      label: Product Condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: return_method
-      label: Return Method
-      hint: null
-      type: select_one
-      options:
-      - In-store return
-      - Online return
-      - Refund only
-      required: false
-    - id: 24
-      name: customer_comment
-      label: Customer Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit_button
-      label: Submit
-      hint: null
-      type: select_one
-      options:
-      - Submit
-      - Other
       required: false

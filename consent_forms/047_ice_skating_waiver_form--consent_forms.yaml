@@ -1,186 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: ice_skating_waiver_form
+    title: Ice Skating Liability Waiver
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: participant_name
+      label: Participant Full Name
+      hint: The person who will be on the ice
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: date_of_birth
-      label: Date of Birth
-      hint: null
+      label: Date Of Birth
+      hint: Used to confirm whether the participant is an adult or a minor
       type: date
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: signer_role
+      label: Who Is Signing
+      hint: Select the option that describes your role
+      type: select_one
+      options:
+      - I am the participant and I am 18 or older
+      - I am the parent or legal guardian of a minor participant
+      required: true
     - id: 4
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
+      name: guardian_name
+      label: Parent Or Guardian Full Name
+      hint: Required only when signing on behalf of a minor
       type: text
       options: []
       required: false
     - id: 5
-      name: emergency_contact_relationship
-      label: Relationship
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Best daytime number for the participant or signing guardian
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: text
+      name: contact_email
+      label: Email Address
+      hint: you@example.com — where we send your signed copy
+      type: email
       options: []
       required: false
     - id: 7
-      name: emergency_contact_email
-      label: Emergency Contact Email
-      hint: null
-      type: email
+      name: session_date
+      label: Visit Or Session Date
+      hint: The date you plan to skate
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: parent_name
-      label: Parent/Guardian Name
-      hint: null
+      name: rink_or_event
+      label: Rink Or Event Name
+      hint: Which rink, session, or event this waiver covers
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: parent_address
-      label: Parent/Guardian Address
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone reachable during your visit who is not on the ice with you
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: parent_phone
-      label: Parent/Guardian Phone
-      hint: null
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: For example parent, spouse, friend, or relative
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: parent_email
-      label: Parent/Guardian Email
-      hint: null
-      type: email
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A number staff can call during rink hours
+      type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
+      name: health_notes
+      label: Health Notes For Rink Staff
+      hint: Optional — only what staff should know in an emergency, such as diabetes or seizure history
       type: text
       options: []
       required: false
     - id: 13
-      name: emergency_contact_2
-      label: Emergency Contact 2 Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: risk_ack
+      label: Risk Acknowledgment
+      hint: Choose the statement that applies to you
+      type: select_one
+      options:
+      - I understand skating involves risks including falls, collisions, and cuts, and I choose to participate
+      - Please explain the risks before I sign
+      required: true
     - id: 14
-      name: emergency_contact_2_relationship
-      label: Relationship
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: rules_ack
+      label: Rink Rules Acknowledgment
+      hint: Posted rules are displayed at the rink entrance
+      type: select_one
+      options:
+      - I agree to follow posted rink rules and staff instructions
+      - I need more information about the rules first
+      required: true
     - id: 15
-      name: emergency_contact_2_phone
-      label: Emergency Contact 2 Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: release_ack
+      label: Liability Release Acknowledgment
+      hint: The full release wording is available at the front desk and on our website
+      type: select_one
+      options:
+      - I have read and accept the liability release in the terms provided
+      - I decline to sign the release and understand participation may be refused
+      required: true
     - id: 16
-      name: emergency_contact_2_email
-      label: Emergency Contact 2 Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: medical_history_detail
-      label: Medical History Detail
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: terms_and_conditions
-      label: I have read and agree to the terms and conditions
-      hint: null
-      type: select_one
-      options:
-      - I have read and agree to the terms and conditions
-      - I have not read and do not agree to the terms and conditions
-      required: false
-    - id: 20
-      name: sign_here
-      label: Sign Here
-      hint: null
-      type: select_one
-      options:
-      - Sign Here
-      - Decline
-      required: false
-    - id: 21
-      name: emergency_contact
-      label: Emergency Contact Name
-      hint: null
-      type: select_multiple
-      options:
-      - Emergency Contact
-      - Not Listed
-      required: false
-    - id: 22
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
       name: signature
-      label: Signature
-      hint: null
+      label: Typed Signature
+      hint: Typing your full legal name acts as your electronic signature
       type: text
       options: []
-      required: false
-    - id: 25
-      name: signature_date
-      label: Signature Date
-      hint: null
+      required: true
+    - id: 17
+      name: waiver_date
+      label: Date Signed
+      hint: Today's date
       type: date
       options: []
-      required: false
+      required: true

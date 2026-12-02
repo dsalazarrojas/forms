@@ -1,39 +1,35 @@
-# personnel_activity_report_form_for_federal_grants - Help Guide
+# Personnel Activity Report for Federal Grants - Help Guide
+
 ## Purpose
-This form is used to report personnel activities related to federal grants. It helps ensure that your organization receives correct funding and reimbursement.
+
+This form documents individual effort on federally funded grants for time-and-effort reporting and audit purposes. It is used by employees, principal investigators, and grant administrators to record who worked on which grant, the reporting period, the share of effort, and a description of activities so the organization can support payroll charges to federal awards.
 
 ## How To Complete This Form
-1. Select the correct category for this report.
-2. Fill in the required information for the grant, including grant number, start date, end date, grant administrator's name, and effort type.
-3. Enter the hours worked, rate per hour, and total cost for the personnel involved.
-4. Select the personnel affected by the grant.
-5. Verify that the information is accurate before submitting the form.
+
+Enter the employee and grant identification, the exact reporting period, and the percentage and hours of effort attributable to the grant. Describe the work performed in enough detail to tie hours to grant objectives, then have the supervisor or grant administrator verify before certifying. Certify only when the information is accurate.
 
 ## Field-by-Field Explanation
-* **Category**: 
-  * <label> Category </label> (`<name>`, `<type>`, required/optional): Select the correct category for this report, which is "Business Forms" for federal grants.
-* **description**: 
-  * <label> description </label> (`<name>`, `<type>`, required/optional): Enter a brief description of the personnel activity.
-* **grant_number**: 
-  * <label> grant_number </label> (`<name>`, `<type>`, required/optional): Enter the grant number for this report.
-* **start_date**: 
-  * <label> start_date </label> (`<name>`, `<type>`, required/optional): Enter the start date for this grant.
-* **end_date**: 
-  * <label> end_date </label> (`<name>`, `<type>`, required/optional): Enter the end date for this grant.
-* **grant_administrator**: 
-  * <label> grant_administrator </label> (`<name>`, `<type>`, required/optional): Enter the name of the grant administrator.
-* **effort_type**: 
-  * <label> effort_type </label> (`<name>`, `<type>`, required/optional): Select the type of effort (Personnel, Equipment, or Supplies).
-* **hours_worked**: 
-  * <label> hours_worked </label> (`<name>`, `<type>`, required/optional): Enter the total hours worked on the grant.
-* **rate_per_hour**: 
-  * <label> rate_per_hour </label> (`<name>`, `<type>`, required/optional): Enter the rate per hour for personnel worked.
-* **total_cost**: 
-  * <label> total_cost </label> (`<name>`, `<type>`, required/optional): Enter the total cost for the grant.
-* **personnel_affected**: 
-  * <label> personnel_affected </label> (`<name>`, `<type>`, required/optional): Select the personnel affected by the grant (e.g., John, Jane, Joe).
+
+* **Employee Name** (`employee_name`, text, required): Person whose compensated effort is being reported.
+* **Job Title** (`employee_title`, text, required): Role on the grant, e.g., Project Coordinator or Lab Technician.
+* **Federal Grant Number** (`grant_number`, text, required): Award number from the notice of award; copy exactly to avoid mismatches.
+* **Grant Title** (`grant_title`, text, required): Helps reviewers match effort to the correct project when one employee works across awards.
+* **Reporting Period Start Date** (`reporting_period_start`, date, required): First day covered by this report.
+* **Reporting Period End Date** (`reporting_period_end`, date, required): Last day covered; must be on or after the start date.
+* **Type of Effort** (`effort_type`, select_one, required): Direct effort is charged to the grant; cost-share is committed effort not charged; administrative is allowable support time.
+* **Percentage of Effort on This Grant** (`effort_percentage`, text, required): Share of total compensated effort, e.g., "25%," not clock hours alone.
+* **Total Hours Worked on Grant** (`total_hours`, number, required): Numeric hours in the reporting period attributable to this award.
+* **Description of Activities** (`activities_description`, text, required): 1-3 sentences linking work to grant deliverables, e.g., "Collected field samples and entered data for Objective 2."
+* **Supervisor or Grant Administrator Name** (`supervisor_name`, text, required): Verifying official; must have firsthand knowledge of the work.
+* **Certification** (`certification_statement`, select_one, required): Choose the certification only when the report is accurate; choose the revision option to hold for corrections.
+* **Certification Date** (`certification_date`, date, required): Date of signature; should be on or after the reporting period end.
+
+## Before Publishing
+
+This form supports federal time-and-effort documentation but does not by itself ensure compliance with 2 CFR 200, agency-specific grant terms, or your institution's effort-reporting policy. Do not imply that submitting this report guarantees reimbursement or audit approval. Require that effort reports be signed by the employee or a responsible official with suitable means of verification, and have your grants office confirm reporting periods and certification intervals align with the award terms. Effort data is sensitive payroll information — restrict access, retain records per the grant's retention schedule, and do not co-mingle reports for multiple employees in a single response. Consult your grants compliance officer before customizing effort categories or certification language.
 
 ## Tips
-* Be sure to select the correct category to ensure accurate funding and reimbursement.
-* Double-check the information entered for accuracy before submitting the form.
-* If you're unsure about any field, please contact your supervisor for clarification.
+
+* Report effort as a percentage of total compensated activity, not just hours on this one grant.
+* Submit reports promptly after each period ends while details are still easy to verify.
+* Keep supporting calendars or timesheets until the grant's audit window closes.

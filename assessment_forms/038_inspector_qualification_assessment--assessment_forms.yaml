@@ -1,184 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: inspector_qualification_assessment_form
+    title: Inspector Qualification Assessment Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: inspector_name
-      label: inspector_name
-      hint: null
+      label: Inspector Name
+      hint: Enter the full name of the inspector being assessed
       type: text
       options: []
       required: true
-    - id: 3
-      name: inspector_experience
-      label: inspector_experience
-      hint: null
+    - id: 2
+      name: inspector_id
+      label: Inspector ID or Badge Number
+      hint: Enter the inspector's employee or certification number
       type: text
       options: []
       required: false
+    - id: 3
+      name: inspection_area
+      label: Area of Inspection
+      hint: Select or describe the area this inspector is qualified to assess
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: inspector_certifications
-      label: inspector_certifications
-      hint: null
+      name: experience_summary
+      label: Relevant Experience
+      hint: Summarize years of experience and key past inspections
       type: text
       options: []
       required: false
     - id: 5
-      name: evaluation_scale
-      label: evaluation_scale
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 6
-      name: evaluation_comments
-      label: evaluation_comments
-      hint: null
+      name: certifications
+      label: Certifications and Licenses Held
+      hint: List current certifications, issuing bodies, and expiry dates
       type: text
       options: []
       required: false
-    - id: 7
-      name: evaluation_date
-      label: evaluation_date
-      hint: null
+    - id: 6
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this qualification assessment was performed
       type: date
       options: []
-      required: false
-    - id: 8
-      name: evaluation_time
-      label: evaluation_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: training_plans
-      label: training_plans
-      hint: null
+      required: true
+    - id: 7
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Enter the name of the person conducting the assessment
       type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: evaluation_method
+      label: Evaluation Method
+      hint: Select how the inspector was evaluated
+      type: select_one
+      options:
+      - Direct Observation
+      - Written Examination
+      - Interview
+      - Portfolio Review
+      - Combination
+      required: true
+    - id: 9
+      name: qualification_rating
+      label: Qualification Rating
+      hint: Select the overall qualification rating
+      type: select_one
+      options:
+      - Highly Qualified
+      - Qualified
+      - Conditionally Qualified
+      - Not Yet Qualified
+      required: true
     - id: 10
-      name: next_evaluation_cycle
-      label: next_evaluation_cycle
-      hint: null
+      name: assessment_comments
+      label: Assessment Comments
+      hint: Provide detailed comments on strengths and gaps observed
       type: text
       options: []
       required: false
     - id: 11
-      name: next_evaluation_cycle_date
-      label: next_evaluation_cycle_date
-      hint: null
-      type: date
+      name: training_required
+      label: Required Training or Remediation
+      hint: List any training needed before re-assessment
+      type: text
       options: []
       required: false
     - id: 12
-      name: next_evaluation_cycle_time
-      label: next_evaluation_cycle_time
-      hint: null
-      type: time
+      name: next_review_date
+      label: Next Review Date
+      hint: Select the scheduled date for the next qualification review
+      type: date
       options: []
       required: false
     - id: 13
-      name: evaluation_frequency
-      label: evaluation_frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: evaluation_method
-      label: evaluation_method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: next_evaluation_cycle_comments
-      label: next_evaluation_cycle_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: training_plans_2
-      label: training_plans_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: next_evaluation_cycle_comments_2
-      label: next_evaluation_cycle_comments_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: evaluation_score
-      label: evaluation_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: evaluation_status
-      label: evaluation_status
-      hint: null
+      name: assessment_status
+      label: Assessment Status
+      hint: Select the current status of this assessment
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 20
-      name: evaluation_status_comments
-      label: evaluation_status_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: inspector_qualification_form_status
-      label: inspector_qualification_form_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      - Approved
+      - Pending Additional Evidence
+      - Not Approved
       required: true
-    - id: 22
-      name: evaluation_frequency_frequency
-      label: evaluation_frequency_frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: evaluation_frequency_unit
-      label: evaluation_frequency_unit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: evaluation_frequency_interval
-      label: evaluation_frequency_interval
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: notes
-      hint: null
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any supporting details or references
       type: text
       options: []
       required: false

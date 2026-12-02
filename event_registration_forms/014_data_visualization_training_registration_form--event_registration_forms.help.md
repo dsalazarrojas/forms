@@ -1,38 +1,32 @@
-# data_visualization_training_registration_form - Help Guide
+# Data Visualization Training Registration Form - Help Guide
 
 ## Purpose
-This form is for registering participants for data visualization training sessions. It collects information about the participant, including their name, email, role, and other relevant details.
+This form registers participants for a data visualization training session. Analysts, scientists, researchers, students, and managers use it to sign up, pick the level and format that fits them, and choose a preferred date. The form collects contact details, job role, experience level, preferred delivery format and language, and any accessibility or dietary needs for the day.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-1. Fill in the required fields carefully, as they are essential for creating the participant list.
-2. If you are registering multiple participants, use the "Attachments" field to attach a single CSV or Excel file containing all the registrations.
-3. Double-check your information before submitting the form, as any errors might lead to incorrect participant details in the participant list.
+1. Enter your name as you want it shown on the certificate, then your email for the confirmation and materials.
+2. Select your job role and the training level that best matches your experience.
+3. Choose your preferred format and session language, then pick a preferred training date.
+4. Add any accessibility or dietary requirements, plus anything else the organizers should know, before submitting.
 
 ## Field-by-Field Explanation
+* **Full Name**: (`full_name`, text, required): Your name as it should appear on the training certificate.
+* **Email**: (`email`, email, required): The address that receives your registration confirmation and session materials.
+* **Phone**: (`phone`, text, optional): A contact number in case of schedule changes or same-day updates.
+* **Organization**: (`organization`, text, optional): Your company, school, or organization, if you want it recorded.
+* **Job Role**: (`role`, single choice, required): The role that best describes your current work, used to tailor examples.
+* **Training Level**: (`training_level`, single choice, required): Whether the session should be pitched at beginner, intermediate, or advanced level.
+* **Training Format**: (`training_format`, single choice, required): Whether you plan to attend in person, online, or in a hybrid format.
+* **Session Language**: (`session_language`, single choice, required): The language you want the session delivered in.
+* **Preferred Training Date**: (`preferred_date`, date, required): The date you would like to attend. The organizers confirm availability after you register.
+* **Accessibility or Special Requirements**: (`special_requirements`, text, optional): Accessibility needs or dietary or allergy requirements that the venue and catering should know about.
+* **How Did You Hear About This Training?**: (`how_heard`, single choice, optional): Helps the team understand which channels reach prospective attendees.
+* **Additional Comments**: (`comments`, text, optional): Anything else the organizers should know about your registration.
 
-* **Participant Information (id: 1)**: Enter your name and any other relevant participant information.
-* **Name (id: 2)**: Enter your full name as it appears on your ID, business card, or other official documents.
-* **Email (id: 3)**: Enter your email address where you can be reached.
-* **Phone (id: 4)**: Enter your phone number for any follow-up communication.
-* **Role (id: 5)**: Select your role, such as Data Scientist, Data Analyst, or Other.
-* **Comments (id: 6)**: Enter any additional comments or information about your registration.
-* **Date (id: 7)**: Select the date of the training session you are registering for.
-* **Time (id: 8)**: Select the time of the training session you are registering for.
-* **Training Date (id: 9)**: Select the date of the training session you are registering for.
-* **Session Duration (id: 10)**: Select the duration of the training session you are registering for.
-* **Location (id: 11)**: Enter the location of the training session you are registering for.
-* **Session Type (id: 12)**: Select the type of session you are registering for, such as Online, On-site, or Hybrid.
-* **Training Length (id: 13)**: Select the length of the training session you are registering for, such as Half-day, Full-day, or Multi-day.
-* **Training Format (id: 14)**: Select the format of the training session you are registering for, such as In-person, Online, or Hybrid.
-* **Training Level (id: 15)**: Select your level of training, such as Beginner, Intermediate, or Advanced.
-* **Session Language (id: 16)**: Select the language of the training session you are registering for, such as English, Spanish, or Mandarin.
-* **Session Time (id: 17)**: Select the time of the training session you are registering for.
-* **Session Start (id: 18)**: Select the start date and time of the training session.
-* **Session End (id: 19)**: Select the end date and time of the training session.
-* **Instructor (id: 20)**: Select the instructor leading the training session.
-* **Course (id: 21)**: Select the course you are registering for, if applicable.
-* **Notes (id: 22)**: Enter any additional notes or information about your registration.
-* **Session Notes (id: 23)**: Enter any notes or information specific to the session.
-* **Comments (id: 24)**: Enter any additional comments or information about your registration.
-* **Attachments (id: 25)**: Attach a single CSV or Excel file containing all the registrations, if applicable.
+## Before Publishing
+- Decide how the contact details (email, phone) will be used before collecting them, and state that in your privacy note so attendees know what to expect.
+- Confirm the cancellation and rescheduling policy before launch, since registrants will contact the organizers with these questions once the form is live.
+- Treat accessibility and dietary information as sensitive: share it only with the venue and catering staff who need it, and do not use it for marketing.
+- Make sure the registration confirmation you send includes the exact date, format, and location so attendees can verify the details they entered here.

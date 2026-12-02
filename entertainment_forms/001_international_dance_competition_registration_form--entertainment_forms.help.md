@@ -1,42 +1,42 @@
-# international_dance_competition_registration_form - Help Guide
+# International Dance Competition Registration Form - Help Guide
 ## Purpose
-This form is designed to collect information from participants for an international dance competition. It is intended for use by event organizers or coordinators to gather essential details about each participant.
+This form registers dancers for the international dance competition. It is filled out by competitors or their parents or guardians for solo, duo, and group entries. It collects the participant's personal details, entry information, emergency contact, and media consent so the organizers can schedule performances and run the event safely.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields with accurate and up-to-date information.
-2. Review each section carefully to ensure that you have provided all necessary details.
-3. Double-check your entries before submitting the form.
+To complete this form, follow the steps below:
+
+1. Enter the participant's first and last name.
+2. Select the participant's age group and enter their date of birth.
+3. Provide a contact email and phone number for the participant.
+4. Optionally, enter the studio or school the participant represents.
+5. Select the entry type (Solo, Duo, or Group), dance style, and skill level.
+6. For group entries, provide the group name and size.
+7. Provide an emergency contact name, phone number, and their relationship to the participant.
+8. Optionally, share any medical notes the event staff should know.
+9. Confirm your photo and media consent choice.
+10. Add any final comments for the organizers.
 
 ## Field-by-Field Explanation
 
-* **Participant Information** (`participant_info`, `text`, required: false): Provide your name and any other relevant details about yourself.
-* **Contact Information** (`contact_info`, `text`, required: false): Enter your contact information, including email and phone number, so that we can reach out to you with updates and information about the competition.
-* **Emergency Contact** (`emergency_contact`, `text`, required: false): List the name and phone number of a contact person who can reach you in case of an emergency.
-* **Relationship to Participant** (`emergency_relationship`, `text`, required: false): Describe your relationship to the participant, e.g., parent, guardian, or teacher.
-* **Participant Details** (`participant_details`, `text`, required: false): Enter any additional information about the participant that is relevant to the competition.
-* **Competition Information** (`competition_info`, `text`, required: false): Provide any relevant information about the competition, such as the style or category you will be competing in.
-* **Studio Information** (`studio_info`, `text`, required: false): Enter details about the studio or school where you are representing, if applicable.
-* **Participant Image** (`participant_image`, `number`, required: false): Upload a photo of the participant for identification purposes.
-* **Participant Dance** (`participant_dance`, `text`, required: false): Choose the type of dance you will be performing.
-* **Participant Style** (`participant_style`, `text`, required: false): Select the style of dance you will be performing.
-* **Participant Level** (`participant_level`, `text`, required: false): Choose your level of experience or skill.
-* **Competition Category** (`competition_category`, `text`, required: false): Select the category of the competition you will be participating in.
-* **Age Group** (`age_group`, `select_one`, required: false): Choose your age group.
-* **Competition Level** (`competition_level`, `select_one`, required: false): Select the level of competition.
-* **Competition Style** (`competition_style`, `select_one`, required: false): Choose the style of competition.
-* **Participant Age** (`participant_age`, `number`, required: false): Enter the participant's age.
-* **Participant Date of Birth** (`participant_dob`, `date`, required: false): Enter the participant's date of birth.
-* **Participant Height** (`participant_height`, `number`, required: false): Enter the participant's height.
-* **Participant Weight** (`participant_weight`, `number`, required: false): Enter the participant's weight.
-* **Participant Email** (`participant_email`, `email`, required: false): Enter the participant's email address.
-* **Participant Phone** (`participant_phone`, `text`, required: false): Enter the participant's phone number.
-* **Participant Notes** (`participant_notes`, `text`, required: false): Add any additional notes or information about the participant.
-* **Emergency Contact Name** (`emergency_contact_name`, `text`, required: false): Enter the name of the emergency contact.
-* **Emergency Contact Phone** (`emergency_contact_phone`, `text`, required: false): Enter the phone number of the emergency contact.
+* **First Name**: The participant's first name.
+* **Last Name**: The participant's last name.
+* **Age Group**: The participant's age group as defined in the competition rules.
+* **Date of Birth**: The participant's date of birth, used to verify age group eligibility.
+* **Email**: Where we will send registration confirmation and schedules.
+* **Phone**: A number we can reach on the day of the event.
+* **Studio or School**: The studio or school the participant represents, if any.
+* **Entry Type**: Whether this entry is a Solo, Duo, or Group performance.
+* **Dance Style**: The style of dance performed (Freestyle, Jazz, Tap, Ballet, Ballroom, Contemporary, Hip-Hop, Modern, or Other).
+* **Skill Level**: The participant's experience level (Beginner, Intermediate, or Advanced).
+* **Group Name**: For group entries, the name the group performs under.
+* **Group Size**: For group entries, the number of dancers in the group.
+* **Emergency Contact Name**: A person to contact in case of an emergency.
+* **Emergency Contact Phone**: The phone number of the emergency contact.
+* **Emergency Contact Relationship**: The emergency contact's relationship to the participant.
+* **Medical Notes**: Optional allergies, conditions, or medications the event staff should know about.
+* **Photo and Media Consent**: Whether photographs or film of the performance may be used for promotion.
+* **Comments**: Any additional notes for the organizers.
 
-## Tips
-* Double-check your entries for accuracy before submitting the form.
-* Ensure that you have permission from the participant to collect and process their data.
-* If you are unsure about any field or requirement, contact the event organizers or coordinators for clarification.
+## Before publishing
+Before making this form live, confirm that the age-group ranges and entry deadlines match your published competition rules, and verify the event dates so registrations cannot be submitted after the deadline. For competitors under 18, make sure a parent or guardian completes and approves the registration, including the media consent choice. Treat medical notes, photos, and contact details as sensitive personal data and restrict access to staff who need them. State clearly that submitting this form does not guarantee a performance slot and that final schedules are confirmed separately.

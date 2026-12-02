@@ -1,193 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: university_scholarship_alumni_sponsorship_form
+    title: University Scholarship Alumni Sponsorship Form
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
+      name: sponsor_name
+      label: Sponsor Full Name
+      hint: Enter the full name of the person making the sponsorship commitment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
+      name: sponsor_email
+      label: Sponsor Email
+      hint: We will send the sponsorship confirmation and billing details to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: commitment_amount
-      label: Commitment Amount
-      hint: null
-      type: number
+      name: sponsor_phone
+      label: Sponsor Phone
+      hint: Optional. A phone number in case the development office needs to reach you.
+      type: text
       options: []
       required: false
     - id: 4
-      name: commitment_frequency
-      label: Commitment Frequency
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 5
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - Cash
-      - Check
-      - Credit/Debit Card
-      required: false
-    - id: 6
-      name: donation_frequency
-      label: Donation Frequency
-      hint: null
-      type: select_one
-      options:
-      - Monthly
-      - Quarterly
-      - Annually
-      required: false
-    - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: sponsor_company
+      label: Company or Organization
+      hint: Optional. Enter your employer if the gift is corporate-sponsored or eligible for a company match.
+      type: text
       options: []
       required: false
+    - id: 5
+      name: sponsor_title
+      label: Job Title or Role
+      hint: Optional. Your title at the company or organization listed above.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: relationship_to_university
+      label: Relationship to the University
+      hint: Select how you are connected to the university.
+      type: select_one
+      options:
+      - Alumni
+      - Parent
+      - Faculty or staff
+      - Community member
+      - Other
+      required: true
+    - id: 7
+      name: university
+      label: University Name
+      hint: Enter the university the sponsorship is for.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: phone
-      label: Phone
-      hint: null
+      name: department
+      label: Department or School
+      hint: Optional. Enter the department, school, or program the sponsorship should support, such as the College of Engineering.
       type: text
       options: []
       required: false
     - id: 9
-      name: address
-      label: Address
-      hint: null
+      name: scholarship_fund
+      label: Scholarship Fund Name
+      hint: Optional. Enter the name of a specific scholarship fund if your gift should go to one.
       type: text
       options: []
       required: false
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: scholarship_fund
-      label: Scholarship Fund
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
       name: scholarship_type
       label: Scholarship Type
-      hint: null
+      hint: Select the kind of scholarship you want to support.
       type: select_one
       options:
-      - Academic
-      - Financial
-      required: false
+      - Academic merit
+      - Financial need
+      - General scholarship fund
+      - Other
+      required: true
+    - id: 11
+      name: pledge_amount
+      label: Pledge Amount
+      hint: Enter the total amount you are committing in dollars. The university will confirm the billing schedule with you.
+      type: number
+      options: []
+      required: true
+    - id: 12
+      name: pledge_frequency
+      label: Pledge Frequency
+      hint: Select how you would like the pledge to be paid.
+      type: select_one
+      options:
+      - One-time gift
+      - Monthly
+      - Quarterly
+      - Annually
+      required: true
     - id: 13
-      name: sponsor_name
-      label: Sponsor Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: sponsor_title
-      label: Sponsor Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: sponsor_company
-      label: Sponsor Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: sponsor_contact
-      label: Sponsor Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: sponsor_email
-      label: Sponsor Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: sponsor_phone
-      label: Sponsor Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: university
-      label: University
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: team
-      label: Team
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: follow_up
-      label: Follow-up
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: follow_up_method
-      label: Follow-up Method
-      hint: null
+      name: payment_method
+      label: Preferred Payment Method
+      hint: Select how you prefer to pay. You will not be asked to enter card details in this form; billing is arranged separately.
       type: select_one
       options:
-      - Email
-      - Phone
-      - Mail
-      required: false
-    - id: 24
+      - Credit or debit card online
+      - Bank transfer
+      - Check
+      - Other
+      required: true
+    - id: 14
       name: comments
       label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: additional_comments
-      label: Additional Comments
-      hint: null
+      hint: Optional. Add any notes about your sponsorship, such as a preferred scholarship use or a memorial dedication.
       type: note
       options: []
       required: false

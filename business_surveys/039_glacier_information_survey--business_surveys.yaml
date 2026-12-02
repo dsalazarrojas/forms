@@ -1,73 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: glacier_information_survey
+    title: Glacier Field Observation Survey
     pages:
     - id: 1
       name: glacier_location
       label: Glacier Location
-      hint: null
+      hint: Select the option that best describes glacier location.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Alaska Range
+      - Himalayas
+      - Andes
+      - Alps
+      - Arctic
+      - Antarctica
+      - Other
       required: false
     - id: 2
       name: date_of_observation
       label: Date of Observation
-      hint: null
+      hint: Select the date for date of observation.
       type: date
       options: []
       required: false
     - id: 3
       name: glacier_size
       label: Glacier Size
-      hint: null
+      hint: Select the option that best describes glacier size.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Small (<1 sq km)
+      - Medium (1-10 sq km)
+      - Large (10-50 sq km)
+      - Very Large (>50 sq km)
       required: false
     - id: 4
       name: prophets
       label: Prophets
-      hint: null
+      hint: Read this information about prophets before continuing.
       type: note
       options: []
       required: false
     - id: 5
       name: glacier_condition
       label: Glacier Condition
-      hint: null
+      hint: Select the option that best describes glacier condition.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Stable
+      - Retreating
+      - Advancing
+      - Calving
+      - Debris-Covered
       required: false
     - id: 6
       name: glacier_coloration
       label: Glacier Coloration
-      hint: null
+      hint: Select the option that best describes glacier coloration.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - White
+      - Blue
+      - Gray
+      - Brown (Debris)
+      - Mixed
       required: false
     - id: 7
       name: observation_method
       label: Observation Method
-      hint: null
+      hint: Select the option that best describes observation method.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - On-Site Visit
+      - Aerial Survey
+      - Satellite Imagery
+      - Drone
+      - Historical Records
       required: false
     - id: 8
       name: glacier_altitude
       label: Glacier Altitude
-      hint: null
+      hint: Select the option that best describes glacier altitude.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Below 2000 m
+      - 2000-3500 m
+      - 3500-5000 m
+      - Above 5000 m
       required: false

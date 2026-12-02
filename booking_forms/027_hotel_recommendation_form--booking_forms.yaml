@@ -6,81 +6,102 @@ inputSchema:
     - id: 1
       name: travel_date
       label: Travel Date
-      hint: null
+      hint: Enter the date you plan to check in.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: travel_type
-      label: travel_type
-      hint: null
+      label: Trip Type
+      hint: Select the type of trip this hotel is for.
       type: select_one
       options:
       - Business
       - Leisure
       - Adventure
-      required: false
+      required: true
     - id: 3
       name: destination
-      label: destination
-      hint: null
+      label: Destination
+      hint: Enter the city or area where you need a hotel.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: accommodation_type
-      label: accommodation_type
-      hint: null
+      label: Accommodation Type
+      hint: Select the kind of accommodation you prefer.
       type: select_one
       options:
       - Hotel
       - Hostel
       - Guesthouse
-      required: false
+      required: true
     - id: 5
       name: preferred_room_type
-      label: preferred_room_type
-      hint: null
+      label: Room Type
+      hint: Select the room type you need.
       type: select_one
       options:
       - Single
       - Double
       - Triple
       - Suite
-      required: false
+      required: true
     - id: 6
       name: preferred_room_view
-      label: preferred_room_view
-      hint: null
+      label: Preferred Room View
+      hint: Select a view you would like, if it matters for this trip.
       type: select_one
       options:
-      - city
-      - mountain
-      - sea
-      - lake
+      - City
+      - Mountain
+      - Sea
+      - Lake
       required: false
     - id: 7
+      name: num_guests
+      label: Number of Guests
+      hint: Enter how many people will stay in the room.
+      type: number
+      options: []
+      required: true
+    - id: 8
       name: arrival_time
-      label: arrival_time
-      hint: null
+      label: Arrival Time
+      hint: Enter your expected arrival time, if you know it. This helps narrow down hotels with late check-in.
       type: time
       options: []
       required: false
-    - id: 8
+    - id: 9
       name: budget
-      label: budget
-      hint: null
+      label: Budget per Night
+      hint: Enter your maximum nightly budget in whole dollars, including taxes.
       type: number
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 10
       name: preferred_language
-      label: preferred_language
-      hint: null
+      label: Languages Preferred
+      hint: Select any languages you would like staff to be able to speak.
       type: select_multiple
       options:
       - English
       - Spanish
       - French
       - Chinese
+      required: false
+    - id: 11
+      name: contact_email
+      label: Email for Recommendations
+      hint: Enter the email address where we should send your hotel recommendations.
+      type: email
+      options: []
+      required: true
+    - id: 12
+      name: special_requests
+      label: Special Requests
+      hint: Add anything else that should guide the recommendations, such as proximity to a venue or accessibility needs.
+      type: text
+      options: []
       required: false

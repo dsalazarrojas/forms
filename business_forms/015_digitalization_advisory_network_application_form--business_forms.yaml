@@ -6,56 +6,77 @@ inputSchema:
     - id: 1
       name: organization_name
       label: Organization Name
-      hint: null
+      hint: Enter the legal name of your organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: organization_type
+      label: Organization Type
+      hint: Select the type of organization you represent.
+      type: select_one
+      options:
+      - Small Business
+      - Medium Enterprise
+      - Large Enterprise
+      - Non-Profit
+      - Government
+      - Educational Institution
+      - Other
+      required: true
+    - id: 3
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Enter the name of the person responsible for this application.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
+      name: job_title
+      label: Job Title
+      hint: Enter the contact person's role in the organization.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: Enter the work email for all communication about this application.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: address_line_1
-      label: Address Line 1
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: address_line_2
-      label: Address Line 2
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you.
       type: text
       options: []
       required: false
     - id: 7
-      name: city
-      label: City
-      hint: null
+      name: address_line_1
+      label: Address Line 1
+      hint: Enter the street address of your organization.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: address_line_2
+      label: Address Line 2
+      hint: Enter an apartment, suite, or unit number if applicable.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 9
+      name: city
+      label: City
+      hint: Enter the city where your organization is located.
+      type: text
+      options: []
+      required: true
+    - id: 10
       name: state
       label: State
-      hint: null
+      hint: Select the state where your organization is located.
       type: select_one
       options:
       - AL
@@ -107,34 +128,38 @@ inputSchema:
       - WV
       - WI
       - WY
-      required: false
-    - id: 9
-      name: zip
-      label: Zip
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: description
-      label: Description
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 11
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Business Forms
-      - Registration Forms
-      required: false
-    - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: zip
+      label: ZIP Code
+      hint: Enter the ZIP code for your organization's address.
       type: text
       options: []
+      required: true
+    - id: 12
+      name: digitalization_goals
+      label: Digitalization Goals
+      hint: Describe what your organization hopes to achieve by joining the advisory network.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: current_digitalization
+      label: Current Digitalization Status
+      hint: Briefly describe the tools and processes your organization uses today.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: how_did_you_hear
+      label: How Did You Hear About Us?
+      hint: Select how you learned about the network.
+      type: select_one
+      options:
+      - Online Search
+      - Social Media
+      - Industry Event
+      - Colleague
+      - Partner Organization
+      - Other
       required: false

@@ -1,95 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: Field Day T Shirt Order Form
+    title: Field Day T-Shirt Order Form
     pages:
     - id: 1
-      name: name
-      label: Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name so we can match you to your order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: t_shirt_size
-      label: T Shirt Size
-      hint: null
-      type: select_one
-      options:
-      - Large
-      - X-Large
-      - Small
-      - Medium
-      required: false
-    - id: 3
-      name: t_shirt_design
-      label: T Shirt Design
-      hint: null
-      type: select_multiple
-      options:
-      - design 1
-      - design 2
-      - design 3
-      required: false
-    - id: 4
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: t_shirt_color
-      label: T Shirt Color
-      hint: null
-      type: select_multiple
-      options:
-      - color 1
-      - color 2
-      - color 3
-      required: false
-    - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will use this email to send your order confirmation and pickup details.
       type: email
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional - add a phone number in case we need to reach you about your order.
       type: text
       options: []
       required: false
-    - id: 8
-      name: message
-      label: Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: payment_method
-      label: Payment Method
-      hint: null
+    - id: 4
+      name: t_shirt_size
+      label: T-Shirt Size
+      hint: Select the size you would like.
       type: select_one
       options:
-      - Payment 1
-      - Payment 2
-      - Payment 3
-      required: false
-    - id: 10
-      name: total
-      label: Total
-      hint: null
+      - Small
+      - Medium
+      - Large
+      - X-Large
+      - XX-Large
+      required: true
+    - id: 5
+      name: t_shirt_color
+      label: T-Shirt Color
+      hint: Select the shirt color you prefer.
+      type: select_one
+      options:
+      - White
+      - Black
+      - Gray
+      - Navy
+      - Red
+      required: true
+    - id: 6
+      name: t_shirt_design
+      label: T-Shirt Design
+      hint: Select the design you want printed on the shirt.
+      type: select_one
+      options:
+      - Classic Logo
+      - Color Print
+      - Simple Text
+      required: true
+    - id: 7
+      name: quantity
+      label: Quantity
+      hint: Enter how many shirts you would like to order.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: pickup_method
+      label: Pickup Method
+      hint: Select how you would like to receive your shirts.
+      type: select_one
+      options:
+      - Pick Up on Field Day
+      - Pick Up at School Office
+      - Other
+      required: true
+    - id: 9
+      name: order_total
+      label: Order Total
+      hint: Leave blank if you are unsure - we will confirm the total with you before payment.
       type: number
       options: []
       required: false
+    - id: 10
+      name: payment_method
+      label: Payment Method
+      hint: Select how you plan to pay for your shirts.
+      type: select_one
+      options:
+      - Cash
+      - Card
+      - Online Payment
+      - Other
+      required: true
     - id: 11
-      name: order_date
-      label: Order Date
-      hint: null
-      type: date
+      name: special_instructions
+      label: Special Instructions
+      hint: Add any special instructions, such as a different name on the order or sizing notes.
+      type: text
       options: []
       required: false

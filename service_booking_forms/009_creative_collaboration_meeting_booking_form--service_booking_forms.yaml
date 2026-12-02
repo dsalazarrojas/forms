@@ -4,239 +4,68 @@ inputSchema:
     title: Creative Collaboration Meeting Booking Form
     pages:
     - id: 1
-      name: meeting_details
-      label: meeting_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: meeting_name
-      label: meeting_name
-      hint: null
+      label: Meeting Name
+      hint: Enter a short name for the meeting.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: location
-      label: location
-      hint: Enter location
+      label: Location
+      hint: Enter where the meeting will take place, e.g. a room number or video call link.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: start_time
-      label: start_time
-      hint: "HH:MM"
+      label: Start Time
+      hint: Enter the meeting start time in HH:MM format.
       type: time
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: end_time
-      label: end_time
-      hint: "HH:MM"
+      label: End Time
+      hint: Enter the expected end time in HH:MM format.
       type: time
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: date
-      label: date
-      hint: MM/DD/YYYY
+      label: Meeting Date
+      hint: Enter the date of the meeting.
       type: date
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 6
       name: duration_minutes
-      label: duration_minutes
-      hint: null
+      label: Duration (Minutes)
+      hint: Enter how long the meeting is expected to last, in minutes.
       type: number
+      options: []
+      required: true
+    - id: 7
+      name: attendees
+      label: Attendees
+      hint: List the names of the people who should attend, separated by commas.
+      type: text
       options: []
       required: false
     - id: 8
-      name: attendees
-      label: attendees
-      hint: List attendees
-      type: select_multiple
-      options:
-      - John Doe
-      - Jane Doe
-      - Jim Doe
-      required: false
-    - id: 9
       name: description
-      label: description
-      hint: null
+      label: Description
+      hint: Briefly describe the purpose or agenda of the meeting.
       type: text
       options: []
       required: false
-    - id: 10
+    - id: 9
       name: meeting_type
-      label: meeting_type
-      hint: null
+      label: Meeting Type
+      hint: Select the type of meeting you are booking.
       type: select_one
       options:
       - Brainstorming
       - Planning
       - Strategy
-      required: false
-    - id: 11
-      name: booking_date
-      label: booking_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: booking_time
-      label: booking_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: booking_status
-      label: booking_status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Declined
-      required: false
-    - id: 14
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 15
-      name: assigned_by
-      label: assigned_by
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 16
-      name: submitted
-      label: submitted
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 17
-      name: submit_date
-      label: submit_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: submit_time
-      label: submit_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: submit_status
-      label: submit_status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Declined
-      required: false
-    - id: 20
-      name: review_status
-      label: review_status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Declined
-      required: false
-    - id: 21
-      name: review_date
-      label: review_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: review_time
-      label: review_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: review_by
-      label: review_by
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 24
-      name: form_completed
-      label: form_completed
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: submission_count
-      label: submission_count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 27
-      name: total_pages
-      label: total_pages
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 28
-      name: form_id
-      label: form_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: created_time
-      label: created_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 30
-      name: created_by
-      label: created_by
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
+      required: true

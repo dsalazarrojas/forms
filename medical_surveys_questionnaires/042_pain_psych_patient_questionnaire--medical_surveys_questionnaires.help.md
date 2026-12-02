@@ -1,52 +1,30 @@
-# pain-psych-patient-questionnaire - Help Guide
+# Pain Psychology Patient Questionnaire - Help Guide
+
 ## Purpose
-This form is designed to collect information about a patient's pain and psychological symptoms. It is intended for patients who are experiencing chronic or acute pain and are interested in discussing their symptoms with a healthcare professional. Completing this form will help healthcare providers understand the patient's experiences and develop a treatment plan tailored to their needs.
+This questionnaire gathers information from patients experiencing chronic or acute pain about their pain and their psychological symptoms, such as anxiety, stress, or low mood. Clinicians use the answers to understand how pain and emotional state interact and to shape a treatment plan tailored to the patient. It collects the patient's identifying details, a description of their pain (location, frequency, intensity, duration), their psychological and medical symptoms, and their current medications.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your patient ID (if applicable).
-2. Indicate how long you have been experiencing pain (in days or weeks).
-3. Select the locations where you feel pain (head, neck, back, abdomen, pelvis, lower back, or upper back).
-4. Select additional pain locations if necessary.
-5. Enter your name for reference purposes.
-6. Enter your Date of Birth for reference purposes.
-7. Provide your medical history (e.g., previous illnesses, surgeries, or allergies).
-8. List any medications you are currently taking.
-9. Describe your treatment plan, if any.
-10. List any psychological symptoms you are currently experiencing (e.g., anxiety, depression, stress).
-11. Select additional psychological symptoms if necessary.
-12. Describe any pain symptoms you are experiencing (e.g., headache, fatigue, nausea).
-13. Select one additional pain symptom if necessary.
-14. List any medical symptoms you are experiencing (e.g., nausea, dizziness, cough).
-15. Select additional medical symptoms if necessary.
-16. Indicate how often you experience pain (e.g., daily, weekly, monthly).
-17. Indicate the intensity of your pain (on a scale of 1-10).
-18. Indicate how long you have been experiencing pain (in days or weeks).
-19. Select one additional pain symptom if necessary.
-20. List any additional medical symptoms.
+1. Enter your patient ID if you have one, then your full name and date of birth.
+2. Describe your pain: how long you have had it, how often it occurs, and how intense it is on a 1-10 scale.
+3. Select all the areas where you feel pain and any symptoms that come with it.
+4. Select the psychological symptoms you are currently experiencing.
+5. Provide your medical history, current medications, other medical symptoms, and any treatment plan.
+6. Review your answers and submit the form.
 
 ## Field-by-Field Explanation
+* **Patient ID** (`patient_id`, number, optional): Enter your patient ID, if you have one.
+* **Patient Name** (`patient_name`, text, required): Enter your full name.
+* **Date of Birth** (`patient_dob`, date, required): Enter your date of birth.
+* **Pain Duration (Days or Weeks)** (`pain_duration`, number, required): Enter how long you have been experiencing pain, in days or weeks.
+* **Pain Frequency** (`pain_frequency`, number, required): Enter how often you experience pain, for example daily, weekly, or monthly.
+* **Pain Intensity (1-10)** (`pain_intensity`, number, required): Rate your pain on a scale of 1 (minimal) to 10 (worst possible).
+* **Pain Locations** (`pain_locations`, select multiple, required): Select all the areas where you feel pain, such as the head, neck, back, abdomen, or pelvis.
+* **Pain Symptoms** (`pain_symptoms`, select multiple, required): Select all the symptoms you experience along with your pain, such as headache, fatigue, nausea, or dizziness.
+* **Psychological Symptoms** (`psychological_symptoms`, select multiple, required): Select all the psychological symptoms you are currently experiencing, such as anxiety, depression, stress, or sleeplessness.
+* **Medical History** (`medical_history`, text, required): Describe relevant parts of your medical history, such as previous illnesses, surgeries, or allergies.
+* **Current Medications** (`medication`, text, optional): List any medications you are currently taking, including dosages if you know them.
+* **Other Medical Symptoms** (`medical_symptoms`, select multiple, optional): Select any other medical symptoms you are experiencing, such as nausea, dizziness, cough, or diarrhea.
+* **Treatment Plan** (`treatment_plan`, text, optional): Describe your current treatment plan, if you have one.
 
-* **Patient ID** (`patient_id`, `number`, optional): Enter your patient ID for reference purposes.
-* **Pain Duration** (`pain_duration`, `number`, optional): Indicate how long you have been experiencing pain in days or weeks.
-* **Pain Locations** (`pain_locations`, `select_multiple`, optional): Select the locations where you feel pain, such as head, neck, back, abdomen, pelvis, lower back, or upper back.
-* **Pain Locations 2** (`pain_locations_2`, `select_multiple`, optional): Select additional pain locations if necessary.
-* **Patient Name** (`patient_name`, `text`, optional): Enter your name for reference purposes.
-* **Patient DOB** (`patient_dob`, `date`, optional): Enter your Date of Birth for reference purposes.
-* **Medical History** (`medical_history`, `text`, optional): Provide your medical history, including previous illnesses, surgeries, or allergies.
-* **Medication** (`medication`, `text`, optional): List any medications you are currently taking.
-* **Treatment Plan** (`treatment_plan`, `text`, optional): Describe your treatment plan, if any.
-* **Psychological Symptoms** (`psychological_symptoms`, `select_multiple`, optional): List any psychological symptoms you are experiencing, such as anxiety, depression, stress, anger, frustration, fear, phobias, sleeplessness, or suicidal thoughts.
-* **Psychological Symptoms 2** (`psychological_symptoms_2`, `select_multiple`, optional): Select additional psychological symptoms if necessary.
-* **Pain Symptoms** (`pain_symptoms`, `text`, optional): Describe any pain symptoms you are experiencing, such as headache, fatigue, nausea.
-* **Pain Symptoms 2** (`pain_symptoms_2`, `select_one`, optional): Select one additional pain symptom if necessary.
-* **Medical Symptoms** (`medical_symptoms`, `text`, optional): List any medical symptoms you are experiencing, such as nausea, dizziness, cough.
-* **Medical Symptoms 2** (`medical_symptoms_2`, `select_multiple`, optional): Select additional medical symptoms if necessary.
-* **Pain Frequency** (`pain_frequency`, `number`, optional): Indicate how often you experience pain (e.g., daily, weekly, monthly).
-* **Pain Intensity** (`pain_intensity`, `number`, optional): Indicate the intensity of your pain on a scale of 1-10.
-* **Pain Duration 2** (`pain_duration_2`, `number`, optional): Indicate how long you have been experiencing pain in days or weeks.
-* **Pain Symptoms 2 2** (`pain_symptoms_2_2`, `select_one`, optional): Select one additional pain symptom if necessary.
-* **Medical Symptoms 2** (`medical_symptoms_2`, `select_multiple`, optional): Select additional medical symptoms if necessary.
-* **Medical Symptoms 3** (`medical_symptoms_3`, `text`, optional): List any additional medical symptoms.
-* **Medical Symptoms 3 2** (`medical_symptoms_3_2`, `select_multiple`, optional): Select additional medical symptoms if necessary.
+## Before Publishing
+This questionnaire is a screening and information-gathering tool, not a diagnostic instrument, so do not present its results as a diagnosis or a validated psychological assessment. Responses contain sensitive health information, so follow your organization's privacy and records-handling rules and restrict access to clinical staff. If a response indicates thoughts of self-harm, treat it as urgent and follow your clinic's escalation procedure, including directing the patient to a crisis line or emergency care.

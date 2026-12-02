@@ -1,100 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: customer_search_filter_form
+    title: Customer Search and Filter Form
     pages:
     - id: 1
-      name: customer_search_form
-      label: Customer Search Form
-      hint: null
+      name: search_query
+      label: Search Query
+      hint: Enter keywords to search by name, ID, or company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: search_filters
-      label: Search Filters
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter full or partial customer name.
       type: text
       options: []
       required: false
     - id: 3
-      name: select_one
-      label: Select One
-      hint: null
-      type: select_one
-      options:
-      - '123'
-      - '456'
-      - '789'
-      required: false
-    - id: 4
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - '123'
-      - '456'
-      - '789'
-      required: false
-    - id: 5
-      name: date_picker
-      label: Date Picker
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: time_picker
-      label: Time Picker
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: E-mail
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: phone
-      label: Phone
-      hint: null
+      name: customer_id
+      label: Customer ID
+      hint: Enter the customer account number if known.
       type: text
       options: []
       required: false
+    - id: 4
+      name: customer_email
+      label: Customer Email
+      hint: Enter the exact or partial email address.
+      type: email
+      options: []
+      required: false
+    - id: 5
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter phone number with area code.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: account_status
+      label: Account Status
+      hint: Filter by current account status.
+      type: select_one
+      options:
+      - Active
+      - Inactive
+      - Prospect
+      - All Statuses
+      required: false
+    - id: 7
+      name: customer_type
+      label: Customer Type
+      hint: Select the type of customer to include.
+      type: select_one
+      options:
+      - Individual
+      - Business
+      - Wholesale
+      - All Types
+      required: false
+    - id: 8
+      name: region
+      label: Region
+      hint: Filter by sales region or territory.
+      type: select_one
+      options:
+      - North
+      - South
+      - East
+      - West
+      - All Regions
+      required: false
+    - id: 9
+      name: date_from
+      label: Created From Date
+      hint: Show customers created on or after this date.
+      type: date
+      options: []
+      required: false
     - id: 10
-      name: note_2
-      label: Another Note
-      hint: null
-      type: note
+      name: date_to
+      label: Created To Date
+      hint: Show customers created on or before this date.
+      type: date
       options: []
       required: false
     - id: 11
-      name: search_button
-      label: Search
-      hint: null
+      name: sort_by
+      label: Sort Results By
+      hint: Choose how results should be ordered.
       type: select_one
       options:
-      - Search
-      - Clear
-      - Reset
+      - Relevance
+      - Name A to Z
+      - Most Recent First
+      - Oldest First
       required: false
     - id: 12
-      name: reset_button
-      label: Reset
-      hint: null
+      name: results_per_page
+      label: Results Per Page
+      hint: Select how many results to show at once.
       type: select_one
       options:
-      - Reset
-      - Other
+      - 10 per page
+      - 25 per page
+      - 50 per page
+      - 100 per page
       required: false

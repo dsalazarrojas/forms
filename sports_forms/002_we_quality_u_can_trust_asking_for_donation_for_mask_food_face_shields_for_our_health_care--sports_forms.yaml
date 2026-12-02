@@ -1,44 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: we_quality_u_can_trust_asking_for_donation_for_mask_food_face_shields_for_our_health_care
+    title: Donation Request for Healthcare Supplies
     pages:
     - id: 1
-      name: mask_food_face_shields
-      label: Donation For Mask Food Face Shields For Our Health Care
-      hint: null
+      name: organization_name
+      label: Organization or individual requesting donations
+      hint: Enter the name of the group or person making this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_id
-      label: Form Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: form_description
-      label: We @ Quality U Can Trust Asking for Donation For Mask, Food for them
-        and for Food Banks ,Face Shields For Our Health Care & Nursing Homes we can
-        get Many of them and we can get Mask for the littles ones
-      hint: null
+      name: contact_name
+      label: Contact person name
+      hint: Enter the name of the person we should speak to about this request.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: contact_email
+      label: Contact email
+      hint: Enter an email address where we can reach you.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: form_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Sports Forms
-      - Other
+      name: contact_phone
+      label: Contact phone
+      hint: Enter a phone number where we can reach you, if you would like one.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: form_description
-      label: Description
-      hint: null
+      name: request_type
+      label: What items are you requesting?
+      hint: Select all items you need.
+      type: select_multiple
+      options:
+      - Masks
+      - Food donations
+      - Face shields
+      - Food bank supplies
+      - Other
+      required: true
+    - id: 6
+      name: quantity_needed
+      label: Approximate quantity needed
+      hint: Enter roughly how many items you need, if known.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: recipient_description
+      label: Who will receive the donated items?
+      hint: Describe the people or facilities that will benefit, such as a nursing home or a local hospital.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: delivery_option
+      label: How would you like the items delivered?
+      hint: Choose how donations should reach you.
+      type: select_one
+      options:
+      - Pick up at our location
+      - Delivery to your location
+      - Arrange by email
+      required: true
+    - id: 9
+      name: additional_details
+      label: Additional details
+      hint: Optional. Add any extra information that helps us understand your request.
       type: text
       options: []
       required: false

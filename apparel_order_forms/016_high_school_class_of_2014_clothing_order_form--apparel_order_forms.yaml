@@ -1,48 +1,46 @@
 inputSchema:
   type: object
   properties:
-    title: High School Class Of 2014 Clothing Order Form
+    title: High School Class of 2014 Clothing Order Form
     pages:
     - id: 1
-      name: class_year
-      label: Class Year
-      hint: null
+      name: customer_name
+      label: Full Name
+      hint: Your name so we can match this order to you.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: contact_email
+      label: Email Address
+      hint: We will email your order confirmation to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional - a phone number in case we need to reach you about your order.
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 4
       name: shirt_size
       label: Shirt Size
-      hint: null
+      hint: Choose the size for your class shirt.
       type: select_one
       options:
-      - Large
-      - Medium
+      - X-Small
       - Small
-      required: false
-    - id: 3
-      name: hoodie_color
-      label: Hoodie Color
-      hint: null
-      type: select_one
-      options:
-      - Black
-      - White
-      - Grey
-      - Blue
-      - Red
-      required: false
-    - id: 4
-      name: order_quantity
-      label: Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
+      - Medium
+      - Large
+      - X-Large
+      - XX-Large
+      required: true
     - id: 5
-      name: hoodie_color
-      label: Hoodie Color
-      hint: null
+      name: shirt_color
+      label: Shirt Color
+      hint: Choose the color for your class shirt.
       type: select_one
       options:
       - Black
@@ -50,21 +48,24 @@ inputSchema:
       - Grey
       - Blue
       - Red
-      required: false
+      required: true
     - id: 6
       name: hoodie_size
       label: Hoodie Size
-      hint: null
+      hint: Choose the size for your class hoodie.
       type: select_one
       options:
+      - X-Small
       - Small
       - Medium
       - Large
-      required: false
+      - X-Large
+      - XX-Large
+      required: true
     - id: 7
-      name: shirt_color
-      label: Shirt Color
-      hint: null
+      name: hoodie_color
+      label: Hoodie Color
+      hint: Choose the color for your class hoodie.
       type: select_one
       options:
       - Black
@@ -72,31 +73,28 @@ inputSchema:
       - Grey
       - Blue
       - Red
-      required: false
+      required: true
     - id: 8
-      name: shirt_size
-      label: Shirt Size
-      hint: null
-      type: select_one
-      options:
-      - Small
-      - Medium
-      - Large
-      required: false
+      name: order_quantity
+      label: Quantity
+      hint: How many shirts or hoodies would you like to order?
+      type: number
+      options: []
+      required: true
     - id: 9
       name: order_type
       label: Order Type
-      hint: null
+      hint: What kind of order is this?
       type: select_one
       options:
-      - Class of
+      - Class of 2014
       - School
       - Team
-      required: false
+      required: true
     - id: 10
       name: order_comments
       label: Comments
-      hint: null
+      hint: Optional - notes about sizing, customization, or delivery.
       type: text
       options: []
       required: false

@@ -1,125 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: strength_empiresconsult_form
+    title: Strength Empire Coaching Consultation
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name so we know who to greet at your consultation.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name so we can match your booking.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Enter the email address where your confirmation and preparation questions will be sent.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Enter a contact number in case we need to reschedule quickly.
       type: text
       options: []
       required: true
     - id: 5
       name: goal
-      label: Goal
-      hint: null
-      type: text
-      options: []
+      label: Primary Training Goal
+      hint: Pick the result you care about most right now. Choose Other and describe it if none fit.
+      type: select_one
+      options:
+      - Build muscle and strength
+      - Lose weight and tone up
+      - Improve athletic performance
+      - Rehab or return from injury
+      - General fitness and health
+      - Other
       required: true
     - id: 6
       name: description
-      label: Description
-      hint: null
+      label: Training Background
+      hint: Optional. What you have done before, how long you have trained, and any current injuries or limitations.
       type: text
       options: []
       required: false
     - id: 7
       name: date
-      label: Date
-      hint: null
+      label: Preferred Consultation Date
+      hint: Pick the date you would like to meet.
       type: date
       options: []
       required: true
     - id: 8
       name: time
-      label: Time
-      hint: null
+      label: Preferred Consultation Time
+      hint: Pick the time you would like to meet, in your local time zone.
       type: time
       options: []
       required: true
     - id: 9
       name: select_one
-      label: Select One
-      hint: null
+      label: Consultation Type
+      hint: Choose how you would like to meet with your coach.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - In person at the gym
+      - Video call
+      - Phone call
       required: true
     - id: 10
       name: select_multiple
-      label: Select Multiple
-      hint: null
+      label: Areas of Interest
+      hint: Optional. Check any services you want to hear more about during the consultation.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
+      - Personal training
+      - Nutrition coaching
+      - Program design
+      - Group classes
+      - Competition prep
       required: false
     - id: 11
       name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: email_confirmed
-      label: Email Confirmed
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: phone_confirmed
-      label: Phone Confirmed
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: select_one_confirmed
-      label: Select One Confirmed
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 15
-      name: select_multiple_confirmed
-      label: Select Multiple Confirmed
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 16
-      name: note_confirmed
-      label: Note Confirmed
-      hint: null
+      label: What To Expect
+      hint: Your consultation lasts about thirty minutes, covers your goals and history, and ends with a recommended program. There is no obligation to sign up.
       type: note
       options: []
       required: false

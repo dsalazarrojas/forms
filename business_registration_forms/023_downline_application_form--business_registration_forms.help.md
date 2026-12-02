@@ -1,115 +1,36 @@
-# downline_application_form - Help Guide
+# Downline Distributor Application - Help Guide
+
 ## Purpose
-This form is used to collect information for the business registration process.
+This application asks to join a direct-sales company as an independent distributor within an existing downline. Prospective distributors use it to share their contact details, the sponsor who referred them, how they plan to sell, and their agreement to company policies. The company reviews each application and, if approved, issues the distributor agreement and onboarding materials.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review each page and field carefully to ensure you have the necessary information.
-2. Fill out the fields accurately and completely.
-3. Make sure to select the correct options for each field.
-4. Review the form before submission to ensure all required fields are filled out.
+1. Enter your legal name and the best email and phone number for onboarding.
+2. Say where you will operate and confirm you meet the legal age requirement.
+3. Name the distributor who referred you, if any, and describe how you plan to run the business.
+4. Read the linked distributor agreement and policies, then acknowledge them and submit.
 
 ## Field-by-Field Explanation
-### 1. **applicant_name** (Text, Required)
-Enter your name as it appears on your identification document.
+* **Full Legal Name** (text, required): Used on the distributor agreement if approved.
+* **Email Address** (email, required): Primary channel for approval decisions and training links.
+* **Phone Number** (text, required): For onboarding calls where permitted.
+* **Country And Region Of Operation** (text, required): Determines which agreement version and rules apply.
+* **Age Eligibility** (select one, required): Confirms you are of legal contracting age in your area.
+* **Sponsoring Distributor** (text, optional): Name or ID of the referrer whose downline you would join.
+* **Business Structure** (select one, optional): Whether you apply as an individual or through a registered entity.
+* **Registered Business Name** (text, optional): Only if you operate under a business name.
+* **Business Address** (text, optional): If different from your personal location.
+* **Direct Sales Experience** (select one, optional): Helps your sponsor plan support and training.
+* **Planned Weekly Time** (select one, optional): Sets realistic expectations for both sides.
+* **Planned Sales Channels** (select multiple, optional): Where you intend to find customers.
+* **How You Heard About Us** (select one, optional): Helps measure recruiting channels.
+* **Policy Acknowledgment** (select one, required): Confirms you have read the distributor agreement, policies, and compensation plan summary.
+* **Additional Notes** (note, optional): Questions or context for the reviewer.
 
-### 2. **contact_form** (Select One, Required)
-Select one of the following options:
-* email
-* phone
-* both
+## Tips
+* Apply once; duplicates slow down review for everyone.
+* Have your sponsor's name or ID handy before starting so your placement is correct the first time.
 
-### 3. **personal_info** (Note, Optional)
-Enter any additional personal information you would like to provide.
-
-### 4. **business_details** (Text, Required)
-Enter your business details.
-
-### 5. **business_name** (Text, Required)
-Enter your business name.
-
-### 6. **address** (Select Multiple, Required)
-Select one of the following options:
-* physical
-* mailing
-* both
-
-### 7. **date_of_birth** (Date, Required)
-Enter your date of birth in the format dd/mm/yyyy.
-
-### 8. **place_of_birth** (Text, Optional)
-Enter the place of your birth.
-
-### 9. **nationality** (Select One, Required)
-Select one of the following options:
-* American
-* Nigerian
-* other
-
-### 10. **occupation** (Text, Optional)
-Enter your occupation.
-
-### 11. **employment_status** (Select One, Required)
-Select one of the following options:
-* employed
-* unemployed
-* other
-
-### 12. **annual_income** (Number, Required)
-Enter your annual income.
-
-### 13. **education** (Select Multiple, Required)
-Select one of the following options:
-* primary
-* secondary
-* tertiary
-* postgraduate
-
-### 14. **marital_status** (Select One, Required)
-Select one of the following options:
-* single
-* married
-* engaged
-* other
-
-### 15. **gender** (Select One, Required)
-Select one of the following options:
-* male
-* female
-* other
-
-### 16. **religion** (Select One, Required)
-Select one of the following options:
-* Christian
-* Muslim
-* other
-
-### 17. **nationality_2** (Text, Optional)
-Enter your nationality (if different from the previous field).
-
-### 18. **address_2** (Text, Optional)
-Enter your address (if different from the business address).
-
-### 19. **phone_number** (Text, Required)
-Enter your phone number.
-
-### 20. **email_2** (Email, Required)
-Enter your email address.
-
-### 21. **website** (Text, Optional)
-Enter your website (if applicable).
-
-### 22. **profile_picture** (Select One, Optional)
-Select one of the following options:
-* uploaded
-* upload
-
-### 23. **business_address** (Text, Optional)
-Enter your business address.
-
-### 24. **business_phone** (Text, Optional)
-Enter your business phone number.
-
-Note:
-This form is designed to collect accurate and complete information from applicants. Please make sure to fill out all required fields accurately and completely.
+## Before publishing
+* This template deliberately avoids protected-class questions such as religion, gender, or marital status, which many jurisdictions prohibit in applications; keep it that way when customizing, and have local counsel review the final field list.
+* Publishing this form does not approve anyone as a distributor and must not be paired with income promises. Earnings depend on individual effort and sales, and any earnings examples you publish alongside it must follow your jurisdiction's direct-selling and advertising rules.
+* Link the current distributor agreement, policies, and compensation plan summary directly from the form, and confirm the age-eligibility wording matches the legal age in every region you recruit in.

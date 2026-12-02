@@ -1,124 +1,113 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: Tenant Info Form
+    title: Tenant Information Form
     pages:
     - id: 1
       name: tenant_info
-      label: tenant_info
-      hint: null
-      type: text
+      label: Tenant Information
+      hint: Enter your basic details so we can match them to your lease.
+      type: note
       options: []
       required: false
     - id: 2
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
+      name: contact_name
+      label: Full Name
+      hint: Your first and last name, exactly as it appears on the lease.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: employment_details
-      label: employment_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: contact_info
-      label: contact_info
-      hint: 'Name: First and Last Name (e.g., John Smith),'
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: contact_email
-      label: contact_email
-      hint: null
-      type: text
+      label: Email Address
+      hint: Where we can send rent reminders, notices, and receipts.
+      type: email
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 4
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Phone Number
+      hint: A number where the property manager can reach you.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 5
       name: contact_phone_type
-      label: contact_phone_type
-      hint: null
+      label: Phone Type
+      hint: Select the type of phone number you provided.
       type: select_one
       options:
       - Cell
       - Home
       - Work
       required: true
-    - id: 8
+    - id: 6
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Someone we can reach in case of an emergency at the property.
+      type: note
+      options: []
+      required: false
+    - id: 7
       name: emergency_first_name
-      label: emergency_first_name
-      hint: null
+      label: Emergency Contact First Name
+      hint: First name of your emergency contact.
       type: text
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 8
       name: emergency_last_name
-      label: emergency_last_name
-      hint: null
+      label: Emergency Contact Last Name
+      hint: Last name of your emergency contact.
       type: text
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 9
       name: emergency_relationship
-      label: emergency_relationship
-      hint: null
+      label: Emergency Contact Relationship
+      hint: How this person is related to you (e.g. spouse, parent, friend).
       type: text
+      options: []
+      required: true
+    - id: 10
+      name: employment_details
+      label: Employment Details
+      hint: Your employment information, used to confirm income for the lease.
+      type: note
       options: []
       required: false
     - id: 11
       name: employment_title
-      label: employment_title
-      hint: null
+      label: Job Title
+      hint: Your current job title.
       type: text
       options: []
       required: false
     - id: 12
       name: employment_employer
-      label: employment_employer
-      hint: null
+      label: Employer Name
+      hint: The company or organization you work for.
       type: text
       options: []
       required: false
     - id: 13
       name: employment_start_date
-      label: employment_start_date
-      hint: null
+      label: Employment Start Date
+      hint: The date you started working at this job.
       type: date
       options: []
       required: false
     - id: 14
       name: employment_end_date
-      label: employment_end_date
-      hint: null
+      label: Employment End Date
+      hint: Leave blank if you are still employed at this job.
       type: date
       options: []
       required: false
     - id: 15
-      name: employment_employment_status
-      label: employment_employment_status
-      hint: null
+      name: employment_status
+      label: Employment Status
+      hint: Select your current employment status.
       type: select_one
       options:
       - Active
@@ -126,16 +115,16 @@ inputSchema:
       - Terminated
       required: true
     - id: 16
-      name: employment_employment_status_other
-      label: employment_employment_status_other
-      hint: null
+      name: employment_status_other
+      label: Employment Status - Other
+      hint: Only if your status is not listed above, describe it here.
       type: text
       options: []
       required: false
     - id: 17
-      name: employment_employment_status_employed_by
-      label: employment_employment_status_employed_by
-      hint: null
+      name: employment_employer_name
+      label: Employer Contact Name
+      hint: Name of someone at your employer who can verify employment.
       type: text
       options: []
       required: false

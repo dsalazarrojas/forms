@@ -1,66 +1,57 @@
-# return_to_work_notification_form - Help Guide
+# Return To Work Notification Form - Help Guide
+
 ## Purpose
-The return to work notification form is used to notify management and HR of an employee's status and reason for returning to work after a leave of absence.
+
+This form tells HR and the employee's manager that someone is coming back from a leave of absence and records the details of that return. It captures who is returning, their first day back, the shift and weekly hours planned, and the chain of approvals needed before payroll and scheduling are updated. Employees (or HR on their behalf) start it, and managers, supervisors, and department heads complete the sign-off fields as each review happens. File it as soon as a return date is confirmed so staffing and pay can be adjusted in time.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Enter the employee's name in the "Employee Name" field.
-2. Select the date the employee is returning to work in the "Return To Work Date" field.
-3. Enter the employee's job title in the "Job Title" field.
-4. Enter the number of hours the employee will be working in the "Work Hours" field.
-5. Select the employee's shift in the "Shift" field.
-6. Enter the department the employee belongs to in the "Department" field.
-7. Enter the manager's name in the "Manager Name" field.
-8. Enter the supervisor's name in the "Supervisor Name" field.
-9. Enter the employee's ID in the "Employee ID" field.
-10. Provide a reason for returning to work in the "Return To Work Reason" field.
-11. Enter any additional notes or comments in the "Notes" field.
-12. Select the manager's approval status in the "Manager Approval" field.
-13. Select the supervisor's approval status in the "Supervisor Approval" field.
-14. Select the departmental approval status in the "Departmental Approval" field.
-15. Enter the manager's note in the "Manager Note" field.
-16. Enter the supervisor's note in the "Supervisor Note" field.
-17. Enter the departmental note in the "Departmental Note" field.
-18. Select the final approval status in the "Approval Status" field.
-19. Enter the date and time of completion in the "Date Completed" and "Time Completed" fields.
-20. Enter the name of the person completing this form in the "Completed By" field.
-21. Enter the employee ID of the person completing this form in the "Completed By Employee ID" field.
-22. Enter the status of the return to work notification in the "Status" field.
-23. Enter the name of the person updating this form in the "Updated By" field.
-24. Enter the employee ID of the person updating this form in the "Updated By Employee ID" field.
+1. Enter the returning employee's name, ID, department, and job title.
+2. Select the return-to-work date, assigned shift, and planned weekly hours.
+3. Add a brief reason for the return — keep it factual and leave out private medical details.
+4. Name the manager and supervisor responsible for approvals.
+5. The employee adds any notes they want HR to see, then submits.
+6. Each approver sets their approval status (Approved / Pending / Declined) and adds a note if needed.
+7. HR sets the final approval status once all signatures are collected.
+8. Whoever finalizes the form fills in the completed-by and record-status fields.
 
 ## Field-by-Field Explanation
 
-* **Employee Name** (1): Enter the name of the employee returning to work.
-* **Return To Work Date** (2): Select the date the employee is returning to work.
-* **Job Title** (3): Enter the employee's job title.
-* **Work Hours** (4): Enter the number of hours the employee will be working.
-* **Shift** (5): Select the employee's shift.
-* **Department** (6): Enter the department the employee belongs to.
-* **Manager Name** (7): Enter the manager's name.
-* **Supervisor Name** (8): Enter the supervisor's name.
-* **Manager Name** (9): This field is intended to be used by the manager.
-* **Supervisor Name** (10): Enter the supervisor's name.
-* **Employee ID** (11): Enter the employee ID.
-* **Return To Work Reason** (12): Provide a reason for returning to work.
-* **Notes** (13): Enter any additional notes or comments.
-* **Manager Approval** (14): Select the manager's approval status.
-* **Supervisor Approval** (15): Select the supervisor's approval status.
-* **Departmental Approval** (16): Select the departmental approval status.
-* **Manager Note** (17): Enter the manager's note.
-* **Supervisor Note** (18): Enter the supervisor's note.
-* **Departmental Note** (19): Enter the departmental note.
-* **Approval Status** (20): Select the final approval status.
-* **Date Completed** (21): Enter the date of completion.
-* **Time Completed** (22): Enter the time of completion.
-* **Completed By** (23): Enter the name of the person completing this form.
-* **Completed By Employee ID** (24): Enter the employee ID of the person completing this form.
-* **Status** (25): Enter the status of the return to work notification.
-* **Updated By** (26): Enter the name of the person updating this form.
-* **Updated By Employee ID** (27): Enter the employee ID of the person updating this form.
+* **Employee name** (`employee_name`, text, required): Full name of the employee coming back from leave.
+* **Return-to-work date** (`return_to_work_date`, date, required): The first day the employee will be back on duty.
+* **Job title** (`job_title`, text, optional): The role the employee holds on return.
+* **Weekly scheduled hours** (`work_hours`, number, optional): Hours per week planned; enter reduced hours for a part-time or phased return.
+* **Shift** (`shift`, select_one, required): Day, Evening, Night, or Rotating — whichever the employee is assigned on return.
+* **Department** (`department`, text, required): The team or unit the employee belongs to.
+* **Manager name** (`manager_name`, text, optional): The manager responsible for approving this return.
+* **Supervisor name** (`supervisor_name`, text, optional): The direct supervisor the employee reports to day to day.
+* **Employee ID** (`employee_id`, text, required): The number shown on the employee's badge or pay stub.
+* **Return-to-work reason** (`return_to_work_reason`, text, optional): Brief context such as "end of approved leave" — no private medical specifics.
+* **Employee notes** (`notes`, text, optional): Anything the employee wants HR or the manager to know about the return.
+* **Manager approval** (`manager_approval`, select_one, optional): Set by the manager after reviewing this notification.
+* **Supervisor approval** (`supervisor_approval`, select_one, optional): Set by the supervisor once scheduling is confirmed.
+* **Department head approval** (`departmental_approval`, select_one, optional): Set by the department head when their sign-off is required.
+* **Manager note** (`manager_note`, text, optional): Manager comments such as coverage plans or schedule tweaks.
+* **Supervisor note** (`supervisor_note`, text, optional): Supervisor comments on readiness or workload.
+* **Department head note** (`departmental_note`, text, optional): Department head comments, if any.
+* **Final approval status** (`approval_status`, select_one, optional): Set by HR once every required signature is in place.
+* **Date completed** (`date_completed`, date, optional): The date this notification was finalized.
+* **Time completed** (`time_completed`, time, optional): The time this notification was finalized.
+* **Completed by** (`completed_by`, text, optional): Name of the person submitting this notification.
+* **Completed by employee ID** (`completed_by_employee_id`, text, optional): Employee ID of the submitter.
+* **Record status** (`status`, text, optional): Current stage of the notification, such as Draft, Awaiting Signatures, or Closed.
+* **Updated by** (`updated_by`, text, optional): Name of the person who last changed this record.
+* **Updated by employee ID** (`updated_by_employee_id`, text, optional): Employee ID of the last person to change this record.
 
 ## Tips
-* Please ensure that all fields are completed accurately and thoroughly.
-* If you are unsure about any field, please refer to your HR or management guidelines.
-* This form is intended to be used for return to work notifications only.
+
+* Submit early — same-day notifications make scheduling and payroll corrections much harder.
+* Keep medical information out of this form; share documentation only with HR through the channels your policy specifies.
+* If the return will be phased (fewer hours or lighter duties at first), say so in the notes and set the weekly hours accordingly.
+* Approvers should date their notes so the audit trail shows when each decision happened.
+
+## Before Publishing
+
+Check with HR whether any clearance documentation must accompany this return — depending on the leave type and company policy, a separate certification may be needed before the first day back, and this form alone does not authorize a return or confirm fitness for duty. Leave entitlements and job-protection rules are governed by company policy and applicable law; HR, not this form, makes those determinations. Confirm the return date against the approved leave end date before setting the final approval status. Route the completed record to payroll so hours and benefits resume on time.

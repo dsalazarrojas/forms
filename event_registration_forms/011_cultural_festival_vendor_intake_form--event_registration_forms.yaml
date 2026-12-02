@@ -1,96 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: cultural-festival-vendor-intake-form
+    title: Cultural Festival Vendor Intake
     pages:
     - id: 1
       name: vendor_info
-      label: vendor-info
-      hint: null
+      label: Business or Vendor Name
+      hint: The name that should appear next to your booth in the festival program and maps.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vendor_product_info
-      label: product-info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: vendor_contact_info
-      label: contact-info
-      hint: null
+      label: Contact Person
+      hint: The person festival organizers should reach about your application and booth details.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: vendor_product_description
+      label: Product Description
+      hint: Two or three sentences describing what you sell or perform — this may be edited into your public program listing.
+      type: text
+      options: []
+      required: true
     - id: 4
       name: vendor_product_features
-      label: product-features
-      hint: null
+      label: Vendor Category
+      hint: Select every category that fits your offering.
       type: select_multiple
       options:
-      - Cultural Food
+      - Cultural Food and Beverages
       - Traditional Artisanal Products
-      - Music
-      - Cultural Performers
-      required: false
+      - Music and Performances
+      - Visual Arts and Crafts
+      - Clothing and Jewelry
+      - Other
+      required: true
     - id: 5
-      name: vendor_social_media_links
-      label: social-media-links
-      hint: Facebook, Instagram, or YouTube
-      type: select_one
-      options:
-      - Facebook
-      - Instagram
-      - YouTube
+      name: vendor_product_info
+      label: Menu or Product List
+      hint: A short list of the items you plan to feature at your booth.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: vendor_image
-      label: image
-      hint: null
+      name: vendor_social_media_links
+      label: Social Media Link
+      hint: Paste the web address of your main social media profile (Facebook, Instagram, YouTube, or similar).
       type: text
       options: []
       required: false
     - id: 7
-      name: vendor_website
-      label: website
-      hint: null
+      name: vendor_image
+      label: Product Photos Link
+      hint: Paste a link to photos of your work or your logo, for use in festival promotions if you are accepted.
       type: text
       options: []
       required: false
     - id: 8
-      name: vendor_email
-      label: email
-      hint: Enter a valid email address
-      type: email
+      name: vendor_website
+      label: Website
+      hint: Your business website, if you have one.
+      type: text
       options: []
       required: false
     - id: 9
-      name: vendor_phone
-      label: phone
-      hint: Enter a 10-digit US number (XXX) XXX-XXXX
-      type: text
+      name: vendor_email
+      label: Email Address
+      hint: We send application updates and booth information here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 10
-      name: vendor_address
-      label: address
-      hint: null
+      name: vendor_phone
+      label: Phone Number
+      hint: Enter a 10-digit US number in the format (XXX) XXX-XXXX.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: vendor_product_description
-      label: product-description
-      hint: null
+      name: vendor_address
+      label: Business Address
+      hint: Your business or studio address, if you have one.
       type: text
       options: []
       required: false
     - id: 12
       name: vendor_product_price
-      label: price
-      hint: null
-      type: number
+      label: Typical Price Range
+      hint: What most of your items cost, for example $5-$15, so the program can set visitor expectations.
+      type: text
       options: []
       required: false

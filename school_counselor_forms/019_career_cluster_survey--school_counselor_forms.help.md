@@ -1,7 +1,7 @@
 # Career Cluster Survey - Help Guide
 ## Purpose
 
-This Career Cluster Survey form helps you identify your career interests and preferences by asking you to rate your level of interest in various career clusters. It's an essential step in exploring your potential career paths and understanding your strengths, weaknesses, and areas of interest.
+This Career Cluster Survey asks students to rate their interest in each of the 16 career clusters and to pick example careers that sound appealing. It is used by school counselors and teachers during classroom guidance activities to open a conversation about career paths. The form collects the student's name, grade, and school, plus interest ratings, a top-three list, and career exploration preferences. It is an interest inventory, not a career aptitude test, so results should be discussed with a counselor rather than used to make decisions on their own.
 
 ## How To Complete This Form
 
@@ -241,6 +241,14 @@ This Career Cluster Survey form helps you identify your career interests and pre
 	+ Career clubs
 	+ None
 * **Additional Comments**: Share any additional comments about your career interests.
+
+## Before Publishing
+
+- Present this as an interest inventory, not a diagnostic test. The 16-cluster framework is a widely used career-guidance model, but do not claim the survey predicts career fit, aptitude, or success.
+- Decide how the student's name, grade, and school are stored and who can see them. Keep results within the counseling office and follow your district's rules for student data and any parental-consent requirements.
+- Consider making the student name field optional, or explain why it is collected, so students who prefer not to be identified can still complete the survey.
+- Review the "Which Career Exploration Activities Interest You" list so it only includes activities the school actually offers.
+- Verify that the example careers under each cluster reflect roles that exist in your region, since job titles and availability vary by area.
 
 ## Tips
 

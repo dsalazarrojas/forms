@@ -1,33 +1,33 @@
 # Wax Center Shift Change Form - Help Guide
+
 ## Purpose
-The Wax Center Shift Change Form is used to document changes to the shift schedule, including assigning employees and clients to shifts.
+This form lets wax center employees request a change to a scheduled shift, such as swapping with a coworker, dropping a shift, changing a shift time, or picking up an extra shift. It collects the employee's identity, the date and time of the shift being changed, what change is being requested, who might cover it, and the reason for the request. A manager or scheduler reviews the request and coordinates coverage.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the Employee ID of the employee whose shift is being changed.
-2. Enter the Client ID of the client whose shift is being changed.
-3. Select the date of the shift change.
-4. Select the start and end times of the shift.
-5. Enter any client notes regarding the shift change.
-6. Enter any employee notes regarding the shift change.
-7. Select the employees and clients to be assigned to the shift.
-8. Select the type of shift being changed (e.g., shift 1, shift 2, etc.).
+1. Enter your name and work email so the scheduler can confirm the change with you.
+2. Enter the date and the scheduled start and end times of the shift you want to change.
+3. Select the shift type (opening, mid-day, closing, or full-day).
+4. Select the type of change you are requesting (swap, drop, time change, or add a shift).
+5. If the change involves another person, name the proposed replacement or swap partner.
+6. Select the main reason for the request and add any details, especially if your situation is not on the list.
+7. Enter today's date as the submission date.
 
 ## Field-by-Field Explanation
 
-* **Employee ID** (`employee_id`, number, required): Enter the ID number of the employee whose shift is being changed.
-* **Client ID** (`client_id`, number, required): Enter the ID number of the client whose shift is being changed.
-* **Shift Date** (`shift_date`, date, required): Select the date of the shift change.
-* **Shift Start Time** (`shift_start_time`, time, required): Select the start time of the shift.
-* **Shift End Time** (`shift_end_time`, time, required): Select the end time of the shift.
-* **Client Notes** (`client_notes`, text, optional): Enter any notes regarding the client's shift change.
-* **Employee Notes** (`employee_notes`, text, optional): Enter any notes regarding the employee's shift change.
-* **Assigned Employees** (`employee_id`, select_multiple, optional): Select the employees assigned to the shift.
-* **Assigned Clients** (`client_id`, select_multiple, optional): Select the clients assigned to the shift.
-* **Shift** (`shift`, select_one, optional): Select the type of shift being changed (e.g., shift 1, shift 2, etc.).
+* **Your Name**: text, required. The employee requesting the change.
+* **Your Work Email**: email, required. Where the confirmation is sent.
+* **Shift Date**: date, required. The date of the shift being changed.
+* **Current Shift Start Time**: time, required. The scheduled start time.
+* **Current Shift End Time**: time, required. The scheduled end time.
+* **Shift Type**: select_one, required. Opening, mid-day, closing, or full-day shift.
+* **What Change Are You Requesting?**: select_one, required. Swap, drop, time change, or add a shift.
+* **Proposed Replacement or Swap Partner**: text, optional. The employee who would take the shift.
+* **Reason for the Change**: select_one, required. Illness, family emergency, scheduling conflict, personal request, or other.
+* **Additional Details**: textarea, optional. More context about the request.
+* **Request Submitted Date**: date, required. Today's date.
 
-## Tips
-* Make sure to enter accurate dates and times for the shift change.
-* Be as detailed as possible when entering client and employee notes.
-* Use the select multiple options to assign multiple employees and clients to a shift.
+## Before Publishing
+- The shift change is a request and does not take effect until a manager or scheduler approves it and confirms coverage. State this clearly so employees do not assume the shift is already covered.
+- Swapping or dropping shifts affects client appointments, so remind employees in the confirmation copy that approved changes must also be reflected in the appointment schedule, not only in the staff rota.
+- Keep the reason field optional in practice for privacy — asking for "illness" or "family emergency" details beyond the category can be sensitive; the additional details field should not be required.
+- Confirm with the scheduler which employees and shift types are selectable before publishing, since the original form used placeholder values that would not be usable live.

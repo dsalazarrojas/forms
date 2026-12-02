@@ -4,130 +4,105 @@ inputSchema:
     title: Library Room Reservation Access Form
     pages:
     - id: 1
-      name: user
-      label: user
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name as it appears on your library account.
       type: text
       options: []
       required: true
     - id: 2
-      name: date_start
-      label: date_start
-      hint: null
-      type: date
+      name: user_email
+      label: Email Address
+      hint: We will send your reservation confirmation to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: time_start
-      label: time_start
-      hint: null
-      type: time
+      name: user_phone
+      label: Phone Number
+      hint: Optional phone number in case we need to reach you about your reservation.
+      type: text
       options: []
       required: false
     - id: 4
-      name: date_end
-      label: date_end
-      hint: null
+      name: affiliation
+      label: Affiliation
+      hint: Your status so we can confirm you are eligible to book rooms.
+      type: select_one
+      options:
+      - Student
+      - Faculty
+      - Staff
+      - Community Member
+      - Other
+      required: true
+    - id: 5
+      name: room
+      label: Room Requested
+      hint: The library room you would like to reserve.
+      type: select_one
+      options:
+      - Study Room 1
+      - Study Room 2
+      - Group Study Room
+      - Meeting Room
+      - Media Room
+      - Other
+      required: true
+    - id: 6
+      name: reservation_date
+      label: Reservation Date
+      hint: The date you need the room.
       type: date
       options: []
-      required: false
-    - id: 5
-      name: time_end
-      label: time_end
-      hint: null
+      required: true
+    - id: 7
+      name: start_time
+      label: Start Time
+      hint: The time your reservation begins.
       type: time
       options: []
-      required: false
-    - id: 6
-      name: room
-      label: room
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: user_email
-      label: user_email
-      hint: null
-      type: email
+      name: end_time
+      label: End Time
+      hint: The time your reservation ends. Must be after the start time.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 9
-      name: user_phone
-      label: user_phone
-      hint: null
-      type: text
+      name: number_of_people
+      label: Number of People
+      hint: How many people will use the room, so we can match it to room capacity.
+      type: number
       options: []
       required: false
     - id: 10
-      name: preferred_room
-      label: preferred_room
-      hint: null
-      type: select_multiple
+      name: purpose
+      label: Reservation Purpose
+      hint: What the room will be used for.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - Individual Study
+      - Group Study
+      - Meeting
+      - Event
+      - Tutoring
+      - Other
+      required: false
     - id: 11
-      name: room_availability
-      label: room_availability
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 12
-      name: date_format
-      label: date_format
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 13
-      name: time_format
-      label: time_format
-      hint: null
+      name: notify_on_conflict
+      label: Notify Me of Conflicts
+      hint: Choose Yes if you want an email alert when the room is already booked at your selected time.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 14
-      name: timezone
-      label: timezone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
+    - id: 12
       name: notes
-      label: notes
-      hint: null
+      label: Additional Notes
+      hint: Anything else the library staff should know about your reservation.
       type: text
-      options: []
-      required: true
-    - id: 16
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: user_email
-      label: user_email
-      hint: null
-      type: email
       options: []
       required: false

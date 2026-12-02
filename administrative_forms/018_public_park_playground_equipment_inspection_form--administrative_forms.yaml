@@ -1,67 +1,84 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: public_park_playground_equipment_inspection_form
+    title: Public Park Playground Equipment Inspection Form
     pages:
     - id: 1
       name: park_name
       label: Park Name
-      hint: null
+      hint: Name of the park where the inspection is taking place.
       type: text
       options: []
       required: true
     - id: 2
       name: inspector_name
       label: Inspector Name
-      hint: null
+      hint: Your full name and role, for example Jane Smith, Parks Maintenance.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: inspection_date
       label: Inspection Date
-      hint: null
+      hint: Date you performed the inspection.
       type: date
       options: []
       required: true
     - id: 4
-      name: equipment_condition
-      label: Equipment Condition
-      hint: null
-      type: select_multiple
+      name: equipment_type
+      label: Equipment Inspected
+      hint: Which equipment did you inspect? Select the closest match.
+      type: select_one
       options:
-      - Inspected
-      - Needs Minor Repair
-      - Needs Major Repair
-      - Needs Replacement
+      - Swings
+      - Slides
+      - Climbing Structure
+      - Spring Riders or Spinners
+      - Multiple Equipment Types
+      - Other
       required: true
     - id: 5
+      name: equipment_condition
+      label: Overall Equipment Condition
+      hint: Current state of the equipment you inspected.
+      type: select_one
+      options:
+      - Good — Safe for use
+      - Needs Minor Repair
+      - Needs Major Repair — Restrict use
+      - Needs Replacement — Remove from service
+      required: true
+    - id: 6
       name: safety_risks
-      label: Safety Risks Identified
-      hint: null
+      label: Safety Hazards Identified
+      hint: Select all hazards observed, or No Hazards Found.
       type: select_multiple
       options:
-      - No Risks
+      - No Hazards Found
       - Tripping Hazards
-      - Sharp Objects
-      - Uneven Surfaces
-      - Other (Describe)
+      - Sharp Edges or Protrusions
+      - Loose or Missing Hardware
+      - Uneven or Damaged Surfacing
+      - Other Hazard — Describe in notes
       required: false
-    - id: 6
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+    - id: 7
+      name: corrective_action
+      label: Corrective Action Required
+      hint: What needs to happen next? For example, schedule repair or cordon off area.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: When should this equipment be re-inspected?
+      type: date
+      options: []
+      required: false
+    - id: 9
+      name: inspection_notes
+      label: Inspection Notes
+      hint: Additional observations, photos taken, or recommendations.
+      type: text
       options: []
       required: false

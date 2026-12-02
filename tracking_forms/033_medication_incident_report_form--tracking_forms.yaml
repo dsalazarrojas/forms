@@ -12,96 +12,96 @@
 inputSchema:
   type: object
   properties:
-    title: medication_incident_report_form
+    title: Medication Incident Report Form
     pages:
     - id: 1
       name: form_header
-      label: form_header
-      hint: null
+      label: Medication Incident Report Form
+      hint: ""
       type: note
       options: []
       required: false
     - id: 2
       name: medication_type
-      label: medication_type
-      hint: null
+      label: What type of product was involved in the incident?
+      hint: Choose the category that best matches what the incident involved.
       type: select_one
       options:
       - Medication
       - Device
       - Food
       - Other
-      required: false
+      required: true
     - id: 3
       name: date_of_incident
-      label: date_of_incident
-      hint: null
+      label: What date did the incident occur?
+      hint: Enter the date the incident happened, not the date you are reporting it.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: time_of_incident
-      label: time_of_incident
-      hint: null
+      label: What time did the incident occur?
+      hint: Use the 24-hour clock if possible; note the shift if relevant.
       type: time
       options: []
-      required: false
+      required: true
     - id: 5
       name: patient_name
-      label: patient_name
-      hint: null
+      label: Patient name
+      hint: Enter the name or patient identifier. Use only what your facility permits on incident reports.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: medication_administered
-      label: medication_administered
-      hint: null
+      label: Which medication or product was involved?
+      hint: Give the exact name, strength, and formulation if you know them.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: dose_administered
-      label: dose_administered
-      hint: null
+      label: What dose was actually given or involved?
+      hint: Include the amount and route, for example "10 mg orally" or "twice daily."
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: patient_dosage
-      label: patient_dosage
-      hint: null
+      name: prescribed_dose
+      label: What dose was prescribed or intended?
+      hint: Enter the dose that should have been given according to the order.
       type: text
       options: []
       required: false
     - id: 9
       name: incident_type
-      label: incident_type
-      hint: null
+      label: How would you classify the incident?
+      hint: Error means a dose went wrong; Near Miss means it was caught before reaching the patient.
       type: select_one
       options:
       - Error
       - Near Miss
       - Other
-      required: false
+      required: true
     - id: 10
       name: description
-      label: description
-      hint: null
+      label: Describe what happened.
+      hint: Include what was expected, what went wrong, and any action already taken. Do not speculate on patient harm.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: submit
-      label: submit
-      hint: null
+      name: corrective_action
+      label: What action was taken after the incident?
+      hint: For example, contacting a pharmacist or provider, adjusting care, or notifying a supervisor.
       type: text
       options: []
       required: false
     - id: 12
       name: form_footer
-      label: form_footer
-      hint: null
+      label: This report is for internal quality and safety review.
+      hint: ""
       type: note
       options: []
       required: false

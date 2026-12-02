@@ -1,63 +1,32 @@
-# custom_suit_pre_order_form - Help Guide
+# Custom Suit Pre-Order Form - Help Guide
+
 ## Purpose
-The custom suit pre-order form is designed to gather information for customers who want to pre-order custom suits, jackets, pants, or skirts. This form is used to collect essential details that will be used to process the order accurately and communicate with the customer.
+
+This form lets customers pre-order a custom suit, jacket, pants, or skirt before production begins. It is used by clients who want a made-to-measure or fully custom garment and by the tailor or shop to capture fabric, sizing, and contact details for quoting and scheduling a fitting. The form records garment preferences and contact information so an order can be confirmed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your **Customer Name** in the "name" field.
-2. Enter your **Customer Email** in the "email" field, making sure it's a valid email address.
-3. Provide your **Customer Phone** number in the "phone" field.
-4. Select the type of garment you want to pre-order:
-	* **Suit**
-	* **Jacket**
-	* **Pants**
-	* **Skirt**
-5. Choose the order type:
-	* **Made to Measure**
-	* **Custom Made**
-6. Choose the fabric for your garment:
-	* **Wool**
-	* **Cotton**
-	* **Polyester**
-	* **Silk**
-7. Enter the desired **Size** for your garment.
-8. Select the **Color** of your garment:
-	* **Black**
-	* **Blue**
-	* **Gray**
-	* **Green**
-	* **Red**
-9. Provide the **Price** for your pre-order.
-10. Choose your preferred **Payment Method**:
-	* **Credit Card**
-	* **PayPal**
-	* **Bank Transfer**
-	* **Invoice**
-11. Select the **Order Status**:
-	* **Pending**
-	* **In Progress**
-	* **Completed**
-12. Choose the **Payment Status**:
-	* **Paid**
-	* **Partially Paid**
-	* **Not Paid**
+1. Enter your full name, email, and phone number for order updates and fitting coordination.
+2. Select the garment type, order type (made to measure or custom made), fabric, and color.
+3. Enter your size and any additional measurements or style notes.
+4. Choose your preferred payment method and submit — you will receive a confirmation with pricing and next steps for measurement or fitting.
 
 ## Field-by-Field Explanation
-* **Customer Name** (`name`, text, required): Enter your name as it appears on your identification.
-* **Customer Email** (`email`, email, required): Enter a valid email address to receive updates and communication about your order.
-* **Customer Phone** (`phone`, text, required): Enter your phone number for further communication.
-* **Garment Type** (`garment_type`, select_one, required): Select the type of garment you want to pre-order (e.g., suit, jacket, pants, or skirt).
-* **Order Type** (`order_type`, select_one, required): Choose between "Made to Measure" or "Custom Made" for your garment.
-* **Fabric** (`fabric`, select_multiple, required): Select one or more fabrics for your garment (e.g., wool, cotton, polyester, or silk).
-* **Size** (`size`, number, required): Enter the desired size for your garment.
-* **Color** (`color`, select_one, required): Select the color for your garment.
-* **Price** (`price`, number, required): Enter the price for your pre-order.
-* **Payment Method** (`payment_method`, select_one, required): Choose your preferred payment method for this pre-order.
-* **Order Status** (`order_status`, select_one, required): Select the current status of your order (e.g., pending, in progress, completed).
-* **Payment Status** (`payment_status`, select_one, required): Choose the payment status of your pre-order (e.g., paid, partially paid, not paid).
 
-## Tips
-* Double-check your information for accuracy before submitting the form.
-* Ensure you've selected all required fields to avoid errors during order processing.
-* If you have any questions or concerns about your order, contact the customer support team.
+* **Customer Name** (`customer_name`, text, required): Full name for the order.
+* **Customer Email** (`customer_email`, email, required): For pre-order confirmation and updates.
+* **Customer Phone** (`customer_phone`, text, optional): For fitting or order questions.
+* **Garment Type** (`garment_type`, select_one, required): Suit, jacket, pants, or skirt.
+* **Order Type** (`order_type`, select_one, required): Made to measure or custom made.
+* **Fabric Preference** (`fabric`, select_one, required): Wool, cotton, polyester, silk, or blend.
+* **Size** (`size`, text, required): Chest/waist measurement or known suit size.
+* **Color** (`color`, select_one, required): Garment color.
+* **Preferred Payment Method** (`payment_method`, select_one, optional): How you would like to pay when the order is confirmed.
+* **Additional Notes** (`additional_notes`, text, optional): Extra measurements, lining, or style preferences.
+
+## Before publishing
+
+* **Pre-order is not a confirmed order.** Make clear that submitting the form reserves interest and triggers a quote or fitting — it does not charge a card or guarantee delivery by a specific date.
+* **Pricing and lead times must be shown on the page.** Display base prices, fabric upcharges, alteration fees, and estimated production windows before the customer submits so expectations are set.
+* **Sizing needs a measurement guide.** Link to a sizing chart or the process for in-person or virtual measurements; ill-fitted custom garments are typically non-returnable, and that policy should be stated.
+* **Do not collect payment here.** This form gathers preferences only. If you take deposits or full payment, handle that through a secure checkout step after the pre-order is confirmed — not through this form.

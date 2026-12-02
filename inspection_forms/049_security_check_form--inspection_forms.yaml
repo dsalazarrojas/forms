@@ -12,180 +12,159 @@
 inputSchema:
   type: object
   properties:
-    title: security_check_form
+    title: Security Check Form
     pages:
     - id: 1
-      name: security_check_list
-      label: check_the_client
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: secure_from_break_in
-      label: ensure_from_break_in
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Enter the name of the client or organization being checked.
       type: text
       options: []
       required: true
+    - id: 2
+      name: inspection_date
+      label: Inspection Date
+      hint: Enter the date the security check is performed.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: secure_client_data
-      label: client_data
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the name of the person performing the security check.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: ensure_client_security
-      label: client_security
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: physical_security
+      label: Physical Security
+      hint: Check physical access controls, locked equipment rooms, visitor management, and protection against break-in.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs attention
+      - Not applicable
+      required: true
     - id: 5
-      name: review_client_security
-      label: review_security
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: systems_security
+      label: Systems Security
+      hint: Check operating system patching, anti-malware protection, and endpoint hardening.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs attention
+      - Not applicable
+      required: true
     - id: 6
-      name: secure_systems
-      label: secure_systems
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: network_security
+      label: Network Security
+      hint: Check firewalls, network segmentation, wireless security, and remote access controls.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs attention
+      - Not applicable
+      required: true
     - id: 7
-      name: check_system_security
-      label: check_system_security
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: software_security
+      label: Software Security
+      hint: Check that installed software is licensed, patched, and free of unapproved programs.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs attention
+      - Not applicable
+      required: true
     - id: 8
-      name: ensure_system_security
-      label: ensure_system_security
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: hardware_security
+      label: Hardware Security
+      hint: Check that hardware is locked down, tracked, and protected from unauthorized use.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs attention
+      - Not applicable
+      required: true
     - id: 9
-      name: secure_network
-      label: secure_network
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: data_security
+      label: Data Security
+      hint: Check data encryption, access controls, and how sensitive data is stored and shared.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs attention
+      - Not applicable
+      required: true
     - id: 10
-      name: check_network
-      label: check_network
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: process_security
+      label: Process Security
+      hint: Check security policies, change management, and incident response procedures.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs attention
+      - Not applicable
+      required: true
     - id: 11
-      name: secure_software
-      label: secure_software
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: backup_security
+      label: Backup Security
+      hint: Check that backups exist, are encrypted, and have been tested for restore.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs attention
+      - Not applicable
+      required: true
     - id: 12
-      name: check_software
-      label: check_software
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: password_security
+      label: Password Security
+      hint: Check password policy, credential hygiene, and use of multi-factor authentication.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs attention
+      - Not applicable
+      required: true
     - id: 13
-      name: secure_hardware
-      label: secure_hardware
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: user_access
+      label: User Access
+      hint: Check least-privilege access, role reviews, and account removal for former staff.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs attention
+      - Not applicable
+      required: true
     - id: 14
-      name: check_hardware
-      label: check_hardware
-      hint: null
-      type: text
+      name: findings
+      label: Findings
+      hint: Describe any security issues or vulnerabilities found during the check.
+      type: note
       options: []
       required: false
     - id: 15
-      name: secure_data
-      label: secure_data
-      hint: null
-      type: text
+      name: recommendations
+      label: Recommended Actions
+      hint: List the actions needed to address the issues found, prioritized by urgency.
+      type: note
       options: []
       required: false
     - id: 16
-      name: check_data
-      label: check_data
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: secure_processes
-      label: secure_processes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: check_processes
-      label: check_processes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: secure_backups
-      label: secure_backups
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: check_backups
-      label: check_backups
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: secure_passwords
-      label: secure_passwords
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: check_passwords
-      label: check_passwords
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: secure_users
-      label: secure_users
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: check_users
-      label: check_users
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: secure_review
-      label: secure_review
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Review Complete
+      hint: Select Complete only after every area has been assessed and findings and recommendations are recorded.
+      type: select_one
+      options:
+      - Complete
+      - Incomplete
+      required: true

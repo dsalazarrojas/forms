@@ -1,115 +1,133 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: Polar Nature Of Water Survey
+    title: Polar Nature of Water Survey
     pages:
     - id: 1
-      name: water_temperature
-      label: Water Temperature
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: water_density
-      label: Water Density
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: water_polarity
-      label: Water Polarity
-      hint: null
-      type: select_one
-      options:
-      - Positive
-      - Negative
-      required: false
-    - id: 4
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: Enter student email address
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Your full name, so your observations can be recorded for the class.
       type: text
       options: []
       required: false
-    - id: 7
-      name: other_water_characteristics
-      label: Other Water Characteristics
-      hint: null
-      type: note
+    - id: 2
+      name: sample_description
+      label: Sample Description
+      hint: Describe the water sample you are observing, such as tap water, pond water, or melted ice.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: water_temperature
+      label: Water Temperature
+      hint: Enter the measured temperature of the water sample in degrees Celsius.
+      type: number
+      options: []
+      required: true
+    - id: 4
+      name: water_density
+      label: Water Density
+      hint: Enter the measured density of the sample in grams per milliliter, if you tested it.
+      type: number
       options: []
       required: false
-    - id: 8
+    - id: 5
       name: water_taste
       label: Water Taste
-      hint: null
+      hint: Select the taste you observed. Do not taste unknown samples.
       type: select_one
       options:
+      - No noticeable taste
       - Sweet
       - Salty
       - Sour
+      - Bitter
       - Other
       required: false
-    - id: 9
+    - id: 6
       name: water_odor
       label: Water Odor
-      hint: null
+      hint: Select every odor you noticed while observing the sample.
       type: select_multiple
       options:
+      - No noticeable odor
       - Clean
       - Musty
       - Fishy
-      - Flowery
+      - Earthy
+      - Chemical
+      - Other
+      required: false
+    - id: 7
+      name: water_color
+      label: Water Color
+      hint: Select every color you observed in the sample.
+      type: select_multiple
+      options:
+      - Clear
+      - Blue
+      - Green
+      - Brown
+      - Yellow
+      - Milky or cloudy
+      - Other
+      required: false
+    - id: 8
+      name: water_clarity
+      label: Water Clarity
+      hint: Select the level of clarity you observed in the sample.
+      type: select_one
+      options:
+      - Clear
+      - Slightly cloudy
+      - Very cloudy
+      required: true
+    - id: 9
+      name: water_feeling
+      label: Water Texture
+      hint: Select the words that describe how the water felt or seemed to behave.
+      type: select_multiple
+      options:
+      - Smooth
+      - Refreshing
+      - Slick or soapy
+      - Grainy
       - Other
       required: false
     - id: 10
-      name: water_color
-      label: Water Color
-      hint: null
-      type: select_multiple
+      name: water_sound
+      label: Water Sound
+      hint: Select the sound you associate with the sample, such as when it was poured.
+      type: select_one
       options:
-      - Blue
-      - Clear
-      - Green
-      - Red
-      - Purple
-      - Yellow
+      - No noticeable sound
+      - Soothing
+      - Gurgling
+      - Rustling
       - Other
       required: false
     - id: 11
-      name: water_feeling
-      label: Water Feeling
-      hint: null
-      type: select_multiple
-      options:
-      - Comforting
-      - Refreshing
-      - Invigorating
-      - Other
+      name: observations_notes
+      label: Observation Notes
+      hint: Write down any other observations about the sample's physical properties.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: water_sound
-      label: Water Sound
-      hint: null
-      type: select_one
-      options:
-      - Soothing
-      - Rustling
-      - Gurgling
-      - Other
+      name: submission_date
+      label: Observation Date
+      hint: The date you made the observation.
+      type: date
+      options: []
       required: false

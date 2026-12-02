@@ -1,191 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: marketing_client_design_upload_form
+    title: Marketing Client Design Upload Form
     pages:
     - id: 1
-      name: project_details
-      label: Project Details
-      hint: null
-      type: text
+      name: upload_intro
+      label: Upload Overview
+      hint: Use this form to submit your design files and brief details for a marketing project.
+      type: note
       options: []
       required: false
     - id: 2
-      name: files
-      label: Files
-      hint: null
-      type: select_multiple
-      options:
-      - Design File
-      - Mockup File
-      - Other File
-      required: false
+      name: client_name
+      label: Client Name
+      hint: The name of the person or company submitting the design work.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: uploaded_files
-      label: Uploaded Files
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: client_email
+      label: Client Email
+      hint: Your email address for project updates and questions.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: file
-      label: File
-      hint: null
+      name: client_phone
+      label: Client Phone
+      hint: Optional. A phone number in case we need to reach you.
       type: text
       options: []
       required: false
     - id: 5
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone
-      label: Phone
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: A short name that identifies this design project.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: project_details
+      label: Project Details
+      hint: Describe the design work needed, its purpose, and any specific requirements.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: file_types
+      label: File Types Being Submitted
+      hint: Select the types of files you are uploading for this project.
+      type: select_multiple
+      options:
+      - Design File
+      - Mockup File
+      - Brand Assets
+      - Other File
+      required: true
     - id: 8
+      name: file_links
+      label: File Links
+      hint: Paste the link(s) where your design files can be accessed for download.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: project_status
       label: Project Status
-      hint: null
+      hint: Select the current status of this project.
       type: select_one
       options:
-      - New
+      - New Submission
       - In Progress
-      - Done
-      - Cancelled
-      required: false
-    - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
+      - Final Review
+      - Completed
+      required: true
     - id: 10
       name: project_deadline
       label: Project Deadline
-      hint: null
+      hint: The date by which you need the design completed.
       type: date
       options: []
       required: false
     - id: 11
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_created_date
-      label: Form Created Date
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: form_updated_at
-      label: Form Updated At
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: user
-      label: User
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: created_at
-      label: Created At
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: form_version
-      label: Form Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitted_at
-      label: Submitted At
-      hint: null
+      name: submission_notes
+      label: Submission Notes
+      hint: Optional. Any additional instructions, preferences, or context for the design team.
       type: text
       options: []
       required: false

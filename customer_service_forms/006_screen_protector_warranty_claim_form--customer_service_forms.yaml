@@ -1,89 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: screen_protector_warranty_claim_form
+    title: Screen Protector Warranty Claim
     pages:
     - id: 1
-      name: customer_details
-      label: Customer Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Your Full Name
+      hint: The name the original order or receipt is under.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: customer_email
-      label: Customer Email
-      hint: null
+      label: Email Address
+      hint: Claim updates and the replacement tracking number are sent here.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Phone Number
+      hint: Optional - in case the claims team needs to reach you quickly.
+      type: text
       options: []
       required: false
     - id: 4
-      name: customer_phone
-      label: Customer Phone
-      hint: null
+      name: product_name
+      label: Product Name And Model
+      hint: The exact screen protector model, for example ArmorGlass Pro for iPhone 15.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: product_details
-      label: Product Details
-      hint: null
+      name: device_model
+      label: Device It Was Installed On
+      hint: The phone or tablet model the protector was applied to.
       type: text
       options: []
       required: false
     - id: 6
-      name: product_name
-      label: Product Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: purchase_date
       label: Purchase Date
-      hint: null
+      hint: From your receipt - warranty coverage runs from this date.
       type: date
+      options: []
+      required: true
+    - id: 7
+      name: serial_number
+      label: Batch Or Serial Number
+      hint: Printed on the packaging or backing film, if your product has one.
+      type: text
       options: []
       required: false
     - id: 8
-      name: serial_number
-      label: Serial Number
-      hint: null
+      name: issue_description
+      label: What Went Wrong
+      hint: Describe the defect specifically - bubbling, peeling edges, cracking under normal use, and when you first noticed it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: issue_description
-      label: Issue Description
-      hint: null
-      type: text
+      name: supporting_documents
+      label: Photos And Receipt
+      hint: After submitting, email your receipt plus photos of the defect to the claims address on our contact page, using your name as the subject line.
+      type: note
       options: []
       required: false
     - id: 10
-      name: supporting_documents
-      label: Supporting Documents
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: retailer_signature
-      label: Retailer Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: customer_signature
-      label: Customer Signature
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: warranty_acknowledgement
+      label: Accuracy Confirmation
+      hint: I confirm the information above is accurate and the product was installed and used as intended.
+      type: select_one
+      options:
+      - Yes, I confirm
+      required: true

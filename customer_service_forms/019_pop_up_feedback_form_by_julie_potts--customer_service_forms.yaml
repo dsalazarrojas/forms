@@ -1,67 +1,70 @@
 inputSchema:
   type: object
   properties:
-    title: pop_up_feedback_form_by_julie_potts
+    title: Pop-Up Shop Feedback Survey
     pages:
     - id: 1
-      name: event_prophets_prophets
-      label: event prophets prophets
-      hint: null
+      name: event_name
+      label: Which Pop-Up Did You Attend?
+      hint: Name or location of the pop-up shop or event you visited, for example "Riverside Mall pop-up, March weekend".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: feedback
-      label: feedback
-      hint: null
+      label: Your Feedback
+      hint: What did you enjoy, and what could be better? Products, service, setup, timing - anything goes.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: event_type
-      label: event_type
-      hint: null
+      label: Event Format
+      hint: Pick the format that best matches the event you attended.
       type: select_one
       options:
-      - Mary Kay 1
-      - Mary Kay 2
-      required: false
+      - In-Person Pop-Up Shop
+      - Online Live Shopping Event
+      - Vendor Fair or Market
+      - Private Party or Group Event
+      required: true
     - id: 4
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Only if you would like a reply or news about future events.
       type: email
       options: []
       required: false
     - id: 5
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Optional - another way to reach you about your feedback.
       type: text
       options: []
       required: false
     - id: 6
       name: note
-      label: note
-      hint: null
+      label: About This Survey
+      hint: Your answers go directly to the host team and are used to improve future pop-ups. Contact details are never required.
       type: note
       options: []
       required: false
     - id: 7
       name: created_by
-      label: created_by
-      hint: null
+      label: Who Hosted the Event?
+      hint: Choose the consultant who ran the pop-up you attended.
       type: select_one
       options:
       - Julie Potts
       - John
+      - Another Consultant
       required: false
     - id: 8
-      name: created_by_other
-      label: created_by_other
-      hint: null
+      name: follow_up_consent
+      label: Would You Like Invites to Future Events?
+      hint: Say yes and we will use the contact details above to let you know about upcoming pop-ups and offers.
       type: select_one
       options:
-      - other
-      - Other
+      - "Yes"
+      - "No"
       required: false

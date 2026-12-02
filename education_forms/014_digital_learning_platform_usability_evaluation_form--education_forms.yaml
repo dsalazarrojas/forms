@@ -1,260 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: digital_learning_platform_usability_evaluation_form
+    title: Digital Learning Platform Usability Survey
     pages:
     - id: 1
-      name: user_feedback
-      label: User Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: learning_platform
-      label: Learning Platform
-      hint: null
+      name: respondent_role
+      label: Your Role
+      hint: Pick the role that best describes how you use the platform.
       type: select_one
       options:
-      - Online Learning Environment
-      - Online Course Site
-      - LMS
+      - Student
+      - Instructor or Teacher
+      - Administrator or Staff
+      - Other
+      required: true
+    - id: 2
+      name: platform_name
+      label: Platform Name
+      hint: Optional — which platform are you evaluating (for example Canvas, Moodle, or Google Classroom)?
+      type: text
+      options: []
       required: false
     - id: 3
-      name: usability_rating
-      label: Usability Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: rating_comment
-      label: Rating Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: overall_rating
-      label: Overall Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: feedback
-      label: Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: platform_usability
-      label: Platform Usability
-      hint: null
-      type: select_multiple
-      options:
-      - Easy to use
-      - Confusing
-      - Not Intuitive
-      - Intuitive
-      - Unintuitive
-      - Frustrating
-      required: false
-    - id: 10
-      name: learning_experience
-      label: Learning Experience
-      hint: null
-      type: select_multiple
-      options:
-      - Engaging
-      - Disengaging
-      - Somewhat Engaging
-      - Somewhat Disengaging
-      - Not Engaging
-      - Not Disengaging
-      required: false
-    - id: 11
-      name: platform_effectiveness
-      label: Platform Effectiveness
-      hint: null
-      type: select_multiple
-      options:
-      - Effective
-      - Ineffective
-      - Somewhat Effective
-      - Somewhat Ineffective
-      - Not Effective
-      - Not Ineffective
-      required: false
-    - id: 12
-      name: user_satisfaction
-      label: User Satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfied
-      - Unsatisfied
-      - Somewhat Satisfied
-      - Somewhat Unsatisfied
-      - Not Satisfied
-      - Not Unsatisfied
-      required: false
-    - id: 13
-      name: platform_features
-      label: Platform Features
-      hint: null
-      type: select_multiple
-      options:
-      - Helpful
-      - Not Helpful
-      - Somewhat Helpful
-      - Somewhat Not Helpful
-      required: false
-    - id: 14
-      name: platform_navigation
-      label: Platform Navigation
-      hint: null
-      type: select_multiple
-      options:
-      - Easy to navigate
-      - Difficult to navigate
-      - Somewhat Easy to navigate
-      - Somewhat Difficult to navigate
-      - Not Easy to navigate
-      - Not Difficult to navigate
-      required: false
-    - id: 15
-      name: platform_search
-      label: Platform Search
-      hint: null
-      type: select_multiple
-      options:
-      - Easy to search
-      - Difficult to search
-      - Somewhat Easy to search
-      - Somewhat Difficult to search
-      - Not Easy to search
-      - Not Difficult to search
-      required: false
-    - id: 16
-      name: feedback_frequency
-      label: Feedback Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Frequently
-      - Occasionally
-      - Rarely
-      - Never
-      required: false
-    - id: 17
-      name: feedback_improved
-      label: Has Feedback Improved?
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Unsure
-      required: false
-    - id: 18
-      name: user_experience
-      label: User Experience
-      hint: null
+      name: usage_frequency
+      label: How Often You Use It
+      hint: Be realistic — think about a typical week during term.
       type: select_one
       options:
-      - Engaging
-      - Disengaging
-      - Somewhat Engaging
-      - Somewhat Disengaging
-      - Not Engaging
-      - Not Disengaging
+      - Daily
+      - Several Times a Week
+      - About Weekly
+      - Less Often
+      required: true
+    - id: 4
+      name: ease_of_navigation
+      label: Ease of Navigation
+      hint: How easy is it to move between courses, modules, and pages?
+      type: select_one
+      options:
+      - Very Easy
+      - Easy
+      - Neutral
+      - Difficult
+      - Very Difficult
+      required: true
+    - id: 5
+      name: finding_course_content
+      label: Finding Course Content
+      hint: How easy is it to locate materials, assignments, and grades when you need them?
+      type: select_one
+      options:
+      - Very Easy
+      - Easy
+      - Neutral
+      - Difficult
+      - Very Difficult
       required: false
-    - id: 19
-      name: platform_usability_improved
-      label: Has Usability Improved?
-      hint: null
+    - id: 6
+      name: mobile_experience
+      label: Mobile Experience
+      hint: How well does the platform work on phones and tablets?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Below Average
+      - Poor
+      required: false
+    - id: 7
+      name: reliability
+      label: Reliability
+      hint: How often do you hit errors, crashes, or lost work?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: false
+    - id: 8
+      name: most_useful_features
+      label: Most Useful Features
+      hint: Choose every feature that genuinely helps you learn or teach.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
-      - Unsure
+      - Assignment Submission
+      - Discussion Forums
+      - Quizzes and Tests
+      - Gradebook
+      - Video Lessons
+      - Calendar and Reminders
+      - Mobile App
       required: false
-    - id: 20
-      name: overall_experience
-      label: Overall Experience
-      hint: null
-      type: select_multiple
-      options:
-      - Engaging
-      - Disengaging
-      - Somewhat Engaging
-      - Somewhat Disengaging
-      - Not Engaging
-      - Not Disengaging
+    - id: 9
+      name: biggest_frustration
+      label: Biggest Frustration
+      hint: What's the single most annoying or time-wasting part of the platform?
+      type: text
+      options: []
       required: false
-    - id: 21
-      name: platform_effectiveness_improved
-      label: Has Effectiveness Improved?
-      hint: null
-      type: select_multiple
+    - id: 10
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: Required — your bottom-line rating of the platform.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Unsure
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
+    - id: 11
+      name: would_recommend
+      label: Would You Recommend It?
+      hint: Would you suggest this platform to another school or program?
+      type: select_one
+      options:
+      - Definitely
+      - Probably
+      - Not Sure
+      - Probably Not
+      - Definitely Not
       required: false
-    - id: 22
-      name: user_satisfaction_improved
-      label: Has User Satisfaction Improved?
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Unsure
+    - id: 12
+      name: improvement_suggestions
+      label: Improvement Suggestions
+      hint: One or two concrete changes that would make the biggest difference for you.
+      type: text
+      options: []
       required: false
-    - id: 23
-      name: platform_features_improved
-      label: Have Platform Features Improved?
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Unsure
-      required: false
-    - id: 24
-      name: overall_experience_improved
-      label: Has Overall Experience Improved?
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Unsure
-      required: false
-    - id: 25
-      name: platform_navigation_improved
-      label: Has Platform Navigation Improved?
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Unsure
+    - id: 13
+      name: contact_email
+      label: Contact Email
+      hint: Optional — only if you're willing to answer follow-up questions about your feedback.
+      type: email
+      options: []
       required: false

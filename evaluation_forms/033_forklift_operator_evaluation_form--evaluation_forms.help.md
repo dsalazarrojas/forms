@@ -1,61 +1,36 @@
-# forklift_operator_evaluation_form - Help Guide
+# Forklift Operator Evaluation Form - Help Guide
 ## Purpose
-The Forklift Operator Evaluation Form is used to assess the performance of a forklift operator. It captures information about the operator's name, supervisor's name, evaluation date, time, score, comments, rating, and other relevant details. This form helps in conducting thorough evaluations and provides valuable feedback to operators.
+This form records a supervisor's on-site evaluation of a forklift operator's performance. It captures who was evaluated, what equipment was used, and how well the operator handled safety procedures, machine control, and load handling. The completed form provides documented feedback to the operator and a record for the employer.
 
 ## How To Complete This Form
-To complete the Forklift Operator Evaluation Form, follow these steps:
-
-1. **Operator Name**: Enter the name of the forklift operator being evaluated.
-2. Select **Supervisor's Name** and enter the name of the operator's supervisor.
-3. **Evaluation Date**: Choose the date of the evaluation. This is an important field that will be used to keep track of when the evaluation took place.
-4. **Evaluation Time**: If necessary, select the time of the evaluation.
-5. **Evaluation Score**: Enter a numerical value that represents the operator's performance. The score will vary depending on the operator's level of competence.
-6. **Evaluation Rating**: Select one of the available ratings: "Forklift Operator is performing well", "Forklift Operator is performing average" or "Forklift Operator is performing poorly", to describe the operator's performance. This will also be used to provide a general view of the operator's performance.
-7. **Certification Status**: Select the status of the operator's certification. "Certified" means the operator is fully certified; "Not Certified" means the operator is not certified; and "Unknown" means this information is not known.
-8. **Training Status**: Select the status of the operator's training. "Completed" means the operator has received training; "In Progress" means the operator is still in training; and "Not Required" means the operator does not need training.
-9. **Observed Areas**: Select areas where the operator has been observed, such as "Forklift Operation", "Safety Rules", "Equipment Maintenance", etc.
-10. **Evaluation Areas**: Select areas where the operator's performance was evaluated, such as "Safety Procedures", "Operating Environment", "Physical Abilities", etc.
-11. **Physical Ability**: Enter a numerical value that represents the operator's physical ability.
-12. **Physical Condition**: Enter a numerical value that represents the operator's physical condition.
-13. **Overall Performance**: Enter a numerical value that represents the operator's overall performance.
-14. **Evaluation Note**: Enter any additional comments or observations from the evaluation.
-15. **Evaluation Email**: Enter the email address where feedback will be sent to.
-16. **Evaluation Phone**: Enter the phone number where feedback will be sent to.
-17. **Supervisor Comments**: Enter any comments or feedback from the supervisor.
-18. **Operator Comments**: Enter any comments or feedback from the operator.
-19. **Evaluation Date**: Enter the date the evaluation took place.
-20. **Observation Date**: Enter the date of the observation.
-21. **Observation Time**: Enter the time of the observation.
-22. **Certification Date**: Enter the date of the operator's certification.
-23. **Training Date**: Enter the date of the operator's training.
+1. Enter the operator's and supervisor's names, the evaluation date, and the equipment used.
+2. Record the operator's certification and training status.
+3. Select the areas observed, then rate safety procedures, operating skill, load handling, and overall performance.
+4. Add specific comments about strengths and areas for improvement.
+5. Invite the operator to add their comments, then submit the form.
 
 ## Field-by-Field Explanation
 
-* **Operator Name** (`operator_name`, `text`, required: false): Enter the name of the forklift operator being evaluated.
-* **Supervisor Name** (`supervisor_name`, `text`, required: false): Enter the name of the operator's supervisor.
-* **Evaluation Date** (`evaluation_date`, `date`, required: false): Enter the date of the evaluation.
-* **Evaluation Time** (`evaluation_time`, `time`, required: false): Select the time of the evaluation if necessary.
-* **Evaluation Score** (`evaluation_score`, `number`, required: false): Enter a numerical value that represents the operator's performance.
-* **Evaluation Rating** (`evaluation_rating`, `select_one`, required: false): Select a rating that describes the operator's performance.
-* **Certification Status** (`certification_status`, `select_multiple`, required: false): Select the status of the operator's certification.
-* **Training Status** (`training_status`, `select_multiple`, required: false): Select the status of the operator's training.
-* **Observed Areas** (`observation_areas`, `select_multiple`, required: false): Select areas where the operator has been observed.
-* **Evaluation Areas** (`evaluation_areas`, `select_multiple`, required: false): Select areas where the operator's performance was evaluated.
-* **Physical Ability** (`physical_ability`, `number`, required: false): Enter a numerical value that represents the operator's physical ability.
-* **Physical Condition** (`physical_condition`, `number`, required: false): Enter a numerical value that represents the operator's physical condition.
-* **Overall Performance** (`overall_performance`, `number`, required: false): Enter a numerical value that represents the operator's overall performance.
-* **Evaluation Note** (`evaluation_note`, `text`, required: false): Enter any additional comments or observations from the evaluation.
-* **Evaluation Email** (`evaluation_email`, `email`, required: false): Enter the email address where feedback will be sent to.
-* **Evaluation Phone** (`evaluation_phone`, `text`, required: false): Enter the phone number where feedback will be sent to.
-* **Supervisor Comments** (`supervisor_comments`, `text`, required: false): Enter any comments or feedback from the supervisor.
-* **Operator Comments** (`operator_comments`, `text`, required: false): Enter any comments or feedback from the operator.
-* **Evaluation Date** (`evaluation_date`, `date`, required: false): Enter the date the evaluation took place.
-* **Observation Date** (`observation_date`, `date`, required: false): Enter the date of the observation.
-* **Observation Time** (`observation_time`, `time`, required: false): Enter the time of the observation.
-* **Certification Date** (`certification_date`, `date`, required: false): Enter the date of the operator's certification.
-* **Training Date** (`training_date`, `date`, required: false): Enter the date of the operator's training.
+* **Operator Name**: The forklift operator being evaluated.
+* **Operator ID (Optional)**: Employee or badge number, if used at your site.
+* **Supervisor Name**: The supervisor conducting the evaluation.
+* **Evaluation Date** and **Time**: When the on-site evaluation took place.
+* **Equipment Type**: The lift truck the operator was evaluated on.
+* **Certification Status**: Whether the operator is currently certified.
+* **Training Status**: Whether the operator's training is complete, in progress, or not required.
+* **Areas Observed**: Which parts of the job the evaluation covered.
+* **Safety Procedures**: How well the operator followed safety rules.
+* **Operating Skill**: The operator's control and maneuvering of the machine.
+* **Load Handling**: How well loads were picked up, transported, and set down.
+* **Physical Ability**: Physical ability to perform the required tasks.
+* **Overall Rating**: Your overall assessment of performance.
+* **Evaluation Comments**: Specific strengths and areas for improvement.
+* **Supervisor Comments**: Additional supervisor feedback.
+* **Operator Comments**: The operator's response, if any.
+* **Certification Date** and **Training Date**: Relevant dates, if known.
 
-## Tips
-* Please ensure that the information is accurate and up-to-date.
-* Please be specific and clear when entering information.
-* For questions or concerns, contact your supervisor or support staff.
+## Before Publishing
+- This form records a performance evaluation only; it does not itself certify a person to operate a forklift. Make sure the operator's training and certification meet the requirements that apply to your location before they operate equipment.
+- An unsafe result must be acted on: if any safety area is rated poorly, do not wait for paperwork to remove the operator from the machine and address the issue.
+- Base ratings on observed, specific behavior and note examples, so the evaluation is fair and defensible if it is reviewed later.
+- Keep the completed form confidential and share it with the operator in a review meeting; treat physical-ability ratings as employment information, not as a medical assessment.

@@ -1,201 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_claim_form
+    title: Emergency Medical Claim Form
     pages:
     - id: 1
-      name: user_input
-      label: user_input
-      hint: null
+      name: claimant_name
+      label: Claimant name
+      hint: Enter the full name of the person making the claim.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: claim_date
-      label: claim_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: claim_description
-      label: claim_description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
       name: contact_number
-      label: contact_number
-      hint: null
+      label: Contact number
+      hint: Enter a phone number where we can reach the claimant.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 3
       name: email_address
-      label: email_address
-      hint: null
+      label: Email address
+      hint: Enter the email address to use for claim updates.
       type: email
       options: []
-      required: false
-    - id: 6
-      name: claim_status
-      label: claim_status
-      hint: null
-      type: select_one
-      options:
-      - pending
-      - approved
-      - denied
-      required: false
-    - id: 7
-      name: assigned
-      label: assigned
-      hint: null
+      required: true
+    - id: 4
+      name: claim_date
+      label: Date of the emergency
+      hint: Select the date the emergency occurred.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: claim_description
+      label: Description of the emergency and claim
+      hint: Describe what happened and what is being claimed, including dates and locations if known.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 6
+      name: claim_type
+      label: Claim type
+      hint: Select the type of expense covered by this claim.
+      type: select_one
+      options:
+      - Medical treatment
+      - Medication
+      - Medical transport
+      - Other
+      required: true
+    - id: 7
+      name: insurance_provider
+      label: Do you have insurance?
+      hint: Select whether the claimant has insurance coverage for this emergency.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 8
+      name: insurance_type
+      label: Insurance type
+      hint: If insured, select the type of coverage.
+      type: select_one
+      options:
+      - Health
+      - Auto
+      - Other
       required: false
     - id: 9
-      name: submit_claim
-      label: submit_claim
-      hint: null
+      name: provider_name
+      label: Healthcare provider
+      hint: Enter the name of the hospital or provider that delivered the emergency care, if applicable.
       type: text
       options: []
       required: false
     - id: 10
-      name: confirm_claim
-      label: confirm_claim
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: report_date
+      label: Date of the report
+      hint: Select the date the claim report was created, if known.
+      type: date
+      options: []
       required: false
     - id: 11
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: report_time
+      label: Time of the report
+      hint: Select the time the claim report was created, if known.
+      type: time
       options: []
       required: false
     - id: 12
-      name: file_upload
-      label: file_upload
-      hint: null
+      name: case_number
+      label: Claim or case number
+      hint: Enter the claim or case reference number, if one has been assigned.
       type: text
       options: []
       required: false
     - id: 13
-      name: insurance_provider
-      label: insurance_provider
-      hint: null
+      name: claim_status
+      label: Claim status
+      hint: For staff use. Select the current status of the claim.
+      type: select_one
+      options:
+      - Pending
+      - Approved
+      - Denied
+      required: false
+    - id: 14
+      name: assigned_to
+      label: Assigned to
+      hint: For staff use. Enter the name of the person handling this claim.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: upload_proof
+      label: Attach supporting documents
+      hint: Optional. Attach receipts, bills, or other documents that support this claim.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: confirm_claim
+      label: I confirm the information provided is accurate
+      hint: Select Yes to confirm the details in this claim are correct.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 14
-      name: insurance_type
-      label: insurance_type
-      hint: null
-      type: select_one
-      options:
-      - health
-      - auto
-      - other
-      required: false
-    - id: 15
-      name: claim_category
-      label: claim_category
-      hint: null
-      type: select_multiple
-      options:
-      - injury
-      - auto
-      - other
-      required: false
-    - id: 16
-      name: claim_type
-      label: claim_type
-      hint: null
-      type: select_multiple
-      options:
-      - injury
-      - property
-      - other
-      required: false
+      required: true
     - id: 17
-      name: report_date
-      label: report_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: report_time
-      label: report_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: provider_name
-      label: provider
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: report_number
-      label: report_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: case_number
-      label: case_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: case_type
-      label: case_type
-      hint: null
-      type: select_multiple
-      options:
-      - injury
-      - property
-      - other
-      required: false
-    - id: 23
       name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: upload_proof
-      label: upload_proof
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: upload_other
-      label: upload_other
-      hint: null
+      label: Additional notes
+      hint: Add any other information that may help process this claim.
       type: text
       options: []
       required: false

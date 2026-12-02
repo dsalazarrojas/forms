@@ -6,147 +6,102 @@ inputSchema:
     - id: 1
       name: product_id
       label: Product ID
-      hint: null
+      hint: The SKU or unique code that identifies this product.
       type: number
       options: []
-      required: false
+      required: true
     - id: 2
-      name: quantity
-      label: quantity
-      hint: null
-      type: number
+      name: product_name
+      label: Product Name
+      hint: The name customers see for this product.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: product_description
       label: Product Description
-      hint: null
+      hint: A short description of the product, including key specifications.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: product_location
-      label: Product Location
-      hint: null
+      name: product_category
+      label: Product Category
+      hint: The department or category this product belongs to.
       type: text
       options: []
       required: false
     - id: 5
-      name: product_status
-      label: Product Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: product_type
+      label: Product Type
+      hint: A more specific type within the category, if your catalog uses one.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: product_price
-      label: Product Price
-      hint: null
+      name: quantity
+      label: Quantity in Stock
+      hint: Current units on hand after this count.
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: product_reorder_level
-      label: Product Reorder Level
-      hint: null
+      name: product_location
+      label: Storage Location
+      hint: Aisle, bin, shelf, or warehouse where the product is stored.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: product_status
+      label: Stock Status
+      hint: Current availability of the product.
+      type: select_one
+      options:
+      - In stock
+      - Low stock
+      - Out of stock
+      - Discontinued
+      required: true
+    - id: 9
+      name: product_price
+      label: Unit Price
+      hint: Selling price per unit in your local currency.
       type: number
       options: []
-      required: false
-    - id: 8
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 10
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
+      name: product_reorder_level
+      label: Reorder Level
+      hint: The stock level that should trigger a reorder.
+      type: number
       options: []
       required: false
     - id: 11
-      name: updated_time
-      label: Updated Time
-      hint: null
-      type: time
+      name: product_image
+      label: Product Image
+      hint: URL or file path of the product photo.
+      type: text
       options: []
       required: false
     - id: 12
-      name: product_name
-      label: Product Name
-      hint: null
+      name: product_image_alt_text
+      label: Image Alt Text
+      hint: Short text describing the image for accessibility.
       type: text
       options: []
       required: false
     - id: 13
-      name: product_category
-      label: Product Category
-      hint: null
+      name: created_by
+      label: Recorded By
+      hint: Name of the person completing this inventory record.
       type: text
       options: []
       required: false
     - id: 14
-      name: product_type
-      label: Product Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: product_image
-      label: Product Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: product_image_alt_text
-      label: Product Image Alt Text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
       name: notes
       label: Notes
-      hint: null
-      type: note
+      hint: Anything else about this product worth recording.
+      type: text
       options: []
-      required: false
-    - id: 20
-      name: product_status
-      label: Product Status
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
       required: false

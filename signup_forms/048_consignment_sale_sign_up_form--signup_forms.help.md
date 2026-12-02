@@ -54,3 +54,11 @@ To complete this form, follow these steps:
 * Be clear about your pricing responsibility and commission rate.
 * Confirm your volunteer interest and shift availability.
 * Read and agree to the terms and conditions before signing the form.
+
+## Before publishing
+
+* **Align the terms with your posted rules.** The commission rate, pricing responsibility, payment preference, and unsold-items plan collected here should match what your sale's official terms and conditions actually say. Publish this form only after those policies are finalized — a consignor's answers become a record your organizers may be held to.
+* **Be clear that item values are estimates.** The "Estimated Total Value" field exists for planning capacity and reporting; it is not an appraisal or an insurance valuation, and it should not be presented as one to consignors.
+* **Handle consignor data carefully.** This form collects names, mailing addresses, phone numbers, and email addresses. Store them securely, use them only to run the sale, and never share a vendor's contact information with other vendors without their permission. Follow the privacy laws that apply where you operate.
+* **Set payment and tax expectations.** Tell consignors how and when proceeds will be paid, and remind them that consignment income may have tax implications in their jurisdiction. This form does not provide tax or legal advice.
+* **Make drop-off and pickup enforceable.** Only publish drop-off and pickup dates you can actually staff and support, so the plan captured here is one you can honor.

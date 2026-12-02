@@ -4,179 +4,121 @@ inputSchema:
     title: Precision Tool Grinding Wheel Order Form
     pages:
     - id: 1
-      name: precision_tool_grinding_wheel_order_form
-      label: Precision Tool Grinding Wheel Order Form
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the name of the company placing the order.
       type: text
       options: []
       required: true
     - id: 2
-      name: customer_details
-      label: Customer Details
-      hint: null
+      name: contact_name
+      label: Contact Person
+      hint: Enter the name of the person who will manage this order.
       type: text
       options: []
       required: true
     - id: 3
-      name: shipping_address
-      label: Shipping Address
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Provide the email where order confirmation and invoices should be sent.
+      type: email
       options: []
       required: true
     - id: 4
-      name: grinding_wheel_selections
-      label: Grinding Wheel Selections
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: phone
+      label: Phone Number
+      hint: Provide a phone number in case our sales team needs to confirm details.
+      type: text
+      options: []
       required: true
     - id: 5
-      name: order_details
-      label: Order Details
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the full street address where the grinding wheels should be delivered.
       type: text
       options: []
       required: true
     - id: 6
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: wheel_type
+      label: Wheel Type
+      hint: Select the abrasive material of the grinding wheel you need.
+      type: select_one
+      options:
+      - Diamond
+      - Cubic boron nitride (CBN)
+      - Aluminum oxide
+      - Silicon carbide
+      - Ceramic aluminum oxide
+      required: true
     - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: wheel_diameter
+      label: Wheel Diameter
+      hint: Select the outside diameter of the wheel in inches.
+      type: select_one
+      options:
+      - 4 inches
+      - 6 inches
+      - 8 inches
+      - 10 inches
+      - 12 inches
+      - Custom size
       required: true
     - id: 8
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
+      name: wheel_grit
+      label: Grit Size
+      hint: Select the grit grade that matches your surface finish requirement.
+      type: select_one
+      options:
+      - Coarse (46)
+      - Medium (60)
+      - Fine (120)
+      - Extra fine (220)
+      - Not sure
       required: true
     - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: wheel_bond
+      label: Bond Type
+      hint: Select the bond that holds the abrasive, or choose Not sure for guidance.
+      type: select_one
+      options:
+      - Vitrified
+      - Resin
+      - Metal
+      - Electroplated
+      - Not sure
+      required: false
     - id: 10
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
+      name: quantity
+      label: Quantity
+      hint: Enter how many wheels you want to order.
+      type: number
       options: []
       required: true
     - id: 11
-      name: output_file
-      label: Output File
-      hint: null
+      name: purchase_order_number
+      label: Purchase Order Number
+      hint: Enter your purchase order number if your company requires one for invoicing.
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: date
-      label: Date
-      hint: null
+      name: needed_by_date
+      label: Needed By Date
+      hint: Select the date you need the order delivered, if there is a deadline.
       type: date
       options: []
-      required: true
-    - id: 15
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 16
-      name: form_name
-      label: Form Name
-      hint: null
+      required: false
+    - id: 13
+      name: special_instructions
+      label: Special Instructions
+      hint: Describe any specific dimensions, tolerances, or packaging requirements here.
       type: text
       options: []
-      required: true
-    - id: 17
-      name: created
-      label: Created
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: updated
-      label: Updated
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: category2
-      label: Category 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: form_type
-      label: Form Type
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: notes
-      label: Notes
-      hint: null
+      required: false
+    - id: 14
+      name: confirmation_note
+      label: Order Confirmation Note
+      hint: By submitting, you confirm the order details above are correct and that we may contact you to confirm the order.
       type: note
       options: []
       required: false
-    - id: 24
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: true

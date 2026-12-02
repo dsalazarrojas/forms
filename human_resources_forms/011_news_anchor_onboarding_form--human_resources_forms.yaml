@@ -4,100 +4,121 @@ inputSchema:
     title: News Anchor Onboarding Form
     pages:
     - id: 1
+      name: introduction
+      label: Introduction
+      hint: Use this form to provide the information and documents HR needs to onboard you as a news anchor. Complete every required field so your account, badge, and newsroom setup can be prepared before your start date.
+      type: note
+      options: []
+      required: false
+    - id: 2
       name: first_name
       label: First Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      hint: Enter your first name as it appears on your identification documents.
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 4
-      name: name
-      label: Name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter your last name as it appears on your identification documents.
       type: text
       options: []
       required: true
+    - id: 4
+      name: email
+      label: Email
+      hint: Enter your professional email address for onboarding correspondence.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: relationship
-      label: Relationship
-      hint: null
+      name: phone
+      label: Phone
+      hint: Enter your phone number so HR can reach you during onboarding.
       type: text
       options: []
       required: true
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
+      name: preferred_name
+      label: Name You Prefer to Use On Air
+      hint: Optional - enter the name you wish to be known by on air or in the newsroom.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: role
+      label: Role
+      hint: Enter your role, for example anchor, co-anchor, reporter, or producer.
       type: text
       options: []
       required: true
-    - id: 7
-      name: resume
-      label: Resume
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 8
-      name: contract
-      label: Contract
-      hint: null
-      type: text
+      name: start_date
+      label: Start Date
+      hint: Select your expected start date, if it has been confirmed.
+      type: date
       options: []
       required: false
     - id: 9
-      name: other_document
-      label: Other Document
-      hint: null
+      name: resume
+      label: Resume
+      hint: Optional - provide your resume, either as an attachment or a link.
       type: text
       options: []
       required: false
     - id: 10
-      name: first_name
-      label: First Name
-      hint: null
+      name: contract
+      label: Contract
+      hint: Optional - provide a link or attachment for your signed employment contract.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: last_name
-      label: Last Name
-      hint: null
+      name: other_document
+      label: Other Documents
+      hint: Optional - provide any other documents HR requested, such as identification or certificates.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the full name of a person to contact in an emergency.
       type: text
       options: []
       required: true
-    - id: 12
+    - id: 13
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Enter your relationship to the emergency contact, for example spouse or parent.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of your emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 15
       name: additional_info
       label: Additional Info
-      hint: null
+      hint: Optional - share any additional information that will help HR prepare for your arrival.
       type: text
       options: []
       required: false
-    - id: 13
+    - id: 16
       name: newsroom_info
-      label: Newsroom Info
-      hint: null
+      label: Newsroom Responsibilities
+      hint: Optional - describe the shifts, segments, or newsroom responsibilities you have been assigned.
       type: text
       options: []
       required: false
-    - id: 14
+    - id: 17
       name: manager_info
-      label: Manager Info
-      hint: null
+      label: Direct Manager
+      hint: Optional - enter the name and contact details of your direct manager or producer.
       type: text
       options: []
       required: false

@@ -1,233 +1,121 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
     title: Veterinarian Appointment Form
     pages:
     - id: 1
-      name: pet_details
-      label: Pet Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: pet_name
-      label: Pet Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: owner_info
-      label: Owner Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: owner_name
-      label: Name
-      hint: null
+      label: Owner or guardian name
+      hint: Enter the primary contact for this appointment.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: email
+      label: Email address
+      hint: We will use this for confirmation and preparation instructions.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone number
+      hint: Enter the best number for time-sensitive questions.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: pet_name
+      label: Pet name
+      hint: Enter the name used in the pet's medical record.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: owner_contact
-      label: Contact
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: species
+      label: Species
+      hint: Choose the closest match.
+      type: select_one
+      options:
+      - Dog
+      - Cat
+      - Bird
+      - Rabbit
+      - Reptile
+      - Other
+      required: true
     - id: 6
-      name: appointment_date
-      label: Appointment Date
-      hint: null
-      type: date
+      name: breed
+      label: Breed
+      hint: Enter the breed or write mixed or unknown.
+      type: text
       options: []
       required: false
     - id: 7
-      name: appointment_time
-      label: Appointment Time
-      hint: null
-      type: time
+      name: pet_age_years
+      label: Approximate age in years
+      hint: Decimals are accepted for pets younger than one year.
+      type: decimal
       options: []
       required: false
     - id: 8
-      name: veterinarian_info
-      label: Veterinarian
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: patient_status
+      label: Patient status
+      hint: Tell us whether this pet has visited this clinic before.
+      type: select_one
+      options:
+      - Existing patient
+      - New patient
+      required: true
     - id: 9
-      name: veterinarian_name
-      label: Veterinarian Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: visit_reason
+      label: Reason for visit
+      hint: Choose the main reason; describe additional needs below.
+      type: select_one
+      options:
+      - Wellness exam
+      - Vaccination
+      - Illness or injury
+      - Follow-up
+      - Dental care
+      - Other
+      required: true
     - id: 10
-      name: specialty
-      label: Specialty
-      hint: null
+      name: symptoms
+      label: Symptoms or concerns
+      hint: Describe what you noticed, when it began, and whether it is changing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: clinic
-      label: Clinic
-      hint: null
-      type: text
+      name: preferred_date
+      label: Preferred appointment date
+      hint: Choose your first available date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: appointment_time_2
-      label: Appointment Time 2
-      hint: null
+      name: preferred_time
+      label: Preferred time
+      hint: Choose an approximate time; the clinic will confirm availability.
       type: time
       options: []
       required: false
     - id: 13
-      name: appointment_duration
-      label: Appointment Duration
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: urgency
+      label: How soon is care needed?
+      hint: This does not replace emergency triage.
+      type: select_one
+      options:
+      - Routine
+      - Within a few days
+      - As soon as possible
+      required: true
     - id: 14
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: pet_type
-      label: Pet Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: owner_relationship
-      label: Relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: medical_notes
-      label: Medical Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: medication
-      label: Meds
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: allergies
-      label: Allergies
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: owner_signature
-      label: Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: owner_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: owner_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: owner_confirm
-      label: Confirm
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: veterinarian_confirmation
-      label: Veterinarian Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: appointment_confirmation
-      label: Appointment Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: veterinarian_name_confirmation
-      label: Veterinarian Name Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: clinic_confirmation
-      label: Clinic Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: owner_signature_confirmation
-      label: Owner Signature Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: owner_date_confirmation
-      label: Owner Date Confirmation
-      hint: null
+      name: medications_notes
+      label: Current medications or other notes
+      hint: List medications, allergies, handling needs, or a second acceptable appointment time.
       type: text
       options: []
       required: false

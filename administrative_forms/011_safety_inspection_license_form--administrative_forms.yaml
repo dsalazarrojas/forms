@@ -1,194 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: safety_inspection_license_form
+    title: Safety Inspection License Record Form
     pages:
     - id: 1
-      name: safety_inspection_license_form_page_1
-      label: general_information
-      hint: null
+      name: inspector_name
+      label: Inspector Full Name
+      hint: Name of the qualified person who performed the inspection.
       type: text
       options: []
       required: true
     - id: 2
-      name: inspector_name
-      label: inspector_name
-      hint: null
+      name: facility_name
+      label: Facility Name
+      hint: Official name of the site or facility inspected.
       type: text
       options: []
       required: true
     - id: 3
-      name: facility_name
-      label: facility_name
-      hint: null
+      name: facility_address
+      label: Facility Address
+      hint: Street address, city, and state of the facility.
       type: text
-      options: []
-      required: true
-    - id: 4
-      name: inspection_date
-      label: inspection_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 5
-      name: inspection_time
-      label: inspection_time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 6
-      name: safety_rating
-      label: safety_rating
-      hint: null
-      type: number
       options: []
       required: false
-    - id: 7
-      name: safety_rating_scale
-      label: safety_rating_scale
-      hint: null
-      type: select_one
-      options:
-      - '5'
-      - '4'
-      - '3'
-      - '2'
-      - '1'
-      required: true
-    - id: 8
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 9
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
+    - id: 4
       name: facility_type
-      label: facility_type
-      hint: null
-      type: select_multiple
+      label: Facility Type
+      hint: Select the category that best describes the facility.
+      type: select_one
       options:
       - Office
       - Residential
+      - Industrial
+      - Educational
+      - Healthcare
+      - Other
+      required: false
+    - id: 5
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the inspection was conducted.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: inspection_time
+      label: Inspection Time
+      hint: Approximate start time of the inspection.
+      type: time
+      options: []
+      required: false
+    - id: 7
+      name: safety_rating
+      label: Overall Safety Rating
+      hint: Choose the overall rating assigned during this inspection.
+      type: select_one
+      options:
+      - Excellent (5)
+      - Good (4)
+      - Adequate (3)
+      - Poor (2)
+      - Critical (1) — Immediate Action Required
+      required: false
+    - id: 8
+      name: inspection_status
+      label: Inspection Status
+      hint: Whether the inspection is complete or follow-up is needed.
+      type: select_one
+      options:
+      - Completed — No Follow-Up Needed
+      - Completed — Follow-Up Required
+      - Incomplete — Reschedule Needed
+      required: true
+    - id: 9
+      name: facility_contact_email
+      label: Facility Contact Email
+      hint: Email for the on-site contact who should receive the report.
+      type: email
+      options: []
+      required: false
+    - id: 10
+      name: facility_phone
+      label: Facility Phone
+      hint: Phone number for the on-site contact.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: inspection_frequency
-      label: inspection_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: true
+      name: inspector_comments
+      label: Inspector Comments
+      hint: Summarize findings, hazards noted, and recommended corrective actions.
+      type: text
+      options: []
+      required: false
     - id: 12
-      name: facility_size
-      label: facility_size
-      hint: null
-      type: number
+      name: license_number
+      label: Inspection License or Report Number
+      hint: Reference number from the issuing authority or internal system, if applicable.
+      type: text
       options: []
       required: false
     - id: 13
-      name: facility_location
-      label: facility_location
-      hint: null
-      type: text
+      name: license_issue_date
+      label: License or Report Date
+      hint: Date the license or report was issued, if applicable.
+      type: date
       options: []
       required: false
     - id: 14
-      name: safety_inspector_comments
-      label: safety_inspector_comments
-      hint: null
+      name: inspector_acknowledgment
+      label: Inspector Acknowledgment
+      hint: Type your full name to confirm the information above is accurate to the best of your knowledge.
       type: text
-      options: []
-      required: false
-    - id: 15
-      name: facility_contact
-      label: facility_contact
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: safety_inspector_contact
-      label: safety_inspector_contact
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: facility_phone
-      label: facility_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: facility_address
-      label: facility_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: facility_notes
-      label: facility_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: facility_status
-      label: facility_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 21
-      name: inspection_status
-      label: inspection_status
-      hint: null
-      type: select_multiple
-      options:
-      - Completed
-      - Incomplete
-      required: true
-    - id: 22
-      name: safety_inspector_signature
-      label: safety_inspector_signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: facility_signature
-      label: facility_signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: safety_inspection_license_number
-      label: safety_inspection_license_number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: safety_inspection_license_date
-      label: safety_inspection_license_date
-      hint: null
-      type: date
       options: []
       required: true

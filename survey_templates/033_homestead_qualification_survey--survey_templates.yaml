@@ -12,75 +12,128 @@
 inputSchema:
   type: object
   properties:
-    title: homestead_qualification_survey
+    title: Homestead Qualification Survey
     pages:
     - id: 1
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: applicant_full_name
+      label: Applicant Full Name
+      hint: Enter your full legal name as the person applying for the homestead program or exemption.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: applicant_phone
+      label: Applicant Phone Number
+      hint: Provide a phone number where the program office can reach you about your application.
       type: text
       options: []
       required: false
     - id: 3
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: applicant_info
-      label: Applicant Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: applicant_phone
-      label: Applicant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: applicant_phone_2
-      label: Applicant Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: applicant_email
-      label: Applicant Email
-      hint: null
+      label: Applicant Email Address
+      hint: Provide an email address where the program can send updates about your qualification.
       type: email
       options: []
-      required: false
-    - id: 8
-      name: applicant_phone_3
-      label: Applicant Phone 3
-      hint: null
+      required: true
+    - id: 4
+      name: applicant_mailing_address
+      label: Mailing Address
+      hint: Enter the mailing address where you should receive correspondence about this application.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: property_address
+      label: Homestead Property Address
+      hint: Enter the street address of the property for which you are seeking homestead qualification.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: property_state
+      label: State of the Property
+      hint: Enter the two-letter state abbreviation where the property is located.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: primary_residence
+      label: Do You Live Here as Your Primary Residence?
+      hint: Most homestead programs require the property to be your main home; answer Yes or No.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: date_moved_in
+      label: Date You Moved In
+      hint: Enter the date you began living at the property.
+      type: date
+      options: []
+      required: true
     - id: 9
-      name: applicant_email_2
-      label: Applicant Email 2
-      hint: null
-      type: email
+      name: ownership_status
+      label: Ownership Status
+      hint: Select how you occupy or own the property.
+      type: select_one
+      options:
+      - Own the property (mortgage or paid off)
+      - Rent the property
+      - Live with a family member who owns it
+      - Other arrangement
+      required: true
+    - id: 10
+      name: household_size
+      label: Number of People in Household
+      hint: Enter the total number of people, including yourself, who live in the property.
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: annual_household_income
+      label: Approximate Annual Household Income (USD)
+      hint: Enter your best estimate of total household income before taxes, if the program asks for it.
+      type: number
       options: []
       required: false
-    - id: 10
-      name: applicant_phone_3
-      label: Applicant Phone 3
-      hint: null
+    - id: 12
+      name: previously_qualified
+      label: Have You Qualified for This Program Before?
+      hint: Tell us if you have already received homestead qualification in a previous year.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: false
+    - id: 13
+      name: certification
+      label: I Certify This Information Is Accurate
+      hint: Answer Yes to confirm the information you provided is true and complete to the best of your knowledge.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 14
+      name: applicant_signature
+      label: Applicant Signature
+      hint: Type your full legal name to sign the survey.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: submission_date
+      label: Date of Submission
+      hint: Enter the date you are submitting this survey.
+      type: date
+      options: []
+      required: true
+    - id: 16
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other information that may be relevant to your homestead qualification.
       type: text
       options: []
       required: false

@@ -12,187 +12,161 @@
 inputSchema:
   type: object
   properties:
-    title: dental_insurance_breakdown_form
+    title: Dental Insurance and Billing Breakdown Form
     pages:
     - id: 1
-      name: patient_info
-      label: patient_info
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Full name of the patient whose insurance and billing details are being recorded.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: insurance_coverage
-      label: insurance_coverage
-      hint: null
+      name: patient_address
+      label: Patient Address
+      hint: Patient's mailing address as shown on file.
       type: text
       options: []
       required: false
     - id: 3
       name: patient_procedure
-      label: patient_procedure
-      hint: null
+      label: Procedure Performed
+      hint: The dental procedure being billed, such as a cleaning, filling, or crown.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: procedure_cost
-      label: procedure_cost
-      hint: null
-      type: text
+      label: Procedure Cost
+      hint: Total charge for the procedure, in the currency used by the practice.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 5
       name: billing_provider
-      label: billing_provider
-      hint: null
+      label: Billing Provider
+      hint: Name of the dental provider or practice issuing this bill.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: billing_date
-      label: billing_date
-      hint: null
-      type: text
+      label: Billing Date
+      hint: Date the bill was generated.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: payment_method
-      label: payment_method
-      hint: null
+      name: insurance_company
+      label: Insurance Company
+      hint: Name of the patient's dental insurance company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: notes
-      label: notes
-      hint: null
+      name: insurance_plan
+      label: Insurance Plan
+      hint: Name of the specific plan or product, if known.
       type: text
       options: []
       required: false
     - id: 9
       name: insurance_id
-      label: insurance_id
-      hint: null
+      label: Insurance Member ID
+      hint: Member or subscriber ID printed on the insurance card.
       type: text
       options: []
       required: false
     - id: 10
       name: policy_number
-      label: policy_number
-      hint: null
+      label: Policy Number
+      hint: Policy number for this coverage.
       type: text
       options: []
       required: false
     - id: 11
       name: policy_holder
-      label: policy_holder
-      hint: null
+      label: Policy Holder
+      hint: Name of the person who holds the policy, if different from the patient.
       type: text
       options: []
       required: false
     - id: 12
-      name: policy_provider
-      label: policy_provider
-      hint: null
-      type: text
+      name: policy_effective_date
+      label: Policy Effective Date
+      hint: Date the current policy coverage begins.
+      type: date
       options: []
       required: false
     - id: 13
-      name: policy_effective_date
-      label: policy_effective_date
-      hint: null
+      name: policy_expires_date
+      label: Policy Expiration Date
+      hint: Date the current policy coverage ends.
       type: date
       options: []
       required: false
     - id: 14
-      name: policy_expires_date
-      label: policy_expires_date
-      hint: null
-      type: date
+      name: insurance_deductible
+      label: Insurance Deductible
+      hint: Remaining annual deductible amount for this patient, if known.
+      type: number
       options: []
       required: false
     - id: 15
-      name: patient_address
-      label: patient_address
-      hint: null
-      type: text
+      name: insurance_copay
+      label: Insurance Copay
+      hint: Copay amount the patient is responsible for, if any.
+      type: number
       options: []
       required: false
     - id: 16
-      name: insurance_company
-      label: insurance_company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: insurance_plan
-      label: insurance_plan
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: insurance_deductible
-      label: insurance_deductible
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: insurance_copay
-      label: insurance_copay
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
       name: total_cost
-      label: total_cost
-      hint: null
-      type: text
+      label: Total Cost
+      hint: Total amount billed after any insurance adjustments.
+      type: number
       options: []
-      required: false
-    - id: 21
-      name: payment_date
-      label: payment_date
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
+      required: true
+    - id: 17
       name: payment_method
-      label: payment_method
-      hint: null
+      label: Payment Method
+      hint: How the patient's remaining balance will be paid.
       type: select_one
       options:
+      - Cash
+      - Check
       - Visa
       - Mastercard
       - Amex
       - Discover
       required: false
-    - id: 23
+    - id: 18
       name: payment_status
-      label: payment_status
-      hint: null
+      label: Payment Status
+      hint: Current status of the payment.
       type: select_one
       options:
       - Paid
-      - Not paid
+      - Not Paid
       - Pending
       required: false
-    - id: 24
-      name: notes
-      label: notes
-      hint: null
-      type: text
+    - id: 19
+      name: payment_date
+      label: Payment Date
+      hint: Date the payment was received, if already paid.
+      type: date
       options: []
       required: false
-    - id: 25
+    - id: 20
+      name: notes
+      label: Notes
+      hint: Any additional billing or insurance notes for the office record.
+      type: note
+      options: []
+      required: false
+    - id: 21
       name: comments
-      label: comments
-      hint: null
+      label: Comments
+      hint: Any additional comments about the patient's insurance and billing.
       type: text
       options: []
       required: false

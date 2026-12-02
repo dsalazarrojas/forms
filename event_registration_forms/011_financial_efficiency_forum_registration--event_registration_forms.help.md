@@ -1,24 +1,27 @@
-# financial_efficiency_forum_registration - Help Guide
+# Financial Efficiency Forum Registration
+
 ## Purpose
-This form is designed to collect user information for the Financial Efficiency Forum. Please fill out the form accurately to ensure you receive relevant resources and discussions in the forum.
+This form registers you for the Financial Efficiency Forum, a one-day event where finance professionals compare notes on planning, risk, and budgeting. Attendees use it to reserve a seat and tell organizers which topics they care about most. It collects your name, role or organization, contact details, topic interests, and any dietary or accessibility needs so the venue and agenda can be prepared accordingly.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the "User Details" section with your name and any other relevant details.
-2. In the "Topic Interests" section, select all the topics that you are interested in, such as Financial Planning, Risk Management, and Budgeting.
-3. In the "Special Requirements" section, indicate if you have any special requirements, such as True or False.
-4. In the "Registration Information" section, provide any additional information about your registration.
-5. Review and submit your form to complete the registration process.
+1. Enter your job title or organization so other attendees know your background.
+2. Enter your full name as you want it to appear on the attendee list.
+3. Enter your email address — confirmations, agenda updates, and joining instructions go here.
+4. Optionally add a phone number, used only for urgent changes on the event day.
+5. Select every forum topic that interests you: financial planning, risk management, budgeting, or any combination.
+6. Tell us whether you have dietary or accessibility needs by choosing Yes or No.
+7. If you chose Yes, or have anything else to add, describe it in the final field.
 
 ## Field-by-Field Explanation
-* **User Details** (`user_details`, `text`, required/optional): Please fill out this field with your user details, including your name and any other relevant information.
-* **Name** (`user_name`, `text`, required/optional): This field is for your full name.
-* **Email** (`user_email`, `text`, required/optional): Enter your valid email address.
-* **Phone** (`user_phone`, `text`, required/optional): This field is for your phone number.
-* **Topic Interests** (`topic_interests`, `select_multiple`, required/optional): Select all the topics you are interested in, such as Financial Planning, Risk Management, and Budgeting.
-* **Special Requirements** (`special_requirements`, `select_one`, required/optional): If you have any special requirements, please select "True" or "False."
-* **Registration Information** (`registration_info`, `note`, required/optional): This field is for any additional information about your registration.
- 
-## Tips
-Please fill out the form accurately to ensure you receive relevant resources and discussions in the forum.
+
+* **Job Title or Organization** (text, required): Helps speakers tailor examples and helps attendees network.
+* **Full Name** (text, required): Your name as it should appear on badges and lists.
+* **Email Address** (email, required): Where your registration confirmation and event updates are sent.
+* **Phone Number** (text, optional): For urgent contact on the day of the forum only.
+* **Which Forum Topics Interest You?** (select all that apply, required): Guides how sessions are scheduled and staffed.
+* **Do You Have Dietary or Accessibility Needs?** (select one, required): Alerts organizers if follow-up is needed.
+* **Anything Else We Should Know?** (text, optional): Details of requirements, seating preferences, or questions for the organizers.
+
+## Before Publishing
+Before publishing, confirm with the catering team that dietary needs noted in this form can actually be accommodated, and say so on this page if they cannot. State whether forum content will be recorded and whether registration includes post-event materials, since attendees often ask. If any session touches investments, taxes, or regulation, add a short disclaimer on this page that the forum's content is educational and not individualized financial, tax, or legal advice — the form itself makes no such guarantee. Also note the registration deadline and refund or transfer policy.

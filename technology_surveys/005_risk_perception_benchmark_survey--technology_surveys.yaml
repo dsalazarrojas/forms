@@ -1,26 +1,26 @@
 inputSchema:
   type: object
   properties:
-    title: risk_perception_benchmark_survey
+    title: Technology Risk Perception Benchmark Survey
     pages:
     - id: 1
       name: risk_perception_scale
-      label: risk_perception_scale
-      hint: null
+      label: Risk Perception Scale
+      hint: On a scale of 1 to 10, how risky do you consider your organization's technology use to be? 1 is very low risk, 10 is very high risk.
       type: number
       options: []
-      required: false
+      required: true
     - id: 2
       name: risk_level
-      label: risk_level
-      hint: null
+      label: Overall Risk Level
+      hint: Rate your organization's overall technology risk from 1 (very low) to 5 (very high).
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: technology_sector
-      label: technology_sector
-      hint: null
+      label: Technology Sector
+      hint: Select the technology sector most relevant to your organization.
       type: select_one
       options:
       - Information Technology
@@ -28,11 +28,11 @@ inputSchema:
       - Artificial Intelligence
       - Cybersecurity
       - Cloud Computing
-      required: false
+      required: true
     - id: 4
       name: industry_subsector
-      label: industry_subsector
-      hint: null
+      label: Industry
+      hint: Select all industries your organization operates in.
       type: select_multiple
       options:
       - Finance
@@ -42,31 +42,31 @@ inputSchema:
       - Education
       - Real Estate
       - Other
-      required: false
+      required: true
     - id: 5
       name: company_size
-      label: company_size
-      hint: null
+      label: Company Size
+      hint: Select the size of your organization.
       type: select_one
       options:
       - Small
       - Medium
       - Large
-      required: false
+      required: true
     - id: 6
       name: company_type
-      label: company_type
-      hint: null
-      type: select_multiple
+      label: Company Type
+      hint: Select your organization's legal structure.
+      type: select_one
       options:
       - Private
       - Public
       - Non-Profit
-      required: false
+      required: true
     - id: 7
       name: region
-      label: region
-      hint: null
+      label: Region
+      hint: Select the region where your organization is headquartered.
       type: select_one
       options:
       - Asia
@@ -75,37 +75,37 @@ inputSchema:
       - Latin America
       - Africa
       - Oceania
-      required: false
+      required: true
     - id: 8
       name: industry_experience
-      label: industry_experience
-      hint: null
-      type: select_multiple
+      label: Industry Experience
+      hint: Select how long your organization has worked with technology.
+      type: select_one
       options:
       - Less than 1 year
       - 1-5 years
       - 5-10 years
       - More than 10 years
-      required: false
+      required: true
     - id: 9
       name: risk_perception
-      label: risk_perception
-      hint: null
+      label: Perceived Risk
+      hint: Overall, how risky do you perceive your organization's technology environment to be?
       type: select_one
       options:
       - Low
       - Medium
       - High
-      required: false
+      required: true
     - id: 10
       name: risk_frequency
-      label: risk_frequency
-      hint: null
-      type: select_multiple
+      label: Risk Frequency
+      hint: How often does your organization face a technology-related risk or incident?
+      type: select_one
       options:
       - Daily
       - Weekly
       - Monthly
       - Yearly
       - Never
-      required: false
+      required: true

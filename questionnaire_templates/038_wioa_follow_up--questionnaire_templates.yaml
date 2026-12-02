@@ -12,117 +12,90 @@
 inputSchema:
   type: object
   properties:
-    title: wioa_follow_up
+    title: WIOA Program Follow-Up Record
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
-      type: note
+      name: participant_name
+      label: Participant Name
+      hint: Full name of the program participant.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: wioa_follow_up_form_id
-      label: wioa_form_id
-      hint: null
+      name: participant_id
+      label: Participant ID
+      hint: The participant's WIOA or case reference number used by your program.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: initial_form_id
+      label: Initial Form ID
+      hint: ID of the original intake or form this follow-up refers to, if applicable.
       type: text
       options: []
       required: false
-    - id: 3
-      name: wioa_follow_up_form_due_date
-      label: follow_up_form_due_date
-      hint: null
+    - id: 4
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Date this follow-up is completed.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: follow_up_form_due_date_time
-      label: follow_up_form_due_date_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: wioa_follow_up_form_due_time
-      label: follow_up_form_due_time
-      hint: null
+      name: follow_up_time
+      label: Follow-Up Time
+      hint: Time the follow-up was conducted, if known.
       type: time
       options: []
       required: false
     - id: 6
-      name: follow_up_form_notes
-      label: follow_up_form_notes
-      hint: null
+      name: follow_up_notes
+      label: Follow-Up Notes
+      hint: Record the participant's update, progress, or any changes since the last form.
       type: text
       options: []
       required: false
     - id: 7
-      name: follow_up_form_signature
-      label: follow_up_form_signature
-      hint: null
+      name: employment_status
+      label: Current Employment Status
+      hint: The participant's employment situation at the time of this follow-up.
+      type: select_one
+      options:
+      - Employed
+      - Unemployed
+      - In Training
+      - Not in Labor Force
+      required: false
+    - id: 8
+      name: follow_up_outcome
+      label: Follow-Up Outcome
+      hint: How the follow-up attempt was resolved.
+      type: select_one
+      options:
+      - Completed
+      - Pending
+      - No Response
+      - Withdrawn
+      required: false
+    - id: 9
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Staff member who reviewed this follow-up.
       type: text
       options: []
       required: false
-    - id: 8
-      name: follow_up_form_date
-      label: follow_up_form_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: follow_up_form_time
-      label: follow_up_form_time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 10
-      name: wioa_follow_up_form_signature_date
-      label: follow_up_form_signature_date
-      hint: null
+      name: review_date
+      label: Review Date
+      hint: Date the follow-up was reviewed.
       type: date
       options: []
       required: false
     - id: 11
-      name: follow_up_form_signature_time
-      label: follow_up_form_signature_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: follow_up_form_review_date
-      label: follow_up_form_review_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: follow_up_form_review_time
-      label: follow_up_form_review_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: follow_up_form_reviewer_signature
-      label: follow_up_form_reviewer_signature
-      hint: null
+      name: reviewer_signature
+      label: Reviewer Signature
+      hint: Name of the reviewer to confirm the review, if your workflow requires it.
       type: text
-      options: []
-      required: false
-    - id: 15
-      name: follow_up_form_review_date
-      label: follow_up_form_review_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: follow_up_form_review_time
-      label: follow_up_form_review_time
-      hint: null
-      type: time
       options: []
       required: false

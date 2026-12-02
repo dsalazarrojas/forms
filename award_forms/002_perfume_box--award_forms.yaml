@@ -1,192 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: perfume_box
+    title: Perfume Packaging Design Award Entry Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: entrant_name
+      label: Entrant Full Name
+      hint: Enter the name of the person or studio submitting the entry
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: entrant_email
+      label: Entrant Email
+      hint: Enter the email where award notifications should be sent
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: entrant_phone
+      label: Entrant Phone
+      hint: Enter a phone number for follow-up questions (optional)
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: brand_name
+      label: Brand or Company Name
+      hint: Enter the brand or company behind the perfume
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: payment_type
-      label: Payment Type
-      hint: null
+      name: perfume_name
+      label: Perfume Name
+      hint: Enter the commercial name of the fragrance
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: packaging_category
+      label: Packaging Category
+      hint: Select the category that best fits this packaging
       type: select_one
       options:
-      - monthly
-      - one time
-      required: false
-    - id: 6
-      name: subscription_length
-      label: Subscription Length
-      hint: null
+      - Luxury Box
+      - Sustainable / Eco Packaging
+      - Limited Edition
+      - Mass Market
+      - Concept / Unreleased
+      required: true
+    - id: 7
+      name: materials
+      label: Primary Materials
+      hint: Select the main materials used in the box
       type: select_multiple
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
-      - '9'
-      - '10'
-      required: false
-    - id: 7
-      name: perfume_type
-      label: Perfume Type
-      hint: null
-      type: text
-      options: []
+      - Cardboard
+      - Glass
+      - Metal
+      - Wood
+      - Recycled Materials
+      - Fabric or Textile
+      - Other
       required: false
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: text
+      name: launch_date
+      label: Launch Date
+      hint: Select the date the perfume or packaging launched
+      type: date
       options: []
       required: false
     - id: 9
-      name: description
-      label: Description
-      hint: null
+      name: design_description
+      label: Design Description
+      hint: Describe the box design, concept, and what makes it distinctive (2-5 sentences)
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: category
-      label: Category
-      hint: null
+      name: sustainability_notes
+      label: Sustainability Notes
+      hint: If applicable, describe sustainable features (e.g., recyclable, refillable)
       type: text
       options: []
       required: false
     - id: 11
-      name: category_id
-      label: Category ID
-      hint: null
-      type: text
-      options: []
+      name: retail_price_range
+      label: Retail Price Range
+      hint: Select the approximate retail price range for the product
+      type: select_one
+      options:
+      - Under $50
+      - $50 - $150
+      - $150 - $300
+      - Over $300
+      - Not yet priced (concept)
       required: false
     - id: 12
-      name: subcategory
-      label: Subcategory
-      hint: null
+      name: supporting_images
+      label: Supporting Images Description
+      hint: Describe the images you will provide (e.g., front, open box, detail shots)
       type: text
       options: []
       required: false
     - id: 13
-      name: subcategory_id
-      label: Subcategory ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: price
-      label: Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: status
-      label: Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: status_id
-      label: Status ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: shipping
-      label: Shipping
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: shipping_id
-      label: Shipping ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: order_comments
-      label: Order Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: form_ids
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: declaration
+      label: Originality Declaration
+      hint: Confirm this is your original work and you have rights to submit it
+      type: select_one
+      options:
+      - I confirm this is original work and I have the right to submit it
+      - I am submitting on behalf of the rights holder with permission
+      required: true

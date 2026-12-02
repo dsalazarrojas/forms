@@ -1,31 +1,37 @@
 # Outreach Guest Post Submission - Help Guide
 
 ## Purpose
-The "Outreach Guest Post Submission" form is designed for submitting guest post ideas or pitches to be featured on our blog. The form is used by our team to review and evaluate the submitted ideas.
+This form lets writers pitch and submit a guest post for our blog. It is used by contributors who want to reach our marketing, blogging, and social media audience. It collects the article title, pitch, any draft or outline, the author's bio and contact details, the topic category, preferred channels, and a preferred publish date.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Enter the title of your guest post pitch.
-2. Enter a brief draft of your guest post content.
-3. Provide your author bio, including your name, email, and phone number.
-4. Select a category for your guest post from the options provided.
-5. Choose the channels where you would like your guest post to be shared.
-6. Enter the date and time you would like your guest post to be published.
-7. Add any additional notes or comments about your guest post.
+1. Start with a clear article title and a short pitch describing your topic, angle, and why our readers would care.
+2. If you have a full or partial draft, paste it; otherwise the pitch alone is enough to get started.
+3. Add your author bio and contact details so we know who you are and can reply about edits.
+4. Choose the category that fits your post and, if you like, the channels where it should be shared.
+5. Add a preferred publish date and any notes, then submit.
 
 ## Field-by-Field Explanation
-* **Guest Post Pitch**: This is the title of your guest post. It should be a clear and concise title that accurately represents the content of your post.
-* **Draft**: This is a brief summary of your guest post content. Please keep it concise and to the point.
-* **Author Bio**: This is a brief description of yourself, including your name, email, and phone number. This will help us know who you are and how to contact you.
-* **Email**: This is your email address. Please make sure to enter a valid email address so we can contact you if we need more information.
-* **Phone**: This is your phone number. If you have any phone number associated with your account, please enter it here. (Note: This field is not currently being used)
-* **Category**: This is the category for your guest post. Please select one from the options provided to help us understand the topic of your post.
-* **Channels**: This is where you want your guest post to be shared. Please select one or more from the options provided.
-* **Date**: This is the date you would like your guest post to be published. Please enter a date in the format `YYYY-MM-DD`.
-* **Time**: This is the time you would like your guest post to be published. Please enter a time in the format `HH:MM:SS`.
-* **Note**: This is any additional information or comments you have about your guest post.
-* **Select One**: This is an optional field where you can select one option from the provided options.
-* **Select Multiple**: This is an optional field where you can select multiple options from the provided options.
 
-**Note**: If you are unsure about any of the fields, please reach out to us and we will be happy to clarify.
+* **Guest Post Title** (`guest_post_title`, text, required): A clear, specific title for your article.
+* **Pitch** (`guest_post_pitch`, text, required): Your topic, angle, and why it suits our audience.
+* **Draft or Outline** (`draft`, text, optional): A full or partial draft of the article.
+* **Author Bio** (`author_bio`, text, required): Two or three sentences about you and your experience.
+* **Email Address** (`email`, email, required): Where we can reach you about the submission.
+* **Phone Number** (`phone`, text, optional): Contact by phone, if you prefer.
+* **Topic Category** (`category`, select_one, required): Marketing, Blogging, or Social Media.
+* **Preferred Channels** (`channels`, select_multiple, optional): Where the post should be shared, such as YouTube, Facebook, Twitter, Instagram, or LinkedIn.
+* **Preferred Publish Date** (`publish_date`, date, optional): When you would like the post to go live.
+* **Additional Notes** (`additional_notes`, text, optional): Links, examples, or any deadline that helps us review your submission.
+
+## Tips
+
+* Pitch a specific angle rather than a broad topic; specific pitches are much easier to evaluate.
+* Read a few recent posts on the blog before submitting so your pitch matches the style and audience.
+* Check that your bio is accurate and professional, since it appears with your post if published.
+
+## Before publishing
+
+* Decide what makes a pitch worth accepting, and state any content rules (original work only, no promotional filler, topic guidelines) so contributors know the bar before they submit.
+* Confirm you can actually publish on the channels you offer in the Preferred Channels field; only list the platforms your team manages.
+* Set an expectation for response time in your confirmation email, and make clear that submitting a pitch does not guarantee publication.
+* Make sure the preferred publish date is used as a request, not a promise, and that your publishing workflow confirms dates before they are committed.

@@ -1,76 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: product_tag_design_update_request_form
+    title: Product Tag Design Update Request
     pages:
     - id: 1
-      name: main_page
-      label: Product Tag Design Update Request Form
-      hint: null
+      name: request_title
+      label: Request Title
+      hint: Enter a short title for this update (e.g., Summer 2024 Tag Refresh for SKU 12345).
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: product_tag
-      label: product_tag
-      hint: null
+      name: product_tag_identifier
+      label: Product Tag Identifier
+      hint: Enter the tag ID, SKU, or barcode that needs the design update.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: product_name
-      label: product_name
-      hint: null
+      label: Product Name
+      hint: Enter the full product name as it appears in your catalog.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: design_priority
-      label: design_priority
-      hint: null
+      label: Design Priority
+      hint: Select how urgent this design update is for production or launch.
       type: select_one
       options:
-      - high
-      - low
-      - medium
-      required: false
+      - Low
+      - Medium
+      - High
+      - Urgent
+      required: true
     - id: 5
-      name: file
-      label: file
-      hint: null
+      name: reference_files
+      label: Reference Files or Mockups
+      hint: Describe any attached mockups, brand guidelines, or inspiration files. Upload assets via your shared drive and reference the link below.
       type: note
       options: []
       required: false
     - id: 6
-      name: file_description
-      label: file_description
-      hint: null
+      name: change_description
+      label: Detailed Change Description
+      hint: Explain exactly what should change, including text, colors, imagery, and placement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: tag_changes
-      label: tag_changes
-      hint: null
+      name: tag_change_types
+      label: Types of Tag Changes Needed
+      hint: Select all design elements that require updates.
       type: select_multiple
       options:
-      - color
-      - image
-      - text
-      - background
-      - icon
-      required: false
+      - Color
+      - Image or Photography
+      - Text or Copy
+      - Background
+      - Icon or Logo
+      - Layout or Size
+      required: true
     - id: 8
-      name: file_upload
-      label: file_upload
-      hint: null
+      name: asset_link
+      label: Asset Link or File Location
+      hint: Paste the shared-drive link or file path to supporting assets (e.g., Drive or Dropbox URL).
       type: text
       options: []
       required: false
     - id: 9
-      name: priority
-      label: priority
-      hint: null
-      type: number
+      name: requested_completion_date
+      label: Requested Completion Date
+      hint: Enter the date you need the updated tag proof or final file by.
+      type: date
       options: []
       required: false

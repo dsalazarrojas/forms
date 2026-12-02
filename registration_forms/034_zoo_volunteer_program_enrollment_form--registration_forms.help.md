@@ -1,38 +1,30 @@
 # Zoo Volunteer Program Enrollment Form - Help Guide
+
 ## Purpose
-This form is used to register for the zoo's volunteer program. Please fill out the form completely to help us get to know you better and ensure you receive the right information and opportunities about our programs.
+This form enrolls new volunteers in the zoo's volunteer program and collects the details the volunteer team needs to place them. Anyone 16 or older (or as your policy allows) uses it to sign up and share their interests and availability. It gathers the volunteer's contact information, date of birth, preferred areas of interest, commitment length and frequency, and any relevant experience. Submit it and the volunteer coordinator will follow up with onboarding steps.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your name and email address in the "Name" and "Email" fields, respectively.
-2. Fill out the "Date of Birth" fields (Day, Month, and Year) with your date of birth.
-3. Enter your time of day in the "Time of Day" fields (Hour, Minute, and Second).
-4. Select your volunteer type preferences from the "Volunteer Type" options.
-5. If you're interested in volunteering, select your preferred frequency and duration from the "Volunteer Commitment Frequency" and "Volunteer Commitment Duration" fields.
-6. Fill out any additional information in the "Option 1", "Option 2", and "Option 3" fields as needed.
-7. Enter any additional notes about your application in the "Application Notes" field.
-8. Confirm your submission by filling out the "Submission Confirmation" fields.
+1. Enter your full name, email, phone, and date of birth.
+2. Select the volunteer areas you are interested in.
+3. Choose your commitment length and frequency, and describe your availability.
+4. Add any relevant experience, an emergency contact, and any notes, then submit.
 
 ## Field-by-Field Explanation
-* **Name** (`name`, `text`, required): Enter your name.
-* **Email** (`email`, `email`, required): Enter your email address.
-* **Date of Birth** (`date_of_birth`, `date`, not required): Enter your date of birth.
-  - **Day** (`date_of_birth_day`, `number`, not required): Enter the day of your birth.
-  - **Month** (`date_of_birth_month`, `number`, not required): Enter the month of your birth.
-  - **Year** (`date_of_birth_year`, `number`, not required): Enter the year of your birth.
-* **Time of Day** (`time_of_day`, `time`, not required): Enter your time of day.
-  - **Hour** (`time_of_day_hour`, `number`, not required): Enter the hour of your day.
-  - **Minute** (`time_of_day_minute`, `number`, not required): Enter the minute of your day.
-  - **Second** (`time_of_day_second`, `number`, not required): Enter the second of your day.
-* **Volunteer Type** (`volunteer_type`, `select_multiple`, not required): Select one or multiple volunteer types.
-* **Option 1** (`option1`, `text`, not required): Enter any additional information about yourself.
-* **Option 2** (`option2`, `text`, not required): Enter any additional information about yourself.
-* **Volunteer Commitment Duration** (`volunteer_commitment_duration`, `number`, not required): Enter your volunteer commitment duration.
-* **Volunteer Commitment Frequency** (`volunteer_commitment_frequency`, `select_one`, not required): Select your volunteer commitment frequency.
-* **Option 3** (`option3`, `text`, not required): Enter any additional information about yourself.
-* **Application Notes** (`application_notes`, `note`, not required): Enter any additional notes about your application.
-* **Submission Confirmation** (`submission_confirmation`, `text`, not required): Confirm your submission.
-* **Submission Confirmation 2** (`submission_confirmation_2`, `text`, not required): Confirm your submission.
-* **Submission Confirmation 3** (`submission_confirmation_3`, `text`, not required): Confirm your submission.
-* **Submission Confirmation 4** (`submission_confirmation_4`, `text`, not required): Confirm your submission.
+
+* **Full Name** (`full_name`, text, required): Enter your full legal name as it should appear on your volunteer badge.
+* **Email** (`email`, email, required): Enter an email address where the volunteer team can send onboarding information.
+* **Phone** (`phone`, text, required): Enter a phone number where the volunteer team can reach you about scheduling.
+* **Date of Birth** (`date_of_birth`, date, required): Required to confirm program eligibility and to issue your volunteer record.
+* **Areas of Interest** (`areas_of_interest`, select_multiple, optional): Select the volunteer areas you would like to help with. Choose all that apply.
+* **Commitment Length** (`commitment_length`, select_one, optional): Select how long you plan to volunteer with the program (3 Months, 6 Months, 1 Year, or Ongoing).
+* **Commitment Frequency** (`commitment_frequency`, select_one, optional): Select how often you expect to volunteer (Weekly, Bi-weekly, or Monthly).
+* **Availability** (`availability`, note, optional): Tell us which days and times you are usually available, for example weekday mornings.
+* **Relevant Experience** (`relevant_experience`, note, optional): Optional. Describe any experience with animals, education, or public service that is relevant.
+* **Emergency Contact** (`emergency_contact`, text, optional): Optional. Enter the name and phone number of someone to contact in an emergency.
+* **Notes** (`notes`, note, optional): Add anything else the volunteer coordinator should know about your application.
+
+## Before publishing
+- This form collects personal data including a date of birth; check your organization's policy and the privacy rules that apply to you (including for minors) before publishing.
+- If the program accepts minors, add your own guardian-consent step rather than relying on this form alone.
+- Make the interest and commitment options match the roles your volunteer program actually offers.
+- Working near animals involves safety training; note in your onboarding that some roles may require orientation or a background check before volunteers can start.

@@ -17,14 +17,17 @@ inputSchema:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: Welcome! Answer each question about your current manager, or your
+        most recent manager if you do not have one. Your responses should be
+        shared only with the people who administer this survey.
       type: text
       options: []
       required: false
     - id: 2
-      name: feedback_questions
+      name: interest_frequency
       label: How often does your manager show genuine interest in your work and well-being?
-      hint: null
+      hint: Choose the option that best matches how often your manager shows
+        interest in your work and well-being.
       type: select_one
       options:
       - Frequently
@@ -32,17 +35,18 @@ inputSchema:
       - Rarely
       required: true
     - id: 3
-      name: feedback_comments
+      name: interest_example
       label: Please provide a specific example of a time when your manager demonstrated
         genuine interest.
-      hint: null
+      hint: Share one concrete situation in a sentence or two. Leave this blank
+        if nothing comes to mind.
       type: note
       options: []
-      required: true
+      required: false
     - id: 4
-      name: recognition
+      name: recognition_frequency
       label: How often does your manager recognize your accomplishments or contributions?
-      hint: null
+      hint: Think about whether and how often your contributions are acknowledged.
       type: select_one
       options:
       - Frequently
@@ -50,9 +54,9 @@ inputSchema:
       - Rarely
       required: true
     - id: 5
-      name: feedback_questions
+      name: input_feedback_frequency
       label: How often does your manager ask for your input or feedback?
-      hint: null
+      hint: Consider how often your opinions are requested about your own work.
       type: select_one
       options:
       - Frequently
@@ -60,17 +64,19 @@ inputSchema:
       - Rarely
       required: true
     - id: 6
-      name: feedback_comments
+      name: input_feedback_example
       label: Please provide specific examples of times when your manager asked for
         your input or feedback.
-      hint: null
+      hint: Describe one or two situations where your manager asked for your input
+        or feedback. Leave this blank if nothing comes to mind.
       type: note
       options: []
-      required: true
+      required: false
     - id: 7
-      name: communication
+      name: communication_clarity
       label: How often does your manager communicate clearly and effectively?
-      hint: null
+      hint: Rate how clearly expectations, updates, and decisions are communicated
+        to you.
       type: select_one
       options:
       - Frequently
@@ -78,9 +84,9 @@ inputSchema:
       - Rarely
       required: true
     - id: 8
-      name: manager_support
+      name: growth_support
       label: How often does your manager support your growth and development?
-      hint: null
+      hint: Think about the help you receive to learn and improve in your role.
       type: select_one
       options:
       - Frequently
@@ -88,9 +94,9 @@ inputSchema:
       - Rarely
       required: true
     - id: 9
-      name: feedback_questions
+      name: decision_input_frequency
       label: How often does your manager ask for your input on decisions?
-      hint: null
+      hint: Consider how often you are consulted before decisions are made.
       type: select_one
       options:
       - Frequently
@@ -98,17 +104,19 @@ inputSchema:
       - Rarely
       required: true
     - id: 10
-      name: feedback_comments
+      name: decision_input_example
       label: Please provide specific examples of times when your manager asked for
         your input on decisions.
-      hint: null
+      hint: Describe a decision where your input was sought. Leave this blank
+        if nothing comes to mind.
       type: note
       options: []
-      required: true
+      required: false
     - id: 11
-      name: worklife_balance
+      name: worklife_balance_support
       label: How often does your manager promote a work-life balance?
-      hint: null
+      hint: Consider whether your manager respects the boundary between your work
+        and personal time.
       type: select_one
       options:
       - Frequently
@@ -116,9 +124,9 @@ inputSchema:
       - Rarely
       required: true
     - id: 12
-      name: manager_support
+      name: emotional_support
       label: How often does your manager provide emotional support?
-      hint: null
+      hint: Think about whether you feel supported when work becomes stressful.
       type: select_one
       options:
       - Frequently
@@ -126,9 +134,10 @@ inputSchema:
       - Rarely
       required: true
     - id: 13
-      name: feedback_questions
+      name: conflict_resolution_frequency
       label: How often does your manager help resolve work conflicts or issues?
-      hint: null
+      hint: Consider how often your manager steps in to help resolve disagreements
+        or issues.
       type: select_one
       options:
       - Frequently
@@ -136,17 +145,19 @@ inputSchema:
       - Rarely
       required: true
     - id: 14
-      name: feedback_comments
+      name: conflict_resolution_example
       label: Please provide specific examples of times when your manager helped resolve
         work conflicts or issues.
-      hint: null
+      hint: Describe how a conflict or issue was handled. Leave this blank if nothing
+        comes to mind.
       type: note
       options: []
-      required: true
+      required: false
     - id: 15
-      name: manager_development
+      name: professional_development_support
       label: How often does your manager support your professional development?
-      hint: null
+      hint: Think about the encouragement and resources you receive for advancing
+        your career.
       type: select_one
       options:
       - Frequently
@@ -154,9 +165,10 @@ inputSchema:
       - Rarely
       required: true
     - id: 16
-      name: feedback_questions
+      name: idea_sharing_encouragement
       label: How often does your manager encourage you to share ideas or suggestions?
-      hint: null
+      hint: Consider whether your manager invites new ideas and suggestions from
+        you.
       type: select_one
       options:
       - Frequently
@@ -164,17 +176,19 @@ inputSchema:
       - Rarely
       required: true
     - id: 17
-      name: feedback_comments
+      name: idea_sharing_example
       label: Please provide specific examples of times when your manager encouraged
         you to share ideas or suggestions.
-      hint: null
+      hint: Describe a time you felt encouraged to share an idea. Leave this blank
+        if nothing comes to mind.
       type: note
       options: []
-      required: true
+      required: false
     - id: 18
-      name: manager_support
+      name: growth_advancement_opportunities
       label: How often does your manager provide opportunities for growth and advancement?
-      hint: null
+      hint: Think about chances to take on more responsibility or advance within
+        the organization.
       type: select_one
       options:
       - Frequently
@@ -182,9 +196,9 @@ inputSchema:
       - Rarely
       required: true
     - id: 19
-      name: feedback_questions
+      name: appreciation_frequency
       label: How often does your manager show appreciation for your work?
-      hint: null
+      hint: Consider how often your work is acknowledged.
       type: select_one
       options:
       - Frequently
@@ -192,17 +206,19 @@ inputSchema:
       - Rarely
       required: true
     - id: 20
-      name: feedback_comments
+      name: appreciation_example
       label: Please provide specific examples of times when your manager showed appreciation
         for your work.
-      hint: null
+      hint: Describe a time your manager showed appreciation for your work. Leave
+        this blank if nothing comes to mind.
       type: note
       options: []
-      required: true
+      required: false
     - id: 21
-      name: manager_support
+      name: humor_and_fun
       label: How often does your manager demonstrate a sense of humor and fun?
-      hint: null
+      hint: Consider whether your manager helps create a positive, approachable
+        atmosphere.
       type: select_one
       options:
       - Frequently
@@ -210,9 +226,10 @@ inputSchema:
       - Rarely
       required: true
     - id: 22
-      name: feedback_questions
+      name: decision_involvement_frequency
       label: How often does your manager involve you in important decisions?
-      hint: null
+      hint: Think about how often you are included in decisions that affect your
+        work.
       type: select_one
       options:
       - Frequently
@@ -220,18 +237,19 @@ inputSchema:
       - Rarely
       required: true
     - id: 23
-      name: feedback_comments
+      name: decision_involvement_example
       label: Please provide specific examples of times when your manager involved
         you in important decisions.
-      hint: null
+      hint: Describe a decision you were involved in. Leave this blank if nothing
+        comes to mind.
       type: note
       options: []
-      required: true
+      required: false
     - id: 24
-      name: manager_development
+      name: professional_growth_opportunities
       label: How often does your manager provide opportunities for professional development
         and growth?
-      hint: null
+      hint: Think about the training, mentoring, or growth opportunities you receive.
       type: select_one
       options:
       - Frequently
@@ -239,9 +257,10 @@ inputSchema:
       - Rarely
       required: true
     - id: 25
-      name: manager_development
+      name: worklife_balance_recognition
       label: How often does your manager recognize the importance of work-life balance?
-      hint: null
+      hint: Consider whether your manager acknowledges the value of time off and
+        a balanced schedule.
       type: select_one
       options:
       - Frequently

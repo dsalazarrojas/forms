@@ -1,21 +1,32 @@
-# discount_coupon_communication_form - Help Guide
+# Discount Coupon Campaign Communication Form — Help Guide
+
 ## Purpose
-This form is used to send targeted communications to customers regarding special offers or deals from businesses.
+
+This form creates a targeted coupon communication on behalf of a business — recording who the offer is from, who should receive it, the coupon code and discount terms, and when it expires. It is used by business owners, marketers, or store managers to prepare and send a single discount offer to a customer. The completed record captures the offer details and the contact addresses needed to deliver and handle replies.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the name of the business sending the communication.
-2. Enter a valid email address for the recipient(s).
-3. Enter a phone number, if applicable.
-4. Enter a valid email address for your confirmation and reply-to address.
-5. Make sure all fields are filled out and correct before submitting the form.
+1. Enter your **Business Name** and the **Coupon Code** customers will enter at checkout.
+2. Describe the **Discount Details** in plain language, including the discount amount, any minimum purchase, and which products or services it applies to.
+3. Set the **Expiration Date** for the offer.
+4. Enter the **Recipient Email** (who gets the coupon) and the **Sender Reply-To Email** (where replies should go).
+5. Add a **Contact Phone** only if you want recipients to be able to reach you by phone, then confirm the accuracy and consent checkbox before submitting.
 
 ## Field-by-Field Explanation
 
-* **Business Name** (`business_name`, text, required: false): Enter the name of your business.
-* **Email** (`email`, email, required: false): Enter a valid email address to which the communication will be sent.
-* **Phone** (`phone`, text, required: false): Enter a phone number to contact the customer.
-* **Email** (`email`, email, required: false): Enter your own email address for confirmation and reply purposes.
+- **Business Name** (text, required): The business making the offer, as it should appear to the recipient.
+- **Recipient Email** (email, required): The customer's email address that will receive the coupon message.
+- **Sender Reply-To Email** (email, required): Your monitored reply-to address so customer responses reach the right inbox.
+- **Contact Phone (Optional)** (text, optional): A phone number for questions about the offer. Leave blank if phone contact is not needed.
+- **Coupon Code** (text, required): The short code the customer enters to redeem the discount.
+- **Discount Details** (text, required): The specific terms of the discount. Be precise — for example, "20% off orders over $50, online only, excludes gift cards."
+- **Expiration Date** (date, required): The final day the coupon is valid. The offer should not be honored after this date unless you extend it.
+- **I Confirm the Discount Terms Are Accurate and I Have Permission to Contact This Recipient** (select one, required): Confirms the offer is truthful and that you have the recipient's consent to contact them. Do not send if you cannot confirm both.
 
-Note: This form can be completed multiple times for different customers or communications, but be mindful of the business name and email fields as they are intended to be unique and specific for each use case.
+## Before Publishing
+
+- **Only email people who consented to marketing.** Unsolicited commercial email may violate CAN-SPAM, CASL, GDPR, or other anti-spam laws. Confirm you have permission to email each recipient and include a clear way to opt out. Do not import purchased lists.
+- **Honor the terms you publish.** The discount details and expiration date you enter become a commitment to customers. Ensure the point-of-sale or e-commerce system is configured to accept the coupon code exactly as written and to enforce the expiration date.
+- **Do not misrepresent the offer.** Avoid inflated "original price" claims, hidden exclusions, or expiration dates you intend to ignore. Deceptive promotion can trigger consumer-protection enforcement and erode trust.
+- **Protect contact information.** Recipient emails and phone numbers are personal data. Do not share or resell them, and store completed forms with access limited to staff who need them for this campaign. Include your privacy policy link on the published form if required by your jurisdiction.
+- **Test before you send broadly.** Send a test message to yourself first to verify the code works, the reply-to address is correct, and the message renders properly on mobile and desktop.

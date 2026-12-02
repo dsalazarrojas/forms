@@ -1,67 +1,51 @@
-The purpose of this form is to gather information about a customer complaint. This form is designed to collect details about the customer's issue, the order they are concerned about, and their contact information. The form helps the customer service team to efficiently address the complaint by providing them with essential details about the problem and how to contact the customer. It's essential to fill out the form only when you have a valid complaint, to avoid wasting time and resources.
+## Purpose
+
+This form is for customers who need to report a problem with an online order — a damaged or missing item, a delivery delay, or a billing or refund issue. Shoppers use it to describe what went wrong and what outcome they'd like, and our customer service team uses it to look up the order and respond. The form collects your contact details, the order information, a description of the issue, and your preferred way to be contacted.
 
 ## How to Complete This Form
 
 To complete this form, follow these steps:
 
-1.  Click on the "Submit" button to start filling out the form.
-2.  Fill out the form fields according to the instructions provided for each field.
-3.  Double-check that all required fields are filled out before submitting the form.
+1.  Fill in your name, email address, and order number first — these are the details we need to find your order.
+2.  Describe your issue in the field provided, choosing the complaint type that best matches what happened.
+3.  Let us know what outcome you're hoping for and how you'd like us to contact you.
+4.  Review your answers and submit the form.
 
 ## Field-by-Field Explanation
 
-*   **Customer Information** (Customer Info, text, required: false)
-    *   Fill in your full name and any other contact information you'd like to provide.
-*   **Complaint Details** (Complaint Details, text, required: false)
-    *   Describe the issue you're facing. Be as detailed as possible to help us understand your problem better.
-*   **Order Details** (Order Details, text, required: false)
-    *   Provide as much information as you can about your order, including the order date and time.
-*   **Product Info** (Product Info, text, required: false)
-    *   Give us more details about the product you're complaining about.
-*   **Contact Method** (Contact Method, select one, required: false)
-    *   Choose how you would like to be contacted: Phone, Email, or In Person.
-*   **Contact Information** (Contact Info, text, required: false)
-    *   Provide any additional contact information you're willing to share.
-*   **Order ID** (Order ID, number, required: false)
-    *   If possible, provide the ID of the order that's relevant to your complaint.
-*   **Complaint Type** (Complaint Type, select multiple, required: false)
-    *   Choose the type of complaint you're reporting. This will help us categorize your issue and address it more efficiently.
-*   **Attachments** (Attachments, note, required: false)
-    *   If you need to attach any relevant files or documents, click here and upload them.
-*   **Order Date** (Order Date, date, required: false)
-    *   Provide the date of the order that's causing the issue.
-*   **Order Time** (Order Time, time, required: false)
-    *   If you have the time of the order, provide it to help us understand the timing.
-*   **Customer Message** (Customer Message, text, required: false)
-    *   If there's any more information you'd like to share with us, add it here.
-*   **Customer Phone** (Customer Phone, text, required: false)
-    *   Provide your phone number so we can get in touch with you.
-*   **Customer Email** (Customer Email, email, required: false)
-    *   Share your email address so we can keep in touch.
-*   **Attachment Files** (Attachment Files, select multiple, required: false)
-    *   If you need to attach any documents or files, choose "Yes" here.
-*   **Product ID** (Product ID, number, required: false)
-    *   If you're complaining about a specific product, provide its ID.
-*   **Product Price** (Product Price, number, required: false)
-    *   If you have the price of the product, add it here.
-*   **Customer Note** (Customer Note, text, required: false)
-    *   Add any additional notes or comments you'd like to include.
-*   **Order Status** (Order Status, select multiple, required: false)
-    *   Choose how the order currently stands: Active or Inactive.
-*   **Attachment Description** (Attachment Description, text, required: false)
-    *   Explain the file you've attached, if any.
-*   **Customer Service Name** (Customer Service Name, text, required: false)
-    *   If you'd like to address a specific customer service representative, provide their name.
-*   **Customer Service Position** (Customer Service Position, text, required: false)
-    *   If you know the position of the customer service representative, let us know.
-*   **Attached By** (Attached By, text, required: false)
-    *   If you've attached a file, let us know who attached it.
-*   **Attached At** (Attached At, date, required: false)
-    *   If you've attached a file, provide the date and time it was attached.
+*   **Full Name** (text, required)
+    *   Enter your name so we can locate your account and address you correctly in our reply.
+*   **Email Address** (email, required)
+    *   Provide the email address where you'd like to receive updates about your complaint.
+*   **Phone Number (Optional)** (text, optional)
+    *   Add a phone number only if you'd be happy for us to call you about the issue.
+*   **Order Number** (text, required)
+    *   Enter the order number from your confirmation email so we can pull up the order.
+*   **Order Date** (date, optional)
+    *   If you remember the day you placed the order, select it here to help us find it faster.
+*   **Product or Service Affected** (text, optional)
+    *   Name the specific product or service your complaint is about, if you know it.
+*   **Complaint Type** (select one, required)
+    *   Choose the option that best describes your issue. This routes your complaint to the right team.
+*   **Describe the Issue** (text, required)
+    *   Explain what went wrong and what you expected to happen. The more detail you give, the faster we can resolve it.
+*   **What Would Resolve This?** (text, optional)
+    *   Tell us the outcome you'd like, such as a refund, a replacement, or a store credit.
+*   **Preferred Contact Method** (select one, required)
+    *   Choose whether you'd like us to reply by email or by phone.
+*   **Photos or Supporting Documents** (text, optional)
+    *   If you have photos of the issue or copies of receipts, mention them here and we'll tell you where to send them.
 
 ## Tips
 
-*   Make sure to fill out all the required fields before submitting the form.
-*   Be as detailed as possible when describing your issue.
-*   If you have any attachments, attach them to the relevant fields.
-*   If you're unsure about any field, leave a note and we'll get back to you.
+*   Double-check your order number — complaints are resolved much faster when we can find the order on the first try.
+*   Be specific when describing the issue, including what the item should have looked like or how the delivery was supposed to arrive.
+*   If your issue involves a refund or replacement, say so in the "What Would Resolve This?" field so we know what you're expecting.
+*   Keep any photos or receipts handy in case our team asks for them.
+
+## Before publishing
+
+*   This form is a customer-service intake tool, not a legal claims process — don't imply that submitting it starts a formal dispute, arbitration, or a guaranteed refund.
+*   Review the complaint type options so they match the products and fulfillment process you actually sell; add or remove categories as needed.
+*   Decide how photos and documents are submitted before launch: either add a real file upload or update the hint so customers know they'll be asked to email them.
+*   Consumer-protection rules may apply to how you handle complaint and contact data — confirm your data-handling and reply-time promises are something your team can actually commit to.

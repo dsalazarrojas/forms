@@ -1,188 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: mandatory_purchase_compliance_form
+    title: Mandatory Purchase Compliance Form
     pages:
     - id: 1
-      name: required_purchases
-      label: Required Purchases
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: purchase_amount
-      label: Purchase Amount
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: purchase_date
-      label: Purchase Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: purchase_details
-      label: Purchase Details
-      hint: null
+      name: intro_note
+      label: Mandatory Purchase Compliance Check
+      hint: Use this form to document a required purchase and confirm it follows internal purchasing policy. This form records compliance information; it does not itself authorize spending or certify compliance.
       type: note
       options: []
       required: false
+    - id: 2
+      name: requester_name
+      label: Requester Name
+      hint: Enter the name of the person submitting the compliance record
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Enter the department or cost center for this purchase
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: purchase_description
+      label: Purchase Description
+      hint: Briefly describe what is being purchased and why it is required
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: approver_name
-      label: Approver Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: purchase_category
+      label: Purchase Category
+      hint: Select the category that best fits this purchase
+      type: select_one
+      options:
+      - Office Supplies
+      - Equipment
+      - Software or License
+      - Services
+      - Other
+      required: true
     - id: 6
-      name: approver_role
-      label: Approver Role
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: purchase_amount
+      label: Purchase Amount
+      hint: Enter the total cost including tax and fees, for example 450.00 USD
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: acknowledgement
-      label: Acknowledgement
-      hint: null
+      name: vendor_name
+      label: Vendor Name
+      hint: Enter the name of the supplier or vendor
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: approval_status
-      label: Approval Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
+      name: purchase_date
+      label: Purchase Date
+      hint: Select the date the purchase was or will be made
+      type: date
+      options: []
+      required: true
     - id: 9
-      name: comments
-      label: Comments
-      hint: null
+      name: justification
+      label: Compliance Justification
+      hint: Explain why this purchase is mandatory under policy, contract, or regulation
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: attachment
-      label: Attachment
-      hint: null
+      name: policy_reference
+      label: Policy or Contract Reference
+      hint: Enter the policy, contract, or regulation reference if applicable
       type: text
       options: []
       required: false
     - id: 11
-      name: department
-      label: Department
-      hint: null
+      name: approver_name
+      label: Approver Name
+      hint: Enter the name of the manager or approver who reviewed this purchase
       type: text
       options: []
       required: false
     - id: 12
-      name: team
-      label: Team
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: approval_status
+      label: Approval Status
+      hint: Select the current status of the approval for this purchase
+      type: select_one
+      options:
+      - Pending Review
+      - Approved
+      - Returned for More Information
+      - Not Approved
+      required: true
     - id: 13
-      name: manager
-      label: Manager
-      hint: null
+      name: attachment_note
+      label: Supporting Attachment Note
+      hint: List any receipts, quotes, or approvals attached through your procurement system
       type: text
       options: []
       required: false
     - id: 14
-      name: approval_date
-      label: Approval Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: submission_status
-      label: Submission Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 16
-      name: submission_note
-      label: Submission Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_version
-      label: Form Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: form_submitted_by
-      label: Form Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: form_submitted_on
-      label: Form Submitted On
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: form_approved_by
-      label: Form Approved By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: form_approved_on
-      label: Form Approved On
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: form_modified_by
-      label: Form Modified By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_modified_on
-      label: Form Modified On
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_created_by
-      label: Form Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_created_on
-      label: Form Created On
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add any other context the reviewer should know
       type: text
       options: []
       required: false

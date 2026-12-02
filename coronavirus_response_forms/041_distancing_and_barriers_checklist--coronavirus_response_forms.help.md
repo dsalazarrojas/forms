@@ -1,32 +1,28 @@
-# distancing_and_barriers_checklist - Help Guide
+# Distancing and Barriers Checklist - Help Guide
+
 ## Purpose
-The purpose of this form is to gather information on social distancing measures and barriers that are in place to prevent the spread of the coronavirus. This information will help in identifying areas where more measures can be taken to ensure public safety.
+
+This checklist records how distancing measures and physical barriers are actually working in one area of a facility at a specific date and time. It is completed by facility managers, safety coordinators, or volunteers doing a walkthrough of workplaces, schools, retail spaces, or community sites. It captures the location assessed, how many people were present, the spacing observed, which controls (barriers, signage, floor markings) were in place, and any gaps needing follow-up.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Ensure that you have all the necessary information ready to be filled out.
-2. Fill out the form with the requested information.
-3. Review and submit the form.
+
+1. Walk the area at a representative time and note the date and time you did so.
+2. Record exactly which location you assessed - be specific enough that a colleague could find it.
+3. Estimate how many people were present and the typical spacing between them or between workstations.
+4. Select every barrier or control you actually saw; pick "None" only if there truly were no controls.
+5. Describe operating measures in place (staggered shifts, spaced seating, one-way routes) and add comments about anything broken, missing, or blocked.
+6. Submit the checklist to whoever tracks corrective actions for your site.
 
 ## Field-by-Field Explanation
 
-* **Barriers** (Required, Select Multiple): This section is used to select which barriers are in place. Select all the barriers that are applicable to your location.
-	+ None
-	+ Physical Barriers (e.g. gates, fences, etc.)
-	+ PPE (Personal Protective Equipment, e.g. masks, gloves, etc.)
-	+ Signage (e.g. signs, posters, etc.)
-	+ Signaling (e.g. flags, lights, etc.)
-	+ Other (please specify)
-* **Time of Day** (Required, Time): This field is used to indicate what time of day the social distancing measures are in place. Enter the time in 24-hour format (e.g. 08:00 for 8am).
-* **Date** (Required, Date): This field is used to indicate the date on which the social distancing measures are in place. Enter the date in the format mm/dd/yyyy (e.g. 02/14/2024).
-* **Location** (Optional, Text): This field is used to provide the location where the social distancing measures are in place. If this field is not filled, it will be assumed that the measures are in general.
-* **Number of People** (Required, Number): This field is used to indicate the number of people who are expected to be present during the social distancing measures. Enter the number as an integer.
-* **Distance** (Required, Number): This field is used to indicate the physical distance between people. Enter the distance in meters or feet.
-* **Time of Visit** (Required, Time): This field is used to indicate the time at which you visited the location. Enter the time in 24-hour format (e.g. 12:00 for 12pm).
-* **Date of Visit** (Required, Date): This field is used to indicate the date of visit. Enter the date in the format mm/dd/yyyy (e.g. 02/14/2024).
-* **Additional Comments** (Optional, Text): This field is used to provide any additional comments or information about the social distancing measures and barriers in place.
+*   **Assessment Date / Assessment Time**: When the walkthrough happened; time matters because crowding differs by hour.
+*   **Location Assessed**: The precise room, floor, or zone checked during this pass.
+*   **Number of People Present**: Headcount estimate during the assessment, which puts the spacing observation in context.
+*   **Observed Spacing Distance**: The typical gap you saw between people or stations, with units stated.
+*   **Barriers and Controls in Place**: Multi-select of physical barriers, PPE rules, signage, floor markings, and posted occupancy limits.
+*   **Observed Distancing Measures**: Free-text description of procedures beyond physical controls.
+*   **Additional Comments**: Defects, risks, and follow-up items for the corrective-action list.
 
-## Tips
-* Ensure that you have all the necessary information ready before filling out the form.
-* If you are unsure about any of the fields, please ask for clarification.
-* The information collected from this form will be used to identify areas where more measures can be taken to ensure public safety.
+## Before Publishing
+
+This checklist documents observations on one day at one time - it does not certify that a site complies with any health regulation, and it should not be presented as an official inspection. Base your distance and control criteria on the public-health guidance current when you publish, and review the form whenever that guidance changes. Decide before launch who receives completed checklists, how quickly flagged issues must be fixed, and where submissions are stored; if headcounts could identify individuals, keep storage access restricted. Consider pairing each submission with timestamped photos so findings can be verified later.

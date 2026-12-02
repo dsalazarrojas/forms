@@ -1,186 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: housekeeping_pricing_rate_calculator_form
+    title: Housekeeping Service Rate Calculator
     pages:
     - id: 1
       name: property_details
-      label: Property Details
-      hint: null
+      label: Property Address or Description
+      hint: Street address, or a short description such as the neighborhood and unit number if you prefer not to share the full address yet.
       type: text
       options: []
       required: false
     - id: 2
       name: pricing_rate
-      label: Pricing Rate
-      hint: null
+      label: Service Type
+      hint: The kind of cleaning you need. Deep cleans take longer and are priced higher than standard visits.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Standard Cleaning
+      - Deep Cleaning
+      - Move-In / Move-Out Cleaning
+      - Post-Construction Cleaning
+      - Vacation Rental Turnover
+      - Office Cleaning
       required: true
     - id: 3
       name: property_size
-      label: Property Size
-      hint: null
-      type: select_multiple
+      label: Home Size
+      hint: Total bedrooms in the home or unit being cleaned.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Studio to 1 Bedroom
+      - 2 Bedrooms
+      - 3 Bedrooms
+      - 4 Bedrooms
+      - 5 or More Bedrooms
       required: true
     - id: 4
-      name: service_duration
-      label: Service Duration
-      hint: null
+      name: bathrooms
+      label: Number of Bathrooms
+      hint: Full and half baths combined. Bathrooms are the biggest driver of cleaning time.
       type: number
       options: []
-      required: true
+      required: false
     - id: 5
-      name: rate_calculator
-      label: Rate Calculator
-      hint: null
-      type: note
+      name: service_duration
+      label: Estimated Service Hours
+      hint: How long you expect the cleaning to take. Leave blank if you are unsure and we will estimate from your home details.
+      type: number
       options: []
-      required: true
+      required: false
     - id: 6
-      name: calculation_result
-      label: Calculation Result
-      hint: null
-      type: date
+      name: rate_calculator
+      label: How Your Estimate Is Calculated
+      hint: Estimates combine a base rate for your home size, a multiplier for the service type, add-ons you select, and estimated hours. The final quote is confirmed after a walkthrough.
+      type: note
       options: []
       required: false
     - id: 7
-      name: calculation_result_2
-      label: Calculation Result 2
-      hint: null
-      type: time
-      options: []
+      name: cleaning_frequency
+      label: Cleaning Frequency
+      hint: One-time service or a recurring schedule. Recurring visits qualify for lower per-visit rates.
+      type: select_one
+      options:
+      - One-Time
+      - Weekly
+      - Every Two Weeks
+      - Monthly
       required: false
     - id: 8
-      name: calculation_result_3
-      label: Calculation Result 3
-      hint: null
-      type: number
-      options: []
+      name: extras_needed
+      label: Add-On Services
+      hint: Select any extras to include in the estimate.
+      type: select_multiple
+      options:
+      - Inside Oven
+      - Inside Refrigerator
+      - Interior Windows
+      - Laundry and Ironing
+      - Pet Hair Focus
+      - Balcony or Patio
+      - None
       required: false
     - id: 9
-      name: calculation_result_4
-      label: Calculation Result 4
-      hint: null
-      type: email
+      name: preferred_date
+      label: Preferred Service Date
+      hint: The date you would like the first visit, if you have one in mind.
+      type: date
       options: []
       required: false
     - id: 10
-      name: calculation_result_5
-      label: Calculation Result 5
-      hint: null
-      type: text
+      name: preferred_time
+      label: Preferred Arrival Time
+      hint: Roughly when you would like the team to arrive.
+      type: time
       options: []
       required: false
     - id: 11
-      name: calculation_result_6
-      label: Calculation Result 6
-      hint: null
+      name: customer_name
+      label: Your Name
+      hint: Who we should address the quote to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: calculation_result_7
-      label: Calculation Result 7
-      hint: null
-      type: text
+      name: customer_email
+      label: Email Address
+      hint: Where the written estimate will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 13
-      name: calculation_result_8
-      label: Calculation Result 8
-      hint: null
+      name: customer_phone
+      label: Phone Number
+      hint: Optional, but useful if we need to confirm details quickly on service day.
       type: text
       options: []
       required: false
     - id: 14
-      name: calculation_result_9
-      label: Calculation Result 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: calculation_result_10
-      label: Calculation Result 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: calculation_result_11
-      label: Calculation Result 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: calculation_result_12
-      label: Calculation Result 12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: calculation_result_13
-      label: Calculation Result 13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: calculation_result_14
-      label: Calculation Result 14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: calculation_result_15
-      label: Calculation Result 15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: calculation_result_16
-      label: Calculation Result 16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: calculation_result_17
-      label: Calculation Result 17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: calculation_result_18
-      label: Calculation Result 18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: calculation_result_19
-      label: Calculation Result 19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: calculation_result_20
-      label: Calculation Result 20
-      hint: null
+      name: special_instructions
+      label: Special Instructions
+      hint: Anything that affects access or scope — parking, pets, gate codes handled at booking, areas to skip.
       type: text
       options: []
       required: false

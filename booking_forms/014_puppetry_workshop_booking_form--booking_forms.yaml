@@ -1,116 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: puppetry_workshop_booking_form
+    title: Puppetry Workshop Booking Form
     pages:
     - id: 1
-      name: workshop_preferences
-      label: Workshop Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: participant_name
+      label: Participant Name
+      hint: Enter the full name of the person attending the workshop.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: participant_details
-      label: Participant Details
-      hint: null
-      type: note
+      name: email
+      label: Email Address
+      hint: We will send the booking confirmation and workshop details to this address.
+      type: email
       options: []
       required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 4
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: date_of_birth
-      label: Date Of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Only used if we need to reach you about a last-minute change.
       type: text
       options: []
       required: false
-    - id: 7
-      name: workshop_start_date
-      label: Workshop Start Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
-      name: workshop_duration
-      label: Workshop Duration
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 9
-      name: workshop_preferences
-      label: Workshop
-      hint: null
+    - id: 4
+      name: workshop_choice
+      label: Which Workshop Would You Like to Book?
+      hint: Choose the puppetry workshop you want to attend so we can reserve the right session.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Beginner Puppetry
+      - Puppet Construction
+      - Puppet Performance
+      - Puppetry for Educators
+      required: true
+    - id: 5
+      name: preferred_date
+      label: Preferred Workshop Date
+      hint: Pick a date from the available sessions. We will confirm the exact time by email.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: number_of_attendees
+      label: Number of Attendees
+      hint: How many people are booking together for this session?
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: date_of_birth
+      label: Date of Birth
+      hint: Optional. Needed only for sessions with age restrictions or junior participants.
+      type: date
+      options: []
       required: false
-    - id: 10
-      name: accommodation
-      label: Accommodation
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 8
+      name: access_needs
+      label: Accessibility or Accommodation Needs
+      hint: Tell us about any seating, mobility, or other needs so we can arrange them in advance.
+      type: text
+      options: []
       required: false
-    - id: 11
-      name: emergency_contact_person
-      label: Emergency Contact Person
-      hint: null
+    - id: 9
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Name of the person to contact in an emergency during the session.
       type: text
       options: []
       required: true
-    - id: 12
-      name: participant_message
-      label: Participant Message
-      hint: null
+    - id: 10
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A phone number where the emergency contact can be reached during the workshop.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: emergency_message
-      label: Emergency Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: emergency_phone
-      label: Emergency Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: emergency_email
-      label: Emergency Email
-      hint: null
+      required: true
+    - id: 11
+      name: emergency_contact_email
+      label: Emergency Contact Email
+      hint: Optional. Only used if we cannot reach the emergency contact by phone.
       type: email
+      options: []
+      required: false
+    - id: 12
+      name: questions
+      label: Questions or Special Requests
+      hint: Add anything the workshop leader should know before the session.
+      type: note
       options: []
       required: false

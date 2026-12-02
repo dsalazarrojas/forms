@@ -1,65 +1,56 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: document-management-system-form
+    title: Document Management Intake Form
     pages:
     - id: 1
-      name: document_upload
-      label: Document Upload
-      hint: null
+      name: document_title
+      label: Document Title
+      hint: Enter the official title or file name of the document as it should appear in the system.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: document_category
-      label: Category
-      hint: null
+      label: Document Category
+      hint: Select the category that best describes the document type.
       type: select_one
       options:
-      - Documents
-      - Records
-      - Reports
+      - Policy and Procedure
+      - Contract and Legal
+      - Financial Record
+      - Operational Report
       - Other
-      required: false
+      required: true
     - id: 3
       name: document_status
-      label: Status
-      hint: null
+      label: Document Status
+      hint: Choose the current lifecycle status of the document.
       type: select_one
       options:
+      - Draft
       - Active
-      - Inactive
-      - Pending
-      required: false
+      - Under Review
+      - Archived
+      required: true
     - id: 4
       name: document_submitter
-      label: Submitter
-      hint: null
+      label: Submitted By
+      hint: Enter your full name or the name of the person submitting on behalf of a team.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: document_description
-      label: Description
-      hint: null
+      label: Document Description
+      hint: Briefly describe the document's purpose and key contents in one or two sentences.
       type: text
       options: []
       required: false
     - id: 6
-      name: document_file
-      label: File
-      hint: null
-      type: text
+      name: document_date
+      label: Document or Effective Date
+      hint: Select the creation date or the date the document becomes effective.
+      type: date
       options: []
       required: false

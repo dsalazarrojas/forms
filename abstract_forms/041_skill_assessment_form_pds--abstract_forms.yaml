@@ -1,226 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: Skill Assessment Form PDS
+    title: Personal Development Skill Assessment
     pages:
     - id: 1
-      name: intro_page
-      label: intro
-      hint: null
+      name: intro
+      label: Introduction
+      hint: This self-assessment helps you reflect on your current skills and emotional awareness for personal development planning. Answer honestly and from your own experience; there are no right or wrong answers, and this is not a diagnostic tool.
       type: note
       options: []
       required: false
     - id: 2
-      name: self_concept
-      label: self_concept
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: assessment_date
+      label: Assessment Date
+      hint: The date you are completing this self-assessment.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: self_description
-      label: self_description
-      hint: null
+      name: primary_skill_area
+      label: Which skill area do you most want to develop?
+      hint: Choose the single area you want to focus on right now.
+      type: select_one
+      options:
+      - Communication
+      - Leadership
+      - Time management
+      - Technical skills
+      - Emotional awareness
+      - Other
+      required: true
+    - id: 4
+      name: skill_self_rating
+      label: How would you rate your current level in that skill area?
+      hint: Choose the level that best matches where you are today.
+      type: select_one
+      options:
+      - Beginner
+      - Developing
+      - Competent
+      - Advanced
+      required: true
+    - id: 5
+      name: current_strengths
+      label: What are your current strengths in this skill area?
+      hint: List two or three things you already do well.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: emotional_state
-      label: emotional_state
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: emotional_state_2
-      label: emotional_state_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 6
-      name: emotional_state_2
-      label: emotional_state_2
-      hint: null
+      name: areas_for_growth
+      label: Which parts of this skill do you want to improve?
+      hint: Be specific so a development plan can address them.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: emotional_state
+      label: How do you typically feel when you work on this skill?
+      hint: Choose the emotion you experience most often.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: emotional_state_2_1
-      label: emotional_state_2_1
-      hint: null
+      - Relaxed
+      - Anxious
+      - Motivated
+      - Frustrated
+      - Neutral
+      required: true
+    - id: 8
+      name: emotional_triggers
+      label: Which situations tend to affect your confidence or focus?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: emotional_state_2_1
-      label: emotional_state_2_1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      - Public speaking
+      - Tight deadlines
+      - Working with others
+      - Criticism or feedback
+      - None of these
       required: false
     - id: 9
-      name: emotional_state_3
-      label: emotional_state_3
-      hint: null
+      name: confidence_level
+      label: How confident are you in this skill right now?
+      hint: Choose the option that reflects your current confidence.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Not confident
+      - Somewhat confident
+      - Confident
+      - Very confident
+      required: true
     - id: 10
-      name: emotional_state_3_1
-      label: emotional_state_3_1
-      hint: null
+      name: support_needed
+      label: What kind of support would help you improve?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Coaching or mentoring
+      - Structured training
+      - More practice time
+      - Regular feedback
+      - Other
       required: false
     - id: 11
-      name: emotional_state_4
-      label: emotional_state_4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: development_goal
+      label: Set one specific development goal
+      hint: Write one goal for improving this skill over the next month.
+      type: text
+      options: []
+      required: true
     - id: 12
-      name: emotional_state_4_1
-      label: emotional_state_4_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: emotional_state_5
-      label: emotional_state_5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: emotional_state_6
-      label: emotional_state_6
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: emotional_state_6_1
-      label: emotional_state_6_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: emotional_state_7
-      label: emotional_state_7
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: emotional_state_8
-      label: emotional_state_8
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: emotional_state_9
-      label: emotional_state_9
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: emotional_state_10
-      label: emotional_state_10
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: emotional_state_11
-      label: emotional_state_11
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: emotional_state_12
-      label: emotional_state_12
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: emotional_state_13
-      label: emotional_state_13
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: emotional_state_14
-      label: emotional_state_14
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: emotional_state_15
-      label: emotional_state_15
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: emotional_state_16
-      label: emotional_state_16
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: comments
+      label: Additional Comments
+      hint: Optional. Anything else you want to record about this assessment.
+      type: text
+      options: []
       required: false

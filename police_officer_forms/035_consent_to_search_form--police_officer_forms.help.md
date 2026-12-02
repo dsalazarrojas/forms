@@ -1,6 +1,6 @@
 # Consent To Search Form - Help Guide
 ## Purpose
-This form is used to gather consent from a person for a police officer to conduct a search on their person, belongings, or property.
+Law enforcement officers use this form to document a person's consent to a search of their person, belongings, vehicle, or residence when a warrant is not used. It records the date, time, and location of the consent; the person's identity; the specific scope of the search; and the advisement of rights and circumstances showing the consent was given freely and voluntarily. The person, the requesting officer, and a witness if present all sign the record.
 
 ## How To Complete This Form
 1. Fill out the form completely and accurately.
@@ -49,3 +49,11 @@ This form is used to gather consent from a person for a police officer to conduc
 
 Note:
 This form is designed to ensure that the person giving consent understands their rights and has given their consent freely and voluntarily. The officer and witness (if present) are also required to sign the form as confirmation of the consent process.
+
+## Before publishing
+- This record can become evidence in court. Have it reviewed by your agency's legal counsel and verify it meets the consent-to-search requirements of your state before using it in the field.
+- A consent search is valid only when the consent is voluntary, knowing, and limited to the scope granted. Keep the Scope of Search and Scope Details fields specific so the record reflects exactly what the person agreed to — a vague or overbroad description is easy to challenge later.
+- The coercion, threat, promise, and rights-advised fields are attestations by the officer. They only support the search if they accurately describe what happened at the scene; confirm officers complete them truthfully and at the time, not from memory later.
+- A typed name may not satisfy every jurisdiction's signature requirement for a consent form. Confirm whether your agency needs an in-person ink signature or an identity-verified digital signature for the consent to hold up.
+- A person may withdraw consent at any time. If that happens during the search, record the withdrawal in the limitations or scope notes and stop immediately.
+- If the person does not communicate well in the officer's language, using and documenting an interpreter may be necessary for consent to be found voluntary. Keep the interpreter and language fields accurate.

@@ -1,88 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: hr-impact-measurement-research-application-form
+    title: HR Impact Measurement Research Application Form
     pages:
     - id: 1
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
+      name: title
+      label: Project Title
+      hint: A concise, descriptive title for your research project.
+      type: text
       options: []
       required: true
     - id: 2
-      name: title
-      label: Title
-      hint: null
+      name: description
+      label: Project Description
+      hint: Describe the project's purpose and goals in a few sentences.
       type: text
       options: []
       required: true
     - id: 3
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
       name: research_proposal
       label: Research Proposal
-      hint: null
+      hint: Outline your research objectives and methodology. This is optional if the full proposal is attached as a document.
       type: text
       options: []
       required: false
+    - id: 4
+      name: project_contacts
+      label: Project Contacts
+      hint: Names and contact details (email or phone) of the research team leads.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: supporting_docs
-      label: Supporting Docs
-      hint: null
-      type: select_multiple
-      options:
-      - Resume
-      - Letter of Recommendation
-      - Other (please provide details)
+      name: research_justification
+      label: Research Justification
+      hint: Explain why this research matters and how its findings will be used by the organization.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: impact_details
-      label: Impact Details
-      hint: null
-      type: select_one
-      options:
-      - Financial
-      - HR metrics
-      - Other (please provide details)
+      name: research_methodology
+      label: Research Methodology
+      hint: Describe how the research will be conducted, including data sources and methods.
+      type: text
+      options: []
       required: true
     - id: 7
       name: project_status
       label: Project Status
-      hint: null
-      type: date
-      options: []
+      hint: Select the current stage of the project.
+      type: select_one
+      options:
+      - Planned
+      - In Progress
+      - Completed
       required: true
     - id: 8
       name: project_duration
-      label: Project Duration
-      hint: null
+      label: Project Duration (months)
+      hint: Enter the expected duration of the project in months.
       type: number
       options: []
       required: true
     - id: 9
       name: start_date
       label: Start Date
-      hint: null
+      hint: Enter the planned or actual start date of the project.
       type: date
       options: []
       required: true
     - id: 10
       name: end_date
       label: End Date
-      hint: null
+      hint: Enter the planned or actual end date of the project.
       type: date
       options: []
       required: true
     - id: 11
       name: funding_status
       label: Funding Status
-      hint: null
+      hint: Select the current funding status of the project.
       type: select_one
       options:
       - Fully Funded
@@ -92,127 +89,69 @@ inputSchema:
     - id: 12
       name: funding_source
       label: Funding Source
-      hint: null
+      hint: Select the source or sources of funding.
       type: select_multiple
       options:
       - Government
       - Private
-      - Other (please provide details)
+      - Internal institution funds
+      - Other
       required: true
     - id: 13
       name: funding_amount
       label: Funding Amount
-      hint: null
+      hint: Enter the total funding amount. Leave blank if not yet funded.
       type: number
       options: []
-      required: true
+      required: false
     - id: 14
-      name: research_methodology
-      label: Research Methodology
-      hint: null
-      type: text
-      options: []
+      name: impact_details
+      label: Type of Impact Measured
+      hint: Select the types of impact the research measures.
+      type: select_multiple
+      options:
+      - Financial
+      - HR metrics
+      - Employee engagement
+      - Retention
+      - Other
       required: true
     - id: 15
-      name: research_outcomes
-      label: Research Outcomes
-      hint: null
+      name: impact_assessment
+      label: Impact Assessment
+      hint: Describe how the impact of the HR initiative will be measured and reported.
       type: text
       options: []
       required: true
     - id: 16
-      name: research_conclusions
-      label: Research Conclusions
-      hint: null
+      name: research_outcomes
+      label: Expected Outcomes
+      hint: Describe the outcomes you expect the research to produce.
       type: text
       options: []
       required: true
     - id: 17
-      name: project_contacts
-      label: Project Contacts
-      hint: null
+      name: research_conclusions
+      label: Planned Conclusions
+      hint: Summarize the conclusions you expect to draw from the research, if known at this stage.
       type: text
       options: []
-      required: true
+      required: false
     - id: 18
-      name: research_justification
-      label: Research Justification
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
       name: supporting_docs
-      label: Supporting Docs
-      hint: null
+      label: Supporting Documents
+      hint: Select the documents you will provide with this application.
       type: select_multiple
       options:
       - Resume
       - Letter of Recommendation
-      - Other (please provide details)
-      required: true
-    - id: 20
-      name: impact_assessment
-      label: Impact Assessment
-      hint: null
+      - Full research proposal
+      - Data sharing agreement
+      required: false
+    - id: 19
+      name: supporting_docs_other
+      label: Other Supporting Documents
+      hint: Describe any other documents you will provide that are not listed above.
       type: text
       options: []
-      required: true
-    - id: 21
-      name: impact_assessment_ratio
-      label: Impact Assessment Ratio
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 22
-      name: impact_assessment_status
-      label: Impact Assessment Status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - Ongoing
-      - Not Started
-      required: true
-    - id: 23
-      name: impact_assessment_date
-      label: Impact Assessment Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 24
-      name: impact_assessment_duration
-      label: Impact Assessment Duration
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 25
-      name: impact_assessment_funding
-      label: Impact Assessment Funding
-      hint: null
-      type: select_one
-      options:
-      - Fully Funded
-      - Partially Funded
-      - Not Funded
-      required: true
-    - id: 26
-      name: impact_assessment_notes
-      label: Impact Assessment Notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 27
-      name: review_status
-      label: Review Status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - Ongoing
-      - Not Started
-      required: true
+      required: false

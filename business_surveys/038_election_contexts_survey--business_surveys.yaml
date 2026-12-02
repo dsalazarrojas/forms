@@ -1,196 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: election_contexts_survey
+    title: Election Participation Survey
     pages:
     - id: 1
       name: election_context
-      label: Election Context
-      hint: null
+      label: Election You Have in Mind
+      hint: Name the election or electoral process you are thinking about, such as a country and year. Leave blank if your answers are general.
       type: text
       options: []
       required: false
     - id: 2
-      name: participant_info
-      label: Participant Info
-      hint: null
+      name: participation_frequency
+      label: How Often Do You Participate in Elections?
+      hint: Select how regularly you take part in elections when you are eligible.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: participation
-      label: Participation
-      hint: How often do you participate in elections?
-      type: select_multiple
-      options:
       - Always
+      - Most of the Time
       - Sometimes
       - Rarely
       - Never
-      required: false
+      required: true
+    - id: 3
+      name: most_recent_vote
+      label: Did You Vote in the Most Recent Election?
+      hint: Select whether you voted in the most recent election you were eligible for.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - I was not eligible
+      - Prefer not to say
+      required: true
     - id: 4
       name: info_sources
-      label: Info Sources
-      hint: Where do you usually get election-related information?
+      label: Where Do You Get Election Information?
+      hint: Select all the places you usually get election-related information.
       type: select_multiple
       options:
       - Social Media
-      - Friends
-      - Family
-      - News
-      - Online
-      - Offline
-      required: false
+      - News Websites
+      - Television
+      - Print Media
+      - Friends and Family
+      - Official Election Sources
+      - Other
+      required: true
     - id: 5
       name: fairness_perception
-      label: Fairness Perceptions
-      hint: How fair do you perceive the election process to be?
+      label: How Fair Do You Perceive the Election Process to Be?
+      hint: Select how fair you believe the election process is, based on your experience.
       type: select_one
       options:
       - Fair
+      - Somewhat Fair
       - Not Fair
-      - Neutral
-      required: false
+      - Not Sure
+      required: true
     - id: 6
-      name: other_info
-      label: Other
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: confidence_vote_counts
+      label: Confidence That Your Vote Counts
+      hint: Select how confident you are that your vote is counted correctly.
+      type: select_one
+      options:
+      - Very Confident
+      - Somewhat Confident
+      - Not Very Confident
+      - Not at All Confident
+      required: true
     - id: 7
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
+      name: age_group
+      label: Age Group
+      hint: Select your age group. Optional, used only for analysis.
+      type: select_one
+      options:
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55-64
+      - 65 or Older
       required: false
     - id: 8
-      name: participant_id
-      label: Participant ID
-      hint: null
-      type: number
+      name: country_or_region
+      label: Country or Region
+      hint: Enter the country or region you are responding about. Optional.
+      type: text
       options: []
       required: false
     - id: 9
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
+      name: comments
+      label: Additional Comments
+      hint: Add any comments about elections or voting that you want to share. Optional.
+      type: text
       options: []
       required: false
     - id: 10
-      name: participant_phone
-      label: Participant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: participant_notes
-      label: Participant Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: participant_comments
-      label: Participant Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: researcher_notes
-      label: Researcher Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: researcher_comments
-      label: Researcher Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: researcher_id
-      label: Researcher ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: researcher_email
-      label: Researcher Email
-      hint: null
+      name: contact_email
+      label: Contact Email for Follow-Up
+      hint: Enter your email only if you are willing to be contacted about your answers. Optional.
       type: email
-      options: []
-      required: false
-    - id: 17
-      name: researcher_phone
-      label: Researcher Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: researcher_comments
-      label: Researcher Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: research_group
-      label: Research Group
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: research_group_id
-      label: Research Group ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: research_notes
-      label: Research Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: research_group_comments
-      label: Research Group Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: research_group_email
-      label: Research Group Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: research_group_phone
-      label: Research Group Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: other_comments
-      label: Other Comments
-      hint: null
-      type: text
       options: []
       required: false

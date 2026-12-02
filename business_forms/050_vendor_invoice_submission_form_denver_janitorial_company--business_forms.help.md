@@ -1,27 +1,26 @@
-# vendor_invoice_submission_form_denver_janitorial_company - Help Guide
+# Denver Janitorial Vendor Invoice Submission - Help Guide
+
 ## Purpose
-The vendor_invoice_submission_form_denver_janitorial_company is a form used by vendors to submit invoices for payment. It gathers essential information for processing and approving invoices.
+
+This form collects invoices from vendors who provide janitorial services to Denver Janitorial Company. It is used by external vendors and the accounts payable team to standardize submissions. The form captures invoice identity, dates, vendor contact, amount, and service description so invoices can be verified against contracts and paid on time.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-1. Enter the date the invoice is due (Due Date).
-2. Enter the date the invoice is to be received (Invoice Date).
-3. Enter the name of the vendor submitting the invoice (Vendor Name).
-4. Enter the email address of the vendor (Vendor Email).
-5. Enter the phone number of the vendor (Phone Number).
-6. Enter the invoice number (Invoice Number).
-7. Enter the total amount of the invoice (Total Amount).
+
+1. Enter the invoice number, invoice date, and payment due date exactly as shown on the invoice document.
+2. Provide the vendor's legal name, remittance email, and optional phone number for follow-up.
+3. Enter the total amount due and a concise service period or work description, then review and submit with the invoice attached through your designated file channel.
 
 ## Field-by-Field Explanation
-* **Invoice Date** (`invoice_date`, date, required: false): This is the date the invoice is to be received and processed.
-* **Due Date** (`due_date`, date, required: false): This is the date the invoice is due for payment.
-* **Vendor Name** (`vendor_name`, text, required: false): This is the name of the vendor submitting the invoice.
-* **Vendor Email** (`vendor_email`, email, required: false): This is the email address of the vendor.
-* **Phone Number** (`phone_number`, text, required: false): This is the phone number of the vendor.
-* **Invoice Number** (`invoice_number`, number, required: false): This is the invoice number.
-* **Total Amount** (`total_amount`, number, required: false): This is the total amount of the invoice.
 
-## Tips
-* Make sure to enter accurate dates for both the invoice date and due date.
-* Double-check the contact information for the vendor.
-* Verify the total amount is correct to avoid errors.
+- **Invoice Number** (text, required): Number printed on the invoice. Use the exact alphanumeric value to avoid duplicate payment.
+- **Invoice Date** (date, required): Issue date on the vendor's invoice.
+- **Payment Due Date** (date, required): Due date per the invoice terms or contract net terms.
+- **Vendor Legal Name** (text, required): Full business name as on the W-9 or service agreement.
+- **Vendor Email Address** (email, required): Email for remittance advice and payment status updates.
+- **Vendor Phone Number** (text, optional): Phone with area code for AP to resolve discrepancies.
+- **Total Invoice Amount** (number, required): Total due in dollars. Include tax if shown on the invoice; explain any adjustments in the description.
+- **Service Period or Work Description** (text, required): Dates of service and location or scope, such as Janitorial - Building A, January 1-15. This ties the invoice to the purchase order.
+
+## Before Publishing
+
+Map this intake to your actual AP workflow — require the invoice file to be submitted through a secure upload or email channel with PO matching, and clarify net terms and late-fee policy on the vendor instructions. Do not request bank account or wire details on this form; use your established vendor master file for payment setup to reduce fraud risk. Validate duplicate invoice numbers before processing, restrict access to submitted financial data, and retain invoices per your accounting and tax retention schedule.

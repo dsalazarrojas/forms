@@ -1,26 +1,27 @@
-# operational_compliance_inspection_checklist - Help Guide
+# Operational Compliance Inspection Checklist - Help Guide
+
 ## Purpose
-This form is used to document and track operational compliance inspections within an organization.
+This checklist records an operational compliance inspection from start to finish. Facility managers, safety officers, and quality teams use it to document what was inspected, where and when it happened, what was found, and who is responsible for acting on the results. Completed checklists give the organization a consistent record it can review when planning follow-up work.
 
 ## How To Complete This Form
-To complete this form, please follow the steps outlined above.
+1. Give the inspection a short title and describe what the inspection covers.
+2. Enter the date, location, and time of the inspection so the record can be filed correctly.
+3. In the Findings field, describe what you observed, including any issues or non-conformities.
+4. Name the person assigned to carry out the inspection or resolve the findings.
+5. Add any extra notes, plus a contact email or phone for the responsible person, if follow-up is needed.
+6. Select the tool or method you used, such as a paper checklist or a measurement device, if one applies.
+7. Review the record before submitting so the details are accurate and complete.
 
 ## Field-by-Field Explanation
-* **Operational Compliance Inspection** (`title`, text, **required**): Enter the title of the operational compliance inspection being performed.
-* **Compliance Inspection Checklist** (`description`, text, **required**): Enter a brief description of the inspection process or activity.
-* **Date of Inspection** (`date`, date, **optional**): Enter the date of the inspection, if applicable.
-* **Location** (`location`, text, **optional**): Enter the location where the inspection was conducted, if applicable.
-* **Time of Inspection** (`time`, time, **optional**): Enter the time of the inspection, if applicable.
-* **Findings** (`findings`, text, **required**): Describe any findings or issues identified during the inspection.
-* **Assigned to** (`assigned_to`, select_one, **optional**): Indicate whether the assigned personnel or tool is "Yes" or "No".
-* **Comments** (`comments`, note, **optional**): Add any additional comments or notes about the inspection.
-* **Email** (`email`, email, **optional**): Enter the email address of the staff member or personnel responsible for the inspection, if applicable.
-* **Phone** (`phone`, text, **optional**): Enter the phone number of the staff member or personnel responsible for the inspection, if applicable.
-* **Assigned Tool** (`assigned_tool`, select_one, **required**): Select the assigned tool or equipment used during the inspection from the options provided.
-* **Assigned to (confirm)** (`assigned_to`, select_one, **optional**): Confirm whether the inspection was assigned to the staff member or personnel by selecting "Yes" or "No".
+* **Inspection Title** (Text, Required): A short name for the inspection, such as Fire Safety Audit Q3.
+* **Inspection Description** (Text, Required): The scope of the check being performed.
+* **Inspection Date / Time** (Date / Time, Optional): When the inspection was carried out.
+* **Inspection Location** (Text, Optional): The site, department, or building inspected.
+* **Findings** (Text, Required): What you observed, including any issues or non-conformities.
+* **Assigned To** (Text, Required): Who is responsible for the inspection or for resolving findings.
+* **Comments** (Text, Optional): Additional notes not covered elsewhere.
+* **Contact Email / Contact Phone** (Email / Text, Optional): How to reach the responsible person.
+* **Inspection Tool or Method** (Select One, Optional): The tool or method used, if one applies.
 
-## Tips
-* Be sure to fill out all required fields.
-* If a field is not required, it is not necessary to fill it out.
-* Use clear and concise language to describe findings and comments.
-* If you are unsure about any field, contact the responsible personnel for clarification.
+## Before publishing
+This checklist is an internal record, not a statement of compliance. Do not present completed checklists as proof of regulatory compliance or as a substitute for an audit by a qualified authority. Make sure every finding has an assigned owner and a follow-up plan before the record is closed. Keep completed checklists on file for as long as your organization's retention policy requires, and protect any information they contain that is sensitive or confidential.

@@ -1,40 +1,93 @@
-# Employee Capability Enhancement Survey - Help Guide
+# Employee Capability Enhancement Survey — Help Guide
 
 ## Purpose
-
-This form is designed to help HR and L&D teams assess current skills, identify development interests, and measure satisfaction with growth opportunities across the organization.
+This annual survey helps HR and the L&D team understand what employees are already good at, what they want to learn, and how they rate the growth opportunities the company provides. Every employee is asked to complete it, and it takes about ten minutes. Answers shape next year's training budget, which programs get launched or retired, and how development paths are communicated. It is a planning instrument for programs — not an evaluation of any individual.
 
 ## How To Complete This Form
-
-1.  Read through each question carefully and provide your honest answers. The form is designed to gather information about your experiences and preferences.
-2.  For questions that have multiple options, select all that apply.
-3.  For questions that require a numerical answer, answer with the corresponding value.
-4.  Be as specific as possible when answering the questions.
+1. Answer honestly; candid "poor" ratings are more useful to the L&D team than polite ones.
+2. Your name is optional. Department and role help segment results but are not required.
+3. Where a question asks you to choose one option from a list, pick only that one.
+4. Use the open-text fields for specifics — "I need Excel training" beats "more training."
 
 ## Field-by-Field Explanation
+### Your Name
+Optional. Named answers make follow-up easier, but unnamed answers count fully in the results.
 
-*   **Employee Capability Enhancement Survey Form helps HR and L&D teams assess current skills, identify development interests, and measure satisfaction with growth opportunities across the organization.** (`form_title`, text, required): This is the title of the form.
-*   **Category** (`category`, select_one, required): Select the category that best describes this form. Please choose "Business Surveys".
-*   **Description** (`description`, text, required): This is a text field for the form description. Please provide a brief description of the form.
-*   **Category Id** (`category_id`, select_one, required): This is a category id field. Please select an id that corresponds to the category selected above.
-*   **Form Description Id** (`form_description_id`, text, optional): This is a text field for the form description id. Please provide an id for the form description.
-*   **Description Id** (`description_id`, text, optional): This is a text field for the description id. Please provide an id for the description.
-*   **Form Title Id** (`form_title_id`, text, optional): This is a text field for the form title id. Please provide an id for the form title.
-*   **What are your current skills in the following areas?** (`question1_1`, select_multiple, required): Please select all the skills that you currently possess.
-*   **What are your current interests in learning and development?** (`question1_2`, select_multiple, required): Please select all the interests that you currently possess.
-*   **What skills do you think are most valuable for career growth?** (`question1_3`, select_multiple, required): Please select all the skills that you think are most valuable for career growth.
-*   **How important is it for you to be involved in growth opportunities?** (`question1_4`, select_multiple, required): Please select the level of importance you attribute to being involved in growth opportunities.
-*   **How would you rate the quality of growth opportunities?** (`question1_5`, select_multiple, required): Please select the quality of growth opportunities.
-*   **What opportunities would you like to see the organization provide more of?** (`question1_6`, select_multiple, required): Please select all the opportunities that you would like to see the organization provide more of.
-*   **How satisfied are you with growth opportunities in the organization?** (`question1_7`, select_multiple, required): Please select the level of satisfaction you attribute to growth opportunities in the organization.
-*   **How often do you take advantage of growth opportunities?** (`question2_1`, select_multiple, required): Please select the frequency at which you take advantage of growth opportunities.
-*   **What are your biggest obstacles to growth opportunities?** (`question2_2`, select_multiple, required): Please select all the obstacles that you face when taking advantage of growth opportunities.
-*   **What do you think would improve growth opportunities?** (`question2_3`, select_multiple, required): Please select all the things that you think would improve growth opportunities.
-*   **Are there any additional comments or suggestions you have for growth opportunities?** (`question2_4`, text, optional): Please provide any additional comments or suggestions you have for growth opportunities.
-*   **How would you rate your job satisfaction?** (`question2_5`, select_multiple, required): Please select the level of satisfaction you attribute to your job.
-*   **How would you rate your team satisfaction?** (`question2_6`, select_multiple, required): Please select the level of satisfaction you attribute to your team.
-*   **How often do you take on new challenges?** (`question3_1`, select_multiple, required): Please select the frequency at which you take on new challenges.
-*   **What motivates you to take on new challenges?** (`question3_2`, select_multiple, required): Please select all the motivators that motivate you to take on new challenges.
-*   **What do you think is the primary motivator for taking on new challenges?** (`question3_4`, select_multiple, required): Please select all the motivators that motivate you to take on new challenges.
-*   **Question3 4** (`question3_4`, text, optional): This is a text field for question 3 4. Please provide any additional comments or suggestions you have for the question.
-*   **What motivates you to take on new challenges?** (`question3_2`, select_multiple, required): Please select all the motivators that motivate you to take on new challenges.
+### Your Department
+The area you work in today, used to read results by function without exposing individuals.
+
+### Your Role
+Your title or role family in plain terms.
+
+### Training Completed in the Past Year
+What you actually finished here in the last twelve months. "None" is an acceptable and important answer.
+
+### Time With the Company
+Your total tenure band, required because development needs differ sharply between new hires and long-tenured staff.
+
+### One Skill You Would Use Tomorrow
+If funding appeared next week, the single skill you would train first and why. These answers directly seed next year's catalog.
+
+### Certifications You Hold
+Current role-relevant certifications. This helps HR spot internal experts who could teach others.
+
+### Your Goal Here in Two Years
+Where you want to be internally in roughly two years — a target role, capability, or responsibility level.
+
+### Skill Areas You Are Strongest In
+Areas where colleagues would realistically ask for your help today.
+
+### Skills You Want to Develop
+Everything you actively want to improve, independent of current strength.
+
+### Skills Most Valuable for Career Growth Here
+Which capabilities genuinely advance careers at this company, based on what you have observed — this often differs from the official competency list, which is exactly why we ask.
+
+### Programs You Would Actually Join
+Offerings you would commit real time to: mentorship, rotations, conferences, certification funding, stretch projects, lunch-and-learns, leadership training.
+
+### Rating of Current Learning Offerings
+Your overall quality rating of existing offerings, including "have not used them" if that is the truth.
+
+### Barriers to Your Development
+What actually blocks your growth — time, budget, relevance, unclear paths, manager support — or nothing.
+
+### Satisfaction With Growth Opportunities
+Your overall satisfaction with growth here, on a five-point scale. Choose one option.
+
+### How Often You Use Learning Benefits
+How frequently you take part in any development activity. Choose one option.
+
+### What Would Improve Development Here
+Changes that would meaningfully help: protected learning time, bigger budgets, better catalogs, manager-set goals, clearer promotion criteria, mentor access.
+
+### Formats You Learn Best From
+Where you genuinely retain what you learn — courses, workshops, conferences, reading, stretch work, peer coaching.
+
+### Additional Comments on Development
+Open text for anything the structured questions missed.
+
+### Overall Job Satisfaction
+General satisfaction in your job today, five-point scale, choose one. This contextualizes development answers.
+
+### Team Satisfaction
+Satisfaction with your immediate team, five-point scale, choose one.
+
+### How Often You Take On New Challenges
+How often you take work outside your comfort zone, choose one.
+
+### What Motivates You to Take On Challenges
+Every motivation that genuinely drives you — autonomy, mastery, purpose, recognition, advancement, compensation.
+
+### Your Strongest Single Motivator
+The one motivation that outweighs the rest. Choose exactly one option.
+
+### Anything Else HR Should Know
+Final open space for context, suggestions, or frustrations behind your answers.
+
+## Before publishing
+- State clearly in the invitation whether responses are anonymous. They are not fully anonymous by design (department and tenure are collected), so do not claim otherwise — say instead that results are reported only in groups of ten or more.
+- Say explicitly that answers are not tied to performance reviews or compensation decisions. Employees who suspect otherwise sand down their honest ratings.
+- Commit to sharing results back. Publishing "you said / we did" within six weeks materially protects participation in future years.
+- Review the skill and program lists against the current catalog before each cycle; stale options produce junk data.
+- This survey informs program investment only. Completing it does not create an entitlement to training, funding, or promotion, and it should never be presented as one.

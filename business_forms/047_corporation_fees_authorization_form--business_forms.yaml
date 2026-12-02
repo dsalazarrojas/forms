@@ -1,65 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: corporation_fees_authorization_form
+    title: Corporation Fees Authorization
     pages:
     - id: 1
+      name: requester_name
+      label: Requester Name
+      hint: Full name of the person authorizing fees on behalf of the corporation.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: requester_email
+      label: Requester Email
+      hint: Email where confirmation and follow-up will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: vendor_info
+      label: Vendor or Service Provider
+      hint: Name of the vendor charging the fee, for example virtual office provider.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: fee_description
+      label: Fee Description
+      hint: What the fee covers, for example monthly virtual office or registered agent service.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: fee_amount
+      label: Fee Amount (USD)
+      hint: Dollar amount to be authorized, for example 299.00.
+      type: number
+      options: []
+      required: true
+    - id: 6
       name: virtual_office_purchases
-      label: virtual_office_purchases
-      hint: null
-      type: select_multiple
+      label: Includes Virtual Office Services?
+      hint: Is this authorization for a virtual office purchase?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 2
+      required: true
+    - id: 7
       name: credit_build_out
-      label: credit_build_out
-      hint: null
+      label: Related to Credit Building?
+      hint: Is this fee part of a credit-building program?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 3
-      name: fee_amount
-      label: fee_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: vendor_info
-      label: vendor_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 8
-      name: submit
-      label: submit
-      hint: null
+      name: phone
+      label: Contact Phone
+      hint: A number where finance can reach you about this authorization.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: notes
+      label: Additional Notes
+      hint: Any conditions, budget code, or billing instructions.
       type: text
       options: []
       required: false

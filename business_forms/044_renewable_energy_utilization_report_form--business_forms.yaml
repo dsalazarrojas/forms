@@ -4,82 +4,98 @@ inputSchema:
     title: Renewable Energy Utilization Report Form
     pages:
     - id: 1
-      name: page_1
-      label: company_info
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter your company's legal or operating name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: page_2
-      label: renewable_energy_info
-      hint: null
+      name: company_location
+      label: Company Location
+      hint: Enter the city, state, or region where your main operations are based.
       type: text
       options: []
       required: false
     - id: 3
-      name: page_2
-      label: sustainability_initiatives
-      hint: null
-      type: select_multiple
-      options:
-      - Greenhouse gas emissions reduction
-      - Renewable energy sources
-      - Sustainable practices
-      required: false
-    - id: 4
-      name: page_3
-      label: company_goals
-      hint: null
+      name: reporting_period
+      label: Reporting Period
+      hint: Select the month or quarter this report covers.
       type: text
       options: []
       required: false
+    - id: 4
+      name: renewable_sources_used
+      label: Renewable Energy Sources Used
+      hint: Select the renewable energy sources your company currently uses.
+      type: select_multiple
+      options:
+      - Solar
+      - Wind
+      - Hydro
+      - Geothermal
+      - Biomass
+      required: true
     - id: 5
-      name: page_3
-      label: contact_info
-      hint: null
-      type: text
+      name: energy_share_renewable
+      label: Share of Energy From Renewables
+      hint: Enter the approximate percentage of your total energy that comes from renewable sources.
+      type: number
       options: []
       required: false
     - id: 6
-      name: page_4
-      label: contact_info_2
-      hint: null
-      type: text
+      name: solar_capacity
+      label: Solar Capacity (kW)
+      hint: If you use solar, enter your total installed capacity in kilowatts.
+      type: number
       options: []
       required: false
     - id: 7
-      name: page_4
-      label: contact_info
-      hint: null
-      type: email
+      name: wind_capacity
+      label: Wind Capacity (kW)
+      hint: If you use wind, enter your total installed capacity in kilowatts.
+      type: number
       options: []
       required: false
     - id: 8
-      name: page_5
-      label: date_submitted
-      hint: null
-      type: date
+      name: renewable_energy_initiatives
+      label: Sustainability Initiatives
+      hint: Describe the sustainability initiatives your company is pursuing, such as emissions reduction or energy efficiency projects.
+      type: text
       options: []
       required: false
     - id: 9
-      name: page_5
-      label: submit_date
-      hint: null
-      type: time
+      name: sustainability_goals
+      label: Energy or Emissions Goals
+      hint: Describe your company's goals related to renewable energy use or emissions reduction.
+      type: text
       options: []
       required: false
     - id: 10
-      name: page_6
-      label: submission_note
-      hint: null
-      type: note
+      name: contact_person
+      label: Contact Person
+      hint: Enter the name of the person responsible for this report.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address where the reporting team can reach you.
+      type: email
+      options: []
+      required: true
+    - id: 12
+      name: report_date
+      label: Report Submission Date
+      hint: Select the date this report is being submitted.
+      type: date
       options: []
       required: false
-    - id: 11
-      name: page_6
-      label: submission_note_2
-      hint: null
-      type: note
+    - id: 13
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other information about your company's renewable energy use.
+      type: text
       options: []
       required: false

@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: visitor_information_form
+    title: Visitor Check-In Registration Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name, as shown on your ID.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name, as shown on your ID.
       type: text
       options: []
       required: true
     - id: 3
       name: reason_for_visiting
-      label: Reason For Visiting
-      hint: null
+      label: Reason for Visiting
+      hint: Who you are here to see and why (for example, a scheduled meeting with Jane Smith in Finance).
       type: text
       options: []
       required: true
     - id: 4
       name: time_in
-      label: Time-in
-      hint: null
+      label: Time In
+      hint: The time you arrive at the front desk. Fill this in when you check in.
       type: time
       options: []
       required: true
     - id: 5
       name: time_out
-      label: Time-out
-      hint: null
+      label: Time Out
+      hint: Leave blank until you leave. Reception will record your departure time.
       type: time
       options: []
-      required: true
+      required: false
     - id: 6
       name: email
       label: Email
-      hint: null
+      hint: Your email address so the host can reach you with updates or a follow-up.
       type: email
       options: []
-      required: true
+      required: false
     - id: 7
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A phone number where reception can reach you during your visit.
       type: text
       options: []
       required: true
     - id: 8
       name: notes
       label: Notes
-      hint: null
+      hint: Anything else reception should know, such as a vehicle plate number or a door access request.
       type: note
       options: []
       required: false

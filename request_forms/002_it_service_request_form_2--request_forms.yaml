@@ -1,83 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: it_service_request_form_2
+    title: IT Service Request Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name so we can identify you in our system.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name so we can identify you in our system.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: E-mail
-      hint: 'null'
+      label: Email Address
+      hint: Enter a valid email so we can send you updates about your request.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
+      name: phone
+      label: Phone Number
+      hint: Enter your phone number if you would prefer to be contacted by phone, including the area code.
+      type: phone
+      options: []
+      required: false
+    - id: 5
       name: category
-      label: Category
-      hint: null
+      label: Issue Category
+      hint: Select the category that best describes your issue - Hardware, Software, or Network.
       type: select_one
       options:
       - Hardware
       - Software
       - Network
-      required: false
-    - id: 5
-      name: problem_description
-      label: Problem Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: repair_category
-      label: Repair Category
-      hint: null
+      label: Device Type
+      hint: If your issue involves a specific device, select whether it is a Desktop, Laptop, or Server.
       type: select_one
       options:
       - Desktop
       - Laptop
       - Server
       required: false
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
+    - id: 7
+      name: problem_description
+      label: Problem Description
+      hint: Describe the problem in detail, including any error messages you saw and what you were doing when it happened.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chat jimmy
+      required: true
+    - id: 8
+      name: comments
+      label: Additional Comments
+      hint: Add any other context or information that might help us resolve the issue faster.
+      type: text
+      options: []
       required: false

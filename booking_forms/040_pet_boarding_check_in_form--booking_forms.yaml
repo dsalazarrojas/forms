@@ -1,107 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: pet_boarding_check_in_form
+    title: Pet Boarding Check-In Form
     pages:
     - id: 1
-      name: pet_boarding_check_in_form
-      label: pet_boarding_check_in_form
-      hint: null
+      name: owner_name
+      label: Owner Full Name
+      hint: Person responsible for the pet during this stay
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date
-      label: date
-      hint: null
+      name: phone
+      label: Owner Phone
+      hint: Best number to reach you during the stay
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email
+      label: Owner Email
+      hint: For booking confirmation and updates
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: check_in_date
+      label: Check-In Date
+      hint: When you will drop off your pet
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: check_out_date
+      label: Check-Out Date
+      hint: When you plan to pick up your pet
       type: date
       options: []
       required: false
-    - id: 3
+    - id: 6
+      name: pet_name
+      label: Pet Name
+      hint: As you call them at home
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: pet_type
-      label: pet_type
-      hint: null
+      label: Pet Type
+      hint: Select the type of pet
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: pet_name
-      label: pet_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: pet_age
-      label: pet_age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
+      - Dog
+      - Cat
+      - Bird
+      - Small Animal
+      - Other
+      required: true
     - id: 8
-      name: pet_weight
-      label: pet_weight
-      hint: null
-      type: number
+      name: pet_breed
+      label: Breed
+      hint: E.g. Labrador, Domestic Shorthair
+      type: text
       options: []
       required: false
     - id: 9
-      name: pet_breed
-      label: pet_breed
-      hint: null
-      type: text
+      name: pet_age
+      label: Pet Age
+      hint: Years, or months for young pets
+      type: number
       options: []
       required: false
     - id: 10
-      name: pet_color
-      label: pet_color
-      hint: null
+      name: pet_weight
+      label: Pet Weight
+      hint: Approximate weight in kg or lbs and unit
       type: text
       options: []
       required: false
     - id: 11
-      name: pet_diet
-      label: pet_diet
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: pet_medication
-      label: pet_medication
-      hint: null
+      name: pet_color
+      label: Color and Markings
+      hint: To help staff identify your pet
       type: text
       options: []
       required: false
+    - id: 12
+      name: pet_diet
+      label: Feeding Instructions
+      hint: Food type, amounts, and schedule
+      type: text
+      options: []
+      required: true
     - id: 13
-      name: pet_allergies
-      label: pet_allergies
-      hint: null
+      name: pet_medication
+      label: Medications
+      hint: Names, doses, and timing; leave blank if none
       type: text
       options: []
       required: false
     - id: 14
-      name: pet_special_instructions
-      label: pet_special_instructions
-      hint: null
+      name: pet_allergies
+      label: Allergies and Sensitivities
+      hint: Foods, medications, or environmental triggers
       type: text
+      options: []
+      required: false
+    - id: 15
+      name: pet_special_instructions
+      label: Special Care Instructions
+      hint: Behavior notes, exercise needs, or anything staff should know
+      type: note
       options: []
       required: false

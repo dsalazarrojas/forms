@@ -1,27 +1,23 @@
-# we_quality_u_can_trust_asking_for_donation - Help Guide
+# Healthcare Supply Donation Request
 
 ## Purpose
 
-The purpose of this form is to allow users to submit a donation request or proposal to us. The form is used to collect information about the request, including the title, category, description, and form IDs. This information is used to review and process the request in a secure and efficient manner.
+This form lets community members donate money or supplies to support local healthcare workers, including face masks, food, and face shields. It collects the donor's contact details, what they wish to give, and how they prefer to hand it over, so the coordination team can arrange collection and thank each donor. It is meant to be completed by anyone who wants to contribute, whether they are donating funds or physical items.
 
-## How To Complete This Form
+## How to complete the form
 
-To complete this form, follow these steps:
+- **Full Name** and **Email Address** let the coordination team confirm your donation and send a thank-you or receipt.
+- **Donation Type** tells us whether you are giving money, supplies, or both, which decides how your submission is handled.
+- If you are donating supplies, describe them in **Supplies You Can Donate** (for example, "50 face masks, 20 boxes of granola bars") so we can match them to the hospital's current needs.
+- **Donation Amount** is only needed for cash donations. Leave it blank if you are only giving supplies.
+- **Collection Method** tells us whether you will drop items off, need a pickup scheduled, or will ship them.
 
-1.  Enter the title of your donation request in the **we_quality_u_can_trust_asking_for_donation** field. This field is used to provide a brief title for your request.
-2.  Select the category of your donation request from the **e_commerce_forms** dropdown list. This field is used to indicate the type of request you are submitting.
-3.  Enter a brief description of your donation request in the **hello_we_are_accepting_we_quality_u_can_trust_asking_for_donation** field. This field is used to provide additional information about your request.
-4.  If you are providing form IDs, enter them in the **form_ids** field. This field is used to provide the IDs of the forms associated with your request.
-5.  Enter any additional information about your donation request in the **we_quality_u_can_trust_asking_for_donation** field. This field is used to provide further details about your request.
-6.  Enter any additional information about your donation request in the **e_commerce_forms** field. This field is used to provide additional details about your request.
-7.  Enter a brief description of your donation request in the **we_are_accepting_we_quality_u_can_trust_asking_for_donation** field. This field is used to provide a summary of your request.
+## Before publishing
 
-## Field-by-Field Explanation
+- Share this form with the hospital or clinic partner you are collecting for before launch, and confirm the current list of needed items so donors know what is most useful.
+- For physical supplies, inspect donations at collection for expiry dates, opened packaging, or damaged goods. Clearly state that donated items are not guaranteed to be medical-grade unless your partner has verified them, and do not imply that unverified masks or shields are certified medical equipment.
+- Set a cutoff or capacity notice if you can only accept a limited number of donations, and assign someone to reply to every submission within one to two business days.
 
-*   **we_quality_u_can_trust_asking_for_donation** (`form_title`, text, required/optional: false): Enter the title of your donation request.
-*   **e_commerce_forms** (`form_category`, select_multiple, required/optional: false): Select the category of your donation request from the dropdown list.
-*   **hello_we_are_accepting_we_quality_u_can_trust_asking_for_donation** (`form_description`, text, required/optional: false): Enter a brief description of your donation request.
-*   **form_ids** (`form_form_ids`, number, required/optional: false): If you are providing form IDs, enter them in this field.
-*   **we_quality_u_can_trust_asking_for_donation** (`form_title`, text, required/optional: false): Enter any additional information about your donation request.
-*   **e_commerce_forms** (`form_category`, text, required/optional: false): Enter any additional information about your donation request.
-*   **we_are_accepting_we_quality_u_can_trust_asking_for_donation** (`form_description`, text, required/optional: false): Enter a brief description of your donation request.
+## Data handling
+
+- This form collects donor contact details, which are personal data. Limit access to the coordination team, use them only to arrange and confirm donations, and follow your organization's privacy and retention rules when deleting or exporting records.

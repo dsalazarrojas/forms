@@ -16,62 +16,62 @@ inputSchema:
     pages:
     - id: 1
       name: name
-      label: name
-      hint: null
+      label: Your Name
+      hint: Your name so the agent knows who left the review (optional).
       type: text
       options: []
       required: false
     - id: 2
       name: contact_information
       label: Contact Information
-      hint: null
+      hint: Add your name and a way to reach you here, if you are comfortable sharing them.
       type: note
       options: []
       required: false
     - id: 3
       name: agent_name
       label: Agent Name
-      hint: null
+      hint: The name of the real estate agent you are reviewing. Required.
       type: text
       options: []
       required: true
     - id: 4
       name: agent_rating
       label: Agent Rating
-      hint: null
+      hint: Rate your overall experience from 1 (poor) to 5 (excellent). Required.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very Good
+      - 5 - Excellent
       required: true
     - id: 5
       name: communication
       label: Communication
-      hint: null
+      hint: How well did the agent explain things and keep you updated?
       type: text
       options: []
       required: false
     - id: 6
       name: knowledge
       label: Knowledge
-      hint: null
+      hint: How knowledgeable was the agent about the local market and the process?
       type: text
       options: []
       required: false
     - id: 7
       name: responsiveness
       label: Responsiveness
-      hint: null
+      hint: How quickly did the agent respond to your calls and messages?
       type: text
       options: []
       required: false
     - id: 8
       name: professionalism
       label: Professionalism
-      hint: null
+      hint: Select anything that applied during your experience (optional).
       type: select_multiple
       options:
       - On time
@@ -81,17 +81,17 @@ inputSchema:
       required: false
     - id: 9
       name: recommendations
-      label: Recommendations
-      hint: null
-      type: select_multiple
+      label: Would You Recommend?
+      hint: Would you recommend this agent to others? Required.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
       name: comments
       label: Comments
-      hint: null
+      hint: Share more about your experience, good or bad, to help other buyers and sellers.
       type: text
       options: []
       required: false

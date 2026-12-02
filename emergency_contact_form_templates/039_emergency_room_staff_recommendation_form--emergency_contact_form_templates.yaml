@@ -1,103 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_room_staff_recommendation_form
+    title: Emergency Room Staff Recommendation
     pages:
     - id: 1
       name: staff_name
-      label: First Name
-      hint: null
+      label: Staff member's full name
+      hint: Enter the first and last name of the ER staff member being evaluated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: staff_title
-      label: Staff Title
-      hint: null
+      label: Staff member's role or title
+      hint: Their job in the ER, for example registered nurse, ER technician, or attending physician.
       type: text
       options: []
       required: false
     - id: 3
       name: feedback_date
-      label: Date
-      hint: null
+      label: Date of the emergency event
+      hint: Use the calendar day the incident occurred, not the day you fill in this form.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: staff_performance
-      label: Overall Performance Rating
-      hint: On a scale of 0-4
+      label: Overall performance rating
+      hint: Rate from 0 to 4, where 0 is unacceptable and 4 is exceptional.
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
       name: communication
-      label: Communication Skills
-      hint: null
+      label: Communication skills rating
+      hint: Score 0-4 on clarity of instructions, handoffs, and updates under pressure.
       type: number
       options: []
       required: false
     - id: 6
       name: empathy
-      label: Empathy
-      hint: null
+      label: Empathy rating
+      hint: Score 0-4 on how considerately they treated patients and families during the event.
       type: number
       options: []
       required: false
     - id: 7
       name: teamwork
-      label: Teamwork
-      hint: null
+      label: Teamwork rating
+      hint: Score 0-4 on cooperation with colleagues and helping beyond assigned tasks.
       type: number
       options: []
       required: false
     - id: 8
       name: professionalism
-      label: Professionalism
-      hint: null
+      label: Professionalism rating
+      hint: Score 0-4 on composure, protocol adherence, and professional conduct.
       type: number
       options: []
       required: false
     - id: 9
       name: time_management
-      label: Time Management
-      hint: null
+      label: Time management rating
+      hint: Score 0-4 on prioritization and speed on critical tasks.
       type: number
       options: []
       required: false
     - id: 10
       name: adaptability
-      label: Adaptability
-      hint: null
+      label: Adaptability rating
+      hint: Score 0-4 on their response to changing patient conditions or staffing surprises.
       type: number
       options: []
       required: false
     - id: 11
       name: leadership
-      label: Leadership
-      hint: null
+      label: Leadership rating
+      hint: Score 0-4 on direction and decision-making during codes, surges, or confusion.
       type: number
       options: []
       required: false
     - id: 12
       name: emergency_situation
-      label: Emergency Situation
-      hint: Describe the emergency situation
+      label: What happened during the emergency
+      hint: Briefly describe the event these ratings refer to, such as a code blue or a multi-casualty arrival.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
       name: staff_recommendation
-      label: Staff Recommendation
-      hint: null
+      label: Recognition or follow-up recommendation
+      hint: State what you recommend, for example formal recognition, coaching, or further training.
       type: text
       options: []
       required: false
     - id: 14
       name: feedback_given
-      label: Feedback Given
-      hint: Was feedback given to staff member?
+      label: Feedback given to staff member?
+      hint: Enter Yes or No. If Yes, add a one-line summary and the date of the conversation.
       type: text
       options: []
       required: false

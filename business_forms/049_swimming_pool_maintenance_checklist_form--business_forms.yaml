@@ -1,92 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: swimming_pool_maintenance_checklist_form
+    title: Swimming Pool Daily Maintenance Checklist
     pages:
     - id: 1
-      name: maintenance_tasks
-      label: Maintenance Tasks
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: equipment_issues
-      label: Equipment Issues
-      hint: null
-      type: select_one
-      options:
-      - Alarms
-      - Leaks
-      - Clogged Filters
-      - Pump Issues
-      required: false
-    - id: 3
-      name: safety_guidelines
-      label: Safety Guidelines
-      hint: null
-      type: select_multiple
-      options:
-      - Electrical
-      - Chemical
-      - Structural
-      - Other
-      required: false
-    - id: 4
-      name: maintenance_frequency
-      label: Maintenance Frequency
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: last_maintenance
-      label: Last Maintenance
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: notes
-      label: Notes
-      hint: null
+      name: introduction
+      label: How to Use This Checklist
+      hint: Complete this checklist at each scheduled service visit before leaving the site.
       type: note
       options: []
       required: false
-    - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
+    - id: 2
+      name: facility_name
+      label: Facility or Property Name
+      hint: Enter the property, hotel, or homeowner name as listed on the work order.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date this maintenance was performed.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: inspected_by
+      label: Inspected By
+      hint: Enter the full name of the technician completing the checklist.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: tasks_completed
+      label: Tasks Completed Today
+      hint: Check every task you performed during this visit.
+      type: select_multiple
       options:
-      - chatjimmy
-      - Other
+      - Skimmed Surface and Removed Debris
+      - Vacuumed Pool Floor
+      - Brushed Walls and Tile Line
+      - Cleaned Skimmer and Pump Baskets
+      - Backwashed or Rinsed Filter
+      - Tested and Balanced Water Chemistry
+      - Checked Water Level and Refilled if Needed
+      - Inspected Ladders and Safety Equipment
       required: false
-    - id: 8
-      name: output_file
-      label: Output File
-      hint: null
+    - id: 6
+      name: chemical_readings
+      label: Water Chemistry Readings
+      hint: Enter pH, free chlorine, and temperature. Example pH 7.4 and Cl 2.0 ppm.
       type: text
       options: []
       required: false
+    - id: 7
+      name: equipment_issues
+      label: Equipment Issues Found
+      hint: Select the most significant issue, or None if everything is normal.
+      type: select_one
+      options:
+      - None — All Equipment Normal
+      - Pump is Noisy or Not Priming
+      - Filter Pressure High or Clogged
+      - Heater Not Heating
+      - Leak Detected
+      - Alarm or Electrical Fault
+      - Other (Describe in Notes)
+      required: false
+    - id: 8
+      name: safety_checks
+      label: Safety Checks Verified
+      hint: Confirm each safety item you inspected.
+      type: select_multiple
+      options:
+      - Fence and Gate Latches Secure
+      - Drain Covers Intact and Compliant
+      - Chemical Storage Locked and Labeled
+      - Electrical GFCI Protection Tested
+      - Rescue Equipment Present and Accessible
+      - Signage Visible (Depth, No Diving)
+      required: false
     - id: 9
-      name: category
-      label: Category
-      hint: null
-      type: text
+      name: next_service_date
+      label: Next Service Due Date
+      hint: When should the next routine visit occur?
+      type: date
       options: []
       required: false
     - id: 10
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: form_id
-      label: Form ID
-      hint: null
+      name: additional_notes
+      label: Additional Notes or Parts Needed
+      hint: List chemicals added, parts ordered, or issues needing follow-up.
       type: text
       options: []
       required: false

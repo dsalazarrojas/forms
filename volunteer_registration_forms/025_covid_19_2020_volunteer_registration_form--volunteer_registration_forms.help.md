@@ -51,3 +51,11 @@ To complete this form, follow these steps:
 * Be honest and accurate when providing information.
 * Review your answers carefully before submitting the form.
 * If you have any questions or concerns, contact the organization administering this form.
+
+## Before publishing
+
+* **Don't imply clinical authority.** Registration on this form does not verify medical licenses, credentials, or a volunteer's fitness for a clinical role. Confirm credentials separately with the issuing bodies and have every assignment reviewed by the organization — the form only records what the volunteer claims.
+* **Protect sensitive health information.** The form asks about personal risk factors, household members, and medical credentials. Store it securely, restrict access to staff who make placement decisions, and follow the privacy and confidentiality rules that apply, including HIPAA if patient information is involved.
+* **Respect high-risk answers.** A volunteer who is high risk, or who lives with high-risk people, should not be pushed into in-person roles. Use their answers to route them toward remote options rather than overriding them.
+* **Run background checks before placement.** The background check field authorizes a check; it does not complete one. Process the check before the volunteer is assigned, especially for roles that involve patient contact.
+* **Keep the form current.** COVID-19 protocols, training requirements, and PPE expectations change over time. Review and update the roles, training, and PPE options on this form as guidance evolves — this version is dated 2020, so confirm it still matches your current program before publishing.

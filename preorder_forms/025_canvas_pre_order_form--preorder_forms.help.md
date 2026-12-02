@@ -1,42 +1,56 @@
 # Canvas Pre Order Form - Help Guide
+
 ## Purpose
-This form is designed to help you, our customer, place a pre-order for a custom canvas print. Please fill out the form with the required information to ensure a smooth and efficient pre-order process.
+The Canvas Pre Order Form lets a customer reserve a custom canvas print before it goes into production. It is filled out by anyone ordering a canvas of their own photo, artwork, or design, and it collects delivery details, canvas size and material, image source, design preferences, and a desired delivery date. Because this is a pre-order, the shop confirms the details and final price before production begins.
 
 ## How To Complete This Form
-- To complete this form, please select the "Pre-order your custom canvas print today" option to get started.
-- Fill out the required fields, marked with an asterisk (\*), with your accurate and complete information.
-- If you have any additional requests or special notes, you can include them in the "Additional Notes" field.
-- Finally, review and confirm your agreement to the pre-order terms.
+To complete this form, follow these steps:
+
+1. Enter your contact and shipping information so we can reach you and deliver the canvas.
+2. Choose your canvas size, type, wrap style, and frame color. If you pick a custom size, give the width and height in inches.
+3. Tell us where your image comes from (a personal photo, an upload, a design service, and so on) and describe it briefly.
+4. Set your design preferences: color tone, finish type, and whether you want text or personalization on the print.
+5. Pick your desired delivery date and preferred shipping method.
+6. Add any special requests, and confirm that you agree to the pre-order terms.
 
 ## Field-by-Field Explanation
 
-* **-- Canvas Pre-Order Form --**: This is the title of the form and a reminder of what you are pre-ordering.
-* **Pre-order your custom canvas print today. Fill out this form with your details and specifications.**: This is a brief introduction to the form and a prompt to fill out the form.
-* **First Name**: Your first name is required for contact purposes.
-* **Last Name**: Your last name is required for contact purposes.
-* **Email Address**: Enter your valid email address for communication and updates.
-* **Phone Number**: Enter your phone number for contact purposes.
-* **Shipping Address**: Enter your full address for delivery purposes.
-* **City**: Enter the city where you would like the canvas to be delivered.
-* **State/Province**: Enter the state or province where you would like the canvas to be delivered.
-* **ZIP or Postal Code**: Enter the ZIP or postal code for delivery purposes.
-* **Country**: Enter the country where you would like the canvas to be delivered.
-* **-- Canvas Details --**: This is a reminder that the next section is about canvas details.
-* **Canvas Size**: Select the size of the canvas you would like to order.
-* **Custom Size (if selected)**: If you selected a custom canvas size, enter the dimensions in inches.
-* **Canvas Type**: Select the type of canvas you would like to order.
-* **Wrap Style**: Select the style of the canvas wrap.
-* **Frame or Wrap Color**: Select the color of the frame or wrap (if applicable).
-* **-- Image Details --**: This is a reminder that the next section is about image details.
-* **Image Source**: Select where the image or design will come from.
-* **Describe Your Image or Design**: Provide a brief description of the image or design.
-* **Color Tone Preference**: Select the color tone you prefer for the image or design.
-* **Finish Type**: Select the finish type for the canvas.
-* **Add Text or Personalization?**: Select if you would like to add text or personalization to the canvas.
-* **Text Details (if yes above)**: Enter the text or personalization details (if applicable).
-* **-- Delivery Information --**: This is a reminder that the next section is about delivery information.
-* **Desired Delivery Date**: Enter the date when you would like to receive the canvas.
-* **Preferred Shipping Method**: Select how you would like to receive the canvas.
-* **Estimated Order Total**: This field will be calculated and displayed after you select your options.
-* **Special Requests or Notes**: Enter any additional requests or notes you have.
-* **I understand and agree to the pre-order terms**: Select to confirm your agreement to the pre-order terms.
+* **Canvas Pre-Order Form**: The start of the form, where you choose to place a custom canvas pre-order.
+* **Pre-order your custom canvas print today**: A short introduction to the form. Fill in your details and specifications to get started.
+* **Customer Information**: This section tells us who you are and where to send the canvas.
+* **First Name**: Enter your first name.
+* **Last Name**: Enter your last name.
+* **Email Address**: Enter the email where we should send order updates and your confirmation.
+* **Phone Number**: Enter a phone number where we can reach you about your order.
+* **Shipping Address**: Enter the full street address where the canvas should be delivered.
+* **City**: Enter the delivery city.
+* **State/Province**: Enter the delivery state or province.
+* **ZIP or Postal Code**: Enter the delivery ZIP or postal code.
+* **Country**: Enter the country of delivery.
+* **Canvas Details**: This section lets you choose the physical print you want.
+* **Canvas Size**: Select the size of the canvas from the standard options, or choose "Custom size."
+* **Custom Size (if selected)**: If you chose a custom size, enter the dimensions as width by height in inches.
+* **Canvas Type**: Select the canvas material, from standard cotton to fine art canvas.
+* **Wrap Style**: Select how the canvas is finished at the edges, such as gallery wrapped or rolled.
+* **Frame or Wrap Color**: Select the frame or wrap color if it applies to your print. Choose "Not applicable" if not.
+* **Image Details**: This section describes the image you want printed.
+* **Image Source**: Select where the image comes from. Choose "Design service (quote needed)" if you want help creating the design.
+* **Describe Your Image or Design**: Briefly describe the image or design so we can prepare your print. This is optional.
+* **Design Preferences**: This section lets you customize how the image looks on canvas.
+* **Color Tone Preference**: Select color, black and white, sepia, or a custom tone.
+* **Finish Type**: Select the finish you want, such as matte, gloss, or satin.
+* **Add Text or Personalization?**: Tell us whether you want text added to the print.
+* **Text Details (if yes above)**: If you answered yes, enter the exact text you want, including spelling and wording.
+* **Delivery Information**: This section covers when and how you receive the canvas.
+* **Desired Delivery Date**: Enter the date by which you need the canvas.
+* **Preferred Shipping Method**: Select standard, expedited, express shipping, or local pickup.
+* **Estimated Order Total**: Optional. If you already have a quote, enter the total here so we can match it.
+* **Special Requests or Notes**: Add any other instructions for your order. This is optional.
+* **I understand and agree to the pre-order terms**: Confirm that you agree to the pre-order terms before submitting.
+
+## Before Publishing
+
+Because this is a pre-order, set expectations clearly: state that production and shipping times are estimates and that a desired delivery date is a request, not a guarantee, unless your shop guarantees a deadline. Do not collect or display prices as final if the total depends on size, material, or shipping quotes — the form only collects the customer's expected total. Before you publish it, decide what happens when a customer selects "Design service (quote needed)" so those requests reach the right person, and tell customers what file formats and resolution you need for a good print. Proofreading matters: any text personalization is printed exactly as entered, so your confirmation message should remind customers to double-check spelling. If you ask customers to upload images, make sure your submission system handles file size and quality limits. This form does not collect payment, so if you charge a deposit or payment for pre-orders, handle that separately and explain it in your terms.
+
+## Privacy
+The information you submit is used only to process your pre-order and will not be shared with third parties for marketing.

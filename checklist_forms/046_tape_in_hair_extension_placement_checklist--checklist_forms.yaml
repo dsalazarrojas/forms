@@ -1,84 +1,144 @@
 inputSchema:
   type: object
   properties:
-    title: tape_in_hair_extension_placement_checklist
+    title: Tape-In Hair Extension Placement Checklist
     pages:
     - id: 1
-      name: client_info
-      label: Client Info
-      hint: null
-      type: text
+      name: client_hair_note
+      label: Client and hair details
+      hint: Capture who the service is for and the natural hair facts that drive placement decisions.
+      type: note
       options: []
       required: false
     - id: 2
-      name: hair_type
-      label: hair_type
-      hint: null
-      type: select_one
-      options:
-      - Micro Loop
-      - Tape in
-      - Hair Bond
-      required: false
-    - id: 3
-      name: hair_length
-      label: hair_length
-      hint: null
-      type: select_multiple
-      options:
-      - Short
-      - Medium
-      - Long
-      required: false
-    - id: 4
-      name: hair_thickness
-      label: hair_thickness
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: tape_in_type
-      label: tape_in_type
-      hint: null
-      type: select_one
-      options:
-      - Hand-tied
-      - Root
-      - Micro
-      - Stick-Tie
-      required: false
-    - id: 6
-      name: sectioned
-      label: sectioned
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 7
-      name: hair_section
-      label: hair_section
-      hint: null
-      type: select_multiple
-      options:
-      - Back
-      - Sides
-      - Top
-      - Front
-      required: false
-    - id: 8
-      name: hair_length_section
-      label: hair_length_section
-      hint: null
+      name: client_name
+      label: Client name
+      hint: Client receiving the extensions today.
       type: text
+      options: []
+      required: true
+    - id: 3
+      name: appointment_date
+      label: Appointment date
+      hint: Date the placement was performed.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: natural_hair_texture
+      label: Natural hair texture
+      hint: The client's own hair pattern, which affects how wefts are distributed for a seamless blend.
+      type: select_one
+      options:
+      - Straight
+      - Wavy
+      - Curly
+      - Coily
+      required: true
+    - id: 5
+      name: natural_hair_length
+      label: Natural hair length
+      hint: Length before extensions are applied.
+      type: select_one
+      options:
+      - Short (above shoulder)
+      - Medium (shoulder to armpit)
+      - Long (past armpit)
+      required: true
+    - id: 6
+      name: hair_density
+      label: Hair density
+      hint: How much natural hair the tape panels must support; fine hair usually calls for smaller panels placed higher.
+      type: select_one
+      options:
+      - Fine
+      - Medium
+      - Thick
+      required: true
+    - id: 7
+      name: color_match_confirmed
+      label: Color match confirmed?
+      hint: Check the extension shade against the client's ends in natural light before applying.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: placement_plan_note
+      label: Placement plan
+      hint: Record what you are using and where it goes while you work.
+      type: note
       options: []
       required: false
     - id: 9
-      name: comments
-      label: comments
-      hint: null
+      name: extension_brand
+      label: Extension brand or line
+      hint: Product used, so reorders and future services match exactly.
       type: text
+      options: []
+      required: false
+    - id: 10
+      name: weft_count
+      label: Number of wefts placed
+      hint: Total tape-in pieces applied during this appointment.
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: placement_areas
+      label: Placement areas
+      hint: Select every zone that received wefts.
+      type: select_multiple
+      options:
+      - Back rows
+      - Sides
+      - Crown framing
+      - Full head
+      required: true
+    - id: 12
+      name: row_plan_notes
+      label: Row plan notes
+      hint: Row-by-row detail such as counts per row or spacing adjustments for this client's head shape.
+      type: textarea
+      options: []
+      required: false
+    - id: 13
+      name: scalp_check_done
+      label: Scalp checked before placement?
+      hint: Inspect for irritation, sores, or heavy product buildup and confirm the scalp suits adhesive panels.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 14
+      name: aftercare_explained
+      label: Aftercare explained?
+      hint: Confirm you covered the wash-wait period, recommended products, and brushing habits.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 15
+      name: next_maintenance_date
+      label: Suggested move-up date
+      hint: Usually six to eight weeks out, adjusted to the client's growth rate.
+      type: date
+      options: []
+      required: false
+    - id: 16
+      name: stylist_name
+      label: Stylist name
+      hint: Stylist who performed the placement.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: additional_notes
+      label: Notes
+      hint: Anything else worth remembering at the next visit, such as trimming done or sensitivities observed.
+      type: textarea
       options: []
       required: false

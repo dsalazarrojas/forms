@@ -1,65 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: directional_signage_order_form
+    title: Directional Signage Order Form
     pages:
     - id: 1
       name: business_name
-      label: Business Name
-      hint: null
+      label: Business Or Organization Name
+      hint: Enter the name of the business, organization, or event host placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: event_name
-      label: Event Name
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: We'll send your order confirmation and proof to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
+      name: contact_phone
+      label: Contact Phone
+      hint: A number where we can reach you with questions about the order.
+      type: text
       options: []
       required: false
     - id: 4
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: event_location
-      label: Event Location
-      hint: null
+      name: event_name
+      label: Event Or Venue Name
+      hint: Enter the name of the event or venue the signs will direct people to.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: event_date
+      label: Event Date
+      hint: The date the event or venue will be open to attendees.
+      type: date
+      options: []
+      required: true
     - id: 6
+      name: event_time
+      label: Event Start Time
+      hint: The time the event begins, so signs are positioned correctly.
+      type: time
+      options: []
+      required: true
+    - id: 7
+      name: signage_location
+      label: Signage Setup Location
+      hint: Enter the streets, intersections, or areas where the signs will be posted.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: signage_type
       label: Signage Type
-      hint: null
+      hint: Choose the kind of directional sign you need.
       type: select_one
       options:
       - Map
       - Directional Arrow
       - Both
       - Other
-      required: false
-    - id: 7
+      required: true
+    - id: 9
       name: number_of_signs
-      label: Number of Signs
-      hint: null
+      label: Number Of Signs
+      hint: How many signs do you need for this order?
       type: number
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 10
+      name: sign_text
+      label: Text On The Sign
+      hint: Enter the exact wording to display, such as an event name or direction.
+      type: text
+      options: []
+      required: true
+    - id: 11
       name: sign_color
       label: Sign Color
-      hint: null
+      hint: Select one or more colors for the sign background.
       type: select_multiple
       options:
       - Blue
@@ -67,133 +88,21 @@ inputSchema:
       - Green
       - Other
       required: false
-    - id: 9
+    - id: 12
       name: font_size
       label: Font Size
-      hint: null
+      hint: Choose how large the text should appear on the sign.
       type: select_one
       options:
       - Small
       - Medium
       - Large
       - Extra Large
-      - Extra Extra Large
-      required: false
-    - id: 10
-      name: font_style
-      label: Font Style
-      hint: null
-      type: select_one
-      options:
-      - Bold
-      - Italic
-      - Underline
-      - Both
-      required: false
-    - id: 11
-      name: font_color
-      label: Font Color
-      hint: null
-      type: select_one
-      options:
-      - Black
-      - White
-      - Red
-      - Blue
-      - Other
-      required: false
-    - id: 12
-      name: arrow_color
-      label: Arrow Color
-      hint: null
-      type: select_one
-      options:
-      - Red
-      - Blue
-      - Other
       required: false
     - id: 13
-      name: arrow_style
-      label: Arrow Style
-      hint: null
-      type: select_one
-      options:
-      - Arrow
-      - Arrow with Circle
-      - None
-      required: false
-    - id: 14
-      name: arrow_size
-      label: Arrow Size
-      hint: null
-      type: select_one
-      options:
-      - Small
-      - Medium
-      - Large
-      - Extra Large
-      required: false
-    - id: 15
-      name: arrow_shape
-      label: Arrow Shape
-      hint: null
-      type: select_one
-      options:
-      - Rectangle
-      - Circle
-      - Other
-      required: false
-    - id: 16
-      name: font_family
-      label: Font Family
-      hint: null
-      type: select_one
-      options:
-      - Default
-      - Other
-      required: false
-    - id: 17
-      name: sign_text
-      label: Sign Text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: sign_color_fill
-      label: Sign Color Fill
-      hint: null
-      type: select_one
-      options:
-      - Solid
-      - Gradient
-      - Both
-      required: false
-    - id: 19
-      name: orientation
-      label: Orientation
-      hint: null
-      type: select_one
-      options:
-      - Horizontal
-      - Vertical
-      - Both
-      required: false
-    - id: 20
-      name: font_weight
-      label: Font Weight
-      hint: null
-      type: select_one
-      options:
-      - Normal
-      - Bold
-      - Italic
-      - Both
-      required: false
-    - id: 21
       name: background_color
       label: Background Color
-      hint: null
+      hint: Pick the background color for the sign if it differs from the sign color.
       type: select_one
       options:
       - White
@@ -201,37 +110,24 @@ inputSchema:
       - Red
       - Other
       required: false
-    - id: 22
-      name: border_color
-      label: Border Color
-      hint: null
-      type: select_one
-      options:
-      - Black
-      - White
-      - Gray
-      - Other
-      required: false
-    - id: 23
-      name: image_url
-      label: Image URL
-      hint: null
+    - id: 14
+      name: image_or_logo_url
+      label: Image Or Logo URL
+      hint: Paste a link to a logo or reference image to appear on the sign.
       type: text
       options: []
       required: false
-    - id: 24
-      name: notes
-      label: Notes
-      hint: null
+    - id: 15
+      name: need_by_date
+      label: Need Signs By Date
+      hint: The date the finished signs are required, before the event.
+      type: date
+      options: []
+      required: true
+    - id: 16
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other instructions, placement details, or special requests.
       type: note
       options: []
-      required: false
-    - id: 25
-      name: submit_button
-      label: Submit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

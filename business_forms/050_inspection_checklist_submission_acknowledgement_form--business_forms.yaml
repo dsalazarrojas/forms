@@ -1,50 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: inspection_checklist_submission_acknowledgement_form
+    title: Inspection Checklist Submission Acknowledgement
     pages:
     - id: 1
-      name: first_page
-      label: First
-      hint: null
+      name: acknowledgement_statement
+      label: Acknowledgement Statement
+      hint: Read carefully. By submitting, you confirm the checklist was completed accurately and submitted by the authorized person.
       type: note
       options: []
       required: false
     - id: 2
-      name: business_details
-      label: Business Details
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: inspection_data
-      label: Inspection Data
-      hint: null
+      name: site_or_business_name
+      label: Inspected Site or Business Name
+      hint: Enter the name of the site, facility, or business where the inspection was performed.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: inspection_checklist_reference
+      label: Inspection Checklist Reference
+      hint: Enter the checklist ID, title, or type (e.g., Safety-2024-042 or Food Safety Daily Checklist).
+      type: text
+      options: []
+      required: true
     - id: 4
       name: submission_date
       label: Submission Date
-      hint: null
+      hint: Select the date you are submitting this acknowledgement.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: submitted_by
       label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - User 1
-      - User 2
-      - User 3
-      required: false
+      hint: Enter your full name as the person acknowledging submission.
+      type: text
+      options: []
+      required: true
     - id: 6
       name: submitter_email
-      label: Submitter Email
-      hint: null
+      label: Submitter Email Address
+      hint: Enter your work email for confirmation and follow-up on this submission.
       type: email
       options: []
-      required: false
+      required: true

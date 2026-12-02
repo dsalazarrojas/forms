@@ -1,258 +1,227 @@
 inputSchema:
   type: object
   properties:
-    title: obsessive_compulsive_disorder_ocd_assessment
+    title: OCD Symptom Assessment Form
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: Assessment Overview
+      hint: Complete this assessment during a clinical review of obsessive-compulsive symptoms. Base your answers on what the individual reports plus your own observation. This form documents symptoms and care planning; it does not replace a full diagnostic evaluation.
       type: note
       options: []
       required: false
     - id: 2
-      name: ocd_diagnostic_criteria
-      label: Ocd Diagnostic Criteria
-      hint: null
+      name: diagnosis_status
+      label: Diagnosis Status
+      hint: Record the current diagnostic status so the assessment is read in the right context.
       type: select_one
       options:
-      - Obsessive-Compulsive Disorder
-      - Dysthymia
-      - Anxiety Disorders
-      - Mood Disorders
-      - Other
-      - Not Specified
+      - Confirmed OCD diagnosis
+      - Suspected OCD / under evaluation
+      - No diagnosis documented
+      - Not specified
       required: false
     - id: 3
-      name: obsessions
-      label: Obsessions
-      hint: null
+      name: obsession_types
+      label: Current Obsessions
+      hint: Select the obsessions the individual reports, regardless of how distressing they find them.
       type: select_multiple
       options:
-      - Obsessive-Compulsive Disorder
-      - Pathological Gambling
-      - Body Dysmorphic Disorder
-      - Hair-Pullinng Disorder
-      - Dysthymia
-      - Anxiety Disorders
+      - Contamination or germs
+      - Fear of harm to self or others
+      - Need for order, symmetry, or exactness
+      - Unwanted taboo or aggressive thoughts
+      - Excessive doubt or need for reassurance
+      - Fear of losing control
+      - Religious or moral scrupulosity
+      - None - no obsessions reported
       - Other
-      - Not Specified
       required: false
     - id: 4
-      name: compulsions
-      label: Compulsions
-      hint: null
+      name: compulsion_types
+      label: Current Compulsions
+      hint: Select the compulsions or rituals the individual performs in response to obsessions.
       type: select_multiple
       options:
-      - Obsessive-Compulsive Disorder
-      - Pathological Gambling
-      - Body Dysmorphic Disorder
-      - Hair-Pullinng Disorder
-      - Dysthymia
-      - Anxiety Disorders
+      - Washing, cleaning, or hygiene rituals
+      - Checking (locks, appliances, body, etc.)
+      - Counting, repeating, or mental rituals
+      - Ordering or arranging
+      - Reassurance seeking
+      - Avoidance of triggers
+      - None - no compulsions reported
       - Other
-      - Not Specified
       required: false
     - id: 5
-      name: frequency
-      label: Frequency
-      hint: How often do you perform your compulsive behaviors?
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: duration
-      label: Duration
-      hint: How long do your compulsive behaviors last?
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: distress
-      label: Distress
-      hint: null
+      name: symptom_frequency
+      label: Symptom Frequency
+      hint: Estimate how often obsessions or compulsions occur on a typical day.
       type: select_one
       options:
-      - High
-      - Low
+      - Less than daily
+      - Once or a few times daily
+      - Many times per day
+      - Nearly constant
+      required: false
+    - id: 6
+      name: daily_time_spent
+      label: Time Spent on Symptoms
+      hint: Estimate roughly how many hours per day the symptoms take up.
+      type: select_one
+      options:
+      - Under 1 hour per day
+      - 1 to 3 hours per day
+      - 3 to 8 hours per day
+      - More than 8 hours per day
+      required: false
+    - id: 7
+      name: distress_level
+      label: Distress Level
+      hint: Rate how distressing the symptoms are for the individual.
+      type: select_one
+      options:
+      - None or minimal
+      - Mild
+      - Moderate
+      - Severe
+      - Extreme
       required: false
     - id: 8
-      name: impairment
-      label: Impairment
-      hint: null
-      type: select_multiple
+      name: work_impairment
+      label: Interference with Work or School
+      hint: Rate how much the symptoms interfere with work, school, or household responsibilities.
+      type: select_one
       options:
-      - Obsessive-Compulsive Disorder
-      - Pathological Gambling
-      - Body Dysmorphic Disorder
-      - Hair-Pullinng Disorder
-      - Dysthymia
-      - Anxiety Disorders
-      - Other
-      - Not Specified
+      - No interference
+      - Mild
+      - Moderate
+      - Significant
+      - Severe / unable to function
       required: false
     - id: 9
-      name: impact
-      label: Impact
-      hint: null
-      type: select_multiple
+      name: social_impairment
+      label: Interference with Relationships
+      hint: Rate how much the symptoms interfere with relationships and social activities.
+      type: select_one
       options:
-      - Obsessive-Compulsive Disorder
-      - Pathological Gambling
-      - Body Dysmorphic Disorder
-      - Hair-Pullinng Disorder
-      - Dysthymia
-      - Anxiety Disorders
-      - Other
-      - Not Specified
+      - No interference
+      - Mild
+      - Moderate
+      - Significant
+      - Severe / unable to participate
       required: false
     - id: 10
-      name: treatment
-      label: Treatment
-      hint: null
-      type: select_multiple
+      name: insight
+      label: Insight into Symptoms
+      hint: Note how clearly the individual recognizes that their thoughts or behaviors are excessive or unreasonable.
+      type: select_one
       options:
-      - Obsessive-Compulsive Disorder
-      - Pathological Gambling
-      - Body Dysmorphic Disorder
-      - Hair-Pullinng Disorder
-      - Dysthymia
-      - Anxiety Disorders
-      - Other
-      - Not Specified
+      - Good insight (recognizes symptoms are excessive)
+      - Fair insight
+      - Poor insight
+      - Absent insight (believes symptoms are justified)
       required: false
     - id: 11
-      name: medication
-      label: Medication
-      hint: null
+      name: avoidance_behavior
+      label: Avoidance Behaviors
+      hint: Select situations or activities the individual avoids because of their symptoms.
       type: select_multiple
       options:
+      - Public places or crowds
+      - Touching items feared to be contaminated
+      - Leaving home
+      - Social gatherings
+      - Work or school situations
+      - None - no significant avoidance
       - Other
-      - Not Specified
       required: false
     - id: 12
-      name: therapy
-      label: Therapy
-      hint: null
+      name: safety_concerns
+      label: Thoughts of Harm to Self or Others
+      hint: Screen for risk. If any self-harm or harm-to-others thoughts are reported, follow your organization's safety protocol.
+      type: select_one
+      options:
+      - 'No'
+      - Yes - thoughts of self-harm
+      - Yes - thoughts of harming others
+      - Unsure or declined to answer
+      required: true
+    - id: 13
+      name: current_treatments
+      label: Current Treatments
+      hint: Select all treatments currently in place.
       type: select_multiple
       options:
-      - Obsessive-Compulsive Disorder
-      - Pathological Gambling
-      - Body Dysmorphic Disorder
-      - Hair-Pullinng Disorder
-      - Dysthymia
-      - Anxiety Disorders
+      - None
+      - Medication - SSRI
+      - Medication - other
+      - Cognitive behavioral therapy (CBT)
+      - Exposure and response prevention (ERP)
+      - Other psychotherapy
+      - Support group or peer support
       - Other
-      - Not Specified
-      required: false
-    - id: 13
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
       required: false
     - id: 14
-      name: ocd_diagnosis
-      label: Ocd Diagnosis
-      hint: null
+      name: treatment_history
+      label: Past Treatments Tried
+      hint: Select treatments previously attempted, even if they were not continued.
       type: select_multiple
       options:
-      - Obsessive-Compulsive Disorder
-      - Dysthymia
-      - Anxiety Disorders
-      - Mood Disorders
+      - None
+      - Medication - SSRI
+      - Medication - other
+      - Cognitive behavioral therapy (CBT)
+      - Exposure and response prevention (ERP)
+      - Other psychotherapy
+      - Hospitalization or intensive program
       - Other
-      - Not Specified
       required: false
     - id: 15
-      name: treatment_plan
-      label: Treatment Plan
-      hint: null
-      type: select_multiple
-      options:
-      - Obsessive-Compulsive Disorder
-      - Pathological Gambling
-      - Body Dysmorphic Disorder
-      - Hair-Pullinng Disorder
-      - Dysthymia
-      - Anxiety Disorders
-      - Other
-      - Not Specified
+      name: care_plan
+      label: Recommended Next Steps
+      hint: Describe the next steps in the care plan agreed with the individual and their care team.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: next_steps
-      label: Next Steps
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Add any other clinical observations relevant to this assessment.
       type: text
       options: []
       required: false
     - id: 17
-      name: review_dates
-      label: Review Dates
-      hint: null
-      type: date
+      name: clinician_name
+      label: Clinician Name
+      hint: Name of the clinician completing this assessment.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: review_time
-      label: Review Time
-      hint: null
-      type: time
+      name: clinician_role
+      label: Clinician Role
+      hint: Role or title, such as therapist, psychiatrist, nurse, or counselor.
+      type: text
       options: []
       required: false
     - id: 19
-      name: submitter
-      label: Submitter
-      hint: null
-      type: number
+      name: assessment_date
+      label: Assessment Date
+      hint: Date this assessment was completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 20
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: next_review_date
+      label: Next Review Date
+      hint: Date for the next scheduled review of symptoms and care plan.
+      type: date
+      options: []
       required: false
     - id: 21
-      name: submitted_to
-      label: Submitted To
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: submitted_date
-      label: Submitted Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: submitted_to
-      label: Submitted To
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: submitted_date
-      label: Submitted Date
-      hint: null
-      type: date
+      name: follow_up_action
+      label: Follow-Up Actions
+      hint: Note any follow-up actions or referrals agreed during this assessment.
+      type: text
       options: []
       required: false

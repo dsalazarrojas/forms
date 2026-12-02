@@ -5,185 +5,167 @@ inputSchema:
     pages:
     - id: 1
       name: customer_name
-      label: customer name
-      hint: null
+      label: Customer Name
+      hint: Enter the full name of the customer placing the order
       type: text
       options: []
       required: true
     - id: 2
-      name: quantity
-      label: quantity
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 3
-      name: price
-      label: price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: order_comments
-      label: order comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: payment_method
-      label: payment method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 6
-      name: email
-      label: email
-      hint: null
+      name: customer_email
+      label: Customer Email
+      hint: Enter a valid email for order confirmation
       type: email
       options: []
       required: true
-    - id: 7
-      name: phone
-      label: phone
-      hint: null
+    - id: 3
+      name: customer_phone
+      label: Customer Phone
+      hint: Include area code, for example +1 555-0100
       type: text
+      options: []
+      required: true
+    - id: 4
+      name: jacket_style
+      label: Jacket Style
+      hint: Select the style the customer is ordering
+      type: select_one
+      options:
+      - Bomber
+      - Varsity
+      - Puffer
+      - Rain Jacket
+      - Fleece
+      - Other
+      required: true
+    - id: 5
+      name: size
+      label: Size
+      hint: Select the jacket size
+      type: select_one
+      options:
+      - XS
+      - S
+      - M
+      - L
+      - XL
+      - XXL
+      required: true
+    - id: 6
+      name: color
+      label: Color
+      hint: Enter the color or color code, for example Navy Blue
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: quantity
+      label: Quantity
+      hint: Number of jackets for this style, size, and color
+      type: number
       options: []
       required: true
     - id: 8
-      name: storekeeper
-      label: storekeeper
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: storekeeper_notes
-      label: storekeeper notes
-      hint: null
-      type: note
+      name: unit_price
+      label: Unit Price
+      hint: Price per jacket before tax and shipping
+      type: number
       options: []
       required: false
-    - id: 10
-      name: sale_method
-      label: sale method
-      hint: null
+    - id: 9
+      name: payment_method
+      label: Payment Method
+      hint: Select how the customer will pay
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Cash
+      - Credit Card
+      - Debit Card
+      - Bank Transfer
+      - Store Credit
+      required: true
+    - id: 10
+      name: sale_method
+      label: Sale Method
+      hint: Select how the order was placed
+      type: select_one
+      options:
+      - In Store
+      - Phone
+      - Online
+      - Wholesale
       required: true
     - id: 11
       name: order_status
-      label: order status
-      hint: null
+      label: Order Status
+      hint: Current status of this order
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Pending
+      - Confirmed
+      - Shipped
+      - Delivered
+      - Cancelled
       required: true
     - id: 12
-      name: customer_notes
-      label: customer notes
-      hint: null
-      type: note
+      name: shipping_address
+      label: Shipping Address
+      hint: Street address for delivery, or write Pickup if collected in store
+      type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: sale_date
-      label: sale date
-      hint: null
-      type: date
+      name: shipping_city
+      label: City
+      hint: City for delivery
+      type: text
       options: []
       required: true
     - id: 14
-      name: sale_time
-      label: sale time
-      hint: null
-      type: time
+      name: shipping_state
+      label: State or Region
+      hint: State, province, or region
+      type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: assigned
-      label: assigned
-      hint: null
+      name: shipping_zip
+      label: ZIP or Postal Code
+      hint: Postal code for delivery
       type: text
       options: []
       required: true
     - id: 16
-      name: assigned_to
-      label: assigned to
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: customer_address
-      label: customer address
-      hint: null
+      name: shipping_country
+      label: Country
+      hint: Destination country
       type: text
       options: []
       required: true
+    - id: 17
+      name: order_date
+      label: Order Date
+      hint: Date the order was placed
+      type: date
+      options: []
+      required: true
     - id: 18
-      name: customer_city
-      label: customer city
-      hint: null
+      name: assigned_storekeeper
+      label: Assigned Storekeeper
+      hint: Name of the staff member handling this order
       type: text
       options: []
       required: true
     - id: 19
-      name: customer_state
-      label: customer state
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: customer_zip
-      label: customer zip
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: customer_country
-      label: customer country
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: storekeeper_notes
-      label: storekeeper notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: order_date
-      label: order date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: storekeeper
-      label: storekeeper
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
       name: storekeeper_phone
-      label: storekeeper phone
-      hint: null
+      label: Storekeeper Phone
+      hint: Contact number for the assigned storekeeper
       type: text
       options: []
-      required: true
+      required: false
+    - id: 20
+      name: order_notes
+      label: Order Notes
+      hint: Any special instructions, embroidery, or delivery notes
+      type: text
+      options: []
+      required: false

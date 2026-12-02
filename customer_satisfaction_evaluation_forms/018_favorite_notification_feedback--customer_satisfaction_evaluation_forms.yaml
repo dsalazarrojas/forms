@@ -1,118 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: favorite_notification_feedback
+    title: App Notification Feedback Survey
     pages:
     - id: 1
-      name: user_experience
-      label: user experience
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 2
       name: notification_type
-      label: notification_type
-      hint: null
+      label: Which Notification Are You Rating
+      hint: Pick the type of notification this feedback is about.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Order and delivery updates
+      - Reminders (appointments, payments)
+      - Promotions and offers
+      - Account security alerts
+      - Newsletters and announcements
+      required: true
+    - id: 2
+      name: delivery_channel
+      label: How You Receive It
+      hint: The channel this notification usually arrives on.
+      type: select_one
+      options:
+      - Push notification on my phone
+      - Email
+      - Text message (SMS)
+      - In-app message
       required: false
     - id: 3
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
+      name: favorite
+      label: What You Like Most
+      hint: Choose the thing that works best about this notification, if any.
+      type: select_one
+      options:
+      - It arrives at the right time
+      - The information is clear
+      - It helps me act quickly
+      - I can control when I get it
       required: false
     - id: 4
-      name: suggestion
-      label: suggestion
-      hint: null
+      name: rating
+      label: Overall Satisfaction Rating
+      hint: Rate this notification from 1 (very unhelpful) to 5 (very helpful).
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: feedback
+      label: What Worked Or Did Not Work
+      hint: Describe a recent experience with this notification - good or bad.
       type: text
       options: []
       required: false
-    - id: 5
-      name: category
-      label: category
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
     - id: 6
-      name: contact_info
-      label: contact info
-      hint: null
+      name: suggestion
+      label: One Change You Would Make
+      hint: If we could improve this notification in one way, what should it be?
       type: text
       options: []
       required: false
     - id: 7
       name: date
-      label: date
-      hint: null
+      label: Date Of The Notification
+      hint: Roughly when did you receive the notification you are describing?
       type: date
       options: []
       required: false
     - id: 8
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Only needed if you would like a reply - otherwise leave blank.
       type: email
       options: []
       required: false
-    - id: 11
-      name: favorite
-      label: favorite
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: rating
-      label: rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
+    - id: 9
       name: follow_up
-      label: follow up
-      hint: null
+      label: May We Follow Up
+      hint: Whether our product team may contact you about your answers.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Yes, reply to my email
+      - No follow-up needed
+      required: false
+    - id: 10
+      name: note
+      label: How Your Answers Are Used
+      hint: Responses are reviewed in aggregate by the product team; individual answers are only read if you ask for a follow-up.
+      type: note
+      options: []
       required: false

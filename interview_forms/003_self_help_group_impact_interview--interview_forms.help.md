@@ -1,64 +1,56 @@
-# self_help_group_impact_interview - Help Guide
+# Self-Help Group Impact Interview - Help Guide
+
 ## Purpose
-This form is designed to collect data on the impact of self-help groups on participants' outcomes, satisfaction, and engagement.
+This form is used by a researcher or evaluator to interview someone involved with a self-help group and record the group's impact. It is completed during or after an interview with a group facilitator, participant, family member, or community partner. It collects the group's purpose and characteristics, observed outcomes, participation and satisfaction, and any challenges or recommendations for improving impact.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Review the participant data and self-help group information you have already gathered.
-2. Answer the questions and select relevant options for each field, using the following explanations as a guide:
-	* **Self-help group outcomes**: This section assesses whether the self-help group outcomes were met. Select 'Yes' if the outcomes were achieved, and 'No' if they were not.
-	* **Participant participation**: This question evaluates the level of participant engagement and participation in the self-help group. Select 'Yes' if participants were actively involved, and 'No' if they were not.
-	* **Participant satisfaction**: This section measures participant satisfaction with the self-help group. Select 'Satisfied' if participants were pleased, and 'Dissatisfied' if they were not.
-	* **Program relevance**: This question assesses whether the self-help group was relevant to the program's goals. Select 'Yes' if it was relevant, and 'No' if it was not.
-	* **Participant engagement**: This section evaluates the level of participant engagement with the self-help group. Select 'Yes' if participants were engaged, and 'No' if they were not.
-	* **Outcomes measured**: This question assesses whether outcomes were measured during the self-help group. Select 'Yes' if outcomes were measured, and 'No' if they were not.
-	* **Impact measured**: This section evaluates the level of impact of the self-help group. Select 'Yes' if impact was measured, and 'No' if it was not.
-	* **Participant feedback**: This question assesses whether participant feedback was collected during the self-help group. Select 'Yes' if feedback was collected, and 'No' if it was not.
-	* **Program outcome scale**: This question asks you to provide a numerical value indicating the program's outcome on a scale.
-	* **Participant engagement scale**: This section asks you to provide a numerical value indicating participant engagement on a scale.
-	* **Self-help group characteristics**: This section lists various characteristics of the self-help group. Select 'Yes' for characteristics that apply to the group.
-	* **Self-help group characteristics scale**: This question asks you to provide a numerical value indicating the self-help group's characteristics on a scale.
-	* **Participant characteristics**: This section lists various characteristics of the participants. Select 'Yes' for characteristics that apply to the participants.
-	* **Participant characteristics scale**: This question asks you to provide a numerical value indicating participant characteristics on a scale.
-	* **Participant outcomes**: This section assesses the level of outcomes achieved by participants. Select 'Yes' if outcomes were achieved, and 'No' if they were not.
-	* **Participant outcomes scale**: This question asks you to provide a numerical value indicating participant outcomes on a scale.
-	* **Participant satisfaction scale**: This question asks you to provide a numerical value indicating participant satisfaction on a scale.
-	* **Participant satisfaction**: This section assesses participant satisfaction. Select 'Satisfied' if participants were pleased, and 'Dissatisfied' if they were not.
-	* **Self-help group outcome scale**: This question asks you to provide a numerical value indicating the self-help group's outcomes on a scale.
-	* **Participant characteristics description**: This section allows you to provide a description of participant characteristics.
-	* **Participant outcomes description**: This section allows you to provide a description of participant outcomes.
-	* **Participant satisfaction description**: This section allows you to provide a description of participant satisfaction.
-	* **Program outcomes description**: This section allows you to provide a description of program outcomes.
+1. Note in the Introduction who is being interviewed and why.
+2. Enter the group name, your role in the group, and the interview date.
+3. Briefly state the group's purpose.
+4. Select the outcomes the group aims to influence.
+5. Rate the group's overall impact and how actively participants take part.
+6. Rate how satisfied participants appear with the group.
+7. Say whether participant feedback has been collected, and summarize the main themes.
+8. Select the group and participant characteristics that apply.
+9. Rate how relevant the group is to the wider program.
+10. Describe observed impact, challenges, and recommendations in the open fields.
+11. Enter the interviewer's name, add any comments, and review before submitting.
 
 ## Field-by-Field Explanation
 
-* **Self-help group outcomes**: This section assesses whether the self-help group outcomes were met. Select 'Yes' if the outcomes were achieved, and 'No' if they were not. (<id: 2, <label: self-help group outcomes>)
-* **Participant participation**: This question evaluates the level of participant engagement and participation in the self-help group. Select 'Yes' if participants were actively involved, and 'No' if they were not. (<id: 3, <label: participant participation>)
-* **Participant satisfaction**: This section measures participant satisfaction with the self-help group. Select 'Satisfied' if participants were pleased, and 'Dissatisfied' if they were not. (<id: 20, <label: participant satisfaction>)
-* **Program relevance**: This question assesses whether the self-help group was relevant to the program's goals. Select 'Yes' if it was relevant, and 'No' if it was not. (<id: 7, <label: program relevance>
-* **Participant engagement**: This section evaluates the level of participant engagement with the self-help group. Select 'Yes' if participants were engaged, and 'No' if they were not. (<id: 6, <label: participant engagement>)
-* **Outcomes measured**: This question assesses whether outcomes were measured during the self-help group. Select 'Yes' if outcomes were measured, and 'No' if they were not. (<id: 8, <label: outcomes measured>
-* **Impact measured**: This section evaluates the level of impact of the self-help group. Select 'Yes' if impact was measured, and 'No' if it was not. (<id: 9, <label: impact measured>
-* **Participant feedback**: This question assesses whether participant feedback was collected during the self-help group. Select 'Yes' if feedback was collected, and 'No' if it was not. (<id: 10, <label: participant feedback>
-* **Program outcome scale**: This question asks you to provide a numerical value indicating the program's outcome on a scale. (<id: 11, <label: program outcome scale>)
-* **Participant engagement scale**: This question asks you to provide a numerical value indicating participant engagement on a scale. (<id: 12, <label: participant engagement scale>)
-* **Self-help group characteristics**: This section lists various characteristics of the self-help group. Select 'Yes' for characteristics that apply to the group. (<id: 13, <label: self-help group characteristics>)
-* **Self-help group characteristics scale**: This question asks you to provide a numerical value indicating the self-help group's characteristics on a scale. (<id: 14, <label: self-help group characteristics scale>)
-* **Participant characteristics**: This section lists various characteristics of the participants. Select 'Yes' for characteristics that apply to the participants. (<id: 15, <label: participant characteristics>)
-* **Participant characteristics scale**: This question asks you to provide a numerical value indicating participant characteristics on a scale. (<id: 16, <label: participant characteristics scale>)
-* **Participant outcomes**: This section assesses the level of outcomes achieved by participants. Select 'Yes' if outcomes were achieved, and 'No' if they were not. (<id: 17, <label: participant outcomes>)
-* **Participant outcomes scale**: This question asks you to provide a numerical value indicating participant outcomes on a scale. (<id: 18, <label: participant outcomes scale>)
-* **Participant satisfaction scale**: This question asks you to provide a numerical value indicating participant satisfaction on a scale. (<id: 19, <label: participant satisfaction scale>)
-* **Participant satisfaction**: This section assesses participant satisfaction. Select 'Satisfied' if participants were pleased, and 'Dissatisfied' if they were not. (<id: 20, <label: participant satisfaction>)
-* **Self-help group outcome scale**: This question asks you to provide a numerical value indicating the self-help group's outcomes on a scale. (<id: 21, <label: self-help group outcome scale>)
-* **Participant characteristics description**: This section allows you to provide a description of participant characteristics. (<id: 22, <label: participant characteristics description>)
-* **Participant outcomes description**: This section allows you to provide a description of participant outcomes. (<id: 23, <label: participant outcomes description>)
-* **Participant satisfaction description**: This section allows you to provide a description of participant satisfaction. (<id: 24, <label: participant satisfaction description>)
-* **Program outcomes description**: This section allows you to provide a description of program outcomes. (<id: 25, <label: program outcomes description>)
+* **Introduction (note, optional)**: Note who is being interviewed, the group being assessed, and the purpose of the interview.
+* **Self-Help Group Name (text, required)**: Name of the self-help group being assessed.
+* **Your Role (select one, required)**: How you are involved with the group, such as Facilitator, Participant, or Researcher.
+* **Interview Date (date, required)**: The date the interview is conducted.
+* **Group Purpose (text, optional)**: The purpose of the self-help group.
+* **Outcomes Assessed (select multiple, optional)**: The outcomes the group aims to influence, such as confidence, coping skills, or social connection.
+* **Overall Impact Rating (select one, required)**: The group's overall impact on participants so far, from significant positive impact to negative impact.
+* **Participant Participation (select one, required)**: How actively participants take part, from very active to unclear.
+* **Participant Satisfaction (select one, required)**: How satisfied participants appear with the group.
+* **Engagement Details (text, optional)**: Examples of participation and engagement you observed.
+* **Was Feedback Collected? (select one, required)**: Whether participant feedback has been formally collected.
+* **Feedback Summary (text, optional)**: The main themes from participant feedback.
+* **Group Characteristics (select multiple, optional)**: Describes the group, such as peer-led, condition-specific, or online.
+* **Participant Characteristics (select multiple, optional)**: Broadly describes the participants, such as newly diagnosed or long-term members.
+* **Program Relevance (select one, required)**: How relevant the group is to the wider program or service it sits within.
+* **Impact Notes (text, optional)**: The impact the group has had on participants' lives, with examples where possible.
+* **Challenges and Barriers (text, optional)**: Challenges or barriers to the group having more impact.
+* **Recommendations (text, optional)**: What could improve the group's impact going forward.
+* **Interviewer Name (text, required)**: The person conducting the interview.
+* **Additional Comments (text, optional)**: Anything else relevant to the interview record.
 
 ## Tips
+- Record the respondent's own words for open fields where you can, and keep them separate from your own interpretation.
+- Give concrete examples in the Impact Notes field — specific stories are more useful than general impressions.
+- Fill the rating fields from what the respondent describes, not from what you assume.
+- Complete the feedback fields even if the answer is "No" or "In Progress", so the record is complete.
 
-* Please ensure you have reviewed the participant data and self-help group information before completing this form.
-* Be thorough and accurate when answering each question, as this will ensure the reliability and validity of the data.
-* If you are unsure about any of the questions or options, please do not hesitate to seek guidance from the researcher or evaluator conducting the study.
+## Before publishing
+Before you publish this form, review the following:
+
+- **It is an interview record, not a clinical evaluation**: This form records observations about a support group. It does not measure the clinical effectiveness of the group and must not be presented as proof of that.
+- **Health-related sensitivity**: Self-help groups often relate to health conditions. Keep responses confidential, do not collect identifiable health information unless it is necessary, and store records securely.
+- **Consent and research ethics**: If the interview is part of a research or evaluation study, make sure you have the appropriate consent and follow the ethics, data protection, and institutional review requirements that apply to your study.
+- **Interpretation of ratings**: Ratings capture the respondent's perception at one point in time. Avoid overstating the group's impact in any report based on a single interview.

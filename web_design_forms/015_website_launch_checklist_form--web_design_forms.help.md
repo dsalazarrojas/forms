@@ -1,38 +1,35 @@
 # Website Launch Checklist Form - Help Guide
+
 ## Purpose
-This form is a checklist for website project teams to ensure that all necessary steps are taken before launching a website. It helps track the progress of a project, from content creation to review and testing stages.
+
+This checklist helps web designers, developers, and project managers track whether a site is truly ready to go live. It captures ownership, timing, content, QA, and stakeholder approval in one handoff so nothing critical is missed on launch day.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Fill in the project name and website URL if applicable.
-2. Select the content creation team.
-3. Select the project status (in progress or launched).
-4. Choose the launch date and launch time if applicable.
-5. Select the testing status (completed or not).
-6. Choose whether the website has been launched or not.
-7. Add any additional notes.
-8. Enter the project team members' contact information (email and phone number).
+Enter the project name and URL and the manager and contact details for launch-day coordination. Set the planned date and time and update the status fields to reflect reality — do not mark content or testing complete until verified. Confirm whether the site is already live or scheduled, and list any remaining tasks or risks in the notes so the team knows what still blocks launch.
 
 ## Field-by-Field Explanation
 
-* **Project Name** (`project_name`, text, required: false): Enter the name of the project.
-* **Website URL** (`website_url`, text, required: false): Enter the URL of the website.
-* **Content Creation Team** (`content_creation_team`, select multiple, required: false): Select the team members responsible for content creation.
-* **Project Status** (`project_status`, select one, required: false): Choose the current status of the project (in progress or launched).
-* **Launch Date** (`launch_date`, date, required: false): Enter the date of the launch if it has already been launched.
-* **Testing Status** (`testing_status`, select multiple, required: false): Select the status of the testing stage (completed or not).
-* **Launch Time** (`launch_time`, time, required: false): Enter the launch time if it has already been launched.
-* **Launched** (`website_launched`, select one, required: false): Choose whether the website has been launched or not.
-* **Notes** (`notes`, note, required: false): Add any additional notes about the project.
-* **Email** (`email`, email, required: false): Enter the email address of the project manager.
-* **Phone** (`phone`, text, required: false): Enter the phone number of the project manager.
-* **Project Manager** (`project_manager`, text, required: false): Enter the name of the project manager.
-* **Project Leader** (`project_leader`, text, required: false): Enter the name of the project leader.
-* **Project Developer** (`project_developer`, text, required: false): Enter the name of the project developer.
-* **Review Status** (`review_status`, select multiple, required: false): Select the status of the review stage (approved or awaiting approval or declined).
-* **Testing Status** (`testing_status`, select multiple, required: false): Select the status of the testing stage (completed or not).
-* **Launch Status** (`launch_status`, select one, required: false): Choose whether the website has been launched or not.
+* **Project Name** (`project_name`, text, required): Internal name for the build.
+* **Website URL** (`website_url`, text, optional): Staging or production link with protocol.
+* **Project Manager** (`project_manager`, text, required): Owner for go-live decisions.
+* **Contact Email** (`contact_email`, email, required): Address for launch communications.
+* **Contact Phone** (`contact_phone`, text, optional): Urgent contact number for launch day.
+* **Planned Launch Date** (`planned_launch_date`, date, required): Target go-live date.
+* **Planned Launch Time** (`planned_launch_time`, time, optional): Target time with time zone.
+* **Project Status** (`project_status`, select_one, required): Overall build phase.
+* **Content Status** (`content_status`, select_one, required): Whether copy, images, and legal pages are final.
+* **QA and Testing Status** (`testing_status`, select_one, required): Current testing outcome.
+* **Stakeholder Review Status** (`review_status`, select_one, required): Client or leadership approval state.
+* **Has the Site Been Launched?** (`launch_complete`, select_one, required): Whether DNS and deploy are live.
+* **Launch Notes** (`launch_notes`, text, optional): Outstanding items, risks, and post-launch checks.
 
-Note: The fields marked as required: false are optional, and you can fill them in only if necessary.
+## Tips
+
+* Complete this form together in a pre-launch review rather than having one person guess at every status.
+* Attach or link your detailed QA sheet (browsers, accessibility, performance) and keep this form as the summary.
+* Revisit the checklist after launch to log DNS, analytics, and backup verification.
+
+## Before Publishing
+
+Customize the status options to match your agency's workflow and add links to your accessibility, privacy, and SEO pre-launch standards. This checklist tracks readiness but does not itself verify legal compliance, security, or performance — state which separate reviews are required before any public launch. Clarify who may mark the site as "Launched" and how launch notes will be archived for the project record.

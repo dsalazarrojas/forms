@@ -1,116 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: senior_mobility_aid_referral_form
+    title: Senior Mobility Aid Referral Form
     pages:
     - id: 1
-      name: senior_mobility_aid_request
-      label: Senior Mobility Aid Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: caregiver_name
-      label: Caregiver Name
-      hint: null
+      label: Referrer Name
+      hint: Your full name as the caregiver or professional making this referral.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: contact_information
+      label: Your Phone Or Email
+      hint: How we reach you if we have questions about this referral.
+      type: text
+      options: []
+      required: true
     - id: 3
       name: patient_name
-      label: Patient Name
-      hint: null
+      label: Senior's Full Name
+      hint: The name of the person being referred, as they prefer it to appear.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: patient_phone
+      label: Senior's Phone
+      hint: Best daytime number for the senior, if they have one. Leave blank if calls should go through you.
       type: text
       options: []
       required: false
     - id: 5
-      name: patient_phone
-      label: Patient Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: patient_email
-      label: Patient Email
-      hint: null
+      label: Senior's Email
+      hint: The senior's email address, if they use one.
       type: email
       options: []
       required: false
-    - id: 7
+    - id: 6
       name: patient_address
-      label: Patient Address
-      hint: null
+      label: Senior's Address
+      hint: Street address where equipment would be delivered or installed.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: senior_mobility_aid_request
+      label: Mobility Aids Requested
+      hint: What the senior needs, such as a walker, wheelchair, rollator, or grab bars, plus any sizing notes.
+      type: text
+      options: []
+      required: true
     - id: 8
       name: referral_urgency
-      label: Referral Urgency
-      hint: null
+      label: Urgency
+      hint: Choose High only if there is an immediate need, such as a hospital discharge within days.
       type: select_one
       options:
       - High
       - Medium
       - Low
-      required: false
+      required: true
     - id: 9
       name: priority_date
-      label: Priority Date
-      hint: null
+      label: Date Needed By
+      hint: If the aid is needed by a specific date, such as after surgery, enter it here.
       type: date
       options: []
       required: false
     - id: 10
       name: follow_up_required
-      label: Follow-up Required
-      hint: null
-      type: select_multiple
+      label: Follow-up Needed?
+      hint: Should the coordinator check back with you about this referral?
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Not Applicable
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: follow_up_details
-      label: Follow-up Details
-      hint: null
-      type: text
+      name: follow_up_date
+      label: Preferred Follow-up Date
+      hint: When you'd like to hear back, if you requested follow-up.
+      type: date
       options: []
       required: false
     - id: 12
-      name: next_steps
-      label: Next Steps
-      hint: null
+      name: follow_up_details
+      label: Follow-up Notes
+      hint: What the follow-up should cover, such as delivery status or fitting questions.
       type: text
       options: []
       required: false
     - id: 13
-      name: follow_up_schedule
-      label: Follow-up Schedule
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: follow_up_time
-      label: Follow-up Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: follow_up_date
-      label: Follow-up Date
-      hint: null
-      type: date
+      name: next_steps
+      label: Requested Next Steps
+      hint: What you'd like to happen first, for example a home assessment or a call to schedule delivery.
+      type: text
       options: []
       required: false

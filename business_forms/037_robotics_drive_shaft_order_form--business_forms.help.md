@@ -1,33 +1,30 @@
-# robotics_drive_shaft_order_form - Help Guide
+# Robotics Drive Shaft Order Form - Help Guide
+
 ## Purpose
-The "robotics_drive_shaft_order_form" is a form used to order custom drive shafts for robotics projects. The form collects information about the customer, their preferred shaft type, length, and material, and payment details. It's designed to guide the user through the ordering process, ensuring accurate and efficient transmission of the required information.
+
+This form is used to order custom drive shafts for robotics projects. It is used by engineers, robotics teams, labs, and hobbyists who need precision shafts cut to specific dimensions and materials. The completed order captures the shaft type, measurements, quantity, and delivery details so the workshop can manufacture and ship the parts accurately.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
 
-1.  Provide a brief description of the project and your company in the "form_info" field.
-2.  Enter your customer's information, including their name and a phone number, in the "customer_info" field.
-3.  Select the desired shaft type from the options provided in the "shaft_type" field.
-4.  Enter the required shaft length in the "shaft_length" field.
-5.  Enter the desired shaft diameter in the "shaft_diameter" field.
-6.  Select the material type(s) for the shaft from the options provided in the "material_type" field. You can choose one or multiple materials.
-7.  Enter your payment information in the "payment_info" field.
-8.  Provide your contact information, including an email address, in the "contact_info" field.
-9.  Enter your phone number in the "phone_number" field.
-10. If you have any special instructions or requests, enter them in the "special_instructions" field.
+Enter your contact and shipping information, then specify the shaft type, length, diameter, material, and quantity. Select any tolerance or surface-finish requirements, add a required delivery date if time-sensitive, and include special instructions or references to drawings for custom features. Review all dimensions carefully before submitting, since shafts are made to order.
 
 ## Field-by-Field Explanation
-* **Form Info (text)**: A brief description of your project and your company.
-* **Customer Info (number)**: Enter your customer's name and phone number for contact purposes.
-* **Shaft Type (Select One)**: Choose from the options - Cycloidal Shafts, Helical Shafts, or Planetary Shafts.
-* **Shaft Length (number)**: Enter the required shaft length.
-* **Shaft Diameter (number)**: Enter the desired shaft diameter.
-* **Material Type (Select Multiple)**: Choose from the options - Aluminum, Steel, or Copper. You can select one or multiple materials.
-* **Payment Info (text)**: Enter your payment details, such as your bank account or credit card number.
-* **Contact Info (email)**: Enter your email address for contact purposes.
-* **Phone Number (text)**: Enter your phone number.
-* **Special Instructions (text)**: Enter any special instructions or requests you may have.
-* **Confirm Shaft Type (Select One)**: Confirm the selected shaft type.
-* **Confirm Material Type (Select Multiple)**: Confirm the selected material type.
- 
-Note that fields marked as required must be completed, while non-required fields are optional.
+
+* **Customer Name** (text, required): Full name of the person placing the order.
+* **Company or Team Name** (text, optional): Organization or team name, if applicable.
+* **Contact Email** (email, required): Where order confirmation and shipping updates are sent.
+* **Phone Number** (text, optional): For order-related questions.
+* **Drive Shaft Type** (select_one, required): The shaft design matching your robotics application. Choose "Custom" and explain in Special Instructions if none of the standard types fit.
+* **Shaft Length (mm)** (number, required): Required length in millimeters.
+* **Shaft Diameter (mm)** (number, required): Required diameter in millimeters.
+* **Material** (select_one, required): Stock material for the shaft. Specify an alternative in Special Instructions if selecting "Other."
+* **Quantity** (number, required): Number of identical shafts to produce.
+* **Tolerance Requirement** (select_one, optional): Precision level required for the shaft machining.
+* **Surface Finish** (select_one, optional): Desired surface treatment.
+* **Required Delivery Date** (date, optional): When you need the order by — helps prioritize production and shipping.
+* **Shipping Address** (text, required): Full destination address for the completed order.
+* **Special Instructions** (text, optional): Custom specifications, file references, or notes for the workshop.
+
+## Before Publishing
+
+Verify that the shaft types, materials, tolerances, and finishes listed match what your workshop can actually supply, and replace them if your catalog differs. Do not collect payment card numbers, bank details, or other sensitive financial data directly in this form — use a dedicated, PCI-compliant checkout or invoicing step instead. State your lead times, shipping costs, return policy for made-to-order parts, and whether quoted dimensions are nominal or finished measurements. Limit access to order and address data to fulfillment staff, and publish a clear privacy notice about how customer contact information is stored and used.

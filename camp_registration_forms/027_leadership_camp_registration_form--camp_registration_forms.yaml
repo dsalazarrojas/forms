@@ -12,75 +12,82 @@
 inputSchema:
   type: object
   properties:
-    title: leadership_camp_registration_form
+    title: Leadership Camp Registration Form
     pages:
     - id: 1
       name: personal_details
-      label: Personal Details
-      hint: null
+      label: Full Name
+      hint: Enter your full legal name as it appears on your school records or ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
+      label: Email Address
+      hint: We send your registration confirmation, packing list, and camp updates here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: education_background
-      label: Educational Background
-      hint: null
+      label: School And Grade Level
+      hint: Tell us your current school and grade or year so we can place you in age-appropriate activity groups.
       type: text
       options: []
       required: false
     - id: 4
       name: medical_history
       label: Medical History
-      hint: null
+      hint: List any medical conditions, regular medications, or past injuries camp staff should know about. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 5
       name: family_info
-      label: Family Info
-      hint: null
+      label: Parent Or Guardian Contact
+      hint: If the attendee is under 18, give the name and phone number of the parent or guardian we contact about camp logistics.
       type: text
       options: []
       required: false
     - id: 6
       name: emergency_contact
       label: Emergency Contact
-      hint: null
+      hint: Who should we call first in an emergency? Include their name, relationship to you, and a phone number reachable day or night.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: medical_details
-      label: Medical Details
-      hint: null
+      name: dietary_restrictions
+      label: Dietary Restrictions
+      hint: Any food allergies or dietary needs the kitchen should prepare for, such as vegetarian, gluten-free, or nut allergy. Enter none if not applicable.
       type: text
       options: []
       required: false
     - id: 8
-      name: medical_certifications
-      label: Medical Certifications
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: t_shirt_size
+      label: T-Shirt Size
+      hint: Every attendee receives a camp leadership T-shirt. Pick the size you wear.
+      type: select_one
+      options:
+      - Small
+      - Medium
+      - Large
+      - X-Large
+      - XX-Large
+      required: true
     - id: 9
       name: allergies
       label: Allergies
-      hint: null
+      hint: List allergies to food, medication, or insect stings, including severity and whether you carry an epinephrine auto-injector. Write none if you have no allergies.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: media_consent
+      label: Photo Permission
+      hint: May we photograph camp activities and share images that may include you in camp newsletters or social media?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

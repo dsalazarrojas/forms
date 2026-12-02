@@ -1,99 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: shipping_process_feedback_survey
+    title: Order Shipping Process Feedback Survey
     pages:
     - id: 1
-      name: shipping_process_question
-      label: how_was_your_shipping_process
-      hint: null
+      name: order_number
+      label: What is your order number?
+      hint: From your confirmation email or account order history.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: shipping_cost
-      label: shipping_cost
-      hint: null
-      type: number
-      options: []
       required: true
-    - id: 3
+    - id: 2
       name: delivery_date
-      label: delivery_date
-      hint: null
+      label: When did your shipment arrive?
+      hint: Leave blank if it has not arrived yet.
       type: date
       options: []
-      required: true
+      required: false
+    - id: 3
+      name: arrival_timing
+      label: How did the arrival compare to the promised date?
+      hint: Check your confirmation email for the original estimate.
+      type: select_one
+      options:
+      - Earlier than promised
+      - On the promised day
+      - One to two days late
+      - More than two days late
+      - Has not arrived
+      required: false
     - id: 4
-      name: shipping_time
-      label: shipping_time
-      hint: null
-      type: time
-      options: []
+      name: package_condition
+      label: What condition was the package in when it arrived?
+      hint: Judge the outer packaging and the items inside together.
+      type: select_one
+      options:
+      - Everything intact
+      - Packaging damaged but contents fine
+      - Contents damaged
+      - Items missing
       required: false
     - id: 5
-      name: rating
-      label: rating
-      hint: null
+      name: tracking_usefulness
+      label: How useful was the tracking information we provided?
+      hint: Accuracy and timeliness of status updates while in transit.
+      type: select_one
+      options:
+      - Very useful
+      - Somewhat useful
+      - Not useful
+      - Did not use tracking
+      required: false
+    - id: 6
+      name: delay_communication
+      label: If there was a delay, how well did we communicate it?
+      hint: Select Not applicable if the shipment arrived as promised.
+      type: select_one
+      options:
+      - Not applicable — no delay
+      - Well communicated
+      - Told only after asking
+      - Never told me
+      required: false
+    - id: 7
+      name: courier_rating
+      label: How would you rate the courier's service at your door?
+      hint: Professionalism and care shown by the delivery driver.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: false
+    - id: 8
+      name: cost_reasonableness
+      label: How reasonable did the shipping charge feel for the service received?
+      hint: Consider speed and reliability relative to what you paid.
+      type: select_one
+      options:
+      - Very reasonable
+      - Reasonable
+      - Slightly high
+      - Too expensive
+      required: false
+    - id: 9
+      name: overall_rating
+      label: Overall, how would you rate your shipping experience?
+      hint: Enter a number from 1 (very poor) to 5 (excellent).
       type: number
       options: []
       required: true
-    - id: 6
+    - id: 10
       name: comments
-      label: comments
-      hint: null
+      label: Anything else about the shipping process we should know?
+      hint: Specific details help us fix the root cause.
       type: text
       options: []
       required: false
-    - id: 7
-      name: shipping_company
-      label: shipping_company
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 8
-      name: shipping_service
-      label: shipping_service
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 9
-      name: customer
-      label: customer
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 10
-      name: contact_method
-      label: contact_method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 11
-      name: shipping_method
-      label: shipping_method
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 12
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: true

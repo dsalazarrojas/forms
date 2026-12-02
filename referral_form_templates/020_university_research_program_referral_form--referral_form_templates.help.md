@@ -1,37 +1,33 @@
 # University Research Program Referral Form - Help Guide
-## Purpose
 
-The University Research Program Referral Form is designed to facilitate the referral process for students, researchers, or other faculty members to participate in university research programs.
+## Purpose
+This form lets faculty, advisors, graduate students, and program staff refer a candidate to a university research program. It collects the referrer's identity and role, the candidate's name and contact details, the candidate's research interest, the project and lab being referred to, and the faculty member or advisor who should review the referral. The research program team uses the information to evaluate the candidate and follow up.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Review the form carefully and ensure you understand the purpose and requirements.
-2. Fill out the form accurately and completely, providing all necessary information.
-3. If you are referring someone else, please provide their information as well.
-4. Review your answers carefully before submitting the form.
+1. Enter your name, your email, and your role relative to the candidate (faculty, advisor, graduate student, or staff).
+2. Enter the candidate's name and email address, plus a phone number if you have one.
+3. Describe the candidate's area of research interest and the title of the project they are being referred for, if one is set.
+4. Name the lab or university where the project is based, the department if applicable, and the faculty member or advisor who should review the referral.
+5. Use the recommendation details field to explain why the candidate is a good fit, and add any other notes for the team.
 
 ## Field-by-Field Explanation
 
-* **universityResearchProgramReferralForm** (`university_research_program_referral_form`, text, required: false): This field is not required, but it's recommended to provide a brief description of the referral purpose.
-* **FacultyAndAdvisorRecommendations** (`faculty_and_advisor_recommendations`, text, required: true): Provide a brief description of the faculty or advisor recommendation, including their name and department.
-* **labOrUniversity** (`lab_or_university`, text, required: true): Indicate whether the research is related to a lab or university project.
-* **nameOfFacultyMember** (`name_of_faculty_member`, text, required: true): Provide the name of the faculty member or researcher being referred.
-* **department** (`department`, text, required: false): If applicable, provide the department where the research project is located.
-* **email** (`email`, email, required: true): Enter the email address of the referred individual.
-* **phone** (`phone`, text, required: false): If applicable, provide the phone number of the referred individual.
-* **date** (`date`, date, required: true): Enter the date when the research project will start or has started.
-* **time** (`time`, time, required: true): Enter the time when the research project will start or has started.
-* **note** (`note`, note, required: false): Provide any additional information or comments about the referral.
-* **researchCandidateInformation** (`research_candidate_information`, text, required: false): Provide any additional information about the referred individual.
-* **researchAreaOfInterest** (`research_area_of_interest`, text, required: false): Indicate the research area of interest.
-* **researchProjectTitle** (`research_project_title`, text, required: true): Enter the title of the research project.
-* **labOrUniversity** (`lab_or_university`, text, required: true): Indicate whether the research is related to a lab or university project.
-* **nameOfFacultyMember** (`name_of_faculty_member`, text, required: true): Provide the name of the faculty member or researcher being referred.
+* **Referrer Name**: text, required. Your full name.
+* **Referrer Email**: email, required. So the program team can follow up with you.
+* **Referrer Role**: text, required. Your relationship to the candidate.
+* **Candidate Name**: text, required. The person being referred.
+* **Candidate Email**: email, required. Where the candidate can be contacted.
+* **Candidate Phone**: text, optional. A phone number for the candidate.
+* **Research Area of Interest**: text, optional. The candidate's research interest.
+* **Research Project Title**: text, required. The project the candidate is referred for.
+* **Lab or University**: text, required. Where the project is based.
+* **Department**: text, optional. The hosting department, if applicable.
+* **Faculty Member or Advisor**: text, required. Who should review the referral.
+* **Recommendation Details**: textarea, optional. Why the candidate is a good fit.
+* **Additional Notes**: textarea, optional. Anything else the team should know.
 
-## Tips
-
-* Be thorough and accurate when filling out the form.
-* Review the form carefully before submitting it.
-* If you are unsure about any field, please contact the relevant department or contact person for assistance.
+## Before Publishing
+- Confirm that the candidate has agreed to be referred before this form is used; referrals should not be submitted without the candidate's knowledge or consent.
+- This form passes information to the research program team; let the referrer know what happens after submission (who reviews it, how the candidate is contacted) so expectations are clear.
+- The candidate's contact details are personal information — keep submissions private and share them only with the staff involved in reviewing referrals.
+- Make sure the program actually has a referral process and that the faculty member field is meaningful for your workflow, so the referrer knows who the form reaches.

@@ -1,35 +1,38 @@
-# open_source_curriculum_testing_registration - Help Guide
+# Open Source Curriculum Testing Registration - Help Guide
+
 ## Purpose
-This form is used for registering open-source curriculum tests. Users need to provide information about pilots, test versions, user identifiers, contact details, and test periods to complete the form.
+
+Educators use this registration to sign up their classroom or school to test a release of the open-source curriculum and tell the maintainers how it performs with real students. It is completed by the teacher, coordinator, or homeschool educator who will run the pilot. The form records where and when the pilot runs, which grades and subjects it covers, and how often you agree to send feedback.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter the pilot name in the "Pilot Name" field.
-2. Input the test version in the "Test Version" field.
-3. Enter your user ID in the "User ID" field.
-4. Provide your contact email in the "Contact Email" field.
-5. Enter your contact phone number in the "Contact Phone" field.
-6. Select the start date of the test period in the "Start Date" field.
-7. Select the end date of the test period in the "End Date" field.
+
+1. Name your pilot, pick the curriculum version you will use, and add your portal user ID if you have an account.
+2. Enter your contact email (and optionally a phone number).
+3. Choose your start and end dates.
+4. Describe the setting: school or organisation, your role, grade bands, subject area, and estimated student count.
+5. Choose your feedback commitment and add any notes.
 
 ## Field-by-Field Explanation
-### Pilot Name (Pilot Name)
-* **Pilot Name**: Enter the name of the pilot or the person in charge of the test.
 
-### Test Version (Test Version)
-* **Test Version**: Input the version of the test you're registering.
+* **Pilot Programme Name** (`pilot_name`, text, required): A short label for your pilot so reports are easy to track.
+* **Curriculum Version** (`test_version`, text, required): Which release you will teach from — bug reports are only useful against a known version.
+* **Portal User ID** (`user_id`, number, optional): Your numeric account ID in the curriculum portal, if you have one.
+* **Contact Email** (`contact_email`, email, required): Where onboarding materials and feedback reminders are sent.
+* **Contact Phone** (`contact_phone`, text, optional): For urgent materials issues only.
+* **Pilot Start Date** (`start_date`, date, required): When you begin teaching with the curriculum.
+* **Pilot End Date** (`end_date`, date, required): When you expect to finish the tested units.
+* **School or Organisation Name** (`organization_name`, text, required): Where the pilot happens, including city.
+* **Your Role** (`participant_role`, select_one, required): Teacher, coordinator, administrator, homeschool educator, tutor, or other.
+* **Grade Bands in the Pilot** (`grade_bands`, select_multiple, required): Every band your pilot students fall into.
+* **Subject Area** (`subject_area`, text, required): What you are teaching with the materials.
+* **Estimated Number of Students** (`estimated_students`, number, optional): Rough headcount — helps maintainers size their support.
+* **Feedback Commitment** (`feedback_commitment`, select_one, required): How often you will report back; "Not sure yet" is allowed but weekly feedback gives the best data.
+* **Anything Else We Should Know** (`pilot_notes`, text, optional): Constraints, accessibility needs, or questions.
 
-### User ID (User ID)
-* **User ID**: Enter a unique identifier for the user responsible for this test.
+## Before Publishing
 
-### Contact Email (Contact Email)
-* **Contact Email**: Provide the email address where the user can be contacted for further information.
-
-### Contact Phone (Contact Phone)
-* **Contact Phone**: Enter the phone number where the user can be reached for further information.
-
-### Start Date (Start Date)
-* **Start Date**: Select the date when the test period begins. This field is optional.
-
-### End Date (End Date)
-* **End Date**: Select the date when the test period ends. This field is optional.
+* Link the current curriculum release list next to this form — registrants need to know which version strings are valid, and the form cannot validate them itself.
+* State what pilots receive in return (support channel, early access, acknowledgement) so the feedback commitment is a fair exchange rather than a one-way ask.
+* Decide whether registrations are approved manually before materials are shared, and say when applicants will hear back.
+* If student work or classroom photos might be collected during pilots, that needs its own consent process — this form covers the educator only, not students or families.
+* Review your privacy notice: the form collects educator contact details and school names; state who sees registrations and retention period.

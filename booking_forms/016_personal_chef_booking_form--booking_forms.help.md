@@ -1,28 +1,33 @@
-# Prophets Personal Chef Booking Form - Help Guide
+# Personal Chef Booking Request Form
+
 ## Purpose
-This form is designed to help clients book events with a personal chef. It captures necessary details to ensure a smooth and enjoyable experience for both the client and the chef.
+
+This form is for clients to request a personal chef for a private dinner, family gathering, or other event. It is used by the person hosting the event to share date, guest count, cuisine preferences, and location so the chef can confirm availability and propose a menu. The form collects the essentials for an initial booking conversation.
 
 ## How To Complete This Form
-1. Click on the "Submit" button to begin filling out the form.
-2. Select the "Event Type" from the dropdown menu that best describes your event.
-3. Choose the "Event Capacity" that suits your needs.
-4. Select your dietary preferences from the available options.
-5. Enter the event details, including the event name and date.
-6. Select the "Number of Guests" and "Booking Start Time" that fit your event.
-7. Choose the "Booking Duration" and "Booking Date" for the event.
-8. Select the payment method and terms that apply to your booking.
-9. Finally, add any additional details about your event in the provided text area.
+
+Enter your name, email, and phone for booking correspondence. Provide the event date, start time, guest count, event type, and service location, then add cuisine preferences, dietary restrictions, and budget if applicable before submitting any additional details about the kitchen or equipment.
 
 ## Field-by-Field Explanation
 
-* **Event Details** (`event_details`, date, required): Enter the name and date of your event. This information will help the chef prepare for your special occasion.
-* **Client Preferences** (`client_preferences`, select_one, required): Select your preferred event type, capacity, and dietary options to ensure the chef accommodates your needs.
-* **Chef Details** (`chef_details`, text, optional): If you have any special requests or instructions for the chef, please enter them here.
-* **Booking Details** (`booking_details`, select_multiple, optional): Choose the number of guests, booking start time, booking duration, and booking date for your event.
-* **Payment Details** (`payment_details`, select_one, optional): Select the payment method and terms that apply to your booking.
-* **Additional Details** (`additional_details`, text, optional): Enter any extra information about your event that the chef should be aware of.
+* **Your Name** (text, required): Booking contact and host name.
+* **Email** (email, required): For confirmation and menu discussion.
+* **Phone** (phone, required): For day-of logistics and chef coordination.
+* **Event Date** (date, required): Requested service date.
+* **Event Start Time** (time, required): When the chef should arrive or service should start.
+* **Number of Guests** (number, required): Total diners including the host. Used for shopping and pricing.
+* **Event Type** (select_one, required): Private Dinner, Family Gathering, Birthday or Celebration, Corporate Event, Cooking Lesson, or Other.
+* **Cuisine Preference** (select_one, optional): American, Italian, Mexican, Asian, Mediterranean, or Other.
+* **Dietary Restrictions or Allergies** (text, optional): List every allergy or restriction across the party. Accuracy is essential for safety.
+* **Budget Range** (text, optional): Approximate per-person or total budget to guide menu planning.
+* **Service Location** (text, required): Address or venue where the meal will be prepared and served.
+* **Additional Details** (text, optional): Kitchen access, available equipment, parking, or other requests.
+
+## Before Publishing
+
+Make clear that this is a booking request, not a confirmed reservation — availability, final menu, travel fees, and cancellation terms must be confirmed directly by the chef. Dietary and allergy information is health-related and sensitive; collect only what you need for menu planning and limit access to the chef and booking coordinator. Publish your service area, lead-time, and pricing structure near the form so clients set accurate expectations before submitting.
 
 ## Tips
-- Be as specific as possible when filling out the form to ensure the chef can meet your needs.
-- Double-check your event details for accuracy.
-- If you have any questions or need assistance with your booking, contact us at form@gic.mx.
+
+* List allergies separately from preferences so nothing is missed in menu planning.
+* Include kitchen details (gas vs. electric, oven size, parking access) to reduce pre-event questions.

@@ -1,50 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_information_request_form
+    title: Vehicle Information Request Form
     pages:
     - id: 1
-      name: vehicle_request_form
-      label: Vehicle Request Form
-      hint: null
+      name: full_name
+      label: Your Full Name
+      hint: Enter the name of the person requesting the vehicle information.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Your Email Address
+      hint: We will send the requested vehicle information to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Your Phone Number
+      hint: Optional. Only used if we need to clarify your request.
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 4
       name: vehicle_year
-      label: year
-      hint: null
-      type: select_one
-      options:
-      - '2016'
-      - '2017'
-      - '2018'
-      - '2019'
-      - '2020'
-      - '2021'
-      - '2022'
-      required: false
-    - id: 3
+      label: Vehicle Year
+      hint: The model year of the vehicle, for example 2018.
+      type: number
+      options: []
+      required: true
+    - id: 5
       name: vehicle_make
-      label: make
-      hint: null
+      label: Vehicle Make
+      hint: The manufacturer of the vehicle. If yours is not listed, choose Other and tell us in the notes.
       type: select_one
       options:
       - Toyota
       - Honda
       - Ford
-      required: false
-    - id: 4
+      - Chevrolet
+      - Nissan
+      - Other
+      required: true
+    - id: 6
       name: vehicle_model
-      label: model
-      hint: null
+      label: Vehicle Model
+      hint: The model name, such as Camry, Civic, or F-150.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: vehicle_trim
+      label: Trim Level
+      hint: Optional. The trim or package name, such as LE, Sport, or Limited, if you know it.
       type: text
       options: []
       required: false
-    - id: 5
+    - id: 8
       name: vehicle_color
-      label: color
-      hint: null
+      label: Vehicle Color
+      hint: Optional. The exterior color of the vehicle.
       type: select_one
       options:
       - Black
@@ -55,89 +72,48 @@ inputSchema:
       - Yellow
       - Gray
       required: false
-    - id: 6
-      name: vehicle_trim
-      label: trim
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: vehicle_year
-      label: engine_year
-      hint: null
-      type: select_one
-      options:
-      - '2016'
-      - '2017'
-      - '2018'
-      - '2019'
-      - '2020'
-      - '2021'
-      - '2022'
-      required: false
-    - id: 8
+    - id: 9
       name: vehicle_transmission
-      label: transmission
-      hint: null
+      label: Transmission Type
+      hint: Optional. Select the transmission if you know it.
       type: select_one
       options:
-      - Manual
       - Automatic
+      - Manual
       - Semi-Automatic
       required: false
-    - id: 9
+    - id: 10
       name: vehicle_engine_type
-      label: engine_type
-      hint: null
+      label: Engine Type
+      hint: Optional. Select the fuel or engine type if you know it.
       type: select_one
       options:
       - Gas
       - Diesel
+      - Hybrid
       - Electric
       required: false
-    - id: 10
+    - id: 11
       name: vehicle_drive_type
-      label: drive_type
-      hint: null
+      label: Drive Type
+      hint: Optional. Select the drive configuration if you know it.
       type: select_one
       options:
       - 2WD
       - 4WD
       - AWD
       required: false
-    - id: 11
-      name: vehicle_requesting_user_name
-      label: requesting_user_name
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 12
-      name: vehicle_requesting_user_phone_number
-      label: requesting_user_phone_number
-      hint: null
+      name: vehicle_vin
+      label: VIN
+      hint: Optional. The last 8 digits of the vehicle identification number, if you have it. This helps us match the exact vehicle.
       type: text
       options: []
       required: false
     - id: 13
-      name: vehicle_requesting_user_email
-      label: requesting_user_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: vehicle_requesting_user_notes
-      label: requesting_user_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: vehicle_requesting_user_vehicle_year
-      label: requesting_user_vehicle_year
-      hint: null
+      name: request_notes
+      label: Information Needed
+      hint: Tell us what information you are looking for, such as specifications, history, or valuation.
       type: text
       options: []
       required: false

@@ -1,45 +1,39 @@
 # Fitness Membership Freeze Form - Help Guide
+
 ## Purpose
-The Fitness Membership Freeze Form is used to freeze a fitness membership for a member of your gym or fitness center.
+
+This form lets a gym or fitness center member request a temporary pause of their membership, capturing the freeze start and end dates, the reason for the request, and the member's signature confirming the terms. It is filled out by the member at the front desk or online, and the fitness center uses the details to pause billing, update the member record, and keep a written record of the agreement. The information collected is also used by front desk staff to track whether each request is approved, denied, or still pending.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the reason for freezing the membership (e.g. Fitness, Non-Membership).
-2. Enter the freeze date (the date on which the membership will be frozen).
-3. Enter any additional reason or comments for freezing the membership (e.g. member is no longer active, member is on hold).
-4. Enter the member's ID.
-5. Enter the member's name.
-6. Choose the freeze status (e.g. Active, Frozen).
-7. Enter any freeze notes or additional comments.
-8. Enter the member's email (if applicable).
-9. Enter the member's phone number (if applicable).
-10. Select the freeze by status (e.g. Active, Inactive, Cancelled).
-11. Enter any additional notes or comments about the freeze by status.
+1. Enter your membership details and choose the freeze dates you are requesting.
+2. Select the reason for the freeze and add any supporting detail in the "Freeze Details" field.
+3. Review the "Billing During Freeze" selection against your membership agreement before confirming.
+4. Sign and date the form to confirm the request.
 
 ## Field-by-Field Explanation
 
-* **Freeze Membership** (`id: 1, type: select_one`): Select the reason for freezing the membership. This field will allow you to choose between Fitness and Non-Membership as the reason for freezing.
-* **Freeze Date** (`id: 2, type: date`): Enter the date on which the membership will be frozen.
-* **Reason** (`id: 3, type: note`): Enter any additional reason or comments for freezing the membership.
-* **Comments** (`id: 4, type: note`): Enter any additional comments or notes about the freeze.
-* **Member ID** (`id: 5, type: number`): Enter the member's ID number.
-* **Member Name** (`id: 6, type: text`): Enter the member's name.
-* **Freeze Status** (`id: 7, type: select_one`): Choose the freeze status for the member (e.g. Active, Frozen).
-* **Notes** (`id: 8, type: text`): Enter any additional notes or comments about the freeze status.
-* **Freeze Date Note** (`id: 9, type: note`): Enter any additional notes or comments about the freeze date.
-* **Freeze Status Note** (`id: 10, type: note`): Enter any additional notes or comments about the freeze status.
-* **Comments** (`id: 11, type: note`): Enter any additional comments or notes about the freeze.
-* **Member Email** (`id: 12, type: email`): Enter the member's email address (if applicable).
-* **Member Phone** (`id: 13, type: text`): Enter the member's phone number (if applicable).
-* **Frozen By** (`id: 14, type: number`): Enter the ID of the person who froze the membership.
-* **Freeze Date Start** (`id: 15, type: date`): Enter the start date of the freeze period.
-* **Freeze Date End** (`id: 16, type: date`): Enter the end date of the freeze period.
-* **Freeze Notes** (`id: 17, type: text`): Enter any additional notes or comments about the freeze.
-* **Freeze Status Notes** (`id: 18, type: note`): Enter any additional notes or comments about the freeze status.
-* **Member Status** (`id: 20, type: select_one`): Choose the member status (e.g. Active, Frozen, Cancelled).
-* **Member Notes** (`id: 21, type: note`): Enter any additional notes or comments about the member.
-* **Freeze By Status** (`id: 22, type: select_one`): Choose the freeze by status (e.g. Active, Inactive, Cancelled).
-* **Freeze By Status Notes** (`id: 23, type: note`): Enter any additional notes or comments about the freeze by status.
-* **Freeze By Notes** (`id: 24, type: note`): Enter any additional notes or comments about the freeze by status.
-* **Notes** (`id: 25, type: note`): Enter any additional notes or comments about the freeze.
+* **Member Full Name** (`member_name`, `text`, required): Enter your full name as it appears on your membership.
+* **Member ID** (`member_id`, `text`, required): Enter the membership ID number printed on your membership card or in your account.
+* **Member Email** (`member_email`, `email`, required): Enter the email address on file so the fitness center can confirm the freeze in writing.
+* **Member Phone** (`member_phone`, `text`, optional): Enter a phone number if you would like to be reached by phone.
+* **Freeze Start Date** (`freeze_start_date`, `date`, required): Select the date the membership freeze should begin.
+* **Freeze End Date** (`freeze_end_date`, `date`, required): Select the date the membership should resume. Check your membership agreement for the maximum freeze length.
+* **Reason for Freeze** (`freeze_reason`, `select_one`, required): Select the reason that best describes why you need to pause your membership.
+* **Freeze Details** (`freeze_details`, `text`, optional): Provide any additional detail about your freeze request, for example your expected return date.
+* **Billing During Freeze** (`billing_during_freeze`, `select_one`, optional): Select whether you want billing paused for the freeze period. Review your agreement for the policy that applies.
+* **Member Signature** (`member_signature`, `note`, required): Sign to confirm that the freeze dates and terms above are correct. A typed signature may not be legally binding.
+* **Signature Date** (`signature_date`, `date`, required): Select the date you are submitting this request.
+* **Staff Member Handling Request** (`staff_name`, `text`, optional): For front desk staff: enter the name of the staff member processing the request.
+* **Freeze Status** (`freeze_status`, `select_one`, optional): For staff: record the outcome of the request as pending, approved, or denied.
+* **Staff Comments** (`staff_comments`, `text`, optional): For staff: add any notes about the approval, billing changes, or follow-up needed.
+
+## Tips
+
+1. Submit the request before the freeze start date you are asking for so staff have time to process it.
+2. Keep a copy of your submission for your records.
+3. If you marked "Unsure" for billing, contact the front desk to confirm what happens to your payments.
+
+## Before publishing
+
+Before publishing this form, confirm that the freeze policy it describes (maximum freeze length, whether freezes are approved or automatic, and what happens to billing during a freeze) matches your actual membership agreement and club rules. If your facility is subject to local health-club or contract regulations, review the form's wording with whoever maintains your agreements. This form records the member's request and confirmation, but it is not a contract amendment by itself; your published policy should state what happens after a freeze ends, such as dues restart, promotional rates, or expiration of prepaid time. Make sure the form clearly directs members to review their agreement, since the form cannot list every policy.

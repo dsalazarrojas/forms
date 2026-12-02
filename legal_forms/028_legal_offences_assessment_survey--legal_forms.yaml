@@ -4,187 +4,129 @@ inputSchema:
     title: Legal Offences Assessment Survey
     pages:
     - id: 1
-      name: offense_type
-      label: Offence Type
-      hint: null
+      name: case_type
+      label: Case Type
+      hint: Choose the category that best describes the case being assessed.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Criminal
+      - Civil
+      - Traffic
+      - Family
+      - Employment
+      - Property
+      - Other
+      required: true
     - id: 2
       name: offence_date
-      label: Offence Date
-      hint: null
+      label: Date of the Alleged Offence
+      hint: Select the date the incident or offence is said to have occurred. Leave blank if the date is unknown.
       type: date
       options: []
       required: false
     - id: 3
       name: offence_location
-      label: Offence Location
-      hint: null
+      label: Location of the Offence
+      hint: Enter the city and state where the incident occurred, for example Austin, Texas.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: case_number
       label: Case Number
-      hint: null
+      hint: Enter the official case number assigned by the court or police department if one exists.
       type: text
       options: []
       required: false
     - id: 5
-      name: police_officer
-      label: Police Officer
-      hint: null
+      name: court_name
+      label: Court Name
+      hint: Enter the name of the court handling the case, if it has been filed.
       type: text
       options: []
       required: false
     - id: 6
-      name: court_case_number
-      label: Court Case Number
-      hint: null
+      name: docket_number
+      label: Docket Number
+      hint: Enter the docket number from the court filings, if available.
       type: text
       options: []
       required: false
     - id: 7
-      name: case_status
-      label: Case Status
-      hint: null
+      name: jurisdiction
+      label: Jurisdiction
+      hint: Enter the jurisdiction that has authority over the case, for example State of Texas.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: court_level
+      label: Court Level
+      hint: Select the level of court where the matter is pending, if known.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 8
-      name: case_outcome
-      label: Case Outcome
-      hint: null
-      type: text
-      options: []
+      - Trial court
+      - Intermediate appellate court
+      - Supreme court
+      - Not yet filed
+      - Other
       required: false
     - id: 9
-      name: case_notes
-      label: Case Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: case_status
+      label: Case Status
+      hint: Select the current status of the case.
+      type: select_one
+      options:
+      - Open and active
+      - Under investigation
+      - Pending court date
+      - On appeal
+      - Closed
+      - Other
+      required: true
     - id: 10
-      name: case_counsel
-      label: Case Counsel
-      hint: null
+      name: assigned_officer
+      label: Assigned Officer or Investigator
+      hint: Enter the name of the police officer or investigator assigned to the case, if known.
       type: text
       options: []
       required: false
     - id: 11
-      name: case_docket
-      label: Case Docket
-      hint: null
+      name: legal_representative
+      label: Legal Representative
+      hint: Enter the name of the attorney or law firm representing the party in question, if any.
       type: text
       options: []
       required: false
     - id: 12
-      name: court_name
-      label: Court Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: court_level
-      label: Court Level
-      hint: null
+      name: case_priority
+      label: Case Priority
+      hint: Set a priority for how soon this case needs attention in your assessment workflow.
       type: select_one
       options:
-      - High
       - Low
+      - Medium
+      - High
+      - Emergency
+      required: true
+    - id: 13
+      name: case_notes
+      label: Case Notes
+      hint: Add any details relevant to the assessment, such as the nature of the allegation, witnesses, or outstanding questions.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: jurisdiction
-      label: Jurisdiction
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the person completing the assessment so results can be attributed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: legal_representative
-      label: Legal Representative
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: case_jurisdiction
-      label: Case Jurisdiction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: case_type
-      label: Case Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: case_outcome
-      label: Case Outcome
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: court_docket_number
-      label: Court Docket Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: case_status
-      label: Case Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 21
-      name: case_officer
-      label: Case Officer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: case_date
-      label: Case Date
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this assessment is being completed.
       type: date
       options: []
-      required: false
-    - id: 23
-      name: case_number2
-      label: Case Number 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: case_number3
-      label: Case Number 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: case_number4
-      label: Case Number 4
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

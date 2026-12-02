@@ -1,54 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: optional_support_class_selection
+    title: Optional Support Class Selection Form
     pages:
     - id: 1
-      name: student_interest
-      label: Student Interest
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: grade_level
-      label: Grade Level
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: preferred_time
-      label: Preferred Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: preferred_time
-      label: Preferred Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: session_preferences
-      label: Session Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: school_name
-      label: School Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: student_name
       label: Student Name
-      hint: null
+      hint: Enter the full name of the student selecting a support class.
       type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Parent or Guardian Email
+      hint: Where we will send confirmation and details about the support class.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: school_name
+      label: School Name
+      hint: The school the student attends.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: grade_level
+      label: Grade Level
+      hint: Choose the student's current grade level.
+      type: select_one
+      options:
+      - Elementary School
+      - Middle School
+      - High School
+      - Other
+      required: true
+    - id: 5
+      name: support_subjects
+      label: Subjects That Need Support
+      hint: Select every subject the student would like help with.
+      type: select_multiple
+      options:
+      - Math
+      - Reading
+      - Writing
+      - Science
+      - Study Skills
+      - Other
+      required: true
+    - id: 6
+      name: preferred_time
+      label: Preferred Session Time
+      hint: Choose the time of day that works best for the support class.
+      type: select_one
+      options:
+      - Before School
+      - After School
+      - Evenings
+      - Weekends
+      - Virtual Sessions
+      required: true
+    - id: 7
+      name: interests
+      label: Interests or Goals
+      hint: Optional. Tell us what the student enjoys or hopes to improve, so we can match a good instructor.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: additional_needs
+      label: Additional Support Needs
+      hint: Optional. Describe any learning, scheduling, or accessibility needs we should know about.
+      type: note
+      options: []
+      required: false
+    - id: 9
+      name: comments
+      label: Questions or Comments
+      hint: Optional. Anything else you would like us to consider for the support class.
+      type: note
       options: []
       required: false

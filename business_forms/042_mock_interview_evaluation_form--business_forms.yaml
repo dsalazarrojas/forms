@@ -1,180 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: mock-interview-evaluation-form
+    title: Mock Interview Evaluation Form
     pages:
     - id: 1
-      name: interview_evaluation
-      label: Mock Interview Evaluation Form
-      hint: null
+      name: candidate_name
+      label: Candidate Name
+      hint: Enter the full name of the person who completed the mock interview.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: company_name
-      label: Company Name
-      hint: null
+      name: position_applied
+      label: Position Interviewed For
+      hint: Enter the job title or role the mock interview was conducted for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: interviewer_name
+      label: Interviewer Name
+      hint: Enter the name of the person who conducted the evaluation.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: interview_date
       label: Interview Date
-      hint: null
+      hint: Select the date the mock interview took place.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: interview_time
-      label: Interview Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 5
       name: interview_duration
-      label: Interview Duration
-      hint: null
+      label: Interview Duration (Minutes)
+      hint: Enter the total length of the interview in minutes (e.g., 30).
       type: number
       options: []
       required: false
     - id: 6
-      name: mock_interview_question
-      label: Mock Interview Questions
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: communication_skills
+      label: Communication Skills
+      hint: Rate the candidate's clarity, listening, and articulation.
+      type: select_one
+      options:
+      - 1 - Needs Improvement
+      - 2 - Developing
+      - 3 - Competent
+      - 4 - Strong
+      - 5 - Exceptional
+      required: true
     - id: 7
-      name: evaluation_score
-      label: Evaluation Score
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: technical_knowledge
+      label: Technical Knowledge
+      hint: Rate depth of knowledge relevant to the target role.
+      type: select_one
+      options:
+      - 1 - Needs Improvement
+      - 2 - Developing
+      - 3 - Competent
+      - 4 - Strong
+      - 5 - Exceptional
+      required: true
     - id: 8
-      name: comments_and_suggestions
-      label: Comments and Suggestions
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: problem_solving
+      label: Problem Solving
+      hint: Rate how effectively the candidate analyzed and solved the posed problems.
+      type: select_one
+      options:
+      - 1 - Needs Improvement
+      - 2 - Developing
+      - 3 - Competent
+      - 4 - Strong
+      - 5 - Exceptional
+      required: true
     - id: 9
-      name: mock_interview_score
-      label: Mock Interview Score
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: professionalism
+      label: Professionalism and Presence
+      hint: Rate punctuality, demeanor, and overall professional presentation.
+      type: select_one
+      options:
+      - 1 - Needs Improvement
+      - 2 - Developing
+      - 3 - Competent
+      - 4 - Strong
+      - 5 - Exceptional
+      required: true
     - id: 10
-      name: mock_interview_score_2
-      label: Mock Interview Score 2
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: overall_rating
+      label: Overall Performance Rating
+      hint: Give an overall rating that summarizes the interview as a whole.
+      type: select_one
+      options:
+      - 1 - Needs Improvement
+      - 2 - Developing
+      - 3 - Competent
+      - 4 - Strong
+      - 5 - Exceptional
+      required: true
     - id: 11
-      name: mock_interview_score_3
-      label: Mock Interview Score 3
-      hint: null
-      type: number
+      name: strengths
+      label: Key Strengths Observed
+      hint: Describe 2-3 specific strengths the candidate demonstrated during the interview.
+      type: text
       options: []
       required: false
     - id: 12
-      name: mock_interview_score_4
-      label: Mock Interview Score 4
-      hint: null
-      type: number
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: List concrete areas the candidate should work on before a real interview.
+      type: text
       options: []
       required: false
     - id: 13
-      name: mock_interview_score_5
-      label: Mock Interview Score 5
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: mock_interview_score_6
-      label: Mock Interview Score 6
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: mock_interview_score_7
-      label: Mock Interview Score 7
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: mock_interview_score_8
-      label: Mock Interview Score 8
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: mock_interview_score_9
-      label: Mock Interview Score 9
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: mock_interview_score_10
-      label: Mock Interview Score 10
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: mock_interview_score_11
-      label: Mock Interview Score 11
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: mock_interview_score_12
-      label: Mock Interview Score 12
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: mock_interview_score_13
-      label: Mock Interview Score 13
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: mock_interview_score_14
-      label: Mock Interview Score 14
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: mock_interview_score_15
-      label: Mock Interview Score 15
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: mock_interview_score_16
-      label: Mock Interview Score 16
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: mock_interview_score_17
-      label: Mock Interview Score 17
-      hint: null
-      type: number
+      name: next_steps
+      label: Recommended Next Steps
+      hint: Suggest follow-up actions — e.g., additional practice, resources, or a follow-up session date.
+      type: text
       options: []
       required: false

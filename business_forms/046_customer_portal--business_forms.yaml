@@ -1,65 +1,69 @@
 inputSchema:
   type: object
   properties:
-    title: customer_portal
+    title: Customer Portal Access Request
     pages:
     - id: 1
-      name: customer_portal_form_1
-      label: customer_portal_form_1_label
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as it should appear in the portal
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: company_name
+      label: Company Name
+      hint: Enter the company or organization associated with this account
       type: text
       options: []
       required: false
-    - id: 2
-      name: customer_portal_form_2
-      label: customer_portal_form_2_label
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 3
-      name: customer_portal_form_3
-      label: customer_portal_form_3_label
-      hint: null
-      type: number
+      name: email
+      label: Email Address
+      hint: Work email that will serve as your portal login
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: customer_portal_form_4
-      label: customer_portal_form_4_label
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: phone_number
+      label: Phone Number
+      hint: Phone number for account verification or support follow-up
+      type: text
+      options: []
       required: false
     - id: 5
-      name: customer_portal_form_5
-      label: customer_portal_form_5_label
-      hint: null
+      name: account_type
+      label: Account Type
+      hint: Select the type of portal access you need
+      type: select_one
+      options:
+      - Standard User
+      - Account Manager
+      - Billing Access
+      - Administrator
+      required: true
+    - id: 6
+      name: services_needed
+      label: Services Needed
+      hint: Select all services you need access to in the portal
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Order History
+      - Invoices and Billing
+      - Support Tickets
+      - Account Settings
       required: false
-    - id: 6
-      name: customer_portal_form_6
-      label: customer_portal_form_6_label
-      hint: null
+    - id: 7
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: When would you like portal access to begin
       type: date
       options: []
       required: false
-    - id: 7
-      name: customer_portal_form_7
-      label: customer_portal_form_7_label
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 8
-      name: customer_portal_form_8
-      label: customer_portal_form_8_label
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any extra context for the portal administrator, or write None
       type: note
       options: []
       required: false

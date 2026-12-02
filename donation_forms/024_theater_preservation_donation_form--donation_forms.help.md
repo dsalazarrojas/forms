@@ -1,44 +1,34 @@
-Theater Preservation Donation Form Help Guide
-=====================================
-
 # Theater Preservation Donation Form - Help Guide
 
 ## Purpose
-Theater Preservation Donation Form is used to collect donations and information from supporters for theater preservation efforts.
+
+This form collects one-time or monthly charitable gifts that fund the restoration and ongoing upkeep of our historic theater building. Supporters, patrons, and community members use it to give money, dedicate their gift to a loved one, and sign up for employer matching programs. It records the donation amount, payment method, the donor's contact details for receipts, and which staff member will acknowledge the gift.
 
 ## How To Complete This Form
 
-1.  Click on the "Fill Out the Form" button to begin filling out the form.
-2.  Select the "Donation Method" dropdown to choose the method of donation you would like to use.
-3.  Enter the "Donation Amount" in the field provided, if other than the options provided.
-4.  Enter the supporter's "Email", "Supporter Name", "Supporter City", "Supporter State", and "Supporter Zip" to ensure accurate tracking and communication.
-5.  Choose the "Assigned User" and set the "Assigned Date" and "Assigned Time" for tracking and coordination.
-6.  If necessary, fill out the "Supporter Notes" and "Donor Notes" fields for additional context.
-7.  Review and submit the form once complete.
+1. Enter your **Donation Amount** as a one-time gift, or use **Monthly Recurring Amount** if you prefer to give monthly.
+2. Choose your **Donation Method** (credit card, bank transfer, PayPal, or check by mail).
+3. Fill in your **Email Address** twice (entry plus confirmation) so your receipt reaches you.
+4. Add your name and mailing details - city, state, ZIP, and country are required; street address is optional unless you want a mailed letter.
+5. Optionally add a **Donation Dedication**, matching-gift details, or comments.
+6. Submit the form. The Assigned User, Date, and Time fields are completed by theater staff when they process your gift.
 
 ## Field-by-Field Explanation
 
-*   **Donation Amount** (`Donation Amount`, number, required): Enter the amount of the donation being made.
-*   **Donation Method** (`Donation Method`, select_one, required): Select the method of donation you would like to use, such as Credit Card, Bank Transfer, or PayPal.
-*   **Email** (`Email`, email, required): Enter the supporter's email address for tracking and communication.
-*   **Phone Number** (`Phone Number`, text, optional): Enter the supporter's phone number, if available.
-*   **Donation Note** (`Donation Note`, note, optional): Enter any additional notes about the donation, if necessary.
-*   **Supporter Name** (`Supporter Name`, text, required): Enter the supporter's name for accurate tracking and communication.
-*   **Supporter Email** (`Supporter Email`, email, required): Enter the supporter's email address for accurate tracking and communication.
-*   **Supporter Phone Number** (`Supporter Phone Number`, text, optional): Enter the supporter's phone number, if available.
-*   **Supporter Address** (`Supporter Address`, text, optional): Enter the supporter's address for accurate tracking and communication.
-*   **Supporter City** (`Supporter City`, text, required): Enter the supporter's city for accurate tracking and communication.
-*   **Supporter State** (`Supporter State`, select_one, required): Choose the supporter's state from the options provided.
-*   **Supporter Zip** (`Supporter Zip`, text, required): Enter the supporter's zip code for accurate tracking and communication.
-*   **Supporter Notes** (`Supporter Notes`, note, optional): Enter any additional notes about the supporter, if necessary.
-*   **Assigned User** (`Assigned User`, select_one, required): Choose the user assigned to this supporter for tracking and coordination.
-*   **Assigned Date** (`Assigned Date`, time, required): Select the date the supporter is assigned to.
-*   **Assigned Time** (`Assigned Time`, time, required): Select the time the supporter is assigned to.
-*   **Donation Amount (Other)** (`Donation Amount (Other)`, number, optional): Enter a custom donation amount, if other than the options provided.
-*   **Supporter Country** (`Supporter Country`, select_one, required): Choose the supporter's country from the options provided.
-*   **Supporter State (Other)** (`Supporter State (Other)`, text, optional): Enter a custom state for the supporter, if other than the options provided.
-*   **Supporter City (Other)** (`Supporter City (Other)`, text, optional): Enter a custom city for the supporter, if other than the options provided.
-*   **Supporter Address (Other)** (`Supporter Address (Other)`, text, optional): Enter a custom address for the supporter, if other than the options provided.
-*   **Supporter Notes (Other)** (`Supporter Notes (Other)`, note, optional): Enter any additional notes about the supporter, if necessary.
-*   **Supporter Zip (Other)** (`Supporter Zip (Other)`, text, optional): Enter a custom zip code for the supporter, if other than the options provided.
-*   **Supporter Country (Other)** (`Supporter Country (Other)`, text, optional): Enter a custom country for the supporter, if other than the options provided.
+*   **Donation Amount** (number, required): Your one-time gift in US dollars.
+*   **Donation Method** (select one, required): How you would like to complete your gift.
+*   **Email Address** / **Confirm Email Address** (email, required): Where your receipt and thank-you note are sent.
+*   **Phone Number** / **Mobile Phone Number** (text, optional): Only if you would like a call or restoration updates.
+*   **Donation Dedication** (note, optional): A dedication or message, such as "In memory of a loved one."
+*   **Full Name** (text, required): Your name as it should appear in donor records.
+*   **Street Address** (text, optional): Needed only for a mailed acknowledgment letter.
+*   **City**, **Supporter State**, **ZIP Code**, **Supporter Country** (required): Your mailing location; "(Other)" fields cover states, countries, or postal codes not in the lists.
+*   **Employer or Matching Gift Details** (note, optional): Tell us about employer matching so we can process it.
+*   **Monthly Recurring Amount** (number, optional): The monthly figure if you are setting up a recurring gift.
+*   **Assigned User / Assigned Date / Assigned Time**: Staff-use fields for routing and acknowledging the donation.
+*   **Additional Comments** (note, optional): Anything else we should know.
+*   **Internal Office Notes** (note): Staff use only - leave blank.
+
+## Before publishing
+
+This form does not by itself make gifts tax-deductible: deductibility depends on this organization's own tax-exempt status, and donors should consult a tax advisor for their situation. No card numbers are collected here - payments are completed through the selected method after submission, so confirm your payment processor and receipt-issuance workflow before going live. Update the Assigned User options to match your actual staff roles, and review the state and country lists if you expect significant international giving.

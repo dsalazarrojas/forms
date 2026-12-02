@@ -14,7 +14,7 @@ To complete this form, follow these steps:
 ## Field-by-Field Explanation
 
 * **Event Info** (`event_info`, text, required/optional): Enter a brief description or title of the event.
-* **RSVP Status** (`rsvp_status`, select_one, required/optional): Select whether you will attend (`True`), not attend (`False`), or have a Maybe status.
+* **RSVP Status** (`rsvp_status`, select_one, required/optional): Select whether you will attend (Yes), not attend (No), or have a Maybe status.
 * **Guest Names** (`event_guests`, select_multiple, required/optional): Select any additional guests who will be attending with you.
 * **Contact Email** (`contact_email`, email, required/optional): Enter a valid email address for contact purposes.
 * **Contact Phone** (`contact_phone`, text, required/optional): Enter a phone number for contact purposes.

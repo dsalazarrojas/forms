@@ -1,31 +1,30 @@
-> **thinking** 
-This form is used to register members for the Culinary Club. The form gathers information about the member's name, email address, phone number, address, and preferences for club activities. The club offers various activities, and members are encouraged to specify their interests. However, the "signup" field is actually a misnomer, as it doesn't relate to the actual club membership sign-up. It seems like it was added as an option but doesn't serve a purpose in the provided YAML. I'll assume it's an error and not include it in the final guide. 
-> **thinking** 
-
 # Culinary Club Membership Form - Help Guide
+
 ## Purpose
-This guide explains how to complete the Culinary Club Membership Form, a registration form for joining the Culinary Club.
+This form registers new members for a culinary club and collects the details needed to plan activities around their interests. It gathers the member's contact information, cooking skill level, preferred activities, and any dietary preferences the club should respect. The information lets club organizers group members by interest and skill and tailor events to what members actually want.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your name in the "name" field.
-2. Indicate your interest in activities by selecting the relevant options in the "activities" field.
-3. Enter your email address in the "email" field.
-4. Enter your phone number in the "phone" field.
-5. Provide your address in the "address" field.
-6. Specify your preferences for club activities by selecting the relevant options in the "preferences" field.
+1. Enter your full name and a valid email address for club communications.
+2. Add a phone number or mailing address if you want to be reached that way.
+3. Choose your cooking skill level and the activities you want to participate in.
+4. Select any dietary preferences and add any extra information, then submit.
 
 ## Field-by-Field Explanation
-* **Name** (`name`, text, **Required**): Enter your full name.
-* **Activities** (`activities`, select_multiple, **Optional**): Select the activities you're interested in participating in (e.g., cooking classes, potluck events).
-* **Email** (`email`, email, **Required**): Enter your valid email address (e.g., [your.name@example.com](mailto:your.name@example.com)).
-* **Phone** (`phone`, text, **Optional**): Enter your phone number (e.g., 123-456-7890).
-* **Address** (`address`, text, **Optional**): Enter your address (e.g., 123 Main St, Anytown, USA).
-* **Preferences** (`preferences`, select_multiple, **Optional**): Select the activities you'd like to participate in (e.g., baking, grilling, etc.).
+* **Full Name** (`full_name`, text, required): Your name as you want it on the membership list.
+* **Email Address** (`email`, email, required): Where membership updates and event invitations are sent.
+* **Phone Number** (`phone`, text, optional): A contact number if the club needs to reach you directly.
+* **Mailing Address** (`address`, text, optional): Your address if you want printed club materials.
+* **Cooking Skill Level** (`skill_level`, select, required): Beginner, intermediate, advanced, or professional.
+* **Activity Interests** (`interests`, multi-select, required): The club activities you want to join.
+* **Dietary Preferences** (`dietary_preferences`, multi-select, optional): Dietary needs the club should keep in mind for events.
+* **Additional Information** (`member_notes`, text, optional): Anything else the club should know.
 
 ## Tips
-* Make sure to fill in all required fields (Name, Email).
-* Double-check your email address for accuracy.
-* For activities and preferences, select all options that apply.
-* If you're unsure about any field, please contact the club administrators for assistance.
+- Select every activity you are interested in so the organizers can match you to events.
+- List any dietary needs up front so event planning can account for them.
+- Confirm your email address is correct, since it is the main channel for club updates.
+
+## Before publishing
+- Confirm the activity options match the events the club actually runs before they are offered as choices.
+- Decide how dietary and contact information is stored and who can view it, in line with your local data privacy rules.
+- Clarify any membership fee or application review process in the confirmation so the form does not imply instant membership.

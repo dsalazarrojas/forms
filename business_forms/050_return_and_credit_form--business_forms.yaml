@@ -1,194 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: return_and_credit_form
+    title: Return And Credit Request
     pages:
     - id: 1
-      name: return_and_credit_form_page
-      label: return_and_credit_form
-      hint: null
+      name: order_number
+      label: Order Or Invoice Number
+      hint: Number from your confirmation email or receipt.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: return_page
-      label: return_page
-      hint: null
-      type: select_multiple
-      options:
-      - Refund
-      - Partial Refund
-      - Store Credit
-      required: false
-    - id: 3
-      name: return_reason
-      label: return_reason
-      hint: null
+      name: customer_name
+      label: Your Name
+      hint: Name as it appeared on the order.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: customer_email
+      label: Email Address
+      hint: Where return instructions and status updates are sent.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: return_date
-      label: return_date
-      hint: null
-      type: date
+      name: phone_number
+      label: Phone Number
+      hint: Optional backup contact for quick questions.
+      type: text
       options: []
       required: false
     - id: 5
-      name: credit_amount
-      label: credit_amount
-      hint: null
+      name: item_name_sku
+      label: Item Name Or SKU
+      hint: The specific product you are returning.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: quantity_returning
+      label: Quantity Returning
+      hint: How many units this request covers.
       type: number
       options: []
-      required: false
-    - id: 6
-      name: credit_method
-      label: credit_method
-      hint: null
-      type: select_one
-      options:
-      - Cash
-      - Check
-      - Credit Card
-      required: false
+      required: true
     - id: 7
-      name: return_comment
-      label: return_comment
-      hint: null
-      type: text
+      name: purchase_date
+      label: Purchase Date
+      hint: Date on your receipt, used to check the return window.
+      type: date
       options: []
       required: false
     - id: 8
-      name: seller_comment
-      label: seller_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: buyer_response
-      label: buyer_response
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: return_status
-      label: return_status
-      hint: null
+      name: return_reason
+      label: Reason For Return
+      hint: Pick the closest match so we route your request correctly.
       type: select_one
       options:
-      - Open
-      - Closed
-      required: false
-    - id: 11
-      name: status_comment
-      label: status_comment
-      hint: null
-      type: text
+      - Arrived damaged
+      - Defective or not working properly
+      - Wrong item received
+      - Not as described
+      - Arrived too late
+      - No longer needed
+      - Ordered by mistake
+      required: true
+    - id: 9
+      name: resolution_requested
+      label: Resolution Requested
+      hint: What you would like to happen.
+      type: select_one
+      options:
+      - Refund to original payment method
+      - Store credit
+      - Replacement of the same item
+      - Exchange for a different item
+      required: true
+    - id: 10
+      name: amount_expected
+      label: Amount Expected
+      hint: Your estimate before review. The final amount is confirmed after inspection.
+      type: number
       options: []
       required: false
+    - id: 11
+      name: packaging_condition
+      label: Packaging Condition
+      hint: Helps us set expectations for restocking or disposal.
+      type: select_one
+      options:
+      - Unopened, original packaging
+      - Opened but complete with all accessories
+      - Used
+      - Packaging damaged
+      required: false
     - id: 12
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
+      name: additional_details
+      label: Additional Details
+      hint: Anything else about the issue, such as when the defect first appeared.
+      type: text
       options: []
       required: false
     - id: 13
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How we should reach you with questions.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either
       required: false
     - id: 14
-      name: created_at
-      label: created_at
-      hint: null
-      type: time
+      name: office_notes
+      label: Office Use Notes
+      hint: Staff only. RMA number, inspection outcome, and approval reference.
+      type: note
       options: []
-      required: false
-    - id: 15
-      name: updated_at
-      label: updated_at
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: deleted_at
-      label: deleted_at
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: created_by
-      label: created_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: updated_by
-      label: updated_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: deleted_by
-      label: deleted_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: updated_user_id
-      label: updated_user_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: deleted_user_id
-      label: deleted_user_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: created_user_id
-      label: created_user_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: deleted_at_included
-      label: deleted_at_included
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 24
-      name: updated_at_included
-      label: updated_at_included
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: created_at_included
-      label: created_at_included
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

@@ -1,47 +1,36 @@
-# service_report_form - Help Guide
+# Air Conditioning Service Report - Help Guide
 ## Purpose
-The Service Report Form is a document used to capture and track information about services performed on equipment.
+This form records a completed service visit on an air conditioning system, so your team has a single record of what was done, when, and by whom. Service technicians and their supervisors fill it out after finishing a maintenance or repair job on a customer's unit. It captures the customer and system details, the dates of the last and next service, the technician's notes, and who submitted the report.
 
 ## How To Complete This Form
-- Start by entering the customer's details, including their name and email address (if applicable).
-- Enter the details of the equipment being serviced, including the air conditioning system ID and its status (active/inactive).
-- Record the date and time of the last service performed on the equipment.
-- Enter notes about the next scheduled service and any notes from the technician.
-- Select the status of the equipment (new, refurbished, used, or obsolete).
-- Add any additional comments.
-- Finally, enter your details and submit the report.
+- Fill out all required fields, denoted by an asterisk (\*).
+- Enter the customer and air conditioning system details first, then the service dates and technician notes.
+- Refer to the Field-by-Field Explanation below if you are unsure what a field is asking for.
 
 ## Field-by-Field Explanation
-
-* **Service Report Form** (`1`, `text`, required/optional): Enter a brief description of the report.
-* **Customer** (`2`, `text`, required/optional): Enter the customer's name.
-* **Email** (`3`, `email`, required/optional): Enter the customer's email address (if applicable).
-* **Phone** (`4`, `text`, required/optional): Enter the customer's phone number.
-* **Air Conditioning System ID** (`5`, `number`, required/optional): Enter the ID number of the air conditioning system.
-* **Last Service Date** (`6`, `date`, required/optional): Enter the date of the last service performed on the equipment.
-* **Next Service Schedule** (`7`, `date`, required/optional): Enter the date of the next scheduled service.
-* **Next Service Notes** (`8`, `note`, required/optional): Enter notes about the next scheduled service.
-* **Technician** (`9`, `text`, required/optional): Enter the name of the technician who performed the service.
-* **Technician Notes** (`10`, `note`, required/optional): Enter notes from the technician about the service performed.
-* **Equipment Status** (`11`, `select_one`, required/optional): Select the status of the equipment (active/inactive).
-* **Equipment Status** (`12`, `text`, required/optional): Enter any additional notes about the equipment status.
-* **Equipment Condition** (`13`, `select_multiple`, required/optional): Select the condition of the equipment (new, refurbished, used, or obsolete).
-* **Comments** (`14`, `note`, required/optional): Enter any additional comments.
-* **Submitted By** (`15`, `text`, required/optional): Enter your name.
-* **Submitted Date** (`16`, `date`, required/optional): Enter the date you submitted the report.
-* **Submitted Time** (`17`, `time`, required/optional): Enter the time you submitted the report.
-* **Submitted User** (`18`, `text`, required/optional): Enter your name.
-* **Submitted User Email** (`19`, `email`, required/optional): Enter your email address (if applicable).
-* **Submitted User Phone** (`20`, `text`, required/optional): Enter your phone number.
-* **Submitted User Name** (`21`, `text`, required/optional): Enter your name.
-* **Submitted User Department** (`22`, `text`, required/optional): Enter your department.
-* **Submitted User Title** (`23`, `text`, required/optional): Enter your title.
-* **Submitted User Job Title** (`24`, `text`, required/optional): Enter your job title.
-* **Submitted User Notes** (`25`, `note`, required/optional): Enter any additional notes.
+* **Customer Name**: Enter the name of the customer or company the equipment belongs to. Use the name that appears on their account or work order.
+* **Customer Email**: Enter the customer's email address if they should receive a copy of the report. Optional if no copy is needed.
+* **Customer Phone**: Enter the customer's phone number in case follow-up contact is needed.
+* **Air Conditioning System ID**: Enter the ID number of the system that was serviced. This links the report to the correct unit in your records.
+* **Last Service Date**: Enter the date the system was last serviced before this visit. If this is the first service on record, use the install or handover date.
+* **Next Service Schedule**: Enter the date the system should be serviced next. Leave blank if no follow-up is planned.
+* **Next Service Notes**: Add reminders, tasks, or recommended work to carry into the next scheduled service.
+* **Technician Name**: Enter the name of the technician who actually performed the service.
+* **Technician Notes**: Describe the work performed, what you observed, and any parts used or replaced. Be specific so the notes are useful for the next technician.
+* **Equipment Status**: Select whether the system is "Active" (in service) or "Inactive" (out of service) after this visit.
+* **Equipment Condition**: Select the overall condition of the system after the service: New, Refurbished, Used, or Obsolete.
+* **Comments**: Add any additional observations or context not covered by the fields above.
+* **Submitted By**: Enter the name of the person submitting this report.
+* **Submitted Date**: Enter the date this report was submitted.
+* **Submitted Time**: Enter the time this report was submitted.
 
 ## Tips
-- Double-check all fields for accuracy before submission.
-- Use the correct format for dates and times.
-- Avoid using ambiguous or unclear language in comments and notes. 
+- Double-check the System ID and dates for accuracy before submitting.
+- Write technician notes as if the next technician will rely on them to finish the job.
+- If the equipment has an outstanding safety issue, flag it in the Comments field rather than only in the notes.
 
-Please note that some fields are marked as "required" but this does not necessarily mean they are required for the form to be submitted. It is intended to indicate that the field contains information that is critical for the report to be processed properly.
+## Before Publishing
+- This form records service history that may support warranty claims and maintenance schedules. Confirm your team's process for filing completed reports so the history stays complete and in order.
+- Do not add signature or certification fields claiming regulatory compliance (for example, refrigerant handling or safety certifications) unless your organization actually holds those credentials and the form is part of the required process.
+- If a service visit identifies a condition that could make the unit unsafe to operate, make sure the report makes the customer aware of it and that your team follows your own escalation process.
+- Keep technician and next-service notes clear enough that a different technician can act on them without calling the original reporter.

@@ -1,39 +1,48 @@
-# Precautionary Coronavirus Liability Release Form - Help Guide
+# Precautionary Coronavirus Liability Release Form
+
 ## Purpose
-This form is used to release a patient's liability for medical treatment related to COVID-19, including acknowledging the risks associated with the virus, listing any medical conditions or symptoms, and providing information about insurance coverage and medical care.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+This form collects a signed acknowledgment of the risks associated with COVID-19 along with a short screening of the person's current symptoms and medical history. Hospital registration or intake staff typically review it with the person before treatment, and the person signs to confirm they understand the statements. It collects the person's name and signature, acknowledgment of COVID-19 risk, current symptoms, insurance and emergency-contact details, and the hospital and doctor information relevant to the visit.
 
-1.  Read and agree to the customer agreement section.
-2.  Acknowledge your understanding of the risks associated with COVID-19.
-3.  Indicate whether you have any medical conditions or not.
-4.  List any symptoms you are experiencing.
-5.  Confirm your insurance status.
-6.  Provide information about your emergency contact.
-7.  Confirm whether you have any medical attention or assistance available.
-8.  Enter the hospital's contact information.
+## How to Complete This Form
+
+Read each statement and section before answering. Only the items that you can answer confidently should be completed; where the form asks for hospital or doctor details you do not know, leave those fields blank. Sign only after you have read and understood the form.
 
 ## Field-by-Field Explanation
 
-* **Customer Agreement** (`customer_agreement`, required): Please read and agree to this section to acknowledge that you understand the risks associated with COVID-19 and the terms of the form.
-* **Acknowledge that you understand the risk of COVID-19** (`customer_agreement`, required): This is a selection of statements to confirm your understanding of the risks associated with COVID-19.
-* **Medical Condition** (`medical_condition`, required): Please select whether you have any medical conditions or not.
-* **Symptoms** (`symptoms`, required): List any symptoms you are experiencing related to COVID-19.
-* **Insurance** (`insurance`, required): Confirm whether you have insurance coverage or not.
-* **Emergency Contact** (`emergency_contact`, required): Provide the name and contact information of your emergency contact.
-* **Medical Attention/Assistance** (`medical_attention`, required): Confirm whether you have any medical attention or assistance available.
-* **Hospital Name** (`hospital_name`, required): Enter the name of the hospital where you will be receiving treatment.
-* **Doctor Name** (`doctor_name`, required): Enter the name of your doctor.
-* **Doctor License** (`doctor_license`, required): Enter your doctor's license number or identifier.
-* **Doctor Phone** (`doctor_phone`, required): Enter your doctor's phone number.
-* **Doctor Email** (`doctor_email`, required): Enter your doctor's email address.
-* **Hospital Contact** (`hospital_contact`, required): Enter the contact information for the hospital.
-* **Hospital Fax** (`hospital_fax`, optional): Enter the hospital's fax number.
-* **Hospital Insurance Provider** (`hospital_insurance_provider`, optional): Enter the hospital's insurance provider information.
-* **Alternate Hospital Address** (`hospital_address_2`, optional): Enter the hospital's alternate address.
-* **Hospital Phone** (`hospital_phone`, optional): Enter the hospital's phone number.
-* **Hospital Email** (`hospital_email`, required): Enter the hospital's email address.
-* **Date Signature** (`date_signature`, required): Enter the date and time of your signature.
+* **Customer Name (Signature)**: Your full name, typed to confirm you have read and agree to this form.
+* **Acknowledge That You Understand the Risk of COVID-19**: Select each statement that applies to confirm you understand the risks associated with COVID-19.
+* **Do You Have Any Medical Conditions?**: Select Yes if you have any pre-existing medical conditions.
+* **Symptoms**: Select any symptoms you are currently experiencing.
+* **Other Medical Conditions**: Any conditions not listed above.
+* **Do You Have Insurance?**: Select Yes if you have health insurance coverage.
+* **Insurance Provider**: The name of your insurance provider, if you have one.
+* **Medical History Concerns**: Any medical history or health issues you are concerned about.
+* **Emergency Contact**: The name of a person to contact in an emergency.
+* **Emergency Contact Phone**: A phone number for your emergency contact, including the area code.
+* **Do You Have Any Medical Attention or Assistance Available?**: Select Yes if you have access to medical attention or assistance if needed.
+* **Hospital Name**: The name of the hospital or facility involved.
+* **Hospital Address**: The street address of the hospital or facility.
+* **Doctor Name**: The name of the doctor involved in your care.
+* **Doctor License Number**: The doctor's license number, only if you know it.
+* **Doctor Phone**: The doctor's phone number, if you have it.
+* **Doctor Email**: The doctor's email address, if you have it.
+* **Hospital Contact**: A contact person at the hospital, if you know one.
+* **Hospital Fax**: The hospital's fax number, if needed.
+* **Hospital License Number**: The facility's license number, only if you know it.
+* **Hospital Insurance Provider**: The insurer the hospital works with, only if you know it.
+* **Alternate Hospital Address**: An alternate address for the hospital or facility, if applicable.
+* **Hospital Phone**: The hospital's phone number, if you have it.
+* **Hospital Email**: The hospital's email address, if you have it.
+* **Signature Date**: The date you are signing this form.
 
-Note: Please ensure to fill out all required fields accurately and thoroughly.
+## Before Publishing
+
+This form touches medical screening and liability, so it must be reviewed before real use. It is a template only — it is not legal advice, and signing it does not guarantee any release is legally enforceable in your jurisdiction. Have an attorney who is licensed where you operate review the acknowledgment language, and make sure it complies with local laws and regulations governing liability waivers, health screening, and patient privacy. Confirm with qualified staff that the symptom list is current and consistent with official health guidance, and decide how to handle a person who selects symptoms that warrant isolation or further screening. Store responses securely, keep them only as long as your policy requires, and never represent to patients that this form is required by law or that it provides legal protection beyond what a reviewed, enforceable agreement provides.
+
+## Tips
+
+- Read every statement before signing, and do not sign for another person.
+- Answer the symptom and medical-condition questions truthfully; they are used for screening.
+- Leave hospital and doctor detail fields blank if you do not have that information.
+- Keep a copy of the signed form for your records.

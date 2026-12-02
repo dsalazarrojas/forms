@@ -1,64 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: downline_application_form
+    title: Downline Distributor Application Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on your government-issued ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it appears on your government-issued ID.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your primary email address for application updates and account correspondence.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter your mobile or daytime phone number including area code.
       type: text
       options: []
       required: true
     - id: 5
+      name: sponsor_name
+      label: Sponsor or Upline Name
+      hint: Enter the name of the person who referred you, if applicable. Leave blank if none.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: sponsor_id
+      label: Sponsor ID
+      hint: Enter your sponsor's distributor ID if you have it. Leave blank if you do not know it.
+      type: text
+      options: []
+      required: false
+    - id: 7
       name: business_type
-      label: Business Type
-      hint: null
+      label: Business Interest
+      hint: Choose the area that best describes what you plan to focus on as a distributor.
       type: select_one
       options:
-      - Service
-      - Product
+      - Product Sales
+      - Service Referrals
+      - Recruiting and Team Building
       - Other
       required: true
-    - id: 6
-      name: business_details
-      label: Business Details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 8
+      name: business_details
+      label: Tell Us About Your Background
+      hint: Briefly describe your relevant experience, skills, or why you want to join. Two to four sentences is enough.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: business_name
       label: Business Name
-      hint: null
+      hint: If you operate under a registered business name, enter it here. Leave blank if you are applying as an individual.
       type: text
       options: []
+      required: false
+    - id: 10
+      name: contact_address
+      label: Mailing Address
+      hint: Enter your full mailing address for account and shipping correspondence.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: agreement
+      label: Agreement to Terms
+      hint: Confirm that you have read the distributor agreement and understand this application does not guarantee acceptance.
+      type: select_one
+      options:
+      - I have read and agree to the distributor terms
+      - I do not agree
       required: true

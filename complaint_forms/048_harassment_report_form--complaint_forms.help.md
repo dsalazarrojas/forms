@@ -1,33 +1,36 @@
-# Harassment Report Form - Help Guide
+# Workplace Harassment Report Form - Help Guide
+
 ## Purpose
-The Harassment Report Form is used to report incidents of harassment that have occurred within the company or organization. The form is designed to gather information about the incident and provide a clear and concise way to report such incidents.
+Employees and other people working with an organization use this form to report behavior they experienced as harassment or mistreatment. It collects the reporter's contact details, when and where the incident happened, a description of what occurred, the people involved, and any witnesses or supporting evidence. The report is meant to give the organization's designated reviewers the facts they need to respond to the situation.
 
 ## How To Complete This Form
-
-1. Please select the reported_by field and fill in your name and title to identify yourself as the person reporting the incident.
-2. Enter the incident_date field with the date the incident occurred.
-3. Enter the incident_time field with the time the incident occurred.
-4. Enter the incident_location field with the location where the incident occurred.
-5. In the details field, provide a detailed description of what happened.
-6. If there were any witnesses, enter their names in the witnesses_names field. 
-7. If you have any contact information for the witnesses, enter it in the witnesses_contacts field.
-8. For the reported_to field, enter the department or unit that should be notified about the incident.
-9. Select the department field to indicate if the incident is related to a specific department.
-10. If you want to follow up on the incident, select the follow_up field.
-11. If you have any additional contact information for the department, enter it in the department_contacts field.
-12. Finally, if you want to contact the prophets (presumably a team or group of people), enter their contact information in the prophets_contacts field.
+1. Fill in your name, email, and role so the report can be routed and follow-up is possible.
+2. Provide the date, time, location, and a clear description of what happened.
+3. Name the people involved and any witnesses, attach supporting evidence if you have it, and submit.
 
 ## Field-by-Field Explanation
 
-* **reported_by** (`reported_by`, `text`, required): Enter your name and title to identify yourself as the person reporting the incident.
-* **incident_date** (`incident_date`, `date`, required): Enter the date the incident occurred.
-* **incident_time** (`incident_time`, `time`, required): Enter the time the incident occurred.
-* **incident_location** (`incident_location`, `text`, required): Enter the location where the incident occurred.
-* **details** (`details`, `text`, required): Provide a detailed description of what happened.
-* **prophets_names** (`prophets_names`, `select_multiple`, required): List the names of any witnesses who saw or heard the incident.
-* **witnesses_contacts** (`witnesses_contacts`, `text`, required): Enter any contact information for the witnesses.
-* **reported_to** (`reported_to`, `text`, required): Enter the department or unit that should be notified about the incident.
-* **department** (`department`, `select_one`, required): Indicate if the incident is related to a specific department.
-* **department_contacts** (`department_contacts`, `text`, required): Enter any contact information for the department.
-* **follow_up** (`follow_up`, `select_one`, required): Select if you want to follow up on the incident.
-* **prophets_contacts** (`prophets_contacts`, `text`, required): Enter any contact information for the prophets.
+* **Your Full Name** (`reporter_name`, text, required): Enter your name. This is kept confidential and shared only with the people who need to review the report.
+* **Your Email** (`reporter_email`, email, required): Enter the email address where we can reach you with questions about this report.
+* **Your Phone** (`reporter_phone`, text, optional): A phone number where we can reach you if email is not practical.
+* **Your Role** (`reporter_role`, select_one, required): Select your role so the report can be routed to the right team. Options are Employee, Contractor, Intern, Volunteer, and Other.
+* **Date of Incident** (`incident_date`, date, required): Enter the date the incident occurred.
+* **Time of Incident** (`incident_time`, time, optional): An approximate time is fine if you do not remember exactly.
+* **Location** (`incident_location`, text, required): Where did the incident occur? For example, the office, a parking lot, a remote call, or a client site.
+* **Description of Incident** (`incident_details`, text, required): Describe what happened, what was said or done, and any patterns or earlier occurrences you are aware of.
+* **Individual(s) Involved** (`individuals_involved`, text, required): Enter the names of the person or people whose behavior you are reporting, and anyone else present.
+* **Witnesses** (`witnesses`, text, optional): Enter the names and contact details of anyone who saw or heard the incident.
+* **Have You Reported This Before?** (`prior_report`, select_one, optional): This helps us connect your report to any existing case. Options are "Yes, to my manager", "Yes, to HR", "Yes, to someone else", and "No".
+* **Supporting Evidence** (`evidence_link`, text, optional): Paste a link to any relevant emails, messages, or documents that support your report.
+
+## Before publishing
+- Make sure submissions go only to designated and trained reviewers (for example, a specific HR role or intake team), not to a shared inbox that everyone can read.
+- Decide and document how you handle confidentiality and anonymity. State your actual policy on the form or near it, and do not promise outcomes such as guaranteed action against the person named.
+- This form is a reporting mechanism, not a legal filing. Publish your organization's real harassment policy alongside it, and do not describe the form as compliant with a specific law unless your legal team has confirmed it.
+- Be careful with the form's visible title and notification subjects so they do not reveal the report's subject matter to unintended recipients.
+- Keep submissions for the retention period required by your organization and applicable law, and restrict access to those records.
+
+## Tips
+* Describe the incident as concretely as you can, including dates and what was said or done, since that helps reviewers respond accurately.
+* List witnesses and their contact details if you are comfortable doing so; their accounts can be important.
+* If you prefer to discuss the situation before deciding how to proceed, consider contacting the designated review team directly instead of submitting a formal report.

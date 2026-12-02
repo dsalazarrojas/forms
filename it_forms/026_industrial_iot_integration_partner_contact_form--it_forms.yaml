@@ -1,142 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_iot_integration_partner_contact_form
+    title: Industrial IoT Integration Partner Contact Form
     pages:
     - id: 1
-      name: user_input
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your first name, so the integration team knows who to address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: organization
-      label: organization
-      hint: null
+      label: Organization
+      hint: Your company or organization name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: job_title
-      label: job_title
-      hint: null
+      label: Job Title
+      hint: Your role within the organization, so we understand who we are talking to.
       type: text
       options: []
       required: false
     - id: 5
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Work Email
+      hint: An email address we can use to reach you about the integration.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Phone Number
+      hint: Optional phone number if you prefer to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 7
       name: partner_inquiry
-      label: partner_inquiry
-      hint: null
+      label: Partnership Inquiry
+      hint: Tell us what you are looking for in an industrial IoT integration partnership.
       type: text
       options: []
       required: false
     - id: 8
       name: technical_capable
-      label: technical_capable
-      hint: null
+      label: Technical Capabilities
+      hint: Highlight any technical capabilities or protocols your solution supports, such as MQTT, OPC UA, or Modbus.
       type: text
       options: []
       required: false
     - id: 9
       name: industrial_automation
-      label: industrial_automation
-      hint: null
+      label: Industrial Automation Experience
+      hint: Describe any industrial automation background or use cases relevant to your solution.
       type: text
       options: []
       required: false
     - id: 10
       name: collaboration_lead
-      label: collaboration_lead
-      hint: null
+      label: Collaboration Lead Role
+      hint: Select the role of the person at your organization who will lead this collaboration.
       type: select_one
       options:
-      - Collaboration Lead Type
-      - Another Type
+      - Integration Engineer
+      - Product Manager
+      - Executive Sponsor
+      - Other
       required: true
     - id: 11
       name: lead_source
-      label: lead_source
-      hint: null
+      label: How Did You Hear About Us
+      hint: Tell us how you learned about this program, such as a conference, a referral, or our website.
       type: text
       options: []
       required: false
     - id: 12
       name: integration_request
-      label: integration_request
-      hint: null
+      label: Integration Request
+      hint: Describe any specific integration you would like to discuss with our team.
       type: text
       options: []
       required: false
     - id: 13
       name: lead_status
-      label: lead_status
-      hint: null
-      type: select_multiple
+      label: Partnership Stage
+      hint: Select the option that best describes where your organization is today.
+      type: select_one
       options:
-      - Lead Status
-      - Another Status
+      - Exploring Options
+      - Planning Integration
+      - Ready to Integrate
       required: true
     - id: 14
       name: lead_date
-      label: lead_date
-      hint: null
+      label: Preferred Integration Start Date
+      hint: When your organization would like to begin the integration, if known.
       type: date
       options: []
       required: false
     - id: 15
       name: lead_time
-      label: lead_time
-      hint: null
+      label: Preferred Integration Start Time
+      hint: Time of day that works best for an initial technical discussion.
       type: time
       options: []
       required: false
     - id: 16
       name: notes
-      label: additional_notes
-      hint: null
+      label: Additional Notes
+      hint: Anything else the integration team should know about your partnership inquiry.
       type: note
       options: []
       required: false
     - id: 17
       name: lead_owner
-      label: lead_owner
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: lead_time
-      label: lead_time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: lead_source
-      label: lead_source
-      hint: null
+      label: Partnership Point of Contact
+      hint: Name of the person at your organization responsible for shepherding this partnership.
       type: text
       options: []
       required: false

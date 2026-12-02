@@ -1,116 +1,139 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: real_estate_seller_information
+    title: Home Seller Information Request
     pages:
     - id: 1
-      name: seller_name
-      label: real_estate_seller_name
-      hint: null
-      type: text
+      name: what_happens_next
+      label: What Happens After You Submit
+      hint: A listing agent reviews your property details and contacts you within two business days to schedule a walkthrough and prepare a market assessment.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: number
+      name: seller_name
+      label: Your Name
+      hint: The name we should use when contacting you about the property.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: seller_email
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Include the area code; this is usually the fastest way to reach you.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: email_address
+      label: Email Address
+      hint: We send your market assessment and appointment confirmation here.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: property_address
-      label: property_address
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: property_type
-      label: property_type
-      hint: null
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How would you like us to reach you?
       type: select_one
       options:
-      - Residential
-      - Commercial
-      - Mixed Use
+      - Phone call
+      - Text message
+      - Email
       required: false
     - id: 6
-      name: property_status
-      label: property_status
-      hint: null
-      type: select_multiple
-      options:
-      - For Sale
-      - Rented
-      - Leased
-      required: false
-    - id: 7
-      name: property_description
-      label: property_description
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Street address, city, state, and ZIP code of the property you want to sell.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: property_type
+      label: Property Type
+      hint: The category that best describes the property.
+      type: select_one
+      options:
+      - Single-family home
+      - Condominium or apartment
+      - Townhouse
+      - Multi-family
+      - Land or lot
+      - Commercial
+      required: true
     - id: 8
-      name: date_of_sale
-      label: date_of_sale
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: occupancy_status
+      label: Occupancy Status
+      hint: Who currently lives in or uses the property?
+      type: select_one
+      options:
+      - Owner occupied
+      - Tenant occupied
+      - Vacant
+      required: true
     - id: 9
-      name: sale_price
-      label: sale_price
-      hint: null
-      type: number
-      options: []
+      name: property_condition
+      label: Current Condition
+      hint: An honest answer helps the agent set realistic expectations.
+      type: select_one
+      options:
+      - Move-in ready
+      - Minor updates needed
+      - Major renovations needed
+      - Selling as-is
       required: false
     - id: 10
-      name: seller_agreement
-      label: seller_agreement
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: timeline_to_sell
+      label: Timeline To Sell
+      hint: When would you ideally close a sale?
+      type: select_one
+      options:
+      - Within 30 days
+      - One to three months
+      - Three to six months
+      - Six months or more
+      - Just exploring options
+      required: true
     - id: 11
-      name: contact_person
-      label: contact_person
-      hint: null
+      name: price_expectations
+      label: Price Expectations
+      hint: Your target price or range, if you have one in mind. Leave blank if you want the agent's opinion first.
       type: text
       options: []
       required: false
     - id: 12
-      name: person_title
-      label: person_title
-      hint: null
+      name: desired_services
+      label: Services You Are Interested In
+      hint: Select everything you would like to discuss with the agent.
+      type: select_multiple
+      options:
+      - Comparative market analysis
+      - Full listing service
+      - Pre-sale repairs or staging advice
+      - Cash-offer evaluation
+      required: false
+    - id: 13
+      name: property_description
+      label: About Your Property
+      hint: Upgrades, recent repairs, unique features, or anything a buyer would want to know.
       type: text
       options: []
       required: false
-    - id: 13
-      name: contact_number2
-      label: contact_number2
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 14
-      name: email2
-      label: email2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: property_address2
-      label: property_address2
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the agent should know before contacting you.
       type: text
       options: []
       required: false

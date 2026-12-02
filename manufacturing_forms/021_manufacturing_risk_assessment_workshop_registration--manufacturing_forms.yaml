@@ -15,211 +15,74 @@ inputSchema:
     title: Manufacturing Risk Assessment Workshop Registration
     pages:
     - id: 1
-      name: session_choices
-      label: Session Choices
-      hint: null
-      type: select_multiple
-      options:
-      - Choice 1
-      - Choice 2
-      - Choice 3
-      required: false
-    - id: 2
-      name: attendee_details
-      label: Attendee Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as it should appear on the registration.
       type: text
       options: []
       required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Enter your work email address for registration confirmation.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: risk_level
-      label: Risk Level
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
+      name: company_name
+      label: Company Name
+      hint: Enter the company you work for.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: session_type
-      label: Session Type
-      hint: null
-      type: select_one
-      options:
-      - Type 1
-      - Type 2
-      - Type 3
+      name: job_title
+      label: Job Title
+      hint: Enter your job title, such as safety coordinator or plant manager.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number in case we need to contact you about the workshop.
+      type: text
       options: []
       required: false
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: preferred_session
+      label: Preferred Workshop Session
+      hint: Select the session you plan to attend.
+      type: select_one
+      options:
+      - Morning session (9:00 AM - 12:00 PM)
+      - Afternoon session (1:00 PM - 4:00 PM)
+      - Full-day session
+      required: true
     - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
+      name: topics_of_interest
+      label: Topics of Interest
+      hint: Select the risk assessment topics you most want to cover.
+      type: select_multiple
+      options:
+      - Hazard identification
+      - Risk matrix and scoring
+      - Machine safety and guarding
+      - Personal protective equipment programs
+      - Incident investigation
+      - Safety culture and leadership
       required: false
     - id: 8
-      name: session_choices_other
-      label: Additional Session Choices
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Enter any dietary requirements if meals are provided.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: training_provider
-      label: Training Provider
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 10
-      name: training_type
-      label: Training Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 11
-      name: risk_factors
-      label: Risk Factors
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: workshop_date
-      label: Workshop Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: workshop_time
-      label: Workshop Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: attendees
-      label: Attendees
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 15
-      name: workshop_type
-      label: Workshop Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 16
-      name: risk_comments
-      label: Risk Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: attendees_other
-      label: Additional Attendees
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 18
-      name: training_location
-      label: Training Location
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 19
-      name: risk_comments
-      label: Risk Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: training_provider_other
-      label: Additional Training Provider
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 21
-      name: workshop_comments
-      label: Workshop Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: risk_factors_other
-      label: Additional Risk Factors
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 23
-      name: attendees_other
-      label: Additional Attendees
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 24
-      name: training_type_other
-      label: Additional Training Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 25
-      name: risk_comments_other
-      label: Additional Risk Comments
-      hint: null
+      name: comments
+      label: Comments or Questions
+      hint: Add any other questions or information for the organizers.
       type: note
       options: []
       required: false

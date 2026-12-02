@@ -1,26 +1,26 @@
-# leadership_assessment_consent_form - Help Guide
+# Leadership Assessment Participation Consent Form - Help Guide
 
 ## Purpose
-This form is used to obtain participant consent for a leadership assessment or evaluation. It captures essential information about the participant, including their contact details and role, to facilitate communication and follow-up activities.
+This form records a participant's informed consent before taking part in a leadership assessment such as a 360-degree review, coaching engagement, or management evaluation. It is completed by the participant, usually at the request of an HR team, coach, or assessment coordinator. It collects the participant's name, organization, and role, the coordinator's contact details, and an explicit consent decision with the date it was given.
 
 ## How To Complete This Form
-1. Start by filling in your Participant Name, Organization Name, and Contact Name.
-2. Enter your Contact Email and Contact Phone number to enable easy communication.
-3. Provide your Participant Title and Participant Role to help us understand your position and responsibilities.
-4. Check the Participant Agreement checkbox to confirm your consent to participate in the assessment process.
-5. Once you have filled all the required fields, click the submission button to send your form.
+1. Enter your full name and the organization sponsoring the assessment.
+2. Fill in the assessment coordinator's name, email, and phone so you know who to contact with questions.
+3. Add your current job title and a short description of your responsibilities.
+4. Read "What You Are Agreeing To" carefully — it explains how your results are handled and how to withdraw.
+5. Select I Consent (or I Do Not Consent) and enter today's date.
 
 ## Field-by-Field Explanation
-- **Participant Name** (text): Enter your name as it appears on official documents.
-- **Organization Name** (text): Enter the name of the organization you belong to or work with.
-- **Contact Name** (text): Enter the name of the contact person for you in this assessment process.
-- **Contact Email** (email): Enter your email address where we can reach you for further communication.
-- **Contact Phone** (text): Enter your phone number where we can contact you.
-- **Participant Title** (text): Enter your official title in the organization (e.g. Manager, Team Lead, etc.).
-- **Participant Role** (text): Describe your role and responsibilities within the organization.
-- **Participant Agreement** (checkbox): Check this box to confirm your agreement to participate in the assessment process.
+- **Participant Full Name** (required, text): Your name as it should appear on the assessment report.
+- **Organization Name** (required, text): The company or team sponsoring the assessment.
+- **Assessment Coordinator Name** (optional, text): The person running your session; they answer questions about the process.
+- **Assessment Coordinator Email** (optional, email): For scheduling, results, or withdrawal requests.
+- **Assessment Coordinator Phone** (optional, text): For urgent questions on assessment day.
+- **Current Job Title** (optional, text): Your official position, for example Operations Manager.
+- **Role and Responsibilities** (optional, text): A short summary of your day-to-day work so results can be read in context.
+- **What You Are Agreeing To** (informational): States that participation is voluntary, individual results stay between you and the coordinator, and you may withdraw before results are finalized.
+- **Consent Confirmation** (required, select one): Your explicit decision after reading the agreement.
+- **Date of Consent** (required, date): The date your consent was given.
 
-## Tips
-- Be accurate and thorough when filling the form.
-- Review your submission before clicking the submission button.
-- In case of any issues or questions, contact the provided contact email or phone number.
+## Before Publishing
+This form documents consent but is not a substitute for a formal informed-consent agreement where your jurisdiction, industry, or works council requires one — have HR or legal review the wording before launch. Decide and state who sees raw results versus summaries, and how long records are kept, since the form itself does not set a retention period. If participants may be under 18, add a guardian-consent step. If you rely on electronic submission as the signature, confirm that meets your organization's standards for consent records, and keep the withdrawal instructions in the agreement consistent with your actual process.

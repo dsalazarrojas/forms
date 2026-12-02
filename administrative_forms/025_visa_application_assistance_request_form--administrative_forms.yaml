@@ -1,81 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: visa-application-assistance-request-form
+    title: Visa Application Assistance Request Form
     pages:
     - id: 1
-      name: applicant_info
-      label: Applicant Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: As shown on your passport
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Where we will send guidance on your application
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Include country code if outside your home country
       type: text
       options: []
       required: false
-    - id: 2
-      name: visa_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - visa
-      - other
-      required: false
-    - id: 3
-      name: visa_submitted_from
-      label: Visa Submitted From
-      hint: null
-      type: select_one
-      options:
-      - us
-      - uk
-      - eu
-      - other
-      required: false
     - id: 4
-      name: visa_reason
-      label: Visa Reason
-      hint: null
+      name: nationality
+      label: Nationality
+      hint: Country of your passport
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: visa_type
+      label: Visa Type Requested
+      hint: Select the visa category you are applying for
+      type: select_one
+      options:
+      - Tourist / Visitor
+      - Student
+      - Work / Employment
+      - Business
+      - Family / Dependent
+      - Transit
+      - Other
+      required: true
     - id: 6
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: destination_country
+      label: Destination Country
+      hint: Country you intend to travel to
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: passport_expiration_date
-      label: Passport Expiration Date
-      hint: null
-      type: date
+      name: application_location
+      label: Where Are You Applying From
+      hint: Country or city where you will submit the application
+      type: text
       options: []
       required: false
     - id: 8
-      name: passport_expiration_month
-      label: Passport Expiration Month
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: address
-      label: Address
-      hint: null
+      name: travel_purpose
+      label: Purpose of Travel
+      hint: Brief reason for your trip (e.g., conference, studies, family visit)
       type: text
+      options: []
+      required: true
+    - id: 9
+      name: intended_travel_date
+      label: Intended Travel Date
+      hint: Approximate departure date
+      type: date
       options: []
       required: false
     - id: 10
-      name: passport_expiration_year
-      label: Passport Expiration Year
-      hint: null
-      type: number
+      name: passport_expiry_date
+      label: Passport Expiration Date
+      hint: As shown on your passport data page
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: current_address
+      label: Current Mailing Address
+      hint: Where correspondence can be sent if needed
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: assistance_needed
+      label: Assistance Needed
+      hint: Check all types of help you are requesting
+      type: select_multiple
+      options:
+      - Document Checklist
+      - Form Filling Guidance
+      - Appointment Scheduling
+      - Interview Preparation
+      - Translation / Document Review
+      - Follow-Up on Submitted Application
+      required: false
+    - id: 13
+      name: additional_details
+      label: Additional Details
+      hint: Any deadlines, prior refusals, or special circumstances to note
+      type: text
       options: []
       required: false

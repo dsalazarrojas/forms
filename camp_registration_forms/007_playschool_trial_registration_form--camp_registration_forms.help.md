@@ -1,41 +1,37 @@
-# playschool_trial_registration_form - Help Guide
+# Playschool Trial Registration Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect necessary information from users to register their child for a playschool trial. This form is designed to ensure that all required details are captured to facilitate a smooth and efficient registration process.
+
+This form registers a child for a trial session at our playschool so parents can experience a normal school day before enrolling. It collects the parent's or guardian's contact details, the child's name and date of birth, the preferred trial date and session, emergency contact information, and consent for participation and photography. The school uses these details to prepare the classroom, confirm the booking, and keep the child safe while on site.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Please provide your user information, including your name, in the "User Information" section.
-2. Enter details about your child in the "Child Information" section.
-3. Provide emergency contact information in the "Emergency Contact" section.
-4. Grant your consent by filling in the "Consent" field.
-5. Optional fields include your phone number, email, and parent's phone number and email.
-6. If an emergency contact is required, provide their name and contact information.
-7. Enter the start and end dates of the trial, if applicable.
-8. Provide the time of the trial, if applicable.
-9. Enter any additional notes or comments in the "Notes" section.
-10. Finally, select the assigned user from the drop-down list.
+1. Enter your details as the parent or guardian, including your phone, email, and optional home address.
+2. Provide your child's name, date of birth, and any dietary needs or allergies staff should know about.
+3. Pick the trial date and the session time that works best for you.
+4. Add an emergency contact who can be reached during the session.
+5. Complete the photo and participation consent questions, then submit.
 
 ## Field-by-Field Explanation
-* **User Information (User Information)**: This field is required and is used to capture your basic details.
-* **Child Information (Child Information)**: This field is required and is used to capture details about your child.
-* **Emergency Contact (Emergency Contact)**: This field is required and is used to capture emergency contact information.
-* **Consent (Consent)**: This field is required and is used to obtain your consent for your child's participation.
-* **User Phone (User Phone)**: This field is optional and is used to capture your phone number.
-* **User Email (User Email)**: This field is optional and is used to capture your email address.
-* **Parent Phone (Parent Phone)**: This field is optional and is used to capture your parent's phone number.
-* **Parent Email (Parent Email)**: This field is optional and is used to capture your parent's email address.
-* **Emergency Contact Phone (Emergency Contact Phone)**: This field is optional and is used to capture the emergency contact's phone number.
-* **Emergency Contact (Emergency Contact)**: This field is optional and is used to capture the emergency contact's name.
-* **Start Date (Start Date)**: This field is optional and is used to capture the start date of the trial.
-* **End Date (End Date)**: This field is optional and is used to capture the end date of the trial.
-* **Time (Time)**: This field is optional and is used to capture the time of the trial.
-* **Notes (Notes)**: This field is optional and is used to capture any additional comments or notes.
-* **Assigned User (Assigned User)**: This field is required and is used to select the assigned user for the trial.
 
-## Tips
-- Make sure to fill in all required fields.
-- Use a valid phone number format for the phone fields.
-- Enter a valid email address for the email fields.
-- Select a valid assigned user from the drop-down list.
-- Double-check your details before submitting the form.
+* **Parent or Guardian Name**: The adult responsible for the child during the registration.
+* **Parent or Guardian Phone**: A phone number where the school can confirm the booking.
+* **Parent or Guardian Email**: Where the confirmation and session details are sent.
+* **Home Address**: Optional; only needed if the school might contact you by mail.
+* **Child Name**: The full name of the child attending the trial.
+* **Child Date of Birth**: Used to place your child in the correct age group.
+* **Dietary Needs or Allergies**: Any food allergies or dietary requirements staff should know about during the session.
+* **Trial Session Date**: The day you would like to bring your child in.
+* **Preferred Trial Session**: Whether you prefer the morning, afternoon, or are flexible.
+* **Emergency Contact Name**: A person to call if you cannot be reached during the session.
+* **Emergency Contact Phone**: The emergency contact's phone number.
+* **Photo and Media Consent**: Whether photos or videos of your child may be taken; you can decline.
+* **Participation Consent**: Your permission for your child to take part in the trial session.
+* **How Did You Hear About Us**: Optional; helps us understand how families find the playschool.
+
+## Before Publishing
+
+- A parent or guardian must complete and sign this form for any child under the age of consent — do not accept submissions from minors themselves.
+- Keep any allergy or dietary information confidential and share it only with staff who supervise or prepare food for the trial session.
+- Store consent for photography and participation separately from class lists, and allow parents to withdraw it at any time.
+- Make sure your playschool's licensing and child-safety requirements are in place before accepting registrations, and confirm how long you retain registration records for returning families.

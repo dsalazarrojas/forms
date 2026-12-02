@@ -1,81 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: golf_score_prediction_contest
+    title: Golf Day Score Prediction Contest Entry
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Matches your entry to your golf-day registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Used on the leaderboard posted after the round.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where winner announcements and result summaries are sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Handy on the day if there are schedule or weather changes.
       type: text
       options: []
       required: false
     - id: 5
       name: golf_course
-      label: Golf Course
-      hint: null
+      label: Course You're Playing
+      hint: Each course has its own leaderboard.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Championship Course
+      - Links Course
+      - Executive Course
+      required: true
     - id: 6
       name: tee_time
       label: Tee Time
-      hint: null
+      hint: When your round starts; predictions close at this time.
       type: time
       options: []
-      required: false
+      required: true
     - id: 7
       name: predicted_score
-      label: Predicted Score
-      hint: null
+      label: Predicted Gross Score
+      hint: Your predicted 18-hole total, for example 85 — closest without going under wins.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: submission_date
-      label: Submission Date
-      hint: null
+      label: Prediction Submitted On
+      hint: The date you locked your guess; it must be on or before your tee-off date.
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
       name: rules_read
-      label: Rules
-      hint: null
+      label: Rules Confirmation
+      hint: Tick both boxes to confirm you accept the contest terms.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - I have read the official contest rules
+      - I understand scores are verified against my signed card
+      required: true
     - id: 10
       name: comments
       label: Comments
-      hint: null
+      hint: Trash talk, confessions of optimism, or notes for the organizers.
       type: note
       options: []
       required: false

@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: order_cancellation_refund_form
+    title: Order Cancellation and Refund Request
     pages:
     - id: 1
-      name: order_cancellation_refund_form
-      label: order_cancellation_refund_form
-      hint: null
+      name: customer_phone
+      label: Customer Phone Number
+      hint: Provide a phone number we can reach you at if we need to confirm details about your refund.
       type: text
       options: []
       required: false
     - id: 2
       name: reason_for_cancellation
-      label: reason_for_cancellation
-      hint: null
+      label: Reason for Cancellation
+      hint: Tell us why you are cancelling this order so we can improve our products and service.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: order_id
-      label: order_id
-      hint: null
+      label: Order ID
+      hint: Enter the order number from your purchase confirmation email.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Customer Name
+      hint: Enter the full name as it appears on the original order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: customer_email
-      label: customer_email
-      hint: null
+      label: Customer Email Address
+      hint: Enter the email address used when you placed the order so we can send your refund confirmation.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: order_amount
-      label: order_amount
-      hint: null
+      label: Order Amount
+      hint: Enter the total amount you paid for this order, in your local currency.
       type: number
       options: []
       required: false
     - id: 7
       name: refund_amount
-      label: refund_amount
-      hint: null
+      label: Refund Amount
+      hint: Enter the amount you expect to be refunded. We will verify it against our records before processing.
       type: number
       options: []
       required: false
     - id: 8
       name: payment_method
-      label: payment_method
-      hint: null
+      label: Payment Method
+      hint: Select the method you originally used to pay for this order.
       type: select_one
       options:
       - Bank Transfer
@@ -64,8 +64,8 @@ inputSchema:
       required: false
     - id: 9
       name: refund_method
-      label: refund_method
-      hint: null
+      label: Preferred Refund Method
+      hint: Select how you would like your refund issued.
       type: select_one
       options:
       - Bank Transfer
@@ -74,22 +74,22 @@ inputSchema:
       required: false
     - id: 10
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Add any extra details about the cancellation or refund that may help us process your request.
+      type: text
       options: []
       required: false
     - id: 11
       name: cancellation_date
-      label: cancellation_date
-      hint: null
+      label: Cancellation Date
+      hint: Enter the date you are submitting this cancellation request.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
       name: time_of_cancellation
-      label: time_of_cancellation
-      hint: null
+      label: Time of Cancellation
+      hint: Enter the time of day you are submitting this request.
       type: time
       options: []
       required: false

@@ -1,30 +1,27 @@
-<thinking>
+# Sick and Injured Cat History Intake - Help Guide
 
-This form is designed to collect information about a sick or injured cat's history, which is a crucial aspect of veterinary care. The form aims to gather essential details from pet owners to help veterinarians provide the best possible treatment and care for their feline patients. The "sick_injured_cat_history" form is used in a veterinary clinic setting to ensure that all relevant information is captured and documented for each cat.
+## Purpose
 
-Before filling out the form, please note that the form is divided into several pages, each with its own set of questions. This guide will walk you through each page and field to help you complete the form accurately and efficiently.
+This form collects a focused history for a cat presenting sick or injured so the veterinary team can triage and treat efficiently. It is used by cat owners, colony caregivers, and clinic intake staff to capture owner contact, patient description, and the onset and nature of the current problem before the exam.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Review each page and field carefully to ensure you have all the necessary information.
-2. Fill out the required fields (marked as "required") with accurate and detailed information.
-3. Leave blank fields if they are not applicable or not relevant to your cat's situation.
+Gather your contact information and any prior records for your cat before you start. Answer each field in plain language and estimate when you are unsure — flag estimates as estimates so the clinician can interpret them correctly. Review your entries for accuracy before submitting at check-in or online intake.
 
 ## Field-by-Field Explanation
 
-- **Cat Type** (`pet_type`, text, required/optional): Please select the type of cat you are reporting (e.g., domestic, feral, or other).
-- **Breed** (`pet_breed`, text, required/optional): Specify your cat's breed, if known (e.g., Siamese, Persian, or mixed).
-- **Health Complaints** (`health_complaints`, text, required/optional): Describe your cat's current health complaints or injuries (e.g., vomiting, limping, or skin issues).
-- **Visit Date** (`visit_date`, date, required/optional): Enter the date of your cat's current visit to the clinic (if applicable).
-- **Veterinarian Comments** (`veterinarian_comments`, text, required/optional): Provide any additional comments or information about your cat's condition, medical history, or previous treatments.
+- **Owner Full Name** (`owner_name`, text, required): Your full legal name or the primary contact responsible for the cat during this visit.
+- **Owner Phone Number** (`owner_phone`, text, required): Daytime phone where the clinic can reach you for questions or updates.
+- **Cat Name** (`cat_name`, text, required): The cat's name or a temporary identifier such as "stray — gray tabby found on 5th St."
+- **Cat Age and Sex** (`cat_age`, text, optional): Approximate age and sex/reproductive status, for example "2 years, neutered male" or "kitten ~8 weeks, unknown sex."
+- **Breed and Color Description** (`cat_breed`, text, optional): Visual description to help identify the patient, such as "domestic longhair, black and white."
+- **Visit Date** (`visit_date`, date, required): Date of the current clinic visit.
+- **Main Reason for Visit** (`chief_complaint`, text, required): The one issue that most prompted the visit. Be specific: "open wound on left hind leg" is more helpful than "hurt leg."
+- **When Did Symptoms Begin?** (`symptom_onset`, text, required): When you first noticed the problem and whether it has improved, worsened, or stayed the same.
+- **Current Medications and Allergies** (`current_medications`, text, optional): All drugs, supplements, flea treatments, and any known drug or food allergies.
+- **Vaccination and Indoor or Outdoor Status** (`vaccination_history`, text, optional): Rabies and FVRCP history if known, plus whether the cat goes outdoors, hunts, or is exposed to other animals.
+- **Additional Notes for the Veterinarian** (`veterinarian_notes`, text, optional): Appetite, thirst, vomiting, diarrhea, litter box habits, breathing, behavior, and any home care you have tried.
 
-## Tips
+## Before Publishing
 
-- Make sure to provide accurate and detailed information about your cat's type, breed, and health complaints.
-- If you are unsure about any field, consult with the veterinarian or veterinary staff for guidance.
-- This form is designed to be completed by the pet owner or caregiver. If you are reporting on behalf of someone else, please ensure you have their permission to do so.
-- If you have any questions or concerns, feel free to ask the clinic staff for assistance.
-
-This guide will help you complete the "sick_injured_cat_history" form accurately and efficiently. If you have any further questions or need clarification on any field, please don't hesitate to reach out to the veterinary clinic's staff.
+This form collects animal health information for intake and record-keeping only. It does not diagnose, treat, or guarantee any outcome and is not a substitute for veterinary examination or emergency care. Have a veterinarian review the field set for completeness at your clinic, remove fields you do not need (for example, colony-cat identifiers), and add your clinic's consent, privacy, and data-retention language before use. For urgent cases, always direct owners to call the clinic or an emergency hospital rather than relying on the form alone.

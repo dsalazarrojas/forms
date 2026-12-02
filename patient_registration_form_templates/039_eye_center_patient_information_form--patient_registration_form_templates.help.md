@@ -1,50 +1,50 @@
-# eye_center_patient_information_form - Help Guide
+# Eye Center Patient Information Form - Help Guide
+
 ## Purpose
-This form is designed to collect and record a patient's medical history, contact information, and other relevant details for the eye center's registration process.
+This form collects the information an eye center needs to register a new patient, including identity and contact details, emergency contact, insurance, and relevant eye and general health history. It is filled out by the patient (or a guardian on their behalf) before their first appointment. The details you provide let staff prepare for your visit and keep an accurate medical record.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
+To complete this form, follow these steps:
 
-1. Provide your name and contact information on page 1 (patient_info).
-2. Share your contact information on page 2 (contact_info).
-3. Enter your medical history, including any allergies, medications, and medical procedures on page 3-5 (medical_history, medical_history_other, medical_history_illness).
-4. Specify any medical conditions or illnesses you may have on page 6 (medical_history_disease).
-5. Mention any injuries, hospitalizations, or travel history on page 7-9 (medical_history_injury, medical_history_travel, medical_history_hospitalization).
-6. Enter any work-related medical history on page 10 (medical_history_work).
-7. Provide additional medical history information on page 11 (medical_history_other).
-8. Specify your relationship with the emergency contact on page 12 (emergency_contact_relationship).
-9. Add any notes or comments about your medical history on page 13 (patient_notes).
-10. Enter any family or social history on page 14-15 (medical_history_family_history, medical_history_social_history).
-11. Finally, confirm your medical history information on page 16-17 (medical_history_surgery, medical_history_illness).
+1. Enter your name, date of birth, and contact details.
+2. Add an emergency contact who can be reached during your visit.
+3. Provide your insurance details if you plan to claim through insurance.
+4. List any allergies, current medications, and known eye conditions.
+5. Tell us about past eye surgery, whether you wear glasses or contacts, and your current prescription if you know it.
+6. Describe why you are visiting today, then submit the form.
 
 ## Field-by-Field Explanation
-* **Patient Info** (page 1): Enter your name, address, phone number, and other contact details.
-* **Contact Info** (page 2): Share your contact information, including phone number and email address.
-* **Medical History** (page 3): Describe any medical conditions, allergies, or previous illnesses.
-* **Medical Conditions** (page 4): List any medical conditions you are currently experiencing.
-* **Emergency Contact** (page 5): Provide the name and contact information of your emergency contact.
-* **Next of Kin** (page 6): Enter the name and contact information of your next of kin.
-* **Medical Insurance** (page 7): Specify your medical insurance details.
-* **Allergies** (page 8): List any allergies or sensitivities you may have.
-* **Medical History Other** (page 9): Provide any additional medical history information not covered in previous fields.
-* **Medications** (page 10): List any medications you are currently taking.
-* **Medications Other** (page 11): Provide any additional medication information not listed above.
-* **Medical Procedure** (page 12): Describe any recent medical procedures you have undergone.
-* **Surgical Procedure** (page 13): List any surgical procedures you have undergone.
-* **Medical History Disease** (page 14): Specify any chronic diseases or conditions you have.
-* **Medical History Injury** (page 15): Describe any recent injuries or accidents.
-* **Medical History Hospitalization** (page 16): List any previous hospitalizations.
-* **Medical History Travel** (page 17): Specify any travel history.
-* **Medical History Work** (page 18): Describe any work-related medical history.
-* **Medical History Other** (page 19): Provide any additional medical history information not listed above.
-* **Emergency Contact Relationship** (page 20): Specify your relationship with your emergency contact.
-* **Patient Notes** (page 21): Add any comments or notes about your medical history.
-* **Medical History Family History** (page 22): Describe any family medical history.
-* **Medical History Social History** (page 23): Specify any social history.
-* **Medical History Illness** (page 24): List any recent illnesses or conditions.
- 
+
+- **Patient name** (text, required): Your full legal name as it appears on your identification.
+- **Date of birth** (date, required): Used to confirm your identity and keep your record accurate.
+- **Gender** (select_one, optional): Include only if you are comfortable sharing it.
+- **Email** (email, required): So we can send appointment reminders and your results.
+- **Phone** (text, required): The best number to reach you for appointment changes.
+- **Home address** (text, optional): Used for billing and correspondence.
+- **Emergency contact name** (text, required): Someone we can reach if you need help during a visit.
+- **Emergency contact phone** (text, required): A working phone number for your emergency contact.
+- **Relationship to patient** (text, optional): For example spouse, parent, or friend.
+- **Insurance provider** (text, optional): The name of your insurance company, if you have one.
+- **Insurance ID or member number** (text, optional): The member number printed on your insurance card.
+- **Allergies** (text, optional): Any allergies, especially to medications or latex.
+- **Current medications** (text, optional): Any medications you take regularly.
+- **Known eye conditions** (text, optional): For example glaucoma, cataracts, dry eye, or macular degeneration.
+- **Past eye surgery** (text, optional): Any previous eye surgeries and roughly when they happened.
+- **Do you wear glasses or contacts?** (select_one, required): Choose the option that matches your vision correction.
+- **Current prescription** (text, optional): Your most recent prescription details, if you know them.
+- **Family eye history** (text, optional): Any eye disease that runs in your family.
+- **Reason for visit** (text, required): Describe why you are visiting, such as eye pain, blurry vision, or a routine check-up.
+- **Additional notes** (note, optional): Anything else you want the eye center to know.
 
 ## Tips
-* Please answer each question accurately and honestly.
-* If you are unsure about any information, please consult your doctor or healthcare provider.
-* If you have any questions or concerns, please contact your eye center representative.
+
+- Be honest about your medical history; it helps staff give you appropriate care.
+- Double-check your email and phone number so appointment reminders reach you.
+- Bring your insurance card and any current prescription to your appointment.
+
+## Before publishing
+
+- This form collects health information, so it must be treated as sensitive personal data. Store responses securely and follow the privacy and health-record rules that apply in your jurisdiction.
+- This form is for registration only; it does not provide medical advice, a diagnosis, or emergency care. If a patient describes an urgent eye problem, direct them to emergency services.
+- Do not require more personal data than you need; make optional fields optional and explain why you ask for each detail.
+- If you store responses in a third-party service, confirm it is configured to protect patient data and that your privacy policy describes how the data is used.

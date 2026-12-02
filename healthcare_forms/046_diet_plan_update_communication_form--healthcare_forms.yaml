@@ -4,183 +4,114 @@ inputSchema:
     title: Diet Plan Update Communication Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name so your nutrition professional can match this update to your file.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: diet_plan
-      label: Dietary Plan
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter the email address associated with your nutrition plan.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_issues
-      label: Medical Issues
-      hint: null
+      name: update_date
+      label: Date of Update
+      hint: Enter the date you are submitting this update.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: current_diet_plan
+      label: Current Diet Plan
+      hint: Briefly describe the diet plan you are currently following so the changes can be compared against it.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: allergies
-      label: Allergies
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false
     - id: 5
-      name: medications
-      label: Medications
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: change_requested
+      label: Change Requested
+      hint: Describe the change you would like to your diet plan, for example a new goal, a removed food group, or adjusted portion sizes.
       type: text
       options: []
+      required: true
+    - id: 6
+      name: reason_for_change
+      label: Reason for Change
+      hint: Select the main reason you are requesting this update.
+      type: select_one
+      options:
+      - New health goal
+      - Medical condition change
+      - New allergy or intolerance
+      - Weight change
+      - Lifestyle change
+      - Other
+      required: true
+    - id: 7
+      name: new_allergies
+      label: New Allergies or Intolerances
+      hint: Select any new allergies or food intolerances since your last plan update.
+      type: select_multiple
+      options:
+      - Gluten
+      - Dairy
+      - Nuts
+      - Shellfish
+      - Eggs
+      - Soy
+      - None of these
+      - Other
       required: false
     - id: 8
-      name: medical_procedure
-      label: Medical Procedure
-      hint: null
+      name: new_medications
+      label: Medications or Supplements Added
+      hint: List any new medications, supplements, or dosage changes that could affect your diet plan.
       type: text
       options: []
       required: false
     - id: 9
-      name: medical_condition
-      label: Medical Condition
-      hint: null
+      name: recent_medical_changes
+      label: Recent Medical Changes
+      hint: Note any recent medical changes relevant to nutrition, such as a new diagnosis or procedure.
       type: text
       options: []
       required: false
     - id: 10
-      name: medical_history_2
-      label: Medical History 2
-      hint: null
-      type: text
-      options: []
+      name: weight_change
+      label: Weight Change
+      hint: Select how your weight has trended since the last update, if known.
+      type: select_one
+      options:
+      - Gained weight
+      - Lost weight
+      - No change
+      - Not applicable
       required: false
     - id: 11
-      name: medical_issues_2
-      label: Medical Issues 2
-      hint: null
+      name: energy_and_digestion
+      label: Energy and Digestion Feedback
+      hint: Describe how you have been feeling on the current plan, for example energy levels or digestive comfort.
       type: text
       options: []
       required: false
     - id: 12
-      name: medical_procedure_2
-      label: Medical Procedure 2
-      hint: null
+      name: questions
+      label: Questions for Your Nutrition Professional
+      hint: Write any questions or requests you want addressed in the updated plan.
       type: text
       options: []
       required: false
     - id: 13
-      name: medical_condition_2
-      label: Medical Condition 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: medical_test
-      label: Medical Test
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: medical_test_result
-      label: Medical Test Result
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: medical_specialist
-      label: Medical Specialist
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: medication
-      label: Medication
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: medical_diagnosis
-      label: Medical Diagnosis
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: medical_test_request
-      label: Medical Test Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: client_response
-      label: Client Response
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: medical_test_result_2
-      label: Medical Test Result 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_diagnosis_2
-      label: Medical Diagnosis 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: medical_condition
-      label: Medical Condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: medical_procedure
-      label: Medical Procedure
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: user_comments
-      label: User Comments
-      hint: null
-      type: text
-      options: []
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: Select how you would like to receive the updated plan and any follow-up questions.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - In-app message
       required: false

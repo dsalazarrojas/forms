@@ -1,64 +1,69 @@
 inputSchema:
   type: object
   properties:
-    title: seminar_rsvp
+    title: Seminar RSVP Form
     pages:
     - id: 1
-      name: seminar_details
-      label: Seminar Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: attendance_status
-      label: Attendance Status
-      hint: null
+      name: seminar_name
+      label: Seminar Name
+      hint: Choose the seminar you are responding to.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Leadership Development
+      - Digital Marketing Essentials
+      - Financial Planning Workshop
+      - Health and Wellness Series
+      - Other
+      required: true
+    - id: 2
+      name: attendance_status
+      label: Will You Attend?
+      hint: Let the organizer know your plans.
+      type: select_one
+      options:
+      - Yes, I Will Attend
+      - No, I Cannot Attend
+      - Maybe / Tentative
       required: true
     - id: 3
-      name: number_attendance
-      label: Number of Attendance
-      hint: null
+      name: guest_count
+      label: Number of Guests
+      hint: How many people including yourself? Enter 0 if you cannot attend.
       type: number
       options: []
       required: true
     - id: 4
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: attendee_name
+      label: Your Name
+      hint: Full name for the RSVP list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Confirmation and event updates will be sent here.
       type: email
       options: []
       required: true
-    - id: 7
+    - id: 6
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional — for last-minute event notifications.
       type: text
       options: []
-      required: true
+      required: false
+    - id: 7
+      name: dietary_or_accessibility
+      label: Dietary or Accessibility Needs
+      hint: Share any needs the organizer should prepare for, or write None.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: comments_email
-      label: Comments (Email)
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Questions for the organizer or topics you hope the seminar covers.
       type: text
       options: []
       required: false

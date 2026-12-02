@@ -1,24 +1,31 @@
-# on_site_team_report - Help Guide
+# On-Site Team Shift Report — Help Guide
+
 ## Purpose
-This form is designed to collect information about on-site teams, including team members, shift start and end times, task progress, site updates, and comments from team members and supervisors.
+
+This form records what an on-site team accomplished during a shift so supervisors can track progress and follow up. Team leads and shift supervisors use it to log who was present, when the shift started and ended, how much planned work was completed, and any site issues that came up. It collects the reporter's name, shift details, task progress, and both team and supervisor comments.
 
 ## How To Complete This Form
-1. Select the team members who were present on-site during the shift. You can choose multiple members from the list.
-2. Enter the start and end times of the shift in the corresponding fields. This should be in the format of a standard 24-hour clock (e.g., 09:00 for 9:00 AM).
-3. Enter the duration of the shift. This can be in the format of hours and minutes (e.g., 08:30 for 8 hours and 30 minutes).
-4. Report the progress made on tasks during the shift. This should be a numerical value between 0 and 100%.
-5. Enter any site updates, such as weather conditions, equipment issues, or other notable events.
-6. Provide any additional comments from team members or supervisors.
-7. If you're reporting on-site, select 'Yes' in the on-site_report field.
+
+1. Enter your name as the reporter and the date of the shift.
+2. Record the shift's start and end times, plus the total hours worked.
+3. List the team members who were present, then report task progress as a percentage.
+4. Describe the tasks completed and note any site updates or issues such as weather, equipment problems, or safety concerns.
+5. Add any additional comments, then submit. Supervisors can add their follow-up notes afterward.
 
 ## Field-by-Field Explanation
 
-* **team_members** (`team_members`, select_multiple, required): Select the team members who were present on-site during the shift.
-* **shift_start** (`shift_start`, date, required): Enter the start time of the shift in the format of a standard 24-hour clock (e.g., 09:00 for 9:00 AM).
-* **shift_end** (`shift_end`, date, required): Enter the end time of the shift in the format of a standard 24-hour clock (e.g., 17:00 for 5:00 PM).
-* **shift_duration** (`shift_duration`, time, required): Enter the duration of the shift in the format of hours and minutes (e.g., 08:30 for 8 hours and 30 minutes).
-* **task_progress** (`task_progress`, number, required): Report the progress made on tasks during the shift. This should be a numerical value between 0 and 100%.
-* **site_updates** (`site_updates`, text, required): Enter any site updates, such as weather conditions, equipment issues, or other notable events.
-* **site_comments** (`site_comments`, text, optional): Provide any additional comments from team members.
-* **supervisor_comments** (`supervisor_comments`, text, optional): Provide any additional comments from supervisors.
-* **on_site_report** (`on_site_report`, select_one, required): If you're reporting on-site, select 'Yes'.
+* **Reporter Name** (text, required): Your name, as the person submitting this report.
+* **Shift Date** (date, required): The date the shift took place (MM/DD/YYYY).
+* **Shift Start Time** (time, required): When the shift began.
+* **Shift End Time** (time, required): When the shift ended.
+* **Shift Duration (Hours)** (number, required): Total hours worked, e.g. 8 or 8.5.
+* **Team Members Present** (text, required): Names of team members who were on site.
+* **Task Progress** (number, required): Percentage of planned work completed (0 to 100).
+* **Tasks Completed** (text, required): What your team accomplished this shift.
+* **Site Updates and Issues** (text, required): Weather, equipment issues, safety concerns, or other notable events.
+* **Additional Comments** (text, optional): Anything else the team wants to note.
+* **Supervisor Comments** (text, optional): Supervisor's follow-up notes after review.
+
+## Before publishing
+
+Decide who is allowed to submit and review these reports and restrict access accordingly, since shift records can include staff names and site safety details. Align this form with your site's existing incident-reporting process — if a serious safety concern is reported, make sure it also reaches the correct safety channel rather than living only in this report. Keep the fields consistent with how your team already measures shift work (hours vs. percentages) so the data can be compared reliably.

@@ -1,65 +1,104 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: private_sports_lesson_booking
+    title: Private Sports Lesson Booking Form
     pages:
     - id: 1
-      name: main_information
-      label: Main Information
-      hint: null
+      name: student_name
+      label: Student Full Name
+      hint: Learner who will attend the lesson.
       type: text
       options: []
       required: true
     - id: 2
-      name: appointment_details
-      label: Appointment Details
-      hint: null
+      name: student_age
+      label: Student Age
+      hint: Helps the coach select suitable drills and equipment.
+      type: number
+      options: []
+      required: false
+    - id: 3
+      name: parent_name
+      label: Parent or Guardian Name (If Student Is Under 18)
+      hint: Leave blank if the student is an adult booking for themselves.
       type: text
       options: []
-      required: true
-    - id: 3
-      name: lesson_details
-      label: Lesson Details
-      hint: null
-      type: select_multiple
-      options:
-      - Tennis
-      - Swimming
-      - Golf
-      - Running
-      - Basketball
-      - Soccer
-      - Volleyball
-      required: true
+      required: false
     - id: 4
-      name: customer_details
-      label: Customer Details
-      hint: null
-      type: text
+      name: contact_email
+      label: Email Address
+      hint: For confirmation and coach messages.
+      type: email
       options: []
       required: true
     - id: 5
-      name: payment_details
-      label: Payment Details
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: For scheduling updates on the day.
       type: text
       options: []
       required: true
     - id: 6
-      name: message
-      label: Message
-      hint: null
-      type: text
+      name: sport
+      label: Sport
+      hint: Which sport the lesson is for.
+      type: select_one
+      options:
+      - Tennis
+      - Swimming
+      - Golf
+      - Basketball
+      - Soccer
+      - Volleyball
+      - Running / Athletics
+      - Other (Describe in Notes)
+      required: true
+    - id: 7
+      name: skill_level
+      label: Current Skill Level
+      hint: Helps the coach plan the session.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Competitive / Advanced Competitive
+      required: true
+    - id: 8
+      name: preferred_date
+      label: Preferred Lesson Date
+      hint: When you would like the lesson.
+      type: date
       options: []
       required: true
+    - id: 9
+      name: preferred_time
+      label: Preferred Lesson Time
+      hint: Preferred start time.
+      type: time
+      options: []
+      required: true
+    - id: 10
+      name: lesson_duration
+      label: Lesson Duration
+      hint: How long you would like the session to be.
+      type: select_one
+      options:
+      - 30 Minutes
+      - 60 Minutes
+      - 90 Minutes
+      required: true
+    - id: 11
+      name: location_preference
+      label: Preferred Location or Facility
+      hint: E.g., Main Club Courts, City Pool, or leave flexible.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Additional Notes or Goals
+      hint: Health considerations, goals, or equipment needs.
+      type: text
+      options: []
+      required: false

@@ -13,14 +13,14 @@ inputSchema:
     - id: 2
       name: respondent_name
       label: Your Name
-      hint: Optional
+      hint: Optional. Enter your name so we can follow up if you allow it.
       type: text
       options: []
       required: false
     - id: 3
       name: household_type
       label: Type of Household
-      hint: null
+      hint: Choose the option that best describes your household.
       type: select_one
       options:
       - Family with children
@@ -32,21 +32,21 @@ inputSchema:
     - id: 4
       name: number_of_residents
       label: Number of Residents
-      hint: null
+      hint: Count everyone living in the home, including yourself.
       type: number
       options: []
       required: true
     - id: 5
       name: number_of_children
       label: Number of Children
-      hint: If applicable
+      hint: If applicable, enter how many children live in the household.
       type: number
       options: []
       required: false
     - id: 6
       name: living_space
       label: Type of Living Space
-      hint: null
+      hint: Select the kind of home you live in.
       type: select_one
       options:
       - House
@@ -65,8 +65,8 @@ inputSchema:
       required: false
     - id: 8
       name: have_chore_system
-      label: Do you have a current chore system
-      hint: null
+      label: Do you have a current chore system?
+      hint: Indicate whether you currently have a formal or informal way of managing chores.
       type: select_one
       options:
       - Yes, formal schedule
@@ -76,8 +76,8 @@ inputSchema:
       required: true
     - id: 9
       name: chore_distribution
-      label: How are chores distributed
-      hint: null
+      label: How are chores distributed?
+      hint: Select the way chores are currently divided among residents.
       type: select_one
       options:
       - Assigned by person
@@ -89,7 +89,7 @@ inputSchema:
     - id: 10
       name: satisfaction_current
       label: Satisfaction with Current System
-      hint: null
+      hint: Rate how satisfied you are with the way chores are currently managed.
       type: select_one
       options:
       - Very satisfied
@@ -157,8 +157,8 @@ inputSchema:
       required: false
     - id: 16
       name: chore_distribution_fair
-      label: Is the chore distribution fair
-      hint: null
+      label: Is the chore distribution fair?
+      hint: Rate how fair you feel the current division of chores is.
       type: select_one
       options:
       - Very fair
@@ -169,8 +169,8 @@ inputSchema:
       required: true
     - id: 17
       name: who_does_most
-      label: Who does most of the chores
-      hint: null
+      label: Who does most of the chores?
+      hint: Select who takes on the largest share of household chores.
       type: select_one
       options:
       - Me
@@ -182,8 +182,8 @@ inputSchema:
       required: true
     - id: 18
       name: chore_burden
-      label: Do you feel burdened by chores
-      hint: null
+      label: Do you feel burdened by chores?
+      hint: Tell us how much the chore load affects you.
       type: select_one
       options:
       - Yes, very burdened
@@ -216,15 +216,15 @@ inputSchema:
       required: true
     - id: 21
       name: biggest_challenge
-      label: What is your biggest chore challenge
-      hint: null
+      label: What is your biggest chore challenge?
+      hint: Optional. Describe the single most difficult chore-related issue in your household.
       type: text
       options: []
       required: false
     - id: 22
       name: conflict_frequency
-      label: How often do chores cause conflict
-      hint: null
+      label: How often do chores cause conflict?
+      hint: Rate how often chore-related disagreements come up in your household.
       type: select_one
       options:
       - Frequently
@@ -241,8 +241,8 @@ inputSchema:
       required: false
     - id: 24
       name: want_better_system
-      label: Would you like a better chore management system
-      hint: null
+      label: Would you like a better chore management system?
+      hint: Let us know whether a different approach to chores would help.
       type: select_one
       options:
       - Yes, definitely
@@ -252,7 +252,7 @@ inputSchema:
       required: true
     - id: 25
       name: helpful_tools
-      label: What tools would be helpful
+      label: What tools would be helpful?
       hint: Select all that apply
       type: select_multiple
       options:
@@ -267,14 +267,14 @@ inputSchema:
       required: false
     - id: 26
       name: willing_to_try
-      label: Would you be willing to try a new system
-      hint: null
+      label: Would you be willing to try a new system?
+      hint: Tell us whether you would be open to using a new system if one were suggested.
       type: select_one
       options:
       - Yes, definitely
       - Yes, if others agree
       - Maybe
-      - 'False'
+      - 'No'
       required: true
     - id: 27
       name: children_involvement
@@ -285,32 +285,32 @@ inputSchema:
       required: false
     - id: 28
       name: children_have_chores
-      label: Do children in household have assigned chores
-      hint: null
+      label: Do children in the household have assigned chores?
+      hint: Indicate whether children in the household have their own chores.
       type: select_one
       options:
       - Yes, age-appropriate
       - Yes, but inconsistent
-      - 'False'
+      - 'No'
       - Not applicable
       required: false
     - id: 29
       name: children_chores_list
-      label: What chores do children do
-      hint: If applicable
+      label: What chores do children do?
+      hint: If applicable, list the chores children are responsible for.
       type: text
       options: []
       required: false
     - id: 30
       name: reward_system
-      label: Is there a reward system for children
-      hint: null
+      label: Is there a reward system for children?
+      hint: Select the type of reward system, if any, used for children's chores.
       type: select_one
       options:
       - Yes, allowance
       - Yes, privileges
       - Yes, praise only
-      - 'False'
+      - 'No'
       - Not applicable
       required: false
     - id: 31
@@ -323,7 +323,7 @@ inputSchema:
     - id: 32
       name: home_cleanliness
       label: Satisfaction with Home Cleanliness
-      hint: null
+      hint: Rate how satisfied you are with the overall cleanliness of your home.
       type: select_one
       options:
       - Very satisfied
@@ -334,8 +334,8 @@ inputSchema:
       required: true
     - id: 33
       name: stress_level
-      label: How much do chores cause you stress
-      hint: null
+      label: How much do chores cause you stress?
+      hint: Rate how much stress household chores cause you.
       type: select_one
       options:
       - Very high stress
@@ -345,8 +345,8 @@ inputSchema:
       required: true
     - id: 34
       name: time_spent
-      label: How much time do you spend on chores weekly
-      hint: null
+      label: How much time do you spend on chores weekly?
+      hint: Estimate how many hours you personally spend on chores each week.
       type: select_one
       options:
       - Less than 5 hours
@@ -364,15 +364,15 @@ inputSchema:
       required: false
     - id: 36
       name: what_works_well
-      label: What works well in your household
-      hint: null
+      label: What works well in your household?
+      hint: Optional. Share what is working well with chores in your household.
       type: text
       options: []
       required: false
     - id: 37
       name: suggestions
-      label: Do you have any suggestions for chore management
-      hint: null
+      label: Do you have any suggestions for chore management?
+      hint: Optional. Share any ideas for improving chore management.
       type: text
       options: []
       required: false

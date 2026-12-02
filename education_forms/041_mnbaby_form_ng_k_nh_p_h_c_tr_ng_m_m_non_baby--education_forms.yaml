@@ -1,117 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: Mnbaby Form Đăng Ký Nhập Học Trường Mầm Non Baby
+    title: Đăng Ký Nhập Học Trường Mầm Non Baby
     pages:
     - id: 1
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
+      name: ten_phu_huynh
+      label: Họ Tên Phụ Huynh
+      hint: Nhập họ tên đầy đủ của phụ huynh hoặc người giám hộ.
+      type: text
       options: []
       required: true
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - Education
-      - Other
-      required: false
-    - id: 3
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: form_name
-      label: form_name
-      hint: null
+      name: so_dien_thoai
+      label: Số Điện Thoại
+      hint: Số điện thoại nhà trường có thể liên lạc với quý phụ huynh.
       type: text
       options: []
       required: true
-    - id: 5
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 6
-      name: output_file
-      label: output_file
-      hint: null
+    - id: 3
+      name: email
+      label: Email
+      hint: Địa chỉ email để nhận thông tin tuyển sinh và phản hồi đăng ký.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: dia_chi
+      label: Địa Chỉ
+      hint: Địa chỉ cư trú hiện tại của gia đình (tùy chọn).
       type: text
+      options: []
+      required: false
+    - id: 5
+      name: ten_be
+      label: Họ Tên Bé
+      hint: Nhập họ tên đầy đủ của bé theo đúng giấy khai sinh.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: ngay_sinh
+      label: Ngày Sinh Của Bé
+      hint: Chọn ngày tháng năm sinh của bé theo giấy khai sinh.
+      type: date
       options: []
       required: true
     - id: 7
-      name: form_title
-      label: form_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: form_description
-      label: form_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: form_category
-      label: form_category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: form_version
-      label: form_version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: created_at
-      label: created_at
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
-      name: updated_at
-      label: updated_at
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 13
-      name: status
-      label: status
-      hint: null
+      name: gioi_tinh
+      label: Giới Tính
+      hint: Chọn giới tính của bé.
       type: select_one
       options:
-      - active
-      - draft
-      - archived
+      - Nam
+      - Nữ
+      - Khác
+      required: true
+    - id: 8
+      name: lop_mong_muon
+      label: Lớp Đăng Ký
+      hint: Chọn độ tuổi lớp mà quý phụ huynh muốn đăng ký cho bé.
+      type: select_one
+      options:
+      - Nhà trẻ (12-24 tháng)
+      - Mầm non (3-4 tuổi)
+      - Mẫu giáo (4-5 tuổi)
+      - Chưa quyết định
+      required: true
+    - id: 9
+      name: thoi_gian_dang_ky
+      label: Thời Điểm Nhập Học
+      hint: Thời điểm quý phụ huynh muốn bé bắt đầu đi học.
+      type: select_one
+      options:
+      - Học ngay
+      - Tháng tới
+      - Học kỳ sau
+      - Chưa xác định
       required: false
-    - id: 14
-      name: form_id
-      label: form_id
-      hint: null
+    - id: 10
+      name: tinh_trang_suc_khoe
+      label: Tình Trạng Sức Khỏe Của Bé
+      hint: Ghi rõ các vấn đề sức khỏe, dị ứng hoặc thuốc đang dùng để nhà trường lưu ý khi chăm sóc.
       type: text
       options: []
       required: true
-    - id: 15
-      name: output_file
-      label: output_file
-      hint: null
+    - id: 11
+      name: che_do_an
+      label: Chế Độ Ăn / Dị Ứng Thực Phẩm
+      hint: Chọn các mục phù hợp để nhà trường chuẩn bị bữa ăn cho bé.
+      type: select_multiple
+      options:
+      - Ăn thường
+      - Ăn chay
+      - Dị ứng hải sản
+      - Dị ứng trứng
+      - Dị ứng sữa
+      - Khác
+      required: false
+    - id: 12
+      name: ghi_chu
+      label: Ghi Chú Khác
+      hint: Các thông tin khác mà nhà trường nên biết trước khi xét tuyển (tùy chọn).
       type: text
       options: []
+      required: false
+    - id: 13
+      name: dong_y
+      label: Xác Nhận Thông Tin
+      hint: Chọn xác nhận để hoàn tất đăng ký.
+      type: select_one
+      options:
+      - Tôi xác nhận các thông tin trên là chính xác
+      - Tôi cần được tư vấn thêm
       required: true

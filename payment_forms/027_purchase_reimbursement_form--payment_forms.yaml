@@ -1,182 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: purchase_and_reimbursement_form
+    title: Employee Purchase Reimbursement Request
     pages:
     - id: 1
-      name: employee_details
-      label: Employee Details
-      hint: Employee's details
+      name: employee_name
+      label: Employee Name
+      hint: Full legal name of the employee requesting reimbursement.
       type: text
       options: []
       required: true
     - id: 2
-      name: employee_name
-      label: employee name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: employee_job_title
-      label: employee job title
-      hint: null
+      label: Employee Job Title
+      hint: Your job title as listed in the company directory.
       type: text
       options: []
       required: true
+    - id: 3
+      name: employee_email
+      label: Employee Email
+      hint: Work email address where the reimbursement decision will be sent.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: vendor_details
-      label: Vendor Details
-      hint: null
+      name: employee_phone
+      label: Employee Phone
+      hint: Best phone number to reach you if the finance team has questions.
       type: text
       options: []
       required: false
     - id: 5
       name: vendor_name
-      label: vendor name
-      hint: null
+      label: Vendor Name
+      hint: Company or person the purchase was made from.
       type: text
       options: []
       required: true
     - id: 6
       name: vendor_address
-      label: vendor address
-      hint: null
+      label: Vendor Address
+      hint: Full street address of the vendor, as shown on the receipt.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: mode_of_payment
-      label: Mode of Payment
-      hint: Select a payment method
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: vendor_email
+      label: Vendor Email
+      hint: Vendor's email address, if shown on the invoice.
+      type: email
+      options: []
+      required: false
     - id: 8
+      name: vendor_phone
+      label: Vendor Phone
+      hint: Vendor's phone number for verification, if available.
+      type: text
+      options: []
+      required: false
+    - id: 9
       name: products_involved
       label: Products Involved
-      hint: List the products involved
+      hint: List each product or service purchased, with quantity if known.
       type: text
-      options: []
-      required: true
-    - id: 9
-      name: reimbursement_note
-      label: Reimbursement Note
-      hint: null
-      type: note
       options: []
       required: true
     - id: 10
-      name: uploaded_reimbursement_note
-      label: Uploaded Reimbursement Note
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: prepared_by
-      label: Prepared By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: prepared_date
-      label: Prepared Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: prepared_time
-      label: Prepared Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
       name: payment_amount
       label: Payment Amount
-      hint: null
+      hint: Total amount paid in the local currency, as shown on the receipt.
       type: number
       options: []
       required: true
+    - id: 11
+      name: mode_of_payment
+      label: Mode of Payment
+      hint: How the purchase was paid for.
+      type: select_one
+      options:
+      - Cash
+      - Credit Card
+      - Debit Card
+      - Bank Transfer
+      - Company Card
+      - Other
+      required: true
+    - id: 12
+      name: purchase_date
+      label: Purchase Date
+      hint: Date the purchase was made.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: reimbursement_note
+      label: Reimbursement Note
+      hint: Optional explanation of why the purchase was made.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: uploaded_receipt
+      label: Uploaded Receipt
+      hint: Attach a clear copy of the vendor receipt or invoice.
+      type: text
+      options: []
+      required: true
     - id: 15
-      name: vendor_email
-      label: vendor email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 16
-      name: vendor_phone
-      label: vendor phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: employee_email
-      label: employee email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 18
-      name: employee_phone
-      label: employee phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: employee_work_phone
-      label: employee work phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: uploaded_vendor_receipt
-      label: Uploaded Vendor Receipt
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: uploaded_employee_receipt
-      label: Uploaded Employee Receipt
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: uploaded_payment_receipt
-      label: Uploaded Payment Receipt
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: uploaded_reimbursement_note
-      label: Uploaded Reimbursement Note
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: uploaded_request_form
-      label: Uploaded Request Form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
       name: uploaded_supporting_evidence
       label: Uploaded Supporting Evidence
-      hint: null
+      hint: Attach any extra documents, such as an approval email.
       type: text
       options: []
-      required: true
+      required: false
+    - id: 16
+      name: prepared_by
+      label: Prepared By
+      hint: Name of the person who prepared this form.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: prepared_date
+      label: Prepared Date
+      hint: Date this form was prepared.
+      type: date
+      options: []
+      required: false

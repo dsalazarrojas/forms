@@ -1,38 +1,41 @@
-# salon_consultation_form - Help Guide
+# Salon Consultation Form - Help Guide
+
 ## Purpose
-The salon_consultation_form is designed to collect information from a hairdresser about a client's hair preferences and characteristics. This information will be used to provide personalized advice and services to the client.
+This form is used by a stylist during a consultation to record a client's hair characteristics, style goals, and any sensitivities before the appointment. It is filled out by the stylist, ideally with the client present, and collects hair type and texture, desired style and length, hair concerns, color preferences, and notes on allergies or treatments. The saved information lets the stylist plan the service and gives future stylists the client's preferences at a glance.
 
 ## How To Complete This Form
-1. Select the relevant fields based on your observations about the client's hair.
-2. Fill in the corresponding values for each field.
-3. Click on "Submit" to send the form.
+To complete this form, follow the steps below:
+
+1. Enter the client's name and the date of the consultation.
+2. Record the client's hair type and texture from your observation or their description.
+3. Ask about the desired style, length, and color preference, and select the matching options.
+4. Note any current hair concerns and any product allergies or sensitivities the client mentions.
+5. Add any treatment preferences and final notes before saving.
 
 ## Field-by-Field Explanation
 
-* **salon_consultation_form** (`salon_consultation_form`, text, required/optional): This field is used to confirm that the form has been filled out.
-* **hair_type** (`hair_type`, select_one, required/optional): Select the client's hair type from the options: Curly, Straight, Wavy.
-* **hair_texture** (`hair_texture`, select_multiple, required/optional): Select the client's hair texture from the options: Fine, Medium, Coarse.
-* **preferred_style** (`preferred_style`, select_one, required/optional): Select the client's preferred hairstyle from the options: Bob, Pixie, Pixie Cut.
-* **preferred_length** (`preferred_length`, number, required/optional): Enter the client's preferred hair length.
-* **hair_problem_area** (`hair_problem_area`, select_multiple, required/optional): Select any problem areas in the client's hair from the options: Roots, Length, Color.
-* **preferred_color** (`preferred_color`, select_one, required/optional): Select the client's preferred hair color from the options: Natural, Artificial, Balayage.
-* **face_shape** (`face_shape`, select_multiple, required/optional): Select the client's face shape from the options: Round, Oval, Heart.
-* **neck_shape** (`neck_shape`, select_multiple, required/optional): Select the client's neck shape from the options: Oval, Heart, Square.
-* **skin_tone** (`skin_tone`, select_multiple, required/optional): Select the client's skin tone from the options: Fair, Medium, Olive.
-* **eye_color** (`eye_color`, select_multiple, required/optional): Select the client's eye color from the options: Blue, Brown, Green.
-* **hair_problem** (`hair_problem`, text, required/optional): Enter any issues with the client's hair.
-* **skin_condition** (`skin_condition`, text, required/optional): Enter any skin conditions that may be relevant to the client's hair care.
-* **allergy** (`allergy`, select_multiple, required/optional): Select any allergies the client may have.
-* **treatment_preferences** (`treatment_preferences`, text, required/optional): Enter any specific treatment preferences the client may have.
-* **notes** (`notes`, text, required/optional): Enter any additional notes about the client.
-* **consultation_complete** (`consultation_complete`, select_one, required/optional): Confirm that the consultation is complete.
-* **submit_form** (`submit_form`, select_one, required/optional): Confirm that the form has been submitted.
-* **form_id** (`form_id`, number, required/optional): Enter a unique ID for the form.
-* **category** (`category`, text, required/optional): Enter a category for the form.
-* **category_id** (`category_id`, number, required/optional): Enter a unique ID for the category.
-* **title** (`title`, text, required/optional): Enter a title for the form.
-* **description** (`description`, text, required/optional): Enter a description for the form.
-* **assigned_tool** (`assigned_tool`, text, required/optional): Enter a tool assigned to the form.
-* **form_id_1** (`form_id_1`, number, required/optional): Enter a unique ID for the form (duplicate entry).
+* **Client Name** (`client_name`, `text`, required: true): Enter the client's name as it appears on the salon's booking.
+* **Consultation Date** (`consultation_date`, `date`, required: true): Select the date the consultation takes place.
+* **Hair Type** (`hair_type`, `select_one`, required: true): Select the client's natural hair type based on the curl pattern.
+	+ Options: Straight, Wavy, Curly, Coily
+* **Hair Texture** (`hair_texture`, `select_one`, required: true): Select the thickness of the individual hair strands.
+	+ Options: Fine, Medium, Coarse
+* **Desired Style** (`desired_style`, `select_one`, required: false): Select the hairstyle the client is interested in.
+	+ Options: Bob, Pixie, Long Layers, Short Crop, Updo, Other
+* **Desired Length** (`desired_length`, `select_one`, required: false): Select the length the client wants to keep or move to.
+	+ Options: Short, Chin-Length, Shoulder-Length, Mid-Back, Long
+* **Current Hair Concerns** (`hair_concerns`, `select_multiple`, required: false): Select any issues the client wants to address in this appointment.
+	+ Options: Roots, Length, Color, Breakage, Dryness
+* **Color Preference** (`color_preference`, `select_one`, required: false): Select the color service the client is interested in, if any.
+	+ Options: No Color, Natural Coverage, Full Color, Highlights, Balayage
+* **Skin Tone** (`skin_tone`, `select_one`, required: false): Select the client's skin tone to help choose flattering shades.
+	+ Options: Fair, Light, Medium, Olive, Tan, Deep
+* **Product Allergies Or Sensitivities** (`allergies_or_sensitivities`, `text`, required: false): Note any known allergies or reactions to hair products so they can be avoided.
+* **Treatment Preferences** (`treatment_preferences`, `text`, required: false): Describe any treatments the client is interested in, such as conditioning or smoothing.
+* **Additional Notes** (`additional_notes`, `text`, required: false): Record any other details about the client or the appointment.
 
-Note: The last two fields, "form_id" and "form_id_1", seem to be redundant and should be reviewed for removal or merging of their data into a single field.
+## Before Publishing
+Before publishing this form, treat the allergy and sensitivity field as sensitive health information: store it securely and limit access to salon staff who need it, and review your local data protection requirements for collecting it. This form records hair preferences for styling only and should not be used to diagnose scalp or skin conditions; if a client reports a medical concern, recommend a consultation with a dermatologist or physician instead of treating it as a styling issue. Use a patch test before color services if the client has any known sensitivities. Review the option lists so they match the services your salon actually offers.
+
+## Tips
+Ask the client to confirm the option lists aloud so the records match what they want. When a client mentions an allergy or scalp condition, note it clearly in the allergies field and flag it on the appointment so every stylist sees it before starting.

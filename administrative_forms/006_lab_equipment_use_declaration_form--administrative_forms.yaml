@@ -1,205 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: lab_equipment_use_declaration_form
+    title: Lab Equipment Use Declaration Form
     pages:
     - id: 1
-      name: lab_equipment_use_declaration_form_1
-      label: lab_equipment_use_declaration_form_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: lab_equipment_use_declaration_form_2
-      label: lab_equipment_use_declaration_form_2
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 3
-      name: lab_equipment_use_declaration_form_3
-      label: lab_equipment_use_declaration_form_3
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: lab_equipment_use_declaration_form_4
-      label: lab_equipment_use_declaration_form_4
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
-    - id: 5
-      name: lab_equipment_use_declaration_form_5
-      label: lab_equipment_use_declaration_form_5
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: lab_equipment_use_declaration_form_6
-      label: lab_equipment_use_declaration_form_6
-      hint: null
+      name: declaration_header
+      label: Lab Equipment Use Declaration
+      hint: One declaration per equipment use — for training and traceability
       type: note
       options: []
       required: false
-    - id: 7
-      name: lab_equipment_use_declaration_form_7
-      label: lab_equipment_use_declaration_form_7
-      hint: null
+    - id: 2
+      name: user_full_name
+      label: Your Full Name
+      hint: Full name of the person using the equipment
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: user_email
+      label: Email Address
+      hint: Work or institutional email for follow-up
       type: email
       options: []
       required: true
+    - id: 4
+      name: equipment_name
+      label: Equipment Name
+      hint: As labeled on the instrument, e.g., Centrifuge Eppendorf 5804
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: equipment_id
+      label: Equipment ID
+      hint: Asset tag or inventory number if assigned
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: use_date
+      label: Date of Use
+      hint: When you used or will use the equipment
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: use_time
+      label: Time of Use
+      hint: Start time of your session
+      type: time
+      options: []
+      required: false
     - id: 8
-      name: lab_equipment_use_declaration_form_8
-      label: lab_equipment_use_declaration_form_8
-      hint: null
+      name: duration
+      label: Duration
+      hint: How long you used it, e.g., 45 minutes or 2 hours
       type: text
       options: []
       required: false
     - id: 9
-      name: lab_equipment_use_declaration_form_9
-      label: lab_equipment_use_declaration_form_9
-      hint: null
-      type: date
+      name: purpose_of_use
+      label: Purpose of Use
+      hint: Brief description of the experiment or procedure
+      type: text
       options: []
       required: true
     - id: 10
-      name: lab_equipment_use_declaration_form_10
-      label: lab_equipment_use_declaration_form_10
-      hint: null
+      name: procedure_type
+      label: Procedure Type
+      hint: Select all procedures that apply to this session
       type: select_multiple
       options:
-      - option 4
-      - option 5
+      - Sample preparation
+      - Measurement or analysis
+      - Calibration or testing
+      - Cleaning or decontamination
+      - Maintenance
+      - Training or demonstration
       required: false
     - id: 11
-      name: lab_equipment_use_declaration_form_11
-      label: lab_equipment_use_declaration_form_11
-      hint: null
+      name: safety_training_completed
+      label: Safety Training Status
+      hint: Your training status for this equipment
       type: select_one
       options:
-      - option 6
-      - option 7
-      - option 8
-      - option 9
-      required: false
+      - Completed — authorized to operate independently
+      - Completed — supervised use only
+      - In progress — supervised
+      - Not yet trained — requesting supervision
+      required: true
     - id: 12
-      name: lab_equipment_use_declaration_form_12
-      label: lab_equipment_use_declaration_form_12
-      hint: null
+      name: supervisor_name
+      label: Supervisor or Lab Manager Name
+      hint: Person responsible for authorizing this use
       type: text
       options: []
       required: false
     - id: 13
-      name: lab_equipment_use_declaration_form_13
-      label: lab_equipment_use_declaration_form_13
-      hint: null
-      type: time
-      options: []
+      name: condition_before_use
+      label: Condition Before Use
+      hint: Any issues noticed before starting — select all that apply
+      type: select_multiple
+      options:
+      - No issues — equipment looked normal
+      - Minor wear noticed
+      - Previous damage or malfunction
+      - Missing accessory or consumable
+      - Requires calibration before use
       required: false
     - id: 14
-      name: lab_equipment_use_declaration_form_14
-      label: lab_equipment_use_declaration_form_14
-      hint: null
-      type: select_multiple
+      name: condition_after_use
+      label: Condition After Use
+      hint: State of equipment when you finished
+      type: select_one
       options:
-      - option 10
-      - option 11
-      - option 12
+      - Left clean and ready for next user
+      - Left clean with minor note below
+      - Issue found — reported separately
+      - Requires maintenance — do not use
       required: true
     - id: 15
-      name: lab_equipment_use_declaration_form_15
-      label: lab_equipment_use_declaration_form_15
-      hint: null
-      type: select_one
-      options:
-      - option 13
-      - option 14
-      - option 15
-      required: true
+      name: additional_notes
+      label: Additional Notes
+      hint: Issues, observations, or handoff details for the next user
+      type: text
+      options: []
+      required: false
     - id: 16
-      name: lab_equipment_use_declaration_form_16
-      label: lab_equipment_use_declaration_form_16
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: lab_equipment_use_declaration_form_17
-      label: lab_equipment_use_declaration_form_17
-      hint: null
+      name: user_signature
+      label: Your Signature
+      hint: Type your full legal name to confirm you followed safety procedures
       type: text
       options: []
-      required: false
-    - id: 18
-      name: lab_equipment_use_declaration_form_18
-      label: lab_equipment_use_declaration_form_18
-      hint: null
-      type: select_multiple
-      options:
-      - option 16
-      - option 17
-      required: false
-    - id: 19
-      name: lab_equipment_use_declaration_form_19
-      label: lab_equipment_use_declaration_form_19
-      hint: null
-      type: select_one
-      options:
-      - option 18
-      - option 19
-      - option 20
-      required: true
-    - id: 20
-      name: lab_equipment_use_declaration_form_20
-      label: lab_equipment_use_declaration_form_20
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 21
-      name: lab_equipment_use_declaration_form_21
-      label: lab_equipment_use_declaration_form_21
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: lab_equipment_use_declaration_form_22
-      label: lab_equipment_use_declaration_form_22
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 23
-      name: lab_equipment_use_declaration_form_23
-      label: lab_equipment_use_declaration_form_23
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: lab_equipment_use_declaration_form_24
-      label: lab_equipment_use_declaration_form_24
-      hint: null
-      type: select_one
-      options:
-      - option 21
-      - option 22
-      - option 23
-      required: true
-    - id: 25
-      name: lab_equipment_use_declaration_form_25
-      label: lab_equipment_use_declaration_form_25
-      hint: null
-      type: select_multiple
-      options:
-      - option 24
-      - option 25
       required: true

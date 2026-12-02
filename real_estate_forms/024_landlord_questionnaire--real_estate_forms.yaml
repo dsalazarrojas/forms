@@ -4,117 +4,101 @@ inputSchema:
     title: Landlord Questionnaire
     pages:
     - id: 1
-      name: general_info
-      label: general info
-      hint: null
+      name: landlord_name
+      label: Landlord Name
+      hint: Enter the full name of the landlord or the owner's contact person.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: contact info
-      hint: null
+      name: landlord_email
+      label: Landlord Email
+      hint: Enter the email where the property management team can reach the landlord.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: property_address
-      label: property address
-      hint: null
+      label: Property Address
+      hint: Enter the full address of the rental property, including the unit number if any.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: tenant_preferences
-      label: tenant preferences
-      hint: null
-      type: text
-      options: []
+      name: property_type
+      label: Property Type
+      hint: Select the type of property being listed.
+      type: select_one
+      options:
+      - Apartment
+      - House
+      - Condo
+      - Townhouse
+      - Commercial
+      - Other
       required: false
     - id: 5
       name: lease_term
-      label: lease term
-      hint: null
+      label: Lease Term
+      hint: Enter the lease length, for example 12 months or month-to-month.
       type: text
       options: []
       required: false
     - id: 6
       name: security_deposit
-      label: security deposit
-      hint: null
+      label: Security Deposit
+      hint: Enter the deposit amount in dollars, for example 1500 for $1,500.
       type: number
       options: []
       required: false
     - id: 7
       name: move_in_date
-      label: move in date
-      hint: null
+      label: Move-In Date
+      hint: Enter the date the tenant is scheduled to move in, if known.
       type: date
       options: []
       required: false
     - id: 8
-      name: move_out_date
-      label: move out date
-      hint: null
+      name: lease_end_date
+      label: Lease End Date
+      hint: Enter the date the current lease ends, if one is in place.
       type: date
       options: []
       required: false
     - id: 9
-      name: rental_income
-      label: rental income
-      hint: null
+      name: monthly_rent
+      label: Monthly Rent
+      hint: Enter the monthly rent amount in dollars, for example 1800 for $1,800.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
       name: rent_frequency
-      label: rent frequency
-      hint: null
+      label: Rent Frequency
+      hint: Select how often rent is collected.
       type: select_one
       options:
-      - monthly
-      - weekly
+      - Monthly
+      - Weekly
       required: false
     - id: 11
-      name: rent_frequency
-      label: rent frequency
-      hint: null
-      type: text
+      name: tenant_preferences
+      label: Tenant Preferences
+      hint: Describe the type of tenant the landlord is looking for, including any restrictions.
+      type: note
       options: []
       required: false
     - id: 12
-      name: move_in_date
-      label: move in date
-      hint: null
-      type: select_one
-      options:
-      - 1/1/2024
-      - 2/1/2024
+      name: goals
+      label: Property Goals
+      hint: Describe what the landlord wants to achieve, such as a longer lease term or higher rent.
+      type: note
+      options: []
       required: false
     - id: 13
-      name: lease_end_date
-      label: lease end date
-      hint: null
-      type: select_multiple
-      options:
-      - 1/1/2024
-      - 2/1/2024
-      required: false
-    - id: 14
-      name: lease_status
-      label: lease status
-      hint: null
-      type: select_one
-      options:
-      - active
-      - inactive
-      required: false
-    - id: 15
-      name: goals
-      label: goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: notes
+      label: Notes
+      hint: Add anything else the property management team should know about the property.
+      type: note
+      options: []
       required: false

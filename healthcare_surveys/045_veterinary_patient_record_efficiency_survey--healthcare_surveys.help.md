@@ -1,37 +1,59 @@
 # Veterinary Patient Record Efficiency Survey - Help Guide
+
 ## Purpose
-The purpose of this survey is to gather your feedback on the efficiency of the patient record system in your veterinary clinic. Your responses will help us identify areas for improvement and suggest changes to make the system more efficient and user-friendly.
+This survey is for veterinarians, technicians, front-desk staff, and practice managers who use the clinic's patient record system. Clinic management uses the results to identify which parts of the system slow staff down and where training, configuration, or software updates are most needed. It collects ratings of navigation, data quality, search, and overall satisfaction, plus open comments about what works and what to improve.
 
 ## How To Complete This Form
-
-1. Please answer all questions honestly to ensure that your feedback is accurate and helpful.
-2. Select the options that best describe your experiences and preferences.
-3. If you have any comments or suggestions, please provide them in the text fields provided.
+Answer each rating question based on your day-to-day experience with the system. For the questions that ask you to select all that apply, only choose the options you have actually encountered. The comments fields are optional, but specific examples make your feedback more actionable. The form takes about three minutes.
 
 ## Field-by-Field Explanation
 
-* **Patient Record** (`patient_record`, text, required: false): This field is for any general comments or observations about the patient record system. Please provide any feedback on how the system works or how you would like to see it improved.
-* **System Navigation** (`system_navigation`, select_one, required: false): Select "Yes" if the system navigation is easy to use and meets your needs. Select "No" if you find the system navigation confusing or difficult to use.
-* **Data Capture** (`data_capture`, select_multiple, required: false): Select "Yes" if the system accurately captures and stores patient data. Select "No" if you experience any issues with data capture or storage.
-* **Search Functionality** (`search_functionality`, number, required: false): Enter the number of seconds it takes to find patient records using the system.
-* **System Integrations** (`system_integrations`, select_multiple, required: false): Select "Yes" if the system integrates well with other software and systems. Select "No" if you experience any issues with integration.
-* **Data Quality** (`data_quality`, select_one, required: false): Select "Good" if the data quality is high and accurate. Select "Poor" if you experience any issues with data quality.
-* **Form Design** (`form_design`, select_multiple, required: false): Select "Yes" if the form design is user-friendly and easy to use. Select "No" if you find the form design confusing or difficult to use.
-* **User Experience** (`user_experience`, select_one, required: false): Select "Yes" if the user experience is positive and enjoyable. Select "No" if you experience any issues with the user experience.
-* **Overall Satisfaction** (`overall_satisfaction`, select_one, required: false): Select "Satisfied" if you are satisfied with the patient record system overall. Select "Dissatisfied" if you are not satisfied.
-* **Submission** (`submission`, select_multiple, required: false): Select "Yes" if you experience any issues with submitting patient records. Select "No" if the submission process is smooth and efficient.
-* **Review Process** (`review_process`, text, required: false): This field is for any comments or suggestions on the review process.
-* **Submission Process** (`submission_process`, select_multiple, required: false): Select "Yes" if the submission process is efficient and well-organized. Select "No" if you experience any issues with the submission process.
-* **Data Submission** (`data_submission`, select_one, required: false): Select "Yes" if the data submission process is accurate and efficient. Select "No" if you experience any issues with data submission.
-* **Submission Review** (`submission_review`, select_multiple, required: false): Select "Yes" if the submission review process is thorough and efficient. Select "No" if you experience any issues with submission review.
-* **Submission Followup** (`submission_followup`, select_multiple, required: false): Select "Yes" if the submission follow-up process is timely and efficient. Select "No" if you experience any issues with submission follow-up.
-* **Submission Followup Process** (`submission_followup_process`, select_multiple, required: false): Select "Yes" if the submission follow-up process is well-organized and efficient. Select "No" if you experience any issues with submission follow-up process.
-* **System Support** (`system_support`, text, required: false): This field is for any comments or suggestions on the system support team.
-* **System Updates** (`system_updates`, text, required: false): This field is for any comments or suggestions on system updates and new features.
-* **System Integrations** (`system_integrations`, text, required: false): This field is for any comments or suggestions on system integrations.
-* **Overall Satisfaction** (`overall_satisfaction`, text, required: false): This field is for any comments or suggestions on overall satisfaction with the system.
-* **Submission Satisfaction** (`submission_satisfaction`, text, required: false): This field is for any comments or suggestions on submission satisfaction.
-* **Submission Followup Satisfaction** (`submission_followup_satisfaction`, text, required: false): This field is for any comments or suggestions on submission follow-up satisfaction.
-* **Submission Review Satisfaction** (`submission_review_satisfaction`, text, required: false): This field is for any comments or suggestions on submission review satisfaction.
-* **Submission Process Satisfaction** (`submission_process_satisfaction`, text, required: false): This field is for any comments or suggestions on submission process satisfaction.
-* **Submission Followup Process Satisfaction** (`submission_followup_process_satisfaction`, text, required: false): This field is for any comments or suggestions on submission follow-up process satisfaction.
+### 1. Introduction
+* **Introduction** (`note`, not required): A short welcome message. No action is needed on this page.
+
+### 2. Your Role at the Clinic
+* **Your Role at the Clinic** (`select_one`, required): Choose the option that best describes your role. This lets the clinic compare how the system works for different teams.
+
+### 3. Ease of Navigation
+* **Ease of Navigation** (`select_one`, required): Rate how easy it is to move around the system, from Very Good to Very Poor.
+
+### 4. Time to Find a Patient Record
+* **Time to Find a Patient Record** (`select_one`, required): Choose the range that best describes how long it typically takes you to pull up a patient record.
+
+### 5. Data Capture Issues
+* **Data Capture Issues** (`select_multiple`, not required): Select every problem you have run into when entering or saving patient data. If you have not experienced any, choose "I have not experienced issues."
+
+### 6. Data Quality
+* **Data Quality** (`select_one`, required): Rate the accuracy and completeness of the patient data stored in the system.
+
+### 7. Search Functionality
+* **Search Functionality** (`select_one`, not required): Rate how well the search feature finds the records you are looking for.
+
+### 8. Form Design
+* **Form Design** (`select_one`, not required): Rate how clear and easy to use the forms and data entry screens are.
+
+### 9. System Integrations
+* **System Integrations** (`select_one`, not required): Answer Yes, No, or Not Sure to whether the record system works well with your other tools, such as lab or pharmacy software.
+
+### 10. System Support
+* **System Support** (`select_one`, not required): Rate how responsive and helpful the support team is when you report a problem.
+
+### 11. Overall Satisfaction
+* **Overall Satisfaction** (`select_one`, required): Give your overall rating of the patient record system, from Very Satisfied to Very Dissatisfied.
+
+### 12. What Works Well
+* **What Works Well** (`text`, not required): Describe anything the system does well that you would not want to lose.
+
+### 13. Suggested Improvements
+* **Suggested Improvements** (`text`, not required): Describe what you would most like changed or added to make your work easier.
+
+### 14. Thank You
+* **Thank You** (`note`, not required): Confirmation that your responses were submitted. No further action is needed.
+
+## Before publishing
+Review these points before sending this survey out:
+- Keep responses anonymous or clearly optional on identity. Staff are more likely to give honest negative feedback if they are not identifiable, so do not collect names or employee IDs.
+- Do not use the survey to evaluate individual employees. Frame the questions around the system itself, not around how well a person uses it, so staff feel safe answering.
+- Tell respondents how the results will be used and who will see them before they start, so expectations about follow-up are clear.
+- This survey collects staff opinions about internal software and is not a clinical audit or a medical-data validation. Do not describe it as such, and do not publish any patient data gathered through the system.
+- Make sure the five-point rating scales match the wording on every page, and confirm the Data Capture Issues list reflects the problems your clinic actually sees before publishing.

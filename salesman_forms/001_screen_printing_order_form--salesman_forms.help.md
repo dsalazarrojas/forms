@@ -1,54 +1,86 @@
-# screen_printing_order_form - Help Guide
+# Screen Printing Order Form - Help Guide
+
 ## Purpose
-The screen_printing_order_form is designed to capture sales order information from customers for internal order tracking purposes.
+
+This form is used by customers to place a screen printing order for custom apparel, such as t-shirts, hoodies, and polos. Customers describe the garment type, sizes, quantity, and print design, and provide shipping and payment details. The information is used to quote the job, produce the screens and prints, and ship the finished garments.
 
 ## How To Complete This Form
-1. Start by filling in your name and email.
-2. Enter your phone number for contact information.
-3. Select the T-Shirt type and color that you are interested in ordering.
-4. Fill in your address details, including the city, state, and zip code.
-5. Enter the order total.
-6. Choose the payment method for this order.
+
+Enter your contact details and select the garment type, color, sizes, and total quantity you need. Choose the number of ink colors, describe the print design, and provide the shipping address. Select a payment method, review the order, and submit it to start the job.
 
 ## Field-by-Field Explanation
-### 1. **Name** (`name`, `text`, required)
-Your name is required for order tracking purposes.
 
-### 2. **Email** (`email`, `email`, required)
-Please enter your email address accurately for order confirmation and communication purposes.
-
-### 3. **Phone** (`phone`, `text`, required)
-Enter your phone number for sales team to contact you with order updates or inquiries.
-
-### 4. **T-Shirt Type** (`tshirt_type`, `select_one`, required)
-Select the T-Shirt type you are ordering from the options: A, B, C, D.
-
-### 5. **T-Shirt Color** (`tshirt_color`, `select_one`, required)
-Choose the T-Shirt color you are interested in: Red, Blue, Green, Yellow.
-
-### 6. **Name** (`name`, `text`, required)
-Please re-enter your name for order tracking purposes.
-
-### 7. **Address** (`address`, `text`, required)
-Enter your address for shipping and delivery purposes.
-
-### 8. **City** (`city`, `text`, required)
-Enter the city of your address.
-
-### 9. **State** (`state`, `text`, required)
-Enter the state of your address.
-
-### 10. **Zip** (`zip`, `text`, required)
-Enter the zip code of your address.
-
-### 11. **Order Total** (`order_total`, `number`, required)
-Enter the total amount of your order accurately.
-
-### 12. **Payment Method** (`payment_method`, `select_multiple`, required)
-Choose the payment method for this order: Credit, PayPal, Stripe.
+* **Customer Name** (1):
+  * Type: text
+  * Required: true
+  * Purpose: Enter the full name of the person placing the order.
+* **Customer Email** (2):
+  * Type: email
+  * Required: true
+  * Purpose: Enter the email address for order confirmation and proof approvals.
+* **Customer Phone** (3):
+  * Type: text
+  * Required: true
+  * Purpose: Enter a phone number in case we need to reach you about the order.
+* **Garment Type** (4):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select the type of garment you want printed.
+* **Garment Color** (5):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select the base color of the garment.
+* **Sizes Ordered** (6):
+  * Type: select_multiple
+  * Required: true
+  * Purpose: Select every size you want printed in this order.
+* **Total Quantity** (7):
+  * Type: number
+  * Required: true
+  * Purpose: Enter the total number of garments across all sizes.
+* **Number of Ink Colors** (8):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select how many ink colors the print will use; this affects the price.
+* **Print Design Details** (9):
+  * Type: text
+  * Required: true
+  * Purpose: Describe the design, including placement and any reference files you will send.
+* **Shipping Address** (10):
+  * Type: text
+  * Required: true
+  * Purpose: Enter the street address where the finished garments should be shipped.
+* **Shipping City** (11):
+  * Type: text
+  * Required: true
+  * Purpose: Enter the city for the shipping address.
+* **Shipping State** (12):
+  * Type: text
+  * Required: true
+  * Purpose: Enter the state for the shipping address.
+* **Shipping Zip** (13):
+  * Type: text
+  * Required: true
+  * Purpose: Enter the zip code for the shipping address.
+* **Order Date** (14):
+  * Type: date
+  * Required: true
+  * Purpose: Enter the date the order is placed.
+* **Order Total** (15):
+  * Type: number
+  * Required: false
+  * Purpose: Enter the final quoted total for the order, if you have one.
+* **Payment Method** (16):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select how you plan to pay for the order.
 
 ## Tips
-* Make sure to fill in all required fields accurately.
-* Double check your order total before submitting the form.
-* Review your order details before payment to ensure accuracy.
-* If you have any questions or concerns, contact sales team for assistance.
+
+* Double-check the quantity and sizes before submitting — prints are produced to order.
+* The number of ink colors changes the price, so choose it carefully.
+* Have your design file ready so you can describe it or send it right after submitting.
+
+## Before publishing
+
+Only print designs your customer has the right to use; require confirmation that the artwork does not infringe trademarks or copyrights before reproducing logos or branded images. Tell customers that printed colors can vary slightly from the screen and from fabric to fabric, and that a proof will be sent for approval before the full run. Confirm your minimum order quantities and per-color pricing so the ink-color and quantity fields match your actual quotes. Explain your production lead time and return policy on the same page, since screen printing orders are custom and typically not refundable once printed.

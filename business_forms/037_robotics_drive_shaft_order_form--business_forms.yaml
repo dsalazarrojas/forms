@@ -1,101 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: robotics_drive_shaft_order_form
+    title: Robotics Drive Shaft Order Form
     pages:
     - id: 1
-      name: form_info
-      label: form_info
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Full name of the person placing this order
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_info
-      label: customer_info
-      hint: null
-      type: number
+      name: company_name
+      label: Company or Team Name
+      hint: Organization, lab, or team name — leave blank if ordering as an individual
+      type: text
       options: []
       required: false
     - id: 3
-      name: shaft_type
-      label: shaft_type
-      hint: null
-      type: select_one
-      options:
-      - Cycloidal Shafts
-      - Helical Shafts
-      - Planetary Shafts
+      name: contact_email
+      label: Contact Email
+      hint: Email for order confirmation and shipping updates
+      type: email
+      options: []
       required: true
     - id: 4
-      name: shaft_length
-      label: shaft_length
-      hint: null
-      type: number
+      name: phone_number
+      label: Phone Number
+      hint: Phone number for order-related questions
+      type: text
       options: []
       required: false
     - id: 5
-      name: shaft_diameter
-      label: shaft_diameter
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: material_type
-      label: material_type
-      hint: null
-      type: select_multiple
-      options:
-      - Aluminum
-      - Steel
-      - Copper
-      required: true
-    - id: 7
-      name: payment_info
-      label: payment_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: special_instructions
-      label: special_instructions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: confirm_shaft_type
-      label: confirm_shaft_type
-      hint: null
+      name: shaft_type
+      label: Drive Shaft Type
+      hint: Select the drive shaft design required for your robotics application
       type: select_one
       options:
-      - Cycloidal Shafts
-      - Helical Shafts
-      - Planetary Shafts
+      - Cycloidal Shaft
+      - Helical Shaft
+      - Planetary Shaft
+      - Custom — Describe in Special Instructions
       required: true
-    - id: 12
-      name: confirm_material_type
-      label: confirm_material_type
-      hint: null
-      type: select_multiple
+    - id: 6
+      name: shaft_length
+      label: Shaft Length (mm)
+      hint: Required shaft length in millimeters
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: shaft_diameter
+      label: Shaft Diameter (mm)
+      hint: Required shaft diameter in millimeters
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: material_type
+      label: Material
+      hint: Select the material for the drive shaft
+      type: select_one
       options:
       - Aluminum
       - Steel
+      - Stainless Steel
+      - Titanium
       - Copper
+      - Other — Specify in Special Instructions
       required: true
+    - id: 9
+      name: quantity
+      label: Quantity
+      hint: Number of identical shafts to order
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: tolerance
+      label: Tolerance Requirement
+      hint: Required machining tolerance, if any
+      type: select_one
+      options:
+      - Standard (±0.1 mm)
+      - Precision (±0.05 mm)
+      - High Precision (±0.01 mm)
+      - No Specific Requirement
+      required: false
+    - id: 11
+      name: surface_finish
+      label: Surface Finish
+      hint: Desired surface treatment for the shaft
+      type: select_one
+      options:
+      - As Machined
+      - Anodized
+      - Heat Treated
+      - Polished
+      - No Preference
+      required: false
+    - id: 12
+      name: delivery_date
+      label: Required Delivery Date
+      hint: Date by which you need the order delivered
+      type: date
+      options: []
+      required: false
+    - id: 13
+      name: shipping_address
+      label: Shipping Address
+      hint: Full address where the order should be shipped
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: special_instructions
+      label: Special Instructions
+      hint: Any custom specifications, drawings, or notes for this order
+      type: text
+      options: []
+      required: false

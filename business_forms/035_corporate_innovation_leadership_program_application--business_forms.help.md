@@ -1,53 +1,24 @@
-# corporate_innovation_leadership_program_application - Help Guide
-## Purpose
+# Corporate Innovation Leadership Program Application
 
-This form is used to collect data from applicants for the Corporate Innovation Leadership Program.
+## Purpose
+This application collects professional background and motivation from employees nominated for a corporate innovation leadership program. Program managers use it to assess experience, current role, leadership strengths, and the innovation challenge each applicant hopes to work on during the cohort.
 
 ## How To Complete This Form
-
-1. Ensure you have all necessary information before filling out the form. This includes:
-	* Your first name
-	* Last name
-	* A valid email address (if you don't have an email address, you can leave this field blank)
-	* Your phone number (if you don't have a phone number, you can leave this field blank)
-	* How many years of experience you have in your field (if you don't have experience, you can enter 0)
-	* Your motivation for applying to the program
-	* Your job category (Innovation Consultant, Project Manager, or Operations Manager)
-	* The skills you bring to the program (check all that apply)
-	* Date (if applicable)
-	* Time (if applicable)
-	* Any additional comments you'd like to make about your application
-	* Your preferred tool to be assigned (if applicable)
-	* Output files (if applicable)
-	* Description (if applicable)
-	* Category (if applicable)
-	* Form ID (unique identifier for your application)
-2. Fill out each field carefully, as it may impact how your application is processed.
+Provide your name, work email, company, and current title first. Select the primary function and leadership strengths that best describe you, then answer the two open-ended questions in your own words. Required fields must be completed; optional fields help reviewers place you in the right track but can be skipped.
 
 ## Field-by-Field Explanation
+- **First Name** (`first_name`, text, required): Given name as it should appear on program materials.
+- **Last Name** (`last_name`, text, required): Family name.
+- **Work Email** (`email`, email, required): Used for admission decisions and cohort communications.
+- **Phone Number** (`phone_number`, text, optional): Alternate contact for interview scheduling.
+- **Current Company** (`company_name`, text, required): Employer or sponsoring organization.
+- **Current Job Title** (`job_title`, text, required): Your present role.
+- **Years of Professional Experience** (`experience_years`, number, optional): Total years in a relevant professional track.
+- **Primary Function** (`job_category`, select_one, required): Functional area closest to your role; choose Other if none fits.
+- **Key Leadership Strengths** (`leadership_skills`, select_multiple, optional): Check up to three — these inform cohort pairing, not ranking.
+- **Why Do You Want to Join This Program?** (`motivation`, text, required): Personal statement of goals and fit.
+- **What Innovation Challenge Will You Bring?** (`program_goals`, text, optional): Brief description of a real work challenge you hope to explore.
+- **How Did You Hear About the Program?** (`referral_source`, text, optional): Source for outreach tracking.
 
-* **First Name** (1, text, required): Enter your first name.
-* **Last Name** (2, text, required): Enter your last name.
-* **Email** (3, email, optional): Enter a valid email address, if you have one. If not, you can leave this field blank.
-* **Phone Number** (4, text, optional): Enter your phone number, if you have one. If not, you can leave this field blank.
-* **Experience in Years** (5, number, optional): Enter the number of years you have in your field. If you don't have experience, enter 0.
-* **Motivation** (6, text, optional): Enter your motivation for applying to the program.
-* **Job Category** (7, select_one, required): Select one of the following: Innovation Consultant, Project Manager, or Operations Manager.
-* **Skills** (8, select_multiple, required): Select all the skills that apply to your experience and qualifications.
-* **Date** (9, date, optional): Enter the date (if applicable).
-* **Time** (10, time, optional): Enter the time (if applicable).
-* **Additional Comments** (11, note, optional): Enter any additional comments about your application.
-* **Assigned Tool** (12, text, optional): Enter your preferred tool to be assigned.
-* **Output File** (13, text, optional): Enter the name of a file to be outputted.
-* **Description** (14, text, optional): Enter a brief description of your background and qualifications.
-* **Category** (15, text, optional): Enter a category for your application.
-* **Form ID** (16, text, required): Enter a unique identifier for your application.
-* **Output File 2** (17, text, optional): Enter the name of another file to be outputted.
-* **Assigned Tool 2** (18, text, optional): Enter another preferred tool to be assigned.
-* **Created By** (19, text, optional): Enter who created this application (if applicable).
-* **Created At** (20, date, optional): Enter the date this application was created.
-* **Updated At** (21, date, optional): Enter the date this application was updated.
-* **Form IDs** (22, text, optional): Enter unique identifiers for this application.
-* **Output File 3** (23, text, optional): Enter the name of another file to be outputted.
-* **Description 2** (24, text, optional): Enter another brief description of your background and qualifications.
-* **Category 2** (25, text, optional): Enter another category for your application.
+## Before Publishing
+This is an application, not an admission guarantee — confirmation language should state that selections are made after review and, where relevant, manager endorsement. Verify that the function options and skill list match the program you are actually running, and remove any track you no longer offer. Applications contain employment information; limit access to the selection committee and retain per your HR data policy. Do not imply promotion, certification, or continuing-education credit unless your organization formally grants it.

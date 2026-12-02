@@ -12,89 +12,89 @@
 inputSchema:
   type: object
   properties:
-    title: mechanical_services_shift_report
+    title: Mechanical Services Shift Report
     pages:
     - id: 1
-      name: mechanical_services_shift_form_1
-      label: Mechanical Services Shift Report
-      hint: null
-      type: text
+      name: shift_date
+      label: Shift Date
+      hint: Select the calendar date for this shift
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: mechanical_services_shift_form_2
-      label: Shift Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: shift_type
+      label: Shift Type
+      hint: Choose the shift you worked — day, evening, or night
+      type: select_one
+      options:
+      - Day Shift
+      - Evening Shift
+      - Night Shift
+      - Rotating Shift
+      required: true
     - id: 3
-      name: mechanical_services_shift_form_3
-      label: Scheduled Shift
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: mechanical_services_shift_form_4
+      name: shift_location
       label: Shift Location
-      hint: null
+      hint: Enter the site, building, or workshop where work was performed
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: technician_name
+      label: Technician Name
+      hint: Enter the full name of the technician submitting this report
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: mechanical_services_shift_form_5
-      label: Team Member Details
-      hint: null
+      name: team_members
+      label: Team Members on Duty
+      hint: List other technicians or helpers on this shift, separated by commas
       type: text
       options: []
       required: false
     - id: 6
-      name: mechanical_services_shift_form_6
-      label: Service Level
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: services_performed
+      label: Services Performed
+      hint: Select all service types completed during this shift
+      type: select_multiple
+      options:
+      - Preventive Maintenance
+      - Corrective Repair
+      - Inspection and Diagnostics
+      - Installation or Setup
+      - Emergency Callout
+      - Cleaning and Lubrication
+      required: true
     - id: 7
-      name: mechanical_services_shift_form_7
-      label: Mechanical Services Shift Form 7
-      hint: null
+      name: equipment_serviced
+      label: Equipment Serviced
+      hint: List machines, systems, or assets serviced with ID numbers if available
       type: text
       options: []
       required: false
     - id: 8
-      name: mechanical_services_shift_form_8
-      label: Shift Report
-      hint: null
+      name: issues_encountered
+      label: Issues Encountered
+      hint: Describe faults found, parts replaced, or problems that need follow-up
       type: text
       options: []
       required: false
     - id: 9
-      name: mechanical_services_shift_form_9
-      label: Mechanical Services Shift Form 9
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: safety_incidents
+      label: Safety Incidents
+      hint: Select whether any safety incidents or near misses occurred
+      type: select_one
+      options:
+      - None
+      - Near Miss
+      - Minor Incident
+      - Major Incident
+      required: true
     - id: 10
-      name: mechanical_services_shift_form_10
-      label: Scheduled Service Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: mechanical_services_shift_form_11
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: mechanical_services_shift_form_12
-      label: Mechanical Services Shift Form 12
-      hint: null
+      name: handover_notes
+      label: Handover Notes
+      hint: Add notes for the next shift including pending tasks and precautions
       type: text
       options: []
       required: false

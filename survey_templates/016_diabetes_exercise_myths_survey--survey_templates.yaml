@@ -4,237 +4,149 @@ inputSchema:
     title: Diabetes Exercise Myths Survey
     pages:
     - id: 1
-      name: intro
-      label: introduction
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: myths
-      label: common-myths
-      hint: null
-      type: select_multiple
+      name: age_group
+      label: Age Group
+      hint: Your age range, so we can understand who this survey reaches.
+      type: select_one
       options:
-      - Myth 1
-      - Myth 2
-      - Myth 3
+      - under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55-64
+      - 65 or over
+      - prefer not to say
+      required: true
+    - id: 2
+      name: diabetes_connection
+      label: Your Connection to Diabetes
+      hint: How diabetes is part of your life, for context on your answers.
+      type: select_one
+      options:
+      - I live with diabetes
+      - A close family member lives with diabetes
+      - I care for someone with diabetes
+      - No direct connection
+      - prefer not to say
       required: true
     - id: 3
-      name: physical_activity
-      label: physical-activity
-      hint: null
+      name: exercise_frequency
+      label: How Often Do You Exercise?
+      hint: Your typical weekly exercise frequency.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - rarely or never
+      - 1-2 times a week
+      - 3-4 times a week
+      - 5 or more times a week
       required: true
     - id: 4
-      name: education
-      label: educational-experience
-      hint: null
-      type: select_multiple
+      name: exercise_duration
+      label: Typical Exercise Session Length
+      hint: How long a typical exercise session lasts for you.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - under 30 minutes
+      - 30-60 minutes
+      - more than 60 minutes
+      - I do not exercise
       required: true
     - id: 5
-      name: beliefs
-      label: beliefs-about-diabetes
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: exercise_frequency
-      label: exercise-frequencies
-      hint: null
-      type: select_one
+      name: exercise_types
+      label: Types of Exercise You Do
+      hint: Select all the kinds of exercise you take part in.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - walking
+      - jogging or running
+      - strength training
+      - swimming
+      - cycling
+      - team or group sports
+      - yoga or stretching
+      - I do not exercise
+      required: true
+    - id: 6
+      name: exercise_setting
+      label: Where You Usually Exercise
+      hint: Select all the places you exercise.
+      type: select_multiple
+      options:
+      - at home
+      - at a gym or fitness facility
+      - outdoors
+      - at work
+      - community center
+      - I do not exercise
       required: true
     - id: 7
-      name: exercise_duration
-      label: exercise-duration
-      hint: null
-      type: select_multiple
+      name: exercise_blood_sugar
+      label: "Statement: Exercise helps manage blood sugar levels."
+      hint: Do you believe this statement is true or false? (This is an awareness question, not medical advice.)
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - true
+      - false
+      - not sure
       required: true
     - id: 8
-      name: physical_activity_levels
-      label: physical-activity-levels
-      hint: null
+      name: exercise_diabetes_misconceptions
+      label: "Statement: People with diabetes should not exercise."
+      hint: Do you believe this statement is true or false? (This is an awareness question, not medical advice.)
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - true
+      - false
+      - not sure
       required: true
     - id: 9
-      name: exercise_type
-      label: exercise-type
-      hint: null
+      name: insulin_exercise_interaction
+      label: "Statement: Exercise can affect how much insulin or medication a person needs."
+      hint: Do you believe this statement is true or false? (This is an awareness question, not medical advice.)
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - true
+      - false
+      - not sure
       required: true
     - id: 10
-      name: exercise_facility
-      label: exercise-facility
-      hint: null
-      type: select_multiple
+      name: low_blood_sugar_awareness
+      label: "Statement: People with diabetes who exercise may need to watch for low blood sugar."
+      hint: Do you believe this statement is true or false? (This is an awareness question, not medical advice.)
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - true
+      - false
+      - not sure
       required: true
     - id: 11
-      name: exercise_duration_outside
-      label: exercise-duration-outside
-      hint: null
-      type: select_one
+      name: education_source
+      label: Where Have You Learned About Diabetes and Exercise?
+      hint: Select all the places you have learned about diabetes and exercise.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - healthcare professional
+      - family or friends
+      - online or social media
+      - books or articles
+      - school or work programs
+      - I have not learned about it
       required: true
     - id: 12
-      name: exercise_frequency_outside
-      label: exercise-frequency-outside
-      hint: null
-      type: select_multiple
+      name: further_education_interest
+      label: Would You Like More Information About Diabetes and Exercise?
+      hint: Let us know if you would welcome more educational material on this topic.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes'
+      - 'No'
+      - not sure
       required: true
     - id: 13
-      name: exercise_facility_outside
-      label: exercise-facility-outside
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 14
-      name: physical_activity_duration
-      label: physical-activity-duration
-      hint: null
-      type: number
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like to share about diabetes and exercise.
+      type: textarea
       options: []
       required: false
-    - id: 15
-      name: exercise_frequency_in_facility
-      label: exercise-frequencies-in-facility
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 16
-      name: exercise_duration_in_facility
-      label: exercise-duration-in-facility
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 17
-      name: educational_experience_outside
-      label: educational-experience-outside
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 18
-      name: exercise_type_outside
-      label: exercise-type-outside
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 19
-      name: physical_activity_duration_outside
-      label: physical-activity-duration-outside
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: beliefs_about_diabetes_outside
-      label: beliefs-about-diabetes-outside
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 21
-      name: exercise_facility_outside_type
-      label: exercise-facility-outside-type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 22
-      name: exercise_duration_outside_type
-      label: exercise-duration-outside-type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 23
-      name: exercise_facility_outside_duration
-      label: exercise-facility-outside-duration
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 24
-      name: physical_activity_duration_outside
-      label: physical-activity-duration-outside
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: educational_experience_outside
-      label: educational-experience-outside
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true

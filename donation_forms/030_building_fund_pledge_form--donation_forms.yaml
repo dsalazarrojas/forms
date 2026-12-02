@@ -6,56 +6,56 @@ inputSchema:
     - id: 1
       name: pledge_header
       label: -- Building Fund Pledge --
-      hint: Help support our building project with your generous pledge
+      hint: Help support our building project with your generous pledge.
       type: note
       options: []
       required: false
     - id: 2
       name: donor_name
       label: Full name
-      hint: null
+      hint: Your full name as it appears on official documents.
       type: text
       options: []
       required: true
     - id: 3
       name: donor_email
       label: Email address
-      hint: null
+      hint: Where we can send a pledge confirmation.
       type: email
       options: []
       required: true
     - id: 4
       name: donor_phone
       label: Phone number
-      hint: null
+      hint: A number where we can reach you about your pledge.
       type: text
       options: []
       required: true
     - id: 5
       name: address
       label: Street address
-      hint: null
+      hint: Your mailing address for pledge receipts.
       type: text
       options: []
       required: true
     - id: 6
       name: city_state_zip
       label: City, state, and ZIP code
-      hint: null
+      hint: City, state, and ZIP for your mailing address.
       type: text
       options: []
       required: true
     - id: 7
       name: donor_type
       label: -- Donor Type --
-      hint: null
+      hint: How you would like to be identified as a donor.
       type: note
       options: []
       required: false
     - id: 8
       name: donor_category
       label: Donor category
-      hint: null
+      hint: Select the category that best describes you.
       type: select_one
       options:
       - Individual donor
@@ -69,14 +69,14 @@ inputSchema:
     - id: 9
       name: organization_name
       label: Organization name (if applicable)
-      hint: null
+      hint: The name of your organization, if you are pledging on its behalf.
       type: text
       options: []
       required: false
     - id: 10
       name: membership_status
       label: Membership or affiliation status
-      hint: null
+      hint: Your relationship to our organization, if any.
       type: select_one
       options:
       - Active member
@@ -89,21 +89,21 @@ inputSchema:
     - id: 11
       name: pledge_amount
       label: -- Pledge Amount --
-      hint: null
+      hint: How much you intend to give and how you will give it.
       type: note
       options: []
       required: false
     - id: 12
       name: total_pledge
       label: Total pledge amount
-      hint: Full amount you intend to pledge
+      hint: Full amount you intend to pledge.
       type: number
       options: []
       required: true
     - id: 13
       name: pledge_option
       label: How would you like to pledge?
-      hint: null
+      hint: Whether you will give all at once or over time.
       type: select_one
       options:
       - Single lump sum
@@ -115,28 +115,28 @@ inputSchema:
     - id: 14
       name: payment_schedule
       label: -- Payment Schedule --
-      hint: null
+      hint: Details about when your payments will be made.
       type: note
       options: []
       required: false
     - id: 15
       name: first_payment
       label: First payment amount
-      hint: null
+      hint: The amount of your first payment.
       type: number
       options: []
       required: true
     - id: 16
       name: first_payment_date
       label: First payment date
-      hint: null
+      hint: When you plan to make your first payment.
       type: date
       options: []
       required: true
     - id: 17
       name: payment_frequency
       label: Payment frequency
-      hint: null
+      hint: How often you will make payments.
       type: select_one
       options:
       - One-time payment
@@ -149,21 +149,21 @@ inputSchema:
     - id: 18
       name: payment_duration
       label: Duration of pledge
-      hint: How long you will make payments
+      hint: How long you will make payments.
       type: text
       options: []
       required: false
     - id: 19
       name: payment_method
       label: -- Payment Method --
-      hint: null
+      hint: How you plan to pay your pledge.
       type: note
       options: []
       required: false
     - id: 20
       name: preferred_payment
       label: Preferred payment method
-      hint: null
+      hint: Select how you plan to make your payments.
       type: select_one
       options:
       - Check
@@ -176,14 +176,14 @@ inputSchema:
     - id: 21
       name: recognition_level
       label: -- Recognition and Giving Levels --
-      hint: null
+      hint: How you would like to be acknowledged for your gift.
       type: note
       options: []
       required: false
     - id: 22
       name: recognition_preference
       label: Recognition preference
-      hint: How you would like to be recognized
+      hint: How you would like to be recognized.
       type: select_one
       options:
       - Public recognition preferred
@@ -194,28 +194,28 @@ inputSchema:
     - id: 23
       name: donor_naming
       label: Name as it should appear
-      hint: Leave blank if same as above
+      hint: Leave blank if same as above.
       type: text
       options: []
       required: false
     - id: 24
       name: giving_level
       label: Giving level
-      hint: Pledge category/recognition tier
+      hint: Pledge category or recognition tier, if one applies.
       type: text
       options: []
       required: false
     - id: 25
       name: dedication
       label: -- Dedication and Impact --
-      hint: null
+      hint: Dedicate your pledge or choose what to support.
       type: note
       options: []
       required: false
     - id: 26
       name: dedication_option
       label: Would you like to dedicate this pledge?
-      hint: In memory or honor of someone
+      hint: In memory or honor of someone.
       type: select_one
       options:
       - Yes, in honor of
@@ -225,14 +225,14 @@ inputSchema:
     - id: 27
       name: dedication_name
       label: Name for dedication
-      hint: Person to honor or remember
+      hint: The person to honor or remember.
       type: text
       options: []
       required: false
     - id: 28
       name: project_interest
       label: Specific areas of building project to support
-      hint: null
+      hint: Select all that apply.
       type: select_multiple
       options:
       - General building fund
@@ -247,39 +247,39 @@ inputSchema:
     - id: 29
       name: donor_info
       label: -- Additional Information --
-      hint: null
+      hint: Anything else that helps us process your pledge.
       type: note
       options: []
       required: false
     - id: 30
       name: company_match
       label: Does your employer match donations?
-      hint: null
+      hint: Whether your employer offers donation matching.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       - Not applicable
       required: false
     - id: 31
       name: tax_id
       label: Tax ID or EIN (if applicable)
-      hint: For organizational donors
+      hint: For organizational donors.
       type: text
       options: []
       required: false
     - id: 32
       name: newsletter
       label: -- Communications --
-      hint: null
+      hint: How you would like to receive project updates.
       type: note
       options: []
       required: false
     - id: 33
       name: newsletter_opt_in
       label: Receive project updates
-      hint: null
+      hint: Choose how you would like to be updated on the project.
       type: select_one
       options:
       - Yes, via email
@@ -290,16 +290,16 @@ inputSchema:
     - id: 34
       name: pledge_agreement
       label: I agree to the pledge terms and conditions
-      hint: null
+      hint: Confirm you accept the pledge terms.
       type: select_one
       options:
       - Yes, I agree
-      - 'False'
+      - No, I do not agree
       required: true
     - id: 35
       name: additional_pledge_info
       label: Additional comments or questions
-      hint: null
+      hint: Anything else you would like us to know.
       type: text
       options: []
       required: false

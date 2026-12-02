@@ -1,125 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: thanksgiving_message_contact_form
+    title: Thanksgiving Message Contact Form
     pages:
     - id: 1
-      name: name
-      label: Name
-      hint: null
+      name: your_name
+      label: Your Name
+      hint: Enter the name of the person sending the message.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Use the email where we should send confirmation or a reply.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: message
-      label: Message
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Include your country code, for example +1 555 123 4567, if you want to be reachable by phone.
       type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: recipient_name
+      label: Recipient Name
+      hint: Enter the name of the person the Thanksgiving message is for, if you are sending one to someone.
       type: text
       options: []
       required: false
     - id: 5
-      name: assigned_tool
-      label: Tool
-      hint: null
-      type: select_one
-      options:
-      - Chatjimmy
-      - Another Tool
+      name: message
+      label: Thanksgiving Message
+      hint: Write the Thanksgiving message you would like to send or the reason you are contacting us.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
+      name: message_category
+      label: Message Category
+      hint: Select the type of message you are sending.
+      type: select_one
       options:
-      - Event Planner Forms
-      - Another Category
-      required: true
+      - Gratitude Note
+      - Event Invitation
+      - Holiday Greeting
+      - Other
+      required: false
     - id: 7
-      name: date
-      label: Date
-      hint: null
+      name: delivery_date
+      label: Delivery Date
+      hint: Enter the date you would like the message delivered, if timing matters.
       type: date
       options: []
       required: false
     - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
+      name: contact_preference
+      label: Preferred Contact Method
+      hint: Select how you would like us to respond, if at all.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - No Follow-up Needed
       required: false
     - id: 9
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: submit
-      label: Submit
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else we should know, such as event details or how you found us.
       type: text
       options: []
-      required: false
-    - id: 11
-      name: form_ids
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: category_id
-      label: Category ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: assigned_tool_id
-      label: Tool ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: assigned_tool
-      label: Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

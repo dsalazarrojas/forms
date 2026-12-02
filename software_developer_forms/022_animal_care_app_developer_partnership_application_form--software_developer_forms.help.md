@@ -1,7 +1,7 @@
 # Animal Care App Developer Partnership Application Form - Help Guide
 ## Purpose
 
-The purpose of this form is to collect information from software developers interested in partnering with us for the development of animal care technology solutions. 
+This form is for software development companies and independent developers who want to partner with us on animal care and veterinary technology. It collects your company background, development expertise, proposed partnership idea, timeline, and budget so our partnerships team can evaluate fit before scheduling a call. Use it to start a structured conversation about an API integration, white-label solution, data sharing, or co-marketing arrangement.
 
 ## How To Complete This Form
 
@@ -80,5 +80,14 @@ The purpose of this form is to collect information from software developers inte
 	+ Type your full name as it appears on the partnership agreement.
 * **32. Signature Date (Page 32)**: Date you sign the form.
 	+ Type today's date.
+
+## Before Publishing
+
+Review this form with your partnerships team before going live:
+
+- **Partnership types**: make sure the options in "Type of Partnership Sought" reflect the arrangements your team can actually take on today, so applicants don't pitch deals you can't support.
+- **Sensitive data**: animal care and veterinary proposals can touch client and patient data. If applicants claim security certifications (such as HIPAA or SOC2), verify those during your due-diligence step — this form is a starting point for evaluation, not proof of compliance.
+- **NDA handling**: if you offer the NDA option, assign an owner and a turnaround time for sending and countersigning NDAs before you accept detailed proposals.
+- **Budget and timeline ranges**: keep the budget and development timeline questions only if your team is prepared to scope and resource projects at those levels.
 
 Please review the form carefully and complete it thoroughly.

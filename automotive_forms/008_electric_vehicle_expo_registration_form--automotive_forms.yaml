@@ -1,136 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: electric_vehicle_expo_registration_form
+    title: Electric Vehicle Expo Registration
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your legal last name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Confirmation and event updates will be sent here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Mobile number where you can receive day-of-event messages.
       type: text
       options: []
       required: false
     - id: 5
       name: vehicle_year
-      label: Year
-      hint: null
+      label: Vehicle Year (If Exhibiting a Vehicle)
+      hint: Choose the model year of the vehicle you plan to bring, or leave blank if attending as a visitor.
       type: select_one
       options:
-      - '2015'
-      - '2016'
-      - '2017'
-      - '2018'
-      - '2019'
-      - '2020'
+      - '2024'
+      - '2023'
+      - '2022'
+      - '2021'
+      - '2020 or Earlier'
+      - Not Bringing a Vehicle
       required: false
     - id: 6
       name: vehicle_make
-      label: Make
-      hint: null
+      label: Vehicle Make(s) of Interest
+      hint: Select all makes you own, represent, or want to learn more about.
       type: select_multiple
       options:
+      - Tesla
       - Toyota
       - Nissan
-      - Tesla
       - Honda
       - Ford
       - Volkswagen
+      - Other (Specify in Notes)
       required: false
     - id: 7
       name: vehicle_model
-      label: Model
-      hint: null
+      label: Vehicle Model (If Exhibiting)
+      hint: Enter the model you will exhibit, e.g., Model 3, Leaf, or ID.4. Leave blank for general attendance.
       type: text
       options: []
       required: false
     - id: 8
       name: vehicle_type
-      label: Type
-      hint: null
+      label: Powertrain Interest
+      hint: Select all powertrain types you want to explore at the expo.
       type: select_multiple
       options:
-      - Electric
-      - Hybrid
-      - Petrol
-      - Diesel
+      - Battery Electric (BEV)
+      - Plug-In Hybrid (PHEV)
+      - Hybrid (HEV)
+      - Hydrogen / Fuel Cell
       required: false
     - id: 9
       name: event_name
-      label: Event Name
-      hint: null
+      label: Expo Session or Track Preference
+      hint: e.g., Ride and Drive, Charging Infrastructure Panel, or General Admission. Leave blank for default.
       type: text
       options: []
       required: false
     - id: 10
       name: date
-      label: Date
-      hint: null
+      label: Preferred Attendance Date
+      hint: Choose the expo day you plan to attend (YYYY-MM-DD). See the expo schedule for dates.
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
       name: time
-      label: Time
-      hint: null
+      label: Preferred Arrival Time
+      hint: Approximate time you plan to arrive, to help us manage capacity.
       type: time
       options: []
       required: false
     - id: 12
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Accessibility or Special Requests
+      hint: Share dietary, mobility, or language needs so we can accommodate you.
+      type: text
       options: []
       required: false
     - id: 13
       name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      label: Attendee Type
+      hint: Choose the role that best describes your participation.
       type: select_one
       options:
-      - chatjimmy
-      - chat bob
-      - chat sally
+      - General Visitor
+      - Vehicle Exhibitor
+      - Industry Professional
+      - Student
+      - Press or Media
       required: true
     - id: 14
       name: category
-      label: Category
-      hint: null
+      label: How Did You Hear About This Expo?
+      hint: Select or type the channel that led you here, e.g., social media, dealer, or coworker.
       type: text
       options: []
       required: false
     - id: 15
       name: form_id
-      label: Form ID
-      hint: null
+      label: Group or Company Name (Optional)
+      hint: If registering as part of a group, enter the organization name.
       type: text
       options: []
       required: false
     - id: 16
       name: output_file
-      label: Output File
-      hint: null
+      label: Anything Else We Should Know?
+      hint: Optional. Add comments about your vehicle, session interests, or questions.
       type: text
       options: []
       required: false

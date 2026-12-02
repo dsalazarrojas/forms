@@ -1,6 +1,6 @@
 # Animal Therapy Program Registration - Help Guide
 ## Purpose
-The Animal Therapy Program Registration form is designed to collect necessary information from individuals who wish to enroll in the program. This form is required to be completed by all participants to ensure a smooth registration process.
+The Animal Therapy Program Registration form is used by program coordinators and participating therapists to enroll individuals in animal-assisted therapy sessions. Participants provide their contact details, health information, prior experience with animals, and their therapy goals and schedule preferences. The form also collects the required consents and emergency contact details so the program can run sessions safely and with clear agreement on treatment and animal contact.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -21,7 +21,7 @@ To complete this form, follow these steps:
 * **Last Name (Required)**: Enter your last name as it is written on your official documents.
 * **Email Address (Required)**: Enter your active email address where you can be reached.
 * **Phone Number (Required)**: Enter your contact phone number.
-* **Date of Birth (Required)**: Enter your birth date in the MM/DD format (e.g., 01/01/2000).
+* **Date of Birth (Required)**: Enter your birth date (for example, 01/01/2000).
 * **Age (Optional)**: Enter your current age.
 * **Parent or Guardian Name (Optional)**: If you are under 18, enter the name of your parent or guardian.
 * **Parent or Guardian Phone (Optional)**: If you are under 18, enter the phone number of your parent or guardian.
@@ -56,4 +56,11 @@ To complete this form, follow these steps:
 * Please make sure to answer all required fields accurately and completely.
 * If you are unsure about any field, contact our support team for guidance.
 * Make sure to review all information carefully before submitting the form.
-* If you have any questions or concerns, reach out to us at [support email/phone number].
+* If you have any questions or concerns, reach out to your program coordinator.
+
+## Before Publishing
+* Make clear that participating in animal-assisted activities is not a substitute for medical or psychological treatment, and have a qualified therapist or healthcare professional review this registration before it goes live.
+* For participants under 18, confirm that parent or guardian consent is captured for animal contact, therapy treatment, and photography - and that program staff verify who provided it.
+* Review your animal safety and handling practices, and ask about animal allergies up front (the form already collects them) so sessions can be planned safely.
+* Keep health, medical, and contact information confidential and limit who can access it; check applicable data-protection rules before storing submissions.
+* Confirm that the photography consent is honored strictly for the purpose the participant agreed to (progress documentation) and not shared without further permission.

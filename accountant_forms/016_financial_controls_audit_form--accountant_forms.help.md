@@ -1,41 +1,36 @@
-# financial_controls_audit_form - Help Guide
+# Financial Controls Audit Form - Help Guide
+
 ## Purpose
-The financial_controls_audit_form is used to document and track the status of internal financial control processes within an organization.
+
+This form documents an internal review of an organization's financial controls. Accountants, controllers, and internal review staff use it to record which control or process was reviewed, how well it is working, and any risks or weaknesses found. The completed form provides a structured record of the review, the findings, and any follow-up actions planned.
 
 ## How To Complete This Form
-1. Select the "Review Status" field to indicate the current status of the review (Completed, In Progress, or Pending).
-2. Choose the "Risk Level" field to select the level of risk associated with the control (High, Medium, or Low).
-3. In the "Risk Category" field, select all that apply (Financial Control, Operational, or Compliance).
-4. In the "Financial Controls" field, select all that apply (Control of Financial Reporting, Control of Financial Planning and Budgeting, or Control of Accounting and Financial Information System).
-5. Enter the "Review Date" and "Follow-Up Date" fields to record the dates of the review and follow-up.
-6. In the "Reviewed By" field, enter the name of the person who performed the review.
-7. Enter the "Review Comments" and "Follow-Up Comments" fields to record any comments or notes made during the review and follow-up.
-8. In the "Follow-Up Planning" field, provide a detailed description of the follow-up plan.
-9. Enter the "Review Planning" field to provide a detailed description of the review plan.
-10. In the "Review Notes" field, enter any notes or comments made during the review.
-11. In the "Follow-Up Review Notes" field, enter any notes or comments made during the follow-up review.
-12. Enter the "Follow-Up Review" field to record the status of the follow-up review.
-13. In the "Follow-Up Review Details" field, provide a detailed description of the follow-up review.
+
+1. In the "Control Information" section, enter who performed the review and the date it was performed.
+2. In "Control or Process Reviewed," name the specific control or process you looked at (for example, "monthly bank reconciliation").
+3. In "Control Areas Covered," select every area this review touches, and in "Effectiveness of the Control" pick the option that best describes how the control is working.
+4. Rate the risk if the control were to fail and select the categories that apply.
+5. In "Findings," describe what you observed, including any gaps or weaknesses.
+6. In "Recommended Actions," describe the corrections you recommend (or write "none" if the control is working as designed).
+7. Set the "Review Status" to Completed, In Progress, or Pending.
+8. If a follow-up review is planned or was already done, enter the "Follow-Up Date," "Follow-Up Actions," and "Follow-Up Notes."
 
 ## Field-by-Field Explanation
-* **Review Status** (id: 7, required: true): Select the current status of the review (Completed, In Progress, or Pending).
-* **Risk Level** (id: 5, required: true): Select the level of risk associated with the control (High, Medium, or Low).
-* **Risk Category** (id: 6, required: false): Select all that apply (Financial Control, Operational, or Compliance).
-* **Financial Controls** (id: 8, required: false): Select all that apply (Control of Financial Reporting, Control of Financial Planning and Budgeting, or Control of Accounting and Financial Information System).
-* **Review Date** (id: 9, required: false): Enter the date of the review.
-* **Reviewed By** (id: 10, required: true): Enter the name of the person who performed the review.
-* **Review Comments** (id: 11, required: true): Enter any comments or notes made during the review.
-* **Follow-Up Date** (id: 12, required: false): Enter the date of the follow-up review.
-* **Follow-Up Comments** (id: 13, required: true): Enter any comments or notes made during the follow-up review.
-* **Financial Controls Notes** (id: 14, required: true): Enter any notes or comments made on the financial controls.
-* **Review Status Comments** (id: 15, required: true): Enter any comments or notes made on the review status.
-* **Follow-Up Status Comments** (id: 16, required: true): Enter any comments or notes made on the follow-up status.
-* **Follow-Up Planning** (id: 17, required: true): Enter a detailed description of the follow-up plan.
-* **Follow-Up Planning Details** (id: 18, required: true): Enter a detailed description of the follow-up planning.
-* **Follow-Up Notes** (id: 19, required: true): Enter any notes or comments made during the follow-up.
-* **Review Planning** (id: 20, required: true): Enter a detailed description of the review plan.
-* **Review Planning Details** (id: 21, required: true): Enter a detailed description of the review planning.
-* **Review Notes** (id: 22, required: true): Enter any notes or comments made during the review.
-* **Follow-Up Review Notes** (id: 23, required: true): Enter any notes or comments made during the follow-up review.
-* **Follow-Up Review** (id: 24, required: true): Record the status of the follow-up review.
-* **Follow-Up Review Details** (id: 25, required: true): Provide a detailed description of the follow-up review.
+
+* **Reviewed By** (required): Full name of the person who performed the review.
+* **Review Date** (required): Date the review was performed.
+* **Control or Process Reviewed** (required): The specific control or process examined, e.g. "monthly bank reconciliation."
+* **Control Areas Covered** (required): Select every area the review covers (Financial Reporting, Budgeting and Planning, Accounting Information System, Cash Management, Procurement and Payables, Payroll).
+* **Effectiveness of the Control** (required): Effective, Partially Effective, Ineffective, or Not Tested.
+* **Risk Level** (required): High, Medium, or Low rating of the risk if the control fails.
+* **Risk Category** (required): Financial, Operational, and/or Compliance.
+* **Findings** (required): What you observed during the review, including gaps or weaknesses.
+* **Recommended Actions** (required): Corrective actions you recommend, or "none."
+* **Review Status** (required): Completed, In Progress, or Pending.
+* **Follow-Up Date** (optional): Date a follow-up review is planned.
+* **Follow-Up Actions** (optional): Actions taken to address findings since the original review.
+* **Follow-Up Notes** (optional): Notes on the outcome of the follow-up review.
+
+## Before Publishing
+
+This form records an internal review only — it does not produce a formal audit opinion, a certification, or a legal assurance, and completing it does not mean the organization is compliant with any specific regulatory framework or internal-control standard. The effectiveness and risk ratings are the reviewer's professional judgment and should be supported by the documented evidence in the findings. Because the form can contain sensitive financial information, restrict access to authorized staff, do not publish the results without approval, and retain the records according to your organization's retention policy.

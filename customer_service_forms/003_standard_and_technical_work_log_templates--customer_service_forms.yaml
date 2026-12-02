@@ -12,26 +12,106 @@
 inputSchema:
   type: object
   properties:
-    title: standard_and_technical_work_log_templates
+    title: Standard and Technical Work Log
     pages:
     - id: 1
-      name: trouble_shooting_log
-      label: Trouble Shooting Log
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: log_type
+      label: Log Type
+      hint: Select the type of work log you are completing.
+      type: select_one
+      options:
+      - Standard Work Log
+      - Technical Work Log
+      required: true
     - id: 2
-      name: technical_log
-      label: Technical Log
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: The customer or client this work was performed for, if applicable.
       type: text
       options: []
       required: false
     - id: 3
-      name: customer_name
-      label: customer_name
-      hint: null
+      name: service_date
+      label: Service Date
+      hint: The date the work was performed.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: service_time
+      label: Service Time
+      hint: The time the work was performed.
+      type: time
+      options: []
+      required: false
+    - id: 5
+      name: work_category
+      label: Work Category
+      hint: Select the category that best describes the work performed.
+      type: select_one
+      options:
+      - Preventive Maintenance
+      - Repair
+      - Installation
+      - Technical Troubleshooting
+      - Inspection
+      - Other
+      required: true
+    - id: 6
+      name: issue_description
+      label: Issue or Task Description
+      hint: Describe the problem you addressed or the task you completed.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: troubleshooting_steps
+      label: Troubleshooting Steps
+      hint: List the steps you took to diagnose the issue, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: resolution
+      label: Resolution and Outcome
+      hint: Describe how the issue was resolved and the final result.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: equipment_or_system
+      label: Equipment or System
+      hint: The equipment, system, or facility the work relates to.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: time_spent
+      label: Time Spent
+      hint: Approximate time spent on this job, for example 2 hours.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: follow_up_needed
+      label: Follow-Up Needed
+      hint: Indicate whether follow-up work is still needed.
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: true
+    - id: 12
+      name: notes
+      label: Additional Notes
+      hint: Add any other details that should be kept in the record.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: submit
+      label: Submit
+      hint: Submits the work log for the record.
       type: text
       options: []
       required: false

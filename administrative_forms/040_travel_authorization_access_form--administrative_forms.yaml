@@ -1,55 +1,65 @@
 inputSchema:
   type: object
   properties:
-    title: travel_authorization_access_form
+    title: Employee Travel Authorization Request
     pages:
     - id: 1
       name: employee_details
-      label: Employee Details
-      hint: null
+      label: Employee Full Name and Department
+      hint: Enter your full legal name and department as listed in the staff directory
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: travel_dates
-      label: Travel Dates
-      hint: null
-      type: select_one
-      options:
-      - '2024-01-01'
-      - '2024-01-02'
-      - '2024-01-03'
-      required: false
+      name: travel_start_date
+      label: Travel Start Date
+      hint: Select the first day of your planned travel
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: travel_location
-      label: Travel Location
-      hint: null
-      type: select_multiple
-      options:
-      - New York
-      - Chicago
-      - Los Angeles
-      required: false
+      name: travel_end_date
+      label: Travel End Date
+      hint: Select the last day of your planned travel
+      type: date
+      options: []
+      required: true
     - id: 4
+      name: travel_destination
+      label: Travel Destination
+      hint: Enter city and state or country for your primary destination
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: travel_purpose
-      label: Travel Purpose
-      hint: null
+      label: Purpose of Travel
+      hint: Briefly describe the business reason for this trip
       type: select_one
       options:
-      - Business
-      - Personal
-      required: false
-    - id: 5
+      - Client Meeting
+      - Conference or Training
+      - Site Visit
+      - Other Business Purpose
+      required: true
+    - id: 6
       name: employee_email
-      label: Employee Email
-      hint: null
+      label: Employee Email Address
+      hint: Enter your work email for approval notifications
       type: email
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 7
       name: employee_phone
-      label: Employee Phone
-      hint: null
+      label: Employee Phone Number
+      hint: Enter your work or mobile number for travel coordination
       type: text
+      options: []
+      required: false
+    - id: 8
+      name: estimated_cost
+      label: Estimated Total Cost
+      hint: Enter estimated cost including airfare, lodging, and per diem
+      type: number
       options: []
       required: false

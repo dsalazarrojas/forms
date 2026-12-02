@@ -1,82 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: outdoor_seating_safety_test_application_form
+    title: Outdoor Seating Safety Test Application
     pages:
     - id: 1
       name: restaurant_name
       label: Restaurant Name
-      hint: null
+      hint: Enter the legal or operating name of the restaurant applying for the test.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: address
-      label: address
-      hint: null
+      name: restaurant_address
+      label: Restaurant Address
+      hint: Enter the street address where the outdoor seating is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: Enter the name of the person responsible for this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Enter the email where inspection updates should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Enter a phone number for scheduling questions.
       type: text
       options: []
       required: false
     - id: 6
       name: facility_manager_name
       label: Facility Manager Name
-      hint: null
+      hint: Enter the on-site manager responsible for the outdoor seating area, if different from the contact above.
       type: text
       options: []
       required: false
     - id: 7
       name: facility_manager_phone
       label: Facility Manager Phone
-      hint: null
+      hint: Enter the facility manager's phone number.
       type: text
       options: []
       required: false
     - id: 8
       name: facility_manager_email
       label: Facility Manager Email
-      hint: null
+      hint: Enter the facility manager's email address.
       type: email
       options: []
       required: false
     - id: 9
       name: seating_count
-      label: Seating Count
-      hint: null
+      label: Number of Outdoor Seats
+      hint: Enter the total number of seats in the outdoor area.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: inspection_date
-      label: Inspection Date
-      hint: null
+      name: seating_type
+      label: Seating Type
+      hint: Select the type of outdoor seating being tested.
+      type: select_one
+      options:
+      - Sidewalk Seating
+      - Patio or Terrace
+      - Rooftop Seating
+      - Parklet or Curbside
+      - Other
+      required: false
+    - id: 11
+      name: requested_inspection_date
+      label: Requested Inspection Date
+      hint: Select your preferred date for the safety test. Scheduling is subject to availability.
       type: date
       options: []
       required: false
-    - id: 11
-      name: note
-      label: Note
-      hint: null
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any details about access, barriers, or prior inspections that help prepare for the test.
       type: note
       options: []
       required: false

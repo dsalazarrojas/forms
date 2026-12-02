@@ -1,53 +1,54 @@
 # Educational Institution Financial Audit Form - Help Guide
+
 ## Purpose
-The "Educational Institution Financial Audit Form" is a tool used to document and report on the financial status of educational institutions. This form helps auditors and institutions to accurately and thoroughly record their financial transactions, identify areas of improvement, and maintain transparency in their financial dealings.
+The Educational Institution Financial Audit Form records the findings of a financial audit conducted at a school, college, or university. Auditors complete it to capture the institution's identifying details, the fiscal period covered, the results of the audit, and the supporting documentation reviewed. It also captures both the auditor's and the institution's signatures so the completed record reflects who conducted the audit and who acknowledged the findings.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Enter the name of the institution being audited in the **institution_name** field.
-2. Enter the name of the auditor performing the audit in the **auditor_name** field.
-3. Enter the date of the audit in the **audit_date** field in the format `YYYY-MM-DD`.
-4. Enter the address of the institution in the **institution_address** field.
-5. Select the type of institution being audited from the **institution_type** select list.
-6. Enter the location of the institution's campus in the **campus_location** field.
-7. Enter the phone number of the institution in the **institution_phone** field.
-8. Enter the email address of the institution in the **institution_email** field.
-9. Enter the website of the institution in the **institution_website** field.
-10. Enter the phone number of the auditor in the **auditor_phone** field.
-11. Enter the email address of the auditor in the **auditor_email** field.
-12. Enter any notes or comments from the auditor in the **auditor_notes** field.
-13. Enter any notes or comments from the institution in the **institution_notes** field.
-14. Enter the goals of the audit in the **auditor_goals** field.
-15. Enter any comments or observations from the auditor in the **auditor_comments** field.
-16. Enter any comments or observations from the institution in the **institution_comments** field.
-17. Enter the signature of the auditor in the **auditor_signature** field.
-18. Enter the signature of the institution in the **institution_signature** field.
+1. **Institution Name**: Enter the full legal name of the institution being audited.
+2. **Institution Type**: Select whether the institution is a high school, college, university, or other type.
+3. **Institution Address**: Enter the street address of the institution's main campus.
+4. **Campus Location**: Add the city or additional location details if they differ from the main address (optional).
+5. **Institution Phone**: Enter the main phone number for the institution's finance office (optional).
+6. **Institution Email**: Enter the email address used for financial correspondence (optional).
+7. **Institution Website**: Enter the institution's website address, if available (optional).
+8. **Audit Date**: Enter the date the audit fieldwork was completed.
+9. **Audit Period**: Enter the fiscal period covered by this audit, for example FY 2025.
+10. **Auditor Name**: Enter the full name of the auditor or audit team lead.
+11. **Auditor Title**: Enter the auditor's title or position.
+12. **Auditor Email**: Enter the auditor's email address for follow-up (optional).
+13. **Auditor Phone**: Enter the auditor's phone number if follow-up by phone is expected (optional).
+14. **Audit Results**: Summarize the findings, including any discrepancies, concerns, or material findings identified.
+15. **Supporting Documentation**: List the documents reviewed, such as bank statements, ledgers, receipts, and budget reports (optional).
+16. **Reporting Frequency**: Select how often the institution submits financial reports (optional).
+17. **Auditor Comments**: Add any additional observations from the auditor (optional).
+18. **Institution Comments**: Add any response or clarification provided by the institution (optional).
+19. **Auditor Signature**: The auditor signs to confirm the results are accurate to the best of their knowledge.
+20. **Institution Signature**: A representative of the institution signs to acknowledge receipt of the results (optional).
 
 ## Field-by-Field Explanation
+- **Institution Name**: The legal name of the audited entity. This identifies the record and must match the institution's official records.
+- **Institution Type**: The type of educational institution, which can affect which accounting practices apply.
+- **Institution Address**: The street address of the main campus, used for correspondence and recordkeeping.
+- **Campus Location**: City or additional location details, used when an institution has multiple sites.
+- **Institution Phone / Email / Website**: Contact details for the institution's finance office, used for follow-up and verification.
+- **Audit Date**: The date fieldwork was completed. Use the date the testing was finished, not the date the report was later issued.
+- **Audit Period**: The fiscal period under review, for example FY 2025. Be specific so the findings are tied to the correct year.
+- **Auditor Name / Title / Email / Phone**: Contact and role information for the person conducting the audit.
+- **Audit Results**: The core of the form. Describe what was tested, what was found, and any discrepancies or concerns. Be specific and factual.
+- **Supporting Documentation**: A list of the records reviewed, so another party can see the evidence behind the findings.
+- **Reporting Frequency**: How often the institution reports to the auditor or oversight body, if that cadence is part of the arrangement.
+- **Auditor Comments**: Observations that do not fit in the results summary, such as notes for next year's audit.
+- **Institution Comments**: The institution's response or clarification, which is important if the institution disputes a finding.
+- **Auditor Signature**: Confirms the auditor stands behind the recorded results.
+- **Institution Signature**: Confirms the institution received the results; this is not a waiver of any rights regarding the findings.
 
-* **institution_name**: Enter the name of the institution being audited.
-* **auditor_name**: Enter the name of the auditor performing the audit.
-* **audit_date**: Enter the date of the audit in the format `YYYY-MM-DD`.
-* **institution_address**: Enter the address of the institution.
-* **auditor_title**: Enter the title or position of the auditor.
-* **audit_results**: Enter any notes or comments from the audit, such as results or observations.
-* **supporting_documentation**: Enter any supporting documentation or evidence related to the audit.
-* **reporting_frequency**: Enter the frequency of reporting, such as monthly, quarterly, etc.
-* **institution_type**: Select the type of institution being audited, such as High School, College, or University.
-* **campus_location**: Enter the location of the institution's campus.
-* **institution_phone**: Enter the phone number of the institution.
-* **institution_email**: Enter the email address of the institution.
-* **institution_website**: Enter the website of the institution.
-* **auditor_phone**: Enter the phone number of the auditor.
-* **auditor_email**: Enter the email address of the auditor.
-* **auditor_notes**: Enter any notes or comments from the auditor.
-* **institution_notes**: Enter any notes or comments from the institution.
-* **auditor_goals**: Enter the goals of the audit, such as identifying areas of improvement.
-* **auditor_comments**: Enter any comments or observations from the auditor.
-* **institution_comments**: Enter any comments or observations from the institution.
-* **auditor_signature**: Enter the signature of the auditor.
-* **institution_signature**: Enter the signature of the institution.
-* **auditor_title**: Enter the title or position of the auditor.
-* **institution_address**: This field is a duplicate of **institution_address** and should not be filled in.
-* **institution_frequency**: Enter the frequency of reporting, such as monthly, quarterly, etc. This field is not necessary as it is not a required field and is likely a duplicate of **reporting_frequency**.
+## Tips
+- Complete the form promptly after fieldwork while the supporting documentation is still on hand.
+- Record financial figures and findings exactly as they appear in the institution's records, and note where figures were estimated.
+- List specific supporting documents rather than a general description, so the audit trail is clear.
+- If a field is not applicable, write "Not applicable" rather than leaving it blank, so it is clear the item was considered.
+
+## Before Publishing
+Before publishing this form, confirm it is not presented as a substitute for a formal audit report issued under any applicable accounting standard, such as generally accepted accounting principles (GAAP) or government auditing standards. This form is a documentation and recordkeeping tool for an internal or contracted audit process; by itself it does not constitute an audited financial statement or a regulatory filing. Verify with the institution's finance office that collecting financial findings and signatures through a web form is acceptable, and store completed responses securely, since they will contain sensitive financial information. Remove any wording that suggests this form certifies compliance unless your audit process actually produces such a certification.

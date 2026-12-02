@@ -4,284 +4,158 @@ inputSchema:
     title: Internal Audit Conference Registration
     pages:
     - id: 1
-      name: attendee_details
-      label: Attendee Details
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your first name as it should appear on your badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: session_preferences
-      label: Session Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - Session 1
-      - Session 2
-      - Session 3
-      required: false
+      name: last_name
+      label: Last Name
+      hint: Your last name as it should appear on your badge.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: requirements
-      label: Requirements
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your current role, for example Senior Internal Auditor.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: organization
+      label: Organization
+      hint: The company or organization you work for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: department
+      label: Department
+      hint: Optional; for example Internal Audit, Finance, or Compliance.
+      type: text
       options: []
       required: false
     - id: 6
+      name: email
+      label: Work Email
+      hint: We will send your confirmation, agenda, and event updates to this address.
+      type: email
+      options: []
+      required: true
+    - id: 7
       name: phone
       label: Phone
-      hint: null
+      hint: Optional number in case the organizers need to reach you during the event.
       type: text
       options: []
       required: false
-    - id: 7
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: attendee_session_preferences
-      label: Attendee Session Preferences
-      hint: null
+      name: registration_type
+      label: Registration Type
+      hint: Choose how you will attend.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - In person
+      - Virtual
+      - Hybrid
+      required: true
+    - id: 9
+      name: session_preferences
+      label: Session Preferences
+      hint: Select all sessions you are interested in attending.
+      type: select_multiple
+      options:
+      - Session A - Fraud Risk Assessment
+      - Session B - SOX Compliance Updates
+      - Session C - Data Analytics for Auditors
+      - Session D - Audit Committee Reporting
+      - Session E - Cybersecurity Audit Essentials
+      required: false
+    - id: 10
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: List any food allergies or dietary needs for event catering, or write "None".
+      type: text
+      options: []
       required: false
     - id: 11
-      name: session_1
-      label: Session 1
-      hint: null
+      name: accessibility_requirements
+      label: Accessibility or Special Requirements
+      hint: Tell us about any accessibility needs or accommodations so we can prepare, or write "None".
       type: text
       options: []
       required: false
     - id: 12
-      name: session_2
-      label: Session 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: session_3
-      label: Session 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: required_session
-      label: Required Session
-      hint: null
+      name: accommodation_needed
+      label: Accommodation Needed
+      hint: Whether you need help arranging overnight accommodation for an in-person event.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Not applicable
+      required: false
+    - id: 13
+      name: billing_email
+      label: Billing Email
+      hint: Only if your organization's billing contact is different from your work email.
+      type: email
+      options: []
+      required: false
+    - id: 14
+      name: cpe_interest
+      label: Continuing Education Credit Interest
+      hint: Whether you would like continuing professional education (CPE) credit documentation for your sessions.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
       required: false
     - id: 15
-      name: session_1_2
-      label: Session 1 2
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Name of a person the organizers can contact on your behalf during an in-person event.
       type: text
       options: []
       required: false
     - id: 16
-      name: session_2_2
-      label: Session 2 2
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for the emergency contact named above.
       type: text
       options: []
       required: false
     - id: 17
-      name: session_3_2
-      label: Session 3 2
-      hint: null
+      name: special_notes
+      label: Special Notes or Requests
+      hint: Anything else the organizers should know about your registration.
       type: text
       options: []
       required: false
     - id: 18
-      name: required_session_preference
-      label: Required Session Preference
-      hint: null
-      type: select_multiple
+      name: data_consent
+      label: Consent to Share Registration Details
+      hint: Whether the organizers may share your name, title, and organization with event sponsors and other attendees. You can decline and still attend.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Yes, I consent to sharing my details
+      - No, do not share my details
+      required: true
     - id: 19
-      name: session_1_3
-      label: Session 1 3
-      hint: null
+      name: attendee_signature
+      label: Attendee Name (Typed)
+      hint: Type your full name to confirm that the information above is accurate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 20
-      name: session_2_3
-      label: Session 2 3
-      hint: null
-      type: text
+      name: registration_date
+      label: Registration Date
+      hint: Today's date.
+      type: date
       options: []
-      required: false
-    - id: 21
-      name: session_3_3
-      label: Session 3 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: attendee_requirements
-      label: Attendee Requirements
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: additional_requirements
-      label: Additional Requirements
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: special_requirements
-      label: Special Requirements
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: attendee_notes
-      label: Attendee Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 28
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: contact_organization
-      label: Contact Organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: contact_title
-      label: Contact Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: contact_department
-      label: Contact Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: contact_city
-      label: Contact City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: contact_country
-      label: Contact Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: contact_zip
-      label: Contact Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 36
-      name: contact_state
-      label: Contact State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 37
-      name: contact_notes
-      label: Contact Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 38
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 39
-      name: cancel
-      label: Cancel
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

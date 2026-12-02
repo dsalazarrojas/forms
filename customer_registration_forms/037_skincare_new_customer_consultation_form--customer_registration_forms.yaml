@@ -1,90 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: skincare_new_customer_consultation_form
+    title: Skincare New Customer Consultation
     pages:
     - id: 1
       name: new_customer
-      label: New Customer
-      hint: null
+      label: Full Name
+      hint: Enter your name as it should appear on your client profile.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: health_info
-      label: Health Information
-      hint: null
-      type: text
+      label: Email Address
+      hint: Enter the email address where your appointment confirmation will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: skin_details
-      label: Skin Details
-      hint: null
+      label: Current Skin Concerns
+      hint: Describe what bothers you most about your skin right now, in your own words.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: skincare_goals
-      label: Skincare Goals
-      hint: null
+      label: Primary Skincare Goal
+      hint: Select the result that matters most to you. Choose Other and add details below if none fit.
       type: select_one
       options:
-      - goals
+      - Clear up breakouts
+      - Reduce fine lines and wrinkles
+      - Even out skin tone or dark spots
+      - Hydrate dry skin
+      - General skin health maintenance
       - Other
-      required: false
+      required: true
     - id: 5
       name: availability
-      label: Availability
-      hint: null
+      label: Preferred Consultation Date
+      hint: Pick the date you would like to come in. We confirm the exact time by email.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: consent_to_terms
-      label: Consent To Terms
-      hint: null
+      label: Consultation Consent
+      hint: Confirm you have read our consultation policy and agree to share this information with your specialist.
       type: select_one
       options:
-      - yes no
-      - Other
-      required: false
+      - 'Yes, I agree'
+      - 'No'
+      required: true
     - id: 7
       name: medical_history
-      label: Medical History
-      hint: null
+      label: Allergies and Medical Notes
+      hint: Optional but important. List ingredient allergies, medications such as retinoids or isotretinoin, and conditions like eczema or rosacea.
       type: text
       options: []
       required: false
     - id: 8
       name: treatment_goals
-      label: Treatment Goals
-      hint: null
+      label: Goal Details
+      hint: Optional. Add context about your goal, especially if you selected Other above.
       type: text
       options: []
       required: false
     - id: 9
       name: medical_condition
-      label: Medical Condition
-      hint: null
+      label: Physician-Diagnosed Skin Condition?
+      hint: Select Yes if a doctor is currently managing a skin condition for you, such as treated acne, psoriasis, or eczema.
       type: select_one
       options:
-      - no yes
-      - Other
+      - 'No'
+      - 'Yes'
       required: false
     - id: 10
       name: skin_condition
-      label: Skin Condition
-      hint: null
+      label: Skin Type
+      hint: Pick the description that fits you best. Choose Not sure and your specialist can help during the consultation.
       type: select_one
       options:
-      - normal acne sensitive aging etc
-      - Other
+      - Normal
+      - Dry
+      - Oily
+      - Combination
+      - Sensitive
+      - Not sure
       required: false
     - id: 11
       name: medical_condition_details
-      label: Medical Condition Details
-      hint: null
+      label: Condition Details
+      hint: If you answered Yes to the diagnosed-condition question, briefly describe it and what you currently use for it.
       type: text
       options: []
       required: false

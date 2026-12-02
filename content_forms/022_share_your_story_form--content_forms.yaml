@@ -1,61 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: share_your_story_form
+    title: Share Your Story Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: name
+      label: Your Name or Pseudonym
+      hint: How you would like to be credited. Use a pseudonym if you prefer not to share your real name.
       type: text
       options: []
       required: false
     - id: 2
-      name: testimonial
-      label: Testimonial
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We use this only to contact you about your submission.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: rating
-      label: Rating
-      hint: null
-      type: number
+      name: story_title
+      label: Story Title
+      hint: Give your story a short, descriptive title.
+      type: text
       options: []
       required: false
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: story_type
+      label: What Kind of Story Is This?
+      hint: Choose the category that best fits your story.
+      type: select_one
+      options:
+      - Customer Experience
+      - Milestone or Recovery
+      - Thank You
+      - Advice or Tips
+      - Other
       required: false
     - id: 5
-      name: contact
-      label: Contact
-      hint: null
+      name: story_content
+      label: Your Story
+      hint: Write your story here. Be as detailed as you like.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: share
-      label: Share
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: permission_to_share
+      label: May We Share Your Story Publicly?
+      hint: Tell us whether and how we may publish your story.
+      type: select_one
+      options:
+      - 'Yes, With My Name'
+      - 'Yes, Anonymously'
+      - 'No, Keep It Private'
+      required: true
     - id: 7
-      name: review
-      label: Review
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: originality_confirm
+      label: Originality Confirmation
+      hint: Confirm that this story is your own original work.
+      type: select_one
+      options:
+      - 'Yes, This Is My Original Story'
+      - 'No, This Is Not My Original Work'
+      required: true
     - id: 8
-      name: submit
-      label: Submit
-      hint: null
+      name: comments
+      label: Anything Else We Should Know?
+      hint: Optional. Add context for our team before we review your submission.
       type: text
       options: []
       required: false

@@ -1,89 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: email_notification_settings
+    title: Email Notification Preferences
     pages:
     - id: 1
-      name: notification_period
-      label: Notification Period
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 2
-      name: notification_type
-      label: Notification Type
-      hint: null
-      type: select_one
-      options:
-      - Email
-      - SMS
-      - Push
-      required: false
-    - id: 3
-      name: email_address
-      label: Email Address
-      hint: null
+      name: account_email
+      label: Account Email
+      hint: Email receiving these notifications, e.g. name@example.com
       type: email
       options: []
-      required: false
-    - id: 4
-      name: email_frequency
-      label: Email Frequency
-      hint: null
+      required: true
+    - id: 2
+      name: notification_type
+      label: What Do You Want to Be Notified About?
+      hint: Choose the category of updates you want to control
       type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 5
-      name: notification_time
-      label: Notification Time
-      hint: null
+      - Orders and Billing
+      - Product and Feature Updates
+      - Security and Account Alerts
+      - Marketing and Promotions
+      - All Notifications
+      required: true
+    - id: 3
+      name: email_frequency
+      label: Email Frequency
+      hint: How often should we send this category of email?
+      type: select_one
+      options:
+      - Immediately as Events Occur
+      - Daily Digest
+      - Weekly Digest
+      - Do Not Send This Category
+      required: true
+    - id: 4
+      name: digest_time
+      label: Preferred Delivery Time
+      hint: For daily or weekly digests — time in your local timezone
       type: time
       options: []
       required: false
-    - id: 6
+    - id: 5
       name: timezone
       label: Timezone
-      hint: null
+      hint: Ensures digests arrive at the time you expect
       type: select_one
       options:
-      - EST
-      - EST5EDT
-      - CDT
-      - PST
-      - CST
-      - MST
-      - AST
+      - Eastern (ET)
+      - Central (CT)
+      - Mountain (MT)
+      - Pacific (PT)
+      - Alaska (AKT)
+      - Hawaii-Aleutian (HAT)
+      - UTC
       required: false
-    - id: 7
+    - id: 6
       name: email_format
       label: Email Format
-      hint: null
+      hint: HTML is richer; plain text is best for low-bandwidth inboxes
       type: select_one
       options:
-      - Plain Text
       - HTML
-      - Rich Text
+      - Plain Text
       required: false
-    - id: 8
+    - id: 7
       name: notification_status
-      label: Status
-      hint: null
+      label: Status for This Preference
+      hint: Enabled means this rule is active; paused keeps the rule but stops delivery
       type: select_one
       options:
       - Enabled
-      - Disabled
-      required: false
-    - id: 9
-      name: test_email
-      label: Test Email
-      hint: null
+      - Paused
+      required: true
+    - id: 8
+      name: alternate_email
+      label: Send a Copy to Another Address
+      hint: Optional — forward matching notifications to a second email
       type: email
       options: []
       required: false

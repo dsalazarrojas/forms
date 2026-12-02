@@ -12,47 +12,45 @@
 inputSchema:
   type: object
   properties:
-    title: customer_check_in_form
+    title: Customer Check In Form
     pages:
     - id: 1
-      name: customer_check_in
-      label: Customer Check In
-      hint: null
+      name: customer_full_name
+      label: Full Name
+      hint: Your full name as you would like to be addressed during this visit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: reason_for_visit
       label: Reason for Visit
-      hint: null
-      type: text
-      options: []
-      required: false
+      hint: Choose the main reason you are checking in today.
+      type: select_one
+      options:
+      - Scheduled appointment
+      - Product or service purchase
+      - Support and assistance request
+      - General check-in
+      - Other
+      required: true
     - id: 3
       name: reservation_info
-      label: Reservation Information
-      hint: null
+      label: Reservation or Booking Reference
+      hint: Your reservation number or booking reference, if you have one.
       type: text
       options: []
       required: false
     - id: 4
-      name: instruction_providing
-      label: Provide further instructions
-      hint: null
-      type: text
+      name: appointment_time
+      label: Appointment or Arrival Time
+      hint: The time of your meeting or your arrival, for the check-in log.
+      type: time
       options: []
       required: false
     - id: 5
-      name: customer_check_in
-      label: Check In Customer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: customer_check_in
-      label: Check In Customer
-      hint: null
+      name: additional_instructions
+      label: Additional Instructions
+      hint: Anything staff should know to prepare for your visit.
       type: text
       options: []
       required: false

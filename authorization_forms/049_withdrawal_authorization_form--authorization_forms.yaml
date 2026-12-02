@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: withdrawal Authorization Form
+    title: Student Early Departure Authorization
     pages:
     - id: 1
       name: withdrawal_authorization_form
-      label: Parent or guardian
-      hint: null
+      label: Parent or Guardian Full Name
+      hint: Full name of the parent or guardian authorizing the departure
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: parent_relationship
-      label: Relationship to student
-      hint: null
+      label: Relationship to Student
+      hint: Choose your relationship to the student
       type: select_one
       options:
       - Mother
@@ -21,165 +21,165 @@ inputSchema:
       - Grandparent
       - Guardian
       - Other
-      required: false
+      required: true
     - id: 3
       name: name
-      label: Name
-      hint: null
+      label: Student Legal Name
+      hint: Student name as it appears in school records
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: signature
-      label: Signature of parent or guardian
-      hint: Parent or guardian signature
+      label: Parent or Guardian Signature
+      hint: Type your full name to sign as the parent or guardian
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: date
-      label: Date
-      hint: null
+      label: Authorization Date
+      hint: Date you are authorizing the early departure
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: time
-      label: Time
-      hint: null
+      label: Departure Time
+      hint: Time the student is expected to leave campus
       type: time
       options: []
-      required: false
+      required: true
     - id: 7
       name: reason
-      label: Reason for early departure
-      hint: null
+      label: Reason for Early Departure
+      hint: Brief reason such as appointment or family matter
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: student_signature
-      label: Student signature
-      hint: null
+      label: Student Acknowledgment
+      hint: Student types name to acknowledge the early departure if age-appropriate
       type: text
       options: []
       required: false
     - id: 9
       name: student_name
-      label: Student name
-      hint: null
+      label: Student Name Printed
+      hint: Printed name confirming the student referenced above
       type: text
       options: []
       required: false
     - id: 10
       name: student_date
-      label: Student date of birth
-      hint: null
+      label: Student Date of Birth
+      hint: Helps the office verify the correct student record
       type: date
       options: []
       required: false
     - id: 11
       name: teacher_signature
-      label: Teacher signature
-      hint: Teacher signature
+      label: Classroom Teacher Signature
+      hint: Teacher types name to confirm awareness of the departure
       type: text
       options: []
       required: false
     - id: 12
       name: teacher_name
-      label: Teacher name
-      hint: null
+      label: Classroom Teacher Printed Name
+      hint: Printed name of the classroom teacher
       type: text
       options: []
       required: false
     - id: 13
       name: school_id
-      label: School ID
-      hint: null
+      label: School ID Number
+      hint: District or school identification code if applicable
       type: text
       options: []
       required: false
     - id: 14
       name: school_name
-      label: School name
-      hint: null
+      label: School Name
+      hint: Full name of the school the student attends
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
       name: student_email
-      label: Student email
-      hint: null
+      label: Student Email
+      hint: School email where departure confirmation can be sent
       type: email
       options: []
       required: false
     - id: 16
       name: student_phone
-      label: Student phone
-      hint: null
+      label: Student Phone
+      hint: Contact number for the student if available
       type: text
       options: []
       required: false
     - id: 17
       name: parent_email
-      label: Parent contact email
-      hint: null
+      label: Parent Contact Email
+      hint: Email where the school can confirm pickup arrangement
       type: email
       options: []
       required: false
     - id: 18
       name: parent_phone
-      label: Parent contact phone
-      hint: null
+      label: Parent Contact Phone
+      hint: Daytime phone to reach the parent or guardian for verification
       type: text
       options: []
-      required: false
+      required: true
     - id: 19
       name: student_address
-      label: Student address
-      hint: null
+      label: Student Home Address
+      hint: Address on file for verification if needed
       type: text
       options: []
       required: false
     - id: 20
       name: student_teacher_name
-      label: Teacher name
-      hint: null
+      label: Office Staff Name
+      hint: Name of the staff member processing the departure
       type: text
       options: []
       required: false
     - id: 21
       name: student_teacher_title
-      label: Title
-      hint: null
+      label: Staff Title
+      hint: Title or role of the processing staff member
       type: text
       options: []
       required: false
     - id: 22
       name: student_teacher_email
-      label: Email
-      hint: null
+      label: Staff Email
+      hint: Email of the staff member handling this request
       type: email
       options: []
       required: false
     - id: 23
       name: teacher_signature_2
-      label: Teacher signature 2
-      hint: Teacher signature 2
+      label: Administrative Approval Signature
+      hint: Administrator types name to approve the early dismissal
       type: text
       options: []
       required: false
     - id: 24
       name: teacher_teacher
-      label: Teacher
-      hint: null
+      label: Approved By Name
+      hint: Printed name of the administrator who approved
       type: text
       options: []
       required: false
     - id: 25
       name: school_email
-      label: School email
-      hint: School email
+      label: School Office Email
+      hint: General office email for follow-up questions
       type: email
       options: []
       required: false

@@ -1,43 +1,36 @@
-# manager_feedback_coaching_registration_form - Help Guide
+# Manager Coaching Session Registration - Help Guide
+
 ## Purpose
-The purpose of this form is to register feedback and coaching sessions between managers and their employees. This form helps to schedule and track coaching sessions, ensuring that both parties are on the same page and that the coaching goals and topics are well-defined.
+This form is used by people managers to register a planned coaching arrangement with one direct report. HR and learning-and-development coordinators use the submissions to match each request with a coaching format, block recurring time on calendars, and track which engagements are active. Each submission collects the manager and employee names, the feedback topics and goals, how often sessions will run, and where they will take place.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
 1. Fill out the required fields, marked with a red asterisk (*).
-2. Select the options that best fit your needs.
-3. Enter any additional comments or notes in the Notes field.
-4. Review your completed form for accuracy before submitting.
-5. Click the Submit button to send the form.
+2. Describe the feedback topics and goals in plain language; specifics help the coordinator assign the right support.
+3. Choose the meeting frequency and format that you and your employee have already discussed.
+4. Add any scheduling constraints or context in Additional Notes.
+5. Review your completed form for accuracy before submitting.
+
+Submit one form per coaching relationship. If you are arranging coaching for more than one employee, submit a separate registration for each person.
 
 ## Field-by-Field Explanation
-### Page 1: Manager Information
-* **Manager Name**: Enter your name as the manager responsible for the coaching session.
-* **Job Title**: Enter your job title.
-* **Feedback Topics**: List the topics to be covered in the coaching sessions.
-* **Coaching Goals**: List the goals of the coaching sessions.
-* **Frequency of Coaching**: Select how often you would like to meet for coaching sessions (Weekly, Biweekly, or Monthly).
-* **Meeting Time**: Select your preferred meeting time.
-* **Duration of Coaching**: Enter the number of sessions you would like to have.
-* **Meeting Location**: Select where you would like to have the coaching sessions (On-site, Off-site, or Remote).
-* **Coaching Location**: Select where you would like to have the coaching sessions (Office, Home, or Park).
-* **Manager Name 2**: Enter the name of the second manager (if applicable).
-* **Employee Name 2**: Enter the name of the second employee (if applicable).
+* **Manager Name**: Your full name as the manager responsible for this coaching engagement.
+* **Manager Email**: Your work email, used for confirmations and follow-up questions about the arrangement.
+* **Employee Name**: The full name of the team member who will receive the coaching.
+* **Employee Job Title**: Optional. Helps the coordinator understand the employee's context when matching resources.
+* **Feedback Topics To Cover**: The specific skills or situations the coaching should address, such as delegation, constructive feedback, or running one-on-ones.
+* **Coaching Goals**: The concrete change you expect by the end of the engagement.
+* **Meeting Frequency**: How often sessions will occur (weekly, twice monthly, biweekly, monthly, or as needed).
+* **Number Of Sessions Planned**: Optional. Include only if you and your employee have agreed on a set number of sessions.
+* **Meeting Format**: Whether sessions happen in person at the office, off-site, by video call, or by phone.
+* **Preferred Start Date**: The date you would like the first session to fall on.
+* **Preferred Meeting Time**: The time of day that suits both participants.
+* **Manager Phone**: Optional. Useful if a session must be rescheduled at short notice.
+* **Additional Notes**: Anything else the coordinator should know, such as shift-pattern constraints.
 
-### Page 2: Second Manager and Employee Information
-* **Manager Name 2**: Enter the name of the second manager (if applicable).
-* **Employee Name 2**: Enter the name of the second employee (if applicable).
-* **Feedback Topics 2**: List the topics to be covered in the coaching sessions with the second employee.
-* **Coaching Goals 2**: List the goals of the coaching sessions with the second employee.
-* **Frequency of Coaching 2**: Select how often you would like to meet for coaching sessions with the second employee (Weekly, Biweekly, or Monthly).
-* **Meeting Time 2**: Select your preferred meeting time with the second employee.
-* **Duration of Coaching 2**: Enter the number of sessions you would like to have with the second employee.
-* **Meeting Location 2**: Select where you would like to have the coaching sessions with the second employee (On-site, Off-site, or Remote).
-* **Coaching Location 2**: Select where you would like to have the coaching sessions with the second employee (Office, Home, or Park).
-
-### Additional Information
-* **Email**: Enter your email address.
-* **Phone**: Enter your phone number.
-* **Address**: Enter your address.
-* **Notes**: Add any additional comments or notes about the coaching sessions.
+## Before Publishing
+- Coaching records can be sensitive for both parties. Restrict who can view submissions to the HR or learning-and-development staff who coordinate the program, and say so on the page where employees can see it.
+- This form registers an arrangement; it does not replace your organization's performance-improvement or disciplinary documentation. Check with HR before referencing it in any formal process, and have policy owners review the wording before launch.
+- Preferred start dates and times are requests, not confirmed bookings. Publish a note stating when and how the employee will be contacted to confirm the actual schedule.
+- Participation in voluntary coaching programs should stay genuinely voluntary; if publishing this form alongside performance cycles, make clear whether completing it is expected or optional.

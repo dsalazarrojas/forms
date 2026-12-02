@@ -12,75 +12,89 @@
 inputSchema:
   type: object
   properties:
-    title: salon_client_health_check_in_form
+    title: Salon Client Health Check-In
     pages:
-    - id: 1
-      name: client_state
-      label: client_state
-      hint: null
+    - id: 11
+      name: client_name
+      label: Full Name
+      hint: Your name as it appears on your appointment booking.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 1
+      name: client_state
+      label: How Are You Feeling Today?
+      hint: Pick the option that best matches how you feel right now so your stylist can adjust the service if needed.
+      type: select_one
+      options:
+      - Great
+      - Good
+      - Fair
+      - Unwell
+      required: true
     - id: 2
       name: medical_history
-      label: medical_history
-      hint: null
+      label: Relevant Medical History
+      hint: Anything that could affect your service, such as skin conditions, recent surgery, pregnancy, or circulatory issues. Write "None" if this does not apply.
       type: text
       options: []
       required: false
     - id: 3
       name: allergies
-      label: allergies
-      hint: null
+      label: Allergies
+      hint: Include allergies to products and chemicals such as hair dye, latex, acetone, or fragrances, as well as food or other allergies. Write "None" if none.
       type: text
       options: []
       required: false
     - id: 4
       name: current_medications
-      label: current_medications
-      hint: null
+      label: Current Medications
+      hint: Medications that matter for salon services include blood thinners, acne medication such as isotretinoin, and topical retinoids. Write "None" if none.
       type: text
       options: []
       required: false
     - id: 5
-      name: current_medications_allergies
-      label: current_medications_allergies
-      hint: null
+      name: product_reactions
+      label: Past Product or Treatment Reactions
+      hint: Tell us about any previous reaction to hair color, wax, acrylics, or skincare products, and what you believe caused it.
       type: text
       options: []
       required: false
     - id: 6
       name: medical_condition
-      label: medical_condition
-      hint: null
-      type: text
-      options: []
+      label: Do You Have a Condition We Should Know About?
+      hint: For example diabetes, epilepsy, or a heart condition. You may choose not to answer.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Prefer not to say
       required: false
     - id: 7
       name: medical_condition_description
-      label: medical_condition_description
-      hint: null
+      label: Condition Details
+      hint: If you answered yes, briefly describe the condition and anything we should do differently during your visit.
       type: text
       options: []
       required: false
     - id: 8
       name: emergency_contact_person
-      label: emergency_contact_person
-      hint: null
+      label: Emergency Contact Name
+      hint: The person we should call if there is an emergency during your appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: emergency_contact_number
-      label: emergency_contact_number
-      hint: null
+      label: Emergency Contact Phone
+      hint: A phone number your emergency contact answers during the day.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
+      label: Relationship To You
+      hint: For example partner, parent, friend, or colleague.
       type: text
       options: []
       required: false

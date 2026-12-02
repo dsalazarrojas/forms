@@ -63,3 +63,9 @@ The Camp Registration Invoice is a document that summarizes the registration det
 * **Balance Due**: Calculate the remaining amount due.
 * **Special Requests or Notes**: Enter any additional information or requests.
 * **Terms and Conditions Acceptance**: Accept the camp terms and conditions by selecting "Yes - I accept".
+
+## Before Publishing
+* Verify the pricing shown in the options (Before/After Camp Care, Transportation Service, Camp Merchandise, Early Bird Discount) matches your current fee schedule. Stale prices on a live invoice will create disputes.
+* Confirm the Camp Session options match the sessions you are actually selling, and that the Subtotal, Total Discounts, and Total Amount Due fields are wired to your real calculation logic rather than entered by hand, so an invoice can't be changed accidentally.
+* The Financial Aid or Scholarship field should reflect only approved awards — pair it with an internal approval step before an invoice goes out to a family.
+* This form produces an invoice but is not itself a payment processor or a legally binding agreement. Make sure your Terms and Conditions point to your actual cancellation and refund policy, and check that collecting camper birth dates complies with your local data-protection rules.

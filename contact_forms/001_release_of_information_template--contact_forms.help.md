@@ -1,45 +1,48 @@
-# release_of_information_template - Help Guide
+# Release of Information Authorization Form — Help Guide
+
 ## Purpose
-This form is designed to collect and manage release of information documents. It is intended for individuals or organizations that need to release sensitive or confidential information.
+
+This form lets an individual give a clinic, school, agency, or company written permission to release specific records to a named recipient — for example, sending treatment records to a new doctor or transcripts to an employer. It captures who the information is about, who holds it, exactly what may be released, where it should go, and how. Records staff use the completed form to verify the requester's identity and process the release without back-and-forth phone calls. You can set an expiration date and revoke the authorization in writing at any time.
 
 ## How To Complete This Form
-To fill out this form, follow these steps:
 
-1. Complete all the required fields, marked with an asterisk (*).
-2. Enter your contact details, including your name, phone number, and email.
-3. Provide information about the non-profit organization, including its name and address.
-4. Select the release specifics, such as the date and time of release, and the method of release (e.g. in-person, by mail, or online).
-5. Specify the release status (e.g. released, pending, approved, or denied).
-6. Add any release notes or comments.
-7. Indicate whether the release form has been completed.
-8. Confirm whether an agreement has been made for release.
-9. If necessary, provide additional information about other agreements or contacts.
+1. Enter your legal name, phone number, and date of birth so the organization can verify your identity.
+2. Name the organization that currently holds the records.
+3. Identify the recipient — person or organization, mailing address, and email if you want electronic delivery.
+4. Enter today's date as the authorization date, plus the date the release should take effect.
+5. Choose the delivery method, the category of information, and the purpose of the release.
+6. Describe precisely which records may be released (types, date ranges, document names).
+7. Answer both consent questions, add any exclusions or special instructions, and type your full name as your signature.
 
 ## Field-by-Field Explanation
-* **First page** (`first_page`, `text`, required): This page is the starting point for the release of information document.
-* **Contact details** (`contact_details`, `text`, required): Enter your name, phone number, and email address.
-* **Contact form** (`contact_form`, `text`, required): This field is for any additional contact information.
-* **Non-profit info** (`non_profit_info`, `text`, required): Provide information about the non-profit organization.
-* **Non-profit name** (`non_profit_name`, `text`, required): Enter the name of the non-profit organization.
-* **Non-profit address** (`non_profit_address`, `text`, required): Enter the address of the non-profit organization.
-* **Phone numbers** (`phone_numbers`, `text`, required): Enter the phone number(s) of the non-profit organization.
-* **Email** (`email`, `email`, required): Enter the email address of the non-profit organization.
-* **Date of publication** (`date_of_publication`, `date`, required): Enter the date of publication of the release of information document.
-* **Release date** (`release_date`, `date`, required): Enter the date of release of the information.
-* **Release time** (`release_time`, `time`, required): Enter the time of release of the information.
-* **Release method** (`release_method`, `select_one`, required): Select the method of release (e.g. in-person, by mail, or online).
-* **Release type** (`release_type`, `select_one`, required): Select the type of release (e.g. confidential, public, restricted, or nonpublic).
-* **Release status** (`release_status`, `select_one`, required): Select the release status (e.g. released, pending, approved, or denied).
-* **Release notes** (`release_notes`, `note`, required): Add any notes or comments about the release of information.
-* **Release comments** (`release_comments`, `text`, required): Add any additional comments about the release of information.
-* **Release form** (`release_form`, `select_one`, required): Indicate whether the release form has been completed.
-* **Release agreement** (`release_agreement`, `select_one`, required): Confirm whether an agreement has been made for release.
-* **Other agreement** (`other_agreement`, `text`, optional): If necessary, provide additional information about other agreements or contacts.
-* **Other** (`other`, `text`, optional): If necessary, provide any other relevant information.
-* **Contact person** (`contact_person`, `text`, required): Enter the name of the contact person.
 
-## Tips
-* Make sure to complete all required fields.
-* Double-check the accuracy of your information before submitting the form.
-* If you're unsure about any field, you can ask for clarification or guidance.
-* Use the form for legitimate purposes only.
+* **Your Full Legal Name** (required): The person whose information is being released; parents and guardians may fill this in for a minor.
+* **Your Phone Number** (required): For identity verification before anything is released.
+* **Date of Birth** (required): Matches your identity to the records on file.
+* **Organization Holding the Records** (required): The clinic, school, agency, or company that keeps the information.
+* **Recipient Name or Organization** (required): Who should receive the information.
+* **Recipient Mailing Address** (required): Where mailed records go; also useful for routing internal deliveries.
+* **Recipient Phone Number** (optional): Helps the records office confirm delivery details.
+* **Recipient Email Address** (required for electronic delivery): The destination for secure electronic releases.
+* **Authorization Date** (required): The date you complete and sign the form.
+* **Release Effective Date** (required): When processing may begin — today or a future date.
+* **Preferred Pickup Time** (optional): Only relevant if you chose in-person pickup.
+* **Delivery Method** (required): In-person pickup, mail, secure electronic delivery, or another arrangement described in Special Instructions.
+* **Category of Information** (required): Medical, financial, educational, employment, or other records.
+* **Purpose of Release** (required): Treatment, insurance, legal, application, or personal-records reasons.
+* **Authorization Statement**: A read-only summary of what you are agreeing to, including your right to revoke in writing.
+* **Description of Information to Release** (required): The exact scope of the release — only what is described here will be sent.
+* **Do You Authorize This Release?** (required): Yes proceeds with the request; No cancels it.
+* **Do You Agree to the Conditions Above?** (required): Confirms you understand the authorization statement.
+* **Special Instructions** (optional): Delivery restrictions or handling notes.
+* **Exclusions** (optional): Information you explicitly do not want released.
+* **Expiration or Revocation Details** (optional): When the authorization lapses or how to cancel it sooner.
+* **Signature (Type Your Full Name)** (required): Your typed full legal name acts as your signature.
+
+## Before Publishing
+
+* This template is a starting point, not legal advice — have counsel review it against the privacy laws that apply to your organization before relying on it.
+* If your organization is covered by HIPAA, a valid authorization must contain specific required elements (description of information, recipient, expiration, right to revoke, and more); confirm every element appears before accepting signatures.
+* Some states and record types (for example psychotherapy notes, or school records under FERPA) require separate or stricter consent procedures — route those requests accordingly instead of using this form alone.
+* Verify the requester's identity with photo ID or a callback before releasing anything, and never release more than the description field authorizes.
+* Publish your revocation procedure alongside the form so submitters know how to withdraw authorization and who to contact.

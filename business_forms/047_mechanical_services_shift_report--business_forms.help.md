@@ -1,28 +1,24 @@
-# mechanical_services_shift_report - Help Guide
+# Mechanical Services Shift Report - Help Guide
 ## Purpose
-The mechanical_services_shift_report form is designed to document and track details about mechanical services provided during shifts. It is a flexible reporting tool that allows users to submit information with varying degrees of detail.
+This form documents what mechanical services were delivered during a single shift. It is completed by technicians or shift supervisors to record who worked, where, which equipment was serviced, and any issues that need follow-up. The report creates a handover record for the next crew and for maintenance planning.
 
 ## How To Complete This Form
-1.  Begin by providing Shift Details (field 2). This field should contain information about the start and end times of the shift, as well as any notable events or circumstances that occurred during the shift.
-2.  Enter the Scheduled Shift (field 3) details. This field is for scheduling information, including the scheduled start and end times of the shift.
-3.  Provide Team Member Details (field 5) if applicable. This field is for identifying the team members involved in the mechanical services provided during the shift.
-4.  Specify the Service Level (field 6) if known. This field is for indicating the level of service provided, such as routine, maintenance, or emergency services.
-5.  Enter any notable Shift Report (field 8) details. This field is for summarizing the shift's activities and outcomes.
-6.  Complete any additional fields as needed, but the above-mentioned fields are the primary focus.
+1. Enter the Shift Date, Shift Type, and Shift Location for the period you are reporting.
+2. Add your Technician Name and any other Team Members on Duty during the shift.
+3. Select all Services Performed, list Equipment Serviced, and describe any Issues Encountered.
+4. Indicate Safety Incidents and add Handover Notes so the next shift knows what remains open, then submit.
 
 ## Field-by-Field Explanation
+* **Shift Date** (`shift_date`, `date`, required): The date the shift took place.
+* **Shift Type** (`shift_type`, `select_one`, required): Day, Evening, Night, or Rotating shift.
+* **Shift Location** (`shift_location`, `text`, required): Site or workshop where services were performed.
+* **Technician Name** (`technician_name`, `text`, required): Person submitting the report.
+* **Team Members on Duty** (`team_members`, `text`, optional): Other staff who worked this shift.
+* **Services Performed** (`services_performed`, `select_multiple`, required): All categories of work done — maintenance, repair, inspection, installation, emergency, or cleaning.
+* **Equipment Serviced** (`equipment_serviced`, `text`, optional): Asset names or IDs you worked on.
+* **Issues Encountered** (`issues_encountered`, `text`, optional): Faults, parts used, or unresolved problems requiring follow-up.
+* **Safety Incidents** (`safety_incidents`, `select_one`, required): Whether any incident or near miss occurred.
+* **Handover Notes** (`handover_notes`, `text`, optional): Pending tasks, cautions, or instructions for the incoming shift.
 
-*   **Shift Details (field 2)**: Enter the shift's start and end times, and provide any notable events or circumstances that occurred during the shift.
-*   **Scheduled Shift (field 3)**: Enter the scheduled start and end times of the shift.
-*   **Team Member Details (field 5)**: If applicable, provide information about the team members involved in the mechanical services provided during the shift.
-*   **Service Level (field 6)**: Indicate the level of service provided, such as routine, maintenance, or emergency services.
-*   **Shift Report (field 8)**: Summarize the shift's activities and outcomes.
-*   **Notes (field 11)**: Provide any additional comments or context about the shift.
-
-## Tips
-
-*   Use the form to document and track mechanical services shifts consistently and thoroughly.
-*   Focus on providing essential information about each shift to ensure accurate reporting.
-*   Use the form as a flexible reporting tool, and submit only the details you have available.
-
-By following this guide, end-users should be able to complete the form effectively and accurately document mechanical services shifts.
+## Before Publishing
+Align Services Performed options with your actual work orders and ensure shift-type labels match your rostering system. This report is an operational log, not a certified safety or compliance inspection — do not present it as formal regulatory evidence. Require review of any reported safety incident through your official incident reporting channel, and set retention and access controls for shift data before publishing.

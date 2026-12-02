@@ -1,63 +1,31 @@
 # Problem Solving And Decision Making Form - Help Guide
 
 ## Purpose
-This form is designed to provide a structured approach to problem analysis and decision making, helping users to identify potential solutions, plan actions, and track outcomes.
+This form walks an individual or a team through a structured problem-solving and decision-making process. Use it when you need to move from a vague concern to a clear plan: you state the problem, dig into its causes, compare possible solutions, pick one, and commit to concrete next actions. It is built for managers, project leads, and team members who want a written record of how a decision was reached and who owns the follow-through.
 
 ## How To Complete This Form
 
-1. **Answer each question honestly and thoughtfully, providing as much detail as you need**:
-	* Take your time to thoroughly think through each question and provide clear, concise answers.
-	* Don't worry about the length of your answers - the more information you provide, the better.
-2. **Review and refine your answers as you go**:
-	* As you complete each section, review your answers to ensure they align with your thought process.
-	* Make adjustments as needed to ensure accuracy and clarity.
+1. **Start with a clear problem statement** and be specific — "sales dropped" is a starting point, but the more detail you give, the better the form works.
+2. **Brainstorm before you evaluate.** In the Possible Solutions field, list every idea without judging it; then use the Evaluation Criteria field to compare them fairly.
+3. **Finish with an owner and a date.** A decision without a person responsible and a deadline is unlikely to happen.
 
 ## Field-by-Field Explanation
 
-* **Problem Statement (Page 1)**:
-	+ **Problem Statement** (`problem_statement`, text, optional): Describe the problem you're trying to solve.
-	+ This field is for you to concisely state the problem you're trying to address.
-* **Solutions (Page 2)**:
-	+ **Solutions** (`solutions`, select_multiple, optional): Choose one or more solutions to the problem.
-	+ Select one or more potential solutions from the options provided.
-* **Chosen Solution (Page 3)**:
-	+ **Chosen Solution** (`chosen_solution`, select_one, optional): Choose the solution you believe is best.
-	+ Select the solution you've chosen from the options provided.
-* **Goals And Actions (Page 5)**:
-	+ **Goals And Actions** (`goals_and_actions`, note, optional): Plan your goals and actions for solving the problem.
-	+ Write down your goals and the actions you'll take to achieve them.
-* **Problem Analysis (Page 6)**:
-	+ **Problem Analysis** (`problem_analysis`, text, optional): Analyze the problem with the chosen solution.
-	+ Write down your analysis of the problem and how it relates to the chosen solution.
-* **Outcomes (Page 7)**:
-	+ **Outcomes** (`outcomes`, select_multiple, optional): Choose one or more outcomes to track.
-	+ Select one or more outcomes from the options provided.
-* **Tracked Outcomes (Page 8)**:
-	+ **Tracked Outcomes** (`tracked_outcomes`, text, optional): Track the outcomes of your actions.
-	+ Record any outcomes you observe as a result of your actions.
-* **Problem Solving And Decision Making Form (Page 9)**:
-	+ **Problem Solving and Decision Making Form** (`problem_solving_and_decision_making_form`, text, optional): Enter any additional comments or thoughts.
-	+ Provide any additional comments or thoughts you have about the form or your problem-solving process.
-* **Problem Prophets (Page 10)**:
-	+ **Problem Prophets** (`problem_prophets`, text, optional): Identify who or what the problem is.
-	+ Write down anyone or anything that is responsible for the problem.
-* **Problem Description (Page 11)**:
-	+ **Problem Description** (`problem_description`, text, optional): Describe the problem in detail.
-	+ Write down a detailed description of the problem you're trying to solve.
-* **Solutions Description (Page 12)**:
-	+ **Solutions Description** (`solutions_description`, text, optional): Describe your solutions.
-	+ Write down a description of your solutions.
-* **Chosen Solution Description (Page 13)**:
-	+ **Chosen Solution Description** (`chosen_solution_description`, text, optional): Describe your chosen solution.
-	+ Write down a description of your chosen solution.
-* **Solution Prophets Description (Page 14)**:
-	+ **Solution Prophets Description** (`solution_prophets_description`, text, optional): Describe the solution prophets.
-	+ Write down a description of the solution prophets.
-* **Problem Solving And Decision Making Form Description (Page 15)**:
-	+ **Problem Solving and Decision Making Form Description** (`problem_solving_and_decision_making_form_description`, text, optional): Enter any additional comments or thoughts.
-	+ Provide any additional comments or thoughts you have about the form or your problem-solving process.
+* **Problem Statement** (text, required): Describe the problem you are trying to solve in one or two clear sentences.
+* **Problem Impact** (text, optional): Who is affected by this problem, and what happens if it is not solved?
+* **Root Cause Analysis** (text, optional): What do you believe is causing the problem? Include any evidence you have gathered.
+* **Possible Solutions** (text, required): List every solution you are considering, one per line. Do not filter ideas yet.
+* **Evaluation Criteria** (text, optional): What factors will you use to compare the options (cost, time, effort, risk, impact)?
+* **Chosen Solution** (text, required): Which solution did you decide to move forward with, and why did you pick it?
+* **Implementation Actions** (text, optional): What specific actions will you take to put the chosen solution in place, and by when?
+* **Decision Date** (date, optional): Enter the date this decision was made.
+* **Decision Owner** (text, optional): Who is responsible for carrying out the chosen solution?
+* **Expected Outcomes** (text, optional): How will you measure success? What outcomes do you expect within the next month?
 
 ## Tips
-* Take your time and answer each question thoroughly.
-* Don't worry about mistakes - you can always revise and refine your answers later.
-* Use this form as a tool to improve your problem-solving skills and decision-making processes.
+* Revisit the form after a few weeks and compare the Expected Outcomes with what actually happened.
+* Keep answers concrete and actionable — vague answers are hard to act on.
+* This form is a thinking aid, not a substitute for consulting the right people or data.
+
+## Before publishing
+The form collects internal business decisions and may capture sensitive information such as staffing concerns, financial figures, or strategic plans. Restrict results so only authorized team members can view them, and follow your organization's retention policy for how long decision records are kept. If the form is used in a regulated area (health, finance, or legal), treat the completed form as an internal working document rather than a regulatory or legal record, and route anything that needs formal approval through the proper channels.

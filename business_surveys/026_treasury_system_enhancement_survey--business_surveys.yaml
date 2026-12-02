@@ -1,83 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: treasury_system_enhancement_survey
+    title: Treasury System Enhancement Survey
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: About This Survey
+      hint: We are planning the next round of improvements to the treasury management system. Your answers decide which enhancements get prioritized, so be specific about what slows you down. Takes about five minutes.
       type: note
       options: []
       required: false
     - id: 2
       name: system_usage
-      label: systemUsage
-      hint: null
+      label: Treasury System Usage
+      hint: How often do you use the treasury system in your day-to-day work?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Daily
+      - Weekly
+      - Monthly or less
+      - Never used it
       required: true
     - id: 3
       name: satisfaction
-      label: Satisfaction
-      hint: null
-      type: select_multiple
+      label: Overall Satisfaction
+      hint: How satisfied are you with the treasury system as it works today?
+      type: select_one
       options:
+      - Very satisfied
       - Satisfied
+      - Neutral
       - Dissatisfied
+      - Very dissatisfied
       required: true
     - id: 4
       name: improvement_areas
-      label: improvementAreas
-      hint: null
+      label: Areas Needing Improvement
+      hint: Select every area where the system needs work; these become candidates for the enhancement roadmap.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Payment processing speed
+      - Bank account reconciliation
+      - Cash flow forecasting and reporting
+      - User interface and navigation
+      - Access controls and approval workflows
+      - Integration with accounting or ERP systems
+      - Mobile access
+      - Report building and data exports
       required: true
     - id: 5
       name: comments
-      label: Comments
-      hint: null
+      label: Detailed Feedback
+      hint: Describe specific tasks that are slow, confusing, or error-prone, and what better would look like.
       type: text
       options: []
       required: false
     - id: 6
       name: name
-      label: name
-      hint: null
+      label: Your Name
+      hint: So we can follow up on specific feedback if needed.
       type: text
       options: []
       required: true
     - id: 7
       name: department
-      label: department
-      hint: null
+      label: Department or Team
+      hint: Which team do you work on, e.g. treasury, accounting, finance operations?
       type: text
       options: []
       required: false
     - id: 8
       name: email
-      label: email
-      hint: null
+      label: Work Email
+      hint: Used to share enhancement updates and clarify feedback.
       type: email
       options: []
       required: true
     - id: 9
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional, if you prefer discussing your feedback by phone.
       type: text
       options: []
       required: false
     - id: 10
       name: assigned_to
-      label: assignedTo
-      hint: null
+      label: Willing to Join a Follow-Up Session?
+      hint: May we invite you to a short working session to walk through your feedback with the system team?
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
+      - Maybe, contact me first
+      required: false

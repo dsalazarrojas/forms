@@ -1,59 +1,59 @@
 inputSchema:
   type: object
   properties:
-    title: financial_efficiency_forum_registration
+    title: Financial Efficiency Forum Registration
     pages:
     - id: 1
       name: user_details
-      label: User Details
-      hint: null
+      label: Job Title or Organization
+      hint: Where you work and in what role, so fellow attendees know your background.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: user_name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Your name as you want it to appear on the attendee list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: user_email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send your confirmation, agenda updates, and joining instructions here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: user_phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Used only for urgent day-of-event changes.
       type: text
       options: []
       required: false
     - id: 5
       name: topic_interests
-      label: Topic Interests
-      hint: null
+      label: Which Forum Topics Interest You?
+      hint: Select all that apply. Sessions are scheduled based on attendee interest.
       type: select_multiple
       options:
       - Financial Planning
       - Risk Management
       - Budgeting
-      required: false
+      required: true
     - id: 6
       name: special_requirements
-      label: Special Requirements
-      hint: null
+      label: Do You Have Dietary or Accessibility Needs?
+      hint: Choose Yes so the organizers can follow up on specifics.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 7
       name: registration_info
-      label: Registration Information
-      hint: null
-      type: note
+      label: Anything Else We Should Know?
+      hint: Optional. Describe dietary, mobility, or other requirements, or ask a question.
+      type: text
       options: []
       required: false

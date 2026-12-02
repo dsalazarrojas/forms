@@ -1,42 +1,31 @@
 # Teacher Input For Educational Plan - Help Guide
 ## Purpose
-This form is designed to help teachers gather information and provide feedback on a student's learning style, IEP goals, and recommended interventions or recommendations. The purpose of this form is to ensure that teachers have a clear understanding of the student's needs and can provide targeted support to help the student succeed.
+Teachers use this form to share their observations and recommendations with the team that writes or reviews a student's educational plan, including an IEP. It collects the student's identity and grade level, how the student learns best, their strengths, and the teacher's view of current goals, interventions, and recommendations. The IEP team uses these responses to build a plan that reflects what the teacher sees in the classroom.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in your name and title as the teacher completing this form.
-2. Provide your student's name and grade level.
-3. Select the student's learning style (hands-on, visual, auditory, or kinesthetic).
-4. Enter any IEP goals or objectives for the student.
-5. Provide any recommended interventions or recommendations for the student.
-6. Enter any comments or feedback you may have for the student.
-7. Date and time the form was completed.
-8. Enter your contact information (email, phone number, and fax number).
+Complete one form for each student. Start with your name, title, and school, then the student's name, ID, and grade level. Answer the learning and IEP questions as fully as you can; if a student does not have a formal goal yet, leave the IEP goal and objective fields blank and use the recommendations field to suggest what the plan should address.
 
 ## Field-by-Field Explanation
+* **Teacher Name**: Enter your name as the teacher completing this form.
+* **Teacher Title**: Enter your role, such as classroom teacher, special education teacher, or teaching assistant.
+* **School Name**: Enter the name of the school where you work with this student.
+* **Student Name**: Enter the full name of the student this input is about.
+* **Student ID**: Enter the student's ID number, if your school uses one.
+* **Student Grade Level**: Select the student's current grade level, or Other if it does not appear in the list.
+* **Learning Style**: Select all learning styles that describe how the student learns best.
+* **Student Strengths**: Describe the student's academic and personal strengths.
+* **IEP Goal**: Describe the current IEP goal this input supports, if the student has one.
+* **IEP Objective**: Describe the objectives tied to the current goal, if the student has one.
+* **IEP Interventions**: Describe the interventions you are using and how they are working.
+* **IEP Recommendations**: List your recommendations for the educational plan.
+* **Additional Comments**: Add any other observations you want the team to consider for the educational plan.
 
-* **Teacher Name** (`teacher_name`, text, not required): Please enter your name as the teacher completing this form.
-* **Student Name** (`student_name`, text, not required): Please enter the student's name.
-* **Student Grade Level** (`student_grade_level`, select_one, not required): Please select the student's grade level (1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th, 9th, 10th, 11th, 12th, postgraduate, or other).
-* **Student Grade Level Other** (`student_grade_level_other`, text, not required): Please enter any other grade level if the student is not in a traditional grade level.
-* **Learning Style** (`learning_style`, select_multiple, not required): Please select the student's learning style (hands-on, visual, auditory, or kinesthetic).
-* **IEP Goal** (`iep_goal`, text, not required): Please enter any IEP goals or objectives for the student.
-* **IEP Interventions** (`iep_interventions`, text, not required): Please describe any recommended interventions or recommendations for the student.
-* **IEP Recommendations** (`iep_recommendations`, text, not required): Please enter any IEP recommendations for the student.
-* **Comments** (`comments`, text, not required): Please provide any comments or feedback you may have for the student.
-* **Date Started** (`date_started`, date, not required): Please enter the date you started working with the student.
-* **Time Started** (`time_started`, time, not required): Please enter the time you started working with the student.
-* **Date Ended** (`date_ended`, date, not required): Please enter the date you ended working with the student.
-* **Time Ended** (`time_ended`, time, not required): Please enter the time you ended working with the student.
-* **Email** (`email`, email, not required): Please enter your email address.
-* **Phone** (`phone`, text, not required): Please enter your phone number.
-* **Fax** (`fax`, text, not required): Please enter your fax number.
-* **Contact Preferred** (`contact_preferred`, text, not required): Please enter your preferred contact method (e.g., phone, email, or fax).
-* **Email Preferred** (`email_preferred`, text, not required): Please enter your preferred email address.
-* **Comments** (`comments`, text, not required): Please enter any additional comments or feedback for the student.
-* **Teacher Signature** (`teacher_signature`, note, not required): Please sign your name as the teacher completing this form.
-* **Student Signature** (`student_signature`, note, not required): Please sign your name as the student.
-* **Teacher Name** (`teacher_name`, text, not required): Please enter your name as the teacher.
-* **Teacher Title** (`teacher_title`, text, not required): Please enter your title (e.g., teacher, instructor, etc.).
-* **School Name** (`school_name`, text, not required): Please enter the name of your school.
+## Before Publishing
+- Store responses securely and limit access to the IEP team, because this form collects information about a student's education records.
+- Coordinate with the school's IEP team so the goals, objectives, and interventions requested here match the wording used in the official plan.
+- This form gathers teacher input to support planning; it is not a legal document and does not replace the formal IEP or any requirements that apply to your school.
+
+# Tips
+* Use the student's full legal name and correct ID so the response can be matched to the right record.
+* Give concrete examples in the strengths, interventions, and recommendations fields.
+* Focus on what you observe in the classroom rather than assumptions about the student.

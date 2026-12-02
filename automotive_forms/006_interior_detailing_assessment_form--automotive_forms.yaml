@@ -1,51 +1,52 @@
 inputSchema:
   type: object
   properties:
-    title: interiorDetailingAssessmentForm
+    title: Vehicle Interior Detailing Assessment
     pages:
     - id: 1
       name: vehicle_make
       label: Vehicle Make
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      hint: Manufacturer as listed on the registration, for example Toyota or Ford
+      type: text
+      options: []
+      required: true
     - id: 2
       name: vehicle_model
       label: Vehicle Model
-      hint: null
+      hint: Model name such as Camry or F-150
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: vehicle_year
       label: Vehicle Year
-      hint: null
+      hint: Four-digit model year, for example 2019
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: vehicle_trim
       label: Vehicle Trim
-      hint: null
+      hint: Trim level such as LX or XLT, leave blank if unknown
       type: text
       options: []
       required: false
     - id: 5
       name: vehicle_interior
-      label: Vehicle Interior
-      hint: null
-      type: select_multiple
+      label: Interior Material
+      hint: Primary upholstery material in this vehicle
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Leather
+      - Cloth
+      - Vinyl
+      - Synthetic Blend
+      - Other
       required: false
     - id: 6
       name: exterior_damage
-      label: Exterior Damage
-      hint: null
+      label: Exterior Damage Noted?
+      hint: Is there exterior damage that may affect interior access or scope?
       type: select_one
       options:
       - 'Yes'
@@ -53,8 +54,8 @@ inputSchema:
       required: false
     - id: 7
       name: interior_damage
-      label: Interior Damage
-      hint: null
+      label: Interior Damage Present?
+      hint: Any tears, cracks, or broken trim you observed
       type: select_one
       options:
       - 'Yes'
@@ -62,17 +63,19 @@ inputSchema:
       required: false
     - id: 8
       name: upholstery
-      label: Upholstery
-      hint: null
+      label: Upholstery Condition
+      hint: Overall state of the seats and fabric
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Clean and intact
+      - Light soiling
+      - Heavy soiling or staining
+      - Torn or damaged
+      required: true
     - id: 9
       name: odor
-      label: Odor
-      hint: null
+      label: General Odor Present?
+      hint: Noticeable odor inside the cabin
       type: select_one
       options:
       - 'Yes'
@@ -80,8 +83,8 @@ inputSchema:
       required: false
     - id: 10
       name: stains
-      label: Stains
-      hint: null
+      label: Visible Stains Present?
+      hint: Stains on any interior surface
       type: select_one
       options:
       - 'Yes'
@@ -89,8 +92,8 @@ inputSchema:
       required: false
     - id: 11
       name: smoke_odor
-      label: Smoke Odor
-      hint: null
+      label: Smoke or Tobacco Odor?
+      hint: Select Yes if cigarette, cigar, or vape odor is detectable
       type: select_one
       options:
       - 'Yes'
@@ -98,17 +101,17 @@ inputSchema:
       required: false
     - id: 12
       name: excessive_wear
-      label: Excessive Wear
-      hint: null
-      type: select_multiple
+      label: Excessive Wear Observed?
+      hint: Worn bolsters, faded panels, or threadbare areas
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 13
       name: vehicle_odor
-      label: Vehicle Odor
-      hint: null
+      label: Chemical or Musty Odor?
+      hint: Must, mildew, or chemical smell separate from general odor
       type: select_one
       options:
       - 'Yes'
@@ -116,109 +119,133 @@ inputSchema:
       required: false
     - id: 14
       name: headliner
-      label: Headliner
-      hint: null
+      label: Headliner Condition
+      hint: Sagging, staining, or detachment of the ceiling fabric
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Good
+      - Stained
+      - Sagging
+      - Damaged
       required: false
     - id: 15
       name: carpet
-      label: Carpet
-      hint: null
+      label: Carpet Condition
+      hint: Condition of the floor carpet throughout the cabin
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Good
+      - Stained
+      - Worn
+      - Needs replacement
       required: false
     - id: 16
       name: upholstery_stains
-      label: Upholstery Stains
-      hint: null
+      label: Upholstery Stains Detail
+      hint: Location and severity of seat stains
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - None
+      - Light surface stains
+      - Deep or set stains
+      - Multiple areas
       required: false
     - id: 17
       name: floor_matting
-      label: Floor Matting
-      hint: null
+      label: Floor Mats Present?
+      hint: Are factory or aftermarket mats in place and their condition
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Present and good
+      - Present but worn
+      - Missing
+      - Aftermarket
       required: false
     - id: 18
       name: trunk
-      label: Trunk
-      hint: null
+      label: Cargo Area Condition
+      hint: Cleanliness and damage in the trunk or rear cargo space
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Clean
+      - Soiled
+      - Damaged lining
+      - Not applicable
       required: false
     - id: 19
       name: glove_box
-      label: Glove Box
-      hint: null
+      label: Glove Box Condition
+      hint: Latch, liner, and contents state
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Good
+      - Damaged latch
+      - Soiled interior
+      - Missing contents
       required: false
     - id: 20
       name: console
-      label: Console
-      hint: null
+      label: Center Console Condition
+      hint: Lid, storage, and surface condition
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Good
+      - Stained
+      - Damaged
+      - Sticky residue
       required: false
     - id: 21
       name: dashboard
-      label: Dashboard
-      hint: null
+      label: Dashboard Condition
+      hint: Cracks, fading, dust, or sticky surfaces
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Good
+      - Dusty
+      - Cracked
+      - Faded or sticky
       required: false
     - id: 22
       name: front_seat
-      label: Front Seat
-      hint: null
+      label: Front Seats Condition
+      hint: Combined assessment of driver and passenger seats
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Good
+      - Light wear
+      - Heavy wear or stains
+      - Damage noted
       required: false
     - id: 23
       name: rear_seat
-      label: Rear Seat
-      hint: null
+      label: Rear Seats Condition
+      hint: Bench or individual rear seat state
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Good
+      - Light wear
+      - Heavy wear or stains
+      - Damage noted
       required: false
     - id: 24
       name: rear_floor
-      label: Rear Floor
-      hint: null
+      label: Rear Floor Area Condition
+      hint: Carpet, debris, or staining behind front seats
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Good
+      - Soiled
+      - Stained
+      - Debris present
       required: false
     - id: 25
       name: trunk_area
-      label: Trunk Area
-      hint: null
+      label: Spare Tire Well Condition
+      hint: Check under the cargo floor for moisture, odor, or damage
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Good and dry
+      - Damp or musty
+      - Stained
+      - Damaged
       required: false

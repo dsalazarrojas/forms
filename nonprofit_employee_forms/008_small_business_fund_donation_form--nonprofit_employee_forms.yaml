@@ -1,190 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: small_business_fund_donation_form
+    title: Small Business Grant Funding Request Form
     pages:
     - id: 1
-      name: donor_info
-      label: Donor Information
-      hint: null
-      type: text
+      name: form_header
+      label: Grant Application Information
+      hint: Tell the fund about your business and the funding you are requesting.
+      type: note
       options: []
       required: false
     - id: 2
-      name: donor_name
-      label: donor_name
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Full name of the person submitting this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: donor_email
-      label: donor_email
-      hint: null
+      name: applicant_email
+      label: Applicant Email
+      hint: Email address where we can send updates about your application.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: business_name
-      label: business_name
-      hint: null
+      label: Business Name
+      hint: The legal name of your small business.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: business_phone
-      label: business_phone
-      hint: null
+      label: Business Phone
+      hint: Best phone number to reach your business during business hours.
       type: text
       options: []
       required: false
     - id: 6
-      name: donation_amount
-      label: donation_amount
-      hint: null
-      type: number
+      name: business_address
+      label: Business Address
+      hint: Street address of your business.
+      type: text
       options: []
       required: false
     - id: 7
-      name: donation_frequency
-      label: donation_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Monthly
-      - Quarterly
-      - Yearly
-      required: false
-    - id: 8
-      name: gift_frequency
-      label: gift_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Monthly
-      - Quarterly
-      - Yearly
-      required: false
-    - id: 9
-      name: gift_note
-      label: gift_note
-      hint: null
-      type: note
+      name: funding_amount
+      label: Funding Amount Requested
+      hint: Total amount of funding you are requesting from the fund.
+      type: number
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: funding_frequency
+      label: Funding Request Type
+      hint: How you would like the funding delivered if your application is approved.
+      type: select_one
+      options:
+      - One-Time
+      - Monthly
+      - Quarterly
+      - Yearly
+      required: true
+    - id: 9
+      name: funding_purpose
+      label: How Will You Use the Funds
+      hint: Briefly describe what the funding will be used for, such as equipment, inventory, or payroll.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: donor_address
-      label: donor_address
-      hint: null
+      name: business_description
+      label: Business Description
+      hint: Describe what your business does and who it serves.
       type: text
       options: []
       required: false
     - id: 11
-      name: gift_amount
-      label: gift_amount
-      hint: null
-      type: number
+      name: business_info
+      label: Additional Business Information
+      hint: Any other details that will help us understand your business.
+      type: text
       options: []
       required: false
     - id: 12
-      name: gift_frequency_note
-      label: gift_frequency_note
-      hint: null
-      type: text
+      name: applicant_notes
+      label: Additional Notes
+      hint: Anything else about your business or this request that the review team should know.
+      type: note
       options: []
       required: false
     - id: 13
-      name: donor_notes
-      label: donor_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: business_notes
-      label: business_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: donation_frequency_note
-      label: donation_frequency_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: business_info
-      label: business_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_submission
-      label: form_submission
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: business_name
-      label: business_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: submission_note
-      label: submission_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: submission_status
-      label: submission_status
-      hint: null
-      type: select_one
-      options:
-      - Draft
-      - Awaiting Review
-      - Approved
-      - Rejected
-      required: false
-    - id: 21
-      name: submission_status_note
-      label: submission_status_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submitter
-      label: submitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
       name: date_submitted
-      label: date_submitted
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: date_submitted
-      label: date_submitted
-      hint: null
+      label: Application Date
+      hint: Date this application is being submitted.
       type: date
       options: []
       required: false

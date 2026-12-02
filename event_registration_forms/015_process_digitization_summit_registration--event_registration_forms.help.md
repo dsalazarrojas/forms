@@ -1,192 +1,40 @@
 # Process Digitization Summit Registration - Help Guide
-## Purpose
-The Process Digitization Summit Registration form is designed to collect information from attendees, presenters, and sponsors for the Process Digitization Summit. This information will be used to plan and organize the event.
-## How To Complete This Form
-To complete the form, follow these steps:
 
-1.  Please fill out the required fields. The form fields with a star (*) are required and must be filled out in order to submit the form.
-2.  Review each field carefully and make sure to enter accurate information.
-3.  Use the options for each field as a guide to ensure you are providing the correct information.
+## Purpose
+
+This form registers attendees, presenters, and sponsors for the Process Digitization Summit. It collects contact details, the role each person is registering for, which track and sessions they plan to attend, and any accessibility or dietary needs the organizers must plan for. The organizing team uses the answers to allocate seating, size the rooms, arrange interpretation and catering, and send each registrant their confirmation and agenda.
+
+## How To Complete This Form
+
+Enter your name, email, and organization first, then answer the track and session questions so the team can plan capacity. The questions about accessibility, dietary needs, phone, and comments are optional but only useful if you fill them in honestly — if you need a wheelchair-accessible room or sign language interpretation, select it now rather than waiting for the event. When you submit, a confirmation email with the agenda will be sent to the address you provide.
 
 ## Field-by-Field Explanation
-### **Attendee Details** (ID 1: `attendee_details`)
 
-* **Label**: Attendee Details
-* **Type**: text
-* **Required**: false
-* **Plain Explanation**: This field is for entering any additional information about the attendee that is not covered by the other fields.
+* **Full Name** (`full_name`, text) — Your name as you want it on your badge.
+* **Email Address** (`email`, email) — Where your confirmation and the agenda are sent.
+* **Phone Number** (`phone`, text) — Optional. Only used for urgent event updates.
+* **Company or Organization** (`organization`, text) — The organization you represent at the summit.
+* **Job Title** (`job_title`, text) — Optional. Helps organizers tailor tracks and networking to the audience.
+* **Attendance Type** (`attendance_type`, select_one) — The role you register for: Attendee, Presenter, or Sponsor.
+* **Which Track Will You Attend?** (`track_selection`, select_one) — Track A (Process Automation), Track B (Data and Analytics), or Track C (Organizational Change).
+* **Sessions You Plan to Attend** (`sessions_selected`, select_multiple) — The sessions you expect to join, used to plan seating and room sizes.
+* **Accessibility Needs** (`accessibility_needs`, select_multiple) — Anything that helps you participate fully, such as wheelchair access or sign language interpretation.
+* **Dietary Requirements** (`dietary_needs`, text) — Optional. Only needed if a catered meal is part of the day.
+* **How Did You Hear About This Summit?** (`hear_about`, select_one) — Optional. Helps improve future invitations.
+* **Questions or Comments** (`comments`, text) — Anything the organizing team should know in advance.
+* **Confirmation Note** (`confirmation_note`, note) — A confirmation email with the agenda and venue details is sent to the address you provide.
 
-### **Attendance Type** (ID 2: `attendance_type`)
+## Tips
 
-* **Label**: Attendance Type
-* **Type**: select_one
-* **Required**: false
-* **Plain Explanation**: Select the type of attendance for the attendee: Attendee, Presenter, or Sponsor.
+* Register early — the most popular sessions reach capacity first, and the confirmation includes the full agenda so you can plan your day.
+* Be specific with accessibility and dietary requests. A general comment is easy to miss; a clear selection is hard to.
+* If you register as a presenter or sponsor, mention your session or booth in the comments so the team can coordinate your slot.
+* Keep an eye on the confirmation email — organizers may use it to ask a follow-up question about your session choices.
 
-### **Accessibility Needs** (ID 3: `accessibility_needs`)
+## Before Publishing
 
-* **Label**: Accessibility Needs
-* **Type**: select_multiple
-* **Required**: false
-* **Plain Explanation**: If the attendee has any accessibility needs, please select the relevant options.
-
-### **Email** (ID 4: `email`)
-
-* **Label**: Email
-* **Type**: email
-* **Required**: false
-* **Plain Explanation**: Enter the email address of the attendee.
-
-### **Phone** (ID 5: `phone`)
-
-* **Label**: Phone
-* **Type**: text
-* **Required**: false
-* **Plain Explanation**: Enter the phone number of the attendee.
-
-### **Address** (ID 6: `address`)
-
-* **Label**: Address
-* **Type**: text
-* **Required**: false
-* **Plain Explanation**: Enter the physical address of the attendee.
-
-### **Comments** (ID 7: `comments`)
-
-* **Label**: Comments
-* **Type**: note
-* **Required**: false
-* **Plain Explanation**: Enter any additional comments or information about the attendee.
-
-### **Event ID** (ID 8: `event_id`)
-
-* **Label**: Event ID
-* **Type**: number
-* **Required**: true
-* **Plain Explanation**: Enter the unique ID for the event.
-
-### **Session ID** (ID 9: `session_id`)
-
-* **Label**: Session ID
-* **Type**: number
-* **Required**: true
-* **Plain Explanation**: Enter the unique ID for the session.
-
-### **Session Type** (ID 10: `session_type`)
-
-* **Label**: Session Type
-* **Type**: select_one
-* **Required**: false
-* **Plain Explanation**: Select the type of session the attendee is registered for: Track A, Track B, or Track C.
-
-### **Session Time** (ID 11: `session_time`)
-
-* **Label**: Session Time
-* **Type**: time
-* **Required**: true
-* **Plain Explanation**: Enter the start time of the session.
-
-### **Notes** (ID 12: `notes`)
-
-* **Label**: Notes
-* **Type**: text
-* **Required**: false
-* **Plain Explanation**: Enter any additional notes about the session.
-
-### **Attendee ID** (ID 13: `attendee_id`)
-
-* **Label**: Attendee ID
-* **Type**: number
-* **Required**: true
-* **Plain Explanation**: Enter the unique ID for the attendee.
-
-### **Attendance Start Time** (ID 14: `attendance_start_time`)
-
-* **Label**: Attendance Start Time
-* **Type**: select_one
-* **Required**: false
-* **Plain Explanation**: Select the start time of attendance: Onsite or Online.
-
-### **Attendance Status** (ID 15: `attendance_status`)
-
-* **Label**: Attendance Status
-* **Type**: select_multiple
-* **Required**: false
-* **Plain Explanation**: Select the status of attendance: Confirmed, Confirmed - Online, No Show, or Cancelled.
-
-### **Attendance Type** (ID 16: `attendance_type`)
-
-* **Label**: Attendance Type
-* **Type**: select_one
-* **Required**: false
-* **Plain Explanation**: Select the type of attendance: Attendee, Presenter, or Sponsor.
-
-### **Comments** (ID 17: `comments`)
-
-* **Label**: Comments
-* **Type**: note
-* **Required**: false
-* **Plain Explanation**: Enter any additional comments or information about the attendee.
-
-### **Event Date** (ID 18: `event_date`)
-
-* **Label**: Event Date
-* **Type**: date
-* **Required**: true
-* **Plain Explanation**: Enter the date of the event.
-
-### **Start Time** (ID 19: `start_time`)
-
-* **Label**: Start Time
-* **Type**: time
-* **Required**: true
-* **Plain Explanation**: Enter the start time of the event.
-
-### **End Time** (ID 20: `end_time`)
-
-* **Label**: End Time
-* **Type**: time
-* **Required**: true
-* **Plain Explanation**: Enter the end time of the event.
-
-### **Session Date** (ID 21: `session_date`)
-
-* **Label**: Session Date
-* **Type**: date
-* **Required**: true
-* **Plain Explanation**: Enter the date of the session.
-
-### **Start Session Time** (ID 22: `start_session_time`)
-
-* **Label**: Start Session Time
-* **Type**: time
-* **Required**: true
-* **Plain Explanation**: Enter the start time of the session.
-
-### **End Session Time** (ID 23: `end_session_time`)
-
-* **Label**: End Session Time
-* **Type**: time
-* **Required**: true
-* **Plain Explanation**: Enter the end time of the session.
-
-### **Session ID** (ID 24: `session_id`)
-
-* **Label**: Session ID
-* **Type**: number
-* **Required**: true
-* **Plain Explanation**: Enter the unique ID for the session.
-
-### **Attendee Type** (ID 25: `attendee_type`)
-
-* **Label**: Attendee Type
-* **Type**: select_one
-* **Required**: false
-* **Plain Explanation**: Select the type of attendee: New Attendee, Returning Attendee, or Speaker.
-
-### **Session** (ID 26: `session`)
-
-* **Label**: Session
-* **Type**: text
-* **Required**: false
-* **Plain Explanation**: Enter any additional comments or information about the session.
+* State your privacy policy before people submit: how registration data (name, email, phone) will be used, who can see it, and whether it will be shared with sponsors or partner organizations. If you operate in or market to the EU, make sure the data handling aligns with GDPR.
+* Only promise accessibility support you can actually deliver. If sign language interpretation must be requested a minimum number of days in advance, say so clearly so people can still make the request in time.
+* Decide how long you keep registrant data — for example, delete attendee details 90 days after the summit unless you have their consent to keep them for the next event.
+* If sessions are capped, publish the seating policy and tell registrants how they will be notified if a session they chose is full.
+* Confirm the catering and dietary requirements with the venue before the event, and do not assume dietary requests will be met without passing them along.

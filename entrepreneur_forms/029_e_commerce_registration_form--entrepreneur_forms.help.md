@@ -1,27 +1,40 @@
-# e_commerce_registration_form - Help Guide
+# E-Commerce Store Registration — Help Guide
+
 ## Purpose
-The e_commerce registration form is designed to collect essential details from online e-commerce store owners and managers. It is a simple and straightforward form that gathers the necessary information for registering an e-commerce store. The fields included are designed to be easy to fill out, and this guide will explain each field to ensure a smooth and error-free experience.
+
+This form registers new sellers on our e-commerce platform and creates their store account. It is used by entrepreneurs launching a first shop and by existing sellers moving an established store onto the platform. A registration captures who will manage the store, how to reach them, the store's name and any existing web presence, what product categories they plan to sell, how the business is legally structured, and how orders will be fulfilled. Our onboarding team reviews each submission and activates accounts within two business days.
 
 ## How To Complete This Form
 
-1. Fill out this form to register your e-commerce store and provide the required information.
-2. Review each field carefully to ensure accuracy.
-3. Make sure to fill out all required fields.
-4. Submit the form once you have completed all the necessary information.
+1. Enter your full name as the store's main contact.
+2. Add the email address for your account, order alerts, and payout updates.
+3. If you already sell online, link your existing store or social page; new sellers can skip this.
+4. Give your store a name — the one customers will see in search results.
+5. Select every product category you plan to sell.
+6. Tell us how your business is registered (or "Not yet registered" if you're pre-launch).
+7. Choose how orders will be fulfilled — self-shipping, dropshipping, 3PL, local, or digital.
+8. Accept the seller terms to finish registration.
 
 ## Field-by-Field Explanation
 
-* **User Info** (`user_info`, text, optional): This field is for providing general information about the user registering the e-commerce store. Please enter any relevant details about the store owner or manager.
-* **Contact Info** (`contact_info`, text, optional): Enter the contact information for the store, such as phone numbers, email addresses, or physical addresses.
-* **Billing Info** (`billing_info`, text, optional): Provide billing information for the store, including any relevant payment details.
-* **E-Commerce Store Info** (`e_commerce_store_info`, text, optional): Enter details about the e-commerce store, such as its name, URL, or other relevant information.
-* **Product Info** (`product_info`, text, optional): If applicable, provide information about the products sold or services offered by the store.
-* **Agreement** (`agreement`, text, optional): Enter any agreement or terms of service related to the store.
-* **Shipping Info** (`shipping_info`, text, optional): Provide shipping details for the store, including any relevant information about shipping policies or practices.
+* **Your Full Name** (`user_info`, text, required): The person we contact about the account and payouts.
+* **Email Address** (`contact_info`, email, required): Your login identity and where all platform notifications go.
+* **Existing Store or Social Page Link** (`store_url`, text, optional): Helps reviewers verify your selling history and speed up approval.
+* **Store Name** (`e_commerce_store_info`, text, required): Your public-facing shop name on the platform.
+* **What Will You Sell?** (`product_info`, select_multiple, required): Category selection places your store correctly and sets applicable commission rates.
+* **Business Registration Type** (`billing_info`, select_one, optional): Sole proprietorship, LLC, corporation, partnership, not yet registered, or other. Required eventually for payouts, optional at sign-up.
+* **How Will Orders Be Fulfilled?** (`shipping_info`, select_one, optional): Your fulfillment model determines shipping settings we pre-configure for you.
+* **Platform Terms Agreement** (`agreement`, select_one, required): Confirms acceptance of seller terms, commission schedule, and prohibited-items policy.
 
 ## Tips
-- Make sure to fill out all required fields carefully and accurately.
-- Double-check your information before submitting the form.
-- If you have any questions or concerns, feel free to contact us at form@gic.mx.
-- You can modify this form to suit your needs, and we encourage you to do so.
-- Remember to give credit if you derive or modify this form for your use.
+
+* Register with a business email rather than a personal one — it survives staff changes and looks professional on order notifications.
+* Pick categories carefully: commissions differ per category, and misclassified stores get flagged at review.
+* "Not yet registered" is fine to start, but payout activation will require tax details once you're selling.
+
+## Before publishing
+
+* This form intentionally does NOT collect bank account or card numbers — route payment setup through your secure payout provider after approval; never add financial fields here.
+* The terms agreement references seller terms: publish those terms (including commission rates and prohibited items) at the linked location before enabling this form, otherwise you're collecting acceptances of nothing.
+* For regulated marketplaces this form alone isn't KYC — it collects no tax IDs or incorporation documents. Attach document collection before treating registrations as verified businesses.
+* You'll be storing personal data (names, emails) and business details: state your retention period and privacy practices in a notice near the form.

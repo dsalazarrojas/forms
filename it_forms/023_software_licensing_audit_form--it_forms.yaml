@@ -1,201 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: software_licensing_audit_form
+    title: Software Licensing Audit Form
     pages:
     - id: 1
-      name: software_licensing_audit_form_1
-      label: software_licensing_audit
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the full name of your organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: We will use this address to follow up about the audit.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional. Provide a number if you prefer to be reached by phone.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements_2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false
     - id: 4
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements_2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: audit_scope
+      label: Audit Scope
+      hint: Describe which products, systems, or departments this audit covers.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements_3
-      hint: null
-      type: date
+      name: software_vendor
+      label: Software Vendor
+      hint: Enter the name of the vendor whose software is being audited.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements_4
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: license_type
+      label: License Type
+      hint: Select the type of license or agreement in place.
+      type: select_one
+      options:
+      - Perpetual
+      - Subscription
+      - Volume licensing
+      - Open source
+      - Other
+      required: true
     - id: 7
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements_5
-      hint: null
-      type: note
+      name: licensed_seats
+      label: Number of Licensed Seats
+      hint: Enter how many seats, users, or licenses the agreement covers.
+      type: number
       options: []
       required: false
     - id: 8
-      name: software_licensing_audit_form_1
-      label: email_address
-      hint: null
-      type: email
+      name: license_reference
+      label: License Key or Reference
+      hint: Enter the license key, PO number, or contract reference if available.
+      type: text
       options: []
       required: false
     - id: 9
-      name: software_licensing_audit_form_1
-      label: phone_number
-      hint: null
-      type: text
+      name: expiration_date
+      label: License Expiration Date
+      hint: Enter the date the license or agreement expires, if known.
+      type: date
       options: []
       required: false
     - id: 10
-      name: software_licensing_audit_form_1
-      label: company_name
-      hint: null
-      type: text
-      options: []
+      name: deployment_status
+      label: Deployment Status
+      hint: Select the current status of this software in your environment.
+      type: select_one
+      options:
+      - Actively used
+      - Installed but unused
+      - Needs renewal
+      - Being decommissioned
       required: false
     - id: 11
-      name: software_licensing_audit_form_1
-      label: license_number
-      hint: null
+      name: issue_description
+      label: Describe Any Issues
+      hint: Describe any licensing or compliance issues you have identified.
       type: text
       options: []
       required: false
     - id: 12
-      name: software_licensing_audit_form_1
-      label: issue_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: software_licensing_audit_form_1
-      label: issue_status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 14
-      name: software_licensing_audit_form_1
-      label: issue_status_1
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add any other details relevant to this audit.
       type: note
       options: []
-      required: false
-    - id: 15
-      name: software_licensing_audit_form_1
-      label: issue_status_2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: software_licensing_audit_form_1
-      label: issue_status_3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: software_licensing_audit_form_1
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: submit
-      label: submit
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements_6
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements_7
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements_8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements_9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements_10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements_11
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: software_licensing_audit_form_1
-      label: software_licensing_agreements_12
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false

@@ -1,6 +1,6 @@
-# Clil Course Evaluation - Help Guide
+# CLIL Course Evaluation - Help Guide
 ## Purpose
-The Clil Course Evaluation form is designed to gather feedback on the course's effectiveness and quality. Your responses will help Clil improve its courses and services.
+The CLIL Course Evaluation form collects feedback from participants who completed a Content and Language Integrated Learning (CLIL) course, so the course team can judge what worked and what to change. It gathers the participant's course details and their ratings of satisfaction, content quality, instructor quality, pacing, materials, and engagement, plus open-ended comments on the best aspects and suggested improvements. The course coordinator reviews the answers to plan future sessions and to share aggregate feedback with instructors.
 
 ## How To Complete This Form
 1. Provide your personal details in the **Participant Information** section.
@@ -54,4 +54,11 @@ The Clil Course Evaluation form is designed to gather feedback on the course's e
 ### Additional Comments
 • **Additional Comments or Suggestions** (Optional): Provide any additional comments or suggestions.
 
-By completing this form, you're helping Clil improve its courses and services. Your feedback is greatly appreciated!
+By completing this form, you're helping improve the CLIL course. Your feedback is greatly appreciated!
+
+## Before Publishing
+
+- Decide whether the participant's name and email are really needed: if the evaluation is meant to be anonymous, remove or make optional those fields so people answer honestly, and tell participants how their answers will (or will not) be linked to them.
+- Make clear how ratings will be used before you collect them: tell participants whether feedback is shared with instructors, aggregated, or used only internally, and keep to that promise.
+- These ratings are participant opinions, not a measured assessment of learning outcomes. Do not present satisfaction scores as proof of teaching quality or language-proficiency gains, and avoid quoting them as formal course accreditation evidence.
+- Consider adding a short note that individual comments may be shared (anonymized) with instructors, so reviewers and instructors both know what to expect.

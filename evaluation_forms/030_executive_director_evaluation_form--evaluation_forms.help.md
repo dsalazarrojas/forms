@@ -1,31 +1,36 @@
-# executive_director_evaluation_form - Help Guide
+# Executive Director Performance Evaluation - Help Guide
+
 ## Purpose
-The executive director evaluation form is used to collect feedback and ratings on the performance of the executive director. This form helps to evaluate the executive director's leadership skills, job performance, and overall effectiveness in their role. It's essential to fill out this form accurately and honestly to provide valuable insights for future development and growth opportunities.
+Board members use this form to evaluate the executive director's performance over the past review period. Each submission records who was evaluated, when the evaluation was completed, a 1-to-10 overall score, and written comments explaining that score. The board chair compiles all submissions ahead of the annual review meeting, where results inform goal-setting and, if applicable, compensation discussions. One form should be completed per board member per review period unless your governance policy says otherwise.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the executive director's name in the "Executive Director's Name" field.
-2. Fill in the "Job Title" field with the executive director's current job title.
-3. Select the evaluation date in the "Evaluation Date" field.
-4. Choose the time of the evaluation in the "Evaluation Time" field.
-5. Rate the executive director's performance on a scale from 1 to 10 in the "Evaluation Score" field.
-6. Provide any additional comments or feedback in the "Evaluation Comments" field.
-7. Enter the executive director's email address in the "Email" field.
-8. Enter the executive director's phone number in the "Phone" field.
+1. Enter the **Executive Director Name** of the person being evaluated.
+2. Record **Your Role on the Board** so compiled results show each evaluation's source.
+3. Enter the **Evaluation Date** you completed the form (required); add the **Evaluation Time** if desired.
+4. Give an **Overall Evaluation Score** as a whole number from 1 to 10 (required).
+5. Use **Evaluation Comments** to justify your score with concrete examples from the review period.
+6. Leave **Your Email** and **Your Phone Number** so the board chair can ask clarifying questions before the review meeting.
 
 ## Field-by-Field Explanation
-* **Executive Director's Name** (executive_director_name, text, required: false): Enter the name of the executive director being evaluated.
-* **Job Title** (job_title, text, required: false): Fill in the current job title of the executive director.
-* **Evaluation Date** (evaluation_date, date, required: false): Select the date the evaluation is being conducted.
-* **Evaluation Time** (evaluation_time, time, required: false): Choose the time of day when the evaluation is being conducted.
-* **Evaluation Score** (evaluation_score, number, required: false): Rate the executive director's performance on a scale from 1 to 10.
-* **Evaluation Comments** (evaluation_comments, note, required: false): Provide any additional comments or feedback for the executive director.
-* **Email** (email, email, required: false): Enter the executive director's email address.
-* **Phone** (phone, text, required: false): Enter the executive director's phone number.
+
+* **Executive Director Name (Text, Required)**: The full name of the executive director being evaluated.
+* **Your Role on the Board (Text, Optional)**: Your position on the board — Board Chair, Treasurer, Secretary, At-Large Member, and so on.
+* **Evaluation Date (Date, Required)**: The date you completed this evaluation, which anchors it to the correct review cycle.
+* **Evaluation Time (Time, Optional)**: Time of day you completed the form, in HH:MM.
+* **Overall Evaluation Score (Number, Required)**: A whole number from 1 (does not meet expectations) to 10 (far exceeds expectations).
+* **Evaluation Comments (Text, Optional)**: Narrative support for your score — leadership, financial stewardship, staff management, fundraising, and progress on the strategic plan.
+* **Your Email (Email, Optional)**: Contact address used by the board chair solely for follow-up on this evaluation.
+* **Your Phone Number (Text, Optional)**: Contact number with area code for clarifying questions.
 
 ## Tips
-* Please fill out this form accurately and honestly to provide valuable insights for future development and growth opportunities.
-* Make sure to keep the evaluation score between 1 and 10.
-* Use the "Evaluation Comments" field to provide specific examples or feedback for the executive director.
-* If you are unsure about any field, ask your supervisor or HR representative for guidance.
+
+* Ground your score in events from the entire review period, not just recent weeks.
+* If your score falls at either extreme, the comments section becomes especially important — explain the evidence behind it.
+* Complete the form before the review meeting so the chair has time to compile results.
+* Ask the board chair, not the executive director, if you are unsure how to answer a question.
+
+## Before Publishing
+- Decide whether individual board members submit separately or the executive committee submits one consolidated response, and say which on the cover email. Mixed approaches produce double-counted scores.
+- Be explicit about confidentiality. This form records the evaluator's role and contact details, so tell participants exactly who can read their submissions before they fill it in.
+- Route any compensation consequences through your bylaws and conflict-of-interest policy. This form documents performance input; it does not by itself authorize contract changes, and nothing here should be presented as legal advice or a legally sufficient review process.
+- Keep the 1-to-10 scale consistent across the whole review cycle. Scores collected on a different scale cannot be compared year over year.

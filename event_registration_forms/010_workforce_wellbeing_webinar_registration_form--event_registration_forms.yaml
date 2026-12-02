@@ -1,186 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: workforce_wellbeing_webinar_registration_form
+    title: Workforce Wellbeing Webinar Registration Form
     pages:
     - id: 1
-      name: first_page
+      name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on your registration confirmation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it appears on your registration confirmation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: We will send the webinar link, reminders, and follow-up resources to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: company
-      label: Company
-      hint: null
+      name: phone
+      label: Phone (Optional)
+      hint: Only include this if we may contact you by phone about last-minute schedule changes.
       type: text
       options: []
       required: false
     - id: 5
-      name: department
-      label: Department
-      hint: null
+      name: company
+      label: Company
+      hint: Optional. Add your employer if your organization is running or paying for this webinar.
       type: text
       options: []
       required: false
     - id: 6
       name: job_title
       label: Job Title
-      hint: null
+      hint: Optional. Helps the presenters tailor examples to the audience.
       type: text
       options: []
       required: false
     - id: 7
-      name: time_zone
-      label: Time Zone
-      hint: null
-      type: select_one
-      options:
-      - UTC-0 (Zulu)
-      - UTC+1
-      - UTC+2
-      - UTC+8
-      - UTC+12
-      - UTC+16
-      required: false
-    - id: 8
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: department
+      label: Department
+      hint: Optional. Helps us understand which teams are attending.
       type: text
       options: []
       required: false
+    - id: 8
+      name: preferred_session
+      label: Preferred Session
+      hint: Choose the session you plan to attend. Exact start times are confirmed after registration.
+      type: select_one
+      options:
+      - Morning Session (9:00-10:00)
+      - Afternoon Session (13:00-14:00)
+      - Evening Session (17:00-18:00)
+      - No Preference
+      required: true
+    - id: 9
+      name: time_zone
+      label: Time Zone
+      hint: Pick the time zone you will be in during the webinar so we can send the correct local start time.
+      type: select_one
+      options:
+      - UTC-8 (Pacific Time)
+      - UTC-7 (Mountain Time)
+      - UTC-6 (Central Time)
+      - UTC-5 (Eastern Time)
+      - UTC+0 (Greenwich Mean Time)
+      - UTC+1 (Central European Time)
+      - UTC+5:30 (India Standard Time)
+      - UTC+8 (China Standard Time)
+      - UTC+9 (Japan Standard Time)
+      - UTC+10 (Australian Eastern Time)
+      required: true
+    - id: 10
+      name: topic_interests
+      label: Topics You Would Like Covered
+      hint: Select all that interest you so we can prioritize the content and Q&A.
+      type: select_multiple
+      options:
+      - Stress Management
+      - Sleep and Rest
+      - Mental Health Support
+      - Work-Life Balance
+      - Financial Wellbeing
+      - Nutrition and Physical Activity
+      required: false
     - id: 11
-      name: job_description
-      label: Job Description
-      hint: null
+      name: questions
+      label: Questions You Would Like Us to Address
+      hint: Optional. A few words is enough; the Q&A panel will try to cover common themes.
       type: text
       options: []
       required: false
     - id: 12
-      name: job_function
-      label: Job Function
-      hint: null
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Optional. Tell us if you need captions, a sign-language interpreter, or another accommodation.
       type: text
       options: []
       required: false
     - id: 13
-      name: job_category
-      label: Job Category
-      hint: null
-      type: text
-      options: []
+      name: how_heard
+      label: How Did You Hear About This Webinar?
+      hint: Optional. Helps us improve our outreach.
+      type: select_one
+      options:
+      - Email Invitation
+      - Manager or Colleague
+      - Social Media
+      - Intranet or Newsletter
+      - Other
       required: false
     - id: 14
-      name: manager
-      label: Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: reporting_manager
-      label: Reporting Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: job_family
-      label: Job Family
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: job_grade
-      label: Job Grade
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: manager_title
-      label: Manager Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: team
-      label: Team
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: job_group
-      label: Job Group
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: region
-      label: Region
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: country
-      label: Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: language
-      label: Language
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: company_code
-      label: Company Code
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: contact_consent
+      label: Contact Consent
+      hint: Confirm we may email you the webinar link, reminders, and follow-up resources.
+      type: select_one
+      options:
+      - Yes, I Consent
+      - No, I Do Not Consent
+      required: true

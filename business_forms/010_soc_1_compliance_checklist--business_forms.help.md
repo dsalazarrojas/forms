@@ -1,34 +1,23 @@
-# soc-1-compliance-checklist - Help Guide
+# SOC 1 Compliance Readiness Checklist - Help Guide
 ## Purpose
-This form is used to assess and report on compliance with social media marketing regulations. It is intended for teams or departments who need to monitor and enforce compliance with these regulations.
+This checklist helps a service organization prepare for a SOC 1 examination by documenting controls relevant to financial reporting. It is used by control owners, internal audit, or compliance teams to record each control objective, what the control does, who owns it, how often it runs, and whether evidence shows it operated effectively during the period. It supports readiness tracking and gap remediation before an external auditor is engaged.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Fill out the "Assessment Date" field with the date of the assessment.
-2. Answer the "Risk Assessment" question with the results of your assessment. Select "Yes" if the assessment indicates a risk, "No" if it does not.
-3. Enter any audit findings in the "Audit Finding" field.
-4. If you have identified multiple audit findings, list them in the "Audit Findings" field.
-5. Fill out the "Control Environment" field with a description of the control environment.
-6. Answer the "Audit Finding 1", "Audit Findings", "Risk Assessment 1", "Risk Assessment 2", "Risk Assessment 3", and "Risk Assessment" fields as needed.
-7. Finally, fill out the "Risk Assesments" and "Assessment 1" fields as needed.
+Enter the assessment date, your name, and the system or service in scope. Describe the control environment and then add one entry at a time for each control: objective, activity, owner, frequency, and your effectiveness assessment. Check the types of evidence available and describe any findings or gaps, adding a remediation plan with owner and target date where needed.
 
 ## Field-by-Field Explanation
-* **Assessment Date**: Enter the date of the assessment.
-* **Risk Assessment**: Answer with "Yes" if the assessment indicates a risk, "No" if it does not.
-* **Audit Finding**: Enter any audit findings here.
-* **Audit Findings**: If you have multiple audit findings, list them here.
-* **Control Environment**: Describe the control environment.
-* **Audit Finding 1**: Answer with "Yes" if the finding indicates a risk, "No" if it does not.
-* **Audit Findings**: List any additional audit findings here.
-* **Risk Assessment 1**: Answer with "Yes" if the assessment indicates a risk, "No" if it does not.
-* **Risk Assessment 2**: Answer with "Yes" if the assessment indicates a risk, "No" if it does not.
-* **Risk Assessment 3**: Answer with "Yes" if the assessment indicates a risk, "No" if it does not.
-* **Risk Assesments**: List any additional risk assessments here.
-* **Assessment 1**: Answer with "Yes" if the assessment indicates a risk, "No" if it does not.
+* **Assessment Date** (`assessment_date`, `date`, required): The date you performed this readiness review.
+* **Reviewer Name** (`reviewer_name`, `text`, required): The person accountable for the entries on this checklist.
+* **System or Service in Scope** (`system_or_service`, `text`, required): The in-scope service, application, or process that affects user entities' financial reporting.
+* **Control Environment Description** (`control_environment`, `text`, optional): High-level context on governance, roles, and control culture for this service.
+* **Control Objective** (`control_objective`, `text`, required): The objective the control is intended to achieve.
+* **Control Activity** (`control_activity`, `text`, required): The specific action performed, such as reconciliations, approvals, or access reviews.
+* **Control Owner** (`control_owner`, `text`, required): The individual or role responsible for executing the control.
+* **Control Frequency** (`control_frequency`, `select_one`, required): How often the control operates - Daily, Weekly, Monthly, Quarterly, or Annually.
+* **Operating Effectiveness** (`operating_effectiveness`, `select_one`, required): Your assessment from Operating Effectively to Not Tested.
+* **Evidence Available** (`evidence_available`, `select_multiple`, optional): The documentation you can produce, such as logs or signed approvals; choose No Evidence Yet if still being collected.
+* **Findings and Gaps** (`findings`, `text`, optional): Exceptions or areas needing improvement identified during the review.
+* **Remediation Plan** (`remediation_plan`, `text`, optional): Action, owner, and due date to close any gaps before the audit period.
 
-## Tips
-* Make sure to answer all required fields.
-* Double-check your responses for accuracy.
-* If a field is not applicable, enter "N/A".
-* If you have any further questions or concerns, please contact your supervisor or department lead.
+## Before Publishing
+This checklist is an internal readiness tool and does not certify SOC 1 compliance or replace an independent service auditor's examination under SSAE 18. Before publishing, confirm the control objectives and scope match what your auditor expects for SOC 1 Type I or Type II and remove any language that promises certification. Ensure control descriptions and evidence notes are accurate and complete, restrict access to sensitive control details, and have qualified compliance or audit personnel review the checklist before relying on it for readiness decisions.

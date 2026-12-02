@@ -4,95 +4,120 @@ inputSchema:
     title: Social Media Post Request Form
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name as the point of contact for this request
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
+      name: requester_email
+      label: Requester Email
+      hint: Work email where the marketing team can reach you with questions
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: form_subtitle
-      label: Form Subtitle
-      hint: null
+      name: department
+      label: Department or Team
+      hint: e.g., Sales, HR, Product, Community Outreach
       type: text
       options: []
       required: false
     - id: 4
-      name: form_subtitle
-      label: Form Subtitle
-      hint: null
+      name: post_title
+      label: Post Title or Headline
+      hint: Working title for internal tracking — not always published verbatim
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: social_media_channel
-      label: Social Media Channel
-      hint: null
+      name: social_media_platforms
+      label: Target Platforms
+      hint: Select all platforms where you want this post to appear
       type: select_multiple
       options:
-      - None
-      - Other
-      required: false
+      - Instagram
+      - Facebook
+      - X (Twitter)
+      - LinkedIn
+      - TikTok
+      - YouTube
+      - Pinterest
+      required: true
     - id: 6
-      name: request_date
-      label: Request Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: post_objective
+      label: Post Objective
+      hint: What should this post achieve?
+      type: select_one
+      options:
+      - Promote event or campaign
+      - Announce news or update
+      - Drive traffic to website
+      - Increase engagement or followers
+      - Celebrate achievement or milestone
+      - Other
+      required: true
     - id: 7
-      name: request_time
-      label: Request Time
-      hint: null
-      type: time
+      name: post_copy
+      label: Post Copy or Draft Text
+      hint: Paste the exact wording you want, or key points for the copywriter to refine
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: form_description
-      label: Form Description
-      hint: null
+      name: link_url
+      label: Link or Call to Action URL
+      hint: Full URL to include in the post, if any — leave blank if none
       type: text
       options: []
       required: false
     - id: 9
-      name: form_tags
-      label: Form Tags
-      hint: null
+      name: hashtags_mentions
+      label: Hashtags or Accounts to Mention
+      hint: e.g., #Campaign2026 @partnerhandle — or write None
       type: text
       options: []
       required: false
     - id: 10
-      name: requester_name
-      label: Requester Name
-      hint: null
+      name: visual_assets_link
+      label: Visual Assets Link
+      hint: Link to Drive, Dropbox, or DAM folder with images or video — or write None
       type: text
       options: []
       required: false
     - id: 11
-      name: partner_name
-      label: Partner Name
-      hint: null
-      type: text
+      name: preferred_publish_date
+      label: Preferred Publish Date
+      hint: Earliest date this post can go live
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: partner_email
-      label: Partner Email
-      hint: null
-      type: email
+      name: preferred_publish_time
+      label: Preferred Publish Time
+      hint: Preferred time of day, if time-sensitive
+      type: time
       options: []
       required: false
     - id: 13
-      name: partner_phone
-      label: Partner Phone
-      hint: null
+      name: target_audience
+      label: Target Audience
+      hint: Who is this post for? e.g., current customers, job seekers, local community
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: approval_contact
+      label: Final Approver Name
+      hint: Person who must approve the post before it is published, if different from you
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the social team should know, such as legal review or timing constraints
       type: text
       options: []
       required: false

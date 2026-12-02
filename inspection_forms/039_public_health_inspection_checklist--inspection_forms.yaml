@@ -5,184 +5,88 @@ inputSchema:
     pages:
     - id: 1
       name: facility_name
-      label: facility_name
-      hint: null
+      label: Facility Name
+      hint: Official name of the facility being inspected, as it appears on its permit or license.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: date_of_inspection
-      label: date_of_inspection
-      hint: null
+      label: Date of Inspection
+      hint: The date the inspection is being performed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: facility_type
-      label: facility_type
-      hint: null
+      label: Facility Type
+      hint: Select the type of facility being inspected.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Restaurant
+      - Retail Food
+      - Grocery Store
+      - Childcare
+      - School
+      - Other
+      required: true
     - id: 4
       name: facility_address
-      label: facility_address
-      hint: null
+      label: Facility Address
+      hint: Street address of the facility being inspected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: facility_phone
-      label: facility_phone
-      hint: null
+      label: Facility Phone
+      hint: Primary phone number on file for the facility.
       type: text
       options: []
       required: false
     - id: 6
       name: facility_email
-      label: facility_email
-      hint: null
+      label: Facility Email
+      hint: Primary email address on file for the facility, if one is available.
       type: email
       options: []
       required: false
     - id: 7
-      name: facilities_previous_inspection
-      label: facilities_previous_inspection
-      hint: null
+      name: had_previous_inspection
+      label: Has the Facility Been Inspected Before?
+      hint: Select Yes if this facility has a prior inspection on record.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 8
-      name: facilities_previous_inspection_date
-      label: facilities_previous_inspection_date
-      hint: null
+      name: previous_inspection_date
+      label: Date of Previous Inspection
+      hint: When the most recent prior inspection took place. Leave blank if the facility has no inspection history.
       type: date
       options: []
       required: false
     - id: 9
-      name: facilities_previous_inspection_score
-      label: facilities_previous_inspection_score
-      hint: null
+      name: previous_inspection_score
+      label: Previous Inspection Score
+      hint: The score or grade awarded at the most recent inspection, if one was given.
       type: number
       options: []
       required: false
     - id: 10
-      name: facilities_previous_inspection_comments
-      label: facilities_previous_inspection_comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: previous_inspection_critical_items
+      label: Critical Violations at Previous Inspection
+      hint: Were any critical violations documented during the most recent inspection?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: facilities_previous_inspection_critical_items
-      label: facilities_previous_inspection_critical_items
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: facilities_previous_inspection_critical_items_score
-      label: facilities_previous_inspection_critical_items_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: facilities_previous_inspection_critical_items_comments
-      label: facilities_previous_inspection_critical_items_comments
-      hint: null
+      name: previous_inspection_comments
+      label: Comments on Inspection History
+      hint: Notes on prior findings, open violations, or context the inspector should know before starting.
       type: note
-      options: []
-      required: false
-    - id: 14
-      name: facilities_previous_inspection_critical_items_scores
-      label: facilities_previous_inspection_critical_items_scores
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: facilities_previous_inspection_critical_items_scores_score
-      label: facilities_previous_inspection_critical_items_scores_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: facilities_previous_inspection_critical_items_scores_comments
-      label: facilities_previous_inspection_critical_items_scores_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: facilities_previous_inspection_critical_items_scores_comments
-      label: facilities_previous_inspection_critical_items_scores_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: facilities_previous_inspection_critical_items_scores_comment
-      label: facilities_previous_inspection_critical_items_scores_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: facilities_previous_inspection_critical_items_scores_comment
-      label: facilities_previous_inspection_critical_items_scores_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: facilities_previous_inspection_critical_items_scores_comment
-      label: facilities_previous_inspection_critical_items_scores_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: facilities_previous_inspection_critical_items_scores_score2
-      label: facilities_previous_inspection_critical_items_scores_score2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: facilities_previous_inspection_critical_items_scores_comment2
-      label: facilities_previous_inspection_critical_items_scores_comment2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: facilities_previous_inspection_critical_items_scores_score3
-      label: facilities_previous_inspection_critical_items_scores_score3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: facilities_previous_inspection_critical_items_scores_comment3
-      label: facilities_previous_inspection_critical_items_scores_comment3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: facilities_previous_inspection_critical_items_scores_comment4
-      label: facilities_previous_inspection_critical_items_scores_comment4
-      hint: null
-      type: text
       options: []
       required: false

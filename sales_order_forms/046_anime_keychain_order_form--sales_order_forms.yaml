@@ -34,28 +34,28 @@ inputSchema:
     - id: 5
       name: city
       label: City
-      hint: null
+      hint: The city for delivery
       type: text
       options: []
       required: true
     - id: 6
       name: state
       label: State or Province
-      hint: null
+      hint: The state or province for delivery
       type: text
       options: []
       required: true
     - id: 7
       name: zip_code
       label: ZIP or Postal Code
-      hint: null
+      hint: The ZIP or postal code for delivery
       type: text
       options: []
       required: true
     - id: 8
       name: country
       label: Country
-      hint: null
+      hint: The country for delivery
       type: text
       options: []
       required: true
@@ -90,7 +90,7 @@ inputSchema:
     - id: 11
       name: keychain_style
       label: Keychain Style
-      hint: null
+      hint: What material and finish you want for the keychain
       type: select_one
       options:
       - Acrylic Charm
@@ -105,7 +105,7 @@ inputSchema:
     - id: 12
       name: keychain_size
       label: Keychain Size
-      hint: null
+      hint: How large you want the keychain
       type: select_one
       options:
       - Small - 1 inch
@@ -151,7 +151,7 @@ inputSchema:
     - id: 17
       name: shipping_method
       label: Shipping Method
-      hint: null
+      hint: How quickly you want your order shipped
       type: select_one
       options:
       - Standard Shipping - 5-7 Days
@@ -163,18 +163,18 @@ inputSchema:
     - id: 18
       name: shipping_cost
       label: Shipping Cost
-      hint: Calculated at checkout
+      hint: Optional - enter the shipping cost if you were quoted one
       type: number
       options: []
       required: false
     - id: 19
       name: gift_order
       label: Is This a Gift Order
-      hint: null
+      hint: Whether the order is a gift
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 20
       name: gift_message
@@ -186,7 +186,7 @@ inputSchema:
     - id: 21
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: How you plan to pay; payment details are collected securely at checkout
       type: select_one
       options:
       - Credit Card
@@ -197,38 +197,6 @@ inputSchema:
       - Bank Transfer
       required: true
     - id: 22
-      name: card_type
-      label: Card Type
-      hint: If paying by card
-      type: select_one
-      options:
-      - Visa
-      - MasterCard
-      - American Express
-      - Discover
-      required: false
-    - id: 23
-      name: card_number
-      label: Card Number
-      hint: Enter card number
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: expiration_date
-      label: Expiration Date
-      hint: MM-YYYY
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: cvv
-      label: Security Code
-      hint: CVV on back of card
-      type: text
-      options: []
-      required: false
-    - id: 26
       name: billing_address
       label: Billing Address
       hint: If different from shipping
@@ -245,14 +213,14 @@ inputSchema:
     - id: 28
       name: order_total
       label: Order Total
-      hint: Including tax and shipping
+      hint: Optional - enter the confirmed total including tax and shipping, if known
       type: number
       options: []
       required: false
     - id: 29
       name: terms_acceptance
       label: I Accept the Terms and Conditions
-      hint: null
+      hint: You must accept the terms to place an order
       type: select_one
       options:
       - Yes I Accept
@@ -284,7 +252,7 @@ inputSchema:
     - id: 33
       name: order_date
       label: Order Date
-      hint: null
+      hint: The date you place the order
       type: date
       options: []
       required: true

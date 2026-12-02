@@ -1,43 +1,26 @@
-# process_effectiveness_evaluation_survey - Help Guide
-## Purpose
+# Process Effectiveness Evaluation Survey — Help Guide
 
-The "process_effectiveness_evaluation_survey" form is designed to evaluate the effectiveness of business processes within an organization. It aims to assess respondents' awareness of the current workflow, its impact, and potential improvements to enhance overall efficiency and productivity.
+## Purpose
+This survey evaluates how effectively the organization's current workflow supports the people who run it every day. It is aimed at employees working inside the workflow, and it collects their awareness of the process, its observed impact on their work, how often collaboration issues slow them down, and their concrete improvement ideas. Process owners use the results to decide which workflow changes to prioritize in the next revision cycle, grouped by team so patterns are visible without exposing individuals.
 
 ## How To Complete This Form
-
-1. Start by reading the introduction, which provides context for the survey questions.
-2. Select the name of your team lead from the dropdown menu in **What is the name of your team lead?**.
-3. Choose your level of awareness of the current workflow in **How aware are you about the current workflow?**.
-4. Answer the question **How has the current workflow impacted your work?** in a text field.
-5. Provide suggestions for process improvements in **What improvements would you suggest for the current workflow?**.
-6. Rate your level of team collaboration in **How does team collaboration impact your work?**.
-7. If you have any feedback, type it in **Is there any feedback you would like to share?** (optional).
-8. If you've completed this survey before, provide the date and time of your last survey in **When was your last survey?** and **Time of last survey** (optional).
-9. Finally, enter your email address in **Email of last survey**.
+1. Enter your team lead's name so results can be grouped by team.
+2. Rate how well you understand the current workflow, then describe its real effect on your day-to-day work with a specific example if you can.
+3. Tell us how often collaboration issues — hand-offs, unclear ownership, waiting on others — slow you down.
+4. Add the improvement that would help you most, plus any other feedback.
+5. Optionally note when you started under the current workflow and leave contact details if you want a follow-up conversation.
 
 ## Field-by-Field Explanation
+* **About This Survey** — Intro note explaining the goal and rough time commitment.
+* **Your Team Lead** — The person leading your team today; used only to group results, not to evaluate anyone.
+* **Awareness of the Current Workflow** — Four-level self-rating from Not At All Aware to Very Aware; honest low scores are valuable signals that documentation needs work.
+* **Workflow Impact on Your Work** — Free-text description of what the workflow speeds up or slows down, ideally with a recent example.
+* **Suggested Improvements** — The single change that would save you the most time or frustration.
+* **How Often Collaboration Issues Slow You Down** — Frequency scale from Never to Always covering hand-off delays and unclear ownership.
+* **Additional Feedback** — Open box for anything the earlier questions missed.
+* **Date You Started Using the Current Workflow** — Helps distinguish newcomer friction from problems veterans still face.
+* **Preferred Time for a Follow-Up Conversation** — Optional time-of-day preference if you agree to discuss your answers.
+* **Email Address** — Only needed if you requested follow-up or want the results summary.
 
-* **Introduction**: A brief introduction to the survey purpose and context.
-* **What is the name of your team lead?** (`select_one`): Choose the name of your team lead from the dropdown menu.
-* **How aware are you about the current workflow?** (`select_multiple`): Rate your level of awareness about the current workflow.
-	+ Not at all
-	+ Somewhat
-	+ Highly
-	+ Very highly
-* **How has the current workflow impacted your work?** (`text`): Describe the impact of the current workflow on your work.
-* **What improvements would you suggest for the current workflow?** (`text`): Provide suggestions for process improvements.
-* **How does team collaboration impact your work?** (`select_one`): Rate the level of team collaboration in your work.
-	+ Rarely
-	+ Somewhat
-	+ Highly
-	+ Very highly
-* **Is there any feedback you would like to share?** (`note`): Type any feedback or comments about the survey or process.
-* **When was your last survey?** (`date`): Enter the date of your last survey.
-* **Time of last survey** (`time`): Provide the time of your last survey (optional).
-* **Email of last survey** (`email`): Enter your email address associated with the survey response.
-
-## Tips
-
-* Please answer the questions as honestly and accurately as possible.
-* If you have completed this survey before, please provide the required metadata to help track your responses.
-* If you have any feedback or suggestions, feel free to share them in the **Is there any feedback you would like to share?** field.
+## Before publishing
+Share the current workflow documentation (or a link to it) before launch — measuring awareness without giving people access to the documented process produces noise, not insight. Decide whether responses are anonymous and state that clearly; if results are grouped by team lead, tell participants exactly who will see team-level data so nobody fears individual blame. Free-text answers should stay free of customer names and confidential figures — say so in the invitation. Name the process owner who will review results, publish a summary, and map at least the top suggestion to an action or an explicit "not now, because…". This survey captures employee perception of process effectiveness; it is not a performance evaluation of any individual and must not be used as evidence in personnel decisions.

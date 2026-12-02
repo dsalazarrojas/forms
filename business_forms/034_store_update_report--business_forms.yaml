@@ -1,118 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: store_update_report
+    title: Store Update Report
     pages:
     - id: 1
       name: store_name
       label: Store Name
-      hint: null
+      hint: Enter the name of the store
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: location
-      label: store_location
-      hint: null
+      name: store_location
+      label: Store Location
+      hint: Enter the city or branch address
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: date
-      label: report_date
-      hint: null
+      name: report_date
+      label: Report Date
+      hint: Select the date this report covers
       type: date
       options: []
       required: true
     - id: 4
-      name: time
-      label: time
-      hint: null
+      name: report_time
+      label: Report Time
+      hint: Enter the time of this update, if relevant
       type: time
       options: []
       required: false
     - id: 5
-      name: sales
-      label: sales
-      hint: null
-      type: number
+      name: store_manager
+      label: Store Manager
+      hint: Enter the name of the manager on duty
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: profit
-      label: profit
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: update_type
+      label: Type of Update
+      hint: Select the category that best describes this update
+      type: select_one
+      options:
+      - Daily operations summary
+      - Inventory update
+      - Staffing update
+      - Sales and promotions
+      - Maintenance or facilities issue
+      - Other
+      required: true
     - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: sales_summary
+      label: Sales Summary
+      hint: Briefly summarize sales performance for this period
+      type: text
       options: []
       required: false
     - id: 8
-      name: store_manager
-      label: store_manager
-      hint: null
-      type: select_one
-      options:
-      - Bob Smith
-      - Jim Doe
-      required: true
+      name: inventory_notes
+      label: Inventory Notes
+      hint: Note any stock changes, shortages, or orders placed
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: team
-      label: team
-      hint: null
-      type: select_multiple
-      options:
-      - Team A
-      - Team B
-      - Team C
+      name: staffing_notes
+      label: Staffing Notes
+      hint: Note attendance, shift changes, or staffing issues
+      type: text
+      options: []
       required: false
     - id: 10
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: issues_encountered
+      label: Issues Encountered
+      hint: Describe any problems or incidents during this period
+      type: text
       options: []
       required: false
     - id: 11
-      name: phone
-      label: phone
-      hint: null
+      name: actions_taken
+      label: Actions Taken
+      hint: What was done to address issues or complete tasks?
       type: text
       options: []
       required: false
     - id: 12
-      name: submitter
-      label: submitter
-      hint: null
-      type: select_one
-      options:
-      - John Doe
-      - Jane Doe
-      - Jim Smith
-      required: true
-    - id: 13
-      name: submitter_email
-      label: submitter_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: submitter_phone
-      label: submitter_phone
-      hint: null
+      name: next_steps
+      label: Next Steps
+      hint: List follow-up tasks or items needing attention
       type: text
       options: []
       required: false
+    - id: 13
+      name: submitted_by
+      label: Submitted By
+      hint: Enter your full name
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: submitter_email
+      label: Submitter Email
+      hint: Enter your work email address
+      type: email
+      options: []
+      required: true
     - id: 15
-      name: submitter_location
-      label: submitter_location
-      hint: null
+      name: submitter_phone
+      label: Submitter Phone
+      hint: Enter your contact phone number
       type: text
       options: []
       required: false

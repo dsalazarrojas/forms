@@ -4,193 +4,134 @@ inputSchema:
     title: Staff Interview Recording Consent Form
     pages:
     - id: 1
-      name: staff_interview_recording_consent_form_1
-      label: staff_interview_recording_consent_form_1_label
-      hint: null
+      name: staff_name
+      label: Staff Member Name
+      hint: Full name of the staff member being recorded.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: consent_type
-      label: consent_type
-      hint: null
+      name: staff_email
+      label: Staff Member Email
+      hint: Work email address of the staff member being recorded.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Department the staff member works in.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: interviewer_name
+      label: Interviewer Name
+      hint: Full name of the person conducting the interview.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: interviewer_email
+      label: Interviewer Email
+      hint: Work email address of the person conducting the interview.
+      type: email
+      options: []
+      required: true
+    - id: 6
+      name: purpose_of_recording
+      label: Purpose of Recording
+      hint: Why the interview is being recorded, such as an exit interview or a training session.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: recording_type
+      label: Recording Type
+      hint: What will be recorded during the interview.
       type: select_one
       options:
       - Audio
       - Video
       - Both
-      required: false
-    - id: 3
-      name: recording_method
-      label: recording_method
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 8
+      name: recording_format
+      label: Recording Format
+      hint: How the interview will be recorded.
+      type: select_one
       options:
-      - Live
-      - Pre-Recorded
-      - Both
-      required: false
-    - id: 4
+      - Live recording
+      - Pre-recorded session
+      required: true
+    - id: 9
       name: recording_location
-      label: recording_location
-      hint: null
-      type: select_multiple
+      label: Recording Location
+      hint: Where the interview will take place.
+      type: select_one
       options:
       - On-site
       - Off-site
-      - Both
-      required: false
-    - id: 5
-      name: consent_date
-      label: consent_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: recorded_by
-      label: recorded_by
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: manager_approval
-      label: manager_approval
-      hint: null
-      type: select_one
-      options:
-      - Approval
-      - No Approval
-      required: false
-    - id: 8
-      name: recording_consent
-      label: recording_consent
-      hint: null
-      type: select_one
-      options:
-      - Consent
-      - No Consent
-      required: false
-    - id: 9
-      name: manager_note
-      label: manager_note
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Virtual
+      required: true
     - id: 10
-      name: recording_consent_date
-      label: recording_consent_date
-      hint: null
+      name: interview_date
+      label: Interview Date
+      hint: Date the interview is scheduled for.
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: recorded_on
-      label: recorded_on
-      hint: null
-      type: date
+      name: recording_storage
+      label: Recording Storage
+      hint: Where the recording will be stored and how long it will be kept, if known.
+      type: text
       options: []
       required: false
     - id: 12
-      name: staff_member_name
-      label: staff_member_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_decision
+      label: Consent Decision
+      hint: The staff member's decision about being recorded.
+      type: select_one
+      options:
+      - I consent
+      - I do not consent
+      required: true
     - id: 13
-      name: recording_consent_note
-      label: recording_consent_note
-      hint: null
-      type: text
+      name: consent_date
+      label: Consent Date
+      hint: Date this consent decision was made.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 14
-      name: manager_name
-      label: manager_name
-      hint: null
+      name: staff_signature
+      label: Staff Member Signature
+      hint: Type the staff member's full name as their electronic signature.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: department
-      label: department
-      hint: null
+      name: manager_name
+      label: Manager Name
+      hint: Name of the manager approving the recording, if approval is required.
       type: text
       options: []
       required: false
     - id: 16
-      name: staff_department
-      label: staff_department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: manager_email
-      label: manager_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: recording_consent_email
-      label: recording_consent_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: recorded_by_email
-      label: recorded_by_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: staff_email
-      label: staff_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: staff_phone
-      label: staff_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: manager_phone
-      label: manager_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: department_phone
-      label: department_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: consent_date
-      label: consent_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: recording_method
-      label: recording_method
-      hint: null
+      name: manager_approval
+      label: Manager Approval
+      hint: Approval status of the recording, if approval is required.
       type: select_one
       options:
-      - Live
-      - Pre Recorded
-      - Both
+      - Approved
+      - Not approved
+      - Not required
+      required: false
+    - id: 17
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other notes about the recording or the consent decision.
+      type: text
+      options: []
       required: false

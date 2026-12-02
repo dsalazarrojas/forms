@@ -1,81 +1,72 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: vehicle_requisition_form
+    title: Fleet Vehicle Requisition Request
     pages:
     - id: 1
       name: vehicle_id
-      label: Vehicle Id
-      hint: null
+      label: Requisition Reference ID (Staff Use)
+      hint: Leave blank for new requests. Staff will assign or confirm the ID.
       type: text
       options: []
       required: false
     - id: 2
       name: user_id
-      label: User Id
-      hint: null
+      label: Requestor Name and Department
+      hint: Enter your full name and department or cost center.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: vehicle_name
-      label: Vehicle Name
-      hint: null
+      label: Vehicle Requested — Make and Model
+      hint: Enter the preferred make and model, e.g., Ford Transit or Toyota Camry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: vehicle_category
-      label: Vehicle Category
-      hint: null
+      label: Vehicle Category Needed
+      hint: Choose the category that fits the intended use.
       type: select_one
       options:
       - Sedan
       - SUV
-      - Truck
-      required: false
+      - Truck or Van
+      - Other (Describe in Notes)
+      required: true
     - id: 5
       name: vehicle_type
-      label: Vehicle Type
-      hint: null
+      label: Preferred Powertrain
+      hint: Select all powertrain options you can accept.
       type: select_multiple
       options:
       - Petrol
       - Diesel
-      - Electric
+      - Hybrid
+      - Battery Electric
       required: false
     - id: 6
       name: vehicle_color
-      label: Vehicle Color
-      hint: null
+      label: Color Preference (Optional)
+      hint: Enter a preferred color or leave blank for any available color.
       type: text
       options: []
       required: false
     - id: 7
       name: vehicle_status
-      label: Vehicle Status
-      hint: null
+      label: Request Urgency
+      hint: Choose how soon the vehicle is needed.
       type: select_one
       options:
-      - Available
-      - Not Available
-      - Reserved
-      required: false
+      - Needed Immediately — Operations Critical
+      - Needed Within Two Weeks
+      - Planned — Future Reservation
+      required: true
     - id: 8
       name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      label: Business Purpose and Dates Needed
+      hint: Describe the job, destination, and start and end dates for this requisition.
       type: text
       options: []
-      required: false
+      required: true

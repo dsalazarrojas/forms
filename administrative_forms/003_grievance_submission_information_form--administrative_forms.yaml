@@ -1,88 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: grievance_submission_information_form
+    title: Grievance Submission Form
     pages:
     - id: 1
-      name: grievance_submission_information_form_1
-      label: grievance submission information form
-      hint: null
-      type: text
+      name: grievance_header
+      label: Grievance Information
+      hint: Provide factual details about the concern — one grievance per submission
+      type: note
       options: []
       required: false
     - id: 2
-      name: grievance_submission_information_form_2
-      label: category
-      hint: null
+      name: grievance_category
+      label: Grievance Category
+      hint: Choose the category that best fits your concern
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - Workplace conditions
+      - Discrimination or harassment
+      - Policy or procedure
+      - Compensation or benefits
+      - Interpersonal conflict
+      - Other
+      required: true
     - id: 3
-      name: grievance_submission_information_form_3
-      label: description
-      hint: null
+      name: grievance_description
+      label: Description of Grievance
+      hint: What happened, who was involved, and when — be as specific as you can
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: grievance_submission_information_form_4
-      label: grievance submission information form 2
-      hint: null
+      name: incident_date
+      label: Date of Incident
+      hint: When the issue occurred or was first noticed
       type: date
       options: []
       required: false
     - id: 5
-      name: grievance_submission_information_form_5
-      label: grievance submission information form 3
-      hint: null
+      name: incident_time
+      label: Time of Incident
+      hint: Approximate time if relevant
       type: time
       options: []
       required: false
     - id: 6
-      name: grievance_submission_information_form_6
-      label: grievance submission information form 4
-      hint: null
-      type: note
+      name: desired_outcome
+      label: Desired Outcome
+      hint: What resolution you are seeking
+      type: text
       options: []
       required: false
     - id: 7
-      name: grievance_submission_information_form_7
-      label: grievance submission information form 5
-      hint: null
+      name: urgency
+      label: Urgency Level
+      hint: How time-sensitive this matter is
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Standard — can be addressed in normal process
+      - Urgent — needs prompt attention
+      - Immediate safety concern — requires rapid response
       required: false
     - id: 8
-      name: grievance_submission_information_form_8
-      label: grievance submission information form 6
-      hint: null
+      name: prior_steps_taken
+      label: Prior Steps Taken
+      hint: Any prior attempts to resolve, and with whom
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Spoke with supervisor or manager
+      - Spoke with HR
+      - Filed informal complaint
+      - No prior steps taken
+      - Other
       required: false
     - id: 9
-      name: grievance_submission_information_form_9
-      label: grievance submission information form 7
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Where updates about your grievance will be sent — leave blank to remain anonymous if policy allows
       type: email
       options: []
       required: false
     - id: 10
-      name: grievance_submission_information_form_10
-      label: grievance submission information form 8
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional phone for follow-up
       type: text
       options: []
       required: false
     - id: 11
-      name: grievance_submission_information_form_11
-      label: grievance submission information form 9
-      hint: null
+      name: supporting_details
+      label: Supporting Details
+      hint: Witnesses, documents, or other evidence that may help review
       type: text
       options: []
       required: false

@@ -1,192 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: pricing_and_documentation_checklist
+    title: Pricing And Documentation Checklist
     pages:
     - id: 1
-      name: project_details
-      label: project_details
-      hint: null
+      name: project_name
+      label: Project Or Deal Name
+      hint: Ties this checklist to one specific opportunity.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: project_status
-      label: project_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
+      name: client_name
+      label: Client Name
+      hint: Customer who will receive the quote package.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: pricing_details
-      label: pricing_details
-      hint: null
+      name: prepared_by
+      label: Prepared By
+      hint: Person responsible for assembling the package.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: documentation
-      label: documentation
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Where reviewers send questions about this checklist.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: comments
-      label: comments
-      hint: null
-      type: note
+      name: quote_date
+      label: Quote Date
+      hint: Issue date of the current quote version.
+      type: date
       options: []
       required: false
     - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: quote_version
+      label: Quote Version
+      hint: Revision label so reviewers check the right draft.
+      type: text
       options: []
       required: false
     - id: 7
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
+      name: cost_items_documented
+      label: Cost Items Documented
+      hint: Every line item has a description, quantity, and unit price.
+      type: select_one
+      options:
+      - Complete
+      - In progress
+      - Not started
+      - Not applicable
       required: false
     - id: 8
-      name: project_manager_name
-      label: project_manager_name
-      hint: null
+      name: discounts_approved
+      label: Discounts Approved
+      hint: Nonstandard discounts signed off by the authorized approver.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - No discounts applied
+      - Approved by authorized approver
+      - Pending approval
       required: false
     - id: 9
-      name: project_manager_email
-      label: project_manager_email
-      hint: null
-      type: email
-      options: []
+      name: taxes_fees_checked
+      label: Taxes And Fees Checked
+      hint: Applicable taxes, shipping, and fees calculated for the delivery location.
+      type: select_one
+      options:
+      - Complete
+      - In progress
+      - Not started
+      - Not applicable
       required: false
     - id: 10
-      name: project_manager_phone
-      label: project_manager_phone
-      hint: null
-      type: text
-      options: []
+      name: payment_terms_attached
+      label: Payment Terms Included
+      hint: Payment schedule and due dates stated in the package.
+      type: select_one
+      options:
+      - Included in quote
+      - To be added
+      - Not applicable
       required: false
     - id: 11
-      name: project_status_date
-      label: project_status_date
-      hint: null
-      type: date
-      options: []
+      name: scope_document_ready
+      label: Scope Document Ready
+      hint: Statement of work or scope summary attached and matching the quoted items.
+      type: select_one
+      options:
+      - Complete
+      - In progress
+      - Not started
+      - Not applicable
       required: false
     - id: 12
-      name: last_updated
-      label: last_updated
-      hint: null
-      type: date
-      options: []
+      name: supporting_docs_listed
+      label: Supporting Documents Attached
+      hint: Tick every document actually included in the package.
+      type: select_multiple
+      options:
+      - Scope of work
+      - Price schedule
+      - Terms and conditions
+      - Drawings or specifications
+      - Past performance references
+      - None yet
       required: false
     - id: 13
-      name: project_status_time
-      label: project_status_time
-      hint: null
-      type: time
-      options: []
+      name: internal_approval_status
+      label: Internal Approval Status
+      hint: Progress through your internal sign-off chain.
+      type: select_one
+      options:
+      - Fully approved
+      - Approved with conditions
+      - Pending
+      - Not yet submitted
       required: false
     - id: 14
-      name: project_status_note
-      label: project_status_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: project_status_comment
-      label: project_status_comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: project_status_description
-      label: project_status_description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: project_manager_status
-      label: project_manager_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 18
-      name: project_manager_comment
-      label: project_manager_comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: project_status_readiness
-      label: project_status_readiness
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 20
-      name: project_status_review
-      label: project_status_review
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 21
-      name: project_status_verification
-      label: project_status_verification
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 22
-      name: project_status_verification_date
-      label: project_status_verification_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: project_status_verification_time
-      label: project_status_verification_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: project_status_verification_note
-      label: project_status_verification_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: project_status_verification_comment
-      label: project_status_verification_comment
-      hint: null
+      name: review_notes
+      label: Review Notes
+      hint: Conditions, open items, or approver comments worth recording.
       type: note
       options: []
       required: false

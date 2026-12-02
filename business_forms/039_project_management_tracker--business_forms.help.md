@@ -1,41 +1,32 @@
-# project-management-tracker - Help Guide
+# Project Management Tracker - Help Guide
 ## Purpose
-The project-management-tracker form is a comprehensive tool for project managers and team leaders to monitor and report on project progress. This guide will walk you through each page and field to help you navigate the form effectively.
-
+This form is for project managers and team leaders to record and track the progress of a project, its tasks, and the people and budget behind it. Each submission captures one project's current state, including status, key tasks, assigned owners, and upcoming dates. Teams use the completed forms to keep a running record of where work stands and to spot delays early.
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-*   Start by filling in the basic project information (not shown in the provided YAML).
-*   Navigate through each page (1-25) and fill in the required information according to the page labels.
-*   For each field, read the explanation below to understand what information is required.
+1. Enter the project details: name, project manager, start date, target end date, and overall status.
+2. Describe the task you are tracking, who it is assigned to, its due date, status, and priority. Submit one form per task so each task stays trackable.
+3. Add the team members and budget figures if you use them to manage the project.
+4. Note recent progress, risks, and the approval status, then enter today's date as the Last Updated value.
 
 ## Field-by-Field Explanation
 
-*   **Project Management Tracker Page 1**: Enter a brief title for your project.
-*   **Task Management Page 2**: Select the status of your task from the available options.
-*   **Deadline Management Page 3**: Enter the deadline date for your task.
-*   **Resource Allocation Page 4**: Select all resources allocated to your task.
-*   **Task Status Page 5**: Select the status of your task from the available options.
-*   **Task Description Page 6**: Enter a brief description of your task.
-*   **Resource Assignment Page 7**: Select all resources assigned to your task.
-*   **Task Reminders Page 8**: Set reminders for your task.
-*   **Deadline Reminders Page 9**: Set reminders for your deadline.
-*   **Resource Reminders Page 10**: Select all resources that need reminders.
-*   **Task Completion Page 11**: Select the completion status of your task.
-*   **Resource Completion Page 12**: Select all resources that have completed their tasks.
-*   **Form Completion Page 13**: Select the completion status of your form.
-*   **Task Status Page 14**: Select the status of your task.
-*   **Resource Status Page 15**: Select all resources that have completed their tasks.
-*   **Form Status Page 16**: Select the status of your form.
-*   **Resource Allocation Page 17**: Select all resources allocated to your task.
-*   **Task Urgency Page 18**: Select the urgency of your task.
-*   **Resource Urgency Page 19**: Select all resources that have high urgency.
-*   **Form Urgency Page 20**: Select the urgency of your form.
-*   **Task Schedule Page 21**: Enter the schedule date for your task.
-*   **Resource Schedule Page 22**: Select all resources that have scheduled tasks.
-*   **Form Schedule Page 23**: Select the schedule status of your form.
-*   **Task Approval Page 24**: Select the approval status of your task.
-*   **Resource Approval Page 25**: Select all resources that have approved tasks.
+* **Project Name** (`project_name`, text, required): Enter a short name that identifies the project.
+* **Project Manager** (`project_manager`, text, required): Enter the person responsible for delivering the project.
+* **Start Date** (`project_start_date`, date, required): Enter when the project began.
+* **Target End Date** (`project_end_date`, date, optional): Enter the planned completion date, if one is set.
+* **Project Status** (`project_status`, select_one, required): Select the overall status: Not Started, In Progress, On Hold, or Completed.
+* **Task Name** (`task_name`, text, required): Enter the name of the task being tracked.
+* **Task Description** (`task_description`, text, optional): Describe what the task involves or its expected outcome.
+* **Assigned To** (`task_assignee`, text, required): Enter the person responsible for completing this task.
+* **Due Date** (`task_due_date`, date, optional): Enter when the task should be finished.
+* **Task Status** (`task_status`, select_one, required): Select Not Started, In Progress, Blocked, or Done.
+* **Task Priority** (`task_priority`, select_one, optional): Select Low, Medium, High, or Urgent.
+* **Team Members** (`team_members`, text, optional): List the names of people working on this project.
+* **Budget (USD)** (`budget_amount`, number, optional): Enter the approved budget amount.
+* **Budget Spent to Date (USD)** (`budget_spent`, number, optional): Enter how much has been spent so far.
+* **Progress Notes** (`progress_notes`, text, optional): Note recent milestones, achievements, or blockers.
+* **Risks and Issues** (`risks_issues`, text, optional): List anything that could delay the project or needs attention.
+* **Approval Status** (`approval_status`, select_one, optional): Select Pending, Approved, or Rejected for the latest update.
+* **Last Updated** (`last_updated`, date, required): Enter the date of this update.
 
-Note that this guide assumes that the fields provided in the YAML are correctly labeled and formatted for optimal usability. The explanations provided are based on the labels and types given in the YAML and are meant to assist users in understanding the purpose of each field without introducing additional business logic beyond what's present in the YAML.
+## Before publishing
+Decide with your team whether this tracker is the official record of record or a working sheet, and say so on the page — the form is a snapshot, not an audit trail, so do not rely on it alone for decisions that need approved budgets or signed change orders. Since each submission tracks a single task, tell contributors to submit once per task rather than bundling several into one entry, and set a review cadence (weekly, for example) so statuses stay current. If you capture budget figures, treat the tracker as informal planning data rather than the financial system of record. Keep access limited to project team members so cost and schedule details stay internal.

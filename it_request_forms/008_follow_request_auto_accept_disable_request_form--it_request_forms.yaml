@@ -1,137 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: Follow Request Auto Accept Disable Request Form
+    title: Disable Auto-Accept for Follow Requests
     pages:
     - id: 1
-      name: follow_request_auto_accept_disable_request_form
-      label: Follow Request Form
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your name as the person submitting this request.
       type: text
       options: []
       required: true
     - id: 2
-      name: follow_request_auto_accept_disable_request_form_reason
-      label: reason
-      hint: null
+      name: requester_email
+      label: Work Email Address
+      hint: Enter the email where updates about this request should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: account_username
+      label: Account Username or ID
+      hint: Enter the username or account ID where auto-accept should be disabled.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: follow_request_auto_accept_disable_request_form_prio
-      label: priority
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
       required: true
     - id: 4
-      name: follow_request_auto_accept_disable_request_form_prio_order
-      label: priority_order
-      hint: null
+      name: request_reason
+      label: Reason for the Request
+      hint: Explain why auto-accept needs to be disabled for this account.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: auto_accept_scope
+      label: Auto-Accept Change Needed
+      hint: Select whether the change applies to the whole account or to a single follow request.
+      type: select_one
+      options:
+      - Disable for the Whole Account
+      - Disable for One Specific Follow Request
+      - Re-enable Auto-Accept
+      - Other
+      required: true
+    - id: 6
+      name: priority
+      label: Priority
+      hint: Set the urgency of this request for the support team.
       type: select_one
       options:
       - High
       - Medium
       - Low
-      required: false
-    - id: 5
-      name: follow_request_auto_accept_disable_request_form_auto_accept
-      label: auto_accept
-      hint: null
-      type: select_one
-      options:
-      - Auto
-      - Manual
       required: true
-    - id: 6
-      name: follow_request_auto_accept_disable_request_form_status
-      label: status
-      hint: null
-      type: select_multiple
-      options:
-      - open
-      - closed
-      - pending
-      required: false
     - id: 7
-      name: follow_request_auto_accept_disable_request_form_follow_up_date
-      label: follow_up_date
-      hint: null
-      type: date
+      name: impact_description
+      label: Impact of the Issue
+      hint: Describe how this issue is affecting the account, such as unwanted follows, spam, or privacy concerns.
+      type: text
       options: []
       required: false
     - id: 8
-      name: follow_request_auto_accept_disable_request_form_follow_up_time
-      label: follow_up_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: follow_request_auto_accept_disable_request_form_follow_up_note
-      label: follow_up_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: follow_request_auto_accept_disable_request_form_email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: follow_request_auto_accept_disable_request_form_phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: follow_request_auto_accept_disable_request_form_follow_up_by
-      label: follow_up_by
-      hint: null
+      name: follow_up_by
+      label: Assigned Team
+      hint: Select which team should handle this request, if known.
       type: select_one
       options:
       - Support Team
       - Moderator
-      required: true
-    - id: 13
-      name: follow_request_auto_accept_disable_request_form_follow_up_by
-      label: follow_up_by
-      hint: null
+      - Unassigned
+      required: false
+    - id: 9
+      name: follow_up_date
+      label: Requested Follow-Up Date
+      hint: Enter a date by which you would like this request completed, if there is a deadline.
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: requester_note
+      label: Additional Notes
+      hint: Add any other details the support team should know about this request.
       type: text
       options: []
       required: false
-    - id: 14
-      name: follow_request_auto_accept_disable_request_form_note
-      label: note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: follow_request_auto_accept_disable_request_form_follow_up_by_note
-      label: follow_up_by_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: follow_request_auto_accept_disable_request_form_requester_note
-      label: requester_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: follow_request_auto_accept_disable_request_form_status
-      label: status
-      hint: null
-      type: text
-      options: []
-      required: true

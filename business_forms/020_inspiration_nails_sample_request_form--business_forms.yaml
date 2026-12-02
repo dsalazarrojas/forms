@@ -1,84 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: inspiration_nails_sample_request_form
+    title: Inspiration Nails Sample Request Form
     pages:
     - id: 1
-      name: customer_details
-      label: Customer Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your email so we can confirm your sample request
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Enter your phone number for delivery updates (optional)
+      type: text
       options: []
       required: false
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      name: company_or_salon
+      label: Salon or Company Name
+      hint: Enter your salon or business name, if applicable
       type: text
       options: []
       required: false
     - id: 6
-      name: sample_details
-      label: Sample Details
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the full address where samples should be mailed
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: product_name
-      label: Product Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: sample_type
+      label: Sample Type Requested
+      hint: Select all sample types you would like to receive
+      type: select_multiple
+      options:
+      - Nail Lacquer
+      - Nail Polish
+      - Nail Polish Strips
+      - Nail Gel
+      - Nail Glitter
+      - Press-On Nails
+      required: true
     - id: 8
-      name: product_code
-      label: Product Code
-      hint: null
+      name: product_names
+      label: Product Names or Shades
+      hint: List specific product names, shades, or colors you want to sample
       type: text
       options: []
       required: false
     - id: 9
-      name: sample_request
-      label: Sample Request
-      hint: null
-      type: select_multiple
-      options:
-      - Nail Polish
-      - Nail Lacquer
-      - Nail Polish Strips
+      name: quantity_requested
+      label: Quantity Requested
+      hint: Enter how many samples you need (e.g., 5)
+      type: number
+      options: []
       required: false
     - id: 10
-      name: sample_type
-      label: Sample Type
-      hint: null
+      name: intended_use
+      label: Intended Use
+      hint: Briefly describe how you plan to use the samples (e.g., client try-on, retail evaluation)
       type: select_one
       options:
-      - Nail Lacquer
-      - Nail Polish
-      - Nail Polish Strips
-      - Nail Glitter
-      - Nail Hologram
-      - Nail Gel
+      - Personal evaluation
+      - Client try-on or demo
+      - Retail or salon resale evaluation
+      - Content creation or review
+      - Other
+      required: false
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any extra details about finishes, allergies, or delivery preferences
+      type: text
+      options: []
       required: false

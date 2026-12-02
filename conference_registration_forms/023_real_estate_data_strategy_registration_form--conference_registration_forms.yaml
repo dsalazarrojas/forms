@@ -4,187 +4,100 @@ inputSchema:
     title: Real Estate Data Strategy Registration Form
     pages:
     - id: 1
-      name: participant_details
-      label: Participant Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name as it should appear on your name badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: interested_topics
-      label: Interested Topics
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: job_title
+      label: Job Title
+      hint: Enter your current position so we can tailor the sessions to the right audience.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: consent
-      label: Consent
-      hint: null
-      type: note
+      name: company
+      label: Company
+      hint: Enter the company or organization you represent.
+      type: text
       options: []
       required: true
     - id: 4
-      name: contact_email
-      label: Contact Email
-      hint: null
+      name: email
+      label: Email
+      hint: Registration confirmations and event updates are sent to this address.
       type: email
       options: []
       required: true
     - id: 5
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: phone
+      label: Phone
+      hint: Optional. A number where organizers can reach you about your registration.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: participant_interests
-      label: Participant Interests
-      hint: null
+      name: mailing_address
+      label: Mailing Address
+      hint: Optional. Provide this only if you need materials shipped or an invoice mailed.
       type: text
       options: []
       required: false
     - id: 7
-      name: participant_comments
-      label: Participant Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: participant_title
-      label: Participant Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: participant_company
-      label: Participant Company
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: participant_job_title
-      label: Participant Job Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: participant_address
-      label: Participant Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: participant_city
-      label: Participant City
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: participant_state
-      label: Participant State
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: participant_postal
-      label: Participant Postal
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: participant_country
-      label: Participant Country
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: participant_timezone
-      label: Participant Timezone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: participant_language
-      label: Participant Language
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: participant_timezone_offset
-      label: Participant Timezone Offset
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: participant_dialect
-      label: Participant Dialect
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: participant_timezone_offset
-      label: Participant Timezone Offset
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: participant_comments
-      label: Participant Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_additional_comments
-      label: Participant Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: participant_agreement
-      label: Participant Agreement
-      hint: null
+      name: company_size
+      label: Company Size
+      hint: Optional. Select the size of your organization.
       type: select_one
       options:
-      - Participant Agreement 1
-      - Participant Agreement 2
-      - Participant Agreement 3
-      - Participant Agreement 4
-      - Participant Agreement 5
-      - Participant Agreement 6
-      - Participant Agreement 7
-      - Participant Agreement 8
+      - 1-10
+      - 11-50
+      - 51-200
+      - 201-1,000
+      - 1,001 or more
+      required: false
+    - id: 8
+      name: interested_topics
+      label: Topics of Interest
+      hint: Optional. Select the topics you would most like to see covered. Choose as many as you like.
+      type: select_multiple
+      options:
+      - Data Strategy Frameworks
+      - Market Data and Analytics
+      - PropTech and Data Tools
+      - Valuation and Appraisal Data
+      - Regulatory and Compliance Data
+      - Portfolio Strategy
+      - Other
+      required: false
+    - id: 9
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Optional. Tell us about any food allergies or dietary needs so we can plan accordingly.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: accessibility_needs
+      label: Accessibility or Special Requests
+      hint: Optional. Tell us anything that would help you fully participate in the event.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: consent
+      label: Conference Terms and Conditions
+      hint: Review the event terms and data usage policy before accepting.
+      type: select_one
+      options:
+      - I accept the conference terms and conditions
+      - I do not accept
       required: true
-    - id: 25
-      name: participant_other_agreement
-      label: Participant Other Agreement
-      hint: null
+    - id: 12
+      name: comments
+      label: Questions or Comments
+      hint: Optional. Add anything you would like the organizers to know.
       type: text
       options: []
       required: false

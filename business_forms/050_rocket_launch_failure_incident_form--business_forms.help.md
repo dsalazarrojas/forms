@@ -1,26 +1,34 @@
-# rocket_launch_failure_incident_form - Help Guide
+# Rocket Launch Failure and Anomaly Report Form - Help Guide
+
 ## Purpose
-The "rocket_launch_failure_incident_form" is a crucial tool for reporting and documenting failure incidents during rocket launches. It helps identify and categorize failures to improve future launches.
+
+This form captures a structured, factual report of rocket launch failures and flight anomalies for engineering and safety review. It is used by launch operators, range safety teams, and mission managers to document when and how an anomaly occurred, what systems were affected, and what immediate actions were taken. One report should be filed per launch attempt to support root-cause investigation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Determine if the launch failed (page 1, "rocket_launch_failure_incident_form") and select "Yes" or "No" accordingly.
-2. Provide the launch date and time (page 2, "launch_date" and "launch_time") to help track the timeline of the failure.
-3. Specify the type of rocket involved (page 3, "rocket_type") to ensure accurate identification.
-4. Describe the failure type (page 4, "failure_type") to provide a clear understanding of what happened.
-5. Provide a detailed description of the cause of the failure (page 6, "cause").
-6. Indicate if the crew was involved (page 7, "crew_involved") and specify their involvement level.
-7. If applicable, describe the damage (page 8, "damage_description").
-8. Outline any corrective actions taken to prevent future failures (page 9, "corrective_actions").
+File the report as soon as the vehicle is safed and personnel are accounted for, using observed facts rather than speculation. Enter the launch identity and timing, select the flight phase and failure category that best fits the first off-nominal event, then narrate the sequence, damage, and corrective actions in the free-text fields before signing with your name and role.
 
 ## Field-by-Field Explanation
-* **Rocket Launch Failure Incident Form (page 1)**: Indicates if the launch failed. Select "Yes" if the launch failed, "No" otherwise.
-* **Launch Date (page 2)**: Enter the date of the launch.
-* **Launch Time (page 3)**: Enter the time of the launch.
-* **Rocket Type (page 4)**: Select the type of rocket involved in the failure.
-* **Failure Type (page 5)**: Select the type of failure that occurred.
-* **Cause (page 6)**: Provide a detailed description of the cause of the failure.
-* **Crew Involved (page 7)**: Indicate if the crew was involved in the failure. Select "Yes" if they were involved, "No" otherwise.
-* **Damage Description (page 8)**: If applicable, provide a detailed description of the damage caused by the failure.
-* **Corrective Actions (page 9)**: Outline any corrective actions taken to prevent future failures.
+
+- **Confidential Safety Report** (`introduction`, note): Reminder that the report is for internal safety learning — stick to verifiable facts, not blame or guesswork.
+- **Report Date** (`report_date`, date, required): When you are submitting this report.
+- **Launch Date** (`launch_date`, date, required): Date of the affected launch attempt.
+- **Launch Time (Local)** (`launch_time`, time, required): Local lift-off attempt time. Include timezone in notes if the site spans zones.
+- **Vehicle and Configuration** (`vehicle_name`, text, required): Vehicle name, block, and configuration. Example: "Electron Flight 42, Curie kick stage."
+- **Launch Site and Pad** (`launch_site`, text): Pad and range. Example: "Cape Canaveral SLC-40."
+- **Phase When Anomaly Occurred** (`failure_phase`, select_one, required): Where the first sign appeared — from pre-launch through recovery.
+- **Primary Failure Category** (`failure_type`, select_one, required): Best-fit system category; use "Unknown Pending Investigation" only when truly undetermined.
+- **Observed Cause and Sequence of Events** (`cause_description`, text, required): Chronological narrative with UTC times, telemetry callouts, and visible events. Separate observations from hypotheses.
+- **Personnel or Crew Involvement** (`personnel_involved`, select_one, required): Safety-critical field indicating whether ground crew or flight crew were at risk.
+- **Damage and Impact Summary** (`damage_description`, text): Vehicle, payload, pad, and environmental damage. If none, write "No damage beyond vehicle loss."
+- **Immediate Corrective Actions Taken** (`corrective_actions`, text): Safing steps, flight holds, notifications to range, customers, and regulators.
+- **Reported By** (`reported_by`, text, required): Your full name, title, and contact so investigators can follow up.
+
+## Before publishing
+
+Tailor vehicle, site, and phase options to your actual fleet and ranges — generic example vehicles delay reporting if teams have to free-type every time. This form supports internal anomaly tracking; it does not certify flightworthiness, replace formal mishap reporting to regulators (such as FAA, NASA, or your national authority), or guarantee future launch success. Add your handling caveats for proprietary and export-controlled data, link to your formal incident investigation procedure, and ensure submissions route to flight safety and quality with restricted access.
+
+## Tips
+
+- Encourage reporters to file a preliminary version within hours based on observations, then an update after data review — delayed reports lose detail.
+- Require at least one narrative field (cause sequence) so category-only submissions can still be investigated.

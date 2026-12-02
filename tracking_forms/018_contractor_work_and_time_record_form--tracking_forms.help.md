@@ -1,7 +1,8 @@
 # Contractor Work and Time Record Form - Help Guide
+
 ## Purpose
 
-The Contractor Work and Time Record Form is a tool to record and track work hours, progress, and milestones for each project. It helps to maintain accurate and standardized records for both contractors and project managers. This form is to be completed by contractors after every working day, and is a mandatory part of their workflow.
+The Contractor Work and Time Record Form is a daily log that contractors complete at the end of each working day to record hours worked, tasks performed, progress made, and any safety incidents. It gives project managers and site supervisors a standardized, accurate record of labor on a project, which supports billing, payroll, and progress tracking. Contractors fill it out after every working day, and the site supervisor verifies the entry before it is finalized.
 
 ## How To Complete This Form
 
@@ -19,19 +20,21 @@ The Contractor Work and Time Record Form is a tool to record and track work hour
 	* Report any breaks taken and their duration.
 	* Calculate and record the total hours worked.
 	* If you worked overtime, report the hours worked beyond the standard workday.
-4. Track progress:
+4. Describe the work:
+	* Select the work category and describe the tasks performed.
+	* Note the specific work area, materials, and equipment used.
+5. Track progress:
 	* Estimate the percentage of the task completed.
 	* Mention any milestones achieved.
 	* Describe any delays or issues encountered.
-5. Safety:
-	* List the safety equipment used.
-	* Report any safety incidents.
-6. Verify your work:
-	* Identify the person verifying your work.
-	* Date of verification.
-7. Sign and date:
-	* Sign the form to confirm your work was done.
-	* Date when you signed the form.
+	* Report weather conditions if you worked outdoors.
+6. Safety:
+	* Select all safety equipment you wore.
+	* Report any safety incidents or near-misses.
+7. Verify your work:
+	* Have the site supervisor confirm the record and enter the verification date.
+	* Enter the date the contractor signed the record.
+8. Add any additional notes before submitting.
 
 ## Field-by-Field Explanation
 
@@ -43,35 +46,26 @@ The Contractor Work and Time Record Form is a tool to record and track work hour
 * **Project Code**: If applicable, enter the project identification code.
 * **Project Location**: Enter the address or site of work.
 * **Site Supervisor Name**: Enter the name of your on-site supervisor.
-* **Work Date**: Enter the date of this work record.
-* **Start Time**: Record the time work began.
-* **End Time**: Record the time work ended.
-* **Break Duration**: Report the total break time taken.
-* **Total Hours**: Calculate and enter the net hours worked.
-* **Overtime Hours**: If worked beyond the standard workday, report these hours.
-* **Work Category**: Choose the category of work performed.
-* **Task Description**: Describe the detailed work done.
+* **Work Date**: Enter the date covered by this work record.
+* **Start Time / End Time**: Record the time work began and the time it ended.
+* **Break Duration in Minutes**: Report the total break time taken, in minutes.
+* **Total Hours Worked**: Calculate and enter the net hours worked after breaks.
+* **Overtime Hours**: If you worked beyond the standard workday, report these hours.
+* **Work Category**: Choose the category of work performed, such as General Labor, Skilled Trade, or Equipment Operation.
+* **Task Description**: Describe in detail the work you did.
 * **Specific Work Area**: If applicable, mention the location within the project site where work was done.
 * **Materials Used**: List the materials consumed during work.
 * **Equipment Used**: If applicable, list the equipment or machinery used.
-* **Progress Made Today**: Estimate the percentage of task completed.
+* **Progress Made Today**: Estimate the percentage of the task completed today.
 * **Milestones Reached**: Mention any milestones achieved.
 * **Delays or Issues Encountered**: Describe any problems encountered.
-* **Weather Conditions**: If outdoor work, report the weather conditions.
-* **Safety Equipment Used**: List the PPE worn during work.
-* **Safety Incidents**: Report any accidents or near-misses.
-* **Verified By**: Identify the person verifying your work.
-* **Verification Date**: Date of verification.
-* **Contractor Signature Date**: Date when you signed the form.
+* **Weather Conditions**: If you worked outdoors, report the weather conditions.
+* **Safety Equipment Used**: Select all personal protective equipment you wore during work (hard hat, safety glasses, gloves, respirator, etc.).
+* **Any Safety Incidents**: Report any accidents or near-misses, even if no one was injured.
+* **Work Verified By**: Enter the name of the supervisor who reviewed and verified the record.
+* **Verification Date**: Date the supervisor verified the record.
+* **Contractor Signature Date**: Date the contractor signed the record.
 * **Additional Notes**: Enter any other relevant information.
-* **Progress Percentage**: Choose an estimated percentage of task completed.
-* **Safety Harness**: Choose safety equipment used.
-* **High-Visibility Vest**: Choose safety equipment used.
-* **Gloves**: Choose safety equipment used.
-* **Hearing Protection**: Choose safety equipment used.
-* **Respirator**: Choose safety equipment used.
-* **Hard Hat**: Choose safety equipment used.
-* **Steel-Toe Boots**: Choose safety equipment used.
 
 ## Tips
 
@@ -79,3 +73,10 @@ The Contractor Work and Time Record Form is a tool to record and track work hour
 * If unsure about any field, ask your project manager or supervisor for clarification.
 * Be honest and accurate when reporting work hours, progress, and safety incidents.
 * Use this form as a tool to improve your work efficiency and quality.
+
+## Before Publishing
+
+* **Confirm your payroll and billing workflow.** The total hours, overtime, and break fields feed contractor pay and client billing. Make sure the hours recorded here match whatever time-tracking and approval process your company already uses, and decide who owns corrections when a record is wrong.
+* **Keep incident reporting procedures separate.** The "Any Safety Incidents" field is a notification field, not a full incident report. Confirm that contractors know they must also follow your organization's official accident and near-miss reporting procedure for anything that requires one.
+* **Verify before routing payments.** The form's verification step means an entry is not final until a supervisor confirms it. Check that only verified records are used for payroll or invoicing.
+* **Don't rely on this form alone for regulatory record-keeping.** If you are subject to labor or safety regulations that require specific records, this form supplements but does not replace your legally required record-keeping and reporting obligations. Confirm with your HR or compliance team which requirements apply.

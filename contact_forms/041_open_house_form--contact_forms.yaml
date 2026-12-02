@@ -1,61 +1,119 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: open_house_form
+    title: Open House Visitor Sign-In Sheet
     pages:
     - id: 1
-      name: event_name
-      label: Event name
-      hint: null
-      type: text
+      name: welcome_note
+      label: Welcome — Please Sign In
+      hint: Signing in helps your hosting agent answer questions, alert you to price changes, and let you know when similar homes come up. It takes under a minute.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: event_date
-      label: event_date
-      hint: null
-      type: date
+      name: property_address
+      label: Property You Are Touring
+      hint: The address of the home you are visiting today.
+      type: text
       options: []
       required: true
     - id: 3
-      name: event_time
-      label: event_time
-      hint: null
-      type: time
+      name: visitor_name
+      label: Your Name
+      hint: First and last name.
+      type: text
       options: []
       required: true
     - id: 4
-      name: event_location
-      label: event_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
+      name: visitor_email
+      label: Email Address
+      hint: We send property updates and disclosure answers here if you request them.
       type: email
       options: []
       required: true
+    - id: 5
+      name: visitor_phone
+      label: Phone Number
+      hint: Optional — only if you would like a call about this property.
+      type: text
+      options: []
+      required: false
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: working_with_agent
+      label: Are You Working With An Agent?
+      hint: If yes, we will coordinate through your agent rather than contacting you directly.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - I am an agent
+      required: false
     - id: 7
-      name: event_description
-      label: Event description
-      hint: null
-      type: text
-      options: []
+      name: buying_timeline
+      label: Buying Timeline
+      hint: When do you expect to make a move?
+      type: select_one
+      options:
+      - Within three months
+      - Three to six months
+      - Six to twelve months
+      - Just browsing
       required: false
     - id: 8
-      name: event_url
-      label: Event url
-      hint: null
+      name: interest_level
+      label: Interest In This Home
+      hint: Be honest — it helps the hosting agent gauge demand.
+      type: select_one
+      options:
+      - Very interested
+      - Possibly the right fit
+      - Just curious
+      required: false
+    - id: 9
+      name: how_you_found_us
+      label: How Did You Hear About This Open House?
+      hint: Helps us plan marketing for the next listing.
+      type: select_one
+      options:
+      - Online listing site
+      - Yard sign
+      - Social media
+      - Friend or neighbor
+      - Agent referral
+      - Other
+      required: false
+    - id: 10
+      name: visitor_questions
+      label: Questions For The Listing Agent
+      hint: Offer deadline, disclosures, HOA dues, recent upgrades — ask away.
       type: text
       options: []
       required: false
+    - id: 11
+      name: visitor_feedback
+      label: Feedback On The Home
+      hint: What did you like, or what would need to change for it to be the one?
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: contact_consent
+      label: May We Follow Up With You?
+      hint: Your choice controls what the hosting team may send you.
+      type: select_one
+      options:
+      - 'Yes, about this property and similar listings'
+      - Only about this property
+      - 'No, please do not contact me'
+      required: true

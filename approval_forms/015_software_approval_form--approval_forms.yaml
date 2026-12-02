@@ -1,124 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: software_approval_form
+    title: Software Approval Request Form
     pages:
     - id: 1
       name: software_approval
-      label: software approval
-      hint: null
+      label: Software Name
+      hint: Enter the full name of the software you are requesting.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: request_details
-      label: request details
-      hint: null
+      label: Request Details
+      hint: Describe why you need this software and how it will be used.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: software_info
-      label: software information
-      hint: null
-      type: note
+      label: Software Information
+      hint: Include version, vendor, and platform if known.
+      type: text
       options: []
       required: false
     - id: 4
       name: approval_status
-      label: approval status
-      hint: null
+      label: Approval Status
+      hint: For reviewer use — current status of this request.
       type: select_one
       options:
-      - approved
-      - declined
-      - pending
+      - Approved
+      - Declined
+      - Pending
       required: false
     - id: 5
       name: software_requester
-      label: software requester
-      hint: null
-      type: select_one
-      options:
-      - requestor 1
-      - requestor 2
-      - requestor 3
-      required: false
+      label: Requested By
+      hint: Enter your full name.
+      type: text
+      options: []
+      required: true
     - id: 6
       name: software_reviewers
-      label: software reviewers
-      hint: null
-      type: select_multiple
-      options:
-      - reviewer 1
-      - reviewer 2
-      - reviewer 3
+      label: Reviewers
+      hint: List reviewers or approvers, if known.
+      type: text
+      options: []
       required: false
     - id: 7
       name: software_versioning
-      label: software versioning
-      hint: null
-      type: select_one
-      options:
-      - version 1
-      - version 2
-      - version 3
+      label: Requested Version
+      hint: Enter the version you need, e.g. 2.4.1 or Latest.
+      type: text
+      options: []
       required: false
     - id: 8
       name: software_implementation_status
-      label: software implementation status
-      hint: null
+      label: Implementation Status
+      hint: For IT use — has the software been deployed?
       type: select_one
       options:
-      - implemented
-      - not implemented
-      - pending
+      - Implemented
+      - Not Implemented
+      - Pending
       required: false
     - id: 9
       name: software_last_updated
-      label: software last updated
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - n/a
+      label: Last Updated Date
+      hint: Enter the date of the last update, if known.
+      type: date
+      options: []
       required: false
     - id: 10
       name: software_review_status
-      label: software review status
-      hint: null
+      label: Review Status
+      hint: For reviewer use — current review stage.
       type: select_one
       options:
-      - reviewed
-      - not reviewed
-      - n/a
+      - Reviewed
+      - Not Reviewed
+      - Needs Revision
       required: false
     - id: 11
       name: software_comments
-      label: software comments
-      hint: null
-      type: note
+      label: Reviewer Comments
+      hint: Reviewer notes on approval decision.
+      type: text
       options: []
       required: false
     - id: 12
       name: software_requester_comments
-      label: software requester comments
-      hint: null
-      type: note
+      label: Requester Comments
+      hint: Add any extra context for reviewers.
+      type: text
       options: []
       required: false
     - id: 13
       name: created_by
-      label: created by
-      hint: null
+      label: Created By
+      hint: Your name or employee ID.
       type: text
       options: []
       required: false
     - id: 14
       name: updated_by
-      label: updated by
-      hint: null
+      label: Last Updated By
+      hint: Name of the last person to edit this request.
       type: text
       options: []
       required: false

@@ -12,124 +12,107 @@
 inputSchema:
   type: object
   properties:
-    title: yoga_class_release_form
+    title: Yoga Class Release Form
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Information
-      hint: null
+      name: participant_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_info
-      label: participant_info
-      hint: null
-      type: text
+      name: participant_email
+      label: Email Address
+      hint: Optional - enter your email so the studio can contact you about class changes.
+      type: email
       options: []
       required: false
     - id: 3
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: participant_phone
+      label: Phone Number
+      hint: Optional - enter a phone number where the studio can reach you.
       type: text
       options: []
       required: false
     - id: 4
-      name: liability_consent
-      label: Liability Consent
-      hint: null
-      type: text
+      name: participant_dob
+      label: Date of Birth
+      hint: Optional - enter your date of birth so the studio can confirm you are eligible to participate.
+      type: date
       options: []
       required: false
     - id: 5
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone the studio can contact in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: medical_info
-      label: Medical Information
-      hint: null
+      name: emergency_contact_relationship
+      label: Relationship to Participant
+      hint: Optional - for example, spouse, parent, or friend.
       type: text
       options: []
       required: false
     - id: 7
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of your emergency contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: allergies
-      label: Allergies
-      hint: null
+      name: medical_conditions
+      label: Medical Conditions
+      hint: Optional - disclose any medical conditions the instructor should know about before you take class.
       type: text
       options: []
       required: false
     - id: 9
-      name: emergency_medical_cert
-      label: Emergency Medical Certificate
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: Optional - list any allergies the studio should be aware of.
       type: text
       options: []
       required: false
     - id: 10
-      name: consent
-      label: Consent
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: liability_consent
+      label: Liability Waiver Acknowledgement
+      hint: Confirm that you have read and understood the studio's liability waiver.
+      type: select_one
+      options:
+      - I agree
+      - I do not agree
+      required: true
     - id: 11
-      name: instructor_consent
-      label: Instructor Consent
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: emergency_medical_consent
+      label: Emergency Medical Consent
+      hint: Confirm how you would like the studio to handle emergency medical care if you are unable to consent.
+      type: select_one
+      options:
+      - I authorize emergency medical treatment
+      - I do not authorize emergency medical treatment
+      required: true
     - id: 12
-      name: instructor_agreement
-      label: Instructor Agreement
-      hint: null
+      name: participant_signature
+      label: Participant Signature
+      hint: Type your full name to act as your electronic signature.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: instructor_consent_terms
-      label: Instructor Consent Terms
-      hint: null
+      name: instructor_signature
+      label: Instructor Signature
+      hint: Optional - for the instructor or studio staff to add their signature after the participant completes the form.
       type: text
       options: []
       required: false
     - id: 14
-      name: participant_signature
-      label: Participant Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: instructor_signature
-      label: Instructor Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
       name: signature_date
       label: Signature Date
-      hint: null
+      hint: Enter the date this form is being signed.
       type: date
       options: []
-      required: false
-    - id: 17
-      name: participant_dob
-      label: Participant DOB
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true

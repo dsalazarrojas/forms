@@ -1,58 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: Financial Review Appointment Form Template
+    title: Financial Review Appointment Request Form
     pages:
     - id: 1
-      name: financial_review_appointment_form_template_title
-      label: Financial Review Appointment Form Template
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name for the appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: financial_review_appointment_form_template_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Review Appointment Forms
-      - Other
-      required: false
+      name: email
+      label: Email Address
+      hint: Enter an email where we can send the appointment confirmation.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: financial_review_appointment_form_template_description
-      label: Description
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached.
       type: text
       options: []
       required: false
     - id: 4
-      name: financial_review_appointment_form_template_category
-      label: Category
-      hint: null
-      type: select_multiple
+      name: review_type
+      label: Type of Financial Review
+      hint: Select the type of review you would like to schedule.
+      type: select_one
       options:
-      - Review Appointment Forms
+      - Retirement Planning
+      - Investment Review
+      - Budget and Cash Flow
+      - Tax Planning Review
+      - Estate Planning Review
       - Other
-      required: false
+      required: true
     - id: 5
-      name: financial_review_appointment_form_template_description
-      label: Description
-      hint: null
-      type: text
+      name: preferred_date
+      label: Preferred Date
+      hint: Select your preferred date for the appointment.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: financial_review_appointment_form_template_output_file
-      label: Output File
-      hint: null
-      type: text
+      name: preferred_time
+      label: Preferred Time
+      hint: Select your preferred time for the appointment.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 7
-      name: financial_review_appointment_form_template_assigned_tool
-      label: Assinged Tool
-      hint: null
+      name: meeting_format
+      label: Preferred Meeting Format
+      hint: Select how you would like to meet.
+      type: select_one
+      options:
+      - In Person
+      - Phone
+      - Video Call
+      required: true
+    - id: 8
+      name: advisor_preference
+      label: Preferred Advisor
+      hint: Enter an advisor name if you have a preference, or write Any available.
       type: text
       options: []
       required: false
+    - id: 9
+      name: topics_to_discuss
+      label: Topics You Would Like to Discuss
+      hint: Briefly describe the questions or topics you want to cover.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: consent_to_contact
+      label: I agree to be contacted about this appointment
+      hint: Select Yes to confirm you agree to be contacted to schedule your review.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

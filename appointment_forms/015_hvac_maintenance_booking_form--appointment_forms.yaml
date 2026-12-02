@@ -1,82 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: hvac_maintenance_booking_form
+    title: HVAC Maintenance Booking Form
     pages:
     - id: 1
-      name: form_title
-      label: HVAC Maintenance Booking Form
-      hint: null
+      name: customer_name
+      label: Full Name
+      hint: Enter your full name as the service contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Appointment Forms
-      - Service Requests
-      - Maintenance
+      name: phone
+      label: Phone Number
+      hint: Best daytime phone number for scheduling
+      type: text
+      options: []
       required: true
     - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: email
+      label: Email Address
+      hint: Where to send booking confirmation and appointment reminders
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: service_address
+      label: Service Address
+      hint: Street address where the HVAC work will be performed
       type: text
       options: []
-      required: false
-    - id: 4
-      name: service_type
-      label: Service Type
-      hint: null
-      type: select_multiple
-      options:
-      - Service
-      - Repair
       required: true
     - id: 5
-      name: date
-      label: Date
-      hint: null
+      name: service_type
+      label: Service Needed
+      hint: Select all services you are requesting for this visit
+      type: select_multiple
+      options:
+      - Preventive Maintenance
+      - Repair / Troubleshooting
+      - Installation Estimate
+      - Duct Cleaning
+      required: true
+    - id: 6
+      name: system_type
+      label: HVAC System Type
+      hint: Select the type of system needing service
+      type: select_one
+      options:
+      - Central Air / Furnace
+      - Heat Pump
+      - Ductless Mini-Split
+      - Boiler / Radiant
+      - Other
+      required: false
+    - id: 7
+      name: preferred_date
+      label: Preferred Date
+      hint: First choice for your service appointment
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: preferred_time
+      label: Preferred Time Window
+      hint: Choose the time window that works best for you
+      type: select_one
+      options:
+      - Morning (8 AM - 12 PM)
+      - Afternoon (12 PM - 5 PM)
+      - Evening (5 PM - 8 PM)
+      - No Preference
+      required: true
+    - id: 9
+      name: alternate_date
+      label: Alternate Date
+      hint: A second date if your first choice is unavailable
       type: date
       options: []
       required: false
-    - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
+    - id: 10
+      name: issue_description
+      label: Describe the Issue or Service Request
+      hint: Briefly describe symptoms, recent issues, or what you want checked
+      type: text
       options: []
       required: false
-    - id: 7
-      name: assigned_tool
-      label: Assigned To
-      hint: null
+    - id: 11
+      name: access_instructions
+      label: Property Access Instructions
+      hint: Gate codes, pets on site, parking notes, or who will meet the technician
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: confirmation_consent
+      label: I confirm the information above is correct and agree to be contacted to schedule this service
+      hint: Check to confirm and allow follow-up about your appointment
       type: select_one
       options:
-      - chatjimmy
-      - Other
+      - Yes, confirmed
       required: true
-    - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false

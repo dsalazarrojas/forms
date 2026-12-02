@@ -1,71 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: currency_conversion_form
+    title: Currency Conversion Request
     pages:
     - id: 1
       name: base_currency
-      label: base_currency
-      hint: null
+      label: Base Currency
+      hint: Select the currency you are converting from.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - US Dollar (USD)
+      - Euro (EUR)
+      - British Pound (GBP)
+      - Japanese Yen (JPY)
+      - Chinese Yuan (CNY)
+      - Indian Rupee (INR)
+      - Korean Won (KRW)
+      required: true
     - id: 2
-      name: to_currency
-      label: to_currency
-      hint: null
+      name: target_currency
+      label: Target Currency
+      hint: Select the currency you want to convert to.
       type: select_one
       options:
-      - United States Dollar
-      - Euro
-      - Japanese Yen
-      - Chinese Yuan
-      - Indian Rupee
-      - Korean Won
-      required: false
+      - US Dollar (USD)
+      - Euro (EUR)
+      - British Pound (GBP)
+      - Japanese Yen (JPY)
+      - Chinese Yuan (CNY)
+      - Indian Rupee (INR)
+      - Korean Won (KRW)
+      required: true
     - id: 3
       name: amount
-      label: amount
-      hint: null
+      label: Amount to Convert
+      hint: Enter the amount in the base currency (numbers only, e.g., 1500.00).
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: rate
-      label: rate
-      hint: null
+      name: exchange_rate
+      label: Exchange Rate
+      hint: Enter the rate to use, or leave blank to use the current market rate at processing time.
       type: number
       options: []
       required: false
     - id: 5
-      name: convert
-      label: convert
-      hint: null
-      type: note
+      name: conversion_purpose
+      label: Purpose of Conversion
+      hint: Briefly state why you need this conversion (e.g., vendor payment, travel advance, reconciliation).
+      type: text
       options: []
       required: false
     - id: 6
       name: converted_amount
-      label: converted_amount
-      hint: null
+      label: Converted Amount
+      hint: If known, enter the expected converted amount; otherwise leave blank for finance to calculate.
       type: number
       options: []
       required: false
     - id: 7
-      name: reset
-      label: reset
-      hint: null
-      type: number
+      name: needed_by_date
+      label: Needed By Date
+      hint: Enter the date you need the converted funds or confirmation by.
+      type: date
       options: []
       required: false
     - id: 8
-      name: confirm
-      label: confirm
-      hint: null
+      name: request_status
+      label: Request Status
+      hint: Select the current status of this request. Requesters should leave as Pending.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Pending
+      - Approved
+      - Completed
+      - Canceled
       required: false

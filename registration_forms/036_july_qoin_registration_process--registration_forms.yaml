@@ -1,188 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: july_qoin_registration_process
+    title: July Qoin Business Registration Process
     pages:
     - id: 1
-      name: registration_form
-      label: Registration Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: business_details
-      label: business_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: business_name
-      label: business name
-      hint: null
+      label: Business Name
+      hint: Enter the legal name of your business exactly as it appears on official documents.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 2
       name: business_address
-      label: business address
-      hint: null
+      label: Business Address
+      hint: Provide your business's full street address, including city and postal code.
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 3
       name: business_email
-      label: business email
-      hint: null
+      label: Business Email
+      hint: Enter the email address where you want to receive registration confirmations and follow-up messages.
       type: email
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 4
       name: business_phone
-      label: business phone
-      hint: null
+      label: Business Phone
+      hint: Enter the phone number the program team can use to reach your business.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: registration_details
-      label: registration details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: registration_date
-      label: registration date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: registration_time
-      label: registration time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: registration_note
-      label: registration note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
+      required: true
+    - id: 5
       name: category
-      label: category
-      hint: null
+      label: Business Category
+      hint: Choose the category that best describes your primary line of business.
       type: select_one
       options:
       - Food and Beverage
       - Retail
       - Services
       - Other
+      required: true
+    - id: 6
+      name: category_other
+      label: Other Category
+      hint: If you selected Other, type a short description of your business category here.
+      type: text
+      options: []
       required: false
-    - id: 13
+    - id: 7
       name: tags
-      label: tags
-      hint: null
+      label: Business Tags
+      hint: Select all tags that describe your business offerings. You can choose more than one.
       type: select_multiple
       options:
       - Fast Food
       - Food Cart
       - Bakery
       - Café
+      - Retail Store
+      - E-commerce
+      - Professional Service
       required: false
-    - id: 14
-      name: file_uploads
-      label: file uploads
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: category_other
-      label: other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
+    - id: 8
       name: other_description
-      label: description
-      hint: null
+      label: Other Tag
+      hint: If none of the tags fit your business, describe it in a few words here.
       type: text
       options: []
       required: false
-    - id: 18
-      name: category_id
-      label: category id
-      hint: null
-      type: number
+    - id: 9
+      name: registration_date
+      label: Registration Date
+      hint: Pick the date your business registration applies to or was submitted.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: registration_time
+      label: Registration Time
+      hint: Enter the time your registration was submitted, if you know it.
+      type: time
       options: []
       required: false
-    - id: 19
-      name: file_uploads_id
-      label: file uploads id
-      hint: null
-      type: number
+    - id: 11
+      name: registration_details
+      label: Registration Details
+      hint: Use this space for any additional details about your business that did not fit in the fields above.
+      type: text
       options: []
       required: false
-    - id: 20
-      name: business_name_id
-      label: business name id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: business_address_id
-      label: business address id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: business_email_id
-      label: business email id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: business_phone_id
-      label: business phone id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: category_other_id
-      label: other id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: file_uploads_id
-      label: file uploads id
-      hint: null
-      type: number
+    - id: 12
+      name: registration_note
+      label: Registration Notes
+      hint: Add any notes you want the registration team to see when they review your submission.
+      type: note
       options: []
       required: false

@@ -1,67 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: salon_appointment_hours_poll
+    title: Salon Appointment Hours Poll
     pages:
     - id: 1
-      name: salon_appointment_hours
-      label: select_time_slots
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: client_name
+      label: Your Full Name
+      hint: Name for the appointment booking.
+      type: text
+      options: []
       required: true
     - id: 2
-      name: available_hours
-      label: select_available_hours
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: preferred_hours
-      label: select_preferred_hours
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
       name: client_email
-      label: client_email
-      hint: null
+      label: Email Address
+      hint: We will send poll results and booking confirmation here.
       type: email
       options: []
       required: true
-    - id: 6
-      name: salon_phone
-      label: salon_phone
-      hint: null
+    - id: 3
+      name: client_phone
+      label: Phone Number
+      hint: Optional, for appointment reminders.
       type: text
       options: []
       required: false
+    - id: 4
+      name: service_requested
+      label: Service Requested
+      hint: Which service are you booking?
+      type: select_one
+      options:
+      - Haircut
+      - Hair Colour
+      - Styling / Blow-Dry
+      - Manicure / Pedicure
+      - Other (Describe Below)
+      required: true
+    - id: 5
+      name: preferred_days
+      label: Which Days Work Best for You?
+      hint: Select all days you are generally available.
+      type: select_multiple
+      options:
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
+      required: true
+    - id: 6
+      name: preferred_hours
+      label: Which Times of Day Do You Prefer?
+      hint: Select all time windows that work for you.
+      type: select_multiple
+      options:
+      - Morning (9 AM - 12 PM)
+      - Early Afternoon (12 PM - 3 PM)
+      - Late Afternoon (3 PM - 6 PM)
+      - Evening (After 6 PM)
+      required: true
     - id: 7
-      name: appointment_date
-      label: select_date
-      hint: null
-      type: text
+      name: preferred_date
+      label: Preferred Date for Next Appointment
+      hint: Your first choice; we will confirm actual availability.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 8
-      name: appointment_time
-      label: select_time
-      hint: null
+      name: alternate_date
+      label: Alternate Date
+      hint: Second choice if your preferred date is unavailable.
+      type: date
+      options: []
+      required: false
+    - id: 9
+      name: stylist_preference
+      label: Preferred Stylist (If Any)
+      hint: Leave blank if you have no preference.
       type: text
       options: []
-      required: true
+      required: false
+    - id: 10
+      name: additional_notes
+      label: Additional Notes or Requests
+      hint: Anything else we should know before booking you in.
+      type: text
+      options: []
+      required: false

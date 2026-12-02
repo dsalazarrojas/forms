@@ -6,139 +6,98 @@ inputSchema:
     - id: 1
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Enter the patient's full name as it appears on their records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter the patient's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: psychiatric_history
-      label: Psychiatric History
-      hint: null
-      type: note
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number where the patient can be reached.
+      type: text
       options: []
       required: false
     - id: 4
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Email address for appointment and billing correspondence.
+      type: email
       options: []
       required: false
     - id: 5
       name: chief_complaint
       label: Chief Complaint
-      hint: null
+      hint: Describe the main reason for today's visit, in the patient's own words if possible.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: mental_status
-      label: Mental Status
-      hint: null
+      name: current_symptoms
+      label: Current Symptoms
+      hint: Describe current symptoms, how often they occur, and how long they have been present.
       type: text
       options: []
       required: false
     - id: 7
-      name: medical_status
-      label: Medical Status
-      hint: null
+      name: psychiatric_history
+      label: Psychiatric History
+      hint: Note any past psychiatric care, hospitalizations, or previous diagnoses.
       type: text
       options: []
       required: false
     - id: 8
-      name: medication_use
-      label: Medication Use
-      hint: null
+      name: family_history
+      label: Family History
+      hint: Note any mental health conditions that run in the family.
       type: text
       options: []
       required: false
     - id: 9
-      name: family_history
-      label: Family History
-      hint: null
+      name: medical_history
+      label: Medical History
+      hint: List significant medical conditions the patient currently has or has had.
       type: text
       options: []
       required: false
     - id: 10
-      name: substance_use
-      label: Substance Use
-      hint: null
+      name: medication_use
+      label: Current Medications
+      hint: List all medications the patient currently takes, including doses if known.
       type: text
       options: []
       required: false
     - id: 11
-      name: mental_status
-      label: Mental Status
-      hint: null
-      type: date
+      name: allergies
+      label: Allergies
+      hint: List any medication or other allergies.
+      type: text
       options: []
       required: false
     - id: 12
-      name: medical_status
-      label: Medical Status
-      hint: null
-      type: date
+      name: substance_use
+      label: Substance Use
+      hint: Note any alcohol, tobacco, or other substance use. This information helps the team treat the patient safely.
+      type: text
       options: []
       required: false
     - id: 13
-      name: mental_status_1
-      label: Mental Status 1
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 14
-      name: medical_status_1
-      label: Medical Status 1
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 15
-      name: family_history_1
-      label: Family History 1
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 16
-      name: substance_prophets
-      label: Substance Prophets
-      hint: null
-      type: email
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name and phone number of an emergency contact.
+      type: text
       options: []
       required: false
-    - id: 17
-      name: mental_status_2
-      label: Mental Status 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - prophets
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the clinician should know before the visit.
+      type: text
+      options: []
       required: false

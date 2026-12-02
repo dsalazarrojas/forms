@@ -1,139 +1,128 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: medical_device_follow_up_form
+    title: Medical Device Follow-Up Form
     pages:
     - id: 1
-      name: form_start
-      label: Form Start
-      hint: null
-      type: number
+      name: device_name
+      label: Device Name
+      hint: Enter the name or model of the medical device being followed up.
+      type: text
       options: []
       required: true
     - id: 2
-      name: patient_id
-      label: Patient Id
-      hint: Enter patient ID
-      type: number
+      name: device_serial_number
+      label: Device Serial Number
+      hint: Enter the serial number printed on the device, if available, so the exact unit can be tracked.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 3
-      name: device_name
-      label: Device Name
-      hint: null
+      name: patient_id
+      label: Patient Identifier
+      hint: Enter the patient's medical record or account number used by your clinic, not their full name.
       type: text
       options: []
       required: true
     - id: 4
       name: feedback_date
-      label: Feedback Date
-      hint: null
+      label: Follow-Up Date
+      hint: Select the date this follow-up is taking place.
       type: date
       options: []
       required: true
     - id: 5
-      name: feedback
-      label: Feedback
-      hint: Describe your feedback
-      type: text
-      options: []
+      name: device_condition
+      label: Device Condition
+      hint: Choose the option that best describes how the device is currently working.
+      type: select_one
+      options:
+      - Working Well
+      - Minor Issue
+      - Needs Service
+      - Damaged
+      - Not In Use
       required: true
     - id: 6
-      name: rating
-      label: Rating
-      hint: null
-      type: number
+      name: patient_feedback
+      label: Patient Feedback
+      hint: Describe in the patient's own words how the device is working for them and any problems they mention.
+      type: text
       options: []
       required: true
     - id: 7
-      name: follow_up_date
-      label: Follow Up Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
-      name: follow_up_notes
-      label: Follow Up Notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: medical_device_status
-      label: Medical Device Status
-      hint: null
+      name: device_returned
+      label: Was the Device Returned?
+      hint: Answer Yes if the device has been returned to the clinic or supplier.
       type: select_one
       options:
-      - Active
-      - Non-Active
-      - Pending
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: return_date
+      label: Return Date
+      hint: Select the date the device was returned, if it has been returned.
+      type: date
+      options: []
+      required: false
+    - id: 9
+      name: overall_rating
+      label: Overall Device Rating
+      hint: Rate the patient's overall experience with the device. Leave blank if not applicable.
+      type: select_one
+      options:
+      - Poor
+      - Fair
+      - Good
+      - Very Good
+      - Excellent
       required: false
     - id: 10
-      name: device_returned
-      label: Device Returned
-      hint: null
-      type: select_multiple
+      name: follow_up_required
+      label: Is a Follow-Up Needed?
+      hint: Choose Yes if the device or patient needs another scheduled check-in.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: additional_comments
-      label: Additional Comments
-      hint: Enter any additional comments
-      type: text
+      name: follow_up_date
+      label: Next Follow-Up Date
+      hint: Select the date of the next scheduled follow-up, or leave blank if none is needed.
+      type: date
       options: []
       required: false
     - id: 12
-      name: patient_comments
-      label: Patient Comments
-      hint: Enter any comments from the patient
+      name: follow_up_notes
+      label: Follow-Up Notes
+      hint: Add instructions or observations for the staff member performing the next follow-up.
       type: text
       options: []
       required: false
     - id: 13
-      name: doctor_comments
-      label: Doctor Comments
-      hint: Enter any comments from the doctor
+      name: provider_name
+      label: Staff Member Name
+      hint: Enter the name of the staff member completing this follow-up.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: follow_up_status
-      label: Follow Up Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Non-Active
-      - Pending
-      required: false
-    - id: 15
-      name: follow_up_comments
-      label: Follow Up Comments
-      hint: Enter any follow-up comments
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other details relevant to this device follow-up.
       type: text
       options: []
       required: false
-    - id: 16
-      name: follow_up_doctor
-      label: Follow Up Doctor
-      hint: Enter the doctor's name
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: follow_up_date
-      label: Follow Up Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 18
-      name: follow_up_time
-      label: Follow Up Time
-      hint: null
-      type: time
-      options: []
-      required: true

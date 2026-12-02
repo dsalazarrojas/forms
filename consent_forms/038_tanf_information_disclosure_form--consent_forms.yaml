@@ -4,127 +4,124 @@ inputSchema:
     title: TANF Information Disclosure Form
     pages:
     - id: 1
-      name: client_consent
-      label: Client Consent
-      hint: null
-      type: select_one
-      options:
-      - Client consent given
-      - Client consent not given
-      required: false
-    - id: 2
-      name: authorization_date
-      label: Authorization Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: share_information_with
-      label: Share Information With
-      hint: null
-      type: select_multiple
-      options:
-      - First Party
-      - Third Party
-      required: false
-    - id: 4
-      name: authorization_details
-      label: Authorization Details
-      hint: Briefly describe the purpose of sharing TANF information
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: authorized_to_share_with
-      label: Authorized To Share With
-      hint: null
-      type: select_multiple
-      options:
-      - First Party
-      - Third Party
-      required: false
-    - id: 6
-      name: share_date
-      label: Share Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: note
-      label: Note
-      hint: Additional Information
+      name: form_intro
+      label: About This Authorization
+      hint: Complete this form only if you want to authorize the agency to share information from your TANF case with a specific person or organization you choose. You are not required to sign, and refusing to disclose does not affect your right to benefits.
       type: note
       options: []
       required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: null
+    - id: 2
+      name: client_name
+      label: Client Name
+      hint: Full legal name of the TANF client
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: client_address
+      label: Client Address
+      hint: Current street address
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: client_phone_number
+      label: Client Phone Number
+      hint: Best phone number to reach the client
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: client_email
+      label: Client Email
+      hint: Optional. Email address if the client has one
       type: email
       options: []
       required: false
-    - id: 9
-      name: phone_number
-      label: Phone Number
-      hint: null
+    - id: 6
+      name: case_number
+      label: TANF Case Number
+      hint: The case number the information will come from
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: authorizing_on_behalf_of
+      label: Who Is Authorizing
+      hint: Who is signing this authorization?
+      type: select_one
+      options:
+      - The client
+      - A parent or guardian for a minor client
+      - A legal representative
+      required: true
+    - id: 8
+      name: recipient_type
+      label: Recipient Type
+      hint: Choose whether the recipient is a person or an organization
+      type: select_one
+      options:
+      - A person (first party)
+      - An organization or representative (third party)
+      required: true
+    - id: 9
+      name: recipient_name
+      label: Recipient Name
+      hint: The name of the person or organization authorized to receive the information. This must be the client's choice.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: first_party
-      label: First Party
-      hint: null
+      name: recipient_address
+      label: Recipient Address
+      hint: Optional. Helps the agency confirm the correct recipient
       type: text
       options: []
       required: false
     - id: 11
-      name: third_party
-      label: Third Party
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: purpose_of_sharing
       label: Purpose of Sharing
-      hint: Briefly describe the purpose of sharing TANF information
+      hint: Why is the information being shared? For example, to verify benefits or to help a representative with an application.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 12
+      name: information_to_share
+      label: Information to Be Shared
+      hint: Select which parts of the case record the recipient may see
+      type: select_multiple
+      options:
+      - Benefit eligibility and case status
+      - Employment and income information
+      - Medical or disability information
+      - Verification documents
+      - All case information
+      required: true
     - id: 13
-      name: client_name
-      label: Client Name
-      hint: null
-      type: text
+      name: authorization_date
+      label: Authorization Date
+      hint: The date the client gives consent
+      type: date
       options: []
-      required: false
+      required: true
     - id: 14
-      name: client_address
-      label: Client Address
-      hint: null
+      name: client_signature
+      label: Client Signature
+      hint: Type the full name of the person authorizing the disclosure to sign
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: client_phone_number
-      label: Client Phone Number
-      hint: null
-      type: text
+      name: signature_date
+      label: Date Signed
+      hint: The date the signature was captured
+      type: date
       options: []
-      required: false
+      required: true
     - id: 16
-      name: client_email
-      label: Client Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: first_party_address
-      label: First Party
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Anything else needed to process the disclosure
       type: text
       options: []
       required: false

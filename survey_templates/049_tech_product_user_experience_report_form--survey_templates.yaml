@@ -1,211 +1,134 @@
 inputSchema:
   type: object
   properties:
-    title: tech_product_user_experience_report_form
+    title: Tech Product User Experience Report
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
-      type: note
+      name: product_name
+      label: Product Name
+      hint: Enter the name of the tech product you used.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: product_info
-      label: Product Info
-      hint: null
-      type: select_one
-      options:
-      - Apple
-      - Google
-      - Microsoft
+      name: product_version
+      label: Product Version
+      hint: Enter the version or build number you used, if you know it.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: user_experience
-      label: User Experience
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: issues
-      label: Issues
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: improvement_priorities
-      label: Improvement Priorities
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: tech_products
-      label: Tech Products
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: tech_teams
-      label: Tech Teams
-      hint: null
+      name: platform_used
+      label: What platform did you use?
+      hint: Select the device or platform you used the product on.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: tech_products_teams
-      label: Tech Products Teams
-      hint: null
-      type: select_multiple
+      - Desktop app
+      - Mobile app
+      - Tablet app
+      - Web browser
+      - Other
+      required: true
+    - id: 4
+      name: usage_frequency
+      label: How often do you use the product?
+      hint: Select the option that best matches how frequently you use it.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
+      - This was my first time
+      required: true
+    - id: 5
+      name: overall_rating
+      label: Overall, how would you rate the product?
+      hint: Choose a rating from 1 (Very poor) to 5 (Excellent).
+      type: select_one
+      options:
+      - 1 (Very poor)
+      - 2 (Poor)
+      - 3 (Average)
+      - 4 (Good)
+      - 5 (Excellent)
+      required: true
+    - id: 6
+      name: ease_of_use_rating
+      label: How easy was the product to use?
+      hint: Choose a rating from 1 (Very difficult) to 5 (Very easy).
+      type: select_one
+      options:
+      - 1 (Very difficult)
+      - 2 (Difficult)
+      - 3 (Average)
+      - 4 (Easy)
+      - 5 (Very easy)
+      required: true
+    - id: 7
+      name: what_worked_well
+      label: What worked well?
+      hint: Describe the features or functions that worked well for you.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: issues_experienced
+      label: What issues did you experience?
+      hint: Describe any errors, crashes, or confusing parts of the product.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: tech_product_issues
-      label: Tech Product Issues
-      hint: null
-      type: select_multiple
+      name: issue_severity
+      label: How serious were the issues you experienced?
+      hint: Select the severity of the problems you described, or choose the last option if you had none.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Minor
+      - Moderate
+      - Severe
+      - I did not experience issues
       required: false
     - id: 10
-      name: user_rating
-      label: User Rating
-      hint: null
-      type: number
+      name: feature_requests
+      label: What features would you like added?
+      hint: Describe any features or capabilities you wish the product had.
+      type: text
       options: []
       required: false
     - id: 11
-      name: user_feedback
-      label: User Feedback
-      hint: null
-      type: text
-      options: []
+      name: support_contacted
+      label: Did you contact product support?
+      hint: Select Yes if you reached out for help, No if you did not, or Not applicable if support was not available.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
       required: false
     - id: 12
-      name: tech_product_improvements
-      label: Tech Product Improvements
-      hint: null
-      type: text
-      options: []
+      name: support_experience
+      label: How was your experience with support?
+      hint: Rate the support you received, or choose the last option if you did not contact support.
+      type: select_one
+      options:
+      - Helpful
+      - Somewhat helpful
+      - Not helpful
+      - I did not contact support
       required: false
     - id: 13
-      name: improvement_suggestions
-      label: Improvement Suggestions
-      hint: null
+      name: additional_suggestions
+      label: Additional Suggestions
+      hint: Add any other feedback or suggestions for improving the product.
       type: text
       options: []
       required: false
     - id: 14
-      name: tech_product_usability
-      label: Tech Product Usability
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: usability_issues
-      label: Usability Issues
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: tech_product_support
-      label: Tech Product Support
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: support_channels
-      label: Support Channels
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: tech_product_design
-      label: Tech Product Design
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: tech_product_usability_features
-      label: Tech Product Usability Features
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: tech_product_support_channels
-      label: Tech Product Support Channels
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: tech_product_usability_issues
-      label: Tech Product Usability Issues
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: tech_product_usability_features
-      label: Tech Product Usability Features
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: tech_product_support_teams
-      label: Tech Product Support Teams
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: tech_product_usability_features_improvements
-      label: Tech Product Usability Features Improvements
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: tech_product_support_channels_improvements
-      label: Tech Product Support Channels Improvements
-      hint: null
-      type: text
+      name: respondent_email
+      label: Your Email
+      hint: Enter your email only if you would like the product team to follow up with you about your report.
+      type: email
       options: []
       required: false

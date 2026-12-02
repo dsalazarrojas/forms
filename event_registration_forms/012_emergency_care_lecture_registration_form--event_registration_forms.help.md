@@ -1,41 +1,32 @@
-# emergency_care_lecture_registration_form - Help Guide
+# Emergency Care Lecture Registration — Help Guide
 
 ## Purpose
-
-The emergency care lecture registration form is used to gather important information from individuals seeking to register for an emergency care lecture. This form captures essential details such as name, surname, email, phone number, and other relevant information to process the registration successfully.
+This form registers attendees for the emergency care lecture series, whether you are a clinician keeping skills current or a community member learning first response basics. Organizers use it to plan room capacity and streaming, tailor examples to the audience's professional mix, and send joining instructions. You provide your name and contact details, your role, the session and date you want, and how you plan to attend.
 
 ## How To Complete This Form
-
-To complete the emergency care lecture registration form, follow these steps:
-
-1. Fill out the form with accurate and complete information.
-2. Ensure that all required fields are completed, as indicated by the asterisk (\*) mark.
-3. Double-check your contact information and other details to avoid any discrepancies.
+1. Enter your first and last name, email, and phone number.
+2. Select your professional role so the speaker can pitch examples appropriately.
+3. Choose the lecture session and date you want from the published schedule.
+4. Tell us whether you will attend in person, online, or by recording.
+5. If the session has a fee, note your payment preference; add any accessibility needs in the final field.
 
 ## Field-by-Field Explanation
+*   **First Name** (`name`, text, required): Your given name for the attendance list.
+*   **Last Name** (`surname`, text, required): Your family name; match your ID if claiming continuing-education credit.
+*   **Email Address** (`email`, email, required): Where confirmation, venue or joining details, and handouts are sent.
+*   **Phone Number** (`phone`, text, optional): For short-notice schedule changes.
+*   **Date of Birth** (`date_of_birth`, date, optional): Only required when a credit-issuing body needs identity verification.
+*   **Professional Role** (`role`, select one, required): Your background — clinicians get clinical depth, sessions pitched at the public stay practical.
+*   **Emergency Contact Name / Phone / Relationship** (`emergency_contact_name`, `emergency_contact_phone`, `emergency_contact_relationship`, text, optional): Who to contact if something happens to you during an in-person session.
+*   **Lecture Session** (`course_title`, select one, required): The lecture you want to attend.
+*   **Session Date** (`start_date`, date, required): The date of that lecture from the published schedule.
+*   **Attendance Format** (`end_date`, select one, required): In person, live online, or watching the recording later.
+*   **Payment Preference** (`payment_method`, select one, optional): How you would prefer to pay if the session has a fee. Never enter card numbers on this form — payment happens through a secure link or at the door after your place is confirmed.
+*   **Accessibility Needs or Questions** (`notes`, text, optional): Seating, captioning, dietary, or content questions for the organizers.
 
-* **Name** (`name`, `text`, required): Enter your full name as it appears on your identification documents.
-* **Surname** (`surname`, `text`, required): Enter your surname as it appears on your identification documents.
-* **Email** (`email`, `email`, required): Enter your valid email address that we can use to communicate with you.
-* **Phone** (`phone`, `text`, optional): Enter your contact phone number for emergency contact purposes.
-* **Date of Birth** (`date_of_birth`, `date`, required): Enter your date of birth in the correct format (YYYY-MM-DD).
-* **Emergency Contact Name** (`emergency_contact_name`, `text`, optional): If someone you'd like to be contacted in case of an emergency, enter their name and contact information here.
-* **Emergency Contact Phone** (`emergency_contact_phone`, `text`, optional): Enter the contact phone number of the person you listed in the previous field.
-* **Event ID** (`event_id`, `number`, required): This is the unique ID for the emergency care lecture you are registering for.
-* **Course Title** (`course_title`, `text`, required): Enter the title of the emergency care lecture you are registering for.
-* **Start Date** (`start_date`, `date`, optional): Enter the start date of the emergency care lecture, if applicable.
-* **End Date** (`end_date`, `date`, optional): Enter the end date of the emergency care lecture, if applicable.
-* **Venue** (`venue`, `text`, optional): Enter the venue where the emergency care lecture will take place.
-* **Address** (`address`, `text`, optional): Enter the address of the venue where the emergency care lecture will take place.
-* **City** (`city`, `text`, optional): Enter the city where the emergency care lecture will take place.
-* **State/Province** (`state_province`, `text`, optional): Enter the state or province where the emergency care lecture will take place.
-* **Zip/Postal Code** (`zip_postal_code`, `text`, optional): Enter the zip or postal code of the venue.
-* **Country** (`country`, `text`, optional): Enter the country where the emergency care lecture will take place.
-* **Payment Method** (`payment_method`, `select_one`, required): Choose your preferred payment method from the provided options.
-* **Payment Transaction ID** (`payment_transaction_id`, `text`, optional): This is the unique ID for the payment transaction.
-* **Payment Date** (`payment_date`, `date`, optional): Enter the date of the payment.
-* **Payment Status** (`payment_status`, `select_multiple`, required): Select the payment status from the provided options.
-* **Emergency Contact Relationship** (`emergency_contact_relationship`, `text`, optional): Describe your relationship with the emergency contact person.
-* **Notes** (`notes`, `text`, optional): Add any additional notes or comments about your registration.
-* **Submission Status** (`submission_status`, `select_multiple`, required): Select the submission status from the provided options.
-* **Submit** (`submit`, `text`, optional): Click the submit button to complete your registration.
+## Before Publishing
+*   Replace the Lecture Session options and publish the matching dates before going live — registrants can only choose from sessions you actually offer, and stale options generate rework.
+*   Attending these lectures does not by itself confer certification or a clinical credential. State clearly whether continuing-education credit is available, which body issues it, and how attendees claim it.
+*   Content is educational and is not a substitute for formal training, local protocol, or medical advice; say so on the registration page.
+*   Collect fees through your payment gateway after confirming places — this form must never accept card numbers, and "Pay at the Door" should match your actual check-in process.
+*   Emergency contact details are used only for on-site incidents; disclose that in your privacy notice and limit access to event staff.

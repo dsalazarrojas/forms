@@ -1,58 +1,48 @@
-The Food Sampling Equipment Order Form is designed for food manufacturers and suppliers to place orders for sampling equipment, which is used to collect samples of food products. This form is essential for accurately and efficiently managing sampling equipment orders. 
-
-The form is divided into several sections that capture critical information necessary for the smooth execution of the order. 
-
-Please ensure you're using the correct equipment and sampling methods for your specific needs. This form will help guide you through the process.
-
-</thinking>
-
 # Food Sampling Equipment Order Form - Help Guide
+
 ## Purpose
-The purpose of this form is to place orders for sampling equipment for food manufacturers and suppliers.
+
+This form is used by food manufacturers, processors, and suppliers to place orders for food sampling equipment such as sterile bags, swab kits, containers, and thermometers. It collects what equipment is needed, the quantity, delivery and shipping details, and the contact information of the person placing the order. The completed form gives the purchasing team everything needed to fulfill and ship the order.
 
 ## How To Complete This Form
-1. Ensure you have all the necessary information ready before starting the form.
-2. Fill in the order details section with the specific equipment required and the sampling method.
-3. Select the sampling tools and lab equipment needed for the order.
-4. Choose the delivery method for the sampling equipment.
-5. Enter the order date and delivery date.
-6. Provide the orderer's contact information (email, phone number, and address).
-7. Fill in the shipping address.
-8. Optionally, add any delivery notes or order comments.
-9. Review the form for accuracy and completeness before submission.
+
+1.  Describe the order in the Order Details field and select the equipment type.
+2.  Enter the quantity, select the sampling tool, and add any additional lab equipment.
+3.  Select the delivery method and shipping method, and enter the order date and delivery date.
+4.  Enter the orderer's name, email, and phone, plus the shipping address.
+5.  Add the company name, department, payment method, and any budget code if applicable.
+6.  Describe the intended use and sample types if helpful.
+7.  Confirm the quantities and agree to the terms, then submit.
+
+The order details, equipment type, quantity, sampling tool, delivery method, order date, delivery date, orderer name, email, phone, shipping address, shipping method, delivery status, payment method, quantity confirmation, and terms agreement are required. The remaining fields are optional.
 
 ## Field-by-Field Explanation
-* **Order Details**: This section is for providing detailed information about the order, including equipment requirements.
-* **Equipment Selected**: This field is to determine if any equipment was selected for the order.
-* **Sampling Tool Quantity**: This field is used to specify how many sampling tools are required.
-* **Sampling Tool Selected**: This field is to determine if any sampling tools are selected for the order.
-* **Lab Equipment Selected**: This field is used to select the lab equipment needed for the order.
-* **Sample Delivery Method**: This field is to determine the method of sample delivery.
-* **Order Date**: This field is used to specify when the order will be taken out.
-* **Delivery Date**: This field is to specify the date of the delivery of the sampling equipment.
-* **Orderer**: This field is for entering the orderer's email address.
-* **Orderer Email**: This field is for entering the orderer's email address.
-* **Orderer Phone**: This field is for entering the orderer's phone number.
-* **Shipping Address**: This field is for entering the shipping address of the orderer.
-* **Orderer**: This field is to enter the orderer's name.
-* **Orderer Phone**: This field is to enter the orderer's phone number.
-* **Shipping Method**: This field is to determine the method of shipping for the order.
-* **Delivery Notes**: This field is for any additional comments about the delivery.
-* **Order Comments**: This field is for any comments about the order.
-* **Orderer Address**: This field is for the orderer's address.
-* **Delivery Status**: This field is to determine the status of the delivery.
-* **Equipment Selected 2**: This field is used to select any additional equipment.
-* **Sampling Tool Selected 2**: This field is used to select any additional sampling tools.
-* **Sample Quantity 2**: This field is used to select the quantity of the sampling tools.
-* **Sample Delivery Method 2**: This field is used to select the method of sample delivery.
-* **Delivery Date 2**: This field is used to specify the date of the delivery of the additional sampling equipment.
-* **Shipping Method 2**: This field is used to select the method of shipping for the additional sampling equipment.
 
-## Tips
-- Ensure you fill in all the required fields before submission.
-- Use accurate and precise language when filling in any field.
-- Double-check for any errors before submission.
-- If you're unsure about any of the fields, consult your supervisor or a colleague.
-- Use the form multiple times if necessary, to place multiple orders. 
+*   **Order Details**: Briefly describe the sampling equipment you are ordering and what it will be used for.
+*   **Equipment Type**: Select the category of sampling equipment you need, such as Sampling bags, Sterile containers, or Thermometers.
+*   **Quantity**: Enter the number of units you need for this order.
+*   **Sampling Tool**: Select the specific sampling tool, such as Sterile bag, Swab kit, or Collection container.
+*   **Lab Equipment**: Select any additional lab equipment included in this order.
+*   **Delivery Method**: Select how the equipment should be delivered, such as Standard shipping, Expedited shipping, or Pickup.
+*   **Order Date / Delivery Date**: Enter when the order is placed and when the equipment needs to arrive.
+*   **Orderer Name / Email / Phone**: Enter the contact details of the person placing the order.
+*   **Shipping Address**: Enter the full street address where the equipment should be shipped.
+*   **Shipping Method**: Select the shipping carrier or service, such as Standard, Express, or Freight.
+*   **Delivery Notes**: Add any notes for the delivery, such as delivery hours or gate instructions.
+*   **Order Comments**: Add any other comments or special instructions about the order.
+*   **Company Name / Department**: Enter the company and department the order is for, such as Quality Control.
+*   **Delivery Status**: Select the current status of the delivery, such as Pending, In Transit, or Delivered.
+*   **Payment Method**: Select how this order will be paid for, such as Purchase order, Credit card, or Invoice.
+*   **Budget Code**: Enter the budget or cost center code to charge this order to, if applicable.
+*   **Intended Use**: Describe what the equipment will be used to sample or test.
+*   **Sample Type**: Select the type of food samples the equipment will be used for.
+*   **Quantity Confirmation**: Confirm the quantities entered are correct.
+*   **Terms Agreement**: Confirm you agree to the ordering terms and conditions.
+*   **Submission Date**: Enter the date the order is submitted for processing.
 
-Please let me know if this meets your expectations, or if you'd like me to clarify or improve anything.
+## Before Publishing
+
+*   If the equipment will be used for food safety testing, verify that the products you list (for example, sterile containers or swab kits) are suitable for food contact and follow any applicable food safety requirements for your facility and jurisdiction.
+*   Confirm your internal purchasing process: who approves orders, whether a purchase order number is required, and what the payment terms are, and make sure the form fields match that workflow.
+*   If this order is used in a regulated food production environment, sampling equipment may need to be traceable and maintained to quality standards. Decide whether you also need to track lot numbers or calibration records for the equipment ordered.
+*   Do not present the delivery date as a guarantee; communicate internally that it is the requested arrival date and that actual delivery depends on stock and carrier.

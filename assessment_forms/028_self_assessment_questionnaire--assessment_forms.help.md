@@ -1,54 +1,25 @@
-# self_assessment_questionnaire - Help Guide
+# Personal Growth Self Assessment Questionnaire - Help Guide
+
 ## Purpose
-The self-assessment questionnaire is a form used to gather information from users about their self-assessment process. It helps us understand your current situation, goals, and next steps to improve the system and provide better support.
+This questionnaire offers a structured space to reflect on motivation, current situation, goals, and support needs. It is used by individuals, coaches, or program participants to capture a snapshot in time before planning next steps. It collects what you want to assess, your goals, an honest picture of your current situation, and the next actions you intend to take, so you and any trusted reviewer can align on support.
 
 ## How To Complete This Form
-To complete this form, simply follow the steps below:
-
-1. Read the introduction page to understand the purpose of this form.
-2. Answer the questions and provide as much detail as possible about your current situation, goals, and next steps.
-3. Fill in your email and phone number for contact purposes.
-4. Select the "submit" button to send your feedback.
+1. Read the welcome overview, then briefly note what motivates you to complete the assessment right now.
+2. Select the life or work areas you want to reflect on, describe your main goals and your current situation in your own words, and indicate what support would help most.
+3. Outline one or two concrete next steps, add any additional reflections, and optionally enter your email and phone if you want a private copy or follow-up. Add the date and submit.
 
 ## Field-by-Field Explanation
-### 1. Welcome to the self-assessment questionnaire
-This page is just an introduction to the form. Please read it carefully before proceeding.
+- **Welcome and Overview** (`introduction`): Context on the purpose of this reflection and that there are no right or wrong answers — answer for yourself.
+- **What Motivates You to Complete This Assessment?** (`motivation`): Your personal reason for reflecting now, e.g. "Preparing for a performance review" or "Taking stock after a project finished."
+- **Which Areas Would You Like to Reflect On?** (`self_assessment`): Choose all domains you want to consider today. You can focus on different areas next time.
+- **What Are Your Main Goals Right Now?** (`goals`): 1-3 specific goals, such as "Complete course module 3" or "Improve work-life balance."
+- **How Would You Describe Your Current Situation?** (`current_situation`): An honest snapshot — what is going well, what is challenging, and what has changed recently.
+- **What Support or Resources Would Help You Most?** (`needs`): Select support types that resonate, or describe your need in the next-step field if not listed. Choose "No additional support needed" if you are set for now.
+- **What Next Steps Will You Take?** (`next_steps`): Concrete near-term actions, e.g. "Schedule mentoring session next week." Keep them small and achievable.
+- **Additional Comments or Reflections** (`additional_comments`): Optional space for anything the earlier fields did not capture.
+- **Email Address** (`email`): Optional email to receive a private copy of your responses. Leave blank if you prefer to keep the reflection only in session.
+- **Phone Number** (`phone`): Optional phone for follow-up only if you have requested it.
+- **Assessment Date** (`assessment_date`): The date of this reflection — useful for tracking change when you revisit the questionnaire later.
 
-### 2. What motivates you
-This question is meant to understand what drives you to complete this self-assessment questionnaire. Try to be as specific as possible and provide details about your goals and aspirations.
-
-### 3. What do you want to self-assess
-This is a multiple-choice question where you can select one or more options that apply to your situation. Please choose all that apply.
-
-* 'Yes'
-* 'No'
-
-### 4. Goals
-This question is meant to help us understand what you're trying to achieve. Please provide as much detail as possible about your goals.
-
-### 5. Current Situation
-This field is a space for you to describe your current situation in as much detail as possible.
-
-### 6. Needs
-This is a text field where you can list any needs or challenges you're currently facing.
-
-### 7. Next steps
-This field is for you to outline any next steps you plan to take or actions you'll take to address your current situation.
-
-### 8. Additional comments
-This is an optional field for you to provide any additional comments or feedback about your experience with the system.
-
-### 9. Email
-This is your email address where we'll contact you for follow-up questions or to provide support.
-
-### 10. Phone
-This is your phone number where we'll contact you for follow-up questions or to provide support.
-
-### 11. Date (optional)
-If you're completing this form in person, this is the date of the self-assessment.
-
-### 12. Time (optional)
-If you're completing this form in person, this is the time of the self-assessment.
-
-### 13. Submit
-This is the final button to submit your feedback and complete the form. Make sure to fill in all required fields before submitting.
+## Before publishing
+This questionnaire is a personal reflection tool, not a clinical, diagnostic, or compliance assessment — do not present it as a mental health screening, performance evaluation, or certified review. Before publishing, tailor the focus areas and support options to what you can actually provide, and ensure participants know who will see their responses and how long they are kept. Keep all fields except the core reflection optional so people can share at their comfort level, and encourage anyone needing professional support to seek qualified help. Explain that email and phone are optional and used only to send a private copy or requested follow-up.

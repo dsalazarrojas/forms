@@ -1,77 +1,59 @@
 inputSchema:
   type: object
   properties:
-    title: favorite_holiday_tree_voting
+    title: Favorite Holiday Tree Voting Form
     pages:
     - id: 1
-      name: name
-      label: name
-      hint: null
+      name: voter_name
+      label: Voter Name
+      hint: Enter your name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Optional. Enter your email address if you would like to receive the voting results.
       type: email
       options: []
       required: false
     - id: 3
+      name: favorite_tree
+      label: Which Holiday Tree Do You Vote For?
+      hint: Select the holiday tree you like the most.
+      type: select_one
+      options:
+      - Pines
+      - Firs
+      - Spruces
+      - Cedars
+      - Artificial Trees
+      required: true
+    - id: 4
+      name: tree_decoration
+      label: What Is Your Favorite Tree Decoration?
+      hint: Select the decoration you enjoy most on a holiday tree.
+      type: select_one
+      options:
+      - Ornaments
+      - Lights
+      - Tinsel
+      - Tree Topper
+      - Garlands
+      required: false
+    - id: 5
       name: eligibility_confirmation
-      label: eligibility_confirmation
-      hint: null
+      label: Confirm Eligibility to Vote
+      hint: Select Yes to confirm you are eligible to vote in this holiday tree contest.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 4
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: captcha
-      label: _captcha
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: captcha
-      label: captcha
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: ga_id
-      label: _ga_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: utm_id
-      label: _utm_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: cancel
-      label: cancel
-      hint: null
+      name: comments
+      label: Comments
+      hint: Optional. Share why you chose your favorite holiday tree.
       type: text
       options: []
       required: false

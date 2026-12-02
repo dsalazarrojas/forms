@@ -1,24 +1,30 @@
-# new_client_registration_form - Help Guide
+# New Client Registration - Help Guide
+
 ## Purpose
-The new client registration form is designed to collect essential information from potential new clients, enabling our team to understand their identity, contact details, and expectations better. This form helps in the initial assessment and setup process for new clients.
+
+Use this form to register as a new client so our team can create your record before your first visit or order. It captures who you are, how to reach you, and what you are looking for, and it records your agreement to our terms of service. Registration takes about two minutes and only needs to be completed once.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-1. Ensure you have all the required information readily available.
-2. Fill in the form with accurate and up-to-date details.
-3. Review your entries before submission to ensure everything is correct.
+
+1. Enter your first and last name exactly as you want them to appear on your client record.
+2. Add your email address (and phone number if you would like us to have it).
+3. Tell us how you found us and what products or services you are interested in.
+4. Accept the terms of service and choose your marketing preference, then submit.
 
 ## Field-by-Field Explanation
-* **First Name** (`id: 1`, `type: text`, `required: false`): Enter your first name here.
-* **Last Name** (`id: 2`, `type: text`, `required: false`): Enter your last name here.
-* **Email** (`id: 3`, `type: email`, `required: false`): Enter a valid email address here.
-* **Phone** (`id: 4`, `type: text`, `required: false`): Enter your phone number here.
-* **Life Status** (`id: 5`, `type: text`, `required: false`): Describe your current life situation here.
-* **Expectations** (`id: 6`, `type: text`, `required: false`): Specify your expectations from our services or products here.
-* **Agreement Terms** (`id: 7`, `type: text`, `required: false`): Accept or decline our agreement terms here.
-* **Consent** (`id: 8`, `type: text`, `required: false`): Confirm your consent to our terms and conditions here.
 
-## Tips
-* Please ensure all fields are accurately filled in before submitting the form.
-* If you have any questions or concerns, feel free to contact us for assistance.
-* Review and update your information as needed after the initial submission.
+* **First Name**: Your given name, used by our team when addressing you.
+* **Last Name**: Your family name, used to keep your record unique and accurate.
+* **Email Address**: The address that receives your confirmations and account updates.
+* **Phone Number**: Optional. A number for quick questions or time-sensitive confirmations.
+* **How Did You Hear About Us?**: Optional. Helps us understand which of our outreach channels work.
+* **What Are You Looking For?**: Optional but helpful. Describe the product or service you want so we can prepare for your first contact.
+* **Terms of Service Agreement**: Your acceptance of our terms covering payments, cancellations, and use of our services. You must select "I Agree" to register.
+* **Marketing Consent**: Controls whether we may send you news and promotional emails. Choosing "No" never affects your service messages.
+
+## Before Publishing
+
+- Link your actual terms of service and privacy policy next to this form; the agreement question is meaningless if clients cannot read what they are accepting.
+- Keep a dated record of each client's consent answers so you can honor unsubscribes and deletion requests promptly.
+- If you operate in a jurisdiction with data-protection or anti-spam rules, have counsel confirm your consent wording matches what those rules require before launch; this template does not guarantee compliance on its own.
+- Decide in advance how long you keep records of people who register but never become active clients, and state that period in your privacy policy.

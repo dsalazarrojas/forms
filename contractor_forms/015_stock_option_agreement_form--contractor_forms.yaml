@@ -1,65 +1,77 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Stock Option Agreement Form
     pages:
     - id: 1
-      name: stock_option_agreement
-      label: Stock Option Agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: participant_name
-      label: Participant Name
-      hint: null
+      label: Participant Full Name
+      hint: Full legal name of the person receiving the stock option grant.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: participant_title
+      label: Participant Title Or Role
+      hint: The title or role of the participant, for example contractor, consultant, or employee.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: participant_title
-      label: Participant Title
-      hint: null
-      type: text
+      name: participant_email
+      label: Participant Email
+      hint: Email address for delivering the agreement and updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
+      name: grant_date
+      label: Grant Date
+      hint: The date the stock options are granted.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: participant_title
-      label: Participant Title
-      hint: null
+      name: option_type
+      label: Option Type
+      hint: Select the type of stock option being granted.
+      type: select_one
+      options:
+      - Incentive Stock Option
+      - Non-Qualified Stock Option
+      required: true
+    - id: 6
+      name: number_of_options
+      label: Number Of Options Granted
+      hint: The total number of stock options covered by this agreement.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: exercise_price
+      label: Exercise Price Per Share
+      hint: The price per share at which the options may be exercised, if set.
       type: text
       options: []
       required: false
-    - id: 6
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
+    - id: 8
+      name: vesting_start_date
+      label: Vesting Start Date
+      hint: The date the vesting schedule begins.
+      type: date
       options: []
       required: false
-    - id: 7
-      name: participant_date_of_birth
-      label: Participant Date of Birth
-      hint: null
-      type: date
+    - id: 9
+      name: vesting_schedule
+      label: Vesting Schedule
+      hint: Describe the vesting schedule, for example 25% per year over four years.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: comments
+      label: Notes Or Comments
+      hint: Any additional notes related to the grant.
+      type: text
       options: []
       required: false

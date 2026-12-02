@@ -6,60 +6,62 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name so we know who to contact.
       type: text
       options: []
       required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: Provide an email address so we can send you information about IMSA and your discovery visit.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: 'Optional: a phone number we can use if we need to reach you about your request.'
       type: text
       options: []
       required: false
     - id: 4
       name: date
-      label: Date
-      hint: null
+      label: Preferred Date
+      hint: Select the date you would like to visit or attend an IMSA event.
       type: date
       options: []
       required: false
     - id: 5
       name: time
-      label: Time
-      hint: null
+      label: Preferred Time
+      hint: Choose a preferred time of day for your visit or a follow-up call.
       type: time
       options: []
       required: false
     - id: 6
       name: note
-      label: Note
-      hint: null
+      label: Tell Us More
+      hint: Use this space to share what you would like to discover about IMSA — a race visit, a series, or a program.
       type: note
       options: []
-      required: true
+      required: false
     - id: 7
-      name: select_one
-      label: Select One
-      hint: null
+      name: attend_race
+      label: Do You Plan to Attend a Race?
+      hint: Let us know if you are planning to attend an IMSA race so we can send you the right information.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 8
-      name: select_multiple
-      label: Select Multiple
-      hint: null
+      name: interest_areas
+      label: What Interests You About IMSA?
+      hint: Select all that apply so we can tailor what we share with you.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Attending a Race
+      - News and Updates
+      - Learning About the Series
+      - Volunteering
       required: false

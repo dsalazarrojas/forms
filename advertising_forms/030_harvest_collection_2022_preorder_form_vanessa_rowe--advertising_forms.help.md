@@ -1,28 +1,26 @@
-<thinking>
+# 2022 Harvest Collection Preorder Form
 
-This form is for customers to express interest in pre-ordering the 2022 harvest collection. It is intended for customers who want to secure their spot in the collection, but it is not a guaranteed order. The form is designed to collect contact information and other relevant details from customers. It is likely used by marketing or customer service teams to follow up with customers and confirm their interest in the collection.
+## Purpose
 
-To complete this form, follow the instructions below:
+This form lets customers express interest in pre-ordering the 2022 Harvest Collection. It is for people who want to secure a spot when the collection becomes available, but it is **not** a guaranteed or paid order. The form collects your name and contact details, plus optional shipping and quantity preferences, so the studio or sales team can follow up with accurate availability and ordering information.
 
-## How To Complete This Form
+## Field guide
 
-1. Fill out the form with your information, making sure to enter your real name and valid email address.
-2. If you have any specific requests or questions, include them in the "phone" field.
-3. If you would like to provide your address for shipping or other purposes, enter it in the "address" field.
-4. If you would like to specify a date for pre-ordering, you can select the "order_date" field and choose a date from the calendar prompt.
-5. Once you have filled out all the required and optional fields, click submit to send the form.
+- **Full Name** — Your name as you would like to be contacted.
+- **Email** — A valid email address where we can reach you about your preorder.
+- **Phone Number** — Optional — a number where we can reach you if email doesn't work.
+- **Shipping Address** — Optional — include it now so we can prepare fulfillment if you confirm your order.
+- **Items of Interest** — Whether you're interested in the full collection or selected pieces.
+- **Quantity Estimate** — Optional — roughly how many pieces you'd be interested in.
+- **Preferred Contact Method** — How you'd most like to hear from us about availability and ordering.
+- **Comments or Questions** — Optional — anything you'd like us to know about your interest in the collection.
 
-## Field-by-Field Explanation
+Your name and email are required so we can follow up with you; everything else is optional and helps us plan quantities and communicate the way you prefer.
 
-* **Pre-Order Form** (`preorder_form`, text, required: false): Enter your interest in pre-ordering the 2022 harvest collection.
-* **Name** (`name`, text, required: false): Your real name, as you would like to be contacted.
-* **Email** (`email`, email, required: false): A valid email address where you can be reached.
-* **Phone** (`phone`, text, required: false): Enter your phone number to receive calls or texts from our team.
-* **Address** (`address`, text, required: false): Enter your address for shipping or other purposes.
-* **Order Date** (`order_date`, date, required: false): If you have a specific date for pre-ordering, select it from the calendar prompt.
+## Before publishing
 
-## Tips
-
-* Please note that this form is not a guaranteed order, but rather an expression of interest in pre-ordering the 2022 harvest collection.
-* Our team will follow up with you once we have more information about the collection and availability.
-* If you have any questions or concerns, do not hesitate to reach out to us directly.
+- Make the "expression of interest, not a guaranteed order" status clearly visible on the form page itself, not just in this guide — this form does not place or reserve an order.
+- This form does not collect payment. If you plan to take deposits or payment for preorders, add a separate checkout process and link to it; do not use this form for that.
+- Use the contact details only for preorder follow-up. Do not add respondents to a marketing list without their consent, and respect unsubscribe requests and privacy laws that apply where you operate.
+- Set expectations for when customers will hear back and for limited-edition quantities, so the collection's scarcity is stated honestly rather than implied.
+- Decide who owns the customer contact data and how long it is kept, and consider whether you still need the shipping address field if fulfillment is handled later by a separate system.

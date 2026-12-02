@@ -4,189 +4,139 @@ inputSchema:
     title: Interdisciplinary Teaching Perception Survey
     pages:
     - id: 1
-      name: form_title
-      label: form_title
-      hint: null
-      type: text
+      name: info_header
+      label: -- Your Information --
+      hint: ""
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 3
-      name: description
-      label: description
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Optional. You may answer anonymously if you prefer
       type: text
       options: []
       required: false
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Optional, used only if you want a follow-up or a copy of the summary
+      type: email
+      options: []
+      required: false
     - id: 4
-      name: form_comments
-      label: form_comments
-      hint: null
+      name: role
+      label: Role or Job Title
+      hint: For example, Teacher, Curriculum Coordinator, or Administrator
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 6
-      name: contact_number
-      label: contact_number
-      hint: null
+      name: department
+      label: Department or Subject Area
+      hint: The department or subject area you teach in
       type: text
       options: []
       required: false
-    - id: 7
-      name: department
-      label: department
-      hint: null
+    - id: 6
+      name: teaching_level
+      label: Teaching Level
+      hint: Select the level you currently teach
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Elementary School
+      - Middle School
+      - High School
+      - Higher Education
+      - Other
       required: true
-    - id: 8
-      name: job_title
-      label: job_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
+    - id: 7
       name: years_of_service
-      label: years_of_service
-      hint: null
+      label: Years of Teaching Experience
+      hint: Enter the number of years you have been teaching
       type: number
       options: []
       required: true
-    - id: 10
-      name: teaching_level
-      label: teaching_level
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 11
-      name: departmentalization
-      label: departmentalization
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: benefits
-      label: benefits
-      hint: null
+    - id: 8
+      name: views_header
+      label: -- Your Views on Interdisciplinary Teaching --
+      hint: ""
       type: note
       options: []
       required: false
-    - id: 13
+    - id: 9
+      name: familiarity
+      label: How Familiar Are You With Interdisciplinary Teaching?
+      hint: Choose the option that best matches your experience
+      type: select_one
+      options:
+      - Not familiar
+      - Somewhat familiar
+      - Familiar
+      - Very familiar
+      required: true
+    - id: 10
+      name: benefits
+      label: What Benefits Have You Observed?
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Deeper student engagement
+      - Stronger real-world connections
+      - Improved critical thinking
+      - Better teacher collaboration
+      - No benefits observed
+      required: false
+    - id: 11
       name: challenges
-      label: challenges
-      hint: null
-      type: note
+      label: What Challenges Have You Encountered?
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Time for planning
+      - Scheduling across subjects
+      - Increased teacher workload
+      - Hard to assess outcomes
+      - Difficulty coordinating with colleagues
+      - No challenges encountered
+      required: false
+    - id: 12
+      name: effectiveness
+      label: How Effective Is Interdisciplinary Teaching?
+      hint: Rate its overall effectiveness in your setting
+      type: select_one
+      options:
+      - Not effective
+      - Slightly effective
+      - Moderately effective
+      - Very effective
+      - Extremely effective
+      required: true
+    - id: 13
+      name: benefits_comments
+      label: Comments on Benefits
+      hint: Share any additional detail on benefits you have observed
+      type: text
       options: []
       required: false
     - id: 14
-      name: effectiveness
-      label: effectiveness
-      hint: null
-      type: note
+      name: challenges_comments
+      label: Comments on Challenges
+      hint: Describe any challenges or obstacles you have faced
+      type: text
       options: []
       required: false
     - id: 15
-      name: form_comments
-      label: form_comments
-      hint: null
-      type: note
+      name: effectiveness_comments
+      label: Comments on Effectiveness
+      hint: Add context about what has or has not worked well
+      type: text
       options: []
       required: false
     - id: 16
-      name: teaching_level_comments
-      label: teaching_level_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: department_comments
-      label: department_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: email_comments
-      label: email_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: contact_number_comments
-      label: contact_number_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: years_of_service_comments
-      label: years_of_service_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: teaching_level_comments
-      label: teaching_level_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: benefits_comments
-      label: benefits_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: challenges_comments
-      label: challenges_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: effectiveness_comments
-      label: effectiveness_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: teaching_level_2
-      label: teaching_level_2
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you want to share about interdisciplinary teaching
       type: text
       options: []
-      required: true
+      required: false

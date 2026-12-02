@@ -1,83 +1,30 @@
-# rv park booking form - Help Guide
+# RV Park Booking Request Form - Help Guide
 ## Purpose
-The RV park booking form is used for managing reservations and bookings at an RV park. This form collects information from both the guest and the park staff for efficient management of bookings.
+This form lets guests request a campsite reservation at an RV park by providing contact details, stay dates, party size, and rig and site preferences. It is used by travelers and park staff to match a request to available sites, confirm hookup and length requirements, and communicate arrival details. Each submission covers one reservation request for the specified dates.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1.  Enter the Rv Park Name and Rv Park Address.
-2.  Enter the Guest Name, Guest Email, and Guest Phone.
-3.  Select the Arrival Date and Departure Date.
-4.  Choose the Arrival Time and Departure Time.
-5.  Enter the Number of People and Number of Units.
-6.  Select the Unit Type.
-7.  Choose the Payment Method.
-8.  Enter the Reservation Note (if necessary).
-9.  Enter a Message to Staff (if necessary).
-10.  Agree to the terms and policies.
-11.  Select the Rv Park Reservation Status.
-12.  Enter the Guest Message to Rv Park (if necessary).
-13.  Select the Rv Park Booking Status (if necessary).
-14.  Select if Payment has been Received.
-15.  Select the Rv Park Staff Response (if necessary).
-16.  Enter a Message to Guest (if necessary).
+Enter your name, email, and phone so the park can confirm or follow up on your request, then select arrival and departure dates and an estimated arrival time. Add guest and site counts, your RV length, and hookup and site-type preferences, choose a payment preference if listed, and note any special requests. Read the park rules and cancellation policy and confirm acknowledgment before submitting.
 
 ## Field-by-Field Explanation
-
-*   **Rv Park Name**: <code>rv_park_name</code> (Required, text)
-    Enter the name of the RV park. This field is used for internal management purposes.
-*   **Rv Park Address**: <code>rv_park_address</code> (Required, text)
-    Enter the address of the RV park. This field is also used for internal management purposes.
-*   **Guest Name**: <code>guest_name</code> (Required, text)
-    Enter your name as the guest.
-*   **Guest Email**: <code>guest_email</code> (Required, email)
-    Enter your email address so the park staff can contact you.
-*   **Guest Phone**: <code>guest_phone</code> (Required, text)
-    Enter your phone number so the park staff can contact you.
-*   **Arrival Date**: <code>arrival_date</code> (Required, date)
-    Select the date you plan to arrive at the RV park.
-*   **Departure Date**: <code>departure_date</code> (Required, date)
-    Select the date you plan to depart from the RV park.
-*   **Arrival Time**: <code>arrival_time</code> (Required, time)
-    Select the time you plan to arrive at the RV park.
-*   **Departure Time**: <code>departure_time</code> (Required, time)
-    Select the time you plan to depart from the RV park.
-*   **Number of People**: <code>number_of_people</code> (Required, number)
-    Enter the number of people in your group.
-*   **Number of Units**: <code>number_of_units</code> (Required, number)
-    Enter the number of units you plan to book.
-*   **Unit Type**: <code>unit_type</code> (Required, select_one)
-    Select the type of unit you want to book.
-*   **Payment Method**: <code>payment_method</code> (Required, select_one)
-    Select the method of payment for your reservation.
-*   **Reservation Note**: <code>reservation_note</code> (Optional, text)
-    Add any additional comments about your reservation.
-*   **Message to Staff**: <code>message_to_staff</code> (Optional, text)
-    Add any messages for the park staff.
-*   **Agree**: <code>agree</code> (Required, note)
-    Agree to the terms and policies of the RV park.
-*   **Rv Park Reservation ID**: <code>rv_park_reservation_id</code> (Required, number)
-    This field is likely for internal referencing and is not visible to guests.
-*   **Rv Park Reservation Status**: <code>rv_park_reservation_status</code> (Optional, select_one)
-    Select the status of your reservation.
-*   **Guest Message to Rv Park**: <code>guest_message_to_rv_park</code> (Optional, text)
-    Add any messages to the park staff.
-*   **Rv Park Booking Status**: <code>rv_park_booking_status</code> (Optional, select_multiple)
-    Select the status of your booking.
-*   **Payment Received**: <code>payment_received</code> (Required, select_multiple)
-    Select if payment has been received.
-*   **Rv Park Staff Response**: <code>rv_park_staff_response</code> (Optional, select_multiple)
-    Select the response of the park staff.
-*   **Message to Guest**: <code>message_to_guest</code> (Optional, text)
-    Add any messages to the guest.
-*   **Agree to Terms**: <code>agree</code> (Required, note)
-    Agree to the terms and policies of the RV park.
+- **Guest Full Name** (required): Primary guest for the reservation.
+- **Guest Email** (required): For confirmation and pre-arrival instructions.
+- **Guest Phone** (required): For same-day arrival coordination.
+- **Arrival Date** (required): First night you are requesting.
+- **Departure Date** (required): Morning you will check out.
+- **Estimated Arrival Time** (optional): Helps staff plan check-ins; approximate is fine.
+- **Number of Guests** (required): Total people in your party.
+- **Number of Sites Requested** (required): Book multiple sites if traveling with additional rigs.
+- **RV Length** (required): Overall length including tow or trailer — used to assign a site that fits.
+- **Hookup Preference** (required): Utility needs for your stay.
+- **Site Type Preference** (required): Layout preference — availability determines final assignment.
+- **Preferred Payment Method** (optional): Informational only — no card number is collected here.
+- **Special Requests** (optional): Accessibility needs, pet notes, slide-out direction, or shade requests.
+- **Acknowledgment** (required): Confirms you have read park rules and cancellation terms.
 
 ## Tips
+- Book early for holiday weekends and verify exact check-in and quiet-hours in the confirmation email.
+- Measure total rig length accurately — sites are assigned by what will safely fit, not by vehicle model alone.
+- If you need to change dates after submitting, contact the park directly rather than submitting a duplicate request.
 
-*   Make sure to fill out all required fields correctly.
-*   Double-check your contact information for accuracy.
-*   Select the correct dates and times for your booking.
-*   Be clear and concise in your messages to staff and guests.
-*   Review your booking status and park staff response for any updates or changes.
+## Before publishing
+This form collects a booking request, not a guaranteed reservation — fulfillment depends on availability and staff confirmation, and the final site assignment is made by the park. Replace the sample hookup and site-type options with your actual inventory and update the park-rules and cancellation-policy link before publishing. Do not collect payment card numbers, security codes, or government IDs on this form — handle payments through a secure checkout or at check-in. Store guest contact data only as long as needed for the reservation and communicate data-retention and marketing opt-out options clearly.

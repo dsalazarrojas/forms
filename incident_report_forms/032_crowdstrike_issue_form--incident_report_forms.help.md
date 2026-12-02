@@ -1,91 +1,47 @@
-# crowdstrike_issue_form - Help Guide
-## Purpose
-This form is used to document and report incidents that have occurred within the crowdstrike system. It helps to collect information about the incident, including its type, location, status, and resolution.
+# CrowdStrike Issue Form
 
-## How To Complete This Form
-To complete this form, please follow these steps:
-1. Select the type of incident that occurred (e.g., "Yes" or "No").
-2. Enter a detailed description of what happened.
-3. Specify the date and time when the incident occurred.
-4. Fill out the fields related to the affected user, if applicable.
-5. Choose the status of the incident (e.g., "Active" or "Inactive").
-6. Indicate the priority level of the incident (e.g., "Yes" or "No").
-7. Enter any comments or details about the resolution of the incident.
-8. If applicable, provide any attachments or additional information related to the incident.
-9. Specify the date and time when the incident was closed.
+## Purpose
+
+This form is used to report issues observed in the CrowdStrike security platform, such as alert investigations, blocked activity, or suspected malware, so the response team can pick them up. IT and security staff complete it when they see a detonation, an alert, or an access problem tied to an endpoint or user. It collects the reporter's details, a description of the incident, the affected user and device, and the status, priority, and eventual resolution of the issue.
+
+## How to Complete This Form
+
+Fill in the reporter and incident fields as soon as you observe the issue. Resolution and close fields are only completed later, when the investigation finishes — do not block on them when you open the report.
 
 ## Field-by-Field Explanation
-### Select One: Incident Type
-*   **incident_type**: This field allows you to identify the type of incident that occurred. Please select one of the provided options, either "Yes" or "No".
 
-### Text Field: Description
-*   **description**: This field is where you will provide a detailed description of what happened during the incident. Be as detailed as possible to help others understand the situation.
+* **Reporter Name**: Your name as the person reporting the issue. This is required so the response team knows who to contact.
+* **Reporter Email**: Your work email so the team can follow up with questions.
+* **Reporter Phone**: A phone number where you can be reached during the investigation.
+* **Incident Type**: The category that best describes the issue, such as malware, phishing, unauthorized access, or a system outage.
+* **Incident Description**: What happened, including error messages, alerts, or suspicious activity. Do not paste passwords, credentials, or sensitive personal data into this field.
+* **Incident Date**: The date the issue was first observed.
+* **Incident Location**: Where the issue was observed, such as a device name, office location, or network segment.
+* **Affected User**: The user whose account or device was affected.
+* **Affected User Email**: The affected user's work email address.
+* **Affected User Phone**: The affected user's phone number if needed for contact.
+* **Affected User Department**: The department the affected user works in.
+* **Affected User Job Title**: The affected user's job title.
+* **Affected User Manager**: The name of the affected user's manager.
+* **Affected User Manager Email**: The manager's work email address.
+* **Affected User Manager Phone**: The manager's phone number if needed for contact.
+* **Incident Status**: The current status of the investigation: Open, In Progress, Resolved, or Closed.
+* **Incident Priority**: How urgent the issue is, based on your organization's severity guidelines.
+* **Incident Comments**: Additional context that may help the response team.
+* **Attachment**: If you have a file to share, note its name and location or attach it through your reporting tool.
+* **Resolution**: The outcome once the issue has been investigated.
+* **Resolution Status**: Whether the issue was resolved, remains unresolved, or was escalated.
+* **Resolution Comments**: Details about how the issue was resolved or why it was escalated.
+* **Incident Close Date**: The date the incident was closed, completed once the investigation is done.
+* **Incident Close Time**: The time the incident was closed, completed once the investigation is done.
 
-### Date Field: Incident Date
-*   **incident_date**: Enter the date when the incident occurred.
+## Before Publishing
 
-### Text Field: Incident Location
-*   **incident_location**: This field is used to specify the location of the incident.
+Confirm the Incident Type, Status, and Priority options match your organization's incident categories and severity levels before going live, and set a default status of Open on new submissions. Decide who should receive each submission and connect the form to your ticketing or incident-response workflow so reports are not lost. Because these reports can contain sensitive details, make sure the responses are stored in an access-controlled system, tell reporters not to include credentials or personal data in the description, and follow your organization's data-retention policy. This template does not replace your organization's incident-response procedures or regulatory reporting obligations.
 
-### Text Field: Affected User
-*   **affected_user**: If the incident involved a specific user, enter their name here.
+## Tips
 
-### Select One: Incident Status
-*   **incident_status**: Choose the status of the incident from the provided options, either "Active" or "Inactive".
-
-### Select One: Incident Priority
-*   **incident_priority**: Select the priority level of the incident, either "Yes" or "No".
-
-### Text Field: Incident Description
-*   **incident_description**: Provide a detailed description of the incident.
-
-### Text Field: Incident Comments
-*   **incident_comments**: Enter any comments or details about the incident resolution.
-
-### Text Field: Incident Attachment
-*   **incident_attachment**: If you have any attachments or additional information related to the incident, enter them here.
-
-### Text Field: Incident Resolution
-*   **incident_resolution**: Enter the resolution or outcome of the incident.
-
-### Select One: Incident Resolution Status
-*   **incident_resolution_status**: Choose the status of the incident resolution from the provided options, either "Active" or "Inactive".
-
-### Date Field: Incident Close Date
-*   **incident_close_date**: Enter the date when the incident was closed.
-
-### Time Field: Incident Close Time
-*   **incident_close_time**: Enter the time when the incident was closed.
-
-### Text Field: Affected User Email
-*   **affected_user_email**: If the incident involved a specific user, enter their email here.
-
-### Text Field: Affected User Phone
-*   **affected_user_phone**: If the incident involved a specific user, enter their phone number here.
-
-### Text Field: Affected User Department
-*   **affected_user_department**: If the incident involved a specific user, enter their department here.
-
-### Text Field: Affected User Job Title
-*   **affected_user_job_title**: If the incident involved a specific user, enter their job title here.
-
-### Text Field: Affected User Manager
-*   **affected_user_manager**: If the incident involved a specific user, enter their manager's name here.
-
-### Text Field: Affected User Manager Email
-*   **affected_user_manager_email**: If the incident involved a specific user, enter their manager's email here.
-
-### Text Field: Affected User Manager Phone
-*   **affected_user_manager_phone**: If the incident involved a specific user, enter their manager's phone number here.
-
-### Text Field: Incident Reporter
-*   **incident_reporter**: Enter your name as the person reporting the incident.
-
-### Email Field: Incident Reporter Email
-*   **incident_reporter_email**: Enter your email here.
-
-### Text Field: Incident Reporter Phone
-*   **incident_reporter_phone**: Enter your phone number here.
-
-### Text Field: Incident Resolution Comments
-*   **incident_resolution_comments**: Enter any comments or details about the incident resolution.
+- Open the report as soon as you observe the issue; resolution fields can be filled in later.
+- Keep the description factual and time-stamped, and reference the related CrowdStrike alert or detection ID if you have one.
+- Use your organization's severity guidelines when choosing the priority.
+- Leave the close date and time blank until the investigation is actually complete.

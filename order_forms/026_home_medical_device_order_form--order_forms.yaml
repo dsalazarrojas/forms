@@ -6,42 +6,35 @@ inputSchema:
     - id: 1
       name: patient_info
       label: Patient Info
-      hint: null
+      hint: Patient details for the device order.
       type: text
       options: []
       required: false
     - id: 2
       name: device_info
       label: Device Info
-      hint: null
+      hint: Details of the medical device being ordered.
       type: text
       options: []
       required: false
     - id: 3
       name: order_date
       label: Order Date
-      hint: null
+      hint: The date the order was placed.
       type: date
       options: []
       required: true
     - id: 4
       name: order_time
       label: Order Time
-      hint: null
+      hint: The time the order was placed.
       type: time
       options: []
       required: true
     - id: 5
-      name: order_date
-      label: Date Received
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
       name: order_device
       label: Medical Device
-      hint: null
+      hint: Select the device to order for the patient.
       type: select_one
       options:
       - Ambulatory Walker
@@ -55,22 +48,18 @@ inputSchema:
       - Portable Defibrillator
       - Sleep Apnea Machine
       - Wheelchair
-      required: false
-    - id: 7
+      required: true
+    - id: 6
       name: patient
-      label: Patient
-      hint: null
-      type: select_multiple
-      options:
-      - Dr. Smith
-      - Dr. Johnson
-      - Dr. Thompson
-      - Dr. Brown
-      required: false
-    - id: 8
+      label: Patient Name
+      hint: Full name of the patient the device is ordered for.
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: order_status
       label: Order Status
-      hint: null
+      hint: Current status of this order.
       type: select_one
       options:
       - Ordered
@@ -78,122 +67,108 @@ inputSchema:
       - Delivered
       - Pending
       required: true
-    - id: 9
+    - id: 8
       name: order_comments
       label: Comments
-      hint: null
+      hint: General comments about the order.
       type: note
       options: []
       required: false
-    - id: 10
+    - id: 9
       name: patient_email
       label: Email
-      hint: null
+      hint: Email address for order updates and delivery notifications.
       type: email
       options: []
       required: false
-    - id: 11
+    - id: 10
       name: patient_phone
       label: Phone
-      hint: null
+      hint: Best phone number to reach the patient or caregiver.
       type: text
       options: []
       required: false
-    - id: 12
+    - id: 11
       name: patient_address
       label: Address
-      hint: null
+      hint: Street address for home delivery of the device.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: patient_city
+      label: City
+      hint: City for the delivery address.
       type: text
       options: []
       required: false
     - id: 13
-      name: patient_city
-      label: City
-      hint: null
+      name: patient_state
+      label: State
+      hint: State for the delivery address.
       type: text
       options: []
       required: false
     - id: 14
-      name: patient_state
-      label: State
-      hint: null
+      name: patient_zip
+      label: Zip
+      hint: ZIP or postal code for the delivery address.
       type: text
       options: []
       required: false
     - id: 15
-      name: patient_zip
-      label: Zip
-      hint: null
+      name: patient_country
+      label: Country
+      hint: Country for the delivery address.
       type: text
       options: []
       required: false
     - id: 16
-      name: patient_country
-      label: Country
-      hint: null
-      type: text
+      name: patient_notes
+      label: Notes
+      hint: Additional notes about the patient that help with the order.
+      type: note
       options: []
       required: false
     - id: 17
-      name: patient_notes
-      label: Notes
-      hint: null
+      name: healthcare_provider_notes
+      label: Healthcare Provider Notes
+      hint: Notes from the prescribing or referring provider.
       type: note
       options: []
       required: false
     - id: 18
-      name: healthcare_provider_notes
-      label: Healthcare Provider Notes
-      hint: null
-      type: note
+      name: patient_signature
+      label: Patient Signature
+      hint: Signature confirming the patient agrees to the device order.
+      type: text
       options: []
       required: false
     - id: 19
-      name: patient_signature
-      label: Patient Signature
-      hint: null
+      name: healthcare_provider_signature
+      label: Healthcare Provider Signature
+      hint: Signature from the prescribing or referring provider.
       type: text
       options: []
       required: false
     - id: 20
-      name: healthcare_provider_signature
-      label: Healthcare Provider Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
       name: order_notes
       label: Order Notes
-      hint: null
+      hint: Internal notes about fulfillment or delivery.
       type: note
       options: []
       required: false
-    - id: 22
+    - id: 21
       name: order_total
       label: Total
-      hint: null
+      hint: Total cost of the device and accessories, if applicable.
       type: number
       options: []
       required: false
-    - id: 23
+    - id: 22
       name: order_status_comments
       label: Status Comments
-      hint: null
+      hint: Notes explaining the current order status.
       type: text
       options: []
       required: false
-    - id: 24
-      name: order_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 25
-      name: order_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true

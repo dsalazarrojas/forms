@@ -1,52 +1,35 @@
-# Festival Vendor Check Out Form - Help Guide
+# Festival Vendor Checkout Form - Help Guide
+
 ## Purpose
-This form is used by festival vendors to confirm and update their details, including payment information.
+This form records the end-of-festival checkout for a vendor, confirming that their account is settled and any festival equipment has been returned. The vendor or a festival staff member completes it during the checkout process to record payment details, equipment status, and any remaining balance. The form collects vendor contact information, the payment method and amount, equipment return status, and a signature confirming the details are correct.
 
 ## How To Complete This Form
-
-1. Review the form carefully before starting to ensure you have all the necessary information.
-2. Fill in your vendor details in the "Vendor Details" field.
-3. Select your payment method in the "Payment Method" field.
-4. Enter the payment date and time in the "Payment Date" and "Payment Time" fields.
-5. Enter the payment amount in the "Payment Amount" field.
-6. Add any additional comments or notes in the "Notes" field.
-7. Select the category of the form in the "Category" field.
-8. Choose the festival vendor details you want to include in the "Festival Vendor Details" field.
-9. Upload any supporting output file in the "Output File" field.
-10. Enter any additional information in the "Description", "Title", "Form ID", "Form Title", "Form Description", "Form Category", and "Notes 1" fields.
-11. Confirm your vendor signature in the "Festival Vendor Signature" field.
-12. Select the payment method 1 and 2 in the "Payment Method 1" and "Payment Method 2" fields.
+1. Enter the vendor's name, booth number, and contact details.
+2. Provide the festival name and the checkout date and time.
+3. Record how the vendor paid, the amount paid, and any payment reference.
+4. Confirm whether festival equipment was returned and whether any balance remains.
+5. Add any checkout notes, type the vendor's name as the signature, and enter the staff member who processed it.
 
 ## Field-by-Field Explanation
+- **Vendor Name** (text, required): The name of the vendor or business checking out.
+- **Booth Number** (text, optional): The booth number assigned to this vendor.
+- **Vendor Email** (email, required): Where the vendor can receive their checkout receipt.
+- **Vendor Phone** (text, optional): A phone number for the vendor if needed.
+- **Festival Name** (text, required): The festival this checkout is for.
+- **Checkout Date** (date, required): The date the vendor checks out.
+- **Checkout Time** (time, optional): The time the vendor checks out.
+- **Payment Method** (select one, required): How the vendor settled their account.
+- **Payment Amount** (number, required): The total amount the vendor paid.
+- **Payment Reference** (text, optional): A transaction reference or confirmation number if available.
+- **Festival Equipment Returned** (select one, required): Whether all festival-owned equipment was returned.
+- **Outstanding Balance** (select one, required): Whether any balance remains after this payment.
+- **Checkout Notes** (text, optional): Notes on damaged items or follow-up needed.
+- **Vendor Name as Signature** (text, required): Confirms the checkout details are correct.
+- **Staff Member** (text, optional): The festival staff member who processed the checkout.
 
-* **Vendor Details** (Vendor Details, text, required): Enter your festival vendor details.
-* **Payment Info** (Payment Info, text, required): Enter your payment information.
-* **Payment Method** (Payment Method, select_one, required): Select the payment method you used for this transaction.
-* **Payment Date** (Payment Date, date, required): Enter the payment date for this transaction.
-* **Payment Time** (Payment Time, time, required): Enter the payment time for this transaction.
-* **Payment Amount** (Payment Amount, number, required): Enter the payment amount for this transaction.
-* **Vendor Signature** (Vendor Signature, note, required): Sign this form to confirm your details.
-* **Assigned Tool** (Assigned Tool, text, required): Enter the assigned tool for this transaction.
-* **Output File** (Output File, text, required): Upload any supporting output file for this transaction.
-* **Category** (Category, select_one, required): Select the category for this transaction.
-* **Festival Vendor Details** (Festival Vendor Details, select_multiple, required): Choose which festival vendor details you want to include.
-* **Notes** (Notes, note, required): Enter any additional comments or notes for this transaction.
-* **Description** (Description, text, required): Enter a brief description of this transaction.
-* **Title** (Title, text, required): Enter a title for this transaction.
-* **Form ID** (Form ID, text, required): Enter the form ID for this transaction.
-* **Form Title** (Form Title, text, required): Enter the form title for this transaction.
-* **Form Description** (Form Description, text, required): Enter the form description for this transaction.
-* **Form Category** (Form Category, select_one, required): Select the category for this transaction.
-* **Output File** (Output File, text, required): Upload any supporting output file for this transaction.
-* **Assigned Tool** (Assigned Tool, text, required): Enter the assigned tool for this transaction.
-* **Notes 1** (Notes 1, note, required): Enter any additional comments or notes for this transaction.
-* **Form ID 2** (Form ID 2, text, required): Enter the form ID 2 for this transaction.
-* **Festival Vendor Signature** (Festival Vendor Signature, note, required): Sign this form to confirm your details.
-* **Payment Method 1** (Payment Method 1, select_one, required): Select the payment method 1 for this transaction.
-* **Payment Method 2** (Payment Method 2, select_one, required): Select the payment method 2 for this transaction.
-
-## Tips
-
-* Please ensure that all fields marked as required are filled in correctly.
-* Double-check your details before submitting the form.
-* If you need help or clarification, contact your festival vendor support.
+## Before Publishing
+- Do not collect full card numbers in this form. Payment should be processed through a PCI-compliant processor; record only the method and amount here.
+- Confirm the festival's checkout policy in advance, including deadlines for settling accounts and the process for returning equipment.
+- A typed name in this form is an acknowledgment of the checkout record, not a legally binding signature; decide whether your workflow needs a stronger signature method.
+- Restrict access to the payment and vendor contact data to the staff who need it, and follow your event's data retention rules.
+- Have a process for handling disputes about the recorded amount or equipment condition before publishing the form.

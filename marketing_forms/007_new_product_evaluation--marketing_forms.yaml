@@ -1,118 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: new_product_evaluation
+    title: New Product Evaluation Form
     pages:
     - id: 1
-      name: form_title
-      label: New Product Evaluation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: customer_employees
-      label: Customer or Employees
-      hint: null
-      type: select_one
-      options:
-      - Customer
-      - Employees
-      required: false
-    - id: 3
-      name: product_type
-      label: Product Type
-      hint: null
-      type: select_one
-      options:
-      - New
-      - Existing
-      required: false
-    - id: 4
-      name: launch_status
-      label: Launch Status
-      hint: null
-      type: select_one
-      options:
-      - Not Yet Launched
-      - Launching
-      - Launched
-      required: false
-    - id: 5
-      name: launch_date
-      label: Launch Date
-      hint: YYYY-MM-DD
-      type: date
-      options: []
-      required: false
-    - id: 6
       name: product_name
       label: Product Name
-      hint: null
+      hint: Enter the name of the product you are evaluating.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: product_description
-      label: Product Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: target_audience
-      label: Target Audience
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: collected_by
-      label: Collected By
-      hint: null
+      required: true
+    - id: 2
+      name: respondent_role
+      label: I Am a
+      hint: Tell us whether you are evaluating this product as a customer or an employee.
       type: select_one
       options:
       - Customer
-      - Employees
+      - Employee
+      required: true
+    - id: 3
+      name: product_description
+      label: Product Description
+      hint: Briefly describe the product so we can confirm which product your feedback refers to.
+      type: text
+      options: []
       required: false
-    - id: 10
+    - id: 4
       name: rating
-      label: Rating
-      hint: null
-      type: select_multiple
+      label: Overall Rating
+      hint: Rate the product overall.
+      type: select_one
       options:
       - Excellent
       - Good
       - Average
       - Poor
-      required: false
-    - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: form_comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: rating_comments
-      label: Rating Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: collected_by
-      label: Collected By
-      hint: null
+      required: true
+    - id: 5
+      name: would_recommend
+      label: Would You Recommend It?
+      hint: Tell us whether you would recommend this product to others.
       type: select_one
       options:
-      - Customer
-      - Employees
+      - 'Yes'
+      - 'Maybe'
+      - 'No'
+      required: true
+    - id: 6
+      name: liked_most
+      label: What Did You Like Most?
+      hint: Share what worked well or what you found most useful about the product.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: suggested_improvements
+      label: Suggested Improvements
+      hint: Tell us what could be improved and why. Be as specific as you can.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: target_audience
+      label: Who Is It Best Suited For?
+      hint: Share who you think would get the most value from this product.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: launch_date
+      label: Launch Date
+      hint: Enter when the product launched or is expected to launch, if you know it.
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other feedback about the product or your experience using it.
+      type: text
+      options: []
       required: false

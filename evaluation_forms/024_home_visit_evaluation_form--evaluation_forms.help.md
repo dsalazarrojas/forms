@@ -1,55 +1,40 @@
-# home_visit_evaluation_form - Help Guide
+# Home Visit Evaluation Form - Help Guide
 
 ## Purpose
-This form is used to collect feedback, evaluation, and ratings from parents and teachers during home visits made by teachers to students.
+This form records a teacher's home visit to a student's family and the outcomes of the meeting. The visiting teacher fills it in after the visit to capture what was discussed, any feedback the parent or guardian raised, and the support that was agreed at home and at school. School administrators use the records to follow up, arrange the agreed next steps, and keep a consistent account of family-school communication.
 
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1. Enter the name of the parent whose home was visited.
-2. Enter the student's name.
-3. Select your evaluation and rating (as a parent/teacher).
-4. Enter any feedback you wish to provide.
-5. Enter the date and time of the home visit.
-6. Enter the location of the visit.
-7. Provide any comments you wish to leave.
-8. Select the category and school of the student.
-9. Select the teacher who made the visit.
-10. Select the subject of the visit.
-11. Enter your ratings (as a parent/teacher).
-12. If applicable, enter any comments or suggestions from the parent/teacher.
-13. Finally, click submit to send the form.
+1. Enter your name, the visit date, and the student's name and grade.
+2. Enter the school and the name and contact details of the parent or guardian you met.
+3. Select the reasons for the visit and summarize what was discussed.
+4. Note any feedback, concerns, or questions raised by the family.
+5. Record the support agreed at home and any follow-up needed from the school.
+6. Indicate whether a follow-up is needed, describe the next steps, and add any final observations.
 
 ## Field-by-Field Explanation
 
-* **Parent Name** (`parent_name`, text, required): Enter the name of the parent who was visited.
-* **Student Name** (`student_name`, text, optional): Enter the name of the student who was visited.
-* **Teacher Evaluation** (`teacher_evaluation`, select_one, required): Select how you evaluated the visit from the teacher's point of view.
-* **Feedback** (`feedback`, text, required): Enter your feedback for the visit.
-* **Date** (`date`, date, required): Enter the date of the home visit.
-* **Time** (`time`, time, required): Enter the time of the home visit.
-* **Location** (`location`, text, required): Enter the location of the visit.
-* **Comments** (`comments`, text, optional): Enter any comments from the parent or teacher.
-* **Rating** (`rating`, number, required): Enter your rating for the visit as a parent or teacher.
-* **Email** (`email`, email, required): Enter your email.
-* **Phone** (`phone`, text, required): Enter your phone number.
-* **Notes** (`notes`, note, optional): Enter any notes from the visit.
-* **Category** (`category`, text, required): Enter the category of the visit.
-* **School** (`school`, text, required): Enter the school name.
-* **Grade** (`grade`, number, required): Enter the grade level of the student.
-* **Teacher** (`teacher`, select_one, required): Select the teacher who made the visit.
-* **Subject** (`subject`, text, required): Enter the subject of the visit.
-* **Parent Rating** (`parent_rating`, number, optional): Enter your rating as a parent.
-* **Teacher Rating** (`teacher_rating`, number, optional): Enter your rating as a teacher.
-* **Parent Comments** (`parent_comments`, text, optional): Enter any comments from the parent.
-* **Teacher Comments** (`teacher_comments`, text, optional): Enter any comments from the teacher.
-* **Parent Suggestions** (`parent_suggestions`, text, optional): Enter any suggestions from the parent.
-* **Teacher Suggestions** (`teacher_suggestions`, text, optional): Enter any suggestions from the teacher.
-* **Submit** (`submit`, text, required): Click submit to send the form.
+* **Teacher Name** (`teacher_name`, required): Enter the name of the teacher who conducted the home visit.
+* **Visit Date** (`visit_date`, required): Select the date the home visit took place.
+* **Visit Time** (`visit_time`, optional): Select the time the visit started, if you want to record it.
+* **Student Name** (`student_name`, required): Enter the full name of the student whose home was visited.
+* **Grade Level** (`grade_level`, optional): Enter the student's grade or class, for example Grade 5.
+* **School** (`school`, optional): Enter the name of the school you represent.
+* **Parent or Guardian Name** (`parent_name`, required): Enter the name of the parent or guardian you met during the visit.
+* **Parent or Guardian Contact** (`parent_contact`, optional): Enter a phone number or email where the family can be reached for follow-up.
+* **Visit Purpose** (`visit_purpose`, required): Select all the reasons for the home visit.
+* **Discussion Points** (`discussion_points`, required): Summarize what was discussed during the visit.
+* **Parent Feedback** (`parent_feedback`, optional): Note any concerns, questions, or feedback the parent or guardian raised.
+* **Support Agreed at Home** (`home_support`, optional): Describe any support the family agreed to provide at home, such as a study routine.
+* **Support Needed From School** (`school_support`, optional): Describe any follow-up, resources, or services the school should provide.
+* **Follow-Up Needed** (`follow_up_needed`, required): Indicate whether another visit or a follow-up contact is needed.
+* **Follow-Up Details** (`follow_up_details`, optional): Describe the agreed next steps, who is responsible, and by when.
+* **Additional Notes** (`visit_notes`, optional): Add any other observations or information worth recording from the visit.
 
-## Tips
+## Before publishing
 
-- Please ensure that you have the necessary permissions to access this form.
-- Please fill out the form accurately and thoroughly to ensure that the data is reliable.
-- If you have any questions or concerns, please reach out to the relevant authorities.
+* A home visit records information about a student and their family, including contact details and home circumstances. Limit access to the records to staff who need them, follow any applicable student-privacy and data-protection rules, and do not share the details with anyone outside the school team.
+* Follow your school's visiting policy before arranging visits, including whether staff should visit in pairs and how families consent to the visit. This form records the visit, it does not replace a parental consent form.
+* The form is a record of what was discussed and agreed. Do not use it to score or judge the family's living conditions, and do not treat the notes as a formal assessment of the student.
+* Support promised to the family must be achievable. Before publishing, confirm that any school-side commitments you record can actually be met, or route them to the person responsible for following up.
+* Family contact details should be collected only when a follow-up is genuinely planned, and stored so they can be deleted or updated when they are no longer needed.

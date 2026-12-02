@@ -116,8 +116,8 @@ inputSchema:
       required: true
     - id: 16
       name: prognosis
-      label: Prognosis
-      hint: Expected outcome
+      label: Reason for Euthanasia
+      hint: Select the main reason for this decision
       type: select_one
       options:
       - Terminal - no cure
@@ -175,7 +175,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I authorize
-      - 'False'
+      - No - I do not authorize
       required: true
     - id: 23
       name: understand_irreversible
@@ -184,7 +184,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I understand
-      - 'False'
+      - No - I do not understand
       required: true
     - id: 24
       name: understand_humane
@@ -193,7 +193,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I understand
-      - 'False'
+      - No - I do not understand
       required: true
     - id: 25
       name: aftercare_options
@@ -244,7 +244,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I accept
-      - 'False'
+      - No - I do not accept
       required: true
     - id: 30
       name: estimated_cost

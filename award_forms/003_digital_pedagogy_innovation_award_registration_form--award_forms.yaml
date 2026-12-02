@@ -6,187 +6,117 @@ inputSchema:
     - id: 1
       name: project_title
       label: Project Title
-      hint: null
+      hint: Enter a concise title for your digital pedagogy project.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: school_name
-      label: school_name
-      hint: null
+      label: School Name
+      hint: Enter the name of the school or institution you are representing.
       type: text
       options: []
       required: true
     - id: 3
       name: award_category
       label: Award Category
-      hint: null
+      hint: Select the category that best matches your project.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Digital Content Creation
+      - Online Course Design
+      - Educational Technology Integration
+      - Blended Learning Innovation
+      - Other
       required: true
     - id: 4
       name: project_description
       label: Project Description
-      hint: null
+      hint: Describe your project, what it aims to achieve, and how it innovates digital pedagogy.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: team_members
       label: Team Members
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      hint: List the full names of everyone who contributed to the project, separated by commas.
+      type: text
+      options: []
       required: false
     - id: 6
       name: project_location
       label: Project Location
-      hint: null
+      hint: Enter the city, state, or country where the project was delivered.
       type: text
       options: []
       required: false
     - id: 7
       name: submission_file
-      label: Submission File
-      hint: null
+      label: Submission File URL
+      hint: Paste a link to a supporting file such as a project report, presentation, or video.
       type: text
       options: []
       required: false
     - id: 8
       name: project_outcomes
       label: Project Outcomes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: project_outcomes_uploads
-      label: Project Outcomes Uploads
-      hint: null
+      hint: Summarize the results or impact of your project on students, teaching, or learning.
       type: text
       options: []
       required: false
-    - id: 10
-      name: project_evaluated_by
-      label: Project Evaluated By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 11
+    - id: 9
       name: project_start_date
       label: Project Start Date
-      hint: null
+      hint: Enter the date the project began.
       type: date
+      options: []
+      required: true
+    - id: 10
+      name: project_completion_date
+      label: Project Completion Date
+      hint: Enter the date the project was completed or reached its current stage.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: institution_name
+      label: Institution Name
+      hint: Enter the legal name of the institution submitting the project.
+      type: text
       options: []
       required: true
     - id: 12
-      name: project_completion_date
-      label: Project Completion Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 13
-      name: project_ended_by
-      label: Project Ended By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 14
-      name: award_category
-      label: Award Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: award_category_other
-      label: Award Category Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 17
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: institution_name
-      label: Institution Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
       name: institution_url
-      label: Institution URL
-      hint: null
+      label: Institution Website
+      hint: Paste the website address of the institution, if available.
       type: text
       options: []
       required: false
-    - id: 20
-      name: institution_address
-      label: Institution Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submission_file
-      label: Submission File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 23
+    - id: 13
       name: submitter_name
       label: Submitter Name
-      hint: null
+      hint: Enter the full name of the person submitting this application.
       type: text
       options: []
       required: true
-    - id: 24
+    - id: 14
       name: submitter_title
       label: Submitter Title
-      hint: null
+      hint: Enter your job title, such as Teacher, Professor, or Instructional Designer.
       type: text
       options: []
       required: true
-    - id: 25
+    - id: 15
       name: submitter_email
       label: Submitter Email
-      hint: null
+      hint: Enter your email address for award notifications.
       type: email
+      options: []
+      required: true
+    - id: 16
+      name: submission_date
+      label: Submission Date
+      hint: Enter today's date.
+      type: date
       options: []
       required: true

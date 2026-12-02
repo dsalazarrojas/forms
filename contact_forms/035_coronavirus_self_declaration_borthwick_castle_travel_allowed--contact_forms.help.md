@@ -1,41 +1,37 @@
-# coronavirus_self_declaration_borthwick_castle_travel_allowed - Help Guide
-## Purpose
-This form is used to declare travel history and contact details for COVID-19 related measures.
+# Borthwick Castle COVID-19 Travel Self-Declaration - Help Guide
 
-## How To Complete This Form
-1. Select the "Travel Allowed" option to indicate if you are allowed to travel.
-2. If "yes", select the reason for travel from the list provided.
-3. If you have other travel destinations, select "other" and provide the alternative destinations.
-4. Enter your arrival date and time in the format "DD/MM/YYYY HH:MM".
-5. Enter your departure date and time in the format "DD/MM/YYYY HH:MM".
-6. Enter your contact number.
-7. Select the type of accommodation you will be staying in from the list provided.
-8. Enter your contact email address.
-9. Enter your contact phone number.
-10. Provide any additional notes or comments about your travel history and contact details.
+## Purpose
+
+This form collects a COVID-19 self-declaration from guests arriving at Borthwick Castle. It is completed by the guest before travel and is used by the castle team to prepare for the visit and to support any public health reporting the venue is required to do. It collects the guest's contact details, arrival and departure dates, accommodation type, recent travel destinations, and a declaration about current symptoms, recent positive tests, and close contact with a confirmed case.
+
+## How to Complete This Form
+
+1. Enter your full name, contact email, and a phone number where you can be reached during your stay.
+2. Enter your expected arrival and departure dates and the type of accommodation you are staying in.
+3. Select the regions you have visited in the last 14 days, if any, and the main reason for that travel.
+4. Answer the three health declaration questions honestly based on your current condition and recent history.
+5. Confirm that you are permitted to travel under current public health guidance.
+6. Add any other details in the notes field, then submit before you travel.
 
 ## Field-by-Field Explanation
-* **Travel Allowed** (`travel_allowed`): Select "yes" to indicate that you are allowed to travel.
-* **Covid Form** (`covid_form`): Enter any additional comments or notes about your travel history.
-* **Travel Reason** (`travel_reason`): Select the reason for your travel from the list provided.
-* **Travel Destination** (`travel_destination`): Select the destinations you will be visiting from the list provided. If you have other destinations, select "other" and provide the alternative destinations.
-* **Arrival Date** (`arrival_date`): Enter your arrival date in the format "DD/MM/YYYY".
-* **Arrival Time** (`arrival_time`): Enter your arrival time in the format "HH:MM".
-* **Departure Date** (`departure_date`): Enter your departure date in the format "DD/MM/YYYY".
-* **Contact Number** (`contact_number`): Enter your contact number.
-* **Contact Address** (`contact_address`): Select the type of accommodation you will be staying in from the list provided.
-* **Contact Email** (`contact_email`): Enter your contact email address.
-* **Contact Phone** (`contact_phone`): Enter your contact phone number.
-* **Note** (`note`): Provide any additional notes or comments about your travel history and contact details.
-* **Contact Form Submitted** (`contact_form_submitted`): Select "yes" to indicate that you have submitted the contact form.
-* **Travel Reason Other** (`travel_reason_other`): Provide an alternative reason for travel.
-* **Contact Number Other** (`contact_number_other`): Enter an alternative contact number.
-* **Travel Destination Other** (`travel_destination_other`): Provide an alternative travel destination.
-* **Contact Address Other** (`contact_address_other`): Enter an alternative contact address.
-* **Note Other** (`note_other`): Provide an additional note or comment.
-* **Note Note** (`note_note`): Enter an additional note or comment.
-* **Contact Phone Other** (`contact_phone_other`): Enter an alternative contact phone number.
-* **Contact Email Other** (`contact_email_other`): Enter an alternative contact email address.
-* **Contact Form Submitted Other** (`contact_form_submitted_other`): Select "yes" to indicate that you have submitted the contact form.
-* **Travel Allowed Other** (`travel_allowed_other`): Provide an alternative reason for being allowed to travel.
-* **Travel Reason Other** (`travel_reason_other`): Enter an alternative reason for travel.
+
+* **Full Name** (text, required): Your full name.
+* **Contact Email** (email, required): The address where the castle team can reach you.
+* **Contact Phone** (text, required): A phone number for use during your stay.
+* **Arrival Date** (date, required): When you expect to arrive.
+* **Departure Date** (date, required): When you expect to leave.
+* **Accommodation Type** (select_one, required): Hotel Room, Castle Suite, Private Cottage, or Other.
+* **Recent Travel Destinations** (select_multiple, optional): Regions visited in the last 14 days.
+* **Reason for Travel** (select_one, optional): The main reason for your recent travel.
+* **Are You Experiencing COVID-19 Symptoms?** (select_one, required): Yes or No.
+* **Have You Tested Positive in the Last 10 Days?** (select_one, required): Yes or No.
+* **Close Contact With a Positive Case?** (select_one, required): Yes or No.
+* **I Confirm I Am Permitted to Travel** (select_one, required): Confirmation of permission to travel.
+* **Additional Notes** (text, optional): Anything else the team should know.
+
+## Before Publishing
+
+- Confirm with the venue's responsible person that this declaration is still required under current public health guidance, and update the health questions whenever guidance changes. COVID-19 measures have been widely relaxed, so verify before using this form.
+- Explain on the page how health responses will be used and who can see them; health information is sensitive and should not be shared beyond the staff who need it.
+- State that the form supports the venue's procedures but is not a medical assessment, a negative-test certificate, or proof of exemption from any requirement.
+- Set a retention period for completed declarations and delete them after that period unless you are legally required to keep them longer.

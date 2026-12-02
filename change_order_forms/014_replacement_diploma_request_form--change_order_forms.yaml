@@ -1,81 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: replacement diploma request form
+    title: Replacement Diploma Request
     pages:
     - id: 1
-      name: replacement_request
-      label: Replacement Request
-      hint: null
+      name: graduate_full_name
+      label: Graduate's Full Name
+      hint: Your full name exactly as it should be printed on the replacement diploma.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: shipping_info
-      label: Shipping Info
-      hint: null
+      name: former_name_on_record
+      label: Any Former Or Alternate Name On Record
+      hint: If the school may have you under a maiden or former name, include it so
+        staff can find your record.
       type: text
       options: []
       required: false
     - id: 3
-      name: shipping_name
-      label: Name on Shipping Label
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date Of Birth
+      hint: Used to verify your identity before a diploma is released.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: shipping_street
-      label: Street
-      hint: null
+      name: student_id_number
+      label: Student ID Number
+      hint: Optional, but it helps staff locate your record faster.
       type: text
       options: []
       required: false
     - id: 5
-      name: shipping_city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: shipping_state
-      label: State
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: shipping_zip
-      label: Zip/Postal Code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: payment_option
-      label: Payment Option
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: fee_type
-      label: Replacement Fee
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: fee_amount
-      label: Fee Amount
-      hint: Enter the fee amount
+      name: graduation_year
+      label: Graduation Year
+      hint: The year your original diploma was awarded.
       type: number
+      options: []
+      required: true
+    - id: 6
+      name: school_or_program_attended
+      label: School Or Program Attended
+      hint: The campus or program that issued the original diploma.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: reason_for_replacement
+      label: Reason For Replacement
+      hint: Pick whichever best describes what happened to the original diploma.
+      type: select_one
+      options:
+      - Lost
+      - Damaged
+      - Never received it
+      - Name change
+      required: true
+    - id: 8
+      name: email_address
+      label: Email Address
+      hint: Where we will send confirmation and shipping updates.
+      type: email
+      options: []
+      required: true
+    - id: 9
+      name: contact_phone_number
+      label: Contact Phone Number
+      hint: For verification questions before your diploma is printed.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: recipient_name_shipping
+      label: Recipient Name For Shipping
+      hint: The addressee printed on the mailing label, usually yourself.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: shipping_street_address
+      label: Shipping Street Address
+      hint: Street and unit or apartment number. P.O. boxes cannot accept these shipments.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: shipping_city
+      label: Shipping City
+      hint: City for delivery.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: shipping_state_province
+      label: State Or Province
+      hint: State, province, or equivalent region for delivery.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: shipping_zip_postal_code
+      label: Zip Or Postal Code
+      hint: Zip code or postal code for delivery.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: shipping_country
+      label: Country
+      hint: International deliveries take longer and may cost additional postage.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: delivery_notes
+      label: Delivery Notes
+      hint: Optional routing help, such as a mail-room or department address on a large
+        campus.
+      type: text
       options: []
       required: false

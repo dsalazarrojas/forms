@@ -1,85 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: music_workshop_participant_recording_consent_form
+    title: Music Workshop Recording Consent
     pages:
     - id: 1
       name: participant_name
-      label: participant_name
-      hint: null
+      label: Participant Name
+      hint: The name of the person attending the workshop who may appear in recordings.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: parent_or_guardian_name
-      label: parent_or_guardian_name
-      hint: null
+      label: Parent or Guardian Name (if under 18)
+      hint: Required for participants under 18 - a guardian must approve any recording of a minor.
       type: text
       options: []
       required: false
     - id: 3
       name: email_address
-      label: email_address
-      hint: null
+      label: Email Address
+      hint: Where we send a copy of your completed consent choices.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Optional - only if you prefer calls about your recording preferences.
       type: text
       options: []
       required: false
     - id: 5
       name: workshop_type
-      label: workshop_type
-      hint: null
+      label: Workshop Session
+      hint: Which session this consent applies to.
       type: select_one
       options:
       - Masterclass
       - Rehearsal
-      - Workshop
-      required: false
+      - Performance workshop
+      - Songwriting session
+      required: true
     - id: 6
       name: recording_consent
-      label: recording_consent
-      hint: null
-      type: select_multiple
+      label: May We Record You During This Session?
+      hint: Choose what the organizers may capture while you take part.
+      type: select_one
       options:
-      - Audio
-      - Video
-      - Both
-      required: false
+      - Yes - audio and video
+      - Yes - audio only
+      - Yes - video only
+      - No - please do not record me
+      required: true
     - id: 7
       name: recording_consent_audio
-      label: recording_consent_audio
-      hint: null
-      type: select_multiple
+      label: How May Recordings Be Used?
+      hint: If you agreed to be recorded, pick the widest use you're comfortable with.
+      type: select_one
       options:
-      - Audio
-      - Both
-      required: false
+      - Educational archive only
+      - Website and social media posts
+      - All promotional uses, including advertising
+      - Do not publish - internal review only
+      required: true
     - id: 8
       name: recording_consent_video
-      label: recording_consent_video
-      hint: null
-      type: select_multiple
+      label: On-Screen Credit Preference
+      hint: How should we identify you if clips are published?
+      type: select_one
       options:
-      - Video
-      - Both
+      - Full name
+      - First name and last initial
+      - No credit
       required: false
     - id: 9
       name: signed_date
-      label: signed_date
-      hint: null
-      type: date
+      label: Recording Restrictions
+      hint: Anything specific you don't want captured or published - certain songs, exercises, or moments.
+      type: text
       options: []
       required: false
     - id: 10
-      name: signed_time
-      label: signed_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: agreement
+      label: Consent Confirmation
+      hint: Confirm you have read the recording notice and understand you can withdraw consent in writing at any time before publication.
+      type: select_one
+      options:
+      - I have read the recording notice and make these choices freely
+      required: true

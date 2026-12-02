@@ -1,70 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: rental_equipment_check_out_form
+    title: Rental Equipment Check-Out Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: requester_full_name
+      label: Full Name
+      hint: Person responsible for the equipment while it is out
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: rental_equipment
-      label: equipment
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: rental_duration
-      label: duration
-      hint: null
-      type: date
+      name: contact_email
+      label: Email Address
+      hint: For approval and due-date reminders
+      type: email
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: contact_phone
+      label: Phone Number
+      hint: For questions about pickup or return
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: rental_location
-      label: location
-      hint: null
+      name: department_or_group
+      label: Department or Group
+      hint: Team or class this checkout is for
       type: text
       options: []
       required: false
     - id: 5
-      name: equipment_details
-      label: equipment_details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: equipment_requested
+      label: Equipment Requested
+      hint: Choose the item you need
+      type: select_one
+      options:
+      - Camera and lens kit
+      - Projector and cables
+      - Audio kit (microphones, mixer, speakers)
+      - Laptop or tablet
+      - Lighting kit
+      - Sports or outdoor gear
+      - Other (describe below)
+      required: true
     - id: 6
-      name: contact_info
-      label: contact_info
-      hint: null
+      name: equipment_details
+      label: Item Details
+      hint: Model, asset tag, or specific description if you know it
       type: text
       options: []
       required: false
     - id: 7
-      name: comments
-      label: comments
-      hint: null
+      name: purpose_of_use
+      label: Purpose of Use
+      hint: Briefly describe what the equipment will be used for
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: assigned_tool
-      label: assigned_to
-      hint: null
+      name: pickup_date
+      label: Pickup Date
+      hint: When you plan to collect the equipment
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: return_date
+      label: Return Date
+      hint: When you will return the equipment in working condition
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: pickup_location
+      label: Pickup and Return Location
+      hint: Where you will collect and return the items
+      type: select_one
+      options:
+      - Main equipment desk
+      - Media services office
+      - Warehouse
+      - Other (note in comments)
+      required: true
+    - id: 11
+      name: condition_acknowledgment
+      label: Responsibility Acknowledgment
+      hint: Confirm you accept responsibility for loss or damage
+      type: select_one
+      options:
+      - I agree to return the equipment on time, in the same condition, and to report any damage immediately
+      - I have questions before agreeing
+      required: true
+    - id: 12
+      name: comments
+      label: Additional Comments
+      hint: Accessories needed, delivery help, or other requests
       type: text
       options: []
       required: false
-    - id: 9
-      name: submitted_by
-      label: submitted
-      hint: null
-      type: text
+    - id: 13
+      name: checkout_notes
+      label: Staff Use Notes
+      hint: Condition at check-out, accessories included, and due-date confirmation
+      type: note
       options: []
       required: false

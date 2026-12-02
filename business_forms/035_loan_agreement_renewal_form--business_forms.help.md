@@ -1,24 +1,30 @@
-# loan_agreement_renewal_form - Help Guide
+# Loan Agreement Renewal Request Form - Help Guide
+
 ## Purpose
-The loan agreement renewal form is designed to update the terms and status of an existing loan agreement. This form is not intended for initial loan applications or new loan requests. It's a tool for current borrowers to renew their loan agreements.
+
+This form lets existing borrowers request a renewal or extension of a current loan agreement. It is used by the borrower to identify the original loan, describe the renewal sought, and acknowledge the request, so the lender can review the account and decide whether to offer new terms.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the form carefully to ensure you have all the necessary information.
-2. Fill in the required fields.
-3. Select the loan details and status as necessary.
-4. Add any comments or comments related to the renewal.
-5. Sign and date the form as required.
+1. Enter your **Borrower Name** and contact details, then the **Original Loan Reference Number** from your existing agreement.
+2. Select the **Requested Renewal Term** and describe the **Reason for Renewal** and your **Current Loan Status**.
+3. Note any **Requested Changes to Terms** (or write "None" if you want the same terms), then type your full name in **Borrower Signature** and add the **Date Signed**.
+4. Add any **Additional Comments** and submit — the lender will contact you about next steps.
 
 ## Field-by-Field Explanation
-* **loan Agreement Renewal** (`loan_agreement_renewal_form`, note, not required): This is the title of the form. Please do not fill in this field.
-* **borrower info** (`borrower_info`, select_multiple, not required): Select all the applicable lender names from the list. This field is not required but is used to ensure accuracy.
-* **Loan details** (`loan_details`, number, not required): Enter the loan amount and other relevant details as necessary.
-* **Loan term** (`loan_term`, select_one, not required): Select the loan term from the options: 6 months, 1 year, or 2 years.
-* **Loan status** (`loan_status`, select_one, not required): Select the current status of the loan: active, inactive, or expired.
-* **Borrower Signature** (`borrower_signature`, note, not required): Please sign and date this field to confirm your commitment.
-* **Lender Signature** (`lender_signature`, note, not required): Please sign and date this field to confirm your agreement.
-* **Date Signed** (`date_signed`, date, not required): This field is not required but is used for record keeping.
-* **Date Renewed** (`date_renewed`, date, not required): This field is not required but is used for record keeping.
-* **comments** (`comments`, note, not required): Add any comments or explanations related to the loan renewal.
+
+* **Borrower Name**: Full legal name as shown on the original agreement.
+* **Borrower Email / Borrower Phone**: Best contact details for correspondence about the renewal.
+* **Original Loan Reference Number**: Reference or account number from the existing loan.
+* **Original Loan Amount**: Principal amount of the existing loan (for identification only).
+* **Requested Renewal Term**: How long the renewal should run.
+* **Reason for Renewal**: Brief explanation of why renewal is needed.
+* **Current Loan Status**: Current standing of the existing loan.
+* **Requested Changes to Terms**: Any changes sought, or "None" if renewing unchanged.
+* **Borrower Signature**: Type your full legal name to sign the request.
+* **Date Signed**: Date of signing.
+* **Additional Comments**: Anything else the lender should know.
+
+## Before Publishing
+
+This form is a renewal *request* — it does not itself renew, amend, or create a loan agreement, and submission does not guarantee approval or any particular terms. Do not imply that completing the form locks in rates, payments, or extensions; all renewals require lender review and a separately executed agreement. Have a qualified person review the wording before publishing, and ensure your privacy notice explains how financial and contact information will be stored and who can access it. Verify that the loan reference and status fields match how your servicing system identifies accounts, and make the next-steps and decision timeline clear near the form.

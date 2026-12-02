@@ -1,39 +1,36 @@
-# wholly_owned_subsidiary_incorporation_checklist - Help Guide
+# Wholly Owned Subsidiary Incorporation Checklist - Help Guide
 
 ## Purpose
-This form is designed to collect information about a wholly-owned subsidiary's incorporation status, including details about the entity type, address, and incorporation number.
+This checklist tracks a company's internal progress toward registering a wholly owned subsidiary, from drafting formation documents through opening a bank account. Corporate secretaries, in-house legal teams, and founders use it to see at a glance which incorporation steps are done, in progress, or not yet started for a specific filing. It records the planned entity details and the status of each milestone; it does not file anything with any government registry.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form carefully and ensure you have all the necessary information before starting.
-2. Fill in the required fields (indicated by an asterisk*) with the accurate information about your wholly-owned subsidiary.
-3. Choose the correct options for each select field (such as entity type, tax type, and subsidiary incorporation type).
-4. Ensure that you have filled in all the required fields before submitting the form.
+1. Identify the parent company, the proposed subsidiary name, the jurisdiction, and the entity type being registered.
+2. Enter the registered office address and, if known, the target filing date.
+3. Set each milestone (formation documents, governance, ownership records, tax registration, banking, licenses) to its current status.
+4. Name the person coordinating the effort and add open questions or reference numbers in the notes.
 
 ## Field-by-Field Explanation
-
-* **Entity Type** (`entity_type`): Select the type of entity (e.g., Entity Type 1, Entity Type 2).
-* **Entity Name** (`entity_name`): Enter the name of the entity (e.g., Company Name).
-* **Address** (`address`): Enter the address of the entity.
-* **City** (`city`): Enter the city of the entity.
-* **Country** (`country`): Enter the country of the entity.
-* **Postal Code** (`postal_code`): Enter the postal code of the entity.
-* **Tax ID** (`tax_id`): Enter the tax ID number of the entity.
-* **Tax Type** (`tax_type`): Select the type of tax (e.g., Tax Type 1, Tax Type 2).
-* **Tax Resident Status** (`tax_resident_status`): Select the tax resident status (e.g., Resident 1, Resident 2, NonResident).
-* **Date of Incorporation** (`date_of_incorporation`): Enter the date of incorporation of the entity.
-* **Incorporation Status** (`incorporation_status`): Select the incorporation status (e.g., Active, Suspended, Cancelled).
-* **Legal Entity Type** (`legal_entity_type`): Select the type of legal entity (e.g., Type 1, Type 2).
-* **Entity Number** (`entity_number`): Enter the entity number.
-* **Entity Number Suffix** (`entity_number_suffix`): Enter the entity number suffix.
-* **Legal Entity Number** (`legal_entity_number`): Enter the legal entity number.
-* **Incorporation Number** (`incorporation_number`): Enter the incorporation number.
-* **Subsidiary Incorporation Type** (`subsidiary_incorporation_type`): Select the type of subsidiary incorporation (e.g., Type 1, Type 2).
-* **Subsidiary Incorporation Status** (`subsidiary_incorporation_status`): Select the status of the subsidiary incorporation (e.g., Status 1, Status 2, Status 3).
+* **Parent Company Name** (text, required): The sole shareholder of the new subsidiary.
+* **Proposed Subsidiary Name** (text, required): The exact registration name, including Inc, Ltd, GmbH, or similar suffix.
+* **Jurisdiction Of Incorporation** (text, required): Where the entity will be registered; requirements differ by jurisdiction.
+* **Subsidiary Entity Type** (select one, required): The legal structure, such as an LLC, corporation, or private limited company.
+* **Registered Office Address** (text, required): The official address on the filing.
+* **Target Filing Date** (date, optional): When you plan to submit the paperwork.
+* **Formation Documents** (select one, optional): Status of articles or certificate of incorporation.
+* **Governance Setup** (select one, optional): Status of bylaws or operating agreement and appointing directors or members.
+* **Ownership Documentation** (select one, optional): Status of the parent resolution documenting 100 percent ownership.
+* **Tax Registration** (select one, optional): Status of the tax ID or equivalent local registration.
+* **Banking Setup** (select one, optional): Status of opening the corporate bank account.
+* **Licenses And Permits** (select one, optional): Status of industry and local permits.
+* **Responsible Contact** (text, optional): Who owns this checklist and can answer questions.
+* **Contact Email** (email, optional): Where follow-ups about outstanding items go.
+* **Notes** (note, optional): Filing references, dependencies, or blockers.
 
 ## Tips
+* Update statuses in one sitting so the snapshot reflects a single point in time.
+* Keep government-issued numbers out of this form; store them in your entity management system.
 
-* Ensure that you have accurate and up-to-date information about your wholly-owned subsidiary's incorporation status before filling out this form.
-* If you are unsure about any of the fields, please consult the relevant authorities or your legal counsel for guidance.
-* Once you have filled out the form, review it carefully before submitting it to ensure that all the required fields are filled in accurately.
+## Before publishing
+* This checklist is an internal tracking tool only. It is not legal advice, does not constitute a filing, and completing it does not mean the subsidiary is validly incorporated. Have a qualified attorney or licensed registered agent confirm jurisdiction-specific requirements before relying on it.
+* Review the milestone list against your jurisdiction's actual requirements and add or remove steps before publishing, since some jurisdictions require steps not listed here.
+* Do not collect tax IDs, passport numbers, or bank details through this form; route sensitive documents through your secure document system instead.

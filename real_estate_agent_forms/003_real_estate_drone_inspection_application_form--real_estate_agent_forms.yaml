@@ -12,82 +12,75 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_drone_inspection_application_form
+    title: Real Estate Drone Inspection Application
     pages:
     - id: 1
-      name: real_estate_drone_inspection
-      label: real_estate_drone_inspection
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: inspection_date
-      label: inspection_date
-      hint: null
+      label: Inspection Date
+      hint: The date you plan to fly the drone inspection
       type: date
       options: []
-      required: false
-    - id: 3
-      name: inspection_location
-      label: inspection_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: property_owner_name
-      label: property_owner_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: property_address
-      label: property_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: inspection_schedule
-      label: inspection_schedule
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 2
       name: inspection_time
-      label: inspection_time
-      hint: null
+      label: Inspection Start Time
+      hint: The time you plan to begin the flight
       type: time
       options: []
-      required: false
-    - id: 8
-      name: inspection_duration
-      label: inspection_duration
-      hint: null
+      required: true
+    - id: 3
+      name: property_address
+      label: Property Address
+      hint: The full address of the property to be inspected
       type: text
       options: []
-      required: false
-    - id: 9
-      name: drone_model
-      label: drone_model
-      hint: null
+      required: true
+    - id: 4
+      name: property_owner_name
+      label: Property Owner Name
+      hint: The name of the property owner requesting the inspection
       type: text
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 5
+      name: inspection_purpose
+      label: Inspection Purpose
+      hint: Why is the drone inspection needed? For example, roof condition, marketing photos, or pre-listing survey
+      type: text
+      options: []
+      required: true
+    - id: 6
       name: drone_pilot
-      label: drone_pilot
-      hint: null
+      label: Drone Pilot Name
+      hint: The name of the pilot who will operate the drone
       type: text
       options: []
-      required: false
-    - id: 11
-      name: drone_serial_number
-      label: drone_serial_number
-      hint: null
+      required: true
+    - id: 7
+      name: pilot_certification
+      label: Pilot Certification Number
+      hint: The remote pilot certificate number for the operator
       type: text
+      options: []
+      required: true
+    - id: 8
+      name: drone_model
+      label: Drone Model
+      hint: The make and model of the drone being used
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: drone_registration
+      label: Drone Registration Number
+      hint: The FAA registration number shown on the aircraft
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: notes
+      label: Additional Notes
+      hint: Any other details, such as access instructions for the property
+      type: note
       options: []
       required: false

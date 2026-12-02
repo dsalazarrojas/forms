@@ -1,50 +1,45 @@
 # Referral Partner Signup Form - Help Guide
+
 ## Purpose
-The referral partner signup form is used to register a referral partner with a company. Fill in the required fields accurately to create a new partner record.
+This form registers a new referral partner who wants to refer customers to our company in exchange for commissions or other rewards. It is for individuals and companies who want to join the program as a reseller or affiliate. The form collects your name, contact details, company information, and the partner type you're applying for, so the partnerships team can review your application and set up your account.
 
 ## How To Complete This Form
 1. Fill in the first and last name fields with your personal details.
-2. Enter your company name (if applicable).
-3. Provide your email address (make sure it's a valid email address).
-4. Enter your phone number (including your area code).
-5. Enter your job title and job description (if applicable).
-6. Select your job title role (if applicable).
-7. Choose your company type (if applicable).
-8. Select your partner type (Reseller, Affiliate, or Other).
-9. Enter your location (city or state).
-10. Fill in your website (if applicable).
-11. Add your LinkedIn and Twitter profiles (if applicable).
-12. Enter your referral URL (if applicable).
-13. Select your partner status (Active, Inactive, or Pending).
-14. Fill in the created date, updated date, and created time (if applicable).
-15. Add any additional notes.
+2. Provide a valid email address and a phone number including the area code.
+3. Enter your company name, job title, and company type if applicable.
+4. Select your partner type (Reseller, Affiliate, or Other).
+5. Enter your location, and add your website, LinkedIn, Twitter, or referral URL if you have them.
+6. Add any additional notes and submit the form.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, text, required): Enter your first name.
-* **Last Name** (`last_name`, text, required): Enter your last name.
-* **Company** (`company`, text, optional): Enter your company name (if applicable).
-* **Email** (`email`, email, required): Enter a valid email address.
-* **Phone** (`phone`, text, required): Enter your phone number including your area code.
-* **Job Title** (`job_title`, text, optional): Enter your job title.
-* **Job Description** (`job_description`, text, optional): Enter a brief description of your job.
-* **Job Title Role** (`job_title_role`, text, optional): Enter your job title role (if applicable).
-* **Company Type** (`company_type`, text, optional): Choose your company type.
-* **Partner Type** (`partner_type`, select_multiple, required): Select one or more partner types (Reseller, Affiliate, or Other).
-* **Location** (`location`, text, required): Enter your city or state.
-* **Website** (`website`, text, optional): Enter your website URL (if applicable).
-* **LinkedIn** (`linkedin`, text, optional): Enter your LinkedIn profile URL.
-* **Twitter** (`twitter`, text, optional): Enter your Twitter profile URL.
-* **Referral URL** (`referral_url`, text, optional): Enter your referral URL.
-* **Partner Status** (`partner_status`, select_one, required): Select your partner status (Active, Inactive, or Pending).
-* **Created At** (`created_at`, date, optional): The date your profile was created.
-* **Updated At** (`updated_at`, date, optional): The date your profile was last updated.
-* **Created By** (`created_by`, text, optional): The person who created your profile.
-* **Updated By** (`updated_by`, text, optional): The person who last updated your profile.
-* **Updated At Time** (`updated_at_time`, time, optional): The time your profile was last updated.
-* **Notes** (`notes`, text, optional): Add any additional notes.
-* **Submitted At** (`submitted_at`, date, optional): The date your profile was submitted.
-* **Created At Time** (`created_at_time`, time, optional): The time your profile was created.
-* **Active Partner Status** (`partner_status`, select_one, required): This field is required to determine the status of your partner account.
-* **Active Partner Status Options** (`partner_status_options`, select_multiple, required): This field is required to determine the status of your partner account. 
+* **First Name** (`first_name`, `text`, required: true): Enter your first name.
+* **Last Name** (`last_name`, `text`, required: true): Enter your last name.
+* **Email** (`email`, `email`, required: true): We will send your partner agreement and updates to this address.
+* **Phone** (`phone`, `text`, required: true): Enter your phone number including the area code.
+* **Company** (`company`, `text`, required: false): Optional. Enter your company name if you are signing up on behalf of one.
+* **Job Title** (`job_title`, `text`, required: false): Optional. Enter your job title.
+* **Company Type** (`company_type`, `text`, required: false): Optional. Describe your company (e.g., agency, consultancy, reseller).
+* **Partner Type** (`partner_type`, `select_one`, required: true): Select how you would like to partner with us:
+	+ Reseller
+	+ Affiliate
+	+ Other
+* **Location** (`location`, `text`, required: true): Enter your city and state or country.
+* **Website** (`website`, `text`, required: false): Optional. Enter your website URL.
+* **LinkedIn Profile** (`linkedin`, `text`, required: false): Optional. Enter your LinkedIn profile URL.
+* **Twitter Profile** (`twitter`, `text`, required: false): Optional. Enter your Twitter profile URL.
+* **Referral URL** (`referral_url`, `text`, required: false): Optional. Enter the URL you plan to use for referrals.
+* **Additional Notes** (`notes`, `text`, required: false): Optional. Tell us anything else we should know about your referral activity.
 
-Note: This form guide is based on the provided YAML fields and is subject to change based on the actual form requirements and fields.
+## Tips
+- Double-check your email address, since your partner agreement and payouts are communicated there.
+- Select the partner type that matches how you plan to refer customers — this determines the terms you receive.
+- Provide a website or social profile where possible so the partnerships team can review your application faster.
+
+## Before Publishing
+
+Before you publish this form, review the following:
+
+* **Program terms**: Submitting this form starts an application, not an automatic agreement. Make sure the confirmation message states that partners are approved manually and that referral commissions are governed by the program's terms, which should be available to the applicant before or after submission.
+* **Payout and tax information**: This form does not collect banking or tax details. Decide whether you need those (for example, for commission payouts) and add them later in your onboarding flow rather than on the public signup form.
+* **Data privacy**: The form collects personal and company contact details. Publish a privacy notice explaining how the data is used and who has access to it, and confirm the signups are routed only to the partnerships team.
+* **Field consistency**: The **Partner Type** options (Reseller, Affiliate, Other) should match the categories your partnerships team actually supports. Adjust the options before publishing if you use different labels in your CRM.

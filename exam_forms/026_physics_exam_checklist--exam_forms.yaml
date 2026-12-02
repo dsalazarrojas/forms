@@ -5,188 +5,103 @@ inputSchema:
     pages:
     - id: 1
       name: physics_exam_checklist_page
-      label: Physics Exam Checklist
-      hint: null
-      type: text
+      label: Use this checklist to confirm you are ready for your physics exam — materials, rules, timing, and any accommodations you need.
+      hint: This is an informational introduction. No response is needed here.
+      type: note
       options: []
       required: false
     - id: 2
-      name: physics_exam_materials_page
-      label: Physics Exam Materials
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Your full name as registered for the exam.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: physics_exam_rules_page
-      label: Physics Exam Rules
-      hint: null
-      type: text
+      name: student_email
+      label: Student Email
+      hint: Where the exam results and any updates will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: physics_exam_special_requirements_page
-      label: Physics Exam Special Requirements
-      hint: null
+      name: student_phone
+      label: Student Phone
+      hint: A phone number in case the exam coordinator needs to reach you.
       type: text
       options: []
       required: false
     - id: 5
-      name: physics_exam_preparation_page
-      label: Exam Preparation
-      hint: null
-      type: text
+      name: exam_date
+      label: Exam Date
+      hint: The date the physics exam is scheduled.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: physics_exam_confirmation_page
-      label: Exam Confirmation
-      hint: null
-      type: text
+      name: exam_time
+      label: Exam Time
+      hint: The time the exam begins.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 7
-      name: physics_exam_track_page
-      label: Exam Track
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: exam_materials
+      label: Materials You Will Bring
+      hint: Select everything you plan to bring to the exam.
+      type: select_multiple
+      options:
+      - Calculator
+      - Ruler and Protractor
+      - Formula Sheet
+      - Pens and Pencils
+      - Water Bottle
+      required: true
     - id: 8
-      name: physics_exam_review_page
-      label: Review
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: rules_acknowledgment
+      label: Rules Acknowledgment
+      hint: Confirm that you have read and understood the exam rules.
+      type: select_one
+      options:
+      - I confirm I have read the exam rules
+      - I have not read the exam rules yet
+      required: true
     - id: 9
-      name: physics_exam_certificate_page
-      label: Certificate
-      hint: null
+      name: special_requirements
+      label: Special Requirements
+      hint: Any accommodations you need, such as extra time, breaks, or accessible seating.
       type: text
       options: []
       required: false
     - id: 10
-      name: physics_exam_results_page
-      label: Results
-      hint: null
+      name: exam_preparation
+      label: Preparation Notes
+      hint: A short note on how you prepared, so you can confirm you are ready.
       type: text
       options: []
       required: false
     - id: 11
-      name: physics_exam_score_page
-      label: Score
-      hint: null
-      type: text
-      options: []
+      name: exam_confirmation
+      label: Attendance Confirmation
+      hint: Confirm your plan to attend the exam.
+      type: select_one
+      options:
+      - I will attend
+      - I may need to reschedule
       required: false
     - id: 12
-      name: physics_exam_comment_page
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: exam_review
+      label: Checklist Review
+      hint: Confirm your details are complete and correct before submitting.
+      type: select_one
+      options:
+      - I have reviewed and my details are correct
+      - I need to make changes
+      required: true
     - id: 13
-      name: physics_exam_note_page
-      label: Note
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the coordinator should know before the exam.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: physics_exam_date_page
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: physics_exam_time_page
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: physics_exam_email_page
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: physics_exam_phone_page
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: physics_exam_note_page
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: physics_exam_score_page
-      label: Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: physics_exam_score_decimal_page
-      label: Score (Decimal)
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: physics_exam_score_3_choices_page
-      label: Score (3 choices)
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 22
-      name: physics_exam_score_2_choices_page
-      label: Score (2 choices)
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 23
-      name: physics_exam_score_1_choice_page
-      label: Score (1 choice)
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 24
-      name: physics_exam_rules_acknowledgment_page
-      label: Rules Acknowledgment
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 25
-      name: physics_exam_materials_page
-      label: Materials
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
       required: false

@@ -1,104 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: Fundraiser for Elementary School PTA
+    title: Elementary School PTA Fundraiser Donation Form
     pages:
     - id: 1
-      name: fundraiser_form
-      label: Fundraiser Form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like it to appear on your donation receipt.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter an email address so we can send your donation receipt and any event updates.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number in case the PTA needs to reach you about your donation.
+      type: text
       options: []
       required: false
     - id: 4
-      name: organization
-      label: Organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: share
-      label: Share
-      hint: null
+      name: relationship_to_school
+      label: Relationship to the School
+      hint: Select how you are connected to the school.
       type: select_one
       options:
-      - Facebook
-      - Twitter
-      - Email
-      - Text Message
+      - Parent or Guardian
+      - Teacher or Staff
+      - Grandparent
+      - Alumnus
+      - Community member
+      - Other
+      required: true
+    - id: 5
+      name: student_grade
+      label: Student Grade
+      hint: If your donation supports a specific student or class, select that student's grade.
+      type: select_one
+      options:
+      - Pre-K
+      - Kindergarten
+      - 1st Grade
+      - 2nd Grade
+      - 3rd Grade
+      - 4th Grade
+      - 5th Grade
+      - Not applicable
+      required: false
+    - id: 6
+      name: donation_amount
+      label: Donation Amount
+      hint: Enter the amount, in US dollars, that you would like to donate.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: donation_purpose
+      label: Donation Purpose
+      hint: Select what you would like your donation to support.
+      type: select_one
+      options:
+      - General PTA fund
+      - Field trips
+      - Classroom supplies
+      - Library and books
+      - Playground equipment
+      - Technology
+      - Other
       required: true
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: fundraising_credit
+      label: Fundraising Credit
+      hint: If this donation should count toward a student or class fundraiser, enter the student's or class's name here.
+      type: text
       options: []
       required: false
     - id: 9
-      name: amount
-      label: Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: currency
-      label: Currency
-      hint: null
-      type: select_multiple
+      name: public_acknowledgement
+      label: Public Acknowledgement
+      hint: May we thank you by name in the PTA newsletter?
+      type: select_one
       options:
-      - USD
-      - CAD
-      - EUR
-      - JPY
+      - Yes, please thank me by name
+      - No, keep my donation private
       required: true
+    - id: 10
+      name: receipt_note
+      label: About Your Receipt
+      hint: You will receive a receipt by email after your donation is processed. Donations may be tax-deductible to the extent allowed by law; please consult a tax adviser about your situation.
+      type: note
+      options: []
+      required: false
     - id: 11
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: organization
-      label: Organization
-      hint: null
+      name: comments
+      label: Comments or Questions
+      hint: Add any comments or questions for the PTA.
       type: text
       options: []
       required: false

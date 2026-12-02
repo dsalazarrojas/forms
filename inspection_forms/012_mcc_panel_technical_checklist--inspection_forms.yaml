@@ -1,219 +1,156 @@
 inputSchema:
   type: object
   properties:
-    title: MCC PANEL TECHNICAL CHECKLIST
+    title: MCC Panel Technical Checklist
     pages:
     - id: 1
-      name: panel_technical_checklist
-      label: Panel Technical Checklist
-      hint: null
+      name: site_name
+      label: Site Name
+      hint: Enter the facility or site where the panel is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: main_circuit_panel
-      label: main_circuit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: panel_location
+      label: Panel Location
+      hint: Enter where the panel is installed, such as "Electrical Room 2" or "Basement North Wall".
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: panel_rating
-      label: panel_rating
-      hint: null
-      type: number
+      name: panel_tag_id
+      label: Panel Tag or ID
+      hint: Optional. Enter the panel's tag or identification number, if it has one.
+      type: text
       options: []
       required: false
     - id: 4
-      name: alarm_system
-      label: alarm_system
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date of this inspection.
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: panel_inspection_result
-      label: Panel Inspection Result
-      hint: null
-      type: text
+      name: inspection_time
+      label: Inspection Time
+      hint: Optional. Select the time the inspection was performed.
+      type: time
       options: []
       required: false
     - id: 6
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: technician_name
+      label: Technician Name
+      hint: Enter the full name of the technician performing the inspection.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: technician_id
       label: Technician ID
-      hint: null
+      hint: Optional. Enter your employee or certification ID, if your organization uses one.
       type: text
       options: []
       required: false
     - id: 8
-      name: technician_name
-      label: Technician Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: main_circuit
+      label: Main Circuit
+      hint: Indicate whether the panel's main circuit is functional.
+      type: select_one
+      options:
+      - Functional
+      - Not Functional
+      - Not Tested
+      required: true
     - id: 9
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: panel_rating
+      label: Panel Rating (Amps)
+      hint: Optional. Enter the panel's rated current in amps, if it is marked on the nameplate.
+      type: number
       options: []
       required: false
     - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: alarm_system
+      label: Alarm System
+      hint: Indicate the status of the panel's alarm system.
+      type: select_one
+      options:
+      - Functional
+      - Not Functional
+      - Not Present
+      - Not Tested
+      required: true
     - id: 11
-      name: equipment_condition
-      label: Equipment Condition
-      hint: null
-      type: text
-      options: []
+      name: safety_interlocks
+      label: Safety Interlocks
+      hint: Optional. Note whether safety interlocks are present and working.
+      type: select_one
+      options:
+      - Functional
+      - Not Functional
+      - Not Present
+      - Not Tested
       required: false
     - id: 12
-      name: maintenance_records
-      label: Maintenance Records
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: equipment_condition
+      label: Overall Equipment Condition
+      hint: Rate the general condition of the panel and its components.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Needs Repair
+      required: true
     - id: 13
-      name: equipment_inspection_results
-      label: Equipment Inspection Results
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: inspection_result
+      label: Inspection Result
+      hint: Choose the overall result of this inspection.
+      type: select_one
+      options:
+      - Pass
+      - Conditional Pass
+      - Fail
+      required: true
     - id: 14
-      name: comments
-      label: Comments
-      hint: null
+      name: findings_description
+      label: Findings and Observations
+      hint: Optional. Describe what was checked and any issues you found.
       type: text
       options: []
       required: false
     - id: 15
-      name: additional_comments
-      label: Additional Comments
-      hint: null
+      name: recommended_actions
+      label: Recommended Corrective Actions
+      hint: Optional. List the repairs or follow-up actions recommended from this inspection.
       type: text
       options: []
       required: false
     - id: 16
-      name: signature
-      label: Signature
-      hint: null
+      name: follow_up_owner
+      label: Follow-Up Owner
+      hint: Optional. Name the person responsible for resolving any corrective actions.
       type: text
       options: []
       required: false
     - id: 17
-      name: certification
-      label: Certification
-      hint: null
-      type: text
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Optional. Select the date by which corrective actions should be completed.
+      type: date
       options: []
       required: false
     - id: 18
-      name: inspector_signature
-      label: Inspector Signature
-      hint: null
+      name: comments
+      label: Comments
+      hint: Optional. Add any additional comments about this inspection.
       type: text
       options: []
       required: false
     - id: 19
-      name: technician_name_2
-      label: Technician Name 2
-      hint: null
+      name: technician_signature
+      label: Technician Signature (Type Full Name)
+      hint: Type your full name as your signature to confirm the inspection record is accurate.
       type: text
       options: []
-      required: false
-    - id: 20
-      name: technician_id_2
-      label: Technician ID 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: certification_2
-      label: Certification 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: inspector_signature_2
-      label: Inspector Signature 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: technician_comments
-      label: Technician Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: technician_id_3
-      label: Technician ID 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: technician_name_3
-      label: Technician Name 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: technician_comments
-      label: Technician Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: technician_id_4
-      label: Technician ID 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: technician_name_4
-      label: Technician Name 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: technician_comments
-      label: Technician Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

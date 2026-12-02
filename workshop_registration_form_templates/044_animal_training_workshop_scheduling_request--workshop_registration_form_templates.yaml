@@ -41,28 +41,28 @@ inputSchema:
     - id: 6
       name: city
       label: City
-      hint: null
+      hint: City where the workshop will take place.
       type: text
       options: []
       required: true
     - id: 7
       name: state
       label: State or Province
-      hint: null
+      hint: State or province of the workshop location.
       type: text
       options: []
       required: true
     - id: 8
       name: zip_code
       label: ZIP or Postal Code
-      hint: null
+      hint: ZIP or postal code of the workshop location.
       type: text
       options: []
       required: true
     - id: 9
       name: workshop_type
       label: Type of Workshop Requested
-      hint: null
+      hint: Choose the workshop that best fits the training your group needs.
       type: select_one
       options:
       - Basic Obedience Training
@@ -83,7 +83,7 @@ inputSchema:
     - id: 10
       name: workshop_format
       label: Workshop Format
-      hint: null
+      hint: Choose how the workshop should be delivered.
       type: select_one
       options:
       - In-Person Group Workshop
@@ -107,21 +107,21 @@ inputSchema:
     - id: 12
       name: date_range_start
       label: Earliest Acceptable Date
-      hint: null
+      hint: The first date the workshop could begin.
       type: date
       options: []
       required: true
     - id: 13
       name: date_range_end
       label: Latest Acceptable Date
-      hint: null
+      hint: The last date the workshop could be held.
       type: date
       options: []
       required: true
     - id: 14
       name: workshop_duration
       label: Preferred Workshop Duration
-      hint: null
+      hint: Choose how long you expect the workshop to run.
       type: select_one
       options:
       - 2 Hours
@@ -140,7 +140,7 @@ inputSchema:
     - id: 16
       name: participant_experience
       label: Participant Experience Level
-      hint: null
+      hint: Choose the experience level of the people attending so the content can be pitched correctly.
       type: select_one
       options:
       - All Beginners
@@ -191,7 +191,7 @@ inputSchema:
     - id: 20
       name: venue_provided
       label: Will You Provide the Venue
-      hint: null
+      hint: Tell us whether the workshop location is already arranged.
       type: select_one
       options:
       - Yes - We Have Venue
@@ -238,7 +238,7 @@ inputSchema:
     - id: 24
       name: funding_source
       label: Funding Source
-      hint: null
+      hint: Tell us how the workshop will be paid for.
       type: select_one
       options:
       - Self-Funded
@@ -278,7 +278,7 @@ inputSchema:
     - id: 28
       name: how_heard
       label: How Did You Hear About Us
-      hint: null
+      hint: Select how you learned about our workshop programs.
       type: select_one
       options:
       - Website
@@ -299,7 +299,7 @@ inputSchema:
     - id: 30
       name: urgency
       label: How Soon Do You Need This Workshop
-      hint: null
+      hint: Tell us your timeline so we can prioritize scheduling.
       type: select_one
       options:
       - Urgent - Within 2 Weeks
@@ -310,7 +310,7 @@ inputSchema:
     - id: 31
       name: terms_acceptance
       label: I Accept the Workshop Booking Terms
-      hint: null
+      hint: You must accept the booking terms for your request to be processed.
       type: select_one
       options:
       - Yes I Accept
@@ -326,7 +326,7 @@ inputSchema:
     - id: 33
       name: request_date
       label: Request Date
-      hint: null
+      hint: Today's date.
       type: date
       options: []
       required: true

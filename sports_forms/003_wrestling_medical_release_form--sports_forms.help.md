@@ -1,106 +1,79 @@
-# wrestling_medical_release_form - Help Guide
+# Wrestling Medical Release and Consent Form - Help Guide
 
 ## Purpose
 
-This form is designed to gather medical information and emergency contact details from a wrestler. It is a requirement for wrestlers to complete this form before participating in wrestling activities. The form is used to:
-
-- Record a wrestler's medical conditions and allergies
-- Gather medical provider information
-- Establish emergency contact details
-- Obtain consent for medical treatment
-- Collect signatures from the wrestler and/or parent/guardian
+This form collects the medical history, allergy information, and emergency contact details that a wrestling coach or program needs before a wrestler can step on the mat. It is filled out by the wrestler or, for a minor, by a parent or guardian. The information collected is used to keep wrestlers safe during practice and competition and to authorize emergency medical treatment if the wrestler is injured.
 
 ## How To Complete This Form
 
-1. Complete each section carefully and accurately. If you're unsure about any information, ask a coach or administrator for assistance.
-2. Please ensure that all fields are filled out completely, as incomplete forms may delay or prevent your participation in wrestling activities.
+1. Fill in every required field. Incomplete or unclear information can delay a wrestler's clearance to participate.
+2. Answer the medical history questions honestly — this form exists so coaches and medical staff know about conditions, concussions, or allergies before they matter in an emergency.
+3. Choose the person who will be the emergency contact, and make sure that person knows they have been listed.
+4. Have the wrestler (or a parent or guardian, for a minor) sign the form to confirm the information is accurate.
 
 ## Field-by-Field Explanation
 
-### Wrestler Information (Page 1)
-**Wrestler Info** (text, required: false)
-Enter your full name and any other names you are commonly known as.
+### Wrestler Information
 
-### Medical Conditions (Page 1)
-**Medical Conditions** (text, required: false)
-List any medical conditions, such as injuries, illnesses, or allergies, that may affect your ability to participate in wrestling activities.
+**Wrestler Name** (text, required)
+Enter the wrestler's full legal name as it appears on their birth certificate.
 
-### Concussion/Concussion (Page 1)
-**Concussion/Concussion** (select_multiple, required: false)
-Indicate if you have ever experienced a concussion or head injury.
+**Medical Conditions** (text, required)
+List any current or past medical conditions, illnesses, or injuries that could affect the wrestler's participation. Examples include asthma, diabetes, heart conditions, or recent surgery.
 
-### Head Injury (Page 1)
-**Head Injury** (select_one, required: false)
-Indicate if you have ever experienced a head injury.
+**Concussion History** (select_one, required)
+Answer "Yes" if the wrestler has ever been diagnosed with or suspected of having a concussion.
 
-### Knee Injury (Page 1)
-**Knee Injury** (select_multiple, required: false)
-Indicate if you have ever experienced a knee injury.
+**Head Injury History** (select_one, required)
+Answer "Yes" if the wrestler has ever sustained a head injury that required medical attention.
 
-### Medical Providers (Page 2)
-**Medical Providers** (text, required: false)
-List any medical providers you have seen in the past 12 months.
+**Knee Injury History** (select_multiple, optional)
+Select all that apply. Choose "Neither" only if the wrestler has not injured either knee.
 
-### Allergies (Page 2)
-**Allergies** (select_multiple, required: false)
-Indicate any allergies you have.
+**Medical Providers Seen** (text, optional)
+List any doctors, physical therapists, or other providers the wrestler has seen in the past 12 months.
 
-### Medical Conditions (Page 2)
-This field is not used in the form.
+**Allergies** (select_multiple, optional)
+Select any allergies the wrestler has, or choose "None" if there are no known allergies.
 
-### Emergency Contact (Page 2)
-**Emergency Contact** (text, required: false)
-Enter the name of the person you have designated as your emergency contact.
+### Emergency Contact
 
-### Emergency Name (Page 2)
-**Emergency Name** (text, required: false)
-Enter the name of your emergency contact.
+**Emergency Contact Name** (text, required)
+Enter the full name of the person to contact in an emergency during practice or competition.
 
-### Emergency Phone (Page 2)
-**Emergency Phone** (text, required: false)
-Enter the phone number of your emergency contact.
+**Emergency Contact Phone** (text, required)
+Enter the phone number where the emergency contact can be reached during practice hours.
 
-### Emergency Address (Page 2)
-**Emergency Address** (text, required: false)
-Enter the address of your emergency contact.
+**Emergency Contact Address** (text, optional)
+Enter the street address of the emergency contact in case a coach needs to reach them.
 
-### Emergency Relationship (Page 2)
-**Emergency Relationship** (text, required: false)
-Describe your relationship with your emergency contact (e.g., parent, guardian, friend).
+**Relationship to Wrestler** (text, required)
+Describe how the emergency contact is related to the wrestler, for example parent, grandparent, or aunt.
 
-### Emergency Other (Page 2)
-**Emergency Other** (text, required: false)
-Enter any additional information about your emergency contact.
+**Additional Emergency Details** (text, optional)
+Add any other details the coaching staff should know about reaching the emergency contact.
 
-### Signature (Page 3)
-**Signature** (text, required: false)
-Sign this form to confirm that you have completed it accurately and truthfully.
+### Consent and Signatures
 
-### Medical Providers (Page 3)
-**Medical Providers** (text, required: false)
-List any medical providers you have seen in the past 12 months.
+**Wrestler or Parent/Guardian Signature** (text, required)
+Sign here, or have a parent or guardian sign for a minor, to confirm the information above is accurate.
 
-### Medical Provider (Page 3)
-This field is not used in the form.
+**Consent to Medical Treatment** (select_one, required)
+Answer "Yes" to authorize emergency medical treatment for the wrestler if they are injured during a wrestling activity.
 
-### Medical Notes (Page 3)
-This field is not used in the form.
+**Signer Role** (select_one, required)
+Select whether the person signing this form is the wrestler's parent or legal guardian.
 
-### Consent (Page 3)
-**Consent** (select_one, required: false)
-Indicate if you consent to medical treatment.
+## Before Publishing
 
-### Parent/Guardian Signature (Page 3)
-**Parent/Guardian Signature** (select_one, required: false)
-Indicate if you are a parent or guardian and sign this form.
-
-### Emergency Parent/Guardian Signature (Page 3)
-**Emergency Parent/Guardian Signature** (select_one, required: false)
-Indicate if you are a parent or guardian and sign this form for your emergency contact.
+- This form documents consent and medical history, but it is **not** a substitute for a licensed physician's pre-participation physical exam. Do not present it as medical clearance, and keep it alongside whatever physical exam form your league requires.
+- Confirm your state association or league rules on wrestling medical release forms. Some jurisdictions require a doctor's signature or a physical dated within a set window before the season, and this form must not be used in place of those requirements.
+- Have your concussion protocol ready before you collect these answers: any "Yes" to the concussion or head injury questions should trigger your return-to-play rules, not just a checkbox.
+- Store completed forms securely for the full season, and follow your program's records policy for how long to keep them after wrestlers leave.
+- Review the form once a season — medical conditions, allergies, and emergency contacts change, and stale details can be dangerous.
 
 ## Tips
 
-- If you have any medical conditions or allergies that affect your ability to participate in wrestling, please list them in the "Medical Conditions" field.
-- If you have any medical providers that you have seen in the past 12 months, list them in the "Medical Providers" field.
-- Ensure that all fields are filled out completely and accurately to avoid any issues with your participation in wrestling activities.
-- If you are unsure about any information, ask a coach or administrator for assistance.
+- If the wrestler is a minor, a parent or guardian must provide consent and sign, not the wrestler alone.
+- Choose an emergency contact who can actually be reached during practice and competition hours.
+- Keep a copy of this form accessible to the coaching staff at every practice, meet, and competition.

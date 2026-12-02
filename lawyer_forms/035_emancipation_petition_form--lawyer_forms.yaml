@@ -1,98 +1,121 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
-    title: emancipation_petition_form
+    title: Emancipation Petition Form
     pages:
     - id: 1
-      name: parent_name
-      label: Parent Name
-      hint: null
+      name: petitioner_name
+      label: Minor's full legal name
+      hint: Enter the full legal name of the minor seeking emancipation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: child_name
-      label: Child Name
-      hint: null
+      name: petitioner_date_of_birth
+      label: Date of birth
+      hint: Choose the minor's date of birth.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: petitioner_address
+      label: Current address
+      hint: Enter the minor's current home address.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
+      name: parent_name
+      label: Parent or guardian name
+      hint: Enter the name of the parent or guardian the petition concerns.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: relationship
-      label: Relationship to the child
-      hint: null
+      label: Relationship to the minor
+      hint: Choose how the named adult is related to the minor.
       type: select_one
       options:
       - Parent
-      - Guardian
+      - Legal guardian
+      - Other custodian
       required: true
-    - id: 4
-      name: reason
-      label: Reason for emancipation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: court_date
-      label: Court Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 6
-      name: court_time
-      label: Court Time
-      hint: null
-      type: time
+      name: parent_contact
+      label: Parent or guardian contact
+      hint: Enter a phone number and address for the parent or guardian.
+      type: text
       options: []
       required: false
     - id: 7
-      name: court_location
-      label: Court Location
-      hint: null
+      name: reason_for_emancipation
+      label: Reason for emancipation
+      hint: Describe the circumstances and reasons the minor is seeking emancipation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: signature_date
-      label: Signature Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: employment_status
+      label: Employment status
+      hint: Choose the minor's current employment situation.
+      type: select_one
+      options:
+      - Employed full time
+      - Employed part time
+      - Self-employed
+      - Not employed
+      required: true
     - id: 9
-      name: signature
-      label: Signature
-      hint: null
+      name: income_source
+      label: Income and support
+      hint: Describe the minor's source of income and how they support themselves.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: child_signature
-      label: Child Signature
-      hint: null
+      name: living_arrangements
+      label: Living arrangements
+      hint: Describe where the minor lives and who provides housing and support.
       type: text
       options: []
       required: false
     - id: 11
-      name: parent_contact_info
-      label: Parent Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: parental_consent
+      label: Parental consent status
+      hint: Choose whether the parents or guardians consent to the petition.
+      type: select_one
+      options:
+      - Consenting
+      - Not consenting
+      - Status not yet determined
+      required: true
     - id: 12
-      name: child_contact_info
-      label: Child Contact Info
-      hint: null
+      name: filing_location
+      label: Proposed filing location
+      hint: Enter the county and state where the petition is expected to be filed.
       type: text
       options: []
       required: false
     - id: 13
-      name: other_info
-      label: Other Information (if applicable)
-      hint: null
+      name: attorney_name
+      label: Attorney handling the case
+      hint: Enter the name of the attorney handling the case, if one is involved.
       type: text
       options: []
       required: false
+    - id: 14
+      name: signature
+      label: Typed signature
+      hint: Enter your full name as a typed signature.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: signature_date
+      label: Signature date
+      hint: Choose the date this form was completed.
+      type: date
+      options: []
+      required: true

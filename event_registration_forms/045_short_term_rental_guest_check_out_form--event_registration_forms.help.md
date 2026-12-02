@@ -1,80 +1,34 @@
 # Short Term Rental Guest Check Out Form - Help Guide
+
 ## Purpose
-The Short Term Rental Guest Check Out Form is used to document the check-out process of short-term rental guests, ensuring accurate and efficient management of guest information, payment status, and additional charges.
+This form is used by short-term rental hosts and property managers to record the moment a guest checks out of a property. It captures who the guest is, when they left, any additional charges, and the final payment details so the booking can be closed out accurately. It also captures the guest's feedback before they leave. Use it for every check-out so records stay consistent across bookings.
 
 ## How To Complete This Form
-To complete the form, please follow these steps:
 
-1. Fill in the required fields, marked with an asterisk (\*), which are:
-	* Guest Email
-	* Guest Phone
-	* Payment Status (Paid, Partially Paid, or Unpaid)
-2. For optional fields, provide any relevant information, such as:
-	* Guest Feedback
-	* Check Out Time
-	* Check Out Date
-	* Additional Charges
-	* Host Name
-	* Host Email
-	* Comments
-	* Payment Method (Yes or No)
-	* Payment Date
-	* Payment Time
-	* Total Amount Paid
-	* Additional Comments
-3. Ensure that you have entered accurate and complete information in all fields to ensure accurate guest records.
+1. Enter the guest's name and email — these are required.
+2. Select the date the guest checked out; add the time they returned the keys if you record it.
+3. If the stay incurred extra costs (cleaning, damage, late fees), enter the amount under Additional Charges.
+4. Select the guest's Payment Status. If anything was paid, choose the Payment Method and enter the payment date and amount.
+5. Note any feedback the guest gave and any comments about the property's condition.
+6. Submit the form after the guest has returned the keys and the property has been checked.
 
 ## Field-by-Field Explanation
-### Guest Feedback (`guest_feedback`)
-* Guest Feedback: This field is for guests to provide feedback on their stay. Please enter any comments or suggestions they may have.
- 
-### Check Out Time (`check_out_time`)
-* Check Out Time: Enter the time the guest checked out.
- 
-### Check Out Date (`check_out_date`)
-* Check Out Date: Enter the date the guest checked out.
- 
-### Additional Charges (`additional_charges`)
-* Additional Charges: Enter any additional charges incurred during the stay, such as cleaning fees or late payment charges.
 
-### Guest Name (`guest_name`)
-* Guest Name: Enter the guest's name.
- 
-### Guest Email (`guest_email`)
-* Guest Email: Enter the guest's email address. (Required)
+* **Guest Check Out** (`check_out_intro`, note, optional): The instructions shown at the top of the form.
+* **Guest Name** (`guest_name`, text, required): The full name of the guest who is checking out.
+* **Guest Email** (`guest_email`, email, required): The email used to book the stay, for sending the receipt or follow-up.
+* **Guest Phone** (`contact_phone`, text, optional): A phone number to reach the guest if there are questions after check-out.
+* **Check Out Date** (`check_out_date`, date, required): The date the guest left the property.
+* **Check Out Time** (`check_out_time`, time, optional): The time the keys were returned and the property was vacated.
+* **Host Name** (`host_name`, text, optional): The host or property manager completing the check-out.
+* **Additional Charges** (`additional_charges`, number, optional): Extra fees such as cleaning, damage, or late charges; leave blank if there are none.
+* **Payment Status** (`payment_status`, select_one, required): Whether the stay is Paid, Partially Paid, or Unpaid.
+* **Payment Method** (`payment_method`, select_one, optional): How the guest paid — Cash, Credit Card, Debit Card, Bank Transfer, Payment App, or Other.
+* **Payment Date** (`payment_date`, date, optional): The date the payment was received.
+* **Payment Time** (`payment_time`, time, optional): The time the payment was received.
+* **Total Amount Paid** (`payment_total`, number, optional): The total collected, including any additional charges.
+* **Guest Feedback** (`guest_feedback`, text, optional): Feedback the guest shared about the stay.
+* **Comments** (`comments`, text, optional): Internal notes about property condition, key return, or anything else relevant.
 
-### Guest Phone (`contact_phone`)
-* Guest Phone: Enter the guest's phone number. (Required)
-
-### Host Name (`host_name`)
-* Host Name: Enter the host's name.
- 
-### Host Email (`host_email`)
-* Host Email: Enter the host's email address.
- 
-### Comments (`comments`)
-* Comments: Enter any additional comments or notes about the stay.
- 
-### Payment Status (`payment_status`)
-* Payment Status: Select the payment status of the guest, which can be Paid, Partially Paid, or Unpaid. (Required)
-
-### Payment Method (`payment_method`)
-* Payment Method: Check if the guest made a payment. (Yes or No) (Optional)
-
-### Payment Date (`payment_date`)
-* Payment Date: Enter the date the payment was made.
- 
-### Payment Time (`payment_time`)
-* Payment Time: Enter the time the payment was made.
- 
-### Additional Comments (`additional_comments`)
-* Additional Comments: Enter any additional comments or notes about the payment.
-
-### Total Amount Paid (`payment_total`)
-* Total Amount Paid: Enter the total amount paid by the guest.
- 
-### Payment Status (`payment_status`)
-* Payment Status: Select the payment status of the guest, which can be Paid, Partially Paid, or Unpaid. (Required)
-
-### Payment Method (`payment_method`)
-* Payment Method: Check if the guest made a payment. (Yes or No) (Optional)
+## Before Publishing
+If this form collects guest contact details and payment information, make sure it complies with your platform's and jurisdiction's data-protection rules for short-term rentals (for example, storing card information through a secure payment processor rather than in the form). Do not imply that this form creates a binding contract or a damage waiver — it only documents the check-out. Only ask for the payment details you actually need, and keep payment and personal data separate from public-facing answers. Review the Additional Charges and Payment Status fields before use to confirm they match the way you bill guests.

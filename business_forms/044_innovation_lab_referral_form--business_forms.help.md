@@ -1,49 +1,42 @@
-# innovation_lab_referral_form - Help Guide
+# Innovation Lab Referral Form - Help Guide
 ## Purpose
-The innovation lab referral form is used to refer projects to the Innovation Lab for evaluation and potential implementation. This form is used to collect information about the project, including project name, description, URL, and other relevant details.
+This form is used to refer a project to the Innovation Lab for evaluation and potential implementation. It collects the project's name, description, URL, and current stage, plus the contact details of the project owner and the person making the referral. The responses help route the project to the right reviewers and schedule a review.
 
 ## How To Complete This Form
-1. Select the project stage from the options provided.
-2. Select the project category from the options provided.
-3. Enter the project name and description in the corresponding fields.
-4. Enter the project URL.
-5. Select the project owner.
-6. Enter the email address of the project owner.
-7. Enter the phone number of the project owner.
-8. Enter the name of the person referring the project.
-9. Enter the role of the person referring the project.
-10. Enter the email address of the person referring the project.
-11. Select the department of the person referring the project (if applicable).
-12. Select the location of the person referring the project (if applicable).
-13. Enter the date the project was submitted for review.
-14. Enter the date the project is due for review (if applicable).
-15. Select the time the project is due for review (if applicable).
-16. Enter any additional notes about the project.
-17. Select any relevant documents associated with the project.
+1. Enter the project name, a short description, and a link to any demo or documentation.
+2. Select the project stage, category, and optional status and assigned team.
+3. Provide the project owner's name and email, plus an optional phone number.
+4. Enter your own name and email, with optional role, department, location, and phone.
+5. Set the submission date and, if you want a specific window, the preferred review date and time.
+6. Add optional tags, notes, involved employees or participants, and supporting document names or links.
+7. Review your answers and submit the form.
 
 ## Field-by-Field Explanation
 
-* **project_name** (id: 2, <type>: text, required/optional): Enter the name of the project.
-* **project_description** (id: 3, <type>: text, required/optional): Enter a brief description of the project.
-* **project_url** (id: 4, <type>: text, required/optional): Enter the URL of the project.
-* **project_stage** (id: 5, <type>: select_one, required/optional): Select the current stage of the project from the options provided.
-* **project_status** (id: 6, <type>: select_one, required/optional): Select the status of the project from the options provided.
-* **project_category** (id: 7, <type>: select_one, required/optional): Select the category of the project from the options provided.
-* **project_team** (id: 8, <type>: select_multiple, required/optional): Select the teams associated with the project.
-* **project_owner** (id: 9, <type>: text, required/optional): Enter the name of the project owner.
-* **email** (id: 10, <type>: email, required/optional): Enter the email address of the project owner.
-* **phone** (id: 11, <type>: text, required/optional): Enter the phone number of the project owner.
-* **submitter_name** (id: 12, <type>: text, required/optional): Enter the name of the person referring the project.
-* **submitter_role** (id: 13, <type>: text, required/optional): Enter the role of the person referring the project.
-* **submitter_email** (id: 14, <type>: email, required/optional): Enter the email address of the person referring the project.
-* **submitter_phone** (id: 15, <type>: text, required/optional): Enter the phone number of the person referring the project.
-* **submitter_department** (id: 16, <type>: text, required/optional): Enter the department of the person referring the project (if applicable).
-* **submitter_location** (id: 17, <type>: text, required/optional): Enter the location of the person referring the project (if applicable).
-* **submitter_date** (id: 18, <type>: date, required/optional): Enter the date the project was submitted for review.
-* **review_date** (id: 19, <type>: date, required/optional): Enter the date the project is due for review (if applicable).
-* **review_time** (id: 20, <type>: time, required/optional): Enter the time the project is due for review (if applicable).
-* **project_tags** (id: 21, <type>: text, required/optional): Enter any additional tags or keywords for the project.
-* **project_notes** (id: 22, <type>: text, required/optional): Enter any additional notes about the project.
-* **project_employees** (id: 23, <type>: text, required/optional): Enter any employees associated with the project.
-* **project_participants** (id: 24, <type>: text, required/optional): Enter any participants associated with the project.
-* **project_files** (id: 26, <type>: select_multiple, required/optional): Select any relevant documents associated with the project.
+* **Project Name**: The name of the project you are referring to the Innovation Lab.
+* **Project Description**: What the project does, the problem it solves, and who it serves.
+* **Project URL**: A link to a working demo, repository, or documentation page.
+* **Project Stage**: How far along the project currently is (New, In Progress, On Hold, Completed).
+* **Project Status**: Optional. Current health or visibility of the project (Active, Inactive, Pending).
+* **Project Category**: The area the project belongs to — software, hardware, or business — used to route it to the right reviewers.
+* **Assigned Team**: Optional. The team or teams that will work on the project.
+* **Project Owner Name**: The person who leads the project.
+* **Project Owner Email**: Work email where the owner can be reached about the referral.
+* **Project Owner Phone**: Optional. Best phone number to reach the project owner.
+* **Your Name**: The person submitting the referral.
+* **Your Role**: Optional. Your job title or relationship to the project.
+* **Your Email**: Work email where you can be contacted about this referral.
+* **Your Phone**: Optional. Best phone number to reach you about this referral.
+* **Your Department**: Optional. The department you work in.
+* **Your Location**: Optional. City or office location where you are based.
+* **Submission Date**: The date the referral is submitted.
+* **Preferred Review Date**: Optional. When you would like the project reviewed.
+* **Preferred Review Time**: Optional. Preferred time of day for the review.
+* **Project Tags**: Optional. Comma-separated keywords that help categorize the project.
+* **Additional Notes**: Optional. Anything else the review team should know about the project.
+* **Employees Involved**: Optional. Names of employees already working on the project.
+* **Other Participants**: Optional. Names of external partners or contributors.
+* **Supporting Documents**: Optional. Names or links to files that support the referral.
+
+## Before publishing
+This form collects project details and contact information, so confirm it complies with your organization's data-protection policy and that submissions are stored somewhere access-controlled. If your review workflow routes referrals by category, make sure the Project Category and Assigned Team options match your current team structure before publishing, and consider hiding the Project Status and Assigned Team fields if they are used only internally.

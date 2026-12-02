@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: team_communication_effectiveness_survey
+    title: Team Communication Effectiveness Survey
     pages:
     - id: 1
       name: team_communication_effectiveness_survey_page_1
-      label: Team Communication Effectiveness Survey
-      hint: null
+      label: About This Survey
+      hint: Enter your about this survey.
       type: text
       options: []
       required: true
     - id: 2
       name: section_1
-      label: Team Communication
-      hint: null
+      label: Overall Team Communication Rating
+      hint: Select the option that best describes overall team communication rating.
       type: select_one
       options:
       - Excellent
@@ -24,7 +24,8 @@ inputSchema:
     - id: 3
       name: question_1
       label: How would you rate your team's communication quality?
-      hint: null
+      hint: Select the option that best describes how would you rate your team's communication
+        quality?.
       type: select_one
       options:
       - Excellent
@@ -34,8 +35,8 @@ inputSchema:
       required: false
     - id: 4
       name: section_2
-      label: Team Collaboration
-      hint: null
+      label: Team Collaboration Rating
+      hint: Select the option that best describes team collaboration rating.
       type: select_multiple
       options:
       - Strongly Agree
@@ -47,7 +48,8 @@ inputSchema:
     - id: 5
       name: question_2
       label: How often do you feel included in team meetings?
-      hint: null
+      hint: Select the option that best describes how often do you feel included in
+        team meetings?.
       type: select_one
       options:
       - Almost Always
@@ -57,8 +59,8 @@ inputSchema:
       required: false
     - id: 6
       name: section_3
-      label: Team Feedback
-      hint: null
+      label: Inclusion and Feedback Rating
+      hint: Select the option that best describes inclusion and feedback rating.
       type: select_one
       options:
       - Excellent
@@ -69,7 +71,8 @@ inputSchema:
     - id: 7
       name: question_3
       label: How often do you receive feedback from your team on your work?
-      hint: null
+      hint: Select the option that best describes how often do you receive feedback
+        from your team on your work?.
       type: select_one
       options:
       - Almost Always
@@ -79,8 +82,8 @@ inputSchema:
       required: false
     - id: 8
       name: section_4
-      label: Communication Frequency
-      hint: null
+      label: Communication Frequency Rating
+      hint: Select the option that best describes communication frequency rating.
       type: select_one
       options:
       - Almost Always
@@ -91,7 +94,8 @@ inputSchema:
     - id: 9
       name: question_4
       label: How often do you communicate with your team?
-      hint: null
+      hint: Select the option that best describes how often do you communicate with
+        your team?.
       type: select_one
       options:
       - Almost Always
@@ -101,8 +105,8 @@ inputSchema:
       required: false
     - id: 10
       name: question_5
-      label: Question 5
-      hint: null
+      label: How would you rate clarity of team goals and priorities?
+      hint: Choose the rating that best reflects how clear team goals feel to you.
       type: select_one
       options:
       - Excellent
@@ -113,7 +117,8 @@ inputSchema:
     - id: 11
       name: question_6
       label: How would you rate your team's collaboration quality?
-      hint: null
+      hint: Select the option that best describes how would you rate your team's collaboration
+        quality?.
       type: select_one
       options:
       - Excellent
@@ -124,16 +129,18 @@ inputSchema:
     - id: 12
       name: question_7
       label: Have you ever felt left out or uninformed about important information?
-      hint: null
+      hint: Select the option that best describes have you ever felt left out or uninformed
+        about important information?.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 13
       name: question_8
       label: How often do you share information with your team?
-      hint: null
+      hint: Select the option that best describes how often do you share information
+        with your team?.
       type: select_one
       options:
       - Almost Always
@@ -144,110 +151,119 @@ inputSchema:
     - id: 14
       name: question_9
       label: Have you ever had a disagreement with a team member?
-      hint: null
+      hint: Select the option that best describes have you ever had a disagreement
+        with a team member?.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 15
       name: question_10
       label: Have you ever felt frustrated or overwhelmed while working with your
         team?
-      hint: null
+      hint: Select the option that best describes have you ever felt frustrated or
+        overwhelmed while working with your team?.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 16
       name: question_11
       label: Have you ever felt undervalued or unappreciated by your team?
-      hint: null
+      hint: Select the option that best describes have you ever felt undervalued or
+        unappreciated by your team?.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 17
       name: question_12
       label: Have you ever felt unsupported or uninformed while working on a project?
-      hint: null
+      hint: Select the option that best describes have you ever felt unsupported or
+        uninformed while working on a project?.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 18
       name: question_13
       label: Have you ever felt unheard or unlistened to in meetings?
-      hint: null
+      hint: Select the option that best describes have you ever felt unheard or unlistened
+        to in meetings?.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 19
       name: question_14
       label: Have you ever felt unvalued or unappreciated while working on a project?
-      hint: null
+      hint: Select the option that best describes have you ever felt unvalued or unappreciated
+        while working on a project?.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 20
       name: question_15
       label: Have you ever felt unheard or unlistened to in team meetings?
-      hint: null
+      hint: Select the option that best describes have you ever felt unheard or unlistened
+        to in team meetings?.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 21
       name: question_16
       label: Have you ever felt unvalued or unappreciated by your team while working
         on a project?
-      hint: null
+      hint: Select the option that best describes have you ever felt unvalued or unappreciated
+        by your team while working on a project?.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 22
       name: question_17
       label: Have you ever felt unheard or unlistened to while working on a project?
-      hint: null
+      hint: Select the option that best describes have you ever felt unheard or unlistened
+        to while working on a project?.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 23
       name: question_18
-      label: Question 18
-      hint: null
+      label: How often do you receive clear action items after meetings?
+      hint: Select how frequently you leave meetings with clear next steps.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 24
       name: question_19
-      label: Question 19
-      hint: null
+      label: How often does your team resolve disagreements constructively?
+      hint: Select how often disagreements lead to a positive resolution.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 25
       name: question_20
-      label: Question 20
-      hint: null
+      label: How often do you receive recognition for your contributions?
+      hint: Select how often you feel recognized for your work.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false

@@ -54,6 +54,12 @@ To complete this form, follow these steps:
 * **Contact Signature (37)**: Sign the form with your full name.
 * **Interviewer Signature (38)**: Sign the form with your full name.
 
+## Before Publishing
+* This form collects highly sensitive health information. Confirm that responses are stored in a secure system with access limited to authorized staff, and that your organization follows applicable privacy and public-health record-handling rules. The form itself does not establish compliance with HIPAA, your state health department, or the CDC.
+* Check with your health department or clinic that the specific questions (Close Contact definition, Exposure Duration ranges, Quarantine dates) match the guidance currently in effect for your jurisdiction. Public-health recommendations change and may differ by location.
+* The symptom and test fields are for contact-investigation data collection only; the form does not provide medical advice, a diagnosis, or clinical guidance. Do not present it as one.
+* The Interviewer Name, Interviewer Signature, and Follow-up fields should be completed by trained staff, and only assigned staff should see the Additional Close Contacts and symptom information.
+
 ## Tips
 
 * Ensure that you answer honestly and accurately.

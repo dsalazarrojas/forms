@@ -1,26 +1,35 @@
-# executive_lunch_appointment_form - Help Guide
+# Executive Lunch Appointment Request Form - Help Guide
+
 ## Purpose
-This form is used to request an executive lunch meeting. It helps to provide necessary information for the meeting, which will be sent to the executive team for review and scheduling.
+
+This form lets employees, clients, and partners request a lunch meeting with an executive. It is used to propose a date, time, and venue, identify who will attend, and set the purpose and agenda so the executive team can review and schedule efficiently. It collects contact information, venue preferences, and discussion topics in one request.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the meeting request section with a brief description of the meeting purpose.
-2. Select a specific date for the meeting.
-3. Choose a specific time for the meeting.
-4. Choose a meeting venue, if applicable.
-5. Indicate if the meeting will have attendees.
-6. Specify the meeting subject.
+1. Enter your name, email, and an optional phone number for calendar and day-of coordination.
+2. Choose your preferred date and time for the lunch and enter the restaurant or venue you are proposing.
+3. List the attendees expected besides the executive and state the purpose of the meeting.
+4. Add any agenda points, dietary needs, or accessibility notes, then submit for review.
 
 ## Field-by-Field Explanation
-* **Meeting Request** (`meeting_request`, text, optional): Enter a brief description of the meeting purpose. Please provide enough information so that the executive team can properly review and schedule the meeting.
-* **Meeting Date** (`meeting_date`, date, optional): Select the date for which you would like to schedule the meeting.
-* **Meeting Time** (`meeting_time`, time, optional): Choose the time for the meeting. Please be aware that meeting schedules can be busy, so be flexible with time options.
-* **Meeting Venue** (`meeting_venue`, text, optional): If the meeting will take place in a specific location, enter the venue name.
-* **Attendees** (`attendees`, select_multiple, optional): Check if the meeting will have attendees. If yes, please list the attendees.
-* **Meeting Subject** (`meeting_subject`, text, optional): Enter a brief description of the meeting subject. Please make sure it's not already on the calendar before submitting this form.
+
+- **Your Name** (`requester_name`, text, required): The person requesting the lunch meeting.
+- **Your Email** (`requester_email`, email, required): Where confirmation and a calendar invite will be sent.
+- **Phone Number** (`requester_phone`, text, optional): An optional number for last-minute coordination.
+- **Preferred Date** (`meeting_date`, date, required): Your first choice for the lunch.
+- **Preferred Time** (`meeting_time`, time, required): The start time you are proposing.
+- **Restaurant or Venue** (`meeting_venue`, text, required): The restaurant or location you suggest, or write "executive's choice" if flexible.
+- **Attendees** (`attendees`, text, required): Everyone expected to attend besides the executive host.
+- **Purpose of the Lunch** (`meeting_subject`, text, required): The objective or topic, such as quarterly review or client introduction.
+- **Agenda or Talking Points** (`agenda_notes`, text, optional): Key items to discuss so participants can prepare.
+- **Dietary or Accessibility Notes** (`dietary_notes`, text, optional): Allergies, dietary restrictions, or venue accessibility needs.
+
+## Before publishing
+
+Set expectations clearly: a submission is a request, not a confirmed meeting, until the executive or assistant responds. Route requests to the right approver and remove venue options you do not actually offer if you use a preset list. Do not assume executive availability — have staff confirm calendar and venue before sending an invite. If lunch is expensed or client-billable, handle cost approval outside this form. Keep attendee and agenda information limited to what is needed for scheduling, and retain it only as long as your meeting and record-retention policies require.
 
 ## Tips
-* Be concise and clear in filling out this form to ensure that the meeting request is properly documented and reviewed by the executive team.
-* Make sure to review the form before submitting it to catch any errors or missing information.
-* If you are unsure about any field, you can contact the executive assistant for assistance.
+
+- Propose two or three nearby restaurant options if the executive has a preferred area.
+- Include courtesy titles or organizations for attendees so the host recognizes the party.
+- Book early for executive calendars, which often fill two to three weeks in advance.

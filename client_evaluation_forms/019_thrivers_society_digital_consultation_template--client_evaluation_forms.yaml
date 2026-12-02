@@ -1,100 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: thrivers_society_digital_consultation_template
+    title: Thrivers Society Salon Visit Evaluation
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: Evaluator Introduction
+      hint: Your name and role, plus one line on why you visited this salon.
       type: text
       options: []
       required: false
     - id: 2
       name: salons_visited
-      label: Salons Visited
-      hint: null
+      label: Did You Visit This Salon?
+      hint: Select Yes only if you personally visited the salon for this evaluation.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 3
       name: salons_name
-      label: Name
-      hint: null
+      label: Salon Name
+      hint: The full business name of the salon you evaluated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: salons_address
-      label: Address
-      hint: null
+      label: Salon Address
+      hint: Street address, city, and state of the location you visited.
       type: text
       options: []
       required: false
     - id: 5
       name: salons_phone
-      label: Phone
-      hint: null
+      label: Salon Phone Number
+      hint: The main public phone number listed for the salon.
       type: text
       options: []
       required: false
     - id: 6
       name: salons_email
-      label: Email
-      hint: null
+      label: Salon Email Address
+      hint: The public contact email listed for the salon, if it has one.
       type: email
       options: []
       required: false
     - id: 7
       name: salons_hours
-      label: Hours
-      hint: null
-      type: time
+      label: Operating Hours
+      hint: Regular opening hours, for example Mon-Fri 9:00 AM to 6:00 PM.
+      type: text
       options: []
       required: false
     - id: 8
       name: salons_rating
-      label: Rating
-      hint: null
+      label: Overall Rating (1-5)
+      hint: Rate your overall experience from 1 (poor) to 5 (excellent).
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
       name: salons_comment
-      label: Comment
-      hint: null
-      type: note
+      label: Detailed Comments
+      hint: Describe service quality, cleanliness, staff interactions, and anything else notable from your visit.
+      type: text
       options: []
       required: false
     - id: 10
       name: salons_recommendation
-      label: Recommend
-      hint: null
-      type: select_multiple
+      label: Would You Recommend This Salon?
+      hint: Select Yes if you would confidently send a friend or client here based on this visit.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 11
       name: salons_image
-      label: Image
-      hint: null
+      label: Salon Photo URL
+      hint: Link to a photo from your visit, if you have permission to share it.
       type: text
       options: []
       required: false
     - id: 12
       name: salons_image_alt
-      label: Alt Image
-      hint: null
+      label: Photo Description (Alt Text)
+      hint: Describe the photo in a sentence so members using screen readers can understand it.
       type: text
       options: []
       required: false
     - id: 13
       name: salons_image_alt_2
-      label: Alt Image 2
-      hint: null
+      label: Second Photo Description (Alt Text)
+      hint: If your link covers two photos, describe the second one here.
       type: text
       options: []
       required: false

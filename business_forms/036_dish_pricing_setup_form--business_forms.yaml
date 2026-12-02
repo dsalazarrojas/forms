@@ -1,160 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: dish_pricing_setup_form
+    title: Dish Pricing Setup Form
     pages:
     - id: 1
       name: dish_name
       label: Dish Name
-      hint: null
+      hint: Enter the name of the dish as it appears on the menu.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: price
-      label: price
-      hint: null
-      type: number
+      name: dish_description
+      label: Dish Description
+      hint: Enter a short description of the dish for the menu or internal reference.
+      type: text
       options: []
       required: false
     - id: 3
-      name: status
-      label: status
-      hint: null
+      name: category
+      label: Menu Category
+      hint: Select the menu category this dish belongs to.
       type: select_one
       options:
-      - Active
-      - Disabled
-      - Removed
+      - Appetizer
+      - Main Course
+      - Dessert
+      - Beverage
+      - Side
+      - Special
       required: false
     - id: 4
-      name: price_updated_by
-      label: Price Updated By
-      hint: null
-      type: select_multiple
-      options:
-      - John
-      - Jane
-      - Jim
-      required: false
-    - id: 5
-      name: price_update_date
-      label: Price Update Date
-      hint: null
-      type: date
+      name: price
+      label: Price
+      hint: Enter the selling price for this dish, numbers only.
+      type: number
       options: []
+      required: true
+    - id: 5
+      name: currency
+      label: Currency
+      hint: Select the currency for the price.
+      type: select_one
+      options:
+      - USD
+      - EUR
+      - GBP
+      - Other
       required: false
     - id: 6
-      name: dish_description
-      label: Dish Description
-      hint: null
-      type: text
+      name: cost
+      label: Estimated Food Cost
+      hint: Enter the estimated ingredient cost per serving, if known.
+      type: number
       options: []
       required: false
     - id: 7
-      name: price_updated_time
-      label: Price Updated Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: assigned_user
-      label: Assigned User
-      hint: null
+      name: status
+      label: Menu Status
+      hint: Select whether this dish is active, seasonal, or removed from the menu.
       type: select_one
       options:
-      - Jim
-      - Jane
-      - Joe
+      - Active
+      - Seasonal
+      - Out of Stock
+      - Removed
+      required: true
+    - id: 8
+      name: effective_date
+      label: Price Effective Date
+      hint: Select the date this price should take effect.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: approved_by
+      label: Approved By
+      hint: Enter the name of the manager who approved this price.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: assigned_user_name
-      label: Assigned User Name
-      hint: null
+      name: notes
+      label: Notes
+      hint: Add any notes about pricing, portion changes, or supplier updates.
       type: text
-      options: []
-      required: false
-    - id: 11
-      name: assigned_user_email
-      label: Assigned User Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: assigned_user_phone
-      label: Assigned User Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: created_by
-      label: created_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: created_date
-      label: Created Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: updated_by
-      label: updated_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: updated_date
-      label: Updated Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: created_by_user
-      label: Created By User
-      hint: null
-      type: select_one
-      options:
-      - Jim
-      - Jane
-      - Joe
-      required: false
-    - id: 18
-      name: updated_by_user
-      label: Updated By User
-      hint: null
-      type: select_one
-      options:
-      - Jim
-      - Jane
-      - Joe
-      required: false
-    - id: 19
-      name: created_time
-      label: Created Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: updated_time
-      label: Updated Time
-      hint: null
-      type: time
       options: []
       required: false

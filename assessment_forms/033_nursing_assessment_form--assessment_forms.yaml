@@ -1,72 +1,75 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: nursing-assessment-form
+    title: Nursing Assessment Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Info
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date of this nursing assessment
+      type: date
+      options: []
+      required: true
+    - id: 3
       name: vital_signs
       label: Vital Signs
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: allergies
-      label: Allergies
-      hint: null
+      hint: Record temperature, blood pressure, pulse, respiratory rate, and oxygen saturation
       type: text
       options: []
       required: false
     - id: 4
-      name: medication
-      label: Medications
-      hint: null
+      name: allergies
+      label: Allergies and Adverse Reactions
+      hint: List medication, food, or environmental allergies and reactions
       type: text
       options: []
       required: false
     - id: 5
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List current medications with dose and frequency
       type: text
       options: []
       required: false
     - id: 6
-      name: physical_conditions
-      label: Physical Conditions
-      hint: null
+      name: medical_history
+      label: Medical History
+      hint: Summarize relevant past illnesses, surgeries, and hospitalizations
       type: text
       options: []
       required: false
     - id: 7
-      name: mental_health
-      label: Mental Health
-      hint: null
+      name: physical_status
+      label: Current Physical Status
+      hint: Describe mobility, pain level, skin integrity, and nutrition or hydration concerns
       type: text
       options: []
       required: false
     - id: 8
-      name: medical_social_service
-      label: Medical-Social Service
-      hint: null
+      name: mental_health
+      label: Mental Health and Cognitive Status
+      hint: Note mood, orientation, memory concerns, anxiety, or depression screening
       type: text
       options: []
       required: false
+    - id: 9
+      name: support_needs
+      label: Support and Care Needs
+      hint: Describe social support, home-care needs, or referrals required
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the nurse completing this assessment
+      type: text
+      options: []
+      required: true

@@ -1,68 +1,33 @@
-# owner-trauma-assessment-survey - Help Guide
+# Owner Trauma Impact Self-Reflection Survey - Help Guide
+
 ## Purpose
-The owner-trauma-assessment-survey is a tool used to help individuals understand and document the impact of their trauma on their life. It is a self-reporting form that asks questions about the frequency and effects of traumatic experiences on various aspects of life.
+
+This survey offers a private, self-reflection tool for people who have experienced a distressing event connected to pet or business ownership and want to notice how it may be affecting daily life. It is used by the person completing it for personal awareness or to prepare for a supportive conversation with a counselor, peer supporter, or program facilitator. The form collects self-reported frequencies and brief reflections, not a clinical diagnosis.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Answer each question honestly and to the best of your ability.
-2. Choose the answer that best describes your experiences and feelings.
-3. Be as specific as possible when answering each question.
+1. If you wish to stay anonymous, enter only a code or initials and the date.
+2. Answer the seven frequency questions honestly, choosing the option that best fits your recent experience.
+3. Use the three short-text fields to note any impact on relationships, daily activities, or well-being — write "None" if nothing applies.
+4. Indicate whether you would like information about support resources and add any additional comments you choose.
 
 ## Field-by-Field Explanation
 
-* **Trauma Score** (`id: 1`, `label: Trauma Score`):
-	+ This field is not applicable in this form.
-* **How often do you feel overwhelmed or on edge?** (`id: 2`, `label: How often do you feel overwhelmed or on edge?`, `type: select_one`, `options: [Option 1, Option 2, Option 3]`):
-	+ Select the answer that best describes how often you feel overwhelmed or on edge.
-* **How often do you experience flashbacks or nightmares?** (`id: 3`, `label: How often do you experience flashbacks or nightmares?`, `type: select_multiple`, `options: [Option 1, Option 2, Option 3, Option 4]`):
-	+ Select all the answers that best describe your experiences with flashbacks or nightmares.
-* **What is your current level of anxiety?** (`id: 4`, `label: What is your current level of anxiety?`, `type: select_one`, `options: [Option 1, Option 2, Option 3]`):
-	+ Select the answer that best describes your current level of anxiety.
-* **How often do you feel safe?** (`id: 5`, `label: How often do you feel safe?`, `type: select_multiple`, `options: [Option 1, Option 2, Option 3, Option 4]`):
-	+ Select all the answers that best describe how often you feel safe.
-* **How often do you experience difficulty concentrating?** (`id: 6`, `label: How often do you experience difficulty concentrating?`, `type: select_one`, `options: [Option 1, Option 2, Option 3]`):
-	+ Select the answer that best describes how often you experience difficulty concentrating.
-* **How often do you feel sad or hopeless?** (`id: 7`, `label: How often do you feel sad or hopeless?`, `type: select_multiple`, `options: [Option 1, Option 2, Option 3, Option 4]`):
-	+ Select all the answers that best describe how often you feel sad or hopeless.
-* **How often do you avoid certain activities?** (`id: 8`, `label: How often do you avoid certain activities?`, `type: select_one`, `options: [Option 1, Option 2, Option 3]`):
-	+ Select the answer that best describes how often you avoid certain activities.
-* **Do you feel like your trauma has impacted your relationship with others?** (`id: 9`, `label: Do you feel like your trauma has impacted your relationship with others?`, `type: note`):
-	+ If you feel like your trauma has impacted your relationship with others, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your relationship with yourself?** (`id: 10`, `label: Do you feel like your trauma has impacted your relationship with yourself?`, `type: note`):
-	+ If you feel like your trauma has impacted your relationship with yourself, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your relationship with nature or the environment?** (`id: 11`, `label: Do you feel like your trauma has impacted your relationship with nature or the environment?`, `type: note`):
-	+ If you feel like your trauma has impacted your relationship with nature or the environment, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your relationship with your community?** (`id: 12`, `label: Do you feel like your trauma has impacted your relationship with your community?`, `type: note`):
-	+ If you feel like your trauma has impacted your relationship with your community, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your relationship with your family?** (`id: 13`, `label: Do you feel like your trauma has impacted your relationship with your family?`, `type: note`):
-	+ If you feel like your trauma has impacted your relationship with your family, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your relationship with your friends?** (`id: 14`, `label: Do you feel like your trauma has impacted your relationship with your friends?`, `type: note`):
-	+ If you feel like your trauma has impacted your relationship with your friends, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your relationship with your partner?** (`id: 15`, `label: Do you feel like your trauma has impacted your relationship with your partner?`, `type: note`):
-	+ If you feel like your trauma has impacted your relationship with your partner, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your work or productivity?** (`id: 16`, `label: Do you feel like your trauma has impacted your work or productivity?`, `type: note`):
-	+ If you feel like your trauma has impacted your work or productivity, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your education or learning?** (`id: 17`, `label: Do you feel like your trauma has impacted your education or learning?`, `type: note`):
-	+ If you feel like your trauma has impacted your education or learning, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your physical health?** (`id: 18`, `label: Do you feel like your trauma has impacted your physical health?`, `type: note`):
-	+ If you feel like your trauma has impacted your physical health, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your emotional health?** (`id: 19`, `label: Do you feel like your trauma has impacted your emotional health?`, `type: note`):
-	+ If you feel like your trauma has impacted your emotional health, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your spirituality?** (`id: 20`, `label: Do you feel like your trauma has impacted your spirituality?`, `type: note`):
-	+ If you feel like your trauma has impacted your spirituality, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your overall mental health?** (`id: 21`, `label: Do you feel like your trauma has impacted your overall mental health?`, `type: note`):
-	+ If you feel like your trauma has impacted your overall mental health, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your financial health?** (`id: 22`, `label: Do you feel like your trauma has impacted your financial health?`, `type: note`):
-	+ If you feel like your trauma has impacted your financial health, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your social life or relationships?** (`id: 23`, `label: Do you feel like your trauma has impacted your social life or relationships?`, `type: note`):
-	+ If you feel like your trauma has impacted your social life or relationships, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your daily activities?** (`id: 24`, `label: Do you feel like your trauma has impacted your daily activities?`, `type: note`):
-	+ If you feel like your trauma has impacted your daily activities, please provide a brief explanation in this field.
-* **Do you feel like your trauma has impacted your overall well-being?** (`id: 25`, `label: Do you feel like your trauma has impacted your overall well-being?`, `type: note`):
-	+ If you feel like your trauma has impacted your overall well-being, please provide a brief explanation in this field.
+* **Participant Code or Initials** (text, optional): A code or initials only — do not enter your full legal name.
+* **Date** (date, required): Date you are completing the survey.
+* **How Often Do You Feel Overwhelmed or On Edge?** (select_one, required): Never or Rarely through Almost Daily.
+* **How Often Do You Experience Flashbacks or Nightmares?** (select_one, required): Never or Rarely through Almost Daily.
+* **Current Level of Anxiety** (select_one, required): Low through Very High.
+* **How Often Do You Feel Safe in Your Daily Environment?** (select_one, required): Almost Always Safe through Often Unsafe.
+* **How Often Do You Experience Difficulty Concentrating?** (select_one, required): Never or Rarely through Almost Daily.
+* **How Often Do You Feel Sad or Hopeless?** (select_one, required): Never or Rarely through Almost Daily.
+* **How Often Do You Avoid Activities You Once Enjoyed?** (select_one, required): Never or Rarely through Almost Daily.
+* **Has This Experience Affected Your Relationships with Others?** (text, optional): Impact on family, friends, or partner, or "None."
+* **Has This Experience Affected Your Daily Activities or Work?** (text, optional): Impact on work, productivity, or routines, or "None."
+* **Has This Experience Affected Your Physical or Emotional Well-Being?** (text, optional): Impact on health or well-being, or "None."
+* **Would You Like Information About Support Resources?** (select_one, optional): Whether you want resources shared.
+* **Additional Comments** (text, optional): Anything else you wish to share.
 
-## Tips
-* Please answer honestly and thoroughly, as this form is designed to help you better understand your trauma and its impact on your life.
-* If you need help or support, please reach out to a qualified professional, such as a therapist or counselor.
-* This form is not a substitute for professional medical or psychological evaluation.
+## Before publishing
+
+This is a self-reflection questionnaire, not a medical, psychological, or trauma diagnostic instrument. It has not been clinically validated, does not produce a trauma score, and must not be used to diagnose, treat, or make decisions about anyone's care. Provide a clear privacy notice, limit access to responses to trained facilitators, and always pair the survey with a list of crisis and counseling resources with instructions to seek professional help if needed. If you plan to store or analyze responses, obtain informed consent and explain that participation is voluntary and responses can be left blank.

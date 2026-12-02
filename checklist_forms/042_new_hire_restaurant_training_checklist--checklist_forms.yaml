@@ -12,180 +12,186 @@
 inputSchema:
   type: object
   properties:
-    title: new_hire_restaurant_training_checklist
+    title: New Hire Restaurant Training Checklist
     pages:
     - id: 1
-      name: restaurant_training
-      label: Restaurant Training
-      hint: null
-      type: text
+      name: new_hire_information
+      label: New Hire Information
+      hint: Start by identifying who is being trained and who is completing the checklist.
+      type: note
       options: []
       required: false
     - id: 2
-      name: restaurant_policies
-      label: restaurant_policies
-      hint: null
+      name: employee_name
+      label: Employee Full Name
+      hint: Enter the full name of the new employee.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: food_safety_and_safety_procedures
-      label: food_safety_and_safety_procedures
-      hint: null
+      name: position
+      label: Position
+      hint: Enter the role the new hire was brought on for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: emergency_procedures
-      label: emergency_procedures
-      hint: null
-      type: text
+      name: start_date
+      label: Start Date
+      hint: Enter the new hire's start date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: restaurant_equipment
-      label: restaurant_equipment
-      hint: null
+      name: trainer_name
+      label: Trainer Name
+      hint: Enter the name of the trainer or manager completing the checklist.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: food_safety_equipment
-      label: food_safety_equipment
-      hint: null
-      type: text
+      name: food_safety_training
+      label: Food Safety Training
+      hint: Confirm that each food safety topic was covered.
+      type: note
       options: []
       required: false
     - id: 7
-      name: emergency_equipment
-      label: emergency_equipment
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: hygiene_training
+      label: Personal Hygiene Training
+      hint: Completed handwashing and personal hygiene training?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 8
-      name: restaurant_waste_disposal
-      label: restaurant_waste_disposal
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: temperature_control
+      label: Temperature Control
+      hint: Trained on safe food storage, cooking, and holding temperatures?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: employee_hygiene
-      label: employee_hygiene
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: food_temperature_control
-      label: food_temperature_control
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: cross_contamination
-      label: cross_contamination
-      hint: null
-      type: text
+      label: Cross-Contamination Prevention
+      hint: Trained on separating raw and ready-to-eat foods and on proper cleaning?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: allergens_training
+      label: Allergen Awareness
+      hint: Trained on the restaurant's allergen handling and labeling procedures?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 11
+      name: safety_and_procedures
+      label: Safety and Procedures
+      hint: Confirm that each safety topic was covered.
+      type: note
       options: []
       required: false
     - id: 12
-      name: customer_safety
-      label: customer_safety
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: emergency_procedures
+      label: Emergency Procedures
+      hint: Reviewed fire, accident, and emergency response procedures?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: food_allergens
-      label: food_allergens
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: equipment_training
+      label: Equipment Training
+      hint: Trained on safe operation of kitchen and cleaning equipment?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
-      name: food_labeling
-      label: food_labeling
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: waste_disposal
+      label: Waste Disposal Procedures
+      hint: Trained on waste, recycling, and disposal procedures?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 15
-      name: food_temperature_control
-      label: food_temperature_control
-      hint: null
-      type: text
+      name: role_training
+      label: Role Training
+      hint: Confirm that each role-specific topic was covered.
+      type: note
       options: []
       required: false
     - id: 16
-      name: food_presentation
-      label: food_presentation
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: policies_training
+      label: Policies and Expectations
+      hint: Reviewed the employee handbook, scheduling, and conduct policies?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 17
-      name: emergency_response
-      label: emergency_response
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: customer_service_training
+      label: Customer Service Training
+      hint: Trained on greeting, order handling, and complaint procedures?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 18
-      name: restaurant_equipment_maintenance
-      label: restaurant_equipment_maintenance
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: pos_training
+      label: POS and Ordering Training
+      hint: Trained on the point-of-sale system and the ordering process?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 19
-      name: employee_training
-      label: employee_training
-      hint: null
-      type: text
+      name: training_notes
+      label: Training Notes
+      hint: Add notes on anything the new hire needs additional practice or follow-up on.
+      type: textarea
       options: []
       required: false
     - id: 20
-      name: employee_supervision
-      label: employee_supervision
-      hint: null
-      type: text
+      name: sign_off
+      label: Sign-Off
+      hint: Complete and sign the checklist to close out training.
+      type: note
       options: []
       required: false
     - id: 21
-      name: customer_relationship
-      label: customer_relationship
-      hint: null
-      type: text
+      name: training_completed_date
+      label: Training Completed Date
+      hint: Select the date the training was completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 22
-      name: customer_service
-      label: customer_service
-      hint: null
+      name: employee_signature
+      label: Employee Signature
+      hint: Type or enter the employee's full name to confirm the training was completed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 23
-      name: food_cost_control
-      label: food_cost_control
-      hint: null
+      name: trainer_signature
+      label: Trainer Signature
+      hint: Type or enter the trainer's full name to confirm the checklist was completed.
       type: text
       options: []
-      required: false
-    - id: 24
-      name: employee_confidentiality
-      label: employee_confidentiality
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: employee_scheduling
-      label: employee_scheduling
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

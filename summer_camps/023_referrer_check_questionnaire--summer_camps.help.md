@@ -1,52 +1,36 @@
-# Referrer Check Questionnaire - Help Guide
+# Summer Camp Referrer Check Questionnaire - Help Guide
+
 ## Purpose
-This form is designed to collect information about a referee or reference contact person. It's used to standardize and streamline the process of seeking a reference or recommendation.
+The Summer Camp Referrer Check Questionnaire collects a structured reference from someone who knows a camp applicant well, such as a teacher, coach, or youth leader. It is used by summer camp admissions staff to assess an applicant's character, peer behavior, reliability, and suitability for a communal camp setting. The form helps staff make informed placement decisions while keeping the process consistent and respectful of both the applicant and referrer.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the referee's contact information in the required fields.
-2. Fill out the fields for the referee's contact information, including their name, email, phone, and position.
-3. Provide details about your relationship with the referee, such as their company and title.
-4. Specify the reason for seeking the reference.
-5. Add a comment or note from the referee.
+1. Enter the applicant's name and the program they applied to.
+2. Provide your own name, email, and phone so staff can verify the reference if needed.
+3. Select your relationship to the applicant and how long you have known them.
+4. Describe the applicant's strengths and rate their behavior, reliability, and suitability for camp.
+5. Explain any concerns, add final comments, enter the date, and type your name as a signature to confirm accuracy.
 
 ## Field-by-Field Explanation
-### First Name and Last Name
-* **First name** (Page 1, **first_name**: text): Enter the first name of the referee.
-* **Last name** (Page 1, **last_name**: text): Enter the last name of the referee.
-
-### Email and Phone
-* **Email** (Page 1, **email**: text): Enter the email of the referee.
-* **Phone** (Page 1, **phone**: text): Enter the phone number of the referee.
-
-### Referrer Information
-* **Referrer name** (Page 1, **referrer_name**: text): Enter the name of the person who is referring this applicant.
-* **Referrer email** (Page 1, **referrer_email**: text): Enter the email of the person who is referring this applicant.
-* **Referrer phone** (Page 1, **referrer_phone**: text): Enter the phone number of the person who is referring this applicant.
-
-### Referee Information
-* **Referee** (Page 1, **referee**: text): Enter a referee or reference contact person.
-* **Referee email** (Page 1, **referee_email**: text): Enter the email of the referee or reference contact person.
-* **Referee phone** (Page 1, **referee_phone**: text): Enter the phone number of the referee or reference contact person.
-* **Referee title** (Page 1, **referee_title**: text): Enter the title of the referee or reference contact person.
-* **Referee position** (Page 1, **referee_position**: text): Enter the position of the referee or reference contact person.
-* **Referee company** (Page 1, **referee_company**: text): Enter the company of the referee or reference contact person.
-* **Referee years** (Page 1, **referee_years**: text): Enter the years of experience or relationship with the referee or reference contact person.
-* **Known referee** (Page 1, **known_referee**: text): Enter any additional information about the referee or reference contact person.
-* **Referee reason** (Page 1, **referee_reason**: text): Enter the reason for seeking the reference or recommendation.
-* **Referee comment** (Page 1, **referee_comment**: text): Add a comment or note from the referee.
-* **Referee signature** (Page 1, **referee_signature**: text): Enter the referee's signature.
-* **Referee check date** (Page 1, **referee_check_date**: date): Enter the date of the referee check.
-* **Referee check time** (Page 1, **referee_check_time**: time): Enter the time of the referee check.
-* **Referee check status** (Page 1, **referee_check_status**: select_one): Select the status of the referee check.
-* **Referee check result** (Page 1, **referee_check_result**: text): Enter the result of the referee check.
-* **Referee check comment** (Page 1, **referee_check_comment**: text): Add a comment or note from the referee about the check.
-* **Referee check date** (Page 1, **referee_check_date**: date): Enter the date of the referee check.
-* **Referee check time** (Page 1, **referee_check_time**: time): Enter the time of the referee check.
+* **Applicant Name** (`applicant_name`, text, required): Full name of the young person applying to camp.
+* **Camp Program Applied For** (`applicant_program`, text, optional): Session or program name.
+* **Referrer Name** (`referrer_name`, text, required): Your full name as the reference provider.
+* **Referrer Email** (`referrer_email`, email, required): Contact email for verification.
+* **Referrer Phone** (`referrer_phone`, text, optional): Phone if you are willing to be contacted.
+* **Relationship to Applicant** (`relationship_to_applicant`, select_one, required): Teacher/Coach, Employer/Supervisor, Youth Group/Camp Leader, Family Friend, or Other.
+* **How long have you known the applicant?** (`relationship_duration`, select_one, required): Less than 6 months to more than 3 years.
+* **What are the applicant's key strengths?** (`applicant_strengths`, text, optional): Brief strengths relevant to camp life.
+* **How would you rate the applicant's behavior with peers?** (`behaviour_rating`, select_one, required): Excellent to Concern scale.
+* **How reliable and responsible is the applicant?** (`reliability_rating`, select_one, required): Excellent to Concern scale.
+* **Is the applicant suitable for a communal summer camp environment?** (`suitability_for_camp`, select_one, required): Yes, highly suitable to No, I have concerns.
+* **If you have any concerns, please explain** (`concerns_details`, text, optional): Details if suitability is Unsure or No.
+* **Additional Comments** (`additional_comments`, text, optional): Any other helpful context.
+* **Reference Date** (`reference_date`, date, required): Date of completion.
+* **Referrer Signature (typed name)** (`referrer_signature`, text, required): Typed name confirming accuracy.
 
 ## Tips
-* Make sure to enter accurate and up-to-date information about the referee or reference contact person.
-* Double-check the fields for any required fields that are missing or incomplete.
-* Review and proofread the form before submitting it.
-* Use this form as a template and customize it according to your specific needs.
+* Be specific and balanced — examples of teamwork or responsibility are more helpful than general praise.
+* If you have concerns, give concrete, observable details rather than personal judgments.
+* Complete the form in one sitting; camp deadlines are often tight and incomplete references delay decisions.
+
+## Before publishing
+This form collects personal data about a minor applicant and an adult referrer. Obtain consent to contact the referrer and handle all data as confidential, with access limited to admissions staff. Store references securely, retain them only for the admissions decision period defined by your policy, and do not share them with other families. Make clear that a typed name is an attestation of accuracy, not a legally binding e-signature, and that references are one factor among others — not a guarantee of acceptance or a substitute for required background or medical checks. Ensure your camp's safeguarding and data-protection policies cover reference handling.

@@ -1,29 +1,34 @@
-# new_guest_waitlist - Help Guide
+# New Guest Waitlist Form — Help Guide
+
 ## Purpose
-The "new_guest_waitlist" form is used to create a new guest waitlist for a business. This form helps users to list guests who are waiting to be assigned a specific tool or resource.
+
+This form lets new guests join the waitlist for a restaurant, hotel, or hospitality venue when immediate seating or booking is not available. It is used by first-time visitors who want to be notified when space opens up. The form collects the party's contact details, party size, preferred date and time, and any seating or accessibility needs so staff can manage the queue fairly and reach guests promptly.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the category for the guest waitlist from the dropdown menu. You can choose between "business forms" and "other" options.
-2. Provide a brief description of the guest waitlist.
-3. Choose the assigned tool from the dropdown menu. You can select "chatjimmy" or "other" options.
-4. Enter the form IDs for the guest waitlist.
-5. Specify the output file for the guest waitlist.
-6. Assign a user to manage the guest waitlist.
+1. Enter the primary guest's name and a mobile phone number where you can actually be reached while you wait, plus an email if you want a written confirmation.
+2. Tell us how many people are in your party and the date and time you would prefer to be seated.
+3. Add any optional details — occasion, seating preference, special requests — and choose how you would like to be notified when your table is ready.
 
 ## Field-by-Field Explanation
-- **new guest waitlist** (1, text, required): Enter a title for the new guest waitlist. This field is required and should be a brief description of the waitlist.
-- **Category** (2, select_one, optional): Select the category for the guest waitlist from the dropdown menu. This field is optional and has two options: "business forms" and "other".
-- **Description** (3, text, optional): Enter a brief description for the guest waitlist. This field is optional.
-- **Assigned Tool** (4, select_one, optional): Choose the assigned tool from the dropdown menu. This field is optional and has two options: "chatjimmy" and "other".
-- **Form IDs** (5, text, optional): Enter the form IDs for the guest waitlist. This field is optional.
-- **Output File** (6, text, optional): Specify the output file for the guest waitlist. This field is optional.
-- **Assigned User** (7, select_one, optional): Choose the user to be assigned to manage the guest waitlist from the dropdown menu. This field is optional and has two options: "assigned user" and "other".
+
+- **Guest Name** (`text`, required): Full name for the reservation. Staff will use this to call your party.
+- **Phone Number** (`text`, required): Mobile number for real-time waitlist notifications. Double-check the number before submitting.
+- **Email Address** (`email`, optional): For a confirmation copy. Not used for urgent waitlist alerts.
+- **Party Size** (`select_one`, required): Total number of guests. Include children in the count.
+- **Preferred Date** (`date`, required): The date you want to visit. For same-day waitlists, select today.
+- **Preferred Time** (`time`, required): Your desired arrival window. Staff will seat you as close to this time as possible.
+- **Occasion** (`select_one`, optional): Helps staff prepare — for example, a birthday may merit a small acknowledgment.
+- **Seating Preference** (`select_one`, optional): Indoor, outdoor, quiet area, or accessible seating. Preferences are honored when possible but not guaranteed.
+- **Special Requests or Notes** (`text`, optional): Allergies, high chairs, wheelchair access, or other needs.
+- **Contact Consent** (`select_one`, required): How you want to be reached — call, SMS, or either. Choose the method you will actually answer while waiting.
 
 ## Tips
-- Make sure to select the correct category and assigned tool to accurately reflect the guest waitlist purpose.
-- Enter a clear and concise description to help users understand the purpose of the waitlist.
-- If you need help with assigned tools or users, contact your IT department for assistance.
-- Double-check the form IDs and output file to ensure accuracy and compatibility.
-- Assign the correct user to manage the waitlist to ensure smooth administration and communication.
+
+- Stay nearby and keep your phone on — most venues will hold a table for only a few minutes after contacting you.
+- If your party size changes, submit a new entry or call the venue rather than editing this form after submission.
+- One submission per party is enough; duplicate entries do not move you up the list.
+
+## Before publishing
+
+Connect this form to the way you actually manage the queue — whether that is a host stand tablet, a messaging system, or a phone call list — and post your current wait time and hold policy so guests know what to expect. Keep the SMS or call notification workflow consistent with consent: only use the contact details to manage this waitlist visit, and do not add waitlisted guests to marketing lists without separate permission. Do not promise a specific seating time; present waitlist placement as an estimate. Purge or anonymize waitlist entries after service in line with your data retention policy, since phone numbers are personal data.

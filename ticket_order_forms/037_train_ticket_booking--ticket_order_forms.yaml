@@ -1,189 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: Train Ticket Booking
+    title: Train Ticket Booking Form
     pages:
     - id: 1
-      name: train_ticket_booking
-      label: ticket_details
-      hint: null
+      name: passenger_name
+      label: Passenger Full Name
+      hint: As it appears on your ID for boarding
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: train_ticket_booking_train_details
-      label: train_details
-      hint: null
-      type: text
+      name: passenger_email
+      label: Email Address
+      hint: For booking confirmation and e-ticket delivery
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: train_ticket_booking_travelers
-      label: travelers
-      hint: null
+      name: passenger_phone
+      label: Phone Number
+      hint: For booking updates and service notifications
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: train_ticket_booking_traveler
-      label: traveler
-      hint: null
+      name: departure_station
+      label: Departure Station
+      hint: Station where your journey begins
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: train_ticket_booking_contact_details
-      label: contact_details
-      hint: null
+      name: arrival_station
+      label: Arrival Station
+      hint: Station where your journey ends
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: train_ticket_booking_payment_method
-      label: payment_method
-      hint: null
-      type: select_multiple
-      options:
-      - Credit card
-      - Debit card
-      - PayPal
-      required: false
+      name: travel_date
+      label: Travel Date
+      hint: Date you want to travel
+      type: date
+      options: []
+      required: true
     - id: 7
-      name: train_ticket_booking_ticket_price
-      label: ticket_price
-      hint: null
-      type: number
+      name: departure_time_preference
+      label: Preferred Departure Time
+      hint: Approximate time you want to depart
+      type: time
       options: []
       required: false
     - id: 8
-      name: train_ticket_booking_payment_status
-      label: payment_status
-      hint: null
+      name: train_class
+      label: Class of Service
+      hint: Select your preferred class
       type: select_one
       options:
-      - Paid
-      - Pending
-      - Cancelled
-      required: true
-    - id: 9
-      name: train_ticket_booking_comments
-      label: comments
-      hint: null
-      type: text
-      options: []
+      - Economy / Second Class
+      - Business / First Class
+      - Sleeper
+      - No Preference
       required: false
+    - id: 9
+      name: number_of_passengers
+      label: Number of Passengers
+      hint: Total travelers including yourself
+      type: number
+      options: []
+      required: true
     - id: 10
-      name: train_ticket_booking_date
-      label: date
-      hint: null
-      type: date
+      name: passenger_details
+      label: Additional Passenger Details
+      hint: Names, ages, or ID details for other travelers if applicable
+      type: text
       options: []
       required: false
     - id: 11
-      name: train_ticket_booking_time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: train_ticket_booking_train_number
-      label: train_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: train_ticket_booking_train_type
-      label: train_type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: train_ticket_booking_train_departure
-      label: train_departure
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: train_ticket_booking_train_arrival
-      label: train_arrival
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: train_ticket_booking_train_number
-      label: train_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: train_ticket_booking_train_type
-      label: train_type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: train_ticket_booking_train_station
-      label: train_station
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: train_ticket_booking_train_journey
-      label: train_journey
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: train_ticket_booking_travelers_count
-      label: travelers_count
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: train_ticket_booking_travelers_type
-      label: travel_type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: train_ticket_booking_travelers_gender
-      label: travel_gender
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: train_ticket_booking_travelers_age
-      label: travel_age
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: train_ticket_booking_train_class
-      label: train_class
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: train_ticket_booking_train_status
-      label: train_status
-      hint: null
+      name: payment_method
+      label: Payment Method
+      hint: How you would like to pay
       type: select_one
       options:
-      - Confirmed
-      - Not confirmed
-      - Unknown
+      - Credit Card
+      - Debit Card
+      - PayPal
+      - Bank Transfer
       required: true
+    - id: 12
+      name: special_requests
+      label: Special Requests or Comments
+      hint: Accessibility needs, meal preferences, or other notes
+      type: text
+      options: []
+      required: false

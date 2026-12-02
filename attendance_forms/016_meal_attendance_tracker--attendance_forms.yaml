@@ -15,23 +15,65 @@ inputSchema:
     title: Meal Attendance Tracker
     pages:
     - id: 1
-      name: first_page
-      label: Guest Information
-      hint: Enter guest information
+      name: guest_name
+      label: Guest Name
+      hint: Full name of the guest checking in for the meal.
       type: text
       options: []
       required: true
     - id: 2
-      name: second_page
-      label: Meal Information
-      hint: null
+      name: guest_email
+      label: Guest Email
+      hint: Optional. An email for confirmation or follow-up questions.
+      type: email
+      options: []
+      required: false
+    - id: 3
+      name: event_name
+      label: Event or Service Name
+      hint: The event, dining hall, or meal service this attendance record belongs to.
       type: text
       options: []
       required: true
-    - id: 3
-      name: third_page
-      label: Guest Needs
-      hint: null
+    - id: 4
+      name: meal_type
+      label: Meal Type
+      hint: Which meal service the guest is attending.
+      type: select_one
+      options:
+      - Breakfast
+      - Lunch
+      - Dinner
+      - Snack
+      required: true
+    - id: 5
+      name: attendance_date
+      label: Attendance Date
+      hint: The date of the meal the guest is attending.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: attendance_status
+      label: Attendance Status
+      hint: How the guest's attendance should be recorded.
+      type: select_one
+      options:
+      - Attended
+      - No-show
+      - Cancelled
+      required: true
+    - id: 7
+      name: dietary_restrictions
+      label: Dietary Restrictions
+      hint: Optional. List any allergies or dietary restrictions, as the guest stated them.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Optional. Note seating or access needs such as wheelchair seating or a table near the entrance.
       type: text
       options: []
       required: false

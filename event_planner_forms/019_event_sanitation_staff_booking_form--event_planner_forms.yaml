@@ -4,75 +4,70 @@ inputSchema:
     title: Event Sanitation Staff Booking Form
     pages:
     - id: 1
-      name: event_sanitation_form_page
-      label: Event Sanitation Staff Booking Form
-      hint: null
+      name: contact_name
+      label: Contact Person Name
+      hint: Enter the full name of the person organizing this booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: event_details_form
-      label: Event Details
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address for booking confirmations and staff updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: event_staffing_needs_form
-      label: Event Staffing Needs
-      hint: null
-      type: number
+      name: event_name
+      label: Event Name
+      hint: Enter the name of the event needing sanitation staffing.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: event_dates_form
-      label: Event Dates
-      hint: null
-      type: text
+      name: event_start_date
+      label: Event Start Date
+      hint: Enter the date the event begins.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: event_dates_form
-      label: Event Dates
-      hint: null
-      type: text
+      name: event_end_date
+      label: Event End Date
+      hint: Enter the date the event ends.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: event_locations_form
+      name: event_location
       label: Event Location
-      hint: null
+      hint: Enter the venue name and address where staff will work.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: event_staffing_needs_form
-      label: Event Staffing Needs
-      hint: null
+      name: staff_count
+      label: Number of Sanitation Staff Needed
+      hint: Enter the total number of sanitation staff you need to book.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: event_services_form
-      label: Event Services
-      hint: null
+      name: services_needed
+      label: Services Needed
+      hint: Select all sanitation services the staff must provide.
       type: select_multiple
       options:
-      - Service A
-      - Service B
-      - Service C
-      required: false
+      - Restroom servicing
+      - Trash and waste removal
+      - General cleaning and disinfection
+      - Floor care and mopping
+      - Pre and post event cleanup
+      required: true
     - id: 9
-      name: event_notes_form
-      label: Event Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: event_email_form
-      label: Event Email
-      hint: null
-      type: email
+      name: special_requirements
+      label: Special Requirements or Notes
+      hint: Describe access notes, work windows, or any other requirements for the staff.
+      type: text
       options: []
       required: false

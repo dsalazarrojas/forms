@@ -1,33 +1,28 @@
-# daily_production_startup_checklist - Help Guide
+# Daily Production Startup Checklist - Help Guide
+
 ## Purpose
-This guide will walk you through the process of completing the daily production startup checklist form, which is designed to facilitate a systematic and secure approach to starting up production on a daily basis.
+This checklist is completed at the beginning of each production shift to verify that equipment, safety controls, and materials are ready before the line starts. It is used by operators and shift supervisors to create a consistent, auditable record of pre-start checks. The form captures who performed the checks, what was verified, any issues found, and whether production was cleared to start.
 
 ## How To Complete This Form
-1. Review the form sections and ensure you have all required and optional information ready.
-2. Fill out each field, following the explanations below.
+1. Enter the date, shift, production line, startup time, and the names of the supervisor and operator.
+2. Check each equipment, safety, and material item you have actually inspected — only tick items you verified in person.
+3. Select the startup protocol followed, note any issues and corrective actions, and record the final Ready or Not Ready decision.
 
 ## Field-by-Field Explanation
-* **startup_time** (`startup time`, optional): Enter the time of production startup.
-* **startup_date** (`startup_date`, optional): Enter the date of production startup.
-* **equipment_verification** (`equipment_verification`, optional): Check the relevant equipment, such as machinery or tools, to ensure they are in good working order.
-* **safety_verification** (`safety_verification`, optional): Confirm that all safety measures are in place, such as personal protective equipment (PPE) and lockout/tagout procedures, to prevent accidents.
-* **startup_protocol** (`startup_protocol`, optional): Select the standard or protocol to follow for starting up production.
-* **production_team** (`production_team`, optional): Enter the names and numbers of team members involved in production.
-* **supervisor_name** (`supervisor_name`, optional): Enter the name and title of the supervisor responsible for the production area.
-* **comments** (`comments`, optional): Leave any comments or notes about the production startup process.
-* **Machinery** (equipment_verification): Check if the relevant machinery is in good working order.
-* **Tools** (equipment_verification): Check if the relevant tools are in good working order.
-* **Other** (equipment_verification): Check any other equipment or materials related to the production process.
-* **Wear Personal Protective Equipment** (safety_verification): Confirm if PPE is being worn by production team members.
-* **Use Lockout/Tagout Procedures** (safety_verification): Confirm that lockout/tagout procedures are being followed.
-* **Regularly Inspect Equipment** (safety_verification): Confirm that equipment is regularly inspected.
-* **Standard 1** (startup_protocol): Select Standard 1 as the startup protocol.
-* **Standard 2** (startup_protocol): Select Standard 2 as the startup protocol.
-* **Standard 3** (startup_protocol): Select Standard 3 as the startup protocol.
+* **Inspection Date** (`Inspection Date`, date, required): Date the checklist is being completed.
+* **Shift** (`Shift`, select one, required): Shift being started — Day, Evening, or Night.
+* **Production Line or Area** (`Production Line or Area`, text, required): Line, cell, or area being started.
+* **Startup Time** (`Startup Time`, time, required): Time checks began.
+* **Supervisor Name** (`Supervisor Name`, text, required): Supervisor authorizing the startup.
+* **Operator or Lead Name** (`Operator or Lead Name`, text, required): Person performing the checks.
+* **Equipment Verification** (`Equipment Verification`, select multiple, required): Items checked for readiness — machinery calibration, tools staged, conveyors clear, sensors responding, and no damage or leaks.
+* **Safety Verification** (`Safety Verification`, select multiple, required): Safety confirmations — guards and interlocks, lockout/tagout cleared, PPE, emergency stops, and housekeeping.
+* **Materials and Supplies Ready** (`Materials and Supplies Ready`, select multiple, required): Material readiness — raw materials, packaging, first-article approval, and waste handling.
+* **Startup Protocol Followed** (`Startup Protocol Followed`, select one, required): Documented procedure used for today's start.
+* **Issues Found During Checks** (`Issues Found During Checks`, text, optional): Defects or concerns found; write None if none.
+* **Production Ready to Start?** (`Production Ready to Start?`, select one, required): Final go or hold decision — only select Ready if all required checks above are satisfied.
+* **Corrective Action Taken** (`Corrective Action Taken`, text, optional): Action taken or notifications made if a hold was required.
+* **Additional Comments** (`Additional Comments`, text, optional): Other notes about handover or follow-up.
 
-## Tips
-* Ensure all required fields are filled out accurately.
-* Double-check equipment and safety measures before starting up production.
-* Review the startup protocol selected to confirm it aligns with company standards.
-* Enter team members' names and numbers correctly.
-* Provide any additional comments or notes about the production startup process.
+## Before Publishing
+This checklist is an operational record, not a certification of safety or regulatory compliance. Do not add language implying it satisfies OSHA, ISO, or equipment-manufacturer requirements on its own — those determinations must be made by qualified safety personnel under your site's specific procedures. Confirm the check items match your actual startup procedure before publishing, require that only the person who performed each check ticks it off, and store completed forms where they can be audited for the retention period your plant requires.

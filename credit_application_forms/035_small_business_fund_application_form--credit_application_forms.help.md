@@ -1,38 +1,44 @@
-# small_business_fund_application_form - Help Guide
+# Small Business Fund Application - Help Guide
+
 ## Purpose
-This form is used to provide information about a small business applying for funding. The purpose of this form is to gather essential details about the business, including its type, name, contact information, and financial details. This information will be used to assess the business's eligibility for funding and to guide the funding decision-making process.
+
+This application is for small business owners seeking funding for growth, equipment, inventory, or working capital. It collects your business's legal details, operating history, and financial snapshot, along with the specific amount you are requesting and how you plan to use it. The lending team uses these answers to screen eligibility and decide which applicants move on to the document-review stage.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in the business information section, including the business type, name, and any other relevant details.
-2. Provide contact information for the business, including owner and business contact details.
-3. Enter financial information, including funding details and tax ID.
-4. Enter any additional details about the business, such as employee count, industry, and address.
+1. Describe your business: what it does, its legal structure, industry, and when it opened.
+2. Tell us what you need: the funding amount requested and how the funds will be used.
+3. Add your financial snapshot: approximate annual revenue, employee count, and license or tax ID details if you have them.
+4. Provide location and contact details so we can reach you about your application.
 
 ## Field-by-Field Explanation
 
-* **Business Type**: Select the type of business (Small Business, Medium Business, or Large Business)
-* **Business Name**: Enter the name of the business.
-* **Contact Information**: Enter the contact information for the business, including owner and business contact details.
-* **Owner Information**: Enter the contact information for the owner of the business.
-* **Business Details**: Enter any additional details about the business, such as employee count, industry, and address.
-* **Funding Details**: Enter any additional details about the funding, such as the amount required.
-* **Financial Information**: Enter the financial information about the business, including tax ID.
-* **Tax ID**: Enter the tax ID of the business.
-* **Date Opened**: Enter the date the business was opened.
-* **Business License**: Enter the business license number.
-* **Employee Count**: Enter the number of employees in the business.
-* **Industry**: Enter the industry of the business.
-* **Address**: Enter the address of the business.
-* **Address Line 1**: Enter the address line 1 of the business.
-* **City**: Enter the city of the business.
-* **State**: Enter the state of the business.
-* **Zip**: Enter the zip code of the business.
-* **Owner Phone**: Enter the owner's phone number.
-* **Owner Phone 2**: Enter the owner's secondary phone number.
-* **Business Phone**: Enter the business phone number.
-* **Business Email**: Enter the business email address.
-* **Owner Email**: Enter the owner's email address.
-* **Website**: Enter the website of the business.
-* **Notes**: Enter any additional notes about the business.
+* **Business Description**: Summarize what your business does, its main products or services, and who its customers are.
+* **Legal Structure**: Select how your business is registered (sole proprietorship, partnership, LLC, corporation, nonprofit, or other).
+* **Business Name**: Your business's full legal name, matching your registration documents.
+* **Contact Person**: Optional. The person handling questions about this application if it is not the owner.
+* **Owner Full Name**: The business owner or primary applicant.
+* **Annual Revenue (USD)**: Optional. Your approximate gross revenue for the last complete fiscal year; estimates are fine.
+* **Amount Requested (USD)**: The total dollar amount you are applying for.
+* **Intended Use of Funds**: What the money will pay for, such as equipment, inventory, hiring, or working capital.
+* **Tax ID (EIN)**: Optional. Your federal Employer Identification Number. Do not enter a Social Security number.
+* **Date Business Opened**: When the business first opened or was officially registered.
+* **Business License Number**: Optional. Your city or state license or registration number, if you hold one.
+* **Employee Count**: Current headcount, full-time and part-time combined.
+* **Industry**: The main industry you operate in, such as retail, construction, or food service.
+* **Business Street Address**: Your main business location, including suite or unit number if applicable.
+* **City / State / ZIP Code**: The city, state, and ZIP code of your business location.
+* **Owner Phone Number**: A daytime phone number for the owner.
+* **Business Phone Number**: Optional. Your public business line, if you have one.
+* **Business Email**: Where application updates and decisions will be sent.
+* **Owner Email**: Optional. The owner's direct email if different from the business email.
+* **Website or Social Media**: Optional. A link reviewers can use to learn more about your business.
+* **Application Notes**: Optional. Anything else that strengthens your application, such as recent growth, awards, or community involvement.
+
+## Before Publishing
+
+- This form collects sensitive financial data. Confirm your submission channel encrypts data in transit and restrict spreadsheet access to the lending team before going live.
+- Never collect Social Security numbers or bank account details through this form; those belong in a secure onboarding step after approval.
+- Publish the fund's actual minimum eligibility requirements (time in business, revenue range, geography) alongside this form so applicants can self-screen.
+- Make clear on the landing page that submitting this application is not a guarantee or offer of funding, and that final terms come only from a signed agreement.
+- If your fund is subject to state lending or disclosure regulations, have compliance counsel review this form and the surrounding copy before launch; this template does not by itself satisfy any regulatory requirement.

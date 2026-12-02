@@ -1,185 +1,161 @@
 inputSchema:
   type: object
   properties:
-    title: profile_builder_form
+    title: Student and Alumni Career Profile Builder
     pages:
     - id: 1
-      name: profile_builder_form_page
-      label: profile_builder_form_page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: education_background
-      label: education_background
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Shown on your profile exactly as entered.
       type: text
       options: []
       required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Used for sign-in and opportunity notifications.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: education_level
-      label: education_level
-      hint: null
+      name: phone
+      label: Phone Number (optional)
+      hint: Only shared with recruiters if you opt in below.
       type: text
       options: []
       required: false
     - id: 4
-      name: job_title
-      label: job_title
-      hint: null
+      name: education_level
+      label: Highest Education Level
+      hint: Pick what you have completed or are currently working toward.
+      type: select_one
+      options:
+      - High school diploma or equivalent
+      - Trade or technical certificate
+      - Some college, no degree yet
+      - Associate degree
+      - Bachelor's degree
+      - Master's degree
+      - Doctorate
+      required: true
+    - id: 5
+      name: education_institution
+      label: School or Institution
+      hint: Where you earned (or are earning) your highest credential.
       type: text
       options: []
       required: false
-    - id: 5
-      name: job_status
-      label: job_status
-      hint: null
-      type: select_one
-      options:
-      - Job 1
-      - Job 2
-      - Job 3
-      required: true
     - id: 6
-      name: job_role
-      label: job_role
-      hint: null
+      name: field_of_study
+      label: Major or Program
+      hint: Your main field of study, e.g. "Nursing" or "Automotive Technology".
       type: text
       options: []
       required: false
     - id: 7
-      name: job_level
-      label: job_level
-      hint: null
-      type: select_multiple
-      options:
-      - Level 1
-      - Level 2
-      - Level 3
-      required: false
-    - id: 8
-      name: education_institution
-      label: education_institution
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: graduation_date
-      label: graduation_date
-      hint: null
+      label: Graduation Date (actual or expected)
+      hint: Month and year you graduated or expect to graduate.
       type: date
       options: []
       required: false
+    - id: 8
+      name: job_status
+      label: Current Work Status
+      hint: Choose the option closest to your situation today.
+      type: select_one
+      options:
+      - Employed full-time
+      - Employed part-time
+      - Self-employed or freelance
+      - Looking for work
+      - Studying, not working
+      - Not currently looking
+      required: true
+    - id: 9
+      name: job_title
+      label: Current Job Title (optional)
+      hint: Leave blank if not working right now.
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: job_type
-      label: job_type
-      hint: null
+      name: employer_name
+      label: Current Employer (optional)
+      hint: Organization you work for, if any.
       type: text
       options: []
       required: false
     - id: 11
       name: years_of_experience
-      label: years_of_experience
-      hint: null
+      label: Years of Work Experience
+      hint: Total across all jobs, including internships. Enter 0 if none.
       type: number
       options: []
       required: false
     - id: 12
-      name: education_degree
-      label: education_degree
-      hint: null
+      name: career_interests
+      label: Career Areas of Interest
+      hint: Select every area you'd like opportunities in.
       type: select_multiple
       options:
-      - Bachelor
-      - Master
-      - Doctorate
+      - Education
+      - Healthcare
+      - Technology
+      - Business and finance
+      - Skilled trades
+      - Arts and media
+      - Public service and nonprofit
       required: true
     - id: 13
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: city
+      label: City
+      hint: Where you're based or prefer to work.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 14
-      name: phone
-      label: phone
-      hint: null
+      name: state_or_region
+      label: State or Region
+      hint: State, province, or region of your location preference.
       type: text
       options: []
       required: false
     - id: 15
-      name: profile_picture
-      label: profile_picture
-      hint: null
-      type: note
+      name: country
+      label: Country
+      hint: Where you're based or prefer to work.
+      type: text
       options: []
       required: false
     - id: 16
-      name: address
-      label: address
-      hint: null
+      name: linkedin_url
+      label: LinkedIn Profile URL (optional)
+      hint: Full link, e.g. https://linkedin.com/in/yourname
       type: text
       options: []
       required: false
     - id: 17
-      name: country
-      label: country
-      hint: null
-      type: select_one
-      options:
-      - Country 1
-      - Country 2
-      - Country 3
+      name: portfolio_url
+      label: Portfolio or Personal Site URL (optional)
+      hint: Link to work samples, GitHub, or a personal website.
+      type: text
+      options: []
       required: false
     - id: 18
-      name: state
-      label: state
-      hint: null
+      name: profile_summary
+      label: Short Bio
+      hint: Two or three sentences about who you are and what you're aiming for.
       type: text
       options: []
       required: false
     - id: 19
-      name: city
-      label: city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: zip_code
-      label: zip_code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: profile_summary
-      label: profile_summary
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: linkedin
-      label: linkedin
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: profile_picture_url
-      label: profile_picture_url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: profile_background
-      label: profile_background
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: open_to_opportunities
+      label: Recruiter Contact Preference
+      hint: Controls whether employers can reach out through the platform.
+      type: select_one
+      options:
+      - Yes, contact me about relevant openings
+      - Keep my profile for school records only
+      - No, do not share my profile
+      required: true

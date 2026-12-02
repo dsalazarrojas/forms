@@ -1,183 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: employment_reference_assessment_form
+    title: Employment Reference Assessment Form
     pages:
     - id: 1
-      name: form_section_1
-      label: form_section_1_label
-      hint: null
+      name: candidate_name
+      label: Candidate Full Name
+      hint: Enter the full name of the candidate whose reference is being assessed
       type: text
       options: []
       required: true
     - id: 2
-      name: contact_details
-      label: contact_details_label
-      hint: null
+      name: position_applied
+      label: Position Applied For
+      hint: Enter the job title the candidate has applied for
       type: text
       options: []
       required: true
     - id: 3
       name: referee_name
-      label: referee_name_label
-      hint: null
+      label: Referee Full Name
+      hint: Enter the full name of the person providing the reference
       type: text
       options: []
       required: true
     - id: 4
-      name: relationship
-      label: relationship_label
-      hint: null
+      name: referee_title
+      label: Referee Job Title
+      hint: Enter the referee's current job title or role
       type: text
       options: []
       required: true
     - id: 5
-      name: contact_title
-      label: contact_title_label
-      hint: null
+      name: referee_organization
+      label: Referee Organization
+      hint: Enter the company or organization where the referee works or worked with the candidate
       type: text
       options: []
       required: true
     - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: relationship_to_candidate
+      label: Relationship to Candidate
+      hint: Select the option that best describes how you know the candidate
+      type: select_one
+      options:
+      - Direct Manager or Supervisor
+      - Colleague or Peer
+      - Client or Customer
+      - Mentor or Professor
+      - Other Professional Relationship
       required: true
     - id: 7
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
+      name: referee_email
+      label: Referee Email
+      hint: Enter the referee's email address
+      type: email
       options: []
       required: true
     - id: 8
-      name: rating
-      label: rating
-      hint: null
-      type: select_one
-      options:
-      - excellent
-      - average
-      - below average
+      name: referee_phone
+      label: Referee Phone Number
+      hint: Enter the referee's phone number including country or area code
+      type: text
+      options: []
       required: true
     - id: 9
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: period_known
+      label: How Long Have You Known the Candidate?
+      hint: Select the approximate length of your professional relationship
+      type: select_one
+      options:
+      - Less Than 6 Months
+      - 6 Months to 1 Year
+      - 1 to 3 Years
+      - More Than 3 Years
+      required: true
     - id: 10
-      name: recommendations
-      label: recommendations
-      hint: null
-      type: text
-      options: []
+      name: overall_rating
+      label: Overall Assessment of the Candidate
+      hint: Select the rating that best reflects your overall assessment of the candidate's performance
+      type: select_one
+      options:
+      - Excellent — Exceeded Expectations
+      - Good — Met Expectations
+      - Average — Met Some Expectations
+      - Below Average — Did Not Meet Expectations
       required: true
     - id: 11
-      name: additional_comments
-      label: additional_comments
-      hint: null
+      name: strengths
+      label: Key Strengths
+      hint: Briefly describe the candidate's main strengths or standout qualities
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: areas_for_development
+      label: Areas for Development
+      hint: Note any areas where the candidate could improve, or write None if not applicable
       type: text
       options: []
       required: false
-    - id: 12
-      name: signature
-      label: signature
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 13
-      name: referee_occupation
-      label: referee_occupation
-      hint: null
-      type: text
-      options: []
+      name: would_recommend
+      label: Would You Recommend This Candidate?
+      hint: Indicate whether you would recommend the candidate for the role
+      type: select_one
+      options:
+      - Yes — Without Reservation
+      - Yes — With Reservations (Explain Below)
+      - 'No'
       required: true
     - id: 14
-      name: referee_qualification
-      label: referee_qualification
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other information relevant to this reference, or leave blank
       type: text
       options: []
-      required: true
+      required: false
     - id: 15
-      name: referee_address
-      label: referee_address
-      hint: null
-      type: text
+      name: reference_date
+      label: Date of Reference
+      hint: Select the date you are completing this reference
+      type: date
       options: []
       required: true
     - id: 16
-      name: referee_city
-      label: referee_city
-      hint: null
+      name: referee_signature
+      label: Referee Name as Signature
+      hint: Type your full name to confirm the information you have provided is accurate
       type: text
       options: []
       required: true
-    - id: 17
-      name: referee_state
-      label: referee_state
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: referee_country
-      label: referee_country
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: referee_zip
-      label: referee_zip
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: referee_email
-      label: referee_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 21
-      name: referee_phone
-      label: referee_phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: referee_date_of_last_contact
-      label: referee_date_of_last_contact
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: referee_date_of_last_contact_other
-      label: referee_date_of_last_contact_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: referee_last_contact_method
-      label: referee_last_contact_method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: referee_last_contact_details
-      label: referee_last_contact_details
-      hint: null
-      type: text
-      options: []
-      required: false

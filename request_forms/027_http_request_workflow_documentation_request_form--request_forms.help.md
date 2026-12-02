@@ -1,30 +1,28 @@
-# HTTP Request Workflow Documentation Request Form - Help Guide
+# HTTP Request Workflow Documentation Request - Help Guide
+
 ## Purpose
-The HTTP Request Workflow Documentation Request Form is designed to collect relevant details for HTTP request workflow documentation requests. It is used to ensure that requests are properly documented and tracked.
+This form lets engineers, product managers, and QA teams request documentation for an HTTP-based workflow or API endpoint. It captures who is asking, which service and endpoint needs documenting, what type of documentation is required, and how urgently it is needed so the docs team can prioritize and deliver accurate reference material.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Select the category of the request from the dropdown menu. This will help us understand the type of request you are making.
-2.  Provide a detailed description of the request in the "description" field. This should include any relevant information about the request.
-3.  If applicable, select the assigned tool for the request from the dropdown menu.
-4.  If you have a specific output file for the request, provide the path to the file in the "output_file" field.
+Enter your contact details and the workflow or service name, specify the HTTP method and endpoint path, and check all documentation types you need. Provide a detailed description of the gap and your desired deadline, then submit. The documentation team will confirm scope and delivery format by email.
 
 ## Field-by-Field Explanation
-- **Request Forms** (`category`, select_one, Required/Optional): Choose the category of the request you are making. This will help us understand the type of request you are submitting.
-  - Options: Request Forms, Information Request Forms
-- **Description** (`description`, text, Optional): Provide a detailed description of the request you are making. This should include any relevant information about the request.
-- **Assigned Tool** (`assigned_tool`, select_one, Optional): If the request is assigned to a specific tool, select it from the dropdown menu.
-  - Options: chatjimmy, Other
-- **Output File** (`output_file`, text, Optional): If you have a specific output file for the request, provide the path to the file in this field.
-- **Request Forms** (`category`, select_multiple, Optional): This field is duplicate with the "Request Forms" field above, please make sure to use the first field instead.
-- **Request Forms (Duplicate)** (`request_form_3`, text, Optional): This field is intended for additional information about the request.
-- **Request Forms (Duplicate 2)** (`request_form_2`, text, Optional): This field is intended for additional information about the request.
-- **Request Forms (Duplicate 3)** (`request_form_1`, text, Optional): This field is intended for additional information about the request.
-- **Output File (Duplicate)** (`output_file`, text, Optional): This field is intended for the path to the output file.
+* **Requester Name** — Your full name. Required.
+* **Requester Email** — Where the completed docs will be sent. Required.
+* **Team or Department** — Your project or group name.
+* **Workflow or Service Name** — The API or workflow needing documentation. Required.
+* **HTTP Method** — Primary method (GET, POST, etc.) or "Multiple methods." Required.
+* **Endpoint URL or Path** — Full URL or path pattern if known.
+* **Type of Documentation Needed** — Check all that apply: endpoint reference, auth flow, examples, error handling, diagrams, or integration guide. Required.
+* **Existing Documentation Link** — URL of current docs if they exist.
+* **Detailed Description** — What is missing or unclear and what the new docs should cover. Required.
+* **Priority** — Urgency level from low to critical. Required.
+* **Needed By Date** — Your deadline, if any.
+* **Preferred Documentation Format** — Markdown, OpenAPI/Swagger, PDF, inline comments, or no preference.
+
+## Before Publishing
+Replace any placeholder endpoint examples with your real service catalog or API gateway paths, and link the form to your actual documentation request triage process. Route high and critical priority requests to an on-call docs reviewer and set a stated SLA (e.g., acknowledgement within one business day). Do not paste secrets, tokens, or production credentials into the description fields — reference a secrets manager or internal link instead. Keep the OpenAPI/Swagger option only if your team actually maintains those specs; otherwise remove it to avoid unmet expectations.
 
 ## Tips
-- Be as detailed as possible when describing the request.
-- Make sure to select the correct category for the request.
-- If you have a specific output file, provide the path to it.
-- Double-check that the category is not a duplicate.
+* Be specific in the description — include example requests, expected responses, and the audience for the docs (internal vs. external consumers).
+* If multiple endpoints share a workflow, submit one form per workflow and list all paths in the description.

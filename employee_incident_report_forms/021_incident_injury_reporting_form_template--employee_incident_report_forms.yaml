@@ -1,183 +1,181 @@
 inputSchema:
   type: object
   properties:
-    title: incident_injury_reporting_form_template
+    title: Employee Incident and Injury Report
     pages:
     - id: 1
       name: employee_info
-      label: employee_info
-      hint: null
+      label: Task being performed when injured
+      hint: Describe the work task or activity under way when the incident happened.
       type: text
       options: []
       required: false
     - id: 2
       name: incident_info
-      label: incident_info
-      hint: null
+      label: How the incident happened
+      hint: Walk through the sequence step by step, including any equipment or materials involved.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: injury_info
-      label: injury_info
-      hint: null
+      label: Body parts affected
+      hint: List each body part affected and the side (left or right) where relevant.
       type: text
       options: []
       required: false
     - id: 4
       name: witness_info
-      label: witness_info
-      hint: null
+      label: Immediate actions taken
+      hint: What first aid or response happened right after the incident, and who carried it out.
       type: text
       options: []
       required: false
     - id: 5
       name: employee_injuries_info
-      label: employee_injuries_info
-      hint: null
+      label: Follow-up needed
+      hint: Note follow-up appointments, work restrictions, or monitoring the employee needs.
       type: text
       options: []
       required: false
     - id: 6
       name: incident_description
-      label: incident_description
-      hint: null
+      label: Property or equipment damage
+      hint: Describe any damage to equipment, product, or facilities caused by the incident.
       type: text
       options: []
       required: false
     - id: 7
       name: employee_injuries
-      label: employee_injuries
-      hint: null
+      label: Types of injury sustained
+      hint: Select every category of injury that applies.
       type: select_multiple
       options:
-      - sprain strain
-      - sprained ankle
-      - sprained knee
-      - burn
-      - minor burn
-      - major burn
-      - cut
-      - cut head
-      - cut hand
-      - cut other
+      - Bruise or contusion
+      - Cut or laceration
+      - Burn
+      - Sprain or strain
+      - Fracture
+      - Head injury
+      - Eye injury
+      - Other
       required: false
     - id: 8
       name: medical_care
-      label: medical_care
-      hint: null
+      label: First aid or treatment given on site
+      hint: Care provided at the workplace, when, and by whom.
       type: text
       options: []
       required: false
     - id: 9
       name: medical_provider
-      label: medical_provider
-      hint: null
+      label: Medical provider seen
+      hint: Clinic, hospital, or occupational health provider used for treatment, if any.
       type: text
       options: []
       required: false
     - id: 10
       name: supervisor_signature
-      label: supervisor_signature
-      hint: null
+      label: Reviewed by (supervisor)
+      hint: Supervisor types their full name to sign off after reviewing this report.
       type: text
       options: []
       required: false
     - id: 11
       name: safety_officer_signature
-      label: safety_officer_signature
-      hint: null
+      label: Reviewed by (safety officer)
+      hint: Safety officer types their full name to sign off after reviewing this report.
       type: text
       options: []
       required: false
     - id: 12
       name: date
-      label: date
-      hint: null
+      label: Date of the incident
+      hint: The calendar day on which it occurred.
       type: date
       options: []
-      required: false
+      required: true
     - id: 13
       name: time
-      label: time
-      hint: null
+      label: Approximate time of the incident
+      hint: Best estimate of the clock time.
       type: time
       options: []
       required: false
     - id: 14
       name: notes
-      label: notes
-      hint: null
+      label: Additional notes
+      hint: Conditions worth recording, such as lighting, weather, floor state, or noise.
       type: text
       options: []
       required: false
     - id: 15
       name: witness_signature
-      label: witness_signature
-      hint: null
+      label: Witness acknowledgment
+      hint: Optional. A witness types their name to confirm their account was recorded accurately.
       type: text
       options: []
       required: false
     - id: 16
       name: incident_location
-      label: incident_location
-      hint: null
+      label: Where it happened
+      hint: Precise site location, such as building, floor, bay, or machine number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
       name: incident_date
-      label: incident_date
-      hint: null
-      type: text
+      label: Date reported to supervisor
+      hint: Fill in if management was told on a different day than the incident date.
+      type: date
       options: []
       required: false
     - id: 18
       name: witness_count
-      label: witness_count
-      hint: null
+      label: Number of witnesses
+      hint: Enter a count, including zero if nobody saw or heard it.
       type: text
       options: []
       required: false
     - id: 19
       name: witness_names
-      label: witness_names
-      hint: null
+      label: Witness names
+      hint: Full names of everyone who saw or heard the incident.
       type: text
       options: []
       required: false
     - id: 20
       name: witness_relationships
-      label: witness_relationships
-      hint: null
+      label: Witness roles
+      hint: Each witness's relationship to the event, such as coworker, contractor, or visitor.
       type: text
       options: []
       required: false
     - id: 21
       name: witness_notes
-      label: witness_notes
-      hint: null
+      label: What witnesses said
+      hint: Their accounts in their own words where possible.
       type: text
       options: []
       required: false
     - id: 22
       name: employee_name
-      label: employee_name
-      hint: null
+      label: Injured employee's name
+      hint: Who was hurt, or the reporter filing on their behalf.
       type: text
       options: []
-      required: false
+      required: true
     - id: 23
       name: employee_position
-      label: employee_position
-      hint: null
+      label: Job title or position
+      hint: The injured employee's usual role.
       type: text
       options: []
       required: false
     - id: 24
       name: employee_department
-      label: employee_department
-      hint: null
+      label: Department or work area
+      hint: The team or area the employee works in.
       type: text
       options: []
       required: false

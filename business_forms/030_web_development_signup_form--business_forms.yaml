@@ -1,61 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: web_development_signup_form
+    title: Web Development Project Signup Form
     pages:
     - id: 1
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: name_2
-      label: name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like it to appear on project communications.
       type: text
       options: []
       required: true
-    - id: 3
+    - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter the email where the project team can reach you.
       type: email
       options: []
       required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional — include country code if outside your local area.
+      type: text
+      options: []
+      required: false
     - id: 4
-      name: website
-      label: website
-      hint: null
+      name: company_or_website
+      label: Company or Website
+      hint: If you have a company or portfolio site, paste the URL here.
       type: text
       options: []
       required: false
     - id: 5
-      name: phone
-      label: phone
-      hint: null
+      name: role
+      label: What Role Are You Signing Up For?
+      hint: Choose the role that best describes how you want to contribute.
+      type: select_one
+      options:
+      - Developer
+      - Designer
+      - Project Manager
+      - QA / Tester
+      - Other
+      required: true
+    - id: 6
+      name: skills
+      label: Key Skills
+      hint: Briefly list relevant skills such as languages, frameworks, or tools.
       type: text
       options: []
       required: false
-    - id: 6
-      name: date
-      label: date
-      hint: null
+    - id: 7
+      name: availability_date
+      label: Earliest Available Date
+      hint: When could you start if selected for the project?
       type: date
       options: []
       required: true
-    - id: 7
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: true
     - id: 8
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: availability_notes
+      label: Availability Notes
+      hint: Share your weekly availability, time zone, or any scheduling constraints.
+      type: text
       options: []
       required: false

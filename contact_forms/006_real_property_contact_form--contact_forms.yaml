@@ -1,185 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: real_property_contact_form
+    title: Property Inquiry Contact Form
     pages:
     - id: 1
-      name: user_email
-      label: User Email
-      hint: null
-      type: email
+      name: intake_note
+      label: Lead Intake Note
+      hint: Log every inbound inquiry the same day it arrives. An entry without a follow-up date is easy to forget.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: property_address
-      label: Property Address
-      hint: null
+      name: user_name
+      label: Client Name
+      hint: The person who contacted us, spelled the way they spell it.
       type: text
       options: []
       required: true
     - id: 3
-      name: property_type
-      label: Property Type
-      hint: null
-      type: select_one
-      options:
-      - Condo
-      - House
-      - Townhouse
+      name: user_email
+      label: Client Email
+      hint: Used for listing updates and appointment confirmations.
+      type: email
+      options: []
       required: true
     - id: 4
-      name: real_estate_agent
-      label: Real Estate Agent
-      hint: null
-      type: select_multiple
-      options:
-      - Agent 1
-      - Agent 2
-      - Agent 3
-      required: true
-    - id: 5
       name: contact_number
-      label: Contact Number
-      hint: null
+      label: Client Phone Number
+      hint: The number they actually answer, area code included.
       type: text
       options: []
       required: true
+    - id: 5
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Ask if they didn't say; calling someone who prefers texts wastes everyone's time.
+      type: select_one
+      options:
+      - Phone call
+      - Text message
+      - Email
+      - No preference
+      required: false
     - id: 6
-      name: user_name
-      label: User Name
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: The property they asked about, or their own address if they are selling.
       type: text
       options: []
       required: true
     - id: 7
-      name: property_price
-      label: Property Price
-      hint: null
-      type: number
-      options: []
+      name: property_type
+      label: Property Type
+      hint: Pick the closest match. Multi-family covers duplexes through small apartment buildings.
+      type: select_one
+      options:
+      - Single-family house
+      - Condominium
+      - Townhouse
+      - Multi-family
+      - Vacant land
+      - Commercial
       required: true
     - id: 8
-      name: contact_date
-      label: Contact Date
-      hint: null
-      type: date
-      options: []
+      name: inquiry_type
+      label: Inquiry Type
+      hint: This decides which agent gets the lead.
+      type: select_one
+      options:
+      - Looking to buy
+      - Looking to sell
+      - Buying and selling
+      - Investment question
+      - General inquiry
       required: true
     - id: 9
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: target_price
+      label: Target or Asking Price
+      hint: Whole dollars, no commas needed. Skip if price never came up.
+      type: number
       options: []
       required: false
     - id: 10
-      name: follow_up_date
-      label: Follow Up Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: contact_source
+      label: Contact Source
+      hint: Be honest here; this is how the office knows which advertising works.
+      type: select_one
+      options:
+      - Walk-in visit
+      - Phone call
+      - Website inquiry
+      - Client referral
+      - Open house
+      - Listing site (Zillow, Realtor.com, etc.)
+      - Social media
+      required: true
     - id: 11
-      name: follow_up_time
-      label: Follow Up Time
-      hint: null
-      type: time
+      name: assigned_agent
+      label: Assigned Agent
+      hint: Leave blank if the office manager assigns leads later.
+      type: text
       options: []
       required: false
     - id: 12
-      name: real_estate_office
-      label: Real Estate Office
-      hint: null
-      type: select_one
-      options:
-      - Office 1
-      - Office 2
-      - Office 3
-      required: false
+      name: contact_date
+      label: Date of First Contact
+      hint: When the client reached out, even if you are logging it days later.
+      type: date
+      options: []
+      required: true
     - id: 13
-      name: contact_time
-      label: Contact Time
-      hint: null
-      type: time
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: The day the next outreach is due. Same-week follow-up converts far better than waiting.
+      type: date
       options: []
       required: false
     - id: 14
-      name: real_estate_broker
-      label: Real Estate Broker
-      hint: null
-      type: select_one
-      options:
-      - Broker 1
-      - Broker 2
-      - Broker 3
+      name: follow_up_time
+      label: Follow-Up Time
+      hint: Fill this only when a specific appointment was booked.
+      type: time
+      options: []
       required: false
     - id: 15
       name: user_message
-      label: User Message
-      hint: null
+      label: Message or Request Details
+      hint: Neighborhoods, budget talk, must-haves, timelines — anything the next caller needs to pick up seamlessly.
       type: text
       options: []
       required: false
-    - id: 16
-      name: follow_up_number
-      label: Follow Up Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: real_estate_office_options
-      label: Real Estate Office Options
-      hint: null
-      type: select_multiple
-      options:
-      - Office 1
-      - Office 2
-      - Office 3
-      required: false
-    - id: 18
-      name: property_status
-      label: Property Status
-      hint: null
-      type: select_one
-      options:
-      - Condo
-      - House
-      - Townhouse
-      required: true
-    - id: 19
-      name: follow_up_note
-      label: Follow Up Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: real_estate_manager
-      label: Real Estate Manager
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: real_estate_manager_options
-      label: Real Estate Manager Options
-      hint: null
-      type: select_multiple
-      options:
-      - Manager 1
-      - Manager 2
-      - Manager 3
-      required: false
-    - id: 22
-      name: contact_source
-      label: Contact Source
-      hint: null
-      type: select_one
-      options:
-      - Source 1
-      - Source 2
-      - Source 3
-      required: true

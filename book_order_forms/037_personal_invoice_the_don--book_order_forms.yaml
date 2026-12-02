@@ -1,180 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: personal_invoice_the_don
+    title: Book Order Personal Invoice Form
     pages:
     - id: 1
-      name: user_name
-      label: user name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: The name to appear on the invoice and on the delivery.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where we will send the invoice and any order updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: street_address
-      label: street address
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Only used if we need to confirm delivery details.
       type: text
       options: []
       required: false
     - id: 4
-      name: city
-      label: city
-      hint: null
+      name: street_address
+      label: Street Address
+      hint: The street address where the books should be delivered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: state
-      label: state
-      hint: null
+      name: city
+      label: City
+      hint: The city or town for the delivery address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: zip_code
-      label: zip code
-      hint: null
-      type: number
+      name: state_province
+      label: State or Province
+      hint: Optional. The state, province, or region for the delivery address.
+      type: text
       options: []
       required: false
     - id: 7
-      name: phone_number
-      label: phone number
-      hint: null
+      name: zip_code
+      label: ZIP or Postal Code
+      hint: The postal code for the delivery address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: date_of_birth
-      label: date of birth
-      hint: null
-      type: date
+      name: country
+      label: Country
+      hint: Optional. The country for the delivery address, especially for international orders.
+      type: text
       options: []
       required: false
     - id: 9
-      name: time_of_birth
-      label: time of birth
-      hint: null
-      type: time
+      name: order_reference
+      label: Invoice or Order Reference
+      hint: Optional. If this invoice relates to an existing order, enter its reference number.
+      type: text
       options: []
       required: false
     - id: 10
-      name: e_sign
-      label: e sign
-      hint: null
-      type: text
+      name: order_details
+      label: Book Order Details
+      hint: List the books you are ordering, with quantities if you want more than one copy.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 11
-      name: e_sign
-      label: e sign
-      hint: null
+      name: signature
+      label: Customer Signature
+      hint: Type your full name to confirm the order and that the invoice details above are correct.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: address_line1
-      label: address line 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: address_line2
-      label: address line 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: address_line3
-      label: address line 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: address_line4
-      label: address line 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: address_line5
-      label: address line 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: address_line6
-      label: address line 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: address_line7
-      label: address line 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: address_line8
-      label: address line 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: address_line9
-      label: address line 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: address_line10
-      label: address line 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: address_line11
-      label: address line 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: address_line12
-      label: address line 12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: address_line13
-      label: address line 13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: address_line14
-      label: address line 14
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

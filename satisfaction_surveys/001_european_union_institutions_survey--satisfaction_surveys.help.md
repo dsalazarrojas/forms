@@ -1,42 +1,47 @@
-# european_union_institutions_survey - Help Guide
+# European Union Institutions Survey - Help Guide
 
 ## Purpose
-The "European Union Institutions Survey" is a form used to collect feedback and information from individuals representing European Union institutions. This form helps to gather insights on the level of satisfaction with the European Union institutions, the frequency of contact, and other relevant details.
+This survey collects feedback from people who work with European Union institutions, covering overall satisfaction, which EU bodies they interact with, and how often. It is intended for representatives of institutions, organisations, or businesses that deal with EU bodies. The responses help the survey owner understand working relationships with the EU and identify areas for improvement.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
+To complete this form, follow these steps:
 
-1. Fill in the required fields marked as *required*.
-2. Select all the European Union bodies you work with in the "EU Bodies" field.
-3. Choose your level of satisfaction with the institution in the "Satisfaction level" field.
-4. Fill in your email address and phone number in the respective fields.
-5. Optionally, provide general feedback in the "General feedback" field.
-6. Select the type of institution you represent and its size, location, and language.
-7. Finally, fill in any additional comments you may have.
+1. Optionally, share general feedback about working with EU institutions.
+2. Select all the EU bodies you currently work with.
+3. Choose your overall satisfaction level.
+4. Indicate how often you interact with these institutions.
+5. Enter your name, email, and the institution you represent.
+6. Add your department and position if you wish.
+7. Select your institution type, size, region, and the languages you use.
+8. Add any comments, then submit the form.
 
 ## Field-by-Field Explanation
 
-* **General feedback** (text, optional): A field to provide any general feedback or comments about the European Union institutions.
-* **EU Bodies** (select_one, required): Select all the European Union bodies you work with.
-* **Satisfaction level** (select_multiple, required): Choose your level of satisfaction with the institution from the options provided.
-* **Email** (email, required): Fill in your email address.
-* **Phone** (text, optional): Fill in your phone number.
-* **Comments** (note, optional): Provide any additional comments you may have.
-* **Additional comments** (text, optional): Any other comments you may have.
-* **Name** (text, required): Fill in your name.
-* **Institution** (text, required): Fill in the name of the institution you represent.
-* **Department** (text, required): Fill in the department within the institution you represent.
-* **Position** (text, required): Fill in your position within the institution.
-* **Contact Name** (text, required): Fill in the name of the contact person.
-* **Contact Email** (email, required): Fill in the email address of the contact person.
-* **Contact Phone** (text, required): Fill in the phone number of the contact person.
-* **Institution Address** (text, optional): Fill in the address of the institution.
-* **Department Address** (text, optional): Fill in the address of the department.
-* **Contact Address** (text, optional): Fill in the address of the contact person.
-* **Date** (date, optional): Fill in the date of the feedback.
-* **Time** (time, optional): Fill in the time of the feedback.
-* **Institution type** (select_multiple, required): Select the type of institution you represent (European Institution or International Organisation).
-* **Institution size** (select_one, required): Select the size of the institution you represent.
-* **Region** (select_multiple, required): Select the region of the institution.
-* **Language** (select_multiple, required): Select the languages spoken by the institution.
-* **Comments** (note, optional): Any other comments you may have.
+- **General feedback** (text, optional): Any general feedback about working with EU institutions.
+- **EU bodies you work with** (select_multiple, required): Select all the EU institutions or bodies you currently work with.
+- **Overall satisfaction** (select_one, required): How satisfied you are overall with the EU institutions you work with.
+- **Frequency of contact** (select_one, required): How often you interact with these institutions.
+- **Your name** (text, required): So the survey owner knows who is providing feedback.
+- **Email** (email, required): In case follow-up on your feedback is needed.
+- **Institution** (text, required): The institution you represent.
+- **Department** (text, optional): Your department within the institution, if relevant.
+- **Position** (text, optional): Your role at the institution.
+- **Institution type** (select_one, required): Which best describes your institution.
+- **Institution size** (select_one, required): Approximate number of staff at your institution.
+- **Region** (select_one, required): The region your institution is based in.
+- **Languages used** (select_multiple, required): The languages you use when working with EU institutions.
+- **Date completed** (date, optional): The date you are completing this survey.
+- **Additional comments** (note, optional): Anything else you would like to add about your experience.
+
+## Tips
+
+- Choose the satisfaction level that reflects your overall experience, not a single interaction.
+- Select only the EU bodies you actually work with so the results are accurate.
+- Double-check your email if you want a follow-up response.
+
+## Before publishing
+
+- This is an independent feedback tool and must not imply that it is an official EU survey or that the responses are submitted to EU institutions.
+- Feedback about EU institutions is personal data, so only collect what you need, and follow GDPR and other data-protection rules that apply to the data you gather.
+- Make the email field optional or clearly explain its purpose, and never share respondent identities without consent.
+- If you publish summary results, aggregate them so individual respondents cannot be identified.

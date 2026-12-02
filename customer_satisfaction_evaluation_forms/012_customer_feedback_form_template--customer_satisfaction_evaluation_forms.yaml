@@ -1,74 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: customer_feedback_form_template
+    title: Customer Feedback Form Template
     pages:
     - id: 1
       name: contact_info
-      label: Contact Information
-      hint: null
+      label: Full Name
+      hint: Optional — leave blank to give feedback anonymously.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
       name: feedback_type
       label: Feedback Type
-      hint: null
+      hint: What best describes your feedback?
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Complaint
+      - Praise
+      - Suggestion
+      - Question
+      - Billing Issue
       required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Optional — provide it if you would like a personal response.
       type: email
       options: []
-      required: true
+      required: false
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Optional — only needed if you prefer a call back over email.
       type: text
       options: []
       required: false
     - id: 5
       name: message
-      label: Message
-      hint: null
+      label: Your Feedback
+      hint: Describe your experience in your own words — what happened, when, and who was involved if relevant.
       type: text
       options: []
       required: true
     - id: 6
       name: rating
-      label: Rating
-      hint: null
+      label: Overall Rating
+      hint: Rate your overall experience with us.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
       required: true
     - id: 7
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Anything the questions above did not cover — suggestions, context, or follow-up you would like.
       type: text
       options: []
       required: false
     - id: 8
       name: customer_info
-      label: Customer Information
-      hint: null
+      label: Feedback Topics
+      hint: Select every area your feedback covers.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
+      - Product Quality
+      - Customer Service
+      - Delivery & Shipping
+      - Pricing
+      - Website & Ordering
       required: true
     - id: 9
       name: attachment
-      label: Attachment
-      hint: null
+      label: Attachments
+      hint: This form does not accept file uploads. If photos or receipts support your feedback, say so under Additional Comments and we will send an upload link.
       type: note
       options: []
       required: false

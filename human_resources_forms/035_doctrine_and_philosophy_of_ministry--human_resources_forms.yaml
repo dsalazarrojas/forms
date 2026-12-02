@@ -4,186 +4,88 @@ inputSchema:
     title: Doctrine And Philosophy Of Ministry
     pages:
     - id: 1
-      name: form_title
-      label: form-title
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on your records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_category
-      label: form-category
-      hint: null
-      type: select_one
-      options:
-      - HR
-      - Finance
-      - Other
-      required: false
+      name: email_address
+      label: Email Address
+      hint: Enter the email address where we can reach you about this submission.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: form_description
-      label: form-description
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number only if you prefer to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 4
-      name: form_email
-      label: form-email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: ministry_role
+      label: Ministry Role
+      hint: Select the role that best describes your position within the ministry.
+      type: select_one
+      options:
+      - Lead Pastor
+      - Associate Pastor
+      - Youth Ministry Leader
+      - Worship Leader
+      - Missions Coordinator
+      - Outreach Coordinator
+      - Support Staff
+      - Volunteer
+      required: true
     - id: 5
-      name: form_phone
-      label: form-phone
-      hint: null
+      name: statement_of_doctrine
+      label: Statement of Doctrine
+      hint: Briefly summarize your core doctrinal beliefs and theological convictions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: form_date
-      label: form-date
-      hint: null
-      type: date
+      name: philosophy_of_ministry
+      label: Philosophy of Ministry
+      hint: Describe your approach to ministry, including how you lead, disciple, and serve others.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: form_time
-      label: form-time
-      hint: null
-      type: time
-      options: []
+      name: ministry_focus_areas
+      label: Ministry Focus Areas
+      hint: Select the areas where you feel most called to serve or focus.
+      type: select_multiple
+      options:
+      - Evangelism
+      - Discipleship
+      - Worship
+      - Teaching and Preaching
+      - Pastoral Care
+      - Community Outreach
+      - Missions
+      - Youth and Children
       required: false
     - id: 8
-      name: form_note
-      label: form-note
-      hint: null
-      type: note
+      name: ministry_experience
+      label: Ministry Experience
+      hint: Summarize relevant experience, training, or credentials, such as years in ministry, ordination, or degrees.
+      type: text
       options: []
       required: false
     - id: 9
-      name: form_submit_button
-      label: form-submit-button
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: form_cancel_button
-      label: form-cancel-button
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: form_required_note
-      label: form-required-note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: form_required_label
-      label: form-required-label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: form_required_hint
-      label: form-required-hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: form_required_type
-      label: form-required-type
-      hint: null
-      type: select_one
-      options:
-      - HR
-      - Finance
-      - Other
-      required: false
-    - id: 15
-      name: form_required_option
-      label: form-required-option
-      hint: null
-      type: select_multiple
-      options:
-      - HR
-      - Finance
-      - Other
-      required: false
-    - id: 16
-      name: form_required_text
-      label: form-required-text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_required_hint
-      label: form-required-hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: form_required_note
-      label: form-required-note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: form_required_email
-      label: form-required-email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: form_required_phone
-      label: form-required-phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: form_required_date
-      label: form-required-date
-      hint: null
+      name: submission_date
+      label: Submission Date
+      hint: Select the date you are submitting this form.
       type: date
       options: []
-      required: false
-    - id: 22
-      name: form_required_time
-      label: form-required-time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: form_required_submit_button
-      label: form-required-submit-button
-      hint: null
+      required: true
+    - id: 10
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else you would like the leadership to consider.
       type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_required_cancel_button
-      label: form-required-cancel-button
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_required_note
-      label: form-required-note-2
-      hint: null
-      type: note
       options: []
       required: false

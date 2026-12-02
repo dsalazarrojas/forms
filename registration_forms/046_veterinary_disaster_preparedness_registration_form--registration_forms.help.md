@@ -1,36 +1,40 @@
-# veterinary_disaster_preparedness_registration_form - Help Guide
+# Veterinary Disaster Preparedness Registration - Help Guide
+
 ## Purpose
-This form helps to gather information about your animal's health, contact details, and emergency medical conditions to prepare for potential natural disasters or other emergency situations.
+This form lets pet owners register their animals with a veterinary clinic or emergency response team so that, if a natural disaster or other emergency strikes, responders know which animals are in the area, where they live, and what medical needs they have. Pet owners fill it out once, ideally ahead of the disaster season, and update it whenever their contact details or their pet's health change. It collects owner contact and address information, a description of the animal, and any medical conditions or special care needs that would affect emergency care.
 
 ## How To Complete This Form
-1. Please fill out this form accurately and completely.
-2. Provide the most up-to-date information about your pet.
-3. Be prepared to answer questions about any health conditions or emergencies your pet may have.
+
+1. Enter the owner's name and a phone number where you can be reached in an emergency.
+2. Provide your address so responders can find you and your pet.
+3. Describe your animal — name, type, breed, color or markings, and size.
+4. Add an emergency contact in case you cannot be reached.
+5. List any medical conditions, vaccination status, and special care needs.
+6. Review your answers and submit the registration to keep it on file.
 
 ## Field-by-Field Explanation
 
-* **Owner Information** (`owner_info`, text, required: false): Enter a brief description of your pet's owner.
-* **Owner Contact** (`owner_contact`, text, required: false): Enter your phone number or any other contact information.
-* **Animal Information** (`animal_info`, text, required: false): Enter a brief description of your pet.
-* **Animal Health** (`animal_health`, number, required: false): Indicate your pet's health status, with 1 being excellent and 5 being poor.
-* **Owner Phone** (`owner_phone`, text, required: false): Enter your phone number.
-* **Owner Email** (`owner_email`, email, required: false): Enter your email address.
-* **Emergency Contact** (`emergency_contact`, text, required: false): Enter a contact person's name and phone number.
-* **Emergency Phone** (`emergency_phone`, text, required: false): Enter a contact person's phone number.
-* **Emergency Email** (`emergency_email`, email, required: false): Enter a contact person's email address.
-* **Veterinary Clinic** (`veterinary_clinic`, text, required: false): Enter the name of your pet's veterinary clinic.
-* **Owner Notes** (`owner_notes`, note, required: false): Enter any additional information about your pet or owner.
-* **Animal Type** (`animal_type`, select_one, required: false): Select the type of animal (cat, dog, horse, or other).
-* **Animal Breed** (`animal_breed`, select_multiple, required: false): Select the breeds of your pet (cat, dog, horse, or other).
-* **Animal Color** (`animal_color`, select_multiple, required: false): Select the color of your pet (brown, black, white, or other).
-* **Animal Size** (`animal_size`, select_multiple, required: false): Select the size of your pet (small, medium, large, or other).
-* **Emergency Medical Condition** (`emergency_medical_condition`, select_one, required: false): Select any emergency medical conditions (heart condition, or other).
-* **Owner Address** (`owner_address`, text, required: false): Enter your address.
-* **Owner City** (`owner_city`, text, required: false): Enter your city.
-* **Owner State** (`owner_state`, text, required: false): Enter your state.
-* **Owner Zip** (`owner_zip`, number, required: false): Enter your zip code.
-* **Owner Country** (`owner_country`, text, required: false): Enter your country.
-* **Date of Visit** (`owner_date_of_visit`, date, required: false): Enter the date of your last visit to the vet.
-* **Time of Visit** (`owner_time_of_visit`, time, required: false): Enter the time of your last visit to the vet.
-* **Animal Type** (`animal_type`, select_one, required: false): Select the type of animal (cat, dog, horse, or other).
-* **Vaccinations** (`owner_vaccinations`, number, required: false): Indicate the number of vaccinations your pet has received.
+- **Owner Name** (`owner_name`, text, required): Enter the pet owner's full name.
+- **Owner Phone** (`owner_phone`, text, required): Enter a phone number where you can be reached during an emergency.
+- **Owner Email** (`owner_email`, email, optional): Enter an email address for emergency updates, if you have one.
+- **Owner Address** (`owner_address`, text, optional): Enter your street address so responders can locate you and your pet.
+- **Owner City** (`owner_city`, text, optional): Enter your city.
+- **Owner State** (`owner_state`, text, optional): Enter your state or region.
+- **Owner ZIP Code** (`owner_zip`, number, optional): Enter your ZIP or postal code.
+- **Animal Name** (`animal_name`, text, optional): Enter your pet's name.
+- **Animal Type** (`animal_type`, select_one, required): Select the type of animal you are registering, e.g. cat, dog, or horse.
+- **Animal Breed** (`animal_breed`, text, optional): Enter the breed, e.g. Labrador Retriever or Domestic Shorthair.
+- **Animal Color and Markings** (`animal_color`, text, optional): Describe your pet's color and any identifying markings.
+- **Animal Size** (`animal_size`, select_one, optional): Select the size that best fits your pet.
+- **Emergency Contact Name** (`emergency_contact`, text, optional): Enter the name of someone we can reach if you cannot be contacted.
+- **Emergency Contact Phone** (`emergency_phone`, text, optional): Enter the phone number of your emergency contact.
+- **Veterinary Clinic** (`veterinary_clinic`, text, optional): Enter the name of your pet's regular veterinary clinic.
+- **Known Medical Conditions** (`medical_conditions`, select_multiple, optional): Select all conditions your pet has so responders can plan care.
+- **Vaccination Status** (`vaccination_status`, select_one, optional): Select the option that best describes your pet's vaccinations.
+- **Animal Health Rating** (`animal_health`, number, optional): Rate your pet's overall health from 1 (excellent) to 5 (poor).
+- **Special Care Notes** (`special_care_notes`, text, optional): Note any feeding, medication, or handling needs responders should know about.
+- **Last Vet Visit Date** (`last_vet_visit_date`, date, optional): Enter the date of your pet's most recent vet visit.
+
+## Before publishing
+
+Registration helps responders prepare, but it does not guarantee rescue, evacuation, or veterinary care during a disaster — do not promise that registered animals will be prioritized or automatically evacuated. Before publishing, make sure the owner contact and medical details you collect are kept confidential and shared only with authorized responders. Remind owners that they are responsible for keeping their vaccination records, especially where rabies or other vaccinations are legally required in your region. Encourage owners to update their registration whenever their address, phone number, or their pet's health changes.

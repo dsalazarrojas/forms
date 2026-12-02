@@ -1,33 +1,34 @@
-# it_employee_onboarding_form - Help Guide
+# IT Employee Onboarding Tracker - Help Guide
 
 ## Purpose
-The it\_employee\_onboarding\_form is designed to help track and manage employee onboarding progress. This form collects information about employee email, onboarding status, tasks completed, notes, phone number, onboarding date and time, time of completion, and comments.
+IT support staff use this tracker to follow each new hire's technical setup from request to finish. It records the new employee's contact details, the overall onboarding status, and exactly which setup tasks - accounts, hardware, access - have been completed. Team leads use it to spot stalled onboardings before the employee's first day and to confirm nothing was missed.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Enter your email address in the first field, "IT Employee Email".
-2. Select your current onboarding status from the "Onboarding Status" field, which is a dropdown menu with three options: "Completed", "Not Started", or "In Progress".
-3. If required, indicate if you have completed any tasks by selecting the "Completed Tasks" field and choosing the relevant option(s).
-4. If needed, add any notes or comments in the "Notes" field.
-5. Enter your phone number in the "IT Employee Phone" field, if applicable.
-6. Provide the date and time of your onboarding in the "IT Employee Onboarding Date" and "IT Employee Onboarding Time" fields.
-7. Optionally, select the time of completion in the "IT Employee Completion Time" field.
-8. Finally, add any comments or information in the "IT Employee Comments" field, if necessary.
+1. Enter the new hire's work email and phone so the record identifies them unambiguously.
+2. Set the current onboarding status and the date and time their onboarding began.
+3. Tick every setup task you have personally completed from the checklist.
+4. When everything is done, set the status to Completed, note the finish time and total days taken, and add any blockers in the comments.
 
 ## Field-by-Field Explanation
 
-* **IT Employee Email (Email)**: Enter your email address associated with your employment.
-* **Onboarding Status (Select One)**: Select the status of your onboarding, which can be "Completed", "Not Started", or "In Progress".
-* **Completed Tasks (Select Multiple)**: If applicable, select the tasks you have completed during onboarding.
-* **Notes**: Add any additional comments or notes about your onboarding process.
-* **IT Employee Phone (Text)**: Enter your phone number, if applicable.
-* **IT Employee Onboarding Date (Date)**: Provide the date of your onboarding.
-* **IT Employee Onboarding Time (Time)**: Provide the time of your onboarding.
-* **IT Employee Completion Time (Time)**: Optionally, select the time of completion.
-* **IT Employee Comments (Text)**: Add any comments or information related to your onboarding.
+*   **Work email** (email, required) - The company address provisioned for this employee.
+*   **Onboarding status** (select one, required) - Not started, in progress, or completed.
+*   **Setup tasks completed** (select multiple, optional) - Every item finished so far, from hardware issuance to security training.
+*   **Provisioning notes** (text, optional) - Details worth remembering about accounts or equipment issued.
+*   **Work phone** (text, optional) - Company mobile or extension once assigned.
+*   **Onboarding date** (date, required) - The day technical setup started.
+*   **Session start time** (time, optional) - Clock time setup work began.
+*   **Completion time** (time, optional) - Clock time the last task wrapped up.
+*   **Blockers or questions** (text, optional) - Anything waiting on another team, with who owns it.
+*   **Total days to complete** (number, optional) - Whole days from start date to completion.
 
 ## Tips
-- Make sure to fill out all required fields.
-- If you're unsure about a specific field, please ask your supervisor or HR representative for guidance.
-- Review and update your onboarding status regularly to reflect changes.
+*   Tick tasks as you finish them rather than batching at the end - partial progress is useful information.
+*   If a task is blocked for more than a day, say so explicitly in Blockers or questions.
+*   One tracker per employee; never reuse or overwrite a colleague's entry.
+
+## Before publishing
+- Never enter passwords, recovery codes, or other credentials anywhere in this form - share secrets only through your approved password manager or provisioning tool.
+- Employee emails and phone numbers are personal data; limit tracker access to IT staff who need it and follow your company's privacy policy for retention.
+- Tailor the setup-task checklist to your actual environment - cloud console access, badge activation, or license assignments may replace the defaults.
+- Decide who may move the status to Completed: usually the technician, with a lead reviewing the checklist before final sign-off.

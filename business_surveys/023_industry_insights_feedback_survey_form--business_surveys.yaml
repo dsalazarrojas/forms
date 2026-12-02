@@ -1,68 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: industry_insights_feedback_survey_form
+    title: Industry Insights Feedback Survey
     pages:
     - id: 1
       name: intro
-      label: Introduction
-      hint: null
+      label: About This Survey
+      hint: Five quick questions about your background and one about where your industry is heading
       type: note
       options: []
       required: false
     - id: 2
       name: industry_experience
-      label: Industry Experience
-      hint: null
+      label: Years in the Industry
+      hint: How long you have worked in this field
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Less than 2 years
+      - 2-5 years
+      - 6-10 years
+      - More than 10 years
+      required: true
     - id: 3
       name: company_size
-      label: Company Size
-      hint: null
+      label: Company Size (Employees)
+      hint: Approximate headcount of your organization
       type: select_one
       options:
-      - Large
-      - Medium
-      - Small
-      required: false
+      - 1-10
+      - 11-50
+      - 51-250
+      - 251-1,000
+      - More than 1,000
+      required: true
     - id: 4
       name: job_title
       label: Job Title
-      hint: null
+      hint: Your current title, such as Operations Manager or Senior Analyst
       type: text
       options: []
       required: false
     - id: 5
       name: role
-      label: Role
-      hint: null
+      label: Leadership Role?
+      hint: Do you manage people or set direction for your team or function?
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Prefer not to say
       required: false
     - id: 6
       name: department
-      label: Department
-      hint: null
+      label: Department or Area of Expertise
+      hint: The function you work in, such as sales, engineering, or logistics
       type: text
       options: []
       required: false
     - id: 7
       name: company
-      label: Company
-      hint: null
+      label: Company Name
+      hint: Optional - leave blank if you prefer to answer anonymously
       type: text
       options: []
       required: false
     - id: 8
       name: field_8
-      label: Field 8
-      hint: null
+      label: What trend is most reshaping your industry right now?
+      hint: Technology, regulation, customer behavior, costs - explain in two or three sentences
       type: text
+      options: []
+      required: true
+    - id: 9
+      name: contact_email
+      label: Email for Results
+      hint: Optional - we will send you the summary report when it is published
+      type: email
       options: []
       required: false

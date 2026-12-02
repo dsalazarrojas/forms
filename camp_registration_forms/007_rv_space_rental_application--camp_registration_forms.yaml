@@ -1,186 +1,137 @@
 inputSchema:
   type: object
   properties:
-    title: rv_space_rental_application
+    title: RV Space Rental Application
     pages:
     - id: 1
-      name: camp_registration_form
-      label: Registration Form
-      hint: null
+      name: applicant_name
+      label: Applicant Full Name
+      hint: The person applying to rent the RV space.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: lease_signing_form
-      label: Lease Signing
-      hint: null
+      name: applicant_email
+      label: Email Address
+      hint: Used for confirmation and communication about your application.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: applicant_phone
+      label: Phone Number
+      hint: Best number to reach you, including the area code.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: short_term_registration_form
-      label: Short Term Registration
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 4
-      name: long_term_registration_form
-      label: Long Term Registration
-      hint: null
-      type: select_multiple
+      name: rv_type
+      label: RV Type
+      hint: The kind of vehicle or trailer you will bring.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Class A motorhome
+      - Class B motorhome
+      - Class C motorhome
+      - Travel trailer
+      - Fifth wheel
+      - Pop-up camper
+      - Other
+      required: true
     - id: 5
-      name: background_checks_form
-      label: Background Checks
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: rv_length
+      label: RV Length
+      hint: Overall length in feet so the park can match you to a suitable site.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: tenant_info_form
-      label: Tenant Information
-      hint: null
+      name: vehicle_plate
+      label: RV License Plate
+      hint: The plate number of the RV or tow vehicle, if you have it handy.
       type: text
       options: []
       required: false
     - id: 7
-      name: lease_signing_info_form
-      label: Lease Signing Information
-      hint: null
-      type: text
+      name: occupants
+      label: Number of Occupants
+      hint: How many people will stay in the RV at this site.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: short_term_guest_form
-      label: Short Term Guest
-      hint: null
-      type: text
-      options: []
+      name: pets
+      label: Pets
+      hint: Let the park know if you are bringing pets.
+      type: select_one
+      options:
+      - No pets
+      - Dog
+      - Cat
+      - Multiple pets
       required: false
     - id: 9
-      name: long_term_guest_form
-      label: Long Term Guest
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: rental_type
+      label: Rental Type
+      hint: How long you plan to stay.
+      type: select_one
+      options:
+      - Short-term (nightly or weekly)
+      - Long-term (monthly or longer)
+      required: true
     - id: 10
-      name: background_checks_info_form
-      label: Background Checks Information
-      hint: null
-      type: text
+      name: arrival_date
+      label: Arrival Date
+      hint: The date you plan to arrive.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: lease_signed_form
-      label: Lease Signed
-      hint: null
-      type: text
+      name: departure_date
+      label: Departure Date
+      hint: The date you plan to leave, if you know it yet.
+      type: date
       options: []
       required: false
     - id: 12
-      name: lease_signed_info_form
-      label: Lease Signed Information
-      hint: null
-      type: text
-      options: []
+      name: site_preference
+      label: Site Preference
+      hint: What kind of site works best for your RV.
+      type: select_one
+      options:
+      - Pull-through
+      - Back-in
+      - Full hookups
+      - Water and electric only
+      - No preference
       required: false
     - id: 13
-      name: tenant_status_form
-      label: Tenant Status
-      hint: null
-      type: text
-      options: []
+      name: background_check_consent
+      label: Background Check Consent
+      hint: The park may ask for a background check as part of long-term applications. Review your local fair credit reporting requirements before asking for this consent.
+      type: select_one
+      options:
+      - I authorize a background check as part of this application
+      - I do not authorize a background check at this time
       required: false
     - id: 14
-      name: background_checks_status_form
-      label: Background Checks Status
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name and phone number of someone to contact in case of emergency.
       type: text
       options: []
       required: false
     - id: 15
-      name: lease_end_form
-      label: Lease End
-      hint: null
+      name: special_needs
+      label: Accessibility or Special Needs
+      hint: Any accessibility requirements or special requests for the site.
       type: text
       options: []
       required: false
     - id: 16
-      name: lease_end_info_form
-      label: Lease End Information
-      hint: null
+      name: signature
+      label: Applicant Signature (Typed Name)
+      hint: Type your full name to confirm the information above is accurate and that you have read the park's rental terms.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: short_term_status_form
-      label: Short Term Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: long_term_status_form
-      label: Long Term Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: long_term_status_form_2
-      label: Long Term Status 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: tenant_payment_form
-      label: Tenant Payment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: long_term_payment_form
-      label: Long Term Payment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: short_term_payment_form
-      label: Short Term Payment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: long_term_rental_form
-      label: Long Term Rental
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: short_term_rental_form
-      label: Short Term Rental
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: background_checks_form
-      label: Background Checks
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

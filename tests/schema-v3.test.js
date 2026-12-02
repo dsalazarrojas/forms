@@ -105,6 +105,7 @@ settings:
   password: plaintext-must-not-survive
   redirect_url: "https://example.com/thanks"
   redirect_delay_seconds: 3
+  stripe_payment_link: "https://buy.stripe.com/test_123"
   thank_you_message: "<p>Thanks.</p>"
   notify_owner_email: "owner@example.com"
 `;
@@ -117,6 +118,7 @@ test('schema v3 settings and question passthrough round-trip through the CLI pat
     duplicate_prevention: 'one_per_browser',
     redirect_url: 'https://example.com/thanks',
     redirect_delay_seconds: 3,
+    stripe_payment_link: 'https://buy.stripe.com/test_123',
     thank_you_message: '<p>Thanks.</p>',
     notify_owner_email: 'owner@example.com'
   });
@@ -147,6 +149,93 @@ test('schema v3 settings and passthrough round-trip through the browser codec pa
   assert.equal(reparsed.questions[2].calculate, parsed.questions[2].calculate);
 });
 
+test('upload metadata round-trips structurally through CLI and browser YAML paths', () => {
+  const uploadYaml = `title: Upload semantics
+pages:
+  - id: 1
+    name: attachment
+    label: Attachment
+    type: file
+    upload:
+      accept: ["application/pdf", "text/plain"]
+      max_bytes: 1048576
+    required: true
+  - id: 2
+    name: photo
+    label: Photo
+    type: image
+    upload:
+      accept: "image/png"
+      max_bytes: 2097152
+    required: false
+  - id: 3
+    name: recording
+    label: Recording
+    type: audio
+    upload:
+      accept: ["audio/mpeg"]
+      max_bytes: 3145728
+    required: false
+  - id: 4
+    name: clip
+    label: Clip
+    type: video
+    upload:
+      accept: ["video/mp4"]
+      max_bytes: 4194304
+    required: false
+`;
+  const expected = [
+    { accept: ['application/pdf', 'text/plain'], max_bytes: 1048576 },
+    { accept: 'image/png', max_bytes: 2097152 },
+    { accept: ['audio/mpeg'], max_bytes: 3145728 },
+    { accept: ['video/mp4'], max_bytes: 4194304 }
+  ];
+  const parsedCli = gic.parseYamlToForm(uploadYaml);
+  assert.deepEqual(parsedCli.questions.map(question => question.upload), expected);
+  const reparsedCli = gic.parseYamlToForm(gic.documentToYaml(parsedCli));
+  assert.deepEqual(reparsedCli.questions.map(question => question.upload), expected);
+
+  const codec = loadBrowserCodec();
+  const parsedBrowser = codec.parse(uploadYaml);
+  assert.equal(JSON.stringify(parsedBrowser.questions.map(question => question.upload)), JSON.stringify(expected));
+  const reparsedBrowser = codec.parse(codec.serialize(parsedBrowser, parsedBrowser.metadata));
+  assert.equal(JSON.stringify(reparsedBrowser.questions.map(question => question.upload)), JSON.stringify(expected));
+});
+
+test('payment metadata round-trips structurally through CLI and browser YAML paths', () => {
+  const paymentYaml = `title: Paid registration
+pages:
+  - id: 1
+    name: fee
+    label: Registration fee
+    type: payment
+    payment:
+      amount: 19.99
+      currency: USD
+    required: true
+  - id: 2
+    name: calculated_fee
+    label: Calculated fee
+    type: payment
+    payment:
+      amount_expression: "total * 1.2"
+      currency: eur
+    required: false
+`;
+  const parsedCli = gic.parseYamlToForm(paymentYaml);
+  assert.deepEqual(parsedCli.questions.map(question => question.payment), [
+    { amount: 19.99, currency: 'usd' },
+    { amount_expression: 'total * 1.2', currency: 'eur' }
+  ]);
+  const reparsedCli = gic.parseYamlToForm(gic.documentToYaml(parsedCli));
+  assert.deepEqual(reparsedCli.questions.map(question => question.payment), parsedCli.questions.map(question => question.payment));
+  const codec = loadBrowserCodec();
+  const parsedBrowser = codec.parse(paymentYaml);
+  const reparsedBrowser = codec.parse(codec.serialize(parsedBrowser, parsedBrowser.metadata));
+  assert.deepEqual(reparsedBrowser.questions.map(question => question.payment), parsedBrowser.questions.map(question => question.payment));
+});
+
 test('settings validation is closed, coerced, and defaults safely', () => {
   assert.deepEqual(schema.finalizeSettings(undefined), {
     close_at: null,
@@ -154,6 +243,7 @@ test('settings validation is closed, coerced, and defaults safely', () => {
     duplicate_prevention: 'off',
     redirect_url: '',
     redirect_delay_seconds: 3,
+    stripe_payment_link: '',
     thank_you_message: '',
     notify_owner_email: ''
   });
@@ -163,12 +253,14 @@ test('settings validation is closed, coerced, and defaults safely', () => {
     duplicate_prevention: 'invalid',
     redirect_delay_seconds: 99,
     redirect_url: 'javascript:alert(1)',
+    stripe_payment_link: 'https://example.com/not-stripe',
     password: 'secret'
   }), {
     response_limit: 12,
     duplicate_prevention: 'off',
     redirect_delay_seconds: 30,
-    redirect_url: ''
+    redirect_url: '',
+    stripe_payment_link: ''
   });
 });
 

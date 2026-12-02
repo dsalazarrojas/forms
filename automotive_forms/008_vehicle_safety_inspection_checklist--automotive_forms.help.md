@@ -1,28 +1,31 @@
-This form is used to document and store data about vehicle safety inspections. It is designed to ensure vehicles meet safety standards, reduce the risk of accidents and injuries. It's essential to complete this form accurately and thoroughly to maintain vehicle safety records. Please ensure that you are authorized to access the vehicle and that the vehicle's current ownership status is verified. Duplicate entries should not be created as they can cause confusion and data inconsistencies.</thinking>
+# Vehicle Safety Inspection Checklist - Help Guide
 
-# vehicle_safety_inspection_checklist - Help Guide
 ## Purpose
-The purpose of this form is to document and store data about vehicle safety inspections. It is designed to ensure vehicles meet safety standards and reduce the risk of accidents and injuries.
+This checklist documents a vehicle safety inspection and records whether key systems meet a basic safety standard. It is used by vehicle owners, drivers, or qualified inspectors logging a routine safety check before use, sale, or fleet operation. The form captures vehicle identity, inspection timing, inspector, pass/fail ratings for major systems, and an overall result.
 
 ## How To Complete This Form
-1. Review the form carefully and ensure that all required fields are filled out accurately.
-2. Ensure the vehicle's current ownership status is verified.
-3. Enter the correct information for the vehicle year.
-4. Enter the correct information for the vehicle make.
-5. Enter the correct information for the vehicle model.
-6. Select the date of the inspection.
-7. Select the time of the inspection.
+1. Enter the owner or driver name, vehicle year, make, model, and license plate.
+2. Record the inspection date and inspector name, then rate each system (brakes, tires and wheels, lights and signals) as Pass, Fail, or Needs Attention.
+3. Select the overall result, add inspector notes about any defects or repairs, and review before submitting.
 
 ## Field-by-Field Explanation
-
-* **vehicle_year** (`vehicle_year`, number, required/optional): Enter the year of the vehicle to be inspected.
-* **vehicle_make** (`vehicle_make`, text, required/optional): Enter the make of the vehicle to be inspected.
-* **vehicle_model** (`vehicle_model`, text, required/optional): Enter the model of the vehicle to be inspected.
-* **inspection_date** (`inspection_date`, date, required/optional): Select the date of the vehicle safety inspection.
-* **inspection_time** (`inspection_time`, time, required/optional): Select the time of the vehicle safety inspection.
+- **Vehicle Owner or Driver Name** (`vehicle_owner`, text, required): Person presenting the vehicle for inspection.
+- **Vehicle Year** (`vehicle_year`, number, required): Four-digit model year, e.g., 2019.
+- **Vehicle Make** (`vehicle_make`, text, required): Manufacturer name, e.g., Toyota.
+- **Vehicle Model** (`vehicle_model`, text, required): Model name, e.g., Camry.
+- **License Plate Number** (`license_plate`, text, optional): Current plate as displayed on the vehicle.
+- **Inspection Date** (`inspection_date`, date, required): Date the inspection was performed.
+- **Inspector Name** (`inspector_name`, text, required): Technician or inspector who performed the check.
+- **Brakes Condition** (`brakes_condition`, select_one, required): Condition of the braking system.
+- **Tires and Wheels Condition** (`tires_condition`, select_one, required): Tread, pressure, and wheel condition.
+- **Lights and Signals Condition** (`lights_condition`, select_one, required): Headlights, brake lights, and turn signals.
+- **Overall Inspection Result** (`overall_result`, select_one, required): Final outcome — pass, conditional pass, or fail.
+- **Inspector Notes** (`inspector_notes`, text, optional): Defects found, repairs needed, or follow-up actions.
 
 ## Tips
-* Review the form carefully before submission to ensure accuracy.
-* Ensure that all required fields are filled out.
-* Use this form for vehicle safety inspections only.
-* Do not create duplicate entries.
+- Inspect the vehicle in daylight and confirm ownership or authorization before starting.
+- Mark Needs Attention for items that are usable but should be repaired soon, and explain them in notes.
+- Keep a copy of the completed checklist with the vehicle record until the next inspection.
+
+## Before publishing
+This checklist is an internal inspection aid, not a government or regulatory safety certification — do not present it as proof of compliance with state inspection, emissions, or roadworthiness laws. Qualified inspection and any legally required certification must be performed separately by an authorized facility where applicable. Customize the system checks to match the vehicles you actually inspect, restrict access to inspection records, and set a retention period consistent with your policy.

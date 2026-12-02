@@ -1,61 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: event_listing_support_request
+    title: Event Listing Support Request
     pages:
     - id: 1
       name: event_name
       label: Event Name
-      hint: null
+      hint: The name of the event as it appears (or should appear) in our listings.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: event_date
       label: Event Date
-      hint: null
+      hint: The scheduled date of the event, so we can find it quickly.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: event_time
       label: Event Time
-      hint: null
+      hint: Only if the time matters to your issue, such as a wrong start time being displayed.
       type: time
       options: []
       required: false
     - id: 4
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: support_needs
-      label: Support Needs
-      hint: null
+      label: What Went Wrong
+      hint: Pick the closest match so your request reaches the right team.
+      type: select_one
+      options:
+      - Listing not appearing
+      - Wrong date, time, or venue shown
+      - Ticket or registration link broken
+      - Details need updating
+      - Duplicate listing
+      - Something else
+      required: true
+    - id: 5
+      name: description
+      label: Describe The Problem
+      hint: What you expected versus what you see, plus the listing's web address if you have it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
+      name: contact_name
+      label: Your Name
+      hint: Who we should reply to about this request.
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send updates while we work on the fix.
       type: email
       options: []
-      required: false
-    - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: description
-      label: Description
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional — only useful if your issue is urgent and easier explained by voice.
       type: text
       options: []
       required: false

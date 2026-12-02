@@ -1,51 +1,58 @@
 inputSchema:
   type: object
   properties:
-    title: coronavirus_self_declaration_borthwick_castle_travel_allowed
+    title: Borthwick Castle COVID-19 Travel Self-Declaration
     pages:
     - id: 1
-      name: contact_forms_form
-      label: contact_forms_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name as it appears on your booking or ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: coronavirus_self_declaration
-      label: covid_form
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: The email address where we can reach you if needed.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number where you can be reached during your stay.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: travel_allowed
-      label: travel_allowed
-      hint: null
+      required: true
+    - id: 4
+      name: arrival_date
+      label: Arrival Date
+      hint: The date you expect to arrive at Borthwick Castle.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: departure_date
+      label: Departure Date
+      hint: The date you expect to depart.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: accommodation_type
+      label: Accommodation Type
+      hint: The type of accommodation you are staying in.
       type: select_one
       options:
-      - 'yes'
-      - 'no'
-      required: false
-    - id: 4
-      name: travel_reason
-      label: travel_reason
-      hint: null
-      type: select_multiple
-      options:
-      - business
-      - family
-      - friend
-      - health
-      - holiday
-      - school
-      - sports
-      - social
-      - transport
-      required: false
-    - id: 5
-      name: travel_destination
-      label: travel_destination
-      hint: null
+      - Hotel Room
+      - Castle Suite
+      - Private Cottage
+      - Other
+      required: true
+    - id: 7
+      name: recent_travel_destinations
+      label: Recent Travel Destinations
+      hint: Select the regions you have visited in the last 14 days. Choose all that apply.
       type: select_multiple
       options:
       - UK
@@ -56,156 +63,61 @@ inputSchema:
       - Asia
       - Africa
       - Middle East
-      required: false
-    - id: 6
-      name: arrival_date
-      label: arrival_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: arrival_time
-      label: arrival_time
-      hint: null
-      type: time
-      options: []
+      - None Outside My Local Area
       required: false
     - id: 8
-      name: departure_date
-      label: departure_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: contact_address
-      label: contact_address
-      hint: null
-      type: select_multiple
-      options:
-      - flat
-      - mansion
-      - castle
-      - cottage
-      - bungalow
-      - apartment
-      - motel
-      - hotel
-      - hostel
-      - chalet
-      required: false
-    - id: 11
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: contact_form_submitted
-      label: contact_form_submitted
-      hint: null
+      name: travel_reason
+      label: Reason for Travel
+      hint: The main reason for your recent travel.
       type: select_one
       options:
-      - 'yes'
-      - 'no'
+      - Business
+      - Family
+      - Holiday
+      - Health
+      - Education
+      - Other
       required: false
-    - id: 15
-      name: travel_reason_other
-      label: travel_reason_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_number_other
-      label: contact_number_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: travel_destination_other
-      label: travel_destination_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_address_other
-      label: contact_address_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: note_other
-      label: note_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: note_note
-      label: note_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_phone_other
-      label: contact_phone_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: contact_email_other
-      label: contact_email_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_form_submitted_other
-      label: contact_form_submitted_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: travel_allowed_other
-      label: travel_allowed_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: travel_reason_other
-      label: travel_reason_other
-      hint: null
+    - id: 9
+      name: experiencing_symptoms
+      label: Are You Experiencing COVID-19 Symptoms?
+      hint: For example fever, cough, sore throat, or loss of taste or smell.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: recently_test_positive
+      label: Have You Tested Positive in the Last 10 Days?
+      hint: Include any positive test result, whether PCR, lateral flow, or other.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 11
+      name: recent_close_contact
+      label: Close Contact With a Positive Case?
+      hint: Have you been in close contact with someone who tested positive for COVID-19 in the last 14 days?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 12
+      name: travel_permitted
+      label: I Confirm I Am Permitted to Travel
+      hint: Confirm that you are permitted to travel to Borthwick Castle under current public health guidance.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other details you want the castle team to know before your arrival.
       type: text
       options: []
       required: false

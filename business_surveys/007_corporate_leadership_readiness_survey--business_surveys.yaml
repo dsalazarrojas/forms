@@ -1,265 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_leadership_readiness_survey
+    title: Corporate Leadership Readiness Survey
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: rater_role
+      label: Your Role
+      hint: Which best describes your relationship to the person being rated?
+      type: select_one
+      options:
+      - Self Assessment
+      - Direct Manager
+      - Peer
+      - Direct Report
+      - HR Representative
+      - Other
+      required: true
     - id: 2
+      name: leadership_readiness
+      label: Overall Leadership Readiness
+      hint: Rate overall readiness for a leadership role from 1 (not ready) to 5 (fully ready).
+      type: number
+      options: []
+      required: true
+    - id: 3
       name: executive_sponsorship
       label: Executive Sponsorship
-      hint: null
+      hint: Leadership visibly supports this person's development as a leader.
       type: select_one
       options:
       - Strongly Agree
       - Agree
+      - Neutral
       - Disagree
       - Strongly Disagree
-      - Unsure
       - Not Applicable
-      required: false
-    - id: 3
-      name: leadership_potential
-      label: Leadership Potential
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: strengths_development_needs
-      label: Strengths Development Needs
-      hint: null
+      name: strengths
+      label: Key Strengths
+      hint: Which strengths does this person demonstrate most clearly? Select all that apply.
       type: select_multiple
       options:
-      - Leadership
+      - Strategic Thinking
       - Communication
       - Collaboration
       - Problem Solving
       - Adaptability
-      required: false
+      - Decision Making
+      - Emotional Intelligence
+      - Other
+      required: true
     - id: 5
-      name: feedback
-      label: Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: executive_sponsorship
-      label: Executive Sponsorship
-      hint: null
+      name: development_needs
+      label: Priority Development Areas
+      hint: Which areas would benefit most from development? Select all that apply.
       type: select_multiple
       options:
-      - Strongly Agree
-      - Agree
-      - Disagree
-      - Strongly Disagree
-      - Unsure
+      - Strategic Thinking
+      - Communication
+      - Collaboration
+      - Problem Solving
+      - Adaptability
+      - Decision Making
+      - Emotional Intelligence
+      - Delegation
+      - Other
+      required: true
+    - id: 6
+      name: coaching_support
+      label: Coaching And Mentorship
+      hint: How much coaching or mentorship support is currently available to this person?
+      type: select_one
+      options:
+      - Extensive Support
+      - Some Support
+      - Minimal Support
+      - No Support
       - Not Applicable
-      required: false
+      required: true
     - id: 7
-      name: coaching
-      label: Coaching
-      hint: null
+      name: feedback
+      label: Supporting Feedback
+      hint: Share specific examples or comments that support your ratings above.
       type: text
       options: []
       required: false
     - id: 8
-      name: feedback_2
-      label: Feedback
-      hint: null
-      type: email
+      name: recommended_actions
+      label: Recommended Actions
+      hint: What actions or support would help this person reach full readiness?
+      type: text
       options: []
       required: false
     - id: 9
-      name: development_needs
-      label: Development Needs
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: strengths
-      label: Strengths
-      hint: null
-      type: select_one
-      options:
-      - Strongly Agree
-      - Agree
-      - Disagree
-      - Unsure
-      - Neutral
-      - Not Applicable
-      required: false
-    - id: 11
-      name: weaknesses
-      label: Weaknesses
-      hint: null
-      type: select_multiple
-      options:
-      - Strongly Agree
-      - Agree
-      - Disagree
-      - Unsure
-      - Neutral
-      - Not Applicable
-      required: false
-    - id: 12
-      name: development_needs_2
-      label: Development Needs 2
-      hint: null
-      type: select_multiple
-      options:
-      - Strongly Agree
-      - Agree
-      - Disagree
-      - Unsure
-      - Neutral
-      - Not Applicable
-      required: false
-    - id: 13
-      name: strengths_2
-      label: Strengths 2
-      hint: null
-      type: select_one
-      options:
-      - Strongly Agree
-      - Agree
-      - Disagree
-      - Unsure
-      - Neutral
-      - Not Applicable
-      required: false
-    - id: 14
-      name: coaching_2
-      label: Coaching 2
-      hint: null
+      name: submitted_by
+      label: Submitted By
+      hint: Optional. Your name, if you would like a follow-up conversation about your responses.
       type: text
-      options: []
-      required: false
-    - id: 15
-      name: feedback_3
-      label: Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: executive_sponsorship_2
-      label: Executive Sponsorship 2
-      hint: null
-      type: select_multiple
-      options:
-      - Strongly Agree
-      - Agree
-      - Disagree
-      - Strongly Disagree
-      - Unsure
-      - Not Applicable
-      required: false
-    - id: 17
-      name: coaching_3
-      label: Coaching 3
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: development_needs_3
-      label: Development Needs 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: strengths_3
-      label: Strengths 3
-      hint: null
-      type: select_one
-      options:
-      - Strongly Agree
-      - Agree
-      - Disagree
-      - Unsure
-      - Neutral
-      - Not Applicable
-      required: false
-    - id: 20
-      name: weaknesses_2
-      label: Weaknesses 2
-      hint: null
-      type: select_multiple
-      options:
-      - Strongly Agree
-      - Agree
-      - Disagree
-      - Unsure
-      - Neutral
-      - Not Applicable
-      required: false
-    - id: 21
-      name: development_needs_4
-      label: Development Needs 4
-      hint: null
-      type: select_multiple
-      options:
-      - Strongly Agree
-      - Agree
-      - Disagree
-      - Unsure
-      - Neutral
-      - Not Applicable
-      required: false
-    - id: 22
-      name: coaching_4
-      label: Coaching 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: feedback_4
-      label: Feedback
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: executive_sponsorship_3
-      label: Executive Sponsorship 3
-      hint: null
-      type: select_multiple
-      options:
-      - Strongly Agree
-      - Agree
-      - Disagree
-      - Strongly Disagree
-      - Unsure
-      - Not Applicable
-      required: false
-    - id: 25
-      name: coaching_5
-      label: Coaching 5
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 26
-      name: feedback_5
-      label: Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 27
-      name: development_needs
-      label: Development Needs 5
-      hint: null
-      type: number
       options: []
       required: false

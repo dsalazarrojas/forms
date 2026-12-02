@@ -1,25 +1,30 @@
-# self_assessment_form - Help Guide
+# Personal Self-Assessment Form - Help Guide
+
 ## Purpose
-The self_assessment_form is a tool used for users to provide their personal details and thoughts on a particular topic or situation.
+
+This form is a personal reflection tool for reviewing your strengths, growth areas, and progress toward goals over a recent period. It is used by employees, students, or program participants — either for private development or as preparation for a coaching or review conversation. It collects who you are, the context you are reflecting on, and your own view of what went well and what to work on next.
 
 ## How To Complete This Form
-To complete this form, simply follow the steps below:
-- Go through each page and fill in the required fields.
-- For fields marked as "required", make sure to provide accurate and complete information.
-- For fields not marked as "required", you can leave them blank if they don't apply to your situation.
+
+Start with your name and the role or period you are assessing, then describe your key strengths and areas for growth with brief examples. Rate your progress toward the goals you set, and use the support and reflection fields to note what would help you going forward. Be specific and honest — generic answers make the follow-up conversation less useful.
 
 ## Field-by-Field Explanation
-- **Title** (`self_assessment_form`, text): This is the title of the form. It's a descriptive field to help identify the form.
-- **Page 1: self_assessment_form_page_1** (note, required: false): This page is a general section for providing information.
-- **Page 2: self_assessment_form_page_2** (note, required: false): This page also serves a general purpose, similar to page 1.
-- **Page 3: self_assessment_form_page_3** (date, required: false): This field is for entering a date. Please enter a date in the correct format (YYYY-MM-DD).
-- **Page 4: self_assessment_form_page_4** (time, required: false): This field is for selecting a time of day. Please select a time from the provided options.
-- **Page 5: self_assessment_form_page_5** (email, required: false): This is a field for entering an email address. Please ensure it's a valid email address.
-- **Page 6: self_assessment_form_page_6** (text, required: false): This is a text field for providing more details.
-- **Page 7: self_assessment_form_page_7** (text, required: false): Similar to page 6, this is another text field for providing more details.
-- **Page 8: self_assessment_form_page_8** (number, required: false): This field is for entering a number.
+
+* **About This Self-Assessment** (`intro_note`, note): Context that this is a reflection exercise, not a graded test.
+* **Your Name** (`full_name`, text, required): The person completing the assessment.
+* **Role or Context for This Assessment** (`role_or_context`, text, required): The job, course, or period you are reflecting on.
+* **Period Covered** (`assessment_period`, text, optional): The timeframe, for example January to March 2024.
+* **What are your key strengths in this role or period?** (`strengths`, text, required): Two or three strengths with examples.
+* **What areas would you like to improve?** (`areas_for_growth`, text, required): One or two growth areas and what makes them challenging.
+* **Progress Toward Your Goals** (`goals_progress`, select_one, required): From exceeded goals to needing to reset.
+* **What support or resources would help you next?** (`support_needed`, text, optional): Training, feedback, tools, or other support.
+* **Overall Reflection** (`overall_reflection`, text, optional): Any additional thoughts and next steps.
+
+## Before Publishing
+
+Decide and communicate whether this self-assessment is private to the individual, shared with a manager or instructor, or stored as part of a review record — and limit access accordingly. Make clear that the self-rating is a personal perspective, not a formal performance rating or promotion decision, so expectations stay aligned. Do not collect sensitive personal data beyond what the reflection requires, and give respondents a retention window for their submissions.
 
 ## Tips
-- Please make sure to double-check your input before submitting the form.
-- If you need help or have any questions, feel free to contact the form owner or administrator.
-- You can always ask for assistance if you're unsure about any field or process.
+
+* Complete the form shortly after the period it covers while examples are still fresh.
+* If you use it before a review meeting, ask the participant to bring one concrete example for each strength and growth area they list.

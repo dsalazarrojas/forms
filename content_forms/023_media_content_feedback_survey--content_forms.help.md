@@ -1,27 +1,18 @@
-# Media Content Feedback Survey - Help Guide
-
 ## Purpose
-The Media Content Feedback Survey is a form designed to collect opinions and suggestions from users about the quality and relevance of media content provided.
 
-## How To Complete This Form
-To complete this form, simply follow these steps:
+This survey collects viewer and reader opinions on a specific piece of media content, such as an article, video, or podcast. Editors, content teams, and social media managers use the answers to understand what is working and what to improve. It gathers the content's title and type, your relevance and quality ratings, and any specific suggestions you want to share.
 
-1. Read the instructions carefully and confirm that this form is not a duplicate or redundant effort.
-2. Select whether the content is relevant to your interests.
-3. Provide your honest opinion of the content's title.
-4. Give a detailed description of the content.
-5. Share your thoughts and suggestions about the content.
-6. Rate the content's quality as 'Good', 'Fair', or 'Poor'.
-7. Enter your email address for us to contact you if needed.
-8. Provide your contact phone number (optional, but helps us get in touch with you).
+## How to fill out this survey
 
-## Field-by-Field Explanation
+- **Content Title** — Enter the title of the article, video, or post you are reviewing.
+- **Content Type** — Select what kind of content this is.
+- **Topic** — Briefly describe what the content is about.
+- **How Relevant Is This Content to You?** — Choose the option that best matches how useful the topic is to you.
+- **How Would You Rate the Overall Quality?** — Rate the content from excellent to poor.
+- **What Would You Improve?** — Optional. Share specific suggestions about accuracy, length, tone, or topics you would like covered.
+- **Would You Recommend This Content to Others?** — Select how likely you are to share or recommend it.
+- **Email** — Optional. Add your email only if you are open to a follow-up about your feedback.
 
-* **Survey Title** (`survey_title`, text, required): Enter a brief title to identify the content you are providing feedback on.
-* **Is the content relevant to your interests?** (`media`, select_multiple, required): Select all that apply to describe how relevant the content is to you.
-* **Content Title** (`title`, text, required): Provide a detailed and accurate description of the content's title.
-* **Content Description** (`content`, text, required): Write a detailed description of the content itself.
-* **Feedback** (`feedback`, text, required): Share your thoughts and suggestions about the content.
-* **Content Quality** (`rating`, select_one, required): Rate the content's quality as 'Good', 'Fair', or 'Poor'.
-* **Email** (`email`, email, required): Enter a valid email address for us to contact you if needed.
-* **Contact Phone Number** (`phone`, text, optional): Enter your contact phone number (optional, but helps us get in touch with you).
+## Before publishing
+
+Before publishing this survey, decide how you will respond to feedback and who will review the results. If you ask for email addresses, make clear in the survey description why you need them and how you will use them, and keep them covered by your privacy policy. Consider linking to the specific content you want reviewed so respondents review the right piece. Remove or adjust the relevance and quality scales if they do not match how your team categorizes feedback.

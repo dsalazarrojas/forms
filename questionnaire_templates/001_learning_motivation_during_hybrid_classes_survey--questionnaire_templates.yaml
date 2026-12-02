@@ -4,216 +4,138 @@ inputSchema:
     title: Learning Motivation During Hybrid Classes Survey
     pages:
     - id: 1
-      name: survey_title
-      label: Survey Title
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: role
+      label: Your Role
+      hint: Select the role that best describes you
+      type: select_one
+      options:
+      - Student
+      - Parent or Guardian
+      - Teacher or Instructor
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: grade_level
+      label: Grade or Course Level
+      hint: Select the grade or course level this survey is about
+      type: select_one
+      options:
+      - Elementary
+      - Middle School
+      - High School
+      - University or College
+      - Professional or Continuing Education
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: hybrid_format
+      label: Hybrid Format Experienced
+      hint: Select the hybrid format you participated in
+      type: select_one
+      options:
+      - Alternating In-Person and Online Days
+      - Simultaneous In-Person and Online (HyFlex)
+      - Mostly Online with Occasional In-Person Sessions
+      - Other
+      required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: motivation_overall
+      label: Overall Motivation During Hybrid Classes
+      hint: Select how motivated you felt during hybrid classes compared to fully in-person classes
+      type: select_one
+      options:
+      - Much More Motivated
+      - Somewhat More Motivated
+      - About the Same
+      - Somewhat Less Motivated
+      - Much Less Motivated
+      required: true
     - id: 5
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
+      name: motivation_factors
+      label: What most influenced your motivation?
+      hint: Select all factors that affected your motivation
+      type: select_multiple
+      options:
+      - Flexibility of Schedule and Location
+      - Interaction with Peers
+      - Interaction with Instructor
+      - Quality of Online Materials
+      - Technology and Internet Reliability
+      - Home Learning Environment
+      - Assessment and Feedback Methods
+      - Other
       required: false
     - id: 6
-      name: question1
-      label: Question 1
-      hint: null
+      name: engagement_online
+      label: Engagement During Online Sessions
+      hint: Select how engaged you felt during the online portions
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - Very Engaged
+      - Somewhat Engaged
+      - Neutral
+      - Somewhat Disengaged
+      - Very Disengaged
+      required: true
     - id: 7
-      name: question2
-      label: Question 2
-      hint: null
-      type: select_multiple
+      name: engagement_inperson
+      label: Engagement During In-Person Sessions
+      hint: Select how engaged you felt during the in-person portions
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - Very Engaged
+      - Somewhat Engaged
+      - Neutral
+      - Somewhat Disengaged
+      - Very Disengaged
+      required: true
     - id: 8
-      name: question3
-      label: Question 3
-      hint: Optional
-      type: text
-      options: []
+      name: biggest_challenge
+      label: Biggest Challenge with Hybrid Learning
+      hint: Select the challenge that affected you most, or choose None
+      type: select_one
+      options:
+      - Staying Focused or Self-Disciplined
+      - Technical Issues
+      - Communication with Instructor or Peers
+      - Balancing Schedules
+      - Understanding Expectations
+      - None — No Major Challenge
       required: false
     - id: 9
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
+      name: what_helped
+      label: What most helped you stay motivated?
+      hint: Select all strategies or supports that helped you
+      type: select_multiple
+      options:
+      - Clear Goals and Deadlines
+      - Regular Feedback from Instructor
+      - Group Work or Peer Support
+      - Interactive Online Activities
+      - Flexible Deadlines
+      - Family or Caregiver Support
+      - Other
       required: false
     - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: question4
-      label: Question 4
-      hint: null
+      name: preferred_format
+      label: Preferred Learning Format Going Forward
+      hint: Select your preferred format for future classes
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - Fully In-Person
+      - Fully Online
+      - Hybrid (mix of both)
+      - No Preference
+      required: true
+    - id: 11
+      name: suggestions
+      label: Suggestions for Improving Hybrid Classes
+      hint: Share any ideas that would improve motivation or learning in hybrid classes (optional)
+      type: text
+      options: []
       required: false
     - id: 12
-      name: question5
-      label: Question 5
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 13
-      name: question6
-      label: Question 6
-      hint: Optional
-      type: text
+      name: contact_email
+      label: Contact Email (Optional)
+      hint: Enter your email only if you are willing to be contacted for follow-up research
+      type: email
       options: []
-      required: false
-    - id: 14
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: question7
-      label: Question 7
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 17
-      name: question8
-      label: Question 8
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 18
-      name: question9
-      label: Question 9
-      hint: Optional
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: question10
-      label: Question 10
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 20
-      name: question11
-      label: Question 11
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 21
-      name: question12
-      label: Question 12
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 22
-      name: question13
-      label: Question 13
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 23
-      name: question14
-      label: Question 14
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 24
-      name: question15
-      label: Question 15
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 25
-      name: question16
-      label: Question 16
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
       required: false

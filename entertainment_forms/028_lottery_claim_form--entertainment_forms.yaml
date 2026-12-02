@@ -1,127 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: lottery_claim_form
+    title: Lottery Claim Form
     pages:
     - id: 1
-      name: submitter_details
-      label: Claimant Information
-      hint: null
+      name: claimant_name
+      label: Full Name
+      hint: Enter the name of the person claiming the prize, exactly as it should appear on claim documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: ticket_info
-      label: Ticket Details
-      hint: null
+      name: claimant_email
+      label: Email Address
+      hint: Enter your email so we can send you updates about your claim.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: claimant_phone
+      label: Phone Number
+      hint: Enter a phone number where the claims team can reach you.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: win_confirmation
-      label: Winner Confirmation
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: win_date
-      label: Win Date
-      hint: null
+      name: ticket_number
+      label: Ticket Number
+      hint: Enter the number printed on your winning ticket.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: draw_date
+      label: Draw Date
+      hint: Select the date of the draw your ticket won.
       type: date
       options: []
-      required: false
-    - id: 5
-      name: win_amount
-      label: Win Amount
-      hint: null
+      required: true
+    - id: 6
+      name: prize_amount
+      label: Prize Amount Claimed
+      hint: Enter the amount of the prize you believe you have won.
       type: number
       options: []
-      required: false
-    - id: 6
-      name: ticket_id
-      label: Ticket ID
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 7
-      name: ticket_type
-      label: Ticket Type
-      hint: null
+      name: prize_category
+      label: Prize Category
+      hint: Select the category that matches your winning combination.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Match 3
+      - Match 4
+      - Match 5
+      - Match 5 plus Bonus
+      - Jackpot
+      - Other
+      required: true
     - id: 8
-      name: claim_details
-      label: Claim Details
-      hint: null
+      name: purchase_location
+      label: Ticket Purchase Location
+      hint: Enter where the ticket was purchased, for example the retailer name and city.
       type: text
       options: []
       required: false
     - id: 9
-      name: confirmation
-      label: Confirmation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: purchase_date
+      label: Purchase Date
+      hint: Select the date the ticket was purchased, if you know it.
+      type: date
+      options: []
       required: false
     - id: 10
-      name: submitter_confirmation
-      label: Submitter Confirmation
-      hint: null
+      name: claim_method
+      label: Preferred Claim Method
+      hint: Select how you would like to receive the prize if your claim is approved.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - In person
+      - By mail
+      - By bank transfer
+      required: true
     - id: 11
-      name: submit
-      label: Submit
-      hint: null
-      type: select_multiple
+      name: id_document_type
+      label: Identity Document Type
+      hint: Select the identity document you will use to verify your identity.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Driver's license
+      - Passport
+      - National ID
+      - Other
+      required: true
     - id: 12
-      name: submitter_details
-      label: Submitter Details
-      hint: null
+      name: id_document_number
+      label: Identity Document Number
+      hint: Enter the number shown on your identity document for verification.
       type: text
       options: []
       required: false
     - id: 13
-      name: submitter_info
-      label: Submitter Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: declaration
+      label: Claim Declaration
+      hint: Confirm that the information you provided is accurate and that the ticket belongs to you.
+      type: select_one
+      options:
+      - I confirm this is accurate
+      - I do not confirm
+      required: true
     - id: 14
-      name: submitter_contact
-      label: Submitter Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else the claims team should know about your claim.
       type: text
       options: []
       required: false

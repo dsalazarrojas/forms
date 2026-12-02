@@ -1,44 +1,33 @@
-<thinking>...
-The purpose of this form is to collect essential client information, including personal details, service preferences, appointment scheduling, and payment particulars. This form ensures that both the client and staff are aware of the agreed-upon services, appointment timing, and payment methods, promoting transparency and efficiency in the lash lift and tint process.
+# Lash Lift & Tint Consent - Help Guide
 
-Before proceeding, ensure that you are completing this form for the correct purpose and that the information is accurate. If you have previously completed this form, please ensure that the information is up-to-date and reflects any changes in your appointment or service requirements.
-
-This form has multiple pages with various fields, but do not worry; each step is designed to be clear and straightforward. Please refer to the following sections for detailed guidance on how to complete this form.
-
-## Lash Lift & Tint Consent - Help Guide
 ## Purpose
+
+This consent form is completed by the client before receiving a lash lift and/or tint service. It records the client's name and contact details, the services being booked, the appointment date and time, the cost and payment method, and any medical considerations the technician should know. The signatures confirm that the client has been informed about the service and has agreed to receive it.
+
 ## How To Complete This Form
+
+1. Enter your **Client Name**, and your **Email Address** and **Phone Number** if you would like reminders.
+2. Select the **Services** you are booking.
+3. Set the **Appointment Date**, **Appointment Time**, and expected **Appointment Duration**.
+4. Enter the **Service Cost** and select your **Payment Method**.
+5. Note any **Medical Considerations**, such as eye sensitivities or allergies.
+6. Sign as the **Client**, then the technician signs as **Staff**, and submit.
+
 ## Field-by-Field Explanation
 
-### Client Info (Page 1)
-* **Client Info** (`client_info`, `text`, required: false): Please provide your name, phone number, and email address to contact you regarding your appointment and any changes or updates.
-### Services (Page 1)
-* **Services** (`services`, `select_multiple`, required: false): Choose the lash lift and/or tint services you would like to book. You can select multiple services by holding down the Ctrl key (or Command key on Mac) while clicking on the options.
-### Contact Info (Page 1)
-* **Contact Info** (`contact_info`, `email`, required: false): Enter your email address where you can be reached for appointment reminders and updates.
-### Services (Page 2)
-* **Services** (`services`, `select_multiple`, required: false): Confirm or modify your service selection from the previous page.
-### Appointment Time (Page 3)
-* **Appointment Time** (`appointment_time`, `time`, required: false): Choose a time for your appointment, taking into account that the lash lift and tint process may take approximately <time> minutes.
-### Appointment Date (Page 3)
-* **Appointment Date** (`appointment_date`, `date`, required: false): Select a date for your appointment. Ensure that this date is accurate to avoid any conflicts with other clients or staff availability.
-### Appointment Time (Page 3)
-* **Appointment Time** (`appointment_time`, `time`, required: false): Confirm the time for your appointment as selected on the previous page.
-### Appointment Duration (Page 3)
-* **Appointment Duration** (`appointment_duration`, `number`, required: false): Please confirm the duration of your appointment, typically 30 minutes or more for lash lift and tint services.
-### Payment Details (Page 4)
-* **Payment Details** (`payment_details`, `text`, required: false): Provide any relevant payment information, such as payment method or additional payment requirements.
-### Service Cost (Page 4)
-* **Service Cost** (`service_cost`, `number`, required: false): Enter the estimated or actual cost for your selected services. This may vary based on your choices.
-### Payment Method (Page 4)
-* **Payment Method** (`payment_method`, `select_multiple`, required: false): Specify your preferred payment method, such as cash, credit, or debit.
-### Client Signature (Page 5)
-* **Client Signature** (`client_signature`, `note`, required: false): Please sign this form to confirm that you have reviewed and agreed upon the details provided. This is an essential step to ensure your appointment is processed correctly.
-### Staff Signature (Page 5)
-* **Staff Signature** (`staff_signature`, `note`, required: false): Our staff member will sign this form to confirm they have received your agreement and understand their responsibilities for your appointment.
+* **Client Name** (Required): Your full name.
+* **Email Address** (Optional): Your email for appointment reminders and updates.
+* **Phone Number** (Optional): A phone number where you can be reached about your appointment.
+* **Services** (Required): Select the service or services you are booking.
+* **Appointment Date** (Required): The date of your appointment.
+* **Appointment Time** (Required): The time of your appointment.
+* **Appointment Duration** (Optional): The expected length of the appointment, in minutes.
+* **Service Cost** (Optional): The cost of the selected services.
+* **Payment Method** (Required): How you plan to pay.
+* **Medical Considerations** (Required): Any eye sensitivities, allergies, or health conditions the technician should know before the procedure.
+* **Client Signature** (Required): Your signature consenting to the lash lift and/or tint service.
+* **Staff Signature** (Required): The technician's signature confirming consent was obtained.
 
-## Tips
+## Before Publishing
 
-* If you have any questions or concerns regarding the form, please don't hesitate to ask your staff member for assistance.
-* Ensure that the information provided is accurate and up-to-date to avoid any issues with your appointment or payment processing.
-* If you need to make changes to your appointment, kindly inform your staff member as soon as possible to accommodate your requirements.
+Have this consent form reviewed by the owner or a qualified technician, and verify it reflects the actual risks and aftercare of your lash lift and tint procedure. Use the **Medical Considerations** field to screen for contraindications such as allergies or eye conditions, and follow your state or local regulations on cosmetic services and liability. This form records consent — it does not replace a health assessment or promise that complications cannot occur, so do not present it as medical clearance. Keep signed consent forms on file for the period your business policy requires.

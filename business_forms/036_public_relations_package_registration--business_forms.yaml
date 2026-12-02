@@ -1,203 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: public_relations_package_registration
+    title: Public Relations Package Registration
     pages:
     - id: 1
-      name: form_header
-      label: public_relations_package_registration
-      hint: null
-      type: note
+      name: first_name
+      label: First Name
+      hint: Enter your first name
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: prospect_first_name
-      label: first_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter your last name
       type: text
       options: []
       required: true
     - id: 3
-      name: prospect_last_name
-      label: last_name
-      hint: null
+      name: company
+      label: Company or Organization
+      hint: Enter your company or organization name
       type: text
       options: []
       required: true
     - id: 4
-      name: company
-      label: company
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter your work email address
+      type: email
       options: []
       required: true
     - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: phone
+      label: Phone Number
+      hint: Enter your phone number
+      type: text
       options: []
       required: true
     - id: 6
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
+      name: package
+      label: PR Package
+      hint: Select the public relations package you are interested in
+      type: select_one
+      options:
+      - Starter — press release and media list
+      - Growth — media outreach and coverage tracking
+      - Premium — full campaign with events and content
+      - Custom — describe your needs below
       required: true
     - id: 7
-      name: package_type
-      label: package_type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 8
-      name: package_details
-      label: package_details
-      hint: null
+      name: campaign_goals
+      label: Campaign Goals
+      hint: Briefly describe your PR goals and target audience
       type: text
       options: []
       required: true
+    - id: 8
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: When would you like the campaign to begin?
+      type: date
+      options: []
+      required: false
     - id: 9
-      name: campaign_date
-      label: campaign_date
-      hint: null
-      type: date
-      options: []
-      required: true
+      name: campaign_duration
+      label: Expected Campaign Duration
+      hint: Select the expected duration of the campaign
+      type: select_one
+      options:
+      - One-time project
+      - 1-3 months
+      - 3-6 months
+      - 6+ months / ongoing
+      required: false
     - id: 10
-      name: campaign_time
-      label: campaign_time
-      hint: null
-      type: time
-      options: []
-      required: true
+      name: budget_range
+      label: Budget Range
+      hint: Select your estimated budget for this package
+      type: select_one
+      options:
+      - Under $1,000
+      - $1,000 - $5,000
+      - $5,000 - $15,000
+      - Over $15,000
+      - Prefer not to say
+      required: false
     - id: 11
-      name: follow_up_date
-      label: follow_up_date
-      hint: null
-      type: date
-      options: []
+      name: follow_up_method
+      label: Preferred Contact Method
+      hint: How should we follow up with you?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either email or phone
       required: true
     - id: 12
       name: follow_up_time
-      label: follow_up_time
-      hint: null
-      type: time
-      options: []
-      required: true
+      label: Best Time to Contact
+      hint: Select the best time to reach you
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - No preference
+      required: false
     - id: 13
-      name: campaign_duration
-      label: campaign_duration
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: referral_source
+      label: How Did You Hear About Us?
+      hint: Select how you learned about our PR services
+      type: select_one
+      options:
+      - Referral
+      - Search engine
+      - Social media
+      - Event or publication
+      - Other
+      required: false
     - id: 14
-      name: package_status
-      label: package_status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: true
-    - id: 15
-      name: campaign_status
-      label: campaign_status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: true
-    - id: 16
-      name: follow_up_method
-      label: follow_up_method
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      required: false
-    - id: 17
-      name: follow_up_details
-      label: follow_up_details
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details about your campaign or requirements
       type: text
-      options: []
-      required: false
-    - id: 18
-      name: campaign_notes
-      label: campaign_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: next_follow_up_date
-      label: next_follow_up_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: next_follow_up_time
-      label: next_follow_up_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: next_follow_up_method
-      label: next_follow_up_method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 22
-      name: next_follow_up_details
-      label: next_follow_up_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: follow_up_contact_name
-      label: follow_up_contact_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: follow_up_contact_phone
-      label: follow_up_contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: follow_up_contact_email
-      label: follow_up_contact_email
-      hint: null
-      type: email
       options: []
       required: false

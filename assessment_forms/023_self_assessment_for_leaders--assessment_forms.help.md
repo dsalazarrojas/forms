@@ -1,44 +1,32 @@
-# self-assessment-for-leaders - Help Guide
+# Self Assessment for Leaders - Help Guide
+
 ## Purpose
-This form is designed to help leaders reflect on their skills and performance in various areas, aiding in self-awareness and self-improvement.
+
+This self assessment helps leaders reflect on their strengths, communication, decision making, and team development. It is completed by managers, team leads, or supervisors for personal growth, coaching conversations, or development planning. The form collects perceptions and examples to guide reflection, not to produce a final performance score on its own.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Answer the questions truthfully and to the best of your ability.
-2. Be specific in your answers, providing details and examples when possible.
-3. Review each question carefully and take note of any areas where you'd like to improve or focus on.
+1. Optionally enter your name and role, then choose the leadership style that best describes you.
+2. Rate yourself on vision, communication, team development, and decision making, using the 1–5 scales.
+3. Describe your strengths, the areas you want to improve, a recent challenge, feedback you have received, and your development goals. Add what support would help, then submit.
 
 ## Field-by-Field Explanation
 
-* **skills-evaluated** (Select Multiple, Optional): Select all the skills that you evaluate yourself in this area.
-* **skills-evaluated-answers** (Text, Optional): Provide a brief explanation of your self-evaluation of the selected skills.
-* **first-questions** (Text, Optional): Answer the first set of questions truthfully and to the best of your ability.
-* **first-questions-answers** (Text, Optional): Provide a brief explanation of your answers to the first set of questions.
-* **skills-evaluated-two** (Select One, Optional): Select the answer that best reflects your self-evaluation of this area.
-* **first-questions-two** (Text, Optional): Answer the second set of questions truthfully and to the best of your ability.
-* **first-questions-two-answers** (Text, Optional): Provide a brief explanation of your answers to the second set of questions.
-* **leadership-style** (Select One, Optional): Select the answer that best reflects your leadership style.
-* **leadership-style-answers** (Text, Optional): Provide a brief explanation of your leadership style.
-* **feedback-1** (Text, Optional): Share any additional feedback or thoughts you have about your performance or areas for improvement.
-* **feedback-2** (Text, Optional): Share any additional feedback or thoughts you have about your performance or areas for improvement.
-* **feedback-3** (Text, Optional): Share any additional feedback or thoughts you have about your performance or areas for improvement.
-* **feedback-4** (Text, Optional): Share any additional feedback or thoughts you have about your performance or areas for improvement.
-* **feedback-5** (Text, Optional): Share any additional feedback or thoughts you have about your performance or areas for improvement.
-* **feedback-6** (Text, Optional): Share any additional feedback or thoughts you have about your performance or areas for improvement.
-* **feedback-7** (Text, Optional): Share any additional feedback or thoughts you have about your performance or areas for improvement.
-* **feedback-8** (Text, Optional): Share any additional feedback or thoughts you have about your performance or areas for improvement.
-* **feedback-9** (Text, Optional): Share any additional feedback or thoughts you have about your performance or areas for improvement.
-* **feedback-10** (Text, Optional): Share any additional feedback or thoughts you have about your performance or areas for improvement.
-* **first-questions-three** (Text, Optional): Answer the third set of questions truthfully and to the best of your ability.
-* **first-questions-four** (Text, Optional): Answer the fourth set of questions truthfully and to the best of your ability.
-* **first-questions-four-answers** (Text, Optional): Provide a brief explanation of your answers to the fourth set of questions.
-* **next-page** (Text, Optional): This field is not used in this form.
-* **last-questions** (Select One, Optional): Select the answer that best reflects your self-evaluation of this area.
-* **last-questions-answers** (Text, Optional): Provide a brief explanation of your answers to the last set of questions.
-* **last-questions-answers-2** (Text, Optional): Provide a brief explanation of your answers to the last set of questions.
-* **last-questions-answers-3** (Text, Optional): Provide a brief explanation of your answers to the last set of questions.
-* **self-assessment-for-leaders-form** (Text, Optional): This field is not used in this form.
-* **self-assessment-for-leaders-form-answers** (Text, Optional): This field is not used in this form.
+* **About This Self Assessment** (note): Explains this is a reflection exercise with no right or wrong answers.
+* **Your Name** (text, optional): Your name or Anonymous.
+* **Your Role and Team** (text, optional): Current role and team context.
+* **How would you describe your leadership style?** (select one, optional): Closest match to your approach.
+* **How confident are you setting clear vision and direction?** (select one, required): Confidence creating clarity for the team.
+* **How effectively do you communicate expectations and feedback?** (select one, required): Communication effectiveness.
+* **How well do you develop and support your team members?** (select one, required): Team growth and support.
+* **How confident are you making decisions under uncertainty?** (select one, optional): Decision-making confidence.
+* **What are your greatest strengths as a leader?** (text, optional): Strengths with brief examples.
+* **Which areas would you most like to improve?** (select multiple, optional): Focus areas for development.
+* **Describe a recent leadership challenge and how you handled it** (text, optional): Short situation, action, and learning.
+* **What feedback have you received from your team or peers?** (text, optional): Notable feedback.
+* **What are your development goals for the next six months?** (text, optional): Specific next goals.
+* **What support or resources would help you grow?** (text, optional): Training, mentoring, or other help needed.
 
-**Note:** All fields are optional, and you are welcome to provide as much or as little information as you feel is relevant to your self-assessment. The goal is to provide a honest and thoughtful reflection of your performance and areas for improvement.
+## Before publishing
+
+This is a subjective self-reflection tool, not a validated leadership competency assessment or a substitute for 360-degree feedback, performance appraisal, or selection decisions. Tell participants who will see their responses, whether they will be shared with managers or coaches, and how long they are retained. Make clear that participation is voluntary where appropriate and that aggregated results should not be presented as certified leadership rankings. If you plan to use responses for promotion or evaluation, separate this reflection from those processes and provide informed consent.

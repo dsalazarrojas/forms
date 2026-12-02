@@ -1,39 +1,37 @@
-# emergency_claim_form - Help Guide
+# Emergency Medical Claim Form - Help Guide
+
 ## Purpose
-This form is used to document and manage emergency claims in a healthcare setting.
+This form documents emergency-related claims, such as medical treatment, medication, or medical transport expenses, in a healthcare setting. Claimants or front-desk staff fill it in to record who is claiming, when the emergency happened, what is being claimed, and the insurance or case details needed to process the request. It collects the claimant's contact information, a description of the emergency, claim type, supporting documents, and a confirmation that the details are accurate.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill in the required fields (marked as `required` in the form).
-2. Provide accurate and detailed information in the `claim_date`, `claim_description`, `contact_number`, `email_address`, and `report_date` fields.
-3. Select the correct options for `claim_status`, `assigned`, `assigned_to`, `claim_type`, and `case_type` fields.
-4. Upload any necessary files or proofs in the `file_upload` field.
-5. Review and confirm the information in the `confirm_claim` field.
+1. Enter the claimant's name, phone number, and email address.
+2. Select the date of the emergency and describe what happened.
+3. Choose the type of claim and indicate whether the claimant has insurance.
+4. Add the healthcare provider, report date and time, and any claim or case number if known.
+5. Attach any receipts, bills, or supporting documents.
+6. Confirm the information is accurate before submitting.
 
 ## Field-by-Field Explanation
-* **user_input** (id: 1, required: false): Enter a brief description of the emergency claim.
-* **claim_date** (id: 2, required: false): Enter the date the emergency claim occurred.
-* **claim_description** (id: 3, required: false): Provide a detailed description of the claim.
-* **contact_number** (id: 4, required: false): Enter the contact number associated with the claim.
-* **email_address** (id: 5, required: false): Enter the email address associated with the claim.
-* **claim_status** (id: 6, required: false): Select the current status of the claim (pending, approved, or denied).
-* **assigned** (id: 7, required: false): Check if the claim has been assigned to a specific person or team.
-* **assigned_to** (id: 8, required: false): Select the person or team assigned to the claim (Yes or No).
-* **submit_claim** (id: 9, required: false): Enter any additional information about the claim.
-* **confirm_claim** (id: 10, required: false): Confirm if the claim is true or false.
-* **notes** (id: 11, required: false): Add any additional notes about the claim.
-* **file_upload** (id: 12, required: false): Upload any necessary files or proofs.
-* **insurance_provider** (id: 13, required: false): Check if the claim has an insurance provider (Yes or No).
-* **insurance_type** (id: 14, required: false): Select the type of insurance (health, auto, or other).
-* **claim_category** (id: 15, required: false): Select the category of the claim (injury, auto, or other).
-* **claim_type** (id: 16, required: false): Select the type of claim (injury, property, or other).
-* **report_date** (id: 17, required: false): Enter the date the report was made.
-* **report_time** (id: 18, required: false): Enter the time the report was made.
-* **provider_name** (id: 19, required: false): Enter the name of the healthcare provider.
-* **report_number** (id: 20, required: false): Enter the report number.
-* **case_number** (id: 21, required: false): Enter the case number.
-* **case_type** (id: 22, required: false): Select the type of case (injury, property, or other).
-* **notes** (id: 23, required: false): Add any additional notes about the report.
-* **upload_proof** (id: 24, required: false): Upload any necessary proofs.
-* **upload_other** (id: 25, required: false): Enter any other information about the claim.
+
+* **Claimant name**: Enter the full name of the person making the claim.
+* **Contact number**: Enter a phone number where we can reach the claimant.
+* **Email address**: Enter the email address to use for claim updates.
+* **Date of the emergency**: Select the date the emergency occurred.
+* **Description of the emergency and claim**: Describe what happened and what is being claimed, including dates and locations if known.
+* **Claim type (Medical treatment, Medication, Medical transport, Other)**: Select the type of expense covered by this claim.
+* **Do you have insurance? (Yes, No)**: Select whether the claimant has insurance coverage for this emergency.
+* **Insurance type (Health, Auto, Other)**: If insured, select the type of coverage.
+* **Healthcare provider**: Enter the name of the hospital or provider that delivered the emergency care, if applicable.
+* **Date of the report**: Select the date the claim report was created, if known.
+* **Time of the report**: Select the time the claim report was created, if known.
+* **Claim or case number**: Enter the claim or case reference number, if one has been assigned.
+* **Claim status (Pending, Approved, Denied)**: For staff use. Select the current status of the claim.
+* **Assigned to**: For staff use. Enter the name of the person handling this claim.
+* **Attach supporting documents**: Optional. Attach receipts, bills, or other documents that support this claim.
+* **I confirm the information provided is accurate (Yes, No)**: Select Yes to confirm the details in this claim are correct.
+* **Additional notes**: Add any other information that may help process this claim.
+
+## Before publishing
+This form documents a claim for internal processing; it does not guarantee that any expense will be reimbursed, so do not phrase it or its confirmation question as a promise of coverage. Because it collects health-related and personal information, follow your organization's data protection rules and limit who can view submissions. Confirm with your billing or claims team that the claim types listed match the expenses your facility actually accepts, and remove the staff-only status and assignment fields if this form will be shown directly to claimants.

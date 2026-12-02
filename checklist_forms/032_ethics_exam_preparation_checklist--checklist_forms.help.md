@@ -1,35 +1,37 @@
-# ethics_exam_preparation_checklist - Help Guide
+# Medical Ethics Exam Preparation Checklist — Help Guide
+
 ## Purpose
-This form is designed to assess a medical student's preparation for an ethics exam in a medical setting. It covers various aspects related to medical ethics, including knowledge areas, ethics exam questions, readiness status, follow-up schedules, study progress, next steps, feedback, and contact information.
+
+Medical students and residents use this checklist to plan and track their preparation for a course or rotation exam on clinical ethics. It records which topic areas have been studied, how confident you feel, where your case practice stands, and what you will do before the next study session. Tutors and mentors can also review completed checklists to target their coaching where it will help most.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Start by providing an introduction that briefly explains your current level of understanding about ethics topics.
-2. Answer the question "knowledge_areas" by selecting either "Yes" or "No", indicating whether you have a good understanding of the areas covered in the ethics exam.
-3. In the "ethics_exam_questions" field, select all the questions you have already studied or are familiar with.
-4. Indicate your readiness status by selecting either "Active" or "Inactive", depending on your current level of preparation.
-5. If you have any follow-up schedules or appointments, select "Yes" to indicate their existence, or "No" otherwise.
-6. Enter the current date in the "study_progress" field, representing the date of your last study session.
-7. In the "next_steps" field, enter a brief description of your plan for future study or actions to be taken.
-8. If you have any feedback or comments, type them in the "feedback" field.
-9. Finally, provide any additional notes or comments in the "notes" field.
+1. Enter your name, the exam you are preparing for, and its date.
+2. Select every ethics topic you have already studied at least once.
+3. Rate your confidence honestly and name the topics that still feel weakest.
+4. Record where your case practice stands and the hours per week you can commit.
+5. Date your last session, schedule the next one, and pick the readiness level that matches reality.
+6. Write concrete next steps, add mentor feedback if you have it, and request support if needed.
 
 ## Field-by-Field Explanation
 
-* **introduction** (text): This field is for you to briefly explain your current level of understanding about ethics topics.
-* **knowledge_areas** (select_one): Select either "Yes" or "No" to indicate whether you have a good understanding of the areas covered in the ethics exam.
-* **ethics_exam_questions** (select_multiple): Select all the questions you have already studied or are familiar with.
-* **readiness_status** (select_one): Indicate your current readiness status by selecting either "Active" or "Inactive".
-* **follow_up_schedules** (select_multiple): Select "Yes" to indicate the existence of follow-up schedules or appointments, or "No" otherwise.
-* **study_progress** (date): Enter the date of your last study session.
-* **next_steps** (text): Enter a brief description of your plan for future study or actions to be taken.
-* **feedback** (text): Provide any feedback or comments you have.
-* **notes** (note): Provide any additional notes or comments.
-* **email** (email): Enter your email address for contact.
-* **phone** (text): Enter your phone number for contact.
+* **Student Name / Email**: Who is preparing and where follow-ups go.
+* **Exam Name / Exam Date**: The specific test this plan targets.
+* **Topics Studied**: From informed consent through research ethics — select only what you have actually covered.
+* **Confidence Level**: Your honest self-rating across those topics.
+* **Weakest Topics**: The areas to prioritize in your next sessions.
+* **Case Practice Status**: Whether you have written answers under exam-like conditions or only read cases.
+* **Weekly Study Hours**: Realistic capacity, not aspiration.
+* **Last Study Session / Next Session Planned**: Keeps momentum visible between check-ins.
+* **Self-Assessed Readiness**: Not ready, getting there, mock-exam ready, or ready.
+* **Planned Next Steps**: Specific actions with scope (e.g., "10 practice vignettes on capacity").
+* **Mentor or Tutor Feedback**: Coaching notes from your last review.
+* **Support Requested**: Tutoring, study group, question sets, or none.
+* **Additional Notes**: Rotations, personal commitments, or anything else affecting the plan.
 
-## Tips
-* Make sure to answer each question carefully and honestly, as this form is meant to help you assess your preparation for the ethics exam.
-* Double-check your answers in the "next_steps" field to ensure you've included all necessary actions.
-* If you have any questions or concerns, feel free to contact us through the email or phone number you provided.
+## Before Publishing
+
+- This checklist is a private study-planning tool; it is not affiliated with any medical school, licensing board, or examination body and does not predict or guarantee exam results.
+- Align the Topics Studied list with your course syllabus before distributing — delete or add topics so students are not studying off-target material.
+- Self-assessment entries can be sensitive academic records; state who can view them (student, tutor, administration) and set a retention period consistent with your institution's policy.
+- Encourage students to pair this checklist with actual practice questions — tracking alone does not build exam performance.

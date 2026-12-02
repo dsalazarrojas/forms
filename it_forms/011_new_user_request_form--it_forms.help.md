@@ -1,28 +1,35 @@
-# New User Request Form - Help Guide
+# New Employee IT Account Request — Help Guide
 ## Purpose
-The New User Request Form is designed for requesting new user accounts. It helps us process new user requests in a structured and efficient way.
+Use this form to request IT access for a new employee. Managers and HR submit it so a company account, systems access, and equipment are set up before the person's first day. IT reviews the request to provision the right accounts and hardware. It collects the requester's contact details, the new employee's name and role, the start date, and the specific systems and equipment needed.
 
 ## How To Complete This Form
-- Fill out the required fields: `name`, `email`, and `new_user_request_form_page_11`, as well as `new_user_request_form_page_6` and `new_user_request_form_page_9`.
-- If you have any additional comments or notes, you can add them in the "new_user_request_form_page_4" field.
-- Choose your department and schedule from the respective dropdown menus.
-- Select your availability for training from `new_user_request_form_page_16`, `new_user_request_form_page_17`, `new_user_request_form_page_20`, and `new_user_request_form_page_24`.
+To complete this form, follow these steps:
+
+1. Enter your name and work email as the requester.
+2. Select the department and enter the new employee's name and job title.
+3. Set the date access is needed — usually the employee's first day.
+4. Choose every system the employee needs, and list any that aren't shown.
+5. Select any equipment required, add notes if needed, then submit.
 
 ## Field-by-Field Explanation
-* **name**: This is a text field where you can enter your name.
-* **email**: This is an email field where you can enter your email address. This will be the primary contact method for the system.
-* **new_user_request_form_page_11**: Please select "option 7 1" or "option 7 2" from this dropdown menu.
-* **new_user_request_form_page_6**: Select "option 6 1" or "option 6 2" from this dropdown menu. This will determine the level of access you need for the new user account.
-* **new_user_request_form_page_9**: Enter any additional comments or notes about your new user request.
-* **new_user_request_form_page_4**: This is a text field for any additional comments or notes.
-* **department**: This is a text field for selecting your department. Please enter the name of your department.
-* **new_user_request_form_page_16**: Select "option 16 1", "option 16 2", or "option 16 3" from this dropdown menu.
-* **new_user_request_form_page_17**: Select "option 17 1" or "option 17 2" from this dropdown menu.
-* **new_user_request_form_page_20**: Select "option 19 1", "option 19 2", or "option 19 3" from this dropdown menu.
-* **new_user_request_form_page_22**: Select "option 22 1", "option 22 2", or "option 22 3" from this dropdown menu.
-* **new_user_request_form_page_24**: Select "option 24 1" or "option 24 2" from this dropdown menu.
+
+* **Requester Name** (`requester_name`, text, Required): Enter your name.
+* **Requester Email** (`requester_email`, email, Required): Enter your work email for confirmation.
+* **Department** (`department`, select_one, Required): Select the department the new employee is joining.
+* **New Employee Name** (`new_employee_name`, text, Required): Enter the full name of the person who needs the account.
+* **Job Title** (`job_title`, text, Required): Enter the new employee's job title.
+* **Access Start Date** (`start_date`, date, Required): Enter the date the employee needs access.
+* **Systems Access Needed** (`access_needed`, select_multiple, Required): Select every system the employee needs.
+* **Other Systems** (`access_needed_other`, text, Optional): If you selected Other, list the additional systems here.
+* **Equipment Needed** (`equipment_needed`, select_multiple, Optional): Select any hardware the employee should receive.
+* **Additional Notes** (`additional_notes`, text, Optional): Add anything else IT should know.
+
+## Before publishing
+* This request includes employee names, start dates, and access details — keep the form internal and available only to approved staff.
+* Access requests should be approved by the hiring manager or HR before provisioning; add an approval step or routing rule if one isn't already in place.
+* Never ask for passwords, security numbers, or other credentials in this form — provisioning is handled by IT separately.
 
 ## Tips
-- Make sure to fill out all required fields before submitting the form.
-- Double-check your selections in the dropdown menus to ensure you have selected the correct options.
-- If you have any questions or concerns, please contact the support team.
+* Submit as early as possible before the start date so IT has time to provision everything.
+* List every system the employee needs up front to avoid a second round of requests.
+* Only request equipment the person actually needs — it helps IT plan inventory.

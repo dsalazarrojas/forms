@@ -158,7 +158,7 @@ inputSchema:
     - id: 16
       name: allergies
       label: Allergies
-      hint: Any allergies to hair products
+      hint: List any allergies to hair products, or type None
       type: text
       options: []
       required: true
@@ -223,49 +223,49 @@ inputSchema:
       required: true
     - id: 23
       name: estimated_duration
-      label: Estimated Duration
-      hint: Do you understand the time commitment
+      label: Time Commitment Confirmation
+      hint: Confirm you understand how long your braiding appointment will take
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes, I understand
+      - No, I have questions
       required: true
     - id: 24
       name: price_estimate
-      label: Price Estimate
-      hint: Do you understand the estimated cost
+      label: Price Confirmation
+      hint: Confirm you understand the estimated cost of your service
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes, I understand
+      - No, I have questions
       required: true
     - id: 25
       name: deposit_paid
       label: Deposit Paid
-      hint: Have you paid the deposit
+      hint: Select whether you have paid the deposit
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Pending
       required: true
     - id: 26
       name: cancellation_policy
       label: Cancellation Policy
-      hint: I understand the cancellation policy
+      hint: Confirm you understand the cancellation and rescheduling policy
       type: select_one
       options:
       - Yes, I understand
-      - 'False'
+      - No, I have questions
       required: true
     - id: 27
       name: aftercare_instructions
       label: Aftercare Instructions
-      hint: I will follow aftercare instructions
+      hint: Confirm you agree to follow the aftercare instructions you receive
       type: select_one
       options:
       - Yes, I agree
-      - 'False'
+      - No, I have questions
       required: true
     - id: 28
       name: special_requests

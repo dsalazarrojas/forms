@@ -1,59 +1,32 @@
-# service_cancellation_request_form - Help Guide
+# Service Cancellation Request - Help Guide
+
 ## Purpose
-This form is used for customers to request cancellation of a service they have signed up for. Customers can provide their details and reasons for cancellation to ensure a smooth cancellation process.
+This form lets a customer request cancellation of a specific service, subscription, or account. It is used by customers initiating the request and by administrative or support staff who process cancellations. It collects account identification, which service to cancel, the reason, the requested effective date, and how to confirm the outcome.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Type out your request for cancellation in the "Request from customer" field.
-2. Provide the specific reason you are cancelling your service in the "Reason for cancellation" field.
-3. If needed, provide additional details about the service you are cancelling in the "Service details" field.
-4. Enter the date you are requesting cancellation in the "Cancellation date" field.
-5. If applicable, provide the date you expect the cancellation to take effect in the "Expected cancellation date" field.
-6. Provide your contact information, including a contact person and phone number, in the "Contact person" and "Contact phone" fields respectively.
-7. Add any additional comments or notes in the "Note" field.
-8. If you have an email address, please enter it in the "Email" field.
-9. Finally, confirm your cancellation by selecting "Yes" or "No" from the "Confirm cancellation" field. If you confirm cancellation, provide a reason for cancelling in the "Confirm cancellation reason" field.
+1. Enter the full name on the account and the account or service ID exactly as it appears in your records.
+2. Describe the service you want to cancel and select the reason that best fits.
+3. Choose the date you want the cancellation to take effect.
+4. Provide your email and phone number and choose a preferred contact method for confirmation.
+5. Select Yes on the confirmation question to affirm the request is intentional, then submit.
 
 ## Field-by-Field Explanation
 
-* **Request from customer** (`customer_request`): 
-  * Type in a brief description of your request for cancellation.
-  * Be concise and clear about your reasons for requesting cancellation.
-* **Reason for cancellation** (`reason_for_cancellation`): 
-  * Provide the specific reason you are cancelling your service.
-  * Be as detailed as possible.
-* **Service details** (`service_details`): 
-  * If necessary, provide additional details about the service you are cancelling.
-  * This could include account numbers or specific issues encountered.
-* **Cancellation date** (`cancellation_date`): 
-  * Enter the date you are requesting cancellation.
-  * This date should be in the format mm/dd/yyyy.
-* **Expected cancellation date** (`expected_cancellation_date`): 
-  * If applicable, provide the date you expect the cancellation to take effect.
-  * This date should be in the format mm/dd/yyyy.
-* **Contact person** (`contact_person`): 
-  * Provide the name of the person making the cancellation request.
-  * This could be yourself or a representative.
-* **Contact phone** (`contact_phone`): 
-  * Enter your phone number for follow-up.
-  * Include your area code.
-* **Note** (`note`): 
-  * Add any additional comments or notes.
-  * This could be used for follow-up or reference.
-* **Email** (`email`): 
-  * If you have an email address, please enter it here.
-  * This will help us contact you about your cancellation.
-* **Confirm cancellation** (`confirm_cancellation`): 
-  * Select "Yes" to confirm your cancellation request.
-  * Select "No" if you are not requesting cancellation.
-* **Confirm cancellation reason** (`confirm_cancellation_reason`): 
-  * If you select "Yes" in the previous field, provide a reason for cancelling.
-  * Be as detailed as possible.
+* **Account Holder Name** (`account_holder_name`, text, required): Full name on the account. Use the legal or billing name so staff can locate the record.
+* **Account or Service ID** (`account_number`, text, required): Account number, membership ID, or service identifier. Copy it from your statement or confirmation email.
+* **Service to Cancel** (`service_to_cancel`, text, required): Name or description of the specific service or plan. Be specific if you hold multiple services.
+* **Reason for Cancellation** (`reason_for_cancellation`, select_one, required): Most relevant reason — no longer needed, cost, switching provider, quality issue, moving, or Other.
+* **Additional Details** (`reason_details`, text, optional): Extra context for the cancellation, especially when you chose Other.
+* **Requested Cancellation Date** (`cancellation_date`, date, required): Date the cancellation should be effective. Use a future date if you need service through a billing cycle.
+* **Contact Email** (`contact_email`, email, required): Where the cancellation confirmation will be sent. Double-check spelling.
+* **Contact Phone** (`contact_phone`, text, optional): Phone for follow-up if email is unavailable.
+* **Preferred Contact Method** (`preferred_contact_method`, select_one, optional): Email, phone, or either.
+* **I confirm I want to cancel the service described above** (`confirm_cancellation`, select_one, required): Must be Yes to process. If you select No, the request will not be treated as a cancellation.
+* **Cancellation Acknowledgement** (`acknowledgement`, note): Reminder that submission requests cancellation but does not guarantee immediate termination until staff confirms.
 
 ## Tips
+* Copy your account or service ID from an invoice or portal to avoid mismatches that delay processing.
+* If you are cancelling due to a service issue, add a brief factual note in Additional Details so the team can route feedback correctly.
 
-* Make sure to fill out all required fields to ensure your request is processed smoothly.
-* Double-check your information for accuracy before submitting the form.
-* If you have any questions or concerns, feel free to contact us.
+## Before publishing
+Tailor this form to your actual cancellation workflow before publishing: state the required notice period and whether cancellations take effect immediately or at the end of the billing cycle, explain any early-termination fees or refund rules that apply, and clarify how and when confirmation is sent. Do not imply that submission automatically cancels the service or that fees are waived — processing requires staff verification and a separate confirmation step. Store cancellation requests with limited access and retain them only as long as needed for billing and audit purposes.

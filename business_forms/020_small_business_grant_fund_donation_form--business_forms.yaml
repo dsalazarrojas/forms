@@ -1,68 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: small_business_grant_fund_donation_form
+    title: Small Business Grant Fund Donation Form
     pages:
     - id: 1
       name: form_submission
-      label: Form Submission
-      hint: null
+      label: Donation Overview
+      hint: Read this overview before completing the donation.
       type: note
       options: []
       required: false
     - id: 2
       name: business_details
-      label: Business Details
-      hint: null
+      label: Business Name
+      hint: Enter the legal name of the small business receiving support.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: business_address
       label: Business Address
-      hint: null
+      hint: Street address, city, state, and ZIP of the business.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      label: Contact Details Header
+      hint: Your contact information for donation correspondence.
+      type: note
       options: []
       required: false
     - id: 5
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: Full name of the person submitting this donation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Email where the donation receipt will be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Daytime phone number for follow-up questions.
       type: text
       options: []
       required: false
     - id: 8
       name: payment_details
-      label: Payment Details
-      hint: null
-      type: text
+      label: Payment Details Header
+      hint: How you would like to contribute to the grant fund.
+      type: note
       options: []
       required: false
     - id: 9
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Choose how you will send the donation.
       type: select_one
       options:
       - Card
@@ -71,8 +71,8 @@ inputSchema:
       required: true
     - id: 10
       name: amount
-      label: Amount
-      hint: null
+      label: Donation Amount (USD)
+      hint: Enter the dollar amount you wish to donate.
       type: number
       options: []
-      required: false
+      required: true

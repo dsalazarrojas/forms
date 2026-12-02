@@ -1,40 +1,46 @@
-# online-interview-questionnaire-form - Help Guide
+# Online Interview Questionnaire Form — Help Guide
 ## Purpose
-This form is used for online interviews, such as screening or assessment interviews, where the recruiter or assessor needs to gather information from the candidate.
+This form is used by recruiters and hiring managers during a structured online interview to record the candidate's answers and their assessment in one place. It standardizes what is asked and how candidates are scored so decisions are consistent across interviewers. It collects the candidate's name and contact details, the interview date and stage, notes on the questions covered, and the interviewer's overall assessment and recommendation.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Fill in your name and date.
-2. Select the relevant options for "select one" and "select multiple" questions.
-3. Enter your email address and phone number (if applicable).
-4. Add any additional comments or notes.
-5. Enter your score (if applicable).
-6. Select additional options for "select one other" and "select multiple other" questions (if applicable).
+1. Enter the **candidate name** and **email**, plus an optional **phone number**, and your name as the **interviewer**.
+2. Record the **interview date**, **time**, the **role applied for**, and the **interview stage**.
+3. Rate the candidate's **communication** and how closely their **experience** matches the role.
+4. Note the **questions covered**, and capture **technical skill notes** and a **behavioral example** during the interview.
+5. List any **candidate questions** they asked about the role or team.
+6. Give an **overall assessment** and a **recommendation**, then write the **next steps** and any **interviewer comments** before submitting.
 
 ## Field-by-Field Explanation
-* **Title**: This is a required field to identify the form for reference.
-* **Name** (`name`, `text`, required): Enter your full name as it appears on your identification.
-* **Date** (`date`, `date`, required): Enter the current date in the format `dd/mm/yyyy`.
-* **Time** (`time`, `time`, optional): Enter the current time in the format `hh:mm AM/PM`.
-* **Select one** (`select_one`, `select_one`, required): Choose one option from the dropdown list.
-* **Select multiple** (`select_multiple`, `select_multiple`, required): Choose one or more options from the dropdown list.
-* **Email** (`email`, `email`, optional): Enter your email address.
-* **Phone** (`phone`, `text`, optional): Enter your phone number.
-* **Note** (`note`, `note`, optional): Add any additional notes or comments.
-* **Comments** (`comments`, `text`, optional): Add any additional comments.
-* **Score** (`score`, `number`, optional): Enter your score.
-* **Select one other** (`select_one_other`, `select_one`, optional): Choose one option from the dropdown list.
-* **Select multiple other** (`select_multiple_other`, `select_multiple`, optional): Choose one or more options from the dropdown list.
-* **File** (`file`, `text`, optional): Upload a file.
-* **URL** (`url`, `text`, optional): Enter a URL.
-* **Date Time** (`date_time`, `text`, optional): Enter the date and time in the format `dd/mm/yyyy HH:MM AM/PM`.
-* **Date Range** (`date_range`, `text`, optional): Enter a date range in the format `start date - end date`.
-* **Time Range** (`time_range`, `text`, optional): Enter a time range in the format `start time - end time`.
-* **Date** (`date`, `date`, optional): Enter a date in the format `dd/mm/yyyy`.
-* **Time** (`time`, `time`, optional): Enter a time in the format `hh:mm AM/PM`.
-* **Decimal** (`decimal`, `number`, optional): Enter a decimal number.
-* **Number** (`number`, `number`, optional): Enter a number.
-* **Text Area** (`text_area`, `text`, optional): Enter a text area.
-* **Select one other large** (`select_one_other_large`, `select_one`, optional): Choose one option from the dropdown list.
-* **Select multiple other large** (`select_multiple_other_large`, `select_multiple`, optional): Choose one or more options from the dropdown list.
+
+* **Candidate name**: The person being interviewed.
+* **Candidate email**: Where feedback and next steps will be sent.
+* **Candidate phone**: Optional number for follow-up.
+* **Interviewer name**: Who conducted the interview.
+* **Interview date**: When the interview took place.
+* **Interview time**: When it started.
+* **Role applied for**: The position in question.
+* **Interview stage**: Which hiring stage this interview represents.
+* **Communication**: How clearly the candidate spoke and answered.
+* **Relevant experience**: Fit between the candidate's background and the role.
+* **Questions covered**: The key questions asked in this session.
+* **Technical skill notes**: Notes on role-specific answers.
+* **Behavioral example**: A concrete example the candidate gave.
+* **Candidate questions**: What the candidate asked you.
+* **Overall assessment**: Your summary rating of the candidate.
+* **Recommendation**: The decision you recommend.
+* **Next steps**: What happens after this interview.
+* **Interviewer comments**: Anything else relevant to the decision.
+
+## Tips
+
+* Fill the form in during the interview while your impressions are fresh, then review before submitting.
+* Ask the same core questions to every candidate so scores stay comparable.
+* Quote specific examples instead of general impressions in the notes fields.
+* Leave a clear recommendation and next step so the next interviewer knows where things stand.
+
+## Before publishing
+
+Before you make this form live, confirm with HR and legal that the questions used here are job-relevant and asked consistently, avoiding protected-class topics such as age, marital status, or religion. If you record the interview, obtain the candidate's consent in line with your recording policy. Store interview notes in the recruiting system and follow your retention rules, since this form may become part of the hiring record. This form supports an internal hiring decision; it does not guarantee any particular outcome or legal compliance on its own.

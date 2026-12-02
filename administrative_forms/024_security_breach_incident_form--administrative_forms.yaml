@@ -1,154 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: security_breach_incident_form
+    title: Security Breach Incident Report
     pages:
     - id: 1
-      name: incident_details
-      label: Incident Details
-      hint: null
+      name: reporter_name
+      label: Reporter Name
+      hint: Your full name as the person reporting the incident
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: reporter_email
+      label: Reporter Email
+      hint: Work email where the security team can reach you for follow-up
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: reporter_phone
+      label: Reporter Phone
+      hint: Daytime phone for urgent follow-up about the incident
       type: text
       options: []
       required: false
-    - id: 2
-      name: date_of_incident
-      label: Date of Incident
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: time_of_incident
-      label: Time of Incident
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 4
-      name: location_of_incident
-      label: Location of Incident
-      hint: null
+      name: reporter_department
+      label: Department
+      hint: Your department or location at time of incident
       type: text
       options: []
       required: false
     - id: 5
-      name: type_of_incident
+      name: incident_date
+      label: Date of Incident
+      hint: Date the incident occurred or was first noticed
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: incident_time
+      label: Time of Incident
+      hint: Approximate time the incident occurred, if known
+      type: time
+      options: []
+      required: false
+    - id: 7
+      name: location
+      label: Location of Incident
+      hint: Facility, system, or location where the breach occurred
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: incident_type
       label: Type of Incident
-      hint: null
+      hint: Choose the category that best matches what happened
       type: select_one
       options:
       - Unauthorized Access
-      - Data Breach
-      - Phishing
-      - Malware
+      - Data Breach or Exposure
+      - Phishing or Social Engineering
+      - Malware or Ransomware
+      - Physical Security Breach
       - Other
-      required: false
-    - id: 6
-      name: severity_of_incident
-      label: Severity of Incident
-      hint: null
+      required: true
+    - id: 9
+      name: severity
+      label: Severity
+      hint: Your initial assessment — the security team will confirm
       type: select_one
       options:
-      - Low
-      - Medium
-      - High
-      - Critical
-      required: false
-    - id: 7
-      name: incident_reporter
-      label: Incident Reporter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: description_of_incident
-      label: Description of Incident
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: image_of_incident
-      label: Image of Incident
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Low — No Data Affected
+      - Medium — Limited Exposure
+      - High — Sensitive Data or System Affected
+      - Critical — Active or Widespread Impact
+      required: true
     - id: 10
-      name: document_of_incident
-      label: Document of Incident
-      hint: null
+      name: description
+      label: Description of Incident
+      hint: Briefly describe what happened, what you observed, and what systems or data may be involved
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: actions_taken
+      label: Immediate Actions Taken
+      hint: What you did right away (e.g., disconnected device, changed password, notified supervisor)
+      type: text
       options: []
       required: false
     - id: 12
-      name: incident_reporter_phone
-      label: Incident Reporter Phone
-      hint: null
+      name: affected_systems
+      label: Systems or Data Potentially Affected
+      hint: List systems, accounts, or data types that may be involved, if known
       type: text
       options: []
       required: false
     - id: 13
-      name: incident_reporter_email
-      label: Incident Reporter Email
-      hint: null
-      type: email
+      name: witnesses
+      label: Witnesses or Others Aware
+      hint: Names of others who saw the incident or were notified
+      type: text
       options: []
       required: false
     - id: 14
-      name: incident_reporter_company
-      label: Incident Reporter Company
-      hint: null
+      name: evidence_note
+      label: Evidence or Supporting Details
+      hint: Reference any screenshots, logs, or messages you have preserved — do not paste sensitive data here
       type: text
       options: []
       required: false
     - id: 15
-      name: incident_reporter_title
-      label: Incident Reporter Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: incident_reporter_department
-      label: Incident Reporter Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: incident_reporter_job_title
-      label: Incident Reporter Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: incident_reporter_location
-      label: Incident Reporter Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: incident_reporter_phone_extension
-      label: Incident Reporter Phone Extension
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: incident_reporter_phone_number
-      label: Incident Reporter Phone Number
-      hint: null
-      type: text
-      options: []
+      name: follow_up_consent
+      label: May the Security Team Contact You for Follow-Up?
+      hint: Choose how the team should follow up about this report
+      type: select_one
+      options:
+      - Yes — Email and Phone
+      - Yes — Email Only
+      - No — I Have Provided All Information
       required: false

@@ -1,63 +1,47 @@
 # IT Satisfaction Survey - Help Guide
+
 ## Purpose
-The IT Satisfaction Survey is designed to collect feedback on the quality, speed, and communication of our IT services. Your input will help us improve our services and provide better support for you and our other customers.
+This survey is for customers and colleagues who recently used our IT support or services. The IT management team uses the responses to measure service quality, response speed, and communication, and to spot recurring problems that need fixing. It collects your ratings across those areas, a recommendation score, and optional open comments and contact details.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-* Select the pages that you have interacted with our IT services. This form contains multiple pages, each with its own questions.
-* Choose one of the options for each question on the page you are completing.
-* For questions that allow rating or scaling, please select the rating that best reflects your experience.
-* For questions that ask if you are likely to recommend us, please select 'Yes' if you would definitely recommend our services to others, and 'No' otherwise.
+Rate each aspect of the service based on your most recent experience. The rating questions are required; the comment fields and contact email are optional. If you did not contact our team for an issue, choose "Not applicable" on the first-contact question. The form takes about two minutes.
 
 ## Field-by-Field Explanation
 
-* **What is the overall quality of our service?** (`survey_page1`, `select_one`, required: false):
-	+ This question asks about your overall experience with our service. Choose the option that best describes your perception:
-		- Excellent: Our service met or exceeded your expectations.
-		- Good: Our service met your expectations.
-		- Poor: Our service did not meet your expectations.
-		- Very poor: Our service was far from meeting your expectations.
-* **How would you rate the speed of our service?** (`survey_page2`, `select_one`, required: false):
-	+ This question asks about how quickly we provided our service to you. Choose the option that best describes your experience:
-		- Very fast: We provided our service very quickly.
-		- Fast: We provided our service at a good pace.
-		- Average: Our service was provided at an average pace.
-		- Slow: Our service was provided slowly.
-		- Very slow: Our service was provided extremely slowly.
-* **How would you rate the quality of our service?** (`survey_page3`, `number`, required: false):
-	+ This question asks about how good our service was for you. Rate it on a scale:
-		+ A high rating means our service was excellent.
-		+ A lower rating means our service was not as good.
-* **What is the quality of our service?** (`survey_page4`, `number`, required: false):
-	+ This question is similar to the previous one, asking about how good our service was for you. Rate it on a scale:
-		+ A high rating means our service was excellent.
-		+ A lower rating means our service was not as good.
-* **How likely are you to recommend us?** (`survey_page5`, `select_one`, required: false):
-	+ This question asks about how likely you are to recommend our services to others. Choose the option that best describes your intention:
-		- Very likely: You would definitely recommend our services to others.
-		- Likely: You would recommend our services to others.
-		- Not likely: You would not recommend our services to others.
-		- Not at all likely: You would definitely not recommend our services to others.
-* **How likely are you to recommend our company?** (`survey_page6`, `select_one`, required: false):
-	+ This question asks about how likely you are to recommend our company as a whole. Choose the option that best describes your intention:
-		- Yes: You would definitely recommend our company to others.
-		- No: You would not recommend our company to others.
-* **How would you rate our communication?** (`survey_page7`, `select_one`, required: false):
-	+ This question asks about how well our communication was for you. Choose the option that best describes your experience:
-		- Very good: Our communication was excellent.
-		- Good: Our communication was good.
-		- Average: Our communication was average.
-		- Slow: Our communication was slow.
-		- Very slow: Our communication was extremely slow.
-* **How would you rate our communication?** (`survey_page8`, `number`, required: false):
-	+ This question is similar to the previous one, asking about how well our communication was for you. Rate it on a scale:
-		+ A high rating means our communication was excellent.
-		+ A lower rating means our communication was not as good.
+### 1. Introduction
+* **Introduction** (`note`, not required): A short welcome message. No action is needed on this page.
 
-## Tips
+### 2. Overall Quality of IT Service
+* **Overall Quality of IT Service** (`select_one`, required): Rate the overall quality of the IT service you received, from Excellent to Very Poor.
 
-* Please answer all the questions truthfully, and only answer the questions that are relevant to your experience.
-* If you have any additional comments or concerns, please add them in the "Additional comments" field (not included in this guide).
-* If you have any questions, feel free to contact us at [insert contact information].
-* Thank you for taking the time to fill out this form and help us improve our services.
+### 3. Speed of Service
+* **Speed of Service** (`select_one`, required): Rate how quickly our team resolved your issue or completed your request, from Very Fast to Very Slow.
+
+### 4. Quality of Communication
+* **Quality of Communication** (`select_one`, required): Rate how well our team kept you informed and explained their work, from Very Good to Very Poor.
+
+### 5. Likelihood to Recommend
+* **Likelihood to Recommend** (`select_one`, required): Choose how likely you are to recommend our IT services to a colleague or another company.
+
+### 6. Issue Resolved on First Contact
+* **Issue Resolved on First Contact** (`select_one`, not required): Answer whether your issue was resolved the first time you reported it, took multiple contacts, or was not applicable to your case.
+
+### 7. What Worked Well
+* **What Worked Well** (`text`, not required): Describe anything the team did well, such as a helpful technician or a quick fix.
+
+### 8. Areas for Improvement
+* **Areas for Improvement** (`text`, not required): Describe what the team could do better next time. Specific examples are most useful.
+
+### 9. Contact Email
+* **Contact Email** (`email`, not required): Enter your email only if you want the team to follow up about your feedback. Leave it blank to stay anonymous.
+
+### 10. Thank You
+* **Thank You** (`note`, not required): Confirmation that your responses were submitted. No further action is needed.
+
+## Before publishing
+Review these points before sending this survey out:
+- Confirm the rating scales use consistent wording. The questions use five-point scales, so make sure no question mixes words like "slow" into a quality scale, which confuses respondents.
+- Decide whether the rating questions should be required. If you want a complete score for every submission, keep them required; if you expect some respondents to skip questions they cannot answer, make them optional.
+- State how long the survey stays open and who will see the responses in the invitation so respondents know the feedback is being reviewed.
+- Keep the contact email optional and make clear it is only for follow-up, so respondents who want to stay anonymous are not discouraged from submitting.
+- Decide how the Likelihood to Recommend result will be used. If you plan to publish a customer-satisfaction score, agree internally on the calculation before collecting data so the numbers are not misleading.

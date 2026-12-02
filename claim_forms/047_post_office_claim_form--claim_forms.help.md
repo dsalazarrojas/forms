@@ -1,26 +1,35 @@
-# post_office_claim_form - Help Guide
+# Post Office Claim Form - Help Guide
+
 ## Purpose
-This form is used to collect information from claimants about lost or damaged parcels.
+
+This form lets a customer file a claim with a post office for a parcel that was lost or damaged in delivery. It collects the claimant's contact details, the claim type, the parcel's tracking number, a description of what happened, and the claim amount if known. Post office staff use the completed form to review the claim and begin the compensation process.
 
 ## How To Complete This Form
-1. Fill in the **claimant details** section with the claimant's name, contact number, and email.
-2. Select the type of claim from the **claim type** dropdown menu.
-3. If applicable, provide details about the claim in the **claim details** field.
-4. Add any relevant **supporting documents**.
-5. Fill in the **post office** details with the name of the post office where the claim was made.
-6. Fill in the contact information for the post office **staff**.
-7. Sign and date the form with the **signature date** and **signature** fields.
-8. Review the form and add any **reviewer notes** if necessary.
-9. Sign and date the form with the **reviewer signature** and **reviewer date** fields.
+
+1. In the "Claimant Information" section, enter your full name and a phone number where you can be reached. An email address is optional but recommended.
+2. In "Claim Details," select the claim type and enter the parcel's tracking number.
+3. Select the date the parcel was lost or received damaged, and describe what happened.
+4. Enter the amount you are claiming, if you know it, and list any supporting documents you have.
+5. In the final section, enter the name of the post office handling the claim.
+6. Sign the form by typing your full name and selecting the signature date.
+7. The "Post Office Staff Signature" field is for staff to acknowledge receipt — you can leave it blank.
 
 ## Field-by-Field Explanation
-* **Claimant details**: Enter the claimant's name and contact information.
-* **Claim type**: Select the type of claim from the dropdown menu.
-* **Claim details**: Provide any additional information about the claim.
-* **Supporting documents**: Attach any relevant documents to support the claim.
-* **Post office**: Enter the name of the post office where the claim was made.
-* **Staff**: Enter the contact information for the post office staff.
-* **Staff signature**: Sign and date the form with the post office staff's signature.
-* **Reviewer**: Enter the contact information for the reviewer.
-* **Reviewer signature**: Sign and date the form with the reviewer's signature.
-* **Submitted on**: Enter the date the form was submitted.
+
+* **Claimant Name** (required): The person filing the claim.
+* **Contact Number** (required): A phone number for claim updates.
+* **Email** (optional): An address for written updates.
+* **Claim Type** (required): Lost Parcel, Damaged Parcel, or Other.
+* **Tracking Number** (required): The parcel's tracking number.
+* **Date the Parcel Was Lost or Damaged** (required): When you noticed the loss or received it damaged.
+* **Description of the Claim** (required): What happened to the parcel.
+* **Claim Amount** (optional): The value you are claiming.
+* **Supporting Documents** (optional): Receipt, proof of postage, or tracking record.
+* **Post Office** (required): The office handling the claim.
+* **Claimant Signature** (required): Your full name typed as a signature.
+* **Signature Date** (required): The date you sign.
+* **Post Office Staff Signature** (optional): Staff acknowledgement of receipt.
+
+## Before Publishing
+
+Filing this form documents a claim but does not guarantee compensation or mean the claim has been approved — do not state or imply that submitting the form results in a payout. Actual compensation rules vary by country and service, so keep the wording factual and let the post office's own terms govern. A typed name is not necessarily a legally binding signature; if a binding signature is required, use the post office's official paper process. Handle claimant personal data confidentially and retain the claim records only as long as required by policy.

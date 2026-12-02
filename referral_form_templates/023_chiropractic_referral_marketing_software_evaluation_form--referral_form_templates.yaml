@@ -13,14 +13,14 @@ inputSchema:
     - id: 2
       name: respondent_name
       label: Your Name
-      hint: null
+      hint: Your name, if you would like to include it
       type: text
       options: []
       required: false
     - id: 3
       name: practice_name
       label: Practice Name
-      hint: null
+      hint: The name of your chiropractic practice
       type: text
       options: []
       required: true
@@ -39,7 +39,7 @@ inputSchema:
     - id: 5
       name: role_in_practice
       label: Your Role
-      hint: null
+      hint: Your role at the practice
       type: select_one
       options:
       - Owner/Doctor
@@ -52,7 +52,7 @@ inputSchema:
     - id: 6
       name: email
       label: Email Address
-      hint: null
+      hint: Your email address, if you would like to provide it
       type: email
       options: []
       required: false
@@ -73,7 +73,7 @@ inputSchema:
     - id: 9
       name: usage_duration
       label: How long have you used this software
-      hint: null
+      hint: How long the practice has used this software
       type: select_one
       options:
       - Currently evaluating
@@ -86,7 +86,7 @@ inputSchema:
     - id: 10
       name: evaluation_stage
       label: Current Evaluation Stage
-      hint: null
+      hint: Where you are in the evaluation or use of the software
       type: select_one
       options:
       - Initial research
@@ -106,7 +106,7 @@ inputSchema:
     - id: 12
       name: ease_of_use
       label: Ease of Use
-      hint: null
+      hint: Rate how easy the software is to learn and use
       type: select_one
       options:
       - Excellent
@@ -118,7 +118,7 @@ inputSchema:
     - id: 13
       name: referral_tracking
       label: Referral Tracking Capability
-      hint: null
+      hint: Rate the referral tracking features
       type: select_one
       options:
       - Excellent
@@ -131,7 +131,7 @@ inputSchema:
     - id: 14
       name: patient_communication
       label: Patient Communication Tools
-      hint: null
+      hint: Rate the tools for communicating with patients
       type: select_one
       options:
       - Excellent
@@ -144,7 +144,7 @@ inputSchema:
     - id: 15
       name: reporting_analytics
       label: Reporting and Analytics
-      hint: null
+      hint: Rate the reporting and analytics features
       type: select_one
       options:
       - Excellent
@@ -170,7 +170,7 @@ inputSchema:
     - id: 17
       name: automation_features
       label: Automation Features
-      hint: null
+      hint: Rate the automation features
       type: select_one
       options:
       - Excellent
@@ -183,7 +183,7 @@ inputSchema:
     - id: 18
       name: mobile_accessibility
       label: Mobile Accessibility
-      hint: null
+      hint: Rate how well the software works on mobile devices
       type: select_one
       options:
       - Excellent
@@ -196,7 +196,7 @@ inputSchema:
     - id: 19
       name: customer_support
       label: Customer Support
-      hint: null
+      hint: Rate the vendor's customer support
       type: select_one
       options:
       - Excellent
@@ -209,7 +209,7 @@ inputSchema:
     - id: 20
       name: value_for_money
       label: Value for Money
-      hint: null
+      hint: Rate the software's value for its price
       type: select_one
       options:
       - Excellent
@@ -228,7 +228,7 @@ inputSchema:
     - id: 22
       name: referral_increase
       label: Has the software increased patient referrals
-      hint: null
+      hint: Whether the software has helped bring in more patient referrals
       type: select_one
       options:
       - Yes, significantly
@@ -241,7 +241,7 @@ inputSchema:
     - id: 23
       name: patient_engagement
       label: Impact on Patient Engagement
-      hint: null
+      hint: How the software has affected patient engagement
       type: select_one
       options:
       - Significantly improved
@@ -253,7 +253,7 @@ inputSchema:
     - id: 24
       name: time_savings
       label: Time Savings for Staff
-      hint: null
+      hint: How much staff time the software saves
       type: select_one
       options:
       - Significant savings
@@ -265,7 +265,7 @@ inputSchema:
     - id: 25
       name: roi_achieved
       label: Return on Investment
-      hint: null
+      hint: Whether the investment in the software has paid off
       type: select_one
       options:
       - Exceeded expectations
@@ -285,7 +285,7 @@ inputSchema:
     - id: 27
       name: implementation_ease
       label: Ease of Implementation
-      hint: null
+      hint: Rate how easy setup and onboarding were
       type: select_one
       options:
       - Very easy
@@ -297,7 +297,7 @@ inputSchema:
     - id: 28
       name: training_quality
       label: Quality of Training Provided
-      hint: null
+      hint: Rate the training the vendor provided
       type: select_one
       options:
       - Excellent
@@ -310,7 +310,7 @@ inputSchema:
     - id: 29
       name: implementation_time
       label: Implementation Time
-      hint: null
+      hint: How long implementation took
       type: select_one
       options:
       - Less than 1 week
@@ -323,7 +323,7 @@ inputSchema:
     - id: 30
       name: technical_issues
       label: Technical Issues Encountered
-      hint: null
+      hint: How many technical issues you encountered
       type: select_one
       options:
       - None
@@ -342,7 +342,7 @@ inputSchema:
     - id: 32
       name: overall_satisfaction
       label: Overall Satisfaction
-      hint: null
+      hint: Your overall satisfaction with the software
       type: select_one
       options:
       - Very Satisfied
@@ -354,7 +354,7 @@ inputSchema:
     - id: 33
       name: would_recommend
       label: Would you recommend this software to other chiropractors
-      hint: null
+      hint: Your honest recommendation to other practices
       type: select_one
       options:
       - Definitely yes
@@ -366,7 +366,7 @@ inputSchema:
     - id: 34
       name: would_renew
       label: Would you renew or continue using this software
-      hint: null
+      hint: Would you continue using or renew this software
       type: select_one
       options:
       - Definitely yes
@@ -379,7 +379,7 @@ inputSchema:
     - id: 35
       name: strengths
       label: What are the software's greatest strengths
-      hint: null
+      hint: What the software does best
       type: text
       options: []
       required: false
@@ -393,7 +393,7 @@ inputSchema:
     - id: 37
       name: missing_features
       label: What features are missing that you need
-      hint: null
+      hint: Features you need that the software does not have
       type: text
       options: []
       required: false
@@ -407,9 +407,9 @@ inputSchema:
     - id: 39
       name: contact_for_followup
       label: May we contact you for follow-up
-      hint: null
+      hint: Whether we may contact you to follow up on this review
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false

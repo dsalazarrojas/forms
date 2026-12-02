@@ -1,37 +1,22 @@
-# parcel_delivery_form - Help Guide
+# Parcel Delivery Request Form - Help Guide
 ## Purpose
-The parcel delivery form is designed to collect information for efficient management and tracking of parcel delivery operations. It covers various aspects of delivery, including contact details, delivery specifics, and payment options.
+This form collects the details needed to schedule and complete a parcel delivery. It is used by senders, recipients, and dispatch teams to confirm where the parcel goes, who to contact, and when to deliver. The form captures recipient information, timing preferences, package type, and payment and handling notes.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the **Delivery Address** page with the recipient's address where the parcel will be delivered.
-2. On the **Contact Info** page, provide your contact details, including your email address if necessary.
-3. Enter your **Contact Name** and **Contact Phone** on the respective pages.
-4. If applicable, select the **Delivery Date** and **Delivery Time** for the parcel.
-5. Choose the **Package Info** option that best describes the parcel being delivered.
-6. Enter any additional **Shipping Details** if necessary.
-7. If required, select the relevant **Payment Info** options.
-8. Add any relevant **Note** to the parcel delivery.
-9. Finally, review and agree to the **Terms and Conditions**.
+Enter the recipient name, delivery address, and contact phone, then add an email if notification is desired. Choose the preferred delivery date and time, select the package type, and add any shipping instructions or notes for the driver. Select the payment method and confirm the terms acknowledgment before submitting.
 
 ## Field-by-Field Explanation
+* **Recipient Name** (`recipient_name`, text, required): Full name of the person receiving the parcel.
+* **Delivery Address** (`delivery_address`, text, required): Street address, city, state, and postal code for delivery.
+* **Recipient Email** (`recipient_email`, email, optional): Email for tracking and delivery updates.
+* **Recipient Phone** (`recipient_phone`, text, required): Phone for coordination or access on delivery day.
+* **Preferred Delivery Date** (`delivery_date`, date, optional): Desired delivery date.
+* **Preferred Delivery Time** (`delivery_time`, time, optional): Desired time window.
+* **Package Type** (`package_type`, select_one, required): Documents, Small Parcel, Medium Parcel, Large or Fragile, or Other.
+* **Shipping Instructions** (`shipping_instructions`, text, optional): Access or handling instructions for the driver.
+* **Payment Method** (`payment_method`, select_one, optional): Prepaid, Cash on Delivery, Card on Delivery, or Account Billing.
+* **Additional Notes** (`additional_notes`, note, optional): Any other details relevant to the delivery.
+* **Terms Acknowledgment** (`terms_acknowledgment`, select_one, required): Confirms agreement to service terms.
 
-* **Delivery Address** (`delivery_address`, text, required): Fill in the recipient's delivery address, including house number, street name, city, state, and postal code.
-* **Contact Info** (`contact_info`, email, optional): Provide your contact email address for communication purposes. If you don't have an email, leave this field empty.
-* **Contact Name** (`contact_name`, text, required): Enter your name to be associated with the parcel delivery.
-* **Contact Phone** (`contact_phone`, text, optional): Enter your phone number for contact purposes. This can be useful for delivery coordination or follow-up communication.
-* **Delivery Date** (`delivery_date`, date, optional): Choose the date when the parcel is expected to be delivered. If not known, leave this field empty.
-* **Delivery Time** (`delivery_time`, time, optional): Select the time of the day for the parcel delivery. If not applicable, skip this field.
-* **Package Info** (`package_info`, select_one, required): Choose the package type from the available options, such as "Package 1" or "Package 2", to describe the parcel being delivered.
-* **Shipping Details** (`shipping_details`, text, optional): Enter any additional details about the parcel shipping, such as special handling requirements.
-* **Payment Info** (`payment_info`, select_multiple, optional): Select the payment method(s) used for the parcel delivery, if applicable.
-* **Note** (`note`, note, optional): Add any relevant note to the parcel delivery for internal reference.
-* **Terms and Conditions** (`terms_and_conditions`, text, required): Review and agree to the terms and conditions of the parcel delivery service, as applicable.
-
-## Tips
-
-- Ensure you complete all required fields (e.g., **Delivery Address**, **Contact Name**, **Package Info**) before submitting the form.
-- If a field is optional, fill it in only if it's relevant to your parcel delivery operation.
-- Use the **Terms and Conditions** field to agree to the terms and conditions of the service, if applicable.
-- Review the form carefully before submitting it to avoid errors or missing information.
+## Before Publishing
+Delivery times entered here are requests, not guarantees — confirm service areas, cut-off times, and surcharges before promising a window. Verify that the address format matches the carrier's requirements and that cash-on-delivery or account-billing options are only offered where you actually support them. Do not use the terms acknowledgment as a substitute for a full carrier agreement; link the actual terms separately and handle recipient contact data per your privacy policy.

@@ -1,29 +1,38 @@
 # Resident Amenity Access Tracking Consent Form - Help Guide
+
 ## Purpose
-The Resident Amenity Access Tracking Consent Form is a document that records a resident's agreement or consent to access certain amenities or facilities within their property management system.
+
+This form records a resident's consent for the property management team to log and track their use of shared amenities, such as the pool, fitness center, or clubhouse. The resident fills it out once per amenity when they request access, and property management keeps it on file so that access logging has documented permission. It collects the resident's identity and unit, the amenity and purpose, any household members covered, and an explicit confirmation of consent to tracking.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Review the form carefully and ensure you understand the purpose and requirements of the form.
-2. Select the category of the amenity or facility you are requesting access to.
-3. Enter a brief description of the amenity or facility.
-4. Enter the title of the form (e.g., "Consent to Access Community Pool").
-5. Select the date and time you wish to access the amenity or facility.
-6. Enter your email address and phone number (if applicable).
-7. Add any additional notes or comments about your request.
-8. Review and submit the form.
+
+1. Enter your **Resident Name** and **Unit Number** as they appear on your lease.
+2. Provide an **Email Address** so you can receive a confirmation of this consent.
+3. Select the **Amenity or Facility** this consent applies to.
+4. In **Purpose of Access**, explain why you are requesting access and how you expect to use the amenity.
+5. If household members are covered by this consent, list them in **Household Members Included**.
+6. Optionally provide **Preferred Access Hours** and a **Contact Phone**.
+7. Read the **I Consent to Access Tracking** statement carefully, and select "Yes" only if you understand and agree that your use of the amenity may be logged. Select "No" if you do not consent.
+8. Enter today's date in **Consent Date**, and use **Additional Notes** for anything else.
 
 ## Field-by-Field Explanation
-* **Resident Amenity Access Tracking Consent Form Category** (`resident_amenity_access_tracking_consent_form_category`): Select the category of the amenity or facility you are requesting access to. This field is required.
-* **Resident Amenity Access Tracking Consent Form Description** (`resident_amenity_access_tracking_consent_form_description`): Enter a brief description of the amenity or facility you are requesting access to.
-* **Resident Amenity Access Tracking Consent Form Title** (`resident_amenity_access_tracking_consent_form_title`): Enter the title of the form, such as "Consent to Access Community Pool".
-* **Resident Amenity Access Tracking Consent Form Date** (`resident_amenity_access_tracking_consent_form_date`): Select the date you wish to access the amenity or facility. This field is required.
-* **Resident Amenity Access Tracking Consent Form Time** (`resident_amenity_access_tracking_consent_form_time`): Select the time you wish to access the amenity or facility. This field is not required.
-* **Resident Amenity Access Tracking Consent Form Email** (`resident_amenity_access_tracking_consent_form_email`): Enter your email address. This field is not required.
-* **Resident Amenity Access Tracking Consent Form Phone** (`resident_amenity_access_tracking_consent_form_phone`): Enter your phone number. This field is not required.
-* **Resident Amenity Access Tracking Consent Form Note** (`resident_amenity_access_tracking_consent_form_note`): Enter any additional notes or comments about your request. This field is not required.
 
-## Tips
-* Please ensure you understand the purpose and requirements of the form before completing it.
-* Review your information carefully to ensure accuracy before submitting the form.
-* If you have any questions or concerns, contact your property management team for assistance.
+* **Resident Name**: Your name as shown on your lease.
+* **Unit Number**: The unit you live in.
+* **Email Address**: Where confirmation of this consent will be sent.
+* **Amenity or Facility**: Which amenity you are requesting access to.
+* **Purpose of Access**: Why you want access and how you'll use the amenity.
+* **Household Members Included** (optional): Other people covered by this consent.
+* **Preferred Access Hours** (optional): When you expect to use the amenity.
+* **Contact Phone** (optional): A number for the property team to reach you.
+* **I Consent to Access Tracking**: Your explicit agreement that usage may be logged.
+* **Consent Date**: The date this consent is given.
+* **Additional Notes** (optional): Anything else management should know.
+
+## Before Publishing
+
+- Make sure the tracking you describe in the consent statement matches what the property actually does — if access is logged by key card or sign-in sheet, say so. Consent that misdescribes the practice is not meaningful consent.
+- Confirm the amenity list and any household/guest rules against your building's current policies before publishing.
+- Usage logs are personal data: retain them only as long as your privacy policy and applicable rules allow, and restrict who can view them.
+- A resident who selects "No" should still be able to access amenities — make sure your workflow handles that case (for example, allowing access without logging).
+- If you later change how tracking works (new sensors, camera, longer retention), obtain fresh consent rather than relying on this form.

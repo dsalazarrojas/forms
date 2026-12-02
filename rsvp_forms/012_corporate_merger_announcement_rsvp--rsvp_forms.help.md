@@ -15,7 +15,7 @@ This form is used to track attendee information and responses to the corporate m
 
 ## Field-by-Field Explanation
 
-*   **Meeting Attendance** (`meeting_attendance`): Select the correct attendance status for yourself. Options include `True` (Attending), `False` (Not Attending), and `Not Applicable` (If you are not able to attend, but would like to be informed about the announcement).
+*   **Meeting Attendance** (`meeting_attendance`): Select the correct attendance status for yourself. Options include Yes (Attending), No (Not Attending), and `Not Applicable` (If you are not able to attend, but would like to be informed about the announcement).
 *   **Guest Name** (`guest_name`): Enter your name as you would like it to be displayed.
 *   **Guest Title** (`guest_title`): Enter your title or position (e.g., CEO, Manager, etc.).
 *   **Guest Company** (`guest_company`): Enter the name of your company, if relevant.

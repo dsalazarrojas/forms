@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: profile_information_sharing_consent_form
+    title: Profile Information Sharing Consent Form
     pages:
     - id: 1
       name: profile_information_sharing_consent
-      label: profile_information_sharing_consent
-      hint: null
+      label: Sharing Notes or Restrictions
+      hint: Optional limits, e.g., "share my email only, never my phone number."
       type: text
       options: []
       required: false
     - id: 2
       name: sharing_consent
-      label: sharing_consent
-      hint: null
+      label: May We Share Your Profile Information?
+      hint: Your overall decision. Yes lets the organization share the details you listed; No keeps them internal.
       type: select_one
       options:
       - 'Yes'
@@ -21,45 +21,47 @@ inputSchema:
       required: false
     - id: 3
       name: email_sharing
-      label: email_sharing
-      hint: null
+      label: Where May We Share Your Email?
+      hint: Select all audiences that may receive your email address. Leave blank to keep it internal.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Member directory
+      - Event organizers
+      - Newsletter and announcements
+      - Partner organizations
       required: false
     - id: 4
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Confirms age eligibility for programs with minimum ages; not shared unless you permit it.
       type: date
       options: []
       required: false
     - id: 5
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: The address this consent covers — use one you check regularly.
       type: email
       options: []
       required: false
     - id: 6
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional; include only if you are comfortable with it being on file.
       type: text
       options: []
       required: false
     - id: 7
       name: address
-      label: address
-      hint: null
+      label: Mailing Address
+      hint: Optional; needed only if the organization ships materials or badges to you.
       type: text
       options: []
       required: false
     - id: 8
       name: name
-      label: name
-      hint: null
+      label: Full Name
+      hint: Your name as you want it to appear on shared profiles.
       type: text
       options: []
       required: false

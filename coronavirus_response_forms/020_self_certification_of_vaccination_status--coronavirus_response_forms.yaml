@@ -1,186 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: self_certification_of_vaccination_status
+    title: Employee Vaccination Status Self-Certification
     pages:
     - id: 1
-      name: employer_id
-      label: Employer ID
-      hint: null
+      name: employee_name
+      label: Employee Full Name
+      hint: Your full legal name as it appears in your employment records.
       type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: employee_id
       label: Employee ID
-      hint: null
+      hint: Your staff or payroll number, if your company assigned one.
       type: text
       options: []
       required: false
-    - id: 4
+    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Work Email Address
+      hint: Where your employer will send confirmation and any follow-up questions.
       type: email
       options: []
       required: true
-    - id: 5
+    - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional daytime number in case HR needs to reach you about this record.
       type: text
       options: []
       required: false
+    - id: 5
+      name: employer_name
+      label: Employer Name
+      hint: The organization you are certifying your status to.
+      type: text
+      options: []
+      required: true
     - id: 6
+      name: employer_address
+      label: Employer Address
+      hint: The company location this certification applies to, if your employer operates multiple sites.
+      type: text
+      options: []
+      required: false
+    - id: 7
       name: vaccination_status
       label: Vaccination Status
-      hint: null
+      hint: Choose the option that matches your situation today.
       type: select_one
       options:
       - Fully vaccinated
-      - Partly vaccinated
-      - Not vaccinated
+      - Partially vaccinated
+      - Not yet vaccinated
       required: true
-    - id: 7
-      name: date_of_first_vaccination
-      label: Date of First Vaccination
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 8
-      name: date_of_last_vaccination
-      label: Date of Last Vaccination
-      hint: null
+      name: date_of_first_vaccination
+      label: Date of First Dose
+      hint: Leave blank if you have not received any COVID-19 vaccine dose.
       type: date
       options: []
       required: false
     - id: 9
+      name: date_of_last_vaccination
+      label: Date of Most Recent Dose
+      hint: The date of your latest dose, including boosters.
+      type: date
+      options: []
+      required: false
+    - id: 10
       name: vaccine_dose
-      label: Vaccine Dose
-      hint: null
+      label: Total Doses Received
+      hint: Count every COVID-19 dose including boosters; enter 0 if none.
       type: number
       options: []
-      required: true
-    - id: 10
+      required: false
+    - id: 11
       name: vaccine_type
-      label: Vaccine Type
-      hint: null
+      label: Vaccine Brand(s)
+      hint: Pick the closest match; choose "Mixed brands" if your doses came from different manufacturers.
       type: select_one
       options:
+      - Pfizer-BioNTech
       - Moderna
-      - Pfizer
-      - Johnson & Johnson
-      required: true
-    - id: 11
-      name: batch_id
-      label: Batch ID
-      hint: null
-      type: text
-      options: []
+      - Johnson & Johnson (Janssen)
+      - Novavax
+      - AstraZeneca
+      - Mixed brands
+      - Other or not sure
       required: false
     - id: 12
       name: lot_number
       label: Lot Number
-      hint: null
+      hint: Only if it is printed on your vaccination card; otherwise leave blank.
       type: text
       options: []
       required: false
     - id: 13
-      name: expiration_date
-      label: Expiration Date
-      hint: null
+      name: certification_expiration_date
+      label: Certification Renewal Date
+      hint: Leave blank unless your employer told you when this certification must be renewed.
       type: date
       options: []
-      required: true
+      required: false
     - id: 14
-      name: certification_expiration_date
-      label: Certification Expiration Date
-      hint: null
-      type: date
+      name: employee_signature
+      label: Employee Typed Signature
+      hint: Type your full legal name to certify that the information above is true to the best of your knowledge.
+      type: text
       options: []
       required: true
     - id: 15
-      name: certification_date
-      label: Certification Date
-      hint: null
-      type: date
+      name: employer_acknowledgement
+      label: Supervisor or HR Acknowledgement
+      hint: Completed by your employer's reviewer, typing their name to acknowledge receipt.
+      type: text
       options: []
       required: false
     - id: 16
-      name: employer_signature
-      label: Employer Signature
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 17
-      name: employee_signature
-      label: Employee Signature
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 18
       name: date_signed
       label: Date Signed
-      hint: null
+      hint: The date you completed this certification.
       type: date
       options: []
       required: true
-    - id: 19
-      name: certifying_employee
-      label: Certifying Employee
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: certifying_employee_id
-      label: Certifying Employee ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: employer_name
-      label: Employer Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: employer_address
-      label: Employer Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: employee_name
-      label: Employee Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: email_confirmation
-      label: Email Confirmation
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: phone_confirmation
-      label: Phone Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false

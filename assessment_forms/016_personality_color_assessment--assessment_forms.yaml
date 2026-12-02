@@ -1,69 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: personality_color_assessment
+    title: Personality Color Preference Assessment
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: intro_note
+      label: About This Assessment
+      hint: This is a fun preference exercise that groups responses by color as a conversation starter. There are no right or wrong answers, and it is not a psychological or personality test.
       type: note
       options: []
       required: false
     - id: 2
-      name: color_preferences
-      label: Color Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - Red
-      - Blue
-      - Green
-      - Yellow
-      required: true
-    - id: 3
-      name: personality_type
-      label: Personality Type
-      hint: null
+      name: preferred_color
+      label: Which color are you most drawn to right now?
+      hint: Choose the single color that appeals to you most today.
       type: select_one
       options:
-      - Type 1
-      - Type 2
-      - Type 3
-      - Type 4
+      - Red — energetic and action-oriented
+      - Blue — calm and thoughtful
+      - Green — balanced and supportive
+      - Yellow — optimistic and social
       required: true
+    - id: 3
+      name: secondary_color
+      label: Is there a second color you also like?
+      hint: Optionally choose a second color, or leave blank if one is enough.
+      type: select_one
+      options:
+      - Red — energetic and action-oriented
+      - Blue — calm and thoughtful
+      - Green — balanced and supportive
+      - Yellow — optimistic and social
+      required: false
     - id: 4
-      name: trait_1
-      label: Trait 1
-      hint: null
-      type: number
-      options: []
+      name: work_style
+      label: How do you most like to work with others?
+      hint: Choose the description that best fits your usual style.
+      type: select_one
+      options:
+      - I like to take charge and move quickly
+      - I like to think things through and be accurate
+      - I like to keep harmony and help the group
+      - I like to bring energy and connect people
       required: true
     - id: 5
-      name: trait_2
-      label: Trait 2
-      hint: null
-      type: number
-      options: []
-      required: true
+      name: under_stress
+      label: How do you tend to act under stress?
+      hint: Pick the statement that sounds most like you when things get pressured.
+      type: select_one
+      options:
+      - I become more direct and decisive
+      - I become more reserved and analytical
+      - I focus more on others and keeping peace
+      - I try to lighten the mood and stay flexible
+      required: false
     - id: 6
-      name: trait_3
-      label: Trait 3
-      hint: null
+      name: communication_preference
+      label: How do you prefer to communicate?
+      hint: Select your preferred style when working with a team.
+      type: select_one
+      options:
+      - Brief and to the point
+      - Detailed and precise
+      - Warm and encouraging
+      - Enthusiastic and expressive
+      required: false
+    - id: 7
+      name: open_reflection
+      label: Anything else you would like to add?
+      hint: Optionally share a short reflection on your color choices.
       type: text
       options: []
-      required: true
-    - id: 7
-      name: trait_4
-      label: Trait 4
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 8
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: true
+      required: false

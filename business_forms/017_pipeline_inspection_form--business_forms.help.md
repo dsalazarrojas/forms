@@ -1,28 +1,35 @@
-# pipeline_inspection_form - Help Guide
+# Pipeline Inspection Form - Help Guide
+
 ## Purpose
-The pipeline inspection form is used to collect information about the inspection status of a pipeline.
+
+This form records on-site inspections of pipeline segments. It is used by field inspectors, integrity engineers, or operations staff to document the pipeline's observable condition and any defects or follow-up actions. The form collects the asset identifier, location, inspection type and timing, condition rating, observations, and inspector details.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the inspection status of the pipeline from the options provided in the "pipeline_inspection" field.
-2. Provide a brief description of the pipeline details in the "pipeline_details" field.
-3. Enter the date and time of the inspection in the "inspection_date_time" field.
-4. Enter the time of the inspection in the "inspection_time" field.
-5. Enter the condition of the pipeline line in the "condition_of_line" field. Please note that this field is a note field, so you can enter any additional information about the pipeline's condition as needed.
-6. Enter the location of the pipeline in the "pipeline_location" field.
-7. Enter any additional notes about the pipeline in the "notes" field.
-8. Indicate whether or not you are the assigned inspector for the pipeline by selecting "Yes" or "No" in the "assigned_inspector" field.
-9. Enter your name in the "assigned_inspector_name" field if you are the assigned inspector.
+1. Enter the pipeline identifier, location, and any distinguishing details, then record the inspection date, time, and type.
+2. Select the overall condition observed and describe any defects, corrosion, leaks, or exposures — or note None observed if nothing was found.
+3. Record actions taken or recommended and the inspector name, then add any additional notes before submitting.
 
 ## Field-by-Field Explanation
 
-* **pipeline_inspection** (`pipeline_inspection_form`, `select_multiple`, required: false): Select "Yes" or "No" to indicate the status of the pipeline inspection.
-* **pipeline_details** (`pipeline_details`, `text`, required: false): Enter a brief description of the pipeline's details, such as its location, diameter, and materials used.
-* **inspection_date_time** (`inspection_date_time`, `date`, required: false): Enter the date and time of the inspection in the format `YYYY-MM-DD HH:MM:SS`.
-* **inspection_time** (`inspection_time`, `time`, required: false): Enter the time of the inspection in the format `HH:MM:SS`.
-* **condition_of_line** (`condition_of_line`, `note`, required: false): Enter the condition of the pipeline line, including any notes or observations about its condition.
-* **pipeline_location** (`pipeline_location`, `text`, required: false): Enter the location of the pipeline, including its city, state, and other relevant details.
-* **notes** (`notes`, `note`, required: false): Enter any additional notes or observations about the pipeline.
-* **assigned_inspector** (`assigned_inspector`, `select_one`, required: false): Select "Yes" or "No" to indicate whether you are the assigned inspector for the pipeline.
-* **assigned_inspector_name** (`assigned_inspector_name`, `text`, required: false): If you are the assigned inspector, enter your name in this field.
+* **Pipeline Inspection Record** (`intro_note`, `note`, optional): Guidance to record direct observations and note unverifiable conditions.
+* **Pipeline Identifier** (`pipeline_identifier`, `text`, required): Name, segment ID, or asset number from the register.
+* **Location** (`pipeline_location`, `text`, required): Site name, chainage, or GPS for the inspected segment.
+* **Pipeline Details** (`pipeline_details`, `text`, optional): Diameter, material, product, or year to identify the segment.
+* **Inspection Date** (`inspection_date`, `date`, required): Date of the on-site inspection.
+* **Inspection Time** (`inspection_time`, `time`, optional): Start time on site.
+* **Type of Inspection** (`inspection_type`, `select_one`, required): Routine walk, scheduled integrity check, post-incident follow-up, pre-commissioning, or other.
+* **Condition Observed** (`condition_of_line`, `select_one`, required): Overall condition from Good to Critical based on observation.
+* **Defects or Observations** (`issues_found`, `text`, optional): Defects or conditions noted. Write None observed if clear.
+* **Action Taken or Recommended** (`action_taken`, `text`, optional): Immediate actions and recommended follow-up.
+* **Inspector Name** (`assigned_inspector_name`, `text`, required): Person who carried out the inspection.
+* **Additional Notes** (`notes`, `text`, optional): Weather, access constraints, or photo references.
+
+## Before publishing
+
+Align the inspection types and condition scale with your integrity-management plan, standard operating procedures, and applicable safety regulations — this form is a field record and does not by itself certify pipeline integrity or regulatory compliance. Require that any critical finding triggers your separate urgent-notification and work-control process rather than relying on form submission alone. Handle location and asset data as operationally sensitive, apply your data-protection notice, and retain records for the period required by your management system and local regulations.
+
+## Tips
+
+* Attach photographs or instrument readings through your designated evidence system and reference them in the notes rather than relying on text alone.
+* Keep one submission per segment per visit so the date, condition, and inspector always refer to a single observation point.

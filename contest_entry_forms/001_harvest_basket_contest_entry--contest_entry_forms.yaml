@@ -1,186 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: harvest_basket_contest_entry
+    title: Harvest Basket Contest Entry
     pages:
     - id: 1
-      name: form_title
-      label: Harvest Basket Contest Entry
-      hint: null
+      name: entry_title
+      label: Entry Title
+      hint: 'Give your harvest basket a short, catchy name, such as "Autumn Orchard Basket" or "Sunrise Market Basket."'
       type: text
       options: []
       required: true
     - id: 2
-      name: form_category
-      label: Category
-      hint: null
+      name: entry_category
+      label: Entry Category
+      hint: 'Pick the category your basket competes in. Entries are judged within their category.'
       type: select_one
       options:
-      - fairs
-      - markets
-      - schools
-      - local businesses
+      - County Fair
+      - Farmers Market
+      - School Contest
+      - Local Business Display
       required: true
     - id: 3
-      name: form_description
-      label: Description
-      hint: null
-      type: note
+      name: entry_description
+      label: Basket Description
+      hint: 'Describe what is in your basket, the theme, and the story behind it. Judges use this to understand your entry.'
+      type: text
       options: []
       required: true
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: entrant_name
+      label: Entrant Name
+      hint: 'The person, group, or organization entering the contest.'
+      type: text
       options: []
       required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: 'The email where we notify the winner and send contest updates.'
+      type: email
       options: []
       required: true
     - id: 6
-      name: contact_name
-      label: Contact Name
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: 'A phone number we can reach if there are questions about your entry.'
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: photo_urls
-      label: Photo URLs
-      hint: null
+      name: photo_url
+      label: Photo URL
+      hint: 'Optional: a link to a photo of your finished basket so judges can view it even if it is not at the venue.'
       type: text
       options: []
       required: false
     - id: 8
-      name: contact_name_label
-      label: Contact Label
-      hint: null
+      name: basket_items
+      label: What Is In Your Basket
+      hint: 'List the main items, separated by commas, such as "apples, honey, jam, decorative gourds."'
       type: text
       options: []
       required: true
     - id: 9
-      name: contact_email
-      label: Contact E
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: delivery_method
+      label: How Will You Deliver Your Basket
+      hint: 'Let us know whether you are dropping it off or it will be shipped, so we can plan drop-off time.'
+      type: select_one
+      options:
+      - I will drop it off in person
+      - Shipping by mail or courier
+      - Already submitted at the venue
+      required: true
     - id: 10
-      name: contact_phone
-      label: Contact P
-      hint: null
+      name: entry_notes
+      label: Additional Notes
+      hint: 'Optional: anything else about your entry, such as special handling needs or allergens present.'
       type: text
       options: []
       required: false
     - id: 11
-      name: contact_address
-      label: Contact Ad
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: form_notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: contact_title
-      label: Contact T
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: contact_url
-      label: Contact UR
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: contact_business
-      label: Contact B
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: contact_school
-      label: Contact S
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_market
-      label: Contact M
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_fair
-      label: Contact F
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_other
-      label: Contact Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: form_submission
-      label: Submission
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: form_submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 22
-      name: form_submission_time
-      label: Submission Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 23
-      name: form_submission_note
-      label: Submission Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: contact_title
-      label: Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: form_submission_user
-      label: Submission By
-      hint: null
+      name: agree_rules
+      label: I agree to the contest rules and judging criteria
+      hint: 'Confirm that you have read the official contest rules and agree to the judging process.'
       type: select_one
       options:
-      - assigned tool
-      - other
+      - 'Yes, I agree'
       required: true

@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_welcome
       label: -- Welcome New Client --
-      hint: null
+      hint: "We are glad you are here. This form helps us get to know you before we begin."
       type: note
       options: []
       required: false
@@ -20,7 +20,7 @@ inputSchema:
     - id: 3
       name: section_client_details
       label: -- Client Details --
-      hint: null
+      hint: "Tell us how to reach you."
       type: note
       options: []
       required: false
@@ -55,7 +55,7 @@ inputSchema:
     - id: 8
       name: section_maternity
       label: -- Maternity Information --
-      hint: null
+      hint: "Help us understand your pregnancy timeline."
       type: note
       options: []
       required: false
@@ -90,7 +90,7 @@ inputSchema:
     - id: 13
       name: section_medical_info
       label: -- Medical Information --
-      hint: null
+      hint: "Share your care team and any relevant medical details."
       type: note
       options: []
       required: false
@@ -129,7 +129,7 @@ inputSchema:
     - id: 18
       name: section_birth_preferences
       label: -- Birth Preferences and Philosophy --
-      hint: null
+      hint: "Tell us what matters most for your birth experience."
       type: note
       options: []
       required: false
@@ -182,7 +182,7 @@ inputSchema:
     - id: 24
       name: section_doula_engagement
       label: -- Doula Engagement Details --
-      hint: null
+      hint: "Describe what you expect from your doula."
       type: note
       options: []
       required: false
@@ -223,7 +223,7 @@ inputSchema:
     - id: 29
       name: section_logistics
       label: -- Service Logistics --
-      hint: null
+      hint: "Set the schedule and scope of doula services."
       type: note
       options: []
       required: false
@@ -241,7 +241,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, Interested
-      - 'False'
+      - No, Not Interested
       - Maybe
       required: false
     - id: 32
@@ -265,7 +265,7 @@ inputSchema:
     - id: 34
       name: section_questions
       label: -- Questions and Concerns --
-      hint: null
+      hint: "Add any questions or concerns before we start."
       type: note
       options: []
       required: false

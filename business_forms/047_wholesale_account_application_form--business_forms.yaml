@@ -1,60 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: wholesale_account_application_form
+    title: Wholesale Account Application
     pages:
     - id: 1
-      name: account_type
-      label: Account Type
-      hint: null
-      type: select_one
-      options:
-      - Type 1
-      - Type 2
-      - Type 3
-      required: false
-    - id: 2
       name: company_name
-      label: Company Name
-      hint: null
+      label: Company Legal Name
+      hint: Registered business name as it appears on official documents
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: account_type
+      label: Account Type Requested
+      hint: Choose the wholesale tier that fits your purchasing needs
+      type: select_one
+      options:
+      - Retailer / Reseller
+      - Distributor
+      - Food Service / Hospitality
+      - Nonprofit or Institutional Buyer
+      required: true
     - id: 3
+      name: contact_name
+      label: Primary Contact Name
+      hint: Person authorized to manage this wholesale account
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Business Email
+      hint: Primary email for order confirmations and account updates
       type: email
       options: []
-      required: false
-    - id: 4
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: account_officer
-      label: Account Officer
-      hint: null
-      type: select_one
-      options:
-      - Officer 1
-      - Officer 2
-      - Officer 3
-      required: false
-    - id: 6
-      name: address
-      label: Address
-      hint: null
+      name: phone_number
+      label: Business Phone
+      hint: Best number to reach the primary contact during business hours
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: business_address
+      label: Business Address
+      hint: Street address, city, state, and country for billing and shipping
+      type: text
+      options: []
+      required: true
     - id: 7
       name: zip
-      label: Zip
-      hint: null
-      type: number
+      label: ZIP / Postal Code
+      hint: Postal code for the business address above
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: tax_id
+      label: Tax ID or Resale Number
+      hint: VAT, EIN, or resale certificate number where applicable
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: estimated_monthly_volume
+      label: Estimated Monthly Order Volume
+      hint: Approximate spend or units per month to help set terms
+      type: select_one
+      options:
+      - Under $1,000
+      - $1,000 - $5,000
+      - $5,000 - $25,000
+      - Over $25,000
+      required: false
+    - id: 10
+      name: how_heard
+      label: How Did You Hear About Us
+      hint: Referral, trade show, web search, or other source
+      type: text
       options: []
       required: false

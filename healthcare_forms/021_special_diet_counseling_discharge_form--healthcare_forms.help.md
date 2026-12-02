@@ -1,66 +1,34 @@
 # Special Diet Counseling Discharge Form - Help Guide
 ## Purpose
-This form is used to document the discharge status of patients, including their dietary restrictions, medical conditions, and follow-up appointments.
+This form documents the end of a patient's special diet counseling, so the care team has a clear record of why counseling ended and what the patient was told to do next. A dietitian or healthcare provider completes it at discharge, recording the patient's diet, nutrition goals, the guidance given, and any follow-up plan. It is a clinical documentation tool, not a meal plan or a substitute for the patient's care plan.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
 
-1. Enter the discharge date of the patient.
-2. Select any dietary restrictions that apply to the patient.
-3. Record the patient's weight at discharge.
-4. Note any patient medical conditions that need attention.
-5. Provide dietary guidance to the patient.
-6. Schedule follow-up appointments as necessary.
-7. List any healthcare providers involved in the patient's care.
-8. Record any patient allergies.
-9. List the patient's medication.
-10. Determine if the patient has a diet counseling form.
+1. Enter the patient identifier and the discharge date first.
+2. Choose the reason counseling is ending from the list.
+3. Record the patient's diet, the goals that were set, and the guidance you gave them to take home.
+4. Add any follow-up date or notes, then sign with your name and role.
 
 ## Field-by-Field Explanation
-### Discharge Date
-* **Discharge Date** (`discharge_date`, `date`, required): Enter the date of the patient's discharge.
-### Dietary Restrictions
-* **Dietary Restrictions** (`dietary_restrictions`, `select_multiple`, optional): Select any dietary restrictions that apply to the patient, such as "Yes" or "No".
-### Discharge Weight
-* **Discharge Weight** (`discharge_weight`, `number`, optional): Record the patient's weight at discharge.
-### Patient Medical Conditions
-* **Patient Medical Conditions** (`patient_medical_conditions`, `select_one`, optional): Select "Yes" or "No" if the patient has any medical conditions.
-### Dietary Guidance
-* **Dietary Guidance** (`dietary_guidance`, `note`, optional): Note any dietary guidance provided to the patient.
-### Follow Up
-* **Follow Up** (`follow_up`, `date`, optional): Schedule any follow-up appointments as necessary.
-### Healthcare Provider
-* **Healthcare Provider** (`healthcare_provider`, `select_multiple`, optional): List any healthcare providers involved in the patient's care.
-### Patient Allergies
-* **Patient Allergies** (`patient_allergies`, `select_multiple`, optional): Record any patient allergies.
-### Patient Medication
-* **Patient Medication** (`patient_medication`, `select_multiple`, optional): List the patient's medication.
-### Patient Diet Counseling Form
-* **Patient Diet Counseling Form** (`patient_diet_counseling_form`, `select_multiple`, optional): Determine if the patient has a diet counseling form.
-### Discharge Date 2
-* **Discharge Date 2** (`discharge_date_2`, `date`, optional): Enter the date of the patient's discharge (second instance).
-### Follow Up 2
-* **Follow Up 2** (`follow_up_2`, `date`, optional): Schedule any follow-up appointments as necessary (second instance).
-### Healthcare Provider 2
-* **Healthcare Provider 2** (`healthcare_provider_2`, `select_multiple`, optional): List any healthcare providers involved in the patient's care (second instance).
-### Patient Dietary Needs 2
-* **Patient Dietary Needs 2** (`patient_dietary_needs_2`, `select_one`, optional): Select "Yes" or "No" if the patient has any dietary needs (second instance).
-### Patient Medical Conditions 2
-* **Patient Medical Conditions 2** (`patient_medical_conditions_2`, `select_one`, optional): Select "Yes" or "No" if the patient has any medical conditions (second instance).
-### Discharge Weight 2
-* **Discharge Weight 2** (`discharge_weight_2`, `number`, optional): Record the patient's weight at discharge (second instance).
-### Dietary Guidance 2
-* **Dietary Guidance 2** (`dietary_guidance_2`, `note`, optional): Note any dietary guidance provided to the patient (second instance).
-### Patient Allergies 2
-* **Patient Allergies 2** (`patient_allergies_2`, `select_multiple`, optional): Record any patient allergies (second instance).
-### Patient Medication 2
-* **Patient Medication 2** (`patient_medication_2`, `select_multiple`, optional): List the patient's medication (second instance).
-### Follow Up 3
-* **Follow Up 3** (`follow_up_3`, `date`, optional): Schedule any follow-up appointments as necessary (third instance).
-### Patient Diet Counseling Form 2
-* **Patient Diet Counseling Form 2** (`patient_diet_counseling_form_2`, `select_multiple`, optional): Determine if the patient has a diet counseling form (second instance).
-### Patient Medical Conditions 3
-* **Patient Medical Conditions 3** (`patient_medical_conditions_3`, `select_one`, optional): Select "Yes" or "No" if the patient has any medical conditions (third instance).
+* **What is the patient's name or ID?**: The identifier your facility uses for the patient record. Follow your facility's rules about what belongs in a form like this.
+* **What date is the patient being discharged?**: The date counseling ends.
+* **Why is counseling ending?**: Pick the reason that fits, such as goals met, patient request, referral to another provider, loss of eligibility, or stopping attendance.
+* **What dietary restrictions or special diet is the patient following?**: The diet the patient was working with, such as low sodium, diabetic, or gluten-free.
+* **What nutrition goals were set during counseling?**: A short summary of the goals the patient worked toward while in counseling.
+* **What was the patient's weight at discharge?**: Optional, and only if weight tracking was part of the plan.
+* **What dietary guidance was provided at discharge?**: The concrete instructions the patient leaves with, so anyone reviewing the record knows what was communicated.
+* **Any food allergies to document?**: List allergies, or write "None known" if there are none.
+* **Any medications that affect the diet?**: Optional. Note anything that changes what the patient should eat.
+* **What is the follow-up date, if any?**: A scheduled review date, or blank when no follow-up is planned.
+* **Who completed this discharge form?**: Your name and role, so the record is attributable to a specific provider.
+* **Additional notes**: Any other detail relevant to the discharge.
 
-## Tips
-Please fill out this form carefully, ensuring that all required fields are completed before submitting. This form is designed to be completed once after a patient has been discharged from treatment.
+## Before Publishing
+Before you share this form, review the following:
+
+* This form records what a provider documented; it does not by itself make a diet plan valid or medically appropriate, and it should not be presented as proof of a particular clinical outcome.
+* The "guidance provided" field must reflect what was actually communicated to the patient. Entering instructions that were not given, or copying generic advice, can mislead the next care team.
+* Patient information on this form is health information. Confirm who has access to the responses, how they are stored, and how long they are retained under your facility's policy before collecting anything.
+* Use a patient identifier that complies with your facility's rules; if patient names are restricted, use a record number instead.
+* Only clinical staff authorized to complete discharge documentation should have access to submit this form, and the "who completed" field should capture the actual provider.

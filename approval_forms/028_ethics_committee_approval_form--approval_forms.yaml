@@ -1,200 +1,115 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: ethics_committee_approval_form
+    title: Ethics Committee Approval Request
     pages:
     - id: 1
-      name: research_project
-      label: Research Project
-      hint: null
+      name: principal_investigator_name
+      label: Principal Investigator Name
+      hint: Full legal name of the person responsible for the study.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: purpose_of_research
-      label: Purpose of Research
-      hint: null
-      type: text
+      name: pi_email
+      label: Principal Investigator Email
+      hint: The committee will send the review outcome here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: human_subjects
-      label: Human Subjects
-      hint: null
+      name: pi_department
+      label: Department or Institution
+      hint: Your department, school, or affiliated institution.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: animal_subjects
-      label: Animal Subjects
-      hint: null
+      name: project_title
+      label: Research Project Title
+      hint: The working or official title of the proposal under review.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: research_duration
-      label: Research Duration
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: approved_by
-      label: Approved By
-      hint: null
+      name: purpose_summary
+      label: Purpose and Research Questions
+      hint: 3–5 sentences summarizing the aims, questions, and methods at a level a non-specialist reviewer can follow.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: participant_population
+      label: Participants and Recruitment
+      hint: Who will be asked to participate, how many, and how they will be recruited and consented.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: date_approved
-      label: Date Approved
-      hint: null
+      name: ethics_risks
+      label: Ethical Considerations and Risk Mitigation
+      hint: Potential risks or sensitive aspects and how you will minimize them, including data protection.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: data_handling
+      label: Data Collection and Confidentiality Plan
+      hint: What data you will collect, where it is stored, who has access, and how identifiers are handled.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: review_type
+      label: Type of Review Requested
+      hint: Select the lane that matches your proposal's risk level.
+      type: select_one
+      options:
+      - Exempt or minimal risk
+      - Expedited review
+      - Full committee review
+      - Amendment to an approved protocol
+      - Continuing review or renewal
+      required: true
+    - id: 10
+      name: ideal_review_date
+      label: Requested Review Timeline
+      hint: When you would like a decision; the committee confirms the actual schedule.
       type: date
       options: []
       required: false
-    - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - Dr. John Smith
-      - Dr. Jane Doe
-      - Dr. Bob Johnson
-      required: false
-    - id: 10
-      name: research_institution
-      label: Research Institution
-      hint: null
+    - id: 11
+      name: supporting_documents
+      label: Documents Attached
+      hint: Check the materials you are submitting with this request.
       type: select_multiple
       options:
-      - University of XYZ
-      - Institution ABC
-      - Institution DEF
-      required: false
-    - id: 11
-      name: committee_reviewer_comments
-      label: Committee Reviewer Comments
-      hint: null
-      type: text
-      options: []
+      - Protocol or proposal document
+      - Participant information sheet and consent form
+      - Recruitment materials
+      - Data management plan
+      - Prior approval letters (for amendments or renewals)
+      - Other (list under additional notes)
       required: false
     - id: 12
-      name: committee_reviewer_recommendation
-      label: Committee Reviewer Recommendation
-      hint: null
+      name: funding_source
+      label: Funding Source
+      hint: Sponsor or internal funding, or "Unfunded / student project."
       type: text
       options: []
       required: false
     - id: 13
-      name: committee_reviewer_signature
-      label: Committee Reviewer Signature
-      hint: null
+      name: additional_notes
+      label: Additional Notes for the Committee
+      hint: Anything else reviewers should know before scheduling the review.
       type: text
       options: []
       required: false
     - id: 14
-      name: principal_investigator_name
-      label: Principal Investigator Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: principal_investigator_title
-      label: Principal Investigator Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: principal_investigator_institution
-      label: Principal Investigator Institution
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: research_team
-      label: Research Team
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: institutional_reviewer_comments
-      label: Institutional Reviewer Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: institutional_reviewer_recommendation
-      label: Institutional Reviewer Recommendation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: institutional_reviewer_signature
-      label: Institutional Reviewer Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: date_institutional_review
-      label: Date Institutional Review
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: ethics_committee_approval
-      label: Ethics Committee Approval
-      hint: null
+      name: declaration_ack
+      label: I confirm the information is accurate and I will not begin research activity before receiving ethics approval.
+      hint: Starting before approval may require re-review or suspension of the project.
       type: select_one
       options:
-      - Approved with Conditions
-      - Not Approved
-      - Approved
-      required: false
-    - id: 23
-      name: approval_date
-      label: Approval Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: approval_time
-      label: Approval Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: approval_note
-      label: Approval Note
-      hint: null
-      type: note
-      options: []
-      required: false
+      - I confirm and agree
+      required: true

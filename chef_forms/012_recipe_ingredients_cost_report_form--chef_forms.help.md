@@ -1,27 +1,36 @@
-# recipe_ingredients_cost_report_form - Help Guide
+# Recipe Ingredient Cost Report - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information about a recipe's ingredients, their costs, and yield. This form is likely used to report on recipe ingredients costs for internal usage, such as inventory management or pricing decisions.
+This report lets a chef, kitchen manager, or caterer cost a single recipe batch from its ingredient list up. It records what the ingredients cost at current purchase prices, the batch yield, and the resulting cost per portion or unit, so menus can be priced and margins checked on real numbers. Complete one report per recipe and update it whenever supplier prices move.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the **Recipe Title**, a brief description of the recipe.
-2. Select all the **Ingredients** involved in the recipe from the list.
-3. Enter the **Cost** of each selected ingredient.
-4. Enter the **Recipe Yield**, the total amount of the recipe's output.
-5. Enter the **Cost Per Unit**, the cost per unit of each ingredient.
-6. Calculate the **Total Cost**, by entering the cost of each ingredient multiplied by its unit cost.
-7. Enter the **Ingredient Weight**, the weight of each ingredient used in the recipe.
-8. Calculate the **Recipe Cost**, by summing up the total cost of all ingredients.
+1. Name the recipe exactly as it appears on your menu or production sheet.
+2. List every ingredient with quantities and units.
+3. Enter the total cost of that ingredient list at your latest purchase prices.
+4. State the batch yield with its unit (portions, loaves, liters).
+5. Divide batch cost by yield to get the cost per yield unit.
+6. Add any labor or packaging costs if your kitchen includes them, then enter the total recipe cost.
+7. Note anything affecting the numbers and sign the report with your name.
 
 ## Field-by-Field Explanation
-* **Recipe Title** (text, optional): Enter a brief title for the recipe.
-* **Ingredients** (select multiple, optional): Select all the ingredients involved in the recipe from the list.
-* **Cost** (number, optional): Enter the cost of each selected ingredient.
-* **Recipe Yield** (number, optional): Enter the total amount of the recipe's output.
-* **Cost Per Unit** (number, optional): Enter the cost per unit of each ingredient.
-* **Total Cost** (number, optional): Calculate the total cost by multiplying the cost of each ingredient by its unit cost.
-* **Ingredient Weight** (number, optional): Enter the weight of each ingredient used in the recipe.
-* **Recipe Cost** (number, optional): Calculate the recipe cost by summing up the total cost of all ingredients.
-* **Ingredient Notes** (note, optional): Enter any additional information about each ingredient.
-* **Submit** (select one, optional): Choose between **Submit** or **Cancel** to finalize or cancel the form.
+
+* **Recipe Name** (`recipe_title`, text, required) - The dish this report covers.
+* **Ingredient List** (`ingredients`, text, required) - Every ingredient with quantity and unit, written out in full.
+* **Total Ingredient Cost for the Batch** (`ingredient_cost`, number, required) - What the listed ingredients cost at current prices.
+* **Recipe Yield** (`recipe_yield`, text, required) - The batch output with units, such as "24 portions".
+* **Cost per Yield Unit** (`ingredient_cost_per_unit`, number, required) - Batch cost divided by yield; this is the number to compare against menu pricing.
+* **Additional Costs (Labor, Packaging)** (`cost`, number, optional) - Non-ingredient costs included in this batch's economics, if your kitchen tracks them.
+* **Finished Batch Weight or Volume** (`ingredient_weight`, number, optional) - Total finished output by weight or volume, where tracked.
+* **Total Recipe Cost** (`recipe_cost`, number, required) - Ingredient cost plus any additional costs above.
+* **Notes** (`ingredient_notes`, text, optional) - Price volatility, supplier changes, substitutions, or waste observed while costing.
+* **Prepared By** (`prepared_by`, text, required) - Who prepared this costing, for follow-up questions.
+
+## Tips
+* Cost ingredients at what you actually paid last, not catalog prices - the report is only as good as its inputs.
+* Keep yields consistent (always portions, always grams) so reports stay comparable across recipes.
+* Re-cost seasonal dishes whenever a key ingredient's price changes by more than about 10%.
+
+## Before publishing
+* Decide whether this report feeds menu pricing directly or is advisory only, and say so in your internal instructions - food costs alone do not set a sustainable menu price.
+* Align quantity units (metric versus imperial) across your recipe files before rollout so reports are comparable.
+* If multiple cooks will submit reports, agree on who reviews them and how often costs are refreshed against supplier invoices.

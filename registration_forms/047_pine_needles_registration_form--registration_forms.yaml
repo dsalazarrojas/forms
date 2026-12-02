@@ -1,64 +1,94 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: pine_needles_registration_form
+    title: Pine Needle Collection Registration Form
     pages:
     - id: 1
-      name: participant_information
-      label: participant_information
-      hint: null
+      name: participant_name
+      label: Full Name
+      hint: Enter your full name so we can confirm your registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pine_needles_type
-      label: pine_needles_type
-      hint: null
-      type: select_one
-      options:
-      - Pine Needles - Green
-      - Pine Needles - Yellow
-      - Pine Needles - Red
-      required: false
+      name: participant_email
+      label: Email Address
+      hint: Use an address you check for collection event updates and confirmation.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: collection_event
-      label: collection_event
-      hint: null
+      name: participant_phone
+      label: Phone Number
+      hint: Optional. Include your country and area code if you can be reached by phone.
       type: text
       options: []
       required: false
     - id: 4
-      name: collection_event_date
-      label: collection_event_date
-      hint: null
-      type: date
+      name: collection_site
+      label: Collection Site or Address
+      hint: The address where you plan to drop off or receive pine needles.
+      type: text
       options: []
       required: false
     - id: 5
-      name: participant_email
-      label: participant_email
-      hint: null
-      type: email
+      name: collection_event
+      label: Collection Event Name
+      hint: If this is for a specific event, enter its name.
+      type: text
       options: []
       required: false
     - id: 6
-      name: participant_phone
-      label: participant_phone
-      hint: null
-      type: text
+      name: collection_date
+      label: Preferred Collection Date
+      hint: Pick the date you would like to take part.
+      type: date
       options: []
       required: false
     - id: 7
-      name: submit
-      label: submit
-      hint: null
-      type: text
+      name: collection_time
+      label: Preferred Collection Time
+      hint: Choose a time window if the event offers one.
+      type: time
       options: []
       required: false
     - id: 8
-      name: submit
-      label: submit
-      hint: null
+      name: quantity
+      label: Estimated Amount
+      hint: Roughly how many bags or bundles you expect to collect.
+      type: select_one
+      options:
+      - Small (1 to 3 bags)
+      - Medium (4 to 10 bags)
+      - Large (more than 10 bags)
+      - Not sure yet
+      required: false
+    - id: 9
+      name: pine_needles_type
+      label: Pine Needles Type
+      hint: Choose the closest match for the needles you are collecting, if known.
+      type: select_one
+      options:
+      - Green pine needles
+      - Dried pine needles
+      - Mixed
+      - Not sure
+      required: false
+    - id: 10
+      name: special_requests
+      label: Special Requests or Notes
+      hint: Let the organizers know about equipment needs, accessibility, or other details.
       type: text
       options: []
       required: false

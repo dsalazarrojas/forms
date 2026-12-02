@@ -1,31 +1,28 @@
-# Prophets - Help Guide
+# Hostel Guest Check-Out Form
+
 ## Purpose
-The Prophets form is used to collect information about new payments for booking-related transactions. It's essential to fill out this form accurately to ensure proper payment processing.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+Guests fill out this form at the front desk when they leave the hostel. It lets staff confirm your identity and room, settle any final charges, record that keys or access cards were returned, and capture a receipt email. The form collects your contact details, check-out date, key return status, the amount due and how it was paid, plus optional feedback and lost-and-found notes.
 
-1. Fill out the required fields:
-	* Check Out Date: Enter the date you plan to check out from the room.
-	* Room Number: Enter the room number for the booking.
-	* Payment Method: Select a payment method (Online Payment, Cash, or Other).
-	* Total Amount: Enter the total amount for the payment.
-	* Payment Status: Indicate if the payment is already made or still outstanding.
-2. Fill out the non-required fields if necessary:
-	* Email: Enter your email address for communication purposes.
-	* Phone: Enter your phone number for additional information.
-	* Comments: Add any additional comments about the payment or booking.
-3. Review and submit the form to complete the payment process.
+## How to fill it out
 
-## Field-by-Field Explanation
-- **Check Out Date** (`check_out_date`, date, required): Enter the date you plan to check out from the room.
-- **Room Number** (`room_number`, number, required): Enter the room number for the booking.
-- **Comments** (`comments`, note, optional): Add any additional comments about the payment or booking.
-- **Email** (`email`, email, optional): Enter your email address for communication purposes.
-- **Phone** (`phone`, text, optional): Enter your phone number for additional information.
-- **Payment Method** (`payment_method`, select_one, required): Select a payment method (Online Payment, Cash, or Other).
-- **Payment Details** (`payment_details`, select_multiple, optional): Select all applicable payment details (Rent, Food, or Other).
-- **Total Amount** (`total_amount`, number, required): Enter the total amount for the payment.
-- **Payment Status** (`payment_status`, select_one, required): Indicate if the payment is already made or still outstanding.
-- **Comments** (`comments`, note, optional): Add any additional comments about the payment or booking.
-- **Payment Method** (`payment_method`, select_one, optional): Select a payment method (Online Payment, Cash, or Other).
+- **Guest Name** — Enter your full name as it appears on your booking.
+- **Email Address** — The email you booked with; your receipt is sent here.
+- **Phone Number** — Optional. Add your number only if the hostel might need to reach you after check-out.
+- **Room Number** — The room you stayed in. If you are unsure, the front desk can look it up.
+- **Bed Number** — Optional. For shared dorms, your bed number.
+- **Check-Out Date** — Today's date, or the date you are actually leaving.
+- **Key or Access Card Returned** — Confirm you have handed back your key or card. Select "Not issued" if you never received one.
+- **Outstanding Charges to Settle** — Optional. Describe any charges beyond the original booking, such as late fees or extras.
+- **Payment Method** — How the final balance is being paid.
+- **Total Amount Due** — The amount being settled now, including any outstanding charges.
+- **Payment Status** — Select "Paid" once the balance is settled.
+- **Feedback on Your Stay** — Optional. Share anything about your experience, good or bad.
+- **Lost and Found** — Optional. Note any belongings you left behind and where you think they are.
+
+## Before publishing
+
+- This form records a payment settlement but should not be used to enter card numbers; keep actual card payment in a PCI-compliant system and treat this form as a settlement record.
+- Confirm how the hostel wants deposits and key deposits handled, and whether "Not issued" for keys needs a staff override.
+- Decide who reviews check-out forms at the end of each day, and how lost-and-found items get logged and followed up.
+- Check local data rules for retaining guest contact details, and note in your privacy materials how long you keep this data.

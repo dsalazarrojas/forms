@@ -12,180 +12,132 @@
 inputSchema:
   type: object
   properties:
-    title: mental_health_case_consultation_form
+    title: Mental Health Case Consultation Request
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Info
-      hint: null
-      type: text
+      name: about_this_request
+      label: About This Consultation Request
+      hint: This request goes to a senior clinical consultant. Remove your client's name, birthdate, address, and any other identifying details before you submit.
+      type: note
       options: []
       required: false
     - id: 2
-      name: mental_status
-      label: Mental Status
-      hint: null
+      name: clinician_name
+      label: Your Name
+      hint: First and last name of the clinician requesting the consultation.
       type: text
       options: []
       required: true
     - id: 3
-      name: chief_complaint
-      label: Chief Complaint
-      hint: null
+      name: credentials
+      label: License Or Credentials
+      hint: For example LCSW, LMFT, LPC, PsyD, or MD, plus the issuing state if applicable.
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: chief_complaint_2
-      label: Chief Complaint 2
-      hint: null
+      name: practice_setting
+      label: Practice Or Agency
+      hint: The clinic, agency, or private practice where you work.
       type: text
       options: []
       required: false
     - id: 5
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: note
+      name: work_email
+      label: Work Email
+      hint: We use this to confirm receipt and send the consultation schedule.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: social_history
-      label: Social History
-      hint: null
-      type: note
+      name: phone_number
+      label: Phone Number
+      hint: Best number for the consultation call, if one is scheduled.
+      type: text
       options: []
       required: false
     - id: 7
-      name: family_history
-      label: Family History
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consultation_focus
+      label: Primary Focus Of Consultation
+      hint: Pick the area where you most need input; the consultant prepares around this.
+      type: select_one
+      options:
+      - Diagnostic clarification
+      - Treatment planning
+      - Risk and safety concerns
+      - Ethical dilemma
+      - Provider burnout or countertransference
+      - Complex family dynamics
+      - Other
+      required: true
     - id: 8
-      name: medications
-      label: Medications
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: client_age_group
+      label: Client Age Group
+      hint: Age bracket of the client the case concerns.
+      type: select_one
+      options:
+      - Child (under 13)
+      - Adolescent (13-17)
+      - Adult (18-64)
+      - Older adult (65+)
+      required: true
     - id: 9
-      name: chief_complaint_3
-      label: Chief Complaint 3
-      hint: null
+      name: presenting_concerns
+      label: Presenting Concerns
+      hint: Briefly describe the client's presenting problems using initials or descriptions, not names.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: mental_status_2
-      label: Mental Status 2
-      hint: null
+      name: history_summary
+      label: Relevant History Summary
+      hint: Treatment history, previous interventions, and what has or has not helped so far.
       type: text
       options: []
       required: false
     - id: 11
-      name: mental_status_3
-      label: Mental Status 3
-      hint: null
+      name: current_approach
+      label: Current Treatment Approach
+      hint: Therapy modality, any prescribed medications, and other services currently involved.
       type: text
       options: []
       required: false
     - id: 12
-      name: mental_status_4
-      label: Mental Status 4
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: safety_concerns
+      label: Active Safety Concerns
+      hint: Answer accurately so the consultant can prepare appropriately for the session.
+      type: select_one
+      options:
+      - None identified
+      - Self-harm or suicide risk
+      - Risk to others
+      - Abuse or neglect concerns
+      - Multiple safety concerns
+      required: true
     - id: 13
-      name: mental_status_5
-      label: Mental Status 5
-      hint: null
+      name: consultation_questions
+      label: Questions For The Consultant
+      hint: List the specific questions you want the consultant to address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: chief_complaint_4
-      label: Chief Complaint 4
-      hint: null
-      type: text
-      options: []
+      name: format_preference
+      label: Preferred Consultation Format
+      hint: How you would like the consultation to take place.
+      type: select_one
+      options:
+      - Video call
+      - Phone call
+      - Written response
+      - No preference
       required: false
     - id: 15
-      name: mental_status_6
-      label: Mental Status 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: chief_complaint_5
-      label: Chief Complaint 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: mental_status_7
-      label: Mental Status 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: mental_status_8
-      label: Mental Status 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: mental_status_9
-      label: Mental Status 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: chief_complaint_6
-      label: Chief Complaint 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: mental_status_10
-      label: Mental Status 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: chief_complaint_7
-      label: Chief Complaint 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: mental_status_11
-      label: Mental Status 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: chief_complaint_8
-      label: Chief Complaint 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: mental_status_12
-      label: Mental Status 12
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: deidentification_confirmation
+      label: De-Identification Confirmation
+      hint: Confirm your summary contains no names, contact details, or other direct identifiers.
+      type: select_one
+      options:
+      - Yes, all identifying details have been removed
+      - No, my summary still contains identifying details
+      required: true

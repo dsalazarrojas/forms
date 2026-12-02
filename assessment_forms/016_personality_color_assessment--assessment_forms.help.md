@@ -1,27 +1,28 @@
-# personality_color_assessment - Help Guide
+# Personality Color Preference Assessment - Help Guide
+
 ## Purpose
-The personality color assessment form is designed to help you determine your personal preferences and characteristics based on color choices. This assessment is an essential part of the process to categorize yourself accurately.
+
+This form is a light, conversation-starting exercise that groups self-described preferences by color (red, blue, green, yellow) to help teams or workshop participants talk about work styles and communication. It collects a primary and optional secondary color, plus a few style questions, so a facilitator can use the results for icebreakers or team discussion.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Please review the form carefully to understand the questions and choices provided.
-2. Answer each question according to your personal preferences and feelings.
-3. Select the corresponding options for each question based on your choices.
-4. Ensure that you answer all required fields.
+Read the note at the top, choose the color that appeals to you most right now, and optionally add a second color. Then answer the short style questions based on how you usually work and communicate — choose what feels most like you, not what you think is expected. Finish with any brief reflection you want to share.
 
 ## Field-by-Field Explanation
-- **Color Preferences** (`color_preferences`, select_multiple, required): Choose all the colors that you personally prefer or find appealing. This is not about your favorite color in general, but rather the colors that evoke a particular feeling or mood.
-  - **Type 1** (`personality_type`, select_one, required): Choose the option that best describes your personality.
-  - **Type 2** (`personality_type`, select_one, required): Choose the option that best describes your personality.
-  - **Type 4** (`personality_type`, select_one, required): Choose the option that best describes your personality.
-  - **Trait 1** (`trait_1`, number, required): Enter a numerical value for this trait.
-  - **Trait 2** (`trait_2`, number, required): Enter a numerical value for this trait.
-  - **Trait 3** (`trait_3`, text, required): Enter a brief description of this trait.
-  - **Trait 4** (`trait_4`, time, required): Choose a time of day when you feel most energetic.
-  - **Date of Birth** (`date_of_birth`, date, required): Enter your date of birth in the format mm/dd/yyyy.
+
+* **About This Assessment** (`intro_note`, note): Context that this is a preference activity, not a validated personality test.
+* **Which color are you most drawn to right now?** (`preferred_color`, select_one, required): Your primary color choice.
+* **Is there a second color you also like?** (`secondary_color`, select_one, optional): An optional second color if one is not enough.
+* **How do you most like to work with others?** (`work_style`, select_one, required): Your usual approach to teamwork.
+* **How do you tend to act under stress?** (`under_stress`, select_one, optional): Your typical response when things get pressured.
+* **How do you prefer to communicate?** (`communication_preference`, select_one, optional): Your preferred communication style.
+* **Anything else you would like to add?** (`open_reflection`, text, optional): Space for a short reflection on your choices.
+
+## Before Publishing
+
+Do not present this exercise as a psychological assessment, personality diagnosis, or predictor of job performance, and do not use its results for hiring, promotion, or clinical decisions. The color groupings are a facilitation metaphor, not an evidence-based instrument. If you use it in a workplace or classroom, make participation voluntary, let people skip any item, and store responses as you would any personal preference data — access-limited and not retained longer than the activity requires.
 
 ## Tips
-- Be honest and accurate when answering each question.
-- Take your time to review each question carefully before making a choice.
-- If you are unsure about any question, please ask for help.
+
+* Works best live in a workshop where the facilitator can explain that colors are for discussion, not labeling.
+* If you want to reuse the form, consider adding a session date rather than collecting date of birth, which this kind of activity does not need.

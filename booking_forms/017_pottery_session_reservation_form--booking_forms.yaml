@@ -4,108 +4,98 @@ inputSchema:
     title: Pottery Session Reservation Form
     pages:
     - id: 1
-      name: start_time
-      label: start-time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 2
-      name: end_time
-      label: end-time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 3
       name: student_name
       label: Student Name
-      hint: null
+      hint: Enter the name of the person attending the pottery session.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Enter the email where you want to receive the session confirmation.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number the studio can reach you at if the schedule changes.
       type: text
       options: []
       required: false
     - id: 4
-      name: student_name
-      label: Student Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: student_classes
-      label: Student Classes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
       name: pottery_session
       label: Pottery Session
-      hint: null
+      hint: Select the pottery activity you would like to book.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Wheel Throwing
+      - Hand Building
+      - Glazing Workshop
+      - Sculpture Basics
+      - Open Studio
       required: true
+    - id: 5
+      name: session_type
+      label: Session Type
+      hint: Select how the session will be run.
+      type: select_one
+      options:
+      - One-On-One
+      - Group Session
+      - Drop-In
+      - Private Party
+      required: true
+    - id: 6
+      name: date
+      label: Session Date
+      hint: Enter the date of the session in YYYY-MM-DD format.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: start_time
+      label: Start Time
+      hint: Enter the time the session starts.
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: end_time
+      label: End Time
+      hint: Enter the time the session is expected to end, if known.
+      type: time
+      options: []
+      required: false
     - id: 9
       name: instructor
       label: Instructor
-      hint: null
+      hint: Enter the name of the preferred instructor, if you have one.
       type: text
       options: []
       required: false
     - id: 10
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: student_quantity
+      label: Number of Students
+      hint: Enter how many students will attend the session.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 11
-      name: session_type
-      label: Session Type
-      hint: null
+      name: experience_level
+      label: Experience Level
+      hint: Select the experience level of the student or group, if known.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 12
-      name: student_quantity
-      label: Student Quantity
-      hint: null
-      type: number
-      options: []
+      - Beginner
+      - Intermediate
+      - Advanced
       required: false
-    - id: 13
+    - id: 12
       name: notes
       label: Notes
-      hint: null
+      hint: Add any special requests, accessibility needs, or questions for the studio.
       type: note
-      options: []
-      required: false
-    - id: 14
-      name: student_quantity
-      label: Student Quantity
-      hint: null
-      type: number
       options: []
       required: false

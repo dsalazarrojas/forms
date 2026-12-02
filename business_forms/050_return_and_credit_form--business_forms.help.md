@@ -1,46 +1,35 @@
-# return_and_credit_form - Help Guide
+# Return And Credit Request - Help Guide
 
 ## Purpose
-The return_and_credit_form is used to document the return or credit process for a purchase, including the reason for the return, the amount to be credited, and the method of credit.
+This form starts a return: you tell us which order and item you are sending back, why, and whether you want a refund, store credit, replacement, or exchange. Customers use it any time something arrives damaged, faulty, incorrect, or simply unwanted within our return window. Our team reviews each request, issues return instructions with an RMA number, and confirms the credit once the item is inspected.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Select the type of return you wish to initiate, either Refund, Partial Refund, or Store Credit.
-2. Enter the reason for the return in the return_reason field.
-3. Enter the date of the return in the return_date field.
-4. Enter the credit amount in the credit_amount field.
-5. Choose the method of credit, either Cash, Check, or Credit Card.
-6. Enter any additional comments in the return_comment field.
-7. The seller can enter their comments in the seller_comment field.
-8. The buyer can enter their response in the buyer_response field.
-9. Select the status of the return, either Open or Closed.
-10. Enter any additional comments about the status in the status_comment field.
-11. Select whether the deleted_at timestamp is included in the return process.
-12. Select whether the updated_at timestamp is included in the return process.
-13. Select whether the created_at timestamp is included in the return process.
+1. Find your order or invoice number and enter it along with your name and email.
+2. Identify the exact item and how many units you are returning.
+3. Choose the reason for the return and the resolution you would prefer.
+4. Add condition details and anything else that helps us understand the issue, then submit and watch your email for instructions.
 
 ## Field-by-Field Explanation
-* **return_page (Required: false)**: Select the type of return you wish to initiate, either Refund, Partial Refund, or Store Credit.
-* **return_reason (Required: false)**: Enter the reason for the return.
-* **return_date (Required: false)**: Enter the date of the return.
-* **credit_amount (Required: false)**: Enter the amount to be credited.
-* **credit_method (Required: false)**: Choose the method of credit, either Cash, Check, or Credit Card.
-* **return_comment (Required: false)**: Enter any additional comments about the return.
-* **seller_comment (Required: false)**: Enter any comments from the seller.
-* **buyer_response (Required: false)**: Enter your response as the buyer.
-* **return_status (Required: false)**: Select the status of the return, either Open or Closed.
-* **status_comment (Required: false)**: Enter any additional comments about the status.
-* **form_id (Required: false)**: Enter the ID of the form.
-* **assigned_tool (Required: false)**: Enter the tool assigned to the form.
-* **created_at (Required: false)**: Enter the time when the form was created.
-* **updated_at (Required: false)**: Enter the time when the form was last updated.
-* **deleted_at (Required: false)**: Enter the time when the form was deleted.
-* **created_by (Required: false)**: Enter the user who created the form.
-* **updated_by (Required: false)**: Enter the user who updated the form.
-* **deleted_by (Required: false)**: Enter the user who deleted the form.
-* **updated_user_id (Required: false)**: Enter the user ID of the form.
-* **deleted_user_id (Required: false)**: Enter the user ID of the form.
-* **created_user_id (Required: false)**: Enter the user ID of the form.
-* **deleted_at_included (Required: false)**: Select whether the deleted_at timestamp is included in the return process.
-* **updated_at_included (Required: false)**: Select whether the updated_at timestamp is included in the return process.
-* **created_at_included (Required: false)**: Select whether the created_at timestamp is included in the return process.
+* **Order Or Invoice Number** (text, required): Pulls up your original purchase.
+* **Your Name** (text, required): As it appeared on the order.
+* **Email Address** (email, required): Where return instructions and status updates go.
+* **Phone Number** (text, optional): Backup contact if we need a quick answer.
+* **Item Name Or SKU** (text, required): The specific product being returned.
+* **Quantity Returning** (number, required): Units going back in this request.
+* **Purchase Date** (date, optional): Confirms eligibility against the return window.
+* **Reason For Return** (select one, required): Routes damage and defect claims differently from change-of-mind returns.
+* **Resolution Requested** (select one, required): Refund, store credit, replacement, or exchange.
+* **Amount Expected** (number, optional): Your own estimate; the final figure follows inspection.
+* **Packaging Condition** (select one, optional): Sets expectations for restocking or disposal.
+* **Additional Details** (text, optional): Context such as when a defect first appeared.
+* **Preferred Contact Method** (select one, optional): Email, phone, or either.
+* **Office Use Notes** (note, staff only): Reserved for our team's RMA and inspection records.
+
+## Tips
+* One form per item keeps credits accurate when different reasons apply to different products.
+* Keep the original packaging until your return is confirmed; it often affects the credit amount.
+
+## Before publishing
+* State your actual return window, eligibility rules, and who pays return shipping in the linked policy page; submitting this form does not guarantee approval, and final credit amounts are set after inspection.
+* Explain refund timing honestly: approved refunds go back through the original payment method and post on your processor's schedule, while store credit follows whatever terms your policy sets.
+* Never collect card numbers here. Refunds are issued to the original payment method through your payment processor, so remove any field that invites sensitive payment data before publishing.

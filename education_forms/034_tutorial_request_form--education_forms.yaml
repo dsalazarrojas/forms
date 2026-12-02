@@ -1,86 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: tutorial_request_form
+    title: Tutorial Request Form
     pages:
     - id: 1
-      name: tutorial_request_form
-      label: request_tutorial
-      hint: null
+      name: request_title
+      label: Request Title
+      hint: Give your request a short title, like "Intro to Python lists".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: subject
-      label: subject_area
-      hint: null
+      name: name
+      label: Your Name
+      hint: Let us know who's making the request.
       type: text
       options: []
       required: true
     - id: 3
-      name: topic
-      label: topic_area
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We'll reply to this address about your tutorial request.
+      type: email
       options: []
       required: true
     - id: 4
-      name: description
-      label: description
-      hint: null
+      name: subject
+      label: Subject Area
+      hint: The main subject of the tutorial you're asking for.
       type: text
       options: []
       required: true
     - id: 5
-      name: preferred_contact_method
-      label: preferred_contact_method
-      hint: null
+      name: topic
+      label: Specific Topic
+      hint: The specific topic within that subject you'd like covered.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: experience_level
+      label: Your Experience Level
+      hint: Choose the option that best matches your familiarity with this subject.
       type: select_one
       options:
-      - Contact me via email
-      - Contact me via phone
-      - Contact me via chat
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
+    - id: 7
+      name: description
+      label: What Do You Want to Learn?
+      hint: Describe what you'd like the tutorial to cover and why.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How would you like us to get in touch about this request?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Chat
       required: false
-    - id: 6
+    - id: 9
       name: preferred_contact_time
-      label: preferred_contact_time
-      hint: null
-      type: select_multiple
+      label: Preferred Contact Time
+      hint: When is the best time to reach you?
+      type: select_one
       options:
       - Morning
       - Afternoon
       - Evening
       - Weekend
-      required: false
-    - id: 7
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chatjimmy2
-      required: false
-    - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: phone
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy3
-      - chatjimmy4
       required: false

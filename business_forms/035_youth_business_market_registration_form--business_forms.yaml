@@ -1,162 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: youth_business_market_registration_form
+    title: Youth Business Market Registration
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Information
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Enter the youth participant's full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: business_name
-      label: Business Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: market_date
-      label: Market Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: market_time
-      label: Market Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: registration_fee
-      label: Registration Fee
-      hint: null
+      name: participant_age
+      label: Participant Age
+      hint: Enter the participant's age
       type: number
       options: []
-      required: false
-    - id: 6
-      name: event_organizer
-      label: Event Organizer
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: contact_person
-      label: Contact Person
-      hint: null
+      required: true
+    - id: 3
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: Enter the parent or guardian's full name
       type: text
       options: []
-      required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: null
+      required: true
+    - id: 4
+      name: parent_email
+      label: Parent or Guardian Email
+      hint: Enter the parent or guardian's email address
       type: email
       options: []
-      required: false
-    - id: 9
-      name: phone
-      label: Phone
-      hint: null
+      required: true
+    - id: 5
+      name: parent_phone
+      label: Parent or Guardian Phone
+      hint: Enter the parent or guardian's phone number
       type: text
       options: []
-      required: false
-    - id: 10
-      name: event_details
-      label: Event Details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: business_license
-      label: Business License
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: participant_count
-      label: Participant Count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: business_type
-      label: Business Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: market_location
-      label: Market Location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: event_description
-      label: Event Description
-      hint: null
+      required: true
+    - id: 6
+      name: business_name
+      label: Youth Business Name
+      hint: Enter the name of the youth business
       type: text
       options: []
-      required: false
-    - id: 16
-      name: participant_info_2
-      label: Additional Participant Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
+      required: true
+    - id: 7
       name: business_category
       label: Business Category
-      hint: null
+      hint: Select the category that best fits the youth business
+      type: select_one
+      options:
+      - Food and beverage
+      - Crafts and handmade goods
+      - Art and design
+      - Clothing and accessories
+      - Services
+      - Other
+      required: true
+    - id: 8
+      name: business_description
+      label: Business Description
+      hint: Briefly describe what the youth business sells or offers
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: market_date
+      label: Preferred Market Date
+      hint: Select the market date you are registering for
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: market_location
+      label: Market Location Preference
+      hint: Select your preferred market location if more than one is available
+      type: select_one
+      options:
+      - Main market — downtown
+      - Community center market
+      - School-hosted market
+      - No preference
+      required: false
+    - id: 11
+      name: previous_participation
+      label: Has the Participant Sold at This Market Before?
+      hint: Select whether this is a returning or first-time participant
+      type: select_one
+      options:
+      - Yes — returning vendor
+      - No — first time
+      required: false
+    - id: 12
+      name: needs_electricity
+      label: Do You Need Electricity at Your Stall?
+      hint: Select whether you need power for your stall
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 18
-      name: additional_info
-      label: Additional Info
-      hint: null
-      type: text
-      options: []
+    - id: 13
+      name: needs_table
+      label: Do You Need a Table Provided?
+      hint: Select whether you need the organizers to provide a table
+      type: select_one
+      options:
+      - Yes — please provide a table
+      - No — I will bring my own
       required: false
-    - id: 19
-      name: additional_info_2
-      label: Additional Info 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: participant_info_3
-      label: Participant Info 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: participant_info_4
-      label: Participant Info 4
-      hint: null
+    - id: 14
+      name: parent_consent
+      label: Parent or Guardian Consent
+      hint: Confirm that the parent or guardian consents to this registration
+      type: select_one
+      options:
+      - I confirm I am the parent or guardian and consent to this registration
+      required: true
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any additional information for the organizers
       type: text
       options: []
       required: false

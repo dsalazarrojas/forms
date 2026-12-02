@@ -1,65 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: meditation_session_log_form
+    title: Meditation Session Log
     pages:
     - id: 1
-      name: meditation_session_log_form_questions
-      label: meditation_session_log_form_questions
-      hint: null
-      type: text
+      name: session_date
+      label: What date did you meditate?
+      hint: Enter the date of this meditation session.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: practice_duration
-      label: practice_duration
-      hint: null
+      label: How long was your session?
+      hint: Enter the duration in minutes, for example 15 for a fifteen-minute sit.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
+      name: practice_type
+      label: What type of practice did you do?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Mindfulness meditation
+      - Breath focus
+      - Body scan
+      - Loving-kindness
+      - Mantra meditation
+      - Walking meditation
+      - Other
+      required: true
+    - id: 4
       name: session_focus
-      label: session_focus
-      hint: null
+      label: How focused were you during this session?
+      hint: Rate how well you were able to stay present.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: session_focus_other
-      label: session_focus_other
-      hint: null
+      - Very focused
+      - Mostly focused
+      - Somewhat distracted
+      - Very distracted
+      required: true
+    - id: 5
+      name: focus_note
+      label: Anything that affected your focus?
+      hint: Optional. Note what helped or distracted you during the session.
       type: text
       options: []
       required: false
-    - id: 5
-      name: practice_type
-      label: practice_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 6
-      name: meditation_session_log_form_additional_comments
-      label: meditation_session_log_form_additional_comments
-      hint: null
-      type: note
+      name: practice_location
+      label: Where did you meditate?
+      hint: For example, living room, park bench, or car.
+      type: text
       options: []
       required: false
     - id: 7
-      name: practice_location
-      label: practice_location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: mood_after
+      label: How did you feel after your session?
+      hint: Select the option that best describes how you felt when you finished.
+      type: select_one
+      options:
+      - More relaxed
+      - About the same
+      - More energized
+      - More anxious
+      required: true
     - id: 8
-      name: meditation_session_log_form_additional_comments
-      label: meditation_session_log_form_additional_comments
-      hint: null
+      name: additional_comments
+      label: Any additional notes?
+      hint: Optional. Add anything else you want to remember about this session.
       type: text
       options: []
       required: false

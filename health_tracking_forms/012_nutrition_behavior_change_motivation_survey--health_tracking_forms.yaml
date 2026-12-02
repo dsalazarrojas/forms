@@ -1,253 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: nutrition_behavior_change_motivation_survey
+    title: Nutrition Habits Motivation Survey
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
-      type: note
-      options: []
+      name: age_range
+      label: Age Range (Optional)
+      hint: This helps us understand how motivation varies across age groups.
+      type: select_one
+      options:
+      - Under 18
+      - 18-29
+      - 30-44
+      - 45-59
+      - 60 and over
       required: false
     - id: 2
-      name: header_question
-      label: What
-      hint: null
-      type: text
-      options: []
+      name: program_goal
+      label: What Is Your Main Goal for This Program?
+      hint: Pick the goal that best matches why you joined.
+      type: select_one
+      options:
+      - Eat more vegetables and fruit
+      - Reduce processed or sugary foods
+      - Cook more meals at home
+      - Manage portion sizes
+      - Build a consistent routine
+      - Other
       required: false
     - id: 3
-      name: motivation_score
-      label: Motivation Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: motivation_score_hint
-      label: Motivation Score Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: motivation_score_score
-      label: Motivation Score Score
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: motivation_score_range
-      label: Motivation Score Range
-      hint: null
+      name: readiness
+      label: How Ready Are You to Change Your Eating Habits?
+      hint: There's no right answer — be honest about where you are right now.
       type: select_one
       options:
-      - 1-5
-      - 6-10
-      required: false
-    - id: 7
-      name: motivation_score_scale
-      label: Motivation Score Scale
-      hint: null
+      - I'm not ready yet
+      - I'm thinking about it
+      - I'm ready to start
+      - I'm already making changes
+      required: true
+    - id: 4
+      name: confidence
+      label: How Confident Are You That You Can Reach Your Goal?
+      hint: Rate your confidence in making the change you chose above.
+      type: select_one
+      options:
+      - 1 - Not confident at all
+      - 2 - Slightly confident
+      - 3 - Moderately confident
+      - 4 - Very confident
+      - 5 - Extremely confident
+      required: true
+    - id: 5
+      name: motivation_source
+      label: What Motivates You Most?
+      hint: Choose the reason that drives you most right now.
+      type: select_one
+      options:
+      - Health and energy
+      - How I feel about my body
+      - A health condition I want to manage
+      - Family or loved ones
+      - Fitness or performance
+      - Other
+      required: true
+    - id: 6
+      name: barriers
+      label: What Gets in the Way?
+      hint: Select any barriers that make it harder to eat the way you'd like.
       type: select_multiple
       options:
-      - Scale 1
-      - Scale 2
-      - Scale 3
+      - Limited time
+      - Cost of healthy food
+      - Cravings
+      - Stress or emotions
+      - Lack of support
+      - Not knowing what to cook
+      - Other
+      required: false
+    - id: 7
+      name: weekly_habit
+      label: How Often Do You Currently Cook a Meal at Home?
+      hint: This gives us a baseline to track change over time.
+      type: select_one
+      options:
+      - Almost never
+      - 1-2 times a week
+      - 3-4 times a week
+      - Most days
       required: false
     - id: 8
-      name: motivation_score_awareness
-      label: Motivation Score Awareness
-      hint: null
-      type: select_one
-      options:
-      - Highly aware
-      - Moderately aware
-      - Slightly aware
-      - Not at all aware
-      required: false
-    - id: 9
-      name: motivation_score_impact
-      label: Motivation Score Impact
-      hint: null
-      type: select_one
-      options:
-      - Highly impacting
-      - Moderately impacting
-      - Slightly impacting
-      - Not at all impacting
-      required: false
-    - id: 10
-      name: motivation_score_importance
-      label: Motivation Score Importance
-      hint: null
-      type: select_one
-      options:
-      - Highly important
-      - Moderately important
-      - Slightly important
-      - Not at all important
-      required: false
-    - id: 11
-      name: motivation_score_confidence
-      label: Motivation Score Confidence
-      hint: null
-      type: select_one
-      options:
-      - Highly confident
-      - Moderately confident
-      - Slightly confident
-      - Not at all confident
-      required: false
-    - id: 12
-      name: motivation_score_frequency
-      label: Motivation Score Frequency
-      hint: null
-      type: select_one
-      options:
-      - Frequently
-      - Moderately frequently
-      - Slightly frequently
-      - Not at all frequently
-      required: false
-    - id: 13
-      name: motivation_score_expectation
-      label: Motivation Score Expectation
-      hint: null
-      type: select_one
-      options:
-      - Highly expectant
-      - Moderately expectant
-      - Slightly expectant
-      - Not at all expectant
-      required: false
-    - id: 14
-      name: motivation_score_awareness
-      label: Motivation Score Awareness
-      hint: null
-      type: select_one
-      options:
-      - Highly aware
-      - Moderately aware
-      - Slightly aware
-      - Not at all aware
-      required: false
-    - id: 15
-      name: motivation_score_importance_2
-      label: Motivation Score Importance 2
-      hint: null
-      type: select_one
-      options:
-      - Highly important
-      - Moderately important
-      - Slightly important
-      - Not at all important
-      required: false
-    - id: 16
-      name: motivation_score_confidence_2
-      label: Motivation Score Confidence 2
-      hint: null
-      type: select_one
-      options:
-      - Highly confident
-      - Moderately confident
-      - Slightly confident
-      - Not at all confident
-      required: false
-    - id: 17
-      name: motivation_score_frequency_2
-      label: Motivation Score Frequency 2
-      hint: null
-      type: select_one
-      options:
-      - Frequently
-      - Moderately frequently
-      - Slightly frequently
-      - Not at all frequently
-      required: false
-    - id: 18
-      name: motivation_score_expectation_2
-      label: Motivation Score Expectation 2
-      hint: null
-      type: select_one
-      options:
-      - Highly expectant
-      - Moderately expectant
-      - Slightly expectant
-      - Not at all expectant
-      required: false
-    - id: 19
-      name: motivation_score_awareness_2
-      label: Motivation Score Awareness 2
-      hint: null
-      type: select_one
-      options:
-      - Highly aware
-      - Moderately aware
-      - Slightly aware
-      - Not at all aware
-      required: false
-    - id: 20
-      name: motivation_score_importance_3
-      label: Motivation Score Importance 3
-      hint: null
-      type: select_one
-      options:
-      - Highly important
-      - Moderately important
-      - Slightly important
-      - Not at all important
-      required: false
-    - id: 21
-      name: motivation_score_confidence_3
-      label: Motivation Score Confidence 3
-      hint: null
-      type: select_one
-      options:
-      - Highly confident
-      - Moderately confident
-      - Slightly confident
-      - Not at all confident
-      required: false
-    - id: 22
-      name: motivation_score_frequency_3
-      label: Motivation Score Frequency 3
-      hint: null
-      type: select_one
-      options:
-      - Frequently
-      - Moderately frequently
-      - Slightly frequently
-      - Not at all frequently
-      required: false
-    - id: 23
-      name: motivation_score_expectation_3
-      label: Motivation Score Expectation 3
-      hint: null
-      type: select_one
-      options:
-      - Highly expectant
-      - Moderately expectant
-      - Slightly expectant
-      - Not at all expectant
-      required: false
-    - id: 24
-      name: motivation_score_awareness_3
-      label: Motivation Score Awareness 3
-      hint: null
-      type: select_one
-      options:
-      - Highly aware
-      - Moderately aware
-      - Slightly aware
-      - Not at all aware
-      required: false
-    - id: 25
-      name: form_footer
-      label: Form Footer
-      hint: null
-      type: note
+      name: comments
+      label: Anything Else You'd Like to Share?
+      hint: Share any thoughts about your motivation or your goals for this program.
+      type: text
       options: []
       required: false

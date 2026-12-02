@@ -1,35 +1,25 @@
-# public_speaking_fear_survey - Help Guide
-
+# Public Speaking Anxiety Survey - Help Guide
 ## Purpose
-This form is a self-assessment tool to help individuals gauge their levels of anxiety and discomfort when speaking publicly. It's a helpful resource for those who need to overcome their fears and build confidence in their public speaking abilities.
+This self-assessment helps individuals reflect on how much anxiety they experience when speaking in front of others. Event organizers and public speaking instructors can use it to understand their audience's comfort level or to help participants identify areas to work on. The survey collects how often you feel anxious, the physical and mental signs you notice, and which speaking situations are hardest for you.
 
 ## How To Complete This Form
-To complete this form, simply fill out each field according to your experiences and feelings when speaking in public. Choose the answer that best describes your response on a scale from "Not at all" to "Almost always".
+Answer each question based on your experience over the last few months. There are no right or wrong answers — the frequency scale runs from "Not at all" to "Almost always." The survey takes about 5 minutes.
 
-## Field-by-Field Explanation
+*   **How Often You Speak in Public**: Choose how frequently you speak in front of others in work, school, or social settings.
+*   **Overall Anxiety**: Rate your overall anxiety level when speaking in public.
+*   **Physical Signs** (Sweating, Trembling, Racing Heart, Shortness of Breath, Dry Mouth, Face Flushing): Select how often you notice each sign while speaking.
+*   **Mental Signs** (Forgetting Words, Stumbling Over Words, Going Blank): Select how often each happens.
+*   **Fear of Judgment**: Tell us how often you worry about being judged or criticized.
+*   **Avoiding Speaking Situations**: Tell us how often you avoid situations where you would have to speak.
+*   **Overall Confidence**: Rate how confident you feel about your public speaking ability overall.
+*   **Anxiety-Provoking Situations**: Select all the situations that make you most anxious.
+*   **Interest in Support**: Tell us whether you would like resources or coaching to build confidence.
+*   **Additional Comments**: Optional. Share anything else about your experience.
 
-* **Anxiety Level** (`anxiety_level`, Number, Optional): This field gauges your level of anxiety when speaking in public.
-* **Speaking Fear** (`speaking_fear`, Time, Optional): This question assesses how long you've felt anxious or fearful about speaking in public.
-* **Breathing Rate** (`breathing_rate`, Number, Optional): This field measures how quickly you're breathing when speaking in public.
-* **Sweating Level** (`sweating_level`, Select One, Optional): This question gauges your body's physical response to public speaking (e.g. do you sweat more or less often?).
-* **Trembling Knees** (`trembling_knees`, Select Multiple, Optional): This field measures how often you experience physical tremors or shakiness in your knees when speaking.
-* **Speaking Voice** (`speaking_voice`, Select One, Optional): This question assesses how confident and clear your speaking voice is.
-* **Speaking Speed** (`speaking_speed`, Date, Optional): This field gauges how quickly you speak.
-* **Speaking Volume** (`speaking_volume`, Time, Optional): This question measures the volume of your voice when speaking.
-* **Speaking Confidence** (`speaking_confidence`, Select One, Optional): This field gauges how confident you feel when speaking.
-* **Speaking Clarity** (`speaking_clarity`, Select Multiple, Optional): This question assesses how clear and coherent your speech is.
-* **Breathing Rate Again** (`breathing_rate`, Number, Optional): This field measures how quickly you're breathing when speaking.
-* **Heart Rate** (`heart_rate`, Number, Optional): This question gauges how quickly your heart rate changes when speaking.
-* **Speaking Body Language** (`speaking_body_language`, Select Multiple, Optional): This field measures how often you exhibit physical responses like fidgeting or shifting in your seat when speaking.
-* **Speaking Body Heat** (`speaking_body_heat`, Select Multiple, Optional): This question assesses how often your body temperature increases when speaking.
-* **Tongue-Tied** (`speaking_tongue_tied`, Select One, Optional): This field gauges how often you struggle to express yourself or find the right words.
-* **Stammering** (`speaking_stammering`, Select Multiple, Optional): This question measures how often you struggle to form words or speak fluently.
-* **Hesitation** (`speaking_hesitation`, Select Multiple, Optional): This field gauges how often you pause or hesitate before speaking.
-* **Filling Gaps** (`speaking_filling_gap`, Select One, Optional): This question assesses how often you experience a "blank" or a pause in your thoughts.
-* **Forgetting** (`speaking_forgetting`, Select One, Optional): This field measures how often you forget key points or words when speaking.
-* **Speaking Speed of Speaking** (`speaking_speed_of_speaking`, Time, Optional): This question gauges how quickly you tend to speak.
-* **Speaking Pauses** (`speaking_pauses`, Select Multiple, Optional): This field measures how often you pause or hesitate between words or thoughts.
-* **Tongue-Twister** (`speaking_tongue_twister`, Select Multiple, Optional): This question assesses how often you struggle to form words or sound out words.
-* **Feared Consequences** (`speaking_feared_consequences`, Select Multiple, Optional): This field gauges how often you worry about the consequences of speaking up or making mistakes.
+## Before publishing
 
-Please note that all answers are optional and will help us better understand your public speaking experiences and anxieties.
+*   This survey is a self-assessment, not a diagnostic tool. Do not present results as a medical diagnosis or as a measure of a clinical condition such as social anxiety disorder.
+*   If a participant's responses suggest they may be struggling, provide a warm, non-alarming note pointing to mental health support resources — never a label or diagnosis.
+*   Decide who can see individual responses. If participants are students or employees, keep individual answers confidential and share only aggregate summaries.
+*   If you plan to use the survey with minors, review the questions and check whether parental consent is required.
+*   Keep every question skippable — respondents should always be able to decline to answer a question they find uncomfortable.

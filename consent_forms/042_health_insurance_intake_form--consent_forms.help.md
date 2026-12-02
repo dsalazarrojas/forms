@@ -1,37 +1,34 @@
 # Health Insurance Intake Form - Help Guide
+
 ## Purpose
-The Health Insurance Intake Form is a critical document used by healthcare providers to gather information about a patient's medical history, insurance status, and other essential details. It is essential to complete this form accurately and completely.
+
+Healthcare providers use this form to gather a patient's demographic and medical history when they first present for care, along with basic insurance details for billing. It collects the patient's name, contact information, insurer and member ID, relevant medical conditions, allergies, medications, and past procedures and hospitalizations. The signed form confirms the patient (or their representative) has provided this information to the best of their knowledge.
 
 ## How To Complete This Form
-1. **Start by providing your personal details** (`Name`, text, **required**):
-	* Enter your full name as it appears on your identification documents.
-2. **Provide your current address** (`Address`, text, **optional**):
-	* Enter your current home or mailing address.
-3. **Enter your phone number** (`Phone Number`, text, **required**):
-	* Enter your primary phone number that you would like to be contacted at.
-4. **Confirm your name** (`Name`, text, **required**):
-	* Re-enter your name for verification purposes.
-5. **Enter your phone number (again)** (`Phone Number`, text, **required**):
-	* Re-enter your phone number for verification purposes.
-6. **Describe your relationship with the patient** (`Relationship`, text, **required**):
-	* Enter your relationship to the patient (e.g., parent, guardian, spouse).
-7. **List any medical conditions you are currently experiencing** (`Medical Condition`, text, **required**):
-	* Describe any medical conditions, illnesses, or disabilities you are currently experiencing.
-8. **List any allergies you have** (`Allergies`, text, **optional**):
-	* List any allergies or sensitivities you may have.
-9. **List any medications you are currently taking** (`Meditations`, text, **optional**):
-	* List any medications you are currently taking, including dosages and frequencies.
-10. **Describe any surgery history** (`Surgery History`, text, **required**):
-	* Describe any surgeries or medical procedures you have undergone.
-11. **List any hospitalizations** (`Hospitalizations`, text, **required**):
-	* List any hospitalizations or extended care stays.
-12. **List any medical tests or procedures** (`Medical Tests`, text, **required**):
-	* List any medical tests or procedures you have undergone.
-13. **Sign and date the form** (`signature`, text, **required**):
-	* Sign and date the form to confirm that the information provided is accurate and complete.
 
-## Tips
+1. Enter your **Full Name**, **Address**, and **Phone Number**.
+2. If you are completing the form for someone else, note your **Relationship to Patient**.
+3. Enter your **Insurance Provider** and, if available, your **Insurance Member ID**.
+4. Describe your **Medical Conditions**, then list any **Allergies** and **Current Medications**.
+5. Summarize your **Surgery History**, **Hospitalizations**, and relevant **Medical Tests**.
+6. Sign the form to confirm the information is complete and accurate, then submit.
 
-* Please ensure that all information provided is accurate and up-to-date.
-* If you are unsure about any of the fields or questions, please ask for clarification or consult with a healthcare professional.
-* Please do not leave any fields blank or incomplete, as this may affect your eligibility for health insurance coverage.
+## Field-by-Field Explanation
+
+* **Full Name** (Required): Your full legal name as it appears on your identification.
+* **Address** (Optional): Your current home or mailing address.
+* **Phone Number** (Required): The primary phone number where you can be reached.
+* **Relationship to Patient** (Optional): If you are completing this for someone else, note your relationship.
+* **Insurance Provider** (Required): The name of your health insurance carrier.
+* **Insurance Member ID** (Optional): The member or subscriber ID shown on your insurance card.
+* **Medical Conditions** (Required): Current or ongoing medical conditions, illnesses, or disabilities.
+* **Allergies** (Optional): Any allergies or sensitivities you have.
+* **Current Medications** (Optional): Medications you currently take, including dosage and frequency.
+* **Surgery History** (Required): Any surgeries or major medical procedures you have had.
+* **Hospitalizations** (Required): Any prior hospital stays or extended care admissions.
+* **Medical Tests** (Required): Significant medical tests or procedures you have undergone.
+* **Signature** (Required): Your signature confirming the information is complete and accurate.
+
+## Before Publishing
+
+This form collects health information, so have it reviewed by your privacy officer or counsel before use and confirm your practice's consent and data retention requirements are met. This form is an intake record — it is not authorization for treatment and does not by itself prove insurance eligibility or coverage, so only use the insurance fields for billing purposes as your state allows. Store submissions securely and restrict access to staff with a need to see them, and give patients a way to correct inaccurate information. If your practice must comply with specific privacy laws, verify this form meets those requirements before it goes live.

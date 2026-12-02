@@ -1,80 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: pet_owner_survey
+    title: Pet Owner Survey
     pages:
     - id: 1
       name: introduction
-      label: Pet Owner Survey
-      hint: null
+      label: About This Survey
+      hint: Help us understand your pet and your experience — takes about 3 minutes
       type: note
       options: []
       required: false
     - id: 2
       name: pet_type
-      label: Pet Type
-      hint: null
+      label: What Type of Pet Do You Have?
+      hint: Choose the one this survey is about, if you have more than one
       type: select_one
       options:
-      - Pet dog
-      - Pet cat
-      - Pet bird
-      - Pet fish
+      - Dog
+      - Cat
+      - Bird
+      - Fish
+      - Small Animal (Rabbit, Guinea Pig, etc.)
       - Other
-      required: false
+      required: true
     - id: 3
       name: pet_age
       label: Pet Age
-      hint: null
+      hint: In years, e.g. 3 — use 0 if under 1 year
       type: number
       options: []
       required: false
     - id: 4
       name: pet_breed
-      label: Pet Breed
-      hint: null
+      label: Breed or Species
+      hint: e.g. Labrador, Domestic Shorthair, Parakeet — leave blank if unsure
       type: text
       options: []
       required: false
     - id: 5
-      name: pet_color
-      label: Pet Color
-      hint: null
-      type: text
-      options: []
+      name: pet_source
+      label: Where Did You Get Your Pet?
+      hint: Helps us understand adoption and purchase patterns
+      type: select_one
+      options:
+      - Adopted from Shelter or Rescue
+      - Breeder
+      - Pet Store
+      - Gift or Found
+      - Other
       required: false
     - id: 6
       name: pet_weight
       label: Pet Weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: owner_name
-      label: Owner's Name
-      hint: null
+      hint: Approximate weight in pounds or kilograms, e.g. 45 lb
       type: text
       options: []
       required: false
+    - id: 7
+      name: care_frequency
+      label: How Often Does Your Pet See a Veterinarian?
+      hint: Choose the closest option
+      type: select_one
+      options:
+      - At Least Once a Year
+      - Only When Sick
+      - Rarely or Never
+      - Not Applicable — New Pet
+      required: false
     - id: 8
-      name: owner_email
-      label: Owner's Email
-      hint: null
-      type: email
+      name: pet_behavior
+      label: How Would You Describe Your Pet's Behavior?
+      hint: e.g. Playful, calm, shy, energetic — a few words is fine
+      type: text
       options: []
       required: false
     - id: 9
-      name: owner_phone
-      label: Owner's Phone
-      hint: null
+      name: owner_name
+      label: Your Name
+      hint: Optional — leave blank for an anonymous response
       type: text
       options: []
       required: false
     - id: 10
-      name: pet_habit
-      label: Pet Habit
-      hint: null
+      name: owner_email
+      label: Email Address
+      hint: Optional — if you would like updates about shelter programs
+      type: email
+      options: []
+      required: false
+    - id: 11
+      name: shelter_satisfaction
+      label: How Satisfied Are You With Support From Our Shelter?
+      hint: Applies only if you adopted from us — skip if not relevant
+      type: select_one
+      options:
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Not Applicable
+      required: false
+    - id: 12
+      name: additional_feedback
+      label: Anything Else You Would Like to Share?
+      hint: Suggestions, needs, or stories about life with your pet
       type: text
       options: []
       required: false

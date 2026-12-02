@@ -1,6 +1,6 @@
 # Aleyris Martinez Memorial Scholarship Form - Help Guide
 ## Purpose
-The Aleyris Martinez Memorial Scholarship Form is a comprehensive application form designed to gather essential information about you, the applicant, to determine your eligibility for the scholarship. It is crucial that you fill out the form accurately and completely to ensure a fair evaluation process.
+High school students apply through this form for the Aleyris Martinez Memorial Scholarship. It collects the applicant's contact and school information, academic record (GPA, class rank, graduation year), and written answers about their connection to Aleyris, community involvement, leadership, financial need, and future goals. The selection committee uses the responses and attached documents to evaluate each applicant against the scholarship's criteria and choose the recipient.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -40,10 +40,10 @@ To complete this form, follow these steps:
 - **Financial Need** (`financial_need`, `text`, `required`): Describe your financial need and how this scholarship will help.
 - **Other Scholarships Applied** (`other_scholarships`, `text`, `optional`): List any other scholarships you have applied for.
 - **Reference 1 Name** (`reference_1_name`, `text`, `required`): Enter the name of your first reference.
-- **Reference 1 Email** (`reference_1_email`, `text`, `required`): Enter the email of your first reference.
+- **Reference 1 Email** (`reference_1_email`, `email`, `required`): Enter the email of your first reference.
 - **Reference 1 Relationship** (`reference_1_relationship`, `text`, `required`): Describe your relationship with your first reference.
 - **Reference 2 Name** (`reference_2_name`, `text`, `required`): Enter the name of your second reference.
-- **Reference 2 Email** (`reference_2_email`, `text`, `required`): Enter the email of your second reference.
+- **Reference 2 Email** (`reference_2_email`, `email`, `required`): Enter the email of your second reference.
 - **Reference 2 Relationship** (`reference_2_relationship`, `text`, `required`): Describe your relationship with your second reference.
 - **Transcript Attached** (`transcript_attached`, `select_one`, `required`): Check if you have attached a transcript.
 - **Recommendation Letters Attached** (`recommendation_letters_attached`, `select_one`, `required`): Check if you have attached recommendation letters.
@@ -57,3 +57,10 @@ To complete this form, follow these steps:
 * Attach required documents, including transcripts and recommendation letters.
 * Ensure that you follow the submission guidelines for each field.
 * If you are unsure about any field, please refer to the explanations above.
+
+## Before publishing
+- This is a named memorial scholarship, so donor expectations may be part of the award criteria. Publish the eligibility and selection criteria (including what the Connection to Aleyris and essay fields are looking for) so applicants understand how the selection committee will judge their answers.
+- The transcript and recommendation letter questions ask whether documents were attached. Make sure your submission pipeline actually collects those attachments and follows up with applicants who mark "Yes" but do not upload anything.
+- Applicant submissions include school records, references' contact details, and personal statements. Keep them confidential, limit access to the selection committee, and follow your organization's document-retention policy for applicant data.
+- Publish the award decision timeline and whether the scholarship is renewable, and be clear that submitting this form does not guarantee an award.
+- Have at least two committee members review each application and disclose any conflicts of interest (for example, a committee member who knows an applicant personally) to keep the selection fair.

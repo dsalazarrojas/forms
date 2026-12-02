@@ -1,65 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: educational-material-translation-consent-form
+    title: Educational Material Translation Consent
     pages:
     - id: 1
-      name: form_header
-      label: Educational Material Translation Consent Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: participant_info
-      label: Participant Information
-      hint: null
+      name: participant_name
+      label: Student Or Participant Name
+      hint: Full name of the student or adult participant whose materials will be translated.
       type: text
       options: []
       required: true
+    - id: 2
+      name: guardian_name
+      label: Parent Or Guardian Name
+      hint: Required only when the participant is under 18; otherwise leave blank.
+      type: text
+      options: []
+      required: false
     - id: 3
-      name: participant_translation_consent
-      label: Participant Translation Consent
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: contact_email
+      label: Contact Email
+      hint: Email address for confirming this consent and delivering translated materials.
+      type: email
+      options: []
       required: true
     - id: 4
-      name: translator_info
-      label: Translator Information
-      hint: null
+      name: materials_to_translate
+      label: Materials To Translate
+      hint: Select every type of educational material this consent covers.
+      type: select_multiple
+      options:
+      - Class handouts and worksheets
+      - Report cards and progress reports
+      - Individualized education plan (IEP) summaries
+      - School newsletters and announcements
+      - Permission slips and event notices
+      required: true
+    - id: 5
+      name: target_language
+      label: Target Language
+      hint: Language the materials should be translated into.
+      type: select_one
+      options:
+      - Spanish
+      - Vietnamese
+      - Chinese (Simplified)
+      - Arabic
+      - Somali
+      - Russian
+      - Other (specify below)
+      required: true
+    - id: 6
+      name: other_language
+      label: Other Language
+      hint: Write the language here if you selected Other above.
       type: text
       options: []
       required: false
-    - id: 5
-      name: translator_translation_consent
-      label: Translator Translation Consent
-      hint: null
+    - id: 7
+      name: translation_scope
+      label: Consent Scope
+      hint: How long this permission stays in effect.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - This set of documents only
+      - All covered materials for the current school year
       required: true
-    - id: 6
-      name: translation_date
-      label: Translation Date
-      hint: null
+    - id: 8
+      name: consent_decision
+      label: Consent Decision
+      hint: Your choice about translation of the materials listed above.
+      type: select_one
+      options:
+      - I consent to the translations described
+      - I do not consent
+      required: true
+    - id: 9
+      name: translator_name
+      label: Translator Or Service Name
+      hint: Person or service performing the translation, once assigned.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: accuracy_attestation
+      label: Translator Accuracy Attestation
+      hint: Completed by the translator, not the participant.
+      type: select_one
+      options:
+      - I attest the translation is complete and faithful to the source material
+      - Attestation pending
+      required: false
+    - id: 11
+      name: consent_date
+      label: Consent Date
+      hint: Date this consent was given.
       type: date
       options: []
       required: true
-    - id: 7
-      name: translation_time
-      label: Translation Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+    - id: 12
+      name: staff_notes
+      label: Staff Notes
+      hint: Office use only — scheduling, delivery method, or follow-up reminders.
+      type: text
       options: []
       required: false

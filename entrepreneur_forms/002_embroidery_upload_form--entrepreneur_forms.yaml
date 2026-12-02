@@ -4,184 +4,107 @@ inputSchema:
     title: Embroidery Upload Form
     pages:
     - id: 1
-      name: upload_file
-      label: Upload File
-      hint: null
+      name: uploader_name
+      label: Full Name
+      hint: Your name so we can contact you about this upload.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: upload_email
+      label: Email Address
+      hint: We will email you confirmation and updates about this upload.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: upload_phone
+      label: Phone Number
+      hint: Optional. Use only if you prefer to be reached by phone.
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 4
+      name: upload_file
+      label: Embroidery File
+      hint: Paste a link or file path to your embroidery design file (e.g. .pes, .dst, .exp, .zip).
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: upload_type
-      label: What Type
-      hint: null
+      label: Upload Type
+      hint: Choose the kind of design you are sending so we route it correctly.
       type: select_one
       options:
       - Embroidery
       - Monogram
       - Logo
-      required: false
-    - id: 3
-      name: upload_design
-      label: Design File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: upload_image
-      label: Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: upload_description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: upload_notes
-      label: Notes
-      hint: null
+      name: upload_design
+      label: Design Name
+      hint: The name or reference you want to call this design in our library.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: upload_tags
-      label: Tags
-      hint: null
+      name: upload_image
+      label: Design Preview Image
+      hint: Optional. Paste a link to a preview image (PNG, JPG) so we can see the design at a glance.
       type: text
       options: []
       required: false
     - id: 8
-      name: upload_categories
-      label: Categories
-      hint: null
+      name: upload_description
+      label: Design Description
+      hint: Describe the design, including colors, placement, and any special details.
       type: text
       options: []
       required: false
     - id: 9
+      name: upload_tags
+      label: Search Tags
+      hint: Add short tags (comma-separated) like "floral", "script", "custom" to make the design easy to find later.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: upload_categories
+      label: Categories
+      hint: Optional. Group this design under a category, e.g. Apparel, Hats, Home.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: upload_notes
+      label: Special Instructions
+      hint: Add anything else we should know, such as thread color preferences or digitizing instructions.
+      type: text
+      options: []
+      required: false
+    - id: 12
       name: upload_status
       label: Status
-      hint: null
-      type: select_multiple
+      hint: Leave as New. Our team updates this as your upload is reviewed and stitched.
+      type: select_one
       options:
       - New
       - In Progress
       - Completed
       - Waiting
       required: false
-    - id: 10
+    - id: 13
       name: upload_date
-      label: Date
-      hint: null
+      label: Date Needed By
+      hint: Optional. If you have a deadline, pick the date the finished design is needed.
       type: date
       options: []
       required: false
-    - id: 11
-      name: upload_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: upload_email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: upload_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 14
-      name: upload_file
-      label: File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: upload_notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: upload_tags
-      label: Tags
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: upload_categories
-      label: Categories
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: upload_status
-      label: Status
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: upload_date
-      label: Date
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
       name: upload_time
-      label: Time
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: upload_email
-      label: Email
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: upload_phone
-      label: Phone
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: upload_file
-      label: File
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: upload_design
-      label: Design
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: upload_image
-      label: Image
-      hint: null
-      type: note
+      label: Time Needed By
+      hint: Optional. Use together with the date above for a specific deadline.
+      type: time
       options: []
       required: false

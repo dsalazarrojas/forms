@@ -12,77 +12,122 @@
 inputSchema:
   type: object
   properties:
-    title: smart_meter_remote_monitoring_consent_form
+    title: Smart Meter Remote Monitoring Consent Form
     pages:
     - id: 1
-      name: customer_name
-      label: Customer Name
-      hint: null
+      name: customer_full_name
+      label: Customer Full Name
+      hint: The name on the utility account being enrolled.
       type: text
       options: []
       required: true
     - id: 2
-      name: customer_address
-      label: Customer Address
-      hint: null
+      name: service_address
+      label: Service Address
+      hint: The street address where the smart meter is installed, including unit number if applicable.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: utility_provider
-      label: Utility Provider
-      hint: null
+      name: account_number
+      label: Utility Account Number
+      hint: Found at the top of your bill; links this consent to your meter.
       type: text
       options: []
       required: true
     - id: 4
-      name: monitor_start_date
-      label: Monitor Start Date
-      hint: null
-      type: date
+      name: utility_provider_name
+      label: Utility Provider Name
+      hint: The company that supplies your electricity, gas, or water service.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: monitor_end_date
-      label: Monitor End Date
-      hint: null
-      type: date
+      name: contact_email
+      label: Contact Email Address
+      hint: Used to confirm enrollment and send usage reports if you request them.
+      type: email
       options: []
       required: false
     - id: 6
-      name: customer_signature
-      label: Customer Signature
-      hint: null
-      type: note
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Optional - for outage notifications and enrollment questions.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: utility_provider_signature
-      label: Utility Provider Signature
-      hint: null
-      type: note
-      options: []
+      name: meter_functions
+      label: Remote Functions to Enable
+      hint: Select every function you are authorizing the utility to activate on your meter.
+      type: select_multiple
+      options:
+      - Automatic usage readings transmitted to the utility
+      - Outage detection and restoration alerts
+      - Remote connection and disconnection of service
+      - Time-of-use or demand-response billing programs
+      - Leak or unusual-usage anomaly alerts
       required: true
     - id: 8
-      name: monitor_agreement
-      label: Monitor Agreement
-      hint: null
+      name: data_granularity
+      label: Usage Data Detail Level
+      hint: How detailed the transmitted readings should be. Finer detail enables more features but reveals more about household activity patterns.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 15-minute interval data
+      - Hourly data
+      - Daily totals only
       required: true
     - id: 9
-      name: monitor_agreement_explain
-      label: Monitor Agreement Explain
-      hint: null
-      type: text
+      name: data_use_summary
+      label: How Your Usage Data Is Used
+      hint: Interval readings are used to calculate bills, detect outages, plan maintenance, and offer voluntary efficiency programs. The utility does not sell usage data, and discloses it only to regulated service partners and as required by law, under the terms of its published privacy policy. You may request your own usage data at any time.
+      type: note
       options: []
       required: false
     - id: 10
-      name: utility_notes
-      label: Utility Notes
-      hint: null
+      name: data_consent
+      label: Consent to Collect and Transmit Usage Data
+      hint: Your core decision about whether the smart meter may transmit readings automatically instead of relying on manual meter reads.
+      type: select_one
+      options:
+      - I consent to automatic collection and transmission of my usage data
+      - I do not consent - please schedule manual meter reads
+      required: true
+    - id: 11
+      name: marketing_consent
+      label: Program Offers and Energy Tips
+      hint: Optional - whether the utility may send you efficiency program invitations and energy-saving suggestions based on your usage.
+      type: select_one
+      options:
+      - Yes - send me program offers and energy tips
+      - No - use my data for billing and reliability only
+      required: true
+    - id: 12
+      name: revocation_notice
+      label: Your Right to Withdraw Consent
+      hint: You may withdraw this consent at any time by contacting the utility in writing or through your online account. Withdrawal stops future automatic transmissions but does not affect data already collected under this consent, and some functions such as remote disconnection may be unavailable without meter communications where regulations permit manual operation.
+      type: note
+      options: []
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional - questions for the utility or special instructions about meter access.
       type: text
       options: []
       required: false
+    - id: 14
+      name: signature
+      label: Customer Signature
+      hint: Type your full legal name to sign this consent.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: signed_date
+      label: Date Signed
+      hint: The date you completed this form.
+      type: date
+      options: []
+      required: true

@@ -5,290 +5,122 @@ inputSchema:
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: Donation Channel Trustworthiness Survey
+      hint: Thank you for taking part. This survey asks donors how much they trust
+        different donation channels, such as crowdfunding platforms, charity websites,
+        mobile giving apps, or in-person campaigns. Your answers help organizations
+        understand which channels donors see as credible. It takes about five minutes
+        to complete.
       type: note
       options: []
       required: false
     - id: 2
       name: channel_name
-      label: channel name
-      hint: null
+      label: Donation Channel You Are Rating
+      hint: Enter the name of the donation channel you want to evaluate, such as a
+        crowdfunding platform, a charity website, a mobile giving app, or a bank
+        transfer option.
       type: text
       options: []
       required: true
     - id: 3
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
+      name: overall_trust
+      label: Overall Trust in This Channel
+      hint: Considering everything, how much do you trust this channel when giving
+        money?
+      type: select_one
+      options:
+      - Very low trust
+      - Low trust
+      - Neutral
+      - High trust
+      - Very high trust
       required: true
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: payment_security
+      label: Confidence in Payment Security
+      hint: How confident are you that this channel protects your payment and personal
+        details?
+      type: select_one
+      options:
+      - Not at all confident
+      - Slightly confident
+      - Moderately confident
+      - Very confident
+      - Extremely confident
       required: true
     - id: 5
-      name: 5_stars_goals
-      label: 5 Stars goals
-      hint: null
-      type: select_multiple
+      name: transparency
+      label: Clarity About Fees and How Funds Are Used
+      hint: How clearly does this channel show its fees and what happens to the money
+        you donate?
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - Not at all clear
+      - Slightly clear
+      - Moderately clear
+      - Very clear
+      - Extremely clear
       required: true
     - id: 6
-      name: 4_stars_goals
-      label: 4 Stars goals
-      hint: null
+      name: reliability
+      label: Reliability of Delivering Donations
+      hint: How reliable is this channel at getting donations to the intended organization
+        or cause?
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
+      - Not at all reliable
+      - Slightly reliable
+      - Moderately reliable
+      - Very reliable
+      - Extremely reliable
       required: true
     - id: 7
-      name: 3_stars_goals
-      label: 3 Stars goals
-      hint: null
+      name: likelihood_donate_again
+      label: Likelihood of Donating Through This Channel Again
+      hint: How likely are you to use this channel again for a future donation?
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - Very unlikely
+      - Unlikely
+      - Neutral
+      - Likely
+      - Very likely
       required: true
     - id: 8
-      name: 2_stars_goals
-      label: 2 Stars goals
-      hint: null
+      name: trust_influencer
+      label: Main Reason for Your Trust Level
+      hint: Choose the single factor that most influenced your trust in this channel.
       type: select_one
       options:
-      - '1'
-      - '2'
-      required: true
-    - id: 9
-      name: 1_star_goals
-      label: 1 Star goals
-      hint: null
-      type: select_one
-      options:
-      - '1'
+      - A previous positive experience
+      - A recommendation from someone I trust
+      - Clear information about where funds go
+      - Strong security and privacy practices
+      - The reputation of the organization
       - Other
       required: true
-    - id: 10
+    - id: 9
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Optional. Share anything else about your experience or any concerns you
+        have with this channel.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: respondent_name
+      label: Your Name
+      hint: Optional. We will only use your name to follow up if we need to clarify
+        your responses.
       type: text
       options: []
       required: false
     - id: 11
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: other_job_title
-      label: Other Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: job_title_department
-      label: Job Title Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_information_1
-      label: Contact Information 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_information_2
-      label: Contact Information 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: contact_information_3
-      label: Contact Information 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_information_4
-      label: Contact Information 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: contact_information_5
-      label: Contact Information 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_information_6
-      label: Contact Information 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_information_7
-      label: Contact Information 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: contact_information_8
-      label: Contact Information 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: contact_information_9
-      label: Contact Information 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: contact_information_10
-      label: Contact Information 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: contact_information_11
-      label: Contact Information 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: contact_information_12
-      label: Contact Information 12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: contact_information_13
-      label: Contact Information 13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: contact_information_14
-      label: Contact Information 14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: contact_information_15
-      label: Contact Information 15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: contact_information_16
-      label: Contact Information 16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: contact_information_17
-      label: Contact Information 17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: contact_information_18
-      label: Contact Information 18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 36
-      name: contact_information_19
-      label: Contact Information 19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 37
-      name: contact_information_20
-      label: Contact Information 20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 38
-      name: contact_information_21
-      label: Contact Information 21
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 39
-      name: contact_information_22
-      label: Contact Information 22
-      hint: null
-      type: text
+      name: respondent_email
+      label: Your Email Address
+      hint: Optional. Enter your email if you are happy to be contacted about your
+        responses. Your email will not be shared with anyone else.
+      type: email
       options: []
       required: false

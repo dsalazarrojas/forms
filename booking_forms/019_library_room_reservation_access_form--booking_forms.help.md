@@ -1,36 +1,31 @@
 # Library Room Reservation Access Form - Help Guide
-
 ## Purpose
-
-This form is used to request access to library rooms for study, meetings, or other purposes. It is designed to collect necessary information to efficiently process your request and ensure that the room is available for you during the requested time period.
+This form requests access to library rooms for study, meetings, or other approved purposes. It is filled out by library patrons who need a room for a specific date and time, and reviewed by library staff who confirm eligibility and check availability. The form collects the requester's contact details, the room and time window requested, and the size and purpose of the group using the room.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-1. **User Information**: Enter your full name to identify yourself.
-2. **Date and Time**: Select the start and end dates and times you would like to reserve the room.
-3. **Room Preferences**: Choose the rooms you prefer from the list of available options.
-4. **Availability**: Specify whether or not you prefer to be notified of room conflicts.
-5. **Date and Time Format**: Choose the date and time format you prefer to use.
-6. **Timezone**: Enter your preferred timezone.
-7. **Notes**: Add any additional information or comments about your reservation request.
-8. **Email Address**: Enter your email address for notifications.
-9. **Phone Number**: Enter your phone number for contact purposes.
-10. **Additional Notes**: Add any additional information or comments about your reservation request.
+1. Enter your name and email so staff can confirm your reservation.
+2. Select the room you want and the date and time window you need it.
+3. Tell us how many people will use the room and what it will be used for.
+4. Review your entries to make sure the end time is after the start time, then submit.
 
 ## Field-by-Field Explanation
 
-* **User**: Enter your full name to identify yourself.
-* **Date Start**: Select the start date for your reservation request.
-* **Time Start**: Select the start time for your reservation request.
-* **Date End**: Select the end date for your reservation request.
-* **Time End**: Select the end time for your reservation request.
-* **Room**: Choose the preferred room(s) for your reservation request.
-* **Notes**: Add any additional comments or information about your reservation request.
-* **User Email**: Enter your email address for notifications.
-* **User Phone**: Enter your phone number for contact purposes.
-* **Preferred Room**: Choose the preferred room(s) for your reservation request.
-* **Room Availability**: Specify whether or not you want to be notified of room conflicts.
-* **Date Format**: Choose the date format you prefer to use.
-* **Time Format**: Choose whether or not to be notified for time conflicts.
-* **Timezone**: Enter your preferred timezone.
-* **Additional Notes**: Add any additional comments or information about your reservation request.
+* **Full Name**: Your full name as it appears on your library account.
+* **Email Address**: We will send your reservation confirmation to this address.
+* **Phone Number**: Optional phone number in case we need to reach you about your reservation.
+* **Affiliation**: Your status so we can confirm you are eligible to book rooms.
+* **Room Requested**: The library room you would like to reserve.
+* **Reservation Date**: The date you need the room.
+* **Start Time**: The time your reservation begins.
+* **End Time**: The time your reservation ends. Must be after the start time.
+* **Number of People**: How many people will use the room, so we can match it to room capacity.
+* **Reservation Purpose**: What the room will be used for.
+* **Notify Me of Conflicts**: Choose Yes if you want an email alert when the room is already booked at your selected time.
+* **Additional Notes**: Anything else the library staff should know about your reservation.
+
+Note: A reservation is confirmed only after library staff approve it. If the room is already booked, staff will offer the closest available alternative.
+
+## Before publishing
+Before publishing this form, make sure the Room Requested options exactly match the rooms that are actually bookable, and confirm which affiliations are allowed to reserve each room. Consider setting a maximum reservation length and enforcing that end times fall after start times, since this form does not validate that automatically. Reservations collect contact details, so store submissions securely, only share them with staff who process bookings, and delete them once the booking history is no longer needed.

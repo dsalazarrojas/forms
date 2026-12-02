@@ -1,76 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: rocket_launch_failure_incident_form
+    title: Rocket Launch Failure and Anomaly Report Form
     pages:
     - id: 1
-      name: rocket_launch_failure_incident_form
-      label: Rocket Launch Failure Incident Form
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: introduction
+      label: Confidential Safety Report
+      hint: Use this form to document launch anomalies promptly. Factual details only.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: launch_date
-      label: Launch Date
-      hint: null
+      name: report_date
+      label: Report Date
+      hint: Date you are filing this report.
       type: date
       options: []
       required: true
     - id: 3
-      name: launch_time
-      label: Launch Time
-      hint: null
-      type: time
+      name: launch_date
+      label: Launch Date
+      hint: Date the affected launch was attempted.
+      type: date
       options: []
       required: true
     - id: 4
-      name: rocket_type
-      label: Rocket Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: launch_time
+      label: Launch Time (Local)
+      hint: Local time of lift-off attempt. Example 14:35
+      type: time
+      options: []
       required: true
     - id: 5
-      name: failure_type
-      label: Failure Type
-      hint: Select the type of failure that occurred
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: vehicle_name
+      label: Vehicle and Configuration
+      hint: Example Falcon 9 Block 5, Electron Flight 42.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: cause
-      label: Cause
-      hint: null
+      name: launch_site
+      label: Launch Site and Pad
+      hint: Example Cape Canaveral SLC-40, Mahia LC-1.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: crew_involved
-      label: Crew Involved
-      hint: null
-      type: select_multiple
+      name: failure_phase
+      label: Phase When Anomaly Occurred
+      hint: Select the phase where the first off-nominal event was observed.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Pre-Launch and Static Fire
+      - Ignition and Lift-Off
+      - First Stage Burn
+      - Stage Separation
+      - Upper Stage Burn
+      - Payload Deployment
+      - Recovery or Landing
       required: true
     - id: 8
-      name: damage_description
-      label: Damage Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: failure_type
+      label: Primary Failure Category
+      hint: Choose the closest category. Detail specifics below.
+      type: select_one
+      options:
+      - Propulsion or Engine
+      - Guidance, Navigation, and Control
+      - Structures and Mechanical
+      - Avionics and Software
+      - Electrical and Power
+      - Ground Systems
+      - Weather or Range Related
+      - Unknown Pending Investigation
+      required: true
     - id: 9
-      name: corrective_actions
-      label: Corrective Actions
-      hint: null
+      name: cause_description
+      label: Observed Cause and Sequence of Events
+      hint: Describe what happened in chronological order with times if known.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: personnel_involved
+      label: Personnel or Crew Involvement
+      hint: Was anyone at risk or involved? Select the closest description.
+      type: select_one
+      options:
+      - No Personnel at Risk — Uncrewed Test
+      - Ground Crew Present at Safe Distance
+      - Ground Crew Exposed to Hazard
+      - Crewed Mission — Crew Safe
+      - Crewed Mission — Crew Affected
+      required: true
+    - id: 11
+      name: damage_description
+      label: Damage and Impact Summary
+      hint: Describe damage to vehicle, pad, payload, or environment.
       type: text
       options: []
       required: false
+    - id: 12
+      name: corrective_actions
+      label: Immediate Corrective Actions Taken
+      hint: List safing, containment, notifications, and holds put in place.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: reported_by
+      label: Reported By
+      hint: Full name and role of the person filing this report.
+      type: text
+      options: []
+      required: true

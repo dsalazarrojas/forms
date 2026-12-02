@@ -1,75 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: logistics_carbon_report_request_form
+    title: Logistics Carbon Report Request Form
     pages:
     - id: 1
-      name: company
-      label: Company
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the legal name of the company requesting the report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Enter the full name of the person we should contact about this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email where the completed report should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number we can use if we need to clarify the request.
       type: text
       options: []
       required: false
     - id: 5
-      name: address
-      label: Address
-      hint: null
-      type: text
+      name: reporting_period_start
+      label: Reporting Period Start Date
+      hint: Enter the first date the report should cover.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: city
-      label: City
-      hint: null
-      type: text
+      name: reporting_period_end
+      label: Reporting Period End Date
+      hint: Enter the last date the report should cover.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: shipment_scope
+      label: Shipment Scope
+      hint: Select which shipments to include in the report.
+      type: select_one
+      options:
+      - All shipments in period
+      - Specific lanes or routes only
+      - Specific customer or account only
+      - Single shipment
+      required: true
     - id: 8
-      name: country
-      label: Country
-      hint: null
+      name: shipment_reference
+      label: Shipment or Lane Reference
+      hint: If you selected a specific scope, list shipment IDs, lane pairs, or account numbers.
       type: text
       options: []
       required: false
     - id: 9
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
+      name: transport_modes
+      label: Transport Modes to Include
+      hint: Select all transport modes that should be covered.
+      type: select_multiple
+      options:
+      - Road
+      - Rail
+      - Ocean
+      - Air
+      - Intermodal
       required: false
     - id: 10
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: report_format
+      label: Preferred Report Format
+      hint: Choose how you would like to receive the report.
+      type: select_one
+      options:
+      - PDF summary
+      - Excel with shipment-level breakdown
+      - Both PDF and Excel
+      required: false
+    - id: 11
+      name: reporting_standard
+      label: Reporting Standard or Methodology
+      hint: Select the standard the report should follow, if you have a preference.
+      type: select_one
+      options:
+      - No preference
+      - GLEC Framework
+      - ISO 14083
+      - GHG Protocol
+      - Other (specify in notes)
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details, such as data sources to use or internal reference numbers.
+      type: text
       options: []
       required: false

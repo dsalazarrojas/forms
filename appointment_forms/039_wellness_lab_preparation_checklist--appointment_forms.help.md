@@ -1,57 +1,40 @@
 # Wellness Lab Preparation Checklist - Help Guide
+
 ## Purpose
-The Wellness Lab Preparation Checklist is a form used by medical staff to prepare for a patient's lab visit. It collects relevant information to review and ensure that all necessary steps are taken before the lab test.
+This checklist is used by clinic staff to prepare for a patient's lab visit and confirm that the necessary steps are complete before collection. It is used by reception, nursing, or care staff ahead of an appointment. It collects the patient's identity and appointment details, the tests ordered, fasting and medication information, and the preparation steps completed.
 
 ## How To Complete This Form
-1. **Fill out each section carefully**. Ensure that all required fields are filled out accurately and completely.
-2. **Patient Information**: Enter the patient's name, contact information, and any other relevant details.
-3. **Lab Details**: Select the lab tests or results that need to be reviewed or prepared for.
-4. **Appointment Information**: Enter the appointment details, such as the date and time of the lab visit.
-5. **Pre-Lab Steps**: Check any pre-lab steps that need to be taken before the lab test.
-6. **Physician Information**: Select the physician's name and contact information (if available).
-7. **Patient History**: Review and record any relevant patient medical history.
-8. **Contact Information**: Enter the patient's contact information for follow-up purposes.
-9. **Test Results Status**: Select the status of the test results (e.g., "None", "Other").
-10. **Lab Report**: Record any additional comments or notes from the lab report.
-11. **Patient Info**: Enter any additional patient information.
-12. **Physician Info**: Enter any additional information from the physician.
-13. **Lab Status Update**: Record any updates to the lab status.
-14. **Contact**: Check if contact needs to be made with the patient.
-15. **Contact Information**: Enter the contact information (if applicable).
-16. **Test Results Notes**: Record any notes from the test results.
-17. **Additional Info**: Enter any additional information that may be relevant.
+1. Enter the patient's name and ID, the appointment date and time, and the physician who ordered the tests.
+2. List the tests ordered exactly as they appear on the order.
+3. Answer the fasting questions, and note any medications the patient has taken that could affect results.
+4. Check every pre-lab step that has been completed, review prior results if applicable, and set the current lab status.
+5. Add any notes for the lab or physician, then submit the checklist.
 
 ## Field-by-Field Explanation
-* **Patient Information**: A section to enter the patient's name, contact information, and other relevant details.
-	+ *Patient Name*: The patient's full name.
-	+ *Contact Information*: Enter the patient's address, phone number, and email (if available).
-	+ *Patient ID*: The patient's ID number or unique identifier.
-* **Lab Details**: A section to select the lab tests or results that need to be reviewed or prepared for.
-	+ *Lab Tests*: Select the specific lab tests that need to be performed.
-	+ *Results*: Select the status of the test results (e.g., "None", "Other").
-* **Appointment Information**: A section to enter the appointment details.
-	+ *Date and Time*: Enter the date and time of the lab visit.
-	+ *Physician Info*: Enter the physician's name and contact information (if available).
-* **Pre-Lab Steps**: A section to check any pre-lab steps that need to be taken before the lab test.
-	+ *Pre-Lab Steps*: Check any pre-lab steps that need to be taken before the lab test.
-* **Physician Information**: A section to select the physician's name and contact information (if available).
-	+ *Physician Name*: Select the physician's name.
-	+ *Contact Info*: Enter the physician's contact information (if applicable).
-* **Patient History**: A section to review and record any relevant patient medical history.
-	+ *Medical History*: Review and record any relevant medical history.
-* **Contact Information**: A section to enter the patient's contact information for follow-up purposes.
-	+ *Contact Info*: Enter the patient's contact information (if applicable).
-* **Test Results Status**: A section to select the status of the test results (e.g., "None", "Other").
-* **Lab Report**: A section to record any additional comments or notes from the lab report.
-* **Patient Info**: A section to enter any additional patient information.
-* **Physician Info**: A section to enter any additional information from the physician.
-* **Lab Status Update**: A section to record any updates to the lab status.
-* **Contact**: A section to check if contact needs to be made with the patient.
-* **Contact Information**: A section to enter the contact information (if applicable).
-* **Test Results Notes**: A section to record any notes from the test results.
-* **Additional Info**: A section to enter any additional information that may be relevant.
+
+* **Patient Name** (`patient_name`, text, required): The patient being prepared for the visit.
+* **Patient ID** (`patient_id`, text, required): The patient's ID or record number.
+* **Appointment Date** (`appointment_date`, date, required): The date of the lab appointment.
+* **Appointment Time** (`appointment_time`, time, required): The time of the lab appointment.
+* **Ordering Physician** (`ordering_physician`, text, required): The physician who ordered the tests.
+* **Tests Ordered** (`lab_tests`, text, required): The tests ordered, as written on the order.
+* **Fasting Required** (`fasting_required`, select_one, required): Yes, No, or Not Specified.
+* **Patient Fasted** (`fasting_completed`, select_one, required): Whether the required fast was completed.
+* **Medications Taken** (`medications_taken`, text, optional): Medications that could affect the results.
+* **Pre-Lab Steps Completed** (`pre_lab_steps`, select_multiple, required): Identification, consent, fasting and hydration instructions, and prior results.
+* **Prior Results Reviewed** (`test_results_reviewed`, select_one, required): Yes, No, or Not Applicable.
+* **Lab Status** (`lab_status`, select_one, required): Scheduled, Ready For Collection, Collected, Results Pending, or Results Received.
+* **Additional Notes** (`additional_notes`, text, optional): Anything the lab or physician should know.
 
 ## Tips
-* Ensure that all required fields are filled out accurately and completely.
-* Review each section carefully to ensure that all necessary information is entered.
-* If you are unsure about any field, please contact the relevant medical staff for guidance.
+
+* Confirm fasting and medication instructions against the specific test order rather than assuming, since requirements vary by test.
+* Complete the checklist on the day of the visit so the status reflects the patient's actual preparation.
+* Double-check the patient ID when matching results, and flag any discrepancy in the notes.
+
+## Before publishing
+
+* Treat this as an internal preparation aid, not medical advice or a guarantee. It does not ensure that a patient is ready or that results will be valid; staff should follow their own clinical protocols and verify requirements with the ordering physician.
+* This form is not a substitute for the lab's official instructions. If you list fasting or medication rules anywhere on the form, make clear that the ordering physician or lab is the authority.
+* Because it contains patient identifiers and health details, restrict access to authorized staff, transmit and store responses securely, and follow the applicable privacy and record-keeping rules.
+* Decide who is responsible for reviewing the checklist and resolving any "No" or incomplete answers before collection, so gaps are caught while there is still time to act.

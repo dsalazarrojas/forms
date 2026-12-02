@@ -1,84 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_borrowing_communication_form
+    title: Equipment Borrowing Request
     pages:
     - id: 1
-      name: user_request
-      label: User Request
-      hint: null
+      name: requester_name
+      label: Your Full Name
+      hint: Enter the full name of the person requesting to borrow equipment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: equipment_id
-      label: Equipment ID
-      hint: null
-      type: number
+      name: requester_email
+      label: Email Address
+      hint: Enter the email where approval and return reminders should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: equipment_type
-      label: Equipment Type
-      hint: null
+      name: equipment_name
+      label: Equipment Requested
+      hint: Enter the name or ID of the equipment you want to borrow, for example, Projector A12 or Laptop Cart 3.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: equipment_category
+      label: Equipment Category
+      hint: Select the category that best fits the item.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Audio-visual
+      - Computer or tablet
+      - Lab or technical instrument
+      - Tools and machinery
+      - Sports or event gear
+      - Other
+      required: true
     - id: 5
-      name: end_date
-      label: End Date
-      hint: null
+      name: borrow_start_date
+      label: Borrowing Start Date
+      hint: Select the date you need the equipment from.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: borrowing_time
-      label: Borrowing Time
-      hint: null
+      name: borrow_end_date
+      label: Expected Return Date
+      hint: Select the date you will return the equipment.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: pickup_time
+      label: Pickup Time
+      hint: Enter the approximate time you will pick up the equipment.
       type: time
       options: []
       required: false
-    - id: 7
-      name: return_date
-      label: Return Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 8
-      name: borrowing_duration
-      label: Borrowing Duration
-      hint: null
-      type: number
+      name: borrowing_purpose
+      label: Purpose of Borrowing
+      hint: Briefly explain why you need the equipment.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: reason_for_borrowing
-      label: Reason for Borrowing
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: communication_method
-      label: Communication Method
-      hint: null
+      name: contact_method
+      label: Preferred Contact Method
+      hint: Choose how the equipment coordinator should contact you about this request.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Email
+      - Phone
+      - In person
+      required: false
+    - id: 10
+      name: agreement_note
+      label: Borrowing Agreement
+      hint: By submitting you agree to return the equipment in good condition by the expected return date and to report any damage promptly.
+      type: note
+      options: []
       required: false

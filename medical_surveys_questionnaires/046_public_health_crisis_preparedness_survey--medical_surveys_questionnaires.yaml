@@ -1,191 +1,155 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: public_health_crisis_preparedness_survey
+    title: Public Health Crisis Preparedness Survey
     pages:
     - id: 1
-      name: crisis_preparedness
-      label: Crisis Preparedness
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Enter the name of the organization or department completing this survey, if applicable.
       type: text
       options: []
       required: false
     - id: 2
-      name: communication_plan
-      label: Emergency Communication Plan
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Enter the name of the person completing this survey so we can follow up if needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: response_plan
-      label: Response Plan
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Provide a valid email address for follow-up questions about your preparedness plan.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: emergency_contact
-      label: Contact
-      hint: null
-      type: text
+      name: contact_phone
+      label: Contact Phone
+      hint: Provide the best phone number to reach the contact person, including the area code.
+      type: phone
       options: []
       required: false
     - id: 5
-      name: emergency_contact_relationship
-      label: Relationship
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: has_preparedness_plan
+      label: Current Preparedness Plan
+      hint: Select whether your organization currently has a written public health crisis preparedness plan.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - In Progress
+      required: true
     - id: 6
-      name: emergency_notification
-      label: Emergency Notification
-      hint: null
+      name: crisis_preparedness
+      label: Preparedness Details
+      hint: Describe your current crisis preparedness plan, including procedures, protocols, or systems already in place.
       type: text
       options: []
       required: false
     - id: 7
-      name: emergency_contact_information
-      label: Contact Information
-      hint: null
+      name: communication_plan
+      label: Emergency Communication Plan
+      hint: Explain how your organization communicates with staff during an emergency, including who is responsible and which channels you use.
       type: text
       options: []
       required: false
     - id: 8
-      name: emergency_location
-      label: Location
-      hint: null
+      name: response_plan
+      label: Response Plan
+      hint: Describe how your organization responds to a public health emergency, including resources and roles.
       type: text
       options: []
       required: false
     - id: 9
-      name: emergency_status
-      label: Status
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of the person to contact during an emergency.
       type: text
       options: []
       required: false
     - id: 10
-      name: emergency_status_description
-      label: Status Description
-      hint: null
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Describe this person's role or relationship to your organization.
       type: text
       options: []
       required: false
     - id: 11
-      name: response_team
-      label: Response Team
-      hint: null
-      type: text
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of the emergency contact, including the area code.
+      type: phone
       options: []
       required: false
     - id: 12
-      name: response_team_location
-      label: Team Location
-      hint: null
-      type: text
-      options: []
+      name: notification_method
+      label: Notification Method
+      hint: Select the primary way your organization will notify staff and partners of an emergency.
+      type: select_one
+      options:
+      - SMS / Text
+      - Email
+      - Phone Call
+      - Mass Notification App
+      - Radio
+      - In-Person
+      - Other
       required: false
     - id: 13
-      name: response_team_status
-      label: Team Status
-      hint: null
-      type: text
+      name: notification_time
+      label: Expected Notification Time
+      hint: Select the time of day your organization typically expects to send emergency notifications.
+      type: time
       options: []
       required: false
     - id: 14
-      name: response_team_status_description
-      label: Team Status Description
-      hint: null
+      name: response_team
+      label: Response Team
+      hint: List the key people or roles on your emergency response team.
       type: text
       options: []
       required: false
     - id: 15
-      name: emergency_notification_method
-      label: Notification Method
-      hint: null
+      name: response_team_location
+      label: Response Team Location
+      hint: Describe where your response team operates from, if this is relevant to your plan.
       type: text
       options: []
       required: false
     - id: 16
-      name: emergency_notification_time
-      label: Notification Time
-      hint: null
+      name: public_health_message
+      label: Planned Public Health Message
+      hint: Describe any public health messaging your organization plans to share during a crisis.
       type: text
       options: []
       required: false
     - id: 17
-      name: public_health_message
-      label: Public Health Message
-      hint: null
+      name: response_location
+      label: Primary Response Location
+      hint: Enter the main location where your organization would carry out its crisis response.
       type: text
       options: []
       required: false
     - id: 18
-      name: emergency_status_update
-      label: Status Update
-      hint: null
+      name: response_time
+      label: Estimated Response Time
+      hint: Enter how quickly your organization expects to begin its response once an emergency is confirmed.
       type: text
       options: []
       required: false
     - id: 19
-      name: emergency_location_coordinates
-      label: Location Coordinates
-      hint: null
+      name: current_status
+      label: Current Preparedness Status
+      hint: Summarize the current status of your preparedness efforts and any outstanding gaps.
       type: text
       options: []
       required: false
     - id: 20
-      name: response_location
-      label: Response Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: response_status
-      label: Response Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: response_status_update
-      label: Response Status Update
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: team_response_status
-      label: Team Response Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: public_health_message
-      label: Public Health Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: response_time
-      label: Response Time
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Share any other information about your preparedness or response plans.
       type: text
       options: []
       required: false

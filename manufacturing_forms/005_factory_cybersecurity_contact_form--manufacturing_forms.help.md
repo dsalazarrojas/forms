@@ -1,34 +1,34 @@
-# factory_cybersecurity_contact_form - Help Guide
+# Factory Cybersecurity Incident Report - Help Guide
 
 ## Purpose
-The "factory_cybersecurity_contact_form" is designed for users to report security issues within the factory's network or systems.
+
+This form lets factory staff report cybersecurity issues, such as suspicious emails, unauthorized access, malware, or compromised accounts, to the site's IT security team. It collects the reporter's contact details, a description of the issue, the affected systems, and the reporter's assessment of priority so the team can triage and respond. Use it for any suspected security incident affecting factory networks, machines, or staff accounts.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Select the specific security issues you are experiencing.
-2. Provide a detailed description of each issue.
-3. Attach any supporting files that can help with the investigation.
-4. Select the category and priority of the incident.
-5. Click the "submit" button to send your report.
+1. Enter your full name and work email so the security team can reach you.
+2. Enter the date the issue first happened or was noticed, if you know it.
+3. Select the issue type that best matches the problem.
+4. Describe what happened in the "Issue Description" field. Include error messages, unusual behavior, or anything that stood out.
+5. List the systems, machines, or networks that were affected.
+6. Select a priority. Use Critical only for issues actively halting production or exposing data.
+7. Enter an incident ID if the issue was already reported through another channel.
+8. List any supporting files or screenshots you can share. Do not paste passwords or other secrets into them.
+9. Select any teams that should be notified, then submit the form.
 
 ## Field-by-Field Explanation
 
-* **security_issues** (`security_issues`, select_multiple, required): Select the specific security issues you are experiencing.
-* **issue_description** (`issue_description`, text, required): Provide a detailed description of each issue.
-* **supporting_files** (`supporting_files`, text, optional): Attach any supporting files that can help with the investigation.
-* **submit_to** (`submit_to`, select_multiple, required): Select the specific team that will handle your report.
-* **incident_id** (`incident_id`, number, optional): Please enter your incident ID if you have one.
-* **issue_priority** (`issue_priority`, select_one, required): Select the priority of the incident.
-* **issue_category** (`issue_category`, select_one, required): Select the category of the incident.
-* **issue_description_2**, **issue_description_3**, ..., **issue_description_16** (`issue_description_2`, `issue_description_3`, ..., `issue_description_16`, text, optional): Provide additional detailed descriptions of each issue.
-* **submit** (`submit`, text, required): Click the "submit" button to send your report.
+* **Reporter Name** (required): Your full name so the team knows who to contact.
+* **Work Email** (required): Your work email address for follow-up questions.
+* **Date of Incident**: The date the issue was first noticed. Leave blank if unknown.
+* **Issue Type** (required): The category that best fits the issue, such as phishing or malware.
+* **Issue Description** (required): A detailed account of what happened.
+* **Affected Systems**: The machines, servers, or networks involved.
+* **Issue Priority** (required): How urgent you believe the issue is, from Low to Critical.
+* **Incident ID**: An existing ticket number, if one exists.
+* **Supporting Files**: A list of files or screenshots you can provide as evidence.
+* **Teams to Notify**: The teams that should be aware of the incident.
 
-## Tips
+## Before Publishing
 
-* Please ensure that you provide detailed descriptions of each issue.
-* Attach any supporting files that can help with the investigation.
-* Select the specific team that will handle your report.
-* Enter your incident ID if you have one.
-* Select the category and priority of the incident correctly.
+Decide who will receive these submissions and confirm they are prepared to act on them, since a security report usually needs a fast response. Do not collect passwords, access keys, or other credentials through this form, and remind reporters not to include secrets in their descriptions or attached files. Check with your security or compliance team that this channel matches your organization's incident-reporting process before publishing it. This template does not claim to meet any specific security or regulatory standard, and does not guarantee a response time.

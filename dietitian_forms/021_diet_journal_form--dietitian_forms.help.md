@@ -1,63 +1,41 @@
-# diet_journal_form - Help Guide
+# Daily Diet Journal Form - Help Guide
 
 ## Purpose
-The diet journal form is for recording and maintaining a daily diet journal. It is used to keep track of daily intake, store and analyze data on daily consumption patterns, and provide personalized dietary advice or recommendations.
+This journal is used by a client working with a dietitian to record what they eat and drink each day, along with their energy, hunger, and activity. It collects a daily record of meals and snacks so the dietitian can review eating patterns and tailor dietary guidance to the client's goals. Consistent entries give the dietitian the detail they need for productive consultations.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+Follow these steps:
 
-1. Fill out the form fields as needed, starting from the "date" field.
-2. Enter your daily intake for each meal and snack.
-3. Enter your email and phone number.
-4. If applicable, select the assigned tool and form type.
-5. Review and update the form as needed.
+1. Select the **Journal Date** the entry is for, and enter your name and optional email in **Client Name** and **Client Email**.
+2. Record what you ate at each meal and snack in **Breakfast**, **Morning Snack**, **Lunch**, **Afternoon Snack**, **Dinner**, and **Evening Snack**. Include approximate portions where you can.
+3. Enter your approximate **Water Intake** for the day.
+4. Select your typical **Hunger Level** and overall **Energy Level**.
+5. Describe any **Physical Activity** you did, and use **Notes** for anything else the dietitian should know, such as symptoms, cravings, or stress.
+6. Review and submit your entry.
 
 ## Field-by-Field Explanation
 
-* **Daily Intake Form**:
-	+ A text field to record your daily food intake. 
-* **Breakfast**:
-	+ Enter your breakfast details.
-* **Morning Snack**:
-	+ Enter your morning snack details.
-* **Lunch**:
-	+ Enter your lunch details.
-* **Afternoon Snack**:
-	+ Enter your afternoon snack details.
-* **Dinner**:
-	+ Enter your dinner details.
-* **Bed-time Munchies**:
-	+ Enter your bed-time snack details.
-* **Date**:
-	+ A required field to select the date of the entry.
-* **Time**:
-	+ A field to select the time of the entry.
-* **Notes**:
-	+ A field to record any additional notes or comments.
-* **Email**:
-	+ Enter your email address.
-* **Phone**:
-	+ Enter your phone number.
-* **Assigned Tool**:
-	+ Select the tool assigned to you.
-* **Form ID**:
-	+ A field to select the form ID.
-* **Form Type**:
-	+ Select the type of form.
-* **Form Version**:
-	+ Enter the form version.
-* **Form Status**:
-	+ Select the form status.
-* **Form Created At**:
-	+ A field to select the date the form was created.
-* **Form Updated At**:
-	+ A field to select the date the form was updated.
-* **Form Creator**:
-	+ Enter your name. 
+* **Journal Date**: The date this entry records. Each day should have its own entry.
+* **Client Name**: Your name, so the dietitian can match the entry to your record.
+* **Client Email**: Optional, used only for follow-up about the entry.
+* **Breakfast**: What you ate at breakfast, including approximate portions.
+* **Morning Snack**: What you ate mid-morning, if anything.
+* **Lunch**: What you ate at lunch, including approximate portions.
+* **Afternoon Snack**: What you ate mid-afternoon, if anything.
+* **Dinner**: What you ate at dinner, including approximate portions.
+* **Evening Snack**: What you ate after dinner, if anything.
+* **Water Intake**: Approximate fluids consumed during the day.
+* **Hunger Level**: How hungry you felt before eating during the day.
+* **Energy Level**: Your overall energy level during the day.
+* **Physical Activity**: Any exercise or activity done during the day.
+* **Notes**: Symptoms, cravings, stress, or other factors the dietitian should know.
+
+## Before publishing
+- Frame the journal as a food and activity log used for dietary guidance, not a medical record, diagnostic tool, or a substitute for medical advice. Do not suggest the journal itself provides any health or nutrition recommendations — those come from the dietitian.
+- The entries describe eating patterns and personal health information. Limit who can view them, store them securely, and set a retention window consistent with your practice's data-handling rules and any applicable health-privacy obligations.
+- Consider adding a short instruction that entries should be honest and approximate — clients who under-report or estimate too loosely make the review less useful.
+- Make clear how often entries are expected (for example, daily during a tracking period) so clients know the workflow, and decide whether reminders or follow-ups are sent automatically.
 
 ## Tips
-* Make sure to fill out all required fields, including the "date" field.
-* Review and update the form as needed.
-* Use this form to track your daily diet and receive personalized dietary advice or recommendations. 
-
-Please note that this guide is based on the form schema provided, which seems to be mostly system-related fields. If you have any questions or need further clarification, please do not hesitate to ask.
+* Log meals as you eat them rather than at the end of the day, so portions are easier to recall.
+* Be honest and approximate — the dietitian is looking for patterns, not perfection.

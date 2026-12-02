@@ -1,188 +1,170 @@
 inputSchema:
   type: object
   properties:
-    title: Medical Information And Emergency Contacts Form
+    title: Medical Information and Emergency Contacts Form
     pages:
     - id: 1
       name: medical_information_form
-      label: Medical Information Form
-      hint: null
-      type: text
+      label: Medical Information
+      hint: Section heading - no entry is needed here.
+      type: note
       options: []
       required: false
     - id: 2
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Enter the patient's full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Enter the patient's date of birth.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: emergency_contact_name
       label: Emergency Contact
-      hint: null
+      hint: Enter the full name of the person to contact in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: relationship_to_patient
       label: Relationship to Patient
-      hint: null
+      hint: If you are completing this form for someone else, state your relationship to the patient, such as parent or guardian. Enter Self if you are the patient.
       type: text
       options: []
       required: false
     - id: 6
       name: contact_address
       label: Contact Address
-      hint: null
+      hint: Enter the emergency contact's mailing address.
       type: text
       options: []
       required: false
     - id: 7
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Enter a phone number where the emergency contact can be reached.
       type: text
       options: []
       required: false
     - id: 8
       name: email
       label: Email
-      hint: null
+      hint: Enter the patient's email address.
       type: email
       options: []
       required: false
     - id: 9
       name: medical_history
       label: Medical History
-      hint: null
+      hint: List past illnesses, surgeries, hospitalizations, or other history that may affect care.
       type: text
       options: []
       required: false
     - id: 10
       name: medical_conditions
       label: Medical Conditions
-      hint: null
+      hint: List current conditions, allergies, or medications the care team should know about.
       type: text
       options: []
       required: false
     - id: 11
       name: emergency_contact_relationship
       label: Emergency Contact Relationship
-      hint: null
+      hint: Select the emergency contact's relationship to the patient.
       type: select_one
       options:
       - Other
       - Spouse
       - Child
       - Parent
-      required: false
+      required: true
     - id: 12
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Enter the emergency contact's phone number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
       name: emergency_contact_phone_alternate
       label: Alternate Emergency Contact Phone
-      hint: null
+      hint: Enter a second phone number for the emergency contact, if available.
       type: text
       options: []
       required: false
     - id: 14
       name: emergency_contact_email
       label: Emergency Contact Email
-      hint: null
+      hint: Enter the emergency contact's email address, if available.
       type: email
       options: []
       required: false
     - id: 15
-      name: emergency_contact_phone_alternate
-      label: Alternate Emergency Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
       name: emergency_contact_email_alternate
       label: Alternate Emergency Contact Email
-      hint: null
+      hint: Enter an alternate email address for the emergency contact, if available.
       type: email
       options: []
       required: false
-    - id: 17
-      name: emergency_contact_relationship
-      label: Relationship to Patient
-      hint: null
-      type: select_one
-      options:
-      - Other
-      - Spouse
-      - Child
-      - Parent
-      required: false
-    - id: 18
+    - id: 16
       name: contact_note
       label: Contact Note
-      hint: null
+      hint: Add any notes about reaching the patient or their emergency contact.
       type: note
       options: []
       required: false
-    - id: 19
+    - id: 17
       name: patient_signature
       label: Patient Signature
-      hint: null
+      hint: Sign to confirm the information above is accurate.
       type: text
       options: []
-      required: false
-    - id: 20
+      required: true
+    - id: 18
       name: healthcare_provider_signature
       label: Healthcare Provider Signature
-      hint: null
+      hint: Completed by staff to confirm the details were verified.
       type: text
       options: []
       required: false
-    - id: 21
+    - id: 19
       name: date
       label: Date
-      hint: null
+      hint: Enter the date the form is completed.
       type: date
       options: []
-      required: false
-    - id: 22
+      required: true
+    - id: 20
       name: time
       label: Time
-      hint: null
+      hint: Enter the time the form is completed.
       type: time
       options: []
       required: false
-    - id: 23
+    - id: 21
       name: medical_group
       label: Medical Group
-      hint: null
+      hint: Enter the name of the clinic or medical group. Completed by staff.
       type: text
       options: []
       required: false
-    - id: 24
+    - id: 22
       name: physician_name
       label: Physician Name
-      hint: null
+      hint: Enter the name of the patient's physician. Completed by staff.
       type: text
       options: []
       required: false
-    - id: 25
+    - id: 23
       name: medical_license
       label: Medical License
-      hint: null
+      hint: Enter the physician's license number, if applicable. Completed by staff.
       type: text
       options: []
       required: false

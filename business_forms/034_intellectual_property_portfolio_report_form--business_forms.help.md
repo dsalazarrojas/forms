@@ -1,45 +1,32 @@
 # Intellectual Property Portfolio Report Form - Help Guide
+
 ## Purpose
-This form is designed to collect and document information about intellectual property portfolios. Use it to track and manage your portfolios, including patents, trademarks, copyrights, and trade secrets.
+This form documents the current state of an intellectual property portfolio — patents, trademarks, copyrights, or trade secrets — for internal tracking and management review. Portfolio managers use it to report what the portfolio contains, its status, and who prepared the report so stakeholders have a consistent snapshot for planning and decision-making.
 
 ## How To Complete This Form
-1. Select the type of intellectual property portfolio you are reporting on (Patent Portfolio, Trademark Portfolio, Copyright Portfolio, Trade Secret Portfolio, or Other).
-2. Enter the name of your portfolio.
-3. Enter the date of application or submission.
-4. Provide a brief description of your portfolio.
-5. Enter the name and contact information of the owner or agent.
-6. Specify the ownership relationship (Owner, Co-Owner, or Agent).
-7. Select the type of intellectual property (Patent, Trademark, Copyright, or Trade Secret).
-8. Enter the status of your portfolio (Pending, Approved, or Rejected).
-9. Add any comments you have regarding your portfolio.
-10. Select the specific intellectual property items included in your portfolio.
-11. Indicate who submitted the report (Employee, Manager, or Other).
-12. Enter the date the report was submitted.
-13. Indicate who reviewed the report (Employee, Manager, or Other).
-14. Enter the date the report was reviewed.
-15. Add any comments regarding the review.
+1. Enter the portfolio name, type, owner, and contact email along with the reporting period.
+2. Select the portfolio status and all asset types included, then add a description and total asset count.
+3. Provide the submitter name and submission date, and add any review notes or next steps.
 
 ## Field-by-Field Explanation
-* **Form Type** (`Form Type`, `select_one`, required: false): Select the type of intellectual property portfolio you are reporting on. This field helps categorize and track different types of portfolios.
-* **Portfolio Name** (`Portfolio Name`, `text`, required: false): Enter the name of your portfolio. This field helps identify and differentiate between various portfolios.
-* **Application Date** (`Application Date`, `date`, required: false): Enter the date of application or submission. This field helps track the timeline of your portfolio's progress.
-* **Description** (`Description`, `text`, required: false): Provide a brief description of your portfolio. This field helps others understand the context and contents of your portfolio.
-* **Owner Name** (`Owner Name`, `text`, required: false): Enter the name of the owner or agent. This field helps identify the responsible party for the portfolio.
-* **Owner Contact** (`Owner Contact`, `text`, required: false): Enter the contact information of the owner or agent. This field helps facilitate communication and verification.
-* **Ownership Relationship** (`Ownership Relationship`, `select_multiple`, required: false): Specify the ownership relationship (Owner, Co-Owner, or Agent). This field helps clarify the ownership structure.
-* **Portfolio Type** (`Portfolio Type`, `select_one`, required: false): Select the type of intellectual property (Patent, Trademark, Copyright, or Trade Secret). This field helps categorize and track different types of intellectual properties.
-* **Status** (`Status`, `select_one`, required: false): Enter the status of your portfolio (Pending, Approved, or Rejected). This field helps track the progress and outcome of your portfolio.
-* **Comments** (`Comments`, `note`, required: false): Add any comments regarding your portfolio. This field helps provide additional information and context.
-* **Portfolio Items** (`Portfolio Items`, `select_multiple`, required: false): Select the specific intellectual property items included in your portfolio. This field helps provide a detailed list of the contents of your portfolio.
-* **Submitted By** (`Submitted By`, `select_one`, required: false): Indicate who submitted the report (Employee, Manager, or Other). This field helps track the responsible party for submission.
-* **Submitted Date** (`Submitted Date`, `date`, required: false): Enter the date the report was submitted. This field helps track the timeline of submission.
-* **Reviewed By** (`Reviewed By`, `select_one`, required: false): Indicate who reviewed the report (Employee, Manager, or Other). This field helps track the responsible party for review.
-* **Review Date** (`Review Date`, `date`, required: false): Enter the date the report was reviewed. This field helps track the timeline of review.
-* **Comments Review** (`Comments Review`, `text`, required: false): Add any comments regarding the review. This field helps provide additional information and context.
+* **Portfolio Name** (`portfolio_name`, text, required): Internal name for the portfolio.
+* **Portfolio Type** (`portfolio_type`, select_one, required): Patent Portfolio, Trademark Portfolio, Copyright Portfolio, Trade Secret Portfolio, or Mixed Portfolio.
+* **Owner Name** (`owner_name`, text, required): Legal owner or assignee.
+* **Owner Contact Email** (`owner_contact`, email, optional): Primary contact email.
+* **Reporting Period** (`reporting_period`, text, required): Period covered, e.g., Q1 2026.
+* **Portfolio Status** (`portfolio_status`, select_one, required): Active, Pending Filings, Under Review, or Archived.
+* **Items Included in Portfolio** (`items_included`, select_multiple, optional): Issued Patents, Pending Patent Applications, Registered Trademarks, Pending Trademark Applications, Registered Copyrights, Trade Secrets.
+* **Portfolio Description** (`description`, text, optional): Scope and business relevance.
+* **Total Number of Assets** (`total_assets`, number, optional): Approximate asset count.
+* **Submitted By** (`submitted_by`, text, required): Person preparing the report.
+* **Submission Date** (`submission_date`, date, required): Date of submission.
+* **Review Notes** (`review_notes`, text, optional): Reviewer comments or next steps.
 
 ## Tips
-- Please ensure that you select the correct form type and fill out all required fields for accurate tracking and reporting.
-- Use the "Description" field to provide a clear and concise summary of your portfolio.
-- Be accurate when entering ownership relationships and portfolio types to avoid confusion.
-- Use the "Comments" and "Comments Review" fields for additional context and clarification.
-- Review and update your report regularly to reflect changes in your portfolio's status and progress.
+* Use one submission per portfolio per reporting period so that management reports can aggregate them reliably.
+* Keep the description focused on what changed since the last report rather than repeating the full inventory.
+
+## Before Publishing
+* **This is an internal management report, not a legal filing or proof of ownership.** It does not establish, transfer, or confer intellectual property rights — that requires formal registration and legal counsel.
+* **Treat portfolio contents as confidential.** Limit access to personnel with a need to know, avoid including sensitive invention disclosures in the description, and store reports in a system with appropriate access controls.
+* **Have counsel review what is shared externally.** Any portfolio summary intended for investors, partners, or publication should be vetted by IP counsel before distribution.

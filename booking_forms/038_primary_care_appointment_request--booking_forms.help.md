@@ -1,30 +1,29 @@
-# primary_care_appointment_request - Help Guide
+# Primary Care Appointment Request - Help Guide
+
 ## Purpose
-The purpose of this form is to gather information from patients for scheduling appointments with primary care doctors. It is used to collect essential details, including patient name, contact information, medical history, and any additional information the patient wants to provide.
+This form requests an appointment with a primary care office. It is used by patients seeking a visit and by clinic staff to schedule and prepare for the appointment. The form collects identifying and contact information, preferred date and time, and a brief summary of the reason for visit and relevant health background the patient chooses to share.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Enter your name, email address, and phone number in the required fields.
-2. Select a date and time for your appointment that works best for you.
-3. Enter the reason for your visit, which will help the doctor understand your medical needs.
-4. If necessary, provide additional information that will help the doctor make informed decisions about your care.
-5. List any allergies or medications you are currently taking, if applicable.
+Enter your legal name and contact details, then choose your preferred date and time. Briefly describe the reason for visit so the clinic can allocate the right amount of time, and list allergies, medications, and conditions if you wish to share them in advance. Submit the request and wait for the clinic to confirm the appointment — this form does not itself guarantee a time slot.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`first_name`, text, required): Enter your first name as it appears on official documents.
-* **Email** (`email`, email, required): Enter your email address, which will be used for communication and appointment reminders.
-* **Phone** (`phone`, text, required): Enter your phone number, which will be used for scheduling and communication.
-* **Date of Visit** (`date_of_visit`, date, required): Select a date for your appointment from the calendar.
-* **Time of Visit** (`time_of_visit`, time, required): Select a time for your appointment that works best for you.
-* **Reason for Visit** (`reason_for_visit`, text, required): Describe the reason for your visit, which will help the doctor understand your medical needs.
-* **Additional Info** (`Additional Info`, note, optional): Provide any additional information that will help the doctor make informed decisions about your care.
-* **Allergies** (`allergies`, text, optional): List any allergies you have, which will help the doctor take necessary precautions.
-* **Medications** (`medications`, text, optional): List any medications you are currently taking, which will help the doctor make informed decisions about your care.
-* **Medical Conditions** (`medical_conditions`, text, optional): List any medical conditions or concerns, which will help the doctor understand your current health status.
- 
+* **First Name**: Legal first name. Required.
+* **Last Name**: Legal last name. Required.
+* **Email Address**: For confirmations and follow-up. Required.
+* **Phone Number**: Best number for scheduling. Required.
+* **Preferred Date**: First-choice visit date.
+* **Preferred Time**: Preferred window. Clinic will confirm.
+* **Reason for Visit**: One or two sentences on the main concern, e.g., annual physical, sore throat, or medication follow-up.
+* **Additional Information**: Anything else the care team should know beforehand.
+* **Allergies**: List allergies or None.
+* **Current Medications**: Medications and doses or None.
+* **Existing Medical Conditions**: Relevant history or None.
+* **Preferred Provider**: Optional request for a specific clinician.
+
+## Before publishing
+This form is a scheduling request, not a clinical assessment, diagnosis, or medical advice — do not imply that submitting it secures care or replaces urgent care contact. Instruct patients to call or seek immediate care for urgent symptoms rather than waiting on a form response, and publish your response time. Protect health information under your privacy practices and applicable law, transmit it securely, and do not ask for Social Security numbers, insurance ID numbers, or full payment details in this form. Ensure the workflow behind the form actually reviews submissions promptly.
+
 ## Tips
-- Please make sure to review your information carefully before submitting the form.
-- If you need to change your appointment date or time, please contact the medical staff directly.
-- The information you provide will be reviewed by the medical staff before your appointment, and you will be contacted with any necessary arrangements or instructions.
+* Be specific in Reason for Visit so the clinic can schedule the right visit length, but keep medical detail concise — full history can be reviewed at the visit.
+* Bring an updated medication list and allergy summary to the appointment even if you entered them here.

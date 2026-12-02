@@ -1,112 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: online_reputation_management_appointment_form
+    title: Online Reputation Management Consultation Form
     pages:
     - id: 1
-      name: schedule_consultation
-      label: Schedule a Consultation
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as the primary contact for this consultation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: company_name
-      label: Company Name
-      hint: null
+      label: Company or Brand Name
+      hint: Enter the company or brand name whose reputation you want to discuss.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_first_name
-      label: First Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: contact_last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: company_email
-      label: Email
-      hint: null
+      name: email
+      label: Email Address
+      hint: Enter an email where we can send your confirmation.
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number for scheduling follow-up.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: website
+      label: Website or Profile Link
+      hint: Enter your website or a profile where the reputation concern appears, if applicable.
+      type: text
       options: []
       required: false
     - id: 6
-      name: company_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: preferred_contact_method
-      label: Preferred Contact Method
-      hint: null
+      name: reputation_concern
+      label: Primary Reputation Concern
+      hint: Select the main issue you would like help with.
       type: select_one
       options:
-      - Email
-      - Phone
-      - Mail
+      - Negative reviews
+      - Search engine results
+      - Social media mentions
+      - Press or news coverage
+      - Brand impersonation or false listings
+      - General preventive strategy
       required: true
-    - id: 8
-      name: available_time_slots
-      label: Available Time Slots
-      hint: null
+    - id: 7
+      name: goals
+      label: Consultation Goals
+      hint: Select all outcomes you are interested in discussing.
       type: select_multiple
       options:
-      - 09:00-11:00
-      - 11:00-13:00
-      - 14:00-16:00
-      - 16:00-18:00
+      - Review monitoring and alerts
+      - Response strategy for existing content
+      - Building positive reviews and content
+      - Search result improvement
+      - Policy for ongoing management
+      required: false
+    - id: 8
+      name: preferred_date
+      label: Preferred Consultation Date
+      hint: Choose your preferred date for the consultation.
+      type: date
+      options: []
       required: true
     - id: 9
-      name: preferred_language
-      label: Preferred Language
-      hint: null
-      type: select_one
+      name: available_time_slots
+      label: Available Time Slots
+      hint: Select one or more time windows that work for you.
+      type: select_multiple
       options:
-      - English
-      - Spanish
-      - French
-      required: false
+      - 09:00 - 11:00
+      - 11:00 - 13:00
+      - 14:00 - 16:00
+      - 16:00 - 18:00
+      required: true
     - id: 10
-      name: preferred_contact_channel
-      label: Preferred Contact Channel
-      hint: null
-      type: select_one
-      options:
-      - Phone
-      - Email
-      - Mail
-      required: false
-    - id: 11
       name: time_zone
       label: Time Zone
-      hint: null
+      hint: Select your time zone so we schedule correctly.
       type: select_one
       options:
-      - EST
-      - PST
-      - CST
+      - Eastern (ET)
+      - Central (CT)
+      - Mountain (MT)
+      - Pacific (PT)
+      - Other
       required: false
+    - id: 11
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Choose how you would like us to confirm the appointment.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Video call
+      required: true
     - id: 12
-      name: timezone_offset
-      label: Timezone Offset
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: time_zone_description
-      label: Timezone Description
-      hint: null
+      name: additional_details
+      label: Additional Details
+      hint: Briefly describe the situation, platforms involved, or questions for the consultant.
       type: text
       options: []
       required: false

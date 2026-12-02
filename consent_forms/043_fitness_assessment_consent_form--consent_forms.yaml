@@ -1,92 +1,127 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: fitness_assessment_consent_form
+    title: Fitness Assessment Consent Form
     pages:
     - id: 1
-      name: client_informed_consent
-      label: client_informed_consent
-      hint: null
+      name: client_name
+      label: Client Full Name
+      hint: Whose consent and results this record covers.
       type: text
       options: []
       required: true
     - id: 2
-      name: risks_and_consequences
-      label: risks_and_consequences
-      hint: null
-      type: text
+      name: client_phone
+      label: Phone Number
+      hint: To confirm your appointment and follow up on results.
+      type: tel
       options: []
-      required: false
+      required: true
     - id: 3
-      name: signature_date
-      label: signature_date
-      hint: null
-      type: date
+      name: emergency_contact_name
+      label: Emergency Contact Name and Relationship
+      hint: The person we call if something happens during testing, e.g. "Maria Torres, sister".
+      type: text
       options: []
       required: true
     - id: 4
-      name: signature_time
-      label: signature_time
-      hint: null
-      type: time
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A number that person answers during the day and evening if possible.
+      type: tel
       options: []
       required: true
     - id: 5
-      name: client_signature
-      label: client_signature
-      hint: null
-      type: note
-      options: []
+      name: assessment_components
+      label: Assessments You Will Complete
+      hint: Check every test you consent to — you may leave some unchecked and still do others.
+      type: select_multiple
+      options:
+      - Resting heart rate and blood pressure
+      - Body composition measurement
+      - Cardiovascular endurance test
+      - Muscular strength and endurance tests
+      - Flexibility testing
+      - Movement and posture screen
       required: true
     - id: 6
-      name: client_name
-      label: client_name
-      hint: null
+      name: health_conditions_disclosure
+      label: Known Health Conditions
+      hint: Heart or lung conditions, asthma, diabetes, recent injuries, pregnancy, relevant medications — or write "None."
       type: text
       options: []
       required: true
     - id: 7
-      name: fitness_professional_name
-      label: fitness_professional
-      hint: null
-      type: text
-      options: []
+      name: physician_clearance
+      label: Physician Clearance
+      hint: Some conditions require a doctor's written approval before vigorous testing.
+      type: select_one
+      options:
+      - I have written clearance on file
+      - Not required for these assessments
+      - I will provide clearance before testing
       required: true
     - id: 8
-      name: organization
-      label: organization
-      hint: null
-      type: text
-      options: []
+      name: risks_acknowledgment
+      label: Risks Acknowledgment
+      hint: Confirms you understand what exercise testing can involve.
+      type: select_one
+      options:
+      - I understand risks such as muscle strain, dizziness, fatigue, and rare serious cardiac events, and I consent to testing
+      - I do not accept these risks
       required: true
     - id: 9
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: right_to_stop
+      label: Right to Stop
+      hint: Your control during every test.
+      type: select_one
+      options:
+      - I understand I may pause, stop, or decline any test at any time without giving a reason
+      - I have a question about this first
+      required: true
     - id: 10
-      name: client_phone
-      label: client_phone
-      hint: null
+      name: assessor_name
+      label: Fitness Professional Name
+      hint: Who is conducting the assessment and supervising the tests.
       type: text
       options: []
       required: true
     - id: 11
-      name: emergency_contact_relationship
-      label: emergency_contact
-      hint: null
-      type: select_one
-      options:
-      - spouse
-      - parent
-      - other
-      required: true
-    - id: 12
-      name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
+      name: organization
+      label: Facility or Organization
+      hint: Where the assessment takes place and who holds this record.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 12
+      name: assessment_date
+      label: Assessment Date
+      hint: When the testing session is scheduled.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: client_signature
+      label: Client Signature
+      hint: Type your full name to sign this consent.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: signature_date
+      label: Date Signed
+      hint: The date of signing; consents are refreshed periodically.
+      type: date
+      options: []
+      required: true

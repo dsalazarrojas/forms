@@ -1,61 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: electronic_communication_consent_form
+    title: Patient Electronic Communication Consent Form
     pages:
     - id: 1
       name: patient_name
-      label: patient_name
-      hint: null
+      label: Full Name
+      hint: Your name as it appears in our records, so we can match this consent to your file.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: consent_method
-      label: consent_method
-      hint: null
-      type: select_one
-      options:
-      - email
-      - text
-      - patient portal
-      - phone
-      - mail
-      required: false
-    - id: 3
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: portal
-      label: portal
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: hipaa_compliance
-      label: hipaa_compliance
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 7
-      name: consent_date
-      label: consent_date
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to confirm your identity when matching this form to your patient record.
       type: date
       options: []
+      required: true
+    - id: 3
+      name: consent_scope
+      label: Types of Messages You Agree to Receive Electronically
+      hint: Tick every category you are comfortable receiving by email, text, or portal. Only tick what you actually want.
+      type: select_multiple
+      options:
+      - Appointment reminders and scheduling
+      - Test and lab results
+      - Prescription refill updates
+      - Billing and payment notices
+      - General health information and practice news
+      - None - do not send me electronic messages
+      required: true
+    - id: 4
+      name: contact_methods
+      label: How May We Contact You?
+      hint: Select every channel staff may use for the message types you ticked above.
+      type: select_multiple
+      options:
+      - Email
+      - Text message (SMS)
+      - Patient portal message
+      - Phone call
+      - Postal mail
+      required: true
+    - id: 5
+      name: email
+      label: Email Address
+      hint: Needed if you selected email above. Use an inbox only you can read.
+      type: email
+      options: []
+      required: true
+    - id: 6
+      name: phone
+      label: Mobile Phone Number
+      hint: Include country or area code. Required if you selected text messages or phone calls.
+      type: text
+      options: []
       required: false
+    - id: 7
+      name: portal_username
+      label: Patient Portal Username
+      hint: Your existing portal login name. Required if you selected patient portal messages.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: voicemail_consent
+      label: May We Leave a Voicemail?
+      hint: Says how much detail staff may include if they call and miss you.
+      type: select_one
+      options:
+      - Yes - full details, including health information, are fine
+      - Yes - but leave only my name and a callback number
+      - No - do not leave a voicemail
+      required: true
+    - id: 9
+      name: risk_acknowledgement
+      label: Electronic Communication Risks
+      hint: Email and text messages are convenient but not fully secure, and others who access your devices may see them.
+      type: select_one
+      options:
+      - I understand these risks and accept them for the channels I selected
+      - I would like to discuss security with staff before deciding
+      - I do not accept these risks
+      required: true
+    - id: 10
+      name: consent_decision
+      label: Consent Decision
+      hint: Your overall choice about electronic communication. You can change it at any time by telling staff in writing.
+      type: select_one
+      options:
+      - I consent to electronic communication as selected on this form
+      - I do not consent - contact me by phone and postal mail only
+      required: true
+    - id: 11
+      name: signature
+      label: Typed Signature
+      hint: Typing your full legal name acts as your electronic signature on this consent.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: consent_date
+      label: Date of Consent
+      hint: The date you signed this form.
+      type: date
+      options: []
+      required: true

@@ -5,8 +5,8 @@ inputSchema:
     pages:
     - id: 1
       name: section_requestor_info
-      label: -- Data Release Requestor --
-      hint: null
+      label: Data Release Requestor
+      hint: Who is requesting the data and how to reach them
       type: note
       options: []
       required: false
@@ -54,8 +54,8 @@ inputSchema:
       required: true
     - id: 8
       name: section_data_info
-      label: -- Data Information --
-      hint: null
+      label: Data Information
+      hint: What dataset is being released
       type: note
       options: []
       required: false
@@ -104,8 +104,8 @@ inputSchema:
       required: false
     - id: 14
       name: section_recipient_info
-      label: -- Data Recipient Information --
-      hint: null
+      label: Data Recipient Information
+      hint: Who will receive and be responsible for the data
       type: note
       options: []
       required: false
@@ -146,8 +146,8 @@ inputSchema:
       required: false
     - id: 20
       name: section_purpose
-      label: -- Purpose and Use --
-      hint: null
+      label: Purpose and Use
+      hint: Why the data is being released and how it will be used
       type: note
       options: []
       required: false
@@ -181,8 +181,8 @@ inputSchema:
       required: false
     - id: 24
       name: section_restrictions
-      label: -- Data Use Restrictions --
-      hint: null
+      label: Data Use Restrictions
+      hint: Limits on confidentiality, publication, and reuse of the data
       type: note
       options: []
       required: false
@@ -214,8 +214,8 @@ inputSchema:
       hint: Can recipient use data for other analyses
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - With Permission Only
       required: true
     - id: 28
@@ -224,14 +224,14 @@ inputSchema:
       hint: Can recipient share with other researchers
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - With Original Requestor Permission
       required: true
     - id: 29
       name: section_compliance
-      label: -- Compliance and Approvals --
-      hint: null
+      label: Compliance and Approvals
+      hint: Approvals and security requirements that must be met
       type: note
       options: []
       required: false
@@ -268,8 +268,8 @@ inputSchema:
       required: true
     - id: 33
       name: section_approval
-      label: -- Authorization and Signature --
-      hint: null
+      label: Authorization and Signature
+      hint: Signed authorization to release the data
       type: note
       options: []
       required: false

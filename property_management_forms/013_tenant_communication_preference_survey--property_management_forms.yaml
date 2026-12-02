@@ -1,70 +1,60 @@
 inputSchema:
   type: object
   properties:
-    title: tenant_communication_preference_survey
+    title: Tenant Communication Preference Survey
     pages:
     - id: 1
       name: survey_details
       label: Survey Details
-      hint: null
+      hint: Instructions for this communication preference survey.
       type: note
       options: []
       required: false
     - id: 2
       name: contact_methods
       label: Contact Methods
-      hint: null
+      hint: Choose how your property manager should contact you. You can select more than one.
       type: select_multiple
       options:
       - Email
       - Phone
       - Message
-      required: false
+      required: true
     - id: 3
       name: preferred_language
       label: Preferred Language
-      hint: null
+      hint: The language you prefer for written and spoken communication.
       type: select_one
       options:
       - English
       - Spanish
       - French
-      required: false
+      required: true
     - id: 4
-      name: preferred_language
-      label: Preferred Language
-      hint: null
-      type: select_one
-      options:
-      - English
-      - Spanish
-      - French
-      required: false
-    - id: 5
       name: email
       label: Email
-      hint: null
+      hint: The email address where you would like to receive messages.
       type: email
       options: []
       required: false
-    - id: 6
+    - id: 5
       name: phone
       label: Phone
-      hint: null
+      hint: The phone number where you would like to be reached.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: message
+      label: Message
+      hint: Any message or note you want to share with your property manager.
       type: text
       options: []
       required: false
     - id: 7
-      name: message
-      label: Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: preferred_timing
       label: Preferred Timing
-      hint: null
+      hint: The time of day you are easiest to reach.
       type: time
       options: []
       required: false

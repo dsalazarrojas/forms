@@ -17,88 +17,51 @@ inputSchema:
     - id: 1
       name: client_name
       label: Client Name
-      hint: null
+      hint: The full name of the client signing back the updated terms. Required.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: property_address
-      label: property address
-      hint: null
+      label: Property Address
+      hint: The address of the property these terms apply to. Required.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: confirmation_date
       label: Confirmation Date
-      hint: null
+      hint: The date the client is confirming the updated terms. Required.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: signback_agreed
       label: Signback Agreed
-      hint: null
+      hint: Select Agreed if the client accepts the updated terms, or Declined if not. Required.
       type: select_one
       options:
       - Agreed
       - Declined
-      required: false
+      required: true
     - id: 5
-      name: property_terms_updated
-      label: Property Terms Updated
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: updated_terms
       label: Updated Terms
-      hint: null
+      hint: The summary or version reference of the terms the client is confirming. Required.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: comments
+      label: Comments
+      hint: Any questions or notes the client or manager wants recorded (optional).
       type: text
       options: []
       required: false
     - id: 7
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: signature
-      label: Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: client_signature
       label: Client Signature
-      hint: null
+      hint: When you submit this form you are confirming that you accept the updated terms listed above.
       type: note
-      options: []
-      required: false
-    - id: 10
-      name: client_name_on_file
-      label: Client Name on File
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 11
-      name: updated_terms_version
-      label: Updated Terms Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: form_builder_version
-      label: Form Builder Version
-      hint: null
-      type: text
       options: []
       required: false

@@ -6,35 +6,49 @@ inputSchema:
     - id: 1
       name: employee_id
       label: Employee ID
-      hint: null
+      hint: Your employee ID number as shown on your ID badge or pay stub.
       type: number
       options: []
-      required: false
+      required: true
     - id: 2
-      name: title
-      label: Title
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your current job title, if known.
       type: text
       options: []
       required: false
     - id: 3
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: relationship
-      label: Relationship
-      hint: null
+      name: emergency_contact_first_name
+      label: Emergency Contact First Name
+      hint: The first name of the person to be listed as your emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: emergency_contact_last_name
+      label: Emergency Contact Last Name
+      hint: The last name of your emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Select how the contact is related to you.
       type: select_one
       options:
       - Spouse
@@ -42,156 +56,88 @@ inputSchema:
       - Child
       - Sibling
       - Other
-      required: false
-    - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: address
-      label: Address
-      hint: null
+      name: emergency_contact_relationship_other
+      label: Emergency Contact Relationship Other
+      hint: If you selected Other above, describe the relationship here.
       type: text
       options: []
       required: false
     - id: 9
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: null
-      type: select_one
-      options:
-      - Spouse
-      - Parent
-      - Child
-      - Sibling
-      - Other
-      required: false
+      name: emergency_contact_phone_number
+      label: Emergency Contact Phone Number
+      hint: A phone number where the contact can be reached in an emergency. This is the most important field for the emergency call list.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: emergency_contact_first_name
-      label: Emergency Contact First Name
-      hint: null
+      name: emergency_contact_address
+      label: Emergency Contact Address
+      hint: The contact's mailing address, if you want it on file.
       type: text
       options: []
       required: false
     - id: 11
-      name: emergency_contact_last_name
-      label: Emergency Contact Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: emergency_contact_phone_number
-      label: Emergency Contact Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: emergency_contact_address
-      label: Emergency Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: emergency_contact_email
       label: Emergency Contact Email
-      hint: null
+      hint: The contact's email address, if available.
       type: email
       options: []
       required: false
-    - id: 15
+    - id: 12
+      name: reason
+      label: Reason
+      hint: Why you are updating your emergency contact, such as a marriage, a change of address, or a correction.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: employee_signature
+      label: Employee Signature
+      hint: Type or sign your full name to confirm the information is accurate.
+      type: text
+      options: []
+      required: true
+    - id: 14
       name: employee_signature_date
       label: Employee Signature Date
-      hint: null
+      hint: The date you completed the form.
       type: date
+      options: []
+      required: true
+    - id: 15
+      name: employee_comments
+      label: Employee Comments
+      hint: Any additional information you want HR to know about the change.
+      type: text
       options: []
       required: false
     - id: 16
-      name: manager_signature_date
-      label: Manager Signature Date
-      hint: null
-      type: date
+      name: manager_notes
+      label: Manager Notes
+      hint: Completed by the manager reviewing this request.
+      type: text
       options: []
       required: false
     - id: 17
-      name: manager_signature
-      label: Manager Signature
-      hint: null
-      type: note
+      name: manager_comments
+      label: Manager Comments
+      hint: Completed by the manager to record approval or follow-up.
+      type: text
       options: []
       required: false
     - id: 18
-      name: reason
-      label: Reason
-      hint: null
+      name: manager_signature
+      label: Manager Signature
+      hint: Completed by the manager to authorize the change.
       type: text
       options: []
       required: false
     - id: 19
-      name: manager_notes
-      label: Manager Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: manager_comments
-      label: Manager Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: employee_signature
-      label: Employee Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: date
-      label: Date
-      hint: null
+      name: manager_signature_date
+      label: Manager Signature Date
+      hint: The date the manager approved the change.
       type: date
-      options: []
-      required: false
-    - id: 23
-      name: employee_comments
-      label: Employee Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: emergency_contact_relationship_other
-      label: Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: emergency_contact_first_name
-      label: First Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: emergency_contact_last_name
-      label: Last Name
-      hint: null
-      type: text
       options: []
       required: false

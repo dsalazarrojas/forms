@@ -1,85 +1,88 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: social media content submission form
+    title: Social Media Content Submission Form
     pages:
     - id: 1
-      name: client_name
-      label: Client Name
-      hint: null
+      name: submitter_name
+      label: Your Name
+      hint: Enter your full name so the content team knows who submitted this.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: social_media_platform
-      label: Social Media Platform
-      hint: null
-      type: select_one
-      options:
-      - Facebook
-      - Twitter
-      - LinkedIn
-      required: false
+      name: submitter_email
+      label: Email Address
+      hint: Where the team can reach you with questions or approval status.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: content_description
-      label: Content Description
-      hint: Describe the content you want to post on social media
+      name: client_or_brand
+      label: Client or Brand Name
+      hint: The brand or client this content is for, if applicable.
       type: text
       options: []
       required: false
     - id: 4
+      name: platform
+      label: Target Platform
+      hint: Choose where this content is intended to be published.
+      type: select_one
+      options:
+      - Instagram
+      - Facebook
+      - LinkedIn
+      - X (Twitter)
+      - TikTok
+      - YouTube
+      - Other
+      required: true
+    - id: 5
       name: content_type
       label: Content Type
-      hint: null
+      hint: Select all formats included in this submission.
       type: select_multiple
       options:
+      - Image
       - Video
-      - Photo
-      - Post
-      required: false
-    - id: 5
-      name: content_image
-      label: Content Image
-      hint: null
+      - Text Post
+      - Carousel
+      - Story / Reel
+      - Link / Article
+      required: true
+    - id: 6
+      name: content_title
+      label: Content Title or Headline
+      hint: Working title or headline for the post.
       type: text
       options: []
       required: false
-    - id: 6
-      name: report_date
-      label: Report Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 7
-      name: report_time
-      label: Report Time
-      hint: null
-      type: time
+      name: content_copy
+      label: Post Copy / Caption
+      hint: Paste the full caption or post text, including hashtags.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: report_location
-      label: Report Location
-      hint: null
+      name: media_link
+      label: Media Link
+      hint: URL to the image, video, or drive folder containing the assets.
       type: text
       options: []
       required: false
     - id: 9
-      name: social_media_content
-      label: Social Media Content
-      hint: null
+      name: publish_date
+      label: Requested Publish Date
+      hint: When would you like this content to go live?
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Any context, approvals, or special instructions for the content team.
       type: text
       options: []
       required: false

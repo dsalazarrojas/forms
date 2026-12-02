@@ -6,176 +6,121 @@ inputSchema:
     - id: 1
       name: building_address
       label: Building Address
-      hint: null
+      hint: The address of the property being inspected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: building_type
-      label: building_type
-      hint: null
-      type: select_one
-      options:
-      - Building Type
-      - Flat Roof
-      - Gable Roof
-      - Hip Roof
-      - Shed Roof
-      required: false
-    - id: 3
-      name: roofing_condition
-      label: Roofing Condition
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Unsatisfactory
-      required: false
-    - id: 4
-      name: chimney_condition
-      label: Chimney Condition
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Unsatisfactory
-      required: false
-    - id: 5
-      name: flashing_condition
-      label: Flashing Condition
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Unsatisfactory
-      required: false
-    - id: 6
-      name: gutters_condition
-      label: Gutters Condition
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Unsatisfactory
-      required: false
-    - id: 7
-      name: downspouts_condition
-      label: Downspouts Condition
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Unsatisfactory
-      required: false
-    - id: 8
-      name: chimney_safety
-      label: Chimney Safety
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Unsatisfactory
-      required: false
-    - id: 9
-      name: roof_condition
-      label: Roof Condition
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Unsatisfactory
-      required: false
-    - id: 10
-      name: roof_structural_integrity
-      label: Roof Structural Integrity
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Unsatisfactory
-      required: false
-    - id: 11
-      name: flashing_integrity
-      label: Flashing Integrity
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Unsatisfactory
-      required: false
-    - id: 12
-      name: gutters_condition
-      label: Gutters
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 13
-      name: gutters_type
-      label: Gutters Type
-      hint: null
-      type: select_one
-      options:
-      - Gutter Guard
-      - Leaf Filter
-      - Screen
-      required: false
-    - id: 14
       name: roof_type
       label: Roof Type
-      hint: null
+      hint: Select the type of roof installed on the building.
       type: select_one
       options:
       - Flat Roof
       - Gable Roof
       - Hip Roof
       - Shed Roof
-      required: false
-    - id: 15
+      - Other
+      required: true
+    - id: 3
       name: roof_age
-      label: Roof Age
-      hint: null
+      label: Roof Age (Years)
+      hint: Approximate age of the roof in years, if known.
       type: number
       options: []
       required: false
-    - id: 16
+    - id: 4
+      name: roof_condition
+      label: Roof Condition
+      hint: Overall condition of the roof surface.
+      type: select_one
+      options:
+      - Satisfactory
+      - Unsatisfactory
+      required: true
+    - id: 5
+      name: roof_structural_integrity
+      label: Structural Integrity
+      hint: Whether the roof structure appears sound.
+      type: select_one
+      options:
+      - Satisfactory
+      - Unsatisfactory
+      required: true
+    - id: 6
+      name: flashing_condition
+      label: Flashing Condition
+      hint: Condition of the flashing around edges, valleys, and penetrations.
+      type: select_one
+      options:
+      - Satisfactory
+      - Unsatisfactory
+      - Not Present
+      required: true
+    - id: 7
+      name: gutters_condition
+      label: Gutters and Downspouts Condition
+      hint: Condition of the gutters and downspouts.
+      type: select_one
+      options:
+      - Satisfactory
+      - Unsatisfactory
+      - Not Present
+      required: true
+    - id: 8
+      name: chimney_condition
+      label: Chimney Condition
+      hint: Overall condition of the chimney, if the building has one.
+      type: select_one
+      options:
+      - Satisfactory
+      - Unsatisfactory
+      - Not Present
+      required: true
+    - id: 9
       name: chimney_location
       label: Chimney Location
-      hint: null
+      hint: Where the chimney is located on the roof, if present.
       type: select_one
       options:
       - Front
       - Back
       - Left
       - Right
+      - None
       required: false
-    - id: 17
-      name: chimney_danger_signs
-      label: Chimney Danger Signs
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Unsatisfactory
+    - id: 10
+      name: damage_observed
+      label: Damage Observed
+      hint: Describe any damage, leaks, or defects found during the inspection.
+      type: text
+      options: []
       required: false
-    - id: 18
-      name: chimney_foundation
-      label: Chimney Foundation
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Unsatisfactory
+    - id: 11
+      name: recommended_actions
+      label: Recommended Actions
+      hint: List repairs or follow-up work recommended based on the inspection.
+      type: text
+      options: []
       required: false
-    - id: 19
-      name: roof_structural_integrity
-      label: Roof Structural Integrity
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfactory
-      - Unsatisfactory
+    - id: 12
+      name: inspector_name
+      label: Inspector Name
+      hint: Your name, so the report can be attributed.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: inspection_date
+      label: Inspection Date
+      hint: The date the inspection was performed.
+      type: date
+      options: []
+      required: true
+    - id: 14
+      name: notes
+      label: Notes
+      hint: Anything else relevant to the inspection.
+      type: note
+      options: []
       required: false

@@ -4,199 +4,119 @@ inputSchema:
     title: Finance Analyst Education Employment Verification Form
     pages:
     - id: 1
-      name: finance_analyst_education_page
-      label: finance_analyst_education
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: education_details
-      label: education_details
-      hint: null
+      name: candidate_name
+      label: Candidate Name
+      hint: Full legal name of the candidate whose history is being verified.
       type: text
       options: []
       required: true
+    - id: 2
+      name: candidate_email
+      label: Candidate Email Address
+      hint: Email address of the candidate, used to confirm consent and share results.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: employment_details
-      label: employment_details
-      hint: null
+      name: verify_education
+      label: Verify Education History
+      hint: Select Yes if the candidate's education should be verified.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 4
-      name: finance_analyst_education_verification
-      label: finance_analyst_education_verification
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 5
-      name: finance_analyst_education_employer_verification
-      label: finance_analyst_education_employer_verification
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 6
-      name: finance_analyst_employment_start_date
-      label: finance_analyst_employment_start_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: finance_analyst_employment_end_date
-      label: finance_analyst_employment_end_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
-      name: finance_analyst_employment_termination_reason
-      label: finance_analyst_employment_termination_reason
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 9
-      name: finance_analyst_education_employer_name
-      label: finance_analyst_education_employer_name
-      hint: null
+      name: education_institution
+      label: Educational Institution
+      hint: Name of the school or university the candidate attended.
       type: text
       options: []
-      required: true
-    - id: 10
-      name: finance_analyst_employment_verification_status
-      label: finance_analyst_employment_verification_status
-      hint: null
+      required: false
+    - id: 5
+      name: education_degree
+      label: Degree or Program
+      hint: The degree earned or program completed, such as a Bachelor of Finance.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: education_verification_outcome
+      label: Education Verification Result
+      hint: Outcome of the education check once the institution responds.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Verified
+      - Not Verified
+      - Pending
+      required: false
+    - id: 7
+      name: verify_employment
+      label: Verify Employment History
+      hint: Select Yes if the candidate's employment should be verified.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
+    - id: 8
+      name: previous_employer
+      label: Previous Employer Name
+      hint: Name of the company the candidate worked for.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: previous_job_title
+      label: Job Title Held
+      hint: Title the candidate held, such as Finance Analyst.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: employment_start_date
+      label: Employment Start Date
+      hint: Date the candidate began working at the employer.
+      type: date
+      options: []
+      required: false
     - id: 11
-      name: finance_analyst_employment_employer_verification_notes
-      label: finance_analyst_employment_employer_verification_notes
-      hint: null
-      type: note
+      name: employment_end_date
+      label: Employment End Date
+      hint: Date the candidate left the employer. Leave blank if still employed.
+      type: date
       options: []
       required: false
     - id: 12
-      name: finance_analyst_employment_employer_verification_status
-      label: finance_analyst_employment_employer_verification_status
-      hint: null
+      name: employment_verification_outcome
+      label: Employment Verification Result
+      hint: Outcome of the employment check once the employer responds.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Verified
+      - Not Verified
+      - Pending
       required: false
     - id: 13
-      name: finance_analyst_employment_employer_verification_date
-      label: finance_analyst_employment_employer_verification_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: candidate_consent
+      label: Candidate Consent to Verify
+      hint: Confirm the candidate authorized this verification. Verification must not begin without consent.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
-      name: finance_analyst_employment_employer_verification_time
-      label: finance_analyst_employment_employer_verification_time
-      hint: null
-      type: time
+      name: verification_document_upload
+      label: Supporting Documents
+      hint: Attach any supporting documents, such as diplomas, transcripts, or offer letters.
+      type: note
       options: []
       required: false
     - id: 15
-      name: finance_analyst_employment_employer_verification_status
-      label: finance_analyst_employment_employer_verification_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 16
-      name: finance_analyst_employment_employer_verification_reason
-      label: finance_analyst_employment_employer_verification_reason
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: finance_analyst_education_employer_verification_method
-      label: finance_analyst_education_employer_verification_method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: finance_analyst_education_employer_verification_result
-      label: finance_analyst_education_employer_verification_result
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: finance_analyst_education_employer_verification_notes
-      label: finance_analyst_education_employer_verification_notes
-      hint: null
+      name: verification_notes
+      label: Verification Notes
+      hint: Notes on the verification process, contact results, and any discrepancies found.
       type: note
-      options: []
-      required: false
-    - id: 20
-      name: finance_analyst_education_employer_verification_status
-      label: finance_analyst_education_employer_verification_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 21
-      name: finance_analyst_employment_employer_verification_document_upload
-      label: finance_analyst_employment_employer_verification_document_upload
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: finance_analyst_education_employer_verification_document_upload
-      label: finance_analyst_education_employer_verification_document_upload
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: finance_analyst_employment_employer_verification_document_upload
-      label: finance_analyst_employment_employer_verification_document_upload
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: finance_analyst_education_verification
-      label: finance_analyst_education_verification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: finance_analyst_employment_verification
-      label: finance_analyst_employment_verification
-      hint: null
-      type: text
       options: []
       required: false

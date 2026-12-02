@@ -1,79 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: mrr_evaluation_form
+    title: Monthly Recurring Revenue Evaluation Form
     pages:
     - id: 1
-      name: period
-      label: Period
-      hint: null
-      type: number
-      options: []
+      name: evaluation_month
+      label: Evaluation Month
+      hint: Select the month you are evaluating.
+      type: select_one
+      options:
+      - January
+      - February
+      - March
+      - April
+      - May
+      - June
+      - July
+      - August
+      - September
+      - October
+      - November
+      - December
       required: true
     - id: 2
-      name: month
-      label: Month
-      hint: null
+      name: evaluation_year
+      label: Evaluation Year
+      hint: Enter the year for this evaluation, e.g. 2026.
       type: number
       options: []
       required: true
     - id: 3
-      name: year
-      label: Year
-      hint: null
+      name: total_mrr
+      label: Total MRR
+      hint: Enter the total monthly recurring revenue for the period in your reporting currency.
       type: number
       options: []
       required: true
     - id: 4
-      name: revenue_streams
-      label: Revenue Streams
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: total_revenue
-      label: Total Revenue
-      hint: null
+      name: new_mrr
+      label: New MRR
+      hint: Enter revenue from new customers acquired this month.
       type: number
       options: []
-      required: true
+      required: false
+    - id: 5
+      name: churned_mrr
+      label: Churned MRR
+      hint: Enter revenue lost from cancellations or downgrades this month.
+      type: number
+      options: []
+      required: false
     - id: 6
       name: churn_rate
       label: Churn Rate
-      hint: null
+      hint: Enter the churn rate as a percentage, e.g. 2.5 for 2.5%.
       type: number
       options: []
-      required: true
+      required: false
     - id: 7
       name: mrr_growth
-      label: MRR Growth
-      hint: null
+      label: MRR Growth Rate
+      hint: Enter the month-over-month growth rate as a percentage.
       type: number
       options: []
-      required: true
+      required: false
     - id: 8
+      name: growth_drivers
+      label: Primary Growth Drivers
+      hint: Select the factors that most influenced MRR this month.
+      type: select_multiple
+      options:
+      - New customer acquisition
+      - Upsell or expansion
+      - Pricing change
+      - Retention improvement
+      - Marketing campaign
+      - Other
+      required: false
+    - id: 9
       name: next_steps
       label: Next Steps
-      hint: null
+      hint: List 2-3 specific actions you will take based on this evaluation.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: prepared_by
+      label: Prepared By
+      hint: Enter your name as the person completing this evaluation.
       type: text
       options: []
       required: true
-    - id: 9
-      name: growth_drivers
-      label: Growth Drivers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 10
-      name: action_items
-      label: Action Items
-      hint: null
-      type: note
-      options: []
-      required: false

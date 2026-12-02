@@ -1,7 +1,7 @@
 # Building Inspection Checklist - Help Guide
 ## Purpose
 
-The purpose of this form is to guide inspectors to conduct a thorough building inspection and assess various aspects of a building's condition. It helps inspectors identify issues, note minor and major concerns, and provide recommendations for repairs and follow-up actions.
+The Building Inspection Checklist guides an inspector through a visual inspection of a building's main areas and systems, including the exterior, interior, electrical and plumbing systems, and safety features. It records a pass or defect rating for each item, notes observations, and ends with an overall assessment of the building's condition, whether it is safe for occupancy, and which repairs should be prioritized. Property owners, managers, and inspectors use the completed checklist to plan repairs and follow-up evaluations.
 
 ## How To Complete This Form
 
@@ -67,3 +67,10 @@ The purpose of this form is to guide inspectors to conduct a thorough building i
 *   **Priority repairs and recommendations** (`priority_repairs`, `text`, not required): Record any priority repairs and recommendations.
 *   **Estimated repair costs** (`estimated_repairs_cost`, `number`, not required): Record the estimated repair costs.
 *   **Follow-up needed** (`follow_up_needed`, `select_one`, required): Assess the need for follow-up actions, with options including no, pass inspection, yes, minor issues follow-up, yes, major issues follow-up, yes, professional specialist needed, or not applicable.
+
+## Before Publishing
+
+- This checklist records what an inspector can see during a visual inspection; it is not a certification of code compliance, a structural engineering assessment, or a substitute for licensed professional inspections (electrical, plumbing, structural, or mold). Do not present its results as an official pass or code approval.
+- The "safe for occupancy" judgment is the inspector's opinion based on visible findings. If any area is uncertain, mark the item as needing a professional evaluation rather than making a call the inspection cannot support.
+- Decide who is qualified to use the checklist and what training or licensing is required, and state that in your process so the form is not used by unqualified people as an official record.
+- Keep completed checklists as records of what was seen and when, since they may be needed later if conditions or responsibilities are questioned.

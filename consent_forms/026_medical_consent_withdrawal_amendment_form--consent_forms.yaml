@@ -1,83 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: medical_consent_withdrawal_amendment_form
+    title: Medical Consent Withdrawal and Amendment Form
     pages:
     - id: 1
       name: user_info
-      label: Patient Info
-      hint: null
+      label: Patient Full Name
+      hint: Enter your full legal name exactly as it appears in your medical records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_preference
-      label: Contact Preference
-      hint: null
+      label: Preferred Contact Method
+      hint: Select how the practice may contact you about this request. Choose all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Phone call
+      - Email
+      - Text message
+      - Patient portal message
       required: false
     - id: 3
       name: medical_history
-      label: Medical History
-      hint: null
+      label: Relevant Medical History
+      hint: Briefly note past procedures or history related to the consent you are withdrawing or the record you want changed.
       type: text
       options: []
       required: false
     - id: 4
       name: medical_conditions
-      label: Medical Conditions
-      hint: null
+      label: Current Medical Conditions
+      hint: List any conditions your provider should consider when reviewing this request.
       type: text
       options: []
       required: false
     - id: 5
       name: medication_list
-      label: Medication List
-      hint: null
+      label: Current Medications
+      hint: List medications and dosages relevant to the treatment covered by this consent.
       type: text
       options: []
       required: false
     - id: 6
       name: withdrawal_reason
-      label: Withdrawal Reason
-      hint: null
+      label: Reason for Withdrawal or Amendment
+      hint: Explain why you are withdrawing consent, or describe the record change you are requesting.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: patient_statement
-      label: Patient Statement
-      hint: null
+      label: Additional Patient Comments
+      hint: Add any details that help explain your request, such as dates or prior conversations.
       type: text
       options: []
       required: false
     - id: 8
       name: healthcare_provider_comments
       label: Healthcare Provider Comments
-      hint: null
+      hint: For staff use only. Note how the request was reviewed and what action was taken.
       type: text
       options: []
       required: false
     - id: 9
       name: patient_signature
-      label: Patient Signature
-      hint: null
-      type: select_one
-      options:
-      - None
-      - 'True'
-      - 'False'
-      required: false
+      label: Patient Signature (Type Full Name)
+      hint: Typing your full legal name acts as your electronic signature on this request.
+      type: text
+      options: []
+      required: true
     - id: 10
       name: healthcare_provider_signature
-      label: Healthcare Provider Signature
-      hint: null
-      type: select_one
-      options:
-      - None
-      - 'True'
-      - 'False'
+      label: Provider Signature (Type Full Name)
+      hint: For staff use only. Typing your name confirms a provider reviewed this request.
+      type: text
+      options: []
       required: false
+    - id: 11
+      name: date_of_request
+      label: Date of Request
+      hint: Enter today's date. This is the date your request is considered submitted.
+      type: date
+      options: []
+      required: true

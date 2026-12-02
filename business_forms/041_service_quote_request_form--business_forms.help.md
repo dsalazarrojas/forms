@@ -1,27 +1,26 @@
-# service_quote_request_form - Help Guide
+# Service Quote Request Form - Help Guide
+
 ## Purpose
-The "service_quote_request_form" is a form used to request quotes for services from a business. It is used to gather information from the customer about their service needs and preferences. This form is designed to help businesses provide accurate quotes for services by collecting relevant details about the customer's requirements.
+
+This form collects the details needed to prepare a custom quote for professional services. It is used by prospective customers who want pricing and timing for services such as consulting, installation, maintenance, or training. The information about your organization, service needs, scope, and budget allows the provider to respond with an accurate estimate rather than a generic price.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields:
-	* Enter the company name in the "business_name" field.
-	* Select "Yes" or "No" for "service_requests".
-	* Select "Yes" or "No" for "requested_services".
-	* Enter your estimated time in the "estimated_time" field.
-	* Enter your estimated budget in the "estimated_budget" field.
-2. Provide any additional comments in the "additional_comments" field if needed.
-3. Review and submit the form.
+Enter your name, company, and best contact information so the quote can be delivered to the right person. Select the service type that matches your need, describe the scope and goals in your own words, add your desired timeline and budget range if you have one, and include any additional context that affects pricing before submitting.
 
 ## Field-by-Field Explanation
-* **Service Quote Form**: This is the main section of the form that collects information about your service requests.
-* **Company Name**: Enter the name of your company or organization.
-* **Contact Email**: Enter your email address so we can contact you back.
-* **Contact Phone**: Enter your phone number in case we need to contact you.
-* **Service Requests**: Select "Yes" if you need assistance with a service, otherwise select "No".
-* **Requested Services**: Select "Yes" if you are interested in receiving services, otherwise select "No".
-* **Estimated Time**: Estimate the time required for the service.
-* **Estimated Budget**: Enter an estimated budget for the service.
-* **Service Type**: Select "Yes" if you are interested in specific service types, otherwise select "No".
-* **Additional Comments**: Leave any additional comments about your service request.
+
+* **Request a Service Quote** (note): Header explaining the quote process — no input needed.
+* **Full Name** (text, required): Person requesting the estimate.
+* **Company or Organization** (text, required): Business represented, or Individual.
+* **Email** (email, required): Address where the written quote will be sent.
+* **Phone** (text, optional): Number for clarifying questions.
+* **Service Type** (select one, required): Consulting, installation, maintenance and repair, training, marketing and creative, or other.
+* **Service Details** (text, required): Scope, goals, deliverables, and any constraints or requirements.
+* **Desired Timeline** (text, optional): Target start or completion date.
+* **Estimated Budget** (text, optional): Range you have in mind, or Flexible if undecided.
+* **Additional Comments** (text, optional): Anything else that helps price the work — site access, volume, or prior vendor context.
+
+## Before publishing
+
+Update the service-type list to reflect the services you actually quote, and add a note near the form about expected response time and whether quotes are free or fee-based. This form requests an estimate; submitting it does not place an order, lock a price, or create a service agreement — make that clear so customers understand the next step is a written proposal. Do not imply that every request will be accepted or that pricing is fixed without a site review or detailed scoping. Handle contact details per your privacy policy and limit access to staff who prepare quotes.

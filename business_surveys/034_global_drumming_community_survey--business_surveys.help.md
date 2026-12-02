@@ -1,22 +1,23 @@
-# global_drumming_community_survey - Help Guide
+# Global Drumming Community Survey — Help Guide
 
 ## Purpose
-The global_drumming_community_survey form is designed to understand the level of engagement and interest of the global drumming community. It is intended to gather information on the community's demographics, drumming experience, and preferences regarding drumming programs and styles.
+This survey gives drummers worldwide a direct say in what the community offers next. It asks about your playing background, the styles you play, how connected you feel to other drummers, and which programs and styles you want more of. Program organizers use the results to schedule workshops, lessons, and meetups around demonstrated demand instead of guesswork, so answering honestly about what you actually attend matters more than giving flattering answers.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Read each question carefully and answer according to your experience and preferences.
-2. For questions with multiple options, select all that apply.
-3. If you have any feedback or comments, please use the "feedback" field to provide them.
+1. Enter your years of drumming experience and select every style you currently play.
+2. Rate your current involvement with the drumming community.
+3. Pick the program types and styles you would like to see more of — this is the part that most directly shapes next season's calendar.
+4. Tell us how you connect with other drummers today, then add any final thoughts in the feedback box.
 
 ## Field-by-Field Explanation
+* **About This Survey** — A short intro explaining what the survey is for and roughly how long it takes.
+* **Years of Drumming Experience** — Total years playing drums in any setting; beginners should enter 0.
+* **Styles You Play** — Multi-select covering rock, jazz, classical, metal, funk, Latin, hip-hop, marching percussion, world/hand drumming, and more.
+* **Community Involvement Level** — Slightly, Moderately, or Highly involved, based on your activity today rather than in the past.
+* **Programs You Want More Of** — Workshops, lessons, meetups/jam sessions, performance opportunities, or online masterclasses you would actually attend.
+* **Styles You Want More Programming For** — The styles future programming should prioritize; this list matches the Styles You Play list so results can be compared.
+* **How You Connect With Other Drummers** — Where your drumming social life happens today, from local drum circles to online forums to playing alone.
+* **Other Feedback** — Open box for anything the earlier questions missed.
 
-* **Global Drumming Community Survey** (`introduction`, `note`): This is an introductory note explaining the purpose of the form.
-* **What's your drumming experience?** (`experience`, `number`): Please indicate your level of experience in drumming, on a scale from 0 to 10.
-* **What drumming styles do you typically play?** (`styles`, `select_multiple`): Choose all the drumming styles you usually play, such as Jazz, Rock, Classical, etc.
-* **How involved are you with the global drumming community?** (`involvement`, `select_one`): Select the level of your involvement with the drumming community, i.e., Slightly involved, Moderately involved, or Highly involved.
-* **What types of drumming programs would you like to see more?** (`programs`, `select_multiple`): Check all the types of drumming programs you would like to see more, such as Workshops, Lessons, Meetups, etc.
-* **Which of the following drumming styles would you like to see more?** (`styles_programs`, `select_multiple`): Choose all the drumming styles you would like to see more, such as Jazz, Rock, Classical, or Other.
-* **How would you describe your relationship with the drumming community?** (`community`, `select_multiple`): Select how you perceive your relationship with the drumming community, i.e., Very close, Somewhat close, or Not very close.
-* **Do you have any other feedback for the drumming community?** (`feedback`, `note`): Use this field to provide any other comments or suggestions you may have for the drumming community.
+## Before publishing
+Expand or trim the style lists before launch if your community has strong regional genres (for example, baithak gana, samba schools, or taiko) — a mismatched list forces people into "Other" and hides the real demand. Decide whether responses are anonymous and say so in the invitation; drummers describe skill levels more honestly when anonymous. If your events include minors, state the minimum age policy in the invitation rather than collecting birthdates here. Publish a short summary of results back to the community and tie at least one visible change to it, since response rates on follow-up surveys depend on people seeing last round's feedback acted upon.

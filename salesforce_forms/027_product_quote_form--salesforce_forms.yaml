@@ -1,269 +1,100 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
-    title: Product Quote Form
+    title: Product Quote Request Form
     pages:
     - id: 1
-      name: product_quote_form
-      label: product_quote_form
-      hint: null
+      name: requester_name
+      label: Requester name
+      hint: Enter the person who can confirm quote requirements.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: client_name
-      label: client_name
-      hint: null
+      name: company
+      label: Company
+      hint: 'Optional: enter the purchasing organization.'
       type: text
       options: []
       required: false
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Business email
+      hint: The quote or follow-up questions will be sent here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone number
+      hint: 'Optional: enter a direct number for time-sensitive questions.'
       type: text
       options: []
       required: false
     - id: 5
       name: product_name
-      label: product_name
-      hint: null
+      label: Product or service
+      hint: Enter the product name or describe what you need.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: description
-      label: description
-      hint: null
+      name: sku
+      label: SKU or catalog reference
+      hint: Enter the exact item code when known.
       type: text
       options: []
       required: false
     - id: 7
-      name: product_type
-      label: product_type
-      hint: null
-      type: select_one
-      options:
-      - Product A
-      - Product B
-      - Product C
-      required: false
-    - id: 8
       name: quantity
-      label: quantity
-      hint: null
-      type: number
+      label: Quantity
+      hint: Enter the total units required.
+      type: integer
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: requirements
+      label: Configuration and requirements
+      hint: List size, variant, compatibility, service, warranty, or compliance needs.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: price
-      label: price
-      hint: null
-      type: number
+      name: delivery_location
+      label: Delivery location
+      hint: Enter city, region, postal code, and country for freight and tax context.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: date
-      label: date
-      hint: null
+      name: target_date
+      label: Needed by
+      hint: Choose the target delivery or project date.
       type: date
       options: []
       required: false
     - id: 11
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: budget_range
+      label: Budget range
+      hint: 'Optional: enter a range and currency to help identify suitable options.'
+      type: text
       options: []
       required: false
     - id: 12
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: tax_exempt
+      label: Tax-exempt purchase
+      hint: Choose yes only if valid documentation can be provided separately.
+      type: select_one
+      options:
+      - 'No'
+      - 'Yes'
+      - Not sure
+      required: true
     - id: 13
-      name: sales_rep
-      label: sales_rep
-      hint: null
-      type: select_one
-      options:
-      - Sales Rep A
-      - Sales Rep B
-      - Sales Rep C
-      required: false
-    - id: 14
-      name: company
-      label: company
-      hint: null
+      name: quote_notes
+      label: Additional notes
+      hint: Include purchasing process, alternatives, attachments available, or a quote reference.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: contact
-      label: contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: job_title
-      label: job_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: job_type
-      label: job_type
-      hint: null
-      type: select_one
-      options:
-      - Job Type A
-      - Job Type B
-      - Job Type C
-      required: false
-    - id: 19
-      name: product_status
-      label: product_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 20
-      name: product_status2
-      label: product_status2
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 21
-      name: product_status3
-      label: product_status3
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 22
-      name: product_status4
-      label: product_status4
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 23
-      name: product_status5
-      label: product_status5
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 24
-      name: product_status6
-      label: product_status6
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 25
-      name: product_status7
-      label: product_status7
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 26
-      name: product_name2
-      label: product_name2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: product_name3
-      label: product_name3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: product_name4
-      label: product_name4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: product_status8
-      label: product_status8
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 30
-      name: product_status9
-      label: product_status9
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 31
-      name: product_status10
-      label: product_status10
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 32
-      name: product_status11
-      label: product_status11
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 33
-      name: product_status12
-      label: product_status12
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
       required: false

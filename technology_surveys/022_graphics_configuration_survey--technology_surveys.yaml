@@ -1,146 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: graphics_configuration_survey
+    title: Graphics Configuration Feedback Survey
     pages:
     - id: 1
-      name: general_info
-      label: User Information
-      hint: null
+      name: name
+      label: Your Name
+      hint: Optional, so we know who submitted the feedback.
       type: text
       options: []
       required: false
     - id: 2
-      name: gpu_usage
-      label: Graphics Settings
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Optional, only if you'd like us to reply about your feedback.
+      type: email
       options: []
       required: false
     - id: 3
-      name: display_needs
-      label: Display Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: satisfaction
-      label: Overall Satisfaction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: gpu_model
       label: GPU Model
-      hint: null
+      hint: Which graphics processor does your system use?
       type: select_one
       options:
       - AMD Radeon
       - NVIDIA GeForce
+      - Intel Integrated
+      - Apple Silicon
       - Other
-      required: false
-    - id: 7
+      required: true
+    - id: 4
       name: gpu_usage_level
       label: GPU Usage Level
-      hint: null
-      type: select_multiple
+      hint: How heavily does the product use your graphics processor during normal use?
+      type: select_one
       options:
       - Low
       - Medium
       - High
-      required: false
-    - id: 8
-      name: display_resolutions
-      label: Display Resolutions
-      hint: null
-      type: select_multiple
+      - Not sure
+      required: true
+    - id: 5
+      name: display_resolution
+      label: Display Resolution
+      hint: Your monitor's native resolution.
+      type: select_one
       options:
       - 1080p
       - 1440p
       - 2160p
-      required: false
-    - id: 9
+      - Other
+      required: true
+    - id: 6
       name: display_refresh_rate
       label: Display Refresh Rate
-      hint: null
-      type: select_multiple
+      hint: Your monitor's refresh rate, if you know it.
+      type: select_one
       options:
-      - '30'
-      - '60'
-      - '120'
+      - 60 Hz
+      - 120 Hz
+      - 144 Hz
+      - 240 Hz
+      - Not sure
+      required: true
+    - id: 7
+      name: gpu_issues
+      label: Graphics Issues
+      hint: Optional, describe any glitches, crashes, or performance problems you've experienced.
+      type: text
+      options: []
       required: false
-    - id: 10
-      name: overall_satisfaction
+    - id: 8
+      name: display_preferences
+      label: Display Preferences
+      hint: Optional, mention things like scaling, HDR, or windowed mode you'd like to see.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: satisfaction
       label: Overall Satisfaction
-      hint: null
+      hint: How satisfied are you with the current graphics configuration options?
       type: select_one
       options:
       - Very Dissatisfied
+      - Dissatisfied
       - Neutral
+      - Satisfied
       - Very Satisfied
-      required: false
-    - id: 11
+      required: true
+    - id: 10
       name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: user_comments
-      label: User Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: gpu_usage_comments
-      label: Comments on GPU usage
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: display_needs_comments
-      label: Comments on Display Needs
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: overall_satisfaction_comments
-      label: Comments on Overall Satisfaction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: other_comments
-      label: Other Comments
-      hint: null
+      label: Additional Comments
+      hint: Optional, anything else you'd like to tell us about your graphics experience.
       type: text
       options: []
       required: false

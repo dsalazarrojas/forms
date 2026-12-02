@@ -1,52 +1,33 @@
-# swimming_permission_form - Help Guide
+# Child Swimming Lessons Parental Consent Form - Help Guide
+
 ## Purpose
-The swimming permission form is used to collect information from parents or guardians of children participating in swimming lessons. This form helps us to tailor the lessons to each child's needs and abilities.
+This form records a parent's or guardian's permission for a child to take part in swimming lessons. It also collects the practical details instructors need to run safe classes: the child's age and swimming ability, an emergency contact who can be reached during lessons, and any medical conditions pool staff should know about. One copy per child is completed before the first lesson.
 
 ## How To Complete This Form
-1. Fill out the form completely and accurately.
-2. Enter your child's name and your contact information.
-3. Indicate the child's swimming level and ability.
-4. Choose your preferred contact method.
-5. Provide emergency contact information.
-6. Confirm your permission for your child to participate in swimming lessons.
+1. Enter your name, your child's name, and your child's age.
+2. Describe your child's swimming ability, how often they swim, and whether they have taken lessons before.
+3. Pick a preferred instructor and tell us how you would like to be contacted.
+4. Provide an emergency contact name and phone number that are reachable during lesson hours.
+5. List any medical conditions or allergies staff should know about, then answer the parental consent question and sign up with your email address.
 
 ## Field-by-Field Explanation
+* **Parent or Guardian Name** (`parent_name`, text): Your full name as the child's parent or legal guardian.
+* **Child's Full Name** (`child_name`, text): The child who will be attending lessons.
+* **Child's Age** (`swimmer_level`, number): Age in years, used to group children into appropriate classes.
+* **Swimming Ability** (`swimmer_ability`, select_one): Ranges from beginner (first time or nervous in water) to advanced (swims confidently across the pool).
+* **How Often Your Child Swims** (`swimmer_frequency`, select_one): Practice frequency outside lessons, from daily to less than once a week.
+* **Previous Swim Lessons** (`swimmer_experience`, select_one): Whether your child has taken formal lessons before.
+* **Preferred Instructor** (`instructor`, select_one): The instructor you would like, chosen from the current teaching roster.
+* **Preferred Contact Method** (`contact_method`, select_one): Email, phone, or text message for schedule and progress updates.
+* **Emergency Contact Name** (`emergency_contact`, text): An adult on file who can be called during lessons if you are unreachable.
+* **Emergency Contact Phone** (`emergency_phone`, text): A number answered during lesson hours.
+* **Additional Notes** (`notes`, text): Optional context for the instructor, such as water-related fears or past injuries.
+* **Email Address** (`email`, email): Used for confirmations, schedule changes, and progress updates.
+* **Parental Consent** (`parent_permission`, select_one): Your yes-or-no decision on allowing your child to participate.
+* **Medical Conditions or Allergies** (`medical_conditions`, text): Conditions staff should know about, such as asthma or epilepsy; write None if there are none.
 
-* **Parent name (page 1)** (`parent_name`, required): Please enter your name as the parent or guardian of the child.
-* **Child name (page 1)** (`child_name`, required): Please enter your child's name.
-* **Swimmer level (page 1)** (`swimmer_level`, required): Choose the level of swimming ability your child has:
-	+ Beginner: Starting to learn swim techniques.
-	+ Intermediate: Has some experience swimming.
-	+ Advanced: Skilled swimmer.
-* **Swimmer ability (page 1)** (`swimmer_ability`, required): Choose your child's swimming ability:
-	+ Beginner: Just starting out.
-	+ Intermediate: Can swim some strokes.
-	+ Advanced: Can perform most strokes.
-* **Swimmer frequency (page 1)** (`swimmer_frequency`, required): How often does your child swim?
-	+ Daily: Every day.
-	+ 2-3 times a week: A couple of times a week.
-	+ 1 time a week: Once a week.
-	+ Less than once a week: Rarely.
-* **Swimmer experience (page 1)** (`swimmer_experience`, required): Has your child had swimming experience?
-	+ Yes: Has had some experience.
-	+ No: Has no experience.
-* **Instructor (page 1)** (`instructor`, required): Choose your preferred instructor:
-	+ Jimmy: Our most experienced instructor.
-	+ Jane: Our most patient instructor.
-	+ Jack: Our most enthusiastic instructor.
-* **Contact method (page 1)** (`contact_method`, required): How would you like to be contacted about your child?
-	+ Email: Receive emails about your child's progress.
-	+ Phone: Receive phone calls about your child's progress.
-	+ Text: Receive text messages about your child's progress.
-* **Emergency contact (page 2)** (`emergency_contact`, optional): Please enter the name and contact information of an emergency contact person.
-* **Emergency phone (page 2)** (`emergency_phone`, required): Please enter the phone number of an emergency contact person.
-* **Notes (page 2)** (`notes`, optional): Any additional notes about your child's swimming abilities or requirements.
-* **Email (page 2)** (`email`, required): Please enter a valid email address.
-* **Parent permission for lessons (page 2)** (`parent_permission`, required): Do you grant permission for your child to participate in swimming lessons?
-	+ Yes: Allow your child to participate.
-	+ No: Do not allow your child to participate.
-* **Medical conditions (page 2)** (`medical_conditions`, required): Please describe any medical conditions your child may have.
-* **Instructor for lessons (page 2)** (`instructor`, required): Choose your preferred instructor for lessons:
-	+ Jimmy: Our most experienced instructor.
-	+ Jane: Our most patient instructor.
-	+ Jack: Our most enthusiastic instructor.
+## Before publishing
+- Confirm your program's supervision ratios and that all listed instructors hold current CPR and first-aid certification for the sessions covered by this form. Collecting this form does not verify those credentials.
+- Update the Preferred Instructor list each term so parents are not choosing instructors who no longer teach.
+- This form is not a health screening or a liability waiver. If your organization requires an allergy action plan (for example for asthma inhalers or EpiPens), collect that separately, and have counsel review any waiver language before publishing.
+- Print each class roster with emergency contacts and medical notes for poolside use, and store completed forms securely since they contain children's personal information.

@@ -1,204 +1,179 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Weather Animation Variable Survey
     pages:
     - id: 1
-      name: survey_form_intro
-      label: Survey
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: variables_to_animated
-      label: Variables to animate
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: key_variables
-      label: Key Variables
-      hint: null
+      name: respondent_role
+      label: Your Role
+      hint: Pick the option that best describes how you work with weather data.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Meteorologist or Forecaster
+      - App Developer
+      - Researcher
+      - Student
+      - Other
+      required: true
+    - id: 2
+      name: organization
+      label: Organization or Team
+      hint: Optional. The company, university, or team you belong to.
+      type: text
+      options: []
+      required: false
+    - id: 3
+      name: variables_animated
+      label: Which Weather Variables Do You Animate?
+      hint: Select every variable your work actually animates.
+      type: select_multiple
+      options:
+      - Temperature
+      - Precipitation
+      - Wind Speed and Direction
+      - Atmospheric Pressure
+      - Humidity
+      - Cloud Cover
+      - Severe Weather and Radar
+      - Air Quality
       required: true
     - id: 4
-      name: clarity_and_precision
-      label: Clarity and Precision
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: desired_improvements
-      label: Desired improvements
-      hint: null
-      type: note
+      name: variables_animated_other
+      label: Other Animated Variables
+      hint: Any variables not listed above that you animate.
+      type: text
       options: []
       required: false
+    - id: 5
+      name: animation_frequency
+      label: How Often Do You Animate Weather Data?
+      hint: Roughly how regularly you generate weather animations.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
+      required: true
     - id: 6
       name: animation_duration
-      label: Animation duration
-      hint: null
-      type: number
-      options: []
-      required: false
+      label: Preferred Animation Length
+      hint: How long you typically want a weather animation to run.
+      type: select_one
+      options:
+      - Under 5 seconds
+      - 5-10 seconds
+      - 10-30 seconds
+      - Over 30 seconds
+      - No preference
+      required: true
     - id: 7
-      name: animation_frequency
-      label: Animation frequency
-      hint: null
+      name: animation_technique
+      label: Preferred Animation Styles
+      hint: Select the styles that work best for your audience.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Frame-by-Frame Playback
+      - Time-Lapse
+      - Contour or Isopleth Animation
+      - Wind Arrows or Particle Flow
+      - 3D or Relief Animation
+      - No Strong Preference
       required: true
     - id: 8
-      name: animation_frequency_other
-      label: Other animation frequencies
-      hint: Enter other frequencies
-      type: text
-      options: []
+      name: tool_users
+      label: Who Uses This Animation Tool?
+      hint: Select which groups in your organization rely on it.
+      type: select_multiple
+      options:
+      - Meteorology Teams
+      - App Developers
+      - Researchers
+      - Students
+      - Other
       required: false
     - id: 9
-      name: animation_technique
-      label: Animation technique
-      hint: null
+      name: key_variables
+      label: Which Variables Matter Most for Clear Animation?
+      hint: The variables where animation adds the most value for your audience.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Temperature
+      - Precipitation
+      - Wind Speed and Direction
+      - Atmospheric Pressure
+      - Humidity
+      - Cloud Cover
+      - Severe Weather and Radar
+      - Air Quality
       required: true
     - id: 10
-      name: key_variables_frequency
-      label: Key variable frequency
-      hint: null
-      type: select_multiple
+      name: clarity_rating
+      label: How Clear Are Current Animations?
+      hint: Rate the visual clarity and readability of current outputs.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very Clear
+      - Somewhat Clear
+      - Somewhat Unclear
+      - Very Unclear
       required: true
     - id: 11
-      name: animation_frequency_other_key_variables
-      label: Other key variable frequencies
-      hint: Enter other frequencies
-      type: text
-      options: []
-      required: false
+      name: clarity_issues
+      label: What Clarity or Precision Issues Have You Noticed?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Labels Are Hard to Read
+      - Colors Are Hard to Distinguish
+      - Animation Is Too Fast
+      - Animation Is Too Slow
+      - Data Looks Pixelated or Low Resolution
+      - None
+      required: true
     - id: 12
-      name: desired_improvements_other
-      label: Other desired improvements
-      hint: Enter other improvements
+      name: clarity_issues_other
+      label: Other Clarity Issues
+      hint: Any issue not listed above, with as much detail as possible.
       type: text
       options: []
       required: false
     - id: 13
-      name: meteorology_teams
-      label: Meteorology teams involved
-      hint: null
+      name: desired_improvements
+      label: Which Improvements Would Help Most?
+      hint: Select everything that would improve your animations.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Higher Resolution
+      - Smoother Motion
+      - Better Color Scales
+      - On-Screen Legends
+      - Variable Toggles
+      - Exportable Frames
+      - None
+      required: true
     - id: 14
-      name: app_developers
-      label: App developers involved
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: desired_improvements_other
+      label: Other Improvements
+      hint: Any improvement not listed above.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: researchers
-      label: Researchers involved
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: clarity_and_precision_other
-      label: Other clarity and precision issues
-      hint: Enter other issues
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: other_comments
-      label: Other comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: submission
-      label: Submission
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 19
-      name: submission_frequency
-      label: Submission frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 20
-      name: submission_technique
-      label: Submission technique
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: submission_other
-      label: Other submission methods
-      hint: Enter other methods
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submission_technique_frequency
-      label: Other submission techniques
-      hint: Enter other techniques
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submission_frequency_other
-      label: Other submission frequencies
-      hint: Enter other frequencies
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submission_comments
-      label: Submission comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submission_comments_other
-      label: Other submission comments
-      hint: Enter other comments
+      name: comments
+      label: Additional Comments
+      hint: Anything else you want the tool team to know.
       type: text
       options: []
       required: false

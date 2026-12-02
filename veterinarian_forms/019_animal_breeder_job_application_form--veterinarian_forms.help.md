@@ -1,6 +1,6 @@
 # Animal Breeder Job Application Form - Help Guide
 ## Purpose
-This form is for applicants interested in joining our animal breeding team. Please complete this form to provide information about yourself, your experience, and your qualifications. This will help us get to know you better and understand your fit for the position.
+This form is for applicants interested in joining an animal breeding team. It collects your contact information, position preferences, breeding and animal-care experience, education, technical skills, and employment history. Your responses help the hiring team evaluate your qualifications and decide whether you are a good fit for the open position.
 
 ## How To Complete This Form
 1. **Section 1: Contact Information**
@@ -27,7 +27,7 @@ This form is for applicants interested in joining our animal breeding team. Plea
 	* **Areas of Expertise**: Select all the areas of expertise you have (Genetics and heredity, Reproductive physiology, Animal nutrition, Behavior and temperament, Disease prevention, Breed standards, Show preparation, Business management).
 	* **Employment History**: Provide information about your previous employers in animal breeding (if applicable).
 5. **Section 5: Application and Consent**
-	* **Employment History**: Enter your reason for applying for this position and what makes you suitable for it.
+	* **Reason for Applying**: Enter your reason for applying for this position and what makes you suitable for it.
 	* **Career Goals**: Enter your career goals in animal breeding (if applicable).
 	* **Background Check**: Confirm you are willing to undergo a background check.
 	* **Drug Screening**: Confirm you are willing to undergo a drug screening (if required).
@@ -40,4 +40,10 @@ This form is for applicants interested in joining our animal breeding team. Plea
 
 * Please ensure you complete all mandatory fields (marked as "Required") to avoid delays in processing your application.
 * Use clear and concise language when answering questions.
-* If you have any questions or concerns, please contact us at [insert contact information].
+* If you have any questions or concerns, please contact the hiring team using the email or phone listed on the job posting.
+
+## Before Publishing
+* Confirm with your HR or legal team that the background check and drug screening questions, and the consent wording around them, comply with the laws where you hire - consent requirements and restrictions vary by jurisdiction, and this form is not legal advice.
+* Make sure the Salary Expectations field is used only where allowed by local law, since some regions restrict or prohibit asking about pay history or expectations.
+* Verify that your hiring team knows how to receive and review applications, and that applicant data (references, background check consents, and contact details) is stored securely and only shared with those involved in hiring.
+* Review the physical-demands question to make sure it reflects the job's real requirements and is asked consistently for every applicant.

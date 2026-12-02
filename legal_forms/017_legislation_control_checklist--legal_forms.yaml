@@ -15,195 +15,78 @@ inputSchema:
     title: Legislation Control Checklist
     pages:
     - id: 1
-      name: departmental_reviews
-      label: Departmental Reviews
-      hint: null
+      name: legislation_reference
+      label: Legislation Reference
+      hint: Enter the official title or identifier of the legislation under review, for example a regulation number or act name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: record_findings
-      label: Record Findings
-      hint: null
+      name: department_reviewed
+      label: Department Reviewed
+      hint: Name the department responsible for this legislation review.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: track_followup_actions
-      label: Track Follow-up Actions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: review_status
       label: Review Status
-      hint: null
+      hint: Choose the current state of this legislation review.
       type: select_one
       options:
-      - Completed
-      - In Progress
       - Not Started
-      required: false
-    - id: 5
+      - In Progress
+      - Completed
+      required: true
+    - id: 4
       name: review_date
       label: Review Date
-      hint: null
+      hint: Enter the date the review was carried out.
       type: date
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: reviewed_by
       label: Reviewed By
-      hint: null
+      hint: Enter the name of the person who performed the review.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: key_findings
+      label: Key Findings
+      hint: Summarize the main findings, gaps, or non-compliance identified during the review.
       type: text
       options: []
       required: false
     - id: 7
-      name: department_reviewed
-      label: Department Reviewed
-      hint: null
+      name: followup_action
+      label: Follow-up Action
+      hint: Describe the action required to address the findings of this review.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: department_reviewer
-      label: Department Reviewer
-      hint: null
-      type: text
+      name: followup_due_date
+      label: Follow-up Due Date
+      hint: Enter the deadline for completing the follow-up action.
+      type: date
       options: []
       required: false
     - id: 9
-      name: followup_due_date
-      label: Follow-up Due Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
       name: followup_status
       label: Follow-up Status
-      hint: null
+      hint: Choose the current state of the follow-up action.
       type: select_one
       options:
-      - Completed
-      - In Progress
       - Not Started
+      - In Progress
+      - Completed
       required: false
-    - id: 11
+    - id: 10
       name: followup_notes
       label: Follow-up Notes
-      hint: null
+      hint: Record progress or completion notes for the follow-up action.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: followup_reviewed_by
-      label: Follow-up Reviewed By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: followup_reviewer
-      label: Follow-up Reviewer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: followup_followup_status
-      label: Follow-up Follow-up Status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - In Progress
-      - Not Started
-      required: false
-    - id: 15
-      name: followup_followup_date
-      label: Follow-up Follow-up Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: followup_review_status
-      label: Follow-up Review Status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - In Progress
-      - Not Started
-      required: false
-    - id: 17
-      name: followup_reviewed_by
-      label: Follow-up Reviewed By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: followup_reviewer
-      label: Follow-up Reviewer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: followup_followup_action
-      label: Follow-up Follow-up Action
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: followup_review_action
-      label: Follow-up Review Action
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: followup_followup_notes
-      label: Follow-up Follow-up Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: followup_review_notes
-      label: Follow-up Review Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: followup_followup_followup_status
-      label: Follow-up Follow-up Follow-up Status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - In Progress
-      - Not Started
-      required: false
-    - id: 24
-      name: followup_followup_followup_date
-      label: Follow-up Follow-up Follow-up Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: followup_followup_followup_review_status
-      label: Follow-up Follow-up Follow-up Review Status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - In Progress
-      - Not Started
       required: false

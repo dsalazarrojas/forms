@@ -1,85 +1,97 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: digital_app_notification_consent_form
+    title: Digital App Notification Consent Form
     pages:
     - id: 1
-      name: consent_form
-      label: consent_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: name
-      label: full_name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Identifies whose consent is being recorded.
       type: text
       options: []
       required: true
-    - id: 3
-      name: email
-      label: email
-      hint: null
+    - id: 2
+      name: email_address
+      label: Email Address
+      hint: The email linked to your app account.
       type: email
       options: []
       required: true
-    - id: 4
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
+    - id: 3
+      name: mobile_number
+      label: Mobile Number
+      hint: Used only for SMS or push if you select those channels below.
+      type: tel
       options: []
+      required: true
+    - id: 4
+      name: notification_channels
+      label: Notification Channels
+      hint: Check every delivery method you agree to receive messages on.
+      type: select_multiple
+      options:
+      - In-app alerts
+      - Push notifications
+      - Email
+      - SMS text message
+      - Phone call
       required: true
     - id: 5
-      name: notification_channels
-      label: notification_channels
-      hint: null
+      name: notification_subjects
+      label: What We May Notify You About
+      hint: Check every subject you want messages about.
       type: select_multiple
       options:
-      - Email
-      - SMS
-      - Phone
-      - WhatsApp
+      - Account security alerts
+      - Order or booking updates
+      - New messages and replies
+      - Product news and tips
+      - Offers and promotions
       required: true
     - id: 6
-      name: notification_frequency
-      label: how_often
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: explicit_consent
-      label: explicit_consent
-      hint: null
+      name: quiet_hours
+      label: Quiet Hours
+      hint: Non-urgent notifications wait until morning; security alerts still come through.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - No quiet hours needed
+      - Hold overnight (9 pm to 8 am)
+      - Hold nights and weekends
+      - Custom (describe in special instructions)
+      required: false
+    - id: 7
+      name: marketing_consent
+      label: Marketing Consent
+      hint: A standalone choice for offers and promotions — declining never blocks essential notices.
+      type: select_one
+      options:
+      - Yes, send me offers and promotions
+      - No, essential notifications only
       required: true
     - id: 8
-      name: contact_number
-      label: preferred_contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: preferred_contact_frequency
-      label: how_often
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: contact_channels
-      label: contact_channels
-      hint: null
-      type: select_multiple
+      name: consent_confirmation
+      label: Consent Confirmation
+      hint: Your recorded answer — agreeing permits exactly the notifications selected above.
+      type: select_one
       options:
-      - Email
-      - SMS
-      - Phone
-      - WhatsApp
+      - I agree to receive the notifications I selected above
+      - I do not agree — turn off all notifications
       required: true
+    - id: 9
+      name: special_instructions
+      label: Special Instructions
+      hint: Anything else we should honor, such as another language or a custom quiet-hours window.
+      type: text
+      options: []
+      required: false

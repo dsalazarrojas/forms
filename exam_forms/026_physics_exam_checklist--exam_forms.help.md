@@ -1,36 +1,15 @@
-# Physics Exam Checklist - Help Guide
+# Physics Exam Checklist
+
 ## Purpose
-This form is designed to gather information for a physics exam, including exam materials, rules acknowledgment, and various scores and comments.
 
-## How To Complete This Form
-1. Review each page carefully to ensure you have all the necessary information.
-2. Enter your information in the corresponding fields, paying attention to any required fields marked with an asterisk (\*).
-3. Make sure to select the correct options for each field that requires a selection.
-4. Review your form for completeness and accuracy before submission.
+This checklist lets students confirm they are ready for a physics exam before the exam day. It records the student's contact details and exam date and time, the materials they plan to bring, and their acknowledgment of the exam rules, along with any accommodations they need. The exam coordinator can use it to verify attendance, readiness, and special requirements in one place.
 
-## Field-by-Field Explanation
+## How to fill it out
 
-* **Physics Exam Checklist** (`physics_exam_checklist_page`): This is the main page for the exam checklist.
-* **Physics Exam Materials** (`physics_exam_materials_page`): Enter any relevant materials for the exam, such as textbooks, notes, or online resources.
-* **Physics Exam Rules** (`physics_exam_rules_page`): Acknowledge that you have read and understood the exam rules.
-* **Physics Exam Special Requirements** (`physics_exam_special_requirements_page`): Enter any special requirements or accommodations needed for the exam.
-* **Exam Preparation** (`physics_exam_preparation_page`): Enter any preparation work completed before the exam.
-* **Exam Confirmation** (`physics_exam_confirmation_page`): Confirm your understanding of the exam details.
-* **Exam Track** (`physics_exam_track_page`): Enter the exam track or progression.
-* **Review** (`physics_exam_review_page`): Review your form for completeness and accuracy.
-* **Certificate** (`physics_exam_certificate_page`): This page is likely for uploading or entering a certificate.
-* **Results** (`physics_exam_results_page`): Enter any exam results or scores.
-* **Score** (`physics_exam_score_page`): Enter your score for the exam.
-* **Score (Decimal)** (`physics_exam_score_decimal_page`): Enter your score as a decimal value.
-* **Score (3 choices)** (`physics_exam_score_3_choices_page`): Select one, two, or three options for your score.
-* **Score (2 choices)** (`physics_exam_score_2_choices_page`): Select one or two options for your score.
-* **Score (1 choice)** (`physics_exam_score_1_choice_page`): Select a single option for your score.
-* **Rules Acknowledgment** (`physics_exam_rules_acknowledgment_page`): Acknowledge that you have read and understood the exam rules.
-* **Materials** (`physics_exam_materials_page`): Select any relevant materials for the exam.
-* **Email** (`physics_exam_email_page`): Enter your email address.
-* **Phone** (`physics_exam_phone_page`): Enter your phone number.
-* **Notes** (`physics_exam_note_page`): Enter any additional comments or notes.
-* **Date** (`physics_exam_date_page`): Enter the exam date in the format YYYY-MM-DD.
-* **Time** (`physics_exam_time_page`): Enter the exam time in 24-hour format.
-* **Phone** (`physics_exam_phone_page`): Enter your phone number.
-* **Notes** (`physics_exam_note_page`): Enter any additional comments or notes.
+Enter your full name and the email where results should be sent, then confirm the exam date and time shown in your exam notice. Select every item you plan to bring from the materials list, and read the exam rules before confirming your acknowledgment — contact the coordinator if you have questions. Note any accommodations you need, such as extra time or accessible seating, and add a short note on your preparation if you like. Confirm whether you will attend, then review your details before submitting so the coordinator has accurate information.
+
+## Before publishing
+
+- Confirm that the exam date, time, and permitted-materials policy shown in the form match the official exam announcement, since students will rely on them.
+- State how results will be communicated, because the form collects the student's email for that purpose.
+- Set a clear deadline for requesting accommodations and mention it in the form, since late requests may not be possible to arrange.

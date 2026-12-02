@@ -1,78 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: listening-comprehension-form
+    title: Classroom Listening Comprehension Check
     pages:
     - id: 1
       name: intro_page
-      label: intro-page
-      hint: null
+      label: Before You Begin
+      hint: Your teacher will play a short recording called "The Community Garden" twice. Listen closely the first time, take notes during the second play, then answer the questions below.
       type: text
       options: []
       required: false
     - id: 2
-      name: comprehension_question
-      label: comprehension-question
-      hint: 'Please answer the following question:'
+      name: student_name
+      label: Your Full Name
+      hint: Write your name exactly as it appears on the class roster so your teacher can record your score.
       type: text
       options: []
       required: true
     - id: 3
-      name: listening_task
-      label: listening-task
-      hint: null
+      name: comprehension_question
+      label: In your own words, what did the neighbours decide to build together, and why?
+      hint: Answer in one or two complete sentences after listening to the recording.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: response_options
-      label: response-options
-      hint: null
-      type: select_multiple
+      name: mcq_answer
+      label: Why did Maya miss the first gardening day?
+      hint: Choose the one answer that matches what you heard in the recording.
+      type: select_one
       options:
-      - option-1
-      - option-2
-      - option-3
+      - She was visiting her grandmother
+      - She had a football match
+      - She was feeling sick
       required: true
     - id: 5
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: unclear_parts
+      label: Which part of the recording was hardest to follow?
+      hint: Mention the moment or words you were unsure about, or leave blank if everything was clear.
+      type: text
       options: []
       required: false
     - id: 6
       name: email
-      label: email
-      hint: Enter your email
+      label: Your Email Address
+      hint: Enter the email address your teacher should use to send back your results.
       type: email
       options: []
       required: true
     - id: 7
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number (optional)
+      hint: Only needed if your teacher should call about your results. Otherwise leave blank.
       type: text
       options: []
       required: false
     - id: 8
-      name: date
-      label: date
-      hint: null
+      name: test_date
+      label: Date You Completed This Quiz
+      hint: Pick the date you listened to the recording and answered these questions.
       type: date
       options: []
       required: false
     - id: 9
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: listen_count
+      label: How many times did you listen to the recording?
+      hint: Count every full play-through, including the ones your teacher played for the whole class.
+      type: select_one
+      options:
+      - Once
+      - Twice
+      - Three times or more
+      required: true
     - id: 10
-      name: time_zone
-      label: time-zone
-      hint: null
-      type: time
+      name: listening_conditions
+      label: Did anything make listening harder today?
+      hint: For example background noise, low volume, playback speed, or unfamiliar words. This helps your teacher adjust the next lesson.
+      type: text
       options: []
       required: false

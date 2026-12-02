@@ -4,195 +4,136 @@ inputSchema:
     title: Online Collaboration Fatigue Survey
     pages:
     - id: 1
-      name: virtual_meeting_frequency
+      name: meeting_frequency
       label: Virtual Meeting Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
+      hint: How often do you attend virtual meetings?
+      type: select_one
+      options:
+      - Several times a day
+      - Once a day
+      - A few times a week
+      - Once a week
+      - Less than once a week
+      required: true
     - id: 2
       name: meeting_length
-      label: Meeting Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: productivity_level
-      label: Productivity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: satisfaction_level
-      label: Satisfaction Level
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: feeling_overwhelmed
-      label: Feeling Overwhelmed
-      hint: null
+      label: Average Meeting Length
+      hint: On average, how long are your virtual meetings?
       type: select_one
       options:
-      - Overwhelmed
-      - Not Overwhelmed
-      - Somewhat Overwhelmed
+      - Less than 30 minutes
+      - 30 to 60 minutes
+      - 1 to 2 hours
+      - More than 2 hours
+      required: true
+    - id: 3
+      name: back_to_back
+      label: Back-to-Back Meetings
+      hint: How often do your meetings run back-to-back with no break in between?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Almost Always
+      required: true
+    - id: 4
+      name: fatigue_level
+      label: Collaboration Fatigue
+      hint: How much mental fatigue do you feel from online meetings and collaboration?
+      type: select_one
+      options:
+      - None
+      - Mild
+      - Moderate
+      - Strong
+      - Severe
+      required: true
+    - id: 5
+      name: overwhelmed
+      label: Feeling Overwhelmed
+      hint: How often do you feel overwhelmed by your online meetings?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Almost Always
       required: true
     - id: 6
-      name: feeling_motivated
-      label: Feeling Motivated
-      hint: null
+      name: productivity_level
+      label: Productivity During Meetings
+      hint: How productive do you feel during virtual meetings?
       type: select_one
       options:
-      - Motivated
-      - Not Motivated
-      - Somewhat Motivated
+      - Very Unproductive
+      - Unproductive
+      - Neutral
+      - Productive
+      - Very Productive
       required: true
     - id: 7
       name: collaboration_quality
       label: Collaboration Quality
-      hint: null
-      type: number
-      options: []
-      required: false
+      hint: How would you rate the quality of collaboration in your online work?
+      type: select_one
+      options:
+      - Very Poor
+      - Poor
+      - Neutral
+      - Good
+      - Very Good
+      required: true
     - id: 8
-      name: collaboration_frequency
-      label: Collaboration Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: feeling_connected
-      label: Feeling Connected
-      hint: null
-      type: select_one
-      options:
-      - Connected
-      - Not Connected
-      - Somewhat Connected
-      required: true
-    - id: 10
       name: work_life_balance
-      label: Work Life Balance
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: feeling_supported
-      label: Feeling Supported
-      hint: null
+      label: Work-Life Balance
+      hint: How well can you switch off from work after a day of online meetings?
       type: select_one
       options:
-      - Supported
-      - Not Supported
-      - Somewhat Supported
+      - Very Poorly
+      - Poorly
+      - Neutral
+      - Well
+      - Very Well
       required: true
-    - id: 12
-      name: time_management
-      label: Time Management
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: communication_quality
-      label: Communication Quality
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: collaboration_effectiveness
-      label: Collaboration Effectiveness
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
+    - id: 9
       name: meeting_satisfaction
       label: Meeting Satisfaction
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: meeting_productivity
-      label: Meeting Productivity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: meeting_quality
-      label: Meeting Quality
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: feeling_overheated
-      label: Feeling Overheated
-      hint: null
+      hint: Overall, how satisfied are you with how virtual meetings are run in your team?
       type: select_one
       options:
-      - Overheated
-      - Not Overheated
-      - Somewhat Overheated
-      required: true
-    - id: 19
-      name: feeling_satisfied
-      label: Feeling Satisfied
-      hint: null
-      type: select_one
-      options:
+      - Very Dissatisfied
+      - Dissatisfied
+      - Neutral
       - Satisfied
-      - Not Satisfied
-      - Somewhat Satisfied
+      - Very Satisfied
       required: true
-    - id: 20
-      name: collaboration_motivation
-      label: Collaboration Motivation
-      hint: null
-      type: number
+    - id: 10
+      name: biggest_stressor
+      label: Biggest Source of Fatigue
+      hint: Which factor contributes most to your collaboration fatigue?
+      type: select_one
+      options:
+      - Too Many Meetings
+      - Back-to-Back Meetings
+      - Meetings Without Clear Agendas
+      - Camera-On Expectations
+      - Long Meeting Durations
+      - Other
+      required: true
+    - id: 11
+      name: suggested_improvements
+      label: Suggested Improvements
+      hint: What changes would help reduce your fatigue from online collaboration?
+      type: text
       options: []
       required: false
-    - id: 21
-      name: collaboration_engagement
-      label: Collaboration Engagement
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: meeting_frequency
-      label: Meeting Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: meeting_length
-      label: Meeting Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: collaboration_satisfaction
-      label: Collaboration Satisfaction
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: collaboration_quality
-      label: Collaboration Quality
-      hint: null
-      type: number
+    - id: 12
+      name: comments
+      label: Additional Comments
+      hint: Add anything else you would like your team or organization to know.
+      type: text
       options: []
       required: false

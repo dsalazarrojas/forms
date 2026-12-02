@@ -1,103 +1,161 @@
 inputSchema:
   type: object
   properties:
-    title: new_patient_registration_dental_hygiene_ucba
+    title: Dental Hygiene New Patient Registration - UCBA
     pages:
     - id: 1
-      name: patient_name
-      label: Patient Name
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Enter your full legal name as it appears on your ID or insurance card.
       type: text
       options: []
       required: true
     - id: 2
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: date_of_birth
-      label: Date Of Birth
-      hint: null
+      label: Date of Birth
+      hint: Use YYYY-MM-DD format. Used to verify your record.
       type: date
       options: []
       required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Mobile or best number for appointment reminders.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: note
+      name: email_address
+      label: Email Address
+      hint: Confirmation and forms will be sent here. Double-check spelling.
+      type: email
       options: []
       required: true
     - id: 5
-      name: contact_person
-      label: Contact Person
-      hint: null
+      name: home_address
+      label: Street Address
+      hint: Street address where you receive mail.
       type: text
       options: []
       required: true
     - id: 6
-      name: contact_phone
-      label: Contact
-      hint: null
+      name: city
+      label: City
+      hint: City for your home address.
       type: text
       options: []
       required: true
     - id: 7
-      name: medical_history_2
-      label: Medical History 2
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 8
-      name: medical_history_3
-      label: Medical History 3
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 9
-      name: medical_history_4
-      label: Medical History 4
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 10
-      name: medical_history_5
-      label: Medical History 5
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 11
-      name: medical_history_6
-      label: Medical History 6
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 12
-      name: address
-      label: Address
-      hint: null
+      name: state
+      label: State or Province
+      hint: Two-letter state code or full province name.
       type: text
       options: []
       required: true
-    - id: 13
+    - id: 8
       name: zip_code
-      label: Zip Code
-      hint: null
-      type: number
+      label: ZIP or Postal Code
+      hint: Enter your 5-digit ZIP or postal code.
+      type: text
       options: []
       required: true
-    - id: 14
-      name: email
-      label: Email
-      hint: null
-      type: email
+    - id: 9
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Person to contact if you need assistance during your visit.
+      type: text
       options: []
+      required: true
+    - id: 10
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Best phone number for your emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: emergency_contact_relationship
+      label: Relationship to Emergency Contact
+      hint: Choose the option that best describes their relationship to you.
+      type: select_one
+      options:
+      - Parent
+      - Spouse or Partner
+      - Child
+      - Sibling
+      - Friend
+      - Other
+      required: true
+    - id: 12
+      name: primary_physician
+      label: Primary Care Physician
+      hint: Name and clinic of your regular doctor, if you have one.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: current_medications
+      label: Current Medications
+      hint: List all prescription, over-the-counter, and supplements, or write None.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: allergies
+      label: Allergies
+      hint: List drug, food, latex, or other allergies, or write None. Include reactions.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: medical_conditions
+      label: Medical Conditions
+      hint: Select any that apply. Choose None if not applicable.
+      type: select_multiple
+      options:
+      - None
+      - High Blood Pressure
+      - Heart Disease
+      - Diabetes
+      - Bleeding Disorder
+      - Hepatitis or Liver Disease
+      - Pregnancy
+      - Other - describe in next field
+      required: true
+    - id: 16
+      name: medical_conditions_details
+      label: Other Medical Details
+      hint: If you selected Other above, describe it here. Otherwise leave blank.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: dental_concerns
+      label: Main Dental Concerns
+      hint: Briefly describe why you are seeking hygiene care, e.g., cleaning, bleeding gums, sensitivity.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: last_dental_visit
+      label: Date of Last Dental Visit
+      hint: Approximate date of your last cleaning or exam, if known.
+      type: date
+      options: []
+      required: false
+    - id: 19
+      name: insurance_provider
+      label: Dental Insurance Provider
+      hint: If insured, enter provider name. If self-pay, write Self-Pay.
+      type: text
+      options: []
+      required: false
+    - id: 20
+      name: consent_acknowledgment
+      label: Registration Acknowledgment
+      hint: Confirm information is accurate and you consent to hygiene assessment and cleaning.
+      type: select_one
+      options:
+      - I confirm my information is accurate and consent to care
+      - I need to discuss before consenting
       required: true

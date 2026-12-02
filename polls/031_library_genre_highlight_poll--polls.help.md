@@ -1,31 +1,20 @@
-# Library Genre Highlight Poll - Help Guide
 ## Purpose
-The purpose of this form is to gather feedback and ratings from library users about their favorite genres in the library. This information will help us understand which genres are most popular among our users.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-1. Answer the "favorite_genre" question by selecting your favorite genre.
-2. If you are interested in other genres, select "Yes" or "No" next to "other_genre".
-3. Enter your email address in the "email" field.
-4. Select the date and time of your last visit to the library in the "when_were_you_last_here" field.
-5. Enter any additional comments in the "additional_comments" field.
+This poll lets library visitors vote on which genre should be highlighted in the next themed display. Library staff use the results to pick a popular genre, gather related suggestions, and plan the display's book selection and scheduling. It asks visitors for their favorite genre, other genres they enjoy, and how often and when they visit. The responses help the library choose highlights that match what its readers actually want.
 
-## Field-by-Field Explanation
+## Field guide
 
-* **library_genre_highlight_poll_form**:
-	+ This is the main content area of the form.
-* **favorite_genre**:
-	+ Select your favorite genre from the available options.
-* **other_genre**:
-	+ Indicate if you are interested in other genres by selecting "Yes" or "No".
-* **when_were_you_last_here**:
-	+ Enter the date and time of your last visit to the library.
-* **email**:
-	+ Enter your email address.
-* **additional_comments**:
-	+ Enter any additional comments or feedback you have about the library.
+- **Which Genre Should the Library Highlight Next?** (select, required) — Your single vote for the genre the library should feature next.
+- **Which Other Genres Do You Enjoy?** (multi-select, optional) — Additional genres you read, used to round out the display.
+- **How Often Do You Visit the Library?** (select, optional) — Your typical visit frequency, used to understand who the poll reaches.
+- **When Do You Usually Visit the Library?** (select, optional) — Morning, afternoon, evening, or weekend, so staff can time displays and events.
+- **Suggest a Genre or Title to Highlight** (text, optional) — A genre or specific book you would love to see featured.
+- **Email Address** (email, optional) — Only if you want to be notified when the next highlight is announced; leave blank otherwise.
+- **Additional Comments** (text, optional) — Any other feedback for the library.
 
-## Tips
-* Please answer each question honestly and thoroughly to provide valuable feedback.
-* If you have any issues with the form, please contact our support team.
-* Your email address will be used to contact you with updates and news from the library.
+## Before publishing
+
+- Make sure the genre options match your collection and audience; if your library serves a younger or specialized readership, swap options accordingly before sending the poll.
+- The email field is opt-in: only contact visitors who provided it, and only about genre highlights, or the poll will feel like a data grab.
+- Consider an "Other" follow-up so visitors whose genre is missing can still tell you what they read.
+- Decide how long the poll stays open and when results will be announced, so staff can schedule the display before the momentum fades.

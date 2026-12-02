@@ -1,186 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: disability_access_in_healthcare_facilities_survey
+    title: Disability Access in Healthcare Facilities Survey
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
+      name: respondent_name
+      label: Your Name
+      hint: The name of the person completing this survey.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: respondent_role
+      label: Your Role
+      hint: Select the role that best describes you.
+      type: select_one
+      options:
+      - Facility Manager
+      - Accessibility Coordinator
+      - Healthcare Provider
+      - Survey Auditor
+      - Patient or Visitor
+      - Other
+      required: true
+    - id: 3
       name: facility_type
       label: Facility Type
-      hint: null
+      hint: Select the type of healthcare facility being surveyed.
       type: select_one
       options:
       - Hospital
       - Clinic
+      - Dental Office
+      - Rehabilitation Center
       - Other
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: facility_name
       label: Facility Name
-      hint: null
+      hint: The name of the facility being surveyed.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: building_address
-      label: Building Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
+      name: facility_address
+      label: Facility Address
+      hint: Street address of the facility so issues can be located.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: survey_date
+      label: Survey Date
+      hint: The date the survey was completed (MM/DD/YYYY).
+      type: date
+      options: []
+      required: true
+    - id: 7
       name: building_accessibility_features
-      label: Building Accessibility Features
-      hint: Check all that apply
+      label: Accessibility Features Present
+      hint: Select all accessibility features currently available at the facility.
       type: select_multiple
       options:
-      - Wheelchair accessible
+      - Wheelchair accessible entrance
       - Automatic doors
       - Wide doorways
-      - Clear signage
-      - Assistive technology
       - Accessible parking
       - Accessible restrooms
-      - Accessible entrance
-      required: false
-    - id: 6
-      name: accessibility_problems_found
-      label: Accessibility Problems Found
-      hint: Check all that apply
+      - Clear signage
+      - Elevator access
+      - Accessible exam rooms
+      required: true
+    - id: 8
+      name: accessibility_problems
+      label: Accessibility Issues Found
+      hint: Select all issues you observed during the survey.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 7
-      name: accessibility_problems_description
-      label: Accessibility Problems Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: suggestions
-      label: Suggestions
-      hint: null
-      type: text
-      options: []
+      - Entrance not accessible
+      - Doors too heavy or narrow
+      - No accessible restroom
+      - Inadequate signage
+      - No accessible parking
+      - Elevator issues
+      - Narrow hallways
+      - Other
       required: false
     - id: 9
-      name: survey_completed_by
-      label: Survey Completed By
-      hint: null
+      name: problems_description
+      label: Describe the Issues Found
+      hint: Provide details for each issue you selected above, including where it is located.
       type: text
       options: []
       required: false
     - id: 10
-      name: date_survey_completed
-      label: Date Survey Completed
-      hint: null
-      type: date
+      name: suggestions
+      label: Suggested Improvements
+      hint: Any changes you recommend to improve accessibility.
+      type: text
       options: []
       required: false
     - id: 11
-      name: time_survey_completed
-      label: Time Survey Completed
-      hint: null
-      type: time
+      name: contact_name
+      label: Contact Name
+      hint: Name of the person who can answer questions about this survey.
+      type: text
       options: []
       required: false
     - id: 12
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: A working email for follow-up about the survey results.
       type: email
       options: []
       required: false
-    - id: 14
+    - id: 13
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: A phone number for follow-up about the survey results.
       type: text
       options: []
       required: false
-    - id: 15
-      name: contact_organization
-      label: Contact Organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_title
-      label: Contact Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_department
-      label: Contact Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_comments
-      label: Contact Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_signature
-      label: Contact Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: contact_organization_other
-      label: Other Organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_other
-      label: Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: facility_location
-      label: Facility Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_position
-      label: Contact Position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_title
-      label: Contact Title
-      hint: null
+    - id: 14
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else about accessibility at this facility.
       type: text
       options: []
       required: false

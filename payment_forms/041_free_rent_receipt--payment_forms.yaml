@@ -6,45 +6,82 @@ inputSchema:
     - id: 1
       name: landlord_name
       label: Landlord Name
-      hint: null
+      hint: Enter the name of the landlord or property manager issuing the receipt.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: tenant_name
       label: Tenant Name
-      hint: null
+      hint: Enter the name of the tenant who made the payment.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: property_address
+      label: Property Address
+      hint: Enter the address of the rental property the payment applies to.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: rent_amount
+      label: Rent Amount Received
+      hint: Enter the amount of rent received for this payment.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: rent_period
+      label: Rent Period Covered
+      hint: Enter the period this payment covers, for example "June 2026".
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: payment_method
+      label: Payment Method
+      hint: Select how the payment was made.
+      type: select_one
+      options:
+      - Bank transfer
+      - Cheque
+      - Online banking
+      - Cash
+      - Other
+      required: true
+    - id: 7
+      name: payment_reference
+      label: Payment Reference Number
+      hint: Enter the bank reference or transaction number for this payment, if available.
       type: text
       options: []
       required: false
-    - id: 3
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Bank Transfer
-      - Cheque
-      - Online Banking
-      required: false
-    - id: 4
+    - id: 8
+      name: date_received
+      label: Date Received
+      hint: Enter the date the payment was received.
+      type: date
+      options: []
+      required: true
+    - id: 9
       name: payment_fee
-      label: Payment Fee
-      hint: null
+      label: Payment Processing Fee
+      hint: Enter any processing fee charged on this payment, or leave blank if there was none.
       type: number
       options: []
       required: false
-    - id: 5
-      name: date_received
-      label: Date Received
-      hint: null
-      type: date
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details relevant to this payment, such as outstanding balance.
+      type: text
       options: []
       required: false
-    - id: 6
-      name: address
-      label: Address
-      hint: null
+    - id: 11
+      name: landlord_signature
+      label: Landlord Signature
+      hint: Enter the name of the landlord or manager acknowledging receipt.
       type: text
       options: []
       required: false

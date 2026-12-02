@@ -1,65 +1,34 @@
-# Hedging Match Entry Form - Help Guide
+# Hedging Match Entry Form — Help Guide
+
 ## Purpose
-The Hedging Match Entry Form is a form used to record information about hedging matches. It is a crucial form that helps in keeping track of the details of matches, including the type of hedge, start and end dates, start and end times, match type, match timing, risk taker, team name, email, phone number, team size, hedged amount, team type, risk free, risk-free notes, hedge type, underlying asset type, entry status, status notes, created at, and updated at.
+This form is for competitors entering a hedging match event — an organized match or tournament — run by a club, league, or event organizer. Participants use it to register their name and contact details, indicate whether they enter as an individual or with a team, and state the competition format and any scheduling preferences. The information you provide lets the organizer assign you to the right division and build the match schedule.
 
 ## How To Complete This Form
-To complete the Hedging Match Entry Form, follow these steps:
-
-1.  **Select the hedge type**: Choose the type of hedge from the options provided (Hedge Fund, Other, or Unknown).
-2.  **Enter the underlying asset**: Provide the name of the underlying asset related to the hedging match.
-3.  **Select the underlying asset type**: Enter the type of underlying asset (e.g., stock, bond, etc.).
-4.  **Enter the start date**: Provide the start date of the hedging match.
-5.  **Enter the end date**: Provide the end date of the hedging match.
-6.  **Select the start time**: Choose the start time of the hedging match.
-7.  **Select the end time**: Choose the end time of the hedging match.
-8.  **Select the match type**: Choose the type of match (Match, Competition, or Training).
-9.  **Select the match timing**: Choose the timing of the match (Daily, Weekly, or Monthly).
-10. **Enter the risk taker**: Provide the name of the risk taker.
-11.  **Enter the team name**: Provide the name of the team involved in the hedging match.
-12.  **Enter email**: Provide the email of the team or risk taker.
-13.  **Enter phone number**: Provide the phone number of the team or risk taker.
-14.  **Select team size**: Enter the number of people in the team.
-15.  **Enter hedged amount**: Enter the amount of hedged asset.
-16.  **Select team type**: Choose the type of team (Individual, Team, or Unknown).
-17.  **Select risk free**: Choose the level of risk-free (Low, Medium, or High).
-18.  **Enter risk-free notes**: Provide notes about the risk-free level.
-19.  **Select hedge type**: Choose the type of hedge (Short, Long, or Short and Long).
-20.  **Select underlying asset type**: Enter the type of underlying asset.
-21.  **Select entry status**: Choose the status of the entry (Active, Pending, or Inactive).
-22.  **Enter status notes**: Provide notes about the status.
-23.  **Enter created at**: Provide the date the entry was created.
-24.  **Enter updated at**: Provide the date the entry was last updated.
+1. Enter your **Participant Name** — your own name, or the team captain's name if you are entering a team.
+2. Give an **Email Address** where confirmations and the match schedule will be sent, and optionally a **Phone Number** for match-day contact.
+3. If you are entering as part of a team, add the **Team or Club Name** and the **Team Size**.
+4. Choose the **Competition Type** you are entering from the list.
+5. Add your **Division or Category** if the event groups entries by age or skill level.
+6. Optional: request a **Preferred Match Date** and **Venue Preference**.
+7. Use **Entry Notes** for anything else the organizer needs to know.
 
 ## Field-by-Field Explanation
+- **Participant Name**: The name your entry is registered under. For teams, use the captain's name so the organizer has one clear contact.
+- **Email Address**: The main channel for confirmations and schedule updates.
+- **Phone Number**: Optional. Used for match-day contact if the schedule changes.
+- **Team or Club Name**: The name shown on the draw or bracket if you enter as a team.
+- **Team Size**: The number of competitors on your team, so the organizer can confirm the format fits.
+- **Competition Type**: Whether you want a single match, a round-robin, a knockout tournament, a league, or a training fixture.
+- **Division or Category**: Your bracket. Entering the wrong division can disqualify an entry, so confirm it against the event rules.
+- **Preferred Match Date**: Optional. A date you would like, subject to the organizer's schedule.
+- **Venue Preference**: Optional. Which site you prefer if the event runs at several venues.
+- **Entry Notes**: Optional. Partner names, scheduling constraints, or any special circumstances.
 
-* **Hedge Type**: Choose the type of hedge (Hedge Fund, Other, or Unknown).
-* **Underlying Asset**: Provide the name of the underlying asset related to the hedging match.
-* **Underlying Asset Type**: Enter the type of underlying asset (e.g., stock, bond, etc.).
-*   **Start Date**: Provide the start date of the hedging match.
-*   **End Date**: Provide the end date of the hedging match.
-*   **Start Time**: Choose the start time of the hedging match.
-*   **End Time**: Choose the end time of the hedging match.
-*   **Match Type**: Choose the type of match (Match, Competition, or Training).
-*   **Match Timing**: Choose the timing of the match (Daily, Weekly, or Monthly).
-*   **Risk Taker**: Provide the name of the risk taker.
-*   **Team Name**: Provide the name of the team involved in the hedging match.
-*   **Email**: Provide the email of the team or risk taker.
-*   **Phone Number**: Provide the phone number of the team or risk taker.
-*   **Team Size**: Enter the number of people in the team.
-*   **Hedged Amount**: Enter the amount of hedged asset.
-*   **Team Type**: Choose the type of team (Individual, Team, or Unknown).
-*   **Risk Free**: Choose the level of risk-free (Low, Medium, or High).
-*   **Risk-Free Notes**: Provide notes about the risk-free level.
-*   **Hedge Type**: Choose the type of hedge (Short, Long, or Short and Long).
-*   **Underlying Asset Type**: Enter the type of underlying asset.
-*   **Entry Status**: Choose the status of the entry (Active, Pending, or Inactive).
-*   **Status Notes**: Provide notes about the status.
-*   **Created At**: Provide the date the entry was created.
-*   **Updated At**: Provide the date the entry was last updated.
+## Before Publishing
+Match entries are governed by event rules, so keep the details consistent with how the event is actually run.
 
-**Tips**
-
-*   Make sure to fill out the form accurately and thoroughly.
-*   Double-check the form before submission.
-*   If you have any questions or doubts, contact the relevant personnel.
-*   This form is for hedging match entry purposes only.
+- **An entry is not an acceptance.** Submitting this form records your intention to compete; it does not confirm a slot. Publish only confirmed entries, and make clear that entry lists are provisional until the organizer confirms them.
+- **Verify division eligibility.** The form records what the entrant claims, not what they are eligible for. Confirm age, membership, and skill requirements against the event rules before publishing a draw or bracket.
+- **Do not collect stakes or wagers on this form.** This form is for match entry only. It must not be used to collect bets, entry money, or any financial stake, and should not imply the event involves gambling.
+- **Keep team details consistent.** When publishing, check that the team name, size, and captain's contact match the entry; mismatches cause scheduling problems.
+- **Protect contact details.** Phone numbers and emails collected here should be visible only to match organizers and not published with public results.

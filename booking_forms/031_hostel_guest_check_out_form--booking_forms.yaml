@@ -1,100 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: Prophets
+    title: Hostel Guest Check-Out Form
     pages:
     - id: 1
-      name: check_out_date
-      label: Check Out Date
-      hint: null
-      type: date
+      name: guest_name
+      label: Guest Name
+      hint: Full name as it appears on your booking.
+      type: text
       options: []
       required: true
     - id: 2
-      name: room_number
-      label: Room Number
-      hint: null
-      type: number
+      name: email
+      label: Email Address
+      hint: The email you used to book, where your receipt will be sent.
+      type: email
       options: []
       required: true
     - id: 3
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: phone
+      label: Phone Number
+      hint: Optional. Your phone number in case the hostel needs to follow up.
+      type: text
       options: []
       required: false
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: room_number
+      label: Room Number
+      hint: The number of the room you are checking out of.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      name: bed_number
+      label: Bed Number
+      hint: Optional. Your bed number if you stayed in a shared dorm.
       type: text
       options: []
       required: false
     - id: 6
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Online Payment
-      - Cash
-      - Other
+      name: check_out_date
+      label: Check-Out Date
+      hint: The date you are leaving the hostel.
+      type: date
+      options: []
       required: true
     - id: 7
-      name: payment_details
-      label: Payment Details
-      hint: null
-      type: select_multiple
+      name: key_returned
+      label: Key or Access Card Returned
+      hint: Whether you returned your room key or access card to the front desk.
+      type: select_one
       options:
-      - Rent
-      - Food
-      - Other
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not issued
+      required: true
     - id: 8
+      name: outstanding_charges
+      label: Outstanding Charges to Settle
+      hint: Optional. Describe any unpaid charges, such as late fees, laundry, or snacks.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: payment_method
+      label: Payment Method
+      hint: How you are paying the final balance, if any.
+      type: select_one
+      options:
+      - Card on file
+      - Cash
+      - Bank transfer
+      - No payment due
+      required: true
+    - id: 10
       name: total_amount
-      label: Total Amount
-      hint: null
+      label: Total Amount Due
+      hint: The final amount being settled at check-out.
       type: number
       options: []
       required: true
-    - id: 9
+    - id: 11
       name: payment_status
       label: Payment Status
-      hint: null
+      hint: Whether the balance has been settled.
       type: select_one
       options:
       - Paid
       - Outstanding
       required: true
-    - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+    - id: 12
+      name: stay_feedback
+      label: Feedback on Your Stay
+      hint: Optional. Anything you would like the hostel to know about your stay.
+      type: text
       options: []
       required: false
-    - id: 11
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Online Payment
-      - Cash
-      - Other
-      required: false
-    - id: 12
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+    - id: 13
+      name: lost_and_found
+      label: Lost and Found
+      hint: Optional. Let us know if you left any items behind and where you think they are.
+      type: text
       options: []
       required: false

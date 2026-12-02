@@ -1,37 +1,34 @@
 # Palliative Care Education Workshop Evaluation Form - Help Guide
+
 ## Purpose
-This form is designed to gather feedback and suggestions for improvement from participants after a palliative care education workshop.
+
+This form gathers feedback from participants who have just attended a palliative care education workshop. It is filled out by workshop attendees so the organizers can see what worked, what did not, and how future sessions can be improved. The form collects your overall satisfaction, how relevant the content was to your work, whether the workshop increased your understanding, and any suggestions for improvement.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-*   Answer all questions honestly and thoroughly.
-*   Be sure to provide specific examples or details whenever possible.
-*   If you have any suggestions for improvement, please provide them in the "Suggestions for Improvement" field.
+1. Enter the title and date of the workshop you attended.
+2. Rate your overall satisfaction and how relevant the content was to your work.
+3. Tell us whether the workshop improved your understanding of the topic, and how well it was paced and organized.
+4. Add any suggestions for improvement or additional comments.
+5. Optionally provide your name and email if you are open to being contacted about your feedback.
+6. Submit the form once your responses are complete. The form takes about two minutes.
 
 ## Field-by-Field Explanation
 
-*   **Participant Feedback**: This field is where you can provide any feedback about the workshop.
-*   **Workshop Satisfaction**: Please select all that apply to indicate your level of satisfaction with the workshop.
-*   **Workshop Content**: Please select "Yes" if the workshop content was relevant and useful for you.
-*   **Workshop Relevance**: Please select all that apply to indicate the relevance of the workshop content.
-*   **Participant Satisfaction**: This field is where you can provide any feedback about your level of satisfaction.
-*   **Suggestions for Improvement**: This field is where you can provide any suggestions for improving the workshop.
-*   **Additional Comments**: Please use this field to provide any additional comments or feedback about the workshop.
-*   **Participant Email**: Please enter your email address if you would like to be contacted for follow-up.
-*   **Phone**: Please enter your phone number if you would like to be contacted by phone.
-*   **Workshop Title**: Please enter the title of the workshop.
-*   **Workshop Date**: Please enter the date of the workshop.
-*   **Workshop Time**: Please enter the time of the workshop.
-*   **Participant Name**: Please enter your name.
-*   **Participant Title**: Please enter your title.
-*   **Minimialist**: Please select "Yes" if you are a minimialist.
-*   **Minimalists**: Please select all that apply to indicate the number of minimalists at your organization.
-*   **Participant Email**: Please enter your email address.
-*   **Participant Phone**: Please enter your phone number.
-*   **Minimal Aek**: Please select "Yes" if you are a minimialist (this field seems to be a duplicate of "Minimialist").
-*   **Participant Name Ek**: Please enter your name (this field seems to be a duplicate of "Participant Name").
-*   **Participant Title Ek**: Please enter your title (this field seems to be a duplicate of "Participant Title").
-*   **Participant Aek**: Please select "Yes" if you are a minimialist (this field seems to be a duplicate of "Minimialist").
-*   **Participant Aek**: Please select all that apply to indicate the number of minimalists at your organization (this field seems to be a duplicate of "Minimalists").
-*   **Participant Aek**: Please select all that apply to indicate the number of minimalists at your organization (this field seems to be a duplicate of "Minimalists").
+- **Workshop Title** (text, optional): The name of the workshop you attended. Leave blank if you are unsure.
+- **Workshop Date** (date, required): The date the workshop was held.
+- **Overall Satisfaction** (select_one, required): Your overall experience, from Very Satisfied to Very Dissatisfied.
+- **Content Relevance** (select_one, required): How relevant the material was to your daily work and role.
+- **Improved Understanding** (select_one, required): How much you agree that the workshop increased your understanding of the topic.
+- **Pace and Structure** (select_one, required): How well the workshop was paced, sequenced, and organized.
+- **Suggestions for Improvement** (text, optional): Specific ideas for improving future workshops.
+- **Additional Comments** (text, optional): Any other feedback, or topics you would like covered in future sessions.
+- **Your Name** (text, optional): Only used to follow up on your feedback. Leave blank to stay anonymous.
+- **Your Email Address** (email, optional): Only used to contact you about your feedback or future workshops.
+
+## Before Publishing
+
+- Participation is voluntary, and the form can be completed anonymously — name and email are optional.
+- This evaluation measures participant satisfaction and self-reported learning from an educational workshop. It does not measure clinical outcomes, assess a participant's competence, or evaluate the effectiveness of any treatment or care approach.
+- Feedback is reviewed by the workshop organizers and may be reported in aggregate; personal contact details are used only for follow-up and are not shared for other purposes.
+- Review the response date range before publishing so the form only stays open for the evaluation period of the workshop it was created for.

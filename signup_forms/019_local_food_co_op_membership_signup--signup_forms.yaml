@@ -1,120 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: local_food_co_op_membership_signup
+    title: Local Food Co-op Membership Signup
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Email address for co-op communications and membership updates.
       type: email
       options: []
       required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Phone number in case the co-op needs to contact you about your membership.
       type: text
       options: []
       required: true
     - id: 5
       name: membership_type
       label: Membership Type
-      hint: null
+      hint: Choose the membership option that fits you.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Individual
+      - Household
+      - Student
+      - Senior
+      - Supporting Member
       required: true
     - id: 6
       name: membership_length
       label: Membership Length
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 7
-      name: payment_method
-      label: Payment Method
-      hint: null
+      hint: Select how long you want to join for.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 3 Months
+      - 6 Months
+      - 1 Year
+      - 2 Years
       required: true
-    - id: 8
-      name: payment_details
-      label: Payment Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
+    - id: 7
       name: membership_start_date
       label: Membership Start Date
-      hint: null
+      hint: The date you would like your membership to begin.
       type: date
+      options: []
+      required: true
+    - id: 8
+      name: payment_method
+      label: Payment Method
+      hint: Select how you will pay your membership fee.
+      type: select_one
+      options:
+      - Bank Transfer
+      - Credit or Debit Card
+      - Cash at the Co-op
+      - Monthly Direct Debit
+      required: true
+    - id: 9
+      name: mailing_address
+      label: Mailing Address
+      hint: Street address for your member card and co-op mailings.
+      type: text
       options: []
       required: false
     - id: 10
-      name: confirm_membership_length
-      label: Confirm Membership Length
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: confirm_payment_details
-      label: Confirm Payment Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: confirm_membership_start_date
-      label: Confirm Membership Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: confirm_membership_length
-      label: Confirm Membership Length
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: confirm_payment_method
-      label: Confirm Payment Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
       name: member_comments
       label: Member Comments
-      hint: null
+      hint: Anything else you would like the membership team to know.
       type: text
       options: []
       required: false

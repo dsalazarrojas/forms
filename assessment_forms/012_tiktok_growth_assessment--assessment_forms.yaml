@@ -4,95 +4,103 @@ inputSchema:
     title: TikTok Growth Assessment
     pages:
     - id: 1
-      name: tiktok_growth_assessment
-      label: introduction
-      hint: null
-      type: text
+      name: about_assessment
+      label: About This Assessment
+      hint: Answer these questions about your current TikTok account so we can understand where you are and what growth would mean for you. It should take about five minutes.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: what_is_your_current_level_of_experience_on_tiktok
-      label: your_current_level_of_experience_on_tiktok
-      hint: null
+      name: experience_level
+      label: Current TikTok Experience
+      hint: Select the option that best describes how long you have been using TikTok for your account or brand.
       type: select_one
       options:
-      - beginner
-      - intermediate
-      - advanced
-      - expert
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Expert
       required: true
     - id: 3
-      name: what_are_your_goals_for_tiktok
-      label: what_are_your_goals_for_tiktok
-      hint: null
+      name: growth_goals
+      label: Growth Goals
+      hint: Select all the goals you want to reach on TikTok.
       type: select_multiple
       options:
-      - grow follower count
-      - increase engagement
-      - boost post reach
-      - none
+      - Grow Follower Count
+      - Increase Engagement
+      - Boost Post Reach
+      - Monetize Content
+      - Build Brand Awareness
       required: true
     - id: 4
-      name: how_do_you_currently_use_tiktok
-      label: how_do_you_currently_use_tiktok
-      hint: null
+      name: current_usage
+      label: How You Currently Use TikTok
+      hint: Describe what you post today and how your account is set up, such as your niche, posting schedule, and current following.
       type: text
       options: []
       required: true
     - id: 5
-      name: what_are_your_current_budget_for_tiktok
-      label: what_are_your_current_budget_for_tiktok
-      hint: null
-      type: number
-      options: []
+      name: content_formats
+      label: Content Formats You Post
+      hint: Select all the content formats you currently produce.
+      type: select_multiple
+      options:
+      - Short Videos
+      - Live Streams
+      - Duets
+      - Trends and Sounds
+      - Product Promos
+      - Educational Content
       required: true
     - id: 6
-      name: what_is_your_current_average_monthly_budget_allocation_for_content_creation
-      label: what_is_your_current_average_monthly_budget_allocation_for_content_creation
-      hint: null
+      name: posts_per_week
+      label: Posts per Week
+      hint: Enter the average number of posts you publish per week.
       type: number
       options: []
       required: true
     - id: 7
-      name: do_you_have_a_tiktok_account_manager
-      label: do_you_have_a_tiktok_account_manager
-      hint: null
-      type: select_one
-      options:
-      - 'yes'
-      - 'no'
-      required: true
-    - id: 8
-      name: what_are_your_current_average_monthly_budget_allocation_for_paid_ads
-      label: what_are_your_current_average_monthly_budget_allocation_for_paid_ads
-      hint: null
+      name: monthly_content_budget
+      label: Monthly Content Budget
+      hint: Enter your average monthly budget for content creation, in whole dollars. Enter 0 if you do not spend on content.
       type: number
       options: []
-      required: true
+      required: false
+    - id: 8
+      name: monthly_ads_budget
+      label: Monthly Paid Ads Budget
+      hint: Enter your average monthly spend on TikTok paid ads, in whole dollars. Enter 0 if you do not run ads.
+      type: number
+      options: []
+      required: false
     - id: 9
-      name: do_you_have_a_working_relationship_with_other_tiktok_users
-      label: do_you_have_a_working_relationship_with_other_tiktok_users
-      hint: null
+      name: account_manager
+      label: TikTok Account Manager
+      hint: Do you currently work with a TikTok account manager or agency?
       type: select_one
       options:
-      - 'yes'
-      - 'no'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
-      name: how_do_you_measure_tiktok_success
-      label: how_do_you_measure_tiktok_success
-      hint: null
-      type: select_multiple
+      name: creator_collaborations
+      label: Creator Collaborations
+      hint: Do you currently have working relationships with other TikTok creators?
+      type: select_one
       options:
-      - engagement
-      - reach
-      - impressions
-      - none
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
-      name: what_is_your_current_average_tiktok_post_frequency
-      label: what_is_your_current_average_tiktok_post_frequency
-      hint: null
-      type: number
-      options: []
+      name: success_metrics
+      label: How You Measure Success
+      hint: Select all the metrics you use to judge whether your TikTok efforts are working.
+      type: select_multiple
+      options:
+      - Engagement
+      - Reach
+      - Impressions
+      - Followers
+      - Conversions
       required: true

@@ -1,118 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: customer-engagement-strategy-approval-form
+    title: Customer Engagement Strategy Approval Form
     pages:
     - id: 1
-      name: customer_engagement_strategy
-      label: What is the customer's engagement strategy?
-      hint: null
+      name: strategy_name
+      label: Strategy Name
+      hint: Enter the name of the engagement strategy for review
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer
-      label: Who is the customer?
-      hint: null
+      name: requesting_team
+      label: Requesting Team or Department
+      hint: Enter the team or department submitting this strategy
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: customer_name
-      label: Do you have a customer name associated with this engagement strategy?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      name: strategy_description
+      label: Strategy Description
+      hint: Summarize the engagement strategy, its goals and target audience
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: customer_email
-      label: Do you have a customer email associated with this engagement strategy?
-      hint: null
+      name: target_customer_segment
+      label: Target Customer Segment
+      hint: Select the primary customer segment this strategy targets
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - New Customers
+      - Existing Customers
+      - At-Risk or Lapsed Customers
+      - Enterprise Accounts
       required: false
     - id: 5
-      name: customer_phone
-      label: What is the customer's phone number?
-      hint: null
-      type: text
-      options: []
+      name: engagement_channels
+      label: Engagement Channels
+      hint: Select all channels this strategy will use
+      type: select_multiple
+      options:
+      - Email
+      - Phone
+      - Social Media
+      - In-App Messaging
+      - Events and Webinars
       required: false
     - id: 6
-      name: customer_address
-      label: Do you have a customer address associated with this engagement strategy?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: proposed_start_date
+      label: Proposed Start Date
+      hint: Select the planned start date for this strategy
+      type: date
+      options: []
       required: false
     - id: 7
-      name: edit_customer_address
-      label: Do you want to allow the customer to edit their address associated with
-        this engagement strategy?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: proposed_budget
+      label: Proposed Budget
+      hint: Enter the estimated budget for this strategy in your local currency
+      type: number
+      options: []
       required: false
     - id: 8
-      name: customer_note
-      label: What is the customer's note about this engagement strategy?
-      hint: null
+      name: success_metrics
+      label: Success Metrics
+      hint: Describe how you will measure the success of this strategy
       type: text
       options: []
       required: false
     - id: 9
-      name: edit_customer_note
-      label: Do you want to allow the customer to edit their note associated with
-        this engagement strategy?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: risks_and_mitigations
+      label: Risks and Mitigations
+      hint: List any risks and how you plan to address them
+      type: text
+      options: []
       required: false
     - id: 10
-      name: customer_date
-      label: Do you have a customer note associated with this engagement strategy?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: approver_name
+      label: Approver Name
+      hint: Enter the name of the person approving this strategy
+      type: text
+      options: []
       required: false
     - id: 11
-      name: customer_time
-      label: Do you have a customer time associated with this engagement strategy?
-      hint: null
+      name: approval_decision
+      label: Approval Decision
+      hint: Select the approval outcome for this submission
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Approved
+      - Approved with Conditions
+      - Revisions Requested
+      - Not Approved
       required: false
     - id: 12
-      name: customer_checkbox
-      label: Do you want to allow the customer to edit their engagement strategy and
-        address and note?
-      hint: null
-      type: checkbox
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: customer_radio
-      label: Do you want to allow the customer to select one of the engagement strategies
-        above?
-      hint: null
-      type: radio
-      options:
-      - Option A
-      - Option B
+      name: approver_comments
+      label: Approver Comments
+      hint: Enter any conditions, feedback, or next steps from the reviewer
+      type: text
+      options: []
       required: false

@@ -5,186 +5,93 @@ inputSchema:
     pages:
     - id: 1
       name: account_holder
-      label: account_holder
-      hint: null
+      label: Account Holder Name
+      hint: The full name of the person whose funds you are searching for.
       type: text
       options: []
       required: true
     - id: 2
-      name: account_number
-      label: account_number
-      hint: null
-      type: text
+      name: account_holder_email
+      label: Account Holder Email
+      hint: The best email for reaching the account holder about this search.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: address
-      label: address
-      hint: null
+      name: account_holder_phone
+      label: Account Holder Phone
+      hint: Optional. A phone number in case the search turns up a match that needs confirmation.
       type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: phone
-      hint: null
-      type: email
+      name: last_known_address
+      label: Last Known Address
+      hint: The most recent address on file for the account holder; it helps narrow the search.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: authorization_number
-      label: authorization_number
-      hint: null
+      name: account_number
+      label: Account Number (If Known)
+      hint: Optional. Include it if the account holder provided it.
       type: text
       options: []
       required: false
     - id: 6
       name: account_type
-      label: account_type
-      hint: null
+      label: Account Type
+      hint: What kind of account do you believe the funds are in?
       type: select_one
       options:
-      - account type1
-      - account type2
-      - account type3
+      - Checking
+      - Savings
+      - Investment
+      - Retirement
+      - Insurance
+      - Other
       required: false
     - id: 7
       name: search_details
-      label: search_details
-      hint: null
+      label: Describe the Search Request
+      hint: What the account holder expects to find, for example a forgotten bank account, an old paycheck, or a refund.
       type: text
       options: []
       required: true
     - id: 8
-      name: search_status
-      label: search_status
-      hint: null
-      type: select_multiple
-      options:
-      - Status 1
-      - Status 2
-      - Status 3
-      - Status 4
-      required: false
-    - id: 9
-      name: followup_details
-      label: followup_details
-      hint: null
+      name: authorization_number
+      label: Authorization or Reference Number
+      hint: Optional. A claim or reference number if one has already been issued for this search.
       type: text
       options: []
+      required: false
+    - id: 9
+      name: consent
+      label: I Confirm the Account Holder Authorized This Search
+      hint: Unclaimed property records are protected, so confirm that the account holder has authorized you to search and claim on their behalf.
+      type: select_one
+      options:
+      - 'Yes, I have written authorization'
+      - 'No, I do not have authorization'
       required: true
     - id: 10
-      name: followup_status
-      label: followup_status
-      hint: null
-      type: select_multiple
-      options:
-      - followup Status 1
-      - followup Status 2
-      - followup Status 3
+      name: followup_notes
+      label: Follow-Up Notes
+      hint: Optional. Notes on next steps or the expected outcome of the search.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: account_name
-      label: account_name
-      hint: null
-      type: text
+      name: search_date
+      label: Search Request Date
+      hint: The date this search request is being submitted.
+      type: date
       options: []
       required: false
     - id: 12
-      name: account_number
-      label: account_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: search_notes
-      label: search_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: followup_notes
-      label: followup_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: search_date
-      label: search_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: followup_date
-      label: followup_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: search_time
-      label: search_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: followup_time
-      label: followup_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: search_by
-      label: search_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: search_notes
-      label: search_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: followup_by
-      label: followup_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: account_holder_email
-      label: account_holder_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: account_holder_phone
-      label: account_holder_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: followup_notes
-      label: followup_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: followup_comments
-      label: followup_comments
-      hint: null
+      name: disclaimer_note
+      label: This form requests an unclaimed funds search. It is not affiliated with any state unclaimed property office, and submitting it does not guarantee that funds will be found or returned.
+      hint: ''
       type: note
       options: []
       required: false

@@ -1,195 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: veterinary_study_publication_consent_form
+    title: Veterinary Study Publication Consent Form
     pages:
     - id: 1
       name: pet_owner
-      label: Pet Owner
-      hint: null
+      label: Pet owner's name
+      hint: Enter the full name of the person who owns the pet.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: study_name
-      label: Study Name
-      hint: The name of the study
+      name: contact_phone
+      label: Phone number
+      hint: Optional. Enter a phone number where we can reach you.
       type: text
       options: []
       required: false
     - id: 3
-      name: study_description
-      label: Study Description
-      hint: null
-      type: text
+      name: contact_email
+      label: Email address
+      hint: Enter an email address where we can reach you about the study.
+      type: email
       options: []
-      required: false
-    - id: 4
-      name: publication_date
-      label: Publication Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: consent_date
-      label: Consent Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: pet_name
-      label: Pet
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: veterinary_clinic
-      label: Veterinary Clinic
-      hint: null
-      type: select_one
-      options:
-      - Clinic 1
-      - Clinic 2
-      - Clinic 3
       required: true
-    - id: 8
+    - id: 4
+      name: veterinary_clinic
+      label: Veterinary clinic
+      hint: Enter the name of the clinic where the study took place.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: veterinarian
       label: Veterinarian
-      hint: null
+      hint: Enter the name of the veterinarian in charge of your pet's care during the study.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: pet_name
+      label: Pet's name
+      hint: Enter the name of the pet taking part in the study.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: pet_species
+      label: Pet's species
+      hint: Choose the species that best describes your pet.
+      type: select_one
+      options:
+      - Dog
+      - Cat
+      - Other
+      required: true
+    - id: 8
+      name: pet_breed
+      label: Pet's breed
+      hint: Optional. Enter your pet's breed if you know it.
       type: text
       options: []
       required: false
     - id: 9
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: study_name
+      label: Study name
+      hint: Enter the title of the veterinary study.
       type: text
-      options: []
-      required: false
-    - id: 10
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
       options: []
       required: true
-    - id: 11
-      name: notes
-      label: Notes
-      hint: null
+    - id: 10
+      name: study_description
+      label: What the study involves
+      hint: Optional. Summarize what the study is about in plain language.
       type: text
       options: []
       required: false
-    - id: 12
-      name: email_sent
-      label: Email Sent
-      hint: null
-      type: note
+    - id: 11
+      name: data_included
+      label: Pet data that may be published
+      hint: Describe what information about your pet could be shared, such as test results, photos, or treatment records.
+      type: text
       options: []
-      required: false
-    - id: 13
-      name: email_status
-      label: Email Status
-      hint: null
+      required: true
+    - id: 12
+      name: publication_type
+      label: How the study may be published
+      hint: Choose how the study might be shared.
       type: select_one
       options:
-      - Sent
-      - Not Sent
-      - Pending
+      - Journal article
+      - Conference presentation
+      - Website or marketing material
+      - Other
+      required: true
+    - id: 13
+      name: consent_acknowledgement
+      label: I have read and understand how my pet's information will be used.
+      hint: Confirm that you understand what you are agreeing to before signing.
+      type: select_one
+      options:
+      - Yes, I agree
+      - No, I do not agree
       required: true
     - id: 14
-      name: phone_sent
-      label: Phone Sent
-      hint: null
-      type: select_one
-      options:
-      - Sent
-      - Not Sent
-      - Pending
-      required: true
-    - id: 15
-      name: phone_status
-      label: Phone Status
-      hint: null
-      type: select_one
-      options:
-      - Sent
-      - Not Sent
-      - Pending
-      required: true
-    - id: 16
-      name: study_status
-      label: Study Status
-      hint: null
-      type: select_one
-      options:
-      - Published
-      - Unpublished
-      - Published - Unpublished
-      required: true
-    - id: 17
-      name: study_id
-      label: Study ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: publication_id
-      label: Publication ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: participant_id
-      label: Participant ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: publication_url
-      label: Publication URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: publication_type
-      label: Publication Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: publication_date
-      label: Publication Date
-      hint: null
+      name: consent_date
+      label: Date of consent
+      hint: Choose the date you are signing this consent form.
       type: date
       options: []
-      required: false
-    - id: 23
-      name: notes
-      label: Notes
-      hint: null
+      required: true
+    - id: 15
+      name: owner_signature
+      label: Owner's signature
+      hint: Type your full name to act as your signature.
       type: text
       options: []
-      required: false
-    - id: 24
-      name: follow_up
-      label: Follow-up
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: follow_up_notes
-      label: Follow-up Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

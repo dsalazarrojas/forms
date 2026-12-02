@@ -4,182 +4,120 @@ inputSchema:
     title: Travel Tour Operator Referral Form
     pages:
     - id: 1
-      name: travel_tour_operator_referral_form
-      label: Travel Agency Information
-      hint: null
+      name: referrer_name
+      label: Your Full Name
+      hint: Enter the name of the person making the referral
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: travel_tour_operator
-      label: Travel Tour Operator
-      hint: null
+      name: referrer_email
+      label: Your Email Address
+      hint: Enter an email where the agency can reach you about this referral
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: referrer_phone
+      label: Your Phone Number
+      hint: Enter a daytime phone number for follow-up questions
       type: text
       options: []
-      required: false
-    - id: 3
-      name: tour_operator_referral
-      label: Referral
-      hint: null
-      type: select_one
-      options:
-      - Referral
-      - No Referral
       required: false
     - id: 4
-      name: tour_operators_email
-      label: Email
-      hint: Enter travel tour operator email
-      type: email
+      name: referring_agency_name
+      label: Referring Agency or Company Name
+      hint: Enter your travel agency or company name if applicable
+      type: text
       options: []
       required: false
     - id: 5
-      name: tour_operators_phone
-      label: Phone
-      hint: Enter travel tour operator phone number
+      name: tour_operator_name
+      label: Tour Operator Being Referred
+      hint: Enter the full name of the tour operator you are referring
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: new_client_referrals
-      label: New Client Referrals
-      hint: null
-      type: select_multiple
-      options:
-      - New Referral
-      - Referral from existing client
-      - Referral from other source
+      name: tour_operator_email
+      label: Tour Operator Email Address
+      hint: Enter the tour operator's business email
+      type: email
+      options: []
       required: false
     - id: 7
-      name: tour_operators_address
-      label: Address
-      hint: null
+      name: tour_operator_phone
+      label: Tour Operator Phone Number
+      hint: Enter the tour operator's business phone number
       type: text
       options: []
       required: false
     - id: 8
-      name: travel_agency_name
-      label: Travel Agency Name
-      hint: null
+      name: tour_operator_location
+      label: Tour Operator Location or Base City
+      hint: Enter the city or region where the operator runs tours
       type: text
       options: []
       required: false
     - id: 9
-      name: travel_agency_address
-      label: Travel Agency Address
-      hint: null
+      name: tour_operator_website
+      label: Tour Operator Website
+      hint: Enter the tour operator's website if available
       type: text
       options: []
       required: false
     - id: 10
-      name: travel_agency_email
-      label: Travel Agency Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: referral_relationship
+      label: Your Relationship to the Tour Operator
+      hint: Select how you know this operator
+      type: select_one
+      options:
+      - Past client
+      - Industry colleague
+      - Current or former employee
+      - Personal acquaintance
+      - No prior relationship
+      required: true
     - id: 11
-      name: travel_agency_phone
-      label: Travel Agency Phone
-      hint: null
+      name: referral_reason
+      label: Reason for Referral
+      hint: Briefly explain why you are recommending this operator
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: referral_source
-      label: Referral Source
-      hint: null
-      type: text
-      options: []
+      name: services_referred
+      label: Services You Are Referring Them For
+      hint: Select the services the operator provides
+      type: select_multiple
+      options:
+      - Guided city tours
+      - Adventure or nature tours
+      - Cultural or heritage tours
+      - Transportation or transfers
+      - Custom itinerary planning
+      - Other
       required: false
     - id: 13
       name: referral_date
-      label: Referral Date
-      hint: null
+      label: Date of Referral
+      hint: Select the date you are submitting this referral
       type: date
       options: []
       required: false
     - id: 14
-      name: referral_time
-      label: Referral Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: permission_to_share
+      label: Permission to Share Your Information
+      hint: Confirm the agency may share your contact details with the operator for follow-up
+      type: select_one
+      options:
+      - Yes, the agency may share my name and contact with the operator
+      - No, keep my information private from the operator
+      required: true
     - id: 15
-      name: note
-      label: Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: form_comments
-      label: Form Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: travel_agency_website
-      label: Travel Agency Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: referral_reason
-      label: Referral Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: new_client_phone
-      label: New Client Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: referral_source_other
-      label: Referral Source Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: referral_source_referral_from_other
-      label: Referral Source Referral from Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: referral_source_other_source
-      label: Referral Source Other Source
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: referral_source_other_source
-      label: Referral Source Other Source
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: referral_source_other_other
-      label: Referral Source Other Other
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details that will help the agency evaluate this referral
       type: text
       options: []
       required: false

@@ -1,81 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: mediation-appointment-form
+    title: Mediation Appointment Request Form
     pages:
     - id: 1
-      name: mediation_appointment
-      label: mediation-appointment-form
-      hint: null
-      type: text
+      name: introduction
+      label: About This Appointment Request
+      hint: Use this form to request a mediation or arbitration appointment. A coordinator will review your request and confirm the schedule with you directly. Your details are kept confidential and used only to arrange your session.
+      type: note
       options: []
       required: false
     - id: 2
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: full_name
+      label: Full Name
+      hint: Enter the name of the person requesting the appointment.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: email
+      label: Email Address
+      hint: Enter the email address where we can send the appointment confirmation.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Optional. Provide a phone number in case we need to reach you about your appointment.
+      type: text
       options: []
       required: false
-    - id: 4
-      name: mediation_type
-      label: mediation-type
-      hint: Please select one of the following options
+    - id: 5
+      name: service_type
+      label: Service Needed
+      hint: Choose the type of session you are requesting.
       type: select_one
       options:
       - Mediation
       - Arbitration
-      - Mediation/Arbitration
-      required: false
-    - id: 5
-      name: preferred_time
-      label: preferred-time
-      hint: null
-      type: select_multiple
+      - Mediation then Arbitration
+      - Not sure yet
+      required: true
+    - id: 6
+      name: preferred_date
+      label: Preferred Date
+      hint: Pick the date you would like the session to take place.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: preferred_time_of_day
+      label: Preferred Time of Day
+      hint: Choose the part of the day that works best for your schedule.
+      type: select_one
       options:
       - Morning
       - Afternoon
       - Evening
-      required: false
-    - id: 6
+      required: true
+    - id: 8
       name: session_length
-      label: session-length
-      hint: null
-      type: number
-      options: []
+      label: Expected Session Length
+      hint: Select how long you expect the session to last. Choose "Not sure" if you want a recommendation.
+      type: select_one
+      options:
+      - 1 hour
+      - 2 hours
+      - Half day
+      - Full day
+      - Not sure
       required: false
-    - id: 7
-      name: location
-      label: location
-      hint: null
+    - id: 9
+      name: location_preference
+      label: Session Format
+      hint: Tell us how you would prefer to meet.
+      type: select_one
+      options:
+      - In person
+      - Video conference
+      - By phone
+      - No preference
+      required: false
+    - id: 10
+      name: dispute_summary
+      label: Brief Description of the Matter
+      hint: Optional. Describe the issue or dispute in a few sentences so we can prepare for your session.
       type: text
       options: []
       required: false
-    - id: 8
-      name: contact_details
-      label: contact-details
-      hint: null
-      type: email
+    - id: 11
+      name: number_of_parties
+      label: Number of Participants
+      hint: Enter how many people will take part in the session, including yourself.
+      type: number
       options: []
       required: false
-    - id: 9
-      name: preferred_date
-      label: preferred-date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: preferred_time
-      label: preferred-time
-      hint: null
-      type: time
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information that might help us arrange your appointment.
+      type: text
       options: []
       required: false

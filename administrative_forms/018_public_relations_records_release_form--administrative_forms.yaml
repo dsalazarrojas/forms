@@ -1,85 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: public_relations_records_release_form
+    title: Public Relations Records Release Consent Form
     pages:
     - id: 1
       name: organization_name
       label: Organization Name
-      hint: null
+      hint: Legal name of the organization authorizing the release
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_person
-      label: contact_person
-      hint: null
+      label: Contact Person
+      hint: Full name of the authorized representative providing consent
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone_number
-      label: phone_number
-      hint: null
-      type: number
+      label: Phone Number
+      hint: Daytime phone where you can be reached about this consent
+      type: text
       options: []
       required: false
     - id: 4
-      name: date_of_birth
-      label: date_of_birth
-      hint: null
-      type: date
+      name: contact_title
+      label: Contact Title or Role
+      hint: Job title or role of the person authorizing the release
+      type: text
       options: []
       required: false
     - id: 5
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Email where confirmation of this consent will be sent
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: release_consent
-      label: release_consent
-      hint: null
+      label: Consent Decision
+      hint: Choose whether you authorize full, partial, or no release of the records described below
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Partial
-      required: false
+      - Full Consent — Release All Requested Records
+      - Partial Consent — Release Only Records Specified Below
+      - Do Not Consent
+      required: true
     - id: 7
       name: partial_consent_date
-      label: partial_consent_date
-      hint: null
+      label: Effective Date of Partial Consent
+      hint: If partial, the date this limited consent takes effect
       type: date
       options: []
       required: false
     - id: 8
       name: end_consent_date
-      label: end_consent_date
-      hint: null
+      label: Consent Expiration Date
+      hint: Date when this consent automatically expires, if any
       type: date
       options: []
       required: false
     - id: 9
       name: reason_for_consent
-      label: reason_for_consent
-      hint: null
+      label: Purpose of Release
+      hint: Briefly state why these records are being released and who will receive them
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: records_description
+      label: Records Covered by This Consent
+      hint: List or describe the specific PR records covered (e.g., press releases from Jan–Mar 2024)
+      type: text
       options: []
       required: false
     - id: 11
       name: public_relations_activities
-      label: public_relations_activities
-      hint: null
+      label: Public Relations Activities Covered
+      hint: Check all activity types this release applies to
       type: select_multiple
       options:
       - Social Media
@@ -90,8 +90,8 @@ inputSchema:
       required: false
     - id: 12
       name: other_public_relation_activities
-      label: other_public_relation_activities
-      hint: null
+      label: If Other, Please Specify
+      hint: Describe any other activity not listed above
       type: text
       options: []
       required: false

@@ -4,199 +4,101 @@ inputSchema:
     title: Science Center Evaluation Form
     pages:
     - id: 1
-      name: first_page
-      label: first_page
-      hint: null
-      type: text
+      name: visit_date
+      label: Visit Date
+      hint: Enter the date you visited the science center.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: second_page
-      label: second_page
-      hint: null
+      name: first_name
+      label: First Name (Optional)
+      hint: Enter your first name only if you want to. It is not required to leave feedback.
       type: text
       options: []
       required: false
     - id: 3
-      name: science_areas
-      label: science_areas
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: science_areas_other
-      label: science_areas_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: science_centers
-      label: science_centers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: overall_experience
-      label: overall_experience
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: exhibits
-      label: exhibits
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: programs
-      label: programs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: recommendations
-      label: recommendations
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: first_name
-      label: first_name
-      hint: First name is required
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: email
-      label: email
-      hint: email address
+      label: Email Address (Optional)
+      hint: Enter an email only if you would like a response or follow-up from the center.
       type: email
       options: []
       required: false
-    - id: 13
-      name: phone
-      label: phone
-      hint: phone number
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: submit
-      label: submit
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: submit_time
-      label: submit_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: science_areas_other_text
-      label: science_areas_other_text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: science_areas_other
-      label: science_areas_other
-      hint: null
+    - id: 4
+      name: overall_experience
+      label: Overall Experience
+      hint: How would you rate your overall visit to the science center?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: overall_experience_other
-      label: overall_experience_other
-      hint: null
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very Poor
+      required: true
+    - id: 5
+      name: would_recommend
+      label: Likelihood to Recommend
+      hint: How likely are you to recommend the science center to a friend or family?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Definitely
+      - Probably
+      - Not Sure
+      - Probably Not
+      - Definitely Not
       required: false
-    - id: 19
-      name: exhibits_other
-      label: exhibits_other
-      hint: null
+    - id: 6
+      name: exhibits_rating
+      label: Rating of the Exhibits
+      hint: How would you rate the quality of the exhibits you saw?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      required: false
+    - id: 7
+      name: programs_attended
+      label: Programs or Activities You Tried
+      hint: Select every program or activity you took part in during your visit.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Hands-On Science Activities
+      - Live Demonstrations
+      - Planetarium Show
+      - Guided Tours
+      - Workshops or Classes
+      - None
+      - Other
       required: false
-    - id: 20
-      name: programs_other
-      label: programs_other
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: recommendations_other
-      label: recommendations_other
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: science_areas_other_text
-      label: science_areas_other_text
-      hint: null
+    - id: 8
+      name: favorite_exhibit
+      label: Favorite Exhibit
+      hint: Tell us which exhibit you enjoyed most, if you have a favorite.
       type: text
       options: []
       required: false
-    - id: 23
-      name: overall_experience_other_text
-      label: overall_experience_other_text
-      hint: null
-      type: text
-      options: []
+    - id: 9
+      name: areas_to_improve
+      label: Areas to Improve
+      hint: Select any part of your visit you think the center could improve.
+      type: select_multiple
+      options:
+      - Exhibits
+      - Programs
+      - Cleanliness
+      - Staff Helpfulness
+      - Parking and Access
+      - Food and Snacks
+      - Gift Shop
+      - Other
       required: false
-    - id: 24
-      name: exhibits_other_text
-      label: exhibits_other_text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: programs_other_text
-      label: programs_other_text
-      hint: null
+    - id: 10
+      name: comments
+      label: Additional Comments
+      hint: Use this space for any other feedback about your visit.
       type: text
       options: []
       required: false

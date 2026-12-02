@@ -1,159 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: prayer_request_form_template
+    title: Prayer Request and Candle Donation Form
     pages:
     - id: 1
       name: prayer_request
       label: Prayer Request
-      hint: null
+      hint: Write the intention you would like the prayer team to pray for. The more specific you feel comfortable being, the more personal the prayer can be.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
+      name: prayer_focus
+      label: Prayer Focus
+      hint: Choose the category that best describes your request, or select Other.
+      type: select_one
+      options:
+      - Healing
+      - Guidance
+      - Thanksgiving
+      - Grief and loss
+      - Protection
+      - Memorial
+      - Other
       required: false
     - id: 3
+      name: name
+      label: Full Name
+      hint: Enter your name so the prayer team and can acknowledge your request personally.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will only use this to confirm that your request was received, never for marketing.
       type: email
       options: []
       required: false
-    - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 5
-      name: donation_amount
-      label: Donation Amount
-      hint: null
-      type: number
+      name: phone
+      label: Phone Number
+      hint: Optional. Only needed if the prayer team has questions about your request.
+      type: text
       options: []
       required: false
     - id: 6
-      name: donation_frequency
-      label: Donation Frequency
-      hint: null
+      name: candle_requested
+      label: Would you like a candle lit for this request?
+      hint: If yes, a team member will light a candle in the chapel in honor of your intention.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes'
+      - 'No'
       required: false
     - id: 7
-      name: donation_type
-      label: Donation Type
-      hint: null
+      name: candle_type
+      label: Candle Type
+      hint: Select each candle style you would like lit. Votive candles are the most common choice for prayer.
       type: select_multiple
       options:
-      - Option 4
-      - Option 5
-      - Option 6
+      - Votive
+      - Pillar
+      - Novena
+      - Tea light
       required: false
     - id: 8
-      name: message
-      label: Message
-      hint: null
-      type: text
+      name: donation_amount
+      label: Donation Amount (optional)
+      hint: Gifts help cover the cost of candles, upkeep of the chapel, and the prayer ministry itself.
+      type: number
       options: []
       required: false
     - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
+      name: donation_frequency
+      label: Donation Frequency
+      hint: Choose One-time for a single gift, or Monthly to set up a recurring gift.
+      type: select_one
+      options:
+      - One-time
+      - Monthly
       required: false
     - id: 10
-      name: date
-      label: Date
-      hint: null
+      name: donation_date
+      label: Date of Donation
+      hint: Pick the date you would like your gift to be processed, if a specific date matters.
       type: date
       options: []
       required: false
     - id: 11
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Option 7
-      - Option 8
-      - Option 9
-      required: false
-    - id: 12
-      name: prayer_request
-      label: Prayer Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: prayer
-      label: Prayer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: candle_type
-      label: Candle Type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 10
-      - Option 11
-      - Option 12
-      required: false
-    - id: 15
-      name: candle_color
-      label: Candle Color
-      hint: null
-      type: select_one
-      options:
-      - Option 13
-      - Option 14
-      - Option 15
-      required: false
-    - id: 16
-      name: candle_size
-      label: Candle Size
-      hint: null
-      type: select_one
-      options:
-      - Option 16
-      - Option 17
-      - Option 18
-      required: false
-    - id: 17
-      name: prayer_type
-      label: Prayer Type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 19
-      - Option 20
-      - Option 21
-      required: false
-    - id: 18
-      name: prayer_name
-      label: Prayer Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: prayer_message
-      label: Prayer Message
-      hint: null
+      name: message
+      label: Additional Message
+      hint: Share any details that will help the prayer team pray more specifically for your situation.
       type: text
       options: []
       required: false

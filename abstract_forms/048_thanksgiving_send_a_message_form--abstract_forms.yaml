@@ -1,114 +1,95 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: thanksgiving_send_a_message_form
+    title: Thanksgiving Send a Message Form
     pages:
     - id: 1
-      name: thanksgiving_send_a_message_form_1
-      label: give_thanks
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: name
-      label: recipient_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: message
-      label: message_to_send
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: sender_email
-      label: sender_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: sender_phone
-      label: sender_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: sender_note
-      label: sender_note
-      hint: null
+      name: message_section
+      label: Your Message
+      hint: Write who the message is for, what it says, and how to send it.
       type: note
       options: []
       required: false
-    - id: 7
-      name: send_message
-      label: send_message
-      hint: null
-      type: date
+    - id: 2
+      name: recipient_name
+      label: Recipient Name
+      hint: Enter the name of the person receiving your Thanksgiving message.
+      type: text
       options: []
-      required: false
-    - id: 8
-      name: category
-      label: category
-      hint: null
+      required: true
+    - id: 3
+      name: message
+      label: Your Thanksgiving Message
+      hint: Write the message you want to send to the recipient.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: message_category
+      label: Message Category
+      hint: Choose the category that best fits your message.
       type: select_one
       options:
-      - Thank-you
+      - Thank-You
       - Greetings
       - Love
       - Kindness
       - Friendship
       - Other
-      required: false
-    - id: 9
-      name: send_to
-      label: send_to
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 5
+      name: delivery_method
+      label: Delivery Method
+      hint: Select how you want the message delivered.
+      type: select_one
       options:
-      - family
-      - friends
-      - other
-      required: false
-    - id: 10
-      name: send_to_other
-      label: send_to_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: send_to_note
-      label: send_to_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: send_to_email
-      label: send_to_email
-      hint: null
+      - Email
+      - Text Message
+      - Both
+      required: true
+    - id: 6
+      name: recipient_email
+      label: Recipient Email
+      hint: Optional. Enter the recipient's email address for email delivery.
       type: email
       options: []
       required: false
-    - id: 13
-      name: send_to_phone
-      label: send_to_phone
-      hint: null
+    - id: 7
+      name: recipient_phone
+      label: Recipient Phone Number
+      hint: Optional. Enter the recipient's phone number for text delivery.
       type: text
       options: []
       required: false
-    - id: 14
-      name: send_to_note
-      label: send_to_note
-      hint: null
-      type: note
+    - id: 8
+      name: sender_name
+      label: Your Name
+      hint: Enter your name so the recipient knows who the message is from.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: sender_email
+      label: Your Email
+      hint: Optional. Enter your email address if you want a confirmation of the message.
+      type: email
+      options: []
+      required: false
+    - id: 10
+      name: send_date
+      label: Send Date
+      hint: Optional. Select the date you want the message sent, or leave blank to send it today.
+      type: date
       options: []
       required: false

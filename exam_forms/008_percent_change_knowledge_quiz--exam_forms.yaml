@@ -4,195 +4,93 @@ inputSchema:
     title: Percent Change Knowledge Quiz
     pages:
     - id: 1
-      name: percent_change_question
-      label: What is the percent change question
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter your name so your quiz can be scored.
       type: text
       options: []
       required: false
     - id: 2
-      name: correct_answer
-      label: What is the correct answer
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q1_percent_change_50_to_60
+      label: A value increases from 50 to 60. What is the percent change?
+      hint: Select the correct percent change.
+      type: select_one
+      options:
+      - 10%
+      - 15%
+      - 20%
+      - 25%
+      required: true
     - id: 3
-      name: increase_type
-      label: What type of change
-      hint: null
+      name: q2_price_drop_80_to_60
+      label: A price drops from 80 to 60. What is the percent change?
+      hint: Select the correct percent change, including whether it is a decrease.
       type: select_one
       options:
-      - Increase
-      - Decrease
-      - Both
-      - Neither
-      required: false
+      - 20% decrease
+      - 25% decrease
+      - 33% decrease
+      - 40% decrease
+      required: true
     - id: 4
-      name: change_value
-      label: What is the percent change value
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: q3_percent_change_formula
+      label: Which formula correctly computes percent change?
+      hint: Select the correct formula.
+      type: select_one
+      options:
+      - (New Value - Old Value) / Old Value x 100
+      - (Old Value - New Value) / New Value x 100
+      - New Value / Old Value x 100
+      - (New Value + Old Value) / Old Value x 100
+      required: true
     - id: 5
-      name: new_value
-      label: New Value
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: q4_percent_increase_40_to_50
+      label: An amount increases from 40 to 50. What is the percent increase?
+      hint: Select the correct percent increase.
+      type: select_one
+      options:
+      - 10%
+      - 20%
+      - 25%
+      - 30%
+      required: true
     - id: 6
-      name: old_value
-      label: Old Value
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: q5_100_percent_increase_meaning
+      label: If a quantity increases by 100%, what happens to the new value?
+      hint: Select the statement that correctly describes a 100% increase.
+      type: select_one
+      options:
+      - It is twice the old value
+      - It is the same as the old value
+      - It is half the old value
+      - It is three times the old value
+      required: true
     - id: 7
-      name: percent_change
-      label: Percent Change
-      hint: null
+      name: q6_percent_decrease_200_to_150
+      label: A quantity decreases from 200 to 150. What is the percent decrease?
+      hint: Select the correct percent decrease.
       type: select_one
       options:
-      - Increase
-      - Decrease
-      required: false
+      - 20%
+      - 25%
+      - 33%
+      - 50%
+      required: true
     - id: 8
-      name: correct_type
-      label: Correct Type
-      hint: null
+      name: q7_negative_change_interpretation
+      label: A percent change is negative. What does that mean?
+      hint: Select the correct interpretation of a negative percent change.
       type: select_one
       options:
-      - Increase
-      - Decrease
-      required: false
+      - The value decreased
+      - The value increased
+      - The value stayed the same
+      - The calculation is always wrong
+      required: true
     - id: 9
-      name: change_type
-      label: What is the type of change
-      hint: null
-      type: select_one
-      options:
-      - Increase
-      - Decrease
-      required: false
-    - id: 10
-      name: increase_type
-      label: What is the type of increase
-      hint: null
-      type: select_one
-      options:
-      - Increase
-      - Decrease
-      required: false
-    - id: 11
-      name: decrease_type
-      label: What is the type of decrease
-      hint: null
-      type: select_one
-      options:
-      - Increase
-      - Decrease
-      required: false
-    - id: 12
-      name: percent_increase
-      label: What is the percent increase
-      hint: null
-      type: select_multiple
-      options:
-      - Increase
-      - Decrease
-      required: false
-    - id: 13
-      name: percent_decrease
-      label: What is the percent decrease
-      hint: null
-      type: select_multiple
-      options:
-      - Increase
-      - Decrease
-      required: false
-    - id: 14
-      name: correct_answer
-      label: What is the correct answer 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: submit_button
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: score
-      label: Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: date
-      label: Date
-      hint: null
+      name: quiz_date
+      label: Quiz Date
+      hint: Enter the date the quiz is taken.
       type: date
-      options: []
-      required: false
-    - id: 19
-      name: date_time
-      label: Date and Time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: note_2
-      label: Note 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: note_3
-      label: Note 3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: note_4
-      label: Note 4
-      hint: null
-      type: note
       options: []
       required: false

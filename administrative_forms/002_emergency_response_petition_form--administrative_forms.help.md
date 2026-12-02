@@ -1,29 +1,28 @@
-# emergency_response_petition_form - Help Guide
+# Emergency Response Community Petition — Help Guide
+
 ## Purpose
-The **emergency_response_petition_form** is a standardized form used to collect responses or expressions of support from individuals in response to an emergency situation. This form is designed to gather essential information from individuals, including their contact details and statement of support, which can be used for further actions or follow-up.
+The Emergency Response Community Petition collects signatures and messages from community members who want to show support for a specific emergency-related cause or request action from decision makers. It is used by organizers, advocacy groups, and local leaders to gather public backing in a consistent, verifiable way. The form captures who is signing, how they want to be involved, and an optional personal message.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-
-1. **Sign Petition**: On the first page, simply enter the number of signatures you are providing. This is a required field.
-2. **Enter Your Name**: On the next page, enter your name as it appears on your government-issued ID or driver's license. This is a required field.
-3. **Enter Your Email**: On the next page, enter your email address that you use to receive messages. This is a required field.
-4. **Enter Your Message**: On the next page, type a brief message expressing your support or response to the emergency situation. This is a required field.
-5. **Select Your Signature Type**: On the next page, select one or more options from the list to express your level of support or response. This is a required field.
-6. **Optional Date**: You can optionally enter a date to provide additional context about your response.
-7. **Optional Time**: You can optionally enter the time you are responding to provide additional context about your response.
+## How to Complete This Form
+1. Enter the petition topic or title so your signature is linked to the correct issue.
+2. Provide your full name and email address.
+3. Add your city or community, choose how you would like to support, and write an optional personal message.
+4. Enter the date and choose whether your name may appear publicly.
 
 ## Field-by-Field Explanation
-* **Sign Petition** (<number>): Enter the number of signatures you are providing.
-* **your_name** (<text>): Enter your name as it appears on your government-issued ID or driver's license.
-* **your_email** (<email>): Enter your email address that you use to receive messages.
-* **your_message** (<text>): Enter a brief message expressing your support or response to the emergency situation.
-* **sign_and_support** (select multiple): Select one or more options from the list to express your level of support or response.
-* **date** (<date>): Enter a date to provide additional context about your response (optional).
-* **time** (<time>): Enter a time to provide additional context about your response (optional).
+- **Petition Topic or Title** (`petition_topic`, text, required): The issue this signature supports (e.g., "Restore overnight emergency shelter on Main Street").
+- **Your Full Name** (`supporter_name`, text, required): Name as it will appear on the record; use your real name for the signature to count.
+- **Your Email Address** (`supporter_email`, email, required): For a confirmation and optional updates — not shared publicly.
+- **City or Community** (`location`, text, optional): Where you live or the community you represent.
+- **How Would You Like to Support?** (`support_level`, select_one, required): Sign only, sign and receive updates, sign and volunteer, or sign and share.
+- **Personal Message to Decision Makers** (`personal_message`, text, optional): In your own words, why this matters to you — keep it concise and respectful.
+- **Date** (`signature_date`, date, required): Date of your signature.
+- **Consent to Include My Name Publicly** (`consent_to_share`, select_one, required): Whether your name may appear on a public supporter list.
 
 ## Tips
-- Make sure to fill out all required fields to ensure your response is complete and accurate.
-- Be as detailed as possible when entering your message to provide a clear expression of your support or response.
-- If you have any additional comments or information, feel free to include them in your message.
-- Review your form carefully before submitting to ensure all required fields are filled out correctly.
+- One signature per person — do not submit on behalf of someone else.
+- If you choose "keep my name private," your message may still be shared in aggregate but your name will not be listed.
+- Keep personal messages factual and courteous; messages that name private individuals or include contact details may be withheld from the public record.
+
+## Before publishing
+Set the petition topic to your actual emergency or request and link the form only to that campaign — do not reuse a single form for unrelated issues. Explain clearly who will receive the signatures, how long they will be stored, and whether names will be published; honor the "keep my name private" choice end-to-end in any public display or export. Handle email addresses as personal data: state your privacy notice, do not add signers to unrelated mailing lists without separate consent, and provide a way to withdraw a signature. This form collects expressions of support and does not itself create a legal filing, official government petition, or guaranteed outcome — avoid language that promises a specific response from authorities.

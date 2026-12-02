@@ -1,96 +1,134 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: iv_therapy_intake_form
+    title: IV Therapy Intake Form
     pages:
     - id: 1
-      name: patient_information
-      label: patient_information
-      hint: null
-      type: text
+      name: intro
+      label: About This Intake Form
+      hint: Complete this form before your IV therapy session so the clinical team can review your information. Filling it out does not substitute for an in-person medical assessment.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_information
-      label: contact_info
-      hint: null
+      name: patient_full_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: infectious_disease
-      label: infectious_disease
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth. You must be an adult or have a guardian present to receive IV therapy.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: contact_email
+      label: Email Address
+      hint: Provide an email where the clinic can send appointment confirmations and follow-up information.
+      type: email
+      options: []
+      required: false
+    - id: 5
+      name: contact_phone
+      label: Phone Number
+      hint: Enter a phone number where the clinic can reach you about your appointment.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone to contact in case of an emergency during your session.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter a phone number for the emergency contact you named above.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: allergies
+      label: Allergies
+      hint: List all allergies you know of, including medication, food, and environmental allergies. Write "None known" if you have none.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: current_medications
+      label: Current Medications
+      hint: List every prescription and over-the-counter medication, supplement, or herbal product you currently take.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: medical_conditions
+      label: Medical Conditions
+      hint: List any ongoing medical conditions the clinical team should know about, such as heart, kidney, or blood disorders.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: infectious_disease_history
+      label: History of Infectious Disease
+      hint: Optional. Select any of these you have been diagnosed with recently. This information is kept confidential.
       type: select_multiple
       options:
       - Influenza
       - Pneumonia
       - Hepatitis
-      required: false
-    - id: 4
-      name: treatment_plan
-      label: treatment_plan
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: allergies
-      label: allergies
-      hint: null
-      type: select_one
-      options:
-      - Peanut allergy
-      - Pollen allergy
-      - Shellfish allergy
-      required: false
-    - id: 6
-      name: medical_history
-      label: medical_history
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: medical_history_additional
-      label: med_hx
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: medications
-      label: medications
-      hint: null
-      type: select_multiple
-      options:
-      - -ประก - 'Paxlo' - 'ประก'
       - Other
       required: false
-    - id: 9
-      name: medical_contact
-      label: medical_contact
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: next_steps
-      label: next_steps
-      hint: null
+    - id: 12
+      name: therapy_goal
+      label: Primary Goal for Your Session
+      hint: Choose the option that best describes what you hope to get from your IV therapy session.
       type: select_one
       options:
-      - Step one
-      - Step two
-      - Step three
+      - Hydration support
+      - Nutrient or vitamin infusion
+      - Recovery after travel or exertion
+      - Wellness and maintenance
+      - I am not sure
       required: false
-    - id: 11
-      name: consent
-      label: consent
-      hint: null
-      type: select_multiple
+    - id: 13
+      name: previous_iv_therapy
+      label: Previous IV Therapy
+      hint: Have you received IV therapy before at this or another clinic?
+      type: select_one
       options:
-      - Consent 1
-      - Consent 2
-      - Consent 3
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 14
+      name: consent
+      label: Consent to Review Information
+      hint: Select "I consent" to allow the clinical team to review the information you provide to determine whether an IV therapy session is appropriate for you.
+      type: select_one
+      options:
+      - I consent
+      - I do not consent
+      required: true
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else the clinical team should know before your session.
+      type: text
+      options: []
       required: false

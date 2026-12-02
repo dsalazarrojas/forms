@@ -1,82 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: Dog Training And Behavior Questionnaire
+    title: Dog Training and Behavior Questionnaire
     pages:
     - id: 1
-      name: user_input_page
-      label: User Input Page
-      hint: null
+      name: owner_name
+      label: Owner Name
+      hint: Full name of the primary owner or guardian
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: owner_email
+      label: Owner Email
+      hint: Best email for training follow up
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: owner_phone
+      label: Owner Phone
+      hint: Daytime phone for scheduling
       type: text
       options: []
       required: false
-    - id: 2
-      name: training_methods
-      label: Training Methods
-      hint: null
-      type: select_one
-      options:
-      - Agility
-      - Clicker Training
-      - Positive Reinforcement
-      required: true
-    - id: 3
-      name: training_goals
-      label: Training Goals
-      hint: null
-      type: select_multiple
-      options:
-      - Behavior Change
-      - Problem Solving
-      - Skill Development
-      required: true
     - id: 4
-      name: training_frequency
-      label: Training Frequency
-      hint: null
-      type: number
+      name: dog_name
+      label: Dog Name
+      hint: Name your dog responds to
+      type: text
       options: []
       required: true
     - id: 5
-      name: training_duration
-      label: Training Duration
-      hint: null
-      type: number
+      name: dog_age
+      label: Dog Age
+      hint: Age in years and months, for example 2 years 3 months
+      type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: dog_details
-      label: Dog Details
-      hint: null
+      name: dog_breed
+      label: Breed
+      hint: Breed or best description if mixed
       type: text
       options: []
       required: false
     - id: 7
-      name: owner_info
-      label: Owner Info
-      hint: null
-      type: text
-      options: []
+      name: training_methods_tried
+      label: Training Methods Previously Tried
+      hint: Select any approaches you have already used
+      type: select_multiple
+      options:
+      - Positive Reinforcement
+      - Clicker Training
+      - Obedience Classes
+      - Self Guided Videos or Books
+      - Previous Professional Trainer
+      - None Yet
       required: false
     - id: 8
-      name: owner_input_page
-      label: Owner Input Page
-      hint: null
+      name: training_goals
+      label: Primary Training Goals
+      hint: Select the main outcomes you are seeking
+      type: select_multiple
+      options:
+      - Basic Obedience
+      - Behavior Change
+      - Problem Solving for Specific Issues
+      - Skill Development or Sport
+      - Socialization With Dogs or People
+      - Other
+      required: true
+    - id: 9
+      name: behavior_concerns
+      label: Behavior Concerns
+      hint: Briefly describe any behaviors you would like to address
       type: text
       options: []
       required: false
-    - id: 9
-      name: training_plan
-      label: Training Plan
-      hint: A plan of the training that needs to be executed in order to address the
-        behavior issues.
-      type: text
-      options: []
-      required: true
     - id: 10
-      name: behavior_assessment
-      label: Behavior Assessment
-      hint: A description of the dog’s behavior and what needs to be addressed.
+      name: training_frequency
+      label: How Often Do You Train Per Week
+      hint: Average sessions per week you can realistically commit to
+      type: select_one
+      options:
+      - Less Than Once
+      - 1 to 2 Times
+      - 3 to 4 Times
+      - Daily
+      required: false
+    - id: 11
+      name: training_duration
+      label: Typical Session Length
+      hint: How long a typical training session lasts
+      type: select_one
+      options:
+      - Under 10 Minutes
+      - 10 to 20 Minutes
+      - 21 to 45 Minutes
+      - Over 45 Minutes
+      required: false
+    - id: 12
+      name: behavior_context
+      label: When Does the Behavior Most Often Occur
+      hint: Situations or triggers you have noticed
       type: text
       options: []
-      required: true
+      required: false
+    - id: 13
+      name: veterinary_history
+      label: Relevant Veterinary History
+      hint: Any medical issues, medications, or prior behavior referrals to share with the trainer
+      type: text
+      options: []
+      required: false

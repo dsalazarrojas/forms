@@ -1,48 +1,35 @@
-# Parking Fee Refund Form - Help Guide
+# Parking Fee Refund Form Help Guide
+
 ## Purpose
-This form is for customers to request a refund for an overpaid parking fee. If you have paid for parking but did not use it or were overcharged, you can submit this form to initiate the refund process.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+This form lets a customer request a refund for a parking fee they believe was paid incorrectly or overcharged. It is filled out by the customer who made the payment, and it collects the parking location, date, receipt number, and amount paid so the parking operator can locate the transaction. The customer also states how much they want refunded and why, so the request can be reviewed and approved or returned.
 
-1. **Parking Fee Refund Form**: This is the main form section where you can provide your name, phone number, and email address.
-2. **Parking Fee Refund Reason**: Select the reason why you are requesting a refund (e.g., "Yes" for overpaid parking fee).
-3. **Order Details**: Choose the order you are requesting a refund for from the list of options (e.g., "Order ID" or "Order Description").
-4. **Amount**: Enter the amount you are requesting a refund for.
-5. **Amount Refund**: Enter the amount you are requesting as a refund.
-6. **Payment Method**: Choose the payment method you used to pay for parking (e.g., "Card" or "Cash").
-7. **Business Details**: Provide the business name, phone number, email address, and address where the parking fee was paid.
-8. **Business Name**: Enter the name of the business where you paid for parking.
-9. **Business Phone**: Enter the phone number of the business where you paid for parking.
-10. **Business Email**: Enter the email address of the business where you paid for parking.
-11. **Business Address**: Enter the address of the business where you paid for parking.
-12. **Business City**: Enter the city of the business where you paid for parking.
-13. **Business State**: Enter the state of the business where you paid for parking.
-14. **Business Zip**: Enter the zip code of the business where you paid for parking.
-15. **Business Country**: Enter the country of the business where you paid for parking.
-16. **Order ID**: Enter the order ID of the parking fee you are requesting a refund for.
-17. **Business Details**: Provide any additional information about the business where you paid for parking.
-18. **Parking Fee Refund Reason**: Enter the reason why you are requesting a refund for the parking fee.
-19. **Amount Refund Reason**: Enter the reason why you are requesting a refund for the amount.
+## How to complete this form
 
-## Field-by-Field Explanation
+1. Enter your name, email, and optional phone number so the refund team can confirm the payment and reply to you.
+2. Give the parking location, the date and time you parked, and the receipt or order number from your payment confirmation. This is what the operator uses to find your transaction.
+3. Enter the amount you actually paid, then the amount you want refunded.
+4. Choose how you paid and select the reason for the refund. If you choose a reason like "Machine Would Not Accept Payment," add a short explanation in the Reason Details field.
+5. Review your details and submit. Keep your receipt handy in case the team asks for it.
 
-* **Parking Fee Refund Form** (1): Enter your name, phone number, and email address for contact purposes.
-* **Parking Fee Refund Reason** (2): Select the reason why you are requesting a refund.
-* **Order Details** (8): Choose the order you are requesting a refund for.
-* **Amount** (9): Enter the amount you are requesting as a refund.
-* **Amount Refund** (10): Enter the amount you are requesting a refund for.
-* **Payment Method** (11): Choose the payment method you used to pay for parking.
-* **Business Details** (12): Provide any additional information about the business where you paid for parking.
-* **Business Name** (13): Enter the name of the business where you paid for parking.
-* **Business Phone** (14): Enter the phone number of the business where you paid for parking.
-* **Business Email** (15): Enter the email address of the business where you paid for parking.
-* **Business Address** (16): Enter the address of the business where you paid for parking.
-* **Business City** (17): Enter the city of the business where you paid for parking.
-* **Business State** (18): Enter the state of the business where you paid for parking.
-* **Business Zip** (19): Enter the zip code of the business where you paid for parking.
-* **Business Country** (20): Enter the country of the business where you paid for parking.
-* **Order ID** (21): Enter the order ID of the parking fee you are requesting a refund for.
-* **Business Details** (22): Provide any additional information about the business where you paid for parking.
-* **Parking Fee Refund Reason** (23): Enter the reason why you are requesting a refund for the parking fee.
-* **Amount Refund Reason** (24): Enter the reason why you are requesting a refund for the amount.
+## Field-by-field explanation
+
+- **Customer Name** (`customer_name`): The full name of the person who paid the parking fee.
+- **Customer Email** (`customer_email`): Where the refund confirmation and updates are sent.
+- **Customer Phone** (`customer_phone`): Optional, used only if the team needs to verify payment details.
+- **Parking Location** (`parking_location`): The name or address of the facility where you paid.
+- **Parking Date / Time** (`parking_date` / `parking_time`): When you parked. The time is optional if you do not remember it exactly.
+- **Receipt or Order Number** (`receipt_number`): The number on your payment confirmation, ticket, or order.
+- **Amount Paid** (`amount_paid`): What you were charged, in your local currency.
+- **Amount Requested for Refund** (`refund_amount`): How much of that charge you want back. This is usually equal to or less than the amount paid.
+- **Payment Method Used** (`payment_method`): How the fee was paid, which affects how the refund is returned.
+- **Reason for Refund** (`refund_reason`): The main reason for the request, chosen from the list.
+- **Reason Details** (`refund_reason_details`): A short explanation of what happened.
+- **Additional Comments** (`comments`): Anything else the refund team should know.
+
+## Before publishing
+
+- Make sure the parking location list or free-text field matches your actual facilities, and update the refund reasons so they reflect the situations your customers genuinely report.
+- State how long a refund review takes and how the money is returned (same method as payment, or a store credit) so customers know what to expect.
+- Refunds involve payment details, so confirm with your payments or finance team how long card and cash refunds take in your region. This template does not make your refund process compliant with card scheme or consumer-protection rules on its own.
+- Tell customers to keep their receipt, and consider requiring the receipt number to prevent fraudulent refund requests.

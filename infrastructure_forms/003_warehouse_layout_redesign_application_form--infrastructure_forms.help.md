@@ -1,50 +1,45 @@
-# warehouse_layout_redesign_application_form - Help Guide
+# Warehouse Layout Redesign Application - Help Guide
 ## Purpose
-The purpose of this form is to gather feedback, issues, and improvements from users to enhance the design of a warehouse layout.
+This form is used by warehouse managers, operations leads, and facilities staff to apply for a redesign of their warehouse layout. It collects the applicant's contact details, the warehouse being proposed, the problems with the current layout, the goals of the redesign, and any supporting plans or documents. The operations or engineering team reviews the completed applications to decide which redesigns to approve and schedule.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To complete this form, please follow these steps:
 
-1. Review the form's pages and fields to understand what information is being requested.
-2. Provide your feedback and suggestions for each section, being as detailed as possible.
-3. Select the relevant issues and improvements that apply to your experience with the warehouse layout.
-4. Upload any relevant documents, images, or files to support your suggestions.
-5. Provide any additional comments or thoughts you have about the warehouse layout.
+1. Enter your name and email address so the redesign team can contact you.
+2. Identify the warehouse in **Warehouse Name and Location** and, if your organization uses one, the **Warehouse ID**.
+3. Select all current problems in **Current Layout Issues** and describe them in **Issue Details**.
+4. Choose the outcomes you want in **Redesign Goals** and explain how success will be measured in **Goal Details**.
+5. Select the kinds of changes you are proposing in **Proposed Improvements** and describe them, including any budget or downtime constraints, in **Improvement Details**.
+6. Attach a copy of the current floor plan and photos of the affected areas if you have them.
+7. Describe the proposed new layout and its expected timeline in the last two sections, and add anything else the team should know in **Additional Comments**.
 
 ## Field-by-Field Explanation
 
-- **Warehouse Details** (`warehouse_details`, `text`, required: false): Enter a brief description of the warehouse, including its name, location, and any other relevant details.
-- **Layout Issues** (`layout_issues`, `select_multiple`, required: false): Select the issues you've encountered with the current warehouse layout. You can choose one or more options that apply to your experience.
-    - issue 1: ...
-    - issue 2: ...
-    - issue 3: ...
-- **Goals** (`goals`, `select_one`, required: false): Select the primary goal you'd like to achieve with the redesigned warehouse layout.
-    - goal 1: ...
-    - goal 2: ...
-    - goal 3: ...
-- **Required Improvements** (`required_improvements`, `select_multiple`, required: false): Choose the improvements that would significantly impact the redesign of the warehouse layout. You can select one or more options that apply to your experience.
-    - improvement 1: ...
-    - improvement 2: ...
-    - improvement 3: ...
-- **Uploaded Documents** (`uploaded_documents`, `text`, required: false): You can upload any relevant documents that support your suggestions. Please note that file size and type might be restricted.
-- **Uploaded Images** (`uploaded_images`, `text`, required: false): You can upload any relevant images that support your suggestions. Please note that file size and type might be restricted.
-- **File Upload** (`file_upload`, `text`, required: false): This field might be used for uploading files related to your suggestions. Please note that file size and type might be restricted.
-- **File Upload 2** (`file_upload_2`, `text`, required: false): This field might be used for uploading files related to your suggestions. Please note that file size and type might be restricted.
-- **Additional Comments** (`additional_comments`, `text`, required: false): Provide any additional comments or thoughts you have about the warehouse layout.
-- **Warehouse ID** (`warehouse_id`, `number`, required: false): Enter the warehouse ID, if applicable.
-- **Layout Design** (`layout_design`, `text`, required: false): Describe your ideal layout design for the warehouse.
-- **Layout Issues Details** (`layout_issues_details`, `text`, required: false): Provide detailed explanations for the selected layout issues.
-- **Goals Details** (`goals_details`, `text`, required: false): Describe your primary goal for the redesigned warehouse layout.
-- **Required Improvements Details** (`required_improvements_details`, `text`, required: false): Provide detailed explanations for the selected required improvements.
-- **Additional Comments 2** (`additional_comments_2`, `text`, required: false): Provide any additional comments or thoughts you have about the warehouse layout.
-- **Uploaded File** (`uploaded_file`, `text`, required: false): You can upload a file to support your suggestions. Please note that file size and type might be restricted.
-- **Uploaded Image** (`uploaded_image`, `text`, required: false): You can upload an image to support your suggestions. Please note that file size and type might be restricted.
-- **Uploaded File 2** (`uploaded_file_2`, `text`, required: false): This field might be used for uploading files related to your suggestions. Please note that file size and type might be restricted.
-- **Uploaded Document** (`uploaded_document`, `text`, required: false): You can upload a document to support your suggestions. Please note that file size and type might be restricted.
-- **Additional Comments 3** (`additional_comments_3`, `text`, required: false): Provide any additional comments or thoughts you have about the warehouse layout.
-- **Warehouse Layout** (`warehouse_layout`, `note`, required: false): Describe your vision for the future warehouse layout. This field is a note field and can be used to provide any additional information.
-- **Email** (`email`, `email`, required: false): Provide your email address for any follow-up communication. 
+- **Applicant Name**: The person submitting the application, so the team knows who to contact.
+- **Email Address**: Where updates and decisions about the application are sent.
+- **Warehouse Name and Location**: The site being redesigned; use the name or site code your organization recognizes.
+- **Warehouse ID**: An internal identifier if your organization assigns one.
+- **Current Layout Issues**: The specific problems with today's layout that justify the redesign.
+- **Issue Details**: More context on each selected issue, such as the aisles or zones affected.
+- **Redesign Goals**: The measurable outcomes the new layout should deliver.
+- **Goal Details**: What success looks like, such as target throughput or storage gains.
+- **Proposed Improvements**: The types of physical or process changes under consideration.
+- **Improvement Details**: The specifics of each change and any limits (budget, downtime, approvals).
+- **Current Floor Plan**: A copy of the existing layout diagram, if available.
+- **Warehouse Photos**: Images of the affected areas to help the review team understand the space.
+- **Proposed Layout Description**: Your vision for the new arrangement, including flow and zone placement.
+- **Expected Timeline**: When the work should happen and any deadline that drives it.
+- **Additional Comments**: Anything else that affects the request.
 
-Note: Since the form's purpose and fields are not entirely clear, this help guide provides an understanding based on the available information. It's recommended to verify with the internal team for any further clarification. 
+## Tips
 
-Please let me know if this meets your expectations.
+- Be specific about where problems occur (aisle, zone, or dock door numbers) so the review team can picture the space.
+- Tie each goal to a number - for example, "cut average pick time by 20%" - to make the case clearer.
+- Label uploaded files with the warehouse name so reviewers can match them to the right application.
+
+## Before Publishing
+
+- **Safety and compliance review**: A warehouse layout change can affect emergency exits, fire-code clearances, racking load ratings, and loading dock safety. Make sure a qualified person reviews the final layout for regulatory compliance before any work begins - this form requests a redesign, it does not approve or certify one.
+- **Review workflow**: Decide who reviews submissions and how decisions are tracked before you publish. Add the approval path to the description of **Proposed Improvements** if your team needs it.
+- **File handling**: The floor-plan and photo fields describe attachments but do not enforce file size or type limits. Confirm your upload settings accept the files you expect and that reviewers can open them.
+- **Internal use only**: This is an internal application form. Restrict access to the responses so floor-plan and operational data does not leave the organization.

@@ -1,41 +1,39 @@
-# equipment_operator_support_contact_form - Help Guide
-## Purpose
+# Equipment Operator Support Contact Form - Help Guide
 
-This form is designed to collect operator contact information and equipment details for support purposes. Fill out this form to request support from the equipment management team.
+## Purpose
+Equipment operators use this form to report a machine problem and request help from the equipment management team. It captures who is reporting the issue, which machine is affected and where it sits, how bad the situation is, and how the operator wants to be contacted back. The goal is to get the right technician dispatched with the right context on the first attempt, instead of a chain of callback emails.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Enter the operator's information, including their contact name, email, and phone number.
-2. Provide details about the equipment, including its type, location, and condition.
-3. Specify the level of urgency for the support request.
-4. Select the type of support requested (phone, text, email, or other).
-5. Attach any relevant files or documents.
+1. Enter your name, email, and optionally a phone number and preferred contact method.
+2. Identify the equipment: asset tag if there is one, type, make/model, and its location.
+3. Select the machine's current condition — from "running but showing a problem" to "unsafe to operate".
+4. Rate the urgency honestly; "Critical" is reserved for safety risks or total work stoppages.
+5. Describe the problem: symptoms, when they started, error codes, and what you were doing when it happened.
+6. List photo or file references if you captured evidence of the fault.
 
 ## Field-by-Field Explanation
+* **Your name** (`operator_name`, text, required): Who is reporting the problem, so follow-up questions go to the person who saw it.
+* **Email address** (`contact_email`, email, required): Where status updates about your request are sent.
+* **Phone number** (`contact_number`, text, optional): Lets the team call when a quick conversation beats email ping-pong.
+* **Preferred contact method** (`preferred_contact_method`, select_one, optional): Tells the team whether to call, text, or email first.
+* **Best time to reach you** (`best_time_to_reach`, text, optional): Your available window, especially useful across shifts.
+* **Equipment ID or asset tag** (`equipment_id`, text, optional): The number stamped on the machine that ties this report to its service history.
+* **Equipment type** (`equipment_type`, text, required): The kind of machine — forklift, excavator, conveyor, and so on.
+* **Equipment make and model** (`equipment_name`, text, optional): Helps the dispatcher bring the right parts and manuals.
+* **Where the equipment is located** (`equipment_location`, text, required): Site, building, or area so nobody wastes a trip searching for the unit.
+* **Current equipment condition** (`equipment_condition`, select_one, required): Whether the machine runs with issues, partially works, is down entirely, or is unsafe.
+* **How urgent is this?** (`urgency_level`, select_one, required): Sets response priority — reserve "Critical" for genuine safety risks.
+* **Describe the problem** (`support_description`, text, required): The substance of the request: symptoms, onset, error codes, and circumstances.
+* **Photo or file references** (`attachment_reference`, text, optional): Filenames of any photos or documents you're sending alongside this request.
 
-* **Operator Info**: Enter the operator's name, email, and phone number to ensure we can contact them about the support request.
-* **Equipment Info**: Enter details about the equipment, including its type, location, and condition, to help the support team understand the context of the request.
-* **Support Type**: Choose how you would like to be contacted (phone, text, email, or other).
-* **Urgency Level**: Indicate the level of urgency for the support request (High, Low).
-* **File Upload 1-5**: Attach any relevant files or documents to support your request.
-* **Support Type Options**: Select multiple methods for how you would like to be contacted (phone, text, email, or other).
-* **Equipment ID**: Enter the ID number of the equipment, if applicable.
-* **Contact Number**: Enter the phone number to contact you at.
-* **Contact Email**: Enter your email address where you can be reached.
-* **Contact Name**: Enter your name for the support team to address you by.
-* **Support Details**: Enter any additional details about the support request.
-* **File Upload 3-5**: Attach any additional files or documents to support your request.
-* **Support Details 2**: Enter any additional details about the support request.
-* **Operator Name**: Enter your name or the name of the operator requesting support.
-* **Operator Contact**: Enter your phone number or email where you can be reached.
-* **Equipment Name**: Enter the name of the equipment, if applicable.
-* **Equipment Location**: Enter the location of the equipment, if applicable.
-* **Equipment Type**: Enter the type of equipment, if applicable.
-* **Support Type 2**: Enter the type of support requested, if different from the initial selection.
-* **Support Description**: Enter a brief description of the support request.
-* **Equipment Condition**: Enter the condition of the equipment, if applicable.
-* **Support Details 3**: Enter any additional details about the support request.
+## Tips
+* Report from where you can see the machine's display — error codes in your description cut diagnosis time significantly.
+* If the equipment is unsafe to operate, tag it out according to your site's lockout procedure before filling in anything else.
+* One form per machine problem keeps triage clean; don't bundle unrelated faults.
+* Check the box "unsafe to operate" rather than downplaying a hazard — no deadline is worth an incident.
 
-Note: All fields are optional, but providing as much information as possible will help the support team better assist you with your request.
+## Before publishing
+* Confirm the urgency tiers map to your organization's actual dispatch priorities before rolling this out.
+* Decide whether photos should be mandatory for "Unsafe to operate" reports; currently they are optional references only.
+* Route submissions to a monitored inbox or queue — a support form nobody checks erodes trust fast.
+* If your equipment carries warranty terms requiring authorized-service reports, note that this internal form does not replace those vendor processes.

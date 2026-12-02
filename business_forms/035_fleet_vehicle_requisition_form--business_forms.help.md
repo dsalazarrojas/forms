@@ -1,59 +1,29 @@
-# fleet_vehicle_requisition_form - Help Guide
+# Fleet Vehicle Requisition Form - Help Guide
+
 ## Purpose
-This form is used to collect information for a fleet vehicle requisition, which is a request for a vehicle to be added to a company's fleet.
+
+The Fleet Vehicle Requisition Form lets employees request a company vehicle for business use, whether for a one-time trip or a longer assignment. It is used by staff who need transportation and by managers and fleet coordinators who review, approve, and assign vehicles. The form collects who is requesting the vehicle, what type is needed, why it is needed, when it is needed, and who must approve it.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the company name in the "Company Name" field.
-2. Provide the contact person's first name in the "Contact First Name" field.
-3. Enter the contact person's last name in the "Contact Last Name" field.
-4. Enter the contact person's email address in the "Contact Email" field.
-5. Enter the contact person's phone number in the "Contact Phone" field.
-6. Select the type of vehicle required in the "Vehicle Type" field.
-7. Choose the year of the vehicle in the "Vehicle Year" field.
-8. Enter the make of the vehicle in the "Vehicle Make" field.
-9. Enter the model of the vehicle in the "Vehicle Model" field.
-10. Enter the color of the vehicle in the "Vehicle Color" field.
-11. Enter the purpose of the request in the "Purpose of Request" field.
-12. Enter the department responsible for the vehicle in the "Department" field.
-13. Enter the team leader's name in the "Team Leader" field.
-14. Enter the manager's name in the "Manager Name" field.
-15. Enter the manager's email address in the "Manager Email" field.
-16. Enter the manager's phone number in the "Manager Phone" field.
-17. Enter the department's budget in the "Department Budget" field.
-18. Choose whether the vehicle is approved or not in the "Approved By" field.
-19. Enter any additional remarks in the "Remarks" field.
-20. Enter the date and time of submission in the "Date" and "Time" fields, respectively.
-21. Enter any additional information in the "Date Range" field.
-22. Provide any comments or notes in the "Comments" field.
-23. Choose whether the form has been submitted or not in the "Submitted By" field.
-24. Choose whether the form has been submitted or not in the "Submitted On" field.
+Enter your name, email, phone, and department. Select the vehicle type and note any make or model preference. Describe the business purpose, the date you need the vehicle, and how long you need it, adding return details if applicable. Enter your approving manager's name and email, add any extra comments, and submit for review.
 
 ## Field-by-Field Explanation
 
-* **Company Name**: Enter the name of the company.
-* **Contact First Name**: Enter the first name of the contact person.
-* **Contact Last Name**: Enter the last name of the contact person.
-* **Contact Email**: Enter the email address of the contact person.
-* **Contact Phone**: Enter the phone number of the contact person.
-* **Vehicle Type**: Choose the type of vehicle required (Sedan, SUV, Truck).
-* **Vehicle Year**: Choose the year of the vehicle (2018, 2019, 2020, 2021, 2022).
-* **Vehicle Make**: Enter the make of the vehicle.
-* **Vehicle Model**: Enter the model of the vehicle.
-* **Vehicle Color**: Enter the color of the vehicle.
-* **Purpose of Request**: Enter the purpose of the request.
-* **Department**: Enter the department responsible for the vehicle.
-* **Team Leader**: Enter the team leader's name.
-* **Manager Name**: Enter the manager's name.
-* **Manager Email**: Enter the manager's email address.
-* **Manager Phone**: Enter the manager's phone number.
-* **Department Budget**: Enter the department's budget.
-* **Approved By**: Choose whether the vehicle is approved or not.
-* **Remarks**: Enter any additional remarks.
-* **Date**: Enter the date of submission.
-* **Time**: Enter the time of submission.
-* **Date Range**: Enter any additional information about the date range.
-* **Comments**: Provide any comments or notes.
-* **Submitted By**: Choose whether the form has been submitted or not.
-* **Submitted On**: Choose whether the form has been submitted or not.
+- **Requester Name** (`requester_name`, text, required): Enter the full name of the person submitting this request.
+- **Requester Email** (`requester_email`, email, required): Enter the email where approval updates should be sent.
+- **Requester Phone** (`requester_phone`, text, optional): Enter a phone number where you can be reached about this request.
+- **Department** (`department`, text, required): Enter the department that will use the vehicle.
+- **Vehicle Type Requested** (`vehicle_type`, select one, required): Select the type of vehicle you need — sedan, SUV, pickup, van, or other.
+- **Preferred Make and Model** (`vehicle_make_model`, text, optional): Enter the preferred make and model, or write "No preference".
+- **Purpose and Business Justification** (`purpose_of_request`, text, required): Explain why the vehicle is needed and how it will be used.
+- **Date Needed** (`needed_date`, date, required): Select the date by which the vehicle is needed.
+- **Duration Needed** (`duration_needed`, select one, required): Select how long the vehicle is needed — one-time, short-term, long-term, or permanent.
+- **Duration Details** (`duration_details`, text, optional): If one-time or short-term, enter the return date or date range.
+- **Approving Manager Name** (`manager_name`, text, required): Enter the name of the manager who must approve this request.
+- **Approving Manager Email** (`manager_email`, email, required): Enter the manager's email for the approval notification.
+- **Additional Comments** (`additional_comments`, text, optional): Add any other details, such as accessibility needs or equipment to be carried.
+
+## Before Publishing
+
+Clarify the approval workflow — submitting this form is a request, not an automatic approval or reservation, and fleet availability, licensing, and insurance must be confirmed separately. Remove or customize vehicle types to match your actual fleet and note any driver-license or age requirements. Do not use this form to collect driver-license numbers or insurance IDs unless you have a secure handling process. Set expectations for how quickly requests are reviewed.

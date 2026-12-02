@@ -1,59 +1,42 @@
 # Lead Based Paint Disclosure Form - Help Guide
 ## Purpose
-The Lead Based Paint Disclosure Form is a mandatory form used to collect information about the presence or absence of lead-based paint on a property. The form helps to:
-
-* Inform buyers and sellers about the potential risks associated with lead-based paint
-* Ensure that all parties involved in the sale are aware of the necessary procedures to be followed
-* Record the disclosure of lead-based paint information
+This form records the disclosure of known lead-based paint information for a residential property being sold or leased. Sellers or landlords use it to identify whether they know of lead-based paint in the home, whether any inspection or risk-assessment reports exist, and to confirm the required pamphlet about lead hazards was given to the buyer or tenant. Buyers and tenants sign to acknowledge they received the disclosure. The form is the compliance record that must accompany the sale or long-term lease of housing built before 1978.
 
 ## How To Complete This Form
-1. Fill out the Home Information page with the following:
-	* Enter the address of the property
-	* Select the type of property (e.g. single-family home, condominium, etc.)
-2. For the Lead Paint Information page:
-	* Choose one of the options to indicate the presence or absence of lead-based paint
-3. On the Contact Information page:
-	* Enter your contact information (name, phone number, email, etc.)
-4. On the Agreement page:
-	* Select the agreement option that applies to your situation
-5. Sign and date the form to indicate your acceptance of the agreement
+1. Enter the full address of the property on the **Property Address** field.
+2. Enter the **Year the Home Was Built** — homes built before 1978 are the residences covered by federal lead disclosure rules.
+3. For **Has the Property Been Evaluated for Lead-Based Paint?**, choose the answer that matches any written records the seller or landlord holds, using "No knowledge either way" only when that is honestly the situation.
+4. For **Are Any Lead Inspection Reports on File?**, select whether a written lead inspection or risk-assessment report exists and whether a copy is being provided.
+5. Confirm whether the **EPA lead pamphlet** was handed to the buyer or tenant during the transaction.
+6. Enter the legal names of the seller or landlord, the buyer or tenant, and any real-estate agent involved.
+7. Draw the signatures and date, to close the disclosure; the owner signs to confirm their disclosure, the buyer or tenant signs to confirm receipt.
+8. Note in the **Agent Disclosure** field whether an involved agent was informed of their own obligation, and finish any loose ends in **Additional Comments**.
 
 ## Field-by-Field Explanation
-### Home Information
-* **Home Information** (`id: 1`, `name: home_info`, `type: text`, required: true): Enter the address of the property.
 
-### Lead Paint Information
-* **Lead Paint Information** (`id: 2`, `name: lead_paint_info`, `type: select_one`, required: true): Choose one of the options to indicate the presence or absence of lead-based paint.
+* **Property Address** (`property_address`, text): The full address of the property being transferred.
+* **Year Home Was Built** (`construction_year`, number): Built before or around 1978 indicates the property is the type of housing covered by lead paint disclosure requirements.
+* **Has the Property Been Evaluated for Lead-Based Paint?** (`lead_evaluation_known`, select_one): Describes the seller or landlord's knowledge, including not knowing and never having it evaluated.
+* **Are There Lead Inspection Reports on File?** (`lead_reports_available`, select_one): Whether a written lead inspection or risk-assessment report exists and how it is shared.
+* **EPA Lead Pamphlet** (`disclosure_pamphlet`, select_one): Records that the required federal lead hazard pamphlet was provided to the buyer.
+* **Seller or Landlord Legal Name** (`seller_name`, text): The person or company making the disclosure.
+* **Buyer or Tenant Legal Name** (`buyer_name`, text): The party receiving the disclosure.
+* **Sales Agent Name** (`agent_name`, text, optional): The real-estate agent involved, if any.
+* **Signature Date** (`signature_date`, date): When the disclosure was signed.
+* **Seller or Landlord Signature** (`seller_signature`, text): The owner's statement that the disclosure is what they know.
+* **Buyer or Tenant Signature** (`buyer_signature`, text): The buyer/tenant's acknowledgment that they received the disclosure.
+* **Agent Disclosure** (`agent_disclosure`, select_one, optional): States whether an agent involved in the deal was advised of disclosure obligations.
+* **Additional Information** (`additional_comments`, note): Space for any other relevant notes.
 
-### Contact Information
-* **Contact Information** (`id: 3`, `name: contact_info`, `type: text`, required: true): Enter your contact information (name, phone number, email, etc.).
+## Tips
 
-### Homebuyers Information
-* **Homebuyers Information** (`id: 4`, `name: homebuyers_info`, `type: select_multiple`, required: false): Select all options that apply to you. (Note: This field is not required but provides additional information about the homebuyers.)
+* Complete the form truthfully using current knowledge — do not mark "no lead" unless there is a real lead inspection or risk assessment to back it up.
+* Keep a signed copy for each party; the disclosure normally stays part of the contract and is not released until closing.
+* If you are unsure whether the property falls under the disclosure requirement, ask a real estate attorney or the local department of housing before assuming it applies.
 
-### Additional Information
-* **Additional Information** (`id: 5`, `name: additional_info`, `type: note`, required: false): You may enter any additional information that is relevant to the disclosure of lead-based paint.
+## Before publishing
 
-### Lead-Based Paint Disclosure
-* **Lead-Based Paint Disclosure** (`id: 6`, `name: lead_based_paint_disclosure`, `type: note`, required: false): This field is not visible, as it's a note type field.
-
-### Agreement
-* **Agreement** (`id: 7`, `name: agreement`, `type: select_one`, required: true): Select the agreement option that applies to your situation.
-
-### Signature
-* **Signature** (`id: 8`, `name: signature`, `type: text`, required: true): Sign and date the form to indicate your acceptance of the agreement.
-
-### Additional Information
-* **Additional Information** (`id: 9`, `name: additional_info`, `type: select_multiple`, required: false): Select all options that apply to provide additional information.
-
-### Lead-Based Paint Disclosure
-* **Lead-Based Paint Disclosure** (`id: 10`, `name: lead_based_paint_disclosure`, `type: text`, required: false): This field is not visible, as it's a note type field.
-
-### Signature
-* **Signature** (`id: 11`, `name: signature`, `type: text`, required: false): This field is not visible, as it's a note type field.
-
-### Additional Information
-* **Additional Information** (`id: 12`, `name: additional_info`, `type: note`, required: false): You may enter any additional information that is relevant to the disclosure of lead-based paint.
-
-### Contact Information
-* **Contact Information** (`id: 13`, `name: contact_info`, `type: select_multiple`, required: false): Select all options that apply to you. (Note: This field is not visible, as it's a note type field.)
+* Verify the current federal rules and any state or local requirements for your jurisdiction, and use the form only for the residences it is meant to cover (typically homes built before 1978). Make the options in the dropdowns match the real disclosures you expect to see.
+* Never imply that filling out this form by itself makes the sale or lease compliant — compliance depends on the transaction following the local and federal rules, and rules can change.
+* Keep the buyer and seller personal information private; this form should only be handled among the individuals involved in the transaction.
+* If a state or agency publishes an official lead disclosure form, prefer that form and its required wording over this template.

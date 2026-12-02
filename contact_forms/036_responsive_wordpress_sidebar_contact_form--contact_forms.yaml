@@ -1,68 +1,51 @@
 inputSchema:
   type: object
   properties:
-    title: responsive-wordpress-sidebar-contact-form
+    title: WordPress Sidebar Contact Form
     pages:
     - id: 1
-      name: user_name
-      label: User Name
-      hint: null
-      type: text
+      name: sidebar_note
+      label: Quick Contact Note
+      hint: Quick question, bug, or feedback? Send it here — we'll reply by email.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: user_email
-      label: User Email
-      hint: null
-      type: email
+      name: user_name
+      label: Your Name
+      hint: So the reply isn't addressed to "Hi there."
+      type: text
       options: []
       required: true
     - id: 3
-      name: user_message
-      label: Message
-      hint: null
-      type: note
+      name: user_email
+      label: Your Email
+      hint: The only way we can answer; typos mean silence.
+      type: email
       options: []
       required: true
     - id: 4
-      name: user_phone
-      label: Phone
-      hint: null
+      name: inquiry_reason
+      label: What's This About?
+      hint: Optional routing help. Pick whatever's closest when unsure.
+      type: select_one
+      options:
+      - General question
+      - Feedback about the site
+      - Support or bug report
+      - Business or partnership
+      required: false
+    - id: 5
+      name: user_message
+      label: Your Message
+      hint: What you want to say. Error messages, post links, or order numbers belong here.
       type: text
       options: []
       required: true
-    - id: 5
-      name: user_select_one
-      label: Select One
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
     - id: 6
-      name: user_select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: true
-    - id: 7
-      name: user_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: field_8
-      label: Field 8
-      hint: null
+      name: user_phone
+      label: Phone Number
+      hint: Skip it unless you prefer calls.
       type: text
       options: []
       required: false

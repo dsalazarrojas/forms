@@ -1,74 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: fresno_grizzlies_baseball_camp
+    title: Fresno Grizzlies Youth Baseball Camp Registration
     pages:
     - id: 1
-      name: form_1
-      label: parent_given_form
-      hint: null
-      type: select_multiple
+      name: camper_full_name
+      label: Camper's Full Name
+      hint: Your child's full name as it should appear on the camp roster and daily
+        name badge.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: camper_date_of_birth
+      label: Camper's Date Of Birth
+      hint: Used to place your child in the correct age division for drills and games.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: parent_guardian_name
+      label: Parent Or Guardian Name
+      hint: The adult completing this registration who signs the waiver and serves
+        as the primary point of contact.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: contact_number
+      label: Contact Phone Number
+      hint: The best number to reach you at during camp hours if there is a schedule
+        change or an injury.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: email_address
+      label: Email Address
+      hint: Where we will send your registration confirmation, the weekly schedule,
+        and any weather cancellations.
+      type: email
+      options: []
+      required: true
+    - id: 6
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How we should try to reach you first when something comes up during the
+        camp day.
+      type: select_one
+      options:
+      - Phone call
+      - Text message
+      - Email
+      required: false
+    - id: 7
+      name: medical_conditions
+      label: Medical Conditions And Allergies
+      hint: Anything coaching staff should know about, such as asthma, allergies,
+        or a recent injury. Write None if there is nothing to share.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: has_health_insurance
+      label: Does Your Child Have Health Insurance?
+      hint: A yes or no is enough. This is only used to speed things up if emergency
+        care is ever needed.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 2
-      name: form_2
-      label: medical_history
-      hint: Please list any medical conditions that may affect your child's ability
-        to participate in the camp.
+    - id: 9
+      name: emergency_contact_name_and_phone
+      label: Emergency Contact Name And Phone
+      hint: An adult other than the signing parent who is reachable during camp hours
+        and authorized to pick up your child.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: form_3
-      label: medical_insurance
-      hint: null
+      required: true
+    - id: 10
+      name: waiver_acknowledged
+      label: Liability Waiver Signed?
+      hint: Confirm that you have read and signed the camp liability waiver. Campers
+        cannot take the field until a signed waiver is on file.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 4
-      name: form_4
-      label: emergency_contact
-      hint: null
-      type: select_multiple
-      options:
-      - Parent 1
-      - Parent 2
-      - Parent 3
-      required: false
-    - id: 5
-      name: form_5
-      label: contact_information
-      hint: null
-      type: select_one
-      options:
-      - Home
-      - Work
-      - Other
-      required: false
-    - id: 6
-      name: form_6
-      label: contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: form_7
-      label: email_address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: form_8
-      label: waiver
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true

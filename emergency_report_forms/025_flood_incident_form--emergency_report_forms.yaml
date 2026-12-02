@@ -1,201 +1,134 @@
 inputSchema:
   type: object
   properties:
-    title: flood_incident_form
+    title: Flood Incident Report Form
     pages:
     - id: 1
       name: incident_location
       label: Incident Location
-      hint: null
+      hint: Enter the address, road, or landmark where the flooding is occurring.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Select the date the flooding started.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: Select the time the flooding was first observed.
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
-      name: incident_description
-      label: Incident Description
-      hint: Provide a brief description of the incident
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: flood_type
-      label: Flood Type
-      hint: null
+      label: Type of Flooding
+      hint: Select every type of flooding that applies.
       type: select_multiple
       options:
-      - Flood
-      - Landslide
-      - Storm Surge
-      - Tsunami
-      - Coastal Erosion
-      - Dam Failure
-      - Dam Breach
-      - Inland Flood
-      - Overflow of a Dam
-      - Overflow of a Lake or Reservoir
-      - Overflow of a River
-      - Overflow of a Canal
-      - Overflow of a Pond
-      - Overflow of a Sewer
-      - Overflow of a Levee
-      - Overflow of a Culvert
-      - Overflow of a Dam/Barrage
-      - Overflow of a Reservoir
-      - Overflow of an Impoundment
-      - Overflow of a Lake/Reservoir
-      - Overflow of a Pond/Sinkhole
+      - River or stream overflow
+      - Flash flood
+      - Storm surge
+      - Coastal flooding
+      - Sewer or drain backup
+      - Dam or levee overflow
+      - Groundwater flooding
+      - Other
       required: true
-    - id: 6
-      name: affected_area
-      label: Affected Area
-      hint: null
-      type: text
+    - id: 5
+      name: flood_level
+      label: Approximate Water Depth
+      hint: Optional. Enter the approximate depth of the water in feet or meters if you can estimate it.
+      type: number
       options: []
       required: false
+    - id: 6
+      name: severity
+      label: Severity
+      hint: Select how severe the flooding appears to be.
+      type: select_one
+      options:
+      - Minor
+      - Moderate
+      - Severe
+      - Critical
+      required: true
     - id: 7
       name: affected_population
-      label: Affected Population
-      hint: null
+      label: People Affected
+      hint: Optional. Enter your best estimate of how many people are affected.
       type: number
       options: []
       required: false
     - id: 8
-      name: reported_by
-      label: Reported By
-      hint: null
+      name: affected_structures
+      label: Affected Structures
+      hint: Optional. Describe any homes, buildings, or roads affected by the water.
       type: text
       options: []
       required: false
     - id: 9
-      name: incident_image_url
-      label: Incident Image URL
-      hint: null
-      type: text
-      options: []
+      name: affected_utilities
+      label: Affected Utilities
+      hint: Optional. Select any utilities that have been disrupted.
+      type: select_multiple
+      options:
+      - Electricity
+      - Water supply
+      - Gas
+      - Communications
+      - Sewage
       required: false
     - id: 10
-      name: incident_video_url
-      label: Incident Video URL
-      hint: null
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened, how the flooding began, and what you observed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: incident_audio_url
-      label: Incident Audio URL
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: emergency_services_notified
+      label: Were Emergency Services Notified?
+      hint: Select whether emergency services were already contacted about this incident.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 12
-      name: incident_attachment
-      label: Incident Attachment
-      hint: null
+      name: reported_by
+      label: Reported By
+      hint: Enter your full name so officials can follow up on this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: incident_notes
-      label: Incident Notes
-      hint: null
+      name: reporter_phone
+      label: Reporter Phone
+      hint: Optional. Enter a phone number where officials can reach you for follow-up.
       type: text
       options: []
       required: false
     - id: 14
-      name: flood_level
-      label: Flood Level
-      hint: null
-      type: number
+      name: incident_notes
+      label: Additional Notes
+      hint: Optional. Add any other information that could help responders.
+      type: text
       options: []
       required: false
     - id: 15
-      name: severity
-      label: Severity
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: flood_impact
-      label: Flood Impact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: flood_damage
-      label: Flood Damage
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: affected_structures
-      label: Affected Structures
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: affected_infrastructure
-      label: Affected Infrastructure
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: affected_utilities
-      label: Affected Utilities
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: affected_environmental_hazards
-      label: Affected Environmental Hazards
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: affected_economic_impact
-      label: Affected Economic Impact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: affected_social_impact
-      label: Affected Social Impact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: affected_health_impact
-      label: Affected Health Impact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: incident_status
-      label: Incident Status
-      hint: null
-      type: text
-      options: []
+      label: Current Status
+      hint: Optional. Select the current status of the flooding.
+      type: select_one
+      options:
+      - Ongoing
+      - Contained
+      - Resolved
+      - Under investigation
       required: false

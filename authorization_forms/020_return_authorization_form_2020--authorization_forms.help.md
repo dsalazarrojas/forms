@@ -1,42 +1,38 @@
-# return-authorization-form-2020 - Help Guide
+# Equipment Return Authorization Form - Help Guide
+
 ## Purpose
-The Return Authorization Form 2020 is designed for employees to request returns from company property, including equipment, tools, or other materials. This form is used by both employees and managers to track and manage return requests in an organized and transparent way.
+
+This form lets employees request authorization to return company property — equipment, tools, or other materials — that they no longer need, or that is defective, damaged, or wrong. Employees use it to record what they are returning and why; managers use the same form to review the request and mark it Approved or Denied. It collects the item details, the return reason, the requested return date, and the manager's decision so returns stay tracked and auditable.
 
 ## How To Complete This Form
 
-1.  Fill in the required fields marked as required (indicated by an asterisk *), such as "Return Status".
-2.  Ensure that you have filled out all the fields correctly before submitting the form.
-3.  If you are unsure about any field, refer to the field-by-field explanation section below.
+1. Fill in the required fields marked with an asterisk (*): Employee Name, Employee Email, Item to Return, Return Reason, Requested Return Date, and Authorization Status.
+2. The fields in the second half of the form (Authorization Status, Approver Name, Approval Date, Approval Notes) are for the reviewing manager to complete. As an employee, leave them blank and submit when your details are ready.
+3. If you are unsure about any field, refer to the field-by-field explanation below.
 
 ## Field-by-Field Explanation
 
-* **Company** (`company`, text, optional): This field is for entering the name of the company.
-* **Employee** (`employee`, text, optional): This field is for entering the name of the employee requesting the return.
-* **Manager** (`manager`, text, optional): This field is for entering the name of the manager handling the return request.
-* **Reason** (`reason`, text, optional): This field is for entering the reason for the return request.
-* **Date** (`date`, date, required): This field is for selecting the date when the return is due.
-* **Signature** (`signature`, note, optional): This field is for the employee to sign and date the form.
-* **Return Date** (`return_date`, date, optional): This field is for selecting the date the return is expected.
-* **Employee Phone** (`employee_phone`, text, optional): This field is for entering the employee's contact phone number.
-* **Manager Phone** (`manager_phone`, text, optional): This field is for entering the manager's contact phone number.
-* **Company Email** (`company_email`, email, optional): This field is for entering the company's email address.
-* **Manager Email** (`manager_email`, email, optional): This field is for entering the manager's email address.
-* **Manager Title** (`manager_title`, select_multiple, optional): This field is for selecting the manager's title from the available options (CFO, CMO, COO).
-* **Employee Title** (`employee_title`, select_multiple, optional): This field is for selecting the employee's title from the available options (Intern, Team Leader, Manager).
-* **Company Address** (`company_address`, text, optional): This field is for entering the company's address.
-* **Manager Address** (`manager_address`, text, optional): This field is for entering the manager's address.
-* **Return Reason** (`return_reason`, text, optional): This field is for entering a detailed reason for the return.
-* **Return Comment** (`return_comment`, text, optional): This field is for providing additional comments about the return request.
-* **Return Status** (`return_status`, select_one, required): This field is for selecting the status of the return request (Approved, Denied).
-* **Approval Date** (`approval_date`, date, optional): This field is for selecting the date when the return request was approved.
-* **Approval Time** (`approval_time`, time, optional): This field is for selecting the time when the return request was approved.
-* **Approved By** (`approved_by`, select_one, optional): This field is for selecting who approved the return request (Chatbot, Manager).
-* **Return Date** (`return_date`, date, optional): This field is for selecting a date for the return, but it seems it may not be used.
-* **Approval Note** (`approval_note`, note, optional): This field is for adding notes about the approval.
-* **Return Status 2** (`return_status2`, select_one, optional): This field is for selecting another status of the return request (Approved, Denied).
-* **Return Status 3** (`return_status3`, select_one, optional): This field is for selecting another status of the return request (Approved, Denied).
+* **Company** (`company`, text, optional): Company or department you belong to, if it is not already shown above the form.
+* **Employee Name** (`employee_name`, text, required): Full name of the employee requesting the return.
+* **Employee Role** (`employee_role`, select_one, optional): Your job title. Choose from Intern, Team Leader, Manager, or Other.
+* **Employee Email** (`employee_email`, email, required): Your work email. The return status is sent to this address.
+* **Manager Name** (`manager_name`, text, optional): The manager who will review and authorize this return.
+* **Item to Return** (`item_description`, text, required): Name or description of the equipment, tool, or material being returned, including the model or serial number if it has one.
+* **Quantity to Return** (`item_quantity`, text, optional): How many units you are returning, for example 2.
+* **Item Condition** (`item_condition`, select_one, optional): Current condition of the item so the inspection can be planned. Choose New, Good, Fair, or Damaged.
+* **Return Reason** (`return_reason`, select_one, required): Why the item is being returned. Choose the option that fits best, or Other and explain in Additional Details.
+* **Requested Return Date** (`return_date`, date, required): The date you plan to hand the item over or drop it off.
+* **Additional Details** (`return_details`, text, optional): Notes that help the reviewer, such as missing parts or where the item is stored.
+* **Authorization Status** (`return_status`, select_one, required): Completed by the manager after review. Choose Pending Review, Approved, or Denied.
+* **Approver Name** (`approver_name`, text, optional): The manager who authorized the return.
+* **Approval Date** (`approval_date`, date, optional): The date the manager reviewed and decided on the request.
+* **Approval Notes** (`approval_note`, text, optional): Manager note explaining the decision or any follow-up steps.
+* **Return Notice** (`return_notice`, note, optional): Information only — by submitting, the employee confirms the item is in their possession and ready to be returned.
 
-## Tips
-- Make sure to fill out all required fields before submitting the form.
-- Review the form carefully before submitting it for accuracy and completeness.
-- If you have any doubts or questions about the form, contact your supervisor or the help desk for assistance.
+## Before Publishing
+
+* **Manager-only fields**: Authorization Status, Approver Name, Approval Date, and Approval Notes are completed by the reviewer, not the employee. Decide whether to keep them on this single form (and instruct staff to leave them blank) or move them to a separate internal review form so employees cannot see each other's decisions.
+* **Date rules**: Set the Requested Return Date picker to disallow past dates and to cap how far in advance a return can be requested, so submissions match your actual return process.
+* **Reason options**: Make sure the Return Reason options match your company's restocking and return policy. If you approve exchanges or restocking fees, state that near the form so expectations are clear.
+* **Regulated equipment**: If this form handles returns of safety gear, laptops, or sensitive hardware, add who must sign off and where the returned item must be logged. Confirm the items are inspected before the return is closed out.
+* **Notifications**: Point the email confirmation to the manager inbox your team actually monitors, so approvals are not missed.

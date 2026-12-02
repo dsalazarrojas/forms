@@ -1,38 +1,36 @@
-# vehicle_deactivation_form - Help Guide
+# Vehicle Deactivation Form - Help Guide
 ## Purpose
-The purpose of this form is to collect information for vehicle deactivation.
+This form is used by fleet or dealership staff to take a vehicle out of active service. It records the vehicle's identifying details, current mileage, location, the date it is deactivated, and the reason, along with the manager authorizing the change. The completed form keeps the fleet or inventory records accurate and provides an audit trail for the deactivation.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Select "Yes" or "No" to indicate whether the vehicle is deactivated or not.
-2. Enter the Vehicle Identification Number (VIN) of the vehicle.
-3. Choose the reason for deactivation from the list of options provided.
-4. Enter the date of deactivation.
-5. Enter the odometer reading of the vehicle.
-6. Enter the mileage reading of the vehicle.
-7. Add any additional notes or comments about the vehicle.
-8. Enter the vehicle make and model.
-9. Enter the vehicle year.
-10. Enter the vehicle color.
-11. Enter the vehicle type.
-12. Enter the location of the vehicle.
-13. Enter the name of the vehicle's manager.
-14. Enter the manager's email address.
+1. Enter the vehicle year, make, model, and VIN.
+2. Add the license plate if the vehicle has one.
+3. Enter the odometer reading at the time of deactivation.
+4. Note the vehicle's current location.
+5. Set the deactivation date.
+6. Select the reason for deactivation.
+7. Enter the name and email of the manager authorizing the deactivation.
+8. Add any notes with additional context.
 
 ## Field-by-Field Explanation
-* **Vehicle Info**: Select "Yes" or "No" to indicate whether the vehicle is deactivated or not.
-* **vin_number**: Enter the Vehicle Identification Number (VIN) of the vehicle.
-* **date_deactivated**: Enter the date of deactivation.
-* **odometer_reading**: Enter the odometer reading of the vehicle.
-* **mileage_reading**: Enter the mileage reading of the vehicle.
-* **reason_for_deactivation**: Choose the reason for deactivation from the list of options provided.
-* **notes**: Add any additional notes or comments about the vehicle.
-* **vehicle_make**: Enter the make of the vehicle.
-* **vehicle_model**: Enter the model of the vehicle.
-* **vehicle_year**: Enter the year of the vehicle.
-* **vehicle_color**: Enter the color of the vehicle.
-* **vehicle_type**: Enter the type of vehicle.
-* **location**: Enter the location of the vehicle.
-* **manager_name**: Enter the name of the vehicle's manager.
-* **manager_email**: Enter the email address of the vehicle's manager.
+
+* **Vehicle Year**: Four-digit model year of the vehicle being deactivated.
+* **Vehicle Make**: Manufacturer of the vehicle, such as Toyota or Ford.
+* **Vehicle Model**: Model of the vehicle, such as Camry or F-150.
+* **VIN**: 17-character vehicle identification number.
+* **License Plate**: Plate number and state, if available.
+* **Odometer Reading**: Mileage at the time of deactivation.
+* **Vehicle Location**: Where the vehicle is stored, such as a lot or branch.
+* **Deactivation Date**: Date the vehicle is taken out of service.
+* **Reason for Deactivation**: Choose the reason the vehicle is being deactivated (Sold or transferred, End of lease, Major mechanical failure, Accident damage, Regulatory or compliance issue, Customer request, Internal policy, or Other).
+* **Manager Name**: Name of the manager authorizing the deactivation.
+* **Manager Email**: We will send the confirmation to this email address.
+* **Notes**: Any additional details about why the vehicle was deactivated.
+
+## Before publishing
+- Deactivation may trigger state registration, title, or tax obligations; confirm the appropriate compliance team is notified when a vehicle is deactivated.
+- If vehicles are deactivated due to a regulatory or compliance issue, do not return them to service without a documented re-inspection.
+- Confirm the manager authorization email is required and reaches the correct records or fleet team.
+- Test the complete submission path, confirmation message, notification destination, and export with non-production data before sharing the public URL.

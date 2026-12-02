@@ -6,42 +6,42 @@ inputSchema:
     - id: 1
       name: form_page_1
       label: Quiz Introduction
-      hint: null
+      hint: This short quiz covers how creators and marketers think about going viral. Answer based on your own experience.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
       name: name
       label: Name
-      hint: null
+      hint: Enter your name so we can send your personalized result.
       type: text
       options: []
       required: false
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Your results and any exclusive creator content will be emailed here.
       type: email
       options: []
       required: false
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Optional — used only for creator support follow-up, never for spam.
       type: text
       options: []
       required: false
     - id: 5
       name: company
       label: Company
-      hint: null
+      hint: The brand or agency you create content for, if any.
       type: text
       options: []
       required: false
     - id: 6
       name: role
-      label: What is your role?
-      hint: null
+      label: What Is Your Role?
+      hint: Pick the category that best describes how you work with video content.
       type: select_one
       options:
       - Marketer
@@ -51,21 +51,21 @@ inputSchema:
     - id: 7
       name: job_title
       label: Job Title
-      hint: null
+      hint: Enter your official title.
       type: text
       options: []
       required: false
     - id: 8
       name: location
       label: Location
-      hint: null
+      hint: Your city/region, so we can add relevant platform notes.
       type: text
       options: []
       required: false
     - id: 9
       name: how_did_you_find_us
-      label: How did you find us?
-      hint: null
+      label: How Did You Find Us?
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Social Media
@@ -75,23 +75,22 @@ inputSchema:
       required: false
     - id: 10
       name: how_would_you_rate_your_knowledge
-      label: How would you rate your knowledge about viral video creators?
-      hint: null
+      label: How Knowledgeable Are You About Viral Video?
+      hint: Rate 1 (beginner) to 10 (expert).
       type: number
       options: []
       required: false
     - id: 11
       name: what_does_viral_mean_to_you
-      label: What does 'viral' mean to you?
-      hint: null
+      label: What Does 'Viral' Mean To You?
+      hint: Type what success looks like to you — views, shares, community, or something else.
       type: text
       options: []
       required: false
     - id: 12
       name: what_is_the_most_important
-      label: What is the most important thing when it comes to going viral on social
-        media?
-      hint: null
+      label: What Matters Most When Going Viral?
+      hint: Pick the factors you believe drive virality.
       type: select_multiple
       options:
       - Engagement
@@ -101,15 +100,15 @@ inputSchema:
       required: false
     - id: 13
       name: what_makes_viral_content_trend
-      label: What makes a video trend on social media?
-      hint: null
+      label: What Makes A Video Trend On Social Media?
+      hint: In one or two sentences, what you think pushes a video to trend.
       type: text
       options: []
       required: false
     - id: 14
       name: what_is_the_best_social_media_channel
-      label: What is the best social media channel for viral content?
-      hint: null
+      label: Best Channel For Viral Content?
+      hint: Pick the platform you would bet on.
       type: select_one
       options:
       - TikTok
@@ -119,17 +118,17 @@ inputSchema:
       required: false
     - id: 15
       name: have_you_ever_made_a_viral_video
-      label: Have you ever made a viral video?
-      hint: null
-      type: select_multiple
+      label: Have You Ever Made A Viral Video?
+      hint: If a video of yours has crossed into viral territory, choose Yes.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 16
       name: what_is_the_best_platform_to_promote_viral_video
-      label: What is the best platform to promote a viral video?
-      hint: null
+      label: Best Platform To Promote A Viral Video?
+      hint: Pick the platform where you think promotion works best, or all that apply.
       type: select_multiple
       options:
       - YouTube
@@ -139,8 +138,8 @@ inputSchema:
       required: false
     - id: 17
       name: what_is_the_most_popular_type_of_content
-      label: What is the most popular type of content on social media?
-      hint: null
+      label: Most Popular Content Type On Social Media?
+      hint: Choose the formats you see perform best.
       type: select_multiple
       options:
       - Videos
@@ -150,8 +149,8 @@ inputSchema:
       required: false
     - id: 18
       name: how_do_you_measure_succcess
-      label: How do you measure success on social media?
-      hint: null
+      label: How Do You Measure Success On Social Media?
+      hint: Pick the metrics you use to judge a campaign.
       type: select_multiple
       options:
       - Engagement
@@ -160,17 +159,17 @@ inputSchema:
       required: false
     - id: 19
       name: have_you_ever_used_a_paid_service
-      label: Have you ever used a paid service to promote a video?
-      hint: null
-      type: select_multiple
+      label: Have You Used A Paid Service To Promote A Video?
+      hint: Boosting or paid distribution.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 20
       name: what_is_the_most_important_metric_to_monitor
-      label: What is the most important metric to monitor when promoting a viral video?
-      hint: null
+      label: Most Important Metric When Promoting A Viral Video?
+      hint: What you watch most closely during a campaign.
       type: select_multiple
       options:
       - Engagement
@@ -179,17 +178,17 @@ inputSchema:
       required: false
     - id: 21
       name: have_you_ever_made_a_video_that_gone_viral_on_facebook
-      label: Have you ever made a video that gone viral on Facebook?
-      hint: null
-      type: select_multiple
+      label: Have You Gone Viral On Facebook?
+      hint: If one of your videos took off on Facebook, choose Yes.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 22
       name: what_is_the_most_popular_platform_for_viral_video_creators
-      label: What is the most popular platform for viral video creators?
-      hint: null
+      label: Most Popular Platform For Viral Video Creators?
+      hint: Where you see creators gaining the largest audiences today.
       type: select_multiple
       options:
       - YouTube
@@ -199,8 +198,8 @@ inputSchema:
       required: false
     - id: 23
       name: what_is_the_best_way_to_reach_a_large_audience
-      label: What is the best way to reach a large audience on social media?
-      hint: null
+      label: Best Way To Reach A Large Audience?
+      hint: Pick the approach you think scales best.
       type: select_multiple
       options:
       - Paid Advertising
@@ -209,19 +208,19 @@ inputSchema:
       required: false
     - id: 24
       name: have_you_ever_used_instagram_ads
-      label: Have you ever used Instagram ads?
-      hint: null
-      type: select_multiple
+      label: Have You Ever Used Instagram Ads?
+      hint: If you have run ads on Instagram, choose Yes.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 25
       name: do_you_agree_that_content_is_key_to_growth
-      label: Do you agree that content is key to growth on social media?
-      hint: null
-      type: select_multiple
+      label: Do You Agree Content Is The Key To Growth?
+      hint: Choose Yes if good content writes the biggest lever to growth.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false

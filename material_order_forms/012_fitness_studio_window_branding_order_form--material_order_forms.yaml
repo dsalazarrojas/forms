@@ -1,314 +1,197 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Fitness Studio Window Branding Order Form
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
+      name: studio_name
+      label: Studio Name
+      hint: Enter the name of the fitness studio the branding is for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Enter the name of the person placing this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where the production team can reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter a valid email for order confirmations and artwork proofs.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: date
-      label: Date
-      hint: null
+      name: studio_address
+      label: Studio Address
+      hint: Enter the street address of the studio, including city and state.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: order_date
+      label: Order Date
+      hint: Select the date you are submitting this order.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: select_one
-      label: Select One
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: window_count
+      label: Number of Windows
+      hint: Enter how many windows will be branded.
+      type: number
+      options: []
+      required: true
     - id: 8
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: window_dimensions
+      label: Window Dimensions
+      hint: Provide the width and height of the windows (for example, 48in x 72in). If they vary, list each size.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: window_locations
+      label: Window Locations
+      hint: Describe where the windows are (for example, street-facing front, lobby, studio entrance).
+      type: text
       options: []
       required: false
     - id: 10
-      name: select_multiple
-      label: Select Multiple 2
-      hint: null
+      name: branding_type
+      label: Branding Type
+      hint: Select the types of window branding you want. Choose all that apply.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Vinyl lettering
+      - Perforated window film
+      - Full-color graphics
+      - Frosted film
+      - Static cling
+      required: true
     - id: 11
-      name: select_multiple
-      label: Select Multiple 3
-      hint: null
-      type: select_multiple
+      name: branding_area
+      label: Branding Area
+      hint: Choose how much of the window the branding should cover.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Full window
+      - Upper portion
+      - Lower portion
+      - Corner or focal spot
+      required: true
     - id: 12
-      name: select_multiple
-      label: Select Multiple 4
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: primary_colors
+      label: Primary Brand Colors
+      hint: List the main colors to use (names or hex codes, for example, navy #1F3864 and orange #ED7D31).
+      type: text
+      options: []
+      required: true
     - id: 13
-      name: select_multiple
-      label: Select Multiple 5
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: slogan_tagline
+      label: Slogan or Tagline
+      hint: Enter any slogan, tagline, or motto to include on the branding.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: select_multiple
-      label: Select Multiple 6
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: text_content
+      label: Text to Include
+      hint: Enter any hours, phone number, website, or other text that should appear on the window.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: select_multiple
-      label: Select Multiple 7
-      hint: null
-      type: select_multiple
+      name: logo_provided
+      label: Will You Provide the Logo Artwork?
+      hint: Let us know whether you will supply the logo or need help sourcing it.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 16
-      name: select_multiple
-      label: Select Multiple 8
-      hint: null
+      name: artwork_format
+      label: Artwork Format
+      hint: Select the file formats your logo and artwork are available in. Choose all that apply.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - PNG
+      - JPG
+      - SVG
+      - PDF
+      - AI or EPS
       required: false
     - id: 17
-      name: select_multiple
-      label: Select Multiple 9
-      hint: null
-      type: select_multiple
+      name: finish_option
+      label: Finish Option
+      hint: Choose the finish that works best for your windows and visibility needs.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Glossy
+      - Matte
+      - Perforated one-way
+      - Clear
+      required: true
     - id: 18
-      name: select_multiple
-      label: Select Multiple 10
-      hint: null
-      type: select_multiple
+      name: install_service
+      label: Installation Service
+      hint: Tell us whether you want professional installation or will install it yourself.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Professional install
+      - DIY install
+      - Not sure yet
+      required: true
     - id: 19
-      name: select_multiple
-      label: Select Multiple 11
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: install_date_preference
+      label: Preferred Install or Completion Date
+      hint: Select a target date for having the branding installed or completed.
+      type: date
+      options: []
       required: false
     - id: 20
-      name: select_multiple
-      label: Select Multiple 12
-      hint: null
-      type: select_multiple
+      name: budget_range
+      label: Budget Range
+      hint: Choose the range that fits this project so we can suggest the right options.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Under $500
+      - $500 - $1,000
+      - $1,000 - $2,500
+      - Over $2,500
       required: false
     - id: 21
-      name: select_multiple
-      label: Select Multiple 13
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: special_instructions
+      label: Special Instructions
+      hint: Add any details the production or install team should know, such as access hours or design references.
+      type: text
+      options: []
       required: false
     - id: 22
-      name: select_multiple
-      label: Select Multiple 14
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: select_multiple
-      label: Select Multiple 15
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 24
-      name: select_multiple
-      label: Select Multiple 16
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: select_multiple
-      label: Select Multiple 17
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 26
-      name: select_multiple
-      label: Select Multiple 18
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 27
-      name: select_multiple
-      label: Select Multiple 19
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 28
-      name: select_multiple
-      label: Select Multiple 20
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 29
-      name: select_multiple
-      label: Select Multiple 21
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 30
-      name: select_multiple
-      label: Select Multiple 22
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 31
-      name: select_multiple
-      label: Select Multiple 23
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 32
-      name: select_multiple
-      label: Select Multiple 24
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 33
-      name: select_multiple
-      label: Select Multiple 25
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: order_confirmation
+      label: Order Confirmation
+      hint: Type your full name to confirm the details above are accurate and you are authorizing this order.
+      type: text
+      options: []
+      required: true

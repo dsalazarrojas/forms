@@ -1,33 +1,32 @@
-# product_tracking_system_application_form - Help Guide
-## Purpose
+# Product Tracking System Application - Help Guide
 
-The product tracking system application form is a tool used to capture specific information about the tracking system application. It is a crucial part of the tracking system, and it helps us in monitoring and analyzing the data submitted.
+## Purpose
+This form lets employees and business partners apply for access to the product tracking system so they can monitor products as they move through receiving, inventory, and shipping. It is filled out by anyone who needs a tracking account, such as an operations manager or warehouse lead. It collects the applicant's contact and company information, the product line they will track, the features they need, and their reason for requesting access.
 
 ## How To Complete This Form
 
-1. Fill out the form carefully and honestly.
-2. Review the form before submitting it.
-3. Make sure to fill out all required fields (marked as "required" in the form).
+1. Enter your name, company, and the work email you want to use for your account.
+2. Add your job title, department, and phone number if you have them.
+3. Describe the product or products you will track and how many you expect to monitor.
+4. Select the tracking features you need, such as serial numbers or batch numbers.
+5. Explain your reason for requesting access and when you need it to begin.
+6. Review your details and submit the application.
 
 ## Field-by-Field Explanation
 
-* **Product Tracking System** (`product_tracking_system`, `text`, required: false): This field is a text input field where you can enter your product tracking system details.
-* **Tracking Form Details** (`tracking_form_details`, `text`, required: false): This field is a text input field where you can provide more information about the tracking form.
-* **Product Tracking Form Requirements** (`product_tracking_form_requirements`, `text`, required: false): This field is a text input field where you can enter the product tracking form requirements.
-* **Product Tracking System Application Form Description** (`product_tracking_system_application_form_description`, `text`, required: false): This field is a text input field where you can enter a description of the product tracking system application form.
-* **Product Tracking Form Requirements** (`product_tracking_form_requirements`, `text`, required: false): This field is a text input field where you can enter the product tracking form requirements.
-* **Product Tracking Form Description** (`product_tracking_form_description`, `text`, required: false): This field is a text input field where you can enter the product tracking form description.
-* **Product Tracking Form Setup Details** (`product_tracking_form_setup_details`, `text`, required: false): This field is a text input field where you can enter the product tracking form setup details.
-* **Application Form Submit** (`application_form_submit`, `select_one`, required: true): This field is a select one field where you can choose how to submit the application form. You can choose from "submit", "review", or "cancel".
-* **Application Form Submit Date** (`application_form_submit_date`, `date`, required: false): This field is a date input field where you can enter the date you submit the application form.
-* **Application Form Submit Time** (`application_form_submit_time`, `time`, required: false): This field is a time input field where you can enter the time you submit the application form.
-* **Application Form Submit Email** (`application_form_submit_email`, `email`, required: false): This field is an email input field where you can enter your email address.
-* **Application Form Submit Phone** (`application_form_submit_phone`, `text`, required: false): This field is a text input field where you can enter your phone number.
-* **Application Form Submit Message** (`application_form_submit_message`, `text`, required: false): This field is a text input field where you can enter any additional message.
-* **Application Form Submit Additional Comments** (`application_form_submit_additional_comments`, `text`, required: false): This field is a text input field where you can enter any additional comments.
+- **Applicant Name** (`applicant_name`, text, required): Enter your full name.
+- **Company Name** (`company_name`, text, required): Enter the company or organization you represent.
+- **Work Email** (`work_email`, email, required): Enter the work email you want to use for your tracking account.
+- **Phone** (`phone`, text, optional): Enter a phone number in case we need to reach you.
+- **Job Title** (`job_title`, text, optional): Enter your role, e.g. Operations Manager or Warehouse Lead.
+- **Department** (`department`, text, optional): Enter the department requesting access.
+- **Product to Track** (`product_name`, text, optional): Enter the product or product line you will track.
+- **Number of Products to Track** (`expected_product_count`, number, optional): Estimate how many products you need to track.
+- **Tracking Requirements** (`tracking_requirements`, select_multiple, optional): Select all tracking features you need, e.g. serial numbers or batch numbers.
+- **Reason for Access** (`access_reason`, text, required): Describe how you will use the product tracking system.
+- **Requested Start Date** (`requested_start_date`, date, optional): Enter when you need access to begin.
+- **Additional Comments** (`additional_comments`, text, optional): Add anything else you want the access administrator to know.
 
-## Tips
+## Before publishing
 
-* Make sure to read the field labels carefully and fill out the fields accurately.
-* If you have any questions or doubts, feel free to ask for help.
-* Double-check your submission before clicking the submit button.
+Submitting this form is a request for access, not a grant — make clear that an administrator reviews and approves applications, and that access is not guaranteed or immediate. The form collects business contact details, so keep responses confidential and only grant access after verifying the applicant. If the tracking system holds sensitive information such as pricing or customer data, remind applicants that their use of the system is governed by your company's access and data policies.

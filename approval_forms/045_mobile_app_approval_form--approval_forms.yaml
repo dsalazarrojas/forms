@@ -1,199 +1,158 @@
 inputSchema:
   type: object
   properties:
-    title: mobile_app_approval_form
+    title: Mobile App Store Submission Approval Form
     pages:
     - id: 1
-      name: mobile_app_info
-      label: Mobile App Info
-      hint: null
+      name: app_name
+      label: App Name
+      hint: Enter the public display name of the app as it appears in the store listing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: app_version
       label: App Version
-      hint: null
-      type: number
+      hint: Enter the version string for this build, e.g., 2.4.1.
+      type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: app_build_number
-      label: App Build Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: app_upload_date
-      label: App Upload Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: app_status
-      label: App Status
-      hint: null
-      type: select_one
-      options:
-      - Apple Review Queue
-      - Apple Review in Progress
-      - Approved
-      - Not Approved
-      - Not Reviewed
-      required: false
-    - id: 7
-      name: app_rejection_reason
-      label: App Rejection Reason
-      hint: null
+      label: Build Number
+      hint: Enter the internal build number for this submission, e.g., 241.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: developer_info
-      label: Developer Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: app_store
-      label: App Store
-      hint: null
+      required: true
+    - id: 4
+      name: app_platform
+      label: Target Store
+      hint: Select where this build is being submitted.
       type: select_multiple
       options:
       - Apple App Store
       - Google Play Store
-      required: false
-    - id: 10
-      name: submission_type
-      label: Submission Type
-      hint: null
-      type: select_one
-      options:
-      - Apple
-      - Google
-      - Both
-      required: false
-    - id: 11
+      required: true
+    - id: 5
+      name: app_upload_date
+      label: Upload Date
+      hint: Select the date this build was uploaded for review.
+      type: date
+      options: []
+      required: true
+    - id: 6
       name: apple_app_id
       label: Apple App ID
-      hint: null
+      hint: Enter the numeric Apple ID if submitting to the App Store; leave blank for Google Play only.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: google_package_name
+      label: Google Play Package Name
+      hint: Enter the application ID / package name, e.g., com.example.myapp.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: app_category
+      label: App Category
+      hint: Select the primary store category for this app.
+      type: select_one
+      options:
+      - Games
+      - Business
+      - Education
+      - Entertainment
+      - Health and Fitness
+      - Lifestyle
+      - Productivity
+      - Utilities
+      - Other
+      required: true
+    - id: 9
+      name: app_rating
+      label: Age Rating
+      hint: Select the age rating assigned by the store review.
+      type: select_one
+      options:
+      - 4+
+      - 9+
+      - 12+
+      - 17+
+      - Everyone
+      - Teen
+      - Mature 17+
+      required: false
+    - id: 10
+      name: app_status
+      label: Review Status
+      hint: Select the current review status of this submission.
+      type: select_one
+      options:
+      - Not Submitted
+      - Waiting for Review
+      - In Review
+      - Approved
+      - Rejected
+      required: true
+    - id: 11
+      name: app_rejection_reason
+      label: Rejection Reason
+      hint: If rejected, paste the reviewer feedback or guideline citation.
       type: text
       options: []
       required: false
     - id: 12
-      name: apple_app_status
-      label: Apple App Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Removed
-      - Unknown
-      required: false
+      name: submitter_name
+      label: Submitter Name
+      hint: Enter the name of the person submitting this approval request.
+      type: text
+      options: []
+      required: true
     - id: 13
-      name: google_app_id
-      label: Google App ID
-      hint: null
+      name: submitter_email
+      label: Submitter Email
+      hint: Enter the email where review updates should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 14
+      name: developer_team
+      label: Development Team
+      hint: Enter the team or vendor responsible for this build.
       type: text
       options: []
       required: false
-    - id: 14
-      name: google_app_status
-      label: Google App Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Removed
-      - Unknown
-      required: false
     - id: 15
-      name: notes
-      label: Notes
-      hint: null
+      name: review_notes
+      label: Review Notes
+      hint: Add any notes for the approver, such as what changed in this version.
       type: note
       options: []
       required: false
     - id: 16
-      name: approval_notes
-      label: Approval Notes
-      hint: null
-      type: note
-      options: []
+      name: approval_decision
+      label: Approval Decision
+      hint: For approvers only — select the decision for this submission.
+      type: select_one
+      options:
+      - Approved for Release
+      - Approved with Conditions
+      - Rejected — Resubmit Required
+      - Needs More Information
       required: false
     - id: 17
-      name: rejection_notes
-      label: Rejection Notes
-      hint: null
-      type: note
+      name: approval_date
+      label: Decision Date
+      hint: Enter the date the approval decision was made.
+      type: date
       options: []
       required: false
     - id: 18
-      name: approval_date
-      label: Approval Date
-      hint: null
-      type: date
+      name: approver_name
+      label: Approver Name
+      hint: Enter the name of the person recording the decision.
+      type: text
       options: []
-      required: false
-    - id: 19
-      name: rejection_date
-      label: Rejection Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: approval_time
-      label: Approval Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: rejection_time
-      label: Rejection Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: app_type
-      label: App Type
-      hint: null
-      type: select_one
-      options:
-      - Game
-      - Non Game
-      required: false
-    - id: 23
-      name: app_category
-      label: App Category
-      hint: null
-      type: select_multiple
-      options:
-      - Game
-      - Non Game
-      required: false
-    - id: 24
-      name: app_rating
-      label: App Rating
-      hint: null
-      type: select_one
-      options:
-      - 4+
-      - 3+
-      - 2+
-      - '1'
       required: false

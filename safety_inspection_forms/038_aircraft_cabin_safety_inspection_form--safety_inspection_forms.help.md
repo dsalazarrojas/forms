@@ -1,7 +1,7 @@
 # Aircraft Cabin Safety Inspection Form - Help Guide
 
 ## Purpose
-This guide is intended to help you understand the purpose and structure of the Aircraft Cabin Safety Inspection Form. The form is designed to collect data on the safety inspection of an aircraft cabin, covering various aspects of safety and condition. The information gathered from this form will help ensure that the aircraft is safe and ready for flight.
+Aircraft cabin inspectors and airline maintenance staff use this form to record the condition of the passenger cabin before flight. It captures the state of seats, seatbelts, emergency equipment, exits, and cabin fixtures, plus any discrepancies and the corrective action needed, so the aircraft can be cleared for service with confidence.
 
 ## How To Complete This Form
 
@@ -116,7 +116,7 @@ To complete this form, follow the instructions below:
 
 ### 26. **Window Condition** (`window_condition`, select_one, required)
 
-*   Evaluate the cleanliness and undamage of the windows.
+*   Evaluate the cleanliness and undamaged condition of the windows.
 
 ### 27. **Window Shades** (`shade_condition`, select_one, required)
 
@@ -153,6 +153,13 @@ To complete this form, follow the instructions below:
 ### 35. **Supervisor Signature** (`supervisor_signature`, text, optional)
 
 *   Enter the approval signature of the supervisor, if applicable.
+
+## Before publishing
+
+*   This form records inspection findings; it is not an airworthiness release. Clearing an aircraft for service is a regulated decision made by the people and organizations authorized to make it under the aviation rules that apply to the operator (for example, FAA or EASA requirements), and no single checklist should be presented as sufficient by itself.
+*   Emergency equipment fields — life vests, oxygen masks, fire extinguishers, exits, lighting, and slide rafts — are governed by regulatory fitment and maintenance requirements. A "present and functional" entry on this form is a snapshot of the inspection, not a certification that the equipment meets those requirements.
+*   Items flagged "needs service," "missing," or "not functional" must be routed to the responsible maintenance function before the aircraft is treated as serviceable. Decide and document who receives discrepancy reports and how they are tracked.
+*   The inspector and supervisor signature fields identify who is accountable for the record. Confirm who is authorized to sign and how the signature records are retained for audit.
 
 ## Tips
 

@@ -4,197 +4,65 @@ inputSchema:
     title: New Team Member Goals Form
     pages:
     - id: 1
-      name: new_team_member_goals_form_page_1
-      label: first_page
-      hint: null
+      name: new_team_member_name
+      label: New Team Member Name
+      hint: Enter the full name of the new team member whose goals are being documented.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: section_1
-      label: section1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: section_1_goal_1
-      label: section_1_goal_1
-      hint: null
+      name: new_team_member_role
+      label: Job Title
+      hint: Enter the new team member's job title or role.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: first_90_days_goal
+      label: First 90 Days Goal
+      hint: Describe the primary goal the new team member should achieve within their first 90 days in the role.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: section_1_goal_2
-      label: section_1_goal_2
-      hint: null
+      name: role_mastery_goal
+      label: Role Mastery Goal
+      hint: Describe what the new team member should master in their core responsibilities.
       type: text
       options: []
       required: false
     - id: 5
-      name: section_1_goal_3
-      label: section_1_goal_3
-      hint: null
+      name: training_goal
+      label: Training And Development Goal
+      hint: Describe the training or skill-development goal set for the new team member.
       type: text
       options: []
       required: false
     - id: 6
-      name: section_1_goal_4
-      label: section_1_goal_4
-      hint: null
+      name: team_integration_goal
+      label: Team Integration Goal
+      hint: Describe the goal for building working relationships and fitting into the team.
       type: text
       options: []
       required: false
     - id: 7
-      name: section_2
-      label: section_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: performance_expectations
+      label: Performance Expectations
+      hint: List the measurable performance expectations or targets for the role.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: section_2_goal_1
-      label: section_2_goal_1
-      hint: null
-      type: text
+      name: target_completion_date
+      label: Target Completion Date
+      hint: Enter the date by which these goals should be reviewed or achieved.
+      type: date
       options: []
       required: false
     - id: 9
-      name: section_2_goal_2
-      label: section_2_goal_2
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other context, resources, or support the new team member will need to succeed.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: section_2_goal_3
-      label: section_2_goal_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: section_3
-      label: section_3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: section_3_goal_1
-      label: section_3_goal_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: section_3_goal_2
-      label: section_3_goal_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: section_4
-      label: section_4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: section_4_goal_1
-      label: section_4_goal_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: section_4_goal_2
-      label: section_4_goal_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: new_team_member_goals_form_comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: new_team_member_goals_form_confirmation
-      label: confirm
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: new_team_member_goals_form_submit
-      label: submit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: new_team_member_goals_form_review
-      label: review
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: new_team_member_goals_form_approve
-      label: approve
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: new_team_member_goals_form_decline
-      label: decline
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: new_team_member_goals_form_comments
-      label: decline_reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: new_team_member_goals_form_save_and_submit
-      label: save_and_submit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: new_team_member_goals_form_submit
-      label: submit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

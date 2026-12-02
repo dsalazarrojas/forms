@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -6,157 +17,90 @@ inputSchema:
     - id: 1
       name: company_name
       label: Company Name
-      hint: null
+      hint: Enter the legal or operating name of your company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: website_url
-      label: website_url
-      hint: null
+      label: Website URL
+      hint: Enter the full web address of the site we are onboarding, for example https://www.example.com.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: website_name
-      label: Website Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: email
-      label: Email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address we should use for all onboarding communication.
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number for the person managing this onboarding, if available.
+      type: text
       options: []
       required: false
     - id: 5
       name: company_size
       label: Company Size
-      hint: null
+      hint: Choose the option that best matches the number of employees in your company.
       type: select_one
       options:
-      - Small
-      - Medium
-      - Large
-      - X-Large
-      required: false
+      - 1-10
+      - 11-50
+      - 51-200
+      - 201-1000
+      - 1000+
+      required: true
     - id: 6
-      name: company_industry
-      label: Company Industry
-      hint: null
-      type: select_multiple
+      name: industry
+      label: Primary Industry
+      hint: Select the industry your company primarily operates in.
+      type: select_one
       options:
       - Finance
       - Technology
       - Marketing
       - E-commerce
-      required: false
+      - Healthcare
+      - Other
+      required: true
     - id: 7
-      name: company_type
-      label: Company Type
-      hint: null
-      type: select_multiple
-      options:
-      - S-Corporation
-      - C-Corporation
-      - Sole-Proprietorship
-      - Partnership
-      required: false
-    - id: 8
-      name: company_description
-      label: Company Description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: website_domain
-      label: Website Domain
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: country
-      label: Country
-      hint: null
-      type: select_multiple
-      options:
-      - United States
-      - Canada
-      required: false
-    - id: 13
-      name: region
-      label: Region
-      hint: null
-      type: select_multiple
-      options:
-      - North America
-      - South America
-      - Europe
-      - Asia
-      required: false
-    - id: 14
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: website_description
-      label: Website Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
       name: website_type
       label: Website Type
-      hint: null
-      type: select_multiple
+      hint: Choose what kind of website you are onboarding.
+      type: select_one
       options:
       - E-shop
       - Blog
-      required: false
-    - id: 19
-      name: company_industry
-      label: Company Industry
-      hint: null
-      type: select_multiple
+      - Corporate Site
+      - Landing Page
+      - Other
+      required: true
+    - id: 8
+      name: website_description
+      label: Website Description
+      hint: Briefly describe what your website does and who it serves, so we can configure it correctly.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: country
+      label: Country
+      hint: Select the country where your company is based.
+      type: select_one
       options:
-      - Finance
-      - Technology
-      - Marketing
-      - E-commerce
+      - United States
+      - Canada
+      - Mexico
+      - Other
+      required: true
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information that will help us complete the onboarding.
+      type: text
+      options: []
       required: false

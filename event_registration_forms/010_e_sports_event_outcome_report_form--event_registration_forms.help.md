@@ -22,7 +22,7 @@ To complete the form, follow these steps:
 * **Audience Engagement** (`4`, `select_multiple`, required: false): 
   Select all the options that apply to the audience's engagement with the event, such as `excellent`, `good`, `average`, or `poor`.
 * **Overall Event Success** (`5`, `select_one`, required: false): 
-  Choose one of the options: `True` or `False`, to indicate your assessment of the overall success of the event.
+  Choose one of the options: Yes or No, to indicate your assessment of the overall success of the event.
 * **Comments** (`6`, `note`, required: false): 
   Leave any comments or observations you have about the event. This is a free-text field, so feel free to provide as much detail as you need.
 * **Player Comments** (`7`, `note`, required: false): 

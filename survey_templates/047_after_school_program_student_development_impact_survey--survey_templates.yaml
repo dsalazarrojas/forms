@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: student_information_section
       label: Student Information
-      hint: null
+      hint: Which student and program you are providing feedback about
       type: note
       options: []
       required: false
@@ -66,7 +66,7 @@ inputSchema:
     - id: 7
       name: parent_guardian_information_section
       label: Parent/Guardian Information
-      hint: null
+      hint: Who is completing this survey
       type: note
       options: []
       required: false
@@ -92,7 +92,7 @@ inputSchema:
     - id: 10
       name: academic_development_section
       label: Academic Development
-      hint: null
+      hint: Academic changes you have noticed since the student joined the program
       type: note
       options: []
       required: false
@@ -149,7 +149,7 @@ inputSchema:
     - id: 15
       name: social_emotional_development_section
       label: Social and Emotional Development
-      hint: null
+      hint: Social and emotional changes you have noticed since the student joined
       type: note
       options: []
       required: false
@@ -204,7 +204,7 @@ inputSchema:
     - id: 20
       name: behavioral_improvement_section
       label: Behavioral Improvement
-      hint: null
+      hint: Behavior changes you have noticed since the student joined the program
       type: note
       options: []
       required: false
@@ -247,7 +247,7 @@ inputSchema:
     - id: 24
       name: program_satisfaction_section
       label: Program Satisfaction
-      hint: null
+      hint: How you would rate the program and its staff
       type: note
       options: []
       required: false
@@ -255,34 +255,54 @@ inputSchema:
       name: overall_program_satisfaction
       label: Overall Program Satisfaction
       hint: How satisfied are you with the after-school program overall?
-      type: number
-      options: []
+      type: select_one
+      options:
+      - Very Dissatisfied
+      - Dissatisfied
+      - Neutral
+      - Satisfied
+      - Very Satisfied
       required: true
     - id: 26
       name: staff_quality_rating
       label: Staff Quality Rating
       hint: How would you rate the quality of the program staff?
-      type: number
-      options: []
+      type: select_one
+      options:
+      - Very Dissatisfied
+      - Dissatisfied
+      - Neutral
+      - Satisfied
+      - Very Satisfied
       required: true
     - id: 27
       name: program_safety_rating
       label: Program Safety Rating
       hint: How would you rate the safety of the program environment?
-      type: number
-      options: []
+      type: select_one
+      options:
+      - Very Dissatisfied
+      - Dissatisfied
+      - Neutral
+      - Satisfied
+      - Very Satisfied
       required: true
     - id: 28
       name: communication_with_parents
       label: Communication with Parents
       hint: How satisfied are you with communication from program staff?
-      type: number
-      options: []
+      type: select_one
+      options:
+      - Very Dissatisfied
+      - Dissatisfied
+      - Neutral
+      - Satisfied
+      - Very Satisfied
       required: true
     - id: 29
       name: skill_development_section
       label: Skill Development
-      hint: null
+      hint: Skills the student has gained through the program
       type: note
       options: []
       required: false
@@ -322,7 +342,7 @@ inputSchema:
     - id: 33
       name: additional_comments_section
       label: Additional Comments
-      hint: null
+      hint: Open-ended feedback about the student or the program
       type: note
       options: []
       required: false
@@ -345,6 +365,11 @@ inputSchema:
       name: continued_participation_likelihood
       label: Continued Participation Likelihood
       hint: How likely are you to continue participating in this program?
-      type: number
-      options: []
+      type: select_one
+      options:
+      - Very Unlikely
+      - Unlikely
+      - Neutral
+      - Likely
+      - Very Likely
       required: true

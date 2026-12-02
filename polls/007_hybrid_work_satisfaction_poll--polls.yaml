@@ -6,239 +6,175 @@ inputSchema:
     - id: 1
       name: hybrid_work_satisfaction_poll
       label: Hybrid Work Satisfaction Poll
-      hint: null
-      type: text
+      hint: Answer each question based on your actual experience with hybrid working.
+      type: note
       options: []
       required: false
     - id: 2
       name: work_location
-      label: Work Location
-      hint: null
+      label: What is your usual work location?
+      hint: Select where you normally work.
       type: select_one
       options:
       - Home
       - Office
       - Hybrid
-      required: false
+      required: true
     - id: 3
       name: work_frequency
       label: How often do you work remotely?
-      hint: null
-      type: select_multiple
+      hint: Choose how often you work away from the office.
+      type: select_one
       options:
       - Frequently
-      - Rarely
       - Occasionally
+      - Rarely
       - Never
-      required: false
+      required: true
     - id: 4
       name: work_satisfaction
       label: How satisfied are you with your work?
-      hint: null
-      type: select_multiple
+      hint: Rate your overall satisfaction with the work you do.
+      type: select_one
       options:
       - Very Satisfied
       - Somewhat Satisfied
       - Neutral
       - Somewhat Dissatisfied
       - Very Dissatisfied
-      required: false
+      required: true
     - id: 5
       name: work_environment
       label: What type of work environment do you prefer?
-      hint: null
-      type: select_multiple
+      hint: Choose the environment where you do your best work.
+      type: select_one
       options:
       - Collaborative and open
       - Private and quiet
       - Flexible and adaptable
       - None of the above
-      required: false
+      required: true
     - id: 6
       name: work_hours
       label: How many hours do you usually work per week?
-      hint: null
+      hint: Enter the number of hours, for example 40.
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
       name: work_days
       label: How many days do you usually work per week?
-      hint: null
+      hint: Enter the number of days, for example 5.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: work_minutes
-      label: How many minutes per day do you usually spend on work?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
       name: time_management
       label: What time management tool do you use?
-      hint: null
+      hint: Select the tool you rely on most to organize your work.
       type: select_one
       options:
       - Todoist
       - Trello
-      - None of the above
+      - Other
+      - None
       required: false
-    - id: 10
+    - id: 9
       name: communication_channels
       label: What is your preferred way of communication?
-      hint: null
+      hint: Select all the ways you like to communicate at work.
       type: select_multiple
       options:
       - Email
       - Chat
       - Phone
-      - None of the above
-      required: false
-    - id: 11
+      - Video Call
+      required: true
+    - id: 10
       name: manager_feedback
       label: How often do you receive feedback from your manager?
-      hint: null
-      type: select_multiple
+      hint: Choose how often your manager gives you feedback.
+      type: select_one
       options:
       - Frequently
-      - Rarely
       - Occasionally
+      - Rarely
       - Never
-      required: false
-    - id: 12
+      required: true
+    - id: 11
       name: team_collaboration
       label: How often do you collaborate with your team?
-      hint: null
-      type: select_multiple
+      hint: Choose how often you work together with your team.
+      type: select_one
       options:
       - Frequently
-      - Rarely
       - Occasionally
+      - Rarely
       - Never
-      required: false
-    - id: 13
+      required: true
+    - id: 12
       name: remote_meetings
       label: How often do you participate in remote meetings?
-      hint: null
-      type: select_multiple
+      hint: Choose how often you join meetings virtually.
+      type: select_one
       options:
       - Frequently
-      - Rarely
       - Occasionally
+      - Rarely
       - Never
-      required: false
-    - id: 14
+      required: true
+    - id: 13
       name: work_life_balance
-      label: What do you think about work-life balance?
-      hint: null
-      type: select_multiple
+      label: What do you think about your work-life balance?
+      hint: Rate how well your work and personal life are balanced.
+      type: select_one
       options:
       - Very good
       - Somewhat good
       - Neutral
       - Somewhat bad
       - Very bad
-      required: false
-    - id: 15
+      required: true
+    - id: 14
       name: job_satisfaction
       label: How satisfied are you with your job?
-      hint: null
-      type: select_multiple
+      hint: Rate your overall job satisfaction.
+      type: select_one
       options:
       - Very Satisfied
       - Somewhat Satisfied
       - Neutral
       - Somewhat Dissatisfied
       - Very Dissatisfied
-      required: false
-    - id: 16
+      required: true
+    - id: 15
       name: job_security
       label: How secure do you feel about your job?
-      hint: null
-      type: select_multiple
+      hint: Rate how confident you feel about your position.
+      type: select_one
       options:
       - Very secure
       - Somewhat secure
       - Neutral
       - Somewhat insecure
       - Very insecure
-      required: false
-    - id: 17
+      required: true
+    - id: 16
       name: job_dynamism
       label: How dynamic do you think your workplace is?
-      hint: null
-      type: select_multiple
+      hint: Rate how dynamic and changing you find your workplace.
+      type: select_one
       options:
       - Very dynamic
       - Somewhat dynamic
       - Neutral
       - Somewhat static
       - Very static
-      required: false
-    - id: 18
+      required: true
+    - id: 17
       name: job_satisfaction_reason
       label: What makes you satisfied or unsatisfied with your job?
-      hint: null
+      hint: Share your thoughts about what influences your job satisfaction.
       type: text
-      options: []
-      required: false
-    - id: 19
-      name: job_satisfaction_likert
-      label: LK
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: job_satisfaction_mkt
-      label: MKT
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: job_satisfaction_kpi
-      label: KPI
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: job_satisfaction_other
-      label: Other
-      hint: null
-      type: select_multiple
-      options:
-      - Very happy
-      - Somewhat happy
-      - Somewhat unhappy
-      - Very unhappy
-      required: false
-    - id: 23
-      name: job_dynamism
-      label: How dynamic do you think your job is?
-      hint: null
-      type: select_multiple
-      options:
-      - Very dynamic
-      - Somewhat dynamic
-      - Neutral
-      - Somewhat static
-      - Very static
-      required: false
-    - id: 24
-      name: job_satisfaction_likert
-      label: LK
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: job_satisfaction_mkt
-      label: MKT
-      hint: null
-      type: note
       options: []
       required: false

@@ -1,34 +1,38 @@
-# real_estate_customer_intake_form - Help Guide
+# Real Estate Buyer Intake Form - Help Guide
+
 ## Purpose
-The real_estate_customer_intake_form is designed to collect information from potential customers about their preferences and interests in buying or renting a property. This form helps the sales team understand what type of property they are looking for, what price range they are comfortable with, and other relevant details.
+
+Real estate agents use this intake form to capture what a new buyer is looking for before the first consultation. It records who you are, how to reach you, the property types and locations you want, and the price range you are shopping in. Your answers give the sales team enough context to shortlist suitable listings and book a viewing without a long discovery call.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your first name in the First name field.
-2. Enter your last name in the Last name field.
-3. Enter your street address in the Street address field.
-4. Enter your postal code (zip code) in the Postal code field.
-5. Enter your email address in the Email field. Please use the format [your email address].
-6. Enter your phone number in the Phone number field.
-7. Select one or more options for your Desired property type (e.g. Single family home, Townhouse, etc.).
-8. Choose a desired property price range from the available options.
-9. Enter your preferred location (city/neighborhood) in the Preferred location field.
+1. Enter your **First Name** and **Last Name**.
+2. Provide an **Email Address** and **Phone Number** so we can reach you about matching homes.
+3. Add your current **Street Address** and **Postal Code** if you would like us to factor in your commute or sale of a current home.
+4. Select every **Property Type You Would Consider**.
+5. Describe your **Preferred Location** — city, neighborhood, or school district.
+6. Choose the **Price Range** you are comfortable with.
+7. Tell us your **Financing Status** and **When Do You Plan to Buy?** so we can pace our outreach.
 
 ## Field-by-Field Explanation
 
-* **First name (First name, text, required: false)**: Enter your first name as it is commonly written.
-* **Last name (Last name, text, required: false)**: Enter your last name as it is commonly written.
-* **Street address (Street address, text, required: false)**: Enter the street address where you live or want to live.
-* **Postal code (Postal code, text, required: false)**: Enter the postal/zip code of your street address.
-* **Email (Email, email, required: false)**: Enter your email address for communication purposes.
-* **Phone number (Phone number, text, required: false)**: Enter your phone number for follow up calls.
-* **Desired property type (Desired property type, select_multiple, required: false)**: Select one or more types of property you are interested in (e.g. Single family home, Townhouse, etc.).
-* **Desired property price range (Desired property price range, select_one, required: true)**: Choose a price range for your desired property from the available options.
-* **Preferred location (Preferred location, text, required: false)**: Enter the city or neighborhood where you prefer to live.
+* **First Name / Last Name** (Text, Required): The name we use when we call or email you.
+* **Email Address** (Email, Required): Where we send listing matches and viewing appointments.
+* **Phone Number** (Text, Required): For quick calls when something close to your target comes on the market.
+* **Current Street Address** (Text, Optional): Helps us understand commutes and whether you are also selling.
+* **Postal Code** (Text, Optional): The zip code of your current address.
+* **Property Types You Would Consider** (Select Multiple, Optional): Tick every style that could work — single family, townhouse, condo, apartment, or land.
+* **Preferred Location** (Text, Optional): Name one or more areas you want to live in.
+* **Price Range** (Select One, Required): Your comfortable budget band, from under $250,000 to $2,500,000 or more.
+* **Financing Status** (Select One, Optional): Whether you are pre-approved, pre-qualified, just starting, or paying cash.
+* **When Do You Plan to Buy?** (Select One, Optional): Your timeline, from "as soon as possible" to "just exploring."
 
 ## Tips
-* Please make sure to fill out all required fields.
-* If you have any special requirements or requests, please let us know in the preferred location field.
-* The sales team will contact you based on the information you provide.
-* If you have any questions or need more information, please don't hesitate to contact us.
+
+- Answer the financing and timeline questions honestly — they decide how urgently we bring you listings.
+- List several locations if you are flexible; it widens your shortlist faster.
+- Update us if your budget or timeline changes after submitting.
+
+## Before Publishing
+
+Edit the price-range bands to match your actual market before publishing — the defaults here will not fit every region. This form collects personal contact details, so embed it only on an HTTPS page and tell leads in your privacy policy how their information is stored and shared. If you also serve renters, duplicate the form and swap the price bands for monthly rent ranges rather than mixing both audiences in one intake.

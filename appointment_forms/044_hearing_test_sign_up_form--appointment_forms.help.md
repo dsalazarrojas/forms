@@ -1,38 +1,29 @@
-# hearing_test_sign_up_form - Help Guide
+# Hearing Test Sign-Up Form - Help Guide
+
 ## Purpose
-The "hearing_test_sign_up_form" is a user-facing form for signing up for a hearing test appointment. It allows users to provide necessary information to schedule an effective appointment.
+This form lets adults, parents, and caregivers request a hearing evaluation at an audiology clinic. It collects contact information, preferred scheduling, and the type of hearing concern so the clinic can assign the appropriate clinician and prepare for the visit. Testing is performed in person and results are reviewed with you at the appointment.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide your user input information, which is the first step in the registration process.
-2. Choose the appointment date for your hearing test.
-3. Select the type of test you need to undergo.
-4. Choose your preferred time slot for the appointment.
-5. Select your preferred contact method (phone or email).
-6. Enter any medical history if you have any.
-7. Choose the doctor who will be conducting the test.
-8. Confirm the appointment status (confirmed, pending, or cancelled).
-9. Add any additional comments you would like to provide.
-10. Enter any other relevant patient information.
-11. Finally, enter any details about the appointment.
+Enter your full name, date of birth, phone, and optional email, then choose your preferred date and time for testing. Select the test type that best matches your needs, briefly describe any hearing concerns, and indicate whether you have used hearing aids before. Choose how you would like to be contacted, add any referring provider and accessibility notes, and submit once — staff will confirm the actual slot.
 
 ## Field-by-Field Explanation
-
-* **User Input** (`User Input`, `text`, required: false): Please provide your name or username to help us identify you in the system.
-* **appointment_date** (`appointment_date`, `date`, required: false): Select the date you would like to schedule your appointment. Please note that only one appointment can be scheduled per day.
-* **test_type** (`test_type`, `select_one`, required: true): Choose the type of test you need to undergo.
-* **time_slot** (`time_slot`, `select_one`, required: true): Select your preferred time slot for the appointment from 600, 840, or 960 minutes.
-* **preferred_contact_method** (`preferred_contact_method`, `select_one`, required: true): Choose how you would like to be contacted for your appointment (email or phone).
-* **medical_history** (`medical_history`, `text`, required: false): If you have any medical conditions, please provide your medical history to ensure we can provide you with the best care.
-* **doctor_info** (`doctor_info`, `text`, required: false): Please provide any information about the doctor who will be conducting the test.
-* **medical_specialist** (`medical_specialist`, `select_one`, required: true): Select the doctor who will be conducting your test.
-* **appointment_status** (`appointment_status`, `select_one`, required: true): Confirm the status of your appointment as confirmed, pending, or cancelled.
-* **additional_comments** (`additional_comments`, `text`, required: false): Add any additional comments or details about your appointment.
-* **patient_info** (`patient_info`, `text`, required: false): Please provide any relevant patient information.
-* **appointment_details** (`appointment_details`, `text`, required: false): Enter any details about your appointment.
+* **Full Name** (`full_name`, text, required): Legal name for your clinic record.
+* **Date of Birth** (`date_of_birth`, date, required): YYYY-MM-DD. Helps match records and tailor testing for age-related needs.
+* **Phone Number** (`phone_number`, text, required): Best number for confirmation and schedule updates.
+* **Email Address** (`email_address`, email, optional): Optional confirmation channel. Check spelling if provided.
+* **Preferred Date** (`preferred_date`, date, required): Your first-choice hearing test date.
+* **Preferred Time** (`preferred_time`, time, required): Desired start time. Confirmed by staff based on availability.
+* **Test Type Requested** (`test_type`, select_one, required): Comprehensive Hearing Evaluation, Hearing Aid Consultation, Follow-Up Hearing Check, Tinnitus Assessment, or Pediatric Hearing Screening.
+* **Hearing Concerns** (`hearing_concerns`, text, optional): Brief description of symptoms or situations where hearing is difficult.
+* **Previous Hearing Aid Use** (`previous_hearing_aid_use`, select_one, optional): Yes or No.
+* **Preferred Contact Method** (`preferred_contact_method`, select_one, required): Phone, Text Message, or Email.
+* **Referring Provider** (`referring_provider`, text, optional): Doctor or clinic that referred you, or None.
+* **Accessibility or Additional Notes** (`accessibility_notes`, text, optional): Mobility, communication support, or other needs.
 
 ## Tips
-* Please review your appointment details carefully before submitting the form to avoid duplication.
-* Ensure that you don't have any existing appointments scheduled.
-* If you have any questions or concerns, feel free to contact us.
+* Describe specific situations where hearing is difficult, such as noisy restaurants or soft speech, to help the audiologist prepare.
+* Bring a list of medications and prior audiograms if you have them, even after submitting this form.
+* If the test is for a child, include the child's name in Full Name and note the parent or guardian contact in the notes.
+
+## Before publishing
+Customize test types, session length, and age-range support to exactly what your clinic offers, and ensure preferred dates and times map to real audiology hours — this form is a request, not a confirmed appointment until staff contact you. Do not describe this form or self-reported concerns as a diagnosis or hearing-aid prescription; testing must be conducted and interpreted by a licensed audiologist according to local regulations. Store health-related and contact data with restricted access and a defined retention period, and do not claim HIPAA compliance from the template alone. Provide your privacy notice, cancellation policy, and instructions for urgent symptoms that need prompt medical attention outside routine hearing testing.

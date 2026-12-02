@@ -4,65 +4,112 @@ inputSchema:
     title: Sports Program Accessibility Survey
     pages:
     - id: 1
-      name: title
-      label: sports_program_accessibility_survey
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: category
-      label: sports_forms
-      hint: null
+      name: respondent_role
+      label: Your Role
+      hint: How you are connected to the sports program.
       type: select_one
       options:
-      - sports clubs
-      - schools
-      - community recreation teams
-      required: false
-    - id: 3
-      name: description
-      label: description
-      hint: null
+      - Participant or athlete
+      - Parent or guardian
+      - Coach or instructor
+      - Volunteer or staff
+      - Other
+      required: true
+    - id: 2
+      name: program_name
+      label: Program Name
+      hint: The team, club, or recreation program you are rating.
       type: text
       options: []
+      required: true
+    - id: 3
+      name: program_type
+      label: Program Setting
+      hint: Where the program takes place.
+      type: select_one
+      options:
+      - School team
+      - Community recreation league
+      - Sports club
+      - Other
       required: false
     - id: 4
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
+      name: accessibility_rating
+      label: Overall Accessibility Rating
+      hint: How easy it is for people of different abilities to take part.
       type: select_one
       options:
-      - chatjimmy
-      - jotform
-      required: false
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 5
-      name: output_file_path
-      label: output_file_path
-      hint: null
-      type: text
-      options: []
+      name: physical_access
+      label: Physical Access to Facilities
+      hint: Ramps, accessible restrooms, parking, field or court access.
+      type: select_one
+      options:
+      - Fully accessible
+      - Mostly accessible
+      - Somewhat accessible
+      - Not accessible
       required: false
     - id: 6
-      name: form_ids
-      label: form_ids
-      hint: null
-      type: select_multiple
+      name: communication_access
+      label: Communication and Information Access
+      hint: Whether schedules, sign-ups, and instructions are easy to find and understand.
+      type: select_one
       options:
-      - '89647'
-      - '12345'
+      - Very clear and accessible
+      - Mostly clear
+      - Somewhat unclear
+      - Very unclear
       required: false
     - id: 7
-      name: description
-      label: description
-      hint: null
+      name: inclusion_efforts
+      label: Inclusion and Support for Different Abilities
+      hint: Coaching adaptations, buddy systems, or modified rules.
+      type: select_one
+      options:
+      - Strongly inclusive
+      - Somewhat inclusive
+      - Not very inclusive
+      - Not inclusive at all
+      required: false
+    - id: 8
+      name: barriers_faced
+      label: Barriers You Have Experienced or Observed
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Cost or fees
+      - Transportation
+      - Facility access
+      - Lack of adapted equipment
+      - Communication or language
+      - Attitudes or awareness
+      - No barriers experienced
+      - Other
+      required: false
+    - id: 9
+      name: barriers_other
+      label: Other Barriers
+      hint: If you selected Other above, please describe.
       type: text
       options: []
       required: false
-    - id: 8
-      name: category
-      label: category
-      hint: null
+    - id: 10
+      name: improvement_suggestions
+      label: How Could Accessibility Be Improved?
+      hint: Specific changes that would make the program more welcoming.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else about your experience with this program.
       type: text
       options: []
       required: false

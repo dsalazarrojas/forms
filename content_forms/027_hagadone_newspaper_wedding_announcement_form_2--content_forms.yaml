@@ -1,201 +1,110 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: hagadone_newspaper_wedding_announcement_form_2
+    title: Hagadone Newspaper Wedding Announcement Form
     pages:
     - id: 1
       name: bride_name
-      label: Bride Name
-      hint: null
+      label: Bride's Full Name
+      hint: Enter the bride's full legal name.
       type: text
       options: []
       required: true
     - id: 2
       name: groom_name
-      label: groom_name
-      hint: null
+      label: Groom's Full Name
+      hint: Enter the groom's full legal name.
       type: text
       options: []
       required: true
     - id: 3
       name: wedding_date
       label: Wedding Date
-      hint: null
+      hint: Enter the date of the wedding.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: wedding_time
-      label: Wedding Time
-      hint: null
-      type: time
+      name: wedding_location
+      label: Wedding Location
+      hint: Enter the city and state where the ceremony took place.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: wedding_time_zone
-      label: Wedding Time Zone
-      hint: null
+      name: officiant_name
+      label: Officiant Name
+      hint: Enter the name of the officiant who performed the ceremony.
       type: text
       options: []
       required: false
     - id: 6
-      name: wedding_location
-      label: Wedding Location
-      hint: null
+      name: reception_location
+      label: Reception Location
+      hint: Enter the city, state, and venue of the reception, if held.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: wedding_time_zone_description
-      label: Wedding Time Zone Description
-      hint: null
+      name: parents_names
+      label: Parents' Names
+      hint: Enter the names of the couple's parents if you want them included in the announcement.
       type: text
       options: []
       required: false
     - id: 8
-      name: officiant_name
-      label: Officiant Name
-      hint: null
+      name: announcement_details
+      label: Announcement Details
+      hint: Describe the couple, how they met, or any details you want included in the announcement.
       type: text
       options: []
       required: false
     - id: 9
-      name: wedding_color_scheme
-      label: Wedding Color Scheme
-      hint: null
+      name: include_photo
+      label: Include a Photo?
+      hint: Select whether the announcement should include a photo.
+      type: select_one
+      options: ['Yes', 'No']
+      required: false
+    - id: 10
+      name: photo_caption
+      label: Photo Caption
+      hint: Enter the caption that should appear with the photo, such as the couple's names and date.
       type: text
       options: []
       required: false
-    - id: 10
-      name: invitation_type
-      label: Invitation Type
-      hint: null
-      type: select_one
-      options:
-      - Invitation with photo
-      - Invitation with no photo
-      required: false
     - id: 11
-      name: invitation_design
-      label: Invitation Design
-      hint: null
-      type: select_one
-      options:
-      - Formal
-      - Informal
-      required: false
-    - id: 12
-      name: invitation_text_color
-      label: Invitation Text Color
-      hint: null
-      type: select_one
-      options:
-      - Black
-      - White
-      required: false
-    - id: 13
-      name: invitation_background_color
-      label: Invitation Background Color
-      hint: null
-      type: select_one
-      options:
-      - Gray
-      - Red
-      required: false
-    - id: 14
-      name: invitation_border_color
-      label: Invitation Border Color
-      hint: null
-      type: select_one
-      options:
-      - Blue
-      - Green
-      required: false
-    - id: 15
-      name: reception_location
-      label: Reception Location
-      hint: null
+      name: submitter_name
+      label: Submitter Name
+      hint: Enter the name of the person submitting the announcement.
       type: text
       options: []
       required: true
-    - id: 16
-      name: reception_description
-      label: Reception Description
-      hint: null
+    - id: 12
+      name: submitter_email
+      label: Submitter Email
+      hint: Enter the email where the newspaper can confirm the announcement.
+      type: email
+      options: []
+      required: true
+    - id: 13
+      name: submitter_phone
+      label: Submitter Phone
+      hint: Enter a phone number in case the newspaper needs to follow up.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: reception_date
-      label: Reception Date
-      hint: null
+      required: true
+    - id: 14
+      name: publication_date
+      label: Preferred Publication Date
+      hint: Enter the date you would like the announcement to appear.
       type: date
       options: []
       required: false
-    - id: 18
-      name: reception_time
-      label: Reception Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: reception_time_zone
-      label: Reception Time Zone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: reception_location
-      label: Reception Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: reception_venue
-      label: Reception Venue
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: reception_note
-      label: Reception Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: ceremony_location
-      label: Ceremony Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: ceremony_description
-      label: Ceremony Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: wedding_theme
-      label: Wedding Theme
-      hint: null
+    - id: 15
+      name: comments
+      label: Additional Comments
+      hint: Add any notes or special instructions for the newspaper.
       type: text
       options: []
       required: false

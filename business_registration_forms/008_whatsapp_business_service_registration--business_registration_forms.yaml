@@ -1,92 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: whatsapp_business_service_registration
+    title: WhatsApp Business Service Registration
     pages:
     - id: 1
-      name: business_service_details
-      label: Business Service Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: permissions
-      label: Permissions
-      hint: null
-      type: select_multiple
-      options:
-      - Allow users to see your business profile
-      - Allow users to see your business contact info
-      - Allow users to chat with your business
-      required: true
-    - id: 3
-      name: client_details
-      label: Client Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: permissions
-      label: Contact Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: client_preferences
-      label: Client Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: business_name
       label: Business Name
-      hint: null
+      hint: The name customers will see on your listing.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: business_type
+      label: Business Category
+      hint: The type of service your business offers.
+      type: select_one
+      options:
+      - Retail
+      - Services
+      - Restaurant or Food
+      - Health and Wellness
+      - Education
+      - Real Estate
+      - Other
+      required: true
+    - id: 3
+      name: business_description
+      label: Business Description
+      hint: A short description of what you offer and who you serve.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: business_email
+      label: Business Email
+      hint: Email address customers can use to reach you.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: business_phone
+      label: Business Phone
+      hint: Phone number for customer enquiries outside WhatsApp.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: whatsapp_number
+      label: WhatsApp Number
+      hint: The phone number customers should message on WhatsApp, including the country code.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: country_region
+      label: Country or Region
+      hint: Where your business operates, so customers know your time zone.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: operating_hours
+      label: Operating Hours
+      hint: Optional. When you are available to answer customer messages.
       type: text
       options: []
       required: false
     - id: 9
-      name: business_number
-      label: Business Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: services_on_whatsapp
+      label: Services Customers Can Use on WhatsApp
+      hint: Select all the ways customers can interact with you through WhatsApp.
+      type: select_multiple
+      options:
+      - Order Booking
+      - Appointment Scheduling
+      - Customer Support
+      - Product Catalog
+      - Updates or Offers
+      - Other
+      required: true
     - id: 10
-      name: business_description
-      label: Business Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: permissions
+      label: Permissions You Grant Customers
+      hint: Choose what customers are allowed to see or do with your listing.
+      type: select_multiple
+      options:
+      - Allow Users to See Business Profile
+      - Allow Users to See Contact Info
+      - Allow Users to Chat With Business
+      - Allow Users to Receive Updates or Offers
+      required: true
     - id: 11
-      name: business_email
-      label: Business Email
-      hint: null
-      type: email
-      options: []
+      name: contact_preference
+      label: Preferred Contact Channel
+      hint: How you prefer customers to reach you.
+      type: select_one
+      options:
+      - WhatsApp Chat
+      - Email
+      - Phone Call
+      - Any
       required: false
     - id: 12
-      name: business_phone
-      label: Business Phone
-      hint: null
+      name: website_url
+      label: Website URL
+      hint: Optional. Your website, if customers should see it.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Anything else about your business or listing that should be considered.
       type: text
       options: []
       required: false

@@ -1,79 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: warehouse_evaluation_form
+    title: Warehouse Service Evaluation Form
     pages:
     - id: 1
-      name: rating_1
-      label: rate_warehouse_services
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 2
-      name: service_quality
-      label: how_good_was_service
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: warehouse_condition
-      label: what_was_warehouse_condition
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 4
-      name: comment_section
-      label: comments
-      hint: null
+      name: evaluator_name
+      label: Your Full Name
+      hint: Enter your full name
       type: text
       options: []
-      required: false
-    - id: 5
-      name: contact_info
-      label: how_did_you_get_here
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - Other
-      required: false
-    - id: 6
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: email
-      hint: null
+      required: true
+    - id: 2
+      name: evaluator_email
+      label: Email Address
+      hint: Enter your email address so we can follow up about your feedback
       type: email
       options: []
-      required: false
-    - id: 8
-      name: phone
-      label: phone
-      hint: null
+      required: true
+    - id: 3
+      name: evaluator_phone
+      label: Phone Number
+      hint: Optional — provide a phone number for follow-up
       type: text
       options: []
       required: false
-    - id: 9
-      name: rating_2
-      label: rate_services_again
-      hint: null
+    - id: 4
+      name: warehouse_location
+      label: Warehouse Location
+      hint: Enter the warehouse name or address you are evaluating
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: visit_date
+      label: Date of Visit
+      hint: Select the date you visited or received service from the warehouse
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: overall_rating
+      label: Overall Service Rating
+      hint: Rate your overall experience with the warehouse service
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Excellent
+      - Good
+      - Average
+      - Below Average
+      - Poor
+      required: true
+    - id: 7
+      name: service_quality_rating
+      label: Service Quality Rating
+      hint: Rate the quality of service from the warehouse staff
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Below Average
+      - Poor
+      required: true
+    - id: 8
+      name: warehouse_condition
+      label: Warehouse Condition
+      hint: Select all conditions that applied during your visit
+      type: select_multiple
+      options:
+      - Clean and Organized
+      - Well Lit
+      - Safe Aisles and Signage
+      - Equipment in Good Condition
+      - Temperature Controlled Appropriately
+      - Needs Cleaning or Organization
+      - Safety Concern Noticed
+      required: false
+    - id: 9
+      name: staff_helpfulness
+      label: Staff Helpfulness
+      hint: How helpful and courteous was the warehouse staff?
+      type: select_one
+      options:
+      - Very Helpful
+      - Helpful
+      - Neutral
+      - Unhelpful
+      - Very Unhelpful
+      required: false
+    - id: 10
+      name: timeliness
+      label: Timeliness of Service
+      hint: Was your order, pickup, or delivery handled on time?
+      type: select_one
+      options:
+      - Much Faster Than Expected
+      - On Time
+      - Slightly Delayed
+      - Significantly Delayed
+      required: false
+    - id: 11
+      name: comments
+      label: What Went Well or Could Be Improved?
+      hint: Describe what you appreciated and any issues you encountered
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: recommend
+      label: Would You Recommend This Warehouse?
+      hint: Select whether you would recommend this warehouse to others
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      required: false
+    - id: 13
+      name: follow_up_preference
+      label: May We Contact You About Your Feedback?
+      hint: Choose whether we may contact you to follow up on this evaluation
+      type: select_one
+      options:
+      - 'Yes, by email'
+      - 'Yes, by phone'
+      - 'No, do not contact me'
       required: false

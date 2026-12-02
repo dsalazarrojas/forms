@@ -1,129 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: vendor_onboarding_approval_request_form
+    title: Vendor Onboarding Approval Request Form
     pages:
     - id: 1
-      name: vendor_info
-      label: Vendor Info
-      hint: null
+      name: vendor_legal_name
+      label: Vendor Legal Name
+      hint: Enter the vendor's full legal business name as it appears on registration documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: vendor_dba
+      label: Doing Business As (DBA)
+      hint: Enter the trade name if different from the legal name; otherwise leave blank.
       type: text
       options: []
       required: false
     - id: 3
-      name: billing_info
-      label: Billing Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: vendor_category
+      label: Vendor Category
+      hint: Select the category that best describes what this vendor provides.
+      type: select_one
+      options:
+      - Professional Services
+      - IT and Software
+      - Facilities and Maintenance
+      - Marketing and Creative
+      - Manufacturing and Supply
+      - Other
+      required: true
     - id: 4
-      name: vendor_representative
-      label: Vendor Representative
-      hint: null
+      name: vendor_description
+      label: Description of Goods or Services
+      hint: Briefly describe what the vendor will provide and the intended use.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: vendor_manager
-      label: Vendor Manager
-      hint: null
+      name: vendor_representative
+      label: Vendor Representative Name
+      hint: Enter the primary contact person at the vendor.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: email
-      label: Email
-      hint: null
+      name: representative_email
+      label: Representative Email
+      hint: Enter the vendor representative's business email.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
+      name: representative_phone
+      label: Representative Phone
+      hint: Enter the vendor representative's business phone number.
       type: text
       options: []
       required: false
     - id: 8
       name: vendor_address
-      label: Vendor Address
-      hint: null
+      label: Vendor Street Address
+      hint: Enter the vendor's primary business street address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: vendor_address2
-      label: Vendor Address 2
-      hint: null
+      name: vendor_city
+      label: City
+      hint: Enter the city of the vendor's business address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: vendor_city
-      label: Vendor City
-      hint: null
+      name: vendor_state
+      label: State or Province
+      hint: Enter the state, province, or region.
       type: text
       options: []
       required: false
     - id: 11
-      name: zip
-      label: ZIP
-      hint: null
-      type: number
+      name: vendor_zip
+      label: ZIP or Postal Code
+      hint: Enter the ZIP or postal code.
+      type: text
       options: []
       required: false
     - id: 12
-      name: country
+      name: vendor_country
       label: Country
-      hint: null
-      type: select_multiple
+      hint: Select the vendor's country of operation.
+      type: select_one
       options:
       - United States
       - Canada
       - Mexico
-      required: false
+      - United Kingdom
+      - Other
+      required: true
     - id: 13
-      name: state
-      label: State
-      hint: null
-      type: select_one
-      options:
-      - California
-      - New York
-      - Florida
-      - Texas
-      - Illinois
-      - Ohio
-      - Georgia
-      - North Carolina
-      - Michigan
-      - Pennsylvania
-      - New Jersey
-      - Washington
-      - Arizona
-      - Nevada
-      - Massachusetts
-      - Maryland
-      required: false
-    - id: 14
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: requested_by
+      label: Requested By
+      hint: Enter the name of the internal employee requesting this vendor onboarding.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 14
+      name: department
+      label: Requesting Department
+      hint: Enter the department sponsoring this vendor.
+      type: text
+      options: []
+      required: true
     - id: 15
-      name: submit_button
-      label: Submit
-      hint: null
+      name: approval_notes
+      label: Business Justification
+      hint: Explain why this vendor is needed, alternatives considered, and expected spend or contract term.
       type: text
       options: []
       required: false

@@ -1,72 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: pipeline_inspection_form
+    title: Pipeline Inspection Form
     pages:
     - id: 1
-      name: pipeline_inspection_form
-      label: pipeline_inspection
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: intro_note
+      label: Pipeline Inspection Record
+      hint: Complete this form on site during the inspection. Record what you observe directly and note any conditions you could not verify.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: pipeline_details
-      label: pipeline_details
-      hint: null
+      name: pipeline_identifier
+      label: Pipeline Identifier
+      hint: Enter the pipeline name, segment ID, or asset number as listed in your asset register.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: inspection_date_time
-      label: inspection_date
-      hint: null
-      type: date
+      name: pipeline_location
+      label: Location
+      hint: Enter the location of the inspected segment, including site name, chainage, or GPS if available.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: inspection_time
-      label: inspection_time
-      hint: null
-      type: time
+      name: pipeline_details
+      label: Pipeline Details
+      hint: Describe the segment briefly — for example diameter, material, product carried, or installation year — so the record is identifiable.
+      type: text
       options: []
       required: false
     - id: 5
-      name: condition_of_line
-      label: condition_of_pipeline_line
-      hint: null
-      type: note
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the inspection was carried out.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: pipeline_location
-      label: pipeline_location
-      hint: null
-      type: text
+      name: inspection_time
+      label: Inspection Time
+      hint: Enter the time the inspection started on site.
+      type: time
       options: []
       required: false
     - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: assigned_inspector
-      label: assigned_inspector
-      hint: null
+      name: inspection_type
+      label: Type of Inspection
+      hint: Choose the type of inspection performed at this visit.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Routine Visual Walk
+      - Scheduled Integrity Check
+      - Post-Incident Follow-Up
+      - Pre-Commissioning
+      - Other
+      required: true
+    - id: 8
+      name: condition_of_line
+      label: Condition Observed
+      hint: Select the overall condition based on what you could observe on site.
+      type: select_one
+      options:
+      - Good — No Defects Noted
+      - Minor Issues — Monitor
+      - Defect Found — Repair Required
+      - Critical — Immediate Action Required
+      required: true
     - id: 9
+      name: issues_found
+      label: Defects or Observations
+      hint: Describe any defects, corrosion, leaks, vegetation encroachment, or exposures noted. If none, write None observed.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: action_taken
+      label: Action Taken or Recommended
+      hint: List immediate actions taken on site and any recommended follow-up, such as monitoring, repair, or specialist assessment.
+      type: text
+      options: []
+      required: false
+    - id: 11
       name: assigned_inspector_name
-      label: assigned_inspector_name
-      hint: null
+      label: Inspector Name
+      hint: Enter your full name as the person who carried out this inspection.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: notes
+      label: Additional Notes
+      hint: Add any other relevant notes, such as weather conditions, access constraints, or references to separately stored photos.
       type: text
       options: []
       required: false

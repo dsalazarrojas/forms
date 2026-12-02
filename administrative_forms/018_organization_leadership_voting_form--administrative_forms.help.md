@@ -1,49 +1,26 @@
-# organization_leadership_voting_form - Help Guide
+# Organization Leadership Election Ballot - Help Guide
+
 ## Purpose
-The organization leadership voting form is used to collect and record leadership votes within the organization. This form is an essential tool for the leadership team to make informed decisions and track changes over time.
+
+This ballot collects one vote in an organization leadership election. It is used by eligible members to choose a candidate for a specific position such as president, secretary, or board member. Each submission records the voter's identity, the position at issue, the candidate selected, and the date of voting so the election committee can tally results fairly.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the leadership position you wish to vote on from the "Leadership Position" dropdown list.
-2. Enter the name of the candidate for the selected leadership position.
-3. Enter the vote weight, which represents the importance or strength of your vote.
-4. Add any additional comments or remarks about your vote.
-5. Enter the date and time of submission.
-6. Optionally, enter the email address and phone number of the person submitting the vote.
-7. Enter the name of the person submitting the vote.
-8. Enter the date and time of creation (if this is the initial submission).
-9. Enter the date and time of last update (if this is an updated submission).
-10. Optionally, enter the name of the person updating the submission.
-11. Optionally, enter any additional notes about the submission.
+1. Enter your name and email for verification, then select the leadership position you are voting for.
+2. Choose your preferred candidate — select a listed candidate, write in a name, or abstain — and fill in the write-in name field only if needed.
+3. Confirm your eligibility, add any comments, and submit your ballot once; do not submit multiple ballots for the same position.
 
 ## Field-by-Field Explanation
-- **Leadership Position** (`Leadership Position`, `select_one`, required): Select the leadership position you wish to vote on, such as CEO, Vice President, Manager, Director, or Officer.
-- **Candidate** (`Candidate`, `text`, required): Enter the name of the candidate for the selected leadership position.
-- **Vote Weight** (`Vote Weight`, `number`, required): Enter a numerical value representing the importance or strength of your vote.
-- **Comments** (`Comments`, `text`, optional): Add any additional comments or remarks about your vote.
-- **Email** (`Email`, `email`, optional): Enter the email address of the person submitting the vote (if applicable).
-- **Phone** (`Phone`, `text`, optional): Enter the phone number of the person submitting the vote (if applicable).
-- **Date** (`Date`, `date`, required): Enter the date of submission.
-- **Time** (`Time`, `time`, optional): Enter the time of submission (if applicable).
-- **Note** (`Note`, `text`, optional): Enter any additional notes about the submission.
-- **Submitted By** (`Submitted By`, `text`, optional): Enter the name of the person submitting the vote.
-- **Submitted Date** (`Submitted Date`, `date`, required): Enter the date of submission.
-- **Submitted Time** (`Submitted Time`, `time`, optional): Enter the time of submission (if applicable).
-- **Submitted Note** (`Submitted Note`, `text`, optional): Enter any additional notes about the submission.
-- **Submitted Email** (`Submitted Email`, `email`, optional): Enter the email address of the person submitting the vote (if applicable).
-- **Submitted Phone** (`Submitted Phone`, `text`, optional): Enter the phone number of the person submitting the vote (if applicable).
-- **Created By** (`Created By`, `text`, optional): Enter the name of the person creating the submission (if this is the initial submission).
-- **Created Date** (`Created Date`, `date`, required): Enter the date of creation.
-- **Created Time** (`Created Time`, `time`, optional): Enter the time of creation (if applicable).
-- **Created Note** (`Created Note`, `text`, optional): Enter any additional notes about the submission.
-- **Created Email** (`Created Email`, `email`, optional): Enter the email address of the person creating the submission (if applicable).
-- **Created Phone** (`Created Phone`, `text`, optional): Enter the phone number of the person creating the submission (if applicable).
-- **Updated By** (`Updated By`, `text`, optional): Enter the name of the person updating the submission.
-- **Updated Date** (`Updated Date`, `date`, required): Enter the date of the last update.
-- **Updated Time** (`Updated Time`, `time`, optional): Enter the time of the last update (if applicable).
-- **Updated Note** (`Updated Note`, `text`, optional): Enter any additional notes about the submission.
-- **Updated Email** (`Updated Email`, `email`, optional): Enter the email address of the person updating the submission (if applicable).
-- **Updated Phone** (`Updated Phone`, `text`, optional): Enter the phone number of the person updating the submission (if applicable).
 
-Please fill out this form carefully and accurately to ensure that the data collected will be reliable for future reference and decision-making. If you have any questions or concerns, please don't hesitate to contact us.
+* **Voter Name** (`voter_name`, text, required): Your full name as registered with the organization.
+* **Voter Email** (`voter_email`, email, required): Email used to verify eligibility and send confirmation.
+* **Leadership Position** (`leadership_position`, select_one, required): The office you are voting for.
+* **Candidate Choice** (`candidate`, select_one, required): Candidate A, B, C, Write In, or Abstain.
+* **Write-In Candidate Name** (`write_in_name`, text, optional): Full name when Write In is selected.
+* **Voting Date** (`voting_date`, date, required): Date you are casting this ballot.
+* **Eligibility Confirmation** (`eligibility_confirmation`, select_one, required): Confirm you are eligible and have not already voted for this position.
+* **Comments** (`comments`, text, optional): Any additional notes for the election committee.
+
+## Before publishing
+
+Set eligibility rules, voting deadlines, and whether write-ins and abstentions are permitted — and state them clearly on the ballot before opening the election. Restrict ballot access to verified eligible voters, prevent duplicate voting for the same position, and keep individual votes confidential; publish only aggregated results. This ballot records a preference — it does not by itself certify an election outcome; your bylaws or election rules determine how ties, challenges, and recounts are handled. Retain ballots securely for the period required by your governance rules and delete voter-identifiable data on schedule.

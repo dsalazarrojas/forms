@@ -1,53 +1,43 @@
-# online_store_domain_update_request_form - Help Guide
+# Online Store Domain Update Request - Help Guide
 ## Purpose
-This form is used to update the information associated with an online store domain. It should only be used for authorized updates and changes to the domain.
+This form is used by the owner or authorized staff of an online store to request a change to the store's domain, such as switching to a new domain name or updating where the domain points. It collects the current and new domain, the type of change, the reason, contact details for the person responsible, and the business identity on record so the request can be verified and processed.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Enter the current domain information in the `current_domain` field.
-2. Enter the new domain information in the `new_domain` field.
-3. Select the type of domain change in the `domain_change_type` field (optional).
-4. Provide the reason for the change in the `reason_for_change` field.
-5. Enter the contact person responsible for the change in the `contact_person` field.
-6. Enter the contact email address of the person responsible for the change in the `contact_email` field.
-7. Enter the contact phone number of the person responsible for the change in the `contact_phone` field.
-8. Enter the name of the business in the `business_name` field.
-9. Enter the status of the business in the `business_status` field.
-10. Select the type of business in the `business_type` field (optional).
-11. Enter the address of the business in the `business_address` field.
-12. Enter the city of the business in the `business_city` field.
-13. Select the state of the business in the `business_state` field (optional).
-14. Enter the postal code of the business in the `business_postal_code` field.
-15. Enter the zip code of the business in the `business_zip_code` field.
-16. Enter the country of the business in the `business_country` field.
-17. Enter the website URL of the business in the `website_url` field.
-18. Enter the IP address of the business in the `ip_address` field.
-19. Enter the port number of the business in the `port` field.
-20. Enter the timezone of the business in the `timezone` field.
-21. Add any additional notes about the change in the `notes` field (optional).
+1.  Confirm you are authorized to make this change. A domain update is a significant change that will eventually affect where your online store is found.
+2.  Enter the current and new domain names, and choose the type of change from the drop-down.
+3.  Explain why the change is needed, then provide the contact and business details exactly as they are registered for the domain.
+4.  Fill in the technical fields (IP address, port, timezone) only if you know them and they are needed for the new hosting setup, then note anything else the domain team should know before you submit.
 
 ## Field-by-Field Explanation
+- **Domain Change Request** (`domain_change_request`, `text`, required): Give a short summary of the domain update you are requesting.
+- **Current Domain** (`current_domain`, `text`, required): Enter the domain name currently in use, for example mystore.com.
+- **New Domain** (`new_domain`, `text`, required): Enter the new domain name you want to use, for example mynewstore.com.
+- **Domain Change Type** (`domain_change_type`, `select_one`, required): Choose the kind of change you are requesting so it is routed to the right team, such as changing the domain name or transferring the registrar.
+- **Other Change Details** (`domain_change_other`, `text`, optional): If you selected "Other" above, describe the domain change you need.
+- **Reason for Change** (`reason_for_change`, `text`, required): Explain why you are updating the domain, for example a brand change or getting away from a third-party registrar.
+- **Additional Comments** (`additional_comments`, `text`, optional): Add any extra context that helps process the request, such as a launch date or deadline.
+- **Contact Person** (`contact_person`, `text`, required): Enter the name of the person responsible for this change.
+- **Contact Email** (`contact_email`, `email`, required): Enter the email of the contact person, used for confirmations and authorization messages.
+- **Contact Phone** (`contact_phone`, `text`, required): Enter a phone number for the contact person in case urgent confirmation is needed.
+- **Business Name** (`business_name`, `text`, required): Enter the legal name of the business that owns the domain.
+- **Business Address** (`business_address`, `text`, required): Enter the business street address recorded for the domain.
+- **Business City** (`business_city`, `text`, required): Enter the city where the business is located.
+- **Business State or Province** (`business_state`, `text`, optional): Enter the state or province, for example California.
+- **Business ZIP or Postal Code** (`business_postal_code`, `text`, required): Enter the ZIP or postal code of the business.
+- **Business Country** (`business_country`, `text`, required): Enter the country where the business is registered.
+- **Business Type** (`business_type`, `select_one`, optional): Choose the type of business entity making the request.
+- **Other Business Type** (`business_type_other`, `text`, optional): If you selected "Other" above, describe your business type.
+- **Current Website URL** (`website_url`, `text`, required): Enter the full URL that currently points to your online store, for example https://mystore.com.
+- **Expected New Website URL** (`new_website_url`, `text`, required): Enter the full URL you expect the store to use after the change, for example https://mynewstore.com.
+- **Server IP Address** (`ip_address`, `text`, optional): Enter the IP address of the hosting server that should resolve to the domain, if you know it.
+- **Port** (`port`, `text`, optional): Enter the port used if the site is served from a non-standard port; otherwise leave blank.
+- **Server Timezone** (`timezone`, `text`, optional): Enter the server timezone if it differs from your local timezone.
+- **Notes** (`notes`, `text`, optional): Enter any other information the domain team should know when processing this request.
 
-* **Domain Change Request** (`domain_change_request`, text, required): Enter a short description of the domain change request.
-* **Current Domain** (`current_domain`, text, required): Enter the current domain name and any other relevant information about the current domain.
-* **New Domain** (`new_domain`, text, required): Enter the new domain name and any other relevant information about the new domain.
-* **Domain Change Type** (`domain_change_type`, select_one, optional): Select the type of domain change (Domain Name, Domain Status, or Domain Type).
-* **Reason for Change** (`reason_for_change`, text, required): Provide a clear explanation for the domain change.
-* **Contact Person** (`contact_person`, text, required): Enter the name of the person responsible for the change.
-* **Contact Email** (`contact_email`, email, required): Enter the email address of the person responsible for the change.
-* **Contact Phone** (`contact_phone`, text, required): Enter the phone number of the person responsible for the change.
-* **Business Name** (`business_name`, text, required): Enter the name of the business.
-* **Business Status** (`business_status`, text, required): Enter the status of the business.
-* **Business Type** (`business_type`, select_one, optional): Select the type of business (Business, Organization, or Company).
-* **Business Address** (`business_address`, text, required): Enter the address of the business.
-* **Business City** (`business_city`, text, required): Enter the city of the business.
-* **Business State** (`business_state`, select_one, optional): Select the state of the business (State 1 or State 2).
-* **Business Postal Code** (`business_postal_code`, text, required): Enter the postal code of the business.
-* **Business Zip Code** (`business_zip_code`, text, required): Enter the zip code of the business.
-* **Business Country** (`business_country`, text, required): Enter the country of the business.
-* **Website URL** (`website_url`, text, required): Enter the website URL of the business.
-* **IP Address** (`ip_address`, text, required): Enter the IP address of the business.
-* **Port** (`port`, text, required): Enter the port number of the business.
-* **Timezone** (`timezone`, text, required): Enter the timezone of the business.
-* **Notes** (`notes`, note, optional): Add any additional notes about the change.
+## Before Publishing
+- Restrict this form to authorized store owners or administrators: changing a domain or its registration details can disrupt the store and affect card payments, email delivery, and search ranking. Use a verification step (email confirmation, two-factor, or a company-approval workflow) rather than relying only on the form.
+- Update the contact information and business details here with the exact details registered with the domain registrar, since mismatches can block the change or delay customer verification.
+- Be clear in the form that submitting a request does not mean the change has happened: domain and nameserver updates can take hours or days to propagate, and the site may be briefly unavailable during the switch.
+- Confirm the store keeps its SSL/TLS certificate updated for the new domain so customers do not see a security warning, and mention that in the guide if it applies to your hosting setup.

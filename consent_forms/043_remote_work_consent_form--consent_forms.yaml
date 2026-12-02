@@ -1,201 +1,145 @@
 inputSchema:
   type: object
   properties:
-    title: remote_work_consent_form
+    title: Remote Work Arrangement Consent and Agreement Form
     pages:
     - id: 1
-      name: user
-      label: User
-      hint: null
+      name: employee_full_name
+      label: Employee Full Name
+      hint: The employee requesting or confirming the remote work arrangement.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: employee_id
+      label: Employee ID
+      hint: Your internal employee number, if your organization assigns one.
       type: text
       options: []
       required: false
-    - id: 2
-      name: remote_work_type
-      label: remote_work_type
-      hint: null
-      type: select_one
-      options:
-      - full-time-remote
-      - part-time-remote
-      - remote-work-with-regular-hours
-      - remote-work-with-flexible-hours
-      required: true
     - id: 3
-      name: work_location
-      label: work_location
-      hint: null
-      type: select_multiple
-      options:
-      - home
-      - office
-      - co-working-space
-      - other
+      name: manager_name
+      label: Approving Manager Name
+      hint: The supervisor who has approved this arrangement and will be listed as responsible.
+      type: text
+      options: []
       required: true
     - id: 4
-      name: manager
-      label: manager
-      hint: null
+      name: arrangement_type
+      label: Arrangement Type
+      hint: Select the pattern of remote work being agreed to.
       type: select_one
       options:
-      - manager
-      - assistant-manager
-      - team-lead
+      - Fully remote
+      - Hybrid - regular split between remote and office days
+      - Occasional or ad hoc remote work
       required: true
     - id: 5
-      name: remote_work_start_date
-      label: remote_work_start_date
-      hint: null
-      type: date
+      name: primary_remote_location
+      label: Primary Remote Work Location
+      hint: The city and state (or full address) where you will usually work remotely. Used for payroll, tax, and insurance records.
+      type: text
       options: []
       required: true
     - id: 6
-      name: remote_work_end_date
-      label: remote_work_end_date
-      hint: null
+      name: start_date
+      label: Arrangement Start Date
+      hint: The first day the agreed arrangement takes effect.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: review_or_end_date
+      label: Review or End Date
+      hint: Optional - many arrangements are reviewed after 90 days; enter that review date or a fixed end date if one applies.
       type: date
       options: []
       required: false
-    - id: 7
-      name: remote_work_hours
-      label: remote_work_hours
-      hint: null
+    - id: 8
+      name: scheduled_weekly_hours
+      label: Scheduled Hours Per Week
+      hint: The number of hours per week covered by this arrangement.
       type: number
       options: []
       required: true
-    - id: 8
-      name: remote_work_location
-      label: remote_work_location
-      hint: null
+    - id: 9
+      name: core_availability
+      label: Core Availability Window
+      hint: The hours when you must be reachable and online, for example 10:00 AM to 3:00 PM in your local time zone.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: company_equipment
+      label: Company Equipment Issued
+      hint: Select everything the company is issuing to you for this arrangement.
+      type: select_multiple
+      options:
+      - Laptop
+      - Monitor and peripherals
+      - Company phone
+      - Headset
+      - None - I will use my own equipment per company policy
+      required: true
+    - id: 11
+      name: equipment_notes
+      label: Equipment Notes
+      hint: Optional - anything else about your setup, such as a needed software license or accessory.
       type: text
       options: []
       required: false
-    - id: 9
-      name: remote_work_duties
-      label: remote_work_duties
-      hint: null
+    - id: 12
+      name: security_summary
+      label: Security Practices Summary
+      hint: Remote workers agree to use password-protected networks, keep devices locked when unattended, never share credentials, handle company data only through approved systems, and report suspected security incidents to IT within 24 hours. The full acceptable-use and data-handling policies are available from HR or IT.
       type: note
       options: []
       required: false
-    - id: 10
-      name: remote_work_equipment
-      label: remote_work_equipment
-      hint: null
-      type: select_multiple
-      options:
-      - personal-computer
-      - internet-connection
-      - headset
-      - other
-      required: false
-    - id: 11
-      name: remote_work_commute
-      label: remote_work_commute
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 12
-      name: remote_work_pay_rate
-      label: remote_work_pay_rate
-      hint: null
-      type: number
-      options: []
-      required: true
     - id: 13
-      name: remote_work_comments
-      label: remote_work_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: remote_work_signature_date
-      label: remote_work_signature_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 15
-      name: remote_work_agree
-      label: remote_work_agree
-      hint: null
+      name: security_consent
+      label: Security Practices Agreement
+      hint: Confirming you have read and will follow the summarized security practices and referenced policies.
       type: select_one
       options:
-      - agree
-      - disagree
+      - I agree to follow the security practices described above
+      - I do not agree - please contact me before proceeding
+      required: true
+    - id: 14
+      name: workspace_safety_confirmation
+      label: Workspace Safety Confirmation
+      hint: Confirm your remote workspace is free of obvious hazards and suitable for the work being performed.
+      type: select_one
+      options:
+      - Yes - my workspace meets basic safety expectations
+      - No - I need to discuss my workspace with my manager
+      required: true
+    - id: 15
+      name: terms_agreement
+      label: Terms of Arrangement
+      hint: Your overall acceptance of this arrangement under the company's remote work policy, including that it may be modified or ended with reasonable notice.
+      type: select_one
+      options:
+      - I agree to the terms of this remote work arrangement
+      - I do not agree - please contact me to discuss
       required: true
     - id: 16
-      name: remote_work_disagree_reason
-      label: remote_work_disagree_reason
-      hint: null
+      name: employee_comments
+      label: Employee Comments
+      hint: Optional - scheduling needs, accessibility accommodations already discussed, or questions for HR.
       type: text
       options: []
       required: false
     - id: 17
-      name: remote_work_disagree_reason_2
-      label: remote_work_disagree_reason_2
-      hint: null
+      name: employee_signature
+      label: Employee Signature
+      hint: Type your full legal name to sign this agreement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: remote_work_agree_terms
-      label: remote_work_agree_terms
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
+      name: signed_date
+      label: Date Signed
+      hint: The date you completed this form.
+      type: date
+      options: []
       required: true
-    - id: 19
-      name: remote_work_termination
-      label: remote_work_termination
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 20
-      name: remote_work_conduct
-      label: remote_work_conduct
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: remote_work_conduct_2
-      label: remote_work_conduct_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: remote_work_conduct_3
-      label: remote_work_conduct_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: remote_work_conduct_4
-      label: remote_work_conduct_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: remote_work_conduct_5
-      label: remote_work_conduct_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: remote_work_conduct_6
-      label: remote_work_conduct_6
-      hint: null
-      type: text
-      options: []
-      required: false

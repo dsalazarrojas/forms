@@ -1,27 +1,39 @@
-# seint_beauty_color_match - Help Guide
+# Seint Beauty Color Match Request - Help Guide
+
 ## Purpose
-The "seint_beauty_color_match" form is designed to collect customer details for color matching service. It is a simple and straightforward form that helps customers provide their information for a smooth and efficient process.
+
+This form requests a personalized Seint color match from a makeup artist. You describe your skin tone, undertone, skin type, and the products you want matched, and your artist replies by email with recommended shades. It is used by new and returning customers who want shade guidance before ordering, without having to guess from product photos.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in the required fields as best as you can and submit the form at the end.
-2. If a field is labeled as optional, feel free to skip it if it's not necessary for your case.
+
+1. Enter your name and email so your results reach the right place.
+2. Select every product you want matched - foundation, blush, lip color, and so on.
+3. Describe your skin tone in natural daylight, plus your undertone and skin type if you know them.
+4. Add your current foundation brand and shade if you have one; it is the single most useful clue for finding your closest match.
+5. Submit, then follow the photo instructions at the end of the form.
 
 ## Field-by-Field Explanation
-* **user_input** (`user_input`, text, optional): A field where you can provide any additional information about yourself.
-* **upload_color_match_image** (`color_match_image`, number): A field to upload an image for color matching purposes, please note that this is an optional field.
-* **customer_email** (`customer_email`, email, optional): Enter your email address for communication and account purposes.
-* **customer_phone** (`customer_phone`, text, optional): Provide your phone number for contact and communication.
-* **customer_name** (`customer_name`, text, optional): Enter your full name for identification purposes.
-* **customer_date_of_birth** (`customer_date_of_birth`, date, optional): Enter your date of birth for age verification purposes, note that this is not a required field but recommended for age verification.
-* **seint_color_match_id** (`seint_color_match_id`, number, optional): A unique identifier for color matching purposes.
-* **seint_color_match_type** (`seint_color_match_type`, select_one, optional): Choose the type of color match you require, this field is optional but recommended for better service.
-* **seint_color_match** (`seint_color_match`, select_one, optional): Choose the color you require for matching, this field is optional but recommended.
-* **seint_other_color** (`seint_other_color`, select_multiple, optional): Choose additional colors for matching, this field is optional but recommended.
-* **seint_color_match_image** (`seint_color_match_image`, text, optional): Enter a description for the image you uploaded, this field is optional but recommended for better service.
+
+* **Full Name** (`name`, text, required): How your artist addresses your results.
+* **Email Address** (`email`, email, required): Where your shade recommendations are sent.
+* **Phone Number** (`phone`, text, optional): For customers who prefer a call or text over email.
+* **Products To Color Match** (`color_match_seint_type`, select_multiple, required): Everything you want recommendations for, from foundation to eyeshadow.
+* **Skin Tone Family** (`color_match_seint_color`, select_one, required): Fair, light, medium, tan, or deep - judge in daylight, not indoor lighting.
+* **Undertone** (`color_match_undertone`, select_one, optional): Cool (pink/red), warm (yellow/golden), neutral, or not sure. Check the veins on your wrist: blue-ish suggests cool, green-ish suggests warm.
+* **Current Foundation Brand And Shade** (`current_makeup_shades`, text, optional): Your existing brand and shade name, which lets your artist anchor the match to something known.
+* **Skin Type** (`skin_type`, select_one, optional): Dry, oily, combination, sensitive, or normal. This steers finish recommendations (dewy versus matte).
+* **Skin Concerns Or Notes** (`user_input`, text, optional): Allergies, texture concerns, or anything else worth knowing before shades are chosen.
+* **After You Submit** (`color_match_seint_image`, note, optional): Instructions for sending a bare-face daylight selfie so your artist can fine-tune the match.
 
 ## Tips
-* Make sure to fill in all the required fields.
-* Be as accurate as possible when filling in the fields.
-* If you have any questions or need help, feel free to contact us.
-* The form is designed to be easy to use and should take no more than a few minutes to complete.
+
+* Judge your skin tone near a window in daylight; bathroom lighting skews everything yellow.
+* If you do not know your undertone, say "not sure" rather than guessing - your artist can tell from your selfie.
+* List allergies in the notes field, especially reactions to cosmetic ingredients.
+
+## Before publishing
+
+* State your actual turnaround time for matches in the page copy (for example "results within 2 business days") and keep it current - this is the top customer expectation the form sets.
+* Decide how selfies are received, stored, and deleted before publishing: photos of faces are personal data, and your privacy notice should say who sees them and how long they are kept.
+* Avoid publishing guarantees like "perfect match every time" - screen colors and lighting vary, so promise a recommended match with a swap or adjustment policy instead.
+* If you change the field list, regenerate the Excel export from this yaml instead of editing the spreadsheet directly.

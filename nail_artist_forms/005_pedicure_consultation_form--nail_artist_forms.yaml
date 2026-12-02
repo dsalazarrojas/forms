@@ -17,14 +17,14 @@ inputSchema:
     - id: 1
       name: pedicure_consultation
       label: What is the purpose of the pedicure?
-      hint: null
+      hint: Tell us the main reason for your visit, such as routine upkeep, a special event, or a specific foot concern.
       type: text
       options: []
       required: true
     - id: 2
       name: nail_type
       label: What is the type of nail you have currently?
-      hint: null
+      hint: Select all that apply, including any enhancement you are currently wearing, such as acrylic, tips, or gel.
       type: select_multiple
       options:
       - Acrylic
@@ -35,7 +35,7 @@ inputSchema:
     - id: 3
       name: service_required
       label: What service will you be getting?
-      hint: null
+      hint: Choose the service you are booking today; you can add extra services in the notes field.
       type: select_one
       options:
       - Pedicure
@@ -47,54 +47,61 @@ inputSchema:
     - id: 4
       name: nail_condition
       label: What is the current condition of your nails?
-      hint: null
+      hint: Describe anything the technician should know, such as brittleness, breakage, discoloration, or an active infection.
       type: text
       options: []
       required: true
     - id: 5
       name: foot_condition
       label: What is the current condition of your feet?
-      hint: null
+      hint: Note calluses, dry or cracked skin, bunions, ingrown toenails, or circulation concerns.
       type: text
       options: []
       required: true
     - id: 6
       name: service_notes
       label: Any special notes about the service?
-      hint: null
+      hint: Add allergies, sensitivities, or preferences, such as products to avoid or a shorter appointment.
       type: text
       options: []
       required: false
     - id: 7
       name: client_goals
       label: What are the client's goals for the pedicure?
-      hint: null
+      hint: For example, softened calluses, a glossy polish, or overall foot relaxation.
       type: text
       options: []
       required: false
     - id: 8
       name: nail_procedure
       label: What is the nail procedure that the client would like to get?
-      hint: null
+      hint: Describe the specific treatment requested, such as a classic, spa, or cuticle-care pedicure.
       type: text
       options: []
       required: false
     - id: 9
       name: follow_up
       label: Would the client like to schedule a follow-up appointment?
-      hint: null
+      hint: Answer Yes if you would like to book a future appointment for continued care.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 10
       name: contact_information
       label: How do you want to be contacted for follow-up?
-      hint: null
+      hint: Pick the method you prefer for appointment reminders and follow-up messages.
       type: select_one
       options:
       - Phone
       - Email
       - Text
+      required: false
+    - id: 11
+      name: contact_detail
+      label: What is the best contact detail to reach you at?
+      hint: Provide the phone number or email address that matches the contact method you chose above.
+      type: text
+      options: []
       required: false

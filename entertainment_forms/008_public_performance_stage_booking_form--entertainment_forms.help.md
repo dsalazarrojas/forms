@@ -1,35 +1,28 @@
-We need to create a user-facing help guide for the "public_performance_stage_booking_form" form. This form is used for booking a performance stage for events. The purpose of this form is to gather information from users about their preferred date and time for a performance, as well as any technical needs and contact information. This form should be filled out by users who want to book the performance stage for their event.
+# Public Performance Stage Booking - Help Guide
 
-# public_performance_stage_booking_form - Help Guide
 ## Purpose
-The public_performance_stage_booking_form is used to book the performance stage for events. This form is designed to collect essential information from users about their preferred date, time, and contact details for the performance.
+This form requests the community stage for a public performance such as a concert, play, dance show, or comedy night. Performers, bands, and event organizers fill it out to propose a date and time, describe their technical needs, and give us a contact for confirmation. Submitting it starts the booking conversation - it is a request, not a confirmed reservation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the title of your event or performance in the "Performance Request" field.
-2. Select your preferred date for the event in the "Preferred Date" field.
-3. Choose your preferred time for the event in the "Preferred Time" field.
-4. If you have any specific technical needs for the performance, enter them in the "Technical Needs" field.
-5. Enter the name of the contact person responsible for your event in the "Contact Person" field.
-6. Enter the contact email of the person responsible for your event in the "Contact E-Mail" field.
-7. Enter the contact phone number of the person responsible for your event in the "Contact Phone" field.
+1. Give your event a title and tell us who is performing.
+2. Pick the performance type, preferred date, and show start time.
+3. Estimate how long the performance will run.
+4. List any technical needs and your expected audience size.
+5. Provide the contact person's name, email, and phone number.
 
 ## Field-by-Field Explanation
 
-* **Performance Request**: This field is where you enter the title of your event or performance.
-* **Preferred Date**: Enter the date you prefer for your event. This date will be considered for your booking.
-* **Preferred Time**: Select the time you prefer for your event. This time will be considered for your booking.
-* **Technical Needs**: If you have any specific technical requirements for your performance, enter them here.
-* **Contact Person**: Enter the name of the person responsible for your event.
-* **Contact E-Mail**: Enter the email address of the person responsible for your event.
-* **Contact Phone**: Enter the phone number of the person responsible for your event.
+* **Event or Performance Title** (text, required): The working title we'll use on the calendar and marquee.
+* **Performer or Group Name** (text, required): The act, band, troupe, or organization staging the performance.
+* **Performance Type** (select_one, required): Live music, theater, dance, comedy, spoken word, or other.
+* **Preferred Date** (date, required): The date you'd like the stage; we confirm actual availability by email.
+* **Show Start Time** (time, required): When the performance should begin, not when you arrive to load in.
+* **Estimated Duration** (select_one, required): How long the performance runs, including any intermission.
+* **Technical Needs** (text, optional): Microphones, monitors, playback, lighting, or instruments you need from us.
+* **Expected Audience Size** (number, optional): A rough headcount so we can plan seating within the room's safe capacity.
+* **Contact Person** (text, required): The person authorized to confirm details and sign the venue agreement.
+* **Contact Email** (email, required): Where the availability reply and booking confirmation will be sent.
+* **Contact Phone** (text, required): A number we can call on show week if anything changes.
 
-## Tips
-
-* Make sure to enter accurate contact information to ensure we can reach you with any further questions or updates.
-* If you have any specific requirements for the performance stage, be sure to include them in the "Technical Needs" field.
-* For dates, please use the standard date format (yyyy-mm-dd).
-* If you have any questions about this form, please don't hesitate to contact us.
-
-Note: This help guide is intended to be read from top to bottom, so make sure to fill out each field before proceeding to the next one.
+## Before Publishing
+State clearly that submitting this form does not reserve the stage - dates are confirmed only after staff check availability and a signed venue agreement (and deposit, if used) is in place, so publish your cancellation policy alongside it. Link your technical rider or equipment list so "technical needs" answers can be checked against what the house actually provides. Public performances usually require the organizer to hold liability insurance and sometimes permits: say explicitly which of those stay the organizer's responsibility rather than implying the venue handles them. Note your noise curfew, last-load-out time, and whether ticketing is handled by the venue or the performer before you go live.

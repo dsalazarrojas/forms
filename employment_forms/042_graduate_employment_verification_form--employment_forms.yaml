@@ -4,77 +4,94 @@ inputSchema:
     title: Graduate Employment Verification Form
     pages:
     - id: 1
-      name: graduate_employment_verification_form_first_page
-      label: First Page
-      hint: null
+      name: graduate_name
+      label: Graduate Name
+      hint: Enter the graduate's full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: graduate_employment_verification_form_first_page
-      label: Graduate Contact Information
-      hint: Contact information for the graduate
-      type: text
+      name: graduation_year
+      label: Year of Graduation
+      hint: Enter the year the graduate completed their program.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: graduate_employment_verification_form_employment_details
-      label: Employment Details
-      hint: null
-      type: select_one
-      options:
-      - Employed
-      - Unemployed
-      - Other
-      required: false
+      name: email_address
+      label: Email Address
+      hint: Enter the graduate's current email address.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: graduate_employment_verification_form_employment_details_other
-      label: Other
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter the graduate's current phone number, if available.
       type: text
       options: []
       required: false
     - id: 5
-      name: graduate_employment_verification_form_alumni_tracking
-      label: Alumni Tracking
-      hint: null
-      type: select_multiple
+      name: employment_status
+      label: Current Employment Status
+      hint: Select the option that best describes the graduate's current situation.
+      type: select_one
       options:
-      - Track
-      - Do Not Track
-      required: false
+      - Employed full-time
+      - Employed part-time
+      - Self-employed
+      - Unemployed
+      - Continuing education
+      - Other
+      required: true
     - id: 6
-      name: graduate_employment_verification_form_alumni_tracking_other
-      label: Other
-      hint: null
+      name: employment_status_other
+      label: Other Status Details
+      hint: If you selected Other, describe the graduate's current status.
       type: text
       options: []
       required: false
     - id: 7
-      name: graduate_employment_verification_form_alumni_tracking_other_comment
-      label: Other (if other)
-      hint: null
+      name: employer_name
+      label: Employer Name
+      hint: Enter the name of the graduate's current employer, if employed.
       type: text
       options: []
       required: false
     - id: 8
-      name: graduate_employment_verification_form_school_name
-      label: School Name
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter the graduate's current job title, if employed.
       type: text
       options: []
       required: false
     - id: 9
-      name: graduate_employment_verification_form_school_url
-      label: School URL
-      hint: null
+      name: industry
+      label: Industry
+      hint: Enter the industry the graduate currently works in, if applicable.
       type: text
       options: []
       required: false
     - id: 10
-      name: graduate_employment_verification_form_school_name
-      label: School Name 2
-      hint: null
+      name: alumni_tracking_consent
+      label: May We Track Your Employment Outcomes?
+      hint: Select whether the institution may contact you periodically to track your career progress.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 11
+      name: school_name
+      label: School or Institution Name
+      hint: Enter the name of the school or institution issuing this verification.
       type: text
+      options: []
+      required: true
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space for any other information you want to share.
+      type: note
       options: []
       required: false

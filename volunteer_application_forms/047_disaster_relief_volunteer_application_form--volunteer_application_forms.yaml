@@ -4,109 +4,167 @@ inputSchema:
     title: Disaster Relief Volunteer Application Form
     pages:
     - id: 1
-      name: application_form
-      label: application_form
-      hint: null
-      type: text
+      name: introduction
+      label: About This Application
+      hint: Thank you for offering to help. This application collects the details we need to match you with a disaster relief role. Please answer honestly, especially where it asks about your fitness and availability.
+      type: note
       options: []
       required: false
     - id: 2
-      name: volunteers_name
-      label: volunteers_name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_email
-      label: volunteers_email
-      hint: Enter your email
+      name: email
+      label: Email Address
+      hint: Enter your email address so we can send updates about your application.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_phone
-      label: volunteers_phone
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter the best phone number to reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: emergency_contact_name
-      label: emergency_contact_name
-      hint: null
+      name: address
+      label: Home Address
+      hint: Enter your current home address, including city and state. This helps us match you with nearby relief efforts.
       type: text
       options: []
       required: false
     - id: 6
-      name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter your date of birth. Many volunteer programs require volunteers to be over a certain age.
+      type: date
       options: []
       required: false
     - id: 7
-      name: address
-      label: volunteers_address
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone to contact in an emergency while you are volunteering.
       type: text
       options: []
       required: false
     - id: 8
-      name: available_to_work
-      label: available_to_work
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the best phone number for your emergency contact.
+      type: text
+      options: []
       required: false
     - id: 9
       name: preferred_role
-      label: preferred_role
-      hint: null
+      label: Preferred Role
+      hint: Select the volunteer role you would most like to fill, or choose Other.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Shelter support
+      - Food distribution
+      - First aid or medical support
+      - Search and rescue support
+      - Logistics and transport
+      - Communications
+      - Donations and supply sorting
+      - Construction and repair
+      - Administration
+      - Other
+      required: true
     - id: 10
-      name: skills_and_experience
-      label: skills_and_experience
-      hint: Please include any relevant skills or experience you have.
+      name: skills
+      label: Skills and Experience
+      hint: Describe any relevant skills or experience, such as first aid training, languages you speak, or equipment you can operate.
       type: text
       options: []
       required: false
     - id: 11
-      name: availability
-      label: volunteers_availability
-      hint: null
-      type: date
+      name: certifications
+      label: Certifications or Licenses
+      hint: List any relevant certificates or licenses you hold, for example first aid, a driving license, or a professional license.
+      type: text
       options: []
       required: false
     - id: 12
-      name: end_date
-      label: volunteers_end_date
-      hint: null
+      name: physical_fitness
+      label: Physical Demands
+      hint: Select the option that best describes your ability to perform physically demanding tasks such as lifting and standing for long periods.
+      type: select_one
+      options:
+      - 'Yes'
+      - Yes, with some limitations
+      - 'No'
+      required: false
+    - id: 13
+      name: availability_start
+      label: Earliest Availability Date
+      hint: Select the earliest date you could start volunteering.
       type: date
       options: []
       required: false
-    - id: 13
-      name: volunteer_group
-      label: volunteers_group
-      hint: null
+    - id: 14
+      name: availability_end
+      label: Latest Availability Date
+      hint: Select the last date you would be available until.
+      type: date
+      options: []
+      required: false
+    - id: 15
+      name: days_per_week
+      label: Availability per Week
+      hint: Select roughly how many days per week you could volunteer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 1-2 days
+      - 3-4 days
+      - 5 or more days
+      - Flexible
       required: false
-    - id: 14
-      name: message
-      label: volunteers_message
-      hint: null
-      type: note
+    - id: 16
+      name: deployment_willingness
+      label: Willingness to Deploy
+      hint: Select how far you are willing to travel to help in affected areas.
+      type: select_one
+      options:
+      - Local area only
+      - Anywhere needed
+      - I can only help from home
+      required: false
+    - id: 17
+      name: previous_experience
+      label: Previous Volunteer Experience
+      hint: Have you volunteered with a disaster relief organisation before?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 18
+      name: background_check_consent
+      label: Background Check Consent
+      hint: Some roles require a background check. Select whether you consent to one if it is needed.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: false
+    - id: 19
+      name: references
+      label: References
+      hint: Provide names and contact details for up to two people who can recommend you, if your program requires them.
+      type: text
+      options: []
+      required: false
+    - id: 20
+      name: comments
+      label: Additional Information
+      hint: Add anything else you want the volunteer coordinator to know.
+      type: text
       options: []
       required: false

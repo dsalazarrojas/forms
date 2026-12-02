@@ -34,21 +34,21 @@ inputSchema:
     - id: 5
       name: owner_city
       label: City
-      hint: null
+      hint: The city or town where you reside.
       type: text
       options: []
       required: true
     - id: 6
       name: owner_state
       label: State or Province
-      hint: null
+      hint: The state or province where you reside.
       type: text
       options: []
       required: true
     - id: 7
       name: owner_zip
       label: ZIP or Postal Code
-      hint: null
+      hint: The postal code for your address.
       type: text
       options: []
       required: true
@@ -62,7 +62,7 @@ inputSchema:
     - id: 9
       name: pet_species
       label: Species
-      hint: null
+      hint: Select the species of your pet.
       type: select_one
       options:
       - Dog
@@ -101,7 +101,7 @@ inputSchema:
     - id: 14
       name: pet_sex
       label: Sex
-      hint: null
+      hint: Select the sex of your pet.
       type: select_one
       options:
       - Male
@@ -110,7 +110,7 @@ inputSchema:
     - id: 15
       name: procedure_type
       label: Procedure Type
-      hint: null
+      hint: Select the sterilization procedure being scheduled.
       type: select_one
       options:
       - Spay - Female
@@ -119,7 +119,7 @@ inputSchema:
     - id: 16
       name: procedure_date
       label: Scheduled Procedure Date
-      hint: null
+      hint: The date the sterilization procedure is scheduled.
       type: date
       options: []
       required: true
@@ -133,7 +133,7 @@ inputSchema:
     - id: 18
       name: clinic_name
       label: Clinic or Facility Name
-      hint: null
+      hint: The clinic or facility where the procedure will be performed.
       type: text
       options: []
       required: true
@@ -218,7 +218,7 @@ inputSchema:
     - id: 28
       name: follow_up_appointment
       label: Follow-Up Appointment
-      hint: null
+      hint: Select whether a follow-up appointment was scheduled.
       type: select_one
       options:
       - Scheduled - Date Provided
@@ -242,7 +242,7 @@ inputSchema:
     - id: 31
       name: payment_agreement
       label: I Agree to Pay the Agreed Upon Fee
-      hint: null
+      hint: Confirm you will pay the agreed fee for the procedure.
       type: select_one
       options:
       - Yes I Agree
@@ -259,31 +259,31 @@ inputSchema:
       required: true
     - id: 33
       name: owner_questions
-      label: Do You Have Any Questions
-      hint: null
+      label: Do You Have Any Questions?
+      hint: Select whether you have any questions about the procedure.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 34
       name: questions_details
       label: Please List Your Questions
-      hint: If yes describe
+      hint: If you have questions, write them here so staff can answer before the procedure.
       type: text
       options: []
       required: false
     - id: 35
       name: owner_signature
       label: Owner Electronic Signature
-      hint: Type your full name
+      hint: Type your full name as your electronic signature.
       type: text
       options: []
       required: true
     - id: 36
       name: consent_date
       label: Date of Consent
-      hint: null
+      hint: The date you sign this consent form.
       type: date
       options: []
       required: true

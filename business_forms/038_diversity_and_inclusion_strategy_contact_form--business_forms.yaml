@@ -1,61 +1,69 @@
 inputSchema:
   type: object
   properties:
-    title: diversity_and_inclusion_strategy_contact_form
+    title: Diversity and Inclusion Strategy Inquiry Form
     pages:
     - id: 1
       name: first_name
-      label: first name
-      hint: null
+      label: First Name
+      hint: Enter your first name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last name
-      hint: null
+      label: Last Name
+      hint: Enter your last name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: organization
-      label: organization
-      hint: null
+      label: Organization Name
+      hint: Enter your company or organization name
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: email
-      hint: null
+      label: Work Email
+      hint: Enter your business email address
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Best phone number to reach you (optional)
       type: text
       options: []
       required: false
     - id: 6
-      name: goal
-      label: goal
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: primary_goal
+      label: Primary Goal
+      hint: What would you most like help with?
+      type: select_one
+      options:
+      - Building a D&I Strategy
+      - Training and Workshops
+      - Policy Review
+      - Culture Assessment
+      - Other
+      required: true
     - id: 7
-      name: challenge
-      label: challenge
-      hint: null
+      name: current_challenge
+      label: Current Challenge
+      hint: Briefly describe the challenge or situation you want to address
       type: text
       options: []
       required: false
     - id: 8
-      name: challenge_other
-      label: challenge other
-      hint: null
-      type: text
-      options: []
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How should we follow up with you?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either is fine
       required: false

@@ -1,110 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: orchestra_leader_recommendation_form
+    title: Orchestra Musician Recommendation
     pages:
     - id: 1
       name: orchestra_leader_recommendation_form_1
-      label: orchestra_leader
-      hint: null
+      label: Your Name
+      hint: You, the person recommending the musician — usually an orchestra leader, director, or teacher.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: musician
-      label: musician
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: music_director
+      label: Your Role
+      hint: How you know the musician you are recommending.
+      type: select_one
+      options:
+      - Orchestra Leader
+      - Music Director or Conductor
+      - School Music Teacher
+      - Private Instructor
+      - Other
+      required: true
     - id: 3
-      name: event_date
-      label: event_date
-      hint: null
-      type: date
+      name: orchestra
+      label: Your Orchestra or Ensemble
+      hint: The ensemble you lead or direct, if applicable.
+      type: text
       options: []
       required: false
     - id: 4
-      name: event_time
-      label: event_time
-      hint: null
-      type: time
+      name: school
+      label: School or Organization
+      hint: Your school or organization, if the recommendation is made in that capacity.
+      type: text
       options: []
       required: false
     - id: 5
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We send your submission receipt and any follow-up questions here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional — for urgent questions during selection.
       type: text
       options: []
       required: false
     - id: 7
-      name: music_director
-      label: music_director
-      hint: null
+      name: musician
+      label: Musician's Full Name
+      hint: The student or player you are recommending.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: teacher
-      label: teacher
-      hint: null
+      name: instrument
+      label: Instrument or Voice Part
+      hint: The musician's primary instrument or voice part.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: school
-      label: school
-      hint: null
+      name: music_department
+      label: Current Ensemble or Music Department
+      hint: Where the musician currently plays, for example school band, youth orchestra, or conservatory program.
       type: text
       options: []
       required: false
     - id: 10
       name: event_name
-      label: event_name
-      hint: null
+      label: Event or Program
+      hint: The concert, festival, or program you are nominating them for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: instrument
-      label: instrument
-      hint: null
-      type: text
+      name: event_date
+      label: Event Date
+      hint: The date of the event, from the published schedule.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: recommendation
-      label: recommendation
-      hint: null
+      name: event_description
+      label: Musician's Experience Summary
+      hint: Brief background — years playing, ensembles, auditions passed, solos performed.
       type: text
       options: []
       required: false
     - id: 13
-      name: music_department
-      label: music_department
-      hint: null
+      name: recommendation
+      label: Recommendation Statement
+      hint: Why this musician deserves the spot — preparation, musicianship, reliability, and readiness for this event.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: event_description
-      label: event_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: orchestra
-      label: orchestra
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

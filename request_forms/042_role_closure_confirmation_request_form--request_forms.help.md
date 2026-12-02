@@ -1,34 +1,31 @@
 # Role Closure Confirmation Request Form - Help Guide
+
 ## Purpose
-The Role Closure Confirmation Request Form is a crucial part of the role closure process. It helps to track and document the closure of roles in a structured manner, ensuring that all necessary steps are taken to complete the process.
+This form documents a formal request to close an open role or requisition and captures the approval needed to do so. It is used by hiring managers, HR partners, and department leads when a position is no longer required due to restructuring, budget changes, or a completed hire. The submission creates an auditable record of who requested the closure, why it is justified, and who authorized it.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Enter your role type by selecting "Form Type" from the dropdown menu.
-2.  Provide a brief reason for the role closure request.
-3.  Enter the date and time of the request.
-4.  Enter your justification for the request.
-5.  Confirm that the role has been reviewed and approved by the relevant stakeholders (HR, IT, or Manager).
-6.  Select the location where the confirmation took place.
-7.  Enter the time and date of the confirmation.
-8.  Provide any additional comments or feedback.
-9.  Choose the current status of the role (Open or Closed).
-10.  Select the individuals who confirmed the role closure (HR, IT, or Manager).
-11.  Confirm that you have the necessary permissions and access to complete the form.
+## How to Complete This Form
+1. Enter your name, work email, and department so the reviewer can identify the requester.
+2. Provide the role title exactly as it appears in the HR system and add the role ID or requisition number if available.
+3. Select the primary reason for closure and explain the details in your own words.
+4. Choose the requested closure date and describe the business justification, including any handover or coverage plan.
+5. Enter the name of the person who approved the closure, the confirmation date, and which groups reviewed it.
+6. Set the current status and add any additional comments before submitting.
 
 ## Field-by-Field Explanation
+* **Requester Name** (`requester_name`, required): Your full name for the request record.
+* **Requester Email** (`requester_email`, required): Work email for follow-up.
+* **Department** (`requester_department`, required): Team that owns the role.
+* **Role Title** (`role_title`, required): Exact title to be closed.
+* **Role ID or Requisition Number** (`role_id`, optional): Reference number if one exists.
+* **Reason for Closure** (`closure_reason`, required): Select the best-fit reason; choose Other if none matches and explain in details.
+* **Reason Details** (`reason_details`, required): Short narrative of the circumstances.
+* **Requested Closure Date** (`requested_closure_date`, required): Desired effective date.
+* **Business Justification** (`justification`, required): Impact and coverage plan.
+* **Confirmed By** (`confirming_person`, required): Name of the approver.
+* **Confirmation Date** (`confirmation_date`, required): Date approval was given.
+* **Confirming Parties** (`confirming_parties`, optional): Check all groups that reviewed it.
+* **Current Status** (`request_status`, required): Open, Approved, Closed, or Withdrawn.
+* **Additional Comments** (`additional_comments`, optional): Any extra context.
 
-* **Form Type** (`form_1_form_type`): This field requires you to select the type of form you are filing. Choose "Form Type" from the dropdown menu.
-* **Reason** (`form_1_reason`): Enter a brief explanation for why you need to close the role. This will help your supervisor or manager understand the context of the request.
-* **Request Date** (`form_1_request_date`): Enter the date when you submitted this role closure request.
-* **Request Time** (`form_1_request_time`): Enter the time when you submitted this role closure request.
-* **Justification** (`form_1_justification`): Provide a detailed explanation of why the role should be closed.
-* **Confirmed By** (`form_1_confirmed_by`): Confirm that the role has been reviewed and approved by the relevant stakeholders (HR, IT, or Manager).
-* **Confirmed Date** (`form_1_confirmed_date`): Enter the date when the role was confirmed.
-* **Comments** (`form_1_comments`): Enter any additional comments or feedback about the role closure process.
-* **Form Status** (`form_1_form_status`): Choose whether the role is currently Open or Closed.
-* **Who Confirmed** (`form_1_who_confirmed`): Select the individual(s) who confirmed the role closure (HR, IT, or Manager).
-* **Confirmed Location** (`form_1_confirmed_location`, `form_1_confirmed_location_2`, `form_1_confirmed_location_3`, etc.): Select the location(s) where the confirmation took place.
-* **Confirmed Time** (`form_1_confirmed_time`, `form_1_confirmed_time_2`, `form_1_confirmed_time_3`, etc.): Enter the time when the role was confirmed.
-* **Confirmed Date/Time** (`form_1_confirmed_date_time`, `form_1_confirmed_date_time_2`, `form_1_confirmed_date_time_3`, etc.): Enter the date and time when the role was confirmed.
+## Before Publishing
+This form creates an internal HR record; it does not itself close payroll, revoke system access, or satisfy labor-law notice requirements. Before publishing, confirm who has authority to approve a closure in your organization and whether finance or IT deprovisioning must be triggered separately. Set a retention period for these records consistent with your HR data policy, restrict access to HR and the hiring chain, and remove the generic status values if your workflow uses different terminology. Do not add fields that collect sensitive personal data beyond what is needed to identify the role.

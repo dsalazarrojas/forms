@@ -1,54 +1,65 @@
 inputSchema:
   type: object
   properties:
-    title: piercing_service_waitlist
+    title: Piercing Service Waitlist Form
     pages:
     - id: 1
-      name: client_details
-      label: Client Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: preferred_services
-      label: Preferred Services
-      hint: null
+      name: contact_info
+      label: Phone or Email
+      hint: Enter the best way to notify you when a slot opens.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: artist_preferred
-      label: Artist Preferred
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: preferred_services
+      label: Desired Piercing Service
+      hint: Select the piercing you want.
+      type: select_one
+      options:
+      - Ear Lobe
+      - Helix or Cartilage
+      - Nose
+      - Lip
+      - Eyebrow
+      - Navel
+      - Other
+      required: true
     - id: 4
-      name: services_offered
-      label: Services Offered
-      hint: null
+      name: artist_preferred
+      label: Preferred Artist
+      hint: Enter an artist name if you have a preference, or write No Preference.
       type: text
       options: []
       required: false
     - id: 5
       name: appointment_time
-      label: Appointment Time
-      hint: null
-      type: text
+      label: First Available Date
+      hint: When is the earliest you could come in?
+      type: date
       options: []
       required: false
     - id: 6
-      name: additional_notes
-      label: Additional Notes
-      hint: null
-      type: text
-      options: []
+      name: preferred_time
+      label: Preferred Time of Day
+      hint: Select your preferred time window.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - Anytime
       required: false
     - id: 7
-      name: preferred_time
-      label: Preferred Time
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any allergies, aftercare questions, or accessibility needs.
       type: text
       options: []
       required: false

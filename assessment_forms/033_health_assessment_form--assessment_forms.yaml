@@ -1,200 +1,142 @@
 inputSchema:
   type: object
   properties:
-    title: health_assessment_form
+    title: Health Assessment Form
     pages:
     - id: 1
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: note
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full name as shown on their identification
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter the patient's date of birth (YYYY-MM-DD)
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter today's date or the date the assessment is performed
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: chief_concern
+      label: Chief Concern or Reason for Visit
+      hint: Briefly describe the main health concern in the patient's own words
+      type: text
       options: []
       required: false
-    - id: 2
-      name: allergies
-      label: allergies
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: medical_history_conditions
-      label: Medical History Conditions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: medical_history_diseases
-      label: Medical History Diseases
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 5
-      name: health_assessment_1
-      label: Health Assessment 1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: allergies
+      label: Allergies
+      hint: List all known drug, food, or environmental allergies, or write None
+      type: text
+      options: []
       required: false
     - id: 6
-      name: health_assessment_2
-      label: Health Assessment 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: current_medications
+      label: Current Medications
+      hint: List medications, dosages, and how often taken, or write None
+      type: text
+      options: []
       required: false
     - id: 7
-      name: health_assessment_3
-      label: Health Assessment 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: health_assessment_4
-      label: Health Assessment 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: health_assessment_5
-      label: Health Assessment 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: health_assessment_6
-      label: Health Assessment 6
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: health_risks
-      label: Health Risks
-      hint: null
+      name: past_medical_history
+      label: Past Medical History
+      hint: Select any conditions the patient has been diagnosed with in the past
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Hypertension
+      - Diabetes
+      - Heart disease
+      - Asthma or COPD
+      - Mental health condition
+      - Cancer
+      - None of the above
+      required: false
+    - id: 8
+      name: family_history
+      label: Family History
+      hint: Briefly note relevant conditions in close family members (e.g., mother with diabetes)
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: smoking_status
+      label: Smoking Status
+      hint: Select the option that best describes tobacco use
+      type: select_one
+      options:
+      - Never smoked
+      - Former smoker
+      - Current occasional smoker
+      - Current daily smoker
+      required: false
+    - id: 10
+      name: alcohol_use
+      label: Alcohol Use
+      hint: Select how often the patient consumes alcohol
+      type: select_one
+      options:
+      - Never
+      - Occasionally
+      - Weekly
+      - Daily
+      required: false
+    - id: 11
+      name: exercise_frequency
+      label: Exercise Frequency
+      hint: Select how often the patient engages in physical activity
+      type: select_one
+      options:
+      - Rarely or never
+      - 1-2 times per week
+      - 3-4 times per week
+      - 5 or more times per week
       required: false
     - id: 12
-      name: medications
-      label: Medications
-      hint: null
+      name: vital_signs_notes
+      label: Vital Signs and Measurements
+      hint: Enter blood pressure, heart rate, temperature, weight, and height if taken today
       type: text
       options: []
       required: false
     - id: 13
-      name: test_results
-      label: Test Results
-      hint: null
-      type: text
-      options: []
+      name: health_risks_screening
+      label: Health Risk Screening
+      hint: Select any risk factors that apply to this patient
+      type: select_multiple
+      options:
+      - High blood pressure
+      - High cholesterol
+      - Sedentary lifestyle
+      - Unhealthy diet
+      - Stress or poor sleep
+      - None identified
       required: false
     - id: 14
-      name: medical_history_notes
-      label: Medical History Notes
-      hint: null
+      name: test_results
+      label: Recent Test Results
+      hint: Summarize recent lab or screening results, or write Pending or Not applicable
       type: text
       options: []
       required: false
     - id: 15
-      name: medical_history_comments
-      label: Medical History Comments
-      hint: null
+      name: assessor_notes
+      label: Assessor Notes and Plan
+      hint: Enter clinical observations, risk assessment summary, and next steps
       type: text
       options: []
       required: false
     - id: 16
-      name: medical_history_other
-      label: Medical History Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: medical_history_other_details
-      label: Medical History Other Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: medical_history_other_info
-      label: Medical History Other Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: medical_history_other_info_2
-      label: Medical History Other Info 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: health_risk_assessment
-      label: Health Risk Assessment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: followup_instructions
-      label: Follow-up Instructions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_history_other_medical_info
-      label: Medical History Other Medical Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: medical_history_other_family_info
-      label: Medical History Other Family Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: medical_history_other_social_info
-      label: Medical History Other Social Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: medical_history_other_education
-      label: Medical History Other Education
-      hint: null
+      name: follow_up_instructions
+      label: Follow-Up Instructions
+      hint: Enter recommended follow-up actions, referrals, or return visit timing
       type: text
       options: []
       required: false

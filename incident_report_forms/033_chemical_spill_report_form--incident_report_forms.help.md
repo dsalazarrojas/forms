@@ -63,3 +63,10 @@ This form is designed to gather information about chemical spills that have occu
 * **Reviewer Name**: Enter the name of the person reviewing this report.
 * **Reviewer Signature**: Confirm that the report has been reviewed.
 * **Reporter Signature**: Confirm that the report is accurate.
+
+## Before Publishing
+
+*   Spill reporting obligations vary by location and by the substance involved (for example, OSHA, EPA, and state or local environmental agencies each have their own thresholds and deadlines). Completing this form does not by itself satisfy any of those obligations, so confirm which reports are legally required for the specific substance and quantity before submitting anything externally.
+*   Keep the substance's Safety Data Sheet (SDS) and CAS number on hand while filling this out — several fields depend on that information, and it speeds up review by your safety officer.
+*   This form is an internal record for your facility. Only include information you are authorized to share; notify your safety and environmental officers as early as possible so they can start any required external reporting on time.
+*   Cleanup and disposal of spilled material should follow your facility's hazardous-waste procedures — do not describe a disposal method on this form that has not already been approved for that substance.

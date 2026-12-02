@@ -1,41 +1,29 @@
-# sustainability_summit_attendee_registration - Help Guide
+# Sustainability Summit Attendee Registration — Help Guide
+
 ## Purpose
-The "sustainability_summit_attendee_registration" form is designed to collect information from attendees of the sustainability summit. This form will be used to track attendee details, interests, and preferences.
+This form registers attendees for the sustainability summit, whether you are joining in person or virtually. It is used by professionals, students, and community members who want access to the session tracks, workshops, and networking. You provide your name and email, how you will attend, the tracks you are interested in, your dietary requirements, and your agreement to the summit code of conduct.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Fill in the general information section with your details.
-2. Provide your contact information in the contact section.
-3. Select your interests and activities in the activity interests section.
-4. Choose your dietary needs in the dietary needs section.
-5. Indicate your policy consent and email preferences in the policy consent and email preferences sections.
-6. Provide any additional policy declarations if necessary.
+1. Enter your full name, and optionally your job title or organization for your badge.
+2. Provide the email address where confirmations and joining details should go.
+3. Choose whether you will attend in person or virtually.
+4. Select the session tracks you expect to join and any dietary requirements.
+5. Review the linked code of conduct, acknowledge it, and add any accessibility needs.
 
 ## Field-by-Field Explanation
-### General Information
-* **General Information** (`1`, `text`, required: false): This section is for providing general information about yourself. Enter your name, title, or any other relevant details as you see fit.
+*   **Full Name** (`general_info`, text, required): Your name for the badge and attendee list.
+*   **Job Title or Organization** (`job_title`, text, optional): Shown on your badge; helps organizers mix discussion groups across sectors.
+*   **Email Address** (`contact_info`, email, required): Where your confirmation, schedule changes, and venue or joining details are sent.
+*   **Attendance Format** (`attendance_format`, select one, required): In-person or virtual attendance, so rooms and streams are sized correctly.
+*   **Session Tracks of Interest** (`activity_interests`, select multiple, required): The tracks you are likely to attend — this drives room assignments and capacity planning.
+*   **Dietary Requirements** (`dietary_needs`, select multiple, required): What catering must provide. Select "No Restrictions" if none apply.
+*   **Code of Conduct Acknowledgment** (`policy_consent`, select one, required): Confirms you have read and agree to the summit code of conduct linked on this page.
+*   **Email Updates** (`email_preferences`, select one, optional): Whether you want program updates beyond your registration confirmation.
+*   **Accessibility Needs or Other Notes** (`policy_declaration`, text, optional): Mobility access, captioning, or other preparations organizers should make.
 
-### Contact Information
-* **Contact Information** (`2`, `text`, required: false): This section is for providing your contact details. Enter your email address, phone number, or any other contact information you feel comfortable sharing.
-
-### Activity Interests
-* **Activity Interests** (`3`, `select_multiple`, required: false): Select all the activities you are interested in attending during the summit. You can choose more than one activity.
-
-### Dietary Needs
-* **Dietary Needs** (`4`, `select_multiple`, required: false): If you have any dietary restrictions or needs, please select them here. You can choose more than one option.
-
-### Policy Consent
-* **Policy Consent** (`5`, `select_multiple`, required: false): Check the boxes for the policies you consent to. This includes agreeing to the summit's code of conduct, terms and conditions, and other relevant policies.
-
-### Email Preferences
-* **Email Preferences** (`6`, `select_multiple`, required: false): Choose how you would like to receive emails from the summit organizers. You can select multiple options.
-
-### Policy Declaration
-* **Policy Declaration** (`7`, `text`, required: false): This is an optional section for providing any additional policy declarations. Please enter any relevant information here.
-
-### Tips
-* Make sure to complete all the required fields.
-* Double-check your selections in the activity interests, dietary needs, and policy consent sections.
-* If you have any questions or concerns, contact the summit organizers.
-* Review the summit's policies and terms before completing this form.
+## Before Publishing
+*   Replace the Session Tracks options with the summit's actual published tracks before going live — interest counts only mean something against real sessions.
+*   Link the current code of conduct and privacy policy at the top of the form; an acknowledgment is only meaningful against a document attendees can actually read, and keep dated consent records.
+*   State clearly whether meals or refreshments are included — the Dietary Requirements field assumes catering is provided.
+*   Virtual joining links should be emailed to registered attendees only; do not publish them on the confirmation page.
+*   Tickets or fees, if any, should be collected through your ticketing platform — this form does not collect payment details.

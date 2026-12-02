@@ -1,32 +1,36 @@
-# ppe_and_tools_inventory_form - Help Guide
+# PPE and Tools Inventory Form - Help Guide
+
 ## Purpose
-This form is used to track the inventory of PPE and tools within an organization.
+
+This form captures point-in-time inventory counts for personal protective equipment and work tools. It is used by warehouse staff, safety officers, or crew supervisors to record what is on hand at each storage location. The form collects the count date, storage location, item category and name, quantity, condition, assignment, and any reorder or expiry notes.
 
 ## How To Complete This Form
-To complete this form, please follow the instructions below.
 
-1. Determine which fields are relevant to the information you are tracking and fill out the corresponding fields.
-2. Fill out the **form details** field with any additional information about the tool.
-3. Select the **PPE category** of the tool from the dropdown menu.
-4. Enter the **tool name** in the text field.
-5. Enter the **quantity** of the tool.
-6. Enter a brief **description** of the tool.
-7. Enter the **serial number** of the tool.
-8. Enter the **manufacturer** of the tool.
-9. Select whether the tool is located at **location** from the dropdown menu.
-10. Enter the **asset value** of the tool.
-11. Select whether the tool is **assigned to** from the dropdown menu.
-12. Enter any additional **notes** about the tool in the free-text field.
+1. Select the inventory date and storage location, then choose the item category and enter the item name.
+2. Add description, serial or lot number, brand, quantity on hand, and the condition of the items.
+3. Record who the items are assigned to, optionally add unit value, and note any reorder, expiry, or storage issues before submitting one entry per item type or location.
 
 ## Field-by-Field Explanation
-* **Form Details**: A brief description of the form to help you get started.
-* **PPE Category**: Select the category of the tool (e.g., safety glasses, gloves, etc.).
-* **Tool Name**: Enter the name of the tool.
-* **Quantity**: Enter the number of tools you have.
-* **Description**: Enter a brief description of the tool.
-* **Serial Number**: Enter the serial number of the tool.
-* **Manufacturer**: Enter the manufacturer of the tool.
-* **Location**: Select where the tool is located (e.g., warehouse, office, etc.).
-* **Asset Value**: Enter the value of the tool.
-* **Assigned To**: Select whether the tool is assigned to a person or group.
-* **Notes**: Enter any additional comments about the tool.
+
+* **PPE and Tools Inventory Record** (`intro_note`, `note`, optional): Guidance to count what is physically present and submit one entry per item type.
+* **Inventory Date** (`inventory_date`, `date`, required): Date the count was performed.
+* **Storage Location** (`location`, `select_one`, required): Where the items are stored. Choose Other if your location is not listed.
+* **Category** (`ppe_category`, `select_one`, required): Whether the entry is PPE, a hand or power tool, measuring equipment, or a consumable.
+* **Item Name** (`tool_name`, `text`, required): Common name, for example Safety Glasses or Cordless Drill.
+* **Description or Model** (`description`, `text`, optional): Model, size, or details that distinguish similar items.
+* **Serial or Lot Number** (`serial_number`, `text`, optional): Serial, lot, or batch number if present. Leave blank if not applicable.
+* **Manufacturer or Brand** (`manufacturer`, `text`, optional): Brand as shown on the item or packaging.
+* **Quantity on Hand** (`quantity`, `number`, required): Count of usable items. Exclude damaged or expired stock.
+* **Condition** (`condition_status`, `select_one`, required): Serviceable, needs inspection, damaged, or expired.
+* **Assigned To** (`assigned_tool`, `text`, optional): Person, crew, or department. Leave blank for shared stock.
+* **Unit Value** (`asset_value`, `number`, optional): Approximate value per item for valuation. Omit if not tracked.
+* **Notes** (`notes`, `text`, optional): Reorder needs, expiry dates, or storage concerns.
+
+## Before publishing
+
+Align the storage locations, categories, and condition values with your actual asset-management and safety-stock system, and set reorder thresholds so low counts trigger a separate purchasing workflow rather than relying on this form alone. This form is an inventory record, not a certification that PPE meets a safety standard or that tools are inspected — keep inspection, calibration, and expiry tracking in their dedicated processes. Limit value fields to approximate figures and do not collect financial account data; retain inventory records for the period your operational and audit policies require.
+
+## Tips
+
+* Submit one entry per item type per location rather than combining different items in a single count — it produces cleaner stock reports.
+* Use the condition field to quarantine damaged or expired items and arrange separate disposal or replacement.

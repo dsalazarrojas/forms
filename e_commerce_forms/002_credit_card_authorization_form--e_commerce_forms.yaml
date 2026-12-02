@@ -1,189 +1,134 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: credit_card_authorization_form
+    title: Credit Card Authorization Form
     pages:
     - id: 1
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Enter the cardholder's full name exactly as it appears on the credit card.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: card_number
-      label: Card Number
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Provide the email address where the authorization confirmation and receipt should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: expiration_date
-      label: Expiration Date
-      hint: null
-      type: date
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number where you can be reached if the transaction needs to be confirmed.
+      type: text
       options: []
       required: false
     - id: 4
-      name: cvv
-      label: Cvv
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: customer_email
-      label: Customer Email
-      hint: required
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone_number
-      label: Phone Number
-      hint: required
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: zip_code
-      label: Zip Code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: card_type
       label: Card Type
-      hint: null
-      type: select_multiple
-      options:
-      - Visa
-      - Mastercard
-      - Amex
-      required: false
-    - id: 10
-      name: cvc
-      label: Cvc
-      hint: required
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: customer_ip
-      label: Customer IP
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: card_issuer
-      label: Card Issuer
-      hint: required
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: cvv2
-      label: cvv2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: card_brand
-      label: Card Brand
-      hint: null
+      hint: Select the network of the card you are using for this payment.
       type: select_one
       options:
       - Visa
-      - Discover
-      - Amex
       - Mastercard
-      - JCB
-      - Diners
+      - American Express
+      - Discover
+      required: true
+    - id: 5
+      name: card_number
+      label: Card Number
+      hint: Enter the full card number as digits only, with no spaces or dashes.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: expiration_date
+      label: Expiration Date
+      hint: Select the month and year the card expires.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: cvv
+      label: Security Code (CVV)
+      hint: Enter the 3-digit security code on the back of the card (4 digits for American Express).
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: billing_address
+      label: Billing Address
+      hint: Enter the street address that is registered to this credit card.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: billing_city
+      label: Billing City
+      hint: Enter the city of the billing address registered to this card.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: billing_state
+      label: Billing State
+      hint: Enter the state or province of the billing address registered to this card.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: billing_zip
+      label: Billing ZIP Code
+      hint: Enter the postal or ZIP code of the billing address registered to this card.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: billing_country
+      label: Billing Country
+      hint: Enter the country of the billing address registered to this card.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: authorization_amount
+      label: Authorization Amount
+      hint: Enter the total amount you authorize to be charged to this card.
+      type: number
+      options: []
+      required: true
+    - id: 14
+      name: transaction_description
+      label: Transaction Description
+      hint: Briefly describe what this charge is for, such as an order number or invoice reference.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: customer_city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: cardholder_authorization
+      label: Cardholder Authorization
+      hint: Select "I authorize" to confirm that you are the cardholder and you approve this charge.
+      type: select_one
+      options:
+      - I authorize
+      - I do not authorize
+      required: true
     - id: 16
-      name: card_country
-      label: Card Country
-      hint: required
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: customer_country
-      label: Customer Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: card_state
-      label: Card State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: card_zip
-      label: Card Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: card_city
-      label: Card City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: card_state
-      label: Card State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: customer_city
-      label: Customer City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: customer_country
-      label: Customer Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: customer_zip
-      label: Customer Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: customer_state
-      label: Customer State
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information the team should know about this authorization request.
       type: text
       options: []
       required: false

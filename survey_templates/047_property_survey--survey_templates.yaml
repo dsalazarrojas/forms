@@ -6,121 +6,102 @@ inputSchema:
     - id: 1
       name: property_address
       label: Property Address
-      hint: null
+      hint: Full street address including city, state, and ZIP.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: structure_type
-      label: Structure Type
-      hint: null
+      name: property_type
+      label: Property Type
+      hint: Select the category that best describes the property.
       type: select_one
       options:
-      - House
+      - Single Family Home
+      - Multi Family Home
+      - Townhouse
+      - Condo
       - Commercial
-      - Other
       - Land
-      required: false
+      required: true
     - id: 3
-      name: property_boundaries
-      label: Property Boundaries
-      hint: null
-      type: text
-      options: []
+      name: structure_type
+      label: Structure Type
+      hint: If there is a building, choose its primary construction type.
+      type: select_one
+      options:
+      - Wood Frame
+      - Brick or Masonry
+      - Steel Frame
+      - Mixed
+      - No Structure (Land Only)
       required: false
     - id: 4
-      name: property_charges
-      label: Property Charges
-      hint: null
-      type: number
+      name: lot_size
+      label: Lot Size
+      hint: Approximate size, for example 0.25 acres or 7,200 sq ft.
+      type: text
       options: []
       required: false
     - id: 5
-      name: property_guarantee
-      label: Property Guarantee
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
+      name: property_boundaries
+      label: Boundaries or Legal Description
+      hint: Describe known boundaries, survey reference, or parcel ID if available.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: property_features
-      label: Property Features
-      hint: null
+      name: known_encumbrances
+      label: Known Encumbrances or Easements
+      hint: Note any known liens, easements, or encroachments; write None if unknown.
       type: text
       options: []
       required: false
     - id: 7
-      name: property_notes
-      label: Property Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: user_email
-      label: User Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: user_phone
-      label: User Phone
-      hint: null
+      name: property_features
+      label: Notable Features
+      hint: List features that affect use or value, such as waterfront, slope, or access.
       type: text
       options: []
       required: false
+    - id: 8
+      name: respondent_name
+      label: Your Name
+      hint: Person completing this survey.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: respondent_email
+      label: Your Email
+      hint: Best email for follow-up about this property.
+      type: email
+      options: []
+      required: true
     - id: 10
-      name: property_type
-      label: Property Type
-      hint: null
-      type: select_one
-      options:
-      - Single Family Home
-      - Multi Family Home
-      - Townhouse
-      - Condo
-      - Land
+      name: respondent_phone
+      label: Your Phone
+      hint: Optional daytime phone.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: property_address
-      label: Address
-      hint: null
+      name: surveyor_name
+      label: Surveyor Name
+      hint: Licensed surveyor or person who inspected the property, if applicable.
       type: text
       options: []
       required: false
     - id: 12
-      name: property_type
-      label: Property Type
-      hint: null
-      type: select_one
-      options:
-      - Single Family Home
-      - Multi Family Home
-      - Townhouse
-      - Condo
-      - Land
-      required: false
-    - id: 13
-      name: surveyor_name
-      label: Surveyor Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: survey_date
       label: Survey Date
-      hint: null
+      hint: When the property was last viewed or surveyed.
       type: date
       options: []
       required: false
-    - id: 15
-      name: survey_notes
-      label: Survey Notes
-      hint: null
-      type: note
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other details that would help interpret your responses; optional.
+      type: text
       options: []
       required: false

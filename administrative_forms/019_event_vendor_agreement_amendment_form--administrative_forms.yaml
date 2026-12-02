@@ -1,88 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: event_vendor_agreement_amendment_form
+    title: Event Vendor Agreement Amendment Form
     pages:
     - id: 1
-      name: event_vendor_id
-      label: Event Vendor Id
-      hint: null
-      type: number
+      name: original_agreement_reference
+      label: Original Agreement Reference Number
+      hint: Enter the contract, PO, or agreement number from the original vendor agreement.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contract_date
-      label: Contract Date
-      hint: null
+      name: amendment_request_date
+      label: Amendment Request Date
+      hint: Date you are submitting this amendment request.
       type: date
       options: []
       required: true
     - id: 3
-      name: event_id
-      label: Event Id
-      hint: Select an event id
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: event_name
+      label: Event Name
+      hint: Enter the official event name (e.g., Annual Fundraising Gala - September 2026).
+      type: text
+      options: []
       required: true
     - id: 4
-      name: vendor_id
-      label: Vendor Id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: vendor_company_name
+      label: Vendor Company Name
+      hint: Legal business name of the vendor as it appears on the original agreement.
+      type: text
+      options: []
       required: true
     - id: 5
-      name: amendment_reason
-      label: Amendment Reason
-      hint: null
-      type: text
+      name: vendor_contact_email
+      label: Vendor Contact Email
+      hint: Email address of the vendor's primary contact for confirming changes.
+      type: email
       options: []
       required: true
     - id: 6
-      name: updated_terms
-      label: Updated Terms
-      hint: null
+      name: amendment_reason
+      label: Reason for Amendment
+      hint: Select the primary reason this amendment is needed.
+      type: select_one
+      options:
+      - Scope change
+      - Schedule or date change
+      - Pricing or fee adjustment
+      - Terms and conditions update
+      - Cancellation or postponement
+      - Other
+      required: true
+    - id: 7
+      name: amendment_details
+      label: Description of Changes
+      hint: Clearly describe what is changing from the original agreement.
       type: text
       options: []
       required: true
-    - id: 7
-      name: agreement_amendment_signed
-      label: Agreement Amendment Signed
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 8
-      name: event_vendor_agreement_amendment_form_submitted_by
-      label: Event Vendor Agreement Amendment Form Submitted By
-      hint: null
+      name: updated_terms
+      label: Revised Terms
+      hint: Paste or summarize the new language and note sections being replaced.
       type: text
       options: []
       required: true
     - id: 9
-      name: event_vendor_agreement_amendment_form_submitted_to
-      label: Event Vendor Agreement Amendment Form Submitted To
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: event_vendor_agreement_amendment_form_date_submitted
-      label: Event Vendor Agreement Amendment Form Date Subscribed
-      hint: null
+      name: effective_date
+      label: Amendment Effective Date
+      hint: Date the amended terms should take effect.
       type: date
       options: []
       required: true
+    - id: 10
+      name: financial_impact
+      label: Financial Impact
+      hint: Select how this amendment affects cost.
+      type: select_one
+      options:
+      - No cost change
+      - Additional fee due
+      - Refund or credit due
+      - Cost reallocation
+      required: true
     - id: 11
-      name: event_vendor_agreement_amendment_form_time_submitted
-      label: Event Vendor Agreement Amendment Form Time Subscribed
-      hint: null
-      type: time
+      name: revised_total_amount
+      label: Revised Total Amount
+      hint: If applicable, enter the new total contract amount (e.g., 4250.00).
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: supporting_document_link
+      label: Supporting Document Link
+      hint: Link to redlined agreement or upload reference if available.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: requested_by_name
+      label: Requested By Name
+      hint: Your full name as the requestor.
+      type: text
       options: []
       required: true
+    - id: 14
+      name: requested_by_email
+      label: Requested By Email
+      hint: Use your work email so approvers can follow up.
+      type: email
+      options: []
+      required: true
+    - id: 15
+      name: approver_name
+      label: Approver Name
+      hint: Manager or contract owner who will authorize this amendment.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: amendment_status
+      label: Amendment Status
+      hint: Current status of this request.
+      type: select_one
+      options:
+      - Draft
+      - Pending vendor review
+      - Pending internal approval
+      - Approved - awaiting signatures
+      - Executed
+      - Withdrawn
+      required: false

@@ -4,138 +4,113 @@ inputSchema:
     title: Travel Website Customer Feedback Survey
     pages:
     - id: 1
-      name: intro
-      label: introduction
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: travel_type
-      label: how_did_you_book_your_travel
-      hint: null
+      label: Type of Travel Booked
+      hint: What kind of trip did you book through our website?
       type: select_one
       options:
-      - domestic
-      - international
-      - other
-      required: false
-    - id: 3
-      name: travel_booking_method
-      label: how_did_you_book_your_travel
-      hint: null
-      type: select_multiple
+      - Domestic
+      - International
+      - Business
+      - Leisure
+      - Other
+      required: true
+    - id: 2
+      name: booking_method
+      label: How Did You Book?
+      hint: Select the primary way you completed your booking.
+      type: select_one
       options:
-      - direct
-      - agency
-      - online
-      - offline
+      - Directly on our website
+      - Through a travel agency
+      - Mobile app
+      - Phone reservation
+      required: true
+    - id: 3
+      name: travel_destination
+      label: Destination
+      hint: City or country you traveled to.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: travel_dates
-      label: when_did_you_travel
-      hint: null
+      name: travel_date
+      label: When Did You Travel?
+      hint: Approximate travel date or month.
       type: date
       options: []
       required: false
     - id: 5
-      name: travel_destination
-      label: where_did_you_travel_to
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_satisfaction
+      label: Overall Travel Satisfaction
+      hint: How satisfied were you with your overall travel experience?
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 6
-      name: travel_experience
-      label: how_did_you_feel_about_your_travel
-      hint: null
+      name: website_satisfaction
+      label: Website Experience Rating
+      hint: How would you rate your experience using our website?
       type: select_one
       options:
-      - very satisfactory
-      - satisfactory
-      - neutral
-      - dissatisfactory
-      required: false
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 7
-      name: website_experience
-      label: how_did_you_feel_about_your_website_experience
-      hint: null
-      type: select_one
+      name: liked_features
+      label: What Did You Like Most?
+      hint: Select all features you found helpful or enjoyable.
+      type: select_multiple
       options:
-      - very satisfactory
-      - satisfactory
-      - neutral
-      - dissatisfactory
+      - Easy search and booking
+      - Clear pricing and deals
+      - Helpful destination content
+      - Fast and easy navigation
+      - Good customer support
       required: false
     - id: 8
-      name: website_feature
-      label: what_feature_do_you_like_most_about_your_website
-      hint: null
+      name: disliked_features
+      label: What Could Be Improved?
+      hint: Select any areas that frustrated you or could be better.
       type: select_multiple
       options:
-      - design
-      - content
-      - navigation
+      - Search and filtering
+      - Pricing clarity
+      - Page load speed
+      - Information accuracy
+      - Customer support
       required: false
     - id: 9
-      name: website_feature_2
-      label: what_feature_do_you_dislike_most_about_your_website
-      hint: null
-      type: select_multiple
-      options:
-      - design
-      - content
-      - navigation
+      name: improvement_suggestions
+      label: Suggestions for Improvement
+      hint: Tell us in your own words how we could improve your experience.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: website_feature_3
-      label: website_improvement_suggestions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: website_experience_2
-      label: how_did_you_feel_about_your_travel_website
-      hint: null
+      name: recommend_likelihood
+      label: How Likely Are You to Recommend Us?
+      hint: Would you recommend our website to friends or family?
       type: select_one
       options:
-      - very satisfactory
-      - satisfactory
-      - neutral
-      - dissatisfactory
+      - Very likely
+      - Likely
+      - Neutral
+      - Unlikely
+      - Very unlikely
       required: false
-    - id: 14
-      name: website_feature
-      label: what_do_you_like_most_about_your_website
-      hint: null
-      type: select_multiple
-      options:
-      - design
-      - content
-      - navigation
-      required: false
-    - id: 15
-      name: website_feature_3
-      label: what_do_you_dislike_most_about_your_website
-      hint: null
-      type: select_multiple
-      options:
-      - design
-      - content
-      - navigation
+    - id: 11
+      name: contact_email
+      label: Email Address
+      hint: Optional — only if you'd like us to follow up on your feedback.
+      type: email
+      options: []
       required: false

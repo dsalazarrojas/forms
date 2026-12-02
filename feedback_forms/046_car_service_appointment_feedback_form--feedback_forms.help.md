@@ -48,3 +48,10 @@ To complete this form, please fill out the following sections:
 * **Feedback Date** (`feedback_date`, date, required): Today's date.
 
 Note: Fields marked as required are mandatory and must be filled out. Please fill out all required fields to ensure your feedback is complete and accurate.
+
+## Before publishing
+
+- This form collects personal data (name, email, phone) that is optional. Honor the **Contact Permission** response: only reach out to customers who chose "Yes - for follow-up" or "Yes - for survey only," and never use the information for marketing unless separately permitted.
+- Only require the personal-contact fields if your service team will actually use them for follow-up; otherwise keep them optional as configured.
+- Do not publish or display a customer's feedback alongside their name or contact details without their explicit consent.
+- If this form feeds a public ratings or review page, make sure "Likelihood to Recommend" and star ratings are presented fairly and not filtered to show only positive responses.

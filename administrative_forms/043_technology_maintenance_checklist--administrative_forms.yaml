@@ -1,87 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: technology_maintenance_checklist
+    title: Technology Maintenance Checklist
     pages:
     - id: 1
-      name: technology_maintenance_checklist_page
-      label: technology_maintenance_checklist
-      hint: null
-      type: note
+      name: asset_name
+      label: Asset Name
+      hint: Enter the name or ID of the equipment (e.g., Laptop-042, Mail Server)
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: technology_page
-      label: technology
-      hint: null
-      type: select_multiple
-      options:
-      - Technology
-      - Server
-      - Laptop
-      - Network
-      required: false
-    - id: 3
-      name: maintenance_type
-      label: maintenance_type
-      hint: null
+      name: technology_category
+      label: Technology Category
+      hint: Select the category that best fits this asset
       type: select_one
       options:
-      - Preventative Maintenance
-      - On-demand Maintenance
+      - Server
+      - Laptop / Desktop
+      - Network Equipment
+      - Printer / Peripheral
+      - Software / System
+      - Other
+      required: true
+    - id: 3
+      name: maintenance_type
+      label: Maintenance Type
+      hint: Select the type of maintenance being recorded
+      type: select_one
+      options:
+      - Preventive Maintenance
       - Corrective Maintenance
+      - On-Demand Support
       - Other
       required: true
     - id: 4
       name: maintenance_status
-      label: maintenance_status
-      hint: null
-      type: select_multiple
+      label: Maintenance Status
+      hint: Select the current status of this task
+      type: select_one
       options:
       - Complete
-      - In progress
+      - In Progress
       - Scheduled
-      - Not started
+      - Not Started
       - Deferred
-      required: false
+      required: true
     - id: 5
       name: maintenance_frequency
-      label: maintenance_frequency
-      hint: null
+      label: Maintenance Frequency
+      hint: Select how often this maintenance recurs
       type: select_one
       options:
       - Daily
       - Weekly
       - Monthly
       - Quarterly
-      - Semi-annually
+      - Semi-Annually
       - Annually
       required: true
     - id: 6
-      name: next_maintenance_date
-      label: next_maintenance_date
-      hint: null
+      name: last_maintenance_date
+      label: Last Maintenance Date
+      hint: Select the date maintenance was last performed
       type: date
       options: []
       required: false
     - id: 7
-      name: last_maintenance_date
-      label: last_maintenance_date
-      hint: null
+      name: next_maintenance_date
+      label: Next Maintenance Due Date
+      hint: Select the next scheduled maintenance date
       type: date
       options: []
       required: false
     - id: 8
       name: last_maintenance_cost
-      label: last_maintenance_cost
-      hint: null
+      label: Last Maintenance Cost
+      hint: Enter the cost of the last maintenance session, numbers only (e.g., 150)
       type: number
       options: []
       required: false
     - id: 9
+      name: technician_name
+      label: Technician or Vendor
+      hint: Enter the person or vendor who performed the work
+      type: text
+      options: []
+      required: false
+    - id: 10
       name: notes
-      label: notes
-      hint: null
+      label: Notes
+      hint: Add any issues found, parts replaced, or follow-up needed (optional)
       type: text
       options: []
       required: false

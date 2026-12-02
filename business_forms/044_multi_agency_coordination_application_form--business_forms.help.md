@@ -1,36 +1,30 @@
-# multi-agency-coordination-application-form - Help Guide
+# Multi-Agency Coordination Application — Help Guide
+
 ## Purpose
-The multi-agency-coordination-application-form is designed to gather information from individuals or organizations interested in coordinating with multiple agencies on a project.
+This form lets an organization propose a coordinated effort that requires resources or authorities from more than one agency. It is used by emergency managers, public-health planners, law enforcement, and nonprofit coordinators seeking formal multi-agency alignment. The application captures leadership, project scope, partners, shared resources, timeline, and current status so reviewers can evaluate feasibility and next steps.
+
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill out the form completely and accurately, ensuring that all required fields are filled out.
-2. Select 'Yes' or 'No' for the participating agencies question, depending on whether the organization is interested in coordinating with multiple agencies.
-3. Choose the correct options for the project status, budget, and location fields as per the project details.
+1. Enter the lead organization and contact details, then title and describe the proposed project and its objectives.
+2. Select participating agencies and shared resources needed, provide location and start/end dates, and estimate any pooled budget.
+3. Choose the current coordination status and submit for review by the designated coordination body.
 
 ## Field-by-Field Explanation
-* **Proposed Project** (`proposed_project`, `text`, required: false):
-	+ This field is used to enter the title of the proposed project.
-* **Participating Organizations** (`participating_organizations`, `select_multiple`, required: false):
-	+ Select 'Yes' if the organization is interested in coordinating with multiple agencies. Select 'No' otherwise.
-* **Shared Resources** (`shared_resources`, `select_one`, required: false):
-	+ Select 'Yes' if the project requires shared resources. Select 'No' otherwise.
-* **Contact Info** (`contact_info`, `text`, required: false):
-	+ Enter the contact information of the person responsible for the project.
-* **Organization Details** (`organization_details`, `note`, required: false):
-	+ Enter any additional details about the organization.
-* **Project Status** (`project_status`, `date`, required: false):
-	+ Enter the project start and end dates.
-* **Project Budget** (`project_budget`, `number`, required: false):
-	+ Enter the budget for the project.
-* **Project Start Date** (`project_start_date`, `date`, required: false):
-	+ Enter the project start date.
-* **Project End Date** (`project_end_date`, `date`, required: false):
-	+ Enter the project end date.
-* **Project Location** (`project_location`, `text`, required: false):
-	+ Enter the location of the project.
-* **Project Description** (`project_description`, `text`, required: false):
-	+ Enter a brief description of the project.
-## Tips
-* Ensure that all required fields are filled out.
-* Double-check the entered information for accuracy.
-* If you have any questions or concerns, please feel free to contact the relevant agency for clarification.
+
+* **Lead Organization** (`lead_organization`, text, required): Submitting entity.
+* **Lead Contact Name** (`lead_contact_name`, text, required): Authorized coordinator.
+* **Lead Contact Email** (`lead_contact_email`, email, required): Main contact email.
+* **Lead Contact Phone** (`lead_contact_phone`, text, optional): Direct line.
+* **Proposed Project Title** (`proposed_project_title`, text, required): Short name.
+* **Project Description and Objectives** (`project_description`, note, required): Scope and rationale.
+* **Participating Agencies** (`participating_agencies`, select_multiple, required): Intended partners.
+* **Shared Resources Needed** (`shared_resources`, select_multiple, required): Pooled contributions.
+* **Project Location or Jurisdiction** (`project_location`, text, required): Focus area.
+* **Proposed Start Date** (`project_start_date`, date, required): Start of coordination.
+* **Proposed End Date** (`project_end_date`, date, optional): Expected conclusion.
+* **Estimated Shared Budget** (`estimated_budget`, number, optional): Pooled cost estimate.
+* **Current Coordination Status** (`coordination_status`, select_one, required): Stage of the proposal.
+
+## Before publishing
+
+Align agency and resource lists with the entities that actually participate in your coordination council and ensure contact routing matches your intake workflow. This application facilitates planning and communication; it does not create a legal memorandum of understanding, authorize spending, or guarantee approval by any listed agency — require separate formal agreements, funding approvals, and legal review before commitments are made. Limit access to applicant details and retain submissions per your records policy.
+

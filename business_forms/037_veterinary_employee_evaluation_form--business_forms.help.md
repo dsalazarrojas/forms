@@ -1,28 +1,30 @@
-# veterinary_employee_evaluation_form - Help Guide
+# Veterinary Employee Performance Evaluation Form - Help Guide
+
 ## Purpose
-The "Vetinary Employee Evaluation Form" is designed to assess the performance and progress of veterinary employees. It helps evaluate their overall rating and provides feedback to colleagues and the director. This form serves as a tool for employee growth and development, allowing managers and evaluators to track progress and provide constructive feedback.
+
+This form is used by veterinary clinic managers and supervising veterinarians to evaluate staff performance over a defined review period. It covers clinical skills, client communication, and teamwork, and captures strengths, areas for improvement, and goals for the next period. The completed evaluation serves as a documented feedback conversation between the employee and their supervisor to support growth and fair, consistent performance management.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. **Performance Evaluation Form**: Answer the questions and provide specific examples to assess the employee's performance over a period of time.
-2. Ensure that you fill in all required fields, as indicated by the "Required" label.
-3. Provide feedback to the Senior Vet, colleagues, and Director as per the employee's performance.
-4. Evaluate the employee's overall rating by selecting one of the options provided.
-5. Confirm that the form is completed and accurate.
+The evaluator should fill in employee, role, and review-period details, rate each performance dimension honestly using specific examples, and then write concrete strengths and development points. Discuss the draft ratings and comments with the employee in person, invite their written response, and record the acknowledgment status. Provide copies to both parties and file the form securely.
 
 ## Field-by-Field Explanation
-* **Performance Evaluation Form (employee_evaluation_form)**: A text field to record the employee's performance evaluation, providing specific examples and details.
-* **Feedback To Senior Vet (feedback_to_senior_vet)**: A text field for providing feedback and comments to the Senior Vet, which can be completed at the evaluator's discretion.
-* **Action Items Completed (action_items_completed)**: A numerical field for recording the number of action items completed by the employee.
-* **Evaluation Date (veterinary_employee_evaluation_form_date)**: A date field indicating the date of the evaluation.
-* **Overall Rating (overall_rating)**: A select-one field for evaluating the employee's overall performance, with options Very Good, Good, Fair, and Poor.
-* **Feedback To Colleagues (feedback_to_colleagues)**: A text field for providing feedback to colleagues.
-* **Feedback To Director (feedback_to_director)**: A text field for providing feedback to the Director.
-* **Evaluation Form Completed (evaluation_form_completed)**: A select-one field indicating whether the form is completed or not.
 
-## Tips
-- Ensure that you fill in all required fields accurately and thoroughly.
-- Provide specific examples and details when answering the Performance Evaluation Form.
-- Evaluate the employee's overall rating based on their performance.
-- Confirm that the form is completed and accurate before submitting it.
+* **Employee Name** (text, required): Full name of the person being evaluated.
+* **Job Title** (text, required): Current role, such as veterinary technician or receptionist.
+* **Evaluator Name** (text, required): Supervisor or manager conducting the evaluation.
+* **Evaluation Date** (date, required): When this evaluation is completed.
+* **Review Period** (select_one, required): Timeframe this review covers.
+* **Overall Performance Rating** (select_one, required): Summary judgment across all dimensions.
+* **Clinical and Technical Skills** (select_one, required): Quality of patient care, procedures, and protocol adherence.
+* **Client Communication and Service** (select_one, required): Clarity, empathy, and helpfulness with clients.
+* **Teamwork and Collaboration** (select_one, required): Cooperation with the care team.
+* **Key Strengths** (text, required): Specific, example-based strengths demonstrated during this period.
+* **Areas for Improvement** (text, optional): Constructive development points with examples.
+* **Goals for Next Review Period** (text, optional): Agreed, measurable goals for the upcoming period.
+* **Employee Comments** (text, optional): Space for the employee's own reflections on this evaluation.
+* **Acknowledgment** (select_one, required): Whether the evaluation was discussed with the employee and how acknowledgment is recorded.
+
+## Before Publishing
+
+This evaluation form is an internal feedback tool — it is not a disciplinary decision, legal determination, or guarantee of continued employment. Ensure ratings and comments are based on observed, documented performance and applied consistently across staff to avoid bias. Store completed evaluations as confidential personnel records with access limited to authorized managers and HR, retain them according to your employment-records policy, and do not include medical or other sensitive personal information about the employee. Have your evaluation process reviewed by HR or legal counsel to confirm it aligns with applicable employment law and your clinic's handbook, and make clear that a typed acknowledgment in the form is not a legally binding electronic signature unless your e-signature process meets those requirements.

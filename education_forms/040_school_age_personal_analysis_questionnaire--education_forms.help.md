@@ -1,47 +1,60 @@
-# school_age_personal_analysis_questionnaire - Help Guide
+# School-Age Student Analysis Questionnaire - Help Guide
+
 ## Purpose
-This form is designed to collect information about a student's academic performance, interests, and demographics to provide an accurate and comprehensive analysis.
+
+This questionnaire creates a personal and academic profile for a school-age student so the school can understand what the child learns well and which activities they enjoy. A parent, teacher, or staff member completes it on the student's behalf, capturing the student's grade, favorite subjects, interests, and areas needing growth. The tool uses these answers to shape support plans and activities for the student.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
 
-1. Start by reading the Introduction section, which provides an overview of the form's purpose and instructions.
-2. Fill in the student's name in the "student_name" field.
-3. Select the student's grade level from the "school_year" field.
-4. Choose the student's favorite subjects in the "student_subjects" field. Select all applicable subjects from the list.
-5. If the student has other interests not listed, enter them in the "student_subjects_other" field.
-6. Select the student's interests from the "student_interest" field. Select all applicable interests from the list.
-7. Enter the teacher's name in the "teacher_name" field.
-8. Enter the teacher's email in the "teacher_email" field.
-9. Enter the teacher's phone number in the "teacher_phone" field.
-10. Enter any additional notes in the "teacher_notes" field.
+Fill in this questionnaire with the student's parent or a staff member who knows the student well. Ask directly if any interest or subject question is unclear.
+
+1. Read the **Introduction** note first so you understand why this profile is being collected.
+2. Enter the **student's name**, age, and current grade.
+3. In **Favorite Subjects**, choose every subject the student is especially strong in or enjoys.
+4. If something is not listed, add it in **Other Subjects or Interests**.
+5. Under **On-School Interests**, select the extracurricular, arts-based clubs the student attends.
+6. Summarize the student's **academic strengths** and any **areas for support** in plain language.
+7. Provide your **Teacher or Caregiver Name**, email, and phone so staff can follow up.
+8. Add any other context under **Additional Notes** and submit.
 
 ## Field-by-Field Explanation
-* **Introduction**: A brief overview of the form's purpose and instructions.
-* **student_name**: Enter your name to identify who is completing the form.
-	+ Type: text
-	+ Required: no
-* **school_year**: Select your current grade level.
-	+ Type: select_one
-	+ Required: yes
-* **student_grade**: Not applicable as it seems to be a duplicate field.
-* **student_subjects**: Select all your favorite subjects. 
-	+ Type: select_one
-	+ Required: yes
-* **student_subjects_other**: If you have other interests not listed, enter them here.
-	+ Type: text
-	+ Required: no
-* **student_interest**: Select all your interests.
-	+ Type: select_multiple
-	+ Required: no
-* **school_subjects**: Select all your favorite subjects. This field seems to be a duplicate of "student_subjects".
-* **school_subjects_other**: Not applicable as it seems to be a duplicate field of "student_subjects_other".
-* **school_year**: Select your current grade level.
-	+ Type: select_one
-	+ Required: yes
-* **teacher_name**: Enter your name to identify who is completing the form.
-* **teacher_email**: Enter your email address.
-* **teacher_phone**: Enter your phone number.
-* **teacher_notes**: Enter any additional notes. 
 
-Note: Some fields seem to be duplicates and should be removed for clarity.
+### Introduction (`introduction`):
+A note describing the purpose of the form and who should complete it.
+
+### Student Name (`student\_name`):
+The student's first and last name.
+
+### Student Age (`student\_age`):
+The student's age in years.
+
+### Student Grade (`student\_grade`):
+The grade the student is currently enrolled in, from Grade 1 through Grade 8.
+
+### Favorite Subjects (`student\_subjects`):
+Select each subject the student excels at; multiple choices are allowed.
+
+### Other Subjects or Interests (`student\_subjects\_other`):
+Extra subjects or clubs not available in the dropdown above.
+
+### On-School Interests (`student\_interest`):
+Plug the student's extracurricular interests such as Music, Art, Drama, or Dance, multiple choices are allowed.
+
+### Academic Strengths (`student\_strengths`):
+A short description of what the student does well academically.
+
+### Areas for Support (`student\_challenges`):
+Areas where the student could use extra help or accommodation.
+
+### Teacher or Caregiver Name (`teacher\_name`):
+Whoever completed the questionnaire.
+
+### Teacher or Caregiver Email (`teacher\_email`) and Phone (`teacher\_phone`):
+Contact details for the person who filled out the form.
+
+### Additional Notes (`teacher\_notes`):
+Any other context about the student that supports the profile.
+
+## Before publishing
+
+This form collects a child's educational and personal information, so keep the stored data limited and make sure only staff with a need to know can see it. Confirm the list of school-year grades and subject choices match what your school actually offers students in your region. If you invite parents to fill this in, collect the parent consent indicated by your school policy before storing profile details of minors. Check the form's student ID and grade options only once if your school uses one grade scale, so respondents do not see conflicting grade questions.

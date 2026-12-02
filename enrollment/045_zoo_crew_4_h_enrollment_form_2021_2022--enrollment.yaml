@@ -1,184 +1,170 @@
 inputSchema:
   type: object
   properties:
-    title: zoo_crew_4_h_enrollment_form_2021_2022
+    title: Zoo Crew 4-H Enrollment Form
     pages:
     - id: 1
-      name: enrollment_form
-      label: enrollment_form
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Enter the full name of the participant enrolling in the Zoo Crew program.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: participant_name
-      hint: null
+      name: participant_phone
+      label: Participant Phone
+      hint: Enter the best phone number to reach the participant or their parent or guardian.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: phone
-      label: participant_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: zoo_crew
-      label: which_zoo_crew
-      hint: null
+      name: which_zoo_crew
+      label: Which Zoo Crew
+      hint: Select the crew the participant is enrolling in.
       type: select_one
       options:
       - Crew 1
       - Crew 2
       - Crew 3
       - Crew 4
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: start_date
-      label: start_date
-      hint: null
+      label: Start Date
+      hint: Select the date the participant begins the program.
       type: date
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: end_date
-      label: end_date
-      hint: null
+      label: End Date
+      hint: Select the date the participant's enrollment ends.
       type: date
+      options: []
+      required: true
+    - id: 6
+      name: hours_per_week
+      label: Hours Per Week
+      hint: Enter the number of hours the participant expects to volunteer per week.
+      type: number
       options: []
       required: false
     - id: 7
-      name: hours_per_week
-      label: hours_per_week
-      hint: null
+      name: hours_per_week_holiday
+      label: Hours Per Week During Holidays
+      hint: Enter the number of hours the participant expects to volunteer per week during holiday periods.
       type: number
       options: []
       required: false
     - id: 8
-      name: hours_per_week_holiday
-      label: hours_per_week_holiday
-      hint: null
+      name: weeks_per_year
+      label: Weeks Per Year
+      hint: Enter the number of weeks per year the participant expects to volunteer.
       type: number
       options: []
       required: false
     - id: 9
-      name: weeks_per_year
-      label: weeks_per_year
-      hint: null
-      type: number
+      name: start_time
+      label: Usual Start Time
+      hint: Select the usual time the participant's shift starts.
+      type: time
       options: []
       required: false
     - id: 10
-      name: start_time
-      label: start_time
-      hint: null
+      name: end_time
+      label: Usual End Time
+      hint: Select the usual time the participant's shift ends.
       type: time
       options: []
       required: false
     - id: 11
-      name: end_time
-      label: end_time
-      hint: null
-      type: time
+      name: days_off_per_week
+      label: Days Off Per Week
+      hint: Enter the number of days off the participant expects per week.
+      type: number
       options: []
       required: false
     - id: 12
-      name: days_off_per_week
-      label: days_off_per_week
-      hint: null
-      type: number
+      name: zoo_license
+      label: Zoo License or Certification
+      hint: Enter any zoo-related license or certification the participant holds, if applicable.
+      type: text
       options: []
       required: false
     - id: 13
-      name: hours_per_week_day
-      label: hours_per_week_day
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: weeks_per_year
-      label: weeks_per_year
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: zoo_license
-      label: zoo_license
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of the person to contact in case of an emergency.
       type: text
+      options: []
+      required: true
+    - id: 14
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of the emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: emergency_contact_email
+      label: Emergency Contact Email
+      hint: Enter the email address of the emergency contact.
+      type: email
       options: []
       required: false
     - id: 16
-      name: emergency_contact_name
-      label: emergency_contact_name
-      hint: null
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Enter the relationship to the participant, such as parent, guardian, or spouse.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
+      name: participant_signature
+      label: Participant Signature
+      hint: The participant signs to confirm their enrollment and agreement to the program rules.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: emergency_contact_email
-      label: emergency_contact_email
-      hint: null
+      name: guardian_signature
+      label: Parent or Guardian Signature
+      hint: If the participant is under 18, a parent or guardian signs to consent to their participation.
       type: text
       options: []
       required: false
     - id: 19
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
+      name: zoo_signature
+      label: Zoo Representative Signature
+      hint: Signed by the zoo representative accepting the participant into the program.
       type: text
       options: []
       required: false
     - id: 20
-      name: participant_signature
-      label: participant_signature
-      hint: null
+      name: supervisor_signature
+      label: Supervisor Signature
+      hint: Signed by the program supervisor to approve the enrollment.
       type: text
       options: []
       required: false
     - id: 21
-      name: zoo_signature
-      label: zoo_signature
-      hint: null
+      name: reviewer_signature
+      label: Reviewer Signature
+      hint: Signed by the reviewer after the enrollment has been checked.
       type: text
       options: []
       required: false
     - id: 22
-      name: supervisor_signature
-      label: supervisor_signature
-      hint: null
-      type: text
+      name: enrollment_comments
+      label: Enrollment Comments
+      hint: Add any additional comments about the participant's enrollment.
+      type: note
       options: []
       required: false
     - id: 23
-      name: reviewer_signature
-      label: reviewer_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: zoo_crew_4_h_enrollment_form_comments
-      label: zoo_crew_4_h_enrollment_form_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: reviewer_comments
-      label: reviewer_comments
-      hint: null
-      type: text
+      label: Reviewer Comments
+      hint: Add any comments from the reviewer about the enrollment.
+      type: note
       options: []
       required: false

@@ -1,193 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: shipping_request_form
+    title: Shipping Request Form
     pages:
     - id: 1
-      name: shipping_details
-      label: Shipping details
-      hint: null
+      name: requestor_name
+      label: Requestor Name
+      hint: Enter the full name of the person requesting the shipment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact info
-      hint: null
-      type: text
+      name: requestor_email
+      label: Requestor Email
+      hint: Enter an email address where the shipping confirmation will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: shipping_address
-      label: Shipping address
-      hint: null
+      name: requestor_phone
+      label: Requestor Phone
+      hint: Enter a phone number in case the shipping team has questions.
       type: text
       options: []
       required: false
     - id: 4
-      name: delivery_date
-      label: Delivery date
-      hint: null
-      type: date
+      name: recipient_name
+      label: Recipient Name
+      hint: Enter the full name of the person or company receiving the shipment.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: delivery_time
-      label: Delivery time
-      hint: null
-      type: time
+      name: recipient_phone
+      label: Recipient Phone
+      hint: Enter a phone number for the recipient so the carrier can arrange delivery.
+      type: text
       options: []
       required: false
     - id: 6
-      name: shipping_method
-      label: Shipping method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: shipping_status
-      label: Shipping status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Shipped
-      - Delivered
-      - Canceled
-      required: false
-    - id: 8
-      name: shipping_comments
-      label: Shipping comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: email
-      label: Email
-      hint: null
+      name: recipient_email
+      label: Recipient Email
+      hint: Enter an email address for the recipient if delivery notifications should go to them.
       type: email
       options: []
       required: false
+    - id: 7
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the street address the shipment should be delivered to.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: shipping_city
+      label: City
+      hint: Enter the city for the shipping address.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: shipping_state
+      label: State or Province
+      hint: Enter the state or province for the shipping address.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: shipping_zip
+      label: ZIP or Postal Code
+      hint: Enter the ZIP or postal code for the shipping address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: contact_name
-      label: Contact name
-      hint: null
+      name: package_contents
+      label: Package Contents
+      hint: Describe what is being shipped, including quantities and any product names.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: contact_email
-      label: Contact email
-      hint: null
-      type: text
+      name: package_weight
+      label: Package Weight
+      hint: Enter the approximate weight of the package in pounds or kilograms.
+      type: number
       options: []
       required: false
     - id: 13
-      name: shipping_date
-      label: Shipping date
-      hint: null
+      name: shipping_method
+      label: Shipping Method
+      hint: Select how the shipment should be sent. Costs and delivery windows depend on the method chosen.
+      type: select_one
+      options:
+      - Standard Ground
+      - Express Air
+      - Ocean Freight
+      - Same-Day Courier
+      - Other
+      required: true
+    - id: 14
+      name: ship_date
+      label: Ship Date
+      hint: Enter the date the package should be shipped.
+      type: date
+      options: []
+      required: true
+    - id: 15
+      name: preferred_delivery_date
+      label: Preferred Delivery Date
+      hint: Enter a preferred delivery date, if the shipment is time-sensitive.
       type: date
       options: []
       required: false
-    - id: 14
-      name: delivery_notes
-      label: Delivery notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: delivery_comments
-      label: Delivery comments
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 16
-      name: contact_notes
-      label: Contact notes
-      hint: null
-      type: text
+      name: preferred_delivery_time
+      label: Preferred Delivery Time
+      hint: Enter a preferred delivery time, if the recipient needs a specific window.
+      type: time
       options: []
       required: false
     - id: 17
-      name: contact_phone
-      label: Contact phone
-      hint: null
+      name: handling_instructions
+      label: Special Handling Instructions
+      hint: Note anything the shipping team must know, such as fragile items, temperature requirements, or insurance.
       type: text
       options: []
       required: false
     - id: 18
-      name: shipping_method_2
-      label: Shipping method 2
-      hint: null
-      type: select_multiple
-      options:
-      - Ground
-      - Air
-      - Sea
-      required: false
-    - id: 19
-      name: shipping_status_2
-      label: Shipping status 2
-      hint: null
-      type: select_multiple
-      options:
-      - Pending
-      - Shipped
-      - Delivered
-      - Canceled
-      required: false
-    - id: 20
-      name: shipping_comments_2
-      label: Shipping comments 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: contact_info_2
-      label: Contact info 2
-      hint: null
+      name: shipping_notes
+      label: Additional Notes
+      hint: Add any other details, such as a cost center, reference number, or instructions for the shipping team.
       type: text
-      options: []
-      required: false
-    - id: 22
-      name: contact_info_3
-      label: Contact info 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: shipping_details_2
-      label: Shipping details 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_info_4
-      label: Contact info 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: shipping_comments_2
-      label: Shipping comments 2
-      hint: null
-      type: note
       options: []
       required: false

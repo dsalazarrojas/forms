@@ -1,51 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: what_fairy_sparrowman_are_you
+    title: What Fairy Sparrowman Are You?
     pages:
     - id: 1
-      name: what_fairy_sparrowman_are_you_form
-      label: what_fairy_sparrowman_are_you
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: select_form
-      label: select
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: select_form_1
-      label: select_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: note_form
-      label: note
-      hint: null
+      name: intro
+      label: About this quiz
+      hint: Answer five short questions and we will tell you which fairy sparrowman you are.
       type: note
       options: []
       required: false
+    - id: 2
+      name: q1
+      label: Your ideal afternoon looks like...
+      hint: Pick the one that sounds most like you.
+      type: select_one
+      options:
+      - Exploring a sunlit garden
+      - Napping in a mossy hollow
+      - Catching beetles by the pond
+      - Reading beneath a big leaf
+      required: true
+    - id: 3
+      name: q2
+      label: Choose a favorite sound
+      hint: The one that makes you happiest.
+      type: select_one
+      options:
+      - Birdsong
+      - Wind in the trees
+      - Rain on leaves
+      - A cricket's chirp
+      required: true
+    - id: 4
+      name: q3
+      label: Your best quality is...
+      hint: Be honest, sparrowman.
+      type: select_one
+      options:
+      - Playfulness
+      - Kindness
+      - Cleverness
+      - Bravery
+      required: true
     - id: 5
-      name: email_form
-      label: email
-      hint: null
-      type: email
+      name: q4
+      label: Choose a woodland treat
+      hint: Which would you reach for first?
+      type: select_one
+      options:
+      - Honey
+      - Wild berries
+      - Crunchy seeds
+      - Warm milk
+      required: true
+    - id: 6
+      name: q5
+      label: Where would you live?
+      hint: Pick your dream fairy sparrowman home.
+      type: select_one
+      options:
+      - A flowerpot
+      - A tree hollow
+      - A mushroom cottage
+      - A nest of twigs
+      required: true
+    - id: 7
+      name: name
+      label: Your name
+      hint: Optional. So we can address your result.
+      type: text
       options: []
       required: false
-    - id: 6
-      name: phone_form
-      label: phone
-      hint: null
-      type: text
+    - id: 8
+      name: email
+      label: Email
+      hint: Optional. Leave blank if you do not want your result emailed.
+      type: email
       options: []
       required: false

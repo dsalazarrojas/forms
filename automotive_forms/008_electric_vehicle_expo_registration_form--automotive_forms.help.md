@@ -1,43 +1,30 @@
-# electric_vehicle_expo_registration_form - Help Guide
+# Electric Vehicle Expo Registration
+
 ## Purpose
-The electric_vehicle_expo_registration_form is used for registering electric vehicles at an event.
+This registration form signs you up for an electric vehicle expo, whether you are attending as a visitor, exhibitor, student, or press. It is used by attendees to reserve a spot and share vehicle interests and accessibility needs, and by organizers to plan capacity, sessions, and vehicle displays. Each submission covers one person for one attendance date.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your First Name and Last Name.
-2. Enter your Email address if you have one.
-3. Enter your Phone number if you have one.
-4. Select the year of your vehicle from the list of options.
-5. Select the Make of your vehicle from the list of options.
-6. Enter the Model of your vehicle.
-7. Select the Type of your vehicle from the list of options.
-8. Enter the name of the event you are attending.
-9. Enter the date of the event.
-10. Select the time of the event.
-11. Add any additional Notes about your vehicle.
-12. Select the Assigned Tool for your vehicle.
-13. Enter the Category of your vehicle.
-14. Enter the Form ID.
-15. Enter the Output File name.
+## How to Complete This Form
+Enter your name and contact information, then indicate your planned attendance date and whether you are bringing a vehicle to exhibit. Select the makes and powertrain types you are most interested in, choose your attendee type, and add any accessibility or session preferences before submitting. You will receive a confirmation email with check-in instructions.
 
 ## Field-by-Field Explanation
-* **First Name** (First Name, text, required): Enter your first name.
-* **Last Name** (Last Name, text, required): Enter your last name.
-* **Email** (Email, email, optional): Enter your email address if you have one.
-* **Phone** (Phone, text, optional): Enter your phone number if you have one.
-* **Year** (Year, select_one, required): Select the year of your vehicle from the list of options.
-* **Make** (Make, select_multiple, required): Select the make of your vehicle from the list of options.
-* **Model** (Model, text, optional): Enter the model of your vehicle.
-* **Type** (Type, select_multiple, required): Select the type of your vehicle from the list of options.
-* **Event Name** (Event Name, text, optional): Enter the name of the event you are attending.
-* **Date** (Date, date, optional): Enter the date of the event.
-* **Time** (Time, time, optional): Select the time of the event.
-* **Notes** (Notes, note, optional): Add any additional notes about your vehicle.
-* **Assigned Tool** (Assigned Tool, select_one, required): Select the tool assigned to you for your vehicle.
-* **Category** (Category, text, optional): Enter the category of your vehicle.
-* **Form ID** (Form ID, text, optional): Enter the form ID.
-* **Output File** (Output File, text, optional): Enter the output file name.
 
-## Tips
-Please make sure to fill out all required fields accurately and truthfully. If you're unsure about any field, please ask for help.
+* **First Name** (`first_name`, text, required): Legal first name.
+* **Last Name** (`last_name`, text, required): Legal last name.
+* **Email Address** (`email`, email, required): Where confirmation is sent.
+* **Phone Number** (`phone`, text, optional): For day-of-event updates.
+* **Vehicle Year (If Exhibiting a Vehicle)** (`vehicle_year`, select one, optional): Model year or Not Bringing a Vehicle.
+* **Vehicle Make(s) of Interest** (`vehicle_make`, select multiple, optional): All makes you own or want to explore.
+* **Vehicle Model (If Exhibiting)** (`vehicle_model`, text, optional): Model you will display, if any.
+* **Powertrain Interest** (`vehicle_type`, select multiple, optional): BEV, PHEV, HEV, or Hydrogen/Fuel Cell.
+* **Expo Session or Track Preference** (`event_name`, text, optional): Ride and Drive, panels, or General Admission.
+* **Preferred Attendance Date** (`date`, date, required): Day you plan to attend.
+* **Preferred Arrival Time** (`time`, time, optional): Approximate arrival to help capacity planning.
+* **Accessibility or Special Requests** (`notes`, text, optional): Dietary, mobility, or language needs.
+* **Attendee Type** (`assigned_tool`, select one, required): General Visitor, Vehicle Exhibitor, Industry Professional, Student, or Press/Media.
+* **How Did You Hear About This Expo?** (`category`, text, optional): Channel that referred you.
+* **Group or Company Name (Optional)** (`form_id`, text, optional): Organization if registering as a group.
+* **Anything Else We Should Know?** (`output_file`, text, optional): Additional comments or questions.
+
+## Before Publishing
+
+Update the date range, session names, and vehicle lists to match your actual expo program — remove any makes or powertrains you will not showcase. Add your privacy notice, ticket or capacity limits, and whether exhibiting requires separate approval or insurance. If you collect vehicle details for display, explain where and how that information will be shown on site. Ensure accessibility commitments reflect what you can actually provide.

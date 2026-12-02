@@ -1,27 +1,34 @@
 # Giving Tree Participation Form - Help Guide
 
 ## Purpose
-The Giving Tree Participation Form is a collection of information that will help us understand your preferences and interests. This form will help us tailor our giving tree programs to better meet your needs.
+
+This form registers donors and volunteers for a giving tree program — a holiday charity drive where participants adopt a gift tag, donate money, or volunteer to wrap and deliver gifts for people in need. The participant fills it out once when they sign up, and the program coordinator uses it to match them with gift tags, track donations, and coordinate drop-offs. It collects the participant's contact details, how they want to participate, gift preferences, donation amount, and planned drop-off date.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-* Fill in your name and email address in the required fields.
-* For the donation amount, please enter a whole number (e.g., 10, 20, 50). This will help us understand how often you would like to participate.
-* For the date and time fields, select a date and time from the calendar or enter a specific date and time in the format MM/DD/YYYY HH:MM.
-* If you have a preferred frequency of participation (e.g., daily, weekly, monthly), select from the options provided.
-* Make sure to review and submit your form when finished.
+1. Enter your **Full Name** and **Email Address** so the coordinator can confirm your signup and send drop-off details.
+2. In **How Would You Like to Participate?**, choose whether you're adopting a gift tag, making a monetary donation, volunteering, or still deciding.
+3. If you're adopting gift tags, enter the **Number of Gift Tags** you'd like.
+4. In **Gift Preferences**, note anything specific on the tag you'd prefer, such as an age range, so you can be matched with the right tags.
+5. If you're donating money, enter the **Donation Amount**.
+6. Enter the **Gift Drop-Off Date** you plan to return the gift or donation.
+7. Use **Additional Notes** for anything else the coordinator should know.
 
 ## Field-by-Field Explanation
-* **Name** (`name`, text, required): Enter your name as you would like to be listed on our giving tree reports and communications.
-* **Email** (`email`, email, required): Enter your email address to receive updates and notifications from our giving tree program.
-* **Donation** (`donation`, number, required): Specify the amount of your donation for our giving tree program.
-* **Date** (`date`, date, required): Select a date for participation in our giving tree program, or enter a specific date in the format MM/DD/YYYY.
-* **Time** (`time`, time, required): Select a time for participation in our giving tree program, or enter a specific time in the format HH:MM.
-* **Name** (`name`, text, required): This field is a duplicate of the "Name" field at the beginning of the form and is intended to help us understand your name preferences. Please enter the same name as before.
-* **Donation** (`donation`, number, required): This field is another opportunity to specify the amount of your donation. Please enter the same value as before.
-* **Frequency** (`frequency`, select_one, required): Select how often you would like to participate in our giving tree program from the options provided: Daily, Weekly, Monthly, or Never.
 
-## Tips
-* Please make sure to review your form carefully before submitting it to ensure all required fields are filled out correctly.
-* If you have any questions or concerns, feel free to contact us directly.
+* **Full Name**: Your name, used for the participation record.
+* **Email Address**: Where signup confirmation and drop-off instructions will be sent.
+* **How Would You Like to Participate?**: Whether you adopt a tag, donate, volunteer, or are undecided.
+* **Number of Gift Tags** (optional): How many tags you want to adopt.
+* **Gift Preferences** (optional): Preferences such as age range or gift type so tags can be matched to you.
+* **Donation Amount** (optional): The monetary amount you're giving.
+* **Gift Drop-Off Date** (optional): When you plan to return the gift or donation.
+* **Additional Notes** (optional): Anything else the coordinator should know.
+
+## Before Publishing
+
+- Confirm the participation options match your actual program — for example, if volunteers aren't needed, remove that option.
+- Decide how gift tag matching is done (in person, by email, or by photo) and describe it in your signup communication so participants know what happens after they submit.
+- If you collect monetary donations through this form, make sure payment collection complies with your organization's financial policies and any applicable fundraising rules.
+- Store contact details only as long as needed for the drive, and respect participant privacy — don't publish donor names without consent.
+- Set a clear gift drop-off deadline and tell participants where and when to bring gifts, so coordination is straightforward.

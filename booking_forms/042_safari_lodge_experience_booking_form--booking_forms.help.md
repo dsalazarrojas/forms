@@ -1,28 +1,24 @@
-# safari_lodge_experience_booking_form - Help Guide
+# Safari Lodge Experience Booking Form - Help Guide
+
 ## Purpose
-The safari_lodge_experience_booking_form is a booking form used to collect information for guest stays at a safari lodge. It gathers details about guests, their activity preferences, and payment methods.
+This form lets travelers request a stay and curated activities at a safari lodge. It is used by guests to provide party size, arrival and departure dates, room preference, and activity interests, and by the lodge team to confirm availability, assign rooms, and schedule guides and catering. The lodge uses it to prepare a tailored itinerary.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the guest details section, including any relevant information about the guest.
-2. Choose the arrival and departure dates for the stay.
-3. Select the activities you would like to participate in during your stay.
-4. Choose your preferred payment method.
-5. Enter your email address and phone number for contact purposes.
-6. Add any additional notes or comments.
-7. Provide any additional details about your stay.
+Enter the lead guest name and number of guests, then select arrival and departure dates. Choose a room preference and tick any activities that interest you, adding details about experience level or mobility needs if relevant. Provide an email for confirmation and note any dietary or special requests.
 
 ## Field-by-Field Explanation
-* **Guest Details**: This is the first section of the form where you can enter the guest's name, etc.
-  * **Arrivals Date**: Enter the date the guest will be arriving at the lodge.
-  * **Departure Date**: Enter the date the guest will be departing from the lodge.
-  * **Activity Choice**: Select the activities you would like to participate in during your stay. You can select multiple activities.
-  * **Payment Method**: Choose how you would like to pay for your stay.
-  * **Email**: Enter your email address so we can contact you with any important information about your stay.
-  * **Phone**: Enter your phone number for contact purposes.
-  * **Note**: Add any additional notes or comments about your stay.
-  * **Activity Details**: Provide any additional details about the activities you are interested in.
-  * **Room Details**: Provide any additional details about your accommodation needs.
-  * **Other Details**: Add any other important information about your stay.
-  * **Terms And Conditions**: Read and agree to the terms and conditions of your stay.
+* **Guest Full Name**: Lead guest name for the booking. Required.
+* **Number of Guests**: Total people in your party. Required.
+* **Arrival Date**: When you will arrive at the lodge. Required.
+* **Departure Date**: When you will depart. Required.
+* **Room Preference**: Standard Lodge Room, Deluxe Suite, Family Tent, or Honeymoon Suite.
+* **Activities of Interest**: Wildlife Safari, Bird Watching, Guided Hiking, Fishing, or Night Drive.
+* **Activity Details**: Experience level, mobility needs, or specific wildlife interests.
+* **Email Address**: Confirmation sent here. Required.
+* **Phone Number**: For arrival coordination.
+* **Payment Method**: Credit Card, Bank Transfer, or PayPal.
+* **Dietary Requirements**: Allergies or catering preferences for the lodge kitchen.
+* **Special Requests**: Celebrations, accessibility, or other notes.
+
+## Before publishing
+This is a booking request, not a guaranteed reservation — confirm room availability, guide allocation, and any deposit or cancellation terms before taking payment. Describe wildlife activities honestly and do not guarantee sightings, and ensure activity claims (guided qualifications, park access, safety briefings) are accurate. Clearly state what is included in the price (meals, park fees, transfers) and handle guest contact details under your privacy policy. For activities involving risk, link to your safety information and keep activity participation subject to guide discretion and weather.

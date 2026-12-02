@@ -1,47 +1,34 @@
-# exit_interview_form - Help Guide
+# Exit Interview Form - Help Guide
 ## Purpose
-The exit interview form is designed to gather information from employees who are leaving the company. It aims to collect feedback on their reasons for leaving, job satisfaction, and other relevant details.
+This form collects feedback from an employee on their final working day. It captures the main reasons for leaving, how satisfied they were with their role, manager, team, and pay, and what the company could do differently. The responses give HR and leadership honest input they can use to improve retention, so honest answers are the goal.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Start with the introduction page, which provides an overview of the purpose of the form.
-2. On the following pages, you will be asked to provide information about your company experience, reasons for leaving, job title, job satisfaction, manager performance, company satisfaction, communication effectiveness, job security, team performance, and job satisfaction (again, with a multiple-choice option).
-3. Answer each question truthfully and thoroughly, providing as much detail as possible.
-4. You may choose multiple options for some questions, such as job satisfaction and job title.
-5. Review your answers carefully before submitting the form.
+1. Leave the name field blank if you prefer your interview to be anonymous.
+2. Enter your last working day, how long you worked here, and your job title.
+3. Select all the reasons that contributed to your decision to leave.
+4. Rate your satisfaction with your role, manager, team, pay, and communication.
+5. Use the text fields to add context or suggestions, then submit.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (`introduction`, `note`, required: false): This is a brief welcome message that explains the purpose of the form.
-* **Company Info** (`company_info`, `note`, required: false): Please provide a brief description of your experience with the company.
-* **Why Leaving** (`why_leaving`, `select_multiple`, required: false):
-	+ Yes
-	+ No
-* **Job Info** (`job_info`, `note`, required: false): Describe your job title and any relevant details.
-* **Job Title** (`job_title`, `select_one`, required: false):
-	+ Yes
-	+ No
-* **Job Satisfaction** (`job_satisfaction`, `select_one`, required: false):
-	+ Satisfied
-	+ Dissatisfied
-* **Manager Comments** (`manager_comments`, `text`, required: false): Provide any comments about your manager or their performance.
-* **Manager Performance** (`manager_performance`, `select_one`, required: false):
-	+ Yes
-	+ No
-* **Company Satisfaction** (`company_satisfaction`, `select_one`, required: false):
-	+ Satisfied
-	+ Dissatisfied
-* **Communication Effectiveness** (`communication_effectiveness`, `select_one`, required: false):
-	+ Yes
-	+ No
-* **Job Security** (`job_security`, `select_one`, required: false):
-	+ Yes
-	+ No
-* **Team Performance** (`team_performance`, `select_one`, required: false):
-	+ Yes
-	+ No
-* **Job Satisfaction (Multiple)** (`job_satisfaction`, `select_multiple`, required: false):
-	+ Satisfied
-	+ Dissatisfied
+* **Employee Name (Optional)**: Your name, or leave blank for anonymity.
+* **Department (Optional)**: The department or team you are leaving.
+* **Last Day of Work**: Your final working day.
+* **Time With the Company**: How long you worked here.
+* **Job Title**: The position you held when you left.
+* **Reasons for Leaving**: All the factors behind your decision.
+* **Reason Details**: Additional context about your reasons.
+* **Overall Job Satisfaction**: How satisfied you were overall in your role.
+* **Manager Support**: How supported you felt by your manager.
+* **Team Experience**: How your team experience felt.
+* **Compensation**: How you felt about pay and benefits.
+* **Communication**: How effective company communication was.
+* **What Would Have Kept You?**: Anything that could have changed your decision.
+* **Suggestions**: Improvements for future employees.
+* **Would You Consider Returning?**: Whether you would come back under the right circumstances.
 
-Note: The form will guide you through each page, and you will be able to review your answers before submitting the form.
+## Before Publishing
+- Keep responses confidential and review them in aggregate; individual answers can reveal a person's identity even when the name is blank, so restrict access to HR and those directly responsible for acting on feedback.
+- Make clear that answers are voluntary and that leaving the survey blank or declining to answer will not affect final pay, references, or benefits.
+- Use the results to guide retention changes, and be careful not to promise specific changes that may not be deliverable.
+- Follow your organization's data retention policy for employment records, and treat any health-related or personal reasons shared in the comments as sensitive information.

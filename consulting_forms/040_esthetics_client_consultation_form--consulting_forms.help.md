@@ -1,165 +1,65 @@
 # Esthetics Client Consultation Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information from clients about their esthetic needs and preferences, enabling the esthetician to provide personalized recommendations and tailor their services accordingly.
+
+This form captures the information an esthetician needs to prepare for your first consultation and treatment: your contact details, skin and hair type and concerns, service preferences, and relevant medical history such as allergies, medications, and conditions. It is completed by the client before or during a consultation. The form collects health-related details so the esthetician can choose suitable treatments and flag anything that needs a doctor's attention.
 
 ## How To Complete This Form
-1. Fill out the form completely and accurately, providing all requested information.
-2. Be honest about your medical history, allergies, and concerns.
-3. Select the options that best describe your skin and hair concerns.
-4. Provide information about your esthetic preferences and medical procedures.
-5. Review and verify the accuracy of the information you provide.
+
+1. Enter your name and contact details so the studio can confirm your appointment.
+2. Answer the skin and hair questions honestly — the more accurate your answers, the more suitable the recommended treatment.
+3. Be truthful about medications, medical conditions, allergies, and procedures; some treatments are not safe in those cases.
+4. Select the services and concerns that match what you are looking for.
+5. Review and submit the form before your appointment; your esthetician will discuss your answers with you.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, `text`, required: false): Please enter your first name.
-* **Last Name** (`last_name`, `text`, required: false): Please enter your last name.
-* **Email** (`email`, `email`, required: false): Please enter your email address.
-* **Phone** (`phone`, `text`, required: false): Please enter your phone number.
-* **Medical History** (`medical_history`, `note`, required: false): List any medical history or allergies.
-* **Skin Type** (`skin_type`, `select_one`, required: false): Select the type of skin you have:
-	+ Normal
-	+ Dry
-	+ Oily
-	+ Combination
-	+ Sensitive
-* **Hair Type** (`hair_type`, `select_multiple`, required: false): Select the type of hair you have:
-	+ Straight
-	+ Wavy
-	+ Curly
-* **Preferred Service** (`preferred_service`, `select_multiple`, required: false): Select the esthetic services you are interested in:
-	+ Facial
-	+ Chemical Peel
-	+ Massage
-	+ Waxing
-	+ Microdermabrasion
-	+ Other
-* **Medical Concerns** (`medical_concerns`, `select_multiple`, required: false): Select any medical concerns you have:
-	+ Acne
-	+ Redness
-	+ Dryness
-	+ Sensitivity
-	+ Aging
-	+ Other
-* **Medication** (`medication`, `select_multiple`, required: false): List any medications you are currently taking.
-* **Medical Conditions** (`medical_conditions`, `select_multiple`, required: false): List any medical conditions you have.
-* **Medical Allergies** (`medical_allergies`, `select_multiple`, required: false): List any allergies you have.
-* **Medical Procedures** (`medical_procedure`, `select_multiple`, required: false): List any medical procedures you've had in the past.
-* **Medical Hypoallergenic** (`medical_hypoallergenic`, `select_multiple`, required: false): List any hypoallergenic medical procedures you've had in the past.
-* **Skin Concerns** (`skin_concerns`, `select_multiple`, required: false): Select any skin concerns you have:
-	+ Acne
-	+ Aging
-	+ Redness
-	+ Dryness
-	+ Sensitivity
-	+ Other
-* **Hair Concerns** (`hair_concerns`, `select_multiple`, required: false): Select any hair concerns you have:
-	+ Acne
-	+ Dandruff
-	+ Greys
-	+ Itchy Scalp
-	+ Other
-	+ Thinning Hair
-* **Skin Tone** (`skin_tone`, `select_one`, required: false): Select the tone of your skin:
-	+ Fair
-	+ Olive
-	+ Medium
-	+ Tanned
-	+ Dark
-* **Hair Tone** (`hair_tone`, `select_one`, required: false): Select the tone of your hair:
-	+ Dark
-	+ Light
-	+ Red
-	+ Blonde
-	+ Grey/White
-* **Face Shaping** (`face_shaping`, `select_multiple`, required: false): Select any face shaping services you're interested in:
-	+ Facials
-	+ Waxing
-	+ Threading
-	+ Chemical Exfoliate
-	+ Microdermabrasion
-	+ Other
-* **Chemical Peel** (`chemical_peel`, `select_multiple`, required: false): Select any chemical peel services you're interested in:
-	+ Light
-	+ Medium
-	+ Deep
-* **Exfoliation Method** (`exfoliation_method`, `select_one`, required: false): Select the exfoliation method you prefer:
-	+ Chemical
-	+ Physical
-	+ Enzyme
-* **Sun Exposure** (`sun_exposure`, `select_multiple`, required: false): Select your level of sun exposure:
-	+ Low
-	+ High
-	+ None
-* **Smoke Frequency** (`smoke_frequency`, `select_multiple`, required: false): Select your smoking frequency:
-	+ Never
-	+ Daily
-	+ Occasionally
-	+ Rarely
-	+ Socially
-* **Tan Frequency** (`tan_frequency`, `select_multiple`, required: false): Select your tanning frequency:
-	+ Never
-	+ Daily
-	+ Occasionally
-	+ Rarely
-	+ Socially
-* **Chemical Use** (`chemical_use`, `select_multiple`, required: false): Select your chemical use:
-	+ Never
-	+ Daily
-	+ Occasionally
-	+ Rarely
-	+ Socially
-* **Exfoliation Frequency** (`exfoliation_frequency`, `select_one`, required: false): Select how often you exfoliate:
-	+ Never
-	+ Daily
-	+ Occasionally
-	+ Rarely
-	+ Always
-* **Chemical Exposure** (`chemical_exposure`, `select_one`, required: false): Select your level of chemical exposure:
-	+ Never
-	+ Occasionally
-	+ Rarely
-	+ Daily
-* **Tan Exposure** (`tan_exposure`, `select_one`, required: false): Select your level of tanning exposure:
-	+ Never
-	+ Occasionally
-	+ Rarely
-	+ Daily
-* **Sun Damaged Skin** (`sun_damaged_skin`, `select_one`, required: false): Select whether you have sun-damaged skin:
-	+ Never
-	+ Occasionally
-	+ Rarely
-	+ Daily
-* **Chemical Damaged Skin** (`chemical_damaged_skin`, `select_one`, required: false): Select whether you have chemical-damaged skin:
-	+ Never
-	+ Occasionally
-	+ Rarely
-	+ Daily
-* **Skin Cancer Concerns** (`skin_cancer_concerns`, `select_multiple`, required: false): Select whether you are concerned about skin cancer:
-	+ Concerned
-	+ Not Concerned
-* **Chemical Cancer Concerns** (`chemical_cancer_concerns`, `select_multiple`, required: false): Select whether you are concerned about chemical cancer:
-	+ Concerned
-	+ Not Concerned
-* **Face Shape** (`face_shape`, `select_one`, required: false): Select the shape of your face:
-	+ Heart
-	+ Oval
-	+ Round
-* **Body Shape** (`body_shape`, `select_one`, required: false): Select the shape of your body:
-	+ Hourglass
-	+ Pear
-	+ Rectangle
-	+ Triangle
-	+ Circle
-	+ Other
-* **Face Size** (`face_size`, `select_one`, required: false): Select the size of your face:
-	+ Small
-	+ Medium
-	+ Large
-* **Hair Length** (`hair_length`, `select_one`, required: false): Select the length of your hair:
-	+ Short
-	+ Medium
-	+ Long
+
+- **First Name**: Your first name.
+- **Last Name**: Your last name.
+- **Email**: The email address where you want appointment confirmations sent.
+- **Phone**: The phone number where you can be reached, if you wish to share it.
+- **Medical History**: A short description of any medical history, allergies, or conditions the esthetician should know about before your treatment.
+- **Skin Type**: How your skin usually behaves (Normal, Dry, Oily, Combination, or Sensitive).
+- **Hair Type**: Your natural hair texture (Straight, Wavy, or Curly).
+- **Preferred Service**: The services you are interested in (Facial, Chemical Peel, Massage, Waxing, Microdermabrasion, or Other).
+- **Medical Concerns**: Any skin concerns you want the esthetician to focus on (Acne, Redness, Dryness, Sensitivity, Aging, or Other).
+- **Medication**: Select Yes if you are currently taking any medication, including prescriptions, over-the-counter drugs, or supplements.
+- **Medical Conditions**: Select Yes if you have any medical condition the esthetician should be aware of.
+- **Medical Allergies**: Select Yes if you have any allergies, especially to skincare products or ingredients.
+- **Medical Procedures**: Select Yes if you have had any medical procedures or treatments relevant to your skin or hair.
+- **Require Hypoallergenic Products**: Select Yes if you need hypoallergenic or fragrance-free products.
+- **Skin Concerns**: Any skin concerns you want to discuss (Acne, Aging, Redness, Dryness, Sensitivity, or Other).
+- **Hair Concerns**: Any hair concerns you want to discuss (Dandruff, Greys, Itchy Scalp, Thinning Hair, or Other).
+- **Skin Tone**: Your best-match skin tone from the options provided.
+- **Hair Tone**: Your natural hair color (Dark, Light, Red, Blonde, or Grey/White).
+- **Face Shaping**: Face-shaping services you are interested in (Facials, Waxing, Threading, Chemical Exfoliate, Microdermabrasion, or Other).
+- **Chemical Peel**: The peel strength you are interested in (Light, Medium, or Deep), if applicable.
+- **Exfoliation Method**: The exfoliation method you prefer (Chemical, Physical, or Enzyme).
+- **Sun Exposure**: Your typical level of sun exposure (Low, High, or None).
+- **Smoke Frequency**: How often you smoke, if at all.
+- **Tan Frequency**: How often you tan, including sunbathing or tanning beds.
+- **Chemical Use**: How often you use chemical skincare products, such as acids or chemical exfoliants.
+- **Exfoliation Frequency**: How often you exfoliate your skin.
+- **Chemical Exposure**: How often your skin is exposed to chemicals, such as work or home products.
+- **Tan Exposure**: How often you expose your skin to tanning.
+- **Sun Damaged Skin**: How often you notice signs of sun damage on your skin.
+- **Chemical Damaged Skin**: How often you notice sensitivity or damage after using chemical products.
+- **Skin Cancer Concerns**: Select Concerned if you have questions or worries about skin cancer risk so the esthetician can take extra care. This is not a medical assessment.
+- **Concerns About Chemical Exposure**: Select Concerned if you have questions about chemicals in skincare products. This is not a medical assessment.
+- **Face Shape**: Your best-match face shape (Heart, Oval, or Round).
+- **Body Shape**: Your best-match body shape (Hourglass, Pear, Rectangle, Triangle, Circle, or Other).
+- **Face Size**: Your best-match face size (Small, Medium, or Large).
+- **Hair Length**: Your best-match hair length (Short, Medium, or Long).
+
+## Before publishing
+
+- This form collects health-related information (medical history, medications, conditions, allergies, and skin concerns) but is not a medical assessment and does not imply that the esthetician is providing medical advice or a diagnosis. Refer any medical questions to a physician.
+- Review the health questions against your local scope-of-practice rules and make sure the clinic's license and training cover the treatments offered before sharing the form.
+- Follow the privacy and data-protection rules that apply to health information in your jurisdiction, and restrict access to the responses to the staff who need them.
+- Check that any product or ingredient questions (for example, hypoallergenic or chemical-use options) match the products you actually use, and confirm your patch-testing policy for new clients.
 
 ## Tips
-* Please be honest and accurate when filling out this form.
-* Review and verify the information you provide before submitting.
-* If you have any questions or concerns, please do not hesitate to ask your esthetician.
+
+* Be honest and accurate when filling out this form; it affects which treatments are safe and suitable for you.
+* If you are unsure whether a treatment is safe for you, mention it in the Medical History field and discuss it with your esthetician before booking.
+* If you have any questions about the form, ask your esthetician before your appointment.

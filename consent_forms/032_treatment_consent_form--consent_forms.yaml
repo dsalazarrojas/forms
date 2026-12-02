@@ -1,78 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: treatment_consent_form
+    title: Patient Treatment Consent Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Info
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Legal full name of the patient, or of the parent or guardian signing on their behalf.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: treatment_details
-      label: Treatment Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: signature
-      label: Signature
-      hint: Please sign below
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: consent_status
-      label: Consent Status
-      hint: null
-      type: select_one
-      options:
-      - Signed
-      - Not Signed
-      - Partially Signed
-      required: false
-    - id: 5
-      name: consent_date
-      label: Consent Date
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Patient's date of birth, used to confirm identity.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: consent_time
-      label: Consent Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: patient_name
-      label: Patient Name
-      hint: null
+      required: true
+    - id: 3
+      name: treatment_or_procedure
+      label: Treatment or Procedure
+      hint: The treatment, procedure, or therapy you are consenting to.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: patient_email
-      label: Patient Email
-      hint: null
-      type: email
+      required: true
+    - id: 4
+      name: treatment_description
+      label: Treatment Description
+      hint: Briefly describe the treatment, the main risks and benefits, and any alternatives discussed with your provider.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: provider_name
+      label: Provider Name
+      hint: Name of the provider who explained the treatment and obtained this consent.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: consent_status
+      label: Consent Status
+      hint: Record the outcome of the consent discussion.
+      type: select_one
+      options:
+      - Consent Given
+      - Consent Refused
+      - Partial Consent
+      required: true
+    - id: 7
+      name: consent_date
+      label: Consent Date
+      hint: Date the consent was given.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: consent_time
+      label: Consent Time
+      hint: Time the consent was given.
+      type: time
+      options: []
+      required: true
     - id: 9
-      name: patient_phone
-      label: Patient Phone
-      hint: null
+      name: witness_name
+      label: Witness Name
+      hint: Name of the witness to the signature, if one was present.
       type: text
       options: []
       required: false
     - id: 10
-      name: doctor_info
-      label: Doctor Info
-      hint: null
+      name: signature
+      label: Electronic Signature
+      hint: Type your full legal name as your electronic signature.
       type: text
       options: []
-      required: false
+      required: true

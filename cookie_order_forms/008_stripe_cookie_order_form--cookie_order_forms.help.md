@@ -1,49 +1,32 @@
-# stripe_cookie_order_form - Help Guide
+# Stripe Cookie Order Form - Help Guide
+
 ## Purpose
-This form is used to process cookie orders through Stripe, capturing customer information, order details, and payment methods.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form lets customers place a cookie order online and pay with Stripe. The bakery uses it to collect the customer's contact details, the cookie types and quantity, pickup or delivery preference, and the date the order is needed. Payment is taken securely through Stripe after the order is placed, and the confirmation and receipt go to the customer's email.
 
-1. Fill in the customer information fields, including name, phone number, and email.
-2. Select the relevant options for cookie order and cookie type.
-3. Choose a payment method (Stripe or credit card).
-4. Enter the order details, including order total and order status.
-5. Fill in any additional fields, such as customer address and customer ID.
-6. Click the "submit" button to finalize the order.
+## Before publishing
 
-## Field-by-Field Explanation
-* **customer_info** (text): Enter the customer's name and other relevant information.
-* **cookie_order** (text): Enter the details of the cookie order.
-* **payment_method** (select_one, options: credit card, Stripe): Choose a payment method for the order.
-* **payment_details** (text): Enter the payment details, such as the amount due.
-* **order_totals** (text): Enter the total cost of the order.
-* **customer_address** (text): Enter the customer's address.
-* **customer_phone** (text): Enter the customer's phone number.
-* **submit** (note): This is not a field to fill in, but rather a button to click to finalize the order.
-* **stripe_publishable_public_key** (text): Enter the Stripe publishable public key.
-* **stripe_secret_key** (text): Enter the Stripe secret key.
-* **stripe_public_key** (text): Enter the Stripe public key.
-* **stripe_webhook_secret_key** (text): Enter the Stripe webhook secret key.
-* **stripe_webhook_public_key** (text): Enter the Stripe webhook public key.
-* **cookie_id** (select_multiple, options: Yes, No): Choose whether the cookie is available for order.
-* **cookies** (select_multiple, options: Yes, No): Choose whether the customer is ordering cookies.
-* **order_id** (text): Enter the order ID.
-* **order_status** (select_one, options: processing, fulfilled, cancelled): Choose the status of the order.
-* **payment_method_id** (text): Enter the payment method ID.
-* **payment_method_label** (text): Enter the payment method label.
-* **payment_method_description** (text): Enter the payment method description.
-* **cookie_type** (select_one, options: Yes, No): Choose the type of cookie.
-* **cookie_name** (text): Enter the name of the cookie.
-* **cookie_price** (text): Enter the price of the cookie.
-* **cookie_description** (text): Enter a description of the cookie.
-* **customer_email** (email): Enter the customer's email address.
-* **customer_name** (text): Enter the customer's name.
-* **customer_phone** (text): Enter the customer's phone number.
-* **order_note** (text): Enter any notes about the order.
-* **order_total** (text): Enter the total cost of the order.
-* **order_submitted** (select_one, options: completed, pending, cancelled): Choose the status of the order submission.
-* **payment_status** (select_one, options: paid, pending, cancelled): Choose the status of the payment.
-* **order_status_label** (text): Enter the status label of the order.
-* **customer_id** (text): Enter the customer ID.
-* **order_date** (date): Enter the date of the order.
+- Payment happens through Stripe Checkout after submission. This form never asks for card numbers or payment details, and it must never ask customers for API keys or internal configuration values — those live on the server only.
+- Confirm your actual cookie menu matches the cookie types listed, and update the list whenever the menu changes.
+- If you offer delivery, confirm your delivery area and fees in your confirmation email, since the form collects the address but not delivery pricing.
+- Orders placed through this form are requests; confirm pickup or delivery availability before committing to a fulfillment date.
+
+## How to complete this form
+
+1. Enter your name and email, plus a phone number if you want to be reachable by call.
+2. Select the cookie types you want and enter the total quantity in dozens.
+3. Choose pickup or delivery, then select the date you need the cookies. If you chose delivery, provide the delivery address.
+4. Add any special instructions, choose a payment method, and submit.
+5. You will receive an order confirmation and payment link by email.
+
+## Field guide
+
+- **Your name / Email address**: Used for the order and for sending the confirmation and receipt. Required.
+- **Phone number**: Optional contact detail.
+- **Which cookies would you like to order?**: Select the types you want. Required.
+- **Quantity**: Total number of dozens needed. Required.
+- **Pickup or delivery?**: How the cookies will be received. Required.
+- **Pickup or delivery date**: When you need the cookies. Required.
+- **Delivery address**: Required only when delivery is selected.
+- **Special instructions**: Optional notes about allergies, wrapping, or messages.
+- **Payment method**: Card via Stripe or cash on pickup. Required.

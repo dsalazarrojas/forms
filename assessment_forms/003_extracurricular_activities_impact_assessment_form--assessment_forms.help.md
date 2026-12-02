@@ -1,28 +1,31 @@
-# extracurricular_activities_impact_assessment_form - Help Guide
+# Extracurricular Activities Impact Assessment - Help Guide
+
 ## Purpose
-The Extracurricular Activities Impact Assessment Form is designed to evaluate the effects of extracurricular activities on students' lives, including their education, career, social, physical, emotional, and spiritual development.
+
+This assessment captures how a single extracurricular activity has affected a student across several areas of development. It is typically completed by a parent, guardian, teacher, or the student themselves at the end of a term, season, or program year. Responses help counselors and program coordinators understand benefits, costs, and areas where extra support may be needed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the type of extracurricular activity your student has participated in (e.g., High School Club, School Team, etc.).
-2. Enter the name of the activity.
-3. If the activity is of a type not listed, please describe it in the "Program Type Other" field.
-4. Describe your student's experience in the "Student Experience" field.
-5. For each of the remaining fields (Impact on Education, Impact on Career, Impact on Social, Impact on Physical, Impact on Emotional, and Impact on Spiritual), describe how the extracurricular activity affected your student in a positive or negative way. For example, "My student's participation in the school club improved their focus and time management skills."
-6. If you have any additional comments or information about the extracurricular activity, please enter them in the "Comments" field.
+1. Read the introductory note, then select the activity type and enter the activity name. If you chose Other, briefly describe the type.
+2. Summarize the student's experience — what they did, how often they participated, and for how long.
+3. For each impact area (education, career interests, social, physical, emotional, values), write a short, honest observation. You can leave an area blank if you did not notice a change.
+4. Use Additional Comments for anything important that the other fields did not cover, then submit.
 
 ## Field-by-Field Explanation
-* **Program Type**: Choose the type of extracurricular activity your student participated in (e.g., High School Club, School Team, etc.).
-* **Program Name**: Enter the name of the activity.
-* **Program Type Other**: If the activity is not listed, describe it in this field.
-* **Student Experience**: Describe your student's experience in the activity.
-* **Impact on Education**: Describe how the activity affected your student's education.
-* **Impact on Career**: Describe how the activity affected your student's career.
-* **Impact on Social**: Describe how the activity affected your student's social life.
-* **Impact on Physical**: Describe how the activity affected your student's physical health or well-being.
-* **Impact on Emotional**: Describe how the activity affected your student's emotional well-being.
-* **Impact on Spiritual**: Describe how the activity affected your student's spiritual or moral development.
-* **Comments**: Any additional comments or information about the activity.
 
-Note: This form is for assessment purposes only and should not be used to gather information that is already well-documented or easily accessible.
+* **About This Assessment** (note): Context for the review; no input needed.
+* **Activity Type** (select one, required): The broad category of the activity.
+* **Activity Name** (text, required): Specific program or team name.
+* **If Other, Please Specify** (text, optional): Only needed when Activity Type is Other.
+* **Student Experience Summary** (text, required): Brief description of participation and duration.
+* **Impact on Education** (text, optional): Effects on grades, focus, attendance, or motivation.
+* **Impact on Career Interests** (text, optional): Whether the activity shaped skills or future plans.
+* **Impact on Social Life** (text, optional): Friendships, teamwork, belonging, or social confidence.
+* **Impact on Physical Well-Being** (text, optional): Fitness, energy, health, or sleep.
+* **Impact on Emotional Well-Being** (text, optional): Confidence, stress levels, or mood.
+* **Impact on Values or Sense of Purpose** (text, optional): Personal values, community connection, or growth.
+* **Additional Comments** (text, optional): Any other observations you want to share.
+
+## Before publishing
+
+This is a subjective self-report or observer report, not a diagnostic, psychological, or academic evaluation. Do not present aggregated results as proof that an activity causes academic or health outcomes. Keep responses confidential and store them according to your school's student-data privacy policy. If you plan to collect data from minors, confirm you have the required parental consent. Explain to respondents who will read the answers and how long the data will be kept, and edit the activity-type list to match the programs you actually offer.

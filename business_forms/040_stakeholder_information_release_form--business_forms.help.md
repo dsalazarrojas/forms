@@ -1,59 +1,32 @@
-# stakeholder_information_release_form - Help Guide
+# Stakeholder Information Release Authorization Form - Help Guide
 ## Purpose
-This form is used to collect and store stakeholder information for internal purposes, such as maintaining accurate records and meeting regulatory requirements. If you're unsure about this form's purpose, please verify with the relevant teams or stakeholders before proceeding.
+This form documents a stakeholder's voluntary permission to share specified information with named recipients for a stated purpose. It is used by stakeholders who want to authorize a release and by the organization that needs a clear written record of what may be shared, with whom, and for how long. The form captures the scope, purpose, recipients, and duration of the authorization along with a signed acknowledgement.
 
 ## How To Complete This Form
-To complete this form, simply follow the steps below:
-
-1. Fill in the stakeholder's name in the **Stakeholder Name** field.
-2. Enter the stakeholder's email address in the **Email** field.
-3. Provide the stakeholder's phone number in the **Phone** field.
-4. Enter the stakeholder's organization in the **Organization** field.
-5. Select the stakeholder's job title in the **Job Title** field.
-6. Enter the stakeholder's department in the **Department** field.
-7. If applicable, provide the stakeholder's manager's name, email, and phone number.
-8. Add any additional notes about the stakeholder in the **Notes** field.
-9. Choose the stakeholder's relationship with the organization (e.g., Client, Colleague, Partner, Supplier, Other).
-10. Select the frequency of communication with the stakeholder (e.g., Daily, Weekly, Monthly, Quarterly, Annually, As Needed).
-11. Choose the primary contact for the stakeholder.
-12. If necessary, select additional contacts (Secondary or Tertiary).
-13. Add any other contact information for the stakeholder.
-14. Provide any additional comments about the stakeholder.
-15. Confirm whether the stakeholder has agreed to the terms and conditions.
-16. Sign the form to confirm completion.
-17. If necessary, select the form version and date.
+1. Enter your full name, email, organization if applicable, and your relationship to the organization.
+2. Describe the specific information you authorize for release, the purpose for sharing it, and the recipients who may receive it.
+3. Choose your preferred method of sharing and the period this authorization is valid, adding any restrictions or conditions.
+4. Read the acknowledgement carefully, then type your full name and the date to sign.
 
 ## Field-by-Field Explanation
+* **Stakeholder Full Name** (`stakeholder_name`, text, required: true): The person authorizing the release.
+* **Organization** (`organization`, text, required: false): Your company or affiliation if any.
+* **Email Address** (`email`, email, required: true): For confirmation of this authorization.
+* **Phone Number** (`phone`, text, required: false): Optional number for follow-up.
+* **Relationship to Organization** (`relationship_to_organization`, select_one, required: true): How you are connected to the organization.
+* **Information Authorized for Release** (`information_to_release`, text, required: true): The specific information you allow to be shared — be precise rather than writing "all information."
+* **Purpose of Release** (`release_purpose`, text, required: true): Why the information may be shared.
+* **Authorized Recipients** (`recipients`, text, required: true): Who may receive the information.
+* **Preferred Method of Sharing** (`release_method`, select_one, required: false): Email, secure share, printed letter, or in person.
+* **Authorization Valid Period** (`authorization_period`, select_one, required: true): How long the permission lasts — one-time, set duration, or until revoked in writing.
+* **Restrictions or Conditions** (`restrictions`, text, required: false): Limits on use, or None.
+* **Acknowledgement** (`acknowledgement`, select_one, required: true): Confirms you understand you may revoke in writing and that already-shared information cannot be retrieved.
+* **Signature** (`signature`, text, required: true): Type your full name to sign.
+* **Date Signed** (`signature_date`, date, required: true): Date of signature.
 
-* **Stakeholder Name** (`stakeholder_name`, text, required: false): Enter the stakeholder's name.
-* **Email** (`stakeholder_email`, email, required: false): Enter the stakeholder's email address.
-* **Phone** (`stakeholder_phone`, text, required: false): Enter the stakeholder's phone number.
-* **Organization** (`stakeholder_organization`, text, required: false): Enter the stakeholder's organization or affiliation.
-* **Job Title** (`stakeholder_job_title`, text, required: false): Select the stakeholder's job title.
-* **Department** (`stakeholder_department`, text, required: false): Enter the stakeholder's department.
-* **Manager Name** (`stakeholder_manager_name`, text, required: false): If applicable, enter the stakeholder's manager's name.
-* **Manager Email** (`stakeholder_manager_email`, email, required: false): If applicable, enter the stakeholder's manager's email address.
-* **Manager Phone** (`stakeholder_manager_phone`, text, required: false): If applicable, enter the stakeholder's manager's phone number.
-* **Notes** (`stakeholder_notes`, note, required: false): Add any additional notes about the stakeholder.
-* **Relationship** (`stakeholder_relationship`, select_one, required: false): Choose the stakeholder's relationship with the organization (e.g., Client, Colleague, Partner, Supplier, Other).
-* **Frequency** (`stakeholder_frequencies`, select_multiple, required: false): Select the frequency of communication with the stakeholder (e.g., Daily, Weekly, Monthly, Quarterly, Annually, As Needed).
-* **Primary Contact** (`stakeholder_primary_contact`, select_one, required: false): Choose the primary contact for the stakeholder.
-* **Secondary Contact** (`stakeholder_secondary_contact`, select_one, required: false): Choose an additional contact for the stakeholder.
-* **Tertiary Contact** (`stakeholder_tertiary_contact`, select_one, required: false): Choose a tertiary contact for the stakeholder.
-* **Other Contact** (`stakeholder_other_contact`, text, required: false): Enter any other contact information for the stakeholder.
-* **Additional Comments** (`stakeholder_comment`, text, required: false): Provide any additional comments about the stakeholder.
-* **Information Release** (`stakeholder_information_release`, select_one, required: false): Confirm whether the stakeholder has agreed to the terms and conditions.
-* **Release Notes** (`stakeholder_information_release_notes`, text, required: false): Add any notes about the information release.
-* **Agreed to Terms** (`stakeholder_agreed_to_terms`, select_one, required: false): Confirm whether the stakeholder has agreed to the terms and conditions.
-* **Signed** (`stakeholder_signed`, text, required: false): Sign to confirm completion.
-* **Date Signed** (`stakeholder_date_signed`, date, required: false): Enter the date the form was signed.
-* **Time Signed** (`stakeholder_time_signed`, time, required: false): Enter the time the form was signed.
-* **Form Version** (`stakeholder_form_version`, text, required: false): Enter the form version.
-* **Form Version Date** (`stakeholder_form_version_date`, date, required: false): Enter the date the form version was created.
+## Before Publishing
+This authorization must be presented accurately — do not imply it satisfies any specific regulatory or legal requirement on its own, and advise stakeholders to read the scope and recipients before signing. Keep signed authorizations confidential and store them securely with limited access; retain them according to your records policy and honor revocations promptly in writing. If the information to be shared includes financial, personal, or other sensitive data, have the form and its retention and revocation language reviewed by counsel and ensure recipients will handle the data appropriately. Allow stakeholders to ask questions and to decline or limit the authorization without penalty, and provide a contact point for revocation.
 
 ## Tips
-
-* Ensure that the stakeholder's name and other contact information are accurate and up-to-date.
-* Be aware of any confidentiality or sensitivity issues when dealing with stakeholder information.
-* Review and confirm the form version and date before signing.
-* Store the completed form in a secure location, accessible only to authorized personnel.
+* Be specific about what you are authorizing — for example "Q3 project budget summary" is clearer and safer than "all financial information."
+* Keep a copy of your signed authorization and note when it expires or how to revoke it.

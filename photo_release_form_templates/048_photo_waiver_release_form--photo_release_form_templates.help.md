@@ -1,56 +1,32 @@
-# photo_waiver_release_form - Help Guide
+# Photo Waiver Release Form — Help Guide
+
 ## Purpose
-The photo_waiver_release_form is used to obtain a photo waiver for a photo release event. It captures the necessary information for a photo release agreement between the subject and the person taking the photo, and ensures that both parties have a clear understanding of the event's purpose, date, time, and location.
+
+This form records a subject's consent for their photos or video to be taken, used, and published by an organization. Photographers, event organizers, and marketing staff use it to capture who is releasing the material, where and when it was captured, which uses are authorized, and who signed on the subject's behalf. It collects the subject's name and contact details, the session date and location, the permitted uses of the photos, and a dated signature confirming consent.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your first name in the **first_name** field.
-2. Enter your last name in the **last_name** field.
-3. Enter your email address in the **email** field (if you have an email address).
-4. Select the date and time of the photo release in the **photo_release_date** and **photo_release_time** fields, respectively.
-5. Enter the location of the photo release in the **location** field.
-6. Select the purpose of the photo release in the **release_purpose** field.
-7. Choose the date and time of the photo release in the **release_date** and **release_time** fields, respectively.
-8. Sign your name in the **signature** field.
-9. Select the type of photo release in the **photo_release_type** field.
-10. Choose the method of photo capture (e.g., camera, phone, etc.) in the **photo_capture_device** field.
-11. Select the method of photo capture (e.g., camera, phone, etc.) in the **photo_capture_method** field.
-12. Enter a brief explanation of the photo release in the **location_2** field.
-13. Add any additional comments about the photo release in the **additional_comments** field.
-14. Enter your contact phone number in the **contact_number** field.
-15. Enter the name of the person to contact in the case of an emergency in the **contact_name** field.
-16. Select the date and time you signed in the **signature_date** and **signature_time** fields.
-17. Enter the date and time you signed the form in the **date_signed** and **time_signed** fields, respectively.
+1. Enter the subject's first and last name.
+2. Provide an email address (optional) and a phone number where the subject can be reached.
+3. Enter the date the photos were taken and where the photo session took place.
+4. Tell us whether the subject is an adult or a minor. If the subject is under 18, a parent or legal guardian must provide the signature instead.
+5. Select every use the subject authorizes for the photos.
+6. Add any comments about the release, then sign and date the form.
 
 ## Field-by-Field Explanation
 
-* **first_name** (`first_name`, text, required): Enter your first name.
-* **last_name** (`last_name`, text, required): Enter your last name.
-* **email** (`email`, email, optional): Enter your email address.
-* **photo_release_date** (`photo_release_date`, date, optional): Select the date of the photo release (MM/DD/YYYY).
-* **photo_release_time** (`photo_release_time`, time, optional): Select the time of the photo release (12:00 AM).
-* **location** (`location`, text, required): Enter the location of the photo release.
-* **release_purpose** (`release_purpose`, select_one, optional): Select the purpose of the photo release.
-* **release_date** (`release_date`, date, required): Choose the date of the photo release.
-* **release_time** (`release_time`, time, required): Select the time of the photo release.
-* **signature** (`signature`, text, required): Sign your name.
-* **photo_release_type** (`photo_release_type`, select_multiple, optional): Select the type of photo release.
-* **photo_capture_device** (`photo_capture_device`, select_multiple, optional): Select the device used to capture the photo.
-* **photo_capture_method** (`photo_capture_method`, select_multiple, optional): Select the method of photo capture.
-* **location_2** (`location_2`, text, optional): Enter a brief explanation of the photo release.
-* **additional_comments** (`additional_comments`, note, optional): Add any additional comments about the photo release.
-* **contact_number** (`contact_number`, text, required): Enter your contact phone number.
-* **contact_name** (`contact_name`, text, required): Enter the name of the person to contact in case of an emergency.
-* **signature_date** (`signature_date`, date, optional): Select the date you signed the form.
-* **signature_time** (`signature_time`, time, optional): Select the time you signed the form.
-* **date_signed** (`date_signed`, date, required): Enter the date you signed the form.
-* **time_signed** (`time_signed`, time, required): Select the time you signed the form.
+* **First Name** (text, required): The subject's first name as it should appear on the release.
+* **Last Name** (text, required): The subject's last name.
+* **Email Address** (email, optional): A contact address for questions about this release.
+* **Phone Number** (text, required): A number where the subject can be reached.
+* **Photo Session Date** (date, required): The date the photos were taken (MM/DD/YYYY).
+* **Photo Session Location** (text, required): Where the photos were taken, such as the event name or venue.
+* **Subject Age Group** (select, required): Adult (18 or older) or Minor (under 18). A parent or legal guardian must sign for a minor.
+* **How the Photos May Be Used** (select, required): Every use the subject authorizes, such as marketing, website and social media, newsletters, or event promotion.
+* **Additional Comments** (text, optional): Anything else the subject or guardian wants noted.
+* **Signature** (text, required): The full name of the subject, or the parent or legal guardian consenting for a minor.
+* **Date Signed** (date, required): The date the release was signed (MM/DD/YYYY).
 
-## Tips
+## Before publishing
 
-* Make sure to fill out all required fields.
-* Double-check the accuracy of your information.
-* Sign the form in the **signature** field with your actual signature.
-* Fill out the **date_signed** and **time_signed** fields with the actual date and time you signed the form.
-* Keep a copy of the form for your records.
+Confirm with a legal advisor that this template's language is sufficient for your jurisdiction and your specific uses before you rely on it. A photo waiver is a permission record, not a substitute for professional legal review of your full terms. Verify the age-of-consent rules that apply where the subject lives, and ensure a parent or guardian signs whenever the subject is a minor. Only offer purposes under "How the Photos May Be Used" that you actually intend to use the photos for, and store completed signed forms securely in line with your privacy and records policy.

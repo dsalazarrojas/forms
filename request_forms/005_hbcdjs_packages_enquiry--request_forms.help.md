@@ -1,48 +1,41 @@
-# hbcdjs_packages_enquiry - Help Guide
+# Event Package Enquiry Form - Help Guide
+
 ## Purpose
-The purpose of this form is to gather information about a potential event or request for a package quote.
+
+This form is for people planning an event who want to find out about the packages available and request a quote. It collects the essential event details — type, name, date, time, location, and expected guest count — along with the package or packages the enquirer is interested in. It also gathers the enquirer's contact information so the team can respond with a quote or follow-up questions.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Select the event type that best describes the event you are planning.
-2. Enter the name of the event.
-3. Choose the package type(s) that you are interested in.
-4. Enter the number of guests that will be attending the event.
-5. Enter the date and time of the event.
-6. Provide a brief description of the event.
-7. Select whether or not you would like to request a quote.
-8. Enter your contact name and contact information.
-9. Choose whether or not you would like to request a quote in a specific format.
-10. Provide any additional details about the quote you would like to request.
-11. Select whether or not you would like to request the quote.
-12. Enter the package number and any additional details about the package you are interested in.
-13. Enter the current status of the package.
-14. Provide any additional details about the package.
+1. Select the type of event you are planning and give it a name.
+2. Choose the package or packages you are interested in and enter the expected number of guests.
+3. Enter the date, time, and location of the event, and describe the event if you want to share more.
+4. Tell us whether you would like a quote, and if so, how you would prefer to receive it.
+5. Add any details you want included in the quote and the package elements you are interested in.
+6. Enter your contact name, email, and phone number, then submit.
 
 ## Field-by-Field Explanation
-* **Event Type** (`Event Type`, select_one, required): Select the type of event that best describes the event you are planning.
-* **Event Name** (`event_name`, text, required): Enter the name of the event.
-* **Package Type** (`Package Type`, select_multiple, required): Choose the package type(s) that you are interested in.
-* **Number of Guests** (`Number of Guests`, number, required): Enter the number of guests that will be attending the event.
-* **Date of Event** (`Date of Event`, date, required): Enter the date of the event.
-* **Time of Event** (`Time of Event`, time, required): Enter the time of the event.
-* **Event Description** (`Event Description`, text, required): Provide a brief description of the event.
-* **Quote Request** (`Quote Request`, select_one, required): Select whether or not you would like to request a quote.
-* **Contact Name** (`Contact Name`, text, required): Enter your contact name.
-* **Contact Email** (`Contact Email`, email, required): Enter your contact email.
-* **Contact Number** (`Contact Number`, text, required): Enter your contact number.
-* **Event Location** (`Event Location`, text, required): Enter the location of the event.
-* **Quote Delivery** (`Quote Delivery`, select_one, required): Select whether or not you would like to request a quote in a specific format.
-* **Quote Format** (`Quote Format`, select_one, required): Choose the format in which you would like the quote to be delivered.
-* **Quote Details** (`Quote Details`, text, required): Provide any additional details about the quote you would like to request.
-* **Quote Requested** (`Quote Requested`, select_one, required): Select whether or not you would like to request the quote.
-* **Package** (`Package`, text, required): Enter the package number.
-* **Package Number** (`Package Number`, text, required): Enter the package number.
-* **Package Status** (`Package Status`, text, required): Enter the package status.
-* **Package Details** (`Package Details`, text, required): Provide any additional details about the package.
 
-## Tips
-- Make sure to enter accurate and complete information to help us provide the best possible service.
-- If you have any questions or concerns, please do not hesitate to contact us.
-- This form is for general information gathering purposes only and should not be used to make a payment or booking.
+### 1. Event Details
+*   **Event Type** (`event_type`, select_one, required): Wedding, Corporate Event, Birthday, Private Party, Festival, or Other.
+*   **Event Name** (`event_name`, text, required): A name for the event, such as the couple's names or the occasion.
+*   **Number of Guests** (`number_of_guests`, number, required): The expected number of guests.
+*   **Date of Event** (`date_of_event`, date, required): The date of the event.
+*   **Time of Event** (`time_of_event`, time, required): The start time of the event.
+*   **Event Location** (`event_location`, text, required): The venue or location.
+*   **Event Description** (`event_description`, text, optional): Anything specific you need for the event.
+
+### 2. Package and Quote
+*   **Package Type** (`package_type`, select_multiple, required): Standard, Premium, Deluxe, or Custom Package — select all that apply.
+*   **Would you like to request a quote?** (`quote_request`, select_one, required): Yes or No.
+*   **Preferred Quote Format** (`quote_format`, select_one, optional): Email, Phone Call, Text Message, or PDF Document.
+*   **Quote Details** (`quote_details`, text, optional): Anything you want included in or considered for your quote.
+*   **Package Details** (`package_details`, text, optional): Specific package elements or add-ons you are interested in.
+
+### 3. Contact Details
+*   **Contact Name** (`contact_name`, text, required): Your full name.
+*   **Contact Email** (`contact_email`, email, required): Your email address for correspondence.
+*   **Contact Number** (`contact_number`, text, required): Your phone number.
+
+## Before Publishing
+
+Replace the package and event type options with the actual packages and event categories your business offers — the current values are generic examples that may not match your lineup. This form is for gathering information and requesting a quote only; make sure the confirmation message makes clear that submitting it does not book or reserve a date or make a payment. Decide which fields must be mandatory in your workflow: event details and contact fields are required here, but the quote format and description fields are optional and can be removed if you do not need them. Because the form collects contact details and event dates, review how the data is stored and how long it is kept, and make sure your privacy notice explains the purpose.

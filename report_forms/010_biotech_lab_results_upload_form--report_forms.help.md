@@ -1,41 +1,51 @@
 # Biotech Lab Results Upload Form - Help Guide
 ## Purpose
-The Biotech Lab Results Upload Form is used to upload lab results in a structured and consistent manner, ensuring that all required information is provided for lab results submission.
+This form records and uploads the results of a biotech or research laboratory analysis, together with the information needed to trace the result: which lab produced it, what sample and test were involved, whether quality control passed, and who interpreted and reviewed the findings. It is used by lab staff, analysts, and scientists when a completed result needs to be logged, archived, or handed to a reviewer in a consistent, structured format.
 
 ## How To Complete This Form
-1. Begin by filling out the submission information, including the submission date and time. Ensure that the submission date is accurate.
-2. Move on to the lab information section, where you will provide the laboratory name, lab facility code or ID, lab contact person's name, email, and phone number.
-3. In the sample information section, provide the sample ID, sample type, sample collection date, and storage condition. Ensure that you select the correct sample type from the available options.
-4. In the test information section, provide the test type or analysis performed, testing method or protocol, test start and completion dates, and quality control standards met. Ensure that you select the correct test type from the available options.
-5. In the results upload section, provide a brief summary of the results, raw data file (if applicable), analysis or report file, and any additional supporting files.
-6. Finally, in the interpretation and approval section, provide the name of the scientist or analyst who interpreted the results, the interpretation date, the name of the reviewer, and the review date. Ensure that you confirm that all information is accurate and complete.
+1. Enter the date (and optionally the time) of submission.
+2. Provide the laboratory's name, facility code or ID, and the primary contact's details.
+3. Describe the sample: its ID, type, collection date, quantity, and storage condition.
+4. Describe the test: type of analysis, method or protocol, and the start and completion dates.
+5. Record whether quality control standards were met and any QC notes.
+6. Summarize the results, set the results status, and attach any raw data, analysis, or supporting files.
+7. Name the person who interpreted the results and the reviewer who approved them, with dates.
+8. Certify that the information is accurate and complete.
 
 ## Field-by-Field Explanation
-* **Submission Date**: The date when the lab results were submitted. This field is required and must be accurate.
-* **Submission Time**: The time when the lab results were submitted. This field is optional and not required.
-* **Laboratory Name**: The name of the laboratory where the lab results were conducted. This field is required and must be accurate.
-* **Lab Facility Code or ID**: A unique identifier for the laboratory. This field is required and must be accurate.
-* **Lab Contact Person**: The name of the primary contact person at the laboratory. This field is required and must be accurate.
-* **Lab Contact Email**: The email address of the primary contact person at the laboratory. This field is required and must be accurate.
-* **Lab Contact Phone**: The phone number of the primary contact person at the laboratory. This field is required and must be accurate.
-* **Sample ID**: A unique identifier for the sample. This field is required and must be accurate.
-* **Sample Type**: The type of sample analyzed. This field is required and must be accurate.
-* **Sample Collection Date**: The date when the sample was collected. This field is required and must be accurate.
-* **Sample Quantity**: The amount or volume of the sample. This field is optional and not required.
-* **Storage Condition**: The storage condition of the sample. This field is required and must be accurate.
-* **Test Type or Analysis Performed**: The type of analysis conducted. This field is required and must be accurate.
-* **Testing Method or Protocol**: The specific method or protocol used for testing. This field is required and must be accurate.
-* **Test Start Date**: The date when testing began. This field is required and must be accurate.
-* **Test Completion Date**: The date when testing was completed. This field is required and must be accurate.
-* **Quality Control Standards Met**: Whether the sample passed quality control standards. This field is required and must be accurate.
-* **QC Notes or Issues**: Any issues or special notes regarding quality control. This field is optional and not required.
-* **Results Summary**: A brief summary of the findings. This field is required and must be accurate.
-* **Results Status**: The current status of the results. This field is required and must be accurate.
-* **Raw Data File**: An optional field to upload raw data file if applicable.
-* **Analysis or Report File**: An optional field to upload analysis or report file if applicable.
-* **Additional Supporting Files**: An optional field to upload any other relevant files.
-* **Results Interpreted By**: The name of the scientist or analyst who interpreted the results. This field is required and must be accurate.
-* **Interpretation Date**: The date when the results were interpreted. This field is required and must be accurate.
-* **Reviewed and Approved By**: The name of the reviewer who reviewed and approved the results. This field is required and must be accurate.
-* **Review Date**: The date when the results were reviewed and approved. This field is required and must be accurate.
-* **Confidentiality Acknowledgment**: A confirmation that all information in the report is accurate and complete. This field is required and must be accurate.
+
+* **Submission Date** (date, required): The date this result record is submitted.
+* **Submission Time** (time, optional): The time of submission, if your process tracks it.
+* **Laboratory Name** (text, required): The name of the laboratory that produced the results.
+* **Lab Facility Code or ID** (text, required): The unique identifier for the facility, used to trace the record back to the lab.
+* **Lab Contact Person** (text, required): The primary contact at the lab.
+* **Contact Email** (email, required): The email address for correspondence with the lab.
+* **Contact Phone** (text, required): The phone number for the lab contact.
+* **Sample ID** (text, required): The unique identifier for the sample — make sure it matches the label on the sample itself.
+* **Sample Type** (select_one, required): Blood, Tissue, DNA, RNA, Protein, Cell Culture, Environmental, or Other.
+* **Sample Collection Date** (date, required): When the sample was collected.
+* **Sample Quantity** (text, optional): The amount or volume of the sample analyzed.
+* **Storage Condition** (select_one, required): Room Temperature, Refrigerated (2-8C), Frozen (-20C), Frozen (-80C), Liquid Nitrogen, or Other.
+* **Test Type or Analysis Performed** (select_one, required): Sequencing, PCR Analysis, Protein Analysis, Gene Expression, Pathology, Chemical Analysis, Microbiology, or Other.
+* **Testing Method or Protocol** (text, required): The specific method or protocol used (e.g. "RNA-seq with poly-A selection", "qPCR SYBR Green").
+* **Test Start Date** (date, required): When testing began.
+* **Test Completion Date** (date, required): When testing was completed.
+* **Quality Control Standards Met** (select_one, required): Yes - Passed, No - Failed, or Partial Pass.
+* **QC Notes or Issues** (text, optional): Any quality-control issues or remarks, e.g. degraded sample or failed control well.
+* **Results Summary** (text, required): A brief summary of the findings from the analysis.
+* **Results Status** (select_one, required): Preliminary, Final, Amended, or Reviewed and Approved.
+* **Raw Data File** (text, optional): The raw data file, if one exists (e.g. instrument output).
+* **Analysis or Report File** (text, optional): The analysis document or report PDF.
+* **Additional Supporting Files** (text, optional): Any other relevant files.
+* **Results Interpreted By** (text, required): The name of the scientist or analyst who interpreted the results.
+* **Interpretation Date** (date, required): The date the results were interpreted.
+* **Reviewed and Approved By** (text, required): The name of the reviewer who approved the results.
+* **Review Date** (date, required): The date of review and approval.
+* **I certify that all information in this report is accurate and complete** (select_one, required): I Certify or I Do Not Certify.
+
+## Before publishing
+
+- **Not a compliance tool:** this form records results but does not by itself make the lab or the data compliant with regulations such as GLP, CLIA, CAP, FDA, or ISO 15189. Confirm that the actual workflow behind it (sample tracking, instrument records, validation, reviewer sign-off) meets your lab's regulatory obligations before relying on the form for regulated work.
+- **Sensitive data handling:** results can contain personal or confidential research data. Decide who can see the uploaded files and the free-text results summary, how files are stored and retained, and how long records are kept, so you don't store regulated or personal data longer than allowed.
+- **File fields are text inputs:** the raw data, analysis, and supporting file fields currently take a file name or path as text, not an actual upload. If you expect users to attach real files, connect these fields to a real upload and storage mechanism and make sure file types and sizes are validated.
+- **Certification wording:** the accuracy certification asks the submitter to vouch for the record. Make sure the person signing is actually authorized to do so in your workflow, and that a "Do Not Certify" submission is routed for review rather than silently accepted.

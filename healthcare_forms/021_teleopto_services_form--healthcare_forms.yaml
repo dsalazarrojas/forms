@@ -1,86 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: Teleopto Services Form
+    title: Teleopto Remote Monitoring Registration
     pages:
     - id: 1
       name: medical_practice
-      label: medical_practice
-      hint: null
+      label: Medical Practice
+      hint: Enter the name of the medical practice coordinating this patient's remote monitoring.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: patient_name
-      label: patient_name
-      hint: null
+      label: Patient Full Name
+      hint: Enter the full name of the patient being enrolled in remote monitoring.
       type: text
       options: []
       required: true
     - id: 3
       name: patient_dob
-      label: patient_dob
-      hint: null
+      label: Date of Birth
+      hint: Enter the patient's date of birth so their record is matched to the correct account.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: monitor_serial_number
-      label: monitor_serial_number
-      hint: null
+      label: Monitor Serial Number
+      hint: Enter the serial number printed on the monitoring device assigned to this patient.
       type: number
       options: []
       required: false
     - id: 5
       name: monitoring_start_date
-      label: monitoring_start_date
-      hint: null
+      label: Monitoring Start Date
+      hint: Enter the date the patient begins remote monitoring.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: monitor_type
-      label: monitor_type
-      hint: null
+      label: Monitor Type
+      hint: Select the type of monitoring device the patient will use.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Blood pressure
+      - Heart rate / ECG
+      - Pulse oximetry
+      - Glucose
+      - Respiratory
+      - Other
+      required: true
     - id: 7
       name: monitoring_frequency
-      label: monitoring_frequency
-      hint: null
+      label: Monitoring Frequency
+      hint: Select how often the device reports readings to the care team.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Continuous
+      - Hourly
+      - Daily
+      - Weekly
+      - On demand
       required: false
     - id: 8
       name: monitor_location
-      label: monitor_location
-      hint: null
+      label: Monitor Location
+      hint: Enter where the monitor will be worn or placed, such as home, clinic, or a specific body location.
       type: text
       options: []
       required: true
     - id: 9
       name: doctor_name
-      label: doctor_name
-      hint: null
+      label: Primary Care Physician Name
+      hint: Enter the name of the doctor who will receive this patient's monitoring data.
       type: text
       options: []
       required: false
     - id: 10
       name: doctor_phone
-      label: doctor_phone
-      hint: null
+      label: Primary Care Physician Phone
+      hint: Enter the doctor's phone number, including the area code.
       type: text
       options: []
       required: false
     - id: 11
       name: doctor_email
-      label: doctor_email
-      hint: null
+      label: Primary Care Physician Email
+      hint: Enter the doctor's email address for receiving monitoring alerts and reports.
       type: email
       options: []
       required: false

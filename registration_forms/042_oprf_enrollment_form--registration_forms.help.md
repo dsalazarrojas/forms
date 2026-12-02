@@ -1,40 +1,47 @@
-# oprf_enrollment_form - Help Guide
+# OPRF Student and Program Enrollment Form - Help Guide
+
 ## Purpose
-The Open Resources for Programmatic Research and Development (OPRD) initiative requires the registration of students and programs for various purposes. This form is designed to collect detailed information about students and programs, which will be stored in the database for future reference.
+This form registers a student into an OPRF program and records the details the enrollment team needs to set up the student's placement. It is filled out by an enrollment coordinator or by the parent or guardian, and it collects contact details for the student, parent or guardian, and the enrolling program, school, and teacher or case manager. The form also captures optional demographic information that is used for program record keeping.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-
-1. Fill in your name, grade level, and other required fields as prompted.
-2. Ensure that all required fields are filled correctly.
-3. Double-check your entries before submitting.
+- Fill out the required fields first: the student's name, date of birth, grade, program name, program type, and entry date.
+- Provide parent or guardian contact details so the program can send enrollment updates and confirmations.
+- Answer the demographic questions (gender, race, ethnicity, socioeconomic status) only if you choose to; every one of them is optional and includes a "prefer not to say" option.
 
 ## Field-by-Field Explanation
+- **Student Name** (id: 1): Full legal name of the student being enrolled. Required.
+- **Date of Birth** (id: 2): The student's date of birth, used to set up their enrollment record. Required.
+- **Grade Level** (id: 3): Select the grade the student is entering. Required.
+- **Student Email** (id: 4): The student's email address, if they have one. Optional.
+- **Student Phone** (id: 5): A phone number where the student can be reached. Optional.
+- **Parent or Guardian Name** (id: 6): Name of the parent or guardian responsible for this student. Optional.
+- **Parent or Guardian Email** (id: 7): Email where enrollment updates can be sent. Optional.
+- **Parent or Guardian Phone** (id: 8): A phone number for the parent or guardian. Optional.
+- **Program Name** (id: 9): Name of the OPRF program the student is enrolling in. Required.
+- **Program Type** (id: 10): Select the type of program the student is enrolling in. Required.
+- **Program Phone** (id: 11): Phone number for the program office. Optional.
+- **Program Email** (id: 12): Email address for the program office. Optional.
+- **Program Website** (id: 13): Website for the program, if one is available. Optional.
+- **School Name** (id: 14): The school that will oversee the student's enrollment. Optional.
+- **School Address** (id: 15): Street address of the school. Optional.
+- **Teacher or Case Manager** (id: 16): The student's teacher or case manager, if known. Optional.
+- **Teacher or Case Manager Email** (id: 17): Email of the teacher or case manager. Optional.
+- **Program Entry Date** (id: 18): The date the student's enrollment in the program begins. Required.
+- **Gender** (id: 19): Optional. Select if you choose to share this information.
+- **Ethnicity** (id: 20): Optional. Shared only if you choose to disclose it; used for program record keeping.
+- **Race** (id: 21): Optional. Shared only if you choose to disclose it; used for program record keeping.
+- **Socioeconomic Status** (id: 22): Optional. If disclosed, used to check eligibility for program assistance.
+- **Additional Notes** (id: 23): Any additional information relevant to this enrollment. Optional.
 
-* **Student Name** (`student_name`, text, required: false): Enter the name of the student.
-* **Grade Level** (`grade_level`, select_one, required: false): Select the grade level of the student (e.g., 9th, 10th, 11th, 12th).
-* **Program Name** (`program_name`, text, required: false): Enter the name of the program.
-* **Student Email** (`student_email`, email, required: false): Enter the email address of the student (if applicable).
-* **Student Phone** (`student_phone`, text, required: false): Enter the phone number of the student (if applicable).
-* **School Name** (`school_name`, text, required: false): Enter the name of the school.
-* **School Email** (`school_email`, email, required: false): Enter the email address of the school (if applicable).
-* **School Phone** (`school_phone`, text, required: false): Enter the phone number of the school (if applicable).
-* **Program Email** (`program_email`, email, required: false): Enter the email address of the program (if applicable).
-* **Program Phone** (`program_phone`, text, required: false): Enter the phone number of the program (if applicable).
-* **Program Website** (`program_website`, text, required: false): Enter the website of the program (if applicable).
-* **Teacher Name** (`teacher_name`, text, required: false): Enter the name of the teacher.
-* **Teacher Phone** (`teacher_phone`, text, required: false): Enter the phone number of the teacher.
-* **School Address** (`school_address`, text, required: false): Enter the address of the school.
-* **Teacher Email** (`teacher_email`, email, required: false): Enter the email address of the teacher.
-* **Program Address** (`program_address`, text, required: false): Enter the address of the program.
-* **Teacher Grade Level** (`grade_level`, select_one, required: false): Select the grade level of the teacher (e.g., Elementary, Middle School, High School, College).
-* **Program Type** (`program_type`, select_one, required: false): Select the type of program (e.g., Day School, Residential, Therapeutic, Other).
-* **Student DOB** (`student_dob`, date, required: false): Enter the date of birth of the student.
-* **Student DOI** (`student_doi`, date, required: false): Enter the date of entry of the student.
-* **Student Gender** (`student_gender`, select_one, required: false): Select the gender of the student (e.g., Male, Female, Non-binary).
-* **Student Ethnicity** (`student_ethnicity`, select_one, required: false): Select the ethnicity of the student (e.g., Asian, Black or African American, Hispanic or Latino, Native American, White).
-* **Student Race** (`student_race`, select_one, required: false): Select the race of the student (e.g., Asian, Black or African American, Hispanic or Latino, Native American, White).
-* **Student Socioecon Status** (`student_socioecon_status`, select_one, required: false): Select the socioeconomic status of the student (e.g., Low-income, Middle income, Upper income, Not Disclosed).
-* **Student Notes** (`student_notes`, note, required: false): Enter any additional notes about the student.
+## Tips
+- Keep the student's full legal name consistent with their birth certificate or other official record, since it is used for the enrollment record.
+- Double-check the program name and entry date before submitting; these are the details used to schedule the student's start.
+- You can leave the demographic questions blank or choose "Prefer not to say" — your enrollment will still be processed.
+- Make sure at least one contact (student, parent, or guardian email or phone) is provided so the program can confirm the enrollment.
 
-Please note that all fields are optional except for "Student Name". This form is designed to collect detailed information about students and programs for future reference and research.
+## Before publishing
+- This form collects student records and demographic information, which may be protected under FERPA and other applicable laws. Have your privacy and legal teams review how this data is stored, who can see it, and how long it is kept before this form goes live.
+- Confirm that the race, ethnicity, gender, and socioeconomic fields are clearly marked voluntary, with "Prefer not to say" available, so disclosure never appears required.
+- Verify the program phone, email, and website details and keep them current; enrollment confirmations will be sent using them.
+- This form is for enrollment records only. If placement requires IEP, medical, or legal documents, link to the correct intake process rather than adding those fields here.
+- If students are minors, confirm that the person submitting the form is authorized to provide the student's information.

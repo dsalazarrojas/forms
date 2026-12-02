@@ -1,36 +1,29 @@
-# wedding_accommodation_request_form - Help Guide
+# Wedding Accommodation Request Form - Help Guide
 
 ## Purpose
-This form is used to collect information from guests about their accommodation requests for the wedding.
+This form collects accommodation needs from wedding guests so the couple or their planner can coordinate room blocks, nearby rentals, and arrival logistics. It is used by guests to request a place to stay and by the hosts to confirm availability, share booking details, and arrange transport or special accommodations.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the guest's name as they would like it to appear on the accommodation documents.
-2. Enter the guest's email address so that we can contact them with accommodation information.
-3. Enter the guest's phone number, if they have one.
-4. Describe the type of accommodation the guest is requesting (e.g. Hotel, Airbnb, Hostel).
-5. Enter the date and time the guest would like to arrive.
-6. Enter the date the guest would like to depart.
-7. Enter any additional information the guest would like to share with us.
-8. If the guest has any special requests or needs, enter them here.
+Enter your full name, email, and party size, then select your preferred accommodation type and room preference. Add your arrival and departure dates, indicate whether you need transport help to the venue, and include any special requests or accessibility needs. Review your dates before submitting — you will receive a follow-up with confirmation or alternative options.
 
 ## Field-by-Field Explanation
 
-* **Guest Name**: Enter the guest's name as they would like it to appear on the accommodation documents. This will be used to address them personally.
-* **Guest Email**: Enter the guest's email address so that we can contact them with accommodation information. This is the best way for us to reach them with any updates or changes.
-* **Guest Phone**: This is an optional field for the guest to enter their phone number. If they do not have a phone, they can leave this field blank.
-* **Accommodation Request**: Describe the type of accommodation the guest is requesting (e.g. Hotel, Airbnb, Hostel).
-* **Accommodation Address**: Enter the address of the accommodation the guest has chosen.
-* **Arrival Date**: Enter the date the guest would like to arrive. This is the date when they will start their stay.
-* **Arrival Time**: Enter the time the guest would like to arrive. This will help us with check-in procedures.
-* **Departure Date**: Enter the date the guest would like to depart. This is the date when they will end their stay.
-* **Special Request**: If the guest has any special requests or needs, enter them here. This could include dietary restrictions, accessibility needs, or any other requirements.
-* **Additional Info**: Enter any additional information the guest would like to share with us. This is a free text field where they can provide more details about their stay.
+* **Guest Full Name (text, required):** Name as it should appear on the booking reservation.
+* **Email Address (email, required):** Where confirmation and accommodation instructions will be sent.
+* **Phone Number (text, optional):** For last-minute updates; leave blank if you prefer email only.
+* **Number of Guests in Your Party (number, required):** Total people in your group, including yourself.
+* **Preferred Accommodation Type (select_one, required):** Hotel block, nearby Airbnb/rental, hostel/budget stay, or no preference.
+* **Room Preference (select_one, optional):** Double/king, twin, family room, or no preference.
+* **Arrival Date (date, required):** Your planned check-in date.
+* **Departure Date (date, required):** Your planned check-out date.
+* **Do You Need Help With Transport to the Venue? (select_one, optional):** Request shuttle or transfer details or indicate you will arrange your own.
+* **Special Requests or Accessibility Needs (text, optional):** Any dietary, mobility, crib, or other requirements.
+* **Additional Notes (text, optional):** Anything else the hosts should know about your visit.
 
-## Tips
-* Please ensure that all required fields are completed before submitting the form.
-* If you have any questions or concerns, contact us and we will be happy to help.
-* We will do our best to accommodate the guest's requests, but some requests may not be possible due to logistical or financial constraints.
-* We will keep the guest updated on any changes or updates to their accommodation arrangement.
-* If the guest has any special requests or needs, please let us know as soon as possible so that we can arrange for it to be met.
+## Before Publishing
+
+* **Set expectations clearly.** This form collects a request — it is not an instant booking confirmation. State who will confirm, by when, and whether guests will book directly with the hotel/rental or through the couple's block.
+* **Add deadlines, rates, and cancellation info.** Publish the room-block cutoff date, nightly rate or price range, and who pays — and link directly to the hotel or rental listing so guests can verify details themselves.
+* **Do not collect payment on this form.** If a deposit or card is required, direct guests to the hotel's secure booking channel. Do not store card numbers in form responses.
+* **Protect guest data.** Names, emails, and any accessibility information are personal data — limit access to the couple/planner and delete after the wedding.
+* **Customise for your venue.** Add the venue name, city, shuttle times, and a contact person so guests can ask questions. Validate that departure is after arrival and block dates before the wedding.

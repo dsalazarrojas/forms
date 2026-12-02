@@ -4,188 +4,123 @@ inputSchema:
     title: Legal Document Delivery Form
     pages:
     - id: 1
-      name: legal_document_delivery_form_input
-      label: Legal Document Delivery Form Input
-      hint: null
+      name: legal_document_delivery_intro
+      label: Legal Document Delivery Form
+      hint: Record the details of a legal document being delivered to a client or other party. Complete one form per document delivery.
       type: note
       options: []
       required: false
     - id: 2
       name: law_firm_name
-      label: law firm name
-      hint: null
+      label: Law Firm Name
+      hint: Enter the name of the law firm sending the document.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: document_type
       label: Document Type
-      hint: null
+      hint: Select the type of legal document being delivered.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Contract
+      - Court Order
+      - Demand Letter
+      - Notice
+      - Summons
+      - Other
+      required: true
     - id: 4
-      name: document_description
-      label: Document Description
-      hint: null
+      name: document_id
+      label: Document Reference Number
+      hint: Enter the internal reference or case number for the document, if one exists.
       type: text
       options: []
       required: false
     - id: 5
-      name: client_name
-      label: Client Name
-      hint: null
+      name: document_description
+      label: Document Description
+      hint: Briefly describe the contents of the document being delivered.
       type: text
       options: []
       required: false
     - id: 6
-      name: document_date
-      label: Document Date
-      hint: null
-      type: date
+      name: client_name
+      label: Recipient Name
+      hint: Enter the name of the client or person receiving the document.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: document_time
-      label: Document Time
-      hint: null
-      type: time
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the address where the document will be delivered. Leave blank if delivery is by email.
+      type: text
       options: []
       required: false
     - id: 8
-      name: document_status
-      label: Document Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: delivery_email
+      label: Delivery Email
+      hint: Enter the email address to use if the document is being delivered electronically.
+      type: email
+      options: []
       required: false
     - id: 9
-      name: delivery_address
-      label: Delivery Address
-      hint: null
+      name: delivery_phone
+      label: Delivery Phone
+      hint: Enter a phone number the courier or recipient can be reached at during delivery.
       type: text
       options: []
       required: false
     - id: 10
-      name: delivery_phone
-      label: Delivery Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: delivery_method
+      label: Delivery Method
+      hint: Select how the document will be delivered.
+      type: select_one
+      options:
+      - Certified Mail
+      - Courier
+      - Email
+      - Hand Delivery
+      - Process Server
+      required: true
     - id: 11
       name: delivery_date
       label: Delivery Date
-      hint: null
+      hint: Select the date the document is scheduled to be delivered.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: delivery_time
+      label: Delivery Time
+      hint: Enter the scheduled time of delivery, if known.
+      type: time
       options: []
       required: false
     - id: 13
-      name: email_confirmation
-      label: Email Confirmation
-      hint: null
+      name: document_status
+      label: Delivery Status
+      hint: Select the current status of the document delivery.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Pending
+      - In Transit
+      - Delivered
+      - Returned
+      - Confirmed Received
+      required: true
     - id: 14
-      name: email_domain
-      label: Email Domain
-      hint: null
+      name: received_by
+      label: Received By
+      hint: Enter the name of the person who received the document, once delivery is complete.
       type: text
       options: []
       required: false
     - id: 15
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: document_id
-      label: Document ID
-      hint: null
+      name: delivery_notes
+      label: Delivery Notes
+      hint: Add any notes about the delivery, such as special handling instructions or proof of delivery details.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: file_name
-      label: File Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: file_type
-      label: File Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: file_size
-      label: File Size
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: file_description
-      label: File Description
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: document_date
-      label: Document Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: client_ip
-      label: Client IP
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: file_version
-      label: File Version
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: document_status
-      label: Document Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
       required: false

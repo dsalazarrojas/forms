@@ -1,196 +1,143 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Creative Design Request Form
     pages:
     - id: 1
-      name: title
-      label: Form title
-      hint: null
+      name: requester_name
+      label: Your Name
+      hint: Enter your full name so the design team knows who to contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: description
-      label: Description
-      hint: null
+      name: requester_email
+      label: Your Email
+      hint: Enter your work email for updates and follow-up questions.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department Or Team
+      hint: Enter the department or team you are requesting the design for.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Marketer Forms
-      - Designer Forms
-      - Manager Forms
       required: false
     - id: 4
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - tool1
-      - tool2
-      required: false
-    - id: 5
-      name: output_file
-      label: Output File
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: Give the project a short, descriptive name so it can be tracked easily.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: custom_options
-      label: Custom Options
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 5
+      name: design_type
+      label: Type Of Design Needed
+      hint: Choose the category that best matches the design asset you need.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Logo or branding
+      - Social media graphic
+      - Print material
+      - Web or banner ad
+      - Presentation or template
+      - Packaging
+      - Other
+      required: true
+    - id: 6
+      name: project_description
+      label: Project Description
+      hint: Describe what you need, where it will be used, and what the design
+        should communicate.
+      type: note
+      options: []
       required: true
     - id: 7
-      name: embedded_code
-      label: Embedded Code
-      hint: null
+      name: target_audience
+      label: Target Audience
+      hint: Describe who the design should reach. Leave blank if not decided yet.
       type: text
       options: []
       required: false
     - id: 8
-      name: shared_with
-      label: Shared with
-      hint: null
-      type: select_multiple
+      name: brand_guidelines
+      label: Brand Guidelines Available
+      hint: Tell us whether brand guidelines are available for this project.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - In progress
       required: false
     - id: 9
-      name: shared_via
-      label: Shared via
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: brand_assets_link
+      label: Brand Guidelines Or Assets Link
+      hint: Paste a link to brand guidelines, logos, or approved assets. Leave
+        blank if not available.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: shared_with_count
-      label: Shared with count
-      hint: null
-      type: text
+      name: delivery_deadline
+      label: Required Delivery Date
+      hint: Enter the date the finished design is needed. The team will confirm
+        whether it is feasible.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: shared_via_count
-      label: Shared via count
-      hint: null
-      type: text
-      options: []
+      name: priority
+      label: Priority Level
+      hint: Choose how urgent this request is. Marking everything urgent delays
+        genuinely urgent work.
+      type: select_one
+      options:
+      - Low
+      - Normal
+      - High
+      - Urgent
       required: false
     - id: 12
-      name: synced_with_count
-      label: Synced with count
-      hint: null
+      name: budget_reference
+      label: Budget Or Purchase Order Number
+      hint: Enter a budget code or purchase order number if your team uses one
+        for design work.
       type: text
       options: []
       required: false
     - id: 13
-      name: synced_via_count
-      label: Synced via count
-      hint: null
-      type: text
+      name: reference_examples
+      label: Reference Examples Or Inspiration
+      hint: Describe or link examples of designs you like. Leave blank if you
+        have none.
+      type: note
       options: []
       required: false
     - id: 14
-      name: synced_at
-      label: Synced at
-      hint: null
-      type: date
+      name: specifications
+      label: File Formats Or Specifications
+      hint: List required sizes, formats, or technical specs. Leave blank if the
+        design team can decide.
+      type: text
       options: []
       required: false
     - id: 15
-      name: synced_via
-      label: Synced via
-      hint: null
-      type: select_one
-      options:
-      - Google Drive
-      - Dropbox
-      - Box
-      required: false
-    - id: 16
-      name: custom
-      label: Custom field 16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: custom
-      label: Custom field 17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: custom
-      label: Custom field 18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: custom
-      label: Custom field 19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: custom
-      label: Custom field 20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: custom
-      label: Custom field 21
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: custom
-      label: Custom field 22
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: custom
-      label: Custom field 23
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: custom
-      label: Custom field 24
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: custom
-      label: Custom field 25
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional Notes Or Requirements
+      hint: Add any other details, constraints, or context the design team should
+        know.
+      type: note
       options: []
       required: false

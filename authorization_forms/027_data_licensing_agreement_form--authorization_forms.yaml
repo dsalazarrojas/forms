@@ -1,97 +1,88 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: data_licensing_agreement_form
+    title: Data Licensing Agreement Request
     pages:
     - id: 1
       name: data_provider
-      label: dataProvider
-      hint: null
+      label: Data Provider Type
+      hint: Choose the category that best describes who provides the data.
       type: select_one
       options:
-      - Data Provider
-      - Other
-      required: false
+      - Internal Data Owner
+      - External Vendor
+      - Public or Open Data Source
+      - Research Partner
+      required: true
     - id: 2
       name: organization
-      label: organization
-      hint: null
-      type: select_multiple
-      options:
-      - Research Team
-      - Organization
-      required: false
-    - id: 3
-      name: permitted_use
-      label: permitted_use
-      hint: null
+      label: Requesting Organization or Research Team
+      hint: Enter the full name of the team or organization requesting the license.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: permitted_use
+      label: Intended Use of the Licensed Data
+      hint: Describe the purpose and project that will use the data, e.g., market analysis, academic research.
+      type: text
+      options: []
+      required: true
     - id: 4
       name: signatures
-      label: Signatures
-      hint: null
+      label: Agreement Overview
+      hint: Review the key terms below before you complete the signature fields.
       type: note
       options: []
       required: false
     - id: 5
       name: terms_acceptance
-      label: termsAcceptance
-      hint: null
-      type: date
-      options: []
-      required: false
+      label: Do You Accept the Licensing Terms?
+      hint: Select Yes to accept the terms as described, or No to decline.
+      type: select_one
+      options:
+      - 'Yes, I accept the terms'
+      - 'No, I do not accept'
+      required: true
     - id: 6
       name: acknowledgement
-      label: acknowledgement
-      hint: null
+      label: Compliance Acknowledgment
+      hint: Confirm you understand your obligations for handling and protecting the data.
       type: note
       options: []
       required: false
     - id: 7
       name: terms_and_conditions
-      label: termsAndConditions
-      hint: null
+      label: Additional Terms or Conditions
+      hint: Add any negotiated restrictions, attribution requirements, or date limits. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 8
       name: signature_date
-      label: signatureDate
-      hint: null
+      label: Signature Date
+      hint: Date you are signing this agreement (YYYY-MM-DD).
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
       name: signature_time
-      label: signatureTime
-      hint: null
+      label: Signature Time (Optional)
+      hint: Time of signing in your local timezone, if your process requires it.
       type: time
       options: []
       required: false
     - id: 10
       name: signature
-      label: signature
-      hint: null
+      label: Electronic Signature — Type Your Full Legal Name
+      hint: Typing your name confirms your agreement to the terms above.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: data_license_agreement
-      label: dataLicenseAgreement
-      hint: null
+      label: Authorization Confirmation
+      hint: By proceeding, you confirm the information is accurate and complete.
       type: note
       options: []
       required: false

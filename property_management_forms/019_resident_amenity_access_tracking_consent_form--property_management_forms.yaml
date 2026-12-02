@@ -1,84 +1,101 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Resident Amenity Access Tracking Consent Form
     pages:
     - id: 1
-      name: resident_amenity_access_tracking_consent_form
-      label: resident amenity access tracking consent form
-      hint: null
+      name: resident_name
+      label: Resident Name
+      hint: Enter your full name as it appears on your lease.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: resident_amenity_access_tracking_consent_form_category
-      label: resident amenity access tracking consent form category
-      hint: null
+      name: unit_number
+      label: Unit Number
+      hint: Enter the number of the unit you live in.
       type: text
       options: []
       required: true
     - id: 3
-      name: resident_amenity_access_tracking_consent_form_description
-      label: resident amenity access tracking consent form description
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter the email address where you want to receive a confirmation of your consent.
+      type: email
       options: []
       required: true
     - id: 4
-      name: resident_amenity_access_tracking_consent_form_form_title
-      label: resident amenity access tracking consent form title
-      hint: null
+      name: amenity
+      label: Amenity or Facility
+      hint: Select the amenity or facility this consent applies to.
+      type: select_one
+      options:
+      - Community Pool
+      - Fitness Center
+      - Clubhouse / Lounge
+      - Rooftop Terrace
+      - Parking / Storage
+      - Other
+      required: true
+    - id: 5
+      name: purpose
+      label: Purpose of Access
+      hint: Briefly explain why you are requesting access and how you expect to use the amenity.
       type: text
       options: []
       required: true
-    - id: 5
-      name: resident_amenity_access_tracking_consent_form_category
-      label: resident amenity access tracking consent form category
-      hint: null
-      type: select_multiple
-      options:
-      - Property Management Forms
-      - Other
-      required: true
     - id: 6
-      name: resident_amenity_access_tracking_consent_form_description
-      label: resident amenity access tracking consent form description
-      hint: null
+      name: household_members
+      label: Household Members Included
+      hint: List the names of household members (for example, dependents) covered by this consent, if any.
       type: text
       options: []
       required: false
     - id: 7
-      name: resident_amenity_access_tracking_consent_form_date
-      label: resident amenity access tracking consent form date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
-      name: resident_amenity_access_tracking_consent_form_time
-      label: resident amenity access tracking consent form time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: resident_amenity_access_tracking_consent_form_email
-      label: resident amenity access tracking consent form email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: resident_amenity_access_tracking_consent_form_phone
-      label: resident amenity access tracking consent form phone
-      hint: null
+      name: access_hours
+      label: Preferred Access Hours
+      hint: Enter the times of day you expect to use the amenity, if the property tracks usage windows.
       type: text
       options: []
       required: false
+    - id: 8
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number in case the property needs to reach you about access.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: consent_to_tracking
+      label: I Consent to Access Tracking
+      hint: Confirm that you understand and agree that your use of the amenity may be logged for security and occupancy purposes.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: consent_date
+      label: Consent Date
+      hint: Enter today's date as the date of this consent.
+      type: date
+      options: []
+      required: true
     - id: 11
-      name: resident_amenity_access_tracking_consent_form_note
-      label: resident amenity access tracking consent form note
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else the property management team should know about your access request.
+      type: text
       options: []
       required: false

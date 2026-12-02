@@ -1,191 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: integrity-pact-agreement-for-structured-cases
+    title: Integrity Pact Agreement For Structured Cases
     pages:
     - id: 1
-      name: case_name
-      label: case_name
-      hint: null
+      name: signer_name
+      label: Signer Name
+      hint: Full name of the person making the integrity commitment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: project_name
-      label: project_name
-      hint: null
+      name: signer_title
+      label: Signer Title Or Role
+      hint: Your job title or role, such as Case Reviewer, Contractor, or External Auditor.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: case_date
-      label: case_date
-      hint: null
-      type: date
+      name: organization
+      label: Organization
+      hint: The company or institution you represent for this engagement.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: project_date
-      label: project_date
-      hint: null
-      type: date
+      name: department_or_unit
+      label: Department Or Unit
+      hint: Optional team, division, or unit within your organization.
+      type: text
       options: []
       required: false
     - id: 5
-      name: case_status
-      label: case_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Pending
-      - Closed
-      required: true
-    - id: 6
-      name: agreement_type
-      label: agreement_type
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 7
-      name: comments
-      label: comments
-      hint: Comments (if any)
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: submitter_email
-      label: submitter_email
-      hint: submitter email address
+      name: signer_email
+      label: Signer Email
+      hint: Work email address for the signed record and any follow-up questions.
       type: email
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: agreement_scope
+      label: Agreement Scope
+      hint: Select what the integrity pact covers for you.
+      type: select_one
+      options:
+      - Access to structured case records
+      - Participation in a procurement process
+      - Consultancy or advisory engagement
+      - Other
+      required: true
+    - id: 7
+      name: case_or_project_reference
+      label: Case Or Project Reference
+      hint: The name or reference number of the case, project, or tender this pact applies to.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: effective_date
+      label: Effective Date
+      hint: The date the commitment takes effect.
+      type: date
+      options: []
+      required: true
     - id: 9
-      name: submitter_phone
-      label: submitter_phone
-      hint: submitter phone number
-      type: text
-      options: []
-      required: false
+      name: no_bribery_acknowledgment
+      label: Anti-Bribery Acknowledgment
+      hint: Confirm you understand that offering, soliciting, or accepting bribes or improper advantages is prohibited.
+      type: select_one
+      options:
+      - I understand and agree
+      - I need this explained before signing
+      required: true
     - id: 10
-      name: submitter_name
-      label: submitter_name
-      hint: submitter name
-      type: text
-      options: []
-      required: false
+      name: confidentiality_acknowledgment
+      label: Confidentiality Acknowledgment
+      hint: Confirm you will keep case information confidential and use it only for the authorized purpose.
+      type: select_one
+      options:
+      - I understand and agree
+      - I need this explained before signing
+      required: true
     - id: 11
-      name: submitter_title
-      label: submitter_title
-      hint: submitter title
+      name: conflict_of_interest_disclosure
+      label: Conflict Of Interest Disclosure
+      hint: Declare any personal, financial, or family interest in the case or project, or state that there are none.
       type: text
       options: []
       required: false
     - id: 12
-      name: submitter_role
-      label: submitter_role
-      hint: submitter role
-      type: text
-      options: []
-      required: false
+      name: consequences_acknowledgment
+      label: Consequences Acknowledgment
+      hint: Confirm you understand that violations may end your access and trigger contractual, employment, or legal consequences.
+      type: select_one
+      options:
+      - I understand and agree
+      - I need this explained before signing
+      required: true
     - id: 13
-      name: submitter_department
-      label: submitter_department
-      hint: submitter department
+      name: comments
+      label: Comments
+      hint: Anything else you want recorded with this pact.
       type: text
       options: []
       required: false
     - id: 14
-      name: submitter_organization
-      label: submitter_organization
-      hint: submitter organization
+      name: signature
+      label: Signature
+      hint: Type your full legal name to sign this integrity pact.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: submitter_location
-      label: submitter_location
-      hint: submitter location
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: submitter_job_title
-      label: submitter_job_title
-      hint: submitter job title
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submitter_employee_id
-      label: submitter_employee_id
-      hint: submitter employee id
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: agreement_signatory
-      label: agreement_signatory
-      hint: null
-      type: select_multiple
-      options:
-      - Yes, I have checked and understand the agreement
-      - I, as the authorized representative of , have checked and signed this agreement
-        on their behalf and they have read and signed this agreement
-      - I have checked and signed this agreement
-      - None of the above
       required: true
-    - id: 19
-      name: signatory_name
-      label: signatory_name
-      hint: null
-      type: text
+    - id: 15
+      name: signature_date
+      label: Signature Date
+      hint: The date you are signing.
+      type: date
       options: []
-      required: false
-    - id: 20
-      name: signatory_title
-      label: signatory_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: signatory_department
-      label: signatory_department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: signatory_organization
-      label: signatory_organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: signatory_location
-      label: signatory_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: signatory_job_title
-      label: signatory_job_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: signatory_employee_id
-      label: signatory_employee_id
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

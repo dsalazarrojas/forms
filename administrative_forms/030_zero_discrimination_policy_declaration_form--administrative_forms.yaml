@@ -1,61 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: zero_discrimination_policy_declaration_form
+    title: Zero Discrimination Policy Declaration Form
     pages:
     - id: 1
-      name: declaration
-      label: Declare your commitment
-      hint: null
+      name: employee_full_name
+      label: Employee Full Name
+      hint: Full legal name as shown on your employment record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: organization_name
-      label: Organization name
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your current position or role
       type: text
       options: []
       required: false
     - id: 3
-      name: employee_name
-      label: Employee name
-      hint: null
+      name: department
+      label: Department
+      hint: Team or department you belong to
       type: text
       options: []
       required: false
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Employer or organization this declaration is made to
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: work_email
+      label: Work Email
+      hint: Work email for confirmation and follow-up
+      type: email
+      options: []
+      required: true
     - id: 6
-      name: date
-      label: Date
-      hint: null
+      name: acknowledgement
+      label: Policy Acknowledgement
+      hint: Confirm you have received, read, and commit to follow the zero-discrimination policy
+      type: select_one
+      options:
+      - I have read the policy and commit to uphold it
+      - I have read the policy and have questions to discuss
+      required: true
+    - id: 7
+      name: commitment_statement
+      label: Personal Commitment Statement
+      hint: In your own words, affirm your commitment to a discrimination-free workplace
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: signature
+      label: Signature
+      hint: Type your full legal name as your declaration signature
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: declaration_date
+      label: Declaration Date
+      hint: Date you are making this declaration
       type: date
       options: []
-      required: false
-    - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: note
-      label: Note
-      hint: null
-      type: note
+      required: true
+    - id: 10
+      name: additional_comments
+      label: Additional Comments
+      hint: Any questions or remarks about the policy you would like to share
+      type: text
       options: []
       required: false

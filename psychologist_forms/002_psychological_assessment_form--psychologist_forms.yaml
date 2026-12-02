@@ -4,134 +4,107 @@ inputSchema:
     title: Psychological Assessment Form
     pages:
     - id: 1
-      name: psychological_assessment_form_name
-      label: Psychological Assessment Form
-      hint: null
+      name: patient_first_name
+      label: Patient First Name
+      hint: Enter the first name of the person being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: psychologist_name
-      label: Psychologist Name
-      hint: null
+      name: patient_last_name
+      label: Patient Last Name
+      hint: Enter the last name of the person being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: psychological_health_concerns
-      label: Psychological Health Concerns
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: assessment_date
-      label: Assessment Date
-      hint: null
+      name: patient_date_of_birth
+      label: Patient Date of Birth
+      hint: Select the patient's date of birth to help identify their record.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: psychologist_name
+      label: Psychologist Name
+      hint: Enter the name of the licensed professional conducting the assessment.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: psychologist_assessment_form
-      label: Psychologist Assessment Form
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date the assessment was conducted.
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: psychological_assessment_form_instructions
-      label: Psychological Assessment Form Instructions
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: referral_source
+      label: Referral Source
+      hint: Note who referred the patient, for example a physician, employer, or self-referral.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: mental_health_professional
-      label: Mental Health Professional
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: presenting_concerns
+      label: Presenting Concerns
+      hint: Describe the concerns that led to the assessment, in the patient's own words where possible.
+      type: note
+      options: []
+      required: true
     - id: 8
-      name: psychological_assessment_form_results
-      label: Psychological Assessment Form Results
-      hint: null
-      type: text
+      name: relevant_history
+      label: Relevant Personal and Clinical History
+      hint: Note any relevant medical, psychological, or family history that bears on the assessment.
+      type: note
       options: []
       required: false
     - id: 9
-      name: psychological_assessment_form_comments
-      label: Psychological Assessment Form Comments
-      hint: null
+      name: assessment_instruments
+      label: Assessment Instruments Used
+      hint: List any standardized questionnaires, tests, or interviews used during the assessment.
       type: text
       options: []
       required: false
     - id: 10
-      name: assessment_form_completion_status
-      label: Assessment Form Completion Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
+      name: clinical_observations
+      label: Clinical Observations
+      hint: Record observations made during the assessment session, such as mood, behavior, and presentation.
+      type: note
+      options: []
+      required: true
     - id: 11
-      name: completed
-      label: Completed
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: results_summary
+      label: Summary of Results
+      hint: Summarize what the assessment found, linking the instruments and observations to the conclusions.
+      type: note
+      options: []
+      required: true
     - id: 12
-      name: submitted
-      label: Submitted
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: recommendations
+      label: Recommendations
+      hint: List recommended next steps, such as further evaluation, treatment, or follow-up.
+      type: note
+      options: []
+      required: true
     - id: 13
-      name: in_progress
-      label: In Progress
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: clinician_signature
+      label: Clinician Signature
+      hint: Type the full name of the professional completing this form to confirm its contents.
+      type: text
+      options: []
+      required: true
     - id: 14
-      name: not_started
-      label: Not Started
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: signature_date
+      label: Signature Date
+      hint: Select the date the clinician signs this assessment record.
+      type: date
+      options: []
+      required: true
     - id: 15
-      name: cancelled
-      label: Cancelled
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: completed_and_submitted
-      label: Completed and Submitted
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: comments
+      label: Additional Comments
+      hint: Add any other notes that should be kept with this assessment record.
+      type: note
+      options: []
       required: false

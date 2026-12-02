@@ -12,68 +12,112 @@
 inputSchema:
   type: object
   properties:
-    title: law_school_faculty_interview_form
+    title: Law School Faculty Interview Evaluation
     pages:
     - id: 1
-      name: faculty_info
-      label: Faculty Information
-      hint: null
-      type: text
+      name: interview_date
+      label: Interview Date
+      hint: When the interview took place.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: candidate_name
+      label: Candidate Name
+      hint: The faculty candidate you interviewed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: faculty_evaluations
-      label: Faculty Evaluations
-      hint: null
+      name: position_applied_for
+      label: Position Applied For
+      hint: For example, Assistant Professor of Contracts or Clinical Lecturer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: interview_process
-      label: Interview Process
-      hint: null
+      name: interviewer_name
+      label: Interviewer Name
+      hint: You, or the panel member completing this evaluation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: candidate_evaluation
-      label: Candidate Evaluation
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: interview_stage
+      label: Interview Stage
+      hint: Which round of the hiring process this interview was part of.
+      type: select_one
+      options:
+      - Screening Call
+      - Committee Panel
+      - Teaching Demonstration
+      - Campus Visit
+      - Final Interview
+      required: true
     - id: 6
-      name: feedback_comments
-      label: Feedback Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: scholarship_rating
+      label: Scholarship Rating
+      hint: Judge research quality and trajectory against the expectations for this role.
+      type: select_one
+      options:
+      - Outstanding
+      - Strong
+      - Adequate
+      - Below Expectations
+      - Unable to Assess
+      required: true
     - id: 7
-      name: faculty_experience
-      label: Faculty Experience
-      hint: null
+      name: teaching_effectiveness_rating
+      label: Teaching Effectiveness Rating
+      hint: Base this on the demonstration class, teaching statement, and discussion.
+      type: select_one
+      options:
+      - Outstanding
+      - Strong
+      - Adequate
+      - Below Expectations
+      - Unable to Assess
+      required: true
+    - id: 8
+      name: service_and_collegiality_rating
+      label: Service and Collegiality Rating
+      hint: Communication, collaboration potential, and fit with the program's needs.
+      type: select_one
+      options:
+      - Outstanding
+      - Strong
+      - Adequate
+      - Below Expectations
+      - Unable to Assess
+      required: true
+    - id: 9
+      name: key_strengths
+      label: Key Strengths
+      hint: Two or three job-related strengths you observed, with examples.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: concerns_or_open_questions
+      label: Concerns or Open Questions
+      hint: Anything the committee should probe in the next round, if there is one.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 11
+      name: recommendation
+      label: Recommendation
+      hint: Your overall recommendation to the hiring committee.
+      type: select_one
+      options:
+      - Advance to Next Round
+      - Hold for Comparison
+      - Do Not Advance
+      required: true
+    - id: 12
       name: additional_comments
       label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: faculty_interviewer
-      label: Faculty Interviewer
-      hint: null
+      hint: Anything not captured above, including follow-up items you promised the candidate.
       type: text
       options: []
       required: false

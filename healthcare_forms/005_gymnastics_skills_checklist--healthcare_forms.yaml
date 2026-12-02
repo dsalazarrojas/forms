@@ -12,180 +12,133 @@
 inputSchema:
   type: object
   properties:
-    title: gymnastics_skills_checklist
+    title: Gymnastics Skills Checklist
     pages:
     - id: 1
-      name: main_page
-      label: main_page
-      hint: null
+      name: athlete_name
+      label: Athlete name
+      hint: Enter the name of the gymnast being assessed.
       type: text
       options: []
       required: true
     - id: 2
+      name: assessment_date
+      label: Assessment date
+      hint: Select the date of the skills assessment.
+      type: date
+      options: []
+      required: true
+    - id: 3
       name: handstand
       label: Handstand
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: cartwheel
-      label: cartwheel
-      hint: null
-      type: text
-      options: []
-      required: false
+      hint: Rate the gymnast's ability to hold a handstand.
+      type: select_one
+      options:
+      - Not yet
+      - In progress
+      - Mastered
+      required: true
     - id: 4
-      name: back_handstand
-      label: Backhandstand
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: cartwheel
+      label: Cartwheel
+      hint: Rate the gymnast's ability to perform a cartwheel.
+      type: select_one
+      options:
+      - Not yet
+      - In progress
+      - Mastered
+      required: true
     - id: 5
-      name: side_kickover
-      label: side_kickover
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: back_handstand
+      label: Back handstand
+      hint: Rate the gymnast's ability to perform a back handstand.
+      type: select_one
+      options:
+      - Not yet
+      - In progress
+      - Mastered
+      required: true
     - id: 6
-      name: front_walkover
-      label: front_walkover
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: side_kickover
+      label: Side kickover
+      hint: Rate the gymnast's ability to perform a side kickover.
+      type: select_one
+      options:
+      - Not yet
+      - In progress
+      - Mastered
+      required: true
     - id: 7
-      name: front_walkover_with_hands
-      label: front_walkover_with_hands
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: front_walkover
+      label: Front walkover
+      hint: Rate the gymnast's ability to perform a front walkover.
+      type: select_one
+      options:
+      - Not yet
+      - In progress
+      - Mastered
+      required: true
     - id: 8
-      name: handstand_on_one_foot
-      label: handstand_on_one_foot
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: one_arm_handstand
+      label: One-arm handstand
+      hint: Rate the gymnast's ability to hold a handstand on one arm.
+      type: select_one
+      options:
+      - Not yet
+      - In progress
+      - Mastered
+      required: true
     - id: 9
       name: back_bend
-      label: back_bend
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Back bend
+      hint: Rate the gymnast's ability to perform a back bend.
+      type: select_one
+      options:
+      - Not yet
+      - In progress
+      - Mastered
+      required: true
     - id: 10
-      name: back_handstand
-      label: back_handstand
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: handstand_on_two_feet
-      label: handstand_on_two_feet
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: back_tuck
-      label: back_tuck
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
+      label: Back tuck
+      hint: Rate the gymnast's ability to perform a back tuck.
+      type: select_one
+      options:
+      - Not yet
+      - In progress
+      - Mastered
+      required: true
+    - id: 11
       name: front_tuck
-      label: front_tuck
-      hint: null
+      label: Front tuck
+      hint: Rate the gymnast's ability to perform a front tuck.
+      type: select_one
+      options:
+      - Not yet
+      - In progress
+      - Mastered
+      required: true
+    - id: 12
+      name: layout
+      label: Layout
+      hint: Rate the gymnast's ability to perform a layout with a fully extended body.
+      type: select_one
+      options:
+      - Not yet
+      - In progress
+      - Mastered
+      required: true
+    - id: 13
+      name: coach_notes
+      label: Coach notes
+      hint: Add observations about the gymnast's technique or progress.
       type: text
       options: []
       required: false
     - id: 14
-      name: layout
-      label: layout
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: layout_1
-      label: layout_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: layout_2
-      label: layout_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: layout_3
-      label: layout_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: layout_4
-      label: layout_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: layout_5
-      label: layout_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: layout_6
-      label: layout_6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: layout_7
-      label: layout_7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: layout_8
-      label: layout_8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: layout_9
-      label: layout_9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: layout_10
-      label: layout_10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: layout_11
-      label: layout_11
-      hint: null
+      name: safety_notes
+      label: Safety notes
+      hint: Note any safety concerns, spotting requirements, or recommended equipment.
       type: text
       options: []
       required: false

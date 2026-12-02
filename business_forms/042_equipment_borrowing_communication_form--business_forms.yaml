@@ -1,193 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_borrowing_communication_form
+    title: Equipment Borrowing Request Form
     pages:
     - id: 1
-      name: user_request
-      label: User Request
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: Enter your full name as it should appear on the borrowing record.
       type: text
       options: []
       required: true
     - id: 2
-      name: requested_date
-      label: Requested Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 3
-      name: equipment_borrowed
-      label: Equipment Borrowed
-      hint: null
+      name: department_or_team
+      label: Department or Team
+      hint: Enter your department, program, or team name.
       type: text
       options: []
       required: true
+    - id: 3
+      name: requester_email
+      label: Requester Email
+      hint: Enter the email where approval and return reminders should be sent.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: borrower_name
-      label: Borrower Name
-      hint: null
+      name: requester_phone
+      label: Requester Phone Number
+      hint: Enter a phone number where you can be reached about the equipment.
       type: text
       options: []
       required: false
     - id: 5
-      name: item_description
-      label: Item Description
-      hint: null
+      name: equipment_requested
+      label: Equipment Requested
+      hint: List the specific item(s) you want to borrow — e.g., projector, laptop, power tools.
       type: text
       options: []
       required: true
     - id: 6
-      name: borrower_info
-      label: Borrower Info
-      hint: null
+      name: item_description
+      label: Item Description and ID
+      hint: Add model, asset tag, or serial number if known to help locate the exact item.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: item_location
-      label: Item Location
-      hint: null
+      name: purpose_of_use
+      label: Purpose of Use
+      hint: Briefly explain what you will use the equipment for and where it will be used.
       type: text
       options: []
       required: true
     - id: 8
-      name: return_date
-      label: Return Date
-      hint: null
+      name: pickup_date
+      label: Requested Pickup Date
+      hint: Select the date you need to collect the equipment.
       type: date
       options: []
       required: true
     - id: 9
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: expected_return_date
+      label: Expected Return Date
+      hint: Select the date you will return the equipment in its original condition.
+      type: date
+      options: []
       required: true
     - id: 10
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chatjane
-      required: false
-    - id: 11
-      name: status_update
-      label: Status Update
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: item_condition
-      label: Item Condition
-      hint: null
-      type: select_multiple
-      options:
-      - New
-      - Used
-      - Damaged
-      required: false
-    - id: 13
-      name: equipment_returned
-      label: Equipment Returned
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 14
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: borrower_comments
-      label: Borrower Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: admin_comments
-      label: Admin Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: borrower_signature
-      label: Borrower Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: admin_signature
-      label: Admin Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: date_borrowed
-      label: Date Borrowed
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 20
-      name: date_returned
-      label: Date Returned
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 21
-      name: duration_borrowed
-      label: Duration Borrowed
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: equipment_returned_date
-      label: Equipment Returned Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: total_hours_borrowed
-      label: Total Hours Borrowed
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
       name: borrower_type
       label: Borrower Type
-      hint: null
+      hint: Select whether you are borrowing as an employee, contractor, or guest.
       type: select_one
       options:
       - Employee
+      - Contractor
       - Guest
-      required: false
-    - id: 25
-      name: status_color
-      label: Status Color
-      hint: null
-      type: select_multiple
+      - Student or Intern
+      required: true
+    - id: 11
+      name: condition_at_pickup
+      label: Condition at Pickup
+      hint: Select the condition of the equipment when you receive it.
+      type: select_one
       options:
-      - Red
-      - Yellow
+      - New
+      - Good — normal wear
+      - Damaged — note details below
+      required: false
+    - id: 12
+      name: responsibility_acknowledgment
+      label: Responsibility Acknowledgment
+      hint: Confirm you will return the equipment on time, report damage, and accept responsibility for loss or damage.
+      type: select_one
+      options:
+      - I agree and accept responsibility
+      - I do not agree — do not submit
+      required: true
+    - id: 13
+      name: borrower_signature
+      label: Borrower Signature (Type Full Name)
+      hint: Type your full name to confirm the information above is accurate.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: signature_date
+      label: Signature Date
+      hint: Enter the date you are submitting this request.
+      type: date
+      options: []
+      required: true
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any details about accessories needed, delivery location, or special handling.
+      type: text
+      options: []
       required: false

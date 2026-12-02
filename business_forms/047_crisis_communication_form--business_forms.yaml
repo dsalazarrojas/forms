@@ -1,72 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: crisis_communication_form
+    title: Crisis Communication Report
     pages:
     - id: 1
-      name: emergency_status
-      label: Emergency Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: incident_date
-      label: incident_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: team_involved
-      label: team_involved
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: emergency_contact_name
-      label: emergency_contact_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: contact_method
-      label: contact_method
-      hint: null
+      name: emergency_type
+      label: Emergency Type
+      hint: Select the category that best describes this incident.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Safety or Injury
+      - Fire or Environmental Hazard
+      - Security Threat
+      - Operational Disruption
+      - Reputational or Media Issue
+      - Other
+      required: true
+    - id: 2
+      name: incident_title
+      label: Incident Title
+      hint: Enter a short title that identifies this crisis at a glance.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: incident_date
+      label: Incident Date and Time
+      hint: Select the date the incident occurred or was first detected.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: location
+      label: Location
+      hint: Enter the building, site, or area affected by the incident.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: reported_by
+      label: Reported By
+      hint: Enter your full name and role.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: teams_involved
+      label: Teams Involved
+      hint: Select all teams or departments participating in the response.
+      type: select_multiple
+      options:
+      - Emergency Response
+      - Operations
+      - Human Resources
+      - Communications
+      - Facilities
+      - Legal
+      - External Partners
       required: false
     - id: 7
-      name: contact_method_option
-      label: select_one_option
-      hint: null
+      name: situation_summary
+      label: Situation Summary
+      hint: In 3 to 5 sentences, describe what happened, impact, and current status.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: contact_number
-      label: contact_number
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of the primary contact coordinating the response.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
+      name: contact_method
+      label: Preferred Contact Method
+      hint: Select how this contact should be reached first.
+      type: select_one
+      options:
+      - Phone Call
+      - Text Message
+      - Email
+      - Radio or Internal System
+      required: true
+    - id: 10
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Enter the direct phone number for the emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 11
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Contact Email
+      hint: Enter the email address for the emergency contact.
       type: email
       options: []
+      required: false
+    - id: 12
+      name: audience_notified
+      label: Audiences Already Notified
+      hint: Select all groups that have already been informed.
+      type: select_multiple
+      options:
+      - Internal Staff
+      - Leadership
+      - Customers or Clients
+      - Media
+      - Regulators or Authorities
+      - Not Yet Notified
       required: false

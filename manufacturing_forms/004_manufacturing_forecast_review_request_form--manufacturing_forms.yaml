@@ -4,283 +4,148 @@ inputSchema:
     title: Manufacturing Forecast Review Request Form
     pages:
     - id: 1
-      name: forecast_periods
-      label: Forecast periods
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: forecast_review_intro
+      label: Forecast review request
+      hint: Use this form to request a formal review of a manufacturing forecast before it is used for production scheduling, procurement, or capacity planning.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: product_demand
-      label: Product demand
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: product_description
-      label: Product description
-      hint: null
+      name: requester_name
+      label: Requester name
+      hint: Your full name so the review team knows who submitted the request.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: requester_email
+      label: Requester email
+      hint: Work email address where the review outcome should be sent.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: supporting_documents
-      label: Supporting documents
-      hint: null
+      name: requester_department
+      label: Requester department
+      hint: Your department, for example Production Planning, Supply Chain, or Procurement.
       type: text
       options: []
       required: false
     - id: 5
-      name: forecast_start
-      label: Forecast start
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: forecast_end
-      label: Forecast end
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: forecast_duration
-      label: Forecast duration
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: manufacturing_site
-      label: Manufacturing site
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: contact_person
-      label: Contact person
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: contact_email
-      label: Contact email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: contact_phone
-      label: Contact phone
-      hint: null
+      name: requester_phone
+      label: Requester phone
+      hint: Optional direct phone number in case the review team needs to reach you quickly.
       type: text
       options: []
       required: false
-    - id: 12
-      name: supporting_notes
-      label: Supporting notes
-      hint: null
-      type: note
+    - id: 6
+      name: product_description
+      label: Product description
+      hint: The product or product family this forecast covers.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: product_identifier
+      label: Product identifier
+      hint: SKU, part number, or catalog code for the product, if you have one.
+      type: text
       options: []
       required: false
+    - id: 8
+      name: forecast_start
+      label: Forecast start date
+      hint: First day of the period this forecast covers.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: forecast_end
+      label: Forecast end date
+      hint: Last day of the period this forecast covers.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: forecast_duration
+      label: Forecast duration
+      hint: How long the forecast period lasts, so reviewers understand the planning horizon.
+      type: select_one
+      options:
+      - Up to 1 month
+      - 1-3 months
+      - 3-6 months
+      - 6-12 months
+      - More than 12 months
+      required: false
+    - id: 11
+      name: forecast_granularity
+      label: Forecast granularity
+      hint: Select every level the forecast is broken down into.
+      type: select_multiple
+      options:
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Annual
+      required: false
+    - id: 12
+      name: forecast_demand_units
+      label: Forecast demand (units)
+      hint: Total expected demand in units across the forecast period.
+      type: number
+      options: []
+      required: true
     - id: 13
-      name: supporting_files
-      label: Supporting files
-      hint: null
+      name: demand_basis
+      label: Basis of demand estimate
+      hint: Where the demand figure comes from, for example historical sales, open orders, or customer commitments.
       type: text
       options: []
       required: false
     - id: 14
-      name: manufacturing_forecast_review_request
-      label: Manufacturing forecast review request
-      hint: null
+      name: manufacturing_site
+      label: Manufacturing site
+      hint: The plant or site this forecast applies to, if it is site-specific.
       type: text
       options: []
       required: false
     - id: 15
-      name: additional_comments
-      label: Additional comments
-      hint: null
+      name: review_reason
+      label: Reason for review
+      hint: What you need reviewers to confirm, for example validate demand, check capacity, or approve the material plan.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: supporting_documents_2
-      label: Supporting documents 2
-      hint: null
-      type: text
-      options: []
+      name: review_priority
+      label: Review priority
+      hint: How quickly the review is needed.
+      type: select_one
+      options:
+      - Low
+      - Normal
+      - High
+      - Urgent
       required: false
     - id: 17
-      name: product_demand_2
-      label: Product demand 2
-      hint: null
-      type: number
+      name: target_review_date
+      label: Target review date
+      hint: The date by which you need a decision or response, if there is one.
+      type: date
       options: []
       required: false
     - id: 18
-      name: manufacturing_site_2
-      label: Manufacturing site 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: supporting_documents
+      label: Supporting documents
+      hint: List or attach any spreadsheets, charts, or reports that back up this forecast.
+      type: text
+      options: []
       required: false
     - id: 19
-      name: contact_person_2
-      label: Contact person 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: contact_phone_2
-      label: Contact phone 2
-      hint: null
+      name: additional_comments
+      label: Additional comments
+      hint: Anything else the review team should know about this forecast.
       type: text
       options: []
-      required: false
-    - id: 21
-      name: supporting_notes_2
-      label: Supporting notes 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: supporting_files_2
-      label: Supporting files 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: manufacturing_forecast_review_request_2
-      label: Manufacturing forecast review request 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: additional_comments_2
-      label: Additional comments 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: manufacturing_site_3
-      label: Manufacturing site 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 26
-      name: forecast_periods_2
-      label: Forecast periods 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 27
-      name: product_demand_3
-      label: Product demand 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 28
-      name: manufacturing_site_4
-      label: Manufacturing site 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 29
-      name: contact_person_3
-      label: Contact person 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 30
-      name: contact_phone_3
-      label: Contact phone 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: supporting_notes_3
-      label: Supporting notes 3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 32
-      name: supporting_files_3
-      label: Supporting files 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: manufacturing_forecast_review_request_3
-      label: Manufacturing forecast review request 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: additional_comments_3
-      label: Additional comments 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: supporting_documents_4
-      label: Supporting documents 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 36
-      name: product_demand_4
-      label: Product demand 4
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 37
-      name: manufacturing_site_5
-      label: Manufacturing site 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

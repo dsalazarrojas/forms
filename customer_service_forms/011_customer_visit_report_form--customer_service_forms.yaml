@@ -4,189 +4,124 @@ inputSchema:
     title: Customer Visit Report Form
     pages:
     - id: 1
-      name: customer_visit_report_form
-      label: Visit Details
-      hint: null
-      type: text
+      name: introduction
+      label: Complete this report after each customer visit so the team has an accurate record of what happened, what service was provided, and any follow-up that is still needed.
+      hint: Fill this in on the day of the visit while the details are fresh. Fields marked optional can be left blank if not relevant.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_service_form
-      label: Visit Date
-      hint: null
+      name: visit_date
+      label: Visit date
+      hint: Select the day the visit took place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: customer_service_form
-      label: Visit Time
-      hint: null
+      name: visit_time
+      label: Visit start time
+      hint: Optional. Approximate time the visit began.
       type: time
       options: []
       required: false
     - id: 4
-      name: customer_service_form
-      label: Customer Name
-      hint: null
+      name: customer_name
+      label: Customer name
+      hint: The name of the customer you met, or the account contact for the visit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: customer_service_form
-      label: Contact Number
-      hint: null
+      name: company_account
+      label: Company or account name
+      hint: Optional. Use the account the customer belongs to.
       type: text
       options: []
       required: false
     - id: 6
-      name: customer_service_form
-      label: Email
-      hint: null
-      type: email
+      name: contact_phone
+      label: Contact phone
+      hint: Optional. A number to reach the customer about follow-up.
+      type: text
       options: []
       required: false
     - id: 7
-      name: customer_service_form
-      label: Service Provided
-      hint: null
-      type: select_one
-      options:
-      - Service A
-      - Service B
-      - Service C
+      name: contact_email
+      label: Contact email
+      hint: Optional. An email to send follow-up or documentation.
+      type: email
+      options: []
       required: false
     - id: 8
-      name: customer_service_form
-      label: Service Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: customer_service_form
-      label: Visit Rating
-      hint: null
+      name: visit_purpose
+      label: Reason for the visit
+      hint: Choose the option that best matches why the visit was scheduled.
       type: select_one
       options:
-      - Very Good
-      - Good
-      - Average
-      - Very Poor
-      required: false
+      - Scheduled maintenance
+      - Repair or support call
+      - Sales or product demo
+      - Account review
+      - Follow-up visit
+      - Other
+      required: true
+    - id: 9
+      name: service_provided
+      label: Summary of the work or service provided
+      hint: Briefly describe what was done during the visit. Include the outcome where possible.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: customer_service_form
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: visit_outcome
+      label: How did the visit go?
+      hint: Pick the option that best matches the end state of the visit.
+      type: select_one
+      options:
+      - Resolved on site
+      - Partially resolved
+      - Needs follow-up
+      - Unable to resolve
+      required: true
     - id: 11
-      name: customer_service_form
-      label: Attachments
-      hint: null
-      type: text
-      options: []
+      name: customer_satisfaction
+      label: Customer's apparent satisfaction
+      hint: Optional. This is your observation of how the customer reacted, not a formal customer rating.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Unsatisfied
+      - Very unsatisfied
       required: false
     - id: 12
-      name: customer_service_form
-      label: Attachment 1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: follow_up_required
+      label: Is follow-up required?
+      hint: Select Yes if another visit, call, or delivery is needed.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: customer_service_form
-      label: Attachment 2
-      hint: null
-      type: text
+      name: follow_up_date
+      label: Target follow-up date
+      hint: Optional. Only needed if follow-up is required.
+      type: date
       options: []
       required: false
     - id: 14
-      name: customer_service_form
-      label: Attachment 3
-      hint: null
+      name: follow_up_notes
+      label: What does the follow-up need to cover?
+      hint: Optional. Note the remaining items so the next person knows what to address.
       type: text
       options: []
       required: false
     - id: 15
-      name: customer_service_form
-      label: Attachment 4
-      hint: null
+      name: internal_notes
+      label: Internal notes for the team
+      hint: Optional. Anything else the team should know that you would not share directly with the customer.
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: customer_visit_report_form
-      label: Attachments
-      hint: null
-      type: select_one
-      options:
-      - Attachment 1
-      - Attachment 2
-      - Attachment 3
-      - Attachment 4
-      required: false
-    - id: 17
-      name: customer_visit_report_form
-      label: Overall Experience
-      hint: null
-      type: select_one
-      options:
-      - Very Good
-      - Good
-      - Average
-      - Very Poor
-      required: false
-    - id: 18
-      name: customer_visit_report_form
-      label: Would Recommend
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: customer_visit_report_form
-      label: Would Recommend Why
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: customer_visit_report_form
-      label: Visit Summary
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: customer_visit_report_form
-      label: Additional Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: customer_visit_report_form
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: customer_visit_report_form
-      label: Follow Up Required
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 24
-      name: customer_visit_report_form
-      label: Follow Up Date
-      hint: null
-      type: date
       options: []
       required: false

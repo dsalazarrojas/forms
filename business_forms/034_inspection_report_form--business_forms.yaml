@@ -1,216 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: inspection_report_form
+    title: Facility Inspection Report Form
     pages:
     - id: 1
-      name: title
-      label: title
-      hint: null
+      name: report_title
+      label: Report Title
+      hint: Enter a short title, such as the site and type of inspection.
       type: text
       options: []
       required: true
     - id: 2
-      name: description
-      label: description
-      hint: A form template designed to streamline the process of documenting safety
-        and compliance checks for workplaces or facilities, conducting inspections
-        of construction sites, and recording property condition assessments for real
-        estate transactions.
+      name: inspection_purpose
+      label: Inspection Purpose
+      hint: Briefly describe why the inspection was conducted and its scope.
       type: text
       options: []
       required: true
     - id: 3
-      name: category
-      label: category
-      hint: null
+      name: inspection_type
+      label: Inspection Type
+      hint: Choose the category that best fits this inspection.
       type: select_one
       options:
-      - Business Forms
-      - Inspection Forms
-      required: true
-    - id: 4
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
+      - Safety and Compliance Check
+      - Facility Maintenance
+      - Construction Site Visit
+      - Property Condition Assessment
       - Other
       required: true
+    - id: 4
+      name: site_location
+      label: Site Location
+      hint: Enter the full address or facility name where the inspection took place.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: form_ids
-      label: form_ids
-      hint: null
-      type: select_multiple
-      options:
-      - '5035'
-      - '58994'
+      name: inspection_date
+      label: Inspection Date
+      hint: Choose the date the inspection was performed.
+      type: date
+      options: []
       required: true
     - id: 6
-      name: property_condition
-      label: property_condition
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: safety_and_compliance_checks
-      label: safety_and_compliance_checks
-      hint: null
-      type: select_multiple
-      options:
-      - safety check 1
-      - safety check 2
-      - safety check 3
-      required: true
-    - id: 8
-      name: construction_site
-      label: construction_site
-      hint: null
-      type: select_multiple
-      options:
-      - construction site 1
-      - construction site 2
-      - construction site 3
-      required: true
-    - id: 9
-      name: property_condition_assessments
-      label: property_condition_assessments
-      hint: null
-      type: select_multiple
-      options:
-      - assessment 1
-      - assessment 2
-      - assessment 3
-      required: true
-    - id: 10
-      name: date_completed
-      label: date_completed
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 11
-      name: time_completed
-      label: time_completed
-      hint: null
+      name: inspection_time
+      label: Inspection Time
+      hint: Enter the time the inspection started or was completed.
       type: time
       options: []
-      required: true
-    - id: 12
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
       required: false
-    - id: 13
-      name: email
-      label: email
-      hint: null
+    - id: 7
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the name of the person who conducted the inspection.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: inspector_email
+      label: Inspector Email
+      hint: Enter the inspector's email for follow-up questions about the report.
       type: email
       options: []
       required: true
+    - id: 9
+      name: inspector_phone
+      label: Inspector Phone
+      hint: Enter a phone number for the inspector if a call-back is needed. Leave blank if email is sufficient.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: findings_summary
+      label: Findings Summary
+      hint: Summarize what was observed, including any deficiencies, hazards, or items passed.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: compliance_status
+      label: Compliance Status
+      hint: Select the overall outcome as assessed on site. Final determinations belong to the authority having jurisdiction.
+      type: select_one
+      options:
+      - Compliant
+      - Non-Compliant
+      - Partially Compliant
+      - Needs Follow-Up
+      required: true
+    - id: 12
+      name: corrective_actions
+      label: Corrective Actions Required
+      hint: List actions needed, who is responsible, and any target dates. Leave blank if no actions are required.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Choose a follow-up or re-inspection date if one is needed. Leave blank if not applicable.
+      type: date
+      options: []
+      required: false
     - id: 14
-      name: phone
-      label: phone
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add any context, photos references, or notes for the reviewer. Leave blank if none.
       type: text
-      options: []
-      required: true
-    - id: 15
-      name: output_file
-      label: output_file
-      hint: null
-      type: select_one
-      options:
-      - 034 inspection report form--business forms.yaml
-      - Other
-      required: true
-    - id: 16
-      name: output_format
-      label: output_format
-      hint: null
-      type: select_one
-      options:
-      - pdf
-      - Other
-      required: false
-    - id: 17
-      name: output_filename
-      label: output_filename
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: output_path
-      label: output_path
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: assigned_user
-      label: assigned_user
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: true
-    - id: 20
-      name: assigned_group
-      label: assigned_group
-      hint: null
-      type: select_multiple
-      options:
-      - group1
-      - group2
-      - group3
-      required: true
-    - id: 21
-      name: assigned_date
-      label: assigned_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 22
-      name: assigned_time
-      label: assigned_time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 23
-      name: assigned_location
-      label: assigned_location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: select_one
-      options:
-      - user1
-      - Other
-      required: false
-    - id: 25
-      name: submitted_date
-      label: submitted_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 26
-      name: submitted_time
-      label: submitted_time
-      hint: null
-      type: time
       options: []
       required: false

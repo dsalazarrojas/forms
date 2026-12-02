@@ -4,199 +4,114 @@ inputSchema:
     title: Winter Collection Pre-Order Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your first and last name, as it should appear on the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: contact-info
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where we will send your pre-order confirmation and shipping updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: shipping_info
-      label: Shipping Information
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A number where we can reach you if there is an issue with your pre-order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_info
-      label: Payment Information
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Street address where your pre-order should be delivered, including any apartment or unit number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: delivery_info
-      label: Delivery Information
-      hint: null
+      name: shipping_city
+      label: Shipping City
+      hint: The city for the delivery address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: order_items
-      label: Order Items
-      hint: null
+      name: shipping_zip
+      label: ZIP or Postal Code
+      hint: The postal code for the delivery address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: order_total
-      label: Order Total
-      hint: null
+      name: shipping_country
+      label: Country
+      hint: Optional. Leave blank if the delivery is within the United States.
       type: text
       options: []
       required: false
     - id: 8
-      name: shipping_date
-      label: Shipping Date
-      hint: null
-      type: date
+      name: product_name
+      label: Item
+      hint: The item you would like to pre-order from the Winter Collection.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: shipping_time
-      label: Shipping Time
-      hint: null
-      type: time
+      name: size
+      label: Size
+      hint: Select the size you want, or "One Size" if the item is not sized.
+      type: select_one
+      options:
+      - XS
+      - S
+      - M
+      - L
+      - XL
+      - XXL
+      - One Size
+      required: true
+    - id: 10
+      name: color
+      label: Color or Finish
+      hint: Optional. The color or finish you want if the item comes in several.
+      type: text
       options: []
       required: false
-    - id: 10
+    - id: 11
+      name: quantity
+      label: Quantity
+      hint: How many of this item you want to pre-order.
+      type: number
+      options: []
+      required: true
+    - id: 12
       name: shipping_method
       label: Shipping Method
-      hint: null
+      hint: How you would like the order shipped once it arrives.
       type: select_one
       options:
       - Standard Shipping
       - Express Shipping
       required: false
-    - id: 11
-      name: shipping_address
-      label: Shipping Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: order_notes
-      label: Order Notes
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 13
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: How you plan to pay. Payment is processed according to our pre-order policy at order or on shipping.
       type: select_one
       options:
       - Credit Card
+      - Debit Card
+      - PayPal
       - Bank Transfer
       - Other
-      required: false
-    - id: 15
-      name: order_status
-      label: Order Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Processing
-      - Shipped
-      required: false
-    - id: 16
-      name: customer_phone
-      label: Customer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: delivery_phone
-      label: Delivery Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: delivery_time
-      label: Delivery Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: delivery_address
-      label: Delivery Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: payment_date
-      label: Payment Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: payment_time
-      label: Payment Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: payment_total
-      label: Payment Total
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: customer_notes_2
-      label: Customer Notes 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: payment_info
-      label: Payment Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: order_comments
-      label: Order Comments
-      hint: null
+      required: true
+    - id: 14
+      name: order_notes
+      label: Order Notes
+      hint: Optional. Anything we should know, such as a gift message or delivery instructions.
       type: text
       options: []
       required: false

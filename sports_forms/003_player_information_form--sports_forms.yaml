@@ -1,198 +1,150 @@
 inputSchema:
   type: object
   properties:
-    title: Player Information Form
+    title: Player Information and Registration Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: player_first_name
+      label: Player First Name
+      hint: Legal first name of the player being registered.
       type: text
       options: []
       required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: player_last_name
+      label: Player Last Name
+      hint: Legal last name of the player.
       type: text
       options: []
       required: true
     - id: 3
-      name: address
-      label: Address
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Player's birth date in MM/DD/YYYY format.
+      type: date
       options: []
       required: true
     - id: 4
-      name: email
-      label: Email
-      hint: null
+      name: parent_guardian_email
+      label: Parent or Guardian Email
+      hint: For schedules, waivers, and emergency updates. If the player is an adult, use the player's email.
       type: email
       options: []
       required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      name: parent_guardian_phone
+      label: Parent or Guardian Phone
+      hint: Best number to reach a guardian on game day.
       type: text
       options: []
       required: true
     - id: 6
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: home_address
+      label: Home Address
+      hint: Street, city, state, and ZIP for league records.
+      type: text
       options: []
       required: false
     - id: 7
-      name: height
-      label: Height
-      hint: null
-      type: number
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone other than the parent or guardian if possible.
+      type: text
       options: []
       required: true
     - id: 8
-      name: weight
-      label: Weight
-      hint: null
-      type: number
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for the emergency contact.
+      type: text
       options: []
       required: true
     - id: 9
-      name: team
-      label: Team
-      hint: null
+      name: sport
+      label: Sport
+      hint: Which sport this registration is for.
+      type: select_one
+      options:
+      - Soccer
+      - Basketball
+      - Baseball / Softball
+      - Volleyball
+      - Football
+      - Other
+      required: true
+    - id: 10
+      name: team_assignment
+      label: Team Assignment
+      hint: Current team if known, or 'Unassigned / New player'.
       type: select_one
       options:
       - Team A
       - Team B
       - Team C
+      - Unassigned / New player
       required: false
-    - id: 10
-      name: position
-      label: Position
-      hint: null
-      type: select_multiple
-      options:
-      - Point Guard
-      - Power Forward
-      - Center
-      required: true
     - id: 11
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
+      name: primary_position
+      label: Primary Position
+      hint: Main playing position. Choose 'Not applicable' if none.
+      type: select_one
+      options:
+      - Forward
+      - Midfielder
+      - Defender
+      - Goalkeeper
+      - Guard
+      - Center
+      - Not applicable / No fixed position
       required: false
     - id: 12
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
+      name: jersey_size
+      label: Jersey or Uniform Size
+      hint: Size for this season's kit.
+      type: select_one
+      options:
+      - Youth Small
+      - Youth Medium
+      - Youth Large
+      - Adult Small
+      - Adult Medium
+      - Adult Large
+      - Adult XL
       required: false
     - id: 13
-      name: player_category
-      label: Player Category
-      hint: null
+      name: player_experience_level
+      label: Experience Level
+      hint: Overall experience in this sport.
       type: select_one
       options:
-      - Male
-      - Female
-      - Nonbinary
-      required: true
-    - id: 14
-      name: player_level
-      label: Player Level
-      hint: null
-      type: select_one
-      options:
-      - Rookie
-      - Experienced
+      - Beginner
+      - Recreational
+      - Intermediate
       - Advanced
-      required: true
-    - id: 15
-      name: created_by
-      label: Created By
-      hint: null
-      type: select_one
-      options:
-      - Coach 1
-      - Coach 2
-      - Coach 3
-      required: true
-    - id: 16
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: select_one
-      options:
-      - Coach 1
-      - Coach 2
-      - Coach 3
+      - Competitive / Travel
       required: false
-    - id: 17
-      name: notes
-      label: Notes
-      hint: null
+    - id: 14
+      name: known_allergies
+      label: Known Allergies or Medical Conditions
+      hint: List allergies, asthma, or conditions the coach should know. Write 'None' if not applicable.
       type: note
       options: []
       required: false
-    - id: 18
-      name: first_name
-      label: First Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: address_2
-      label: Address 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: phone_2
-      label: Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: date_of_birth_2
-      label: Date of Birth 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: height_2
-      label: Height 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: weight_2
-      label: Weight 2
-      hint: null
-      type: number
-      options: []
+    - id: 15
+      name: medical_consent
+      label: Medical Treatment Consent
+      hint: Consent for staff to seek emergency care if you cannot be reached. Required to participate.
+      type: select_one
+      options:
+      - Yes, I authorize emergency medical treatment if needed
+      - No, I do not authorize — I will provide an alternative plan
+      required: true
+    - id: 16
+      name: photo_consent
+      label: Photo and Video Consent
+      hint: Permission to use team photos or video for league communications.
+      type: select_one
+      options:
+      - Yes, I give permission
+      - No, I do not give permission
       required: false

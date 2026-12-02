@@ -5,55 +5,67 @@ inputSchema:
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: Welcome
+      hint: Test your knowledge of common tree species and forest ecology. Choose the best answer for each question.
       type: note
       options: []
       required: false
     - id: 2
-      name: tree_species_list
-      label: Tree Species List
-      hint: null
-      type: select_multiple
-      options:
-      - Pinus sylvestris
-      - Quercus robur
-      - Fagus sylvestris
-      required: false
-    - id: 3
-      name: tree_species_question
-      label: Tree Species Question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: forest_concepts
-      label: Forest Concepts
-      hint: null
-      type: select_one
-      options:
-      - Ecological Role
-      - Diversity
-      required: false
-    - id: 5
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Your name, so we can return your results
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 3
       name: participant_email
-      label: Participant E-mail
-      hint: null
+      label: Participant Email
+      hint: Optional — where we can send your results
       type: email
       options: []
       required: false
+    - id: 4
+      name: scots_pine_identification
+      label: Which Scientific Name Belongs to Scots Pine
+      hint: Choose the correct Latin name for Scots Pine
+      type: select_one
+      options:
+      - Pinus sylvestris
+      - Quercus robur
+      - Fagus sylvatica
+      - Acer pseudoplatanus
+      required: true
+    - id: 5
+      name: oak_identification
+      label: Which of These Is an Oak Species
+      hint: Identify the common oak among the choices
+      type: select_one
+      options:
+      - Quercus robur
+      - Picea abies
+      - Betula pendula
+      - Fraxinus excelsior
+      required: true
+    - id: 6
+      name: beech_identification
+      label: Which of These Is a Beech Species
+      hint: Identify the common beech among the choices
+      type: select_one
+      options:
+      - Fagus sylvatica
+      - Pseudotsuga menziesii
+      - Larix decidua
+      - Salix alba
+      required: true
     - id: 7
-      name: participant_phone
-      label: Participant Phone
-      hint: null
-      type: text
-      options: []
+      name: forest_concepts
+      label: Which Forest Concepts Can You Explain
+      hint: Select the concepts you feel comfortable explaining
+      type: select_multiple
+      options:
+      - Ecological role of a species
+      - Biodiversity
+      - Carbon sequestration
+      - Canopy structure
+      - Succession
       required: false

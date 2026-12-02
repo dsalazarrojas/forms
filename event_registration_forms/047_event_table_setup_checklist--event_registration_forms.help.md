@@ -1,32 +1,20 @@
-# event-table-setup-checklist - Help Guide
 ## Purpose
-The "event-table-setup-checklist" form is a crucial tool for event coordinators and planners to prepare for an event. It helps to gather essential information about the event's setup, ensuring that everything is in order for a successful event.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This checklist helps event staff confirm that tables, chairs, audio-visual equipment, power, and the stage are ready before an event begins. Event coordinators and setup crew use it to verify each item and to hand off a record of what was completed. It collects the event name and date, a yes-or-no confirmation for each setup item, and any notes about what still needs attention.
 
-1. Review the form pages, and ensure you have all the necessary information ready.
-2. For each page, select the relevant options for your event.
-3. Ensure that all required fields are completed.
+## How to fill out this checklist
 
-## Field-by-Field Explanation
+- **Event Name** — Enter the name of the event being prepared.
+- **Event Date** — Enter the date the event takes place.
+- **Tables Set Up** — Confirm the required tables are in place and stable.
+- **Chairs Arranged** — Confirm the chairs are arranged to match the seating plan.
+- **Table Settings Complete** — Confirm linens, place settings, and signage are ready.
+- **Audio-Visual Equipment Working** — Confirm projectors, speakers, and microphones are tested.
+- **Power Outlets Available** — Confirm power is available at each station that needs it.
+- **Stage Set Up** — Confirm the stage, podium, and backdrop are ready.
+- **Setup Notes** — Optional. Note anything still outstanding or unusual about the setup.
+- **Completed By** — Enter the name of the staff member confirming the checklist.
 
-* **event-table-setup-checklist-page-1** (`text`, required: false): A brief description of your event table setup. You can provide any relevant details about the tables, chairs, and other essential elements.
-* **tables-and-chairs** (`select_one`, required: false): Choose "Yes" if you have tables and chairs available for the event, or "No" if not.
-* **chairs** (`select_multiple`, required: false): Select "Yes" for each type of chair you have, such as "Yes, chairs" or "Yes, tables".
-* **audio-visuals** (`select_multiple`, required: false): Select "Yes" for each type of audio-visual aid you have, such as "Yes, projectors" or "Yes, speakers".
-* **power** (`select_multiple`, required: false): Select "Yes" for each type of power outlet you have, such as "Yes, AC" or "Yes, USB".
-* **table-settings** (`select_one`, required: false): Choose "Yes" to confirm you have tables and chairs set up properly.
-* **event-stage** (`select_one`, required: false): Select "Yes" to confirm you have the event stage set up.
-* **event-stage** (`select_one`, required: false) ( duplicate field with id: 7 ): Duplicate field, please check your configuration.
-* **stage-setting** (`text`, required: false): Enter any specific details about the event stage setting.
-* **power-outlet** (`text`, required: false): Enter any specific details about the power outlet.
-* **power-outlet-2** (`text`, required: false): Enter any specific details about the power outlet.
-* **tables_and_chairs_form_1**, **tables_and_chairs_form_2**, **power_form** and **power_form** and **tables_and_chairs_form_3** and **tables_and_chairs_form_3** appear to be duplicate fields. Please check your configuration to resolve the duplicates.
+## Before publishing
 
-Please note: The field names and IDs may be misleading, but the field labels and explanations above provide a clear understanding of what each field is intended to capture.
-
-## Tips
-* Ensure that all required fields are completed before submitting the form.
-* Review the form carefully to ensure all fields are accurate and complete.
-* If you are unsure about any field, refer to your event setup manual or consult with your team members for assistance.
+Before publishing this checklist, decide who will receive it and how a No answer gets handled — assign someone to resolve any item marked No before the event. If some items do not apply to every event, state in the form description that staff should answer No only when the item genuinely applies but is missing. Keep the checklist in sync with your venue's floor plan and any safety requirements from the venue or organizer.

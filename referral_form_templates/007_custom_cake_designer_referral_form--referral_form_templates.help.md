@@ -1,37 +1,48 @@
 # Custom Cake Designer Referral Form - Help Guide
+
 ## Purpose
-This form is designed to capture information from referrers about potential customers they are referring to the custom cake designer. The referrer's contact information is collected for the custom cake designer's reference, and the form is intended to be used for referral purposes only.
+The Custom Cake Designer Referral Form lets you recommend a custom cake designer or related business to our studio. You share the referred person's name, contact details, and portfolio so the studio can follow up with them. The studio also asks where you found it, so it can see which channels bring in good referrals.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Enter a title that accurately reflects the referral.
-2.  Select one or multiple categories for the referral (Bakeries or Event Professionals).
-3.  Provide a brief description of the referral.
-4.  Enter the name and other relevant contact information for the referral.
-5.  Answer the question about whether you have the referral's permission to share their information.
-6.  Select the referral's preferred method of contact (Yes or No).
-7.  Enter the referral's email address.
-8.  Provide the referral's portfolio or relevant link to their portfolio.
-9.  Enter any additional information or notes about the referral.
-10.  Select the source of the referral (e.g., Google, Facebook, Instagram).
-11.  Confirm that you are assigning a relevant tool to the referral (optional, but recommended).
-12.  Review the form for accuracy before submitting.
+1. Give the referral a short title and description so the designer understands the context.
+2. Enter the referred person's name, email, and phone number (with their permission).
+3. Paste a link to their portfolio or website so the designer can review their work.
+4. Add your own review or notes, tell the designer how you found them, and submit.
 
 ## Field-by-Field Explanation
+### Referral Title
+* **Referral Title** (`text`, required): Enter a short title for this referral, for example "Wedding cake lead for a May wedding".
+### Referral Category
+* **Referral Category** (`select_multiple`, required): Select whether this referral relates to bakeries, event professionals, or both.
+### Referral Description
+* **Referral Description** (`text`, required): Describe the referral and the type of cake work they may need.
+### Referred Person's Name
+* **Referred Person's Name** (`text`, required): Enter the full name of the person you are referring.
+### Permission to Share Contact Details
+* **Permission to Share Contact Details** (`select_one`, required): Select Yes only if the referred person knows you are sharing their contact details.
+### Phone Number
+* **Phone Number** (`text`, optional): Enter the referred person's phone number, if they gave permission.
+### Email Address
+* **Email Address** (`email`, required): Enter the referred person's email address.
+### Portfolio or Website Link
+* **Portfolio or Website Link** (`text`, required): Paste a link to the referred person's portfolio, website, or social profile.
+### Referral Message
+* **Referral Message** (`text`, required): Tell the designer anything you want them to know about the referred person.
+### Your Review
+* **Your Review** (`text`, optional): Add your own feedback about the referred person's work.
+### Review Date
+* **Review Date** (`date`, optional): Enter the date the designer should review this referral.
+### Referral Goals
+* **Referral Goals** (`text`, optional): Note any goals the referred person has for their cake work.
+### Additional Notes
+* **Additional Notes** (`text`, optional): Add anything else the designer should know.
+### How Did You Find This Designer?
+* **How Did You Find This Designer?** (`select_one`, required): Tell the designer how you found them so they know which channels work.
+### Assigned Designer
+* **Assigned Designer** (`text`, optional): If a specific designer is handling this referral, enter their name.
 
-*  **Form Title** (`form_title`, text, required): Enter a title that briefly describes the referral. This will help the custom cake designer understand the context of the referral.
-*  **Category** (`form_category`, select_multiple, required): Select one or multiple categories for the referral (Bakeries or Event Professionals).
-*  **Description** (`form_description`, text, required): Provide a brief description of the referral.
-*  **Referral Name** (`referral_name`, text, required): Enter the name of the referral.
-*  **Permission to Share** (`phone`, select_one, required): Answer whether you have the referral's permission to share their information with the custom cake designer.
-*  **Email** (`email`, text, required): Enter the referral's email address.
-*  **Portfolio** (`portfolio`, text, required): Provide the referral's portfolio or a relevant link to their portfolio.
-*  **Referral Message** (`referral_message`, text, required): Enter any additional information about the referral.
-*  **Review** (`review`, text, required): Enter a review or feedback about the referral.
-*  **Review Date** (`review_date`, date, required): Enter the date of the review.
-*  **Review Time** (`review_time`, time, required): Enter the time of the review.
-*  **Goals** (`goals`, text, required): Enter any goals or objectives for the referral.
-*  **Notes** (`notes`, text, required): Enter any additional notes or information about the referral.
-*  **Referral Source** (`referral_source`, select_one, required): Select the source of the referral (e.g., Google, Facebook, Instagram).
-*  **Assigned Tool** (`assigned_tool`, text, optional): Confirm that you are assigning a relevant tool to the referral (if applicable).
+## Before Publishing
+- Ask referrers not to submit contact details unless the referred person has agreed, and make the permission question required so consent is always recorded.
+- Tell referrers how the contact details will be used and that they will not be shared beyond the studio.
+- If you publish review or feedback text, ask the referrer for permission to quote them.
+- Remind referrers that a referral is an introduction, not a commitment; the studio still decides whether to take on the client.

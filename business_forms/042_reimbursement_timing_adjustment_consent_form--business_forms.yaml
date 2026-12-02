@@ -1,82 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: reimbursement_timing_adjustment_consent_form
+    title: Reimbursement Timing Adjustment Consent Form
     pages:
     - id: 1
       name: employee_name
-      label: Employee Name
-      hint: null
+      label: Employee Full Name
+      hint: Enter your full legal name as it appears in payroll records.
       type: text
       options: []
       required: true
     - id: 2
-      name: department
-      label: Department
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID or payroll number, if applicable.
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
-      name: date_of_change
-      label: Date Of Change
-      hint: null
-      type: date
+      name: department
+      label: Department
+      hint: Enter your department or cost center, e.g., Sales, Operations, Finance.
+      type: text
       options: []
       required: true
     - id: 4
-      name: timing_adjustment_amount
-      label: Timing Adjustment Amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: reason_for_change
-      label: Reason For Change
-      hint: null
+      name: reimbursement_reference
+      label: Reimbursement Reference or Expense Report Number
+      hint: Enter the expense report, claim number, or invoice this adjustment relates to.
       type: text
       options: []
       required: true
+    - id: 5
+      name: original_reimbursement_date
+      label: Original Scheduled Reimbursement Date
+      hint: Select the date the reimbursement was originally scheduled to be paid.
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: start_date
-      label: Start Date
-      hint: null
+      name: requested_adjusted_date
+      label: Requested Adjusted Payment Date
+      hint: Select the new date you are requesting the reimbursement to be paid.
       type: date
       options: []
       required: true
     - id: 7
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
+      name: timing_adjustment_amount
+      label: Reimbursement Amount Affected
+      hint: Enter the dollar amount covered by this timing change, e.g., 1250.00.
+      type: number
       options: []
       required: true
     - id: 8
-      name: manager_signature
-      label: Manager Signature
-      hint: null
+      name: reason_for_change
+      label: Reason for Timing Change
+      hint: Briefly explain why the timing needs to change — e.g., payroll cycle shift, cash-flow timing, or administrative correction.
       type: text
       options: []
       required: true
     - id: 9
       name: employee_signature
-      label: Employee Signature
-      hint: null
+      label: Employee Signature (Type Full Name)
+      hint: Type your full name to consent to the adjusted timing described above.
       type: text
       options: []
       required: true
     - id: 10
-      name: department_head_signature
-      label: Department Head Signature
-      hint: null
+      name: manager_name
+      label: Manager Name
+      hint: Enter the name of your direct manager who will review this request.
       type: text
       options: []
       required: true
     - id: 11
-      name: date
-      label: Date
-      hint: null
+      name: manager_signature
+      label: Manager Signature (Type Full Name)
+      hint: Manager — type your full name to indicate review and approval.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: consent_date
+      label: Consent Date
+      hint: Enter the date you are signing this consent.
       type: date
       options: []
       required: true

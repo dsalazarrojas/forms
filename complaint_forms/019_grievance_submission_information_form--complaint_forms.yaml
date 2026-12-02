@@ -1,79 +1,149 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: grievance_submission_information_form
+    title: General Grievance Submission
     pages:
     - id: 1
-      name: submitter_data
-      label: submitter_data
-      hint: null
+      name: submission_type
+      label: Submission Type
+      hint: Anonymous submissions cannot receive updates, so include contact details if you want a response.
+      type: select_one
+      options:
+      - Named submission
+      - Anonymous submission
+      required: true
+    - id: 2
+      name: submitter_name
+      label: Your Name
+      hint: Leave blank only if you chose anonymous submission above.
       type: text
       options: []
       required: false
-    - id: 2
-      name: complaint_type
-      label: complaint_type
-      hint: null
+    - id: 3
+      name: submitter_role
+      label: Your Relationship To The Organization
+      hint: Helps route the grievance to the right office.
       type: select_one
       options:
-      - Physical Complaint
-      - Non-Physical Complaint
-      - Service
-      - Other
-      required: false
-    - id: 3
-      name: grievance_date
-      label: grievance_date
-      hint: null
-      type: date
-      options: []
+      - Employee
+      - Contractor
+      - Customer or member
+      - Student
+      - Prefer not to say
       required: false
     - id: 4
+      name: grievance_category
+      label: Grievance Category
+      hint: Pick the closest fit; details come next.
+      type: select_one
+      options:
+      - Workplace conduct
+      - Safety hazard
+      - Service quality
+      - Facilities or environment
+      - Billing or administrative error
+      - Discrimination or harassment concern
+      - Other
+      required: true
+    - id: 5
+      name: grievance_date
+      label: Date Of Incident
+      hint: When the events occurred, or the most recent occurrence if it has happened more than once.
+      type: date
+      options: []
+      required: true
+    - id: 6
       name: grievance_time
-      label: grievance_time
-      hint: null
+      label: Approximate Time
+      hint: If known; leave blank if the time is not relevant.
       type: time
       options: []
       required: false
-    - id: 5
-      name: grievance_details
-      label: grievance_details
-      hint: Provide detailed description of the grievance.
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: grievance_image
-      label: grievance_image
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 7
-      name: submitter_email
-      label: submitter_email
-      hint: null
-      type: email
+      name: incident_location
+      label: Location
+      hint: Where it happened - building, department, website, branch, or other setting.
+      type: text
       options: []
       required: false
     - id: 8
-      name: submitter_phone
-      label: submitter_phone
-      hint: null
+      name: people_involved
+      label: People Involved
+      hint: Names or descriptions of anyone directly involved, if you know them.
       type: text
       options: []
       required: false
     - id: 9
-      name: submitter_address
-      label: submitter_address
-      hint: null
+      name: witnesses
+      label: Witnesses
+      hint: Anyone else who saw or heard the events and could be contacted.
       type: text
       options: []
       required: false
     - id: 10
-      name: submitter_name
-      label: submitter_name
-      hint: null
+      name: grievance_details
+      label: What Happened
+      hint: Describe the events in order, including dates where you can. Include what specifically caused harm or concern.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: prior_report_made
+      label: Previously Reported
+      hint: Whether you have already raised this issue anywhere, so it is not handled twice through different channels.
+      type: select_one
+      options:
+      - No, first report
+      - Yes, to a manager or supervisor
+      - Yes, to HR or another internal office
+      - Yes, externally
+      required: true
+    - id: 12
+      name: evidence_available
+      label: Supporting Evidence
+      hint: Describe any emails, messages, photos, or documents that support your account. This form does not accept file uploads.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: desired_outcome
+      label: Desired Outcome
+      hint: What resolution would look like to you - an investigation, an apology, a policy change, or something else.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: confidentiality_preference
+      label: Confidentiality Preference
+      hint: How your identity may be handled during review. Absolute anonymity during an investigation cannot always be guaranteed.
+      type: select_one
+      options:
+      - My name may be shared as needed to investigate
+      - Contact me before sharing my identity with anyone
+      - Share my account but keep my name out of it where possible
+      required: false
+    - id: 15
+      name: contact_email
+      label: Contact Email
+      hint: Required for named submissions that want a response; leave blank for anonymous ones.
+      type: email
+      options: []
+      required: false
+    - id: 16
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional additional contact method.
       type: text
       options: []
       required: false

@@ -12,189 +12,140 @@
 inputSchema:
   type: object
   properties:
-    title: independent_contractor_declaration_form
+    title: Independent Contractor Status Declaration Form
     pages:
     - id: 1
-      name: company_details
-      label: Company Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: contractor_details
-      label: Contractor Details
-      hint: null
+      name: contractor_full_name
+      label: Contractor Full Name
+      hint: Your legal name as it appears on your invoices and tax documents.
       type: text
       options: []
       required: true
-    - id: 3
-      name: contract_terms
-      label: Contract Terms
-      hint: null
+    - id: 2
+      name: business_name
+      label: Business or Trade Name
+      hint: Optional. The registered name you operate under, if any.
       type: text
+      options: []
+      required: false
+    - id: 3
+      name: email_address
+      label: Email Address
+      hint: Used for onboarding correspondence and the accepted copy of this declaration.
+      type: email
       options: []
       required: true
     - id: 4
-      name: services_offered
-      label: Services Offered
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: phone_number
+      label: Phone Number
+      hint: For questions from the reviewer while verifying your declaration.
+      type: text
+      options: []
       required: true
     - id: 5
+      name: services_provided
+      label: Services You Provide
+      hint: The specific trade or services covered by this engagement, such as plumbing, graphic design, or consulting.
+      type: text
+      options: []
+      required: true
+    - id: 6
       name: contract_start_date
       label: Contract Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: contract_end_date
-      label: Contract End Date
-      hint: null
+      hint: The first day of the engagement being declared.
       type: date
       options: []
       required: true
     - id: 7
-      name: work_location
-      label: Work Location
-      hint: null
-      type: text
+      name: contract_end_date
+      label: Contract End Date
+      hint: Leave blank if the engagement is open-ended or continues until either party ends it.
+      type: date
       options: []
       required: false
     - id: 8
-      name: rate_and_payment
-      label: Rate and Payment
-      hint: null
-      type: note
+      name: work_location
+      label: Primary Work Location
+      hint: Where you will usually carry out the work, such as "client site" or "my own studio."
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: tax_withholding
-      label: Tax Withholding
-      hint: null
+      name: other_clients
+      label: Other Clients
+      hint: Whether you provide services to clients besides this one. Answering No does not automatically disqualify you, but it is reviewed carefully.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Yes, I have other clients
+      - No, this is my only client at present
+      - Occasionally take other short-term clients
       required: true
     - id: 10
-      name: benefits_provided
-      label: Benefits Provided
-      hint: null
-      type: select_multiple
+      name: tools_provider
+      label: Tools and Equipment Provider
+      hint: Who supplies the main tools for the work; providing your own supports independent status.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - I provide my own tools and equipment
+      - The client provides them
+      - A mix of both
+      required: true
     - id: 11
-      name: work_hours
-      label: Work Hours
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: schedule_control
+      label: Schedule Control
+      hint: Who decides when you work. Setting your own hours is typical of a genuine contractor arrangement.
+      type: select_one
+      options:
+      - I set my own working hours
+      - The client sets fixed working hours
+      - We agree on deadlines per project
+      required: true
     - id: 12
-      name: work_location_note
-      label: Work Location Note
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: benefits_received
+      label: Benefits From This Client
+      hint: Whether you receive employee-style benefits such as health coverage, paid leave, or retirement contributions from this client.
+      type: select_one
+      options:
+      - No benefits from this client
+      - Yes, some benefits (explain in reviewer notes)
+      required: true
     - id: 13
-      name: work_location_address
-      label: Work Location Address
-      hint: null
-      type: text
-      options: []
+      name: tax_acknowledgment
+      label: Tax Responsibility Acknowledgment
+      hint: Confirm before submitting.
+      type: select_one
+      options:
+      - I am responsible for my own income taxes and contributions; the client will not withhold amounts on my behalf
       required: true
     - id: 14
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: declaration_confirmation
+      label: Declaration Confirmation
+      hint: Confirm before submitting.
+      type: select_one
+      options:
+      - I declare that the information above is true and that I am engaged as an independent contractor, not an employee
+      required: true
     - id: 15
-      name: payment_terms_note
-      label: Payment Terms Note
-      hint: null
-      type: note
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Completed by the client's reviewer only.
+      type: text
       options: []
       required: false
     - id: 16
-      name: contractor_signature
-      label: Contractor Signature
-      hint: null
-      type: email
-      options: []
+      name: review_outcome
+      label: Review Outcome
+      hint: Completed by the client's reviewer only.
+      type: select_one
+      options:
+      - Verified and accepted
+      - More information needed
+      - Escalated for legal or HR review
       required: false
     - id: 17
-      name: company_signature
-      label: Company Signature
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: reviewer_signature
-      label: Reviewer Signature
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: date_completed
-      label: Date Completed
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 20
-      name: date_reviewed
-      label: Date Reviewed
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 21
-      name: reviewer_name
-      label: Reviewer Name
-      hint: null
+      name: reviewer_notes
+      label: Reviewer Notes
+      hint: Internal notes explaining the outcome or requesting more information.
       type: text
-      options: []
-      required: false
-    - id: 22
-      name: reviewer_company
-      label: Reviewer Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: reviewer_title
-      label: Reviewer Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: reviewer_signature_note
-      label: Reviewer Signature Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: review_notes
-      label: Review Notes
-      hint: null
-      type: note
       options: []
       required: false

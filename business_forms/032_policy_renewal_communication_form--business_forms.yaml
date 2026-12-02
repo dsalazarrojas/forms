@@ -1,138 +1,145 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: policy-renewal-communication-form
+    title: Policy Renewal Communication Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Info
-      hint: null
+      name: policy_number
+      label: Policy Number
+      hint: Enter the policy number shown on the renewal notice.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: policy_number
-      label: policy number
-      hint: null
+      name: policy_owner
+      label: Policyholder Name
+      hint: Enter the name of the person who owns the policy.
       type: text
       options: []
       required: true
     - id: 3
-      name: policy_date
-      label: policy date
-      hint: null
+      name: policy_type
+      label: Policy Type
+      hint: Choose the type of policy being renewed.
+      type: select_one
+      options:
+      - Homeowners
+      - Auto
+      - Watercraft
+      - Property
+      - Health
+      - Life
+      - Commercial
+      - Other
+      required: true
+    - id: 4
+      name: effective_date
+      label: Policy Effective Date
+      hint: The date the current policy term began.
       type: date
       options: []
       required: true
-    - id: 4
-      name: contact_info
-      label: contact info
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
     - id: 5
       name: renewal_date
-      label: renewal date
-      hint: null
+      label: Renewal Date
+      hint: The date the renewal goes into effect.
       type: date
       options: []
       required: true
     - id: 6
-      name: renewal_time
-      label: renewal time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: communication_channel
+      label: Communication Channel
+      hint: How the renewal was communicated to the policyholder.
+      type: select_one
+      options:
+      - By email
+      - By phone
+      - By text message
+      - By mail
+      - In person
+      - Other
+      required: true
     - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: contact_email
+      label: Customer Email
+      hint: The email address used for the renewal conversation, if applicable.
+      type: email
       options: []
       required: false
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: contact_phone
+      label: Customer Phone
+      hint: The phone number used for the renewal conversation, if applicable.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 9
-      name: phone
-      label: phone
-      hint: null
+      name: renewal_outcome
+      label: Renewal Outcome
+      hint: What the policyholder decided about the renewal.
+      type: select_one
+      options:
+      - Renewal confirmed
+      - Renewal declined
+      - Pending - needs more information
+      - Customer requested cancellation
+      required: true
+    - id: 10
+      name: premium_change
+      label: Premium Change
+      hint: Note whether the premium changed for the upcoming term.
+      type: select_one
+      options:
+      - Premium unchanged
+      - Premium increased
+      - Premium decreased
+      - Not yet determined
+      required: true
+    - id: 11
+      name: next_payment_date
+      label: Payment Due Date
+      hint: The date a payment is due, if one applies to this renewal.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: follow_up_required
+      label: Follow-Up Needed
+      hint: Whether a follow-up contact is still required for this renewal.
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: true
+    - id: 13
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: The date scheduled for the next follow-up, if needed.
+      type: date
+      options: []
+      required: false
+    - id: 14
+      name: assigned_agent
+      label: Agent Name
+      hint: The agent or representative who handled this renewal.
       type: text
       options: []
       required: true
-    - id: 10
-      name: assigned_agent
-      label: assigned agent
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 11
-      name: policy_type
-      label: policy type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 12
-      name: follow_up
-      label: follow up
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 13
-      name: next_step
-      label: next step
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 14
-      name: policy_owner
-      label: policy owner
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
     - id: 15
-      name: policy_status
-      label: policy status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 16
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: renewal_notes
+      label: Renewal Notes
+      hint: Record the conversation, decisions made, and any next steps.
+      type: text
       options: []
       required: false

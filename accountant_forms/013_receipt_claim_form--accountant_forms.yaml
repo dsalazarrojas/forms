@@ -4,200 +4,113 @@ inputSchema:
     title: Receipt Claim Form
     pages:
     - id: 1
-      name: receipt_claim_form
-      label: receipt_claim_form
-      hint: null
+      name: claimant_name
+      label: Full Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: business_expenses
-      label: Business Expenses
-      hint: null
-      type: select_multiple
-      options:
-      - Business Expense 1
-      - Business Expense 2
-      - Business Expense 3
-      required: false
+      name: claimant_email
+      label: Email
+      hint: Enter the email where updates about your claim will be sent.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: date_submitted
-      label: Date Submitted
-      hint: null
-      type: date
+      name: department
+      label: Department
+      hint: Enter your department or team, if applicable.
+      type: text
       options: []
       required: false
     - id: 4
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Jane
-      - Jim
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID, if your company assigns one.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: receipt_image
-      label: Receipt Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: total_amount
-      label: Total Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: reimbursed_amount
-      label: Reimbursed Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: remaining_amount
-      label: Remaining Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: submit_date
-      label: Submit Date
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Rejected
-      required: false
-    - id: 12
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Jane
-      - Jim
-      required: false
-    - id: 13
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: account_number
-      label: Account Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: claim_date
-      label: Claim Date
-      hint: null
+      name: expense_date
+      label: Expense Date
+      hint: Select the date the expense was incurred.
       type: date
       options: []
-      required: false
-    - id: 17
-      name: receipt_description
-      label: Receipt Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: claimant_name
-      label: Claimant Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: claimant_email
-      label: Claimant Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: claimant_phone
-      label: Claimant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      required: true
+    - id: 6
+      name: expense_type
+      label: Expense Type
+      hint: Select the category that best describes this expense.
       type: select_one
       options:
-      - John
-      - Jane
-      - Jim
-      required: false
-    - id: 22
-      name: claimant_address
-      label: Claimant Address
-      hint: null
+      - Travel
+      - Meals
+      - Office Supplies
+      - Software
+      - Fuel
+      - Accommodation
+      - Professional Services
+      - Other
+      required: true
+    - id: 7
+      name: expense_description
+      label: Expense Description
+      hint: Briefly describe what the expense was for.
       type: text
       options: []
-      required: false
-    - id: 23
-      name: claimant_status
-      label: Claimant Status
-      hint: null
+      required: true
+    - id: 8
+      name: vendor
+      label: Vendor or Merchant
+      hint: Enter the name of the business where the purchase was made.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: total_amount
+      label: Total Amount
+      hint: Enter the total amount shown on the receipt, in your local currency.
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: currency
+      label: Currency
+      hint: Select the currency the expense was paid in.
       type: select_one
       options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
-    - id: 24
-      name: claimant_type
-      label: Claimant Type
-      hint: null
+      - USD
+      - EUR
+      - GBP
+      - JPY
+      - CAD
+      - AUD
+      - MXN
+      - Other
+      required: true
+    - id: 11
+      name: payment_method
+      label: How Was It Paid?
+      hint: Select how the expense was paid.
       type: select_one
       options:
-      - Individual
-      - Company
-      required: false
-    - id: 25
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Jane
-      - Jim
+      - Company Card
+      - Personal Card
+      - Cash
+      - Other
+      required: true
+    - id: 12
+      name: receipt_image
+      label: Receipt Image or Link
+      hint: Provide a link to a clear photo or scan of the receipt. Unreadable receipts may delay the claim.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: reviewer_notes
+      label: Notes for the Reviewer
+      hint: Add any context the finance team should know about this claim.
+      type: text
+      options: []
       required: false

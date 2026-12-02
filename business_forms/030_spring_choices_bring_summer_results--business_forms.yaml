@@ -1,244 +1,164 @@
 inputSchema:
   type: object
   properties:
-    title: spring_choices_bring_summer_results
+    title: Spring Wellness and Fitness Program Enrollment Form
     pages:
     - id: 1
       name: first_name
-      label: First name
-      hint: null
+      label: First Name
+      hint: Your first name as you would like it to appear on program materials.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: last_name
+      label: Last Name
+      hint: Your last name.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we will send your enrollment confirmation and program updates.
       type: email
       options: []
-      required: false
-    - id: 3
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: date
-      label: Date of birth
-      hint: null
-      type: date
+      name: phone
+      label: Phone Number
+      hint: A mobile number where you can receive schedule changes if needed.
+      type: text
       options: []
       required: false
     - id: 5
-      name: weight
-      label: Weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: height
-      label: Height
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: waist
-      label: Waist size
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: blood_pressure
-      label: Blood pressure
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: blood_type
-      label: Blood type
-      hint: null
+      name: fitness_level
+      label: Current Fitness Level
+      hint: Choose the level that best describes your activity over the past month.
       type: select_one
       options:
-      - A
-      - B
-      - AB
-      - O
-      required: false
-    - id: 10
-      name: medical_condition
-      label: Medical conditions
-      hint: null
-      type: select_multiple
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
+    - id: 6
+      name: exercise_frequency
+      label: How Often Do You Currently Exercise
+      hint: Select your typical weekly frequency.
+      type: select_one
       options:
-      - Heart disease
-      - Diabetes
-      - Hypertension
-      - Cancer
+      - Daily
+      - 3-5 times per week
+      - 1-2 times per week
+      - Rarely
+      required: true
+    - id: 7
+      name: exercise_duration
+      label: Typical Workout Duration
+      hint: How long your usual workout session lasts.
+      type: select_one
+      options:
+      - Under 30 minutes
+      - 30-59 minutes
+      - 1-2 hours
+      - Over 2 hours
+      required: false
+    - id: 8
+      name: sleep_duration
+      label: Average Sleep Per Night
+      hint: Your typical sleep duration on weeknights.
+      type: select_one
+      options:
+      - Under 6 hours
+      - 6-8 hours
+      - 8-10 hours
+      - Over 10 hours
+      required: false
+    - id: 9
+      name: diet_type
+      label: Eating Pattern
+      hint: Choose the pattern that best describes your current diet.
+      type: select_one
+      options:
+      - Omnivore
+      - Vegetarian
+      - Vegan
       - Other
       required: false
+    - id: 10
+      name: motivation
+      label: What Motivates You Most
+      hint: Select your primary reason for joining the spring program.
+      type: select_one
+      options:
+      - Improve overall health
+      - Improve appearance
+      - Build strength or endurance
+      - Enjoyment and stress relief
+      required: false
     - id: 11
+      name: goal
+      label: Primary Goal for This Program
+      hint: Choose the single outcome you most want to achieve by summer.
+      type: select_one
+      options:
+      - Weight loss
+      - Weight gain or muscle building
+      - Health improvement
+      - Fitness performance
+      required: true
+    - id: 12
+      name: program_type
+      label: Preferred Program Focus
+      hint: Which track interests you most for the spring session.
+      type: select_one
+      options:
+      - Strength
+      - Cardio
+      - Endurance
+      - Mixed / Not sure yet
+      required: true
+    - id: 13
+      name: exercise_intensity
+      label: Preferred Workout Intensity
+      hint: How hard you would like the sessions to be.
+      type: select_one
+      options:
+      - Low
+      - Moderate
+      - High
+      required: false
+    - id: 14
+      name: medical_conditions
+      label: Relevant Medical Conditions
+      hint: Optionally share any conditions your coach should be aware of. Leave blank if none.
+      type: select_multiple
+      options:
+      - Heart condition
+      - Diabetes
+      - Hypertension
+      - Asthma
+      - None
+      - Other
+      required: false
+    - id: 15
       name: allergies
-      label: Allergies
-      hint: null
+      label: Allergies or Dietary Restrictions
+      hint: List any allergies or restrictions. Leave blank if none.
       type: select_multiple
       options:
       - Peanuts
       - Gluten
       - Soy
       - Dairy
-      - Shell fish
+      - Shellfish
+      - None
       - Other
-      required: false
-    - id: 12
-      name: fitness_level
-      label: Fitness level
-      hint: null
-      type: select_multiple
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 13
-      name: exercise_frequency
-      label: How often you exercise
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Rarely
-      required: false
-    - id: 14
-      name: exercise_duration
-      label: How long you exercise
-      hint: null
-      type: select_multiple
-      options:
-      - Under 30 minutes
-      - 30-59 minutes
-      - 1-2 hours
-      - 2-4 hours
-      - 4+ hours
-      required: false
-    - id: 15
-      name: sleep_duration
-      label: Sleep duration
-      hint: null
-      type: select_multiple
-      options:
-      - Under 6 hours
-      - 6-8 hours
-      - 8-10 hours
-      - 10+ hours
       required: false
     - id: 16
-      name: diet_type
-      label: What do you eat
-      hint: null
-      type: select_multiple
-      options:
-      - Vegan
-      - Vegetarian
-      - Omnivore
-      - Carnivore
-      required: false
-    - id: 17
-      name: motivation
-      label: What motivates you
-      hint: null
-      type: select_multiple
-      options:
-      - To improve appearance
-      - For fun
-      - For health
-      - To get better health
-      required: false
-    - id: 18
-      name: goal
-      label: What is your goal
-      hint: null
-      type: select_multiple
-      options:
-      - Weight loss
-      - Weight gain
-      - Health improvement
-      - Fitness performance
-      required: false
-    - id: 19
-      name: program_type
-      label: Which program
-      hint: null
-      type: select_multiple
-      options:
-      - Strength
-      - Cardio
-      - Endurance
-      - Other
-      required: false
-    - id: 20
-      name: exercise_frequency_program
-      label: How often do you exercise in a program
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 21
-      name: exercise_intensity
-      label: How intense do you exercise
-      hint: null
-      type: select_multiple
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 22
-      name: exercise_frequency_outside
-      label: How often do you exercise outside
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Rarely
-      required: false
-    - id: 23
-      name: exercise_frequency_indoor
-      label: How often do you exercise indoors
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Rarely
-      required: false
-    - id: 24
-      name: exercise_frequency_weekdays
-      label: How often do you exercise on weekdays
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Rarely
-      required: false
-    - id: 25
-      name: exercise_frequency_weekends
-      label: How often do you exercise on weekends
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Rarely
+      name: additional_notes
+      label: Anything Else We Should Know
+      hint: Share injuries, limitations, or preferences that will help us place you well.
+      type: text
+      options: []
       required: false

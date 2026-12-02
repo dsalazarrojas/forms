@@ -4,109 +4,62 @@ inputSchema:
     title: Thanksgiving Lunch Sign Up
     pages:
     - id: 1
-      name: user_name
-      label: First Name
-      hint: null
-      type: text
+      name: details_header
+      label: -- Your Details --
+      hint: ""
+      type: note
       options: []
       required: false
     - id: 2
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: user_name
+      label: Full Name
+      hint: Enter your full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Confirmation and any event updates are sent here
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: meal_choice
-      label: Meal Choice
-      hint: Select a meal
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: phone_number
+      label: Phone Number
+      hint: Optional, in case we need to reach you about the meal
+      type: text
+      options: []
       required: false
     - id: 5
-      name: meal_choice_options
-      label: Turkey
-      hint: null
-      type: text
+      name: lunch_header
+      label: -- Lunch Details --
+      hint: ""
+      type: note
       options: []
       required: false
     - id: 6
-      name: meal_choice_options
-      label: Ham
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: meal_choice
+      label: Meal Choice
+      hint: Select the meal you would like; pick more than one if you want a variety
+      type: select_multiple
+      options:
+      - Turkey
+      - Ham
+      - Roast Beef
+      - Veggie Burger
+      required: true
     - id: 7
-      name: meal_choice_options
-      label: Roast Beef
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: meal_choice_options
-      label: Veggie Burger
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: number_of_guests
       label: Number of Guests
-      hint: null
+      hint: How many additional guests are joining you, if any
       type: number
       options: []
       required: false
-    - id: 10
+    - id: 8
       name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: event_details
-      label: Event Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: description
-      label: Description
-      hint: null
+      label: Comments or Dietary Notes
+      hint: Allergies, dietary restrictions, or special requests
       type: text
       options: []
       required: false

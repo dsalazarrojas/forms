@@ -1,180 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: remote_employee_offboarding_checklist--administrative_forms
+    title: Remote Employee Offboarding Checklist
     pages:
     - id: 1
-      name: intro_section
-      label: Remote Employee Offboarding Checklist
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: employee_info
-      label: Employee Information
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
       name: employee_name
-      label: employee_name
-      hint: null
+      label: Employee Full Name
+      hint: Legal name of the departing remote employee.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 2
+      name: employee_email
+      label: Employee Work Email
+      hint: Work email address to be deprovisioned.
+      type: email
+      options: []
+      required: true
+    - id: 3
       name: job_title
-      label: job_title
-      hint: null
+      label: Job Title
+      hint: Current title at departure.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: department
+      label: Department
+      hint: Department or team (e.g., Engineering, Support).
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: job_title_change
-      label: Job Title Change
-      hint: null
+      name: manager_name
+      label: Manager Name
+      hint: Direct supervisor handling the offboarding.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: company_name
-      label: company_name
-      hint: null
-      type: text
+      name: last_working_day
+      label: Last Working Day
+      hint: Final scheduled work date for the employee.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: company_name_change
-      label: company_name_change
-      hint: null
-      type: text
-      options: []
+      name: reason_for_departure
+      label: Reason for Departure
+      hint: Select the reason for separation.
+      type: select_one
+      options:
+      - Resignation
+      - End of contract
+      - Termination
+      - Layoff
+      - Retirement
+      - Other
       required: false
     - id: 8
-      name: job_start_date
-      label: Job Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: equipment_return
+      label: Equipment Return Status
+      hint: Check all items that have been returned or scheduled for return.
+      type: select_multiple
+      options:
+      - Laptop returned
+      - Monitor or peripherals returned
+      - Access badge or keys returned
+      - No company equipment issued
+      - Return pending - shipping label sent
+      required: true
     - id: 9
-      name: job_end_date
-      label: Job End Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: account_deprovision
+      label: Account Deprovision Checklist
+      hint: Check systems where access has been revoked or scheduled.
+      type: select_multiple
+      options:
+      - Email and SSO disabled
+      - VPN access revoked
+      - Project tools removed (Slack, Jira, etc.)
+      - Code repository access removed
+      - Financial or HR system access removed
+      required: true
     - id: 10
-      name: reason_for_departure
-      label: reason_for_departure
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: knowledge_transfer
+      label: Knowledge Transfer Completed
+      hint: Has handover documentation and transition meeting been completed?
+      type: select_one
+      options:
+      - 'Yes'
+      - Partial - in progress
+      - No - needs scheduling
+      required: true
     - id: 11
-      name: out_date
-      label: out_date
-      hint: null
-      type: date
+      name: forwarding_address
+      label: Forwarding Contact for Final Documents
+      hint: Personal email or mailing address for W-2, final pay, or references.
+      type: text
       options: []
       required: false
     - id: 12
-      name: last_working_day
-      label: last_working_day
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: last_working_day_note
-      label: last_working_day_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: next_working_day
-      label: next_working_day
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: next_working_day_note
-      label: next_working_day_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: last_working_day_note2
-      label: last_working_day_note2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: last_working_day2
-      label: last_working_day2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: next_working_day2
-      label: next_working_day2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: out_date2
-      label: out_date2
-      hint: null
+      name: exit_interview_date
+      label: Exit Interview Date
+      hint: Date of exit interview if conducted (optional).
       type: date
       options: []
       required: false
-    - id: 20
-      name: last_working_day3
-      label: last_working_day3
-      hint: null
+    - id: 13
+      name: completed_by
+      label: Checklist Completed By
+      hint: Name of HR or manager completing this checklist.
       type: text
       options: []
-      required: false
-    - id: 21
-      name: last_working_day3_note
-      label: last_working_day3_note
-      hint: null
-      type: text
+      required: true
+    - id: 14
+      name: completion_date
+      label: Completion Date
+      hint: Date this offboarding checklist was finished.
+      type: date
       options: []
-      required: false
-    - id: 22
-      name: next_working_day3
-      label: next_working_day3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: next_working_day3_note
-      label: next_working_day3_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: last_working_day4
-      label: last_working_day4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: last_working_day4_note
-      label: last_working_day4_note
-      hint: null
+      required: true
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Any remaining tasks, asset tracking numbers, or follow-up needed.
       type: text
       options: []
       required: false

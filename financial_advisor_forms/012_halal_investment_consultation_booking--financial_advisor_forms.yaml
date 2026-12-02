@@ -4,131 +4,77 @@ inputSchema:
     title: Halal Investment Consultation Booking
     pages:
     - id: 1
-      name: user_details
-      label: User Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: interests
-      label: Interests
-      hint: null
+      name: email
+      label: Email
+      hint: Provide an email for the consultation confirmation and follow-up.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone
+      hint: Provide a phone number so we can confirm your appointment.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: investment_interests
+      label: Investment Interests
+      hint: Select the areas you would like to discuss. Choose all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: preferred_time
-      label: Preferred Time
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: schedule_date
-      label: Schedule Date
-      hint: null
+      - Real Estate
+      - Equities
+      - Sukuk and Islamic Bonds
+      - Commodities
+      - Business and Startups
+      - Retirement Planning
+      required: true
+    - id: 5
+      name: preferred_date
+      label: Preferred Consultation Date
+      hint: Choose the date you would like for your consultation.
       type: date
       options: []
-      required: false
-    - id: 5
-      name: schedule_time
-      label: Schedule Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 6
       name: preferred_time
-      label: Preferred Time
-      hint: null
+      label: Preferred Consultation Time
+      hint: Choose your preferred time slot for the consultation.
+      type: time
+      options: []
+      required: true
+    - id: 7
+      name: financial_advisor
+      label: Preferred Advisor
+      hint: Select a specific advisor if you have one in mind, or choose Any available.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
-      options: []
+      - Any available
+      - Advisor 1
+      - Advisor 2
+      - Advisor 3
       required: false
     - id: 8
       name: additional_comments
       label: Additional Comments
-      hint: null
-      type: note
+      hint: Add any questions or context you want the advisor to know in advance.
+      type: text
       options: []
       required: false
     - id: 9
-      name: client_interests
-      label: Client Interests
-      hint: null
-      type: select_multiple
+      name: consent_to_contact
+      label: Do you consent to be contacted about this consultation?
+      hint: We need your consent before contacting you to schedule the appointment.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 10
-      name: financial_advisor
-      label: Financial Advisor
-      hint: null
-      type: select_one
-      options:
-      - Advisor 1
-      - Advisor 2
-      - Advisor 3
-      - Advisor 4
-      - Advisor 5
-      required: false
-    - id: 11
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: confirm_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: select_one
-      options:
-      - Email 1
-      - Email 2
-      required: false
-    - id: 15
-      name: confirm_phone
-      label: Confirm Phone
-      hint: null
-      type: select_one
-      options:
-      - Phone 1
-      - Phone 2
-      required: false
-    - id: 16
-      name: terms
-      label: Terms of Service
-      hint: Please review our terms of service before proceeding.
-      type: note
-      options: []
-      required: false
+      required: true

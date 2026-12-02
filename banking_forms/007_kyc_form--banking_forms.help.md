@@ -1,39 +1,31 @@
-# kyc_form - Help Guide
+# Know Your Customer (KYC) Form
+
 ## Purpose
-The Know Your Customer (KYC) form is used to collect personal and account information from customers for verification purposes. This form helps us understand your identity and account details to provide you with better service and ensure regulatory compliance.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter your name as it appears on your government-issued ID.
-2. Provide your account number to help us verify your account information.
-3. Select the type of account you hold with us.
-4. Enter your street address (optional, but recommended for verification purposes).
-5. Enter your email address, which will be used for communication and account updates.
-6. Enter your phone number for us to contact you.
-7. Enter your date of birth for age verification purposes.
-8. Upload a scanned copy of your signature for identification purposes.
-9. Enter your ID number (e.g., passport number, ID card number).
-10. Select your nationality.
-11. Enter the number of your identification document (e.g., passport number).
-12. Select the type of ID you possess (e.g., passport, driver's license).
-13. Enter the date you opened your account with us.
-14. Enter the date you have been a customer with us.
-15. Please provide any additional information you would like to share with us (optional).
+This form collects the identity information a financial institution or regulated business needs to verify who a customer is before or during an account relationship. It is completed by the customer themselves. The form gathers the customer's legal name, date of birth, nationality, country of residence, address, contact details, identification document type and number, and optional information such as occupation and source of funds, along with a typed consent statement.
 
-## Field-by-Field Explanation
+## How to Complete
 
-* **Customer Name** (`customer_name`, `text`, required): Enter your full name as it appears on your government-issued ID.
-* **Account Number** (`account_number`, `number`, required): Enter your account number to help us verify your account information.
-* **Account Type** (`account_type`, `select_one`, required): Select the type of account you hold with us.
-* **Street Address** (`street_address`, `text`, optional): Enter your street address for verification purposes.
-* **Customer Email** (`customer_email`, `email`, required): Enter your email address for communication and account updates.
-* **Phone Number** (`customer_phone`, `text`, required): Enter your phone number for us to contact you.
-* **Date of Birth** (`date_of_birth`, `date`, optional): Enter your date of birth for age verification purposes.
-* **Customer Signature** (`customer_signature`, `text`, required): Upload a scanned copy of your signature for identification purposes.
-* **ID Number** (`customer_id_number`, `text`, optional): Enter your ID number (e.g., passport number, ID card number).
-* **Nationality** (`customer_nationality`, `text`, optional): Select your nationality.
-* **ID Document Number** (`customer_document_number`, `text`, optional): Enter the number of your identification document (e.g., passport number).
-* **ID Type** (`id_type`, `select_one`, required): Select the type of ID you possess (e.g., passport, driver's license).
-* **Account Since** (`customer_since`, `date`, optional): Enter the date you opened your account with us.
-* **Account Since** (`account_since`, `date`, optional): Enter the date you have been a customer with us.
-* **Additional Information** (`customer_since`, `note`, optional): Please provide any additional information you would like to share with us.
+Fill the form out with your details exactly as they appear on your government-issued identification — name, date of birth, and address must match. Have your passport, national ID, or driver's license ready, since the document type and number are required. Optional fields such as occupation and source of funds help complete the verification profile but can be left blank if you are not comfortable answering them; the verification team will let you know if anything else is needed.
+
+### Field Guide
+
+- **Full Legal Name** — Your full name exactly as it appears on your government-issued identification. Required.
+- **Date of Birth** — Your date of birth as shown on your identification. Required.
+- **Nationality** — The country or countries whose citizenship you hold.
+- **Country of Residence** — The country where you currently live. Required.
+- **Residential Address** — Your current residential address, including city and postal code. Required.
+- **Email Address** — Used for verification updates and account correspondence. Required.
+- **Phone Number** — A number where you can be reached, with the country code. Required.
+- **Identification Document Type** — The government-issued document you will use for identity verification. Required.
+- **Identification Document Number** — The number printed on that document. Required.
+- **Identification Document Expiry** — The expiry date on the document, if it has one.
+- **Occupation or Employment** — Your current job or occupation, if you are comfortable sharing it.
+- **Source of Funds** — Where the funds used in your relationship will come from.
+- **Date Account Opened** — When you opened your account, if you are an existing customer.
+- **Consent and Signature** — Type your full name to confirm the information is accurate and to consent to identity verification. Required.
+- **Additional Information** — Anything else you would like to add about your identity or circumstances.
+
+## Before publishing
+
+This form gathers sensitive identity data, so the collection, storage, and retention of the responses must be handled by staff who are trained on your organization's privacy and data-protection obligations, with access limited to the verification team and a stated retention period. Completing and submitting this form is only one step of identity verification — it does not by itself satisfy regulatory requirements or guarantee that an account will be opened, and your published instructions should not claim that it does. Make sure your consent and processing language is consistent with the know-your-customer, anti-money-laundering, and data-protection rules that apply in your jurisdiction, and verify that the ID types you list are acceptable for those rules. Ask for no more than you actually need (for example, only request a document number and expiry, never ask for a full card number), and give customers a clear way to correct or withdraw their data.

@@ -6,194 +6,193 @@ inputSchema:
     - id: 1
       name: client_name
       label: Client Name
-      hint: Client Name
+      hint: Enter the client's full legal name as it appears on their ID.
       type: text
       options: []
       required: true
     - id: 2
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: A number where the salon can reach you for appointment reminders and follow-up calls.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: The email address for sending appointment confirmations, receipts, and aftercare notes.
       type: email
       options: []
       required: true
     - id: 4
       name: client_info
-      label: Information about client?
-      hint: null
+      label: Client Information
+      hint: Complete the details below so the salon can prepare a treatment plan for you.
       type: note
       options: []
       required: true
     - id: 5
       name: medical_history
       label: Medical History
-      hint: null
+      hint: This section helps the esthetician decide whether microdermabrasion is suitable for you. Fill in everything that applies.
       type: note
       options: []
       required: true
     - id: 6
       name: skin_type
       label: Skin Type
-      hint: null
+      hint: Select the skin type that best describes your skin today.
       type: select_one
       options:
-      - Acne
+      - Dry
       - Normal
-      - Other
+      - Oily
+      - Combination
+      - Sensitive
       required: true
     - id: 7
       name: skin_concerns
       label: Skin Concerns
-      hint: null
+      hint: Select every concern you would like the treatment to address.
       type: select_multiple
       options:
       - Fine Lines
-      - Pores
+      - Large Pores
       - Acne
-      - Hyper-pigmentation
-      - Aging
+      - Hyperpigmentation
+      - Signs of Aging
       - Rosacea
       required: true
     - id: 8
       name: practice_goals
-      label: Practice Goals
-      hint: What do you want to achieve with the microdermabrasion practice?
+      label: Treatment Goals
+      hint: Describe what you hope to achieve with your microdermabrasion sessions.
       type: text
       options: []
       required: true
     - id: 9
-      name: medical_procedure
-      label: Medical Procedure
-      hint: null
+      name: medical_clearance
+      label: Medical Clearance
+      hint: Let the esthetician know about any medical conditions or procedures that could affect the treatment.
       type: note
       options: []
       required: true
     - id: 10
-      name: microdermabrasion_procedure
-      label: Microdermabrasion Procedure
-      hint: null
+      name: procedure_preferences
+      label: Procedure Preferences
+      hint: Provide any preferences you have about how your microdermabrasion sessions are scheduled.
       type: note
       options: []
       required: true
     - id: 11
       name: next_visit
-      label: Next Visit
-      hint: null
+      label: Preferred Next Visit Date
+      hint: The date you would like to book your next appointment, if you know it yet.
       type: date
       options: []
       required: true
     - id: 12
       name: appointment_time
-      label: Appointment Time
-      hint: null
+      label: Preferred Appointment Time
+      hint: The time of day you would prefer for your next visit.
       type: time
       options: []
       required: true
     - id: 13
       name: client_signature
       label: Client Signature
-      hint: null
-      type: select_one
-      options:
-      - Initial Consultation
-      - Follow Up
+      hint: Type the client's full name to confirm they have read and agreed to the treatment plan.
+      type: text
+      options: []
       required: true
     - id: 14
       name: practitioner_signature
       label: Practitioner Signature
-      hint: null
-      type: select_one
-      options:
-      - Initial Consultation
-      - Follow Up
+      hint: Type the practitioner's full name to confirm they reviewed the intake details and plan.
+      type: text
+      options: []
       required: true
     - id: 15
       name: date_of_birth
       label: Date of Birth
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Unknown
+      hint: The client's birth date, used to keep accurate records and confirm the treatment is appropriate.
+      type: date
+      options: []
       required: true
     - id: 16
       name: medical_condition
       label: Medical Condition
-      hint: null
+      hint: Select any condition that applies. Some conditions can change how your skin responds to treatment.
       type: select_one
       options:
-      - Other
-      - Other
+      - Acne
+      - Rosacea
+      - Eczema
+      - Psoriasis
+      - Diabetes
+      - None of the above
       required: true
     - id: 17
       name: medication
-      label: Medication
-      hint: null
+      label: Prescription Medication
+      hint: Answer Yes if you are currently taking any prescription medication that could affect your skin.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 18
-      name: allergies
-      label: Allergies
-      hint: null
+      name: skin_allergies
+      label: Skin Allergies
+      hint: Answer Yes if you have any known allergies to skincare products or materials.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 19
-      name: medical_procedure
-      label: Medical Procedure
-      hint: null
+      name: recent_skin_procedure
+      label: Recent Skin Procedure
+      hint: Answer Yes if you have had a recent cosmetic or medical skin treatment.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 20
-      name: microdermabrasion_procedure
-      label: Microdermabrasion Procedure
-      hint: null
+      name: prior_microdermabrasion
+      label: Previous Microdermabrasion
+      hint: Answer Yes if you have had microdermabrasion before.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 21
       name: num_sessions
-      label: Number of Sessions
-      hint: null
+      label: Number of Sessions Planned
+      hint: How many microdermabrasion sessions were planned for this client.
       type: number
       options: []
       required: true
     - id: 22
       name: num_procedures
-      label: Number of Procedures
-      hint: null
+      label: Number of Procedures Completed
+      hint: How many sessions the client has already completed so far.
       type: number
       options: []
       required: true
     - id: 23
-      name: num_sessions
-      label: Number of Sessions
-      hint: null
+      name: sessions_remaining
+      label: Sessions Remaining
+      hint: Sessions still left to complete in the current plan.
       type: number
       options: []
       required: true
     - id: 24
       name: total_price
       label: Total Price
-      hint: null
+      hint: The total price, in dollars, agreed for the planned set of sessions.
       type: number
       options: []
       required: true

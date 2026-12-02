@@ -1,37 +1,35 @@
-# youth-entrepreneurship-event-registration - Help Guide
+# Youth Entrepreneurship Event Registration Form - Help Guide
+
 ## Purpose
-This form is for registering participants for a youth entrepreneurship event. It collects information on participant details, contact info, and event-related topics.
+
+This form registers young people for a youth entrepreneurship event such as a workshop, pitch day, or networking session. It is used by participants (and their parents or guardians when the participant is under 18) to provide contact details, background, and practical needs so organisers can confirm places, plan support, and communicate event information.
 
 ## How To Complete This Form
-- Please provide your participant information in the first page.
-- Proceed to provide your contact and address information.
-- Fill in your payment details and event-related information.
-- Provide business-related information, including business owner details.
-- Answer event-specific questions and provide any relevant comments or notes.
+
+1. Enter the **Participant Name** and **Age**, and add a **Parent or Guardian Name** if the participant is under 18.
+2. Provide an **Email Address**, **Phone Number**, **City**, and **School or Organisation** so organisers can reach you.
+3. Share your **Business Idea or Interest** and select your **Entrepreneurship Experience** level.
+4. Add any **Dietary or Accessibility Requirements** and complete the **Emergency Contact** details.
+5. Answer **How You Heard About the Event**, give **Photo and Media Consent**, and confirm **Agreement to Event Terms** before submitting.
 
 ## Field-by-Field Explanation
-* **Participant Info** (`participant_info`, `text`, required: false): Please provide your participant name, age, and other relevant details.
-* **Contact Info** (`contact_info`, `text`, required: false): Enter your name, email, and phone number for contact purposes.
-* **Address** (`address`, `text`, required: false): Enter your address to help us locate you at the event.
-* **Payment Info** (`payment_info`, `text`, required: false): Provide your payment method and details.
-* **Event Info** (`event_info`, `text`, required: false): Enter event-related details such as event date, time, and location.
-* **Business Details** (`business_details`, `text`, required: false): Share your business details, if applicable.
-* **Business Owner** (`business_owner`, `text`, required: false): Enter your business owner's name and contact details.
-* **Business Address** (`business_address`, `text`, required: false): Enter your business address.
-* **Business Phone** (`business_phone`, `text`, required: false): Enter your business phone number.
-* **Business Email** (`business_email`, `text`, required: false): Enter your business email address.
-* **Participant Acceptance** (`participant_acceptance`, `text`, required: false): Confirm your participation in the event.
-* **Participant Contract** (`participant_contract`, `text`, required: false): Review and agree to the participant contract.
-* **Participant Disagreement** (`participant_disagreement`, `text`, required: false): If you disagree with the participant contract, enter your reasons.
-* **Participant Cancellation** (`participant_cancellation`, `text`, required: false): If you need to cancel your participation, enter your reason.
-* **Participant Questions** (`participant_questions`, `text`, required: false): Ask any questions related to your participation.
-* **Event Requirements** (`event_requirements`, `text`, required: false): Review and confirm event requirements.
-* **Event Coordinators** (`event_coordinators`, `text`, required: false): Enter the event coordinators' details.
-* **Event Participants** (`event_participants`, `text`, required: false): Enter the number of event participants.
-* **Event Terms** (`event_terms`, `text`, required: false): Review and agree to the event terms.
-* **Event Disclaimer** (`event_disclaimer`, `text`, required: false): Review and agree to the event disclaimer.
-* **Event Organizer** (`event_organizer`, `text`, required: false): Enter the event organizer's details.
-* **Business Owner Relationship** (`business_owner_relationship`, `text`, required: false): Describe your relationship with the business owner.
-* **Participant Status** (`participant_status`, `text`, required: false): Enter your current participant status.
-* **Participant Comments** (`participant_comments`, `text`, required: false): Enter any comments related to your participation.
-* **Notes** (`notes`, `text`, required: false): Enter any additional notes.
+
+* **Participant Name**: Full name of the young person attending.
+* **Participant Age**: Age on the event date.
+* **Parent or Guardian Name**: Required if the participant is under 18.
+* **Email Address**: Best email for event updates and confirmation.
+* **Phone Number**: Mobile number for day-of-event contact.
+* **City**: City where you live or study.
+* **School or Organisation**: School, university, or youth group you represent, if any.
+* **Business Idea or Interest**: Brief description of your business idea or learning goals.
+* **Entrepreneurship Experience**: Current level of entrepreneurial activity.
+* **Dietary or Accessibility Requirements**: Allergies, dietary needs, or accommodations.
+* **Emergency Contact Name / Emergency Contact Phone**: Someone reachable on the event day.
+* **How Did You Hear About This Event?**: Where you learned about the event.
+* **Photo and Media Consent**: Whether event photos including you may be used for promotion.
+* **Agreement to Event Terms**: Confirmation you have read and agree to the event terms and code of conduct.
+* **Additional Notes or Questions**: Anything else for the organisers.
+
+## Before Publishing
+
+Update the event name, date, venue, and capacity in the published form description so registrants know exactly what they are signing up for — do not publish this generic title without adding your real event details nearby. For participants under 18, require a parent or guardian to co-sign or submit the registration and explain how you will verify consent. Keep the **Photo and Media Consent** as a separate, optional choice that can be withdrawn, and do not bundle it with general terms acceptance. This form is a registration intake only and does not guarantee a place until organisers confirm it. Store youth contact and emergency details securely and restrict access to the event team.

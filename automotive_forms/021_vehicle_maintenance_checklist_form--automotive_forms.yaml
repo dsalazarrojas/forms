@@ -1,67 +1,152 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_maintenance_checklist_form
+    title: Vehicle Maintenance Checklist Form
     pages:
     - id: 1
-      name: vehicle_maintenance_form
-      label: Vehicle Maintenance Form
-      hint: null
-      type: note
+      name: vehicle_owner_name
+      label: Vehicle Owner Name
+      hint: Enter the name of the person responsible for this vehicle.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_year
-      label: vehicle_year
-      hint: null
-      type: number
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter the best phone number to reach you about this maintenance.
+      type: text
       options: []
       required: false
     - id: 3
-      name: vehicle_maintenance_frequency
-      label: maintenance_frequency
-      hint: null
-      type: select_one
-      options:
-      - New
-      - Regular
-      - Annual
-      required: false
+      name: vehicle_make_model
+      label: Vehicle Make and Model
+      hint: 'Example: Toyota Camry, Ford F-150, Honda Civic.'
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: vehicle_maintenance_status
-      label: maintenance_status
-      hint: null
-      type: select_multiple
-      options:
-      - Scheduled
-      - Completed
-      - Due
-      required: false
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Enter the model year as a four-digit number.
+      type: number
+      options: []
+      required: true
     - id: 5
-      name: vehicle_maintenance_tasks
-      label: maintenance_tasks
-      hint: null
+      name: license_plate
+      label: License Plate Number
+      hint: Enter the current license plate number.
       type: text
       options: []
       required: false
     - id: 6
-      name: vehicle_maintenance_repairs
-      label: maintenance_repairs
-      hint: null
+      name: current_mileage
+      label: Current Mileage
+      hint: Enter the odometer reading at the time of this check.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: service_date
+      label: Service Date
+      hint: Select the date this maintenance check was performed.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: maintenance_frequency
+      label: Maintenance Interval
+      hint: Select how often this type of service is due.
+      type: select_one
+      options:
+      - One-Time Service
+      - Monthly
+      - Quarterly
+      - Annual
+      - As Needed
+      required: false
+    - id: 9
+      name: maintenance_status
+      label: Maintenance Status
+      hint: Select the current status of this maintenance item.
+      type: select_one
+      options:
+      - Scheduled
+      - In Progress
+      - Completed
+      - Overdue
+      required: true
+    - id: 10
+      name: fluid_levels
+      label: Fluid Levels Checked
+      hint: Oil, coolant, brake fluid, and windshield washer checked?
+      type: select_one
+      options:
+      - Pass
+      - Needs Attention
+      - Not Applicable
+      required: true
+    - id: 11
+      name: tire_condition
+      label: Tire Condition and Pressure
+      hint: Tread depth and tire pressure checked?
+      type: select_one
+      options:
+      - Pass
+      - Needs Attention
+      - Not Applicable
+      required: true
+    - id: 12
+      name: brake_condition
+      label: Brake System Condition
+      hint: Pads, rotors, and brake fluid checked?
+      type: select_one
+      options:
+      - Pass
+      - Needs Attention
+      - Not Applicable
+      required: true
+    - id: 13
+      name: battery_condition
+      label: Battery and Electrical Condition
+      hint: Battery, lights, and warning indicators checked?
+      type: select_one
+      options:
+      - Pass
+      - Needs Attention
+      - Not Applicable
+      required: false
+    - id: 14
+      name: repairs_needed
+      label: Repairs or Issues Found
+      hint: Describe any issues found and repairs recommended or completed.
       type: text
       options: []
       required: false
-    - id: 7
-      name: vehicle_maintenance_cost
-      label: maintenance_cost
-      hint: null
+    - id: 15
+      name: maintenance_cost
+      label: Estimated or Actual Cost
+      hint: Enter the cost for parts and labor, if known.
       type: number
       options: []
       required: false
-    - id: 8
-      name: vehicle_maintenance_description
-      label: maintenance_description
-      hint: null
-      type: note
+    - id: 16
+      name: next_service_date
+      label: Next Service Due Date
+      hint: Select the date the next maintenance is due.
+      type: date
+      options: []
+      required: false
+    - id: 17
+      name: technician_signature
+      label: Technician or Inspector Name
+      hint: Enter the name of the person who performed this inspection.
+      type: text
+      options: []
+      required: true
+    - id: 18
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other observations or reminders for the next service.
+      type: text
       options: []
       required: false

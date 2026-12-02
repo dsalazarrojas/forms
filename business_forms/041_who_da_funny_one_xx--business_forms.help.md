@@ -1,58 +1,45 @@
-# who_da_funny_one_xx - Help Guide
+# Office Funniest Colleague Nomination Form
+
 ## Purpose
-This form is designed to collect various types of information from users, including personal details, temporal information, and user preferences.
+
+This form collects nominations for a lighthearted workplace culture award recognizing the colleague who brings the most humor to work. It is used by employees to nominate a coworker, describe a specific funny moment or ongoing trait, and categorize the type of humor. Organizers use the responses to shortlist nominees and plan a team celebration.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your **First Name**, **Last Name**, and **Email** fields with your corresponding information.
-2. If applicable, provide your **Phone** number for contact purposes.
-3. If you have a **Note**, feel free to type it in.
-4. Enter your **Birthday**, if you wish to share that information.
-5. Select a date for your **Date of Visit**, if relevant.
-6. Choose a **Time** slot for your visit, if applicable.
-7. Select one option from the **Select One** field.
-8. Select multiple options from the **Select Multiple** field, if applicable.
-9. Enter a decimal value in the **Decimal** field.
-10. Enter an integer value in the **Integer** field.
-11. Type in the **Text Area** field for any additional comments or notes.
-12. Select whether you are **Yes** or **No** for the **Checkbox** field.
-13. Select whether you are **Yes** or **No** for the **Radio** field.
-14. Enter your thoughts in the **Text** field.
-15. Enter a date and time in the **Date Time** field, if applicable.
-16. Select multiple options from the **Select Multiple 2** field, if applicable.
-17. Select one option from the **Select One 2** field.
-18. Enter a decimal value in the **Decimal 2** field.
-19. Enter an integer value in the **Integer 2** field.
-20. Type in the **Text Area 2** field for additional comments or notes.
-21. Select whether you are **Yes** or **No** for the **Checkbox 2** field.
-22. Select whether you are **Yes** or **No** for the **Radio 2** field.
-23. Enter your thoughts in the **Text 2** field.
+1. Enter your own first name, last name, work email, and department.
+2. Enter the first and last name of the colleague you are nominating and their department if you know it.
+3. Choose the award category that best fits their humor.
+4. Describe what made them funny with a concrete example in the text box.
+5. Optionally add when the moment happened and your working relationship to the nominee.
+6. Tell us whether we may share your story at the event and add any final comments.
 
 ## Field-by-Field Explanation
 
-* **First Name** (1, text, required): Enter your first name.
-* **Last Name** (2, text, required): Enter your last name.
-* **Email** (3, email, required): Enter your email address.
-* **Phone** (4, text, optional): If you want to provide your phone number for contact purposes.
-* **Note** (5, text, optional): Type in any additional comments or notes.
-* **Birthday** (6, date, optional): Enter your birthday, if applicable.
-* **Date of Visit** (7, date, optional): Select a date for your visit, if relevant.
-* **Time** (8, time, optional): Choose a time slot for your visit, if applicable.
-* **Select One** (9, select_one, required): Select one option from the dropdown list.
-* **Select Multiple** (10, select_multiple, optional): Select multiple options from the dropdown list, if applicable.
-* **Decimal** (11, number, required): Enter a decimal value.
-* **Integer** (12, number, required): Enter an integer value.
-* **Text Area** (13, text, required): Type in any additional comments or notes.
-* **Checkbox** (14, select_multiple, required): Select whether you are **Yes** or **No**.
-* **Radio** (15, select_one, required): Select whether you are **Yes** or **No**.
-* **Text** (16, text, required): Enter your thoughts or comments.
-* **Date Time** (17, text, optional): Enter a date and time, if applicable.
-* **Select Multiple 2** (18, select_multiple, optional): Select multiple options from the dropdown list, if applicable.
-* **Select One 2** (19, select_one, required): Select one option from the dropdown list.
-* **Integer 2** (20, number, required): Enter an integer value.
-* **Decimal 2** (21, number, required): Enter a decimal value.
-* **Text Area 2** (22, text, required): Type in additional comments or notes.
-* **Checkbox 2** (23, select_multiple, required): Select whether you are **Yes** or **No**.
-* **Radio 2** (24, select_one, required): Select whether you are **Yes** or **No**.
-* **Text 2** (25, text, optional): Enter your thoughts or comments.
+* **Your First Name** — Enter your first name as the nominator. Required.
+* **Your Last Name** — Enter your last name. Required.
+* **Your Work Email** — Your work email for follow-up about the nomination. Required.
+* **Your Department** — Select the department you work in. Required.
+* **Nominee First Name** — First name of the colleague you are nominating. Required.
+* **Nominee Last Name** — Last name of the colleague you are nominating. Required.
+* **Nominee Department** — Department the nominee works in, if known. Optional.
+* **Award Category** — Choose one category (e.g., Best Storyteller, Quickest Wit, Best Impression). Required.
+* **What Made Them Funny?** — A short description of a specific moment or trait that shows their humor. Be concrete and keep it workplace-appropriate. Required.
+* **Date of Moment** — When the moment happened; leave blank for ongoing traits. Optional, date.
+* **Your Relationship to the Nominee** — How you work together. Optional.
+* **Phone Number** — Optional contact number if you are willing to be reached about the nomination.
+* **May We Share Your Story at the Event?** — Permission level for sharing your description if the nominee is shortlisted. Required.
+* **Additional Comments** — Any extra context for the judges. Optional.
+
+## Before publishing
+
+* **Keep it kind and inclusive:** Remind nominators that descriptions must be workplace-appropriate and must not single out protected characteristics, embarrass someone, or repeat a prank that could be seen as harassment. Reserve the right to omit any submission that does not meet that bar.
+* **This is a culture activity, not a formal HR award:** Do not describe it as an official performance honor, bonus determinant, or compliance-related recognition.
+* **Consent and privacy:** Only share a nominator's name or story at the stated permission level. Store nominations where only organizers can see them and delete them after the event if you do not have a retention policy.
+* **Customize before use:** Replace the department list and the six award categories with the ones your organization actually uses, and confirm the event date and judging process so the form description matches reality.
+* **No sensitive data:** Do not ask for or store medical, financial, or government ID information in this form.
+
+## Tips
+
+* One nomination per submission — submit again if you want to nominate a second colleague.
+* Focus on a single vivid example rather than general praise; judges compare concrete stories.
+* If you choose "Best Office Prank (Harmless)," confirm the prank was consensual and left no damage.

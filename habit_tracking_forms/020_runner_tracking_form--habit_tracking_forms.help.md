@@ -1,32 +1,35 @@
-This form is used to track a runner's activity, collecting information about the date, location, distance, type, and other details of a run. The form should be completed for every run, walk, or other form of physical activity. Please ensure that you are using this form correctly by following the instructions below.
-
 # Runner Tracking Form - Help Guide
+
 ## Purpose
-This form is used to track a runner's activity, collecting information about the date, location, distance, type, and other details of a run. The form should be completed for every run, walk, or other form of physical activity.
+Runners (and walkers or cyclists) use this form to log each training session, capturing the date, location, distance, duration, and how hard the effort felt. Coaches and running groups use the logged entries to spot progress, plan mileage, and keep one record of everyone's training. It collects identifying contact details so each entry can be tied back to the runner who submitted it.
 
 ## How To Complete This Form
-To complete this form, follow the instructions below:
-
-1. Enter the date of your run in the `run_date` field. This will record the date of your physical activity.
-2. In the `runner_location` field, enter the location where your run took place.
-3. In the `run_distance` field, enter the distance you covered during your run. This can be a whole number value (e.g., 5, 10, 20).
-4. Select the type of physical activity you performed by choosing from the options "Run", "Walk", or "Cycle".
-5. Optionally, add any notes about your run in the `run_notes` field.
-6. Enter any additional notes about the run in the `notes` field.
-7. If you have a phone number, enter it in the `runner_phone` field for future reference.
-8. Enter your email address in the `runner_email` field, this will help us contact you if we need more information.
-9. If you have a specific tool assigned to you for tracking, enter it in the `assigned_tool` field.
-10. Finally, enter any unique identifier for the form in the `form_ids` field.
+1. Enter your first and last name and the email address tied to your tracking profile.
+2. Pick the date (and optionally the start time) of the session.
+3. Name the location and select the activity type.
+4. Enter the distance and choose the unit (kilometers or miles), then add the duration in minutes if you track it.
+5. Rate the perceived effort of the session.
+6. Add any notes and your optional phone or shoe details, then submit.
 
 ## Field-by-Field Explanation
-* **run_date** (Date): Enter the date of your run.
-* **runner_location** (Text): Enter the location where your run took place.
-* **run_distance** (Number): Enter the distance you covered during your run.
-* **run_type** (Select One): Select the type of physical activity you performed (Run, Walk, or Cycle).
-* **run_notes** (Text): Optionally, add any notes about your run.
-* **notes** (Text): Enter any additional notes about the run.
-* **runner_phone** (Text): Enter your phone number for future reference.
-* **runner_email** (Email): Enter your email address for future reference.
-* **assigned_tool** (Text): If you have a specific tool assigned to you for tracking, enter it here.
-* **form_ids** (Text): Enter any unique identifier for the form.
-* **form_version** (Text): This field is not used in the current form configuration, but it may be used in future updates.
+* **Runner First Name**: Your first name. Optional.
+* **Runner Last Name**: Your family name. Required.
+* **Run Date**: The date of this run or workout. Required.
+* **Run Start Time**: The time you started. Optional.
+* **Run Location**: Where the session happened, e.g. "Riverside Trail". Optional.
+* **Activity Type**: Run, Walk, Cycle, Stairs or intervals, or Other. Required.
+* **Distance Covered**: The distance for this session. Required (pair with the unit below).
+* **Distance Unit**: Whether the distance is in kilometers or miles. Required.
+* **Duration (Minutes)**: Total time in minutes, e.g. 30. Optional.
+* **Perceived Effort**: How hard the session felt, from Very easy to Very hard. Required.
+* **Run Notes**: Weather, route, or anything noteworthy. Optional.
+* **Runner Phone Number**: Only needed if your coach or group will contact you about this entry. Optional.
+* **Runner Email**: Connects this entry to your tracking profile. Required.
+* **Shoes or Equipment Used**: Optional — useful for tracking mileage on a specific pair of shoes.
+
+## Before Publishing
+- **Decide how distance and duration are measured.** The distance number needs the unit field (kilometers vs. miles) to be meaningful, so keep the two fields together and state in your instructions whether you expect whole numbers or decimals (e.g. 5 or 5.2).
+- **Contact details are for identification, not marketing.** The email is required to tie entries to a runner; say so in your privacy notice and do not use runner emails or phones for anything unrelated without separate consent.
+- **Confirm who reviews the log.** Designate who sees submitted entries and how long the records are kept, since effort ratings and location data can be personal information.
+- **Optional fields should stay optional.** Everything about the run is required only for distance, date, activity type, and effort; shoe, phone, and notes fields are voluntary so less-formal runners are not forced to give more than they want.
+- **Health-adjacent caution.** Perceived effort is a personal self-rating, not a medical or training assessment. Do not present the form as a way to determine fitness, safety to run, or any medical outcome.

@@ -12,110 +12,114 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_credit_card_request_form
+    title: Corporate Credit Card Request Form
     pages:
     - id: 1
-      name: company
-      label: Company
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter your employer's legal name as it should appear on the card account.
       type: text
       options: []
       required: true
     - id: 2
-      name: employee_name
-      label: Employee
-      hint: null
+      name: employee_full_name
+      label: Employee Full Name
+      hint: Enter the full legal name of the employee who will hold the card.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: position
-      label: Position
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter the employee's current job title or role.
       type: text
       options: []
       required: true
     - id: 4
       name: department
       label: Department
-      hint: null
+      hint: Select or enter the department that will own the card's budget.
       type: text
       options: []
       required: true
     - id: 5
-      name: credit_card_type
-      label: Credit Card Type
-      hint: null
-      type: select_one
-      options:
-      - Visa
-      - Mastercard
-      - Amex
-      - Discover
+      name: employee_email
+      label: Employee Email
+      hint: Enter the employee's work email for approval notifications and card correspondence.
+      type: email
+      options: []
       required: true
     - id: 6
-      name: credit_card_number
-      label: Credit Card Number
-      hint: null
+      name: manager_name
+      label: Approving Manager Name
+      hint: Enter the name of the manager who authorizes this request.
       type: text
       options: []
       required: true
     - id: 7
-      name: cvv
-      label: CVV
-      hint: null
-      type: text
-      options: []
+      name: requested_card_type
+      label: Requested Card Type
+      hint: Choose the card network your organization prefers for this account.
+      type: select_one
+      options:
+      - Visa
+      - Mastercard
+      - American Express
       required: true
     - id: 8
-      name: employee_email
-      label: Employee Email
-      hint: null
-      type: email
+      name: requested_credit_limit
+      label: Requested Credit Limit
+      hint: Enter the monthly credit limit you are requesting, in whole dollars.
+      type: number
       options: []
       required: true
     - id: 9
-      name: date_of_last_request
-      label: Date of last Request
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: last_request_approved_date
-      label: Last Request Approved Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: last_request_denied_date
-      label: Last Request Denied Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: last_request_denied_reason
-      label: Last Request Denied Reason
-      hint: null
+      name: business_purpose
+      label: Business Purpose for Card
+      hint: Briefly describe what the card will be used for, for example travel, office supplies, or client entertainment.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: last_request_status
-      label: Last Request Status
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 10
+      name: justification
+      label: Justification and Expected Monthly Spend
+      hint: Explain why a corporate card is needed and estimate your average monthly spend.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: has_had_corporate_card_before
+      label: Have You Held a Corporate Card Before?
+      hint: Select whether you have previously been issued a corporate card by this organization.
+      type: select_one
       options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 12
+      name: previous_card_status
+      label: Previous Card Request Status
+      hint: If you had a prior card request, select its most recent status.
+      type: select_one
+      options:
+      - Not applicable
       - Pending
       - Approved
       - Denied
       required: false
+    - id: 13
+      name: acknowledgment
+      label: Policy Acknowledgment
+      hint: Confirm that you have read the corporate card policy and agree to use the card for authorized business expenses only.
+      type: select_one
+      options:
+      - I acknowledge and agree
+      - I do not agree
+      required: true
     - id: 14
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any extra context for the reviewer, such as urgency or special handling instructions.
+      type: text
       options: []
       required: false

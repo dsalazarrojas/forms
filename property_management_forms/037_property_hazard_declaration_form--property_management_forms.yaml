@@ -16,99 +16,107 @@ inputSchema:
     pages:
     - id: 1
       name: property_hazard_declaration
-      label: hazard_declaration
-      hint: null
+      label: Property Hazard Declaration
+      hint: Provide a short overall statement of the hazard you are reporting on this property.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: property_hazard_description
-      label: hazard_description
-      hint: null
+      label: Hazard Description
+      hint: Describe the hazard in detail, including what it is, where it is, and how it could affect people using the property.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: hazard_type
-      label: hazard_type
-      hint: null
+      label: Hazard Type
+      hint: Choose the category that best describes the hazard.
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      required: false
+      - Structural
+      - Electrical
+      - Fire
+      - Water
+      - Chemical
+      - Other
+      required: true
     - id: 4
       name: potential_hazards
-      label: potential_hazards
-      hint: null
+      label: Potential Hazards
+      hint: Select all the risks this hazard could create for people on the property.
       type: select_multiple
       options:
       - Fall from heights
       - Electrocution
       - Fire
-      - Water
-      required: false
+      - Water damage
+      - Mold
+      - Other
+      required: true
     - id: 5
       name: reporting_date
-      label: reporting_date
-      hint: YYYY-MM-DD
+      label: Reporting Date
+      hint: The date you are submitting this declaration.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: reporting_time
-      label: reporting_time
-      hint: null
+      label: Reporting Time
+      hint: The time of day you are submitting this declaration, if known.
       type: time
       options: []
       required: false
     - id: 7
       name: reporting_location
-      label: reporting_location
-      hint: null
+      label: Hazard Location
+      hint: Where on the property the hazard is located, for example the basement, the rear staircase, or the parking area.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: hazard_level
-      label: hazard_level
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Hazard Level
+      hint: How serious you consider the hazard. High means it could cause serious injury or damage if not addressed quickly.
+      type: select_one
+      options:
+      - High
+      - Medium
+      - Low
+      required: true
     - id: 9
       name: reporting_person
-      label: reporting_person
-      hint: null
+      label: Reported By
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: reporting_person_job_title
-      label: reporting_person_job_title
-      hint: null
+      label: Job Title
+      hint: Your job title, for example property manager or maintenance technician.
       type: text
       options: []
       required: false
     - id: 11
       name: reporting_person_contact
-      label: reporting_person_contact
-      hint: null
+      label: Contact Details
+      hint: A phone number or email where you can be reached about this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: hazard_control_measures
-      label: hazard_control_measures
-      hint: null
+      label: Control Measures in Place
+      hint: Describe any temporary controls already in place, such as barriers, warning signs, or shutting off the affected area.
       type: text
       options: []
       required: false
     - id: 13
       name: comments
-      label: comments
-      hint: null
+      label: Comments
+      hint: Any other information that may help the property manager respond to this declaration.
       type: text
       options: []
       required: false

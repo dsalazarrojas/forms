@@ -1,118 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: judgment_review_request_form
+    title: Judgment Review Request Form
     pages:
     - id: 1
-      name: case_number
-      label: Case Number
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full legal name as it appears in the case.
       type: text
       options: []
       required: true
     - id: 2
-      name: reviewer_name
-      label: Reviewer Name
-      hint: null
-      type: text
+      name: requester_email
+      label: Contact Email
+      hint: Enter a valid email address where we can send updates about your request.
+      type: email
       options: []
       required: true
     - id: 3
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
+      name: case_number
+      label: Case Number
+      hint: Enter the case or docket number assigned to the judgment.
+      type: text
       options: []
       required: true
     - id: 4
+      name: issuing_body
+      label: Court or Body That Issued the Judgment
+      hint: Enter the name of the court or authority that issued the judgment you want reviewed.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: judgment_date
+      label: Judgment Date
+      hint: Enter the date the judgment was issued.
+      type: date
+      options: []
+      required: true
+    - id: 6
       name: request_type
-      label: Request Type
-      hint: null
+      label: Type of Review Request
+      hint: Choose the kind of review you are requesting.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
+      - Full review
+      - Reconsideration
+      - Clarification
+      - Other
+      required: true
+    - id: 7
       name: reason_for_review
       label: Reason for Review
-      hint: null
+      hint: Explain why you are requesting a review, including the specific points you believe were in error.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: request_date
-      label: Request Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: review_status
-      label: Review Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
+      required: true
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
+      name: desired_outcome
+      label: Desired Outcome
+      hint: Describe the outcome you are seeking from the review, if you know it.
       type: text
       options: []
-      required: true
+      required: false
     - id: 9
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      name: supporting_document_link
+      label: Supporting Document Link
+      hint: Paste a link to any supporting documents. Only include material relevant to the review.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: submitted_to
-      label: Submitted To
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: review_request_id
-      label: Review Request ID
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: submitted_on
-      label: Submitted On
-      hint: null
+      name: request_date
+      label: Date of Request
+      hint: Enter the date you are submitting this request.
       type: date
       options: []
       required: true
-    - id: 13
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: review_status_updated
-      label: Review Status Updated
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 15
-      name: review_request_updated
-      label: Review Request Updated
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false

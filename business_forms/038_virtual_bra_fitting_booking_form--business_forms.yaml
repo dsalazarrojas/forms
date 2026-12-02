@@ -1,81 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: virtual_bra_fitting_booking_form
+    title: Virtual Bra Fitting Booking Form
     pages:
     - id: 1
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Full Name
+      hint: Enter your full name as you would like your fitter to address you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will send your booking confirmation and video link to this address.
       type: email
       options: []
       required: true
     - id: 3
       name: customer_phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional — for appointment reminders or rescheduling.
       type: text
       options: []
       required: false
     - id: 4
-      name: available_time
-      label: Available Time
-      hint: null
+      name: preferred_language
+      label: Preferred Language
+      hint: Choose the language you would like your fitting conducted in.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - English
+      - Spanish
+      - French
+      - Other
+      required: false
     - id: 5
-      name: stylist_info
-      label: Stylist Info
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: current_size
+      label: Current Bra Size
+      hint: If known, e.g. 34C. Leave blank if unsure — your fitter will help you measure.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: date
-      label: Date
-      hint: null
+      name: preferred_date
+      label: Preferred Date
+      hint: Select your first-choice date for the virtual fitting.
       type: date
       options: []
       required: true
     - id: 7
-      name: time
-      label: Time
-      hint: null
+      name: preferred_time
+      label: Preferred Time
+      hint: Select your preferred start time. Include your time zone if outside the studio's default.
       type: time
       options: []
       required: true
     - id: 8
-      name: booking_type
-      label: Booking Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: alternate_date_time
+      label: Alternate Date and Time
+      hint: Optional second choice if your first preference is unavailable.
+      type: text
       options: []
       required: false
+    - id: 9
+      name: fitting_focus
+      label: Fitting Focus
+      hint: What would you like help with during this session?
+      type: select_one
+      options:
+      - Everyday bra fitting
+      - Sports bra fitting
+      - Maternity or nursing bra fitting
+      - Post-surgery fitting
+      - General size check
+      required: true
     - id: 10
-      name: confirm
-      label: Confirm
-      hint: null
-      type: number
+      name: video_platform_preference
+      label: Video Platform Preference
+      hint: Choose how you would like to connect with your fitter.
+      type: select_one
+      options:
+      - Zoom
+      - Google Meet
+      - FaceTime
+      - No preference
+      required: false
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Share anything else your fitter should know, such as fit concerns or accessibility needs.
+      type: text
       options: []
+      required: false
+    - id: 12
+      name: consent_acknowledgment
+      label: I Understand This Is a Virtual Fitting
+      hint: Confirm you understand measurements are estimated remotely and an in-person fitting may give different results.
+      type: select_one
+      options:
+      - Yes, I understand
       required: true

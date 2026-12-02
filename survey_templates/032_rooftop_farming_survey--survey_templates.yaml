@@ -1,55 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: rooftop_farming_survey
+    title: Rooftop Farming Interest Survey
     pages:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: This survey helps us understand whether residents would support turning rooftop space into a food-growing garden.
       type: note
       options: []
       required: false
     - id: 2
-      name: grower_experience
-      label: grower_experience
-      hint: null
+      name: gardening_experience
+      label: Do you have experience growing food?
+      hint: Select Yes if you have grown vegetables or herbs before, at home or elsewhere.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 3
-      name: farming_methods
-      label: farming_methods
-      hint: null
-      type: select_multiple
+      name: rooftop_access
+      label: Do you have access to a rooftop?
+      hint: Tell us whether you could reach a rooftop garden in your building or neighborhood.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - Not sure
+      required: true
     - id: 4
-      name: challenges_and_benefits
-      label: challenges_and_benefits
-      hint: null
+      name: interest_level
+      label: How interested are you in rooftop farming?
+      hint: Choose the option that best matches your level of interest.
+      type: select_one
+      options:
+      - Very interested
+      - Somewhat interested
+      - Not interested
+      required: true
+    - id: 5
+      name: farming_methods
+      label: Which growing methods interest you?
+      hint: Select all that you would like to learn about or try.
+      type: select_multiple
+      options:
+      - Container gardening
+      - Raised beds
+      - Hydroponics
+      - Vertical towers
+      - Traditional soil beds
+      required: true
+    - id: 6
+      name: expected_challenges
+      label: What challenges do you expect?
+      hint: Optional. Mention things like weather, watering access, or maintenance time.
       type: text
       options: []
       required: false
-    - id: 5
-      name: research_programs
-      label: research_programs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: community_programs
-      label: community_programs
-      hint: null
+    - id: 7
+      name: participation
+      label: Would you join a rooftop community garden?
+      hint: Select how likely you would be to participate if one were started.
       type: select_one
       options:
       - 'Yes'
+      - Maybe
       - 'No'
+      required: true
+    - id: 8
+      name: contact_email
+      label: Email
+      hint: Optional. Add your email if you would like updates about rooftop farming plans.
+      type: email
+      options: []
       required: false

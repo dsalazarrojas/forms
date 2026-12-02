@@ -1,104 +1,57 @@
 inputSchema:
   type: object
   properties:
-    title: relationship_status_survey
+    title: Relationship Status Survey
     pages:
     - id: 1
       name: relationship_status
       label: How would you describe your current relationship status?
-      hint: null
-      type: text
-      options: []
-      required: false
+      hint: Choose the option that best describes you right now.
+      type: select_one
+      options:
+      - Single
+      - In a relationship
+      - Engaged
+      - Married
+      - Divorced
+      - Widowed
+      - Other
+      required: true
     - id: 2
-      name: length_of_time
-      label: How long have you been with your partner?
-      hint: Years or months
+      name: relationship_length
+      label: How long have you been with your current partner?
+      hint: Answer in months. Skip if you are not currently in a relationship.
       type: number
       options: []
       required: false
     - id: 3
-      name: frequency_of_cuddles
-      label: How many cuddles do you share with your partner?
-      hint: Number of times per day
-      type: number
-      options: []
+      name: relationship_type
+      label: What kind of relationship do you have with your partner?
+      hint: Choose the closest description of your relationship with this person.
+      type: select_one
+      options:
+      - Romantic partnership
+      - Friendship
+      - Family
+      - Business
       required: false
     - id: 4
-      name: favorite_cuddle
-      label: What's your favorite type of cuddle?
-      hint: null
+      name: relationship_stage
+      label: What stage is your relationship in?
+      hint: Choose the stage that describes where your relationship is today.
       type: select_one
       options:
-      - Cuddle on the couch
-      - Cuddle in the kitchen
-      - Cuddle in bed
+      - Just started
+      - Dating
+      - Engaged
+      - Married
+      - In an open relationship
+      - Other
       required: false
     - id: 5
-      name: partner_name
-      label: What is your partner's name?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: partner_age
-      label: What is your partner's age?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: partner_income_range
-      label: What is your partner's annual income range?
-      hint: null
-      type: select_multiple
-      options:
-      - Under 20k
-      - 20-30k
-      - 30-40k
-      - 40-50k
-      - Over 50k
-      required: false
-    - id: 8
-      name: own_children
-      label: Do you have kids?
-      hint: Yes or no
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Not applicable
-      required: false
-    - id: 9
-      name: family_structure
-      label: What's your family structure?
-      hint: null
-      type: select_multiple
-      options:
-      - Married
-      - Divorced
-      - Separated
-      - Widow(er)
-      - Other
-      required: false
-    - id: 10
-      name: partner_education
-      label: What is your partner's education level?
-      hint: null
-      type: select_multiple
-      options:
-      - Elementary
-      - High school
-      - Bachelor's degree
-      - Master's degree
-      - Some college
-      - Other
-      required: false
-    - id: 11
       name: relationship_satisfaction
       label: How satisfied are you with your relationship?
-      hint: null
+      hint: Answer based on how things have been going overall.
       type: select_one
       options:
       - Very satisfied
@@ -107,48 +60,28 @@ inputSchema:
       - Somewhat dissatisfied
       - Very dissatisfied
       required: false
-    - id: 12
-      name: relationship_quality
-      label: What kind of relationship do you have with your partner?
-      hint: null
-      type: select_one
-      options:
-      - Romantic
-      - Friendship
-      - Family
-      - Business
+    - id: 6
+      name: trust_level
+      label: What is your level of trust with your partner?
+      hint: Rate from 1 (very low trust) to 10 (very high trust).
+      type: number
+      options: []
       required: false
-    - id: 13
+    - id: 7
       name: communication_style
-      label: What's your preferred communication style with your partner?
-      hint: null
+      label: What is your preferred communication style with your partner?
+      hint: Choose how you most like to talk through things.
       type: select_one
       options:
       - Direct
       - Indirect
       - Avoidant
+      - Open
       required: false
-    - id: 14
-      name: trust_level
-      label: What's your level of trust with your partner?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: conflict_resolution
-      label: How do you usually resolve conflicts with your partner?
-      hint: null
-      type: select_one
-      options:
-      - Together
-      - Alone
-      - Not often
-      required: false
-    - id: 16
+    - id: 8
       name: conflict_frequency
-      label: How frequent are conflicts in your relationship?
-      hint: null
+      label: How often do you and your partner disagree or have conflicts?
+      hint: Think about the past few months when answering.
       type: select_one
       options:
       - Often
@@ -156,111 +89,164 @@ inputSchema:
       - Rarely
       - Never
       required: false
-    - id: 17
-      name: love_language
-      label: What is your love language?
-      hint: null
-      type: select_multiple
-      options:
-      - Words of Affirmation
-      - Quality time
-      - Gifts
-      - Acts of Service
-      - Physical touch
-      - Other
-      required: false
-    - id: 18
-      name: relationship_goals
-      label: What are your relationship goals?
-      hint: null
-      type: select_multiple
-      options:
-      - Short term
-      - Long term
-      - Marriage
-      - Co-habitation
-      - Other
-      required: false
-    - id: 19
-      name: partner_goals
-      label: What are your partner's relationship goals?
-      hint: null
-      type: select_multiple
-      options:
-      - Short term
-      - Long term
-      - Marriage
-      - Co-habitation
-      - Other
-      required: false
-    - id: 20
-      name: relationship_type
-      label: What type of relationship do you have with your partner?
-      hint: null
+    - id: 9
+      name: conflict_resolution
+      label: How do you usually resolve conflicts with your partner?
+      hint: Choose the option that comes closest to what usually happens.
       type: select_one
       options:
-      - Romantic partnership
-      - Friendship
-      - Family
+      - Together
+      - On my own
+      - We do not usually resolve them
+      - Other
       required: false
-    - id: 21
+    - id: 10
       name: conflict_cause
-      label: What causes conflicts in your relationship?
-      hint: null
+      label: What usually causes disagreements in your relationship?
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Communication
       - Intimacy
-      - Financial issues
+      - Money
+      - Household tasks
+      - Family
       - Other
       required: false
-    - id: 22
-      name: relationship_stage
-      label: What stage is your relationship in?
-      hint: null
+    - id: 11
+      name: love_language
+      label: What are your love languages?
+      hint: Select all that feel most important to you.
+      type: select_multiple
+      options:
+      - Words of affirmation
+      - Quality time
+      - Gifts
+      - Acts of service
+      - Physical touch
+      - Other
+      required: false
+    - id: 12
+      name: relationship_goals
+      label: What are your goals for this relationship?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Short term
+      - Long term
+      - Marriage
+      - Living together
+      - Other
+      required: false
+    - id: 13
+      name: partner_goals
+      label: What do you think your partner's goals are for this relationship?
+      hint: Select all that you believe apply to your partner.
+      type: select_multiple
+      options:
+      - Short term
+      - Long term
+      - Marriage
+      - Living together
+      - Other
+      required: false
+    - id: 14
+      name: kids
+      label: Do you have children?
+      hint: Answer No or Yes.
       type: select_one
       options:
-      - Just started
-      - Dating
-      - Engaged
-      - Married
-      - In open relationship
+      - 'No'
+      - 'Yes'
+      required: false
+    - id: 15
+      name: partner_name
+      label: What is your partner's first name?
+      hint: Optional — use initials if you prefer not to share a name.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: partner_age
+      label: What is your partner's age?
+      hint: Optional. Answer in years.
+      type: number
+      options: []
+      required: false
+    - id: 17
+      name: partner_income_range
+      label: What is your partner's annual income range?
+      hint: Optional. Choose the range that applies.
+      type: select_one
+      options:
+      - Under $20k
+      - $20k-$30k
+      - $30k-$40k
+      - $40k-$50k
+      - Over $50k
+      - Prefer not to say
+      required: false
+    - id: 18
+      name: partner_education
+      label: What is your partner's highest education level?
+      hint: Optional. Choose the highest level completed.
+      type: select_one
+      options:
+      - Elementary school
+      - High school
+      - Some college
+      - Bachelor's degree
+      - Master's degree
       - Other
       required: false
-    - id: 23
+    - id: 19
       name: partner_work
       label: What kind of work does your partner do?
-      hint: null
-      type: select_multiple
+      hint: Optional. Choose the closest description of their main occupation.
+      type: select_one
       options:
       - Office job
       - Entrepreneur
       - Freelancer
       - Student
+      - Retired
       - Other
       required: false
-    - id: 24
+    - id: 20
       name: partner_interest
       label: What are your partner's interests?
-      hint: null
+      hint: Optional. Select all that apply.
       type: select_multiple
       options:
       - Hiking
       - Reading
       - Traveling
       - Music
+      - Sports
       - Other
       required: false
-    - id: 25
-      name: partner_education
-      label: What is your partner's education level?
-      hint: null
-      type: select_multiple
+    - id: 21
+      name: cuddles_frequency
+      label: On an average day, how many times do you cuddle or show physical affection with your partner?
+      hint: Enter a rough daily average, or skip if not applicable.
+      type: number
+      options: []
+      required: false
+    - id: 22
+      name: favorite_cuddle
+      label: What is your favorite type of cuddle?
+      hint: Pick your favorite spot for a cuddle.
+      type: select_one
       options:
-      - Elementary
-      - High school
-      - Bachelor's degree
-      - Master's degree
-      - Some college
+      - Cuddle on the couch
+      - Cuddle in bed
+      - Cuddle in the kitchen
       - Other
+      required: false
+    - id: 23
+      name: comments
+      label: Anything else you would like to share?
+      hint: Optional — space for any additional thoughts about your relationship.
+      type: text
+      options: []
       required: false

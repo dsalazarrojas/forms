@@ -1,80 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: group_evaluate_form
+    title: Group Evaluation Form
     pages:
     - id: 1
-      name: form_group_name
+      name: group_name
       label: Group Name
-      hint: null
+      hint: The name of the group or team being evaluated.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Your name, so the evaluation can be attributed if needed.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: evaluator_role
+      label: Your Role in the Group
+      hint: For example, Member, Team Lead, or Supervisor.
       type: text
       options: []
       required: false
-    - id: 2
-      name: evaluate_manager
-      label: Evaluate Manager
-      hint: Select the name of the manager
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: evaluate_manager
-      label: Evaluate Manager
-      hint: Select the name of the manager
-      type: select_one
-      options:
-      - Manager 1
-      - Manager 2
-      - Manager 3
-      required: false
     - id: 4
-      name: evaluation_date
-      label: Evaluation Date
-      hint: null
-      type: date
+      name: collaboration_rating
+      label: How well did the group collaborate?
+      hint: Rate from 0 (poor) to 5 (excellent).
+      type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: evaluate_time
-      label: Evaluate Time
-      hint: null
-      type: time
+      name: communication_rating
+      label: How effective was communication within the group?
+      hint: Rate from 0 (poor) to 5 (excellent).
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: evaluate_note
-      label: Evaluate Note
-      hint: null
+      name: contribution_rating
+      label: How balanced were contributions across members?
+      hint: Rate from 0 (very uneven) to 5 (very balanced).
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: achievement_rating
+      label: Did the group meet its goals?
+      hint: Rate from 0 (goals not met) to 5 (goals fully met).
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: strengths
+      label: What did the group do well?
+      hint: Note the strengths worth repeating in future projects.
       type: note
       options: []
       required: false
-    - id: 7
-      name: form_evaluate_email
-      label: Evaluate Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: evaluate_phone
-      label: Evaluate Phone
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 9
-      name: evaluate_note
-      label: Evaluate Note
-      hint: null
+      name: improvement_areas
+      label: What could the group improve?
+      hint: Suggest specific areas or behaviors to work on next time.
       type: note
       options: []
       required: false
     - id: 10
-      name: evaluate_time
-      label: Evaluate Time
-      hint: null
-      type: time
+      name: evaluation_date
+      label: Evaluation Date
+      hint: The date this evaluation was completed.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: evaluator_email
+      label: Evaluator Email
+      hint: Optional. Add your email if you are open to follow-up questions.
+      type: email
       options: []
       required: false

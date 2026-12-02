@@ -1,107 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: scaffolding_safety_checklist
+    title: Scaffolding Safety Checklist
     pages:
     - id: 1
-      name: scaffolding_safety_checklist_page_1
-      label: Safety Concerns
-      hint: null
+      name: site_name
+      label: Site or Project Name
+      hint: Job site, building, or project identifier
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: scaffolding_safety_checklist_page_2
-      label: Hours Worked This Week
-      hint: Hours (e.g., 5.0)
-      type: number
+      name: inspection_date
+      label: Inspection Date
+      hint: Date this checklist was completed
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: scaffolding_safety_checklist_page_3
-      label: Safety Training
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Other
-      required: false
-    - id: 4
-      name: scaffolding_safety_checklist_page_4
-      label: Safety Concerns Description
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person conducting the inspection
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: scaffold_identifier
+      label: Scaffold Identifier
+      hint: Tag number, location, or description of the scaffold
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: scaffolding_safety_checklist_page_5
-      label: Is Scaffold Inspected?
-      hint: null
+      name: scaffold_type
+      label: Scaffold Type
+      hint: Structure type being inspected
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Tube and Fitting
+      - System Scaffold
+      - Mobile Tower
+      - Suspended
+      - Other
       required: false
     - id: 6
-      name: scaffold_people_present
-      label: Number of People Present
-      hint: Number of individuals
-      type: number
-      options: []
-      required: false
+      name: foundation_condition
+      label: Foundation and Base Condition
+      hint: Ground stability, base plates, and bracing
+      type: select_one
+      options:
+      - Acceptable
+      - Needs Attention
+      - Unsafe — Do Not Use
+      required: true
     - id: 7
-      name: scaffolding_weather_checked
-      label: Weather Checked
-      hint: null
+      name: guardrails_toeboards
+      label: Guardrails and Toe Boards
+      hint: Presence and condition of edge protection
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Other
-      required: false
+      - In Place and Secure
+      - Missing or Incomplete
+      - Not Applicable
+      required: true
     - id: 8
-      name: scaffolding_heightsafety
-      label: Safety at Heights
-      hint: null
+      name: access_condition
+      label: Access and Egress
+      hint: Ladders, stairways, and safe access points
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Other
-      required: false
+      - Safe and Clear
+      - Obstructed
+      - Unsafe — Do Not Use
+      required: true
     - id: 9
-      name: scaffold_hours_worked_month
-      label: Hours Worked This Month
-      hint: Hours (e.g., 40.0)
-      type: number
-      options: []
-      required: false
+      name: planking_condition
+      label: Planks and Decking
+      hint: Condition, securing, and overhang of platforms
+      type: select_one
+      options:
+      - Secure and Complete
+      - Loose or Damaged
+      - Missing Sections
+      required: true
     - id: 10
-      name: report_safety_concerns
-      label: Report Safety Concerns to Supervisor
-      hint: null
+      name: tagging_status
+      label: Scaffold Tag Status
+      hint: Current tag or permit on the scaffold
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Green Tag — Approved for Use
+      - Yellow Tag — Caution
+      - Red Tag — Do Not Use
+      - No Tag
+      required: true
     - id: 11
-      name: scaffolding_orientation
-      label: Safety Orientation
-      hint: null
+      name: weather_considered
+      label: Weather Conditions Considered
+      hint: Wind, rain, or ice assessed before use
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Other
+      - Yes — Conditions Acceptable
+      - No — Postpone Use
+      - Not Applicable — Indoor
       required: false
     - id: 12
-      name: scaffold_equipment_maintenance
-      label: Equipment Maintenance Needed
-      hint: null
+      name: ppe_compliance
+      label: Fall Protection and PPE
+      hint: Harnesses, helmets, and other required gear in use
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Compliant
+      - Non-compliant — Correct Before Use
+      - Not Applicable
+      required: true
+    - id: 13
+      name: defects_found
+      label: Defects or Hazards Found
+      hint: Describe issues found, or write None if no defects
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: corrective_action
+      label: Corrective Action Taken or Required
+      hint: Repairs, barricading, or re-inspection steps
+      type: text
+      options: []
       required: false
+    - id: 15
+      name: overall_status
+      label: Overall Scaffold Status
+      hint: Final determination for this inspection
+      type: select_one
+      options:
+      - Approved for Use
+      - Approved with Restrictions
+      - Do Not Use — Rectify First
+      required: true

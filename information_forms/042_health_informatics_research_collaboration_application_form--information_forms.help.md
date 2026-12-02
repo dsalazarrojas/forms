@@ -1,40 +1,39 @@
-# health_informatics_research_collaboration_application_form - Help Guide
+# Health Informatics Research Collaboration Application Form - Help Guide
+
 ## Purpose
-The health informatics research collaboration application form is designed to collect information from researchers and collaborators for health informatics research projects. This form helps to streamline the application process and ensure that all necessary information is collected in one place.
+
+This form is for researchers who want to request a research collaboration on a health informatics project, such as data access, technical expertise, or an institutional partnership. It is filled out by the person leading or proposing the project, and it is reviewed by the research team that decides whether and how to collaborate. The form collects your contact details, the project's purpose and goals, what you are asking for, and the resources or funding involved.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields, indicated by an asterisk (*).
-2. Ensure that you provide accurate and up-to-date information.
-3. If you have already provided similar information in the past, do not duplicate it. Instead, provide any updated or new information that is not already on file.
+1. Enter your name, a valid email address, your role, and the institution you are affiliated with.
+2. Give the project a short title and describe its research questions, methods, and goals.
+3. Explain what you want from the collaboration, and list any data, resources, or technical infrastructure the project needs.
+4. Select the project's funding source and the personnel roles that will be involved.
+5. Enter the planned start and end dates if you know them, add any comments, then submit the form.
 
 ## Field-by-Field Explanation
 
-* **Research Institution**: Enter the name of the research institution you are affiliated with.
-* **Name**: Enter your name as it appears on your official ID or business card.
-* **Contact Email**: Enter the email address of the contact person for your project.
-* **Role**: Indicate your role in the project (e.g., PI, Co-PI, Researcher, etc.).
-* **Department**: Enter the name of the department where you are affiliated with.
-* **Project Title**: Enter a brief title of your health informatics research project.
-* **Research Collaboration**: Describe the research collaboration you are seeking (e.g., with which institutions, individuals, or companies).
-* **Start Date**: Enter the date when the project started (if applicable).
-* **End Date**: Enter the date when the project ended (if applicable).
-* **Collaboration Start Date**: Enter the date when the collaboration started.
-* **Collaboration End Date**: Enter the date when the collaboration ended.
-* **Funding Source**: Indicate the source of funding for your project (e.g., government, industry, other).
-* **Collaboration Funding**: If your project is funded, indicate the source(s) of funding (e.g., government, industry, other).
-* **Project Description**: Briefly describe your project.
-* **Collaboration Description**: Describe the collaboration you are seeking (e.g., with which institutions, individuals, or companies).
-* **Technical Requirements**: List any technical requirements for your project (e.g., software, hardware, etc.).
-* **Collaboration Technical Requirements**: Describe any technical requirements for the collaboration.
-* **Personnel**: Indicate the roles of personnel involved in your project (e.g., PI, Co-PI, Researcher, etc.).
-* **Collaborators**: Indicate whether you are collaborating with other institutions or individuals (yes/no).
-* **Contact Name**: Enter the name of the contact person for your project.
-* **Contact Role**: Describe the role of the contact person (e.g., PI, Co-PI, Researcher, etc.).
-* **Contact Phone**: Enter the phone number of the contact person.
-* **Contact Email**: Enter the email address of the contact person.
-* **Contact Address**: Enter the physical address of the contact person.
-* **Comments**: Provide any additional comments or information about your project.
+- **Applicant Name** (text, required): Your full name.
+- **Email Address** (email, required): Where the review team can reach you about your application.
+- **Your Role** (text, required): Your position on the project, such as principal investigator, researcher, or clinician.
+- **Institution** (text, required): The institution or organization you are affiliated with.
+- **Department** (text, optional): Your department, if applicable.
+- **Project Title** (text, required): A short title for the project.
+- **Project Description** (text, required): The project's research questions, methods, and goals.
+- **What Do You Want From the Collaboration?** (text, required): The collaboration you are seeking — data access, expertise, software, or a partnership.
+- **Data or Resources Needed** (text, optional): The specific data, datasets, or resources you would need.
+- **Technical Requirements** (text, optional): Software, hardware, or computing infrastructure the project requires.
+- **Funding Source** (select_one, required): Where the project's funding comes from.
+- **Personnel Roles** (select_multiple, optional): The roles involved in the project. Select all that apply.
+- **Planned Start Date** (date, optional): When the collaboration is expected to begin.
+- **Expected End Date** (date, optional): When the collaboration is expected to end.
+- **Additional Comments** (text, optional): Anything else the review team should consider.
 
-Note: Some fields may not be required, but it is recommended to fill out as much information as possible to ensure a complete understanding of your project.
+## Before Publishing
+
+- Submitting this form requests a collaboration; it does not, by itself, grant access to any data, systems, or funding. Approval depends on review by the research committee and, where applicable, ethics or institutional review board (IRB) review and a data-sharing agreement.
+- Do not include protected health information, patient identifiers, or other personal data in any field of this form. Sensitive data access is arranged separately through formal agreements.
+- Any sharing of health data that results from an approved collaboration will be subject to applicable laws, agreements, and oversight — this form is not an authorization to share data.
+- Confirm the review timeline and let applicants know when they can expect a decision.
+- This form is a proposal document and is not a research ethics approval or a grant commitment.

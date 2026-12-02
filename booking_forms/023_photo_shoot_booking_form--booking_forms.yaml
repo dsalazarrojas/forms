@@ -1,86 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: photo_shoot_booking_form
+    title: Photo Shoot Booking Form
     pages:
     - id: 1
-      name: photo_shoot_booking_form_page
-      label: booking_form
-      hint: null
+      name: client_name
+      label: Full Name
+      hint: Enter your full name as you would like it on the booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: photo_shoot_booking_form_page_2
-      label: photo_shoot_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: photo_shoot_booking_form_page_3
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 4
-      name: photo_shoot_booking_form_page_4
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 5
-      name: photo_shoot_booking_form_page_5
-      label: photo_shoot_location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: photo_shoot_booking_form_page_6
-      label: photo_shoot_type
-      hint: null
-      type: select_one
-      options:
-      - portrait
-      - wedding
-      - family
-      - event
-      required: true
-    - id: 7
-      name: photo_shoot_booking_form_page_7
-      label: contact_number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: photo_shoot_booking_form_page_8
-      label: email
-      hint: null
+      name: email
+      label: Email Address
+      hint: We will send booking confirmation and gallery link here.
       type: email
       options: []
       required: true
-    - id: 9
-      name: photo_shoot_booking_form_page_9
-      label: photo_shoot_details_2
-      hint: null
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you about scheduling changes.
       type: text
+      options: []
+      required: true
+    - id: 4
+      name: photo_shoot_type
+      label: Photo Shoot Type
+      hint: Choose the session that best fits your needs.
+      type: select_one
+      options:
+      - Portrait
+      - Wedding
+      - Family
+      - Event
+      - Corporate / Branding
+      - Maternity / Newborn
+      required: true
+    - id: 5
+      name: preferred_date
+      label: Preferred Date
+      hint: Select your first-choice date.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: alternate_date
+      label: Alternate Date
+      hint: A second choice if your first date is unavailable.
+      type: date
+      options: []
+      required: false
+    - id: 7
+      name: preferred_time
+      label: Preferred Time
+      hint: e.g., 10:00 AM or golden hour.
+      type: time
+      options: []
+      required: false
+    - id: 8
+      name: location
+      label: Shoot Location
+      hint: Studio name, outdoor venue, or 'Photographer to suggest'.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: number_of_people
+      label: Number of People in Shoot
+      hint: Approximate headcount so we can plan time and lighting.
+      type: number
       options: []
       required: false
     - id: 10
-      name: photo_shoot_booking_form_page_10
-      label: message
-      hint: null
+      name: package_preference
+      label: Package or Duration Preference
+      hint: e.g., 1-hour mini session, half-day, full-day.
+      type: select_one
+      options:
+      - Mini Session (30-60 min)
+      - Standard Session (1-2 hours)
+      - Half Day
+      - Full Day
+      - Not Sure — Please Advise
+      required: false
+    - id: 11
+      name: additional_details
+      label: Additional Details or Vision
+      hint: Style, wardrobe, props, or reference links you want to share.
       type: text
       options: []
       required: false
-    - id: 11
-      name: photo_shoot_booking_form_page_11
-      label: confirm_booking
-      hint: null
-      type: note
+    - id: 12
+      name: budget_range
+      label: Budget Range
+      hint: Optional — helps us propose the right package.
+      type: select_one
+      options:
+      - Under \$250
+      - \$250 - \$500
+      - \$500 - \$1,000
+      - Over \$1,000
+      - Prefer Not to Say
+      required: false
+    - id: 13
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Instagram, referral, search, etc.
+      type: text
       options: []
       required: false
+    - id: 14
+      name: agree_to_terms
+      label: I Understand This Is a Booking Request, Not a Confirmed Appointment
+      hint: You will receive a confirmation email before the date is held.
+      type: select_one
+      options:
+      - I Understand
+      required: true

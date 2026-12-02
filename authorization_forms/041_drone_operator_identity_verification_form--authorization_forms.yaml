@@ -6,190 +6,180 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the operator's legal first name as shown on their government-issued photo ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the operator's legal last name as shown on their government-issued photo ID.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter an email address the operator checks regularly.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where the operator can be reached.
       type: text
       options: []
       required: true
     - id: 5
-      name: operator_id
-      label: Operator ID
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter the operator's date of birth to help confirm identity.
+      type: date
       options: []
       required: true
     - id: 6
-      name: issue_date
-      label: Issue Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: photo_id_type
+      label: Photo ID Presented
+      hint: Select the type of government-issued photo ID the operator presented.
+      type: select_one
+      options:
+      - Driver's license
+      - Passport
+      - National ID card
+      - Military ID
+      - Other
+      required: true
     - id: 7
-      name: expiration_date
-      label: Expiration Date
-      hint: null
-      type: date
+      name: photo_id_number
+      label: Photo ID Number
+      hint: Enter the identification number printed on the ID presented.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: issue_number
-      label: Issue Number
-      hint: null
+      name: drone_model
+      label: Drone Make and Model
+      hint: Enter the manufacturer and model of the drone, for example DJI Mavic 3.
       type: text
       options: []
       required: true
     - id: 9
-      name: drone_type
-      label: Drone Type
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: true
-    - id: 10
-      name: drone_license_number
-      label: Drone License Number
-      hint: null
+      name: drone_serial_number
+      label: Drone Serial Number
+      hint: Enter the drone's serial or identification number printed on the aircraft.
       type: text
       options: []
-      required: false
-    - id: 11
-      name: drone_registration_number
+      required: true
+    - id: 10
+      name: registration_number
       label: Drone Registration Number
-      hint: null
+      hint: Enter the registration number issued by the relevant aviation authority, if one is required.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: registration_country
+      label: Registration Country
+      hint: Enter the country that issued the registration number above.
       type: text
       options: []
       required: true
     - id: 12
-      name: issue_authority
-      label: Issue Authority
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: true
+      name: pilot_certificate_number
+      label: Pilot Certificate or License Number
+      hint: Enter the operator's remote pilot certificate or license number, if they hold one.
+      type: text
+      options: []
+      required: false
     - id: 13
-      name: license_status
-      label: License Status
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: true
+      name: certificate_authority
+      label: Certificate Issuing Authority
+      hint: Enter the authority that issued the certificate, such as the FAA, EASA, or Transport Canada.
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: certificate_expiration
+      label: Certificate Expiration Date
+      hint: Enter the expiration date of the pilot certificate, if it has one.
+      type: date
       options: []
       required: false
     - id: 15
-      name: additional_notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: liability_insurance
+      label: Is Liability Insurance in Place?
+      hint: Indicate whether the operator or the organization holds drone liability insurance.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 16
-      name: verification_date
-      label: Verification Date
-      hint: null
-      type: date
+      name: insurance_policy_number
+      label: Insurance Policy Number
+      hint: Enter the policy number if liability insurance is in place.
+      type: text
       options: []
       required: false
     - id: 17
-      name: verification_status
-      label: Verification Status
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: true
-    - id: 18
-      name: signature
-      label: Signature
-      hint: null
-      type: text
+      name: verification_date
+      label: Verification Date
+      hint: Enter the date the operator's identity was verified.
+      type: date
       options: []
       required: true
+    - id: 18
+      name: verification_status
+      label: Verification Status
+      hint: Select the outcome of the verification.
+      type: select_one
+      options:
+      - Identity verified
+      - Documents incomplete
+      - Failed verification
+      - Pending review
+      required: true
     - id: 19
-      name: signature_date
-      label: Signature Date
-      hint: null
-      type: date
+      name: verified_by_name
+      label: Verified By (Name)
+      hint: Enter the name of the person who performed the verification.
+      type: text
       options: []
       required: true
     - id: 20
-      name: signature_time
-      label: Signature Time
-      hint: null
-      type: time
+      name: verified_by_title
+      label: Verified By (Title)
+      hint: Enter the verifier's role or title within the organization.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 21
-      name: verification_by
-      label: Verification By
-      hint: null
+      name: verification_notes
+      label: Verification Notes
+      hint: Note any discrepancies found, follow-up actions needed, or context about the verification.
       type: text
       options: []
-      required: true
+      required: false
     - id: 22
-      name: verification_by_title
-      label: Verification By Title
-      hint: null
+      name: operator_signature
+      label: Operator Signature
+      hint: The operator types their full name to confirm the information provided is accurate.
       type: text
       options: []
-      required: false
-    - id: 23
-      name: verification_authority
-      label: Verification Authority
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
       required: true
-    - id: 24
-      name: issue_authority
-      label: Issue Authority
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: issue_date
-      label: Issue Date
-      hint: null
+    - id: 23
+      name: operator_signature_date
+      label: Operator Signature Date
+      hint: Enter the date the operator signed this form.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 24
+      name: verifier_signature
+      label: Verifier Signature
+      hint: The verifier types their full name to confirm the verification was completed.
+      type: text
+      options: []
+      required: true

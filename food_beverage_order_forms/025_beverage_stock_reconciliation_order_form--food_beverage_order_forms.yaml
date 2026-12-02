@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -5,190 +16,190 @@ inputSchema:
     pages:
     - id: 1
       name: section_header_location
-      label: -- Location Information --
-      hint: null
+      label: Location Information
+      hint: "Where and by whom this count is being done."
       type: note
       options: []
       required: false
     - id: 2
       name: location_name
       label: Location or Establishment Name
-      hint: Bar, restaurant, or hospitality venue
+      hint: "The bar, restaurant, or hospitality venue being counted."
       type: text
       options: []
       required: true
     - id: 3
       name: manager_name
       label: Manager or Supervisor Name
-      hint: Person responsible for inventory
+      hint: "The person responsible for inventory at this location."
       type: text
       options: []
       required: true
     - id: 4
       name: manager_email
       label: Manager Email
-      hint: null
+      hint: "The email of the person responsible for inventory."
       type: email
       options: []
       required: true
     - id: 5
       name: manager_phone
       label: Manager Phone Number
-      hint: null
+      hint: "The phone number of the person responsible for inventory."
       type: text
       options: []
       required: true
     - id: 6
       name: reconciliation_date
       label: Reconciliation Date
-      hint: When is this count being done?
+      hint: "The date this stock count is being done."
       type: date
       options: []
       required: true
     - id: 7
       name: reconciliation_time
       label: Reconciliation Time
-      hint: What time is the count?
+      hint: "The time of day the count is taken."
       type: time
       options: []
       required: false
     - id: 8
       name: section_header_alcoholic
-      label: -- Alcoholic Beverages Count --
-      hint: null
+      label: Alcoholic Beverages Count
+      hint: "Enter the current bottle count for each type of alcohol."
       type: note
       options: []
       required: false
     - id: 9
       name: vodka_count
       label: Vodka Bottles - Current Count
-      hint: Number of bottles in stock
+      hint: "Enter the current number of vodka bottles in stock."
       type: number
       options: []
       required: false
     - id: 10
       name: gin_count
       label: Gin Bottles - Current Count
-      hint: Number of bottles in stock
+      hint: "Enter the current number of gin bottles in stock."
       type: number
       options: []
       required: false
     - id: 11
       name: rum_count
       label: Rum Bottles - Current Count
-      hint: Number of bottles in stock
+      hint: "Enter the current number of rum bottles in stock."
       type: number
       options: []
       required: false
     - id: 12
       name: whiskey_count
       label: Whiskey Bottles - Current Count
-      hint: Number of bottles in stock
+      hint: "Enter the current number of whiskey bottles in stock."
       type: number
       options: []
       required: false
     - id: 13
       name: tequila_count
       label: Tequila Bottles - Current Count
-      hint: Number of bottles in stock
+      hint: "Enter the current number of tequila bottles in stock."
       type: number
       options: []
       required: false
     - id: 14
       name: wine_count
       label: Wine Bottles - Current Count
-      hint: Total wine bottles
+      hint: "Enter the total number of wine bottles in stock."
       type: number
       options: []
       required: false
     - id: 15
       name: beer_count
       label: Beer Cases or Units - Current Count
-      hint: Number of beer units
+      hint: "Enter the current number of beer cases or units in stock."
       type: number
       options: []
       required: false
     - id: 16
       name: section_header_expected
-      label: -- Expected vs Actual Discrepancies --
-      hint: null
+      label: Expected vs Actual Discrepancies
+      hint: "Compare expected stock per your records with the actual counts above."
       type: note
       options: []
       required: false
     - id: 17
       name: vodka_expected
       label: Vodka Expected Count
-      hint: What should inventory be per records?
+      hint: "Enter the vodka count your records say should be in stock."
       type: number
       options: []
       required: false
     - id: 18
       name: vodka_variance
       label: Vodka Variance or Notes
-      hint: Discrepancies or issues?
+      hint: "Note any discrepancy between the expected and actual vodka count."
       type: text
       options: []
       required: false
     - id: 19
       name: gin_expected
       label: Gin Expected Count
-      hint: What should inventory be per records?
+      hint: "Enter the gin count your records say should be in stock."
       type: number
       options: []
       required: false
     - id: 20
       name: gin_variance
       label: Gin Variance or Notes
-      hint: Discrepancies or issues?
+      hint: "Note any discrepancy between the expected and actual gin count."
       type: text
       options: []
       required: false
     - id: 21
       name: whiskey_expected
       label: Whiskey Expected Count
-      hint: What should inventory be per records?
+      hint: "Enter the whiskey count your records say should be in stock."
       type: number
       options: []
       required: false
     - id: 22
       name: whiskey_variance
       label: Whiskey Variance or Notes
-      hint: Discrepancies or issues?
+      hint: "Note any discrepancy between the expected and actual whiskey count."
       type: text
       options: []
       required: false
     - id: 23
       name: section_header_nonalcoholic
-      label: -- Non-Alcoholic Beverages Count --
-      hint: null
+      label: Non-Alcoholic Beverages Count
+      hint: "Enter the current stock level for non-alcoholic beverages."
       type: note
       options: []
       required: false
     - id: 24
       name: soda_count
       label: Soda or Soft Drinks - Stock Level
-      hint: Inventory level or quantity
-      type: text
+      hint: "Enter the current number of soda or soft drink units in stock."
+      type: number
       options: []
       required: false
     - id: 25
       name: juice_count
       label: Juices - Stock Level
-      hint: Inventory level or quantity
-      type: text
+      hint: "Enter the current number of juice units in stock."
+      type: number
       options: []
       required: false
     - id: 26
       name: water_count
       label: Water - Stock Level
-      hint: Bottled water units
+      hint: "Enter the current number of bottled water units in stock."
       type: number
       options: []
       required: false
     - id: 27
       name: coffee_tea_status
       label: Coffee and Tea Supplies - Status
-      hint: Adequate, low, or out
+      hint: "Select the current stock status of coffee and tea supplies."
       type: select_one
       options:
       - Fully stocked
@@ -198,64 +209,64 @@ inputSchema:
       required: false
     - id: 28
       name: section_header_missing
-      label: -- Damage and Loss Report --
-      hint: null
+      label: Damage and Loss Report
+      hint: "Record any damaged, expired, or unaccounted-for items."
       type: note
       options: []
       required: false
     - id: 29
       name: damaged_items
       label: Damaged or Broken Items
-      hint: List any damaged beverages
+      hint: "List any beverages that are damaged or broken."
       type: text
       options: []
       required: false
     - id: 30
       name: expired_items
       label: Expired Items Found
-      hint: Any items past expiration?
+      hint: "List any items found past their expiration date."
       type: text
       options: []
       required: false
     - id: 31
       name: unexplained_loss
       label: Unexplained Loss or Shrinkage
-      hint: Discrepancies that cannot be explained
+      hint: "Describe any discrepancies that cannot be explained by sales or damage."
       type: text
       options: []
       required: false
     - id: 32
       name: section_header_replenishment
-      label: -- Replenishment Orders --
-      hint: null
+      label: Replenishment Orders
+      hint: "List the products that need to be reordered."
       type: note
       options: []
       required: false
     - id: 33
       name: reorder_needed
       label: Items Requiring Reorder
-      hint: List products that need replenishing
+      hint: "List the products that need replenishing."
       type: text
       options: []
       required: true
     - id: 34
       name: urgent_orders
       label: Items Needed Urgently
-      hint: What do you need ASAP?
+      hint: "List the products needed as soon as possible."
       type: text
       options: []
       required: false
     - id: 35
       name: supplier_contact
       label: Preferred Supplier Contact
-      hint: Name or phone of usual supplier
+      hint: "Enter the name or phone number of your usual supplier."
       type: text
       options: []
       required: false
     - id: 36
       name: additional_notes
       label: Additional Notes or Comments
-      hint: Any other inventory observations?
+      hint: "Add any other inventory observations or notes."
       type: text
       options: []
       required: false

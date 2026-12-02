@@ -1,31 +1,29 @@
-# operational_safety_incident_report - Help Guide
+# Operational Safety Incident Report — Help Guide
+
 ## Purpose
-This form is designed to collect information about operational safety incidents that occur within an organization. It helps to gather details about the incident and improve safety protocols.
+This form is used by employees, supervisors, and safety representatives to document an operational safety incident — an injury, property damage, equipment failure, near miss, or unsafe condition — as soon as it happens. It collects the facts of what occurred, who was involved, the immediate response, and any known witnesses. The completed report gives the safety team the information they need to investigate, escalate serious events, and prevent a similar incident from happening again.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Select the relevant information for each field and type it into the corresponding text box.
-2. Make sure all required fields are filled out.
-3. Submit the completed form for review and analysis.
+Fill in the reporter and incident details first. For serious or time-sensitive incidents (serious injury, fire, chemical release), call the emergency contact in your site's escalation procedure first — do not delay the response to fill out this form. Complete every required field, describe events factually without guessing causes, and leave the investigator fields blank if you are the initial reporter.
 
 ## Field-by-Field Explanation
 
-* **Employee Involved** (`employee_involved`, text, required): Provide the name and contact information of the employee involved in the incident.
-* **Incident Date** (`incident_date`, date, not required): Enter the date the incident occurred (if known).
-* **Incident Time** (`incident_time`, time, not required): Enter the time the incident occurred (if known).
-* **Location** (`location`, text, required): Specify the location where the incident occurred.
-* **Incident Description** (`incident_description`, text, required): Provide a detailed description of what happened during the incident.
-* **Injury Description** (`injury_description`, text, not required): Describe any injuries sustained during the incident (if applicable).
-* **Witness Statement** (`witness_statement`, text, required): If there were witnesses, provide their statements or descriptions.
-* **Investigation** (`investigation`, text, required): Describe the actions taken to investigate the incident.
-* **Incident Cause** (`incident_cause`, text, not required): Suggest possible causes of the incident (if known).
-* **Root Cause** (`root_cause`, text, required): Identify the root cause of the incident.
-* **Action Taken** (`action_taken`, text, required): Describe the actions taken to mitigate or resolve the incident.
-* **Lesson Learned** (`lesson_learned`, text, required): Document any lessons learned from the incident.
-* **Safety Measures** (`safety_measures`, text, not required): Suggest measures to prevent similar incidents in the future (if applicable).
-* **Incident Report** (`incident_report`, text, not required): Attach any supporting documents or additional information related to the incident.
-* **Assigned Responder** (`assigned_responder`, text, not required): Identify the responder assigned to the incident (if applicable).
-* **Incident Cause** (`incident_cause`, text, not required): ( duplicate field, not required, can be ignored).
+* **Reporter name** (required): Your full name, so the safety team can follow up with you.
+* **Reporter role** (required): Your job title or position in relation to the incident.
+* **Incident date** (required): The date the incident occurred, in YYYY-MM-DD format.
+* **Incident time** (optional): The time the incident occurred; an estimate is acceptable if the exact time is unknown.
+* **Location** (required): Be as specific as possible — building, floor, area, or equipment.
+* **Incident type** (required): Pick the category that best matches what happened; choose "Other" if none fit.
+* **Severity** (required): The most serious outcome of the incident, so urgent cases are routed first.
+* **Employees involved** (required): Names of those directly involved, if known.
+* **Incident description** (required): A factual, step-by-step account of what happened. Do not include opinions about who is to blame.
+* **Injury description** (optional): Details of any injury and the care provided; leave blank if no one was hurt.
+* **Immediate action taken** (required): What was done at the scene — shutdown, evacuation, containment, or first aid.
+* **Witness details** (optional): Names and contact information for witnesses, if any.
+* **Assigned investigator** (optional): The safety representative or manager tasked with investigating, if already known.
+* **Investigation findings** (optional, investigator only): The suspected or root cause once the investigation is complete.
+* **Corrective actions** (optional, investigator only): Recommended actions or lessons learned to prevent recurrence.
+* **Report status** (optional): Tracks whether the report is open, under investigation, or closed.
 
-Please note that the "Incident Cause" and "Root Cause" fields are duplicate fields and should not be completed.
+## Before publishing
+This form documents an event and supports internal review — it is not itself an investigation, medical record, or substitute for a formal incident investigation, and it should not imply regulatory compliance with any specific safety standard. Confirm that serious incidents are escalated through your site's existing emergency procedure before anyone is asked to fill out a form. Decide who reviews each submission (a safety representative), what the trigger is for opening a full investigation, and how long reports are retained. Add a privacy note explaining that incident reports may be reviewed by managers and the safety team and may be kept for legal or insurance purposes, and that the information of those involved is handled on a need-to-know basis.

@@ -12,86 +12,87 @@
 inputSchema:
   type: object
   properties:
-    title: information_completeness_survey
+    title: Information Completeness Feedback Survey
     pages:
     - id: 1
       name: introduction
-      label: Information Completeness Survey
-      hint: null
+      label: About This Survey
+      hint: Help us improve our published information - guides, FAQs, instructions, and reference material. This takes about two minutes, and every rating is reviewed by the team that maintains the content.
       type: note
       options: []
       required: false
     - id: 2
       name: page_1
-      label: What is the overall purpose of the information provided?
-      hint: null
+      label: What Were You Trying to Learn?
+      hint: Name the guide, page, or topic you were reading, e.g. the billing FAQ or the setup guide.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: page_2
-      label: How would you rate the clarity of the information?
-      hint: null
-      type: select_multiple
+      label: How Clear Was the Information?
+      hint: Pick the one option that best describes how easy the information was to understand.
+      type: select_one
       options:
-      - Clear
-      - Somewhat Clear
-      - Not Clear
-      required: false
+      - Very clear
+      - Somewhat clear
+      - Not clear
+      required: true
     - id: 4
       name: page_3
-      label: How would you rate the thoroughness of the information?
-      hint: null
+      label: How Thorough Was the Coverage?
+      hint: Did the material go deep enough for what you needed?
       type: select_one
       options:
       - Comprehensive
-      - Somewhat Comprehensive
-      - Not Comprehensive
+      - Somewhat comprehensive
+      - Missing important details
+      - Mostly incomplete
       required: false
     - id: 5
       name: page_4
-      label: How would you rate the organization of the information?
-      hint: null
-      type: select_multiple
+      label: How Well Was It Organized?
+      hint: Consider headings, order, and whether you could find things quickly.
+      type: select_one
       options:
-      - Well Organized
-      - Somewhat Organized
-      - Not Well Organized
+      - Well organized
+      - Somewhat organized
+      - Poorly organized
       required: false
     - id: 6
       name: page_5
-      label: How would you rate the overall quality of the information?
-      hint: null
-      type: select_multiple
+      label: Overall Quality Rating
+      hint: Your overall verdict on the information as published.
+      type: select_one
       options:
-      - Good Quality
-      - Somewhat Good Quality
-      - Not Good Quality
+      - Good quality
+      - Acceptable quality
+      - Poor quality
       required: false
     - id: 7
       name: page_6
-      label: Would you like to provide more feedback on this information?
-      hint: null
-      type: note
+      label: What Was Missing or Confusing?
+      hint: Describe any specific information you could not find, or anything that confused you.
+      type: text
       options: []
       required: false
     - id: 8
       name: page_7
-      label: Is the information up-to-date?
-      hint: null
-      type: select_multiple
+      label: Was the Information Up to Date?
+      hint: Did the content reflect the current product, prices, or policies as far as you can tell?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      - Not Sure
+      - Not sure
       required: false
     - id: 9
       name: page_8
-      label: How would you rate the overall purpose of the information provided?
-      hint: null
-      type: select_multiple
+      label: Did You Find Everything You Came For?
+      hint: Whether you left with your original question answered.
+      type: select_one
       options:
-      - Good Purpose
-      - Somewhat Good Purpose
-      - Not Good Purpose
+      - Yes, everything I needed was covered
+      - Partly - minor gaps
+      - No - major gaps
       required: false

@@ -1,106 +1,143 @@
 inputSchema:
   type: object
   properties:
-    title: villain_character_profile
+    title: Villain Character Profile
     pages:
     - id: 1
-      name: name
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: The character's first name or given name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: last_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: The character's family name, if they have one.
       type: text
       options: []
       required: false
     - id: 3
-      name: age
-      label: age
-      hint: null
-      type: number
+      name: alias
+      label: Alias or Title
+      hint: A villain moniker, codename, or title, such as "The Shadow King".
+      type: text
       options: []
       required: false
     - id: 4
-      name: occupation
-      label: occupation
-      hint: null
-      type: select_one
-      options:
-      - actor
-      - actress
-      - musician
-      required: false
-    - id: 5
-      name: height
-      label: height
-      hint: null
+      name: age
+      label: Age
+      hint: The character's age, or an approximate range if their age is unknown.
       type: number
       options: []
       required: false
+    - id: 5
+      name: occupation
+      label: Occupation or Role
+      hint: What the villain does in the story, such as mastermind or corrupted official.
+      type: select_one
+      options:
+      - Criminal Mastermind
+      - Supervillain
+      - Corrupt Businessperson
+      - Corrupted Official
+      - Former Hero
+      - Henchman
+      - Other
+      required: true
     - id: 6
-      name: weight
-      label: weight
-      hint: null
+      name: height
+      label: Height
+      hint: The character's height, in whatever unit fits your setting.
       type: number
       options: []
       required: false
     - id: 7
-      name: evil_laugh
-      label: evil_laugh
-      hint: null
-      type: text
+      name: weight
+      label: Weight
+      hint: The character's weight, if relevant to the design.
+      type: number
       options: []
       required: false
     - id: 8
-      name: superpowers
-      label: superpowers
-      hint: null
-      type: select_multiple
-      options:
-      - telepathy
-      - telekinesis
-      - mind control
+      name: evil_laugh
+      label: Evil Laugh
+      hint: Describe the character's laugh or signature vocal trait.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: weaknesses
-      label: weaknesses
-      hint: null
+      name: superpowers
+      label: Superpowers or Abilities
+      hint: Select the powers or abilities the character can use.
       type: select_multiple
       options:
-      - weakness1
-      - weakness2
-      - weakness3
-      required: false
+      - Telepathy
+      - Telekinesis
+      - Mind Control
+      - Super Strength
+      - Invisibility
+      - Shapeshifting
+      - Technopathy
+      - Magic
+      - Other
+      required: true
     - id: 10
-      name: motivations
-      label: motivations
-      hint: null
+      name: weaknesses
+      label: Weaknesses
+      hint: Select the character's weaknesses or exploitable traits.
       type: select_multiple
       options:
-      - power
-      - revenge
-      - chaos
+      - Hubris
+      - Overconfidence
+      - Emotional Attachment
+      - Fear of a Specific Thing
+      - Reliance on Technology
+      - Naivety
+      - Other
       required: false
     - id: 11
-      name: lair
-      label: lair
-      hint: null
-      type: select_one
+      name: motivations
+      label: Motivations
+      hint: Select what drives the character to act against others.
+      type: select_multiple
       options:
-      - underground
-      - fortress
-      required: false
+      - Power
+      - Revenge
+      - Chaos
+      - Wealth
+      - Ideology
+      - Love or Obsession
+      required: true
     - id: 12
-      name: goal
-      label: goal
-      hint: null
+      name: lair
+      label: Lair or Base
+      hint: Where the villain operates from.
       type: select_one
       options:
-      - world Domination
-      - wealth
-      - destruction
+      - Underground
+      - Fortress
+      - Hidden City
+      - Floating Base
+      - None, Operates in the Open
+      required: false
+    - id: 13
+      name: goal
+      label: Ultimate Goal
+      hint: What the character hopes to achieve.
+      type: select_one
+      options:
+      - World Domination
+      - Wealth
+      - Destruction
+      - Revenge
+      - Order Through Tyranny
+      - Chaos
+      required: true
+    - id: 14
+      name: backstory
+      label: Backstory
+      hint: A short origin story explaining how the character became a villain.
+      type: text
+      options: []
       required: false

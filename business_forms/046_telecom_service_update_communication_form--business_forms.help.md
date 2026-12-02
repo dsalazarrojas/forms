@@ -1,69 +1,40 @@
-# telecom_service_update_communication_form - Help Guide
+# Telecom Service Update Communication Form - Help Guide
+
 ## Purpose
-The telecom_service_update_communication_form is a form used to update a customer's telecom service details. This form is essential for ensuring that your customer's service is accurately reflected in our records and that we can provide the best possible service to them.
+This form records a change to a customer's telecom service, such as a plan or package change, equipment change, address change, or service outage, and specifies how the customer should be notified. It collects the account details, the type of update, what is changing, and the desired notification method. The service team uses the information to apply the update and communicate it to the customer.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+Follow these steps:
 
-1. Review the form carefully to ensure you have all the necessary information before starting.
-2. Fill in the required fields, marked as "Required" in the form.
-3. Enter any additional information or comments in the relevant fields.
+1. Enter the **Customer Name** and, if known, the **Account Number**.
+2. Optionally provide the **Contact Email** and **Contact Phone** for confirming the update.
+3. Choose the **Update Type** that best describes what is changing.
+4. If the update involves a plan or equipment, add the **Current Service or Plan** and the **New Service or Plan**.
+5. Describe the change in **Update Details**, including any relevant dates or context.
+6. Optionally set the **Effective Date** and choose **How to Notify the Customer**.
+7. Indicate whether **Follow-Up Needed** is Yes or No, add any **Notes**, and submit.
 
 ## Field-by-Field Explanation
 
-* **customer_service_update**: (text, text, optional)
-	+ This field is used to update the customer's service details. Enter any changes or updates to the customer's service.
-* **update_details**: (select multiple, optional)
-	+ Select "Yes" if you want to update the customer's service details, or "No" if there are no updates.
-* **service_changes**: (text, optional)
-	+ Enter any changes or updates to the customer's service, such as changes to their plan or equipment.
-* **customer_update_date**: (date, optional)
-	+ Enter the date of the last customer update.
-* **customer_update_time**: (time, optional)
-	+ Enter the time of the last customer update.
-* **service_update_type**: (select one, optional)
-	+ Select "Yes" if there are updates to the customer's service, or "No" if there are no updates.
-* **notes**: (note, optional)
-	+ Enter any additional notes or comments about the customer's service update.
-* **email_update**: (email, optional)
-	+ Enter the customer's updated email address.
-* **phone_number_update**: (text, optional)
-	+ Enter the customer's updated phone number.
-* **customer_contact_preferences**: (text, optional)
-	+ Enter any changes to the customer's contact preferences.
-* **customer_feedback**: (text, optional)
-	+ Enter any feedback or comments about the customer's service.
-* **customer_service_update_comments**: (text, optional)
-	+ Enter any additional comments about the customer's service update.
-* **customer_service_update_date**: (date, optional)
-	+ Enter the date of the last customer service update.
-* **customer_service_update_time**: (time, optional)
-	+ Enter the time of the last customer service update.
-* **customer_service_update_type**: (select one, optional)
-	+ Select "Yes" if there are updates to the customer's service, or "No" if there are no updates.
-* **telecom_company**: (select one, optional)
-	+ Select "Yes" if the customer's telecom service is with a specific company, or "No" if it is not.
-* **telecom_update_date**: (date, optional)
-	+ Enter the date of the last telecom update.
-* **telecom_update_time**: (time, optional)
-	+ Enter the time of the last telecom update.
-* **telecom_update_type**: (select one, optional)
-	+ Select "Yes" if there are updates to the telecom service, or "No" if there are no updates.
-* **telecom_notes**: (note, optional)
-	+ Enter any additional notes or comments about the telecom service update.
-* **telecom_email_update**: (email, optional)
-	+ Enter the customer's updated email address.
-* **telecom_phone_number_update**: (text, optional)
-	+ Enter the customer's updated phone number.
-* **customer_service_update_message**: (text, optional)
-	+ Enter any additional information or comments about the customer's service update.
-* **customer_service_update_status**: (select one, optional)
-	+ Select the status of the customer's service, "Active" or "Inactive".
-* **customer_service_update_comments**: (text, optional)
-	+ Enter any additional comments about the customer's service update.
-* **customer_service_update_date**: (date, optional)
-	+ Enter the date of the last customer service update.
-* **customer_service_update_time**: (time, optional)
-	+ Enter the time of the last customer service update.
-* **customer_service_update_type**: (select one, optional)
-	+ Select "Yes" if there are updates to the customer's service, or "No" if there are no updates.
+* **Customer Name**: The name on the telecom account.
+* **Account Number**: The account number for the service, if known.
+* **Contact Email**: Email used to confirm the update, if applicable.
+* **Contact Phone**: Phone number used to confirm the update, if applicable.
+* **Update Type**: The category of service update, such as a plan change or an outage.
+* **Current Service or Plan**: The customer's existing plan or service, if relevant.
+* **New Service or Plan**: The plan or service being requested, if the update changes it.
+* **Update Details**: A clear description of what is changing and any context the team needs.
+* **Effective Date**: When the update should take effect, if known.
+* **How to Notify the Customer**: The channel used to inform the customer of the update.
+* **Follow-Up Needed**: Whether the update requires a follow-up action or call-back.
+* **Notes**: Any additional details the service team should know.
+
+## Before publishing
+- Collect only the account data needed to process the update. The **Account Number** and contact details are sensitive; store them securely, restrict access to authorized staff, and set a retention window consistent with your telecom record-keeping and privacy obligations.
+- Make the **Update Type** options match the actions your team can actually process, so every submission is actionable, and assign a clear owner for each type.
+- If notifications are sent to customers, confirm the consent and contact-preferences on file allow the chosen **Notification Method**, and include a confirmation or opt-out path where required.
+- For outage or cancellation updates, define the follow-up workflow so the **Follow-Up Needed** flag routes to the right person.
+
+## Tips
+* Be specific in **Update Details** — include order numbers, equipment model, or outage references where you have them.
+* Choose **How to Notify the Customer** based on the preferences already on file, not just what is easiest.

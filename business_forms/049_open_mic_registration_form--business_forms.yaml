@@ -12,47 +12,68 @@
 inputSchema:
   type: object
   properties:
-    title: open_mic_registration_form
+    title: Open Mic Night Performer Registration
     pages:
     - id: 1
-      name: performer_info
-      label: Performer Info
-      hint: null
+      name: performer_name
+      label: Performer or Act Name
+      hint: Stage name or legal name as you want it announced.
       type: text
       options: []
       required: true
     - id: 2
-      name: event_info
-      label: Event Info
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Where organizers will send your slot confirmation.
+      type: email
       options: []
       required: true
     - id: 3
-      name: performer_availability
-      label: Performer Availability
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Mobile number for day-of coordination. Optional.
       type: text
       options: []
       required: false
     - id: 4
-      name: performer_contact
-      label: Performer Contact
-      hint: null
-      type: text
-      options: []
+      name: performance_type
+      label: Performance Type
+      hint: Select the category that best describes your act.
+      type: select_one
+      options:
+      - Music — Solo
+      - Music — Band/Group
+      - Comedy / Spoken Word
+      - Poetry / Storytelling
+      - Other
       required: true
     - id: 5
-      name: event_details
-      label: Event Details
-      hint: null
-      type: text
+      name: performance_description
+      label: Act Description
+      hint: Briefly describe your set — genre, instruments, or material (1-3 sentences).
+      type: note
+      options: []
+      required: false
+    - id: 6
+      name: preferred_date
+      label: Preferred Date
+      hint: Which open mic night would you like to join?
+      type: date
       options: []
       required: true
-    - id: 6
-      name: confirm_info
-      label: Confirm Info
-      hint: null
-      type: text
+    - id: 7
+      name: availability_notes
+      label: Availability Notes
+      hint: Alternate dates, time constraints, or setup needs (e.g., needs mic, keyboard provided).
+      type: note
       options: []
+      required: false
+    - id: 8
+      name: agreement
+      label: Agreement to House Rules
+      hint: I understand slots are limited, sets are timed, and content must respect venue policy.
+      type: select_one
+      options:
+      - I agree
+      - I do not agree
       required: true

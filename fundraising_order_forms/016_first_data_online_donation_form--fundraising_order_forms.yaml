@@ -1,66 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: first_data_online_donation_form
+    title: Online Donation Form
     pages:
     - id: 1
-      name: donation_information
-      label: donation_information
-      hint: null
+      name: donor_full_name
+      label: Donor Full Name
+      hint: Enter the full name of the person making the donation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: donor_information
-      label: donor_information
-      hint: null
+      name: donor_email
+      label: Donor Email
+      hint: We will send your donation receipt and thank-you message to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: donor_phone
+      label: Donor Phone
+      hint: Best phone number to reach you if we have questions about your gift.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: donation_type
-      label: donation_type
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
       required: false
     - id: 4
-      name: gift_frequency
-      label: gift_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 5
-      name: gift_amount
-      label: gift_amount
-      hint: null
+      name: donation_amount
+      label: Donation Amount
+      hint: Enter the amount you wish to give.
       type: number
       options: []
-      required: false
-    - id: 6
-      name: gift_frequency
-      label: gift_frequency_2
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 7
-      name: donor_contact
-      label: donor_contact
-      hint: null
+      required: true
+    - id: 5
+      name: donation_type
+      label: Donation Type
+      hint: Choose how you would like to give.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - One-time gift
+      - Monthly recurring
+      - Annual pledge
+      required: true
+    - id: 6
+      name: designation
+      label: Gift Designation
+      hint: Tell us where you would like your gift to go, if you have a preference.
+      type: select_one
+      options:
+      - General fund
+      - Program support
+      - Other
+      required: false
+    - id: 7
+      name: payment_method
+      label: Payment Method
+      hint: How do you plan to pay for this donation?
+      type: select_one
+      options:
+      - Credit or debit card
+      - Bank transfer
+      - Check (mail in)
+      - Other
+      required: false
+    - id: 8
+      name: donor_contact_preference
+      label: Preferred Contact Method
+      hint: How would you like us to reach you about your gift?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Text message
+      required: false
+    - id: 9
+      name: donor_comments
+      label: Comments
+      hint: Add a note about your gift, such as a dedication or a question.
+      type: text
+      options: []
       required: false

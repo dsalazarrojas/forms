@@ -1,33 +1,37 @@
-# web_irregularities_report_form - Help Guide
+# Website Issue Report Form - Help Guide
+
 ## Purpose
-This form is designed to collect feedback and irregularities reports from users about a given website.
+
+This form lets visitors report problems they encounter while using our website, such as broken pages, slow or unresponsive features, missing content, or suspected security weaknesses. It is filled out by anyone who runs into a problem, and the reports are reviewed by the web support team so they can fix what is broken. The form collects the affected page address, the type of issue, a description of what happened, and optional details such as the browser you used and a link to a screenshot.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-1. Enter your input in the "User Input" field.
-2. Provide a detailed description of the issue you encountered in the "Issue Description" field.
-3. Enter the website URL where the issue was experienced.
-4. Select the category of the issue from the "Issue Category" dropdown menu.
-5. If you have attached any files related to the issue, you can provide them in the "Attachment" field.
-6. Enter the date and time when the issue occurred in the "Issue Date" and "Issue Time" fields respectively.
-7. Summarize the issue in the "Issue Summary" field.
-8. If you have any additional feedback, please provide it in the "Feedback" field.
-9. Finally, submit the form by clicking the "Submit" button.
+
+1. Enter the full address (URL) of the page where you saw the problem.
+2. Choose the category that best describes the issue.
+3. Describe what happened, what you expected to happen, and what you were doing just before the problem occurred.
+4. Enter the date and, if you remember it, the time you first noticed the issue.
+5. If it helps, tell us which browser you were using and paste a link to a screenshot or recording.
+6. Add your email address only if you would like our team to follow up with you.
+7. Submit the form once your report is complete.
 
 ## Field-by-Field Explanation
-- **User Input** (text, required/optional): This field is where you can provide any additional information relevant to the issue.
-- **Issue Description** (text, required): This is a detailed description of the issue you encountered.
-- **Website URL** (text, required): Enter the URL of the website where the issue was experienced.
-- **Issue Category** (select_one, required): Select the category of the issue from the dropdown menu:
-  • Bug
-  • Feature Request
-  • Security Vulnerability
-- **Attachment** (note, required/optional): If you have attached any files related to the issue, you can provide them here.
-- **Issue Date** (date, required/optional): Enter the date when the issue occurred.
-- **Issue Time** (time, required/optional): Enter the time when the issue occurred.
-- **Issue Summary** (text, required): Summarize the issue in a few sentences.
-- **Feedback** (select_multiple, required/optional): Provide any additional feedback about the issue:
-  • Bug
-  • Feature Request
-  • Security Vulnerability
-- **Submit** (text, required): This is the final step to submit the form.
+
+- **Website URL** (text, required): The full address of the page where you experienced the problem, for example `https://www.example.com/pricing`.
+- **Issue Category** (select_one, required): Choose the type of issue you are reporting:
+  - Bug or defect — something that does not work as it should.
+  - Feature request — something you would like to see added.
+  - Security vulnerability — a possible security concern.
+  - Other — anything that does not fit the categories above.
+- **Describe the Issue** (text, required): Explain what happened and what you expected instead. Include any error messages you saw.
+- **Date the Issue Occurred** (date, required): The date you first noticed the problem.
+- **Time the Issue Occurred** (time, optional): The time you first noticed the problem, if you remember it.
+- **Browser Used** (text, optional): Which browser and version you were using, for example Chrome 118 or Safari 17.
+- **Screenshot or File Link** (text, optional): Paste a link to a screenshot, recording, or document that shows the issue. Do not paste file contents into the description.
+- **Your Email Address** (email, optional): Only needed if you want our team to contact you about this report.
+
+## Before Publishing
+
+- The **Security vulnerability** category routes your report directly to the security team for prompt review — use it only for genuine security concerns, not for general complaints.
+- Do not include passwords, personal identification numbers, or other confidential information in the description field, since reports are reviewed by multiple team members.
+- Reports are used for troubleshooting and are not a guarantee that a fix will be released, nor a specific timeframe for one.
+- If you provide an email address, it is used only to follow up on this report and is not added to any marketing list.

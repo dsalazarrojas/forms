@@ -1,156 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: data_storage_billing_form
+    title: Data Storage Billing Form
     pages:
     - id: 1
-      name: billing_details
-      label: Billing Details
-      hint: Enter your billing information
+      name: account_holder_name
+      label: Account Holder Name
+      hint: Enter the full name on the billing account
       type: text
       options: []
       required: true
     - id: 2
-      name: client_details
-      label: Client Details
-      hint: null
+      name: company_name
+      label: Company or Organization
+      hint: Enter your company or organization name as it appears on the account
       type: text
       options: []
       required: false
     - id: 3
-      name: payment_method
-      label: Payment Method
-      hint: Select a payment method
-      type: select_multiple
-      options:
-      - Visa
-      - Mastercard
-      - Amex
-      - Diners
-      - JCB
-      required: true
-    - id: 4
-      name: amount
-      label: Amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: date_of_service
-      label: Date of Service
-      hint: Enter the date of service
-      type: date
-      options: []
-      required: true
-    - id: 6
-      name: time_of_service
-      label: Time of Service
-      hint: Enter the time of service
-      type: time
-      options: []
-      required: true
-    - id: 7
-      name: email
-      label: Email
-      hint: Enter your email
-      type: email
-      options: []
-      required: true
-    - id: 8
-      name: phone
-      label: Phone Number
-      hint: Enter your phone number
+      name: billing_address
+      label: Billing Address
+      hint: Enter the street address, city, state, and ZIP for billing correspondence
       type: text
       options: []
       required: true
-    - id: 9
-      name: confirm_payment_status
-      label: Confirm Payment Status
-      hint: null
+    - id: 4
+      name: client_account_number
+      label: Client Account Number
+      hint: Enter the account or client ID associated with the storage service
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: email
+      label: Billing Contact Email
+      hint: Enter the email where the invoice and receipt should be sent
+      type: email
+      options: []
+      required: true
+    - id: 6
+      name: phone
+      label: Billing Contact Phone
+      hint: Enter a phone number where we can reach you about this bill
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: storage_plan
+      label: Storage Plan or Service
+      hint: Select the storage plan or service this payment covers
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Standard Cloud Storage
+      - Archival Storage
+      - High-Performance Block Storage
+      - Backup and Recovery
+      - Hybrid Storage
+      - Other
+      required: true
+    - id: 8
+      name: billing_period
+      label: Billing Period
+      hint: Select the billing period for this invoice
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Annual
+      - One-Time
+      required: true
+    - id: 9
+      name: amount_due
+      label: Amount Due
+      hint: Enter the amount due exactly as shown on your invoice (numbers only, e.g., 149.99)
+      type: number
+      options: []
       required: true
     - id: 10
+      name: invoice_number
+      label: Invoice Number
+      hint: Enter the invoice number from your statement if available
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: date_of_service
+      label: Service Date
+      hint: Enter the service or coverage date listed on the invoice
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: payment_method
+      label: Payment Method
+      hint: Select how you would like to pay
+      type: select_one
+      options:
+      - Bank Transfer (ACH)
+      - Credit Card
+      - Debit Card
+      - Check
+      - Wire Transfer
+      required: true
+    - id: 13
       name: subscription_status
       label: Subscription Status
-      hint: null
+      hint: Select the current status of the storage subscription
       type: select_one
       options:
       - Active
-      - Inactive
-      required: true
-    - id: 11
-      name: confirm_phone
-      label: Confirm Phone Number
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 12
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
-      name: confirm_date
-      label: Confirm Date of Service
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      - Paused
+      - Canceled
+      - Past Due
       required: true
     - id: 14
-      name: confirm_time
-      label: Confirm Time of Service
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: confirm_payment_method
-      label: Confirm Payment Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: confirm_subscription_status
-      label: Confirm Subscription Status
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
-      name: confirm_amount
-      label: Confirm Amount
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 18
-      name: confirm_note
-      label: Confirm Note
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: notes
+      label: Additional Notes
+      hint: Optional — add a PO number, reference, or message for the billing team
+      type: text
+      options: []
+      required: false

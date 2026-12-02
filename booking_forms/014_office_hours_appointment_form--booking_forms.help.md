@@ -1,38 +1,28 @@
-# office_hours_appointment_form - Help Guide
+# Office Hours Appointment Form — Help Guide
+
 ## Purpose
-This form is used to book an appointment with a staff member during their office hours. You can select a specific staff member, time slot, and other preferences to schedule your meeting.
+This form lets students, employees, or community members book a one-on-one appointment with a staff member during their published office hours. It is filled out by the person requesting time with staff, and it collects contact details, the preferred meeting format and date and time, and a short description of what they want to discuss. Staff use the responses to confirm a slot, prepare for the conversation, and reach the requester with meeting details.
 
 ## How To Complete This Form
-To book an appointment, follow these steps:
-
-1.  Enter your name and email address.
-2.  Select the time and date of your preferred meeting.
-3.  Choose the length of your meeting, if applicable.
-4.  Provide a subject to help staff understand the purpose of your meeting.
-5.  Optionally, add any comments for the staff to review.
-6.  Select your preferred time slot from the options.
-7.  Confirm or decline the meeting request.
+1. Enter your name and a working email address — staff use them to send the confirmation.
+2. Tell us how you prefer to meet (in person, video, phone, or email).
+3. Give a one or two sentence summary of what you want to discuss.
+4. Pick your preferred date, time, and how long you need.
+5. If your first choice is taken, select any other windows you are free (optional).
+6. Review and submit; staff will confirm the appointment separately.
 
 ## Field-by-Field Explanation
+* **Full Name** (text, required): Enter your name as you want it to appear on the meeting invite.
+* **Email Address** (email, required): Where we will send the confirmation and any materials.
+* **Phone Number** (text, optional): Only needed if staff must reach you about last-minute schedule changes.
+* **How Would You Like to Meet?** (select one, required): Pick In Person, Video Call, Phone Call, or Email.
+* **What Do You Want to Discuss?** (text, required): A short topic so staff can prepare.
+* **Preferred Date** (date, required): Your requested day. Staff confirm the exact slot.
+* **Preferred Time** (time, required): Your requested start time.
+* **How Much Time Do You Need?** (number, optional): Length in minutes, for example 30 or 45.
+* **Other Times You Are Free** (select multiple, optional): Backup windows if your first choice is booked.
+* **Additional Comments** (text, optional): Anything else staff should know before the meeting.
+* **May Staff Contact You to Confirm?** (select one, required): Choose yes to receive a confirmation email, or no to follow up yourself.
 
-*   **Name** (text, required): Enter your name for identification purposes.
-*   **Email** (email, required): Enter your email address for staff to contact you.
-*   **Time** (text, required): Enter the time you prefer for your meeting.
-*   **Date** (date, required): Select the date of your preferred meeting.
-*   **Duration** (number, optional): Specify the length of your meeting (if different from default).
-*   **Reason** (select one, optional): Indicate whether you have a meeting request.
-*   **Subject** (text, optional): Provide a brief description of your meeting purpose.
-*   **Comments** (note, optional): Add any additional information for staff review.
-*   **Meeting Type** (select one, optional): Choose the type of meeting you wish to have (Meeting, No Meeting, Office Hours).
-*   **Available** (select multiple, optional): Select the time slots you are available to meet.
-*   **Available Time** (time, optional): Select the specific time you are available to meet.
-*   **Available Date** (date, optional): Select the specific date you are available to meet.
-*   **Meeting Duration** (number, optional): Specify the length of your meeting.
-*   **Preferred Time** (time, optional): Select your preferred time for the meeting.
-*   **Preferred Date** (date, optional): Select your preferred date for the meeting.
-*   **Preferred Duration** (number, optional): Specify the preferred length of your meeting.
-*   **Meeting Request** (select one, optional): Confirm or decline the meeting request.
-*   **Meeting Request (2)** (select one, optional): This seems to be an error in the form design. Ignore this field, as it's a duplicate of "Meeting Request."
-*   **Meeting Request (3)** (select one, optional): This seems to be another error in the form design. Ignore this field, as it's a duplicate of "Meeting Request." 
-
-Note: The last three fields are duplicate options that should be removed. They seem to be errors in the form design, but their exact meaning is unclear.
+## Before publishing
+Decide who this office-hours booking is open to and set your internal workflow before enabling the form. Confirm that the staff member who owns the office-hours calendar actually receives a notification for every submission and has a process to approve, reschedule, or decline requests — otherwise requests can go unanswered. If the form collects personal contact details, review your organization's privacy and data-retention policy for how long responses are stored. Double-check that the published office-hours schedule is up to date before you share the link, and if your team only books fixed-length appointments, standardize the duration field (for example, 30 minutes) so the numbers submitted are usable.

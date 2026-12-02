@@ -1,68 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: home_renovation_completion_discharge_form
+    title: Home Renovation Completion and Discharge Form
     pages:
     - id: 1
-      name: project_details
-      label: project_details
-      hint: null
+      name: property_owner_name
+      label: Property Owner Name
+      hint: Full legal name of the homeowner or authorized representative
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contractor_info
-      label: contractor_info
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Street, city, state, and ZIP where work was performed
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: property_owner_info
-      label: property_owner_info
-      hint: null
+      name: contractor_name
+      label: Contractor or Company Name
+      hint: Licensed contractor or firm that performed the renovation
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: project_completion
-      label: project_completion
-      hint: null
+      name: contractor_license
+      label: Contractor License Number
+      hint: License or registration number if applicable in your jurisdiction
       type: text
       options: []
       required: false
     - id: 5
-      name: project_status
-      label: project_status
-      hint: null
+      name: project_description
+      label: Scope of Work Completed
+      hint: Brief description of the renovation, e.g., kitchen remodel, roof replacement
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: project_notes
-      label: project_notes
-      hint: null
-      type: text
+      name: completion_date
+      label: Completion Date
+      hint: Date the work was substantially completed and inspected
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: certification
-      label: certification
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: final_walkthrough
+      label: Final Walkthrough Completed
+      hint: Confirm that a joint walkthrough was performed
+      type: select_one
+      options:
+      - Yes — Walkthrough Completed
+      - Scheduled — Date Set
+      - Not Yet Scheduled
+      required: true
     - id: 8
-      name: certification_number
-      label: certification_number
-      hint: null
-      type: number
+      name: deficiencies
+      label: Outstanding Deficiencies or Punch List
+      hint: List any remaining items to be corrected, or write None
+      type: text
       options: []
       required: false
     - id: 9
-      name: certification_date
-      label: certification_date
-      hint: null
+      name: owner_acceptance
+      label: Owner Acceptance
+      hint: Confirm your acceptance of the completed work as described
+      type: select_one
+      options:
+      - I accept the work as complete
+      - I accept with punch list to be completed
+      - I do not accept — corrections required before acceptance
+      required: true
+    - id: 10
+      name: owner_signature
+      label: Owner Signature
+      hint: Type your full legal name as your acceptance signature
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: contractor_signature
+      label: Contractor Signature
+      hint: Contractor or authorized representative signs by typing full name
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: signature_date
+      label: Date Signed
+      hint: Date both parties are signing this discharge
       type: date
+      options: []
+      required: true
+    - id: 13
+      name: notes
+      label: Additional Notes
+      hint: Warranty information, payment references, or other remarks
+      type: text
       options: []
       required: false

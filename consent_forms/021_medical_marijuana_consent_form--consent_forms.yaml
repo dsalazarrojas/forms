@@ -1,51 +1,53 @@
 inputSchema:
   type: object
   properties:
-    title: medical-marijuana-consent-form
+    title: Medical Marijuana Treatment Consent Form
     pages:
     - id: 1
       name: patient_info
-      label: Patient Info
-      hint: null
+      label: Patient Name and Date of Birth
+      hint: Your full legal name and date of birth, exactly as they appear on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: medical_conditions
-      label: Medical Conditions
-      hint: null
+      label: Diagnosed Qualifying Condition?
+      hint: Select Yes if a doctor has diagnosed you with a condition being treated with medical marijuana; otherwise select No.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 3
       name: doctor_info
-      label: Doctor Info
-      hint: null
+      label: Certifying Doctor's Name and Contact
+      hint: Name, clinic, and phone number of the doctor who diagnoses or treats your condition.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: medical_history
-      label: Medical History
-      hint: null
+      label: Relevant Medical History
+      hint: Current medications, allergies, and previous treatments related to your condition.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: consent
-      label: Consent
-      hint: null
+      label: Consent Acknowledgments
+      hint: Select every statement below to confirm you understand and agree to each one.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - I have discussed the possible risks and benefits with my doctor
+      - I will not drive or operate machinery after using medical marijuana
+      - I will store products securely and keep them away from children
+      - I understand medical marijuana is not a substitute for emergency care
+      required: true
     - id: 6
       name: signature
-      label: Signature
-      hint: null
+      label: Signature (Type Your Full Name)
+      hint: Typed full name of the patient, or of the legal representative signing on the patient's behalf - this acts as your electronic signature.
       type: text
       options: []
-      required: false
+      required: true

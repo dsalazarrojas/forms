@@ -1,187 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: remote_patient_monitoring_form
+    title: Remote Patient Monitoring
     pages:
     - id: 1
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Full name of the patient being monitored.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: patient_dob
+      label: Date of Birth
+      hint: The patient's date of birth.
+      type: date
+      options: []
+      required: true
+    - id: 3
       name: patient_contact_number
       label: Patient Contact Number
-      hint: null
+      hint: The phone number where the patient can be reached.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: patient_address
       label: Patient Address
-      hint: null
+      hint: The patient's address, if it is relevant to the monitoring plan.
       type: text
-      options: []
-      required: false
-    - id: 4
-      name: patient_dob
-      label: Patient DOB
-      hint: null
-      type: date
       options: []
       required: false
     - id: 5
-      name: medical_professional_name
-      label: Medical Professional Name
-      hint: null
+      name: medical_condition
+      label: Condition Being Monitored
+      hint: The medical condition the remote monitoring is tracking, for example high blood pressure or diabetes.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: medical_professional_contact_number
-      label: Medical Professional Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: patient_medical_condition
-      label: Patient Medical Condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: patient_monitoring_method
-      label: Patient Monitoring Method
-      hint: null
+      name: monitoring_method
+      label: Monitoring Method
+      hint: How the patient is being monitored.
       type: select_one
       options:
       - In-person
       - Phone
       - Video
+      - Remote device
       - Other
       required: true
-    - id: 9
-      name: patient_monitoring_frequency
-      label: Patient Monitoring Frequency
-      hint: null
-      type: select_multiple
+    - id: 7
+      name: monitoring_frequency
+      label: Monitoring Frequency
+      hint: How often the monitoring checks happen.
+      type: select_one
       options:
       - Daily
       - Weekly
       - Monthly
+      - As needed
       required: true
+    - id: 8
+      name: monitoring_device
+      label: Monitoring Device
+      hint: The device used, such as a blood pressure cuff, glucose monitor, or pulse oximeter.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: medical_history
+      label: Relevant Medical History
+      hint: Prior conditions or treatments that relate to the condition being monitored.
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: patient_monitoring_notes
-      label: Patient Monitoring Notes
-      hint: null
-      type: note
+      name: allergies
+      label: Allergies
+      hint: Any allergies the monitoring team should know about.
+      type: text
       options: []
       required: false
     - id: 11
-      name: patient_medical_history
-      label: Patient Medical History
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: Medications the patient is currently taking.
       type: text
       options: []
       required: false
     - id: 12
-      name: patient_allergies
-      label: Patient Allergies
-      hint: null
+      name: monitoring_notes
+      label: Monitoring Notes
+      hint: Observations from the monitoring sessions so far.
       type: text
       options: []
       required: false
     - id: 13
-      name: patient_medications
-      label: Patient Medications
-      hint: null
+      name: healthcare_professional
+      label: Healthcare Professional
+      hint: The name of the professional responsible for the patient's monitoring.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: patient_monitoring_device
-      label: Patient Monitoring Device
-      hint: null
+      name: professional_contact
+      label: Professional Contact Number
+      hint: The contact number for the responsible professional.
       type: text
       options: []
       required: false
     - id: 15
-      name: medical_professional_signature
-      label: Medical Professional Signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_status
+      label: Consent to Remote Monitoring
+      hint: Whether the patient has given informed consent to participate in remote monitoring.
+      type: select_one
+      options:
+      - 'Yes, consent documented'
+      - 'No'
+      - Not documented
+      required: true
     - id: 16
-      name: medical_professional_date
-      label: Medical Professional Date
-      hint: null
+      name: next_review_date
+      label: Next Review Date
+      hint: The date the monitoring plan or progress is next reviewed.
       type: date
       options: []
       required: false
     - id: 17
-      name: medical_professional_time
-      label: Medical Professional Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: patient_signature
-      label: Patient Signature
-      hint: null
+      name: professional_signature
+      label: Professional Signature
+      hint: Type your full name to confirm this record is accurate and complete.
       type: text
       options: []
-      required: false
-    - id: 19
-      name: form_completion_date
-      label: Form Completion Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: form_completion_time
-      label: Form Completion Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: form_completed_by
-      label: Form Completed By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: form_reviewed_by
-      label: Form Reviewed By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: patient_monitoring_notes
-      label: Patient Monitoring Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: medical_notes
-      label: Medical Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

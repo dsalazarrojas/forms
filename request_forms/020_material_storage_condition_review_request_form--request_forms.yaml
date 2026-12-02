@@ -1,188 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: material_storage_condition_review_request_form
+    title: Material Storage Condition Review Request
     pages:
     - id: 1
-      name: title
-      label: Material Storage Condition Review
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Use this form to request a review of a material storage condition you are concerned about, such as suspected damage, unsafe stacking, a missing item, or stock you cannot access.
+      type: note
       options: []
       required: false
     - id: 2
-      name: urgency_level
-      label: Urgency Level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      required: false
+      name: submitter_name
+      label: Your Name
+      hint: The person requesting the review, so the review team can reach you with questions.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: priority_level
-      label: Priority Level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      required: false
-    - id: 4
-      name: storage_condition
-      label: Storage Condition
-      hint: null
+      name: submitter_department
+      label: Department
+      hint: Optional. Your team or department, so the review can be routed correctly.
       type: text
       options: []
       required: false
+    - id: 4
+      name: submitter_email
+      label: Work Email
+      hint: Where the review team sends updates about your request.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: condition_description
-      label: Condition Description
-      hint: null
+      name: submitter_phone
+      label: Phone Number
+      hint: Optional. A number where you can be reached during working hours.
       type: text
       options: []
       required: false
     - id: 6
-      name: supporting_documents
-      label: Supporting Documents
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: submitter
-      label: Submitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: team
-      label: Team
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: date
-      label: Date
-      hint: null
+      name: report_date
+      label: Date of Report
+      hint: Today's date. The review team needs this to track how long the issue has been open.
       type: date
       options: []
-      required: false
-    - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: location
-      label: Location
-      hint: null
+      required: true
+    - id: 7
+      name: storage_location
+      label: Storage Location
+      hint: The exact location, such as a warehouse, aisle, rack, bay, or bin number.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: material_name
+      label: Material or Item
+      hint: The name, SKU, or part number of the material affected.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: storage_condition
+      label: Condition Observed
+      hint: Choose the option that best describes what you found. Choose Other if none fit.
+      type: select_one
+      options:
+      - Damaged
+      - Suspected Damage
+      - Missing Item
+      - Not Accessible
+      - Unsafe Stacking
+      - Leak or Spill
+      - Other
+      required: true
+    - id: 10
+      name: condition_description
+      label: Condition Description
+      hint: Describe what you observed, including how many units are affected and where the damage or problem is.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: urgency_level
+      label: Urgency Level
+      hint: Critical means a hazard or stop-work situation. Use your judgment for the rest.
+      type: select_one
+      options:
+      - Critical
+      - High
+      - Normal
+      - Low
+      required: true
     - id: 12
-      name: comments
-      label: Comments
-      hint: null
+      name: supporting_documents
+      label: Photo or Document Link
+      hint: Optional. Paste a link to photos or documents that show the condition.
       type: text
       options: []
       required: false
     - id: 13
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 17
       name: review_due_by
-      label: Review Due By
-      hint: null
+      label: Requested Review Date
+      hint: Optional. A date by which you would like the review completed, if you have a deadline.
       type: date
       options: []
       required: false
-    - id: 18
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submitter_notes
-      label: Submitter Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submitter
-      label: Submitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitter_name
-      label: Submitter Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitter_department
-      label: Submitter Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitter_job_title
-      label: Submitter Job Title
-      hint: null
+    - id: 14
+      name: comments
+      label: Additional Comments
+      hint: Optional. Anything else the review team should know.
       type: text
       options: []
       required: false

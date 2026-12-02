@@ -1,66 +1,31 @@
-# how_well_do_you_know_your_partner_quiz - Help Guide
+# How Well Do You Know Your Partner Quiz - Help Guide
+
 ## Purpose
-This form is a quiz designed to assess how well you know your partner. It is not intended to be a comprehensive test, but rather a fun and informative way to reflect on your relationship.
+This quiz is a lighthearted reflection tool for couples: each question asks what you believe about your partner's preferences, habits, and inner world, from how they de-stress to what they want when they are upset. It is often used alongside couples counseling as a conversation starter, but any couple can take it at the kitchen table. The goal is not a score - it is comparing answers together afterward and letting the differences spark real conversations.
 
 ## How To Complete This Form
-To complete this form, simply follow the instructions below:
-
-1. Review each question carefully and answer based on your knowledge about your partner.
-2. Select all the options that apply to your partner's characteristics, interests, and situation.
-3. Don't worry if you're not sure about something - just do your best and mark the options that you think might be true.
-4. When you're finished, you can review your results and learn something new about your partner.
+1. Answer every question from memory, without asking your partner while you fill it in.
+2. For the multiple-choice questions, pick the option you genuinely believe fits them; choose "Not sure" rather than guessing wildly.
+3. For the written questions, one honest sentence beats a careful paragraph.
+4. There is no time limit and nothing is required - skip anything that does not apply.
+5. When both partners finish, use the final section as your prompt: swap answers out loud and ask about every difference.
 
 ## Field-by-Field Explanation
+* **How Does Your Partner Most Like to Receive Affection?**: Their preferred way of being loved, which often differs from yours.
+* **What Does Your Partner Usually Do to De-Stress?**: Their actual after-a-hard-day habit.
+* **What Is Their Ideal Weekend?**: What they would pick with a free schedule.
+* **How Does Your Partner Handle Disagreement?**: Their default conflict pattern under pressure.
+* **When They Are Upset, What Do They Most Want From You?**: Advice, venting, comfort, or space - couples frequently miss this one.
+* **How Do They Most Like to Be Appreciated?**: What recognition lands best for them.
+* **What Role Do They Play in Their Family?**: How they operate among the people they grew up with.
+* **After a Draining Week, How Do They Recharge?**: What they choose when nothing is planned.
+* **Name One Big Goal They Have Talked About**: A dream they have mentioned, even in passing.
+* **What Is Their Biggest Pet Peeve?**: The small annoyance that gets to them.
+* **What Did They Want to Be When They Grew Up?**: Their childhood ambition, if they have shared it.
+* **Who Is Their Closest Friend?**: First name is enough.
+* **What Is Their Go-To Comfort Meal?**: Bad-day food, not fancy favorites.
+* **What Show, Book, or Hobby Are They Into Right Now?**: Whatever holds their attention this month.
+* **Compare Answers Together**: The built-in debrief - discuss differences with curiosity, not blame.
 
-* **1. Know Your Partner** (Note, not selectable)
-	+ This is an introductory question to remind you to focus on your partner.
-* **What are their interests?** (Select multiple options, required: false)
-	+ Choose all the hobbies and activities that you know your partner enjoys doing.
-* **What is their education level?** (Select one, required: false)
-	+ Choose the level of education your partner has completed (High School, Some College, College/University, Postgraduate, or Other).
-* **What is their job?** (Text input, required: false)
-	+ Type a brief description of your partner's job or career.
-* **Know Your Partner's Abilities** (Select multiple, required: false)
-	+ Choose all the abilities you know your partner possesses (Yes, No).
-* **What are their hobbies?** (Select multiple, required: false)
-	+ Choose all the hobbies and activities you know your partner enjoys doing.
-* **What are their values?** (Select multiple, required: false)
-	+ Choose all the values that are important to your partner.
-* **What are their goals?** (Select multiple, required: false)
-	+ Choose all the goals your partner is working towards.
-* **What are their fears?** (Select multiple, required: false)
-	+ Choose all the fears your partner has expressed or struggles with.
-* **Know Your Partner's Frustrations** (Select multiple, required: false)
-	+ Choose all the areas where your partner may feel frustrated (Yes, No).
-* **What motivates them?** (Select multiple, required: false)
-	+ Choose all the things that motivate your partner (Yes, No).
-* **What are their emotional sensitivities?** (Select multiple, required: false)
-	+ Choose all the emotional areas where your partner may be sensitive (Yes, No).
-* **What are their relationships status?** (Select multiple, required: false)
-	+ Choose all the relationship statuses your partner has experienced (Single, In a Relationship, Engaged, Married, Separated, Divorced).
-* **What is their child status?** (Select multiple, required: false)
-	+ Choose all the options that apply to your partner's child status (Never had kids, Have children, Adopted, Custody battle).
-* **What is their family status?** (Select multiple, required: false)
-	+ Choose all the options that apply to your partner's family status (Active, Inactive).
-* **Know Your Partner's Family History** (Select multiple, required: false)
-	+ Choose all the options that are true about your partner's family history (Yes, No).
-* **What are their family values?** (Select multiple, required: false)
-	+ Choose all the family values that are important to your partner (Yes, No).
-* **What are their siblings' names?** (Text input, required: false)
-	+ Type the names of your partner's siblings.
-* **What is their parental status?** (Select one, required: false)
-	+ Choose the parental status of your partner (Both parents, Single Parent, Never had kids).
-* **What are their siblings' history?** (Select multiple, required: false)
-	+ Choose all the options that apply to your partner's siblings' history (Yes, No).
-* **What are their close friends' names?** (Text input, required: false)
-	+ Type the names of your partner's close friends.
-* **What is their family history?** (Text input, required: false)
-	+ Type a brief description of your partner's family history.
-* **What is their family medical history?** (Text input, required: false)
-	+ Type a brief description of your partner's family medical history.
-* **What is their work history?** (Text input, required: false)
-	+ Type a brief description of your partner's work history.
-* **Review and Score Your Results** (Note, not selectable)
-	+ Review your answers and score them to see how well you know your partner.
-
-Note: The scoring system is not implemented in this guide, as it's not part of the form's functionality.
+## Before publishing
+This quiz is a conversation starter, not an assessment - do not present results as a measure of relationship health or compatibility, and keep it out of any formal evaluation. If you are a counselor using it with clients, review the questions first and remove any that touch on sensitive history a couple is not ready for; adding two or three questions tailored to what a couple is working on makes it far more useful. Decide whether partners fill it out separately and compare later (recommended) or side by side, and say so in your instructions. Finally, consider adding a short line encouraging kindness in the debrief - differences should prompt curiosity, never scorekeeping.

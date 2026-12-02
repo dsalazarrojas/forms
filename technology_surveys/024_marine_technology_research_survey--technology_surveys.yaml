@@ -1,198 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: marine_technology_research_survey
+    title: Marine Technology Research Survey
     pages:
     - id: 1
-      name: marine_technology_research_interests
-      label: what_are_your_interests_in_marine_technology
-      hint: null
+      name: research_interests
+      label: What Are Your Interests in Marine Technology?
+      hint: List the areas of marine technology you are most interested in, such as marine sustainability, ocean acoustics, or coastal engineering.
       type: text
       options: []
       required: true
     - id: 2
       name: role_in_marine_technology
-      label: what_is_your_role_in_marine_technology
-      hint: null
+      label: What Is Your Role in Marine Technology?
+      hint: Choose the option that best describes your professional role.
       type: select_one
       options:
-      - marine engineer
-      - marine technologist
-      - researcher
+      - Marine Engineer
+      - Marine Technologist
+      - Researcher
       required: true
     - id: 3
-      name: focus_areas_of_marine_technology
-      label: what_areas_of_marine_technology_do_you_focus_on
-      hint: null
+      name: focus_areas
+      label: What Areas of Marine Technology Do You Focus On?
+      hint: Select all areas that apply to your current work or research.
       type: select_multiple
       options:
-      - marine sustainability
-      - ocean acoustics
-      - coastal engineering
+      - Marine Sustainability
+      - Ocean Acoustics
+      - Coastal Engineering
       required: true
     - id: 4
-      name: common_challenges_in_marine_technology
-      label: what_are_common_challenges_in_your_marine_technology_work
-      hint: null
+      name: common_challenges
+      label: What Are Common Challenges in Your Work?
+      hint: Describe the main challenges you face in your marine technology work.
       type: text
       options: []
       required: true
     - id: 5
-      name: suggestions_for_marine_technology_planning
-      label: do_you_have_any_suggestions_for_marine_technology_planning
-      hint: null
+      name: planning_suggestions
+      label: Do You Have Suggestions for Marine Technology Planning?
+      hint: Share any ideas for improving marine technology planning or research processes.
       type: text
       options: []
       required: false
     - id: 6
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter an email address so we can contact you if we have follow-up questions.
       type: email
       options: []
       required: true
     - id: 7
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Enter a phone number if you prefer to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 8
-      name: assigned_tool
-      label: which_tool_were_you_assigned
-      hint: null
-      type: select_one
-      options:
-      - chat jimmy
-      - other
-      required: true
-    - id: 9
-      name: other_tools_used
-      label: what_other_tools_did_you_use
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space for any other feedback about the survey or your research.
       type: text
       options: []
-      required: true
-    - id: 10
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
       required: false
-    - id: 11
-      name: date
-      label: date
-      hint: null
+    - id: 9
+      name: completion_date
+      label: Survey Completion Date
+      hint: Select today's date.
       type: date
       options: []
       required: true
-    - id: 12
-      name: time
-      label: time
-      hint: null
+    - id: 10
+      name: completion_time
+      label: Survey Completion Time
+      hint: Select the current time.
       type: time
       options: []
       required: true
-    - id: 13
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: marine_technology_research_survey_form_category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - technology surveys
-      - marine science
-      - general
-      required: true
-    - id: 15
-      name: marine_technology_research_survey_form_description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 17
-      name: output_file
-      label: output_file
-      hint: null
-      type: select_one
-      options:
-      - marine technology research survey--technology surveys
-      - marine technology research survey--general
-      - marine technology research survey--marine science
-      required: true
-    - id: 18
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: assigned_form
-      label: assigned_form
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 20
-      name: assigned_survey
-      label: assigned_survey
-      hint: null
-      type: select_one
-      options:
-      - marine technology research survey
-      - other
-      required: false
-    - id: 21
-      name: assigned_form_id
-      label: assigned_form_id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 22
-      name: assigned_form_version
-      label: assigned_form_version
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 23
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: form_version
-      label: form_version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: output_file
-      label: output_file
-      hint: null
-      type: text
-      options: []
-      required: false

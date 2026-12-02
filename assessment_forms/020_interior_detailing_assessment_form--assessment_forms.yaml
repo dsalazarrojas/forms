@@ -1,80 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: interior_detailing_assessment_form
+    title: Interior Detailing Assessment Form
     pages:
     - id: 1
-      name: vehicle_condition
-      label: Vehicle Condition
-      hint: null
+      name: vehicle_make_model
+      label: Vehicle Make and Model
+      hint: Enter the make and model of the vehicle being assessed (for example, Toyota Camry).
       type: text
       options: []
       required: true
     - id: 2
+      name: vehicle_condition
+      label: Vehicle Condition
+      hint: Select the overall condition of the vehicle at the time of assessment.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 3
       name: interior_details
       label: Interior Details
-      hint: null
+      hint: Describe the interior materials, stains, damage, or areas needing attention. Optional.
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 4
       name: interior_condition_rating
       label: Interior Condition Rating
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: interior_condition_score
-      label: Interior Condition Score
-      hint: null
-      type: number
-      options: []
+      hint: Rate the interior condition from very poor to excellent.
+      type: select_one
+      options:
+      - Very Poor
+      - Poor
+      - Fair
+      - Good
+      - Excellent
       required: true
     - id: 5
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: date_of_last_detailing
+      label: Date of Last Detailing
+      hint: Enter the date the vehicle was last detailed, if known. Optional.
+      type: date
       options: []
       required: false
     - id: 6
-      name: date_of_last_detailing
-      label: Date of Last Detailing
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter the date this assessment was completed.
       type: date
       options: []
       required: true
     - id: 7
-      name: assigned_detailer
-      label: Assigned Detailer
-      hint: null
-      type: select_one
-      options:
-      - Chat Jimmy
-      - Other
+      name: detailer_name
+      label: Detailer Name
+      hint: Enter the name of the detailer completing this assessment.
+      type: text
+      options: []
       required: true
     - id: 8
       name: contact_method
-      label: Contact Method
-      hint: null
+      label: Preferred Contact Method
+      hint: Select how the owner prefers to be contacted about the assessment. Choose all that apply. Optional.
       type: select_multiple
       options:
       - Phone
       - Email
       - Text
-      required: true
-    - id: 9
-      name: field_9
-      label: Field 9
-      hint: null
-      type: text
-      options: []
       required: false
-    - id: 10
+    - id: 9
       name: comments
       label: Comments
-      hint: null
-      type: note
+      hint: Add any other notes about the assessment, recommended work, or follow-up needed. Optional.
+      type: text
       options: []
       required: false

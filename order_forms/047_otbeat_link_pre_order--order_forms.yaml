@@ -1,93 +1,63 @@
 inputSchema:
   type: object
   properties:
-    title: OTBeat Link Pre Order
+    title: OTBeat Link Pre-Order Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your name so we can address your pre-order. Required.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: The email address where we will send the pre-order confirmation. Required.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: A phone number we can use to contact you about the order (optional).
       type: text
       options: []
       required: false
     - id: 4
       name: date
-      label: Date
-      hint: null
+      label: Preferred Date
+      hint: The date you expect to receive or collect the order, if it matters to your schedule.
       type: date
       options: []
       required: false
     - id: 5
       name: time
-      label: Time
-      hint: null
+      label: Preferred Time
+      hint: A preferred time of day for delivery, pickup, or a confirmation call (optional).
       type: time
       options: []
       required: false
     - id: 6
       name: order_notes
       label: Order Notes
-      hint: null
+      hint: Review your order details below before submitting your pre-order.
       type: note
       options: []
       required: false
     - id: 7
       name: link
       label: Link
-      hint: null
+      hint: Enter the OTBeat Link reference or code your pre-order is associated with.
       type: text
       options: []
       required: false
     - id: 8
       name: confirm_link
       label: Confirm Link
-      hint: null
+      hint: Select Yes if the link reference above is correct, or No to leave notes for it at the store.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 9
-      name: confirm_link_confirmation
-      label: Confirm Link Confirmation
-      hint: Confirm Link Confirmation
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: confirm_link_confirmation
-      label: Confirm Link Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: confirm_link
-      label: Confirm Link
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: order_notes
-      label: Order Notes
-      hint: null
-      type: note
-      options: []
       required: false

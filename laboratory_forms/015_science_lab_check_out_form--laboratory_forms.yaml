@@ -15,75 +15,68 @@ inputSchema:
     title: Science Lab Check Out Form
     pages:
     - id: 1
-      name: user_input
-      label: user_input
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: equipment_id
-      label: equipment_id
-      hint: null
+      label: Equipment ID
+      hint: The ID number printed on the equipment or its label.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: equipment_description
+      label: Equipment Description
+      hint: Name or description of the equipment being checked out.
+      type: text
+      options: []
+      required: true
     - id: 3
       name: student_name
-      label: student_name
-      hint: null
+      label: Student Name
+      hint: Your full name as it appears on your student ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: student_email
-      label: student_email
-      hint: null
+      label: Student Email
+      hint: Your school email address for check-in reminders and follow-up.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: checkout_date
-      label: checkout_date
-      hint: null
+      label: Checkout Date
+      hint: The date you are taking the equipment out.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: return_date
-      label: return_date
-      hint: null
+      label: Return Date
+      hint: The date you expect to return the equipment.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: lab_supervisor
-      label: lab_supervisor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: equipment_status
-      label: equipment_status
-      hint: Select status of equipment
+      label: Equipment Status
+      hint: Current status of the equipment at the time of this form.
       type: select_one
       options:
       - Available
       - Checked out
       - Reserved
       required: true
-    - id: 10
+    - id: 8
+      name: lab_supervisor
+      label: Lab Supervisor
+      hint: Name of the lab supervisor staff allowing the checkout.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: user_comments
-      label: user_comments
-      hint: Add any comments about the check out
+      label: Additional Comments
+      hint: Condition of the equipment, setup time, or other notes for the lab staff.
       type: text
       options: []
       required: false

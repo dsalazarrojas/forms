@@ -1,141 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: dental_health_assessment_form
+    title: Dental Health Assessment Form
     pages:
     - id: 1
-      name: patient_information
-      label: Patient Information
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full name as shown on their record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: dental_history
-      label: Dental History
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter the patient's date of birth (YYYY-MM-DD)
+      type: date
       options: []
       required: false
     - id: 3
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter the date of this dental assessment
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: chief_complaint
+      label: Chief Complaint or Reason for Visit
+      hint: Describe the main dental concern in the patient's own words
       type: text
       options: []
       required: false
-    - id: 4
-      name: medication_list
-      label: Medication List
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 5
-      name: allergies
-      label: Allergies
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: patient_oral_health
-      label: Patient Oral Health
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: dental_procedures
-      label: Dental Procedures
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: dental_prophylaxis
-      label: Dental Prophylaxis
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: dental_prophylaxis_frequencies
-      label: Prophylaxis Frequencies
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: patient_infection_control
-      label: Patient Infection Control
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: treatment_options
-      label: Treatment Options
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: patient_oral_health_risks
-      label: Patient Oral Health Risks
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: patient_dental_history
-      label: Patient Dental History
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: patient_oral_health_risks_factors
-      label: Patient Oral Health Risks Factors
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: dental_prophylaxis_frequency
-      label: Prophylaxis Frequency
-      hint: null
-      type: number
+      name: dental_history
+      label: Dental History
+      hint: Summarize past dental treatments, cleanings, and any current concerns
+      type: text
       options: []
       required: false
+    - id: 6
+      name: medical_history
+      label: Relevant Medical History
+      hint: List conditions that affect dental care (e.g., diabetes, heart condition, pregnancy)
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: medications
+      label: Current Medications
+      hint: List current medications and supplements, or write None
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: allergies
+      label: Allergies
+      hint: List drug, latex, or other allergies, or write None
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: smoking_status
+      label: Tobacco Use
+      hint: Select the best description of current tobacco use
+      type: select_one
+      options:
+      - Never used
+      - Former user
+      - Occasional use
+      - Daily use
+      required: false
+    - id: 10
+      name: oral_hygiene
+      label: Oral Hygiene Routine
+      hint: Select how often the patient brushes and flosses
+      type: select_one
+      options:
+      - Brushes twice daily and flosses daily
+      - Brushes daily but flosses rarely
+      - Brushes irregularly
+      - Needs instruction
+      required: false
+    - id: 11
+      name: current_symptoms
+      label: Current Oral Symptoms
+      hint: Select all symptoms the patient is experiencing now
+      type: select_multiple
+      options:
+      - Tooth pain or sensitivity
+      - Bleeding gums
+      - Swelling
+      - Bad breath
+      - Jaw pain or clicking
+      - No current symptoms
+      required: false
+    - id: 12
+      name: last_dental_visit
+      label: Last Dental Visit
+      hint: Enter the approximate date of the last dental examination or cleaning
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: clinician_findings
+      label: Clinician Findings
+      hint: Enter examination findings such as decay, periodontal status, and occlusion (clinician only)
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: recommended_treatment
+      label: Recommended Treatment and Preventive Plan
+      hint: Outline recommended treatments, preventive care, and recall interval
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: assessor_name
+      label: Assessor Name and Credentials
+      hint: Enter the name and credentials of the clinician completing this form
+      type: text
+      options: []
+      required: true

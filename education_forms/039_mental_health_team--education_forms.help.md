@@ -1,46 +1,40 @@
-<thinking>
+# Mental Health Appointment Intake Form - Help Guide
 
-The form purpose of this mental health team form is to collect demographic information from individuals seeking mental health services. It gathers details such as name, contact information, and relevant medical history to provide a comprehensive picture of the individual's situation. This form is designed to be completed by anyone seeking mental health care services. It's crucial to fill out this form accurately and completely to ensure the best possible care and service.
-
-Before starting, please make sure you have not filled out this form previously, as this will help avoid unnecessary duplication and ensure that your information is up-to-date.
-
-# Mental Health Team - Help Guide
 ## Purpose
-The purpose of this form is to collect demographic information from individuals seeking mental health services.
+
+This form collects the information a care team needs to prepare for a mental health appointment. New or returning clients complete it before their visit so the provider can review their contact details, appointment date, and the concerns they want to discuss. It gathers your name, contact information, appointment date, and optional details about symptoms, medical history, medications, and your current provider.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Fill out each field with your accurate and complete information.
-2. Ensure that all required fields are completed.
-3. Review your information for any errors before submitting the form.
+1. Enter your full name, email address, and phone number so the care team can confirm your appointment.
+2. Select the date of your scheduled appointment.
+3. Describe the symptoms or concerns you are currently experiencing.
+4. Share any relevant medical history, current medications, or your existing provider, if you are comfortable doing so.
+5. Review your information for accuracy and submit.
 
 ## Field-by-Field Explanation
-### 1. What is your name
-* **What is your name** (text, required): Please enter your full name as it appears on your identification documents.
 
-### 2. What is your email
-* **What is your email** (email, required): Enter your valid email address for contact and communication purposes.
-
-### 3. What is your phone number
-* **What is your phone number** (text, required): Enter your correct phone number for us to contact you.
-
-### 4. When is your appointment date
-* **When is your appointment date** (date, required): Please select your appointment date with your mental health provider.
-
-### 5. What are your symptoms
-* **What are your symptoms** (text, required): Provide a detailed description of your symptoms for the mental health provider to understand.
-
-### 6. What is your medical history
-* **What is your medical history** (text, required): Please disclose your medical history, including any past mental health issues, medical conditions, or surgeries.
-
-### 7. What are your medications
-* **What are your medications** (text, required): List all your current medications, including dosage and frequency.
-
-### 8. What is your mental health provider
-* **What is your mental health provider** (text, required): Enter the name and contact information of your current mental health provider.
+* **What Is Your Full Name?** (`client_name`): Enter your full name as it appears on your identification documents.
+* **What Is Your Email Address?** (`client_email`): Enter your email address so the care team can confirm your appointment.
+* **What Is Your Phone Number?** (`client_phone`): Enter the phone number where the care team can reach you.
+* **What Is Your Appointment Date?** (`appointment_date`): Select the date of your scheduled appointment.
+* **What Are Your Current Symptoms?** (`symptoms`): Describe the symptoms or concerns you are currently experiencing, in your own words. Optional.
+* **What Is Your Relevant Medical History?** (`medical_history`): Share any past mental health concerns, medical conditions, or treatments that may be relevant, if you are comfortable. Optional.
+* **What Medications Are You Currently Taking?** (`medications`): List any current medications, including dosage and frequency, if you are comfortable sharing this information. Optional.
+* **Who Is Your Mental Health Provider?** (`mental_health_provider`): Enter the name of your current provider or clinic, if you have one. Optional.
 
 ## Tips
-* Please be honest and accurate when filling out this form.
-* If you are unsure about any information, please discuss it with your mental health provider.
-* Remember to review your information carefully before submitting the form.
+
+* The fields about symptoms, medical history, and medications are optional — share only what you are comfortable with.
+* Be honest and accurate with the information you do provide, so the care team can prepare appropriately.
+* If you are unsure how to answer a question, discuss it with your provider at the appointment.
+* Review your contact details and appointment date carefully before submitting.
+
+## Before Publishing
+
+* This form collects sensitive health information. Make sure it is stored securely, access is limited to the care team, and your privacy policy explains how health data is handled.
+* Do not present this form as a diagnostic tool or a substitute for a clinical evaluation — it only collects information for an appointment.
+* If you offer crisis support, provide clear emergency or crisis contact information alongside the form; this form should not be used for urgent requests.
+* Confirm that the appointment date field matches your scheduling workflow before you activate the form.

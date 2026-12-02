@@ -1,26 +1,32 @@
-</thinking>
-
-# winter_event_inventory_request - Help Guide
+# Winter Event Inventory Request - Help Guide
 
 ## Purpose
-This form is used to request winter event inventory. It is intended for event organizers to submit their requests for winter event-related items.
+
+This form lets event organizers request supplies and equipment for winter-themed events such as holiday markets, outdoor festivals, and seasonal staff gatherings. It is used by the person planning the event to tell the inventory or operations team what is needed, where and when it is needed, and how it should be delivered. The request creates a trackable record for fulfillment, budgeting, and logistics.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your event's name in the "Event Name" field.
-2. Select the date of your event.
-3. For "Event Item Type", choose the type of inventory you need for your event (if applicable).
-4. List the items you need in the "Items Needed" field.
-5. Enter the event location in the "Event Location" field.
-6. Enter the name and email address of the event manager in the corresponding fields.
+1. Enter your event's name, date, and delivery location.
+2. Provide your name and work email so the inventory team can confirm availability.
+3. Choose the inventory category that best matches your primary need, then list each item with its quantity in the Items Requested field.
+4. Enter the total quantity estimate, the date you need the items on site, and whether you prefer delivery or pickup.
+5. Add a budget code if your organization requires it and include any special handling notes before submitting.
 
 ## Field-by-Field Explanation
-* **Event Name (text, required: false)**: Enter the name of your event to help us quickly identify your request.
-* **Event Date (date, required: true)**: Select the date of your event so we can schedule our delivery accordingly.
-* **Event Item Type (select_one, required: false)**: If your event requires specific types of inventory (e.g., winter clothing), select the relevant option from the dropdown list.
-* **Items Needed (text, required: false)**: List the specific items you need for your event.
-* **Event Location (text, required: true)**: Enter the location of your event so we can ensure accurate delivery.
-* **Event Manager Name (text, required: true)**: Enter the name of the event manager responsible for your event.
-* **Event Manager Email (email, required: true)**: Enter the email address of the event manager so we can contact them for further information or questions.
-* **Event Description (text, required: false)**: Provide a brief description of your event, if necessary.
+
+* **Event Name** (text, required): Official name of the winter event.
+* **Event Date** (date, required): Scheduled date of the event.
+* **Event Location** (text, required): Venue name and address for delivery.
+* **Requester Name** (text, required): Person submitting the request.
+* **Requester Email** (email, required): Work email for confirmations and questions.
+* **Inventory Category** (select_one, required): Decorations, Heating, Food Service, Signage, Apparel/Giveaways, A/V, or Other.
+* **Items Requested** (text, required): Item-by-item list with quantities, one per line.
+* **Estimated Total Quantity** (number, optional): Sum of all items for quick planning.
+* **Needed By Date** (date, required): Date items must be on site (allow lead time for winter demand).
+* **Pickup or Delivery** (select_one, required): Delivery to venue, warehouse pickup, or either.
+* **Budget Code or Cost Center** (text, optional): Accounting code to charge, if your team uses one.
+* **Additional Notes** (text, optional): Storage, temperature, or access instructions.
+
+## Before publishing
+
+Confirm the inventory categories and item examples match what your warehouse or vendor actually stocks for winter events, and set clear lead-time and cutoff rules in the form description so requesters know when late requests cannot be fulfilled. This form only collects a request — it does not guarantee availability or delivery — so describe how approvals and confirmations are communicated. Keep requester contact information to operational use only and follow your data-retention policy for event records.

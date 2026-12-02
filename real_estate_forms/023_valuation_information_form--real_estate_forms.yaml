@@ -1,71 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: valuation_information_form
+    title: Property Valuation Information Form
     pages:
     - id: 1
       name: form_info
-      label: valuation information form
-      hint: null
+      label: Valuation reference
+      hint: Enter a name or reference for this valuation request.
       type: text
       options: []
       required: false
     - id: 2
       name: property_type
-      label: Property Type
-      hint: null
+      label: Property type
+      hint: Choose the class of property being valued.
       type: select_one
       options:
       - Residential
       - Commercial
       - Land
-      required: false
+      required: true
     - id: 3
       name: property_value
-      label: property value
-      hint: null
+      label: Estimated property value
+      hint: Approximate current market value, in whole dollars.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: location
-      label: location
-      hint: null
+      label: Location
+      hint: Neighborhood, city, or county where the property sits.
       type: note
       options: []
       required: false
     - id: 5
       name: address
-      label: address
-      hint: null
+      label: Property address
+      hint: Full street address of the property being valued.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: property_use
-      label: Property Use
-      hint: null
+      label: Property use
+      hint: Select the use or uses the property serves.
       type: select_multiple
       options:
       - Primary Residence
       - Rental
       - Investment
       - Other
-      required: false
+      required: true
     - id: 7
       name: property_condition
-      label: Property Condition
-      hint: null
+      label: Property condition
+      hint: Choose the overall condition of the property.
       type: select_one
       options:
-      - New
-      - Used
+      - Excellent
+      - Good
+      - Fair
+      - Needs repair
       - Damaged
-      required: false
+      required: true
     - id: 8
       name: property_age
-      label: Property Age
-      hint: null
+      label: Property age
+      hint: Approximate age of the property, in years.
       type: number
       options: []
-      required: false
+      required: true

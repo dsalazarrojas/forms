@@ -1,51 +1,27 @@
-# return_to_office_survey - Help Guide
+# Return to Office Survey - Help Guide
+
 ## Purpose
-The return_to_office_survey form is designed to collect feedback and suggestions from employees on returning to the office. This will help management understand the feasibility and potential benefits of remote work arrangements.
+This survey collects feedback from employees about returning to the office, so management can understand current work arrangements and what a future return-to-office policy should look like. It asks about how often you work from the office today, how often you would prefer to, and the reasons and concerns behind your preferences. Responses are reviewed by the human resources and leadership teams before any policy decision is made.
 
 ## How To Complete This Form
-
-To complete this form, follow the steps below:
-
-1. Select the frequency at which you travel to the office.
-2. Choose the reasons you would like to return to the office (if any).
-3. Select your work situation (Remote, Hybrid, or In-office).
-4. Select the impact you think returning to the office would have on your productivity, culture, and job satisfaction (if any).
-5. If applicable, estimate the number of days you would like to return to the office.
-6. Provide any additional comments or suggestions.
-7. Enter your email address and phone number (if you'd like to be contacted regarding your feedback).
+1. Enter your name and select your department so your feedback can be routed correctly.
+2. Tell us your current work situation and how often you are in the office today.
+3. Choose how often you would prefer to work from the office.
+4. Select the reasons that would motivate you to return, and any concerns that would make it harder.
+5. If you want a hybrid schedule, enter the number of in-office days you would prefer.
+6. Add any additional comments and, if you are open to a follow-up, your work email.
 
 ## Field-by-Field Explanation
+* **Employee Name**: Your full name. This helps us route your feedback to the right team.
+* **Department**: The team or business area you belong to.
+* **Current Work Situation**: Whether you currently work Remote, Hybrid, or In office.
+* **How Often Do You Currently Work From the Office?**: Your actual in-office frequency today.
+* **How Often Would You Prefer to Work From the Office?**: Your ideal frequency, assuming a full working week.
+* **Reasons You Would Return to the Office**: Select all the reasons that would make returning worthwhile for you, including "None of these" if nothing would.
+* **Preferred Days Per Week in the Office**: If you prefer a hybrid schedule, enter a number from 1 to 5.
+* **Concerns About Returning to the Office**: Select all concerns that would make a return difficult for you, including "No concerns" if none apply.
+* **Additional Comments**: Open space for anything not covered by the other questions.
+* **Work Email**: Optional, only if you are willing to discuss your answers in more detail.
 
-* **Travel Frequency**: Select the frequency at which you travel to the office. This will help us understand how often employees are currently visiting the office.
-	+ Always
-	+ Rarely
-	+ Occasionally
-	+ Never
-* **Reasons for Returning**: If you would like to return to the office, choose the reasons that apply to you. This could be for commute time, work-life balance, social interaction, job security, or personal purpose.
-	+ Commute time
-	+ Work life balance
-	+ Social interaction
-	+ Job security
-	+ Personal purpose
-* **Return to Office**: If you have a specific number of days you would like to return to the office, enter it here.
-* **Work Situation**: Select your current work situation.
-	+ Remote
-	+ Hybrid
-	+ In office
-* **Impact of Returning**: If you think returning to the office would have an impact on your productivity, culture, or job satisfaction, select the relevant option(s).
-	+ Increased productivity
-	+ Improved culture
-	+ Increased satisfaction
-	+ Decreased turnover
-	+ Improved communication
-* **Return on Investment**: If you have an estimate of the number of days you would like to return to the office, enter it here.
-* **Comments**: Share any additional thoughts or suggestions on returning to the office.
-* **Open-Ended Comments**: Provide any additional open-ended comments or suggestions.
-* **Email**: Enter your email address so we can contact you regarding your feedback.
-* **Phone Number**: Enter your phone number if you would like to be contacted regarding your feedback.
-
-## Tips
-
-* Please be honest and accurate in your responses.
-* If you have any questions or concerns, feel free to reach out to us.
-* We appreciate your feedback and suggestions.
+## Before Publishing
+This is an internal opinion survey, not a formal research study, and it does not guarantee any specific policy outcome. Before publishing, confirm the survey is limited to employees and that responses will be kept confidential and reported only in aggregate. If the company intends to use results to justify a policy change, share the survey's stated purpose and timeframe with employees first so expectations match the decision-making process.

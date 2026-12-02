@@ -1,133 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: piercing_request_form
+    title: Piercing Appointment Request Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Info
-      hint: null
-      type: text
+      name: intro_note
+      label: Appointment Request Information
+      hint: Fill out the details below to request a piercing appointment. Studio staff will confirm availability.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: piercing_info
-      label: Piercing Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: appointment_info
-      label: Appointment Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: consent
-      label: Consent
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: client_info_name
-      label: Name
-      hint: null
+      name: client_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on your ID
       type: text
       options: []
       required: true
-    - id: 8
-      name: client_info_email
-      label: Email
-      hint: null
+    - id: 3
+      name: client_email
+      label: Email Address
+      hint: Enter the email where you want to receive appointment confirmation
       type: email
       options: []
       required: true
-    - id: 9
-      name: client_info_phone
-      label: Phone
-      hint: null
+    - id: 4
+      name: client_phone
+      label: Phone Number
+      hint: Enter the best phone number to reach you about this appointment
       type: text
       options: []
       required: true
-    - id: 10
-      name: piercing_info_piercing_type
-      label: Type
-      hint: null
+    - id: 5
+      name: client_age_confirmation
+      label: Age Confirmation
+      hint: Confirm you meet the studio's age requirement and will bring valid ID
       type: select_one
       options:
-      - Cartilage
-      - Eyebrow
-      - Helix
+      - I am 18 or older and will bring photo ID
+      - I am under 18 and will come with a parent or legal guardian and ID
       required: true
-    - id: 11
-      name: piercing_info_body_area
-      label: Body
-      hint: null
-      type: select_multiple
+    - id: 6
+      name: piercing_type
+      label: Piercing Type
+      hint: Select the type of piercing you are requesting
+      type: select_one
       options:
       - Earlobe
-      - Eyebrow
-      - Finger
-      - Helix
-      - Navel
-      - Neck
+      - Cartilage / Helix
+      - Nose / Nostril
       - Septum
-      - Surrounding
+      - Eyebrow
+      - Navel
+      - Lip
+      - Other
       required: true
-    - id: 12
-      name: appointment_info_date
-      label: Date
-      hint: null
+    - id: 7
+      name: piercing_body_area
+      label: Body Placement Details
+      hint: Describe the exact placement, for example left ear upper helix or right nostril
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: appointment_date
+      label: Preferred Date
+      hint: Select your first-choice date for the appointment
       type: date
       options: []
       required: true
-    - id: 13
-      name: appointment_info_time
-      label: Time
-      hint: null
+    - id: 9
+      name: appointment_time
+      label: Preferred Time
+      hint: Select your preferred time slot
       type: time
       options: []
       required: true
-    - id: 14
-      name: appointment_info_duration
-      label: Duration
-      hint: null
-      type: number
+    - id: 10
+      name: appointment_alternate_date
+      label: Alternate Date
+      hint: Provide a second-choice date in case your first choice is unavailable
+      type: date
       options: []
-      required: true
-    - id: 15
-      name: consent_consent
-      label: Consent
-      hint: null
+      required: false
+    - id: 11
+      name: allergies_medical
+      label: Allergies or Medical Conditions
+      hint: List any metal allergies, skin conditions, or bleeding disorders the piercer should know about
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: consent_acknowledgement
+      label: Consent and Aftercare Acknowledgement
+      hint: Confirm you understand the procedure, risks, and aftercare requirements
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Yes, I understand and consent to the piercing procedure and aftercare
+      - No, I have questions and would like staff to contact me first
       required: true
-    - id: 16
-      name: payment_method_method
-      label: Method
-      hint: null
+    - id: 13
+      name: payment_method
+      label: Preferred Payment Method
+      hint: Select how you plan to pay at the appointment
       type: select_one
       options:
       - Cash
-      - Credit/Debit Card
-      - PayPal
-      required: true
+      - Credit or Debit Card
+      - Other
+      required: false
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any questions or details for the piercer
+      type: text
+      options: []
+      required: false

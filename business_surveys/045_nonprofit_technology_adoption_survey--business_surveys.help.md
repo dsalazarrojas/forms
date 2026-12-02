@@ -1,31 +1,23 @@
-# Nonprofit Technology Adoption Survey - Help Guide
+# Nonprofit Technology Adoption Survey — Help Guide
+
 ## Purpose
-The Nonprofit Technology Adoption Survey is designed to collect information from non-profit organizations about their adoption of technology. This survey aims to gather insights on which tools have been adopted, the challenges faced during adoption, training needs, implementation time, and other relevant details.
+This survey maps how nonprofit organizations actually adopt and use everyday technology. One respondent per organization — typically an operations lead, office manager, or executive director — reports which categories of tools are in active use, what obstacles slowed adoption, where training is lacking, and who championed the most recent rollout. Sector support organizations and consortiums use the results to target training programs and negotiate better group pricing around demonstrated gaps rather than assumptions.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. **Nonprofit Technology Adoption Survey**: Enter a brief description of the survey or your thoughts on the technology adoption in your non-profit organization.
-2. **What tools have you adopted?**: Select all the tools that your non-profit organization has adopted from the available options (tool-1, tool-2, tool-3).
-3. **What challenges did you face when adopting this technology?**: Provide a written note on the challenges you faced during the technology adoption process.
-4. **What training needs do you have for technology?**: Select the option that best describes your training needs (option-1, option-2).
-5. **How long did it take to implement the technology?**: Enter the date of when the technology was implemented.
-6. **By whom was the technology adopted?**: Select the person or department that adopted the technology (option-1, option-2).
-7. **Which organization level adopted the technology?**: Select the level within your non-profit organization that adopted the technology (option-1, option-2).
-8. **Which department adopted the technology?**: Select the department within your non-profit organization that adopted the technology (option-1, option-2).
+1. Select every tool category your organization actively uses today — leave out anything tried and abandoned.
+2. Describe the biggest obstacle you hit during your most recent adoption.
+3. Mark every area where staff need training, and give the date your most recent tool went live.
+4. Identify who led that adoption, your staff size, and which department started it.
 
 ## Field-by-Field Explanation
+* **About This Survey** — Intro note explaining scope and time commitment.
+* **Tools Your Organization Has Adopted** — Multi-select covering donor CRMs, email marketing, accounting, grant management, volunteer scheduling, case management, websites, collaboration suites, and project management.
+* **Challenges Faced During Adoption** — Free-text description of the biggest obstacle: cost, staff time, data migration, training, or resistance to change.
+* **Training Needs** — Multi-select of skill gaps, from data cleanup to connecting tools to each other; choose "No Training Needed" only if it is genuinely true.
+* **Date Your Most Recent Tool Went Live** — When the newest tool entered daily use, showing how current your adoption wave is.
+* **Who Led the Most Recent Adoption?** — Whether the push came from leadership, operations, program staff, IT, the board, or the whole team.
+* **Number of Paid Staff** — Headcount band used to benchmark organizations of similar size.
+* **Department Where Adoption Started** — Which function first drove the change.
 
-* **Nonprofit Technology Adoption Survey** (`name`: `nonprofit_technology_adoption_survey`, `type`: `text`): Enter a brief description of the survey or your thoughts on the technology adoption in your non-profit organization.
-* **What tools have you adopted?** (`name`: `nonprofit_adopted_technology`, `type`: `select_multiple`): Select all the tools that your non-profit organization has adopted from the available options (tool-1, tool-2, tool-3).
-* **What challenges did you face when adopting this technology?** (`name`: `technology_adopted_challenge`, `type`: `note`): Provide a written note on the challenges you faced during the technology adoption process.
-* **What training needs do you have for technology?** (`name`: `nonprofit_training_needs`, `type`: `select_one`): Select the option that best describes your training needs (option-1, option-2).
-* **How long did it take to implement the technology?** (`name`: `nonprofit_implementation_time`, `type`: `date`): Enter the date of when the technology was implemented.
-* **By whom was the technology adopted?** (`name`: `nonprofit_adopted_by`, `type`: `select_one`): Select the person or department that adopted the technology (option-1, option-2).
-* **Which organization level adopted the technology?** (`name`: `nonprofit_organizational_level`, `type`: `select_one`): Select the level within your non-profit organization that adopted the technology (option-1, option-2).
-* **Which department adopted the technology?** (`name`: `nonprofit_department_name`, `type`: `select_one`): Select the department within your non-profit organization that adopted the technology (option-1, option-2).
-
-## Tips
-* Be honest and thorough in your responses to ensure accurate information is collected.
-* Please select all relevant tools that your non-profit organization has adopted.
-* If you have any further questions or concerns, please contact form@gic.mx.
+## Before publishing
+Small organizations are easy to identify once staff size and department are known, so decide whether results will be shared publicly or only in aggregate before launch — and say so in the invitation. Ask respondents to keep vendor contract numbers, license keys, and pricing out of the free-text challenge box; those belong in procurement records, not a survey that may be shared. If you plan to publish benchmarks, pair this survey with a separate budget question or dataset, since adoption without spend context often misleads. Name specific vendors only if your comparison intends to name them; otherwise the category-level options here keep results vendor-neutral. This survey documents self-reported adoption status; it does not evaluate any vendor's product quality and should not be cited as an endorsement.

@@ -1,216 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: wildlife_photographer_accommodation_form
+    title: Wildlife Photographer Accommodation Booking Form
     pages:
     - id: 1
+      name: guest_name
+      label: Full Name
+      hint: Name as on your ID for check-in
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: For booking confirmation and pre-arrival details
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: For urgent updates about your stay
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: arrival_date
       label: Arrival Date
-      hint: null
+      hint: When you plan to check in
       type: date
       options: []
-      required: false
-    - id: 2
-      name: arrival_time
-      label: Arrival Time
-      hint: null
-      type: time
+      required: true
+    - id: 5
+      name: departure_date
+      label: Departure Date
+      hint: Your planned check-out date
+      type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 6
+      name: number_of_guests
+      label: Number of Guests
+      hint: Including yourself
+      type: number
+      options: []
+      required: true
+    - id: 7
       name: accommodation_type
       label: Accommodation Type
-      hint: null
+      hint: Choose the lodging that best fits your fieldwork
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: accommodation_type_other
-      label: Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: accommodation_type_other_input
-      label: Accommodation Type Other Input
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: accommodation_preferences
-      label: Accommodation Preferences
-      hint: null
+      - Private Room — Lodge
+      - Shared Room — Lodge
+      - Self-Catering Cabin
+      - Tented Camp
+      - Campsite
+      required: true
+    - id: 8
+      name: room_preferences
+      label: Room Preferences
+      hint: Select all that apply
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: accommodation_preferences_1
-      label: Private room
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: accommodation_preferences_2
-      label: Shared room
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      - Early check-in for dawn shoots
+      - Late check-out for dusk shoots
+      - Ground floor or easy gear access
+      - Quiet location
+      - Workspace or editing desk
       required: false
     - id: 9
-      name: accommodation_preferences_3
-      label: Accommodation Preferences 3
-      hint: null
-      type: select_one
+      name: photography_needs
+      label: Photography-Specific Needs
+      hint: Select all that apply
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Secure gear storage
+      - Battery charging station
+      - Vehicle access or guide for field outings
+      - Hide or lookout access
+      - Laundry service for field clothing
       required: false
     - id: 10
-      name: accommodation_preferences_4
-      label: Smoking allowed
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Allergies, vegetarian, or other meal needs — leave blank if none
+      type: text
+      options: []
       required: false
     - id: 11
-      name: accommodation_preferences_5
-      label: Accommodation Preferences 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: accommodation_preferences_6
-      label: Pet allowed
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: accommodation_preferences_7
-      label: Accommodation Preferences 7
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: accommodation_preferences_7_input
-      label: Accommodation Preferences 7 Input
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: accommodation_preferences_8
-      label: Accommodation Preferences 8
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: accommodation_preferences_9
-      label: Accommodation Preferences 9
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: accommodation_preferences_10
-      label: Accommodation Preferences 10
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
       name: special_requests
       label: Special Requests
-      hint: null
+      hint: Anything else about your stay or shooting schedule
       type: text
       options: []
-      required: false
-    - id: 19
-      name: special_requests_input
-      label: Special Requests Input
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: special_requests_1
-      label: Special Requests 1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: special_requests_2
-      label: Special Requests 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: special_requests_3
-      label: Special Requests 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: special_requests_4
-      label: Special Requests 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: special_requests_5
-      label: Special Requests 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: special_requests_6
-      label: Special Requests 6
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

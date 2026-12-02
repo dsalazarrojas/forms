@@ -1,188 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: pet_adoption_support_donation_form
+    title: Pet Adoption Support Donation Form
     pages:
     - id: 1
-      name: pet_adoption_support_donation_form_page_1
-      label: pet_adoption_support_donation_form_page_1_label
-      hint: null
+      name: donor_name
+      label: Full Name
+      hint: Your name for the donation receipt
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: donor_email
+      label: Email Address
+      hint: Where to send your receipt and updates
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: donor_phone
+      label: Phone Number
+      hint: Optional — for questions about your donation only
       type: text
       options: []
       required: false
-    - id: 2
-      name: pet_adoption_support_donation_form_page_2
-      label: pet_adoption_support_donation_form_page_2_label
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: pet_adoption_support_donation_form_page_3
-      label: pet_adoption_support_donation_form_page_3_label
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 4
-      name: pet_adoption_support_donation_form_page_4
-      label: pet_adoption_support_donation_form_page_4_label
-      hint: null
+      name: donation_amount
+      label: Donation Amount
+      hint: Choose a preset amount or enter Other
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - $25 — Food and Supplies
+      - $50 — Medical Care
+      - $100 — Adoption Support
+      - $250 — Shelter Sponsorship
+      - Other — Enter Below
+      required: true
     - id: 5
-      name: pet_adoption_support_donation_form_page_5
-      label: pet_adoption_support_donation_form_page_5_label
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: other_amount
+      label: Other Amount
+      hint: If you chose Other above, enter the amount in USD, e.g. 75
+      type: number
+      options: []
       required: false
     - id: 6
-      name: pet_adoption_support_donation_form_page_6
-      label: pet_adoption_support_donation_form_page_6_label
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: donation_frequency
+      label: Donation Frequency
+      hint: One-time or monthly support
+      type: select_one
+      options:
+      - One-Time
+      - Monthly
+      required: true
     - id: 7
-      name: pet_adoption_support_donation_form_page_7
-      label: pet_adoption_support_donation_form_page_7_label
-      hint: null
-      type: time
-      options: []
+      name: donation_purpose
+      label: How Would You Like Your Gift Used?
+      hint: Select all that matter most to you
+      type: select_multiple
+      options:
+      - General Adoption Support
+      - Medical Care and Vaccinations
+      - Food and Supplies
+      - Foster Program
+      - Facility and Transport
       required: false
     - id: 8
-      name: pet_adoption_support_donation_form_page_8
-      label: pet_adoption_support_donation_form_page_8_label
-      hint: null
-      type: note
-      options: []
+      name: pet_interest
+      label: Are You Interested in Adopting a Pet?
+      hint: Let us know if you would like adoption information as well
+      type: select_one
+      options:
+      - Yes — Please Send Adoption Information
+      - No — Donation Only
+      - I Am Already Adopting
       required: false
     - id: 9
-      name: pet_adoption_support_donation_form_page_9
-      label: pet_adoption_support_donation_form_page_9_label
-      hint: null
-      type: email
+      name: pet_type_interest
+      label: Type of Pet You Support or Hope to Adopt
+      hint: e.g. Dogs, Cats, Either, Small Animals
+      type: text
       options: []
       required: false
     - id: 10
-      name: pet_adoption_support_donation_form_page_10
-      label: pet_adoption_support_donation_form_page_10_label
-      hint: null
+      name: dedication
+      label: Dedication or Tribute
+      hint: Optional — "In honor of..." or "In memory of..." to show on acknowledgment
       type: text
       options: []
       required: false
     - id: 11
-      name: pet_adoption_support_donation_form_page_11
-      label: pet_adoption_support_donation_form_page_11_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: anonymous
+      label: Acknowledgment Preference
+      hint: How should we list your name?
+      type: select_one
+      options:
+      - List My Name Publicly
+      - Keep My Gift Anonymous
+      required: true
     - id: 12
-      name: pet_adoption_support_donation_form_page_12
-      label: pet_adoption_support_donation_form_page_12_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: payment_method
+      label: Preferred Payment Method
+      hint: You will complete payment on the next secure step
+      type: select_one
+      options:
+      - Credit or Debit Card
+      - Bank Transfer or ACH
+      - PayPal
+      - Mail a Check
+      required: true
     - id: 13
-      name: pet_adoption_support_donation_form_page_13
-      label: pet_adoption_support_donation_form_page_13_label
-      hint: null
+      name: comments
+      label: Message to the Rescue Team
+      hint: Any extra note you would like to share with staff and volunteers
       type: text
       options: []
       required: false
     - id: 14
-      name: pet_adoption_support_donation_form_page_14
-      label: pet_adoption_support_donation_form_page_14_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: pet_adoption_support_donation_form_page_15
-      label: pet_adoption_support_donation_form_page_15_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: pet_adoption_support_donation_form_page_16
-      label: pet_adoption_support_donation_form_page_16_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: pet_adoption_support_donation_form_page_17
-      label: pet_adoption_support_donation_form_page_17_label
-      hint: null
+      name: receipt_preference
+      label: Receipt Delivery
+      hint: How would you like your donation receipt sent?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: pet_adoption_support_donation_form_page_18
-      label: pet_adoption_support_donation_form_page_18_label
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: pet_adoption_support_donation_form_page_19
-      label: pet_adoption_support_donation_form_page_19_label
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: pet_adoption_support_donation_form_page_20
-      label: pet_adoption_support_donation_form_page_20_label
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: pet_adoption_support_donation_form_page_21
-      label: pet_adoption_support_donation_form_page_21_label
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: pet_adoption_support_donation_form_page_22
-      label: pet_adoption_support_donation_form_page_22_label
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: pet_adoption_support_donation_form_page_23
-      label: pet_adoption_support_donation_form_page_23_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: pet_adoption_support_donation_form_page_24
-      label: pet_adoption_support_donation_form_page_24_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: pet_adoption_support_donation_form_page_25
-      label: pet_adoption_support_donation_form_page_25_label
-      hint: null
-      type: text
-      options: []
+      - Email Receipt
+      - Mailed Receipt — Use Address on File
+      - No Receipt Needed
       required: false

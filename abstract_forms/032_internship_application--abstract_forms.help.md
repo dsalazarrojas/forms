@@ -1,33 +1,33 @@
-# internship_application - Help Guide
+# Internship Application Form - Help Guide
+
 ## Purpose
-This form is designed to collect information from individuals applying for an internship opportunity.
+This form collects applications for an internship opportunity. It gathers the applicant's contact and education details, relevant experience and skills, internship area of interest, and availability so the hiring team can screen candidates and invite qualified applicants to the next stage.
 
 ## How To Complete This Form
-1. **User Information**: Provide your basic user information, including your name and any other relevant details.
-2. **Contact Information**: Enter your contact details, such as your email and phone number.
-3. **Upload Resume**: If applicable, upload a copy of your resume.
-4. **Education Background**: Share your educational background, including any relevant degrees or certifications.
-5. **Work Experience**: Describe your previous work experience, if applicable.
-6. **Skills**: Select the skills you have, such as Software Development, Cloud Computing, Database Management, and Data Analysis.
-7. **Languages**: Choose the languages you are proficient in, such as English, Chinese, Japanese, Korean, French, and Spanish.
-8. **Career Goal**: Describe your career goal and what you are looking for in an internship.
-9. **Motivation Statement**: Explain why you are a good fit for this internship opportunity.
-10. **Expected Start Date**: Enter your expected start date for the internship.
-11. **Expected End Date**: Enter your expected end date for the internship.
-12. **Work Status**: Select your current work status, such as Part-time, Full-time, or Intern.
-13. **Available Start Date**: Enter the date you are available to start the internship.
+Fill in your personal and education details, select your current level and desired internship area, check the skills and languages that apply, and write a brief motivation statement explaining your interest. Provide your available start and end dates and your schedule preference, then submit once.
 
 ## Field-by-Field Explanation
-* **User Information (User Information)**: A required field to provide your basic user information.
-* **Contact Information (Contact Information)**: A field to enter your contact details.
-* **Resume (Resume)**: An optional field to upload a copy of your resume.
-* **Education Background (Education Background)**: A field to share your educational background, including any relevant degrees or certifications.
-* **Work Experience (Work Experience)**: A field to describe your previous work experience, if applicable.
-* **Skills (Skills)**: A required field to select the skills you have, such as Software Development, Cloud Computing, Database Management, and Data Analysis.
-* **Languages (Languages)**: A required field to choose the languages you are proficient in, such as English, Chinese, Japanese, Korean, French, and Spanish.
-* **Career Goal (Career Goal)**: A field to describe your career goal and what you are looking for in an internship.
-* **Motivation Statement (Motivation Statement)**: A field to explain why you are a good fit for this internship opportunity.
-* **Expected Start Date (Expected Start Date)**: A field to enter your expected start date for the internship.
-* **Expected End Date (Expected End Date)**: A field to enter your expected end date for the internship.
-* **Work Status (Work Status)**: A required field to select your current work status, such as Part-time, Full-time, or Intern.
-* **Available Start Date (Available Start Date)**: A field to enter the date you are available to start the internship.
+* **Full Name** — Your legal name. Required.
+* **Email Address** — Where we will contact you about your application. Required.
+* **Phone Number** — Best number to reach you during business hours.
+* **University or School** — Your current or most recent institution. Required.
+* **Field of Study** — Your major or degree program. Required.
+* **Current Education Level** — Undergraduate (lower or upper division), graduate, recent graduate, or other. Required.
+* **Resume or CV Summary** — Brief summary of education and experience; note where your full resume is attached if required. Optional.
+* **Relevant Work or Volunteer Experience** — Prior roles relevant to the internship.
+* **Relevant Skills** — Check all that apply: Software Development, Cloud Computing, Database Management, Data Analysis, Communication and Teamwork, or Other. Required.
+* **Languages Spoken** — Proficiency in English, Chinese, Japanese, Korean, French, Spanish, or Other.
+* **Desired Internship Area** — Team or function you are applying to. Required.
+* **Career Goal** — What you hope to gain from the internship.
+* **Why Are You a Good Fit?** — Your motivation and what you bring to the role. Required.
+* **Available Start Date** — Earliest date you can begin. Required.
+* **Available End Date** — Latest date you are available through.
+* **Availability** — Full-time, part-time, or flexible. Required.
+
+## Before Publishing
+Customize the internship areas, skills, and education levels to match your actual program — remove options that do not apply to avoid unqualified applications. State clearly the application deadline, whether the internship is paid or unpaid, location (on-site, hybrid, remote), and any eligibility requirements (enrollment status, work authorization) before sharing the form; this form alone does not determine eligibility. Handle applicant data as confidential HR information — restrict access to the hiring team, retain it only as long as your hiring policy requires, and do not request sensitive information (government IDs, bank details, or medical history) at the application stage. If you require a full resume file, add a secure upload step outside this form and link it in the summary field's hint.
+
+## Tips
+* Tailor your motivation statement to the specific internship area rather than using a generic cover letter.
+* Double-check your email address — it is the primary channel for interview invitations.
+* If your dates are flexible, note that in your career goal field so the team can consider you for multiple cohorts.

@@ -1,36 +1,44 @@
-# generic_scholarship_application_form - Help Guide
+# High School Scholarship Application - Help Guide
+
 ## Purpose
-This generic scholarship application form is used to collect information from students and their parents/guardians to determine their eligibility and requirements for scholarships.
+
+This application is how high school students apply for the scholarship programme's merit-based and need-based awards for the current academic year. Students in grades 9 through 12 complete it themselves, with contact details for a parent or guardian. It collects your school and enrollment information, the type of award you are seeking, a personal statement, and a signed confirmation that your answers are accurate.
 
 ## How To Complete This Form
-To complete this form, follow the step-by-step guide below:
 
-*   Fill in all required fields, indicated by an asterisk (\*) in the label.
-*   Ensure that you provide accurate and up-to-date information.
-*   Review each field carefully before submitting the form to avoid any errors.
+1. Fill in your name, email, home address, and (optionally) date of birth and phone number.
+2. Add your primary parent or guardian's name and phone, and say how they are related to you.
+3. Choose the scholarship type you are applying for and enter your school and grade level.
+4. Complete the optional fields that apply to you — GPA, amount requested, second parent or guardian.
+5. Write your personal statement and finish with your typed signature certifying accuracy.
 
 ## Field-by-Field Explanation
-*   **Student Name**: Enter the name of the student applying for the scholarship.
-*   **Contact Email**: Enter the email address of the student's contact person.
-*   **Student Address**: Enter the student's home address.
-*   **Date of Birth**: Enter the student's date of birth in the correct format (YYYY-MM-DD).
-*   **Student Phone**: Enter the student's phone number.
-*   **Student Gender**: Choose the student's gender (Male or Female).
-*   **Guardian Name**: Enter the name of the student's guardian or parent.
-*   **Guardian Phone**: Enter the guardian's phone number.
-*   **Scholarship Type**: Choose the type of scholarship the student is applying for (Merit or Need).
-*   **School Attended**: Enter the name of the school the student is attending.
-*   **Grade Level**: Choose the student's grade level (9th, 10th, 11th, or 12th).
-*   **Student Status**: Choose all applicable student status (Full-time, Part-time, or International).
-*   **Scholarship Amount**: Enter the amount of scholarship the student is applying for.
-*   **Student GPA**: Enter the student's GPA (if applicable).
-*   **Parent Name**: Enter the name of the student's parent or guardian.
-*   **Parent Phone**: Enter the parent's phone number.
-*   **Parent Email**: Enter the parent's email address.
-*   **Parent Relation**: Enter the relation between the parent and the student (e.g., mother, father, guardian).
-*   **Student Address 2**: Enter the student's secondary address (if applicable).
 
-## Tips
-*   Ensure that you provide accurate and up-to-date information to increase the chances of being awarded a scholarship.
-*   Review each field carefully before submitting the form to avoid any errors.
-*   If you have any questions or concerns, please contact the scholarship committee for assistance.
+* **Student Full Name** (`student_name`, text, required): Your name exactly as it appears on school records.
+* **Student Email Address** (`contact_email`, email, required): All application updates and decisions go here.
+* **Home Address** (`student_address`, text, required): Your permanent home address with city and postal code.
+* **Date of Birth** (`date_of_birth`, date, optional): Used only where an award has an age limit.
+* **Student Phone Number** (`student_phone`, text, optional): A number the committee can reach you on.
+* **Gender** (`student_gender`, select_one, optional): For donor reporting only; choose "Prefer not to say" if you would rather not answer.
+* **Parent or Guardian Full Name** (`guardian_name`, text, required): The primary adult we should contact about this application.
+* **Parent or Guardian Phone** (`guardian_phone`, text, required): Their daytime number.
+* **Scholarship Type** (`scholarship_type`, select_one, required): Merit awards recognise achievement; need-based awards consider family financial circumstances; some awards consider both.
+* **Current School** (`school_attended`, text, required): The high school you attend now, including city.
+* **Grade Level** (`grade_level`, select_one, required): 9th through 12th grade.
+* **Enrollment Status** (`student_status`, select_multiple, optional): Select every status that applies — full-time, part-time, international.
+* **Amount Requested** (`scholarship_amount`, number, optional): Only if the award terms let applicants specify an amount.
+* **Current GPA** (`student_gpa`, number, optional): On a 4.0 scale; leave blank if your school does not use GPAs.
+* **Second Parent or Guardian Name / Phone** (`parent_name`, `parent_phone`, text, optional): For families listing a second parent or guardian.
+* **Parent or Guardian Email** (`parent_email`, email, optional): Email for the primary parent or guardian named above.
+* **Relationship to Student** (`parent_relation`, select_one, required): Mother, father, stepparent, grandparent, legal guardian, or other.
+* **How Did You Hear About This Scholarship?** (`referral_source`, text, optional): Helps the committee know which outreach works.
+* **Personal Statement** (`personal_statement`, text, required): About 250 words on your goals, achievements, and why you need this scholarship.
+* **Applicant Typed Signature** (`applicant_signature`, text, required): Typing your full name certifies the application is accurate.
+
+## Before Publishing
+
+* State the actual deadlines, award amounts, and eligibility rules on the page hosting this form — this form does not itself confirm that an applicant qualifies for any award.
+* If need-based applications require proof of income or financial aid documents, list those requirements next to the form; nothing here verifies financial circumstances.
+* Decide whether GPA claims will be checked against transcripts and say so — the form records self-reported numbers only.
+* Review your privacy notice before launch: the form collects a minor's home address, date of birth, and parent contact details, so state who reviews applications and how long records are kept.
+* Confirm the gender field is genuinely needed for donor reporting in your region before enabling it; it is optional and includes "Prefer not to say".

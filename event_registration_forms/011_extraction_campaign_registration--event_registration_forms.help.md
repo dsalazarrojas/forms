@@ -1,58 +1,43 @@
-# extraction_campaign_registration - Help Guide
+# Invasive Plant Extraction Campaign Registration Form - Help Guide
 
 ## Purpose
-This form is for registering an event extraction campaign. The purpose of this form is to collect information about the campaign, including the participant's details, campaign type, and preferred dates. It also requires the participant's consent and assigned tool for the campaign.
+This form signs volunteers up for our invasive plant extraction campaign - recurring work sessions where crews pull, cut, and bag non-native plants that crowd out habitat in local natural areas. Volunteers use it to choose the sessions they can attend, request a role, and provide the emergency contact and waiver agreement required to work on site. Coordinators use the responses to build crew schedules, balance experienced hands across teams, and plan tool and refreshments logistics. No experience is needed; training happens at your first session.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in your first name in the "First Name" field.
-2. Fill in your last name in the "Last Name" field.
-3. Enter your email address in the "Email" field.
-4. Select the campaign type from the "Campaign Type" field.
-5. Choose the start and end dates of the campaign from the "Start Date" and "End Date" fields.
-6. Fill in any additional participant details in the "Participant Details" field (this is optional).
-7. Select your preferred dates from the "Preferred Dates" field (this is optional).
-8. Agree to the consent statement in the "Consent" field.
-9. Choose the assigned tool for the campaign from the "Assigned Tool" field.
-10. Select the category of the campaign from the "Category" field.
-11. Choose the output file type from the "Output File" field.
-12. Fill in a brief description of the campaign in the "Description" field (this is optional).
-13. Fill in a description of the category of the campaign in the "Category Description" field (this is optional).
-14. Fill in the form ID in the "Form ID" field (this is optional).
-15. Fill in a description of the form in the "Form Description" field (this is optional).
-16. Fill in the title of the form in the "Form Title" field (this is optional).
-17. Fill in the category of the form in the "Form Category" field (this is optional).
-18. Fill in a description of the category of the form in the "Form Category Description" field (this is optional).
-19. Fill in tags for the category of the form in "Form Category Tags" field (this is optional).
-20. Fill in any additional tags for the form in "Form Tags" field (this is optional).
-21. Fill in any comments for the form in "Form Comments" field (this is optional).
-22. Fill in comments specific to the form in "Form Comments Text" field (this is optional).
+1. Enter your name, email, and phone number so we can confirm your spot and reach you on session days.
+2. Select every session window you could realistically attend - pick generously, it helps us schedule crews.
+3. Choose the volunteer role you want most and tell us your prior experience, if any.
+4. Add an emergency contact who is not attending with you.
+5. Read the linked volunteer waiver and safety guidelines, then answer the waiver question; add a photo release decision if you like.
+6. Submit - your confirmation email includes meeting points and what to bring.
 
 ## Field-by-Field Explanation
 
-* **First Name** (text, required): Enter your first name.
-* **Last Name** (text, required): Enter your last name.
-* **Email** (email, required): Enter your email address.
-* **Campaign Type** (select one, optional): Select the type of campaign you are registering for.
-* **Start Date** (date, required): Choose the start date of the campaign.
-* **End Date** (date, required): Choose the end date of the campaign.
-* **Participant Details** (note, optional): Fill in any additional participant details.
-* **Preferred Dates** (select multiple, optional): Select your preferred dates.
-* **Consent** (select one, required): Agree to the consent statement.
-* **Phone** (text, optional): Enter your phone number.
-* **Assigned Tool** (select one, required): Choose the assigned tool for the campaign.
-* **Category** (select one, required): Select the category of the campaign.
-* **Output File** (select one, required): Choose the output file type.
-* **Description** (text, optional): Fill in a brief description of the campaign.
-* **Category Description** (text, optional): Fill in a description of the category of the campaign.
-* **Form ID** (text, optional): Enter the form ID.
-* **Form Description** (text, optional): Enter a description of the form.
-* **Form Title** (text, optional): Enter the title of the form.
-* **Form Category** (text, optional): Enter the category of the form.
-* **Form Category Description** (text, optional): Enter a description of the category of the form.
-* **Form Category Tags** (text, optional): Enter tags for the category of the form.
-* **Form Tags** (text, optional): Enter any additional tags for the form.
-* **Form Comments** (text, optional): Enter any comments for the form.
-* **Form Comments Text** (text, optional): Enter comments specific to the form.
+* **About This Campaign** (note): What the campaign involves and what is provided on site. Nothing to fill in here.
+* **First Name** (text, required): The name for our crew roster.
+* **Last Name** (text, required): Matches you to the sign-in sheet and your waiver record.
+* **Email** (email, required): Where confirmations, maps, and cancellation notices are sent.
+* **Phone Number** (text, required): Day-of contact for schedule or location changes.
+* **Sessions You Can Attend** (select_multiple, required): The time windows that work for your schedule.
+* **Preferred Volunteer Role** (select_one, required): Ground crew, crew lead, registration table, or gear checkout.
+* **Prior Experience (optional)** (select_one): First-timer through regular volunteer - used only to balance crews.
+* **Emergency Contact Name** (text, required): Who we call if anything happens while you are on site.
+* **Emergency Contact Phone** (text, required): That person's best number during session hours.
+* **Volunteer Waiver Agreement** (select_one, required): Confirms you have read and accepted the waiver and safety guidelines, or asks us to send a copy first.
+* **Photo Release (optional)** (select_one): Whether we may include you in event photos.
+* **Mobility, Allergies, or Health Notes (optional)** (text): Anything that helps us assign you to a suitable station.
+* **Relevant Skills or Experience (optional)** (text): Plant ID, first aid certification, leadership experience, and similar.
+* **Anything Else We Should Know?** (text): Group sign-ups, ride shares, or questions for the coordinators.
 
-Note that not all fields are required, and some fields are optional. Please fill in the required fields first before proceeding to the next step.
+**Tips:**
+
+* Select multiple session windows even if some are maybes - crews are planned from these answers.
+* Your waiver answer must say "I agree" before you can work on site; choose the "send me a copy" option if you have not read it yet.
+* Wear closed-toe shoes and long pants; bring water - tools and gloves are provided.
+
+## Before publishing
+* Link the actual volunteer waiver and safety guidelines document before sharing this form - the waiver question references it, and an unreachable link leaves volunteers stuck on a required question.
+* State your minimum age policy clearly and collect guardian signatures separately for anyone under 18; this form alone does not capture parental consent.
+* Confirm each session's meeting point, parking, and toilet access are published somewhere the confirmation email can link to.
+* Decide in advance how cancellations (weather, site closures) are announced, and make sure the phone/email collected here feed that notification list.
+* Emergency contact details and health notes are safety data: restrict who can view responses, and delete them after the season ends unless volunteers opt in to future campaigns.

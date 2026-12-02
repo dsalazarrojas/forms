@@ -1,39 +1,47 @@
 # Quality Benchmark Data Access Request Form - Help Guide
+
 ## Purpose
-This form is used to collect information from users who need access to quality benchmark data. Fill out this form to submit your request and we will get back to you with more information on how to proceed.
+
+This form is used by employees and partners to request access to the organization's quality benchmark data. It collects the requester's contact details, department, the specific benchmark data sets needed, the intended use, and the required access level. The data governance team reviews the request to decide whether access can be granted and at what level.
 
 ## How To Complete This Form
-To complete this form, simply fill out the required fields with the requested information and submit. Please make sure to fill out all the fields marked as required.
+
+1. Enter your name, work email, job title, and organization.
+2. Select your department and describe exactly how the data will be used.
+3. Select the benchmark data sets you need and the date range covered.
+4. Choose the access level required for your work.
+5. Confirm your approval status and select today's date.
+6. Review and submit.
 
 ## Field-by-Field Explanation
 
-* **First Name (1)**: Please enter your first name.
-* **Email (2)**: Please enter your email address. This will be used to contact you about your request.
-* **Department (3)**: Select your department from the list. Please note that this field is required.
-* **Job Title (4)**: Enter your job title. This can be left blank if you don't have one.
-* **Company (5)**: Enter your company name. This can be left blank if you don't have one.
-* **Date (6)**: Enter the date you need access to the quality benchmark data. This can be in the format MM/DD/YYYY.
-* **Time (7)**: Enter the time you need access to the quality benchmark data. This can be in the format 12:00 PM or 13:00:30.
-* **Department (Multiple) (8)**: Select all the departments you need access to. Please note that this field is required.
-* **Job Title Note (9)**: Enter any notes about your job title.
-* **Company Phone (10)**: Enter your company phone number. This can be left blank if you don't have one.
-* **Department Note (11)**: Enter any notes about your department.
-* **Company Email (12)**: Enter your company email address. This can be left blank if you don't have one.
-* **Department Phone (13)**: Enter your department phone number. This can be left blank if you don't have one.
-* **Job Title Email (14)**: Enter your job title email address. This can be left blank if you don't have one.
-* **Department Phone Note (15)**: Enter any notes about your department phone.
-* **Department Email (16)**: Enter your department email address. This can be left blank if you don't have one.
-* **Job Title Phone (17)**: Enter your job title phone number. This can be left blank if you don't have one.
-* **Department Phone Note (18)**: Enter any notes about your department phone.
-* **Job Title Phone Note (19)**: Enter any notes about your job title phone.
-* **Job Title Department Phone (20)**: Enter your job title department phone number. This can be left blank if you don't have one.
-* **Department (22)**: Select your department from the list. Please note that this field is required.
-* **Department Email Note (23)**: Enter any notes about your department email.
-* **Department Phone Note (24)**: Enter any notes about your department phone.
-* **Job Title (25)**: Enter your job title. This can be left blank if you don't have one.
+* **First Name** (text, required): Your first name.
+* **Last Name** (text, required): Your last name.
+* **Work Email Address** (email, required): The address the data governance team will use to respond.
+* **Job Title** (text, required): Your current job title.
+* **Company or Organization** (text, required): Your organization or company name.
+* **Department** (select one, required): The department that will use the data.
+* **Purpose of the Request** (text, required): How you will use the benchmark data. Be specific — requests with a clear purpose are approved faster.
+* **Benchmark Data Sets Needed** (select multiple, required): The data sets you need access to. Select all that apply.
+* **Start Date** (date, optional): The first date of the data range you need.
+* **End Date** (date, optional): The last date of the data range you need.
+* **Access Level Needed** (select one, required): The level of access your work requires, from view-only aggregated up to full edit.
+* **Who Will See the Data** (text, optional): The team members who will have access to the data.
+* **Approval Status** (select one, required): Whether your manager or department head has already approved the request.
+* **Additional Notes** (text, optional): Anything else that helps evaluate the request.
+* **Date of Request** (date, required): Today's date.
 
 ## Tips
-* Please make sure to fill out all the required fields before submitting the form.
-* If you are unsure about any of the fields, please reach out to your departmental contact for clarification.
-* We will review your request and get back to you as soon as possible.
-* Please note that your department head may need to approve your request before we can release the quality benchmark data.
+
+* Be specific about the purpose and the data sets — vague requests take longer to approve.
+* Confirm with your department head before submitting that they are willing to approve the request.
+* Choose the lowest access level that meets your needs; access is typically granted on a least-privilege basis.
+* If you need a date range, fill in both start and end dates.
+
+## Before publishing
+
+* **Data governance and approvals:** This form is a request, not an approval. Make sure the data governance or security team actually reviews each submission before granting access, and that the "Approval Status" field is verified rather than taken at face value.
+* **Sensitive data handling:** Benchmark data can be commercially sensitive or subject to internal confidentiality rules. Restrict who can view submissions, and record which data sets each requester was actually granted.
+* **Least-privilege access:** Grant only the access level requested and needed, and document the review decision so there is an audit trail of who can see what.
+* **Retention and expiry:** Decide whether access expires after a set period and communicate that to requesters in the acknowledgment they receive.
+* **Not a compliance approval:** Submitting this form does not by itself satisfy regulatory or contractual data-sharing requirements. Confirm with your compliance team what review is required for the specific data sets involved.

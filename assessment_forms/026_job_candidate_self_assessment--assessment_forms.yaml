@@ -1,70 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: job_candidate_self_assessment
+    title: Job Candidate Skills Self Assessment
     pages:
     - id: 1
-      name: job_candidiate_info
-      label: Job Candidiate Info
-      hint: null
+      name: intro_note
+      label: About This Self Assessment
+      hint: This reflection helps you summarize your strengths and growth areas before an application or interview
       type: note
       options: []
       required: false
     - id: 2
-      name: job_candidate_self_assessment
-      label: Job Candidate Self Assessment
-      hint: null
+      name: position_interest
+      label: Position or Field You Are Exploring
+      hint: Enter the job title or field you are assessing yourself against, e.g. "Customer Support Specialist"
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: employment_preference
+      label: Type of Opportunity You Are Seeking
+      hint: Select all that apply to you
+      type: select_multiple
+      options:
+      - Full-time employment
+      - Part-time employment
+      - Internship or apprenticeship
+      - Freelance or project-based work
+      - Volunteer experience
+      required: true
+    - id: 4
+      name: current_status
+      label: Current Employment Status
+      hint: Choose the option that matches your situation today
+      type: select_one
+      options:
+      - Employed and exploring new opportunities
+      - Not currently employed and actively seeking
+      - Student or recent graduate
+      - Career changer building new skills
+      required: true
+    - id: 5
+      name: years_experience
+      label: Years of Relevant Experience
+      hint: Enter total years of experience relevant to this field, numbers only
+      type: number
+      options: []
+      required: false
+    - id: 6
+      name: key_skills
+      label: Key Skills You Bring to This Role
+      hint: Select all strengths you can demonstrate with examples
+      type: select_multiple
+      options:
+      - Communication and teamwork
+      - Problem solving and critical thinking
+      - Technical or job-specific skills
+      - Organization and time management
+      - Leadership or mentoring
+      - Customer service and empathy
+      - Adaptability and learning quickly
+      required: true
+    - id: 7
+      name: growth_area
+      label: Area You Most Want to Develop
+      hint: Briefly describe one skill you want to strengthen in the next few months
       type: text
       options: []
       required: false
-    - id: 3
-      name: job_title
-      label: job title
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: job_type
-      label: job_type
-      hint: null
-      type: select_multiple
-      options:
-      - Job Title
-      - Manager
-      - Team Leader
-      - Team Member
-      required: true
-    - id: 5
-      name: job_status
-      label: job status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Pending
-      required: true
-    - id: 6
-      name: work_experience
-      label: work experience
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: years_of_experience
-      label: years of experience
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 8
-      name: job_description
-      label: job description
-      hint: null
+      name: work_style
+      label: How Do You Prefer to Work?
+      hint: Select the environment where you do your best work
+      type: select_one
+      options:
+      - Collaboratively in a team setting
+      - Independently with clear goals
+      - Mix of team and independent work
+      - Still exploring my preference
+      required: false
+    - id: 9
+      name: email
+      label: Contact Email
+      hint: Enter the email where you would like to receive your self-assessment summary
+      type: email
+      options: []
+      required: false
+    - id: 10
+      name: additional_notes
+      label: Additional Notes for Your Review
+      hint: Optional - add context such as availability, location preference, or questions for a mentor
       type: text
       options: []
       required: false

@@ -1,31 +1,38 @@
-# hvac_maintenance_booking_form - Help Guide
+# HVAC Maintenance Booking Form - Help Guide
+
 ## Purpose
-This form is used to book HVAC maintenance appointments or services.
+
+This form lets homeowners, tenants, and property managers book an HVAC maintenance or repair visit. It is used to request preventive service, troubleshooting, or an installation estimate and to coordinate a date and time with the HVAC provider. It collects contact details, the service address, system information, and a description of the issue so the technician arrives prepared.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
 
-1. Select the category for your maintenance or service.
-2. Choose the type of service or repair needed.
-3. Enter the date and time for the maintenance or service.
-4. Select the staff member you would like to assign the task to.
-5. Add any additional comments if necessary.
-6. Review and submit the form.
+1. Enter your name, phone number, and email so the office can confirm and remind you about the appointment.
+2. Enter the street address where the work will be performed and choose the service or services you need.
+3. Select your HVAC system type and your preferred date and time window; add an alternate date if you have flexibility.
+4. Describe any symptoms or specific requests and add access instructions for the technician.
+5. Check the confirmation box and submit; you will be contacted to lock in the final appointment time.
 
 ## Field-by-Field Explanation
-- **Category** (`Category`, select_one, required): Select the category for your maintenance or service. This field is required and must be one of the following options: Appointment Forms, Service Requests, or Maintenance.
-- **Service Type** (`Service Type`, select_multiple, required): Select the type of service or repair needed. This field is required and must be one of the following options: Service or Repair.
-- **Date** (`Date`, date, required): Enter the date for the maintenance or service.
-- **Time** (`Time`, time, optional): Enter the time for the maintenance or service (if applicable).
-- **Assigned To** (`Assigned To`, select_one, required): Select the staff member you would like to assign the task to.
-- **Comments** (`Comments`, text, optional): Enter any additional comments or information about the maintenance or service.
-- **Email** (`Email`, email, optional): Enter your email address (not required but recommended for communication purposes).
-- **Submit** (`Submit`, text, optional): Submit the form to complete the maintenance or service booking.
+
+- **Full Name** (`customer_name`, text, required): Your full name as the primary contact for this service call.
+- **Phone Number** (`phone`, text, required): The best daytime number to reach you for scheduling or technician updates.
+- **Email Address** (`email`, email, required): The address for booking confirmation and appointment reminders.
+- **Service Address** (`service_address`, text, required): Where the HVAC system is located and where the technician should go.
+- **Service Needed** (`service_type`, select_multiple, required): Choose one or more: preventive maintenance, repair/troubleshooting, installation estimate, or duct cleaning.
+- **HVAC System Type** (`system_type`, select_one, optional): The type of equipment needing service, so the right parts and expertise are assigned.
+- **Preferred Date** (`preferred_date`, date, required): Your first choice for the appointment date.
+- **Preferred Time Window** (`preferred_time`, select_one, required): Morning, afternoon, evening, or no preference.
+- **Alternate Date** (`alternate_date`, date, optional): A backup date if your first choice cannot be accommodated.
+- **Describe the Issue or Service Request** (`issue_description`, text, optional): Short description of noises, warm/cold spots, error codes, or what you want maintained.
+- **Property Access Instructions** (`access_instructions`, text, optional): Gate codes, directions, pets, parking, or who will be home.
+- **Confirmation** (`confirmation_consent`, select_one, required): Confirms the details are correct and that you agree to be contacted about scheduling.
+
+## Before publishing
+
+Tailor the service list, system types, and time windows to what your team actually offers — remove options you do not service. This form books an appointment request; it does not guarantee a date until staff confirms availability. Do not use it to collect payment; handle deposits or dispatch fees separately. If technicians need model or serial numbers in advance, add those as optional fields. Keep the confirmation wording aligned with your contact and privacy practices, and send reminders only to the address or number the submitter provided. Retain submissions only as long as needed for scheduling and warranty records.
 
 ## Tips
 
-* Make sure to select the correct category and service type for your maintenance or service.
-* Enter a valid date and time for the maintenance or service.
-* Select a staff member who can perform the maintenance or service.
-* Add any additional comments if necessary.
-* Review the form before submission to ensure all required fields are filled in correctly.
+- Offer a next-day emergency option separately if you provide urgent service — do not overload the standard booking windows.
+- If you serve multiple cities, confirm the address falls inside your service area before confirming the appointment.
+- Confirm that the person booking has authority to grant property access for the visit.

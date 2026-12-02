@@ -1,204 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: cyber_security_survey
+    title: Company Cyber Security Posture Survey
     pages:
     - id: 1
-      name: survey_background
-      label: what_is_a_cyber_security_survey
-      hint: null
+      name: respondent_name
+      label: Full Name
+      hint: Your name so we can follow up if a response needs clarification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: company_size
-      label: company_size
-      hint: null
-      type: select_one
-      options:
-      - small
-      - medium
-      - large
-      required: true
-    - id: 3
-      name: employee_count
-      label: how_many_employees
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: employee_type
-      label: what_type_of_employees
-      hint: null
-      type: select_multiple
-      options:
-      - sales
-      - marketing
-      - engineering
-      - support
-      required: true
-    - id: 5
-      name: employee_level
-      label: employee_level
-      hint: null
-      type: select_multiple
-      options:
-      - junior
-      - senior
-      - manager
-      - director
-      required: true
-    - id: 6
-      name: security_concerns
-      label: security_concerns
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: current_security_mechanism
-      label: current_security_mechanism
-      hint: null
-      type: select_multiple
-      options:
-      - password
-      - two factor
-      - smartcard
-      - other
-      required: true
-    - id: 8
-      name: current_security_measures
-      label: current_security_measures
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: future_security_plans
-      label: future_security_plans
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: employee_security_concerns
-      label: employee_security_concerns
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: company_security_policy
-      label: company_security_policy
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 12
-      name: security_training_program
-      label: security_training_program
-      hint: null
-      type: select_multiple
-      options:
-      - phishing
-      - password
-      - security basics
-      - none
-      required: true
-    - id: 13
-      name: security_incident_response
-      label: security_incident_response
-      hint: null
-      type: select_multiple
-      options:
-      - incident response
-      - incident respond
-      - none
-      required: true
-    - id: 14
-      name: company_security_measures
-      label: company_security_measures
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: security_concerns
-      label: security_concerns
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
       name: email
-      label: email
-      hint: null
+      label: Work Email
+      hint: A company email address where we can contact you about this survey.
       type: email
       options: []
       required: true
-    - id: 18
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
+    - id: 3
       name: company
-      label: company
-      hint: null
+      label: Company Name
+      hint: The company your answers refer to.
       type: text
       options: []
       required: true
-    - id: 20
+    - id: 4
       name: job_title
-      label: job_title
-      hint: null
+      label: Job Title
+      hint: Your role, for example IT Manager, Office Manager, or CEO.
       type: text
       options: []
       required: true
-    - id: 21
+    - id: 5
       name: department
-      label: department
-      hint: null
+      label: Department
+      hint: Optional, the department you work in.
       type: text
       options: []
+      required: false
+    - id: 6
+      name: company_size
+      label: Company Size
+      hint: Roughly how many people does your company employ in total?
+      type: select_one
+      options:
+      - 1 to 9 employees
+      - 10 to 49 employees
+      - 50 to 249 employees
+      - 250 or more employees
       required: true
-    - id: 22
-      name: country
-      label: country
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: time_zone
-      label: time_zone
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 24
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 25
-      name: submit
-      label: submit
-      hint: null
+    - id: 7
+      name: employee_type
+      label: Primary Departments
+      hint: Select the departments that make up most of your workforce.
       type: select_multiple
       options:
-      - submit
-      - Other
+      - Sales
+      - Marketing
+      - Engineering
+      - Customer Support
+      - Finance
+      - Human Resources
+      required: false
+    - id: 8
+      name: employee_level
+      label: Staff Experience Levels
+      hint: Select the seniority levels most common at your company.
+      type: select_multiple
+      options:
+      - Junior / Individual Contributor
+      - Senior / Lead
+      - Manager
+      - Director / Executive
+      required: false
+    - id: 9
+      name: current_security_mechanism
+      label: Authentication Methods
+      hint: Which authentication methods do your staff use most often to log in?
+      type: select_multiple
+      options:
+      - Password only
+      - Two-factor authentication (2FA)
+      - Smart card or hardware key
+      - Single sign-on (SSO)
+      - Not sure
       required: true
+    - id: 10
+      name: security_incident_response
+      label: Incident Response Capabilities
+      hint: Which of these does your company have in place to handle a security incident?
+      type: select_multiple
+      options:
+      - Documented incident response plan
+      - Dedicated incident response team
+      - External incident response service
+      - None in place
+      - Not sure
+      required: true
+    - id: 11
+      name: security_training_program
+      label: Security Training Topics
+      hint: Select the security training your employees currently receive.
+      type: select_multiple
+      options:
+      - Phishing awareness
+      - Password best practices
+      - Security basics / onboarding
+      - None
+      - Not sure
+      required: true
+    - id: 12
+      name: security_concerns
+      label: Top Security Concerns
+      hint: List the security risks or concerns your company is most worried about.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: current_security_measures
+      label: Current Security Measures
+      hint: Optional, describe the security measures your company already has in place.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: future_security_plans
+      label: Planned Security Improvements
+      hint: Optional, describe any security improvements planned in the next 12 months.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional, anything else you'd like to share about your security posture.
+      type: text
+      options: []
+      required: false

@@ -1,60 +1,39 @@
-# performance_arts_club_renewal_form - Help Guide
+# Performance Arts Club Membership Renewal - Help Guide
+
 ## Purpose
-The performance arts club membership renewal form is used to update the membership status and payment records for the Performance Arts Club.
+
+This form is used by members of a performance arts club to renew their membership for another period. It collects the member's name and contact details, the membership level and period they are renewing, and their payment information for the renewal fee. Club administrators use the submissions to update membership records, process payment, and confirm the new membership dates.
+
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in all the required fields, including membership type, payment method, and contact information.
-2. Ensure that you have provided accurate and up-to-date information in all fields.
-3. Review the form carefully before submitting it for processing.
+
+1. Enter the full name of the member whose membership is being renewed.
+2. Add the membership number if the member already has one.
+3. Enter the email address where the renewal confirmation should be sent, and add a phone number and address if the club has them on file.
+4. Select the membership level being renewed and the period of the renewal.
+5. Enter the renewal start date and the end date if the period has a fixed end.
+6. Choose how the renewal fee will be paid and enter the payment amount and date.
+7. Add any payment reference details, such as a check number, and explain the reason for the renewal if it is not standard.
+8. Submit the form. The club will confirm receipt and process the payment.
 
 ## Field-by-Field Explanation
-* **Membership Details** (`membership_details`, `text`, required: `false`):
-	+ Enter your membership details, including your name and other relevant information.
-* **Payment Method** (`payment_method`, `select_one`, required: `false`):
-	+ Select the payment method you would like to use for your membership renewal, such as Payment by Credit Card, Payment by Check, etc.
-* **Payment Details** (`payment_details`, `text`, required: `false`):
-	+ Provide any additional payment details, such as payment date and amount.
-* **Payment Terms and Conditions** (`payment_terms_and_conditions`, `note`, required: `false`):
-	+ Please review the payment terms and conditions carefully before proceeding.
-* **Contact Details** (`contact_details`, `text`, required: `false`):
-	+ Enter your contact information, including email and phone number.
-* **Email** (`contact_email`, `email`, required: `false`):
-	+ Enter your email address.
-* **Phone** (`contact_phone`, `text`, required: `false`):
-	+ Enter your phone number.
-* **Address** (`contact_address`, `text`, required: `false`):
-	+ Enter your address.
-* **Payment Total** (`payment_total`, `number`, required: `false`):
-	+ Enter the total payment amount.
-* **Payment Date** (`payment_date`, `date`, required: `false`):
-	+ Enter the payment date.
-* **Membership Type** (`membership_type`, `select_multiple`, required: `false`):
-	+ Select the type of membership you would like to renew, such as Monthly, Quarterly, or Yearly.
-* **Membership Start Date** (`membership_start_date`, `date`, required: `false`):
-	+ Enter the start date of your membership.
-* **Membership End Date** (`membership_end_date`, `date`, required: `false`):
-	+ Enter the end date of your membership.
-* **Payment Method Details** (`payment_method_details`, `text`, required: `false`):
-	+ Provide any additional payment method details.
-* **Additional Comments** (`additional_comments`, `note`, required: `false`):
-	+ Enter any additional comments or information about your membership renewal.
-* **Membership Level** (`membership_level`, `select_one`, required: `false`):
-	+ Select the level of membership you would like to renew, such as Basic, Premium, or Standard.
-* **Membership Status** (`membership_status`, `select_one`, required: `false`):
-	+ Select the status of your membership, such as Active, Inactive, or Pending.
-* **Reason for Renewal** (`reason_for_renewal`, `text`, required: `false`):
-	+ Enter the reason for your membership renewal.
-* **Payment Status** (`payment_status`, `select_one`, required: `false`):
-	+ Select the payment status, such as Paid, Pending, or Unpaid.
-* **Additional Info** (`additional_info`, `text`, required: `false`):
-	+ Enter any additional information about your membership.
-* **Membership Number** (`membership_number`, `number`, required: `false`):
-	+ Enter your membership number.
-* **Payment Amount** (`payment_amount`, `number`, required: `false`):
-	+ Enter the payment amount.
-* **Membership Start Date** (`membership_start_date`, `date`, required: `false`):
-	+ Enter the start date of your membership.
-* **Membership End Date** (`membership_end_date`, `date`, required: `false`):
-	+ Enter the end date of your membership.
-* **Membership Years Renewed** (`membership_years_renewed`, `text`, required: `false`):
-	+ Enter the number of years you have renewed your membership.
+
+* **Member Full Name** (required): The name of the member renewing their membership.
+* **Membership Number**: The member's current membership number, if one exists.
+* **Email** (required): The address for the renewal confirmation.
+* **Phone**: A phone number where the club can reach the member.
+* **Address**: The member's current mailing address.
+* **Membership Level** (required): Basic, Standard, Premium, or Premium Plus.
+* **Membership Period** (required): Monthly, Quarterly, or Yearly.
+* **Renewal Start Date** (required): When the renewed period begins.
+* **Renewal End Date**: When the renewed period ends, if fixed.
+* **Payment Method** (required): Credit Card, Check, Bank Transfer, Cash, or PayPal.
+* **Payment Amount** (required): The total renewal fee being paid.
+* **Payment Date** (required): When the payment was made or is scheduled.
+* **Payment Details**: Details to match the payment, such as a check or transaction number.
+* **Payment Status**: Paid, Pending, or Unpaid. Usually completed by the club.
+* **Reason for Renewal**: Why the renewal is happening if it is not the standard yearly renewal.
+* **Additional Comments**: Any other renewal information.
+
+## Before Publishing
+
+Confirm the membership levels, periods, and fees listed on this form match what the club actually offers, and that a person is assigned to receive and process each submission. If members will enter credit card or banking details, verify that your payment collection method is secure and complies with your organization's payment-processing requirements; otherwise, keep payment collection on your usual payment platform and use this form only for renewal information. Review the club's terms for renewals, such as cancellation and refund rules, before publishing. This template does not provide legal advice about contracts or payment processing.

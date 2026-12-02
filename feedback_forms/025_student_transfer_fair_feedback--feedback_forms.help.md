@@ -1,6 +1,6 @@
 # Student Transfer Fair Feedback - Help Guide
 ## Purpose
-The Student Transfer Fair Feedback form is a tool for students to provide their thoughts and opinions on the Student Transfer Fair event. Your feedback will help us understand what worked well and what could be improved for future events.
+The Student Transfer Fair Feedback form collects student impressions of the transfer fair so organizers can improve future events. Students use it to rate their overall experience, comment on how college information was presented, and note which booths, programs, or presenters stood out. The responses gather open-ended feedback alongside one rating question and an attendance question, without requesting names or contact details. Staff and event planners review the compiled responses to decide what to repeat, adjust, or add next year.
 
 ## How To Complete This Form
 - Start by reading the introduction on the first page.
@@ -24,3 +24,9 @@ The Student Transfer Fair Feedback form is a tool for students to provide their 
 - **What did you dislike about the colleges?**: Share your thoughts on what you disliked or were not satisfied with regarding the colleges.
 - **Would you attend this event again?**: Select whether you would attend this event again, with options for 'Yes', 'No', and 'Unsure'.
 - **Additional comments**: Share any additional comments or thoughts you have, no matter how brief or lengthy they may be.
+
+## Before publishing
+- The form does not collect names, emails, or other identifiers, so student answers stay anonymous as long as you do not add an identifying question to the schema. If your institution later needs to follow up with individual respondents, add a contact field and update this guide so students know who will see their answers.
+- If the fair serves students under 13, confirm with your legal or compliance office that a parental-consent or data-collection step is required before collecting and retaining their responses.
+- Review the introduction note before each event: it mentions the Student Transfer Fair by name, so update it if you reuse the form for a different event or semester.
+- Decide before launch whether the "Would you attend this event again?" question should be required; right now it is optional, which means a student can submit with it unanswered.

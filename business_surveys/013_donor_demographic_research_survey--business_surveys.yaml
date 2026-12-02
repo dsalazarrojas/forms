@@ -1,128 +1,148 @@
 inputSchema:
   type: object
   properties:
-    title: donor_demographic_research_survey
+    title: Donor Demographic Research Survey
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: About This Survey
+      hint: This short survey helps us understand who our donors are and what motivates their giving. Answers are used for research purposes only, and questions about income and age are always optional.
       type: note
       options: []
       required: false
     - id: 2
       name: name
-      label: name
-      hint: null
+      label: Full Name
+      hint: Your name as you would like it to appear in our records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Used only for research follow-up if you consent below.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional; include country code if outside the US.
       type: text
       options: []
       required: false
     - id: 5
       name: address
-      label: address
-      hint: null
+      label: City and State or Region
+      hint: Where you live, at whatever level of detail you are comfortable sharing.
       type: text
       options: []
       required: false
     - id: 6
       name: occupation
-      label: occupation
-      hint: null
+      label: Occupation
+      hint: Your current job title or field of work.
       type: text
       options: []
       required: false
     - id: 7
       name: income
-      label: income
-      hint: null
-      type: number
-      options: []
+      label: Annual Household Income Range
+      hint: Optional. Choose the range that fits; ranges keep this answer private.
+      type: select_one
+      options:
+      - Under $25,000
+      - $25,000-$49,999
+      - $50,000-$74,999
+      - $75,000-$99,999
+      - $100,000-$149,999
+      - $150,000 or more
+      - Prefer not to say
       required: false
     - id: 8
       name: donation_frequency
-      label: donation_frequency
-      hint: null
+      label: How Often You Donate
+      hint: How frequently you give to charitable causes in a typical year.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Monthly or more often
+      - Several times per year
+      - Once or twice per year
+      - Less than once per year
       required: false
     - id: 9
       name: donation_amount
-      label: donation_amount
-      hint: null
+      label: Typical Gift Amount (USD)
+      hint: The amount of a typical single donation you make, in whole dollars.
       type: number
       options: []
       required: false
     - id: 10
       name: donation_method
-      label: donation_method
-      hint: null
+      label: Preferred Donation Methods
+      hint: Select every method you have used or would prefer to use.
       type: select_multiple
       options:
-      - credit card
-      - check
-      - bank transfer
+      - Credit or debit card
+      - Check by mail
+      - Bank transfer or ACH
+      - Online payment platform (e.g. PayPal)
+      - Payroll deduction or workplace giving
+      - Cash
       required: false
     - id: 11
       name: favorite_nonprofit
-      label: favorite_nonprofit
-      hint: null
+      label: Sector You Support Most
+      hint: Which type of nonprofit receives most of your giving?
       type: select_one
       options:
-      - nonprofit a
-      - nonprofit b
-      - nonprofit c
+      - Arts and culture
+      - Education
+      - Environment and animals
+      - Health and medical research
+      - Human services
+      - International aid
+      - Religious organizations
       required: false
     - id: 12
       name: why_cause
-      label: why_cause
-      hint: null
+      label: Cause Closest to Your Heart
+      hint: In a sentence or two, describe the cause you care most about and why.
       type: text
       options: []
       required: false
     - id: 13
       name: motivation
-      label: motivation
-      hint: null
+      label: What Motivates Your Giving
+      hint: Select every factor that plays a role in your decision to give.
       type: select_multiple
       options:
-      - personal
-      - family
-      - community
-      - social
-      - other
+      - Personal experience with the cause
+      - Family tradition
+      - Community involvement
+      - Requests from friends or colleagues
+      - Religious belief
+      - Tax benefits
+      - Other
       required: false
     - id: 14
       name: demographics
-      label: demographics
-      hint: null
-      type: select_multiple
+      label: Age Range
+      hint: Optional. Used only to understand which generations our donors represent.
+      type: select_one
       options:
-      - gender
-      - age
-      - location
-      - income
-      - occupation
+      - Under 25
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55-64
+      - 65 or older
+      - Prefer not to say
       required: false
     - id: 15
       name: survey_completed
-      label: survey_completed
-      hint: null
+      label: Consent to Future Research Contact
+      hint: May we contact you occasionally about future donor research studies?
       type: select_one
       options:
       - 'Yes'
@@ -130,100 +150,94 @@ inputSchema:
       required: false
     - id: 16
       name: favorite_charity
-      label: favorite_charity
-      hint: null
-      type: select_one
-      options:
-      - charity a
-      - charity b
-      - charity c
-      - charity d
-      - charity e
-      - charity f
-      - charity g
-      - charity h
-      - charity i
-      - charity j
+      label: Organization You Support Most Often
+      hint: If one organization receives most of your giving, name it here. Leave blank if you prefer not to say.
+      type: text
+      options: []
       required: false
     - id: 17
       name: how_did_you_hear
-      label: how_did_you_hear
-      hint: null
+      label: How You First Got Involved
+      hint: How did you first learn about the nonprofit you support most often?
       type: text
       options: []
       required: false
     - id: 18
       name: how_often
-      label: how_often
-      hint: null
+      label: Response to Fundraising Appeals
+      hint: When you receive a fundraising appeal by mail or email, how often do you give?
       type: select_one
       options:
-      - rarely
-      - occasionally
-      - frequently
-      - always
+      - Always
+      - Usually
+      - Sometimes
+      - Rarely
+      - Never
       required: false
     - id: 19
       name: motivation_reason
-      label: motivation_reason
-      hint: null
+      label: Motivation in Your Own Words
+      hint: Briefly expand on the motivations you selected above.
       type: text
       options: []
       required: false
     - id: 20
       name: nonprofit_relationship
-      label: nonprofit_relationship
-      hint: null
+      label: Your Relationship to Nonprofits
+      hint: Select every role that applies to you beyond donating.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
-      - not applicable
+      - Donor only
+      - Volunteer
+      - Board or committee member
+      - Nonprofit employee
+      - Beneficiary of services
+      - No other involvement
       required: false
     - id: 21
       name: survey_completed_date
-      label: survey_completed_date
-      hint: null
+      label: Most Recent Donation Date
+      hint: Approximately when did you make your most recent charitable donation?
       type: date
       options: []
       required: false
     - id: 22
       name: favorite_program
-      label: favorite_program
-      hint: null
+      label: Program Type You Prefer to Fund
+      hint: When you give, which kind of program do you most want your money to support?
       type: select_one
       options:
-      - program a
-      - program b
-      - program c
-      - program d
-      - program e
-      - program f
-      - program g
-      - program h
-      - program i
-      - program j
+      - Direct services to people in need
+      - Education and training programs
+      - Emergency relief
+      - Research
+      - Advocacy and policy work
+      - Buildings and capital projects
+      - General operating support
       required: false
     - id: 23
       name: donation_frequency_important
-      label: donation_frequency_important
-      hint: null
+      label: Importance of Recurring Giving Options
+      hint: When deciding where to give, how important is being able to set up automatic recurring donations?
       type: select_one
       options:
-      - Very Important
-      - Not Important
+      - Very important
+      - Somewhat important
+      - Neutral
+      - Not very important
+      - Not at all important
       required: false
     - id: 24
       name: motivation_description
-      label: motivation_description
-      hint: null
+      label: A Giving Experience That Shaped You
+      hint: Optionally describe one donation experience that influenced how you give today.
       type: text
       options: []
       required: false
     - id: 25
       name: survey_comments
-      label: survey_comments
-      hint: null
+      label: Additional Comments
+      hint: Anything else about your giving habits or preferences you would like us to know.
       type: text
       options: []
       required: false

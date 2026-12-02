@@ -1,77 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: workplace_ergonomics_checklist_form
+    title: Workplace Ergonomics Checklist
     pages:
     - id: 1
-      name: work_station
-      label: workspace
-      hint: null
+      name: work_location
+      label: Work Location
+      hint: Select where you primarily work
       type: select_one
       options:
-      - office
-      - home
-      - outdoor
-      required: false
+      - Office
+      - Home
+      - Hybrid
+      - Outdoor or Field
+      required: true
     - id: 2
-      name: ergonomic_condition
-      label: Ergonomic Condition
-      hint: Enter your text answer
-      type: text
-      options: []
+      name: workstation_type
+      label: Workstation Type
+      hint: Select the main workstation you use
+      type: select_one
+      options:
+      - Desk with Chair
+      - Standing Desk
+      - Shared Workstation
+      - Mobile or Vehicle
       required: false
     - id: 3
-      name: employee_confort
-      label: Employee Confort
-      hint: null
-      type: select_multiple
-      options:
-      - comfortable
-      - uncomfortable
-      required: false
-    - id: 4
-      name: safety_measures
-      label: Safety Measures
-      hint: null
+      name: employee_comfort
+      label: Overall Comfort Level
+      hint: Select how comfortable your workstation feels during a typical day
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Comfortable
+      - Somewhat Comfortable
+      - Uncomfortable
+      - Very Uncomfortable
+      required: true
+    - id: 4
+      name: chair_desk_adjustment
+      label: Chair and Desk Adjustment
+      hint: Is your chair height, back support, and desk height properly adjusted?
+      type: select_one
+      options:
+      - Yes, properly adjusted
+      - Needs minor adjustment
+      - Needs major adjustment
+      - Not applicable
       required: false
     - id: 5
-      name: employee_awareness
-      label: Employee Awareness
-      hint: null
-      type: select_multiple
+      name: monitor_keyboard_setup
+      label: Monitor, Keyboard, and Mouse Setup
+      hint: Are screen height, distance, and input devices positioned to avoid strain?
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes, set up correctly
+      - Needs minor adjustment
+      - Needs major adjustment
+      - Not applicable
       required: false
     - id: 6
-      name: ergo_checklist
-      label: Ergo Checklist
-      hint: null
-      type: date
-      options: []
+      name: ergonomics_training
+      label: Ergonomics Awareness and Training
+      hint: Have you received ergonomics guidance or training in the last year?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: false
     - id: 7
-      name: work_hours
-      label: Work Hours
-      hint: null
-      type: time
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date you completed this checklist
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: ergonomic_issues
-      label: Ergonomic Issues
-      hint: Enter your text answer
+      label: Issues Identified
+      hint: Describe any discomfort, pain, or workstation problems (write None if no issues)
       type: text
       options: []
       required: false
     - id: 9
+      name: corrective_actions
+      label: Requested Adjustments or Equipment
+      hint: List adjustments, equipment, or support you are requesting
+      type: text
+      options: []
+      required: false
+    - id: 10
       name: employee_feedback
-      label: Employee Feedback
-      hint: Enter your text answer
+      label: Additional Feedback
+      hint: Add any other suggestions for improving workplace comfort or safety
       type: text
       options: []
       required: false

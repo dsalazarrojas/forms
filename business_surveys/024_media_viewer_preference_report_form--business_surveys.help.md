@@ -1,33 +1,38 @@
-# media_viewer_preference_report_form - Help Guide
+# Media Viewer Preference Survey - Help Guide
 ## Purpose
-The Media Viewer Preference Report Form is used by teams to collect data on media viewer preferences and viewing habits, providing valuable insights for data-driven decision making and improving media viewer experience.
+This survey collects audience feedback about media viewing habits and preferences — what people watch, how often, on which platforms, and how satisfied they are. It is used by content teams, broadcasters, and media planners to understand their audience and make data-driven decisions about programming and recommendations. Respondents fill it out to share their viewing habits and preferences.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Select the category for the report. This will help determine which type of data will be collected.
-2. Enter a title for the report, making sure it accurately reflects the purpose of the data collection.
-3. Provide a brief description of the report, explaining its purpose and scope.
-4. Select the category for the data collection (e.g. Business Surveys).
-5. Enter a title for the report again, ensuring it matches the initial title.
-6. Specify the tool assigned to this report, as it will be used for further analysis.
+1. Enter your name and email only if you want to be identifiable or contacted. You can submit anonymously.
+2. Select your age range and how often you watch media.
+3. Select the content types you enjoy and the platforms you use.
+4. Choose your favorite genre and estimate your daily viewing time.
+5. Rate your overall satisfaction, add any suggestions, and submit.
 
 ## Field-by-Field Explanation
-### Page 1
-* **Business Surveys** (`form_category`, select_one, required): Select the category for the report from the dropdown options. This will help determine which type of data will be collected.
-* **Media Viewer Preference Report Form** (`form_title`, text, required): Enter a title for the report that accurately reflects the purpose of the data collection.
-### Page 2
-* **Media Viewer Preference Report Form helps teams collect audience data collection insights on viewing habits and satisfaction** (`form_description`, note, required): Provide a brief description of the report, explaining its purpose and scope.
-* **Category** (`form_category`, select_one, required): Select the category for the data collection (e.g. Business Surveys).
-* **Media Viewer Preference Report Form helps teams collect audience data collection insights on viewing habits and satisfaction** (`form_description`, text, required): Provide a brief description of the report, explaining its purpose and scope.
-### Page 3
-* **Output File** (`output_file`, text, required): Specify the desired output file name for the report.
-* **Assigned Tool** (`assigned_tool`, text, required): Enter the tool assigned to this report, as it will be used for further analysis.
-* **Media Viewer Preference Report Form** (`form_title`, text, required): Enter a title for the report again, ensuring it matches the initial title.
-### Page 4
-* **Chat Jimmy** (`assigned_tool`, text, optional): This field is not required and does not affect the report's functionality.
+- **Your Name** (Text, optional): Enter your name so the survey team can follow up if needed. Leave blank to stay anonymous.
+- **Your Email Address** (Email, optional): Provide your email if you are open to being contacted about your answers.
+- **Age Range** (Single choice, required): Select the age group that best describes you.
+- **How Often Do You Watch Media?** (Single choice, required): Tell us how often you typically watch TV shows, movies, or online video.
+- **What Types of Content Do You Watch?** (Multiple choice, required): Select all the types of content you enjoy.
+- **Which Platforms Do You Use?** (Multiple choice, optional): Select all the platforms you currently watch.
+- **Favorite Genre** (Single choice, required): Choose the genre you enjoy the most.
+- **Daily Viewing Time (Hours)** (Number, optional): Estimate how many hours you spend watching media on an average day.
+- **How Do You Discover New Content?** (Single choice, optional): Select how you usually find new shows, movies, or videos.
+- **Overall Satisfaction** (Single choice, required): Rate how satisfied you are with the media content available to you.
+- **What Would You Like to See More Of?** (Text, optional): Tell us what types of content or features you wish were available.
+- **Additional Comments** (Text, optional): Add any other feedback about your viewing preferences or experience.
 
-### Tips
-- Make sure to select the correct category for the report to ensure accurate data collection.
-- Double-check that the titles and descriptions match each other for consistency. 
-- Enter the correct tool assigned to the report for accurate analysis.
+## Before Publishing
+- If this survey is used for market research, check whether your jurisdiction requires consent for collecting personal data such as age or email, and add the appropriate privacy notice before publishing.
+- Decide how the demographic data (age range) will be used and reported, and avoid promising individual follow-up unless your team can deliver it.
+- Aggregated viewing preferences are more reliable than single responses; plan to report on groups rather than on individual answers.
+- If the survey results will be shared publicly, consider whether small demographic subgroups could make a respondent identifiable, and aggregate accordingly.
+
+## Tips
+* Answer honestly — the goal is to understand real viewing habits, not what you think is expected.
+* Only select the platforms and content types you actually use, so the data reflects your real behavior.
+* For daily viewing time, a rough estimate is fine.
+* If you do not want to be identified, leave the name and email fields blank.

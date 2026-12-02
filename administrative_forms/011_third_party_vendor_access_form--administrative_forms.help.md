@@ -1,24 +1,32 @@
-# third_party_vendor_access_form - Help Guide
+# Third-Party Vendor Access Request Form - Help Guide
+
 ## Purpose
-This form is used to collect information from third-party vendors for accessing our system. It is essential for us to have accurate and up-to-date contact details for our vendors so we can manage access to our system effectively. This form is used to create or update vendor records in our system.
+
+This form is used by internal sponsors to request and document temporary access for third-party vendors who need to work on your systems, facilities, or data. It captures the vendor's identity, the scope and justification for access, and the time window during which access should be active. The completed request creates an auditable record for security review and periodic re-certification.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields with the correct information.
-2. If you are unsure about any of the fields, please refer to the Field-by-Field Explanation section below.
+1. Enter the vendor company name, business address, and the primary contact's name, email, and phone.
+2. Select the access level needed and list the specific systems or areas the vendor will work in.
+3. Explain the business justification and the contract or project it supports, then set the start and expiration dates using the shortest window that allows the work.
+4. Confirm the security acknowledgment, enter the internal sponsor's name and email, and submit for approval.
 
 ## Field-by-Field Explanation
-* **Vendor Name** (`vendor_name`, `text`, required: false): Enter the name of the third-party vendor.
-* **Vendor Address** (`vendor_address`, `text`, required: false): Enter the address of the third-party vendor.
-* **Vendor Phone Number** (`vendor_phone_number`, `text`, required: false): Enter the phone number of the third-party vendor.
-* **Vendor Email** (`vendor_email`, `email`, required: false): Enter the email address of the third-party vendor.
-* **Access Type** (`access_type`, `select_one`, required: false): Choose the type of access you want to grant to the vendor. Options are:
-	+ Read-Only
-	+ Read-Write
-	+ Full Access
-* **Access Expiration Date** (`access_expiration_date`, `date`, required: false): Enter the date when the access will expire (mm/dd/yyyy).
-* **Access Expiration Time** (`access_expiration_time`, `time`, required: false): Enter the time when the access will expire.
-* **Vendor Representative Name** (`vendor_representative_name`, `text`, required: false): Enter the name of the representative for the vendor.
-* **Vendor Representative Email** (`vendor_representative_email`, `email`, required: false): Enter the email address of the representative for the vendor.
-* **Vendor Representative Phone Number** (`vendor_representative_phone`, `text`, required: false): Enter the phone number of the representative for the vendor.
+
+* **Vendor Company Name** (text, required): Legal name of the vendor organization.
+* **Vendor Business Address** (text, optional): Primary business address on file.
+* **Primary Contact Name** (text, required): Vendor employee serving as main point of contact.
+* **Primary Contact Email** (email, required): Work email for notifications and credential delivery.
+* **Primary Contact Phone** (text, optional): Business phone for urgent access issues.
+* **Access Type Requested** (select_one, required): Read-Only, Read and Write, or Administrative/Full.
+* **Systems or Areas Requested** (text, required): Specific applications, sites, or facilities needed.
+* **Business Justification** (text, required): Why access is needed and which contract or project it supports.
+* **Access Start Date** (date, required): When access should begin.
+* **Access Expiration Date** (date, required): When access should automatically expire.
+* **Security Requirements Acknowledgment** (select_one, required): Confirmation of compliance with your security and confidentiality policies.
+* **Internal Sponsor Name** (text, required): Employee accountable for overseeing the vendor.
+* **Internal Sponsor Email** (email, required): Sponsor's work email for approval.
+
+## Before publishing
+
+Route every submission through your security or IT access-review process — this form alone does not grant access, and "Administrative / Full Access" should require additional approval. Enforce least-privilege and time-bound access, document the approval decision separately, and revoke access promptly on the expiration date or when the contract ends. Do not use this form to collect government IDs, passwords, or other credentials, and handle vendor contact information per your privacy and vendor-management policies. Customize the system/area list and justification prompts to match your actual environment.

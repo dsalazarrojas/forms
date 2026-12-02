@@ -4,76 +4,97 @@ inputSchema:
     title: Process Control Unit Order Form
     pages:
     - id: 1
-      name: process_control_unit_order_form
-      label: Process Control Unit Order Form
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: unit_selections
-      label: Unit Selections
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: The company or plant placing the order, for the invoice and shipping records.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: delivery_details
-      label: Delivery Details
-      hint: null
-      type: note
+      required: true
+    - id: 2
+      name: purchaser_name
+      label: Purchaser Name
+      hint: The person responsible for this order — the name our sales team will contact.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Where the order confirmation and quote are sent.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: unit_description
-      label: Unit Description
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A direct number for order-and-delivery coordination. Include the extension if your plant has a switchboard.
       type: text
       options: []
       required: false
     - id: 5
-      name: quantity_ordered
-      label: Quantity Ordered
-      hint: null
-      type: number
+      name: unit_model
+      label: Unit Model
+      hint: The exact model (or SKU) you want — for example "PCU-200" or the catalog reference.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: unit_cost
-      label: Unit Cost
-      hint: null
+      name: unit_description
+      label: Unit Description
+      hint: 'Describe the controller you need: I/O channels, control loops, inputs, outputs, or accessories each ordered unit must include.'
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: quantity
+      label: Quantity
+      hint: How many units you are ordering.
       type: number
       options: []
-      required: false
-    - id: 7
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Credit Card
-      - PayPal
-      required: false
+      required: true
     - id: 8
-      name: payment_amount
-      label: Payment Amount
-      hint: null
+      name: unit_cost
+      label: Expected Unit Cost
+      hint: The quoted unit price if you have one — used to cross-check the invoice before payment.
       type: number
       options: []
       required: false
     - id: 9
+      name: payment_method
+      label: Payment Method
+      hint: How the invoice will be settled.
+      type: select_one
+      options:
+      - Credit Card
+      - Bank Transfer
+      - Purchase Order / Invoice
+      - Not Decided Yet
+      required: true
+    - id: 10
       name: payment_terms
       label: Payment Terms
-      hint: null
+      hint: If you use purchase orders or net terms, give the reference number or expected terms (for example "Net 30").
       type: text
       options: []
       required: false
-    - id: 10
-      name: delivery_date
-      label: Delivery Date
-      hint: null
+    - id: 11
+      name: delivery_address
+      label: Delivery Address
+      hint: Full street address, dock or receiving area, city, state, and postal code where units will be delivered.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: requested_delivery_date
+      label: Requested Delivery Date
+      hint: When the units need to arrive. We confirm the actual shipment date when the order is processed.
       type: date
+      options: []
+      required: false
+    - id: 13
+      name: notes
+      label: Notes
+      hint: Any special instructions — serial number requests, field wiring, startup services, or certification documents required.
+      type: text
       options: []
       required: false

@@ -1,37 +1,28 @@
-# visual_learning_assessment - Help Guide
+# Visual Learning Assessment - Help Guide
 ## Purpose
-This form is designed to assess an individual's preferences for visual learning, gathering information about their learning style, preferred methods, and specific questions or concerns related to visual learning.
+This assessment helps students and educators understand how much visual learning supports the way someone absorbs new information. It is for learners who want a better idea of their study strengths and for teachers or tutors who want to adapt their materials to a student's needs. The form collects your preferred learning style, the visual materials you find helpful, and how you typically remember information.
 
 ## How To Complete This Form
-To complete this form, simply fill out each page with the required information. Start by providing general information on the first page, then move on to more specific questions and preferences. Please note that some fields are optional, but it is recommended to fill out as much information as possible.
+1. Enter your name and email if you would like to receive a copy of your results.
+2. Answer each multiple-choice question about how you learn best — there are no right or wrong answers.
+3. Optionally describe a visual method that has worked for you before, then submit to see your assessment.
 
 ## Field-by-Field Explanation
-* **Learning Preferences** (`learning_preferences`, text, optional): Please provide a short description of your learning preferences. This will help us understand your learning style and style.
-* **Preferred Method** (`preferred_method`, select_one, optional): Please select your preferred method of learning (Option 1, Option 2, or Option 3).
-* **Visual Method** (`visual_method`, text, optional): Please provide more information about your preferred visual method.
-* **Text Method** (`text_method`, text, optional): This field is for any additional text related to your preferred method.
-* **First Question** (`first_question`, date, optional): Please provide the date of your first question or concern related to visual learning.
-* **Second Question** (`second_question`, time, optional): Please provide the time of your second question or concern related to visual learning.
-* **Third Question** (`third_question`, note, optional): Please provide a brief note about your third question or concern related to visual learning.
-* **Fourth Question** (`fourth_question`, email, optional): Please provide an email address to reach out to you about your fourth question or concern related to visual learning.
-* **Fifth Question** (`fifth_question`, text, optional): Please provide more information about your fifth question or concern related to visual learning.
-* **Sixth Question** (`sixth_question`, text, optional): Please provide more information about your sixth question or concern related to visual learning.
-* **Seventh Question** (`seventh_question`, number, optional): Please provide a number related to your seventh question or concern.
-* **Eighth Question** (`eighth_question`, number, optional): Please provide another number related to your eighth question or concern.
-* **Ninth Question** (`ninth_question`, text, optional): Please provide more information about your ninth question or concern related to visual learning.
-* **Tenth Question** (`tenth_question`, select_one, optional): Please select your tenth question or concern related to visual learning (Option 1 or Option 2 or Option 3).
-* **Eleventh Question** (`eleventh_question`, select_multiple, optional): Please select multiple options related to your eleventh question or concern.
-* **Twelfth Question** (`twelfth_question`, date, optional): Please provide the date of your twelfth question or concern related to visual learning.
-* **Thirteenth Question** (`thirteenth_question`, time, optional): Please provide the time of your thirteenth question or concern related to visual learning.
-* **Fourteenth Question** (`fourteenth_question`, text, optional): Please provide more information about your fourteenth question or concern related to visual learning.
-* **Fifteenth Question** (`fifteenth_question`, number, optional): Please provide a number related to your fifteenth question or concern.
-* **Sixteenth Question** (`sixteenth_question`, text, optional): Please provide more information about your sixteenth question or concern related to visual learning.
-* **Seventeenth Question** (`seventeenth_question`, text, optional): Please provide more information about your seventeenth question or concern related to visual learning.
-* **Eighteenth Question** (`eighteenth_question`, text, optional): Please provide more information about your eighteenth question or concern related to visual learning.
+
+* **Full Name** (`respondent_name`, text, optional): Your name, used to match responses to your profile.
+* **Email Address** (`respondent_email`, email, optional): Where results will be sent, if you want them.
+* **Primary Learning Style** (`learning_style`, select_one, required): The style that best describes how you usually learn.
+* **Visual Materials You Find Helpful** (`visual_materials`, select_multiple, optional): The visual formats that help you most.
+* **Best Study Situation** (`study_situation`, select_one, required): The situation where you learn most effectively.
+* **How You Remember Information** (`information_recall`, select_one, required): What you picture when recalling what you learned.
+* **Comfort With Visual Tools** (`visual_tool_familiarity`, select_one, required): Your comfort level using diagrams, slides, and mind maps.
+* **Example of a Visual Method** (`visual_method_example`, text, optional): A visual technique that has helped you learn.
+* **Additional Comments** (`additional_comments`, note, optional): Anything else about how you learn best.
 
 ## Tips
-- Please complete this form in a quiet and private setting to ensure accurate and honest responses.
-- Please answer each question thoroughly, but keep your responses concise and to the point.
-- If you have any questions or concerns while completing this form, feel free to contact us.
-- Please do not attempt to re-complete this form.
-- Please do not share this form with others.
+* Answer honestly rather than choosing the answer you think sounds best — the assessment is most useful that way.
+* You can leave the name and email fields blank if you prefer to stay anonymous.
+* Review your multiple-choice answers once before submitting so your results are accurate.
+
+## Before publishing
+This assessment identifies preferences but is not a validated diagnostic of a learning disability or disorder, so avoid describing results as clinical or definitive — frame them as a self-reflection tool. If you plan to use the results to guide instruction or share them with educators, tell respondents how the results will be used and whether they are shared. Confirm that the confirmation message clearly explains how participants receive their results and how the collected data will be stored.

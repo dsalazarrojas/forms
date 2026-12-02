@@ -1,27 +1,20 @@
-# regional_operations_office_contact_form - Help Guide
+# Regional Operations Office Contact Form
+
 ## Purpose
-The regional_operations_office_contact_form is designed to collect contact information and notes for regional office locations, enabling users to manage office details in a centralized location.
+This form routes questions to the right regional operations office — whether you need general information, operations support, facilities help, or want to discuss a partnership. Visitors provide their location interest, topic, and contact details so the regional team can respond without unnecessary hand-offs.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the location of the office you wish to input information about.
-2. Choose the region associated with the office.
-3. Enter the contact person's name and email address.
-4. Input the contact person's phone number.
-5. Add any additional notes or comments about the office or region.
-6. Enter any notes about the office location.
+Select the office location you are contacting and the broader region it sits in, then tell us what your inquiry is about. Enter your name and email, add a message with enough detail to answer without a second round of follow-up, and choose how you would like to be contacted.
 
 ## Field-by-Field Explanation
-* **office_location (Text)**: Enter the name or address of the office location.
-* **region (Select One)**: Choose the region associated with the office from the available options.
-* **contact_person (Text)**: Enter the name of the person to contact for the office.
-* **contact_email (Email)**: Enter the email address of the contact person.
-* **contact_phone (Text)**: Input the phone number of the contact person.
-* **contact_note (Note)**: Add any additional information or comments about the contact person.
-* **office_note (Note)**: Add any notes or comments about the office location.
-* **region_note (Note)**: Add any notes or comments about the region associated with the office.
+- **Office Location** (`office_location`, text, required): City or branch identifier; write the site you are trying to reach.
+- **Region** (`region`, select_one, required): Top-level region used for routing — choose the closest match.
+- **Inquiry Topic** (`inquiry_topic`, select_one, required): Helps the regional inbox triage your request to the right desk.
+- **Your Name** (`contact_name`, text, required): Requester's full name.
+- **Email Address** (`contact_email`, email, required): Primary reply channel.
+- **Phone Number** (`contact_phone`, text, optional): Only needed if you want a call back.
+- **Message** (`message`, text, required): 2–4 sentences describing your question or request.
+- **Preferred Contact Method** (`preferred_contact_method`, select_one, optional): Tells the office whether to email or call.
 
-## Tips
-- Make sure to fill out the required fields for accurate information submission.
-- Review and verify the information entered before submitting the form to ensure accuracy and completeness.
+## Before Publishing
+Confirm that the office locations you list correspond to real, staffed sites and that each region inbox is monitored — remove any region or office that no longer has coverage. Route submissions only to the designated regional operations staff; do not expose internal distribution lists or auto-forward to personal inboxes. Set and publish a response-time expectation (e.g. one business day) and avoid implying after-hours coverage you do not staff.

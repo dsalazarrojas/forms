@@ -15,219 +15,120 @@ inputSchema:
     title: National Park Environmental Impact Inspection Form
     pages:
     - id: 1
-      name: general_information
-      label: General information
-      hint: null
-      type: select_one
-      options:
-      - National Park Name
-      - Park Ranger Name
-      - Park Ranger's ID
-      required: false
+      name: park_name
+      label: National Park Name
+      hint: Enter the name of the national park where the inspection is taking place.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: park_location
-      label: park_location
-      hint: null
+      name: inspector_name
+      label: Inspector or Ranger Name
+      hint: Enter the full name of the ranger or inspector completing this form.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: inspector_id
+      label: Ranger ID or Badge Number
+      hint: Optional. Your employee or badge number for the inspection record.
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 4
+      name: park_location
+      label: Park Location or Site Area
+      hint: Describe where the inspection took place, such as a trail section, campground, or viewpoint.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: date_of_inspection
       label: Date of Inspection
-      hint: null
+      hint: The date the inspection was completed.
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 6
       name: time_of_inspection
       label: Time of Inspection
-      hint: null
+      hint: The time the inspection was completed.
       type: time
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 7
       name: weather_conditions
       label: Weather Conditions
-      hint: null
+      hint: Note the weather at the time of inspection.
       type: select_one
       options:
       - Sunny
       - Cloudy
       - Rainy
       - Windy
-      required: false
-    - id: 6
-      name: site_conditions
-      label: Site Conditions
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 7
-      name: environmental_impacts
-      label: Environmental Impacts
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      - Poor
-      - Severe
+      - Snowy
       required: false
     - id: 8
-      name: inspector_comments
-      label: Inspector Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: action_taken
-      label: Action Taken
-      hint: null
+      name: site_conditions
+      label: Overall Site Condition
+      hint: Rate the overall condition of the site.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Good
+      - Fair
+      - Poor
+      - Critical
+      required: true
+    - id: 9
+      name: environmental_impacts
+      label: Environmental Impacts Observed
+      hint: Select every type of impact you observed at the site.
+      type: select_multiple
+      options:
+      - Erosion
+      - Vegetation Damage
+      - Wildlife Disturbance
+      - Litter or Waste
+      - Water Contamination
+      - Trail Damage
+      - Off-Trail Activity
+      - None Observed
+      required: true
     - id: 10
-      name: general_information_2
-      label: General information 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: impact_severity
+      label: Severity of Impacts
+      hint: Rate how severe the observed impacts are overall.
+      type: select_one
+      options:
+      - Minor
+      - Moderate
+      - Severe
+      - Critical
+      required: true
     - id: 11
-      name: park_location_2
-      label: park_location_2
-      hint: null
-      type: text
-      options: []
+      name: action_taken
+      label: Action Taken
+      hint: Record what action was taken, if any, in response to the findings.
+      type: select_one
+      options:
+      - No Action Needed
+      - Warning Issued
+      - Area Closed
+      - Repair Scheduled
+      - Referred to Enforcement
+      - Other
       required: false
     - id: 12
-      name: date_of_inspection_2
-      label: Date of Inspection 2
-      hint: null
+      name: follow_up_date
+      label: Follow-up Date
+      hint: Optional. When the site should be re-inspected or the repair checked.
       type: date
       options: []
       required: false
     - id: 13
-      name: time_of_inspection_2
-      label: Time of Inspection 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: weather_conditions_2
-      label: Weather Conditions 2
-      hint: null
-      type: select_one
-      options:
-      - Sunny
-      - Cloudy
-      - Rainy
-      - Windy
-      required: false
-    - id: 15
-      name: site_conditions_2
-      label: Site Conditions 2
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      - Poor
-      - Severe
-      required: false
-    - id: 16
-      name: environmental_impacts_2
-      label: Environmental Impacts 2
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      - Poor
-      - Severe
-      required: false
-    - id: 17
-      name: inspector_comments_2
-      label: Inspector Comments 2
-      hint: null
+      name: inspector_comments
+      label: Inspector Comments
+      hint: Add details about what you observed, who you spoke to, or any context for the record.
       type: note
       options: []
-      required: false
-    - id: 18
-      name: action_taken_2
-      label: Action Taken 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: general_information_3
-      label: General information 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: park_location_3
-      label: park_location_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: date_of_inspection_3
-      label: Date of Inspection 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: time_of_inspection_3
-      label: Time of Inspection 3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: weather_conditions_3
-      label: Weather Conditions 3
-      hint: null
-      type: select_one
-      options:
-      - Sunny
-      - Cloudy
-      - Rainy
-      - Windy
-      required: false
-    - id: 24
-      name: site_conditions_3
-      label: Site Conditions 3
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      - Poor
-      - Severe
-      required: false
-    - id: 25
-      name: environmental_impacts_3
-      label: Environmental Impacts 3
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      - Poor
-      - Severe
       required: false

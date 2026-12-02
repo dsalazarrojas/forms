@@ -1,192 +1,195 @@
 inputSchema:
   type: object
   properties:
-    title: wellness_coaching_interest_survey
+    title: Wellness Coaching Interest Survey
     pages:
     - id: 1
       name: introduction
       label: Wellness Coaching Interest Survey
-      hint: null
+      hint: 'Answer the questions below so a coach can understand your goals and match you with the right approach.'
       type: note
       options: []
       required: false
     - id: 2
-      name: coaching_goals
-      label: What are your health goals?
-      hint: null
+      name: health_goals
+      label: What are your main health and wellness goals?
+      hint: 'Pick the goal closest to what you want coaching to help you achieve.'
       type: select_one
       options:
-      - goals
-      - wellness
-      - fitness
-      required: false
+      - Improve my fitness
+      - Eat better and manage nutrition
+      - Reduce stress
+      - Build healthier habits
+      - Boost energy and sleep
+      required: true
     - id: 3
       name: current_coaching_status
-      label: Current coaching status
-      hint: null
+      label: Are you currently working with a coach?
+      hint: 'Tell us whether you''re ready to start, are still deciding, or are already being coached elsewhere.'
       type: select_one
       options:
-      - currently seeking coach
-      - not seeking coach
-      - undecided
-      required: false
+      - Currently looking for a coach
+      - Not looking for a coach right now
+      - Undecided
+      required: true
     - id: 4
       name: coaching_preferences
-      label: What are your coaching preferences?
-      hint: null
+      label: Which coaching areas interest you most?
+      hint: 'Select every area you want coaching to focus on. You can pick more than one.'
       type: select_multiple
       options:
-      - health
-      - wellness
-      - lifestyle
-      - stress
-      - nutrition
-      - mindfulness
-      - self improvement
-      - motivation
-      - energy
-      required: false
+      - Health and wellness
+      - Lifestyle and habits
+      - Stress management
+      - Nutrition
+      - Mindfulness
+      - Self improvement
+      - Motivation
+      - Energy
+      required: true
     - id: 5
       name: coaching_goals
-      label: Coaching Goals
-      hint: What are your coaching goals?
+      label: Describe your coaching goals in your own words
+      hint: 'Share the specific outcome you''re hoping for, such as losing 10 pounds, sleeping better, or running a 5K.'
       type: text
       options: []
       required: false
     - id: 6
       name: ideal_client_profile
-      label: What type of ideal client profile are you interested in?
-      hint: null
+      label: Which way do you describe yourself?
+      hint: 'This helps coaches understand who they''d be working with. Choose what fits best, or skip if you prefer.'
       type: select_one
       options:
-      - female
-      - male
-      - non binary
+      - Female
+      - Male
+      - Non-binary
+      - Prefer not to say
       required: false
     - id: 7
       name: preferred_coach_type
-      label: What type of coach would you prefer?
-      hint: null
+      label: What coaching format do you prefer?
+      hint: 'Choose how you''d like coaching delivered: one on one, in a group, by phone, or over video.'
       type: select_one
       options:
-      - personal
-      - group
-      - phone
-      - video
-      required: false
+      - Personal 1-on-1
+      - Group coaching
+      - Phone sessions
+      - Video sessions
+      required: true
     - id: 8
       name: ideal_location
-      label: What is your ideal coaching location?
-      hint: null
+      label: Where would you like coaching sessions to happen?
+      hint: 'Pick the setting that works best for your schedule and comfort level.'
       type: select_one
       options:
-      - in person
-      - phone
-      - video
-      - online
+      - In person
+      - By phone
+      - By video call
+      - Online only
       required: false
     - id: 9
       name: ideal_scheduling_frequency
-      label: How often would you like to schedule coaching sessions?
-      hint: null
+      label: How often would you like to meet?
+      hint: 'Pick how frequently you want sessions so the coach can plan availability.'
       type: select_one
       options:
-      - weekly
-      - bi weekly
-      - monthly
+      - Weekly
+      - Every other week
+      - Monthly
       required: false
     - id: 10
       name: ideal_time_of_day
-      label: What time of day would you like to schedule coaching sessions?
-      hint: null
-      type: time
+      label: What time of day works best for you?
+      hint: 'This field expects a time, such as early morning, lunchtime, or evening, to help schedule sessions.'
+      type: text
       options: []
       required: false
     - id: 11
       name: ideal_session_length
-      label: How long would you like your coaching sessions to be?
-      hint: null
+      label: How long should each session be?
+      hint: 'Pick the session length that fits your budget and attention span.'
       type: select_one
       options:
-      - '15'
-      - '30'
-      - '60'
+      - 15 minutes
+      - 30 minutes
+      - 60 minutes
       required: false
     - id: 12
       name: preferred_communication_channel
-      label: What is your preferred communication channel?
-      hint: null
+      label: How do you prefer to communicate?
+      hint: 'Select all the ways you like to stay in touch between sessions.'
       type: select_multiple
       options:
-      - text
-      - email
-      - phone
-      - video
+      - Text message
+      - Email
+      - Phone call
+      - Video call
       required: false
     - id: 13
       name: ideal_coach_language
-      label: What language would you like your coach to use?
-      hint: null
+      label: What language should coaching take place in?
+      hint: 'Choose the language you''re most comfortable talking about your goals in.'
       type: select_one
       options:
-      - english
-      - spanish
-      - french
+      - English
+      - Spanish
+      - French
       required: false
     - id: 14
       name: ideal_coach_gender
-      label: What gender would you like your coach to be?
-      hint: null
+      label: Do you have a coach gender preference?
+      hint: 'Optional. Select a preference if it matters to you, or skip the question.'
       type: select_one
       options:
-      - female
-      - male
-      - non binary
+      - Female coach
+      - Male coach
+      - No preference
       required: false
     - id: 15
       name: ideal_coach_experience
-      label: What level of coaching experience would you like your coach to have?
-      hint: null
+      label: What experience level should your coach have?
+      hint: 'Choose how much experience you want your coaching provider to already have.'
       type: select_one
       options:
-      - beginner
-      - intermediate
-      - advanced
+      - Beginner-friendly
+      - Intermediate
+      - Advanced and specialized
       required: false
     - id: 16
       name: ideal_coach_certifications
-      label: What coach certifications would you like your coach to have?
-      hint: null
+      label: Which coach qualifications matter to you?
+      hint: 'Select any credentials you want your coach to hold. This section is optional.'
       type: select_multiple
       options:
-      - certification 1
-      - certification 2
-      - certification 3
+      - Certified Health Coach
+      - Certified Nutrition Coach
+      - Certified Personal Trainer
+      - I have no preference
       required: false
     - id: 17
       name: ideal_coach_specialties
-      label: What areas of coaching your ideal coach has experience in?
-      hint: null
+      label: What specialties should your coach have?
+      hint: 'Select every area of expertise you''d like your coach to bring.'
       type: select_multiple
       options:
-      - health
-      - wellness
-      - fitness
+      - Health
+      - Wellness
+      - Fitness
       required: false
     - id: 18
       name: ideal_coach_fees
-      label: What is your budget range for coaching sessions?
-      hint: null
-      type: select_multiple
+      label: What is your budget range for coaching?
+      hint: 'Choose a budget band so it fits the type of session you selected above.'
+      type: select_one
       options:
-      - low
-      - medium
-      - high
+      - Low budget
+      - Medium budget
+      - Higher budget
       required: false
     - id: 19
       name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: 'Optional: add anything else about your goals, timeline, or concerns you want the coach to know.'
       type: text
       options: []
       required: false

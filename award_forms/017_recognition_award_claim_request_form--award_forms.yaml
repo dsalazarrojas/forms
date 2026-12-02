@@ -1,56 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: recognition_award_claim_request_form
+    title: Recognition Award Claim Request Form
     pages:
     - id: 1
-      name: award_type
-      label: Award Type
-      hint: null
+      name: claimant_name
+      label: Your Full Name
+      hint: Name as it should appear on award correspondence.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: claimant_email
+      label: Work Email
+      hint: Email where the review committee can reach you.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department or Team
+      hint: Your department, division, or business unit.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: award_category
+      label: Award Category
+      hint: Choose the award you are claiming. Check program guidelines if unsure.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: justification
-      label: Justification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: supporting_documents
-      label: Supporting Documents
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: supporting_documents_1
-      label: Document 1
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Employee of the Month
+      - Outstanding Service
+      - Innovation Award
+      - Leadership Excellence
+      - Team Collaboration
+      - Customer Impact
+      - Other
+      required: true
     - id: 5
-      name: supporting_documents_2
-      label: Document 2
-      hint: null
+      name: achievement_period
+      label: Achievement Period
+      hint: Month or quarter when the recognized work occurred.
       type: text
       options: []
       required: false
     - id: 6
-      name: supporting_documents_3
-      label: Document 3
-      hint: null
+      name: justification
+      label: Justification — Why This Work Deserves Recognition
+      hint: In 3-6 sentences, describe the achievement, your role, and its impact.
+        Use measurable results where possible.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: impact_metrics
+      label: Impact or Results
+      hint: Optional - quantify the outcome if you can (e.g., revenue, time saved,
+        satisfaction scores).
       type: text
       options: []
       required: false
-    - id: 7
-      name: supporting_documents_4
-      label: Document 4
-      hint: null
+    - id: 8
+      name: supporting_link
+      label: Supporting Document Link
+      hint: Link to portfolio, report, or file share with evidence. Leave blank if
+        none.
       type: text
       options: []
+      required: false
+    - id: 9
+      name: references
+      label: Reference or Endorser
+      hint: Name and role of a colleague or manager who can confirm the achievement.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: prior_recognition
+      label: Prior Recognition for This Work
+      hint: Has this same work already received an award in the past 12 months?
+      type: select_one
+      options:
+      - No — not previously recognized
+      - Yes — previously nominated but not awarded
+      - Yes — already awarded
       required: false

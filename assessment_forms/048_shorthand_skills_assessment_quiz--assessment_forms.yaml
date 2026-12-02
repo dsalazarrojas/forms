@@ -1,124 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: shorthand_skills_assessment_quiz
+    title: Shorthand Skills Assessment Quiz
     pages:
     - id: 1
-      name: intro_section
-      label: Intro
-      hint: null
+      name: intro_note
+      label: About This Assessment
+      hint: Read this overview before you begin — it explains the quiz scope and rating scale
       type: note
       options: []
       required: false
     - id: 2
-      name: shorthand_proficiency
-      label: Shorthand Proficiency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: transcription_ability
-      label: Transcription Ability
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: real_world_usage
-      label: Real-World Usage
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: evaluation_form
-      label: Evaluation Form
-      hint: null
-      type: select_one
-      options:
-      - 1. Shorthand
-      - 2. Shorthand with a small hand-held device
-      - 3. Shorthand with a digital device
-      required: false
-    - id: 6
-      name: evaluation_form_2
-      label: Evaluation Form 2
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 7
-      name: evaluation_form_3
-      label: Evaluation Form 3
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 8
-      name: evaluation_form_4
-      label: Evaluation Form 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: evaluation_form_5
-      label: Evaluation Form 5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: evaluation_form_6
-      label: Evaluation Form 6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: assessment_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone
-      label: Phone
-      hint: null
+      name: respondent_name
+      label: Your Full Name
+      hint: Enter your name as you want it to appear on your results
       type: text
       options: []
       required: false
-    - id: 15
-      name: notes
-      label: Notes
-      hint: null
+    - id: 3
+      name: shorthand_system
+      label: Shorthand System You Use
+      hint: Select the system you primarily use
+      type: select_one
+      options:
+      - Pitman
+      - Gregg
+      - Teeline
+      - Other system
+      - Not yet trained in a specific system
+      required: true
+    - id: 4
+      name: writing_speed
+      label: Current Writing Speed
+      hint: Select the range that best matches your sustained shorthand speed
+      type: select_one
+      options:
+      - Below 40 words per minute
+      - 40-60 words per minute
+      - 61-80 words per minute
+      - 81-100 words per minute
+      - Above 100 words per minute
+      required: true
+    - id: 5
+      name: proficiency_rating
+      label: Shorthand Writing Proficiency
+      hint: Rate your shorthand writing proficiency from 1 (beginner) to 5 (advanced)
+      type: select_one
+      options:
+      - 1 - Beginner
+      - 2 - Developing
+      - 3 - Competent
+      - 4 - Proficient
+      - 5 - Advanced
+      required: true
+    - id: 6
+      name: transcription_accuracy
+      label: Transcription Accuracy
+      hint: Rate how accurately you can transcribe your shorthand notes into full text
+      type: select_one
+      options:
+      - 1 - Needs significant support
+      - 2 - Developing accuracy
+      - 3 - Generally accurate
+      - 4 - Highly accurate
+      - 5 - Consistently accurate at speed
+      required: true
+    - id: 7
+      name: real_world_usage
+      label: Real-World Usage Context
+      hint: Select all settings where you currently use shorthand
+      type: select_multiple
+      options:
+      - Classroom or coursework
+      - Meeting and interview notes
+      - Court or legal proceedings
+      - Journalism or media work
+      - Personal note-taking only
+      required: false
+    - id: 8
+      name: dictation_difficulty
+      label: Dictation Difficulty You Can Handle
+      hint: Select the most difficult dictation you can follow comfortably
+      type: select_one
+      options:
+      - Slow, clearly paced dictation
+      - Moderate speed with some technical terms
+      - Fast dictation with varied vocabulary
+      - High-speed verbatim dictation
+      required: true
+    - id: 9
+      name: tools_used
+      label: Tools You Use for Shorthand
+      hint: Select all tools you use when writing or practicing shorthand
+      type: select_multiple
+      options:
+      - Pen and paper
+      - Stenotype or digital shorthand device
+      - Tablet or stylus app
+      - Audio playback for practice
+      required: false
+    - id: 10
+      name: practice_frequency
+      label: Practice Frequency
+      hint: Select how often you practice shorthand
+      type: select_one
+      options:
+      - Daily
+      - Several times a week
+      - Weekly
+      - Occasionally
+      - Rarely
+      required: false
+    - id: 11
+      name: assessment_goals
+      label: What Do You Hope to Improve?
+      hint: Briefly describe your main learning goal for shorthand (e.g., speed, accuracy, vocabulary)
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: contact_email
+      label: Email for Results
+      hint: Enter an email where feedback on this assessment can be sent
+      type: email
+      options: []
+      required: false
+    - id: 13
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date you completed this assessment
+      type: date
+      options: []
+      required: true
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any context about your shorthand experience not covered above
       type: note
       options: []
       required: false

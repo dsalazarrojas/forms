@@ -4,181 +4,199 @@ inputSchema:
     title: Veterinary Emergency Intake Form
     pages:
     - id: 1
-      name: pet_info
-      label: pet_info
-      hint: null
+      name: pet_name
+      label: Pet Name
+      hint: Enter the name of the pet arriving for care.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: pet_species
+      label: Species
+      hint: Select the pet's species from the list.
+      type: select_one
+      options:
+      - Dog
+      - Cat
+      - Bird
+      - Rabbit
+      - Guinea pig or other small mammal
+      - Reptile
+      - Other
+      required: true
     - id: 3
-      name: owner_info
-      label: Owner
-      hint: null
+      name: pet_breed
+      label: Breed
+      hint: Enter the pet's breed if known, for example Labrador Retriever or Domestic Shorthair.
       type: text
       options: []
       required: false
     - id: 4
-      name: visit_info
-      label: Visit
-      hint: null
-      type: text
+      name: pet_age
+      label: Pet Age
+      hint: Enter the pet's age in years. For pets under one year old, enter the age in months and note it here.
+      type: number
       options: []
       required: false
     - id: 5
-      name: emergency_info
-      label: Emergency
-      hint: null
-      type: text
+      name: pet_weight
+      label: Pet Weight
+      hint: Enter the pet's weight in kilograms, if you know it. This helps the team calculate medication doses.
+      type: number
       options: []
       required: false
     - id: 6
-      name: pet_info
-      label: Pet
-      hint: null
-      type: text
-      options: []
+      name: pet_sex
+      label: Sex
+      hint: Select the pet's sex if known.
+      type: select_one
+      options:
+      - Male
+      - Female
+      - Unknown
       required: false
     - id: 7
-      name: contact_name
-      label: Name
-      hint: null
-      type: text
-      options: []
+      name: is_sterilized
+      label: Sterilization Status
+      hint: Select whether the pet has been neutered or spayed, if known.
+      type: select_one
+      options:
+      - Yes (neutered or spayed)
+      - 'No'
+      - Unknown
       required: false
     - id: 8
-      name: contact_phone
-      label: Phone
-      hint: null
+      name: owner_name
+      label: Owner Name
+      hint: Enter the full name of the pet's owner.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: contact_email
-      label: Email
-      hint: null
+      name: owner_phone
+      label: Owner Phone
+      hint: Enter the best phone number to reach the owner while the pet is in care.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: owner_email
+      label: Owner Email
+      hint: Enter an email address for sending follow-up instructions or billing details.
       type: email
       options: []
       required: false
-    - id: 10
-      name: visit_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 11
-      name: visit_time
-      label: Time
-      hint: null
-      type: time
+      name: owner_relationship
+      label: Relationship to Pet
+      hint: Enter how the person filling out this form is related to the pet, for example owner or family member.
+      type: text
       options: []
       required: false
     - id: 12
       name: emergency_type
-      label: Type
-      hint: null
+      label: Reason for Emergency Visit
+      hint: Select the main reason for the emergency visit. Choose the closest option or Other.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Trauma or accident
+      - Breathing difficulty
+      - Poisoning or toxic exposure
+      - Vomiting or diarrhea
+      - Seizure
+      - Difficulty giving birth
+      - Sudden collapse
+      - Bite wound or laceration
+      - Other
+      required: true
     - id: 13
-      name: emergency_info
-      label: Info
-      hint: null
+      name: symptoms
+      label: Symptoms
+      hint: Describe the pet's symptoms and when they started, for example vomiting since this morning.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: treatment
-      label: Treatment
-      hint: null
+      name: injuries
+      label: Known Injuries or Bleeding
+      hint: Note any visible injuries, bleeding, or swelling you have noticed.
       type: text
       options: []
       required: false
     - id: 15
-      name: notes
-      label: Notes
-      hint: null
+      name: medical_history
+      label: Medical History
+      hint: Note any existing conditions or allergies the veterinary team should know about.
       type: text
       options: []
       required: false
     - id: 16
-      name: owner_name
-      label: Owner Name
-      hint: null
+      name: medications
+      label: Current Medications
+      hint: List any medications the pet is currently taking, if any.
       type: text
       options: []
       required: false
     - id: 17
-      name: owner_phone
-      label: Owner Phone
-      hint: null
+      name: last_food_water
+      label: Last Food or Water
+      hint: When did the pet last eat or drink? This can matter before sedation or surgery.
       type: text
       options: []
       required: false
     - id: 18
-      name: owner_email
-      label: Owner Email
-      hint: null
-      type: email
+      name: visit_date
+      label: Visit Date
+      hint: Select the date of the visit. This is usually the date the pet arrives.
+      type: date
       options: []
       required: false
     - id: 19
-      name: owner_address
-      label: Owner Address
-      hint: null
-      type: text
+      name: arrival_time
+      label: Arrival Time
+      hint: Select the time the pet arrived at the clinic.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 20
-      name: owner_relationship
-      label: Relationship
-      hint: null
-      type: text
-      options: []
+      name: triage_status
+      label: Triage Status
+      hint: For clinic staff - select the triage category assigned during assessment.
+      type: select_one
+      options:
+      - Critical
+      - Urgent
+      - Standard
+      - Not assessed yet
       required: false
     - id: 21
-      name: pet_name
-      label: Pet Name
-      hint: null
+      name: assigned_vet
+      label: Assigned Veterinarian
+      hint: For clinic staff - enter the name of the veterinarian handling this case.
       type: text
       options: []
       required: false
     - id: 22
-      name: pet_breed
-      label: Pet Breed
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: pet_age
-      label: Pet Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: pet_weight
-      label: Pet Weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: pet_species
-      label: Pet Species
-      hint: null
-      type: select_multiple
+      name: consent_given
+      label: Consent for Emergency Treatment
+      hint: Select whether the owner has given consent for emergency examination and treatment.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Awaiting owner consent
+      required: false
+    - id: 23
+      name: treatment_notes
+      label: Treatment Notes
+      hint: For clinic staff - note the treatment provided or the next steps planned.
+      type: text
+      options: []
+      required: false
+    - id: 24
+      name: notes
+      label: Additional Notes
+      hint: Add any other details the veterinary team should know about this case.
+      type: text
+      options: []
       required: false

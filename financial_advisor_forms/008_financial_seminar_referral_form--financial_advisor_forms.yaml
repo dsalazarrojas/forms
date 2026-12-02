@@ -6,191 +6,169 @@ inputSchema:
     - id: 1
       name: seminar_details
       label: Seminar Details
-      hint: null
+      hint: Information about the seminar you are referring this person to.
       type: text
       options: []
       required: true
     - id: 2
-      name: attendee_name
-      label: Attendee Name
-      hint: null
+      name: referrer_name
+      label: Referring Advisor Name
+      hint: Your full name, so the referral can be credited to you.
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: referrer_email
+      label: Referring Advisor Email
+      hint: Your work email address.
       type: email
       options: []
       required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: seminar_title
+      label: Seminar Title
+      hint: The name of the seminar, for example "Retirement Income Strategies".
       type: text
       options: []
       required: true
     - id: 5
       name: seminar_date
       label: Seminar Date
-      hint: null
+      hint: The date the seminar will take place.
       type: date
       options: []
       required: true
     - id: 6
       name: seminar_time
       label: Seminar Time
-      hint: null
+      hint: The start time of the seminar.
       type: time
       options: []
       required: true
     - id: 7
-      name: seminar_address
-      label: Seminar Address
-      hint: null
+      name: seminar_location
+      label: Seminar Location
+      hint: The venue name and address, or the online meeting link if virtual.
       type: text
       options: []
       required: true
     - id: 8
-      name: attendee_email
-      label: Attendee Email
-      hint: null
-      type: email
-      options: []
+      name: seminar_format
+      label: Seminar Format
+      hint: How the seminar will be delivered.
+      type: select_one
+      options:
+      - In person
+      - Online
+      - Hybrid
       required: true
     - id: 9
-      name: attendee_phone
-      label: Attendee Phone
-      hint: null
+      name: seminar_topics
+      label: Seminar Topics
+      hint: The main topics that will be covered, so the attendee knows what to expect.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: invitation_details
-      label: Invitation Details
-      hint: null
+      name: attendee_name
+      label: Attendee Name
+      hint: The full name of the person you are referring to this seminar.
       type: text
       options: []
       required: true
     - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: attendee_email
+      label: Attendee Email
+      hint: The attendee's email address, used to send the invitation and event confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 12
-      name: followup_status
-      label: Follow-up Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 13
-      name: followup_notes
-      label: Follow-up Notes
-      hint: null
+      name: attendee_phone
+      label: Attendee Phone
+      hint: A phone number where the attendee can be reached, if available.
       type: text
       options: []
       required: false
-    - id: 14
-      name: seminar_status
-      label: Seminar Status
-      hint: null
+    - id: 13
+      name: attendee_relationship
+      label: Relationship to Attendee
+      hint: How you know this person, so the team can tailor the outreach.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Existing client
+      - New prospect
+      - Personal contact
+      - Other
+      required: false
+    - id: 14
+      name: invitation_method
+      label: How Was the Invitation Sent?
+      hint: The way the attendee was invited to the seminar.
+      type: select_one
+      options:
+      - Email
+      - Phone call
+      - In person
+      - Mail
       required: true
     - id: 15
-      name: invitation_status
-      label: Invitation Status
-      hint: null
+      name: invitation_details
+      label: Invitation Notes
+      hint: Any notes about the invitation, such as when it was sent or the attendee's initial response.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: followup_needed
+      label: Is a Follow-up Needed?
+      hint: Whether someone should follow up with the attendee about this seminar.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - 'Yes'
+      - 'No'
       required: true
-    - id: 16
+    - id: 17
       name: followup_date
       label: Follow-up Date
-      hint: null
+      hint: The date the follow-up is scheduled for.
       type: date
       options: []
       required: false
-    - id: 17
-      name: followup_time
-      label: Follow-up Time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 18
-      name: next_followup
-      label: Next Follow-up
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 19
       name: followup_method
-      label: Follow-up Method
-      hint: null
+      label: Preferred Follow-up Method
+      hint: How the follow-up should be made.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 20
-      name: followup_details
-      label: Follow-up Details
-      hint: null
+      - Phone call
+      - Email
+      - Text message
+      - In person
+      required: false
+    - id: 19
+      name: followup_notes
+      label: Follow-up Notes
+      hint: Details about the follow-up, such as the topic to discuss.
       type: text
       options: []
       required: false
+    - id: 20
+      name: referral_status
+      label: Referral Status
+      hint: The current stage of this referral so the team can track progress.
+      type: select_one
+      options:
+      - Invitation sent
+      - Registered
+      - Attended
+      - Did not attend
+      - Not interested
+      required: true
     - id: 21
-      name: followup_notes
-      label: Follow-up Notes
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Anything else the seminar team should know about this referral.
       type: note
       options: []
       required: false
-    - id: 22
-      name: seminar_type
-      label: Seminar Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: followup_type
-      label: Follow-up Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: followup_status
-      label: Follow-up Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 25
-      name: seminar_location
-      label: Seminar Location
-      hint: null
-      type: text
-      options: []
-      required: true

@@ -4,126 +4,99 @@ inputSchema:
     title: Auto Insurance Online Payment Form
     pages:
     - id: 1
-      name: policy_payment_header
-      label: -- Policy and Payment Info --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: policyholder_name
       label: Policyholder Name
-      hint: Full name on the policy
+      hint: Full name exactly as it appears on the policy
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: policy_number
+      label: Policy Number
+      hint: Found on your declarations page or ID card
       type: text
       options: []
       required: true
     - id: 3
-      name: policy_number
-      label: Policy Number
-      hint: Enter your insurance policy ID
-      type: text
-      options: []
-      required: true
-    - id: 4
       name: email
-      label: Email
-      hint: For payment receipt
+      label: Email for Receipt
+      hint: Receipt will be sent here after submission — double-check spelling
       type: email
       options: []
       required: true
-    - id: 5
+    - id: 4
       name: phone
-      label: Phone
-      hint: Contact number
+      label: Phone Number
+      hint: Best number to reach you if there is a payment issue
       type: text
       options: []
       required: true
-    - id: 6
-      name: payment_selection_header
-      label: -- Payment Selection --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
+    - id: 5
       name: payment_amount
       label: Payment Amount
-      hint: Amount in USD
+      hint: Amount in USD — enter numbers only, e.g., 245.50
       type: number
       options: []
       required: true
-    - id: 8
+    - id: 6
       name: payment_item
-      label: Payment Item
-      hint: What is this payment for?
+      label: Payment Type
+      hint: What this payment covers
       type: select_one
       options:
-      - Monthly Premium
-      - Policy Renewal
-      - Late Fee
-      - Reinstatement Fee
+      - Monthly premium
+      - Policy renewal
+      - Late fee
+      - Reinstatement fee
+      - Other
       required: true
-    - id: 9
+    - id: 7
       name: payment_method
       label: Payment Method
-      hint: Select your preferred method
+      hint: How you want to pay — card payments process through a secure gateway
       type: select_one
       options:
-      - Credit Card
-      - Debit Card
+      - Credit card
+      - Debit card
       - PayPal
-      - ACH Transfer
+      - ACH bank transfer
       required: true
-    - id: 10
-      name: card_details_header
-      label: -- Card Details --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
+    - id: 8
       name: name_on_card
-      label: Name on Card
-      hint: As it appears on the card
+      label: Name on Card or Account
+      hint: As it appears on the card or bank account
       type: text
       options: []
+      required: true
+    - id: 9
+      name: card_last_four
+      label: Card Last Four Digits (If Paying by Card)
+      hint: Only the last 4 digits — never enter the full card number here
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: billing_zip
+      label: Billing ZIP Code
+      hint: ZIP for the card or bank billing address
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: authorize_payment
+      label: I Authorize This Payment
+      hint: You confirm the amount and grant permission to process the charge
+      type: select_one
+      options:
+      - Yes, I authorize this payment
+      - No, do not process
       required: true
     - id: 12
-      name: card_number_last_4
-      label: Card Number (Last 4 Digits)
-      hint: Only enter the last 4 for security
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: billing_zip
-      label: Billing Zip Code
-      hint: Zip code for the card billing address
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: authorization_header
-      label: -- Authorization --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: authorize_payment
-      label: Authorize Payment
-      hint: I authorize the insurance agency to process this payment
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 16
       name: send_receipt
-      label: Send Receipt via Email
-      hint: Would you like a copy of this receipt?
+      label: Send Me an Email Receipt
+      hint: A copy of the confirmation will be emailed to the address above
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes, send a receipt
+      - No receipt needed
       required: true

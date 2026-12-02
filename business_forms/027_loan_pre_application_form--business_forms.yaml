@@ -1,209 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: loan_pre_application_form
+    title: Loan Pre-Application Form
     pages:
     - id: 1
-      name: business_name
-      label: Business Name
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Enter the full legal name of the primary applicant or business owner.
       type: text
       options: []
       required: true
     - id: 2
-      name: business_type
-      label: Business Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      name: business_name
+      label: Business Name
+      hint: Enter the registered name of the business as it appears on official documents.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: loan_purpose
-      label: Loan Purpose
-      hint: null
-      type: text
-      options: []
+      name: business_type
+      label: Business Type
+      hint: Select the legal structure of your business.
+      type: select_one
+      options:
+      - Sole Proprietorship
+      - Partnership
+      - Limited Liability Company (LLC)
+      - Corporation
+      - Nonprofit
+      - Other
       required: true
     - id: 4
-      name: business_plan_summary
-      label: Business Plan Summary
-      hint: null
+      name: business_registration_number
+      label: Business Registration Number
+      hint: Enter your business registration or tax ID number (optional at pre-application stage).
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter the best email for follow-up about this pre-application.
+      type: email
       options: []
       required: true
     - id: 6
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Enter a phone number where you can be reached during business hours.
       type: text
       options: []
       required: true
     - id: 7
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: contact_address
+      label: Business Address
+      hint: Enter the primary business address, including city and state.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: business_registration_number
-      label: Business Registration Number
-      hint: null
+      name: loan_purpose
+      label: Loan Purpose
+      hint: Briefly describe what the loan will be used for (e.g., equipment, working capital, expansion).
       type: text
       options: []
       required: true
     - id: 9
       name: loan_amount
-      label: Loan Amount
-      hint: null
+      label: Requested Loan Amount
+      hint: Enter the amount you are seeking, numbers only without commas or symbols.
       type: number
       options: []
       required: true
     - id: 10
-      name: loan_term
-      label: Loan Term
-      hint: null
+      name: loan_term_preference
+      label: Preferred Loan Term
+      hint: Select your preferred repayment period.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - Less than 12 Months
+      - 12 to 36 Months
+      - 37 to 60 Months
+      - More than 60 Months
+      - Not Sure
+      required: false
     - id: 11
-      name: contact_notes
-      label: Contact Notes
-      hint: null
-      type: note
-      options: []
+      name: annual_revenue_range
+      label: Annual Revenue Range
+      hint: Select the range that best describes your most recent annual revenue.
+      type: select_one
+      options:
+      - Under $100,000
+      - $100,000 to $500,000
+      - $500,001 to $1,000,000
+      - Over $1,000,000
+      - Prefer Not to Say
       required: false
     - id: 12
-      name: business_type_other
-      label: Other (please specify)
-      hint: null
-      type: select_multiple
+      name: time_in_business
+      label: Time in Business
+      hint: How long has the business been operating?
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Less than 1 Year
+      - 1 to 2 Years
+      - 3 to 5 Years
+      - More than 5 Years
       required: false
     - id: 13
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - jenny
-      - bob
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any context that will help the review, such as collateral or timing needs (optional).
+      type: text
+      options: []
       required: false
     - id: 14
-      name: created_by
-      label: Created By
-      hint: null
+      name: authorization_ack
+      label: Authorization to Contact
+      hint: Confirm that you authorize the lender to contact you about this pre-application.
       type: select_one
       options:
-      - admin1
-      - admin2
-      - admin3
-      required: true
-    - id: 15
-      name: created_date
-      label: Created Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 16
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: select_one
-      options:
-      - admin1
-      - admin2
-      - admin3
-      required: false
-    - id: 17
-      name: updated_date
-      label: Updated Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: deleted_by
-      label: Deleted By
-      hint: null
-      type: select_one
-      options:
-      - admin1
-      - admin2
-      - admin3
-      required: false
-    - id: 19
-      name: deleted_date
-      label: Deleted Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: version
-      label: Version
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - submitted
-      - pending
-      - approved
-      - rejected
-      required: true
-    - id: 22
-      name: status_note
-      label: Status Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitted_date
-      label: Submitted Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 24
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - admin1
-      - admin2
-      - admin3
-      required: true
-    - id: 25
-      name: submitted_time
-      label: Submitted Time
-      hint: null
-      type: time
-      options: []
+      - Yes, you may contact me about this request
+      - 'No'
       required: true

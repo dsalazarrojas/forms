@@ -1,90 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: coworking_space_subscription_form
+    title: Coworking Space Subscription Registration
     pages:
     - id: 1
-      name: workspace
-      label: Workspace
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Enter the full name of the person the subscription is registered to.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We'll send your membership confirmation and billing receipts to this email.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional, but helps us reach you about your desk or account.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: workspace
+      label: Workspace Location
+      hint: If your coworking space has more than one location, tell us which one you'll use.
       type: text
       options: []
       required: false
     - id: 5
       name: subscription_type
       label: Subscription Type
-      hint: null
+      hint: Choose the desk or office plan you want to subscribe to.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Hot Desk
+      - Dedicated Desk
+      - Private Office
+      - Meeting Room Only
+      required: true
     - id: 6
       name: subscription_term
       label: Subscription Term
-      hint: null
-      type: select_multiple
+      hint: Pick how long you'd like to commit; longer terms usually qualify for a lower monthly rate.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Monthly
+      - Quarterly
+      - Annual
+      required: true
     - id: 7
       name: start_date
-      label: Start Date
-      hint: null
+      label: Subscription Start Date
+      hint: The date your membership and access begin.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: end_date
-      label: End Date
-      hint: null
+      label: Subscription End Date
+      hint: Only fill this in for a fixed term. Leave blank if the subscription renews automatically.
       type: date
       options: []
       required: false
     - id: 9
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: assigned_tools
+      label: Included Amenities
+      hint: Select any amenities included with your plan so we can set them up before you arrive.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Locker
+      - Storage Unit
+      - Mail Handling
+      - Meeting Room Credits
+      - Printing Credits
+      - Standing Desk
       required: false

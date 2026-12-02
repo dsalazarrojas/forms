@@ -1,214 +1,130 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: first_aid_kit_checklist_form
+    title: First Aid Kit Inspection Checklist
     pages:
     - id: 1
-      name: first_aid_items
-      label: First Aid Items
-      hint: null
-      type: select_multiple
-      options:
-      - Bandages
-      - Antiseptic ointment
-      - Antibiotic ointment
-      - Pain relief medication
-      - Tetanus and/or tetanus antitoxin
-      - Epinephrine
-      - Tourniquet
-      - Gloves
-      - Scalpel
-      required: true
-    - id: 2
-      name: first_aidsupply_level
-      label: First Aid Level
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Moderate
-      - High
-      required: true
-    - id: 3
-      name: first_aidkit_location
-      label: First Aid Kit Location
-      hint: Please enter the location of the first aid kit
+      name: kit_identifier
+      label: Kit Identifier or Location Code
+      hint: e.g., Building A - 1st Floor Hallway or Kit #FAC-012.
       type: text
       options: []
       required: true
+    - id: 2
+      name: kit_location
+      label: Kit Location
+      hint: Full location where the kit is stored (building, floor, room).
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: inspection_date
+      label: Inspection Date
+      hint: Date you inspected the kit.
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: first_aidkit_location_description
-      label: First Aid Kit Location Description
-      hint: null
+      name: inspected_by
+      label: Inspected By
+      hint: Full name of the person performing this inspection.
       type: text
       options: []
       required: true
     - id: 5
-      name: first_aidkit_serial_number
-      label: First Aid Kit Serial Number
-      hint: Please enter the serial number of the first aid kit
-      type: text
-      options: []
+      name: kit_status
+      label: Overall Kit Status
+      hint: Select the condition that best describes the kit right now.
+      type: select_one
+      options:
+      - Fully stocked and ready
+      - Low - needs restocking soon
+      - Incomplete - missing critical items
+      - Empty or unusable
       required: true
     - id: 6
-      name: first_aidkit_status
-      label: First Aid Kit Status
-      hint: null
-      type: select_one
+      name: items_present
+      label: Items Present and Serviceable
+      hint: Check every item that is present, sealed, and not expired.
+      type: select_multiple
       options:
-      - Stocked
-      - Low
-      - Empty
+      - Adhesive bandages (assorted)
+      - Sterile gauze pads and rolls
+      - Adhesive tape
+      - Antiseptic wipes
+      - Antibiotic ointment packets
+      - Disposable gloves
+      - Tweezers and scissors
+      - Elastic bandage
+      - Instant cold pack
+      - CPR face shield
+      - Pain relief medication (sealed)
+      - Emergency blanket
       required: true
     - id: 7
-      name: first_aidkit_last_inspection_date
-      label: First Aid Kit Last Inspection Date
-      hint: null
-      type: date
+      name: missing_or_damaged
+      label: Missing, Damaged, or Expired Items
+      hint: List any items that are missing, opened, or past expiration.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 8
-      name: first_aidkit_last_inspection_by
-      label: First Aid Kit Last Inspection By
-      hint: Enter the name of the person who last inspected this first aid kit
-      type: text
-      options: []
-      required: false
+      name: expiration_status
+      label: Expiration Check
+      hint: Are any medications, ointments, or sterile items expired or expiring within 30 days?
+      type: select_one
+      options:
+      - No expired items
+      - Some items expire within 30 days
+      - Expired items found - removed
+      required: true
     - id: 9
-      name: first_aidkit_last_inspection_notes
-      label: First Aid Kit Last Inspection Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: first_aidkit_last_inspection_time
-      label: First Aid Kit Last Inspection Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: first_aidkit_last_inspection_location
-      label: First Aid Kit Last Inspection Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: first_aidkit_first_inspection_date
-      label: First Aid Kit First Inspection Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: first_aidkit_first_inspection_by
-      label: First Aid Kit First Inspection By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: first_aidkit_first_inspection_notes
-      label: First Aid Kit First Inspection Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: first_aidkit_first_inspection_time
-      label: First Aid Kit First Inspection Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: first_aidkit_first_inspection_location
-      label: First Aid Kit First Inspection Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: first_aidkit_inspection_frequency
-      label: First Aid Kit Inspection Frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: true
-    - id: 18
-      name: first_aidsupply_reorder_level
-      label: First Aid Supply Reorder Level
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Moderate
-      - High
-      required: true
-    - id: 19
-      name: first_aidkit_is_reorder_needed
-      label: First Aid Kit Reorder Needed
-      hint: null
+      name: reorder_needed
+      label: Restocking Needed
+      hint: Does this kit need supplies reordered after this inspection?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 20
-      name: first_aidkit_notes
-      label: First Aid Kit Notes
-      hint: null
+    - id: 10
+      name: reorder_details
+      label: Items to Reorder
+      hint: If yes, list items and quantities to order.
       type: text
       options: []
       required: false
-    - id: 21
-      name: first_aidkit_serial_number_notes
-      label: First Aid Kit Serial Number Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: first_aidkit_serial_number_date
-      label: First Aid Kit Serial Number Date
-      hint: null
+    - id: 11
+      name: storage_condition
+      label: Storage Condition
+      hint: Is the kit clean, sealed, wall-mounted, and clearly labeled?
+      type: select_one
+      options:
+      - Good - clean, sealed, accessible
+      - Needs cleaning or relabeling
+      - Damaged container - replace
+      required: true
+    - id: 12
+      name: inspection_frequency
+      label: Inspection Frequency
+      hint: How often this kit is scheduled to be checked.
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - Quarterly
+      required: true
+    - id: 13
+      name: next_inspection_date
+      label: Next Inspection Due Date
+      hint: When the next check should occur.
       type: date
       options: []
       required: false
-    - id: 23
-      name: first_aidsupply_serial_number
-      label: First Aid Supply Serial Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: first_aidsupply_serial_number_notes
-      label: First Aid Supply Serial Number Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: first_aidsupply_serial_number_location
-      label: First Aid Supply Serial Number Location
-      hint: null
+    - id: 14
+      name: inspection_notes
+      label: Additional Notes
+      hint: Any other observations, actions taken, or follow-up needed.
       type: text
       options: []
       required: false

@@ -4,82 +4,122 @@ inputSchema:
     title: Totalitarianism Knowledge Quiz
     pages:
     - id: 1
-      name: form_title
-      label: Totalitarianism Knowledge Quiz
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter your full name so your result can be recorded
       type: text
       options: []
       required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Category 1
-      - Category 2
+      name: student_email
+      label: Student Email
+      hint: Optional email address to receive your quiz result
+      type: email
+      options: []
       required: false
     - id: 3
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: quiz_type
-      label: Quiz type
-      hint: null
+      name: q_totalitarianism_definition
+      label: Question 1
+      hint: Choose the best definition of totalitarianism
       type: select_one
       options:
-      - Online
-      - Offline
+      - A government that attempts to control nearly every aspect of public and private life
+      - A government led by a freely elected parliament
+      - A government where power is divided among local councils
+      - A government that guarantees a free press
+      required: true
+    - id: 4
+      name: q_origins_author
+      label: Question 2
+      hint: Who wrote The Origins of Totalitarianism (1951)?
+      type: select_one
+      options:
+      - Hannah Arendt
+      - George Orwell
+      - Karl Marx
+      - Winston Churchill
       required: true
     - id: 5
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: form_ids
-      label: Form Ids
-      hint: null
-      type: select_multiple
-      options:
-      - '11267'
-      - Other
-      required: true
-    - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: q_orwell_motto
+      label: Question 3
+      hint: In George Orwell's novel 1984, what is the state's slogan?
       type: select_one
       options:
-      - chatjimmy
-      - Other
+      - War is Peace, Freedom is Slavery, Ignorance is Strength
+      - Liberty, Equality, Fraternity
+      - Workers of the world, unite!
+      - Power to the people
+      required: true
+    - id: 6
+      name: q_control_mechanism
+      label: Question 4
+      hint: Which tool do totalitarian regimes commonly use to maintain control?
+      type: select_one
+      options:
+      - Secret police and state surveillance
+      - Independent courts
+      - Free and fair elections
+      - An independent press
+      required: true
+    - id: 7
+      name: q_period
+      label: Question 5
+      hint: When did totalitarian regimes rise to prominence in Europe?
+      type: select_one
+      options:
+      - Between the two world wars (1920s-1930s)
+      - During the Industrial Revolution
+      - In the late 19th century
+      - After the fall of the Berlin Wall
       required: true
     - id: 8
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: output_file_2
-      label: Output File 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
+      name: q_ideology
+      label: Question 6
+      hint: Which ideologies are most often associated with totalitarian rule in 20th-century Europe?
+      type: select_one
       options:
-      - Education Forms
-      - Other
+      - Fascism and Stalinist communism
+      - Liberal democracy and social democracy
+      - Monarchism and feudalism
+      - Anarchism and syndicalism
+      required: true
+    - id: 9
+      name: q_scope
+      label: Question 7
+      hint: What do totalitarian governments typically seek to control?
+      type: select_one
+      options:
+      - All aspects of public and private life
+      - Only the nation's economic policy
+      - Only the armed forces
+      - Only foreign relations
+      required: true
+    - id: 10
+      name: q_features
+      label: Question 8
+      hint: Which of the following is a hallmark of totalitarian rule?
+      type: select_one
+      options:
+      - A single ruling party and a cult of personality
+      - Multiparty parliamentary competition
+      - Constitutionally protected civil liberties
+      - A free and independent judiciary
+      required: true
+    - id: 11
+      name: q_propaganda
+      label: Question 9
+      hint: How do totalitarian regimes typically use propaganda?
+      type: select_one
+      options:
+      - To unify the population behind the state and suppress dissent
+      - To encourage open public debate
+      - To report on the government impartially
+      - To advertise commercial goods only
+      required: true
+    - id: 12
+      name: q_comments
+      label: Comments
+      hint: Optional comments or questions about the topic
+      type: text
+      options: []
       required: false

@@ -1,204 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: mortgage_renewal_notification_form
+    title: Mortgage Renewal Notification Form
     pages:
     - id: 1
-      name: homeowner_details
-      label: Homeowner Details
-      hint: null
+      name: homeowner_full_name
+      label: Homeowner Full Name
+      hint: Enter the full name of the homeowner whose mortgage is up for renewal.
       type: text
       options: []
       required: true
     - id: 2
-      name: loan_details
-      label: Loan Details
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Use the email where you want renewal options and rate information sent.
+      type: email
       options: []
       required: true
     - id: 3
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Include your country code, for example +1 555 123 4567.
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: renewal_intentions
-      label: Renewal Intentions
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Enter the street address of the property covered by the mortgage.
       type: text
       options: []
       required: true
     - id: 5
-      name: follow_up_details
-      label: Follow-up Details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: upcoming_renewals
-      label: Upcoming Renewals
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_one
-      options:
-      - Jim
-      - Jane
-      - John
-      required: false
-    - id: 9
-      name: mortgage_status
-      label: Mortgage Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
-    - id: 10
-      name: renewal_date
-      label: Renewal Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 11
-      name: loan_term
-      label: Loan Term
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: property_type
       label: Property Type
-      hint: null
+      hint: Select the type of property covered by the mortgage.
       type: select_one
       options:
       - Single Family Home
       - Condo
       - Townhouse
+      - Multi-Unit
+      - Other
       required: false
-    - id: 13
+    - id: 6
       name: loan_amount
-      label: Loan Amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: interest_rate
-      label: Interest Rate
-      hint: null
+      label: Current Loan Amount
+      hint: Enter the current outstanding balance of the mortgage, if you know it.
       type: number
       options: []
       required: false
-    - id: 15
-      name: loan_term
-      label: Loan Term
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
+    - id: 7
       name: loan_type
       label: Loan Type
-      hint: null
+      hint: Select the type of mortgage you currently have.
       type: select_one
       options:
       - Fixed Rate
       - Adjustable Rate
       - Variable Rate
+      - Not Sure
       required: false
-    - id: 17
-      name: contact_method
-      label: Contact Method
-      hint: null
-      type: select_multiple
-      options:
-      - Phone
-      - Email
-      - Text
-      required: false
-    - id: 18
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+    - id: 8
+      name: interest_rate
+      label: Current Interest Rate
+      hint: Enter your current annual interest rate, for example 3.25.
+      type: number
       options: []
       required: false
-    - id: 19
-      name: next_follow_up_date
-      label: Next Follow-up Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: follow_up_method
-      label: Follow-up Method
-      hint: null
-      type: select_multiple
-      options:
-      - Phone
-      - Email
-      - Text
-      required: false
-    - id: 21
-      name: follow_up_details
-      label: Follow-up Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: follow_up_status
-      label: Follow-up Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
-    - id: 23
-      name: assigned_tool_user
-      label: Assigned Tool User
-      hint: null
+    - id: 9
+      name: loan_term
+      label: Loan Term
+      hint: Select the length of the mortgage term you want to renew for.
       type: select_one
       options:
-      - chatjimmy
-      - chat jane
-      - chat john
+      - 15 Years
+      - 20 Years
+      - 25 Years
+      - 30 Years
+      - Other
       required: false
-    - id: 24
-      name: follow_up_notes
-      label: Follow-up Notes
-      hint: null
-      type: text
+    - id: 10
+      name: renewal_date
+      label: Mortgage Renewal Date
+      hint: Enter the date your current mortgage term ends.
+      type: date
       options: []
+      required: true
+    - id: 11
+      name: renewal_intentions
+      label: Renewal Intentions
+      hint: Tell us what you plan to do when your current mortgage term ends.
+      type: select_one
+      options:
+      - Renew With Same Lender
+      - Renew With Different Lender
+      - Pay Off The Mortgage
+      - Not Sure Yet
+      required: true
+    - id: 12
+      name: contact_method
+      label: Preferred Contact Method
+      hint: Select how you prefer to be contacted with renewal options.
+      type: select_multiple
+      options:
+      - Phone
+      - Email
+      - Text
       required: false
-    - id: 25
-      name: notes
-      label: Notes
-      hint: null
+    - id: 13
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else we should know about your renewal, such as questions or timing needs.
       type: text
       options: []
       required: false

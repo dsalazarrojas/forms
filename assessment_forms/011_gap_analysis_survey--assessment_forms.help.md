@@ -1,37 +1,29 @@
-The gap analysis survey is used to identify areas for improvement within an organization. This form is designed to gather information about the current performance, goals, and stakeholder feedback to help identify performance gaps and areas for strategic improvements.
-
-Before proceeding, ensure that this form is relevant to your work and has not been completed recently. If you've completed this form within the past week, it's likely not necessary to fill it out again. If you're unsure, please reach out to your supervisor or administrator for guidance.
-
-</thinking>
-
-# gap_analysis_survey - Help Guide
+# Gap Analysis Survey - Help Guide
 
 ## Purpose
 
-This form is used to identify areas for improvement within an organization by gathering information about the current performance, goals, and stakeholder feedback.
+This survey helps teams and managers compare current performance against desired goals to identify where gaps exist and what might close them. It is typically completed by team members, supervisors, or project owners during a planning or review cycle. Results feed into improvement planning, not into a formal performance rating on their own.
 
 ## How To Complete This Form
 
-1. Please answer the questions on each page according to the information you have available.
-2. Review each page carefully to ensure you have provided accurate and relevant information.
-3. If you're unsure about any questions or need clarification, please refer to the field explanation below.
+1. Rate your current performance and the level you want to reach, each on a 1–10 scale.
+2. Briefly describe the main gap between the two ratings and list your key goals for the current period.
+3. Summarize any stakeholder feedback you have received that relates to this gap.
+4. Select likely causes, priority improvements, and the single improvement you would start with. Add any extra comments if needed, then submit.
 
 ## Field-by-Field Explanation
 
-- **Current Performance** (Page 1): 
-    Please enter a numerical value between 1-10 to indicate your current performance level, where 1 is "Poor" and 10 is "Excellent".
-    
-- **Goals** (Page 2): 
-    Briefly describe your goals and objectives.
-    
-- **Stakeholder Feedback** (Page 3): 
-    Provide feedback from stakeholders about your performance and goals.
-    
-- **Performance Gap** (Page 4): 
-    Enter a numerical value between 1-10 to indicate your perceived performance gap, where 1 is "Minimal" and 10 is "Significant".
-    
-- **Strategic Improvements** (Page 5): 
-    Select all improvements that you believe are necessary for your performance. Please choose from the available options.
-    
-- **Improvements** (Page 6): 
-    Select one improvement that you believe is the most important for your performance. Please choose from the available options.
+* **About This Survey** (note): Explains that responses will be used for improvement planning.
+* **Current Performance Rating** (select one, required): Self-rating from 1 (Poor) to 10 (Excellent).
+* **Desired Performance Level** (select one, required): Target rating for the next review period.
+* **What Is the Main Gap?** (text, optional): Short description of the difference between current and desired state.
+* **Goals and Objectives** (text, required): Key outcomes you are working toward.
+* **Stakeholder Feedback Summary** (text, optional): Colleague, client, or stakeholder input on current performance.
+* **Likely Causes of the Gap** (select multiple, optional): Factors that may explain the gap.
+* **Priority Improvements** (select multiple, optional): Improvements that would most help.
+* **Most Important Improvement** (select one, optional): The one change to prioritize first.
+* **Additional Comments** (text, optional): Any other helpful context.
+
+## Before publishing
+
+This survey collects subjective self-assessments and opinions, not an objective audit or certified gap analysis. Frame results as perceptions to explore in a follow-up discussion, not as validated findings. Decide who can see individually identifiable responses and whether they will be aggregated or anonymized before sharing. If the survey influences resourcing or performance conversations, tell participants up front and link to the relevant planning process. Keep the goals prompt aligned to the period you actually review (quarter, semester, or project), and avoid presenting responses as meeting any external compliance or accreditation standard.

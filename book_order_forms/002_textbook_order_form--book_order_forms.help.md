@@ -1,38 +1,26 @@
-# textbook_order_form - Help Guide
+# Textbook Order Form - Help Guide
 ## Purpose
-This form is used to collect information from customers to place a textbook order. It is meant to gather details such as the price of the book, the student's photo (if applicable), and their email and phone number for communication and order confirmation.
+This form collects orders for textbooks from students, instructors, or bookstores. It is used to specify which book and format is needed, how many copies, and where to ship them. The details ensure the correct edition is sourced and the order is fulfilled without delay.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the price of the book in the **price** field.
-2. Provide any additional information about the student's photo in the **photo** field.
-3. Enter a brief description of the textbook in the **textbook_description** field.
-4. Select whether payment will be made **Yes** or **No** in the **payment_method** field.
-5. Enter any applicable **coupon_code** for a discount.
-6. Add any **order_notes** for the customer.
-7. Enter the customer's **customer_email** address.
-8. Enter the customer's **customer_phone** number.
+Enter your contact information, the textbook title and author or ISBN, the quantity and preferred format, and your payment method. Add a coupon code if applicable, provide the shipping address, and include any special instructions in the order notes before submitting.
 
 ## Field-by-Field Explanation
-### **Price** (Number, Required)
-The price of the book being ordered.
-### **Photo** (Text, Optional)
-Any additional information about the student's photo, such as its size or resolution.
-### **Textbook Description** (Text, Required)
-A brief description of the textbook being ordered, including the title and author.
-### **Payment Method** (Select One, Required)
-Select **Yes** to indicate that payment will be made, or **No** to indicate otherwise.
-### **Coupon Code** (Text, Optional)
-Any applicable coupon code for a discount on the textbook.
-### **Order Notes** (Note, Optional)
-Any additional notes or comments about the order.
-### **Customer Email** (Email, Required)
-The customer's email address for communication and order confirmation.
-### **Customer Phone** (Text, Required)
-The customer's phone number for contact and order confirmation.
-### **Tips**
+* **Customer Full Name** (`customer_name`, text, required): Name on the order and shipping label.
+* **Customer Email** (`customer_email`, email, required): For confirmation and delivery updates.
+* **Customer Phone** (`customer_phone`, text, required): For delivery or stock questions.
+* **Textbook Title** (`textbook_title`, text, required): Full title including edition if known.
+* **Author or ISBN** (`author_or_isbn`, text, required): Author or ISBN — either helps us match the exact edition and avoids wrong-book shipments.
+* **Quantity** (`quantity`, number, required): Number of copies needed.
+* **Preferred Format** (`format`, select_one, required): New, used, rental, or digital.
+* **Payment Method** (`payment_method`, select_one, required): How you will pay for the order.
+* **Coupon or Voucher Code** (`coupon_code`, text, optional): Discount or voucher code if you have one.
+* **Shipping Address** (`shipping_address`, text, required): Complete delivery address.
+* **Order Notes** (`order_notes`, text, optional): Rush requests, campus pickup, or other instructions.
 
-* Make sure to enter the correct email and phone number for the customer.
-* If you are unsure about any field, contact support for assistance.
-* This form is meant to simplify the ordering process, so please fill it out clearly and accurately.
+## Tips
+* Always include the ISBN when possible — titles alone can match multiple editions with different page numbers and problem sets.
+* If ordering for a class, confirm the required edition with your instructor before submitting.
+
+## Before publishing
+Update the format and payment method options to match what you actually offer (e.g., remove "Rental" if you don't rent books). Add your shipping timelines, return policy, and whether back-ordered titles will be substituted or refunded. Do not collect full payment card numbers in this form — handle payment through a secure checkout or invoicing system. Include a privacy notice for student contact information and set a retention period for order records.

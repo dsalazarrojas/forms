@@ -1,241 +1,153 @@
 inputSchema:
   type: object
   properties:
-    title: Trade Appraisal Form
+    title: Vehicle Trade-In Appraisal Form
     pages:
     - id: 1
-      name: vehicle_details
-      label: Vehicle Details
-      hint: null
+      name: owner_name
+      label: Owner Name
+      hint: Full name of the customer trading in the vehicle.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_info
-      label: Vehicle Info
-      hint: null
-      type: text
+      name: owner_email
+      label: Owner Email
+      hint: Email address for sending the written appraisal offer.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: owner_info
-      label: Owner Info
-      hint: null
+      name: owner_phone
+      label: Owner Phone
+      hint: Best phone number to reach the customer about the offer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: vehicle_warranty
-      label: Vehicle Warranty
-      hint: null
-      type: text
+      name: trade_year
+      label: Trade-In Vehicle Year
+      hint: Model year of the vehicle being traded in.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: trade_in_info
-      label: Trade In Info
-      hint: null
+      name: trade_make
+      label: Trade-In Vehicle Make
+      hint: Make of the vehicle being traded in, such as Honda or Ford.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: trade_value
-      label: Trade Value
-      hint: null
-      type: number
+      name: trade_model
+      label: Trade-In Vehicle Model
+      hint: Model of the vehicle being traded in, such as Civic or F-150.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: purchase_price
-      label: Purchase Price
-      hint: null
-      type: number
+      name: trade_vin
+      label: Trade-In Vehicle VIN
+      hint: 17-character vehicle identification number, if available.
+      type: text
       options: []
       required: false
     - id: 8
-      name: sale_price
-      label: Sale Price
-      hint: null
+      name: trade_mileage
+      label: Trade-In Mileage
+      hint: Current odometer reading of the trade-in vehicle.
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
-      name: trade_in_value
-      label: Trade In Value
-      hint: null
+      name: trade_condition
+      label: Trade-In Condition
+      hint: Overall condition of the trade-in vehicle.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 10
+      name: warranty_remaining
+      label: Warranty Remaining
+      hint: Does the trade-in vehicle still have factory or extended warranty coverage?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Unknown
+      required: true
+    - id: 11
+      name: trade_in_offer
+      label: Appraised Trade-In Value
+      hint: Dollar value of the trade-in as appraised, before purchase price is applied.
       type: number
       options: []
-      required: false
-    - id: 10
-      name: current_vehicles
-      label: Current Vehicles
-      hint: null
-      type: select_multiple
-      options:
-      - '2009'
-      - '2010'
-      - '2011'
-      - '2012'
-      - '2013'
-      - '2014'
-      - '2015'
-      - '2016'
-      - '2017'
-      - '2018'
-      - '2019'
-      - '2020'
-      - '2021'
-      - '2022'
-      required: false
-    - id: 11
-      name: year_range
-      label: Year Range
-      hint: null
-      type: select_one
-      options:
-      - 2009-2019
-      - 2020-2021
-      - 2022-2023
-      - 2024-2025
-      - 2026-2027
-      - 2028-2029
-      - 2030-2031
-      - 2032-2033
-      required: false
+      required: true
     - id: 12
-      name: trade_status
-      label: Trade Status
-      hint: null
+      name: purchase_vehicle
+      label: Vehicle Being Purchased
+      hint: Year, make, and model of the vehicle the customer intends to buy.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: purchase_price
+      label: Purchase Price
+      hint: Agreed price of the vehicle being purchased, before trade-in credit.
+      type: number
+      options: []
+      required: true
+    - id: 14
+      name: trade_in_reason
+      label: Trade-In Reason
+      hint: Main reason the customer is trading in the vehicle.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 13
-      name: trade_date
-      label: Trade Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: sale_date
-      label: Sale Date
-      hint: null
-      type: date
-      options: []
+      - More space
+      - Better fuel economy
+      - Reliability
+      - Lease or loan ending
+      - Other
       required: false
     - id: 15
-      name: trade_value_date
-      label: Trade Value Date
-      hint: null
-      type: date
-      options: []
+      name: appraisal_status
+      label: Appraisal Status
+      hint: Current status of the trade-in offer.
+      type: select_one
+      options:
+      - Pending
+      - Accepted
+      - Declined
       required: false
     - id: 16
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: appraisal_date
+      label: Appraisal Date
+      hint: Date the vehicle was inspected and appraised.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 17
-      name: contact
-      label: Contact
-      hint: null
-      type: note
+      name: appraiser_name
+      label: Appraiser Name
+      hint: Name of the appraiser who completed the valuation.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: appraiser_company
+      label: Appraiser Company
+      hint: Company or dealership the appraiser works for.
+      type: text
       options: []
       required: false
     - id: 19
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other details about the trade-in or the appraisal.
       type: text
       options: []
-      required: false
-    - id: 20
-      name: trade_info
-      label: Trade Info
-      hint: null
-      type: select_multiple
-      options:
-      - Trade In
-      - Trade Out
-      required: false
-    - id: 21
-      name: trade_type
-      label: Trade Type
-      hint: null
-      type: select_one
-      options:
-      - Cash
-      - Trade
-      required: false
-    - id: 22
-      name: trade_in_reason
-      label: Trade In Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: appraiser_name
-      label: Appraiser Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: appraiser_company
-      label: Appraiser Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: appraiser_license
-      label: Appraiser License Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 27
-      name: trade_in_date
-      label: Trade In Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 28
-      name: trade_status_date
-      label: Trade Status Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 29
-      name: trade_in_info
-      label: Trade In Info
-      hint: null
-      type: select_multiple
-      options:
-      - Info 1
-      - Info 2
-      - Info 3
-      - Info 4
-      - Info 5
       required: false

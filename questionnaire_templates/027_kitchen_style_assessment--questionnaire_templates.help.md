@@ -1,158 +1,55 @@
 # Kitchen Style Assessment - Help Guide
+
 ## Purpose
-The Kitchen Style Assessment form is designed to help you determine the ideal kitchen style for your needs. This form will ask you a series of questions to understand your current kitchen style, preferences, and needs. The goal is to create a comprehensive kitchen design that suits your taste, budget, and lifestyle.
+The Kitchen Style Assessment gathers a homeowner's preferences before a kitchen remodel so a designer, contractor, or cabinet company can recommend the right layout, materials, and finishes. It is filled out by the person planning the renovation and collects their current kitchen details, budget, design style, and preferences for cabinets, counters, sinks, faucets, colors, and lighting. The answers give the design team a starting point for planning and quoting a project.
 
 ## How To Complete This Form
-To complete this form, please select the most accurate answers to each question. Make sure to review all the questions carefully, as this will help create a well-rounded understanding of your preferences and needs.
+To complete this form, answer each question as accurately as you can. Select all the options that apply where the question allows multiple answers, and leave a question blank only if it truly does not apply to your situation. For the budget and open-ended questions, give your best estimate. Your answers are used to shape the design suggestions and quotes you receive, so the more accurate you are, the more useful the result.
 
 ## Field-by-Field Explanation
-- **What is your current kitchen style?**: Please select the type of kitchen style that best describes your current kitchen. This will help us understand your existing kitchen aesthetic and inform our design suggestions.
-  * **Modern**
-  * **Traditional**
-  * **Rustic**
-  * **Transitional**
-- **How much are you willing to spend?**: Indicate how much you are willing to spend on your kitchen renovation. This will help us understand your budget constraints and create recommendations that fit within your budget.
-  * **Select a number** (optional)
-- **What is the primary material of your current kitchen?**: Please select the primary material used in your current kitchen, such as Solid Surface, Laminated, Engineered Stone, or Granite.
-  * **Solid Surface**
-  * **Laminate**
-  * **Engineered Stone**
-  * **Granite**
-- **What are your current renovation goals for your kitchen?**: Select the reasons why you want to renovate your kitchen. This will help us understand your priorities and create a design that meets your objectives.
-  * **Increase Storage Space**
-  * **Improve Aesthetics**
-  * **Update to Modernize**
-  * **Other** (please specify)
-- **How many people typically use the kitchen?**: Indicate the number of people who usually use the kitchen to help us understand the space and storage needs.
-  * **Select a number** (optional)
-- **What type of lighting do you currently have in your kitchen?**: Please select the type of lighting used in your kitchen, such as LED, Recessed, Under-Cabinet, or Pendant.
-  * **LED**
-  * **Recessed**
-  * **Under-Cabinet**
-  * **Pendant**
-- **What scope of the renovation do you plan to tackle?**: Select the area or elements of the kitchen you plan to renovate.
-  * **Full Kitchen**
-  * **Partial Kitchen**
-  * **Other** (please specify)
-- **What type of kitchen layout do you prefer?**: Indicate the layout that best suits your cooking style and workflow.
-  * **U-Shaped**
-  * **L-Shaped**
-  * **Linear**
-  * **Galley**
-- **What design style do you lean towards?**: Select the design style that resonates with you the most.
-  * **Modern**
-  * **Traditional**
-  * **Rustic**
-  * **Transitional**
-- **What cabinet style do you prefer?**: Indicate the style of cabinets that suits your taste and needs.
-  * **Stock**
-  * **Semi-Custom**
-  * **Custom**
-- **What type of appliances do you currently have in your kitchen?**: Select the type of appliances used in your kitchen, such as Built-in, Major, Minor, or Other.
-  * **Built-in Appliances**
-  * **Major Appliances**
-  * **Minor Appliances**
-  * **Other**
-- **What height do you prefer for your cabinets?**: Indicate the cabinet height that suits your needs.
-  * **Above 72 inches**
-  * **48-72 inches**
-  * **36-48 inches**
-  * **Below 36 inches**
-- **What width do you prefer for your cabinets?**: Select the cabinet width that best suits your kitchen space.
-  * **12-15 inches**
-  * **18-21 inches**
-  * **24-27 inches**
-  * **30-33 inches**
-- **What type of counter material do you prefer?**: Indicate the material of your preferred counter, such as Laminate, Solid Surface, Granite, or Marble.
-  * **Laminate**
-  * **Solid Surface**
-  * **Granite**
-  * **Marble**
-- **What type of sink do you currently have in your kitchen?**: Please select the type of sink used in your kitchen, such as Drop-in, Under-Mount, Top-Mount, or Other.
-  * **Drop-in**
-  * **Under-Mount**
-  * **Top-Mount**
-  * **Other**
-- **What style of faucet do you prefer?**: Indicate the faucet style that suits your style, such as Single-Handle, Double-Handle, Wall-Mount, or Wall-Bridge.
-  * **Single-Handle**
-  * **Double-Handle**
-  * **Wall-Mount**
-  * **Wall-Bridge**
-- **What material do you prefer for your faucet?**: Select the faucet material that resonates with you the most.
-  * **Stainless Steel**
-  * **Bronze**
-  * **Brass**
-  * **Other**
-- **What type of countertop material do you prefer?**: Indicate the material used for your countertop, such as Granite, Marble, Quartz, or Other.
-  * **Granite**
-  * **Marble**
-  * **Quartz**
-  * **Other**
-- **What type of flooring do you currently have in your kitchen?**: Please select the type of flooring used in your kitchen, such as Hardwood, Laminate, Ceramic, or Vinyl.
-  * **Hardwood**
-  * **Laminate**
-  * **Ceramic**
-  * **Vinyl**
-- **Are you willing to move electrical outlets?**: Indicate whether you are willing to relocate electrical outlets during the renovation.
-  * **True**
-  * **False**
-- **What style of plumbing fixtures do you currently have in your kitchen?**: Select the style of plumbing fixtures used in your kitchen, such as Single-Handle, Single-Handle w/ Touch Control, or Other.
-  * **Single-Handle**
-  * **Single-Handle w/ Touch Control**
-  * **Other**
-- **What style of lighting fixtures do you currently have in your kitchen?**: Please select the type of lighting fixtures used in your kitchen (open-ended field for free text).
-  * **Type of lighting fixtures** (text field)
-- **What style do you prefer for your kitchen island?**: Indicate the style of your preferred kitchen island, such as Rectangle w/ Sink, Square w/ Sink, Round w/ Sink, or Peninsula w/ Sink/No Sink.
-  * **Rectangle w/ Sink**
-  * **Square w/ Sink**
-  * **Round w/ Sink**
-  * **Peninsula w/ Sink**
-  * **Peninsula w/ No Sink**
-  * **Other**
-- **What type of backsplash do you prefer?**: Select the style of backsplash that suits your taste and needs.
-  * **Glass**
-  * **Tile**
-  * **Painted**
-  * **Other**
-- **Are there any other design elements you would like to include in your kitchen?**: Please describe any other design elements you would like to incorporate in your kitchen.
-  * **Other design elements** (text field)
-- **What type of kitchen style do you prefer?**: Select the type of kitchen style that resonates with you the most.
-  * **Modern**
-  * **Traditional**
-  * **Rustic**
-  * **Transitional**
-- **What color do you prefer for your cabinets?**: Indicate the color of your preferred cabinets, such as White, Light Gray, Dark Gray, or Other.
-  * **White**
-  * **Light Gray**
-  * **Dark Gray**
-  * **Other**
-- **What color do you prefer for your countertop?**: Select the color of your preferred countertop, such as White, Light Gray, Dark Gray, or Other.
-  * **White**
-  * **Light Gray**
-  * **Dark Gray**
-  * **Other**
-- **What color do you prefer for your flooring?**: Indicate the color of your preferred flooring, such as Hardwood, Light Gray, Dark Gray, or Other.
-  * **Hardwood**
-  * **Light Gray**
-  * **Dark Gray**
-  * **Other**
-- **What color do you prefer for your electrical outlets?**: Select the color of your preferred electrical outlets.
-  * **White**
-  * **Light Gray**
-  * **Dark Gray**
-  * **Other**
-- **What color do you prefer for your plumbing fixtures?**: Indicate the color of your preferred plumbing fixtures.
-  * **White**
-  * **Light Gray**
-  * **Dark Gray**
-  * **Other**
-- **What color do you prefer for your lighting fixtures?**: Select the color of your preferred lighting fixtures.
-  * **White**
-  * **Light Gray**
-  * **Dark Gray**
-  * **Other**
+
+* **What is your current kitchen style?**: Choose the style that best describes your kitchen today, before any changes.
+* **How much are you willing to spend?**: Enter your total budget for the project. This is optional, but it helps the team suggest realistic options.
+* **What is the primary material of your current kitchen?**: Select all the main materials currently used in your kitchen, such as solid surface, laminate, engineered stone, or granite.
+* **What are your current renovation goals for your kitchen?**: Choose your main goal, such as more storage, better aesthetics, or modernization.
+* **How many people typically use the kitchen?**: Enter how many people regularly cook or use the kitchen, which helps with layout and storage planning.
+* **What type of lighting do you currently have in your kitchen?**: Select all the lighting types currently installed, such as LED, recessed, or under-cabinet.
+* **What scope of the renovation do you plan to tackle?**: Select whether you plan a full or partial renovation.
+* **What type of kitchen layout do you prefer?**: Select the layouts you are open to, such as U-shaped, L-shaped, or galley.
+* **What design style do you lean towards?**: Select all the design styles you like, such as modern, traditional, or rustic.
+* **What cabinet style do you prefer?**: Select the cabinet types you are considering, from stock to custom.
+* **What type of appliances do you currently have in your kitchen?**: Select the types of appliances you have now, such as built-in or major appliances.
+* **What height do you prefer for your cabinets?**: Select the cabinet heights you prefer, from above 72 inches to below 36 inches.
+* **What width do you prefer for your cabinets?**: Select the cabinet widths you prefer, from 12-15 inches to 30-33 inches.
+* **What type of counter material do you prefer?**: Select all the counter materials you are considering, such as laminate, solid surface, granite, or marble.
+* **What type of sink do you currently have in your kitchen?**: Select the sink types you currently have, such as drop-in or under-mount.
+* **What style of faucet do you prefer?**: Select the faucet styles you prefer, such as single-handle, double-handle, or wall-mount.
+* **What material do you prefer for your faucet?**: Select the faucet material you prefer, such as stainless steel, bronze, or brass.
+* **What type of countertop material do you prefer?**: Select the countertop materials you prefer, such as granite, marble, or quartz.
+* **What type of flooring do you currently have in your kitchen?**: Select the flooring you currently have, such as hardwood, laminate, ceramic, or vinyl.
+* **Are you willing to move electrical outlets?**: Answer yes or no to whether you would allow outlets to be relocated for a new layout. This affects the feasibility and cost of some plans.
+* **What style of plumbing fixtures do you currently have in your kitchen?**: Select the faucet styles currently installed in your kitchen.
+* **What style of lighting fixtures do you currently have in your kitchen?**: Describe the lighting fixtures currently installed in your kitchen.
+* **What style do you prefer for your kitchen island?**: Select the island styles you prefer, such as a rectangle with a sink, a peninsula, or a round island.
+* **What type of backsplash do you prefer?**: Select the backsplash types you prefer, such as glass, tile, or painted.
+* **Are there any other design elements you would like to include in your kitchen?**: List any other features, such as a breakfast bar, open shelving, or specialty storage.
+* **What type of kitchen style do you prefer?**: Choose the style you are leaning toward for your renovation.
+* **What color do you prefer for your cabinets?**: Select your preferred cabinet colors, such as white, light gray, or dark gray.
+* **What color do you prefer for your countertop?**: Select your preferred countertop colors.
+* **What color do you prefer for your flooring?**: Select your preferred flooring colors.
+* **What color do you prefer for your electrical outlets?**: Select your preferred outlet colors.
+* **What color do you prefer for your plumbing fixtures?**: Select your preferred plumbing fixture colors.
+* **What color do you prefer for your lighting fixtures?**: Select your preferred lighting fixture colors.
+* **What style do you prefer for your kitchen?**: Select the overall styles you are drawn to for your finished kitchen.
 
 ## Tips
-* Make sure to answer every question accurately to ensure a comprehensive understanding of your needs and preferences.
-* If you have any concerns or questions about any of the questions or answers, please don't hesitate to contact us.
-* This form will help us create a well-suited kitchen design for you, but it is not a replacement for a professional kitchen designer.
+* Answer every question as accurately as you can so the design team can understand your preferences.
+* If you are unsure about a question, leave it blank or choose the closest option rather than guessing.
+* This form is an assessment of your preferences, not a replacement for a professional kitchen designer or a binding price quote.
+
+## Before Publishing
+
+This form collects a customer's preferences and budget for a remodeling project, so set clear expectations about what happens next. Make sure customers understand that submitting the form does not create a design, an estimate, or a contract — a designer or contractor must follow up to confirm measurements, product availability, and a firm price. If your business will rely on these answers to quote projects, decide which questions are required and which can be skipped, and note that material costs and availability change over time. Any answer that implies moving electrical outlets or plumbing should prompt a conversation about local permits and licensed contractors rather than being treated as an automatic part of the plan. Protect the customer's budget and contact information as confidential sales data, and be careful not to present the questionnaire as a guarantee of what the finished kitchen will look like.
+
+## Privacy
+The information you submit is used only to prepare design recommendations and quotes for your project and will not be shared with third parties for marketing.

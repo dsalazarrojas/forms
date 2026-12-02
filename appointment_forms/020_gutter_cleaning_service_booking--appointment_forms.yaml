@@ -1,61 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: gutter Cleaning Service Booking
+    title: Gutter Cleaning Service Booking Form
     pages:
     - id: 1
-      name: customer_information
-      label: Customer Information
-      hint: null
+      name: customer_name
+      label: Full Name
+      hint: Enter your full name as the booking contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you to confirm the appointment
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Where to send your booking confirmation and receipt
+      type: email
+      options: []
+      required: true
+    - id: 4
       name: service_address
       label: Service Address
-      hint: null
+      hint: Street address where gutters need cleaning
       type: text
       options: []
-      required: false
-    - id: 3
-      name: service_address_2
-      label: Service Address 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: preferred_time
-      label: Preferred Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: preferred_date
-      label: Preferred Date
-      hint: null
-      type: date
+      name: address_line_2
+      label: Apartment or Unit (Optional)
+      hint: Apartment, unit, or building details if applicable
+      type: text
       options: []
       required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: property_type
+      label: Property Type
+      hint: Select the type of property to help estimate the job
+      type: select_one
+      options:
+      - Single-Family Home (1 Story)
+      - Single-Family Home (2 Stories)
+      - Townhouse
+      - Commercial Building
+      - Other
+      required: true
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
+      name: preferred_date
+      label: Preferred Date
+      hint: When would you like the service performed
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: preferred_time
+      label: Preferred Time Window
+      hint: Choose the time window that works best for you
+      type: select_one
+      options:
+      - Morning (8 AM - 12 PM)
+      - Afternoon (12 PM - 4 PM)
+      - Flexible / Anytime
+      required: true
+    - id: 9
+      name: service_notes
+      label: Notes for the Crew
+      hint: Gutter height, access issues, debris type, or anything we should know
       type: text
       options: []
       required: false
-    - id: 8
-      name: service_notes
-      label: Service Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+    - id: 10
+      name: contact_consent
+      label: I agree to be contacted to confirm this gutter cleaning appointment
+      hint: Check to confirm and allow follow-up about your booking
+      type: select_one
+      options:
+      - Yes, contact me to confirm
+      required: true

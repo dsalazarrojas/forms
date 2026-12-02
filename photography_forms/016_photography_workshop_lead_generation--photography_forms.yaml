@@ -4,205 +4,157 @@ inputSchema:
     title: Photography Workshop Lead Generation
     pages:
     - id: 1
-      name: photography_workshop_lead_generation
-      label: Photography Workshop Lead Generation
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Your name, or the name of the person in charge of the workshop.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will use this to contact you about your lead matches.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: The best number for us to reach you about the workshop.
       type: text
       options: []
       required: false
     - id: 4
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: educator_name
+      label: Educator Name
+      hint: The instructor teaching the workshop, if different from the contact.
+      type: text
       options: []
       required: false
     - id: 5
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: workshop_title
+      label: Workshop Title
+      hint: A short title for your photography workshop.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: select_multiple
+      name: class_type
       label: Class Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: select_one
-      label: Workshop Location
-      hint: null
+      hint: Choose the type of photography class you are offering.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: date_range
-      label: Start Date
-      hint: null
+      - Beginner Photography
+      - Portrait Photography
+      - Landscape Photography
+      - Street Photography
+      - Editing and Post-Production
+      required: true
+    - id: 7
+      name: workshop_style
+      label: Workshop Style
+      hint: Choose how the workshop is taught.
+      type: select_one
+      options:
+      - Hands-on Shooting
+      - Lecture and Demo
+      - Field Trip
+      - Mixed Format
+      required: true
+    - id: 8
+      name: workshop_location
+      label: Workshop Location
+      hint: Enter the city and venue where the workshop takes place.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: workshop_start_date
+      label: Workshop Start Date
+      hint: The first day of the workshop.
+      type: date
+      options: []
+      required: true
     - id: 10
-      name: time_range
-      label: End Date
-      hint: null
-      type: text
+      name: workshop_end_date
+      label: Workshop End Date
+      hint: The last day of the workshop, if it runs longer than one day.
+      type: date
       options: []
       required: false
     - id: 11
-      name: note
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: time_zone
+      label: Time Zone
+      hint: Choose the time zone your workshop times are listed in.
+      type: select_one
+      options:
+      - US Eastern
+      - US Central
+      - US Mountain
+      - US Pacific
+      - Other
+      required: true
     - id: 12
-      name: email
-      label: Educator Name
-      hint: null
-      type: email
-      options: []
+      name: duration
+      label: Duration
+      hint: Choose how long the workshop runs.
+      type: select_one
+      options:
+      - Half Day
+      - Full Day
+      - Weekend
+      - Multi-Day
+      - Ongoing
       required: false
     - id: 13
-      name: select_one
-      label: Workshop Style
-      hint: null
+      name: level
+      label: Level
+      hint: Choose the skill level the workshop is designed for.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Beginner
+      - Intermediate
+      - Advanced
+      - All Levels
       required: false
     - id: 14
-      name: select_multiple
-      label: Available Dates
-      hint: null
+      name: specialties
+      label: Specialties
+      hint: Select the photography specialties the workshop covers.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Portrait
+      - Landscape
+      - Street
+      - Event
+      - Product
+      - Editing
       required: false
     - id: 15
-      name: select_one
-      label: Time Zone
-      hint: null
+      name: format
+      label: Format
+      hint: Choose how the workshop is delivered.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - In Person
+      - Online
+      - Hybrid
       required: false
     - id: 16
-      name: select_one
-      label: Duration
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: select_one
-      label: Level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      required: false
-    - id: 18
-      name: select_multiple
-      label: Specialties
-      hint: null
+      name: available_dates
+      label: Preferred Availability
+      hint: Select the times you are available to run the workshop.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Weekdays
+      - Weekends
+      - Mornings
+      - Evenings
       required: false
-    - id: 19
-      name: select_one
-      label: Format
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: select_one
-      label: Format 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: note
-      label: Note
-      hint: null
-      type: note
+    - id: 17
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else we should know when matching you with interested leads.
+      type: text
       options: []
-      required: false
-    - id: 22
-      name: select_one
-      label: Availability
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: select_one
-      label: Format 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: select_one
-      label: Format 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: select_one
-      label: Format 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

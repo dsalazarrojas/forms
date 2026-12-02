@@ -1,56 +1,76 @@
 # COVID 19 Vaccine Pre Screening Form - Help Guide
+
 ## Purpose
-The COVID-19 Vaccine Pre-Screening Form is a tool used by healthcare providers to assess patients' medical history and determine whether they are safe to receive the COVID-19 vaccine. This form helps providers gather essential information to make informed decisions about vaccine administration.
+
+This form records the medical history a healthcare provider needs before a COVID-19 vaccination appointment. A clinic or pharmacy staff member completes it with the patient, covering allergies, immune status, blood conditions, pregnancy, and prior COVID-19 vaccination history. The answers support - but do not replace - the qualified provider's decision about whether the patient can be vaccinated.
 
 ## How To Complete This Form
 
-1. Review the patient's medical history, including any allergies, previous vaccinations, and COVID-19 diagnoses.
-2. Answer each question carefully and honestly, taking into account the patient's current health status and medical history.
-3. Use the provided options to select the best answer for each question.
-4. Be sure to complete all required fields.
+1. Review the patient's medical history with them, including allergies, previous vaccinations, and COVID-19 diagnoses.
+2. Answer each question carefully and honestly, based on the patient's current health status and history.
+3. If the patient is unsure about an answer, select "Unsure" and note the reason rather than guessing.
+4. The healthcare provider completes the "Pre-screening Result" and "Healthcare Provider Name" fields after reviewing the answers.
+5. If the result is "Defer" or "Requires evaluation", refer the patient for further evaluation by a qualified provider.
 
 ## Field-by-Field Explanation
 
-* **Patient Full Name**: Enter the patient's full name as it appears on their identification.
-* **Date of Birth**: Enter the patient's date of birth in the format MM/DD/YYYY.
-* **Patient ID or Medical Record Number**: Enter the patient's ID or medical record number, if available. This field is not required.
-* **Screening Date**: Enter the date you are screening the patient for the COVID-19 vaccine.
-* **Pre-Screening Questions**: Review the patient's medical history, including allergies and previous vaccinations.
-* **History of severe allergic reactions**: Has the patient had anaphylaxis to vaccines or medications? Answer: `True` or `False`.
-* **Known allergies to vaccine components**: Has the patient had allergic reactions to any vaccine components? Answer: `True`, `False`, or `Unsure`. If unsure, provide notes or further information.
-* **Currently ill with fever or acute illness**: Is the patient currently ill with a fever or acute illness? Answer: `True` or `False`.
-* **History of myocarditis or pericarditis**: Has the patient had myocarditis or pericarditis in the past? Answer: `True` or `False`.
-* **Seizure disorder or neurological condition**: Does the patient have a seizure disorder or neurological condition? Answer: `True` or `False`.
-* **Severely immunocompromised**: Is the patient severely immunocompromised due to factors such as HIV, cancer treatment, or transplant? Answer: `True`, `False`, or `Unsure`. If unsure, provide notes or further information.
-* **Currently on immunosuppressive therapy**: Is the patient taking immunosuppressive therapy? Answer: `True` or `False`.
-* **History of blood clotting disorders**: Has the patient had blood clotting disorders in the past? Answer: `True` or `False`.
-* **Currently taking anticoagulants or blood thinners**: Is the patient taking anticoagulants or blood thinners? Answer: `True` or `False`.
-* **Thrombocytopenia or low platelet count**: Does the patient have thrombocytopenia or a low platelet count? Answer: `True`, `False`, or `Unsure`. If unsure, provide notes or further information.
-* **Pregnancy and Reproduction**:
-	+ **Currently pregnant**: Is the patient currently pregnant? Answer: `True`, `False`, `Unsure`, or `Not applicable`.
-	+ **Currently breastfeeding**: Is the patient currently breastfeeding? Answer: `True`, `False`, or `Not applicable`.
-* **Recent Vaccinations**:
-	+ **Recently received live vaccine**: Has the patient recently received a live vaccine? Answer: `True` or `False`.
-	+ **Date of live vaccine**: If yes, enter the date of the live vaccine in the format MM/DD/YYYY.
-* **Prior COVID-19 vaccination**:
-	+ **Previously received COVID-19 vaccine**: Has the patient previously received a COVID-19 vaccine? Answer: `True` or `False`.
-	+ **Vaccine type**: If yes, enter the type of vaccine the patient received.
-	+ **Date of prior vaccine**: If yes, enter the date the patient received the vaccine in the format MM/DD/YYYY.
-	+ **Severe reaction to prior COVID-19 vaccine**: Has the patient had a severe reaction to the COVID-19 vaccine? Answer: `True` or `False`.
-* **COVID-19 History**:
-	+ **Prior COVID-19 diagnosis**: Has the patient been diagnosed with COVID-19 in the past? Answer: `True`, `False`, or `Unsure`. If unsure, provide notes or further information.
-	+ **Date of COVID-19 diagnosis**: If yes, enter the date of diagnosis in the format MM/DD/YYYY.
-	+ **Currently positive or active COVID-19**: Is the patient currently positive or have active COVID-19? Answer: `True` or `False`.
-* **Screening Conclusion**:
-	+ **Pre-screening Result**: Enter the pre-screening result as determined by the healthcare provider. Options include: `Approved - safe to vaccinate`, `Defer - contact physician first`, `Requires evaluation - see medical provider`, or `Not approved - contraindication`.
-* **Healthcare Provider Name**: Enter the name of the healthcare provider completing this form.
-* **Screening Notes or Comments**: Enter any notes or comments from the healthcare provider.
+**Patient Details**
+- **Patient Full Name** - Enter the full name of the person being screened.
+- **Date of Birth** - Select the patient's date of birth.
+- **Patient ID or Medical Record Number** - Enter the patient ID or medical record number, if available.
+- **Screening Date** - Select the date the screening is being completed.
+
+**Pre-Screening Questions**
+- **History of severe allergic reactions** - Select "Yes" if the patient has a history of severe allergic reactions, such as anaphylaxis to vaccines or medications.
+- **Known allergies to vaccine components** - Select "Yes" if the patient is known to be allergic to any vaccine component, such as polyethylene glycol or polysorbate.
+- **Currently ill with fever or acute illness** - Select "Yes" if the patient currently has a fever or an acute illness.
+- **History of myocarditis or pericarditis** - Select "Yes" if the patient has a history of myocarditis or pericarditis.
+- **Seizure disorder or neurological condition** - Select "Yes" if the patient has a seizure disorder or other neurological condition.
+
+**Immune Status**
+- **Severely immunocompromised** - Select "Yes" if the patient is severely immunocompromised, such as from HIV, cancer treatment, or a transplant.
+- **Currently on immunosuppressive therapy** - Select "Yes" if the patient is currently taking immunosuppressive therapy.
+
+**Blood and Coagulation**
+- **History of blood clotting disorders** - Select "Yes" if the patient has a history of blood clotting disorders.
+- **Currently taking anticoagulants or blood thinners** - Select "Yes" if the patient is currently taking anticoagulants or blood thinners.
+- **Thrombocytopenia or low platelet count** - Select "Yes" if the patient has thrombocytopenia or a low platelet count.
+
+**Pregnancy and Reproduction**
+- **Currently pregnant** - Select "Yes" if the patient is currently pregnant.
+- **Currently breastfeeding** - Select "Yes" if the patient is currently breastfeeding.
+
+**Recent Vaccinations**
+- **Recently received live vaccine** - Select "Yes" if the patient received a live vaccine within the past four weeks.
+- **If yes, date of live vaccine** - If the patient received a live vaccine, select the date it was given.
+
+**Prior COVID Vaccination**
+- **Previously received COVID-19 vaccine** - Select "Yes" if the patient previously received a COVID-19 vaccine.
+- **If yes, vaccine type** - If the patient received a COVID-19 vaccine, enter the vaccine type, if known.
+- **Date of prior vaccine** - If the patient received a COVID-19 vaccine, select the date of the most recent dose.
+- **Severe reaction to prior COVID vaccine** - Select "Yes" if the patient had a severe reaction to a prior COVID-19 vaccine.
+
+**COVID-19 History**
+- **Prior COVID-19 diagnosis** - Select "Yes" if the patient has previously been diagnosed with COVID-19.
+- **If yes, date of diagnosis** - If the patient was diagnosed with COVID-19, select the date of the diagnosis, if known.
+- **Currently positive or have active COVID-19** - Select "Yes" if the patient currently has an active COVID-19 infection.
+
+**Screening Conclusion**
+- **Pre-screening Result** - Select the result determined by the qualified healthcare provider.
+- **Healthcare Provider Name** - Enter the name of the healthcare provider completing the screening.
+- **Screening Notes or Comments** - Enter any additional notes or observations from the healthcare provider.
 
 ## Tips
 
-* Please complete the form with care, as the information collected will inform the patient's eligibility for COVID-19 vaccination.
-* If unsure about any answers or need further information, provide notes or further information in the relevant fields.
-* Review the patient's medical history and current health status carefully before making a decision about vaccine eligibility.
-* Be sure to enter the correct date for each field, as this will inform future vaccine eligibility determinations.
-* If the pre-screening result is "Defer" or "Requires evaluation", the patient should be referred to another healthcare provider for further evaluation.
-* If the patient is not eligible for vaccine due to contraindication, provide clear reasons in the screening notes or comments.
+- Complete the form with care, since the answers inform the patient's vaccination.
+- If you are unsure about an answer, select "Unsure" and record the reason in the notes rather than guessing.
+- Review the patient's current health status and history carefully before determining the pre-screening result.
+- If the result is "Defer" or "Requires evaluation", refer the patient to another qualified healthcare provider before vaccinating.
+- If the result is "Not approved", record the reason clearly in the screening notes.
+
+## Before publishing
+
+- This form is a screening aid for a qualified healthcare provider. It does not provide medical advice, does not guarantee that vaccination is safe for a given patient, and must not be used to claim that the provider or clinic is compliant with any regulatory or public health requirement. The clinical decision belongs to the provider.
+- Screening criteria change as official guidance is updated. Before use, review the questions against the current guidance from your national or local health authority (for example, the CDC or FDA in the United States) and update the answer options and dates accordingly.
+- The form collects sensitive medical information. Confirm how it is stored, who may access it, and how long it is retained in line with applicable privacy rules before publishing.
+- The phrase "Approved - safe to vaccinate" should be understood as the provider's determination for this patient on this day, not a statement that any vaccine is safe for all patients.

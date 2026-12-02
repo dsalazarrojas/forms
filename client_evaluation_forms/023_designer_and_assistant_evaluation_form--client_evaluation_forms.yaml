@@ -4,210 +4,142 @@ inputSchema:
     title: Designer And Assistant Evaluation Form
     pages:
     - id: 1
-      name: designer_assistant_name
-      label: Designer And Assistant Name
-      hint: null
+      name: your_name
+      label: Your Name
+      hint: Your name, so the review team can follow up if needed.
       type: text
       options: []
       required: true
     - id: 2
-      name: designer_rating
-      label: Designer Rating
-      hint: null
-      type: number
-      options: []
+      name: your_role
+      label: Your Role
+      hint: Select your relationship to the designer or assistant being evaluated.
+      type: select_one
+      options:
+      - Client
+      - Project Manager
+      - Team Member
+      - Other
       required: true
     - id: 3
-      name: assistant_rating
-      label: Assistant Rating
-      hint: null
-      type: number
+      name: designer_assistant_name
+      label: Designer Or Assistant Name
+      hint: Full name of the designer or assistant you are evaluating.
+      type: text
       options: []
       required: true
     - id: 4
+      name: project_title
+      label: Project Title
+      hint: Name of the project this evaluation is about.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: project_description
       label: Project Description
-      hint: null
+      hint: Briefly describe the project scope so your ratings are easy to interpret.
       type: text
       options: []
       required: false
-    - id: 5
+    - id: 6
+      name: project_status
+      label: Project Status
+      hint: Select the current state of the project this evaluation refers to.
+      type: select_one
+      options:
+      - Completed
+      - In Progress
+      - Paused
+      required: false
+    - id: 7
       name: design_work
-      label: Design Work
-      hint: null
+      label: Design Work Quality
+      hint: Rate the quality of the design work the designer or assistant delivered.
       type: select_one
       options:
       - Excellent
+      - Good
       - Average
       - Below Average
-      required: true
-    - id: 6
-      name: communication_skills
-      label: Communication Skills
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Average
-      - Below Average
-      - Not at all
-      - Somewhat
-      required: true
-    - id: 7
-      name: time_management
-      label: Time Management
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Average
-      - Below Average
-      - Not at all
-      - Somewhat
+      - Poor
       required: true
     - id: 8
-      name: meeting_commitments
-      label: Meeting Commitments
-      hint: null
-      type: select_one
-      options:
-      - Almost Always
-      - Most of the time
-      - Some of the time
-      - Rarely
-      required: true
-    - id: 9
-      name: overall_rating
-      label: Overall Rating
-      hint: null
+      name: communication_skills
+      label: Communication Skills
+      hint: Rate how clearly the designer or assistant communicated during the project.
       type: select_one
       options:
       - Excellent
+      - Good
+      - Average
+      - Below Average
+      - Poor
+      required: true
+    - id: 9
+      name: time_management
+      label: Time Management
+      hint: Rate how well the designer or assistant managed time and met agreed schedules.
+      type: select_one
+      options:
+      - Excellent
+      - Good
       - Average
       - Below Average
       - Poor
       required: true
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: meeting_commitments
+      label: Meeting And Deadline Commitment
+      hint: Rate how consistently the designer or assistant attended meetings and honored commitments.
+      type: select_one
+      options:
+      - Almost Always
+      - Most of the Time
+      - Sometimes
+      - Rarely
+      - Never
+      required: true
     - id: 11
-      name: designer_rating_comments
-      label: Designer Rating Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: assistant_rating_comments
-      label: Assistant Rating Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: communication_skills_comments
-      label: Communication Skills Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: time_management_comments
-      label: Time Management Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: meeting_commitments_comments
-      label: Meeting Commitments Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: overall_rating_comments
-      label: Overall Rating Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: project_description
-      label: Project Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
       name: work_style
       label: Work Style
-      hint: null
+      hint: Select the working style that best describes this person.
       type: select_one
       options:
       - Collaborative
       - Independent
       - Autonomous
       required: false
-    - id: 19
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: designer_assistant_name
-      label: Designer and Assistant Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: project_title
-      label: Project Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: project_status
-      label: Project Status
-      hint: null
+    - id: 12
+      name: overall_rating
+      label: Overall Rating
+      hint: Your overall rating of this designer or assistant's performance.
       type: select_one
       options:
-      - Active
-      - Completed
-      - Paused
-      required: false
-    - id: 23
-      name: design_phase
-      label: Design Phase
-      hint: null
-      type: select_multiple
-      options:
-      - Concept
-      - Design
-      - Testing
-      - Launch
-      - Maintenance
-      - Finished
-      required: false
-    - id: 24
-      name: designer_assistant_email
-      label: Designer and Assistant Email
-      hint: null
-      type: email
-      options: []
+      - Excellent
+      - Good
+      - Average
+      - Below Average
+      - Poor
       required: true
-    - id: 25
-      name: designer_assistant_phone
-      label: Designer and Assistant Phone
-      hint: null
+    - id: 13
+      name: strengths
+      label: Strengths
+      hint: What did the designer or assistant do particularly well on this project?
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: areas_for_improvement
+      label: Areas For Improvement
+      hint: Where could the designer or assistant improve for future projects?
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like the review team to know.
       type: text
       options: []
       required: false

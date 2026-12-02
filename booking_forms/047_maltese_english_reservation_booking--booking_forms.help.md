@@ -1,26 +1,20 @@
-# maltese-english-reservation-booking - Help Guide
+# Hotel Reservation for Maltese-English Cultural Event - Help Guide
 ## Purpose
-This form is designed to collect information for booking a hotel reservation at an event that combines Maltese and English cultures. The form helps you provide the necessary details to ensure a smooth reservation process.
+This form reserves a hotel stay linked to a Maltese-English cultural and language program in Malta. It is used by participants who need accommodation while attending courses, tours, or combined programs. The form collects your contact details, check-in and check-out dates, party size, preferred room type, which program you are attending, and any special requests so the hotel can prepare for your arrival.
 
 ## How To Complete This Form
-1. Start by filling in your Event Date in the "Event Date" field.
-2. Enter your Guest Name in the "Guest Name" field.
-3. Type the name of the hotel you wish to book in the "Hotel Name" field.
-4. Indicate the number of people in your party using the "Party Size" field.
-5. Choose the type of room you require from the "Room Type" field.
-6. Provide the date of your reservation in the "Reservation Date" field.
-7. Choose a time for your reservation using the "Reservation Time" field.
-8. Enter the time of the event you are attending in the "Event Time" field.
-9. Optionally, you may leave a Message for any additional information you would like to provide to the hotel staff.
-10. Once you have completed all the fields, submit the form to complete your booking.
+Enter the name the booking should be held under and your email for the confirmation. Choose your check-in and check-out dates, then select the number of guests and your preferred room type. Indicate which Maltese-English program brings you to Malta and add any accessibility, dietary, or arrival-time notes before submitting.
 
 ## Field-by-Field Explanation
-- **Event Date** (event_date, date, required): This field is for specifying the date of the event you are attending.
-- **Guest Name** (guest_name, text, required): Enter your name as it appears on your identification.
-- **Hotel Name** (hotel_name, text, required): Type the name of the hotel where you wish to book your reservation.
-- **Party Size** (party_size, select_multiple, required): Indicate the number of people in your party. You can select one or more options from the dropdown list.
-- **Room Type** (room_type, select_one, required): Choose the type of room you need, selecting one option from the list.
-- **Reservation Date** (reservation_date, date, required): Enter the date you wish to make your reservation.
-- **Reservation Time** (reservation_time, time, required): Choose a time for your reservation from the list.
-- **Event Time** (event_time, time, required): Enter the time of the event you are attending.
-- **Message** (message, note, optional): If you have any additional information you would like to provide to the hotel staff, use this field to leave a message.
+- **Guest Full Name** (`guest_name`, `text`, required): The name on the reservation and at check-in.
+- **Email Address** (`guest_email`, `email`, required): Where we will send the booking confirmation and any changes.
+- **Phone Number** (`guest_phone`, `text`, optional): For urgent arrival updates from the hotel; leave blank if you prefer email only.
+- **Check-In Date** (`reservation_date`, `date`, required): Your planned arrival date.
+- **Check-Out Date** (`checkout_date`, `date`, required): Your planned departure date; must be after check-in.
+- **Number of Guests** (`party_size`, `select_one`, required): Total people staying in the room.
+- **Preferred Room Type** (`room_type`, `select_one`, required): Choose Standard, Deluxe, Superior, or Suite based on availability.
+- **Event You Are Attending** (`event_attendance`, `select_one`, optional): Helps the hotel group program participants and share relevant logistics.
+- **Special Requests** (`special_requests`, `text`, optional): Accessibility needs, dietary requirements, late arrival, or other notes for hotel staff.
+
+## Before Publishing
+This form collects a reservation request, not a guaranteed booking - confirm that submissions route to a reservation system or staff member who can confirm availability and rates before charging. Check-in and check-out validation should enforce that departure is after arrival, and room-type options should match what the partner hotel actually offers. Do not add payment-card fields to this form; handle deposits and cancellations through your secure booking or payment system with clear terms shown separately.

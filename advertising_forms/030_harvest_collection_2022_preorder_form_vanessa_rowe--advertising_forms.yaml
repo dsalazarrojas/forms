@@ -1,47 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: harvest_collection_2022_preorder_form_vanessa_rowe
+    title: 2022 Harvest Collection Preorder Form
     pages:
     - id: 1
-      name: preorder_form
-      label: preorder_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as you would like to be contacted.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: A valid email address where we can reach you about your preorder.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional — a number where we can reach you if email doesn't work.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Optional — include your shipping address now so we can prepare fulfillment if you confirm your order.
       type: text
       options: []
       required: false
     - id: 5
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
+      name: items_of_interest
+      label: Items of Interest
+      hint: Whether you're interested in the full collection or selected pieces.
+      type: select_one
+      options:
+      - The full collection
+      - Selected pieces
+      - Just exploring
       required: false
     - id: 6
-      name: order_date
-      label: order_date
-      hint: null
-      type: date
+      name: quantity_estimate
+      label: Quantity Estimate
+      hint: Optional — roughly how many pieces you'd be interested in.
+      type: select_one
+      options:
+      - '1'
+      - 2–3
+      - 4–5
+      - More than 5
+      - Not sure yet
+      required: false
+    - id: 7
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How you'd most like to hear from us about availability and ordering.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Text message
+      required: false
+    - id: 8
+      name: comments
+      label: Comments or Questions
+      hint: Optional — anything you'd like us to know about your interest in the collection.
+      type: text
       options: []
       required: false

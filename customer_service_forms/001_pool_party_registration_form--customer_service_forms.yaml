@@ -4,182 +4,108 @@ inputSchema:
     title: Pool Party Registration Form
     pages:
     - id: 1
-      name: pool_party_form
-      label: first-name
-      hint: null
+      name: guardian_name
+      label: Parent or Guardian Full Name
+      hint: Your full name as the responsible adult for this party
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: first_name
-      label: last-name
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: We'll send your confirmation and party details here
+      type: email
       options: []
       required: true
     - id: 3
-      name: last_name
-      label: email
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: A number we can reach you at on the day of the party
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: email
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: phone
-      label: date-of-birth
-      hint: null
+      name: party_date
+      label: Party Date
+      hint: Which day you'd like to hold the party
       type: date
       options: []
+      required: true
+    - id: 5
+      name: party_start_time
+      label: Party Start Time
+      hint: When the party will begin
+      type: select_one
+      options:
+      - 10:00 AM
+      - 11:00 AM
+      - 12:00 PM
+      - 1:00 PM
+      - 2:00 PM
+      - 3:00 PM
+      - 4:00 PM
       required: true
     - id: 6
-      name: date_of_birth
-      label: time-of-party
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: time_of_party
-      label: party-date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
-      name: party_date
-      label: reservation-date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 9
-      name: reservation_date
-      label: party-duration
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
       name: party_duration
-      label: number-of-guests
-      hint: null
+      label: Party Duration
+      hint: How long you'd like the party to last
+      type: select_one
+      options:
+      - 1 hour
+      - 1.5 hours
+      - 2 hours
+      - 3 hours
+      required: true
+    - id: 7
+      name: number_of_guests
+      label: Number of Guests
+      hint: Total number of people attending, including your family
       type: number
       options: []
       required: true
-    - id: 11
-      name: number_of_guests
-      label: reservation-time
-      hint: null
-      type: time
+    - id: 8
+      name: children_under_13
+      label: Guests Ages 12 and Under
+      hint: How many guests are age 12 or under, so we can plan supervision
+      type: number
       options: []
-      required: false
-    - id: 12
-      name: reservation_time
-      label: special-requests
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: special_requests
-      label: payment-method
-      hint: null
+      required: true
+    - id: 9
+      name: party_type
+      label: Party Type
+      hint: The kind of celebration you're hosting
       type: select_one
       options:
-      - Stripe
-      - PayPal
-      - Cash
-      required: true
-    - id: 14
+      - Birthday party
+      - Family reunion
+      - Neighborhood gathering
+      - Team or club celebration
+      - Other
+      required: false
+    - id: 10
+      name: special_requests
+      label: Special Requests
+      hint: Anything you need, such as a shaded area, extra tables, or food setup
+      type: text
+      options: []
+      required: false
+    - id: 11
       name: payment_method
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
+      label: Payment Method
+      hint: How you'd like to pay the rental fee
+      type: select_one
+      options:
+      - Credit card
+      - PayPal
+      - Cash at the front desk
+      - Invoice
+      required: true
+    - id: 12
+      name: acknowledgment
+      label: Acknowledgment
+      hint: I understand swimmers use the facility at their own risk and I will keep minors supervised at all times
+      type: select_one
+      options:
+      - Yes, I acknowledge
+      - No, I do not acknowledge
+      required: true

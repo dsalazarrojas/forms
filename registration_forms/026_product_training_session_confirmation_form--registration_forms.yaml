@@ -1,196 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: product training session confirmation form
+    title: Product Training Session Confirmation
     pages:
     - id: 1
-      name: product_training_session_confirmation
-      label: product training session confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: participant_name
-      label: participant name
-      hint: null
+      label: Participant Name
+      hint: Full name of the person attending the training session.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: participant_email
-      label: participant email
-      hint: required
+      label: Participant Email
+      hint: Email address to send the confirmation details to.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: participant_phone
+      label: Participant Phone
+      hint: Phone number in case we need to reach the participant about the session.
+      type: text
       options: []
       required: false
     - id: 4
-      name: participant_phone
-      label: participant phone
-      hint: null
+      name: training_name
+      label: Product or Training Name
+      hint: The product or training course being covered in this session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: training_session_date
-      label: training session date
-      hint: null
+      label: Training Session Date
+      hint: The date the training session is scheduled for.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: training_session_time
-      label: training session time
-      hint: null
+      label: Training Session Time
+      hint: The start time of the training session, if scheduled.
       type: time
       options: []
       required: false
     - id: 7
-      name: participant_status
-      label: participant status
-      hint: null
-      type: select_one
-      options:
-      - confirmed
-      - not confirmed
+      name: session_location
+      label: Session Location
+      hint: Where the session is held, such as a room, address, or video call link.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: participant_status
+      label: Confirmation Status
+      hint: The current confirmation status for this participant.
+      type: select_one
+      options:
+      - Confirmed
+      - Not Confirmed
+      - Waitlisted
+      - No Show
+      - Canceled
+      required: true
     - id: 9
-      name: additional_info
-      label: additional info
-      hint: null
-      type: text
-      options: []
+      name: participant_type
+      label: Participant Type
+      hint: Whether this person is new to the training or returning for more.
+      type: select_one
+      options:
+      - New Participant
+      - Returning Participant
       required: false
     - id: 10
-      name: participant_status
-      label: participant status
-      hint: null
-      type: select_one
-      options:
-      - active
-      - inactive
+      name: additional_info
+      label: Additional Information
+      hint: Any other details the training coordinator should know.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: participant_type
-      label: participant type
-      hint: null
-      type: select_one
-      options:
-      - new participant
-      - returning participant
-      required: false
-    - id: 12
-      name: product
-      label: product
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: product_status
-      label: product status
-      hint: null
-      type: select_one
-      options:
-      - in progress
-      - completed
-      required: false
-    - id: 14
-      name: participant_status_update
-      label: participant status update
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: participant_status_update_date
-      label: participant status update date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: participant_status_update_time
-      label: participant status update time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: participant_status_update_reason
-      label: participant status update reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: participant_status_update_notes
-      label: participant status update notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: participant_status_update_status
-      label: participant status update status
-      hint: null
-      type: select_one
-      options:
-      - updated
-      - not updated
-      required: false
-    - id: 20
-      name: participant_status_update_type
-      label: participant status update type
-      hint: null
-      type: select_one
-      options:
-      - initial update
-      - follow up
-      required: false
-    - id: 21
-      name: participant_status_update_product
-      label: participant status update product
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: participant_status_update_product_status
-      label: participant status update product status
-      hint: null
-      type: select_one
-      options:
-      - in progress
-      - completed
-      required: false
-    - id: 23
-      name: participant_status_update_product_type
-      label: participant status update product type
-      hint: null
-      type: select_one
-      options:
-      - product update
-      - non product update
-      required: false
-    - id: 24
-      name: participant_status_update_who
-      label: participant status update by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: participant_status_update_who
-      label: participant status update who
-      hint: null
+      name: notes
+      label: Notes
+      hint: Internal notes about the confirmation, such as how the participant was contacted.
       type: text
       options: []
       required: false

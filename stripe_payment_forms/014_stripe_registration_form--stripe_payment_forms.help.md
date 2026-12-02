@@ -1,47 +1,30 @@
 # Stripe Registration Form - Help Guide
+
 ## Purpose
-The Stripe Registration Form is used to register users for a Stripe payment method. It is a comprehensive form that includes various fields for user and team information, payment details, and other relevant settings.
+This form registers individuals, teams, or organizations for an event or program and collects the information needed to create the registration and process payment through Stripe. It is used by participants to sign up, provide contact and billing details, and choose a payment method. Organizers use the responses to confirm enrollment and issue receipts.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the user ID field with the unique identifier of the user.
-2. Enter the team name and label in the corresponding fields.
-3. Select the division and division ID from the provided options.
-4. Enter the address, email, phone number, and note in the corresponding fields.
-5. Select the payment method and payment status from the provided options.
-6. Enter the payment date and time in the corresponding fields.
-7. Enter the player ID, player label, player name, team ID, team label, and team name in the corresponding fields.
-8. Select the league ID and league label from the provided options.
+1. Enter your full name, email, and phone number.
+2. If applicable, add your organization or business name and select your registration type.
+3. Enter the event or program you are registering for and your preferred date.
+4. Choose your payment method and provide your billing address.
+5. Review the terms and refund policy, check the agreement box, and submit. You will be redirected to Stripe to complete payment if you chose card or bank transfer.
 
 ## Field-by-Field Explanation
-* **User ID** (`user_id`, number, required): Enter the unique identifier of the user.
-* **Team Name** (`team_name`, text, required): Enter the name of the team.
-* **Division** (`division`, select_one, not required): Select the division from the provided options.
-* **Address** (`address`, text, not required): Enter the address of the user.
-* **Email** (`email`, email, required): Enter the email of the user.
-* **Phone** (`phone`, text, required): Enter the phone number of the user.
-* **Date** (`date`, date, not required): Enter the date of the event.
-* **Time** (`time`, time, not required): Enter the time of the event.
-* **Note** (`note`, note, not required): Enter any additional notes or comments.
-* **Payment Method** (`payment_method`, select_multiple, not required): Select the payment method from the provided options.
-* **Payment Status** (`payment_status`, select_one, not required): Select the payment status from the provided options.
-* **Payment Date** (`payment_date`, date, not required): Enter the payment date.
-* **Payment Time** (`payment_time`, time, not required): Enter the payment time.
-* **Division ID** (`division_id`, number, required): Enter the ID of the division.
-* **Division Label** (`division_label`, text, required): Enter the label of the division.
-* **Division Name** (`division_name`, text, required): Enter the name of the division.
-* **Player ID** (`player_id`, number, required): Enter the ID of the player.
-* **Player Label** (`player_label`, text, required): Enter the label of the player.
-* **Player Name** (`player_name`, text, required): Enter the name of the player.
-* **Team ID** (`team_id`, number, required): Enter the ID of the team.
-* **Team Label** (`team_label`, text, required): Enter the label of the team.
-* **Team Name** (`team_name`, text, required): Enter the name of the team.
-* **League ID** (`league_id`, number, required): Enter the ID of the league.
-* **League Label** (`league_label`, text, required): Enter the label of the league.
+* **Full Name** — Your legal name for the registration record.
+* **Email Address** — Used to create or link your account and to send confirmation and receipts.
+* **Phone Number** — Optional but helps with verification and day-of contact.
+* **Organization or Business Name** — For group or business registrations; leave blank for individual sign-ups.
+* **Registration Type** — Whether you are registering as an individual, team, business, or volunteer/staff.
+* **Event or Program You Are Registering For** — The specific event, league, or program you want to join.
+* **Preferred Registration Date** — When you plan to start or attend.
+* **Additional Notes** — Dietary, accessibility, or other requests for the organizer.
+* **Preferred Payment Method** — How you will pay; card and bank transfer are handled securely through Stripe, or choose invoice to pay later.
+* **Billing Address** — Street address for card verification and invoicing.
+* **Agreement to Terms** — You must agree to the event's terms, privacy notice, and refund policy to submit.
 
-## Tips
-* Make sure to fill in all required fields.
-* Double-check your entries for accuracy.
-* Review your form before submitting it.
-* If you are unsure about any field, refer to the relevant documentation or contact support.
+## Before Publishing
+* **Replace examples before going live:** Update the "Event or Program" placeholder with your actual events, and link the terms and refund policy to the real documents. Remove any registration types or payment options you do not offer.
+* **Stripe integration, not just a form field:** Selecting "Credit or debit card via Stripe" does not charge a card by itself. You must connect this form to Stripe Checkout or Payment Links and test a live transaction in test mode before publishing. Never ask respondents to type full card numbers, expiry dates, or CVVs into form text fields.
+* **PCI and privacy:** Card data must be handled only inside Stripe's hosted checkout. Store only the registration record and Stripe payment reference in your system, with access limited to staff who need it. Include a privacy notice explaining what data is collected and how long it is retained.
+* **Not affiliated with Stripe, Inc.:** This is an independent registration form that uses Stripe as a payment processor. Do not imply endorsement or partnership by Stripe.

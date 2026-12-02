@@ -1,182 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: product_stock_restocking_checklist
+    title: Product Stock Restocking Checklist
     pages:
     - id: 1
-      name: product_stock_restocking_checklist_page_1
-      label: restock_products
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: product_name
+      label: Product name
+      hint: Enter the name of the product you are checking or restocking.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: product_stock_restocking_checklist_page_2
-      label: stock_levels
-      hint: null
+      name: current_stock_level
+      label: Current stock level
+      hint: Enter how many units of this product are currently on hand.
       type: number
       options: []
       required: true
     - id: 3
-      name: stock_levels_units
-      label: stock_levels_units
-      hint: null
+      name: minimum_stock_level
+      label: Minimum stock level to maintain
+      hint: Enter the minimum units you want to keep on hand before reordering.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: stock_levels_units
-      label: stock_levels_units_2
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: needs_restock
+      label: Does this product need restocking?
+      hint: Select Yes if the current stock is at or below the minimum level.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 5
-      name: stock_levels_units
-      label: stock_levels_units_3
-      hint: null
+      name: quantity_to_order
+      label: Quantity to order
+      hint: Enter how many units you want to order if restocking is needed.
       type: number
       options: []
       required: false
     - id: 6
-      name: stock_levels_units
-      label: stock_levels_units_4
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: order_units
+      label: Unit of measure
+      hint: Select the unit used for this product, such as pieces, boxes, or kilograms.
+      type: select_one
+      options:
+      - Pieces
+      - Boxes
+      - Cases
+      - Kilograms
+      - Liters
+      - Pairs
+      - Rolls
+      required: true
     - id: 7
-      name: stock_levels_units
-      label: stock_levels_units_5
-      hint: null
-      type: number
+      name: supplier
+      label: Preferred supplier
+      hint: Enter the name of the supplier you normally order this product from.
+      type: text
       options: []
       required: false
     - id: 8
-      name: stock_levels_units
-      label: stock_levels_units_6
-      hint: null
-      type: number
+      name: supplier_contact
+      label: Supplier contact (optional)
+      hint: Enter the supplier's phone number or email for the order.
+      type: text
       options: []
       required: false
     - id: 9
-      name: stock_levels_units
-      label: stock_levels_units_7
-      hint: null
-      type: number
+      name: expected_restock_date
+      label: Expected restock date
+      hint: Select the date you expect the restock order to arrive.
+      type: date
       options: []
       required: false
     - id: 10
-      name: stock_levels_units
-      label: stock_levels_units_8
-      hint: null
-      type: number
+      name: checked_by
+      label: Checked by
+      hint: Enter the name of the person completing this stock check.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: stock_levels_units
-      label: stock_levels_units_9
-      hint: null
-      type: number
+      name: check_date
+      label: Date of stock check
+      hint: Select the date this stock check was completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: stock_levels_units
-      label: stock_levels_units_10
-      hint: null
-      type: number
+      name: storage_location
+      label: Storage location
+      hint: Note where this product is stored, such as back shelf B or fridge 2.
+      type: text
       options: []
       required: false
     - id: 13
-      name: stock_levels_units
-      label: stock_levels_units_11
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: damaged_stock
+      label: Any damaged or expired stock found?
+      hint: Select Yes if you found damaged or expired units that should be removed.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
-      name: stock_levels_units
-      label: stock_levels_units_12
-      hint: null
+      name: damaged_stock_units
+      label: Units damaged or expired (if any)
+      hint: Enter how many units are damaged or expired and need removal.
       type: number
       options: []
       required: false
     - id: 15
-      name: stock_levels_units
-      label: stock_levels_units_13
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: stock_levels_units
-      label: stock_levels_units_14
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: stock_levels_units
-      label: stock_levels_units_15
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: stock_levels_units
-      label: stock_levels_units_16
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: stock_levels_units
-      label: stock_levels_units_17
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: stock_levels_units
-      label: stock_levels_units_18
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: stock_levels_units
-      label: stock_levels_units_19
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: stock_levels_units
-      label: stock_levels_units_20
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: stock_levels_units
-      label: stock_levels_units_21
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: stock_levels_units
-      label: stock_levels_units_22
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: stock_levels_units
-      label: stock_levels_units_23
-      hint: null
-      type: number
+      name: restock_notes
+      label: Restock notes (optional)
+      hint: Add notes such as special ordering instructions or seasonal demand.
+      type: text
       options: []
       required: false

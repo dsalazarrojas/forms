@@ -1,72 +1,107 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: rapid_testing_registration_form
+    title: Rapid Testing Registration and Appointment
     pages:
     - id: 1
-      name: patient_information
-      label: Patient Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: As shown on your photo ID.
       type: text
       options: []
       required: true
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: For correct patient identification.
+      type: date
       options: []
       required: true
     - id: 3
-      name: testing_event_details
-      label: Testing Event Details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: We will text or call to confirm your time slot.
       type: text
       options: []
       required: true
     - id: 4
-      name: schedule_appointment
-      label: Schedule Appointment
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Your confirmation and result notification will be sent here, if available.
+      type: email
       options: []
-      required: true
+      required: false
     - id: 5
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: preferred_date
+      label: Preferred Testing Date
+      hint: We confirm availability after you submit.
+      type: date
       options: []
       required: true
     - id: 6
-      name: allergies
-      label: Allergies
-      hint: null
-      type: text
-      options: []
+      name: preferred_time
+      label: Preferred Time Slot
+      hint: Choose the window that works best; arrive a few minutes early.
+      type: select_one
+      options:
+      - Morning (8 AM – 12 PM)
+      - Afternoon (12 PM – 4 PM)
+      - Evening (4 PM – 7 PM)
+      - No preference
       required: false
     - id: 7
-      name: test_results
-      label: Test Results
-      hint: null
-      type: text
-      options: []
+      name: testing_reason
+      label: Reason for Testing
+      hint: Helps staff allocate the right test type; not used for diagnosis.
+      type: select_one
+      options:
+      - Symptoms
+      - Recent exposure to someone who tested positive
+      - Work or school requirement
+      - Travel requirement
+      - Routine screening
+      - Other
       required: false
     - id: 8
-      name: additional_comments
-      label: Additional Comments
-      hint: null
+      name: symptoms
+      label: Current Symptoms
+      hint: List any symptoms you have now, or write "No symptoms."
       type: text
       options: []
       required: false
+    - id: 9
+      name: exposure_status
+      label: Recent Exposure or Positive Contact
+      hint: Have you been in close contact with someone who tested positive in the last 10 days?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: false
+    - id: 10
+      name: id_verification
+      label: Photo ID Type You Will Bring
+      hint: Needed for check-in; no ID number required on this form.
+      type: select_one
+      options:
+      - Driver's license or state ID
+      - Passport
+      - Student or employee ID
+      - Other government-issued ID
+      required: false
+    - id: 11
+      name: accessibility_needs
+      label: Accessibility or Language Needs
+      hint: Let us know if you need interpretation, mobility assistance, or other support.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: consent_ack
+      label: I understand this registration is a request and does not guarantee a time slot until confirmed.
+      hint: Walk-ins may be available if no slot is open.
+      type: select_one
+      options:
+      - I understand
+      required: true

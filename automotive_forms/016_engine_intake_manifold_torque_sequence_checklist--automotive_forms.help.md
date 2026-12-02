@@ -1,33 +1,31 @@
-# engine_intake_manifold_torque_sequence_checklist - Help Guide
+# Engine Intake Manifold Torque Sequence Checklist - Help Guide
+
 ## Purpose
-This form is used to collect information related to engine intake manifold torque sequences. It's designed for mechanics or technicians to document and track procedures, types, and results related to engine intake manifold maintenance or repair work.
+This checklist helps technicians verify that an engine intake manifold was installed with the correct torque values and bolt sequence. It is used by automotive technicians, shop supervisors, or quality-control inspectors during manifold service or engine assembly. The form records who did the work, on which vehicle and engine, the specification followed, and whether each step was completed correctly.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Review the form's sections and ensure you understand the purpose of each field.
-2. Answer each field accurately and completely, using the provided options or entering free-form text as necessary.
-3. Verify the form's required fields (indicated by the "required" keyword) before submitting.
-4. Review and submit the form when finished.
+1. Enter the technician name, shop name, work date, vehicle identifier, and engine type.
+2. Select the manifold type, enter the torque specification with units, and confirm calibration, sequence completion, and gasket condition.
+3. Add any technician notes about deviations or follow-up, then type your full name as a quality-check confirmation.
 
 ## Field-by-Field Explanation
-
-* **Engine Intake Torque Procedures** (Field 1): This text field is for documenting engine intake manifold procedures performed.
-* **Manifold Type** (Field 2): Select the type of engine intake manifold used (standard, tuned, or custom).
-* **Sequence Torque** (Field 3): Enter the torque sequence value for the intake manifold.
-* **Torque Sequence Notes** (Field 4): Provide any additional notes or comments about the torque sequence.
-* **Date Performed** (Field 5): Enter the date the form was completed.
-* **Technician's Name** (Field 6): Enter your name as the person completing the form.
-* **Shop Name** (Field 7): Enter the name of the shop or organization where the form was completed.
-* **Vehicle Number** (Field 8): Enter the vehicle's identification number.
-* **Serial Number** (Field 9): Enter the engine's serial number.
-* **Engine Type** (Field 10): Enter the type of engine used.
-* **Comments** (Field 11): Provide any additional comments or notes about the engine intake manifold.
-* **Form Submitted** (Field 12): Indicate whether the form has been submitted (True or False).
+- **Technician Name** (`technician_name`, text, required): Technician who performed the torque procedure.
+- **Shop Name** (`shop_name`, text, required): Workshop or dealership where the work was done.
+- **Work Date** (`work_date`, date, required): Date the procedure was completed.
+- **Vehicle Identifier** (`vehicle_identifier`, text, required): License plate, VIN, or stock number identifying the vehicle.
+- **Engine Type** (`engine_type`, text, required): Engine designation, e.g., 2.0L I4.
+- **Manifold Type** (`manifold_type`, select_one, required): Standard, tuned, custom, or performance aftermarket.
+- **Torque Specification** (`torque_specification`, text, required): Specified value with units exactly as given by the service manual, e.g., 18 Nm.
+- **Torque Wrench Calibrated?** (`torque_wrench_calibrated`, select_one, required): Whether the wrench was within calibration.
+- **Torque Sequence Completed in Correct Order?** (`sequence_completed`, select_one, required): Whether every bolt was tightened in the manufacturer-specified order.
+- **Gasket Condition** (`gasket_condition`, select_one, required): Status of the intake manifold gasket.
+- **Technician Notes** (`technician_notes`, text, optional): Observations, deviations from spec, or follow-up required.
+- **Quality Check Signature (Type Full Name)** (`quality_check_signature`, text, required): Typed name confirming the checklist is accurate.
 
 ## Tips
+- Always verify the torque value and sequence against the current manufacturer service manual for this exact engine — do not rely on memory.
+- Use a calibrated torque wrench and note the calibration status honestly; recalibrate before reuse if out of date.
+- If the sequence was not completed correctly, mark rework required and do not sign off until corrected.
 
-* Double-check the form before submitting to ensure all required fields are complete.
-* Review and update the form as necessary to reflect changes in engine intake manifold procedures or types.
-* This form is meant for internal use within your organization. Ensure all users understand the form's purpose and fields.
+## Before publishing
+This checklist is a workshop quality-control aid, not a certification of repair, safety, or regulatory compliance. Torque values and sequences vary by engine and manifold — ensure the published form references the correct service documentation and does not hard-code values that may not apply to every vehicle your shop services. Require that only qualified technicians perform and sign off on this work, and retain checklists only as long as your warranty and records policy requires. A typed name is an acknowledgment, not a legally binding electronic signature unless your system provides compliant e-signature controls.

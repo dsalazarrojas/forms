@@ -4,222 +4,281 @@ inputSchema:
     title: Early Childhood Behavior Questionnaire
     pages:
     - id: 1
-      name: child_details
-      label: Child Details
-      hint: null
+      name: child_first_name
+      label: Child's First Name
+      hint: Enter the child's first name as it should appear in your records.
       type: text
       options: []
       required: true
     - id: 2
-      name: first_name
-      label: FirstName
-      hint: null
+      name: child_last_name
+      label: Child's Last Name
+      hint: Enter the child's last name as it should appear in your records.
       type: text
       options: []
       required: true
     - id: 3
-      name: last_name
-      label: LastName
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: age
-      label: Age
-      hint: null
+      name: child_age
+      label: Child's Age
+      hint: Enter the child's age in years, or in months for children under two.
       type: number
       options: []
       required: true
-    - id: 5
-      name: gender
-      label: Gender
-      hint: null
+    - id: 4
+      name: child_gender
+      label: Child's Gender
+      hint: Select the gender the child identifies with, or choose not to answer.
       type: select_one
       options:
-      - male
-      - female
-      - non-binary
+      - Male
+      - Female
+      - Non-binary
+      - Prefer not to say
+      required: false
+    - id: 5
+      name: active_and_on_the_go
+      label: On the Go
+      hint: How often is your child constantly moving, running, or climbing during waking hours?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 6
-      name: behavior_1
-      label: Behaves Very Often
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: behavior_2
-      label: Has Tantrums
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: behavior_3
-      label: Is Moody
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: behavior_4
-      label: Has Tantrums Often
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: behavior_5
-      label: Gets Easily Frustrated
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 11
-      name: behavior_1
-      label: very_frequently
-      hint: null
+      name: throws_tantrums
+      label: Throws Tantrums
+      hint: How often does your child have tantrums when things do not go their way?
       type: select_one
       options:
-      - rarely
-      - occasionally
-      - often
-      - very often
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 7
+      name: mood_changes_quickly
+      label: Mood Changes Quickly
+      hint: How often does your child's mood shift suddenly from happy to upset or upset to happy?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 8
+      name: easily_frustrated
+      label: Easily Frustrated
+      hint: How often does your child get frustrated when they cannot do something themselves?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 9
+      name: cooperative_in_routines
+      label: Cooperative in Daily Routines
+      hint: How often does your child cooperate during dressing, feeding, or bath time?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 10
+      name: calms_when_comforted
+      label: Calms When Comforted
+      hint: How often does your child calm down quickly when held, rocked, or comforted?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 11
+      name: follows_simple_instructions
+      label: Follows Simple Instructions
+      hint: How often does your child follow a simple one- or two-step instruction?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 12
-      name: behavior_2
-      label: behavior_2
-      hint: null
-      type: select_multiple
+      name: stays_focused
+      label: Stays Focused
+      hint: How often does your child stay focused on one toy or activity for several minutes?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 13
-      name: behavior_3
-      label: behavior_3
-      hint: null
-      type: select_multiple
+      name: moves_between_activities
+      label: Moves Between Activities
+      hint: How often does your child switch easily from one activity to another without distress?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 14
-      name: behavior_4
-      label: behavior_4
-      hint: null
-      type: select_multiple
+      name: wary_of_strangers
+      label: Wary of Strangers
+      hint: How often does your child seem shy, cautious, or upset around people they do not know?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 15
-      name: behavior_5
-      label: behavior_5
-      hint: null
-      type: select_multiple
+      name: upset_when_separated
+      label: Upset When Separated
+      hint: How often does your child get upset when you leave the room or drop them off somewhere?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 16
-      name: behavior_6
-      label: behavior_6
-      hint: null
-      type: select_multiple
+      name: startled_by_loud_noises
+      label: Startled by Loud Noises
+      hint: How often does your child startle, cry, or cling to you at sudden loud noises?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 17
-      name: behavior_7
-      label: behavior_7
-      hint: null
-      type: select_multiple
+      name: enjoys_being_held
+      label: Enjoys Being Held
+      hint: How often does your child enjoy being cuddled, hugged, or held close?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 18
-      name: behavior_8
-      label: behavior_8
-      hint: null
-      type: select_multiple
+      name: smiles_at_familiar_people
+      label: Smiles at Familiar People
+      hint: How often does your child smile, laugh, or greet familiar people?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 19
-      name: behavior_9
-      label: behavior_9
-      hint: null
-      type: select_multiple
+      name: approaches_new_situations
+      label: Approaches New Situations
+      hint: How often does your child readily explore new places, toys, or experiences?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 20
-      name: behavior_10
-      label: behavior_10
-      hint: null
-      type: select_multiple
+      name: waits_for_turn
+      label: Waits for Turn
+      hint: How often does your child wait for a turn during games or shared activities?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 21
-      name: behavior_11
-      label: behavior_11
-      hint: null
-      type: select_multiple
+      name: hits_bites_or_pushes
+      label: Hits, Bites, or Pushes
+      hint: How often does your child hit, bite, push, or grab when upset with another child?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 22
-      name: behavior_12
-      label: behavior_12
-      hint: null
-      type: select_multiple
+      name: shares_with_others
+      label: Shares With Others
+      hint: How often does your child share toys or take turns with other children?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 23
-      name: behavior_13
-      label: behavior_13
-      hint: null
-      type: select_multiple
+      name: sleeps_through_the_night
+      label: Sleeps Through the Night
+      hint: How often does your child sleep through the night without waking?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
     - id: 24
-      name: behavior_14
-      label: behavior_14
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else about your child's behavior that would be helpful to know.
+      type: text
+      options: []
+      required: false
     - id: 25
-      name: behavior_15
-      label: behavior_15
-      hint: null
-      type: select_multiple
+      name: respondent_relationship
+      label: Your Relationship to the Child
+      hint: Select how you are connected to this child so responses can be understood in context.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Parent or Guardian
+      - Grandparent
+      - Caregiver or Nanny
+      - Teacher or Educator
+      - Other
       required: true

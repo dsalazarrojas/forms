@@ -1,7 +1,7 @@
 inputSchema:
   type: object
   properties:
-    title: COVID 19 Treatment Consent Form
+    title: COVID-19 Treatment Consent Form
     pages:
     - id: 1
       name: consent_date
@@ -310,20 +310,27 @@ inputSchema:
       - No not received
       required: true
     - id: 35
+      name: patient_signature
+      label: Patient Signature
+      hint: Type your full legal name as your signature
+      type: text
+      options: []
+      required: true
+    - id: 36
       name: patient_signature_date
       label: Patient Signature Date
       hint: Date signed
       type: date
       options: []
       required: true
-    - id: 36
+    - id: 37
       name: provider_name
       label: Healthcare Provider Name
       hint: Doctor name
       type: text
       options: []
       required: true
-    - id: 37
+    - id: 38
       name: provider_signature_date
       label: Provider Signature Date
       hint: Date signed

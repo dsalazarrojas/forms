@@ -1,67 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: tool_request_form
+    title: Tool Request Form
     pages:
     - id: 1
       name: job_number
-      label: job_number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: tool_request_date
-      label: tool_request_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: tool_description
-      label: tool_description
-      hint: null
+      label: Job Number
+      hint: Reference number for the job or work order this request relates to.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: tool_request_date
+      label: Request Date
+      hint: Date you need the tool.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: tool_description
+      label: Tool Description
+      hint: Type and size of tool needed, e.g., 18V cordless drill with bits.
+      type: text
+      options: []
+      required: true
     - id: 4
       name: assigned_tool
-      label: assigned_tool
-      hint: null
+      label: Assigned Tool
+      hint: Tool to be issued — selected by the store manager when fulfilling.
       type: select_one
       options:
-      - chatjimmy
+      - Power Drill
+      - Circular Saw
+      - Ladder / Scaffolding
+      - Diagnostic Kit
+      - Hand Tool Set
       - Other
       required: false
     - id: 5
       name: requested_by
-      label: requested_by
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Requested By
+      hint: Your full name.
+      type: text
+      options: []
+      required: true
     - id: 6
       name: tool_status
-      label: tool_status
-      hint: null
+      label: Request Status
+      hint: Current status of this request as updated by the tool store.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Requested
+      - Approved
+      - Issued
+      - Returned
+      - Overdue
       required: false
     - id: 7
       name: reason_for_request
-      label: reason_for_request
-      hint: null
+      label: Reason for Request
+      hint: Brief reason — task, location, and duration needed.
       type: text
       options: []
       required: false
     - id: 8
       name: comments
-      label: comments
-      hint: null
+      label: Comments
+      hint: Any special handling, calibration, or safety notes.
       type: text
       options: []
       required: false

@@ -1,204 +1,211 @@
 inputSchema:
   type: object
   properties:
-    title: trademark_ownership_declaration_form
+    title: Trademark Ownership Declaration
     pages:
     - id: 1
       name: legal_name
-      label: Legal Name
-      hint: null
+      label: Declarant Legal Name
+      hint: Full legal name of the individual or authorized representative filing this declaration
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: legal_address
-      label: Legal Address
-      hint: null
+      label: Declarant Legal Address
+      hint: Mailing address of the declarant as shown on government ID
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: trademark_name
       label: Trademark Name
-      hint: null
+      hint: Exact word mark, logo description, or slogan as filed with the registry
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: owner_business_name
-      label: Owner Business Name
-      hint: null
+      label: Owner Business Legal Name
+      hint: Registered business entity that holds title to the trademark
       type: text
       options: []
       required: false
     - id: 5
       name: owner_address
-      label: Owner Address
-      hint: null
+      label: Owner Business Address
+      hint: Registered address of the owning business entity
       type: text
       options: []
       required: false
     - id: 6
       name: owner_contact
-      label: Owner Contact
-      hint: null
+      label: Owner Contact Phone
+      hint: Phone number where the trademark owner can be reached for verification
       type: text
       options: []
       required: false
     - id: 7
       name: owner_email
-      label: Owner Email
-      hint: null
+      label: Owner Email Address
+      hint: Email for correspondence about this declaration
       type: email
       options: []
-      required: false
+      required: true
     - id: 8
       name: business_name
-      label: Business Name
-      hint: null
+      label: Operating Business Name
+      hint: DBA or trading name under which the trademark is currently used, if different from legal owner
       type: text
       options: []
       required: false
     - id: 9
       name: business_address
-      label: Business Address
-      hint: null
+      label: Operating Business Address
+      hint: Address where the trademark is actively used in commerce
       type: text
       options: []
       required: false
     - id: 10
       name: trademark_status
-      label: Trademark Status
-      hint: null
+      label: Current Trademark Status
+      hint: Select the present status of the mark in the registry
       type: select_one
       options:
-      - active
-      - inactive
-      - pending
-      required: false
+      - Registered and Active
+      - Pending Examination
+      - Inactive or Lapsed
+      required: true
     - id: 11
       name: trademark_type
       label: Trademark Type
-      hint: null
+      hint: Choose the category that best describes the mark
       type: select_one
       options:
-      - common
-      - certification
-      - service
-      - trademark class
+      - Word Mark
+      - Service Mark
+      - Certification Mark
+      - Collective Mark
       required: false
     - id: 12
       name: trademark_description
       label: Trademark Description
-      hint: null
+      hint: Briefly describe the mark, including distinctive words, design elements, and colours
       type: text
       options: []
       required: false
     - id: 13
       name: trademark_registered
-      label: Trademark Registered
-      hint: null
+      label: Filing Date
+      hint: Date the trademark application was originally filed
       type: date
       options: []
       required: false
     - id: 14
       name: trademark_renewal_date
-      label: Trademark Renewal Date
-      hint: null
+      label: Renewal Due Date
+      hint: Next renewal deadline for the trademark registration
       type: date
       options: []
       required: false
     - id: 15
       name: trademark_renewal_status
-      label: Trademark Renewal Status
-      hint: null
+      label: Renewal Status
+      hint: Select the current state of the renewal process
       type: select_one
       options:
-      - active
-      - inactive
-      - pending
+      - Current
+      - Renewal Pending
+      - Overdue
       required: false
     - id: 16
       name: trademark_canceled
-      label: Trademark Canceled
-      hint: null
+      label: Has Trademark Been Canceled?
+      hint: Indicate whether the mark has been canceled by the registry
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 17
       name: trademark_terminations
-      label: Trademark Terminations
-      hint: null
-      type: select_multiple
+      label: Termination Reason
+      hint: If applicable, select the reason for termination
+      type: select_one
       options:
-      - active
-      - inactive
-      - pending
+      - Not Applicable
+      - Voluntary Surrender
+      - Non-Renewal
+      - Court or Registry Order
       required: false
     - id: 18
       name: trademark_terminated
-      label: Trademark Terminated
-      hint: null
+      label: Is Trademark Currently Terminated?
+      hint: Indicate whether the mark is presently terminated
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 19
       name: trademark_owners
-      label: Trademark Owners
-      hint: null
-      type: select_multiple
+      label: Ownership Type
+      hint: Select how ownership is held
+      type: select_one
       options:
-      - active
-      - inactive
-      - pending
+      - Single Owner
+      - Joint Owners
+      - Assigned to New Owner
       required: false
     - id: 20
       name: trademark_owner
-      label: Trademark Owner
-      hint: null
+      label: Primary Trademark Owner Name
+      hint: Full name of the primary owner as recorded at the registry
       type: text
       options: []
       required: false
     - id: 21
       name: trademark_country
-      label: Trademark Country
-      hint: null
+      label: Jurisdiction of Registration
+      hint: Country or region where the mark is registered
       type: select_one
       options:
-      - USA
-      - International
+      - United States
+      - European Union
+      - United Kingdom
+      - Canada
+      - Other
       required: false
     - id: 22
       name: trademark_classified
-      label: Trademark Classified
-      hint: null
+      label: Nice Classification Number
+      hint: Enter the Nice class number, e.g. 25 for clothing or 9 for software
       type: text
       options: []
       required: false
     - id: 23
       name: trademark_description_class
-      label: Trademark Description Class
-      hint: null
+      label: Classification Description
+      hint: Describe the goods or services covered by the class, e.g. apparel, consulting services
       type: text
       options: []
       required: false
     - id: 24
       name: trademark_registration_date
-      label: Trademark Registration Date
-      hint: null
+      label: Registration Date
+      hint: Date the trademark was officially registered
       type: date
       options: []
       required: false
     - id: 25
       name: trademark_registration_country
-      label: Trademark Registration Country
-      hint: null
+      label: Registration Country
+      hint: Country where registration was granted
       type: select_one
       options:
-      - USA
-      - International
+      - United States
+      - European Union
+      - United Kingdom
+      - Canada
+      - Other
       required: false

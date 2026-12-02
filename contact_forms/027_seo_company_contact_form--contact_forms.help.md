@@ -1,74 +1,33 @@
-# seo company contact form - Help Guide
+# SEO Services Inquiry Form - Help Guide
+
 ## Purpose
-The "seo company contact form" is designed to collect information from potential customers or partners about their SEO company needs and preferences.
+
+This form is how businesses start a conversation with our SEO team. It captures your contact details, website, goals, and budget range so the first call is a working session instead of small talk. Business owners and marketing managers fill it out when they want an assessment of their search visibility or are comparing agencies. Submitting the form gets you a free initial review of your site — no obligation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the form with your contact information:
-	* **Name**: Enter your name as it appears on your business card or contact information.
-	* **Email**: Enter your company email address.
-	* **Phone**: Enter your company phone number.
-2. Describe your company:
-	* **Company Name**: Enter the name of your company.
-	* **Company Location**: Enter your company's physical location or the location you'd like to be associated with.
-3. Select relevant information about your company:
-	* **Industry**: Check the box that applies to your company's industry.
-	* **Job Category**: Select all categories that apply to the job or services you're seeking.
-4. Select the lead source:
-	* **Lead Source**: Check the box that indicates where you found us.
-5. Choose the lead channel:
-	* **Lead Channel**: Select the channel where you would like to be contacted.
-6. Identify the lead type:
-	* **Lead Type**: Check the box that applies to the type of lead you're seeking.
-7. Specify the lead ownership:
-	* **Lead Owner**: Select the owner(s) of the lead.
-8. Set the lead status:
-	* **Lead Status**: Select the current status of the lead.
-9. Set the lead priority:
-	* **Lead Priority**: Select the priority level of the lead.
-10. Add additional information:
-	* **Created At**: Enter the date and time you created the lead.
-	* **Updated At**: Enter the date and time the lead was last updated.
-	* **Created By**: Check who created the lead.
-	* **Updated By**: Check who last updated the lead.
-	* **Created In**: Check where the lead was created.
-	* **Updated In**: Check where the lead was last updated.
-	* **Created At Timestamp**: Enter the timestamp of when the lead was created.
-	* **Updated At Timestamp**: Enter the timestamp of when the lead was last updated.
-	* **Lead Notes**: Enter any additional comments or notes about the lead.
-	* **Custom Notes**: Enter any additional custom notes about the lead.
+The only required fields are your name, work email, company name, and website URL. Everything else sharpens the review we prepare for you, so the more honestly you answer the budget and goals questions, the more useful the first reply will be. If you're early-stage and unsure what you need, choose "Not sure yet" and describe your situation in the last field.
 
 ## Field-by-Field Explanation
 
-* **Contact Name** (`1`, text, required: false): Enter your name as it appears on your business card or contact information.
-* **Email** (`2`, email, required: false): Enter your company email address.
-* **Phone** (`3`, text, required: false): Enter your company phone number.
-* **Message** (`4`, note, required: false): Describe your message in 255 characters or less.
-* **Company Name** (`5`, text, required: false): Enter the name of your company.
-* **Company Location** (`6`, text, required: false): Enter your company's physical location or the location you'd like to be associated with.
-* **Industry** (`7`, select_one, required: false): Check the box that applies to your company's industry.
-* **Job Category** (`8`, select_multiple, required: false): Select all categories that apply to the job or services you're seeking.
-* **Services** (`9`, note, required: false): Describe your services in 255 characters or less.
-* **Lead Source** (`10`, select_one, required: false): Check the box that indicates where you found us.
-* **Lead Channel** (`11`, select_one, required: false): Select the channel where you would like to be contacted.
-* **Lead Type** (`12`, select_one, required: false): Check the box that applies to the type of lead you're seeking.
-* **Lead Owner** (`13`, select_multiple, required: false): Select the owner(s) of the lead.
-* **Lead Status** (`14`, select_one, required: false): Select the current status of the lead.
-* **Lead Priority** (`15`, select_one, required: false): Select the priority level of the lead.
-* **Created At** (`16`, date, required: false): Enter the date and time you created the lead.
-* **Updated At** (`17`, date, required: false): Enter the date and time the lead was last updated.
-* **Created By** (`18`, select_one, required: false): Check who created the lead.
-* **Updated By** (`19`, select_one, required: false): Check who last updated the lead.
-* **Created In** (`20`, select_one, required: false): Check where the lead was created.
-* **Updated In** (`21`, select_one, required: false): Check where the lead was last updated.
-* **Created At Timestamp** (`22`, date, required: false): Enter the timestamp of when the lead was created.
-* **Updated At Timestamp** (`23`, date, required: false): Enter the timestamp of when the lead was last updated.
-* **Lead Notes** (`24`, note, required: false): Enter any additional comments or notes about the lead.
-* **Custom Notes** (`25`, note, required: false): Enter any additional custom notes about the lead.
+* **Your Name** — Who we should address our reply to.
+* **Work Email** — Where your initial site review and follow-up questions go.
+* **Phone Number** — Optional, for people who prefer calls.
+* **Company Name** — The business you want us to help grow.
+* **Website URL** — Your live site. Include the https:// so we can start crawling right away.
+* **Industry** — Assigns your inquiry to someone familiar with your market's search landscape.
+* **Services You're Interested In** — Check all that apply; nothing here locks you into anything.
+* **Main Goals** — These become the success criteria we propose against.
+* **Monthly Budget Range** — A planning figure, not a quote. It tells us whether to scope a project or a retainer.
+* **When Do You Want to Start?** — Sets reply urgency on our side.
+* **Current SEO Situation** — Tells us whether to start with basics or build on existing work.
+* **How Did You Find Us?** — Purely internal marketing attribution.
+* **Anything Else We Should Know** — Free space for context that didn't fit anywhere else.
 
-## Tips
+## Before publishing
 
-* Please keep your responses concise and relevant to the field.
-* If you have any additional questions or concerns, feel free to contact us.
-* This form is for external stakeholders, so please be respectful and professional in your communication.
+* Keep promises out of the surrounding page copy: no "guaranteed first-page rankings" or fixed timelines. Search results can't be guaranteed by anyone, and claims like that undermine trust (and can violate advertising rules in some jurisdictions).
+* This is a public form, so enable spam protection (CAPTCHA or honeypot field) before launch — SEO inquiry forms attract automated submissions.
+* Confirm the budget brackets match how you actually price retainers and projects; mismatched ranges generate unqualified leads.
+* Link your privacy policy near the submit button and state that website and business details are used only to prepare your review.
+* Route notifications to a monitored sales inbox with an internal response-time expectation; "just researching" inquiries should get helpful content, not silence.

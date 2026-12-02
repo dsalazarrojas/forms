@@ -1,24 +1,55 @@
-# information_completeness_survey - Help Guide
+# Information Completeness Feedback Survey - Help Guide
+
 ## Purpose
-This form is designed to assess the quality and completeness of information provided by an individual or organization. It evaluates various aspects of the information, including its clarity, thoroughness, organization, quality, and purpose.
+
+This survey collects reader feedback on an organization's published information — guides, FAQs, instructions, and reference pages — to find out where content is unclear, incomplete, or out of date. It is filled out by anyone who has just read the material: customers, users, or employees. Each response identifies what the person was trying to learn, rates clarity, thoroughness, organization, and freshness, and captures exactly what was missing. The content team uses these responses to decide what to rewrite first.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-* Answer each question based on your evaluation of the information provided.
-* Select the corresponding ratings for each aspect of the information.
-* You may provide more feedback in the "Additional Feedback" section, if desired.
+1. Read the introduction note.
+2. Name the guide, page, or topic you were reading and what you hoped to learn from it.
+3. Rate how clear the information was, then how thorough, organized, and current it felt.
+4. Give your overall quality verdict.
+5. In your own words, describe anything that was missing or confusing — this is the most useful field on the form.
+6. Tell us whether you found everything you came for.
 
 ## Field-by-Field Explanation
 
-* **What is the overall purpose of the information provided?** (`page_9`, select_multiple, required): This question assesses the overall purpose of the information. Choose one of the options: "Good Purpose", "Somewhat Good Purpose", or "Not Good Purpose".
-* **How would you rate the overall quality of the information?** (`page_6`, select_multiple, required): This question asks for your evaluation of the information's quality. Select one of the options: "Good Quality", "Somewhat Good Quality", or "Not Good Quality".
-* **How would you rate the thoroughness of the information?** (`page_4`, select_one, required): This question assesses how thorough the information is. Choose one of the options: "Comprehensive", "Somewhat Comprehensive", or "Not Comprehensive".
-* **How would you rate the organization of the information?** (`page_5`, select_multiple, required): This question asks for your evaluation of the information's organization. Select one or more of the options: "Well Organized", "Somewhat Organized", or "Not Well Organized".
-* **How would you rate the clarity of the information?** (`page_2`, select_multiple, required): This question asks for your evaluation of the information's clarity. Select one or more of the options: "Clear", "Somewhat Clear", or "Not Clear".
-* **Is the information up-to-date?** (`page_8`, select_multiple, required): This question assesses whether the information is up-to-date. Choose one of the options: "Yes", "No", or "Not Sure".
-* **Would you like to provide more feedback on this information?** (`page_7`, note, optional): This is an optional section for providing additional feedback on the information.
-* **How would you rate the overall purpose of the information provided?** (`page_9`, select_multiple, required): This question is a duplicate of the first question and should be skipped if already answered.
-* **Additional Feedback** (`page_6`, note, optional): This section is for providing any additional feedback or comments about the information.
+### 1. **About This Survey** (note)
+* Explains that ratings go directly to the team maintaining the content.
 
-Note: This form has some redundant questions, but they are kept as they are in the original YAML. If you want to remove or modify any of them, please let me know.
+### 2. **What Were You Trying to Learn?** (required)
+* The guide, page, or topic you were reading, e.g. "the billing FAQ" or "the setup guide".
+
+### 3. **How Clear Was the Information?** (required, select one)
+* From very clear to not clear — how easy it was to understand.
+
+### 4. **How Thorough Was the Coverage?** (select one)
+* Whether the material went deep enough: comprehensive down to mostly incomplete.
+
+### 5. **How Well Was It Organized?** (select one)
+* Headings, ordering, and findability, from well organized to poorly organized.
+
+### 6. **Overall Quality Rating** (select one)
+* Your bottom-line verdict: good, acceptable, or poor quality.
+
+### 7. **What Was Missing or Confusing?** (optional)
+* Specific information you could not find or anything that confused you.
+
+### 8. **Was the Information Up to Date?** (select one)
+* Whether the content matched the current product, prices, or policies — yes, no, or not sure.
+
+### 9. **Did You Find Everything You Came For?** (select one)
+* Whether your original question got answered: fully, partly with minor gaps, or no due to major gaps.
+
+## Tips
+
+* Answer right after reading the material, while the gaps are fresh in your mind.
+* In the missing-or-confusing field, quote the section or sentence that lost you if you can.
+* One response per document you read is more useful than one combined response for several documents.
+
+## Before Publishing
+
+* Decide which materials this survey covers before launch and link it from those pages specifically; a generic link makes the "what were you trying to learn" answers too varied to act on.
+* Route responses to a named content owner and set a review cadence — collecting gap reports without acting on them erodes participation.
+* Ask readers not to include personal or account details in the free-text fields, since responses may be visible to multiple reviewers.

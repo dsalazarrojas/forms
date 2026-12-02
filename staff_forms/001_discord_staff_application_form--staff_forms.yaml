@@ -1,84 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: discord_staff_application_form
+    title: Discord Staff Application Form
     pages:
     - id: 1
-      name: user_input
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: user_email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter the email address we should use to contact you about your application.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: discord_tag
-      label: discord_tag
-      hint: null
+      label: Discord Tag
+      hint: Enter your Discord username and tag, for example username#1234, so we can find you on the server.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: why_staff
-      label: why_staff
-      hint: null
+      label: Why Do You Want to Join the Staff Team?
+      hint: Explain why you are interested in becoming a staff member and what you hope to contribute.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: experience
-      label: experience
-      hint: null
+      label: Relevant Experience
+      hint: Describe any past moderation, community management, or related experience that supports your application.
       type: text
       options: []
       required: false
     - id: 6
       name: availability
-      label: availability
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: timezone
-      label: timezone
-      hint: null
+      label: Availability
+      hint: Describe the days and times you are typically available to moderate, including your time zone.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: timezone_offset
-      label: timezone_offset
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: timezone_offset_hrs
-      label: timezone_offset_hrs
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: timezone_offset_mins
-      label: timezone_offset_mins
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: timezone_offset_hrs
-      label: timezone_offset_hrs
-      hint: null
-      type: number
+      required: true
+    - id: 7
+      name: timezone
+      label: Time Zone
+      hint: Enter your local time zone, for example EST, PST, or GMT, so we can schedule shifts.
+      type: text
       options: []
       required: false

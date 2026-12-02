@@ -1,215 +1,220 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Remote University Class Satisfaction Questionnaire
     pages:
     - id: 1
-      name: remote_university_class_satisfaction_questionnaire_page_1
-      label: student_name
-      hint: null
+      name: student_name
+      label: Your Name (optional)
+      hint: Enter your name if you are comfortable sharing it; leave blank to stay anonymous.
       type: text
       options: []
       required: false
     - id: 2
-      name: remote_university_class_satisfaction_questionnaire_page_1
-      label: course_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: remote_university_class_satisfaction_questionnaire_page_2
-      label: overall_satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: false
-    - id: 4
-      name: remote_university_class_satisfaction_questionnaire_page_2
-      label: instruction_quality
-      hint: null
-      type: select_one
-      options:
-      - Exceeds Expectations
-      - Meets Expectations
-      - Below Expectations
-      required: false
-    - id: 5
-      name: remote_university_class_satisfaction_questionnaire_page_2
-      label: communication
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 6
-      name: remote_university_class_satisfaction_questionnaire_page_2
-      label: content
-      hint: null
-      type: select_multiple
-      options:
-      - Highly engaging
-      - Fairly engaging
-      - Not engaging at all
-      required: false
-    - id: 7
-      name: remote_university_class_satisfaction_questionnaire_page_2
-      label: interaction
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 8
-      name: remote_university_class_satisfaction_questionnaire_page_3
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: remote_university_class_satisfaction_questionnaire_page_3
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: remote_university_class_satisfaction_questionnaire_page_3
-      label: suggestions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: remote_university_class_satisfaction_questionnaire_page_4
-      label: email
-      hint: null
+      name: student_email
+      label: Email Address (optional)
+      hint: Provide an email only if you are willing to be contacted about your feedback.
       type: email
       options: []
       required: false
-    - id: 12
-      name: remote_university_class_satisfaction_questionnaire_page_4
-      label: phone_number
-      hint: null
+    - id: 3
+      name: course_name
+      label: Course Name
+      hint: Enter the title of the course you are evaluating.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: remote_university_class_satisfaction_questionnaire_page_5
-      label: instructor_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: remote_university_class_satisfaction_questionnaire_page_5
-      label: instructor_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: remote_university_class_satisfaction_questionnaire_page_5
-      label: course_instructor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: remote_university_class_satisfaction_questionnaire_page_6
-      label: course_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: remote_university_class_satisfaction_questionnaire_page_6
-      label: course_level
-      hint: null
+      required: true
+    - id: 4
+      name: course_level
+      label: Course Level
+      hint: Select the level of the course you are taking.
       type: select_one
       options:
       - Freshman
       - Sophomore
       - Junior
       - Senior
-      required: false
-    - id: 18
-      name: remote_university_class_satisfaction_questionnaire_page_6
-      label: course_format
-      hint: null
+      - Graduate
+      - Other
+      required: true
+    - id: 5
+      name: course_format
+      label: Course Format
+      hint: Choose the format that best matches how the course was delivered.
       type: select_one
       options:
-      - Online
-      - On-campus
+      - Fully online
+      - Mostly online
       - Hybrid
-      required: false
-    - id: 19
-      name: remote_university_class_satisfaction_questionnaire_page_6
-      label: semester
-      hint: null
+      - In-person with online materials
+      required: true
+    - id: 6
+      name: semester
+      label: Semester
+      hint: Select the semester in which the course took place.
       type: select_one
       options:
       - Fall
       - Spring
       - Summer
+      - Winter
+      required: true
+    - id: 7
+      name: instructor_name
+      label: Instructor Name
+      hint: Enter the name of the course instructor, if you wish to name them.
+      type: text
+      options: []
       required: false
-    - id: 20
-      name: remote_university_class_satisfaction_questionnaire_page_7
-      label: time_commitment
-      hint: null
+    - id: 8
+      name: overall_satisfaction
+      label: How satisfied were you with the course overall?
+      hint: Choose the answer that best reflects your overall experience.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 9
+      name: instruction_quality
+      label: How would you rate the quality of instruction?
+      hint: Rate how well the instructor taught the material.
+      type: select_one
+      options:
+      - Exceeds expectations
+      - Meets expectations
+      - Below expectations
+      required: true
+    - id: 10
+      name: communication_rating
+      label: How would you rate communication during the course?
+      hint: Consider announcements, emails, and responses to questions.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 11
+      name: content_engagement
+      label: How engaging was the course content?
+      hint: Consider the lectures, readings, and activities.
+      type: select_one
+      options:
+      - Highly engaging
+      - Fairly engaging
+      - Not engaging at all
+      required: true
+    - id: 12
+      name: interaction_rating
+      label: How would you rate interaction in the course?
+      hint: Consider interactions with the instructor and other students.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 13
+      name: platform_experience
+      label: How easy was the online platform to use?
+      hint: Rate the learning platform used for the course.
+      type: select_one
+      options:
+      - Very easy
+      - Easy
+      - Neutral
+      - Difficult
+      required: true
+    - id: 14
+      name: technical_issues
+      label: How often did you experience technical issues?
+      hint: Consider problems with video, audio, or the platform.
+      type: select_one
+      options:
+      - Never
+      - Occasionally
+      - Frequently
+      required: true
+    - id: 15
+      name: time_commitment
+      label: How much time did the course require?
+      hint: Estimate the weekly time commitment compared to expectations.
       type: select_one
       options:
       - High
       - Medium
       - Low
-      required: false
-    - id: 21
-      name: remote_university_class_satisfaction_questionnaire_page_8
-      label: difficulty_level
-      hint: null
+      required: true
+    - id: 16
+      name: difficulty_level
+      label: How would you describe the difficulty level?
+      hint: Rate how challenging the course material was.
       type: select_one
       options:
       - Easy
       - Medium
       - Hard
-      required: false
-    - id: 22
-      name: remote_university_class_satisfaction_questionnaire_page_9
-      label: course_satisfaction
-      hint: null
+      required: true
+    - id: 17
+      name: workload_balance
+      label: How would you describe the workload?
+      hint: Tell us whether the workload felt about right.
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 23
-      name: remote_university_class_satisfaction_questionnaire_page_9
-      label: likely_to_teach
-      hint: null
+      - Balanced
+      - Too heavy
+      - Too light
+      required: true
+    - id: 18
+      name: recommend_course
+      label: Would you recommend this course to another student?
+      hint: Choose the answer that best reflects your recommendation.
       type: select_one
       options:
       - 'Yes'
+      - Maybe
       - 'No'
-      required: false
-    - id: 24
-      name: remote_university_class_satisfaction_questionnaire_page_10
-      label: overall_rating
-      hint: null
+      required: true
+    - id: 19
+      name: overall_rating
+      label: Rate the Course Overall (1-5)
+      hint: Enter a number from 1 (lowest) to 5 (highest).
       type: number
       options: []
+      required: true
+    - id: 20
+      name: strengths
+      label: What Worked Well?
+      hint: Share the aspects of the course that were most helpful.
+      type: text
+      options: []
       required: false
-    - id: 25
-      name: remote_university_class_satisfaction_questionnaire_page_10
-      label: additional_comments
-      hint: null
+    - id: 21
+      name: suggestions
+      label: What Could Be Improved?
+      hint: Share any suggestions for improving the course.
+      type: text
+      options: []
+      required: false
+    - id: 22
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other feedback about your experience.
       type: text
       options: []
       required: false

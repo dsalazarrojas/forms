@@ -1,91 +1,94 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: incident_report_request_form
+    title: Incident Report Request Form
     pages:
     - id: 1
-      name: incident_type
-      label: What type of incident
-      hint: null
-      type: select_one
-      options:
-      - Incident
-      - Accident
+      name: requester_name
+      label: Requester Name
+      hint: Your full name as the person requesting the report
+      type: text
+      options: []
       required: true
     - id: 2
-      name: incident_date
-      label: What date did it occur
-      hint: null
-      type: date
+      name: requester_email
+      label: Email Address
+      hint: Email where the incident report will be sent for review
+      type: email
       options: []
       required: true
     - id: 3
-      name: incident_location
-      label: Where did it occur
-      hint: null
+      name: requester_phone
+      label: Phone Number
+      hint: Daytime phone for questions about your request
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: involved_party
-      label: Who was involved
-      hint: null
-      type: select_multiple
+      name: incident_type
+      label: Type of Incident
+      hint: Choose the category that best describes the incident
+      type: select_one
       options:
-      - Involved
-      - Witness
-      - Reporter
+      - Workplace Injury or Illness
+      - Safety Hazard or Near Miss
+      - Property Damage
+      - Security or Behavioral Incident
+      - Other
       required: true
     - id: 5
-      name: incident_description
-      label: Incident description
-      hint: Please be specific
-      type: text
+      name: incident_date
+      label: Date of Incident
+      hint: Date the incident occurred
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: actions_taken
-      label: Actions taken
-      hint: null
+      name: incident_location
+      label: Location of Incident
+      hint: Building, area, or address where the incident occurred
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: safety_measures
-      label: Safety measures taken
-      hint: null
+      name: involved_parties
+      label: Persons Involved
+      hint: Names and roles of people involved or who witnessed the incident
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: incident_reporter
-      label: Incident reporter
-      hint: null
+      name: incident_description
+      label: Description of Incident
+      hint: Provide a clear factual summary of what happened
       type: text
       options: []
       required: true
     - id: 9
-      name: incident_reported
-      label: Incident reported
-      hint: null
+      name: actions_taken
+      label: Actions Taken
+      hint: Immediate steps taken after the incident (e.g., first aid, area secured, supervisor notified)
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: safety_measures
+      label: Safety Measures Taken or Recommended
+      hint: Measures taken or suggested to prevent recurrence
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: report_needed_by
+      label: Report Needed By Date
+      hint: Date you need the compiled incident report returned
       type: date
       options: []
-      required: true
-    - id: 10
-      name: incident_updated
-      label: Incident updated
-      hint: null
-      type: date
+      required: false
+    - id: 12
+      name: purpose_of_request
+      label: Purpose of Request
+      hint: Why you are requesting this report (e.g., insurance, review, compliance file)
+      type: text
       options: []
       required: false

@@ -4,197 +4,112 @@ inputSchema:
     title: Employee Satisfaction Survey Workshop Registration
     pages:
     - id: 1
-      name: registration_details
-      label: Registration Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as it should appear on the attendee list
       type: text
       options: []
       required: true
     - id: 2
-      name: attendee_details
-      label: Attendee Details
-      hint: null
-      type: text
+      name: work_email
+      label: Work Email
+      hint: We will send confirmation and pre-workshop materials here
+      type: email
       options: []
       required: true
     - id: 3
-      name: preferred_dates
-      label: Preferred Dates
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: organization
+      label: Organization
+      hint: Company or department you represent
+      type: text
+      options: []
       required: true
     - id: 4
-      name: dietary_requirements
-      label: Dietary Requirements
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: discussion_topics
-      label: Discussion Topics
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your current role, e.g., HR Manager
       type: text
       options: []
       required: false
+    - id: 5
+      name: preferred_date
+      label: Preferred Workshop Date
+      hint: Select the session you plan to attend
+      type: select_one
+      options:
+      - October 12, 2026 — Morning Session (9 AM - 12 PM)
+      - October 13, 2026 — Morning Session (9 AM - 12 PM)
+      - October 13, 2026 — Afternoon Session (1 PM - 4 PM)
+      - Unable to attend either — please contact me
+      required: true
+    - id: 6
+      name: attendance_format
+      label: Attendance Format
+      hint: Choose how you will join the workshop
+      type: select_one
+      options:
+      - In person
+      - Virtual (live video)
+      - Either is fine
+      required: true
+    - id: 7
+      name: discussion_topics
+      label: Topics You Most Want to Cover
+      hint: Select all that interest you
+      type: select_multiple
+      options:
+      - Designing effective satisfaction surveys
+      - Analyzing and acting on survey results
+      - Improving response rates and participation
+      - Linking satisfaction to retention and engagement
+      - Legal and privacy considerations for employee surveys
+      required: false
+    - id: 8
+      name: experience_level
+      label: Experience With Employee Surveys
+      hint: Helps us tailor the content to the audience
+      type: select_one
+      options:
+      - New to employee surveys
+      - Have run a few surveys
+      - Experienced practitioner
+      required: false
+    - id: 9
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: For in-person attendees; leave blank if none
+      type: select_multiple
+      options:
+      - None
+      - Vegetarian
+      - Vegan
+      - Gluten-free
+      - Halal
+      - Other (describe in comments)
+      required: false
     - id: 10
-      name: preferred_location
-      label: Preferred Location
-      hint: null
+      name: accessibility_needs
+      label: Accessibility or Accommodation Needs
+      hint: E.g., wheelchair access, hearing assistance, virtual captioning
       type: text
       options: []
       required: false
     - id: 11
-      name: preferred_time_zone
-      label: Preferred Time Zone
-      hint: null
+      name: how_heard
+      label: How Did You Hear About This Workshop?
+      hint: Select one
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - Internal company announcement
+      - Colleague referral
+      - Email invitation
+      - Social media or website
+      - Other
+      required: false
     - id: 12
-      name: comments_for_speaker
-      label: Comments for Speaker
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: preferred_format
-      label: Preferred Format
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: preferred_presentation_type
-      label: Preferred Presentation Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: dietary_restrictions
-      label: Dietary Restrictions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: preferred_language
-      label: Preferred Language
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: preferred_cuisine
-      label: Preferred Cuisine
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: comments_for_food
-      label: Comments for Food
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: other_notes
-      label: Other Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: preferred_food
-      label: Preferred Food
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: comments_for_travel
-      label: Comments for Travel
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: preferred_travel_arrangement
-      label: Preferred Travel Arrangement
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: comments_for_speaker_diet
-      label: Comments for Speaker's Diet
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: comments_for_travel
-      label: Comments for Travel
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: comments
-      label: Comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments or Questions
+      hint: Anything else the organizers should know
       type: text
       options: []
       required: false

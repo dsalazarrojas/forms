@@ -1,37 +1,32 @@
-# daily_management_report_and_performance_log_form - Help Guide
+# Daily Management Report and Performance Log - Help Guide
+
 ## Purpose
-The daily management report and performance log form is used to track and log information about tasks, employee performance, and management activities on a daily basis.
+This form records what a team or individual accomplished on a given day, so managers can track task progress, working time, and performance without a separate system. Team leads and supervisors complete it daily for the employees they manage, capturing the task worked on, its status and priority, an optional performance rating with supporting notes, and any issues or next actions. The collected entries create a day-by-day record that can feed into weekly reviews and project updates.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in the task title and description.
-2. Select the status of the task: completed, pending, in progress, or cancelled.
-3. Select the status of the employee: active, inactive, or on leave.
-4. Enter the date and time of the task completion or update.
-5. Enter the email and phone number of the employee.
-6. Add any additional notes or comments about the task or employee.
+1. Fill in the report date and the manager and employee names so the entry can be attributed.
+2. Describe the main task, set its status and priority, and log the hours worked.
+3. Rate performance only if it is appropriate for your process, add notes and action items, and mark the approval status before submitting.
 
 ## Field-by-Field Explanation
 
-* **task_title** (text, required): Enter the title of the task.
-* **employee_tasks** (number, required): Enter the number of tasks completed by the employee.
-* **task_performance** (text, required): Enter a brief description of the task performance.
-* **employee_performance** (number, required): Enter the performance rating of the employee.
-* **task_status** (select one, required): Select the status of the task: completed, pending, in progress, or cancelled.
-* **employee_status** (select one, required): Select the status of the employee: active, inactive, or on leave.
-* **date** (date, required): Enter the date of the task completion or update.
-* **time** (time, required): Enter the time of the task completion or update.
-* **employee** (select one, required): Select the employee who completed the task.
-* **employee_description** (text, required): Enter a brief description of the employee's work or performance.
-* **manager** (select one, required): Select whether the task is managed by you or not.
-* **form_title** (text, required): Enter a title for the form.
-* **form_description** (text, required): Enter a description of the form.
-* **form_category** (text, required): Enter the category of the form.
-* **form_issuer** (text, required): Enter the name of the person who issued the form.
-* **form_id** (number, required): Enter the ID of the form.
-* **form_assigned_tool** (text, required): Enter the tool assigned to the form.
-* **form_updated_by** (text, required): Enter the person who updated the form.
-* **form_created_by** (text, required): Enter the person who created the form.
+* **Report Date**: The day this report covers. Required.
+* **Manager Name**: The manager or lead completing the report. Required.
+* **Department or Team**: Which team the report covers. Optional.
+* **Employee Name**: The employee whose work is being logged. Required.
+* **Task Title**: A short name for the main task or project worked on. Required.
+* **Task Description**: What the task involved and what was done today. Optional.
+* **Task Status**: Whether the task is completed, in progress, pending, or cancelled. Required.
+* **Task Priority**: How important or urgent the task was. Optional.
+* **Hours Worked**: Time spent on the task today, in hours. Optional.
+* **Performance Rating**: An overall rating for the work logged today. Optional.
+* **Performance Notes**: Specific examples that support the rating. Optional.
+* **Issues or Blockers**: Anything that slowed work down or needs escalation. Optional.
+* **Action Items**: Next steps and who is responsible for each. Optional.
+* **Manager Approval**: Whether the report has been reviewed and accepted. Optional.
+* **Additional Comments**: Anything else worth recording for this period. Optional.
 
-Note: The fields marked with a star (*) are required fields.
+## Before publishing
+
+Daily performance ratings can feed into formal reviews and employment decisions, so decide how ratings will be used and tell employees, and keep the reports consistent across the team. Do not use a single day's rating to justify discipline or termination without involving your human resources team, and follow local employment law on what performance data you may collect and retain. Keep the log confidential to managers and the employees it covers, and avoid recording sensitive personal information beyond what the report requires. If your company tracks working hours for payroll, confirm how this form interacts with your time-tracking system.

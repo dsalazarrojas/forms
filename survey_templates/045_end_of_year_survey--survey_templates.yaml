@@ -1,207 +1,154 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: End Of Year Survey
+    title: End of Year Employee Survey
     pages:
     - id: 1
-      name: intro_page
-      label: introduction
-      hint: null
+      name: introduction
+      label: About This Survey
+      hint: This survey gathers your feedback on the past year so the company can plan improvements. It should take about five minutes.
       type: note
       options: []
       required: false
     - id: 2
-      name: work_env
-      label: work_env
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: work_environment_rating
+      label: Work Environment Rating
+      hint: Rate your overall satisfaction with your daily work environment, from 1 (very dissatisfied) to 5 (very satisfied).
+      type: select_one
+      options:
+      - 1 - Very dissatisfied
+      - 2 - Dissatisfied
+      - 3 - Neutral
+      - 4 - Satisfied
+      - 5 - Very satisfied
+      required: true
     - id: 3
-      name: work_env_satisfaction
-      label: work_env_satisfaction
-      hint: null
+      name: work_environment_feedback
+      label: What Works Well in Your Work Environment
+      hint: Tell us what you enjoy about your physical and day-to-day work environment.
       type: text
       options: []
       required: false
     - id: 4
       name: culture_satisfaction
-      label: culture_satisfaction
-      hint: null
+      label: Company Culture Satisfaction
+      hint: Describe how satisfied you are with the company culture and values this year.
       type: text
       options: []
       required: false
     - id: 5
       name: management_satisfaction
-      label: management_satisfaction
-      hint: null
+      label: Management Satisfaction
+      hint: Describe how satisfied you are with how your team and management operate.
       type: text
       options: []
       required: false
     - id: 6
-      name: feedback
-      label: feedback
-      hint: null
+      name: overall_year_feedback
+      label: Overall Feedback for the Year
+      hint: Choose the overall tone of your feedback about this year at work.
       type: select_one
       options:
-      - positive
-      - negative
-      required: false
+      - Mostly positive
+      - Mixed
+      - Mostly negative
+      required: true
     - id: 7
-      name: work_env_improvement
-      label: work_env_improvement
-      hint: null
+      name: improvement_areas
+      label: Areas to Improve
+      hint: Select every area you would like the company to focus on next year.
       type: select_multiple
       options:
-      - communication
-      - teamwork
-      - work life balance
+      - Communication
+      - Teamwork
+      - Work-life balance
+      - Career growth
+      - Compensation
+      - Tools and equipment
+      - Leadership
       required: false
     - id: 8
       name: manager_feedback
-      label: manager_feedback
-      hint: null
+      label: Overall Manager Feedback
+      hint: Choose the overall tone of your feedback about your manager this year.
       type: select_one
       options:
-      - positive
-      - negative
-      required: false
+      - Mostly positive
+      - Mixed
+      - Mostly negative
+      required: true
     - id: 9
       name: manager_actions
-      label: manager_actions
-      hint: null
+      label: Manager Follow-Through
+      hint: Choose the option that best describes how well your manager acted on feedback this year.
       type: select_one
       options:
-      - positive
-      - negative
+      - Acted on most feedback
+      - Acted on some feedback
+      - Rarely acted on feedback
       required: false
     - id: 10
       name: manager_support
-      label: manager_support
-      hint: null
+      label: Manager Support
+      hint: Rate how supported you felt by your manager this year, from 1 (not supported) to 5 (strongly supported).
       type: select_one
       options:
-      - positive
-      - negative
+      - 1 - Not supported
+      - 2 - Weakly supported
+      - 3 - Neutral
+      - 4 - Supported
+      - 5 - Strongly supported
       required: false
     - id: 11
-      name: work_env_changes
-      label: work_env_changes
-      hint: null
+      name: manager_communication
+      label: Manager Communication
+      hint: Choose the option that best describes how clearly your manager communicated this year.
       type: select_one
       options:
-      - positive
-      - negative
+      - Clear and regular
+      - Somewhat clear
+      - Infrequent or unclear
       required: false
     - id: 12
-      name: manager_support_changes
-      label: manager_support_changes
-      hint: null
+      name: feedback_frequency
+      label: Feedback Frequency
+      hint: How often did you receive meaningful feedback from your manager this year?
       type: select_one
       options:
-      - positive
-      - negative
+      - At least monthly
+      - Every few months
+      - Once or twice a year
+      - Almost never
       required: false
     - id: 13
-      name: feedback_frequency
-      label: feedback_frequency
-      hint: null
-      type: select_one
-      options:
-      - positive
-      - negative
+      name: work_environment_changes
+      label: Changes You Want in Your Work Environment
+      hint: Describe any changes you would like to see in your work environment next year.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: work_env_improvement_frequency
-      label: work_env_improvement_frequency
-      hint: null
-      type: select_one
-      options:
-      - positive
-      - negative
+      name: suggestions_for_management
+      label: Suggestions for Management
+      hint: Share any suggestions for how management could support the team better.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: manager_actions_taken
-      label: manager_actions_taken
-      hint: null
-      type: select_one
-      options:
-      - positive
-      - negative
-      required: false
-    - id: 16
-      name: manager_support_taken
-      label: manager_support_taken
-      hint: null
-      type: select_one
-      options:
-      - positive
-      - negative
-      required: false
-    - id: 17
-      name: manager_communication
-      label: manager_communication
-      hint: null
-      type: select_one
-      options:
-      - positive
-      - negative
-      required: false
-    - id: 18
-      name: manager_follow_up
-      label: manager_follow_up
-      hint: null
-      type: select_one
-      options:
-      - positive
-      - negative
-      required: false
-    - id: 19
-      name: end_comments
-      label: end_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: end_comments
-      label: end_comments_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: end_comments
-      label: end_comments_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: end_comments
-      label: end_comments_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: end_comments
-      label: end_comments_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: end_comments
-      label: end_comments_6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: end_comments
-      label: end_comments_7
-      hint: null
+      name: final_comments
+      label: Final Comments
+      hint: Any other feedback you want to share before you submit.
       type: text
       options: []
       required: false

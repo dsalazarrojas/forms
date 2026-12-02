@@ -1,204 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: data_transformation_progress_survey
+    title: Data Transformation Progress Survey
     pages:
     - id: 1
-      name: project_progress
-      label: Project Progress
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: Enter the name of the data transformation project you are reporting on.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: respondent_role
+      label: Your Role on the Project
+      hint: Select the role that best describes your involvement.
       type: select_one
       options:
-      - Very good
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 2
-      name: project_milestones
-      label: Project Milestones
-      hint: null
-      type: select_multiple
-      options:
-      - Completed
-      - Not yet
-      - Delayed
-      - Cancelled
+      - Project Lead
+      - Team Member
+      - Business Stakeholder
+      - Other
       required: true
     - id: 3
-      name: project_adoption
-      label: Project Adoption
-      hint: null
+      name: overall_progress
+      label: Overall Progress
+      hint: Select the option that best describes the project's progress right now.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - On track
+      - Slightly behind
+      - Significantly behind
+      - Completed
+      - Not started
+      required: true
     - id: 4
-      name: project_adoption_level
-      label: Project Adoption Level
-      hint: null
+      name: milestones_completed
+      label: Completed Milestones
+      hint: Select every milestone your project has completed so far.
+      type: select_multiple
+      options:
+      - Data assessment
+      - Data migration
+      - Data quality cleanup
+      - Staff training and rollout
+      - Post-launch review
+      required: false
+    - id: 5
+      name: adoption_level
+      label: Adoption Level
+      hint: Select how widely the transformed data or tools have been adopted.
       type: select_one
       options:
       - High
       - Medium
       - Low
-      required: true
-    - id: 5
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
+      - Not yet rolled out
       required: true
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
+      name: adoption_barriers
+      label: Adoption Barriers
+      hint: Select any barriers that are slowing adoption of the new data or tools.
+      type: select_multiple
+      options:
+      - Limited staff training
+      - Unclear ownership
+      - Data quality issues
+      - Insufficient budget
+      - Low stakeholder buy-in
+      - None
+      required: false
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
+      name: progress_summary
+      label: Progress Summary
+      hint: Summarize what the project has achieved so far and what still remains.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: date_completed
-      label: Date Completed
-      hint: null
-      type: date
+      name: blockers
+      label: Blockers or Risks
+      hint: Describe any blockers or risks that could delay the project.
+      type: text
       options: []
       required: false
     - id: 9
-      name: time_completed
-      label: Time Completed
-      hint: null
-      type: time
+      name: support_needed
+      label: Support Needed
+      hint: Describe any help the transformation office or leadership can provide.
+      type: text
       options: []
       required: false
     - id: 10
-      name: time_zone
-      label: Time Zone
-      hint: null
-      type: select_one
-      options:
-      - EST
-      - PST
+      name: next_steps
+      label: Next Steps
+      hint: List the main next steps planned for the coming period.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Completed
-      - Cancelled
-      required: true
-    - id: 13
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: project_name
-      label: Project Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: project_description
-      label: Project Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: project_start_date
-      label: Project Start Date
-      hint: null
+      name: target_date
+      label: Target Completion Date
+      hint: Select the date the project is expected to complete, if one is set.
       type: date
       options: []
-      required: false
-    - id: 17
-      name: project_end_date
-      label: Project End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: project_start_time
-      label: Project Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: project_end_time
-      label: Project End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: total_hours
-      label: Total Hours
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: project_category
-      label: Project Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: project_tags
-      label: Project Tags
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: project_priority
-      label: Project Priority
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 25
-      name: project_urgency
-      label: Project Urgency
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
       required: false

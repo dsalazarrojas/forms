@@ -1,201 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: Gala Attendance Form
+    title: Gala Attendance RSVP Form
     pages:
     - id: 1
-      name: guest_registration
-      label: Guest Registration
-      hint: null
+      name: guest_name
+      label: Guest Full Name
+      hint: Enter the full name of the person submitting this RSVP.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: guest_info
-      label: Guest Info
-      hint: null
+      name: guest_email
+      label: Email
+      hint: Enter an email address where your RSVP confirmation will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: guest_phone
+      label: Phone
+      hint: Enter a phone number in case the organizers need to reach you.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: registration_status
-      label: Registration Status
-      hint: null
-      type: select_one
-      options:
-      - Registered
-      - Unregistered
-      - Cancelled
       required: false
     - id: 4
-      name: attendance_date
-      label: Attendance Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: attendance_confirmation
+      label: Will You Attend?
+      hint: Let the organizers know whether you will be attending the gala.
+      type: select_one
+      options:
+      - Yes, I Will Attend
+      - No, I Cannot Attend
+      required: true
     - id: 5
-      name: attendance_time
-      label: Attendance Time
-      hint: null
-      type: time
+      name: party_size
+      label: Number in Your Party
+      hint: Enter the total number of people attending, including yourself.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: party_names
+      label: Guest Names
+      hint: Enter the names of the other guests in your party, if more than one is attending.
+      type: text
       options: []
       required: false
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: meal_preference
+      label: Meal Preference
+      hint: Select the meal preference for each seat in your party. Choose Other and note details if needed.
+      type: select_one
+      options:
+      - Standard
+      - Vegetarian
+      - Vegan
+      - Gluten-Free
+      - Other
+      required: true
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: dietary_notes
+      label: Dietary or Allergy Notes
+      hint: Describe any allergies or special dietary needs so the caterer can be informed. This flags your needs but does not guarantee allergen-free meals.
+      type: text
       options: []
       required: false
     - id: 9
-      name: event_id
-      label: Event ID
-      hint: null
-      type: number
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Note any accessibility requirements, such as wheelchair access, hearing assistance, or a step-free entrance.
+      type: text
       options: []
       required: false
     - id: 10
-      name: guest_count
-      label: Guest Count
-      hint: null
-      type: number
+      name: seating_request
+      label: Seating or Table Request
+      hint: If you would like to be seated with a specific table or party, enter the details here.
+      type: text
       options: []
       required: false
     - id: 11
-      name: registration_type
-      label: Registration Type
-      hint: null
-      type: select_multiple
+      name: payment_method
+      label: Ticket Payment Method
+      hint: Select how the ticket will be paid. Payment details are handled outside this form.
+      type: select_one
       options:
-      - Online
-      - Offline
-      - In-person
+      - Prepaid Online
+      - Pay at Event
+      - Cash
+      - Bank Transfer
+      - Not Applicable
       required: false
     - id: 12
-      name: attendance_status
-      label: Attendance Status
-      hint: null
-      type: select_one
-      options:
-      - Confirmed
-      - Pending
-      - Cancelled
+      name: special_requests
+      label: Special Requests
+      hint: Add any other requests, such as a specific table location or late arrival.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: details_accuracy
+      label: Details Accuracy Confirmation
+      hint: Confirm that the party and dietary details you provided are accurate.
+      type: select_one
+      options:
+      - Yes, My Details Are Accurate
+      - No, I Need to Review
+      required: true
     - id: 14
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: event_info
-      label: Event Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - Paid
-      - Unpaid
-      - Partially Paid
-      required: false
-    - id: 17
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Cash
-      - Credit Card
-      - Bank Transfer
-      required: false
-    - id: 18
-      name: event_id_2
-      label: Event ID 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: event_name
-      label: Event Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: event_description
-      label: Event Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_one
-      options:
-      - Gala
-      - Conference
-      - Workshop
-      required: false
-    - id: 22
-      name: event_location
-      label: Event Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: event_date
-      label: Event Date
-      hint: null
+      name: rsvp_date
+      label: RSVP Date
+      hint: Enter today's date.
       type: date
       options: []
-      required: false
-    - id: 24
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: event_status
-      label: Event Status
-      hint: null
-      type: select_one
-      options:
-      - Confirmed
-      - Confirmed with Changes
-      - Not Confirmed
-      required: false
+      required: true

@@ -1,47 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: summer_art_camp_registration_form
+    title: Summer Art Camp Registration
     pages:
     - id: 1
-      name: summer_art_camp_registration_form
-      label: summer_art_camp_registration_form
-      hint: null
+      name: camper_full_name
+      label: Camper's Full Name
+      hint: Your child's full name as it should appear on the class roster and artwork
+        display cards.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: date
-      label: date
-      hint: null
+      name: camper_date_of_birth
+      label: Camper's Date Of Birth
+      hint: Used to group campers into age-appropriate studios and projects.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time
-      label: time
-      hint: null
-      type: time
+      required: true
+    - id: 3
+      name: parent_guardian_name
+      label: Parent Or Guardian Name
+      hint: The adult completing this registration who we will contact about schedules
+        and pickup.
+      type: text
       options: []
+      required: true
+    - id: 4
+      name: email_address
+      label: Email Address
+      hint: Where we will send your confirmation, the supply list, and Friday art-show
+        details.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: contact_phone_number
+      label: Contact Phone Number
+      hint: The best number to reach you at during camp hours.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: session_week_start_date
+      label: Session Week Start Date
+      hint: The Monday of the camp week your child will attend. Each week covers different
+        projects, so pick carefully.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: allergies_or_accommodations
+      label: Allergies Or Accommodations
+      hint: Anything instructors should know, including sensitivities to paints, clays,
+        solvents, or snack allergens. Write None if there is nothing to share.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: emergency_contact_name_and_phone
+      label: Emergency Contact Name And Phone
+      hint: An adult other than the signing parent who is reachable during camp hours
+        and authorized to pick up your child.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: media_release_consent
+      label: Photo And Media Release Consent?
+      hint: May we photograph your child's campwork and share it in our newsletter
+        or social media? You can change your answer any week.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false

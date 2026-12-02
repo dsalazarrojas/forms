@@ -1,49 +1,64 @@
-# hospice_medical_equipment_order_form - Help Guide
+# Hospice Medical Equipment Order Form
+
 ## Purpose
-The hospice medical equipment order form is used to document and manage the ordering and delivery of medical equipment for patients in hospice care.
 
-## How To Complete This Form
+This form is used by hospice staff, caregivers, and clinicians to request the ordering and delivery of medical equipment for a patient in hospice care. It is intended for anyone involved in the patient's care team who needs to arrange equipment such as a hospital bed, oxygen concentrator, wheelchair, or lift. The form collects the requestor's contact details, patient identification, the equipment needed, delivery arrangements, and optional billing and clinical notes.
 
-To complete this form, follow these steps:
+## How to Complete the Form
 
-1. Provide the patient's medical history in the Medical History field.
-2. Enter the contact name, email, and phone number in the Contact Name, Contact Email, and Contact Phone fields.
-3. Enter the patient's name in the Patient Name field.
-4. Select whether medical equipment is required in the Medical Equipment field.
-5. Enter the quantity of equipment needed in the Equipment Quantity field.
-6. Enter the date and time for the delivery in the Delivery Date and Delivery Time fields.
-7. Enter the delivery address and contact information in the Delivery Address and Delivery Contact fields.
-8. Select the payment terms and status in the Payment Terms and Payment Status fields.
-9. Select the payment method in the Payment Method field.
-10. Enter any additional comments or instructions in the Order Comments and Special Instructions fields.
-11. Enter the billing contact's address, phone number, and email in the Billing Address, Billing Phone, and Billing Email fields.
-12. Enter the status of the order and the date it was placed in the Order Status and Order Date fields.
+Complete the fields in the order shown. Fields marked with an asterisk are required. Have the patient's information and the equipment list ready before you start. For emergency equipment needs, call the equipment provider directly in addition to submitting this form.
 
-## Field-by-Field Explanation
+### Requestor Name
+Required. Enter the name of the person placing this order.
 
-* **Medical History**: Enter the patient's medical history, including any relevant medical conditions, allergies, or other health information.
-* **Contact Name**: Enter the name of the person to contact for further information or questions.
-* **Contact Email**: Enter the email address of the person to contact for further information or questions.
-* **Contact Phone**: Enter the phone number of the person to contact for further information or questions. (Note: This field is optional, but it may be required by your organization.)
-* **Patient Name**: Enter the name of the patient.
-* **Medical Equipment**: Select whether medical equipment is required for the patient.
-* **Equipment Quantity**: Enter the number of items of equipment required.
-* **Delivery Date**: Enter the date when the equipment is to be delivered.
-* **Delivery Time**: Enter the time when the equipment is to be delivered.
-* **Delivery Address**: Enter the address where the equipment will be delivered.
-* **Delivery Contact**: Enter the contact information for the person or organization delivering the equipment.
-* **Payment Terms**: Select the payment terms for the order.
-* **Payment Status**: Select the payment status of the order.
-* **Payment Method**: Enter the method of payment for the order.
-* **Order Comments**: Enter any additional comments or instructions for the order.
-* **Billing Address**: Enter the address for billing purposes.
-* **Billing Phone**: Enter the phone number for billing purposes.
-* **Billing Email**: Enter the email address for billing purposes. (Note: This field is optional.)
-* **Order Status**: Enter the status of the order.
-* **Order Date**: Enter the date when the order was placed.
-* **Assigned Tool**: Enter the name of the tool or equipment ordered.
-* **Special Instructions**: Enter any special instructions for the order.
-* **Delivery Instructions**: Enter any special delivery instructions.
-* **Medical Notes**: Enter any medical notes or instructions.
-* **Delivery Contact**: Enter the contact information for the person or organization delivering the equipment.
-* **Order Comments**: Enter any additional comments or instructions for the order. (Note: This field is optional.)
+### Requestor Email
+Required. Order and delivery updates are sent to this address. Double-check the spelling.
+
+### Requestor Phone
+Optional. Add a phone number only if you are comfortable being called about this order.
+
+### Patient Name
+Required. Enter the full name of the patient the equipment is for, exactly as it appears on their hospice record.
+
+### Patient Date of Birth
+Required. Selecting the patient's date of birth helps the equipment provider match the order to the correct record.
+
+### Equipment Needed
+Required. Select every item required. If an item is not listed, select "Other" and describe it in the Order Comments field.
+
+### Total Quantity
+Optional. Enter the number of items needed in numbers only (for example, 2). If the quantity is not known yet, leave it blank.
+
+### Reason for Order
+Optional. A short explanation of why the equipment is needed. This helps the provider prioritize and configure the order.
+
+### Order Urgency
+Required. Routine, Urgent, or Emergency. Remember that an emergency need must also be communicated by phone so it is not delayed waiting for form processing.
+
+### Delivery Date and Delivery Time
+Required. Select when the equipment should be delivered. Confirm the address will be staffed at the chosen time.
+
+### Delivery Address
+Required. Enter the complete delivery address, including any unit or room number.
+
+### Delivery Contact
+Optional. Provide the name and phone number of the person who will receive and accept the equipment.
+
+### Delivery Instructions
+Optional. Include anything the delivery team needs to know, such as entry codes, parking, or how to reach the room.
+
+### Billing Coverage
+Optional. Select how the equipment will be billed (Medicare, Medicaid, private insurance, hospice agency, or private pay). This routing helps the billing team, but it does not guarantee coverage.
+
+### Medical Notes
+Optional. Add clinical notes relevant to setting up or using the equipment. Keep notes clinical and factual.
+
+### Order Comments
+Optional. Add any other information the order team should know.
+
+## Before Publishing
+
+- Submitting this form requests equipment; it is not itself a medical order or prescription. Confirm your organization's process for clinical approval and for items that require a physician's order (for example, oxygen equipment) before the order is fulfilled.
+- The form does not certify medical need or insurance coverage. Coverage decisions (Medicare, Medicaid, private insurance) are made by the payer, so do not describe the form as a guarantee of coverage.
+- The form collects protected health information (patient name, date of birth, medical notes). Verify access controls, retention, and who may see completed orders, and ensure the form is only published where only authorized hospice staff can submit.
+- Confirm delivery schedules, equipment availability, and your service area before going live so the promised delivery dates can actually be met.

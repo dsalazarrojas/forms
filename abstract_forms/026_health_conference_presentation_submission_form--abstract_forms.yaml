@@ -1,125 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: health_conference_presentation_submission_form
+    title: Health Conference Presentation Submission Form
     pages:
     - id: 1
-      name: abstract_form
-      label: Abstract Form
-      hint: null
+      name: presentation_title
+      label: Presentation Title
+      hint: Enter the full title as you want it listed in the program (max 150 characters).
       type: text
       options: []
       required: true
     - id: 2
-      name: author_info
-      label: Authors Info
-      hint: null
-      type: select_multiple
+      name: presentation_type
+      label: Presentation Type
+      hint: Choose the format you are submitting for.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Oral Presentation
+      - Poster Presentation
+      - Panel Discussion
+      - Workshop or Skills Lab
+      - Either Oral or Poster — Organizers May Assign
+      required: true
     - id: 3
-      name: session_title
-      label: Session Title
-      hint: null
+      name: abstract_text
+      label: Abstract
+      hint: Paste your abstract of 250–350 words. Do not include author names here to keep review blind.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: session_description
-      label: Session Description
-      hint: null
+      name: keywords
+      label: Keywords
+      hint: Enter 3–5 keywords separated by commas (e.g., community health, prevention, data).
       type: text
       options: []
       required: false
     - id: 5
-      name: authors
-      label: Authors
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: presenting_author
+      label: Presenting Author Full Name
+      hint: Name of the person who will present if accepted.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: email
-      label: Email
-      hint: null
+      name: presenting_email
+      label: Presenting Author Email
+      hint: Enter the email for all submission correspondence.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
+      name: presenting_phone
+      label: Presenting Author Phone
+      hint: Include country code if outside the host country; used only if email fails.
       type: text
       options: []
       required: false
     - id: 8
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: co_authors
+      label: Co-Authors and Affiliations
+      hint: List each co-author with affiliation and city, one per line. Write None if sole author.
+      type: text
       options: []
       required: false
     - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: file_upload
-      label: File Upload
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: file
-      label: File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: session_presentation_purpose
-      label: Session Presentation Purpose
-      hint: null
+      name: session_duration
+      label: Requested Session Duration
+      hint: Select your preferred length. Final assignment is at organizers' discretion.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 15 Minutes (Brief Talk)
+      - 30 Minutes (Standard)
+      - 60 Minutes (Workshop)
+      - 90 Minutes (Extended Workshop)
+      required: true
+    - id: 10
+      name: target_audience
+      label: Target Audience Level
+      hint: Choose the level that best matches your content.
+      type: select_one
+      options:
+      - General Audience
+      - Students and Trainees
+      - Clinical Practitioners
+      - Researchers and Academics
+      - Policymakers and Administrators
+      required: true
+    - id: 11
+      name: prior_presentation
+      label: Has This Work Been Presented Elsewhere?
+      hint: Select the statement that applies. Disclosure helps avoid duplicate programming.
+      type: select_one
+      options:
+      - No — Original Submission
+      - Yes — Presented Locally With New Data
+      - Yes — Presented at Another Conference
+      - Under Review Elsewhere
+      required: true
+    - id: 12
+      name: supporting_file_link
+      label: Supporting File Link (Optional)
+      hint: If you have a draft poster, slides, or data supplement, paste a shareable link. Leave blank if none.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: abstract
-      label: Abstract
-      hint: null
+      name: conflict_disclosure
+      label: Conflict of Interest Disclosure
+      hint: Briefly disclose any relevant financial or organizational relationships, or write None.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: session_presentation_duration
-      label: Session Presentation Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: session_location
-      label: Session Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: session_level
-      label: Session Level
-      hint: null
-      type: select_multiple
+      name: agreement
+      label: Submission Agreement
+      hint: Confirm you have read the guidelines and agree to present if accepted.
+      type: select_one
       options:
-      - High
-      - Low
-      required: false
+      - I Confirm and Agree to Present if Accepted
+      required: true

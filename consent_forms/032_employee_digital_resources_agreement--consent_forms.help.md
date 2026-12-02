@@ -1,67 +1,36 @@
-# employee_digital_resources_agreement - Help Guide
+# Employee Digital Resources and Equipment Agreement - Help Guide
+
 ## Purpose
-The "employee_digital_resources_agreement" form is used to request and manage digital resources for employees.
+Employees use this form to request company digital resources — software licenses, system accounts, or equipment such as laptops — and to accept the policies that govern their use. It records who is requesting what, how long they need it, and which manager approves the assignment. IT uses the completed form to provision access and to know when access should later be removed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select your company name from the list of available options.
-2. Choose the roles that apply to you from the list of available options.
-3. If you have a device, select the type of device you are requesting (e.g., laptop, smartphone, or tablet).
-4. Enter your device ID (if you are requesting a device).
-5. Enter the start date when you will begin using the device.
-6. Enter the end date when you will finish using the device.
-7. Enter the name of the resource that will be assigned to you (e.g., an IT specialist).
-8. Indicate how many prophets will use the resource (not applicable for all users, but for some specific resources).
-9. Select the location where you will be using the device (e.g., HQ or Branch Office).
-10. Select the team you belong to (e.g., Alpha Team or Beta Team).
-11. Add any additional notes or comments about the device and its usage.
-12. Enter your email address so that we can contact you about your device assignment.
-13. Enter your phone number (if you have one).
-14. Enter the name and phone number of your direct manager.
+1. Identify yourself: company unit, role, full name, and work contact details.
+2. Describe the request: device type and asset tag if applicable, the resource needed, and any shared user count.
+3. Set the access window with a start date, plus an end date unless the assignment is permanent.
+4. Name your approving manager and answer the acceptable use agreement question.
+5. Add notes for anything IT should know, then submit for approval.
 
 ## Field-by-Field Explanation
-### 1. **Company Name**
-* (`company`, `select_one`, required): Select your company name from the list of available options.
+* **Company or Business Unit** (`company`, select_one): Which part of the organization you work for.
+* **Your Role** (`role`, select_multiple): All roles that apply to you, used to check entitlements.
+* **Employee Full Name** (`employee_name`, text): Your name as it appears in HR records.
+* **Work Email Address** (`email`, email): Where confirmations and credentials are sent.
+* **Phone Number** (`phone`, text): Optional contact number for IT questions.
+* **Device Type** (`device_type`, select_one): Laptop, smartphone, or tablet, if equipment is requested.
+* **Device Asset Tag** (`device_id`, text): Asset tag or serial number of hardware already in your possession.
+* **Access Start Date** (`start_date`, date): First day you need the resource.
+* **Access End Date** (`end_date`, date): Last day of use; blank means permanent until revoked.
+* **Resource Requested** (`assigned_resource`, text): The specific license, account, or equipment you need.
+* **Shared User Count** (`resource_uses_prophets`, number): Total people who will share the resource; enter 1 for solo use.
+* **Work Location** (`location`, select_one): HQ, branch office, or remote.
+* **Team** (`team`, select_one): Team the assignment is reported under.
+* **Manager's Name** (`manager_name`, text): The manager who approves this request.
+* **Manager's Phone** (`manager_phone`, text): Optional fast path for approval questions.
+* **Acceptable Use Agreement** (`policy_agreement`, select_one): Whether you accept the IT acceptable use and data protection policy.
+* **Additional Notes** (`notes`, text): Required software, accessibility needs, or other context.
 
-### 2. **Role**
-* (`role`, `select_multiple`, required): Choose the roles that apply to you from the list of available options.
-
-### 3. **Device Type**
-* (`device_type`, `select_one`, optional): If you have a device, select the type of device you are requesting (e.g., laptop, smartphone, or tablet).
-
-### 4. **Device ID**
-* (`device_id`, `text`, optional): Enter your device ID (if you are requesting a device).
-
-### 5. **Start Date**
-* (`start_date`, `date`, required): Enter the date when you will begin using the device.
-
-### 6. **End Date**
-* (`end_date`, `date`, required): Enter the date when you will finish using the device.
-
-### 7. **Assigned Resource**
-* (`assigned_resource`, `text`, required): Enter the name of the resource that will be assigned to you (e.g., an IT specialist).
-
-### 8. **Resource Uses Prophets**
-* (`resource_uses_prophets`, `number`, optional): Indicate how many prophets will use the resource (not applicable for all users, but for some specific resources).
-
-### 9. **Location**
-* (`location`, `select_one`, optional): Select the location where you will be using the device (e.g., HQ or Branch Office).
-
-### 10. **Team**
-* (`team`, `select_one`, optional): Select the team you belong to (e.g., Alpha Team or Beta Team).
-
-### 11. **Notes**
-* (`notes`, `note`, optional): Add any additional notes or comments about the device and its usage.
-
-### 12. **Email**
-* (`email`, `email`, required): Enter your email address so that we can contact you about your device assignment.
-
-### 13. **Phone**
-* (`phone`, `text`, optional): Enter your phone number (if you have one).
-
-### 14. **Manager's Name**
-* (`manager_name`, `text`, required): Enter the name of your direct manager.
-
-### 15. **Manager's Phone**
-* (`manager_phone`, `text`, optional): Enter your manager's phone number (if you have it).
+## Before publishing
+- Link or attach the current acceptable use and data protection policies so employees can read them before agreeing; signing this form does not replace reading the underlying policies.
+- Update the company, team, and location lists to match your actual org structure each year.
+- If personal devices are allowed, pair this form with mobile device management enrollment — completing the form does not secure or configure any device by itself.
+- Use the Access End Date to trigger offboarding reviews, and have HR or counsel confirm the agreement wording meets local employment law requirements.

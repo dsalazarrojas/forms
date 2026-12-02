@@ -1,109 +1,159 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: logo_design_form
+    title: Logo Design Order Form
     pages:
     - id: 1
-      name: client_name
-      label: Client Name
-      hint: Client's business name
+      name: business_name
+      label: Business Name
+      hint: Enter the name of the business the logo is being designed for.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: tagline
+      label: Tagline
+      hint: Enter a short tagline or slogan to include with the logo, if any.
       type: text
       options: []
       required: false
-    - id: 2
-      name: logo_type
-      label: Logo Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 3
-      name: logo_size
-      label: Logo Size
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: client_name
+      label: Client Name
+      hint: Enter your full name as the client placing this order.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: logo_color
-      label: Logo Color
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: contact_email
+      label: Contact Email
+      hint: Enter your email address for project updates and delivery.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: logo_description
-      label: Logo Description
-      hint: Description of the logo
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where you can be reached.
       type: text
       options: []
       required: false
     - id: 6
-      name: logo_image
-      label: Logo Image
-      hint: Upload a logo image
-      type: text
-      options: []
-      required: false
+      name: logo_type
+      label: Logo Style
+      hint: Select the type of logo you are looking for.
+      type: select_one
+      options:
+      - Wordmark (text-based)
+      - Lettermark (initials)
+      - Pictorial Mark (symbol)
+      - Abstract Mark
+      - Mascot
+      - Combination Mark
+      - Not sure - recommend one
+      required: true
     - id: 7
-      name: logo_url
-      label: Logo URL
-      hint: URL of the logo
-      type: text
-      options: []
-      required: false
+      name: design_style
+      label: Design Style
+      hint: Select the overall style you want the designer to aim for.
+      type: select_one
+      options:
+      - Modern and Minimal
+      - Classic and Elegant
+      - Bold and Playful
+      - Tech and Futuristic
+      - Rustic and Organic
+      - Other
+      required: true
     - id: 8
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
+      name: color_preference
+      label: Color Preference
+      hint: Select the colors or feel you prefer. Pick one, or choose Other to describe your own palette.
+      type: select_one
+      options:
+      - Single Color / Black
+      - Two-Color
+      - Full Color
+      - Bright and Vibrant
+      - Neutral and Muted
+      - Match Existing Brand Colors
+      - Other
       required: true
     - id: 9
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: logo_description
+      label: Logo Description
+      hint: Describe your vision, including any symbols, imagery, or ideas the designer should explore.
       type: text
       options: []
       required: true
     - id: 10
-      name: contact_name
-      label: Contact Name
-      hint: null
+      name: reference_url
+      label: Reference Link
+      hint: Paste a URL of a logo or style you like for inspiration, if you have one.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
-      options: []
+      name: deliverable_formats
+      label: Deliverable Formats
+      hint: Select the file formats you need delivered.
+      type: select_multiple
+      options:
+      - Vector (AI, EPS, SVG)
+      - PNG with Transparent Background
+      - Print-Ready (PDF, CMYK)
+      - Social Media Sizes
+      - Other
       required: true
     - id: 12
-      name: message
-      label: Message
-      hint: Additional message
-      type: text
-      options: []
-      required: false
+      name: revision_count
+      label: Number of Revisions
+      hint: Select how many rounds of revisions your package includes.
+      type: select_one
+      options:
+      - 1 Revision
+      - 2 Revisions
+      - 3 Revisions
+      - Unlimited for This Project
+      required: true
     - id: 13
-      name: business_name
-      label: Business Name
-      hint: Client's business name
-      type: text
+      name: target_date
+      label: Target Delivery Date
+      hint: Select the date you would like the logo delivered.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 14
-      name: tagline
-      label: Tagline
-      hint: Short tagline for the logo
+      name: budget
+      label: Budget
+      hint: Enter your budget range for this project so we can confirm scope.
       type: text
       options: []
       required: false
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other requirements, deadlines, or context for the designer.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: order_confirmation
+      label: Order Confirmation
+      hint: Confirm the details of this order are correct before submitting.
+      type: select_one
+      options:
+      - I confirm the details of this order are correct
+      - I want to review and edit my order details
+      required: true

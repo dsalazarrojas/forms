@@ -1,24 +1,26 @@
-# crisis_communication_form - Help Guide
-## Purpose
-The crisis communication form is used for internal reporting and documentation of emergency situations within the organization.
+# Crisis Communication Report
 
-## How To Complete This Form
-1. Fill out the form completely and accurately, including all required and optional fields.
-2. Review each field carefully to ensure you are providing the correct information.
-3. Save the form before submitting it to your supervisor or emergency response team.
+## Purpose
+This form documents a crisis or emergency so the response team can coordinate communication quickly and consistently. It is used by staff, supervisors, and response coordinators who first detect or manage an incident. It collects the type and location of the event, when it occurred, who is reporting, which teams are involved, a summary of the situation, and the primary contact and notification status.
+
+## How to Complete This Form
+1. Select the emergency type, enter a short incident title, date, and precise location, and provide your name and role.
+2. Select all teams involved in the response and write a concise situation summary covering what happened, impact, and current status.
+3. Provide the emergency contact's name and preferred method, phone and email, and indicate which audiences have already been notified before submitting to the response coordinator.
 
 ## Field-by-Field Explanation
-* **Emergency Status** (`emergency_status`, text, required/optional): Describe the current emergency status, e.g., "On-site" or "Remote".
-* **Contact Information** (`contact_info`, text, required/optional): Enter the name and title of the person to contact in case of an emergency.
-* **Incident Date** (`incident_date`, date, required/optional): Enter the date of the incident.
-* **Team Involved** (`team_involved`, select_multiple, required/optional): Select all teams or departments that are involved in the emergency response.
-* **Emergency Contact Name** (`emergency_contact_name`, text, required/optional): Enter the name of the contact person for the emergency response team.
-* **Contact Method** (`contact_method`, select_one, required/optional): Select the method of contact, e.g., "Phone" or "Email".
-* **Select One Option** (`select_one_option`, text, required/optional): Enter the specific contact method option, e.g., "Phone Number" or "Email Address".
-* **Contact Number** (`contact_number`, text, required/optional): Enter the phone number of the contact person.
-* **Contact Email** (`contact_email`, email, required/optional): Enter the email address of the contact person.
+- **Emergency Type** (select one, required): Category such as safety, fire, security, operational, reputational, or other.
+- **Incident Title** (text, required): Short identifier for this crisis.
+- **Incident Date and Time** (date, required): When the incident occurred or was first detected.
+- **Location** (text, required): Building, site, or area affected.
+- **Reported By** (text, required): Your full name and role.
+- **Teams Involved** (select multiple, optional): All departments in the response.
+- **Situation Summary** (text, required): 3–5 sentences on what happened, impact, and status.
+- **Emergency Contact Name** (text, required): Primary coordinator for this incident.
+- **Preferred Contact Method** (select one, required): How to reach the coordinator first.
+- **Contact Phone Number** (text, required): Direct phone for the coordinator.
+- **Contact Email** (email, optional): Email for the coordinator.
+- **Audiences Already Notified** (select multiple, optional): Groups already informed or not yet notified.
 
-## Tips
-* Double-check the form before submitting it to ensure accuracy and completeness.
-* If you are unsure about any field, ask your supervisor or emergency response team for guidance.
-* Keep the form up-to-date and accurate to ensure timely and effective emergency response.
+## Before Publishing
+This form supports internal coordination; it does not replace emergency services — instruct staff to call local emergency numbers first when there is immediate danger. Restrict access to crisis submissions to the response and leadership team, avoid collecting sensitive personal health details beyond what is needed for coordination, and define how long crisis reports are retained. Review the published workflow with communications and legal so public statements are approved through the correct channel, and ensure the emergency contacts listed in the form are actually monitored during and outside business hours.

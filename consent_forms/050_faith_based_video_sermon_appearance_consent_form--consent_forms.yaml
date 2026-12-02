@@ -1,246 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: faith_based_video_sermon_appearance_consent_form
+    title: Faith-Based Video Sermon Appearance Consent Form
     pages:
     - id: 1
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: recording_format
+      label: Recording Format
+      hint: Which kind of service your appearance will be captured in.
       type: select_one
       options:
-      - Video
-      - Live
-      - Both
+      - Pre-recorded video sermon
+      - Live-streamed service
+      - Both pre-recorded and live
       required: true
     - id: 2
-      name: contact_details2
-      label: Email
-      hint: null
-      type: email
+      name: full_name
+      label: Full Name
+      hint: Your name as it may appear in credits or on-screen captions.
+      type: text
       options: []
       required: true
     - id: 3
-      name: contact_details3
-      label: Phone
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Used to send you links when your recording is published.
+      type: email
       options: []
       required: true
     - id: 4
-      name: contact_details4
-      label: Address
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: For the media team to reach you about scheduling or retakes.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: mailing_address
+      label: Mailing Address
+      hint: Only needed if you request a printed copy of this release.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: distribution_channels
+      label: Distribution Channels Approved
+      hint: Tick every place your recording may be shared; leave blank to decline all distribution.
+      type: select_multiple
+      options:
+      - Church website
+      - YouTube channel
+      - Podcast audio
+      - Social media pages
+      required: false
+    - id: 7
+      name: likeness_and_name_uses
+      label: Name and Likeness Uses Approved
+      hint: Tick every way your name or image may appear alongside the recording.
+      type: select_multiple
+      options:
+      - Show my name on screen
+      - Use my photo in thumbnails
+      - Share short excerpt clips
+      - Keep the full recording in the media archive
+      required: false
+    - id: 8
+      name: editing_approval
+      label: Editing Approval
+      hint: Choose whether you want to review edited footage before it is published.
+      type: select_one
+      options:
+      - I want to review edits before publication
+      - The media team may edit without further approval
+      required: false
+    - id: 9
+      name: participant_signature
+      label: Signature (Type Your Full Name)
+      hint: Typing your full name confirms you agree to the uses you selected above.
       type: text
       options: []
       required: true
-    - id: 5
-      name: contact_details5
-      label: Recording Type
-      hint: null
-      type: select_one
-      options:
-      - Video
-      - Live
-      - Both
-      required: true
-    - id: 6
-      name: contact_details6
-      label: Recording Type 2
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: true
-    - id: 7
-      name: contact_details7
-      label: Recording Type 3
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 8
-      name: contact_details8
-      label: recording_type_4
-      hint: null
-      type: select_one
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 9
-      name: contact_details9
-      label: recording_type_5
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
     - id: 10
-      name: contact_details10
-      label: recording_type_6
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 11
-      name: contact_details11
-      label: recording_type_7
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 12
-      name: contact_details12
-      label: recording_type_8
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 13
-      name: contact_details13
-      label: recording_type_9
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 14
-      name: contact_details14
-      label: recording_type_10
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 15
-      name: contact_details15
-      label: recording_type_11
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 16
-      name: contact_details16
-      label: recording_type_12
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 17
-      name: contact_details17
-      label: recording_type_13
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 18
-      name: contact_details18
-      label: recording_type_14
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 19
-      name: contact_details19
-      label: recording_type_15
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 20
-      name: contact_details20
-      label: recording_type_16
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 21
-      name: contact_details21
-      label: recording_type_17
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 22
-      name: contact_details22
-      label: recording_type_18
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 23
-      name: contact_details23
-      label: recording_type_19
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 24
-      name: contact_details24
-      label: recording_type_20
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
-      required: false
-    - id: 25
-      name: contact_details25
-      label: recording_type_21
-      hint: null
-      type: select_multiple
-      options:
-      - Video
-      - Live
-      - Both
+      name: signature_date
+      label: Signature Date
+      hint: The date you completed this consent.
+      type: date
+      options: []
       required: false

@@ -4,23 +4,115 @@ inputSchema:
     title: Retail Renewable Energy Adoption Application
     pages:
     - id: 1
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: contact_first_name
+      label: First Name
+      hint: Your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: business_details
-      label: Business Details
-      hint: null
+      name: contact_last_name
+      label: Last Name
+      hint: Your last name.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_email
+      label: Email
+      hint: Your email address for follow-up.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: contact_phone
+      label: Phone
+      hint: A phone number where you can be reached.
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 5
+      name: role
+      label: Your Role
+      hint: Your role within the business, such as owner or manager.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: business_name
+      label: Business Name
+      hint: The name of the retail business.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: business_address
+      label: Business Address
+      hint: The street address of the business.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: business_city
+      label: City
+      hint: The city where the business is located.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: business_state
+      label: State
+      hint: The state or province where the business is located.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: business_zip
+      label: Zip Code
+      hint: The postal code of the business location.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: business_type
+      label: Business Type
+      hint: The type of business you operate.
+      type: select_one
+      options:
+      - Retail
+      - Wholesale
+      - Restaurant
+      - Non Profit
+      - School
+      - Government
+      - Manufacturing
+      - Other
+      required: true
+    - id: 12
+      name: business_nature
+      label: Business Nature
+      hint: A short description of what the business does.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: business_employees
+      label: Number of Employees
+      hint: Approximate number of employees, if relevant.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: website
+      label: Business Website
+      hint: Your business website, if you have one.
+      type: text
+      options: []
+      required: false
+    - id: 15
       name: motivations
       label: Motivations
-      hint: null
+      hint: Select all reasons your business is interested in renewable energy.
       type: select_multiple
       options:
       - Energy Efficiency
@@ -28,168 +120,12 @@ inputSchema:
       - Sustainability
       - Government Incentives
       - Community Expectations
-      - Other (please specify)
-      required: false
-    - id: 4
-      name: contact_email
-      label: Email
-      hint: Enter your email address
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: contact_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: business_name
-      label: Business Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: business_address
-      label: Business Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: business_zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: business_city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: business_state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: contact_first_name
-      label: First Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: contact_last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: role
-      label: Role
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: title
-      label: Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: phone_extension
-      label: Phone Ext.
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: phone_area
-      label: Area Code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_fax
-      label: Fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: contact_website
-      label: Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: business_nature
-      label: Business Nature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: business_employees
-      label: Employees
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: business_owners
-      label: Owners
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: business_type
-      label: Type
-      hint: null
-      type: select_one
-      options:
-      - Retail
-      - Wholesale
       - Other
-      - Non Profit
-      - Government
-      - School
-      - Restaurant
-      - Manufacturing
-      - Other (please specify)
       required: true
+    - id: 16
+      name: additional_info
+      label: Additional Information
+      hint: Anything else that will help us understand your needs.
+      type: note
+      options: []
+      required: false

@@ -1,65 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: utility_consumption_dashboard_consent_form
+    title: Utility Usage Dashboard Access Consent Form
     pages:
     - id: 1
       name: resident_permission
-      label: Resident Permission
-      hint: null
+      label: Dashboard Access
+      hint: Choose whether you allow your utility usage to appear on the resident dashboard.
       type: select_one
       options:
-      - Utility Consumption Dashboard
-      - No Access
-      required: false
+      - Grant access to my utility usage dashboard
+      - No access
+      required: true
     - id: 2
       name: display_and_analyze_utility_usage_data
-      label: Display and Analyze Utility Usage Data
-      hint: null
+      label: What May Be Shown and Analyzed
+      hint: Select every use of your usage data you agree to. Required only if you granted dashboard access above.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Show my electricity usage in the dashboard
+      - Show my gas and water usage in the dashboard
+      - Include my data in anonymized building-wide comparisons
+      - Email me monthly usage summaries
       required: false
     - id: 3
       name: email_address
       label: Email Address
-      hint: A valid email is required
+      hint: Used to send your dashboard login invite and any summaries you requested.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: A valid phone number is required
+      hint: Optional - only used if the property office needs to reach you about your account.
       type: text
       options: []
       required: false
     - id: 5
       name: date
-      label: Date
-      hint: null
+      label: Consent Date
+      hint: The date you sign this consent.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: time
-      label: Time
-      hint: null
+      label: Consent Time
+      hint: Optional - the time you signed, for a precise record.
       type: time
       options: []
       required: false
     - id: 7
       name: note
-      label: Note
-      hint: null
+      label: What You Are Consenting To
+      hint: This form lets the property office display your household utility usage on the resident dashboard according to the choices you made above. You can withdraw consent at any time by notifying the property office in writing.
       type: note
       options: []
       required: false
     - id: 8
       name: energy_programs
-      label: Energy Programs
-      hint: null
+      label: Energy Program Interest
+      hint: Select a utility or energy program you would like information about, or None.
       type: select_one
       options:
       - None

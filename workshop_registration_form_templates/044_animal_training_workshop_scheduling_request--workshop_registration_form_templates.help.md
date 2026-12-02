@@ -181,6 +181,13 @@ This field is required and should be filled out with the date of the request.
 
 *   **Request Date**: Enter the date of the request.
 
+## Before Publishing
+- Review the "I Accept the Workshop Booking Terms" wording against your actual booking terms, cancellation policy, and payment terms, and link to the full terms document. This form records acceptance; it is not a binding contract on its own.
+- The form asks for a budget range and funding source. Do not show these fields to applicants unless you are the workshop organizer collecting them — if the form is public, consider making funding source optional or removing it.
+- Workshop topics such as Behavior Modification and Aggression Management involve animal-handling risk. Make sure a qualified trainer reviews the workshop outline, include a liability/safety note to participants, and do not imply the workshop certifies attendees to train aggressive animals unless it actually does.
+- The certificate question lets you collect whether CEU credits are needed. Only offer "Yes - CEU Credits Needed" if your workshop can actually award the credits through an accredited body; otherwise remove that option to avoid a compliance claim.
+- Animal training is a field with differing methods and qualifications; avoid describing the workshop as veterinarian-approved or behaviorally "guaranteed" unless you can back that up.
+
 ## Tips
 
 *   Make sure to fill out all required fields to avoid delays in processing your request.

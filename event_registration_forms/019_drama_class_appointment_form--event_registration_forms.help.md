@@ -1,47 +1,31 @@
-This form is used for users to schedule an appointment for a drama class. The purpose of this form is to gather information from users about the class they want to attend, the schedule they are available for, and the teacher they would like to work with. The form asks for user information, appointment information, class information, and other relevant details such as teacher and workshop information.
-
-</thinking>
-
-# drama_class_appointment_form - Help Guide
-
+# Drama Class Appointment Booking Form - Help Guide
 ## Purpose
-This form is used to schedule an appointment for a drama class.
+This form lets students schedule an appointment to visit a drama class or speak with a teacher. Students use it to pick the class and teacher they are interested in and reserve a date and time. The form collects the student's name and email, an optional phone number, the drama class, an optional workshop, a preferred teacher, and the requested appointment date and time.
 
 ## How To Complete This Form
+Please fill out the form following these steps:
 
-To complete this form, follow these steps:
-
-1. Enter your **User Information** in the "User Information" field.
-2. Provide your **Appointment Information**, including the schedule you are available for.
-3. Select the **Class Information** you are interested in.
-4. Choose whether you want to schedule an appointment for the selected class (**Schedule Appointment**).
-5. Select the time you are available for the appointment (**Select Time**).
-6. Choose the date you would like to schedule the appointment for (**Select Date**).
-7. Select the teacher you would like to work with (**Select Teacher**).
-8. Choose the workshop you are interested in attending (**Select Workshop**).
-9. You can add any additional notes or comments in the **Additional Notes** field.
+1. Enter the name of the student booking the appointment in the "Student Name" field.
+2. Provide the email you check in the "Email Address" field.
+3. (Optional) Add a phone number if you want to be reachable about the appointment.
+4. Choose the drama class you would like to attend in the "Drama Class" field.
+5. (Optional) Select a workshop to join in the "Workshop" field.
+6. Choose a preferred teacher in the "Preferred Teacher" field.
+7. Select the day you would like to come in the "Appointment Date" field.
+8. Choose a time that works in the "Appointment Time" field.
+9. (Optional) Add notes about your experience or questions in the "Additional Notes" field, then submit.
 
 ## Field-by-Field Explanation
 
-* **User Information** (`id: 1`, `type: text`, required: false): Enter your name and any other relevant details.
-* **Appointment Information** (`id: 2`, `type: text`, required: true): Provide information about the appointment you are interested in.
-* **Class Information** (`id: 3`, `type: text`, required: false): Enter class details, such as the class name and description.
-* **Schedule Appointment** (`id: 4`, `type: select_multiple`, required: true): Select the schedule you are interested in (e.g., "Yes" or "No").
-* **Select Time** (`id: 5`, `type: select_one`, required: true): Choose the time you are available for the appointment (e.g., "Yes" or "No").
-* **Select Date** (`id: 6`, `type: select_one`, required: true): Select the date you would like to schedule the appointment (e.g., "Yes" or "No").
-* **Select Class** (`id: 7`, `type: select_multiple`, required: true): Select the class you are interested in (e.g., "Yes" or "No").
-* **Select Teacher** (`id: 8`, `type: select_multiple`, required: true): Choose the teacher you would like to work with (e.g., "Yes" or "No").
-* **Select Workshop** (`id: 9`, `type: select_multiple`, required: true): Select the workshop you are interested in (e.g., "Yes" or "No").
-* **Email** (`id: 13`, `type: email`, required: false): Enter your email address.
-* **Phone** (`id: 14`, `type: text`, required: false): Enter your phone number.
-* **Date** (`id: 15`, `type: date`, required: false): Enter the date for the appointment.
-* **Time** (`id: 16`, `type: time`, required: false): Enter the time for the appointment.
-* **Teacher Name** (`id: 17`, `type: text`, required: false): Enter the teacher's name.
-* **Teacher Phone** (`id: 18`, `type: text`, required: false): Enter the teacher's phone number.
-* **Teacher Email** (`id: 19`, `type: text`, required: false): Enter the teacher's email address.
-* **Teacher Information** (`id: 20`, `type: text`, required: false): Enter the teacher's information.
-* **Class Name** (`id: 21`, `type: text`, required: false): Enter the class name.
-* **Class Description** (`id: 22`, `type: text`, required: false): Enter the class description.
-* **Workshop Name** (`id: 23`, `type: text`, required: false): Enter the workshop name.
-* **Workshop Description** (`id: 24`, `type: text`, required: false): Enter the workshop description.
-* **Additional Notes** (`id: 25`, `type: note`, required: false): Enter any additional notes or comments.
+* **Student Name** (`student_name`, text, required): The name of the student booking the appointment.
+* **Email Address** (`email`, email, required): Where we send your confirmation.
+* **Phone Number** (`phone`, text, optional): A number to reach you about the visit.
+* **Drama Class** (`class`, select_one, required): The class you want to attend.
+* **Workshop** (`workshop`, select_one, optional): An optional workshop to join.
+* **Preferred Teacher** (`teacher`, select_one, required): Your preferred teacher, or No Preference.
+* **Appointment Date** (`appointment_date`, date, required): The day you would like to come in.
+* **Appointment Time** (`appointment_time`, time, required): The time window for your visit.
+* **Additional Notes** (`additional_notes`, note, optional): Experience, questions, or scheduling needs.
+
+## Before Publishing
+Before you publish, replace the example class, workshop, and teacher options with the real offerings and instructors available at your studio. Make sure the appointment window you advertise matches your actual staff availability so students are not promised a time you cannot honor. If a student needs a parent or guardian to attend or approve for a visit, state that in your invitation; this form gathers booking details only and is not a waiver or registration for the class.

@@ -1,54 +1,41 @@
 # Romance Reading Habits Survey - Help Guide
+
 ## Purpose
-This survey is designed to gather information about your romance reading habits and preferences.
+
+This survey asks romance readers about their reading habits so a publisher, bookstore, or book club can better understand what its audience enjoys. Readers answer questions about how often they read, their favorite subgenres and tropes, the formats they use, and how they discover and buy books. The responses help shape recommendations, events, and buying decisions for romance titles.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Select your preferred method of reading romance novels (e.g. books, audiobooks, e-books).
-2. Choose your favorite romance subgenre (e.g. contemporary, historical, fantasy, paranormal).
-3. Indicate how often you read romance novels.
-4. Select your age group.
-5. Choose your education level.
-6. Select your income level.
-7. Indicate your occupation.
-8. Choose your employment status.
-9. Select your household size.
-10. Choose your income source.
-11. Indicate how often you receive income.
-12. Select your employment type.
-13. Select your employment status.
-14. (Optional) Enter the number of hours you work per week.
-15. Select your education level.
-16. Enter your household income.
-17. Select your marital status.
-18. Select your family status.
-19. (Optional) Enter the number of dependents in your household.
-20. Finally, let us know how you found this survey (e.g. easy to use, difficult to use, not applicable).
+1. Answer the questions about how often you read and your favorite subgenre and tropes.
+2. Select the formats you use and how you usually find new romance books.
+3. Answer the optional questions about heat level, series preference, and monthly reading volume.
+4. Give your age group and, only if you want to be contacted, your email address.
+5. Add any comments and submit when you are done.
 
 ## Field-by-Field Explanation
 
-* **What is your preferred method of reading romance?** (`romance_reading_habits_survey`, `select_multiple`): This question asks about your preferred method of reading romance novels, such as books, audiobooks, or e-books.
-* **Favorite romance subgenre** (`favorite_romance_subgenre`, `select_one`): This question asks about your favorite subgenre of romance novels, such as contemporary, historical, fantasy, or paranormal.
-* **How often do you read romance novels?** (`reading_frequency`, `select_one`): This question asks about how often you read romance novels, such as rarely, occasionally, or frequently.
-* **Preferred reading format** (`preferred_reading_format`, `select_multiple`): This question asks about your preferred format for reading romance novels, such as book, audiobook, e-book, graphic novel, or comic book.
-* **Additional comments** (`romance_reading_habits_survey_note`, `note`): This question provides an opportunity to add any additional comments or thoughts about your romance reading habits.
-* **Age group** (`age_group`, `select_one`): This question asks about your age group, ranging from 18-24 to 65 or older.
-* **Education level** (`education_level`, `select_one`): This question asks about your education level, ranging from elementary to doctoral.
-* **Income level** (`income_level`, `select_one`): This question asks about your household income, ranging from less than $25,000 to $100,000 or more.
-* **Occupation** (`occupation`, `text`): This question asks about your occupation.
-* **Employment status** (`employment_status`, `select_one`): This question asks about your employment status, such as employed, unemployed, retired, or student.
-* **Employment sector** (`employment_sector`, `select_one`): This question asks about your employment sector, such as private company, public agency, self-employed, or healthcare.
-* **Household size** (`household_size`, `select_one`): This question asks about the size of your household, ranging from 1 to 7 or more.
-* **Income source** (`income_source`, `select_multiple`): This question asks about your income source, such as salary, investment, business, or social security.
-* **How often do you receive income?** (`income_frequency`, `select_one`): This question asks about how often you receive income, such as rarely, occasionally, or frequently.
-* **Employment type** (`employment_type`, `select_one`): This question asks about your employment type, such as full-time, part-time, self-employed, or student.
-* **Employment status** (`employment_status`, `select_one`): This question repeats the previous question about employment status.
-* **How many hours do you work per week?** (`work_hours`, `number`): This question asks about the number of hours you work per week, but this is optional.
-* **Education level** (`education_level`, `select_one`): This question repeats the previous question about education level.
-* **Household income** (`household_income`, `number`): This question asks about your household income.
-* **Marital status** (`marital_status`, `select_one`): This question asks about your marital status, such as single, in a relationship, married, divorced, or widowed.
-* **Family status** (`family_status`, `select_one`): This question asks about your family status, such as single, married with children, married without children, or widowed with children.
-* **Number of dependents** (`number_of_dependents`, `select_one`): This question asks about the number of dependents in your household.
-* **How did you find this survey?** (`survey_completed`, `select_one`): This question asks about your experience with this survey, such as easy to use, difficult to use, or not applicable.
+* **How often do you read romance novels?** (`reading_frequency`, select_one, required): Choose the option that best matches your reading routine.
+* **What is your favorite romance subgenre?** (`favorite_subgenre`, select_one, required): Pick the subgenre you enjoy most. Choose "Other" if your favorite is not listed.
+* **In which formats do you read romance books?** (`preferred_format`, select_multiple, required): Select every format you regularly use, such as print, e-book, or audiobook.
+* **Which romance tropes do you enjoy most?** (`favorite_tropes`, select_multiple, required): Select every trope you like, such as enemies to lovers or slow burn.
+* **How do you feel about the heat level in romance novels?** (`heat_level_preference`, select_one): Choose how you feel about explicit romantic scenes. This helps us recommend the right titles.
+* **Do you prefer romance series or standalone novels?** (`series_or_standalone`, select_one): Choose the option that fits best.
+* **About how many romance books do you read per month?** (`monthly_reads`, select_one): Choose the closest range.
+* **How do you usually discover new romance books?** (`discovery_source`, select_multiple, required): Select all the ways you find new titles.
+* **Where do you usually get your romance books?** (`purchase_channel`, select_multiple): Select all the places you buy or borrow books.
+* **What is your age group?** (`age_group`, select_one, required): Choose your age group. This helps us understand which audiences enjoy which subgenres.
+* **Email Address (Optional)** (`email_address`, email): Leave this blank unless you want to be contacted about future surveys or book club news.
+* **Additional Comments** (`additional_comments`, text): Anything else you would like to share about your romance reading habits.
+
+## Tips
+
+* Answer based on your typical reading habits rather than one specific month, so the results are useful.
+* The subgenre, trope, and heat-level questions are optional in spirit; pick what matches your taste even if it is not a perfect fit.
+* Only provide your email if you actually want to be contacted; it is not needed to complete the survey.
+
+## Before Publishing
+
+* Review the subgenre, trope, and format options so they reflect the titles and categories your store, publisher, or club actually carries, and update them as your catalog changes.
+* State clearly in the survey description whether responses are anonymous and how the data will be used, since the survey collects age-group and optional contact information.
+* Decide whether to keep the optional email field. If you will not use it to contact readers, remove it to reduce the personal data you collect.
+* Confirm that the survey does not claim to represent all romance readers; frame results as a sample of your audience, not a comprehensive market study.

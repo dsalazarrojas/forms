@@ -1,65 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: super_bowl_party_rsvp
+    title: "Super Bowl Party RSVP"
     pages:
     - id: 1
       name: party_details
       label: Party Details
-      hint: null
-      type: text
+      hint: Date, kickoff time, address, and parking notes appear here - check back if plans change.
+      type: note
       options: []
       required: false
     - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Your Name
+      hint: So we know who's coming and can greet you at the door.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we'll send the confirmation and any game-day updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional - handy for last-minute score changes, like a moved start time.
       type: text
       options: []
       required: false
     - id: 5
       name: attending
-      label: Attending
-      hint: null
-      type: select_multiple
+      label: Will You Attend?
+      hint: Pick one so we can plan seats, snacks, and screens.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Yes, count me in
+      - Maybe - I'll confirm closer to game day
+      - No, I can't make it
+      required: true
     - id: 6
       name: guest_list
-      label: Guests
-      hint: null
-      type: select_multiple
+      label: How Many In Your Group?
+      hint: Include yourself. Skip this if you're not coming.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Just me
+      - Me plus 1
+      - Me plus 2
+      - Me plus 3 or more
       required: false
     - id: 7
       name: message
-      label: Message
-      hint: null
+      label: Message To The Host
+      hint: Anything you'd like us to know - arrival time, plus-one names, questions.
       type: text
       options: []
       required: false
     - id: 8
       name: party_details_1
-      label: Party Details 1
-      hint: null
+      label: Food You're Bringing Or Requests
+      hint: If it's a potluck, tell us your dish; otherwise list allergies or snack requests.
       type: text
       options: []
       required: false

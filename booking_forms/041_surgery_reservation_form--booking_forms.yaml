@@ -15,30 +15,84 @@ inputSchema:
     title: Surgery Reservation Form
     pages:
     - id: 1
-      name: patient_info
-      label: patient_info
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Enter the patient's full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: doctor_info
-      label: doctor_info
-      hint: null
-      type: text
+      name: patient_email
+      label: Email Address
+      hint: We'll send the reservation confirmation and prep instructions here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: appointment_details
-      label: appointment_details
-      hint: null
+      name: patient_phone
+      label: Phone Number
+      hint: Optional — only used if the care team needs to reach you.
       type: text
       options: []
       required: false
     - id: 4
-      name: surgery_info
-      label: surgery_info
-      hint: null
+      name: patient_dob
+      label: Date of Birth
+      hint: Used to confirm the patient's identity and medical records.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: procedure
+      label: Surgery or Procedure
+      hint: Select the surgery or procedure you would like to schedule.
+      type: select_one
+      options:
+      - Dental Surgery
+      - General Surgery
+      - Orthopedic Surgery
+      - Outpatient Procedure
+      - Other
+      required: true
+    - id: 6
+      name: preferred_surgeon
+      label: Preferred Surgeon
+      hint: Optional — name a preferred surgeon if you have one.
       type: text
+      options: []
+      required: false
+    - id: 7
+      name: preferred_date
+      label: Preferred Date
+      hint: Choose your preferred surgery date.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: preferred_time
+      label: Preferred Time
+      hint: Choose a preferred time slot; the final time is confirmed by the care team.
+      type: time
+      options: []
+      required: true
+    - id: 9
+      name: insurance
+      label: Insurance Provider
+      hint: Optional — helps us verify coverage before booking.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: medical_notes
+      label: Allergies or Medical Notes
+      hint: List allergies or anything the care team should know before the procedure.
+      type: note
+      options: []
+      required: false
+    - id: 11
+      name: acknowledgment
+      label: Acknowledgment
+      hint: By submitting, you confirm this is a reservation request only and not a confirmed booking.
+      type: note
       options: []
       required: false

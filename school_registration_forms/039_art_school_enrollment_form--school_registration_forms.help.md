@@ -170,6 +170,15 @@ Sign with full name as student.
 ### 34. **Parent Signature** (`parent_signature`, text, optional)
 Parent signature (if student is under 18).
 
+## Before Publishing
+
+Review this form with your admissions team before going live:
+
+- **Minor students**: if your program admits applicants under 18, keep the Parent Signature field required for those records, and confirm with your office how student records are stored and shared so they comply with applicable student-privacy rules (for example FERPA in the U.S.).
+- **Portfolio timing**: make sure the "Will Submit Later" option in Portfolio Submitted matches your real admissions workflow, so reviewers know which portfolios to expect and by when.
+- **Financial aid and housing**: only keep the financial aid, scholarship, and housing questions if your school actually administers those programs; otherwise applicants will expect replies you can't provide.
+- **Emergency contacts**: note in your privacy guidance that emergency contact details may be shared with campus safety or emergency responders if needed.
+
 ## Tips
 *   Please ensure that all fields marked as "required" are completed accurately.
 *   Review each section carefully before submitting the form.

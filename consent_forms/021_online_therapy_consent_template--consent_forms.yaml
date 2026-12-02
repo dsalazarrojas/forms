@@ -1,182 +1,149 @@
 inputSchema:
   type: object
   properties:
-    title: online_therapy_consent_template
+    title: Online Therapy Informed Consent
     pages:
     - id: 1
-      name: terms_and_conditions
-      label: Terms and Conditions
-      hint: null
+      name: client_name
+      label: Client Full Name
+      hint: The person who will receive teletherapy services.
       type: text
       options: []
       required: true
     - id: 2
-      name: online_therapy_service
-      label: Online Therapy Service
-      hint: null
-      type: text
+      name: client_dob
+      label: Client Date Of Birth
+      hint: Used to verify identity at the start of sessions.
+      type: date
       options: []
       required: true
     - id: 3
-      name: service_description
-      label: Description
-      hint: null
+      name: provider_name
+      label: Therapist Or Practice Name
+      hint: Who will provide the online therapy services.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: terms_agreement
-      label: Agreement
-      hint: null
+      name: provider_license
+      label: License Number And State
+      hint: The therapist's professional license details, from their disclosure statement.
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: terms_changes
-      label: Changes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: online_therapy_providers
-      label: Providers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: provider_agreement
-      label: Provider Agreement
-      hint: null
+      name: client_location_state
+      label: State Where You Attend Sessions
+      hint: Your physical location during most sessions; therapists are licensed per state.
       type: text
       options: []
       required: true
-    - id: 8
-      name: consent_form_completion
-      label: Consent Form Completion
-      hint: null
+    - id: 6
+      name: platform_used
+      label: Session Platform
+      hint: The video service your therapist uses for sessions.
       type: select_one
       options:
-      - I agree to the terms and conditions
-      - I do not agree to the terms and conditions
+      - Zoom for Healthcare
+      - Doxy.me
+      - SimplePractice Telehealth
+      - Google Meet
+      - Other (specified by your therapist)
+      required: true
+    - id: 7
+      name: session_format
+      label: Session Format
+      hint: How sessions will be conducted.
+      type: select_one
+      options:
+      - Video only
+      - Video with phone backup if connection fails
+      - Phone only
+      required: true
+    - id: 8
+      name: teletherapy_risks_acknowledgment
+      label: Teletherapy Limits Acknowledgment
+      hint: Confirms you understand technology can fail and teletherapy has limits.
+      type: select_one
+      options:
+      - I understand sessions can be disrupted and teletherapy may not suit every situation
+      - I need this explained first
       required: true
     - id: 9
-      name: date_of_completion
-      label: Date of Completion
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: emergency_protocol_acknowledgment
+      label: Emergency Protocol Acknowledgment
+      hint: Confirms you know what happens in a crisis during a session.
+      type: select_one
+      options:
+      - I understand my therapist may contact emergency services or my emergency contact if I am in danger
+      - I need this explained first
+      required: true
     - id: 10
-      name: date_of_signature
-      label: Date of Signature
-      hint: null
-      type: date
-      options: []
+      name: privacy_acknowledgment
+      label: Privacy Responsibilities Acknowledgment
+      hint: Confirms you will join from a private space and understand encryption limits.
+      type: select_one
+      options:
+      - I understand I am responsible for a private space and no method of transmission is perfectly secure
+      - I need this explained first
       required: true
     - id: 11
-      name: signature
-      label: Signature
-      hint: null
-      type: text
-      options: []
+      name: recording_permission
+      label: Session Recording
+      hint: Your choice about any recording of sessions.
+      type: select_one
+      options:
+      - No recordings under any circumstance
+      - Recordings only with my separate written permission each time
       required: true
     - id: 12
-      name: printed_name
-      label: Printed Name
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: An adult your therapist may reach if there is an urgent safety concern.
       type: text
       options: []
       required: true
     - id: 13
-      name: printed_title
-      label: Printed Title
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: That person's direct number.
       type: text
       options: []
       required: true
     - id: 14
-      name: printed_address
-      label: Printed Address
-      hint: null
+      name: emergency_contact_relationship
+      label: Relationship To You
+      hint: How this person is connected to you, e.g. partner, parent, friend.
       type: text
       options: []
-      required: true
+      required: false
     - id: 15
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: local_crisis_line
+      label: Local Crisis Line To Keep On Hand
+      hint: Your local or preferred crisis number, noted for your own reference.
       type: text
       options: []
-      required: true
+      required: false
     - id: 16
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
-      options: []
+      name: consent_decision
+      label: Consent Decision
+      hint: Your decision after reading the practice's teletherapy disclosure.
+      type: select_one
+      options:
+      - I consent to receive teletherapy services
+      - I do not consent
       required: true
     - id: 17
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: signer_name
+      label: Electronic Signature
+      hint: Type your full legal name to sign this consent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: emergency_contact_relationship
-      label: Relationship
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: emergency_contact_email
-      label: Emergency Contact Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 22
-      name: emergency_contact_address
-      label: Emergency Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: emergency_contact_note
-      label: Emergency Contact Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: emergency_contact_agreement
-      label: Emergency Contact Agreement
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: terms_and_conditions_read
-      label: Terms and Conditions Read
-      hint: null
-      type: text
+      name: signature_date
+      label: Signature Date
+      hint: Date you signed this consent.
+      type: date
       options: []
       required: true

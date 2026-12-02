@@ -1,173 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: holiday_video_submission_form
+    title: Holiday Video Submission Form
     pages:
     - id: 1
-      name: title
-      label: holiday_video_entry
-      hint: null
+      name: name
+      label: Full name
+      hint: Enter your first and last name so we know who submitted the video.
       type: text
       options: []
       required: true
     - id: 2
-      name: upload_video
-      label: video
-      hint: null
-      type: text
+      name: email
+      label: Email address
+      hint: We will use this to confirm your submission and to contact you if your video is selected to be featured.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: video_url
-      label: video_url
-      hint: null
+      name: phone
+      label: Phone number (optional)
+      hint: Provide a phone number only if you are comfortable being contacted by phone about your submission.
       type: text
       options: []
       required: false
     - id: 4
-      name: description
-      label: description
-      hint: null
+      name: video_title
+      label: Video title
+      hint: Give your holiday video a short, catchy title that tells viewers what it is about.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: upload_video
+      label: Upload video file
+      hint: Attach the video file you want to submit. Most common formats (MP4, MOV, AVI) are accepted.
       type: text
       options: []
       required: false
-    - id: 5
-      name: tags
-      label: categories
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: video_url
+      label: Video URL (optional)
+      hint: If you are not uploading a file, paste a link to your video on YouTube, Vimeo, or another hosting service.
+      type: text
       options: []
       required: false
     - id: 7
-      name: phone
-      label: phone
-      hint: null
+      name: description
+      label: Video description
+      hint: Describe what happens in your video and what makes it special. This helps us understand and promote your entry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: upload_image
-      label: image
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: category
+      label: Video category
+      hint: Choose the category that best matches your video so we can group it with similar entries.
+      type: select_one
+      options:
+      - Holiday Greeting
+      - Family Moments
+      - Gift Ideas
+      - Holiday Recipes
+      - Travel and Vacations
+      - Community Celebration
+      - Other
+      required: true
     - id: 9
-      name: image_url
-      label: image_url
-      hint: null
-      type: text
+      name: video_length
+      label: Video length (minutes)
+      hint: Enter roughly how long your video is, in minutes. This helps us plan for playback during review.
+      type: number
       options: []
       required: false
     - id: 10
-      name: audio
-      label: audio_file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: audio_url
-      label: audio_url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: video_length
-      label: video_length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: video_length_max
-      label: video_length_max
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: tags_2
-      label: tags_2
-      hint: null
+      name: feature_consent
+      label: Permission to feature your video
+      hint: Tell us whether we may show your video on our website and social media channels if it is selected.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 15
-      name: tags_3
-      label: tags_3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: tags_4
-      label: tags_4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: tags_5
-      label: tags_5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: tags_6
-      label: tags_6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: tags_7
-      label: tags_7
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: upload_image
-      label: image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: image_url
-      label: image_url
-      hint: null
-      type: text
-      options: []
-      required: false

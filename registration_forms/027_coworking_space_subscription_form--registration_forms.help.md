@@ -1,35 +1,36 @@
-# coworking_space_subscription_form - Help Guide
+# Coworking Space Subscription Registration - Help Guide
+
 ## Purpose
-This form is used to register your coworking space subscription. Please provide the required information to complete your subscription.
+Use this form to register a new coworking space membership and activate your access. The space's admin team uses it to collect your contact details, the desk or office plan you want, and when your subscription should start, so billing can be set up and any included amenities (lockers, mail handling, printing credits) are ready on day one. Fill it out before your first visit to avoid a delay getting your key card and desk assignment.
 
 ## How To Complete This Form
-1. Click on the "Submit" button to start filling out the form.
-2. Fill out the "Workspace" field with the name of the coworking space you are subscribed to.
-3. Enter your name in the "Name" field.
-4. Enter your email address in the "Email" field.
-5. Enter your phone number in the "Phone" field.
-6. Select your subscription type from the "Subscription Type" dropdown menu.
-7. Select your subscription term from the "Subscription Term" dropdown menu.
-8. Choose your start date from the "Start Date" field.
-9. Choose your end date from the "End Date" field.
-10. Provide a brief description of your subscription in the "Description" field.
-11. Select whether you have been assigned a tool from the "Assigned Tool" dropdown menu.
+1. Enter the full name of the person the subscription is registered to.
+2. Provide the email address where you want your confirmation and billing receipts sent.
+3. Add a phone number if you'd like to be reachable about your desk or account.
+4. If your space has several locations, name the one you'll use most often.
+5. Choose the subscription type that matches the desk or office you want.
+6. Pick a subscription term; longer terms usually lower the monthly rate.
+7. Set the start date when your membership and access begin.
+8. For a fixed term, add the end date; leave it blank if the plan renews.
+9. Select any amenities included with your plan so they can be assigned before you arrive.
 
 ## Field-by-Field Explanation
-* **Workspace** (`workspace`, text, required): Enter the name of the coworking space you are subscribed to.
-* **Name** (`name`, text, required): Enter your name.
-* **Email** (`email`, email, required): Enter your email address.
-* **Phone** (`phone`, text, required): Enter your phone number.
-* **Subscription Type** (`subscription_type`, select_one, required): Select your subscription type ("Yes" or "No").
-* **Subscription Term** (`subscription_term`, select_multiple, required): Select your subscription term ("Yes" or "No").
-* **Start Date** (`start_date`, date, required): Choose your start date.
-* **End Date** (`end_date`, date, required): Choose your end date.
-* **Description** (`description`, text, required): Provide a brief description of your subscription.
-* **Assigned Tool** (`assigned_tool`, select_one, required): Select whether you have been assigned a tool ("Yes" or "No").
-* **Assigned Tool** (`assigned_tool`, select_multiple, required): Select multiple tools that you have been assigned. 
-*Note: This field seems to have the same name as the previous field, which could cause confusion. Please review and correct it.*
+* **Full Name** (`name`, text, required): The person the membership is registered to.
+* **Email Address** (`email`, email, required): Where confirmation and billing receipts are sent.
+* **Phone Number** (`phone`, text, optional): A contact line for updates about your desk or account.
+* **Workspace Location** (`workspace`, text, optional): The branch you'll use, if your space has more than one.
+* **Subscription Type** (`subscription_type`, select_one, required): Hot Desk, Dedicated Desk, Private Office, or Meeting Room Only.
+* **Subscription Term** (`subscription_term`, select_one, required): Monthly, Quarterly, or Annual.
+* **Subscription Start Date** (`start_date`, date, required): When access and billing begin.
+* **Subscription End Date** (`end_date`, date, optional): Only for fixed terms; leave blank for auto-renewing plans.
+* **Included Amenities** (`assigned_tools`, select_multiple, optional): Lockers, storage, mail handling, and other add-ons.
 
 ## Tips
-* Make sure to fill out all required fields. 
-* Be accurate when filling out your subscription details. 
-* If you have any questions, contact your coworking space administrator.
+* Double-check your email address; your membership confirmation and receipts go there.
+* If you aren't sure which plan fits, contact the space before submitting rather than guessing.
+* Review your start date carefully; billing typically begins on that day.
+
+## Before publishing
+* Make sure the Subscription Type and Subscription Term options exactly match the plans and pricing you actually sell, since this form feeds directly into billing.
+* Decide whether a phone number is required for your access or emergency-contact process; it is currently optional.
+* Add or update a privacy notice so members understand how their contact details and subscription dates will be stored and shared with your billing system.

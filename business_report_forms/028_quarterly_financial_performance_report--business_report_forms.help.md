@@ -1,42 +1,37 @@
-# quarterly financial performance report - Help Guide
+# Quarterly Financial Performance Report - Help Guide
 
 ## Purpose
-The Quarterly Financial Performance Report is used to collect and analyze a company's financial data across different quarters and years.
+The Quarterly Financial Performance Report captures one quarter's headline results — revenue, costs, profit lines, and an overall risk view — in a standard format that can be compared across periods. It is completed by a finance owner, controller, or small-business operator at the close of each fiscal quarter. The figures entered here feed trend reviews, leadership updates, and next-quarter planning.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the quarter for which you want to report on.
-2. Choose the financial year for which you want to report on.
-3. Enter the company name.
-4. Enter the financial period (date) for which you want to report on.
-5. Enter the sales revenue.
-6. Enter the costs associated with the financial period.
-7. Enter the profit made during the financial period.
-8. Enter the operating expenses.
-9. Enter the operating income.
-10. Enter the net profit.
-11. Assess the financial risk (low, moderate, high).
-12. Evaluate the financial performance (good, poor, excellent).
-13. Determine the financial focus (short-term, mid-term, long-term).
+1. Select the calendar quarter and fiscal year the report covers.
+2. Enter the period end date (the last day of that quarter).
+3. Enter total sales revenue and total costs exactly as they appear in your accounting records.
+4. Enter gross profit, operating expenses, operating income, and net profit if you track them at that level of detail.
+5. Rate the overall financial risk level and performance for the quarter.
+6. Choose which planning horizon(s) the next quarter will focus on.
+7. Review every figure against your books before submitting.
 
 ## Field-by-Field Explanation
 
-* **Quarter**: Select the quarter for which you want to report on. (Q1, Q2, Q3, Q4)
-* **Financial Year**: Choose the financial year for which you want to report on. (FY2019, FY2020, FY2021, FY2022)
-* **Company Name**: Enter the name of the company. (Text input)
-* **Financial Period**: Enter the date for which you want to report on. (Date input)
-* **Sales**: Enter the sales revenue for the selected quarter and financial year. (Number input)
-* **Costs**: Enter the costs associated with the financial period. (Number input)
-* **Profit**: Enter the profit made during the financial period. (Number input)
-* **Operating Expenses**: Enter the operating expenses for the selected quarter and financial year. (Number input)
-* **Operating Income**: Enter the operating income for the selected quarter and financial year. (Number input)
-* **Net Profit**: Enter the net profit for the selected quarter and financial year. (Number input)
-* **Financial Risk**: Assess the financial risk (low, moderate, high) for the selected quarter and financial year.
-* **Financial Performance**: Evaluate the financial performance (good, poor, excellent) for the selected quarter and financial year.
-* **Financial Focus**: Determine the financial focus (short-term, mid-term, long-term) for the selected quarter and financial year.
+* **Quarter**: The calendar quarter being reported (Q1–Q4).
+* **Financial Year**: The fiscal year the quarter belongs to, for example FY2026.
+* **Company Name**: The legal or trading name of the business the figures refer to.
+* **Period End Date**: The last day of the reporting quarter, used to anchor the report in time.
+* **Total Sales Revenue**: Gross revenue booked during the quarter, before discounts or returns.
+* **Total Costs**: Direct costs of goods sold and services delivered during the quarter.
+* **Gross Profit**: Optional. Sales revenue minus total costs; leave blank if you do not calculate it separately.
+* **Operating Expenses**: Optional. Overheads such as rent, payroll, utilities, and software.
+* **Operating Income**: Optional. Profit from core operations before interest and taxes.
+* **Net Profit**: The final bottom line after all expenses, interest, and tax. Enter a negative number if the quarter made a loss.
+* **Financial Risk Level**: An optional self-assessment of the company's financial risk for the quarter.
+* **Overall Performance Rating**: An optional rating of how results compared to plan or expectations.
+* **Next Quarter Focus**: Optional multi-select of the planning horizons the next quarter will prioritize.
 
-## Tips
-- Make sure to enter accurate and complete data for each field.
-- Review the form before submitting to ensure all fields are filled correctly.
-- If unsure about any field, contact your supervisor or financial team lead for guidance.
+## Before publishing
+
+- Every figure should reconcile with your bookkeeping or accounting system before submission; this form is an internal summary, not a source of record.
+- This report is unaudited and is not a substitute for formal financial statements, tax filings, or advice from a licensed accountant.
+- If your fiscal year does not match the calendar year, confirm the quarter-to-fiscal-year mapping so the report lands in the right period.
+- Submitted data contains commercially sensitive revenue and cost figures — restrict access to people who need it for planning or reporting.

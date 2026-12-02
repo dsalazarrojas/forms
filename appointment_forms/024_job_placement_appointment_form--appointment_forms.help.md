@@ -1,25 +1,35 @@
-# job_placement_appointment_form - Help Guide
+# Job Placement Appointment Form - Help Guide
+
 ## Purpose
-The job placement appointment form is designed to facilitate communication between job seekers and job placement agencies, enabling them to schedule meetings for potential job openings.
+
+This form lets job seekers request an appointment with a placement agency, career counselor, or workforce center to discuss open positions and next steps. It is used by candidates who need help finding or securing employment — the coordinator uses the responses to match the seeker to the right counselor, verify the target role, and schedule a meeting at a mutually available time. Fields cover contact information, the desired position and employment type, location preference, and scheduling details.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Select the job title from the list of available job titles.
-2. Enter your name as the job seeker.
-3. Enter the preferred date and time for the appointment.
-4. Confirm your availability to work at the selected location.
+
+1. Enter your full name and contact details so the coordinator can confirm the appointment.
+2. Describe the position or field you are seeking and the type of employment you prefer.
+3. Add your location preference and, if applicable, the agency or counselor who referred you.
+4. Choose your preferred appointment date and time, and note any alternate availability.
 
 ## Field-by-Field Explanation
 
-* **Job Title** (`job_title`, text, required): Enter the title of the job opening you are interested in.
-* **Job Seeker Name** (`job_seeker_name`, text, required): Enter your name as the job seeker.
-* **Job Type** (`job_type`, select_one, required): Select "Yes" if you are looking for full-time employment, "No" if you are looking for part-time or contract work.
-* **Work Location** (`work_location`, text, required): Enter the location where you would like to work, such as the city or region.
-* **Job Placement Agency** (`job_placement_agency`, text, required): Enter the name of the job placement agency that has offered you this opportunity.
-* **Availability** (`availability`, time, required): Select the time period you are available to work, such as morning or afternoon.
-* **Preferred Date/Time** (`preferred_date_time`, date, required): Enter the date and time that you prefer for the appointment.
+* **Full Name** (`full_name`, text, required): Your full name as it appears on your resume.
+* **Email Address** (`email_address`, email, required): The best email for confirmations and follow-up.
+* **Phone Number** (`phone_number`, text, optional): An alternate number where you can be reached.
+* **Desired Position or Field** (`desired_position`, text, required): The job title or occupational field you want placement help with.
+* **Employment Type** (`employment_type`, select_one, optional): The kind of work you are seeking — full-time, part-time, contract, temporary, or internship.
+* **Preferred Work Location** (`preferred_work_location`, text, optional): Where you would like to work, or Remote.
+* **Placement Agency or Counselor** (`placement_agency`, text, optional): The agency or counselor who referred you, if any.
+* **Preferred Appointment Date** (`preferred_date`, date, required): The date you would like to meet.
+* **Preferred Appointment Time** (`preferred_time`, time, optional): The time that works best for you.
+* **Availability Notes** (`availability_notes`, text, optional): Any constraints or backup times if your first choice is unavailable.
+
+## Before Publishing
+
+Confirm that the scheduling information matches how appointments are actually booked — this form collects a request, it does not guarantee a specific counselor, time slot, or job placement. Review the contact fields so you are not requesting more personal data than your placement workflow needs, and restrict access to submissions to placement staff only. If you link this form to employer or agency listings, keep those listings accurate and do not imply that submitting the form secures employment or a particular opening.
 
 ## Tips
-- Ensure that all fields are filled in completely and accurately to avoid scheduling conflicts.
-- If you are unable to find your job title or agency, contact the relevant agency directly for assistance.
-- Review your submission for errors before submitting the form.
+
+* Be specific about the role you want so the coordinator can prepare relevant openings before the meeting.
+* If your schedule is flexible, mention several options in Availability Notes to speed up confirmation.
+* Bring your resume and any referral information to the appointment itself.

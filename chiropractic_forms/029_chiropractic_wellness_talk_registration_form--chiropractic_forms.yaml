@@ -13,14 +13,14 @@ inputSchema:
     - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name.
       type: text
       options: []
       required: true
     - id: 3
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name.
       type: text
       options: []
       required: true
@@ -41,14 +41,14 @@ inputSchema:
     - id: 6
       name: phone
       label: Phone Number
-      hint: null
+      hint: Your contact phone number.
       type: text
       options: []
       required: true
     - id: 7
       name: email
       label: Email Address
-      hint: null
+      hint: Your email address, used for event updates.
       type: email
       options: []
       required: true
@@ -69,7 +69,7 @@ inputSchema:
     - id: 10
       name: event_name
       label: Wellness Talk Session
-      hint: null
+      hint: Choose the wellness talk session you would like to attend.
       type: select_one
       options:
       - Spinal Health Fundamentals
@@ -83,21 +83,21 @@ inputSchema:
     - id: 11
       name: event_date
       label: Preferred Date
-      hint: null
+      hint: Select your preferred event date.
       type: date
       options: []
       required: true
     - id: 12
       name: event_time
       label: Preferred Time
-      hint: null
+      hint: Select your preferred time, if a time is offered.
       type: time
       options: []
       required: false
     - id: 13
       name: event_location
       label: Event Location
-      hint: null
+      hint: Choose where you would like to attend, in person or online.
       type: select_one
       options:
       - Main office
@@ -130,11 +130,11 @@ inputSchema:
     - id: 17
       name: guest_attendees
       label: Are you bringing guests
-      hint: null
+      hint: Choose Yes if you are bringing guests.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 18
       name: interests_topics
@@ -163,7 +163,7 @@ inputSchema:
     - id: 20
       name: dietary_restrictions
       label: Do you have any dietary restrictions
-      hint: null
+      hint: Select one that applies, or None.
       type: select_one
       options:
       - None
@@ -177,7 +177,7 @@ inputSchema:
     - id: 21
       name: dietary_details
       label: Please Specify Dietary Restrictions
-      hint: null
+      hint: Describe your dietary restrictions if you chose Other.
       type: text
       options: []
       required: false
@@ -191,10 +191,10 @@ inputSchema:
     - id: 23
       name: accessibility_required
       label: Do you require any accessibility accommodations
-      hint: null
+      hint: Select any accommodations you need, or No.
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Wheelchair access
       - Sign language interpreter
       - Large print materials
@@ -204,7 +204,7 @@ inputSchema:
     - id: 24
       name: accessibility_details
       label: Please Specify Accessibility Needs
-      hint: null
+      hint: Describe the accommodations you need if you chose Other.
       type: text
       options: []
       required: false
@@ -218,7 +218,7 @@ inputSchema:
     - id: 26
       name: registration_category
       label: Registration Category
-      hint: null
+      hint: Choose the option that best describes your registration.
       type: select_one
       options:
       - Individual
@@ -230,7 +230,7 @@ inputSchema:
     - id: 27
       name: referral_source
       label: How did you hear about this event
-      hint: null
+      hint: Tell us how you found out about this event.
       type: select_one
       options:
       - Email invitation
@@ -252,7 +252,7 @@ inputSchema:
     - id: 29
       name: registration_fee
       label: Registration Fee
-      hint: null
+      hint: Choose the fee that applies to your registration.
       type: select_one
       options:
       - Free event
@@ -265,7 +265,7 @@ inputSchema:
     - id: 30
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Choose how you will pay, if a fee applies.
       type: select_one
       options:
       - Credit card
@@ -278,7 +278,7 @@ inputSchema:
     - id: 31
       name: payment_status
       label: Payment Status
-      hint: null
+      hint: Choose the option that matches your current payment.
       type: select_one
       options:
       - Paid in full
@@ -296,21 +296,21 @@ inputSchema:
     - id: 33
       name: questions_for_speaker
       label: Do you have specific questions for the speaker
-      hint: null
+      hint: Type any questions you want the speaker to address.
       type: text
       options: []
       required: false
     - id: 34
       name: special_requests
       label: Special Requests
-      hint: null
+      hint: Describe any special requests you have.
       type: text
       options: []
       required: false
     - id: 35
       name: future_events
       label: Would you like to be notified about future events
-      hint: null
+      hint: Choose whether you want notifications about future events.
       type: select_one
       options:
       - Yes, please
@@ -319,7 +319,7 @@ inputSchema:
     - id: 36
       name: newsletter_signup
       label: Would you like to join our wellness newsletter
-      hint: null
+      hint: Choose whether you want to join the wellness newsletter.
       type: select_one
       options:
       - Yes, sign me up
@@ -328,7 +328,7 @@ inputSchema:
     - id: 37
       name: consent_contact
       label: I consent to being contacted about this event
-      hint: null
+      hint: Confirm you consent to being contacted about this event.
       type: select_one
       options:
       - Yes, I consent
@@ -344,7 +344,7 @@ inputSchema:
     - id: 39
       name: registration_date
       label: Date of Registration
-      hint: null
+      hint: The date this registration is submitted.
       type: date
       options: []
       required: true

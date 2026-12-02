@@ -1,36 +1,21 @@
-# secret_sister_form - Help Guide
+# Secret Sister Gift Exchange Signup Form - Help Guide
+
 ## Purpose
-The secret_sister_form is a tool used to collect information for an event related to an individual's Secret Sister.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This signup form collects the profile each member of a Secret Sister gift exchange needs before names are drawn. Women's groups, church circles, sororities, and workplace clubs use it to gather each participant's contact details, interests, birthday, and budget tier, then the organizer secretly assigns every member a sister to surprise with small gifts through the season. Filling it out thoughtfully is what lets an anonymous giver pick gifts you will actually love — and avoid anything you are allergic to.
 
-1. Enter your first name in the "First Name" field.
-2. Enter your last name in the "Last Name" field.
-3. Enter your email address in the "Email" field. Make sure to use a valid format (e.g., `john.doe@example.com`).
-4. Enter your phone number in the "Phone" field.
-5. Enter your name as it is known to the Secret Sister in the "Secret Sister Name" field.
-6. Indicate your relationship with the Secret Sister in the "Relationship" field by selecting one or more of the available options (e.g., "Mom", "Dad", "Grandparent", etc.).
-7. If the Secret Sister has a location, enter it in the "Location" field.
-8. Enter the date of birth for the Secret Sister in the "Date of Birth" field in the format `YYYY-MM-DD`.
-9. If applicable, select the type of event related to the Secret Sister in the "Event Type" field.
-10. If applicable, select the date of the event related to the Secret Sister in the "Event Date" field in the format `YYYY-MM-DD`.
+## Field-by-Field Guide
 
-## Field-by-Field Explanation
+* **First Name / Last Name** (required): How the organizer knows who you are when matching assignments.
+* **Email Address** (required): You will receive your assigned sister's name and periodic reminders here.
+* **Phone Number** (required): Used by the organizer only, for last-minute coordination. Never shared with other members.
+* **Allergies or Gifts to Avoid**: Food allergies, sensitivities, or gift types you would rather not receive. Writing "none" is perfectly fine.
+* **Your Interests and Hobbies**: Check everything that fits — these answers are the main inspiration your secret sister has for small gifts like a favorite tea, a novel, or craft supplies.
+* **Mailing Address**: Only fill this in if your group mails gifts between meetings; skip it if presents are handed over in person.
+* **Birthday** (required): Month and day is enough. Your sister uses it for a birthday surprise.
+* **Gift Budget Range** (required): Everyone commits to the same range so no one overspends or feels shortchanged. Ask your group leader which tier applies this season.
+* **Reveal Party Date You Plan to Attend**: The final get-together where sisters reveal themselves. Leave blank if you cannot make it.
 
-* **First Name** (`first_name`, text, required): Enter your first name as it is known to you.
-* **Last Name** (`last_name`, text, required): Enter your last name as it is known to you.
-* **Email** (`email`, email, required): Enter a valid email address (e.g., `john.doe@example.com`).
-* **Phone** (`phone`, text, required): Enter your phone number.
-* **Secret Sister Name** (`secret_sister_name`, text, required): Enter the name as it is known to the Secret Sister.
-* **Relationship** (`relationship`, select_multiple, optional): Select one or more of the available options to indicate your relationship with the Secret Sister (e.g., "Mom", "Dad", etc.).
-* **Location** (`location`, text, optional): If the Secret Sister has a location, enter it here.
-* **Date of Birth** (`date_of_birth`, date, required): Enter the date of birth for the Secret Sister in the format `YYYY-MM-DD`.
-* **Event Type** (`event_type`, select_one, optional): Select the type of event related to the Secret Sister (e.g., "Music", "Dance", etc.).
-* **Event Date** (`event_date`, date, optional): If applicable, select the date of the event related to the Secret Sister in the format `YYYY-MM-DD`.
+## Before Publishing
 
-**Tips**
-
-* Make sure to double-check the information entered to ensure accuracy.
-* If you are unsure about any field, please contact the relevant stakeholders for clarification.
-* This form is for informational purposes only, and the information collected will be used to process and store for future reference.
+Set a firm signup deadline before drawing names — late joiners after assignments are made create odd numbers and someone goes sisterless. Publish the budget tier alongside the form link so members know what they are committing to before they sign up, and confirm with your venue whether edible gifts are allowed at meetings if several members listed food treats. Decide whether gifts are mailed or hand-delivered and say so in your invitation: only then should members fill in the address field. Remind everyone that this form's answers are shared only with their assigned sister and the organizer, that assignment identities stay secret until the reveal, and that anyone hesitant to share their full date of birth can simply enter the month and day.

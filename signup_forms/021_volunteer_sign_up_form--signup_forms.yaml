@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -5,85 +16,90 @@ inputSchema:
     pages:
     - id: 1
       name: first_name
-      label: Report Date
-      hint: null
-      type: date
+      label: First Name
+      hint: Your first name as you would like it on the schedule.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Your last name so we can keep records straight.
       type: text
       options: []
       required: true
     - id: 3
-      name: organization
-      label: organization
-      hint: null
-      type: select_multiple
-      options:
-      - Apple
-      - Facebook
-      - Microsoft
-      - Google
-      required: true
-    - id: 4
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where the volunteer coordinator will send schedules and updates.
       type: email
       options: []
       required: true
-    - id: 5
+    - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: A number the coordinator can reach you at on short notice.
       type: text
       options: []
       required: true
-    - id: 6
-      name: address
-      label: address
-      hint: null
+    - id: 5
+      name: organization
+      label: Organization or Event
+      hint: The organization, cause, or event you want to volunteer with.
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 6
       name: volunteer_role
-      label: volunteer_role
-      hint: null
+      label: Desired Role
+      hint: Select every role you are open to taking on.
       type: select_multiple
       options:
       - Volunteer
       - Lead
       - Organizer
+      - Other
+      required: true
+    - id: 7
+      name: availability
+      label: Days Available
+      hint: Select every day of the week you could volunteer.
+      type: select_multiple
+      options:
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
       required: true
     - id: 8
-      name: availability
-      label: availability
-      hint: null
-      type: select_one
-      options:
-      - Mon
-      - Tue
-      - Wed
-      - Thu
-      - Fri
-      - Sat
-      - Sun
-      required: true
-    - id: 9
       name: volunteer_hours
-      label: volunteer_hours
-      hint: null
+      label: Hours Available per Week
+      hint: Roughly how many hours a week you can commit, for example 4 or 10.
       type: text
       options: []
       required: false
+    - id: 9
+      name: skills
+      label: Relevant Skills
+      hint: Select the skills you would be happy to use or share.
+      type: select_multiple
+      options:
+      - Customer Service
+      - Event Setup and Logistics
+      - Social Media and Communications
+      - Fundraising
+      - Childcare or Youth Work
+      - Translation or Interpreting
+      - Driving or Delivery
+      - Other
+      required: false
     - id: 10
       name: additional_details
-      label: additional_details
-      hint: null
+      label: Additional Details
+      hint: Anything else the coordinator should know, such as access needs or preferred teams.
       type: text
       options: []
       required: false

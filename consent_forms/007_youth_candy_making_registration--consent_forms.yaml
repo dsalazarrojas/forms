@@ -4,146 +4,136 @@ inputSchema:
     title: Youth Candy Making Registration
     pages:
     - id: 1
-      name: parent_details
-      label: parent_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: parent_name
-      label: parent_name
-      hint: null
+      label: Parent Or Guardian Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: parent_email
-      label: parent_email
-      hint: .reported contact email
+      label: Parent Or Guardian Email
+      hint: Your email address, for confirmation and updates about the workshop.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: child_name
-      label: child_name
-      hint: null
+      required: true
+    - id: 3
+      name: parent_phone
+      label: Parent Or Guardian Phone
+      hint: A phone number where we can reach you on the day of the workshop.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: child_name
+      label: Child's Full Name
+      hint: The full name of the child attending the workshop.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: age_range
-      label: age range
-      hint: null
+      name: child_age
+      label: Child's Age
+      hint: The child's age at the time of the workshop.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: workshop_date
-      label: workshop_date
-      hint: null
-      type: date
+      name: grade_level
+      label: Grade Level
+      hint: The child's current grade level, if applicable.
+      type: text
       options: []
       required: false
     - id: 7
-      name: start_time
-      label: start_time
-      hint: null
-      type: time
+      name: workshop_date
+      label: Workshop Date
+      hint: The date of the workshop your child will attend.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: end_time
-      label: end_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: schedule
-      label: schedule
-      hint: null
+      name: workshop_session
+      label: Workshop Session
+      hint: Which session your child will attend.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - Morning Session
+      - Afternoon Session
+      required: true
+    - id: 9
+      name: allergies
+      label: Allergies Or Dietary Restrictions
+      hint: List any food allergies or dietary restrictions. This is important because the workshop involves making and handling candy.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
+      name: medical_considerations
+      label: Medical Considerations
+      hint: Optional. Any medical conditions staff should be aware of during the workshop.
       type: text
       options: []
       required: false
     - id: 11
-      name: emergency_number
-      label: emergency_number
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact Name
+      hint: A person to contact if we cannot reach you during the workshop.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: medical_condition
-      label: medical_condition
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: emergency_phone
+      label: Emergency Contact Phone
+      hint: The emergency contact's phone number.
+      type: text
+      options: []
+      required: true
     - id: 13
-      name: allergies
-      label: allergies
-      hint: null
-      type: select_multiple
+      name: photo_consent
+      label: Photo And Video Consent
+      hint: Choose whether you allow photos or video of your child to be taken during the workshop.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - I consent to photos or video of my child
+      - I do not consent to photos or video of my child
+      required: true
     - id: 14
-      name: medical_equipment
-      label: medical_equipment
-      hint: null
-      type: select_multiple
+      name: medical_treatment_consent
+      label: Consent For Emergency Medical Treatment
+      hint: Choose whether you consent to emergency medical treatment for your child if needed and if we cannot reach you.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - I consent to emergency medical treatment if needed
+      - I do not consent
+      required: true
     - id: 15
-      name: food_allergies
-      label: food_allergies
-      hint: null
-      type: select_multiple
+      name: liability_acknowledgment
+      label: Activity Participation Acknowledgment
+      hint: By choosing the option below, you acknowledge that your child will participate in supervised candy-making activities and accept the risks involved.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - I understand the activities and accept the risks
+      - I do not accept
+      required: true
     - id: 16
-      name: medical_procedure
-      label: medical_procedure
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
+      name: parent_signature
+      label: Parent Or Guardian Signature
+      hint: Type your full name as your digital signature, confirming you agree to the terms above.
+      type: text
+      options: []
+      required: true
     - id: 17
-      name: consent_form
-      label: consent_form
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
+      name: signature_date
+      label: Signature Date
+      hint: The date you are completing and signing this form.
+      type: date
+      options: []
+      required: true
     - id: 18
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Optional. Anything else the organizers should know.
+      type: text
       options: []
       required: false

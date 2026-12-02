@@ -1,194 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: house_call_service_survey
+    title: House Call Service Survey
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Info
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Optional. Enter your name if you would like to be identified; otherwise leave blank to stay anonymous.
       type: text
       options: []
       required: false
     - id: 2
-      name: medical_history
-      label: medical_history
-      hint: null
-      type: text
+      name: patient_email
+      label: Patient Email
+      hint: Optional. Enter your email only if you would like the provider to follow up about your feedback.
+      type: email
       options: []
       required: false
     - id: 3
       name: date_of_visit
-      label: date_of_visit
-      hint: null
+      label: Date of Visit
+      hint: Enter the date of the house call you are giving feedback about.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: provider_info
-      label: Provider Info
-      hint: null
+      name: provider_name
+      label: Provider Name
+      hint: Optional. Enter the name of the provider who made the visit, if you know it.
       type: text
       options: []
       required: false
     - id: 5
-      name: question_1
-      label: question_1
-      hint: null
+      name: overall_rating
+      label: How would you rate the overall quality of your house call visit?
+      hint: Choose the rating that best reflects your overall experience.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Excellent
+      - Good
+      - Fair
+      - Poor
       required: true
     - id: 6
-      name: question_2
-      label: question_2
-      hint: null
-      type: select_multiple
+      name: timeliness_rating
+      label: How satisfied were you with how punctual the provider was?
+      hint: Choose the rating that best reflects your experience with arrival time.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
       required: true
     - id: 7
-      name: question_3
-      label: question_3
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: communication_rating
+      label: How well did the provider explain your care and answer your questions?
+      hint: Rate how clearly the provider communicated during the visit.
+      type: select_one
+      options:
+      - Very well
+      - Well
+      - Okay
+      - Poorly
+      required: true
     - id: 8
-      name: question_4
-      label: question_4
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: professionalism_rating
+      label: How professional and respectful was the provider?
+      hint: Rate the provider's courtesy and professionalism during the visit.
+      type: select_one
+      options:
+      - Very professional
+      - Professional
+      - Neutral
+      - Not professional
+      required: true
     - id: 9
-      name: question_5
-      label: question_5
-      hint: null
+      name: what_went_well
+      label: What went well during the visit?
+      hint: Optional. Share what you appreciated about the visit.
       type: text
       options: []
       required: false
     - id: 10
-      name: question_6
-      label: question_6
-      hint: null
+      name: what_could_improve
+      label: What could have been better?
+      hint: Optional. Share any areas where the service could improve.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: would_recommend
+      label: Would you recommend our house call service to others?
+      hint: Choose the option that best matches your intention.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Yes, definitely
+      - Probably yes
+      - Probably not
+      - 'No'
       required: true
-    - id: 11
-      name: question_7
-      label: question_7
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 12
-      name: question_8
-      label: question_8
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: true
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add anything else you would like the team to know.
+      type: text
+      options: []
+      required: false
     - id: 13
-      name: question_9
-      label: question_9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: question_10
-      label: question_10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: question_11
-      label: question_11
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: question_12
-      label: question_12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: question_13
-      label: question_13
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: question_14
-      label: question_14
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: question_15
-      label: question_15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: question_16
-      label: question_16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: question_17
-      label: question_17
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: question_17
-      label: question_17
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: question_18
-      label: question_18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: question_19
-      label: question_19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: question_20
-      label: question_20
-      hint: null
-      type: text
-      options: []
+      name: consent_to_followup
+      label: May we contact you about this feedback?
+      hint: If you chose to share your email, you can consent to a follow-up about your answers.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false

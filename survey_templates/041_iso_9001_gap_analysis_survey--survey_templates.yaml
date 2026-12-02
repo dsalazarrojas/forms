@@ -1,188 +1,169 @@
 inputSchema:
   type: object
   properties:
-    title: iso_9001_gap_analysis_survey
+    title: ISO 9001 Gap Analysis Survey
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: company
-      label: Company
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the legal or trading name of the organization being assessed.
       type: text
       options: []
       required: true
+    - id: 2
+      name: company_location
+      label: Company Location
+      hint: Optional. The site or facility this assessment applies to.
+      type: text
+      options: []
+      required: false
     - id: 3
-      name: company_address
-      label: CompanyAddress
-      hint: null
+      name: respondent_name
+      label: Respondent Name
+      hint: Optional. Your name so the quality team can follow up with you.
       type: text
       options: []
       required: false
     - id: 4
-      name: manager_name
-      label: ManagerName
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: manager_title
-      label: ManagerTitle
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: practice
-      label: Practice
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: gap_analysis
-      label: GapAnalysis
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: submitted_by
-      label: SubmittedBy
-      hint: null
+      name: respondent_role
+      label: Respondent Role
+      hint: Select the role that best describes your position.
       type: select_one
       options:
-      - Manager 1
-      - Manager 2
-      - Manager 3
-      required: true
-    - id: 11
-      name: submitted_at
-      label: SubmittedAt
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
-      name: submitted_time
-      label: SubmittedTime
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 13
-      name: company_phone
-      label: CompanyPhone
-      hint: null
-      type: text
-      options: []
+      - Quality Manager
+      - Operations Manager
+      - Department Manager
+      - Supervisor or Team Lead
+      - Compliance or Audit Staff
+      - Other
       required: false
-    - id: 14
-      name: company_email
-      label: CompanyEmail
-      hint: null
+    - id: 5
+      name: respondent_email
+      label: Email Address
+      hint: Optional. Used only to send you a summary of your responses.
       type: email
       options: []
       required: false
-    - id: 15
-      name: practice_frequency
-      label: PracticeFrequency
-      hint: null
-      type: select_multiple
+    - id: 6
+      name: certification_status
+      label: Current ISO 9001 Status
+      hint: Where is your organization today on its quality management journey?
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - Not yet certified
+      - Working toward certification
+      - Certified and maintaining
+      - Recertification upcoming
       required: true
+    - id: 7
+      name: context_status
+      label: Clause 4 - Context of the Organization
+      hint: Assess whether internal and external issues, interested parties, and the scope of the QMS are defined.
+      type: select_one
+      options:
+      - Not implemented
+      - Partially implemented
+      - Implemented but not documented
+      - Fully implemented
+      - Not applicable
+      required: true
+    - id: 8
+      name: leadership_status
+      label: Clause 5 - Leadership
+      hint: Assess whether top management commitment, quality policy, and defined roles and responsibilities are in place.
+      type: select_one
+      options:
+      - Not implemented
+      - Partially implemented
+      - Implemented but not documented
+      - Fully implemented
+      - Not applicable
+      required: true
+    - id: 9
+      name: planning_status
+      label: Clause 6 - Planning
+      hint: Assess whether risks and opportunities are addressed and quality objectives are defined and planned.
+      type: select_one
+      options:
+      - Not implemented
+      - Partially implemented
+      - Implemented but not documented
+      - Fully implemented
+      - Not applicable
+      required: true
+    - id: 10
+      name: support_status
+      label: Clause 7 - Support
+      hint: Assess resources, competence, awareness, communication, and documented information controls.
+      type: select_one
+      options:
+      - Not implemented
+      - Partially implemented
+      - Implemented but not documented
+      - Fully implemented
+      - Not applicable
+      required: true
+    - id: 11
+      name: operation_status
+      label: Clause 8 - Operation
+      hint: Assess planning and control of operational processes, including design, purchasing, and production.
+      type: select_one
+      options:
+      - Not implemented
+      - Partially implemented
+      - Implemented but not documented
+      - Fully implemented
+      - Not applicable
+      required: true
+    - id: 12
+      name: evaluation_status
+      label: Clause 9 - Performance Evaluation
+      hint: Assess monitoring, measurement, analysis, internal audit, and management review activities.
+      type: select_one
+      options:
+      - Not implemented
+      - Partially implemented
+      - Implemented but not documented
+      - Fully implemented
+      - Not applicable
+      required: true
+    - id: 13
+      name: improvement_status
+      label: Clause 10 - Improvement
+      hint: Assess nonconformity handling, corrective action, and continual improvement processes.
+      type: select_one
+      options:
+      - Not implemented
+      - Partially implemented
+      - Implemented but not documented
+      - Fully implemented
+      - Not applicable
+      required: true
+    - id: 14
+      name: identified_gaps
+      label: Key Gaps Identified
+      hint: List the most significant gaps you found while answering the questions above.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: planned_actions
+      label: Planned Actions
+      hint: Optional. What steps, owners, or timelines are planned to close the gaps you identified?
+      type: text
+      options: []
+      required: false
     - id: 16
-      name: submitted_by_name
-      label: SubmittedByName
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Anything else the quality team should know about this assessment.
       type: text
       options: []
       required: false
     - id: 17
-      name: submitted_by_email
-      label: SubmittedByEmail
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: submitted_by_phone
-      label: SubmittedByPhone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: submitted_at_date
-      label: SubmittedAtDate
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: The date this gap analysis was completed.
       type: date
       options: []
-      required: false
-    - id: 21
-      name: submitted_time
-      label: SubmittedTime
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: submitted_frequency
-      label: SubmittedFrequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitted_location
-      label: SubmittedLocation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitted_department
-      label: SubmittedDepartment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitted_by_title
-      label: SubmittedByTitle
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

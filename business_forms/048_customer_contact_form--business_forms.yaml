@@ -1,84 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: customer_contact_form
+    title: Customer Contact Form
     pages:
     - id: 1
       name: company
-      label: Company
-      hint: null
+      label: Company Name
+      hint: Your company name, if you are contacting us on behalf of a business.
       type: text
       options: []
       required: false
     - id: 2
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Full Name
+      hint: Enter your full name as you would like us to address you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will reply to this address — please double-check spelling.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Best number to reach you, including area code.
       type: text
       options: []
       required: false
     - id: 5
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: inquiry_type
+      label: Reason for Contacting Us
+      hint: Choose the topic that best matches your inquiry so we can route it quickly.
+      type: select_one
+      options:
+      - General Inquiry
+      - Product Question
+      - Support Request
+      - Billing Question
+      - Partnership Opportunity
+      required: true
     - id: 6
       name: city
       label: City
-      hint: null
+      hint: City where you are located.
       type: text
       options: []
       required: false
     - id: 7
       name: state
-      label: State
-      hint: null
+      label: State or Region
+      hint: State, province, or region.
       type: text
       options: []
       required: false
     - id: 8
       name: zip_code
-      label: Zip Code
-      hint: null
-      type: number
+      label: ZIP or Postal Code
+      hint: Your postal code.
+      type: text
       options: []
       required: false
     - id: 9
       name: country
       label: Country
-      hint: null
+      hint: Country where you are located.
       type: text
       options: []
       required: false
     - id: 10
       name: message
       label: Message
-      hint: Please let us know about your inquiry.
+      hint: Tell us how we can help — include order numbers or relevant details.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: preferred_contact
+      label: Preferred Reply Method
+      hint: How would you like us to get back to you?
       type: select_one
       options:
-      - chatjimmy
-      - another tool
+      - Email
+      - Phone
+      - Either is Fine
       required: false

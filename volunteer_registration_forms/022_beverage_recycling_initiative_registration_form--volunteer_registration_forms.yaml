@@ -6,21 +6,21 @@ inputSchema:
     - id: 1
       name: section_header_participant
       label: -- Participant Information --
-      hint: null
+      hint: Tell us who you are so we can set up your volunteer record.
       type: note
       options: []
       required: false
     - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: Your legal first name.
       type: text
       options: []
       required: true
     - id: 3
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your legal last name.
       type: text
       options: []
       required: true
@@ -34,14 +34,14 @@ inputSchema:
     - id: 5
       name: phone
       label: Phone Number
-      hint: null
+      hint: A phone number we can use to reach you.
       type: text
       options: []
       required: true
     - id: 6
       name: age_group
       label: Age Group
-      hint: null
+      hint: Select the age group you belong to.
       type: select_one
       options:
       - Under 18
@@ -55,56 +55,56 @@ inputSchema:
     - id: 7
       name: section_header_address
       label: -- Address Information --
-      hint: null
+      hint: Your address so we can match you with local collection events.
       type: note
       options: []
       required: false
     - id: 8
       name: street_address
       label: Street Address
-      hint: null
+      hint: Your street address.
       type: text
       options: []
       required: true
     - id: 9
       name: city
       label: City
-      hint: null
+      hint: Your city.
       type: text
       options: []
       required: true
     - id: 10
       name: state_province
       label: State or Province
-      hint: null
+      hint: Your state or province.
       type: text
       options: []
       required: true
     - id: 11
       name: postal_code
       label: Postal Code
-      hint: null
+      hint: Your postal or ZIP code.
       type: text
       options: []
       required: true
     - id: 12
       name: country
       label: Country
-      hint: null
+      hint: Your country of residence.
       type: text
       options: []
       required: true
     - id: 13
       name: section_header_motivation
       label: -- Participation Details --
-      hint: null
+      hint: Tell us why you'd like to join.
       type: note
       options: []
       required: false
     - id: 14
       name: heard_about
       label: How Did You Hear About This Initiative
-      hint: null
+      hint: Select how you learned about this initiative.
       type: select_one
       options:
       - Social media
@@ -133,7 +133,7 @@ inputSchema:
     - id: 16
       name: prior_recycling
       label: Prior Recycling or Environmental Experience
-      hint: null
+      hint: Select your level of prior experience.
       type: select_one
       options:
       - Extensive experience
@@ -144,7 +144,7 @@ inputSchema:
     - id: 17
       name: section_header_involvement
       label: -- Participation Level --
-      hint: null
+      hint: How much time you can give and what you'd like to do.
       type: note
       options: []
       required: false
@@ -166,7 +166,7 @@ inputSchema:
     - id: 19
       name: availability
       label: Availability for Participation
-      hint: null
+      hint: Select when you're generally available.
       type: select_one
       options:
       - Weekday mornings
@@ -205,7 +205,7 @@ inputSchema:
     - id: 22
       name: section_header_skills
       label: -- Skills & Interests --
-      hint: null
+      hint: Optional details about your skills and needs.
       type: note
       options: []
       required: false
@@ -226,14 +226,14 @@ inputSchema:
     - id: 25
       name: section_header_terms
       label: -- Registration Terms --
-      hint: null
+      hint: Please review and confirm the registration terms.
       type: note
       options: []
       required: false
     - id: 26
       name: liability_waiver
       label: I Agree to the Liability Waiver
-      hint: null
+      hint: Required - you must agree to the liability waiver to volunteer.
       type: select_one
       options:
       - I agree
@@ -242,7 +242,7 @@ inputSchema:
     - id: 27
       name: conduct_agreement
       label: I Agree to Follow Program Conduct Rules
-      hint: null
+      hint: Required - confirm you will follow the program's conduct rules.
       type: select_one
       options:
       - I agree
@@ -251,7 +251,7 @@ inputSchema:
     - id: 28
       name: data_privacy
       label: I Consent to Data Privacy and Communication
-      hint: null
+      hint: Confirm you consent to how we store and use your data.
       type: select_one
       options:
       - I consent
@@ -260,11 +260,11 @@ inputSchema:
     - id: 29
       name: background_check
       label: Do You Consent to Background Check if Required
-      hint: null
+      hint: Consent to a background check if one is required for your role.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 30
@@ -277,7 +277,7 @@ inputSchema:
     - id: 31
       name: emergency_contact_phone
       label: Emergency Contact Phone Number
-      hint: null
+      hint: A phone number for your emergency contact.
       type: text
       options: []
       required: true

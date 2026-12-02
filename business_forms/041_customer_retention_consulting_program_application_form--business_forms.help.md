@@ -1,24 +1,30 @@
-# customer_retention_consulting_program_application_form - Help Guide
+# Customer Retention Consulting Program Application - Help Guide
 ## Purpose
-
-The "customer_retention_consulting_program_application_form" is used for customers to apply to a customer retention consulting program. This program is designed to help customers achieve their business goals by identifying and addressing retention challenges and setting clear goals and start dates. By completing this form, customers will be able to provide necessary information for the program and demonstrate their eligibility for participation.
+This form lets businesses apply to a consulting program focused on improving customer retention. It is used by business owners and managers seeking help with repeat purchase, churn, and loyalty, and by the consulting team reviewing applications for fit and readiness. The form collects company context, current retention challenges and metrics, and the goals and timing for the engagement.
 
 ## How To Complete This Form
-
-1.  Review the form carefully to understand what information is required and what each field is used for.
-2.  Fill out the form with your Prospect Information, Retention Challenges, Goals, Ideal Start Date, Contact Information, and Consultant Information.
+1. Enter your name, company name, and work email, plus an optional phone number.
+2. Provide your company size and industry to give the review team context.
+3. Select the retention challenges you are facing, add details if you chose Other, and share your current retention or repeat rate if you know it.
+4. Describe your goals for the program, your ideal start date, and any additional information that helps explain your situation.
 
 ## Field-by-Field Explanation
+* **Applicant Name** (`applicant_name`, text, required: true): The person submitting the application.
+* **Company Name** (`company_name`, text, required: true): The business applying to the program.
+* **Work Email** (`email`, email, required: true): Contact for application updates.
+* **Phone Number** (`phone`, text, required: false): Best number to reach you.
+* **Company Size** (`company_size`, select_one, required: false): Approximate team size.
+* **Industry** (`industry`, text, required: false): Primary industry.
+* **Primary Retention Challenges** (`retention_challenges`, select_multiple, required: true): Current challenges such as churn, weak onboarding, or loyalty gaps.
+* **Other Challenge Details** (`challenges_other`, text, required: false): Details if Other was selected above.
+* **Current Retention or Repeat Rate** (`current_retention_rate`, text, required: false): Your current metric if known.
+* **Goals for This Program** (`goals`, text, required: true): What you hope to improve through consulting.
+* **Ideal Start Date** (`ideal_start_date`, date, required: false): When you would like to begin.
+* **Additional Information** (`additional_info`, text, required: false): Anything else the review team should know.
 
-* **Prospect Information** (`prospect_info`, `text`, required: `false`): Please provide us with your business information so we can understand your background and context.
-* **Retention Challenges** (`retention_challenges`, `select_multiple`, required: `false`): Please select the specific challenges that you are currently experiencing with customer retention. This could include things like high employee turnover, difficulty meeting sales targets, or lack of customer engagement.
-* **Goals** (`goals`, `text`, required: `false`): Please describe the specific goals you have for participating in our program, such as improving customer satisfaction or increasing employee engagement.
-* **Ideal Start Date** (`ideal_start_date`, `date`, required: `false`): Please select a date when you would like to start the program. We will do our best to accommodate your requested start date.
-* **Contact Information** (`contact_info`, `text`, required: `false`): Please provide us with your contact information so we can get in touch with you about your application.
-* **Consultant Information** (`consultant_info`, `text`, required: `false`): Please provide us with any additional information about the consultants you are working with or would like to work with.
+## Before Publishing
+This is an application for a consulting program — submission does not guarantee acceptance and must not be described as enrolling or reserving a spot. Make clear who reviews applications, the criteria and timeline for decisions, and whether there is a cost, commitment, or contract associated with participation. Do not promise specific retention improvements or financial outcomes; results depend on implementation and many factors outside the program. Keep applicant business information confidential, limit access to the review team, and retain data only as needed for the selection process.
 
 ## Tips
-
-* Make sure to fill out all the required fields, but feel free to skip optional ones.
-* Double-check your information for accuracy before submitting the form.
-* If you have any questions or concerns, please don't hesitate to contact us for assistance.
+* Be candid about your current challenges and metrics — the review team uses this to assess whether the program is a good fit.
+* Keep your goals concrete, for example "reduce churn in the first 90 days after purchase" rather than "improve everything."

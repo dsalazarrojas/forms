@@ -1,125 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: gaming_knowledge_quiz
+    title: Gaming Knowledge Quiz
     pages:
     - id: 1
-      name: gaming_knowledge_quiz_question_1
-      label: what_is_your_favorite_game
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 2
-      name: gaming_knowledge_quiz_answer_1
-      label: gaming_knowledge_quiz_answer_1
-      hint: null
+      name: player_name
+      label: What is your name?
+      hint: Enter your first and last name so we can attribute your quiz results.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: gaming_knowledge_quiz_question_2
-      label: what_is_your_favorite_game_genre
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: gaming_knowledge_quiz_answer_2
-      label: gaming_knowledge_quiz_answer_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: gaming_knowledge_quiz_score
-      label: game_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: gaming_knowledge_quiz_time
-      label: game_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: gaming_knowledge_quiz_date
-      label: game_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: gaming_knowledge_quiz_email
-      label: gamer_email
-      hint: null
+      required: true
+    - id: 2
+      name: player_email
+      label: What is your email address?
+      hint: Optional. We will use this only to send you a copy of your quiz results.
       type: email
       options: []
       required: false
-    - id: 9
-      name: gaming_knowledge_quiz_phone
-      label: gamer_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: gaming_knowledge_quiz_note
-      label: gamer_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: gaming_knowledge_quiz_category
-      label: quiz_category
-      hint: null
+    - id: 3
+      name: gaming_experience
+      label: How long have you been gaming?
+      hint: Select the range that best describes how long you have played video games.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: gaming_knowledge_quiz_category_hint
-      label: quiz_category_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: gaming_knowledge_quiz_submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: gaming_knowledge_quiz_error_message
-      label: error_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: gaming_knowledge_quiz_completed_success_message
-      label: completed_success_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: gaming_knowledge_quiz_completed_success_message
-      label: completed_success_message
-      hint: null
+      - Less than 1 year
+      - 1 to 3 years
+      - 4 to 6 years
+      - 7 to 10 years
+      - More than 10 years
+      required: true
+    - id: 4
+      name: gaming_platforms
+      label: Which platforms do you play on?
+      hint: Select every platform you use to play video games.
+      type: select_multiple
+      options:
+      - PC
+      - PlayStation
+      - Xbox
+      - Nintendo Switch
+      - Mobile
+      required: true
+    - id: 5
+      name: trivia_question_1
+      label: Which of these is the best-selling video game of all time?
+      hint: Choose the single correct answer based on total copies sold.
+      type: select_one
+      options:
+      - Minecraft
+      - Grand Theft Auto V
+      - Tetris
+      - Wii Sports
+      required: true
+    - id: 6
+      name: trivia_question_2
+      label: In which year was the Nintendo Entertainment System (NES) released in North America?
+      hint: Think back to the console that revived home gaming in the 1980s.
+      type: select_one
+      options:
+      - The year 1983
+      - The year 1985
+      - The year 1987
+      - The year 1990
+      required: true
+    - id: 7
+      name: trivia_question_3
+      label: What does the abbreviation RPG stand for?
+      hint: Choose the meaning that matches this popular game genre.
+      type: select_one
+      options:
+      - Role-Playing Game
+      - Real-Time Playing Game
+      - Random Power Game
+      - Retro Player Guide
+      required: true
+    - id: 8
+      name: trivia_question_4
+      label: Which company created the character Mario?
+      hint: This studio is also known for other mascots such as Link and Kirby.
+      type: select_one
+      options:
+      - Nintendo
+      - Sega
+      - Sony
+      - Atari
+      required: true
+    - id: 9
+      name: answer_confidence
+      label: How confident are you in your answers?
+      hint: Select how sure you feel about the quiz questions you just answered.
+      type: select_one
+      options:
+      - Very confident
+      - Somewhat confident
+      - Not very confident
+      required: true
+    - id: 10
+      name: additional_comments
+      label: Have any comments about the quiz?
+      hint: Share feedback about the questions or anything else you would like to add.
       type: text
       options: []
       required: false

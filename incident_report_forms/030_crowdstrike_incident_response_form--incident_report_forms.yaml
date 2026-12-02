@@ -1,217 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: crowdstrike_incident_response_form
+    title: CrowdStrike Incident Response Form
     pages:
     - id: 1
-      name: incident_summary
-      label: Incident Summary
-      hint: null
+      name: reporter_name
+      label: Reporter Name
+      hint: Enter the name of the person reporting the incident.
       type: text
       options: []
       required: true
     - id: 2
-      name: incident_date
-      label: Incident Date
-      hint: null
+      name: reporter_email
+      label: Reporter Email
+      hint: Enter your work email so the response team can follow up with you.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: incident_summary
+      label: Incident Summary
+      hint: Give the incident a short, descriptive title for the record.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: detection_date
+      label: Detection Date
+      hint: Select the date the incident was detected.
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 5
       name: incident_type
       label: Incident Type
-      hint: Select One
+      hint: Select the type of security incident you are reporting.
       type: select_one
       options:
       - Phishing
       - Malware
       - Ransomware
-      required: false
-    - id: 4
-      name: incident_description
-      label: Incident Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: impact
-      label: Impact
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
+      - Unauthorized Access
+      - Data Exfiltration
+      - Insider Threat
+      - Denial of Service
+      - Other
       required: true
     - id: 6
-      name: affected_assets
-      label: Affected Assets
-      hint: null
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened in detail, including timelines and observations.
       type: text
       options: []
       required: true
     - id: 7
-      name: incident_status
-      label: Incident Status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - Closed
-      required: false
-    - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: incident_response
-      label: Incident Response
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: incident_response_status
-      label: Incident Response Status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Completed
-      required: false
-    - id: 12
-      name: incident_classification
-      label: Incident Classification
-      hint: null
+      name: impact_level
+      label: Impact Level
+      hint: Select the overall severity of the incident.
       type: select_one
       options:
       - Critical
-      - Medium
-      - Low
-      required: false
-    - id: 13
-      name: incident_priority
-      label: Incident Priority
-      hint: null
-      type: select_one
-      options:
       - High
       - Medium
       - Low
       required: true
-    - id: 14
-      name: incident_category
-      label: Incident Category
-      hint: null
-      type: select_one
-      options:
-      - Phishing
-      - Malware
-      - Ransomware
+    - id: 8
+      name: affected_assets
+      label: Affected Assets Or Hosts
+      hint: List the affected hosts, servers, or systems using their hostnames or IP addresses.
+      type: text
+      options: []
       required: true
+    - id: 9
+      name: affected_endpoints_count
+      label: Number Of Affected Endpoints
+      hint: Enter how many endpoints appear to be affected, if known.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: crowdstrike_alert_id
+      label: CrowdStrike Alert ID
+      hint: Enter the associated Falcon alert or detection ID if one exists.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: incident_status
+      label: Current Status
+      hint: Select the current state of the incident.
+      type: select_one
+      options:
+      - Open
+      - In Progress
+      - Contained
+      - Resolved
+      - Closed
+      required: true
+    - id: 12
+      name: initial_actions_taken
+      label: Initial Response Actions Taken
+      hint: Describe any containment or mitigation steps already taken.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: suspected_root_cause
+      label: Suspected Root Cause
+      hint: Select the likely cause of the incident, if known.
+      type: select_one
+      options:
+      - Phishing Email
+      - Unpatched Vulnerability
+      - Weak Credentials
+      - Malicious Download
+      - Unknown
+      - Other
+      required: false
+    - id: 14
+      name: response_plan
+      label: Response Plan And Next Steps
+      hint: Outline the planned investigation, remediation, and recovery steps.
+      type: text
+      options: []
+      required: false
     - id: 15
-      name: incident_classification_category
-      label: Incident Classification Category
-      hint: null
-      type: select_one
-      options:
-      - Internal
-      - External
-      required: false
-    - id: 16
-      name: incident_classification_subcategory
-      label: Incident Classification Subcategory
-      hint: null
-      type: select_one
-      options:
-      - Category A
-      - Category B
-      required: false
-    - id: 17
-      name: asset_classification
-      label: Asset Classification
-      hint: null
-      type: select_one
-      options:
-      - Category A
-      - Category B
-      required: false
-    - id: 18
-      name: asset_classification_subcategory
-      label: Asset Classification Subcategory
-      hint: null
-      type: select_one
-      options:
-      - Category A
-      - Category B
-      required: false
-    - id: 19
-      name: incident_cause
-      label: Incident Cause
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information relevant to the incident.
       type: text
       options: []
-      required: false
-    - id: 20
-      name: incident_cause_classification
-      label: Incident Cause Classification
-      hint: null
-      type: select_one
-      options:
-      - Human Error
-      - Technical Error
-      required: false
-    - id: 21
-      name: incident_cause_subcategory
-      label: Incident Cause Subcategory
-      hint: null
-      type: select_one
-      options:
-      - Category A
-      - Category B
-      required: false
-    - id: 22
-      name: asset_classification_category
-      label: Asset Classification Category
-      hint: null
-      type: select_one
-      options:
-      - Category A
-      - Category B
-      required: false
-    - id: 23
-      name: asset_classification_subcategory
-      label: Asset Classification Subcategory
-      hint: null
-      type: select_one
-      options:
-      - Category A
-      - Category B
-      required: false
-    - id: 24
-      name: incident_response_plan
-      label: Incident Response Plan
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: incident_response_plan_status
-      label: Incident Response Plan Status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Not Approved
       required: false

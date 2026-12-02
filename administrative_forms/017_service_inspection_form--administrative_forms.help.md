@@ -1,30 +1,30 @@
-# service_inspection_form - Help Guide
+# Service Inspection Form — Help Guide
+
 ## Purpose
-The service inspection form is used to document and record the quality of services provided by facilities. It captures information such as facility ID, date and time of inspection, service provided, inspector's ID, name, and ratings. The form also includes fields for comments, facility ratings, and notes.
+
+This form documents the outcome of an on-site service inspection, capturing who inspected which service, when, and how it rated. It is used by quality inspectors, supervisors, or facility managers to record service performance, justify ratings, and flag issues and corrective actions for follow-up.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
 
-1. Fill out the required fields: facility ID, service provided, inspector ID, inspector name, email, and phone number.
-2. Select the rating for the service provided and the facility.
-3. Enter any comments or notes about the service or facility.
-4. Review and submit the form.
+1. Enter the facility name, inspection date, inspector name, and the service that was evaluated.
+2. Choose an overall rating and explain the reasoning behind it.
+3. Describe any issues found and recommend actions to address them, or note that no issues were found.
+4. Provide contact information and any additional observations, then submit for review and retention.
 
 ## Field-by-Field Explanation
-* **Service Inspection Form** (`1`, `text`, required: false): This is the title of the form.
-* **Facility ID** (`2`, `number`, required: true): Enter the unique ID of the facility being inspected.
-* **Date and Time** (`3`, `date`, required: false): Enter the date and time of the inspection.
-* **Service Provided** (`4`, `text`, required: true): Describe the service provided by the facility.
-* **Inspector ID** (`5`, `number`, required: true): Enter the ID of the inspector conducting the inspection.
-* **Inspector Name** (`6`, `text`, required: true): Enter the name of the inspector conducting the inspection.
-* **Rating** (`7`, `select_one`, required: false): Select one of the following ratings: Good or Fair.
-* **Comments** (`8`, `text`, required: false): Enter any comments or notes about the service or facility.
-* **Facility Rating** (`9`, `select_multiple`, required: false): Select multiple ratings for the facility: Good or Fair.
-* **Facility Comments** (`10`, `text`, required: false): Enter any comments or notes about the facility.
-* **Facility Notes** (`11`, `note`, required: false): Enter any additional notes about the facility.
-* **Rating Justification** (`12`, `text`, required: false): Enter a justification for the rating.
-* **Service Rating** (`13`, `select_one`, required: false): Select one of the following ratings: Good or Fair.
-* **Service Notes** (`14`, `note`, required: false): Enter any additional notes about the service.
-* **Email** (`15`, `email`, required: true): Enter the email of the inspector.
-* **Phone** (`16`, `text`, required: true): Enter the phone number of the inspector.
-* **Service Inspection Form Notes** (`17`, `note`, required: false): Enter any additional notes about the service inspection form.
+
+- **Facility Name** (Text, Required): The location or site where the inspected service was delivered.
+- **Inspection Date** (Date, Required): When the inspection took place.
+- **Inspector Name** (Text, Required): Person who performed the inspection and is accountable for the findings.
+- **Service Inspected** (Text, Required): What was evaluated — be specific enough for the reviewer to identify the service, e.g., "Nightly cleaning — Building A, Floor 3."
+- **Overall Service Rating** (Select One, Required): Five-level scale from Excellent to Unacceptable. Choose the single best fit.
+- **Reason for Rating** (Text, Optional): Evidence and observations that support the rating chosen.
+- **Issues Found** (Text, Optional): Deficiencies, non-conformities, or safety concerns. Write "None" explicitly if the service met expectations.
+- **Recommended Actions** (Text, Optional): Concrete next steps, owner, or timeline if issues were identified.
+- **Inspector Email** (Email, Optional): For the facility or manager to follow up.
+- **Inspector Phone** (Text, Optional): Alternate contact if email is not the preferred channel.
+- **Additional Notes** (Text, Optional): Any other relevant context, such as conditions during the inspection or documents reviewed.
+
+## Before Publishing
+
+Define internally what each rating level means and who is qualified to inspect and sign off. This form is an internal quality record — it does not certify regulatory compliance, safety, or contractual acceptance on its own; escalate safety hazards through your incident or hazard reporting process instead. State how ratings are reviewed, who assigns and tracks corrective actions, and how long inspection records are retained. Ensure that any service standards, checklists, or contract clauses referenced actually apply to the facility and service shown on the form.

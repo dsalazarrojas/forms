@@ -1,49 +1,35 @@
-# product_onboarding_form - Help Guide
+# Product Onboarding Form - Help Guide
 
 ## Purpose
-This form is designed to collect information from users for product onboarding purposes. It is used to gather contact details, dates and times, notes, and multiple-choice options.
+
+This form collects the information needed to set up a new customer on the product. It is used by prospective or new customers and their onboarding managers to capture contact details, company context, team size, and product interests so the onboarding plan can be tailored. Responses help the team schedule kickoff, assign resources, and prioritize the right product areas.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in your first name in the `first_name` field.
-2. Enter your last name in the `last_name` field.
-3. Provide your email address in the `email` field.
-4. Enter your phone number in the `phone` field.
-5. Enter the desired date and time for onboarding in the `date` and `time` fields.
-6. Add any additional notes in the `note` field.
-7. Select one option from the `selectOne` field.
-8. Select multiple options from the `select_multiple` field.
-9. Enter a decimal value in the `decimal` field.
-10. Enter an integer value in the `integer` field.
-11. Select one option from the `selectOneRequired` field, as this is a required field.
-12. Select multiple options from the `select_multiple_required` field, as this is a required field.
-13. Enter a date in the `date_2` field.
-14. Enter a time in the `time_2` field.
-15. Add a note in the `note_2` field.
-16. Select one option from the `selectOne_2` field.
-17. Select multiple options from the `select_multiple_2` field.
-18. Enter a decimal value in the `decimal_2` field.
-19. Enter an integer value in the `integer_2` field.
+1. Enter your name, work email, and company name so the onboarding team can identify your account.
+2. Select your role, team size, product area of interest, and any primary use cases that apply.
+3. Choose a preferred start date and contact time if you want to schedule an onboarding session.
+4. Add any goals or constraints and confirm your communications preference before submitting.
 
 ## Field-by-Field Explanation
-- **first_name** (text, required: false): Enter your first name.
-- **last_name** (text, required: false): Enter your last name.
-- **email** (email, required: false): Enter your email address.
-- **phone** (text, required: false): Enter your phone number.
-- **date** (date, required: false): Enter the desired date for onboarding.
-- **time** (time, required: false): Enter the desired time for onboarding.
-- **note** (note, required: false): Add any additional notes.
-- **selectOne** (select_one, required: false): Select one option from the list.
-- **select_multiple** (select_multiple, required: false): Select multiple options from the list.
-- **decimal** (number, required: false): Enter a decimal value.
-- **integer** (number, required: false): Enter an integer value.
-- **selectOneRequired** (select_one, required: true): Select one option from the list, as this is a required field.
-- **select_multiple_required** (select_multiple, required: true): Select multiple options from the list, as this is a required field.
-- **date_2** (date, required: false): Enter the desired date.
-- **time_2** (time, required: false): Enter the desired time.
-- **note_2** (note, required: false): Add any additional notes.
-- **selectOne_2** (select_one, required: false): Select one option from the list.
-- **select_multiple_2** (select_multiple, required: false): Select multiple options from the list.
-- **decimal_2** (number, required: false): Enter a decimal value.
-- **integer_2** (number, required: false): Enter an integer value.
+
+* **Welcome to Product Onboarding** (`onboarding_intro`, note): Explains that answers are used to tailor your setup.
+* **First Name** (`first_name`, text, required) / **Last Name** (`last_name`, text, required) / **Work Email** (`work_email`, email, required) / **Company Name** (`company_name`, text, required): Who you are and where to reach you.
+* **Your Role** (`role`, select_one, required): Founder/Owner, Operations, IT/Product, Marketing/Sales, or Other.
+* **Team Size** (`team_size`, select_one, required): Just Me through More than 200.
+* **Product Area of Interest** (`product_interest`, select_one, required): Getting Started, Core Features, Integrations, Advanced Configuration, or Migration.
+* **Primary Use Cases** (`use_cases`, select_multiple, optional): Customer Management, Internal Workflow, Reporting, Automation, or Other.
+* **Preferred Start Date** (`preferred_start_date`, date, optional): When you want to begin.
+* **Preferred Contact Time** (`preferred_time`, time, optional): Best time for a call.
+* **Anything Else We Should Know** (`additional_notes`, text, optional): Goals, constraints, or questions.
+* **Onboarding Communications Consent** (`onboarding_consent`, select_one, required): Whether you agree to receive onboarding communications.
+
+## Tips
+
+* Use a work email so onboarding materials can be linked to your organization.
+* Pick the product area that reflects your first milestone, not every feature you might use eventually — the onboarding plan will expand from there.
+* If your team spans multiple roles, choose the role of the person filling out the form and clarify the team makeup in the notes.
+
+## Before publishing
+
+Update the product-area and use-case options to match your actual offering before sharing this form, and link the preferred start date to real onboarding availability. Explain how contact information will be used and how someone can opt out of follow-up, and keep submission data in a system with access controls. Do not promise specific onboarding timelines or outcomes in the form copy — state the actual scheduling and support process on the hosting page instead.

@@ -1,63 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: rental_checklist_check_out_check_in
+    title: Rental Equipment Check-Out and Check-In Form
     pages:
     - id: 1
-      name: check_out_date
-      label: check out date
-      hint: null
-      type: date
+      name: renter_full_name
+      label: Renter Full Name
+      hint: Enter the full name of the person renting the equipment
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: return_date
-      label: return date
-      hint: null
-      type: date
+      name: renter_phone
+      label: Renter Phone Number
+      hint: Enter a phone number where you can be reached during the rental
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: renter_email
+      label: Renter Email
+      hint: Enter the email for rental confirmation and return reminders
+      type: email
       options: []
       required: false
-    - id: 3
+    - id: 4
+      name: equipment_name
+      label: Equipment Name
+      hint: Enter the name or description of the equipment being rented
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: equipment_id
+      label: Equipment ID or Asset Number
+      hint: Enter the ID, barcode, or asset number from the equipment label
+      type: text
+      options: []
+      required: true
+    - id: 6
       name: equipment_type
-      label: equipment type
-      hint: null
+      label: Equipment Type
+      hint: Select the category of equipment
       type: select_one
       options:
-      - Equipment
-      - Machinery
+      - Power tool
+      - Heavy machinery
+      - Audio / Visual
+      - Vehicle or trailer
+      - Other
       required: true
-    - id: 4
-      name: equipment_id
-      label: equipment id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: equipment_name
-      label: equipment name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: contact_name
-      label: contact name
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 7
-      name: contact_number
-      label: contact number
-      hint: null
+      name: check_out_date
+      label: Check-Out Date
+      hint: Select the date the equipment is picked up
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: expected_return_date
+      label: Expected Return Date
+      hint: Select the date you plan to return the equipment
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: actual_return_date
+      label: Actual Return Date
+      hint: Staff only — enter the date the equipment was actually returned
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: condition_at_checkout
+      label: Condition at Check-Out
+      hint: Note any existing damage or wear before the rental begins
       type: text
       options: []
       required: false
-    - id: 8
-      name: comments
-      label: comments
-      hint: null
+    - id: 11
+      name: condition_at_checkin
+      label: Condition at Check-In
+      hint: Staff only — describe the condition when the equipment was returned
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: staff_initials
+      label: Staff Initials
+      hint: Staff member handling check-out or check-in — enter your initials
       type: text
       options: []
       required: false

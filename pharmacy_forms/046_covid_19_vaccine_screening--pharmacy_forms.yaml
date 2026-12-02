@@ -6,311 +6,323 @@ inputSchema:
     - id: 1
       name: patient_name
       label: Patient Full Name
-      hint: null
+      hint: Enter the full legal name of the person receiving the vaccine.
       type: text
       options: []
       required: true
     - id: 2
       name: patient_dob
       label: Date of Birth
-      hint: null
+      hint: Enter the patient's date of birth. Used to confirm eligibility and
+        correct dosing.
       type: date
       options: []
       required: true
     - id: 3
       name: patient_phone
       label: Phone Number
-      hint: null
+      hint: Enter a phone number where the pharmacy can reach the patient about
+        the screening or appointment.
       type: text
       options: []
       required: true
     - id: 4
       name: patient_email
       label: Email Address
-      hint: null
+      hint: Optional. Email address for vaccination reminders and follow-up.
       type: email
       options: []
       required: false
     - id: 5
       name: screening_section
       label: -- Health Screening Questions --
-      hint: null
+      hint: Answer these questions based on how the patient is feeling today.
       type: note
       options: []
       required: false
     - id: 6
       name: feeling_well
       label: Are you feeling well today
-      hint: null
+      hint: Select Yes if the patient is feeling generally well today.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: fever
       label: Do you have a fever
-      hint: null
+      hint: Select Yes if the patient has a fever or has felt feverish recently.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 8
       name: temperature
       label: Current Temperature
-      hint: Fahrenheit
+      hint: Optional. Enter the patient's current temperature in Fahrenheit, if
+        measured.
       type: number
       options: []
       required: false
     - id: 9
       name: cough
       label: Do you have a cough
-      hint: null
+      hint: Select Yes if the patient has a new or worsening cough.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
       name: shortness_breath
       label: Difficulty breathing or shortness of breath
-      hint: null
+      hint: Select Yes if the patient has difficulty breathing or shortness of breath.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: sore_throat
       label: Do you have a sore throat
-      hint: null
+      hint: Select Yes if the patient has a sore throat.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 12
       name: loss_taste_smell
       label: Loss of taste or smell
-      hint: null
+      hint: Select Yes if the patient has lost their sense of taste or smell.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: fatigue
       label: Unusual fatigue or weakness
-      hint: null
+      hint: Select Yes if the patient has unusual fatigue or weakness.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 14
       name: allergies_section
       label: -- Allergies --
-      hint: null
+      hint: Tell us about any allergies that could be relevant to vaccination.
       type: note
       options: []
       required: false
     - id: 15
       name: vaccine_allergies
       label: Allergies to any vaccine components
-      hint: null
+      hint: Select Yes if the patient has had an allergic reaction to any vaccine
+        or vaccine component before.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 16
       name: allergy_description
       label: If yes, which components
-      hint: null
+      hint: If you selected Yes, list the specific components or vaccines that caused
+        a reaction.
       type: text
       options: []
       required: false
     - id: 17
       name: severe_reactions
       label: History of severe allergic reactions
-      hint: Anaphylaxis to medications
+      hint: Select Yes if the patient has ever had a severe allergic reaction, such
+        as anaphylaxis, to a medication, vaccine, or food.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 18
       name: medications_section
       label: -- Current Medications --
-      hint: null
+      hint: List any medications the patient is currently taking.
       type: note
       options: []
       required: false
     - id: 19
       name: current_medications
       label: Currently taking any medications
-      hint: null
+      hint: Select Yes if the patient is currently taking any prescription or over-the-counter
+        medications.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 20
       name: medication_list
       label: List medications
-      hint: null
+      hint: If you selected Yes, list the medication names and doses.
       type: text
       options: []
       required: false
     - id: 21
       name: blood_thinners
       label: Taking blood thinners or anticoagulants
-      hint: null
+      hint: Select Yes if the patient takes blood thinners or anticoagulants.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: health_conditions_section
       label: -- Health Conditions --
-      hint: null
+      hint: Tell us about any underlying health conditions.
       type: note
       options: []
       required: false
     - id: 23
       name: chronic_conditions
       label: Chronic health conditions
-      hint: Heart disease, diabetes, lung disease
+      hint: Select Yes if the patient has a chronic health condition such as heart
+        disease, diabetes, or lung disease.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 24
       name: condition_list
       label: If yes, which conditions
-      hint: null
+      hint: If you selected Yes, list the conditions.
       type: text
       options: []
       required: false
     - id: 25
       name: immunocompromised
       label: Immunocompromised or immunosuppressed
-      hint: HIV, cancer treatment, etc.
+      hint: Select Yes if the patient has a condition or treatment that weakens the
+        immune system, such as HIV or cancer treatment. Choose Unsure if you are
+        not certain.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 26
       name: blood_clotting_disorder
       label: History of blood clotting disorders
-      hint: null
+      hint: Select Yes if the patient has a history of blood clotting disorders.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 27
       name: pregnancy_section
       label: -- Pregnancy Status --
-      hint: null
+      hint: Answer these questions only if they apply to the patient.
       type: note
       options: []
       required: false
     - id: 28
       name: pregnant
       label: Are you pregnant
-      hint: null
+      hint: Select Yes if the patient is pregnant or may be pregnant. Choose Not
+        applicable if this does not apply.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       - Not applicable
       required: true
     - id: 29
       name: breastfeeding
       label: Are you breastfeeding
-      hint: null
+      hint: Select Yes if the patient is currently breastfeeding.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not applicable
       required: true
     - id: 30
       name: covid_section
       label: -- COVID-19 History --
-      hint: null
+      hint: Tell us about the patient's COVID-19 history.
       type: note
       options: []
       required: false
     - id: 31
       name: covid_positive
       label: Ever tested positive for COVID-19
-      hint: null
+      hint: Select Yes if the patient has ever tested positive for COVID-19.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 32
       name: covid_positive_date
       label: If yes, when
-      hint: null
+      hint: If you selected Yes, enter the approximate date of the positive test.
       type: date
       options: []
       required: false
     - id: 33
       name: fully_recovered
       label: Have you fully recovered
-      hint: null
+      hint: Select Yes if the patient has fully recovered from COVID-19.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not applicable
       required: true
     - id: 34
       name: vaccination_section
       label: -- COVID-19 Vaccination History --
-      hint: null
+      hint: Tell us about the patient's COVID-19 vaccination history.
       type: note
       options: []
       required: false
     - id: 35
       name: prior_vaccine
       label: Prior COVID-19 vaccination
-      hint: null
+      hint: Select Yes if the patient has received a COVID-19 vaccine before.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 36
       name: vaccine_doses
       label: Number of doses received
-      hint: null
+      hint: If you selected Yes, enter how many doses the patient has received.
       type: number
       options: []
       required: false
     - id: 37
       name: approval_section
       label: -- Screening Approval --
-      hint: null
+      hint: This section is completed by the pharmacist after reviewing the screening
+        answers.
       type: note
       options: []
       required: false
     - id: 38
       name: screening_approved
       label: Approved for vaccination today
-      hint: Pharmacist to complete
+      hint: Select the pharmacist's decision after reviewing the screening answers.
       type: select_one
       options:
       - Approved
@@ -320,7 +332,8 @@ inputSchema:
     - id: 39
       name: pharmacist_name
       label: Pharmacist Name
-      hint: null
+      hint: Name of the pharmacist who reviewed the screening and completed this
+        section.
       type: text
       options: []
       required: false

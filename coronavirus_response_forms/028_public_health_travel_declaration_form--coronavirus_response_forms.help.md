@@ -1,41 +1,36 @@
-# public_health_travel_declaration_form - Help Guide
+# Public Health Travel Declaration Form - Help Guide
+
 ## Purpose
-This form is used to report recent travel history and potential exposure to COVID-19 for public health purposes.
+This form records a traveler's recent travel and health details so public health staff can follow up if contact tracing is needed. It is filled out by anyone returning from a trip, before or upon arrival, as part of a public health screening process. The form collects the traveler's contact details, the countries and cities visited and dates of travel, whether they are experiencing symptoms, whether they have sought medical attention, and any close contact with a confirmed case.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Provide information about your travel history, including any international travel.
-2. Fill out the travel details, including any relevant information about your travel.
-3. Enter your contact information so we can reach you if needed.
-4. Answer questions about your potential medical exposure, including any recent illnesses.
-5. Complete any other fields as required or requested.
+1.  Enter your full name, email address, and phone number so you can be reached.
+2.  Tell us whether your trip included international travel and list the countries or cities you visited, most recent first.
+3.  Enter the date you returned or arrived and how you traveled.
+4.  Answer the questions about any symptoms, medical attention, and close contact with a confirmed case.
+5.  Add any other relevant comments, then review and submit your declaration.
 
 ## Field-by-Field Explanation
 
-* **Travel History** (`1`, `travel_history`, required/required): This section asks about your recent travel, including international travel. Please select "Yes" for international travel.
-* **Travel Details** (`2`, `travel_details`, required/optional): Describe your recent travel in this field, including any dates and places visited.
-* **Contact Info** (`3`, `contact_info`, required/required): Enter your email address or phone number so we can contact you if needed.
-* **Medical Info** (`4`, `medical_info`, optional/optional): If you have recently been ill, select "Yes" here.
-* **Medical Attention** (`5`, `medical_attention`, optional/optional): If you have recently sought medical attention, enter the date you visited the medical facility.
-* **Medical Symptoms** (`6`, `medical_symptoms`, required/required): Describe any recent symptoms you have experienced.
-* **Travel Documents** (`7`, `travel_documents`, optional/optional): If you have any travel documents, such as boarding passes or receipts, attach them here.
-* **Contact Trace** (`8`, `contact_trace`, optional/optional): If you were in contact with anyone who has recently traveled, provide their contact information.
-* **Travel History Notes** (`9`, `travel_history_notes`, optional/optional): Add any additional information about your travel history.
-* **Travel Details Notes** (`10`, `travel_details_notes`, optional/optional): Add any additional information about your recent travel.
-* **Medical Info Notes** (`11`, `medical_info_notes`, optional/optional): Add any additional information about your medical exposure.
-* **Travel Risk Assessment** (`13`, `travel_risk_assessment`, optional/optional): Select the level of risk associated with your travel, such as Low, Moderate, High, or Critical.
-* **Travel Risk Assessment Notes** (`14`, `travel_risk_assessment_notes`, optional/optional): Add any additional information to support your risk assessment.
-* **Travel History ID** (`15`, `travel_history_id`, optional/optional): If you have a travel ID number, enter it here.
-* **Travel History Type** (`16`, `travel_history_type`, optional/optional): Select the type of travel, such as air, land, or sea.
-* **Contact Info Notes** (`17`, `contact_info_notes`, optional/optional): Add any additional information about your contact information.
-* **Contact Trace Notes** (`18`, `contact_trace_notes`, optional/optional): Add any additional information about your contact with recently traveled individuals.
-* **Travel Risk Assessment Notes** (`19`, `travel_risk_assessment_notes`, optional/optional): Add any additional information to support your risk assessment.
-* **Medical History Notes** (`20`, `medical_history_notes`, optional/optional): Add any additional information about your medical history.
-* **Other Travel History** (`21`, `other_travel_history`, optional/optional): Describe any other travel you may have done recently.
-* **Other Travel Details** (`22`, `other_travel_details`, optional/optional): Describe any other travel details you may have.
-* **Travel Restrictions** (`23`, `travel_restrictions`, optional/optional): If you have any travel restrictions, describe them here.
-* **Submit Travel Form** (`24`, `submit_travel_form`, optional/optional): Click submit to complete the form.
-* **Submit Travel Form Notes** (`25`, `submit_travel_form_notes`, optional/optional): Add any additional information to support your submission.
+*   **Full Name**: Your name as shown on your travel documents.
+*   **Email**: Where public health staff can reach you if follow-up is needed.
+*   **Phone**: A phone number used for contact tracing.
+*   **Did You Travel Internationally**: Whether your trip included travel outside the country.
+*   **Countries or Cities Visited**: The places you visited, most recent first, so tracing can focus on the right locations.
+*   **Date of Return or Arrival**: When you arrived back from your trip.
+*   **Mode of Travel**: How you traveled — by air, land, or sea. Select all that apply.
+*   **Are You Experiencing Symptoms**: Whether you currently have symptoms such as fever, cough, or shortness of breath.
+*   **Describe Your Symptoms**: Optional — the symptoms you have and when they started.
+*   **Have You Sought Medical Attention**: Whether you have already seen a health care provider.
+*   **Date of Medical Visit**: When you were seen, if you were.
+*   **Close Contact With a Confirmed Case**: Whether you have been in close contact with someone who tested positive for a contagious illness.
+*   **Exposure Risk**: Filled in by public health staff based on the declaration and the guidance in force at the time.
+*   **Additional Comments**: Anything else relevant to your declaration.
 
-Note: This form is intended to be used for public health purposes only. If you have any questions or concerns, please contact us.
+## Before Publishing
+
+*   This form is a self-declaration for screening and contact tracing. It is not medical advice, a diagnosis, or proof that a person is free of infection, and it must not be presented that way.
+*   The form collects health information. Review the privacy and health-data rules that apply to you before publishing, and restrict who can see the submissions.
+*   Keep the symptom and close-contact questions aligned with the public health guidance in force, and tell travelers who report symptoms or a positive contact to follow their local health authority's instructions and seek care as directed.
+*   Do not imply that submitting the form grants entry, clears a traveler, or exempts them from other requirements.

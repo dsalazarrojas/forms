@@ -1,78 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: property_winterization_checklist
+    title: Property Winterization Checklist
     pages:
     - id: 1
-      name: property_winterization_checklist_property_address
+      name: property_address
       label: Property Address
-      hint: null
+      hint: Enter the full address of the property being winterized.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: property_winterization_checklist_winterization_status
+      name: winterization_status
       label: Winterization Status
-      hint: null
+      hint: Select whether the property has been fully winterized, partially prepared, or not yet started.
       type: select_one
       options:
-      - Not winterized
+      - Not Winterized
+      - Partially Winterized
       - Winterized
-      - Partially winterized
-      required: false
+      required: true
     - id: 3
-      name: property_winterization_checklist_property_winterization_status_date
-      label: Property Winterization Status Date
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: Enter the date the property was inspected or prepared for winter.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: property_winterization_checklist_property_winterization_status_time
-      label: Property Winterization Status Time
-      hint: null
+      name: inspection_time
+      label: Inspection Time
+      hint: Enter the time the inspection or winterization work took place.
       type: time
       options: []
       required: false
     - id: 5
-      name: property_winterization_checklist_property_winterization_status_email
-      label: Property Winterization Status Email
-      hint: null
+      name: inspector_email
+      label: Inspector Email
+      hint: Enter the email of the staff member or contractor who completed the winterization.
       type: email
       options: []
       required: false
     - id: 6
-      name: property_winterization_checklist_property_winterization_status_phone
-      label: Property Winterization Status Phone
-      hint: null
+      name: inspector_phone
+      label: Inspector Phone
+      hint: Enter a phone number to reach the person responsible for this property.
       type: text
       options: []
       required: false
     - id: 7
-      name: property_winterization_checklist_property_winterization_status_comments
-      label: Property Winterization Status Comments
-      hint: null
+      name: comments
+      label: Comments
+      hint: Add notes about what was done, such as shut-off valves closed or pipes drained.
       type: text
       options: []
       required: false
     - id: 8
-      name: property_winterization_checklist_property_winterization_status_attachments
-      label: Property Winterization Status Attachments
-      hint: null
+      name: attachments
+      label: Attachments or Photos
+      hint: List or link any photos or documents that record the work completed on this property.
       type: text
       options: []
       required: false
     - id: 9
-      name: property_winterization_checklist_property_winterization_status_notes
-      label: Property Winterization Status Notes
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Note anything that needs attention before the property is occupied, such as a furnace check.
+      type: text
       options: []
       required: false
     - id: 10
-      name: property_winterization_checklist_property_winterization_status_date_2
-      label: Property Winterization Checklist Property Winterization Status Date 2
-      hint: null
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Enter the date the property should be checked again, if a follow-up visit is needed.
       type: date
       options: []
       required: false

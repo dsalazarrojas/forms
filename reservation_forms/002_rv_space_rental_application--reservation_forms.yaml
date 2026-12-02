@@ -1,208 +1,162 @@
 inputSchema:
   type: object
   properties:
-    title: rv_space_rental_application
+    title: RV Space Rental Application
     pages:
     - id: 1
-      name: reservation_form
-      label: reservation_form
-      hint: null
+      name: tenant_name
+      label: Tenant Name
+      hint: Enter the full name of the person applying to rent the space.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: lease_signings
-      label: lease_signings
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: tenant_email
+      label: Tenant Email
+      hint: Enter an email address where we can reach the applicant.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: tenant_background_checks
-      label: tenant_background_checks
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: tenant_phone
+      label: Tenant Phone
+      hint: Enter a phone number where we can reach the applicant.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: guest_registration
-      label: guest_registration
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
+      name: rv_make_model
+      label: RV Make and Model
+      hint: Enter the make, model, and year of the RV that will use the space.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: weekly_tenants
-      label: weekly_tenants
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
+      name: rv_length
+      label: RV Length (Feet)
+      hint: Enter the total length of the RV in feet so we can match it to a site.
+      type: number
+      options: []
       required: false
     - id: 6
-      name: background_check_status
-      label: background_check_status
-      hint: null
+      name: unit_type
+      label: Site Type
+      hint: Select the type of site you are applying for.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - Pull-Through
+      - Back-In
+      - Large Site
+      - Standard Site
+      required: true
     - id: 7
-      name: lease_agreement
-      label: lease_agreement
-      hint: null
-      type: select_multiple
+      name: unit_size
+      label: Site Size Preference
+      hint: Select the site length that best fits your RV.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Up to 30 Feet
+      - 31 to 40 Feet
+      - Over 40 Feet
       required: false
     - id: 8
-      name: rent_details
-      label: rent_details
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
+      name: lease_start
+      label: Lease Start Date
+      hint: Enter the date the rental agreement begins.
+      type: date
+      options: []
+      required: true
     - id: 9
-      name: payment_details
-      label: payment_details
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
+      name: lease_end
+      label: Lease End Date
+      hint: Enter the date the rental agreement ends.
+      type: date
+      options: []
+      required: true
     - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: rent_term
+      label: Rental Term
+      hint: Select how the space will be rented.
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - Seasonal
+      - Long-Term
+      required: true
     - id: 11
-      name: tenant_name
-      label: tenant_name
-      hint: null
-      type: text
+      name: rent_rate
+      label: Monthly Rent Rate
+      hint: Enter the agreed rent amount per billing period.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 12
-      name: tenant_email
-      label: tenant_email
-      hint: null
-      type: email
+      name: deposit_amount
+      label: Security Deposit
+      hint: Enter the security deposit amount, if one is required.
+      type: number
       options: []
       required: false
     - id: 13
-      name: tenant_phone
-      label: tenant_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: payment_method
+      label: Payment Method
+      hint: Select how the rent will be paid.
+      type: select_one
+      options:
+      - Credit/Debit Card
+      - Bank Transfer
+      - Cash
+      - Check
+      required: true
     - id: 14
-      name: unit_type
-      label: unit_type
-      hint: null
+      name: background_check_status
+      label: Background Check Status
+      hint: Select the current status of the applicant's background check.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - Pending
+      - Cleared
+      - Not Required
+      required: true
     - id: 15
-      name: unit_size
-      label: unit_size
-      hint: null
+      name: guest_registration
+      label: Guest Registration
+      hint: Select whether guests will be allowed to stay at the site.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 16
-      name: lease_start
-      label: lease_start
-      hint: null
+      name: move_in_date
+      label: Move-In Date
+      hint: Enter the date the tenant expects to move in.
       type: date
       options: []
-      required: false
+      required: true
     - id: 17
-      name: lease_end
-      label: lease_end
-      hint: null
+      name: move_out_date
+      label: Move-Out Date
+      hint: Enter the expected move-out date, if known.
       type: date
       options: []
       required: false
     - id: 18
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 19
-      name: deposit_amount
-      label: deposit_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: rent_rate
-      label: rent_rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: rent_term
-      label: rent_term
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 22
-      name: move_in_date
-      label: move_in_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: move_out_date
-      label: move_out_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
       name: rent_status
-      label: rent_status
-      hint: null
+      label: Rental Status
+      hint: Select the current status of this rental.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 25
+      - Active
+      - Pending
+      - Ended
+      - Cancelled
+      required: true
+    - id: 19
       name: notes
-      label: notes
-      hint: null
-      type: text
+      label: Notes
+      hint: Add any additional information about this rental application.
+      type: note
       options: []
       required: false

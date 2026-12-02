@@ -1,214 +1,206 @@
 inputSchema:
   type: object
   properties:
-    title: Project Satisfaction Survey
+    title: Project Delivery Satisfaction Survey
     pages:
     - id: 1
-      name: project_satisfaction_survey_page
-      label: What is your job role?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: respondent_name
+      label: Your name
+      hint: Optional. Only if you would like us to follow up on your feedback.
+      type: text
+      options: []
+      required: false
     - id: 2
-      name: project_satisfaction_survey_page
-      label: Project details
-      hint: null
-      type: note
+      name: company
+      label: Company
+      hint: Optional. The organization you are responding on behalf of.
+      type: text
       options: []
       required: false
     - id: 3
-      name: project_satisfaction_survey_page
-      label: Development
-      hint: null
+      name: project_name
+      label: Project name
+      hint: Optional. The name of the project you are rating.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: role
+      label: What was your role on this project?
+      hint: Select the option that best describes your involvement.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: project_satisfaction_survey_page
-      label: How would you rate your overall satisfaction with this project?
-      hint: null
-      type: number
-      options: []
+      - Project sponsor
+      - Project manager
+      - Team member
+      - Stakeholder
+      - Client
       required: true
     - id: 5
-      name: project_satisfaction_survey_page
-      label: Suggested improvements
-      hint: null
+      name: overall_satisfaction
+      label: Overall, how satisfied are you with this project?
+      hint: Consider the project as a whole, from start to finish.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 6
-      name: project_satisfaction_survey_page
-      label: What did you like most about this project?
-      hint: null
-      type: select_multiple
+      name: communication_satisfaction
+      label: How satisfied were you with communication?
+      hint: Consider updates, meetings, and how questions were handled.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
       required: true
     - id: 7
-      name: project_satisfaction_survey_page
-      label: What did you like least about this project?
-      hint: null
-      type: select_multiple
+      name: timeline_satisfaction
+      label: How satisfied were you with the project timeline?
+      hint: Consider whether milestones and the final delivery met expectations.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
       required: true
     - id: 8
-      name: project_satisfaction_survey_page
-      label: How long have you worked on this project?
-      hint: null
-      type: time
-      options: []
+      name: quality_satisfaction
+      label: How satisfied were you with the quality of the work delivered?
+      hint: Consider the finished product or outcome against what was agreed.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
       required: true
     - id: 9
-      name: project_satisfaction_survey_page
-      label: What time of day do you typically work on this project?
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: budget_satisfaction
+      label: How satisfied were you with how the budget was managed?
+      hint: Consider whether costs stayed in line with what was agreed.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 10
-      name: project_satisfaction_survey_page
-      label: How much time did you spend on this project?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: scope_satisfaction
+      label: How satisfied were you with how scope was handled?
+      hint: Consider how changes or additions to the scope were managed.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 11
-      name: project_satisfaction_survey_page
-      label: Would you like to receive updates about this project?
-      hint: null
+      name: team_satisfaction
+      label: How satisfied were you with the project team?
+      hint: Consider the skill, attitude, and support of the people involved.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 12
-      name: project_satisfaction_survey_page
-      label: How often would you like to receive updates?
-      hint: null
+      name: progress_satisfaction
+      label: How satisfied were you with how progress was reported?
+      hint: Consider status updates, reports, and visibility into progress.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 13
-      name: project_satisfaction_survey_page
-      label: What is your availability?
-      hint: null
+      name: liked_most
+      label: What did you like most about this project?
+      hint: Select all aspects that stood out positively.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Communication
+      - On-time delivery
+      - Quality of work
+      - Budget management
+      - Team expertise
+      - Responsiveness
       required: false
     - id: 14
-      name: project_satisfaction_survey_page
-      label: How would you rate your satisfaction with the communication?
-      hint: null
-      type: select_one
+      name: liked_least
+      label: What did you like least about this project?
+      hint: Select all aspects that fell short, if any.
+      type: select_multiple
       options:
-      - Satisfied
-      - Dissatisfied
-      required: true
+      - Communication
+      - Timeline delays
+      - Quality issues
+      - Budget overruns
+      - Scope changes
+      - Responsiveness
+      - Nothing to report
+      required: false
     - id: 15
-      name: project_satisfaction_survey_page
-      label: How would you rate your satisfaction with the project timeline?
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: true
+      name: feedback
+      label: Tell us more about what worked well and what did not.
+      hint: Optional. Share specific examples so we can improve.
+      type: text
+      options: []
+      required: false
     - id: 16
-      name: project_satisfaction_survey_page
-      label: How would you rate your satisfaction with the quality of work?
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: true
+      name: suggestions
+      label: What suggestions do you have for improvement?
+      hint: Optional. Tell us what we should start, stop, or change.
+      type: text
+      options: []
+      required: false
     - id: 17
-      name: project_satisfaction_survey_page
-      label: How would you rate your satisfaction with the project budget?
-      hint: null
+      name: would_work_again
+      label: How likely are you to work with our team again?
+      hint: Tell us how you feel about starting another project with us.
       type: select_one
       options:
-      - Satisfied
-      - Dissatisfied
+      - Very likely
+      - Likely
+      - Neutral
+      - Unlikely
+      - Very unlikely
       required: true
     - id: 18
-      name: project_satisfaction_survey_page
-      label: How would you rate your satisfaction with the project scope?
-      hint: null
+      name: would_recommend
+      label: Would you recommend our services to others?
+      hint: Tell us whether you would refer us to a colleague.
       type: select_one
       options:
-      - Satisfied
-      - Dissatisfied
+      - Yes, definitely
+      - Probably yes
+      - Not sure
+      - Probably not
+      - 'No'
       required: true
     - id: 19
-      name: project_satisfaction_survey_page
-      label: How would you rate your satisfaction with the project team?
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: true
-    - id: 20
-      name: project_satisfaction_survey_page
-      label: How would you rate your satisfaction with the project progress?
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: true
-    - id: 21
-      name: project_satisfaction_survey_page
-      label: Do you have any other feedback?
-      hint: null
-      type: note
+      name: email
+      label: Email address
+      hint: Optional. Only if you would like us to follow up on your feedback.
+      type: email
       options: []
-      required: false
-    - id: 22
-      name: project_satisfaction_survey_page
-      label: Do you have any suggestions for improvement?
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: project_satisfaction_survey_page
-      label: Do you have any other comments?
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: project_satisfaction_survey_page
-      label: What are the top 3 things you liked most about the project?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: project_satisfaction_survey_page
-      label: What are the top 3 things you liked least about the project?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

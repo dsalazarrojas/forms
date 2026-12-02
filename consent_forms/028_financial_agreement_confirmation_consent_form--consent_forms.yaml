@@ -1,50 +1,51 @@
 inputSchema:
   type: object
   properties:
-    title: financial-agreement-confirmation-consent-form
+    title: Financial Agreement Confirmation Consent Form
     pages:
     - id: 1
       name: client_details
-      label: Client Details
-      hint: null
+      label: Client Full Name
+      hint: Enter your full legal name exactly as it appears on the agreement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: agreement_details
-      label: Agreement Details
-      hint: null
+      label: Agreement Being Confirmed
+      hint: Title or short description of the agreement you are confirming, e.g. "2026 Advisory Services Agreement".
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: signature_confirmation
-      label: Signature Confirmation
-      hint: null
+      label: Client Signature (Type Full Name)
+      hint: Typing your full legal name acts as your electronic signature of acceptance.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: date
-      label: Date
-      hint: null
+      label: Date of Confirmation
+      hint: The date your acceptance takes effect.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: agreement_terms
-      label: Agreement Terms
-      hint: null
+      label: Terms You Are Confirming
+      hint: Check each section of the agreement you have read and accept.
       type: select_multiple
       options:
-      - Term 1
-      - Term 2
-      - Term 3
+      - Fee schedule and payment terms
+      - Scope of services
+      - Cancellation and termination policy
+      - Privacy and data handling practices
       required: true
     - id: 6
       name: advisor_acceptance
-      label: Advisor Acceptance
-      hint: null
+      label: Advisor Acceptance (Type Full Name)
+      hint: For staff use only. The advisor types their name to countersign this confirmation.
       type: text
       options: []
       required: false

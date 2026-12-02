@@ -1,204 +1,209 @@
 inputSchema:
   type: object
   properties:
-    title: parachuting_incident_form
+    title: Parachuting Incident Form
     pages:
     - id: 1
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Select the date the incident occurred.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: jump_site
-      label: jump_site
-      hint: null
-      type: text
+      name: incident_time
+      label: Incident Time
+      hint: Enter the time the incident occurred, if known.
+      type: time
       options: []
       required: false
     - id: 3
-      name: incident_description
-      label: incident_description
-      hint: Briefly describe the incident.
-      type: note
+      name: jump_site
+      label: Jump Site or Dropzone
+      hint: Enter the name of the jump site or dropzone where the incident occurred.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: skydiver_name
-      label: skydiver_name
-      hint: null
+      name: incident_location
+      label: Specific Location
+      hint: Describe where on the dropzone the incident happened, for example landing area or packing area.
       type: text
       options: []
       required: false
     - id: 5
-      name: incident_location
-      label: incident_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: incident_type
-      label: incident_type
-      hint: null
+      label: Incident Type
+      hint: Choose the category that best describes the incident.
       type: select_one
       options:
-      - Skydive Equipment Failure
-      - Skydiver Error
-      - Instructor Error
+      - Equipment Malfunction
+      - Hard Landing
+      - Mid-Air Incident
+      - Injury on Ground
+      - Near Miss
       - Other
-      required: false
-    - id: 7
-      name: skydiver_experience
-      label: skydiver_experience
-      hint: null
-      type: number
+      required: true
+    - id: 6
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened in as much detail as possible.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: skydiver_name
+      label: Skydiver Name
+      hint: Enter the full name of the skydiver involved.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: skydiver_license
-      label: skydiver_license
-      hint: null
-      type: select_multiple
+      name: skydiver_license_type
+      label: Skydiver License
+      hint: Choose the skydiver's current license level.
+      type: select_one
       options:
-      - A-license
-      - B-license
-      - D-license
+      - Student
+      - A License
+      - B License
+      - C License
+      - D License
       - Other
       required: true
     - id: 9
-      name: skydiver_equipment
-      label: skydiver_equipment
-      hint: List and describe the equipment failure.
+      name: skydiver_license_number
+      label: License Number
+      hint: Enter the skydiver's license or member number, if applicable.
       type: text
       options: []
       required: false
     - id: 10
-      name: incident_injuries
-      label: incident_injuries
-      hint: null
+      name: skydiver_jump_count
+      label: Total Jump Count
+      hint: Enter the skydiver's approximate total number of jumps.
       type: number
       options: []
       required: false
     - id: 11
-      name: incident_hospitalizations
-      label: incident_hospitalizations
-      hint: null
-      type: number
+      name: skydiver_equipment
+      label: Equipment Involved
+      hint: List the equipment involved, including main and reserve canopies and container, with serial or pack dates if known.
+      type: text
       options: []
       required: false
     - id: 12
-      name: incident_cause
-      label: incident_cause
-      hint: null
+      name: injuries_sustained
+      label: Injuries Sustained
+      hint: Choose whether any injuries resulted from the incident.
       type: select_one
       options:
-      - Skydive Equipment Failure
-      - Skydiver Error
-      - Instructor Error
-      - Other
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: incident_cause_detail
-      label: incident_cause_detail
-      hint: Briefly describe the cause of the incident.
+      name: injury_description
+      label: Injury Description
+      hint: Describe any injuries and whether medical treatment was provided.
       type: text
       options: []
       required: false
     - id: 14
-      name: incident_resolution
-      label: incident_resolution
-      hint: null
+      name: hospitalization_required
+      label: Hospitalization Required
+      hint: Choose whether the injured person was taken to a hospital.
       type: select_one
       options:
-      - Implemented
-      - Under Investigation
-      - Under Review
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 15
+      name: incident_cause
+      label: Probable Cause
+      hint: Choose the most likely cause of the incident, if known.
+      type: select_one
+      options:
+      - Equipment Malfunction
+      - Skydiver Error
+      - Instructor Error
+      - Environmental Factor
+      - Unknown
       - Other
       required: true
-    - id: 15
-      name: incident_reporter
-      label: incident_reporter
-      hint: null
+    - id: 16
+      name: incident_cause_detail
+      label: Cause Details
+      hint: Explain the probable cause and any contributing factors.
       type: text
       options: []
       required: false
-    - id: 16
-      name: incident_status
-      label: incident_status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - In Progress
-      - Closed
-      - Under Review
-      required: true
     - id: 17
-      name: incident_status_detail
-      label: incident_status_detail
-      hint: null
+      name: witness_names
+      label: Witness Names
+      hint: List the names of any witnesses to the incident.
       type: text
       options: []
       required: false
     - id: 18
-      name: incident_status_date
-      label: incident_status_date
-      hint: null
+      name: incident_reporter
+      label: Reporter Name
+      hint: Enter your full name as the person completing this report.
+      type: text
+      options: []
+      required: true
+    - id: 19
+      name: reporter_role
+      label: Reporter Role
+      hint: Choose your role at the dropzone.
+      type: select_one
+      options:
+      - Safety Officer
+      - Instructor
+      - Dropzone Staff
+      - Witness
+      - Other
+      required: true
+    - id: 20
+      name: incident_status
+      label: Incident Status
+      hint: Choose the current handling status of the incident.
+      type: select_one
+      options:
+      - Open
+      - Under Investigation
+      - Under Review
+      - Closed
+      required: true
+    - id: 21
+      name: status_update_date
+      label: Status Update Date
+      hint: Select the date the status was last updated.
       type: date
       options: []
       required: false
-    - id: 19
-      name: incident_status_comments
-      label: incident_status_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      - None
-      required: true
-    - id: 21
-      name: incident_status_responsible
-      label: incident_status_responsible
-      hint: null
-      type: select_multiple
-      options:
-      - Safety Officer
-      - Supervisor
-      - Other
-      - None
-      required: false
     - id: 22
-      name: skydiver_license_number
-      label: skydiver_license_number
-      hint: null
+      name: status_comments
+      label: Status Comments
+      hint: Add any comments on the current status or follow-up actions taken.
       type: text
       options: []
       required: false
     - id: 23
-      name: skydiver_license_type
-      label: skydiver_license_type
-      hint: null
+      name: authorities_notified
+      label: Authorities or Agencies Notified
+      hint: Select any external agencies that were notified about this incident.
       type: select_multiple
       options:
-      - A-license
-      - B-license
-      - D-license
-      - Other
+      - EMS or Emergency Services
+      - Federal Aviation Authority
+      - Local Police
+      - Dropzone Management Only
+      - None
       required: false
     - id: 24
-      name: incident_date
-      label: incident_date
-      hint: null
-      type: date
+      name: follow_up_actions
+      label: Follow-Up Actions
+      hint: Describe the corrective or preventive actions planned in response to this incident.
+      type: text
       options: []
       required: false

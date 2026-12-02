@@ -16,78 +16,85 @@ inputSchema:
     pages:
     - id: 1
       name: school_name
-      label: School
-      hint: School name
+      label: School Name
+      hint: Enter the name of the school the student attends.
       type: text
       options: []
       required: true
     - id: 2
-      name: street_name
-      label: prophets_name
-      hint: null
+      name: school_address
+      label: School Address
+      hint: Enter the street and city of the school if it helps identify the walking route.
       type: text
       options: []
       required: false
     - id: 3
-      name: prophets_name
-      label: Parent's Name
-      hint: Parent's name
+      name: student_name
+      label: Student Name
+      hint: Enter the full name of the student who will walk home alone.
       type: text
       options: []
       required: true
     - id: 4
-      name: school_name
-      label: School Address
-      hint: null
+      name: grade_level
+      label: Grade or Class
+      hint: Enter the student's grade level or class name.
       type: text
       options: []
       required: false
     - id: 5
-      name: prophets_name
-      label: Phone Number
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Enter the full name of the parent or guardian granting permission.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: school_name
-      label: Parent's Phone Number
-      hint: null
+      name: parent_phone_number
+      label: Parent or Guardian Phone Number
+      hint: Enter the best phone number to reach the parent or guardian.
       type: text
       options: []
       required: true
     - id: 7
-      name: prophets_name
-      label: Reason for walking home
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact Number
+      hint: Optional. Enter an alternate contact in case the parent or guardian cannot be reached.
       type: text
       options: []
       required: false
     - id: 8
-      name: school_phone_number
-      label: School Phone Number
-      hint: null
+      name: reason_for_walking
+      label: Reason for Walking Home Alone
+      hint: Briefly explain why the student needs to walk home alone.
       type: text
       options: []
       required: false
     - id: 9
-      name: parent_phone_number
-      label: School Administrator's Phone Number
-      hint: null
+      name: route_details
+      label: Walking Route Details
+      hint: Describe the planned route home, including main streets and crossings.
       type: text
       options: []
       required: false
     - id: 10
-      name: parent_phone_number
-      label: Parent's Phone Number
-      hint: null
+      name: school_administrator
+      label: School Administrator Name
+      hint: Enter the name of the school staff member who approves this permission.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: school_administrators
-      label: School Administrator
-      hint: null
-      type: text
+      name: permission_start_date
+      label: Permission Start Date
+      hint: Select the date this permission takes effect.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: permission_end_date
+      label: Permission End Date
+      hint: Select the date this permission ends. Leave blank if it applies for the rest of the school year.
+      type: date
       options: []
       required: false

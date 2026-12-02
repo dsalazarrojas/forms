@@ -1,50 +1,24 @@
-<Thinking>
-This form, "professional_recommendation_letter_form", is designed to collect information about an employee's professional experience and work history. The form is likely used for internal purposes such as performance reviews, promotions, or exit interviews. It appears to be a comprehensive form that collects multiple job titles, dates employed, job functions, and phone numbers for each job.
-
-The form has 25 fields across 5 pages, with fields labeled as "Name", "Title", "Email", "Job Title", "Company", "Date Employed", "Length of Employment", "Job Function", "Job Title Supervisor", "Supervisor Name", "Supervisor Title", "Work Phone", "Job Title 2", "Job Function 2", "Date Employed 2", "Work Phone 2", "Job Title 3", "Job Function 3", "Date Employed 3", "Work Phone 3", "Job Title 4", "Job Function 4", "Date Employed 4", "Work Phone 4", "Job Title 5", "Job Function 5" and finally "Job Title 5".
-</Thinking>
-
-# professional_recommendation_letter_form - Help Guide
-
+# Professional Recommendation Letter Request Form - Help Guide
 ## Purpose
-This form is used to collect and document an employee's professional experience, including job titles, dates employed, job functions, and contact information for each job.
+This form collects a structured professional recommendation for a candidate's job, program, or contract application. It is completed by a supervisor, colleague, or instructor who has directly observed the candidate's work. The responses create a letter-ready record that hiring teams can review alongside the candidate's other materials.
 
 ## How To Complete This Form
-1. Fill in your name and title.
-2. Enter your current and previous work email.
-3. List your current and previous job titles, one at a time.
-4. For each job, enter the company you worked for, the date you started and ended employment, and how long you were employed.
-5. Select or enter the job function(s) you performed in each role.
-6. Enter your contact information for each job, including work phone numbers.
-7. Repeat steps 3-6 for each additional job title.
+Enter the candidate's name and the opportunity they are pursuing so the letter is filed correctly. Provide your own name, title, organization, and contact details, then describe your relationship and how long you have known the candidate. Select an overall recommendation strength, write the recommendation in your own words with specific examples, and indicate whether you may be contacted for verification before dating and submitting.
 
 ## Field-by-Field Explanation
+* **Candidate Full Name** (`candidate_name`, required): Enter the candidate's full name as it should appear in the letter header.
+* **Position or Opportunity** (`position_applied_for`, required): Enter the role, program, or contract the candidate seeks, e.g., Marketing Associate, Graduate Scholarship.
+* **Recommender Full Name** (`recommender_name`, required): Enter your full name as the recommender.
+* **Recommender Title** (`recommender_title`, required): Enter your role at the time you worked with the candidate.
+* **Organization or Company** (`organization`, required): Enter your employer or institution.
+* **Recommender Email Address** (`recommender_email`, required): Enter your professional email for verification. Use a work address rather than a personal one if possible.
+* **Recommender Phone Number** (`recommender_phone`, optional): Enter a phone number if you are willing to be contacted by phone.
+* **Relationship to Candidate** (`relationship_to_candidate`, required): Briefly explain your working relationship and context, such as direct supervisor, project lead, or instructor.
+* **How Long Have You Known the Candidate** (`duration_known`, required): Choose the time span that best fits your relationship.
+* **Overall Recommendation Strength** (`recommendation_strength`, required): Select the level that honestly reflects your endorsement.
+* **Written Recommendation** (`written_recommendation`, required): Describe the candidate's key strengths, specific accomplishments you witnessed, and work habits. Avoid general praise without examples.
+* **May We Contact You for Verification** (`permission_to_contact`, required): Choose Yes if you consent to follow-up; choose No if you prefer contact only through email on file.
+* **Date** (`recommendation_date`, required): Select today's date or the date you finalized the letter.
 
-* **Name** (`Name`, `text`, required/optional): Enter your full name as it should appear on the document.
-* **Title** (`Title`, `text`, required/optional): Enter your current or previous title as it should appear on the document.
-* **Email** (`Email`, `email`, required/optional): Enter your work email address.
-* **Job Title** (`Job Title`, `text`, required/optional): Enter the title of your job.
-* **Company** (`Company`, `text`, required/optional): Enter the name of the company you worked for.
-* **Date Employed** (`Date Employed`, `date`, required/optional): Enter the date you started and ended employment.
-* **Length of Employment** (`Length of Employment`, `number`, required/optional): Enter the number of months or years you were employed.
-* **Job Function** (`Job Function`, `text`, required/optional): Enter a brief description of your job function(s).
-* **Job Title Supervisor** (`Job Title Supervisor`, `text`, required/optional): Enter the title of your supervisor.
-* **Supervisor Name** (`Supervisor Name`, `text`, required/optional): Enter the name of your supervisor.
-* **Supervisor Title** (`Supervisor Title`, `text`, required/optional): Enter the title of your supervisor.
-* **Work Phone** (`Work Phone`, `text`, required/optional): Enter your work phone number.
-* **Job Title 2** (`Job Title 2`, `text`, required/optional): Enter the title of your second job.
-* **Job Function 2** (`Job Function 2`, `text`, required/optional): Enter a brief description of your job function 2.
-* **Date Employed 2** (`Date Employed 2`, `date`, required/optional): Enter the date you started and ended employment 2.
-* **Work Phone 2** (`Work Phone 2`, `text`, required/optional): Enter your work phone number 2.
-* **Job Title 3** (`Job Title 3`, `text`, required/optional): Enter the title of your third job.
-* **Job Function 3** (`Job Function 3`, `text`, required/optional): Enter a brief description of your job function 3.
-* **Date Employed 3** (`Date Employed 3`, `date`, required/optional): Enter the date you started and ended employment 3.
-* **Work Phone 3** (`Work Phone 3`, `text`, required/optional): Enter your work phone number 3.
-* **Job Title 4** (`Job Title 4`, `text`, required/optional): Enter the title of your fourth job.
-* **Job Function 4** (`Job Function 4`, `text`, required/optional): Enter a brief description of your job function 4.
-* **Date Employed 4** (`Date Employed 4`, `date`, required/optional): Enter the date you started and ended employment 4.
-* **Work Phone 4** (`Work Phone 4`, `text`, required/optional): Enter your work phone number 4.
-* **Job Title 5** (`Job Title 5`, `text`, required/optional): Enter the title of your fifth job.
-* **Job Function 5** (`Job Function 5`, `text`, required/optional): Enter a brief description of your job function 5.
-* **Date Employed 5** (`Date Employed 5`, `date`, required/optional): Enter the date you started and ended employment 5.
-* **Work Phone 5** (`Work Phone 5`, `text`, required/optional): Enter your work phone number 5.
+## Before publishing
+Tailor the Position or Opportunity field to the decisions this form supports and make clear whether the written recommendation will be shared with the candidate or kept confidential — update your privacy notice to match. Do not imply that submitting this form guarantees employment, admission, or any outcome, and instruct recommenders to write only about what they directly observed without including protected health, family, or other sensitive personal information. Store completed recommendations with access controls and a defined retention period, and obtain the recommender's consent for verification contact before using phone or email for follow-up.

@@ -1,30 +1,35 @@
 # Event Completion Report Form - Help Guide
 ## Purpose
 
-This guide will walk you through the Event Completion Report Form. The form is used to report the status of completed events, providing valuable insights for event planners to improve future event planning and management.
+This form lets an event planner or organizer file a structured wrap-up report after an event finishes, so the planning team keeps a single record of what happened, what worked, and what to change next time. The person completing it records the event title, start and end dates, a short description, feedback, areas for improvement, and the final status. It is filled out after an event ends rather than before it, and it is not a registration or scheduling form.
 
 ## How To Complete This Form
 
-1. **Fill in the title**: Enter a brief title of the event that you are reporting on.
-2. **Select start and end dates**: Enter the start and end dates of the event.
+1. **Fill in the event title**: Enter the name of the event you are reporting on, exactly as it appeared in your schedule.
+2. **Select start and end dates**: Enter the first and last day of the event.
 3. **Describe the event**: Provide a brief description of the event, including any notable details or outcomes.
-4. **Leave feedback**: Share any feedback or comments about the event, including any areas that could be improved.
-5. **Document future planning efforts**: Outline any plans or actions you will take to improve or build upon the event in the future.
-6. **Mark event status**: Select the current status of the event from the options provided.
+4. **Leave feedback**: Share any feedback or comments about the event, including what went well.
+5. **Document areas for improvement**: Note anything that should change for next time.
+6. **List future planning efforts**: Outline any plans or actions you will take to build on the event in the future.
+7. **Mark event status**: Select the current status of the event from the options provided.
 
 ## Field-by-Field Explanation
 
-* **Title** (Required): A brief title of the event.
-* **Start Date** (Required): The date the event started.
-* **End Date** (Required): The date the event ended.
-* **Description** (Optional): A detailed description of the event, including any notable details or outcomes.
-* **Feedback** (Optional): Share any feedback or comments about the event, including any areas that could be improved.
-* **Areas for Improvement** (Optional): Outline any plans or actions you will take to improve or build upon the event in the future.
-* **Future Planning Efforts** (Optional): Document any plans or actions you will take to improve or build upon the event in the future.
+* **Event Title** (Required): The name of the event you are reporting on.
+* **Start Date** (Required): The first day of the event.
+* **End Date** (Required): The last day of the event.
+* **Event Description** (Optional): A brief description of the event, including any notable details or outcomes.
+* **Feedback** (Optional): Share any feedback or comments about the event, including what went well and what fell short.
+* **Areas for Improvement** (Optional): Note anything that should change or be handled differently next time.
+* **Future Planning Efforts** (Optional): Document any plans or actions you will take to build on the event in the future.
 * **Event Completion Status** (Required): Select the current status of the event from the options provided:
 	+ **Completed**: The event has been fully completed and concluded.
 	+ **In Progress**: The event is still ongoing and not yet completed.
 	+ **Cancelled**: The event was cancelled before completion.
+
+## Before Publishing
+
+Before you make this form live, decide who is allowed to file a completion report and keep the form private to your planning team if you do not want attendees changing the status. Confirm the start and end date fields stay as date fields so reports can be sorted chronologically. If these reports feed into budget or attendance reviews, tell your team that reports should be filed within a set number of days after the event closes.
 
 ## Tips
 

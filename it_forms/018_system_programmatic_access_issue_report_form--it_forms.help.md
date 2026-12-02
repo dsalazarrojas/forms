@@ -1,33 +1,26 @@
-<thinking>...This form is used to report issues with system programmatic access. The form is used by users to report any technical issues or problems they encounter when accessing the system programmatically. This report helps the system administrators to understand the nature of the issue and to take the necessary steps to resolve it. Before filling out this form, ensure that you are reporting a real issue with the system programmatically and not just a general comment or suggestion. Also, please do not fill out this form if you have already reported the issue, or if the issue is already being worked on. This will help the system administrators to focus on the issues that need to be addressed first. The form is divided into several sections that will guide you through the process of reporting the issue. Please read each section carefully to ensure that you are providing all the necessary information to help the system administrators understand the issue. 
-
-# System Programmatic Access Issue Report Form - Help Guide
+# System Programmatic Access Issue Report Form
 
 ## Purpose
-This form is used to report issues with system programmatic access. It is a crucial tool for the system administrators to understand and resolve technical issues that users may be experiencing when accessing the system programmatically.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form lets users report problems they encounter when accessing a system programmatically, such as API or integration failures. IT administrators use the reports to understand the nature of each issue and coordinate a resolution. It collects a description of the problem, the affected system or endpoint, any error message, priority, and the reporter's contact details.
 
-1. Fill in the `System Programmatic Access Issue Report Form` section with a short title that summarizes the issue you are reporting.
-2. Select the correct category for the issue you are reporting, either `IT Forms` or `Other`.
-3. Provide a detailed description of the issue you are experiencing.
-4. Choose the priority of the issue as `Low`, `Medium`, or `High`.
-5. Enter your name and email address so that we can contact you for further information.
-6. Provide your phone number so that we can reach out to you if necessary.
-7. Add any additional comments or information about the issue in the `Additional Comments` section.
-8. If applicable, attach any relevant files or screenshots that can help to diagnose the issue.
+## Field guide
 
-## Field-by-Field Explanation
+- **Issue Title** — A short, descriptive summary of the problem you encountered (required).
+- **Issue Category** — The type of system you were accessing, such as API access or authentication (required).
+- **Detailed Description** — What happened, what you were trying to do, and the steps that led to the issue (required).
+- **System or Endpoint** — Optional; the system, service, or endpoint you were accessing.
+- **Error Message or Code** — Optional; any error message, status code, or response you received.
+- **Priority** — How urgent the issue is for your work (Low / Medium / High) (required).
+- **Your Name** — Your name so the IT team can follow up (required).
+- **Your Email** — An email where the IT team can reach you about this issue (required).
+- **Additional Comments** — Optional; anything else that may help diagnose the issue.
 
-* **System Programmatic Access Issue Report Form** (`form_title`, text, required: false): This is the title of the issue you are reporting. Please enter a short and descriptive title that summarizes the issue.
-* **Category** (`category`, select_one, required: false): Choose the correct category for the issue you are reporting, either `IT Forms` or `Other`.
-* **Description** (`description`, text, required: false): Please provide a detailed description of the issue you are experiencing. Be as specific as possible about the steps you took to encounter the issue and what you were doing when the issue occurred.
-* **Priority** (`form_priority`, select_one, required: false): Choose the priority of the issue as `Low`, `Medium`, or `High`.
-* **Submitter** (`form_submitter`, text, required: false): Enter your name so that we can contact you for further information.
-* **Email** (`form_submitter_email`, email, required: false): Enter your email address so that we can reach out to you if necessary.
-* **Phone** (`form_submitter_phone`, text, required: false): Provide your phone number so that we can reach out to you if necessary.
-* **Comments** (`form_comments`, text, required: false): Add any additional comments or information about the issue in this section.
-* **Attachment** (`form_attachment`, note, required: false): If applicable, attach any relevant files or screenshots that can help to diagnose the issue.
-* **Additional Comments** (`form_comments`, text, required: false): Add any additional comments or information about the issue in this section.
-* **Submitter** (`form_submitter`, text, required: false): Enter your name so that we can contact you for further information.
-* **Resolution** (`form_resolution`, text, required: false): Please enter a brief description of the steps that you took to resolve the issue, or any other relevant information about the resolution.
+The title, category, description, priority, name, and email are required so the team has enough to start work; endpoint, error, and comments are optional but often speed up diagnosis.
+
+## Before publishing
+
+- Confirm that the category options match the systems you actually support; replace or extend them before going live so reporters aren't forced into a wrong bucket.
+- State whether error logs or screenshots should be included, and how reporters can share them securely — do not ask users to paste credentials or API keys into this form.
+- Define what each priority level means (for example, a target response time) so reporters and the team share expectations.
+- Only route reports to the mailbox of people who can actually triage them, and make sure the confirmation message says what happens next.

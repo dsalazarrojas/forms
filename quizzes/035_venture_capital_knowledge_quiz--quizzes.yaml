@@ -1,45 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: venture_capital_knowledge_quiz
+    title: Venture Capital Knowledge Quiz
     pages:
     - id: 1
-      name: venture_capital_knowledge_quiz
-      label: venture capital knowledge quiz
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: venture_capital_knowledge_quiz
-      label: quiz questions
-      hint: null
+      name: q1
+      label: Which of the following is a type of private equity firm?
+      hint: Choose the answer that best fits.
       type: select_one
       options:
-      - Which of the following is a type of private equity firm?
       - Venture Capital
-      - Private Equity
       - Hedge Funds
       - Family Offices
-      required: false
+      - Investment Banks
+      required: true
+    - id: 2
+      name: q2
+      label: A venture capital fund typically invests in which stage of companies?
+      hint: Choose the answer that best fits.
+      type: select_one
+      options:
+      - Publicly traded corporations
+      - Early-stage and high-growth startups
+      - Government agencies
+      - Municipal bond issuers
+      required: true
     - id: 3
-      name: venture_capital_knowledge_quiz
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q3
+      label: What is the term for the ownership stake a venture capital firm receives for its investment?
+      hint: Choose the answer that best fits.
+      type: select_one
+      options:
+      - Equity
+      - Debt
+      - Royalty
+      - Dividend
+      required: true
     - id: 4
-      name: venture_capital_knowledge_quiz
-      label: email
-      hint: null
-      type: email
+      name: q4
+      label: What does a Series A round refer to?
+      hint: Choose the answer that best fits.
+      type: select_one
+      options:
+      - The first funding round for an initial public offering
+      - A significant early round of financing after seed funding
+      - The company's annual audit
+      - The founder's salary negotiation
+      required: true
+    - id: 5
+      name: q5
+      label: Which of the following best describes a term sheet?
+      hint: Choose the answer that best fits.
+      type: select_one
+      options:
+      - A document outlining the key terms of a proposed investment
+      - A legally binding purchase order
+      - A tax filing form
+      - A bank statement
+      required: true
+    - id: 6
+      name: q6
+      label: A unicorn in venture capital refers to a startup valued at what level?
+      hint: Choose the answer that best fits.
+      type: select_one
+      options:
+      - $10 million or more
+      - $100 million or more
+      - $1 billion or more
+      - $10 billion or more
+      required: true
+    - id: 7
+      name: q7
+      label: What is a common exit strategy for venture capital investors?
+      hint: Choose the answer that best fits.
+      type: select_one
+      options:
+      - Initial public offering
+      - Filing for bankruptcy
+      - Converting to a nonprofit
+      - Donating shares
+      required: true
+    - id: 8
+      name: q8
+      label: What does due diligence mean in the context of a venture investment?
+      hint: Choose the answer that best fits.
+      type: select_one
+      options:
+      - Researching and reviewing a company before investing
+      - Paying a finder's fee
+      - Signing the term sheet immediately
+      - Publicizing the deal
+      required: true
+    - id: 9
+      name: respondent_name
+      label: Your name
+      hint: Optional. We use it only to identify your responses.
+      type: text
       options: []
       required: false
-    - id: 5
-      name: venture_capital_knowledge_quiz
-      label: phone
-      hint: null
-      type: text
+    - id: 10
+      name: respondent_email
+      label: Your email
+      hint: Optional. We can send your quiz results to this address.
+      type: email
       options: []
       required: false

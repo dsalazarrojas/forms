@@ -1,43 +1,37 @@
-# office_and_hangar_sublease_form - Help Guide
+# Office and Hangar Sublease Request Form - Help Guide
 ## Purpose
-This form collects information for an office and hangar sublease agreement, ensuring a formal understanding between the tenant and property manager.
+
+This form is for tenants who want to request permission to sublease office space and a hangar from their current landlord or property manager. It collects the proposed sublease dates, the tenant's legal name and contact details, and a summary of the proposed terms so the property manager can review the request. Filling it out gives the property manager the information needed to decide whether to approve the sublease and to prepare the formal sublease agreement.
 
 ## How To Complete This Form
 
-To complete the form, follow these steps:
-1. Fill in all required fields with accurate and relevant information.
-2. Ensure all required fields are filled before proceeding.
-3. Review the form carefully for any potential errors or misunderstandings.
+1. Describe what you are requesting to sublease, including which office suite and hangar, in the Sublease Request field.
+2. Select the proposed start and end dates and the rental term unit (weeks, months, or years).
+3. Enter the tenant's legal name, company (if the sublease is for a business), email, and phone number.
+4. Outline the proposed terms and conditions, such as rent, utilities, hangar access, and notice requirements.
+5. Select the tenant acknowledgement and type your full legal name as your signature.
+6. Leave the approval fields (Sublease Approval, Approval Reason, Approval Date, Property Manager Signature) blank - they are completed by the property manager.
 
 ## Field-by-Field Explanation
-* **Sublease Request**: A brief description of the sublease request, outlining the purpose and scope of the agreement.
-* **Start Date**: The date the sublease is scheduled to begin. Use the date format MM/DD/YYYY.
-* **End Date**: The date the sublease is scheduled to end. Use the date format MM/DD/YYYY.
-* **Rental Term**: Select the duration of the sublease, either Weeks, Months, or Years.
-* **Sublease Start Date**: The date the sublease is actually starting. Use the date format MM/DD/YYYY.
-* **Sublease End Date**: The date the sublease is actually ending. Use the date format MM/DD/YYYY.
-* **Sublease Rental Term**: Select the duration of the sublease, either Weeks, Months, or Years.
-* **Tenant Name**: The name of the tenant, as they will be referred to in the agreement.
-* **Company**: If the sublease is for a business, include the company name.
-* **Email**: The contact email address for the tenant or property manager.
-* **Phone**: The contact phone number for the tenant or property manager.
-* **Property Manager**: The name of the property manager, if different from the tenant.
-* **Tenant Signature**: A note field for the tenant to sign and date the agreement.
-* **Manager Signature**: A note field for the property manager to sign and date the agreement.
-* **Approval**: Select whether the sublease is approved or denied.
-* **Notes**: Any additional comments or information regarding the sublease.
-* **Approval Date**: The date the approval was granted.
-* **Approval Time**: The time the approval was granted.
-* **Approval Reason**: A brief explanation for the approval or denial.
-* **Comments**: Additional comments or information regarding the sublease.
-* **Approval Signature**: A note field for the property manager to sign and date the agreement.
-* **Tenant Acknowledgement**: A field for the tenant to acknowledge and sign the agreement.
-* **Manager Acknowledgement**: A field for the property manager to acknowledge and sign the agreement.
-* **Sublease Agreement**: A field for the tenant and property manager to outline the terms and conditions of the sublease.
-* **Notes**: Any additional comments or information regarding the sublease.
 
-## Tips
-- Ensure accurate and valid information is entered.
-- Review and sign the agreement with care and attention.
-- Consult with the property manager if any field is unclear or requires further explanation.
-- Save a copy of the completed form for future reference.
+* **Sublease Request**: Describe what you are requesting to sublease, for example the office suite number and which hangar, and the purpose of the sublease.
+* **Sublease Start Date**: Select the first day of the proposed sublease term.
+* **Sublease End Date**: Select the last day of the proposed sublease term.
+* **Rental Term**: Select how the sublease term is measured - Weeks, Months, or Years.
+* **Tenant Name**: Enter the full legal name of the person or business entering the sublease.
+* **Company**: If the sublease is for a business, enter the company name.
+* **Email Address**: Enter the email address to use for all correspondence about this sublease.
+* **Phone Number**: Enter the phone number where you can be reached, including the area code.
+* **Property Manager**: Enter the name of the property manager handling this sublease, if known.
+* **Proposed Terms and Conditions**: Outline the key terms of the proposed sublease, such as rent, utilities, hangar access, and notice requirements.
+* **Tenant Acknowledgement**: Select this option to confirm that the information above is accurate and that you are authorized to submit this request.
+* **Tenant Signature**: Type your full legal name to sign this request.
+* **Additional Notes**: Add any other information relevant to your sublease request.
+* **Sublease Approval**: Completed by the property manager - select Approved or Denied, or leave as Pending while the request is under review.
+* **Approval Reason**: Completed by the property manager - briefly explain the approval or denial decision.
+* **Approval Date**: Completed by the property manager - select the date the decision was made.
+* **Property Manager Signature**: Completed by the property manager - type your full name to sign the decision.
+
+## Before Publishing
+
+This is a legal form, so have a lawyer review the final sublease agreement and the way this request form feeds into it before publishing - this form captures a request and an outline of terms, but it is not a binding sublease agreement and should not be described as one. Confirm what evidence of authorization the tenant must provide if they are signing on behalf of a company, and whether the property manager needs a copy of the master lease before approving. Decide how the manager will collect a wet or electronic signature for the final agreement, since typing a name in this form is not a legally sufficient signature for the binding lease. Check whether local law requires any disclosures or notice periods for aviation hangar subleases, and keep a record of every submission for the property file.

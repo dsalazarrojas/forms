@@ -4,98 +4,97 @@ inputSchema:
     title: Exhibition Booking Form
     pages:
     - id: 1
-      name: exhibition_name
-      label: exhibitionName
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Reserve a booth for the upcoming exhibition by filling in your organization details, preferred booth type, and the dates you will be present. Fields marked as required must be completed before you can submit.
+      type: note
       options: []
       required: false
     - id: 2
-      name: start_date
-      label: startDate
-      hint: null
-      type: date
+      name: company_name
+      label: Company or Organization Name
+      hint: The name of the company or organization that will appear on the booth.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: end_date
-      label: endDate
-      hint: null
-      type: date
+      name: contact_person
+      label: Contact Person
+      hint: Full name of the person who will manage this booking and be on site during the exhibition.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: booth_type
-      label: boothType
-      hint: null
-      type: select_one
-      options:
-      - BoothType:Booth 1
-      - BoothType:Booth 2
-      - BoothType:Booth 3
-      required: false
+      name: email
+      label: Email Address
+      hint: We will send the booking confirmation and exhibitor instructions to this address.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: exhibition_name
-      label: exhibitionName
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A phone number we can reach you at during the event. Include the country code for international numbers.
       type: text
       options: []
       required: false
     - id: 6
-      name: company
-      label: company
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: booth_type
+      label: Booth Type
+      hint: Select the booth size and location you would like to book. Availability is confirmed after submission.
+      type: select_one
+      options:
+      - Standard Booth
+      - Premium Booth
+      - Corner Booth
+      - Double Booth
+      required: true
     - id: 7
-      name: representative
-      label: representative
-      hint: null
-      type: text
+      name: start_date
+      label: Exhibition Start Date
+      hint: The first day your booth will be set up and staffed at the exhibition.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: end_date
+      label: Exhibition End Date
+      hint: The last day your booth will be staffed at the exhibition.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
+      name: additional_services
+      label: Additional Services
+      hint: Select every service your booth will need. Choose all that apply, or select None needed if you do not require any.
+      type: select_multiple
+      options:
+      - Electricity supply
+      - Wi-Fi access
+      - Table and chairs
+      - Banner display
+      - None needed
       required: false
     - id: 10
       name: comments
-      label: comments
-      hint: null
+      label: Special Requests or Comments
+      hint: Use this space for any special requests, such as accessibility needs or preferred booth placement.
       type: text
       options: []
       required: false
     - id: 11
       name: confirm_booking
-      label: confirmBooking
-      hint: null
+      label: Booking Confirmation
+      hint: Let us know whether you are ready to confirm this booking now or still deciding.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Yes, confirm my booking
+      - Not yet, I am still deciding
+      required: true
     - id: 12
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: exhibition_booking_form_page_3
-      label: ExhibitionBookingFormPage3
-      hint: null
-      type: text
+      name: thank_you
+      label: Thank You
+      hint: Thank you for your booking request. Our team will contact you to confirm availability and next steps.
+      type: note
       options: []
       required: false

@@ -50,6 +50,13 @@ This form is designed to collect information from parents or guardians to regist
 * **Technology Use Agreement**: Confirm that you agree to the technology use guidelines and that your child will use technology responsibly.
 * **Parent/Guardian Signature**: Sign the electronic signature to confirm registration.
 
+## Before publishing
+
+- This form collects information about a minor, including medical conditions, medications, and allergies, plus a photo release. Make sure your program follows the applicable data-protection and children's-privacy rules in your jurisdiction, and restrict access to the responses to the staff who need them.
+- The medical questions are for the student's safety during the class only — they are not a medical assessment. Tell staff to refer any health questions to the parent or a physician rather than interpreting the answers.
+- Review the photo release, technology use, and terms sections against your program's actual policies before sharing, and make it clear that the photo release can be declined without affecting registration.
+- Confirm the dismissal and authorized-adult arrangements match your check-out procedure, and test the submission path with a sample registration before opening it to parents.
+
 ## Tips
 
 * Please ensure that all required fields are completed accurately and thoroughly.

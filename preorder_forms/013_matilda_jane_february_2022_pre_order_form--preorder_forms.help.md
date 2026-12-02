@@ -1,59 +1,41 @@
-# matilda_jane_february_2022_pre_order_form - Help Guide
+# Matilda Jane February 2022 Pre-Order Form - Help Guide
 ## Purpose
-The matilda_jane_february_2022_pre_order_form is a form designed to collect information from customers for pre-orders of products. This form is intended to ensure that all necessary information is collected before the order is fulfilled.
+
+This form lets customers pre-order items from the Matilda Jane February 2022 collection before they are in stock. Shoppers provide their contact information, the piece they want (name, color, size, and quantity), and their shipping details so the order can be confirmed and delivered when the collection arrives. Collecting shipping cost and tax details up front avoids surprises at checkout and lets the team prepare accurate invoices.
 
 ## How To Complete This Form
-To complete this form, please follow the instructions below:
 
-1. Enter your First Name in the text field labeled "First Name".
-2. Enter your last name in the text field labeled "last_name".
-3. Enter your email address in the email field labeled "email".
-4. Enter your phone number in the text field labeled "phone".
-5. Select the date you would like to order the product in the date field labeled "order_date".
-6. Enter the quantity of the product you would like to order in the text field labeled "quantity".
-7. Enter the shipping cost in the number field labeled "shipping_cost".
-8. Select the currency of the shipping cost in the select_one field labeled "shipping_cost_currency".
-9. Select whether the shipping cost includes tax in the select_multiple field labeled "shipping_cost_tax".
-10. Select the shipping method in the select_one field labeled "shipping_method".
-11. Enter the shipping address in the text field labeled "shipping_address".
-12. Enter the shipping post office code in the text field labeled "shipping_postal_code".
-13. Enter the city for the shipping address in the text field labeled "shipping_city".
-14. Enter the state or province for the shipping address in the text field labeled "shipping_state".
-15. Select the country for the shipping address in the select_one field labeled "shipping_country".
-16. Optionally, enter any order notes in the text field labeled "order_notes".
-17. Optionally, enter any customer notes in the text field labeled "customer_notes".
-18. Enter the product ID in the number field labeled "product_id".
-19. Enter the name of the product in the text field labeled "item_name".
-20. Enter a brief description of the product in the text field labeled "item_description".
-21. Enter the color of the product in the text field labeled "item_color".
-22. Enter the size of the product in the text field labeled "item_size".
-23. Enter the weight of the product in the text field labeled "item_weight".
-24. Enter the length of the product in the text field labeled "item_length".
-25. Select the date you would like to order the product in the date field labeled "order_date".
+1. Enter your first and last name, plus an email and phone number the carrier can use.
+2. Set the date you are placing the pre-order.
+3. Tell us which item you want: name, color, and size from the collection.
+4. Enter the quantity you would like to pre-order.
+5. Provide the shipping cost, its currency, and whether that cost already includes tax.
+6. Select a shipping carrier and enter the complete delivery address.
+7. Add any order or customer notes, then submit.
 
 ## Field-by-Field Explanation
-* **First Name** (`First Name`, text, required): Enter your first name to associate with this order.
-* **last_name** (`last_name`, text, required): Enter your last name to associate with this order.
-* **email** (`email`, email, required): Enter your email address to be able to contact you after the order is fulfilled.
-* **phone** (`phone`, text, required): Enter your phone number to be able to contact you after the order is fulfilled.
-* **order_date** (`order_date`, date, required): Select the date you would like to order the product.
-* **quantity** (`quantity`, text, required): Enter the number of products you would like to order.
-* **shipping_cost** (`shipping_cost`, number, required): Enter the shipping cost for the order.
-* **shipping_cost_currency** (`shipping_cost_currency`, select_one, required): Select the currency of the shipping cost.
-* **shipping_cost_tax** (`shipping_cost_tax`, select_multiple, required): Select whether the shipping cost includes tax.
-* **shipping_method** (`shipping_method`, select_one, required): Select the shipping method for the order.
-* **shipping_address** (`shipping_address`, text, required): Enter the address where you would like the product to be shipped.
-* **shipping_postal_code** (`shipping_postal_code`, text, required): Enter the post office code for the shipping address.
-* **shipping_city** (`shipping_city`, text, required): Enter the city for the shipping address.
-* **shipping_state** (`shipping_state`, text, required): Enter the state or province for the shipping address.
-* **shipping_country** (`shipping_country`, select_one, required): Select the country for the shipping address.
-* **order_notes** (`order_notes`, text, optional): Enter any additional notes or comments for the order.
-* **customer_notes** (`customer_notes`, text, optional): Enter any additional notes or comments for the customer.
-* **product_id** (`product_id`, number, required): Enter the ID of the product.
-* **item_name** (`item_name`, text, required): Enter the name of the product.
-* **item_description** (`item_description`, text, required): Enter a brief description of the product.
-* **item_color** (`item_color`, text, required): Enter the color of the product.
-* **item_size** (`item_size`, text, required): Enter the size of the product.
-* **item_weight** (`item_weight`, text, required): Enter the weight of the product.
-* **item_length** (`item_length`, text, required): Enter the length of the product.
-* **order_date** (`order_date`, date, required): Select the date you would like to order the product.
+
+* **First Name**: Enter your first name so we can label your pre-order correctly.
+* **Last Name**: Enter your last name so we can label your pre-order correctly.
+* **Email Address**: Provide a valid email so we can send your order confirmation and tracking updates.
+* **Phone Number**: Enter the phone number the shipping carrier can use if they have questions about delivery.
+* **Pre-Order Date**: Select the date you are placing this pre-order.
+* **Item Name**: Enter the name of the piece you are pre-ordering from the collection.
+* **Color**: Select or enter the colorway of the item you are pre-ordering.
+* **Size**: Enter the size you want. Refer to the size chart in the product listing before ordering.
+* **Quantity**: Enter the number of items you want to pre-order.
+* **Shipping Cost**: Enter the shipping cost for this order, if it was quoted at checkout.
+* **Shipping Cost Currency**: Select the currency for the shipping cost you entered.
+* **Does the Shipping Cost Include Tax?**: Choose whether the shipping cost already includes tax.
+* **Shipping Method**: Select the shipping carrier you prefer for this pre-order.
+* **Shipping Address**: Enter the street address where the order should be delivered.
+* **Shipping City**: Enter the city for the shipping address.
+* **Shipping State or Province**: Enter the state or province for the shipping address.
+* **Shipping Postal Code**: Enter the ZIP or postal code for the shipping address.
+* **Shipping Country**: Select the country where the order should be delivered.
+* **Order Notes**: Include anything else we should know about your order, such as gift wrapping or a delivery deadline.
+* **Customer Notes**: Leave a note for the team if you have specific instructions or preferences for your order.
+
+## Before Publishing
+
+Confirm the February 2022 collection dates before publishing - this is a pre-order form, so state the expected shipping or fulfillment date clearly in your confirmation message so customers know when to expect their items. Verify that the shipping carriers listed (USPS, UPS, FedEx) are the ones you actually use, and decide whether the Shipping Cost field should be filled in by you rather than the customer; if you quote shipping after the order, mark that field as not required. Because pre-orders are charged before items ship, confirm your refund and cancellation policy is displayed somewhere customers can see it, and make sure a staff member is assigned to review each submission and send confirmations.

@@ -1,52 +1,32 @@
-# quality_metric_adjustment_request_form - Help Guide
+# Quality Metric Adjustment Request — Help Guide
+
 ## Purpose
-This form is used to submit a request for quality metric adjustment. It is intended for submitters to provide additional information about the request, including the submitter's and reviewer's contact details, metric name, and reason for the request. The form also allows for the submission of additional comments and notes.
+This form requests a documented correction to a quality metric that was reported incorrectly due to a data, calculation, or scope error. It is used by staff, analysts, and managers who own or report a metric and need a reviewed audit trail for the change. The request captures who is asking, which metric and period are affected, current and corrected values, and the evidence behind the correction.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the "Submit Request" option to indicate that you are submitting a request for quality metric adjustment.
-2. Choose the date for the request from the calendar or date picker.
-3. Enter the name of the metric for which you are requesting an adjustment.
-4. Enter the value of the metric being adjusted.
-5. Provide a reason for the request in the "Reason" field.
-6. Select the department related to the request.
-7. Enter your team name if applicable.
-8. Enter your comments as the submitter.
-9. Enter the reviewer's comments if they have reviewed the request.
-10. Enter the submitter's name, title, and organization if applicable.
-11. Enter the reviewer's name, title, and organization if applicable.
-12. Enter the submitter's phone number and email if applicable.
-13. Enter the reviewer's phone number and email if applicable.
-14. Select the metric type.
-15. Select the adjustment type.
-16. Enter any additional comments from the submitter and reviewer.
-17. Select the approval status.
-18. Enter any submitter notes.
+1. Enter your name, email, department, and submission date.
+2. Identify the metric — name, type, reporting period, current value, requested adjusted value, and adjustment type.
+3. Explain the reason, reference supporting evidence reviewers can verify, name a reviewer if known, set urgency, and confirm the acknowledgment before submitting.
 
 ## Field-by-Field Explanation
-* **Submit Request**: This field allows you to indicate that you are submitting a request for quality metric adjustment.
-* **Date**: Enter the date for the request.
-* **Metric Name**: Enter the name of the metric being adjusted.
-* **Metric Value**: Enter the value of the metric being adjusted.
-* **Reason**: Provide a reason for the request.
-* **Department**: Select the department related to the request.
-* **Team Name**: Enter your team name if applicable.
-* **Submitter Comments**: Enter any comments from the submitter.
-* **Reviewer Comments**: Enter any comments from the reviewer.
-* **Submitter Name**: Enter your name as the submitter.
-* **Submitter Title**: Enter your title as the submitter.
-* **Submitter Organization**: Enter your organization if applicable.
-* **Reviewer Name**: Enter the name of the reviewer.
-* **Reviewer Title**: Enter the title of the reviewer.
-* **Reviewer Organization**: Enter the organization of the reviewer if applicable.
-* **Submitter Phone**: Enter your phone number as the submitter.
-* **Reviewer Phone**: Enter the phone number of the reviewer if applicable.
-* **Submitter Email**: Enter your email address as the submitter.
-* **Reviewer Email**: Enter the email address of the reviewer if applicable.
-* **Metric Type**: Select the metric type.
-* **Adjustment Type**: Select the adjustment type.
-* **Submitter Comments Other**: Enter any additional comments from the submitter.
-* **Reviewer Comments Other**: Enter any additional comments from the reviewer.
-* **Approval Status**: Select the approval status.
-* **Submitter Note**: Enter any notes from the submitter.
+
+* **Requester Name** (`requester_name`, text, required): Submitter accountable for accuracy.
+* **Requester Email** (`requester_email`, email, required): Decision notification address.
+* **Department or Team** (`requester_department`, text, required): Owning unit for the metric.
+* **Submission Date** (`submission_date`, date, required): Request date.
+* **Metric Name** (`metric_name`, text, required): Name as shown in the dashboard or report.
+* **Metric Type** (`metric_type`, select_one, required): Quality domain.
+* **Reporting Period** (`reporting_period`, text, required): Period impacted.
+* **Current Metric Value** (`current_metric_value`, number, required): Existing reported value.
+* **Requested Adjusted Value** (`requested_adjusted_value`, number, required): Proposed corrected value.
+* **Adjustment Type** (`adjustment_type`, select_one, required): Category of error.
+* **Reason for Adjustment** (`reason_for_adjustment`, note, required): Specific explanation and verification method.
+* **Supporting Evidence Reference** (`supporting_evidence`, text, required): Where reviewers can verify — ticket, export, or file path.
+* **Reviewer or Manager Name** (`reviewer_name`, text, optional): Intended reviewer.
+* **Urgency** (`urgency`, select_one, required): Timing of the needed correction.
+* **Acknowledgment** (`acknowledgment`, select_one, required): Attests information is accurate.
+
+## Before publishing
+
+Route this form to your quality governance or data steward workflow and align urgency levels with your reporting calendar and any regulatory deadlines. This request is for internal correction and audit-trailing only; it does not by itself validate the new value or guarantee acceptance, and reviewers must independently verify evidence before updating any system of record. Do not paste protected health information, personal data, or full patient identifiers into the form — reference evidence by ID or secure location and restrict access to approved reviewers with retention per your compliance policy.
+

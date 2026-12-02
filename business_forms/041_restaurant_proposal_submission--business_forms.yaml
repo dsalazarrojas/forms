@@ -1,67 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: restaurant-proposal-submission-form
+    title: Restaurant Proposal Submission Form
     pages:
     - id: 1
-      name: restaurant_concept
-      label: Restaurant Concept
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: business_plan
-      label: Business Plan
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: restaurant_name
-      label: Restaurant Name
-      hint: null
+      label: Proposed Restaurant Name
+      hint: Enter the working name for the concept.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: proposer_name
+      label: Your Name
+      hint: Enter your full name.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: proposer_email
+      label: Email Address
+      hint: Enter your email for proposal updates.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: owner_name
-      label: Owner Name
-      hint: null
+      name: proposer_phone
+      label: Phone Number
+      hint: Enter your daytime phone number.
       type: text
       options: []
       required: false
     - id: 5
-      name: owner_email
-      label: Owner Email
-      hint: null
-      type: email
+      name: restaurant_concept
+      label: Restaurant Concept
+      hint: Briefly describe the cuisine and dining style.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: cuisine_type
+      label: Cuisine Type
+      hint: Select the primary cuisine category.
+      type: select_one
+      options:
+      - American
+      - Italian
+      - Asian Fusion
+      - Mexican
+      - Mediterranean
+      - Other
+      required: true
+    - id: 7
+      name: target_location
+      label: Preferred Location
+      hint: Enter the neighborhood or address you are targeting.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: service_model
+      label: Service Model
+      hint: Select the intended service style.
+      type: select_one
+      options:
+      - Full Service
+      - Fast Casual
+      - Counter Service
+      - Ghost Kitchen
+      - Food Hall Stall
+      required: true
+    - id: 9
+      name: estimated_budget
+      label: Estimated Initial Budget
+      hint: Select the budget range for the project.
+      type: select_one
+      options:
+      - Under 50k
+      - 50k to 150k
+      - 150k to 500k
+      - Over 500k
+      required: false
+    - id: 10
+      name: business_plan_summary
+      label: Business Plan Summary
+      hint: Summarize target market, operations, and projections.
       type: text
       options: []
       required: false
-    - id: 7
-      name: location
-      label: Location
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 8
-      name: property_manager
-      label: Property Manager
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Add timeline, team background, or other context.
+      type: text
+      options: []
       required: false

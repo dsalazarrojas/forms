@@ -1,85 +1,62 @@
 inputSchema:
   type: object
   properties:
-    title: full_width_contact_page_responsive
+    title: Customer Support Contact Form
     pages:
     - id: 1
       name: contact_name
-      label: contact name
-      hint: null
+      label: Your Name
+      hint: Who we should address our reply to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_email
-      label: contact email
-      hint: null
+      label: Email Address
+      hint: Our reply will be sent here, so double-check for typos.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_phone
-      label: contact phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Include it only if you would prefer a call back.
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_message
-      label: contact message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: contact_address
-      label: contact address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: embedded_iframe_url
-      label: embed iframe url
-      hint: url of the embedded iframe
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: embedded_iframe_width
-      label: embed iframe width
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: embedded_iframe_height
-      label: embed iframe height
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: embedded_iframe_alignment
-      label: embed iframe alignment
-      hint: none, center, left, right
+      name: topic
+      label: What Is Your Message About
+      hint: Picking the right topic gets your message to the right team faster.
       type: select_one
       options:
-      - center
-      - left
-      - right
-      required: false
-    - id: 10
-      name: embedded_iframe_margin
-      label: embed iframe margin
-      hint: px
-      type: number
+      - General Question
+      - Order Or Booking
+      - Billing And Payments
+      - Feedback Or Complaint
+      - Partnership Or Press
+      required: true
+    - id: 5
+      name: contact_message
+      label: Your Message
+      hint: Include any reference numbers, dates, or order details so we can help without going back and forth.
+      type: text
       options: []
+      required: true
+    - id: 6
+      name: preferred_reply
+      label: Preferred Reply Method
+      hint: How you would like us to get back to you.
+      type: select_one
+      options:
+      - Email
+      - Phone Call
+      - No Preference
       required: false
-    - id: 11
-      name: embedded_iframe_padding
-      label: embed iframe padding
-      hint: px
-      type: number
+    - id: 7
+      name: privacy_note
+      label: How We Handle Your Message
+      hint: Your message goes to the team responsible for the topic you selected. We keep contact submissions for 12 months and never share them outside the company.
+      type: note
       options: []
       required: false

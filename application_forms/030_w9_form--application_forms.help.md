@@ -1,33 +1,36 @@
-The W9 Form is used to collect personal information from individuals or entities that need to provide a W9 form, which is a tax form required by the Internal Revenue Service (IRS) for reporting certain types of income, such as non-employee compensation. This form is often used for tax purposes and needs to be completed accurately to ensure compliance.
-
-Before proceeding, please verify that you are completing this form for a valid purpose and that you have the necessary permissions and information to complete it accurately.
-
-# W9 Form - Help Guide
+# W-9 Information Request Form - Help Guide
 
 ## Purpose
-The W9 Form is a tax form used to report certain types of income, such as non-employee compensation. It is used by the Internal Revenue Service (IRS) to collect personal information.
+
+This form collects basic vendor or payee information so a business can prepare tax reporting paperwork. It is used by payers to request a payee's legal name, address, and tax classification ahead of issuing payments that may be reportable. It pre-collects the details needed for an official IRS Form W-9, but it is not the IRS form itself.
 
 ## How To Complete This Form
-To complete the W9 Form, follow these steps:
 
-1. Enter your name in the first name field, which is required.
-2. Enter your surname in the last name field, which is required.
-3. Enter your email address in the email field, which is optional.
-4. Enter your residential or business address in the address field, which is optional.
-5. Enter the city where you live or work in the city field, which is optional.
-6. Select your state of residence or business location from the state field, which is optional.
-7. Enter your zip code in the zip field, which is optional.
-8. Enter the date of the W9 Form in the date field, which is optional.
+1. Enter your legal name and, if applicable, your business name and tax classification exactly as they appear on your tax return.
+2. Add your mailing address and email, then indicate which type of tax ID you will provide through the secure method we specify — do not type the full Social Security or employer ID number directly into this web form.
+3. Check the certification, sign with your full legal name, and date the submission.
 
 ## Field-by-Field Explanation
-* **First Name** (first_name, text, required): Enter your first name as it appears on your official documents.
-* **Last Name** (last_name, text, required): Enter your surname as it appears on your official documents.
-* **Email** (email, email, optional): Enter your email address for contact purposes.
-* **Address** (address, text, optional): Enter your residential or business address.
-* **City** (city, text, optional): Enter the city where you live or work.
-* **State** (state, select_one, optional): Select your state of residence or business location.
-* **Zip** (zip, number, optional): Enter your zip code.
-* **Date** (w9_date, date, optional): Enter the date of the W9 Form.
+
+* **Legal Name** (`legal_name`, text, required): Name on your federal tax return.
+* **Business Name** (`business_name`, text, optional): DBA or disregarded-entity name if different.
+* **Federal Tax Classification** (`tax_classification`, select_one, required): Choose the category you file under.
+* **Street Address** (`address`, text, required): Where tax documents should be mailed.
+* **City** (`city`, text, required): City for the mailing address.
+* **State** (`state`, text, required): Two-letter abbreviation.
+* **ZIP Code** (`zip_code`, text, required): Five-digit code for the mailing address.
+* **Email Address** (`email`, email, optional): For confirmation only.
+* **Type of Tax ID Provided** (`tin_type`, select_one, required): Tells us what to expect via the secure channel. Do not enter the number here.
+* **Certification** (`certification`, select_one, required): Attests the information is correct to the best of your knowledge.
+* **Signature** (`signature`, text, required): Typed full legal name as acknowledgment for this request.
+* **Signature Date** (`signature_date`, date, required): Date of signing.
+
+## Before Publishing
+
+This is an information request that helps prepare an official IRS Form W-9; it is not the IRS form and does not by itself satisfy backup-withholding or information-reporting obligations. Direct payees to the current IRS Form W-9, its instructions, and your tax advisor for the authoritative requirements, and do not describe this web form as IRS-approved or compliant. Do not have users type full Social Security numbers, EINs, or ITINs into this browser form — collect the actual number only through an encrypted portal, secure upload, or paper process and store it encrypted with access limited to finance and tax staff. A typed name here is a workflow acknowledgment, not a legally qualified electronic signature under penalty of perjury unless your policy and applicable law make it so. Publish your data-retention and destruction schedule and obtain consent before storing taxpayer information.
 
 ## Tips
-Please double-check your entries for accuracy before submitting the form. Ensure that you have the necessary permissions and information to complete the form correctly.
+
+* Verify your legal name and address against your most recent tax return before submitting to avoid mismatched reporting.
+* If you are unsure about tax classification, leave the form and consult your tax advisor rather than guessing.
+* Expect a follow-up with instructions for securely providing the actual tax ID number; do not email it in plain text.

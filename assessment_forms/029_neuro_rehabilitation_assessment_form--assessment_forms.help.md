@@ -1,45 +1,32 @@
-# neuro_rehabilitation_assessment_form - Help Guide
+# Neuro Rehabilitation Assessment Form - Help Guide
+
 ## Purpose
-The neurorehabilitation assessment form is designed to collect comprehensive data from patients undergoing neurorehabilitation. This includes general information, medical history, treatment plans, and patient data. The form is intended to be used as a reference for healthcare providers to assess the patient's condition and develop an appropriate treatment plan.
+
+This form documents a structured neuro rehabilitation intake assessment for a single patient encounter. It is used by rehabilitation clinicians, therapists, and coordinating nurses to capture the referring diagnosis, current neurological symptoms, examination findings, cognitive and functional status, and the agreed treatment and follow-up plan. The completed form creates a shareable clinical summary that supports handoffs between disciplines.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Provide general information about the patient, including their name, date of birth, and contact details.
-2. Report any neurological symptoms the patient is experiencing, such as numbness, weakness, or tremors.
-3. Share the patient's medical history, including any previous medical conditions or treatments.
-4. Outline the patient's treatment plan, including goals and objectives.
-5. Enter patient data, such as vital signs and medical test results.
-6. Document the patient's neurological status, including any relevant test results or examination findings.
-7. Report on the patient's cognitive status, including any memory or cognitive impairments.
-8. Document any results from recent neuroimaging studies (e.g., MRI or CT scans).
-9. Describe the implementation of the treatment plan, including any progress or challenges.
-10. Note any follow-up appointments or check-ups scheduled.
-11. List any medications currently prescribed to the patient.
-12. Enter any information about patient counseling or education provided.
-13. Document any discharge plans or next steps for the patient.
-14. Add any additional notes or comments about the patient's condition.
-15. Finally, sign the form with the patient's signature and that of the provider.
+Complete the form during or immediately after the face-to-face assessment, using the medical record and patient or caregiver interview. Enter the patient identifiers and assessment date first, then mark all current neurological symptoms that apply, summarize medical history and medications, and record examination and cognitive findings. Finish by documenting goals, the recommended treatment plan, follow-up details, and the required assessor name.
 
 ## Field-by-Field Explanation
 
-* **General Information** (1, text, required): Enter general information about the patient, including their name, date of birth, and contact details.
-* **Neurological Symptoms** (2, select_multiple, optional): Report any neurological symptoms the patient is experiencing, such as numbness, weakness, or tremors.
-* **Medical History** (3, text, optional): Share the patient's medical history, including any previous medical conditions or treatments.
-* **Treatment Plan** (4, text, optional): Outline the patient's treatment plan, including goals and objectives.
-* **Patient Data** (5, text, optional): Enter patient data, such as vital signs and medical test results.
-* **Neurological Status** (6, text, optional): Document the patient's neurological status, including any relevant test results or examination findings.
-* **Cognitive Status** (7, text, optional): Report on the patient's cognitive status, including any memory or cognitive impairments.
-* **Neurological Examination** (8, text, optional): Document any results from recent neuroimaging studies (e.g., MRI or CT scans).
-* **Physical Examination** (9, text, optional): Describe the patient's physical examination, including any relevant findings.
-* **Laboratory Examinations** (10, text, optional): Enter results from laboratory examinations or tests.
-* **Imaging Studies** (11, text, optional): Describe the patient's imaging studies, including any relevant findings.
-* **Treatment Plan Implementation** (12, text, optional): Describe the implementation of the treatment plan, including any progress or challenges.
-* **Follow Up** (13, text, optional): Note any follow-up appointments or check-ups scheduled.
-* **Medications** (14, text, optional): List any medications currently prescribed to the patient.
-* **Patient Counseling** (15, text, optional): Enter any information about patient counseling or education provided.
-* **Patient Education** (16, text, optional): Document any patient education provided.
-* **Discharge Plans** (17, text, optional): Document any discharge plans or next steps for the patient.
-* **Other Notes** (18, text, optional): Add any additional notes or comments about the patient's condition.
-* **Patient Signature** (19, note, optional): Sign the form with the patient's signature.
-* **Provider Signature** (20, note, optional): Sign the form with the provider's signature.
+* **Patient Name** (`patient_name`, text, required): Full legal name matching the medical record. Use the name the patient uses for care, adding preferred name in parentheses if different.
+* **Date of Birth** (`date_of_birth`, date, optional): YYYY-MM-DD. Used to confirm identity and calculate age-related norms.
+* **Assessment Date** (`assessment_date`, date, required): Date the assessment is performed, not the referral date.
+* **Referring Diagnosis** (`referring_diagnosis`, text, required): Primary neurological condition prompting rehabilitation, for example ischemic stroke, traumatic brain injury, or multiple sclerosis.
+* **Current Neurological Symptoms** (`neurological_symptoms`, select_multiple, optional): Check every symptom the patient reports or you observe today; leave unchecked if not present.
+* **Relevant Medical History** (`medical_history`, text, optional): Concise prior strokes, seizures, surgeries, and comorbidities that affect rehabilitation. Keep to clinically relevant facts.
+* **Current Medications** (`current_medications`, text, optional): List drug, dose, and frequency, or write None if the patient takes no medications.
+* **Neurological Examination Findings** (`neurological_examination`, text, optional): Free-text summary of motor strength, sensation, reflexes, coordination, and cranial nerves.
+* **Cognitive Status** (`cognitive_status`, select_one, optional): Choose the single best global descriptor; use Not formally assessed if no screening was done.
+* **Functional Mobility** (`functional_mobility`, select_one, optional): Current level of assistance for mobility in this setting.
+* **Rehabilitation Goals** (`therapy_goals`, text, optional): Patient-centered short-term goals, ideally phrased with the patient.
+* **Recommended Treatment Plan** (`treatment_plan`, text, optional): Planned disciplines, frequency, duration, and referrals; be specific enough for scheduling.
+* **Follow-Up Plan** (`follow_up_plan`, text, optional): Next visit date, owner, and pending imaging or labs.
+* **Patient or Guardian Acknowledgment** (`patient_signature`, text, optional): Typed name of the person confirming the information; this is an acknowledgment, not a legal signature.
+* **Assessor Name and Credentials** (`assessor_name`, text, required): Name and credentials of the clinician accountable for the assessment (e.g., J. Smith, PT, DPT).
+* **Assessor Signature Date** (`assessor_date`, date, optional): Date the assessor completes the form.
+
+## Before publishing
+
+This form is an internal clinical documentation aid, not a diagnostic instrument, order set, or proof of medical necessity. It does not certify any regulatory standard, disability determination, or insurance authorization, and a typed name is not a legal or electronic signature under HIPAA or e-signature rules. Do not use it to prescribe medication or to replace a full neurological examination by a qualified provider. Store completed forms as protected health information with access limited to the care team, retain per your organization's medical-record retention policy, and have your compliance or legal team review the language before routine clinical use. Customize the symptom and mobility options to match the populations you serve.

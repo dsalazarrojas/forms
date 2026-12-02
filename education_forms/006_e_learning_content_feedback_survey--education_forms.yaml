@@ -1,186 +1,149 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
-    title: e-learning-content-feedback-survey
+    title: E-Learning Content Feedback Survey
     pages:
     - id: 1
-      name: e_learning_content_feedback_survey
-      label: e-learning-content-feedback-survey
-      hint: null
+      name: course_name
+      label: Course or module name
+      hint: Enter the name of the course or module you are reviewing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: question2
-      label: course-feedback
-      hint: null
+      name: respondent_role
+      label: Your role
+      hint: Choose the role that best describes you.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Learner
+      - Instructor
+      - Course designer
+      - Administrator
+      required: true
     - id: 3
-      name: e_learning_content
-      label: e-learning-content
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: question4
-      label: content-feedback
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: e_learning_survey_feedback
-      label: e-learning-survey-feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: question6
-      label: feedback-type
-      hint: null
+      name: overall_rating
+      label: Overall content quality
+      hint: Rate the overall quality of the course content.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 4
+      name: clarity_rating
+      label: Clarity of explanations
+      hint: Rate how clear the explanations and instructions were.
+      type: select_one
+      options:
+      - Very clear
+      - Mostly clear
+      - Sometimes confusing
+      - Unclear
+      required: true
+    - id: 5
+      name: relevance_rating
+      label: Relevance to your goals
+      hint: Rate how relevant the content was to your learning goals.
+      type: select_one
+      options:
+      - Very relevant
+      - Relevant
+      - Somewhat relevant
+      - Not relevant
+      required: true
+    - id: 6
+      name: engagement_rating
+      label: Engagement level
+      hint: Rate how engaging you found the lessons and activities.
+      type: select_one
+      options:
+      - Very engaging
+      - Engaging
+      - Neutral
+      - Not engaging
+      required: true
     - id: 7
-      name: e_learning_form_feedback
-      label: e-learning-form-feedback
-      hint: null
-      type: text
-      options: []
+      name: video_quality
+      label: Video and audio quality
+      hint: Rate the quality of videos and audio, if the course uses them.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Not applicable
       required: false
     - id: 8
-      name: question8
-      label: e-learning-question
-      hint: null
-      type: text
-      options: []
+      name: pace_rating
+      label: Course pace
+      hint: Choose how the pacing of the course felt to you.
+      type: select_one
+      options:
+      - Too fast
+      - About right
+      - Too slow
       required: false
     - id: 9
-      name: question9
-      label: feedback-question
-      hint: null
-      type: text
-      options: []
+      name: technical_issues
+      label: Technical issues encountered
+      hint: Select any technical problems you experienced while completing the course.
+      type: select_multiple
+      options:
+      - Videos would not play
+      - Quizzes or assessments did not load
+      - Broken links
+      - Audio issues
+      - No technical issues
       required: false
     - id: 10
-      name: question10
-      label: survey-question
-      hint: null
+      name: best_aspect
+      label: Most helpful part
+      hint: Describe what part of the content helped you learn most effectively.
       type: text
       options: []
       required: false
     - id: 11
-      name: question11
-      label: e-learning-content-feedback-question
-      hint: null
+      name: improvements
+      label: Suggested improvements
+      hint: Describe anything that would make the course content more useful.
       type: text
       options: []
       required: false
     - id: 12
-      name: feedback_survey_question
-      label: feedback-survey-question
-      hint: null
+      name: topics_to_add
+      label: Topics to add
+      hint: List any topics, examples, or exercises you would like added.
       type: text
       options: []
       required: false
     - id: 13
-      name: e_learning_form_content_feedback
-      label: e-learning-form-content-feedback
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: would_recommend
+      label: Would you recommend this course
+      hint: Choose whether you would recommend this course to others.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 14
-      name: feedback_form_content
-      label: feedback-form-content
-      hint: null
-      type: text
-      options: []
+      name: contact_permission
+      label: May we contact you for follow-up
+      hint: Choose Yes if the course team may reach out about your feedback.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 15
-      name: e_learning_content_survey_question
-      label: e-learning-content-survey-question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: feedback_survey_content
-      label: feedback-survey-content
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: e_learning_survey_question
-      label: e-learning-survey-question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: e_learning_form_content_question
-      label: e-learning-form-content-question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: feedback_form_content_question
-      label: feedback-form-content-question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: e_learning_survey_content_question
-      label: e-learning-survey-content-question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: e_learning_form_content_question
-      label: e-learning-form-content-question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: feedback_survey_content_question
-      label: feedback-survey-content-question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: e_learning_survey_content_question
-      label: e-learning-survey-content-question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: e_learning_form_content_survey_question
-      label: e-learning-form-content-survey-question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: feedback_form_content_survey_question
-      label: feedback-form-content-survey-question
-      hint: null
+      name: additional_comments
+      label: Additional comments
+      hint: Add any other feedback about the course content.
       type: text
       options: []
       required: false

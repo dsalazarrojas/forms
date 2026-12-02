@@ -1,211 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: seo_business_report_form
+    title: SEO Performance Report Submission
     pages:
     - id: 1
-      name: seo_techniques
-      label: Seo Techniques
-      hint: null
+      name: business_name
+      label: Business Name
+      hint: Whose website this report covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: used_tools
-      label: Used Tools
-      hint: null
+      name: website_url
+      label: Website URL
+      hint: Exact domain reported on, including subdomain if relevant.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: reporter_email
+      label: Reporter Email
+      hint: Email of the person who prepared this report.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: report_period_start
+      label: Report Period Start
+      hint: First day of the reporting window.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: report_period_end
+      label: Report Period End
+      hint: Last day of the reporting window. All figures below must come from this range.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: tools_used
+      label: Tools Used
+      hint: Analytics and SEO platforms the data came from.
       type: select_multiple
       options:
       - Google Analytics
+      - Google Search Console
       - SEMrush
       - Ahrefs
       - Moz
       - Screaming Frog
-      - Bing Webmaster
-      - Ubers
-      required: false
-    - id: 3
-      name: related_metrics
-      label: Related Metrics
-      hint: null
-      type: select_one
-      options:
-      - Organic Search
-      - Paid Search
-      - Social Media
-      - Email
-      - Phone
-      - Referral
-      - Display
-      - Video
-      required: false
-    - id: 4
-      name: website_info
-      label: Website Info
-      hint: Website URL and Name
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: keywords
-      label: Keywords
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: target_audience
-      label: Target Audience
-      hint: null
-      type: text
-      options: []
+      - Bing Webmaster Tools
+      - Other
       required: false
     - id: 7
-      name: seo_goals
-      label: Seo Goals
-      hint: null
+      name: primary_goal
+      label: Primary Goal This Period
+      hint: What the SEO work focused on achieving.
+      type: select_one
+      options:
+      - Increase organic traffic
+      - Rank for target keywords
+      - Generate leads
+      - Grow online sales
+      - Improve local visibility
+      - Reduce reliance on paid ads
+      required: false
+    - id: 8
+      name: target_keywords
+      label: Target Keywords
+      hint: Priority keywords tracked this period, comma separated.
       type: text
       options: []
       required: false
-    - id: 8
-      name: competitors
-      label: Competitors
-      hint: null
-      type: select_multiple
-      options:
-      - Google
-      - Facebook
-      - Twitter
-      - Instagram
-      - LinkedIn
-      - YouTube
-      - Pinterest
-      - TikTok
-      required: false
     - id: 9
-      name: content_strategy
-      label: Content Strategy
-      hint: null
-      type: text
+      name: organic_sessions
+      label: Organic Sessions
+      hint: Organic search sessions in the period, from your analytics tool.
+      type: number
       options: []
       required: false
     - id: 10
-      name: link_building
-      label: Link Building
-      hint: null
-      type: text
+      name: conversions_from_organic
+      label: Conversions From Organic Search
+      hint: Goal completions or sales attributed to organic search in the period.
+      type: number
       options: []
       required: false
     - id: 11
-      name: social_media
-      label: Social Media
-      hint: null
-      type: select_multiple
-      options:
-      - Facebook
-      - Twitter
-      - Instagram
-      - LinkedIn
-      - YouTube
-      - Pinterest
-      - TikTok
-      - Reddit
-      required: false
-    - id: 12
-      name: email_marketing
-      label: Email Marketing
-      hint: null
+      name: top_landing_pages
+      label: Top Landing Pages
+      hint: Pages that earned the most organic visits.
       type: text
       options: []
       required: false
+    - id: 12
+      name: technical_issues_found
+      label: Technical Issues Found
+      hint: Problems discovered during audits or monitoring this period.
+      type: select_multiple
+      options:
+      - Slow page speed
+      - Broken links
+      - Missing meta descriptions
+      - Duplicate content
+      - Indexing errors
+      - Mobile usability issues
+      - None found
+      required: false
     - id: 13
-      name: paid_advertising
-      label: Paid Advertising
-      hint: null
-      type: text
+      name: content_published
+      label: Pages Published Or Updated
+      hint: New or substantially updated pages shipped during the period.
+      type: number
       options: []
       required: false
     - id: 14
-      name: local_search
-      label: Local Search
-      hint: null
+      name: backlinks_summary
+      label: Backlinks Summary
+      hint: Notable new links or mentions earned this period.
       type: text
       options: []
       required: false
     - id: 15
-      name: analytics
-      label: Analytics
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: conversion_rate
-      label: Conversion Rate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: organic_search
-      label: Organic Search
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: keyword_research
-      label: Keyword Research
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: content_optimization
-      label: Content Optimization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: on_page_optimization
-      label: On Page Optimization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: off_page_optimization
-      label: Off Page Optimization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: technical_search_engine_optimization
-      label: Technical Search Engine Optimization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: content_creation
-      label: Content Creation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: internal_linking
-      label: Internal Linking
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: user_experience
-      label: User Experience
-      hint: null
-      type: text
+      name: next_period_priorities
+      label: Next Period Priorities
+      hint: What the team plans to focus on next.
+      type: note
       options: []
       required: false

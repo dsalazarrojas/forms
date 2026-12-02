@@ -1,106 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_meeting_appointment_form
+    title: Corporate Meeting Appointment Form
     pages:
     - id: 1
-      name: meeting_details
-      label: Meeting Details
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name, so we know who requested the meeting.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: requester_email
+      label: Requester Email
+      hint: Where the confirmation and calendar invite should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
       name: meeting_topic
       label: Meeting Topic
-      hint: null
+      hint: A short name for the meeting, such as 'Q3 Budget Review'.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: meeting_date
-      label: Meeting Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: meeting_time
-      label: Meeting Time
-      hint: null
-      type: time
+      name: meeting_details
+      label: Meeting Details
+      hint: A short description of what the meeting should cover.
+      type: text
       options: []
       required: false
     - id: 5
+      name: meeting_date
+      label: Meeting Date
+      hint: The date the meeting is scheduled for.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: meeting_time
+      label: Meeting Time
+      hint: The start time for the meeting.
+      type: time
+      options: []
+      required: true
+    - id: 7
       name: meeting_duration
       label: Meeting Duration
-      hint: null
+      hint: How long the meeting should last, in minutes.
       type: number
       options: []
       required: false
-    - id: 6
+    - id: 8
       name: meeting_location
       label: Meeting Location
-      hint: null
+      hint: The room, building, or video link where the meeting will take place.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 9
       name: attendees
       label: Attendees
-      hint: null
-      type: select_multiple
-      options:
-      - John
-      - Jane
-      - Joe
-      required: false
-    - id: 8
-      name: meeting_topic_preferences
-      label: Meeting Topic Preferences
-      hint: null
+      hint: List the names of everyone who should attend the meeting.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: requesting_department
+      label: Requesting Department
+      hint: The department or team that is scheduling the meeting.
       type: select_one
       options:
       - Sales
       - Marketing
       - HR
+      - Finance
+      - Operations
       - Other
-      required: false
-    - id: 9
-      name: preferred_meeting_time
-      label: Preferred Meeting Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: available_dates
-      label: Available Dates
-      hint: null
-      type: select_multiple
-      options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      - Thursday
-      - Friday
-      required: false
-    - id: 11
-      name: preferred_meeting_time
-      label: Preferred Meeting Time
-      hint: null
-      type: select_multiple
-      options:
-      - Morning
-      - Afternoon
-      - Evening
-      required: false
-    - id: 12
-      name: preferred_meeting_date
-      label: Preferred Meeting Date
-      hint: null
-      type: select_multiple
-      options:
-      - Weekends
-      - Weekdays
-      required: false
+      required: true

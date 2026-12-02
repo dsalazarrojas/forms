@@ -1,156 +1,151 @@
 inputSchema:
   type: object
   properties:
-    title: voice-over-recording-reservation-form
+    title: Voice Over Recording Session Reservation
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: Name the production this voice-over is for, such as an audiobook chapter, ad spot, or e-learning module.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: event_name
-      label: Event Name
-      hint: null
+      label: Event or Campaign Name
+      hint: If the recording supports a specific event, campaign, or episode, tell us its name.
       type: text
       options: []
       required: false
     - id: 3
-      name: project_name
-      label: Project Name
-      hint: null
+      name: client_name
+      label: Your Name
+      hint: Enter the name of the person we should contact about this reservation.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: client_email
+      label: Email Address
+      hint: We will confirm your session time and send preparation details here.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: client_phone
+      label: Phone Number
+      hint: Optional. Useful if we need to reach you quickly on session day.
       type: text
       options: []
       required: false
-    - id: 4
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 6
-      name: event_date_end
-      label: Event Date End
-      hint: null
-      type: date
+      name: artist_name
+      label: Voice Artist Name
+      hint: If you have already chosen a voice artist, tell us who will be recording.
+      type: text
       options: []
       required: false
     - id: 7
-      name: project_duration
-      label: Project Duration
-      hint: null
-      type: number
+      name: artist_email
+      label: Voice Artist Email
+      hint: Optional. Lets us copy the artist on scheduling details.
+      type: email
       options: []
       required: false
     - id: 8
-      name: client_name
-      label: Client Name
-      hint: null
+      name: artist_phone
+      label: Voice Artist Phone
+      hint: Optional. Used only for last-minute session changes.
       type: text
       options: []
       required: false
     - id: 9
-      name: client_email
-      label: Client Email
-      hint: null
-      type: email
+      name: studio_name
+      label: Studio Name
+      hint: Leave blank to book our main studio.
+      type: text
       options: []
       required: false
     - id: 10
-      name: client_phone
-      label: Client Phone
-      hint: null
+      name: studio_address
+      label: Studio Address
+      hint: Only needed if you are booking a location other than our main studio.
       type: text
       options: []
       required: false
     - id: 11
-      name: artist_name
-      label: Artist Name
-      hint: null
-      type: text
+      name: event_date
+      label: Preferred Session Date
+      hint: Pick the date you would like the recording session to take place.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: artist_email
-      label: Artist Email
-      hint: null
-      type: email
+      name: event_time
+      label: Preferred Start Time
+      hint: Enter your preferred start time and include the time zone.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 13
-      name: artist_phone
-      label: Artist Phone
-      hint: null
-      type: text
+      name: event_date_end
+      label: Final Session Date
+      hint: For multi-day bookings, the last date you need studio time.
+      type: date
       options: []
       required: false
     - id: 14
-      name: studio_name
-      label: Studio Name
-      hint: null
-      type: text
+      name: project_duration
+      label: Estimated Hours Needed
+      hint: Roughly how many hours of studio time do you expect to need?
+      type: number
       options: []
       required: false
     - id: 15
-      name: studio_address
-      label: Studio Address
-      hint: null
+      name: project_url
+      label: Script or Brief Link
+      hint: Paste a link to the script, storyboard, or creative brief so the artist can prepare.
       type: text
       options: []
       required: false
     - id: 16
-      name: project_url
-      label: Project URL
-      hint: null
-      type: text
+      name: session_notes
+      label: Session Notes
+      hint: Describe anything we should prepare, such as read style, accent, pacing, or reference tracks.
+      type: note
       options: []
       required: false
     - id: 17
-      name: session_notes
-      label: Session Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
       name: event_tags
-      label: Event Tags
-      hint: null
+      label: Project Type
+      hint: Select every category that describes this recording.
       type: select_multiple
       options:
-      - Audio
-      - Video
-      - Live Drawing
+      - Commercial
+      - Audiobook Narration
+      - E-Learning Module
+      - Animation or Character Work
+      - Dubbing or ADR
+      - Phone System or IVR
+      required: false
+    - id: 18
+      name: artist_availability
+      label: Preferred Recording Days
+      hint: Tell us which days generally work for your team.
+      type: select_one
+      options:
+      - Weekdays (Monday to Friday)
+      - Saturdays
+      - Sundays
+      - Any Day
       required: false
     - id: 19
-      name: artist_availability
-      label: Artist Availability
-      hint: null
+      name: session_type
+      label: Session Type
+      hint: Choose the kind of session you are reserving.
       type: select_one
       options:
-      - Mon - Fri
-      - Sat
-      - Sun
-      - Mon, Tue, Wed, Thu, Fri
-      - Mon - Sun
-      required: false
-    - id: 20
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_one
-      options:
-      - New
-      - In Progress
-      - Completed
+      - Recording Only
+      - Recording with Director Present
+      - Pickup or Patch Session
       required: false

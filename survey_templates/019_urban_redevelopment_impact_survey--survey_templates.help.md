@@ -1,55 +1,34 @@
-# urban_redevelopment_impact_survey - Help Guide
+# Urban Redevelopment Impact Survey - Help Guide
 
 ## Purpose
-The urban_redevelopment_impact_survey form is designed to collect feedback and information about urban redevelopment projects. It's essential to provide accurate and complete information to help project managers and stakeholders make informed decisions.
+The Urban Redevelopment Impact Survey collects community feedback about how a proposed or completed redevelopment project affects residents, businesses, and the surrounding area. It is filled out by residents, business owners, and other community members and asks about their awareness of the project, the impacts they observe, and their overall satisfaction. Results help project managers and stakeholders understand community concerns before making decisions about the project.
 
 ## How To Complete This Form
-1. Review each section carefully and provide the required information for each field.
-2. For each field, ensure that you're providing accurate and relevant information.
-3. If a field is marked as required, please make sure to fill it in accordingly.
+To complete this form, follow these steps:
+
+1. **Project Awareness**: Select how aware you are of the redevelopment project this survey is about.
+2. **Observed Impacts**: Select every area the project is affecting based on your own experience. Pick all that apply.
+3. **Overall Satisfaction**: Choose the rating that best describes your overall satisfaction with the project so far.
+4. **Project Description**: In your own words, describe the redevelopment project as you understand it (optional).
+5. **Redeveloped Area**: Name the neighborhood or area where the project is located, if it is not already clear (optional).
+6. **Additional Comments**: Share any other feedback about the project's impact on your neighborhood, home, or business (optional).
+7. **Contact Name**: Enter your name only if you would like a response to your feedback (optional).
+8. **Contact Email**: Enter your email address only if you would like to be contacted about your feedback (optional).
 
 ## Field-by-Field Explanation
-
-* **Awareness** (`1`, `text`, required: false): This field is used to gauge the user's awareness of the urban redevelopment project. Please provide a brief description of your understanding of the project.
-* **Impacts** (`2`, `select_multiple`, required: false): Select all the impacts that you think the urban redevelopment project has on the following areas:
-	+ Impacts affecting business
-	+ Impacts affecting environment
-	+ Impacts affecting livability
-	+ Impacts affecting safety
-	+ Impacts affecting sustainability
-	+ Impacts affecting quality of life
-	+ Impacts affecting health
-* **Satisfaction** (`3`, `number`, required: true): Rate your satisfaction level with the project, using the following scale: 1 (very dissatisfied) to 10 (very satisfied).
-* **Overall Satisfaction** (`4`, `select_one`, required: true): Choose the best description of your overall satisfaction with the project:
-	+ Very satisfied
-	+ Satisfied
-	+ Somewhat satisfied
-	+ Neutral
-	+ Somewhat dissatisfied
-	+ Very dissatisfied
-* **Project Description** (`5`, `text`, required: true): Provide a brief description of the project and its goals.
-* **Redeveloped Area Description** (`6`, `text`, required: false): Describe the area where the project will take place.
-* **Contact Information** (`7`, `text`, required: true): Provide your contact information, including your name and any other relevant details.
-* **Email Address** (`8`, `email`, required: false): Enter your email address (if you'd like to be contacted about the project).
-* **Contact Phone** (`9`, `text`, required: false): Enter your phone number (if you'd like to be contacted about the project).
-* **Project Completion Date** (`10`, `date`, required: true): Enter the projected completion date of the project.
-* **Redeveloped Area Map** (`11`, `note`, required: false): Please use this field to provide any additional information or comments about the project.
-* **Comments** (`12`, `text`, required: false): Provide any additional comments or feedback about the project.
-* **Redeveloped Area Address** (`13`, `text`, required: false): Enter the address of the redeveloped area.
-* **Redeveloped Area City** (`14`, `text`, required: false): Enter the city of the redeveloped area.
-* **Redeveloped Area State** (`15`, `text`, required: false): Enter the state of the redeveloped area.
-* **Redeveloped Area Zip** (`16`, `text`, required: false): Enter the zip code of the redeveloped area.
-* **Project Manager** (`17`, `text`, required: false): Enter the name of the project manager.
-* **Contact Name** (`18`, `text`, required: false): Enter your name.
-* **Contact E-mail** (`19`, `email`, required: false): Enter your email address (if you'd like to be contacted about the project).
-* **Contact Phone** (`20`, `text`, required: false): Enter your phone number (if you'd like to be contacted about the project).
-* **Project Manager E-mail** (`21`, `email`, required: false): Enter the project manager's email address (if you'd like to be contacted about the project).
-* **Project Manager Phone** (`22`, `text`, required: false): Enter the project manager's phone number (if you'd like to be contacted about the project).
-* **Project Manager Title** (`23`, `text`, required: false): Enter the project manager's title.
-* **Project Manager Contact** (`24`, `text`, required: false): Enter additional contact information for the project manager.
-* **Additional Comments** (`25`, `text`, required: false): Provide any additional comments or feedback about the project.
+- **Project Awareness**: How familiar you are with the project. This helps the project team understand whether their outreach is reaching the community.
+- **Observed Impacts**: The areas the project affects from your perspective. Selecting all that apply gives the team a full picture of where concerns are concentrated.
+- **Overall Satisfaction**: Your overall satisfaction with the project so far. This is the key rating the project team uses to gauge community support.
+- **Project Description**: Your understanding of the project. Discrepancies here can reveal where communication about the project has fallen short.
+- **Redeveloped Area**: The neighborhood or area the project touches, useful when the survey covers more than one location.
+- **Additional Comments**: Anything else you want the project team to know about the project's impact on your life or business.
+- **Contact Name and Contact Email**: Optional details for people who want a direct response. Leave blank if you prefer to remain anonymous.
 
 ## Tips
-* Please answer each question truthfully and accurately.
-* If you're unsure about any aspect of the form, please don't hesitate to ask for clarification.
-* Thank you for your participation and input in this urban redevelopment impact survey.
+- Base your answers on your own experience of the project rather than what you have heard from others.
+- If the project affects you in more than one way, select all the impacts that apply.
+- Feel free to be specific in your comments; concrete examples are the most useful to the project team.
+- You can complete the survey anonymously by leaving the contact fields blank.
+
+## Before Publishing
+Before publishing this survey, confirm with the project team which redevelopment project or projects the survey refers to, and make sure any project description respondents see is accurate, since their answers depend on it. If the survey is shared publicly, review whether collecting optional contact details is necessary and how those details will be stored and used, in line with your privacy policy. Do not present the survey results as a statistically valid measure of community opinion unless you have designed a representative sampling approach; this form is for gathering input, not for making regulatory or legal determinations about the project.

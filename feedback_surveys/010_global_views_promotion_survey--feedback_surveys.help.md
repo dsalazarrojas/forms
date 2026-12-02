@@ -1,31 +1,54 @@
-# Global Views Promotion Survey - Help Guide
+# Global Views Promotion Survey
 
 ## Purpose
-This form is designed to gather information about global views promotion from users. It is used to understand user experiences and opinions on global views promotion.
 
-## How To Complete This Form
-To complete this form, simply follow the instructions below:
+This survey gathers feedback from staff and partners about how Global Views is promoted across regions, so the team can improve its materials and reach. People who work with Global Views fill it out to report their region, whether they have access to resources, how often they use them, and how effective current promotions feel. The results help identify which promotion channels and resources work best and where to focus future efforts.
 
-1. Choose the region that best describes your location or area of interest.
-2. Select whether you have Global Views or resources available for promotion.
-3. Provide a date for when you think Global Views promotion would be effective for you.
-4. Choose the date when you expect Global Views promotion to happen.
-5. Select all that apply from the list of options for Views promotion.
-6. Provide any additional information about Global Views promotion in the text field.
+## How to fill it out
 
-## Field-by-Field Explanation
+### Respondent Name
 
-* **Form**: This is the starting point for the form.
-* **Region**: Please select the region that best describes your location or area of interest. You can choose one of the five options provided.
-* **Global Views/resources**: Check if you have Global Views or resources available for promotion. Select all that apply from the list.
-* **Global Views effectiveness**: This field is currently a date field, but it seems to be used for a different purpose. Please consider providing a comment or feedback about Global Views promotion, or select an option from the list if it makes sense.
-* **Global Views effectiveness**: This field is a duplicate of the previous one, please disregard this field.
-* **Views promotion**: This field is a text field where you can provide any additional information about Global Views promotion.
-* **Views promotion**: This field is a date field, but it seems to be used for a different purpose. Please consider providing a comment or feedback about Global Views promotion, or select an option from the list if it makes sense.
-* **Views promotion**: This is a select multiple field where you can choose all that apply from the list of options. The options are Bangkok and Other.
-* **Global Views Promotion Survey**: This is the final text field where you can provide any additional information or feedback about Global Views Promotion Survey.
+Enter your name, or leave this blank if you prefer to respond anonymously.
 
-## Tips
-- Make sure to answer all the required fields.
-- If you're unsure about any field, please feel free to contact us for assistance.
-- Your feedback and suggestions are highly appreciated.
+### Region
+
+Select the region where you are located or where you work with Global Views: **Bangkok**, **Northern Thailand**, **Northeastern Thailand**, **Central Thailand**, or **Other**.
+
+### Access to Global Views Resources
+
+Select **Yes** if you currently have access to Global Views materials, or **No** if you do not.
+
+### How Often Do You Use Global Views?
+
+Choose the option that best describes how often you use Global Views: **Daily**, **Weekly**, **Monthly**, **Rarely**, or **Never**.
+
+### Awareness of Promotions
+
+Select **Yes** if you are aware of Global Views promotions, or **No** if you are not.
+
+### Promotion Effectiveness
+
+Tell us how effective you find the current Global Views promotions: **Very Effective**, **Somewhat Effective**, **Not Effective**, or **Not Sure**.
+
+### Resources You Use
+
+Select all the Global Views resources you use — training materials, marketing templates, data and reports, the online portal, or other resources.
+
+### Suggestions for Improvement
+
+Share any suggestions for improving how Global Views is promoted in your region.
+
+### Preferred Promotion Channel
+
+Choose the channel where you most prefer to receive Global Views promotions: **Email**, **Social Media**, **In-Person Events**, **Webinars**, or **Other**.
+
+### Additional Comments
+
+Use this space for any other comments about Global Views or its promotion.
+
+## Before publishing
+
+- Update the region options to match the areas you actually operate in, so the results are useful for regional planning.
+- Confirm the resource names in "Resources You Use" match the materials you really offer, so responses reflect real usage.
+- Decide whether awareness and effectiveness answers should be required; these two drive most of the promotion decisions.
+- Review who has access to the responses before sharing the survey link, since names are optional to encourage candid answers.

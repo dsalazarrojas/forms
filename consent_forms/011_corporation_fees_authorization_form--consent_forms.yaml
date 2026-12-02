@@ -1,72 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: corporation_fees_authorization_form
+    title: Corporation Fee Payment Authorization Form
     pages:
     - id: 1
       name: corporation_fees_authorization_form
-      label: corporate_fees_authorization_form
-      hint: null
+      label: Fee Authorization Request
+      hint: Complete this form to authorize the corporation to pay fees to a vendor on your behalf.
       type: note
       options: []
       required: false
     - id: 2
       name: vendor_type
-      label: vendor_type
-      hint: null
+      label: Vendor Type
+      hint: Select the category that best describes the vendor you are authorizing.
       type: select_one
       options:
       - Virtual Office
       - Small new vendor
-      required: false
+      required: true
     - id: 3
       name: fee_amount
-      label: fee_amount
-      hint: null
+      label: Fee Amount
+      hint: The exact fee to be paid to the vendor, in dollars (numbers only).
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: credit_build_out
-      label: credit_build_out
-      hint: null
+      label: Credit Build-Out Included?
+      hint: Select Yes only if this authorization includes a credit build-out arrangement with the vendor.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 5
       name: authorization_amount
-      label: authorization_amount
-      hint: null
+      label: Maximum Authorized Amount
+      hint: The highest total amount the corporation may pay under this authorization, in dollars.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: authorization_date
-      label: authorization_date
-      hint: null
+      label: Authorization Date
+      hint: The date this authorization takes effect.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: authorization_time
-      label: authorization_time
-      hint: null
+      label: Authorization Time
+      hint: The time of day this authorization takes effect.
       type: time
       options: []
-      required: false
+      required: true
     - id: 8
       name: authorization_reason
-      label: authorization_reason
-      hint: null
+      label: Reason for Authorization
+      hint: Briefly explain why the corporation should pay these fees (for example, monthly virtual office service).
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: vendor_name
-      label: vendor_name
-      hint: null
+      label: Vendor Name
+      hint: Full legal or trading name of the vendor receiving payment.
       type: text
       options: []
-      required: false
+      required: true

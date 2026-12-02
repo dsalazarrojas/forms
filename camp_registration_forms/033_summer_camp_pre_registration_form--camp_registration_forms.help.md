@@ -1,25 +1,37 @@
-# summer_camp_pre_registration_form - Help Guide
+# Summer Camp Pre-Registration - Help Guide
+
 ## Purpose
-The summer_camp_pre_registration_form is designed to collect camper information for a summer camp pre-registration process. The form is intended to gather various types of camper information, including personal details, medical history, guardian information, and payment information.
+This form reserves a spot for a child in an upcoming summer camp before open registration fills up. Parents or guardians use it to hold a place for their camper, tell us which week they want, and give us the contact and health basics staff need on day one. It collects the camper's name and date of birth, guardian and emergency contact details, session choice, t-shirt size, and any allergy or medical notes. Completing it does not charge anything - payment is only collected after your placement is confirmed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Scroll through each page to view the available fields.
-2. Fill in each field with the required information.
-3. Ensure that you have filled in all the fields.
+1. Enter the camper's full name and date of birth.
+2. Fill in the parent or guardian email and phone, plus a separate emergency contact.
+3. Choose your camp session and, if you want the included t-shirt, a size.
+4. Add any allergy or medical notes staff should know about.
+5. Answer the photo permission question and acknowledge the release of liability.
 
 ## Field-by-Field Explanation
-* **Camper Details** (`camper_details`, text, optional): Please provide personal details about the camper, such as name, age, and contact information.
-* **Medical History** (`medical_history`, text, optional): Please provide any relevant medical history or conditions that may impact the camper's participation in the summer camp.
-* **Guardian Info** (`guardian_info`, text, optional): Please provide contact information for the camper's guardian or parent.
-* **Emergency Contact** (`emergency_contact`, text, optional): Please provide contact information for an emergency contact person.
-* **Medical History Form** (`medical_history_form`, text, optional): This field may be used to provide more detailed medical information.
-* **Medical Form** (`medical_form`, text, optional): This field may be used to provide more detailed medical information.
-* **Release of Liability** (`release_of_liability`, text, optional): Please read and agree to the release of liability terms.
-* **Payment Info** (`payment_info`, text, optional): Please provide payment information, such as payment method and amount.
-* **Refund Policy** (`refund_policy`, text, optional): Please read and understand the refund policy.
+
+* **Camper's Full Name** (`camper_full_name`, text, required): The child attending camp, first and last name.
+* **Camper's Date Of Birth** (`camper_date_of_birth`, date, required): Determines age-group placement.
+* **Parent Or Guardian Name** (`guardian_name`, text, required): The adult responsible for this registration.
+* **Parent Or Guardian Email** (`guardian_email`, email, required): Where the placement confirmation and camp updates are sent.
+* **Parent Or Guardian Phone** (`guardian_phone`, text, required): Daytime number reachable during camp hours.
+* **Emergency Contact Name** (`emergency_contact_name`, text, required): An alternate adult authorized for pickup in an emergency.
+* **Emergency Contact Phone** (`emergency_contact_phone`, text, required): Phone number answered during camp hours.
+* **Camp Session** (`camp_session`, select_one, required): The week(s) you are reserving.
+* **T-Shirt Size** (`tshirt_size`, select_one, optional): Size for the included camp t-shirt; skip if not wanted.
+* **Allergies Or Medical Notes** (`medical_notes`, text, optional): Allergies, medications, or conditions staff should prepare for; leave blank if none.
+* **Photo Permission** (`photo_permission`, select_one, required): Whether the camper may appear in camp photos used in newsletters or on the website.
+* **Release Of Liability Acknowledgement** (`liability_acknowledgement`, select_one, required): Confirms you have read and either accept or decline the camp's release of liability.
 
 ## Tips
-* Please ensure that all fields are filled in accurately and completely.
-* If you have any questions or concerns, please reach out to the form contact: form@gic.mx.
+* Use an email address you check regularly - placement confirmations are not mailed.
+* List one emergency contact who is genuinely different from the guardian, so we always have a second person to call.
+* Be specific in the medical notes (for example "peanut allergy - carries an EpiPen") rather than writing "see attached".
+
+## Before Publishing
+* Replace the example session dates in the Camp Session options with your real camp calendar before making this form live.
+* Attach or link your actual release-of-liability document next to the acknowledgement field; this form records the decision but does not itself constitute a signed waiver.
+* Payment is intentionally out of scope: send a secure payment link after confirming each placement rather than collecting card details here.
+* Review how you store and share the medical notes field against your local privacy obligations, and limit access to camp staff who need it.

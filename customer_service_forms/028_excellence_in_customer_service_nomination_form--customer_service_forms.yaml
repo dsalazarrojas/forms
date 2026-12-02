@@ -12,33 +12,33 @@
 inputSchema:
   type: object
   properties:
-    title: excellence_in_customer_service_nomination_form
+    title: Customer Service Excellence Nomination
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: nomination_reason
+      label: Why Are They Nominated?
+      hint: Describe what they did, when it happened, and the difference it made for you or another customer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: name
-      label: User Name
-      hint: null
+      label: Your Name
+      hint: The recognition committee only reviews nominations with a named submitter.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Your Email
+      hint: In case the committee needs a little more detail about what you saw.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: department
-      label: Department
-      hint: null
+      label: Nominee's Department
+      hint: The department where the nominee works.
       type: select_one
       options:
       - Administration
@@ -51,27 +51,28 @@ inputSchema:
       - Other
       required: true
     - id: 5
-      name: nomination_type
-      label: Nomination Type
-      hint: null
-      type: select_multiple
+      name: excellence_category
+      label: Excellence Category
+      hint: Pick the one category that best fits what made their service stand out.
+      type: select_one
       options:
-      - Recognition
-      - Award
-      - Acknowledgment
-      - All of the Above
+      - Going Above and Beyond
+      - Turning a Problem Around
+      - Consistently Excellent Service
+      - Outstanding Team Support
+      - Other
       required: true
     - id: 6
       name: nominee_name
-      label: Nominee's Name
-      hint: null
+      label: Nominee's Full Name
+      hint: The employee or team member being nominated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: nominee_job
       label: Nominee's Job Title
-      hint: null
+      hint: Their role or position, for example Front Desk Lead. Your best guess is fine.
       type: text
       options: []
       required: false

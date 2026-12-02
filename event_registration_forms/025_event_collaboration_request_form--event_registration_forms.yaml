@@ -4,183 +4,111 @@ inputSchema:
     title: Event Collaboration Request Form
     pages:
     - id: 1
-      name: event_collaboration_request
-      label: event_collaboration_request
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: requester_name
+      label: What is your name?
+      hint: The person submitting the collaboration request.
+      type: text
+      options: []
       required: true
     - id: 2
-      name: event_name
-      label: event_name
-      hint: null
+      name: requester_org
+      label: What organization do you represent?
+      hint: Your company, brand, team, or group.
       type: text
       options: []
       required: true
     - id: 3
-      name: event_description
-      label: event_description
-      hint: null
-      type: text
+      name: requester_email
+      label: What email should we use to respond?
+      hint: We will send any decision or follow-up questions here.
+      type: email
       options: []
       required: true
     - id: 4
-      name: event_start_date
-      label: event_start_date
-      hint: null
-      type: date
+      name: requester_phone
+      label: What phone number can we reach you at?
+      hint: Optional, but helpful for quick coordination.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: event_end_date
-      label: event_end_date
-      hint: null
-      type: date
+      name: event_name
+      label: What is the event you want to collaborate on?
+      hint: The name of your event or the event you are contacting us about.
+      type: text
       options: []
       required: true
     - id: 6
-      name: event_location
-      label: event_location
-      hint: null
+      name: event_description
+      label: Describe the event
+      hint: Format, expected attendance, and what the event is about.
       type: text
       options: []
       required: true
     - id: 7
-      name: event_organizer
-      label: event_organizer
-      hint: null
-      type: text
+      name: event_start_date
+      label: When does the event start?
+      hint: The first day of the event.
+      type: date
       options: []
       required: true
     - id: 8
-      name: event_partners
-      label: event_partners
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: event_end_date
+      label: When does the event end?
+      hint: Leave blank for a single-day event.
+      type: date
+      options: []
+      required: false
     - id: 9
-      name: event_proposal
-      label: event_proposal
-      hint: null
+      name: event_location
+      label: Where will the event be held?
+      hint: The venue, city, or online platform.
       type: text
       options: []
       required: true
     - id: 10
-      name: event_budget
-      label: event_budget
-      hint: null
-      type: number
-      options: []
+      name: collaboration_type
+      label: What kind of collaboration are you proposing?
+      hint: Choose the option that best describes your request.
+      type: select_one
+      options:
+      - Sponsorship
+      - Partnership
+      - In-kind support
+      - Content or media coverage
+      - Co-hosting
+      - Other
       required: true
     - id: 11
-      name: event_terms_and_conditions
-      label: event_terms_and_conditions
-      hint: null
+      name: proposal
+      label: Describe your collaboration proposal
+      hint: What you are offering and what you are asking for.
       type: text
       options: []
       required: true
     - id: 12
-      name: event_collaboration_request
-      label: event_collaboration_request
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: event_sponsorship
-      label: event_sponsorship
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: event_collaboration_request_details
-      label: event_collaboration_request_details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: event_sponsorship_details
-      label: event_sponsorship_details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: event_sponsorship_contact
-      label: event_sponsorship_contact
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 17
-      name: event_sponsorship_phone
-      label: event_sponsorship_phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: event_terms
-      label: event_terms
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: event_terms_and_conditions
-      label: event_terms_and_conditions
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: event_sponsors
-      label: event_sponsors
-      hint: null
-      type: select_multiple
+      name: budget_range
+      label: What is the estimated budget or value of this collaboration?
+      hint: Rough figures help us route the request to the right team.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Under $1,000
+      - $1,000-$5,000
+      - $5,000-$20,000
+      - Over $20,000
+      - Not sure yet
       required: false
-    - id: 21
-      name: event_organizer_email
-      label: event_organizer_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 22
-      name: event_organizer_phone
-      label: event_organizer_phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: event_sponsors_email
-      label: event_sponsors_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: event_sponsors_phone
-      label: event_sponsors_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: event_sponsorship_deadline
-      label: event_sponsorship_deadline
-      hint: null
+    - id: 13
+      name: decision_deadline
+      label: When do you need a decision by?
+      hint: Optional, but include it if your timeline is firm.
       type: date
       options: []
-      required: true
+      required: false
+    - id: 14
+      name: notes
+      label: Anything else we should know?
+      hint: Optional. Add context that did not fit elsewhere.
+      type: text
+      options: []
+      required: false

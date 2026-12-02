@@ -1,55 +1,26 @@
-# customer_onboarding_checklist_form - Help Guide
+# Customer Onboarding Checklist
+
 ## Purpose
-The customer onboarding checklist form is used to collect information about new clients. It is essential to ensure that you have all the necessary details to onboard a client successfully.
+
+This checklist tracks the onboarding of a new client from first contact through account activation. It is used by the onboarding manager or account team to record client details, services purchased, and each completed step so handoffs are clean and nothing is missed. One submission covers one client onboarding.
 
 ## How To Complete This Form
-1. Please ensure that the client you are onboarding is indeed a new client.
-2. Review each field carefully and fill in the required information.
-3. If you are unsure about any field, you can ask your administrator for clarification.
+
+Enter the client and company name, email, phone, account type, and services selected. Assign the onboarding manager and set the kickoff date, then check off items in the Onboarding Checklist as they are completed. Record the preferred contact method, billing address if needed, and any special notes, and keep the Onboarding Status current as the client moves from Not Started to Completed.
 
 ## Field-by-Field Explanation
 
-* **New Client Info** (1, text, required: false)
-	+ This field is used to enter any relevant information about the new client.
-* **Account Details** (2, text, required: false)
-	+ This field is used to enter the client's account details, such as username, password, etc.
-* **Tax Info** (3, text, required: false)
-	+ This field is used to enter any tax-related information about the client.
-* **Financial Info** (4, text, required: false)
-	+ This field is used to enter any financial information about the client.
-* **Contact Preferences** (5, text, required: false)
-	+ This field is used to enter the client's contact preferences, such as phone number, email, etc.
-* **Payment Info** (6, text, required: false)
-	+ This field is used to enter any payment-related information about the client.
-* **Tax ID Number** (7, text, required: false)
-	+ This field is used to enter the client's tax ID number.
-* **Address** (8, text, required: false)
-	+ This field is used to enter the client's address.
-* **Phone Number** (9, text, required: false)
-	+ This field is used to enter the client's phone number.
-* **Email** (10, email, required: false)
-	+ This field is used to enter the client's email.
-* **Date of Birth** (11, date, required: false)
-	+ This field is used to enter the client's date of birth.
-* **Time** (12, time, required: false)
-	+ This field is used to enter the client's time.
-* **Note** (13, note, required: false)
-	+ This field is used to enter any additional notes about the client.
-* **Select One Tax ID Number** (14, select_one, required: false)
-	+ This field is used to select one tax ID number from the options provided.
-	+ Options: tax id number, address, phone number, email, date of birth, time.
-* **Select Multiple Tax ID Number** (15, select_multiple, required: false)
-	+ This field is used to select multiple tax ID numbers from the options provided.
-	+ Options: tax id number, address, phone number, email, date of birth, time.
-* **Select One Contact Preference** (16, select_one, required: false)
-	+ This field is used to select one contact preference from the options provided.
-	+ Options: phone number, email, address.
-* **Select Multiple Contact Preferences** (17, select_multiple, required: false)
-	+ This field is used to select multiple contact preferences from the options provided.
-	+ Options: phone number, email, address.
+* **Client Full Name / Company Name / Client Email / Client Phone** — Primary contact identity and best reach.
+* **Account Type** — Individual, Small Business, Enterprise, or Nonprofit.
+* **Services Selected** — All services the client is enrolling in; select multiple.
+* **Onboarding Manager** — Staff owner responsible for driving the onboarding to completion.
+* **Kickoff Date** — Date of the initial onboarding meeting.
+* **Onboarding Checklist** — Welcome packet, account created, credentials shared, kickoff held, training scheduled, first invoice sent; check each as done.
+* **Preferred Contact Method** — Email, Phone, or Video Call.
+* **Billing Address** — For invoicing when it differs from the service address.
+* **Additional Notes** — Special requirements, integrations, or timing constraints.
+* **Onboarding Status** — Not Started, In Progress, Awaiting Client, or Completed.
 
-## Tips
+## Before publishing
 
-* Please ensure that you have all the necessary information before submitting the form.
-* If you are unsure about any field, you can ask your administrator for clarification.
-* Please review the form carefully before submitting it to avoid any errors.
+Tailor the checklist items and services to your actual offering — remove any step you do not perform and add any that you do, so the list matches the process you can deliver. Do not collect payment card numbers, full bank accounts, or government IDs through this form; share credentials and financial details only through your secure systems and avoid pasting passwords here. Use the completed checklist as a coordination tool, not proof of contractual performance, and align its retention with your customer-records policy. Limit access to the onboarding team and ensure the preferred contact method matches the consent you have for that channel.

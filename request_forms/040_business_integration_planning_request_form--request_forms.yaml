@@ -17,14 +17,14 @@ inputSchema:
       - id: 1
         name: section_planning_request_origin
         label: -- Planning Request Origin --
-        hint: null
+        hint: Section header. Who is requesting the plan and how urgent is it?
         type: note
         options: []
         required: false
       - id: 2
         name: requesting_department_unit_name
         label: Requesting Department or Unit
-        hint: null
+        hint: The name of the department or team making this request.
         type: text
         options: []
         required: true
@@ -38,7 +38,7 @@ inputSchema:
       - id: 4
         name: integration_priority_level_selection
         label: Planning Priority Level
-        hint: null
+        hint: How urgent is this planning work relative to other initiatives?
         type: select_one
         options:
           - Critical / High Urgency
@@ -56,7 +56,7 @@ inputSchema:
       - id: 6
         name: section_scope_requirements
         label: -- Scope and Requirements --
-        hint: null
+        hint: Section header. Define the people, systems, and constraints involved.
         type: note
         options: []
         required: false
@@ -83,7 +83,7 @@ inputSchema:
       - id: 9
         name: api_connectivity_requirements_choice
         label: Required API Connectivity Type
-        hint: null
+        hint: What kind of connection does the integration need?
         type: select_one
         options:
           - RESTful API
@@ -136,7 +136,7 @@ inputSchema:
       - id: 14
         name: request_submission_date_plan
         label: Date of Submission
-        hint: null
+        hint: The date this planning request is submitted.
         type: date
         options: []
         required: true

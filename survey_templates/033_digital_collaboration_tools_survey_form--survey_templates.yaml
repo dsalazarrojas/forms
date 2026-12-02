@@ -5,15 +5,15 @@ inputSchema:
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: Digital Collaboration Tools Survey
+      hint: Thank you for helping us understand how your team works with digital tools.
       type: note
       options: []
       required: true
     - id: 2
       name: tools_used
-      label: tools_used
-      hint: null
+      label: Do You Use Digital Collaboration Tools?
+      hint: Answer Yes if you use any digital tools with your team.
       type: select_one
       options:
       - 'Yes'
@@ -21,196 +21,247 @@ inputSchema:
       required: true
     - id: 3
       name: frequency_of_use
-      label: frequency_of_use
-      hint: null
+      label: How Often Do You Use Them?
+      hint: Choose the option that best matches your typical working week.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Daily
+      - Several times a week
+      - Once a week
+      - A few times a month
+      - Rarely
       required: true
     - id: 4
       name: collaboration_platforms
-      label: collaboration_platforms
-      hint: null
+      label: Which Platforms Do You Use?
+      hint: Select every tool that is part of your daily workflow.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Slack
+      - Microsoft Teams
+      - Google Workspace
+      - Trello
+      - Asana
+      - Notion
       required: true
     - id: 5
       name: collaboration_frequency
-      label: collaboration_frequency
-      hint: null
+      label: Collaboration Sessions per Week
+      hint: Enter the typical number of collaborative sessions you join each week.
       type: number
       options: []
       required: true
     - id: 6
       name: average_time_spent
-      label: average_time_spent
-      hint: null
+      label: Average Hours per Day Working With Others
+      hint: Estimate the hours per day you spend on team collaboration.
       type: number
       options: []
       required: true
     - id: 7
       name: communication_channels
-      label: communication_channels
-      hint: null
+      label: Communication Channels Used
+      hint: Select every channel your team uses to communicate.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Video calls
+      - Chat messages
+      - Phone
+      - In person
       required: true
     - id: 8
       name: average_team_size
-      label: average_team_size
-      hint: null
+      label: Typical Team Size
+      hint: Enter the number of people in the team you most often work with.
       type: number
       options: []
       required: true
     - id: 9
       name: team_size_range
-      label: team_size_range
-      hint: null
-      type: select_multiple
+      label: Team Size Range
+      hint: Choose the range that matches the typical project team.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 1-5 people
+      - 6-10 people
+      - 11-20 people
+      - More than 20 people
       required: true
     - id: 10
       name: average_team_response_time
-      label: average_team_response_time
-      hint: null
+      label: Typical Team Response Time of Day
+      hint: Pick the time of day your team most often responds.
       type: time
       options: []
       required: true
     - id: 11
       name: average_message_response_time
-      label: average_message_response_time
-      hint: null
+      label: Expected Message Response Time
+      hint: Choose the representative time of day that sums up how fast messages get answered.
       type: time
       options: []
       required: true
     - id: 12
       name: average_message_sending_time
-      label: average_message_sending_time
-      hint: null
+      label: Typical Message Sending Time of Day
+      hint: Pick the time of day you send most team messages.
       type: time
       options: []
       required: true
     - id: 13
       name: collaboration_tools_used
-      label: collaboration_tools_used
-      hint: null
+      label: Other Collaboration Tools
+      hint: Select any additional tools you and your team rely on.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Miro
+      - Whimsical
+      - GitHub
+      - Bitbucket
+      - Figma
       required: true
     - id: 14
       name: tools_used_for_project_management
-      label: tools_used_for_project_management
-      hint: null
+      label: Project Management Tools
+      hint: Select the tools you use to plan, track, and manage projects.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Jira
+      - Monday.com
+      - Asana
+      - Trello
+      - ClickUp
       required: true
     - id: 15
       name: tools_used_for_communication
-      label: tools_used_for_communication
-      hint: null
+      label: Communication Tools
+      hint: Select the applications your team uses for everyday communication.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Slack
+      - Microsoft Teams
+      - Zoom
+      - Google Meet
+      - Telegram
       required: true
     - id: 16
       name: tools_used_for_file_sharing
-      label: tools_used_for_file_sharing
-      hint: null
+      label: File Sharing Tools
+      hint: Select the tools your team uses to share and store files.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Google Drive
+      - Dropbox
+      - OneDrive
+      - SharePoint
+      - WeTransfer
       required: true
     - id: 17
       name: tools_used_for_task_management
-      label: tools_used_for_task_management
-      hint: null
+      label: Task Management Tools
+      hint: Select the tools you use to manage individual tasks.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Todoist
+      - Clockify
+      - Asana
+      - Trello
+      - Things
       required: true
     - id: 18
       name: tools_used_for_time_management
-      label: tools_used_for_time_management
-      hint: null
+      label: Time Management Tools
+      hint: Select the tools that help you plan your day or track time.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - RescueTime
+      - Toggl
+      - Harvest
+      - Clockwise
+      - Google Calendar
       required: true
     - id: 19
       name: tools_used_for_project_planning
-      label: tools_used_for_project_planning
-      hint: null
+      label: Project Planning Tools
+      hint: Select the tools you use to outline and schedule project work.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Jira Timeline
+      - Smartsheet
+      - Airtable
+      - Basecamp
+      - Notion
       required: true
     - id: 20
       name: tools_used_for_team_performance
-      label: tools_used_for_team_performance
-      hint: null
+      label: Team Performance Tools
+      hint: Select the tools used to review or measure team output.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - 15Five
+      - Lattice
+      - BambooHR
+      - CultureAmp
+      - OKR platforms
       required: true
     - id: 21
       name: tools_used_for_project_review
-      label: tools_used_for_project_review
-      hint: null
+      label: Project Review Tools
+      hint: Select the tools you use to review or wrap up completed work.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Google Docs
+      - Confluence
+      - Miro
+      - Linear
+      - Notion
       required: true
     - id: 22
       name: tools_used_for_scheduling
-      label: tools_used_for_scheduling
-      hint: null
+      label: Scheduling Tools
+      hint: Select the tools your team uses to book meetings and deadlines.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Calendly
+      - Outlook Calendar
+      - Google Calendar
+      - Wix Bookings
+      - Microsoft Booking
       required: true
     - id: 23
       name: tools_used_for_resource_allocation
-      label: tools_used_for_resource_allocation
-      hint: null
+      label: Resource Allocation Tools
+      hint: Select the tools used to assign people to project work.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Float
+      - Resource Guru
+      - Mio
+      - Enterprise Planner
+      - Excel
       required: true
     - id: 24
       name: tools_used_for_documentation
-      label: tools_used_for_documentation
-      hint: null
+      label: Documentation Tools
+      hint: Select the wikis and docs where your team keeps knowledge.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Notion
+      - Confluence
+      - Google Docs
+      - Sharepoint
+      - Slite
       required: true
     - id: 25
       name: tools_used_for_reporting
-      label: tools_used_for_reporting
-      hint: null
+      label: Reporting and Analytics Tools
+      hint: Select the tools your team uses for reporting or data.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Tableau
+      - Power BI
+      - Looker
+      - Metabase
+      - Google Sheets
       required: true

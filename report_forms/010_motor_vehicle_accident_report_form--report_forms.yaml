@@ -1,185 +1,155 @@
 inputSchema:
   type: object
   properties:
-    title: motor_vehicle_accident_report_form
+    title: Motor Vehicle Accident Report Form
     pages:
     - id: 1
       name: vehicle_registration_number
       label: Vehicle Registration Number
-      hint: null
+      hint: Enter the license plate or registration number shown on the vehicle.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: vehicle_year
       label: Vehicle Year
-      hint: null
+      hint: Enter the model year of the vehicle, for example 2021.
       type: number
       options: []
       required: true
     - id: 3
       name: accident_date
       label: Accident Date
-      hint: null
+      hint: Select the date the accident happened.
       type: date
       options: []
       required: true
     - id: 4
       name: accident_time
       label: Accident Time
-      hint: null
+      hint: Select the time the accident happened, as close as you can recall.
       type: time
       options: []
       required: true
     - id: 5
       name: location
       label: Location
-      hint: null
+      hint: Describe where the accident occurred, including the street, intersection, or road name and any nearby landmarks.
       type: text
       options: []
       required: true
     - id: 6
       name: accident_description
       label: Accident Description
-      hint: null
+      hint: Describe what happened step by step, including the events leading up to the collision and the road and weather conditions.
       type: text
       options: []
       required: true
     - id: 7
       name: injury_details
       label: Injuries
-      hint: null
+      hint: List any injuries to drivers, passengers, or pedestrians. Enter None if no one was hurt.
       type: text
       options: []
       required: true
     - id: 8
       name: witness_details
       label: Witnesses
-      hint: null
+      hint: Enter the names and contact information of any witnesses. Leave blank if there were none.
       type: text
       options: []
       required: false
     - id: 9
       name: vehicle_damage
       label: Vehicle Damage
-      hint: null
+      hint: Describe the damage to each vehicle, such as the area hit and its severity.
       type: text
       options: []
       required: false
     - id: 10
-      name: vehicle_makedamage
-      label: Vehicle Made
-      hint: null
+      name: police_report_number
+      label: Police Report Number
+      hint: Enter the report number assigned by law enforcement, if one was issued.
       type: text
       options: []
       required: false
     - id: 11
-      name: witness_details
-      label: Witness
-      hint: null
+      name: officer_issuing_report
+      label: Officer Issuing Report
+      hint: Enter the name of the officer who issued the police report.
       type: text
       options: []
       required: true
     - id: 12
-      name: witness_statement
-      label: Witness Statement
-      hint: null
-      type: text
+      name: report_date
+      label: Report Date
+      hint: Select the date this report was completed.
+      type: date
       options: []
       required: true
     - id: 13
-      name: police_report_number
-      label: Police Report Number
-      hint: null
-      type: text
+      name: report_time
+      label: Report Time
+      hint: Select the time this report was completed.
+      type: time
       options: []
       required: true
     - id: 14
-      name: officer_issuing_report
-      label: Officer Issuing Report
-      hint: null
+      name: assigned_officer
+      label: Assigned Officer
+      hint: Enter the name of the officer assigned to this accident.
       type: text
       options: []
       required: true
     - id: 15
-      name: report_date
-      label: Report Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 16
-      name: report_time
-      label: Report Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 17
-      name: assigned_officer
-      label: Assigned Officer
-      hint: null
+      name: officer_signature
+      label: Officer Signature
+      hint: Type the officer's full name as their electronic signature.
       type: text
       options: []
       required: true
+    - id: 16
+      name: officer_title
+      label: Officer Title
+      hint: Enter the officer's rank or title, for example Sergeant or Officer.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: report_status
+      label: Report Status
+      hint: Select the current status of this report.
+      type: select_one
+      options:
+      - Completed
+      - Incomplete
+      - Pending Review
+      required: true
     - id: 18
-      name: officer_signature
-      label: Officer Signature
-      hint: null
-      type: note
+      name: vehicle_owner
+      label: Vehicle Owner
+      hint: Enter the name of the registered owner of the vehicle.
+      type: text
       options: []
       required: true
     - id: 19
-      name: officer_title
-      label: Officer Title
-      hint: null
+      name: owner_address
+      label: Owner Address
+      hint: Enter the registered owner's street address.
       type: text
       options: []
       required: true
     - id: 20
-      name: report_completed
-      label: Report Completed
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 21
-      name: report_status
-      label: Report Status
-      hint: Choose all that apply
-      type: select_multiple
-      options:
-      - Completed
-      - Incomplete
-      - Pending
-      required: true
-    - id: 22
-      name: vehicle_owner
-      label: Vehicle Owner
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: owner_address
-      label: Owner Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
       name: vehicle_make
       label: Vehicle Make
-      hint: null
+      hint: Enter the vehicle's make, for example Toyota.
       type: text
       options: []
       required: true
-    - id: 25
+    - id: 21
       name: vehicle_model
       label: Vehicle Model
-      hint: null
+      hint: Enter the vehicle's model, for example Corolla.
       type: text
       options: []
       required: true

@@ -1,119 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: material_informatics_download_form
+    title: Materials Informatics Dataset Download Request
     pages:
     - id: 1
-      name: material_informatics_download_form
-      label: download_form
-      hint: null
+      name: requester_full_name
+      label: Full Name
+      hint: Enter your full name as the requester
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: material_name
-      label: material_name
-      hint: null
-      type: text
+      name: requester_email
+      label: Work Email
+      hint: Enter your work email where the download link will be sent
+      type: email
       options: []
       required: true
     - id: 3
-      name: material_id
-      label: material_id
-      hint: null
-      type: number
+      name: organization
+      label: Organization or Institution
+      hint: Enter your company, university, or lab name
+      type: text
       options: []
       required: true
     - id: 4
-      name: material_description
-      label: material_description
-      hint: null
-      type: text
-      options: []
+      name: department
+      label: Department or Group
+      hint: Select the department or group making the request
+      type: select_one
+      options:
+      - Research and Development
+      - Engineering
+      - Data Science
+      - Product
+      - Academic Research
+      - Other
       required: false
     - id: 5
-      name: material_version
-      label: material_version
-      hint: null
+      name: dataset_name
+      label: Dataset or Material Name
+      hint: Enter the name of the dataset or material you want to download
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: dataset_id
+      label: Dataset ID or DOI
+      hint: Enter the dataset ID, DOI, or catalog number if known
       type: text
       options: []
       required: false
-    - id: 6
-      name: material_date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: true
     - id: 7
-      name: material_time
-      label: time
-      hint: null
-      type: time
+      name: dataset_version
+      label: Dataset Version
+      hint: Enter the version you need, e.g., v2.1 or 2024-03
+      type: text
       options: []
       required: false
     - id: 8
-      name: material_file
-      label: file
-      hint: null
+      name: intended_use
+      label: Intended Use
+      hint: Briefly describe how you will use this dataset
       type: text
       options: []
       required: true
     - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 10
-      name: phone
-      label: phone
-      hint: null
-      type: text
+      name: required_date
+      label: Date Needed
+      hint: Select the date by which you need access
+      type: date
       options: []
       required: false
+    - id: 10
+      name: file_format
+      label: Preferred File Format
+      hint: Select your preferred download format
+      type: select_one
+      options:
+      - CSV
+      - JSON
+      - Parquet
+      - HDF5
+      - CIF / Crystallographic
+      - Other (specify in comments)
+      required: false
     - id: 11
-      name: comments
-      label: comments
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional — provide a phone number for follow-up about the request
       type: text
       options: []
       required: false
     - id: 12
-      name: material_url
-      label: material_url
-      hint: null
+      name: data_url
+      label: Source URL (If Known)
+      hint: If you found this dataset via a catalog link, paste the URL here
       type: text
       options: []
       required: false
     - id: 13
-      name: material_status
-      label: material_status
-      hint: null
+      name: agreement
+      label: Data Use Agreement
+      hint: Confirm you have read and agree to the dataset license and use terms
       type: select_one
       options:
-      - Approved
-      - Rejected
-      - In Progress
+      - I agree to the data use and license terms
+      - I need to review the terms first — please contact me
       required: true
     - id: 14
-      name: submitter
-      label: submitter
-      hint: null
-      type: select_multiple
-      options:
-      - Jimmy
-      - John
-      - Jane
-      required: true
-    - id: 15
-      name: department
-      label: department
-      hint: null
-      type: select_multiple
-      options:
-      - Sales
-      - Engineering
-      - Finance
-      required: true
+      name: comments
+      label: Additional Comments
+      hint: Add any other details about the request, such as access constraints or related datasets
+      type: text
+      options: []
+      required: false

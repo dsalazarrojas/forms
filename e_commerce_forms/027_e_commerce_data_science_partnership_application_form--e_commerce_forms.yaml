@@ -1,123 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: e_commerce_data_science_partnership_application_form
+    title: E-Commerce Data Science Partnership Application
     pages:
     - id: 1
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: contact_name
+      label: Full Name
+      hint: The person we should contact about this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: partnership_details
-      label: Partnership Details
-      hint: null
-      type: text
+      name: contact_email
+      label: Email Address
+      hint: We'll use this address for all communication about your proposal.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: product_info
-      label: Product Info
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: Optional — useful if we need to schedule a call quickly.
       type: text
       options: []
       required: false
     - id: 4
-      name: data_science_partners
-      label: Data Science Partners
-      hint: null
-      type: select_one
-      options:
-      - Partner A
-      - Partner B
-      - Partner C
-      required: false
+      name: company_name
+      label: Company or Organization Name
+      hint: The business applying for the partnership.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: data_science_partnership_form_submission
-      label: Data Science Partnership Form Submission
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone
-      label: Phone
-      hint: null
+      name: company_website
+      label: Company Website
+      hint: Optional — a URL where we can learn about your business.
       type: text
       options: []
       required: false
-    - id: 8
-      name: date_submitted
-      label: Date Submitted
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: time_submitted
-      label: Time Submitted
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_multiple
+    - id: 6
+      name: your_role
+      label: Your Role
+      hint: Pick the option closest to your position at the company.
+      type: select_one
       options:
-      - User A
-      - User B
-      - User C
+      - Founder or Executive
+      - Data Science or Analytics Lead
+      - Product Manager
+      - Marketing or Growth
+      - Operations
+      - Other
+      required: false
+    - id: 7
+      name: partnership_type
+      label: Partnership Type
+      hint: Choose the collaboration model that best fits your proposal.
+      type: select_one
+      options:
+      - Customer Analytics and Segmentation
+      - Demand Forecasting and Inventory Optimization
+      - Pricing and Promotion Optimization
+      - Marketing Attribution and Campaign Analysis
+      - Joint Product or Research Project
+      - Consulting Engagement
+      - Other
+      required: true
+    - id: 8
+      name: product_description
+      label: Product or Service Description
+      hint: Briefly describe what your company sells or does, including platforms and markets served.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: partnership_goals
+      label: Partnership Goals
+      hint: Describe your project idea, the goals you want to reach, and what you expect from us.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: desired_timeline
+      label: Desired Timeline
+      hint: When would you want the collaboration to start?
+      type: select_one
+      options:
+      - Within 1 Month
+      - 1 to 3 Months
+      - 3 to 6 Months
+      - More Than 6 Months
+      - Flexible
       required: false
     - id: 11
-      name: submitter
-      label: Submitter
-      hint: null
+      name: supporting_materials_link
+      label: Supporting Materials Link
+      hint: Optional — share a link to a deck, case study, or documentation (do not upload confidential files).
       type: text
       options: []
       required: false
     - id: 12
-      name: form_comments
-      label: Form Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: form_attachment
-      label: Form Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: submitter_address
-      label: Submitter Address
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else we should know about your proposal.
       type: text
       options: []
       required: false

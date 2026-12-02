@@ -1,47 +1,30 @@
-# Untitled Form - Help Guide
+# Customer Service Request Form - Help Guide
+
 ## Purpose
-The "Untitled Form" is designed to collect various types of customer information for support or inquiry purposes.
+This form lets a customer contact customer support about an issue. A customer fills it out with their contact details and describes their problem, choosing the issue type, subject, and any relevant order number. The support team uses the submitted information to understand the issue and respond by the customer's preferred contact method.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To fill out this form, follow these steps:
 
-1. Review the form fields below and make sure you have all the required information.
-2. Fill in each field accurately and completely.
-3. Click submit to send your information to us.
+1. Enter your first name, last name, and email address, plus an optional phone number.
+2. Optionally enter an order number if your request relates to a specific order.
+3. Choose the "Issue Type" that best describes your problem.
+4. Enter a short "Subject" and a detailed "Description Of The Issue".
+5. Optionally choose a "Preferred Contact Method" and set a "Priority" for your request.
+6. Submit the form to send it to the support team.
 
 ## Field-by-Field Explanation
 
-* **First name**: A text field for entering your first name.
-* **Last name**: A text field for entering your last name. (Required)
-* **Email**: A text field for entering your email address. (Required)
-* **Phone**: A text field for entering your phone number. (Required)
-* **Date of birth**: A date field for entering your date of birth.
-* **Time of birth**: A time field for entering your time of birth.
-* **Note**: A note field for entering any additional comments or notes.
-* **First name 2**: A text field for entering another name.
-* **First name 3**: A text field for entering yet another name.
-* **Last name 2**: A text field for entering another surname.
-* **Last name 3**: A text field for entering another surname.
-* **Email 2**: A text field for entering another email address.
-* **Phone 2**: A text field for entering another phone number.
-* **Date of birth 2**: A date field for entering another date of birth.
-* **Time of birth 2**: A time field for entering another time of birth.
-* **Note 2**: A note field for entering another note.
-* **First name 3**: A text field for entering another name (third occurrence).
-* **First name 4**: A text field for entering yet another name.
-* **Last name 2**: A text field for entering another surname (second occurrence).
-* **Last name 4**: A text field for entering yet another surname.
-* **Email 3**: A text field for entering another email address.
-* **Phone 3**: A text field for entering another phone number.
-* **Date of birth 3**: A date field for entering another date of birth.
-* **Time of birth 3**: A time field for entering another time of birth.
-* **Note 3**: A note field for entering another note.
-* **First name 4**: A text field for entering another name (fourth occurrence).
-* **Last name 4**: A text field for entering another surname (fourth occurrence).
-* **Email 4**: A text field for entering yet another email address.
-* **Phone 4**: A text field for entering yet another phone number.
-* **Date of birth 4**: A date field for entering yet another date of birth.
-* **Time of birth 4**: A time field for entering yet another time of birth.
-* **Note 4**: A note field for entering yet another note.
+* **First Name** (`first_name`, `text`, required): Your first name.
+* **Last Name** (`last_name`, `text`, required): Your last name.
+* **Email Address** (`email`, `email`, required): An email address where we can reply to you about this request.
+* **Phone Number** (`phone`, `text`, optional): An optional phone number so we can reach you if needed.
+* **Order Number** (`order_number`, `text`, optional): Enter your order number if this request is about a specific order.
+* **Issue Type** (`issue_type`, `select_one`, required): Choose the category that best describes your issue.
+* **Subject** (`subject`, `text`, required): A short summary of your issue.
+* **Description Of The Issue** (`message`, `text`, required): Describe your issue in detail so we can help you as quickly as possible.
+* **Preferred Contact Method** (`preferred_contact`, `select_one`, optional): Choose how you would prefer us to reach you.
+* **Priority** (`priority`, `select_one`, optional): Let us know how urgent this request is.
 
-Note: While it's not clear why this form includes multiple fields for the same type of information (names, email addresses, phone numbers, etc.), it's essential to fill in each field as accurately and completely as possible to ensure the best experience for our support or inquiry team.
+## Before Publishing
+Add a privacy note explaining how you use and store customers' contact and order information. Confirm that the "Issue Type" categories match the kinds of requests your support team actually handles, and route the submitted requests to the correct team so inquiry are answered. Consider adding a note about expected response times so customers know what to expect, and make sure your current fulfillment or returns policy matches any guidance you link to from the form.

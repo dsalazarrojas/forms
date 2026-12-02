@@ -1,79 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: parental_complaint_resolution_acknowledgement_form
+    title: Parental Complaint Resolution Acknowledgement
     pages:
     - id: 1
-      name: form_header
-      label: Parental Complaint Resolution Acknowledgement Form
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Enter the full name of the parent or guardian submitting the acknowledgement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: complaint_category
-      label: Complaint Category
-      hint: null
-      type: select_one
-      options:
-      - Complaint
-      - Other
-      required: false
-    - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter the student's full name as it appears in school records.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: school_name
+      label: School Name
+      hint: Enter the school where the original complaint was filed.
+      type: text
+      options: []
+      required: true
     - id: 4
       name: complaint_date
-      label: Complaint Date
-      hint: null
+      label: Original Complaint Date
+      hint: Enter the date you first submitted the complaint.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: resolution_status
-      label: Resolution Status
-      hint: null
+      name: complaint_category
+      label: Complaint Category
+      hint: Select the category that best describes the original concern.
       type: select_one
       options:
-      - Resolved
-      - Pending
-      required: false
+      - Academic or Curriculum
+      - Student Welfare or Safety
+      - Staff Conduct
+      - Facilities or Operations
+      - Communication
+      - Other
+      required: true
     - id: 6
-      name: follow_up_date
-      label: Follow-up Date
-      hint: null
-      type: date
+      name: complaint_summary
+      label: Complaint Summary
+      hint: Briefly summarize the original complaint in your own words.
+      type: text
       options: []
       required: false
     - id: 7
-      name: resolution_date
-      label: Resolution Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: school_name
-      label: School Name
-      hint: null
+      name: resolution_description
+      label: Resolution Provided
+      hint: Summarize the resolution or outcome that was communicated to you by the school.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: resolution_date
+      label: Resolution Date
+      hint: Enter the date the resolution was communicated or agreed.
+      type: date
+      options: []
+      required: true
     - id: 9
-      name: school_email
-      label: School Email
-      hint: null
+      name: acknowledgement
+      label: Acknowledgement
+      hint: Confirm that you have received and understand the resolution described above.
+      type: select_one
+      options:
+      - I acknowledge the resolution and consider the matter resolved
+      - I acknowledge receipt but wish to request further review
+      required: true
+    - id: 10
+      name: parent_email
+      label: Parent Email
+      hint: Enter an email address where the school can send a copy of this acknowledgement.
       type: email
       options: []
       required: false
-    - id: 10
-      name: school_phone
-      label: School Phone
-      hint: null
+    - id: 11
+      name: parent_phone
+      label: Parent Phone
+      hint: Enter a phone number where the school can reach you if follow-up is needed.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any further comments or requests related to the resolution, or leave blank.
       type: text
       options: []
       required: false

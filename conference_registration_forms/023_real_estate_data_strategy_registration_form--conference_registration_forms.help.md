@@ -1,41 +1,35 @@
 # Real Estate Data Strategy Registration Form - Help Guide
+
 ## Purpose
-This form is used to collect information from participants for the Real Estate Data Strategy conference.
+Professionals in real estate, valuation, and data roles use this form to register for the Real Estate Data Strategy conference. It collects the participant's name, role, and company, contact details for confirmations, the topics they are most interested in, and any dietary or accessibility needs. It also records acceptance of the conference terms before the registration is finalized.
 
 ## How To Complete This Form
-1. Fill out the form completely, paying attention to the required fields marked as `required` true.
-2. Select the correct options for `Interested Topics`, `Participant Agreement`, and `Participant Other Agreement` fields.
-3. Enter your contact information accurately in the `Contact Email`, `Contact Phone`, `Participant Name`, `Participant Title`, `Participant Company`, and `Participant Job Title` fields.
-4. Enter your address details in the `Participant Address`, `Participant City`, `Participant State`, `Participant Postal`, and `Participant Country` fields.
-5. Enter your language and timezone offset correctly in the `Participant Language` and `Participant Timezone Offset` fields.
-6. Fill out any other fields as required or if you have additional comments or interests to share.
+1. Enter your name, job title, and company, plus the email where you want your confirmation sent.
+2. Optionally share your company size, the topics you want to see covered, and any dietary or accessibility needs.
+3. Review and accept the conference terms and conditions, then submit your registration.
 
 ## Field-by-Field Explanation
-* **Participant Details**
-  • **Participant Name** (`text`, `required`): Enter your name as it appears on your business cards or ID.
-  • **Participant Title** (`text`, `required`): Enter your title or position at your company.
-  • **Participant Company** (`text`, `required`): Enter your company's name.
-  • **Participant Job Title** (`text`, `required`): Enter your job title.
-  • **Participant Address** (`text`, `required`): Enter your address for communication.
-  • **Participant City** (`text`, `required`): Enter your city name.
-  • **Participant State** (`text`, `required`): Enter your state or province name.
-  • **Participant Postal** (`text`, `required`): Enter your postal or zip code.
-  • **Participant Country** (`text`, `required`): Enter your country name.
-  • **Participant Timezone** (`text`, `required`): Enter your timezone offset.
-  • **Participant Language** (`text`, `required`): Enter your language.
-  • **Participant Timezone Offset** (`text`, `optional`): Enter your timezone offset, if needed.
-  • **Participant Dialect** (`text`, `optional`): This field might be used to specify any dialect or accents used.
-  • **Participant Comments** (`text`, `optional`): Add any comments or notes about yourself.
-  • **Participant Additional Comments** (`text`, `optional`): Add any additional comments or notes about yourself.
-* **Contact Information**
-  • **Contact Email** (`email`, `required`): Enter your contact email address.
-  • **Contact Phone** (`text`, `required`): Enter your contact phone number.
-* **Agreements**
-  • **Participant Agreement** (`select_one`, `required`): Select one of the agreements provided.
-  • **Participant Other Agreement** (`text`, `optional`): Enter any other agreement you have.
-* **Registration Data**
-  • **Interested Topics** (`select_multiple`, `required`): Select the topics you are interested in.
-  • **Participant Interest** (`text`, `optional`): Enter any other participant's interests, if applicable.
-* **Miscellaneous**
-  • **Participant Comments** (`text`, `optional`): Enter any comments or notes about your participation in the conference.
-  • **Participant Timezone Offset** (`text`, `optional`): Enter any timezone offset for your location.
+
+* **Full Name** (`full_name`, text, required): Enter your name as it should appear on your name badge.
+* **Job Title** (`job_title`, text, required): Enter your current position so we can tailor the sessions to the right audience.
+* **Company** (`company`, text, required): Enter the company or organization you represent.
+* **Email** (`email`, email, required): Registration confirmations and event updates are sent to this address.
+* **Phone** (`phone`, text, optional): A number where organizers can reach you about your registration.
+* **Mailing Address** (`mailing_address`, text, optional): Provide this only if you need materials shipped or an invoice mailed.
+* **Company Size** (`company_size`, select_one, optional): Select the size of your organization. Options range from 1-10 to 1,001 or more.
+* **Topics of Interest** (`interested_topics`, select_multiple, optional): Select the topics you would most like to see covered. Options include Data Strategy Frameworks, Market Data and Analytics, PropTech and Data Tools, Valuation and Appraisal Data, Regulatory and Compliance Data, Portfolio Strategy, and Other.
+* **Dietary Requirements** (`dietary_requirements`, text, optional): Tell us about any food allergies or dietary needs so we can plan accordingly.
+* **Accessibility or Special Requests** (`accessibility_needs`, text, optional): Tell us anything that would help you fully participate in the event.
+* **Conference Terms and Conditions** (`consent`, select_one, required): Review the event terms and data usage policy before accepting. Select "I accept the conference terms and conditions" to complete your registration.
+* **Questions or Comments** (`comments`, text, optional): Add anything you would like the organizers to know.
+
+## Before publishing
+- Confirm the event date, venue, agenda, and speakers shown on or near the form are current before going live.
+- If the conference charges a fee, publish the registration fee, deadline, and cancellation or refund policy alongside the form, and make sure the payment flow actually exists before accepting registrations.
+- Make the conference terms and data usage policy available to read, and configure the form so that choosing "I do not accept" does not complete the registration.
+- Handle dietary and accessibility requests confidentially and route them to the team responsible for logistics.
+
+## Tips
+* Use your work email so event communications reach you reliably.
+* Select the topics you care about; organizers often shape breakout sessions around registrant interest.
+* Let the organizers know about dietary or accessibility needs as early as possible so they can prepare.

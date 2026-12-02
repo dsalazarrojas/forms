@@ -1,180 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: supermarket_order_form
+    title: Supermarket Order Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Info
-      hint: null
+      name: customer_name
+      label: Customer Full Name
+      hint: Enter the full name of the person placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: order_details
-      label: Order Details
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Enter an email address so we can send your order confirmation and receipt.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: payment_info
-      label: Payment Info
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter a phone number we can call if we have questions about your order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: customer_info_2
-      label: Customer Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: order_type
+      label: Order Type
+      hint: Choose whether you want delivery, pickup, or an in-store ready-to-collect order.
+      type: select_one
+      options:
+      - Delivery
+      - Store Pickup
+      - In-Store
+      required: true
     - id: 5
-      name: order_total
-      label: Order Total
-      hint: null
-      type: number
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the street address for delivery. Leave blank if you are picking the order up in store.
+      type: text
       options: []
       required: false
     - id: 6
-      name: store_info
-      label: Store Info
-      hint: null
+      name: delivery_city
+      label: City
+      hint: Enter the city for the delivery address, if you chose delivery.
       type: text
       options: []
       required: false
     - id: 7
-      name: payment_terms
-      label: Payment Terms
-      hint: null
+      name: delivery_state
+      label: State
+      hint: Enter the state for the delivery address, if you chose delivery.
       type: text
       options: []
       required: false
     - id: 8
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: note
+      name: delivery_zip
+      label: ZIP Code
+      hint: Enter the ZIP code for the delivery address, if you chose delivery.
+      type: text
       options: []
       required: false
     - id: 9
-      name: store_hours
-      label: Store Hours
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: store_phone
-      label: Store Phone
-      hint: null
+      name: order_items
+      label: Items to Order
+      hint: List the items you want, including quantities and any specific brands or sizes.
       type: text
+      options: []
+      required: true
+    - id: 10
+      name: preferred_date
+      label: Preferred Pickup or Delivery Date
+      hint: Choose the date you would like to receive your order.
+      type: date
       options: []
       required: false
     - id: 11
-      name: store_email
-      label: Store Email
-      hint: null
-      type: email
+      name: preferred_time
+      label: Preferred Pickup or Delivery Time
+      hint: Choose the time you would like to receive your order.
+      type: time
       options: []
       required: false
     - id: 12
-      name: store_address
-      label: Store Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: payment_method
+      label: Payment Method
+      hint: Select how you plan to pay. We will confirm the final total with you before charging anything.
+      type: select_one
+      options:
+      - Pay In-Store
+      - Pay On Delivery
+      - Pay By Card At Pickup
+      - Other
+      required: true
     - id: 13
-      name: store_info_2
-      label: Store Manager Info
-      hint: null
+      name: dietary_notes
+      label: Allergies or Dietary Notes
+      hint: Tell us about any allergies or dietary restrictions we should keep in mind. This helps us check ingredients but is not a guarantee against cross-contact.
       type: text
       options: []
       required: false
     - id: 14
-      name: order_info
-      label: Order Info
-      hint: null
-      type: text
-      options: []
+      name: substitutions
+      label: Substitution Preference
+      hint: Tell us what to do if an item is unavailable, such as substituting a similar brand or skipping it.
+      type: select_one
+      options:
+      - Substitute with a similar item
+      - Skip unavailable items
+      - Contact me first
       required: false
     - id: 15
-      name: order_info_2
-      label: Order Info 2
-      hint: null
+      name: order_notes
+      label: Additional Notes
+      hint: Add any other instructions, such as a special delivery note or a place to leave the order.
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: customer_address
-      label: Customer Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: customer_city
-      label: Customer City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: customer_state
-      label: Customer State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: customer_zip
-      label: Customer Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: store_manager_name
-      label: Store Manager Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: store_manager_phone
-      label: Store Manager Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: store_manager_email
-      label: Store Manager Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: store_manager_notes
-      label: Store Manager Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: store_manager_hours
-      label: Store Manager Hours
-      hint: null
-      type: time
       options: []
       required: false

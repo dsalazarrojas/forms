@@ -1,49 +1,31 @@
-# procurement_planning_checklist_form - Help Guide
+# Procurement Planning Checklist - Help Guide
+
 ## Purpose
-This form is designed to guide users through the procurement planning process, ensuring that all key steps and activities are completed to ensure a successful procurement process.
+This checklist helps procurement requesters and approvers confirm that a purchase has been properly planned before it goes to bidding or contracting. It is used by department staff, buyers, and managers who need to document what is being purchased, how vendors will be selected, and where approvals stand. The form collects project details, budget and timing, sourcing approach, and the status of qualifications, contract review, and vendor evaluation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review each page of the form, and for each page, select the relevant options to indicate your progress and completion status.
-2. On the first page, select "Yes" or "No" to indicate whether you have completed the "procurement_planning_checklist".
-3. On the second page, select "Yes" or "No" to indicate whether you have completed the "procurement_process_steps".
-4. On the third page, enter the details of the "procurement_process" in the text field.
-5. On the fourth page, enter the number of goods or services being purchased.
-6. On the fifth page, select "Yes" or "No" to indicate whether the "vendor_qualifications" are met.
-7. On the sixth page, enter the date of the "purchasing_agreement".
-8. On the seventh page, enter any notes on the "contract_review".
-9. On the eighth page, select "Yes" or "No" to indicate whether "vendor_evaluation" is complete.
+Review each field in order and answer based on the current status of the procurement, not the desired future state. Select a single category and sourcing method that best fits the purchase, enter budget and dates accurately, and update qualification and review fields as those steps are actually completed. Leave Additional Notes blank if there is nothing to add.
 
 ## Field-by-Field Explanation
 
-* **procurement_planning_checklist_form_page_1**: 
-  **procurement_planning_checklist** (Select Multiple, Yes/No): 
-  This field indicates whether you have completed the procurement planning checklist.
-* **procurement_planning_checklist_form_page_2**: 
-  **procurement_process_steps** (Select One, Yes/No): 
-  This field confirms whether you have completed the procurement process steps.
-* **procurement_planning_checklist_form_page_3**: 
-  **procurement_process** (Text): 
-  Enter details of the procurement process.
-* **procurement_planning_checklist_form_page_4**: 
-  **purchasing_goods_services** (Number): 
-  Enter the number of goods or services being purchased.
-* **procurement_planning_checklist_form_page_5**: 
-  **vendor_qualifications** (Select One, Yes/No): 
-  This field confirms whether the vendor qualifications are met.
-* **procurement_planning_checklist_form_page_6**: 
-  **purchasing_agreement** (Date): 
-  Enter the date of the purchasing agreement.
-* **procurement_planning_checklist_form_page_7**: 
-  **contract_review** (Text): 
-  Enter notes on contract review.
-* **procurement_planning_checklist_form_page_8**: 
-  **vendor_evaluation** (Select Multiple, Yes/No): 
-  This field indicates whether vendor evaluation is complete.
+* **Project or Purchase Title** (`project_title`, text, required): Short descriptive title for the procurement. Example: "Janitorial Services Renewal 2026".
+* **Requester Name** (`requester_name`, text, required): Full name of the person accountable for this request.
+* **Department** (`department`, text, required): Department or cost center that will fund and receive the goods or services.
+* **Procurement Category** (`procurement_category`, select_one, required): Choose Supplies, Services, Equipment, Construction, Information Technology, or Other. This drives which policies apply.
+* **Estimated Budget** (`estimated_budget`, number, required): Estimated total cost. Enter numbers only, without currency symbols or commas.
+* **Required Delivery Date** (`required_delivery_date`, date, optional): Date the goods or services are needed. Leave blank if the timeline is still to be determined.
+* **Vendor Sourcing Method** (`sourcing_method`, select_one, required): How vendors will be found — existing catalog contract, competitive bid/quote, sole-source justification, or RFP.
+* **Vendor Qualifications Verified** (`vendor_qualifications_met`, select_one, required): Whether required qualifications, licenses, or certifications have been verified. Use Pending Review if verification is underway.
+* **Contract Review Status** (`contract_review_status`, select_one, required): Current state of legal or terms review. Choose Changes Requested if the draft was returned for edits.
+* **Vendor Evaluation Complete** (`vendor_evaluation_complete`, select_one, required): Whether evaluation and scoring are done. Choose Partially Complete if some vendors have been scored but not all.
+* **Additional Notes** (`additional_notes`, text, optional): Free text for risks, approval routing, or next steps. Keep it factual and brief.
+
+## Before Publishing
+
+This checklist records planning status — it does not itself authorize spending, award a contract, or certify compliance with procurement policy. Before publishing, align the categories, sourcing methods, and approval steps with your organization's actual procurement policy and thresholds, and confirm who must sign at each stage. Do not store sensitive vendor pricing or bank details in the notes field; keep approval decisions and contracts in your system of record with appropriate access controls. Review budget and delivery-date handling with Finance and Legal to ensure the workflow matches your controls.
 
 ## Tips
-- Please review each page carefully to ensure all steps are completed before progressing.
-- Use "Yes" or "No" to indicate completion status for fields with options.
-- Enter relevant details for text fields.
-- Ensure accurate completion of numerical fields.
+
+* Use the same project title that appears on any related requisition so records can be matched.
+* If you select Sole Source, be prepared to attach a written justification on your procurement system — the form alone is not a justification.
+* Update the three status fields (qualifications, contract review, evaluation) as work progresses rather than marking them complete in advance.

@@ -1,94 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: technology_asset_responsibility_form
+    title: Technology Asset Responsibility Form
     pages:
     - id: 1
+      name: employee_name
+      label: Employee Name
+      hint: Enter the full name of the person responsible for this asset
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: employee_email
+      label: Employee Email
+      hint: Enter the work email of the responsible employee
+      type: email
+      options: []
+      required: true
+    - id: 3
       name: asset_type
       label: Asset Type
-      hint: null
+      hint: Select the category that best describes this asset
       type: select_one
       options:
-      - Computers
-      - Software
-      - Hardware
-      - Others
-      - undefined
-      required: false
-    - id: 2
-      name: asset_status
-      label: asset_status
-      hint: null
-      type: select_one
-      options:
-      - Available
-      - Inactive
-      - Unknown
-      required: false
-    - id: 3
-      name: asset_owner
-      label: asset_owner
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Laptop
+      - Desktop Computer
+      - Mobile Device
+      - Software License
+      - Peripheral Equipment
+      - Other
+      required: true
     - id: 4
-      name: asset_location
-      label: asset_location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: asset_description
+      label: Asset Description
+      hint: Enter the make, model, and key specifications
+      type: text
+      options: []
       required: false
     - id: 5
-      name: asset_description
-      label: asset_description
-      hint: null
+      name: asset_tag
+      label: Asset Tag or Serial Number
+      hint: Enter the asset tag or serial number from the device label
       type: text
       options: []
       required: false
     - id: 6
-      name: asset_serial_number
-      label: asset_serial_number
-      hint: null
+      name: asset_status
+      label: Asset Status
+      hint: Select the current status of this asset
+      type: select_one
+      options:
+      - Assigned and In Use
+      - Available in Inventory
+      - Under Repair
+      - Retired
+      required: false
+    - id: 7
+      name: assigned_location
+      label: Assigned Location
+      hint: Enter the office, site, or remote location where the asset is kept
       type: text
       options: []
       required: false
-    - id: 7
-      name: asset_purchase_date
-      label: asset_purchase_date
-      hint: null
+    - id: 8
+      name: assignment_date
+      label: Assignment Date
+      hint: Select the date this asset was assigned to the employee
       type: date
       options: []
       required: false
-    - id: 8
-      name: asset_purchase_price
-      label: asset_purchase_price
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 9
-      name: asset_cost
-      label: asset_cost
-      hint: null
-      type: number
+      name: expected_return_date
+      label: Expected Return Date
+      hint: Select the expected return date, if applicable
+      type: date
       options: []
       required: false
     - id: 10
-      name: asset_category
-      label: asset_category
-      hint: null
+      name: asset_condition
+      label: Condition at Assignment
+      hint: Describe the physical and functional condition of the asset
       type: text
       options: []
       required: false
     - id: 11
-      name: asset_notes
-      label: asset_notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: responsibility_acknowledgment
+      label: Responsibility Acknowledgment
+      hint: Select to confirm you accept responsibility for this asset
+      type: select_one
+      options:
+      - I acknowledge responsibility for this asset and agree to return it in good condition
+      - I do not acknowledge at this time
+      required: true

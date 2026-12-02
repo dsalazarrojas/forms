@@ -1,66 +1,30 @@
 # Weekdays Knowledge Quiz - Help Guide
+
 ## Purpose
-The Weekdays Knowledge Quiz form is designed to collect information from students about their knowledge of weekdays, including their answers, comments, and status updates. This form will help you track student progress and monitor their status.
+This quiz checks a student's knowledge of the days of the week and their order. It is filled out by students, usually with the help of a teacher or parent, and it collects answers to eight short weekday questions plus the student's name and email so the results can be returned. Teachers and parents use the answers to see which parts of the week, such as order or the weekend, a student understands well and which parts need more practice.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+## Before publishing
+- Check the answer key against the question options before going live, and decide whether the quiz is scored automatically or reviewed by a teacher; state which one will happen in the introduction.
+- Since this form collects student contact information, review your school's data protection and parental consent policy before collecting names, emails, or phone numbers of students, especially if they are minors.
+- Tell respondents whether the results will be shared with the teacher, the parent, or both, so the contact details are collected with that expectation in mind.
+- Keep the quiz as a practice exercise rather than an assessment with academic consequences, unless that is the intended purpose.
 
-1. Select your answer to the first question, "Weekday Questions", from the provided options.
-2. Enter your student name in the "Student Name" field.
-3. Enter your student email address in the "Student Email" field.
-4. Provide your answer to the question in the "Weekday Answer" field.
-5. Add any additional comments about your answer in the "Weekday Answer Comment" field.
-6. Select your status from the "Weekday Answer Status" field.
-7. Add any comments or notes about your status in the "Weekday Answer Status Comment" field.
-8. Optionally, select who submitted the form, "Submitted By", and when it was submitted.
-9. Enter your student phone number in the "Student Phone" field (optional).
-10. Select "Yes" or "No" to indicate if the form was submitted to anyone.
-11. Provide the date and time of your status update in the "Weekday Answer Status At" and "Weekday Answer Status Date" fields (optional).
-12. Finally, review and submit the form to track your progress and status.
+## Field guide
+- **Which day comes right after Monday?** - Tests the order of the week; the answer is Tuesday.
+- **Which day comes right before Saturday?** - Tests the order before the weekend; the answer is Friday.
+- **Which two days make up the weekend?** - Select the two weekend days; the answer is Saturday and Sunday.
+- **Which day is usually considered the start of the week?** - Depends on the calendar convention used in your region; common answers are Sunday or Monday.
+- **How many days are there in a week?** - Tests counting the days; the answer is Seven.
+- **Which day is the middle of a Monday-to-Friday work week?** - The answer is Wednesday.
+- **Today is Wednesday. What day was yesterday?** - Tests counting backward; the answer is Tuesday.
+- **Today is Friday. What day will it be in two days?** - Tests counting forward; the answer is Sunday.
+- **Student Name** - The full name of the student taking the quiz.
+- **Student Email** - The email address where the quiz results can be returned.
+- **Student Phone** - Optional phone number for reaching the student's family.
+- **Teacher or Parent Name** - Optional name of the adult who supervised the quiz.
 
-## Field-by-Field Explanation
-
-* **Weekday Questions** (`WeekdayQuestions`, `select_one`, required): 
-	+ Select "Yes" or "No" to indicate your knowledge of weekdays.
-* **Selected Weekday** (`SelectedWeekday`, `select_multiple`, optional): 
-	+ Select multiple weekdays that you know.
-* **Student Name** (`StudentName`, `text`, optional): 
-	+ Enter your student name.
-* **Student Email** (`StudentEmail`, `email`, optional): 
-	+ Enter your student email address.
-* **Weekday Answer** (`WeekdayAnswer`, `text`, optional): 
-	+ Provide your answer to the question.
-* **Weekday Answer Comment** (`WeekdayAnswerComment`, `note`, optional): 
-	+ Add any additional comments about your answer.
-* **Weekday Answer Status** (`WeekdayAnswerStatus`, `select_multiple`, optional): 
-	+ Select your status from the provided options.
-* **Weekday Answer Status Note** (`WeekdayAnswerStatusNote`, `note`, optional): 
-	+ Add any comments or notes about your status.
-* **Weekday Answer Status Comment** (`WeekdayAnswerStatusComment`, `note`, optional): 
-	+ Add any comments or notes about your status.
-* **Weekday Answer Status Email** (`WeekdayAnswerStatusEmail`, `email`, optional): 
-	+ Enter the email of the person to whom you've submitted.
-* **Submitted By** (`SubmittedBy`, `select_one`, optional): 
-	+ Select who submitted the form.
-* **Submitted At** (`SubmittedAt`, `time`, optional): 
-	+ Enter the time of submission.
-* **Form Submitted** (`FormSubmitted`, `time`, optional): 
-	+ Enter the time of form submission.
-* **Weekday Answer Date** (`WeekdayAnswerDate`, `date`, optional): 
-	+ Enter the date of your status update.
-* **Weekday Answer Time** (`WeekdayAnswerTime`, `number`, optional): 
-	+ Enter the time of your status update.
-* **Weekday Answer Status Phone** (`WeekdayAnswerStatusPhone`, `text`, optional): 
-	+ Enter your student phone number.
-* **Weekday Answer Status Phone** (`WeekdayAnswerStatusPhone`, `text`, optional): 
-	+ Enter your student phone number.
-* **Submitted To** (`SubmittedTo`, `select_one`, optional): 
-	+ Select if the form was submitted to anyone.
-* **Weekday Answer Status At** (`WeekdayAnswerStatusAt`, `time`, optional): 
-	+ Enter the time of your status update.
-* **Weekday Answer Status Date** (`WeekdayAnswerStatusDate`, `date`, optional): 
-	+ Enter the date of your status update.
-* **Weekday Answer Status Comment** (`WeekdayAnswerStatusComment`, `note`, optional): 
-	+ Add any comments or notes about your status.
-* **Student Phone** (`StudentPhone`, `text`, optional): 
-	+ Enter your student phone number.
+## Tips
+- Answer all eight questions before submitting, as they are required.
+- Read each question carefully; some ask about the day before, and some ask about the day after.
+- Take your time and use the order of the week (Sunday or Monday through Saturday) to help you.
+- Contact the teacher or quiz organizer if you have questions about a result.

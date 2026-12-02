@@ -1,184 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: tenant_community_poll_consent_form
+    title: Tenant Community Poll Consent Form
     pages:
     - id: 1
-      name: tenant_id
-      label: Tenant ID
-      hint: null
-      type: number
+      name: tenant_name
+      label: Tenant Name
+      hint: Enter your name as it appears on your lease.
+      type: text
       options: []
       required: true
     - id: 2
-      name: poll_question
-      label: Poll Question
-      hint: null
+      name: unit_number
+      label: Apartment or Unit Number
+      hint: Enter your apartment or unit number so responses can be matched to your household.
       type: text
       options: []
       required: true
     - id: 3
-      name: poll_answer
-      label: Poll Answer
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
+      name: poll_question
+      label: Poll Question
+      hint: Enter the poll question from your management office so your answer is tied to the right question.
+      type: text
+      options: []
       required: true
     - id: 4
+      name: poll_answer
+      label: Poll Answer
+      hint: Choose your response to the poll question.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 5
       name: event_date
       label: Event Date
-      hint: null
+      hint: If the poll relates to an event, enter its date.
       type: date
       options: []
       required: false
-    - id: 5
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 6
-      name: tenant_concern
-      label: Tenant Concern
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
       name: event_details
       label: Event Details
-      hint: null
+      hint: Add any details about the event you want management to know.
       type: text
       options: []
       required: false
+    - id: 7
+      name: consent
+      label: Do you consent to management contacting you about the poll or event?
+      hint: Choose Yes to allow management to contact you; participation is voluntary either way.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 8
       name: contact_method
       label: Contact Method
-      hint: null
+      hint: Choose how you prefer to be contacted if you gave consent.
       type: select_one
       options:
       - Email
       - Phone
-      required: true
+      required: false
     - id: 9
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Enter the email management may use to contact you.
       type: email
       options: []
-      required: true
-    - id: 11
+      required: false
+    - id: 10
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Enter the phone number management may use to contact you.
       type: text
       options: []
-      required: true
-    - id: 12
+      required: false
+    - id: 11
       name: tenant_comments
       label: Tenant Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: manager_comments
-      label: Manager Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: manager_comments_hint
-      label: Manager Comments Hint
-      hint: Your comments
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: submit_button
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: cancel_button
-      label: Cancel
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: tenant_id_hint
-      label: Tenant ID Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_method_hint
-      label: Contact Method Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_person_hint
-      label: Contact Person Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: contact_email_hint
-      label: Contact Email Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_phone_hint
-      label: Contact Phone Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: tenant_comments_hint
-      label: Tenant Comments Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: manager_comments_hint
-      label: Manager Comments Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: poll_question_hint
-      label: Poll Question Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: poll_answer_hint
-      label: Poll Answer Hint
-      hint: null
+      hint: Add any questions or comments for management.
       type: text
       options: []
       required: false

@@ -1,96 +1,37 @@
 # Preschool Skills Checklist Form - Help Guide
 
 ## Purpose
-The Preschool Skills Checklist Form is a comprehensive assessment tool designed to evaluate the skills of preschoolers in various areas such as basic math concepts, basic science, fine motor skills, color recognition, alphabet recognition, counting numbers, sorting objects, shape recognition, basic language concepts, problem solving, gross motor skills, and more. This form can be used by educators, caregivers, or parents to identify areas where preschoolers may need additional support.
+This form lets preschool teachers, caregivers, or parents record a child's current skills across early-learning areas such as counting, letter recognition, motor skills, language, and problem solving. Each skill is rated on a simple three-step scale so progress can be tracked over time. The results are used to plan activities and to spot areas where a child may need extra support.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the questions carefully and answer them based on your observations of the preschooler's skills and abilities.
-2. Answer each question according to the options provided, such as "yes", "no", or "not yet".
-3. Make sure to complete the form for each skill area separately to avoid confusion.
-4. Double-check your answers for accuracy.
-5. Submit the completed form for review and discussion with the preschooler's teachers or caregivers.
+1. Enter the child's name, your name and role, the date, and the classroom or group.
+2. Rate each skill based on your observations of the child during regular activities — do not test the child in a formal way.
+3. Use one rating per skill: Not Yet, In Progress, or Mastered.
+4. Add comments about strengths or concerns in the space provided.
+5. Complete one checklist per child per date, and submit it for review with the teaching team.
 
 ## Field-by-Field Explanation
-### Basic Math Concepts (<page_id>: 1)
-* **Basic Math Concepts**: Evaluate the preschooler's understanding of basic math concepts such as counting, sorting, and basic addition and subtraction. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
 
-### Basic Science (<page_id>: 2)
-* **Basic Science**: Assess the preschooler's understanding of basic scientific concepts such as recognizing and naming basic shapes, colors, and textures. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
+* **Child's Name** (`child_name`, `text`, required): The child the checklist is about.
+* **Filled Out By** (`observer`, `text`, required): The name and role of the person completing the checklist.
+* **Checklist Date** (`checklist_date`, `date`, optional): The date of this observation.
+* **Classroom or Group** (`classroom`, `text`, optional): The child's classroom or group, useful if the form covers multiple rooms.
+* **Counting to 10** (`counts_to_ten`, `select_one`, required): Whether the child can count objects up to 10.
+* **Number Recognition** (`number_recognition`, `select_one`, required): Whether the child can recognize written numbers 1 to 5.
+* **Shape Recognition** (`shape_recognition`, `select_one`, required): Whether the child can name basic shapes such as circle, square, and triangle.
+* **Color Recognition** (`color_recognition`, `select_one`, required): Whether the child can name common colors.
+* **Letter Recognition** (`alphabet_recognition`, `select_one`, required): Whether the child can recognize several letters of the alphabet.
+* **Sorting Objects** (`sorting_objects`, `select_one`, required): Whether the child can sort objects by shape, size, or color.
+* **Basic Language Concepts** (`basic_language`, `select_one`, required): Whether the child follows simple instructions and names familiar objects.
+* **Fine Motor Skills** (`fine_motor`, `select_one`, required): Whether the child uses tools such as crayons, scissors, or blocks.
+* **Gross Motor Skills** (`gross_motor`, `select_one`, required): Whether the child can run, jump, and balance.
+* **Problem Solving** (`problem_solving`, `select_one`, required): Whether the child solves simple puzzles and everyday problems.
+* **Self-Help Independence** (`independence`, `select_one`, required): Whether the child manages tasks such as hand-washing or getting dressed with help.
+* **Comments** (`comments`, `text`, optional): Notes on strengths, concerns, or areas needing extra support.
 
-### Fine Motor Skills (<page_id>: 3)
-* **Fine Motor Skills**: Evaluate the preschooler's fine motor skills, such as using scissors, drawing, and writing. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Color Recognition (<page_id>: 4)
-* **Color Recognition**: Assess the preschooler's ability to recognize and name different colors such as blue, red, green, and yellow. Choose the correct color from the options provided.
-
-### Alphabet Recognition (<page_id>: 5)
-* **Alphabet Recognition**: Evaluate the preschooler's ability to recognize and name letters of the alphabet, including uppercase and lowercase letters. Choose the correct letter from the options provided.
-
-### Count Numbers (<page_id>: 6)
-* **Count Numbers**: Assess the preschooler's ability to count objects and numbers. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Sorting Objects (<page_id>: 7)
-* **Sorting Objects**: Evaluate the preschooler's ability to sort objects by shape, size, or color. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Shape Recognition (<page_id>: 8)
-* **Shape Recognition**: Assess the preschooler's ability to recognize and name basic shapes such as circle, square, and triangle. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Basic Language Concepts (<page_id>: 9)
-* **Basic Language Concepts**: Evaluate the preschooler's understanding of basic language concepts such as identifying and naming basic words and phrases. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Problem Solving (<page_id>: 10)
-* **Problem Solving**: Assess the preschooler's ability to solve simple problems and puzzles. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Gross Motor Skills (<page_id>: 11)
-* **Gross Motor Skills**: Evaluate the preschooler's gross motor skills, such as running, jumping, and balancing. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Fine Motor Skills 2 (<page_id>: 12)
-* **Fine Motor Skills 2**: Assess the preschooler's fine motor skills, such as using tweezers, building with blocks, and cutting with scissors. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Color Recognition 2 (<page_id>: 13)
-* **Color Recognition 2**: Evaluate the preschooler's ability to recognize and name different colors such as pink, orange, purple, and brown. Choose the correct color from the options provided.
-
-### Alphabet Recognition 2 (<page_id>: 14)
-* **Alphabet Recognition 2**: Assess the preschooler's ability to recognize and name letters of the alphabet, including uppercase and lowercase letters. Choose the correct letter from the options provided.
-
-### Fine Motor Skills (<page_id>: 15)
-* **Fine Motor Skills**: Evaluate the preschooler's fine motor skills, such as using scissors, drawing, and writing. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Count Numbers 2 (<page_id>: 16)
-* **Count Numbers 2**: Assess the preschooler's ability to count objects and numbers. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Basic Language Concepts 2 (<page_id>: 17)
-* **Basic Language Concepts 2**: Evaluate the preschooler's understanding of basic language concepts such as identifying and naming basic words and phrases. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Sorting Objects 2 (<page_id>: 18)
-* **Sorting Objects 2**: Assess the preschooler's ability to sort objects by shape, size, or color. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Shape Recognition 2 (<page_id>: 19)
-* **Shape Recognition 2**: Evaluate the preschooler's ability to recognize and name basic shapes such as circle, square, and triangle. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Basic Math Concepts 2 (<page_id>: 20)
-* **Basic Math Concepts 2**: Assess the preschooler's understanding of basic math concepts such as counting, sorting, and basic addition and subtraction. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Problem Solving 2 (<page_id>: 21)
-* **Problem Solving 2**: Evaluate the preschooler's ability to solve simple problems and puzzles. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Gross Motor Skills 2 (<page_id>: 22)
-* **Gross Motor Skills 2**: Assess the preschooler's gross motor skills, such as running, jumping, and balancing. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Fine Motor Skills 3 (<page_id>: 23)
-* **Fine Motor Skills 3**: Evaluate the preschooler's fine motor skills, such as using tweezers, building with blocks, and cutting with scissors. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Count Numbers 3 (<page_id>: 24)
-* **Count Numbers 3**: Assess the preschooler's ability to count objects and numbers. Answer "yes" if the child can perform the task correctly, "no" if not, or "not yet" if you are unsure.
-
-### Count Numbers 3 (<page_id>: 25)
-* **Count Numbers 3**: This is a duplicate field and should not be used.
-
-## Tips
-* Take your time to carefully review each question and answer honestly based on your observations.
-* Make sure to complete the form for each skill area separately to avoid confusion.
-* Submit the completed form for review and discussion with the preschooler's teachers or caregivers.
-* If you are unsure about a particular skill, answer "not yet" and note the area that needs further support.
-* This form is not a diagnosis tool, but rather a tool to help identify areas where preschoolers may need additional support.
+## Before Publishing
+- This checklist records teacher observations for planning — it is not a developmental diagnosis or a medical assessment. Do not present the results as diagnostic, and do not use it in place of a qualified screening or evaluation.
+- Make sure you have permission to record observations about each child, and limit who can view the checklists to the teaching team and, on request, the child's family.
+- Use one checklist per child per date and decide how often to reassess, so results can be compared fairly over time.
+- Store checklists securely and follow your program's records policy for child observation data.
+- If a child is rated Not Yet across several areas, discuss the observations with the team and route the child through your program's support or referral process — the checklist itself does not make that determination.

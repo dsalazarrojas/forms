@@ -1,25 +1,32 @@
-# emergency_response_time_report_form - Help Guide
+# Emergency Response Time Report - Help Guide
+
 ## Purpose
-The emergency_response_time_report_form is a tool used to record and report information about emergency responses, including the date and time of the incident, the start and end times of the response, and other relevant details.
+
+This report records how quickly an emergency response was delivered from initial alert to on-scene arrival and clearance. It is used by dispatchers, response team leads, and administrative reviewers to track performance and identify delays. The form captures the incident timing, response type, and outcome.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the **Incident Date** in the date field.
-2. Enter the **Start Time** and **End Time** of the response.
-3. Enter the **Duration** of the response in minutes.
-4. Select the **Response Type** from the options provided (Medical, Fire, or Other).
-5. Add any additional **Response Notes** about the incident.
+Enter the incident date and location, then record the key time points — call received, dispatch, arrival, and clearance — as accurately as your logs allow. Select the response type, add the team and outcome details, and enter your name before submitting. Enter times in the same time zone throughout the form.
 
 ## Field-by-Field Explanation
-* **Incident Date** (`incident_date`, date, required/optional): Enter the date of the incident.
-* **Start Time** (`start_time`, time, required/optional): Enter the time when the response started.
-* **End Time** (`end_time`, time, required/optional): Enter the time when the response ended.
-* **Duration** (`duration`, number, required/optional): Enter the duration of the response in minutes.
-* **Response Type** (`response_type`, select_one, required/optional): Select the type of response (Medical, Fire, or Other).
-* **Response Notes** (`response_notes`, note, required/optional): Enter any additional notes about the response.
+
+- **Incident Date** (`incident_date`, date, required): Date of the emergency incident.
+- **Incident Location** (`incident_location`, text, required): Where the emergency occurred.
+- **Call Received Time** (`call_received_time`, time, required): When the alert was first received.
+- **Dispatch Time** (`dispatched_time`, time, optional): When the unit was dispatched.
+- **Arrival On Scene Time** (`arrived_on_scene_time`, time, required): When responders arrived.
+- **Cleared Scene Time** (`cleared_scene_time`, time, optional): When the response was completed.
+- **Response Type** (`response_type`, select_one, required): Category of emergency response.
+- **Response Duration Minutes** (`response_duration`, number, optional): Total elapsed minutes; calculate from timestamps if not entered manually.
+- **Response Team or Unit** (`response_team`, text, optional): Unit identifier.
+- **Response Outcome** (`response_outcome`, text, optional): Status when the scene was cleared.
+- **Reported By** (`reported_by`, text, required): Person completing the report.
 
 ## Tips
-* Make sure to enter accurate and relevant information to ensure accurate reporting.
-* If you are unsure about any information, please consult with the relevant authorities or team members.
-* This form is used for reporting purposes only, and all information will be reviewed and verified.
+
+- Use dispatch system timestamps rather than memory when available for accuracy.
+- Note the time zone if your operation spans multiple zones.
+
+## Before publishing
+
+This report is an internal performance record — it does not certify compliance with any emergency-response time standard and should not be presented as proof of regulatory or contractual performance without independent review. Tailor the response-type options to your organization's actual services and confirm that incident reporting follows your emergency operations and data-retention policies. Because the form may contain sensitive incident information, restrict access and store submissions securely.

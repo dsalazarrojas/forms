@@ -1,81 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: hunter-education-registration-form
+    title: Hunter Education Registration Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your legal last name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Enter your date of birth so we can confirm you meet the minimum age requirement for the course.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: social_security_number
       label: Social Security Number
-      hint: null
+      hint: Provide the number requested for certification records. It is stored securely and used only to verify your enrollment.
       type: text
       options: []
       required: false
     - id: 5
       name: hunter_education_number
       label: Hunter Education Number
-      hint: null
+      hint: If you have completed hunter education before, enter your prior certificate number.
       type: number
       options: []
       required: false
     - id: 6
       name: utah_resident_status
       label: Utah Resident Status
-      hint: null
+      hint: Select whether you are a resident of Utah, since residency affects course requirements and fees.
       type: select_one
       options:
-      - option-1
-      - option-2
-      - option-3
-      required: false
+      - Utah Resident
+      - Non-Resident
+      required: true
     - id: 7
       name: other_states_resident_status
       label: Other States Resident Status
-      hint: null
+      hint: If you are not a Utah resident, select any other states where you hold a hunting license or residency.
       type: select_multiple
       options:
-      - option-4
-      - option-5
-      - option-6
+      - Arizona
+      - Colorado
+      - Idaho
+      - Nevada
+      - New Mexico
+      - Wyoming
+      - Other State
       required: false
     - id: 8
       name: hunter_education_earned
-      label: Hunter Education Earned
-      hint: null
+      label: Year Hunter Education Completed
+      hint: Enter the year you completed a hunter education course, if you have taken one before.
       type: number
       options: []
       required: false
     - id: 9
       name: hunting_license_number
       label: Hunting License Number
-      hint: null
+      hint: Enter your current hunting license number, if you already have one.
       type: text
       options: []
       required: false
     - id: 10
       name: certification
-      label: Certification
-      hint: null
+      label: Certification Number
+      hint: Enter any hunter education certification number you were issued after completing a course.
       type: text
       options: []
       required: false

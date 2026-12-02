@@ -185,10 +185,10 @@ inputSchema:
     - id: 23
       name: hospitalization
       label: Hospitalization Required
-      hint: If applicable
+      hint: Select if hospitalization is needed
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes - overnight
       - Yes - multiple days
       required: false
@@ -265,10 +265,10 @@ inputSchema:
     - id: 33
       name: deposit_required
       label: Is a Deposit Required
-      hint: Deposit
+      hint: Select whether a deposit is required
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes - percentage
       - Yes - fixed amount
       required: false

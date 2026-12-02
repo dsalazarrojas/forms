@@ -4,174 +4,88 @@ inputSchema:
     title: Workforce Agility Leadership Event Registration
     pages:
     - id: 1
-      name: event_registration_form
-      label: Event Registration Form
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: full_name
+      label: What is your full name?
+      hint: The name to print on your registration badge.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: attendees
-      label: Attendees
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: email
+      label: What email should we send the confirmation and event details to?
+      hint: All event logistics will go to this address.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: session_interests
-      label: Session Interests
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: organization
+      label: What organization or company are you with?
+      hint: The organization you represent at the event.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: consent
-      label: Consent
-      hint: null
-      type: select_one
-      options:
-      - Label 1
-      - Label 2
-      - Label 3
+      name: job_title
+      label: What is your job title?
+      hint: Optional, but helps the team tailor the event to its audience.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: name
-      label: Name
-      hint: null
+      name: phone
+      label: What phone number can we reach you at?
+      hint: Optional, for day-of-event questions.
       type: text
       options: []
       required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: attendance_mode
+      label: How will you be attending?
+      hint: Choose in person, virtual, or let us know you are still deciding.
+      type: select_one
+      options:
+      - In person
+      - Virtual
+      - Not sure yet
+      required: true
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: guests
+      label: How many additional guests will you bring?
+      hint: Enter 0 if you are attending alone.
+      type: number
       options: []
       required: false
     - id: 8
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: session_interests
+      label: Which sessions interest you the most?
+      hint: Select all that apply so we can plan the agenda.
+      type: select_multiple
+      options:
+      - Agile leadership
+      - Change management
+      - Remote and hybrid teams
+      - Workforce planning
+      - Leadership coaching
+      - Other
+      required: true
+    - id: 9
+      name: dietary_needs
+      label: Any dietary requirements for catering?
+      hint: Optional, and only if catering is provided at the event.
+      type: text
       options: []
       required: false
-    - id: 9
-      name: session_preferences
-      label: Session Preferences
-      hint: null
-      type: select_one
-      options:
-      - Label 1
-      - Label 2
-      - Label 3
-      required: false
     - id: 10
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: accessibility_needs
+      label: Any accessibility needs we should plan for?
+      hint: e.g. wheelchair access, sign language interpretation, or captioning.
+      type: text
       options: []
       required: false
     - id: 11
-      name: session_name
-      label: Session Name
-      hint: null
+      name: comments
+      label: Anything else you would like us to know?
+      hint: Optional. Add any questions or context that did not fit elsewhere.
       type: text
-      options: []
-      required: false
-    - id: 12
-      name: session_date
-      label: Session Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: session_time
-      label: Session Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: session_location
-      label: Session Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: event_name
-      label: Event Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: event_location
-      label: Event Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: session_interests
-      label: Session Interests
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: session_preferences
-      label: Session Preferences
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: attendance
-      label: Attendance
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 22
-      name: session_attendance_count
-      label: Session Attendance Count
-      hint: null
-      type: number
       options: []
       required: false

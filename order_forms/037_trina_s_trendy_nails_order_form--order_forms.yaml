@@ -1,50 +1,50 @@
 inputSchema:
   type: object
   properties:
-    title: Trina_s_Trendy_Nails_Order_Form
+    title: Trina's Trendy Nails Order Form
     pages:
     - id: 1
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Enter the full name of the person booking the appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: service_requested
       label: Service Requested
-      hint: null
+      hint: Choose the nail service you would like to book.
       type: select_one
       options:
       - Acrylic
       - Gel
       - Nail art
-      required: false
+      required: true
     - id: 3
       name: service_time
-      label: Service Time
-      hint: null
+      label: Preferred Service Time
+      hint: Select the time of day you would prefer for your appointment.
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
       name: number_of_customers
       label: Number of Customers
-      hint: null
+      hint: Optional. Enter how many people will be serviced. Defaults to 1.
       type: number
       options: []
       required: false
     - id: 5
       name: date_of_visit
       label: Date of Visit
-      hint: null
+      hint: Select the date you would like to come in.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: number_of_customers
-      label: Number of Customers
-      hint: null
-      type: number
+      name: customer_phone
+      label: Customer Phone
+      hint: Provide a phone number so we can confirm your appointment.
+      type: text
       options: []
-      required: false
+      required: true

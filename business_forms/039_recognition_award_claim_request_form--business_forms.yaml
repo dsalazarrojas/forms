@@ -1,190 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: recognition_award_claim_request_form
+    title: Recognition Award Claim Request Form
     pages:
     - id: 1
-      name: award_type
-      label: Award Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: request_intro
+      label: Recognition Award Claim
+      hint: Submit one claim per award. Attach supporting evidence so your manager can review it.
+      type: note
+      options: []
+      required: false
     - id: 2
-      name: justification
-      label: Justification
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: claimant_name
+      label: Your Full Name
+      hint: Name as it appears in the employee directory.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: supporting_documents
-      label: Supporting Documents
-      hint: Drag-and-drop files and add notes
+      name: employee_id
+      label: Employee ID
+      hint: ID from your badge or HR system.
       type: text
       options: []
       required: true
     - id: 4
-      name: date_submitted
-      label: Date Submitted
-      hint: null
-      type: date
+      name: contact_email
+      label: Contact Email
+      hint: Work email where updates about this claim will be sent.
+      type: email
       options: []
       required: true
     - id: 5
-      name: time_submitted
-      label: Time Submitted
-      hint: null
-      type: time
+      name: contact_phone
+      label: Contact Phone
+      hint: Mobile or extension where you can be reached.
+      type: text
       options: []
       required: false
     - id: 6
-      name: name
-      label: Name
-      hint: null
+      name: department
+      label: Department
+      hint: Your current department, for example Marketing or Operations.
       type: text
       options: []
       required: true
     - id: 7
-      name: employee_id
-      label: Employee ID
-      hint: null
+      name: team
+      label: Team
+      hint: Team or unit within your department.
       type: text
       options: []
-      required: true
+      required: false
     - id: 8
-      name: manager_name
-      label: Manager Name
-      hint: null
+      name: location
+      label: Work Location
+      hint: Office, site, or remote — where you are based.
       type: text
       options: []
-      required: true
+      required: false
     - id: 9
-      name: contact_email
-      label: Contact E-mail
-      hint: null
-      type: email
-      options: []
+      name: award_type
+      label: Award Type
+      hint: Choose the category that best fits your contribution.
+      type: select_one
+      options:
+      - Above and Beyond
+      - Innovation and Improvement
+      - Teamwork and Collaboration
+      - Customer Impact
+      - Leadership
+      - Years of Service
+      - Other
       required: true
     - id: 10
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: award_title
+      label: Recognition Award Title
+      hint: Specific award name if known, for example Quarterly Star.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: department
-      label: Department
-      hint: null
+      name: justification
+      label: Justification
+      hint: Describe what you did, the impact, and why it merits recognition.
       type: text
       options: []
       required: true
     - id: 12
-      name: manager_department
-      label: Manager Department
-      hint: null
+      name: supporting_documents
+      label: Supporting Documents
+      hint: Links or file references to evidence — add one per line.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: location
-      label: Location
-      hint: null
-      type: text
+      name: recognition_date
+      label: Date of Achievement
+      hint: When the work or milestone occurred.
+      type: date
       options: []
       required: true
     - id: 14
-      name: team
-      label: Team
-      hint: null
+      name: manager_name
+      label: Manager Name
+      hint: Manager who can confirm the achievement.
       type: text
       options: []
       required: true
     - id: 15
       name: manager_email
-      label: Manager E-mail
-      hint: null
+      label: Manager Email
+      hint: Work email of the confirming manager.
       type: email
       options: []
       required: true
     - id: 16
-      name: manager_phone
-      label: Manager Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: team_lead
-      label: Team Lead
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: manager_location
-      label: Manager Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: manager_team
-      label: Manager Team
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: manager_title
-      label: Manager Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: recognition_award
-      label: Recognition Award
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: recognition_date
-      label: Recognition Date
-      hint: null
+      name: date_submitted
+      label: Date Submitted
+      hint: Date you are filing this claim.
       type: date
       options: []
       required: true
-    - id: 23
-      name: recognition_status
-      label: Recognition Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 24
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+    - id: 17
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the review committee should know.
+      type: text
       options: []
-      required: false
-    - id: 25
-      name: submitter
-      label: Submitter
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

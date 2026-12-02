@@ -1,42 +1,46 @@
 inputSchema:
   type: object
   properties:
-    title: outline_creation_survey
+    title: Outline Creation Survey
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: Project Introduction
+      hint: Briefly introduce the project or document this outline will support.
       type: text
       options: []
       required: false
     - id: 2
       name: category
       label: Category
-      hint: null
+      hint: Choose the category that best describes the project or document.
       type: select_one
       options:
       - General Business
+      - Marketing
+      - Operations
+      - Finance
+      - Human Resources
       - Other
-      required: false
+      required: true
     - id: 3
       name: description
       label: Description
-      hint: null
+      hint: Describe the outline you need and what topics it should cover.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: purpose
       label: Purpose
-      hint: null
+      hint: State the main purpose of the outline and what readers should take away from it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: structure_type
       label: Structure Type
-      hint: null
+      hint: Choose how the outline should be organized.
       type: select_multiple
       options:
       - Hierarchical
@@ -45,35 +49,37 @@ inputSchema:
     - id: 6
       name: number_of_elements
       label: Number of Elements
-      hint: null
+      hint: Enter how many major sections or elements the outline should contain.
       type: number
       options: []
       required: false
     - id: 7
       name: element_type
       label: Element Type
-      hint: null
+      hint: Select the types of elements you want included in the outline.
       type: select_multiple
       options:
       - Paragraphs
       - Headings
       - Images
+      - Tables
       - Other
       required: false
     - id: 8
       name: element_order
       label: Element Order
-      hint: null
+      hint: Choose how the elements should be ordered within the outline.
       type: select_multiple
       options:
+      - In the order provided
+      - By importance
+      - Chronological
       - Alphabetical
-      - Random
-      - Sequential
       required: false
     - id: 9
       name: element_positioning
       label: Element Positioning
-      hint: null
+      hint: Select how the elements should be positioned in the layout.
       type: select_multiple
       options:
       - Left
@@ -83,86 +89,28 @@ inputSchema:
     - id: 10
       name: content_outline
       label: Content Outline
-      hint: null
+      hint: Paste or describe the content that should be organized into an outline.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: notes
       label: Notes
-      hint: null
+      hint: Add any additional notes or comments about your outline. If you want the outline created in a specific tool or format, say so here or in the Preferred Tool field.
       type: note
       options: []
       required: false
     - id: 12
       name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      label: Preferred Tool
+      hint: Name the tool you would like the outline created in, such as Microsoft Word, Google Docs, or a presentation tool.
       type: text
       options: []
       required: false
     - id: 13
-      name: submission_status
-      label: Submission Status
-      hint: null
-      type: select_one
-      options:
-      - Published
-      - In Progress
-      required: false
-    - id: 14
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: submitted_at
-      label: Submitted At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: created_at
-      label: Created At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: updated_at
-      label: Last Updated
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
       name: submission_date_range
-      label: Submission Date Range
-      hint: null
+      label: Desired Completion Date
+      hint: The date by which you would like the outline completed.
       type: date
       options: []
       required: false

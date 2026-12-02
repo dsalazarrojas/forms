@@ -1,191 +1,195 @@
 inputSchema:
   type: object
   properties:
-    title: field_trip_check_out_form
+    title: Field Trip Permission and Checkout Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: student_name
+      label: Student Full Name
+      hint: The student attending the trip, exactly as it appears on school records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: date_of_birth
-      label: Date Of Birth
-      hint: null
+      label: Student Date of Birth
+      hint: Used to confirm the student's identity and age-appropriate activity assignments.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: student_id
-      label: Student ID
-      hint: null
+      label: Student ID Number
+      hint: Optional; found on the schedule or report card and helps the office match this form to the right record.
       type: text
       options: []
       required: false
     - id: 4
       name: guardian_name
-      label: Guardian Name
-      hint: null
+      label: Parent or Guardian Name
+      hint: The adult completing this authorization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: guardian_phone
-      label: Guardian Phone
-      hint: null
+      label: Guardian Daytime Phone
+      hint: Best number to reach you during trip hours; staff call this first if plans change or in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: guardian_email
       label: Guardian Email
-      hint: null
+      hint: Used to send the trip itinerary and a copy of your submitted authorization.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: school_admin_name
-      label: School Admin Name
-      hint: null
+      label: Trip Coordinator Name
+      hint: The school staff member responsible for the trip; the office completes this section if left blank.
       type: text
       options: []
       required: false
     - id: 8
       name: school_admin_phone
-      label: School Admin Phone
-      hint: null
+      label: Trip Coordinator Phone
+      hint: Number families can call with questions before departure.
       type: text
       options: []
       required: false
     - id: 9
       name: school_admin_email
-      label: School Admin Email
-      hint: null
+      label: Trip Coordinator Email
+      hint: Email for trip questions, itinerary updates, or change requests.
       type: email
       options: []
       required: false
     - id: 10
       name: date_of_departure
-      label: Date Of Departure
-      hint: null
+      label: Departure Date
+      hint: The date the class leaves campus.
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
       name: date_of_return
-      label: Date Of Return
-      hint: null
+      label: Return Date
+      hint: For same-day trips this matches the departure date.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
       name: time_of_departure
-      label: Time Of Departure
-      hint: null
+      label: Departure Time
+      hint: When and where students should gather to board.
       type: time
       options: []
       required: false
     - id: 13
       name: time_of_return
-      label: Time Of Return
-      hint: null
+      label: Expected Return Time
+      hint: Helps families plan pickup; subject to traffic and schedule changes.
       type: time
       options: []
       required: false
     - id: 14
       name: mode_of_transportation
-      label: Mode Of Transportation
-      hint: null
+      label: Mode of Transportation
+      hint: How the group will travel to and from the destination.
       type: select_one
       options:
-      - Car
-      - Bus
-      - Train
-      - Airplane
+      - School bus
+      - Chartered bus
+      - Public transit
+      - Private vehicles (parent-driven)
+      - Walking
       - Other
-      required: false
+      required: true
     - id: 15
       name: mode_of_transportation_other
-      label: Other
-      hint: null
+      label: Other Transportation Details
+      hint: If you selected Other, describe how students will travel.
       type: text
       options: []
       required: false
     - id: 16
-      name: school_address
-      label: School Address
-      hint: null
+      name: trip_destination
+      label: Trip Destination(s)
+      hint: Where the class is going, including any stops along the way.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
       name: guardian_signature
-      label: Guardian Signature
-      hint: null
+      label: Guardian Authorization
+      hint: Submitting this form acts as your electronic signature authorizing the named student to participate in the trip as described.
       type: note
       options: []
       required: false
     - id: 18
       name: school_signature
-      label: School Signature
-      hint: null
+      label: School Use Only
+      hint: Office approval area; guardians should leave this section blank.
       type: note
       options: []
       required: false
     - id: 19
       name: school_signature_confirmation
-      label: School Signature Confirmation
-      hint: null
+      label: School Approval Status
+      hint: Set by the office after reviewing this request.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Approved
+      - Approved with conditions
+      - Pending review
+      - Not approved
       required: false
     - id: 20
       name: school_admin_confirmation
-      label: School Admin Confirmation
-      hint: null
+      label: Trip Logistics Verified
+      hint: Confirms destinations, times, and transportation have been checked against the final itinerary.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Verified - ready for trip day
+      - Changes needed
+      - Not yet reviewed
       required: false
     - id: 21
       name: school_admin_confirmation_text
-      label: School Admin Confirmation Text
-      hint: null
+      label: Coordinator Notes
+      hint: Internal notes about scheduling, staffing ratios, or follow-up items.
       type: text
       options: []
       required: false
     - id: 22
       name: student_signature
-      label: Student Signature
-      hint: null
+      label: Student Agreement
+      hint: Shown to the student before the trip; covers staying with the assigned group, following chaperone instructions, and boarding on time.
       type: note
       options: []
       required: false
     - id: 23
       name: student_signature_confirmation
-      label: Student Signature Confirmation
-      hint: null
+      label: Student Agreement Reviewed
+      hint: Confirm a parent or teacher has gone over the behavior expectations with the student.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes - discussed with the student
+      - Not yet discussed
       required: false
     - id: 24
-      name: student_signature_confirmation_text
-      label: Student Signature Confirmation Text
-      hint: null
+      name: medical_notes
+      label: Allergies or Medical Needs
+      hint: List allergies, medications, or conditions chaperones should know about; leave blank if none. Keep details brief and discuss anything sensitive by phone.
       type: text
       options: []
       required: false
     - id: 25
       name: date_of_submission
-      label: Date Of Submission
-      hint: null
+      label: Date Submitted
+      hint: Enter today's date when you submit this authorization.
       type: date
       options: []
       required: false

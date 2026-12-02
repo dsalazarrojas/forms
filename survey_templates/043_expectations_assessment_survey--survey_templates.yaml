@@ -1,74 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: Expectations_Assessment_Survey
+    title: Expectations Assessment Survey
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: Introduction
+      hint: This survey helps us understand your expectations and priorities at work. It takes about 5 minutes, and your responses are anonymous.
       type: note
       options: []
       required: false
     - id: 2
-      name: section_a
-      label: section_a
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: section_b
-      label: section_b
-      hint: null
+      name: department
+      label: Team or Department
+      hint: Optional. Leave blank if you prefer not to say. This helps us see if results differ across teams.
       type: text
       options: []
       required: false
-    - id: 4
-      name: section_c
-      label: section_c
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: introduction
-      label: introduction
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: section_d
-      label: section_d
-      hint: null
+    - id: 3
+      name: role
+      label: Role
+      hint: Optional. Your general level, so results can be compared within similar roles.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Individual Contributor
+      - Team Lead
+      - Manager
+      - Executive
+      - Other
       required: false
+    - id: 4
+      name: expectations_clarity
+      label: How clear are the expectations for your current role?
+      hint: Consider how well you know what you are expected to deliver and by when.
+      type: select_one
+      options:
+      - Very Clear
+      - Somewhat Clear
+      - Neutral
+      - Somewhat Unclear
+      - Not Clear at All
+      required: true
+    - id: 5
+      name: communication
+      label: How well does your team communicate goals and priorities?
+      hint: Rate how consistently you hear about what matters most and why.
+      type: select_one
+      options:
+      - Very Well
+      - Well
+      - Neutral
+      - Poorly
+      - Very Poorly
+      required: true
+    - id: 6
+      name: alignment
+      label: How well do your personal priorities align with the organization's priorities?
+      hint: Think about whether the work you focus on matches what the organization says matters.
+      type: select_one
+      options:
+      - Fully Aligned
+      - Mostly Aligned
+      - Neutral
+      - Mostly Misaligned
+      - Not Aligned at All
+      required: true
     - id: 7
-      name: section_e
-      label: section_e
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: support
+      label: Do you have the support and resources you need to meet expectations?
+      hint: Consider tools, time, information, and help from others.
+      type: select_one
+      options:
+      - Yes, fully
+      - Yes, mostly
+      - Somewhat
+      - No, mostly not
+      - No, not at all
+      required: true
     - id: 8
-      name: section_f
-      label: section_f
-      hint: null
-      type: number
+      name: priorities
+      label: What matters most to you in your work?
+      hint: Select all that apply. Choose Other if something important is not listed.
+      type: select_multiple
+      options:
+      - Clear Goals
+      - Work-Life Balance
+      - Recognition
+      - Professional Growth
+      - Collaboration
+      - Compensation
+      - Flexibility
+      - Other
+      required: true
+    - id: 9
+      name: feedback_quality
+      label: How often do you receive useful feedback on your work?
+      hint: Optional. Useful means feedback you can act on.
+      type: select_one
+      options:
+      - Regularly
+      - Occasionally
+      - Rarely
+      - Never
+      required: false
+    - id: 10
+      name: biggest_gap
+      label: What is the biggest gap between what is expected of you and what you are set up to achieve?
+      hint: Optional. Describe any mismatch in a sentence or two.
+      type: text
       options: []
       required: false
-    - id: 9
-      name: section_g
-      label: section_g
-      hint: null
-      type: date
+    - id: 11
+      name: comments
+      label: Additional Comments
+      hint: Optional. Anything else you want to share about your expectations and priorities.
+      type: text
       options: []
       required: false

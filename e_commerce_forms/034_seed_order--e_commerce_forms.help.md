@@ -1,60 +1,49 @@
-# seed_order - Help Guide
+# Garden Seed Order Form - Help Guide
+
 ## Purpose
-The seed_order form is designed to collect and track information related to seed sales, purchases, and orders.
+This form places a seed order with our online store, for home gardeners, market growers, and community gardens buying vegetable, herb, flower, fruit, or cover-crop seed. It collects who you are and where to ship, exactly which variety and packet sizes you need, and how you plan to pay. Because seed availability shifts with the season, we confirm stock and pricing before charging anything — the form starts that conversation rather than completing payment.
 
 ## How To Complete This Form
-To complete the seed_order form, follow these steps:
 
-1. Fill in the user information section (id: 1) with your details, if required.
-2. Select the payment method (id: 2) from the available options.
-3. Enter the quantity of seeds ordered (id: 3) or select the seed type.
-4. Provide the date and time (id: 4, 5) of the order, if necessary.
-5. Input the total amount (id: 6) associated with the order.
-6. Add a note to the order (id: 7).
-7. Input your email address (id: 8) for communication.
-8. Enter your phone number (id: 9) for contact purposes.
-9. Enter the shipping address (id: 10), city (id: 11), and state (id: 12) details.
-10. Select the shipping country (id: 14) from the available options.
-11. Choose the order status (id: 15) from the available options.
-12. Determine the order type (id: 16) as seed sale or purchase.
-13. Input product-related information (id: 17-25), which includes:
-	* Product info (id: 17)
-	* Product price (id: 18)
-	* Product image (id: 19)
-	* Seed info (id: 20)
-	* Seed quantity (id: 21)
-	* Seed price (id: 22)
-	* Seed description (id: 23)
-	* Seed image (id: 24)
-	* Seed type (id: 25)
+1. Enter your **Full Name** as it should appear on the shipping label.
+2. Enter your **Email Address** for confirmation and tracking updates.
+3. Add a **Phone Number** (optional) in case we need to reach you about the shipment.
+4. Enter your **Street Address**, **City**, **State or Province**, **ZIP or Postal Code**, and **Country**.
+5. Enter the **Seed Variety and Catalog Number** exactly as shown in our catalog.
+6. Pick the **Seed Category** — vegetable, herb, flower, fruit, or cover crop.
+7. Choose your **Packet Size**, from a standard packet up to bulk quantities.
+8. Enter how many units (**Quantity**) you want at that size.
+9. If sowing windows matter, add a **Needed By Date** so we can flag anything that can't arrive in time.
+10. Share your **Growing Zone** (optional) and we'll warn you about varieties poorly suited to your climate.
+11. Select your **Payment Method**; nothing is charged until availability and total are confirmed.
+12. If you already have a quote, enter the **Quoted Order Total**; otherwise leave it blank.
+13. Use **Order Notes** for acceptable substitutions, delivery instructions, or gift requests.
 
 ## Field-by-Field Explanation
-- **User Information** (`id: 1`, `text`, required/optional): Enter your name, address, and other relevant contact information to identify yourself as the customer or the person placing the order.
-- **payment_method** (`id: 2`, `select_one`, required/optional): Choose how you plan to pay for the order (Cash, Credit Card, or Bank Transfer).
-- **Quantity** (`id: 3`, `number`, required/optional): Enter the number of seeds ordered or select the type of seed.
-- **Date Ordered** (`id: 4`, `date`, required/optional): Enter the date the order was placed, if required.
-- **Time Ordered** (`id: 5`, `time`, required/optional): Enter the time the order was placed, if required.
-- **Total Amount** (`id: 6`, `number`, required/optional): Enter the total cost of the order.
-- **Note** (`id: 7`, `note`, required/optional): Add any additional comments or notes about the order.
-- **Email** (`id: 8`, `email`, required/optional): Enter your email address for communication purposes.
-- **Phone** (`id: 9`, `text`, required/optional): Enter your phone number for contact purposes.
-- **Shipping Address** (`id: 10`, `text`, required/optional): Enter the address where the seeds are to be shipped.
-- **Shipping City** (`id: 11`, `text`, required/optional): Enter the city of the shipping address.
-- **Shipping State** (`id: 12`, `select_one`, required/optional): Select the state from the available options where the seeds are to be shipped.
-- **Shipping Country** (`id: 14`, `select_one`, required/optional): Select the country where the seeds are to be shipped from the available options.
-- **Order Status** (`id: 15`, `select_one`, required/optional): Choose the status of the order from the available options (Open, Closed, In Progress).
-- **Order Type** (`id: 16`, `select_one`, required/optional): Determine the type of order as seed sale or purchase.
-- **Product Info** (`id: 17`, `text`, required/optional): Input relevant information about the product or seed.
-- **Product Price** (`id: 18`, `text`, required/optional): Enter the price of the product or seed.
-- **Product Image** (`id: 19`, `text`, required/optional): Add an image of the product or seed for reference.
-- **Seed Info** (`id: 20`, `text`, required/optional): Input any additional information about the seed.
-- **Seed Quantity** (`id: 21`, `text`, required/optional): Enter the quantity of the seed.
-- **Seed Price** (`id: 22`, `text`, required/optional): Enter the price of the seed.
-- **Seed Description** (`id: 23`, `text`, required/optional): Add a description of the seed.
-- **Seed Image** (`id: 24`, `text`, required/optional): Add an image of the seed for reference.
-- **Seed Type** (`id: 25`, `text`, required/optional): Identify the type of seed.
 
-## Tips
-* Be thorough when filling out the form to ensure accurate information is captured.
-* Double-check the details before submitting the form to avoid errors.
-* If you have any doubts or need clarification on any field, refer to your business process or seek assistance from a relevant expert.
+* **Full Name** (`full_name`, text, required): Printed on the shipping label and order confirmation.
+* **Email Address** (`email`, email, required): Where confirmation, availability questions, and tracking numbers are sent.
+* **Phone Number (optional)** (`phone`, text, optional): Backup contact for carrier issues only.
+* **Street Address** (`shipping_address`, text, required): Delivery street address, including apartment or unit number.
+* **City** (`shipping_city`, text, required): City or town of the shipping address.
+* **State or Province** (`shipping_state`, text, required): Full name of your state, province, or region.
+* **ZIP or Postal Code** (`shipping_zip`, text, required): Postal code matching the address above.
+* **Country** (`shipping_country`, select one, required): USA, Canada, or Mexico. See Before Publishing for cross-border notes.
+* **Seed Variety and Catalog Number** (`seed_variety`, text, required): The exact catalog line item, e.g. "Brandywine Tomato (#TOM-104)". This prevents mix-ups between similar varieties.
+* **Seed Category** (`seed_type`, select one, required): Vegetable, herb, flower, fruit, or cover crop.
+* **Packet Size** (`packet_size`, select one, required): Standard packet (~50 seeds), 1 oz, 4 oz, 1 lb, or bulk 5 lb+.
+* **Quantity** (`quantity`, number, required): Number of units at the chosen packet size.
+* **Needed By Date (optional)** (`needed_by_date`, date, optional): Your planting deadline. We'll contact you if shipping can't beat it.
+* **Growing Zone (optional)** (`growing_zone`, text, optional): USDA hardiness zone or regional equivalent, used only to advise on suitability.
+* **Payment Method** (`payment_method`, select one, required): Credit card, PayPal, or bank transfer, charged after confirmation.
+* **Quoted Order Total (USD)** (`quoted_order_total`, number, optional): Fill in only if we've already sent you a written quote.
+* **Order Notes** (`notes`, text, optional): Substitution preferences ("similar heirloom OK"), gate codes, or gift messages.
+
+## Before Publishing This Form
+
+- **Sync the catalog**: before going live, verify every catalog number in your current listing resolves to a real product. Out-of-print varieties generate the most support mail this form can produce.
+- **State seasonal cutoffs**: publish your last-order dates for spring and fall sowing seasons next to the form, and say whether Needed By Date orders get priority or refunds when they can't be met.
+- **Check cross-border seed rules**: Canada and Mexico restrict some seed imports, and rules change. Confirm what you can legally ship to each country on the list before enabling it, and link an explanation rather than implying all destinations are always available.
+- **Publish substitution policy**: decide whether staff may substitute a similar variety when stock runs out, and make sure the Order Notes hint matches whatever policy you choose.
+- **Bulk handling**: if bulk (5 lb+) orders need manual freight quotes, note expected response time near the submit button so bulk buyers aren't surprised by a slower confirmation.
+- **Privacy notice**: the form collects contact and address details. Link your privacy policy beside the submit button and state how long order records are kept.

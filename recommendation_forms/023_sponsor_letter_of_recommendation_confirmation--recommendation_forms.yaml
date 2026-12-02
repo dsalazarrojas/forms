@@ -17,101 +17,119 @@ inputSchema:
     - id: 1
       name: sponsor_name
       label: Sponsor Name
-      hint: null
+      hint: Your full name, as it will appear on the letter.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: sponsor_email
-      label: sponsor_email
-      hint: null
+      label: Sponsor Email
+      hint: Where we will send confirmation and reminders about this letter.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: sponsor_title
-      label: Sponsor Title
-      hint: null
+      label: Job Title Or Position
+      hint: Your current position, if you are writing in a professional capacity.
       type: text
       options: []
       required: false
     - id: 4
       name: sponsor_company
-      label: Sponsor Company
-      hint: null
+      label: Organization Or Institution
+      hint: The company, school, or organization you are affiliated with.
       type: text
       options: []
       required: false
     - id: 5
       name: sponsor_department
-      label: Sponsor Department
-      hint: null
+      label: Department
+      hint: The department or team you belong to, if relevant.
       type: text
       options: []
       required: false
     - id: 6
+      name: applicant_name
+      label: Applicant Name
+      hint: The person the letter is being written for.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: letter_destination
+      label: Letter Destination
+      hint: The program, school, or employer the letter will be sent to.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: sponsor_relationship
-      label: Sponsor Relationship
-      hint: null
+      label: Relationship To The Applicant
+      hint: How you know the applicant.
       type: select_one
       options:
       - Friend or Classmate
-      - Teacher/Professor
-      - Colleague/Work Associate
+      - Teacher or Professor
+      - Colleague or Work Associate
+      - Manager
+      - Family Member
       - Other
-      required: false
-    - id: 7
+      required: true
+    - id: 9
       name: sponsor_letter_type
-      label: Sponsor Letter Type
-      hint: null
+      label: Type Of Letter
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Academic Letter
       - Work Reference
       - Personal Reference
-      - Other (Please specify)
-      required: false
-    - id: 8
-      name: sponsor_submission_date
-      label: Sponsor Submission Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: sponsor_signature_date
-      label: Sponsor Signature Date
-      hint: null
-      type: date
-      options: []
+      - Other
       required: false
     - id: 10
-      name: sponsor_signature
-      label: Sponsor Signature
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: confirm_write_letter
+      label: Do You Agree To Write This Letter?
+      hint: Confirm your commitment so the applicant can list you as a reference.
+      type: select_one
+      options:
+      - Yes, I agree to write the letter
+      - No, I am unable to write the letter
+      required: true
     - id: 11
-      name: sponsor_letter_received_date
-      label: Sponsor Letter Received Date
-      hint: null
+      name: submission_deadline
+      label: Letter Submission Deadline
+      hint: The date the letter is due to the destination.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: sponsor_letter_received_status
-      label: Sponsor Letter Received Status
-      hint: null
+      name: signature
+      label: Confirmation Signature
+      hint: Type your full name to confirm this record is accurate.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: signature_date
+      label: Signature Date
+      hint: Today's date.
+      type: date
+      options: []
+      required: true
+    - id: 14
+      name: letter_received_status
+      label: Letter Received Status
+      hint: For the coordinator's records — has the finished letter arrived?
       type: select_one
       options:
       - Received
-      - Not Received
+      - Not Yet Received
       required: false
-    - id: 13
-      name: submit
-      label: Submit
-      hint: null
-      type: text
+    - id: 15
+      name: letter_received_date
+      label: Date Letter Received
+      hint: When the finished letter arrived, if it has.
+      type: date
       options: []
       required: false

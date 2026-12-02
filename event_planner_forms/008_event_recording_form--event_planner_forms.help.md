@@ -1,43 +1,33 @@
 # Event Recording Form - Help Guide
 ## Purpose
-The Event Recording Form is used to record new events, providing a standardized way to document and track event details.
+Event planners and recording operators use this form to log a recording of an event, such as a talk, workshop, or panel. It captures the event's name, date, times, and location, along with the speaker, how the event was recorded, and where the finished recording is stored. The completed record gives the events team a searchable log of every recording they hold.
 
 ## How To Complete This Form
-1. Fill out the form with the required and optional information for the event being recorded.
-2. Enter the speaker's name and role in the respective fields.
-3. Select the recording method (audio, video, or both) from the dropdown menu.
-4. Enter any relevant notes or descriptions for the speaker and event.
-5. If applicable, upload any associated files (video, audio, or image).
+Complete one form for each event recording. Enter the event name and date first, then add the times and location. Select the recording method and status, and use the link field to point to where the recording file is stored. Leave optional fields blank when they do not apply to the recording.
 
 ## Field-by-Field Explanation
-* **form_1_label**: This is the title of the form, which will serve as the event title. (text, required)
-* **speaker_name**: Enter the name of the speaker who delivered the event. (text, required)
-* **speaker_role**: Specify the role or position of the speaker. (text, optional)
-* **event_date**: Enter the date of the event in YYYY-MM-DD format. (date, optional)
-* **event_start_time** and **event_end_time**: Enter the start and end times of the event in 24-hour format (HH:MM). (time, optional)
-* **event_recording_method**: Select the method of recording (audio, video, or both). (select_one, optional)
-* **speaker_notes**: Enter any additional notes or information about the speaker. (text, optional)
-* **event_notes**: Enter any additional notes or descriptions for the event. (text, optional)
-* **event_location**: Enter the location of the event. (text, optional)
-* **event_status**: Select the status of the event (pending, completed, or cancelled). (select_one, optional)
-* **event_recorder**: Enter the name of the person who recorded the event. (text, optional)
-* **email**: Enter the email address of the person who recorded the event. (email, optional)
-* **phone**: Enter the phone number of the person who recorded the event. (text, optional)
-* **file**: Upload any associated files (video, audio, or image). (note, optional)
-* **file_type**: Select the type of file (video, audio, or image). (select_multiple, optional)
-* **file_url**: Enter the URL of the file. (text, optional)
-* **file_size**: Enter the size of the file in bytes. (number, optional)
-* **file_duration**: Enter the duration of the file in seconds. (number, optional)
-* **file_description**: Enter a brief description of the file. (text, optional)
-* **speaker_notes_2**: Enter any additional notes or information about the speaker. (text, optional)
-* **event_id**: Enter the ID of the event. (text, optional)
-* **event_name**: Enter the name of the event. (text, optional)
-* **event_date_2**: Enter the date of the event in YYYY-MM-DD format. (date, optional)
-* **event_time**: Enter the time of the event in 24-hour format (HH:MM). (time, optional)
+* **Event Name**: Enter the name or title of the event that was recorded.
+* **Event Date**: Select the date the event took place.
+* **Event Start Time** and **Event End Time**: Enter the times the event started and ended.
+* **Event Location**: Enter where the event took place, such as a venue, room, or online platform.
+* **Speaker Name**: Enter the name of the main speaker or presenter, if there is one.
+* **Speaker Role**: Enter the speaker's title or role, such as keynote speaker or panelist.
+* **Recording Method**: Select how the event was recorded: Audio, Video, or Both.
+* **Recording Operator**: Enter the name of the person who operated the recording.
+* **Recording Status**: Select the current status of this recording: Pending, Completed, or Cancelled.
+* **Recording File Types**: Select all file types included in this recording.
+* **Recording Link or URL**: Paste the link where the recording is stored, if one exists.
+* **Recording Length (Minutes)**: Enter the total length of the recording in minutes.
+* **Recording Description**: Briefly describe what the recording contains and any notable moments.
+* **Speaker Notes**: Add notes about the speaker or their presentation.
+* **Event Notes**: Add any other notes about the event or the recording process.
 
-**Tips**
+## Before Publishing
+- Decide who can access the recordings and set a retention period, because recordings may identify speakers and audience members.
+- Get consent from speakers before sharing or publishing recordings, and confirm that this consent is documented.
+- Check that the recording method options match what your team actually captures, so the log stays accurate.
 
-* Make sure to fill out all required fields.
-* Use descriptive text for file descriptions.
-* Ensure that the form is completed accurately and thoroughly.
-* If you're unsure about any field, refer to the form's purpose and the provided explanations above.
+# Tips
+* Fill in the event date and start time promptly after the event while the details are fresh.
+* Paste the recording link and length as soon as the file is finalized so the log is complete.
+* Use the notes fields to flag any recording problems or editing still needed.

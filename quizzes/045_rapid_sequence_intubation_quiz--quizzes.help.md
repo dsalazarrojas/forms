@@ -1,41 +1,30 @@
-The purpose of this form is to gather information from medical professionals for the Rapid Sequence Intubation (RSI) Quiz, which is used to assess their knowledge and skills in performing RSI. The form collects demographic information (First Name, Email Address, and Phone Number), RSI knowledge, simulation experience, and course completion status.
+# Rapid Sequence Intubation Quiz - Help Guide
 
-To complete this form, you will need to provide the following information:
+## Purpose
+This form registers healthcare professionals for a knowledge quiz on rapid sequence intubation (RSI), a medication-and-airway sequence used to safely secure a patient's airway. It is for physicians, nurses, paramedics, residents, and students who want to check their understanding of RSI steps, drug selection, and safety checks. The form collects the learner's contact details, clinical background, and training history, and captures their quiz score and feedback so educators can track learning needs.
 
-### How To Complete This Form
+## How To Complete This Form
+To complete this form, follow these steps:
+1. Enter your first name so your results can be matched to you.
+2. Enter your email address, where your quiz results will be sent.
+3. Select the clinical role that best describes your position.
+4. Optional: choose your years of clinical experience and your practice setting.
+5. Select whether you have completed formal RSI training.
+6. Rate your current confidence in performing RSI.
+7. Optional: enter your quiz score if you are submitting your results.
+8. Optional: add any comments or topics you would like covered.
+9. Submit the form to finish your registration.
 
-1. Fill in your First Name, Email Address, and Phone Number (if available).
-2. Select your RSI knowledge level from the "RSI Knowledge" dropdown menu.
-3. Choose which simulations you have completed from the "Simulation" dropdown menu.
-4. Enter your Course Number.
-5. Select whether you have completed training or not from the "Training Completed" and "Course Completed" dropdown menus.
-6. Enter any additional comments or feedback in the "Additional Comments" and "Feedback" text boxes.
+## Field-by-Field Explanation
+* **First Name** (Text, required: true): Your first name so your quiz results can be matched to you.
+* **Email Address** (Email, required: true): Where your quiz results will be sent.
+* **Professional Role** (Select One, required: true): Your current clinical role, such as Physician, Nurse, or Paramedic.
+* **Years of Clinical Experience** (Select One, required: false): Your total clinical experience range.
+* **Practice Setting** (Select One, required: false): The setting where you most often work.
+* **Formal RSI Training Completed** (Select One, required: true): Whether you have completed formal RSI training.
+* **RSI Knowledge Self-Assessment** (Select One, required: true): How confident you feel about performing RSI.
+* **Quiz Score** (Number, required: false): Your score on the knowledge quiz, if submitting results.
+* **Comments or Feedback** (Text, required: false): Questions or topics you would like covered.
 
-### Field-by-Field Explanation
-
-* **First Name** (`first_name`, `text`, required): Enter your first name as it appears on your official documents.
-* **Email Address** (`email_address`, `email`, required): Enter your email address.
-* **Phone Number** (`phone_number`, `text`, optional): Enter your phone number (if available).
-* **RSI Knowledge** (`rsi_knowledge`, `select_one`, required): Select your level of RSI knowledge.
-* **Date of Birth** (`date_of_birth`, `date`, optional): Enter your date of birth (if available).
-* **Medical School** (`medical_school`, `text`, optional): Enter the name of your medical school (if applicable).
-* **Simulation** (`simulation`, `select_multiple`, required): Select which simulations you have completed.
-* **Course Number** (`course_number`, `number`, required): Enter your course number.
-* **RSI Rating** (`rsi_rating`, `select_one`, optional): Select your RSI rating (if available).
-* **RSI Training Completed** (`training_completed`, `select_multiple`, required): Select whether you have completed RSI training.
-* **Training Completed** (`training_completed`, `select_multiple`, required): Select whether you have completed training (if not already selected).
-* **Comments** (`comments`, `note`, optional): Enter any additional comments.
-* **Additional Comments** (`additional_comments`, `note`, optional): Enter any additional comments.
-* **Medical License** (`medical_license`, `text`, optional): Enter your medical license number (if available).
-* **Emergency Contact** (`emergency_contact`, `text`, optional): Enter the name and contact information of your emergency contact.
-* **Emergency Number** (`emergency_number`, `text`, optional): Enter the phone number of your emergency contact.
-* **Emergency Email** (`emergency_email`, `email`, optional): Enter the email address of your emergency contact.
-* **Course Completed** (`course_completed`, `select_multiple`, required): Select whether you have completed your course.
-* **RSI Rating Scale** (`rsi_rating_scale`, `select_one`, optional): Select your RSI rating scale (if available).
-* **RSI Score** (`rsi_score`, `number`, optional): Enter your RSI score (if available).
-* **RSI Comment** (`rsi_comment`, `text`, optional): Enter a comment about your RSI experience.
-* **RSI Recommendation** (`rsi_recommendation`, `text`, optional): Enter a comment or recommendation about RSI.
-* **RSI Onsite Training** (`rsi_onsite_training`, `select_one`, optional): Select the status of your RSI onsite training.
-* **RSI Evaluation** (`rsi_evaluation`, `text`, optional): Enter your evaluation of the RSI course or training.
-* **Feedback** (`feedback`, `text`, optional): Enter any feedback about the RSI quiz or training.
-* **RSI Additional Info** (`rsi_additional_info`, `text`, optional): Enter any additional information about RSI.
+## Before publishing
+This quiz is an educational self-assessment only — it is not a certification, board examination, or credentialing tool, and results must not be used as the sole basis for clinical privileging, hiring, or employment decisions. Have the quiz content and any answer key reviewed by a physician or clinical educator with RSI experience before publishing, and label the quiz clearly as a knowledge check rather than a test of procedural competence. Note that the form collects learner contact details, so confirm your handling of that data follows your organization's privacy policy; do not collect or attach patient data to this form.

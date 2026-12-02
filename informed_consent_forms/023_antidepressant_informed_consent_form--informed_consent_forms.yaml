@@ -86,8 +86,8 @@ inputSchema:
       required: true
     - id: 9
       name: purpose_section
-      label: -- Purpose of Treatment --
-      hint: null
+      label: Purpose of Treatment
+      hint: The reason this medication is being prescribed.
       type: note
       options: []
       required: false
@@ -114,8 +114,8 @@ inputSchema:
       required: true
     - id: 13
       name: risks_section
-      label: -- Risks and Side Effects --
-      hint: null
+      label: Risks and Side Effects
+      hint: The side effects and risks discussed before giving consent.
       type: note
       options: []
       required: false
@@ -163,8 +163,8 @@ inputSchema:
       required: true
     - id: 17
       name: interactions_section
-      label: -- Drug Interactions --
-      hint: null
+      label: Drug Interactions
+      hint: What was reviewed about medicines, alcohol, and diet.
       type: note
       options: []
       required: false
@@ -181,11 +181,11 @@ inputSchema:
     - id: 19
       name: substance_use_discussed
       label: Alcohol and Substance Use Discussed
-      hint: Were interactions discussed
+      hint: Whether alcohol and substance interactions were discussed.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 20
       name: dietary_restrictions
@@ -199,8 +199,8 @@ inputSchema:
       required: true
     - id: 21
       name: monitoring_section
-      label: -- Monitoring and Follow-up --
-      hint: null
+      label: Monitoring and Follow-up
+      hint: How your progress will be monitored after starting treatment.
       type: note
       options: []
       required: false
@@ -229,8 +229,8 @@ inputSchema:
       required: true
     - id: 25
       name: alternatives_section
-      label: -- Alternative Treatments --
-      hint: null
+      label: Alternative Treatments
+      hint: Other treatment options that were reviewed.
       type: note
       options: []
       required: false

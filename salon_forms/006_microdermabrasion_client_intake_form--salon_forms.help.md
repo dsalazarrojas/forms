@@ -1,47 +1,55 @@
-# Microdermabrasion Client Intake Form - Help Guide
+# Microdermabrasion Client Intake Form
+
 ## Purpose
-This form is designed to gather information from clients who are interested in or have scheduled a microdermabrasion procedure. The collected information will be used to create a tailored treatment plan and assess the client's suitability for the procedure.
+
+This form is the intake that estheticians and front-desk staff use before a client's first microdermabrasion session. It captures the client's contact details, skin type and concerns, treatment goals, and any medical history or conditions that could affect how the skin reacts. The salon uses those answers to decide whether microdermabrasion is appropriate, to build a treatment plan, and to schedule. Do not present it as a medical screening — it is a cosmetic intake record for the esthetician's use.
 
 ## How To Complete This Form
-To complete this form, please provide the following information:
-*   Complete all the required fields. Required fields are marked with an asterisk (\*). If you are unsure about any of the fields, please consult with the practitioner.
-*   Enter your client name, phone number, and email address in their respective fields.
-*   In the "Information about client?" field, provide any relevant medical history, skin concerns, or other information that may affect the treatment plan.
-*   Choose your skin type and select all concerns that apply to your skin.
-*   In the "Practice Goals" field, describe what you hope to achieve with the microdermabrasion procedure.
-*   Answer the "Medical Procedure" field questions to provide information about any medical conditions or procedures that may affect the treatment plan.
-*   In the "Microdermabrasion Procedure" field, provide any relevant information about the microdermabrasion procedure.
-*   Choose your next visit date and time in the "Next Visit" and "Appointment Time" fields.
-*   Sign and date the "Client Signature" and "Practitioner Signature" fields.
-*   Select your date of birth, medical condition, medication, allergies, medical procedure, microdermabrasion procedure, number of sessions, number of procedures, and total price in their respective fields.
+
+1. Enter the client's **Client Name**, **Phone Number**, and **Email Address**.
+2. On the **Client Information** page, confirm you reviewed the notes the client provided.
+3. Under **Medical History**, read the medical list carefully.
+4. Select the **Skin Type** and every **Skin Concern** that applies.
+5. Write the client's outcome in **Treatment Goals**.
+6. Review the **Medical Clearance** notes and the **Procedure Preferences** notes.
+7. Choose a **Preferred Next Visit Date** and **Preferred Appointment Time** if you are booking now.
+8. Have both the client and the practitioner type their names in **Client Signature** and **Practitioner Signature** — these confirm the plan was reviewed and agreed to.
+9. Record the **Date of Birth**, any **Medical Condition**, whether they take **Prescriptions**, have **Skin Allergies**, had a **Recent Skin Procedure**, or **Previous Microdermabrasion**.
+10. Finish with **Number of Sessions Planned**, **Number of Procedures Completed**, **Sessions Remaining**, and **Total Price** for the record.
 
 ## Field-by-Field Explanation
-*   **Client Name** (`client_name`, `text`, \*): Enter your name.
-*   **Phone Number** (`phone_number`, `text`, \*): Enter your phone number.
-*   **Email** (`email`, `email`, \*): Enter your email address.
-*   **Information about client?** (`client_info`, `note`, \*): Provide any relevant medical history, skin concerns, or other information that may affect the treatment plan.
-*   **Medical History** (`medical_history`, `note`, \*): Provide any relevant medical history that may affect the treatment plan.
-*   **Skin Type** (`skin_type`, `select_one`, \*): Choose your skin type (Acne, Normal, Other).
-*   **Skin Concerns** (`skin_concerns`, `select_multiple`, \*): Choose all concerns that apply to your skin (Fine Lines, Pores, Acne, Hyper-pigmentation, Aging, Rosacea).
-*   **Practice Goals** (`practice_goals`, `text`, \*): Describe what you hope to achieve with the microdermabrasion procedure.
-*   **Medical Procedure** (`medical_procedure`, `note`, \*): Provide any relevant information about any medical conditions or procedures that may affect the treatment plan.
-*   **Microdermabrasion Procedure** (`microdermabrasion_procedure`, `note`, \*): Provide any relevant information about the microdermabrasion procedure.
-*   **Next Visit** (`next_visit`, `date`, \*): Choose your next visit date.
-*   **Appointment Time** (`appointment_time`, `time`, \*): Choose your appointment time.
-*   **Client Signature** (`client_signature`, `select_one`, \*): Sign this field to confirm that you have read and understood the information provided.
-*   **Practitioner Signature** (`practitioner_signature`, `select_one`, \*): Sign this field to confirm that the practitioner has reviewed and agreed on the treatment plan.
-*   **Date of Birth** (`date_of_birth`, `select_one`, \*): Choose whether you are true, false, or unknown.
-*   **Medical Condition** (`medical_condition`, `select_one`, \*): Choose Other.
-*   **Medication** (`medication`, `select_one`, \*): Choose True or False.
-*   **Allergies** (`allergies`, `select_one`, \*): Choose True or False.
-*   **Medical Procedure** (`medical_procedure`, `select_one`, \*): Choose True or False.
-*   **Microdermabrasion Procedure** (`microdermabrasion_procedure`, `select_one`, \*): Choose True or False.
-*   **Number of Sessions** (`num_sessions`, `number`, \*): Enter the number of sessions.
-*   **Number of Procedures** (`num_procedures`, `number`, \*): Enter the number of procedures.
-*   **Total Price** (`total_price`, `number`, \*): Enter the total price.
 
-## Tips
-*   Please provide accurate and complete information.
-*   If you are unsure about any of the fields, please consult with the practitioner.
-*   The information collected will be used to create a tailored treatment plan and assess your suitability for the microdermabrasion procedure.
-*   Please sign both the "Client Signature" and "Practitioner Signature" fields to confirm that you have read and understood the information provided.
+* **Client Name** (text, required): The client's full legal name as it appears on their ID.
+* **Phone Number** (text, required): A number where the salon can reach them for reminders and follow-ups.
+* **Email Address** (email, required): The address for receipts, aftercare notes, and records.
+* **Client Information** (note, required): A section note confirming the intake data below belongs to this session.
+* **Medical History** (note, required): A prompt to consider health history before treatment planning.
+* **Skin Type** (select one, required): Choose Dry, Normal, Oily, Combination, or Sensitive.
+* **Skin Concerns** (select multiple, required): Select every concern — fine lines, large pores, acne, hyperpigmentation, aging, or rosacea.
+* **Treatment Goals** (text, required): What the client hopes to achieve with the sessions.
+* **Medical Clearance** (note, required): The esthetician's reminder to check for conditions that affect microdermabrasion.
+* **Procedure Preferences** (note, required): Preferences for scheduling and the session plan.
+* **Preferred Next Visit Date** (date, required): When the client wants to come back.
+* **Preferred Appointment Time** (time, required): The preferred time of day for the appointment.
+* **Client Signature** (text, required): Typed name confirming the client read and agreed to the plan.
+* **Practitioner Signature** (text, required): Typed name confirming the esthetician reviewed the plan.
+* **Date of Birth** (date, required): The birth date used for accurate records.
+* **Medical Condition** (select one, required): Any condition that applies — acne, rosacea, eczema, psoriasis, diabetes, or none.
+* **Prescription** (select one, required): Whether the client is taking prescription medication that could affect the skin.
+* **Skin Allergies** (select one, required): Whether the client has known allergies to skincare products or materials.
+* **Recent Skin Procedure** (select one, required): Whether there has been a recent cosmetic or medical skin treatment.
+* **Previous Microdermabrasion** (select one, required): Whether the client has had microdermabrasion before.
+* **Number of Sessions Planned** (number, required): Sessions scheduled in the current plan.
+* **Number of Procedures Completed** (number, required): Sessions finished.
+* **Sessions Remaining** (number, required): Sessions left in the plan.
+* **Total Price** (number, required): The agreed price for the planned sessions.
+
+## Before Publishing
+
+Review the following before sharing the form:
+
+- **Medical caution**: This is a cosmetic intake record, not a medical evaluation. Do not state or imply that the form verifies a client's health or that a session is "approved" for microdermabrasion on this form alone. Leave judgment to a qualified professional.
+- **Medical history privacy**: The medical, medication, and allergy details are sensitive — store submissions securely, restrict access to employees who need them, and explain what you retain.
+- **Contraindications**: The form's medical-answer options (acne, rosacea, prescribed medication, recent skin procedures) should inform the esthetician's professional judgment, not trigger an automatic yes. Never let the form alone imply a session is safe — defer to the practitioner's assessment.
+- **Approval flow**: Decide whether the client or only staff can edit pricing fields such as Total Price, and lock them if clients should not change them.
+- **Signatures**: The signature fields collect typed names only; if you need an enforceable agreement, review with legal to confirm consent and waiver language before publishing.

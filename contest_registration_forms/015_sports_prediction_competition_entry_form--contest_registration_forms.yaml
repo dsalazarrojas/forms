@@ -1,88 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: sports_prediction_competition_entry_form
+    title: Match Score Prediction Contest Entry Form
     pages:
     - id: 1
       name: competition_report_score
-      label: entry_form_competition_report_score
-      hint: Enter your predicted score
+      label: Predicted Winning Margin
+      hint: How many goals or points the winning side finishes ahead by; enter 0 if you predict a draw.
       type: number
       options: []
       required: true
     - id: 2
       name: entry_form_event
-      label: entry_form_event
-      hint: null
+      label: Sport or Competition
+      hint: Which competition your prediction is for.
       type: select_one
       options:
-      - Event 1
-      - Event 2
-      - Event 3
+      - Football
+      - Basketball
+      - Tennis
+      - Rugby
+      - Cricket
+      - Motorsport
       required: true
     - id: 3
       name: entry_form_payout
-      label: entry_form_payout
-      hint: Payout for winning entry
+      label: Tiebreaker Points
+      hint: Your estimate of the total combined goals/points in the match — closest estimate settles ties.
       type: number
       options: []
       required: true
     - id: 4
       name: entry_form_user_prediction
-      label: entry_form_user_prediction
-      hint: null
+      label: Exact Score Prediction
+      hint: The full-time result in home-away format, for example 2-1 or 1-1.
       type: text
       options: []
       required: true
     - id: 5
       name: entry_form_user_comment
-      label: entry_form_user_comment
-      hint: null
+      label: Prediction Notes
+      hint: Optional reasoning or banter — best write-up gets a shout-out each week.
       type: note
       options: []
-      required: true
+      required: false
     - id: 6
       name: entry_form_date_submitted
-      label: entry_form_date_submitted
-      hint: null
+      label: Date Submitted
+      hint: The day you submitted; anything logged after kickoff does not count.
       type: date
       options: []
       required: true
     - id: 7
       name: entry_form_user_name
-      label: entry_form_user_name
-      hint: null
+      label: Full Name
+      hint: Your name as it will appear on the weekly leaderboard.
       type: text
       options: []
       required: true
     - id: 8
       name: entry_form_email
-      label: entry_form_email
-      hint: null
+      label: Email Address
+      hint: Where prize notifications and leaderboard updates are sent.
       type: email
       options: []
       required: true
     - id: 9
       name: entry_form_phone
-      label: entry_form_phone
-      hint: null
+      label: Phone Number
+      hint: Only needed for prizes arranged by phone, such as match tickets.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
       name: entry_form_additional_info
-      label: entry_form_additional_info
-      hint: null
+      label: How Did You Hear About the Competition?
+      hint: Choose all that apply.
       type: select_multiple
       options:
-      - Additional Info 1
-      - Additional Info 2
-      - Additional Info 3
+      - Club Newsletter
+      - Social Media
+      - Friend Referral
+      - In-app Banner
+      - Poster at Venue
       required: false
     - id: 11
       name: entry_form_submit
-      label: entry_form_submit
-      hint: null
+      label: Ready to Submit
+      hint: Nothing to type — once your prediction looks right, press Submit to lock it in.
       type: text
       options: []
       required: true

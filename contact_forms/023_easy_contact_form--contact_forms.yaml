@@ -1,123 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: easy_contact_form
+    title: Customer Contact and Giveaway Entry Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: So we know who to address when we reply.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name helps us find any previous conversations with you.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: We answer every message at this address, so double-check it for typos.
       type: email
       options: []
       required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: For urgent replies, or if your email bounces.
       type: text
       options: []
       required: true
     - id: 5
       name: message
-      label: Message
-      hint: null
-      type: note
+      label: Your Message
+      hint: Tell us what you need - a question, feedback, or details about your order or visit.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: promotion
       label: Promotion
-      hint: null
+      hint: Optional. Pick the offer you would like to hear more about, or leave blank.
       type: select_one
       options:
-      - Promo 1
-      - Promo 2
-      - Promo 3
+      - Email newsletter
+      - Seasonal sale alerts
+      - New product announcements
       required: false
     - id: 7
       name: giveaway
       label: Giveaway
-      hint: null
+      hint: Optional. Choose every giveaway you would like to enter.
       type: select_multiple
       options:
-      - Giveaway 1
-      - Giveaway 2
-      - Giveaway 3
+      - Gift card drawing
+      - Free product sample
+      - Discount coupon
+      - Branded merchandise bundle
       required: false
     - id: 8
       name: date
-      label: Date
-      hint: null
+      label: Preferred Contact Date
+      hint: Optional. If you would like a reply or call on a specific day, tell us when.
       type: date
       options: []
       required: false
     - id: 9
       name: time
-      label: Time
-      hint: null
+      label: Preferred Contact Time
+      hint: Optional. Pick the window that suits you, such as morning or early evening.
       type: time
       options: []
       required: false
     - id: 10
       name: zip_code
       label: Zip Code
-      hint: null
+      hint: Confirms you are inside the service area for promotions and deliveries.
       type: text
       options: []
       required: true
     - id: 11
       name: city
       label: City
-      hint: null
+      hint: The city where you are located.
       type: text
       options: []
       required: true
     - id: 12
       name: state
       label: State
-      hint: null
+      hint: The state or province where you are located.
       type: text
       options: []
       required: true
     - id: 13
       name: country
       label: Country
-      hint: null
+      hint: The country where you are located.
       type: text
       options: []
       required: true
     - id: 14
       name: confirm_email
       label: Confirm Email
-      hint: null
+      hint: Re-enter your email address so we can confirm it is correct.
       type: email
       options: []
       required: true
     - id: 15
       name: confirm_phone
       label: Confirm Phone
-      hint: null
+      hint: Optional. Re-enter your phone number if you would like us to double-check it.
       type: text
       options: []
       required: false
     - id: 16
       name: agree_terms
       label: Agree to Terms
-      hint: null
+      hint: Select Yes to accept our terms and conditions. Your message cannot be submitted without it.
       type: select_one
       options:
       - 'Yes'
@@ -126,7 +127,7 @@ inputSchema:
     - id: 17
       name: agree_cookies
       label: Agree to Cookies
-      hint: null
+      hint: Optional. Select Yes if you allow analytics cookies that help us improve the site.
       type: select_one
       options:
       - 'Yes'
@@ -134,8 +135,8 @@ inputSchema:
       required: false
     - id: 18
       name: agreement
-      label: Agreement
-      hint: null
+      label: -- Agreement and Privacy --
+      hint: Section footer. Review the consent options above, then submit.
       type: note
       options: []
       required: false

@@ -1,23 +1,26 @@
-# epic-bianca-form-2 - Help Guide
+# Studio Appointment Request Form - Help Guide
+
 ## Purpose
-The epic-bianca-form-2 form is used for collecting information about appointments or meetings within an organization or context. This form likely helps schedule and organize appointments efficiently.
+This form lets clients request an appointment with the studio for consultations, follow-up sessions, workshops, or event bookings. It is used by individuals seeking services and by studio staff to schedule and confirm availability. The collection covers contact details, the service requested, preferred scheduling, and any additional notes for the organizers.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the form title to briefly describe the purpose or nature of the appointment.
-2. Provide a detailed description of the appointment.
-3. Select the category of the appointment (e.g., "Yes" or "No").
-4. Choose a time slot for the appointment from the options provided.
-5. Enter any relevant phone number.
-6. Provide an email address for communication.
-7. Select the date for the appointment.
+Enter your full name, email, and phone number so staff can reach you to confirm the booking. Select the service you are requesting and choose your preferred date and time, plus an alternate date if you have one. Choose how you would like to be contacted and add any questions or details for the studio.
 
 ## Field-by-Field Explanation
-* **form-title**: A short title of the appointment or meeting. 
-* **form-description**: A detailed description of the purpose or context of the appointment.
-* **form-category**: Select if the appointment is categorized as "Yes" or "No".
-* **form-appointment-time**: Select a time slot for the appointment from the options provided.
-* **form-phone**: A relevant phone number for participants or organizers.
-* **form-email**: An email address for communication and updates.
-* **form-appointment-date**: The date of the appointment.
+* **Appointment Request Information** (`intro_note`, note, Optional): Read this before filling out the form.
+* **Full Name** (`client_name`, text, Required): Your full name for the booking.
+* **Email Address** (`client_email`, email, Required): Where confirmation will be sent.
+* **Phone Number** (`client_phone`, text, Required): Best number for scheduling follow-up.
+* **Service Requested** (`service_type`, select-one, Required): Consultation, Follow-Up Session, Group Workshop, Special Event Booking, or Other.
+* **Preferred Date** (`appointment_date`, date, Required): Your first-choice appointment date.
+* **Preferred Time** (`appointment_time`, time, Required): Your preferred time slot.
+* **Alternate Date** (`alternative_date`, date, Optional): A second-choice date if the first is unavailable.
+* **Preferred Contact Method** (`preferred_contact`, select-one, Optional): Email, Phone, or Either.
+* **Additional Notes** (`additional_notes`, text, Optional): Questions or details for the studio.
+
+## Tips
+* Include an alternate date to make it easier for staff to confirm quickly.
+* Use Additional Notes to mention accessibility needs, group size, or other details that affect scheduling.
+
+## Before publishing
+This is a general appointment request form. Replace the title above if you have a more specific studio or service name, and update the Service Requested options to match services you actually offer. Do not imply guaranteed availability — make clear that staff will confirm the final time. Handle contact information securely and test the confirmation workflow before going live.

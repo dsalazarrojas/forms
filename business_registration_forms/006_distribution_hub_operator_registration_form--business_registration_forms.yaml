@@ -3,180 +3,124 @@ inputSchema:
   properties:
     title: Distribution Hub Operator Registration Form
     pages:
-    - id: 1
-      name: distribution_hub_operator_registration_form
-      label: Registration Form
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 2
       name: company_name
       label: Company Name
-      hint: null
+      hint: Legal name of your company as registered
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: Name of the person responsible for this registration
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Business email address where we can reach you
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Business phone number, including the country code
       type: text
       options: []
-      required: false
-    - id: 6
-      name: contact_address_1
-      label: Address 1 Line
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: contact_address_2
-      label: Address 2 Line
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: contact_address_3
-      label: Address 3 Line
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: contact_address_4
-      label: Address 4 Line
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 10
       name: company_type
       label: Company Type
-      hint: null
+      hint: Select the type of business you are registering
       type: select_one
       options:
       - Distribution Hub Operator
       - Service Provider
-      required: false
+      required: true
     - id: 11
       name: website
       label: Website
-      hint: null
+      hint: Optional company website URL
       type: text
       options: []
       required: false
     - id: 12
       name: business_description
       label: Brief Description
-      hint: null
+      hint: Two or three sentences describing what your business does
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
       name: business_license
       label: Business License
-      hint: null
+      hint: License number your business operates under
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: business_registration_number
       label: Business Registration Number
-      hint: null
+      hint: Official registration number of your company
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
       name: business_location
       label: Business Location
-      hint: null
+      hint: City and country of your main operating site
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Alternate person to contact about this registration (optional)
       type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
       options: []
       required: false
     - id: 19
       name: contact_fax
       label: Contact Fax
-      hint: null
+      hint: Fax number, if applicable (optional)
       type: text
       options: []
       required: false
     - id: 20
       name: contact_phone_2
       label: Contact Phone 2
-      hint: null
+      hint: Alternate phone number (optional)
       type: text
       options: []
       required: false
     - id: 21
       name: business_address_1
       label: Business Address 1
-      hint: null
+      hint: Street address, line 1
       type: text
       options: []
-      required: false
+      required: true
     - id: 22
       name: business_address_2
       label: Business Address 2
-      hint: null
+      hint: Street address, line 2 (optional)
       type: text
       options: []
       required: false
     - id: 23
       name: business_address_3
       label: Business Address 3
-      hint: null
+      hint: City, state, or region
       type: text
       options: []
       required: false
     - id: 24
       name: business_address_4
       label: Business Address 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
+      hint: Postal or ZIP code
       type: text
       options: []
       required: false

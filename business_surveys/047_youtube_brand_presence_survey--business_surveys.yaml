@@ -1,141 +1,165 @@
 inputSchema:
   type: object
   properties:
-    title: youtube_brand_presence_survey
+    title: YouTube Brand Presence Survey
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
-      type: text
+      label: About This Survey
+      hint: An internal audit of your brand's YouTube presence — performance numbers, content mix, promotion tactics, and spend. Complete it quarterly to track trends over time.
+      type: note
       options: []
       required: false
     - id: 2
       name: brand_familiarity
-      label: Brand Familiarity
-      hint: null
-      type: select_multiple
+      label: Audience Familiarity With the Brand on YouTube
+      hint: Based on comments, search traffic, and survey data, how familiar is your target audience with the brand because of the channel?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very Familiar
+      - Somewhat Familiar
+      - Barely Familiar
+      - Unknown
       required: false
     - id: 3
       name: engagement
-      label: Engagement
-      hint: null
+      label: Average Views per Video (Last 90 Days)
+      hint: Mean view count across all videos published in the last three months, per YouTube Studio. Enter 0 if the channel has no recent uploads.
       type: number
       options: []
       required: false
     - id: 4
       name: content_preferences
-      label: Content Preferences
-      hint: null
+      label: Most-Watched Content Type
+      hint: The category that consistently earns the most views on the channel right now.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Tutorials and How-To
+      - Product Demos
+      - Behind-the-Scenes
+      - Customer Stories
+      - Live Streams
+      - Shorts
+      - Other
       required: false
     - id: 5
       name: channel_strategy
-      label: Channel Strategy
-      hint: null
+      label: Current Channel Strategy
+      hint: In two or three sentences, what is the channel supposed to achieve and how does it fit the wider marketing plan?
       type: text
       options: []
       required: false
     - id: 6
       name: content_creation
-      label: Content Creation
-      hint: null
+      label: Content Production Process
+      hint: Who produces the videos — in-house, agency, or freelance — and roughly how long one video takes from script to publish?
       type: text
       options: []
       required: false
     - id: 7
       name: content_distribution
-      label: Content Distribution
-      hint: null
+      label: Where Else Videos Are Distributed
+      hint: Beyond YouTube itself — website embeds, sales decks, email campaigns, partner channels, and similar placements.
       type: text
       options: []
       required: false
     - id: 8
       name: channel_promotion
-      label: Channel Promotion
-      hint: null
+      label: Paid Promotion Efforts
+      hint: Describe any paid promotion running against the channel — ads format, targeting, and monthly spend band.
       type: text
       options: []
       required: false
     - id: 9
       name: social_media
-      label: Social Media
-      hint: null
+      label: Biggest Source of External Traffic
+      hint: Which platform or channel sends the most viewers to your videos from outside YouTube?
       type: text
       options: []
       required: false
     - id: 10
       name: content_purpose
-      label: Content Purpose
-      hint: null
-      type: text
-      options: []
+      label: Primary Goal of the Channel
+      hint: The single main objective the channel is measured against this year.
+      type: select_one
+      options:
+      - Brand Awareness
+      - Lead Generation
+      - Customer Support and Education
+      - Community Building
+      - Direct Sales
+      - Recruiting
       required: false
     - id: 11
       name: content_length
-      label: Content Length
-      hint: null
+      label: Typical Video Length (Minutes)
+      hint: The approximate length of a standard upload, excluding Shorts.
       type: number
       options: []
       required: false
     - id: 12
       name: content_frequency
-      label: Report Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: content_format
-      label: Content Format
-      hint: null
+      label: Upload Frequency
+      hint: How often new videos are published on a normal schedule.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Daily
+      - Weekly
+      - Every Two Weeks
+      - Monthly
+      - Irregular
+      required: true
+    - id: 13
+      name: content_format
+      label: Dominant Video Format
+      hint: What most of the channel's output looks like today.
+      type: select_one
+      options:
+      - Long-Form (Over 10 Minutes)
+      - Short-Form (Under 60 Seconds)
+      - Mix of Both
+      - Mostly Live Streams
       required: false
     - id: 14
       name: target_audience
       label: Target Audience
-      hint: null
+      hint: Who the channel is trying to reach — role, industry, region, or customer segment.
       type: text
       options: []
       required: false
     - id: 15
       name: content_tactics
-      label: Content Tactics
-      hint: null
+      label: Tactics That Worked Best
+      hint: Which specific tactics — thumbnails, titles, series formats, collaborations — produced the clearest wins recently?
       type: text
       options: []
       required: false
     - id: 16
       name: content_tactics_effectiveness
-      label: Content Effectiveness
-      hint: null
+      label: Overall Channel Effectiveness (1-10)
+      hint: Your honest score for how well the channel delivers against its primary goal. 1 means failing, 10 means exceeding expectations.
       type: number
       options: []
-      required: false
+      required: true
     - id: 17
       name: social_media_channels
-      label: Social Media Channels
-      hint: null
+      label: Platforms Used to Promote Videos
+      hint: Select every platform where the team actively promotes new uploads.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Instagram
+      - TikTok
+      - Facebook
+      - LinkedIn
+      - X (Twitter)
+      - Email Newsletter
+      - Company Blog or Website
+      - None Currently
       required: false
     - id: 18
       name: content_tactics_cost
-      label: Content Tactics Cost
-      hint: null
+      label: Monthly Content Budget (USD)
+      hint: Approximate combined monthly spend on production, tools, and promotion for the channel. Enter 0 if fully volunteer-run.
       type: number
       options: []
       required: false

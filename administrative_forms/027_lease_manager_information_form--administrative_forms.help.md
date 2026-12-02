@@ -1,38 +1,35 @@
-# lease_manager_information_form - Help Guide
+# Lease Manager Information Form - Help Guide
 
 ## Purpose
-This form is designed to collect and store lease manager information from tenants. The information collected will be used to manage and maintain accurate records of lease-related data.
+
+This form records who is managing the leases for a given rental property so tenants, owners, and staff know whom to contact. Property owners or regional managers use it when assigning or updating a lease manager for a building or community. It collects the manager's contact information, the property they cover, scope of units, and when the assignment takes effect.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Start by filling in the "tenant information" section with the relevant details about the tenant.
-2. Provide contact information, including phone, fax, and cell numbers, as well as email address.
-3. Select the correct lease term and status from the respective fields.
-4. Enter the rental unit type (studio, one bedroom, or two bedroom).
-5. Enter the lease start and end dates, including start and end times if applicable.
-6. Add any additional notes or comments in the "note" field.
-7. Finally, confirm your submission by reviewing the information provided.
+Enter the manager and property details exactly as they appear in your property management system so records stay consistent. Use a work email and a staffed phone number that tenants can actually reach during business hours. Set the effective date to the day the new assignment starts and note any after-hours emergency contact separately.
 
 ## Field-by-Field Explanation
 
-* **Tenant Information (Text)**: Enter the name and other relevant details of the tenant.
-* **Contact Information (Text)**: Enter the contact details of the tenant, such as phone, fax, and email.
-* **Lease Term (Number)**: Select the type of lease term (e.g., studio, one bedroom, or two bedroom).
-* **Lease Status (Select Multiple)**: Select the status of the lease (e.g., Active or Inactive).
-* **Rental Unit (Select One)**: Select the type of rental unit (e.g., studio, one bedroom, or two bedroom).
-* **Tenant ID (Number)**: Enter a unique identifier for the tenant.
-* **Address (Text)**: Enter the address of the rental property.
-* **Email (Email)**: Enter the email address of the tenant or property manager.
-* **Minimialist Lease (Number)**: Select the type of minimalist lease option.
-* **Lease Start Date (Date)**: Enter the start date of the lease.
-* **Lease End Date (Date)**: Enter the end date of the lease.
-* **Note (Text)**: Add any additional notes or comments about the lease.
-* **Property Name (Text)**: Enter the name of the rental property.
-* **Phone (Text)**: Enter the phone number of the property manager or tenant.
-* **Fax (Text)**: Enter the fax number of the property manager or tenant.
-* **Cell (Text)**: Enter the cell phone number of the property manager or tenant.
-* **Lease Start Time (Time)**: Enter the start time of the lease (if applicable).
-* **Lease End Time (Time)**: Enter the end time of the lease (if applicable).
+* **Lease Manager Full Name** (`manager_full_name`, required): Full name of the person handling leases for this property.
+* **Property Name** (`property_name`, required): Marketing or system name of the building or community.
+* **Property Address** (`property_address`, required): Full street address of the property — include city, state, and ZIP.
+* **Manager Email** (`manager_email`, required): Work email that will appear on tenant notices and lease correspondence.
+* **Manager Phone** (`manager_phone`, required): Primary phone for lease questions during business hours.
+* **Alternate Phone** (`alternate_phone`, optional): Backup number if the manager can be reached on more than one line.
+* **Management Company** (`management_company`, optional): Company name when the manager acts through a third-party firm.
+* **Number of Units Managed** (`units_managed`, optional): Count of units under this manager at this address.
+* **Unit Types Managed** (`unit_types`, optional): Unit mix at the property — helps staff route unit-specific questions to the right manager.
+* **Office Hours** (`office_hours`, optional): Posted hours when the leasing office is staffed, e.g., "Mon–Fri 9am–5pm."
+* **After-Hours Emergency Contact** (`emergency_contact`, optional): Name and number for urgent maintenance or safety calls outside office hours — do not list a personal number that is not meant to be shared with tenants.
+* **Effective Date** (`effective_date`, required): Date this manager assignment begins.
+* **Additional Notes** (`notes`, optional): Temporary coverage, language spoken, or other context useful to tenants and staff.
 
-Note: All fields are optional unless marked as required in the form schema.
+## Before publishing
+
+Publish the updated manager information where tenants will actually find it — tenant portal, lobby posting, or move-in packet — and remove the prior manager's contact so tenants are not calling a stale number. This form updates an administrative contact record; it does not amend any lease terms and should not be presented as a lease addendum or legal notice. Limit who can submit or approve changes to authorized owners or regional managers, and review entries before they go live so tenants do not receive incorrect addresses or phone numbers. Keep the manager list current — retire assignments when a manager leaves rather than leaving old records searchable.
+
+## Tips
+
+* Use work contact details rather than personal email or cell whenever possible.
+* If a property has multiple managers, submit one form per manager and property pairing so each assignment is individually searchable.
+* Double-check the property address against the official record — a typo here sends tenant mail and notices to the wrong building.

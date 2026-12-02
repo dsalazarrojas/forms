@@ -1,190 +1,114 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: sisv_basketball_playing_confirmation
+    title: SISV Basketball Playing Confirmation
     pages:
     - id: 1
-      name: player_confirmation
-      label: Confirm Your Availability
-      hint: null
-      type: select_multiple
-      options:
-      - 'yes'
-      - 'no'
-      required: true
-    - id: 2
-      name: confirm_date
-      label: Confirm Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: confirm_time
-      label: Confirm Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
       name: player_name
       label: Player Name
-      hint: null
+      hint: The player whose availability is being confirmed.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: team_name
-      label: Team Name
-      hint: null
+      required: true
+    - id: 2
+      name: team_or_squad
+      label: Team Or Squad
+      hint: The SISV team or training squad the player is registered with.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: confirm_until_date
-      label: Confirm Until Date
-      hint: null
+      required: true
+    - id: 3
+      name: submitted_by
+      label: Submitted By
+      hint: Junior players must have a parent or guardian submit on their behalf.
+      type: select_one
+      options:
+      - The player
+      - Parent or guardian
+      - Team manager or coach
+      required: true
+    - id: 4
+      name: game_date
+      label: Fixture Date
+      hint: The date of the game or session you are confirming for.
       type: date
       options: []
       required: true
-    - id: 7
-      name: confirm_until_time
-      label: Confirm Until Time
-      hint: null
-      type: time
+    - id: 5
+      name: response
+      label: Availability Response
+      hint: One response per fixture, please.
+      type: select_one
+      options:
+      - Yes, available to play
+      - No, unavailable
+      - Unsure - will confirm closer to the date
+      required: true
+    - id: 6
+      name: reason_if_unavailable
+      label: Reason If Unavailable
+      hint: Optional - helps coaches plan around absences (injury, travel, school commitment).
+      type: text
       options: []
       required: false
+    - id: 7
+      name: arrival_availability
+      label: Arrival Time Window
+      hint: When the player can arrive at the venue, so warm-up plans can be made.
+      type: select_one
+      options:
+      - Well before tip-off (45+ minutes early)
+      - Standard pre-game time
+      - Arriving close to start
+      - Not applicable
+      required: false
     - id: 8
-      name: note
-      label: Additional Notes
-      hint: null
-      type: note
+      name: injury_or_health_notes
+      label: Injury Or Health Notes
+      hint: Anything the coach should know before play, such as a recovering injury.
+      type: text
       options: []
       required: false
     - id: 9
-      name: confirm_until
-      label: confirm until
-      hint: null
+      name: transport_arrangement
+      label: Transport Arrangement
+      hint: How the player will get to and from the venue.
       type: select_one
       options:
-      - 'yes'
-      - 'no'
-      required: true
-    - id: 10
-      name: player_confirmation_2
-      label: confirm_availability
-      hint: null
-      type: note
-      options: []
+      - Family transport
+      - Player driving self
+      - Team transport
+      - Carpooling with another family
       required: false
+    - id: 10
+      name: contact_phone
+      label: Contact Phone
+      hint: A number reachable on game day for schedule changes.
+      type: text
+      options: []
+      required: true
     - id: 11
-      name: player_name_2
-      label: player
-      hint: null
-      type: select_multiple
-      options:
-      - John Doe
-      - Jane Doe
-      - Bob Smith
+      name: contact_email
+      label: Contact Email
+      hint: For written confirmation and any follow-up questions.
+      type: email
+      options: []
       required: true
     - id: 12
-      name: team_name_2
-      label: team
-      hint: null
-      type: select_one
-      options:
-      - New York Knicks
-      - Los Angeles Lakers
-      - Chicago Bulls
-      required: true
-    - id: 13
-      name: confirm_until_date_2
-      label: Confirm Until Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: confirm_until_time_2
-      label: Confirm Until Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: note_2
-      label: note
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the coaching staff should know.
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: confirm_until_date_3
-      label: Confirm Until Date 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: confirm_until_time_3
-      label: Confirm Until Time 3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: note_3
-      label: Note 3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: note_4
-      label: confirm note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: phone_2
-      label: contact phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: email_2
-      label: contact email
-      hint: null
-      type: email
       options: []
       required: false

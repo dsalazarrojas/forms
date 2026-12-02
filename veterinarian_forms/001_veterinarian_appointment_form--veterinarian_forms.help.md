@@ -1,51 +1,38 @@
-# # Veterinarian Appointment Form - Help Guide
+# Veterinarian Appointment Form — Help Guide
+
 ## Purpose
-The Veterinarian Appointment Form is designed to collect relevant information for veterinary clinic appointments. This includes pet and owner details, appointment scheduling, and confirmation of participation from veterinarians and clinics.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+Give a veterinary team enough owner, patient, and visit context to schedule safely and prepare before the pet arrives. Pet owners complete it to request an appointment for their animal, providing contact details, the pet's species and age, the reason for the visit, and how urgently care is needed. The clinic uses the responses to confirm a time slot and gather the information staff need before the visit.
 
-1. Fill out the pet details section, including pet type, name, and any necessary medical history.
-2. Provide owner information, including name, contact details, and relationship with the pet.
-3. Schedule the appointment by selecting a date and time that suits you and your pet.
-4. Confirm your appointment with the veterinarian and clinic.
-5. Sign the form to confirm your participation.
+## What it collects
 
-## Field-by-Field Explanation
-* **Pet Details**: Enter your pet's type, name, and any relevant medical history.
-* **Pet Name**: Enter your pet's name.
-* **Owner Information**: Enter your name, contact details, and relationship with the pet.
-* **Name**: Enter your name as the owner of the pet.
-* **Contact**: Enter your contact information, such as phone number and email.
-* **Appointment Date**: Select the date of the appointment.
-* **Appointment Time**: Select the time of the appointment.
-* **Veterinarian**: Enter the name of the veterinarian who will be attending to your pet.
-* **Specialty**: Enter the veterinarian's specialty (if any).
-* **Clinic**: Enter the name of the clinic where the appointment will take place.
-* **Appointment Time 2**: Select the time of the second appointment (if any).
-* **Appointment Duration**: Enter the duration of the appointment (in minutes).
-* **Notes**: Enter any additional notes or comments about the appointment.
-* **Pet Type**: Enter the type of pet (e.g., dog, cat, etc.).
-* **Relationship**: Enter your relationship with the pet (e.g., owner, guardian, etc.).
-* **Contact Info**: Enter any contact information for the pet's owner (if different from you).
-* **Medical Notes**: Enter any relevant medical history or conditions for the pet.
-* **Meds**: Enter any medications the pet is currently taking.
-* **Allergies**: Enter any allergies the pet has.
-* **Medical History**: Enter any relevant medical history for the pet.
-* **Signature**: Sign the form to confirm your participation.
-* **Date**: Select the date of the confirmation.
-* **Time**: Select the time of the confirmation.
-* **Confirm**: Confirm your participation in the appointment.
-* **Veterinarian Confirmation**: Confirm the veterinarian's participation in the appointment.
-* **Appointment Confirmation**: Confirm the appointment details.
-* **Veterinarian Name Confirmation**: Confirm the veterinarian's name.
-* **Clinic Confirmation**: Confirm the clinic's participation.
-* **Owner Signature Confirmation**: Confirm the owner's signature.
-* **Owner Date Confirmation**: Confirm the owner's date of participation.
-* **Owner Time Confirmation**: Confirm the owner's time of participation.
+The template contains 14 focused fields. Required questions cover the facts needed to act on a submission; optional questions provide context without blocking someone who does not have every detail yet. Labels, hints, and choice lists are written for the respondent rather than as internal placeholders.
 
-## Tips
+## When to use it
 
-* Please make sure to double-check the information you enter for accuracy.
-* If you have any questions or concerns, please reach out to the veterinarian or clinic.
-* This form is for informational purposes only and should not be used for any other purpose without permission.
+Use for routine appointment requests; direct emergencies to your published emergency number instead of relying on this form.
+
+## Field guide
+
+- **Owner or guardian name** (`owner_name`): Enter the primary contact for this appointment. Type: `text`; required.
+- **Email address** (`email`): We will use this for confirmation and preparation instructions. Type: `email`; required.
+- **Phone number** (`phone`): Enter the best number for time-sensitive questions. Type: `text`; required.
+- **Pet name** (`pet_name`): Enter the name used in the pet's medical record. Type: `text`; required.
+- **Species** (`species`): Choose the closest match. Type: `select_one`; required. Choices: Dog, Cat, Bird, Rabbit, Reptile, Other.
+- **Breed** (`breed`): Enter the breed or write mixed or unknown. Type: `text`; optional.
+- **Approximate age in years** (`pet_age_years`): Decimals are accepted for pets younger than one year. Type: `decimal`; optional.
+- **Patient status** (`patient_status`): Tell us whether this pet has visited this clinic before. Type: `select_one`; required. Choices: Existing patient, New patient.
+- **Reason for visit** (`visit_reason`): Choose the main reason; describe additional needs below. Type: `select_one`; required. Choices: Wellness exam, Vaccination, Illness or injury, Follow-up, Dental care, Other.
+- **Symptoms or concerns** (`symptoms`): Describe what you noticed, when it began, and whether it is changing. Type: `text`; required.
+- **Preferred appointment date** (`preferred_date`): Choose your first available date. Type: `date`; required.
+- **Preferred time** (`preferred_time`): Choose an approximate time; the clinic will confirm availability. Type: `time`; optional.
+- **How soon is care needed?** (`urgency`): This does not replace emergency triage. Type: `select_one`; required. Choices: Routine, Within a few days, As soon as possible.
+- **Current medications or other notes** (`medications_notes`): List medications, allergies, handling needs, or a second acceptable appointment time. Type: `text`; optional.
+
+## Before publishing
+
+- Add your emergency-care warning and phone number above the form.
+- Replace visit types and appointment windows with services your clinic actually offers.
+- Confirm how medical information and uploaded records should be handled.
+
+Test the complete submission path, confirmation message, notification destination, export, and any payment redirect with non-production data before sharing the public URL.

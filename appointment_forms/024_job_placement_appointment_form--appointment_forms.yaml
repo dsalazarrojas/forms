@@ -1,63 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: job_placement_appointment_form
+    title: Job Placement Appointment Form
     pages:
     - id: 1
-      name: job_placement_form
-      label: job_placement_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as it appears on your resume or ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: job_seeker_name
-      label: job_seeker_name
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Enter the email where the placement coordinator should contact you.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: job_title
-      label: job_title
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter your phone number including area code.
       type: text
       options: []
       required: false
     - id: 4
-      name: job_type
-      label: job_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: work_location
-      label: work_location
-      hint: null
+      name: desired_position
+      label: Desired Position or Field
+      hint: Enter the job title or field you are seeking help with, for example Retail Associate or Software Support.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: employment_type
+      label: Employment Type
+      hint: Select the type of position you are seeking.
+      type: select_one
+      options:
+      - Full-time
+      - Part-time
+      - Contract
+      - Temporary
+      - Internship
       required: false
     - id: 6
-      name: job_placement_agency
-      label: job_placement_agency
-      hint: null
+      name: preferred_work_location
+      label: Preferred Work Location
+      hint: Enter the city, neighborhood, or region where you would like to work, or Remote.
       type: text
       options: []
       required: false
     - id: 7
-      name: availability
-      label: availability
-      hint: null
-      type: time
+      name: placement_agency
+      label: Placement Agency or Counselor
+      hint: If you were referred by a specific agency or counselor, enter their name. Otherwise leave blank.
+      type: text
       options: []
       required: false
     - id: 8
-      name: preferred_date_time
-      label: preferred_date_time
-      hint: null
+      name: preferred_date
+      label: Preferred Appointment Date
+      hint: Select the date you would prefer for your placement appointment.
       type: date
+      options: []
+      required: true
+    - id: 9
+      name: preferred_time
+      label: Preferred Appointment Time
+      hint: Select your preferred time for the appointment.
+      type: time
+      options: []
+      required: false
+    - id: 10
+      name: availability_notes
+      label: Availability Notes
+      hint: Describe any scheduling constraints or alternate times that work for you.
+      type: text
       options: []
       required: false

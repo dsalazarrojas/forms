@@ -1,7 +1,7 @@
 # Birthday Party Reservation Form - Help Guide
 
 ## Purpose
-This form is designed to collect and process information about your birthday party reservation. Please take a few minutes to fill out this form and let us know about your party plans!
+This form is used to reserve a venue for a child's birthday party. Parents and party organizers complete it to request a date and time, choose a party package and food options, and provide the birthday child's and guest information. It collects organizer contact details, the child's name and age, guest counts, and package, activity, and payment preferences. Submitting the form is a reservation request that is subject to venue availability and confirmation.
 
 ## How To Complete This Form
 1. Please select the party package that suits your needs from the available options.
@@ -43,3 +43,10 @@ This form is designed to collect and process information about your birthday par
 * **How Did You Hear About Us** (`referral_source`, text, optional): How did you hear about us?
 * **I Acknowledge and Agree to Venue Policies** (`policy_acknowledgment`, select_one, required): Check to confirm that you have read and agree to the venue's policies.
 * **Confirm Reservation** (`reservation_confirmation`, select_one, required): Select "Yes, Book Party" to confirm the reservation.
+
+## Before publishing
+
+- Confirm the party packages, activities, food options, and price ranges match what the venue actually offers before the form goes live, since the form references specific packages.
+- Verify the deposit amount and due date fields reflect your current policy, and consider making them informational or auto-calculated rather than customer-entered.
+- Ensure that selecting "I Do Not Agree" to the venue policies does not allow a booking to proceed, and that a reservation is only confirmed after availability is checked by staff.
+- Collect only the personal details you need for the booking and state how they will be stored and used, since this form gathers organizer and child information.

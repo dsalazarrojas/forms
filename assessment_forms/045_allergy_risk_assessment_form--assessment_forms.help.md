@@ -31,16 +31,16 @@ This form is designed to help healthcare providers assess the risk of allergies 
 * **Drug Allergy Risk Level** (ID 10): Rate the risk level of the patient's drug allergy. Select one of the five options: No known risk, Low risk, Moderate risk, High risk, or Confirmed allergy. This is required information.
 * **Environmental Allergy Risk Level** (ID 11): Rate the risk level of the patient's environmental allergy. Select one of the five options: No known risk, Low risk, Moderate risk, High risk, or Confirmed allergy. This is required information.
 * **Family History of Allergies** (ID 12): Indicate if the patient has a family history of allergies. Select one of the four options: No known family history, One parent with allergies, Both parents with allergies, Sibling with allergies, or Multiple family members. This is required information.
-* **Family History of Asthma** (ID 13): Indicate if the patient has a family history of asthma. Select one of the three options: False, Yes, one family member, or Yes, multiple family members. This is required information.
-* **Family History of Eczema** (ID 14): Indicate if the patient has a family history of eczema. Select one of two options: False or True. This is required information.
-* **Personal History of Asthma** (ID 15): Indicate if the patient has a personal history of asthma. Select one of four options: False, Yes, mild, Yes, moderate, or Yes, severe. This is required information.
-* **Personal History of Eczema** (ID 16): Indicate if the patient has a personal history of eczema. Select one of three options: False, Yes, past, or Yes, current. This is required information.
-* **Personal History of Allergic Rhinitis** (ID 17): Indicate if the patient has a personal history of allergic rhinitis (hay fever). Select one of four options: False, Yes, seasonal, Yes, perennial, or Yes, both. This is required information.
+* **Family History of Asthma** (ID 13): Indicate if the patient has a family history of asthma. Select one of the three options: No, Yes, one family member, or Yes, multiple family members. This is required information.
+* **Family History of Eczema** (ID 14): Indicate if the patient has a family history of eczema. Select one of two options: No or Yes. This is required information.
+* **Personal History of Asthma** (ID 15): Indicate if the patient has a personal history of asthma. Select one of four options: No, Yes, mild, Yes, moderate, or Yes, severe. This is required information.
+* **Personal History of Eczema** (ID 16): Indicate if the patient has a personal history of eczema. Select one of three options: No, Yes, past, or Yes, current. This is required information.
+* **Personal History of Allergic Rhinitis** (ID 17): Indicate if the patient has a personal history of allergic rhinitis (hay fever). Select one of four options: No, Yes, seasonal, Yes, perennial, or Yes, both. This is required information.
 * **Previous Allergic Reactions** (ID 18): Describe any previous allergic reactions the patient has experienced. Select one of five options: Never, Once, 2-5 times, More than 5 times, or Frequent reactions. This is required information.
 * **Most Severe Reaction** (ID 19): Describe the worst allergic reaction the patient has experienced. This is an optional field.
-* **History of Anaphylaxis** (ID 20): Indicate if the patient has a history of anaphylaxis. Select one of four options: False, Yes, once, Yes, multiple times, or Unknown. This is required information.
+* **History of Anaphylaxis** (ID 20): Indicate if the patient has a history of anaphylaxis. Select one of four options: No, Yes, once, Yes, multiple times, or Unknown. This is required information.
 * **Anaphylaxis Trigger** (ID 21): Describe any triggers for anaphylaxis. This is an optional field.
-* **Emergency Treatment Required** (ID 22): Indicate if the patient has ever required emergency treatment for an allergic reaction. Select one of four options: Never, Once, Multiple times, or Unknown. This is required information.
+* **Emergency Treatment Required** (ID 22): Indicate if the patient has ever required emergency treatment for an allergic reaction. Select one of three options: Never, Once, or Multiple times. This is required information.
 * **Epinephrine Prescription** (ID 23): Indicate if the patient has a current epinephrine prescription. Select one of four options: Yes, current prescription, Yes, but expired, No, never prescribed, or No, but should have one. This is required information.
 * **Current Allergy Medications** (ID 24): List any current allergy medications the patient is taking. This is required information.
 * **Allergy Testing History** (ID 25): Indicate if the patient has ever been tested for allergies. Select one of five options: Never tested, Skin prick test, Blood test (RAST), Patch test, or Food challenge. This is required information.
@@ -55,8 +55,16 @@ This form is designed to help healthcare providers assess the risk of allergies 
 * **Specialist Referral Needed** (ID 34): Indicate if the patient needs to be referred to a specialist. Select one of three options: Yes, urgent, Yes, routine, or No, continue current care. This is required information.
 * **Patient Education Provided** (ID 35): Indicate if any education was provided to the patient. Select one of four options: Allergen avoidance, Medication use, Epinephrine administration, Emergency action plan, Symptom recognition, or None provided. This is required information.
 * **Additional Notes** (ID 36): Add any additional notes or comments from the assessor. This is an optional field.
-* **Assessor Signature** (ID 37): Complete by indicating the assessor's signature. Select one of two options: I certify this assessment is accurate, or Not yet signed.
-* **Assessment Date** (ID 38): Complete by indicating the date the assessment was signed. This is required information.
+* **Assessor Signature** (ID 37): Type the provider's full name to certify this assessment is accurate. This is required information.
+* **Date Signed** (ID 38): Complete by indicating the date the assessment was signed. This is required information.
+
+## Before Publishing
+- This form is a clinical assessment tool and records sensitive health information. Before using it, have it reviewed by the supervising physician or your organization's clinical leadership, and make sure it is only completed by the licensed providers it is meant for (nurses, physicians, advanced practitioners).
+- The risk ratings and recommendations are based on the provider's clinical judgment entered into the form. Do not present the form as producing a validated allergy score or diagnosis on its own, and do not generate automatic recommendations from the answers without a qualified provider reviewing them.
+- Protect responses as protected health information: store them in an access-controlled system that meets your organization's privacy and security requirements (e.g., HIPAA where applicable), and tell patients how their data is handled.
+- Any recommendation to carry epinephrine or to refer to a specialist must be made by the treating provider, not by the form itself. Verify the epinephrine and follow-up fields are reviewed by a clinician before the response is acted on.
+- If the form is completed by an entity outside a healthcare setting (schools, camps, sports teams), it must not be used to issue epinephrine prescriptions or medical action plans without a licensed provider's oversight — in many jurisdictions those can only come from a physician.
+- Anaphylaxis and severe allergy history can involve medical emergencies; this form is a documentation tool and does not replace emergency medical care or an individualized action plan.
 
 ## Tips
 

@@ -6,90 +6,82 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it appears on your membership account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: last_name
+      label: Last Name
+      hint: Your last name as it appears on your membership account.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: The email on file for your membership, where we send your receipt.
       type: email
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Your phone number in case we need to confirm the payment.
       type: text
       options: []
       required: false
-    - id: 4
+    - id: 5
       name: membership_type
       label: Membership Type
-      hint: null
+      hint: Which membership plan are you paying for?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
+      - Monthly membership
+      - Quarterly membership
+      - Annual membership
+      - One-time service package
+      - Upgrade or renewal
+      required: true
+    - id: 6
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: How do you plan to pay?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: payment_date
-      label: Payment Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Credit or debit card
+      - Bank transfer
+      - Cash
+      - Check
+      - Other
+      required: true
     - id: 7
       name: amount
       label: Amount
-      hint: null
+      hint: The amount to be paid, in whole dollars.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
+      name: payment_date
+      label: Payment Date
+      hint: The date the payment is made or scheduled.
+      type: date
+      options: []
+      required: true
+    - id: 9
       name: notes
       label: Notes
-      hint: null
-      type: note
+      hint: Optional. Anything the front desk should know about this payment.
+      type: text
       options: []
-      required: false
-    - id: 9
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false
     - id: 10
-      name: submitted
-      label: Submitted
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: updated
-      label: Updated
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: created
-      label: Created
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: terms_consent
+      label: Agree to Membership Terms
+      hint: Confirm you have read and agree to the salon's membership and payment terms.
+      type: select_one
+      options:
+      - Yes, I agree
+      - 'No'
+      required: true

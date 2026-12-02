@@ -1,38 +1,31 @@
-# publishing_partnership_agreement_form - Help Guide
+# Publishing Partnership Agreement Form - Help Guide
 
 ## Purpose
-The Publishing Partnership Agreement Form is used to document the partnership between authors and publishers for the publication of a book or other work. This form helps ensure that both parties are on the same page and that all necessary information is collected for future reference.
+This form collects the core details of a publishing or distribution partnership before a formal contract is signed. It is used by authors, literary agents, and publishers to record who is entering the agreement, what type of partnership it is, and the key dates and terms both sides have discussed. The submission creates a structured intake record — not a signed contract — that your team can review and turn into a final agreement.
 
 ## How To Complete This Form
-To complete this form, simply fill in the required fields with the relevant information:
-
-*   Start by giving the form a title and filling in the `Author Name`, `Publisher Name`, and `Agreement Type` fields, depending on your role in the partnership.
-*   Next, specify the start and end dates of the partnership if applicable.
-*   You can add any terms and conditions that you would like to include in the partnership agreement.
-*   Select the submitter role from the provided options (Author or Publisher).
-*   Add your signature and name in the `Author Signature` and `Publisher Signature` fields respectively.
-*   If you're the publisher, fill in the `Publish Date` and `Publish Time` fields with the relevant information.
-*   Finally, add any additional contact information such as your email, phone number, address, city, state, and zip code if necessary.
+Start with the Agreement Title and the legal names of the author and publisher, then choose the Agreement Type that matches your arrangement. Enter the Start Date and, if you have one, the End Date, and summarize the negotiated terms in the Terms and Conditions box. Select your role, add both signatures as typed acknowledgments, and provide contact details so either party can follow up on the draft.
 
 ## Field-by-Field Explanation
-*   **Form Title** (`form_title`, text, optional): A brief title for the partnership agreement. This is an optional field and can be left blank.
-*   **Author Name** (`author_name`, text, optional): The name of the author involved in the partnership.
-*   **Publisher Name** (`publisher_name`, text, optional): The name of the publisher involved in the partnership.
-*   **Agreement Type** (`agreement_type`, select_one, optional): The type of partnership agreement being made. You can choose from "Publishing" or "Distribution".
-*   **Start Date** (`start_date`, date, optional): The start date of the partnership, if applicable.
-*   **End Date** (`end_date`, date, optional): The end date of the partnership, if applicable.
-*   **Terms and Conditions** (`terms_and_conditions`, note, optional): Any additional terms or conditions that you would like to include in the partnership agreement.
-*   **Submitter** (`submitter`, select_multiple, optional): The role of the submitter in the partnership. You can select from "Author" or "Publisher".
-*   **Author Signature** (`author_signature`, text, optional): The signature of the author, if applicable.
-*   **Publisher Signature** (`publisher_signature`, text, optional): The signature of the publisher, if applicable.
-*   **Publish Date** (`publish_date`, date, optional): The date of publication, if applicable.
-*   **Publish Time** (`publish_time`, time, optional): The time of publication, if applicable.
-*   **Email** (`email`, email, optional): The email of the publisher or author for contact purposes.
-*   **Phone Number** (`phone_number`, text, optional): The phone number of the publisher or author for contact purposes.
-*   **Address** (`address`, text, optional): The address of the publisher or author for contact purposes.
-*   **City** (`city`, text, optional): The city of the publisher or author's location.
-*   **State** (`state`, text, optional): The state of the publisher or author's location.
-*   **Zip Code** (`zip_code`, text, optional): The zip code of the publisher or author's location.
+* **Agreement Title** (`form_title`, text, optional): Short internal reference, e.g., "Smith Memoir 2026 Agreement."
+* **Author Name** (`author_name`, text, required): Legal name of the author.
+* **Publisher Name** (`publisher_name`, text, required): Legal name of the publisher or imprint.
+* **Agreement Type** (`agreement_type`, select_one, required): Choose Publishing or Distribution.
+* **Agreement Start Date** (`start_date`, date, required): When the partnership takes effect.
+* **Agreement End Date** (`end_date`, date, optional): Leave blank for open-ended terms.
+* **Terms and Conditions Summary** (`terms_and_conditions`, note, optional): Plain-language summary of royalties, rights, territory, and duration you have discussed.
+* **Your Role** (`submitter`, select_one, required): Whether you are submitting as Author or Publisher.
+* **Author Signature** (`author_signature`, text, required): Typed full name acknowledging review.
+* **Publisher Representative Signature** (`publisher_signature`, text, required): Authorized signatory's typed name and title.
+* **Expected Publication Date** (`publish_date`, date, optional): Target publication date if known.
+* **Expected Publication Time** (`publish_time`, time, optional): Only if a launch time is planned.
+* **Contact Email** (`email`, email, required): For agreement correspondence.
+* **Contact Phone** (`phone_number`, text, optional): With country code if international.
+* **Mailing Address / City / State / ZIP** (`address`, `city`, `state`, `zip_code`, text, optional): Address for formal notices, if different from email.
+
+## Before publishing
+This is an intake and alignment tool, not a contract and not legal advice. Do not imply that submitting this form creates a binding publishing agreement or transfers rights. Have counsel review your final publishing agreement for copyright, royalty, territory, reversion, and liability language before anyone signs. Store signatures and contact data securely and limit access to the deal team. If you customize the form, keep the two signature fields as separate acknowledgments and avoid adding payment collection here — use a separate invoicing process.
 
 ## Tips
-Make sure to fill out all the required fields accurately and completely, and double-check your information for any errors before submitting the form.
+* Use legal names, not pen names, for the Author and Publisher fields — you can note a pen name in the terms summary if needed.
+* If you are still negotiating, leave the End Date and Publication Date blank rather than guessing.

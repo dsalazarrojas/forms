@@ -6,49 +6,70 @@ inputSchema:
     - id: 1
       name: volunteer_info
       label: Volunteer Information
-      hint: null
+      hint: Tell us who you are so the relief team can add you to the volunteer roster.
       type: text
       options: []
       required: false
     - id: 2
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as shown on an ID.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: We will use this to send you deployment details and instructions.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: A number where the response team can reach you by phone.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: contact_info
       label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: volunteer_experience
-      label: What is your volunteer experience?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: skills
-      label: Skills
-      hint: What skills do you have that would be valuable to us?
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: availability
-      label: Availability
-      hint: null
+      hint: Emergency contact details in case of an incident during your deployment.
       type: text
       options: []
       required: false
     - id: 6
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: volunteer_experience
+      label: Volunteer Experience
+      hint: Describe any past volunteer work, including where you helped and what you did.
       type: text
       options: []
       required: false
     - id: 7
+      name: skills
+      label: Skills
+      hint: List skills useful in a disaster response, such as first aid, driving, or translation.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: availability
+      label: Availability
+      hint: Tell us your general availability, such as evenings, weekends, or full time during an emergency.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: emergency_contact
+      label: Emergency Contact Name
+      hint: Full name of someone to contact if you are injured or unreachable.
+      type: text
+      options: []
+      required: true
+    - id: 10
       name: emergency_contact_relationship
-      label: Relationship
-      hint: null
+      label: Emergency Contact Relationship
+      hint: Select how you are related to your emergency contact.
       type: select_one
       options:
       - Mother
@@ -61,41 +82,40 @@ inputSchema:
       - Grandchild
       - Friend
       - Other
-      required: false
-    - id: 8
+      required: true
+    - id: 11
       name: emergency_phone
-      label: Emergency Phone
-      hint: null
+      label: Emergency Contact Phone
+      hint: The best phone number to reach your emergency contact.
       type: text
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 12
       name: emergency_email
-      label: Emergency Email
-      hint: null
+      label: Emergency Contact Email
+      hint: An email address where your emergency contact can be reached, if available.
       type: email
       options: []
       required: false
-    - id: 10
+    - id: 13
       name: emergency_address
-      label: Emergency Address
-      hint: null
+      label: Emergency Contact Address
+      hint: Full address of your emergency contact, used only if we need to reach them.
       type: text
       options: []
       required: false
-    - id: 11
+    - id: 14
       name: tnc_agreement
       label: Terms and Conditions
-      hint: I understand and agree to the terms and conditions.
+      hint: Please confirm you have read and understood the volunteer terms.
       type: select_multiple
       options:
       - I have read and agreed to the terms and conditions.
-      - I disagree with the terms and conditions.
-      required: false
-    - id: 12
+      required: true
+    - id: 15
       name: submit
       label: Submit
-      hint: null
+      hint: Send your application once every section is complete.
       type: text
       options: []
       required: false

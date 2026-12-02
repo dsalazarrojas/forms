@@ -6,14 +6,14 @@ inputSchema:
     - id: 1
       name: submission_process
       label: What is your tax document submission process like?
-      hint: null
+      hint: Describe your typical steps from start to finish, including any software or portals you use.
       type: text
       options: []
       required: true
     - id: 2
       name: submission_method
       label: What method do you use to submit tax documents?
-      hint: null
+      hint: Select every method you currently use to send tax documents.
       type: select_multiple
       options:
       - Upload
@@ -23,7 +23,7 @@ inputSchema:
     - id: 3
       name: document_format
       label: What format do you usually submit tax documents in?
-      hint: null
+      hint: Select all file formats you typically use.
       type: select_multiple
       options:
       - CSV
@@ -34,7 +34,7 @@ inputSchema:
     - id: 4
       name: submission_frequency
       label: How often do you submit tax documents?
-      hint: null
+      hint: Choose the option that best matches how regularly you send tax documents.
       type: select_one
       options:
       - Daily
@@ -46,7 +46,7 @@ inputSchema:
     - id: 5
       name: submission_success
       label: How often do you experience successful submission?
-      hint: null
+      hint: Choose how frequently your submissions go through without problems.
       type: select_one
       options:
       - Never
@@ -57,29 +57,29 @@ inputSchema:
       required: true
     - id: 6
       name: average_time_to_submit
-      label: What is the average time it takes to submit tax documents?
-      hint: null
+      label: On average, how many minutes does it take to submit a tax document?
+      hint: Enter a whole number in minutes.
       type: number
       options: []
       required: true
     - id: 7
       name: average_documents_submitted
       label: How many tax documents do you submit on average per month?
-      hint: null
+      hint: Enter a whole number for the typical monthly volume.
       type: number
       options: []
       required: true
     - id: 8
       name: document_size
-      label: What is the average size of a submitted tax document?
-      hint: null
+      label: What is the average size of a submitted tax document in megabytes?
+      hint: Enter a number in megabytes if you know it; skip this question if you are unsure.
       type: number
       options: []
-      required: true
+      required: false
     - id: 9
       name: document_type
       label: Which document type do you submit most frequently?
-      hint: null
+      hint: Select the tax document types you send most often.
       type: select_multiple
       options:
       - W-2
@@ -89,7 +89,7 @@ inputSchema:
     - id: 10
       name: submission_channel
       label: What channel do you use for submission?
-      hint: null
+      hint: Select all the channels you use to submit tax documents.
       type: select_multiple
       options:
       - Email
@@ -100,7 +100,7 @@ inputSchema:
     - id: 11
       name: submission_issues
       label: What issues do you experience with submissions?
-      hint: null
+      hint: Select all problems you have run into when submitting tax documents.
       type: select_multiple
       options:
       - Delayed processing
@@ -111,7 +111,7 @@ inputSchema:
     - id: 12
       name: submission_support
       label: What support do you need with submissions?
-      hint: null
+      hint: Select the kind of help that would improve your submission experience.
       type: select_multiple
       options:
       - General
@@ -120,16 +120,9 @@ inputSchema:
       - Other
       required: true
     - id: 13
-      name: submitted_documents
-      label: How many documents do you submit?
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
       name: submitted_tax_year
       label: Which tax year do you submit most frequently?
-      hint: null
+      hint: Select the tax year your submissions most often relate to.
       type: select_multiple
       options:
       - '2020'
@@ -137,21 +130,21 @@ inputSchema:
       - '2022'
       - Other
       required: true
-    - id: 15
+    - id: 14
       name: submitted_state
-      label: Which state do you submit to?
-      hint: null
+      label: Which state do you submit tax documents to?
+      hint: Select the state where most of your tax documents are submitted; skip if not applicable.
       type: select_multiple
       options:
       - New York
       - California
       - Florida
       - Other
-      required: true
-    - id: 16
+      required: false
+    - id: 15
       name: submitted_entity
-      label: Which entity do you submit for?
-      hint: null
+      label: Which entity do you submit tax documents for?
+      hint: Select the types of entities your submissions cover.
       type: select_multiple
       options:
       - Individuals
@@ -159,32 +152,31 @@ inputSchema:
       - Partnership
       - Other
       required: true
-    - id: 17
+    - id: 16
       name: submitted_type
-      label: What type of document do you submit?
-      hint: null
+      label: What type of filing do you usually submit?
+      hint: Choose whether your submissions are mostly returns, payments, or something else.
       type: select_multiple
       options:
       - Return
       - Payment
       - Other
       required: true
-    - id: 18
-      name: submitted_frequency
-      label: How frequent are your submissions?
-      hint: null
+    - id: 17
+      name: submitted_by
+      label: Who submits tax documents at your organization?
+      hint: Select who is normally responsible for sending the tax documents.
       type: select_multiple
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Quarterly
-      - Rarely
+      - Individual
+      - Team member
+      - Manager
+      - Automated system
       required: true
-    - id: 19
+    - id: 18
       name: submitted_success_rate
       label: What is your submission success rate?
-      hint: null
+      hint: Choose the range that best reflects how many submissions go through successfully.
       type: select_one
       options:
       - 0-25
@@ -193,62 +185,21 @@ inputSchema:
       - 76-100
       - '100'
       required: true
-    - id: 20
+    - id: 19
       name: submitted_time
-      label: What time do you usually submit tax documents?
-      hint: null
+      label: What time of day do you usually submit tax documents?
+      hint: Select the time of day you most often submit; skip if it varies.
       type: time
       options: []
-      required: true
-    - id: 21
-      name: submitted_by
-      label: Who submits tax documents?
-      hint: null
-      type: select_multiple
-      options:
-      - Individual
-      - Team member
-      - Manager
-      - Automated system
-      required: true
-    - id: 22
+      required: false
+    - id: 20
       name: submitted_process_time
-      label: How long does it take to submit tax documents?
-      hint: null
+      label: How long does the full submission process take?
+      hint: Choose the option that best describes how long a typical submission takes.
       type: select_one
       options:
       - Less than 10 minutes
       - 10-30 minutes
       - 30-60 minutes
       - More than 60 minutes
-      required: true
-    - id: 23
-      name: submitted_frequency
-      label: How often are tax documents submitted?
-      hint: null
-      type: select_multiple
-      options:
-      - Once
-      - Multiple
-      - Rarely
-      - Frequently
-      required: true
-    - id: 24
-      name: submission_method
-      label: What is the submission method?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: submission_frequency
-      label: How often are you submitting tax documents?
-      hint: null
-      type: select_multiple
-      options:
-      - Rarely
-      - Frequently
-      - Occasionally
-      - Daily
-      - Weekly
       required: true

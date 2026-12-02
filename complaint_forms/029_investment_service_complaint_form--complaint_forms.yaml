@@ -1,79 +1,135 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: investment_service_complaint_form_title
+    title: Investment Service Complaint
     pages:
     - id: 1
-      name: complaint_details_page
-      label: Complaint Details
-      hint: null
+      name: account_holder_name
+      label: Account Holder Name
+      hint: The name on the account or agreement related to your complaint.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: complainant_info_page
-      label: Client Information
-      hint: null
+      name: client_or_account_number
+      label: Client Or Account Number
+      hint: Helps us locate your records quickly; leave blank if you prefer to verify identity another way.
       type: text
       options: []
       required: false
     - id: 3
-      name: contact_info_page
-      label: Contact Information
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where our complaints team will send acknowledgment and updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: service_details_page
-      label: Service Details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional alternative contact channel.
       type: text
       options: []
       required: false
     - id: 5
-      name: complaint_type_page
-      label: Complaint Type
-      hint: null
+      name: service_complained_about
+      label: Service Involved
+      hint: Which part of our investment services your complaint concerns.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      required: false
+      - Brokerage or trading account
+      - Managed portfolio or advisory service
+      - Retirement account
+      - Fees and charges
+      - Transfers or withdrawals
+      - Customer service experience
+      - Other
+      required: true
     - id: 6
-      name: complaint_description_page
-      label: Complaint Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: complaint_category
+      label: Complaint Category
+      hint: Pick the closest description of what went wrong.
+      type: select_one
+      options:
+      - Unauthorized or erroneous transaction
+      - Unexpected fees or charges
+      - Unsuitable advice or misrepresentation
+      - Trade execution delay or error
+      - Statement or reporting error
+      - Slow or poor communication
+      - Other
+      required: true
     - id: 7
-      name: expected_resolution_page
-      label: Expected Resolution
-      hint: null
-      type: text
+      name: event_date
+      label: Date Of The Transaction Or Event
+      hint: When the problem occurred or was discovered. Approximate if unsure.
+      type: date
       options: []
       required: false
     - id: 8
-      name: attachments_page
-      label: Attachments
-      hint: null
-      type: text
+      name: amount_involved
+      label: Approximate Amount Involved
+      hint: In your account currency, if applicable; estimate is fine.
+      type: number
       options: []
       required: false
     - id: 9
-      name: additional_comments_page
-      label: Additional Comments
-      hint: null
+      name: financial_loss
+      label: Financial Loss Experienced
+      hint: Whether you believe the issue caused you monetary loss so far.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not yet known
+      required: false
+    - id: 10
+      name: complaint_description
+      label: What Happened
+      hint: Describe the issue in order of events, including dates, amounts, names, and any confirmation numbers.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: prior_contact_attempts
+      label: Previous Contact About This Issue
+      hint: Whether you have already raised this with us through another channel.
+      type: select_one
+      options:
+      - This is my first contact
+      - Contacted my advisor
+      - Contacted customer service
+      - Escalated previously without resolution
+      required: false
+    - id: 12
+      name: evidence_available
+      label: Supporting Documents
+      hint: List any statements, trade confirmations, emails, or recordings you hold. This form does not accept uploads; our team will tell you how to send copies.
       type: text
       options: []
       required: false
-    - id: 10
-      name: email_page
-      label: Email
-      hint: null
-      type: email
+    - id: 13
+      name: expected_resolution
+      label: Desired Resolution
+      hint: What outcome you are seeking, such as correction of a transaction, fee refund, or an explanation.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else the complaints team should know.
+      type: text
       options: []
       required: false

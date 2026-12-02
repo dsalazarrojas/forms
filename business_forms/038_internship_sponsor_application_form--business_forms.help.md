@@ -1,52 +1,44 @@
-<Thinking>
-This form is for applicants who are seeking an internship sponsorship. It helps applicants provide information about the internship they are applying for and their relevant skills. This form is used by the internship program to assess the suitability of the applicant for the internship. Please note that this form is only for applicants who are seeking sponsorship, and not for internship coordinators or other users. This form should only be filled out once by each applicant, and not duplicated or submitted multiple times.
-</Thinking>
-
 # Internship Sponsor Application Form - Help Guide
 ## Purpose
-This form is used to provide information about the internship the applicant is applying for and their relevant skills. It is used by the internship program to assess the suitability of the applicant for the internship.
+This form lets a student or recent graduate apply for sponsorship of an internship. It is filled out by the applicant when they have found an internship they want a program or organization to sponsor. It collects the applicant's contact details, the internship's start and end dates, the internship title and description, the skills the applicant can offer, and a short motivation statement.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
+To complete this form, follow these steps:
 
-1. Fill out the required fields with accurate and complete information.
-2. Select the relevant skills that you have for the internship.
-3. Choose your preferred communication method for the internship.
-4. Provide the required information about the internship start and end dates.
+1. Enter your **Applicant Name**, **Applicant Email**, and **Applicant Phone**.
+2. Provide the **Internship Start Date** and **Internship End Date**.
+3. Enter the **Internship Title** and describe the **Internship Description**.
+4. Select the **Skills You Can Offer** that match the internship.
+5. Choose a **Preferred Contact Method**.
+6. Add details about the **Sponsoring Organization**, including its location, type, and website if known.
+7. Note any **Prior Experience With Sponsor**, write your **Motivation Statement**, then submit.
 
 ## Field-by-Field Explanation
-* **Sponsor Name**: Enter the name of the company or person sponsoring the internship.
-* **Email**: Enter your email address where the sponsor can contact you.
-* **Phone**: Enter your phone number where the sponsor can contact you.
-* **Internship Start Date**: Enter the date when the internship is expected to start.
-* **Internship End Date**: Enter the date when the internship is expected to end.
-* **Job Title**: Enter the title of the job that you are applying for.
-* **Job Description**: Briefly describe the job and your role in the internship.
-* **Required Skills**: Select all relevant skills that you have for the internship. Please choose from the options:
-	+ Internship Sponsor Application Form
-	+ Skill 1
-	+ Skill 2
-	+ Skill 3
-	+ Skill 4
-* **Preferred Communication Method**: Choose how you would like to communicate with the sponsor. Please select one of the following:
-	+ Email
-	+ Phone
-	+ In-person
-* **Sponsor Location**: Enter the location where the sponsor is based.
-* **Sponsor Type**: Enter the type of sponsor (e.g. company, individual).
-* **Sponsor Experience**: Enter the number of years of experience you have with the sponsor.
-* **Job Opening ID**: Enter the ID number of the job opening.
-* **Sponsor Name**: Select the name of the sponsor from the options:
-	+ Sponsor 1
-	+ Sponsor 2
-	+ Sponsor 3
-* **Sponsor Company**: Enter the name of the company that the sponsor represents.
-* **Sponsor Website**: Enter the website of the sponsor.
-* **Sponsor Logo**: Enter the logo of the sponsor.
-* **Sponsor Phone**: Enter the phone number of the sponsor.
-* **Sponsor Email**: Enter the email of the sponsor.
+* **Applicant Name** (`applicant_name`, `text`, required): Your full name.
+* **Applicant Email** (`applicant_email`, `email`, required): Where the decision and updates are sent.
+* **Applicant Phone** (`applicant_phone`, `text`, optional): A number the program can reach you at.
+* **Internship Start Date** (`internship_start_date`, `date`, required): When the internship begins.
+* **Internship End Date** (`internship_end_date`, `date`, required): When the internship ends.
+* **Internship Title** (`job_title`, `text`, required): The title of the internship.
+* **Internship Description** (`job_description`, `text`, required): The internship and your intended role.
+* **Skills You Can Offer** (`required_skills`, `select_multiple`, optional): Every relevant skill you have.
+* **Preferred Contact Method** (`preferred_contact_method`, `select_one`, required): How you prefer to be contacted.
+* **Sponsoring Organization** (`sponsor_organization`, `text`, optional): The company or organization that would sponsor the internship.
+* **Sponsoring Organization Location** (`sponsor_location`, `text`, optional): Where the sponsoring organization is based.
+* **Sponsor Type** (`sponsor_type`, `select_one`, optional): The type of organization offering the sponsorship.
+* **Sponsor Website** (`sponsor_website`, `text`, optional): The website of the sponsoring organization.
+* **Prior Experience With Sponsor** (`prior_experience_years`, `number`, optional): Years of prior experience with this sponsor, if any.
+* **Motivation Statement** (`motivation_statement`, `text`, required): Why you are applying for this sponsorship.
 
 ## Tips
-* Make sure to provide accurate and complete information in all fields.
-* If you have any questions or need help, please contact us.
-* This form should only be filled out once by each applicant, and not duplicated or submitted multiple times.
+
+* Have your internship dates confirmed before you start, since they are required.
+* Be specific in the Motivation Statement - it is the main basis for the sponsorship decision.
+* List real, relevant skills; the list is meant to reflect what you can actually offer.
+
+## Before publishing
+
+* Submitting this form is an application, not an approval - do not present the form as guaranteeing that sponsorship will be granted.
+* Decide how the sponsoring organization's details are used. Do not collect a sponsor website or contact details the program is not prepared to verify.
+* If sponsorship involves visa or work authorization, note that this form does not complete any immigration or legal requirements; applicants should follow the program's official process.
+* Confirm that the collection of applicant contact details follows your program's privacy practices and that only authorized staff can see the responses.

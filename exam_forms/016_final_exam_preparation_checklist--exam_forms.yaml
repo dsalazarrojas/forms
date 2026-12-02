@@ -1,111 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: final_exam_preparation_checklist
+    title: Final Exam Preparation Checklist
     pages:
     - id: 1
-      name: study_progress
-      label: study_progress
-      hint: null
-      type: number
+      name: intro
+      label: How To Use This Checklist
+      hint: Fill this out one to two weeks before your final so your advisor or teacher can spot where you need help.
+      type: note
       options: []
       required: false
     - id: 2
-      name: exam_date
-      label: exam_date
-      hint: null
-      type: date
+      name: student_name
+      label: Student Full Name
+      hint: Your name as it appears on the class roster.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: confidence_level
-      label: confidence_level
-      hint: null
-      type: number
+      name: course_name
+      label: Course and Exam Name
+      hint: e.g. BIOL 101 Final - Dr. Reyes, section 02.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: focused_revision_plan
-      label: revision_plan
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: study_topics
-      label: study_topics
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: study_resources
-      label: study_resources
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: study_schedule
-      label: study_schedule
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: exam_notes
-      label: exam_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: exam_tutors
-      label: tutors
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: exam_location
-      label: exam_location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: exam_date_confirmation
-      label: confirm_exam_date
-      hint: null
+      name: exam_date
+      label: Exam Date
+      hint: The date shown on your official exam schedule.
       type: date
       options: []
-      required: false
-    - id: 12
-      name: exam_time_confirmation
-      label: confirm_exam_time
-      hint: null
+      required: true
+    - id: 5
+      name: exam_time
+      label: Exam Start Time
+      hint: Start time from your official exam schedule.
       type: time
       options: []
-      required: false
-    - id: 13
-      name: final_exam_preparation_checklist_comments
-      label: exam_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: exam_tutors_confirmation
-      label: confirm_tutors
-      hint: null
+      required: true
+    - id: 6
+      name: exam_location
+      label: Exam Location
+      hint: Where you will sit the exam.
       type: select_one
       options:
-      - 'Yes'
+      - On campus - assigned classroom
+      - On campus - main exam hall
+      - Off-campus testing center
+      - Online (remote proctored)
+      required: true
+    - id: 7
+      name: study_progress
+      label: Syllabus Reviewed (%)
+      hint: Estimate of the course material you have already reviewed, from 0 to 100.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: confidence_level
+      label: Confidence Level
+      hint: How prepared you feel walking into this exam today.
+      type: select_one
+      options:
+      - 1 - Not at all confident
+      - 2 - Slightly confident
+      - 3 - Moderately confident
+      - 4 - Very confident
+      - 5 - Fully prepared
+      required: true
+    - id: 9
+      name: study_topics
+      label: Preparation Completed
+      hint: Select every activity you have already finished for this exam.
+      type: select_multiple
+      options:
+      - Reread readings and lecture notes
+      - Completed practice exam or past paper
+      - Redid problem sets or quizzes
+      - Made flashcards or summary sheets
+      - Attended group study or review session
+      required: false
+    - id: 10
+      name: study_resources
+      label: Study Resources Used
+      hint: Textbooks, websites, apps, or campus services that helped you prepare.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: revision_plan
+      label: Revision Plan for Remaining Days
+      hint: What you will review each day between now and the exam.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: needs_tutor
+      label: Do You Need a Tutor?
+      hint: Your answer tells the academic support office to follow up.
+      type: select_one
+      options:
+      - Yes - please contact me
       - 'No'
+      - Already working with a tutor
+      required: false
+    - id: 13
+      name: blockers
+      label: Anything Blocking Your Preparation?
+      hint: Optional - scheduling conflicts, missing materials, topics you cannot crack.
+      type: text
+      options: []
       required: false

@@ -1,43 +1,26 @@
 # Learning Motivation During Hybrid Classes Survey - Help Guide
 
 ## Purpose
-This survey aims to gather feedback from students about their motivation and experience in hybrid classes. Your responses will help us understand the effectiveness of our hybrid learning environment and identify areas for improvement.
+This survey gathers feedback on how hybrid (combined in-person and online) classes affect student motivation and engagement. It is used by schools, colleges, and training programs to understand what helps or hinders motivation when part of the learning happens online. Students, parents, and instructors report on their experience with a specific hybrid course or term so educators can adjust formats, supports, and communication.
 
 ## How To Complete This Form
-To complete this survey, follow these steps:
-
-1. Fill in your name and email address in the designated fields.
-2. Select your answers to the questions by choosing one or multiple options from the dropdown menus.
-3. Enter any additional notes or comments in the note field.
-4. Choose the date and time of the hybrid class you attended.
-5. Submit the survey once you have completed all the fields.
+1. Select your role, the grade or course level, and the hybrid format you experienced.
+2. Answer the motivation and engagement questions by choosing the options that best match your experience, and select the factors, challenges, and supports that applied to you.
+3. Choose your preferred format going forward, add any suggestions, and optionally leave a contact email if you are willing to be contacted for follow-up.
 
 ## Field-by-Field Explanation
+* **Your Role** (`role`, select one, required): Whether you are responding as a student, parent/guardian, or teacher.
+* **Grade or Course Level** (`grade_level`, select one, required): Level the survey is about.
+* **Hybrid Format Experienced** (`hybrid_format`, select one, required): The mix of in-person and online delivery you had.
+* **Overall Motivation** (`motivation_overall`, select one, required): Motivation during hybrid classes compared to fully in-person classes.
+* **What most influenced your motivation?** (`motivation_factors`, select multiple, optional): All factors that affected your motivation.
+* **Engagement During Online Sessions** (`engagement_online`, select one, required): How engaged you felt online.
+* **Engagement During In-Person Sessions** (`engagement_inperson`, select one, required): How engaged you felt in person.
+* **Biggest Challenge** (`biggest_challenge`, select one, optional): Main challenge with hybrid learning.
+* **What most helped you stay motivated?** (`what_helped`, select multiple, optional): Supports or strategies that helped.
+* **Preferred Learning Format** (`preferred_format`, select one, required): Format you would prefer going forward.
+* **Suggestions** (`suggestions`, text, optional): Ideas for improvement.
+* **Contact Email** (`contact_email`, email, optional): Only if you consent to follow-up; otherwise leave blank.
 
-* **Survey Title** (`survey_title`, text, not required): Enter a brief title to describe your experience in the hybrid class.
-* **Name** (`name`, text, not required): Type your full name as it appears on your official documents.
-* **Email** (`email`, email, not required): Enter your email address for any follow-up communication.
-* **Phone** (`phone`, text, not required): Type your phone number for any contact purposes.
-* **Note** (`note`, note, not required): Write any additional comments or notes about your experience.
-* **Question 1** (`question1`, select_one, not required): Select one option that best describes your motivation to attend the hybrid class.
-* **Question 2** (`question2`, select_multiple, not required): Select all options that apply to your motivation to attend the hybrid class.
-* **Question 3** (`question3`, text, not required): Type any additional comments or thoughts about your motivation to attend the hybrid class.
-* **Date** (`date`, date, not required): Choose the date you attended the hybrid class.
-* **Time** (`time`, time, not required): Choose the time you attended the hybrid class.
-* **Question 4** (`question4`, select_one, not required): Select one option that best describes your motivation to attend the hybrid class.
-* **Question 5** (`question5`, select_multiple, not required): Select all options that apply to your motivation to attend the hybrid class.
-* **Question 6** (`question6`, text, not required): Type any additional comments or thoughts about your motivation to attend the hybrid class.
-* **Date** (`date`, date, not required): This field is intended for the date you attended the hybrid class. You may select the same date as the one above.
-* **Time** (`time`, time, not required): This field is intended for the time you attended the hybrid class. You may select the same time as the one above.
-* **Question 7** (`question7`, select_one, not required): Select one option that best describes your motivation to attend the hybrid class.
-* **Question 8** (`question8`, select_multiple, not required): Select all options that apply to your motivation to attend the hybrid class.
-* **Question 9** (`question9`, text, not required): Type any additional comments or thoughts about your motivation to attend the hybrid class.
-* **Question 10** (`question10`, select_one, not required): Select one option that best describes your motivation to attend the hybrid class.
-* **Question 11** (`question11`, select_multiple, not required): Select all options that apply to your motivation to attend the hybrid class.
-* **Question 12** (`question12`, select_one, not required): Select one option that best describes your motivation to attend the hybrid class.
-* **Question 13** (`question13`, select_multiple, not required): Select all options that apply to your motivation to attend the hybrid class.
-* **Question 14** (`question14`, select_one, not required): Select one option that best describes your motivation to attend the hybrid class.
-* **Question 15** (`question15`, select_multiple, not required): Select all options that apply to your motivation to attend the hybrid class.
-* **Question 16** (`question16`, select_one, not required): Select one option that best describes your motivation to attend the hybrid class.
-
-Note: The questions are designed to be similar in style and scope to gather consistent feedback. Your answers will be used to understand your motivation and experience in the hybrid classes.
+## Before Publishing
+Make the purpose and anonymity of this survey clear before sharing — explain who will see aggregated results, whether individual responses are confidential, and that participation is voluntary and will not affect grades or standing. If you survey minors, ensure you have the appropriate school or parental consent for the age group and jurisdiction, and consider making the contact-email field hidden for student respondents. Phrase results as self-reported motivation and engagement, not as a validated psychological measure, and avoid using them as the sole basis for staffing or funding decisions. Tailor the hybrid-format options to the actual models your institution offered so respondents are not forced into an inaccurate choice.

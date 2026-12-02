@@ -13,70 +13,70 @@ inputSchema:
     - id: 2
       name: visitor_name
       label: Full name
-      hint: null
+      hint: "Enter your full legal name as it appears on your identification."
       type: text
       options: []
       required: true
     - id: 3
       name: company
       label: Company or organization
-      hint: null
+      hint: "Enter the name of the company or organization you represent."
       type: text
       options: []
       required: true
     - id: 4
       name: title
       label: Job title or position
-      hint: null
+      hint: "Enter your job title or position."
       type: text
       options: []
       required: true
     - id: 5
       name: email
       label: Email address
-      hint: null
+      hint: "Enter a valid email address for confirmation and follow-up."
       type: email
       options: []
       required: true
     - id: 6
       name: phone
       label: Phone number
-      hint: null
+      hint: "Enter your phone number, including the area code."
       type: text
       options: []
       required: true
     - id: 7
       name: visit_details
       label: -- Visit Details --
-      hint: null
+      hint: "Tell us when and why you need to enter the building."
       type: note
       options: []
       required: false
     - id: 8
       name: visit_date
       label: Requested visit date
-      hint: null
+      hint: "Choose the date you plan to visit."
       type: date
       options: []
       required: true
     - id: 9
       name: start_time
       label: Start time
-      hint: null
+      hint: "Enter the time you expect to arrive."
       type: time
       options: []
       required: true
     - id: 10
       name: end_time
       label: End time
-      hint: null
+      hint: "Enter the time you expect to leave."
       type: time
       options: []
       required: true
     - id: 11
       name: purpose_of_visit
       label: Purpose of visit
-      hint: null
+      hint: "Select the main reason for your visit."
       type: select_one
       options:
       - Business meeting
@@ -92,14 +92,14 @@ inputSchema:
     - id: 12
       name: purpose_description
       label: Detailed description of visit purpose
-      hint: null
+      hint: "Describe what you will do during the visit."
       type: text
       options: []
       required: true
     - id: 13
       name: host_section
       label: -- Host Information --
-      hint: null
+      hint: "Provide details for the person you are visiting."
       type: note
       options: []
       required: false
@@ -113,49 +113,49 @@ inputSchema:
     - id: 15
       name: host_department
       label: Host department
-      hint: null
+      hint: "Enter the department where your host works."
       type: text
       options: []
       required: true
     - id: 16
       name: host_email
       label: Host email
-      hint: null
+      hint: "Enter your host's email address."
       type: email
       options: []
       required: true
     - id: 17
       name: host_phone
       label: Host phone extension or number
-      hint: null
+      hint: "Optional. Enter your host's phone extension or number."
       type: text
       options: []
       required: false
     - id: 18
       name: access_details
       label: -- Building Access Details --
-      hint: null
+      hint: "Tell us where in the building you need to go."
       type: note
       options: []
       required: false
     - id: 19
       name: building_location
       label: Building or campus location
-      hint: null
+      hint: "Enter the building or campus location."
       type: text
       options: []
       required: true
     - id: 20
       name: floor_room
       label: Specific floor or room number
-      hint: null
+      hint: "Enter the specific floor or room you need to reach."
       type: text
       options: []
       required: true
     - id: 21
       name: parking_needed
       label: Parking required
-      hint: null
+      hint: "Select whether you need parking and what kind."
       type: select_one
       options:
       - Yes, standard parking
@@ -166,7 +166,7 @@ inputSchema:
     - id: 22
       name: special_access
       label: Special access areas needed
-      hint: null
+      hint: "Select any restricted areas you need to reach beyond the main entrance."
       type: select_multiple
       options:
       - Main entrance only
@@ -180,14 +180,14 @@ inputSchema:
     - id: 23
       name: visitor_type
       label: -- Visitor Classification --
-      hint: null
+      hint: "Tell us what kind of visitor you are."
       type: note
       options: []
       required: false
     - id: 24
       name: visitor_category
       label: Visitor category
-      hint: null
+      hint: "Select the category that best describes your visit."
       type: select_one
       options:
       - Internal employee/department
@@ -201,7 +201,7 @@ inputSchema:
     - id: 25
       name: frequency
       label: Frequency of visits
-      hint: null
+      hint: "Select how often you will need entry."
       type: select_one
       options:
       - One-time visit
@@ -213,35 +213,35 @@ inputSchema:
     - id: 26
       name: group_visit
       label: -- Group Information --
-      hint: null
+      hint: "If others are visiting with you, list them."
       type: note
       options: []
       required: false
     - id: 27
       name: group_size
       label: Number of visitors in your group
-      hint: null
+      hint: "Optional. Enter the total number of visitors in your group."
       type: number
       options: []
       required: false
     - id: 28
       name: additional_visitors
       label: Names of additional visitors
-      hint: null
+      hint: "Optional. List the full names of additional visitors."
       type: text
       options: []
       required: false
     - id: 29
       name: security_compliance
       label: -- Security Compliance --
-      hint: null
+      hint: "Indicate any security requirements you need to meet."
       type: note
       options: []
       required: false
     - id: 30
       name: nda_required
       label: Confidentiality/NDA agreement
-      hint: null
+      hint: "Select your confidentiality or NDA status."
       type: select_one
       options:
       - Already signed
@@ -252,7 +252,7 @@ inputSchema:
     - id: 31
       name: background_check
       label: Background check status
-      hint: null
+      hint: "Select your background check status."
       type: select_one
       options:
       - Already completed
@@ -263,7 +263,7 @@ inputSchema:
     - id: 32
       name: badge_preference
       label: Badge preference
-      hint: null
+      hint: "Select how you prefer to receive your access pass."
       type: select_one
       options:
       - Temporary badge
@@ -275,23 +275,23 @@ inputSchema:
     - id: 33
       name: acknowledgment
       label: -- Acknowledgment --
-      hint: null
+      hint: "Confirm you agree to the building rules."
       type: note
       options: []
       required: false
     - id: 34
       name: rules_agreement
       label: I acknowledge and agree to building rules and security procedures
-      hint: null
+      hint: "Select Yes to confirm you agree to the building rules and security procedures."
       type: select_one
       options:
       - Yes, I agree
-      - 'False'
+      - No, I do not agree
       required: true
     - id: 35
       name: additional_info
       label: Additional information or special requests
-      hint: null
+      hint: "Optional. Add any additional information or special requests."
       type: text
       options: []
       required: false

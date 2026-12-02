@@ -1,51 +1,27 @@
-# sku_deactivation_approval_request_form - Help Guide
+# SKU Deactivation Approval Request
 
 ## Purpose
-This form is used by a manager to approve or reject a SKU deactivation request. The form helps to collect information about the request and the person requesting deactivation, and includes fields for approver comments and the status of the request.
+This form routes a request to deactivate a stock-keeping unit (SKU) from the requester to the authorizing manager. It is used by product, merchandising, or supply-chain staff to document which SKU is affected, why it should be retired, and who is accountable for the decision. The submission collects product, rationale, and contact details to support an auditable approval.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-1. Select whether the deactivation request is approved or not.
-2. Enter the S KU ID of the product being deactivated.
-3. Provide a reason for deactivation.
-4. Optionally, add any comments about the request.
-5. Enter the name and email address of the person who will be approving this request.
-6. (Optional) Enter the name and contact information for the person who submitted the request.
-7. Review and submit the form.
+1. Enter the SKU ID and a specific reason for deactivation.
+2. Fill in requester comments and your name, email, department, and phone.
+3. Identify the approver by name and email; leave decision date, time, and approver notes blank if you are submitting for approval.
+4. If you are the approver, select Approve or Reject, add decision date and notes, and submit.
 
 ## Field-by-Field Explanation
-* **Request Details** (Select One):
-	+ Choose "Yes" if you approve the request, or "No" if you reject it.
-* **S KU ID** (Number):
-	+ Enter the unique identifier of the product being deactivated.
-* **Reason For Deactivation** (Text):
-	+ Provide a clear and concise explanation for deactivating the product.
-* **Comments** (Note):
-	+ Add any additional information or comments about the request.
-* **Approver Name** (Text):
-	+ Enter the name of the person approving this request.
-* **Approver E-mail** (Email):
-	+ Enter the email address of the person approving this request.
-* **Approver Phone** (Text):
-	+ Enter the phone number of the person approving this request.
-* **Date Approved** (Date):
-	+ The date when the approval was made (optional).
-* **Time Approved** (Time):
-	+ The time when the approval was made (optional).
-* **Approver Notes** (Note):
-	+ Add any additional notes or information about the approval process.
-* **Submitter ID** (Number):
-	+ (Optional) Enter the identifier of the person who submitted the request.
-* **Submitter E-mail** (Email):
-	+ (Optional) Enter the email address of the person who submitted the request.
-* **Submitter Phone** (Text):
-	+ (Optional) Enter the phone number of the person who submitted the request.
-* **Submitter Name** (Text):
-	+ (Optional) Enter the name of the person who submitted the request.
-* **Submitter Department** (Text):
-	+ (Optional) Enter the department of the person who submitted the request.
 
-## Tips
-* Make sure to review all fields carefully before submitting the form.
-* Ensure that you are entering the correct information for the approver and submitter.
-* If you are unsure about any field, contact your supervisor or the submitter for clarification.
+- **Request Action** — What is being asked or decided: requesting deactivation, or as approver, approving or rejecting it.
+- **SKU ID** — Exact SKU from the product master. Copy/paste to avoid typos.
+- **Reason for Deactivation** — Business justification (e.g., end-of-life, consolidation to new SKU, regulatory withdrawal, persistent low sell-through).
+- **Requester Comments** — Helpful context: on-hand inventory, open orders, replacement SKU, or customer commitments.
+- **Approver Name / Email / Phone** — The manager authorized to approve deactivations. Email is required for routing.
+- **Decision Date / Decision Time** — When the approver acted. Leave blank when initially submitting.
+- **Approver Notes** — Conditions or next steps, such as "sell through remaining stock, no replenishment" or "hold for legal review."
+- **Submitter Employee ID / Email / Phone / Name / Department** — Identifies the requester for follow-up and audit. Name and email are required.
+
+## Before publishing
+- Deactivation can affect open orders, listings, and fulfillment feeds — require secondary verification against inventory and sales channels before the approval is considered final, and do not treat a form submission alone as authorization to purge the SKU.
+- Route approvals to a role or group, not a personal inbox that may become stale, and restrict editing after approval so the record cannot be altered without an audit entry.
+- Customize the Request Action options to match your workflow (e.g., add "Hold" or "Escalate") and validate SKU IDs against the product master to prevent typos.
+- Retain approved requests with ERP or catalog change logs for the period required by your audit policy, and limit access to staff who manage product master data.

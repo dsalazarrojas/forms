@@ -1,101 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: request_approval_form
+    title: Multi-Manager Request Approval Form
     pages:
     - id: 1
-      name: request_1
-      label: Request Form
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: approval_1
-      label: Manager 1
-      hint: null
-      type: select_one
-      options:
-      - Manager 1
-      - Manager 2
-      - Manager 3
-      required: false
+      name: requester_email
+      label: Requester Email
+      hint: Enter your work email so approval updates reach you.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: manager_1
-      label: manager 1 approval
-      hint: null
-      type: select_multiple
-      options:
-      - Manager 1
-      - Manager 2
-      - Manager 3
+      name: department
+      label: Department
+      hint: Enter the department or team you belong to.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: approval_2
-      label: Manager 2 approval
-      hint: null
-      type: select_one
-      options:
-      - Manager 1
-      - Manager 2
-      - Manager 3
-      required: false
-    - id: 5
-      name: request_2
-      label: request details
-      hint: null
+      name: request_title
+      label: Request Title
+      hint: Give the request a short name so approvers can identify it at a glance.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: request_details
+      label: Request Details
+      hint: Describe what you are requesting and why it is needed.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: manager_3
-      label: manager 3 approval
-      hint: null
-      type: select_multiple
-      options:
-      - Manager 1
-      - Manager 2
-      - Manager 3
-      required: false
-    - id: 7
-      name: date_1
-      label: Date
-      hint: null
+      name: date_needed
+      label: Date Needed
+      hint: Enter the date by which the approval is needed.
       type: date
       options: []
       required: false
-    - id: 8
-      name: time_1
-      label: Time
-      hint: null
+    - id: 7
+      name: time_needed
+      label: Time Needed
+      hint: Enter the time of day the approval is needed, if it matters.
       type: time
       options: []
       required: false
-    - id: 9
-      name: note_1
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: email_1
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: phone_1
-      label: Phone
-      hint: null
+    - id: 8
+      name: approver_one
+      label: First Approver
+      hint: Enter the name of the manager who must approve first.
       type: text
       options: []
       required: false
+    - id: 9
+      name: approver_one_decision
+      label: First Approver Decision
+      hint: Recorded by the first approver after review.
+      type: select_one
+      options:
+      - Pending
+      - Approved
+      - Denied
+      required: false
+    - id: 10
+      name: approver_two
+      label: Second Approver
+      hint: Enter the name of the manager who must approve second, if any.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: approver_two_decision
+      label: Second Approver Decision
+      hint: Recorded by the second approver after review.
+      type: select_one
+      options:
+      - Pending
+      - Approved
+      - Denied
+      required: false
     - id: 12
-      name: request_2
+      name: approver_three
+      label: Third Approver
+      hint: Enter the name of the manager who must approve third, if any.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: approver_three_decision
+      label: Third Approver Decision
+      hint: Recorded by the third approver after review.
+      type: select_one
+      options:
+      - Pending
+      - Approved
+      - Denied
+      required: false
+    - id: 14
+      name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Add any other context that will help the approvers decide.
       type: text
       options: []
       required: false

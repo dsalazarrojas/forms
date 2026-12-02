@@ -1,185 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: dog_challenge_awards_submission
+    title: Dog Challenge Awards Entry
     pages:
     - id: 1
-      name: contest_entry
-      label: Contest Entry
-      hint: null
+      name: dog_name
+      label: Dog Name
+      hint: Your dog's name as it should appear in the program if selected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: pet_owner
-      label: Pet Owner
-      hint: null
+      label: Owner Name
+      hint: Full name of the dog's owner or primary handler submitting this entry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: pet_photo
-      label: Pet Photo
-      hint: null
-      type: text
+      name: contact_email
+      label: Email Address
+      hint: Used for entry confirmation and judge questions during the challenge.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: pet_breed
-      label: Pet Breed
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: Optional daytime number for urgent questions about your entry.
       type: text
       options: []
       required: false
     - id: 5
-      name: dog_name
-      label: Dog Name
-      hint: null
+      name: pet_breed
+      label: Breed Or Mix
+      hint: Breed or mix description, such as Border Collie or Terrier mix.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: pet_age
+      label: Age In Years
+      hint: Your dog's approximate age in whole years.
+      type: number
       options: []
       required: false
     - id: 7
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: trainer
+      label: Trainer Or Handler
+      hint: Name of the trainer or handler who worked on the skills being entered, if different from the owner.
       type: text
       options: []
       required: false
     - id: 8
-      name: entry_details
-      label: Entry Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: award_category
+      label: Award Category
+      hint: The single category you want this entry judged in.
+      type: select_one
+      options:
+      - Best Trick
+      - Best Costume
+      - Best Rescue Story
+      - Agility Star
+      - Best Buddies Pair
+      - Judges' Wildcard
+      required: true
     - id: 9
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: submission_photo
-      label: Submission Photo
-      hint: null
+      name: entry_title
+      label: Entry Title
+      hint: A short headline for your entry, such as Luna's Backflip Finale.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 10
+      name: entry_details
+      label: Entry Description
+      hint: Describe what your dog does in the entry and why it deserves the award, in a few sentences.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: pet_photo
+      label: Photo Link
+      hint: URL of a clear photo of your dog that judges can open.
+      type: text
+      options: []
+      required: true
     - id: 12
-      name: award_program
-      label: Award Program
-      hint: null
+      name: entry_video
+      label: Video Link
+      hint: Optional URL of a short video showing the trick or moment being entered.
       type: text
       options: []
       required: false
     - id: 13
-      name: award_category
-      label: Award Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: event_organizer
-      label: Event Organizer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: trainer
-      label: Trainer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: pet_brand
-      label: Pet Brand
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
       name: entry_status
       label: Entry Status
-      hint: null
+      hint: Where your entry stands in judging; set by organizers after submission.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 18
-      name: entry_comments
-      label: Entry Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: entry_photo
-      label: Entry Photo
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: entry_video
-      label: Entry Video
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: entry_audio
-      label: Entry Audio
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: entry_document
-      label: Entry Document
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: pet_age
-      label: Pet Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: pet_weight
-      label: Pet Weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: pet_gender
-      label: Pet Gender
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      - Submitted
+      - Under Review
+      - Finalist
+      - Winner
+      - Not Selected
       required: false

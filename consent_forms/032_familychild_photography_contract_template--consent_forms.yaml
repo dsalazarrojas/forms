@@ -1,86 +1,77 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: family_child_photography_contract_template
+    title: Family and Child Photography Contract Template
     pages:
     - id: 1
       name: session_details
-      label: Session Details
-      hint: null
+      label: Session Date and Location
+      hint: Requested date, start time, and location for the family or child session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: terms_and_conditions
-      label: Terms And Conditions
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Terms Acceptance
+      hint: Confirm you have read the full terms and conditions provided with this form.
+      type: select_one
+      options:
+      - I Agree
+      - I Do Not Agree
+      required: true
     - id: 3
       name: client_signature
-      label: Client Signature
-      hint: null
+      label: Client Signature (Type Full Name)
+      hint: Typing your full legal name signs this contract on behalf of everyone attending.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: name
-      label: Name
-      hint: null
+      label: Client Name
+      hint: Full name of the parent or guardian booking the session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: contact
-      label: Contact
-      hint: null
+      label: Emergency Contact (Session Day)
+      hint: Name and mobile number of another adult reachable during the session.
       type: text
       options: []
       required: false
     - id: 6
       name: address
-      label: Address
-      hint: null
+      label: Mailing Address
+      hint: Street address for invoices and delivered prints.
       type: text
       options: []
       required: false
     - id: 7
       name: email
-      label: Email
-      hint: null
-      type: text
+      label: Email Address
+      hint: Where your gallery link, invoice, and rescheduling notices are sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 8
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Mobile number for day-of-session coordination, such as weather calls.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: session_terms
-      label: Session Terms
-      hint: null
+      label: Special Requests or Child Notes
+      hint: Allergies, nap windows, shyness, or specific shots you want captured.
       type: text
       options: []
       required: false
     - id: 10
       name: photographer_details
-      label: Photographer Details
-      hint: null
+      label: Photographer Countersignature (Type Full Name)
+      hint: Studio use only. The photographer types their name to countersign these terms.
       type: text
       options: []
       required: false

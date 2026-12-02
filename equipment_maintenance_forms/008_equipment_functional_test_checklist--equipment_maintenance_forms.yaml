@@ -1,76 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_functional_test_checklist
+    title: Equipment Functional Test Checklist
     pages:
     - id: 1
       name: general_info
-      label: General Information
-      hint: null
+      label: Equipment Description
+      hint: Briefly describe the equipment being tested and why it is being tested now, such as post-repair, commissioning, or a routine check.
       type: text
       options: []
       required: false
     - id: 2
       name: equipment_type
-      label: equipment_type
-      hint: null
+      label: Equipment Type
+      hint: Select the category that best matches the equipment being tested.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Pump
+      - Compressor
+      - Generator
+      - Conveyor
+      - HVAC Unit
+      - Other
+      required: true
     - id: 3
       name: model_number
-      label: model_number
-      hint: null
+      label: Model Number
+      hint: Enter the manufacturer's model number exactly as printed on the equipment nameplate.
       type: text
       options: []
       required: false
     - id: 4
       name: location
-      label: equipment_location
-      hint: null
+      label: Test Location
+      hint: Tick every location where this equipment is normally used or stored.
       type: select_multiple
       options:
-      - Option A
-      - Option B
-      - Option C
+      - Main Workshop
+      - Warehouse
+      - Field or Job Site
+      - Customer Site
+      - Offsite Storage
       required: false
     - id: 5
       name: functional_test_date
-      label: functional_test_date
-      hint: null
+      label: Functional Test Date
+      hint: The calendar date on which the functional test was physically performed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: tester_name
-      label: tester_name
-      hint: null
+      label: Tester Name
+      hint: Full name of the technician who ran the functional test.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: test_result
-      label: test_result
-      hint: null
+      label: Overall Test Result
+      hint: Choose Pass if all intended functions worked, Fail if any did not, or Not Tested if the test could not be completed.
       type: select_one
       options:
       - Pass
       - Fail
       - Not Tested
-      required: false
+      required: true
     - id: 8
       name: maintenance_frequency
-      label: maintenance_frequency
-      hint: null
+      label: Recommended Maintenance Frequency
+      hint: How often this equipment should be serviced going forward, for example monthly or every 250 operating hours.
       type: text
       options: []
       required: false
     - id: 9
       name: notes
-      label: notes
-      hint: null
+      label: Additional Notes
+      hint: Record anything unusual observed during the test, such as noise, vibration, leaks, or intermittent faults, plus any follow-up actions assigned.
       type: note
       options: []
       required: false

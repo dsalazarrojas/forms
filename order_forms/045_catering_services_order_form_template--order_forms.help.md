@@ -1,53 +1,40 @@
-# Catering Services Order Form Template - Help Guide
+# Catering Services Order Form — Help Guide
+
 ## Purpose
-This form is designed to gather information for catering services orders, including customer and event details, order information, and payment and deposit details.
 
-## How To Complete This Form
+Collect event, guest, menu, dietary, staffing, equipment, setup, location, and budget details for a catering proposal or order confirmation.
 
-To complete this form, follow the steps below:
+## What it collects
 
-1. Fill in the customer name, email address, and phone number. These fields are required.
-2. Enter the company name (if applicable).
-3. Select the event name and type from the provided options.
-4. Choose the date and time of the event.
-5. Enter the venue name and address.
-6. Specify the number of guests attending the event.
-7. For each menu item, select the item and the number of servings you would like to order.
-8. If there are additional items ordered, enter the details in the "Additional Items" field.
-9. Enter any dietary restrictions and special requests.
-10. Calculate the subtotal, tax, service charge, delivery fee, and total amount.
-11. Select the payment method and confirm if a deposit has been paid.
-12. Set the balance due date.
-13. Add any additional comments or information about the order.
+The template contains 16 focused fields. Required questions cover the facts needed to act on a submission; optional questions provide context without blocking someone who does not have every detail yet. Labels, hints, and choice lists are written for the respondent rather than as internal placeholders.
 
-## Field-by-Field Explanation
+## When to use it
 
-* **Customer Name**: Your full name.
-* **Email Address**: Your email address.
-* **Phone Number**: Your contact phone number.
-* **Company Name**: Your company name (if applicable).
-* **Order Date**: Date of order.
-* **Event Name**: Name of event.
-* **Event Type**: Type of event (e.g. Wedding, corporate event, birthday party, etc.).
-* **Event Date**: Date of event.
-* **Event Time**: Start time of event.
-* **Venue Name**: Location name.
-* **Venue Address**: Complete address of the venue.
-* **Number of Guests**: Total number of guests attending the event.
-* **Meal Item 1**, **Meal Item 2**, **Meal Item 3**, **Meal Item 4**: Select the menu items you would like to order and the number of servings.
-* **Additional Items**: Enter any additional items ordered.
-* **Additional Items Cost**: Total cost for additional items.
-* **Dietary Requirements**: Any food restrictions or allergies.
-* **Special Requests**: Any special requests or instructions for the order.
-* **Subtotal**: Total before tax and fees.
-* **Tax**: Applicable taxes.
-* **Service Charge**: Service fee.
-* **Delivery Fee**: Delivery charge.
-* **Total Amount**: Final total amount due.
-* **Deposit Required**: Deposit amount required (if applicable).
-* **Deposit Paid**: Confirm if deposit has been paid.
-* **Payment Method**: Select the payment method (e.g. credit card, debit card, etc.).
-* **Balance Due Date**: Date when final payment is due.
-* **Additional Comments**: Any other information about the order.
+Use after publishing service boundaries and lead times; the caterer should confirm availability, final quantities, price, and contract separately.
 
-Note: The fields marked with an asterisk (\*) are required fields. Make sure to fill in all required fields to complete the form properly.
+## Field guide
+
+- **Customer name** (`customer_name`): Enter the person authorized to approve the catering order. Type: `text`; required.
+- **Company or organization** (`company`): Optional: enter the organization hosting or paying for the event. Type: `text`; optional.
+- **Email address** (`email`): Proposal, confirmation, and final-count reminders will be sent here. Type: `email`; required.
+- **Phone number** (`phone`): Enter a number reachable during event planning and setup. Type: `text`; required.
+- **Event date** (`event_date`): Choose the date guests will be served. Type: `date`; required.
+- **Service time** (`service_time`): Enter the planned meal or service time. Type: `time`; required.
+- **Venue and address** (`venue`): Include venue name, room, street address, and access instructions. Type: `text`; required.
+- **Estimated guest count** (`guest_count`): Enter the current estimate; the caterer will set a final-count deadline. Type: `integer`; required.
+- **Service style** (`service_style`): Choose the preferred service format. Type: `select_one`; required. Choices: Drop-off, Buffet, Plated meal, Passed appetizers, Food stations, Not sure.
+- **Menu preferences** (`menu_preferences`): Select broad directions and add specifics below. Type: `select_multiple`; required. Choices: Breakfast or brunch, Lunch, Dinner, Appetizers, Desserts, Vegetarian-forward, Custom menu.
+- **Dietary restrictions and allergies** (`dietary_needs`): List known counts and allergens; final safety capability must be confirmed with the caterer. Type: `text`; optional.
+- **Beverage service** (`beverages`): Describe non-alcoholic or licensed beverage needs and estimated quantities. Type: `text`; optional.
+- **Staff and equipment** (`equipment_staff`): List servers, bartenders, rentals, linens, tableware, warming equipment, or cleanup needs. Type: `text`; optional.
+- **Venue access or setup time** (`setup_time`): Enter when the catering team may enter and when cleanup must finish. Type: `time`; optional.
+- **Estimated catering budget** (`budget`): Enter the amount before tax, fees, or gratuity in your working currency. Type: `decimal`; optional.
+- **Event notes** (`event_notes`): Include theme, schedule, kitchen access, parking, loading, contact onsite, and decision deadline. Type: `text`; optional.
+
+## Before publishing
+
+- Replace menu and service-style options with your current offerings.
+- Publish deposit, final-count, cancellation, delivery, allergy, tax, and gratuity terms.
+- Use Stripe Payment Link in Publish settings; never add card-number or security-code fields.
+
+Test the complete submission path, confirmation message, notification destination, export, and any payment redirect with non-production data before sharing the public URL.

@@ -1,59 +1,73 @@
 # Company Credit Card Issuance Form - Help Guide
+
 ## Purpose
-This form is used to request a company credit card for business use. 
+This form is used by employees to request a company credit card for business expenses, covering new cards, replacements, credit limit increases, and additional cards. Employees complete their personal and employment details, choose a card type and expected spending level, and acknowledge the company card policy. The request then flows to a manager and then to finance for approval, so the form also carries the internal approval fields that track the card from request to issuance.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Enter your full name, employee ID, email, phone number, department, job title, manager's name, and email.
-2. Select the type of card request (New Card, Replacement Card, Limit Increase, Additional Card).
-3. Choose the type of card you need (Standard Corporate Card, Gold Corporate Card, Platinum Corporate Card, Purchasing Card (P-Card), Travel Card, Executive Card).
-4. Estimate your expected monthly spend.
-5. Select your primary use of the card (e.g. Travel expenses, Client entertainment, Office supplies, etc.).
-6. Select all relevant expense categories for your card use.
-7. If you have had a corporate card before, indicate if there were any issues with the previous card.
-8. Choose how you would like the card to be delivered (e.g. Mail to home address, Mail to office, Pick up at HR, etc.).
-9. Enter your home address if the card will be mailed to your home.
-10. Enter the name as it should appear on the card.
-11. Agree to the card policy, personal use, timely reporting of expenses, card security, and consequences of misuse.
-12. If you have a manager, they will be prompted to review and approve your request.
+1. Enter your name, employee ID, company email, phone, department, job title, and your manager's name and email.
+2. Choose the request type (New Card, Replacement Card, Limit Increase, or Additional Card) and the card type you need.
+3. Explain the business need, estimate your monthly spend, and enter the credit limit you are requesting.
+4. Select your primary uses and the expense categories you expect to charge.
+5. Choose a delivery method and enter your home address only if the card will be mailed home.
+6. Enter the name exactly as it should appear on the card.
+7. Read and acknowledge each cardholder agreement statement. A "No" answer on any agreement will flag the request for review.
+8. Your manager and the finance team will review the request and record their decisions in the approval sections at the end of the form.
 
 ## Field-by-Field Explanation
 
-* **Full Name** (1): Enter your first and last name.
-* **Employee ID Number** (2): Enter your employee ID number.
-* **Email Address** (3): Enter your company email.
-* **Phone Number** (4): Enter your contact number.
-* **Department** (5): Enter your department name.
-* **Job Title** (6): Enter your job title.
-* **Manager/Supervisor Name** (7): Enter your manager's name.
-* **Manager Email** (8): Enter your manager's email.
-* **Hire Date** (9): Enter the date you were hired.
-* **Employment Status** (10): Select your employment status (Full-time, Part-time, Contract, Temporary).
-* **Request Type** (11): Choose the type of card request (New Card, Replacement Card, Limit Increase, Additional Card).
-* **Type of Card Requested** (12): Choose the type of card you need (Standard Corporate Card, Gold Corporate Card, Platinum Corporate Card, Purchasing Card (P-Card), Travel Card, Executive Card).
-* **Business Justification** (13): Enter why you need a corporate card.
-* **Expected Monthly Spend** (14): Estimate your expected monthly spend.
-* **Requested Credit Limit** (15): Enter the requested credit limit in dollars.
-* **Primary Use of Card** (16): Select your primary use of the card (e.g. Travel expenses, Client entertainment, Office supplies, etc.).
-* **Expense Categories** (17): Select all relevant expense categories for your card use (e.g. Airfare, Hotel, Car rental, etc.).
-* **Have you had a corporate card before?** (18): Indicate if you have had a corporate card before.
-* **If yes, were there any issues with previous card?** (19): Enter any issues with the previous card.
-* **How should the card be delivered?** (20): Choose how you would like the card to be delivered (e.g. Mail to home address, Mail to office, Pick up at HR, etc.).
-* **Home Address** (21): Enter your home address if the card will be mailed to your home.
-* **Name as it should appear on card** (22): Enter the name as it should appear on the card.
-* **I have read and understand the corporate card policy** (23): Agree to the card policy.
-* **I understand the card is for business use only** (24): Agree that the card is for business use only.
-* **I agree to submit expense reports within required timeframe** (25): Agree to timely report expenses.
-* **I agree to keep the card secure and report loss immediately** (26): Agree to keep the card secure and report loss immediately.
-* **I agree to keep all receipts and documentation** (27): Agree to keep all receipts and documentation.
-* **I understand the consequences of card misuse** (28): Agree to the consequences of card misuse.
-* **Manager Approval** (29): If you have a manager, they will review and approve your request.
-* **Manager Approval Status** (30): Select the manager's approval status (Pending, Approved, Denied).
-* **Manager Comments** (31): Enter any manager comments.
-* **Finance Review** (32): This section is for finance review.
-* **Finance Approval** (33): Select the finance approval status (Pending, Approved, Denied).
-* **Card Issued Date** (34): Enter the date the card was issued.
-* **Card Last Four Digits** (35): Enter the last four digits of the card number.
-* **Employee Signature** (36): Sign the form electronically.
-* **Request Date** (37): Enter the date of the request.
+### Employee Details
+* **Full Name**: Your first and last name.
+* **Employee ID Number**: Your employee ID, so the request can be matched to your personnel record.
+* **Email Address**: Your company email for notifications.
+* **Phone Number**: A contact number for follow-up.
+* **Department**: The department you work in.
+* **Job Title**: Your position.
+* **Manager/Supervisor Name**: The manager who will approve your request.
+* **Manager Email**: Your manager's email, used to route the approval.
+* **Hire Date**: The date you joined the company.
+* **Employment Status**: Whether you are full-time, part-time, contract, or temporary.
+
+### Card Request
+* **Request Type**: Whether you need a New Card, Replacement Card, Limit Increase, or Additional Card.
+* **Type of Card Requested**: The card level or program you need, from a Standard Corporate Card to a Purchasing Card (P-Card) or Travel Card.
+* **Business Justification**: A short explanation of why you need a corporate card and how you will use it.
+* **Expected Monthly Spend**: Your best estimate of monthly charges, which helps finance size the account.
+* **Requested Credit Limit**: The limit you are asking for, in dollars.
+* **Primary Use of Card**: Select all the main ways you will use the card, such as travel, client entertainment, office supplies, or software subscriptions.
+* **Expense Categories You Will Use**: Optional. Select the spending categories you expect, such as airfare, hotel, or meals.
+* **Have you had a corporate card before?**: Whether this is your first card or you held one with this company or a previous employer.
+* **If yes, were there any issues with previous card?**: Describe any problems such as lost cards, disputes, or outstanding balances.
+* **How should the card be delivered?**: Choose whether the card is mailed to your home or office, or picked up from HR or finance.
+* **Home Address (if mailing to home)**: Your street, city, state, and ZIP only if the card should be mailed home.
+* **Name as it should appear on card**: Enter the name exactly as it should be printed on the card.
+
+### Cardholder Agreement
+Read each statement and choose your answer. The request cannot be approved unless the required acknowledgments are confirmed.
+* **I have read and understand the corporate card policy**: Confirms you have reviewed the policy.
+* **I understand the card is for business use only**: Confirms the card will not be used for personal purchases.
+* **I agree to submit expense reports within required timeframe**: Confirms you will file expense reports on schedule.
+* **I agree to retain all receipts and documentation**: Confirms you will keep receipts and records.
+* **I agree to keep the card secure and report loss immediately**: Confirms you will report a lost or stolen card right away.
+* **I understand that misuse may result in disciplinary action**: Confirms you understand the consequences of misuse.
+
+### Manager Approval (completed by your manager)
+* **Manager Approval**: Your manager records Pending, Approved, or Denied.
+* **Manager Approval Date**: The date the manager reviewed the request.
+* **Manager Comments**: Any notes your manager adds.
+
+### Finance Review (completed by finance)
+* **Finance Approval**: The finance team records Pending, Approved, or Denied.
+* **Card Issued Date**: The date the card account was opened and the card issued.
+* **Card Last Four Digits**: The last four digits of the card number, for records. You do not need to enter this as an employee.
+
+### Submission
+* **Employee Signature**: Your electronic signature confirming the request is accurate.
+* **Request Date**: Today's date.
+
+## Before publishing
+- Card issuance is decided by finance and is subject to company policy and credit review; this form captures a request and does not guarantee that a card will be issued.
+- Link or attach the current corporate card policy so the cardholder acknowledgments in this form are grounded in a policy employees can actually review.
+- The approval, issued date, and last-four-digits fields are internal; hide them from the public-facing version employees fill out so only HR and finance can see them.
+- Employee IDs, card numbers, and home addresses are sensitive personal data; limit who can view completed responses and store them in line with your organization's data-protection rules. If a legally enforceable signature is required, check that a typed name in a text field meets your policy or use a proper e-signature tool.

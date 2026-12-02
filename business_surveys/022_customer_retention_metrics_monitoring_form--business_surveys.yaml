@@ -1,103 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: customer_retention_metrics_monitoring_form
+    title: Customer Retention Metrics Monitoring Form
     pages:
     - id: 1
       name: customer_retention_rates
-      label: Customer Retention Rates
-      hint: null
+      label: Customer Retention Rate
+      hint: Percentage of customers retained this period (0-100)
       type: number
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_satisfaction
-      label: Customer Satisfaction
-      hint: null
+      label: Overall Customer Satisfaction
+      hint: The dominant satisfaction level among your customers this period
       type: select_one
       options:
-      - Very Satisfied
-      - Somewhat Satisfied
-      - Somewhat Dissatisfied
-      - Very Dissatisfied
+      - Very satisfied
+      - Somewhat satisfied
+      - Neutral
+      - Somewhat dissatisfied
+      - Very dissatisfied
       required: false
     - id: 3
       name: net_promoter_score
       label: Net Promoter Score
-      hint: null
+      hint: NPS from your latest survey, on the standard 0-10 based scale (-100 to 100)
       type: number
       options: []
       required: false
     - id: 4
       name: customer_acquisition_costs
-      label: Customer Acquisition Costs
-      hint: null
+      label: Customer Acquisition Cost
+      hint: Total spend to acquire new customers this period, in your reporting currency
       type: number
       options: []
       required: false
     - id: 5
       name: customer_retention_costs
-      label: Customer Retention Costs
-      hint: null
+      label: Customer Retention Cost
+      hint: Total spend on retention efforts this period (loyalty programs, win-back campaigns)
       type: number
       options: []
       required: false
     - id: 6
       name: customer_satisfaction_costs
-      label: Customer Satisfaction Costs
-      hint: null
+      label: Customer Satisfaction Spend
+      hint: Spend on support and service improvements tied to satisfaction this period
       type: number
       options: []
       required: false
     - id: 7
       name: retention_rates
-      label: Retention Rates
-      hint: null
-      type: note
+      label: Notes on Retention Trends
+      hint: What changed this period and why - product changes, pricing, competitor moves
+      type: text
       options: []
       required: false
     - id: 8
       name: customer_segment
-      label: Customer Segment
-      hint: null
+      label: Customer Segments Tracked
+      hint: Select every segment these metrics cover
       type: select_multiple
       options:
-      - Segment 1
-      - Segment 2
-      - Segment 3
-      required: false
+      - New customers
+      - Repeat customers
+      - VIP or high-value customers
+      - At-risk customers
+      - Lapsed customers
+      required: true
     - id: 9
       name: customer_segment_other
-      label: Customer Segment Other
-      hint: null
+      label: Other Segment
+      hint: If your segment is not listed, name it here
       type: text
       options: []
       required: false
     - id: 10
       name: customer_segment_other_description
-      label: Customer Segment Other Description
-      hint: null
+      label: Reporting Period
+      hint: The time range these metrics cover, such as Q3 2026 or August 2026
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: email
-      label: Email
-      hint: null
+      label: Submitter Email
+      hint: Email of the person submitting these metrics, for follow-up questions
       type: email
       options: []
       required: false
     - id: 12
       name: phone
-      label: Phone
-      hint: null
+      label: Submitter Phone
+      hint: Optional phone number for urgent clarification of unusual figures
       type: text
       options: []
       required: false
     - id: 13
       name: customer_acquisition_channel
-      label: Customer Acquisition Channel
-      hint: null
+      label: Primary Acquisition Channel
+      hint: The channel that brought in the most new customers this period
       type: select_one
       options:
       - Online
@@ -108,22 +111,22 @@ inputSchema:
       required: false
     - id: 14
       name: customer_referral_source
-      label: Customer Referral Source
-      hint: null
+      label: Main Referral Source
+      hint: If referrals led, name the main source - partner, program, or campaign
       type: text
       options: []
       required: false
     - id: 15
       name: customer_referral_source_description
-      label: Customer Referral Source Description
-      hint: null
+      label: Main Reason Customers Left
+      hint: The most common cancellation or churn reason reported this period
       type: text
       options: []
       required: false
     - id: 16
       name: customer_retention_metrics_monitoring_form_16
-      label: Additional Metric
-      hint: null
+      label: Customer Churn Rate
+      hint: Percentage of customers lost this period (0-100)
       type: number
       options: []
       required: false

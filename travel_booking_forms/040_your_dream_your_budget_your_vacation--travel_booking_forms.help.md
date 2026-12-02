@@ -1,28 +1,26 @@
-> # Your Dream. Your Budget. Your Vacation - Help Guide
+# Dream Vacation Budget and Booking Request Form - Help Guide
+
 ## Purpose
-This form is designed to collect information about users' travel plans, including their dream destination, travel dates, and contact details.
+This form collects a travel inquiry so an agent can propose options that fit your destination, dates, and budget. It is completed by travelers planning a vacation and captures trip details, party size, and contact information for follow-up. The submission is a request for a quote, not a confirmed reservation.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the destination city where you want to travel to.
-2. Select the checkin and checkout dates for your trip.
-3. Choose the flight class you prefer (economy, business, or first class).
-4. If you have a travel agent, enter their name or contact information.
-5. Enter your client email address for communication purposes.
-6. Optional: Enter your client phone number for added contact information.
+## How to Complete This Form
+1. Enter your name, email, and optional phone so the agent can respond with proposals.
+2. Specify your destination city, approximate total budget if you have one, and check-in and check-out dates.
+3. Select the number of travelers, your flight class preference, and accommodation type.
+4. Add any special requests such as dream experiences or accessibility needs, then submit.
 
 ## Field-by-Field Explanation
+* **Traveler Name** (`traveler_name`, required): Lead traveler for the itinerary.
+* **Email Address** (`traveler_email`, required): Where to send options.
+* **Phone Number** (`traveler_phone`, optional): For urgent follow-up.
+* **Destination City** (`destination_city`, required): Desired city or region.
+* **Approximate Budget** (`travel_budget`, optional): Total you hope to spend; helps tailor options.
+* **Check-in Date** (`checkin_date`, required): Planned arrival.
+* **Check-out Date** (`checkout_date`, required): Planned departure; must be after check-in.
+* **Number of Travelers** (`traveler_count`, required): Size of your party.
+* **Flight Class Preference** (`flight_class`, optional): Cabin preference or no flight needed.
+* **Accommodation Preference** (`accommodation_type`, optional): Type of lodging you prefer.
+* **Special Requests or Interests** (`special_requests`, optional): Experiences, needs, or must-haves.
 
-* **Dream Budget** (`dream_budget_vacation`): This field is optional and should not be confused with the **Destination City** field. If you have a specific budget in mind for your trip, please enter it here.
-* **Destination City** (`destination_city`): Enter the city you want to travel to. For example, "New York City" or "Paris".
-* **Checkin Date** (`checkin_date`): Enter the date you want to arrive at your destination. Please use the format "YYYY-MM-DD" (e.g., "2024-02-20").
-* **Checkout Date** (`checkout_date`): Enter the date you want to leave your destination. Please use the format "YYYY-MM-DD" (e.g., "2024-02-27").
-* **Flight Class** (`flight_class`): Select the class of service you prefer for your flight. Choose from "economy", "business", or "first".
-* **Travel Agent** (`travel_agent`): If you have a travel agent assisting you, enter their name or contact information here.
-* **Client Email** (`client_email`): Enter your email address for communication purposes.
-* **Client Phone** (`client_phone`): Optional: Enter your phone number for added contact information.
-
-## Tips
-* Make sure to enter the correct dates for your trip, as this will help us provide you with accurate travel information.
-* If you're unsure about any of the fields, feel free to reach out to us for assistance.
+## Before Publishing
+A submission is an inquiry, not a booking — state that confirmation, pricing, and availability are provided separately and that prices may change until booked. Before publishing, set your currency and budget guidance, verify that check-out is enforced to be after check-in, and add links to cancellation and payment terms. Do not collect passport numbers or payment card data on this form; handle those through your secure booking system only. Keep date formats consistent and update destination examples to match the markets you serve.

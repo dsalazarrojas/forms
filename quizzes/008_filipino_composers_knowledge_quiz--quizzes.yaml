@@ -12,95 +12,96 @@
 inputSchema:
   type: object
   properties:
-    title: filipino_composers_knowledge_quiz
+    title: Filipino Composers Knowledge Quiz
     pages:
     - id: 1
-      name: composer
-      label: composer
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter your name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: era
-      label: era
-      hint: null
+      name: grade
+      label: Grade or Class
+      hint: Your grade level or class, if your teacher asked you to include it.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: q1_father_kundiman
+      label: Which Filipino composer is known as the "Father of Kundiman"?
+      hint: Choose the composer most associated with the traditional Filipino love song, the kundiman.
       type: select_one
       options:
-      - 19th
-      - 20th
-      - 21st
-      required: false
-    - id: 3
-      name: instrument
-      label: instrument
-      hint: null
-      type: select_multiple
-      options:
-      - guitar
-      - keyboard
-      - violin
-      required: false
+      - Francisco Santiago
+      - Nicanor Abelardo
+      - Lucio San Pedro
+      - Ryan Cayabyab
+      required: true
     - id: 4
-      name: genre
-      label: genre
-      hint: null
-      type: select_multiple
+      name: q2_sa_ugoy
+      label: Which composer wrote the lullaby "Sa Ugoy ng Duyan"?
+      hint: This beloved lullaby is often sung at Filipino family gatherings.
+      type: select_one
       options:
-      - classical
-      - folk
-      - pop
-      required: false
+      - Lucio San Pedro
+      - Levi Celerio
+      - Nicanor Abelardo
+      - Felipe Padilla de Leon
+      required: true
     - id: 5
-      name: score
-      label: score
-      hint: null
-      type: select_multiple
+      name: q3_mutya_pasig
+      label: '"Mutya ng Pasig" is a famous kundiman by which composer?'
+      hint: The song celebrates the beauty of the Pasig River.
+      type: select_one
       options:
-      - high
-      - low
-      - medium
-      - not sure
-      required: false
+      - Nicanor Abelardo
+      - Ernani Cuenco
+      - Jose Maceda
+      - Ryan Cayabyab
+      required: true
     - id: 6
-      name: year
-      label: year
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: q4_payapang
+      label: Who composed the peaceful hymn "Payapang Daigdig"?
+      hint: This patriotic hymn about a world at peace is a school favorite.
+      type: select_one
+      options:
+      - Felipe Padilla de Leon
+      - Lucio San Pedro
+      - Antonio Molina
+      - Constancio de Guzman
+      required: true
     - id: 7
-      name: composer_bio
-      label: composer bio
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q5_kay_ganda
+      label: Which contemporary Filipino composer wrote "Kay Ganda ng Ating Musika"?
+      hint: The song title translates to "How Beautiful Our Music Is."
+      type: select_one
+      options:
+      - Ryan Cayabyab
+      - Levi Celerio
+      - Nicanor Abelardo
+      - Francisco Santiago
+      required: true
     - id: 8
-      name: music_piece
-      label: music piece
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q6_levi_celerio
+      label: What is Levi Celerio best known as?
+      hint: He wrote the words to many famous Filipino songs, including "Sa Ugoy ng Duyan."
+      type: select_one
+      options:
+      - Lyricist
+      - Composer of symphonies
+      - Opera singer
+      - Orchestra conductor
+      required: true
     - id: 9
-      name: quiz_type
-      label: quiz type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: composer
-      label: composer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: music_era
-      label: music era
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q7_ethnomusicologist
+      label: Which Filipino composer was a pioneering ethnomusicologist and modernist?
+      hint: He combined traditional Filipino instruments with contemporary classical music.
+      type: select_one
+      options:
+      - Jose Maceda
+      - Ernani Cuenco
+      - Nicanor Abelardo
+      - Felipe Padilla de Leon
+      required: true

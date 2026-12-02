@@ -1,34 +1,32 @@
-# open_source_basics_quiz - Help Guide
+# Open Source Basics Quiz - Help Guide
+
 ## Purpose
-The open_source_basics_quiz form is designed to test users' knowledge about open-source basics.
+
+This quiz tests a participant's understanding of fundamental open source concepts, such as licenses, version control, and how communities contribute to projects. It is meant for learners, workshop attendees, or anyone preparing for a course or interview that touches open source topics. The form collects an optional name and experience level, ten multiple-choice questions, and optional feedback. If it is embedded on a training page, the responses help instructors gauge what to review next.
 
 ## How To Complete This Form
-To complete this form, simply answer the questions and select the corresponding options for each field. The form is divided into multiple pages with various fields to ensure a comprehensive understanding of the topic.
+
+1. Enter your name and experience level if you want to, or leave them blank to stay anonymous.
+2. Answer each multiple-choice question by choosing the option you believe is correct.
+3. Every question must have an answer before you can submit.
+4. Add optional feedback at the end if you have any comments, then submit.
 
 ## Field-by-Field Explanation
 
-* **Open Source Basics Quiz Form** (1) (`open_source_basics_quiz_form`, text, required/optional): Enter your answer or response to the first question.
-* **Category** (2) (`open_source_basics_quiz_category`, select_one, required/optional): Select the category that best matches your answer or response.
-* **Description** (3) (`open_source_basics_quiz_description`, text, required/optional): Provide a brief description of your answer or response.
-* **Category** (4) (`open_source_basics_quiz_category_2`, select_one, required/optional): Select the category that best matches your answer or response.
-* **Email** (5) (`open_source_basics_quiz_email`, email, required/optional): Enter your email address.
-* **Phone** (6) (`open_source_basics_quiz_phone`, text, required/optional): Enter your phone number.
-* **Date** (7) (`open_source_basics_quiz_date`, date, required/optional): Select the date of the event.
-* **Time** (8) (`open_source_basics_quiz_time`, time, required/optional): Select the time of the event.
-* **Note** (9) (`open_source_basics_quiz_note`, note, required/optional): Add any additional notes or comments.
-* **Submit** (10) (`open_source_basics_quiz_submit`, select_one, required/optional): Select the submit option.
-* **Email** (11) (`open_source_basics_quiz_email_2`, select_multiple, required/optional): Select the email option.
-* **Phone** (12) (`open_source_basics_quiz_phone_2`, select_multiple, required/optional): Select the phone option.
-* **Note** (13) (`open_source_basics_quiz_note_2`, note, required/optional): Add any additional notes or comments.
-* **Date** (14) (`open_source_basics_quiz_date_2`, date, required/optional): Select the date of the event.
-* **Time** (15) (`open_source_basics_quiz_time_2`, time, required/optional): Select the time of the event.
-* **Submit** (16) (`open_source_basics_quiz_submit_2`, select_one, required/optional): Select the submit option.
-* **Category** (17) (`open_source_basics_quiz_category_3`, select_one, required/optional): Select the category that best matches your answer or response.
-* **Category** (18) (`open_source_basics_quiz_category_4`, select_one, required/optional): Select the category that best matches your answer or response.
-* **Email** (19) (`open_source_basics_quiz_email_3`, select_multiple, required/optional): Select the email option.
-* **Phone** (20) (`open_source_basics_quiz_phone_3`, select_multiple, required/optional): Select the phone option.
-* **Note** (21) (`open_source_basics_quiz_note_3`, note, required/optional): Add any additional notes or comments.
-* **Date** (22) (`open_source_basics_quiz_date_3`, date, required/optional): Select the date of the event.
-* **Time** (23) (`open_source_basics_quiz_time_3`, time, required/optional): Select the time of the event.
-* **Submit** (24) (`open_source_basics_quiz_submit_3`, select_one, required/optional): Select the submit option.
-* **Category** (25) (`open_source_basics_quiz_category_4`, select_one, required/optional): Select the category that best matches your answer or response.
+* **Your Name**: Optional; who is taking the quiz.
+* **Your Experience Level**: Optional; how familiar the participant already is with open source.
+* **What does "open source" mean?**: Tests the basic definition of open source software.
+* **Which license requires modified versions to be released under the same license?**: Tests knowledge of copyleft licensing (GPL).
+* **What does the abbreviation "OSI" stand for?**: Tests knowledge of the Open Source Initiative.
+* **Which of the following is a version control tool commonly used in open source projects?**: Tests recognition of common tooling (Git).
+* **What is a pull request?**: Tests knowledge of the contribution workflow.
+* **What does a "copyleft" license do?**: Tests the practical effect of copyleft licensing.
+* **Which statement best describes a "fork" of an open source project?**: Tests understanding of community-driven project copies.
+* **What is a common benefit of open source software?**: Tests understanding of the value of community review.
+* **Which of these is an example of a permissive open source license?**: Tests the difference between permissive and copyleft licenses.
+* **What is a repository (or "repo")?**: Tests basic vocabulary used in open source projects.
+* **Any Feedback or Comments**: Optional; comments on the quiz or a request for a follow-up topic.
+
+## Before Publishing
+
+Before sharing this quiz, review the answer choices against a current open source reference, since license rules and community practices can change over time. Make sure the correct answers are the ones you intend to teach, and consider adding an explanatory result or answer key if the quiz is used for grading rather than self-assessment. If you collect names or email addresses with responses, treat them as personal data and store them securely. The quiz tests general open source knowledge only; it does not provide legal advice about licenses, and it should not be used to make decisions about a specific project's licensing without a license specialist.

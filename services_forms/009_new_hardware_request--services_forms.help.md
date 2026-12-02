@@ -1,31 +1,33 @@
-# New Hardware Request - Help Guide
+# New Hardware Request — Help Guide
+
 ## Purpose
-This form is used to request new hardware for various purposes.
+
+This form lets employees request new or replacement hardware, such as laptops, monitors, headsets, or docking stations, through their IT or facilities team. It captures who needs the equipment, what they need, why, and where it should go, so the request can be reviewed, approved, ordered, and delivered without a string of back-and-forth emails. It is a request for review, not a guarantee that the item will be provided.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1.  Provide your user details in the "User Details" fields. This includes information that helps us know who the hardware is for.
-2.  Select the specific parts that are damaged and need replacement. Please choose the parts that are out of order.
-3.  Select the new parts you need.
-4.  Add any additional notes about the request if you have any specific requirements.
-5.  Provide your contact information by entering your email address or phone number.
-6.  Choose the tool to be assigned to the user, if applicable.
-7.  Finally, submit your request by clicking the "Submit" button.
+1. Enter your name, work email, and department so the request can be routed correctly.
+2. Select the hardware type and add a preferred model if you have one.
+3. State the reason for the request and the delivery location.
+4. Add the asset tag, cost center, and urgency if they apply, then submit.
 
 ## Field-by-Field Explanation
 
-* **User Details**: This field is used to enter the name and other relevant details of the user who needs the new hardware.
-* **Damaged Parts**: Select the parts that are currently damaged or not working properly. Please choose one or more of the following options: "damaged part 1", "damaged part 2", or "damaged part 3".
-* **New Parts**: Choose the new parts you need for replacement. Select one or more of the following options: "new part 1", "new part 2", or "new part 3".
-* **Notes**: If you have any additional information or specific requirements for the new hardware, enter them in the "Notes" field.
-* **Email**: This field is used to enter the email address of the user who needs the new hardware.
-* **Phone**: Enter the phone number of the user who needs the new hardware.
-* **Assigned Tool**: This field is used to assign a tool to the user. Please select one of the following options: "chatjimmy" or "chat jimmy 123".
-*   **Assigned Tool**: This is a duplicate field, please select one of the following options: "chatjimmy" or "chat jimmy 123".
-*   **Submit**: This is the button to submit your request. Please make sure you have filled out all the required fields before clicking the submit button.
+* **Full Name** — The person making the request, usually the end user of the hardware.
+* **Work Email Address** — Where confirmation and follow-up questions are sent.
+* **Department or Team** — Used to route the request and confirm budget.
+* **Hardware Being Requested** — The category of equipment you need, such as a laptop or docking station.
+* **Preferred Model (Optional)** — A specific make or model, if your organization allows you to choose.
+* **Reason for Request** — New hire setup, replacement of faulty equipment, upgrade, additional equipment, temporary loan, or other.
+* **Asset Tag or Serial Number** — The tag of the equipment being replaced, so IT can retire or reuse it.
+* **Delivery Location** — Where the hardware should be delivered, such as an office, desk, or building address.
+* **Cost Center or Budget Code** — The budget to charge, if your process requires one.
+* **How Urgent Is This Request?** — Standard, urgent, or critical, so urgent needs are not buried.
+* **Additional Notes** — Setup requirements, timing constraints, or anything else that helps fulfill the request.
 
-## Tips
-*   Please make sure to fill out all required fields before submitting your request.
-*   If you have any questions or concerns, do not hesitate to contact us.
-*   Our team will review and process your request as soon as possible.
+## Before publishing
+
+- Confirm your approval and budget workflow before sending this link: who reviews requests, who approves spending, and whether a cost center is mandatory.
+- Do not promise delivery timelines on the form. Hardware can be subject to procurement lead times and stock availability, so say what happens after submission instead.
+- Agree on how urgent requests are triaged so 'Critical' means the same thing to everyone and is not overused.
+- Decide how asset tags and replacement returns are handled so faulty equipment actually comes back when a replacement is issued.

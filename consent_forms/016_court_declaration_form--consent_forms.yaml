@@ -1,66 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: court-declaration-form
+    title: Sworn Declaration For Court Filing
     pages:
     - id: 1
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
+      name: case_caption
+      label: Case Name And Number
+      hint: Exactly as it appears on your court papers, e.g. Smith v. Jones, No. 24-CV-0123.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: court_name
+      label: Court Name
+      hint: The court where the case is pending.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: user_name
-      label: User Name
-      hint: null
+      name: declarant_name
+      label: Declarant Full Name
+      hint: Your full legal name as the person making this declaration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: user_email
-      label: User Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: category
-      label: Category
-      hint: null
+      name: declarant_capacity
+      label: Declarant Capacity
+      hint: Your role in relation to the case.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Party to the case
+      - Fact witness
+      - Parent or guardian of a party
+      - Custodian of records
+      - Other (explain in the statement)
+      required: true
+    - id: 5
+      name: declaration_subject
+      label: Subject Of Declaration
+      hint: One line summarizing what this declaration supports, e.g. opposition to motion.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: statement_of_facts
+      label: Statement Of Facts
+      hint: Your firsthand account, in order and dated where possible. State only what you personally know.
+      type: text
+      options: []
       required: true
     - id: 7
-      name: subcategory
-      label: Subcategory
-      hint: null
+      name: exhibits_reference
+      label: Exhibits Referred To
+      hint: List any attached documents by letter, e.g. Exhibit A — January invoice.
       type: text
       options: []
       required: false
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: interpreter_used
+      label: Interpreter Assistance
+      hint: Whether someone helped translate or transcribe your statement.
+      type: select_one
+      options:
+      - I prepared this statement myself
+      - An interpreter or helper assisted me
+      required: false
+    - id: 9
+      name: truthfulness_acknowledgment
+      label: Truthfulness Acknowledgment
+      hint: Check only after reading your statement in full.
+      type: select_one
+      options:
+      - I declare that the foregoing is true and correct
+      - I need to revise my statement first
+      required: true
+    - id: 10
+      name: signer_name
+      label: Signature Of Declarant
+      hint: Type your full legal name to sign.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: signature_date
+      label: Date Signed
+      hint: Date you completed the acknowledgment above.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: preparer_contact_email
+      label: Contact Email
+      hint: Email for filing confirmations or questions from the clerk or counsel.
+      type: email
       options: []
       required: false

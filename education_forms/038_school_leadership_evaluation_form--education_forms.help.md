@@ -1,153 +1,22 @@
-# School Leadership Evaluation Form - Help Guide
+# School Leadership Evaluation Form
 
 ## Purpose
-The School Leadership Evaluation Form is designed to assess the effectiveness of school leadership in various aspects, including overall environment, communication, and collaboration. This form will help school administrators evaluate their performance and identify areas for improvement.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form collects structured feedback from staff about a school leader's performance so the school can plan growth and improvement. Teachers, administrators, and support staff rate the leader on communication, decision making, problem solving, strategic planning, collaboration, adaptability, conflict resolution, and time management, and can add comments and suggestions. The results support performance reviews and professional development planning.
 
-1. For each field, read the question carefully and select the best answer based on your experience and observations.
-2. Answer the questions honestly and to the best of your ability.
-3. Make sure to review your answers carefully before submitting the form.
+## Field Guide
 
-## Field-by-Field Explanation
-### 1. School Rating (<name>schoo_rating, <type>number, <required>false>)
-Rate the overall performance of the school.
+- **Your Role** — select the role that best describes you (Teacher, School Administrator, Support Staff, or Other Staff). Required.
+- **Leader Being Evaluated** — enter the name and role of the leader you are evaluating. Required.
+- **Overall Leadership Effectiveness** — rate the leader's overall performance.
+- **Communication, Decision Making, Problem Solving, Strategic Planning, Collaboration, Adaptability, Conflict Resolution, Time Management** — rate the leader on each skill using the five-point scale (Excellent, Good, Fair, Poor, Very Poor). Required.
+- **Comments** — optional; add anything that supports your ratings.
+- **Suggestions for Improvement** — optional; suggest specific actions the leader could take.
+- **Submission Date** — the date you are submitting the evaluation. Required.
 
-### 2. Leader Performance (<name>leader_performance, <type>select_one, <required>false)
-Do you think the school leader's performance is:
+## Before Publishing
 
-* Yes
-* No
-
-### 3. Overall Environment (<name>overall_environment, <type>select_multiple, <required>false)
-What is the overall environment of the school? (Multiple selection)
-
-* Yes
-* No
-
-### 4. Communication Skills (<name>communication_skills, <type>select_multiple, <required>false)
-What are the school leader's communication skills? (Multiple selection)
-
-* Yes
-* No
-
-### 5. Problem Solving (<name>problem_solving, <type>select_multiple, <required>false)
-What are the school leader's problem-solving skills? (Multiple selection)
-
-* Yes
-* No
-
-### 6. Decision Making (<name>decision_making, <type>select_multiple, <required>false)
-What are the school leader's decision-making skills? (Multiple selection)
-
-* Yes
-* No
-
-### 7. Leadership Development (<name>leadership_development, <type>select_one, <required>false)
-Do you think the school leader's development is:
-
-* Yes
-* No
-
-### 8. Strategic Planning (<name>strategic_planning, <type>select_multiple, <required>false)
-How do you rate the school leader's strategic planning? (Multiple selection)
-
-* Good
-* Fair
-
-### 9. Leadership Skills (<name>leadership_skills, <type>select_multiple, <required>false)
-What are the school leader's leadership skills? (Multiple selection)
-
-* Yes
-* No
-
-### 10. Collaboration (<name>collaboration, <type>select_one, <required>false)
-Do you think the school leader's collaboration is:
-
-* Yes
-* No
-
-### 11. Adaptability (<name>adaptability, <type>select_multiple, <required>false)
-What is the school leader's adaptability? (Multiple selection)
-
-* Yes
-* No
-
-### 12. Problem Solving 2 (<name>problem_solving, <type>select_multiple, <required>false)
-What are the school leader's problem-solving skills? (Multiple selection)
-
-* Yes
-* No
-
-### 13. Communication (<name>communication, <type>select_multiple, <required>false)
-How do you rate the school leader's communication? (Multiple selection)
-
-* Yes
-* No
-
-### 14. Time Management (<name>time_management, <type>select_multiple, <required>false)
-How do you rate the school leader's time management? (Multiple selection)
-
-* Yes
-* No
-
-### 15. Conflict Resolution (<name>conflict_resolution, <type>select_multiple, <required>false)
-How do you rate the school leader's conflict resolution? (Multiple selection)
-
-* Yes
-* No
-
-### 16. Goals (<name>goals, <type>select_multiple, <required>false)
-What are the school leader's goals? (Multiple selection)
-
-* Yes
-* No
-
-### 17. Feedback (<name>feedback, <type>text, <required>false)
-Please provide any feedback on the school leader's performance.
-
-### 18. Comments (<name>comments, <type>text, <required>false)
-Please provide any additional comments on the school leader's performance.
-
-### 19. Principal (<name>principal, <type>select_one, <required>false)
-Do you think the school principal's performance is:
-
-* Yes
-* No
-
-### 20. Vice Principal (<name>vice_principal, <type>select_one, <required>false)
-Do you think the vice principal's performance is:
-
-* Yes
-* No
-
-### 21. Teachers (<name>teacher, <type>select_multiple, <required>false)
-How do you rate the performance of the teachers? (Multiple selection)
-
-* Yes
-* No
-
-### 22. Teachers 2 (<name>teacher, <type>select_multiple, <required>false)
-How do you rate the performance of the teachers? (Multiple selection)
-
-* Yes
-* No
-
-### 23. School Admins (<name>school_admin, <type>select_multiple, <required>false)
-How do you rate the performance of the school admins? (Multiple selection)
-
-* Yes
-* No
-
-### 24. Other Staff (<name>other_staff, <type>select_multiple, <required>false)
-How do you rate the performance of the other staff? (Multiple selection)
-
-* Yes
-* No
-
-## Tips
-
-* Be honest and accurate in your answers.
-* Make sure to review your answers carefully before submitting the form.
-* If you're unsure about any question, please provide a clear explanation or ask for clarification.
+- Decide whether evaluations are anonymous; if so, do not ask for the evaluator's name and make sure your survey tool does not log identifiable metadata.
+- Tell staff who will see the results and how they will be used, so the feedback is candid but constructive.
+- Review any staff or union policies that govern how leadership evaluations are conducted before circulating the form.
+- Agree on how the ratings will be scored and reported; a fair, low, or very poor rating should not be presented as a standalone performance verdict without context.

@@ -1,137 +1,183 @@
 inputSchema:
   type: object
   properties:
-    title: monthly_vehicle_inspection_form
+    title: Monthly Vehicle Inspection Checklist
     pages:
     - id: 1
-      name: vehicle_details
-      label: Vehicle Details
-      hint: null
+      name: inspection_date
+      label: Inspection date
+      hint: "The day you walked around the vehicle."
+      type: date
+      options: []
+      required: true
+    - id: 2
+      name: inspector_name
+      label: Inspector name
+      hint: "Who performed the inspection, so questions about a result go to the right person."
       type: text
       options: []
-      required: false
-    - id: 2
-      name: vehicle_status
-      label: Vehicle Status
-      hint: null
-      type: select_one
-      options:
-      - active
-      - inactive
       required: true
     - id: 3
-      name: owner_name
-      label: Owner Name
-      hint: null
+      name: vehicle_make_model
+      label: Vehicle make and model
+      hint: "As shown on the registration."
       type: text
       options: []
       required: true
     - id: 4
-      name: make_model_year
-      label: Make Model Year
-      hint: null
-      type: text
+      name: vehicle_year
+      label: Vehicle year
+      hint: "Model year of the vehicle inspected."
+      type: number
       options: []
       required: true
     - id: 5
-      name: vin_number
-      label: VIN Number
-      hint: null
+      name: license_plate_number
+      label: License plate number
+      hint: "Ties this record to the exact vehicle in a fleet."
       type: text
       options: []
       required: true
     - id: 6
-      name: vehicle_license_number
-      label: Vehicle License Number
-      hint: null
-      type: text
+      name: odometer_reading
+      label: Odometer reading
+      hint: "Current mileage, which puts every finding into usage context."
+      type: number
       options: []
       required: true
     - id: 7
-      name: vehicle_color
-      label: Vehicle Color
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: lights_and_signals
+      label: Lights and signals
+      hint: "Headlights, brake lights, turn signals, and hazard lights all working."
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not applicable
+      required: true
     - id: 8
-      name: vehicle_year
-      label: Vehicle Year
-      hint: null
-      type: number
-      options: []
+      name: tire_condition_pressure
+      label: Tire condition and pressure
+      hint: "Tread depth, even wear, and pressures matching the door-jamb sticker."
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not applicable
       required: true
     - id: 9
-      name: vehicle_mileage
-      label: Vehicle Mileage
-      hint: null
-      type: number
-      options: []
+      name: brake_function
+      label: Brake function
+      hint: "Firm pedal, no grinding or pulling during a low-speed stop."
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not applicable
       required: true
     - id: 10
-      name: vehicle_condition
-      label: Vehicle Condition
-      hint: null
-      type: select_multiple
+      name: fluid_levels
+      label: Fluid levels
+      hint: "Oil, coolant, brake fluid, and washer fluid at proper levels with no visible leaks under the vehicle."
+      type: select_one
       options:
-      - excellent
-      - good
-      - fair
-      - poor
-      required: false
+      - Pass
+      - Fail
+      - Not applicable
+      required: true
     - id: 11
-      name: vehicle_notes
-      label: Vehicle Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: wipers_and_washers
+      label: Wipers and washers
+      hint: "Blades clear the glass without streaking and sprayers aim correctly."
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not applicable
+      required: true
     - id: 12
-      name: vehicle_photo
-      label: Vehicle Photo
-      hint: null
-      type: text
-      options: []
+      name: horn_check
+      label: Horn
+      hint: "Sounds immediately and clearly."
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not applicable
       required: true
     - id: 13
-      name: vehicle_video
-      label: Vehicle Video
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: battery_condition
+      label: Battery condition
+      hint: "Terminals clean and tight; no slow cranking on start-up."
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not applicable
+      required: true
     - id: 14
-      name: vehicle_audio
-      label: Vehicle Audio
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: belts_hoses
+      label: Belts and hoses
+      hint: "No cracks, fraying, or soft spots you can see or pinch."
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not applicable
+      required: true
     - id: 15
-      name: vehicle_status_date
-      label: Vehicle Status Date
-      hint: null
-      type: date
-      options: []
+      name: seatbelts_check
+      label: Seatbelts
+      hint: "Every belt latches, retracts, and locks as designed."
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not applicable
       required: true
     - id: 16
-      name: vehicle_status_time
-      label: Vehicle Status Time
-      hint: null
-      type: time
-      options: []
-      required: true
+      name: emergency_equipment_present
+      label: Emergency equipment present
+      hint: "Spare tire inflated, jack and tools present, plus whatever your policy requires."
+      type: select_one
+      options:
+      - Complete
+      - Missing items — noted below
+      required: false
     - id: 17
-      name: vehicle_inspector
-      label: Vehicle Inspector
-      hint: null
-      type: text
-      options: []
+      name: defects_found
+      label: Defects found
+      hint: "Everything you noticed during the walk-around; tick none found if the vehicle is clean."
+      type: select_multiple
+      options:
+      - None found
+      - Body damage
+      - Fluid leak
+      - Warning light on
+      - Unusual noise
+      - Other
       required: true
     - id: 18
-      name: vehicle_inspector_name
-      label: Vehicle Inspector Name
-      hint: null
+      name: defect_details
+      label: Defect details
+      hint: "For each defect: location on the vehicle, severity, and when you first noticed it."
+      type: text
+      options: []
+      required: false
+    - id: 19
+      name: overall_status
+      label: Overall status
+      hint: "Whether the vehicle can stay in service for the coming month."
+      type: select_one
+      options:
+      - Safe to drive
+      - Needs attention before next use
+      - Out of service until repaired
+      required: true
+    - id: 20
+      name: follow_up_notes
+      label: Follow-up notes
+      hint: "Repairs to schedule, parts to order, or a re-check date."
       type: text
       options: []
       required: false

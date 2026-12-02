@@ -1,72 +1,76 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: Friday Night @ Da' Hills
+    title: Friday Night at Da Hills Event RSVP
     pages:
     - id: 1
-      name: title
-      label: Title
-      hint: null
+      name: guest_name
+      label: Full Name
+      hint: Enter your full name as it should appear on the guest list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: text
+      name: guest_email
+      label: Email Address
+      hint: We will send your RSVP confirmation and event updates to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: guest_phone
+      label: Phone Number
+      hint: Optional — for day-of-event contact if needed.
       type: text
       options: []
       required: false
     - id: 4
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
+      name: number_of_guests
+      label: Number of Guests
+      hint: Include yourself. Enter a number from 1 to 6.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: output_file
-      label: Output File
-      hint: null
+      name: guest_names
+      label: Additional Guest Names
+      hint: List the full names of anyone attending with you, separated by commas.
       type: text
       options: []
       required: false
     - id: 6
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: attendance_status
+      label: Will You Be Attending?
+      hint: Let us know if you can make it so we can plan seating and catering.
+      type: select_one
+      options:
+      - Yes, I will be there
+      - No, I cannot attend
+      - Maybe — keep me updated
+      required: true
     - id: 7
-      name: category
-      label: Category
-      hint: null
+      name: dietary_needs
+      label: Dietary Restrictions or Needs
+      hint: Optional — tell us about allergies or dietary preferences we should share with catering.
       type: text
       options: []
       required: false
     - id: 8
-      name: category
-      label: Category
-      hint: null
+      name: how_did_you_hear
+      label: How Did You Hear About This Event?
+      hint: Choose the option that best describes how you learned about Friday Night at Da Hills.
+      type: select_one
+      options:
+      - Social media
+      - Friend or word of mouth
+      - Flyer or poster
+      - Previous Da Hills event
+      - Other
+      required: false
+    - id: 9
+      name: comments
+      label: Comments or Questions
+      hint: Anything else you would like the organizers to know.
       type: text
       options: []
       required: false

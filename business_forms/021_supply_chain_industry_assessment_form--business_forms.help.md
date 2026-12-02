@@ -1,81 +1,29 @@
-# supply_chain_industry_assessment_form - Help Guide
+# Supply Chain Industry Assessment - Help Guide
+
 ## Purpose
-This form is designed to collect general feedback and opinions on the industry as a whole. Please provide your genuine insights and thoughts about your experiences and perceptions in the industry.
+
+This form collects structured feedback from supply chain professionals about industry conditions, challenges, and improvement priorities. It is used by business analysts, consultants, or industry groups to assess trends across sectors such as manufacturing, retail, food, and healthcare. Responses help identify common disruptions, technology gaps, and areas where investment or support is most needed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your company name and contact information (if you choose to provide it) in the corresponding fields.
-2. Answer the assessment questions with your genuine opinions and thoughts about the industry.
-3. Make sure to answer all the questions, but do not feel obligated to answer them in a specific format or length.
-4. Submit the form when you are finished.
+1. Enter your company name, role, and contact email so responses can be attributed and clarified if needed.
+2. Select your primary industry sector and describe the biggest challenge your organization currently faces.
+3. Rate the impact of recent disruptions, your technology adoption level, and your top improvement priority.
+4. Add any additional comments about the industry before submitting.
 
 ## Field-by-Field Explanation
-### Company Name (Company Name)
-* **Company Name**: Enter your company name as it appears on your business card or letterhead.
-*   Type: text
-*   Required: false
 
-*   This field is optional, but we encourage you to provide your company name for reference and verification purposes.
+- **Company Name** (`Company Name`, text, required): Enter the legal or trading name of your organization.
+- **Your Role** (`Your Role`, text, optional): Enter your job title so responses can be understood in context.
+- **Contact Email** (`Contact Email`, email, required): Enter an email where follow-up questions can be sent.
+- **Contact Phone** (`Contact Phone`, text, optional): Provide a phone number if you are willing to be contacted.
+- **Primary Industry Sector** (`Primary Industry Sector`, select_one, optional): Choose the sector that best describes your supply chain.
+- **Biggest Current Supply Chain Challenge** (`Biggest Current Supply Chain Challenge`, text, optional): Describe the most pressing challenge in your own words.
+- **Impact of Recent Disruptions** (`Impact of Recent Disruptions`, select_one, optional): Select the level that best reflects your experience.
+- **Technology Adoption Level** (`Technology Adoption Level`, select_one, optional): Choose the level that best describes your current technology use.
+- **Top Improvement Priority** (`Top Improvement Priority`, select_one, optional): Select the area you plan to prioritize in the next year.
+- **Additional Comments** (`Additional Comments`, text, optional): Share any other observations you would like included.
 
-### Contact Email (Contact Email)
-*   **Contact Email**: Enter your company's email address where you can be reached.
-*   Type: email
-*   Required: false
+## Before Publishing
 
-*   This field is optional, but we encourage you to provide your company's email address for easier communication and follow-up.
-
-### Contact Phone (Contact Phone)
-*   **Contact Phone**: Enter your company's phone number where you can be reached.
-*   Type: text
-*   Required: false
-
-*   This field is optional, but we encourage you to provide your company's phone number for easier communication and follow-up.
-
-### Company Address (Company Address)
-*   **Company Address**: Enter your company's physical address.
-*   Type: text
-*   Required: false
-
-*   This field is optional, but we encourage you to provide your company's address for reference and verification purposes.
-
-### Assessment Question 1 (Assessment Question 1)
-*   **Assessment Question 1**: Provide your genuine opinions and thoughts about the industry.
-*   Type: text
-*   Required: false
-
-*   Please answer this question in a way that is honest and helpful to the industry as a whole.
-
-### Assessment Question 2 (Assessment Question 2)
-*   **Assessment Question 2**: Provide your genuine opinions and thoughts about the industry.
-*   Type: text
-*   Required: false
-
-*   Please answer this question in a way that is honest and helpful to the industry as a whole.
-
-### Assessment Question 3 (Assessment Question 3)
-*   **Assessment Question 3**: Provide your genuine opinions and thoughts about the industry.
-*   Type: text
-*   Required: false
-
-*   Please answer this question in a way that is honest and helpful to the industry as a whole.
-
-### Assessment Question 4 (Assessment Question 4)
-*   **Assessment Question 4**: Provide your genuine opinions and thoughts about the industry.
-*   Type: text
-*   Required: false
-
-*   Please answer this question in a way that is honest and helpful to the industry as a whole.
-
-### Assessment Question 5 (Assessment Question 5)
-*   **Assessment Question 5**: Provide your genuine opinions and thoughts about the industry.
-*   Type: text
-*   Required: false
-
-*   Please answer this question in a way that is honest and helpful to the industry as a whole.
-
-## Tips
-*   Be honest and genuine in your answers.
-*   Provide specific examples or anecdotes to support your opinions.
-*   Keep your answers concise and clear.
-*   Proofread your answers for spelling and grammar errors.
+This form collects opinions and self-reported operational information, not verified performance data. Do not present aggregated results as a statistically representative industry study unless your sampling and methodology support that claim. If you publish findings, anonymize company-level responses unless you have explicit consent to attribute them. Keep collection minimal — only request company details you actually need for follow-up — and store responses under your organization's standard data-retention policy. If the assessment will be shared externally, review it for confidential business information before distribution.

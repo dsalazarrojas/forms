@@ -1,27 +1,29 @@
 # Student Course Evaluation Form - Help Guide
+
 ## Purpose
-The Student Course Evaluation Form is a tool for students to provide feedback on their experience in a course. This form helps instructors and course administrators understand student perspectives and identify areas for improvement.
+Students complete this form at the end of a course to rate their experience and give structured feedback to the instructor and course administrators. It collects the course and instructor name, ratings on overall quality, content, and instruction, and open-ended comments about what worked and what could change. The results help the department understand student perspectives and decide where to adjust future courses.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Please answer the questions according to your experience with the course.
-2. Use the "Select One" fields to choose your level of agreement or satisfaction with each question.
-3. Use the "Select Multiple" fields to choose all that apply from the options provided.
-4. For "Note" fields, provide any additional comments or thoughts you have about the course.
-5. Use the "Date" fields to select the date you completed the course or the dates relevant to your feedback.
-6. Use the "Email" field to provide your email address, if you would like to be contacted for further discussion.
-7. The "Phone" field is for you to provide your phone number, if you would like to be contacted by phone.
-8. If you have any additional thoughts or comments, use the "Text" field.
+1. Enter the course and instructor name, and the date the course ended.
+2. Rate your overall experience, the course content, and the instruction.
+3. Answer the optional questions about workload, materials, and whether you would recommend the course.
+4. Add comments on what you liked most and what could be improved, then submit.
 
 ## Field-by-Field Explanation
 
-* **student_course_evaluation_form_1** (`text`, optional): A field for any additional comments or thoughts you have about the course.
-* **student_course_evaluation_form_2** (`number`, optional): This field is not clearly labeled, but it appears to be meant for numerical ratings or feedback. Please rate your satisfaction with the course.
-* **select_one_student_course_evaluation_form** (`select_one`, optional): Choose your level of agreement or satisfaction with the course.
-* **select_multiple_student_course_evaluation_form** (`select_multiple`, optional): Choose all that apply from the options provided.
-* **date_student_course_evaluation_form_1** (`date`, optional): Select the date you completed the course or the date relevant to your feedback.
-* **date_student_course_evaluation_form_2** (`date`, optional): This field is identical to "date_student_course_evaluation_form_1".
-* **email_student_course_evaluation_form** (`email`, optional): Provide your email address, if you would like to be contacted for further discussion.
-* **phone_student_course_evaluation_form** (`text`, optional): A field for you to provide your phone number, if you would like to be contacted by phone.
-* **text_student_course_evaluation_form** (`text`, optional): A field for any additional thoughts or comments you have about the course.
+* **Course Name** (`course_name`, text, required): The name of the course you are evaluating.
+* **Instructor Name** (`instructor_name`, text, required): The instructor who taught the course.
+* **Course Completion Date** (`completion_date`, date, optional): The date the course ended.
+* **Overall Rating** (`overall_rating`, select_one, required): Your overall experience with the course.
+* **Course Content Rating** (`content_rating`, select_one, required): The quality of the course material and content.
+* **Instructor Rating** (`instructor_rating`, select_one, required): The quality of the instruction you received.
+* **Workload Level** (`workload_rating`, select_one, optional): How the course workload felt.
+* **Were the Course Materials Helpful?** (`materials_helpful`, select_one, optional): Whether the readings and materials helped your learning.
+* **Would You Recommend This Course?** (`would_recommend`, select_one, optional): Whether you would recommend the course to other students.
+* **What Did You Like Most?** (`strengths`, text, optional): What worked well in the course.
+* **What Could Be Improved?** (`improvements`, text, optional): Changes that would improve the course for future students.
+* **Additional Comments** (`additional_comments`, note, optional): Any other feedback about the course.
+* **Email Address** (`contact_email`, email, optional): Your email, only if you are willing to be contacted about your feedback.
+
+## Before Publishing
+This is a student feedback tool, and responses may contain candid criticism of instructors and course content, so decide in advance how you will keep submissions confidential and whether instructors will see raw or anonymized responses. If you collect optional email addresses, confirm that doing so complies with applicable privacy regulations and tell students why you are collecting it. Do not promise that feedback will change grades or course content in specific ways — describe it as input for course improvement.

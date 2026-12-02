@@ -1,50 +1,50 @@
 inputSchema:
   type: object
   properties:
-    title: vin_verification_form
+    title: Vehicle VIN Verification Form
     pages:
     - id: 1
       name: vehicle_information
       label: Vehicle Information
-      hint: null
+      hint: Optional. Add any identifying details about the vehicle (e.g., model, color, plate number).
       type: text
       options: []
       required: false
     - id: 2
       name: vin_entry
-      label: vin_entry
-      hint: null
+      label: VIN Number
+      hint: Enter the 17-digit (or 12-digit) Vehicle Identification Number exactly as it appears on the vehicle or its registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: vin_check
-      label: vin_check
-      hint: null
+      label: VIN Source
+      hint: Select where the VIN was read from.
       type: select_one
       options:
-      - Select
-      - Clear
-      - Check
+      - Registration document
+      - Vehicle placard
+      - Previous inspection record
       required: true
     - id: 4
       name: results
-      label: results
-      hint: null
+      label: Verification Result Notes
+      hint: Optional. Record the outcome of the VIN verification for this vehicle.
       type: note
       options: []
       required: false
     - id: 5
       name: notes
-      label: notes
-      hint: null
+      label: Inspector Notes
+      hint: Optional. Add any notes about the vehicle or the inspection.
       type: text
       options: []
       required: false
     - id: 6
       name: vehicle_type
       label: Vehicle Type
-      hint: null
+      hint: Select the type of vehicle being inspected.
       type: select_one
       options:
       - Car
@@ -53,8 +53,8 @@ inputSchema:
       required: true
     - id: 7
       name: vin_type
-      label: vin_type
-      hint: null
+      label: VIN Type
+      hint: Select the format of the VIN based on the vehicle's documentation.
       type: select_one
       options:
       - 17-digit VIN
@@ -67,39 +67,32 @@ inputSchema:
     - id: 8
       name: vin_length
       label: VIN Length
-      hint: null
+      hint: Confirm whether the VIN is 17 or 12 characters long.
       type: select_one
       options:
-      - '17'
-      - '12'
+      - 17 characters
+      - 12 characters
       required: true
     - id: 9
       name: vehicle_year
       label: Vehicle Year
-      hint: null
+      hint: Optional. Enter the vehicle's model year.
       type: number
       options: []
       required: false
     - id: 10
       name: make
       label: Make
-      hint: null
+      hint: Optional. Enter the vehicle's make (e.g., Ford, Toyota).
       type: text
       options: []
       required: false
     - id: 11
       name: vin_check_result
-      label: vin_check_result
-      hint: null
+      label: VIN Check Result
+      hint: Record whether the VIN passed the verification check.
       type: select_one
       options:
       - Valid
       - Invalid
       required: true
-    - id: 12
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false

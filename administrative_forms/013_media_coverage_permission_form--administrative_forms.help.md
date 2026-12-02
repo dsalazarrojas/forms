@@ -1,32 +1,30 @@
-# media_coverage_permission_form - Help Guide
+# Media Coverage Permission Form — Help Guide
+
 ## Purpose
-This form is designed to collect information and obtain permission from individuals or organizations for media coverage of an event. Media coverage can include photo, video, or audio recordings of events. 
+
+This form lets journalists, photographers, or other media representatives request permission to record an event through photo, video, or audio. It is used by the requester to describe the coverage they plan and by the event organizer or host to review, approve, or set conditions, and it captures event details, media types, intended use, and contact information.
 
 ## How To Complete This Form
 
-1. Fill out the form with the required information.
-2. Select the type of media you want to record and use (photo/video/audio).
-3. Choose how you intend to use the media (e.g. social media, website, press release).
-4. Provide your contact information, including contact name and phone number.
-5. Confirm whether you have received permission from the event organizer or host.
+1. Enter your name and the organization or outlet you represent.
+2. Describe the event, including its name, date, time, and location.
+3. Select which media types you intend to record and explain where and how the media will be used.
+4. Confirm you understand consent requirements, provide your contact details, and submit for the host's decision.
 
 ## Field-by-Field Explanation
 
-* **Media Coverage Permission**: This field is not actually a field to be filled out by the user. It is a header label for the form.
-* **Organization**: This field is for entering the name of the organization seeking permission for media coverage.
-* **Event Date**: Enter the date of the event for which you are seeking permission to record media.
-* **Event Time**: Enter the time of the event for which you are seeking permission to record media.
-* **Event Location**: Enter the location of the event for which you are seeking permission to record media.
-* **Photo/Video/Audio Recording**: Select the type of media you want to record (photo, video, or audio).
-* **Media Usage**: Enter how you plan to use the media recorded (e.g. social media, website, press release).
-* **Consent**: Check all the boxes that apply to indicate that you have received permission from the event organizer or host for each type of media.
-* **Contact Information**: Enter your name and contact information (e.g. email, phone number).
-* **Contact Name**: Enter the name of the contact person.
-* **Contact Phone**: Enter the phone number of the contact person.
+- **Requester Full Name** (Text, Required): The individual responsible for the coverage and for complying with any conditions set.
+- **Organization or Outlet** (Text, Optional): Publication, station, company, or group affiliation, if applicable.
+- **Event Name** (Text, Required): Title or clear description of the event you wish to cover so the host can identify it.
+- **Event Date** (Date, Required): When the event takes place. For multi-day coverage, use the first date and clarify the range in the usage field.
+- **Event Time** (Time, Optional): Start time or coverage window, if known.
+- **Event Location** (Text, Optional): Venue or platform. Be as specific as possible for on-site coordination.
+- **Media Types Requested** (Select Multiple, Required): Photo, Video, Audio — check all you plan to create. The host may approve some but not others.
+- **Intended Media Use** (Text, Required): Where the material will appear and for how long it will be retained, e.g., "Website news article and Instagram post, retained per outlet archive policy."
+- **Consent Acknowledgment** (Select One, Required): Confirms you will obtain individual consent from identifiable subjects where required (especially minors) and comply with the host's restrictions.
+- **Contact Email** (Email, Required): Where the permission decision and any conditions will be sent.
+- **Contact Phone** (Text, Optional): For day-of-event coordination.
 
-**Tips**
+## Before Publishing
 
-* Please fill out this form carefully and accurately to ensure you have the necessary permission for media coverage.
-* Make sure to confirm with the event organizer or host that you have received permission before submitting this form.
-* If you have any questions about the form, please contact the relevant authorities or support team.
-* You can submit this form multiple times if you need to record and use media from different events.
+Customize this form to your event's actual permission workflow — who approves, expected response time, and any blackout areas or restricted subjects (e.g., minors, private sessions). This form collects a permission *request*; approval is not implied by submission, and separate signed releases may still be required for identifiable individuals, particularly children, under your organization's policy and applicable privacy law. Do not promise publication or exclusivity through this form. Explain how you handle personal data, how long requests are retained, and where to direct questions about consent or permitted use. Have your communications or legal contact review the consent language before publishing.

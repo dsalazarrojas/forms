@@ -1,76 +1,38 @@
-# preliminary_vacation_itinerary - Help Guide
+# Preliminary Vacation Itinerary Form - Help Guide
+
 ## Purpose
-The "preliminary_vacation_itinerary" form is used to collect information from clients about their travel plans for a vacation.
+
+This form is filled out by a traveler planning a vacation so their travel agent can prepare a first draft itinerary. It is used at the very start of trip planning, before any bookings are made. The form collects your destination, travel dates, party size, budget range, and preferences so the agent can propose a realistic plan that matches what you want from the trip.
 
 ## How To Complete This Form
 
-1. To complete this form, the client needs to provide the following information:
-   - Client ID: Enter the client's ID number.
-   - Client Name: Enter the client's name.
-   - Arrival Date: Enter the date of arrival.
-   - Departure Date: Enter the date of departure.
-   - Travel Type: Select the type of travel from the options provided.
-   - Travel Agent:
-     - Yes: Select this option if the travel agent will be assisting with the travel plans.
-     - No: Select this option if the client will not be using a travel agent.
-   - Travel Agent Note: Provide any additional information about the travel agent or their role in the travel plans.
-   - Travel Agent Email: Enter the email of the travel agent.
-   - Travel Agent Phone: Enter the phone number of the travel agent.
-   - Client Message: Enter any message or comments from the client.
-   - Hotel:
-     - Yes: Select this option if the client plans to stay at a hotel.
-     - No: Select this option if the client does not plan to stay at a hotel.
-   - Hotel Note: Provide any additional information about the hotel or the client's stay.
-   - Hotel Email: Enter the email of the hotel.
-   - Hotel Phone: Enter the phone number of the hotel.
-   - Car Rental:
-     - Yes: Select this option if the client plans to rent a car.
-     - No: Select this option if the client does not plan to rent a car.
-   - Car Rental Note: Provide any additional information about the car rental or the client's plans.
-   - Car Rental Email: Enter the email of the car rental company.
-   - Car Rental Phone: Enter the phone number of the car rental company.
-   - Activities:
-     - Yes: Select this option if the client plans to participate in activities.
-     - No: Select this option if the client does not plan to participate in activities.
-   - Activity Note: Provide any additional information about the activities or the client's plans.
-   - Activity Email: Enter the email of the activity provider.
-   - Activity Phone: Enter the phone number of the activity provider.
-   - Additional Activity Information: Enter any additional details about the activities.
+1. Enter your name and contact details so the travel agent can send you the draft itinerary.
+2. Tell us where you want to go and the dates you plan to travel.
+3. Enter how many people are traveling and the type of trip you have in mind.
+4. If you know them, select a rough budget range and your preferred type of accommodation.
+5. Select the activities you are interested in, and add any special requests in the notes field.
+6. If a travel agent has already been assigned to you, enter their name, then submit the form.
 
 ## Field-by-Field Explanation
 
-* **Client ID**: (`client_id`, number, required): Enter the client's ID number.
-* **Client Name**: (`client_name`, text, required): Enter the client's name.
-* **Arrival Date**: (`arrival_date`, date, required): Enter the date of arrival.
-* **Departure Date**: (`departure_date`, date, required): Enter the date of departure.
-* **Travel Type**: (`travel_type`, select_one, required): Select the type of travel.
-* **Travel Agent**:
-	+ (`travel_agent`, select_one, required): Select whether or not to use a travel agent.
-*   **Travel Agent Note**: (`travel_agent_note`, note, required): Provide additional information about the travel agent or their role.
-*   **Travel Agent Email**: (`travel_agent_email`, email, required): Enter the email of the travel agent.
-*   **Travel Agent Phone**: (`travel_agent_phone`, text, required): Enter the phone number of the travel agent.
-*   **Client Message**: (`client_message`, text, required): Enter any message or comments from the client.
-*   **Hotel**:
-	+ (`hotel`, select_one, required): Select whether or not to stay at a hotel.
-*   **Hotel Note**: (`hotel_note`, note, required): Provide any additional information about the hotel or the client's stay.
-*   **Hotel Email**: (`hotel_email`, email, required): Enter the email of the hotel.
-*   **Hotel Phone**: (`hotel_phone`, text, required): Enter the phone number of the hotel.
-*   **Car Rental**:
-	+ (`car_rental`, select_one, required): Select whether or not to rent a car.
-*   **Car Rental Note**: (`car_rental_note`, note, required): Provide any additional information about the car rental or the client's plans.
-*   **Car Rental Email**: (`car_rental_email`, email, required): Enter the email of the car rental company.
-*   **Car Rental Phone**: (`car_rental_phone`, text, required): Enter the phone number of the car rental company.
-*   **Activities**:
-	+ (`activity`, select_multiple, required): Select whether or not to participate in activities.
-*   **Activity Note**: (`activity_note`, note, required): Provide any additional information about the activities or the client's plans.
-*   **Activity Email**: (`activity_email`, email, required): Enter the email of the activity provider.
-*   **Activity Phone**: (`activity_phone`, text, required): Enter the phone number of the activity provider.
-*   **Additional Activity Information**: (`activity_additional_info`, text, required): Enter any additional details about the activities.
+- **Client Name** (text, required): The traveler's full name.
+- **Contact Email** (email, required): Where the travel agent will send the draft itinerary and updates.
+- **Phone Number** (text, optional): A phone number for the travel agent to reach you if needed.
+- **Destination** (text, required): Where you would like to travel.
+- **Arrival Date** (date, required): The day your trip begins.
+- **Departure Date** (date, required): The day your trip ends.
+- **Number of Travelers** (number, required): How many people, including yourself, will be traveling.
+- **Travel Type** (select_one, required): The kind of trip you are planning, such as air, cruise, land tour, road trip, or a mix.
+- **Budget Range** (select_one, optional): A rough budget so suggestions can be matched to what you want to spend. Choose "Flexible" if you have no set budget.
+- **Accommodation Preference** (select_one, optional): The type of lodging you prefer, if you have one.
+- **Interests** (select_multiple, optional): The kinds of experiences you want, such as beaches, culture, food, adventure, or family-friendly activities. Select all that apply.
+- **Special Requests or Notes** (text, optional): Anything else the agent should know, such as accessibility needs, allergies, or celebrations.
+- **Travel Agent Name** (text, optional): The name of your assigned travel agent, if you have one.
 
-## Tips
+## Before Publishing
 
-* Make sure to enter accurate and up-to-date information to ensure that the form is filled out correctly. 
-* If you are unsure about any information, do not hesitate to ask the travel agent for clarification. 
-* The form should be filled out by the client before the travel plan is finalized. 
-
-Note: The above guide is based on the provided YAML fields and attempts to explain each field in a best-effort manner.
+- Submitting this form only starts the planning process — it does not reserve flights, hotels, or activities. Any itinerary produced from this information is a proposal, and nothing is confirmed until bookings are made and confirmed separately.
+- Prices and availability change frequently, so any costs suggested based on this form are estimates, not guarantees.
+- Do not enter passport numbers, payment card details, or other sensitive identifiers in the notes field.
+- This form collects personal details such as name and email; confirm that your privacy notice covers how the travel agency stores and uses client information before publishing.
+- Verify which travel agent or office receives the submissions so responses are not delayed.

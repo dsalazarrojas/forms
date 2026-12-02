@@ -1,267 +1,93 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Teaching Innovation Adoption Survey
     pages:
     - id: 1
-      name: intro
-      label: Teaching Innovation Adoption Survey
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: role
+      label: Your Role
+      hint: Which best describes your role in relation to the school?
+      type: select_one
+      options:
+      - Classroom Teacher
+      - School Administrator
+      - District Administrator
+      - Instructional Coach
+      - Other
+      required: true
     - id: 2
-      name: intro
-      label: introduction
-      hint: null
-      type: note
+      name: school_name
+      label: School Or District Name
+      hint: Optional. The name of your school or district, if you are comfortable sharing it.
+      type: text
       options: []
       required: false
     - id: 3
       name: stage
-      label: Which stage of the innovation adoption cycle is your school currently
-        in?
-      hint: null
+      label: Current Innovation Adoption Stage
+      hint: Which stage of the innovation adoption cycle best describes your school right now?
       type: select_one
       options:
       - Early Stage
       - Established Stage
       - Maturation Stage
-      required: false
+      required: true
     - id: 4
-      name: barrier
-      label: What is the biggest barrier you face when adopting new ideas or teaching
-        methods?
-      hint: null
+      name: barriers
+      label: Biggest Barriers
+      hint: Select the barriers that most slow your school's adoption of new teaching methods.
       type: select_multiple
       options:
-      - Difficulty getting support from superiors
+      - Difficulty getting support from leadership
       - Lack of resources
       - Lack of training
+      - Limited time
+      - Resistance to change
       - Other (please specify)
-      required: false
+      required: true
     - id: 5
-      name: need
-      label: What kind of support do you currently need from your district or school?
-      hint: null
+      name: barriers_other
+      label: Other Barriers
+      hint: If you selected Other above, describe the barrier.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: support_needs
+      label: Support Needed
+      hint: Select the support your school most needs from the district or school.
       type: select_multiple
       options:
       - Coaching or mentoring
       - Financial support
       - Materials or equipment
+      - Professional development
+      - Release time
       - Other (please specify)
-      required: false
-    - id: 6
-      name: need_other
-      label: Other (please specify)
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: barrier_other
-      label: Other (barrier)
-      hint: null
+      name: support_other
+      label: Other Support Needed
+      hint: If you selected Other above, describe the support.
       type: text
       options: []
       required: false
     - id: 8
-      name: need_other
-      label: Other (support)
-      hint: null
+      name: confidence
+      label: Confidence Adopting Innovations
+      hint: How confident are you in adopting new teaching methods and innovations?
+      type: select_one
+      options:
+      - Very Confident
+      - Somewhat Confident
+      - Neutral
+      - Not Very Confident
+      - Not At All Confident
+      required: true
+    - id: 9
+      name: feedback
+      label: Additional Feedback
+      hint: Optional. Anything else you would like us to know about innovation adoption at your school.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: intro2
-      label: introduction2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: barrier2
-      label: barrier2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: need2
-      label: need2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: need3
-      label: need3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: stage2
-      label: stage2
-      hint: null
-      type: select_one
-      options:
-      - Early Stage
-      - Established Stage
-      - Maturation Stage
-      required: false
-    - id: 14
-      name: barrier3
-      label: barrier3
-      hint: null
-      type: select_multiple
-      options:
-      - Lack of resources
-      - Lack of training
-      - Other (please specify)
-      required: false
-    - id: 15
-      name: need4
-      label: need4
-      hint: null
-      type: select_multiple
-      options:
-      - Coaching or mentoring
-      - Financial support
-      - Materials or equipment
-      - Other (please specify)
-      required: false
-    - id: 16
-      name: barrier4
-      label: barrier4
-      hint: null
-      type: select_multiple
-      options:
-      - Lack of resources
-      - Lack of training
-      - Other (please specify)
-      required: false
-    - id: 17
-      name: need5
-      label: need5
-      hint: null
-      type: select_multiple
-      options:
-      - Coaching or mentoring
-      - Financial support
-      - Materials or equipment
-      - Other (please specify)
-      required: false
-    - id: 18
-      name: stage3
-      label: stage3
-      hint: null
-      type: select_one
-      options:
-      - Early Stage
-      - Established Stage
-      - Maturation Stage
-      required: false
-    - id: 19
-      name: barrier4
-      label: barrier4
-      hint: null
-      type: select_multiple
-      options:
-      - Lack of resources
-      - Lack of training
-      - Other (please specify)
-      required: false
-    - id: 20
-      name: need6
-      label: need6
-      hint: null
-      type: select_multiple
-      options:
-      - Coaching or mentoring
-      - Financial support
-      - Materials or equipment
-      - Other (please specify)
-      required: false
-    - id: 21
-      name: stage4
-      label: stage4
-      hint: null
-      type: select_one
-      options:
-      - Early Stage
-      - Established Stage
-      - Maturation Stage
-      required: false
-    - id: 22
-      name: stage5
-      label: stage5
-      hint: null
-      type: select_one
-      options:
-      - Early Stage
-      - Established Stage
-      - Maturation Stage
-      required: false
-    - id: 23
-      name: barrier5
-      label: barrier5
-      hint: null
-      type: select_multiple
-      options:
-      - Lack of resources
-      - Lack of training
-      - Other (please specify)
-      required: false
-    - id: 24
-      name: need7
-      label: need7
-      hint: null
-      type: select_multiple
-      options:
-      - Coaching or mentoring
-      - Financial support
-      - Materials or equipment
-      - Other (please specify)
-      required: false
-    - id: 25
-      name: stage6
-      label: stage6
-      hint: null
-      type: select_one
-      options:
-      - Early Stage
-      - Established Stage
-      - Maturation Stage
-      required: false
-    - id: 26
-      name: stage7
-      label: stage7
-      hint: null
-      type: select_one
-      options:
-      - Early Stage
-      - Established Stage
-      - Maturation Stage
-      required: false
-    - id: 27
-      name: barrier6
-      label: barrier6
-      hint: null
-      type: select_multiple
-      options:
-      - Lack of resources
-      - Lack of training
-      - Other (please specify)
       required: false

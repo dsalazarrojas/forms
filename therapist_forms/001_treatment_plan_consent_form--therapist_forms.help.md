@@ -1,37 +1,49 @@
-This form is used for patients to provide their treatment plan consent. It's essential for patients to fill out this form carefully as it contains sensitive information about their treatment and healthcare details. Please make sure you're filling this form only once and for the right purpose. If you're unsure or have any questions, please don't hesitate to reach out to your therapist or healthcare provider.
+# Treatment Plan Consent Form - Help Guide
 
-# treatment_plan_consent_form - Help Guide
 ## Purpose
-The purpose of this form is to obtain the patient's consent for their treatment plan. It's a document that ensures the patient understands their treatment and the expectations of the healthcare provider.
+This form records a patient's consent to a proposed treatment plan, along with the treatment summary, dates, and the signatures of the patient and therapist. It is used by therapists and healthcare providers to document that the patient was told about the plan and agreed to it. It collects patient and provider details, a summary of the treatment, and confirmation that risks and benefits were discussed before consent was given.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-1. **Form Header**: This page is a header for the form, providing an overview of what it's about.
-2. **Patient Name**: Fill in your full name as per your identification. 
-3. **Facility Name**: Enter your facility's name or address where treatment is being administered.
-4. **Treatmend Plan**: Describe your treatment plan, including dates and times of sessions, expected outcomes and any medications to be administered.
-5. **Patient Signature**: Sign this section with your full name to confirm you've read and understand this form.
-6. **Date Signed**: Enter the date you've signed this form.
-7. **Therapist Signature**: Sign this section if you're working with a therapist or healthcare provider. It's optional.
-8. **Witness Signatures**: If you've had a witness present during this form signing, ask them to sign in this section. 
-9. **Other Signatures**: If you have any other witnesses, choose their name from the dropdown list or add their names in the space provided.
-10. **Facility Address**: Enter your facility's address for contact and billing purposes.
-11. **Facility Phone**: Enter your facility's phone number for communication and billing purposes.
-12. **Facility Email**: Enter your facility's email address for communication and billing purposes.
-13. **Facility Fax**: Enter your facility's fax number if it's available.
-14. **Facility Website**: Enter your facility's website if available.
-15. **Facility License**: Enter your facility's license number for verification purposes.
-16. **Facility Name**: Enter your facility's name for billing and contact purposes.
-17. **Treatment Location**: Enter the location where treatment will occur.
-18. **Facility Name 2**: Enter the name of your facility again for billing and contact purposes.
-19. **Treatment Plan Date**: Enter the date of your treatment plan.
-20. **Treatment Plan Time**: Enter the time of your treatment plan.
-21. **Therapist Name**: Enter your therapist's name for billing and contact purposes.
-22. **Therapist Title**: Enter your therapist's title for billing and contact purposes.
-23. **Therapist Phone**: Enter your therapist's phone number for communication and billing purposes.
-24. **Therapist Email**: Enter your therapist's email address for communication and billing purposes.
+1. Enter your name and date of birth, and the name of your treating therapist.
+2. Enter the facility name and where the treatment takes place.
+3. Summarize the treatment plan, its goals, and its estimated duration.
+4. Enter the plan start date and the next review date, if one is set.
+5. Confirm whether the risks and benefits were discussed with your therapist.
+6. Choose whether you consent to the plan, then sign and date the form.
+7. Have the therapist sign, then submit the form.
+
+## Field-by-Field Explanation
+
+- **Patient name** (text, required): Your full legal name.
+- **Date of birth** (date, optional): Used to confirm your identity on this consent record.
+- **Treating therapist or provider** (text, required): The name of the therapist providing your treatment.
+- **Facility or practice name** (text, required): The clinic or practice where treatment takes place.
+- **Treatment plan summary** (text, required): Briefly describe the proposed treatment, including goals and estimated duration.
+- **Where treatment takes place** (text, optional): Office, telehealth, or another location.
+- **Plan start date** (date, required): When the treatment plan begins.
+- **Next plan review date** (date, optional): When the plan will next be reviewed with your therapist.
+- **Were the risks and benefits of this treatment discussed?** (select_one, required): Confirms the therapist reviewed potential risks, benefits, and alternatives with you.
+- **I consent to the treatment plan described above** (select_one, required): Choose I consent only after you have read and understood the plan.
+- **Patient signature** (text, required): Type your full legal name to sign this form.
+- **Date signed** (date, required): The date you sign this consent form.
+- **Witness signature** (text, optional): Only needed if a witness is present or your policy requires one.
+- **Therapist signature** (text, required): The treating therapist confirms they have reviewed the plan with you.
+- **Therapist license or credentials** (text, optional): License number or credentials, if applicable.
+- **Facility phone** (text, optional): Phone number to reach the facility with questions.
+- **Facility email** (email, optional): Email address to reach the facility with questions.
+- **Additional notes** (note, optional): Anything else relevant to this consent.
 
 ## Tips
-- Always fill out the form carefully, as it's an important document for your treatment and healthcare details.
-- If you're unsure about any field, please don't hesitate to reach out to your therapist or healthcare provider.
-- Ensure you fill out the form correctly to avoid any delays or misunderstandings in your treatment process.
+
+- Read the full treatment plan before choosing I consent.
+- Ask your therapist to explain anything you do not understand, including risks, benefits, and alternatives.
+- Keep a copy of the signed form for your own records.
+
+## Before publishing
+
+- A signed consent form is a record of consent, not a substitute for a proper informed-consent conversation with the patient.
+- Make sure the form and its wording comply with the healthcare and licensing rules that apply in your jurisdiction, and have a qualified professional review it.
+- This form does not by itself establish a therapist-patient relationship; use it within an appropriate care context.
+- The information is protected health information, so store responses securely and follow the privacy rules that apply in your jurisdiction.

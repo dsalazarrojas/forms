@@ -4,78 +4,65 @@ inputSchema:
     title: Global Open Education Network Registration
     pages:
     - id: 1
-      name: registration_form_details
-      label: Registration Form Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: details
-      label: Member details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: interest
-      label: Interests
-      hint: null
-      type: select_multiple
-      options:
-      - Interest 1
-      - Interest 2
-      - Interest 3
-      required: true
-    - id: 4
-      name: consent
-      label: Consent
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will use this email to send your membership confirmation and network updates.
       type: email
       options: []
       required: true
-    - id: 6
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional - provide a phone number if you want to be reachable by phone.
       type: text
       options: []
       required: false
+    - id: 4
+      name: affiliation
+      label: Organization or Institution
+      hint: Enter the school, organization, or institution you are affiliated with, if any.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: country
+      label: Country
+      hint: Enter the country where you are based.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: interest
+      label: Interests
+      hint: Select all topics you are interested in.
+      type: select_multiple
+      options:
+      - Open Education Resources
+      - Open Licensing
+      - Online Learning Platforms
+      - Open Pedagogy
+      - Policy and Advocacy
+      required: true
     - id: 7
-      name: interests_details
-      label: Interests details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent
+      label: I agree to join the network and receive communications
+      hint: Your consent is required before we can add you to the network and contact you.
+      type: select_one
+      options:
+      - Yes, I agree
+      - No, I do not agree
+      required: true
     - id: 8
       name: comments
       label: Comments
-      hint: null
+      hint: Add any questions or comments about joining the network.
       type: note
       options: []
       required: false
-    - id: 9
-      name: member_details
-      label: Member details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: member_interests
-      label: Member interests
-      hint: null
-      type: select_one
-      options:
-      - Member Interest 1
-      - Member Interest 2
-      - Member Interest 3
-      required: true

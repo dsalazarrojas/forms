@@ -1,31 +1,30 @@
-# IBSL Release Of Information_Brannon - Help Guide
+# IBSL Release of Information Authorization - Help Guide
+
 ## Purpose
-This form is designed to facilitate the release of information related to the Brannon incident, enabling authorized personnel to manage and document the process.
+This form authorizes IBSL to release a customer's account or service information to a named third party. It is completed by the customer who owns the information, or by IBSL staff with the customer's consent. The form records who requested the release, what specific information may be shared, who will receive it, and when the authorization takes effect and expires.
 
 ## How To Complete This Form
-
 To complete this form, follow these steps:
-* Review the form purpose and ensure you have the necessary permissions and approvals.
-* Fill in the fields as required, providing the necessary information for each field.
-* Ensure that you have reviewed and understood the process before submitting the form.
+
+1. Enter the name of the person or organization requesting the information release.
+2. Confirm your authorization by selecting Yes, and describe exactly which information may be released and to whom.
+3. Enter the date (and time, if applicable) the release takes effect, and any expiration date.
+4. Review the details, then sign to confirm the authorization. A customer authorizing release of their own information signs here.
 
 ## Field-by-Field Explanation
 
-* **Release of information brannon** (`release_of_information_brannon`, text, optional): Enter the relevant information related to the Brannon incident.
-* **Customer service forms** (`customer_service_forms`, select_multiple, optional): Select all relevant customer service forms that need to be released.
-* **Release date** (`release_date`, date, optional): Enter the date when the information is to be released.
-* **Release time** (`release_time`, time, optional): Enter the time when the information is to be released.
-* **Assigned tool** (`assigned_tool`, text, optional): Enter the tool assigned for this release.
-* **Assigned tool** (second instance, text, optional): Please note that this field is identical to the above field and seems to be a duplicate. Enter the tool assigned for this release. Please ensure only one instance of this field is completed.
-* **Form ids** (`form_ids`, number, optional): Enter the IDs of the forms to be released.
-* **Form ids** (second instance, text, optional): Please note that this field is identical to the above field and seems to be a duplicate. Enter the IDs of the forms to be released. Please ensure only one instance of this field is completed.
-* **Output file** (`output_file`, select_multiple, optional): Select whether to output a file for this release.
-* **Title** (`title`, text, optional): Enter a title for this release of information.
-*   Please note that all fields are optional unless specified otherwise.
+* **Requestor Name**: Required. Enter the full name of the person or organization requesting the information release.
+* **Authorization to Release**: Required. Select Yes to authorize the release of the requested information, or No to decline.
+* **Release Effective Date**: Required. Enter the date the information release takes effect.
+* **Release Time**: Optional. Enter the time the release takes effect if a specific time applies.
+* **Information to Release**: Required. Describe exactly what information is authorized to be released, such as account records or service history.
+* **Recipient of Information**: Required. Enter the name and address of the person or organization that will receive the information.
+* **Reason for Release**: Required. Explain why the information is being released.
+* **Authorization Expiration**: Optional. Enter the date this authorization expires if a time limit applies.
+* **Copy of Release**: Optional. Select Yes to keep a copy of this release on file, or No if no copy is needed.
+* **Signature**: Required. Sign to confirm that you authorize this release of information.
 
-## Tips
+## Before publishing
+Releasing customer information can have legal and privacy consequences, so have your legal or compliance team review the authorization language and confirm it satisfies the privacy rules that apply to your business (such as data protection laws or sector-specific regulations). Before honoring a request, verify the identity of the person requesting the information and confirm that the customer named on the form is the one authorizing the release. Keep the completed form and any delivery records on file for as long as your records-retention policy requires, and only share the exact information described in the Information to Release field. This form documents a customer's consent; it does not itself satisfy a subpoena or other legal obligation.
 
-* Ensure you have reviewed and understood the process before completing this form.
-* Please only complete this form if you have the necessary permissions and approvals.
-* If you are unsure about any field, please consult with your supervisor or team lead.
-* Please ensure to complete only one instance of identical fields (e.g., `assigned_tool`, `form_ids`).
+If you are unsure whether a request can be fulfilled, check with your supervisor or the form administrator before submitting.

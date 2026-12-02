@@ -1,192 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: drama_class_appointment_form
+    title: Drama Class Appointment Booking Form
     pages:
     - id: 1
-      name: user_info
-      label: User Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: appointment_info
-      label: Appointment Information
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter the name of the student booking the appointment.
       type: text
       options: []
       required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: We will send your appointment confirmation here.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: class_info
-      label: Class Information
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional number to reach you about your appointment.
       type: text
       options: []
       required: false
     - id: 4
-      name: schedule_appointment
-      label: Schedule Appointment
-      hint: null
-      type: select_multiple
+      name: class
+      label: Drama Class
+      hint: Choose the drama class you would like to attend.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Beginning Acting
+      - Improvisation
+      - Musical Theatre
+      - Stagecraft
       required: true
     - id: 5
-      name: select_time
-      label: Select Time
-      hint: null
+      name: workshop
+      label: Workshop (Optional)
+      hint: If you also want to join a workshop, select one here.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - Voice and Projection
+      - Audition Techniques
+      - Stage Makeup
+      - None
+      required: false
     - id: 6
-      name: select_date
-      label: Select Date
-      hint: null
+      name: teacher
+      label: Preferred Teacher
+      hint: Choose the teacher you would like to work with, if you have a preference.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Ms. Rivera
+      - Mr. Chen
+      - Dr. Okafor
+      - No Preference
       required: true
     - id: 7
-      name: select_class
-      label: Select Class
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 8
-      name: select_teacher
-      label: Select Teacher
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 9
-      name: select_workshop
-      label: Select Workshop
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 10
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: cancel
-      label: Cancel
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: date
-      label: Date
-      hint: null
+      name: appointment_date
+      label: Appointment Date
+      hint: Select the day you would like to come in.
       type: date
       options: []
-      required: false
-    - id: 16
-      name: time
-      label: Time
-      hint: null
+      required: true
+    - id: 8
+      name: appointment_time
+      label: Appointment Time
+      hint: Choose a time that works for your visit.
       type: time
       options: []
-      required: false
-    - id: 17
-      name: teacher_name
-      label: Teacher Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: teacher_phone
-      label: Teacher Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: teacher_email
-      label: Teacher Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: teacher_info
-      label: Teacher Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: class_name
-      label: Class Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: class_description
-      label: Class Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: workshop_name
-      label: Workshop Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: workshop_description
-      label: Workshop Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: note
+      required: true
+    - id: 9
+      name: additional_notes
       label: Additional Notes
-      hint: null
+      hint: Tell us about any experience, questions, or scheduling needs.
       type: note
       options: []
       required: false

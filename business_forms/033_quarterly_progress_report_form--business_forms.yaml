@@ -1,86 +1,90 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: quarterly_progress_report_form
+    title: Quarterly Progress Report Form
     pages:
     - id: 1
-      name: quarterly_progress_report_form_1
-      label: first_page
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reporting_period
+      label: Reporting Period
+      hint: Select the quarter and year this report covers.
+      type: select_one
+      options:
+      - Q1 - January to March
+      - Q2 - April to June
+      - Q3 - July to September
+      - Q4 - October to December
+      required: true
     - id: 2
-      name: quarterly_progress_report_form_2
-      label: second_page
-      hint: null
+      name: department_or_team
+      label: Department or Team
+      hint: Enter the team, department, or project this report is for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: quarterly_progress_report_form_3
-      label: third_page
-      hint: null
+      name: report_prepared_by
+      label: Prepared By
+      hint: Enter the name of the person submitting this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: quarterly_progress_report_form_4
-      label: fourth_page
-      hint: null
-      type: text
+      name: report_date
+      label: Report Date
+      hint: Choose the date this report is submitted.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: quarterly_progress_report_form_5
-      label: fifth_page
-      hint: null
+      name: key_goals
+      label: Key Goals for the Quarter
+      hint: List the 2 to 4 primary goals or KPIs the team aimed to achieve this quarter.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: quarterly_progress_report_form_6
-      label: sixth_page
-      hint: null
+      name: accomplishments
+      label: Accomplishments
+      hint: Summarize the main achievements, completed deliverables, and metrics reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: quarterly_progress_report_form_7
-      label: seventh_page
-      hint: null
+      name: challenges_and_risks
+      label: Challenges and Risks
+      hint: Describe obstacles encountered, risks identified, and how they were addressed or remain open.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: quarterly_progress_report_form_8
-      label: eighth_page
-      hint: null
+      name: metrics_summary
+      label: Metrics Summary
+      hint: Provide key numbers for the quarter, such as revenue, cost, volume, or completion rate, with target vs. actual context.
       type: text
       options: []
       required: false
     - id: 9
-      name: quarterly_progress_report_form_9
-      label: ninth_page
-      hint: null
+      name: next_quarter_plan
+      label: Plan for Next Quarter
+      hint: Outline priorities, milestones, and resource needs for the coming quarter.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: quarterly_progress_report_form_10
-      label: tenth_page
-      hint: null
+      name: overall_status
+      label: Overall Status
+      hint: Choose the status that best reflects progress toward the quarter's goals.
+      type: select_one
+      options:
+      - On Track
+      - At Risk
+      - Behind
+      - Completed
+      required: true
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any context, acknowledgments, or links to supporting documents you want reviewers to see. Leave blank if none.
       type: text
       options: []
       required: false

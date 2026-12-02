@@ -1,43 +1,31 @@
-# performance_improvement_notice - Help Guide
+# Performance Improvement Notice — Help Guide
+
 ## Purpose
-This form is used to document and track performance improvement notices sent to employees, ensuring that the follow-up process is properly managed.
+This form is used by a manager, with HR support, to formally document a performance improvement notice (PIN). It records the specific performance concern, the employee's current rating, the expected outcome, the action plan, and the review and follow-up schedule. The completed notice serves as the written record of the improvement process for the manager, the employee, and the personnel file.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the employee's ID and name.
-2. Select the department and the expected outcome.
-3. Provide the concern description and expected outcome.
-4. Enter the employee's comments and manager's comments.
-5. Select the manager's signoff and employee's signoff.
-6. Enter the manager's name, email, and phone number.
-7. Set the date sent and the follow-up date.
-8. Select the follow-up status and comments.
-9. Select the performance improvement status.
+Describe the concern factually and specifically — include examples and dates rather than general statements. Agree the action plan and review date with the employee where possible, then complete the manager signoff. Fill in follow-up fields as reviews happen over time, rather than all at once; leave the employee comments and signoff blank until the employee has provided them.
 
 ## Field-by-Field Explanation
 
-* **Employee ID** (`employee_id`, number, required): Enter the employee's ID number.
-* **Name** (`name`, text, required): Enter the employee's name.
-* **Department** (`department`, select_one, required): Select the department the employee belongs to.
-* **Date Last Review** (`date_last_review`, date, required): Enter the date of the last review.
-* **Date Next Review** (`date_next_review`, date, required): Enter the date of the next review.
-* **Concern Description** (`concern_description`, note, required): Describe the concern or issue.
-* **Expected Outcome** (`expected_outcome`, select_multiple, required): Select the expected outcome of the performance improvement process.
-* **Employee Comments** (`employee_comments`, text, required): Enter the employee's comments.
-* **Manager Comments** (`manager_comments`, text, required): Enter the manager's comments.
-* **Manager Signoff** (`manager_signoff`, select_one, required): Select the manager's signoff status.
-* **Employee Signoff** (`employee_signoff`, select_multiple, required): Select the employee's signoff status.
-* **Manager Name** (`manager_name`, text, required): Enter the manager's name.
-* **Manager Email** (`manager_email`, email, required): Enter the manager's email address.
-* **Manager Phone** (`manager_phone`, text, required): Enter the manager's phone number.
-* **Date Sent** (`date_sent`, date, required): Enter the date the notice was sent.
-* **Sent By** (`sent_by`, text, required): Identify who sent the notice.
-* **Performance Rating** (`performance_rating`, number, required): Enter the performance rating.
-* **Action Plan** (`action_plan`, text, required): Enter the action plan to improve employee performance.
-* **Follow Up Date** (`follow_up_date`, date, required): Enter the follow-up date.
-* **Follow Up By** (`follow_up_by`, text, required): Identify who will follow up with the employee.
-* **Follow Up Comments** (`follow_up_comments`, text, required): Enter the follow-up comments.
-* **Follow Up Status** (`follow_up_status`, select_one, required): Select the follow-up status.
-* **Follow Up Comments** (`follow_up_comments`, text, required): Enter the follow-up comments.
-* **Performance Improvement Status** (`performance_improvement_status`, select_one, required): Select the performance improvement status.
+* **Employee name** (required): Full name of the employee receiving the notice.
+* **Employee ID** (required): The ID or payroll number used in your HR system.
+* **Department** (required): The department or team the employee works in.
+* **Manager name** (required): The manager issuing the notice.
+* **Notice date** (required): The date the notice is issued, in YYYY-MM-DD format.
+* **Description of the concern** (required): A factual, concrete description of the performance issue.
+* **Current performance rating** (required): The employee's rating on the 1 to 5 scale.
+* **Expected outcome** (required): What improvement must be achieved by the next review.
+* **Action plan** (required): The concrete improvement steps and any milestones.
+* **Support provided** (optional): Training, coaching, or resources the company will provide.
+* **Next review date** (required): When progress will be reviewed.
+* **Employee comments** (optional): The employee's response, if provided at issue time.
+* **Manager signoff** (required): Completed once the manager has confirmed and issued the notice.
+* **Employee signoff** (optional): Whether the employee has acknowledged receipt.
+* **Follow-up date** (optional): The next scheduled follow-up, if different from the review date.
+* **Follow-up status** (optional): Whether the plan is on track, needs attention, is completed, or is overdue.
+* **Follow-up notes** (optional): Notes from follow-up meetings.
+* **Overall status** (required): Open, In progress, or Closed.
+
+## Before publishing
+This notice documents an internal performance process and is not itself a legal or disciplinary action — have HR review the wording and confirm it is used consistently with your company's performance management policy before going live. Do not present the notice as implying termination, demotion, or any employment outcome; it only records the improvement process. Because it is a personnel document, decide who may view and edit it, add a privacy note about how it is stored and retained, and route completed notices to HR so they are kept with the employee's records.

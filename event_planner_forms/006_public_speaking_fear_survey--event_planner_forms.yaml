@@ -1,40 +1,42 @@
 inputSchema:
   type: object
   properties:
-    title: public_speaking_fear_survey
+    title: Public Speaking Anxiety Survey
     pages:
     - id: 1
-      name: introduction
-      label: public_speaking_fear_survey
-      hint: null
-      type: text
+      name: survey_intro
+      label: About This Survey
+      hint: This self-assessment helps you reflect on how much anxiety you feel when speaking in public. There are no right or wrong answers, and it is not a diagnostic tool.
+      type: note
       options: []
       required: false
     - id: 2
-      name: anxiety_level
-      label: anxiety_level
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: speaking_frequency
+      label: How Often You Speak in Public
+      hint: How often do you speak in front of others in work, school, or social settings?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Occasionally
+      - Often
+      - Very often
+      required: true
     - id: 3
-      name: speaking_fear
-      label: speaking_fear
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: anxiety_level
+      label: Overall Anxiety
+      hint: When you speak in public, how would you rate your overall anxiety?
+      type: select_one
+      options:
+      - None
+      - Mild
+      - Moderate
+      - Severe
+      required: true
     - id: 4
-      name: breathing_rate
-      label: breathing_rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
       name: sweating_level
-      label: sweating_level
-      hint: null
+      label: Sweating
+      hint: How often do you sweat when speaking in public?
       type: select_one
       options:
       - Not at all
@@ -42,23 +44,35 @@ inputSchema:
       - Moderately
       - Frequently
       - Almost always
-      required: false
+      required: true
+    - id: 5
+      name: trembling
+      label: Trembling
+      hint: How often do you notice trembling in your hands or voice when speaking?
+      type: select_one
+      options:
+      - Not at all
+      - A little
+      - Moderately
+      - Frequently
+      - Almost always
+      required: true
     - id: 6
-      name: trembling_knees
-      label: trembling_knees
-      hint: null
-      type: select_multiple
+      name: racing_heart
+      label: Racing Heart
+      hint: How often does your heart race when you speak in public?
+      type: select_one
       options:
       - Not at all
       - A little
       - Moderately
       - Frequently
       - Almost always
-      required: false
+      required: true
     - id: 7
-      name: speaking_voice
-      label: speaking_voice
-      hint: null
+      name: breathlessness
+      label: Shortness of Breath
+      hint: How often do you feel short of breath or out of breath when speaking?
       type: select_one
       options:
       - Not at all
@@ -66,25 +80,35 @@ inputSchema:
       - Moderately
       - Frequently
       - Almost always
-      required: false
+      required: true
     - id: 8
-      name: speaking_speed
-      label: speaking_speed
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: dry_mouth
+      label: Dry Mouth
+      hint: How often does your mouth feel dry or your throat feel tight when speaking?
+      type: select_one
+      options:
+      - Not at all
+      - A little
+      - Moderately
+      - Frequently
+      - Almost always
+      required: true
     - id: 9
-      name: speaking_volume
-      label: speaking_volume
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: body_flushing
+      label: Face Flushing
+      hint: How often does your face flush or your body heat rise when you speak?
+      type: select_one
+      options:
+      - Not at all
+      - A little
+      - Moderately
+      - Frequently
+      - Almost always
+      required: true
     - id: 10
-      name: speaking_confidence
-      label: speaking_confidence
-      hint: null
+      name: forgetting_words
+      label: Forgetting Words
+      hint: How often do you lose your train of thought or forget what you wanted to say?
       type: select_one
       options:
       - Not at all
@@ -92,61 +116,11 @@ inputSchema:
       - Moderately
       - Frequently
       - Almost always
-      required: false
+      required: true
     - id: 11
-      name: speaking_clarity
-      label: speaking_clarity
-      hint: null
-      type: select_multiple
-      options:
-      - Not at all
-      - A little
-      - Moderately
-      - Frequently
-      - Almost always
-      required: false
-    - id: 12
-      name: breathing_rate
-      label: breathing_rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: heart_rate
-      label: heart_rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: speaking_body_language
-      label: speaking_body_language
-      hint: null
-      type: select_multiple
-      options:
-      - Not at all
-      - A little
-      - Moderately
-      - Frequently
-      - Almost always
-      required: false
-    - id: 15
-      name: speaking_body_heat
-      label: speaking_body_heat
-      hint: null
-      type: select_multiple
-      options:
-      - Not at all
-      - A little
-      - Moderately
-      - Frequently
-      - Almost always
-      required: false
-    - id: 16
-      name: speaking_tongue_tied
-      label: speaking_tongue_tied
-      hint: null
+      name: stumbling_words
+      label: Stumbling Over Words
+      hint: How often do you stumble over words or stutter when speaking?
       type: select_one
       options:
       - Not at all
@@ -154,102 +128,83 @@ inputSchema:
       - Moderately
       - Frequently
       - Almost always
+      required: true
+    - id: 12
+      name: going_blank
+      label: Going Blank
+      hint: How often do you go blank or freeze before you start speaking?
+      type: select_one
+      options:
+      - Not at all
+      - A little
+      - Moderately
+      - Frequently
+      - Almost always
+      required: true
+    - id: 13
+      name: fear_of_judgment
+      label: Fear of Judgment
+      hint: How often do you worry that others will judge or criticize your performance?
+      type: select_one
+      options:
+      - Not at all
+      - A little
+      - Moderately
+      - Frequently
+      - Almost always
+      required: true
+    - id: 14
+      name: avoidance
+      label: Avoiding Speaking Situations
+      hint: How often do you avoid situations that require you to speak in public?
+      type: select_one
+      options:
+      - Not at all
+      - A little
+      - Moderately
+      - Frequently
+      - Almost always
+      required: true
+    - id: 15
+      name: overall_confidence
+      label: Overall Confidence
+      hint: Overall, how confident do you feel about your public speaking ability?
+      type: select_one
+      options:
+      - Very confident
+      - Somewhat confident
+      - Neutral
+      - Somewhat unconfident
+      - Not confident at all
+      required: true
+    - id: 16
+      name: anxiety_situations
+      label: Anxiety-Provoking Situations
+      hint: Select all situations that make you most anxious
+      type: select_multiple
+      options:
+      - Presenting to a large audience
+      - Speaking in meetings
+      - Classroom or training settings
+      - Giving a toast or speech at an event
+      - Job interviews
+      - Video calls or phone calls
+      - I do not feel anxious speaking publicly
       required: false
     - id: 17
-      name: speaking_stammering
-      label: speaking_stammering
-      hint: null
-      type: select_multiple
+      name: support_interest
+      label: Interest in Support
+      hint: Would you be interested in resources or coaching to build your public speaking confidence?
+      type: select_one
       options:
-      - Not at all
-      - A little
-      - Moderately
-      - Frequently
-      - Almost always
-      required: false
+      - 'Yes'
+      - 'No'
+      - Maybe or not sure
+      required: true
     - id: 18
-      name: speaking_hesitation
-      label: speaking_hesitation
-      hint: null
-      type: select_multiple
-      options:
-      - Not at all
-      - A little
-      - Moderately
-      - Frequently
-      - Almost always
-      required: false
-    - id: 19
-      name: speaking_filling_gap
-      label: speaking_filling_gap
-      hint: null
-      type: select_one
-      options:
-      - Not at all
-      - A little
-      - Moderately
-      - Frequently
-      - Almost always
-      required: false
-    - id: 20
-      name: speaking_forgetting
-      label: speaking_forgetting
-      hint: null
-      type: select_one
-      options:
-      - Not at all
-      - A little
-      - Moderately
-      - Frequently
-      - Almost always
-      required: false
-    - id: 21
-      name: speaking_speed_of_speaking
-      label: speaking_speed_of_speaking
-      hint: null
-      type: time
+      name: additional_comments
+      label: Additional Comments
+      hint: Share anything else about your experience speaking in public
+      type: text
       options: []
-      required: false
-    - id: 22
-      name: speaking_pauses
-      label: speaking_pauses
-      hint: null
-      type: select_multiple
-      options:
-      - Not at all
-      - A little
-      - Moderately
-      - Frequently
-      - Almost always
-      required: false
-    - id: 23
-      name: speaking_volume
-      label: speaking_volume
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: speaking_tongue_twister
-      label: speaking_tongue_twister
-      hint: null
-      type: select_multiple
-      options:
-      - Not at all
-      - A little
-      - Moderately
-      - Frequently
-      - Almost always
-      required: false
-    - id: 25
-      name: speaking_feared_consequences
-      label: speaking_feared_consequences
-      hint: null
-      type: select_multiple
-      options:
-      - Not at all
-      - A little
-      - Moderately
-      - Frequently
-      - Almost always
       required: false

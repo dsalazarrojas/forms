@@ -4,64 +4,57 @@ inputSchema:
     title: Game Development Quiz
     pages:
     - id: 1
-      name: game_development_quiz_page_1
-      label: Game Development Quiz Form
-      hint: null
-      type: text
+      name: about_this_quiz
+      label: About This Quiz
+      hint: This quiz gathers your background and experience in game development plus your feedback on Jotform. Answer truthfully; your responses help us improve our services for game development professionals.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 2
-      name: user_details
-      label: User Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as it appears on your business card or ID.
       type: text
       options: []
       required: true
     - id: 3
-      name: game_development_quiz_form_1
-      label: What is your name?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: game_development_quiz_form_1
-      label: What is your age?
-      hint: null
+      name: age
+      label: Age
+      hint: Enter your age as of today.
       type: number
       options: []
       required: true
-    - id: 5
-      name: game_development_quiz_form_1
-      label: What is your email?
-      hint: null
+    - id: 4
+      name: email_address
+      label: Email Address
+      hint: Enter your professional email address so we can follow up about your responses if needed.
       type: email
       options: []
       required: true
-    - id: 6
-      name: game_development_quiz_form_1
-      label: What is your phone?
-      hint: null
+    - id: 5
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number where you can be reached, including your country code.
       type: text
       options: []
       required: true
-    - id: 7
-      name: game_development_quiz_form_1
-      label: Game development area of expertise?
-      hint: null
+    - id: 6
+      name: expertise_area
+      label: Area of Expertise
+      hint: Select your primary area of expertise in game development.
       type: select_one
       options:
       - Game Development
       - Game Design
       - Game Testing
       - Game Quality Assurance
-      - Game Development Project Management
+      - Game Project Management
       required: true
-    - id: 8
-      name: game_development_quiz_form_1
-      label: Number of years of experience in game development?
-      hint: null
-      type: select_multiple
+    - id: 7
+      name: years_experience
+      label: Years of Experience
+      hint: Choose the range that best matches your total years of professional experience in game development.
+      type: select_one
       options:
       - Less than 1 year
       - 1-2 years
@@ -69,57 +62,67 @@ inputSchema:
       - 5-10 years
       - More than 10 years
       required: true
-    - id: 9
-      name: game_development_quiz_form_1
-      label: What motivates you to game development?
-      hint: null
-      type: time
-      options: []
+    - id: 8
+      name: motivations
+      label: What Motivates You
+      hint: Select all the reasons that motivate you to work in game development.
+      type: select_multiple
+      options:
+      - Creative expression
+      - Problem solving
+      - Community and multiplayer experiences
+      - Career growth
+      - Financial reward
+      - Other
       required: true
-    - id: 10
-      name: game_development_quiz_form_1
-      label: When did you start game development?
-      hint: null
+    - id: 9
+      name: start_date
+      label: When Did You Start Game Development
+      hint: Enter the approximate date you started working in game development.
       type: date
       options: []
       required: true
-    - id: 11
-      name: game_development_quiz_form_1
-      label: What is your favorite platform?
-      hint: null
+    - id: 10
+      name: favorite_platform
+      label: Favorite Platform
+      hint: Select your favorite platform for developing or playing games.
       type: select_one
       options:
       - Windows
-      - Mac
+      - macOS
       - Linux
       - Android
       - iOS
+      - Console
       required: true
-    - id: 12
-      name: game_development_quiz_form_1
-      label: What is your favorite programming language?
-      hint: null
+    - id: 11
+      name: programming_languages
+      label: Programming Languages You Use
+      hint: Select all programming languages you use in game development.
       type: select_multiple
       options:
-      - Java
       - C++
-      - Python
       - C#
+      - Java
+      - Python
+      - JavaScript
+      - GDScript
+      - Other
       required: true
-    - id: 13
-      name: game_development_quiz_form_1
-      label: Do you work with 2D or 3D game engines?
-      hint: null
+    - id: 12
+      name: engine_type
+      label: Game Engine Type
+      hint: Select the type of game engine you typically work with.
       type: select_one
       options:
-      - 2D Game Engine
-      - 3D Game Engine
-      - Both 2D and 3D Game Engines
+      - 2D game engine
+      - 3D game engine
+      - Both 2D and 3D engines
       required: true
-    - id: 14
-      name: game_development_quiz_form_1
-      label: What is your role in the game development process?
-      hint: null
+    - id: 13
+      name: role_in_process
+      label: Your Role in the Process
+      hint: Select your primary role in the game development process.
       type: select_one
       options:
       - Game Concept Artist
@@ -130,98 +133,110 @@ inputSchema:
       - Game Producer
       - Game Publisher
       required: true
-    - id: 15
-      name: game_development_quiz_form_1
-      label: How many games have you developed?
-      hint: null
+    - id: 14
+      name: games_developed
+      label: Games Developed
+      hint: Enter the number of games you have developed or contributed to.
       type: number
       options: []
       required: true
-    - id: 16
-      name: game_development_quiz_form_1
-      label: Do you have a portfolio?
-      hint: null
+    - id: 15
+      name: has_portfolio
+      label: Do You Have a Portfolio?
+      hint: Let us know whether you maintain a portfolio of your work.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 16
+      name: jotform_tenure
+      label: How Long Have You Used Jotform?
+      hint: Select how long you have used Jotform for building forms or surveys.
+      type: select_one
+      options:
+      - Less than 6 months
+      - 6-12 months
+      - 1-2 years
+      - More than 2 years
       required: true
     - id: 17
-      name: game_development_quiz_form_1
-      label: How long have you worked with Jotform?
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 18
-      name: game_development_quiz_form_1
-      label: How did you discover Jotform?
-      hint: null
+      name: discovered_jotform
+      label: How Did You Discover Jotform?
+      hint: Describe how you first came across Jotform, for example through a search engine, an ad, or a colleague.
       type: text
       options: []
       required: true
-    - id: 19
-      name: game_development_quiz_form_1
-      label: Have you used any other platforms for creating online forms or surveys?
-      hint: null
+    - id: 18
+      name: other_platforms
+      label: Other Form Platforms You Have Used
+      hint: Select all other platforms you have used to build forms or surveys.
       type: select_multiple
       options:
-      - 'True'
-      - Microsoft Forms
       - Google Forms
-      - Jotform
+      - Microsoft Forms
+      - SurveyMonkey
+      - Typeform
+      - None of the above
+      required: false
+    - id: 19
+      name: biggest_challenge
+      label: Most Challenging Part of Game Development
+      hint: Describe the single most challenging part of game development for you, in 1-2 sentences.
+      type: text
+      options: []
       required: false
     - id: 20
-      name: game_development_quiz_form_1
-      label: What is the most challenging part of game development?
-      hint: null
+      name: jotform_improvements
+      label: What Could Jotform Improve?
+      hint: Share what Jotform could do better for game development professionals.
       type: text
       options: []
       required: false
     - id: 21
-      name: game_development_quiz_form_1
-      label: What do you think Jotform could improve on game development?
-      hint: null
-      type: text
-      options: []
+      name: referral_likelihood
+      label: Would You Refer Jotform to a Colleague?
+      hint: Select how likely you are to recommend Jotform to someone else.
+      type: select_one
+      options:
+      - Very likely
+      - Somewhat likely
+      - Not very likely
+      - Not at all likely
       required: false
     - id: 22
-      name: game_development_quiz_form_1
-      label: How likely are you to refer a friend or colleague to Jotform?
-      hint: null
-      type: select_one
-      options:
-      - Very Likely
-      - Somewhat Likely
-      - Not Very Likely
-      - Not At All Likely
-      required: false
-    - id: 23
-      name: game_development_quiz_form_1
-      label: What do you think about Jotform's customer support?
-      hint: null
+      name: support_feedback
+      label: Jotform Customer Support Feedback
+      hint: Describe your experience with Jotform's customer support, if you have used it.
       type: text
       options: []
       required: false
-    - id: 24
-      name: game_development_quiz_form_1
-      label: Do you think Jotform's pricing is competitive?
-      hint: null
+    - id: 23
+      name: pricing_view
+      label: Is Jotform's Pricing Competitive?
+      hint: Select your view on how Jotform's pricing compares to other form builders.
       type: select_one
       options:
-      - Very Competitive
-      - Somewhat Competitive
-      - Not Very Competitive
-      - Not At All Competitive
+      - Very competitive
+      - Somewhat competitive
+      - Not very competitive
+      - Not at all competitive
+      required: false
+    - id: 24
+      name: security_view
+      label: Is Jotform's Security Reliable?
+      hint: Select how confident you are in Jotform's data security.
+      type: select_one
+      options:
+      - Very reliable
+      - Somewhat reliable
+      - Not very reliable
+      - Not at all reliable
       required: false
     - id: 25
-      name: game_development_quiz_form_1
-      label: Do you think Jotform's security is reliable?
-      hint: null
-      type: select_one
-      options:
-      - Very Reliable
-      - Somewhat Reliable
-      - Not Very Reliable
-      - Not At All Reliable
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space for anything else you would like to share.
+      type: text
+      options: []
       required: false

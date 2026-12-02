@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_membership_type
       label: -- Membership Type Selection --
-      hint: null
+      hint: Select the membership category that fits your graduation year or status.
       type: note
       options: []
       required: false
@@ -26,21 +26,21 @@ inputSchema:
     - id: 3
       name: section_personal_details
       label: -- Personal Details --
-      hint: null
+      hint: Basic details so we can verify your alumni status.
       type: note
       options: []
       required: false
     - id: 4
       name: first_name
       label: First Name
-      hint: null
+      hint: Your legal first name.
       type: text
       options: []
       required: true
     - id: 5
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your legal last name.
       type: text
       options: []
       required: true
@@ -54,7 +54,7 @@ inputSchema:
     - id: 7
       name: gender
       label: Gender
-      hint: null
+      hint: Optional - select the option you prefer. You can skip this question.
       type: select_one
       options:
       - Male
@@ -65,7 +65,7 @@ inputSchema:
     - id: 8
       name: section_contact_information
       label: -- Contact Information --
-      hint: null
+      hint: How we will reach you about membership and benefits.
       type: note
       options: []
       required: false
@@ -79,7 +79,7 @@ inputSchema:
     - id: 10
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: A phone number we can use to contact you.
       type: text
       options: []
       required: true
@@ -93,28 +93,28 @@ inputSchema:
     - id: 12
       name: city
       label: City
-      hint: null
+      hint: City of your mailing address.
       type: text
       options: []
       required: true
     - id: 13
       name: state
       label: State/Province
-      hint: null
+      hint: Your state or province.
       type: text
       options: []
       required: true
     - id: 14
       name: zip_code
       label: ZIP/Postal Code
-      hint: null
+      hint: Your ZIP or postal code.
       type: text
       options: []
       required: true
     - id: 15
       name: country
       label: Country of Residence
-      hint: null
+      hint: Select the country where you currently reside.
       type: select_one
       options:
       - United States
@@ -128,7 +128,7 @@ inputSchema:
     - id: 16
       name: section_academic_background
       label: -- Academic Background --
-      hint: null
+      hint: Information about the school you attended and graduated from.
       type: note
       options: []
       required: false
@@ -142,14 +142,14 @@ inputSchema:
     - id: 18
       name: graduation_year
       label: Graduation Year
-      hint: null
+      hint: The year you graduated from the institution.
       type: number
       options: []
       required: true
     - id: 19
       name: degree_earned
       label: Degree Earned
-      hint: null
+      hint: Select the highest degree you earned.
       type: select_one
       options:
       - High School Diploma
@@ -163,7 +163,7 @@ inputSchema:
     - id: 20
       name: major_field_study
       label: Major/Field of Study
-      hint: null
+      hint: Your major or main field of study.
       type: text
       options: []
       required: true
@@ -177,7 +177,7 @@ inputSchema:
     - id: 22
       name: section_membership_benefits
       label: -- Membership Benefits Selection --
-      hint: null
+      hint: Choose which alumni benefits you would like to receive.
       type: note
       options: []
       required: false
@@ -198,8 +198,8 @@ inputSchema:
       hint: Receive discounts on alumni events
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes - Enroll me
+      - No - Not interested
       required: true
     - id: 25
       name: career_services
@@ -207,8 +207,8 @@ inputSchema:
       hint: Access to job boards and career resources
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes - I want access
+      - No - Not needed
       required: true
     - id: 26
       name: library_access
@@ -223,14 +223,14 @@ inputSchema:
     - id: 27
       name: section_payment
       label: -- Membership Payment --
-      hint: null
+      hint: How you will pay your membership dues.
       type: note
       options: []
       required: false
     - id: 28
       name: membership_fee
       label: Membership Fee Amount
-      hint: Annual membership dues
+      hint: The annual membership dues amount for your selected category.
       type: number
       options: []
       required: true
@@ -260,7 +260,7 @@ inputSchema:
     - id: 31
       name: section_emergency_contact
       label: -- Emergency Contact --
-      hint: null
+      hint: Optional - someone we can contact on your behalf.
       type: note
       options: []
       required: false
@@ -274,21 +274,21 @@ inputSchema:
     - id: 33
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Phone number for your emergency contact.
       type: text
       options: []
       required: false
     - id: 34
       name: emergency_contact_relationship
       label: Relationship to Emergency Contact
-      hint: null
+      hint: How you are related to your emergency contact.
       type: text
       options: []
       required: false
     - id: 35
       name: section_agreements
       label: -- Terms and Agreements --
-      hint: null
+      hint: Please review and confirm the membership terms before submitting.
       type: note
       options: []
       required: false
@@ -299,7 +299,7 @@ inputSchema:
       type: select_one
       options:
       - I agree to the terms and conditions
-      - Other
+      - I do not agree to the terms and conditions
       required: true
     - id: 37
       name: privacy_policy
@@ -308,7 +308,7 @@ inputSchema:
       type: select_one
       options:
       - I acknowledge and accept
-      - Other
+      - I do not acknowledge
       required: true
     - id: 38
       name: communication_consent

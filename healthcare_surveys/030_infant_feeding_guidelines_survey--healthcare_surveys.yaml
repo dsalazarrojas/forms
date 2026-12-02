@@ -1,223 +1,226 @@
 inputSchema:
   type: object
   properties:
-    title: infant_feeding_guidelines_survey
+    title: Infant Feeding Practices and Satisfaction Survey
     pages:
     - id: 1
       name: first_name
       label: First name
-      hint: null
+      hint: Your first name, so we can match you to this survey response.
       type: text
       options: []
       required: false
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email address
+      hint: Used only for follow-up questions about your responses. You may leave it blank.
       type: email
       options: []
       required: false
     - id: 3
       name: phone_number
       label: Phone number
-      hint: null
+      hint: Optional contact number in case we need to clarify a response.
       type: text
       options: []
       required: false
     - id: 4
       name: medical_organization
       label: Medical organization
-      hint: null
+      hint: The hospital, clinic, or practice you are affiliated with, if you are responding as a professional.
       type: text
       options: []
       required: false
     - id: 5
       name: medical_provider
       label: Medical provider
-      hint: null
+      hint: Your role or the name of the provider you work with, if applicable.
       type: text
       options: []
       required: false
     - id: 6
       name: feeding_practices
-      label: Feeding practices
-      hint: null
-      type: select_one
+      label: Feeding methods used
+      hint: Select all methods currently used to feed the infant.
+      type: select_multiple
       options:
-      - Feeding in hospital
-      - Formula feeding
       - Breastfeeding
-      required: false
+      - Formula feeding
+      - Feeding in hospital
+      - Mixed feeding
+      required: true
     - id: 7
       name: feeding_location
       label: Feeding location
-      hint: null
+      hint: Where feedings usually take place, such as hospital, home, or childcare.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: infant_feeding_bottle
-      label: Infant feeding bottle
-      hint: null
+      label: Bottle feeding method
+      hint: Describe how bottle feeding is done, for example paced feeding or expressed breast milk.
       type: text
       options: []
       required: false
     - id: 9
       name: infant_feeding_bottle_frequency
-      label: Infant feeding bottle frequency
-      hint: null
+      label: Bottle feeding frequency
+      hint: Number of bottle feeds in a typical 24-hour period.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
       name: infant_feeding_bottle_duration
-      label: Infant feeding bottle duration
-      hint: null
+      label: Bottle feeding duration
+      hint: Average number of minutes per bottle feed.
       type: number
       options: []
-      required: false
+      required: true
     - id: 11
-      name: infant_feeding_bottle_feeling
-      label: Infant feeding bottle feeling
-      hint: null
-      type: select_multiple
-      options:
-      - Not satisfied
-      - Not very satisfied
-      - Satisfied
-      required: false
-    - id: 12
-      name: feeding_in_person
-      label: Feeding in person
-      hint: null
+      name: bottle_feeding_satisfaction
+      label: Bottle feeding satisfaction
+      hint: How satisfied are you with the bottle-feeding experience so far?
       type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 13
-      name: infant_feeding_person_feeling
-      label: Infant feeding person feeling
-      hint: null
-      type: select_multiple
       options:
       - Very satisfied
       - Somewhat satisfied
       - Not satisfied
       - Not very satisfied
-      required: false
+      required: true
+    - id: 12
+      name: feeding_in_person
+      label: In-person feeding
+      hint: Select Yes if someone feeds the infant in person, or No if feeding happens without someone present with the infant.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: feeding_caregiver_satisfaction
+      label: Feeding caregiver satisfaction
+      hint: How satisfied are you with the person who feeds the infant, yourself or another caregiver?
+      type: select_one
+      options:
+      - Very satisfied
+      - Somewhat satisfied
+      - Not satisfied
+      - Not very satisfied
+      required: true
     - id: 14
       name: infant_feeding_bottle_type
-      label: Infant feeding bottle type
-      hint: null
+      label: Bottle type
+      hint: What material is the infant's feeding bottle made of?
       type: select_one
       options:
       - Plastic
       - Glass
       - Stainless
-      required: false
+      required: true
     - id: 15
       name: infant_feeding_frequency
-      label: Infant feeding frequency
-      hint: null
+      label: Daily feeding frequency
+      hint: Total number of feedings per 24 hours across all methods.
       type: number
       options: []
-      required: false
+      required: true
     - id: 16
       name: infant_feeding_duration
-      label: Infant feeding duration
-      hint: null
+      label: Feeding duration
+      hint: Average number of minutes per feeding session overall.
       type: number
       options: []
-      required: false
+      required: true
     - id: 17
-      name: infant_feeding_personality
-      label: Infant feeding personality
-      hint: null
+      name: infant_feeding_temperament
+      label: Infant feeding temperament
+      hint: Describe how the infant generally behaves during feedings, such as calm, eager, or fussy.
       type: text
       options: []
       required: false
     - id: 18
-      name: feeding_person_feeling
-      label: Feeding person feeling
-      hint: null
+      name: feeding_confidence
+      label: Feeding confidence
+      hint: How often do you feel confident managing the infant's feedings?
       type: select_one
       options:
-      - Very satisfied
-      - Somewhat satisfied
-      - Not satisfied
-      - Not very satisfied
-      required: false
+      - Often
+      - Sometimes
+      - Rarely
+      - Never
+      required: true
     - id: 19
       name: infant_feeding_practices
-      label: Infant feeding practices
-      hint: null
+      label: Additional feeding notes
+      hint: Anything else about the infant's feeding routine we should know, such as feeding times or special conditions.
       type: text
       options: []
       required: false
     - id: 20
       name: infant_feeding_support
-      label: Infant feeding support
-      hint: null
+      label: Feeding support received
+      hint: How often do you receive help or support with feedings, from family, lactation consultants, or staff?
       type: select_one
       options:
       - Often
       - Sometimes
       - Never
       - Don't know
-      required: false
+      required: true
     - id: 21
       name: infant_feeding_pain
-      label: Infant feeding pain
-      hint: null
+      label: Infant discomfort during feeding
+      hint: How often does the infant seem to experience pain or discomfort during feedings?
       type: select_one
       options:
       - Very often
       - Sometimes
       - Rarely
       - Never
-      required: false
+      required: true
     - id: 22
-      name: infant_feeding_bottle_feeling
-      label: Infant feeding bottle feeling
-      hint: null
-      type: select_multiple
+      name: overall_feeding_satisfaction
+      label: Overall feeding satisfaction
+      hint: Overall, how satisfied are you with the infant's current feeding routine?
+      type: select_one
       options:
       - Very satisfied
       - Somewhat satisfied
       - Not satisfied
       - Not very satisfied
-      required: false
+      required: true
     - id: 23
       name: infant_feeding_bottle_pain
-      label: Infant feeding bottle pain
-      hint: null
+      label: Discomfort during bottle feeding
+      hint: How often does the infant seem to experience pain or discomfort specifically during bottle feedings?
       type: select_one
       options:
       - Very often
       - Sometimes
       - Rarely
       - Never
-      required: false
+      required: true
     - id: 24
       name: infant_feeding_breast
-      label: Infant feeding breast
-      hint: null
+      label: Breastfeeding frequency
+      hint: How often is the infant breastfed directly at the breast?
       type: select_one
       options:
       - Often
       - Sometimes
       - Rarely
       - Never
-      required: false
+      required: true
     - id: 25
-      name: infant_feeding_person_feeling
-      label: Infant feeding person feeling
-      hint: null
-      type: select_multiple
+      name: infant_feeding_reaction
+      label: Infant reaction to feeding
+      hint: How would you describe the infant's overall response to feedings?
+      type: select_one
       options:
-      - Very satisfied
-      - Somewhat satisfied
-      - Not satisfied
-      - Not very satisfied
-      required: false
+      - Very positive
+      - Somewhat positive
+      - Neutral
+      - Somewhat negative
+      - Negative
+      required: true

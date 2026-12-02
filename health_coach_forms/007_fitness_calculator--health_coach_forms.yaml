@@ -1,78 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: fitness_calculator
+    title: Fitness Calculator
     pages:
     - id: 1
-      name: height
-      label: height
-      hint: null
-      type: number
+      name: fitness_intro
+      label: Fitness Overview
+      hint: Use this form to share your current measurements and activity habits so your coach can estimate your fitness metrics and plan your workouts.
+      type: note
       options: []
       required: false
     - id: 2
-      name: weight
-      label: weight
-      hint: null
-      type: number
+      name: client_name
+      label: Your Name
+      hint: Optional. Your name so your coach can match the results to your account.
+      type: text
       options: []
       required: false
     - id: 3
       name: age
-      label: age
-      hint: null
+      label: Age
+      hint: Your age in years.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: exercise_duration
-      label: exercise_duration
-      hint: null
+      name: height
+      label: Height
+      hint: Your height in inches (for example, 67).
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: rest_days
-      label: rest_days
-      hint: null
+      name: current_weight
+      label: Current Weight
+      hint: Your current weight in pounds.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: exercise_frequency
-      label: exercise_frequency
-      hint: null
+      name: target_weight
+      label: Target Weight
+      hint: Optional. Your goal weight in pounds, if you have one.
       type: number
       options: []
       required: false
     - id: 7
-      name: water_intake
-      label: water_intake
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: sleep_quality
-      label: sleep_quality
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: exercise_level
-      label: exercise_level
-      hint: null
+      name: fitness_goal
+      label: Fitness Goal
+      hint: Choose the main goal you want to work toward.
       type: select_one
       options:
-      - Low
-      - Medium
-      - High
-      required: false
+      - Lose Weight
+      - Gain Weight
+      - Maintain Weight
+      - Improve Overall Fitness
+      required: true
+    - id: 8
+      name: exercise_frequency
+      label: Exercise Frequency
+      hint: How many days per week do you typically exercise?
+      type: select_one
+      options:
+      - 1 Day or Less
+      - 2-3 Days
+      - 4-5 Days
+      - 6-7 Days
+      required: true
+    - id: 9
+      name: exercise_duration
+      label: Exercise Duration
+      hint: The average length of a single workout, in minutes.
+      type: number
+      options: []
+      required: true
     - id: 10
+      name: exercise_intensity
+      label: Exercise Intensity
+      hint: How intense are your typical workouts?
+      type: select_one
+      options:
+      - Low Intensity
+      - Medium Intensity
+      - High Intensity
+      required: true
+    - id: 11
       name: workout_days
-      label: workout_days
-      hint: null
+      label: Workout Days
+      hint: Select the days of the week you normally work out.
       type: select_multiple
       options:
       - Monday
@@ -82,134 +97,55 @@ inputSchema:
       - Friday
       - Saturday
       - Sunday
-      required: false
-    - id: 11
-      name: workout_time
-      label: workout_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 12
-      name: goal
-      label: goal
-      hint: null
+      name: workout_time_of_day
+      label: Preferred Workout Time
+      hint: The time of day you prefer to exercise.
       type: select_one
       options:
-      - Lose weight
-      - Gain weight
-      - Maintain weight
-      - Improve overall fitness
+      - Morning
+      - Afternoon
+      - Evening
       required: false
     - id: 13
-      name: goal_frequency
-      label: goal_frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: current_weight
-      label: current_weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: target_weight
-      label: target_weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
       name: exercise_type
-      label: exercise_type
-      hint: null
+      label: Exercise Types
+      hint: Select the types of exercise you do or want to do.
       type: select_multiple
       options:
       - Cardio
-      - Strength
+      - Strength Training
       - Flexibility
       - Balance
       - Stretching
       - Other
+      required: true
+    - id: 14
+      name: rest_days
+      label: Rest Days per Week
+      hint: How many full rest days do you take each week?
+      type: number
+      options: []
+      required: false
+    - id: 15
+      name: water_intake
+      label: Daily Water Intake
+      hint: Optional. About how many glasses of water do you drink each day?
+      type: number
+      options: []
+      required: false
+    - id: 16
+      name: sleep_hours
+      label: Average Sleep per Night
+      hint: Optional. How many hours of sleep do you get on an average night?
+      type: number
+      options: []
       required: false
     - id: 17
-      name: exercise_time
-      label: exercise_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: exercise_intensity
-      label: exercise_intensity
-      hint: null
-      type: select_one
-      options:
-      - High intensity
-      - Low intensity
-      - Medium intensity
-      required: false
-    - id: 19
-      name: workout_type
-      label: workout_type
-      hint: null
-      type: select_multiple
-      options:
-      - Weightlifting
-      - Cardio
-      - Stretching
-      - Resting
-      required: false
-    - id: 20
-      name: workout_time
-      label: workout_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: rest_type
-      label: rest_type
-      hint: null
-      type: select_multiple
-      options:
-      - Morning
-      - Evening
-      - Afternoon
-      - Any time
-      required: false
-    - id: 22
-      name: exercise_time_of_day
-      label: exercise_time_of_day
-      hint: null
-      type: select_multiple
-      options:
-      - Morning
-      - Evening
-      - Any time
-      - Afternoon
-      required: false
-    - id: 23
-      name: exercise_frequency
-      label: exercise_frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: rest_frequency
-      label: rest_frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: form_submission
-      label: form_submission
-      hint: null
-      type: note
+      name: health_notes
+      label: Health Notes
+      hint: Optional. Share anything your coach should know, such as injuries, conditions, or limitations.
+      type: text
       options: []
       required: false

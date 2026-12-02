@@ -4,183 +4,130 @@ inputSchema:
     title: Partnership Agreement Template
     pages:
     - id: 1
-      name: company_details
-      label: Company Details
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Use this template to record the key terms of a partnership between two
+        or more parties, such as who the partners are, how profits are shared, and
+        how decisions are made. It is a starting point for drafting an agreement -
+        it is not a substitute for review by a qualified legal professional.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: partner_details
-      label: Partner Details
-      hint: null
+      name: partnership_name
+      label: Partnership name
+      hint: Enter the full name of the partnership or the project it covers.
       type: text
       options: []
       required: true
     - id: 3
-      name: agreement_terms
-      label: Agreement Terms
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 4
-      name: agreement_signatures
-      label: Agreement Signatures
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: company_representative
-      label: Company Representative
-      hint: null
+      name: partner_one_name
+      label: Partner one - full legal name
+      hint: Enter the full legal name of the first partner or entity.
       type: text
       options: []
       required: true
+    - id: 4
+      name: partner_two_name
+      label: Partner two - full legal name
+      hint: Enter the full legal name of the second partner or entity.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: additional_partners
+      label: Number of additional partners
+      hint: Optional. Enter how many additional partners beyond the first two are
+        party to the agreement, if any.
+      type: number
+      options: []
+      required: false
     - id: 6
-      name: partner_representative
-      label: Partner Representative
-      hint: null
+      name: purpose
+      label: Purpose of the partnership
+      hint: Describe the purpose of the partnership and the business or project it
+        is formed for.
       type: text
       options: []
       required: true
     - id: 7
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: contribution_details
+      label: Contributions of each partner
+      hint: Describe what each partner contributes, such as capital, equipment, services,
+        or intellectual property.
+      type: text
       options: []
       required: true
     - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: profit_sharing
+      label: How profits are shared
+      hint: Describe how profits and losses are divided among the partners (for example,
+        equally or in proportion to contributions).
+      type: text
       options: []
       required: true
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: decision_making
+      label: Decision-making process
+      hint: Describe how decisions are made, such as majority vote, unanimous consent,
+        or a managing partner.
       type: text
+      options: []
+      required: false
+    - id: 10
+      name: agreement_start_date
+      label: Agreement start date
+      hint: Enter the date the agreement takes effect.
+      type: date
       options: []
       required: true
     - id: 11
-      name: address
-      label: Address
-      hint: null
-      type: text
+      name: agreement_end_date
+      label: Agreement end date
+      hint: Optional. Enter the end date if the agreement is for a fixed term; leave
+        blank if it is ongoing.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 12
-      name: terms
-      label: Terms
-      hint: null
+      name: governing_law
+      label: Governing law
+      hint: Enter the state or country whose laws will govern the agreement, if known.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: termination_terms
+      label: Termination and exit terms
+      hint: Describe how a partner can withdraw and how the partnership is dissolved.
+      type: text
       options: []
       required: false
     - id: 14
-      name: agreement_date
-      label: Agreement Date
-      hint: null
-      type: date
+      name: signing_party_one
+      label: Signature - partner one
+      hint: Enter the name of partner one as it will appear on the signature line.
+      type: text
       options: []
       required: true
     - id: 15
-      name: agreement_time
-      label: Agreement Time
-      hint: null
-      type: time
+      name: signing_party_two
+      label: Signature - partner two
+      hint: Enter the name of partner two as it will appear on the signature line.
+      type: text
       options: []
       required: true
     - id: 16
-      name: agreement_signature
-      label: Agreement Signature
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
-      name: signature_count
-      label: Signature Count
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
       name: signature_date
-      label: Signature Date
-      hint: null
+      label: Signature date
+      hint: Enter the date the agreement is signed.
       type: date
       options: []
       required: true
-    - id: 19
-      name: signature_time
-      label: Signature Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 20
-      name: signature_status
-      label: Signature Status
-      hint: null
+    - id: 17
+      name: notes
+      label: Notes
+      hint: Optional. Add any additional terms or clarifications not covered above.
       type: text
-      options: []
-      required: true
-    - id: 21
-      name: signature_notes
-      label: Signature Notes
-      hint: null
-      type: note
       options: []
       required: false
-    - id: 22
-      name: partner_signature
-      label: Partner Signature
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 23
-      name: partner_signature_status
-      label: Partner Signature Status
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: agreement_version
-      label: Agreement Version
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: partner_version
-      label: Partner Version
-      hint: null
-      type: text
-      options: []
-      required: true

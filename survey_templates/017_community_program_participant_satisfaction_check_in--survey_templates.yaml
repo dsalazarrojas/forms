@@ -5,29 +5,29 @@ inputSchema:
     pages:
     - id: 1
       name: satisfaction_intro_note
-      label: -- Participant Satisfaction Check-In --
-      hint: Your feedback helps us build better programs for everyone.
+      label: Participant Satisfaction Check-In
+      hint: Your feedback helps us build better programs for everyone. Please be honest.
       type: note
       options: []
       required: false
     - id: 2
       name: program_name
       label: Name of Community Program
-      hint: null
+      hint: Enter the exact name of the program you are giving feedback on.
       type: text
       options: []
       required: true
     - id: 3
       name: last_session_date
       label: Date of Your Last Session Attended
-      hint: null
+      hint: Pick the date you last attended this program.
       type: date
       options: []
       required: true
     - id: 4
       name: overall_program_satisfaction
       label: Overall satisfaction with the program
-      hint: Scale of 1 to 5.
+      hint: Scale of 1 to 5, where 5 means extremely satisfied.
       type: select_one
       options:
       - 5 - Extremely Satisfied
@@ -39,16 +39,16 @@ inputSchema:
     - id: 5
       name: content_clarity_check
       label: Was the program content easy to understand?
-      hint: null
+      hint: Answer based on how clearly the material and activities were explained.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 6
       name: facilities_rating
       label: Rate the Facilities or Location
-      hint: null
+      hint: Rate the venue, seating, and learning space that hosted the program.
       type: select_one
       options:
       - Excellent
@@ -59,7 +59,7 @@ inputSchema:
     - id: 7
       name: staff_rating
       label: Rate the Staff or Instructors
-      hint: Helpful and professional.
+      hint: Tell us how helpful and professional the team was.
       type: select_one
       options:
       - Very Helpful
@@ -70,25 +70,25 @@ inputSchema:
     - id: 8
       name: favorite_program_aspect_text
       label: What have you enjoyed most about the program?
-      hint: null
+      hint: One or two aspects that stood out to you.
       type: text
       options: []
       required: true
     - id: 9
       name: improvement_areas_text
       label: What could be done to make the program better?
-      hint: We are looking for constructive suggestions.
+      hint: We are looking for constructive suggestions — anything welcome.
       type: text
       options: []
       required: false
     - id: 10
       name: needs_meeting_check
       label: Do you feel the program meets your personal needs?
-      hint: null
+      hint: Answer yes or no based on whether the program served your goals.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: program_outreach_source
@@ -106,29 +106,29 @@ inputSchema:
     - id: 12
       name: future_attendance_intent
       label: Would you attend another program like this?
-      hint: null
+      hint: Answer yes if you would return for a future run.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: additional_comments_text
       label: Any other comments or concerns?
-      hint: null
+      hint: Optional — anything else you want the program team to know.
       type: text
       options: []
       required: false
     - id: 14
       name: follow_up_email
       label: Email Address
-      hint: Only if you would like a follow-up response.
+      hint: Only fill this in if you would like a follow-up response.
       type: email
       options: []
       required: false
     - id: 15
       name: thank_you_footer
-      label: -- Thank You --
+      label: Thank You
       hint: We value your time and feedback.
       type: note
       options: []

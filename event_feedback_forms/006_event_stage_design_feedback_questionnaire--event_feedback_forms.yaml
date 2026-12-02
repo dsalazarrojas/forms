@@ -1,98 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: event_stage_design_feedback_questionnaire
+    title: Event Stage Design Feedback Questionnaire
     pages:
     - id: 1
-      name: event_stage_design_feedback_questionnaire_page_1
-      label: event_stage_design
-      hint: null
+      name: reviewer_name
+      label: Your Name
+      hint: Who is providing this feedback - the organizer, planner, or client contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: stage_design_feedback_questionnaire_page_2
-      label: stage_design
-      hint: null
-      type: text
+      name: event_email
+      label: Email Address
+      hint: Where the production team sends responses to your feedback.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: event_stage_design_feedback_questionnaire_page_3
-      label: Event Stage Design Feedback Questionnaire Page 3
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: The event whose stage design you are reviewing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: event_stage_design_feedback_questionnaire_page_4
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: select_event_stage_design
-      label: Select Event Stage Design
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 6
-      name: select_event_stage_design_1
-      label: Select Event Stage Design 1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 7
-      name: select_event_stage_design_2
-      label: Select Event Stage Design 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 8
-      name: date
-      label: event_date
-      hint: null
+      name: event_date
+      label: Event Date
+      hint: The scheduled date of the event.
       type: date
       options: []
+      required: true
+    - id: 5
+      name: design_stage
+      label: Design Version Reviewed
+      hint: Which version of the stage design this feedback applies to.
+      type: select_one
+      options:
+      - Initial concept
+      - Revised concept
+      - Final design
+      - Post-event review
+      required: true
+    - id: 6
+      name: layout_rating
+      label: Stage Layout Rating
+      hint: Sightlines, stage depth, entrance and exit flow, and presenter positioning.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: false
+    - id: 7
+      name: lighting_av_rating
+      label: Lighting and Audiovisuals Rating
+      hint: Stage lighting plan, LED screens, and audio coverage from the audience perspective.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: false
+    - id: 8
+      name: branding_visibility
+      label: Branding and Backdrop Visibility
+      hint: How well sponsor logos, signage, and the backdrop read on camera and from the back row.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
       required: false
     - id: 9
-      name: event_time
-      label: event_time
-      hint: null
-      type: time
+      name: worked_well
+      label: What Worked Well
+      hint: Specific elements of the design you want kept exactly as they are.
+      type: text
       options: []
       required: false
     - id: 10
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: improvements
+      label: What Should Change
+      hint: Concrete changes you are requesting, e.g. wider stage stairs, taller backdrop, more screen area.
+      type: text
       options: []
       required: false
     - id: 11
-      name: event_email
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: approval_status
+      label: Overall Decision
+      hint: How you'd like the production team to proceed based on this feedback.
+      type: select_one
+      options:
+      - Approve as designed
+      - Approve with the minor changes noted
+      - Request revisions before proceeding
       required: false
     - id: 12
-      name: event_phone
-      label: phone
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Budget constraints, load-in restrictions, or anything else the design team should know.
       type: text
       options: []
       required: false

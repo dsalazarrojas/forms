@@ -1,81 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: hourly_rate_calculator
+    title: Freelance Hourly Rate Calculator
     pages:
     - id: 1
       name: form_title
-      label: Form Title
-      hint: null
+      label: Your Name or Business Name
+      hint: Identifies whose rate calculation this worksheet belongs to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: category
-      label: Category
-      hint: null
+      label: Which Best Describes You?
+      hint: Pick the closest fit — advice differs between, say, educators and contractors.
       type: select_one
       options:
-      - Educators
       - Freelancers
       - Contractors
       - Consultants
-      - Nonprofit Orgs
-      - Small Business Owners
+      - Educators
+      - Nonprofit organizations
+      - Small business owners
       - Other
       required: true
     - id: 3
       name: description
-      label: Description
-      hint: Enter a short description of your services
+      label: What Services Do You Offer?
+      hint: One line, e.g. "brand identity design" or "math tutoring for high schoolers".
       type: text
       options: []
       required: false
     - id: 4
       name: hourly_rate
-      label: Hourly Rate
-      hint: null
+      label: Current Hourly Rate
+      hint: What you charge per hour today, numbers only. Enter 0 if you haven't set a rate yet.
       type: number
       options: []
       required: true
     - id: 5
       name: rate_interval
-      label: Rate Interval
-      hint: null
+      label: How Do You Usually Bill?
+      hint: Pick how clients normally pay you today.
       type: select_one
       options:
-      - Month
-      - Quarterly
-      - Semi-annual
+      - Hourly
+      - Daily rate
+      - Per project
+      - Monthly retainer
+      - Not billing yet
       required: false
     - id: 6
       name: weekly_hours
-      label: Weekly Hours
-      hint: null
+      label: Realistic Billable Hours per Week
+      hint: Hours you can actually invoice — typically 20 to 30 out of a 40-hour week once admin and sales are counted.
       type: number
       options: []
       required: true
     - id: 7
       name: weekly_rate
-      label: Weekly Rate
-      hint: null
+      label: Weekly Income Goal
+      hint: The take-home amount you need each week before setting money aside for taxes.
       type: number
       options: []
       required: true
     - id: 8
       name: weekly_rate_currency
-      label: Weekly Rate Currency
-      hint: null
+      label: Currency
+      hint: The currency all figures in this worksheet use.
       type: select_one
       options:
       - USD
       - EUR
       - GBP
-      required: false
+      required: true
     - id: 9
       name: weekly_rate_rounding
-      label: Weekly Rate Rounding
-      hint: null
+      label: Round the Final Rate
+      hint: How to round your calculated rate — most people pick Up to protect margin.
       type: select_one
       options:
       - Up
@@ -84,29 +86,15 @@ inputSchema:
       required: true
     - id: 10
       name: hourly_rate_notes
-      label: Notes
-      hint: null
-      type: note
+      label: Notes on Costs or Context
+      hint: Software, insurance, workspace, or tax situations that should factor into your rate.
+      type: text
       options: []
       required: false
     - id: 11
-      name: form_description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: category_other
-      label: Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: category_non_profit_org
-      label: Non-profit Org
-      hint: null
+      label: Other Category Details
+      hint: If you chose "Other" above, describe your line of work here.
       type: text
       options: []
       required: false

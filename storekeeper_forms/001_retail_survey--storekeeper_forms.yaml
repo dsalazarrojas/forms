@@ -1,149 +1,150 @@
 inputSchema:
   type: object
   properties:
-    title: Retail Survey
+    title: Retail Store Visit Feedback Survey
     pages:
     - id: 1
       name: customer_name
-      label: customer name
-      hint: null
+      label: Your Name
+      hint: Enter your name or leave blank to stay anonymous
       type: text
       options: []
       required: false
     - id: 2
-      name: prophets_number
-      label: prophets count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: price_range
-      label: price range
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: product_id
-      label: product name
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: store_address
-      label: store location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
       name: visit_date
-      label: visit date
-      hint: null
+      label: Date of Visit
+      hint: Select the date you visited the store
       type: date
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 3
       name: visit_time
-      label: visit time
-      hint: null
+      label: Time of Visit
+      hint: Select the approximate time you visited
       type: time
       options: []
       required: false
-    - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+    - id: 4
+      name: store_location
+      label: Store Location Visited
+      hint: Enter the store name or address you visited
+      type: text
       options: []
+      required: true
+    - id: 5
+      name: visit_purpose
+      label: Purpose of Your Visit
+      hint: Select the main reason for your visit
+      type: select_one
+      options:
+      - Browsing
+      - Specific product purchase
+      - Return or exchange
+      - Product inquiry
+      - Other
+      required: false
+    - id: 6
+      name: product_category
+      label: Product Category
+      hint: Select the type of product you were looking for
+      type: select_one
+      options:
+      - Apparel
+      - Electronics
+      - Groceries
+      - Home goods
+      - Other
+      required: false
+    - id: 7
+      name: product_availability
+      label: Did You Find What You Were Looking For?
+      hint: Select whether the product you wanted was available
+      type: select_one
+      options:
+      - Yes, found everything
+      - Found some items
+      - Did not find what I needed
+      required: true
+    - id: 8
+      name: staff_helpfulness
+      label: How Helpful Was the Staff?
+      hint: Rate the helpfulness of the store staff
+      type: select_one
+      options:
+      - Very helpful
+      - Helpful
+      - Neutral
+      - Not helpful
+      - Did not interact with staff
       required: false
     - id: 9
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
+      name: store_cleanliness
+      label: How Would You Rate Store Cleanliness and Organization?
+      hint: Rate the cleanliness and tidiness of the store
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Acceptable
+      - Needs improvement
+      - Poor
       required: false
     - id: 10
-      name: store_manager_name
-      label: store manager name
-      hint: null
-      type: text
-      options: []
+      name: checkout_experience
+      label: How Was Your Checkout Experience?
+      hint: Rate the speed and friendliness at checkout
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Acceptable
+      - Needs improvement
+      - Poor
       required: false
     - id: 11
-      name: store_manager_email
-      label: store manager email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: overall_rating
+      label: Overall Experience Rating
+      hint: Rate your overall visit on a scale of 1 to 5
+      type: select_one
+      options:
+      - 5 - Excellent
+      - 4 - Good
+      - 3 - Average
+      - 2 - Below average
+      - 1 - Poor
+      required: true
     - id: 12
-      name: store_manager_phone
-      label: store manager phone
-      hint: null
-      type: text
-      options: []
+      name: likelihood_to_return
+      label: How Likely Are You to Return?
+      hint: Select how likely you are to shop here again
+      type: select_one
+      options:
+      - Very likely
+      - Somewhat likely
+      - Neutral
+      - Unlikely
+      - Very unlikely
       required: false
     - id: 13
-      name: store_address
-      label: store location
-      hint: null
+      name: additional_comments
+      label: Additional Comments or Suggestions
+      hint: Share any other feedback to help us improve
       type: text
       options: []
       required: false
     - id: 14
-      name: store_city
-      label: store city
-      hint: null
-      type: text
+      name: email
+      label: Email Address for Follow-Up
+      hint: Enter your email if you would like us to follow up on your feedback
+      type: email
       options: []
       required: false
     - id: 15
-      name: store_state
-      label: store state
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: store_zip
-      label: store zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: product_type
-      label: product type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: price_range
-      label: price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: rating
-      label: rating
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
+      name: contact_consent
+      label: May We Contact You About Your Feedback?
+      hint: Select whether you give permission to be contacted
+      type: select_one
+      options:
+      - Yes, you may contact me
+      - No, do not contact me
       required: false

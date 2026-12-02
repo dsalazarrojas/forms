@@ -1,60 +1,26 @@
-# financial_services_agent_registration_form - Help Guide
+# Financial Services Agent Registration
+
 ## Purpose
-The financial services agent registration form is designed to gather essential information from agents who want to be recognized and authorized as financial service providers. This guide will walk you through the form fields and their explanations to ensure accurate completion.
+This registration form is for individuals who wish to be listed as a financial services agent with your organization. It is used by applicants to provide contact, business, and licensing details, and by your team to review eligibility and follow up. The form collects self-reported information for an initial registration request; it is not itself a license verification or approval.
 
 ## How To Complete This Form
-1. Click on the 'Submit' button at the end of the form to initiate the registration process.
-2. Fill in the required fields with accurate information:
-    - **Agent Info**: Provide a brief description about yourself as an agent.
-    - **Agent Phone**: Enter your phone number.
-    - **Agent Email**: Enter your work email address.
-    - **Agent Address**: Enter your work address.
-    - **Agent Zip**: Enter your zip code for the agent address.
-    - **Agent Country**: Select your country from the dropdown list (optional but recommended).
-    - **Agent State**: Select your state from the dropdown list (optional but recommended).
-    - **Agent City**: Enter your work city.
-    - **Agent Company**: Enter your work company name (if applicable).
-    - **Agent Position**: Enter your position or title within the company (if applicable).
-    - **Agent Licensing Info**: Enter any necessary licensing information (if applicable).
-    - **Agent Licensing Type**: Select whether you have any licensing information (optional).
-    - **Agent Agency**: Select whether you have an agency affiliation (optional).
-    - **Agent License Number**: Enter any license number associated with your work (if applicable).
-    - **Agent National ID**: Enter your national ID number (if applicable).
-    - **Agent Business Name**: Enter the name of your business (if applicable).
-    - **Agent Business Address**: Enter the address of your business (if applicable).
-    - **Agent Business Phone**: Enter the phone number of your business (if applicable).
-    - **Agent Business Email**: Enter the email address of your business (if applicable).
-    - **Agent Business Zip**: Enter the zip code of your business (if applicable).
-    - **Agent Fax**: Enter the fax number of your business (if applicable).
-    - **Date Registered**: Enter the date you registered as a financial services agent (if applicable).
+1. Enter your full legal name, business email, and phone number.
+2. Provide your business or agency name, full business address, city, state, and country.
+3. Select your license type, enter your license number and licensing authority if applicable, and indicate your years of experience and any agency affiliation.
+4. Review the accuracy acknowledgment, select the confirming option, and submit. Keep copies of any licensing documents your organization may request separately.
 
 ## Field-by-Field Explanation
-- **First Page**: Enter a brief description of the page (not directly applicable, this is just the title).
-- **Agent Info**: A brief description about yourself as an agent.
-- **Agent Name**: Enter your name.
-- **Agent Phone**: Enter your phone number.
-- **Agent Email**: Enter your work email address.
-- **Agent Address**: Enter your work address.
-- **Agent Zip**: Enter your zip code for the agent address.
-- **Agent Country**: Select your country from the dropdown list.
-- **Agent State**: Select your state from the dropdown list.
-- **Agent City**: Enter your work city.
-- **Agent Company**: Enter your work company name (if applicable).
-- **Agent Position**: Enter your position or title within the company (if applicable).
-- **Agent Licensing Info**: Enter any necessary licensing information (if applicable).
-- **Agent Licensing Type**: Select whether you have any licensing information (optional).
-- **Agent Agency**: Select whether you have an agency affiliation (optional).
-- **Agent License Number**: Enter any license number associated with your work (if applicable).
-- **Agent National ID**: Enter your national ID number (if applicable).
-- **Agent Business Name**: Enter the name of your business (if applicable).
-- **Agent Business Address**: Enter the address of your business (if applicable).
-- **Agent Business Phone**: Enter the phone number of your business (if applicable).
-- **Agent Business Email**: Enter the email address of your business (if applicable).
-- **Agent Business Zip**: Enter the zip code of your business (if applicable).
-- **Agent Fax**: Enter the fax number of your business (if applicable).
-- **Date Registered**: Enter the date you registered as a financial services agent (if applicable).
+* **Full Legal Name** — Exactly as on your licensing documents. Required.
+* **Business Email Address** — Work email for registration correspondence. Required; must be valid email format.
+* **Business Phone Number** — Primary work number. Required.
+* **Business or Agency Name** — Registered name or Individual Practitioner if independent. Optional.
+* **Business Address, City, State or Province, Country** — Where you conduct business. Street, city, state, and country are required so mail and jurisdiction can be determined.
+* **License Type Held** — Insurance Agent, Securities Representative, Mortgage Loan Originator, Other, or Currently Applying. Required.
+* **License Number** — As shown on your certificate, or Applying if pending. Optional at submission but will be needed before any approval.
+* **Licensing Authority or Regulator** — Such as State Department of Insurance or FINRA. Optional and helps speed verification.
+* **Years of Experience** — Less than 1 year through More than 10 years. Optional.
+* **Agency or Broker-Dealer Affiliation** — Name of supervising agency, if any. Optional.
+* **Information Accuracy Acknowledgment** — Confirms the information is true and complete to the best of your knowledge. Required; do not submit if you need to make corrections.
 
-## Tips
-- Ensure you provide accurate and complete information to avoid any delays or errors in the registration process.
-- Review each field carefully to understand the required information.
-- If you need help or clarification on any field, contact the administration for assistance.
+## Before Publishing
+This form does not verify licenses and does not imply regulatory approval, compliance, or authorization to act as a financial services provider. Customize license types and jurisdiction fields to match the products and regions you actually support, and route submissions to staff trained to independently verify license status with the relevant regulator before any listing or approval. Avoid collecting sensitive identifiers such as Social Security numbers, full national IDs, or bank account details through this form — if you need them for a later background check, collect them only through a secure, compliant process with a clear privacy notice and retention policy. Clearly state your eligibility criteria, review timeline, and that submission does not guarantee acceptance.

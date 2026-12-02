@@ -1,101 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: renaissance_and_reformation_assessment_form
+    title: Renaissance and Reformation Assessment
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: Assessment Instructions
+      hint: Answer every question on your own. Multiple choice questions are auto-scored; written answers are graded by your teacher.
       type: note
       options: []
       required: false
     - id: 2
-      name: section_1_q1
-      label: section_1_q1
-      hint: null
+      name: student_name
+      label: Student Full Name
+      hint: Your name as it appears on the class roster.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: section_1_q1_self
-      label: section_1_q1_self
-      hint: null
-      type: time
+      name: class_period
+      label: Class Period
+      hint: e.g. World History Period 5.
+      type: text
       options: []
       required: false
     - id: 4
-      name: section_1_q2
-      label: section_1_q2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: section_1_q3
-      label: section_1_q3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: self_assessment
-      label: self_assessment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: section_2_q1
-      label: section_2_q1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: section_2_q2
-      label: section_2_q2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: section_2_q3
-      label: section_2_q3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: section_2_q4
-      label: section_2_q4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: section_2_q5
-      label: section_2_q5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: date
-      label: date
-      hint: null
+      label: Assessment Date
+      hint: The date you are taking this assessment.
       type: date
       options: []
+      required: true
+    - id: 5
+      name: section_1_q1
+      label: 'Section 1 - The Renaissance began in which country?'
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - Italy
+      - France
+      - England
+      - Spain
+      required: true
+    - id: 6
+      name: section_1_q2
+      label: Section 1 - Select every figure associated with the Italian Renaissance.
+      hint: Choose all that apply.
+      type: select_multiple
+      options:
+      - Leonardo da Vinci
+      - Michelangelo
+      - Lorenzo de Medici
+      - Martin Luther
+      required: true
+    - id: 7
+      name: section_1_q3
+      label: Section 1 - In one or two sentences, what did humanism emphasize during the Renaissance?
+      hint: Focus on what humanists valued about people and classical learning.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: section_2_q1
+      label: Section 2 - Who started the Protestant Reformation by publishing the Ninety-Five Theses in 1517?
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - Martin Luther
+      - John Calvin
+      - King Henry VIII
+      - Ulrich Zwingli
+      required: true
+    - id: 9
+      name: section_2_q2
+      label: Section 2 - Select every outcome of the Reformation.
+      hint: Choose all that apply.
+      type: select_multiple
+      options:
+      - Formation of Lutheran churches
+      - Catholic Counter-Reformation
+      - Decades of religious conflict in Europe
+      - Fall of the Byzantine Empire
+      required: true
+    - id: 10
+      name: section_2_q3
+      label: Section 2 - Explain one way the printing press helped spread Reformation ideas.
+      hint: Two to three sentences.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: self_assessment
+      label: Topics You Want Reviewed Before the Unit Test
+      hint: Optional - your teacher uses this to plan the review session.
+      type: select_multiple
+      options:
+      - Renaissance art and humanism
+      - Printing press and spread of ideas
+      - Key Reformation figures
+      - Counter-Reformation
+      - None - I feel prepared
       required: false

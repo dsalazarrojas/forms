@@ -12,75 +12,75 @@
 inputSchema:
   type: object
   properties:
-    title: elevator_maintenance_log
+    title: Elevator Maintenance Log
     pages:
     - id: 1
       name: form_header
-      label: Form Header
-      hint: null
+      label: Elevator Maintenance Log
+      hint: Complete one entry per elevator per service visit.
       type: text
       options: []
       required: false
     - id: 2
       name: facility_info
-      label: facility_info
-      hint: null
+      label: Facility or building name
+      hint: Name of the building where the elevator is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: elevator_make
-      label: Elevator Make
-      hint: null
+      label: Elevator make
+      hint: Manufacturer of the elevator unit, if known (for example Otis or Kone).
       type: text
       options: []
       required: false
     - id: 4
       name: elevator_model
-      label: elevator_model
-      hint: null
+      label: Elevator model
+      hint: Model designation from the manufacturer's plate inside the car or machine room.
       type: text
       options: []
       required: false
     - id: 5
       name: elevator_location
-      label: elevator_location
-      hint: null
+      label: Elevator location within facility
+      hint: Which unit was serviced, for example "Lobby elevator" or "Car 3, north stack".
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: last_service_date
-      label: Last Service Date
-      hint: Date of last service
+      label: Date of this service visit
+      hint: The day the maintenance work was carried out.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: next_service_due
-      label: Next Service Due
-      hint: Date of next service
+      label: Next service due
+      hint: Scheduled date for the next routine maintenance visit.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: service_history
-      label: Service History
-      hint: null
+      label: Work performed this visit
+      hint: Summarize the checks and repairs completed, such as door roller adjustment or rope inspection.
       type: text
       options: []
       required: false
     - id: 9
       name: notes
-      label: Notes
-      hint: null
+      label: Notes and observations
+      hint: Anything to watch between now and the next visit, such as unusual noise or slow leveling.
       type: text
       options: []
       required: false
     - id: 10
       name: form_signature
-      label: Form Signature
-      hint: null
-      type: note
+      label: Serviced by (name)
+      hint: Full name of the technician who performed the work, confirming the entries above are accurate.
+      type: text
       options: []
-      required: false
+      required: true

@@ -1,192 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: post_rain_transport_inspection_form
+    title: Post-Rain Vehicle Safety Inspection
     pages:
     - id: 1
-      name: user_name
-      label: User Name
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person conducting this post-rain inspection
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_type
-      label: Vehicle Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: vehicle_number
-      label: Vehicle Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: driver_name
-      label: Driver Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: vehicle_condition
-      label: Vehicle Condition
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: odometer_reading
-      label: Odometer Reading
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: safety_checkpoints
-      label: Safety Checkpoints
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: vehicle_mileage
-      label: Vehicle Mileage
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
       name: inspection_date
       label: Inspection Date
-      hint: null
+      hint: Date the inspection is performed (MM/DD/YYYY)
       type: date
       options: []
-      required: false
-    - id: 10
-      name: time_of_inspection
-      label: Time of Inspection
-      hint: null
+      required: true
+    - id: 3
+      name: inspection_time
+      label: Inspection Time
+      hint: Time inspection started in local time
       type: time
       options: []
       required: false
+    - id: 4
+      name: vehicle_identifier
+      label: Vehicle Number / License Plate
+      hint: Registration or fleet number of the vehicle being inspected
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: vehicle_details
+      label: Vehicle Make and Model
+      hint: E.g., Toyota Hilux 2021, Ford Transit, or similar
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: driver_name
+      label: Assigned Driver
+      hint: Name of the driver assigned to this vehicle
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: odometer_reading
+      label: Odometer Reading (km)
+      hint: Current odometer value at time of inspection
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: rain_exposure
+      label: Rain Exposure Duration
+      hint: How long the vehicle was exposed to rain before inspection
+      type: select_one
+      options:
+      - Light / Brief Shower
+      - Several Hours
+      - Overnight
+      - Continuous Heavy Rain
+      required: false
+    - id: 9
+      name: safety_checkpoints
+      label: Post-Rain Safety Checkpoints
+      hint: Check all items you inspected after the rain event
+      type: select_multiple
+      options:
+      - Brakes and Brake Fluid
+      - Tires and Tire Pressure
+      - Lights and Electrics
+      - Windshield Wipers and Fluid
+      - Undercarriage for Water Ingress
+      - Engine Bay and Fluids
+      - Cargo Area Seals
+      required: true
+    - id: 10
+      name: vehicle_condition
+      label: Overall Vehicle Condition
+      hint: Your overall assessment after completing the checkpoints
+      type: select_one
+      options:
+      - Roadworthy — No Issues Found
+      - Minor Issues — Safe to Operate with Caution
+      - Major Issues — Do Not Operate
+      required: true
     - id: 11
       name: inspection_result
       label: Inspection Result
-      hint: null
+      hint: Final pass / fail decision for post-rain clearance
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Pass — Cleared for Service
+      - Conditional Pass — Repairs Needed Within 48 Hours
+      - Fail — Grounded Until Repaired
+      required: true
     - id: 12
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: email
-      label: Email
-      hint: null
+      name: inspector_email
+      label: Inspector Email
+      hint: Work email for follow-up on this inspection
       type: email
       options: []
       required: false
+    - id: 13
+      name: inspector_phone
+      label: Inspector Phone
+      hint: Mobile number where you can be reached about this inspection
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: additional_comments
+      label: Additional Comments or Defects Noted
+      hint: Describe any defects, photos taken, or parts needing replacement
       type: text
-      options: []
-      required: false
-    - id: 15
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: vehicle_year
-      label: Vehicle Year
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: vehicle_make
-      label: Vehicle Make
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: vehicle_model
-      label: Vehicle Model
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: vehicle_color
-      label: Vehicle Color
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: vehicle_type_2
-      label: Vehicle Type 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: vehicle_condition_2
-      label: Vehicle Condition 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: vehicle_year_2
-      label: Vehicle Year 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: driver_name_2
-      label: Driver Name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: vehicle_number_2
-      label: Vehicle Number 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: vehicle_mileage_2
-      label: Vehicle Mileage 2
-      hint: null
-      type: number
       options: []
       required: false

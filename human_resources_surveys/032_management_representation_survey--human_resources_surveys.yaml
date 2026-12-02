@@ -15,178 +15,155 @@ inputSchema:
     title: Management Representation Survey
     pages:
     - id: 1
-      name: manager_feedback
-      label: Manager Feedback
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: This survey asks employees for honest feedback on management effectiveness, leadership, culture, communication, teamwork, and support. Your responses help improve the workplace. Participation is voluntary and feedback is handled confidentially.
+      type: note
       options: []
       required: false
     - id: 2
       name: department
-      label: Department
-      hint: Which department are you part of?
+      label: Department or Team
+      hint: Optional - enter your department or team only if you are comfortable sharing it.
       type: text
       options: []
       required: false
     - id: 3
       name: management_effectiveness
-      label: Management Effectiveness
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: How Effective Do You Feel Management Is Overall?
+      hint: Rate your overall impression of how management leads the organization.
+      type: select_one
+      options:
+      - Very effective
+      - Somewhat effective
+      - Neutral
+      - Somewhat ineffective
+      - Very ineffective
+      required: true
     - id: 4
-      name: effective
-      label: Effective
-      hint: How do you feel about the effectiveness of management in your workplace?
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: not_effective
-      label: Not Effective
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: neutral
-      label: Neutral
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: manager_leadership
-      label: Manager's Leadership
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: inspiring
-      label: Inspiring
-      hint: How does your manager inspire and motivate you?
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: supportive
-      label: Supportive
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: disengaging
-      label: Disengaging
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
+      label: How Would You Describe Your Manager's Leadership?
+      hint: Choose the option that best describes your direct manager's leadership style.
+      type: select_one
+      options:
+      - Inspiring
+      - Motivating
+      - Neutral
+      - Disengaging
+      required: true
+    - id: 5
+      name: manager_support
+      label: How Supported Do You Feel by Your Manager?
+      hint: Rate the level of support you receive from your direct manager.
+      type: select_one
+      options:
+      - Very supported
+      - Somewhat supported
+      - Neutral
+      - Somewhat unsupported
+      - Very unsupported
+      required: true
+    - id: 6
       name: culture
-      label: Culture
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: How Would You Describe the Workplace Culture?
+      hint: Choose the option that best describes the atmosphere in your workplace.
+      type: select_one
+      options:
+      - Open
+      - Mixed
+      - Closed
+      - Not sure
+      required: true
+    - id: 7
+      name: communication
+      label: How Would You Rate Communication in Your Organization?
+      hint: Rate how clearly information is shared within your team and across the organization.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      required: true
+    - id: 8
+      name: teamwork
+      label: How Would You Rate Teamwork in Your Department?
+      hint: Rate how well your team collaborates on shared work.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Needs improvement
+      required: true
+    - id: 9
+      name: recognition
+      label: How Often Is Good Work Recognized?
+      hint: Choose how often you feel good work is acknowledged.
+      type: select_one
+      options:
+      - Frequently
+      - Sometimes
+      - Rarely
+      - Never
+      required: true
+    - id: 10
+      name: workload_fairness
+      label: How Fairly Is Workload Distributed?
+      hint: Rate how fairly you feel workload is shared across your team.
+      type: select_one
+      options:
+      - Very fair
+      - Somewhat fair
+      - Neutral
+      - Somewhat unfair
+      - Very unfair
+      required: true
+    - id: 11
+      name: career_growth
+      label: How Would You Rate Opportunities for Growth?
+      hint: Rate the opportunities you see to develop in your role.
+      type: select_one
+      options:
+      - Very good
+      - Somewhat good
+      - Neutral
+      - Poor
+      required: true
     - id: 12
-      name: open
-      label: Open
-      hint: What kind of culture do you think is most prevalent at your workplace?
+      name: manager_strengths
+      label: What Does Your Manager Do Well?
+      hint: Optional - describe what your manager does well.
       type: text
       options: []
       required: false
     - id: 13
-      name: closed
-      label: Closed
-      hint: null
+      name: manager_improvements
+      label: What Could Your Manager Do Differently?
+      hint: Optional - describe anything your manager could change to support you better.
       type: text
       options: []
       required: false
     - id: 14
-      name: neutral
-      label: Neutral
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional - share any other feedback about management or your workplace.
       type: text
       options: []
       required: false
     - id: 15
-      name: communication
-      label: Communication
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: follow_up
+      label: Would You Like HR to Follow Up With You?
+      hint: Select 'True' if you want HR to contact you about a concern you raised.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 16
-      name: excellent
-      label: Excellent
-      hint: How would you rate communication within your team and the organization?
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: good
-      label: Good
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: poor
-      label: Poor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: teamwork
-      label: Teamwork
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: collaborative
-      label: Collaborative
-      hint: How would you rate the level of teamwork within your department or team?
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: good
-      label: Good
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: needs_improvement
-      label: Needs Improvement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: support
-      label: Support
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: available
-      label: Available
-      hint: How would you rate the level of support from your manager for your role
-        and responsibilities?
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: not_available
-      label: Not Available
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Optional - enter your email if you requested follow-up and are comfortable being contacted.
+      type: email
       options: []
       required: false

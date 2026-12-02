@@ -1,192 +1,143 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: patient belongings inventory form
+    title: Patient Belongings Inventory Form
     pages:
     - id: 1
-      name: patient_belonging
-      label: Patient Belonging
-      hint: null
+      name: patient_name
+      label: Patient Full Name
+      hint: The patient whose belongings are being logged.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: Full name of patient
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: item_category
-      label: item category
-      hint: null
-      type: select_one
-      options:
-      - Category 1
-      - Category 2
-      - Category 3
-      required: false
-    - id: 4
-      name: item_description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: item_status
-      label: Status
-      hint: null
-      type: select_multiple
-      options:
-      - Status 1
-      - Status 2
-      - Status 3
-      required: false
-    - id: 6
-      name: item_quantity
-      label: Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: item_value
-      label: Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: item_date_brought
-      label: Date Brought
-      hint: Date brought to hospital
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to match this inventory to the right patient record.
       type: date
       options: []
-      required: false
-    - id: 9
-      name: item_time_brought
-      label: Time Brought
-      hint: Time brought to hospital
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: contact_person
-      label: Contact Person
-      hint: null
+      required: true
+    - id: 3
+      name: unit_room_number
+      label: Unit and Room Number
+      hint: Where the patient is staying, e.g. Ward 3, Room 12B.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: admission_date
+      label: Admission Date
+      hint: The date the patient was admitted with these items.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: item_category
+      label: Item Category
+      hint: Choose the type of belonging you are adding to the list.
+      type: select_one
+      options:
+      - Clothing and footwear
+      - Eyeglasses or hearing aids
+      - Dentures or dental appliances
+      - Jewelry and valuables
+      - Electronics and chargers
+      - Medications brought from home
+      - Documents and identification
+      - Other
+      required: true
+    - id: 6
+      name: item_description
+      label: Item Description
+      hint: Brand, color, size, and any marks that make this item identifiable.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: item_quantity
+      label: Quantity
+      hint: How many of this item are being handed over, e.g. 2 shirts.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: item_condition
+      label: Condition When Received
+      hint: How the item looked when staff took custody of it.
+      type: select_one
+      options:
+      - New or like new
+      - Normal wear
+      - Already damaged
+      - Needs repair
+      required: true
+    - id: 9
+      name: storage_location
+      label: Where the Item Is Kept
+      hint: Confirm with staff where the item will be stored during the stay.
+      type: select_one
+      options:
+      - With the patient at bedside
+      - Patient closet
+      - Nursing station
+      - Facility safe
+      - Taken home by family
+      required: true
+    - id: 10
+      name: declared_valuable
+      label: Valuable Declaration
+      hint: Items declared valuable are usually kept in the facility safe under its valuables policy.
+      type: select_one
+      options:
+      - Declared as a valuable
+      - Not declared as a valuable
+      required: true
     - id: 11
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: family_contact_name
+      label: Family Contact Name
+      hint: Someone who can collect belongings if the patient cannot. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 12
-      name: email_contact
-      label: Email Contact
-      hint: null
-      type: email
+      name: family_contact_phone
+      label: Family Contact Phone
+      hint: Daytime phone number for the person named above.
+      type: tel
       options: []
       required: false
     - id: 13
-      name: patient_name
-      label: Patient Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: patient_dob
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: patient_address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: patient_phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: patient_email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: patient_gender
-      label: Gender
-      hint: M/F
+      name: release_authorization
+      label: Release Authorization
+      hint: Who is allowed to collect these belongings at discharge.
       type: select_one
       options:
-      - Male
-      - Female
-      - Other
-      required: false
-    - id: 19
-      name: patient_status
-      label: Status
-      hint: null
-      type: select_multiple
-      options:
-      - Status 1
-      - Status 2
-      - Status 3
-      required: false
-    - id: 20
-      name: medical_condition
-      label: Medical Condition
-      hint: null
+      - Only the patient, in person
+      - Patient or the family contact listed above
+      - Family contact may collect without the patient present
+      required: true
+    - id: 14
+      name: collector_signature
+      label: Signature
+      hint: Patient signs; if signing on the patient's behalf, add your name and relationship in the description area of the last page.
       type: text
       options: []
-      required: false
-    - id: 21
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      required: true
+    - id: 15
+      name: inventory_date
+      label: Date Completed
+      hint: The date this inventory was signed.
+      type: date
       options: []
-      required: false
-    - id: 22
-      name: item_location
-      label: Item Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: patient_weight
-      label: Weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: patient_height
-      label: Height
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: patient_allergies
-      label: Allergies
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

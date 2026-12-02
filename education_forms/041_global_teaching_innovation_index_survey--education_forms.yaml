@@ -4,178 +4,160 @@ inputSchema:
     title: Global Teaching Innovation Index Survey
     pages:
     - id: 1
-      name: global_teaching_innovation_index_survey
+      name: survey_intro
       label: Survey Introduction
-      hint: null
-      type: text
+      hint: This survey is completed by an administrator or faculty lead and collects institution details plus innovation practices across subject areas.
+      type: note
       options: []
       required: false
     - id: 2
       name: institution_name
       label: Institution Name
-      hint: null
+      hint: Enter your institution's full name.
       type: text
       options: []
       required: true
     - id: 3
-      name: institution_address
-      label: Institution Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: institution_type
+      label: Institution Type
+      hint: Select the type of institution you represent.
+      type: select_one
+      options:
+      - K-12 school
+      - Community college
+      - University
+      - Vocational or technical school
+      - Language school
+      - Other
+      required: true
     - id: 4
       name: department_name
       label: Department Name
-      hint: null
-      type: select_one
-      options:
-      - Select One
-      - Other
+      hint: Enter the department or academic unit responding, for example "Modern Languages."
+      type: text
+      options: []
       required: true
     - id: 5
-      name: number_of_faculty_members
-      label: Number Of Faculty Members
-      hint: null
+      name: number_of_students
+      label: Number of Students
+      hint: Enter the approximate number of students at your institution.
       type: number
       options: []
       required: true
     - id: 6
-      name: number_of_employees
-      label: Number Of Employees
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: number_of_students
-      label: Number Of Students
-      hint: null
+      name: number_of_faculty
+      label: Number of Teaching Faculty
+      hint: Enter the number of full-time teaching staff.
       type: number
       options: []
       required: true
-    - id: 8
-      name: number_of_part_time_fellows
-      label: Number Of Part-time Fellows
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: years_of_experience
-      label: Years Of Experience
-      hint: null
+    - id: 7
+      name: years_teaching_innovation
+      label: Years Promoting Innovation
+      hint: Enter how many years your institution has actively promoted innovative teaching.
       type: number
       options: []
       required: false
-    - id: 10
-      name: innovation_in_english_language
-      label: Innovation in English Language
-      hint: null
+    - id: 8
+      name: innovation_in_english
+      label: Innovation in English Language Teaching
+      hint: Rate the level of teaching innovation in English language instruction.
       type: select_one
       options:
-      - Select One
-      - Other
+      - Not yet started
+      - Emerging
+      - Developing
+      - Established
+      - Leading
+      required: true
+    - id: 9
+      name: innovation_in_math
+      label: Innovation in Math Teaching
+      hint: Rate the level of teaching innovation in mathematics instruction.
+      type: select_one
+      options:
+      - Not yet started
+      - Emerging
+      - Developing
+      - Established
+      - Leading
+      required: true
+    - id: 10
+      name: innovation_in_science
+      label: Innovation in Science Teaching
+      hint: Rate the level of teaching innovation in science instruction.
+      type: select_one
+      options:
+      - Not yet started
+      - Emerging
+      - Developing
+      - Established
+      - Leading
       required: true
     - id: 11
-      name: innovation_in_math
-      label: Innovation in Math
-      hint: null
+      name: innovation_in_social_sciences
+      label: Innovation in Social Sciences Teaching
+      hint: Rate the level of teaching innovation in social science instruction.
       type: select_one
       options:
-      - Select One
-      - Other
+      - Not yet started
+      - Emerging
+      - Developing
+      - Established
+      - Leading
       required: true
     - id: 12
-      name: innovation_in_science
-      label: Innovation in Science
-      hint: null
-      type: select_one
+      name: innovation_approaches
+      label: Innovative Approaches in Use
+      hint: Mark every innovative approach your institution currently uses.
+      type: select_multiple
       options:
-      - Select One
+      - Project-based learning
+      - Flipped classrooms
+      - Technology-enabled learning
+      - Competency-based assessment
+      - Peer-to-peer teaching
+      - Interdisciplinary curricula
+      - AI-assisted tools
       - Other
       required: true
     - id: 13
-      name: innovation_in_social_sciences
-      label: Innovation in Social Sciences
-      hint: null
-      type: select_one
+      name: innovation_barriers
+      label: Main Barriers to Innovation
+      hint: Mark the main barriers your institution faces in adopting innovation.
+      type: select_multiple
       options:
-      - Select One
-      - Other
+      - Funding
+      - Staff training
+      - Technology access
+      - Time constraints
+      - Institutional resistance
+      - Student readiness
+      - Not applicable
       required: true
     - id: 14
-      name: innovation_in_english_language_2
-      label: Innovation In English Language 2
-      hint: null
-      type: select_multiple
+      name: innovation_rating
+      label: Overall Innovation Rating
+      hint: Rate your institution's overall level of teaching innovation.
+      type: select_one
       options:
-      - Select One
-      - Select Two
-      - Select Three
-      required: false
+      - Very low
+      - Low
+      - Moderate
+      - High
+      - Very high
+      required: true
     - id: 15
-      name: innovation_in_math_2
-      label: Innovation In Math 2
-      hint: null
-      type: select_multiple
-      options:
-      - Select One
-      - Select Two
-      - Select Three
+      name: innovation_hours_per_week
+      label: Hours of Innovative Teaching Per Week
+      hint: Enter the average hours per week staff spend on innovative teaching activities.
+      type: number
+      options: []
       required: false
     - id: 16
-      name: innovation_in_science_2
-      label: Innovation In Science 2
-      hint: null
-      type: select_multiple
-      options:
-      - Select One
-      - Select Two
-      - Select Three
-      required: false
-    - id: 17
-      name: innovation_in_social_sciences_2
-      label: Innovation In Social Sciences 2
-      hint: null
-      type: select_multiple
-      options:
-      - Select One
-      - Select Two
-      - Select Three
-      required: false
-    - id: 18
-      name: total_hours_per_week
-      label: Total Hours Per Week
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: innovation_rating
-      label: Innovation Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: average_hours_per_student
-      label: Average Hours Per Student
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: average_hours_per_faculty
-      label: Average Hours Per Faculty
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: total_funds_earmarked
-      label: Total Funds Earned
-      hint: null
-      type: number
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else about your institution's teaching innovation practices.
+      type: text
       options: []
       required: false

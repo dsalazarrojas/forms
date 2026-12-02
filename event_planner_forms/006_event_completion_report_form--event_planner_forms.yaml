@@ -4,75 +4,58 @@ inputSchema:
     title: Event Completion Report Form
     pages:
     - id: 1
-      name: event_completion_report_form
-      label: event_completion_report
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: event_completion_report_form
-      label: title
-      hint: null
+      name: event_title
+      label: Event Title
+      hint: Enter the name of the event you are reporting on.
       type: text
       options: []
       required: true
+    - id: 2
+      name: start_date
+      label: Start Date
+      hint: Enter the first day of the event.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: event_completion_report_form
-      label: start_date
-      hint: null
+      name: end_date
+      label: End Date
+      hint: Enter the last day of the event.
       type: date
       options: []
       required: true
     - id: 4
-      name: event_completion_report_form
-      label: end_date
-      hint: null
-      type: date
+      name: event_description
+      label: Event Description
+      hint: Provide a brief description of the event, including any notable details or outcomes.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: event_completion_report_form
-      label: description
-      hint: null
+      name: feedback
+      label: Feedback
+      hint: Share any feedback or comments about the event, including what went well and what fell short.
       type: text
       options: []
       required: false
     - id: 6
-      name: event_completion_report_form
-      label: feedback
-      hint: null
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: Note anything that should change or be handled differently next time.
       type: text
       options: []
       required: false
     - id: 7
-      name: event_completion_report_form
-      label: areas_for_improvement
-      hint: null
+      name: future_planning_efforts
+      label: Future Planning Efforts
+      hint: Outline any plans or actions you will take to build on the event in the future.
       type: text
       options: []
       required: false
     - id: 8
-      name: event_completion_report_form
-      label: future_planning_efforts
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: event_completion_report_form
-      label: event_completion_status
-      hint: null
-      type: select_one
-      options:
-      - completed
-      - in progress
-      - cancelled
-      required: true
-    - id: 10
-      name: event_completion_report_form
-      label: event_completion_status
-      hint: null
+      name: event_completion_status
+      label: Event Completion Status
+      hint: Select the current status of the event.
       type: select_one
       options:
       - completed

@@ -1,56 +1,31 @@
-<thinking>
+# Sustainable Grain Producer Registration - Help Guide
 
-To create a well-structured and user-friendly help guide for the sustainable grain producer registration form, we need to consider the purpose and requirements of the form, as well as how users will interact with it. The form seems to be designed for farmers to register their farm and provide relevant details about their sustainable grain production practices. It appears to be a critical form for buyers to verify the authenticity and quality of the grain products.
-
-Let's assume that this form is used by farmers to register their farm and provide information about their sustainable grain production practices. This will help buyers to verify the authenticity and quality of the grain products.
-
-To avoid duplication, we will ensure that each field is explained clearly and concisely, making it easy for users to understand what information is required and how to fill it out correctly.
-
-<HR>
-
-# sustainable_grain_producer_registration - Help Guide
 ## Purpose
-The sustainable grain producer registration form is designed for farmers to register their farm and provide information about their sustainable grain production practices. This form helps buyers to verify the authenticity and quality of the grain products.
+
+This form lets grain farmers register their farm with a sustainable grain program or buyer network. It is used by producers to share farm location, size, crop types, and sustainability practices, and by program staff or buyers to assess eligibility, verify practices, and connect supply with demand.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields with accurate and up-to-date information.
-2. Review each field carefully to ensure that you are providing the correct information.
-3. Double-check your answers before submitting the form.
+1. Enter your farm name, producer contact name, email, and phone.
+2. Provide your farm location, size, crop types, and the sustainability practices you use; add a brief farm description.
+3. List any certifications with certifier and date, note your primary buyer or cooperative if you have one, and add any final notes before submitting.
 
 ## Field-by-Field Explanation
 
-* **Registration Form** (`id: 1`): This is the main form section where you can enter your farm information.
-* **Farm Details** (`id: 2`): Provide accurate and up-to-date information about your farm, including its location, size, and production practices.
-* **Sustainability Details** (`id: 3`): Describe your sustainable practices, such as organic or regenerative methods, used in your farm.
-* **Certification Details** (`id: 4`): If you have any certification (e.g., organic, non-GMO), provide details about it.
-* **Program Details** (`id: 5`): If you are part of any program (e.g., government initiatives), provide details about it.
-* **Cooperative Details** (`id: 6`): If you are part of a cooperative, provide details about it.
-* **Buyer Details** (`id: 7`): If you have a buyer, provide their contact information.
-* **Producer Details** (`id: 8`): Provide accurate and up-to-date information about your farm, including its location, size, and production practices.
-* **Certification Workflow** (`id: 9`): Indicate if you have any certification (e.g., organic, non-GMO).
-* **Farm Location** (`id: 10`): Check if your farm is located in the desired region.
-* **Farm Size** (`id: 11`): Check if your farm is of the desired size.
-* **Crop Types** (`id: 12`): Check the types of crops you produce.
-* **Production Area** (`id: 13`): Check the production area of your farm.
-* **Certification** (`id: 14`): Indicate if you have any certification (e.g., organic, non-GMO).
-* **Producer Email** (`id: 15`): Enter your email address.
-* **Producer Phone** (`id: 16`): Enter your phone number.
-* **Notes** (`id: 17`): Add any additional notes or comments about your farm.
-* **Program** (`id: 18`): Check if you are part of any program (e.g., government initiatives).
-* **Cooperative** (`id: 19`): Check if you are part of a cooperative.
-* **Certification Date** (`id: 20`): Enter the date of your certification.
-* **Buyer** (`id: 21`): Check if you have a buyer.
-* **Buyer Email** (`id: 22`): Enter your buyer's email address.
-* **Buyer Phone** (`id: 23`): Enter your buyer's phone number.
-* **Notes** (`id: 24`): Add any additional notes or comments about your farm.
-* **Submission Date** (`id: 25`): Enter the date of your submission.
+* **Farm Name** (`farm_name`, text, required): Operating name of your farm or ranch.
+* **Producer Contact Name** (`producer_name`, text, required): Person the program should contact about this registration.
+* **Producer Email** (`producer_email`, email, required): Email for verification and program updates.
+* **Producer Phone** (`producer_phone`, text, required): Best number for follow-up.
+* **Farm Location** (`farm_location`, text, required): County/state or region where your grain is grown.
+* **Farm Size** (`farm_size`, text, required): Acreage in production (e.g., "250 acres").
+* **Grain and Crop Types** (`crop_types`, select multiple, required): Wheat, Corn/Maize, Rice, Barley, Oats, or Other.
+* **Sustainability Practices** (`sustainability_practices`, select multiple, required): Organic, Regenerative, No-Till, Cover Cropping, IPM, or Other.
+* **Farm Description** (`farm_details`, note, optional): Short narrative about your soil management and production approach.
+* **Certification Details** (`certification_details`, text, optional): Certifications held and certifying body, if any.
+* **Most Recent Certification Date** (`certification_date`, date, optional): Date of last certification or audit.
+* **Primary Buyer or Cooperative** (`buyer_info`, text, optional): Your current buyer, grain elevator, or cooperative affiliation.
+* **Additional Notes** (`additional_notes`, note, optional): Other context about your operation or what you hope to gain from the program.
 
-## Tips
+## Before Publishing
 
-* Double-check your answers before submitting the form.
-* Make sure you are providing accurate and up-to-date information about your farm and sustainable practices.
-* If you are unsure about any field, you can contact the support team for clarification.
-
-Note: The above guide is a suggested version based on the provided form structure. Please review and adjust as necessary to ensure that it meets your specific requirements and business logic.
+Customize crop types, practices, and certification options to match what your program actually recognizes and can verify — do not list certifications you cannot validate. Registration does not guarantee certification, price premiums, or buyer placement; verification and terms are handled separately and should be explained in your program materials. Keep the form focused on eligibility; collect supporting documentation (certificates, audit reports) through a secure channel rather than embedded file uploads if your platform does not support them securely. Explain how producer data will be used and shared with buyers, and retain records per your program policy.

@@ -15,54 +15,42 @@ inputSchema:
     title: Simple Business Contact Form Freelancer
     pages:
     - id: 1
-      name: name
+      name: contact_info_note
       label: Contact Information
-      hint: null
-      type: text
+      hint: This form lets potential clients reach you and check your current availability.
+      type: note
       options: []
       required: false
     - id: 2
       name: name
       label: Name
-      hint: null
+      hint: Your name as clients should address you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: The email address where clients can reach you.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: website
       label: Website
-      hint: null
+      hint: Optional - a link to your portfolio, profile, or website.
       type: text
       options: []
       required: false
     - id: 5
       name: status
-      label: Status
-      hint: null
-      type: select_multiple
+      label: Current Availability
+      hint: Your current status so clients know whether you can take on new work.
+      type: select_one
       options:
       - Active
       - On vacation
       - On sick leave
       - On business trip
       - Not available
-      required: false
-    - id: 6
-      name: status
-      label: Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - On vacation
-      - On sick leave
-      - On business trip
-      - Not available
-      required: false
+      required: true

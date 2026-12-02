@@ -1,27 +1,28 @@
-# welcome_to_our_open_house - Help Guide
+# Open House Visitor Contact Form - Help Guide
+
 ## Purpose
-The welcome_to_our_open_house form is designed to gather contact information from attendees of an open house event hosted by a business.
 
-## How To Complete This Form
-To complete this form, simply follow these steps:
+This form collects contact details from visitors at a business open house event. The host team uses it to capture each visitor's name, email, and phone number, along with what they are interested in and how they prefer to be followed up. The information is used to send event information, respond to questions, and follow up on sales or partnership leads after the event.
 
-1. Ensure you have all the necessary information before starting.
-2. Fill out the form fields with your relevant information.
-3. Review your submission to ensure it's accurate.
+## Before publishing
 
-## Field-by-Field Explanation
-* **contact_info** (`contact_info`, text, optional): Enter your name and/or company name.
-* **email** (`email`, email, optional): Provide your business email address.
-* **phone** (`phone`, number, optional): Enter your business phone number.
-* **address** (`address`, text, optional): Enter your business address.
-* **message** (`message`, text, optional): Provide any additional comments or questions you have.
-* **contact_time** (`contact_time`, time, optional): If applicable, enter the time of your desired contact.
-* **contact_date** (`contact_date`, date, optional): If applicable, enter the date of your desired contact.
-* **business_type** (`business_type`, select_one, optional): Select the type of business you are (Retail, Wholesale, Other).
-* **message** (`message`, note, optional): Repeated field for any additional comments or questions.
-* **contact_method** (`contact_method`, select_multiple, optional): Select the method(s) of contact you prefer (Phone Call, Email, Meeting).
+- Confirm the open house date, time, and venue are stated in your invitation, since the form itself only collects contact details.
+- Use the contact details for follow-up related to the open house only, and store them in line with your privacy policy. Make it easy for visitors to opt out, for example through the "No follow-up needed" option.
+- Review the "What are you interested in?" options before the event so they reflect what your team can actually discuss, such as wholesale pricing or careers.
+- If the open house is aimed at consumers rather than businesses, adjust or remove the "Your business type" question.
 
-## Tips
-* Ensure all required fields, if any, are completed.
-* Review your submission for accuracy before submitting.
-* If you have any questions or concerns, contact the event organizers directly.
+## How to complete this form
+
+1. Enter your name and email address so the host can send you event information.
+2. Add a phone number if you are happy to be contacted by phone.
+3. Select your business type (if relevant) and the things you are interested in.
+4. Choose how you would like the host to follow up, add any questions or comments, and submit.
+
+## Field guide
+
+- **Your name / Email address**: Required to send you information and follow up.
+- **Phone number**: Optional, for quick contact.
+- **Your business type**: Optional, for business-focused open houses.
+- **What are you interested in?**: Optional multi-select of topics to prepare for you.
+- **How would you like us to contact you?**: Email, phone, or no follow-up. Optional.
+- **Questions or comments**: Optional message so the host can prepare in advance.

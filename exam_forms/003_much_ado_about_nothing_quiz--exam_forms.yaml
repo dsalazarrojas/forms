@@ -1,97 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: much_ado_about_nothing_quiz
+    title: Much Ado About Nothing Comprehension Quiz
     pages:
     - id: 1
-      name: user_input_1
-      label: user_input_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: select_1
-      label: select_1
-      hint: null
-      type: select_multiple
-      options:
-      - Shakespeare
-      - Romeo
-      - Hamlet
-      required: false
-    - id: 3
-      name: date_1
-      label: date_1
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: select_2
-      label: select_2
-      hint: null
-      type: select_one
-      options:
-      - Shakespeare
-      - Romeo
-      required: false
-    - id: 5
-      name: text_1
-      label: text_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: number_1
-      label: number_1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: decimal_1
-      label: decimal_1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: time_1
-      label: time_1
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: email_1
-      label: email_1
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone_1
-      label: phone_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: note_1
-      label: note_1
-      hint: null
+      name: quiz_instructions
+      label: Quiz Instructions
+      hint: Answer every question below. Multiple-choice questions are graded automatically; written answers are read and scored by your teacher.
       type: note
       options: []
       required: false
-    - id: 12
-      name: select_3
-      label: select_3
-      hint: null
+    - id: 2
+      name: student_name
+      label: Student Full Name
+      hint: Your name as it appears on the class roster so your score is recorded correctly.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: class_period
+      label: Class or Period
+      hint: For example, "English 10, Period 3" - helps your teacher sort submissions from different sections.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: q1_playwright
+      label: Who wrote Much Ado About Nothing?
+      hint: Choose one answer.
+      type: select_one
+      options:
+      - William Shakespeare
+      - Christopher Marlowe
+      - Geoffrey Chaucer
+      - Ben Jonson
+      required: true
+    - id: 5
+      name: q2_merry_war_couple
+      label: Which couple's "merry war" of wits drives the play's main comedy?
+      hint: Choose one answer.
+      type: select_one
+      options:
+      - Beatrice and Benedick
+      - Hero and Claudio
+      - Don Pedro and Margaret
+      - Leonato and Antonio
+      required: true
+    - id: 6
+      name: q3_honor_scheme_members
+      label: Select every character who takes part in the scheme to dishonor Hero.
+      hint: There may be more than one correct choice; select all that apply.
       type: select_multiple
       options:
-      - Shakespeare
-      - Romeo
-      - Hamlet
+      - Don John
+      - Borachio
+      - Conrade
+      - Friar Francis
+      required: true
+    - id: 7
+      name: q4_dogberry_trait
+      label: What is Constable Dogberry best known for?
+      hint: Choose one answer.
+      type: select_one
+      options:
+      - Misusing words while giving official instructions
+      - Winning a duel against Don Pedro
+      - Writing love sonnets for Beatrice
+      - Spying on Hero for Don John
+      required: true
+    - id: 8
+      name: q5_act_count
+      label: How many acts does the play contain?
+      hint: Enter a whole number between 1 and 10.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: q6_friar_plan
+      label: In two or three sentences, explain why Friar Francis plans to report that Hero has died.
+      hint: Think about what he says will happen to Claudio's guilt and to Hero's reputation.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: q7_ending_resolution
+      label: How does the play resolve Beatrice and Benedick's relationship?
+      hint: Choose one answer.
+      type: select_one
+      options:
+      - They agree to marry
+      - They part as enemies
+      - Benedick is banished from Messina
+      - Beatrice joins a convent
+      required: true
+    - id: 11
+      name: q8_claudio_opinion
+      label: Do you think Claudio's punishment at the end is fair? Support your view with evidence from the text.
+      hint: Optional written response - there is no single right answer, but you must back up your opinion with a quote or a specific event from the play.
+      type: text
+      options: []
       required: false

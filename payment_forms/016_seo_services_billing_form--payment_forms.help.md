@@ -1,42 +1,50 @@
-# seo_services_billing_form - Help Guide
+# SEO Services Billing Form - Help Guide
 
 ## Purpose
-The SEO Services Billing Form is used to collect billing information for SEO services provided to clients. This form is a crucial part of the billing process, as it ensures accurate and complete information is captured for every client.
+This form captures the billing details for SEO services provided to a client, including the services billed, invoice dates and amounts, payment terms, and payment status. It is used by agencies and freelancers to record and issue invoices for search engine optimization work. It collects client and contact information, the scope of services, and the payment details needed to track each invoice.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Provide billing details, such as the client's name and address.
-2. Select the services provided to the client.
-3. Choose a payment method and date.
-4. Specify the payment amount and terms.
-5. Add any additional comments or notes as required.
-6. Verify the payment status and terms.
+1. Enter the client company, billing address, and the accounts payable contact.
+2. Select the services covered by this invoice and add any scope details.
+3. Choose the billing cycle and enter your invoice number.
+4. Set the invoice date and payment due date.
+5. Enter the amount due, currency, and any tax amount.
+6. Record the payment method, payment status, and payment terms.
+7. Add a purchase order reference and any notes, then submit.
 
 ## Field-by-Field Explanation
 
-* **Billing Details** (`1`, `text`, **required**): Enter the client's billing details, including their name, address, and any other relevant information.
-* **Services Selected** (`2`, `select_multiple`, **optional**): Select the services provided to the client from the options available.
-* **Payment Preferences** (`3`, `text`, **optional**): Enter any special payment preferences or instructions for the client.
-* **Payment Method** (`4`, `select_one`, **optional**): Choose the payment method to be used for this transaction.
-* **Payment Date** (`5`, `date`, **optional**): Select the date on which the payment is due.
-* **Payment Amount** (`6`, `number`, **optional**): Enter the total amount to be paid for the services provided.
-* **Payment Term** (`7`, `select_multiple`, **optional**): Select the terms of payment, such as "Yes" or "No".
-* **Client Details** (`8`, `text`, **required**): Enter the client's details, such as name, address, and any other relevant information.
-* **Billing Cycle** (`9`, `select_one`, **optional**): Choose the billing cycle for this transaction.
-* **Billing Frequency** (`10`, `select_one`, **optional**): Select the billing frequency, such as daily, weekly, or monthly.
-* **Notes** (`11`, `note`, **optional**): Add any additional notes or comments about the client.
-* **Contact Details** (`12`, `text`, **required**): Enter the contact details of the person responsible for the billing.
-* **Contact Name** (`13`, `text`, **optional**): Enter the name of the contact person.
-* **Contact Email** (`14`, `email`, **optional**): Enter the contact email of the person responsible for the billing.
-* **Contact Phone** (`15`, `text`, **optional**): Enter the contact phone number of the person responsible for the billing.
-* **Contact Address** (`16`, `text`, **optional**): Enter the contact address of the person responsible for the billing.
-* **Contact Notes** (`17`, `note`, **optional**): Add any additional notes or comments about the contact person.
-* **Billing Total** (`18`, `number`, **optional**): Enter the total amount to be billed for the services provided.
-* **Payment Status** (`19`, `select_one`, **optional**): Choose the payment status, such as "Paid" or "Due".
-* **Payment Terms** (`20`, `select_multiple`, **optional**): Select the payment terms, such as "Yes" or "No".
-* **Notes** (`21`, `note`, **optional**): Add any additional notes or comments about the billing.
-* **Additional Comments** (`22`, `text`, **optional**): Enter any additional comments or notes about the billing.
-* **Service Details** (`23`, `text`, **optional**): Enter any additional details about the services provided.
-* **Payment Terms Description** (`24`, `text`, **optional**): Enter a description of the payment terms.
-* **Payment Notes** (`25`, `note`, **optional**): Add any additional notes or comments about the payment.
+- **Client company** (text, required): The company being billed for the services.
+- **Billing address** (text, optional): The address that should appear on the invoice.
+- **Contact name** (text, required): The accounts payable contact at the client.
+- **Contact email** (email, required): The email for sending the invoice and payment updates.
+- **Contact phone** (text, optional): An optional phone number for billing questions.
+- **Services billed** (select_multiple, required): Select all services covered by this invoice.
+- **Service details** (text, optional): Describe the scope, deliverables, or hours covered.
+- **Billing cycle** (select_one, required): How often these services are billed.
+- **Invoice number** (text, optional): Your internal invoice reference, if you use one.
+- **Invoice date** (date, required): The date the invoice is issued.
+- **Payment due date** (date, required): The date the client must pay by.
+- **Amount due** (number, required): Total amount for this invoice, without the currency symbol.
+- **Currency** (select_one, optional): The currency the invoice is issued in.
+- **Tax amount** (number, optional): Taxes added to this invoice, if any.
+- **Payment method** (select_one, optional): How the client intends to pay.
+- **Payment status** (select_one, required): The current payment state of this invoice.
+- **Payment terms** (select_one, required): The number of days the client has to pay.
+- **Purchase order or reference** (text, optional): Client purchase order number or internal reference.
+- **Notes** (note, optional): Anything else relevant to this invoice.
+
+## Tips
+
+- Double-check the amount due and payment terms against the signed agreement before sending.
+- Keep invoice numbers unique so payments can be matched reliably.
+- Follow up on invoices whose status is Unpaid or Overdue.
+
+## Before publishing
+
+- Verify all amounts and service details against the client's signed contract before issuing the invoice.
+- Do not collect payment card numbers or full bank account details through this form; processing card payments requires PCI DSS compliance, so route payments through a compliant payment processor instead.
+- Invoices may be used for tax purposes, so make sure they match your local invoicing and tax requirements.
+- Store client contact and billing data securely, and follow the privacy rules that apply in your jurisdiction.

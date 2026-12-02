@@ -15,71 +15,50 @@ inputSchema:
     title: Shampoo Size Feedback Form
     pages:
     - id: 1
-      name: form_1
-      label: Shampoo Size Feedback
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: section_header_habits
+      label: -- Your Shampoo Habits --
+      hint: Help us understand how you buy shampoo
+      type: note
+      options: []
       required: false
     - id: 2
-      name: form_2
-      label: What was your experience with the current shampoo size?
-      hint: Please provide details about your experience.
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: form_3
-      label: How often do you usually purchase shampoos?
-      hint: null
+      name: purchase_frequency
+      label: How often do you buy shampoo?
+      hint: Choose the option that best describes your buying habits
       type: select_one
       options:
-      - Often
-      - Occasionally
+      - Often (every few weeks)
+      - Occasionally (every few months)
       - Rarely
       required: true
-    - id: 4
-      name: form_4
-      label: Would you like to receive email updates about new products and features?
-      hint: null
+    - id: 3
+      name: typical_size
+      label: What shampoo size do you usually buy?
+      hint: Pick the size you most often purchase
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Travel or sample size
+      - Small bottle (10-12 oz)
+      - Standard bottle (13-20 oz)
+      - Large or salon size (25 oz or more)
+      - Bulk or refill
       required: true
-    - id: 5
-      name: form_5
-      label: Do you have any other comments or suggestions?
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: form_6
-      label: Do you have any suggestions for our product development team?
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: form_7
-      label: Shampoo size options are not sufficient.
-      hint: null
+    - id: 4
+      name: size_satisfaction
+      label: How satisfied are you with the shampoo sizes currently available?
+      hint: Consider the range of sizes offered by shampoo brands
       type: select_one
       options:
       - Very satisfied
       - Somewhat satisfied
-      - Neither
+      - Neither satisfied nor dissatisfied
       - Somewhat dissatisfied
       - Very dissatisfied
       required: true
-    - id: 8
-      name: form_8
-      label: How important is the size of the shampoo bottle to you?
-      hint: null
+    - id: 5
+      name: size_importance
+      label: How important is bottle size to your purchase decision?
+      hint: Whether size affects which shampoo you choose
       type: select_one
       options:
       - Very important
@@ -87,89 +66,50 @@ inputSchema:
       - Not very important
       - Not at all important
       required: true
-    - id: 9
-      name: form_9
-      label: Would you like to provide feedback on other haircare products?
-      hint: null
-      type: select_one
+    - id: 6
+      name: preferred_sizes
+      label: Which sizes would you like to see offered?
+      hint: Select all that you would find useful
+      type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - Smaller single-use sizes
+      - Standard 12 oz bottle
+      - Larger family sizes
+      - Refill pouches
+      - A variety of sizes
+      required: false
+    - id: 7
+      name: section_header_feedback
+      label: -- Your Feedback --
+      hint: Share what would make our product work better for you
+      type: note
+      options: []
+      required: false
+    - id: 8
+      name: experience_feedback
+      label: What has worked well, or not, about current shampoo sizes?
+      hint: Tell us about your experience in your own words
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: improvement_suggestions
+      label: How could we improve our shampoo sizes or packaging?
+      hint: Any sizes, materials, or designs you would like to see
+      type: text
+      options: []
       required: false
     - id: 10
-      name: form_10
-      label: Do you have any other feedback?
-      hint: null
+      name: section_header_about_you
+      label: -- About You (Optional) --
+      hint: This helps us understand who we are hearing from
       type: note
       options: []
       required: false
     - id: 11
-      name: form_11
-      label: How often do you usually purchase haircare products?
-      hint: null
-      type: select_one
-      options:
-      - Often
-      - Occasionally
-      - Rarely
-      required: true
-    - id: 12
-      name: form_12
-      label: Do you usually purchase from online retailers or offline stores?
-      hint: null
-      type: select_one
-      options:
-      - Online
-      - Offline
-      required: true
-    - id: 13
-      name: form_13
-      label: Do you have any other comments?
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: form_14
-      label: Do you usually purchase shampoos in bulk or one by one?
-      hint: null
-      type: select_one
-      options:
-      - In bulk
-      - One by one
-      required: true
-    - id: 15
-      name: form_15
-      label: How often do you check for new shampoos?
-      hint: null
-      type: select_one
-      options:
-      - Frequently
-      - Occasionally
-      - Rarely
-      required: true
-    - id: 16
-      name: form_16
-      label: Do you usually check reviews before purchasing shampoos?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 17
-      name: form_17
-      label: Would you like to be contacted by a product representative?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: form_18
+      name: age_range
       label: What is your age range?
-      hint: null
+      hint: Optional
       type: select_one
       options:
       - 18-24
@@ -177,39 +117,11 @@ inputSchema:
       - 35-44
       - 45-54
       - 55+
-      required: true
-    - id: 19
-      name: form_19
-      label: How often do you purchase haircare products in-store?
-      hint: null
-      type: select_one
-      options:
-      - Often
-      - Occasionally
-      - Rarely
       required: false
-    - id: 20
-      name: form_20
-      label: Would you like to share your opinion with others?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 21
-      name: form_21
-      label: Do you usually read customer reviews before making a purchase?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 22
-      name: form_22
+    - id: 12
+      name: income_range
       label: What is your annual household income?
-      hint: null
+      hint: Optional — reported only in summary
       type: select_one
       options:
       - Less than $25,000
@@ -217,31 +129,36 @@ inputSchema:
       - $50,000-$74,999
       - $75,000-$99,999
       - $100,000 or more
+      required: false
+    - id: 13
+      name: section_header_consent
+      label: -- Final Step --
+      hint: Confirm before submitting
+      type: note
+      options: []
+      required: false
+    - id: 14
+      name: research_consent
+      label: I agree to my responses being used for product research purposes
+      hint: Select "Yes" to submit your feedback
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
-    - id: 23
-      name: form_23
-      label: Would you like to participate in our product testing program?
-      hint: null
+    - id: 15
+      name: contact_followup
+      label: May we contact you for follow-up research?
+      hint: Only if you are willing to be reached later
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 24
-      name: form_24
-      label: Do you usually use your mobile app to purchase haircare products?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: form_25
-      label: Do you usually check for discounts or promotions before making a purchase?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 16
+      name: contact_email
+      label: Email Address
+      hint: Only needed if you said "Yes" to follow-up
+      type: email
+      options: []
       required: false

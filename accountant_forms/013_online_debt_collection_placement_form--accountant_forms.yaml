@@ -12,67 +12,81 @@
 inputSchema:
   type: object
   properties:
-    title: online_debt_collection_placement_form
+    title: Online Debt Collection Placement Form
     pages:
     - id: 1
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: business_name
+      label: Business Name
+      hint: Legal name of the creditor placing the account
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: debt_details
-      label: Debt Details
-      hint: null
+      name: contact_person
+      label: Contact Person
+      hint: Primary contact for questions about this placement
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: contact_email
+      label: Contact Email
+      hint: Email where collection updates and statements will be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_information_2
-      label: Contact Information 2
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Best number to reach the contact person
       type: text
       options: []
       required: false
     - id: 5
-      name: debt_details_2
-      label: Debt Details 2
-      hint: null
+      name: debtor_name
+      label: Debtor Name
+      hint: Full legal name of the individual or business that owes the debt
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: debt_amount
+      label: Debt Amount
+      hint: Total outstanding amount to be collected, numbers only
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: debt_description
+      label: Debt Details
+      hint: Invoice numbers, service dates, and reason for the debt
       type: text
       options: []
       required: false
-    - id: 6
-      name: comments_2
-      label: Comments 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: contact_person
-      label: Contact Person
-      hint: null
+    - id: 8
+      name: payment_terms_preference
+      label: Preferred Collection Terms
+      hint: How you would like the agency to handle repayment
       type: select_one
       options:
-      - Bob
-      - John
-      - Jane
+      - Collect in full
+      - Allow payment plan
+      - Negotiate settlement within approved range
+      - Agency recommendation requested
       required: true
-    - id: 8
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: select_multiple
+    - id: 9
+      name: supporting_notes
+      label: Supporting Notes
+      hint: Prior collection attempts, disputes, or special instructions
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: authorization_confirmation
+      label: Authorization to Collect
+      hint: Confirm you have the right to place this debt and the information is accurate
+      type: select_one
       options:
-      - term 1
-      - term 2
-      - term 3
+      - I confirm the debt is valid and I am authorized to place it for collection
+      - I need to verify authorization before proceeding
       required: true

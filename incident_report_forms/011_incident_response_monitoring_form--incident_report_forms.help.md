@@ -1,38 +1,49 @@
 # Incident Response Monitoring Form - Help Guide
+
 ## Purpose
-The Incident Response Monitoring Form is a tool used to collect and track incident data for monitoring and reporting purposes. It's likely intended for use by IT teams or incident response teams to gather information about incidents that have occurred or are occurring within their organization.
+
+The Incident Response Monitoring Form is used by IT, security, and operations teams to record an IT incident while it is being handled so the response can be tracked and reviewed later. It captures who reported the incident, what happened, when it was detected, how severe it was, who responded, and what was done to resolve it. The completed record gives a team a consistent log it can use to close out incidents, identify recurring problems, and improve its response process.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-1. Select the location of the incident from the provided options.
-2. Enter the date and time of the incident.
-3. Choose the type of incident (e.g., Network, Server, System).
-4. Select the current status of the incident (e.g., Open, Closed, In Progress).
-5. Enter the time taken to resolve the incident.
-6. Choose the responders involved in handling the incident.
-7. Provide a brief description of the incident.
-8. Add any attachments related to the incident, such as reports or media uploads.
-9. Enter any additional comments about the incident.
+
+* Start with your name and email so the response team can reach you, then record the date and time the incident was detected.
+* Describe the incident as specifically as you can - what was affected, what you saw, and any error messages.
+* Fill in the fields you know now and leave genuinely unknown details (like root cause) for later; they can be added when the incident is closed out.
+* Keep the status current: mark the incident In Progress while work is happening and Resolved or Closed once it is done.
+* If follow-up is required, set a Follow-Up Date and name who owns it.
 
 ## Field-by-Field Explanation
-* **Location (2)**: Select the geographical location where the incident occurred or is occurring.
-  * Options: North America, South America, Europe
-* **Incident Date (3)**: Enter the date when the incident occurred or is expected to occur.
-* **Incident Time (4)**: Enter the time when the incident occurred or is expected to occur.
-* **Incident Type (5)**: Choose the type of incident (e.g., Network, Server, System).
-  * Options: Network, Server, System
-* **Incident Status (7)**: Select the current status of the incident (e.g., Open, Closed, In Progress).
-  * Options: Open, Closed, In Progress
-* **Resolution Time (8)**: Enter the time taken to resolve the incident.
-* **Responders (9)**: Choose the personnel involved in handling the incident.
-  * Options: John, Jane, Bob
-* **Incident Description (6)**: Provide a brief description of the incident.
-* **Attachments (13, 14, 15, 16, 17, 18, 19)**: Upload any relevant media or reports related to the incident.
-  * These fields are intended for uploading supporting files such as reports, email attachments, images, audio, video, other attachments, or other media.
-* **Category (22)**: Choose a category for the incident (e.g., Category 1, Category 2, Category 3).
-  * Options: Category 1, Category 2, Category 3
-* **Assigned To (23, 24)**: Select or enter the person responsible for handling the incident.
-  * Options: chatjimmy, chatjimmy1, chatjimmy2
-* **Comments (25)**: Enter any additional comments or notes about the incident.
 
-Note: This form is designed to be completed by the person responsible for handling the incident or reporting the incident. If you are unsure about any field or option, please reach out to the relevant team for clarification.
+* **Reporter Name**: Your name, so someone can ask you follow-up questions.
+* **Reporter Email**: A valid email address for the response team to contact you.
+* **Incident Date**: The date the incident was detected or occurred.
+* **Incident Time**: The time the incident was detected.
+* **Incident Location**: The office, site, or system area where the incident happened.
+* **Incident Type**: The category of incident (network, server, application, security, system, or other).
+* **Severity Level**: How severe the operational impact is - Low, Medium, High, or Critical.
+* **Incident Status**: Where the incident stands - Open, In Progress, Resolved, or Closed.
+* **Incident Description**: A clear account of what happened and what was affected.
+* **How was the incident detected?**: Whether an automated alert, a user, or manual monitoring flagged it first.
+* **Affected Assets**: The systems, servers, devices, or accounts that were impacted.
+* **Immediate Actions Taken**: Containment steps already done, such as isolating a system or disabling an account.
+* **Responders**: The people involved in handling the incident.
+* **Resolution Steps**: What was done (or will be done) to resolve it.
+* **Resolution Time (minutes)**: How long resolution took, if you know it.
+* **Root Cause (if known)**: The underlying cause, once it has been identified.
+* **Incident Outcome**: The final result - Contained, Resolved, Escalated, or Unknown.
+* **Supporting File Names**: The names of any logs, screenshots, or reports you attached as evidence.
+* **Assigned To**: The person or team responsible for follow-up.
+* **Is Follow-Up Required?**: Whether further work is needed after this response.
+* **Follow-Up Date**: A target date for completing the follow-up.
+* **Additional Comments**: Any other details the team should know.
+
+## Tips
+
+* Record details at the time of the incident rather than from memory later - small details get lost quickly.
+* Be specific about error messages, IPs, hostnames, and timestamps; they are what make a monitoring record useful later.
+* For sensitive or security-related incidents, follow your organization's reporting procedure and only share details with authorized people.
+* If you find an error in this form, report it to [insert contact email].
+
+## Before Publishing
+
+This form is a record-keeping tool, not a security control or an incident-response procedure. Completing it does not make your organization compliant with any standard or regulation (such as NIST, ISO 27001, or a breach-notification law), and it does not replace your organization's official incident response plan. Before using it, confirm the fields match the incident categories and severities your team actually uses, decide who can see the records (incident logs can contain sensitive or personal data), and make sure retention follows any rules that apply to you. An incident response plan should be defined by the people accountable for your organization's security - not by this form.

@@ -1,81 +1,34 @@
 # Furniture Inspection Form - Help Guide
+
 ## Purpose
-This form is used to capture information about a piece of furniture during an inspection process.
+
+This form is used by insurance claims adjusters or loss assessors to record the condition of a piece of furniture during a claim inspection. The inspector fills it out to document the item, its condition, any damage found, and the owner's contact details. It captures the evidence needed to decide whether the item is repairable, replaced, or written off under a policy.
 
 ## How To Complete This Form
-1. Fill in the required fields marked with an asterisk (*).
-2. Enter the condition of the furniture in the "condition" field.
-3. Describe any damage or issues with the furniture in the "damage" field.
-4. Add any comments or notes about the furniture in the "comments" field.
-5. Select the status of the furniture from the options provided in the "status" field.
-6. Enter the contact details of the person who inspected the furniture in the "contact details" field.
-7. If the furniture was assigned to someone, select "Yes" in the "assigned" field and enter the assigned tool or person in the "assigned tool" field.
-8. Finally, review and submit the form.
+
+To complete this form, follow these steps:
+
+1. Identify the furniture item with a clear description and any reference or serial number.
+2. Record its current condition and describe any damage, wear, or defects in detail.
+3. Enter the inspection date and your name as the inspector.
+4. Add the owner's or policyholder's contact name, email, and phone.
+5. Choose the inspection status - Passed, Needs Repair, or Write-off.
+6. Add notes about supporting evidence such as photos taken or measurements before submitting.
 
 ## Field-by-Field Explanation
-* **furniture**: A unique identifier for the piece of furniture being inspected.
-	+ Type: Number
-	+ Required: No
-* **condition**: A description of the current condition of the furniture.
-	+ Type: Text
-	+ Required: Yes
-* **damage**: A description of any damage or issues with the furniture.
-	+ Type: Text
-	+ Required: No
-* **comments**: Additional notes or comments about the furniture.
-	+ Type: Note
-	+ Required: No
-* **date inspected**: The date of the inspection.
-	+ Type: Date
-	+ Required: Yes
-* **inspected by**: A confirmation that the inspection was conducted.
-	+ Type: Select One
-	+ Required: Yes
-* **status**: A status update on the furniture.
-	+ Type: Select Multiple
-	+ Required: No
-* **status label**: A description of the status of the furniture.
-	+ Type: Text
-	+ Required: No
-* **contact details**: Contact information for the person who inspected the furniture.
-	+ Type: Text
-	+ Required: No
-* **contact name**: The name of the person who inspected the furniture.
-	+ Type: Text
-	+ Required: No
-* **contact email**: The email address of the person who inspected the furniture.
-	+ Type: Email
-	+ Required: No
-* **assigned**: Confirmation of assignment to someone or something.
-	+ Type: Select One
-	+ Required: No
-* **assigned tool**: The tool or person assigned to the furniture.
-	+ Type: Text
-	+ Required: No
-* **created by**: The person who created the form.
-	+ Type: Text
-	+ Required: No
-* **updated by**: The person who last updated the form.
-	+ Type: Text
-	+ Required: No
-* **created at**: The date and time the form was created.
-	+ Type: Time
-	+ Required: No
-* **updated at**: The date and time the form was last updated.
-	+ Type: Time
-	+ Required: No
-* **created on**: The date the form was created.
-	+ Type: Date
-	+ Required: No
-* **updated on**: The date and time the form was last updated.
-	+ Type: Date
-	+ Required: No
-* **notes**: Additional information or comments about the form.
-	+ Type: Note
-	+ Required: No
-* **submitted by**: The person who submitted the form.
-	+ Type: Text
-	+ Required: No
-* **submitted at**: The date and time the form was submitted.
-	+ Type: Date
-	+ Required: No
+
+* **Furniture Item** (`furniture_item`, text, required): Name or description of the piece of furniture being inspected, such as "3-seat leather sofa."
+* **Furniture Reference or Serial Number** (`furniture_id`, text, optional): Any reference number, model, or serial number used to identify the item.
+* **Condition** (`condition`, text, required): Current condition of the furniture, such as good, fair, or poor.
+* **Damage or Issues** (`damage`, text, required): Describe any damage, wear, or defects found during the inspection.
+* **Inspection Date** (`inspection_date`, date, required): Date the inspection took place.
+* **Inspected By** (`inspected_by`, text, required): Name of the inspector who performed the inspection.
+* **Contact Name** (`contact_name`, text, required): Name of the furniture owner or policyholder to contact about this item.
+* **Contact Email** (`contact_email`, email, optional): Email address of the furniture owner or policyholder.
+* **Contact Phone** (`contact_phone`, text, optional): Phone number of the furniture owner or policyholder.
+* **Inspection Status** (`inspection_status`, select_one, required): Overall outcome of the inspection - Passed, Needs Repair, or Write-off.
+* **Inspection Notes** (`inspection_notes`, note, optional): Additional observations, such as photos taken, measurements, or recommended next steps.
+
+## Before Publishing
+
+This form documents evidence used in an insurance claim, so it should only be completed by an authorized inspector, and the recorded findings should be supported by photos or other evidence kept with the claim file. Do not use this form to imply that a "Write-off" status is a final coverage decision - settlement remains subject to policy terms and claim review. Keep owner contact details and inspection findings confidential, since they relate to an individual's personal data and an active claim.

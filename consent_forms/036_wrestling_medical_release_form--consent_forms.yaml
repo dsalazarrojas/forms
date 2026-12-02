@@ -1,184 +1,185 @@
 inputSchema:
   type: object
   properties:
-    title: wrestling_medical_release_form
+    title: Wrestling Medical Release Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the wrestler's legal first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the wrestler's legal last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: address
       label: Home Address
-      hint: null
+      hint: Enter the street address of the wrestler's primary residence.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: city
       label: City
-      hint: null
+      hint: Enter the city of residence.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Enter a phone number where the wrestler can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: email
       label: Email
-      hint: null
+      hint: Enter an email address for medical and registration correspondence.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Enter the wrestler's date of birth (MM/DD/YYYY).
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: weight
       label: Weight
-      hint: null
+      hint: Enter the wrestler's current weight.
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
       name: height
       label: Height
-      hint: null
+      hint: Enter the wrestler's current height.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
       name: emergency_contact_first_name
       label: Emergency Contact First Name
-      hint: null
+      hint: Enter the first name of the person to contact in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: emergency_contact_last_name
       label: Emergency Contact Last Name
-      hint: null
+      hint: Enter the last name of the person to contact in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: emergency_contact_phone_number
       label: Emergency Contact Phone Number
-      hint: null
+      hint: Enter a phone number for the emergency contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
       name: emergency_contact_relationship
       label: Relationship
-      hint: null
+      hint: Enter the emergency contact's relationship to the wrestler, for example parent or guardian.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: medical_insurance_provider
       label: Medical Insurance Provider
-      hint: null
+      hint: Enter the name of the wrestler's medical insurance provider.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
       name: insurance_card_number
       label: Insurance Card Number
-      hint: null
+      hint: Enter the member or card number printed on the insurance card.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
       name: medical_history
       label: Medical History
-      hint: null
+      hint: Describe any significant medical history, including past injuries, surgeries, or chronic conditions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
       name: allergy
-      label: Allergy
-      hint: null
+      label: Allergies
+      hint: List any allergies, including food, drug, or environmental allergies.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
       name: medical_condition
-      label: Medical Condition
-      hint: null
+      label: Medical Conditions
+      hint: List any current medical conditions that could affect participation in wrestling.
       type: text
       options: []
-      required: false
+      required: true
     - id: 19
       name: medication
-      label: Medication
-      hint: null
+      label: Medications
+      hint: List any medications the wrestler currently takes, including dosage if known.
       type: text
       options: []
-      required: false
+      required: true
     - id: 20
       name: physical_ability
       label: Physical Ability
-      hint: null
+      hint: Describe any physical limitations or accommodations needed for practice and competition.
       type: text
       options: []
       required: false
     - id: 21
       name: emergency_contact_signature
-      label: Emergency Contact Signature
-      hint: null
+      label: Signature
+      hint: Sign to confirm the medical information provided is accurate. A parent or guardian signs for a minor wrestler.
       type: note
       options: []
-      required: false
+      required: true
     - id: 22
-      name: emergency_contact_phone_number
-      label: Emergency Contact Phone Number
-      hint: null
+      name: emergency_contact_mobile_phone
+      label: Emergency Contact Mobile Phone
+      hint: Enter a mobile number where the emergency contact can be reached during practice.
       type: text
       options: []
       required: false
     - id: 23
       name: emergency_contact_email
       label: Emergency Contact Email
-      hint: null
+      hint: Enter an email address for the emergency contact.
       type: email
       options: []
       required: false
     - id: 24
       name: emergency_contact_address
       label: Emergency Contact Address
-      hint: null
+      hint: Enter the emergency contact's address, including city and state.
       type: text
       options: []
       required: false
     - id: 25
-      name: emergency_contact_relationship
-      label: Relationship
-      hint: null
+      name: emergency_contact_relationship_select
+      label: Emergency Contact Relationship
+      hint: Select the emergency contact's relationship to the wrestler.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      - Parent
+      - Guardian
+      - Sibling
+      - Spouse
+      - Other
       required: false

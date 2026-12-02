@@ -1,70 +1,41 @@
-# cybersecurity_awareness_survey_form - Help Guide
+# Cybersecurity Awareness Survey Form - Help Guide
 ## Purpose
-The cybersecurity awareness survey form is designed to gather feedback from employees on their perceptions of cybersecurity threats, reporting procedures, and security measures. It aims to help the company understand employees' knowledge, threat practices, and training and improvement suggestions.
+
+This form measures employees' self-reported awareness of cybersecurity threats, how confident they are in spotting phishing, and whether they know how to report an incident. It also collects which training topics people want so the security or HR team can plan sessions that match real needs. The survey is anonymous and its results are used to shape awareness training, not to evaluate individual employees.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Answer the questions on each page according to your knowledge and experience.
-2. Fill in the text fields with your thoughts and suggestions.
-3. Select the options that best match your answers from the provided lists.
-4. Make sure to review each page carefully before submitting the form.
+1. Read the introduction to confirm what the survey covers and that it is anonymous.
+2. Select the security threats you are aware of, and rate your confidence in spotting phishing.
+3. Answer whether you know how to report an incident, and how you would prefer to report.
+4. Tell us who you think handles incidents and whether you have had recent training.
+5. Select the training topics you want and any security measures you know are in place.
+6. Optionally add suggestions or comments, then review and submit.
 
 ## Field-by-Field Explanation
 
-* **Employee Knowledge** (page 1):
-	+ This field asks for your thoughts on your current knowledge of cybersecurity threats and best practices.
-	+ Please provide a brief description of your understanding of the topic.
-* **Threat and Practices** (page 2):
-	+ This field asks for your thoughts on the types of threats you are aware of and the practices you use to protect against them.
-	+ Select all the threats and practices that you are familiar with or use.
-* **Training and Improvement** (page 3):
-	+ This field asks for your thoughts on the training and improvement suggestions for the company's cybersecurity policies and procedures.
-	+ Please provide any suggestions you have for enhancing the company's cybersecurity training and improvement plans.
-* **Cybersecurity Threats** (page 4):
-	+ This field asks for your awareness of the types of cybersecurity threats you are familiar with.
-	+ Select all the threats you are aware of.
-* **Reporting Procedure** (page 5):
-	+ This field asks for your thoughts on the reporting procedure for cybersecurity incidents.
-	+ Please provide a brief description of the procedure you use or suggest improvements.
-* **Reporting Frequency** (page 6):
-	+ This field asks for your preferred reporting frequency for cybersecurity incidents.
-	+ Select the frequency that best suits your needs.
-* **Reporting Channels** (page 7):
-	+ This field asks for your preferred channels for reporting cybersecurity incidents.
-	+ Select all the channels you would prefer to use.
-* **Reporting Responsible** (page 8):
-	+ This field asks for your preferred authority to report to for cybersecurity incidents.
-	+ Select the authority you would prefer to report to.
-* **Training Topics** (page 9):
-	+ This field asks for your thoughts on the cybersecurity training topics that are most important.
-	+ Select all the topics that you think are essential.
-* **Reporting Procedure** (page 10):
-	+ This field asks for your thoughts on the reporting procedure for cybersecurity incidents.
-	+ Please provide a brief description of the procedure you use or suggest improvements.
-* **Feedback** (page 11):
-	+ This field is for any additional comments or feedback on the survey or the company's cybersecurity policies and procedures.
-	+ Please use this space to provide any suggestions or concerns.
-* **Security Policies** (page 12):
-	+ This field asks for your awareness of the types of security policies that are in place.
-	+ Select all the policies you are familiar with.
-* **Data Breach** (page 13):
-	+ This field asks for your thoughts on whether you think the company has experienced a data breach.
-	+ Select 'True' if you think the company has experienced a data breach.
-* **Security Training** (page 14):
-	+ This field asks for your thoughts on the types of security training provided to employees.
-	+ Select all the training topics that you think are essential.
-* **Incident Response** (page 15):
-	+ This field asks for your thoughts on the incident response procedures in place.
-	+ Select all the procedures you are familiar with.
-* **Security Measures** (page 16):
-	+ This field asks for your awareness of the types of security measures in place.
-	+ Select all the measures you are familiar with.
-* **Security Budget** (page 17):
-	+ This field asks for your thoughts on the company's security budget.
-	+ Provide a numerical value for your answer.
-* **Reporting Frequency Aware** (page 18):
-	+ This field asks for your awareness of the reporting frequency for cybersecurity incidents.
-	+ Please provide a brief description of your answer.
+* **Known security threats**: Select every threat you are aware of. Honest answers help us aim training at the gaps.
+* **Phishing confidence**: How sure you are that you can recognize a phishing email. There is no judgment attached to any answer.
+* **Reporting knowledge**: Whether you know the procedure for reporting a suspected incident. If many people answer "No" or "Not sure," that points to a communication gap we can fix.
+* **Reporting channel**: How you would prefer to report incidents, if you have a preference.
+* **Reporting responsibility**: Who you believe handles security incidents, so we can see whether people know where to go.
+* **Recent training**: Whether you completed awareness training in the last year. This helps us see how current everyone's baseline is.
+* **Training topics**: Which subjects you would like covered next, such as phishing or password management.
+* **Known security measures**: Which protections you know the organization has. This shows how visible our security practices are to staff.
+* **Improvement suggestions**: Optional space to tell us what would make secure behavior easier in your daily work.
+* **Additional comments**: Optional space for anything else about security at your organization.
 
-Note: This guide is based on the provided YAML form structure and field labels. If any field label seems unclear, the explanation is provided based on the most likely intent.
+Tips:
+
+* Answer from your own knowledge — the survey is anonymous and there are no right or wrong answers.
+* Select "Not sure" whenever it is the honest answer; that is useful data, not a poor result.
+* Submit only once. If you want to change an answer, contact the survey owner instead of resubmitting.
+
+## Before publishing
+
+- Keep the survey anonymous: do not ask for names, employee IDs, or anything that could identify a respondent, and say so on the form.
+- Be clear in the intro and any reporting of results that this survey measures self-reported awareness — it is not a security audit and does not measure or certify the organization's actual security posture.
+- Decide who can see the raw responses (for example, the security and HR leads) before launch, and share only aggregated results with the wider team.
+- If any question could cause worry (for example, about breaches), pair it with a pointer to your official incident reporting channel so people know what to do if they are concerned.

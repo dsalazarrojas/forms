@@ -1,101 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: performance_metrics_monitoring_form
+    title: Business Performance Metrics Tracker
     pages:
     - id: 1
-      name: performance_metrics
-      label: performance_metrics
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: metric_name
-      label: metric_name
-      hint: null
+      label: Metric Name
+      hint: A short name for the metric, for example Monthly Recurring Revenue.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: metric_value
-      label: metric_value
-      hint: null
+      label: Current Metric Value
+      hint: The latest measured value, for example 45200.
       type: number
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: metric_type
-      label: metric_type
-      hint: null
+      label: Metric Category
+      hint: Which area of the business this metric belongs to.
       type: select_one
       options:
-      - metric type1
-      - metric type2
-      - metric type3
-      required: false
-    - id: 5
+      - Revenue
+      - Operations
+      - Customer Satisfaction
+      - Marketing
+      - Quality Assurance
+      required: true
+    - id: 4
       name: metric_target
-      label: metric_target
-      hint: null
+      label: Target Value
+      hint: The goal you are aiming for this period.
       type: number
       options: []
-      required: false
-    - id: 6
-      name: metric_target_value
-      label: metric_target_value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 5
       name: metric_frequency
-      label: metric_frequency
-      hint: null
-      type: select_multiple
+      label: Reporting Frequency
+      hint: How often this metric is measured and reported.
+      type: select_one
       options:
-      - daily
-      - weekly
-      - monthly
+      - Daily
+      - Weekly
+      - Monthly
+      - Quarterly
+      required: true
+    - id: 6
+      name: metric_unit
+      label: Unit of Measure
+      hint: How the metric is expressed.
+      type: select_one
+      options:
+      - Currency (USD)
+      - Percentage
+      - Count
+      - Hours
+      - Other
+      required: true
+    - id: 7
+      name: metric_note
+      label: Notes and Context
+      hint: Any context that explains variance, for example campaign launch or data caveat.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: metric_unit
-      label: metric_unit
-      hint: null
-      type: select_one
-      options:
-      - unit1
-      - unit2
-      - unit3
-      required: false
-    - id: 9
-      name: metric_note
-      label: metric_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
       name: metric_email
-      label: metric_email
-      hint: null
+      label: Metric Owner Email
+      hint: The person accountable for this metric and its follow-up.
       type: email
       options: []
-      required: false
-    - id: 11
-      name: metric_phone
-      label: metric_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
+      required: true
+    - id: 9
       name: performance_indicators
-      label: performance_indicators
-      hint: null
+      label: Related Performance Indicators
+      hint: Select all broader KPIs this metric feeds into.
       type: select_multiple
       options:
-      - indicator1
-      - indicator2
-      - indicator3
+      - Financial Performance
+      - Operational Efficiency
+      - Customer Experience
+      - Growth and Acquisition
       required: false

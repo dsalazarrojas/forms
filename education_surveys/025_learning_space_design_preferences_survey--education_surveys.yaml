@@ -12,69 +12,88 @@
 inputSchema:
   type: object
   properties:
-    title: learning_space_design_preferences_survey
+    title: Learning Space Design Preferences Survey
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: your_role
+      label: Your Role
+      hint: Tell us whether you are a student, teacher, or another member of the school community so we can group responses by perspective.
+      type: select_one
+      options:
+      - Student
+      - Teacher
+      - Administrator
+      - Parent
+      - Facilities Staff
+      - Other
+      required: true
     - id: 2
       name: technology_preferences
-      label: technology_preferences
-      hint: null
+      label: Technology You Want in Learning Spaces
+      hint: Select all of the technology options you would like to see in your classrooms and study areas.
       type: select_multiple
       options:
-      - Technology A
-      - Technology B
-      - Technology C
+      - Reliable Wi-Fi
+      - Student Laptops or Tablets
+      - Interactive Whiteboards
+      - Charging Stations
+      - Video Conferencing Tools
+      - Virtual Reality Equipment
       required: false
     - id: 3
       name: campus_design_preferences
-      label: campus_design_preferences
-      hint: null
+      label: Preferred Campus Layout
+      hint: Choose the overall style of learning space that suits how you work best.
       type: select_one
       options:
-      - Option A
-      - Option B
-      - Option C
+      - Traditional Classrooms
+      - Open Collaborative Spaces
+      - A Mix of Both
+      - Not Sure
       required: false
     - id: 4
       name: classroom_design_preferences
-      label: classroom_design_preferences
-      hint: null
+      label: Classroom Design Features
+      hint: Select the features that would make a classroom more comfortable and effective for you.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Natural Lighting
+      - Adjustable Desks
+      - Flexible Seating
+      - Acoustic Panels
+      - Extra Storage
+      - Plants and Greenery
       required: false
     - id: 5
-      name: submission
-      label: submission
-      hint: null
-      type: note
+      name: additional_comments
+      label: Additional Comments
+      hint: Share any other ideas about how learning spaces could be redesigned to support your needs.
+      type: text
       options: []
       required: false
     - id: 6
-      name: technology_preferences_1
-      label: technology_preferences_1
-      hint: null
+      name: most_important_technology
+      label: Most Important Technology
+      hint: If you could only add one technology, which one would matter most to your learning?
       type: select_one
       options:
-      - Option A
-      - Option B
-      - Option C
+      - Reliable Wi-Fi
+      - Student Laptops or Tablets
+      - Interactive Whiteboards
+      - Charging Stations
+      - Video Conferencing Tools
+      - Virtual Reality Equipment
       required: false
     - id: 7
-      name: technology_preferences_2
-      label: technology_preferences_2
-      hint: null
+      name: priority_improvements
+      label: Improvements That Would Help You Most
+      hint: Select the changes that would have the biggest positive impact on how you learn each day.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Faster Internet
+      - More Natural Light
+      - Better Acoustics
+      - More Flexible Furniture
+      - Larger Screens and Displays
+      - More Storage Space
       required: false

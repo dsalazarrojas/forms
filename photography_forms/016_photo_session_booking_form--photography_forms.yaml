@@ -1,167 +1,153 @@
 inputSchema:
   type: object
   properties:
-    title: photo_session_booking_form
+    title: Photo Session Booking Form
     pages:
     - id: 1
       name: session_date
       label: Session Date
-      hint: null
+      hint: The date of the photo session.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: start_time
       label: Start Time
-      hint: null
+      hint: The scheduled start time of the session.
       type: time
       options: []
-      required: false
+      required: true
     - id: 3
       name: duration
-      label: Duration
-      hint: null
+      label: Duration (Hours)
+      hint: Length of the session in hours.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: photographer
       label: Photographer
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      hint: Name of the photographer assigned to or requested for this session.
+      type: text
+      options: []
       required: false
     - id: 5
       name: photographer_note
       label: Notes for Photographer
-      hint: null
+      hint: Instructions, poses, or preferences for the photographer.
       type: note
       options: []
       required: false
     - id: 6
-      name: client
-      label: Client
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: client_name
+      label: Client Name
+      hint: Full name of the client booking the session.
+      type: text
+      options: []
+      required: true
     - id: 7
       name: client_note
       label: Notes for Client
-      hint: null
+      hint: Information to share with the client before the session.
       type: note
       options: []
       required: false
     - id: 8
       name: booking_date
       label: Booking Date
-      hint: null
+      hint: The date the booking was made.
       type: date
       options: []
       required: false
     - id: 9
       name: booking_time
       label: Booking Time
-      hint: null
+      hint: The time the booking was made.
       type: time
       options: []
       required: false
     - id: 10
-      name: booking_duration
-      label: Booking Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
       name: email
       label: Email
-      hint: null
+      hint: Email address for booking confirmation and session details.
       type: email
+      options: []
+      required: true
+    - id: 11
+      name: phone
+      label: Phone
+      hint: Best phone number to reach the client.
+      type: text
       options: []
       required: false
     - id: 12
-      name: phone
-      label: Phone
-      hint: null
+      name: address
+      label: Address
+      hint: Street address where the session will take place.
       type: text
       options: []
       required: false
     - id: 13
-      name: address
-      label: Address
-      hint: null
+      name: city
+      label: City
+      hint: City for the session location.
       type: text
       options: []
       required: false
     - id: 14
-      name: city
-      label: City
-      hint: null
+      name: state
+      label: State
+      hint: State for the session location.
       type: text
       options: []
       required: false
     - id: 15
-      name: state
-      label: State
-      hint: null
+      name: zip
+      label: Zip
+      hint: ZIP or postal code for the session location.
       type: text
       options: []
       required: false
     - id: 16
-      name: zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
       name: session_type
       label: Session Type
-      hint: null
+      hint: The kind of photo session being booked.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Portrait
+      - Wedding
+      - Family
+      - Event
+      - Product
+      - Other
+      required: true
+    - id: 17
+      name: session_type_other
+      label: Other (Please Specify)
+      hint: Describe the session type if you selected Other.
+      type: text
+      options: []
       required: false
     - id: 18
-      name: session_type_other
-      label: Other (please specify)
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: session_type_other_other
-      label: Session type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
       name: message
       label: Message
-      hint: null
+      hint: Any additional details or questions about the session.
       type: note
       options: []
       required: false
-    - id: 21
-      name: client
+    - id: 19
+      name: client_signature
       label: Client's Signature
-      hint: null
+      hint: Has the client signed the booking agreement?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 22
+    - id: 20
       name: photographer_signing
       label: Photographer's Signature
-      hint: null
+      hint: Has the photographer signed the session agreement?
       type: select_one
       options:
       - 'Yes'

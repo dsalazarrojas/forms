@@ -1,217 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: heritage site membership registration form
+    title: Heritage Site Membership Registration Form
     pages:
     - id: 1
-      name: membership_details
-      label: Membership Details
-      hint: null
-      type: text
+      name: introduction
+      label: About This Registration
+      hint: Register for membership at our heritage site. After you submit this form, a membership coordinator will review your application and send you payment instructions. Card details are never collected on this form; any payment is handled on a separate secure payment page.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the name of the person registering for membership.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_information
-      label: Contact Information
-      hint: Please enter contact information
+      name: email
+      label: Email Address
+      hint: Enter the email where we should send membership updates and payment instructions.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: email_confirmation
+      label: Confirm Email Address
+      hint: Re-enter your email address to confirm it is correct.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: phone
+      label: Phone Number
+      hint: Optional. Provide a phone number in case we need to reach you about your membership.
       type: text
       options: []
       required: false
-    - id: 4
+    - id: 6
       name: membership_type
       label: Membership Type
-      hint: null
+      hint: Choose the membership that fits you best. Contact us if you are unsure which to select.
       type: select_one
       options:
       - Full Membership
       - Student Membership
       - Patron Membership
       required: true
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 6
-      name: email_confirmation
-      label: Confirm Email
-      hint: null
-      type: select_one
-      options:
-      - None
-      - 'True'
-      required: true
     - id: 7
-      name: membership_start_date
-      label: Start Date
-      hint: null
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: Optional. Select a start date if you have one in mind; otherwise we will use the date your membership is approved.
       type: date
       options: []
       required: false
     - id: 8
-      name: membership_end_date
-      label: End Date
-      hint: null
-      type: date
+      name: mailing_address
+      label: Mailing Address
+      hint: Optional. Enter your street address for membership mailings.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 9
-      name: address
-      label: Address
-      hint: null
+      name: city
+      label: City
+      hint: Optional. Enter your city.
       type: text
       options: []
       required: false
     - id: 10
-      name: city
-      label: City
-      hint: null
+      name: state
+      label: State or Province
+      hint: Optional. Enter your state or province.
       type: text
       options: []
       required: false
     - id: 11
-      name: state
-      label: State
-      hint: null
+      name: zip
+      label: ZIP or Postal Code
+      hint: Optional. Enter your postal code.
       type: text
       options: []
       required: false
     - id: 12
-      name: zip
-      label: Zip
-      hint: null
+      name: country
+      label: Country
+      hint: Optional. Enter your country.
       type: text
       options: []
       required: false
     - id: 13
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: payment_method
-      label: Payment Method
-      hint: null
+      label: Preferred Payment Method
+      hint: Choose how you would like to pay once your membership is approved.
       type: select_one
       options:
       - Credit Card
       - PayPal
       - Bank Transfer
+      - Not sure yet
       required: true
-    - id: 15
-      name: payment_card_number
-      label: Payment Card Number
-      hint: null
-      type: text
+    - id: 14
+      name: payment_note
+      label: How Payment Works
+      hint: We do not collect card numbers or CVV codes on this form. When your application is approved, you will receive a link to a secure payment page where you can pay safely.
+      type: note
       options: []
+      required: false
+    - id: 15
+      name: how_did_you_hear
+      label: How Did You Hear About Us?
+      hint: Optional. This helps us understand which channels work for our membership outreach.
+      type: select_one
+      options:
+      - Friend or family
+      - Social media
+      - Website
+      - Event or tour visit
+      - Other
       required: false
     - id: 16
-      name: exp_month
-      label: Expiration Month
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
-      - '9'
-      - '10'
-      - '11'
-      - '12'
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Add anything else you would like the membership team to know.
+      type: text
+      options: []
       required: false
     - id: 17
-      name: exp_year
-      label: Expiration Year
-      hint: null
-      type: select_one
-      options:
-      - '2022'
-      - '2023'
-      - '2024'
-      - '2025'
-      - '2026'
-      - '2027'
-      - '2028'
-      - '2029'
-      - '2030'
-      - '2031'
-      required: false
-    - id: 18
-      name: cvv
-      label: CVV
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: payment_card_cvv
-      label: Payment Card CVV
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: payment_confirmation
-      label: Confirm Payment Card
-      hint: null
-      type: select_one
-      options:
-      - None
-      - 'True'
-      required: true
-    - id: 21
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: membership_status
-      label: Membership Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
-    - id: 23
-      name: status_comments
-      label: Status Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitted_by
-      label: Submitted by
-      hint: null
+      name: acknowledgment
+      label: Registration Acknowledgment
+      hint: Select Yes to confirm the details above are accurate and that you understand membership is subject to the organization's membership terms.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 25
-      name: submitted_date
-      label: Submitted Date
-      hint: null
-      type: date
-      options: []
-      required: false

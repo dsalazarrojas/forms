@@ -1,42 +1,25 @@
-The following is a help guide for the "Virtual Riding Lesson Registration" form.
-
 # Virtual Riding Lesson Registration - Help Guide
+
 ## Purpose
-The purpose of this form is to register for a virtual riding lesson. If you have any existing registrations for the same riding lesson, they will be marked as duplicates and cannot be submitted. 
+This form registers a rider for a virtual riding lesson, where instruction is delivered by video rather than in person. It collects the rider's name and contact details, their riding level, a preferred date and time, and any notes for the instructor, so the school can schedule the lesson and send the correct joining link. It is filled out by the rider or, for a minor, by a parent or guardian.
 
 ## How To Complete This Form
-To complete the form, follow the steps below:
-
-1. Decide if you are signing up for the lesson ("Riding Lesson Sign Up") 
-2. Enter your name and contact information (Name, Email, and Phone)
-3. Choose a preferred date and time for the lesson (Preferred Date and Preferred Time)
-4. Add any additional notes about the session (Session Notes)
-5. Select the instructor details (Instructor Details, Trainer, School)
-6. Sign up for the lesson (Submit the form)
+1. Enter the rider's full name and a working email address — the lesson link is sent there.
+2. Add a phone number (optional) in case the school needs to reach you about the booking.
+3. Select your riding level so the instructor can plan the session.
+4. Choose a preferred date and time for the lesson.
+5. Enter a preferred instructor (optional) and any session notes, then submit. You will receive confirmation with the lesson link.
 
 ## Field-by-Field Explanation
 
-* **Riding Lesson Sign Up**: Check the box to indicate if you are signing up for the lesson. 
-* **Name**: Enter your name as it appears on your ID or passport.
-* **Email**: Enter your email address where you can be contacted by the instructor or school.
-* **Phone**: Enter your phone number where you can be contacted by the instructor or school.
-* **Preferred Date**: Select the date for the lesson you prefer to attend. 
-* **Preferred Time**: Select the time for the lesson you prefer to attend.
-* **Session Notes**: Add any additional information you would like to share with the instructor or school.
-* **Instructor Details**: Enter any additional details about the instructor you are interested in.
-* **Trainer**: Enter the name of the trainer you are interested in.
-* **School**: Enter the name of the school where the lesson will take place.
-* **Signup Date**: Select the date you are signing up for the lesson.
-* **Signup Time**: Select the time you are signing up for the lesson.
-* **Session Notes**: Enter any additional notes or comments about the session.
-* **Instructor Details**: Enter any additional details about the instructor you are interested in.
-* **Trainer**: Enter the name of the trainer you are interested in.
-* **School**: Enter the name of the school where the lesson will take place.
-* **Signup Date**: Select the date you are signing up for the lesson.
-* **Signup Time**: Select the time you are signing up for the lesson.
-* **Submit**: Once you have filled in all the required fields, click the "Submit" button to complete the registration. 
+* **Rider Name** - The full name of the rider taking the lesson.
+* **Email** - A working email address where the lesson link and confirmation are sent.
+* **Phone** - Optional. A phone number in case the school needs to reach you.
+* **Riding Level** - Optional. Your experience level (beginner, intermediate, advanced, or prefer not to say) so the instructor can plan the lesson.
+* **Preferred Date** - The date you would like the lesson to take place.
+* **Preferred Time** - The time you would like the lesson to begin.
+* **Preferred Instructor** - Optional. A specific instructor you would like to book with.
+* **Session Notes** - Optional. Your goals, equipment, or anything specific you want to work on.
 
-# Tips
-* Make sure to select the correct preferred date and time for the lesson. 
-* Enter your email and phone number correctly to ensure proper contact information. 
-* Enter any additional session notes to help the instructor or school tailor the lesson to your needs.
+## Before Publishing
+This is a registration form for lessons delivered online, so be clear before publishing about what a submission does and does not confirm. Submitting this form is a request, not a confirmed booking — state whether the school confirms by email and how scheduling conflicts are handled. Because these are virtual lessons, the rider is responsible for their own equipment and environment; do not imply that the school has reviewed or approved the rider's setup, and note that instructors' qualifications should be described accurately without implying official certification beyond what they hold. Keep contact details private and use them only for booking and lesson delivery. If the rider is a minor, confirm that a parent or guardian registers on their behalf.

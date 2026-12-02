@@ -1,41 +1,42 @@
-# sisv_basketball_playing_confirmation - Help Guide
+# SISV Basketball Playing Confirmation — Help Guide
+
 ## Purpose
-The sisv_basketball_playing_confirmation form is used to confirm the availability of a player in a basketball context.
+
+Players and parents use this form to tell SISV coaching staff whether a player is available for an upcoming game or session. Coaches use the responses to set lineups, plan warm-ups, and arrange transport, so an accurate and timely answer matters more than a fast one. Submit one response per player per fixture.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Confirm your availability by selecting the correct options from the "Confirm Your Availability" section.
-2. Enter the date and time of the event you are confirming, if applicable.
-3. Enter your name and team name for accurate record-keeping.
-4. Confirm the date and time you are available until, if applicable.
-5. Add any additional notes or comments, if necessary.
-6. Enter your contact phone number and email address, if applicable.
+1. Enter the player's name and their SISV team or squad.
+2. Say whether you are submitting as the player, a parent/guardian, or a team manager (juniors must have a parent or guardian submit).
+3. Give the fixture date, then select your availability response.
+4. If unavailable or unsure, add a reason so coaches can plan around it.
+5. Note arrival window, any injury or health considerations, and transport plans.
+6. Leave a game-day phone number and email, then submit.
 
 ## Field-by-Field Explanation
 
-* **Confirm Your Availability** (`player_confirmation`, select_multiple, required): Confirm your availability for the event by selecting the options that apply to you.
-* **Confirm Date** (`confirm_date`, date, optional): Enter the date of the event you are confirming, if applicable.
-* **Confirm Time** (`confirm_time`, time, optional): Enter the time of the event you are confirming, if applicable.
-* **Player Name** (`player_name`, text, optional): Enter your name for accurate record-keeping.
-* **Team Name** (`team_name`, text, optional): Enter the name of the team you are part of, if applicable.
-* **Confirm Until Date** (`confirm_until_date`, date, required): Confirm the date until which you are available.
-* **Confirm Until Time** (`confirm_until_time`, time, optional): Confirm the time until which you are available.
-* **Additional Notes** (`note`, note, optional): Add any additional notes or comments about your availability.
-* **Contact Phone** (`phone`, text, optional): Enter your contact phone number, if applicable.
-* **Contact Email** (`email`, email, optional): Enter your contact email address, if applicable.
-* **Date** (`date`, date, optional): Enter the date of the event, if applicable.
-* **Time** (`time`, time, optional): Enter the time of the event, if applicable.
-* **Confirm Until Date 2** (`confirm_until_date_2`, date, optional): Confirm the date until which you are available, if applicable.
-* **Confirm Until Time 2** (`confirm_until_time_2`, time, optional): Confirm the time until which you are available, if applicable.
-* **Note 2** (`note_2`, note, optional): Add any additional notes or comments, if necessary.
-* **Contact Phone 2** (`phone_2`, text, optional): Enter your contact phone number, if applicable.
-* **Contact Email 2** (`email_2`, email, optional): Enter your contact email address, if applicable.
-* **Note 3** (`note_3`, note, optional): Add any additional notes or comments, if necessary.
-* **Confirm Until Date 3** (`confirm_until_date_3`, date, optional): Confirm the date until which you are available, if applicable.
-* **Confirm Until Time 3** (`confirm_until_time_3`, time, optional): Confirm the time until which you are available, if applicable.
-* **Confirm Until** (`confirm_until`, select_one, required): Confirm until which you are available.
-* **Player 2** (`player_name_2`, select_multiple, required): Select the player you are confirming.
-* **Team 2** (`team_name_2`, select_one, required): Select the team you are part of.
-* **Confirm Until 2** (`confirm_until_2`, select_one, required): Confirm until which you are available.
-* **Note 4** (`note_4`, note, optional): Add any additional notes or comments, if necessary.
+* **Player Name**: Who this confirmation is for.
+* **Team Or Squad**: The registered SISV team or training squad.
+* **Submitted By**: Player, parent/guardian, or team manager; juniors need a parent or guardian.
+* **Fixture Date**: The date of the game or session in question.
+* **Availability Response**: Available, unavailable, or unsure with a later follow-up.
+* **Reason If Unavailable**: Optional context such as injury, travel, or school commitments.
+* **Arrival Time Window**: When the player can realistically be at the venue.
+* **Injury Or Health Notes**: Recovering injuries or anything affecting safe play.
+* **Transport Arrangement**: How the player gets to and from the venue.
+* **Contact Phone / Contact Email**: Game-day contact for schedule changes.
+* **Additional Notes**: Anything else the coaching staff should know.
+
+## Tips
+
+- If you select "Unsure", commit to a date when you will confirm — late answers are harder on lineup planning than early "no" responses.
+- Mention even minor injuries; coaches would rather adapt drills than have a player aggravate something mid-game.
+- Double-check the fixture date before submitting; wrong-date confirmations are the most common mix-up.
+
+## Before publishing
+
+- Decide how the response deadline is communicated: either state a fixed cutoff per fixture on the page, or send each team a dated link. This form does not enforce deadlines itself.
+- Consider replacing the free-text fixture date with a fixed list of season fixtures if the schedule is stable — one form per fixture also keeps records cleaner.
+- For junior programs, align this form with your safeguarding policy: parent/guardian submission is required by design, but confirm who may see contact details and health notes.
+- Confirmation of availability is not a promise of playing time; make sure the page does not imply otherwise.
+- Publish what happens if a player does not respond at all (assumed unavailable vs. coach follow-up) so families know the expectation.

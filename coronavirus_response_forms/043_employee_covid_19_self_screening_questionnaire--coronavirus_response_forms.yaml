@@ -4,188 +4,136 @@ inputSchema:
     title: Employee COVID 19 Self Screening Questionnaire
     pages:
     - id: 1
-      name: employee_covid_19_details
-      label: Employee Covid 19 Details
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Your full name
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: employee_id
+      label: Employee ID
+      hint: Your employee or badge number, if your organization uses one
       type: text
       options: []
       required: false
-    - id: 2
-      name: symptoms
-      label: Symptoms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 3
-      name: travel_history
-      label: Travel History
-      hint: null
+      name: department
+      label: Department
+      hint: Your team or department
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: screening_date
+      label: Screening Date
+      hint: Today's date
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: travel_restrictions
-      label: Travel Restrictions
-      hint: null
-      type: select_one
-      options:
-      - options list 0
-      - options list 1
-      - options list 2
-      required: false
-    - id: 6
-      name: travel_restrictions_2
-      label: Travel Restrictions 2
-      hint: null
+      name: contact_phone
+      label: Contact Number
+      hint: A phone number where your manager or HR can reach you today
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: contact_email
+      label: Contact Email
+      hint: Your work email address
+      type: email
+      options: []
+      required: true
     - id: 7
-      name: employee_status
-      label: Employee Status
-      hint: null
-      type: select_one
+      name: current_symptoms
+      label: Current Symptoms
+      hint: Select all symptoms you have today. If none apply, select None of these.
+      type: select_multiple
       options:
-      - options list 3
-      - options list 4
-      - options list 5
-      required: false
+      - Fever or chills
+      - Cough
+      - Shortness of breath
+      - Loss of taste or smell
+      - Sore throat
+      - Fatigue
+      - Headache
+      - Nausea or diarrhea
+      - None of these
+      required: true
     - id: 8
-      name: health_conditions
-      label: Health Conditions
-      hint: null
+      name: symptoms_details
+      label: Symptoms Details
+      hint: Optional details, such as when symptoms started or how severe they are
       type: text
       options: []
       required: false
     - id: 9
-      name: next_steps
-      label: Next Steps
-      hint: null
+      name: positive_test
+      label: Positive Test
+      hint: Have you tested positive for COVID-19 in the last 10 days?
       type: select_one
       options:
-      - options list 6
-      - options list 7
-      - options list 8
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 10
-      name: travel_restrictions_3
-      label: Travel Restrictions 3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: close_contact
+      label: Close Contact
+      hint: Have you had close contact with someone who tested positive in the last 10 days?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: exposure_control
-      label: Exposure Control
-      hint: null
+      name: travel_history
+      label: Travel History
+      hint: List any travel outside your local area in the last 14 days
       type: text
       options: []
       required: false
     - id: 12
-      name: travel_history_2
-      label: Travel History 2
-      hint: null
+      name: travel_restrictions
+      label: Travel Restrictions
+      hint: Mention any travel restrictions that apply to you, such as quarantine requirements
       type: text
       options: []
       required: false
     - id: 13
-      name: next_steps_2
-      label: Next Steps 2
-      hint: null
+      name: health_conditions
+      label: Pre-existing Health Conditions
+      hint: Optional - share only if you are comfortable; some conditions carry higher risk
       type: text
       options: []
       required: false
     - id: 14
-      name: contact_details_2
-      label: Contact Details 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: employee_status
+      label: Employee Status
+      hint: Where will you be working today?
+      type: select_one
+      options:
+      - On site
+      - Working from home
+      - On leave
+      - Self-isolating
+      required: true
     - id: 15
-      name: health_conditions_2
-      label: Health Conditions 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: next_steps
+      label: Recommended Next Steps
+      hint: Your proposed plan based on this screening
+      type: select_one
+      options:
+      - Continue as normal
+      - Work from home today
+      - Self-monitor for symptoms
+      - Self-isolate and notify HR
+      - Seek medical advice
+      required: true
     - id: 16
-      name: exposure_control_2
-      label: Exposure Control 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: travel_restrictions_4
-      label: Travel Restrictions 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: health_conditions_3
-      label: Health Conditions 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: symptoms_2
-      label: Symptoms 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: travel_history_3
-      label: Travel History 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: travel_restrictions_5
-      label: Travel Restrictions 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: contact_details_3
-      label: Contact Details 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: travel_restrictions_6
-      label: Travel Restrictions 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: exposure_control_2
-      label: Exposure Control 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: symptoms
-      label: Symptoms
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Anything else your manager or HR should know
       type: text
       options: []
       required: false

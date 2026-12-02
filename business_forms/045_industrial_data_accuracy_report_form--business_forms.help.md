@@ -1,41 +1,33 @@
-</thinking>
+# Industrial Data Accuracy Report — Help Guide
 
-# industrial_data_accuracy_report_form - Help Guide
 ## Purpose
-This form is for reporting discrepancies in industrial data and tracking the progress of corrective actions taken to address them. It helps identify and resolve issues that may affect the accuracy and quality of data used in business decisions.
 
-## How to Complete This Form
-To complete this form, please follow these steps:
+This form documents suspected inaccuracies in production, sensor, or operational data before they affect downstream decisions. It is used by operators, quality analysts, or engineers who spot a mismatch between reported values and reality to flag the issue, rate its severity, and track correction. The report captures what is wrong, supporting evidence, and the status of corrective action so the team can restore data integrity.
 
-* Select the "Form" page.
-* Review each field and provide the requested information for the discrepancy you are reporting.
-* You can submit the form by clicking the "Submit" button.
+## How To Complete This Form
+
+1. Enter a short report title and select the discrepancy type and severity rating.
+2. Describe the discrepancy in detail — include expected versus actual values, affected equipment or dataset, and the time window.
+3. List evidence references, corrective actions, and update the action status. Enter your name and the report date before submitting.
 
 ## Field-by-Field Explanation
-* **Form** (id: 1, text, required: false):
-	+ This is the header of the form that you will fill out.
-* **Discrepancy Type** (id: 2, select_one, required: false):
-	+ Select one of the following options to describe the type of discrepancy:
-		- High: A critical issue that affects the overall accuracy and quality of data.
-		- Medium: A moderate issue that may cause some errors but does not significantly impact data quality.
-		- Low: A minor issue that is not critical or time-sensitive.
-* **Severity Rating** (id: 3, select_one, required: false):
-	+ Select one of the following options to rate the severity of the issue:
-		- Critical: The issue has a significant impact on the accuracy and quality of data.
-		- Moderate: The issue has some impact on the accuracy and quality of data.
-		- Minor: The issue is not critical or time-sensitive.
-* **Data Discrepancy Description** (id: 4, text, required: false):
-	+ Please describe the discrepancy you are reporting in detail, including any relevant background information.
-* **Evidence Attachment** (id: 5, text, required: false):
-	+ If you have any evidence or documentation related to the discrepancy, please attach it here.
-* **Corrective Action** (id: 6, text, required: false):
-	+ Describe any steps taken to address the issue.
-* **Corrective Action Status** (id: 7, select_one, required: false):
-	+ Select one of the following options to indicate the status of the corrective action:
-		- Open: The issue is still open and requires further action.
-		- In Progress: The issue is being addressed and is not yet resolved.
-		- Closed: The issue has been resolved and closed.
-* **Form Submitted By** (id: 8, select_multiple, required: false):
-	+ Select "Yes" if you are submitting the form, "No" if someone else is submitting it on your behalf.
-* **Form Completed Date** (id: 9, date, required: false):
-	+ Enter the date the form was completed.
+
+* **Report Title** (required): Working title for tracking, e.g. "Furnace 2 temperature offset — July 18."
+* **Discrepancy Type** (required): Choose Measurement Error, Missing Records, Duplicate or Conflicting Entry, Calculation or Formula Error, System Sync Failure, or Other.
+* **Severity Rating** (required): Critical for safety or compliance impact, Moderate when accuracy is affected but a workaround exists, Minor for low-impact issues.
+* **Data Discrepancy Description** (required): Detailed account of the anomaly — what you expected, what the system shows, and when you noticed it.
+* **Evidence Reference** (optional): Filenames, screenshot descriptions, log IDs, or links that support the report.
+* **Corrective Action Taken** (optional): Steps taken or planned, such as recalCalibration, data re-import, or formula correction.
+* **Corrective Action Status** (required): Open, In Progress, or Closed — Verified once the fix is confirmed.
+* **Submitted By** (required): Name of the person filing the report.
+* **Report Date** (required): Date the report was finalized.
+
+## Before Publishing
+
+Map the discrepancy types and severity levels to your actual escalation procedure — for example, define who is paged for Critical and what verification is required to move a ticket to Closed — Verified. This form is a reporting and tracking tool only; it does not itself validate data or guarantee compliance with ISO, audit, or regulatory standards, so pair it with your independent verification process. Remove or rename fields that do not fit your workflow, such as evidence references if you use an attached-files system. Restrict edit access so only quality or engineering leads can close verified actions.
+
+## Tips
+
+* Include raw numbers — "expected 4.2 bar, recorded 3.1 bar from 14:00–15:30" — rather than "values look off."
+* Attach or reference before-and-after exports to make verification fast.
+* Do not mark an action Closed until someone independent of the reporter has confirmed the corrected data.

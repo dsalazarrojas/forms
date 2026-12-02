@@ -1,25 +1,32 @@
-# designer_entry_form_fashion_show - Help Guide
+# Fashion Show Designer Entry Form
+
 ## Purpose
-This form is for fashion designers to register for a fashion show. It is intended for designers who wish to showcase their latest collections, designs, and creations to a targeted audience. Please ensure that you have permission to use this form and that the information provided is accurate.
+This form is the open-call entry point for designers who want to show a collection at the fashion show. Independent designers and fashion houses use it to tell the selection committee who they are, what collection they'd bring, how many looks, and which market segment it targets. Entries are reviewed by the programming committee, which assembles the show's lineup and running order. Submitting an entry is not a guarantee of selection — shortlisted designers are contacted by email.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in the required information in the "Designers Info" field.
-2. Provide your organization's name in the "Organization" field.
-3. Enter your contact information in the "Contact Info" field.
-4. Specify your availability in the "Availability" field.
-5. Enter the name of your collection in the "Collection Name" field.
-6. Indicate the number of looks you are bringing to the fashion show in the "Number Of Looks" field.
-7. Choose the market segment you are targeting in the "Market Segment" field.
-8. Upload sketches and images related to your collection in the "Sketches And Images" field.
+1. Introduce yourself in "Designer Name And Background": your name, training, and career highlights.
+2. Add your brand or fashion house if the collection shows under a label name; independents can leave this blank.
+3. Enter the email address where you want selection decisions sent — check it regularly after the deadline.
+4. List the fitting, rehearsal, and show-day dates you can commit to in "Rehearsal And Show-Day Availability".
+5. Name your collection and describe its theme or inspiration briefly.
+6. State how many complete looks you would bring; most shows allocate 6–12 looks per designer.
+7. Pick the "Market Segment" your collection targets.
+8. Paste links to your lookbook or sketches in the final field — the form does not accept file uploads.
 
 ## Field-by-Field Explanation
-* **Designers Info** (text, required): Please enter a brief description of yourself, including your name, contact details, and any other relevant information.
-* **Organization** (text, optional): Enter the name of your organization or fashion house.
-* **Contact Info** (text, optional): Provide your contact information, including phone number and email address.
-* **Availability** (text, optional): Indicate your availability for the fashion show, including specific dates and times you are available.
-* **Collection Name** (text, optional): Enter the name of your collection, including any relevant details about the style, theme, or inspiration.
-* **Number Of Looks** (number, optional): Specify the number of pieces or "looks" you are bringing to the fashion show.
-* **Market Segment** (text, optional): Choose the market segment you are targeting, such as women's, men's, or kids' clothing.
-* **Sketches And Images** (text, optional): Upload sketches or images related to your collection, including any relevant details or context.
+* **Designer Name And Background** (`designer_info`, `text`, required): Who you are and what you've done — the committee's first impression of your entry.
+* **Brand Or Fashion House** (`organization`, `text`, optional): The label showing the collection, if one exists.
+* **Contact Email** (`contact_info`, `email`, required): Where decisions and production information are sent.
+* **Rehearsal And Show-Day Availability** (`availability`, `text`, optional): Which production dates you can attend; conflicts here affect feasibility.
+* **Collection Name** (`collection_name`, `text`, required): The collection title with a line on its theme.
+* **Number Of Looks** (`num_looks`, `number`, required): Complete looks you would present on the runway.
+* **Market Segment** (`market_segment`, `select_one`, required): Womenswear, menswear, kidswear, unisex, accessories, bridal, or other.
+* **Lookbook Or Portfolio Links** (`sketches_and_images`, `text`, optional): Hosted links to sketches, photos, or footage of the work.
+
+## Tips
+* Curate your portfolio links: five strong images beat fifty thumbnails, and committees look at everything you send.
+* Be realistic about look counts — promising 20 looks when you can produce 8 creates problems at fittings.
+* If your availability is limited, say so plainly rather than over-committing; productions plan around what you declare here.
+
+## Before Publishing
+Publish the entry deadline prominently next to the form and state whether late entries are accepted, since every entry form generates "just missed it" emails otherwise. Confirm the look-count range quoted here matches what your production team can actually schedule per designer before launch. Make your rights position explicit on the page: designers keep ownership of their designs, but by entering they permit the show to reproduce submitted images for judging, promotion of the lineup, and show materials — get that wording approved before you publish, not after disputes. Finally, verify the rehearsal dates referenced in the availability guidance exist on your production calendar so designer commitments remain meaningful.

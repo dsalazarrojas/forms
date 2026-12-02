@@ -1,36 +1,29 @@
-# productivity_coaching_intake_form - Help Guide
+# Productivity Coaching Intake Form - Help Guide
+
 ## Purpose
-The Productivity Coaching Intake Form is designed to gather information from clients to personalize and schedule coaching sessions effectively.
+This form gathers the information a productivity coach needs before your first session: your contact details, scheduling availability, and the goals you want to work on. It is filled out by new clients before coaching begins and reviewed by the coach to prepare personalized session plans. The responses are used to match sessions to your schedule and to shape what each coaching session focuses on.
 
 ## How To Complete This Form
-To complete this form, follow the instructions below:
-
-1.  Fill in the required fields first.
-2.  Move on to the optional fields.
-3.  Fill in the fields that best match your preferences and schedule.
+1. Enter your name and contact details so your coach can reach you.
+2. Select how you prefer to be contacted and when you are available for sessions.
+3. Describe your coaching goals and your typical work hours so your coach can prepare.
+4. Review your answers and submit. You will receive a confirmation at the email you provided.
 
 ## Field-by-Field Explanation
+- **Full Name** (`full_name`, text, required): Enter your full name so your coach can address you correctly.
+- **Email Address** (`email`, email, required): Enter the email where you want session confirmations and follow-ups sent.
+- **Phone Number** (`phone`, text, optional): Optional. Provide a phone number in case your coach needs to reach you directly.
+- **Preferred Contact Method** (`preferred_contact_method`, select_multiple, required): Choose how you prefer to be contacted for reminders and updates; you can select more than one.
+- **Coaching Goals** (`goals`, text, required): Describe what you want to achieve, such as managing distractions, improving focus, or clearing a backlog.
+- **Average Work Hours Per Day** (`work_hours_per_day`, number, required): Enter your typical working hours per day so sessions can fit your workload.
+- **Preferred Session Time** (`work_schedule`, select_one, required): Select the time of day that works best for your sessions.
+- **Available Days** (`available_days`, select_multiple, required): Select every day of the week you are available for coaching.
+- **Time Zone** (`timezone`, select_one, required): Select the time zone where you will attend sessions so scheduling is accurate.
+- **Preferred Language** (`preferred_language`, select_one, optional): Optional. Select the language you prefer for your coaching sessions.
+- **Additional Notes** (`additional_notes`, note, optional): Optional. Share current challenges or previous coaching experience your coach should know about.
 
-* **Client Info** (`client_info`, text, required): This is the section where you will provide your name, email, phone number, and other contact information. Please fill in your real name and contact details accurately.
-* **Work Hours** (`work_hours`, number, required): This field is used to determine your work hours. Please enter your total work hours per day.
-* **Goals** (`goals`, text, required): This field is used to determine your goals for our coaching sessions. Please describe your goals clearly and concisely.
-* **Available Days** (`available_days`, time, required): This field is used to determine your available days for coaching sessions. Please select your available days.
-* **Work Schedule** (`work_schedule`, select_one, required): This field is used to determine your work schedule. Please select your preferred schedule.
-* **Email** (`email`, email, required): This is your email address. Please fill in a valid email address.
-* **Phone** (`phone`, text, required): This is your phone number. Please fill in a valid phone number.
-* **Available Times** (`available_times`, select_multiple, optional): This field is used to determine your available times for coaching sessions. Please select your available times.
-* **Preferred Contact Method** (`preferred_contact_method`, select_multiple, optional): This field is used to determine your preferred contact method. Please select your preferred contact method.
-* **Note** (`note`, note, optional): This field is used to note any additional information about your coaching sessions. Please use this field for any notes or comments.
-* **Coach Email** (`coach_email`, email, required): This is the email address of your coach. Please do not fill in this field.
-* **Client Email** (`client_email`, email, required): This is your client email address. Please do not fill in this field.
-* **Coach Phone** (`coach_phone`, text, required): This is the phone number of your coach. Please do not fill in this field.
-* **Client Phone** (`client_phone`, text, required): This is your client phone number. Please do not fill in this field.
-* **Preferred Language** (`preferred_language`, select_one, optional): This field is used to determine your preferred language. Please select your preferred language.
-* **Client Time Zone** (`client_timezone`, select_one, optional): This field is used to determine your client time zone. Please select your client time zone.
-* **Client Time Zone Offset** (`client_timezone_offset`, number, optional): This field is used to determine your client time zone offset. Please fill in this field if necessary.
-* **Preferred Time Zone** (`preferred_timezone`, select_one, optional): This field is used to determine your preferred time zone. Please select your preferred time zone.
-* **Preferred Time Zone Offset** (`preferred_timezone_offset`, number, optional): This field is used to determine your preferred time zone offset. Please fill in this field if necessary.
-* **Note 2** (`note`, note, optional): This field is used to note any additional information about your coaching sessions. Please use this field for any notes or comments.
-* **Note 3** (`note`, note, optional): This field is used to note any additional information about your coaching sessions. Please use this field for any notes or comments.
-* **Note 4** (`note`, note, optional): This field is used to note any additional information about your coaching sessions. Please use this field for any notes or comments.
-* **Note 5** (`note`, note, optional): This field is used to note any additional information about your coaching sessions. Please use this field for any notes or comments.
+## Before Publishing
+- Coaching is not a regulated professional service the way therapy or medical care is. Avoid wording that implies a medical or therapeutic guarantee, and make clear in your welcome materials that coaching supports personal goals rather than treating a condition.
+- You are collecting personal contact and scheduling data. Store responses securely, restrict access to coaching staff, and tell clients in a privacy notice how their information will be used.
+- If clients share sensitive personal challenges in the notes field, make sure your intake procedure keeps that information confidential and follows your local data protection requirements.
+- Review the time zone options before publishing and expand them if you serve clients outside the United States.

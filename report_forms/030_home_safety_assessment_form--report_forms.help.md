@@ -1,53 +1,25 @@
-This is a help guide for the "Home Safety Assessment Form" which helps users assess the safety features and potential hazards in their home. This form is designed to be completed by users to identify areas of concern and provide a comprehensive safety assessment. 
+# Home Safety Assessment Form — Help
 
-The form is divided into multiple pages, each covering different topics related to home safety. The form is meant to be completed by users who are concerned about the safety of their home and want to identify potential hazards and take corrective actions.
-
-To complete the form, simply navigate through each page, and select the relevant options that apply to your situation. Some fields require a yes or no answer, while others require a written description. Be sure to answer all required fields.
-
-## Home Safety Assessment Form - Help Guide
 ## Purpose
-The Home Safety Assessment Form is designed to help users identify potential hazards and safety features in their home. The form guides users through a series of questions and prompts to help them assess the safety of their home.
 
-## How To Complete This Form
-To complete the form, follow these steps:
+This form records a structured walk-through of a home to identify potential safety hazards and note the safety equipment already in place. Social workers, home-care assessors, case managers, or residents can use it to check for electrical, gas, fire, and fall hazards, confirm smoke and carbon monoxide detectors are present, and list recommended corrective actions. The completed assessment is a snapshot of the home's condition on the assessment date, used to plan repairs or referrals.
 
-1. Start by navigating through each page of the form.
-2. Read each question carefully and select the relevant options that apply to your situation.
-3. If a field is required, be sure to answer it accurately.
-4. Use the text fields to provide more detailed information about your home.
+## Field-by-field guide
 
-## Field-by-Field Explanation
+- **Assessor Name, Assessment Date, Home Address** (required): Who completed the assessment, when, and which home. This makes the report traceable if it is shared with an agency.
+- **Are There Any Electrical Hazards?** (required): Check for exposed wiring, overloaded outlets, and damaged cords. If Yes, describe the location in the following text field.
+- **Is There a Suspected Gas Leak or Gas Safety Concern?** (required): A gas smell, unvented appliance, or damaged gas line. If a leak is suspected, do not wait — call the gas utility or emergency services and get people out of the home before doing anything else.
+- **Are There Any Fire Hazards?** (required): Blocked exits, missing smoke alarms, unsafe heating, or piled combustibles.
+- **Are There Any Fall Hazards?** (required): Loose rugs, cluttered walkways, poor lighting, missing handrails. Falls are the most common home injury, so be thorough here.
+- **Smoke / Carbon Monoxide / Fire Extinguisher** checks: Answer Unsure if you could not verify them during the visit rather than guessing.
+- **Existing Safety Features**: Note what is already present (grab bars, handrails, stair gates) so the corrective-actions list does not duplicate it.
+- **Recommended Corrective Actions**: What should be fixed or installed and in what order of urgency. If you refer the home to a repair program, list it here.
+- **Additional Notes**: Anything else that matters, such as who the referral contact is.
 
-* **Electrical Hazards** (electrical_hazards_form_page1, select_one, required): Please indicate whether you have electrical hazards in your home (yes/no).
-* **Gas Leaks** (gas_leakages_form_page1, select_multiple, required): Check all that apply if you have gas leaks in your home (yes/no).
-* **Potential Fall Hazards** (potential_fall_hazards_form_page1, select_multiple, required): Check all that apply if you have potential fall hazards in your home (yes/no).
-* **Potential Fire Hazards** (potential_fire_hazards_form_page1, select_multiple, required): Check all that apply if you have potential fire hazards in your home (yes/no).
-* **Safety Equipment** (safety_equipment_form_page1, select_multiple, required): Check all that apply if you have safety equipment installed in your home (yes/no).
-* **Additional Safety Features** (home_safety_assessment_form_page1, text, optional): Describe any additional safety features you have in your home.
-* **Safety Features** (safety_features_form_page_1_label, text, optional): Describe any safety features you have in your home.
-* **Safety Features** (safety_features_form_page_2_label, text, optional): Describe any safety features you have in your home.
-* **Safety Features** (safety_features_form_page_3_label, text, optional): Describe any safety features you have in your home.
-* **Safety Features** (safety_features_form_page_4_label, text, optional): Describe any safety features you have in your home.
-* **Safety Features** (safety_features_form_page_5_label, text, optional): Describe any safety features you have in your home.
-* **Potential Fall Hazards** (potential_fall_hazards_form_page1, select_multiple, required): Check all that apply if you have potential fall hazards in your home (yes/no).
-* **Potential Fall Hazards** (potential_fall_hazards_form_page_1_label, text, optional): Describe any potential fall hazards you have in your home.
-* **Potential Fall Hazards** (potential_fall_hazards_form_page_2, text, optional): Describe any potential fall hazards you have in your home.
-* **Potential Fall Hazards** (potential_fall_hazards_form_page_3, text, optional): Describe any potential fall hazards you have in your home.
-* **Safety Equipment** (safety_equipment_form_page1, select_multiple, required): Check all that apply if you have safety equipment installed in your home (yes/no).
-* **Safety Equipment** (safety_equipment_form_page1, text, optional): Describe any safety equipment you have in your home.
-* **Safety Equipment** (safety_equipment_form_page2, text, optional): Describe any safety equipment you have in your home.
-* **Safety Equipment** (safety_equipment_form_page3, text, optional): Describe any safety equipment you have in your home.
-* **Safety Equipment** (safety_equipment_form_page4, text, optional): Describe any safety equipment you have in your home.
-* **Safety Equipment** (safety_equipment_form_page5, text, optional): Describe any safety equipment you have in your home.
-* **Safety Equipment** (safety_equipment_form_page6, text, optional): Describe any safety equipment you have in your home.
-* **Safety Equipment** (safety_equipment_form_page7, text, optional): Describe any safety equipment you have in your home.
-* **Safety Equipment** (safety_equipment_form_page8, text, optional): Describe any safety equipment you have in your home.
-* **Safety Equipment** (safety_equipment_form_page9, text, optional): Describe any safety equipment you have in your home.
-* **Safety Equipment** (safety_equipment_form_page10, text, optional): Describe any safety equipment you have in your home.
+## Before publishing
 
-## Tips
-
-* Be thorough in your assessment to identify potential hazards.
-* Check all that apply for each field.
-* Use the text fields to provide detailed information.
-* Review each page before submitting the form.
+- **A screening tool, not a code inspection**: This form records observations; it does not certify a home as compliant with any building, fire, or housing code, and it is not a licensed inspector's report. Do not present it to residents or agencies as one.
+- **Gas leak safety**: If your workflow will flag a suspected gas leak, make sure the guidance to call the utility or emergency services is visible to whoever completes the form, and route those responses to a human immediately rather than filing them silently.
+- **Who fills it in**: If residents complete it themselves, keep the wording plain; if professionals complete it, the same questions work. Choose the intended audience and check the hints match their vocabulary.
+- **Follow-up responsibility**: Before publishing, decide who acts on a report (a case manager, a maintenance program, the resident) and what the deadline is. An assessment with no one assigned to act on it helps no one.
+- **Privacy**: Home addresses and interior observations are sensitive. Restrict access to the responses and share only with the agencies or family members that need them.

@@ -1,65 +1,31 @@
 # Customer Experience Evaluation - Help Guide
+
 ## Purpose
-This form is designed to collect feedback and ratings from customers about their experience at our business. It helps us understand areas of improvement and identify what we do well.
+This form collects feedback from customers about their experience at a business, covering satisfaction, customer service, speed of service, cleanliness, and overall environment. It is filled out by customers after a visit and reviewed by the management team to identify what is working well and where to improve. The responses are used to rate specific aspects of the visit and to gather suggestions for change.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Read each field carefully and answer accordingly.
-2. Fill in your overall experience and satisfaction ratings.
-3. Provide your contact information if you'd like to be contacted.
-4. Share your feedback and suggestions for improvement.
-5. Answer any follow-up questions or rating questions.
+1. Describe your overall experience, then rate your satisfaction, customer service, and speed of service from 1 to 5.
+2. Rate the cleanliness and environment of the location using the Excellent, Good, Fair, or Poor scale.
+3. Enter the date of your visit and share any suggestions for improvement.
+4. If you would like a follow-up, say yes and provide your contact details, then submit.
 
 ## Field-by-Field Explanation
+- **What was your overall experience at our business?** (`overall_experience`, text, required): Describe your visit so we understand how it went.
+- **How would you rate your satisfaction with our services?** (`satisfaction_rating`, select_one, required): Choose 1 for very dissatisfied up to 5 for very satisfied.
+- **How would you rate our customer service?** (`customer_service_rating`, select_one, required): Rate your interaction with our customer service team from 1 to 5.
+- **How would you rate the speed of service?** (`service_speed`, select_one, required): Rate how quickly you were served from 1 to 5.
+- **How would you rate the cleanliness of our business?** (`cleanliness`, select_one, required): Choose the option that best matches how clean the location was.
+- **How would you rate the overall environment?** (`environment`, select_one, required): Choose the option that best matches the atmosphere you experienced.
+- **When did you visit?** (`visit_date`, date, required): Select the date of your visit.
+- **What time did you visit?** (`visit_time`, time, optional): Select the approximate time of your visit.
+- **What can we do to improve?** (`improvement_suggestions`, note, optional): Share any suggestions that would have made your experience better.
+- **Any additional comments?** (`additional_comments`, note, optional): Add anything else you would like us to know.
+- **Can we contact you to follow up on your feedback?** (`contact_permission`, select_one, required): Choose yes if we may reach out to discuss your responses.
+- **Email Address** (`contact_email`, email, optional): If you said yes, enter the email where we can reach you.
+- **Phone Number** (`contact_phone`, text, optional): Optional. Enter a phone number if you prefer to be reached by phone.
 
-* **What was your overall experience at our business?** (id: 1, text)
-  This is a free text field where you can share your thoughts about your overall experience at our business.
-* **How would you rate your satisfaction with our services?** (id: 2, select_one)
-  Choose a rating from 1 (very dissatisfied) to 5 (very satisfied) to express your level of satisfaction.
-* **How would you rate our customer service?** (id: 3, number)
-  Rate our customer service from 1 (poor) to 5 (excellent).
-* **How do you want to be contacted?** (id: 4, email)
-  If you'd like to be contacted, provide your email address. This field is optional.
-* **How do you want to be contacted?** (id: 5, text)
-  Provide your phone number if you'd like to be contacted. This field is optional.
-* **When did you visit?** (id: 6, date)
-  Select the date of your visit from the calendar.
-* **What time did you visit?** (id: 7, time)
-  Choose the time of your visit.
-* **Any additional comments?** (id: 8, note)
-  Share any additional thoughts or comments about your experience.
-* **What can we do to improve?** (id: 9, note)
-  Suggest improvements or changes we can make to enhance your experience.
-* **What was your overall rating?** (id: 10, select_one)
-  Choose a rating from 1 (very dissatisfied) to 5 (very satisfied).
-* **Can we contact you by email?** (id: 11, select_one)
-  Choose whether you'd like to be contacted by email.
-* **Can we contact you by phone?** (id: 12, select_one)
-  Choose whether you'd like to be contacted by phone.
-* **Do you want to be contacted for a follow-up?** (id: 13, select_one)
-  Choose whether you'd like to be contacted for a follow-up.
-* **How did you feel about this survey?** (id: 14, select_one)
-  Share your feelings about the survey.
-* **Email** (id: 15, email)
-  Provide your email address if you'd like to be contacted.
-* **Phone** (id: 16, text)
-  Provide your phone number if you'd like to be contacted.
-* **Date** (id: 17, date)
-  Select the date of your visit from the calendar.
-* **Time** (id: 18, time)
-  Choose the time of your visit.
-* **Rating** (id: 19, text)
-  This field is for any additional rating or comments.
-* **Customer Service** (id: 20, select_one)
-  Rate our customer service from Excellent, Good, Fair, or Poor.
-* **Cleanliness** (id: 21, select_one)
-  Rate the cleanliness of our business from Excellent, Good, Fair, or Poor.
-* **Food Quality** (id: 22, select_one)
-  Rate the quality of food from Excellent, Good, Fair, or Poor.
-* **Environment** (id: 23, select_one)
-  Rate the environment of our business from Excellent, Good, Fair, or Poor.
-* **Service Speed** (id: 24, select_one)
-  Rate the speed of our service from Excellent, Good, Fair, or Poor.
-* **Service Welcome** (id: 25, select_one)
-  Rate the welcome you received from our service staff from Excellent, Good, Fair, or Poor.
+## Before Publishing
+- Rating scales must be consistent so the data is usable. Confirm whether your team reads the 1–5 scale as higher-is-better for every numeric question and label them accordingly.
+- Only contact customers who have given permission and only use their details for the follow-up they agreed to. Do not add respondents to a marketing list without a separate opt-in.
+- The service, cleanliness, environment, and speed questions are written for a general business. If your business is not a restaurant or retail location, replace questions such as food quality and cleanliness with the aspects that match your actual operation.
+- If you plan to publish or share feedback publicly, disclose that in the form so customers know their comments may not remain private.

@@ -1,197 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: covid_19_pre_appointment_survey
+    title: COVID-19 Pre-Appointment Survey
     pages:
     - id: 1
-      name: general_info
-      label: general_info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as it appears on your appointment record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: medical_history
-      hint: null
-      type: text
+      name: appointment_date
+      label: Appointment Date
+      hint: Select the date of your upcoming appointment.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: symptoms
-      label: symptoms
-      hint: null
-      type: select_one
-      options:
-      - Fever
-      - Chills
-      - Headache
-      - Cough
-      - Congestion
-      - Shortness of breath
-      - Muscle pain
-      - Sore throat
-      - Runny nose
-      - Nausea
-      - Vomiting
-      - Dizziness
-      - Numbness/tingling sensation
-      - Loss of appetite
-      - Loss of taste
+      name: appointment_time
+      label: Appointment Time
+      hint: Select the scheduled time of your appointment.
+      type: time
+      options: []
       required: false
     - id: 4
-      name: vaccination_status
-      label: vaccination_status
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter the best phone number to reach you before the visit.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: email_address
+      label: Email Address
+      hint: Enter your email for appointment updates, if you have one.
+      type: email
+      options: []
+      required: false
+    - id: 6
+      name: recent_symptoms
+      label: Are You Currently Experiencing Any of These Symptoms?
+      hint: Select any symptoms you have had in the last 14 days, or None of the Above if you have had none.
+      type: select_multiple
+      options:
+      - Fever
+      - Cough
+      - Shortness of breath
+      - Sore throat
+      - Loss of taste or smell
+      - Muscle or body aches
+      - Headache
+      - Congestion or runny nose
+      - Nausea or vomiting
+      - Fatigue
+      - None of the above
+      required: false
+    - id: 7
+      name: recent_exposure
+      label: Have You Had Close Contact With Someone Who Tested Positive for COVID-19 in the Last 14 Days?
+      hint: Choose Yes if you have had close contact, No if you have not, or Unsure if you are not certain.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 5
-      name: contact_tracing
-      label: contact_tracing
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
+      - Unsure
+      required: true
     - id: 8
-      name: appointment_time
-      label: appointment_time
-      hint: null
-      type: time
-      options: []
+      name: recent_travel
+      label: Have You Traveled Outside Your Local Area in the Last 14 Days?
+      hint: Select the option that best describes your recent travel.
+      type: select_one
+      options:
+      - No travel
+      - Domestic travel
+      - International travel
       required: false
     - id: 9
-      name: appointment_date
-      label: appointment_date
-      hint: null
-      type: date
-      options: []
+      name: vaccination_status
+      label: What Is Your COVID-19 Vaccination Status?
+      hint: Select the option that matches your vaccination history.
+      type: select_one
+      options:
+      - Fully vaccinated
+      - Partially vaccinated
+      - Not vaccinated
+      - Prefer not to answer
       required: false
     - id: 10
-      name: doctor_name
-      label: doctor_name
-      hint: null
+      name: current_medical_conditions
+      label: Current Medical Conditions
+      hint: List any conditions or medications the care team should be aware of before your visit.
       type: text
       options: []
       required: false
     - id: 11
-      name: medical_condition
-      label: medical_condition
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Enter the name, relationship, and phone number of your emergency contact.
       type: text
       options: []
       required: false
     - id: 12
-      name: medication_allergies
-      label: medication_allergies
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: insurance_provider
-      label: insurance_provider
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: medical_group
-      label: medical_group
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: appointment_location
-      label: appointment_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: medical_condition_note
-      label: medical_condition_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: medical_history_additional
-      label: medical_history_additional
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: patient_notes
-      label: patient_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: medical_group_note
-      label: medical_group_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: vaccination_note
-      label: vaccination_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: appointment_notes
-      label: appointment_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_tracing_note
-      label: contact_tracing_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: phone_number_note
-      label: phone_number_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: emergency_contact_note
-      label: emergency_contact_note
-      hint: null
+      name: additional_notes
+      label: Additional Notes for Your Provider
+      hint: Share anything else the provider should know before the appointment, or leave blank.
       type: text
       options: []
       required: false

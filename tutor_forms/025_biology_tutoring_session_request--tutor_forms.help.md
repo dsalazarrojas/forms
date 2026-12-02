@@ -103,6 +103,16 @@ This form is designed to request a biology tutoring session. Please fill out the
 	+ Confirm your interest.
 	+ This will confirm your interest in biology tutoring.
 
+## Before Publishing
+
+Review this form with your tutoring coordinator before going live:
+
+- **Minor students**: if students under 18 may use this form, decide whether a parent or guardian must be listed (the Parent or Guardian fields) and whether parental consent is needed before you schedule or share any information with a tutor. Make those fields required for under-18 students in your workflow.
+- **Matching reality**: only offer tutor-preference options (undergraduate, graduate, PhD, specific tutor) that you can actually fulfill, so students aren't promised a specific tutor you can't provide.
+- **Availability**: confirm the preferred days, times, and session frequency match the real availability of your tutors before promising a scheduling turnaround.
+- **Student data**: biology grades, challenges, and exam dates are sensitive student information. Store responses securely and share them only with the assigned tutor, not across your organization.
+- **Urgency routing**: the Urgency Level field should route urgent requests ("As Soon As Possible") to whoever can respond fastest; otherwise students may assume quicker service than you deliver.
+
 ## Tips
 * Please make sure to review your submission carefully before submitting.
 * If you have any questions or concerns, please contact us.

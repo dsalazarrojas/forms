@@ -1,31 +1,28 @@
-# request_approval_form - Help Guide
+# Multi-Manager Request Approval Form
+
 ## Purpose
-The "request_approval_form" is used for requesting approval from multiple managers for specific tasks or activities.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form lets an employee submit a request that needs sign-off from more than one manager, such as budget exceptions, new equipment, or travel authorizations. The requester describes what they need and names the approvers in order, and each manager records their decision on the same form. It collects the request details, the requester's contact information, and a clear approval trail from each required signer.
 
-1. Fill out the "Request Form" page (page 1) with a brief description of the request, including the requested date and time.
-2. On the "Managers" page (page 2), select the managers involved in the approval process by choosing their name from the dropdown menu.
-3. On the "Approval" page (page 3), select the status of each manager's approval, if applicable.
-4. On the "Additional Information" page (page 4), you can add any additional comments or details about the request.
+## Field guide
 
-## Field-by-Field Explanation
-* **Request Form** (`request_1`, text, optional): A brief description of the request, including the requested date and time.
-* **Manager 1** (`approval_1`, select_one, optional): Select the manager involved in this approval process from the dropdown menu.
-* **Manager 1 Approval** (`manager_1`, select_multiple, optional): Select the status of Manager 1's approval.
-* **Manager 2 Approval** (`approval_2`, select_one, optional): Select the status of Manager 2's approval.
-* **Manager 3 Approval** (`manager_3`, select_multiple, optional): Select the status of Manager 3's approval.
-* **Date** (`date_1`, date, optional): The date of the request, in the format of MM/DD/YYYY.
-* **Time** (`time_1`, time, optional): The time of the request, in the format of HH:MM AM/PM.
-* **Note** (`note_1`, note, optional): A note about the request, if any.
-* **Email** (`email_1`, email, optional): The email address for follow-up communication.
-* **Phone** (`phone_1`, text, optional): The phone number for follow-up communication.
-* **Additional Comments** (`request_2`, text, optional): Any additional comments or details about the request.
+- **Requester Name** — Your full name, so approvers know who submitted the request.
+- **Requester Email** — Your work email, where approval or denial notifications are sent.
+- **Department** — The team or department you belong to, for routing and reporting.
+- **Request Title** — A short label for the request, such as "New laptop" or "Q3 travel budget."
+- **Request Details** — What you're asking for and why, with enough context for someone who hasn't seen the request before.
+- **Date Needed** — The date the approval must be finalized so the request can proceed.
+- **Time Needed** — The time of day the approval is needed, if the request is time-sensitive.
+- **First Approver** — The manager who must sign off first.
+- **First Approver Decision** — Set by that manager to Pending, Approved, or Denied.
+- **Second Approver** — The manager who signs off after the first, if needed.
+- **Second Approver Decision** — Set by that manager after review.
+- **Third Approver** — A third signer, if your approval chain requires one.
+- **Third Approver Decision** — Set by that manager after review.
+- **Additional Comments** — Space for a requester to add context or for approvers to note conditions.
 
-## Tips
-* Ensure that you select the correct manager for each approval status.
-* Double-check the date and time of the request for accuracy.
-* Use the "Additional Comments" field for any extra information that may be helpful for the manager's consideration.
-* If you are requesting approval for a recurring event, please specify the start and end dates in the "Additional Comments" field.
-* If you are not sure about any of the fields, please consult with your team or departmental contact for assistance.
+## Before publishing
+
+- Show the approval sequence on the form so requesters understand the order: manager one must decide before manager two, and so on. If your approval chain is actually a fixed list in your org chart, use that list in the approver options instead of free text so routing is consistent.
+- Make clear who is responsible for updating the Approver Decision fields for the submission so managers don't all claim the request. If each manager should only see their own decision, that's a workflow you'll need to configure with signing permissions — the form alone doesn't enforce that.
+- Keep the approval trail in mind for audit: it is worth capturing the date each approver decides if your financial or HR teams review approvals later. And state the spending limit or scope an approval allows, so approvers know the decision is bounded and waivers are not implied.

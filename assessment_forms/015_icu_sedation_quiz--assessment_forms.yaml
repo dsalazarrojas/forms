@@ -1,218 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: icu_sedation_quiz
+    title: ICU Sedation Knowledge Quiz
     pages:
     - id: 1
-      name: icu_sedation_risks
-      label: sedation_risks
-      hint: null
+      name: participant_name
+      label: Your Name
+      hint: Enter your full name for scoring.
       type: text
       options: []
       required: true
     - id: 2
-      name: sedation_levels
-      label: sedation_levels
-      hint: null
+      name: participant_role
+      label: Role or Training Level
+      hint: Select your current role.
       type: select_one
       options:
-      - High
-      - Low
+      - Medical Student
+      - Resident
+      - ICU Nurse
+      - Respiratory Therapist
+      - Pharmacist
+      - Attending Physician
+      - Other Clinical Staff
       required: true
     - id: 3
-      name: pharmacology_of_sedatives
-      label: pharmacology_of_sedatives
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: sedation_indications
-      label: sedation_indications
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: contraindications
-      label: contraindications
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: monitor_and_manage_vital_signs
-      label: monitor_and_manage_vital_signs
-      hint: null
+      name: sedation_scale
+      label: Which scale is most widely used to assess sedation depth in adult ICU patients?
+      hint: Select the correct answer.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Richmond Agitation-Sedation Scale (RASS)
+      - Glasgow Coma Scale (GCS)
+      - APACHE II Score
+      - Braden Scale
+      required: true
+    - id: 4
+      name: sedation_target
+      label: What is the generally recommended RASS target for most mechanically ventilated ICU patients?
+      hint: Select the correct answer.
+      type: select_one
+      options:
+      - -2 to 0 (light sedation, arousable)
+      - -5 (unarousable)
+      - +2 to +4 (agitated to combative)
+      - +1 (restless)
+      required: true
+    - id: 5
+      name: pharmacology_sedatives
+      label: Which agent is commonly used for analgosedation and has analgesic properties?
+      hint: Select the correct answer.
+      type: select_one
+      options:
+      - Dexmedetomidine
+      - Propofol
+      - Fentanyl
+      - Lorazepam
+      required: true
+    - id: 6
+      name: contraindication_propofol
+      label: Which condition is a key concern when using prolonged high-dose propofol infusion?
+      hint: Select the correct answer.
+      type: select_one
+      options:
+      - Propofol infusion syndrome
+      - Malignant hyperthermia
+      - Serotonin syndrome
+      - Stevens-Johnson syndrome
       required: true
     - id: 7
-      name: complications_of_sedation
-      label: complications_of_sedation
-      hint: null
+      name: monitoring_sedation
+      label: How often should sedation depth be reassessed in a mechanically ventilated ICU patient?
+      hint: Select the best answer.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - At least every 4 hours and after any dose change
+      - Once per day
+      - Only when the patient appears agitated
+      - Only during weaning from ventilation
+      required: true
     - id: 8
-      name: post_implementation
-      label: post_implementation
-      hint: null
+      name: sedation_complications
+      label: Which is a recognized risk of prolonged deep sedation in the ICU?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Longer duration of mechanical ventilation
+      - Increased risk of delirium
+      - Higher risk of venous thromboembolism
+      - Reduced need for monitoring
       required: false
     - id: 9
-      name: sedation_principles
-      label: sedation_principles
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: sedation_meds
-      label: sedation_meds
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 11
-      name: sedation_side_effects
-      label: sedation_side_effects
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: monitor_and_manage_ventilation
-      label: monitor_and_manage_ventilation
-      hint: null
+      name: sedation_interruption
+      label: What does a daily spontaneous awakening trial involve?
+      hint: Select the correct answer.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Temporarily reducing or pausing sedatives to assess readiness to wake
+      - Increasing sedative dose to prevent awareness
+      - Switching all sedatives to oral agents
+      - Stopping all medications permanently
       required: true
-    - id: 13
-      name: sedation_levels2
-      label: sedation_levels2
-      hint: null
+    - id: 10
+      name: delirium_assessment
+      label: Which tool is commonly used to screen for delirium in ICU patients?
+      hint: Select the correct answer.
+      type: select_one
+      options:
+      - CAM-ICU (Confusion Assessment Method for the ICU)
+      - PHQ-9
+      - NEWS2
+      - SOFA Score
+      required: true
+    - id: 11
+      name: ventilation_monitoring
+      label: Why is close ventilator and respiratory monitoring essential during deep sedation?
+      hint: Select the best answer.
+      type: select_one
+      options:
+      - Sedation can blunt respiratory drive and mask ventilator asynchrony
+      - Sedation always improves spontaneous breathing
+      - Monitoring is only needed for non-ventilated patients
+      - Ventilator settings never need adjustment during sedation
+      required: true
+    - id: 12
+      name: non_pharmacologic_measures
+      label: Which non-pharmacologic measures help reduce the need for deep sedation?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - High
-      - Low
-      required: false
-    - id: 14
-      name: complications2
-      label: complications2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: sedation_principles2
-      label: sedation_principles2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: sedation_meds2
-      label: sedation_meds2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: sedation_risks2
-      label: sedation_risks2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: sedation_principles3
-      label: sedation_principles3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: sedation_side_effects2
-      label: sedation_side_effects2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: sedation_levels3
-      label: sedation_levels3
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: false
-    - id: 21
-      name: sedation_principles4
-      label: sedation_principles4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: sedation_meds3
-      label: sedation_meds3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: sedation_risks3
-      label: sedation_risks3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: sedation_levels4
-      label: sedation_levels4
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: false
-    - id: 25
-      name: sedation_levels5
-      label: sedation_levels5
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
+      - Noise and light reduction
+      - Early mobilization when safe
+      - Clear communication and orientation cues
+      - Routine use of physical restraints
       required: false

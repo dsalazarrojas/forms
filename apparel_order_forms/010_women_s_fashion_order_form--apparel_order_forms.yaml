@@ -4,189 +4,161 @@ inputSchema:
     title: Women's Fashion Order Form
     pages:
     - id: 1
-      name: order_details
-      label: Order Details
-      hint: null
+      name: customer_full_name
+      label: Customer Full Name
+      hint: Enter the full name of the person placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_info
-      label: Customer Info
-      hint: Please provide your contact information
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Enter a valid email address for order confirmations and updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: payment_info
-      label: Payment Info
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter a phone number in case we need to contact you about delivery.
       type: text
       options: []
       required: false
     - id: 4
-      name: order_total
-      label: Order Total
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
       name: shipping_address
       label: Shipping Address
-      hint: null
+      hint: Enter the full street address, city, state, and postal code where the order should be delivered.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
+      required: true
+    - id: 5
+      name: product_name
+      label: Product or Item Ordered
+      hint: Enter the name or style number of the fashion item you are ordering.
+      type: text
       options: []
-      required: false
-    - id: 7
-      name: shipping_method
-      label: Shipping Method
-      hint: null
+      required: true
+    - id: 6
+      name: size
+      label: Size
+      hint: Select the size you are ordering, if applicable.
       type: select_one
       options:
-      - Shipping via USPS
-      - Shipping via UPS
-      - Shipping via FedEx
+      - XS
+      - S
+      - M
+      - L
+      - XL
+      - XXL
+      - Other
+      required: false
+    - id: 7
+      name: quantity
+      label: Quantity
+      hint: Enter the number of items ordered.
+      type: text
+      options: []
       required: true
     - id: 8
-      name: shipping_method_additional_details
-      label: Shipping Method Additional Details
-      hint: null
+      name: color_variant
+      label: Color or Variant
+      hint: Enter the color or variant you want, if the item comes in more than one.
       type: text
       options: []
       required: false
     - id: 9
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: order_status
-      label: Order Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Processing
-      - Complete
-      required: true
-    - id: 11
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: customer_phone
-      label: Customer Phone
-      hint: null
+      name: unit_price
+      label: Unit Price
+      hint: Enter the price per item, if known.
       type: text
       options: []
       required: false
+    - id: 10
+      name: order_total
+      label: Order Total
+      hint: Enter the total amount for this order, including tax and shipping.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: order_number
+      label: Order Number
+      hint: Enter the order number, if one has been assigned.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: order_date
+      label: Order Date
+      hint: Select the date the order was placed.
+      type: date
+      options: []
+      required: true
     - id: 13
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: note
+      name: requested_delivery_date
+      label: Requested Delivery Date
+      hint: Select the date you would like the order to arrive, if a specific date is needed.
+      type: date
       options: []
       required: false
     - id: 14
-      name: shipping_method_notes
-      label: Shipping Method Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: shipping_method
+      label: Shipping Method
+      hint: Select the shipping method for this order.
+      type: select_one
+      options:
+      - Standard shipping
+      - Express shipping
+      - Next-day shipping
+      - In-store pickup
+      - Local delivery
+      required: true
     - id: 15
+      name: payment_method
+      label: Payment Method
+      hint: Select how the customer will pay for this order.
+      type: select_one
+      options:
+      - Credit or debit card
+      - PayPal
+      - Bank transfer
+      - Cash on delivery
+      - Gift card
+      required: true
+    - id: 16
       name: payment_status
       label: Payment Status
-      hint: null
+      hint: Select the current payment status for this order.
       type: select_one
       options:
       - Paid
       - Unpaid
-      - Partially Paid
-      required: true
-    - id: 16
-      name: payment_gateway
-      label: Payment Gateway
-      hint: null
-      type: select_multiple
-      options:
-      - Stripe
-      - PayPal
-      - Square
+      - Partially paid
+      - Payment pending
       required: true
     - id: 17
-      name: order_comments
-      label: Order Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: order_status
+      label: Order Status
+      hint: Select the current status of the order.
+      type: select_one
+      options:
+      - Pending
+      - Processing
+      - Shipped
+      - Delivered
+      - Cancelled
+      required: true
     - id: 18
-      name: customer_comments
-      label: Customer Comments
-      hint: null
+      name: customer_notes
+      label: Customer Notes
+      hint: Add any notes the customer asked us to include with the order.
       type: text
       options: []
       required: false
     - id: 19
-      name: order_date
-      label: Order Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: order_time
-      label: Order Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: shipping_date
-      label: Shipping Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: order_status_comments
-      label: Order Status Comments
-      hint: null
+      name: staff_comments
+      label: Staff Comments
+      hint: "For staff: add internal notes about packing, shipping, or follow-up."
       type: text
-      options: []
-      required: false
-    - id: 24
-      name: customer_address
-      label: Customer Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: order_id
-      label: Order ID
-      hint: null
-      type: number
       options: []
       required: false

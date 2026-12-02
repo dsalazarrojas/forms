@@ -1,184 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: public-policy-opinion-survey
+    title: Public Policy Opinion Survey
     pages:
     - id: 1
       name: what_is_your_current_employment_status
-      label: what-is-your-current-employment-status
-      hint: Please select your current employment status
+      label: What is your current employment status?
+      hint: Select the option that best describes your current work situation.
       type: select_one
       options:
       - Employed
       - Retired
       - Unemployed
+      - Student
+      - Homemaker
       required: false
     - id: 2
       name: what_is_your_annual_income
-      label: what-is-your-annual-income
-      hint: null
+      label: What is your annual income?
+      hint: Enter your approximate annual income. You can skip this question if you prefer not to answer.
       type: number
       options: []
       required: false
     - id: 3
       name: which_political_party
-      label: which-political-party
-      hint: null
+      label: Which political party, if any, do you support?
+      hint: Select all parties you identify with, or skip this question if you prefer not to answer.
       type: select_multiple
       options:
       - Democratic Party
       - Republican Party
       - Independent
+      - Other
       required: false
     - id: 4
       name: how_old_are_you
-      label: how-old-are-you
-      hint: null
+      label: How old are you?
+      hint: Enter your age in years.
       type: number
       options: []
       required: false
     - id: 5
-      name: do_you_agree_with_the_following_statement
-      label: do-you-agree-with-the-following-statement
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 6
-      name: additional_comments
-      label: additional-comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: what_is_your_education_level
-      label: what-is-your-education-level
-      hint: null
+      label: What is your education level?
+      hint: Select the highest level of education you have completed.
       type: select_one
       options:
       - High School
       - Some College
       - College
+      - Graduate Degree
       required: false
-    - id: 10
+    - id: 6
       name: which_form_of_employment
-      label: which-form-of-employment
-      hint: null
+      label: What sector do you work in?
+      hint: Select the sector that best describes your employer, if you are employed.
       type: select_one
       options:
       - Government
       - Private
       - Non-profit
+      - Self-employed
       required: false
-    - id: 11
-      name: how_often_do_you_use_the_internet
-      label: how-often-do-you-use-the-internet
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Rarely
-      - Never
+    - id: 7
+      name: how_many_hours_do_you_work
+      label: How many hours do you work per week?
+      hint: Enter the approximate number of hours you work each week.
+      type: number
+      options: []
       required: false
-    - id: 12
+    - id: 8
       name: do_you_own_or_rent
-      label: do-you-own-or-rent
-      hint: null
+      label: Do you own or rent your home?
+      hint: Select whether you own or rent your current residence.
       type: select_one
       options:
       - Own
       - Rent
       required: false
-    - id: 13
+    - id: 9
       name: what_is_your_annual_housing_cost
-      label: what-is-your-annual-housing-cost
-      hint: null
+      label: What is your annual housing cost?
+      hint: Enter your approximate annual housing cost, including rent or mortgage payments.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: do_you_have_a_family
+      label: Do you have a family living with you?
+      hint: Select Yes if other family members live in your household.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 11
+      name: how_many_members_in_your_family
+      label: How many family members live with you?
+      hint: Enter the number of family members who live in your household.
+      type: number
+      options: []
+      required: false
+    - id: 12
+      name: how_many_children_under_18_in_your_household
+      label: How many children under 18 live in your household?
+      hint: Enter the number of children under 18 who live with you.
+      type: number
+      options: []
+      required: false
+    - id: 13
+      name: how_many_people_in_your_household
+      label: How many people live in your household in total?
+      hint: Enter the total number of people, including yourself, who live in your household.
       type: number
       options: []
       required: false
     - id: 14
-      name: how_many_hours_do_you_work
-      label: how-many-hours-do-you-work
-      hint: null
+      name: what_is_your_household_income
+      label: What is your total household income per year?
+      hint: Enter the combined annual income of everyone in your household. You can skip this question if you prefer not to answer.
       type: number
       options: []
       required: false
     - id: 15
-      name: do_you_have_a_family
-      label: do-you-have-a-family
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 16
-      name: how_many_members_in_your_family
-      label: how-many-members-in-your-family
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: what_is_your_household_income
-      label: what-is-your-household-income
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: how_many_children_under_18_in_your_household
-      label: how-many-children-under-18-in-your-household
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: how_many_people_in_your_household
-      label: how-many-people-in-your-household
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: how_much_does_your_household_income_per_year
-      label: how-much-does-your-household-income-per-year
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: do_you_agree_with_the_following_statement_2
-      label: do-you-agree-with-the-following-statement-2
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 22
-      name: how_often_do_you_read_local_newspaper
-      label: how-often-do-you-read-local-newspaper
-      hint: null
+      name: how_often_do_you_use_the_internet
+      label: How often do you use the internet?
+      hint: Select how often you use the internet in a typical week.
       type: select_one
       options:
       - Daily
@@ -187,26 +134,84 @@ inputSchema:
       - Rarely
       - Never
       required: false
-    - id: 23
-      name: what_is_your_annual_income
-      label: what-is-your-annual-income
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: do_you_agree_with_the_following_statement_3
-      label: do-you-agree-with-the-following-statement-3
-      hint: null
+    - id: 16
+      name: how_often_do_you_read_local_newspaper
+      label: How often do you read a local newspaper?
+      hint: Select how often you read a local newspaper, in print or online.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
+      - Never
       required: false
-    - id: 25
-      name: additional_comments_2
-      label: additional-comments-2
-      hint: null
+    - id: 17
+      name: policy_public_transport_funding
+      label: Do you support increased public funding for public transportation?
+      hint: Select the option that best reflects your opinion.
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: false
+    - id: 18
+      name: policy_environmental_regulation
+      label: Do you support stricter environmental regulations for businesses?
+      hint: Select the option that best reflects your opinion.
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: false
+    - id: 19
+      name: policy_school_funding
+      label: Do you support increased public funding for schools?
+      hint: Select the option that best reflects your opinion.
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: false
+    - id: 20
+      name: policy_healthcare_access
+      label: Do you support expanding access to affordable healthcare?
+      hint: Select the option that best reflects your opinion.
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: false
+    - id: 21
+      name: email
+      label: Email
+      hint: Enter your email if you are willing to be contacted about your responses.
+      type: email
+      options: []
+      required: false
+    - id: 22
+      name: phone
+      label: Phone
+      hint: Enter your phone number if you are willing to be contacted about your responses.
+      type: text
+      options: []
+      required: false
+    - id: 23
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space for any additional thoughts on the topics covered in this survey.
       type: text
       options: []
       required: false

@@ -1,112 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: personal_training_consultation_questionnaire
+    title: Personal Training Consultation Questionnaire
     pages:
     - id: 1
-      name: training_session_info
-      label: Training Session Info
-      hint: null
+      name: full_name
+      label: Full name
+      hint: Your name so we can set up your training record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: exercise_goals
-      label: Exercise Goals
-      hint: null
-      type: text
+      name: email
+      label: Email address
+      hint: We will send your consultation summary and schedule here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_info
-      label: Medical Info
-      hint: null
-      type: note
+      name: phone
+      label: Phone number
+      hint: Optional — in case we need to reach you by phone.
+      type: text
       options: []
       required: false
     - id: 4
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: training_goals
+      label: What are your main training goals?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Weight loss
+      - Muscle gain
+      - Strength
+      - Endurance
+      - Flexibility and mobility
+      - Injury recovery
+      - Sports performance
+      - General fitness
+      required: true
+    - id: 5
+      name: exercise_experience
+      label: How would you describe your exercise experience?
+      hint: Pick the level closest to your current routine.
       type: select_one
       options:
-      - Parent
-      - Spouse
-      - Other
-      required: false
-    - id: 5
-      name: emergency_phone
-      label: Emergency Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
     - id: 6
-      name: emergency_email
-      label: Emergency Email
-      hint: null
-      type: email
-      options: []
+      name: current_activity
+      label: How active are you right now?
+      hint: Estimate your average weekly activity.
+      type: select_one
+      options:
+      - Less than 1 hour a week
+      - 1-2 hours a week
+      - 3-4 hours a week
+      - 5 or more hours a week
       required: false
     - id: 7
-      name: emergency_relationship
-      label: Relationship
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: current_injuries
+      label: Do you have any current injuries, pain, or recent surgery?
+      hint: Answering accurately is important for your safety.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 8
-      name: injury_info
-      label: Injury Info
-      hint: null
-      type: note
+      name: injury_details
+      label: Please describe your injuries or pain
+      hint: For example, where it is, how long you have had it, and what makes it worse.
+      type: text
       options: []
       required: false
     - id: 9
-      name: injury_description
-      label: Injury Description
-      hint: null
+      name: medical_conditions
+      label: Do you have any medical conditions that may affect exercise?
+      hint: For example, heart, respiratory, or joint conditions.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 10
+      name: medical_details
+      label: Please describe any medical conditions
+      hint: Share what your doctor has told you about exercising.
       type: text
       options: []
       required: false
-    - id: 10
-      name: training_goals
-      label: Training Goals
-      hint: null
-      type: select_multiple
-      options:
-      - Weight Loss
-      - Muscle Gain
-      - Endurance
-      - Flexibility
-      - Injury Recovery
-      - Strength
-      - Power
-      - Agility
-      - Balance
-      required: false
     - id: 11
-      name: available_trainingsessions
-      label: Available Training Sessions
-      hint: null
+      name: medications
+      label: Are you taking any medications that could affect exercise?
+      hint: Only share what you are comfortable sharing with your trainer.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: false
+    - id: 12
+      name: medication_details
+      label: Please list relevant medications
+      hint: Only share what you are comfortable sharing with your trainer.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: sessions_per_week
+      label: How many training sessions per week do you want?
+      hint: A typical range is 1 to 3 sessions per week.
       type: number
       options: []
       required: false
-    - id: 12
-      name: available_trainingsession_times
-      label: Available Training Session Times
-      hint: null
+    - id: 14
+      name: session_length
+      label: Preferred session length
+      hint: Pick the length that fits your schedule.
       type: select_one
       options:
-      - Morning
-      - Afternoon
-      - Evening
+      - 30 minutes
+      - 45 minutes
+      - 60 minutes
+      - 90 minutes
       required: false
-    - id: 13
-      name: available_trainingsession_days
-      label: Available Training Session Days
-      hint: null
-      type: select_one
+    - id: 15
+      name: preferred_days
+      label: Which days work best for you?
+      hint: Select all that apply.
+      type: select_multiple
       options:
       - Mon
       - Tue
@@ -116,93 +142,51 @@ inputSchema:
       - Sat
       - Sun
       required: false
-    - id: 14
-      name: trainingsession_duration
-      label: Training Session Duration
-      hint: null
+    - id: 16
+      name: preferred_time
+      label: Preferred time of day
+      hint: Pick the time that works best for you.
       type: select_one
       options:
-      - '30'
-      - '60'
-      - '90'
-      required: false
-    - id: 15
-      name: available_trainingsession_dates
-      label: Available Training Session Dates
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: available_trainingsession_times
-      label: Available Training Session Times
-      hint: null
-      type: time
-      options: []
+      - Morning
+      - Afternoon
+      - Evening
       required: false
     - id: 17
-      name: trainingsession_notes
-      label: Training Session Notes
-      hint: null
-      type: text
-      options: []
+      name: equipment_access
+      label: What equipment can you use?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Full gym
+      - Home equipment
+      - No equipment (bodyweight only)
       required: false
     - id: 18
-      name: trainingsession_additional_info
-      label: Training Session Additional Info
-      hint: null
+      name: emergency_contact_name
+      label: Emergency contact name
+      hint: Someone we can reach in case of an emergency during training.
       type: text
       options: []
-      required: false
+      required: true
     - id: 19
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: null
-      type: select_one
-      options:
-      - Parent
-      - Spouse
-      - Other
+      name: emergency_relationship
+      label: Relationship to you
+      hint: For example, partner, parent, or friend.
+      type: text
+      options: []
       required: false
     - id: 20
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
+      name: emergency_phone
+      label: Emergency contact phone number
+      hint: The best number to reach your emergency contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 21
-      name: emergency_contact_info
-      label: Emergency Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: emergency_contact_email
-      label: Emergency Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: emergency_contact_comments
-      label: Emergency Contact Comments
-      hint: null
+      name: additional_notes
+      label: Anything else we should know?
+      hint: Questions, preferences, or context not covered above.
       type: text
       options: []
       required: false

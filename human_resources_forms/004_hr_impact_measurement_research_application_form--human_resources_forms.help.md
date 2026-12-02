@@ -1,65 +1,58 @@
-# hr-impact-measurement-research-application-form - Help Guide
+# HR Impact Measurement Research Application Form - Help Guide
+
 ## Purpose
-The HR Impact Measurement Research Application Form is designed to collect data on research projects that measure the impact of human resources initiatives. This form will help researchers provide detailed information about their projects, including project details, funding status, and impact assessment. By completing this form, researchers can help the institution track and evaluate research projects.
+This application collects the details researchers must submit when they want the institution to register, fund, or track a research project that measures the impact of a human resources initiative. Researchers describe the project, its methodology, funding, expected impact, and outcomes. The institution reviews the application to decide whether the project can proceed and how it will be supported and evaluated.
 
 ## How To Complete This Form
-
-1. **Form ID**: Enter a unique identifier for your project (number, e.g., "HR123").
-2. **Title**: Enter a concise and descriptive title for your research project.
-3. **Description**: Provide a detailed description of your research project, including its purpose and goals.
-4. **Research Proposal**: Optionally, provide a brief research proposal outlining your project's objectives and methodology.
-5. **Supporting Docs**: Select any relevant documents that support your research proposal, such as a resume or letter of recommendation.
-6. **Impact Details**: Select the type of impact you expect from your research, such as Financial or HR metrics.
-7. **Project Status**: Enter the current status of your project, in date format.
-8. **Project Duration**: Enter the expected duration of your project.
-9. **Start Date**: Enter the planned start date of your project.
-10. **End Date**: Enter the planned end date of your project.
-11. **Funding Status**: Select the funding status of your project, such as Fully Funded, Partially Funded, or Not Funded.
-12. **Funding Source**: Select the source of your funding, such as Government, Private, or Other (please provide details).
-13. **Funding Amount**: Enter the amount of funding you have or will receive.
-14. **Research Methodology**: Describe the methodology you will use to conduct your research.
-15. **Research Outcomes**: Describe the expected outcomes of your research.
-16. **Research Conclusions**: Summarize your research conclusions.
-17. **Project Contacts**: Provide any relevant project contacts, such as email or phone numbers.
-18. **Research Justification**: Explain why your research is important and how it will contribute to the institution.
-19. **Supporting Docs**: Select any additional supporting documents, such as a resume or letter of recommendation.
-20. **Impact Assessment**: Provide a detailed assessment of the impact of your research.
-21. **Impact Assessment Ratio**: Enter the ratio of the impact of your research.
-22. **Impact Assessment Status**: Select the status of your impact assessment, such as Completed, Ongoing, or Not Started.
-23. **Impact Assessment Date**: Enter the date of your impact assessment.
-24. **Impact Assessment Duration**: Enter the duration of your impact assessment.
-25. **Impact Assessment Funding**: Select the funding status of your impact assessment, such as Fully Funded, Partially Funded, or Not Funded.
-26. **Impact Assessment Notes**: Provide any additional notes about your impact assessment.
-27. **Review Status**: Select the status of your review, such as Completed, Ongoing, or Not Started.
+1. Give your project a title and describe its purpose and goals.
+2. Provide the research team's contact details.
+3. Explain why the research matters and describe your methodology.
+4. Select the project's current status and enter its duration, start date, and end date.
+5. Select the funding status and source, and enter the funding amount if funded.
+6. Choose the types of impact the research measures and describe how impact will be assessed.
+7. Describe the expected outcomes and any conclusions you plan to draw.
+8. Select and describe any supporting documents you will provide, then submit.
 
 ## Field-by-Field Explanation
 
-* **Form ID** (1): Enter a unique identifier for your project.
-* **Title** (2): A concise and descriptive title for your research project.
-* **Description** (3): A detailed description of your research project.
-* **Research Proposal** (4): A brief proposal outlining your project's objectives and methodology.
-* **Supporting Docs** (5): Select relevant documents that support your research proposal.
-* **Impact Details** (6): Select the type of impact you expect from your research.
-* **Project Status** (7): Enter the current status of your project.
-* **Project Duration** (8): Enter the expected duration of your project.
-* **Start Date** (9): Enter the planned start date of your project.
-* **End Date** (10): Enter the planned end date of your project.
-* **Funding Status** (11): Select the funding status of your project.
-* **Funding Source** (12): Select the source of your funding.
-* **Funding Amount** (13): Enter the amount of funding you have or will receive.
-* **Research Methodology** (14): Describe the methodology you will use to conduct your research.
-* **Research Outcomes** (15): Describe the expected outcomes of your research.
-* **Research Conclusions** (16): Summarize your research conclusions.
-* **Project Contacts** (17): Provide any relevant project contacts.
-* **Research Justification** (18): Explain why your research is important and how it will contribute to the institution.
-* **Supporting Docs** (19): Select any additional supporting documents.
-* **Impact Assessment** (20): Provide a detailed assessment of the impact of your research.
-* **Impact Assessment Ratio** (21): Enter the ratio of the impact of your research.
-* **Impact Assessment Status** (22): Select the status of your impact assessment.
-* **Impact Assessment Date** (23): Enter the date of your impact assessment.
-* **Impact Assessment Duration** (24): Enter the duration of your impact assessment.
-* **Impact Assessment Funding** (25): Select the funding status of your impact assessment.
-* **Impact Assessment Notes** (26): Provide any additional notes about your impact assessment.
-* **Review Status** (27): Select the status of your review.
+* **Project Title** (page 1, required): A concise, descriptive title for your research project.
+* **Project Description** (page 2, required): Describe the project's purpose and goals in a few sentences.
+* **Research Proposal** (page 3, optional): Outline your research objectives and methodology. This is optional if the full proposal is attached as a document.
+* **Project Contacts** (page 4, required): Names and contact details (email or phone) of the research team leads.
+* **Research Justification** (page 5, required): Explain why this research matters and how its findings will be used by the organization.
+* **Research Methodology** (page 6, required): Describe how the research will be conducted, including data sources and methods.
+* **Project Status** (page 7, required, select one): Select the current stage of the project.
+	+ **Planned**
+	+ **In Progress**
+	+ **Completed**
+* **Project Duration (months)** (page 8, required): Enter the expected duration of the project in months.
+* **Start Date** (page 9, required): Enter the planned or actual start date of the project.
+* **End Date** (page 10, required): Enter the planned or actual end date of the project.
+* **Funding Status** (page 11, required, select one): Select the current funding status of the project.
+	+ **Fully Funded**
+	+ **Partially Funded**
+	+ **Not Funded**
+* **Funding Source** (page 12, required, select multiple): Select the source or sources of funding.
+	+ **Government**
+	+ **Private**
+	+ **Internal institution funds**
+	+ **Other**
+* **Funding Amount** (page 13, optional): Enter the total funding amount. Leave blank if not yet funded.
+* **Type of Impact Measured** (page 14, required, select multiple): Select the types of impact the research measures.
+	+ **Financial**
+	+ **HR metrics**
+	+ **Employee engagement**
+	+ **Retention**
+	+ **Other**
+* **Impact Assessment** (page 15, required): Describe how the impact of the HR initiative will be measured and reported.
+* **Expected Outcomes** (page 16, required): Describe the outcomes you expect the research to produce.
+* **Planned Conclusions** (page 17, optional): Summarize the conclusions you expect to draw from the research, if known at this stage.
+* **Supporting Documents** (page 18, optional, select multiple): Select the documents you will provide with this application.
+	+ **Resume**
+	+ **Letter of Recommendation**
+	+ **Full research proposal**
+	+ **Data sharing agreement**
+* **Other Supporting Documents** (page 19, optional): Describe any other documents you will provide that are not listed above.
 
-Note: This guide assumes that the form is self-explanatory and that the user will understand the meaning of each field based on the label and the provided instructions.
+## Before Publishing
+Research that uses employee or other personal data may be subject to privacy rules and internal approval processes, so confirm with the responsible ethics or research committee whether an application must be reviewed before the form is used. State clearly how submitted data will be stored, who can see it, and whether findings will be published. The form collects funding and financial information, so make sure those fields match how your institution tracks grant budgets, and be clear that submitting an application does not guarantee funding or approval.

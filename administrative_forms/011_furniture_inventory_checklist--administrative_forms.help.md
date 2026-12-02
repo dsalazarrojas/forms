@@ -1,38 +1,24 @@
-# furniture_inventory_checklist - Help Guide
-## Purpose
+# Furniture Inventory Checklist - Help Guide
 
-The "furniture_inventory_checklist" form is designed to collect essential information about items in a furniture inventory. This form helps in tracking and managing the inventory by providing a structured way to input and store details about each item.
+## Purpose
+This checklist helps office managers, facilities teams, and auditors record each piece of furniture on hand, its condition, and its value. It is used during routine stocktakes, moves, or year-end counts to create a consistent, room-by-room inventory. Each completed entry becomes one line in the master furniture register.
 
 ## How To Complete This Form
-
-1.  Start by completing the "General Information" section, which includes fields for the items list and any additional notes or comments.
-2.  In the "Items List" section, enter a list of items in the inventory, one item per line.
-3.  Move on to the "Item Details" section, where you can specify the material and condition of each item.
-4.  Enter the "Purchase Date" of the item, which is the date it was purchased.
-5.  Specify the quantity and price of the item.
-6.  In the "Seller" section, enter the seller's contact information, including their email and phone number (if provided).
-7.  Finally, add any additional notes or comments in the "Notes" section.
+Enter where and when you are counting and who is performing the count, then describe one furniture item per submission (submit a new entry for each different item). Choose its category and current condition, add quantity, purchase date, value, and supplier if known, and use the notes for damage or placement details.
 
 ## Field-by-Field Explanation
+* **Inventory Location** (`inventory_location`, text, required): E.g., "Floor 3 — Conference Room A."
+* **Inventory Date** (`inventory_date`, date, required): Day you physically verified the item.
+* **Counted By** (`counted_by`, text, required): Person responsible for this count.
+* **Furniture Item Name** (`item_name`, text, required): Specific name, e.g., "Ergonomic office chair — Model EO-200."
+* **Item Category** (`item_category`, select_one, required): Desk/Table, Chair/Seating, Storage/Cabinet, Shelving, or Other.
+* **Material and Condition** (`material_condition`, select_one, required): New through Damaged — Replace.
+* **Quantity** (`quantity`, number, required): How many of this exact item are in the location.
+* **Purchase Date** (`purchase_date`, date, optional): If unknown, leave blank or enter approximate year.
+* **Unit Value** (`unit_value`, number, optional): Current estimated value; omit currency symbol.
+* **Supplier or Vendor** (`supplier`, text, optional): Store or vendor name.
+* **Contact Email for Inventory Queries** (`contact_email`, email, optional): Facilities contact for questions.
+* **Notes on Condition or Location** (`notes`, text, optional): E.g., "Scratch on left side, near window wall, Tag #F-042."
 
-*   **General Information** (`general_information`, text, required): Enter a brief description of the item or the overall condition of the items list.
-*   **Items List** (`items_list`, text, required): Enter a list of items in the inventory, one item per line.
-*   **Item Details** (`item_details`, text, required): Specify the material and condition of each item.
-*   **Material and Condition** (`material_and_condition`, select_one, required): Choose the material (new, used, refurbished, damaged, repaired) and condition of the item.
-*   **Purchase Date** (`purchase_date`, date, required): Enter the date the item was purchased.
-*   **Quantity** (`quantity`, number, required): Specify the quantity of the item.
-*   **Price** (`price`, number, required): Enter the price of the item.
-*   **Seller** (`seller`, text, required): Enter the seller's contact information, including their email and phone number (if provided).
-*   **Notes** (`notes`, note, optional): Add any additional notes or comments about the item.
-*   **Contact Email** (`contact_email`, email, optional): Enter the seller's contact email (if provided).
-*   **Contact Phone** (`contact_phone`, text, optional): Enter the seller's contact phone number (if provided).
-
-## Tips
-
-*   Make sure to fill out all required fields to ensure accurate and complete information.
-*   Use clear and concise language when entering text fields.
-*   Ensure that the material and condition are accurately selected for each item.
-*   Enter the correct date for the purchase date.
-*   Double-check the quantity and price of the item.
-*   Enter the correct contact information for the seller (if provided).
-*   Use the "Notes" section to add any additional information that may be helpful for future reference.
+## Before Publishing
+This checklist tracks physical assets and does not replace a formal fixed-asset or accounting register. Decide before publishing how you want one-item-per-submission handled (repeat submissions vs. bulk upload), who may edit values, and where photos should be stored if needed. Keep supplier and valuation data in a restricted file and confirm with finance whether this inventory feeds your asset-depreciation process.

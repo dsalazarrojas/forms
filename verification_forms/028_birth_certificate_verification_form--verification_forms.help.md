@@ -1,56 +1,68 @@
 # Birth Certificate Verification Form - Help Guide
 ## Purpose
 
-This form is used to verify a birth certificate for official purposes. It is a requirement for various government agencies, institutions, and organizations to confirm the accuracy of a birth certificate.
+The Birth Certificate Verification Form is how a person requests that your office check a birth certificate against official records. It collects the applicant's contact and relationship to the certificate holder, the holder's details as they appear on the certificate, the reason verification is needed, and the identity documents the applicant will present. Authorized staff use it to process a verification request, issue a certified copy when allowed, and document who requested what and why. The form records the request and its supporting details; the actual verification happens against official records by your office.
 
 ## How To Complete This Form
 
-1.  Please ensure you have all required information and documents before starting the form.
-2.  Fill out the form accurately and thoroughly, following the instructions for each field.
-3.  Review the form for completeness and accuracy before submitting.
+1. Have the birth certificate and your own identification ready before you start.
+2. Fill in the applicant information and select how you are related to the certificate holder.
+3. Enter the certificate holder's details exactly as they appear on the certificate, including the mother's full name.
+4. Select the purpose of verification and describe in your own words why it is needed.
+5. Provide your identification type and number so your identity can be confirmed.
+6. Select what you need (verification services and whether you want a certified copy).
+7. Confirm the accuracy, authorization, and acknowledgment statements before submitting.
 
 ## Field-by-Field Explanation
 
-* **--  Birth Certificate Verification --** (`section_intro`): This is an introductory section that explains the purpose of the form.
-* **Submit this form to verify a birth certificate** (`intro_text`): Provide a brief explanation of why you need to verify the birth certificate.
-* **--  Applicant Information --** (`section_applicant`): This section collects information about the person requesting the verification.
-	+ **Applicant First Name** (`applicant_first_name`): Enter your first name.
-	+ **Applicant Last Name** (`applicant_last_name`): Enter your last name.
-	+ **Applicant Phone Number** (`applicant_phone`): Enter your contact phone number.
-	+ **Applicant Email Address** (`applicant_email`): Enter your contact email address.
-	+ **Your Relationship to Certificate Holder** (`applicant_relationship`): Select how you are related to the certificate holder.
-* **--  Certificate Information --** (`section_certificate_info`): This section collects information about the birth certificate.
-	+ **Certificate Holder First Name** (`cert_holder_first_name`): Enter the first name of the person on the certificate.
-	+ **Certificate Holder Middle Name** (`cert_holder_middle_name`): Enter the middle name of the person on the certificate (if applicable).
-	+ **Certificate Holder Last Name** (`cert_holder_last_name`): Enter the last name of the person on the certificate.
-	+ **Date of Birth** (`cert_holder_dob`): Enter the birth date of the person on the certificate.
-	+ **Mother's Full Name** (`mother_name`): Enter the mother's full name as it appears on the certificate.
-	+ **Father's Full Name** (`father_name`): Enter the father's full name (if on the certificate).
-	+ **City of Birth** (`birth_city`): Enter the city where the child was born.
-	+ **State of Birth** (`birth_state`): Enter the state where the child was born.
-* **--  Certificate Details --** (`section_cert_details`): This section provides additional information about the certificate.
-	+ **Certificate Issue Date** (`cert_issue_date`): Enter the date when the certificate was issued.
-	+ **Certificate Number** (`cert_number`): Enter the certificate number (if known).
-	+ **Certificate File Number** (`cert_file_number`): Enter the certificate file number (if known).
-	+ **Certificate Type** (`cert_type`): Select the type of certificate.
-* **--  Purpose of Verification --** (`section_purpose`): This section explains why you need verification.
-	+ **Purpose of Verification** (`verification_purpose`): Select the reason for verification.
-	+ **Detailed Purpose** (`purpose_description`): Explain the need for verification.
-* **--  Identity Verification --** (`section_identity_verification`): This section verifies your identity.
-	+ **Type of ID Presented** (`id_type`): Select the type of ID you have.
-	+ **ID Number** (`id_number`): Enter the ID number.
-	+ **ID Issue Date** (`id_issue_date`): Enter the date when the ID was issued.
-	+ **ID Expiration Date** (`id_expiration_date`): Enter the date when the ID expires.
-* **--  Verification Request Details --** (`section_request`): This section requests additional information for verification.
-	+ **Type of Verification Requested** (`verification_type`): Select the type of verification you need.
-	+ **Certified Copy of Certificate Needed** (`certified_copy_needed`): Select if you need a certified copy of the certificate.
-	+ **Number of Copies** (`number_of_copies`): Enter the number of certified copies you need (if applicable).
-* **--  Authorization and Consent --** (`section_authorization`): This section confirms your authorization and consent.
-	+ **I certify the information is accurate** (`information_accuracy`): Confirm that the information is accurate.
-	+ **I am legally authorized to request verification** (`legal_authorization`): Confirm that you are authorized to request verification.
-	+ **I acknowledge this request under penalty of perjury** (`signature_acknowledgment`): Confirm that you acknowledge the request under penalty of perjury.
+* **-- Birth Certificate Verification --** (section note): Introduces the form and reminds you to gather your identification and certificate details.
+* **Submit this form to verify a birth certificate** (section note): Instruction line for the request.
+* **-- Applicant Information --** (section note): This section collects the details of the person requesting the verification.
+	+ **Applicant First Name**: Your first name as it appears on your identification.
+	+ **Applicant Last Name**: Your last name as it appears on your identification.
+	+ **Applicant Phone Number**: A phone number where we can reach you about this request.
+	+ **Applicant Email Address**: Your email address, used to send you the verification result.
+	+ **Your Relationship to Certificate Holder**: How you are related to the person named on the certificate (Self, Parent, Spouse, Guardian, Attorney, Government Official, Other).
+* **-- Certificate Information --** (section note): Details of the person named on the certificate, exactly as printed on it.
+	+ **Certificate Holder First Name**: The holder's first name exactly as it appears on the certificate.
+	+ **Certificate Holder Middle Name**: The holder's middle name, if it appears on the certificate.
+	+ **Certificate Holder Last Name**: The holder's last name exactly as it appears on the certificate.
+	+ **Date of Birth**: The holder's date of birth as printed on the certificate.
+	+ **Mother's Full Name**: The mother's full name exactly as it appears on the certificate.
+	+ **Father's Full Name**: The father's full name, if listed on the certificate.
+	+ **City of Birth**: The city of birth as printed on the certificate.
+	+ **State of Birth**: The state of birth as printed on the certificate.
+* **-- Certificate Details --** (section note): Additional details printed on the certificate, if available.
+	+ **Certificate Issue Date**: The date the certificate was issued, if known.
+	+ **Certificate Number**: The certificate number, if shown on the document.
+	+ **Certificate File Number**: The file number, if shown on the document.
+	+ **Certificate Type**: Whether the certificate is an original, amended, certified copy, delayed, or unknown.
+* **-- Purpose of Verification --** (section note): Why the verification is needed, so the request can be routed correctly.
+	+ **Purpose of Verification**: The main reason for the verification (legal identification, passport, school, employment, immigration, adoption, court, other government use, other).
+	+ **Detailed Purpose**: A short explanation in your own words of why the verification is needed.
+* **-- Identity Verification --** (section note): Proof of who the applicant is.
+	+ **Type of ID Presented**: The form of identification you will present.
+	+ **ID Number**: The number of the identification you will present.
+	+ **ID Issue Date**: The date your identification was issued, if known.
+	+ **ID Expiration Date**: The date your identification expires, if known.
+* **-- Verification Request Details --** (section note): What you want produced.
+	+ **Type of Verification Requested**: All verification services you need (verify the certificate exists, verify accuracy, verify holder identity, certified statement, or full report).
+	+ **Certified Copy of Certificate Needed**: Whether you need a certified copy (one or multiple) or verification only.
+	+ **Number of Copies**: How many certified copies you need, if applicable.
+* **-- Authorization and Consent --** (section note): Statements that must be confirmed for the request to be processed.
+	+ **I certify the information is accurate**: Confirm that the information provided is accurate.
+	+ **I am legally authorized to request verification**: Confirm you have the legal right to request this verification.
+	+ **I acknowledge this request under penalty of perjury**: Confirm you understand the request is made under penalty of perjury.
 
 ## Tips
 
-* Ensure all information is accurate and complete before submitting the form.
-* If you have any issues or questions, contact our support team.
+* Enter certificate details exactly as they are printed — even small differences can delay verification.
+* Keep your identification document with you so you can enter its number accurately.
+* If you need a certified copy, make sure you select the copy option and enter the number of copies.
+
+## Before Publishing
+
+- This form collects a request for verification; it does not itself verify or authenticate a birth certificate. Do not publish any wording that suggests the form output is proof of validity — verification happens against official records by your office.
+- The statements about legal authorization and penalty of perjury create legal obligations for the applicant. Have the wording and your office's authority to request or verify these records reviewed by your legal team before publishing.
+- Identity documents and certificate data are sensitive personal information. Store submissions securely, restrict access to authorized staff, and follow your records-retention and data-protection rules.
+- Who may lawfully request or receive a certificate copy is often restricted by statute. Review the relationship options and copy options against the rules in your jurisdiction before publishing, and adjust if needed.

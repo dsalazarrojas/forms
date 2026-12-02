@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_header_billing
       label: -- Billing Information --
-      hint: null
+      hint: Who is paying for the service.
       type: note
       options: []
       required: false
@@ -41,28 +41,28 @@ inputSchema:
     - id: 6
       name: billing_city
       label: City
-      hint: null
+      hint: City of your billing address
       type: text
       options: []
       required: true
     - id: 7
       name: billing_state
       label: State/Province
-      hint: null
+      hint: State or province of your billing address
       type: text
       options: []
       required: true
     - id: 8
       name: billing_zip
       label: ZIP/Postal Code
-      hint: null
+      hint: ZIP or postal code of your billing address
       type: text
       options: []
       required: true
     - id: 9
       name: section_header_service
       label: -- Service Information --
-      hint: null
+      hint: What service you're paying for.
       type: note
       options: []
       required: false
@@ -97,7 +97,7 @@ inputSchema:
     - id: 13
       name: section_header_charges
       label: -- Service Charges --
-      hint: null
+      hint: The amounts that make up your bill.
       type: note
       options: []
       required: false
@@ -153,7 +153,7 @@ inputSchema:
     - id: 21
       name: section_header_payment
       label: -- Payment Method --
-      hint: null
+      hint: How you'd like to pay.
       type: note
       options: []
       required: false
@@ -176,8 +176,8 @@ inputSchema:
       hint: Will you be billed regularly?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 24
       name: recurring_frequency
@@ -212,14 +212,14 @@ inputSchema:
     - id: 27
       name: section_header_terms
       label: -- Terms and Conditions --
-      hint: null
+      hint: Please review these before paying.
       type: note
       options: []
       required: false
     - id: 28
       name: agree_terms
       label: I agree to the payment terms and conditions
-      hint: null
+      hint: Confirm you agree to the payment terms
       type: select_one
       options:
       - I Agree
@@ -228,7 +228,7 @@ inputSchema:
     - id: 29
       name: cancellation_policy
       label: I understand the cancellation policy
-      hint: null
+      hint: Confirm you understand the cancellation policy
       type: select_one
       options:
       - I Understand
@@ -237,7 +237,7 @@ inputSchema:
     - id: 30
       name: privacy_consent
       label: I consent to collect and process my payment information
-      hint: null
+      hint: Confirm you consent to our processing of your payment information
       type: select_one
       options:
       - I Consent
@@ -246,14 +246,14 @@ inputSchema:
     - id: 31
       name: section_header_confirmation
       label: -- Payment Confirmation --
-      hint: null
+      hint: Final confirmation of this payment.
       type: note
       options: []
       required: false
     - id: 32
       name: confirm_amount
       label: I confirm the amount due is correct
-      hint: null
+      hint: Confirm the amount due is correct
       type: select_one
       options:
       - Yes, Confirmed

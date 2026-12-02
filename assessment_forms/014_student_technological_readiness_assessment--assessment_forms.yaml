@@ -5,245 +5,117 @@ inputSchema:
     pages:
     - id: 1
       name: student_device_access
-      label: Student Device Access
-      hint: null
+      label: Do you have a device at home for schoolwork?
+      hint: Choose Yes if you can use a working device at home for online classes and assignments.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 2
+      name: device_type
+      label: What type of device do you use most for schoolwork?
+      hint: Pick the device you use most often for classes and homework.
+      type: select_one
+      options:
+      - Desktop or Laptop
+      - Tablet
+      - Smartphone
+      - None
+      required: true
+    - id: 3
+      name: device_age
+      label: How old is the device you use?
+      hint: Give your best estimate if you are not sure.
+      type: select_one
+      options:
+      - Less than 2 years old
+      - 2-5 years old
+      - More than 5 years old
+      - Not sure
+      required: true
+    - id: 4
+      name: internet_access
+      label: How do you usually connect to the internet?
+      hint: Choose the main way you get online for schoolwork.
+      type: select_one
+      options:
+      - Home Wi-Fi
+      - School
+      - Public Wi-Fi
+      - Mobile Data
+      - Other
+      required: true
+    - id: 5
+      name: internet_speed
+      label: How does your home internet perform?
+      hint: Choose the option that best matches your connection during online classes.
+      type: select_one
+      options:
+      - Fast enough for video calls
+      - Slow but mostly works
+      - Unreliable
+      - No internet at home
+      required: true
+    - id: 6
       name: internet_reliability
-      label: Internet Reliability
-      hint: null
+      label: How often is your internet reliable for online classes?
+      hint: Think about how often your connection stays up during a video class.
       type: select_one
       options:
       - Always
       - Sometimes
       - Never
-      required: false
-    - id: 3
-      name: digital_confidence
-      label: Digital Confidence
-      hint: null
-      type: select_one
-      options:
-      - Highly Confident
-      - Somewhat Confident
-      - Not Very Confident
-      required: false
-    - id: 4
-      name: device_type
-      label: What type of device do you have?
-      hint: null
-      type: select_one
-      options:
-      - Desktop or Laptop
-      - Tablet
-      - Smartphone
-      - None
-      required: false
-    - id: 5
-      name: internet_access
-      label: How do you typically access the internet?
-      hint: null
-      type: select_one
-      options:
-      - Home
-      - School
-      - Public Wi-Fi
-      - Mobile Network (cellphone data)
-      - Other (please specify)
-      required: false
-    - id: 6
-      name: internet_speed
-      label: How fast is your internet?
-      hint: null
-      type: select_one
-      options:
-      - 25mb or faster
-      - 10-24mb
-      - 1-9mb
-      - None
-      required: false
+      required: true
     - id: 7
-      name: device_age
-      label: How old is your device?
-      hint: null
+      name: digital_confidence
+      label: How confident do you feel using school apps and video tools?
+      hint: Answer honestly so we can plan the right amount of support.
       type: select_one
       options:
-      - Less than 2 years old
-      - 2-5 years old
-      - 5-10 years old
-      - More than 10 years old
-      required: false
+      - Very Confident
+      - Somewhat Confident
+      - Not Confident
+      required: true
     - id: 8
-      name: support
-      label: What type of support do you receive?
-      hint: null
+      name: school_provided_device
+      label: Does your school provide a device for you to use?
+      hint: Choose Yes if the school loans you a device, even if you also use your own.
       type: select_one
       options:
-      - Parent or guardian
-      - School staff
-      - Self
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 9
-      name: note
-      label: Additional comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: support
+      label: Who helps you when you have technology problems?
+      hint: Choose the person or group you usually turn to for help.
+      type: select_one
+      options:
+      - Parent or Guardian
+      - School Staff
+      - Self
+      - Other
+      required: true
     - id: 10
       name: email
-      label: Email address
-      hint: null
+      label: Email Address
+      hint: Optional. Enter your email if we may contact you about device or internet support.
       type: email
       options: []
       required: false
     - id: 11
       name: phone
-      label: Phone number
-      hint: null
+      label: Phone Number
+      hint: Optional. Enter a phone number if we may contact you about support options.
       type: text
       options: []
       required: false
     - id: 12
-      name: student_device_access
-      label: Does your school provide devices for students?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 13
-      name: teacher_device_access
-      label: Does your teacher use their own device?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 14
-      name: teacher_device_access
-      label: Does your teacher have a school-issued device?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 15
-      name: teacher_device_type
-      label: What type of device does your teacher use?
-      hint: null
-      type: select_one
-      options:
-      - Desktop or Laptop
-      - Tablet
-      - Smartphone
-      - None
-      required: false
-    - id: 16
-      name: teacher_device_age
-      label: How old is your teacher's device?
-      hint: null
-      type: select_one
-      options:
-      - Less than 2 years old
-      - 2-5 years old
-      - 5-10 years old
-      - More than 10 years old
-      required: false
-    - id: 17
-      name: teacher_device_access
-      label: Does your teacher have access to the same device at home?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: teacher_device_support
-      label: What type of support does your teacher have?
-      hint: null
-      type: select_one
-      options:
-      - Parent or guardian
-      - School staff
-      - Self
-      required: false
-    - id: 19
-      name: student_device_type
-      label: What type of device do students use?
-      hint: null
-      type: select_one
-      options:
-      - Desktop or Laptop
-      - Tablet
-      - Smartphone
-      - None
-      required: false
-    - id: 20
-      name: student_device_age
-      label: How old is the student's device?
-      hint: null
-      type: select_one
-      options:
-      - Less than 2 years old
-      - 2-5 years old
-      - 5-10 years old
-      - More than 10 years old
-      required: false
-    - id: 21
-      name: student_device_access
-      label: Do students have access to devices at home?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 22
-      name: student_support
-      label: What type of support do students receive?
-      hint: null
-      type: select_one
-      options:
-      - Parent or guardian
-      - School staff
-      - Self
-      required: false
-    - id: 23
-      name: school_device_age
-      label: What is the age of the school device?
-      hint: null
-      type: select_one
-      options:
-      - Less than 2 years old
-      - 2-5 years old
-      - 5-10 years old
-      - More than 10 years old
-      required: false
-    - id: 24
-      name: school_device_access
-      label: Do schools provide devices to students?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: school_support
-      label: What type of support do schools provide?
-      hint: null
-      type: select_one
-      options:
-      - Parent or guardian
-      - School staff
-      - Self
+      name: additional_comments
+      label: Additional Comments
+      hint: Share anything else about your technology situation that might affect your learning.
+      type: text
+      options: []
       required: false

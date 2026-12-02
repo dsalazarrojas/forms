@@ -1,180 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: learning science roundtable registration form
+    title: Learning Science Roundtable Registration Form
     pages:
     - id: 1
-      name: roundtable_details
-      label: Roundtable Details
-      hint: Enter roundtable details
+      name: roundtable_title
+      label: Roundtable Title
+      hint: Enter the title of the roundtable session.
       type: text
       options: []
       required: true
     - id: 2
       name: date_of_roundtable
-      label: Date Of Roundtable
-      hint: null
+      label: Roundtable Date
+      hint: Select the date the roundtable will take place.
       type: date
       options: []
       required: true
     - id: 3
       name: time_of_roundtable
-      label: Time Of Roundtable
-      hint: null
+      label: Roundtable Time
+      hint: Select the start time for the roundtable.
       type: time
       options: []
       required: true
     - id: 4
       name: location_of_roundtable
-      label: Location Of Roundtable
-      hint: null
+      label: Location
+      hint: Enter the venue or the video meeting link where the roundtable will be held.
       type: text
       options: []
       required: true
     - id: 5
       name: number_of_attendees
-      label: Number Of Attendees
-      hint: null
+      label: Expected Number of Attendees
+      hint: Enter the number of participants you expect at the roundtable.
       type: number
       options: []
       required: true
     - id: 6
       name: roundtable_topic
-      label: Roundtable Topic
-      hint: null
+      label: Discussion Topic
+      hint: Briefly describe the topic the roundtable will discuss.
       type: text
       options: []
       required: true
     - id: 7
       name: roundtable_facilitator
-      label: Roundtable Facilitator
-      hint: null
+      label: Facilitator Name
+      hint: Enter the name of the person who will facilitate the discussion.
       type: text
       options: []
       required: true
     - id: 8
       name: organization
       label: Organization
-      hint: null
+      hint: Optional. Enter the organization you represent, if any.
       type: text
       options: []
       required: false
     - id: 9
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your email address so we can confirm your registration and send roundtable materials.
       type: email
       options: []
       required: true
     - id: 10
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Enter a phone number if organizers may need to reach you before the event.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Optional. Add any questions, accessibility needs, or other details about the roundtable.
       type: text
       options: []
       required: false
     - id: 12
-      name: terms_and_conditions
-      label: Terms And Conditions
-      hint: null
-      type: note
-      options: []
+      name: terms_acknowledgement
+      label: Registration Acknowledgment
+      hint: I understand that submitting this form registers my roundtable with the organizers and that I have reviewed the event terms.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
-    - id: 13
-      name: submit_roundtable
-      label: Submit Roundtable
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: cancel_roundtable
-      label: Cancel Roundtable
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: back_to_roundtable
-      label: Back To Roundtable
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: next_roundtable
-      label: Next Roundtable
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: previous_roundtable
-      label: Previous Roundtable
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: roundtable_page_3
-      label: Roundtable Page 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: roundtable_page_4
-      label: Roundtable Page 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: roundtable_page_5
-      label: Roundtable Page 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: roundtable_page_6
-      label: Roundtable Page 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: roundtable_page_7
-      label: Roundtable Page 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: roundtable_page_8
-      label: Roundtable Page 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: roundtable_page_9
-      label: Roundtable Page 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: roundtable_page_10
-      label: Roundtable Page 10
-      hint: null
-      type: text
-      options: []
-      required: false

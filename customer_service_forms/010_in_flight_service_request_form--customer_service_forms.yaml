@@ -12,75 +12,92 @@
 inputSchema:
   type: object
   properties:
-    title: in_flight_service_request_form
+    title: In-Flight Service Request Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: flight_number
-      label: Flight Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: passenger_name
-      label: Passenger Name
-      hint: null
+      label: Passenger Full Name
+      hint: The name shown on your booking or boarding pass.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: We send status updates and our written response here.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional - include only if you prefer a call back.
       type: text
       options: []
       required: false
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      name: flight_number
+      label: Flight Number
+      hint: As shown on your boarding pass, e.g. AA1234.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: flight_date
+      label: Flight Date
+      hint: The date you traveled, since flight numbers repeat daily.
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: issue_description
-      label: Issue Description
-      hint: null
+      name: seat_number
+      label: Seat Number
+      hint: Optional - helps us locate cabin records, e.g. 14C.
       type: text
       options: []
       required: false
     - id: 7
+      name: issue_category
+      label: Issue Category
+      hint: Select every area your request or concern involves.
+      type: select_multiple
+      options:
+      - Food and Beverage
+      - Cabin Comfort and Amenities
+      - Entertainment System
+      - Crew Service
+      - Boarding or Departure Experience
+      - Baggage or Carry-On Handling
+      - Other
+      required: true
+    - id: 8
       name: issue_priority
       label: Issue Priority
-      hint: null
+      hint: Critical means safety or wellbeing was affected; Minor means general feedback.
       type: select_one
       options:
       - Critical
       - Urgent
       - Minor
-      required: false
-    - id: 8
-      name: issue_category
-      label: Issue Category
-      hint: null
-      type: select_multiple
-      options:
-      - Flight
-      - Food and Beverage
-      - In-flight Experience
-      - Other
-      required: false
+      required: true
     - id: 9
-      name: submit_request
-      label: Submit Request
-      hint: null
+      name: issue_description
+      label: Issue Description
+      hint: Describe what happened, when during the flight, and who was involved.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 10
+      name: desired_resolution
+      label: Desired Resolution
+      hint: What outcome would resolve this for you?
+      type: select_one
+      options:
+      - Written Apology
+      - Refund
+      - Travel Credit
+      - Miles or Points Adjustment
+      - Follow-Up Call
+      - Feedback Only - No Action Needed
+      - Other
+      required: true

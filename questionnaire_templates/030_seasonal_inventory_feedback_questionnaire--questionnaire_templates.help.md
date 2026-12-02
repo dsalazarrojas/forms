@@ -1,38 +1,22 @@
-# Seasonal_inventory_feedback_questionnaire - Help Guide
+# Seasonal Inventory Feedback Questionnaire - Help Guide
+
 ## Purpose
-The seasonal_inventory_feedback_questionnaire is a form used to collect feedback on seasonal products.
+This questionnaire collects feedback on the seasonal products in your inventory, so buyers and merchandising teams can see how each product performed before the next season. Store buyers, warehouse staff, and category managers use it to rate individual products, say whether they would recommend stocking them again, and explain what went well or wrong. The completed questionnaire captures a per-product rating, recommendation, and comment for up to five seasonal items.
 
 ## How To Complete This Form
-1. Click on the link to the seasonal_inventory_feedback_questionnaire form.
-2. Follow the instructions on each page to complete the form.
+1. Rate one product per group; if you have feedback on more items than there are slots, add the extras in the comments of the most relevant group or a separate note.
+2. Complete every required rating and recommendation, marked with an asterisk (*).
+3. Leave the product name blank if the product is obvious from the context, but it is best to name it so results can be matched to your stock list.
+4. Use the 1–5 rating scale consistently: 1 is poor and 5 is excellent.
+5. Review your answers before submitting.
 
 ## Field-by-Field Explanation
+Each product group follows the same four-field pattern, repeated for Product 1 through Product 5:
 
-* **Seasonal Product Info 1 (Page 1 of 7)** (`seasonal_product_info`, text, required): This field is for providing information about the first seasonal product.
-* **Product Rating 1 (Page 1 of 7)** (`product_rating`, number, required): Please rate this product out of 5, where 1 is poor and 5 is excellent.
-* **Product Recommendation 1 (Page 1 of 7)** (`product_recommendation`, select one, required): Please indicate how likely you are to recommend this product.
-* **Product Comment 1 (Page 1 of 7)** (`product_rating_comment`, text, required): This field allows you to provide any comments about your experience with the product.
-* **Seasonal Product Info 2 (Page 2 of 7)** (`seasonal_product_info_2`, text, required): This field is for providing information about the second seasonal product.
-* **Product Rating 2 (Page 2 of 7)** (`product_rating_2`, number, required): Please rate this product out of 5.
-* **Product Recommendation 2 (Page 2 of 7)** (`product_recommendation_2`, select one, required): Please indicate how likely you are to recommend this product.
-* **Product Comment 2 (Page 2 of 7)** (`product_rating_comment`, text, required): This field is for providing any additional comments about your experience with the product.
-* **Seasonal Product Info 3 (Page 3 of 7)** (`seasonal_product_info_3`, text, required): This field is for providing information about the third seasonal product.
-* **Product Rating 3 (Page 3 of 7)** (`product_rating_3`, number, required): Please rate this product out of 5.
-* **Product Recommendation 3 (Page 3 of 7)** (`product_recommendation_3`, select one, required): Please indicate how likely you are to recommend this product.
-* **Product Comment 3 (Page 3 of 7)** (`product_rating_comment`, text, required): This field is for providing any comments about your experience with the product.
-* **Seasonal Product Info 4 (Page 4 of 7)** (`seasonal_product_info_4`, text, required): This field is for providing information about the fourth seasonal product.
-* **Product Rating 4 (Page 4 of 7)** (`product_rating_4`, number, required): Please rate this product out of 5.
-* **Product Recommendation 4 (Page 4 of 7)** (`product_recommendation_4`, select one, required): Please indicate how likely you are to recommend this product.
-* **Product Comment 4 (Page 4 of 7)** (`product_rating_comment`, text, required): This field is for providing any comments about your experience with the product.
-* **Seasonal Product Info 5 (Page 5 of 7)** (`seasonal_product_info_5`, text, required): This field is for providing information about the fifth seasonal product.
-* **Product Rating 5 (Page 5 of 7)** (`product_rating_5`, number, required): Please rate this product out of 5.
-* **Product Recommendation 5 (Page 5 of 7)** (`product_recommendation_5`, select one, required): Please indicate how likely you are to recommend this product.
-* **Product Comment 5 (Page 5 of 7)** (`product_rating_comment`, text, required): This field is for providing any comments about your experience with the product.
-* **Seasonal Product Info 6 (Page 6 of 7)** (`seasonal_product_info_6`, text, required): This field is for providing information about the sixth seasonal product.
-* **Product Rating 6 (Page 6 of 7)** (`product_rating_6`, number, required): Please rate this product out of 5.
-* **Product Recommendation 6 (Page 6 of 7)** (`product_recommendation_6`, select one, required): Please indicate how likely you are to recommend this product.
-* **Product Comment 6 (Page 6 of 7)** (`product_rating_comment`, text, required): This field is for providing any comments about your experience with the product.
-* **Seasonal Product Info 7 (Page 7 of 7)** (`seasonal_product_info_7`, text, required): This field is for providing information about the seventh seasonal product.
-* **Product Rating 7 (Page 7 of 7)** (`product_rating_7`, number, required): Please rate this product out of 5.
-* **Product Recommendation 7 (Page 7 of 7)** (`product_recommendation_7`, select one, required): Please indicate how likely you are to recommend this product.
-* **Product Comment 7 (Page 7 of 7)** (`product_rating_comment`, text, required): This field is for providing any comments about your experience with the product.
+* **Product N Name** (`product_N_name`, text, optional): Which seasonal product you are rating, so the response can be matched to your inventory.
+* **Rating for Product N (1-5)** (`product_N_rating`, number, required): Score the product from 1 (poor) to 5 (excellent).
+* **Would You Recommend Product N?** (`product_N_recommendation`, single-select, required): Choose "Likely to Recommend", "Not Likely to Recommend", or "Undecided".
+* **Comments on Product N** (`product_N_comment`, text, optional): What worked, what did not, or how the product could be improved.
+
+## Before publishing
+Before you publish this questionnaire, confirm the number of product slots matches the size of your seasonal range, and add or remove groups if you routinely carry more or fewer items. State what the 1–5 rating scale means to respondents so scores are comparable across teams and seasons, and use the same wording each season so you can compare trends. Ratings collected here are opinions, not objective quality or safety assessments, so do not use them to make product-safety or compliance claims. If respondents add names or comments, decide who can view them and how long they are kept, and tell respondents if the questionnaire is anonymous.

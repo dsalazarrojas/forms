@@ -1,126 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: employment_confirmation_request_form
+    title: Employment Confirmation Request Form
     pages:
     - id: 1
-      name: employment_details
-      label: Employment Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: requester_type
+      label: Who is requesting the confirmation?
+      hint: This determines what we can release and what authorization we need.
+      type: select_one
+      options:
+      - Current Employee
+      - Former Employee
+      - Background Screening Company
+      - Landlord or Property Manager
+      - Government Agency
+      - Other Third Party
+      required: true
     - id: 2
-      name: employee_info
-      label: Employee Info
-      hint: null
+      name: requester_name
+      label: Your Full Name
+      hint: The person we will contact about this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: company_info
-      label: Company Info
-      hint: null
+      name: requester_organization
+      label: Organization You Represent
+      hint: Leave blank if you are requesting your own records.
       type: text
       options: []
       required: false
     - id: 4
-      name: submitter_info
-      label: Submitter Info
-      hint: null
-      type: text
+      name: requester_email
+      label: Email Address
+      hint: We confirm receipt and deliver the letter here unless you choose another method.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: comments
-      label: Comments
-      hint: null
+      name: requester_phone
+      label: Phone Number
+      hint: Optional, in case we need to verify details by phone.
       type: text
       options: []
       required: false
     - id: 6
-      name: employee_name
-      label: Employee Name
-      hint: null
+      name: employee_full_name
+      label: Employee Full Name
+      hint: The person whose employment is being confirmed. Include any former last names if relevant.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: employee_title
-      label: Employee Title
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: If known. It speeds up locating the record but is not required.
       type: text
       options: []
       required: false
     - id: 8
-      name: employee_id
-      label: Employee ID
-      hint: null
+      name: employee_department
+      label: Department or Work Location
+      hint: If known. Helps us identify the right record.
       type: text
       options: []
       required: false
     - id: 9
-      name: employment_date
-      label: Employment Date
-      hint: null
+      name: confirmation_scope
+      label: What details need to be confirmed?
+      hint: We release only what you select.
+      type: select_one
+      options:
+      - Employment Dates Only
+      - Job Title and Employment Dates
+      - Title, Dates, and Current Status
+      - Full Employment Record on File
+      required: true
+    - id: 10
+      name: purpose_of_request
+      label: What is the confirmation for?
+      hint: For example, a rental application, mortgage, visa, or background check.
+      type: select_one
+      options:
+      - Rental Application
+      - Loan or Mortgage
+      - Visa or Immigration
+      - Background Check
+      - Personal Records
+      - Other
+      required: true
+    - id: 11
+      name: authorization_status
+      label: Do you have the employee's written authorization?
+      hint: Third parties must have signed consent before we can release any information. Select "I Am the Employee" if this is your own record.
+      type: select_one
+      options:
+      - 'Yes, Written Authorization Is Held'
+      - 'No, Not Yet Obtained'
+      - I Am the Employee
+      required: true
+    - id: 12
+      name: delivery_method
+      label: How should we deliver the confirmation?
+      hint: Email is fastest. Mailed letters go to the address on file unless noted below.
+      type: select_one
+      options:
+      - Email
+      - Postal Mail
+      - Pickup in Person
+      required: true
+    - id: 13
+      name: deadline_date
+      label: Date the confirmation is needed by
+      hint: Optional. We process standard requests within five business days.
       type: date
       options: []
       required: false
-    - id: 10
-      name: employment_status
-      label: Employment Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 11
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: company_address
-      label: Company Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: submitter_name
-      label: Submitter Name
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 14
-      name: submitter_position
-      label: Submitter Position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submitter_comments
-      label: Submitter Comments
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Special wording the receiving organization requires, mailing addresses, or anything else helpful.
       type: text
       options: []
       required: false

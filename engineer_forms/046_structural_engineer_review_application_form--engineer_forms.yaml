@@ -1,192 +1,217 @@
 inputSchema:
   type: object
   properties:
-    title: structural_engineer_review_application_form
+    title: Structural Engineer Review Application
     pages:
     - id: 1
       name: project_details
-      label: Project Details
-      hint: null
+      label: Project Description
+      hint: Describe the structure and what you need reviewed — e.g. "two-story
+        wood-framed home, cracks above garage door opening".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: project_documents
-      label: Project Documents
-      hint: null
+      label: Available Documents
+      hint: List what you can share, such as original plans, structural
+        calculations, geotechnical reports, or photos of the damage.
       type: text
       options: []
       required: false
     - id: 3
       name: structural_design
-      label: Structural Design
-      hint: null
+      label: Review Focus
+      hint: Choose the part of the structure the review should concentrate on.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Foundation and footings
+      - Framing and load paths
+      - Roof structure
+      - Retaining walls or slabs
+      - Full structural assessment
+      required: true
     - id: 4
       name: building_condition
-      label: Building Condition
-      hint: null
+      label: Observed Issues
+      hint: Select every symptom you have noticed — this helps the engineer
+        prepare before the site visit.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Wall or foundation cracks
+      - Sagging floors or roofline
+      - Doors or windows sticking
+      - Water damage or corrosion
+      - Settlement or visible movement
+      - No issues observed (documents-only review)
       required: true
     - id: 5
       name: building_type
       label: Building Type
-      hint: null
+      hint: Pick the option that best matches the structure being reviewed.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Single-family home
+      - Multi-family residential
+      - Commercial building
+      - Industrial or agricultural structure
+      - Other structure
       required: true
     - id: 6
       name: project_address
       label: Project Address
-      hint: null
+      hint: Street address of the property to be reviewed, including city,
+        state, and ZIP code.
       type: text
       options: []
       required: true
     - id: 7
       name: property_owner
       label: Property Owner
-      hint: null
+      hint: Full name of the owner exactly as it appears on the deed or tax
+        records.
       type: text
       options: []
       required: true
     - id: 8
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: We use this address to confirm scheduling and deliver the review
+        summary.
       type: email
       options: []
       required: true
     - id: 9
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Daytime phone number, including area code, for scheduling calls.
       type: text
       options: []
       required: true
     - id: 10
       name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Anything else we should know — site access details, pets on the
+        property, or a deadline you are working against.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
       name: review_date
-      label: Review Date
-      hint: null
+      label: Preferred Review Date
+      hint: If you have a preferred day for the site visit, enter it here;
+        leave blank if your schedule is flexible.
       type: date
       options: []
-      required: true
+      required: false
     - id: 12
       name: review_time
-      label: Review Time
-      hint: null
+      label: Preferred Review Time
+      hint: Enter a 24-hour time such as 14:00 for an early-afternoon visit.
       type: time
       options: []
-      required: true
+      required: false
     - id: 13
       name: review_status
       label: Review Status
-      hint: null
+      hint: For engineering-office use only — leave blank when submitting.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - Request received
+      - Scheduled
+      - In progress
+      - Completed
+      - Unable to accept
+      required: false
     - id: 14
       name: reviewer_notes
-      label: Reviewer Notes
-      hint: null
+      label: Office Notes
+      hint: Internal scheduling and scoping notes — leave blank when
+        submitting.
       type: text
       options: []
       required: false
     - id: 15
       name: reviewer_name
-      label: Reviewer Name
-      hint: null
+      label: Assigned Engineer Name
+      hint: Completed by the office once an engineer is assigned — leave blank
+        when submitting.
       type: text
       options: []
-      required: true
+      required: false
     - id: 16
       name: reviewer_email
-      label: Reviewer Email
-      hint: null
+      label: Assigned Engineer Email
+      hint: Direct email for the assigned engineer, added by the office.
       type: email
       options: []
-      required: true
+      required: false
     - id: 17
       name: reviewer_phone
-      label: Reviewer Phone
-      hint: null
+      label: Assigned Engineer Phone
+      hint: Direct phone number for the assigned engineer, added by the
+        office.
       type: text
       options: []
-      required: true
+      required: false
     - id: 18
       name: reviewer_company
-      label: Reviewer Company
-      hint: null
+      label: Engineering Firm
+      hint: Firm performing the review, completed by the office.
       type: text
       options: []
-      required: true
+      required: false
     - id: 19
       name: reviewer_role
-      label: Reviewer Role
-      hint: null
+      label: Engineer License Number
+      hint: State license number of the professional engineer assigned to the
+        review, added by the office.
       type: text
       options: []
-      required: true
+      required: false
     - id: 20
       name: project_manager_name
       label: Project Manager Name
-      hint: null
+      hint: Person managing construction or renovation on your side, if one
+        exists.
       type: text
       options: []
       required: true
     - id: 21
       name: project_manager_email
       label: Project Manager Email
-      hint: null
+      hint: Email for the project manager, if applicable.
       type: email
       options: []
-      required: true
+      required: false
     - id: 22
       name: project_manager_phone
       label: Project Manager Phone
-      hint: null
+      hint: Phone number for the project manager, if applicable.
       type: text
       options: []
-      required: true
+      required: false
     - id: 23
       name: project_manager_company
       label: Project Manager Company
-      hint: null
+      hint: Company or contractor the project manager works for, if
+        applicable.
       type: text
       options: []
-      required: true
+      required: false
     - id: 24
       name: structural_engineer_designer
-      label: Structural Engineer Designer
-      hint: null
+      label: Design Engineer Of Record
+      hint: If known, the engineer who produced the original design documents
+        being reviewed.
       type: text
       options: []
-      required: true
+      required: false
     - id: 25
       name: structural_engineer_supervisor
-      label: Structural Engineer Supervisor
-      hint: null
+      label: Contractor Or Site Supervisor
+      hint: Who oversees work at the site and can provide access on review
+        day, if different from you.
       type: text
       options: []
       required: false

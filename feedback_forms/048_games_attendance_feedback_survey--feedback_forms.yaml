@@ -4,219 +4,123 @@ inputSchema:
     title: Games Attendance Feedback Survey
     pages:
     - id: 1
-      name: event_date
-      label: Event Date
-      hint: null
+      name: attended_date
+      label: Event Date You Attended
+      hint: The date of the game or event you are giving feedback about.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: game_title
       label: Game Title
-      hint: null
+      hint: The name of the game or match you attended.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: event_location
+      label: Event Location
+      hint: Where the game or event took place (venue, park, or community space).
       type: text
       options: []
       required: false
-    - id: 3
-      name: game_attendee_rating
-      label: Game Attendee Rating
-      hint: null
-      type: select_multiple
-      options:
-      - 1/5
-      - 2/5
-      - 3/5
-      - 4/5
-      - 5/5
-      required: false
     - id: 4
-      name: feedback_question_1
-      label: What did you think about the event?
-      hint: null
+      name: attendee_rating
+      label: Overall Rating
+      hint: Your overall rating of the event. 1 is poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very Good
+      - 5 - Excellent
+      required: true
+    - id: 5
+      name: how_did_you_feel
+      label: How Did You Enjoy the Event?
+      hint: Pick the option that best matches your experience.
       type: select_one
       options:
       - I had a great time
       - I had a good time
       - It was okay
       - I had a bad time
-      - I did not attend
-      required: false
-    - id: 5
-      name: feedback_question_2
-      label: Were there any issues that prevented you from fully enjoying the event?
-      hint: null
+      required: true
+    - id: 6
+      name: enjoyed_aspects
+      label: What Did You Enjoy Most?
+      hint: Select everything you enjoyed about the event.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      - Unable to attend
-      required: false
-    - id: 6
-      name: event_organizer
-      label: Event Organizer
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      - Game play
+      - Atmosphere and crowd
+      - Venue and facilities
+      - Food and drinks
+      - Entertainment
       required: false
     - id: 7
-      name: event_location
-      label: Event Location
-      hint: null
-      type: select_one
-      options:
-      - On-site
-      - Off-site
-      required: false
-    - id: 8
-      name: event_organizers_name
-      label: Event Organizer's Name
-      hint: null
+      name: issues_experienced
+      label: Any Issues That Reduced Your Enjoyment?
+      hint: Select any issues you experienced during the event.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Seating or visibility
+      - Sound or noise level
+      - Queues or entry
+      - Facilities or cleanliness
+      - Ticketing
+      - None
+      required: false
+    - id: 8
+      name: issue_details
+      label: Issue Details
+      hint: Describe any issues so the team can address them.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: contact_name
-      label: Contact Name
-      hint: null
+      name: rules_feedback
+      label: Rules or Regulations Feedback
+      hint: Anything about the event rules or regulations that affected your experience.
       type: text
       options: []
       required: false
     - id: 10
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: games_attended
+      label: Number of Games Attended This Season
+      hint: How many games you have attended this season, if you know.
+      type: number
       options: []
       required: false
     - id: 11
-      name: event_date2
-      label: Event Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: would_recommend
+      label: Would You Recommend This Event?
+      hint: Whether you would recommend this event to a friend.
+      type: select_one
+      options:
+      - 'Yes'
+      - Maybe
+      - 'No'
+      required: true
     - id: 12
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
+      name: comments
+      label: Additional Feedback
+      hint: Anything else you would like the organizers to know.
+      type: text
       options: []
       required: false
     - id: 13
-      name: event_duration
-      label: Event Duration
-      hint: null
-      type: number
+      name: contact_name
+      label: Contact Name
+      hint: Optional. Your name only if you would like a follow-up about your feedback.
+      type: text
       options: []
       required: false
     - id: 14
-      name: event_organizer2
-      label: Event Organizer 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: event_organizer3
-      label: Event Organizer 3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: game_type
-      label: Game Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: feedback_question_1
-      label: What did you think about the game?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: feedback_question_2
-      label: Were there any rules or regulations that prevented you from fully enjoying
-        the event?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: game_attendee_number
-      label: Number of Games Attended
-      hint: null
-      type: number
+      name: contact_email
+      label: Contact Email
+      hint: Optional. Your email only if you would like a response to your feedback.
+      type: email
       options: []
-      required: false
-    - id: 20
-      name: game_organizer2
-      label: Game Organizer
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: game_organizer3
-      label: Game Organizer 3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: game_organizer4
-      label: Game Organizer 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: event_organizer5
-      label: Event Organizer 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: event_organizer6
-      label: Event Organizer 6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: game_organizer
-      label: Game Organizer
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

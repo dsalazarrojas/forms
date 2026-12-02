@@ -5,15 +5,15 @@ inputSchema:
     pages:
     - id: 1
       name: respondent_info
-      label: -- Respondent Information --
-      hint: null
+      label: Respondent Information
+      hint: Who is completing this survey.
       type: note
       options: []
       required: false
     - id: 2
       name: client_name
       label: Client Name or Company
-      hint: null
+      hint: The client account this feedback is for.
       type: text
       options: []
       required: true
@@ -27,7 +27,7 @@ inputSchema:
     - id: 4
       name: contact_email
       label: Email Address
-      hint: null
+      hint: For follow-up on your feedback.
       type: email
       options: []
       required: true
@@ -40,15 +40,15 @@ inputSchema:
       required: false
     - id: 6
       name: relationship_section
-      label: -- Relationship and Engagement --
-      hint: null
+      label: Relationship and Engagement
+      hint: How long you've worked with the firm and how you've engaged with it.
       type: note
       options: []
       required: false
     - id: 7
       name: relationship_duration
       label: How long have you been working with our advisory firm?
-      hint: null
+      hint: Choose the option that best fits your history.
       type: select_one
       options:
       - Less than 6 months
@@ -60,7 +60,7 @@ inputSchema:
     - id: 8
       name: engagement_level
       label: Level of engagement with our advisory services
-      hint: null
+      hint: How involved you've been with the advisory team.
       type: select_one
       options:
       - Minimal
@@ -86,15 +86,15 @@ inputSchema:
       required: true
     - id: 10
       name: satisfaction_section
-      label: -- Satisfaction with Advisory Services --
-      hint: null
+      label: Satisfaction with Advisory Services
+      hint: Your ratings of the quality and usefulness of the advisory work.
       type: note
       options: []
       required: false
     - id: 11
       name: overall_satisfaction
       label: Overall satisfaction with our advisory services
-      hint: null
+      hint: Your overall view of working with the firm.
       type: select_one
       options:
       - Very Unsatisfied
@@ -113,7 +113,7 @@ inputSchema:
     - id: 13
       name: advisor_quality
       label: Quality and expertise of our advisors
-      hint: null
+      hint: Your assessment of the advisors' knowledge and skill.
       type: select_one
       options:
       - Poor
@@ -125,7 +125,7 @@ inputSchema:
     - id: 14
       name: advisory_relevance
       label: Our advisory insights are relevant to your business needs
-      hint: null
+      hint: How well the insights connect to your actual challenges.
       type: select_one
       options:
       - Strongly Disagree
@@ -137,7 +137,7 @@ inputSchema:
     - id: 15
       name: actionability
       label: Our recommendations are actionable and practical
-      hint: null
+      hint: Whether the recommendations can be put into practice.
       type: select_one
       options:
       - Strongly Disagree
@@ -148,15 +148,15 @@ inputSchema:
       required: true
     - id: 16
       name: business_impact_section
-      label: -- Business Impact and Results --
-      hint: null
+      label: Business Impact and Results
+      hint: The measurable effect the advisory work has had on your business.
       type: note
       options: []
       required: false
     - id: 17
       name: impact_perception
       label: Our advisory services have positively impacted your business
-      hint: null
+      hint: Whether the engagement made a positive difference.
       type: select_one
       options:
       - Strongly Disagree
@@ -175,7 +175,7 @@ inputSchema:
     - id: 19
       name: implementation_support
       label: Quality of support in implementing recommendations
-      hint: null
+      hint: How well the team helped you put the advice into action.
       type: select_one
       options:
       - Poor
@@ -187,7 +187,7 @@ inputSchema:
     - id: 20
       name: risk_mitigation
       label: Have the advisory insights helped mitigate business risks?
-      hint: null
+      hint: How much the insights reduced or managed risk.
       type: select_one
       options:
       - Not at all
@@ -198,15 +198,15 @@ inputSchema:
       required: false
     - id: 21
       name: engagement_section
-      label: -- Engagement and Communication --
-      hint: null
+      label: Engagement and Communication
+      hint: Your experience working with the advisory team day to day.
       type: note
       options: []
       required: false
     - id: 22
       name: communication_quality
       label: Quality of communication with your advisory team
-      hint: null
+      hint: How clear and effective the communication has been.
       type: select_one
       options:
       - Poor
@@ -218,7 +218,7 @@ inputSchema:
     - id: 23
       name: responsiveness
       label: Our team is responsive to your questions and concerns
-      hint: null
+      hint: How quickly and helpfully the team replies.
       type: select_one
       options:
       - Strongly Disagree
@@ -230,7 +230,7 @@ inputSchema:
     - id: 24
       name: collaboration
       label: We work collaboratively to understand your business deeply
-      hint: null
+      hint: Whether the team took the time to understand your context.
       type: select_one
       options:
       - Strongly Disagree
@@ -241,15 +241,15 @@ inputSchema:
       required: true
     - id: 25
       name: value_and_trust
-      label: -- Value and Long-term Outlook --
-      hint: null
+      label: Value and Long-term Outlook
+      hint: Whether the engagement is worth it and whether you'll continue.
       type: note
       options: []
       required: false
     - id: 26
       name: value_perception
       label: You receive excellent value for your advisory investment
-      hint: null
+      hint: Whether the results justify what you paid.
       type: select_one
       options:
       - Strongly Disagree
@@ -261,7 +261,7 @@ inputSchema:
     - id: 27
       name: trust_level
       label: You trust our firm as a strategic advisor
-      hint: null
+      hint: Your level of confidence in the firm as a long-term partner.
       type: select_one
       options:
       - Strongly Disagree
@@ -280,7 +280,7 @@ inputSchema:
     - id: 29
       name: expansion_interest
       label: Interest in expanding our advisory engagement
-      hint: null
+      hint: Whether you'd consider a broader or deeper engagement.
       type: select_one
       options:
       - No Interest
@@ -291,29 +291,29 @@ inputSchema:
       required: false
     - id: 30
       name: feedback_section
-      label: -- Feedback and Improvement --
-      hint: null
+      label: Feedback and Improvement
+      hint: Your open-ended thoughts on what the firm does well and could do better.
       type: note
       options: []
       required: false
     - id: 31
       name: strengths
       label: What are our key strengths as an advisory firm?
-      hint: null
+      hint: Share what you value most about working with us.
       type: text
       options: []
       required: false
     - id: 32
       name: improvement_areas
       label: What could we improve in our advisory services?
-      hint: null
+      hint: Any changes that would make the service better for you.
       type: text
       options: []
       required: false
     - id: 33
       name: referral_likelihood
       label: How likely are you to refer us to other organizations?
-      hint: null
+      hint: 1 = Very unlikely, 10 = Very likely.
       type: number
       options: []
       required: false

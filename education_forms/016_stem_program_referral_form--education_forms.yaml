@@ -1,216 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: stem_program_referral_form
+    title: STEM Program Student Referral Form
     pages:
     - id: 1
-      name: general
-      label: General
-      hint: null
+      name: referrer_name
+      label: Your Name
+      hint: The teacher, counselor, or mentor making this referral.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: student_information
-      label: Student Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: referrer_role
+      label: Your Role
+      hint: How do you know the student?
+      type: select_one
+      options:
+      - Teacher
+      - School Counselor
+      - Parent or Guardian
+      - Community Mentor
+      - Other
+      required: true
     - id: 3
-      name: education_background
-      label: Education Background
-      hint: null
-      type: text
+      name: referrer_email
+      label: Your Email Address
+      hint: Program coordinators will confirm receipt here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: program_preferences
-      label: Program Preferences
-      hint: null
+      name: student_full_name
+      label: Student's Full Name
+      hint: The student you are referring to the program.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: academic_support
-      label: Academic Support
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: student_grade_level
+      label: Student's Grade Level
+      hint: Current grade band, used to match the right program track.
+      type: select_one
+      options:
+      - 3rd to 5th Grade
+      - 6th to 8th Grade
+      - 9th to 12th Grade
+      required: true
     - id: 6
-      name: family
-      label: Family
-      hint: null
+      name: student_school
+      label: Student's School
+      hint: Optional — helps us coordinate with the school if needed.
       type: text
       options: []
       required: false
     - id: 7
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: stem_interest_areas
+      label: STEM Interest Areas
+      hint: Choose every area the student has shown curiosity or talent in.
+      type: select_multiple
+      options:
+      - Robotics and Engineering
+      - Coding and Computer Science
+      - Biology and Health Sciences
+      - Chemistry
+      - Physics and Astronomy
+      - Mathematics
+      - Environmental Science
+      required: true
     - id: 8
-      name: student_programs
-      label: Student Programs
-      hint: null
+      name: referral_reason
+      label: Reason for Referral
+      hint: In a few sentences, why would this student thrive in the program?
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: other_programs
-      label: Other Programs
-      hint: null
-      type: text
-      options: []
+      name: preferred_program_format
+      label: Preferred Program Format
+      hint: Which format works best for the student's schedule?
+      type: select_one
+      options:
+      - After-School Sessions
+      - Weekend Workshops
+      - Summer Camp
+      - Online Program
+      - No Preference
       required: false
     - id: 10
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
+      name: support_needs
+      label: Support Needs
+      hint: Select anything the program should arrange so the student can participate.
+      type: select_multiple
+      options:
+      - Fee Assistance or Scholarship
+      - Transportation Help
+      - Accessibility Accommodations
+      - English-Language Support
+      - None Needed
       required: false
     - id: 11
-      name: submit_review
-      label: Submit Review
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: guardian_awareness
+      label: Guardian Awareness
+      hint: Has a parent or guardian agreed that we may contact them about this referral?
+      type: select_one
+      options:
+      - 'Yes, guardian has agreed to be contacted'
+      - Not yet contacted
+      required: true
     - id: 12
-      name: review
-      label: Review
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the coordinators should know, such as scheduling conflicts.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: submit_confirmation
-      label: Submit Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: student_programs_1
-      label: Student Programs 1
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: true
-    - id: 15
-      name: student_programs_2
-      label: Student Programs 2
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: true
-    - id: 16
-      name: education_background_1
-      label: Education Background 1
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 17
-      name: education_background_2
-      label: Education Background 2
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: true
-    - id: 18
-      name: education_background_3
-      label: Education Background 3
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: false
-    - id: 19
-      name: education_background_4
-      label: Education Background 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: program_preferences_1
-      label: Program Preferences 1
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: true
-    - id: 21
-      name: program_preferences_2
-      label: Program Preferences 2
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: false
-    - id: 22
-      name: academic_support_1
-      label: Academic Support 1
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: academic_support_2
-      label: Academic Support 2
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: true
-    - id: 24
-      name: family_1
-      label: Family 1
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: false
-    - id: 25
-      name: family_2
-      label: Family 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

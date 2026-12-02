@@ -1,39 +1,42 @@
-# monthly_mvp_voting_form - Help Guide
+# Monthly MVP Voting Form - Help Guide
+
 ## Purpose
-This form is for monthly MVP voting, where team members can vote for a nominee. To participate, select "Yes" or "No" for the relevant fields and provide any additional information required.
+
+This form lets team members vote for their most valuable player (MVP) of the month. It is used by employees to nominate a teammate and by managers or HR to collect and review the monthly recognition votes. The form collects the voting month, the nominee's details, their contribution, and the reason for the nomination.
 
 ## How To Complete This Form
-1. Select "Yes" or "No" for each field as applicable.
-2. Fill in the nominee's details such as name, email, job title, and contribution.
-3. Provide a reason for the nomination.
-4. Enter any additional comments.
-5. Click the "Submit" button to submit your vote.
+
+To complete the form, follow these steps:
+
+1.  Select the month the vote is for.
+2.  Enter the nominee's name and, if you have them, their work email and job title.
+3.  Describe the nominee's contribution and explain why they deserve the MVP award.
+4.  Optionally add your name, your team, and any additional comments.
+5.  Submit the form to cast your vote.
 
 ## Field-by-Field Explanation
-* **Choose Mvp** (1, select_one, optional): Select "Yes" to indicate that you voted for the nominee.
-* **Nominee Name** (2, text, optional): Enter the nominee's name.
-* **Email** (3, email, optional): Enter the nominee's email.
-* **Nominee Job Title** (4, text, optional): Enter the nominee's job title.
-* **Nominee Contribution** (5, text, optional): Describe the nominee's contribution.
-* **Reason For Nomination** (6, text, optional): Explain the reason for the nomination.
-* **Team Members Voted For** (7, select_multiple, optional): Select "Yes" if you voted for the nominee on your team.
-* **Submit** (8, text, optional): Enter your vote.
-* **Team Name** (9, text, optional): Enter your team's name.
-* **Team Email** (10, email, optional): Enter your team's email.
-* **Month** (11, date, optional): Select the month of the nomination.
-* **Year** (12, number, optional): Select the year of the nomination.
-* **Time of Day** (13, time, optional): Select the time of day of the nomination.
-* **Note** (14, note, optional): Enter any additional notes.
-* **Phone** (15, text, optional): Enter your phone number.
-* **Vote** (16, text, optional): Enter your vote.
-* **Vote For** (17, select_one, optional): Select "Yes" to indicate that you voted for the nominee.
-* **Comments** (18, text, optional): Enter any comments about the nomination.
-* **Submit Button** (19, text, optional): This is the submit button, click to submit your vote.
-* **Team Lead** (20, select_one, optional): Select "Yes" to indicate that the nominee is a team lead.
-* **Nominee** (21, select_one, optional): Select "Yes" to indicate that the nominee is on your team.
-* **Submit** (22, text, optional): Enter your vote.
-* **Team** (23, select_one, optional): Select "Yes" to indicate that the nominee is on your team.
-* **MVP Form Submit** (24, text, optional): This is the submit button, click to submit your vote.
-* **Note** (25, note, optional): Enter any additional notes about the submission.
 
-Note: This help guide is a general explanation and may not cover every possible scenario or edge case. If you have questions or need further clarification, please contact the relevant authorities.
+*   **Voting Period** (`voting_header`, `note`): Section heading. No action needed.
+*   **Voting Month** (`voting_month`, `select_one`, required): The month this vote is for.
+*   **Nominee** (`nominee_header`, `note`): Section heading. No action needed.
+*   **Nominee Name** (`nominee_name`, `text`, required): The person you are nominating.
+*   **Nominee Email** (`nominee_email`, `email`, optional): The nominee's work email, if you have it.
+*   **Nominee Job Title** (`nominee_job_title`, `text`, optional): The nominee's role or job title.
+*   **Nominee Contribution** (`nominee_contribution`, `text`, required): What the nominee did that stands out this month.
+*   **Reason for Nomination** (`nominee_reason_for_nomination`, `text`, required): Why this person deserves the award.
+*   **Your Name** (`voter_name`, `text`, optional): Your name, if you want to be credited with the vote.
+*   **Team Name** (`team_name`, `text`, optional): The team you belong to.
+*   **Additional Comments** (`comments`, `text`, optional): Anything else about the nomination.
+
+## Tips
+
+*   Be specific about the contribution so the award committee can fairly compare nominations.
+*   Nominate the person for their work this month, not for past achievements.
+*   Complete the form before the voting deadline posted by your organization.
+
+## Before Publishing
+
+*   If you want one vote per person, state that rule and consider verifying voter identity; the optional name field helps prevent duplicates.
+*   MVP nominations are workplace data. Decide who can see them, and keep them out of performance evaluations unless that is clearly stated.
+*   Publish the voting deadline and the award criteria so votes are consistent from month to month.
+*   Tell voters whether results are shared anonymously or with names attached.

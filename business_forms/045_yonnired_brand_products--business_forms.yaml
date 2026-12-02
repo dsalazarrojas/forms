@@ -1,86 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: yonnired_brand_products
+    title: YonniRed Brand Product Order Form
     pages:
     - id: 1
       name: shop_on_form
-      label: Shop On Form
-      hint: null
-      type: select_multiple
+      label: Order Type
+      hint: Select how you would like to place this order
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Single Item
+      - Bundle or Set
+      - Custom Order
       required: false
     - id: 2
       name: total_price
-      label: Total Price
-      hint: null
+      label: Estimated Total Price
+      hint: Enter the estimated total for this order
       type: number
       options: []
       required: false
     - id: 3
       name: customer_contact
-      label: Customer Contact
-      hint: If you use cashapp to collect payments your customer may have to contact
-        you for the send total
+      label: Order Instructions
+      hint: Add any special instructions or notes for the seller
       type: note
       options: []
       required: false
     - id: 4
       name: shop_total
-      label: Shop Total
-      hint: null
+      label: Order Total Tier
+      hint: Select the price tier that matches your cart total
       type: select_one
       options:
-      - Total 1
-      - Total 2
-      - Total 3
-      - Total 4
-      - Total 5
+      - Under $25
+      - $25 - $50
+      - $50 - $100
+      - $100 - $250
+      - Over $250
       required: false
     - id: 5
       name: customer_phone
       label: Customer Phone
-      hint: null
+      hint: Enter your phone number for order updates
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: shop_complete
-      label: Shop Complete
-      hint: null
+      label: Order Ready to Submit
+      hint: Confirm whether your cart is complete and ready to check out
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Yes - Ready to Check Out
+      - No - Still Shopping
       required: false
     - id: 7
       name: shop_price
-      label: Shop Price
-      hint: null
+      label: Unit Price
+      hint: Enter the price per item or bundle as listed
       type: number
       options: []
       required: false
     - id: 8
       name: customer_email
       label: Customer Email
-      hint: null
+      hint: Enter your email for order confirmation and receipt
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
       name: shop_send
-      label: Shop Send
-      hint: If you use cashapp to collect payments your customer may have to contact
-        you for the send total.
+      label: Payment Instructions
+      hint: If paying by CashApp or transfer, note the recipient handle and confirmation
+        details here
       type: note
       options: []
       required: false
     - id: 10
       name: send_time
-      label: Send Time
-      hint: null
+      label: Preferred Contact Time
+      hint: Select the best time for the seller to reach you about this order
       type: time
       options: []
       required: false

@@ -1,21 +1,34 @@
-# expense-report-export-request-form - Help Guide
+# Expense Report Export Request - Help Guide
+
 ## Purpose
-The Expense Report Export Request Form is a form designed to generate expense reports for a specified date range and category, exportable in different formats (CSV, JSON, or XLSX). This form helps employees or administrators request expense reports for specific dates and categories.
+
+This form lets employees and administrators request an export of expense reports for a chosen date range and set of categories. It is used to generate files for reconciliation, month-end close, or audit — delivered as CSV, Excel, or PDF to the requester's email. The form collects who is requesting, what period and categories to include, and how the file should be delivered.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the desired date range using the "date-range" field.
-2. Choose the category of expense report you need (e.g., "Business Forms" or "Business Report Forms").
-3. Select the export format (CSV, JSON, or XLSX).
-4. Choose how you want to receive the export (via Email, Export to CSV, or Export to Excel).
-5. Optionally, specify the start and end dates for the export.
+1. Enter your name, email, and department so the finance team can verify and route the export.
+2. Select the From and To dates that define the period you need.
+3. Choose the expense categories to include and pick your preferred export format and delivery method.
+4. Add a brief purpose note if the export relates to a specific close, audit, or project, then submit.
 
 ## Field-by-Field Explanation
-* **date-range** (`date_range`, number, required: false): This field allows you to choose a specific date range for the export. Please enter a number that represents the number of days you want to export. For example, 14 for the last 14 days.
-* **category** (`category`, select_one, required: false): Choose the category of expense report you need. Options are "Business Forms" and "Business Report Forms".
-* **format** (`format`, select_one, required: false): Select the format of the export (CSV, JSON, or XLSX).
-* **delivery-method** (`delivery_method`, select_one, required: false): Choose how you want to receive the export (Email, Export to CSV, or Export to Excel).
-* **from-date** (`from_date`, date, required: false): If you want to specify a start date for the export, enter it here. Format should be MM/DD/YYYY.
-* **to-date** (`to_date`, date, required: false): If you want to specify an end date for the export, enter it here. Format should be MM/DD/YYYY.
-* **export-button** (no label, note, required: false): This is not a field for you to fill in. Click on it to proceed with the export request.
+
+* **Request Your Expense Export** (`export_intro`, note): Explains that the export will be sent to your email after processing.
+* **Your Full Name** (`requester_name`, text, required): Person requesting the export.
+* **Your Email Address** (`requester_email`, email, required): Where the export file will be sent.
+* **Department or Cost Center** (`department`, text, optional): For example Sales or Cost Center 4100.
+* **From Date** (`from_date`, date, required) and **To Date** (`to_date`, date, required): Period to include.
+* **Expense Categories to Include** (`expense_categories`, select_multiple, required): Travel and Lodging, Meals and Entertainment, Office Supplies, Professional Services, Marketing and Events, or Other.
+* **Export Format** (`export_format`, select_one, required): CSV, Excel (XLSX), or PDF.
+* **Delivery Method** (`delivery_method`, select_one, required): Email Attachment or Secure Download Link.
+* **Purpose of Export** (`purpose`, text, optional): One-line reason such as "Monthly close" or "Audit request Q2".
+
+## Tips
+
+* Request the smallest date range and fewest categories that meet your need — smaller exports process faster and are easier to review.
+* If you choose Secure Download Link, check that your email can receive external links before submitting.
+* Keep the purpose note concise; detailed analysis belongs in the exported file, not this request.
+
+## Before publishing
+
+Connect this form to your actual expense system and confirm that the categories and formats listed match what the system can produce — do not list export options you cannot fulfill. Ensure finance verifies the requester's access rights before sending data, since expense reports contain sensitive financial information. Set an expiry on download links and inform users how long exports are retained so they can plan around data-retention policies.

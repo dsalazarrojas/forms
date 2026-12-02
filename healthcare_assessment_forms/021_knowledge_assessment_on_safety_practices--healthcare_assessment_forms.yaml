@@ -4,412 +4,127 @@ inputSchema:
     title: Knowledge Assessment On Safety Practices
     pages:
     - id: 1
-      name: employee_safety_knowledge
-      label: Employee Safety Knowledge
-      hint: null
-      type: select_multiple
+      name: safety_knowledge_rating
+      label: Safety Knowledge Rating
+      hint: How would you rate your current knowledge of workplace safety practices?
+      type: select_one
       options:
       - Very High
       - High
       - Average
       - Low
       - Very Low
-      required: false
+      required: true
     - id: 2
       name: safety_practice_confidence
       label: Confidence in Safety Practices
-      hint: null
+      hint: How confident are you in applying safety practices during your daily work?
       type: select_one
       options:
       - Highly Confident
       - Somewhat Confident
       - Not Confident
       - Very Uncertain
-      required: false
+      required: true
     - id: 3
       name: safety_training_needs
       label: Training Needs
-      hint: null
+      hint: Which safety topics would you like additional training on? Select all that apply.
       type: select_multiple
       options:
-      - None
-      - Basic
-      - Intermediate
-      - Advanced
-      - Specialized
-      required: false
-    - id: 4
-      name: safety_concerns
-      label: Safety Concerns
-      hint: null
-      type: select_multiple
-      options:
-      - No Concerns
-      - Some Concerns
-      - Many Concerns
-      - Several Concerns
-      - All Concerns
-      required: false
-    - id: 5
-      name: safety_emergency_plan
-      label: Emergency Plan
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 6
-      name: safety_equipment
-      label: Safety Equipment
-      hint: null
-      type: select_multiple
-      options:
-      - Fire Extinguishers
-      - First Aid Kit
-      - Safety Harness
+      - Fire safety
+      - Chemical handling
+      - Emergency response
+      - Infection control
+      - Personal protective equipment
+      - Ergonomics
       - Other
       required: false
-    - id: 7
-      name: safety_supervision
-      label: Supervision
-      hint: null
-      type: select_multiple
+    - id: 4
+      name: emergency_plan_knowledge
+      label: Emergency Plan Knowledge
+      hint: Do you know your facility's emergency evacuation plan and your role in it?
+      type: select_one
       options:
-      - None
-      - Basic
-      - Intermediate
-      - Advanced
-      - Specialized
-      required: false
-    - id: 8
-      name: safety_hazards
-      label: Hazards
-      hint: null
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 5
+      name: hazard_awareness
+      label: Hazards in Your Work Area
+      hint: Which types of hazards are present in your work area? Select all that apply.
       type: select_multiple
       options:
       - Physical
       - Chemical
       - Biological
-      - Electromagnetic
+      - Ergonomic
+      - Electrical
       - Other
       required: false
-    - id: 9
-      name: safety_emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 10
-      name: safety_emergency_contact_person
-      label: Emergency Contact Person
-      hint: null
+    - id: 6
+      name: safety_equipment_trained
+      label: Safety Equipment You Are Trained to Use
+      hint: Which safety equipment are you trained to use? Select all that apply.
       type: select_multiple
       options:
-      - None
-      - Family Member
-      - Spouse
+      - Fire Extinguishers
+      - First Aid Kit
+      - Safety Harness
+      - Personal Protective Equipment
+      - Other
+      required: false
+    - id: 7
+      name: equipment_inspection_training
+      label: Equipment Inspection Training
+      hint: Have you received training on inspecting the safety equipment you use?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: incident_reporting_knowledge
+      label: Incident Reporting Knowledge
+      hint: Do you know how and where to report a safety incident or near miss?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: last_safety_training
+      label: Last Safety Training
+      hint: When did you last complete formal safety training?
+      type: select_one
+      options:
+      - Within the last year
+      - 1 to 2 years ago
+      - More than 2 years ago
+      - Never
+      required: true
+    - id: 10
+      name: safety_certifications
+      label: Safety Certifications
+      hint: Which certifications do you currently hold? Leave blank if none.
+      type: select_multiple
+      options:
+      - First Aid / CPR
+      - Fire safety
+      - Hazardous materials handling
       - Other
       required: false
     - id: 11
-      name: safety_training_hours
-      label: Safety Training Hours
-      hint: null
-      type: select_multiple
-      options:
-      - '0'
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
+      name: training_hours_last_year
+      label: Training Hours in the Last Year
+      hint: Approximately how many hours of safety training have you completed in the last year? Enter a number.
+      type: number
+      options: []
       required: false
     - id: 12
-      name: safety_training_frequency
-      label: Safety Training Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Never
-      - Less Than 1 Year
-      - 1-2 Years
-      - 2-5 Years
-      - More Than 2 Years
-      required: false
-    - id: 13
-      name: safety_certification
-      label: Certification
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Certified Safety Professional
-      - Certified Emergency Responder
-      required: false
-    - id: 14
-      name: safety_equipment_inspection
-      label: Equipment Inspection
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 15
-      name: safety_hazmat_training
-      label: Hazmat Training
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 16
-      name: safety_equipment_maintenance
-      label: Equipment Maintenance
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 17
-      name: safety_equipment_testing
-      label: Equipment Testing
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: safety_equipment_calibration
-      label: Calibration
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: safety_equipment_documentation
-      label: Equipment Documentation
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 20
-      name: safety_equipment_records
-      label: Safety Equipment Records
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 21
-      name: safety_equipment_labels
-      label: Equipment Labels
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 22
-      name: safety_equipment_stickers
-      label: Equipment Stickers
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 23
-      name: safety_equipment_tags
-      label: Equipment Tags
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 24
-      name: safety_equipment_labels_color_coding
-      label: Equipment Label Color Coding
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: safety_equipment_labeling
-      label: Equipment Labeling
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 26
-      name: safety_equipment_color_coding
-      label: Safety Equipment Color Coding
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 27
-      name: safety_equipment_tagging
-      label: Equipment Tagging
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 28
-      name: safety_equipment_inspection_frequency
-      label: Equipment Inspection Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Never
-      - 1-2 Months
-      - 1-4 Months
-      - 4-6 Months
-      - More Than 4 Months
-      required: false
-    - id: 29
-      name: safety_equipment_inspection_date
-      label: Equipment Inspection Date
-      hint: null
-      type: date
+      name: safety_concerns
+      label: Safety Concerns
+      hint: Describe any safety concerns you have noticed that you would like addressed.
+      type: text
       options: []
-      required: false
-    - id: 30
-      name: safety_equipment_last_inspection_date
-      label: Last Equipment Inspection Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 31
-      name: safety_equipment_inspection_interval
-      label: Equipment Inspection Interval
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 32
-      name: safety_equipment_inspection_duration
-      label: Equipment Inspection Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 33
-      name: safety_equipment_inspection_frequency
-      label: Equipment Inspection Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Never
-      - 1-2 Months
-      - 1-4 Months
-      - 4-6 Months
-      - More Than 4 Months
-      required: false
-    - id: 34
-      name: safety_equipment_last_inspection_date
-      label: Last Equipment Inspection Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 35
-      name: safety_equipment_last_inspection_interval
-      label: Last Equipment Inspection Interval
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 36
-      name: safety_equipment_last_inspection_duration
-      label: Last Equipment Inspection Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 37
-      name: safety_equipment_last_inspection_frequency
-      label: Last Equipment Inspection Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Never
-      - 1-2 Months
-      - 1-4 Months
-      - 4-6 Months
-      - More Than 4 Months
-      required: false
-    - id: 38
-      name: safety_equipment_inspection_status
-      label: Inspection Status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Not Started
-      - Complete
-      required: false
-    - id: 39
-      name: safety_equipment_last_inspection_status
-      label: Last Inspection Status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Not Started
-      - Complete
-      required: false
-    - id: 40
-      name: safety_equipment_last_inspection_date_status
-      label: Last Inspection Date Status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Not Started
-      - Complete
-      required: false
-    - id: 41
-      name: safety_equipment_last_inspection_interval_status
-      label: Last Inspection Interval
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Not Started
-      - Complete
-      required: false
-    - id: 42
-      name: safety_equipment_last_inspection_duration_status
-      label: Last Inspection Duration
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Not Started
-      - Complete
       required: false

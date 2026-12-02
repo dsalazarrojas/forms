@@ -6,59 +6,59 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your legal last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Your email address, where orientation and scheduling updates are sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Optional — a number we can call if we need to reach you quickly about a shift.
       type: text
       options: []
       required: false
     - id: 5
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Optional, but some volunteer roles (such as working with children) have a minimum age requirement.
       type: date
       options: []
       required: false
     - id: 6
       name: date_of_service
-      label: Date of Service
-      hint: null
+      label: Preferred Volunteer Start Date
+      hint: The date you expect to begin volunteering, if you already have one in mind.
       type: date
       options: []
       required: false
     - id: 7
       name: volunteer_area_of_interest
       label: Volunteer Area of Interest
-      hint: null
+      hint: Choose the area you are most interested in supporting.
       type: select_one
       options:
-      - Volunteer for Events
-      - Volunteer for Education
-      - Volunteer for Events and Education
+      - Events
+      - Education
+      - Both Events and Education
       required: false
     - id: 8
       name: volunteer_availability
       label: Volunteer Availability
-      hint: null
+      hint: Select every day of the week you are regularly available to volunteer.
       type: select_multiple
       options:
       - Monday
@@ -72,7 +72,7 @@ inputSchema:
     - id: 9
       name: preferred_contact_method
       label: Preferred Contact Method
-      hint: null
+      hint: How you would prefer us to reach you about volunteer opportunities.
       type: select_one
       options:
       - Phone

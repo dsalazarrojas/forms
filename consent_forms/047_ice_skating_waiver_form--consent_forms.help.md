@@ -1,46 +1,37 @@
-# ice_skating_waiver_form - Help Guide
-## Purpose
-The ice skating waiver form is a mandatory form for individuals participating in ice skating activities. It helps us gather essential information to ensure your safety and the safety of others during the event. Completing this form helps us respond effectively in case of an emergency and maintain a smooth and enjoyable experience for all participants.
-## How To Complete This Form
-To complete the form, please follow these steps:
+# Ice Skating Liability Waiver - Help Guide
 
-1. Enter your personal details, including first and last name.
-2. Provide your date of birth.
-3. If applicable, list your emergency contact information, including name, relationship, phone, and email.
-4. If you have any known medical conditions, please list them.
-5. Check the "I have read and agree to the terms and conditions" option.
-6. Sign the declaration by selecting "Sign Here".
-7. If you have any further emergency contacts, please select "Emergency Contact" and list their name.
-8. Date and time of your participation (optional).
-9. Sign the form with your name and date.
+## Purpose
+
+This waiver records a skater's informed acceptance of the risks of ice skating and their agreement to follow rink rules before stepping on the ice. It is completed by adult participants, or by a parent or legal guardian signing for a minor, at check-in or online before a session. It collects participant identity, emergency contact details, brief health notes for staff, three specific acknowledgments (risks, rules, liability release), and an electronic signature.
+
+## How To Complete This Form
+
+1. Enter the participant's full name and date of birth.
+2. Select whether you are the adult participant or a parent/guardian signing for a minor; guardians also enter their own name.
+3. Add contact details plus the date and rink or event this waiver covers.
+4. Provide one reliable emergency contact who can be reached during your visit.
+5. Note only emergency-relevant health information staff may need — not a full medical history.
+6. Read each of the three acknowledgments carefully and select the statement that is true for you; if you need anything explained, choose the "explain first" option instead of agreeing.
+7. Type your legal name as your signature and date the form.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, text, required): Enter your first name.
-* **Last Name** (`last_name`, text, required): Enter your last name.
-* **Date of Birth** (`date_of_birth`, date, required): Enter your date of birth in the required format (MM/DD/YY).
-* **Emergency Contact Name** (`emergency_contact_name`, text, optional): Enter the name of your emergency contact.
-* **Relationship** (`emergency_contact_relationship`, text, optional): Enter the relationship between you and your emergency contact.
-* **Emergency Contact Phone** (`emergency_contact_phone`, text, optional): Enter the phone number of your emergency contact.
-* **Emergency Contact Email** (`emergency_contact_email`, email, optional): Enter the email address of your emergency contact.
-* **Parent/Guardian Name** (`parent_name`, text, optional): Enter the name of your parent or guardian.
-* **Parent/Guardian Address** (`parent_address`, text, optional): Enter the address of your parent or guardian.
-* **Parent/Guardian Phone** (`parent_phone`, text, optional): Enter the phone number of your parent or guardian.
-* **Parent/Guardian Email** (`parent_email`, email, optional): Enter the email address of your parent or guardian.
-* **Medical Conditions** (`medical_conditions`, text, optional): List any known medical conditions you may have.
-* **Emergency Contact 2 Name** (`emergency_contact_2`, text, optional): Enter the name of your secondary emergency contact.
-* **Relationship** (`emergency_contact_2_relationship`, text, optional): Enter the relationship between you and your secondary emergency contact.
-* **Emergency Contact 2 Phone** (`emergency_contact_2_phone`, text, optional): Enter the phone number of your secondary emergency contact.
-* **Emergency Contact 2 Email** (`emergency_contact_2_email`, email, optional): Enter the email address of your secondary emergency contact.
-* **Medical History** (`medical_history`, text, optional): List any relevant medical history you may have.
-* **Medical History Detail** (`medical_history_detail`, text, optional): Provide further details about your medical history, if necessary.
-* **I have read and agree to the terms and conditions** (`terms_and_conditions`, select_one, optional): Select the option that indicates you have read and agree to the terms and conditions.
-* **Sign Here** (`sign_here`, select_one, optional): Sign the declaration by selecting "Sign Here".
-* **Emergency Contact** (`emergency_contact`, select_multiple, optional): Select the option to include another emergency contact or list "Not Listed".
-* **Date** (`date`, date, optional): Enter the date of your participation.
-* **Time** (`time`, time, optional): Enter the time of your participation.
-* **Signature** (`signature`, text, optional): Sign the form with your name.
-* **Signature Date** (`signature_date`, date, optional): Enter the date of your signature.
-* **Parent/Guardian Name** (`parent_name`, text, optional): Enter the name of your parent or guardian.
-* **Parent/Guardian Address** (`parent_address`, text, optional): Enter the address of your parent or guardian.
-* **Parent/Guardian Phone** (`parent_phone`, text, optional): Enter the phone number of your parent or guardian.
-* **Parent/Guardian Email** (`parent_email`, email, optional): Enter the email address of your parent or guardian.
+
+*   **Participant Full Name**: The person who will be skating; one waiver per participant.
+*   **Date Of Birth**: Confirms adult or minor status, which changes who must sign.
+*   **Who Is Signing**: Adults sign for themselves; minors must have a parent or legal guardian sign.
+*   **Parent Or Guardian Full Name**: Identifies the signing guardian when the participant is under 18.
+*   **Contact Phone / Email Address**: How we reach you about this waiver and send your signed copy.
+*   **Visit Or Session Date / Rink Or Event Name**: Ties the waiver to a specific visit so it cannot be reused for other events.
+*   **Emergency Contact Name / Relationship / Phone**: The person staff should call first in an emergency; pick someone available during rink hours.
+*   **Health Notes For Rink Staff**: Optional and limited to what helps staff respond in an emergency; please do not paste in complete medical records.
+*   **Risk Acknowledgment**: Confirms you understand skating carries risks such as falls, collisions, and cuts — or asks staff to explain them first.
+*   **Rink Rules Acknowledgment**: Your commitment to follow posted rules and staff instructions.
+*   **Liability Release Acknowledgment**: Accepts the written release, or declines it with the understanding that participation may be refused.
+*   **Typed Signature / Date Signed**: Typing your full legal name signs the waiver electronically.
+
+## Before publishing
+
+*   Have an attorney review the underlying release wording for your state — enforceability of recreational waivers varies widely, and no form language here guarantees the release will hold up in court.
+*   For minors, confirm your jurisdiction recognizes a parent's pre-injury release on a child's behalf; some do not.
+*   Keep the full terms document linked or physically posted wherever you advertise this form, since the acknowledgments reference it.
+*   Store completed waivers securely and limit access to health notes; they are sensitive personal data even when brief.

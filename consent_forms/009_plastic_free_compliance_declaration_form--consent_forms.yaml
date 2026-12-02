@@ -1,64 +1,64 @@
 inputSchema:
   type: object
   properties:
-    title: plastic_free_compliance_declaration_form
+    title: Vendor Plastic-Free Compliance Declaration
     pages:
     - id: 1
       name: vendor_name
-      label: vendor_name
-      hint: null
+      label: Business Name
+      hint: Official trading name of the vendor making this declaration.
       type: text
       options: []
       required: false
     - id: 2
       name: vendor_address
-      label: vendor_address
-      hint: null
+      label: Business Address
+      hint: Street address of the vendor's operating location.
       type: text
       options: []
       required: false
     - id: 3
       name: declaration_date
-      label: declaration_date
-      hint: null
+      label: Declaration Date
+      hint: Date this declaration is completed and signed.
       type: date
       options: []
       required: false
     - id: 4
       name: declaration_signed_by
-      label: declaration_signed_by
-      hint: null
+      label: Signed By (Name and Title)
+      hint: Full name and job title of the person authorized to declare on the vendor's behalf.
       type: text
       options: []
       required: false
     - id: 5
       name: vendor_signature
-      label: vendor_signature
-      hint: null
+      label: Signature
+      hint: By signing, the vendor confirms the selected status is accurate to the best of their knowledge.
       type: note
       options: []
       required: false
     - id: 6
       name: vendor_email
-      label: vendor_email
-      hint: null
+      label: Contact Email
+      hint: Email for follow-up questions about this declaration.
       type: email
       options: []
       required: false
     - id: 7
       name: vendor_phone
-      label: vendor_phone
-      hint: null
+      label: Contact Phone
+      hint: Phone number for follow-up questions about this declaration.
       type: text
       options: []
       required: false
     - id: 8
       name: declaration_status
-      label: Declaration Status
-      hint: null
+      label: Plastic-Free Status
+      hint: Select the option that best describes this vendor's current operations.
       type: select_one
       options:
-      - Status 1
-      - Status 2
-      - Status 3
+      - Fully plastic-free (no single-use plastics in products or packaging)
+      - Mostly plastic-free (limited exceptions, described on request)
+      - Not yet plastic-free (transition underway)
       required: false

@@ -1,62 +1,31 @@
-This help guide explains how to complete the dental health assessment form, a tool used to gather information about a patient's dental history, medical conditions, and oral health. The form is designed to help healthcare professionals assess a patient's overall health and provide recommendations for treatment.
+# Dental Health Assessment Form - Help Guide
 
-### dental_health_assessment_form - Help Guide
+## Purpose
 
-### Purpose
+This form captures a focused dental history and screening assessment for a routine visit, new-patient intake, or hygiene recall. It is used by dental clinicians and hygienists to record the patient's chief complaint, dental and medical history, habits, current symptoms, and preventive needs. Responses guide the clinical examination and help create a personalized preventive and treatment plan without replacing the examination itself.
 
-This form is used to gather information about a patient's dental history, medical conditions, and oral health. It helps healthcare professionals assess a patient's overall health and provide personalized recommendations for treatment.
+## How To Complete This Form
 
-### How To Complete This Form
+Complete the form with the patient at the start of the appointment, verifying name and date of birth first. Ask each question exactly as written and record answers in the patient's own words where indicated; for clinical findings, the clinician completes those fields after examination. Leave optional fields blank only when information is genuinely unavailable, and confirm allergies and medications aloud before proceeding.
 
-1. Select a page to start filling out the form. The pages are: Patient Information, Dental History, Medical History, Medication List, Allergies, Medical Conditions, Patient Oral Health, Dental Procedures, Dental Prophylaxis, Prophylaxis Frequencies, Patient Infection Control, Treatment Options, Patient Oral Health Risks, Patient Dental History, Patient Oral Health Risks Factors, Prophylaxis Frequency.
-2. Fill out each field on the selected page, following the instructions below.
+## Field-by-Field Explanation
 
-### Field-by-Field Explanation
+* **Patient Name** (`patient_name`, text, required): Full legal name matching the dental record.
+* **Date of Birth** (`date_of_birth`, date, optional): YYYY-MM-DD for identification and age-appropriate care.
+* **Assessment Date** (`assessment_date`, date, required): Date of this dental assessment.
+* **Chief Complaint or Reason for Visit** (`chief_complaint`, text, optional): Main concern phrased by the patient, for example sensitivity to cold on the upper right.
+* **Dental History** (`dental_history`, text, optional): Prior treatments, frequency of cleanings, and any ongoing concerns.
+* **Relevant Medical History** (`medical_history`, text, optional): Conditions that affect dental management; share only what the patient volunteers as relevant.
+* **Current Medications** (`medications`, text, optional): All prescriptions, over-the-counter drugs, and supplements, or None.
+* **Allergies** (`allergies`, text, optional): Specific allergen and reaction, or None.
+* **Tobacco Use** (`smoking_status`, select_one, optional): Single best match for current tobacco habits.
+* **Oral Hygiene Routine** (`oral_hygiene`, select_one, optional): Current brushing and flossing frequency as reported.
+* **Current Oral Symptoms** (`current_symptoms`, select_multiple, optional): Check every symptom present today; choose No current symptoms if the patient reports none.
+* **Last Dental Visit** (`last_dental_visit`, text, optional): Approximate date or interval, for example March 2025 or about six months ago.
+* **Clinician Findings** (`clinician_findings`, text, optional): Findings from the clinical examination; completed by the clinician only.
+* **Recommended Treatment and Preventive Plan** (`recommended_treatment`, text, optional): Proposed treatments, preventive advice, and recall timing.
+* **Assessor Name and Credentials** (`assessor_name`, text, required): Clinician accountable for the assessment.
 
-* **Patient Information (Patient Information)** (`name`, `text`, required: false): Enter the patient's name.
-* **Dental History (Dental History)** (`name`, `text`, required: false): Provide a brief description of the patient's dental history.
-* **Medical History (Medical History)** (`name`, `text`, required: false): Enter the patient's medical history.
-* **Medication List (Medication List)** (`name`, `select_one`, required: false):
-	+ Select 'Yes' if the patient has a medication list.
-	+ Select 'No' otherwise.
-* **Allergies (Allergies)** (`name`, `select_multiple`, required: false):
-	+ Select 'Yes' for each allergy the patient has.
-	+ Select 'No' otherwise.
-* **Medical Conditions (Medical Conditions)** (`name`, `select_multiple`, required: false):
-	+ Select 'Yes' for each medical condition the patient has.
-	+ Select 'No' otherwise.
-* **Patient Oral Health (Patient Oral Health)** (`name`, `select_one`, required: false):
-	+ Select 'Yes' if the patient has oral health issues.
-	+ Select 'No' otherwise.
-* **Dental Procedures (Dental Procedures)** (`name`, `select_multiple`, required: false):
-	+ Select 'Yes' for each dental procedure the patient has undergone.
-	+ Select 'No' otherwise.
-* **Dental Prophylaxis (Dental Prophylaxis)** (`name`, `select_multiple`, required: false):
-	+ Select 'Yes' for each dental prophylaxis the patient has undergone.
-	+ Select 'No' otherwise.
-* **Prophylaxis Frequencies (Prophylaxis Frequencies)** (`name`, `number`, required: false):
-	+ Enter the frequency of prophylaxis.
-* **Patient Infection Control (Patient Infection Control)** (`name`, `select_multiple`, required: false):
-	+ Select 'Yes' for each infection control measure the patient has taken.
-	+ Select 'No' otherwise.
-* **Treatment Options (Treatment Options)** (`name`, `select_multiple`, required: false):
-	+ Select 'Yes' for each treatment option the patient has chosen.
-	+ Select 'No' otherwise.
-* **Patient Oral Health Risks (Patient Oral Health Risks)** (`name`, `select_multiple`, required: false):
-	+ Select 'Yes' for each oral health risk factor the patient has.
-	+ Select 'No' otherwise.
-* **Patient Dental History (Patient Dental History)** (`name`, `select_one`, required: false):
-	+ Select 'Yes' if the patient has a dental history.
-	+ Select 'No' otherwise.
-* **Patient Oral Health Risks Factors (Patient Oral Health Risks Factors)** (`name`, `select_one`, required: false):
-	+ Select 'Yes' if the patient has oral health risks factors.
-	+ Select 'No' otherwise.
-* **Prophylaxis Frequency (Prophylaxis Frequency)** (`name`, `number`, required: false):
-	+ Enter the frequency of prophylaxis.
+## Before publishing
 
-### Tips
-
-* Make sure to provide accurate information about the patient's dental and medical history.
-* Select the relevant options for each field carefully.
-* Review each field to ensure you have filled out all required fields.
-* If you have any questions or concerns, ask a healthcare professional for guidance.
+This form is a screening and intake aid, not a diagnosis, treatment authorization, or proof of compliance with any dental standard or infection-control regulation. A completed form does not replace a clinical examination, radiographic assessment where indicated, or individualized advice from a qualified dental provider. Store responses as protected health information with access limited to the care team, retain per your practice's record-retention policy, and have your supervising dentist review the medical-history and symptom options to ensure they fit your patient population before routine use.

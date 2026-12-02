@@ -1,99 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: mountain_retreat_cabin_booking_form
+    title: Mountain Retreat Cabin Booking Form
     pages:
     - id: 1
-      name: reservation
-      label: Reservation
-      hint: null
+      name: guest_name
+      label: Full Name
+      hint: Enter your full name for the reservation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: email
+      label: Email Address
+      hint: Booking confirmation and directions will be sent here.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Best number for arrival coordination.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: cabin_type
-      label: cabin_type
-      hint: null
+      label: Cabin Type
+      hint: Choose the cabin that fits your group.
       type: select_one
       options:
-      - Cabin 1
-      - Cabin 2
-      - Cabin 3
-      required: false
-    - id: 3
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Rustic Cabin (1-2 guests)
+      - Family Cabin (3-6 guests)
+      - Luxury Lodge (6+ guests)
+      - Group / Bunk Cabin
+      required: true
     - id: 5
-      name: guest_details
-      label: Guest Details
-      hint: null
-      type: text
+      name: check_in_date
+      label: Check-In Date
+      hint: Select your arrival date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: first_name
-      label: first_name
-      hint: null
-      type: text
+      name: check_out_date
+      label: Check-Out Date
+      hint: Select your departure date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: last_name
-      label: last_name
-      hint: null
-      type: text
+      name: number_of_guests
+      label: Number of Guests
+      hint: Total guests including children.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: number_of_pets
+      label: Number of Pets
+      hint: Enter 0 if none; check pet policy before booking.
+      type: number
       options: []
       required: false
     - id: 9
-      name: phone
-      label: phone
-      hint: null
+      name: special_requests
+      label: Special Requests or Accessibility Needs
+      hint: e.g., firewood, accessibility, crib, dietary needs.
       type: text
       options: []
       required: false
     - id: 10
-      name: checkin_date
-      label: Checkin Date
-      hint: null
-      type: date
-      options: []
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Optional — helps us improve outreach.
+      type: select_one
+      options:
+      - Search Engine
+      - Referral
+      - Social Media
+      - Return Guest
+      - Other
       required: false
     - id: 11
-      name: checkout_date
-      label: Checkout Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: terms_agreement
-      label: Terms Agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: terms_agreement_text
-      label: terms_agreement_text
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: agree_to_terms
+      label: I Have Read and Agree to the Rental Terms and Cancellation Policy
+      hint: Terms include occupancy limits, quiet hours, and fire safety rules.
+      type: select_one
+      options:
+      - I Agree
+      required: true

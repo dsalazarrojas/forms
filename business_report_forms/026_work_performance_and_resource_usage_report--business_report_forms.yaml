@@ -1,54 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: work_performance_and_resource_usage_report
+    title: Employee Work Performance And Resource Usage Report
     pages:
     - id: 1
       name: work_performance
-      label: Work Performance
-      hint: null
+      label: Work Performance Summary
+      hint: Briefly describe the employee's main outputs, goals met, and any performance issues during the reporting period.
       type: text
       options: []
       required: false
     - id: 2
       name: resource_usage
-      label: Resource Usage
-      hint: null
+      label: Resource Usage Summary
+      hint: Briefly describe which company resources were used and how actual usage compared to what was planned.
       type: text
       options: []
       required: false
     - id: 3
       name: employee_id
       label: Employee ID
-      hint: null
+      hint: Enter the employee's unique HR or payroll ID, for example 1042.
       type: number
       options: []
       required: true
     - id: 4
       name: start_date
       label: Start Date
-      hint: null
+      hint: First day of the reporting period, for example 2026-07-01.
       type: date
       options: []
       required: true
     - id: 5
       name: end_date
       label: End Date
-      hint: null
+      hint: Last day of the reporting period, for example 2026-07-31.
       type: date
       options: []
       required: true
     - id: 6
       name: resource_id
       label: Resource ID
-      hint: null
+      hint: Enter the asset or license ID from your equipment or software register. Leave blank if no resource was used.
       type: number
       options: []
-      required: true
+      required: false
     - id: 7
       name: resource_type
-      label: Resource Type
-      hint: null
+      label: Resource Used?
+      hint: Choose Yes if company resources (equipment, software, facilities) were used this period; choose No if the report covers work time only.
       type: select_one
       options:
       - 'Yes'
@@ -57,77 +57,77 @@ inputSchema:
     - id: 8
       name: resource_name
       label: Resource Name
-      hint: null
+      hint: Name or short description of the resource, for example Forklift 3 or Adobe Creative Cloud license. Leave blank if none was used.
       type: text
       options: []
       required: false
     - id: 9
       name: resource_usage_hours
       label: Resource Usage Hours
-      hint: null
+      hint: Total hours this resource was used during the period. Leave blank if no resource was used.
       type: number
       options: []
-      required: true
+      required: false
     - id: 10
       name: resource_cost
       label: Resource Cost
-      hint: null
+      hint: Total chargeable cost of the resource for the period, in your local currency. Leave blank if no resource was used.
       type: number
       options: []
-      required: true
+      required: false
     - id: 11
       name: work_hours
       label: Work Hours
-      hint: null
+      hint: Total hours the employee worked during the reporting period.
       type: number
       options: []
       required: true
     - id: 12
       name: work_cost
       label: Work Cost
-      hint: null
+      hint: Total labor cost for the hours worked, including salary allocation, in your local currency.
       type: number
       options: []
       required: true
     - id: 13
       name: employee_name
       label: Employee Name
-      hint: null
+      hint: The employee's full name, if it is not already known from the employee ID.
       type: text
       options: []
       required: false
     - id: 14
       name: department
       label: Department
-      hint: null
+      hint: Department or team the employee belongs to, for example Warehouse Operations.
       type: text
       options: []
       required: false
     - id: 15
       name: location
       label: Location
-      hint: null
+      hint: Site, branch, or remote arrangement where the work was performed.
       type: text
       options: []
       required: false
     - id: 16
       name: notes
       label: Notes
-      hint: null
-      type: note
+      hint: Add any context a manager reviewing this report should know, such as approved overtime or equipment downtime.
+      type: text
       options: []
       required: false
     - id: 17
       name: email
       label: Email
-      hint: null
+      hint: The employee's work email address, for example name@company.com.
       type: email
       options: []
       required: true
     - id: 18
       name: phone
       label: Phone
-      hint: null
+      hint: Contact phone number including country or area code, for example +1 555 014 2255.
       type: text
       options: []
       required: true

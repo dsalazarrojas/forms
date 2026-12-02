@@ -1,190 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: identity_badge_request_form
+    title: Identity Badge Request Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it should appear on the badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as it should appear on the badge.
       type: text
       options: []
       required: true
     - id: 3
       name: job_title
       label: Job Title
-      hint: null
+      hint: Your current role or position.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: department
       label: Department
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      hint: The department you work in.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: date_of_birth
-      label: Date Of Birth
-      hint: null
-      type: date
+      name: employee_id
+      label: Employee ID
+      hint: Your employee identification number.
+      type: text
       options: []
       required: true
     - id: 6
+      name: request_reason
+      label: Reason for Request
+      hint: Select why you need a badge.
+      type: select_one
+      options:
+      - New hire
+      - Replacement - lost or damaged
+      - Role or department change
+      - Expired badge
+      - Other
+      required: true
+    - id: 7
+      name: badge_type
+      label: Badge Type Required
+      hint: Type of badge you are requesting.
+      type: select_one
+      options:
+      - Standard photo ID badge
+      - Access control badge
+      - Visitor badge
+      - Temporary badge
+      required: true
+    - id: 8
+      name: access_level
+      label: Access Level Needed
+      hint: Areas or access level required for your role.
+      type: text
+      options: []
+      required: false
+    - id: 9
       name: date_requested
       label: Date Requested
-      hint: null
+      hint: Date you are submitting this request.
       type: date
       options: []
       required: true
-    - id: 7
-      name: employee_id
-      label: Employee ID
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: badge_type
-      label: Badge Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 9
-      name: supervisor_approval
-      label: Supervisor Approval
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 10
       name: supervisor_name
       label: Supervisor Name
-      hint: null
+      hint: Your supervisor or manager who can approve this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: department_head_approval
-      label: Department Head Approval
-      hint: null
+      name: supervisor_email
+      label: Supervisor Email
+      hint: Email where the approval request will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 12
+      name: acknowledgement
+      label: Acknowledgement
+      hint: Confirm you understand badge use and return obligations.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: employee_signature
-      label: Employee Signature
-      hint: null
-      type: note
-      options: []
+      - I understand this badge is for my use only, must be worn or carried as directed, and must be returned if I leave or if a replacement is issued
       required: true
     - id: 13
-      name: supervisor_signature
-      label: Supervisor Signature
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 14
-      name: date_badge_issued
-      label: Date Badge Issued
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: badge_number
-      label: Badge Number
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 16
-      name: badge_status
-      label: Badge Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 17
-      name: reason_denied
-      label: Reason Denied
-      hint: null
+      name: signature
+      label: Requester Signature - Type Your Full Name
+      hint: Typing your full name serves as your signature.
       type: text
       options: []
       required: true
-    - id: 18
-      name: reason_denied_other
-      label: Reason Denied Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: date_denied
-      label: Date Denied
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: denied_by
-      label: Denied By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: badge_issued_by
-      label: Badge Issued By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: badge_notes
-      label: Badge Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: supervisor_comments
-      label: Supervisor Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: employee_comments
-      label: Employee Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false

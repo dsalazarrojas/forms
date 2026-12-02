@@ -1,216 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: self_discovery_questionnaire_template
+    title: Self Discovery Questionnaire
     pages:
     - id: 1
-      name: goal_setting
-      label: Goal Setting
-      hint: null
+      name: introduction_note
+      label: About This Questionnaire
+      hint: This guided reflection helps you clarify motivations, strengths, and next steps; there are no right or wrong answers.
       type: note
       options: []
       required: false
     - id: 2
+      name: current_focus
+      label: What Area of Life Are You Focusing On Right Now?
+      hint: Choose the area most on your mind.
+      type: select_one
+      options:
+      - Career
+      - Relationships
+      - Health and wellbeing
+      - Learning or growth
+      - Life direction overall
+      required: true
+    - id: 3
       name: motivation
-      label: Motivation
-      hint: What drives your motivations?
+      label: What Most Drives You Right Now?
+      hint: In a sentence or two, describe what motivates you.
       type: text
       options: []
       required: false
-    - id: 3
-      name: self_discovery_skills
-      label: Self Discovery Skills
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 4
-      name: personal_growth
-      label: Personal Growth
-      hint: null
+      name: strengths
+      label: Top Strengths
+      hint: Select up to three strengths you most identify with.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Curiosity
+      - Empathy
+      - Persistence
+      - Creativity
+      - Leadership
+      - Collaboration
+      - Analytical thinking
+      - Adaptability
       required: false
     - id: 5
-      name: self_assessment
-      label: Self Assessment
-      hint: null
-      type: time
-      options: []
+      name: core_values
+      label: Core Values
+      hint: Choose the values that most guide your decisions.
+      type: select_multiple
+      options:
+      - Growth
+      - Connection
+      - Contribution
+      - Independence
+      - Security
+      - Balance
+      - Recognition
+      - Purpose
       required: false
     - id: 6
-      name: strengths
-      label: Strengths
-      hint: What are your top 3 core strengths?
-      type: select_multiple
+      name: goal_orientation
+      label: How Do You Prefer to Approach Goals?
+      hint: Choose the style that fits you best.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Step-by-step planning
+      - Exploring and adjusting as I go
+      - Setting big vision goals
+      - Focusing on habits and routines
       required: false
     - id: 7
-      name: values
-      label: Values
-      hint: What values drive your life?
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: current_challenge
+      label: Current Challenge or Question
+      hint: Briefly describe a challenge or question you are sitting with.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: goal_orientation
-      label: Goal Orientation
-      hint: null
+      name: progress_satisfaction
+      label: How Satisfied Are You With Your Current Progress?
+      hint: Choose one.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very satisfied
+      - Somewhat satisfied
+      - Somewhat dissatisfied
+      - Very dissatisfied
+      - Not sure
       required: false
     - id: 9
-      name: goal_priority
-      label: Goal Priority
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: desired_outcome
+      label: What Would a Helpful Outcome From This Reflection Look Like?
+      hint: Describe what clarity or next step would feel useful.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: motivation_scale
-      label: Motivation Scale
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: motivation_factors
-      label: Motivation Factors
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: personal_values
-      label: Personal Values
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: goal_setting_scale
-      label: Goal Setting Scale
-      hint: null
+      name: support_preference
+      label: How Would You Like to Use Your Responses?
+      hint: Choose how you want to proceed after completing this form.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Keep for my own reflection
+      - Discuss with a coach or mentor
+      - Revisit in a follow-up session
       required: false
-    - id: 14
-      name: self_discovery_process
-      label: Self Discovery Process
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: growth_mindset
-      label: Growth Mindset
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: self_discovery_goals
-      label: Self Discovery Goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: goal_setting_process
-      label: Goal Setting Process
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: goal_setting_approach
-      label: Goal Setting Approach
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: self_assessment_results
-      label: Self Assessment Results
-      hint: null
-      type: date
+    - id: 11
+      name: additional_reflections
+      label: Additional Reflections
+      hint: Any other thoughts you want to capture; optional.
+      type: text
       options: []
       required: false
-    - id: 20
-      name: self_discovery_template
-      label: Self Discovery Template
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: self_discovery_outcome
-      label: Self Discovery Outcome
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: self_discovery_progress
-      label: Self Discovery Progress
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: self_discovery_satisfaction
-      label: Self Discovery Satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
-    - id: 24
-      name: self_discovery_recommendation
-      label: Self Discovery Recommendation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: feedback
-      label: Feedback
-      hint: null
+    - id: 12
+      name: feedback_email
+      label: Email for Follow-up Resources
+      hint: Optional email if you want a copy of your responses or suggested resources.
       type: email
       options: []
       required: false

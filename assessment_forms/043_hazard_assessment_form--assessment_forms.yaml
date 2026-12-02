@@ -5,232 +5,95 @@ inputSchema:
     pages:
     - id: 1
       name: work_area
-      label: Main work area
-      hint: null
+      label: Main Work Area
+      hint: Enter the area, room, or site you are assessing, for example Warehouse A or Third-floor lab.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter your name as the person completing this assessment.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date the assessment was performed.
+      type: date
+      options: []
+      required: true
+    - id: 4
       name: hazards_identified
       label: Hazards Identified
-      hint: null
-      type: select_multiple
+      hint: Select 'Yes' if you found any hazards in this area.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 3
-      name: risk_rating
-      label: Risk rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: mitigation_actions_planned
-      label: Mitigation actions planned
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      required: false
+      required: true
     - id: 5
-      name: control_measures
-      label: Control measures taken
-      hint: null
-      type: number
+      name: hazard_description
+      label: Hazard Description
+      hint: Describe the hazards you found, including their location and what could go wrong.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: follow_up
-      label: Follow-up
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: next_review_date
-      label: Next review date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: assigned_to
-      label: Assigned to
-      hint: null
+      name: risk_rating
+      label: Risk Rating
+      hint: Rate the overall risk of the hazards — Low (unlikely and minor harm), Medium, or High (likely and serious harm).
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - Low
+      - Medium
+      - High
+      required: true
+    - id: 7
+      name: control_measures
+      label: Control Measures Taken
+      hint: Describe the control measures already in place or being put in place to reduce the risk.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: mitigation_actions
+      label: Mitigation Actions Planned
+      hint: Describe any further actions planned to eliminate or reduce the hazards.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: review_by
-      label: Reviewed by
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      name: assigned_to
+      label: Assigned To
+      hint: Enter the name of the person or team responsible for completing the mitigation actions.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Select a date to check that the mitigation actions have been completed.
+      type: date
       options: []
       required: false
     - id: 11
-      name: submitted_by
-      label: Submitted by
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
-      - '9'
-      - '10'
-      required: false
-    - id: 12
-      name: submitted_date
-      label: Submitted date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: last_review_date
-      label: Last review date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: status
-      label: Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 15
       name: review_frequency
-      label: Review frequency
-      hint: null
+      label: Review Frequency
+      hint: Select how often this area should be reassessed.
       type: select_one
       options:
       - Daily
       - Weekly
       - Monthly
+      - Quarterly
+      - Annually
       required: false
-    - id: 16
-      name: submitted
-      label: Submitted
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: review_by
-      label: Review by
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 18
-      name: follow_up_status
-      label: Follow-up status
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - In Progress
-      - Complete
-      required: false
-    - id: 19
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: next_follow_up_date
-      label: Next follow-up date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: assigned_by
-      label: Assigned by
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 22
-      name: submitted_by
-      label: Submit
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
-      - '9'
-      required: false
-    - id: 23
-      name: submitted_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: follow_up_by
-      label: Follow-up by
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 25
-      name: follow_up_comments
-      label: Follow-up comments
-      hint: null
-      type: note
+    - id: 12
+      name: comments
+      label: Comments
+      hint: Add any other observations or notes about the area.
+      type: text
       options: []
       required: false

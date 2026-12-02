@@ -12,180 +12,283 @@
 inputSchema:
   type: object
   properties:
-    title: reading_habits_survey
+    title: Personal Reading Habits Survey
     pages:
     - id: 1
-      name: reading_habits_survey_page1
-      label: reading_habits_survey_page1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: age_group
+      label: Age Group
+      hint: Select your age range.
+      type: select_one
+      options:
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55 and over
+      required: true
     - id: 2
-      name: reading_habits_survey_page1
-      label: reading_habits_survey_page2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reading_frequency
+      label: How Often Do You Read?
+      hint: Choose the option that best matches how often you read for pleasure or study.
+      type: select_one
+      options:
+      - Every day
+      - Several times a week
+      - Once a week
+      - A few times a month
+      - Rarely
+      - Never
+      required: true
     - id: 3
-      name: reading_habits_survey_page1
-      label: reading_habits_survey_page3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: time_per_week
+      label: Time Spent Reading per Week
+      hint: Estimate how many hours you spend reading each week.
+      type: select_one
+      options:
+      - Less than 1 hour
+      - 1-3 hours
+      - 4-6 hours
+      - 7-10 hours
+      - More than 10 hours
+      required: true
     - id: 4
-      name: reading_habits_survey_page1
-      label: reading_habits_survey_page4
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reading_format
+      label: Preferred Reading Format
+      hint: Select the format you use most often.
+      type: select_one
+      options:
+      - Print books
+      - E-books
+      - Audiobooks
+      - Web articles
+      - Newspapers and magazines
+      - A mix of formats
+      required: true
     - id: 5
-      name: reading_habits_survey_page4
-      label: reading_habits_survey_page5
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: material_type
+      label: What Do You Read Most Often?
+      hint: Choose the type of material you read most frequently.
+      type: select_one
+      options:
+      - Fiction books
+      - Non-fiction books
+      - News articles
+      - Academic or work material
+      - Magazines
+      - Blogs and online content
+      required: true
     - id: 6
-      name: reading_habits_survey_page5
-      label: reading_habits_survey_page6
-      hint: null
-      type: text
-      options: []
+      name: favorite_genre
+      label: Favorite Book Genre
+      hint: Select the genre you enjoy most.
+      type: select_one
+      options:
+      - Mystery and Thriller
+      - Science Fiction and Fantasy
+      - Romance
+      - Biography and Memoir
+      - History
+      - Science
+      - Self-help
+      - Other
       required: false
     - id: 7
-      name: reading_habits_survey_page6
-      label: reading_habits_survey_page7
-      hint: null
-      type: text
+      name: books_per_year
+      label: Books Read per Year
+      hint: Estimate how many books you finish in a typical year.
+      type: number
       options: []
       required: false
     - id: 8
-      name: reading_habits_survey_page7
-      label: reading_habits_survey_page8
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reading_purpose
+      label: Main Reason You Read
+      hint: Select the main reason reading is part of your life.
+      type: select_one
+      options:
+      - Entertainment
+      - Learning and self-improvement
+      - Work or school requirements
+      - Relaxation and stress relief
+      - Staying informed
+      required: true
     - id: 9
-      name: reading_habits_survey_page8
-      label: reading_habits_survey_page9
-      hint: null
-      type: text
-      options: []
+      name: reading_time_of_day
+      label: When Do You Usually Read?
+      hint: Select the time of day you most often read.
+      type: select_one
+      options:
+      - Early morning
+      - During the day
+      - Evening
+      - Before bed
+      - No particular time
       required: false
     - id: 10
-      name: reading_habits_survey_page9
-      label: reading_habits_survey_page10
-      hint: null
-      type: text
-      options: []
+      name: reading_environment
+      label: Where Do You Usually Read?
+      hint: Select the place where you read most often.
+      type: select_one
+      options:
+      - At home
+      - During my commute
+      - At a library
+      - At a cafe
+      - At work
+      - Outside
       required: false
     - id: 11
-      name: reading_habits_survey_page10
-      label: reading_habits_survey_page11
-      hint: null
-      type: text
-      options: []
+      name: barriers_to_reading
+      label: What Stops You From Reading More?
+      hint: Select the biggest barrier to reading more, if any.
+      type: select_one
+      options:
+      - Not enough time
+      - High cost of books
+      - Hard to concentrate
+      - Not sure what to read
+      - Prefer other activities
+      - No barriers
       required: false
     - id: 12
-      name: reading_habits_survey_page11
-      label: reading_habits_survey_page12
-      hint: null
-      type: text
-      options: []
+      name: motivation_to_read
+      label: What Encourages You to Read?
+      hint: Select what most encourages you to pick up a book.
+      type: select_one
+      options:
+      - Book recommendations from friends
+      - Online reviews
+      - Book clubs
+      - Library availability
+      - Bestseller lists
+      - Discounts and sales
       required: false
     - id: 13
-      name: reading_habits_survey_page12
-      label: reading_habits_survey_page13
-      hint: null
-      type: text
-      options: []
+      name: library_usage
+      label: Do You Use a Library?
+      hint: Select how often you use a public or school library.
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - Occasionally
+      - Rarely
+      - Never
       required: false
     - id: 14
-      name: reading_habits_survey_page13
-      label: reading_habits_survey_page14
-      hint: null
-      type: text
-      options: []
+      name: re_read_books
+      label: Do You Re-Read Books?
+      hint: Select how often you re-read a book you have already finished.
+      type: select_one
+      options:
+      - Often
+      - Sometimes
+      - Rarely
+      - Never
       required: false
     - id: 15
-      name: reading_habits_survey_page14
-      label: reading_habits_survey_page15
-      hint: null
-      type: text
-      options: []
+      name: borrow_vs_buy
+      label: Borrow or Buy?
+      hint: Select which you do more often.
+      type: select_one
+      options:
+      - Mostly borrow
+      - Mostly buy
+      - About the same
       required: false
     - id: 16
-      name: reading_habits_survey_page15
-      label: reading_habits_survey_page16
-      hint: null
-      type: text
-      options: []
+      name: reading_multi_task
+      label: Do You Read While Doing Other Things?
+      hint: Select whether you combine reading with another activity, such as listening while commuting.
+      type: select_one
+      options:
+      - Yes, often
+      - Yes, sometimes
+      - 'No'
       required: false
     - id: 17
-      name: reading_habits_survey_page16
-      label: reading_habits_survey_page17
-      hint: null
-      type: text
-      options: []
+      name: digital_reading_tools
+      label: Digital Reading Tools
+      hint: Select the digital tools you use for reading, if any.
+      type: select_multiple
+      options:
+      - E-reader device
+      - Tablet
+      - Smartphone
+      - Computer
+      - None
       required: false
     - id: 18
-      name: reading_habits_survey_page17
-      label: reading_habits_survey_page18
-      hint: null
-      type: text
-      options: []
+      name: newsletter_follow
+      label: Do You Follow Book Recommendations Online?
+      hint: Select whether you follow book blogs, newsletters, or reading accounts.
+      type: select_one
+      options:
+      - Yes, regularly
+      - Yes, sometimes
+      - 'No'
       required: false
     - id: 19
-      name: reading_habits_survey_page18
-      label: reading_habits_survey_page19
-      hint: null
-      type: text
-      options: []
+      name: reading_habit_change
+      label: Has Your Reading Changed in the Last Year?
+      hint: Select how your reading habits have changed over the past year.
+      type: select_one
+      options:
+      - I read more than before
+      - I read less than before
+      - About the same
+      - I stopped reading
       required: false
     - id: 20
-      name: reading_habits_survey_page19
-      label: reading_habits_survey_page20
-      hint: null
-      type: text
-      options: []
+      name: group_reading
+      label: Do You Take Part in Group Reading?
+      hint: Select whether you join book clubs or group reading activities.
+      type: select_one
+      options:
+      - Yes, regularly
+      - Yes, occasionally
+      - 'No'
       required: false
     - id: 21
-      name: reading_habits_survey_page20
-      label: reading_habits_survey_page21
-      hint: null
-      type: text
-      options: []
+      name: finished_books_last_year
+      label: Books Started vs. Finished
+      hint: Select which best describes how you handle books.
+      type: select_one
+      options:
+      - I finish almost everything I start
+      - I leave many books unfinished
+      - I re-read my favorites
+      - I rarely finish a book
       required: false
     - id: 22
-      name: reading_habits_survey_page21
-      label: reading_habits_survey_page22
-      hint: null
-      type: text
-      options: []
+      name: reading_importance
+      label: How Important Is Reading to You?
+      hint: Rate how important reading is in your life.
+      type: select_one
+      options:
+      - Very important
+      - Somewhat important
+      - Not very important
+      - Not important at all
       required: false
     - id: 23
-      name: reading_habits_survey_page22
-      label: reading_habits_survey_page23
-      hint: null
+      name: current_book
+      label: What Are You Currently Reading?
+      hint: If you are reading something now, tell us the title.
       type: text
       options: []
       required: false
     - id: 24
-      name: reading_habits_survey_page23
-      label: reading_habits_survey_page24
-      hint: null
+      name: reading_goals
+      label: Reading Goals
+      hint: Tell us about any reading goals you have, such as a yearly book target.
       type: text
       options: []
       required: false
     - id: 25
-      name: reading_habits_survey_page24
-      label: reading_habits_survey_page25
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space for any other thoughts about your reading habits.
       type: text
       options: []
       required: false

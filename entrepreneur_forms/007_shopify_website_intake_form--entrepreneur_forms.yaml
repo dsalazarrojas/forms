@@ -1,184 +1,190 @@
 inputSchema:
   type: object
   properties:
-    title: shopify_website_intake_form
+    title: Shopify Website Intake Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Info
-      hint: null
-      type: text
+      name: introduction
+      label: About This Intake
+      hint: Use this form to tell us about your business and the Shopify website you want. Answer as completely as you can so we can scope the project and send you an accurate proposal.
+      type: note
       options: []
       required: false
     - id: 2
-      name: business_info
-      label: Business Info
-      hint: null
+      name: client_name
+      label: Your Name
+      hint: Enter your name and, if relevant, your role with the business.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: website_info
-      label: Website Info
-      hint: null
-      type: text
+      name: client_email
+      label: Email Address
+      hint: Enter the email where we should send the proposal and follow-up questions.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: product_info
-      label: Product Info
-      hint: null
+      name: client_phone
+      label: Phone Number
+      hint: Optional. Enter a phone number if you would prefer to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 5
-      name: shipping_info
-      label: Shipping Info
-      hint: null
+      name: business_name
+      label: Business Name
+      hint: Enter the name of the business the store belongs to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: payment_info
-      label: Payment Info
-      hint: null
+      name: current_website
+      label: Current Website
+      hint: Optional. Paste the URL of any existing website or store, even if it is on another platform.
       type: text
       options: []
       required: false
     - id: 7
-      name: business_entity_info
-      label: Business Entity Info
-      hint: null
-      type: text
-      options: []
+      name: business_type
+      label: Business Type
+      hint: Choose what kind of business this is.
+      type: select_one
+      options:
+      - Physical retail store
+      - Online only
+      - Both in-store and online
+      - Service business
+      - Other
       required: false
     - id: 8
-      name: shopify_domain
-      label: Shopify Domain
-      hint: null
+      name: business_description
+      label: Business Description
+      hint: Describe the business, what makes it different, and who your customers are.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: store_name
-      label: Store Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: shopify_status
+      label: Current Shopify Status
+      hint: Tell us where you are starting from so we plan the right steps.
+      type: select_one
+      options:
+      - I already have a Shopify store
+      - I am starting from scratch
+      - I have a store on another platform
+      - Not sure yet
+      required: true
     - id: 10
-      name: store_address
-      label: Store Address
-      hint: null
+      name: shopify_domain
+      label: Existing Shopify Domain
+      hint: Optional. If you already have a Shopify store, enter its domain, such as yourstore.myshopify.com.
       type: text
       options: []
       required: false
     - id: 11
-      name: business_type
-      label: Business Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: business_description
-      label: Business Description
-      hint: null
+      name: product_catalog
+      label: What You Sell
+      hint: Describe the products or services the store will sell.
       type: text
+      options: []
+      required: true
+    - id: 12
+      name: product_count
+      label: Approximate Product Count
+      hint: Enter about how many products the store will carry. Leave blank if you do not know yet.
+      type: number
       options: []
       required: false
     - id: 13
-      name: store_name
-      label: Store Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: pages_needed
+      label: Pages Needed
+      hint: Select the pages the store should include. Choose all that apply.
+      type: select_multiple
+      options:
+      - Home page
+      - Product pages
+      - About page
+      - Contact page
+      - Blog
+      - Policies pages
+      - Other
+      required: true
     - id: 14
-      name: business_name
-      label: Business Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: features_needed
+      label: Features Needed
+      hint: Select the features the store should support. Choose all that apply.
+      type: select_multiple
+      options:
+      - Product reviews
+      - Wishlist
+      - Search and product filtering
+      - Subscriptions or memberships
+      - Multilingual store
+      - Appointment or booking
+      - Discount and promotion codes
+      - Other
+      required: true
     - id: 15
-      name: store_domain
-      label: Store Domain
-      hint: null
-      type: text
-      options: []
+      name: integrations_needed
+      label: Tools and Integrations
+      hint: Optional. Select any tools the store should connect to.
+      type: select_multiple
+      options:
+      - Email marketing (such as Klaviyo or Mailchimp)
+      - Payment gateways
+      - Shipping carriers
+      - Accounting software
+      - Social media selling
+      - None planned
+      - Other
       required: false
     - id: 16
-      name: store_tag
-      label: Store Tag
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: shipping_info
+      label: Shipping Plans
+      hint: Optional. Note where you ship and roughly how you want shipping rates handled.
+      type: text
+      options: []
       required: false
     - id: 17
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: design_style
+      label: Design Style
+      hint: Optional. Describe the look and feel you want, such as colors, mood, and examples of stores you like.
+      type: text
       options: []
       required: false
     - id: 18
-      name: password
-      label: Password
-      hint: null
+      name: design_references
+      label: Example Sites
+      hint: Optional. Paste links to websites whose style or features you admire.
       type: text
       options: []
       required: false
     - id: 19
-      name: website_url
-      label: Website URL
-      hint: null
+      name: budget_range
+      label: Budget Range
+      hint: Optional. Enter the budget range you have in mind for the project.
       type: text
       options: []
       required: false
     - id: 20
-      name: store_address
-      label: Store Address
-      hint: null
-      type: text
+      name: target_timeline
+      label: Target Launch Date
+      hint: Optional. Enter the date you would like the store to be live.
+      type: date
       options: []
       required: false
     - id: 21
-      name: store_city
-      label: Store City
-      hint: null
+      name: referral_source
+      label: How Did You Find Us
+      hint: Optional. Tell us how you heard about our services.
       type: text
       options: []
       required: false
     - id: 22
-      name: store_province
-      label: Store Province
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: store_postal_code
-      label: Store Postal Code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: store_country
-      label: Store Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: store_phone
-      label: Store Phone
-      hint: null
+      name: additional_notes
+      label: Anything Else
+      hint: Optional. Add any other requirements or questions you have.
       type: text
       options: []
       required: false

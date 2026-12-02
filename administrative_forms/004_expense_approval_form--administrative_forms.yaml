@@ -1,81 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: expense_approval_form
+    title: Expense Approval Request Form
     pages:
     - id: 1
-      name: date_of_expense
-      label: date_of_expense
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 2
-      name: employee_name
-      label: employee_name
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name as the employee requesting approval.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: requester_email
+      label: Requester Email Address
+      hint: Enter the email where approval updates will be sent.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: expense_category
-      label: expense_category
-      hint: null
+      name: department
+      label: Department
+      hint: Select the department that will bear this expense.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Operations
+      - Finance
+      - Sales
+      - Marketing
+      - Engineering
+      - Other
+      required: true
     - id: 4
+      name: expense_date
+      label: Expense Date
+      hint: Select the date the expense was incurred.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: expense_category
+      label: Expense Category
+      hint: Choose the category that best describes this expense.
+      type: select_one
+      options:
+      - Travel
+      - Meals and Entertainment
+      - Office Supplies
+      - Training or Conference
+      - Equipment
+      - Other
+      required: true
+    - id: 6
       name: expense_amount
-      label: expense_amount
-      hint: null
+      label: Expense Amount
+      hint: Enter the total amount, for example 128.50.
       type: number
       options: []
+      required: true
+    - id: 7
+      name: payment_method
+      label: How Was This Expense Paid?
+      hint: Select how you paid for this expense.
+      type: select_one
+      options:
+      - Company Card
+      - Personal Card to be Reimbursed
+      - Cash
+      - Invoice to be Paid
       required: false
-    - id: 5
+    - id: 8
       name: expense_description
-      label: expense_description
-      hint: null
+      label: Description and Business Purpose
+      hint: Briefly describe what was purchased and the business reason, for example client dinner in Austin on June 4.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: receipt_reference
+      label: Receipt Reference
+      hint: Enter the receipt number or file reference so finance can match the receipt.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: approver_name
+      label: Approver Name
+      hint: Enter the manager or budget owner who should review this request.
       type: text
       options: []
       required: false
-    - id: 6
-      name: expense_date
-      label: expense_date
-      hint: null
-      type: date
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any context for the approver, for example policy exceptions or related project codes.
+      type: text
       options: []
       required: false
-    - id: 7
-      name: approver
-      label: approver
-      hint: null
+    - id: 12
+      name: approval_acknowledgment
+      label: Approval Acknowledgment
+      hint: Confirm that the information is accurate and you understand submission does not itself approve or pay the expense.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: approve_date
-      label: approve_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: approval_status
-      label: approval_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
+      - I confirm the information is accurate and understand this is a request for approval
+      required: true

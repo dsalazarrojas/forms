@@ -1,197 +1,210 @@
 inputSchema:
   type: object
   properties:
-    title: online-magazine-content-writer-interview-form
+    title: Online Magazine Writer Interview Application
     pages:
     - id: 1
       name: editor_name
-      label: editor-name
-      hint: null
+      label: Full Name
+      hint: Your name as it appears on your resume and published bylines.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: job_title
-      label: job-title
-      hint: null
+      label: Current Job Title
+      hint: What you do today, for example Staff Writer, Copywriter, Editor, or Student.
       type: text
       options: []
       required: false
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We use this to schedule your interview and send next steps. Check it regularly after applying.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_phone
-      label: contact-phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Only used if email does not reach you about scheduling.
       type: text
       options: []
       required: false
     - id: 5
       name: resume
-      label: resume
-      hint: null
+      label: Resume Link
+      hint: Paste a public link to your resume (Google Docs, Dropbox, or your personal site). Make sure sharing is turned on.
       type: text
       options: []
       required: false
     - id: 6
       name: sample_article
-      label: sample-article
-      hint: null
+      label: Writing Sample Link
+      hint: Link to one published article you are proud of. Choose a piece that shows the voice and depth you would bring to the magazine.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: writing_experience
-      label: writing-experience
-      hint: null
+      label: Writing Experience Summary
+      hint: In three or four sentences, summarize the formats, topics, and audiences you have written for, and highlight your strongest published work.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: availability
-      label: availability
-      hint: null
+      label: Work Arrangement Sought
+      hint: Pick the arrangement that fits you best right now.
       type: select_one
       options:
       - Full-time
       - Part-time
       - Freelance
-      required: false
+      required: true
     - id: 9
       name: preferred_location
-      label: preferred-location
-      hint: null
-      type: select_multiple
+      label: Work Location Preference
+      hint: Where would you prefer to work if the role is not fully remote?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Fully remote
+      - Hybrid
+      - On-site
       required: false
     - id: 10
       name: review_samples
-      label: review-samples
-      hint: null
-      type: select_multiple
+      label: Open To A Short Test Assignment?
+      hint: Our second round is a short writing test on a topic we assign. Answering yes does not commit you to an interview.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 11
       name: work_experience
-      label: work-experience
-      hint: null
+      label: Current Occupation
+      hint: One line on what you do now and for whom, for example in-house content lead at a software company or freelance journalist.
       type: text
       options: []
       required: false
     - id: 12
       name: education_background
-      label: education-background
-      hint: null
+      label: Education Background
+      hint: Degrees, institutions, and years, or any writing-related training and certificates. Self-taught writers are welcome here too.
       type: text
       options: []
       required: false
     - id: 13
       name: availability_frequency
-      label: availability-frequency
-      hint: null
-      type: select_multiple
+      label: How Often Could You Write For Us?
+      hint: Realistic steady output once you are up to speed.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Weekly or more often
+      - Every other week
+      - Monthly
+      - Occasionally, as my schedule allows
       required: false
     - id: 14
       name: work_status
-      label: work-status
-      hint: null
-      type: select_multiple
+      label: Current Employment Status
+      hint: Helps us understand your availability and whether we would be your primary or secondary commitment.
+      type: select_one
       options:
-      - Active
-      - Inactive
+      - Employed full-time elsewhere
+      - Employed part-time elsewhere
+      - Freelance or self-employed
+      - Student
+      - Currently between roles
       required: false
     - id: 15
       name: work_experience_years
-      label: work-experience-years
-      hint: null
+      label: Years Of Professional Writing Experience
+      hint: Whole years of paid or published writing work. Count from your first professional byline, not school assignments.
       type: number
       options: []
       required: false
     - id: 16
       name: education_level
-      label: education-level
-      hint: null
+      label: Highest Education Level
+      hint: Used only to get to know your background. Published work matters more to us than credentials.
       type: select_one
       options:
-      - High
-      - Low
+      - High school diploma or equivalent
+      - Some college
+      - Bachelor's degree
+      - Graduate degree
+      - Self-taught, no formal credential
       required: false
     - id: 17
       name: availability_notice
-      label: availability-notice
-      hint: null
-      type: select_multiple
+      label: Notice Before You Could Start
+      hint: How much warning would a new role or first assignment need?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - I could start immediately
+      - Within two weeks
+      - Within a month
+      - More than a month out
       required: false
     - id: 18
       name: preferred_communication_channel
-      label: preferred-communication-channel
-      hint: null
-      type: select_multiple
+      label: Preferred Interview Format
+      hint: How would you like to hold the interview itself?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Email Q&A
+      - Phone call
+      - Video call
+      - In person
       required: false
     - id: 19
       name: social_media_link
-      label: social-media-link
-      hint: null
+      label: Primary Social Profile
+      hint: Optional. The profile most relevant to your writing life, on any platform.
       type: text
       options: []
       required: false
     - id: 20
       name: portfolio_site
-      label: portfolio-site
-      hint: null
+      label: Portfolio Website
+      hint: Optional. A site collecting your best work, if you maintain one.
       type: text
       options: []
       required: false
     - id: 21
       name: twitter_handle
-      label: twitter-handle
-      hint: null
+      label: X (Twitter) Handle
+      hint: Optional. Include the @ symbol. Skip this if you do not use the platform professionally.
       type: text
       options: []
       required: false
     - id: 22
       name: youtube_channel
-      label: youtube-channel
-      hint: null
+      label: YouTube Channel
+      hint: Optional. Share this if you write scripts, video essays, or reported video pieces.
       type: text
       options: []
       required: false
     - id: 23
       name: linkedin_profile
-      label: linkedin-profile
-      hint: null
+      label: LinkedIn Profile URL
+      hint: Optional. A complete profile helps us verify your work history quickly.
       type: text
       options: []
       required: false
     - id: 24
       name: work_experience_description
-      label: work-experience-description
-      hint: null
+      label: Most Recent Role Description
+      hint: Two or three sentences on your latest role — employer, dates, and what you were responsible for day to day.
       type: text
       options: []
       required: false
     - id: 25
       name: work_experience_company
-      label: work-experience-company
-      hint: null
+      label: Most Recent Employer Or Client
+      hint: The organization from the role described above. Write Independent if you freelance.
       type: text
       options: []
       required: false

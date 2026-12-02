@@ -4,150 +4,110 @@ inputSchema:
     title: Fitness Program Selection Form
     pages:
     - id: 1
-      name: program_selection
-      label: program_selection
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: client_name
+      label: Client Name
+      hint: Enter the full name of the client the program is being selected for.
+      type: text
+      options: []
       required: true
     - id: 2
-      name: client_details
-      label: client_details
-      hint: null
-      type: text
+      name: client_email
+      label: Client Email
+      hint: Enter the client's email address so the coach can confirm the program details.
+      type: email
       options: []
       required: true
     - id: 3
-      name: trainer_selection
-      label: trainer_selection
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: gym_selection
-      label: gym_selection
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: review_notes
-      label: review_notes
-      hint: null
-      type: note
+      name: client_phone
+      label: Client Phone
+      hint: Enter the client's phone number, if the coach will contact them by phone.
+      type: text
       options: []
       required: false
+    - id: 4
+      name: fitness_goal
+      label: Fitness Goal
+      hint: Select the main goal the client wants this program to achieve.
+      type: select_one
+      options:
+      - Build Strength
+      - Lose Weight
+      - Improve Endurance
+      - General Fitness
+      - Rehab and Recovery
+      - Other
+      required: true
+    - id: 5
+      name: program_selection
+      label: Programs Interested In
+      hint: Select every program the client is interested in.
+      type: select_multiple
+      options:
+      - Weight Training
+      - Cardio
+      - Strength and Conditioning
+      - Yoga
+      - Cross Training
+      - Nutrition Coaching
+      - Other
+      required: true
     - id: 6
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
+      name: session_frequency
+      label: Session Frequency
+      hint: Select how often the client wants to train per week.
+      type: select_one
+      options:
+      - Once per Week
+      - Twice per Week
+      - Three Times per Week
+      - Four or More Times per Week
       required: true
     - id: 7
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: preferred_gym
+      label: Preferred Gym
+      hint: Enter the gym location the client prefers to train at, if applicable.
+      type: text
       options: []
       required: false
     - id: 8
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
+      name: start_date
+      label: Program Start Date
+      hint: Enter the date the client would like the program to begin.
+      type: date
       options: []
       required: true
     - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: review_status
-      label: review_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 12
-      name: review_date
-      label: review_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: review_time
-      label: review_time
-      hint: null
+      name: session_time
+      label: Preferred Session Time
+      hint: Enter the time of day the client prefers for sessions, if flexible.
       type: time
       options: []
       required: false
-    - id: 14
-      name: review_notes
-      label: review_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
+    - id: 10
       name: trainer_name
-      label: trainer_name
-      hint: null
+      label: Assigned Trainer
+      hint: Enter the name of the trainer assigned to this client.
       type: text
       options: []
       required: true
-    - id: 16
+    - id: 11
       name: trainer_email
-      label: trainer_email
-      hint: null
+      label: Trainer Email
+      hint: Enter the trainer's email address for program correspondence.
       type: email
       options: []
-      required: true
-    - id: 17
+      required: false
+    - id: 12
       name: trainer_phone
-      label: trainer_phone
-      hint: null
+      label: Trainer Phone
+      hint: Enter the trainer's phone number, if they contact clients by phone.
       type: text
       options: []
-      required: true
-    - id: 18
+      required: false
+    - id: 13
       name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: review_notes_2
-      label: review_notes_2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: review_notes_3
-      label: review_notes_3
-      hint: null
+      label: Notes
+      hint: Add any other details the coach should know, such as scheduling constraints or program adjustments.
       type: note
       options: []
       required: false

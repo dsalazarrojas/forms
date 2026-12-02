@@ -1,37 +1,30 @@
-# public_park_playground_equipment_inspection_form - Help Guide
+# Public Park Playground Equipment Inspection Form - Help Guide
 
 ## Purpose
-This form is designed to help park administrators and maintenance staff inspect and report on the condition of public park playground equipment. By filling out this form, you can identify potential hazards, assess equipment condition, and document any necessary maintenance or repairs.
+This form is for parks staff and inspectors to document routine safety inspections of public playground equipment. It is used by maintenance teams and park supervisors to record what was inspected and its condition. The form collects the park and inspector, inspection date, equipment type, overall condition, hazards found, corrective actions, and follow-up timing.
 
 ## How To Complete This Form
-
-1. Start by filling out the **Park Name** field, which should be the name of the park or playground being inspected.
-2. Enter the **Inspector Name**, which is your name and title (e.g., "John Doe, Park Inspector").
-3. Choose the **Inspection Date**, which should be the date of the inspection.
-4. For the **Equipment Condition** field, select all the options that apply to the current state of the equipment. These options are:
-	* Inspected: The equipment is in good condition and has no issues.
-	* Needs Minor Repair: The equipment has minor issues but is still safe to use.
-	* Needs Major Repair: The equipment has significant issues and requires immediate attention.
-	* Needs Replacement: The equipment is no longer usable and should be replaced.
-5. In the **Safety Risks Identified** field, select all the options that apply to the potential hazards present in the playground. These options are:
-	* No Risks: The playground is safe with no hazards present.
-	* Tripping Hazards: The playground has tripping hazards such as uneven surfaces or obstacles.
-	* Sharp Objects: The playground has sharp objects or surfaces that could cause injury.
-	* Uneven Surfaces: The playground has uneven or slippery surfaces that could cause falls.
-	* Other (Describe): If none of the above options apply, provide a brief description of the hazard.
-6. Finally, add any additional **Notes** about the inspection, such as recommendations for improvement or observations.
+1. Enter the park name, your name and role, and the inspection date.
+2. Select the equipment inspected and its overall condition.
+3. Check any safety hazards observed, describe corrective action needed, and add a follow-up date and notes.
 
 ## Field-by-Field Explanation
 
-* **Park Name**: The name of the park or playground being inspected.
-* **Inspector Name**: Your name and title (e.g., "John Doe, Park Inspector").
-* **Inspection Date**: The date of the inspection.
-* **Equipment Condition**: Select one or more of the options to describe the current condition of the playground equipment.
-* **Safety Risks Identified**: Select one or more of the options to describe potential safety hazards in the playground.
-* **Notes**: Additional comments or recommendations for improvement.
+* **Park Name** (park_name, text, required): Park or playground location being inspected.
+* **Inspector Name** (inspector_name, text, required): Your name and title so responsibility is clear.
+* **Inspection Date** (inspection_date, date, required): Date you performed the inspection.
+* **Equipment Inspected** (equipment_type, select_one, required): Swings, Slides, Climbing Structure, Spring Riders or Spinners, Multiple Equipment Types, or Other.
+* **Overall Equipment Condition** (equipment_condition, select_one, required): Good — Safe for use, Needs Minor Repair, Needs Major Repair — Restrict use, or Needs Replacement — Remove from service.
+* **Safety Hazards Identified** (safety_risks, select_multiple, optional): Tripping Hazards, Sharp Edges or Protrusions, Loose or Missing Hardware, Uneven or Damaged Surfacing, Other Hazard — Describe in notes, or No Hazards Found.
+* **Corrective Action Required** (corrective_action, text, optional): Immediate steps such as cordoning off equipment, ordering parts, or scheduling repair.
+* **Follow-Up Date** (follow_up_date, date, optional): When the equipment should be re-checked.
+* **Inspection Notes** (inspection_notes, text, optional): Observations, photos logged, or recommendations for improvement.
 
 ## Tips
 
-* Be thorough and accurate when completing the form to ensure that the playgrounds under your care are safe for the public to enjoy.
-* Take photos or make notes during the inspection to supplement the form and provide additional context.
-* Review and update this form regularly to ensure that the information collected is accurate and consistent.
+* Inspect surfacing and hardware as well as the main structure, and note photos taken during the visit.
+* If equipment is unsafe, restrict access immediately and notify your supervisor in addition to completing this form.
+
+## Before publishing
+
+This form documents an inspection; it does not certify compliance with playground safety standards such as CPSC or ASTM, nor does it replace qualified safety audits or manufacturer maintenance requirements. Confirm that equipment types and condition categories match what your parks team actually maintains, and that follow-up routing for major-repair or replacement findings goes to a responsible supervisor. Restrict access to inspection records per your municipal retention policy, and ensure inspectors have current training before relying on this form for safety decisions.

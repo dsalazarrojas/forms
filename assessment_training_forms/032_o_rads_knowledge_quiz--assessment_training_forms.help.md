@@ -1,85 +1,33 @@
-# o_rads_knowledge_quiz - Help Guide
+# O-RADS Knowledge Quiz — Help Guide
+
 ## Purpose
-The o_rads_knowledge_quiz form is designed to assess an individual's knowledge and understanding of RAD-related concepts. The form is divided into multiple sections, including training, definitions, clinical scenarios, and more.
+
+This quiz checks understanding of the Ovarian-Adnexal Reporting and Data System (O-RADS) — including what the abbreviation stands for, the purpose of the system, risk categories, ultrasound lexicon terms, and how management principles relate to categories — for medical students, radiology residents, sonographers, and other clinicians in a training setting. It collects participant identity, role and quiz date, six core knowledge questions, and optional confidence and comments so an instructor can identify where further teaching is needed.
 
 ## How To Complete This Form
-1. Select the correct answer for each question, based on your knowledge and understanding of the RAD-related concepts.
-2. Be sure to provide detailed explanations or notes for each question, where possible.
-3. Complete each section in order, from left to right.
+
+Read each question carefully and choose the single best answer unless the question says to select all that apply. Work from your own knowledge without searching unless your instructor has said the quiz is open-book. Enter your name, select the quiz date, answer every required question, then optionally rate your confidence and add questions for review.
 
 ## Field-by-Field Explanation
-- **o_rads_training** (Text)
-	* This section is designed to capture your overall training history and progress.
-	* Please provide a brief statement about your training experience and any notable RAD-related achievements.
-- **o_rads_definition** (Select One)
-	* This question is designed to test your knowledge of RAD-related definitions.
-	* Choose the correct answer from the options provided.
-- **o_rads_categories** (Select Multiple)
-	* This question is designed to test your understanding of RAD-related categories.
-	* Select all relevant categories that apply to your knowledge and experience.
-- **o_rads_abbreviations** (Text)
-	* This section is designed to capture any RAD-related abbreviations you are familiar with.
-	* Provide a list of abbreviations and their meanings.
-- **o_rads_terminology** (Text)
-	* This section is designed to capture any RAD-related terminology you are familiar with.
-	* Provide a list of terms and their meanings.
-- **o_rads_clinical_scenario** (Date)
-	* This question is designed to test your knowledge of RAD-related clinical scenarios.
-	* Enter the date of the scenario you are familiar with.
-- **o_rads_clinical_scenario_time** (Time)
-	* This question is designed to test your knowledge of RAD-related clinical scenario timing.
-	* Enter the time of the scenario you are familiar with.
-- **o_rads_knowledge_question** (Text)
-	* This section is designed to capture your knowledge of specific RAD-related questions.
-	* Provide a detailed answer to the question.
-- **o_rads_knowledge_question_answer** (Text)
-	* This section is designed to capture your answer to the RAD-related question.
-	* Provide a detailed answer to the question.
-- **o_rads_knowledge_question_answer_type** (Select One)
-	* This question is designed to test your understanding of the type of answer to the RAD-related question.
-	* Choose the correct answer type from the options provided.
-- **o_rads_knowledge_question_note** (Note)
-	* This section is designed to capture any additional notes or comments about the RAD-related question.
-	* Provide any relevant information that may be helpful for the form's evaluation.
-- **o_rads_knowledge_question_note_2** (Note)
-	* This section is designed to capture any additional notes or comments about the RAD-related question.
-	* Provide any relevant information that may be helpful for the form's evaluation.
-- **o_rads_education_training** (Text)
-	* This section is designed to capture your education and training history related to RAD.
-	* Provide a detailed statement about your education and training.
-- **o_rads_education_training_2** (Text)
-	* This section is designed to capture any additional education and training information related to RAD.
-	* Provide a detailed statement about your education and training.
-- **o_rads_education_training_3** (Text)
-	* This section is designed to capture any further education and training information related to RAD.
-	* Provide a detailed statement about your education and training.
-- **o_rads_education_training_4** (Text)
-	* This section is designed to capture any more education and training information related to RAD.
-	* Provide a detailed statement about your education and training.
-- **o_rads_education_training_5** (Text)
-	* This section is designed to capture any more education and training information related to RAD.
-	* Provide a detailed statement about your education and training.
-- **o_rads_education_training_6** (Text)
-	* This section is designed to capture any more education and training information related to RAD.
-	* Provide a detailed statement about your education and training.
-- **o_rads_education_training_7** (Text)
-	* This section is designed to capture any more education and training information related to RAD.
-	* Provide a detailed statement about your education and training.
-- **o_rads_education_training_8** (Text)
-	* This section is designed to capture any more education and training information related to RAD.
-	* Provide a detailed statement about your education and training.
-- **o_rads_education_training_9** (Text)
-	* This section is designed to capture any more education and training information related to RAD.
-	* Provide a detailed statement about your education and training.
-- **o_rads_education_training_10** (Text)
-	* This section is designed to capture any more education and training information related to RAD.
-	* Provide a detailed statement about your education and training.
-- **o_rads_education_training_11** (Text)
-	* This section is designed to capture any more education and training information related to RAD.
-	* Provide a detailed statement about your education and training.
-- **o_rads_education_training_12** (Text)
-	* This section is designed to capture any more education and training information related to RAD.
-	* Provide a detailed statement about your education and training.
-- **o_rads_review** (Text)
-	* This section is designed to capture any additional information related to RAD.
-	* Provide a detailed statement about your experience and knowledge.
+
+* **Participant Name** (`participant_name`, `text`, required): Full name for the training record.
+* **Participant Email** (`participant_email`, `email`, optional): Address where results can be sent if returned by email.
+* **Role or Training Level** (`role`, `select_one`, optional): Your current training or professional role.
+* **Quiz Date** (`quiz_date`, `date`, required): Date you took the quiz.
+* **What does O-RADS stand for?** (`what_does_o_rads_stand_for`, `select_one`, required): Tests recall that O-RADS is the Ovarian-Adnexal Reporting and Data System.
+* **What is the primary purpose of O-RADS?** (`o_rads_purpose`, `select_one`, required): Checks understanding that the system standardizes description and risk stratification of ovarian and adnexal lesions.
+* **Which O-RADS categories indicate higher suspicion? Select all that apply** (`o_rads_categories`, `select_multiple`, required): Assesses that categories 4 and 5 reflect higher suspicion than categories 2 and 3.
+* **Which terms are part of the O-RADS ultrasound lexicon? Select all that apply** (`lexicon_question`, `select_multiple`, required): Tests recognition of lexicon terms such as simple cyst, dermoid features, and solid lesion descriptors.
+* **How does management generally change as the O-RADS category increases?** (`management_principle`, `select_one`, required): Checks the principle that higher categories generally lead to more urgent or specialized follow-up and referral per local protocol.
+* **A 34-year-old patient has a 3 cm simple cyst with no solid components on ultrasound. Which approach aligns with O-RADS guidance?** (`clinical_scenario`, `select_one`, required): Applies a low-risk vignette to the expected conservative documentation and management consistent with O-RADS 2 and local protocol.
+* **How confident are you in your O-RADS knowledge?** (`confidence_level`, `select_one`, optional): Helps the instructor distinguish guessing from understanding.
+* **Comments or Questions About O-RADS** (`comments`, `text`, optional): Concepts to review in the next teaching session.
+
+## Before publishing
+
+This is an educational knowledge check and not a clinical decision tool — do not present a quiz result as proof of competence to report or manage real patients, and require supervised clinical training and your institution's current O-RADS guidance for any patient care decisions. Verify every answer option against the current ACR O-RADS publication you teach from before assigning the quiz, and store the answer key separately so learners do not submit after seeing solutions. Because the form collects learner information, use only the minimum contact details you need, limit access to the teaching team, and include a clear statement in your course materials that a higher O-RADS category does not by itself establish a diagnosis or require a specific intervention without clinical correlation.
+
+## Tips
+
+* Pair this quiz with case-based image review so learners can connect category definitions to actual lexicon descriptors.
+* Keep the confidence question optional so learners can report uncertainty without it affecting their score.

@@ -1,35 +1,40 @@
-# drama festival registration form - Help Guide
+# Drama Festival Registration Form - Help Guide
 ## Purpose
-The drama festival registration form is used for registering participants and their productions in the festival.
+This form registers performers and their productions for the annual drama festival. It is filled out by solo performers, theatre groups, and production companies that want to be scheduled to perform. It collects the main contact's details, the production they are entering, and optional scheduling preferences so the festival team can build the performance program.
 
 ## How To Complete This Form
-1. Please fill out the form with your personal details such as first name, last name, and contact email/phone number.
-2. Provide production details such as production name, production type, and scheduling request.
-3. If you are a group, provide group details such as group name, group size, and group contact information.
-4. Fill out any other relevant fields as necessary.
+
+To complete this form, follow the steps below:
+
+1. Choose whether you are registering as an individual or a group.
+2. Enter the main contact's first and last name.
+3. Provide a contact email address and, optionally, a phone number.
+4. Enter the title of the production you will perform.
+5. Select the production type (Play, Musical, Improvisation, Monologue, or Other).
+6. Add the director, scriptwriter, and production company if they apply.
+7. Optionally, share a preferred location, date, and time for your performance.
+8. Add any scheduling requests or technical needs in the notes.
+9. If you registered as a group, provide the group name, size, and a group contact person.
 
 ## Field-by-Field Explanation
 
-* **First name** (`individual_details_1`, text, required): Enter your first name.
-* **Last name** (`individual_details_2`, text, required): Enter your last name.
-* **Contact email** (`contact_email`, email, required): Enter your contact email.
-* **Contact phone** (`contact_phone`, text, optional): Enter your contact phone number.
-* **Individual or group** (`individual_details_2`, select_one, optional): Choose between "Individual" or "Group".
-* **Event details** (`event_details`, text, optional): Enter your event name and any other relevant event details.
-* **Event name** (`event_details_1`, text, optional): Enter your event name.
-* **Scheduling request** (`event_details_2`, text, optional): Enter your scheduling request.
-* **Production details** (`production_details`, text, optional): Enter your production details.
-* **Director** (`production_details_2`, text, optional): Enter your director's name.
-* **Scriptwriter** (`production_details_3`, text, optional): Enter your scriptwriter's name.
-* **Production company** (`production_details_4`, text, optional): Enter your production company.
-* **Location** (`production_details_5`, text, optional): Enter your production location.
-* **Group name** (`group_details_1`, text, optional): Enter your group name.
-* **Group size** (`group_details_2`, text, optional): Enter your group size.
-* **Group contact** (`group_details_3`, text, optional): Enter your group contact information.
-* **Group type** (`group_details_4`, text, optional): Enter your group type.
-* **Scheduling request group** (`group_details_5`, text, optional): Enter your scheduling request group.
+* **Registration Type**: Choose whether you are registering as a solo performer or as a group or company.
+* **First Name**: The first name of the main contact for the entry.
+* **Last Name**: The last name of the main contact for the entry.
+* **Contact Email**: The address where we will send your confirmation and schedule details.
+* **Contact Phone**: An optional number the festival team can call about your entry.
+* **Production Title**: The title of the piece you will perform.
+* **Production Type**: The kind of performance you are entering (Play, Musical, Improvisation, Monologue, or Other).
+* **Director Name**: The name of the director, if your production has one.
+* **Scriptwriter**: Who wrote the script, if applicable.
+* **Production Company**: Your company or group name if it differs from your personal name.
+* **Preferred Location**: The venue or stage you would prefer to perform at.
+* **Preferred Date**: A preferred performance date during the festival.
+* **Preferred Time**: A preferred performance time.
+* **Scheduling Requests**: Scheduling conflicts, technical needs, or other notes for the festival team.
+* **Group Name**: For group entries, the name your group performs under.
+* **Group Size**: For group entries, the number of performers in the group.
+* **Group Contact**: For group entries, a contact person other than the main contact email.
 
-## Tips
-* If you are a group, make sure to fill out the group details fields correctly.
-* If you are an individual, make sure to fill out the individual details fields correctly.
-* Double-check your information for accuracy before submitting the form.
+## Before publishing
+Before making this form live, confirm that the registration deadline and festival dates are correct so entrants do not sign up for a closed window. Decide whether entries are juried, first-come, first-served, or scheduled by the festival team, and say so on the form so participants know what to expect. If you plan to photograph or record performances for promotional use, add a media consent line for participants to agree to. Review your privacy policy so entrants understand how their contact details are stored and who can see them.

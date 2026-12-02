@@ -1,43 +1,42 @@
-The form is for declaring the presence of a prophet or a person in a specific event or location. It seems to be a form used by authorities or officials to track and record the attendance and activities of individuals at specific events or locations. The form is likely used in a security or administrative context.
+# Declaration of Presence — Help Guide
 
-</thinking>
-
-# declaration_of_presence_form - Help Guide
 ## Purpose
-The "declaration_of_presence_form" is used to declare the presence of a person at a specific event or location. This form is completed by the individual in attendance to provide information about their visit, including details about their mode of transportation, location, and purpose of visit.
+
+This form creates a dated record that a person was present at a specific location or event, along with how they traveled there and why. It is completed by the attendee — an employee, student, contractor, or visitor — and reviewed by the organization hosting or overseeing that location. It collects your identity and contact details, the date, arrival time and length of the visit, the location(s) involved, your mode of transport, and the purpose of the visit.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your name, email, and phone number in the corresponding fields.
-2. Enter the date and time of your visit.
-3. Select the mode of transportation you used to get to the location (e.g., Walk, Drive, Bike, Other).
-4. If you used a different mode of transportation, provide additional details about it in the "Mode of transport other" field.
-5. Choose the location(s) you visited from the provided options or enter a custom location in the "Other location" field.
-6. Select the purpose of your visit from the provided options or enter a custom purpose in the "Other purpose of visit" field.
-7. Sign the form with your signature to confirm your presence.
+1. Enter your full legal name, email address, and (optionally) a phone number.
+2. Enter the date you were present and your approximate arrival time; add the duration in minutes if you know it.
+3. Select how you traveled to the location. If you choose Other, describe your transport in one line.
+4. Select every location where your presence is being declared. If it is not listed, choose Other and name the building, room, or venue.
+5. Choose the main purpose of your visit, or describe it under Other Purpose of Visit.
+6. Read the declaration statement and submit.
 
 ## Field-by-Field Explanation
 
-* **Name** (`name`, `text`, required): Enter your full name.
-* **Email** (`email`, `email`, required): Enter your email address.
-* **Phone** (`phone`, `text`, required): Enter your phone number.
-* **Date of Visit** (`date_of_visit`, `date`, required): Enter the date of your visit.
-* **Time of Visit** (`time_of_visit`, `time`, required): Enter the time of your visit.
-* **Mode of Transport** (`mode_of_transport`, `select_one`, required): Choose the mode of transportation you used to get to the location (e.g., Walk, Drive, Bike, Other).
-*   *Mode of Transport Other* (`mode_of_transport_other`, `text`, required): If you selected "Other" as your mode of transport, enter additional details about it.
-*   *Mode of Transport Other Detail* (`mode_of_transport_other_detail`, `text`, required): If you need to provide further details about your mode of transportation.
-*   *Location* (`location`, `select_multiple`, required): Choose the location(s) you visited from the provided options or enter a custom location in the "Other location" field.
-*   *Other Location* (`location_other`, `text`, required): If you selected "Other" as a location, enter additional details about it.
-*   *Other Location Detail* (`location_other_location`, `text`, required): If you need to provide further details about your other locations.
-*   *Purpose of Visit* (`purpose_of_visit`, `select_one`, required): Choose the purpose of your visit from the provided options or enter a custom purpose in the "Other purpose of visit" field.
-*   *Purpose of Visit Other* (`purpose_of_visit_other`, `text`, required): If you selected "Other" as a purpose of visit, enter additional details about it.
-*   *Purpose of Visit Other Detail* (`purpose_of_visit_other_detail`, `text`, required): If you need to provide further details about your purpose of visit.
-*   *Signature* (`signature`, `note`, required): Sign the form with your signature to confirm your presence.
-*   *Signature 2* (`signature_2`, `note`, required): Second signature of the person who accompanied you or was with you. 
+* **Full Legal Name** (`full_name`, `text`, required): Your name as it should appear on the attendance record.
+* **Email Address** (`email`, `email`, required): Where your declaration copy and any follow-up questions are sent.
+* **Phone Number** (`phone`, `text`, optional): Only needed if the organizer may have to reach you quickly about this visit.
+* **Date of Visit** (`date_of_visit`, `date`, required): The calendar date you were present.
+* **Arrival Time** (`time_of_visit`, `time`, required): Your approximate arrival time; estimates are fine.
+* **Duration of Visit (Minutes)** (`duration_of_visit`, `number`, optional): How long you stayed, in whole minutes.
+* **Mode of Transport** (`mode_of_transport`, `select_one`, optional): Walk, Drive, Bicycle, Public Transit, or Other.
+* **Other Mode of Transport** (`mode_of_transport_other`, `text`, optional): A short description if you selected Other (e.g., rideshare, motorcycle).
+* **Location(s) Visited** (`location`, `select_multiple`, required): Every area or venue covered by this declaration — select all that apply.
+* **Other Location** (`location_other`, `text`, optional): The specific building, room, or venue if you selected Other.
+* **Purpose of Visit** (`purpose_of_visit`, `select_one`, required): Meeting, Training, Event, Site Visit, or Other.
+* **Other Purpose of Visit** (`purpose_of_visit_other`, `text`, optional): A brief statement of the reason for your visit if you selected Other.
+* **Declaration** (`declaration_statement`, `note`): A reminder that submitting the form declares the details above are true.
 
 # Tips
 
-* Make sure to fill in all required fields before submitting the form.
-* If you're unsure about any field, try to provide as much detail as possible to ensure accuracy.
-* Double-check your entries for any errors before submitting the form.
+* Submit one declaration per visit — do not combine several dates or locations into a single submission unless they share the same visit details.
+* If you are unsure of exact times, give your best estimate rather than leaving the field blank.
+
+## Before Publishing
+
+* This form captures a typed submission, not a handwritten signature. If your process legally requires a signed attestation, pair it with an in-person sign-in sheet or an e-signature step before relying on it.
+* Replace the default Location(s) Visited options with your actual site names before launch — the shipped list only covers common cases.
+* Submissions contain personal movement data. Restrict who can review them and set a retention period consistent with your privacy policy.
+* A submitted declaration is a self-reported attendance record. It is not identity verification or certified proof of attendance, so do not present it as either.

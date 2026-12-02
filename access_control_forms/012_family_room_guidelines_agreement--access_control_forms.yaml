@@ -1,5 +1,5 @@
 # AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
+# Not affiliated with, endorsed by, derived from any form platform
 # This form was created by AI using only public survey topic metadata
 # (title + industry/category) as inspiration. It is an original adaptation
 # and does not copy, extract, or use proprietary content from Jotform,
@@ -15,81 +15,76 @@ inputSchema:
     title: Family Room Guidelines Agreement
     pages:
     - id: 1
-      name: visitor_form
-      label: Visitor
-      hint: null
+      name: visitor_name
+      label: Visitor Name
+      hint: Full name of the person or family using the room.
       type: text
       options: []
       required: true
     - id: 2
-      name: shared_spaces
-      label: Shared Spaces
-      hint: null
+      name: purpose_of_visit
+      label: Purpose of Visit
+      hint: Why the family room is being used today, such as a meeting, event, or quiet break.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: acknowledgments
-      label: Acknowledgments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: date_visited
-      label: Date Visited
-      hint: null
+      name: date_of_visit
+      label: Date of Visit
+      hint: The date the room is being used.
       type: date
+      options: []
+      required: true
+    - id: 4
+      name: time_of_visit
+      label: Time of Visit
+      hint: The time the visit begins.
+      type: time
       options: []
       required: true
     - id: 5
-      name: time_visited
-      label: Time Visited
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 6
-      name: purpose_visited
-      label: Purpose Visited
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: signed_below
-      label: Signed Below
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: visitor_agreement
-      label: Visitor Agreement
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
+      name: shared_spaces_usage
+      label: Shared Spaces Usage
+      hint: How the family and other guests will share the room's common spaces.
       type: text
       options: []
       required: false
-    - id: 10
+    - id: 6
+      name: guidelines_acknowledgement
+      label: Guidelines Acknowledgement
+      hint: Confirm you have read and agree to follow the room's posted guidelines.
+      type: select_one
+      options:
+      - I have read and agree to the guidelines
+      - I have read but have questions
+      required: true
+    - id: 7
+      name: damages_acknowledgement
+      label: Damages Acknowledgement
+      hint: Confirm you understand that damage to the room or its furnishings should be reported before you leave.
+      type: select_one
+      options:
+      - I understand and agree
+      - I do not agree
+      required: true
+    - id: 8
+      name: signature
+      label: Signature
+      hint: Sign to confirm this agreement.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: date_signed
       label: Date Signed
-      hint: null
+      hint: The date the agreement is signed.
       type: date
       options: []
       required: true
-    - id: 11
-      name: time_signed
-      label: Time Signed
-      hint: null
-      type: time
+    - id: 10
+      name: comments
+      label: Comments
+      hint: Any questions, notes, or special needs for staff.
+      type: text
       options: []
-      required: true
+      required: false

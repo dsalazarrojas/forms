@@ -1,191 +1,130 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: youth-entrepreneurship-event-registration
+    title: Youth Entrepreneurship Event Registration Form
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Info
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Full name of the young person attending
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
+      name: participant_age
+      label: Participant Age
+      hint: Age on the event date
+      type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: address
-      label: Address
-      hint: null
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: Required if the participant is under 18
       type: text
       options: []
       required: false
     - id: 4
-      name: payment_info
-      label: Payment Info
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Best email for event updates and confirmation
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: event_info
-      label: Event Info
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Mobile number for day-of-event contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: business_details
-      label: Business Details
-      hint: null
+      name: city
+      label: City
+      hint: City where you live or study
       type: text
       options: []
       required: false
     - id: 7
-      name: business_owner
-      label: Business Owner
-      hint: null
+      name: school_organisation
+      label: School or Organisation
+      hint: School, university, or youth group you represent, if any
       type: text
       options: []
       required: false
     - id: 8
-      name: business_address
-      label: Business Address
-      hint: null
+      name: business_idea
+      label: Business Idea or Interest
+      hint: Briefly describe your business idea or what you hope to learn
       type: text
       options: []
       required: false
     - id: 9
-      name: business_phone
-      label: Business Phone
-      hint: null
-      type: text
-      options: []
+      name: experience_level
+      label: Entrepreneurship Experience
+      hint: Select the option that best describes you
+      type: select_one
+      options:
+      - Just curious — no business yet
+      - Have an idea I am exploring
+      - Already running a small business or side project
+      - Have competed or exhibited before
       required: false
     - id: 10
-      name: business_email
-      label: Business Email
-      hint: null
+      name: dietary_requirements
+      label: Dietary or Accessibility Requirements
+      hint: Allergies, dietary needs, or accommodations we should know about
       type: text
       options: []
       required: false
     - id: 11
-      name: participant_acceptance
-      label: Participant Acceptance
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone we can contact on the event day
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: participant_contract
-      label: Participant Contract
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for your emergency contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: participant_disagreement
-      label: Participant Disagreement
-      hint: null
-      type: text
-      options: []
+      name: how_heard
+      label: How Did You Hear About This Event?
+      hint: Select where you learned about the event
+      type: select_one
+      options:
+      - School or teacher
+      - Social media
+      - Friend or family
+      - Community organisation
+      - Other
       required: false
     - id: 14
-      name: participant_cancellation
-      label: Participant Cancellation
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: photo_consent
+      label: Photo and Media Consent
+      hint: May we use event photos that include you for promotion?
+      type: select_one
+      options:
+      - Yes, I give consent
+      - No, please do not include me
+      required: true
     - id: 15
-      name: participant_questions
-      label: Participant Questions
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: agreement
+      label: Agreement to Event Terms
+      hint: Confirm you have read and agree to the event terms and code of conduct
+      type: select_one
+      options:
+      - I agree to the event terms and code of consent
+      - I do not agree
+      required: true
     - id: 16
-      name: event_requirements
-      label: Event Requirements
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: event_coordinators
-      label: Event Coordinators
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: event_participants
-      label: Event Participants
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: event_terms
-      label: Event Terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: event_disclaimer
-      label: Event Disclaimer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: event_organizer
-      label: Event Organizer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: business_owner_relationship
-      label: Business Owner Relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_status
-      label: Participant Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: participant_comments
-      label: Participant Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: Notes
-      hint: null
+      name: additional_notes
+      label: Additional Notes or Questions
+      hint: Anything else you would like to ask the organisers
       type: text
       options: []
       required: false

@@ -1,157 +1,98 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: employee_injury_report_form
+    title: Employee Injury Report Form
     pages:
     - id: 1
-      name: employee_injury_report_form_page_1
-      label: Employee Injuries
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: employee_injury_report_form_page_2
-      label: Report Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: employee_injury_report_form_page_3
-      label: Report Details
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Full name of the injured employee.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: report_date
+      label: Report Date
+      hint: Date this report is being filed.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: incident_date
+      label: Incident Date
+      hint: When the injury occurred.
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: employee_injury_report_form_page_4
-      label: Report Time
-      hint: null
+      name: incident_time
+      label: Incident Time
+      hint: Approximate time of the incident.
       type: time
       options: []
       required: false
     - id: 5
-      name: employee_injury_report_form_page_5
-      label: Report Date
-      hint: null
-      type: date
+      name: incident_location
+      label: Incident Location
+      hint: Where the injury occurred — building, floor, or work area.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: employee_injury_report_form_page_6
-      label: Employee
-      hint: null
+      name: injury_description
+      label: Description of Injury and How It Occurred
+      hint: What happened, what the employee was doing, and the nature of the injury.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: injury_type
+      label: Injury Type
+      hint: Select the category that best describes the injury.
+      type: select_one
+      options:
+      - Cut / Laceration
+      - Sprain / Strain
+      - Bruise / Contusion
+      - Fracture
+      - Burn
+      - Repetitive Strain
+      - Other
+      required: true
+    - id: 8
+      name: body_part
+      label: Body Part Affected
+      hint: E.g., left hand, right knee, lower back.
       type: text
       options: []
       required: false
-    - id: 7
-      name: employee_injury_report_form_page_7
-      label: Incident Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: employee_injury_report_form_page_8
-      label: Incident Time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 9
-      name: employee_injury_report_form_page_9
-      label: Incident Location
-      hint: null
+      name: witness
+      label: Witness Name
+      hint: Anyone who saw the incident; write None if there were no witnesses.
       type: text
       options: []
       required: false
     - id: 10
-      name: employee_injury_report_form_page_10
-      label: Witness
-      hint: null
+      name: medical_attention
+      label: Medical Attention Provided
+      hint: Describe first aid or medical care given, or write None.
       type: text
       options: []
       required: false
     - id: 11
-      name: employee_injury_report_form_page_11
-      label: Description
-      hint: null
+      name: reported_by
+      label: Reported By
+      hint: Name of the person completing this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: employee_injury_report_form_page_12
-      label: Injury Type
-      hint: null
+      name: supervisor_notified
+      label: Supervisor Notified?
+      hint: Has the supervisor been informed of this incident?
       type: select_one
       options:
-      - options1
-      - options2
-      - options3
-      - options4
-      - options5
-      - options6
-      - options7
-      - options8
-      - options9
-      - options10
-      - options11
-      - options12
-      - options13
-      - options14
-      - options15
-      - options16
-      - options17
-      - options18
-      - options19
-      - options20
-      - options21
-      - options22
-      - options23
-      - options24
-      - options25
-      - options26
-      - options27
-      - options28
-      - options29
-      - options30
-      - options31
-      - options32
-      - options33
-      - options34
-      - options35
-      - options36
-      - options37
-      - options38
-      - options39
-      - options40
-      - options41
-      - options42
-      - options43
-      - options44
-      - options45
-      - options46
-      - options47
-      - options48
-      - options49
-      - options50
-      required: false
-    - id: 13
-      name: employee_injury_report_form_page_13
-      label: Medical Report
-      hint: null
-      type: text
-      options: []
-      required: false
+      - 'Yes'
+      - No — Will Notify Immediately
+      required: true

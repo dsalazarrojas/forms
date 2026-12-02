@@ -1,31 +1,35 @@
-# retention_strategy_report_form - Help Guide
+# Customer Retention Strategy Report - Help Guide
+
 ## Purpose
-This form is used to collect information about customer retention strategies and related metrics. It is designed to help analyze and improve customer retention, satisfaction, and overall business performance.
+This report captures how one customer segment is being retained: the strategy in place, the tactics running, satisfaction and typical lifespan figures, whether churn is a problem, and what will be done next. It is prepared by account managers or customer success leads, one report per segment, on a monthly or quarterly cadence. Leadership reads these reports side by side to compare segment health and decide where retention budget goes next.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form carefully and answer each question truthfully.
-2. Select the customer segment that best describes your current customer base.
-3. Choose the customer retention strategy that you believe is most effective.
-4. Indicate the customer satisfaction level and retention period.
-5. Provide reasons for customer churn (if applicable).
-6. Select the preferred customer interaction method (phone, email, or in-person).
-7. Add any additional comments or notes about customer interactions.
-8. Enter the name and date of the person submitting the report.
+1. Pick the segment the report covers and describe your retention approach for it.
+2. Select the tactics currently running and rate how effective the overall strategy is.
+3. Enter the segment's average satisfaction score (1-10) and its typical customer lifespan, with context if lifespan is shifting.
+4. Say whether churn is a significant issue and, if so, select the reasons reported; then list planned actions and sign off with your name and date.
 
 ## Field-by-Field Explanation
-* **Customer Segment** (`Customer Segment`, select_one, **required**): Select the customer segment that best describes your current customer base. This could be 'Yes' or 'No'.
-* **Customer Segment Options** (`Customer Segment Options`, select_multiple, **required**): Select all options that apply to your customer segment.
-* **Customer Retention Strategy** (`Customer Retention Strategy`, text, **required**): Describe the customer retention strategy you believe is most effective.
-* **Customer Satisfaction** (`Customer Satisfaction`, number, **required**): Enter a number between 1 and 10 to indicate the level of customer satisfaction.
-* **Retention Period** (`Retention Period`, select_one, **required**): Select the retention period that best describes the time customers stay with your business. This could be 'Less than 1 month', '1-3 months', '3-6 months', or 'More than 6 months'.
-* **Reasons for Churn** (`Reasons for Churn`, select_one, **required**): Select 'Yes' if customer churn is a significant issue, 'No' otherwise.
-* **Reasons For Churn Options** (`Reasons For Churn Options`, select_multiple, **required**): Select all options that apply for reasons for customer churn.
-* **Retention Strategy** (`Retention Strategy`, select_one, **required**): Select 'Good' or 'Fair' for the overall retention strategy.
-* **Retention Strategy Options** (`Retention Strategy Options`, select_multiple, **required**): Select all options for retention strategy.
-* **Customer Interaction** (`Customer Interaction`, select_one, **required**): Choose the preferred customer interaction method: 'Phone', 'Email', or 'In-person'.
-* **Customer Interaction Details** (`Customer Interaction Details`, text, **optional**): Provide additional information about customer interactions.
-* **Additional Notes** (`Additional Notes`, text, **optional**): Add any additional comments or notes about customer interactions.
-* **Submitted By** (`Submitted By`, text, **required**): Enter the name of the person submitting the report.
-* **Submitted Date** (`Submitted Date`, date, **required**): Enter the date the report was submitted.
+
+* **About This Report** (`introduction`, note): Reminds you to submit one report per segment per period.
+* **Segment Covered** (`customer_segment`, select_one, required): The customer group this report focuses on - new, repeat, VIP/high-value, at-risk, or all segments combined.
+* **Retention Tactics in Use** (`customer_segment_options`, select_multiple, optional): Every tactic currently running for this segment: loyalty program, personalized outreach, win-back campaigns, onboarding improvements, proactive check-ins, or none yet.
+* **Retention Strategy Description** (`customer_retention_strategy`, text, required): A short summary of the approach and what it is meant to change - enough for someone outside your team to follow.
+* **Customer Satisfaction Score** (`customer_satisfaction`, number, required): Average satisfaction for this segment on your standard 1-10 scale; use the same survey source each period.
+* **Typical Customer Lifespan** (`retention_period`, select_one, required): How long customers in this segment usually stay active, in bands from under 1 month to more than 6 months.
+* **Lifespan Details** (`retention_period_details`, text, optional): Context such as seasonality, contract terms, or recent shifts in tenure.
+* **Is Churn a Significant Issue?** (`reasons_for_churn`, select_one, required): Yes if more customers are leaving than expected for this segment; No otherwise.
+* **Main Churn Reasons** (`reasons_for_churn_options`, select_multiple, optional): If churn is significant, every reason reported this period - price, product gaps, service issues, competitor offers, changed circumstances, or unknown.
+* **Current Strategy Effectiveness** (`retention_strategy`, select_one, required): Your honest assessment from very effective to ineffective; this drives budget decisions.
+* **Planned Actions** (`retention_strategy_options`, select_multiple, optional): What you plan to do before the next report - expand loyalty, more outreach, better onboarding, pricing changes, or a scheduled review.
+* **Primary Interaction Channel** (`customer_interaction`, select_one, required): Where most contact with this segment happens: phone, email, in-person, or other.
+* **Interaction Details** (`customer_interaction_details`, text, optional): Cadence and examples, such as monthly check-in calls or quarterly business reviews.
+* **Additional Notes** (`additional_notes`, text, optional): Anything else leadership should know about this segment's retention picture.
+* **Submitted By** (`submitted_by`, text, required): Full name of the person preparing this report.
+* **Submission Date** (`submitted_date`, date, required): The date you are submitting.
+
+## Before Publishing
+- This is an internal management document. Its effectiveness ratings and plans are judgments, not guarantees of future retention results - do not share it externally as a commitment.
+- Keep the satisfaction score sourced from the same survey instrument every period; switching sources mid-trend makes reports incomparable.
+- Do not name individual customers or include account details in notes or churn reasons; keep everything at segment level.
+- Churn reasons reflect what your team heard or inferred, not verified exit-interview data - label them accordingly when results are summarized upward.

@@ -1,44 +1,61 @@
-This will be a comprehensive guide to help users understand the **mortgage_renewal_notification_form**. Below is the help document:
-
-# mortgage_renewal_notification_form - Help Guide
+# Mortgage Renewal Notification Form - Help Guide
 ## Purpose
-The **mortgage_renewal_notification_form** is a form used to collect information from homeowners about their mortgage renewal intentions, loan details, and contact preferences. This form helps us understand their needs and preferences for mortgage renewal, allowing us to provide personalized services.
+This form lets a homeowner tell us about the mortgage that is coming up for renewal and how they would like to proceed. It is filled out by the person whose current mortgage term is ending, using their most recent loan statement as a reference. The form collects the homeowner's contact details, basic loan and property information, the renewal date, and their intentions so our team can prepare renewal options.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
 
-1.  Provide homeowner details, including their name, address, and contact information.
-2.  Enter loan details such as loan amount, loan term, and interest rate.
-3.  Specify the type of loan, whether fixed, adjustable, or variable.
-4.  Indicate the contact method for follow-up communications (phone, email, or text).
-5.  Enter the next follow-up date for the mortgage renewal.
-6.  Select the assigned user responsible for handling the mortgage renewal.
-7.  Provide any additional comments or notes about the mortgage renewal.
+1. Have your most recent mortgage statement handy so you can check your loan amount, interest rate, and renewal date.
+2. Enter the property address and the homeowner's contact information.
+3. Choose your renewal intentions and preferred contact method, then submit.
 
 ## Field-by-Field Explanation
 
-*   **Homeowner Details (1)**: This field is used to gather information about the homeowner, including their name and contact information.
-*   **Loan Details (2)**: Enter the loan amount, loan term, and interest rate to provide context for the mortgage renewal.
-*   **Contact Info (3)**: Specify the contact method (phone, email, or text) and enter the homeowner's contact details.
-*   **Renewal Intentions (4)**: Describe the reasons for renewing the mortgage.
-*   **Follow-up Details (5)**: Enter any additional details about the follow-up process.
-*   **Upcoming Renewals (6)**: Enter the date for the next mortgage renewal.
-*   **Assigned User (8)**: Select the user responsible for handling the mortgage renewal.
-*   **Mortgage Status (9)**: Choose the status of the mortgage (active, inactive, or pending).
-*   **Renewal Date (10)**: Enter the date for the mortgage renewal.
-*   **Loan Term (11)**: Enter the loan term.
-*   **Property Type (12)**: Select the type of property (single-family home, condo, or townhouse).
-*   **Loan Amount (13)**: Enter the loan amount.
-*   **Interest Rate (14)**: Enter the interest rate.
-*   **Loan Type (16)**: Select the type of loan (fixed, adjustable, or variable).
-*   **Contact Method (17)**: Specify the method for contact (phone, email, or text).
-*   **Contact Details (18)**: Enter additional contact details.
-*   **Next Follow-up Date (19)**: Enter the date for the next follow-up.
-*   **Follow-up Method (20)**: Select the method for follow-up (phone, email, or text).
-*   **Follow-up Details (21)**: Enter additional follow-up details.
-*   **Follow-up Status (22)**: Choose the status of the follow-up (active, inactive, or pending).
-*   **Assigned Tool User (23)**: Select the user responsible for using the tool.
-*   **Follow-up Notes (24)**: Enter any follow-up notes.
-*   **Notes (25)**: Enter any additional notes about the mortgage renewal.
+* **Homeowner Full Name**: Enter the full name of the person whose mortgage is up for renewal, as it appears on the loan documents.
+	+ Type: `text` (text box)
+	+ Required: Yes
+* **Email Address**: Use an email you check regularly, because renewal options and rate information are sent there.
+	+ Type: `email` (email input field)
+	+ Required: Yes
+* **Phone Number**: Include your country code, for example +1 555 123 4567, in case we need to reach you about your renewal.
+	+ Type: `text` (text box)
+	+ Required: No
+* **Property Address**: Enter the street address of the property covered by the mortgage. This helps us match the request to the correct loan.
+	+ Type: `text` (text box)
+	+ Required: Yes
+* **Property Type**: Select the type of property covered by the mortgage, such as single family home, condo, or townhouse.
+	+ Type: `select_one` (drop-down menu)
+	+ Required: No
+* **Current Loan Amount**: Enter the outstanding balance shown on your most recent statement. Leave blank if you are not sure.
+	+ Type: `number` (number input field)
+	+ Required: No
+* **Loan Type**: Select the type of mortgage you currently have. If you are unsure, choose Not Sure.
+	+ Type: `select_one` (drop-down menu)
+	+ Required: No
+* **Current Interest Rate**: Enter your current annual interest rate as shown on your statement, for example 3.25.
+	+ Type: `number` (number input field)
+	+ Required: No
+* **Loan Term**: Select how long you want the renewed mortgage term to be, such as 15, 20, 25, or 30 years.
+	+ Type: `select_one` (drop-down menu)
+	+ Required: No
+* **Mortgage Renewal Date**: Enter the date your current mortgage term ends. This is the date around which you can renew.
+	+ Type: `date` (date picker)
+	+ Required: Yes
+* **Renewal Intentions**: Tell us what you plan to do when your term ends, such as renewing with the same lender, shopping for another lender, paying off the mortgage, or deciding later.
+	+ Type: `select_one` (drop-down menu)
+	+ Required: Yes
+* **Preferred Contact Method**: Select how you prefer to be contacted with renewal options. You may choose more than one.
+	+ Type: `select_multiple` (check boxes)
+	+ Required: No
+* **Additional Comments**: Use this space for questions or anything else we should know, such as timing needs or changes in your situation.
+	+ Type: `text` (text box)
+	+ Required: No
 
-The **mortgage_renewal_notification_form** is designed to help us understand the homeowners' needs and preferences for mortgage renewal. By completing this form, you will be able to provide the necessary information to our team, enabling us to assist with the mortgage renewal process efficiently and effectively.
+## Before publishing
+
+Before you put this form online:
+
+- Do not imply that submitting this form locks in an interest rate, guarantees loan approval, or replaces an official renewal document. Rates and terms can only be confirmed by a lender after review.
+- Loan amounts, addresses, and interest rates are sensitive financial information. Collect them over a secure (HTTPS) connection and restrict who can view submissions.
+- Add a privacy notice explaining how submitted data is stored, who can access it, and how long it is retained.
+- Do not ask homeowners for full account numbers or payment details on this form; that data should be collected through your secure servicing channel only.
+- Confirm the renewal date options and terminology match your actual lending process before going live.

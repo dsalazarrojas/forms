@@ -1,66 +1,31 @@
-# herpes_blood_test_request_form - Help Guide
+# Herpes Blood Test Request Form - Help Guide
+
 ## Purpose
-This form is designed to collect information for a herpes blood test request. It will ask you for details about the patient, the blood sample, and the medical professional who will be performing the test. Please fill in the required fields to provide necessary information for the test.
+This form requests a laboratory blood test for herpes simplex virus (HSV) antibodies at a clinic or partner lab. It is used by patients, or staff on a patient's behalf, to provide identification, the specific test requested, and scheduling preferences so the collection can be arranged. All testing decisions and result interpretation remain with the ordering clinician and the laboratory.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the **herpes_blood_test_request_form** field with a brief description of the test request.
-2. Provide details about the **blood_sample_details_1**, including any relevant information about the sample.
-3. Enter the **patient_information_1**, including any relevant medical history or conditions.
-4. Enter the **patient_name_1**, the name of the patient who will be undergoing the test.
-5. Select the **date_of_birth_1**, the patient's date of birth.
-6. Enter the **time_of_collection_1**, the time the blood sample was collected.
-7. Select the **medical_condition_1**, the medical condition that the test is related to (e.g. HSV-1).
-8. Choose the **blood_collection_method_1**, the method used to collect the blood sample (e.g. Blood, Urine, or Saliva).
-9. Select whether the patient **consent_1** is given for the test.
-10. Enter the **contact_number_1**, the contact number of the patient or medical professional.
-11. Enter the **email_1**, the email of the patient or medical professional.
-12. Select the **medical_provider_1**, the medical provider who will be performing the test (e.g. Clinics).
-13. Select the **medical_department_1**, the department where the test will be performed (e.g. Dermatology).
-14. Select the type of **blood_type_1**, the type of blood to be tested (e.g. Blood).
-15. Select the **blood_volume_1**, the volume of blood to be tested (e.g. 1, 2, or 3).
-16. Enter the **test_request_reason_1**, the reason for the test request.
-17. Enter any **additional_comments_1** about the test request.
-18. Enter the name of the **contact_person_1**, the person to contact for further information.
+Enter your full legal name, date of birth, phone, and optional email so the lab can match your record and contact you. Indicate the ordering provider if you have one, or write Self-request, then select the test and the reason for testing, adding a symptom onset date if relevant. Choose your preferred collection date, time, and site, select your payment method, and answer the consent question before adding any additional notes and submitting.
 
 ## Field-by-Field Explanation
-* **herpes_blood_test_request_form**:
-	+ A brief description of the test request.
-* **blood_sample_details_1**:
-	+ Provide any relevant information about the blood sample.
-* **patient_information_1**:
-	+ Include any relevant medical history or conditions.
-* **patient_name_1**:
-	+ The name of the patient who will be undergoing the test.
-* **date_of_birth_1**:
-	+ The patient's date of birth.
-* **time_of_collection_1**:
-	+ The time the blood sample was collected.
-* **medical_condition_1**:
-	+ Select the medical condition the test is related to (e.g. HSV-1).
-* **blood_collection_method_1**:
-	+ Select the method used to collect the blood sample (e.g. Blood, Urine, or Saliva).
-* **consent_1**:
-	+ Select whether the patient has given consent for the test.
-* **contact_number_1**:
-	+ The contact number of the patient or medical professional.
-* **email_1**:
-	+ The email of the patient or medical professional.
-* **medical_provider_1**:
-	+ Select the medical provider who will be performing the test (e.g. Clinics).
-* **medical_department_1**:
-	+ Select the department where the test will be performed (e.g. Dermatology).
-* **blood_type_1**:
-	+ Select the type of blood to be tested (e.g. Blood).
-* **blood_volume_1**:
-	+ Select the volume of blood to be tested (e.g. 1, 2, or 3).
-* **test_request_reason_1**:
-	+ Enter the reason for the test request.
-* **additional_comments_1**:
-	+ Enter any additional comments about the test request.
-* **contact_person_1**:
-	+ Enter the name of the person to contact for further information.
+* **Patient Full Name** (`patient_full_name`, text, required): Legal name for lab identification.
+* **Date of Birth** (`patient_date_of_birth`, date, required): YYYY-MM-DD. Used to match lab records.
+* **Phone Number** (`patient_phone`, text, required): Best number for scheduling and follow-up.
+* **Email Address** (`patient_email`, email, optional): Optional for electronic follow-up. Check spelling if provided.
+* **Ordering Provider or Clinic** (`ordering_provider`, text, optional): Clinician or clinic if referred; otherwise write Self-request.
+* **Test Requested** (`test_requested`, select_one, required): HSV-1 IgG, HSV-2 IgG, combined panel, or Unsure if you need clinician guidance.
+* **Reason for Testing** (`reason_for_testing`, select_one, required): Current Symptoms, Recent Possible Exposure, Routine Screening, Prenatal Screening, Follow-Up, or Other.
+* **Symptom Onset Date** (`symptom_onset_date`, date, optional): Date symptoms began, if applicable.
+* **Preferred Collection Date** (`preferred_collection_date`, date, required): Your first-choice date for blood draw.
+* **Preferred Collection Time** (`preferred_collection_time`, time, optional): Preferred time; actual slot assigned by the lab.
+* **Preferred Collection Site** (`collection_location`, select_one, required): Primary Clinic Lab, Partner Laboratory, or Other specified in notes.
+* **Payment Method** (`insurance_or_payment`, select_one, required): Insurance, Self-Pay, or need for financial information.
+* **Consent Acknowledgment** (`consent_acknowledgment`, select_one, required): Confirms you understand this is a test request and not a diagnosis. If you need more information, staff will follow up before collection.
+* **Additional Notes** (`additional_notes`, text, optional): Medications, fasting, accessibility needs, or questions.
 
 ## Tips
-Please fill in the form accurately and thoroughly to ensure that the test request is processed correctly. If you have any doubts or questions, please contact the designated contact person or medical professional.
+* If you are unsure which HSV test is appropriate, choose Unsure and wait for clinician guidance rather than guessing.
+* Bring your ID and insurance card to the collection appointment even after submitting this form.
+* Do not include sensitive identifiers such as full Social Security or card numbers in this form; share those only through secure clinic channels.
+
+## Before publishing
+This is an administrative request for laboratory testing, not a medical diagnosis, treatment recommendation, or guarantee of results. Customize the test options, collection sites, and payment options to exactly what your clinic and laboratory offer, and verify that staff review every request before collection. Do not present this form as providing medical advice or test interpretation — results must be communicated and interpreted by a qualified clinician in accordance with local laboratory and privacy requirements. Store submissions with restricted access and a defined retention period because they contain health-related and contact data; this template alone does not make you HIPAA-compliant and you should not claim such compliance. Include your privacy notice, consent process, and instructions for urgent symptoms that should not wait for routine testing. For patients with possible recent exposure, note the window period for antibody tests in your patient education materials outside this form.

@@ -1,49 +1,116 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: health_insights_opt_in_form
+    title: Health Insights Newsletter Opt-In
     pages:
     - id: 1
-      name: contact_form
-      label: Contact Form
-      hint: null
-      type: text
+      name: about_the_newsletter
+      label: What You Are Signing Up For
+      hint: Occasional educational emails on health and wellness topics. Everything we send is general information, never medical advice for your specific situation.
+      type: note
       options: []
       required: false
     - id: 2
-      name: health_insights
-      label: Health Inspections
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: full_name
+      label: Your Name
+      hint: First name is enough; we greet you with it in each issue.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Where the newsletter is delivered.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: phone_number
+      label: Mobile Number
+      hint: Only needed if you want occasional text alerts about new guides.
       type: text
       options: []
       required: false
     - id: 5
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
+      name: topics_of_interest
+      label: Topics You Care About
+      hint: Pick as many as you like; we tailor the content mix to your choices.
+      type: select_multiple
+      options:
+      - Nutrition and healthy eating
+      - Sleep quality
+      - Fitness and everyday movement
+      - Stress and mental wellbeing
+      - Preventive care and screening awareness
+      - A little bit of everything
       required: false
     - id: 6
-      name: height
-      label: Height
-      hint: null
-      type: number
+      name: content_cadence
+      label: How Often Should We Write?
+      hint: Choose the rhythm that suits your inbox.
+      type: select_one
+      options:
+      - Short weekly notes
+      - One monthly deep dive
+      - Weekly notes plus the monthly deep dive
+      required: false
+    - id: 7
+      name: age_range
+      label: Age Range
+      hint: Broad brackets only — helps us pick relevant topics. You must be 18 or older to subscribe.
+      type: select_one
+      options:
+      - 18-29
+      - 30-44
+      - 45-59
+      - '60 and over'
+      required: false
+    - id: 8
+      name: wellness_goals
+      label: What Would You Like To Learn?
+      hint: A sentence about your goals steers which guides we send first.
+      type: text
       options: []
       required: false
+    - id: 9
+      name: referral_source
+      label: How Did You Find Us?
+      hint: Optional — it helps us know which outreach works.
+      type: select_one
+      options:
+      - Our website
+      - Social media
+      - Friend or family member
+      - A healthcare provider's office
+      - Community event or webinar
+      - Other
+      required: false
+    - id: 10
+      name: sms_opt_in
+      label: Text Updates
+      hint: Message and data rates may apply; reply STOP anytime to stop texts.
+      type: select_one
+      options:
+      - 'Yes, also send me occasional texts'
+      - Email only, please
+      required: false
+    - id: 11
+      name: subscription_consent
+      label: Subscription Confirmation
+      hint: Your explicit yes to receive these emails.
+      type: select_one
+      options:
+      - I agree to receive these emails and understand they are general information, not medical advice
+      - I do not agree
+      required: true

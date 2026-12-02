@@ -1,192 +1,198 @@
 inputSchema:
   type: object
   properties:
-    title: thanksgiving_softball_camp_registration_form
+    title: Thanksgiving Softball Camp Registration Form
     pages:
     - id: 1
       name: user_name
-      label: User Name
-      hint: null
+      label: Participant Name
+      hint: Enter the participant's full name as it appears on their government-issued ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: Enter the email address where the camp can send confirmation and updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: Enter the best phone number to reach you during the camp.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Enter the participant's date of birth (MM/DD/YYYY) so the camp can assign the correct age group.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: tshirt_size
       label: T-Shirt Size
-      hint: null
+      hint: Select the camp T-shirt size, if a shirt is included with registration.
       type: select_one
       options:
-      - S M L XL XXL
+      - S
+      - M
+      - L
+      - XL
+      - XXL
       - Other
       required: false
     - id: 6
       name: role
       label: Role
-      hint: null
+      hint: Select how this person is taking part in the camp.
       type: select_multiple
       options:
-      - Parent Child Staff
-      - Other
+      - Parent
+      - Child
+      - Staff
       required: false
     - id: 7
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
+      hint: Enter the name of the person to contact in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Enter the emergency contact's phone number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: emergency_contact_email
       label: Emergency Contact Email
-      hint: null
+      hint: Enter the emergency contact's email address, if available.
       type: email
       options: []
       required: false
     - id: 10
       name: registration_date
       label: Registration Date
-      hint: null
+      hint: Enter the date this registration was submitted.
       type: date
       options: []
       required: false
     - id: 11
       name: camp_type
       label: Camp Type
-      hint: null
+      hint: Select whether the participant is signing up for baseball, softball, or both.
       type: select_one
       options:
-      - Baseball Softball Both
-      - Other
-      required: false
+      - Baseball
+      - Softball
+      - Both
+      required: true
     - id: 12
       name: payment_status
       label: Payment Status
-      hint: null
+      hint: Select the current payment status for this registration.
       type: select_one
       options:
-      - Paid Pending Unpaid
-      - Other
+      - Paid
+      - Pending
+      - Unpaid
       required: false
     - id: 13
       name: event_date
       label: Event Date
-      hint: null
+      hint: Enter the date of the camp session the participant is attending.
       type: date
       options: []
-      required: false
+      required: true
     - id: 14
       name: event_time
       label: Event Time
-      hint: null
+      hint: Enter the start time of the camp session, if known.
       type: time
       options: []
       required: false
     - id: 15
       name: notes
       label: Notes
-      hint: null
+      hint: Add any additional comments or details relevant to the registration.
       type: note
       options: []
       required: false
     - id: 16
-      name: tshirt_size
-      label: T-Shirt Size
-      hint: null
-      type: select_one
-      options:
-      - S M L XL XXL
-      - Other
-      required: false
-    - id: 17
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_one
-      options:
-      - Baseball Softball Both
-      - Other
-      required: false
-    - id: 18
-      name: camp_address
-      label: Camp Address
-      hint: null
+      name: medical_allergy_notes
+      label: Medical or Allergy Notes
+      hint: List any medical conditions, allergies, or medications camp staff should be aware of for this participant.
       type: text
       options: []
       required: false
+    - id: 17
+      name: guardian_name
+      label: Guardian Name
+      hint: Enter the parent or guardian's name if the participant is a minor, so camp staff know who to release them to.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: event_type
+      label: Event Type
+      hint: Select the event type if this registration is for a specific event within the camp.
+      type: select_one
+      options:
+      - Baseball
+      - Softball
+      - Both
+      required: false
     - id: 19
-      name: event_address
-      label: Event Address
-      hint: null
+      name: camp_address
+      label: Camp Address
+      hint: Enter the street address of the main camp location.
       type: text
       options: []
       required: false
     - id: 20
-      name: camp_city
-      label: Camp City
-      hint: null
+      name: event_address
+      label: Event Address
+      hint: Enter the street address of the event location if it differs from the main camp.
       type: text
       options: []
       required: false
     - id: 21
-      name: camp_state
-      label: Camp State
-      hint: null
+      name: camp_city
+      label: Camp City
+      hint: Enter the city of the main camp location.
       type: text
       options: []
       required: false
     - id: 22
-      name: event_city
-      label: Event City
-      hint: null
+      name: camp_state
+      label: Camp State
+      hint: Enter the state of the main camp location.
       type: text
       options: []
       required: false
     - id: 23
-      name: event_state
-      label: Event State
-      hint: null
+      name: event_city
+      label: Event City
+      hint: Enter the city of the event location.
       type: text
       options: []
       required: false
     - id: 24
-      name: event_zip
-      label: Event ZIP
-      hint: null
+      name: event_state
+      label: Event State
+      hint: Enter the state of the event location.
       type: text
       options: []
       required: false
     - id: 25
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: event_zip
+      label: Event ZIP
+      hint: Enter the ZIP code of the event location.
+      type: text
       options: []
       required: false

@@ -1,79 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: jv_harmless
+    title: Joint Venture Hold Harmless Agreement
     pages:
     - id: 1
-      name: patient_name
-      label: Patient Name
-      hint: null
+      name: jv_name
+      label: Joint Venture Or Project Name
+      hint: The joint venture, project, or activity this agreement covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date_of_birth
-      label: Date Of Birth
-      hint: null
+      name: releasing_party
+      label: Releasing Party
+      hint: Full legal name of the person or organization agreeing to hold the other party harmless.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: protected_party
+      label: Protected Party
+      hint: Full legal name of the person or organization being released from claims.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: effective_date
+      label: Effective Date
+      hint: The date the hold harmless arrangement begins.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: time_of_service
-      label: Time Of Service
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: service_type
-      label: Service Type
-      hint: null
+      required: true
+    - id: 5
+      name: covered_activities
+      label: Activities Covered
+      hint: Select every activity or risk area this agreement should cover.
       type: select_multiple
       options:
-      - Medical Exam
-      - Treatment
-      - Test
-      - Test Result
-      required: false
-    - id: 5
-      name: patient_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Shared equipment use
+      - On-site work at another party's premises
+      - Transportation and deliveries
+      - Public events and demonstrations
+      - Subcontractor work
+      - All project activities
+      required: true
     - id: 6
-      name: patient_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: governing_state
+      label: Governing State
+      hint: State whose law the parties intend to govern this agreement.
+      type: text
       options: []
       required: false
     - id: 7
-      name: patient_address
-      label: Contact Address
-      hint: null
+      name: insurance_carrier
+      label: Insurance Carrier
+      hint: Insurer providing coverage for the activities above, if any.
       type: text
       options: []
       required: false
     - id: 8
-      name: medical_record_number
-      label: Medical Record Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: acknowledgment
+      label: Terms Acknowledgment
+      hint: Confirm you have read and accept the hold harmless terms before signing.
+      type: select_one
+      options:
+      - I have read and agree to the hold harmless terms
+      - I have read but do not agree
+      required: true
     - id: 9
-      name: doctor_name
-      label: Doctor Name
-      hint: null
+      name: signer_name
+      label: Signer Name
+      hint: Full name of the person signing on behalf of the releasing party.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: signer_title
+      label: Signer Title
+      hint: Role or capacity in which the signer is acting, such as Member or Authorized Officer.
       type: text
       options: []
       required: false
-    - id: 10
-      name: doctor_title
-      label: Doctor Title
-      hint: null
-      type: text
+    - id: 11
+      name: signature_date
+      label: Signature Date
+      hint: Date the releasing party signs this agreement.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: contact_email
+      label: Contact Email
+      hint: Email address for questions or delivery of a copy of the signed record.
+      type: email
       options: []
       required: false

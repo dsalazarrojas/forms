@@ -1,195 +1,196 @@
 inputSchema:
   type: object
   properties:
-    title: funding-application
+    title: Business Funding Application
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your legal last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email where we should send updates on your application.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a daytime phone number where we can reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: company
-      label: Company
-      hint: null
+      label: Company or Organization
+      hint: Enter your business name, or write N/A if applying as an individual.
       type: text
       options: []
       required: false
     - id: 6
       name: address
-      label: Address
-      hint: null
+      label: Mailing Address
+      hint: Enter your street address, city, and postal code.
       type: text
       options: []
       required: false
     - id: 7
-      name: loan_type
-      label: Loan Type
-      hint: null
+      name: funding_type
+      label: Funding Type Requested
+      hint: Select the type of funding you are applying for.
       type: select_one
       options:
-      - mortgage
-      - investment
-      required: false
+      - Business Loan
+      - Mortgage
+      - Investment Capital
+      - Line of Credit
+      - Grant
+      required: true
     - id: 8
       name: loan_amount
-      label: Loan Amount
-      hint: null
+      label: Amount Requested
+      hint: Enter the total amount you are requesting, numbers only.
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
       name: loan_term
-      label: Loan Term
-      hint: null
+      label: Preferred Term
+      hint: Select the repayment period you prefer.
       type: select_one
       options:
-      - short
-      - medium
-      - long
+      - Short Term (under 2 years)
+      - Medium Term (2 to 5 years)
+      - Long Term (over 5 years)
       required: false
     - id: 10
-      name: loan_rate
-      label: Loan Rate
-      hint: null
-      type: number
+      name: purpose
+      label: Purpose of Funds
+      hint: Briefly describe how you will use the funding.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: credit_score
-      label: Credit Score
-      hint: null
-      type: number
-      options: []
+      name: credit_range
+      label: Credit Score Range
+      hint: Select the range that best matches your current credit standing.
+      type: select_one
+      options:
+      - Excellent (750+)
+      - Good (700-749)
+      - Fair (650-699)
+      - Below 650
+      - Prefer Not to Say
       required: false
     - id: 12
       name: employment_status
       label: Employment Status
-      hint: null
+      hint: Select your current employment status.
       type: select_one
       options:
-      - employed
-      - unemployed
-      required: false
+      - Employed
+      - Self-Employed
+      - Business Owner
+      - Unemployed
+      - Retired
+      required: true
     - id: 13
-      name: income
-      label: Income
-      hint: null
+      name: annual_income
+      label: Annual Income
+      hint: Enter your gross annual income, numbers only.
       type: number
       options: []
       required: false
     - id: 14
       name: assets
-      label: Assets
-      hint: null
+      label: Major Assets
+      hint: List major assets such as property, savings, or equipment, or write None.
       type: text
       options: []
       required: false
     - id: 15
       name: liabilities
-      label: Liabilities
-      hint: null
+      label: Existing Liabilities
+      hint: List outstanding debts such as loans or credit balances, or write None.
       type: text
       options: []
       required: false
     - id: 16
       name: income_source
-      label: Income Source
-      hint: null
+      label: Income Sources
+      hint: Select all sources that apply to you.
       type: select_multiple
       options:
-      - salary
-      - investment
+      - Salary or Wages
+      - Business Revenue
+      - Investment Income
+      - Rental Income
+      - Other
       required: false
     - id: 17
       name: employment_type
       label: Employment Type
-      hint: null
+      hint: Select the arrangement that best describes your work.
       type: select_one
       options:
-      - full-time
-      - part-time
+      - Full Time
+      - Part Time
+      - Contract or Freelance
+      - Not Currently Employed
       required: false
     - id: 18
       name: years_employed
-      label: Years Employed
-      hint: null
+      label: Years in Current Role or Business
+      hint: Enter the number of years in your current job or business, numbers only.
       type: number
       options: []
       required: false
     - id: 19
-      name: experience
-      label: Experience
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: education
-      label: Education
-      hint: null
-      type: select_multiple
-      options:
-      - high-school
-      - college
-      required: false
-    - id: 21
       name: property_type
       label: Property Type
-      hint: null
+      hint: If funding relates to property, select the type that applies.
       type: select_multiple
       options:
-      - residential
-      - commercial
+      - Residential
+      - Commercial
+      - Industrial
+      - Land Only
+      - Not Applicable
+      required: false
+    - id: 20
+      name: property_value
+      label: Estimated Property Value
+      hint: Enter the estimated value if property is collateral, numbers only, or leave blank.
+      type: number
+      options: []
+      required: false
+    - id: 21
+      name: referral_source
+      label: How Did You Hear About Us
+      hint: Select how you learned about this funding program.
+      type: select_one
+      options:
+      - Referral
+      - Website or Search
+      - Social Media
+      - Event or Seminar
+      - Other
       required: false
     - id: 22
-      name: property_value
-      label: Property Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: loan_amount_recommended
-      label: Loan Amount Recommended
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: loan_rate_recommended
-      label: Loan Rate Recommended
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: additional_info
+      label: Additional Information
+      hint: Add anything else you want the reviewer to know.
+      type: text
       options: []
       required: false

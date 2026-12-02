@@ -1,53 +1,28 @@
 # Graduate Employment Verification Form - Help Guide
 
 ## Purpose
-The "Graduate Employment Verification Form" is a tool to collect information from recent graduates to track their employment status and provide an opportunity to keep the institution informed about their career progress.
+Recent graduates complete this form so the institution can verify and track their employment outcomes after graduation. It collects the graduate's name, graduation year, current contact details, employment status, and employer information. The institution uses the responses to keep alumni records current, support career services, and understand how graduates fare after they leave.
 
 ## How To Complete This Form
-To fill out this form, follow these steps:
-
-1. Fill out the contact information of the graduate on the first page.
-2. Answer the employment details and select the correct status for the graduate.
-3. Optionally, select "Other" for employment details and provide a brief description in the "Other" field.
-4. Choose whether the graduate wants to be tracked for alumni follow-up or other custom options.
-5. If "Other" is selected for alumni tracking, provide a description of the "Other" option.
+1. Enter the graduate's name, year of graduation, and current contact details.
+2. Select the employment status that best describes the graduate's current situation, adding details if you choose Other.
+3. If employed, add the employer name, job title, and industry.
+4. Choose whether the institution may track employment outcomes over time, then submit.
 
 ## Field-by-Field Explanation
 
-### Graduate Contact Information (ID 2)
-* **Graduate Contact Information**: Fill in the contact information of the graduate, which includes any relevant details to reach out to them.
+* **Graduate Name** (`graduate_name`, text, required): The graduate's full name.
+* **Year of Graduation** (`graduation_year`, number, required): The year the graduate completed their program.
+* **Email Address** (`email_address`, email, required): The graduate's current email address.
+* **Phone Number** (`phone_number`, text, optional): The graduate's current phone number, if available.
+* **Current Employment Status** (`employment_status`, select_one, required): The option that best describes the graduate's current situation.
+* **Other Status Details** (`employment_status_other`, text, optional): A description if you selected Other.
+* **Employer Name** (`employer_name`, text, optional): The graduate's current employer, if employed.
+* **Job Title** (`job_title`, text, optional): The graduate's current job title, if employed.
+* **Industry** (`industry`, text, optional): The industry the graduate currently works in, if applicable.
+* **May We Track Your Employment Outcomes?** (`alumni_tracking_consent`, select_one, required): Whether the institution may contact the graduate periodically to track career progress.
+* **School or Institution Name** (`school_name`, text, required): The school or institution issuing this verification.
+* **Additional Comments** (`additional_comments`, note, optional): Any other information you want to share.
 
-### Employment Details (ID 3)
-* **Employment Details**: Select the correct option to indicate the graduate's current employment status.
-  - **Employed**: Select this option if the graduate is currently employed.
-  - **Unemployed**: Select this option if the graduate is unemployed.
-  - **Other**: If the graduate is neither employed nor unemployed, select this option.
-
-### Other Employment Details (ID 4)
-* **Other**: This field is for describing the graduate's employment status in case it's different from the above options. Provide a brief description.
-
-### Alumni Tracking (ID 5)
-* **Alumni Tracking**: Select the options to track the graduate for alumni follow-up.
-  - **Track**: Select this option to be tracked.
-  - **Do Not Track**: Select this option if you do not want to be tracked.
-  - **Other**: If you have a different tracking preference, select this option.
-
-### Other Alumni Tracking (ID 6)
-* **Other**: This field is for describing the graduate's alumni tracking preference in case it's different from the above options. Provide a brief description.
-
-### Other Alumni Tracking Comment (ID 7)
-* **Other (if other)**: This field is for providing any additional information regarding the graduate's alumni tracking preference.
-
-### School Name (ID 8)
-* **School Name**: Fill in the name of the graduate's school or institution.
-
-### School URL (ID 9)
-* **School URL**: Enter the URL of the graduate's school or institution if applicable.
-
-### School Name 2 (ID 10)
-* **School Name 2**: This field seems to be a duplicate of the School Name field. Please fill it out for consistency, but be aware it might not be used for the intended purpose.
-
-## Tips
-- Be as accurate as possible when filling out the form.
-- Review the form carefully before submitting.
-- Make sure to provide any necessary details to ensure proper tracking.
+## Before Publishing
+This form collects personal data about graduates and their employers, so confirm that collecting and storing it complies with applicable data protection regulations and explain in your privacy notice why you are collecting it. If you use the responses to publish employment statistics, do not claim the results meet a specific accreditation or reporting standard unless that is verifiably true. Make the alumni-tracking question a genuine choice — do not imply that graduates must agree to tracking in order to complete the form.

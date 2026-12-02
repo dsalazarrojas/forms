@@ -1,45 +1,39 @@
-# media_release_permission_form - Help Guide
+# Photo and Video Media Release Permission Form - Help Guide
+
 ## Purpose
-The Media Release Permission Form is a crucial document that helps establish a legal basis for media-related activities involving participants. It outlines the terms under which participants grant permission for the use of their image, voice, or likeness in media content. By completing this form, participants acknowledge and agree to the conditions set forth, which includes the purpose of the activity, the media to be used, and the rights granted to the media owner.
+
+This form records a participant's written permission before you photograph, film, or record them and use that material in your own communications. It is completed by event organizers, photographers, marketing staff, and nonprofit teams at shoots, fundraisers, and community events. It captures who is giving permission, which media types are covered, how the material will be used, and when and where the signing took place.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the **Form Details** section with a brief description of the media release permission form, including the event name, date, and location.
-2. Choose the **Participant Details** section to select the type of participant you are obtaining media release permission for (Participant Name, Participant Email, or Participant Phone).
-3. In the **Media Details** section, select the type of media that will be used or recorded during the activity (Image, Video, or both).
-4. Provide the **Purpose** of the activity or event where the media will be used.
-5. Select the **Location** where the activity will take place (On Location or Off Location).
-6. Enter the **Signature Date**, which is the date on which the participant signs the form.
-7. Enter the **Signature Time**, which is the time on which the participant signs the form.
-8. In the **Media Release** section, enter a brief statement explaining the terms of the media release, which will be used as is or slightly modified.
-9. If you need to add additional information, you may also provide a **Contact Name**, **Contact Number**, and **Contact Email** for follow-up or communication purposes.
+1. Describe the **Event or Project Description** — the shoot, event, or campaign where media will be captured.
+2. Select the **Participant Role** so it is clear whether an adult, a parent or guardian, or an authorized representative is giving permission.
+3. Check every **Media Type Covered** (photographs, video, audio, live stream) that this permission applies to.
+4. Explain the **Intended Use of Media**, naming the channels where it may appear.
+5. Optionally pick the **Capture Location**.
+6. Record the **Signature Date** and **Signature Time** at the moment of signing.
+7. Write the **Release Terms Summary** the participant agreed to.
+8. Add a **Contact Name**, **Contact Number**, and **Contact Email** the participant can use for questions or withdrawal requests.
+9. Enter the **Media Owner** — the organization or person holding the rights to the captured media.
 
 ## Field-by-Field Explanation
 
-* **Form Details** (`form_details`): Enter a brief description of the event or activity where the media release permission is being obtained.
-* **Participant Details** (`participant_details`): Select the type of participant you are obtaining media release permission for:
-	+ Participant Name: Select the name of the participant.
-	+ Participant Email: Enter the email address of the participant.
-	+ Participant Phone: Enter the phone number of the participant.
-* **Media Details** (`media_details`): Select the type of media that will be used or recorded during the activity:
-	+ Image: Select this option if images will be taken during the activity.
-	+ Video: Select this option if video recording will be made during the activity.
-* **Purpose** (`purpose`): Enter the purpose or reason for obtaining media release permission.
-* **Location** (`location`): Select the location where the activity will take place:
-	+ On Location: The activity will take place at the same location.
-	+ Off Location: The activity will not take place at the same location as the participant's name and contact information.
-* **Signature Date** (`signature_date`): Enter the date on which the participant signs the form.
-* **Signature Time** (`signature_time`): Enter the time on which the participant signs the form.
-* **Media Release** (`media_release`): Enter a brief statement explaining the terms of the media release.
-* **Contact Name** (`contact_name`): If you want to include a contact person for follow-up or communication purposes, enter their name.
-* **Contact Number** (`contact_number`): Enter the phone number of the contact person.
-* **Contact Email** (`contact_email`): Enter the email address of the contact person.
-* **Media Owner** (`media_owner`): Enter the name of the media owner or the organization responsible for the media content.
+* **Event or Project Description** (`form_details`): A short description of the activity where media is being captured, so the release can be matched to a specific project later.
+* **Participant Role** (`participant_details`): Choose one. *Adult participant (18 or older)* signs for themselves; *Parent or legal guardian signing for a minor* covers anyone under 18; *Guardian or authorized representative* covers court-appointed guardians or agents signing on someone's behalf.
+* **Media Types Covered** (`media_details`): Select all that apply — Photographs, Video recording, Audio recording, or Live stream broadcast. Only the types checked here are covered by this permission.
+* **Intended Use of Media** (`purpose`): Where the material may appear, such as your website, social media accounts, printed programs, or internal training decks.
+* **Capture Location** (`location`): Optional. Choose *At our own venue or studio*, *At an off-site event location*, or *Remote (participant submits their own photo or video)*.
+* **Signature Date** (`signature_date`): The calendar date the form was signed.
+* **Signature Time** (`signature_time`): The time of signing, useful when many releases are collected at one event.
+* **Release Terms Summary** (`media_release`): A plain-language recap of what was agreed — scope of use, duration, and any editing rights.
+* **Contact Name** (`contact_name`): Optional. Who the participant should reach with questions or to withdraw permission.
+* **Contact Number** (`contact_number`): Optional. Phone number for that contact person.
+* **Contact Email** (`contact_email`): Optional. Email address for that contact person.
+* **Media Owner** (`media_owner`): Optional. The organization or individual who will hold the rights to the captured media.
 
-## Tips
+## Before Publishing
 
-* Ensure that the participant understands the terms of the media release before obtaining their consent.
-* Review the form carefully to ensure that all required fields are filled out correctly.
-* Store the signed form for future reference and record keeping purposes.
-* Keep the form up to date with any changes to the media release terms.
+* Have a qualified reviewer check your release wording for your state or country before relying on this form — it documents permission but is not legal advice and does not guarantee enforceability.
+* If the participant is under 18, a parent or legal guardian must sign; use the Participant Role field to record who actually signed.
+* Tell participants in advance that they can withdraw permission, and keep the contact fields filled in so those requests actually reach someone.
+* Keep the signed form together with its date and time entries; if you change your usage plans later (for example, adding paid advertising), collect a fresh release rather than reusing this one.

@@ -1,63 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: new_customer_set_up_form_template
+    title: New Customer Setup Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it should appear on the account
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as it should appear on the account
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: company
+      name: company_name
       label: Company Name
-      hint: null
+      hint: Legal business name, if this is a business account — leave blank for individual accounts
       type: text
       options: []
       required: false
     - id: 4
-      name: address
-      label: Street Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: customer_type
       label: Customer Type
-      hint: null
+      hint: Select whether this account is for an individual or a business
       type: select_one
       options:
       - Individual
       - Business
       required: true
+    - id: 5
+      name: email
+      label: Email Address
+      hint: Primary email for account communications and order confirmations
+      type: email
+      options: []
+      required: true
+    - id: 6
+      name: phone
+      label: Phone Number
+      hint: Best phone number for account-related contact
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: street_address
+      label: Street Address
+      hint: Billing or primary street address
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: city
+      label: City
+      hint: City for your billing or primary address
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: state_province
+      label: State or Province
+      hint: State, province, or region
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: postal_code
+      label: Postal or ZIP Code
+      hint: Postal code for your primary address
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: country
+      label: Country
+      hint: Country for your primary address
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How you would like us to contact you about your account
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either Email or Phone
+      required: false
+    - id: 13
+      name: how_did_you_hear
+      label: How Did You Hear About Us
+      hint: Let us know how you found our services
+      type: select_one
+      options:
+      - Search Engine
+      - Referral
+      - Social Media
+      - Advertisement
+      - Other
+      required: false
+    - id: 14
+      name: notes
+      label: Additional Notes
+      hint: Anything else we should know to set up your account correctly
+      type: text
       options: []
       required: false

@@ -1,30 +1,26 @@
-> # email_drafting_guide_form - Help Guide
+# Email Drafting Guide Form - Help Guide
+
 ## Purpose
-The email drafting guide form is a tool to help users create a professional email.
+
+This form guides users through planning a professional email before writing it. It is used by anyone who wants to organize the key elements — recipient, purpose, subject line, main points, tone, and closing — so the final message is clear, focused, and appropriate for its audience. The form is a preparation worksheet, not an email sender itself.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Provide general information about the email you want to draft, such as the recipient's name and email address.
-2. Outline the steps you want to include in your email, if any.
-3. Write the content of the email, including the main message or points you want to convey.
-4. If needed, specify the email subject and send email button.
-5. Add the email body where you can type the email content.
+1. Enter your name, email address, and the recipient's name.
+2. Select the email's purpose, write a concise subject line, and list the key points to include.
+3. Choose the desired tone and preferred closing to guide how the draft should read.
 
 ## Field-by-Field Explanation
 
-* **General Info**: A text field to input general information about the email, such as the recipient's name and email address.
-* **Email Drafting Steps**: A text field to outline the steps you want to include in your email.
-* **Email Content**: A text field to write the content of the email, including the main message or points you want to convey.
-* **Send Email**: A text field to specify the email subject and send the email.
-* **Email Subject**: A text field to input the email subject.
-* **Email Body**: A text field to type the email content.
+- **Your Name** (`Your Name`, text, required): Enter your name as it should appear in the email signature.
+- **Your Email Address** (`Your Email Address`, email, required): Enter the address you will send from.
+- **Recipient Name** (`Recipient Name`, text, required): Enter the person you are writing to.
+- **Email Purpose** (`Email Purpose`, select_one, required): Select the category that best describes why you are writing.
+- **Email Subject Line** (`Email Subject Line`, text, required): Write a short, specific subject that previews the email's content.
+- **Key Points to Include** (`Key Points to Include`, text, optional): List the main ideas or questions the email should cover, one per line.
+- **Desired Tone** (`Desired Tone`, select_one, optional): Select the voice you want the message to convey.
+- **Preferred Closing** (`Preferred Closing`, select_one, optional): Choose the sign-off that fits the tone and relationship.
 
-## Tips
+## Before Publishing
 
-* Be clear and concise in your email content.
-* Use proper grammar and spelling.
-* Proofread your email for errors before sending.
-* Customize the form according to your specific needs.
-* Use a professional tone and language in your email content.
-* Keep the email content relevant to the recipient and purpose of the email.
+This form is a planning guide and does not send, deliver, or store emails. Make clear to users that they must copy their finished draft into their email client to send it. Do not collect sensitive content such as passwords, financial details, or confidential business information through this form — keep key-points entries general. If you use responses to help draft emails with AI or templates, disclose that to users and remind them to review the final message for accuracy, tone, and appropriateness before sending.

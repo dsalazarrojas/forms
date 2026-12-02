@@ -6,42 +6,42 @@ inputSchema:
     - id: 1
       name: client_info_header
       label: -- Client Information --
-      hint: null
+      hint: Please provide your contact details so we can prepare your tax documents correctly.
       type: note
       options: []
       required: false
     - id: 2
       name: client_name
       label: Client Name
-      hint: null
+      hint: Your legal name as it appears on your tax return.
       type: text
       options: []
       required: true
     - id: 3
       name: tax_year
       label: Tax Year
-      hint: null
+      hint: The tax year these documents relate to, e.g. 2025.
       type: number
       options: []
       required: true
     - id: 4
       name: client_email
       label: Email Address
-      hint: null
+      hint: We will use this address to send your completed return and any status updates.
       type: email
       options: []
       required: true
     - id: 5
       name: client_phone
       label: Phone Number
-      hint: null
+      hint: In case we have questions while preparing your documents.
       type: text
       options: []
       required: true
     - id: 6
       name: tax_filing_status
       label: Filing Status
-      hint: null
+      hint: Your filing status determines which forms and tax brackets apply to your return.
       type: select_one
       options:
       - Single

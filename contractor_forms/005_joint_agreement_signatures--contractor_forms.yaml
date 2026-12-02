@@ -12,47 +12,100 @@
 inputSchema:
   type: object
   properties:
-    title: joint_agreement_signatures
+    title: Contractor Subcontractor Agreement Sign-Off
     pages:
     - id: 1
-      name: party_a
-      label: Party A
-      hint: null
+      name: project_name
+      label: Project Name Or Number
+      hint: The job site or contract this agreement belongs to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: party_b
-      label: Party B
-      hint: null
+      name: agreement_title
+      label: Agreement Document Title
+      hint: Exact title and version of the agreement both parties are signing off on.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: agreement_scope
+      label: Scope Of Work Covered
+      hint: One or two sentences summarizing what work or terms this agreement covers.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: party_a_company
+      label: Party A Company
+      hint: Legal company name of the general contractor side of the agreement.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: party_a_signer
+      label: Party A Authorized Signer
+      hint: Full name of the person authorized to bind Party A to this agreement.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: party_a_title
+      label: Party A Signer Title
+      hint: Role of the signer, such as Project Manager or Owner.
       type: text
       options: []
       required: false
-    - id: 3
-      name: signature_date
-      label: Date
-      hint: null
+    - id: 7
+      name: party_b_company
+      label: Party B Company
+      hint: Legal company name of the subcontractor side of the agreement.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: party_b_signer
+      label: Party B Authorized Signer
+      hint: Full name of the person authorized to bind Party B to this agreement.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: party_b_title
+      label: Party B Signer Title
+      hint: Role of the signer, such as Principal or Operations Manager.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: effective_date
+      label: Effective Date
+      hint: Date both parties completed their sign-off.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: signature_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: contractor_name
-      label: Contractor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: subcontractor_name
-      label: Subcontractor
-      hint: null
+      required: true
+    - id: 11
+      name: party_a_confirmation
+      label: Party A Sign-Off Confirmation
+      hint: Party A's authorized signer confirms they reviewed and agree to the full agreement document.
+      type: select_one
+      options:
+      - 'Yes, confirmed'
+      - 'No'
+      required: true
+    - id: 12
+      name: party_b_confirmation
+      label: Party B Sign-Off Confirmation
+      hint: Party B's authorized signer confirms they reviewed and agree to the full agreement document.
+      type: select_one
+      options:
+      - 'Yes, confirmed'
+      - 'No'
+      required: true
+    - id: 13
+      name: witness_name
+      label: Witness Name
+      hint: Optional name of a witness present when both parties signed off.
       type: text
       options: []
       required: false

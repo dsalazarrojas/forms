@@ -1,42 +1,27 @@
-# weekly_feedback_collection - Help Guide
+# Weekly Feedback Collection — Help Guide
+
 ## Purpose
 
-The weekly_feedback_collection form is used to gather user feedback on their experiences with our services. It provides a structured format for users to provide their thoughts and suggestions on topics, satisfaction, and areas for improvement.
+This form collects short weekly feedback from employees, clients, or program participants about their current work and experience with your services. It is used by team leads and operations staff to spot issues early and plan improvements for the following week. Each submission captures what the respondent is working on, a satisfaction rating, what went well, and concrete suggestions for change.
 
-## How To Complete This Form
+## How to Complete This Form
 
-1. Fill in the "What are you currently working on" field with a brief summary of your current project or task.
-2. Provide any additional comments or thoughts in the "Any additional comments" field if you have any.
-3. Rate your satisfaction with our services by selecting one of the options: Excellent, Good, Fair, or Poor.
-4. If you have any other feedback on your satisfaction, you can specify it in the "If other please specify" field.
-5. Provide any suggestions on how we can improve in the "How can we improve" field.
-6. Enter your email address for internal use.
-7. Enter your phone number for internal use.
-8. Add any weekly suggestions you have in the "Any weekly suggestions" field.
-9. Click the "Submit" button to complete and submit the form.
-10. Review and edit if necessary the "Weekly Feedback Collection Form" text box.
+1. Select the Monday of the week you are reviewing and summarize your current focus in one sentence.
+2. Choose your overall satisfaction rating and add detail in 'What Went Well' and 'How Can We Improve'.
+3. Use 'Additional Comments' and 'Suggestions for Next Week' for anything else on your mind.
+4. Leave the email blank to stay anonymous, or include it if you would like a direct reply. Review and submit.
 
 ## Field-by-Field Explanation
 
-* **What are you currently working on**: A text box where you can input the name and description of the current project or task you are working on.
-* **Any additional comments**: A text box where you can provide any additional comments or thoughts you have.
-* **What did you enjoy about our services**: A dropdown menu with four options: Excellent, Good, Fair, or Poor.
-* **If other please specify**: A text box where you can provide any other feedback on your satisfaction.
-* **How can we improve**: A text box where you can provide any suggestions on how we can improve.
-* **Email**: A text box where you can enter your email address for internal use.
-* **Phone**: A text box where you can enter your phone number for internal use.
-* **Any weekly suggestions**: A text box where you can add any weekly suggestions you have.
-* **Weekly Feedback Collection Form**: A text box for you to review and edit the form's text content.
-* **Category**: A dropdown menu where you can select one or more categories: Business Forms, User Forms, or Product Forms.
-* **Submit**: A button to complete and submit the form.
+* **Week Starting** — Monday of the feedback week. Keeps responses grouped for weekly review.
+* **What Are You Currently Working On?** — Brief task or project summary, e.g., 'Q2 campaign QA'. Helps readers connect feedback to context.
+* **Overall Satisfaction With Our Services** — Select Excellent, Good, Fair, or Poor. This is the quantitative pulse for the week.
+* **What Did You Enjoy or What Went Well?** — Share a highlight or helpful interaction. Optional but encouraged.
+* **How Can We Improve?** — One concrete suggestion. Be specific so the team can act on it.
+* **Additional Comments** — Free-form space for any other thoughts.
+* **Email Address** — Optional. Add your address only if you want follow-up; otherwise leave blank for anonymous feedback.
+* **Suggestions for Next Week** — Ideas or support you would like to see next week.
 
-## Tips
+## Before Publishing
 
-* Make sure to enter accurate and up-to-date information in each field.
-* Use the "What are you currently working on" field to keep track of your current projects and tasks.
-* Provide clear and concise feedback in the "Any additional comments" field.
-* Be specific with your satisfaction rating and provide explanations in the "If other please specify" field if necessary.
-* Use the "Any weekly suggestions" field to share any ideas or proposals you have.
-* Review and edit the "Weekly Feedback Collection Form" text box for accuracy.
-* Select the correct category for your feedback in the "Category" field.
-* Submit the form completely before closing it to ensure that all required fields are filled.
+Decide whether you need identified or anonymous feedback — this version makes email optional so both are possible. If your organization requires consent to contact respondents, add a short consent line linked to your privacy notice and set who can view results. Schedule a fixed review time each week so submissions are actually read and acted on; otherwise response rates will drop. Customize the satisfaction scale wording if your team uses a different standard (e.g., NPS or 1–5), and remove the date field if you auto-stamp weeks in your workflow. Do not promise incentives or outcomes in the form text unless you can deliver them.

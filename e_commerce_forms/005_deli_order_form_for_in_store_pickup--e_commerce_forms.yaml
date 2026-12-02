@@ -4,58 +4,88 @@ inputSchema:
     title: Deli Order Form For In Store Pickup
     pages:
     - id: 1
-      name: title
-      label: Deli Order Form
-      hint: null
+      name: customer_name
+      label: Full Name
+      hint: Your name, to identify your order when you pick it up.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: email
+      label: Email Address
+      hint: A contact email for order confirmation.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A phone number in case we need to reach you about your order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: form_id
-      label: Form Id
-      hint: null
-      type: text
+      name: pickup_date
+      label: Pickup Date
+      hint: The date you plan to pick up your order.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: category
-      label: Sandwiches
-      hint: null
-      type: select_multiple
+      name: pickup_time
+      label: Pickup Time
+      hint: The time you will arrive to pick up your order.
+      type: time
+      options: []
+      required: true
+    - id: 6
+      name: sandwich
+      label: Sandwich Choice
+      hint: Choose the sandwich you would like to order.
+      type: select_one
       options:
       - Grilled Chicken
       - Turkey
       - Veggie
       - Tuna
       - Ham
-      required: false
-    - id: 6
-      name: quantity
-      label: Quantity
-      hint: null
+      required: true
+    - id: 7
+      name: sandwich_quantity
+      label: Sandwich Quantity
+      hint: Enter how many of this sandwich you would like.
       type: number
       options: []
+      required: true
+    - id: 8
+      name: bread
+      label: Bread Choice
+      hint: Choose your preferred bread, if you have one.
+      type: select_one
+      options:
+      - White
+      - Wheat
+      - Rye
+      - Wrap
+      - No Preference
       required: false
-    - id: 7
+    - id: 9
+      name: add_ons
+      label: Add-Ons
+      hint: Select any additional toppings you would like.
+      type: select_multiple
+      options:
+      - Cheese
+      - Lettuce
+      - Tomato
+      - Onions
+      - Mayo
+      - Mustard
+      required: false
+    - id: 10
       name: salad
       label: Salad
-      hint: null
+      hint: Select any salads you would like to add to your order.
       type: select_multiple
       options:
       - Garden
@@ -63,24 +93,10 @@ inputSchema:
       - Greek
       - Spinach
       required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: description
-      label: Description
-      hint: null
+    - id: 11
+      name: special_instructions
+      label: Special Instructions
+      hint: Add any special requests, such as allergy notes or preparation preferences.
       type: text
       options: []
       required: false

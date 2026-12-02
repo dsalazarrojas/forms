@@ -1,63 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: work_day_sign_in_form
+    title: Work Day Sign In Form
     pages:
     - id: 1
-      name: employee
-      label: Employee
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name as it appears in HR records
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: in_time
-      label: In Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 3
-      name: out_time
-      label: Out Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: reason
-      label: Reason
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID or badge number
       type: text
       options: []
-      required: false
-    - id: 5
-      name: date
-      label: Date
-      hint: null
+      required: true
+    - id: 3
+      name: work_date
+      label: Work Date
+      hint: Select the date you are signing in for
       type: date
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: in_time
+      label: Sign-In Time
+      hint: Select the time you arrived or started work
+      type: time
+      options: []
+      required: true
+    - id: 5
+      name: department
+      label: Department
+      hint: Select the department or unit you work in
+      type: select_one
+      options:
+      - Administration
+      - Operations
+      - Finance
+      - Human Resources
+      - IT
+      - Facilities
+      - Other
+      required: true
     - id: 6
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: work_location
+      label: Work Location
+      hint: Enter the building, site, or remote location where you are working today
+      type: text
       options: []
       required: false
     - id: 7
-      name: assigned_user
-      label: Assigned User
-      hint: null
+      name: shift_type
+      label: Shift Type
+      hint: Select the type of shift or attendance for this entry
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Regular Day
+      - Half Day
+      - Overtime
+      - Remote
       required: false
     - id: 8
-      name: assigned_user_label
-      label: Assigned User Label
-      hint: null
+      name: notes
+      label: Notes
+      hint: Add any relevant notes, such as late arrival reason or assignment details
       type: text
       options: []
       required: false

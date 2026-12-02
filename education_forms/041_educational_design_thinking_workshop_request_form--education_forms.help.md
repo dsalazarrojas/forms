@@ -1,52 +1,37 @@
 # Educational Design Thinking Workshop Request Form - Help Guide
-## Purpose
-This form is designed to capture information for educational design thinking workshops. It helps workshop organizers understand your needs and preferences, allowing us to tailor the workshop to suit your requirements.
 
+## Purpose
+
+Teachers, department heads, and program leads use this form to request a design thinking workshop for their group. It captures the requester's contact details, the workshop format they have in mind, their learning goals, and the logistics such as dates, location, duration, frequency, participants, and language. The coordinator uses these details to scope and schedule a workshop that matches the group's needs.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
 
-1. Enter your contact details, including your name and job title (if applicable).
-2. Choose the correct dates and duration for the workshop.
-3. Answer "Yes" or "No" for the goals, logistics, and workshop type fields based on your needs.
-4. Provide additional details for goals (if applicable).
-5. Select the workshop location (if applicable).
-6. Choose the workshop type and frequency (if applicable).
-7. Specify the workshop capacity and language (if applicable).
-8. Provide any additional information about the workshop (if applicable).
+1. Enter your **Contact Name**, **Contact Email**, and, if convenient, your **Contact Phone**.
+2. Add your **Organization**, **Job Title**, and department if that helps the coordinator.
+3. Choose a **Workshop Type** that best matches what you want.
+4. Describe your **Workshop Goals** so the facilitator can tailor the content.
+5. Provide the logistics you can, such as **Workshop Location**, **Start Date**, **End Date**, **Start Time**, **Duration**, **Frequency**, expected **Participants**, and **Workshop Language**.
+6. Add anything else in **Additional Information**, then submit.
 
 ## Field-by-Field Explanation
-* **Contact Details**: Enter your name, email, phone number, organization, and job title to ensure we can reach out to you.
-* **Contact Name**: Enter your name as it appears on your business card or email signature.
-* **Contact Email**: Enter your email address that we can use to contact you.
-* **Contact Phone**: Enter your phone number to ensure we can reach you if needed.
-* **Organization**: Enter your institution name (if applicable).
-* **Job Title**: Enter your job title (if applicable).
-* **Department**: Enter your department name (if applicable).
-* **Dates and Duration**: Enter the start and end dates of the workshop you are requesting, and the expected duration.
-* **Goals**: Answer "Yes" if you have specific goals for the workshop, and "No" otherwise.
-* **Goals Details**: If you answered "Yes" to the previous question, please provide more details about your goals.
-* **Logistics**: Answer "Yes" if you need specific logistics support, and "No" otherwise.
-* **Workshop Location**: Enter the location for the workshop (if applicable).
-* **Workshop Type**: Choose "Yes" if you have a specific workshop type in mind, and "No" otherwise.
-* **Workshop Frequency**: Answer "Yes" if you need the workshop on a regular schedule, and "No" otherwise.
-* **Workshop Capacity**: Choose "Yes" if you need a specific capacity for the workshop, and "No" otherwise.
-* **Workshop Language**: Choose "Yes" if you need a specific language for the workshop, and "No" otherwise.
-* **Workshop Additional Information**: Enter any additional information about the workshop (if applicable).
-* **Workshop Start Date**: Enter the start date of the workshop (if applicable).
-* **Workshop End Date**: Enter the end date of the workshop (if applicable).
-* **Workshop Start Time**: Enter the start time of the workshop (if applicable).
-* **Workshop Duration**: Enter the duration of the workshop (if applicable).
-* **Workshop Type**: Choose "Yes" if you have a specific workshop type in mind, and "No" otherwise.
-* **Workshop Location**: Enter the location for the workshop (if applicable).
-* **Workshop Frequency**: Choose "Yes" if you need the workshop on a regular schedule, and "No" otherwise.
-* **Workshop Capacity**: Choose "Yes" if you need a specific capacity for the workshop, and "No" otherwise.
-* **Workshop Language**: Choose "Yes" if you need a specific language for the workshop, and "No" otherwise.
-* **Workshop Additional Information**: Enter any additional information about the workshop (if applicable).
 
+* **Contact Name** (Required): Your name so the coordinator can reach you.
+* **Contact Email** (Required): Your email for confirmation and scheduling.
+* **Contact Phone** (Optional): A phone number where you can be reached.
+* **Organization** (Optional): The school, department, or group requesting the workshop.
+* **Job Title** (Optional): Your role within the organization.
+* **Workshop Type** (Required): The kind of workshop you have in mind, such as an innovation sprint or curriculum design.
+* **Workshop Goals** (Required): What you want participants to learn or accomplish.
+* **Workshop Location** (Optional): Where the workshop will take place, if you have a venue.
+* **Workshop Start Date** (Optional): The date you want the workshop to begin.
+* **Workshop End Date** (Optional): The date the workshop would end.
+* **Workshop Start Time** (Optional): The preferred start time.
+* **Workshop Duration** (Optional): How long the workshop should last, in hours.
+* **Workshop Frequency** (Optional): Whether it is a one-time session or recurring.
+* **Expected Participants** (Optional): How many participants you expect.
+* **Workshop Language** (Optional): The language the workshop should be delivered in.
+* **Additional Information** (Optional): Anything else the coordinator should know.
 
-## Tips
-* Please answer all fields that are marked as required (true).
-* If you're unsure about any field, please feel free to ask us for clarification.
-* If you have any additional information or questions, please enter it in the workshop additional information field.
-* Please submit the form and we will review it to ensure we can tailor the workshop to your needs.
+## Before Publishing
+
+Assign a coordinator to receive and respond to submissions, and define your scheduling window and any venue or budget constraints before you open the form. Decide whether you need to collect phone numbers or if email is enough, and keep only the contact and scheduling details needed to run the workshop. If your group charges for workshops or needs advance notice, state that expectation so requesters plan accordingly.

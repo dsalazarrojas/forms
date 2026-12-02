@@ -1,36 +1,34 @@
 # Medical Device Survey - Help Guide
+
 ## Purpose
-This form is designed to collect feedback and information about the performance, usability, and safety of medical devices. It is intended to be used by healthcare professionals to provide insight into the effectiveness and safety of various medical devices, including their usability and performance. This survey will help us identify areas of improvement for the devices and make informed decisions to enhance patient care and safety.
+This survey collects feedback from healthcare professionals, technicians, and patients about a specific medical device. It gathers the respondent's role, the device's identity and category, how often it is used, and structured ratings of performance, usability, reliability, and overall satisfaction, plus descriptions of any safety concerns or usability problems. The survey team uses the responses to understand how devices perform in real use and to decide where product improvements or training are needed.
 
 ## How To Complete This Form
-1. Select one of the options for each category (Usability, Performance, and Safety).
-2. Choose the correct option that best describes your experience with the medical device.
-3. Provide as much detail as possible to help us understand your experience.
+1. Tell us your role, then identify the device you are giving feedback on by name (and model number if you know it).
+2. Select the device category and roughly how often you use it.
+3. Rate the device on performance, usability, and reliability using the 1-5 scales and the reliability options.
+4. Select any safety concerns you have experienced, and describe any concern in the text box so we understand what happened.
+5. Select any usability issues you have run into, then give your overall satisfaction rating.
+6. Use the additional comments box for anything else the team should know.
 
 ## Field-by-Field Explanation
 
-* **Device Model** (`medical_device_model`, `text`, `not required`): Please enter the name of the medical device model you are providing feedback on.
-* **Device Category** (`device_category`, `select_one`, `not required`): Select the category that best describes the medical device (Option 1, Option 2, Option 3, Option 4, Option 5, Option 6, Option 7, Option 8).
-* **Usability** (`medical_device_survey_usability`, `text`, `not required`): Please provide feedback on the usability of the medical device.
-* **Performance** (`medical_device_survey_performance`, `text`, `not required`): Please provide feedback on the performance of the medical device.
-* **Safety** (`medical_device_survey_safety`, `text`, `not required`): Please provide feedback on the safety of the medical device.
-* **Safety Hazard** (`medical_device_survey_safety_hazard`, `select_multiple`, `not required`): Select any safety hazards you have experienced with the medical device (Option 9, Option 10, Option 11).
-* **Safety Hazard 2** (`medical_device_survey_safety_hazard2`, `select_one`, `not required`): Select any additional safety hazards you have experienced with the medical device (Option 12, Option 13, Option 14).
-* **Usability 2** (`medical_device_survey_usability2`, `text`, `not required`): Please provide additional feedback on the usability of the medical device.
-* **Performance** (`medical_device_survey_performance`, `text`, `not required`): Please provide feedback on the performance of the medical device.
-* **Safety** (`medical_device_survey_safety`, `text`, `not required`): Please provide feedback on the safety of the medical device.
-* **Usability 3** (`medical_device_survey_usability3`, `text`, `not required`): Please provide feedback on the usability of the medical device.
-* **Usability 4** (`medical_device_survey_usability4`, `text`, `not required`): Please provide feedback on the usability of the medical device.
-* **Report** (`medical_device_report`, `text`, `not required`): Please provide any additional comments or information you would like to report.
-* **Usability 5** (`medical_device_survey_usability5`, `text`, `not required`): Please provide feedback on the usability of the medical device.
-* **Safety 3** (`medical_device_survey_safety3`, `text`, `not required`): Please provide feedback on the safety of the medical device.
-* **Safety 4** (`medical_device_survey_safety4`, `text`, `not required`): Please provide feedback on the safety of the medical device.
-* **Usability 6** (`medical_device_survey_usability6`, `text`, `not required`): Please provide feedback on the usability of the medical device.
-* **Safety 5** (`medical_device_survey_safety5`, `text`, `not required`): Please provide feedback on the safety of the medical device.
-* **Usability 7** (`medical_device_survey_usability7`, `text`, `not required`): Please provide feedback on the usability of the medical device.
-* **Safety 6** (`medical_device_survey_safety6`, `text`, `not required`): Please provide feedback on the safety of the medical device.
-* **Usability 8** (`medical_device_survey_usability8`, `text`, `not required`): Please provide feedback on the usability of the medical device.
-* **Safety 7** (`medical_device_survey_safety7`, `text`, `not required`): Please provide feedback on the safety of the medical device.
-* **Usability 9** (`medical_device_survey_usability9`, `text`, `not required`): Please provide feedback on the usability of the medical device.
+* **How Do You Use This Device?**: select_one, required. Your role: clinician, physician, technician, patient or caregiver, or other.
+* **Device Name**: text, required. The name of the device you are giving feedback on.
+* **Device Model or Serial Number**: text, optional. The model number, if you know it, helps identify the exact device.
+* **Device Category**: select_one, required. Diagnostic, therapeutic, monitoring, assistive/mobility, or other.
+* **How Often Do You Use It?**: select_one, required. Daily, weekly, monthly, or rarely.
+* **Performance Rating**: select_one, required. How well the device does what it is supposed to do.
+* **Usability Rating**: select_one, required. How easy the device is to set up and use.
+* **Safety Concerns Experienced**: select_multiple, required. Malfunctions, unclear instructions, unexpected alarms, a near-miss or injury, or none.
+* **Describe Any Safety Concern**: textarea, optional. A detailed description of any safety concern you selected above.
+* **Usability Issues Experienced**: select_multiple, required. Common usability problems, or "no usability issues".
+* **Reliability Rating**: select_one, required. Whether the device is always reliable, mostly reliable, sometimes fails, or frequently fails.
+* **Overall Satisfaction**: select_one, required. Your overall impression from very dissatisfied to very satisfied.
+* **Additional Comments**: textarea, optional. Anything else you would like the survey team to know.
 
-Note: If you need help or have questions, please do not hesitate to contact us.
+## Before Publishing
+- This survey gathers structured feedback and is not a clinical validation or certification of the device. Do not present the results as proof of device safety or regulatory compliance, and do not use a single survey response to make claims about a device's medical effectiveness.
+- Reports on this data should treat safety concerns as leads to investigate rather than confirmed incidents; the "Describe Any Safety Concern" box relies on self-reported accounts that may need follow-up and verification.
+- If this survey is distributed publicly, state who is running it and how the responses will be used, and keep any identifying respondent details confidential.
+- Make sure the device category list and the safety/usability options reflect the devices you actually survey — remove any option your team cannot act on.

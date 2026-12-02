@@ -1,72 +1,82 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: internship_completion_check_out_form
+    title: Internship Completion Check-Out Form
     pages:
     - id: 1
-      name: feedback
-      label: feedback
-      hint: null
+      name: intern_name
+      label: Intern Full Name
+      hint: Your full name as it appears in your internship record
       type: text
       options: []
       required: true
     - id: 2
-      name: confirm_completion
-      label: confirm_completion
-      hint: null
-      type: text
+      name: intern_email
+      label: Email Address
+      hint: Email where your completion confirmation will be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: submit
-      label: submit
-      hint: null
+      name: department
+      label: Department or Program
+      hint: Department, lab, or program where you interned
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: submitter
-      label: submitter
-      hint: null
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Name of the supervisor who oversaw your internship
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: submitting_time
-      label: submitting_time
-      hint: null
-      type: time
+      name: internship_start_date
+      label: Internship Start Date
+      hint: First day of your internship
+      type: date
       options: []
       required: true
     - id: 6
-      name: confirm_completed_date
-      label: confirm_completed_date
-      hint: null
+      name: internship_end_date
+      label: Internship End Date
+      hint: Last day of your internship
       type: date
       options: []
       required: true
     - id: 7
-      name: confirm_completed_location
-      label: confirm_completed_location
-      hint: null
+      name: completion_status
+      label: Completion Status
+      hint: Choose the option that best describes your internship outcome
+      type: select_one
+      options:
+      - Completed — All Requirements Met
+      - Completed with Outstanding Items
+      - Early Completion — Approved
+      - Did Not Complete
+      required: true
+    - id: 8
+      name: equipment_returned
+      label: Equipment and Access Returned?
+      hint: Confirm whether ID badge, keys, laptop, and other items have been returned
+      type: select_one
+      options:
+      - Yes — All Items Returned
+      - Some Items Still Outstanding
+      - No Items to Return
+      required: true
+    - id: 9
+      name: feedback
+      label: Feedback on Your Internship Experience
+      hint: Share what you learned and any suggestions for future interns
       type: text
       options: []
       required: false
-    - id: 8
-      name: confirm_completed_supervisor
-      label: confirm_completed_supervisor
-      hint: null
+    - id: 10
+      name: forwarding_address
+      label: Forwarding Address or Contact for Follow-Up
+      hint: Where we can send your certificate or contact you about alumni opportunities
       type: text
       options: []
       required: false

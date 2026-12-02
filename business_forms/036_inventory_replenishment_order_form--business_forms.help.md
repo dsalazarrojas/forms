@@ -1,64 +1,59 @@
 # Inventory Replenishment Order Form - Help Guide
+
 ## Purpose
-This form is used to create, edit, or manage inventory replenishment orders for businesses and their associated forms.
+
+This form lets staff request restocking for inventory items that are low, out of stock, or in seasonal demand. It collects who is ordering, which department or location needs the stock, and the details of the item being reordered - name, quantity, unit, and the reason it is needed. The purchasing or warehouse team uses the submitted form to place the order, prioritize urgent requests, and confirm delivery to the right location.
 
 ## How To Complete This Form
-1. Select the type of form you want to use: 
-   - Choose from "Business Forms" or "Order Forms" using the "Business Forms" or "Order Forms" select options. 
+
+1. Enter your name and email, then the department, store, or warehouse that needs the stock.
+2. Select the date the order is requested and, if urgent, the date the items need to arrive.
+3. In the Item to Reorder field, enter the item's name or SKU, the quantity needed, and the unit that quantity refers to.
+4. If you know the current stock level, enter it so the purchasing team can prioritize the request.
+5. Select the reason for the reorder, add a preferred supplier if one is required, and finish with any special instructions in Order Notes.
 
 ## Field-by-Field Explanation
-* **Business Forms** (`business_forms`, select_multiple, required: false): Select the business forms you want to involve in the order.
-  - This field is used to select multiple business forms that are involved in the order. 
-* **Order Forms** (`order_forms`, select_multiple, required: false): Select the order forms you want to involve in the order.
-  - This field is used to select multiple order forms that are involved in the order.
-* **Business Forms ID** (`business_forms_id`, text, required: false): Enter the Business Forms ID.
-  - This field is used to input the ID of the business form.
-* **Business Forms Name** (`business_forms_name`, text, required: false): Enter the Business Forms Name.
-  - This field is used to input the name of the business form.
-* **Order Forms ID** (`order_forms_id`, text, required: false): Enter the Order Forms ID.
-  - This field is used to input the ID of the order form.
-* **Order Forms Name** (`order_forms_name`, text, required: false): Enter the Order Forms Name.
-  - This field is used to input the name of the order form.
-* **Date** (`date`, date, required: false): Select the date.
-  - This field is used to select a date for the order.
-* **Time** (`time`, time, required: false): Select the time.
-  - This field is used to select a time for the order.
-* **Note** (`note`, note, required: false): Enter a note for the order.
-  - This field is used to input a note for the order.
-* **Email** (`email`, email, required: false): Enter the email.
-  - This field is used to input the email of the person involved.
-* **Phone** (`phone`, text, required: false): Enter the phone number.
-  - This field is used to input the phone number of the person involved.
-* **Business Forms** (`business_forms`, select_multiple, required: false): Select the business forms you want to involve in the order.
-  - This field is used to select multiple business forms that are involved in the order.
-* **Order Forms** (`order_forms`, select_multiple, required: false): Select the order forms you want to involve in the order.
-  - This field is used to select multiple order forms that are involved in the order.
-* **Business Forms Title** (`business_forms_title`, text, required: false): Enter the Business Forms Title.
-  - This field is used to input the title of the business form.
-* **Business Forms Description** (`business_forms_description`, text, required: false): Enter the Business Forms Description.
-  - This field is used to input the description of the business form.
-* **Order Forms Title** (`order_forms_title`, text, required: false): Enter the Order Forms Title.
-  - This field is used to input the title of the order form.
-* **Order Forms Description** (`order_forms_description`, text, required: false): Enter the Order Forms Description.
-  - This field is used to input the description of the order form.
-* **Business Forms URL** (`business_forms_url`, text, required: false): Enter the Business Forms URL.
-  - This field is used to input the URL of the business form.
-* **Business Forms Status** (`business_forms_status`, text, required: false): Enter the Business Forms Status.
-  - This field is used to input the status of the business form.
-* **Order Forms URL** (`order_forms_url`, text, required: false): Enter the Order Forms URL.
-  - This field is used to input the URL of the order form.
-* **Order Forms Status** (`order_forms_status`, text, required: false): Enter the Order Forms Status.
-  - This field is used to input the status of the order form.
-* **Business Forms Date** (`business_forms_date`, date, required: false): Select the date for the business form.
-  - This field is used to select a date for the business form.
-* **Business Forms Time** (`business_forms_time`, time, required: false): Select the time for the business form.
-  - This field is used to select a time for the business form.
-* **Order Forms Date** (`order_forms_date`, date, required: false): Select the date for the order form.
-  - This field is used to select a date for the order form.
-* **Order Forms Time** (`order_forms_time`, time, required: false): Select the time for the order form.
-  - This field is used to select a time for the order form.
 
-## Tips
-- Make sure to fill in all required fields before submitting the form.
-- Double-check the selected options and inputted information for accuracy.
-- If you are unsure about any field, refer to the form's documentation or contact the form administrator for assistance.
+* **Requestor Name**: The name of the person requesting the order.
+	+ Type: Text
+	+ Required: True
+* **Requestor Email**: The address where order confirmations and updates are sent.
+	+ Type: Email
+	+ Required: True
+* **Department or Location**: The department, store, or warehouse the order is for.
+	+ Type: Text
+	+ Required: True
+* **Order Date**: The date the order is being requested.
+	+ Type: Date
+	+ Required: True
+* **Needed By Date**: The date the items should arrive, used when the order is urgent.
+	+ Type: Date
+	+ Required: False
+* **Item to Reorder**: The name or SKU of the item being requested.
+	+ Type: Text
+	+ Required: True
+* **Quantity Needed**: The number of units to order.
+	+ Type: Number
+	+ Required: True
+* **Unit of Measure**: The unit the quantity refers to - each, box, case, pallet, and so on.
+	+ Type: Select One
+	+ Required: True
+* **Current Stock Level**: The current on-hand stock for the item, if known, used to prioritize the order.
+	+ Type: Number
+	+ Required: False
+* **Reason for Reorder**: The main reason the item needs replenishment.
+	+ Type: Select One
+	+ Required: True
+* **Preferred Supplier**: The supplier to order from, if one is preferred.
+	+ Type: Text
+	+ Required: False
+* **Order Notes**: Special instructions for purchasing or delivery.
+	+ Type: Text
+	+ Required: False
+
+## Before Publishing
+
+- Submitting this form is a request, not an approval. Make it clear that orders are only placed after the purchasing team (or an approver) confirms the request, so the form is not mistaken for an authorized purchase.
+- Do not collect payment card details or bank information on this form - replenishment should go through the established purchasing process, not a public order form.
+- If the order could exceed a spending threshold or involve a regulated item, link to the relevant procurement policy so requestors know what applies.
+- Confirm who receives the submissions and how quickly they are reviewed, and state whether urgent requests should also be flagged by phone or ticket system.

@@ -1,47 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: spin_to_win_participation_form
+    title: Spin to Win Prize Draw Entry Form
     pages:
     - id: 1
       name: user_info
-      label: User Info
-      hint: null
+      label: Full Name
+      hint: Your name as it should appear on the winner announcement and any prize voucher.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
+      label: Email Address
+      hint: Where your prize code or win confirmation is sent — double-check the spelling.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_number
-      label: Contact Number
-      hint: null
+      label: Mobile Number
+      hint: Only needed if you'd like to be reached by phone or text about a win.
       type: text
       options: []
       required: false
     - id: 4
       name: spin_to_win_participation_form_date
-      label: Participation Date
-      hint: null
+      label: Date of Spin
+      hint: The day you played the wheel; online players can copy it from their confirmation screen.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: spin_to_win_participation_form_time
-      label: Participation Time
-      hint: null
+      label: Time of Spin
+      hint: Roughly what time you played — helps us match your entry to a wheel session.
       type: time
       options: []
-      required: false
+      required: true
     - id: 6
       name: spin_to_win_participation_form_participated_since
-      label: Participated Since
-      hint: null
+      label: Is This Your First Spin?
+      hint: Yes or No — first-time players get a bonus token in some campaigns.
       type: select_one
       options:
       - 'Yes'
@@ -49,8 +49,8 @@ inputSchema:
       required: false
     - id: 7
       name: spin_to_win_participation_form_participated_until
-      label: Participated Until
-      hint: null
+      label: Previous Winner?
+      hint: Yes or No — some prizes are limited to entrants who haven't won this campaign before.
       type: select_one
       options:
       - 'Yes'
@@ -58,72 +58,77 @@ inputSchema:
       required: false
     - id: 8
       name: spin_to_win_participation_form_participation_type
-      label: Participation Type
-      hint: null
+      label: How Did You Hear About Us?
+      hint: Choose all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Instagram
+      - Facebook
+      - Google Search
+      - Friend or Family
+      - In-store Sign
+      - Email Newsletter
       required: false
     - id: 9
       name: spin_to_win_participation_form_entry_date
-      label: Entry Date
-      hint: null
+      label: Date of Birth
+      hint: Used only to confirm you meet the minimum age in the official rules.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
       name: spin_to_win_participation_form_entry_time
-      label: Entry Time
-      hint: null
+      label: Best Time to Reach You
+      hint: If you win a call-based prize, we'll try around this time.
       type: time
       options: []
       required: false
     - id: 11
       name: spin_to_win_participation_form_participation_reason
-      label: Participation Reason
-      hint: null
+      label: What Are You Hoping to Win?
+      hint: Just for fun — and it helps us pick better prizes next round.
       type: text
       options: []
       required: false
     - id: 12
       name: spin_to_win_participation_form_terms_and_conditions
-      label: Terms and Conditions
-      hint: null
+      label: Terms Acceptance
+      hint: Type "I agree" to accept the official promotion rules linked at the top of this page.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
       name: spin_to_win_participation_form_additional_info
       label: Additional Info
-      hint: null
+      hint: Anything else we should know, such as accessibility needs for prize collection.
       type: text
       options: []
       required: false
     - id: 14
       name: spin_to_win_participation_form_participation_status
-      label: Participation Status
-      hint: null
+      label: Notification Preference
+      hint: How we should contact you if you win.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - Email
+      - Phone Call
+      - Text Message
+      required: true
     - id: 15
       name: spin_to_win_participation_form_eligibility
-      label: Eligibility
-      hint: null
+      label: Eligibility Confirmations
+      hint: Check every box that applies — both must be checked to enter.
       type: select_multiple
+      options:
+      - I am 18 or older
+      - I am entering from within the promotion region
+      required: true
+    - id: 16
+      name: spin_to_win_participation_form_participation_status_updated
+      label: Winner Announcement Consent
+      hint: Yes or No — may we announce your first name and city if you win?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 16
-      name: spin_to_win_participation_form_participation_status_updated
-      label: Participation Status Updated
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
       required: false

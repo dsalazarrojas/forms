@@ -4,195 +4,90 @@ inputSchema:
     title: Palliative Care Education Workshop Evaluation Form
     pages:
     - id: 1
-      name: participant_feedback
-      label: participant feedback
-      hint: null
-      type: note
+      name: workshop_title
+      label: Workshop Title
+      hint: Enter the name of the workshop you attended, if you know it.
+      type: text
       options: []
       required: false
     - id: 2
-      name: workshop_satisfaction
-      label: workshop satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
+      name: workshop_date
+      label: Workshop Date
+      hint: Select the date of the workshop you attended.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: workshop_content
-      label: workshop content
-      hint: null
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: Rate your overall experience with the workshop.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
     - id: 4
-      name: workshop_relevance
-      label: workshop relevance
-      hint: null
-      type: select_multiple
+      name: content_relevance
+      label: Content Relevance
+      hint: Rate how relevant the workshop content was to your daily work.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very relevant
+      - Relevant
+      - Somewhat relevant
+      - Not relevant
+      required: true
     - id: 5
-      name: participant_satisfaction
-      label: participant satisfaction
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: knowledge_gained
+      label: Improved Understanding
+      hint: Tell us how much you agree that the workshop increased your understanding of the topic.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 6
-      name: suggestions_for_improvement
-      label: suggestions for improvement
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: pace_and_structure
+      label: Pace and Structure
+      hint: Rate how well the workshop was paced and organized.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 7
-      name: additional_comments
-      label: additional comments
-      hint: null
-      type: note
+      name: suggestions_for_improvement
+      label: Suggestions for Improvement
+      hint: Tell us what we could do better in future workshops. Include specific examples if you can.
+      type: text
       options: []
       required: false
     - id: 8
-      name: participant_feedback
-      label: participant feedback
-      hint: null
-      type: note
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other feedback about the workshop or topics you would like covered next time.
+      type: text
       options: []
       required: false
     - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: participant_name
+      label: Your Name
+      hint: Optional — your name is only used to follow up on your feedback and is not required to submit the form.
+      type: text
       options: []
       required: false
     - id: 10
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: workshop_title
-      label: workshop title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: workshop_date
-      label: workshop date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: workshop_time
-      label: workshop time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: participant_name
-      label: participant name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: participant_title
-      label: participant title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: minimalist
-      label: minimalist
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: minimalists
-      label: minimalists
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
       name: participant_email
-      label: participant email
-      hint: null
+      label: Your Email Address
+      hint: Optional — provide an email if you are open to being contacted about your feedback or future workshops.
       type: email
       options: []
-      required: false
-    - id: 19
-      name: participant_phone
-      label: participant phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: minimal_aek
-      label: minimal aek
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: participant_name_ek
-      label: participant name ek
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: participant_title_ek
-      label: participant title ek
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_aek
-      label: participant aek
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: participant_aek
-      label: participant aek
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: participant_aek
-      label: participant aek
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

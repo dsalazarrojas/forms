@@ -4,69 +4,131 @@ inputSchema:
     title: Employee Earnings Overview
     pages:
     - id: 1
-      name: employee_earnings_overview
-      label: employee_earnings_overview
-      hint: null
+      name: employee_name
+      label: Employee Full Name
+      hint: Enter the full name of the employee whose earnings are being reviewed.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: employee_id
+      label: Employee ID
+      hint: Enter the employee ID number from your HR or payroll system.
       type: text
       options: []
       required: false
-    - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - Employee Information Forms
-      - Other
-      required: false
     - id: 3
-      name: description
-      label: description
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the employee's department or team.
       type: text
       options: []
       required: false
     - id: 4
-      name: description
-      label: description
-      hint: null
+      name: pay_period_start
+      label: Pay Period Start Date
+      hint: Select the first day of the pay period covered by this overview.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: pay_period_end
+      label: Pay Period End Date
+      hint: Select the last day of the pay period covered by this overview.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: base_pay
+      label: Base Pay or Salary
+      hint: Enter the base pay or salary for the period, before deductions.
       type: text
       options: []
       required: false
-    - id: 5
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      - Option 3
-      required: false
-    - id: 6
-      name: output_file
-      label: output_file
-      hint: null
-      type: select_one
-      options:
-      - 027 employee earnings overview--employee information forms
-      - other
-      - Option 3
-      required: false
     - id: 7
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
+      name: hourly_rate
+      label: Hourly Rate
+      hint: Enter the employee's hourly rate, if they are paid hourly.
+      type: text
       options: []
       required: false
     - id: 8
-      name: output_file
-      label: output_file
-      hint: null
+      name: hours_worked
+      label: Hours Worked
+      hint: Enter the total hours worked during the period, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: overtime_hours
+      label: Overtime Hours
+      hint: Enter the number of overtime hours worked during the period, if any.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: bonuses_commissions
+      label: Bonuses or Commissions
+      hint: Enter any bonuses or commissions earned during the period.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: total_gross_pay
+      label: Total Gross Earnings
+      hint: Enter the employee's total gross earnings for the period before taxes and deductions.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: deductions_applied
+      label: Deductions Applied
+      hint: Select the main deductions applied to the employee's earnings.
+      type: select_multiple
+      options:
+      - Federal or state tax withholding
+      - Social Security and Medicare
+      - Health insurance premiums
+      - Retirement contributions
+      - Court-ordered deductions
+      - Other
+      required: false
+    - id: 13
+      name: net_pay
+      label: Net Pay
+      hint: Enter the net pay the employee received after taxes and deductions, if available.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: payment_method
+      label: Payment Method
+      hint: Select how the employee received this payment.
       type: select_one
       options:
-      - 027 employee earnings overview--employee information forms
-      - other
-      - Option 3
+      - Direct deposit
+      - Paper check
+      - Payroll card
+      - Other
+      required: false
+    - id: 15
+      name: pay_date
+      label: Pay Date
+      hint: Select the date the earnings were paid.
+      type: date
+      options: []
+      required: true
+    - id: 16
+      name: prepared_by
+      label: Prepared By
+      hint: Enter the name of the HR or payroll staff member who prepared this overview.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: notes
+      label: Notes
+      hint: Add any notes about adjustments, corrections, or questions regarding this earnings overview.
+      type: text
+      options: []
       required: false

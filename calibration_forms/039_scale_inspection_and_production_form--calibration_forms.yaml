@@ -1,79 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: scale_inspection_and_production_form
+    title: Scale Inspection and Production Form
     pages:
     - id: 1
       name: equipment_details
       label: Equipment Details
-      hint: null
+      hint: Enter the name, model, and serial number of the scale being inspected or produced.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: production_plan
       label: Production Plan
-      hint: null
+      hint: Describe the production plan or batch being worked on, including quantity and timeline.
       type: text
       options: []
       required: false
     - id: 3
       name: production_status
       label: Production Status
-      hint: Select production status
+      hint: Select the current status of the production batch.
       type: select_one
       options:
       - In Progress
       - Complete
-      required: false
+      - On Hold
+      - Cancelled
+      required: true
     - id: 4
       name: issues
-      label: Issues
-      hint: Select any issues
+      label: Issues Encountered
+      hint: Select any issues found during inspection or production. Choose all that apply, or "No issues" if none.
       type: select_multiple
       options:
-      - In Progress
-      - Complete
+      - Calibration out of tolerance
+      - Equipment malfunction
+      - Material shortage
+      - Safety concern
+      - No issues
       required: false
     - id: 5
       name: notes
       label: Notes
-      hint: null
-      type: note
+      hint: Add any additional comments or explanations about the inspection or production process.
+      type: text
       options: []
       required: false
     - id: 6
       name: approval_date
       label: Approval Date
-      hint: null
+      hint: Enter the date the production was approved, if applicable.
       type: date
       options: []
       required: false
     - id: 7
       name: approval_time
       label: Approval Time
-      hint: null
+      hint: Enter the time the production was approved, if applicable.
       type: time
       options: []
       required: false
     - id: 8
       name: approved_by
       label: Approved By
-      hint: null
+      hint: Enter the name of the person who approved the production.
       type: text
       options: []
       required: false
     - id: 9
       name: email
-      label: Email
-      hint: null
+      label: Contact Email
+      hint: Enter the email address of the person responsible for the equipment or production.
       type: email
       options: []
       required: false
     - id: 10
       name: phone
-      label: Phone
-      hint: null
+      label: Contact Phone
+      hint: Enter the phone number of the person responsible for the equipment or production.
       type: text
       options: []
       required: false

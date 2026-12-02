@@ -1,194 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: submit_your_fca_toronto_profile
+    title: FCA Toronto Profile Submission Form
     pages:
     - id: 1
-      name: profile_details
-      label: Profile Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name exactly as it should appear on your public profile.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: select_image
-      label: select_images
-      hint: Select up to 6 images for your profile
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      required: false
+      name: email_address
+      label: Email Address
+      hint: Used by the FCA Toronto profile team to reach you about your submission. It is not shown on your public profile.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: upload_image
-      label: upload_image
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Include only if you want the profile team to be able to call you about your submission.
       type: text
       options: []
       required: false
     - id: 4
-      name: bio
-      label: bio
-      hint: null
+      name: website_or_portfolio_url
+      label: Website or Portfolio URL
+      hint: Link to your personal site, portfolio, or business page to feature on your profile.
       type: text
       options: []
       required: false
     - id: 5
-      name: contact_info
-      label: contact_info
-      hint: Enter your email or phone number
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: website
-      label: website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: social_media
-      label: social_media
-      hint: null
-      type: select_one
-      options:
-      - Facebook
-      - Instagram
-      - Twitter
-      - YouTube
-      required: false
-    - id: 8
-      name: confirm_email
-      label: confirm_email
-      hint: Confirm your email address
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: confirm_phone
-      label: confirm_phone
-      hint: Confirm your phone number
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: confirm_website
-      label: confirm_website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: confirm_social_media
-      label: confirm_social_media
-      hint: null
+      name: social_media_platforms
+      label: Social Media Platforms to Feature
+      hint: Select every platform for which you are providing a link below.
       type: select_multiple
       options:
       - Facebook
       - Instagram
-      - Twitter
+      - Twitter / X
       - YouTube
+      - LinkedIn
+      - TikTok
+      required: false
+    - id: 6
+      name: social_media_links
+      label: Social Media Links
+      hint: Paste the full web address for each platform you selected above, one per line (for example, https://instagram.com/yourhandle).
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: profile_bio
+      label: Profile Bio
+      hint: A short introduction of roughly 50 to 150 words covering who you are, what you do, and what profile visitors should know about you.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: profile_headline
+      label: Profile Headline or Role
+      hint: One line shown under your name, such as Photographer, Coach, or Community Volunteer.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: profile_images
+      label: Profile Images
+      hint: Paste links to, or file names of, up to 6 photos you have the right to share. Submit only photos of yourself or photos you have permission to use.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: resume_or_cv_link
+      label: Resume or CV Link
+      hint: Optional. Paste a link to an online resume or CV that supports your profile.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: additional_documents_link
+      label: Additional Documents or Links
+      hint: Optional. Anything else the profile team should review, one link per line.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: upload_resume
-      label: resume
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: upload_cover_letter
-      label: cover_letter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: upload_additional_docs
-      label: additional_documents
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: confirm_submit
-      label: confirm_submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: confirm_profile_completion
-      label: confirm_profile_completion
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: confirm_image_upload
-      label: confirm_image_upload
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: confirm_profile_completion_success
-      label: confirm_profile_completion_success
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: confirm_profile_completion_failure
-      label: confirm_profile_completion_failure
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: confirm_form_completion
-      label: confirm_form_completion
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: confirm_upload_image
-      label: confirm_upload_image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: confirm_upload_additional_docs
-      label: confirm_upload_additional_docs
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: confirm_cover_letter_upload
-      label: confirm_cover_letter_upload
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: confirm_resume_upload
-      label: confirm_resume_upload
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: publishing_preference
+      label: Publishing Preference
+      hint: Tell the FCA Toronto team how they may use this submission.
+      type: select_one
+      options:
+      - Publish my profile once it is approved
+      - Send me a preview before anything is published
+      - Hold my profile for now, I will decide later
+      required: true

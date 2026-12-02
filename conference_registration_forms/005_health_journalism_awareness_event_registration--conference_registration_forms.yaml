@@ -4,215 +4,84 @@ inputSchema:
     title: Health Journalism Awareness Event Registration
     pages:
     - id: 1
-      name: event_registration
-      label: Event Registration
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as it should appear on the attendee list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: attendee_details
-      label: Attendee Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: roles
-      label: Roles
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: session_preferences
-      label: Session Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: media_organization
-      label: Media Organization
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: school
-      label: School
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: ngo
-      label: Ngo
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where you want to receive event updates and confirmation.
       type: email
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number the organizers can reach you at if plans change.
       type: text
       options: []
       required: false
-    - id: 11
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: roles
-      label: Role
-      hint: null
-      type: select_multiple
+    - id: 4
+      name: affiliation
+      label: Affiliation
+      hint: Select the type of organization you represent.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Media Organization
+      - Academic Institution
+      - NGO
+      - Government Agency
+      - Other
       required: false
-    - id: 13
+    - id: 5
+      name: role
+      label: Role at the Event
+      hint: Select how you are taking part in the event.
+      type: select_one
+      options:
+      - Attendee
+      - Speaker
+      - Panelist
+      - Press
+      - Student
+      - Volunteer
+      required: false
+    - id: 6
       name: session_preferences
-      label: Session Preference
-      hint: null
+      label: Preferred Sessions
+      hint: Select all sessions you would like to attend.
       type: select_multiple
+      options:
+      - Opening Keynote
+      - Health Reporting Workshop
+      - Data Journalism Panel
+      - Investigative Health Stories
+      - Networking Lunch
+      - Closing Session
+      required: false
+    - id: 7
+      name: dietary_preferences
+      label: Dietary Preferences
+      hint: Note any dietary requirements, such as vegetarian, vegan, or allergies.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: accommodation
+      label: Accommodation Needed
+      hint: Select Yes if you need overnight accommodation arranged for the event.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 14
-      name: roles_2
-      label: Role 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: session_preferences_2
-      label: Session Preference 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: roles_3
-      label: Role 3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: session_preferences_3
-      label: Session Preference 3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: roles_4
-      label: Role 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: session_preferences_4
-      label: Session Preference 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: roles_5
-      label: Role 5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: session_preferences_5
-      label: Session Preference 5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: roles_6
-      label: Role 6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: session_preferences_6
-      label: Session Preference 6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: roles_7
-      label: Role 7
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: session_preferences_7
-      label: Session Preference 7
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 9
+      name: notes
+      label: Questions or Special Needs
+      hint: Add any questions, accessibility needs, or other requests for the organizers.
+      type: note
+      options: []
       required: false

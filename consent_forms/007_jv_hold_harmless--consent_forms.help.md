@@ -1,25 +1,31 @@
-# jv_harmless - Help Guide
+# Joint Venture Hold Harmless Agreement — Help Guide
+
 ## Purpose
-The "jv_harmless" form is designed to collect basic patient information for non-clinical purposes. Please fill out this form if you are a patient seeking medical services.
+This form records the essential terms of a hold harmless arrangement between two parties working together in a joint venture. The party completing it states which activities are covered, who is protected from claims, and when the arrangement takes effect. Project coordinators, contractors, and event organizers use it to document, in writing, that one side will not pursue the other for losses arising from the listed activities. It creates a clear shared record before joint work begins.
 
 ## How To Complete This Form
-1. Fill in your personal details, such as your name, date of birth, and contact information.
-2. Select the type of service you are seeking (Medical Exam, Treatment, Test, or Test Result).
-3. Provide your contact phone number and email address.
-4. Enter your medical record number (if applicable).
-5. Enter your doctor's name and title (if applicable).
+1. Enter the joint venture or project name so the agreement is tied to one specific effort.
+2. Identify both parties: the releasing party (who gives up claims) and the protected party (who is shielded).
+3. Set the effective date and select every activity the arrangement should cover.
+4. Add the governing state and insurance carrier if those details are settled.
+5. Confirm the acknowledgment, then have an authorized signer complete the signature block.
 
 ## Field-by-Field Explanation
-* **Patient Name** (`patient_name`, text, optional): Please enter your name.
-* **Date Of Birth** (`date_of_birth`, date, optional): Enter your date of birth in the format MM/DD/YYYY.
-* **Time Of Service** (`time_of_service`, time, optional): Enter the time of the service you are seeking.
-* **Service Type** (`service_type`, select_multiple, optional): Select one or more services you are seeking (Medical Exam, Treatment, Test, or Test Result).
-* **Contact Phone** (`patient_phone`, text, optional): Enter your contact phone number.
-* **Contact Email** (`patient_email`, email, optional): Enter your email address.
-* **Contact Address** (`patient_address`, text, optional): Enter your contact address.
-* **Medical Record Number** (`medical_record_number`, text, optional): Enter your medical record number (if applicable).
-* **Doctor Name** (`doctor_name`, text, optional): Enter your doctor's name.
-* **Doctor Title** (`doctor_title`, text, optional): Enter your doctor's title.
+* **Joint Venture Or Project Name** (`jv_name`, text, required): Ties this record to one specific venture or activity.
+* **Releasing Party** (`releasing_party`, text, required): The person or organization agreeing not to bring claims.
+* **Protected Party** (`protected_party`, text, required): The person or organization being shielded from those claims.
+* **Effective Date** (`effective_date`, date, required): When the arrangement begins.
+* **Activities Covered** (`covered_activities`, select_multiple, required): The scope of work or risks included.
+* **Governing State** (`governing_state`, text, optional): The state whose law the parties intend to apply.
+* **Insurance Carrier** (`insurance_carrier`, text, optional): The insurer backing the covered activities, if any.
+* **Terms Acknowledgment** (`acknowledgment`, select_one, required): Confirms the signer read and accepts the terms.
+* **Signer Name** (`signer_name`, text, required): The individual signing for the releasing party.
+* **Signer Title** (`signer_title`, text, optional): The signer's role, such as Member or Authorized Officer.
+* **Signature Date** (`signature_date`, date, required): When the agreement was signed.
+* **Contact Email** (`contact_email`, email, optional): Where questions and copies of the signed record go.
 
 ## Tips
-Please fill out the form completely and accurately. If you are unsure about any information, please contact the medical staff for assistance.
+Use each party's full legal name exactly as it appears on contracts or filings, and keep the covered-activity list as specific as you can.
+
+## Before publishing
+Have a qualified attorney review the final terms before either party relies on this record — completing this form does not by itself create an enforceable indemnity, and enforceability requirements differ by state. If your venture needs broad indemnification, additional signatures, or notarization, attach the full agreement rather than relying on this summary alone. Do not collect tax IDs, banking details, or details about specific past claims through this form.

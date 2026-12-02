@@ -1,31 +1,25 @@
-# data_licensing_agreement_form - Help Guide
+# Data Licensing Agreement Request
+
 ## Purpose
-The purpose of this form is to collect information from data providers about their data usage and licensing agreements.
+This form documents a request to license data from a provider and records the requester's agreement to the usage terms. It is used by research teams, organizations, or vendors seeking data access and by the data owner who approves the license, capturing who will use the data, for what purpose, and under which conditions. Each submission covers one data set and one intended use for clear accountability.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Choose the correct data provider from the select_one field.
-2.  Select the organization or research team associated with the data.
-3.  Enter the permitted use of the data.
-4.  Add a note for signatures if necessary.
-5.  Confirm the terms of agreement on a specific date.
-6.  Sign the form to confirm agreement.
+## How to Complete This Form
+Identify the data provider type and the requesting organization, then describe in plain language how the data will be used. Review the overview and compliance notes, indicate whether you accept the terms, add any additional conditions you have negotiated, and sign with your full legal name and date. Do not sign until you have authority to bind your organization to the terms.
 
 ## Field-by-Field Explanation
 
-* **Data Provider** (`dataProvider`, select_one, required: false): Choose the correct data provider for the data you are providing. This will help us understand the origin of the data.
-* **Organization** (`organization`, select_multiple, required: false): Select the organization or research team associated with the data. If there is no specific organization or team, choose "Other" and provide a note if necessary.
-* **Permitted Use** (`permittedUse`, text, required: false): Describe the permitted use of the data. Be as specific as possible about what the data will be used for.
-* **Signatures** (`signatures`, note, required: false): Add a note for signatures if necessary. This is an optional field for additional information.
-* **Terms Acceptance** (`termsAcceptance`, date, required: false): Confirm the terms of agreement on a specific date. Please enter the date you accept the terms.
-* **Acknowledgement** (`acknowledgement`, note, required: false): Add a note for acknowledgement if necessary. This is an optional field for additional information.
-* **Terms and Conditions** (`termsAndConditions`, text, required: false): Describe the terms and conditions of the agreement.
-* **Signature Date** (`signatureDate`, date, required: false): Enter the date you signed the agreement.
-* **Signature Time** (`signatureTime`, time, required: false): Enter the time you signed the agreement.
-* **Signature** (`signature`, text, required: false): Sign the agreement by typing your name and contact information.
-* **Data License Agreement** (`dataLicenseAgreement`, note, required: false): Add a note for the license agreement if necessary. This is an optional field for additional information.
+* **Data Provider Type** (`data_provider`, select one, required): Internal Data Owner, External Vendor, Public or Open Data Source, or Research Partner.
+* **Requesting Organization or Research Team** (`organization`, text, required): Full legal name of the entity requesting the license.
+* **Intended Use of the Licensed Data** (`permitted_use`, text, required): Specific project and purpose; be precise so the provider can assess fit.
+* **Agreement Overview** (`signatures`, note): Summary text only. Read before signing; no input needed.
+* **Do You Accept the Licensing Terms?** (`terms_acceptance`, select one, required): Yes, I accept or No, I do not accept.
+* **Compliance Acknowledgment** (`acknowledgement`, note): Reminder to handle data per the agreement; no input needed.
+* **Additional Terms or Conditions** (`terms_and_conditions`, text, optional): Restrictions, attribution, duration, or territory limits.
+* **Signature Date** (`signature_date`, date, required): Date you sign.
+* **Signature Time (Optional)** (`signature_time`, time, optional): Time of signing if your workflow requires it.
+* **Electronic Signature — Type Your Full Legal Name** (`signature`, text, required): Your typed signature.
+* **Authorization Confirmation** (`data_license_agreement`, note): Final confirmation text; submitting confirms accuracy.
 
-## Tips
-* Please fill in the form accurately and thoroughly.
-* If you need help or have questions, contact form@gic.mx.
+## Before Publishing
+
+Replace generic provider categories and add your actual license terms or a link to the master agreement — this form alone does not create a legally sufficient license without the underlying terms. Clarify whether this flow creates an enforceable agreement or is a request pending legal review, and have counsel review language before use. Add your data protection, attribution, and revocation procedures, and restrict access to signed agreements. Do not claim regulatory compliance or legal sufficiency this template cannot provide on its own.

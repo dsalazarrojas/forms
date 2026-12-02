@@ -1,24 +1,31 @@
-# scaffolding_safety_checklist - Help Guide
+# Scaffolding Safety Checklist - Help Guide
+
 ## Purpose
-The scaffolding safety checklist is a form designed to evaluate the safety of scaffolding in a work site or construction project. It's a tool for workers or supervisors to ensure that the scaffolding is safe and compliant with regulations.
+This checklist documents a point-in-time inspection of a scaffold before work begins or continues. It is used by competent inspectors, supervisors, or safety officers to verify foundation, guardrails, access, planking, tagging, and fall protection. Each completed checklist creates a record of the scaffold's condition and the inspector's determination.
 
 ## How To Complete This Form
-1. Review the form questions carefully and answer each question honestly.
-2. For questions with options, select the answer that best describes your situation.
-3. If you're unsure about any question, discuss it with your supervisor or safety officer.
-4. Complete all questions on each page before moving on to the next page.
+Enter the site, scaffold identifier, inspection date, and inspector name. Work through each component — foundation, guardrails, access, planking, tag status, weather, and PPE — and select the condition that best matches what you see. Describe any defects and the corrective action taken, then set the overall status. If the scaffold is tagged Red or marked Do Not Use, barricade it and notify the supervisor before anyone accesses it.
 
 ## Field-by-Field Explanation
+* **Site or Project Name** (`site_name`, text, required): Job site identifier.
+* **Inspection Date** (`inspection_date`, date, required): Date of inspection.
+* **Inspector Name** (`inspector_name`, text, required): Person conducting the check.
+* **Scaffold Identifier** (`scaffold_identifier`, text, required): Tag, location, or description.
+* **Scaffold Type** (`scaffold_type`, select_one, optional): Tube, system, mobile tower, suspended, or other.
+* **Foundation and Base Condition** (`foundation_condition`, select_one, required): Acceptable, needs attention, or unsafe.
+* **Guardrails and Toe Boards** (`guardrails_toeboards`, select_one, required): In place, missing, or not applicable.
+* **Access and Egress** (`access_condition`, select_one, required): Safe, obstructed, or unsafe.
+* **Planks and Decking** (`planking_condition`, select_one, required): Secure, loose/damaged, or missing.
+* **Scaffold Tag Status** (`tagging_status`, select_one, required): Green, yellow, red, or no tag.
+* **Weather Conditions Considered** (`weather_considered`, select_one, optional): Acceptable, postpone, or indoor.
+* **Fall Protection and PPE** (`ppe_compliance`, select_one, required): Compliant, non-compliant, or not applicable.
+* **Defects or Hazards Found** (`defects_found`, text, required): Details or "None."
+* **Corrective Action Taken or Required** (`corrective_action`, text, optional): Repairs or re-inspection.
+* **Overall Scaffold Status** (`overall_status`, select_one, required): Approved, approved with restrictions, or do not use.
 
-* **Safety Concerns** (`scaffolding_safety_checklist_page_1`, `text`, optional): Describe any safety concerns you have about the scaffolding, such as potential hazards or risks.
-* **Hours Worked This Week** (`scaffolding_safety_checklist_page_2`, `number`, optional): Enter the number of hours you've worked on the scaffolding this week.
-* **Safety Training** (`scaffolding_safety_checklist_page_3`, `select_one`, optional): Select whether you've received safety training on scaffolding, whether you've completed it, or if it's not applicable.
-* **Safety Concerns Description** (`scaffolding_safety_checklist_page_4`, `text`, optional): Provide a description of any safety concerns you have about the scaffolding.
-* **Is Scaffold Inspected?** (`scaffolding_safety_checklist_page_5`, `select_one`, optional): Select whether the scaffolding has been inspected, whether it hasn't, or if it's not applicable.
-* **Number of People Present** (`scaffolding_safety_checklist_page_6`, `number`, optional): Enter the number of people present while working on the scaffolding.
-* **Weather Checked** (`scaffolding_safety_checklist_page_7`, `select_one`, optional): Select whether the weather conditions have been checked for scaffolding safety, whether they haven't, or if it's not applicable.
-* **Safety at Heights** (`scaffolding_safety_checklist_page_8`, `select_one`, optional): Select whether safety measures are in place for working at heights, whether they aren’t, or if it's not applicable.
-* **Hours Worked This Month** (`scaffolding_safety_checklist_page_9`, `number`, optional): Enter the number of hours you've worked on the scaffolding this month.
-* **Report Safety Concerns to Supervisor** (`scaffolding_safety_checklist_page_10`, `select_one`, optional): Select whether you've reported any safety concerns to your supervisor, whether you haven't, or if it's not applicable.
-* **Safety Orientation** (`scaffolding_safety_checklist_page_11`, `select_one`, optional): Select whether you've received safety orientation on scaffolding, whether you've completed it, or if it's not applicable.
-* **Equipment Maintenance Needed** (`scaffolding_safety_checklist_page_12`, `select_one`, optional): Select whether equipment maintenance is needed for the scaffolding, whether it isn’t, or if it's not applicable.
+## Before publishing
+This checklist is an internal inspection record — it does not certify compliance with OSHA, local scaffolding regulations, or manufacturer requirements, and must be completed only by a competent person as defined by those standards. A completed checklist does not authorize use of an unsafe scaffold; any "Do Not Use" determination must be enforced with physical barricading and a tag. Customize scaffold types and tag wording to match your site's actual system, confirm inspection frequency (e.g., after erection, alteration, or weather events), and retain records per your safety policy. Do not imply that the form replaces formal training or engineering approval.
+
+## Tips
+* Inspect before each shift and after any event that could affect stability, such as high winds or an impact.
+* Photograph defects separately and reference the image locations in the defects field — do not embed personal data in photos.

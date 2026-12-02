@@ -12,67 +12,89 @@
 inputSchema:
   type: object
   properties:
-    title: veterinary_continuing_education_recording_consent
+    title: Veterinary Continuing Education Recording Consent Form
     pages:
     - id: 1
-      name: general_information
-      label: General Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Name of the speaker, panelist, or attendee this consent covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Used to send you a copy of the recording or follow up about this consent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: consent
-      label: Do You Consent
-      hint: null
-      type: select_multiple
-      options:
-      - Label 1
-      - Label 2
-      - Label 3
-      required: false
-    - id: 4
-      name: recording_permissions
-      label: Recording Permissions
-      hint: null
+      name: role_at_event
+      label: Your Role at the Event
+      hint: Choose the capacity in which you are taking part.
       type: select_one
       options:
-      - Option A
-      - Option B
-      - Option C
+      - Presenter or speaker
+      - Panelist or discussant
+      - Attendee
+      - Event staff or volunteer
       required: true
+    - id: 4
+      name: session_title
+      label: Session Title
+      hint: For presenters and panelists, the lecture, lab, or panel you appear in. Attendees may leave this blank.
+      type: text
+      options: []
+      required: false
     - id: 5
-      name: special_requests
-      label: Special Requests
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: recording_scope
+      label: What May Be Recorded
+      hint: Check every capture type you agree to. Leave unchecked anything you do not want recorded.
+      type: select_multiple
+      options:
+      - My presented session (slides and voice)
+      - My on-camera participation in panels or Q&A
+      - My questions or comments picked up by room microphones
+      - Photographs of me during the event
+      required: true
     - id: 6
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: usage_permissions
+      label: How Recordings May Be Used
+      hint: Check every use you allow. Any use not listed requires separate written permission.
+      type: select_multiple
+      options:
+      - Members-only CE archive
+      - Replay at future continuing education events
+      - Internal staff and volunteer training
+      - Short public promotional excerpts
+      required: true
     - id: 7
-      name: signature
-      label: Signature
-      hint: null
-      type: text
-      options: []
+      name: edit_permission
+      label: Editing Permission
+      hint: Whether organizers may trim or crop the recording of your segment.
+      type: select_one
+      options:
+      - Yes, editing is allowed
+      - No, distribute only the unedited recording
       required: true
     - id: 8
-      name: confirm
-      label: Confirm
-      hint: null
+      name: special_requests
+      label: Special Requests or Restrictions
+      hint: Anything the crew should honor, such as audio-only capture or omitting your clinic name.
       type: text
+      options: []
+      required: false
+    - id: 9
+      name: signature
+      label: Electronic Signature
+      hint: Type your full name exactly as entered above to sign this consent.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: consent_date
+      label: Date of Consent
+      hint: The date you signed this form.
+      type: date
       options: []
       required: true

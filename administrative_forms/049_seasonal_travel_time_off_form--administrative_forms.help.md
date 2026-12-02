@@ -1,23 +1,33 @@
-# seasonal-travel-time-off-form - Help Guide
+# Seasonal Travel Time Off Request Form - Help Guide
+
 ## Purpose
-The "seasonal-travel-time-off-form" is a form used by employees to request travel time off from work during the seasonal period.
+
+This form lets employees request time off for seasonal travel during peak holiday or vacation periods. It is used by staff planning extended trips and by managers who must balance coverage during high-demand seasons. The form collects who is traveling, where and when, how many workdays are needed, and how duties will be covered.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-*   Fill out the form completely, providing all necessary information.
-*   Review the form carefully before submitting it for approval.
+1. Enter your full name and work email for approval notifications.
+2. Provide your travel destination and the departure and return dates, then enter the total workdays requested.
+3. Select the leave type that applies to this travel (vacation, personal, unpaid, or other).
+4. Describe your work coverage plan and add any extra notes about the trip.
+5. Enter your manager's email and submit — approval is required before travel is considered confirmed.
 
 ## Field-by-Field Explanation
-*   **seasonal_travel_time_off_form_general** (`seasonal-travel-time-off-form-general`, text, required: false): This field is where you can provide a brief description of your travel plans.
-*   **seasonal_travel_time_off_form_destination** (`seasonal-travel-time-off-form-destination`, text, required: false): Enter the destination of your travel.
-*   **seasonal_travel_time_off_form_date_from** (`seasonal-travel-time-off-form-date-from`, date, required: false): Select the starting date of your travel.
-*   **seasonal_travel_time_off_form_date_to** (`seasonal-travel-time-off-form-date-to`, date, required: false): Select the ending date of your travel.
-*   **seasonal_travel_time_off_form_duration** (`seasonal-travel-time-off-form-duration`, number, required: false): If your travel duration is more than 5 days, please indicate the exact duration. Otherwise, you can select "Less than 5 days."
-*   **seasonal_travel_time_off_form_approvals** (`seasonal-travel-time-off-form-approvals`, select_one, required: false): Select all necessary approvals for your travel.
-*   **seasonal_travel_time_off_form_manager_approvals** (`seasonal-travel-time-off-form-manager-approvals`, select_multiple, required: false): Select all managers that need to approve your travel.
-*   **seasonal_travel_time_off_form_employees** (`seasonal-travel-time-off-form-employees`, select_multiple, required: false): Select all employees that are traveling with you.
- 
-## Tips
-*   Be sure to fill out all fields completely and accurately.
-*   If you are unsure about any field, please contact your HR or manager for clarification.
+
+* **Employee Name** (`employee_name`, text, required): Full name as in company records.
+* **Employee Email** (`employee_email`, email, required): Work email for updates on the request.
+* **Travel Destination** (`destination`, text, required): Where you plan to travel.
+* **Departure Date** (`departure_date`, date, required): First day of travel.
+* **Return Date** (`return_date`, date, required): Last day of travel.
+* **Total Days Requested** (`total_days`, number, required): Workdays you will be away.
+* **Leave Type** (`leave_type`, select_one, required): Category of leave for this request.
+* **Work Coverage Plan** (`coverage_plan`, text, optional): Handover or colleague covering your work.
+* **Manager Email** (`manager_email`, email, required): Manager who reviews the request.
+* **Additional Notes** (`additional_notes`, text, optional): Anything else about the travel or timing.
+
+## Before publishing
+
+* **Set seasonal submission deadlines.** Peak-season travel often needs earlier notice — display the cutoff dates and blackout periods on the page above this form so employees do not assume late requests will be granted.
+* **Do not imply guaranteed approval.** Submitting the form creates a request only; travel should not be booked as confirmed until a manager approves in writing.
+* **Keep data scoped.** Destination and dates are HR-sensitive. Limit who can view submissions and set a retention period consistent with your leave policy.
+* **Coordinate coverage separately.** The coverage plan field records intent; actual scheduling still requires manager confirmation.

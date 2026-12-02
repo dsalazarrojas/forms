@@ -4,92 +4,112 @@ inputSchema:
     title: Post Production Tracking Form
     pages:
     - id: 1
-      name: project_details
-      label: Project Details
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: Name of the project being tracked through post-production.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: project_manager
+      label: Project Manager
+      hint: The person responsible for delivering this project on time.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: acquisition_format
       label: Acquisition Format
-      hint: null
+      hint: The format of the source footage the post-production team will work from.
       type: select_one
       options:
-      - PDF
-      - Word
-      - Excel
-      required: false
-    - id: 3
+      - ProRes
+      - H.264
+      - H.265
+      - RAW
+      - MXF
+      - Other
+      required: true
+    - id: 4
       name: due_date
-      label: Due Date
-      hint: null
+      label: Delivery Due Date
+      hint: The date the finished work must be delivered to the client.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: agency_details
-      label: Agency Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: deliverables
-      label: Deliverables
-      hint: null
+      name: deliverable_type
+      label: Deliverable Type
+      hint: Select the post-production services this project requires.
       type: select_multiple
       options:
-      - Design
-      - Development
-      - Production
-      required: false
+      - Editing
+      - Color Grading
+      - Sound Mix
+      - VFX and Compositing
+      - Motion Graphics
+      - Captions and Subtitles
+      - Master Export
+      - Other
+      required: true
     - id: 6
       name: post_hours_budget
-      label: Post Hours Budget
-      hint: null
+      label: Post-Production Hours Budget
+      hint: Number of budgeted hours for post-production work, if tracked.
       type: number
       options: []
       required: false
     - id: 7
-      name: agency_contact_email
-      label: Agency Contact Email
-      hint: null
-      type: email
+      name: agency_name
+      label: Agency or Vendor Name
+      hint: Name of the agency or vendor doing the post-production work, if it is outsourced.
+      type: text
       options: []
       required: false
     - id: 8
-      name: agency_contact_phone
-      label: Agency Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: internal_contact_email
-      label: Internal Contact Email
-      hint: null
+      name: agency_contact_email
+      label: Agency Contact Email
+      hint: Email address for the agency or vendor contact.
       type: email
       options: []
       required: false
-    - id: 10
-      name: internal_contact_phone
-      label: Internal Contact Phone
-      hint: null
+    - id: 9
+      name: agency_contact_phone
+      label: Agency Contact Phone
+      hint: Phone number for the agency or vendor contact.
       type: text
+      options: []
+      required: false
+    - id: 10
+      name: internal_contact_email
+      label: Internal Contact Email
+      hint: Email of the internal person following the project day to day.
+      type: email
       options: []
       required: false
     - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: internal_contact_phone
+      label: Internal Contact Phone
+      hint: Phone of the internal person following the project day to day.
+      type: text
       options: []
       required: false
     - id: 12
-      name: project_manager
-      label: Project Manager
-      hint: null
-      type: text
+      name: current_status
+      label: Current Status
+      hint: Where the project stands right now in post-production.
+      type: select_one
+      options:
+      - Not Started
+      - In Progress
+      - In Review
+      - Delivered
+      - On Hold
+      required: true
+    - id: 13
+      name: notes
+      label: Notes
+      hint: Any updates, dependencies, or issues the team should know about.
+      type: note
       options: []
       required: false

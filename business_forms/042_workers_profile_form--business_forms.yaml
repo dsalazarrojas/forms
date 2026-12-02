@@ -1,86 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: workers_profile_form
+    title: Employee Profile Information Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name as it appears in HR records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter your legal last name as it appears in HR records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: job_title
-      label: job_title
-      hint: null
+      label: Job Title
+      hint: Enter your current job title, e.g., Warehouse Associate or Project Manager.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: department
-      label: department
-      hint: null
+      label: Department
+      hint: Select or enter your department, e.g., Operations, Sales, or Engineering.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: email
-      label: email
-      hint: null
+      name: work_email
+      label: Work Email Address
+      hint: Enter your work email address for internal directory and communication use.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: phone
-      label: phone
-      hint: null
+      name: work_phone
+      label: Work Phone Number
+      hint: Enter your work or mobile phone number, including extension if applicable.
       type: text
       options: []
       required: false
     - id: 7
       name: start_date
-      label: start_date
-      hint: null
+      label: Employment Start Date
+      hint: Select the date you began employment in your current role.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: end_date
-      label: end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: assigned_to
-      label: assigned_to
-      hint: null
+      name: employment_status
+      label: Employment Status
+      hint: Select your current employment status.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Full-time
+      - Part-time
+      - Contract
+      - Temporary
+      required: true
+    - id: 9
+      name: work_location
+      label: Primary Work Location
+      hint: Enter your primary office, site, or remote location.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
       name: manager_name
-      label: manager_name
-      hint: null
+      label: Manager Name
+      hint: Enter the full name of your direct manager or supervisor.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: emergency_contact_note
+      label: Additional Notes
+      hint: Add any additional information you want included in your profile, such as skills or languages.
       type: text
       options: []
       required: false

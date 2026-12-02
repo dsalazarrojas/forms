@@ -1,39 +1,36 @@
-# small_business_credit_application_form - Help Guide
+# Small Business Credit Application - Help Guide
+
 ## Purpose
-This form is for small business credit applications, gathering information about the business and owner for credit assessment.
+This form collects the information a lender needs for an initial review of a small business credit request. It is used by small business owners or authorized officers applying for a line of credit, term loan, or business card. The form gathers business identity, ownership, banking, and revenue details so the lender can assess eligibility before requesting full documentation.
 
 ## How To Complete This Form
-1. Fill out all required fields (marked as "required" in the form).
-2. Enter the correct information for each field.
-3. Review and submit the form once complete.
+1. Enter the business legal name, address, city, state, ZIP, and business structure.
+2. Provide owner contact, employment status, and business revenue, plus bank name and account type.
+3. Indicate whether you authorize a credit check and submit. Only the last four digits of your SSN are requested at this stage; the lender will use a secure channel if more is needed.
 
 ## Field-by-Field Explanation
+* **Business Name** (`business_name`, text, required): Registered legal name.
+* **Street Address** (`street_address`, text, required): Primary business address.
+* **City** (`city`, text, required): Business city.
+* **State or Territory** (`state`, text, required): Two-letter abbreviation.
+* **ZIP Code** (`zip_code`, text, required): Postal code.
+* **Business Structure** (`business_type`, select_one, required): Sole Proprietorship, LLC, Partnership, Corporation, or Nonprofit.
+* **Business Description** (`business_description`, text, optional): What the business does.
+* **Owner Full Name** (`owner_name`, text, required): Primary applicant.
+* **Owner Address** (`owner_address`, text, required): Residential or mailing address.
+* **Owner Phone Number** (`owner_phone_number`, text, required): Contact number.
+* **Owner Email** (`owner_email`, email, required): For updates and verification.
+* **Owner Date of Birth** (`owner_dob`, date, optional): For identity verification if required.
+* **Last 4 Digits of SSN** (`owner_ssn_last4`, text, optional): Initial screening only — full SSN collected securely later if needed.
+* **Bank Name** (`bank_name`, text, required): Where funds are held.
+* **Bank Routing Number** (`bank_routing_number`, text, optional): Nine digits, requested securely if required.
+* **Number of Employees** (`business_employees`, number, required): Current headcount.
+* **Years in Business** (`years_in_business`, number, required): Time operating.
+* **Years in Industry** (`business_years_in_industry`, number, optional): Broader industry experience.
+* **Bank Account Type** (`bank_account_type`, select_one, required): Business Checking, Business Savings, or Other.
+* **Authorize Credit Check?** (`owner_credit_authorized`, select_one, required): Explicit consent for a credit inquiry.
+* **Owner Employment Status** (`owner_employment_status`, select_one, required): Employment situation.
+* **Annual Business Revenue (USD)** (`owner_income`, number, required): Gross revenue for the last twelve months.
 
-* **Business Name** (`business_name`, text, required): Enter the name of your business.
-* **Street Address** (`street_address`, text, required): Enter the street address of your business.
-* **City** (`city`, text, required): Enter the city where your business is located.
-* **State** (`state`, text, required): Enter the state where your business is located.
-* **Zip Code** (`zip_code`, text, required): Enter the zip code of your business location.
-* **Business Type** (`business_type`, select_one, required): Select the type of business you have (Small, Medium, Large).
-* **Business Description** (`business_description`, text, optional): Provide a brief description of your business.
-* **Owner Name** (`owner_name`, text, required): Enter your full name as the owner of the business.
-* **Owner Address** (`owner_address`, text, required): Enter your address.
-* **Owner Phone Number** (`owner_phone_number`, text, required): Enter your phone number.
-* **Owner Email** (`owner_email`, email, optional): Enter your email address.
-* **Owner's Date of Birth** (`owner_dob`, date, optional): Enter your date of birth.
-* **Social Security Number** (`owner_ss_number`, text, required): Enter your Social Security Number.
-* **Bank Name** (`bank_name`, text, required): Enter the name of your bank.
-* **Bank Routing Number** (`bank_routing_number`, text, required): Enter your bank routing number.
-* **Number of Employees** (`business_employees`, number, required): Enter the number of employees in your business.
-* **Years in Business** (`years_in_business`, number, required): Enter the number of years your business has been in operation.
-* **Business Years in Industry** (`business_years_in_industry`, number, optional): Enter the number of years your business has been in the industry.
-* **Owner's Employer ID** (`owner_employer_id`, text, optional): Enter your Employer ID.
-* **Owner Credit Score** (`owner_credit_score`, text, optional): Enter your credit score.
-* **Bank Account Holder** (`bank_account_holder`, select_one, optional): Select who the bank account holder is (First Name, Last Name, Business Name).
-* **Bank Account Type** (`bank_account_type`, select_one, optional): Select the type of bank account (Checking, Savings, Credit).
-* **Owner Credit Authorized** (`owner_credit_authorized`, select_multiple, required): Select whether the owner is authorized for credit.
-* **Owner Employment Status** (`owner_employment_status`, select_one, required): Select your employment status (Employed, Self Employed, Retired).
-* **Owner Income** (`owner_income`, number, required): Enter your income.
-* **Owner Credit Authorized** (`owner_authorized`, select_multiple, required): This is not necessary as this field is already listed. Please remove it.
- 
-Please note that some fields may have specific formatting requirements based on their type (text, number, date, etc.).
+## Before Publishing
+This form touches sensitive financial and identity data. Do not collect full SSNs or full routing numbers through an unsecured form — this version asks only for the last four of the SSN and makes the routing number optional so your lender can collect them through a secure channel. Make clear that submitting the form is not a credit approval and that all offers are subject to underwriting. Store submissions encrypted, limit access to authorized underwriters, and publish your privacy notice and adverse-action disclosure where applicants will see them before submitting.

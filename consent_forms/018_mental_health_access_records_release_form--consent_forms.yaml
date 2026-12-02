@@ -1,86 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: mental_health_access_records_release_form
+    title: Mental Health Records Release Authorization
     pages:
     - id: 1
       name: patient_name
-      label: Patient Name
-      hint: null
+      label: Patient Full Name
+      hint: Whose records are covered by this authorization.
       type: text
       options: []
       required: true
     - id: 2
       name: date_of_birth
       label: Date Of Birth
-      hint: null
+      hint: Helps the provider verify identity and locate the correct chart.
       type: date
       options: []
       required: true
     - id: 3
-      name: address
-      label: Address
-      hint: null
+      name: patient_phone
+      label: Patient Phone
+      hint: Number the provider can use for identity confirmation or questions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: provider_name
+      label: Provider Or Clinic Holding Records
+      hint: The therapist, practice, or facility that will release the records.
       type: text
       options: []
       required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: healthcare_provider_name
-      label: Healthcare Provider Name
-      hint: null
+      name: recipient_name
+      label: Recipient Name And Organization
+      hint: Exactly who may receive the records, e.g. Dr. A. Rivera, Lakeside Counseling.
       type: text
       options: []
       required: true
-    - id: 7
-      name: date_released
-      label: Date Released
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
-      name: authorization_type
-      label: Authorization Type
-      hint: null
+    - id: 6
+      name: disclosure_purpose
+      label: Purpose Of Disclosure
+      hint: Why the records are being released.
       type: select_one
       options:
-      - Medical Professional
-      - Healthcare Organization
-      - Both
-      - Other
+      - Continuity of care with a new provider
+      - Insurance or benefits determination
+      - Legal proceeding
+      - Family participation in treatment
+      - Other (describe below)
+      required: true
+    - id: 7
+      name: purpose_detail
+      label: Purpose Detail
+      hint: Brief explanation if you selected Other.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: records_scope
+      label: Records To Release
+      hint: Select every record type this authorization covers.
+      type: select_multiple
+      options:
+      - Treatment summary
+      - Medication history
+      - Intake and assessment results
+      - Therapy progress notes
+      - Hospital discharge summary
       required: true
     - id: 9
-      name: release_date
-      label: Release Date
-      hint: null
+      name: date_range_start
+      label: Records From Date
+      hint: First date of treatment covered; leave blank for all records.
       type: date
       options: []
-      required: true
+      required: false
     - id: 10
-      name: authorized_name
-      label: Authorized Name
-      hint: null
-      type: text
+      name: date_range_end
+      label: Records To Date
+      hint: Last date of treatment covered; leave blank for all records.
+      type: date
       options: []
       required: false
     - id: 11
-      name: authorization_number
-      label: Authorization Number
-      hint: null
+      name: expiration_date
+      label: Authorization Expires On
+      hint: Date after which no further releases may be made under this authorization.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: revocation_acknowledgment
+      label: Revocation Acknowledgment
+      hint: Confirms you understand how to withdraw this consent.
+      type: select_one
+      options:
+      - I understand I may revoke this authorization in writing at any time
+      required: true
+    - id: 13
+      name: redisclosure_acknowledgment
+      label: Redisclosure Acknowledgment
+      hint: Confirms you understand information released may be shared further by the recipient.
+      type: select_one
+      options:
+      - I understand the recipient may redisclose this information
+      required: true
+    - id: 14
+      name: signer_name
+      label: Signature Of Patient Or Representative
+      hint: Type your full legal name to sign this authorization.
       type: text
+      options: []
+      required: true
+    - id: 15
+      name: representative_relationship
+      label: Relationship If Signing For Patient
+      hint: Your legal authority if signing on someone's behalf, e.g. parent, guardian, POA.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: signature_date
+      label: Date Signed
+      hint: Date you signed this authorization.
+      type: date
       options: []
       required: true

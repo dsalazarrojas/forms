@@ -1,210 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: promotion_record_employment_form
+    title: Employee Promotion Record Form
     pages:
     - id: 1
-      name: employee_identifier
-      label: Employee Identifier
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: The full name of the employee being promoted.
       type: text
       options: []
       required: true
     - id: 2
-      name: manager_name
-      label: manager_name
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: The employee's identification number, badge number, or payroll code.
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
-      name: new_position
-      label: new_position
-      hint: null
+      name: current_position
+      label: Current Position
+      hint: The job title the employee holds today.
       type: text
       options: []
       required: true
     - id: 4
-      name: date_of_effective_date
-      label: Date of Effective Date
-      hint: null
-      type: date
+      name: new_position
+      label: New Position
+      hint: The job title the employee is being promoted to.
+      type: text
       options: []
       required: true
     - id: 5
-      name: reason_for_promotion
-      label: reason for promotion
-      hint: null
+      name: department
+      label: Department
+      hint: The department or team the employee works in.
       type: text
       options: []
       required: false
     - id: 6
-      name: manager_approval
-      label: Manager Approval
-      hint: null
-      type: select_one
-      options:
-      - Manager 1
-      - Manager 2
-      - Manager 3
+      name: effective_date
+      label: Promotion Effective Date
+      hint: The date the new position takes effect.
+      type: date
+      options: []
       required: true
     - id: 7
-      name: employee_confirmation
-      label: Employee Confirmation
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: reason_for_promotion
+      label: Reason for Promotion
+      hint: Summarize why the employee earned the promotion, such as performance, experience, or role expansion.
+      type: text
+      options: []
       required: true
     - id: 8
-      name: manager_confirmation
-      label: Manager Confirmation
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      name: pay_change
+      label: Pay Change
+      hint: The new pay for the role (hourly or annual), or the amount the pay changes by.
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: effective_date_approved
-      label: Effective Date Approved
-      hint: null
-      type: date
+      name: manager_name
+      label: Approving Manager Name
+      hint: The name of the manager authorizing the promotion.
+      type: text
       options: []
       required: true
     - id: 10
-      name: date_of_confirmation
-      label: Date of Confirmation
-      hint: null
-      type: date
-      options: []
+      name: approval_status
+      label: Approval Status
+      hint: Select whether the promotion is approved, pending, or rejected.
+      type: select_one
+      options:
+      - Approved
+      - Pending
+      - Rejected
       required: true
     - id: 11
-      name: promotion_date
-      label: Promotion Date
-      hint: null
+      name: confirmation_date
+      label: Confirmation Date
+      hint: The date the promotion was confirmed or approved.
       type: date
       options: []
-      required: true
+      required: false
     - id: 12
-      name: pay_rate_change
-      label: Pay Rate Change
-      hint: null
-      type: number
-      options: []
+      name: employee_acknowledgement
+      label: Employee Acknowledgement
+      hint: Select this option to confirm the employee has been notified of the change.
+      type: select_one
+      options:
+      - Employee notified
+      - Employee not yet notified
       required: true
     - id: 13
-      name: reason_for_termination
-      label: reason for termination
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other details for the HR record, such as benefits changes or conditions.
       type: text
       options: []
       required: false
-    - id: 14
-      name: manager_termination_reason
-      label: Manager Termination Reason
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: date_of_termination
-      label: Date of Termination
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: termination_reason
-      label: termination reason
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 17
-      name: termination_status
-      label: termination status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 18
-      name: pay_increase
-      label: pay increase
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 19
-      name: pay_decrease
-      label: pay decrease
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 20
-      name: pay_rate
-      label: pay rate
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 21
-      name: reason_for_promotion
-      label: reason for promotion
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: manager_approval_status
-      label: manager approval status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: employee_acknowledgement
-      label: employee acknowledgement
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 24
-      name: manager_acknowledgement
-      label: manager acknowledgement
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 25
-      name: promotion_status
-      label: promotion status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true

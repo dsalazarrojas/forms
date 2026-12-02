@@ -1,138 +1,134 @@
 inputSchema:
   type: object
   properties:
-    title: winch_system_inspection_checklist
+    title: Winch System Inspection Checklist
     pages:
     - id: 1
-      name: winch_system_inspection_checklist_page
-      label: Winch System Inspection Checklist
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: system_location
-      label: system_location
-      hint: null
+      label: System Location
+      hint: Building, area, or asset location where the winch is installed.
       type: text
       options: []
       required: true
+    - id: 2
+      name: system_model
+      label: System Model
+      hint: Manufacturer model designation for the winch.
+      type: text
+      options: []
+      required: false
     - id: 3
+      name: serial_number
+      label: Serial Number
+      hint: Serial or asset tag number for identification.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: winch_type
+      label: Winch Type
+      hint: Select the drive type for this unit.
+      type: select_one
+      options:
+      - Electric
+      - Hydraulic
+      - Manual
+      - Other
+      required: true
+    - id: 5
       name: inspection_date
-      label: inspection_date
-      hint: null
+      label: Inspection Date
+      hint: Date this inspection was performed.
       type: date
       options: []
       required: true
-    - id: 4
-      name: inspector_name
-      label: inspector_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: system_model
-      label: system_model
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 6
-      name: serial_number
-      label: serial_number
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person performing the inspection.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: safety_standards_compliance
-      label: safety_standards_compliance
-      hint: null
-      type: select_multiple
+      name: system_condition
+      label: Overall System Condition
+      hint: Your assessment of the winch's current working condition.
+      type: select_one
       options:
-      - safety standerd 1
-      - safety standerd 2
+      - Good — No issues found
+      - Fair — Minor issues, safe to operate with monitoring
+      - Poor — Do not operate until repaired
       required: true
     - id: 8
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: system_condition
-      label: system_condition
-      hint: null
+      name: system_status
+      label: System Status
+      hint: Current operational status of the winch.
       type: select_one
       options:
-      - good
-      - fair
-      - poor
+      - Active — In service
+      - Inactive — Out of service
+      - Under maintenance
+      required: true
+    - id: 9
+      name: inspection_items
+      label: Inspection Items Checked
+      hint: Check all items you inspected during this visit.
+      type: select_multiple
+      options:
+      - Cable / rope and spooling
+      - Hook, latch, and rigging hardware
+      - Brake and clutch operation
+      - Controls and emergency stop
+      - Guards, labels, and warnings
+      - Lubrication and corrosion
       required: true
     - id: 10
-      name: system_status
-      label: system_status
-      hint: null
-      type: select_one
+      name: safety_equipment
+      label: Safety Equipment Verified
+      hint: Select all safety equipment confirmed present and serviceable.
+      type: select_multiple
       options:
-      - active
-      - inactive
-      required: true
-    - id: 11
-      name: next_inspection_date
-      label: next_inspection_date
-      hint: null
-      type: date
-      options: []
+      - Hard hats and gloves available
+      - Barriers / exclusion zone in place
+      - Load-rated slings and shackles
+      - First-aid and communication equipment
       required: false
+    - id: 11
+      name: deficiencies_found
+      label: Deficiencies Found
+      hint: Describe any defects, wear, or concerns. Write None if no issues.
+      type: text
+      options: []
+      required: true
     - id: 12
-      name: next_inspection_interval
-      label: next_inspection_interval
-      hint: null
-      type: number
+      name: corrective_action
+      label: Corrective Action Taken or Required
+      hint: What was fixed on site or what must be done before next use.
+      type: text
       options: []
       required: false
     - id: 13
-      name: winch_type
-      label: winch_type
-      hint: null
-      type: select_one
-      options:
-      - electric
-      - hydraulic
-      required: true
-    - id: 14
-      name: system_description
-      label: system_description
-      hint: null
-      type: note
+      name: next_inspection_date
+      label: Next Inspection Date
+      hint: Scheduled date for the next inspection per your maintenance interval.
+      type: date
       options: []
       required: false
-    - id: 15
-      name: safety_equipment
-      label: safety_equipment
-      hint: null
-      type: select_multiple
-      options:
-      - safety equipment 1
-      - safety equipment 2
-      required: true
-    - id: 16
+    - id: 14
       name: inspection_frequency
-      label: inspection_frequency
-      hint: null
+      label: Inspection Frequency
+      hint: How often this winch is inspected under your program.
       type: select_one
       options:
-      - daily
-      - weekly
-      - monthly
-      required: true
-    - id: 17
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      - Daily
+      - Weekly
+      - Monthly
+      - Quarterly
+      required: false
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other observations, photos referenced, or follow-up needed.
+      type: text
       options: []
       required: false

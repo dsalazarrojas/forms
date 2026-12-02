@@ -1,190 +1,65 @@
 inputSchema:
   type: object
   properties:
-    title: skills_class_registration_form
+    title: "Skills Class Registration Form"
     pages:
     - id: 1
-      name: user_details
-      label: User Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name so the instructor knows who is attending.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: class_selections
-      label: Class Selections
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
+      name: email
+      label: Email Address
+      hint: Used to send your registration confirmation and class details.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: class_dates
-      label: Class Dates
-      hint: null
-      type: date
+      name: phone
+      label: Phone Number
+      hint: Optional, in case the instructor needs to reach you about the class.
+      type: text
       options: []
       required: false
     - id: 4
-      name: user_info
-      label: User Info
-      hint: Additional information about the user
-      type: text
-      options: []
-      required: false
+      name: class_type
+      label: Class Type
+      hint: Choose the class level that matches your experience.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Open to All Levels
+      required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: preferred_date
+      label: Preferred Class Date
+      hint: Pick the session date you would like to attend.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
+      name: class_location
+      label: Class Location
+      hint: Enter the location you would like to attend if classes are held in more than one place.
       type: text
       options: []
       required: false
     - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: experience
+      label: Previous Experience
+      hint: Briefly describe any relevant experience you have, if any.
+      type: text
       options: []
       required: false
     - id: 8
-      name: instructor_info
-      label: Instructor Info
-      hint: Information about the instructor
+      name: additional_notes
+      label: Additional Notes
+      hint: Questions, accessibility needs, or anything else the instructor should know.
       type: text
-      options: []
-      required: false
-    - id: 9
-      name: training_provider
-      label: Training Provider
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: class_status
-      label: Class Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 11
-      name: preferred_dates
-      label: Preferred Dates
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: class_type
-      label: Class Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 13
-      name: class_start_date
-      label: Class Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: class_end_date
-      label: Class End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: class_start_time
-      label: Class Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: class_end_time
-      label: Class End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: class_time_zone
-      label: Class Time Zone
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 18
-      name: class_duration
-      label: Class Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: class_status
-      label: Class Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 20
-      name: class_location
-      label: Class Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: course_id
-      label: Course ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: training_provider_id
-      label: Training Provider ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: instructor_id
-      label: Instructor ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: class_notes
-      label: Class Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: class_comments
-      label: Class Comments
-      hint: null
-      type: note
       options: []
       required: false

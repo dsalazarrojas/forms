@@ -1,101 +1,38 @@
-# everyday_objects_knowledge_quiz - Help Guide
+# Everyday Objects Knowledge Quiz - Help Guide
 
 ## Purpose
-The everyday objects knowledge quiz form is designed to assess users' knowledge about everyday objects. It is used to collect information on various aspects related to objects, such as their properties, characteristics, and usage. This form helps in gathering data to improve the understanding of everyday objects and their impact on our lives.
+This quiz tests your knowledge of the everyday objects that surround us, from kitchen gadgets to the things you wear on your wrist. It is intended for anyone who enjoys trivia and wants a light, fun challenge. Answering the six multiple-choice questions gives you a score you can use to compare notes with friends. The optional name and email fields are only used to send you your results.
 
 ## How To Complete This Form
-To complete this form, follow the instructions below:
+To complete this form, follow these steps:
 
-1. Select all the necessary questions and answers on each page according to your knowledge about the everyday objects.
-2. Fill in the answers for each question, making sure to provide detailed and accurate information.
-3. Enter the correct category and tag for each object, if applicable.
-4. Provide a score for each object, if relevant.
-5. Enter your name and email address for identification purposes.
-6. Optionally, you can add a note or comments about each object.
-7. Review and submit the form once you have completed all the questions.
+1. Read each question and choose the single answer you think is correct.
+2. Answer every question so you get a complete score.
+3. Optionally, add your name and email so we can send you your results.
+4. Optionally, leave a comment with how you did or a question suggestion.
+5. Review your answers and submit the form.
 
 ## Field-by-Field Explanation
 
-- **Questions** (`1`, `questions`, required): Answer the questions about the everyday objects as accurately as possible.
-  This field is used to collect information on various aspects of everyday objects.
-  Please answer each question according to your knowledge and understanding.
-
-- **Option 1** (`2`, `option_1`, required): Choose the correct option for each question.
-  This field is used to collect information on your choice of options for each question.
-
-- **Option 2** (`3`, `option_2`, required): Choose the correct option for each question.
-  This field is used to collect information on your choice of options for each question.
-
-- **Answer** (`4`, `answer`, required): Provide a detailed answer to each question.
-  This field is used to collect information on your response to each question.
-
-- **Answer 2** (`5`, `answer_2`, required): Provide a detailed answer to each question.
-  This field is used to collect information on your response to each question.
-
-- **Time** (`6`, `time`, optional): Enter the time it takes to perform a task or activity related to the object.
-  This field is used to collect information on the time it takes to perform a task or activity related to the object.
-
-- **Note** (`7`, `note`, optional): Add a note or comments about the object.
-  This field is used to collect any additional information about the object.
-
-- **Email** (`8`, `email`, required): Enter your email address for identification purposes.
-  This field is used to collect your email address for identification purposes.
-
-- **Phone** (`9`, `phone`, optional): Enter your phone number (if applicable).
-  This field is used to collect your phone number (if applicable).
-
-- **Date** (`10`, `date`, required): Enter the date when you last used the object or encountered it.
-  This field is used to collect the date when you last used the object or encountered it.
-
-- **Name** (`11`, `name`, required): Enter the name of the object.
-  This field is used to collect the name of the object.
-
-- **Description** (`12`, `description`, optional): Add a description of the object.
-  This field is used to collect a description of the object.
-
-- **Category** (`13`, `category`, required): Choose the category for the object.
-  This field is used to collect the category of the object.
-
-- **Tag** (`14`, `tag`, optional): Enter a tag or label for the object.
-  This field is used to collect a tag or label for the object.
-
-- **Tag 2** (`15`, `tag_2`, optional): Enter a tag or label for the object (if applicable).
-  This field is used to collect a tag or label for the object (if applicable).
-
-- **Rating** (`16`, `rating`, optional): Enter a rating for the object (if applicable).
-  This field is used to collect a rating for the object (if applicable).
-
-- **Comments** (`17`, `comments`, optional): Add comments about the object.
-  This field is used to collect comments about the object.
-
-- **Score** (`18`, `score`, required): Enter the score for the object.
-  This field is used to collect the score for the object.
-
-- **Rating 2** (`19`, `rating_2`, optional): Enter a rating for the object (if applicable).
-  This field is used to collect a rating for the object (if applicable).
-
-- **Comments 2** (`20`, `comments_2`, optional): Add comments about the object (if applicable).
-  This field is used to collect comments about the object (if applicable).
-
-- **Score 2** (`21`, `score_2`, optional): Enter the score for the object (if applicable).
-  This field is used to collect the score for the object (if applicable).
-
-- **Name 2** (`22`, `name_2`, optional): Enter the name of the object (if applicable).
-  This field is used to collect the name of the object (if applicable).
-
-- **Description 2** (`23`, `description_2`, optional): Add a description of the object (if applicable).
-  This field is used to collect a description of the object (if applicable).
-
-- **Category 2** (`24`, `category_2`, required): Choose the category for the object.
-  This field is used to collect the category of the object.
-
-- **Tag 2** (`25`, `tag_2`, optional): Enter a tag or label for the object (if applicable).
-  This field is used to collect a tag or label for the object (if applicable).
+- **Question 1: Incandescent bulb filament** (select_one, required): Pick the metal a traditional light bulb filament is made from. The hint points you to the metal that glows when heated.
+- **Question 2: 1886 invention** (select_one, required): Choose the kitchen appliance Josephine Cochrane patented in 1886.
+- **Question 3: Piano keys** (select_one, required): Choose the correct number of keys on a standard full-size piano.
+- **Question 4: Soda can material** (select_one, required): Pick the metal most soda cans are made from.
+- **Question 5: Quartz timekeeping** (select_one, required): Select the everyday object that keeps time with a quartz crystal.
+- **Question 6: Borosilicate glass** (select_one, required): Choose which everyday item is typically made of borosilicate glass for oven-to-fridge safety.
+- **Your name** (text, optional): Enter your name if you want to be identified; leave blank to stay anonymous.
+- **Email** (email, optional): Enter an email address if you would like us to send you your results.
+- **Comments** (note, optional): Add any feedback or a question suggestion for a future quiz.
 
 ## Tips
 
-- Make sure to answer each question accurately and honestly.
-- Use the options provided to choose the correct answers.
-- Enter the correct category and tag for each object.
-- Review your answers before submitting the form.
-- Make sure to enter your name and email address for identification purposes.
+- Take your time, there is no time limit.
+- Do not worry if you miss a few, the quiz is for fun.
+- If you include your email, double-check that it is typed correctly so your results arrive.
+
+## Before publishing
+
+- Verify that every question's listed answer is factually correct before going live, since quiz answers become visible to everyone who takes it.
+- Present the quiz as entertainment, not as a measure of intelligence or knowledge ranking.
+- Email is optional and should only be collected with consent; if you plan to use collected emails for marketing, make sure that is disclosed and complies with your local spam and data-protection rules (such as CAN-SPAM or GDPR).
+- If you use this form to collect any personal data, make sure your privacy policy explains how it is stored and used.

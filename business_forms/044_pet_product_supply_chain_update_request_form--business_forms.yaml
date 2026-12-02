@@ -5,103 +5,82 @@ inputSchema:
     pages:
     - id: 1
       name: pet_product_update_request
-      label: Pet Product Update Request
-      hint: null
+      label: Update Request Title
+      hint: Give this update request a short, descriptive title, for example "Dog food batch 442 restock".
       type: text
       options: []
       required: false
     - id: 2
       name: product_code
       label: Product Code
-      hint: null
+      hint: Enter the unique code or SKU of the pet product this update is about.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: product_description
       label: Product Description
-      hint: null
+      hint: Brief description of the pet product, for example "Grain-free puppy kibble, 2 kg bag".
       type: text
       options: []
       required: false
     - id: 4
+      name: product_status
+      label: Product Status
+      hint: Choose the current availability status of this product.
+      type: select_one
+      options:
+      - Available
+      - Unavailable
+      - Out of Stock
+      - Discontinued
+      required: true
+    - id: 5
       name: shipment_date
       label: Shipment Date
-      hint: null
+      hint: Enter the expected or actual shipment date for this product.
       type: date
       options: []
       required: false
-    - id: 5
+    - id: 6
       name: shipment_time
       label: Shipment Time
-      hint: null
+      hint: Enter the expected or actual shipment time.
       type: time
       options: []
       required: false
-    - id: 6
-      name: product_status
-      label: Product Status
-      hint: null
-      type: select_one
-      options:
-      - Product Available
-      - Product Unavailable
-      - Product Out of Stock
-      required: false
     - id: 7
-      name: product_status_hint
-      label: Product Status Hint
-      hint: 'Select one of the following: Product Available, Product Unavailable,
-        Product Out of Stock'
+      name: shipment_address
+      label: Shipment Address
+      hint: Address the shipment is going to or coming from.
       type: text
       options: []
       required: false
     - id: 8
       name: shipment_notes
       label: Shipment Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: shipment_address
-      label: Shipment Address
-      hint: null
+      hint: Add any notes about the shipment, such as carrier, tracking number, or delays.
       type: text
       options: []
       required: false
-    - id: 10
+    - id: 9
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Name of the person responsible for this product or shipment.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional phone number for the contact person.
       type: text
       options: []
       required: false
     - id: 11
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: shipment_email
-      label: Shipment Email
-      hint: null
+      label: Contact Email
+      hint: Email address for the contact person, used for shipment updates.
       type: email
-      options: []
-      required: false
-    - id: 13
-      name: shipment_date
-      label: Shipment Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: shipment_time
-      label: Shipment Time
-      hint: null
-      type: time
       options: []
       required: false

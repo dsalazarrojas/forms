@@ -1,23 +1,20 @@
-# public_service_feedback_form - Help Guide
+# Public Service Feedback Form
+
 ## Purpose
-The **Public Service Feedback Form** is designed to gather feedback from customers on their experience with public services. This information is used to identify areas of improvement and enhance the quality of service delivery.
+This form collects feedback from residents and service users about their experience with a public service, such as waste collection, parks, permits, or transportation. It is filled out by anyone who used the service and wants to share what went well or where it fell short. The results help a city or public agency understand service quality and decide what to improve.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+## Field guide
+- **Which service did you use?**: Choose the public service your feedback is about.
+- **Location of service**: Enter the address, neighborhood, or facility where you used the service.
+- **Date of service**: Enter the date you used the service.
+- **Overall rating**: Rate your overall experience with this service.
+- **Overall satisfaction**: Choose how satisfied you were with the way the service was delivered.
+- **What went well?**: Tell us what the service did well.
+- **What could be improved?**: Tell us what did not meet your expectations.
+- **Would you like a follow-up?**: Choose whether you want our team to contact you about this feedback.
+- **Contact email**: Enter your email only if you would like a reply. It will be used for this follow-up only.
+- **Contact phone number**: Enter a phone number only if you prefer to be reached by phone.
+- **Additional comments**: Add any other details you think the department should know.
 
-1.  Answer the questions and provide any requested information in the spaces provided.
-2.  Review each field carefully to ensure you provide accurate and relevant feedback.
-
-## Field-by-Field Explanation
-
-* **Public Service Feedback** (Required): This field is where you can provide your feedback on what we did well. Please provide your thoughts and suggestions for improvement.
-* **Public Service Feedback** (Required): This field is where you can provide your feedback on what we could improve.
-* **Contact Info** (Optional): You can provide your contact information (email address) in this field if you wish.
-* **Service Area**: This is a selection field where you can indicate the area(s) of public service you experienced (Area 1, Area 2, Area 3). Please select all areas that apply.
-* **Contact Us** (Required): This field is a selection field where you can choose the best way to contact us (Option 1, Option 2, Option 3). Please select the option that best suits your needs.
-* **Feedback** (Required): This field is where you can provide any additional comments or feedback you may have.
-* **Service Rating** (Optional): This field is for you to rate your service experience on a scale from 1-10.
-* **Public Service Time** (Optional): This field is for you to provide the time of day you received the service (HH:MM format).
-* **Public Service Feedback Rating** (Optional): This field is where you can rate the quality of the public service experience (Scale from 1-10).
-* **Additional Comments** (Optional): This field is for any additional comments you may have.
-* **Public Service Satisfaction** (Optional): This field is for you to rate how satisfied you are with the service (Option 1, Option 2, Option 3). Please select the option that best describes your satisfaction.
+## Before publishing
+Before you publish this form, confirm which department owns the responses and who will reply to follow-up requests, so contact details never sit unanswered. Only ask for an email or phone number when a follow-up is genuinely offered, and state how the data will be stored and retained. Do not describe this as an anonymous survey if contact details are collected, and be clear it is feedback, not a formal complaint, appeal, or legal channel — direct anyone who needs those to the correct procedure.

@@ -1,89 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_veterinary_referral_form
+    title: Emergency Veterinary Referral
     pages:
     - id: 1
       name: pet_name
-      label: pet_name
-      hint: null
+      label: Pet Name
+      hint: The name of the pet being referred for emergency care.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: owner_name
-      label: owner_name
-      hint: null
+      name: pet_species
+      label: Species
+      hint: The type of animal, for example dog, cat, rabbit, or bird.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: owner_phone
-      label: owner_phone
-      hint: null
+      name: pet_breed
+      label: Breed
+      hint: The breed, if known. Useful for the care team to prepare.
       type: text
       options: []
       required: false
     - id: 4
-      name: pet_species
-      label: pet_species
-      hint: null
+      name: pet_age
+      label: Age
+      hint: Approximate age, for example 3 years or 5 months.
       type: text
       options: []
       required: false
     - id: 5
-      name: reason_for_referral
-      label: reason_for_referral
-      hint: null
+      name: owner_name
+      label: Owner Name
+      hint: The name of the pet's owner or the person bringing the pet in.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
+      name: owner_phone
+      label: Owner Phone Number
+      hint: The phone number where the owner can be reached while the pet is in our care.
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: owner_email
-      label: owner_email
-      hint: null
+      label: Owner Email
+      hint: An email address for sending updates and care instructions.
       type: email
       options: []
       required: false
-    - id: 7
-      name: owner_phone
-      label: owner_phone
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 8
-      name: veterinarian_info
-      label: veterinarian_info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: urgency_level
+      label: How Urgent Is the Situation?
+      hint: How soon the pet needs to be seen. Choose the closest option.
+      type: select_one
+      options:
+      - Immediate / life-threatening
+      - Within the next hour
+      - Later today
+      - Not sure
+      required: true
     - id: 9
-      name: medical_condition
-      label: medical_condition
-      hint: null
+      name: reason_for_referral
+      label: Reason for Referral
+      hint: Briefly describe the emergency, for example hit by a car, difficulty breathing, or severe vomiting.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: medication_history
-      label: medication_history
-      hint: null
+      name: medical_condition
+      label: Known Medical Condition
+      hint: Any known conditions, such as diabetes, heart disease, or a recent surgery.
       type: text
       options: []
       required: false
     - id: 11
-      name: veterinarian
-      label: veterinarian
-      hint: null
+      name: medication_history
+      label: Current Medications
+      hint: Any medications the pet is taking now, with doses if you know them.
       type: text
       options: []
       required: false
     - id: 12
-      name: clinic_address
-      label: clinic_address
-      hint: null
+      name: referring_veterinarian
+      label: Referring Veterinarian
+      hint: The name of the veterinarian who referred the pet, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: referring_clinic
+      label: Referring Clinic
+      hint: The clinic that referred the pet, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: referring_clinic_phone
+      label: Referring Clinic Phone Number
+      hint: A phone number where the referring clinic can be reached for the pet's records.
       type: text
       options: []
       required: false

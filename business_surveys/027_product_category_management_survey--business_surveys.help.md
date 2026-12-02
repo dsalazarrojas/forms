@@ -1,26 +1,29 @@
 # Product Category Management Survey - Help Guide
 ## Purpose
-This form is designed to gather information on product categories, customer preferences, and feedback to improve product offerings and marketing strategies.
+This survey collects input from product and category managers about how a product category is performing. It is used to gather category context, launch readiness, customer satisfaction, and customer preferences so teams can improve product offerings and marketing strategies. It captures one category per response, so submit a separate response for each category you manage.
 
 ## How To Complete This Form
-1. Start by selecting the category that best describes the product.
-2. Provide a brief description of the product or category.
-3. Indicate the level of preparedness for the product.
-4. Rate customer satisfaction for the product.
-5. Select the customer preferences for the product.
+To complete this survey, follow these steps:
+
+1. Select the product category the response is about and add a short description of the product line.
+2. Rate the category's launch readiness and overall customer satisfaction.
+3. In the preferences section, select the customer preferences that matter most and list any preferred product features.
+4. Add customer feedback and suggestions for improvement, then submit.
 
 ## Field-by-Field Explanation
 
-* **Category** (`category`, select_multiple, required: false): Select the category that best describes the product. This will help us understand the product's classification.
-* **Description** (`description`, text, required: false): Provide a brief description of the product or category. This will help us understand the product's features and characteristics.
-* **Product preferences** (`product_preferences`, text, required: false): Indicate the product's preferences, if any.
-* **Enhancing product offerings and marketing strategies** (`product_preferences`, text, required: false): This field might be better named as "Suggestions for improvement" or "Product enhancements" to avoid confusion.
-* **Customer feedback** (`customer_feedback`, text, required: false): Share any feedback or comments you have about the product.
-* **Customer preferences** (`customer_preferences`, select_multiple, required: false): Select the customer preferences for the product. This field seems to be duplicated; consider removing the similar fields.
-* **Product preparedness** (`product_preparedness`, select_one, required: false): Indicate the level of preparedness for the product. This field should be used to determine if the product is ready for launch or further development.
-* **Customer satisfaction** (`customer_satisfaction`, number, required: false): Rate customer satisfaction for the product. This field might be better named as "Customer satisfaction score" or "Customer experience".
-* **Customer preferences very satisfied** (`customer_preferences_very_satisfied`, select_multiple, required: false): Select the customer preferences for "very satisfied". This field is redundant; consider removing or replacing with "Customer preferences: Very satisfied".
-* **Customer preferences satisfied** (`customer_preferences_satisfied`, select_multiple, required: false): Select the customer preferences for "satisfied". This field is also redundant; consider removing or replacing with "Customer preferences: Satisfied".
-* **Customer preferences neither satisfied nor dissatisfied** (`customer_preferences_neither_satisfied_nor_dissatisfied`, select_multiple, required: false): Select the customer preferences for "neither satisfied nor dissatisfied". This field is also redundant; consider removing or replacing with "Customer preferences: Neither satisfied nor dissatisfied".
-* **Customer preferences dissatisfied** (`customer_preferences_dissatisfied`, select_multiple, required: false): Select the customer preferences for "dissatisfied". This field is also redundant; consider removing or replacing with "Customer preferences: Dissatisfied".
-* **Customer preferences neither dissatisfied** (`customer_preferences_neither_dissatisfied`, select_multiple, required: false): Select the customer preferences for "neither dissatisfied". This field is also redundant; consider removing or replacing with "Customer preferences: Neither dissatisfied".
+* **Product Category** (`category`, select_one, required): The category this feedback is about; choose "Other" if it is not listed.
+* **Category Description** (`description`, text, optional): A brief description of the product line in this category.
+* **How Prepared Is This Category for Launch?** (`product_preparedness`, select_one, required): The category's current readiness for launch or further development.
+* **Overall Customer Satisfaction** (`customer_satisfaction`, select_one, required): How satisfied customers currently are with the category.
+* **Most Important Customer Preferences** (`customer_preferences`, select_multiple, required): The preferences that matter most in this category, such as price or quality.
+* **Preferred Product Features** (`product_preferences`, text, optional): Features or attributes customers most value.
+* **Customer Feedback** (`customer_feedback`, text, optional): A summary of recent customer feedback or reviews.
+* **Suggestions for Improvement** (`suggestions`, text, optional): Ideas to enhance product offerings or marketing strategies.
+
+## Before publishing
+- Update the Product Category options to match your actual catalog, and remove categories you do not sell.
+- Decide who will see responses before publishing and communicate that in your invitation; responses are not anonymous unless you say they are.
+- This survey is an internal input-gathering tool, not a statistically validated study, so treat the ratings as directional guidance rather than proof of performance.
+- Consider whether the satisfaction rating should be required; if you need a rating from every respondent, keep it required as set.
+- Add your team's review cadence to the description hint if you want the response to include a date or period the feedback refers to.

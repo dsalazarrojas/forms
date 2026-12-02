@@ -1,32 +1,28 @@
-# environmentalimpactdisclosurereportform - Help Guide
+# Environmental Impact Disclosure Report Form - Help Guide
+
 ## Purpose
-The Environmental Impact Disclosure Report Form is used to document and report on the environmental impact of a specific project. This form is required for projects that involve certain activities such as construction, mining, agriculture, manufacturing, transportation, energy, waste management, or other projects that have a potential environmental impact.
+This report documents a project's actual or potential environmental impact for disclosure purposes. Companies and project teams use it to describe the project, where it is located, what effects it may have on air, water, soil, or wildlife, and what measures are planned to reduce them. The completed report keeps stakeholders informed and serves as a record of how the project's environmental risks were considered.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1.  Select the project type from the drop-down menu.
-2.  Enter the project start and end dates.
-3.  Provide details about the project and its location.
-4.  Select the measures you have taken or will take to mitigate the environmental impact.
-5.  Enter any comments or observations about the project.
-6.  Select the current project status.
+1. Describe the project, the company responsible for it, and the contact person for the report.
+2. Give the project location and choose the project type from the list.
+3. Enter the project start date and, if known, the expected end date.
+4. Describe the project's actual or potential environmental impact in the Environmental Impact field.
+5. If measures are planned or in place to reduce the impact, describe them in the Mitigation Measures field.
+6. Select the current project status and add any extra observations as comments.
+7. Review the report before submitting so the information is accurate and complete.
 
 ## Field-by-Field Explanation
+* **Project Details** (Text, Required): The purpose and scope of the project.
+* **Company Information** (Text, Required): The name and address of the responsible company.
+* **Contact Information** (Text, Required): Who can be reached about this report.
+* **Project Location** (Text, Required): Where the project is taking place.
+* **Project Type** (Select One, Required): Construction, mining, agriculture, manufacturing, transportation, energy, waste management, or other.
+* **Start Date / End Date** (Date, Required / Optional): When the project started and is expected to end.
+* **Environmental Impact** (Text, Required): Effects on air, water, soil, or wildlife.
+* **Mitigation Measures** (Text, Optional): Controls taken or planned to reduce the impact.
+* **Project Status** (Select One, Required): Active, completed, or cancelled.
+* **Comments** (Text, Optional): Additional observations.
 
-* **Project Type**: Select the type of project you are reporting on from the list provided (construction, mining, agriculture, manufacturing, transportation, energy, waste management, or other).
-* **Start Date**: Enter the date the project started.
-* **End Date**: Enter the date the project ended or is expected to end.
-* **Project Details**: Provide a brief description of the project, including its location and any relevant information.
-* **Company Information**: Enter the name and address of the company involved in the project.
-* **Contact Information**: Enter the contact person's name and email address or phone number.
-* **Project Location**: Enter the specific location of the project.
-* **Environmental Impact**: Describe the environmental impact of the project, including any potential effects on the environment.
-* **Measures**: If applicable, indicate what measures you have taken or will take to mitigate the environmental impact.
-* **Comments**: Provide any additional comments or observations about the project.
-* **Project Status**: Select the current status of the project (active, completed, or cancelled).
-
-## Tips
-- Make sure to provide accurate and relevant information about the project.
-- Be sure to complete all required fields.
-- If you have any questions or concerns, please reach out to your supervisor or a designated representative.
+## Before publishing
+This form is a disclosure record and is not a substitute for an environmental impact assessment or permit required by law. Check with the relevant environmental authority whether the project needs a formal assessment before relying on this report. Do not present completed reports as evidence of regulatory approval or compliance.

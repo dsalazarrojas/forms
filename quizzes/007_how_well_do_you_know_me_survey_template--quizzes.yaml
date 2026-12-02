@@ -1,205 +1,176 @@
 inputSchema:
   type: object
   properties:
-    title: how_well_do_you_know_me_survey_template
+    title: How Well Do You Know Me Quiz
     pages:
     - id: 1
-      name: get_to_know_me
-      label: get_to_know_me
-      hint: null
-      type: text
+      name: quiz_heading
+      label: How Well Do You Know Me
+      hint: A fun quiz to see how well you know me. Answer each question with
+        your best guess about what I would pick.
+      type: note
       options: []
       required: false
     - id: 2
-      name: know_me_better_than_friends
-      label: know_me_better_than_friends
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: how_much_do_you_know_me
-      label: how_much_do_you_know_me
-      hint: null
-      type: number
+      name: responder_name
+      label: Your Name
+      hint: Your name, so I know who took the quiz.
+      type: text
       options: []
       required: false
+    - id: 3
+      name: favorite_color
+      label: What Is My Favorite Color
+      hint: Guess my favorite color.
+      type: select_one
+      options:
+      - Blue
+      - Green
+      - Red
+      - Yellow
+      - Purple
+      - Pink
+      - Orange
+      - Black
+      - White
+      - Other
+      required: true
     - id: 4
-      name: how_much_does_he_she_know_me
-      label: how_much_does_he_she_know_me
-      hint: null
-      type: number
+      name: favorite_food
+      label: What Is My Favorite Food
+      hint: Type your guess for my favorite food.
+      type: text
       options: []
       required: false
     - id: 5
-      name: how_much_does_she_he_know_me
-      label: how_much_does_she_he_know_me
-      hint: null
-      type: number
+      name: favorite_drink
+      label: What Is My Favorite Drink
+      hint: Type your guess for my favorite drink.
+      type: text
       options: []
       required: false
     - id: 6
-      name: favorite_color
-      label: favorite_color
-      hint: null
+      name: favorite_movie_genre
+      label: My Favorite Movie Genre
+      hint: Guess which movie genre I watch most.
       type: select_one
       options:
-      - blue
-      - green
-      - red
-      - yellow
-      required: false
+      - Comedy
+      - Drama
+      - Action
+      - Sci-Fi
+      - Horror
+      - Romance
+      - Documentary
+      - Other
+      required: true
     - id: 7
-      name: do_you_like_pink
-      label: do_you_like_pink
-      hint: null
+      name: favorite_music_genre
+      label: My Favorite Music Genre
+      hint: Guess which music genre I listen to most.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Pop
+      - Rock
+      - Hip-Hop
+      - Country
+      - Classical
+      - Electronic
+      - Other
+      required: true
     - id: 8
-      name: how_much_do_you_like_pink
-      label: how_much_do_you_like_pink
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: favorite_season
+      label: My Favorite Season
+      hint: Guess my favorite time of year.
+      type: select_one
+      options:
+      - Spring
+      - Summer
+      - Fall
+      - Winter
+      required: true
     - id: 9
-      name: know_me_best
-      label: know_me_best
-      hint: null
-      type: select_multiple
+      name: morning_or_night
+      label: Am I a Morning or Night Person
+      hint: Guess when I am most awake and active.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Morning person
+      - Night owl
+      - In between
+      required: true
     - id: 10
-      name: know_you_better
-      label: know_you_better
-      hint: null
-      type: select_multiple
+      name: ideal_weekend
+      label: My Ideal Weekend
+      hint: Guess how I like to spend a free weekend.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Relaxing at home
+      - Outdoors and adventure
+      - Going out with friends
+      - Shopping
+      - Working
+      required: true
     - id: 11
-      name: how_much_do_you_know_me
-      label: how_much_do_you_know_me
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: coffee_or_tea
+      label: Coffee or Tea
+      hint: Guess my daily hot drink of choice.
+      type: select_one
+      options:
+      - Coffee
+      - Tea
+      - Neither
+      required: true
     - id: 12
-      name: know_me
-      label: know_me
-      hint: null
-      type: select_multiple
+      name: cats_or_dogs
+      label: Cats or Dogs
+      hint: Guess which pet I prefer.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Cats
+      - Dogs
+      - Both
+      - Neither
+      required: true
     - id: 13
-      name: how_much_do_you_know_other
-      label: how_much_do_you_know_other
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: how_much_do_you_know
-      label: how_much_do_you_know
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: favorite_food
-      label: favorite_food
-      hint: null
-      type: select_multiple
+      name: dream_destination
+      label: My Dream Destination
+      hint: Guess where I would love to travel.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Beach
+      - Mountains
+      - Big city
+      - Countryside
+      - Somewhere exotic
+      - Other
+      required: true
+    - id: 14
+      name: social_media_use
+      label: How Often I Use Social Media
+      hint: Guess how often I check social media.
+      type: select_one
+      options:
+      - Frequently
+      - Occasionally
+      - Rarely
+      - Not at all
+      required: true
+    - id: 15
+      name: final_score_guess
+      label: How Well Do I Think You Did
+      hint: Predict how many of these you got right.
+      type: select_one
+      options:
+      - You know me perfectly
+      - You know me pretty well
+      - You know me a little
+      - You are just guessing
       required: false
     - id: 16
-      name: how_much_do_you_like_yourself
-      label: how_much_do_you_like_yourself
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: how_much_do_you_like_me
-      label: how_much_do_you_like_me
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: how_much_do_you_like_your_family
-      label: how_much_do_you_like_your_family
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: how_much_do_you_like_your_friends
-      label: how_much_do_you_like_your_friends
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: how_much_do_you_like_your_classmates
-      label: how_much_do_you_like_your_classmates
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: favorite_hobby
-      label: favorite_hobby
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: how_much_do_you_like_your_job
-      label: how_much_do_you_like_your_job
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: how_much_do_you_like_your_school
-      label: how_much_do_you_like_your_school
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: how_much_do_you_like_your_work
-      label: how_much_do_you_like_your_work
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: how_much_do_you_like_your_home
-      label: how_much_do_you_like_your_home
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 26
-      name: how_much_do_you_like_your_family
-      label: how_much_do_you_like_your_family
-      hint: null
-      type: number
+      name: notes
+      label: Explain Your Guesses
+      hint: Anything you want to say about why you picked your answers.
+      type: text
       options: []
       required: false

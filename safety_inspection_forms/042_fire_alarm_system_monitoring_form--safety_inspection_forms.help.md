@@ -1,49 +1,43 @@
-</thinking>
-
 # Fire Alarm System Monitoring Form - Help Guide
+
 ## Purpose
-The Fire Alarm System Monitoring Form is used to track and monitor the status of fire alarm systems in facilities. This form helps to ensure that fire alarm systems are functioning properly and meet the required standards and regulations.
+This form is used by facility managers and safety staff to track the testing, inspection, and certification status of fire alarm systems at their sites. It records where each alarm is located, the last test and inspection dates, and whether the system is currently certified. The completed record keeps fire-safety upkeep on a regular schedule so overdue tests and inspections are not missed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the required information for each field, making sure to provide accurate and complete details.
-2. Review and confirm the data entered in each field.
-3. Sign and date the form to indicate that it has been reviewed and approved.
+1. Enter the name of the facility and the location of the alarm device you are documenting.
+2. Select the alarm type and describe the zone the device covers.
+3. Fill in the last test and inspection dates, and record whether the system is currently working and certified.
+4. Add any comments, then sign the form.
+5. A reviewer verifies the details and enters their name, title, and contact information to confirm the review.
 
 ## Field-by-Field Explanation
 
-* **Form Header** (`form_header`, text, optional): This field is for the title of the form. You can enter a brief description of the fire alarm system being monitored.
-* **Facility Name** (`facility_name`, text, optional): Enter the name of the facility being monitored.
-* **Monitoring System** (`monitoring_system`, text, optional): Describe the monitoring system used in the facility.
-* **Alarm Location** (`alarm_location`, text, optional): Identify the location of the fire alarm system within the facility.
-* **Zone Description** (`zone_description`, text, optional): Provide a brief description of the zone being monitored.
-* **Alarm Type** (`alarm_type`, text, optional): Specify the type of alarm being monitored.
-* **Alarm Location Coordinates** (`alarm_location_coordinates`, text, optional): Enter the coordinates or location information for the alarm.
-* **Alarm Description** (`alarm_description`, text, optional): Describe the alarm and its functionality.
-* **Last Test Date** (`last_test_date`, date, optional): Record the date of the last test or inspection of the system.
-* **Last Test Result** (`last_test_result`, select_one, optional): Check the results of the last test or inspection:
-	+ Select "Working" if the system was functioning correctly.
-	+ Select "Not Working" if the system was not functioning correctly.
-* **Next Test Date** (`next_test_date`, date, optional): Schedule the next test or inspection date for the system.
-* **Last Inspection Date** (`last_inspection_date`, date, optional): Record the date of the last inspection or audit of the system.
-* **Next Inspection Date** (`next_inspection_date`, date, optional): Schedule the next inspection or audit date for the system.
-* **Fire Alarm System Certificate** (`fire_alarm_system_certificate`, select_one, optional): Check the certification status of the system:
-	+ Select "Certified" if the system is certified and meets the required standards.
-	+ Select "Not Certified" if the system is not certified and does not meet the required standards.
-* **Fire Inspection Certificate** (`fire_inspection_certificate`, select_one, optional): Check the certification status of the fire inspection:
-	+ Select "Certified" if the inspection is certified and meets the required standards.
-	+ Select "Not Certified" if the inspection is not certified and does not meet the required standards.
-* **Fire Alarm System Certificate** (`fire_alarm_system_certificate`, select_one, optional): This field is redundant with "Fire Alarm System Certificate" and can be ignored.
-* **Fire Inspection Certificate** (`fire_inspection_certificate`, select_one, optional): This field is redundant with "Fire Inspection Certificate" and can be ignored.
-* **Comments** (`comments`, text, optional): Add any additional comments or notes about the fire alarm system.
-* **Signature** (`signature`, text, optional): Sign the form to indicate that it has been reviewed and approved.
-* **Reviewer Signature** (`reviewer_signature`, text, optional): Sign and date the form as the reviewer.
-* **Reviewer Name** (`reviewer_name`, text, optional): Enter your name as the reviewer.
-* **Reviewer Title** (`reviewer_title`, text, optional): Enter your title or position as the reviewer.
-* **Reviewer Email** (`reviewer_email`, text, optional): Enter your email address as the reviewer.
-* **Reviewer Phone** (`reviewer_phone`, text, optional): Enter your phone number as the reviewer.
-* **Reviewer Date** (`reviewer_date`, date, optional): Enter the date and time of the review.
-* **Reviewer Time** (`reviewer_time`, time, optional): Enter the time of the review.
+* **Facility Name** (text, required): The building or site where the alarm system is installed.
+* **Monitoring System** (text, optional): The make or model of the alarm monitoring panel or service.
+* **Alarm Location** (text, required): The building, floor, and room or area where the alarm device is mounted.
+* **Zone Description** (text, optional): The area the alarm covers, such as a wing, floor, or group of rooms.
+* **Alarm Type** (select, required): The kind of device, such as smoke detector, heat detector, or manual pull station.
+* **Alarm Location Coordinates** (text, optional): Map or grid coordinates for the alarm location, if available.
+* **Alarm Description** (text, optional): Notes about the alarm's function or any issues observed.
+* **Last Test Date** (date, optional): The date the system was last tested.
+* **Last Test Result** (select, required): Whether the system passed its most recent test — select "Working" or "Not Working".
+* **Next Test Date** (date, optional): The date the next test is scheduled.
+* **Last Inspection Date** (date, optional): The date of the most recent professional inspection.
+* **Next Inspection Date** (date, optional): The date of the next scheduled inspection.
+* **Fire Alarm System Certificate** (select, optional): Whether the alarm system currently holds a valid certificate.
+* **Fire Inspection Certificate** (select, optional): Whether the facility holds a valid fire inspection certificate.
+* **Comments** (text, optional): Additional notes about the alarm system or monitoring status.
+* **Signature** (text, required): The full name of the person completing this form.
+* **Reviewer Signature** (text, optional): The full name of the reviewer who verified the form.
+* **Reviewer Name** (text, optional): The reviewer's name.
+* **Reviewer Title** (text, optional): The reviewer's job title or role.
+* **Reviewer Email** (email, optional): The reviewer's email address.
+* **Reviewer Phone** (text, optional): The reviewer's phone number.
+* **Reviewer Date** (date, optional): The date the review was completed.
+* **Reviewer Time** (time, optional): The time the review was completed.
 
-Note: All fields marked as "optional" can be left blank if not applicable.
+## Before Publishing
+* Confirm that test and inspection frequency matches the schedule required by your local fire code and your insurance provider before sending this form out; do not present this form as a substitute for a licensed inspection.
+* Only mark a system "Certified" if you can attach the actual certificate or inspection report — this form records status, it does not grant certification.
+* Choose "Not Working" whenever a device fails a test so it is visible to the maintenance team instead of being cleared silently.
+* Keep completed forms on file with the other fire-safety records for your site so the audit trail is easy to follow.

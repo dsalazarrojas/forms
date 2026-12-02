@@ -61,3 +61,11 @@ The Cleaning Inspection Checklist is a form designed to assess the cleanliness a
 * Schedule follow-up inspections as needed using the "Follow-Up Date" field.
 * Provide accurate and detailed comments using the "Inspector Comments" field.
 * Ensure your electronic signature is complete and accurate in the "Inspector Signature" field.
+
+### Before Publishing
+
+* The checklist records observed conditions on the day of the inspection; it is not a certification of regulatory compliance. "Compliance with Cleaning Standards" refers to your internal cleaning standards, not to health, safety, or other official regulations.
+* The rating scale (Excellent, Good, Fair, Poor) is subjective. Train inspectors on what each level means so results are consistent between staff and over time.
+* If this checklist is used in a healthcare or food-service setting, review it with qualified staff and align the criteria with the facility's disinfection and infection-control requirements before publishing.
+* The electronic signature (typed name) is an acknowledgment by the inspector; it is not a legal substitute for a handwritten or notarized signature where a contract or regulation requires one.
+* When "Follow-Up Required" is answered "Yes", make sure the workflow schedules the follow-up and uses the Follow-Up Date field.

@@ -1,66 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: hangar_space_lease_agreement
+    title: Hangar Space Lease Agreement
     pages:
     - id: 1
-      name: lessee_info
-      label: lessee_info
-      hint: null
+      name: lessee_name
+      label: Lessee Full Name or Company
+      hint: Legal name of the person or entity leasing the space
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: space_details
-      label: space_details
-      hint: null
+      name: lessee_contact
+      label: Lessee Contact Information
+      hint: Phone and email for the lessee
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: rental_terms
-      label: rental_terms
-      hint: null
+      name: lessor_name
+      label: Lessor or Airport Authority
+      hint: Name of the airport, FBO, or owner leasing the space
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: rental_fees
-      label: rental_fees
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: space_type
+      label: Space Type
+      hint: Select the type of space being leased
+      type: select_one
+      options:
+      - Enclosed Hangar
+      - T-Hangar
+      - Tie-Down / Ramp
+      - Shared Hangar Bay
+      - Office Included
+      required: true
     - id: 5
-      name: lessee_signature
-      label: lessee_signature
-      hint: null
-      type: note
+      name: space_identifier
+      label: Hangar or Space Identifier
+      hint: e.g., Hangar B-12, North Row T-4
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: landlord_signature
-      label: landlord_signature
-      hint: null
-      type: note
+      name: aircraft_info
+      label: Aircraft Information
+      hint: Make, model, and tail number to be housed; write None if non-aviation storage
+      type: text
       options: []
       required: false
     - id: 7
-      name: date_signed
-      label: date_signed
-      hint: null
+      name: lease_start_date
+      label: Lease Start Date
+      hint: First day of the lease term
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: lease_end_date
+      label: Lease End Date
+      hint: Last day of the lease term or write Month-to-Month
       type: date
       options: []
       required: false
-    - id: 8
-      name: space_type
-      label: space_type
-      hint: null
+    - id: 9
+      name: monthly_rent
+      label: Monthly Rent Amount
+      hint: Amount in USD before taxes and fees
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: security_deposit
+      label: Security Deposit
+      hint: Deposit amount due at signing, or 0 if none
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: permitted_use
+      label: Permitted Use
+      hint: Describe allowed use, e.g., aircraft storage and light maintenance only
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: insurance_requirement
+      label: Insurance Requirement Acknowledgment
+      hint: Confirm you understand the insurance requirements
       type: select_one
       options:
-      - Hangar
-      - T-hangar
-      - Parking
-      - Ramp
-      - Office
+      - I will provide required liability and hull coverage
+      - Coverage is on file with the airport
+      - Need clarification on requirements
+      required: true
+    - id: 13
+      name: lessee_signature
+      label: Lessee Signature
+      hint: Type your full name as electronic acknowledgment
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: lessor_signature
+      label: Lessor Signature
+      hint: Lessor or authorized agent to sign at countersignature
+      type: text
+      options: []
       required: false
+    - id: 15
+      name: date_signed
+      label: Date Signed
+      hint: Date both parties sign
+      type: date
+      options: []
+      required: true

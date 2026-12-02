@@ -4,227 +4,177 @@ inputSchema:
     title: Disaster Relief Beneficiary Photo Consent Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
+      name: note_introduction
+      label: About This Form
+      hint: This form asks for your permission to use photographs that show you as part of our disaster relief work. Consent is completely voluntary. You can say no, or change your mind later, without losing access to any services.
+      type: note
       options: []
       required: false
     - id: 2
-      name: beneficiary_name
-      label: beneficiary_name
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Enter the name of the relief organization requesting this consent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: photo_consent
-      label: photo_consent
-      hint: null
+      name: beneficiary_full_name
+      label: Beneficiary Full Name
+      hint: Enter the full name of the person who appears in the photographs.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: beneficiary_is_minor
+      label: Is the Beneficiary Under 18?
+      hint: If the person in the photographs is under 18, a parent or legal guardian must complete and sign this form.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 4
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: email_address
-      label: email_address
-      hint: null
-      type: email
+      name: guardian_full_name
+      label: Parent or Guardian Full Name
+      hint: If the beneficiary is under 18, enter the full name of the parent or legal guardian giving consent.
+      type: text
       options: []
       required: false
     - id: 6
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: emergency_name
-      label: emergency_name
-      hint: null
+      name: beneficiary_contact_number
+      label: Beneficiary Contact Number
+      hint: Enter a phone number where the beneficiary or their guardian can be reached.
       type: text
+      options: []
+      required: true
+    - id: 7
+      name: beneficiary_email
+      label: Beneficiary Email Address
+      hint: Enter an email address if you have one. This is optional.
+      type: email
       options: []
       required: false
     - id: 8
-      name: emergency_phone
-      label: emergency_phone
-      hint: null
+      name: photo_description
+      label: Describe the Photo or Photos
+      hint: Briefly describe what the photographs show, for example "family receiving relief kits at the distribution site".
       type: text
       options: []
       required: false
     - id: 9
-      name: other_contact
-      label: other_contact
-      hint: null
-      type: text
+      name: photo_taken_date
+      label: Date the Photo Was Taken
+      hint: Select the date the photograph was taken, if you know it.
+      type: date
       options: []
       required: false
     - id: 10
-      name: other_phone
-      label: other_phone
-      hint: null
+      name: photo_taken_location
+      label: Location Shown in the Photo
+      hint: Enter where the photograph was taken, such as a shelter, clinic, or distribution point.
       type: text
       options: []
       required: false
     - id: 11
-      name: emergency_info
-      label: emergency_info
-      hint: null
+      name: photo_taken_by
+      label: Who Took the Photo
+      hint: Enter the photographer's name or organization if you know it.
       type: text
       options: []
       required: false
     - id: 12
-      name: photo_description
-      label: photo_description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: photo_uses
+      label: How Do You Allow These Photos to Be Used?
+      hint: Select every way the organization may use the photographs.
+      type: select_multiple
+      options:
+      - Program documentation and reports
+      - Fundraising and appeals
+      - News media coverage
+      - Social media posts
+      - Training materials
+      required: true
     - id: 13
-      name: photo_taken_date
-      label: photo_taken_date
-      hint: null
-      type: date
+      name: other_photo_uses
+      label: Other Permitted Uses
+      hint: Describe any additional uses you want to allow that are not listed above.
+      type: text
       options: []
       required: false
     - id: 14
-      name: photo_taken_time
-      label: photo_taken_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: consent_decision
+      label: Do You Consent to the Uses Described Above?
+      hint: Select "Yes" to give your permission, or "No" to decline. Declining will not affect the services you receive.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 15
-      name: photo_taken_location
-      label: photo_taken_location
-      hint: null
-      type: text
+      name: note_withdrawal
+      label: Changing Your Mind
+      hint: You can withdraw this consent at any time by contacting the organization. Photographs already published cannot always be removed from the internet, but the organization will stop any new uses.
+      type: note
       options: []
       required: false
     - id: 16
-      name: photo_taken_device
-      label: photo_taken_device
-      hint: null
+      name: signer_full_name
+      label: Your Full Name
+      hint: Type your full name here. This acts as your electronic signature.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: photo_taken_by
-      label: photo_taken_by
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: signer_relationship
+      label: Your Relationship to the Beneficiary
+      hint: Select who you are giving consent on behalf of.
+      type: select_one
+      options:
+      - Self (the beneficiary)
+      - Parent or legal guardian
+      - Authorized representative
+      required: true
     - id: 18
-      name: photo_taken_for
-      label: photo_taken_for
-      hint: null
-      type: select_one
-      options:
-      - Beneficiary
-      - Staff
-      required: false
+      name: signature_date
+      label: Date Signed
+      hint: Select today's date.
+      type: date
+      options: []
+      required: true
     - id: 19
-      name: photo_sharing_consent
-      label: photo_sharing_consent
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: note_staff_only
+      label: For Organization Use Only
+      hint: The remaining fields are completed by organization staff when the signed form is received.
+      type: note
+      options: []
       required: false
     - id: 20
-      name: other_photo_sharing
-      label: other_photo_sharing
-      hint: null
+      name: received_by
+      label: Received By (Staff)
+      hint: Enter the name of the staff member who received this signed consent form.
       type: text
       options: []
       required: false
     - id: 21
-      name: other_photo_sharing_info
-      label: other_photo_sharing_info
-      hint: null
-      type: text
+      name: received_date
+      label: Date Received
+      hint: Select the date the signed form was received.
+      type: date
       options: []
       required: false
     - id: 22
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
+      name: consent_copy_provided
+      label: Was a Copy Given to the Signer?
+      hint: Confirm that a copy of the signed form was provided to the beneficiary or guardian.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 23
-      name: emergency_contact_note
-      label: emergency_contact_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitter
-      label: submitter
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: email_note
-      label: email_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 27
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: contact_address
-      label: contact_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: contact_note
-      label: contact_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: emergency_contact_note
-      label: emergency_contact_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: submitter_note
-      label: submitter_note
-      hint: null
+      name: verification_notes
+      label: Verification Notes
+      hint: Record any follow-up needed, such as confirming a guardian's identity or correcting a contact detail.
       type: text
       options: []
       required: false

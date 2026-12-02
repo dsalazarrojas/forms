@@ -1,184 +1,116 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: sales_referral_form
+    title: Sales Referral Submission Form
     pages:
     - id: 1
-      name: sales_referral_form_page_1
-      label: sales_referral_form_page_1
-      hint: null
+      name: referrer_name
+      label: Your Full Name
+      hint: So we can credit the referral to you.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: referral_type
-      label: referral_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: true
-    - id: 3
-      name: customer_name
-      label: customer_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: customer_email
-      label: customer_email
-      hint: null
+    - id: 2
+      name: referrer_email
+      label: Your Email Address
+      hint: We confirm receipt and any earned rewards here.
       type: email
       options: []
       required: true
-    - id: 5
-      name: customer_phone
-      label: customer_phone
-      hint: null
+    - id: 3
+      name: referrer_relationship
+      label: Your Relationship to the Referred Person
+      hint: How you know them.
+      type: select_one
+      options:
+      - Current Customer
+      - Former Customer
+      - Business Partner
+      - Colleague
+      - Friend or Family
+      - Other
+      required: true
+    - id: 4
+      name: referral_code
+      label: Your Referral Code
+      hint: Optional - only if your account was issued one.
       type: text
       options: []
       required: false
-    - id: 6
-      name: customer_email_confirmed
-      label: customer_email_confirmed
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: referring_salesperson
-      label: referring_salesperson
-      hint: null
+    - id: 5
+      name: lead_name
+      label: Referred Person's Full Name
+      hint: The person you are referring.
       type: text
       options: []
       required: true
+    - id: 6
+      name: lead_email
+      label: Referred Person's Email Address
+      hint: Where our team will reach out first.
+      type: email
+      options: []
+      required: true
+    - id: 7
+      name: lead_phone
+      label: Referred Person's Phone Number
+      hint: Optional - include it if they prefer calls.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: customer_message
-      label: customer_message
-      hint: null
+      name: lead_company
+      label: Referred Person's Company or Organization
+      hint: Optional - helps us tailor the first conversation.
       type: text
       options: []
       required: false
     - id: 9
-      name: confirm_referral
-      label: confirm_referral
-      hint: null
+      name: product_interest
+      label: What They Are Interested In
+      hint: Your best understanding of what they need.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Product Purchase
+      - Service Quote
+      - Subscription Plan
+      - Partnership Inquiry
+      - Not Sure Yet
+      - Other
       required: true
     - id: 10
-      name: referral_code
-      label: referral_code
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_to_contact
+      label: Permission to Contact
+      hint: Only refer people who know we will reach out to them.
+      type: select_one
+      options:
+      - Yes - They Expect Contact From Us
+      - No - Please Verify With Me First
+      required: true
     - id: 11
-      name: sales_person_name
-      label: sales_person_name
-      hint: null
+      name: referral_notes
+      label: Notes About This Referral
+      hint: Anything that helps our team have a good first conversation.
       type: text
       options: []
       required: false
     - id: 12
-      name: sales_person_email
-      label: sales_person_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: sales_person_phone
-      label: sales_person_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: sales_person_message
-      label: sales_person_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: sales_manager_name
-      label: sales_manager_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: sales_manager_email
-      label: sales_manager_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: sales_manager_phone
-      label: sales_manager_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: manager_message
-      label: manager_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: sales_manager_note
-      label: sales_manager_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: sales_referral
-      label: sales_referral
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: customer_referral_code
-      label: customer_referral_code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: form_submitter
-      label: form_submitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_submitter_email
-      label: form_submitter_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 24
-      name: form_submitter_phone
-      label: form_submitter_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: date_submitted
-      label: date_submitted
-      hint: null
-      type: date
-      options: []
+      name: reward_enrollment
+      label: Referral Rewards Enrollment
+      hint: Choose whether to be considered for rewards if the referral qualifies.
+      type: select_one
+      options:
+      - Enroll Me If Eligible
+      - Do Not Enroll Me
       required: false

@@ -4,178 +4,128 @@ inputSchema:
     title: Relationship Accountability Survey
     pages:
     - id: 1
-      name: relationship_accountability_survey
-      label: Relationship Accountability Survey
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: relationship_type
+      label: Relationship Type
+      hint: Describe the relationship you're reflecting on.
+      type: select_one
+      options:
+      - Romantic Partner
+      - Spouse
+      - Family Member
+      - Close Friend
+      - Business Partner
+      - Other
+      required: true
     - id: 2
-      name: communication
-      label: communication
-      hint: null
-      type: text
-      options: []
+      name: relationship_duration
+      label: Relationship Duration
+      hint: How long have you been in this relationship?
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1-3 years
+      - 3-5 years
+      - More than 5 years
       required: false
     - id: 3
-      name: responsibility
-      label: responsibility
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: growth_in_relationships
-      label: growth_in_relationships
-      hint: null
+      name: communication_quality
+      label: Communication Quality
+      hint: How open and effective is communication between you?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very Open
+      - Mostly Open
+      - Sometimes Difficult
+      - Often Difficult
+      - Poor
+      required: true
+    - id: 4
+      name: communication_frequency
+      label: Communication Frequency
+      hint: How often do you connect with each other?
+      type: select_one
+      options:
+      - Daily
+      - Several times a week
+      - Weekly
+      - Monthly
+      - Rarely
+      required: true
     - id: 5
-      name: communication
-      label: communication
-      hint: null
+      name: communication_positive_patterns
+      label: Communication Strengths
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Active Listening
+      - Clear Expectations
+      - Emotional Support
+      - Frequent Check-ins
+      - None
       required: false
     - id: 6
-      name: communication_patterns
-      label: communication_patterns
-      hint: null
-      type: select_multiple
+      name: responsibility_balance
+      label: Responsibility Balance
+      hint: How evenly are tasks and responsibilities shared?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Balanced
+      - Slightly Uneven
+      - Very Uneven
+      - Not Clear
+      required: true
     - id: 7
-      name: responsibility_patterns
-      label: responsibility_patterns
-      hint: null
+      name: responsibility_positive_patterns
+      label: Responsibility Strengths
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Balanced Task Distribution
+      - Clear Roles and Responsibilities
+      - Effective Delegation
+      - Respectful Conflict Resolution
+      - None
       required: false
     - id: 8
-      name: growth_patterns
-      label: growth_patterns
-      hint: null
+      name: growth_in_relationship
+      label: Has the Relationship Grown?
+      hint: Has the relationship grown and improved over time?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 9
+      name: growth_positive_patterns
+      label: Growth Strengths
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: relationship_status
-      label: relationship_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      - Shared Goals and Aspirations
+      - Open Communication
+      - Respectful Feedback
+      - Supportive Personal Growth
+      - None
       required: false
     - id: 10
-      name: relationship_type
-      label: relationship_type
-      hint: null
-      type: select_one
+      name: areas_needing_attention
+      label: Areas Needing Attention
+      hint: Select any areas you'd like to work on together.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Communication
+      - Responsibility Sharing
+      - Trust
+      - Conflict Resolution
+      - Quality Time
+      - Financial Matters
+      - Other
       required: false
     - id: 11
-      name: growth_stage
-      label: growth_stage
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: relationship_type_patterns
-      label: relationship_type_patterns
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: growth_stage_patterns
-      label: growth_stage_patterns
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: relationship_growth
-      label: relationship_growth
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: communication_frequency
-      label: communication_frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: responsibility_takers
-      label: responsibility_takers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: relationship_status_patterns
-      label: relationship_status_patterns
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 18
-      name: growth_in_relationships_takers
-      label: growth_in_relationships_takers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: relationship_type_takers
-      label: relationship_type_takers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: growth_stage_takers
-      label: growth_stage_takers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: communication_frequency_takers
-      label: communication_frequency_takers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: responsibility_takers
-      label: responsibility_takers
-      hint: null
+      name: open_reflection
+      label: Open Reflection
+      hint: Anything else you'd like to reflect on about this relationship.
       type: text
       options: []
       required: false

@@ -1,180 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: intuitive_energy_healing_client_intake_and_disclaimer_form
+    title: Intuitive Energy Healing Client Intake and Disclaimer Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it appears on your ID.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as it appears on your ID.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: For session confirmations and follow-up. We do not share your email.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone Number
-      hint: null
+      hint: Best number to reach you about scheduling or session updates.
       type: text
       options: []
       required: true
     - id: 5
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Optional — helps us address you correctly and note age-related preferences. Leave blank if you prefer not to share.
       type: date
       options: []
-      required: true
-    - id: 7
-      name: time_of_birth
-      label: Time of Birth
-      hint: null
-      type: time
+      required: false
+    - id: 6
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name, relationship, and phone number of someone to contact if needed during your visit.
+      type: text
       options: []
-      required: true
+      required: false
+    - id: 7
+      name: relevant_health_info
+      label: Relevant Health Information
+      hint: Optional — share only what you feel comfortable disclosing that may affect comfort during a session, such as sensitivities, recent injuries, or conditions to be aware of for positioning. This does not replace medical advice.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
+      name: healing_goals
+      label: Goals for Your Session
+      hint: What you would like to focus on — relaxation, stress relief, general wellness, or other personal intentions.
       type: text
       options: []
       required: false
     - id: 9
-      name: allergies
-      label: Allergies
-      hint: null
+      name: prior_experience
+      label: Prior Experience With Energy Healing
+      hint: Have you received energy healing, reiki, or similar sessions before? Briefly describe what was helpful or not.
       type: text
       options: []
       required: false
     - id: 10
-      name: emergency_contacts
-      label: Emergency Contacts
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: disclaimer_acknowledgment
+      label: Disclaimer Acknowledgment
+      hint: Confirm you understand this service is for relaxation and wellness, is not medical care, and does not diagnose or treat any condition.
+      type: select_one
+      options:
+      - I Understand and Agree
+      - I Do Not Agree
+      required: true
     - id: 11
-      name: medical_provider
-      label: Medical Provider
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_to_proceed
+      label: Consent to Proceed
+      hint: Do you voluntarily consent to receive an intuitive energy healing session as described by the practitioner?
+      type: select_one
+      options:
+      - Yes, I Consent
+      - No, I Do Not Consent
+      required: true
     - id: 12
-      name: medical_record
-      label: Medical Record
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: healing_history
-      label: Healing History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: client_declaration
-      label: Client Declaration
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: disclaimer
-      label: Disclaimer
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: date_of_interview
-      label: Date of Interview
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 17
-      name: time_of_interview
-      label: Time of Interview
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 18
-      name: location_of_interview
-      label: Location of Interview
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
       name: client_signature
       label: Client Signature
-      hint: null
+      hint: Type your full legal name. For minors, a parent or guardian must sign.
       type: text
       options: []
       required: true
-    - id: 21
-      name: practitioner_signature
-      label: Practitioner Signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: client_agreed
-      label: Client Agreed
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: practitioner_agreed
-      label: Practitioner Agreed
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: date_of_completion
-      label: Date of Completion
-      hint: null
+    - id: 13
+      name: signature_date
+      label: Date of Signature
+      hint: Date you are signing this form (MM/DD/YYYY).
       type: date
       options: []
-      required: false
-    - id: 25
-      name: time_of_completion
-      label: Time of Completion
-      hint: null
-      type: time
-      options: []
       required: true
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else you would like your practitioner to know before your session.
+      type: text
+      options: []
+      required: false

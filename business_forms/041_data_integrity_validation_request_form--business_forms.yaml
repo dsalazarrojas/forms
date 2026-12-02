@@ -1,119 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: data_integrity_validation_request_form
+    title: Data Integrity Validation Request
     pages:
     - id: 1
-      name: user_input
-      label: First Name
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: Enter the full name of the person requesting validation
       type: text
       options: []
       required: true
     - id: 2
-      name: user_last_name
-      label: Last Name
-      hint: null
-      type: text
+      name: requester_email
+      label: Requester Email
+      hint: Work email where validation results should be sent
+      type: email
       options: []
       required: true
     - id: 3
-      name: email_input
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: phone_input
-      label: Phone
-      hint: null
+      name: requester_department
+      label: Department or Business Unit
+      hint: e.g., Finance, Operations, IT, Compliance
       type: text
       options: []
       required: true
+    - id: 4
+      name: requester_phone
+      label: Phone Number
+      hint: Optional contact number for follow-up questions
+      type: text
+      options: []
+      required: false
     - id: 5
-      name: date_input
-      label: Date
-      hint: null
-      type: date
+      name: dataset_system_name
+      label: Dataset or System Name
+      hint: Name of the database, table, file, or system to be validated
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: time_input
-      label: Time
-      hint: null
-      type: time
+      name: data_source_location
+      label: Data Source Location
+      hint: Where the data lives — e.g., warehouse schema, SharePoint path, or application name
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: select_one_input
-      label: Select
-      hint: null
+      name: validation_type
+      label: Primary Validation Type
+      hint: Choose the main integrity check you need
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Completeness Check
+      - Accuracy Verification
+      - Consistency and Cross-Reference
+      - Timeliness and Freshness
+      - Lineage and Audit Trail Review
+      - Full Integrity Suite
       required: true
     - id: 8
-      name: select_multiple_input
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: true
-    - id: 9
-      name: note_input
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: user_input2
-      label: User
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: select_multiple_input2
-      label: Select Multiple 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 12
-      name: date_input2
-      label: Date 2
-      hint: null
+      name: date_range_start
+      label: Data Date Range Start
+      hint: Earliest date in the dataset to include
       type: date
       options: []
       required: true
-    - id: 13
-      name: integer_input
-      label: Integer
-      hint: null
+    - id: 9
+      name: date_range_end
+      label: Data Date Range End
+      hint: Latest date in the dataset to include
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: estimated_record_count
+      label: Estimated Record Count
+      hint: Approximate number of records in scope
       type: number
+      options: []
+      required: false
+    - id: 11
+      name: checks_requested
+      label: Specific Checks Requested
+      hint: Select all checks that apply
+      type: select_multiple
+      options:
+      - Duplicate detection
+      - Missing or null values
+      - Out-of-range or invalid formats
+      - Referential integrity (broken links/IDs)
+      - Unauthorized changes or gaps in audit log
+      - Reconciliation against source system
+      required: true
+    - id: 12
+      name: priority
+      label: Priority and Due Date
+      hint: How urgently you need results
+      type: select_one
+      options:
+      - Standard — within 10 business days
+      - Expedited — within 3 business days
+      - Urgent — within 24 hours (requires justification)
+      required: true
+    - id: 13
+      name: business_justification
+      label: Business Justification
+      hint: Briefly explain why validation is needed and how results will be used
+      type: note
       options: []
       required: true
     - id: 14
-      name: decimal_input
-      label: Decimal
-      hint: null
-      type: number
+      name: supporting_reference
+      label: Reference Ticket or Supporting Details
+      hint: Optional ticket ID, report link, or additional context for the reviewer
+      type: text
       options: []
-      required: true
-    - id: 15
-      name: time_input2
-      label: Time 2
-      hint: null
-      type: time
-      options: []
-      required: true
+      required: false

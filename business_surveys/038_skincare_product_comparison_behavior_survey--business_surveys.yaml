@@ -1,82 +1,77 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: skincare_product_comparison_behavior_survey
+    title: Skincare Product Comparison Behavior Survey
     pages:
     - id: 1
-      name: user_info
-      label: User Information
-      hint: null
-      type: text
+      name: usage_habits_section
+      label: Your Skincare Habits
+      hint: Answer these questions about how often and how much you use skincare products.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: skincare_products
-      label: What Skincare Products Do You Know About?
-      hint: null
-      type: select_multiple
+      name: usage_frequency
+      label: How Often Do You Use Skincare Products?
+      hint: Choose the option that best matches your typical routine.
+      type: select_one
       options:
-      - option 1
-      - option 2
-      required: false
+      - Daily
+      - Several Times a Week
+      - Weekly
+      - Monthly
+      - Rarely or Never
+      required: true
     - id: 3
-      name: frequency
-      label: Frequency of Use
-      hint: null
+      name: products_used_count
+      label: How Many Skincare Products Do You Use Regularly?
+      hint: Count the products in your current routine.
       type: select_one
       options:
-      - Always
-      - Rarely
-      - Occasionally
-      - Never
-      required: false
+      - 1
+      - 2 to 3
+      - 4 to 5
+      - 6 or More
+      required: true
     - id: 4
-      name: purchase_decision
-      label: Purchase Decision
-      hint: null
+      name: purchased_last_year
+      label: How Many Skincare Products Have You Purchased in the Last Year?
+      hint: Give your best estimate of the total number.
       type: select_one
+      options:
+      - None
+      - 1 to 3
+      - 4 to 6
+      - 7 or More
+      required: true
+    - id: 5
+      name: purchase_decision_factors
+      label: What Factors Influence Your Skincare Purchase Decision?
+      hint: Select every factor that matters to you.
+      type: select_multiple
       options:
       - Brand
       - Price
-      - Quality
-      - Recommendation
-      required: false
-    - id: 5
-      name: skincare_product_use
-      label: How Many Skincare Products Do You Use?
-      hint: null
-      type: number
-      options: []
+      - Product Quality
+      - Expert or Dermatologist Recommendation
+      - Online Reviews
+      - Ingredients
       required: true
     - id: 6
-      name: skincare_product_usage_frequency
-      label: How Often Do You Use Skincare Products?
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 7
-      name: skincare_product_purchase
-      label: How Many Skincare Products Have You Purchased in the Last Year?
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: purchase_decision_factor
-      label: Which Factor Influenced Your Purchase Decision?
-      hint: null
-      type: select_multiple
-      options:
-      - Brand
-      - Price
-      - Quality
-      - Recommendation
-      required: false
-    - id: 9
-      name: skincare_product_research
-      label: How Much Skincare Product Research Do You Do Before Making a Purchase?
-      hint: null
+      name: research_before_purchase
+      label: How Much Research Do You Do Before Buying a Skincare Product?
+      hint: Think about a typical purchase.
       type: select_one
       options:
       - A Lot
@@ -84,68 +79,64 @@ inputSchema:
       - A Little
       - None
       required: false
-    - id: 10
-      name: skincare_product_recommendation
+    - id: 7
+      name: recommendation_sources
       label: Who Do You Most Often Ask for Skincare Product Recommendations?
-      hint: null
+      hint: Select everyone you usually turn to.
       type: select_multiple
       options:
       - Family
       - Friends
       - Social Media
-      - Online Review
-      - Offline Advisor
+      - Online Reviews
+      - Beauty or Store Advisor
       - Other
       required: false
-    - id: 11
-      name: skincare_product_purchasing_location
+    - id: 8
+      name: purchasing_location
       label: Where Do You Usually Buy Skincare Products?
-      hint: null
+      hint: Choose the option that best fits your typical purchase.
       type: select_one
       options:
       - Online
       - Offline Store
       - Both
-      required: false
-    - id: 12
-      name: skincare_product_purchasing_frequency
+      required: true
+    - id: 9
+      name: purchasing_frequency
       label: How Often Do You Purchase Skincare Products?
-      hint: null
+      hint: Choose the option that best matches how often you buy.
       type: select_one
       options:
+      - Daily
+      - Weekly
+      - Monthly
+      - A Few Times a Year
       - Rarely
-      - Occasionally
-      - Frequently
-      - Always
       required: false
-    - id: 13
-      name: skincare_product_purchasing_reason
-      label: What Is Your Main Reason for Buying Skincare Products?
-      hint: null
+    - id: 10
+      name: comparison_method
+      label: How Do You Compare Skincare Products Before Buying?
+      hint: Select the method you use most often.
       type: select_one
       options:
-      - Price
-      - Quality
-      - Brand
-      - Recommendation
+      - Check the Ingredients List
+      - Compare Online Reviews
+      - Compare Prices
+      - Ask Friends or Family
+      - I Do Not Compare
       required: false
-    - id: 14
-      name: skincare_product_purchasing_channel
-      label: Where Do You Usually Purchase Skincare Products?
-      hint: null
+    - id: 11
+      name: age_range
+      label: Your Age Range
+      hint: Optional. Helps us understand how behavior varies by age.
       type: select_one
       options:
-      - Online
-      - Offline
-      - Social Media
-      required: false
-    - id: 15
-      name: skincare_product_purchasing_location
-      label: Where Do You Purchase Skincare Products?
-      hint: null
-      type: select_one
-      options:
-      - Online
-      - Offline
-      - Both
+      - Under 18
+      - 18 to 24
+      - 25 to 34
+      - 35 to 44
+      - 45 to 54
+      - 55 or Older
+      - Prefer Not to Say
       required: false

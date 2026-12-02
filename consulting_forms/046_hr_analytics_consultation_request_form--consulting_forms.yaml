@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: hr_analytics_consultation_request_form
+    title: HR Analytics Consultation Request
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name, so we know who to address when we reply.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name, so we can greet you correctly on the consultation call.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_number
       label: Contact Number
-      hint: null
+      hint: Optional. A phone number lets us reach you quickly if there is a scheduling conflict.
       type: text
       options: []
       required: false
     - id: 4
       name: email
       label: Email
-      hint: null
+      hint: We send your confirmation and consultation details to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: analytics_needs
       label: Analytics Needs
-      hint: null
+      hint: Describe what you want your HR data to answer, such as turnover trends, hiring funnel metrics, or headcount planning.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: preferred_date
       label: Preferred Date
-      hint: null
+      hint: Optional. Pick a date that suits you and we will do our best to accommodate it.
       type: date
       options: []
       required: false
     - id: 7
       name: preferred_time
       label: Preferred Time
-      hint: null
+      hint: Optional. Include your time zone if you are outside our standard business hours.
       type: time
       options: []
       required: false
     - id: 8
       name: additional_information
       label: Additional Information
-      hint: null
+      hint: Anything else that helps us prepare, such as the HR systems you use or your approximate team size.
       type: text
       options: []
       required: false

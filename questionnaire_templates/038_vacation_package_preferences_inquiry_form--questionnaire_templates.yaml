@@ -1,190 +1,116 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Vacation Package Preferences Inquiry Form
     pages:
     - id: 1
-      name: first_page
-      label: Traveler Details
-      hint: null
+      name: traveler_name
+      label: Your Name
+      hint: Enter your full name so we can address your inquiry correctly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: first_page_traveler_preferences
-      label: Travelers
-      hint: null
-      type: text
+      name: traveler_email
+      label: Your Email
+      hint: Enter a valid email address so we can send you package options.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: second_page
-      label: Destination
-      hint: null
+      name: traveler_phone
+      label: Your Phone
+      hint: "Enter a phone number where we can reach you. Format: 123-456-7890."
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: second_page_destination
-      label: Destination
-      hint: null
+      name: traveler_count
+      label: How many travelers are in your group?
+      hint: Include yourself in the count.
+      type: select_one
+      options:
+      - '1'
+      - '2'
+      - '3'
+      - '4'
+      - 5 or more
+      required: true
+    - id: 5
+      name: destination
+      label: What kind of destination do you prefer?
+      hint: Choose the type of destination you are most interested in.
       type: select_one
       options:
       - Beach
       - City
       - Mountain
+      - Countryside
       - Other
-      required: false
-    - id: 5
-      name: second_page_accommodation
-      label: Accommodation Type
-      hint: null
+      required: true
+    - id: 6
+      name: accommodation
+      label: What type of accommodation do you prefer?
+      hint: Select all the options that interest you.
       type: select_multiple
       options:
       - Hotel
+      - Resort
       - Hostel
+      - Vacation rental
       - Other
       required: false
-    - id: 6
-      name: third_page
-      label: Travel Date
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 7
-      name: third_page_travelers_date
-      label: Departure Date
-      hint: null
+      name: departure_date
+      label: Desired departure date
+      hint: Pick the date you would like to start your trip.
       type: date
       options: []
       required: true
     - id: 8
-      name: third_page_return_date
-      label: Return Date
-      hint: null
+      name: return_date
+      label: Desired return date
+      hint: Pick the date you plan to return.
       type: date
       options: []
       required: true
     - id: 9
-      name: third_page_travel_date
-      label: Travel Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 10
-      name: fourth_page
-      label: Payment
-      hint: null
-      type: text
-      options: []
+      name: budget_range
+      label: What is your approximate budget per traveler?
+      hint: This helps us suggest packages that fit your plans. It is a preference only.
+      type: select_one
+      options:
+      - Under $1,000
+      - $1,000 to $2,500
+      - $2,500 to $5,000
+      - More than $5,000
       required: false
-    - id: 11
-      name: fourth_page_payment_method
-      label: Payment Method
-      hint: null
+    - id: 10
+      name: payment_method
+      label: How would you prefer to pay for your package?
+      hint: This is a preference question only - no payment is taken on this form.
       type: select_one
       options:
       - Credit Card
       - Bank Transfer
       - PayPal
+      - Other
       required: false
-    - id: 12
-      name: fourth_page_traveler_email
-      label: Traveler Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 13
-      name: fourth_page_phone
-      label: Traveler Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: fourth_page_traveler_note
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: fourth_page_email
-      label: Traveler's Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 16
-      name: fourth_page_phone
-      label: Traveler's Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: fourth_page_traveler_note
-      label: Traveler's Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: fifth_page
-      label: Additional Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: fifth_page_additional_informations
-      label: Additional Information 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: fifth_page_additional_informations_1
-      label: Additional Information 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: fifth_page_additional_informations_2
-      label: Additional Information 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: fifth_page_additional_informations_3
-      label: Additional Information 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: fifth_page_additional_informations_4
-      label: Additional Information 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: fifth_page_additional_informations_5
-      label: Additional Information 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: fifth_page_additional_informations_6
-      label: Additional Information 7
-      hint: null
+    - id: 11
+      name: additional_notes
+      label: Additional notes
+      hint: Share any special requests, such as dietary needs, accessibility requirements, or specific dates you have in mind.
       type: text
       options: []
       required: false

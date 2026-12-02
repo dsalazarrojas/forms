@@ -17,8 +17,7 @@ To complete the form, follow these steps:
 	* Enter the Number of Repetitions for each set.
 	* Select the Difficulty Level for each set, using the provided scale.
 10. Enter Additional Set Data (if more than 3 sets were completed):
-	* Provide the number of repetitions completed.
-	* Select the difficulty level for the extra sets.
+	* Use the "Were Additional Sets Completed" field to describe the extra sets, including reps and difficulty.
 11. Assess Overall Form Quality:
 	* Choose the overall form quality using the provided scale.
 12. Enter Overall Form Notes or Observations (if necessary):
@@ -45,7 +44,7 @@ To complete the form, follow these steps:
 * **Weight Used and Unit**: Enter the weight used for the exercise and select the unit (Pounds or Kilograms).
 * **Number of Repetitions for each Set**: Enter the number of repetitions completed for each set.
 * **Difficulty Level for each Set**: Select the difficulty level for each set, using the provided scale.
-* **Additional Set Data** (if more than 3 sets were completed): Enter the number of repetitions completed and select the difficulty level for the extra sets.
+* **Were Additional Sets Completed** (if more than 3 sets were completed): Use this text field to describe any extra sets, including the reps and difficulty for each.
 * **Overall Form Quality**: Choose the overall form quality using the provided scale.
 * **Overall Form Notes or Observations** (if necessary): Describe any specific form issues or concerns.
 * **Rest Time Between Sets** (optional): Provide the time taken between sets.
@@ -55,3 +54,9 @@ To complete the form, follow these steps:
 * **Additional Progress Notes or Comments**: Share any other observations or comments.
 * **Was This a Personal Record?**: Choose whether this was a new personal record using the provided options.
 * **Additional Notes or Comments**: Enter any other observations or comments.
+
+## Before publishing
+- Decide who will use this log. If a trainer fills it out for clients, keep the Athlete Name and Trainer fields required; if athletes self-report, the Athlete ID field becomes more useful than the email address.
+- The Pain or Discomfort During Set field is for logging, not diagnosis. Do not let this form imply any medical guidance; consider a note telling users to stop training and consult a professional if they feel sharp or lasting pain.
+- Customize the Type of Bicep Curl list so it matches the equipment available in your gym, and add a "Describe" option so variations you did not list can still be recorded.
+- If you use the log to track personal records across clients, store it in a way that keeps athlete health and performance data private and accessible only to the coaching team.

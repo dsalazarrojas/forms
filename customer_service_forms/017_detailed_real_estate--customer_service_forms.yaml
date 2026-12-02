@@ -1,183 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: detailed_real_estate_customer_service_forms
+    title: Real Estate Customer Service Request
     pages:
     - id: 1
       name: initial_contact
-      label: Initial Contact
-      hint: null
+      label: Your full name
+      hint: The name our agent should use when responding to you.
       type: text
       options: []
       required: true
     - id: 2
       name: client_details
-      label: Client Details
-      hint: null
-      type: number
+      label: Email address
+      hint: We'll send written confirmations and follow-ups here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: realtor_details
-      label: Realtor Details
-      hint: null
+      label: Phone number
+      hint: Include the best number for a call or text during business hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: realty_company_details
-      label: Company Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: contact_preferences
-      label: Contact Preferences
-      hint: null
+      label: I am reaching out as a...
+      hint: Pick the role that fits so your request reaches the right specialist.
       type: select_one
       options:
-      - Phone
+      - Home buyer
+      - Home seller
+      - Renter
+      - Current client with an active transaction
+      - Vendor or service provider
+      - Other
+      required: true
+    - id: 5
+      name: contact_preferences
+      label: Best way to reach you
+      hint: We'll use this method first when we follow up.
+      type: select_one
+      options:
+      - Phone call
       - Email
-      - Text
+      - Text message
+      - Any method is fine
       required: true
     - id: 6
       name: follow_up
-      label: Follow-up
-      hint: null
+      label: Preferred follow-up date
+      hint: The date you'd like us to contact you - pick any business day.
       type: date
       options: []
       required: true
     - id: 7
       name: follow_up_time
-      label: Follow-up Time
-      hint: null
+      label: Preferred follow-up time
+      hint: Optional. Times are local to the office's time zone.
       type: time
       options: []
       required: false
     - id: 8
       name: note
-      label: Note
-      hint: null
-      type: note
+      label: How can we help you?
+      hint: Describe your question or situation in a sentence or two. Please don't include bank account numbers, Social Security numbers, or card details here.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: note_2
-      label: Note 2
-      hint: null
-      type: note
+      label: Property address or listing you're asking about
+      hint: Optional. An address or MLS number helps us pull up the right file before we call.
+      type: text
       options: []
       required: false
     - id: 10
       name: note_3
-      label: Note 3
-      hint: null
-      type: note
+      label: Agent or team you've been working with (if any)
+      hint: Optional. Leave blank if this is your first contact with us.
+      type: text
       options: []
       required: false
     - id: 11
       name: note_4
-      label: Note 4
-      hint: null
-      type: note
-      options: []
+      label: How did you hear about our agency?
+      hint: Optional - helps us know what's working.
+      type: select_one
+      options:
+      - Referral from family or friends
+      - Online search
+      - Social media
+      - Drove by a sign or office
+      - Repeat client
+      - Other
       required: false
     - id: 12
-      name: note_5
-      label: Note 5
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: note_6
-      label: Note 6
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: note_7
-      label: Note 7
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: note_8
-      label: Note 8
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: note_9
-      label: Note 9
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: note_10
-      label: Note 10
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: note_11
-      label: Note 11
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: note_12
-      label: Note 12
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: note_13
-      label: Note 13
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: note_14
-      label: Note 14
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: note_15
-      label: Note 15
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: note_16
-      label: Note 16
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: note_17
-      label: Note 17
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
       name: note_18
-      label: Note 18
-      hint: null
+      label: A licensed member of our customer service team reviews every request and replies within one business day using your preferred contact method.
+      hint: Information only - nothing to fill in here.
       type: note
       options: []
       required: false

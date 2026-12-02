@@ -1,206 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: School Educational Standards Audit Form
+    title: "School Educational Standards Audit Form"
     pages:
     - id: 1
+      name: school_name
+      label: School Name
+      hint: Enter the full name of the school being audited.
+      type: text
+      options: []
+      required: true
+    - id: 2
       name: school_id
-      label: School ID
-      hint: null
+      label: School ID or Code
+      hint: Enter the school's internal ID or code, if one is assigned.
       type: number
       options: []
       required: false
-    - id: 2
-      name: curriculum_name
-      label: Curriculum Name
-      hint: null
+    - id: 3
+      name: school_location
+      label: School Location
+      hint: The city and state or region where the school is located.
       type: text
       options: []
       required: false
-    - id: 3
-      name: audit_results
-      label: Results
-      hint: null
-      type: note
+    - id: 4
+      name: audit_date
+      label: Audit Date
+      hint: The date the audit was conducted.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: auditor_name
+      label: Auditor Name
+      hint: The name of the person or team conducting the audit.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: curriculum_name
+      label: Curriculum Name
+      hint: The name of the curriculum program being reviewed, if applicable.
+      type: text
       options: []
       required: false
-    - id: 4
-      name: teaching_evaluation
-      label: Teaching Evaluation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: facilities_evaluation
-      label: Facilities Evaluation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: student_services_evaluation
-      label: Student Services Evaluation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 7
-      name: curriculum_audited
-      label: Curriculum Audited
-      hint: null
-      type: select_multiple
+      name: curriculum_rating
+      label: Curriculum Rating
+      hint: Rate whether the curriculum meets the standards being checked.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Meets Standards
+      - Partially Meets Standards
+      - Does Not Meet Standards
+      - Not Assessed
+      required: true
     - id: 8
-      name: facilities_audited
-      label: Facilities Audited
-      hint: null
-      type: select_multiple
+      name: teaching_rating
+      label: Teaching Rating
+      hint: Rate the quality of teaching methods and delivery against the standards.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Meets Standards
+      - Partially Meets Standards
+      - Does Not Meet Standards
+      - Not Assessed
+      required: true
     - id: 9
-      name: student_services_audited
-      label: Student Services Audited
-      hint: null
-      type: select_multiple
+      name: facilities_rating
+      label: Facilities Rating
+      hint: Rate whether the school's facilities meet the standards being checked.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Meets Standards
+      - Partially Meets Standards
+      - Does Not Meet Standards
+      - Not Assessed
+      required: true
     - id: 10
-      name: curriculum_evaluation
-      label: Curriculum Evaluation
-      hint: null
+      name: student_services_rating
+      label: Student Services Rating
+      hint: Rate the quality of student services against the standards.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Meets Standards
+      - Partially Meets Standards
+      - Does Not Meet Standards
+      - Not Assessed
+      required: true
     - id: 11
-      name: facilities_evaluation
-      label: Facilities Evaluation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: teaching_notes
+      label: Teaching Notes
+      hint: Note any strengths or concerns observed in teaching, with examples.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: student_services_evaluation
-      label: Student Services Evaluation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: facilities_notes
+      label: Facilities Notes
+      hint: Note any observations about the condition or adequacy of the facilities.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: teaching_methodology
-      label: Teaching Methodology
-      hint: null
+      name: student_services_notes
+      label: Student Services Notes
+      hint: Note any observations about the support and services available to students.
       type: text
       options: []
       required: false
     - id: 14
-      name: teaching_materials
-      label: Teaching Materials
-      hint: null
+      name: findings_summary
+      label: Overall Findings
+      hint: Summarize the key findings from the audit in a few sentences.
       type: text
       options: []
       required: false
     - id: 15
-      name: teaching_approach
-      label: Teaching Approach
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: facilities_condition
-      label: Facilities Condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: student_services_condition
-      label: Student Services Condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: school_location
-      label: School Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: district_audited
-      label: District Audited
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: school_district_audited
-      label: School District Audited
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: school_region_audited
-      label: School Region Audited
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: facilities_status
-      label: Facilities Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 23
-      name: facilities_status_notes
-      label: Facilities Status Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: facilities_status_notes_2
-      label: Facilities Status Notes 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: facilities_status_notes_3
-      label: Facilities Status Notes 3
-      hint: null
+      name: recommendations
+      label: Recommendations
+      hint: List recommended actions to address any gaps found during the audit.
       type: text
       options: []
       required: false

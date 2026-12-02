@@ -1,62 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: expense-report-export-request-form
+    title: Expense Report Export Request
     pages:
     - id: 1
-      name: date_range
-      label: date-range
-      hint: null
-      type: number
+      name: export_intro
+      label: Request Your Expense Export
+      hint: Choose the date range, expense categories, and format you need. The export will be sent to your email.
+      type: note
       options: []
       required: false
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - Business Forms
-      - Business Report Forms
-      required: false
+      name: requester_name
+      label: Your Full Name
+      hint: Name of the person requesting the export
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: format
-      label: format
-      hint: null
-      type: select_one
-      options:
-      - CSV
-      - JSON
-      - XLSX
-      required: false
+      name: requester_email
+      label: Your Email Address
+      hint: We will send the export file to this address
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: delivery_method
-      label: delivery-method
-      hint: null
-      type: select_one
-      options:
-      - Email
-      - Export to CSV
-      - Export to Excel
+      name: department
+      label: Department or Cost Center
+      hint: For example Sales, Operations, or Cost Center 4100
+      type: text
+      options: []
       required: false
     - id: 5
       name: from_date
-      label: from-date
-      hint: null
+      label: From Date
+      hint: Start of the period to include in the export
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: to_date
-      label: to-date
-      hint: null
+      label: To Date
+      hint: End of the period to include in the export
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: export_button
-      label: export-button
-      hint: null
-      type: note
+      name: expense_categories
+      label: Expense Categories to Include
+      hint: Select all categories you want in this export
+      type: select_multiple
+      options:
+      - Travel and Lodging
+      - Meals and Entertainment
+      - Office Supplies
+      - Professional Services
+      - Marketing and Events
+      - Other
+      required: true
+    - id: 8
+      name: export_format
+      label: Export Format
+      hint: File type for the exported report
+      type: select_one
+      options:
+      - CSV
+      - Excel (XLSX)
+      - PDF
+      required: true
+    - id: 9
+      name: delivery_method
+      label: Delivery Method
+      hint: How you would like to receive the file
+      type: select_one
+      options:
+      - Email Attachment
+      - Secure Download Link
+      required: true
+    - id: 10
+      name: purpose
+      label: Purpose of Export
+      hint: Briefly state why you need this export, for example "Monthly close" or "Audit request Q2"
+      type: text
       options: []
       required: false

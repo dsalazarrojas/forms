@@ -1,192 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: visual_learning_assessment
+    title: Visual Learning Assessment
     pages:
     - id: 1
-      name: first_page
-      label: first_page
-      hint: null
+      name: respondent_name
+      label: Full Name
+      hint: Enter your name so we can match your responses to your profile.
       type: text
       options: []
       required: false
     - id: 2
-      name: learning_preferences
-      label: learning_preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: learning_preferences_type
-      label: visual_learning
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: preferred_method
-      label: preferred_method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: preferred_method_type
-      label: visual_method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: preferred_method_type
-      label: text_method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: preferred_method_type
-      label: visual_method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: first_question
-      label: first_question
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: second_question
-      label: second_question
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: third_question
-      label: third_question
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: fourth_question
-      label: fourth_question
-      hint: null
+      name: respondent_email
+      label: Email Address
+      hint: Optional. We will only use this to send you your assessment results.
       type: email
       options: []
       required: false
-    - id: 12
-      name: fifth_question
-      label: fifth_question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: sixth_question
-      label: sixth_question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: seventh_question
-      label: seventh_question
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: eighth_question
-      label: eighth_question
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: ninth_question
-      label: ninth_question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: tenth_question
-      label: tenth_question
-      hint: null
+    - id: 3
+      name: learning_style
+      label: Primary Learning Style
+      hint: Choose the style that best describes how you usually learn new material.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 18
-      name: eleventh_question
-      label: eleventh_question
-      hint: null
+      - Visual (pictures, diagrams, videos)
+      - Auditory (listening, discussion)
+      - Kinesthetic (hands-on, movement)
+      - Mixed (combination of styles)
+      required: true
+    - id: 4
+      name: visual_materials
+      label: Visual Materials You Find Helpful
+      hint: Select all the visual formats that help you understand material best.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Diagrams and charts
+      - Color-coded notes
+      - Videos and animations
+      - Mind maps
+      - Slides and infographics
       required: false
-    - id: 19
-      name: twelfth_question
-      label: twelfth_question
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: thirteenth_question
-      label: thirteenth_question
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: fourteenth_question
-      label: fourteenth_question
-      hint: null
+    - id: 5
+      name: study_situation
+      label: Best Study Situation
+      hint: In which situation do you learn most effectively?
+      type: select_one
+      options:
+      - Watching someone demonstrate
+      - Reading text and taking notes
+      - Drawing or mapping ideas
+      - Listening and repeating aloud
+      required: true
+    - id: 6
+      name: information_recall
+      label: How You Remember Information
+      hint: When you try to recall something you learned, what do you picture?
+      type: select_one
+      options:
+      - A mental image or diagram
+      - A sound or spoken phrase
+      - A physical action or feeling
+      - A written list or text
+      required: true
+    - id: 7
+      name: visual_tool_familiarity
+      label: Comfort With Visual Tools
+      hint: How comfortable are you using visual tools like diagrams, slides, and mind maps?
+      type: select_one
+      options:
+      - Very comfortable
+      - Somewhat comfortable
+      - Neutral
+      - Not comfortable
+      required: true
+    - id: 8
+      name: visual_method_example
+      label: Example of a Visual Method
+      hint: Describe a visual technique or tool that has helped you learn in the past.
       type: text
       options: []
       required: false
-    - id: 22
-      name: fifteenth_question
-      label: fifteenth_question
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: sixteenth_question
-      label: sixteenth_question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: seventeenth_question
-      label: seventeenth_question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: eighteenth_question
-      label: eighteenth_question
-      hint: null
-      type: text
+    - id: 9
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else about how you learn best or how you would like materials presented.
+      type: note
       options: []
       required: false

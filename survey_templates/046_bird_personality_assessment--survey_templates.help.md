@@ -14,7 +14,7 @@ To complete the form, follow these steps:
 
 ## Field-by-Field Explanation
 
-* **Participant Information (1)**:
+* **Participant Information**:
 	+ **First Name**: Enter your first name.
 	+ **Last Name**: Enter your last name.
 	+ **Email Address**: Enter your email address for results delivery.
@@ -80,7 +80,29 @@ To complete the form, follow these steps:
 * **Question 20 - My natural instinct is to be**:
 	+ Select the best answer that reflects your inherent nature.
 
+## Results and Feedback Fields
+
+* **Your Bird Personality Type**: Your result, based on your answers, shown after you submit.
+* **Personality Description**: A short description of what your type means.
+* **Your Strengths**: Traits commonly associated with your bird type.
+* **Areas for Growth**: Suggestions for personal development.
+* **Career Matches**: Careers that tend to suit your type.
+* **Relationship Style**: How your type tends to connect with others.
+* **How Accurate Were the Results**: Rate how well the result matched your own view.
+* **How Much Did You Enjoy This**: Tell us whether you enjoyed taking the assessment.
+* **Would You Share This Assessment**: Let us know if you would pass it along to friends.
+* **Additional Comments**: Optional feedback about the assessment.
+* **Assessment Date**: The date you completed the assessment.
+
 ## Tips
 * Take your time to read each question carefully, and answer truthfully based on your typical behavior.
 * Select the best answer that resonates with you, even if it's not the only option.
 * Remember, this assessment is for fun and should not be taken as a scientific or professional evaluation.
+
+## Before Publishing
+
+* Show a short disclaimer near the results that this is an entertainment-style quiz, not a psychological, scientific, or employment assessment.
+* Test the full flow on a phone — open the form, complete the 20 questions, and confirm the result fields populate after submission.
+* If you collect email addresses for results, state how they will be used and stored. If under-18 users can participate, follow your local rules for collecting children's data before asking for their email.
+* Review the result descriptions to keep the tone positive and inclusive, and soften any language that could read as judgmental.
+* Set the assessment date field to capture automatically where possible, so users don't have to enter a date manually.

@@ -1,224 +1,132 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: gaming_dismissal_report_form
+    title: Gaming Dismissal Report Form
     pages:
     - id: 1
       name: player_name
-      label: player_name
-      hint: null
+      label: Player Name
+      hint: Enter the full name of the player who was dismissed.
       type: text
       options: []
       required: true
     - id: 2
       name: game_date
-      label: game_date
-      hint: null
+      label: Game or Activity Date
+      hint: Enter the date of the game or activity where the dismissal occurred.
       type: date
       options: []
       required: true
     - id: 3
       name: game_time
-      label: game_time
-      hint: null
+      label: Game or Activity Time
+      hint: Enter the time of the game or activity, if known.
       type: time
       options: []
       required: false
     - id: 4
+      name: team_or_league
+      label: Team, League, or Event
+      hint: Enter the team, league, or event the player was part of.
+      type: text
+      options: []
+      required: false
+    - id: 5
       name: reason_for_dismissal
-      label: reason_for_dismissal
-      hint: null
+      label: Reason for Dismissal
+      hint: Select the main reason for the dismissal.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
-      - Option 10
-      required: true
-    - id: 5
-      name: dismissal_details
-      label: dismissal_details
-      hint: null
-      type: note
-      options: []
+      - Violation of code of conduct
+      - Disruptive behavior
+      - Rule violation
+      - Unsportsmanlike conduct
+      - Safety concern
+      - Repeated warnings
+      - Other
       required: true
     - id: 6
-      name: game_official
-      label: game_official
-      hint: null
+      name: dismissal_details
+      label: Details of the Incident
+      hint: Describe exactly what happened, including any warnings given before the dismissal.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: dismissal_decision
-      label: dismissal_decision
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
-      - Option 10
-      required: true
-    - id: 8
-      name: player_notes
-      label: player_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: dismissal_status
-      label: dismissal_status
-      hint: null
+      label: Dismissal Decision
+      hint: Select the action taken as a result of the incident.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
-      - Option 10
+      - Verbal warning
+      - Written warning
+      - Temporary suspension
+      - Dismissed from the game
+      - Dismissed from the event
+      - Dismissed from the league
+      - Other
+      required: true
+    - id: 8
+      name: dismissal_status
+      label: Dismissal Status
+      hint: Select the current status of this dismissal.
+      type: select_one
+      options:
+      - Pending review
+      - Confirmed
+      - Appealed
+      - Overturned
+      required: true
+    - id: 9
+      name: official_name
+      label: Official Name
+      hint: Enter the name of the official or administrator filing this report.
+      type: text
+      options: []
       required: true
     - id: 10
-      name: game_official_notes
-      label: game_official_notes
-      hint: null
-      type: text
+      name: official_email
+      label: Official Email
+      hint: Optional. Enter a contact email for follow-up questions about this report.
+      type: email
       options: []
       required: false
     - id: 11
-      name: game_official_name
-      label: game_official_name
-      hint: null
+      name: player_statement
+      label: Player's Account
+      hint: Summarize the player's account of the incident, if a statement was given.
       type: text
       options: []
       required: false
     - id: 12
-      name: game_official_email
-      label: game_official_email
-      hint: null
-      type: email
+      name: witness_notes
+      label: Witness Notes
+      hint: Notes from any witnesses, if available.
+      type: text
       options: []
       required: false
     - id: 13
-      name: game_official_phone
-      label: game_official_phone
-      hint: null
+      name: official_notes
+      label: Additional Official Notes
+      hint: Add any other notes from the official that support the report.
       type: text
       options: []
       required: false
     - id: 14
-      name: game_official_title
-      label: game_official_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: game_official_team
-      label: game_official_team
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: game_official_position
-      label: game_official_position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: game_official_address
-      label: game_official_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: game_official_notes
-      label: game_official_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: player_official_name
-      label: player_official_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: player_official_email
-      label: player_official_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: player_official_phone
-      label: player_official_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: player_official_title
-      label: player_official_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: player_official_team
-      label: player_official_team
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: player_official_position
-      label: player_official_position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: player_official_address
-      label: player_official_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: player_official_notes
-      label: player_official_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: player_official_date
-      label: player_official_date
-      hint: null
+      name: report_date
+      label: Report Date
+      hint: Enter the date this report was filed.
       type: date
       options: []
-      required: false
+      required: true

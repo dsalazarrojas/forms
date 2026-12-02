@@ -1,195 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: hose_specification_survey
+    title: Hose Specification Survey
     pages:
     - id: 1
-      name: main_page
-      label: main_page
-      hint: null
+      name: respondent_name
+      label: Your Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: hose_id
-      label: hose_id
-      hint: null
+      name: respondent_email
+      label: Contact Email
+      hint: Enter your work email for follow-up questions.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: company_name
+      label: Company Name
+      hint: Enter your organization or customer name.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: size
-      label: size
-      hint: null
-      type: select_one
-      options:
-      - small
-      - medium
-      - large
       required: false
     - id: 4
-      name: color
-      label: color
-      hint: null
-      type: select_multiple
-      options:
-      - blue
-      - red
-      - green
-      required: false
-    - id: 5
-      name: length
-      label: length
-      hint: null
-      type: number
+      name: hose_application
+      label: Intended Application
+      hint: Describe what the hose will be used for.
+      type: text
       options: []
-      required: false
-    - id: 6
-      name: material
-      label: material
-      hint: null
+      required: true
+    - id: 5
+      name: hose_type
+      label: Hose Type
+      hint: Select the category that best fits your hose.
       type: select_one
       options:
-      - steel
-      - plastic
-      - wood
-      required: false
+      - Hydraulic
+      - Industrial
+      - Pneumatic
+      - Chemical Transfer
+      - Water Discharge
+      required: true
+    - id: 6
+      name: inner_diameter
+      label: Inner Diameter
+      hint: Enter the required inner diameter and unit, e.g. 25 mm.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: diameter
-      label: diameter
-      hint: null
-      type: number
+      name: outer_diameter
+      label: Outer Diameter
+      hint: Enter the outer diameter if known.
+      type: text
       options: []
       required: false
     - id: 8
-      name: wallthickness
-      label: wall_thickness
-      hint: null
-      type: number
+      name: length_required
+      label: Required Length
+      hint: Enter the length needed per piece, e.g. 10 m.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: materialthickness
-      label: material_thickness
-      hint: null
-      type: number
+      name: working_pressure
+      label: Working Pressure
+      hint: Enter maximum working pressure, e.g. 20 bar.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: weight
-      label: weight
-      hint: null
-      type: number
+      name: burst_pressure
+      label: Burst Pressure Requirement
+      hint: Enter minimum burst pressure if specified.
+      type: text
       options: []
       required: false
     - id: 11
-      name: height
-      label: height
-      hint: null
-      type: number
+      name: temperature_range
+      label: Temperature Range
+      hint: Enter operating temperature range, e.g. -20C to 80C.
+      type: text
       options: []
       required: false
     - id: 12
-      name: manufacturer
-      label: manufacturer
-      hint: null
+      name: material_preference
+      label: Material Preference
+      hint: Select preferred hose material or construction.
       type: select_one
       options:
-      - abc
-      - def
-      - ghi
+      - Rubber
+      - Thermoplastic
+      - PTFE
+      - Stainless Steel Braided
+      - PVC
       required: false
     - id: 13
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
+      name: reinforcement
+      label: Reinforcement Type
+      hint: Select reinforcement if required.
+      type: select_one
+      options:
+      - Textile Braid
+      - Wire Braid
+      - Wire Spiral
+      - No Reinforcement
+      - Not Sure
       required: false
     - id: 14
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: end_fittings
+      label: End Fittings
+      hint: Describe thread type or fitting needed, e.g. BSP, NPT.
+      type: text
       options: []
       required: false
     - id: 15
-      name: contact_person
-      label: contact_person
-      hint: null
+      name: quantity_needed
+      label: Quantity Needed
+      hint: Enter estimated quantity and unit, e.g. 50 pieces.
       type: text
       options: []
       required: false
     - id: 16
-      name: department
-      label: department
-      hint: null
-      type: select_multiple
-      options:
-      - sales
-      - engineering
-      - quality assurance
-      required: false
-    - id: 17
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: fax
-      label: fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: mobile
-      label: mobile
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: city
-      label: city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: state
-      label: state
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: zip_code
-      label: zip_code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: country
-      label: country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: submit
-      hint: null
+      name: additional_requirements
+      label: Additional Requirements
+      hint: Enter certifications, color, or special handling notes.
       type: text
       options: []
       required: false

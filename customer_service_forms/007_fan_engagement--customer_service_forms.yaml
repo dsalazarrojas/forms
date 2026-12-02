@@ -1,214 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: fan-engagement
+    title: Fan Engagement Survey Form
     pages:
     - id: 1
-      name: fan_engagement_page
-      label: fan-engagement
-      hint: null
+      name: name
+      label: Full Name
+      hint: Enter your full name so we can address you correctly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: We will use this address for the fan updates and offers you choose below.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: name
-      label: name
-      hint: null
+      name: phone
+      label: Phone
+      hint: An optional number in case we need to reach you about events or surveys.
       type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: favorite_team
+      label: Favorite Team
+      hint: The team you follow, if you have a favorite.
       type: text
       options: []
       required: false
     - id: 5
-      name: select_one
-      label: favorite-team
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: select_multiple
-      label: select_multiple
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: favorite_player
+      label: Favorite Player
+      hint: A player you enjoy watching, if you have one.
+      type: text
       options: []
       required: false
+    - id: 6
+      name: engagement_method
+      label: How do you follow the team?
+      hint: Select all the ways you keep up with the team.
+      type: select_multiple
+      options:
+      - Attend games in person
+      - Watch on TV
+      - Stream online
+      - Social media
+      - Radio
+      - News and blogs
+      required: true
+    - id: 7
+      name: attendance_frequency
+      label: How often do you attend games in person?
+      hint: Choose the option that best matches how often you go to games.
+      type: select_one
+      options:
+      - Every home game
+      - Most home games
+      - A few times a season
+      - Rarely or never
+      required: true
     - id: 8
-      name: time
-      label: time
-      hint: null
+      name: engagement_interest
+      label: What fan activities interest you?
+      hint: Select all the activities you would like to be involved in.
+      type: select_multiple
+      options:
+      - Meet and greets
+      - Exclusive merchandise
+      - Member discounts
+      - Game-day events
+      - Fan surveys
+      - Volunteer opportunities
+      required: false
+    - id: 9
+      name: communication_preferences
+      label: How would you like to hear from us?
+      hint: Select all the channels you are comfortable receiving messages on.
+      type: select_multiple
+      options:
+      - Email
+      - Text message
+      - Social media
+      - Newsletter
+      - None
+      required: false
+    - id: 10
+      name: contact_time
+      label: Preferred Contact Time
+      hint: The time of day you prefer to be contacted, if this matters to you.
       type: time
       options: []
       required: false
-    - id: 9
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: note_2
-      label: another-note
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 11
-      name: select_one
-      label: select-one
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: event_date
+      label: Next Event You Plan to Attend
+      hint: The date of the next game or event you expect to attend, if known.
+      type: date
+      options: []
       required: false
     - id: 12
-      name: select_two
-      label: select-two
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: feedback
+      label: Feedback
+      hint: Share any comments or suggestions for the team.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: select_three
-      label: select-three
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: consent_note
+      label: Data Use Note
+      hint: By submitting, you agree that we may use your details to send fan updates, offers, and event information based on the preferences you selected. You can unsubscribe at any time.
+      type: note
+      options: []
       required: false
     - id: 14
-      name: select_four
-      label: select-four
-      hint: null
+      name: consent_acceptance
+      label: Consent Confirmation
+      hint: Confirm whether you want to receive fan communications.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: select_five
-      label: select-five
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: select_six
-      label: select-six
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: select_seven
-      label: select-seven
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: select_eight
-      label: select-eight
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: select_nine
-      label: select-nine
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: select_ten
-      label: select-ten
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: select_eleven
-      label: select-eleven
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: select_twelve
-      label: select-twelve
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: select_thirteen
-      label: select-thirteen
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: select_fourteen
-      label: select-fourteen
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: select_fifteen
-      label: select-fifteen
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - I agree to receive fan communications
+      - I do not want to receive communications
+      required: true

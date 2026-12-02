@@ -1,131 +1,33 @@
-</thinking>
+# Patient Support Portal Usability Survey - Help Guide
 
-**patient_support_portal_functionality_evaluation - Help Guide**
+## Purpose
+This survey collects feedback from patients about how well the patient support portal works for them, from everyday features like scheduling and messaging to how support requests get resolved. It asks patients which features they use, how easy the portal is to navigate, and how satisfied they are overall, along with any issues or improvement ideas. The responses help the support and product teams decide where to fix problems and what to improve next.
 
-**Purpose**
-------------
+## How To Complete This Form
+1. Select every portal feature you have used, then rate your overall satisfaction and how easy the portal was to navigate.
+2. Describe any issues you faced and any improvements you would suggest, if you have them.
+3. If you contacted support, tell us how, whether your issue was resolved, how long it took, and how you would rate the support.
+4. Optional: leave your email and request a follow-up only if you want our team to contact you.
+5. Use the Additional Comments field for anything else you want to share.
 
-The `patient_support_portal_functionality_evaluation` form is a collection of questions that aim to gather feedback on the functionality and usability of our patient support portal. This form helps us evaluate the effectiveness of our support services and identify areas of improvement. Please take a few minutes to complete the form and provide your honest feedback.
+## Field-by-Field Explanation
+* **Which Portal Features Have You Used?** (`portal_usage`, `select_multiple`, required): Select all the features you have tried in the portal.
+* **Overall Satisfaction** (`overall_satisfaction`, `select_one`, required): How satisfied you are with the portal overall.
+* **Ease of Navigation** (`portal_navigation`, `select_one`, required): How easy it was to find what you needed.
+* **Issues Faced** (`issues_faced`, `text`, optional): Any problems you ran into while using the portal.
+* **Improvement Suggestions** (`improvement_ideas`, `text`, optional): Ideas that would make the portal easier or more useful.
+* **Did You Contact Support?** (`support_needed`, `select_one`, required): Whether you reached out to the support team.
+* **Support Channel Used** (`support_channel`, `select_one`, optional): How you contacted support.
+* **Was Your Issue Resolved?** (`issue_resolution`, `select_one`, optional): Whether your support request was resolved to your satisfaction.
+* **Resolution Time** (`issue_resolution_time`, `select_one`, optional): How long it took to resolve your issue.
+* **Support Quality** (`support_level`, `select_one`, optional): How you would rate the quality of the support you received.
+* **Contact Email** (`contact_email`, `email`, optional): Your email, only if you are open to a follow-up about your feedback.
+* **Request Follow-Up** (`follow_up`, `select_one`, optional): Whether you want someone to contact you about your feedback.
+* **Additional Comments** (`comments`, `text`, optional): Anything else you would like us to know.
 
-**How To Complete This Form**
--------------------------
-
-1. Review each page carefully and select the most relevant options for each question.
-2. Answer each question honestly and to the best of your ability.
-3. Be as specific as possible in your answers.
-4. If you have any questions or need clarification on a particular question, feel free to ask.
-
-**Field-by-Field Explanation**
----------------------------
-
-### Page 1: Portal Usage
-
-* **portal usage** (`portal_usage`, Select Multiple, optional): Please select all the ways you have used the portal.
-	+ 'Yes': You have used the portal.
-	+ 'No': You have not used the portal.
-
-### Page 1: Overall Satisfaction
-
-* **overall_satisfaction** (`overall_satisfaction`, Select One, optional): How satisfied are you with our support portal?
-	+ Satisfied: You are satisfied with the overall experience.
-	+ Dissatisfied: You are not satisfied with the overall experience.
-
-### Page 1: Issues Faced
-
-* **issues faced** (`issues_faced`, Text, optional): If you faced any issues while using the portal, please describe them briefly.
-
-### Page 1: Improvement Ideas
-
-* **improvement ideas** (`improvement_ideas`, Text, optional): If you have any suggestions for improvement, please share them with us.
-
-### Page 1: Comments
-
-* **comments** (`comments`, Note, optional): If you have any additional comments or feedback, please share them with us.
-
-### Page 2: Portal Navigation
-
-* **portal navigation** (`portal_navigation`, Select One, optional): How easy was it to navigate the portal?
-	+ 'Yes': You found it easy to navigate.
-	+ 'No': You found it difficult to navigate.
-
-### Page 2: Feedback Frequency
-
-* **feedback frequency** (`feedback_frequency`, Select One, optional): How often do you provide feedback to us?
-	+ 'Yes': You provide feedback frequently.
-	+ 'No': You do not provide feedback.
-
-### Page 2: Contact Information
-
-* **contact us** (`contact_us`, Email, optional): If you have any questions or need to contact us, please provide your email address.
-* **phone number** (`phone_number`, Text, optional): If you have any phone number where you can be reached.
-* **date last contacted** (`date_last_contacted`, Date, optional): Date last contacted by our support team.
-* **time last contacted** (`time_last_contacted`, Time, optional): Time last contacted by our support team.
-* **last contact method** (`last_contact_method`, Select One, optional): How did we last contact you?
-	+ 'Yes': We last contacted you via phone.
-	+ 'No': We last contacted you via another method.
-
-### Page 2: Support Channel
-
-* **support channel** (`support_channel`, Select Multiple, optional): Which support channel do you prefer?
-	+ 'Yes': Phone.
-	+ 'No': Another channel.
-
-### Page 2: Support Provider
-
-* **support provider** (`support_provider`, Select One, optional): Are you satisfied with the support provider?
-	+ 'Yes': You are satisfied with the support provider.
-	+ 'No': You are not satisfied with the support provider.
-
-### Page 3: Follow-up
-
-* **follow up** (`follow_up`, Select One, optional): Do you want to be contacted for follow-up?
-	+ 'Yes': Yes, please contact me for follow-up.
-	+ 'No': No follow-up is needed.
-
-### Page 3: Follow-up Method
-
-* **follow up method** (`follow_up_method`, Select One, optional): How do you prefer to be contacted for follow-up?
-	+ 'Yes': Contact me via phone.
-	+ 'No': Contact me via another method.
-
-### Page 3: Support Level
-
-* **support level** (`support_level`, Select One, optional): How would you rate the support level we provided?
-	+ High: You were impressed with the support level.
-	+ Low: You were not impressed with the support level.
-
-### Page 3: Issue Resolution
-
-* **issue resolution** (`issue_resolution`, Select One, optional): Was the issue resolved to your satisfaction?
-	+ 'Yes': The issue was resolved.
-	+ 'No': The issue was not resolved.
-
-### Page 3: Issue Resolution Time
-
-* **issue resolution time** (`issue_resolution_time`, Select One, optional): How long did it take to resolve the issue?
-	+ 'Yes': The issue was resolved quickly.
-	+ 'No': The issue was not resolved.
-
-### Page 3: Patient Feedback
-
-* **patient feedback** (`patient_feedback`, Text, optional): Do you have any feedback on your experience with us?
-
-### Page 3: Provider Feedback
-
-* **provider feedback** (`provider_feedback`, Text, optional): Do you have any feedback on your provider?
-
-### Page 3: Provider Feedback Frequency
-
-* **provider feedback frequency** (`provider_feedback_frequency`, Select One, optional): How often do you provide feedback on your provider?
-	+ 'Yes': You provide feedback frequently.
-	+ 'No': You do not provide feedback.
-
-### Page 3: Feedback Frequency
-
-* **feedback frequency** (`feedback_frequency`, Select One, optional): How often do you provide feedback to us?
-	+ 'Yes': You provide feedback frequently.
-	+ 'No': You do not provide feedback.
-
-### Page 3: Last Update
-
-* **last update** (`last_update`, Date, optional): Last update of your feedback.
+## Before publishing
+- Keep this survey voluntary and anonymous where possible. Do not require identifying details; only ask for an email when a patient opts in to follow-up, and state clearly that it is optional.
+- This form collects feedback, not medical information. Remind patients not to include sensitive health details or medication information here, and make clear that it is not a way to reach their care team or an emergency service.
+- If you do collect email addresses for follow-up, tell patients how long you will keep them and who will have access. Follow any privacy and data-protection rules that apply to your organization before collecting patient contact data.
+- Decide who reviews responses and make sure a real person reads them, since patients may raise accessibility or usability problems that should be acted on.
+- Confirm the ratings scale and feature list match the portal as it currently exists before publishing, so the results are not misleading.

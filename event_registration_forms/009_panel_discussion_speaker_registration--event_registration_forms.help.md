@@ -1,31 +1,33 @@
 # Panel Discussion Speaker Registration - Help Guide
+
 ## Purpose
-This form is used for speakers to register their details for a panel discussion event.
+Invited speakers use this form to register their details for a panel discussion event. It collects the speaker's contact information, the panel they are joining, the topic they plan to discuss, and optional materials such as a bio, headshot, and links to handouts. The information lets organizers confirm speakers, build the program, and prepare promotional material ahead of the event.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter your **Speaker's Name**, a required field that should be a brief introduction of yourself.
-2. Enter your **Speaker's Email**, a required field that will be used for communication and verification purposes.
-3. Select the **Topic** you will be discussing, a required field that should be specific and relevant to the event.
-4. Enter the name of the **Panel** you will be part of, a required field that helps in organizing the discussion.
-5. Provide a brief **Speaker Bio**, a field where you can introduce yourself and share your expertise.
-6. Upload any **Files** you want to share with the event organizers, such as your resume or presentation.
-7. Enter your **Speaker's Phone**, an optional field that allows speakers to provide their contact information.
-8. Add a **Bio URL** if you have a personal website or social media profile, an optional field for additional information.
-9. Upload a **Speaker Image** if you want to be featured on the event's promotional materials, an optional field.
-10. Upload a **Speaker Audio** file if you want to share your audio content, an optional field.
-11. Upload any additional **Other Files** you want to share with the event organizers, an optional field.
+1. Enter your name, email, and optionally a phone number so the organizers can confirm your participation.
+2. Enter the panel you are joining and the specific topic you plan to discuss.
+3. Optionally add a bio, headshot link, materials link, or technical needs, then submit.
 
 ## Field-by-Field Explanation
-* **Speaker's Name** (`name`, `text`, required): Enter a brief introduction of yourself as a speaker.
-* **Speaker's Email** (`email`, required): A field to enter your email address for communication and verification purposes.
-* **Topic** (`text`, required): Select the specific topic you will be discussing during the event.
-* **Panel** (`text`, required): Enter the name of the panel you will be part of for organization and coordination.
-* **Speaker Bio** (`text`, optional): A field where you can introduce yourself and share your expertise.
-* **Files** (`text`, optional): Upload any files you want to share with the event organizers, such as your resume or presentation.
-* **Speaker's Phone** (`text`, optional): Enter your phone number for contact purposes.
-* **Bio URL** (`text`, optional): Enter your personal website or social media profile URL for additional information.
-* **Speaker Image** (`text`, optional): Upload a high-quality image of yourself for promotional materials.
-* **Speaker Audio** (`text`, optional): Upload an audio file to share with the event organizers.
-* **Other Files** (`text`, optional): Upload any additional files you want to share with the event organizers.
-* **Speaker's Bio** (`note`, optional): A field to enter a short and concise bio about yourself.
+
+* **Speaker's Full Name** (`speaker_name`, text, required): Enter your name as you want it printed in the event program.
+* **Email** (`email`, email, required): Event organizers use this to send you confirmation and panel details.
+* **Phone** (`phone`, text, optional): A number where we can reach you on the day of the event.
+* **Panel Title** (`panel_name`, text, required): Enter the name of the panel you will be joining.
+* **Proposed Topic** (`topic`, text, required): Describe the specific angle or topic you plan to discuss on the panel.
+* **Speaker Bio** (`bio`, text, optional): A short bio of two to three sentences for the event program.
+* **Headshot Link** (`photo_link`, text, optional): Paste a link to a headshot we can use in promotional materials.
+* **Materials Link** (`materials_link`, text, optional): Paste a link to your slides, handouts, or press kit.
+* **Technical Needs** (`tech_needs`, text, optional): Let us know about any equipment or support you need for your session.
+* **Questions or Comments** (`notes`, text, optional): Anything else the organizers should know.
+
+## Before publishing
+- Confirm that the panel titles and topics listed on or near the form match the actual event lineup, so speakers register for real sessions.
+- Make the terms of participation clear before speakers register, including whether talks are paid or voluntary, and the deadline for submitting bios and materials.
+- If you plan to publish speaker bios, headshots, or photos, tell speakers how those will be used (for example, in the program, on the website, or on social media).
+- Decide who reviews submissions and how speakers will be notified once their registration is accepted.
+
+## Tips
+* Enter the panel title and topic exactly as agreed with the organizers to avoid scheduling mix-ups.
+* Provide a headshot and bio even though they are optional, so the event team can promote you accurately.
+* List any technical needs ahead of time so the venue can have the right equipment ready.

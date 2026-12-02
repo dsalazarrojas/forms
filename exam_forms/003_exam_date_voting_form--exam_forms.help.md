@@ -1,87 +1,33 @@
-# exam_date_voting_form - Help Guide
+# Exam Date Voting Form — Help Guide
+
 ## Purpose
-The "exam_date_voting_form" is a form used to record the status of an exam. It helps to track the exam's schedule, location, and progress.
+
+This form lets students vote on when a class exam should be scheduled. Each student enters their name, the course, and their preferred exam date and time from the options the coordinator posted. The coordinator collects the votes to pick the date and time that work for the most people before the exam is officially set.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the exam_form_info page with any relevant notes about the exam.
-2. Select the examination date from the calendar.
-3. Select the examination time from the available options.
-4. Choose the examination location from the list of available options.
-5. Select the examination duration from the list of available options.
-6. Fill out the note field with any additional comments or information about the exam.
-7. Indicate whether the exam was submitted by someone or not.
-8. Select the submitted date and time.
-9. Choose whether the exam was submitted or not.
-10. Select whether the exam was submitted by the user or not.
+1. Enter your full name and email so your vote can be attributed to you.
+2. Enter the course or subject the exam belongs to — this matters if several classes are voting around the same time.
+3. Choose your **Preferred Exam Date** from the posted options. Your top choice is the one that carries the most weight in the vote.
+4. Optionally pick an **Alternate Exam Date** and a preferred time so the coordinator has flexibility if your first choice loses.
+5. Add any scheduling conflicts in **Comments** so the coordinator knows about conflicts that a simple vote cannot capture.
+6. Submit once. You can only vote once, so review your answers first.
 
 ## Field-by-Field Explanation
-### exam_form_info
-* **exam_form_info** (`exam_form_info`, `note`, optional): This field is for any additional information about the exam that the user wants to record.
 
-### select_examination_date
-* **select_examination_date** (`exam_date`, `date`, optional): Select the date of the exam from the calendar.
+* **Full Name** (`full_name`, text, required): Your name, so the coordinator can record who voted for what.
+* **Email Address** (`email_address`, email, required): A contact address in case your choice needs to be confirmed.
+* **Course Or Subject** (`course_name`, text, optional): The class this exam is for, used to separate votes by course.
+* **Preferred Exam Date** (`preferred_date`, select_one, required): Your first choice for the exam date.
+* **Alternate Exam Date** (`alternate_date`, select_one, optional): A second date that also works for you, or **No Preference**.
+* **Preferred Exam Time** (`preferred_time`, select_one, optional): The time of day you prefer, or **No Preference**.
+* **Preferred Exam Location** (`exam_location`, select_one, optional): Where you would prefer to take the exam, or **No Preference**.
+* **Comments** (`comments`, text, optional): Conflicts or notes for the coordinator.
 
-### select_examination_time
-* **select_examination_time** (`exam_time`, `time`, optional): Select the time of the exam from the list of available options.
+## Before Publishing
 
-### select_examination_location
-* **select_examination_location** (`exam_location`, `select_one`, optional): Choose the location of the exam from the list of available options.
-
-### select_examination_duration
-* **select_examination_duration** (`exam_duration`, `select_one`, optional): Select the duration of the exam from the list of available options.
-
-### note
-* **note** (`exam_note`, `note`, optional): This field is for any additional comments or information about the exam.
-
-### submitted_by
-* **submitted_by** (`exam_form_submitted_by`, `text`, optional): Indicate whether the exam was submitted by someone or not.
-
-### select_submitted_date
-* **select_submitted_date** (`submit_date`, `date`, optional): Select the date when the exam was submitted.
-
-### select_submitted_time
-* **select_submitted_time** (`submit_time`, `time`, optional): Select the time when the exam was submitted.
-
-### select_exam_status
-* **select_exam_status** (`exam_status`, `select_one`, optional): Choose the status of the exam from the list of available options.
-
-### select_exam_start_date
-* **select_exam_start_date** (`exam_start_date`, `date`, optional): Select the date when the exam started.
-
-### select_submitter
-* **select_submitter** (`submitter`, `select_one`, optional): Indicate whether the exam was submitted by the user or not.
-
-### select_submitter_email
-* **select_submitter_email** (`submitter_email`, `email`, optional): Enter the email of the person who submitted the exam.
-
-### select_submitter_phone
-* **select_submitter_phone** (`submitter_phone`, `text`, optional): Enter the phone number of the person who submitted the exam.
-
-### submitter_note
-* **note** (`submitter_note`, `note`, optional): This field is for any additional comments or information about the person who submitted the exam.
-
-### select_submitter_submitted_by
-* **select_submitter_submitted_by** (`submitter_submitted_by`, `select_one`, optional): Indicate whether the exam was submitted by the user or not.
-
-### select_submitter_submitted_at
-* **select_submitter_submitted_at** (`submitter_submitted_at`, `time`, optional): Select the time when the exam was submitted.
-
-### select_submitter_submitted_date
-* **select_submitter_submitted_date** (`submitter_submitted_date`, `date`, optional): Select the date when the exam was submitted.
-
-### select_exam_submitted_date
-* **select_exam_submitted_date** (`exam_submitted_date`, `date`, optional): Select the date when the exam was submitted.
-
-### select_exam_submitted_by
-* **select_exam_submitted_by** (`exam_submitted_by`, `select_one`, optional): Indicate whether the exam was submitted by the user or not.
-
-### select_exam_submitted_at
-* **select_exam_submitted_at** (`exam_submitted_at`, `select_one`, optional): Indicate whether the exam was submitted at a certain time.
-
-### select_exam_submitted_by_user
-* **select_exam_submitted_by_user** (`exam_submitted_by_user`, `select_one`, optional): Indicate whether the exam was submitted by the user or not.
-
-## Tips
-Make sure to fill out all the required fields and provide as much information as possible to ensure accurate records of the exam. Review the form carefully before submission to avoid missing any essential details.
+* Update the **Preferred Exam Date** and **Alternate Exam Date** options with the real candidate dates before posting — the placeholder dates shown here are just examples and must be replaced.
+* If the exam is a final or graded assessment, make sure your institution's policy permits scheduling by popular vote, and note any dates that are not eligible.
+* Remove the **No Preference** option from **Preferred Exam Date** (it is required and should force a real choice), but keep it on the optional fields.
+* Decide whether students should be able to see each other's votes; if not, check that your form settings hide submitted responses.
+* Confirm the vote deadline and communicate it alongside the form so all votes arrive before scheduling closes.

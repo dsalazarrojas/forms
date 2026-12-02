@@ -1,59 +1,25 @@
 # Order Fulfillment Communication Form - Help Guide
 ## Purpose
-The Order Fulfillment Communication Form is used for customers and employees to exchange information and updates on order fulfillment status, customer comments, and other relevant details.
+This form logs a single communication between a customer and your order fulfillment team about a specific order. It records which order the message relates to, the current order status, whether the message came from the customer or the team, and the content of the exchange. The fulfillment team uses these logs to keep a consistent record of every update and to track any follow-up actions that are still open.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out each section one at a time, reviewing the information as you go to ensure accuracy.
-2. Use clear and concise language to convey your message or update.
+Create one entry for each separate communication about an order. Enter the customer and order details, record the current order status, select the direction and method of the message, and summarize what was said. Mark whether a follow-up is still needed so nothing falls through the cracks.
 
 ## Field-by-Field Explanation
-### **Order ID** (`order_id`, `number`, required: false)
-* Enter the customer's order ID to reference the specific order being discussed.
-### **Customer Email** (`customer_email`, `email`, required: false)
-* Enter the customer's email address to ensure that the customer can receive updates and messages.
-### **Customer Name** (`customer_name`, `text`, required: false)
-* Enter the customer's name for identification and reference purposes.
-### **Customer Comment** (`customer_comment`, `note`, required: false)
-* Enter any comments or messages from the customer regarding the order.
-### **Customer Phone** (`customer_phone`, `text`, required: false)
-* Enter the customer's phone number for communication purposes.
-### **Customer Message Type** (`customer_message_type`, `select_multiple`, required: false)
-* Select the type of message you want to send to the customer (text, email, in-app, or file).
-### **Customer Message** (`customer_message`, `text`, required: false)
-* Enter the message to be sent to the customer based on the selected message type.
-### **Employee Comment** (`employee_comment`, `note`, required: false)
-* Enter any comments or updates from the employee handling the order.
-### **Employee Name** (`employee_name`, `text`, required: false)
-* Enter the employee's name for identification and reference purposes.
-### **Employee Phone** (`employee_phone`, `text`, required: false)
-* Enter the employee's phone number for communication purposes.
-### **Employee Message Type** (`employee_message_type`, `select_multiple`, required: false)
-* Select the type of message you want to send to the customer (text, call, email, or in-app).
-### **Employee Message** (`employee_message`, `text`, required: false)
-* Enter the message to be sent to the customer based on the selected message type.
-### **Order Fulfillment Status** (`order_fulfillment_status`, `select_one`, required: false)
-* Select the current status of the order (pending, fulfilled, or cancelled).
-### **Order Fulfillment Date** (`order_fulfillment_date`, `date`, required: false)
-* Enter the date of order fulfillment.
-### **Order Fulfillment Communication Method** (`communication_method`, `select_multiple`, required: false)
-* Select the method of communication to be used (email, phone, or in-app).
-### **Attachment** (`attachment`, `text`, required: false)
-* If applicable, upload any attachments related to the order.
-### **Upload Attachment** (`upload_attachment`, `text`, required: false)
-* Upload any additional attachments related to the order.
-### **Order Comment** (`order_comment`, `note`, required: false)
-* Enter any comments or updates from the employee on the order.
-### **Employee Message Type (again)** (`employee_message_type`, `select_multiple`, required: false)
-* Select the type of message you want to send to the customer (text, call, email, or in-app).
-### **Order Fulfillment Status (again)** (`order_fulfillment_status`, `select_one`, required: false)
-* Select the current status of the order (pending, fulfilled, or cancelled).
-### **Attachment (again)** (`attachment`, `text`, required: false)
-* If applicable, upload any additional attachments related to the order.
+* **Customer Name** (Required, text): The customer involved in this communication.
+* **Customer Email** (Required, email): The customer email for receiving messages and updates.
+* **Customer Phone** (Optional, text): The customer phone number if contact by phone may be needed.
+* **Order ID** (Required, text): The order number this communication relates to.
+* **Current Order Status** (Required, select one): The latest status, such as Pending, Processing, Shipped, Fulfilled, or Cancelled.
+* **Direction of Communication** (Required, select one): Whether the message is from the customer or from the company.
+* **Communication Method** (Required, select one): Email, Phone, In-app message, or Text.
+* **Communication Date** (Required, date): The date the communication took place.
+* **Message or Notes** (Required, text): The content of the message or a summary of the conversation.
+* **Follow-up Needed?** (Required, select one): Whether any further action is still required.
+* **Attachment Reference** (Optional, text): Name or location of any related attached file.
 
-## Tips
-
-* Please be clear and concise in your communication to ensure that the customer and employee are on the same page.
-* Review the form carefully before sending to ensure that all necessary information is included.
-* Use the form to exchange information and updates only, avoiding duplication and unnecessary messages.
+## Before Publishing
+- Decide who is allowed to enter and view these records, since they contain customer contact details and order status information. Restrict access to the fulfillment team and store the data securely.
+- Be consistent about what each order status means so records are comparable across the team, and update statuses in this log as an order's state changes.
+- Note that this form is a communication log and does not confirm, guarantee, or alter a customer's order, delivery date, or refund entitlement; any commitments made to a customer must be handled through your actual ordering system and policies.
+- Set a retention period for these logs and dispose of customer data you no longer need.

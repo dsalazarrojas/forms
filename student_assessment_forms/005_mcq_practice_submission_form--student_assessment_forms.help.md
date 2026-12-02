@@ -1,36 +1,29 @@
-# mcq_practice_submission_form - Help Guide
-
+# MCQ Practice Submission - Help Guide
 ## Purpose
-
-The MCQ practice submission form is designed to collect student assessment data for multiple choice question (MCQ) practice submissions. The form helps to track student progress, submission status, and other relevant details for analysis and evaluation.
+Students use this form to submit their multiple choice question (MCQ) practice work to their instructor for review. It collects the course and section, the question set practiced, the answers given, and the date of the practice so the instructor can track progress and spot topics that need more work. The form records practice activity only, not a graded exam result.
 
 ## How To Complete This Form
 
 To complete this form, follow these steps:
 
-1. Fill out the course and section information correctly. The `course_id` and `course_section_id` fields should reflect the correct course and section IDs.
-2. Ensure the `student_id` field matches the correct student's ID.
-3. Select the correct student who submitted the practice submission from the options in the `submitted_by` field.
-4. Enter the correct timestamp for the submission using the `submitted_at` field.
-5. Choose the correct timezone for the submission from the options in the `submitted_at_timezone` field.
-6. Check and confirm the submission status using the `submitted` field.
-7. Optionally, fill out additional course information fields (e.g., `course_name_2` through `course_name_10`) if required for specific purposes.
+1. Enter your name and school email exactly as they appear on the class roster.
+2. Enter the course and section this practice submission belongs to.
+3. Paste or describe the question set you practiced, then enter the answer you chose.
+4. Rate the difficulty if you want your instructor to know which topics felt hard.
+5. Enter the practice date and submit; your instructor will review the submission and reply if needed.
 
 ## Field-by-Field Explanation
 
-* **course_name** (`course_name`, text): Enter the name of the course for which the submission was made.
-* **section_name** (`section_name`, text): Enter the name of the section within the course for which the submission was made.
-* **question** (`question`, text, *required*): Enter the question that was attempted in the practice submission.
-* **answer** (`answer`, text, *required*): Enter the student's answer to the question.
-* **submitted_by** (`submitted_by`, select_one): Choose the student who submitted the practice submission from the list of options.
-* **submitted_at** (`submitted_at`, date, *required*): Enter the date and time of the submission.
-* **submitted_at_timezone** (`submitted_at_timezone`, select_multiple): Choose the timezone of the submission from the list of options.
-* **course_id** (`course_id`, number, *required*): Enter the ID of the course for which the submission was made.
-* **course_section_id** (`course_section_id`, number, *required*): Enter the ID of the section within the course for which the submission was made.
-* **instructor_id** (`instructor_id`, number, *required*): Enter the ID of the instructor for which the submission was made.
-* **student_id** (`student_id`, number, *required*): Enter the ID of the student who made the submission.
-* **submitted** (`submitted`, select_one): Choose whether the submission was made successfully or not.
-* **submitted_at** (`submitted_at`, date, *required*): Enter the date and time of the submission.
-* **submit** (`submit`, text): Enter a brief confirmation or note for the submission.
+* **Student Name** (`student_name`, text, required): Enter your full name as recorded on the class roster.
+* **Student Email** (`student_email`, email, required): Enter your school email so the instructor can reply about your practice work.
+* **Course Name** (`course_name`, text, required): Enter the name of the course this practice submission is for.
+* **Section Name** (`section_name`, text, required): Enter your class section if the course has more than one.
+* **Question** (`question`, text, required): Paste or describe the multiple choice question or question set you practiced.
+* **Answer** (`answer`, text, required): Enter the answer you chose, or list the answers you were unsure about.
+* **Question Difficulty** (`question_difficulty`, select_one, optional): Choose how challenging the question set felt: Easy, Moderate, or Hard.
+* **Practice Date** (`practice_date`, date, required): Select the date you completed this practice submission.
+* **Additional Notes** (`additional_notes`, text, optional): Note anything the instructor should know, such as a question that seemed unclear or mistyped.
 
-Note: Some fields may have additional information or explanations that should be filled out for specific purposes. Ensure to fill out all required fields and consult with the instructor or relevant authorities if unsure about any field.
+## Before Publishing
+
+This form records ungraded practice work, so do not present the answers it collects as an official assessment score. Keep submissions visible only to the student, the instructor, and course staff, and do not publish the answers publicly. If you use the question difficulty field, apply the same Easy, Moderate, or Hard scale consistently so the instructor can compare submissions fairly.

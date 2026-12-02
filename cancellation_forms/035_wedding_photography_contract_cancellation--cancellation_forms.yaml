@@ -1,190 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: wedding_photography_contract_cancellation
+    title: Wedding Photography Contract Cancellation Request
     pages:
     - id: 1
-      name: client
-      label: Client
-      hint: null
+      name: client_full_name
+      label: Client's Full Name
+      hint: Your name exactly as it appears on the signed photography contract.
       type: text
       options: []
       required: true
     - id: 2
-      name: cancellation_reason
-      label: Why are you cancelling?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: date_of_cancellation
-      label: Date of cancellation
-      hint: null
+      name: wedding_date
+      label: Scheduled Wedding Date
+      hint: The date your photography coverage was booked for.
       type: date
       options: []
       required: true
+    - id: 3
+      name: email_address
+      label: Email Address
+      hint: We will send confirmation of this request and any refund decision to this
+        address.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: payment_refund
-      label: Payment Refund
-      hint: null
-      type: number
+      name: contact_phone_number
+      label: Contact Phone Number
+      hint: In case we need to reach you quickly about your booking.
+      type: text
       options: []
       required: true
     - id: 5
-      name: amount_refunded
-      label: Amount Refunded
-      hint: null
-      type: number
-      options: []
+      name: request_type
+      label: Are You Postponing Or Cancelling?
+      hint: If your wedding moved to a new date, choose postpone — we will try to
+        transfer your booking before discussing any cancellation fees.
+      type: select_one
+      options:
+      - Postpone to a new date
+      - Cancel completely
       required: true
     - id: 6
-      name: photographer_response
-      label: Photographer's response
-      hint: null
+      name: cancellation_reason
+      label: Reason For Cancelling
+      hint: A short explanation helps us process your request and improve our service.
+        Only needed when cancelling completely.
       type: text
       options: []
       required: false
     - id: 7
-      name: photographer_message
-      label: Message from Photographer
-      hint: null
-      type: text
+      name: total_paid_to_date
+      label: Total Paid To Date
+      hint: The sum of all payments you have made under this contract so far, in dollars.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: client_consent
-      label: Client's Consent
-      hint: null
-      type: select_one
-      options:
-      - Client has read and understood the cancellation policy
-      - Client has not read and understood the cancellation policy
-      required: true
-    - id: 9
-      name: photographer_consent
-      label: Photographer's Consent
-      hint: null
-      type: select_one
-      options:
-      - Client has read and understood the cancellation policy
-      - Client has not read and understood the cancellation policy
-      required: true
-    - id: 10
-      name: date_of_original_booking
-      label: Date of Original Booking
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Refund via Bank Transfer
-      - Refund via Cheque
-      required: true
-    - id: 12
-      name: client_signature
-      label: Client's Signature
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 13
-      name: photographer_signature
-      label: Photographer's Signature
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 14
-      name: date_of_signature
-      label: Date Signed
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 15
-      name: cancellation_policy
-      label: Cancellation policy
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: photographer_notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: client_notes
-      label: Client Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: cancellation_fees
-      label: Cancellation fees
-      hint: null
+      name: refund_amount_requested
+      label: Refund Amount Requested
+      hint: Leave blank if you are unsure. The studio calculates the final figure using
+        the cancellation schedule in your contract.
       type: number
       options: []
       required: false
-    - id: 19
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: payment_status
-      label: Payment Status
-      hint: Please check with Client about payment status
+    - id: 9
+      name: preferred_refund_method
+      label: Preferred Refund Method
+      hint: How you would like any eligible refund sent.
       type: select_one
       options:
-      - Paid in Full
-      - Partially Paid
-      required: false
-    - id: 21
-      name: payment_refund_status
-      label: Refund Status
-      hint: Please check with Client about refund status
-      type: select_one
-      options:
-      - Approved Refund
-      - Pending Refund
-      required: false
-    - id: 22
-      name: additional_notes
-      label: Additional Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: photographer
-      label: Photographer
-      hint: null
-      type: text
-      options: []
+      - Bank transfer
+      - Cheque
+      - Card reversal to original payment method
       required: true
-    - id: 24
-      name: contact_photographer
-      label: Contact Photographer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: email_photographer
-      label: Email Photographer
-      hint: null
+    - id: 10
+      name: policy_acknowledged
+      label: Have You Re-Read The Cancellation Policy?
+      hint: Confirm you have reviewed the cancellation section of your signed contract,
+        which sets out any fees or non-refundable amounts that may apply.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 11
+      name: notes_for_studio
+      label: Notes For The Studio
+      hint: Anything else we should know about your request, such as a preferred new
+        date when postponing.
       type: text
       options: []
       required: false

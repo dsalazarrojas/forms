@@ -1,6 +1,6 @@
 # Boxing League Registration Form - Help Guide
 ## Purpose
-The purpose of this form is to gather information from boxers who wish to register with the league for participation in a boxing competition.
+The Boxing League Registration Form is how boxers register to compete in an upcoming league season. It collects the boxer's personal and contact details, competition information such as weight class and skill level, emergency contacts, and insurance information. The league uses these answers to place each boxer in the correct division, verify eligibility, and have emergency contact and medical details on hand during bouts.
 
 ## How To Complete This Form
 To complete this form, follow the steps below:
@@ -60,3 +60,11 @@ To complete this form, follow the steps below:
 * If you have any questions or concerns, contact the league administrator.
 * Make sure to read and agree to the league rules and liabilities before proceeding.
 * If you are under 18 years old, ensure a parent or guardian signs on your behalf.
+
+## Before Publishing
+
+* **Medical information is self-reported**: The Medical Conditions, Previous Head Injuries, and Medical Clearance answers are declarations made by the boxer or their guardian, not verified medical records. Do not present this form as a medical evaluation or as proof of physical fitness — the league still needs its own eligibility and physician-clearance process before a boxer steps into the ring.
+* **Concussion history is safety-critical**: Previous Head Injuries is a serious field. Tell boxers and guardians to be accurate, and have a staff member follow up on any boxer who reports a concussion history before they are cleared to fight.
+* **Adult and minor handling differs**: The Parent or Guardian Signature field only appears for boxers under 18. Confirm that field is actually shown to minors during setup, and that a parent or guardian (not the boxer) completes the Liability Waiver and Medical Clearance for them.
+* **Insurance details are sensitive**: The form collects the boxer's insurance provider and policy number. Keep these answers restricted to league staff who manage claims and medical care, and follow your local rules for protecting this health-related information.
+* **Liability waiver is not legal advice**: The Liability Waiver acknowledges the risks of boxing, but it does not replace the league's formal registration agreement or release. Have the waiver and rules wording reviewed by the league's legal advisor before publishing.

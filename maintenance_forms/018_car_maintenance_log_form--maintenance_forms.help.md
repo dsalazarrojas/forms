@@ -1,11 +1,3 @@
-<thinking>
-
-The Car Maintenance Log Form is used to record and track maintenance activities performed on a vehicle. It's essential for fleet management, vehicle owners, and maintenance teams to keep track of service history, upcoming maintenance schedules, and any issues that may arise. This form can be used for both regular and critical vehicle maintenance tasks. 
-
-Before starting to fill out this form, please ensure that you are using it for the correct vehicle and purpose. If you have already completed a log entry for this vehicle, please ensure you are not duplicating the entry. 
-
-This guide will walk you through each field and explain what information is required and what it's used for.
-
 ## Purpose
 The Car Maintenance Log Form is designed to gather information about a vehicle's maintenance history. It helps to track maintenance activities, service dates, mileage, and any issues that may have been encountered.
 
@@ -41,7 +33,7 @@ The Car Maintenance Log Form is designed to gather information about a vehicle's
 * **Service Date** (`service_date`): Enter the date the service was performed. This helps to track the vehicle's maintenance schedule.
 * **Service Type** (`service_type`): Select the type of service performed, such as oil change, tire rotation, or brake service.
 * **Service Category** (`service_category`): Select the category of maintenance, such as routine, preventive, corrective, or emergency.
-* **Mileage at Service** (`mileage_at_service`): Enter the odometer reading at the time of service.
+* **Mileage at Service** (`service_mileage`): Enter the odometer reading at the time of service.
 * **Service Provider** (`service_provider`): Select who performed the service, such as a dealership, independent shop, or mobile service.
 * **Service Provider Name** (`service_provider_name`): Enter the name of the service provider.
 * **Service Location** (`service_location`): Enter the city and state where the service was performed.
@@ -58,13 +50,21 @@ The Car Maintenance Log Form is designed to gather information about a vehicle's
 * **Technician Recommendations** (`technician_recommendations`): Enter any recommended future services.
 * **Receipt Attached** (`receipt_attached`): Check if the receipt is attached.
 * **Fluid Levels Checked** (`fluid_levels_checked`): Check if fluid levels were checked.
-* **Fluids Topped Up** (`fluids_toped_up`): Select which fluids were added.
+* **Fluids Topped Up** (`fluids_topped_up`): Select which fluids were added.
 * **Tire Condition** (`tire_condition`): Check the condition of the tires.
 * **Tire Pressure** (`tire_pressure`): Enter the tire pressure reading.
 * **Brake Condition** (`brake_condition`): Check the condition of the brakes.
 * **Battery Condition** (`battery_condition`): Check the condition of the battery.
 * **Additional Comments** (`additional_comments`): Enter any additional comments or notes.
+* **Log Entry Date** (`log_entry_date`): Enter today's date. This is when this log entry was created.
 
 This form will help you keep accurate and comprehensive records of your vehicle's maintenance history. Remember to always keep the form updated and use it for future reference. 
 
 Please note that some fields are optional or not required, but they are all relevant to maintaining accurate and complete records.
+
+## Before publishing
+
+*   The VIN and license plate fields identify the vehicle. If this form is shared beyond the vehicle owner or their mechanic, treat those identifiers as personal information and restrict who can see them.
+*   Service cost fields are for record-keeping and warranty tracking, not a price guarantee. Total cost should reflect what was actually paid, and "warranty coverage" answers should be confirmed against the vehicle's actual warranty terms.
+*   Before making this form available to a workshop or fleet, decide whether the "DIY" and "Other" service-provider options fit your workflow, and whether you want technicians to enter condition fields (tires, brakes, battery) or leave them to the vehicle owner.
+*   Keep maintenance records consistent with the vehicle's actual odometer. A log is only useful if service mileage is recorded as it happens; consider making the mileage-at-service field required in your deployment if technicians are the ones filling it in.

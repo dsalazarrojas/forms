@@ -1,134 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: house_association_direct_deposit_form
+    title: House Association Direct Deposit Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the first name of the account holder.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the last name of the account holder.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: address
-      label: Address
-      hint: null
+      name: street
+      label: Street Address
+      hint: Enter the street address associated with the account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
+      name: city
+      label: City
+      hint: Enter the city for the address.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: state
+      label: State
+      hint: Enter the state or province for the address.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: zip
+      label: ZIP / Postal Code
+      hint: Enter the ZIP or postal code for the address.
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: bank_name
       label: Bank Name
-      hint: null
+      hint: Enter the name of the bank where the account is held.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 8
       name: routing_number
       label: Routing Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: account_number
-      label: Account Number
-      hint: null
+      hint: Enter the 9-digit routing number for the account. Keep any leading zeros.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 9
+      name: account_number
+      label: Account Number
+      hint: Enter the account number for direct deposit. Enter it carefully, as an error could send a payment to the wrong account.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: account_holder_name
+      label: Account Holder Name
+      hint: Enter the name on the bank account, exactly as it appears on the account.
+      type: text
+      options: []
+      required: true
+    - id: 11
       name: email
       label: Email
-      hint: null
+      hint: Enter an email address where the association can confirm the direct deposit setup.
       type: email
       options: []
       required: false
-    - id: 8
+    - id: 12
       name: phone
       label: Phone
-      hint: null
+      hint: Enter a phone number where the association can reach you if needed.
       type: text
       options: []
       required: false
-    - id: 9
+    - id: 13
+      name: category
+      label: Deposit Category
+      hint: Select what this direct deposit is for.
+      type: select_one
+      options:
+      - Association Dues
+      - Reimbursement
+      - Assessment
+      - Other
+      required: true
+    - id: 14
       name: date
-      label: Date
-      hint: null
+      label: Deposit Date
+      hint: Enter the date the deposit is expected, if known.
       type: date
       options: []
       required: false
-    - id: 10
+    - id: 15
       name: time
-      label: Time
-      hint: null
+      label: Deposit Time
+      hint: Enter the expected time of the deposit, if relevant.
       type: time
       options: []
       required: false
-    - id: 11
+    - id: 16
       name: note
       label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 13
-      name: bank_name
-      label: Bank Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: account_holder_name
-      label: Account Holder Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: street
-      label: Street
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: zip
-      label: Zip
-      hint: null
+      hint: Add any additional information about the direct deposit request.
       type: text
       options: []
       required: false

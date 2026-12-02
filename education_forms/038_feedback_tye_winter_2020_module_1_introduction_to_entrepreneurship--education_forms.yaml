@@ -1,87 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: feedback_tye_winter_2020_module_1_introduction_to_entrepreneurship
+    title: TYE Entrepreneurship Module 1 Feedback
     pages:
     - id: 1
-      name: feedback
-      label: feedback
-      hint: null
-      type: note
+      name: student_name
+      label: Student Name
+      hint: Your name, if you are comfortable sharing it.
+      type: text
       options: []
       required: false
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: email
-      hint: null
+      name: student_email
+      label: Student Email
+      hint: Email address, in case the program team needs to follow up about your feedback.
       type: email
       options: []
       required: false
+    - id: 3
+      name: content_rating
+      label: Module Content Rating
+      hint: How would you rate the content covered in Module 1?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 4
-      name: feedback
-      label: feedback
-      hint: null
+      name: instruction_rating
+      label: Instruction and Activities Rating
+      hint: How helpful were the instruction, discussions, and class activities?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 5
+      name: confidence_change
+      label: Change in Confidence
+      hint: After this module, how confident do you feel about starting your own business?
+      type: select_one
+      options:
+      - Much more confident
+      - Somewhat more confident
+      - About the same
+      - Less confident
+      required: true
+    - id: 6
+      name: most_valuable_topic
+      label: Most Valuable Topic
+      hint: Which topic from Module 1 was most valuable to you?
       type: text
       options: []
       required: false
-    - id: 5
-      name: module_1
-      label: module_1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: module_2
-      label: module_2
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 7
-      name: submission_date
-      label: submission_date
-      hint: null
-      type: date
+      name: suggested_improvement
+      label: Suggested Improvement
+      hint: What would you change about the module?
+      type: text
       options: []
       required: false
     - id: 8
-      name: submission_time
-      label: submission_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: module_1_feedback
-      label: module_1_feedback
-      hint: null
-      type: select_one
-      options:
-      - Module 1 Feedback
-      - Good
-      - Bad
-      required: false
-    - id: 10
-      name: module_2_feedback
-      label: module_2_feedback
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: email_sent
-      label: email_sent
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you want the program team to know.
       type: text
       options: []
       required: false

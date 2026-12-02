@@ -1,55 +1,36 @@
-# Alumni Reunion Registration Form - Help Guide
+# Alumni Reunion Registration Form — Help Guide
+
 ## Purpose
-This form is for alumni to register for the reunion event. It collects information such as reunion year/class, event date selection, personal details, attendance plans, accommodation preferences, and payment information.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+Alumni and their guests use this form to register for a reunion, providing the attendance, meal, and guest-count details organizers need to plan. Organizers use the responses to prepare seating, dietary, accessibility, and communication follow-ups for each attendee.
 
-1. Select your graduating class from the "Reunion Year/Class" dropdown menu.
-2. Choose the date you plan to attend the reunion (Saturday or Sunday).
-3. Enter your first and last name, including your maiden name if applicable.
-4. Provide your email address for event confirmation and updates.
-5. Enter your phone number for event-day contact.
-6. Indicate whether you will be attending alone or with guests.
-7. If bringing guests, enter the number of guests and their names.
-8. Choose your preferred meal option for Saturday's dinner.
-9. If necessary, list any dietary restrictions or allergies.
-10. Choose whether you'll attend Sunday's brunch.
-11. Indicate whether you're interested in a guided campus tour.
-12. Choose whether you'll attend the memorial service.
-13. Select whether you'll be attending the sports event.
-14. If you need hotel accommodations, select your preference for recommendations or group rate booking.
-15. If you have any accessibility requirements, please mention them.
-16. Pay the registration fee per person.
-17. Choose your payment method (credit card, debit card, PayPal, or check by mail).
-18. Finally, provide any additional information or requests.
+## What it collects
 
-## Field-by-Field Explanation
+The template contains 12 focused fields. Required questions cover the facts needed to act on a submission; optional questions provide context without blocking someone who does not have every detail yet. Labels, hints, and choice lists are written for the respondent rather than as internal placeholders.
 
-* **Reunion Year/Class** (`reunion_year`, select_one, required): Select your graduating class from the options provided.
-* **Event Date Selection** (`event_date`, select_one, required): Choose the date you plan to attend the reunion.
-* **First Name** (`first_name`, text, required): Enter your first name.
-* **Last Name** (`last_name`, text, required): Enter your last name, including maiden name if applicable.
-* **Email Address** (`email`, email, required): Enter your email address for event confirmation and updates.
-* **Phone Number** (`phone`, text, required): Enter your phone number for event-day contact.
-* **Will you be attending alone** (`attending_alone`, select_one, required): Indicate whether you will be attending alone or with guests.
-* **Number of Additional Guests** (`guest_count`, number, optional): Enter the number of guests attending with you.
-* **Guest Names** (`guest_names`, text, optional): List the names of your guests.
-* **Saturday Dinner Attendance** (`saturday_dinner`, select_one, required): Choose whether you'll attend Saturday's dinner.
-* **Dinner Entree Preference** (`dinner_entree`, select_one, optional): Select your preferred dinner option.
-* **Dietary Restrictions or Allergies** (`dietary_restrictions`, text, optional): List any dietary restrictions or allergies.
-* **Sunday Brunch Attendance** (`sunday_brunch`, select_one, optional): Choose whether you'll attend Sunday's brunch.
-* **Campus Tour Interest** (`campus_tour`, select_one, optional): Indicate whether you're interested in a guided campus tour.
-* **Memorial Service Attendance** (`memorial_service`, select_one, optional): Choose whether you'll attend the memorial service.
-* **Sports Event Attendance** (`sports_event`, select_one, optional): Choose whether you'll attend the sports event.
-* **Hotel Accommodation Needed** (`hotel_needed`, select_one, optional): Indicate whether you need hotel recommendations or a group rate booking.
-* **Accessibility Requirements** (`accessibility_needs`, text, optional): List any special accessibility needs.
-* **Registration Fee** (`registration_fee`, number, required): Pay the registration fee per person.
-* **Payment Method** (`payment_method`, select_one, required): Choose your preferred payment method.
-* **Reunion T-Shirt Size** (`tshirt_size`, select_one, optional): If ordering a commemorative shirt, select your preferred size.
-* **Name for Name Tag** (`name_tag_name`, text, optional): Enter the name to appear on your name tag.
-* **Bringing Memorabilia for Display** (`memorabilia_display`, select_one, optional): Choose whether you'll bring memorabilia for display.
-* **Willing to Volunteer at Event** (`volunteer_help`, select_one, optional): Indicate whether you're willing to help with registration or activities.
-* **Additional Comments or Requests** (`additional_comments`, text, optional): Enter any additional comments or requests.
-* **Emergency Contact Name** (`emergency_contact_name`, text, optional): Enter the name of your emergency contact.
-* **Emergency Contact Phone** (`emergency_contact_phone`, text, optional): Enter the phone number of your emergency contact.
+## When to use it
+
+Use after the reunion schedule and capacity are known, then connect registrations to ticketing or payment when applicable.
+
+## Field guide
+
+- **Alumni name** (`full_name`): Enter the name you would like shown on your badge. Type: `text`; required.
+- **Graduation year** (`graduation_year`): Enter the four-digit year associated with your class. Type: `integer`; required.
+- **Email address** (`email`): We will send registration updates to this address. Type: `email`; required.
+- **Phone number** (`phone`): Optional: use for last-minute event updates. Type: `text`; optional.
+- **Number of guests** (`guest_count`): Do not include yourself in this number. Type: `integer`; required.
+- **Events attending** (`attendance_days`): Select every part of the reunion you plan to attend. Type: `select_multiple`; required. Choices: Welcome reception, Campus program, Reunion dinner, Farewell gathering.
+- **Meal preference** (`meal_preference`): Choose the main meal option for the alumnus. Type: `select_one`; required. Choices: Standard, Vegetarian, Vegan, No meal.
+- **Dietary needs** (`dietary_needs`): List allergies or restrictions for you and your guests, with names where helpful. Type: `text`; optional.
+- **Accessibility needs** (`accessibility_needs`): Describe mobility, hearing, visual, seating, or other accommodations. Type: `text`; optional.
+- **Shirt size** (`shirt_size`): Choose a size only if reunion merchandise is included. Type: `select_one`; optional. Choices: XS, S, M, L, XL, 2XL, 3XL, No shirt.
+- **Volunteer interest** (`volunteer_interest`): Tell organizers if they may contact you about helping. Type: `select_one`; optional. Choices: Yes, No, Maybe.
+- **Reunion updates** (`updates_consent`): Choose whether the alumni office may send future reunion updates. Type: `select_one`; required. Choices: Yes, send updates, No future updates.
+
+## Before publishing
+
+- Replace attendance options with the actual reunion program.
+- Add pricing, refund, guest, and photography terms before publishing.
+- Use Stripe Payment Link in Publish settings for payment rather than collecting card data in form fields.
+
+Test the complete submission path, confirmation message, notification destination, export, and any payment redirect with non-production data before sharing the public URL.

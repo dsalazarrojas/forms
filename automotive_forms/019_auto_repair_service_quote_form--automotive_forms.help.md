@@ -53,3 +53,9 @@ To complete this form, follow these steps:
 * If you have any additional questions or concerns, feel free to ask us.
 * We will respond to your quote request as soon as possible.
 * If you have any issues with your vehicle, be as detailed as possible when describing the problem.
+
+## Before publishing
+- A submitted form is a request for an estimate, not an authorization to begin work or a binding price.
+- Update the service, budget, and parts lists to match what the shop actually offers before publishing.
+- Make clear in the confirmation message that a final quote depends on an in-person inspection and current parts pricing.
+- Test the complete submission path, confirmation message, notification destination, and export with non-production data before sharing the public URL.

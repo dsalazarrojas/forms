@@ -4,186 +4,104 @@ inputSchema:
     title: Halloween Treat Bag Request Form
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the name of the person requesting the treat bags.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: email
+      label: Email Address
+      hint: We will email you a confirmation and pickup or delivery instructions.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: address
-      label: Address
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional. Use this number if we need to reach you about your request.
       type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: street
+      label: Street Address
+      hint: Enter the street address where the treat bags should be delivered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: city
+      label: City
+      hint: Enter the delivery city.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: trick_or_treat_time
-      label: Trick or Treat Time
-      hint: null
+      name: state
+      label: State
+      hint: Enter the two-letter state abbreviation, for example CA or TX.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: zip_code
+      label: ZIP Code
+      hint: Enter the five-digit delivery ZIP code.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: preferred_pickup_time
+      label: Preferred Pickup Time
+      hint: Pick a window on Halloween evening when someone will be home to receive the bags.
       type: time
       options: []
       required: false
-    - id: 7
+    - id: 9
       name: number_of_treats
-      label: Number of Treats
-      hint: null
+      label: Number of Treat Bags
+      hint: Enter how many treat bags you need. Each bag counts as one serving.
       type: number
       options: []
-      required: false
-    - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_one
-      options:
-      - Jimmy
-      - Jane
-      - John
       required: true
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: number_of_children
+      label: Number of Children in the Household
+      hint: Enter how many children will be trick-or-treating so we can plan portions.
+      type: number
       options: []
       required: false
+    - id: 11
+      name: treat_preferences
+      label: Treat Preferences
+      hint: Select any preferences so we can put together bags your family will enjoy.
+      type: select_multiple
+      options:
+      - Candy only
+      - Chocolate
+      - Nut-free treats
+      - Non-food items
+      required: false
     - id: 12
-      name: age
-      label: Age
-      hint: null
-      type: number
+      name: dietary_allergies
+      label: Dietary Allergies
+      hint: List any food allergies so we can keep those items out of your bags.
+      type: text
       options: []
       required: false
     - id: 13
-      name: street
-      label: Street
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Tell us about anything else, such as an alternate pickup arrangement.
       type: text
       options: []
       required: false
     - id: 14
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: zip_code
-      label: Zip Code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: number_of_family_members
-      label: Number of Family Members
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: number_of_children
-      label: Number of Children
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
       name: additional_comments
       label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: special_requests
-      label: Special Requests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: contact_relationship
-      label: Contact Relationship
-      hint: null
-      type: select_one
-      options:
-      - Friend
-      - Family
-      - Coworker
-      required: true
-    - id: 23
-      name: number_of_adults
-      label: Number of Adults
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: number_of_children
-      label: Number of Children
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: comments
-      label: Comments
-      hint: null
+      hint: Use this space for anything else you would like to share.
       type: text
       options: []
       required: false

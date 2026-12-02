@@ -1,35 +1,32 @@
-# IHUK COVID 19 Athlete/Coach Questionnaire - Help Guide
 ## Purpose
-The form is designed to collect information about your COVID-19 status, including vaccination history, contact with confirmed cases, symptoms, travel history, medical attention, and other relevant details. This information is essential for the assessment and management of COVID-19 cases.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This questionnaire screens athletes, coaches, and team staff for COVID-19 symptoms, exposure, and recent test results before they return to training or competition. Team medical staff and coaches use the responses to decide who can safely participate and who needs to be held out and referred to follow-up. It collects health-related information such as symptoms, positive-test dates, close-contact history, travel, hospitalization, and vaccination status. The form supports return-to-play screening only and does not replace a medical assessment.
 
-1. Answer the questions honestly and accurately to the best of your ability.
-2. Make sure to select all relevant options that apply to your situation.
-3. If you are unsure about any question, ask for clarification or guidance from the relevant authorities.
+## Field guide
 
-## Field-by-Field Explanation
-* **Have you had COVID-19 vaccination?** (`have_you_had_covid_19_vaccination`): Answer 'True' if you have received a COVID-19 vaccination, 'False' otherwise.
-* **Have you had contact with confirmed COVID-19 case?** (`contact`): Select 'True' if you have had contact with someone who has tested positive for COVID-19, 'False' otherwise.
-* **Are you experiencing any COVID-19 symptoms?** (`symptoms`): In the text field, describe any symptoms you are experiencing.
-* **Have you traveled outside your country in the last 14 days?** (`travel`): Select 'True' if you have traveled outside your country in the last 14 days, 'False' otherwise.
-* **Have you had any COVID-19 medical attention in the last 30 days?** (`medical_attention`): Select 'True' if you have received any medical attention related to COVID-19 in the last 30 days, 'False' otherwise.
-* **Have you been hospitalized during COVID-19 pandemic?** (`hospitalization`): Select 'True' if you have been hospitalized due to COVID-19, 'False' otherwise.
-* **Are you currently recovering from COVID-19?** (`recovery`): Select 'True' if you are currently recovering from COVID-19, 'False' otherwise.
-* **Submit** (`form_submit`): Select a date and time to submit your form.
-* **Additional comments** (`note_section`): In this text field, you can provide any additional comments or information that you think are relevant to your COVID-19 status.
-* **Email address** (`email`): Enter your email address if you would like to be contacted for follow-up.
-* **Phone number** (`phone`): Enter your phone number if you would like to be contacted for follow-up.
-* **Do you have any medical conditions that might be relevant to your COVID-19 status?** (`medical_condition`): In the text field, describe any medical conditions you have that might impact your COVID-19 status.
-* **Travel history in the last 14 days** (`travel_history`): In the text field, describe any travel you have done in the last 14 days that might be relevant to your COVID-19 status.
-* **Have you been contact traced?** (`contact_trace`): Select 'True' if you have been contact traced, 'False' otherwise.
-* **Have you been tested for COVID-19?** (`testing_status`): Select 'True' if you have been tested for COVID-19, 'False' otherwise.
-* **Have you received any vaccinations?** (`vaccination_status`): Select 'True' if you have received any vaccinations, 'False' otherwise.
-* **Have you received any medical attention?** (`medical_attention`): Select 'True' if you have received any medical attention, 'False' otherwise.
-* **Have you been hospitalized?** (`hospitalization_status`): Select 'True' if you have been hospitalized, 'False' otherwise.
-* **Are you currently recovering?** (`recovery_status`): Select 'True' if you are currently recovering, 'False' otherwise.
-* **Do you have any medical conditions?** (`medical_condition_status`): In the text field, describe any medical conditions you have.
-* **Have you received any medical attention?** (`medical_attention_status`): Select 'True' if you have received any medical attention, 'False' otherwise.
-* **Have you received any vaccination?** (`vaccination_status`): Select 'True' if you have received any vaccination, 'False' otherwise.
-* **End of form** (`form_end`): Select this option to complete the form.
+- **Are You an Athlete or a Coach?** (select, required) — Choose the role that best describes you for this season.
+- **Full Name** (text, required) — Your name so responses can be matched to the right person.
+- **Email Address** (email, required) — Used to reach you about follow-up or a return-to-play decision.
+- **Phone Number** (text, optional) — Only collected in case the medical team needs to reach you quickly.
+- **Screening Guidance** (note) — A reminder shown at the top to answer honestly and to stay home if you have symptoms or a positive test.
+- **Do You Currently Have Any COVID-19 Symptoms?** (select, required) — Fever, new or worsening cough, shortness of breath, sore throat, or loss of taste or smell. Answer yes if any apply.
+- **Describe Your Symptoms** (text, optional) — Details, only if you answered yes to the symptoms question.
+- **Have You Tested Positive for COVID-19 in the Last 14 Days?** (select, required) — Yes if you had a confirmed positive result in the past two weeks.
+- **Date of Positive Test** (date, optional) — The date of your positive result, if applicable.
+- **Have You Had Close Contact With a Confirmed COVID-19 Case in the Last 14 Days?** (select, required) — Close contact means sustained time within the recommended distance of someone with a confirmed case.
+- **Have You Traveled Outside Your Country in the Last 14 Days?** (select, optional) — Any international travel in the past two weeks.
+- **Countries or Regions Visited** (text, optional) — The places you visited, if you traveled.
+- **Have You Been Hospitalized for COVID-19?** (select, optional) — Yes if you were admitted to hospital because of COVID-19.
+- **Are You Currently Recovering From COVID-19?** (select, optional) — Yes if you are still recovering from an infection.
+- **Relevant Medical Conditions** (text, optional) — Conditions such as asthma or heart conditions that affect your risk or recovery.
+- **Have You Received Any COVID-19 Vaccination?** (select, optional) — Yes if you have received one or more doses.
+- **Vaccine and Date of Last Dose** (text, optional) — The vaccine name and your most recent dose date, if vaccinated.
+- **Additional Comments** (text, optional) — Anything else the medical team should know.
+- **Data Consent** (select, required) — Confirms you agree to your responses being shared with the team medical staff for screening; a "do not consent" response is still submitted but flagged for review.
+
+## Before publishing
+
+- This is a screening questionnaire, not a medical diagnosis or a substitute for professional medical advice, and it should not be described as one.
+- The screening questions are health data: keep responses confidential, limit inbox access to the medical and coaching team, and follow your organization's data-protection rules and any applicable health-data regulations.
+- COVID-19 guidance changes quickly — review and update the questions, the travel-window wording, and the consent text against current public-health guidance before every season, and have a medical or legal professional review the form before publishing.
+- Tell testers in the confirmation message what happens after a "yes" response (e.g. held out, referred to the team doctor), so no one is surprised by the workflow.

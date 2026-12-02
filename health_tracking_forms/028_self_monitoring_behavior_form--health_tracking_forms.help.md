@@ -1,42 +1,34 @@
-> **Form Purpose**
-This form is designed to collect information about an individual's self-monitoring behavior, including overall health, physical activity, sleep duration, mental wellness, eating habits, social connections, stress management, and self-awareness.
+# Self-Monitoring Behavior Form - Help Guide
 
-> **How To Complete This Form**
+## Purpose
 
-To complete this form, follow these steps:
+This form helps you track your health-related behaviors and habits, such as physical activity, sleep, eating, stress, and social connections, over time. It is filled out by individuals keeping a record of their own behavior, often as part of a wellness program or a personal goal. The form collects your self-assessed ratings for these behaviors so you and, if you choose, a care provider can spot patterns and trends across days or weeks.
 
-1. Review each section carefully to ensure you understand what is being asked.
-2. Fill in the required fields (marked as "Required") with your answers.
-3. For select_one and select_multiple fields, choose one or multiple options that best describe your behavior.
-4. For note fields, type in your answer or note in the space provided.
-5. Double-check your answers for accuracy and completeness before submitting the form.
+## How To Complete This Form
 
-> **Field-by-Field Explanation**
+1. Rate your overall health and how often you are physically active in a typical week.
+2. List the activities you do, and enter the average number of hours you sleep each night.
+3. Choose the options that best describe your eating habits, mental well-being, and stress level over the past week.
+4. Select the stress-management strategies you use and the people you regularly connect with.
+5. Add any notes you want to remember, then submit the form.
 
-* **Overall Health** (`overall_health`, text, required: false)
-	+ Answer this question with a brief description of your current overall health status.
-* **Physical Activity** (`exercise_frequency`, text, required: true)
-	+ Describe how frequently you engage in physical activity, such as sports, exercise, or other physical activities.
-* **Sleep Duration** (`sleep_duration`, number, required: true)
-	+ Enter the number of hours you sleep each night.
-* **Mental Wellness** (`mental_health`, text, required: false)
-	+ Describe your current mental wellness status, such as feelings of happiness, stress, or anxiety.
-* **Eating Habits** (`eating_habits`, select_one, required: false)
-	+ Choose the option that best describes your current eating habits:
-		- Healthy
-		- Unhealthy
-* **Social Connections** (`social_connections`, select_multiple, required: false)
-	+ Select all the options that apply to your current social connections:
-		- Friends
-		- Family
-		- Colleagues
-* **Stress Management** (`stress_management`, text, required: false)
-	+ Describe how you manage your stress, such as meditation, exercise, or talking to a friend.
-* **Self-Awareness** (`self_awareness`, note, required: false)
-	+ Write a brief note about your current level of self-awareness, such as your ability to recognize your thoughts, emotions, and behaviors.
+## Field-by-Field Explanation
 
-> **Tips**
+- **How Would You Rate Your Overall Health?** (select_one, required): Your overall health as you see it right now, from Excellent to Poor.
+- **Physical Activity Frequency** (select_one, required): How often you are active in a typical week.
+- **Types of Physical Activity** (text, optional): The specific activities you do, such as walking, running, or strength training.
+- **Average Hours of Sleep per Night** (number, required): Your typical nightly sleep in hours.
+- **Eating Habits** (select_one, required): How you would describe your eating patterns over the past week.
+- **Mental Well-Being This Week** (select_one, required): How you would describe your mental well-being over the past week.
+- **Stress Level This Week** (select_one, required): Your overall stress level over the past week.
+- **How Do You Manage Stress?** (select_multiple, optional): The strategies you use to manage stress. Select all that apply.
+- **Social Connections** (select_multiple, optional): The people you regularly connect with. Select all that apply.
+- **Notes or Observations** (text, optional): Anything about your behavior this week you want to keep track of.
 
-* Answer honestly and accurately to ensure your data is useful for future reference.
-* Review your answers regularly to track changes in your behavior over time.
-* If you have any questions or concerns, feel free to ask your healthcare professional for guidance.
+## Before Publishing
+
+- This is a personal self-monitoring tool. It does not diagnose, treat, or manage any medical condition, and it does not provide medical advice.
+- Your answers are self-assessments of your own behavior at a point in time — they are not clinical measurements and should not be presented as such.
+- Health-tracking responses can be sensitive personal data. If they are stored, protect them appropriately and share them only with consent and only with people you choose, such as a care provider.
+- If a care provider reviews this form, treat it as a conversation aid, not a replacement for a consultation.
+- This form is not for urgent or emergency health concerns — in an emergency, contact a healthcare professional or emergency services directly.

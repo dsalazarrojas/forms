@@ -1,36 +1,38 @@
-# medical_equipment_distribution_consent_form - Help Guide
+# Medical Equipment Distribution Consent Form - Help Guide
+
 ## Purpose
-The Medical Equipment Distribution Consent Form is a document used to obtain consent from patients for the distribution of medical equipment. This form is necessary for healthcare providers to ensure that patients understand and agree to the terms of equipment distribution. It is a legal requirement for medical professionals to obtain informed consent from patients before providing them with equipment.
+
+This form records a patient's agreement before a clinic, equipment supplier, or assistance program hands over medical equipment such as wheelchairs, crutches, CPAP machines, or home monitors. Staff use it at the point of distribution to capture what is being provided, how delivery and follow-up will happen, and that the terms were explained and accepted. The completed form stays with the equipment file so future staff can see who authorized and received the item.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
 
-1. **Enter the patient's name** (`patient_name`, text, required: false): Enter the name of the patient.
-2. **Enter the provider's name** (`provider_name`, text, required: false): Enter the name of the provider (e.g., doctor, nurse, etc.).
-3. **Describe the equipment** (`equipment_description`, text, required: false): Describe the medical equipment being distributed.
-4. **Choose the distribution method** (`distribution_method`, select multiple, required: true): Select the method through which the equipment will be distributed (e.g., in-person, phone, email, mail).
-5. **Review and agree to terms and conditions** (`terms_and_conditions`, note, required: true): Review the terms and conditions of equipment distribution and agree to them.
-6. **Sign and date the consent** (`consent_date`, date, required: true): Date and sign the consent form to indicate agreement.
-7. **Choose the provider's signature type** (`provider_signature`, select one, required: true): Select the type of provider signing the form (e.g., physician, nurse practitioner, mid-level provider, etc.).
-8. **Indicate patient's consent** (`patient_signature`, select one, required: true): Indicate whether the patient has consented to the equipment distribution.
-9. **Upload signature image** (`signature_image`, select one, required: true): Indicate whether a signature image will be uploaded or not.
-10. **Date the signed consent** (`date_signed`, date, required: true): Date the signed consent form.
+1. Enter the **Patient Name** of the person receiving the equipment.
+2. Enter the **Provider or Distributor Name** handling the handover.
+3. Describe the **Equipment**, including model or serial number and accessories.
+4. Tick every **Delivery and Follow-Up Channel** that applies.
+5. Have the patient read the **Terms and Conditions Notice** before agreeing.
+6. Record the **Consent Date**.
+7. Select the **Provider Role Signing This Form**.
+8. Answer **Patient Consents?** once agreement is given.
+9. Complete **Date Signed** when both parties finish signing.
+10. Indicate whether a **Signature Image** is attached to this record.
 
 ## Field-by-Field Explanation
-* **Patient Name** (`patient_name`): Enter the name of the patient receiving the medical equipment.
-* **Provider Name** (`provider_name`): Enter the name of the healthcare professional providing the equipment.
-* **Equipment Description** (`equipment_description`): Describe the equipment being distributed, including its type and any specific details.
-* **Distribution Method** (`distribution_method`): Select the method through which the equipment will be distributed, such as in-person, phone, email, or mail.
-* **Terms and Conditions** (`terms_and_conditions`): Review and agree to the terms and conditions of equipment distribution.
-* **Consent Date** (`consent_date`): Date and sign the consent form to indicate agreement.
-* **Provider Signature** (`provider_signature`): Select the type of provider signing the form (e.g., physician, nurse practitioner, mid-level provider, etc.).
-* **Patient Signature** (`patient_signature`): Indicate whether the patient has consented to the equipment distribution.
-* **Date Signed** (`date_signed`): Date the signed consent form.
-* **Signature Image** (`signature_image`): Indicate whether a signature image will be uploaded or not.
 
-## Tips
-* Ensure that the patient's name is spelled correctly to avoid any miscommunication.
-* Make sure to choose the correct distribution method for the equipment being provided.
-* Review the terms and conditions carefully before signing the consent form.
-* Date and sign the consent form accurately.
-* Ensure that the provider's signature type is correct.
+* **Patient Name** (`patient_name`): Who will actually use the equipment — spell it exactly as in their record.
+* **Provider or Distributor Name** (`provider_name`): The organization and staff member responsible for the handover.
+* **Equipment Description** (`equipment_description`): The specific items and identifiers, so the consent clearly covers what was given.
+* **Delivery and Follow-Up Channels** (`distribution_method`): Choose from in-person pickup or fitting, courier or mail delivery, phone follow-up, and email instructions — tick all that apply.
+* **Terms and Conditions Notice** (`terms_and_conditions`): A read-first note covering proper use, no lending or resale, any return obligation, and the limits of any guarantee.
+* **Consent Date** (`consent_date`): When the patient agreed under these terms.
+* **Provider Role Signing This Form** (`provider_signature`): Physician, nurse practitioner, mid-level provider, or other — the role of whoever authorizes and signs.
+* **Patient Consents?** (`patient_signature`): *Yes* once the patient has agreed after having the chance to ask questions; *No* means do not distribute.
+* **Date Signed** (`date_signed`): The completion date for signatures, which can differ from the consent date.
+* **Signature Image Attached?** (`signature_image`): *Yes* if a scanned or photographed signature page is saved alongside this record.
+
+## Before Publishing
+
+* This form documents consent to distribute equipment — it does not establish medical necessity, confirm insurance coverage, or replace a prescription, so keep those steps separate.
+* Have your compliance reviewer check the final wording against applicable durable medical equipment, FDA, and health-privacy requirements for your jurisdiction before relying on it.
+* Pair every handover with device-specific usage instruction; a signed form does not substitute for training the patient or caregiver.
+* File the completed form with the patient's record and note the equipment's serial number there too, so recalls or return requests can be traced quickly.

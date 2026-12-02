@@ -1,40 +1,24 @@
-# shipping_documentation_appointment_form - Help Guide
+# Shipping Documentation Appointment Form - Help Guide
 
 ## Purpose
-This form is used to create or manage shipping documentation appointments.
+This form lets shippers and freight contacts book a time to process shipping documents. It is used by shippers or their representatives to request an appointment and by logistics staff to prepare and confirm the paperwork. It collects shipper identity, contact details, shipment type, and the requested date and time window.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form to ensure you have all the necessary information before starting.
-2. Fill in the required fields:
-	* **Shipper Name**: Enter the name of the shipper.
-	* **Contact Person**: Enter the name of the contact person associated with the shipper.
-	* **Contact Number**: Enter the contact number of the contact person.
-	* **Email Address**: Enter the email address of the contact person.
-	* **Shipper Type**: Select the type of shipper (e.g., shipper 1, shipper 2, or shipper 3).
-	* **Documentation Date**: Enter the date for the shipping documentation.
-	* **Start Time**: Enter the start time of the appointment.
-	* **End Time**: Enter the end time of the appointment.
-3. The **Notes** field is optional and can be used to capture any additional information about the appointment.
-4. Enter the **Assigned User** who will be handling the shipping documentation appointment.
+1. Enter the shipper or company name and the contact person who will attend the appointment.
+2. Provide a phone number and email for confirmation and document sharing.
+3. Select the shipment type and choose the documentation date and start and end times.
+4. Add the assigned staff member if known and note any special instructions before submitting.
 
 ## Field-by-Field Explanation
+* **Shipper or Company Name**: Legal or business name of the shipper.
+* **Contact Person**: Full name of the person handling the shipment.
+* **Contact Phone**: Best number to reach the contact on the appointment day.
+* **Email Address**: For confirmations and document delivery.
+* **Shipment Type**: Import, export, domestic, or transit/transshipment.
+* **Documentation Date**: Date for document processing.
+* **Appointment Start Time / End Time**: Requested time window for the appointment.
+* **Assigned Staff Member**: Staff handling the appointment, if known (optional).
+* **Additional Notes**: Special instructions, reference numbers, or document types.
 
-* **Shipper Name (shipper_name)** (`text`, required): Enter the name of the shipper.
-* **Contact Person (contact_person)** (`text`, required): Enter the name of the contact person associated with the shipper.
-* **Contact Number (contact_number)** (`number`, required): Enter the contact number of the contact person.
-* **Email Address (email_address)** (`email`, required): Enter the email address of the contact person.
-* **Shipper Type (shipper_type)** (`select_one`, required): Select the type of shipper (e.g., shipper 1, shipper 2, or shipper 3).
-* **Documentation Date (documentation_date)** (`date`, required): Enter the date for the shipping documentation.
-* **Start Time (start_time)** (`time`, required): Enter the start time of the appointment.
-* **End Time (end_time)** (`time`, required): Enter the end time of the appointment.
-* **Notes (notes)** (`note`, optional): Enter any additional information about the appointment.
-* **Assigned User (assigned_user)** (`text`, required): Enter the user who will be handling the shipping documentation appointment.
-
-## Tips
-
-* Ensure all required fields are completed before submitting the form.
-* Double-check the information entered, especially for dates and times.
-* Use the **Notes** field to capture any additional relevant information.
-* Review the form carefully before submitting it to ensure all necessary information is included.
+## Before publishing
+Show required document checklists (e.g., commercial invoice, bill of lading, packing list) alongside the form so shippers arrive prepared. Clarify whether the appointment is confirmed automatically or after staff review, and state cut-off times for submission. This scheduling form does not itself clear customs or guarantee carrier acceptance — note who is responsible for regulatory compliance. Keep contact data access-limited and state how long appointment records are retained.

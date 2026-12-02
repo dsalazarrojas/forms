@@ -5,202 +5,185 @@ inputSchema:
     pages:
     - id: 1
       name: customer_info
-      label: Customer Information
-      hint: null
+      label: Customer Name or Company
+      hint: Enter the full name or company of the customer being billed for the delivery.
       type: text
       options: []
       required: true
     - id: 2
       name: delivery_details
-      label: Delivery Details
-      hint: null
+      label: Delivery Address
+      hint: Enter the street address where the package will be delivered, including city and postal code.
       type: text
       options: []
       required: true
     - id: 3
-      name: payment_info
-      label: Payment Information
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
       name: delivery_cost
       label: Delivery Cost
-      hint: null
+      hint: Enter the base delivery cost before taxes and additional fees.
       type: number
       options: []
       required: true
-    - id: 5
+    - id: 4
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Choose how the customer will pay for this delivery.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
+      - Credit Card
+      - Cash
+      - Bank Transfer
+      - PayPal
+      - Invoice
+      required: true
+    - id: 5
       name: billing_address
       label: Billing Address
-      hint: null
+      hint: Enter the address where the invoice should be sent if it differs from the delivery address.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: billing_phone
+      label: Billing Phone
+      hint: Provide the best phone number to reach the customer about billing questions.
       type: text
       options: []
       required: false
     - id: 7
-      name: billing_phone
-      label: Billing Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: billing_email
       label: Billing Email
-      hint: null
+      hint: Enter an email to receive the invoice and payment confirmation.
       type: email
       options: []
       required: false
-    - id: 9
+    - id: 8
       name: billing_notes
       label: Billing Notes
-      hint: null
+      hint: Use this space for any billing notes or special invoicing instructions.
       type: note
       options: []
       required: false
-    - id: 10
+    - id: 9
       name: delivery_date
       label: Delivery Date
-      hint: null
+      hint: Select the scheduled date for the delivery.
       type: date
       options: []
       required: false
-    - id: 11
+    - id: 10
       name: delivery_time
       label: Delivery Time
-      hint: null
+      hint: Choose the scheduled delivery time if a time window was arranged.
       type: time
       options: []
       required: false
-    - id: 12
+    - id: 11
       name: customer_notes
       label: Customer Notes
-      hint: null
+      hint: Add any delivery or access instructions the driver should know, such as a gate code or preferred entry point.
       type: note
       options: []
       required: false
-    - id: 13
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+    - id: 12
+      name: delivery_service
+      label: Delivery Service Level
+      hint: Select the delivery speed the customer requested.
       type: select_one
       options:
-      - chatjimmy
+      - Standard
+      - Express
+      - Same Day
+      - Overnight
+      required: false
+    - id: 13
+      name: customer_service
+      label: Customer Service Requests
+      hint: Select any support issues reported for this delivery, if applicable.
+      type: select_multiple
+      options:
+      - Delivery Delay
+      - Damaged Package
+      - Missing Item
+      - Billing Question
       - Other
       required: false
     - id: 14
-      name: delivery_service
-      label: Delivery Service
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: customer_service
-      label: Customer Service
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 16
       name: payment_status
       label: Payment Status
-      hint: null
+      hint: Choose the current payment status for this delivery.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Unpaid
+      - Pending
+      - Paid
+      - Refunded
       required: false
-    - id: 17
+    - id: 15
       name: package_status
       label: Package Status
-      hint: null
+      hint: Choose where the package currently is in the delivery process.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Pending
+      - In Transit
+      - Delivered
+      - Returned
       required: false
-    - id: 18
+    - id: 16
       name: order_status
       label: Order Status
-      hint: null
+      hint: Choose the overall status of this delivery order.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - New
+      - Processing
+      - Completed
+      - Cancelled
       required: false
-    - id: 19
+    - id: 17
       name: payment_terms
       label: Payment Terms
-      hint: null
+      hint: Select the agreed payment terms for this delivery.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Due on Receipt
+      - Net 7 Days
+      - Net 30 Days
+      - Cash on Delivery
       required: false
-    - id: 20
-      name: billing_terms
-      label: Billing Terms
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
+    - id: 18
       name: shipping_details
       label: Shipping Details
-      hint: null
+      hint: Record any additional shipping details, such as the carrier or special handling instructions.
       type: note
       options: []
       required: false
-    - id: 22
+    - id: 19
       name: package_weight
       label: Package Weight
-      hint: null
+      hint: Enter the package weight using the unit your carrier uses, such as kg or lb.
       type: number
       options: []
       required: false
-    - id: 23
+    - id: 20
       name: delivery_distance
       label: Delivery Distance
-      hint: null
+      hint: Enter the delivery distance in kilometers or miles, as used for rate calculation.
       type: number
       options: []
       required: false
-    - id: 24
+    - id: 21
       name: delivery_fees
       label: Delivery Fees
-      hint: null
+      hint: Enter any additional delivery fees, such as handling or fuel surcharges.
       type: number
       options: []
       required: false
-    - id: 25
+    - id: 22
       name: delivery_tax
       label: Delivery Tax
-      hint: null
+      hint: Enter the tax amount applied to this delivery.
       type: number
       options: []
       required: false

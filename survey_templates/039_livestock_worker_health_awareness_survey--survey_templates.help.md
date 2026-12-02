@@ -1,94 +1,33 @@
 # Livestock Worker Health Awareness Survey - Help Guide
 
 ## Purpose
-This survey aims to gather information about the health and safety awareness of workers on livestock farms. Your participation is crucial in helping us better understand the needs and challenges faced by farm workers.
+This survey measures what livestock workers know and practice around common health and safety risks — including musculoskeletal injuries, respiratory exposures, zoonotic diseases, protective equipment use, hand hygiene, and access to care and training. It is used by farm managers, safety officers, or researchers to identify awareness gaps and plan targeted training. The form collects anonymous, self-reported information about daily work conditions and should take about 5 to 8 minutes.
 
 ## How To Complete This Form
-1. Please answer each question carefully and honestly.
-2. You may select multiple options for each question.
-3. If you encounter any difficulty or have questions, please contact us.
+1. Select your role, the type of livestock operation where you work, years of experience, and typical hours per day.
+2. Check any health concerns you have experienced, rate your familiarity with zoonotic diseases, and indicate which protective equipment and hygiene practices you use.
+3. Answer the questions on safety training, emergency plan awareness, and access to health care.
+4. Choose topics you would like more training on, select your preferred language for health materials, and add any final comments.
+5. Submit. All responses are used in aggregate to improve workplace health programs.
 
 ## Field-by-Field Explanation
+* **Your Role** — The job that best describes your current livestock work.
+* **Type of Livestock Operation** — The primary species or operation type at your workplace.
+* **Years Working With Livestock** — Your total time in this kind of work.
+* **Average Hours Worked Per Day** — Typical shift length during your busiest season.
+* **Health Issues You Have Experienced or Are Concerned About** — Check every item that applies; choose "None" if none apply.
+* **How Familiar Are You With Zoonotic Diseases?** — A general awareness question; no medical knowledge is assumed.
+* **Personal Protective Equipment You Regularly Use** — Check what you actually wear consistently, not what is available.
+* **How Often Do You Wash Hands or Change Gloves After Animal Contact?** — Your usual practice.
+* **Have You Received Health and Safety Training?** — When you last received formal training for livestock work.
+* **Topics You Would Like More Training On** — Helps organizers prioritize future sessions; check all that interest you.
+* **How Easy Is It for You to Access Health Care When Needed?** — About practical access, not about any specific provider.
+* **Does Your Workplace Have an Emergency Plan and Do You Know Where to Find It?** — Whether a plan exists and whether you know its location.
+* **Preferred Language for Health Information** — So follow-up materials can be provided in a language you prefer.
+* **Additional Comments** — Any other concerns or suggestions about health and safety.
 
-* **Farm location** (`farm_location`, text, required/optional): Please enter the name of your farm location.
-* **Worker type** (`worker_type`, select_multiple, required/optional): Select all that apply:
-	+ Farm worker
-	+ Livestock handler
-	+ Farm equipment operator
-	+ Other (please specify)
-* **Health issues experienced** (`health_issues`, select_multiple, required/optional): Check all that apply:
-	+ Musculoskeletel
-	+ Cardiovascular
-	+ Respiratory
-	+ Mental health
-	+ Other (please specify)
-* **Safety practices followed on the farm** (`safety_practices`, select_multiple, required/optional): Select all that apply:
-	+ Always follow safety rules
-	+ Sometimes follow safety rules
-	+ Rarely follow safety rules
-* **Have access to care** (`access_care`, select_multiple, required/optional): Select all that apply:
-	+ True
-	+ False
-	+ Undecided
-* **Have access to training programs** (`training_programs`, select_multiple, required/optional): Select all that apply:
-	+ True
-	+ False
-	+ Undecided
-* **Have an emergency plan in place** (`emergency_plan`, select_multiple, required/optional): Select all that apply:
-	+ True
-	+ False
-	+ Undecided
-* **Farm size** (`farm_size`, number, required/optional): Enter the number of acres your farm covers.
-* **Farm income** (`farm_income`, number, required/optional): Enter the total income of your farm.
-* **Worker experience** (`worker_experience`, number, required/optional): Enter the average number of years of experience of your workers.
-* **Worker hours per day** (`worker_hours`, number, required/optional): Enter the average number of hours your workers spend per day.
-* **Worker ages** (`worker_ages`, select_multiple, required/optional): Select all that apply:
-	+ <18, 65
-	+ 18 - 29
-	+ 30 - 45
-	+ 46 - 65
-	+ Other (please specify)
-* **Worker languages** (`worker_languages`, select_multiple, required/optional): Select all that apply:
-	+ English
-	+ Spanish
-	+ Other
-* **Farm equipment used** (`farm_equipment`, select_multiple, required/optional): Select all that apply:
-	+ Tractors
-	+ Tractors and other farm equipment
-	+ Other
-* **Farm species** (`farm_species`, select_multiple, required/optional): Select all that apply:
-	+ Cattle
-	+ Pigs
-	+ Horses
-	+ Other (please specify)
-* **Farm products** (`farm_products`, select_multiple, required/optional): Select all that apply:
-	+ Livestock
-	+ Grains and seeds
-	+ Fruits and vegetables
-	+ Other (please specify)
-* **Health services used** (`health_services`, select_multiple, required/optional): Select all that apply:
-	+ Medical services
-	+ Mental health services
-	+ Other (please specify)
-* **Farm products sold** (`farm_products_sold`, select_multiple, required/optional): Select all that apply:
-	+ True
-	+ False
-	+ Undecided
-* **Farm equipment used on the farm** (`farm_equipment_used`, select_multiple, required/optional): Select all that apply:
-	+ Tractors
-	+ Trucks
-	+ Other
-* **Farm species sold** (`farm_species_sold`, select_multiple, required/optional): Select all that apply:
-	+ Cattle
-	+ Pigs
-	+ Horses
-	+ Other
-* **Average worker hours per day** (`worker_hours_per_day`, number, required/optional): Enter the average number of hours your workers spend per day.
-* **Average worker income** (`worker_income`, number, required/optional): Enter the average income of your workers.
-* **Average farm products sold per week** (`farm_products_sold`, number, required/optional): Enter the average number of farm products sold per week.
-* **Total farm income** (`total_farm_income`, number, required/optional): Enter the total income of your farm.
-
-## Tips
-* Please answer all questions to the best of your ability.
-* If you are unsure about any question, select "Other (please specify)" for your answer. 
-* If you have any further questions or concerns, contact us.
+## Before Publishing
+* **Not a medical assessment:** This is a self-reported awareness survey, not a medical examination, diagnosis, or fitness-for-work determination. Do not use results to make individual health decisions. Include a brief introduction on the survey page stating its educational and planning purpose.
+* **Anonymity and voluntariness:** Decide before publishing whether responses will be anonymous or linked to individuals, and state that clearly at the top of the form. Participation should be voluntary and free from retaliation. Avoid collecting names, addresses, or farm identifiers alongside health responses unless you have a documented reason and consent.
+* **Language and literacy:** Offer the survey in the languages workers actually use and keep wording plain. If workers have limited literacy, plan an assisted or verbal alternative so results are not skewed.
+* **Data use and retention:** Report results only in aggregate (by group or topic, not by named individual) and store data where only the safety or research team can access it. Delete or de-identify individual responses after analysis according to your data retention policy. Consult local occupational health regulations and workers' compensation guidance — this form alone does not make a program compliant.

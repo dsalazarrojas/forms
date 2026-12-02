@@ -1,33 +1,12 @@
 inputSchema:
   type: object
   properties:
-    title: inventory_form
+    title: Product Inventory Tracking Form
     pages:
     - id: 1
-      name: product_list
-      label: product list
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: quantity
-      label: quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: product
-      label: product
-      hint: null
+      label: Product Name
+      hint: Select the product you are counting from the list.
       type: select_one
       options:
       - Apple
@@ -38,45 +17,31 @@ inputSchema:
       - Orange
       - Pear
       required: true
-    - id: 5
-      name: amount
-      label: amount
-      hint: null
+    - id: 2
+      name: quantity
+      label: Quantity on Hand
+      hint: Enter the number of units currently in stock for this product.
       type: number
       options: []
-      required: false
-    - id: 6
-      name: product_list_2
-      label: product list 2
-      hint: null
+      required: true
+    - id: 3
+      name: location
+      label: Storage Location
+      hint: Enter the aisle, shelf, or warehouse area where this product is stored.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: product
-      label: product
-      hint: null
-      type: select_multiple
-      options:
-      - Apple
-      - label:ประก Banana
-      - Cherry
-      - Date
-      - Fig
-      - Orange
-      - Pear
-      required: false
-    - id: 8
-      name: quantity
-      label: quantity 2
-      hint: null
-      type: number
+      required: true
+    - id: 4
+      name: count_date
+      label: Count Date
+      hint: Select the date this count was taken.
+      type: date
       options: []
-      required: false
-    - id: 9
-      name: location
-      label: location 2
-      hint: null
+      required: true
+    - id: 5
+      name: notes
+      label: Additional Notes
+      hint: Add any details such as damaged stock, items on order, or restock requests.
       type: text
       options: []
       required: false

@@ -12,82 +12,94 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_purchase_authorization_form
+    title: Real Estate Purchase Authorization Form
     pages:
     - id: 1
       name: general_info
-      label: General Information
-      hint: null
-      type: text
+      label: Date of Authorization
+      hint: The date you are signing this authorization.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: buyer_info
-      label: Buyer Information
-      hint: null
+      label: Buyer Full Name and Contact
+      hint: Your full legal name plus phone and email where the agent can reach you quickly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: property_info
-      label: Property Information
-      hint: null
+      label: Property Address
+      hint: Street address, city, state, and ZIP of the property you want to pursue.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: payment_info
-      label: Payment Information
-      hint: null
+      label: Offer Price and Earnest Money
+      hint: The maximum price you authorize and the earnest money amount, e.g. "up to $425,000, $10,000 earnest money".
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: authorization
-      label: Authorization
-      hint: null
-      type: text
+      label: Scope of Authorization
+      hint: Exactly what the agent may do on your behalf — submit an offer, negotiate within your limit, sign disclosures — and any exclusions.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 6
       name: buyer_confirmation
-      label: Buyer Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Buyer Accuracy Confirmation
+      hint: Confirm the details above are accurate before submitting.
+      type: select_one
+      options:
+      - I confirm the details above are accurate
+      - Details need correction before this is valid
+      required: true
     - id: 7
       name: real_estate_agent_info
-      label: Real Estate Agent Information
-      hint: null
+      label: Agent Name and Brokerage
+      hint: The agent being authorized, their brokerage, and license number.
       type: text
       options: []
       required: false
     - id: 8
       name: real_estate_agent_agreement
-      label: Real Estate Agent Agreement
-      hint: null
-      type: text
-      options: []
+      label: Agent Acceptance
+      hint: The agent records whether they accept this authorization as written.
+      type: select_one
+      options:
+      - Accepted as written
+      - Accepted with changes noted below
+      - Declined
+      - Pending review
       required: false
     - id: 9
       name: buyer_agreement
-      label: Buyer Agreement
-      hint: null
-      type: text
-      options: []
+      label: Buyer Agreement to Terms
+      hint: Whether you agree to the scope and price limits stated above.
+      type: select_one
+      options:
+      - Agreed
+      - Agreed with changes noted
+      - Not agreed
       required: false
     - id: 10
       name: real_estate_agent_notes
-      label: Real Estate Agent Notes
-      hint: null
-      type: text
+      label: Agent Notes
+      hint: Conditions or clarifications the agent attaches to this authorization.
+      type: note
       options: []
       required: false
     - id: 11
       name: real_estate_agent_agreement_2
-      label: Real Estate Agent Agreement 2
-      hint: null
-      type: text
-      options: []
+      label: Supervising Broker Acknowledgment
+      hint: Broker acknowledgment where required by the brokerage's rules.
+      type: select_one
+      options:
+      - Acknowledged
+      - Pending
+      - Not required
       required: false

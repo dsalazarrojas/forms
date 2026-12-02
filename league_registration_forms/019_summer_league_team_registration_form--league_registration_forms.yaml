@@ -6,246 +6,114 @@ inputSchema:
     - id: 1
       name: team_name
       label: Team Name
-      hint: null
+      hint: The name your team will use in the league.
       type: text
       options: []
       required: true
     - id: 2
-      name: team_contact
-      label: Team Contact
-      hint: Required for communication purposes
+      name: contact_person
+      label: Team Contact Person
+      hint: Name of the person who will handle league communications.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: team_email
-      label: Team Email
-      hint: Optional
+      name: contact_phone
+      label: Contact Phone
+      hint: Best phone number for league communications.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: contact_email
+      label: Contact Email
+      hint: Best email address for league communications.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: coach_name
+      label: Head Coach Name
+      hint: Full name of the team's head coach.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: coach_email
+      label: Coach Email
+      hint: Email for the coach, if different from the team contact.
       type: email
       options: []
       required: false
-    - id: 4
-      name: team_coaches
-      label: Team Coaches
-      hint: null
-      type: select_multiple
-      options:
-      - Coach 1
-      - Coach 2
-      - Coach 3
-      required: false
-    - id: 5
-      name: team_players
-      label: Team Players
-      hint: null
-      type: select_multiple
-      options:
-      - Player 1
-      - Player 2
-      - Player 3
-      required: false
-    - id: 6
+    - id: 7
       name: team_division
       label: Team Division
-      hint: null
+      hint: Select the division your team is registering for.
       type: select_one
       options:
-      - Division 1
-      - Division 2
-      - Division 3
-      required: false
-    - id: 7
-      name: team_level
-      label: Team Level
-      hint: null
-      type: select_one
-      options:
-      - Level 1
-      - Level 2
-      - Level 3
-      required: false
+      - Mens Division
+      - Womens Division
+      - Co-Ed Division
+      required: true
     - id: 8
-      name: practice_field
-      label: Practice Field
-      hint: null
+      name: skill_level
+      label: Skill Level
+      hint: Select the level that best describes your team's play.
       type: select_one
       options:
-      - Field 1
-      - Field 2
-      - Field 3
-      required: false
+      - Recreational
+      - Intermediate
+      - Competitive
+      required: true
     - id: 9
-      name: division_level
-      label: Division Level
-      hint: null
+      name: preferred_practice_day
+      label: Preferred Practice Day
+      hint: Select the day your team would prefer to practice.
       type: select_one
       options:
-      - Level 1
-      - Level 2
-      - Level 3
-      required: false
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
+      required: true
     - id: 10
-      name: practice_schedule
-      label: Practice Schedule
-      hint: null
+      name: preferred_practice_time
+      label: Preferred Practice Time
+      hint: Select the time of day your team prefers to practice.
       type: select_one
       options:
-      - Schedule 1
-      - Schedule 2
-      - Schedule 3
-      required: false
+      - Morning
+      - Afternoon
+      - Evening
+      required: true
     - id: 11
-      name: team_description
-      label: Team Description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: team_image
-      label: Team Image
-      hint: null
+      name: preferred_practice_location
+      label: Preferred Practice Location
+      hint: The field or facility your team would prefer, if known.
       type: text
       options: []
       required: false
+    - id: 12
+      name: roster_size
+      label: Expected Number Of Players
+      hint: How many players do you expect to have on the roster?
+      type: number
+      options: []
+      required: true
     - id: 13
-      name: practice_date
-      label: Practice Date
-      hint: Required for practice schedule planning
-      type: date
+      name: uniform_color
+      label: Uniform Color
+      hint: Preferred uniform color, subject to availability.
+      type: text
       options: []
       required: false
     - id: 14
-      name: practice_time
-      label: Practice Time
-      hint: Required for practice schedule planning
-      type: time
+      name: special_requests
+      label: Special Requests Or Notes
+      hint: Any accommodations, scheduling conflicts, or notes for the league office.
+      type: text
       options: []
-      required: false
-    - id: 15
-      name: practice_duration
-      label: Practice Duration
-      hint: Required for practice schedule planning
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: division
-      label: Division
-      hint: null
-      type: select_one
-      options:
-      - Division 1
-      - Division 2
-      - Division 3
-      required: false
-    - id: 17
-      name: division_level
-      label: Division Level
-      hint: null
-      type: select_one
-      options:
-      - Level 1
-      - Level 2
-      - Level 3
-      required: false
-    - id: 18
-      name: practice_field_type
-      label: Practice Field Type
-      hint: null
-      type: select_one
-      options:
-      - Field Type 1
-      - Field Type 2
-      - Field Type 3
-      required: false
-    - id: 19
-      name: division_field
-      label: Division Field
-      hint: null
-      type: select_one
-      options:
-      - Field 1
-      - Field 2
-      - Field 3
-      required: false
-    - id: 20
-      name: division_level_field
-      label: Division Level Field
-      hint: null
-      type: select_one
-      options:
-      - Field 1
-      - Field 2
-      - Field 3
-      required: false
-    - id: 21
-      name: practice_time
-      label: Practice Time
-      hint: null
-      type: select_multiple
-      options:
-      - Time 1
-      - Time 2
-      - Time 3
-      required: false
-    - id: 22
-      name: division_time
-      label: Division Time
-      hint: null
-      type: select_multiple
-      options:
-      - Time 1
-      - Time 2
-      - Time 3
-      required: false
-    - id: 23
-      name: division_field_type
-      label: Division Field Type
-      hint: null
-      type: select_one
-      options:
-      - Field Type 1
-      - Field Type 2
-      - Field Type 3
-      required: false
-    - id: 24
-      name: division_level_time
-      label: Division Level Time
-      hint: null
-      type: select_multiple
-      options:
-      - Time 1
-      - Time 2
-      - Time 3
-      required: false
-    - id: 25
-      name: division_field_time
-      label: Division Field Time
-      hint: null
-      type: select_multiple
-      options:
-      - Time 1
-      - Time 2
-      - Time 3
-      required: false
-    - id: 26
-      name: division_level_field_type
-      label: Division Level Field Type
-      hint: null
-      type: select_one
-      options:
-      - Field Type 1
-      - Field Type 2
-      - Field Type 3
-      required: false
-    - id: 27
-      name: division_level_time_field
-      label: Division Level Field Time
-      hint: null
-      type: select_multiple
-      options:
-      - Time 1
-      - Time 2
-      - Time 3
       required: false

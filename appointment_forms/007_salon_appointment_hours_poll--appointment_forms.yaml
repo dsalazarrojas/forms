@@ -1,78 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: salon_appointment_hours_poll
+    title: Salon Appointment Hours Poll
     pages:
     - id: 1
-      name: salondetails
-      label: salon_details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: respondent_name
+      label: Your Full Name
+      hint: Enter your full name so the salon can identify your response
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: prefered_hours
-      label: prefered_hours
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
+      name: respondent_email
+      label: Email Address
+      hint: Enter your email for poll follow-up and scheduling updates
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: prefered_days
-      label: prefered_days
-      hint: null
+      name: preferred_days
+      label: Preferred Days to Visit
+      hint: Select all days that usually work for you
       type: select_multiple
       options:
-      - option 1
-      - option 2
-      required: false
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
+      required: true
     - id: 4
-      name: preferred_time
-      label: preferred_time
-      hint: null
+      name: preferred_hours
+      label: Preferred Hours of Day
+      hint: Select the time window you usually prefer
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
+      - Morning (8am - 12pm)
+      - Afternoon (12pm - 5pm)
+      - Evening (5pm - 9pm)
+      - No Strong Preference
+      required: true
     - id: 5
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: preferred_time_start
+      label: Earliest Preferred Appointment Time
+      hint: Select the earliest time you would book
+      type: time
       options: []
       required: false
     - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: preferred_time_end
+      label: Latest Preferred Appointment Time
+      hint: Select the latest time you would book
+      type: time
       options: []
       required: false
     - id: 7
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
+      name: service_interest
+      label: Services You Usually Book
+      hint: Select the services you are most interested in
+      type: select_multiple
+      options:
+      - Haircut or Style
+      - Color or Highlights
+      - Nails
+      - Spa or Skincare
+      - Barber Services
       required: false
     - id: 8
-      name: preferred_date
-      label: preferred_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: preferred_time_ending
-      label: preferred_time_ending
-      hint: null
-      type: time
+      name: additional_notes
+      label: Additional Notes
+      hint: Share any scheduling constraints or suggestions for the salon
+      type: text
       options: []
       required: false

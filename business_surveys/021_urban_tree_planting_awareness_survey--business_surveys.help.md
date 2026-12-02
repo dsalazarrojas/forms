@@ -1,42 +1,33 @@
-# urban_tree_planting_awareness_survey - Help Guide
+# Urban Tree Planting Awareness Survey - Help Guide
+
 ## Purpose
-This form is designed to gather information about your awareness and attitudes towards urban tree planting. Your responses will help researchers understand public perceptions and opinions related to this topic.
+This survey measures how aware residents are of local urban tree planting programs, which benefits of urban trees they already recognize, and what stops them from taking part. It is aimed at anyone living in the city or region running the program, and takes only a few minutes. Councils and community groups use the results to target outreach, pick event times that suit residents, and choose planting sites where support is strongest.
 
 ## How To Complete This Form
-- Carefully read each question and its associated explanation.
-- Fill in your answers for each question, providing as much detail as possible.
+
+1. Tell us your neighborhood or suburb so responses can be mapped geographically.
+2. Rate how aware you are of local tree planting programs, from Not Aware At All to Very Aware.
+3. Select the channels where you have heard about urban greening, if any.
+4. Tick the benefits of urban trees you were already familiar with.
+5. Say whether you would join a community planting event.
+6. Select anything currently stopping you from taking part.
+7. Pick the times that would work for volunteering, add any suggestions, and leave your email only if you want event invitations.
 
 ## Field-by-Field Explanation
 
-* **question_1** (Text, Optional): This is a free-text field where you can provide any thoughts or comments about urban tree planting.
-* **question_2** (Text, Optional): This is another free-text field where you can provide additional thoughts or comments about urban tree planting.
-* **question_3** (Select One, Optional): Choose one of the following options to describe your level of awareness about urban tree planting:
-	+ Awareness
-	+ Interest
-	+ Barriers
-* **question_4** (Select Multiple, Optional): Select all that apply from the following options to describe your areas of interest related to urban tree planting:
-	+ Tree Planting
-	+ Parks and Green Spaces
-	+ Biodiversity
-	+ Other
-* **question_5** (Number, Optional): Please enter any relevant numbers or statistics related to urban tree planting (e.g., number of trees planted, number of people involved).
-* **question_6** (Date, Optional): If you have any specific dates or timeframes related to urban tree planting (e.g., last tree planting event), please enter them here.
-* **question_7** (Time, Optional): Please enter any relevant times or timeframes related to urban tree planting (e.g., hours spent planting trees).
-* **question_8** (Note, Optional): This is a free-text field where you can provide any additional notes or comments about urban tree planting.
-* **question_9** (Email, Optional): If you'd like to be contacted for follow-up questions or information, please provide your email address.
-* **question_10** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_11** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_12** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_13** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_14** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_15** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_16** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_17** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_18** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_19** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_20** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_21** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_22** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_23** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_24** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
-* **question_25** (Text, Optional): This is another free-text field where you can provide any further thoughts or comments about urban tree planting.
+* **Neighborhood or Suburb**: Optional location used to match outreach and planting sites to demand.
+* **Awareness of Local Tree Planting Programs**: Required headline measure of program visibility.
+* **Where You Heard About It**: Multi-select showing which communication channels actually work.
+* **Tree Benefits You Are Familiar With**: Multi-select of existing knowledge about shade, air quality, flood reduction, habitat, wellbeing, and property value.
+* **Interest in Joining a Planting Event**: Required gauge of appetite for hands-on participation.
+* **What Stops You From Taking Part**: Multi-select of practical barriers the program can address.
+* **Best Time for You to Volunteer**: Helps schedule planting days when people can actually attend.
+* **Comments and Suggestions**: Open space for location ideas, species suggestions, or outreach advice.
+* **Email Address**: Optional; collected only to send notices about upcoming events.
+
+## Before publishing
+
+- Collect only the data shown here and state in the invitation how long responses are kept; residents are increasingly wary of location-linked surveys.
+- Completing this survey is not a commitment to volunteer, and expressing interest does not reserve a place at an event — follow up with a proper sign-up process.
+- If physical limitations are reported, consider accessible planting roles (registration, refreshments, quality checks) so the program isn't excluding willing helpers.
+- Publish a short summary of results back to the community; visible outcomes are what keep response rates healthy for future surveys.

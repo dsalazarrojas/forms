@@ -1,35 +1,30 @@
-# free_client_consultation - Help Guide
+# Free Client Consultation Booking Form - Help Guide
+
 ## Purpose
-The "free_client_consultation" form is designed to allow clients to schedule a free consultation with a consultant of their preference. It gathers necessary information such as name, contact details, and language preferences to facilitate the consultation process.
+
+This form lets prospective clients book a no-cost introductory consultation with your team. It is used by individuals and business owners to share their contact details, preferred time, and the topic they want to discuss so you can confirm the appointment and prepare for a focused, useful conversation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your First Name and Last Name.
-2. Enter your Email and Phone numbers for contact purposes.
-3. Select a preferred appointment date and time.
-4. Choose the duration of the appointment in minutes.
-5. Indicate your preferred language of communication.
-6. Identify your business type (e.g., Small Business, Large Business, Corporation).
-7. Provide your business hours of operation.
-8. Select a preferred consultant (e.g., John, Jane, Jack).
-9. Add any additional notes for the appointment.
-10. Optionally, provide your comments for the consultant or the organization.
+1. Enter your **First Name**, **Last Name**, and **Email Address** (plus an optional **Phone Number**).
+2. Choose your **Preferred Date**, **Time**, and **Duration** for the consultation.
+3. Select your **Preferred Language** and **Business Type**, then briefly describe the **Consultation Topic**.
+4. Choose a **Preferred Consultant** if you have one, add any **Additional Notes**, and submit — you will receive a confirmation once the time is approved.
 
 ## Field-by-Field Explanation
 
-* **First Name** (text): Enter your first name.
-* **Last Name** (text): Enter your last name.
-* **Email** (email): Enter your email address.
-* **Phone** (text): Enter your phone number.
-* **Appointment Date** (date): Select a suitable date for the consultation.
-* **Appointment Time** (time): Choose a time for the consultation.
-* **Appointment Duration** (number): Choose the duration of the consultation in minutes.
-* **Preferred Language** (select_one): Choose your preferred language of communication (English, French, Spanish, or Mandarin).
-* **Business Type** (select_multiple): Identify your business type (Small Business, Large Business, Corporation).
-* **Business Hours** (note): Provide your business hours of operation.
-* **Consultant** (select_one): Select your preferred consultant (John, Jane, or Jack).
-* **Appointment Notes** (note): Add any additional notes for the consultation.
-* **Client Comments** (note): Provide any comments or information you'd like to share with the consultant.
+* **First Name / Last Name**: Your given and family names.
+* **Email Address**: Best email for confirmation and follow-up.
+* **Phone Number**: Mobile or best contact number (optional).
+* **Preferred Date / Preferred Time**: When you would like to meet.
+* **Preferred Duration**: How long you would like the consultation to last.
+* **Preferred Language**: Language for the consultation.
+* **Business Type**: Category that best describes your business.
+* **Consultation Topic**: Brief description of what you would like to discuss.
+* **Preferred Consultant**: Consultant preference, or No Preference for the next available.
+* **Additional Notes**: Extra details or questions for the consultant.
+* **How Did You Hear About Us?**: Optional source information.
 
-Note: Please ensure that all required fields are filled in to complete the form successfully.
+## Before Publishing
+
+Replace the placeholder consultant labels (Consultant A/B/C) with real team members or remove the field if assignments are handled internally — do not publish generic first names. Confirm the consultation is genuinely free and state any limits (duration, one per client, scope of advice) near the form so expectations are clear. This booking request does not guarantee a confirmed appointment until your team replies; make the confirmation step explicit. Keep response times and cancellation terms visible, and restrict access to submitted inquiries to staff who need it.

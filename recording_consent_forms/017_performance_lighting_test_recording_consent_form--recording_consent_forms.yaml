@@ -1,26 +1,26 @@
 inputSchema:
   type: object
   properties:
-    title: performance_lighting_test_recording_consent_form
+    title: Performance Lighting Test Recording Consent
     pages:
     - id: 1
       name: test_date
       label: Test Date
-      hint: null
+      hint: Date the lighting test session takes place.
       type: date
       options: []
       required: true
     - id: 2
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Your full name as it should appear in the recording release.
       type: text
       options: []
       required: true
     - id: 3
       name: test_recording
-      label: Test Recording
-      hint: null
+      label: Consent to Recording
+      hint: Do you agree to be filmed, photographed, and audio-recorded during the lighting test?
       type: select_one
       options:
       - 'Yes'
@@ -29,154 +29,84 @@ inputSchema:
     - id: 4
       name: participant_email
       label: Participant Email
-      hint: null
+      hint: Email address where we can send a copy of this signed consent form.
       type: email
       options: []
       required: true
     - id: 5
       name: participant_phone
       label: Participant Phone
-      hint: null
+      hint: Best phone number to reach you on the day of the test.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
       name: test_location
       label: Test Location
-      hint: null
+      hint: Venue, studio, or stage where the lighting test will take place.
       type: text
       options: []
       required: true
     - id: 7
       name: test_recording_time
       label: Test Recording Time
-      hint: null
+      hint: Scheduled start time of the test recording.
       type: time
       options: []
       required: true
     - id: 8
-      name: participant_signature
-      label: Participant Signature
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 9
       name: event_name
       label: Event Name
-      hint: null
+      hint: Name of the performance or production these lighting tests support, if it has one.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: participant_signature
+      label: Participant Signature
+      hint: Type your full legal name as your electronic signature.
       type: text
       options: []
       required: true
     - id: 10
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
+      name: signature_date
+      label: Signature Date
+      hint: Date you sign this consent form.
+      type: date
       options: []
       required: true
     - id: 11
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: contact_name
+      label: Contact Person Name
+      hint: Name of the production or crew member participants can contact with questions.
+      type: text
       options: []
       required: true
     - id: 12
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Email address of the contact person.
+      type: email
       options: []
       required: true
     - id: 13
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number of the contact person.
+      type: text
+      options: []
+      required: false
+    - id: 14
       name: test_notes
       label: Test Notes
-      hint: null
+      hint: Any notes about the lighting test, such as fixture or crew details.
       type: text
       options: []
-      required: true
-    - id: 14
+      required: false
+    - id: 15
       name: participant_notes
       label: Participant Notes
-      hint: null
+      hint: Anything the participant wants to add, such as access needs or restrictions.
       type: text
       options: []
-      required: true
-    - id: 15
-      name: participant_agreement
-      label: Participant Agreement
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: test_agreement
-      label: Test Agreement
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: signature_date
-      label: Signature Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 18
-      name: signature_time
-      label: Signature Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 19
-      name: test_location_notes
-      label: Test Location Notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: participant_address
-      label: Participant Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 22
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 23
-      name: test_date
-      label: Test Date 2
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 24
-      name: contact_location
-      label: Contact Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

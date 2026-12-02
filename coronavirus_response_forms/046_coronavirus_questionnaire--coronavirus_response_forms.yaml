@@ -1,63 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: coronavirus_questionnaire
+    title: COVID-19 Screening Questionnaire
     pages:
     - id: 1
-      name: have_you_been_in_any_of_the_following_places
-      label: Have you been in any of the following places?
-      hint: null
-      type: select_multiple
-      options:
-      - airport
-      - store
-      - restaurant
-      - public event
-      required: false
+      name: full_name
+      label: Full Name
+      hint: Enter your full name.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: have_you_had_any_of_the_following_symptoms
-      label: Have you had any of the following symptoms?
-      hint: null
-      type: select_multiple
-      options:
-      - fever
-      - sore throat
-      - headache
-      required: false
+      name: contact_email
+      label: Email Address
+      hint: Where we can reach you about your responses.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: have_you_traveled_to_any_foreign_countries
-      label: Have you traveled to any foreign countries in the last month?
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional, in case we need to contact you quickly.
       type: text
       options: []
       required: false
     - id: 4
-      name: have_you_had_close_contact_with_any_confirmed_cases
-      label: Have you had close contact with any confirmed cases?
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: current_symptoms
+      label: Which Symptoms Are You Currently Experiencing?
+      hint: Select all that apply, or choose "None of the above".
+      type: select_multiple
+      options:
+      - Fever
+      - Cough
+      - Sore Throat
+      - Headache
+      - Shortness of Breath
+      - Fatigue
+      - None of the Above
+      required: true
     - id: 5
-      name: have_you_had_close_contact_with_any_confirmed_cases_2
-      label: Have you had close contact with any confirmed cases?
-      hint: null
+      name: recent_covid_exposure
+      label: Close Contact With a Confirmed Case in the Last 14 Days
+      hint: Have you had close contact with someone who tested positive for COVID-19 in the last two weeks?
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 6
-      name: have_you_been_in_any_public_event
-      label: Have you been in any public events?
-      hint: null
+      name: recent_travel
+      label: International Travel in the Last 14 Days
+      hint: Have you traveled internationally in the last two weeks?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 7
+      name: travel_details
+      label: Travel Details
+      hint: If you traveled, list the countries or places you visited.
       type: text
       options: []
       required: false
-    - id: 7
-      name: have_you_traveled_to_any_foreign_countries
-      label: Have you traveled to any foreign countries?
-      hint: null
+    - id: 8
+      name: visited_public_places
+      label: Public Places Visited in the Last 14 Days
+      hint: Select the public places you have visited recently, if any.
+      type: select_multiple
+      options:
+      - Airport
+      - Store
+      - Restaurant
+      - Public Event
+      - Work or School
+      - None
+      required: false
+    - id: 9
+      name: screening_date
+      label: Screening Date
+      hint: Enter the date you are completing this questionnaire.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: notes
+      label: Additional Notes
+      hint: Anything else you want to report to the screening team.
       type: text
       options: []
       required: false

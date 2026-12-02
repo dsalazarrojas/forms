@@ -17,21 +17,21 @@ inputSchema:
     - id: 1
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Enter the pet's name as it appears on your appointment records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: The pet's birth date, or your best estimate if the exact date isn't known.
       type: date
       options: []
       required: false
     - id: 3
       name: species
       label: Species
-      hint: null
+      hint: Select the animal's species from the list, or Other.
       type: select_one
       options:
       - Cat
@@ -39,32 +39,32 @@ inputSchema:
       - Fish
       - Bird
       - Other
-      required: false
+      required: true
     - id: 4
       name: medical_conditions
       label: Medical Conditions
-      hint: null
+      hint: List any ongoing or past conditions the vet should know about.
       type: text
       options: []
       required: false
     - id: 5
       name: allergies
       label: Allergies
-      hint: null
+      hint: List any known allergies, such as to medications or foods, or write None.
       type: text
       options: []
       required: false
     - id: 6
       name: medications
       label: Medications
-      hint: null
+      hint: List current medications, dosages you give your pet, or details about them.
       type: text
       options: []
       required: false
     - id: 7
       name: medical_history
       label: Medical History
-      hint: null
+      hint: Add any surgeries, vaccinations, or other history items the staff should know.
       type: text
       options: []
       required: false

@@ -5,185 +5,100 @@ inputSchema:
     pages:
     - id: 1
       name: label_adhesion_test
-      label: Label Adhesion Test
-      hint: null
+      label: Label or Batch Tested
+      hint: Label or batch number being tested
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_name
       label: Customer
-      hint: null
+      hint: Customer name or account this test belongs to
       type: text
       options: []
       required: false
     - id: 3
       name: date_of_test
-      label: Date Of Test
-      hint: null
+      label: Date of Test
+      hint: Date the test was performed
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: time_of_test
-      label: Time Of Test
-      hint: null
+      label: Time of Test
+      hint: Time the test was performed
       type: time
       options: []
       required: false
     - id: 5
       name: surface_material
       label: Surface Material
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      hint: Material the label was applied to, e.g. HDPE, glass, or corrugated board
+      type: text
+      options: []
+      required: true
     - id: 6
       name: temperature_test_area
       label: Temperature
-      hint: null
+      hint: Ambient temperature at the test area
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
       name: humidity_test_area
       label: Humidity
-      hint: null
+      hint: Relative humidity at the test area, in percent
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: pressure_test_area
       label: Pressure
-      hint: null
+      hint: Applied pressure during the test, if measured
       type: number
       options: []
       required: false
     - id: 9
       name: test_area
       label: Test Area
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      hint: Location on the product or panel where the label was applied
+      type: text
+      options: []
+      required: true
     - id: 10
       name: adhesion_test_area
       label: Adhesion Test Area
-      hint: null
-      type: select_multiple
+      hint: Method used to assess label adhesion
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Tape test
+      - Cross-hatch test
+      - Peel test
+      - Manual pull test
+      - Other
+      required: true
     - id: 11
       name: result
       label: Result
-      hint: null
+      hint: Final result of the adhesion test
       type: select_one
       options:
       - Pass
       - Fail
       - N/A
-      required: false
+      required: true
     - id: 12
       name: remarks
       label: Remarks
-      hint: null
-      type: note
+      hint: Any remarks about the test or outcome
+      type: text
       options: []
       required: false
     - id: 13
       name: notes
       label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      hint: Additional notes or follow-up actions
+      type: text
       options: []
       required: false

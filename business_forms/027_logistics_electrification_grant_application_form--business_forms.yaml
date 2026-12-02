@@ -1,63 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: logistics_electrification_grant_application_form
+    title: Logistics Electrification Grant Application Form
     pages:
     - id: 1
       name: user_name
-      label: User Name
-      hint: null
+      label: Applicant Full Name
+      hint: Name of the person submitting on behalf of the organization.
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Work Email Address
+      hint: Business email where grant correspondence will be sent.
       type: email
       options: []
       required: true
     - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Work Phone Number
+      hint: Daytime phone number for clarifying questions.
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
       name: company
-      label: Company
-      hint: null
+      label: Company or Organization Name
+      hint: Legal name of the applying entity.
       type: text
       options: []
       required: true
     - id: 5
       name: address
-      label: Address
-      hint: null
+      label: Company Address
+      hint: Headquarters or primary operating address.
       type: text
       options: []
       required: true
     - id: 6
       name: description
-      label: Description
-      hint: null
+      label: Project Description
+      hint: Summarize your electrification project, goals, and expected efficiency gains.
       type: text
       options: []
       required: true
     - id: 7
       name: electrification_initiatives
-      label: Electrification Initiatives
-      hint: null
+      label: Electrification Focus Areas
+      hint: Select all areas your project addresses.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Fleet Vehicle Electrification
+      - Warehouse and Material Handling Equipment
+      - Charging Infrastructure
+      - Route and Energy Optimization
+      - Other
       required: true
     - id: 8
       name: budget
-      label: Budget
-      hint: null
+      label: Requested Grant Amount (USD)
+      hint: Dollar amount requested. Enter numbers only.
       type: number
       options: []
       required: true

@@ -4,68 +4,78 @@ inputSchema:
     title: Voter Registration Portal Access Form
     pages:
     - id: 1
-      name: voter_registration_portal_access_form
-      label: voter_registration_portal_access_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your legal name as it appears on your voter registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: voter_registration_category
-      label: select_one
-      hint: null
-      type: select_one
-      options:
-      - '40064'
-      - '40065'
-      - '40066'
-      required: false
-    - id: 3
-      name: voter_registration_portal_access_form_category
-      label: select_multiple
-      hint: null
-      type: select_multiple
-      options:
-      - '40065'
-      - '40068'
-      - '40067'
-      required: false
-    - id: 4
-      name: voter_registration_portal_access_form_description
-      label: note
-      hint: null
-      type: note
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to verify your identity against your voter registration record.
+      type: date
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: residential_address
+      label: Residential Address
+      hint: The address where you are registered to vote.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: email
+      label: Email Address
+      hint: Where we will send the portal access link and instructions.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: voter_registration_portal_access_form_category
-      label: select_one
-      hint: null
-      type: select_one
-      options:
-      - '40064'
-      - '40066'
+      name: phone
+      label: Phone Number
+      hint: A contact number in case we need to verify your identity.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: voter_registration_portal_access_form_description
-      label: text
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: registration_status
+      label: Registration Status
+      hint: Your current voter registration status, if you know it.
+      type: select_one
+      options:
+      - Registered
+      - Not sure
+      - Not registered
+      required: true
     - id: 7
-      name: voter_registration_portal_access_form_output_file
-      label: file
-      hint: null
+      name: proof_of_identity_upload
+      label: Proof of Identity Upload
+      hint: If your office requires identity verification, attach a scan or photo of an accepted ID.
       type: text
       options: []
       required: false
     - id: 8
-      name: assigned_tool
-      label: select_one
-      hint: null
-      type: select_one
+      name: consent_statements
+      label: Consent and Acknowledgment
+      hint: Select each statement you agree to before requesting portal access.
+      type: select_multiple
       options:
-      - chatjimmy
-      - Other
+      - I am requesting access for myself, not on behalf of someone else
+      - I consent to my voter registration record being checked to grant access
+      - I understand this form does not register me to vote
+      required: true
+    - id: 9
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information that may help us process your request.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: submit
+      label: Submit
+      hint: Submits your portal access request for review.
+      type: text
+      options: []
       required: false

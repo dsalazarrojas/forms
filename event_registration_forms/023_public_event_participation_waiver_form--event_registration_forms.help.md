@@ -1,118 +1,113 @@
-# public_event_participation_waiver_form - Help Guide
+# Public Event Participation Waiver Form - Help Guide
 ## Purpose
-This form is designed to collect information from event participants for their safety and well-being during events.
+This form collects a participant's waiver acknowledgement plus the health and emergency-contact details organizers need to run a public event safely. It is completed by the participant before the event and reviewed by the organizing team. It gathers contact information, optional medical information, emergency-contact details, and explicit consent for how personal data is used.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
 
-1. Fill out the **Event Details** field with the relevant information about the event you are participating in.
-2. Provide your **Participant Name** and **Participant E-mail** for contact purposes.
-3. Share any **Medical Info**, **Medical Conditions**, **Medications**, and **Equipment Used** for the organizers to be aware of any potential risks.
-4. Specify the **Event Date**, **Start Time**, and **End Time** of the event.
-5. Enter the **Venue** where the event is taking place.
-6. Provide the **Address** of the venue for easy navigation.
-7. If applicable, provide the **Emergency Contact Name**, **Emergency Contact Phone**, and **Emergency Contact Relationship** for emergency situations.
-8. In the **Waiver** section, make sure to read and understand the terms and conditions, event rules, and permission for data sharing.
-9. Select your response to each waiver question carefully, making sure to agree or disagree according to your comfort level.
+1. Enter the **Event Name**, **Event Date**, **Start Time**, and **End Time** of the event you are participating in.
+2. Provide your **Participant Name**, **Participant Email**, and **Participant Phone Number** so organizers can reach you.
+3. If relevant, share any **Medical Conditions**, **Medications**, or **Equipment Used** so organizers can keep you safe.
+4. Enter the **Venue** and, if you know it, the **Venue Address**.
+5. Provide your **Emergency Contact Name**, **Emergency Contact Phone**, and **Emergency Contact Relationship**, and grant permission for organizers to contact that person in an emergency.
+6. Read the waiver and event rules, then answer each consent and acknowledgement question truthfully.
+7. Submit the form before the event date so organizers have time to review your information.
 
 ## Field-by-Field Explanation
-- **Event Details**: Enter the event title, date, and time you are participating in.
-  * Required: false
+- **Event Name**: Enter the name of the event you are participating in.
+  * Required: true
   * Type: text
-  * Explanation: This field is where you enter the event details to help the organizers know which event you are participating in.
-- **Participant Name**: Enter your full name as you would like to be referred to during the event.
-  * Required: false
+  * Explanation: This lets organizers match your waiver to the correct event.
+- **Participant Name**: Enter your full legal name as it appears on your identification.
+  * Required: true
   * Type: text
-  * Explanation: This field is for the participant to enter their name, which will be used for address and communication purposes.
-- **Participant E-mail**: Enter your contact email address for easy communication with the event organizers.
-  * Required: false
+  * Explanation: Used to identify you on the waiver and contact you about the event.
+- **Participant Email**: Enter your email address so organizers can send you event updates.
+  * Required: true
   * Type: email
-  * Explanation: This field is for the participant to enter their email address for contact and follow-up purposes.
-- **Medical Info**: Enter any medical information or conditions that the organizers need to know for your safety.
+  * Explanation: Used for event communication and to keep a record of your submission.
+- **Participant Phone Number**: Enter a phone number where organizers can reach you on the day of the event.
+  * Required: true
+  * Type: text
+  * Explanation: A direct line to reach you at short notice on the day of the event.
+- **Medical Conditions**: Optional. List any health conditions organizers should know about to keep you safe.
   * Required: false
   * Type: text
-  * Explanation: This field is for the participant to report any medical information or conditions that may affect their event participation.
-- **Medical Conditions**: List any ongoing or chronic medical conditions that may be relevant to event participation.
+  * Explanation: This information helps organizers and first-aid staff respond appropriately.
+- **Medications**: Optional. List any medications you are currently taking that could affect your participation.
   * Required: false
   * Type: text
-  * Explanation: This field is for the participant to report any ongoing or chronic medical conditions that may impact their participation in the event.
-- **Medications**: List any medications you are currently taking that may be relevant to event participation.
+  * Explanation: This information helps organizers and first-aid staff understand your needs.
+- **Equipment Used**: Optional. List any assistive devices or personal equipment you will bring to the event.
   * Required: false
   * Type: text
-  * Explanation: This field is for the participant to report any medications they are currently taking that may impact their participation in the event.
-- **Equipment Used**: List any equipment or assistive devices you may be using for your participation in the event.
-  * Required: false
-  * Type: text
-  * Explanation: This field is for the participant to report any equipment or assistive devices they may be using for event participation.
-- **Event Date**: Enter the date of the event you are participating in.
-  * Required: false
+  * Explanation: Helps organizers plan for the equipment you will bring.
+- **Event Date**: Enter the date the event takes place.
+  * Required: true
   * Type: date
-  * Explanation: This field is for the participant to enter the date of the event, which will help the organizers schedule and prepare accordingly.
-- **Start Time**: Enter the start time of the event.
+  * Explanation: Confirms which day you are registering to attend.
+- **Start Time**: Enter the time the event is scheduled to begin.
+  * Required: true
+  * Type: time
+  * Explanation: Confirms when you expect the event to start.
+- **End Time**: Optional. Enter the time the event is scheduled to end, if you know it.
   * Required: false
   * Type: time
-  * Explanation: This field is for the participant to enter the start time of the event to ensure they are on time.
-- **End Time**: Enter the end time of the event.
-  * Required: false
-  * Type: time
-  * Explanation: This field is for the participant to enter the end time of the event for planning purposes.
-- **Venue**: Enter the venue where the event is taking place.
+  * Explanation: Gives organizers a sense of your expected participation window.
+- **Venue**: Enter the name of the venue where the event is held.
+  * Required: true
+  * Type: text
+  * Explanation: Confirms which venue your waiver applies to.
+- **Venue Address**: Optional. Enter the full address of the venue so organizers can confirm your arrival.
   * Required: false
   * Type: text
-  * Explanation: This field is for the participant to enter the venue's name and address for easy navigation.
-- **Address**: Enter the venue's address for easier navigation.
-  * Required: false
+  * Explanation: Useful if the event has multiple locations or sites.
+- **Emergency Contact Name**: Enter the full name of the person organizers should contact in an emergency.
+  * Required: true
   * Type: text
-  * Explanation: This field is for the participant to enter the venue's address to help them navigate to the event location.
-- **Emergency Contact Name**: Enter the name of your emergency contact person.
-  * Required: false
+  * Explanation: Organizers will try this person if you are involved in an emergency at the event.
+- **Emergency Contact Phone**: Enter the phone number of your emergency contact, including the area code.
+  * Required: true
   * Type: text
-  * Explanation: This field is for the participant to enter the name of their emergency contact, who will be contacted in case of an emergency.
-- **Emergency Contact Phone**: Enter the phone number of your emergency contact person.
-  * Required: false
+  * Explanation: The number organizers will use to reach your emergency contact.
+- **Emergency Contact Relationship**: Enter how this person is related to you, such as spouse, parent, or friend.
+  * Required: true
   * Type: text
-  * Explanation: This field is for the participant to enter the phone number of their emergency contact, who will be contacted in case of an emergency.
-- **Emergency Contact Relationship**: Describe your relationship with the emergency contact person.
-  * Required: false
-  * Type: text
-  * Explanation: This field is for the participant to describe their relationship with the emergency contact, e.g., spouse, parent, etc.
-- **Emergency Contact Permission**: Grant permission for the event organizers to contact your emergency contact in case of an emergency.
-  * Required: false
-  * Type: text
-  * Explanation: This field is for the participant to grant permission for the event organizers to contact their emergency contact in case of an emergency.
-- **Emergency Contact Info**: Enter any additional information about your emergency contact.
-  * Required: false
-  * Type: text
-  * Explanation: This field is for the participant to enter any additional information about their emergency contact, such as their phone number or address.
-- **Waiver**: Read and understand the waiver terms and conditions.
-  * Required: false
-  * Type: text
-  * Explanation: This field is where the participant reads and understands the waiver terms and conditions, event rules, and permission for data sharing.
-  * Options: 
-    + I have read and understand the waiver
-    + I have not read and understand the waiver
-- **Waiver 1**: Agree or disagree to the waiver terms and conditions.
-  * Required: false
+  * Explanation: Helps organizers judge how to communicate with your contact in a crisis.
+- **Emergency Contact Permission**: Do you give organizers permission to contact this person if you are involved in an emergency?
+  * Required: true
   * Type: select_one
-  * Explanation: This field is for the participant to select whether they have read and understand the waiver terms and conditions.
-- **Waiver 2**: Agree or disagree to data sharing for event administration.
-  * Required: false
+  * Options: Yes, No
+  * Explanation: Organizers will only contact your emergency contact if you grant permission.
+- **Waiver Acknowledgment**: Select Yes if you have read and understand the liability waiver shown to you by the organizers.
+  * Required: true
   * Type: select_one
-  * Explanation: This field is for the participant to select whether they grant permission for their personal data to be shared for event administration.
-- **Waiver 3**: Agree or disagree to sharing contact information with other participants.
-  * Required: false
+  * Options: Yes, No
+  * Explanation: Records that you have reviewed the waiver before participating.
+- **Data Administration Consent**: Select Yes if you consent to organizers using your personal data to administer the event.
+  * Required: true
   * Type: select_one
-  * Explanation: This field is for the participant to select whether they grant permission for their contact information to be shared with other participants.
-- **Waiver 4**: Agree or disagree to the event terms and conditions.
-  * Required: false
+  * Options: Yes, No
+  * Explanation: This covers using your details to organize, communicate about, and record the event.
+- **Contact Sharing Consent**: Select Yes if you allow organizers to share your contact information with other participants.
+  * Required: true
   * Type: select_one
-  * Explanation: This field is for the participant to select whether they have read and understand the event rules.
-- **Waiver 5**: Agree or disagree to the event rules.
-  * Required: false
+  * Options: Yes, No
+  * Explanation: This is a separate choice from event administration — you can decline and still participate.
+- **Event Rules Acknowledgment**: Select Yes if you have read and understand the event rules.
+  * Required: true
   * Type: select_one
-  * Explanation: This field is for the participant to select whether they have read and understand the event rules.
+  * Options: Yes, No
+  * Explanation: Confirms you agree to follow the rules of the event.
+
+## Before Publishing
+- Have the waiver wording reviewed by a lawyer before you rely on it. A participation waiver's enforceability varies by jurisdiction and situation; this form only records the participant's acknowledgement and does not by itself guarantee liability is waived.
+- Keep the medical, medication, and emergency-contact answers confidential and limit access to event organizers and first-aid staff. Do not share this information with other participants.
+- If your event allows minors, add a parent or guardian signature field before publishing — a minor's own acknowledgement may not be legally binding.
+- Make sure the Contact Sharing Consent question matches the privacy practice you actually operate. If you do not share contact information with other participants, remove that field.
+- This form is not an emergency-services request. On-site medical emergencies still require calling local emergency services.
 
 ## Tips
-- Make sure to fill out this form accurately and honestly to ensure your safety and the event's success.
-- Review each waiver carefully before making your selection.
-- If you have any questions or concerns, reach out to the event organizers for assistance.
+- Fill out the form before the event so organizers have time to review your health and emergency-contact information.
+- Be honest about medical conditions and medications — organizers use this information to keep you safe.
+- Ask a member of the organizing team if anything in the waiver is unclear before you agree to it.

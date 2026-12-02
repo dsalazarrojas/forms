@@ -12,180 +12,100 @@
 inputSchema:
   type: object
   properties:
-    title: lead_generation_on_boarding_form
+    title: Lead Generation Onboarding
     pages:
     - id: 1
-      name: lead_generation_on_boarding_form_page_1
-      label: lead_generation_on_boarding_form_page_1_label
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name so we know who to follow up with.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: lead_generation_on_boarding_form_page_2
-      label: lead_generation_on_boarding_form_page_2_label
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: We will use this email for all follow-up about your inquiry.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: lead_generation_on_boarding_form_page_4
-      label: lead_generation_on_boarding_form_page_4_label
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional phone number in case we need to reach you quickly about your event.
       type: text
       options: []
       required: false
     - id: 4
-      name: lead_generation_on_boarding_form_page_4
-      label: lead_generation_on_boarding_form_page_4_label
-      hint: null
+      name: organization_name
+      label: Company or Organization
+      hint: Your company or organization name, if this inquiry is for a business event.
       type: text
       options: []
       required: false
     - id: 5
-      name: lead_generation_on_boarding_form_page_5
-      label: lead_generation_on_boarding_form_page_5_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: inquiry_type
+      label: What Can We Help You With?
+      hint: Choose the option that best describes what you are planning.
+      type: select_one
+      options:
+      - Wedding or special event
+      - Corporate event
+      - Group dining reservation
+      - Meeting or conference
+      - Private party
+      - Other
+      required: true
     - id: 6
-      name: lead_generation_on_boarding_form_page_6
-      label: lead_generation_on_boarding_form_page_6_label
-      hint: null
-      type: text
+      name: event_date
+      label: Preferred Event Date
+      hint: The date you have in mind for your event, if you know it yet.
+      type: date
       options: []
       required: false
     - id: 7
-      name: lead_generation_on_boarding_form_page_7
-      label: lead_generation_on_boarding_form_page_7_label
-      hint: null
-      type: text
+      name: guest_count
+      label: Estimated Number of Guests
+      hint: About how many people do you expect? Enter a number.
+      type: number
       options: []
       required: false
     - id: 8
-      name: lead_generation_on_boarding_form_page_8
-      label: lead_generation_on_boarding_form_page_8_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How would you like us to reach out to you about this inquiry?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Text message
+      required: true
     - id: 9
-      name: lead_generation_on_boarding_form_page_9
-      label: lead_generation_on_boarding_form_page_9_label
-      hint: null
-      type: text
-      options: []
+      name: how_did_you_hear
+      label: How Did You Hear About Us?
+      hint: Helps us understand what brings new customers to us.
+      type: select_one
+      options:
+      - Search engine
+      - Social media
+      - Word of mouth
+      - Online review
+      - Advertisement
+      - Existing customer
+      - Other
       required: false
     - id: 10
-      name: lead_generation_on_boarding_form_page_10
-      label: lead_generation_on_boarding_form_page_10_label
-      hint: null
+      name: inquiry_details
+      label: Tell Us More
+      hint: Briefly describe what you are planning so we can prepare a helpful response.
       type: text
       options: []
       required: false
     - id: 11
-      name: lead_generation_on_boarding_form_page_11
-      label: lead_generation_on_boarding_form_page_11_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: lead_generation_on_boarding_form_page_12
-      label: lead_generation_on_boarding_form_page_12_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: lead_generation_on_boarding_form_page_13
-      label: lead_generation_on_boarding_form_page_13_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: lead_generation_on_boarding_form_page_14
-      label: lead_generation_on_boarding_form_page_14_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: lead_generation_on_boarding_form_page_15
-      label: lead_generation_on_boarding_form_page_15_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: lead_generation_on_boarding_form_page_16
-      label: lead_generation_on_boarding_form_page_16_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: lead_generation_on_boarding_form_page_17
-      label: lead_generation_on_boarding_form_page_17_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: lead_generation_on_boarding_form_page_18
-      label: lead_generation_on_boarding_form_page_18_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: lead_generation_on_boarding_form_page_19
-      label: lead_generation_on_boarding_form_page_19_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: lead_generation_on_boarding_form_page_20
-      label: lead_generation_on_boarding_form_page_20_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: lead_generation_on_boarding_form_page_21
-      label: lead_generation_on_boarding_form_page_21_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: lead_generation_on_boarding_form_page_22
-      label: lead_generation_on_boarding_form_page_22_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: lead_generation_on_boarding_form_page_23
-      label: lead_generation_on_boarding_form_page_23_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: lead_generation_on_boarding_form_page_24
-      label: lead_generation_on_boarding_form_page_24_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: lead_generation_on_boarding_form_page_25
-      label: lead_generation_on_boarding_form_page_25_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: contact_consent
+      label: Contact Permission
+      hint: Confirm that we may contact you about this inquiry and send occasional updates or offers.
+      type: select_one
+      options:
+      - 'Yes, I give permission'
+      - 'No'
+      required: true

@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: invoice_search_form
+    title: Invoice Search Form
     pages:
     - id: 1
-      name: invoice_search
-      label: Search
-      hint: null
+      name: keyword_search
+      label: Keyword Search
+      hint: Enter any word or phrase from the invoice — leave blank to search by other filters
       type: text
       options: []
       required: false
     - id: 2
-      name: date
-      label: date
-      hint: null
+      name: search_date
+      label: Invoice Date
+      hint: Exact invoice date if you know it
       type: date
       options: []
       required: false
     - id: 3
       name: invoice_number
       label: Invoice Number
-      hint: null
+      hint: Full or partial invoice number, e.g., INV-2048
       type: text
       options: []
       required: false
     - id: 4
       name: client_name
       label: Client Name
-      hint: null
+      hint: Business or person billed on the invoice
       type: text
       options: []
       required: false
     - id: 5
       name: start_date
       label: Start Date
-      hint: null
+      hint: Beginning of the date range to search
       type: date
       options: []
       required: false
     - id: 6
       name: end_date
       label: End Date
-      hint: null
+      hint: End of the date range to search
       type: date
       options: []
       required: false
     - id: 7
       name: client_phone
       label: Client Phone
-      hint: null
+      hint: Phone number on file for the client
       type: text
       options: []
       required: false
     - id: 8
       name: client_email
       label: Client Email
-      hint: null
+      hint: Email address on file for the client
       type: email
       options: []
       required: false

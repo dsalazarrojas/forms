@@ -1,71 +1,33 @@
-# win_your_dream_week_contest_entry - Help Guide
+# Win Your Dream Week Contest Entry Form - Help Guide
 
 ## Purpose
-This form is designed to collect entry information for the "Win Your Dream Week" contest. It's meant to be filled out by individuals who wish to participate in the contest, and it will help the contest organizers to get to know their contestants better.
+
+This is the official entry form for the Win Your Dream Week contest, completed by individuals who want to compete for the grand-prize trip week. It collects your legal identity and contact details so winners can be verified and notified, your place and date of birth to confirm you meet the eligibility rules, and a short entry statement describing the dream week you'd win. Only complete entries with accepted rules are considered.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the main page with your general information.
-2. Select your country and state of residence.
-3. Choose your zip code.
-4. Enter your phone number.
-5. Add a message (if you have any comments or questions).
-6. Confirm your email address.
-7. Confirm your phone number.
-8. Choose whether you consent to participate in the contest.
-9. Confirm your consent.
-10. Upload a file (if required).
-11. Confirm the file you've uploaded.
-12. Confirm the file size.
-13. Confirm the file type.
-14. Confirm the file you've uploaded.
-15. Confirm the uploaded file name.
-16. Confirm the uploaded file type.
+1. Enter your Full Legal Name, Email Address, and optional Phone Number.
+2. Enter your residential address: street, city, state or province, postal code, and country.
+3. Enter your Date of Birth — it is used solely to verify the age requirement.
+4. Write Your Entry Statement (200 words or fewer) and add an optional photo or video link.
+5. Accept the Official Rules to make your entry valid, choose your marketing preference, and submit once per person as the rules allow.
 
 ## Field-by-Field Explanation
 
-* **Title** (`title`): Enter the title of the form.
-* **Main Page** (`main_page`): Enter your main page information (no specific guidance given, so leave as is).
-* **Address** (`address`): Enter your address, including street number and building name.
-* **Country** (`country`): Select your country of residence.
-*   *This field is intended to ask about your nationality or place of origin.*
-* **State** (`state`): Select your state of residence.
-*   *This field is intended to ask about the state or region you live in.*
-* **Zip** (`zip`): Enter your zip code.
-* **Phone** (`phone`): Enter your phone number.
-*   *This field is intended to ask for your contact information.*
-* **Message** (`message`): Add any comments or questions you have.
-*   *This field is intended to ask for any extra information you'd like to share.*
-* **Confirm Email** (`confirm_email`): Confirm your email address.
-* **Confirm Phone** (`confirm_phone`): Confirm your phone number.
-*   *These fields are intended to double-check your contact information.*
-* **Consent** (`consent`): Choose whether you consent to participate in the contest.
-*   *This field is intended to confirm you agree to participate in the contest.*
-*   *This field is likely intended to ask if you're 18 or older.*
-* **Confirm Consent** (`confirm_consent`): Confirm your consent to participate.
-*   *This field is intended to reconfirm your agreement to participate in the contest.*
-* **Upload File** (`upload_file`): Upload a file if required.
-*   *This field is intended to ask you to upload a file if necessary.*
-* **Uploaded File** (`uploaded_file`): Confirm the file you've uploaded.
-*   *This field is intended to double-check the file you've uploaded.*
-* **File Size** (`file_size`): Confirm the file size.
-*   *This field is intended to ask you to confirm the size of the uploaded file.*
-* **File Type** (`file_type`): Confirm the type of the uploaded file.
-*   *This field is intended to ask you to confirm the type of the uploaded file.*
-* **Confirm Upload** (`confirm_upload`): Confirm the upload.
-*   *This field is intended to reconfirm the upload.*
-* **Confirm File Size** (`confirm_file_size`): Confirm the file size.
-*   *This field is intended to reconfirm the file size.*
-* **Confirm File Type** (`confirm_file_type`): Confirm the file type.
-*   *This field is intended to reconfirm the file type.*
-* **Confirm Uploaded File** (`confirm_uploaded_file`): Confirm the uploaded file.
-*   *This field is intended to reconfirm the uploaded file.*
-* **Confirm Upload File** (`confirm_upload_file`): Confirm the upload file.
-*   *This field is intended to reconfirm the upload file.*
-* **Confirm Uploaded** (`confirm_uploaded`): Confirm the upload.
-*   *This field is intended to reconfirm the upload.*
-* **Confirm Uploaded File Name** (`confirm_uploaded_file_name`): Confirm the name of the uploaded file.
-*   *This field is intended to reconfirm the name of the uploaded file.*
-* **Confirm Uploaded File Type** (`confirm_uploaded_file_type`): Confirm the type of the uploaded file.
-*   *This field is intended to reconfirm the type of the uploaded file.*
+* **Full Legal Name** (required): Matches prize-claim verification documents; nicknames can void a claim.
+* **Email Address** (required): Where your confirmation and any winner notice will be sent.
+* **Phone Number** (optional): Backup contact if email fails during notification.
+* **Street Address / City / State or Province / ZIP or Postal Code / Country of Residence** (all required): Confirms residency and lets us check eligibility exclusions and deliver prizes.
+* **Date of Birth** (required): Age verification only, handled per our privacy policy.
+* **Your Entry Statement** (required): The heart of your entry — what your dream week is and why.
+* **Entry Photo or Video Link** (optional): A link supporting your entry; must meet format rules in the official rules.
+* **Official Rules Acceptance** (required): Entries without acceptance are disqualified.
+* **Marketing Emails** (optional): Opt-in to news and offers; declining never affects judging.
+
+## Before Publishing
+
+- Publish and link the full official rules before this form goes live; entries cannot validly "accept" rules that don't exist yet.
+- Contest and sweepstakes law differs by jurisdiction (eligibility ages, excluded regions, skill-vs-chance requirements, no-purchase-necessary language). Have counsel review both the rules and this form for your target regions before launch — this form does not itself establish legal compliance.
+- Keep date-of-birth data restricted to eligibility checks and purge it on the retention schedule in your privacy notice.
+- State how many entries per person are allowed and enforce it at intake, not after judging.
+- No payment is collected on this form; if the contest ever charges entry fees in jurisdictions where that's unlawful, stop and get advice first.

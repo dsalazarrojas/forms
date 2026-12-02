@@ -1,180 +1,143 @@
 inputSchema:
   type: object
   properties:
-    title: sales_agreement
+    title: Sales Agreement Form
     pages:
     - id: 1
-      name: sales_agreement_page_1
-      label: sales_agreement_page_1
-      hint: null
-      type: text
+      name: agreement_header
+      label: Agreement Overview
+      hint: Review these details before completing the agreement.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: contact_info_business_partner
-      label: contact_info_business_partner
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: purchase_details
-      label: purchase_details
-      hint: null
+      label: Product or Service Description
+      hint: Describe what is being sold, including quantity and key specifications.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: purchase_amount
+      label: Total Purchase Amount (USD)
+      hint: Agreed price before or including taxes and fees, as applicable.
+      type: number
+      options: []
+      required: true
+    - id: 4
+      name: sales_terms
+      label: Sale Terms and Conditions
+      hint: Key terms such as delivery, warranty, or acceptance criteria.
       type: text
       options: []
       required: false
     - id: 5
-      name: purchase_amount
-      label: purchase_amount
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: payment_terms
+      label: Payment Terms
+      hint: Method, schedule, and due dates for payment.
+      type: select_one
+      options:
+      - Net 30
+      - Net 15
+      - Due on Delivery
+      - Installments
+      - Other
+      required: true
     - id: 6
-      name: sales_terms
-      label: sales_terms
-      hint: null
+      name: payment_terms_detail
+      label: Payment Details
+      hint: Additional payment instructions if needed.
       type: text
       options: []
       required: false
     - id: 7
-      name: payment_terms
-      label: payment_terms
-      hint: null
+      name: customer_name
+      label: Customer Full Name
+      hint: Name of the customer or authorized buyer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: sales_agreement_page_2
-      label: sales_agreement_page_2
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Email for agreement correspondence.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 9
-      name: sales_rep
-      label: sales_rep
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Daytime phone number.
       type: text
       options: []
       required: false
     - id: 10
-      name: customer_name
-      label: customer_name
-      hint: null
+      name: customer_address
+      label: Customer Address
+      hint: Billing or delivery address.
       type: text
       options: []
       required: false
     - id: 11
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: customer_phone
-      label: customer_phone
-      hint: null
+      name: business_partner
+      label: Seller or Business Name
+      hint: Name of the seller or company fulfilling the sale.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 12
+      name: business_email
+      label: Seller Email
+      hint: Seller contact email.
+      type: email
+      options: []
+      required: true
     - id: 13
-      name: customer_address
-      label: customer_address
-      hint: null
+      name: business_phone
+      label: Seller Phone
+      hint: Seller phone number.
       type: text
       options: []
       required: false
     - id: 14
-      name: business_partner
-      label: business_partner
-      hint: null
+      name: business_address
+      label: Seller Address
+      hint: Seller business address.
       type: text
       options: []
       required: false
     - id: 15
-      name: business_email
-      label: business_email
-      hint: null
-      type: email
+      name: sales_rep
+      label: Sales Representative Name
+      hint: Representative handling this agreement.
+      type: text
       options: []
       required: false
     - id: 16
-      name: business_phone
-      label: business_phone
-      hint: null
-      type: text
+      name: signature_block
+      label: Signatures
+      hint: Both parties type their full names below to acknowledge the agreement.
+      type: note
       options: []
       required: false
     - id: 17
-      name: business_address
-      label: business_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: signature_date
-      label: signature_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
       name: sales_rep_signature
-      label: sales_rep_signature
-      hint: null
+      label: Seller Signature
+      hint: Type the seller's full legal name as signature.
       type: text
       options: []
-      required: false
-    - id: 20
+      required: true
+    - id: 18
       name: customer_signature
-      label: customer_signature
-      hint: null
+      label: Customer Signature
+      hint: Type the customer's full legal name as signature.
       type: text
       options: []
-      required: false
-    - id: 21
-      name: sales_rep_signature_date
-      label: sales_rep_signature_date
-      hint: null
+      required: true
+    - id: 19
+      name: signature_date
+      label: Agreement Date
+      hint: Date both parties acknowledge the agreement.
       type: date
       options: []
-      required: false
-    - id: 22
-      name: customer_signature_date
-      label: customer_signature_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: payment_terms_1
-      label: payment_terms_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: payment_terms_2
-      label: payment_terms_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: signature_block
-      label: signature_block
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

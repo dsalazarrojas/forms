@@ -1,159 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: editable_monthly_calendar
+    title: Monthly Calendar Event Form
     pages:
     - id: 1
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: description
-      label: Description
-      hint: null
+      name: event_title
+      label: Event Title
+      hint: Enter a short name for the event, such as "Team stand-up".
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: event_type
+      label: Event Type
+      hint: Choose the kind of event you are adding to the calendar.
+      type: select_one
+      options:
+      - Meeting
+      - Appointment
+      - Deadline
+      - Social event
+      - Training
+      - Other
+      required: true
     - id: 3
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: event_description
+      label: Description
+      hint: Add a short description of what the event is about.
+      type: text
       options: []
       required: false
     - id: 4
-      name: time
-      label: Time
-      hint: null
+      name: event_date
+      label: Date
+      hint: Enter the date of the event.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: start_time
+      label: Start Time
+      hint: Enter the time the event starts.
+      type: time
+      options: []
+      required: true
+    - id: 6
+      name: end_time
+      label: End Time
+      hint: Enter the time the event ends.
       type: time
       options: []
       required: false
-    - id: 5
-      name: location
-      label: Location
-      hint: null
+    - id: 7
+      name: all_day
+      label: All Day Event
+      hint: Choose whether the event lasts the whole day.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 6
-      name: attendees
-      label: Attendees
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: all_day_event
-      label: All Day Event
-      hint: null
+      required: true
+    - id: 8
+      name: location
+      label: Location
+      hint: Enter where the event takes place, such as a room, address, or online link.
       type: text
       options: []
       required: false
-    - id: 8
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 9
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
+      name: attendees
+      label: Attendees
+      hint: List the people invited or required to attend.
+      type: text
       options: []
       required: false
     - id: 10
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: repeats
+      label: Repeats
+      hint: Choose how often the event repeats, if it is recurring.
+      type: select_one
+      options:
+      - Does not repeat
+      - Daily
+      - Weekly
+      - Monthly
+      - Custom
+      required: true
     - id: 11
-      name: event_start_time
-      label: Start Time
-      hint: null
-      type: time
+      name: repeat_until
+      label: Repeat Until
+      hint: Enter the last date the event should repeat, if it is recurring.
+      type: date
       options: []
       required: false
     - id: 12
-      name: repeat
-      label: Repeat
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: repeat_until
-      label: Repeat Until
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: start_time
-      label: Start
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: end_time
-      label: End
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: repeat_time
-      label: Repeat Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: repeat_frequency
-      label: Repeat Frequency
-      hint: null
+      name: reminders
+      label: Reminder
+      hint: Choose how far in advance you would like a reminder.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - No reminder
+      - At time of event
+      - 15 minutes before
+      - 1 hour before
+      - 1 day before
       required: false
-    - id: 18
+    - id: 13
       name: notes
       label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: repeat_by
-      label: Repeat By
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
+      hint: Add any other details about the event.
+      type: text
       options: []
       required: false

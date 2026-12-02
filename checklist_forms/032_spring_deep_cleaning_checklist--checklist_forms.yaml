@@ -1,150 +1,126 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: spring_deep_cleaning_checklist
+    title: Spring Deep Cleaning Checklist
     pages:
     - id: 1
-      name: season
-      label: Season
-      hint: null
+      name: cleaner_name
+      label: Cleaned By
+      hint: The person who performed or coordinated this deep clean.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: location
-      label: location
-      hint: null
+      name: property_or_area
+      label: Property Or Area Cleaned
+      hint: What was cleaned, e.g. whole house, Apartment 3B, studio office.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: task_list
-      label: Task List
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: seasonal_notes
-      label: Seasonal Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: completed_tasks
-      label: Completed Tasks
-      hint: null
-      type: select_multiple
-      options:
-      - Cleaning the floors
-      - Dusting the furniture
-      - Polishing the mirrors
-      required: false
-    - id: 7
-      name: seasonal_refresh_date
-      label: Refresh Date (YYYY-MM-LL)
-      hint: null
+      name: clean_date
+      label: Cleaning Date
+      hint: When the deep clean took place.
       type: date
       options: []
+      required: true
+    - id: 4
+      name: rooms_covered
+      label: Rooms Covered
+      hint: Check every area included in this session.
+      type: select_multiple
+      options:
+      - Kitchen
+      - Living room
+      - Bedrooms
+      - Bathrooms
+      - Hallways and stairs
+      - Garage or basement
+      - Outdoor areas
+      required: false
+    - id: 5
+      name: kitchen_tasks
+      label: Kitchen Tasks Completed
+      hint: Check the kitchen jobs you finished.
+      type: select_multiple
+      options:
+      - Degreased stove and hood
+      - Cleaned oven and microwave
+      - Cleaned fridge seals and coils
+      - Wiped cabinet interiors
+      - Descaled kettle and coffee machine
+      - Sanitized sink and drains
+      required: false
+    - id: 6
+      name: bathroom_tasks
+      label: Bathroom Tasks Completed
+      hint: Check the bathroom jobs you finished.
+      type: select_multiple
+      options:
+      - Descaled shower head and taps
+      - Scrubbed grout and tile
+      - Cleaned shower glass or washed curtain
+      - Cleaned extractor fan cover
+      - Descaled toilet and cistern
+      required: false
+    - id: 7
+      name: general_tasks
+      label: Whole-Home Tasks Completed
+      hint: Check the general jobs you finished.
+      type: select_multiple
+      options:
+      - Washed windows and tracks
+      - Dusted skirting boards and vents
+      - Shampooed carpets or rugs
+      - Washed walls and doors
+      - Decluttered closets
+      - Cleaned under and behind furniture
+      - Laundered curtains and bedding
       required: false
     - id: 8
-      name: spring_cleaning_frequency
-      label: Select a cleaning frequency
-      hint: null
-      type: select_one
+      name: supplies_needed
+      label: Supplies To Restock
+      hint: Check anything that ran low or ran out during the clean.
+      type: select_multiple
       options:
-      - Spring
-      - Every 3 months
-      - Quarterly
-      - Bi-Annual
-      - Annual
+      - All-purpose cleaner
+      - Glass cleaner
+      - Descaler
+      - Microfiber cloths
+      - Mop head or bucket refills
+      - Vacuum bags or filters
+      - Gloves
+      - Nothing needed
       required: false
     - id: 9
-      name: seasonal_cleaning_frequency
-      label: Seasonal Cleaning Frequency
-      hint: null
+      name: issues_found
+      label: Issues Found While Cleaning
+      hint: Problems spotted such as mold spots, leaks, cracked tiles, or pest signs.
       type: text
       options: []
       required: false
     - id: 10
-      name: seasonal_frequency_notes
-      label: Seasonal Frequency Notes
-      hint: null
-      type: note
-      options: []
+      name: frequency
+      label: Planned Frequency
+      hint: How often this deep clean is planned to repeat.
+      type: select_one
+      options:
+      - Every 3 months
+      - Twice a year
+      - Annually
+      - One-time only
       required: false
     - id: 11
-      name: spring_cleaning_frequency_notes
-      label: Spring Cleaning Frequency Notes
-      hint: null
-      type: text
+      name: next_clean_date
+      label: Next Deep Clean Date
+      hint: The date already booked for the next session, if any.
+      type: date
       options: []
       required: false
     - id: 12
-      name: seasonal_refresh_frequency
-      label: Refresh Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: seasonal_frequency
-      label: Seasonal Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: feedback
-      label: Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: seasonal_cleaning_frequency_notes
-      label: Seasonal Cleaning Frequency Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: seasonal_refresh_notes
-      label: Refresh Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: seasonal_frequency_refresh_notes
-      label: Seasonal Frequency Refresh Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: seasonal_frequency_2
-      label: Seasonal Frequency 2
-      hint: null
+      name: notes
+      label: Notes
+      hint: Anything worth remembering for next time, e.g. products that worked well.
       type: text
       options: []
       required: false

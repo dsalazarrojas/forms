@@ -1,64 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: online_ceremony_registration_form
+    title: Virtual Ceremony Attendance Registration Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your given name as it should appear on the attendee list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name so hosts can find and greet you quickly at check-in.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Your ceremony link and reminders are delivered here, so use an inbox you check regularly.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional — used only if organizers must reach you quickly about a ceremony-day schedule change.
       type: text
       options: []
       required: false
     - id: 5
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Needed only when the host verifies attendees against records such as a school registry; otherwise leave blank.
       type: date
       options: []
       required: false
     - id: 6
       name: time_of_ceremony
-      label: Time of Ceremony
-      hint: null
+      label: Preferred Ceremony Time
+      hint: Enter the start time of your session exactly as shown in your invitation, including its time zone.
       type: time
       options: []
       required: true
     - id: 7
       name: ceremony_type
       label: Ceremony Type
-      hint: null
+      hint: Choose which ceremony you are attending so we can send you the correct stream link.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Graduation
+      - Award Presentation
+      - Wedding
+      - Memorial Service
+      - Religious Service
       required: true
     - id: 8
       name: notes
-      label: Notes
-      hint: null
+      label: Notes for Organizers
+      hint: Accessibility needs, captioning requests, or how many people will watch with you on one screen.
       type: note
       options: []
       required: false

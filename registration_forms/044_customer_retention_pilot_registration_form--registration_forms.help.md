@@ -1,66 +1,37 @@
-# customer_retention_pilot_registration_form - Help Guide
+# Customer Retention Pilot Registration Form - Help Guide
+
 ## Purpose
-The customer retention pilot registration form is used to gather information about potential participants in the customer retention pilot program. The form is designed to collect personal and professional details about the individual, which will be used to create a customized retention strategy.
+This form is for customers who want to take part in a customer retention pilot program. It is filled out by a contact at the participating company, who provides their contact details, company and role, and the retention areas they want to work on. The pilot program team uses this information to select participants and tailor the program to each company's goals.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your First Name in the "First Name" field.
-2. Enter your Last Name in the "Last Name" field.
-3. Provide your Email Address in the "Email Address" field.
-4. Enter your Company Name in the "Company Name" field.
-5. Enter your Job Title in the "Job Title" field.
-6. Describe your Job Function in the "Job Function" field.
-7. Enter your Department in the "Job Department" field.
-8. Select your Team from the options provided.
-9. Enter your Role in the "Role" field.
-10. Enter the Location in the "Location" field.
-11. Select the Timezone you are in.
-12. Choose your language and native language if necessary.
-13. Enter your Phone Number in the "Phone Number" field.
-14. Select your Job Status from the options provided.
-15. Add any additional comments or details about your Job Status in the "Job Status Note" field.
-16. Add any notes about your Job Title in the "Job Title Note" field.
-17. Add any notes about your Company in the "Company Note" field.
-18. Add any notes about your Team in the "Team Note" field.
-19. Add any notes about your Location in the "Location Note" field.
-20. Add any notes about your Role in the "Role Note" field.
+- Fill out the required fields first: your name, email, and company.
+- Select the retention goals that match your team's situation so the pilot can be set up for your needs.
+- Leave optional details like timezone or participant count blank if you are not sure; you can finalize them later.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, text, required): Enter your first name.
-* **Last Name** (`last_name`, text, required): Enter your last name.
-* **Email Address** (`email_address`, email, required): Enter your email address that we can use to contact you.
-* **Company** (`company`, text, required): Enter the name of the company you work for.
-* **Job Title** (`job_title`, text, required): Enter your job title.
-* **Job Function** (`job_function`, text, required): Describe your job function or role.
-* **Company Name** (`company_name`, text, required): Enter the name of the company you work for.
-* **Job Department** (`job_department`, text, required): Enter your department in the company.
-* **Team** (`team`, text, required): Select your team from the options provided.
-* **Role** (`role`, text, required): Enter your role.
-* **Location** (`location`, text, required): Enter your location.
-* **Timezone** (`timezone`, time, required): Enter the timezone you are in.
-* **Language** (`language`, text, required): Enter your language.
-* **Native Language** (`native_language`, text, required): Enter your native language.
-* **Phone Number** (`phone_number`, text, required): Enter your phone number.
-* **Job Status** (`job_status`, select_one, required): Select your job status.
-* **Job Status Note** (`job_status_note`, note, required): Add any notes about your job status.
-* **Job Title Note** (`job_title_note`, note, required): Add any notes about your job title.
-* **Company Note** (`company_note`, note, required): Add any notes about your company.
-* **Team Note** (`team_note`, note, required): Add any notes about your team.
-* **Location Note** (`location_note`, note, required): Add any notes about your location.
-* **Role Note** (`role_note`, note, required): Add any notes about your role.
-* **Start Date** (`start_date`, date, required): Enter the start date of your employment.
-* **End Date** (`end_date`, date, required): Enter the end date of your employment.
-* **Job Status** (`job_status`, select_one, not required): Select your current job status.
-* **Job Status Note** (`job_status_note`, note, not required): Add any notes about your current job status.
-* **Job Title Note** (`job_title_note`, note, not required): Add any notes about your job title.
-* **Company Note** (`company_note`, note, not required): Add any notes about your company.
-* **Team Note** (`team_note`, note, not required): Add any notes about your team.
-* **Location Note** (`location_note`, note, not required): Add any notes about your location.
-* **Role Note** (`role_note`, note, not required): Add any notes about your role.
+- **First Name** (id: 1): Your first name. Required.
+- **Last Name** (id: 2): Your last name. Required.
+- **Email Address** (id: 3): Where the pilot program team will send you updates and next steps. Required.
+- **Phone Number** (id: 4): A phone number where we can reach you about the pilot. Optional.
+- **Company Name** (id: 5): The name of the company taking part in the pilot. Required.
+- **Job Title** (id: 6): Your role at the company, such as Account Manager or Growth Lead. Optional.
+- **Department** (id: 7): The department you work in, such as Sales, Success, or Marketing. Optional.
+- **Country or Region** (id: 8): Where your team operates, so we can match you with the right pilot group. Optional.
+- **Timezone** (id: 9): Your timezone, so we can schedule pilot sessions at a convenient time. Optional.
+- **Retention Goals** (id: 10): Select the retention areas your team wants to work on. Optional; select all that apply.
+- **Number of Customers in the Pilot** (id: 11): Approximate number of customers you would include in the pilot. Optional.
+- **Preferred Start Date** (id: 12): When you would like the pilot to begin, if you have a preference. Optional.
+- **Additional Notes** (id: 13): Anything else the pilot team should know about your situation or goals. Optional.
 
 ## Tips
-* Ensure that you have all necessary information before filling out this form.
-* Check the options for "Team" and "Job Status" fields to ensure you select the correct options.
-* Fill out the "Job Status Note", "Job Title Note", "Company Note", "Team Note", "Location Note", and "Role Note" fields only if necessary.
-* If you are unsure about any field, please contact us for clarification.
+- Give your work email and check it regularly, since pilot confirmations are sent there.
+- Be specific in the Retention Goals field so the team can set up the right activities for your team.
+- If you are not sure how many customers to include, give an approximate number or leave the field blank and discuss it later.
+- Share scheduling preferences (timezone and start date) so sessions can be planned at a time that works for your team.
+
+## Before publishing
+- Confirm and state the eligibility criteria for the pilot before publishing, such as account size or region, since the form collects company details that eligibility depends on.
+- Be clear on the form about the number of participants you can accept, whether the pilot is free or paid, and what participants can expect to receive.
+- If the pilot involves sharing customer churn or revenue data, add consent wording that covers that before collecting such information.
+- The form collects business contact details, so reference the applicable privacy policy and state how pilot data will be used and how long it is kept.
+- Make clear that registration does not guarantee a place in the pilot.

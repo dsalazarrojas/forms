@@ -1,57 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: e_commerce_partner_training_registration_form
+    title: E-commerce Partner Training Registration Form
     pages:
     - id: 1
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: The attendee's full name as it should appear on the attendance certificate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: company_name
       label: Company Name
-      hint: null
+      hint: Your registered business name in our partner program.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: partner_account_id
+      label: Partner Account ID (optional)
+      hint: Found under Account Settings in your partner dashboard. Skip if you are still onboarding.
+      type: text
       options: []
       required: false
     - id: 4
+      name: email
+      label: Email Address
+      hint: We send confirmations, joining links, and session materials here.
+      type: email
+      options: []
+      required: true
+    - id: 5
       name: phone_number
-      label: Phone Number
-      hint: null
+      label: Phone Number (optional)
+      hint: Only used if a session is rescheduled at short notice.
       type: text
       options: []
       required: false
-    - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: role
+      label: Your Role
+      hint: Helps trainers tailor examples to your day-to-day work.
+      type: select_one
+      options:
+      - Owner or Founder
+      - E-commerce Manager
+      - Marketing Specialist
+      - Operations and Fulfillment
+      - Customer Service
+      required: true
     - id: 7
-      name: select_trainings
+      name: experience_level
+      label: Platform Experience
+      hint: How long you have been selling on our platform.
+      type: select_one
+      options:
+      - Brand new, not yet launched
+      - Under 1 year
+      - 1 to 3 years
+      - More than 3 years
+      required: true
+    - id: 8
+      name: sessions
       label: Training Sessions
-      hint: null
+      hint: Choose every session you want to attend; you will get a separate joining link for each.
       type: select_multiple
       options:
-      - Session 1
-      - Session 2
-      - Session 3
+      - Store Setup and Product Listing Basics
+      - Marketing Tools and Campaigns
+      - Order Fulfillment and Shipping
+      - Analytics and Sales Reporting
+      - Advanced Integrations and API
+      required: true
+    - id: 9
+      name: preferred_date
+      label: Preferred Training Date
+      hint: Pick a date from the published training calendar.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: preferred_time
+      label: Preferred Start Time
+      hint: Sessions run on the hour between 9:00 and 16:00 in the calendar's time zone.
+      type: time
+      options: []
+      required: true
+    - id: 11
+      name: special_requirements
+      label: Questions or Accessibility Needs
+      hint: Topics you want covered, captioning needs, or anything else the trainer should know.
+      type: text
+      options: []
       required: false

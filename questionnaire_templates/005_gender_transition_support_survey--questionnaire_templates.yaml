@@ -1,173 +1,144 @@
 inputSchema:
   type: object
   properties:
-    title: Gender Transition Support Survey
+    title: Gender Transition Support Services Survey
     pages:
     - id: 1
-      name: intro
-      label: gender_transition_support_survey
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: age
-      label: what_is_your_age
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 3
-      name: gender_identity
-      label: how_do_you_identify
-      hint: null
+      name: age_range
+      label: Age Range
+      hint: Select your age range or prefer not to answer
       type: select_one
       options:
-      - Male
-      - Non-Binary
-      - Other
-      - Trans Female
-      - Trans Male
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55 and over
+      - Prefer not to answer
       required: false
-    - id: 4
-      name: gender_identity_transition
-      label: when_did_you_begin_your_gender_transition
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: gender_identity_plan
-      label: do_you_have_a_plan_for_transition
-      hint: null
-      type: select_multiple
+    - id: 2
+      name: gender_identity
+      label: How Do You Describe Your Gender Identity?
+      hint: Select the option that best describes you or select other to self-describe
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - unsure
-      - not applicable
+      - Trans woman
+      - Trans man
+      - Non-binary
+      - Genderqueer or gender diverse
+      - Cisgender
+      - Other
+      - Prefer not to answer
       required: false
-    - id: 6
-      name: gender_identity_plan_other
-      label: gender_identity_plan_other
-      hint: please_explain
+    - id: 3
+      name: gender_identity_other
+      label: Self-Describe Gender Identity
+      hint: If you selected other, briefly describe in your own words
       type: text
       options: []
       required: false
-    - id: 7
-      name: transition
-      label: Transition
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: gender_identity_feelings
-      label: how_did_you_feel_about_your_transition
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: gender_identity_support_services
-      label: what_type_of_support_services_do_you_find
-      hint: null
+    - id: 4
+      name: transition_stage
+      label: Where Are You in Your Transition Process?
+      hint: Select the stage that best fits your current experience
       type: select_one
       options:
-      - Counseling/Therapy
-      - Medical
-      - Support Groups
-      - Online
+      - Exploring or questioning
+      - Planning to begin
+      - In progress
+      - Completed to my satisfaction
+      - Prefer not to answer
+      required: false
+    - id: 5
+      name: has_transition_plan
+      label: Do You Have a Plan for Next Steps?
+      hint: Select the option that best reflects your current planning
+      type: select_one
+      options:
+      - Yes, I have a clear plan
+      - I have some ideas but no firm plan
+      - I am unsure
+      - Not applicable
+      - Prefer not to answer
+      required: false
+    - id: 6
+      name: support_services_used
+      label: Which Support Services Have You Used?
+      hint: Select all services you have accessed
+      type: select_multiple
+      options:
+      - Counseling or therapy
+      - Medical care
+      - Peer support group
+      - Online community or resources
+      - Case management or navigation
+      - None of these
+      required: false
+    - id: 7
+      name: support_frequency
+      label: How Often Do You Use Support Services?
+      hint: Select how often you typically access these services
+      type: select_one
+      options:
+      - Weekly or more
+      - Monthly
+      - A few times a year
+      - Rarely
+      - Never
+      required: false
+    - id: 8
+      name: service_satisfaction
+      label: Overall Satisfaction With Support Services
+      hint: Rate your overall satisfaction with the services you have used
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: false
+    - id: 9
+      name: what_is_working
+      label: What Is Working Well?
+      hint: Briefly share what you have found most helpful
+      type: text
+      options: []
       required: false
     - id: 10
-      name: gender_identity_support_services_other
-      label: gender_identity_support_services_other
-      hint: please_explain
+      name: what_needs_improvement
+      label: What Could Be Improved?
+      hint: Briefly share areas where support could be better
       type: text
       options: []
       required: false
     - id: 11
-      name: gender_identity_support_services_frequency
-      label: how_often_do_you_attend_support_services
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Rarely
-      - Never
+      name: suggestions
+      label: Suggestions for Improving Support Services
+      hint: Share any ideas for making services more accessible or supportive
+      type: text
+      options: []
       required: false
     - id: 12
-      name: gender_identity_support_services_frequency_other
-      label: gender_identity_support_services_frequency_other
-      hint: please_explain
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other feedback you would like to share
       type: text
       options: []
       required: false
     - id: 13
-      name: gender_identity_support_services_satisfaction
-      label: prophets_satisfaction_with_support_services
-      hint: null
-      type: select_multiple
+      name: contact_for_followup
+      label: May We Contact You to Learn More?
+      hint: Select whether you are open to a confidential follow-up about your responses
+      type: select_one
       options:
-      - Very Unsatisfactory
-      - Unsatisfactory
-      - Neutral
-      - Satisfactory
-      - Very Satisfactory
+      - Yes, you may contact me
+      - No, do not contact me
       required: false
     - id: 14
-      name: gender_identity_support_services_satisfaction_other
-      label: feedback_on_support_services
-      hint: please_explain
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email for follow-up only if you selected yes above
+      type: email
       options: []
-      required: false
-    - id: 15
-      name: gender_identity_support_services_satisfaction
-      label: Gender Identity Support Services Satisfaction
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: gender_identity_support_services_satisfaction_reasons
-      label: reasons_for_satisfaction_or_unsatisfaction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: gender_identity_support_services_satisfaction_comments
-      label: additional_comments_on_satisfaction_with_support_services
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: gender_identity_support_services_satisfaction_providers
-      label: gender_identity_support_services_satisfaction_providers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: gender_identity_support_services_satisfaction_providers_suggestions
-      label: suggestions_for_improving_support_services
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: gender_identity_support_services_satisfaction_providers
-      label: Gender Identity Support Services Satisfaction Providers
-      hint: null
-      type: select_multiple
-      options:
-      - Not Applicable
-      - Unsatisfactory
-      - Neutral
-      - Satisfactory
-      - Very Satisfactory
       required: false

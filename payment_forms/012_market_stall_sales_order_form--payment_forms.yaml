@@ -4,90 +4,93 @@ inputSchema:
     title: Market Stall Sales Order Form
     pages:
     - id: 1
-      name: payment_form
-      label: Payment Form
-      hint: null
+      name: sales_order
+      label: Market Stall Sales Order
+      hint: Place your order, choose how you want to pay, and tell us how you want your items delivered.
       type: text
       options: []
       required: false
     - id: 2
-      name: contact_form
-      label: Contact Information
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: delivery_form
-      label: Delivery Information
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: For your order confirmation and receipt.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_form
-      label: Payment Information
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A phone number in case we need to confirm your order.
       type: text
       options: []
       required: false
     - id: 5
-      name: order_form
-      label: Order Information
-      hint: null
+      name: item_description
+      label: Items Ordered
+      hint: List the items you are ordering and the quantity of each.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: customer_form
-      label: Customer Information
-      hint: null
-      type: text
+      name: order_subtotal
+      label: Order Subtotal
+      hint: The total cost of the items before tax.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: order_form
-      label: Order Information
-      hint: null
-      type: text
+      name: tax_total
+      label: Tax Total
+      hint: The tax amount charged on the order.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: payment_total
       label: Payment Total
-      hint: null
+      hint: The final amount to pay, including tax.
       type: number
       options: []
       required: true
     - id: 9
-      name: order_subtotal
-      label: Order Subtotal
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 10
-      name: tax_total
-      label: Tax Total
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 11
-      name: payment_method_form
-      label: Payment Methods
-      hint: null
+      name: payment_method
+      label: Payment Method
+      hint: How you will pay for this order.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Cash
+      - Card
+      - Mobile payment
+      - Bank transfer
+      required: true
+    - id: 10
+      name: delivery_method
+      label: Delivery or Pickup
+      hint: How you want to receive your order.
+      type: select_one
+      options:
+      - Pick up at stall
+      - Delivery
+      - Post or courier
+      required: false
+    - id: 11
+      name: delivery_details
+      label: Delivery Details
+      hint: The address or pickup time for your order, if needed.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: item_form
-      label: Item List
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: notes
+      label: Order Notes
+      hint: Anything else the stall should know about your order.
+      type: note
+      options: []
       required: false

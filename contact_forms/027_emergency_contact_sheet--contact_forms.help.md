@@ -1,41 +1,38 @@
-To create a user-facing help guide for the "emergency_contact_sheet" form, I'll follow the provided YAML structure and provide a clear and concise guide for end-users to understand the form's purpose, how to complete it, and what each field means.
+# School Emergency Contact Sheet - Help Guide
 
-# emergency_contact_sheet - Help Guide
 ## Purpose
-The "emergency_contact_sheet" form is designed to collect contact information for staff and their emergency contacts. This form helps us to quickly and efficiently gather essential details in case of an emergency. Please complete this form accurately and thoroughly to ensure we have the right contact information.
 
-## How to Complete This Form
-- Fill in all required fields (marked as "true" in the form).
-- Select the correct options for the "Relationship" and "Emergency Contact Relationship" fields.
-- Enter the staff member's emergency contact information, including their name, phone number, email, address, and school.
-- Enter your own contact information, including your name, phone number, email, address, and school.
+This form collects the contact and emergency information the school needs to reach a student or staff member's family if they cannot be reached during an emergency. It asks for the person's own contact details, their primary and secondary emergency contacts, any medical or special considerations staff should be aware of, and authorization to arrange emergency medical care. The completed sheet is kept on file and used only when the person is unavailable.
+
+## How To Complete This Form
+
+1. Enter the full name of the person this sheet covers, their role, and their own phone number.
+2. Provide a primary emergency contact with a name, relationship, and phone number, plus any alternate numbers.
+3. Optionally add a secondary emergency contact in case the primary contact is unavailable.
+4. List any medical considerations staff should know about, choose the treatment authorization, and submit.
 
 ## Field-by-Field Explanation
 
-* **User Name**: Enter your name as it appears on your official ID or passport. 
-* **Relationship**: Select how you are related to the staff member (Father, Mother, Other).
-* **Contact Number**: Enter your phone number.
-* **Email**: Enter your email address.
-* **Address**: Enter your physical address.
-* **City**: Enter the city where you live.
-* **State**: Select your state (e.g., AL, AK, AZ, etc.).
-* **Zip Code**: Enter your zip code.
-* **School**: Enter the name of the school you attend or are affiliated with.
-* **Role**: Enter your role (e.g., student, parent, staff, etc.).
-* **Emergency Contact Relationship**: Select how you are related to the emergency contact (Father, Mother, Other).
-* **Emergency Contact Name**: Enter the emergency contact's name.
-* **Emergency Contact Number**: Enter the emergency contact's phone number.
-* **Emergency Contact Email**: Enter the emergency contact's email address.
-* **Emergency Contact Address**: Enter the emergency contact's physical address.
-* **Emergency Contact City**: Enter the city of the emergency contact's address.
-* **Emergency Contact State**: Select the state of the emergency contact's address (e.g., AL, AK, AZ, etc.).
-* **Emergency Contact Zip Code**: Enter the zip code of the emergency contact's address.
-* **Emergency Contact**: Enter the name of the school the emergency contact is affiliated with.
-* **Emergency Contact Relationship**: Select how the emergency contact is related to the emergency contact (e.g., Father, Mother, Other).
-* **Emergency Contact Note**: Enter any additional information about the emergency contact (optional).
-* **Staff Note**: Enter any additional information about yourself (optional).
-* **Staff Name**: Enter your name as a staff member.
-* **Staff Number**: Enter your staff ID number.
-* **Staff Email**: Enter your email address as a staff member.
+* **Full Name**: The person the sheet is created for.
+* **Role or Relationship to School**: Whether the person is a student, staff member, volunteer, or visitor.
+* **Grade, Class, or Department**: Optional context that helps staff find the right records.
+* **Your Phone Number**: Where the school can reach the person directly.
+* **Your Email Address**: Optional email for updates.
+* **Primary Emergency Contact Name**: The main person to contact if the individual cannot be reached.
+* **Relationship to You**: How the primary contact is related to the individual.
+* **Primary Emergency Contact Phone**: The phone number for the primary contact.
+* **Alternate Phone Number**: Optional second number for the primary contact.
+* **Primary Emergency Contact Email**: Optional email for the primary contact.
+* **Secondary Emergency Contact Name**: Optional backup contact if the primary is unreachable.
+* **Relationship to You (Secondary)**: How the secondary contact is related to the individual.
+* **Secondary Contact Phone**: Phone number for the secondary contact.
+* **Medical or Special Considerations**: Optional allergies or conditions staff should know about during an emergency.
+* **Emergency Treatment Authorization**: Whether staff may arrange emergency medical care if the person cannot be reached.
+* **Additional Notes**: Any other instructions for staff.
 
-Note that this form has many fields, so please make sure to fill out every required field. If you need any assistance or clarification, feel free to reach out to us.
+## Before Publishing
+
+- This sheet contains sensitive personal data such as phone numbers and medical notes — restrict access to staff who need it and follow your data protection and retention rules.
+- Medical considerations are optional; do not ask for detailed health histories and keep what is provided confidential.
+- For a minor, a parent or guardian must complete the sheet and sign the treatment authorization.
+- Remind families to update the sheet whenever contact details change, and have a legal advisor confirm the treatment authorization wording for your jurisdiction.

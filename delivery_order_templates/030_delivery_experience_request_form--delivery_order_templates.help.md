@@ -1,36 +1,31 @@
 # Delivery Experience Request Form - Help Guide
 ## Purpose
-The "Delivery Experience Request Form" is a tool used to collect information about customer experiences with deliveries. It is designed to help monitor and improve the quality of service provided to customers.
+This form collects feedback from customers about their delivery experience so the delivery team can track service quality and fix problems. Customers use it to rate the delivery, confirm whether it was on time, describe any issues, and rate customer service if they contacted support. The form collects the customer's name, email, order number, delivery date, delivery and service ratings, issue details, and any additional comments.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-1. Answer the questions honestly and provide as much detail as possible.
-2. Make sure you have not submitted a similar request for the same order.
-3. Fill out all required fields, which are marked with an asterisk (*).
+
+1. Enter your full name in the "Full Name" field.
+2. Enter your email address in the "Email Address" field.
+3. Enter the order number in the "Order Number" field.
+4. Enter the delivery date in the "Delivery Date" field.
+5. Confirm whether the delivery was on time in the "Was the delivery on time?" field.
+6. Rate your overall delivery experience and the delivery team's professionalism.
+7. Indicate whether you experienced any issues, and describe them if so.
+8. (Optional) Rate your customer service satisfaction and add any additional comments, then submit.
 
 ## Field-by-Field Explanation
-* **Delivery Experience Request Form**: This is the title of the form.
-* **Delivery Team Member**: Please select 'Yes' if you had a delivery team member assigned to your order, and 'No' otherwise.
-* **Delivery Order Number**: Enter the order number for the delivery you are referring to.
-* **Delivery Date**: Enter the date of the delivery.
-* **Delivery Time**: Enter the time of the delivery (optional).
-* **Delivery Rating**: Select your rating for the delivery experience (Good, Fair).
-* **Delivery Comments**: Provide any comments or feedback about your delivery experience.
-* **Customer Service Contact**: Enter the name and contact information of the customer service representative who handled your inquiry.
-* **Customer Service Email**: Enter the email address of the customer service representative.
-* **Customer Service Phone**: Enter the phone number of the customer service representative.
-* **Delivery Issues**: Select 'Yes' if you experienced any issues during the delivery, and 'No' otherwise.
-* **Additional Comments**: Provide any additional comments or feedback about your experience.
-* **Delivery Service Rating**: Select your rating for the delivery service (Good, Fair).
-* **Delivery Service Comments**: Provide comments about your experience with the delivery service.
-* **Delivery Rating**: Enter a numerical rating for the delivery experience (1-5).
-* **Delivery Service Level**: Select your rating for the delivery service level (High, Low).
-* **Delivery Comments**: Provide any comments or feedback about your delivery experience.
-* **Delivery Satisfaction**: Select your level of satisfaction with the delivery (Satisfied, Dissatisfied).
-* **Customer Service Satisfaction**: Select your level of satisfaction with the customer service (Satisfied, Dissatisfied).
-* **Customer Service Rating**: Enter a numerical rating for the customer service experience (1-5).
-* **Customer Service Comments**: Provide any comments or feedback about your experience with the customer service.
-* **Order ID**: Enter the order ID for the delivery you are referring to.
-* **Assigned User ID**: Select 'Yes' if the delivery was assigned to a specific user, and 'No' otherwise.
-* **Submission Date**: Enter the date and time you submitted this form (optional).
-* **Submitted By**: Enter your name and title/position.
+
+* **Full Name** (`full_name`, text, required): Your name as the person giving feedback.
+* **Email Address** (`email`, email, required): Your email address for follow-up.
+* **Order Number** (`order_number`, text, required): The order number for the delivery you are reviewing.
+* **Delivery Date** (`delivery_date`, date, required): The date the delivery arrived.
+* **Was the delivery on time?** (`on_time`, select_one, required): Whether the delivery arrived when promised.
+* **Overall Delivery Experience** (`overall_rating`, select_one, required): Your overall rating of the delivery.
+* **Delivery Team Professionalism** (`team_professionalism`, select_one, required): How professional and courteous the delivery team was.
+* **Did you experience any issues?** (`had_issues`, select_one, required): Whether you ran into any problems.
+* **Issue Description** (`issue_description`, text, optional): Details about any damage, delay, or missing items.
+* **Customer Service Satisfaction** (`customer_service_satisfaction`, select_one, optional): Your experience with customer service, if you contacted them.
+* **Additional Comments** (`additional_comments`, text, optional): Any other feedback about your delivery.
+
+## Before Publishing
+Only ask for the order number and contact details if you actually use them to follow up, and keep responses visible only to the team that handles delivery issues. Decide how negative feedback will be handled before publishing so every complaint has an owner and a response target. Do not imply that submitting this form guarantees a refund or compensation; describe it as feedback reviewed by the delivery team. If you share ratings publicly, be clear that responses are individual customer feedback rather than official service metrics.

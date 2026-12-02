@@ -1,66 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: multi_stage_review_submission
+    title: Multi-Stage Review Submission
     pages:
     - id: 1
-      name: multi_stage_review_submission_1
-      label: multi_stage_review_submission_1_label
-      hint: null
-      type: number
+      name: submission_intro
+      label: About This Review Submission
+      hint: Use this form to submit your work for staged review. Complete the fields for the stage you are currently in.
+      type: note
       options: []
       required: false
     - id: 2
-      name: multi_stage_review_submission_2
-      label: multi_stage_review_submission_2_label
-      hint: null
+      name: submitter_name
+      label: Submitter Full Name
+      hint: Your full name as it should appear in the review record
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: submitter_email
+      label: Submitter Email
+      hint: Email where reviewers can reach you about this submission
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: project_title
+      label: Project or Submission Title
+      hint: Title of the work being reviewed, for example "Q3 Marketing Campaign Proposal"
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: review_stage
+      label: Review Stage
+      hint: Which stage you are submitting for
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: multi_stage_review_submission_3
-      label: multi_stage_review_submission_3_label
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 4
-      name: multi_stage_review_submission_4
-      label: multi_stage_review_submission_4_label
-      hint: This is a text field.
+      - Initial Draft
+      - Peer Review
+      - Manager Review
+      - Final Approval
+      required: true
+    - id: 6
+      name: submission_date
+      label: Submission Date
+      hint: Date you are submitting this stage
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: document_link
+      label: Document or File Link
+      hint: Link to the document, folder, or file being reviewed — or describe where reviewers can find it
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: key_changes
+      label: Key Changes Since Last Stage
+      hint: Summarize what changed since the previous review, or write "First submission" if this is the initial draft
       type: text
       options: []
       required: false
-    - id: 5
-      name: multi_stage_review_submission_5
-      label: multi_stage_review_submission_5_label
-      hint: null
-      type: number
-      options: []
+    - id: 9
+      name: reviewer_feedback_request
+      label: Specific Feedback Requested
+      hint: What you would like reviewers to focus on at this stage
+      type: select_multiple
+      options:
+      - Content and Accuracy
+      - Structure and Clarity
+      - Design and Formatting
+      - Data and Evidence
+      - Compliance and Policy
+      - Overall Recommendation
       required: false
-    - id: 6
-      name: multi_stage_review_submission_6
-      label: multi_stage_review_submission_6_label
-      hint: null
+    - id: 10
+      name: deadline
+      label: Requested Review Deadline
+      hint: When you need feedback by, if there is a deadline
       type: date
       options: []
       required: false
-    - id: 7
-      name: multi_stage_review_submission_7
-      label: multi_stage_review_submission_7_label
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: multi_stage_review_submission_8
-      label: multi_stage_review_submission_8_label
-      hint: null
-      type: note
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else reviewers should know before evaluating this submission
+      type: text
       options: []
       required: false

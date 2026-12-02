@@ -1,42 +1,35 @@
-# workplace_culture_trends_report_form - Help Guide
+# Workplace Culture Trends Report Form - Help Guide
+
 ## Purpose
-This form is designed to help you provide feedback on various aspects of your workplace culture. It will help us understand your experiences and perceptions on different areas of workplace culture, including employee satisfaction, engagement, communication, teamwork, diversity and inclusion, leadership, and work-life balance.
+
+This form gathers structured observations about workplace culture trends for HR or culture-team review. It is used by employees, managers, or designated culture reporters to document how dimensions like communication, teamwork, leadership, inclusion, and well-being are trending over a reporting period. Submissions help leadership identify patterns, prioritize follow-up, and track whether interventions are working.
 
 ## How To Complete This Form
-1. Please answer each question to the best of your ability. If you're unsure or don't have an opinion, it's okay to leave it blank.
-2. Be honest and accurate in your responses.
-3. You can save your progress and come back to the form later if needed.
+
+1. Optionally enter your name and email, or leave them blank for a confidential submission per your workplace policy.
+2. Select the department or team, the reporting period, and the date of your key observation.
+3. Choose the culture dimension that best fits, indicate the trend direction, and write a concise trend description with specific anonymized examples.
+4. Rate the impact on the team, suggest actions, note urgency, and optionally link supporting survey results or metrics.
+5. Choose your confidentiality preference and whether you consent to follow-up, then submit.
 
 ## Field-by-Field Explanation
 
-* **Employee Satisfaction (1)**: This field is for rating your overall satisfaction with your job and work environment. Please rate it on a scale from 1 to 5, where 1 is "very dissatisfied" and 5 is "very satisfied".
-* **Employee Engagement (2)**: This field is for rating how engaged you feel with your work and the company. Please rate it on a scale from 1 to 5, where 1 is "not engaged at all" and 5 is "very engaged".
-* **Communication (3)**: This field is for rating how well you feel you're able to communicate with your team and management. Please rate it on a scale from 1 to 5, where 1 is "poor" and 5 is "excellent".
-* **Teamwork (4)**: This field is for rating how well you feel your team works together. Please rate it on a scale from 1 to 5, where 1 is "poor" and 5 is "excellent".
-* **Diversity and Inclusion (5)**: This field is for rating how inclusive and diverse you feel your workplace is. Please rate it on a scale from 1 to 5, where 1 is "not inclusive at all" and 5 is "very inclusive".
-* **Leadership (6)**: This field is for rating how effectively your leadership leads the team. Please rate it on a scale from 1 to 5, where 1 is "poor" and 5 is "excellent".
-* **Work-Life Balance (7)**: This field is for rating how well your workplace supports your work-life balance. Please rate it on a scale from 1 to 5, where 1 is "poor" and 5 is "excellent".
-* **Employee Satisfaction 2 (8)**: This field is a duplicate of the first, for further analysis.
-* **Communication 2 (9)**: This field is a duplicate of the third, for further analysis.
-* **Teamwork 2 (10)**: This field is a duplicate of the fourth, for further analysis.
-* **Diversity and Inclusion 2 (11)**: This field is a duplicate of the fifth, for further analysis.
-* **Leadership 2 (12)**: This field is a duplicate of the sixth, for further analysis.
-* **Work-Life Balance 2 (13)**: This field is a duplicate of the seventh, for further analysis.
-* **Communication 3 (14)**: This field is a duplicate of the third, for further analysis.
-* **Teamwork 3 (15)**: This field is a duplicate of the fourth, for further analysis.
-* **Diversity and Inclusion 3 (16)**: This field is a duplicate of the fifth, for further analysis.
-* **Leadership 3 (17)**: This field is a duplicate of the sixth, for further analysis.
-* **Work-Life Balance 3 (18)**: This field is a duplicate of the seventh, for further analysis.
-* **Communication 4 (19)**: This field is a duplicate of the third, for further analysis.
-* **Teamwork 4 (20)**: This field is a duplicate of the fourth, for further analysis.
-* **Diversity and Inclusion 4 (21)**: This field is a duplicate of the fifth, for further analysis.
-* **Leadership 4 (22)**: This field is a duplicate of the sixth, for further analysis.
-* **Work-Life Balance 4 (23)**: This field is a duplicate of the seventh, for further analysis.
-* **Communication 5 (24)**: This field is a duplicate of the third, for further analysis.
-* **Team Size (25)**: This field is for rating the size of your team. Please rate it on a scale from 1 to 100, where 1 is "very small" and 100 is "very large".
-* **Team Diversity (26)**: This field is for rating how diverse your team is. Please rate it on a scale from 1 to 100, where 1 is "very low" and 100 is "very high".
+* **Reporter Name** (`reporter_name`, text, optional): Your name; leave blank if your policy allows confidential reporting.
+* **Reporter Email** (`reporter_email`, email, optional): Contact for clarification; leave blank for anonymous reports.
+* **Department or Team** (`department`, select_one, required): The group your observation most applies to, or organization-wide.
+* **Reporting Period** (`reporting_period`, select_one, required): Time window these observations cover, from past month to past year.
+* **Date of Observation** (`observation_date`, date, optional): When the key trend or example occurred.
+* **Culture Dimension** (`culture_dimension`, select_one, required): Area of culture being reported, such as communication, teamwork, or inclusion.
+* **Trend Direction** (`trend_direction`, select_one, required): Whether the dimension is improving, stable, declining, a new concern, or unsure.
+* **Trend Description** (`trend_description`, text, required): 3–5 sentences describing what you observed and why it matters.
+* **Specific Examples** (`examples`, text, optional): One or two brief, anonymized examples that illustrate the trend.
+* **Impact on Team** (`impact_on_team`, select_one, optional): Perceived effect on morale, engagement, retention, or performance.
+* **Suggested Actions** (`suggested_actions`, text, optional): Ideas to reinforce a positive trend or address a concern.
+* **Urgency** (`urgency`, select_one, optional): How quickly the issue should be discussed or addressed.
+* **Supporting Data Link** (`supporting_data_link`, text, optional): Link to survey results or documents that back your observation.
+* **Confidentiality Preference** (`confidentiality_preference`, select_one, required): How your report may be shared — anonymous, confidential to HR/culture team, or attributable to leadership.
+* **Follow-Up Consent** (`follow_up_consent`, select_one, optional): Whether the culture team may contact you if you provided details.
 
-## Tips
-* Please answer honestly and accurately.
-* Save your progress and come back to the form later if needed.
-* If you're unsure about any question, it's okay to leave it blank.
+## Before Publishing
+
+Map this form to a real intake workflow with a named culture or HR owner who triages submissions and publishes a clear timeline for review and aggregated follow-up. Do not promise anonymity in the form if your system logs submitter identity — align the confidentiality options and hints with what your platform actually supports, including for small teams where attribution may be inferred. Use aggregated, de-identified reporting for trend analysis; avoid collecting names of third parties or sensitive personal details in free-text fields — ask for anonymized examples instead. Clarify that submissions are informational and do not replace formal grievance, ethics, or compliance reporting channels, and link to those channels. Retain reports only as long as your HR retention policy specifies and restrict access to authorized reviewers.

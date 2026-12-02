@@ -1,6 +1,6 @@
 # COVID 19 Treatment Consent Form - Help Guide
 ## Purpose
-This form is designed to collect information about your COVID-19 treatment options, medical history, and consent to treatment. It is essential to carefully read and understand all the questions and answers before submitting the form.
+This form documents a patient's consent to COVID-19 treatment, including their personal and emergency contact details, current symptoms, medical history, and the specific treatment they are consenting to. It is completed by the patient (or their legal representative) together with their healthcare provider, who explains the treatment options, risks, and benefits before consent is given. The form records that the patient understands their right to refuse treatment and that their consent is voluntary, and it captures both the patient's and provider's signatures. It is a documentation aid for the consent discussion, not a substitute for a clinical conversation.
 
 ## How To Complete This Form
 1. Fill in your personal details: Provide your consent date, name, date of birth, contact information, and emergency contact details.
@@ -46,9 +46,18 @@ This form is designed to collect information about your COVID-19 treatment optio
 * **Questions Opportunity**: Answer if you had the opportunity to ask questions.
 * **Treatment Consent Agreement**: Answer if you consent to receive COVID-19 treatment as recommended by your healthcare provider.
 * **HIPAA Acknowledgment**: Answer if you have received and acknowledged the HIPAA Privacy Notice.
+* **Patient Signature**: Type your full legal name as your signature.
 * **Patient Signature Date**: Date you signed the form.
 * **Healthcare Provider Name**: Name of your healthcare provider.
 * **Provider Signature Date**: Date your healthcare provider signed the form.
+
+## Before Publishing
+
+- This form documents a consent discussion but does not itself establish valid treatment consent in every context. Have the form and its wording reviewed by your organization's legal and clinical teams before use, and follow the informed-consent requirements that apply to your jurisdiction and setting.
+- The treatment options listed (antiviral medication, monoclonal antibody therapy, steroids, oxygen therapy, and others) change as COVID-19 guidance evolves. Confirm the list reflects current, approved treatments your facility actually provides, and remove "Clinical trial participation" unless an approved trial protocol and any required ethics or institutional review are in place.
+- HIPAA applies to covered entities in the United States; if you operate elsewhere, replace the HIPAA acknowledgment with the privacy notice requirement that applies to you. The acknowledgment confirms a notice was received - it does not prove privacy compliance on its own.
+- The signatures on this form are typed acknowledgments. Confirm whether your organization or a regulator requires a wet signature, witness, or notarized form for consent or billing records, and check whether the form is appropriate for minors or patients unable to sign for themselves.
+- If a patient selects "No I do not consent," the form must not block access to care. Provide a clear path for the patient to ask more questions or decline treatment without penalty.
 
 ## Tips
 - Be honest and accurate when filling out this form.

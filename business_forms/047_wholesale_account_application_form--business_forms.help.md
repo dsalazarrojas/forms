@@ -1,28 +1,29 @@
-# wholesale_account_application_form - Help Guide
+# Wholesale Account Application - Help Guide
+
 ## Purpose
-This form is designed to help customers or businesses apply for wholesale accounts with our company. To complete this form, please provide us with your contact information and account details. We will use this information to review your application and get back to you soon.
+This form lets retailers, distributors, and institutional buyers apply for a wholesale purchasing account. It collects business identity, contact, and address details plus expected order volume so the wholesale team can verify eligibility, assign pricing tiers, and set up ordering and shipping. It is the first step before any credit or fulfillment terms are extended.
 
 ## How To Complete This Form
-1. Please select the correct "Account Type" from the dropdown menu. This will help us determine the type of wholesale account you are applying for.
-2. Enter your company name in the "Company Name" field. This is a required field, so please make sure to fill it out.
-3. Provide your email address in the "Email" field. This will be our primary contact method.
-4. Enter your phone number in the "Phone Number" field. This will help us contact you for further information.
-5. Select the "Account Officer" from the dropdown menu. This will determine who will be handling your account.
-6. Enter your address in the "Address" field. This will help us determine your shipping and billing information.
-7. Enter your zip code in the "Zip" field. This is a required field for shipping and billing purposes.
+1. Enter your company's legal name and the account type that best describes your business.
+2. Provide the primary contact's name, business email, and phone number for account communications.
+3. Enter the full business address and postal code, plus your tax or resale number if your jurisdiction requires it for wholesale pricing.
+4. Select your estimated monthly volume and note how you found us, then submit. The wholesale team will review and follow up about next steps and any additional verification.
 
 ## Field-by-Field Explanation
-* **Account Type** (`account_type`, select_one, required/optional): Please select the type of wholesale account you are applying for. The options are: Type 1, Type 2, and Type 3.
-* **Company Name** (`company_name`, text, required): Enter your company name to help us identify your business.
-* **Email** (`email`, email, required): Enter a valid email address that we can use to contact you.
-* **Phone Number** (`phone_number`, text, required): Enter your phone number so we can contact you for further information.
-* **Account Officer** (`account_officer`, select_one, required/optional): Select the account officer who will be handling your account.
-* **Address** (`address`, text, required/optional): Enter your business address to help us determine your shipping and billing information.
-* **Zip** (`zip`, number, required): Enter your zip code to help us determine your shipping and billing information.
+* **Company Legal Name** (`company_name`, text, required): Official registered name for the account.
+* **Account Type Requested** (`account_type`, select_one, required): Wholesale customer category; determines pricing and terms eligibility.
+* **Primary Contact Name** (`contact_name`, text, required): Authorized representative for the account.
+* **Business Email** (`email`, email, required): Where approvals and order information will be sent.
+* **Business Phone** (`phone_number`, text, required): For verification or follow-up questions.
+* **Business Address** (`business_address`, text, required): Billing and shipping location.
+* **ZIP / Postal Code** (`zip`, text, required): Postal code matching the address above.
+* **Tax ID or Resale Number** (`tax_id`, text, optional): Provide only if needed to validate tax-exempt or resale status in your region.
+* **Estimated Monthly Order Volume** (`estimated_monthly_volume`, select_one, optional): Helps the team propose appropriate terms.
+* **How Did You Hear About Us** (`how_heard`, text, optional): Source of the referral or discovery.
 
 ## Tips
-* Please make sure to double-check your information for accuracy before submitting the form.
-* If you have any questions or need further assistance, feel free to contact us.
-* We will review your application and get back to you soon.
+* Use the legal business name exactly as it appears on your tax or incorporation documents to avoid verification delays.
+* If multiple locations will order under one account, note that in the final field and include the ship-to details in follow-up correspondence.
 
-This help guide should be clear, concise, and easy to understand. Let me know if you need further adjustments or have any other questions!
+## Before publishing
+Customize the Account Type options and volume tiers to match your actual wholesale program and pricing structure, and link this form to your verification workflow for business licenses or resale certificates — approval here does not automatically grant credit, pricing, or fulfillment. Collect tax IDs only where you have a lawful basis and a secure handling process; do not request full government-issued IDs or banking details in this form. Clarify review timelines and that submission does not guarantee acceptance.

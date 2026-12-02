@@ -1,46 +1,39 @@
-# educational_content_effectiveness_questionnaire - Help Guide
+# Educational Content Effectiveness Questionnaire - Help Guide
 ## Purpose
-The purpose of this form is to collect feedback and opinions from users about educational materials, which will be used to improve the effectiveness of the educational content provided. 
+This questionnaire collects learner feedback on the effectiveness of educational content, such as courses, training modules, and instructional materials. It is filled out by learners who have used the materials, and it is reviewed by instructors and learning designers who want to know whether the content was clear, relevant, and effective. The form gathers ratings on clarity, relevance, engagement, and ease of understanding, along with open-ended comments on what worked and what should change.
 
 ## How To Complete This Form
 To complete this form, follow the instructions below:
 
-1. Start by reading the instructions for each page carefully.
-2. Fill out the introduction page (Page 1) with your thoughts on the educational materials.
-3. On subsequent pages, select the options that best answer the questions for the educational materials presented.
-4. Make sure to review all pages carefully before submitting the form.
+1. Start by reviewing the introduction on the first page, which explains how your responses will be used.
+2. Enter the name of the course or set of materials you are reviewing so the feedback can be attributed correctly.
+3. Select the formats you used and answer the rating questions based on your own experience.
+4. Use the open-text fields to describe the most helpful parts and any improvements you would suggest.
+5. Review your answers, then submit.
 
 ## Field-by-Field Explanation
-* **Introduction** (Page 1, id: 1): A brief introduction to the educational materials, which helps us understand the context of the feedback.
-* **Educational Materials** (Page 2, id: 2): Select all the materials that you have used or have experience with.
-* **Educational Materials 0** (Page 3, id: 3): Select the material that best answers the question.
-* **Educational Materials 1** (Page 4, id: 4): Select the material that best answers the question. **This field is required**.
-* **Educational Materials 2** (Page 5, id: 5): Select the material that best answers the question.
-* **Comments** (Page 6, id: 6): Add any additional comments or thoughts you have about the educational materials.
-* **Rating** (Page 7, id: 7): Rate your experience with the educational materials.
-* **Educational Materials 3** (Page 8, id: 8): Select the material that best answers the question.
-* **Educational Materials 4** (Page 9, id: 9): Select the material that best answers the question.
-* **Educational Materials 5** (Page 10, id: 10): Select the material that best answers the question.
-* **Educational Materials 6** (Page 11, id: 11): Select the material that best answers the question.
-* **Educational Materials 7** (Page 12, id: 12): Select the material that best answers the question.
-* **Educational Materials 8** (Page 13, id: 13): Select the material that best answers the question.
-* **Educational Materials 9** (Page 14, id: 14): Select the material that best answers the question.
-* **Educational Materials 10** (Page 15, id: 15): Select the material that best answers the question. **This field is required**.
-* **Educational Materials 11** (Page 16, id: 16): Select the material that best answers the question.
-* **Educational Materials 12** (Page 17, id: 17): Select the material that best answers the question.
-* **Educational Materials 13** (Page 18, id: 18): Select the material that best answers the question.
-* **Educational Materials 14** (Page 19, id: 19): Select the material that best answers the question.
-* **Educational Materials 15** (Page 20, id: 20): Select the material that best answers the question.
-* **Educational Materials 16** (Page 21, id: 21): Select the material that best answers the question.
-* **Educational Materials 17** (Page 22, id: 22): Select the material that best answers the question. **This field is required**.
-* **Educational Materials 18** (Page 23, id: 23): Select the material that best answers the question.
-* **Educational Materials 19** (Page 24, id: 24): Select the material that best answers the question.
-* **Educational Materials 20** (Page 25, id: 25): Select the material that best answers the question.
-* **Comments** (Page 26, id: 26): Add any additional comments or thoughts you have about the educational materials. 
+* **About This Questionnaire** (Page 1, id: 1): A note explaining the purpose of the survey, the time commitment, and that responses are anonymous. No answer is needed here.
+* **Which course or set of materials are you reviewing?** (Page 2, id: 2): Enter the course, module, or training title you are giving feedback on. This ensures your feedback is applied to the right content. **This field is required.**
+* **Which formats did you use?** (Page 3, id: 3): Select every format you engaged with, such as video lessons, written guides, or quizzes. Choose all that apply. **This field is required.**
+* **Overall, how would you rate the educational content?** (Page 4, id: 4): Choose one rating from Excellent to Poor that reflects your overall experience. **This field is required.**
+* **How clear were the explanations in the materials?** (Page 5, id: 5): Rate how easy it was to follow the explanations and instructions. **This field is required.**
+* **How relevant was the content to your learning goals?** (Page 6, id: 6): Rate whether the material focused on what you actually needed to learn. **This field is required.**
+* **How easy was the material to understand?** (Page 7, id: 7): Consider pacing, vocabulary, and the level of prior knowledge the content assumes.
+* **Did the materials help you achieve the stated learning objectives?** (Page 8, id: 8): Select Yes, Partially, or No based on how well the content supported your progress.
+* **How did the amount of content feel?** (Page 9, id: 9): Tell us whether the volume of material was too much, about right, or too little.
+* **How engaging did you find the content?** (Page 10, id: 10): Rate how well the material held your attention.
+* **What was the most helpful part of the content?** (Page 11, id: 11): Describe the section, activity, or example that helped you most.
+* **What could be improved?** (Page 12, id: 12): Describe anything that was confusing, missing, or hard to follow.
+* **Would you recommend these materials to other learners?** (Page 13, id: 13): Select Yes, No, or Not sure to indicate whether you would suggest this course to someone in a similar role.
+* **Additional comments** (Page 14, id: 14): Use this space for any other thoughts about the content or your learning experience.
 
 ## Tips
-* Make sure to answer each question honestly and accurately.
-* If you are unsure about a question, try to choose the best option available.
-* If you have any additional comments or thoughts, use the comments field to share them.
-* If you need help with any part of the form, don't hesitate to ask.
-* Once you have completed the form, review it carefully before submitting it.
+* Answer the rating questions based on your own experience with the materials, not on how others felt.
+* For the open-text questions, be as specific as you can; examples help the learning team know what to keep or change.
+* You can leave optional questions blank if they do not apply to you.
+
+## Before Publishing
+* Make sure the course or material being reviewed is clearly identified in the instructions so learners answer about the right content.
+* Confirm with your learning team which fields should be required before launch; the rating questions are set as required, while open-ended comments are optional to keep the questionnaire quick to complete.
+* If you plan to publish the responses or quote them publicly, add a short privacy note explaining how the data will be used and retained.
+* If you send this questionnaire to learners outside your organization, review it for any institutional terms or contact details that should not be shared.

@@ -4,187 +4,182 @@ inputSchema:
     title: Vehicle Database Form
     pages:
     - id: 1
-      name: vehicle_registration_form
-      label: Vehicle Registration Form
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: license_plate
+      label: License Plate
+      hint: The plate number exactly as it appears on the vehicle, for example ABC-1234.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: vehicle_year_model
-      label: vehicle_year_model
-      hint: null
-      type: number
+      name: make
+      label: Make
+      hint: The manufacturer, for example Toyota, Ford, or Chevrolet.
+      type: text
       options: []
       required: true
     - id: 3
-      name: vehicle_make
-      label: vehicle_make
-      hint: null
+      name: model
+      label: Model
+      hint: The model name, for example Camry or F-150.
       type: text
       options: []
       required: true
     - id: 4
-      name: vehicle_model
-      label: vehicle_model
-      hint: null
-      type: text
+      name: model_year
+      label: Model Year
+      hint: The year the vehicle was manufactured, for example 2019.
+      type: number
       options: []
       required: true
     - id: 5
-      name: vehicle_color
-      label: vehicle_color
-      hint: null
+      name: color
+      label: Color
+      hint: Optional. The exterior color of the vehicle.
       type: text
       options: []
       required: false
     - id: 6
-      name: vehicle_year_of_purchase
-      label: Year Of Purchase
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: vehicle_type
+      label: Vehicle Type
+      hint: The body type of the vehicle.
+      type: select_one
+      options:
+      - Sedan
+      - SUV
+      - Truck
+      - Van
+      - Motorcycle
+      - Other
+      required: true
     - id: 7
-      name: vehicle_mileage
-      label: vehicle_mileage
-      hint: null
-      type: number
+      name: vin
+      label: VIN
+      hint: Optional. The 17-character vehicle identification number, if you have it on file.
+      type: text
       options: []
       required: false
     - id: 8
-      name: vehicle_status
-      label: vehicle_status
-      hint: null
+      name: tag_number
+      label: Internal Tag / Asset Number
+      hint: Optional. Your organization's internal asset or parking tag number for this vehicle.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: tag_color
+      label: Tag Color
+      hint: Optional. The color of your internal parking or access tag, if tags are color-coded.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: status
+      label: Status
+      hint: Whether this vehicle is currently in service.
       type: select_one
       options:
       - Active
       - Inactive
       - Destroyed
       required: true
-    - id: 9
-      name: vehicle_owner
-      label: vehicle_owner
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: vehicle_notes
-      label: vehicle_notes
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 11
-      name: vehicle_phone_number
-      label: vehicle_phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: vehicle_license_plate
-      label: vehicle_license_plate
-      hint: null
+      name: owner
+      label: Assigned Owner / Driver
+      hint: The name of the person or department this vehicle is assigned to.
       type: text
       options: []
       required: true
-    - id: 13
-      name: vehicle_tag_number
-      label: vehicle_tag_number
-      hint: null
+    - id: 12
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Optional. A phone number to reach the assigned driver or owner.
       type: text
+      options: []
+      required: false
+    - id: 13
+      name: purchase_date
+      label: Purchase Date
+      hint: Optional. When your organization acquired the vehicle.
+      type: date
       options: []
       required: false
     - id: 14
-      name: vehicle_tag_color
-      label: vehicle_tag_color
-      hint: null
-      type: text
+      name: mileage
+      label: Current Mileage
+      hint: Optional. The current odometer reading in miles.
+      type: number
       options: []
       required: false
     - id: 15
-      name: vehicle_registration_date
-      label: vehicle_registration_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: vehicle_year_of_last_service
-      label: vehicle_year_of_last_service
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: vehicle_maintenence_record
-      label: vehicle_maintenence_record
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: vehicle_insurance
-      label: vehicle_insurance
-      hint: null
+      name: insurance
+      label: Insurance Status
+      hint: The current insurance status of the vehicle, if your fleet tracks it here.
       type: select_one
       options:
       - Active
       - Inactive
       - None
       required: false
+    - id: 16
+      name: registration_date
+      label: Registration Date
+      hint: Optional. The date the vehicle's registration or title was recorded in your system.
+      type: date
+      options: []
+      required: false
+    - id: 17
+      name: last_service_date
+      label: Last Service Date
+      hint: Optional. The most recent date the vehicle was serviced.
+      type: date
+      options: []
+      required: false
+    - id: 18
+      name: last_service_miles
+      label: Mileage at Last Service
+      hint: Optional. The odometer reading recorded during the last service.
+      type: number
+      options: []
+      required: false
     - id: 19
-      name: vehicle_vehicle_type
-      label: vehicle_vehicle_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: next_service_date
+      label: Next Service Due Date
+      hint: Optional. When the next scheduled service is due.
+      type: date
+      options: []
       required: false
     - id: 20
-      name: vehicle_last_service_miles
-      label: vehicle_last_service_miles
-      hint: null
+      name: next_service_miles
+      label: Mileage at Next Service
+      hint: Optional. The odometer target for the next scheduled service.
       type: number
       options: []
       required: false
     - id: 21
-      name: vehicle_last_service_date
-      label: vehicle_last_service_date
-      hint: null
-      type: date
+      name: last_service_cost
+      label: Last Service Cost
+      hint: Optional. The amount paid for the last service, in your local currency.
+      type: number
       options: []
       required: false
     - id: 22
-      name: vehicle_next_service_miles
-      label: vehicle_next_service_miles
-      hint: null
+      name: revenue_generated
+      label: Revenue Generated
+      hint: Optional. Revenue this vehicle generated, if your fleet tracks income per vehicle.
       type: number
       options: []
       required: false
     - id: 23
-      name: vehicle_next_service_date
-      label: vehicle_next_service_date
-      hint: null
-      type: date
+      name: maintenance_record
+      label: Maintenance Record Summary
+      hint: Optional. A short summary of the vehicle's service and repair history.
+      type: text
       options: []
       required: false
     - id: 24
-      name: vehicle_last_service_revenue
-      label: vehicle_last_service_revenue
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: vehicle_last_service_cost
-      label: vehicle_last_service_cost
-      hint: null
-      type: number
+      name: notes
+      label: Notes
+      hint: Optional. Any other details worth recording about this vehicle.
+      type: text
       options: []
       required: false

@@ -1,62 +1,28 @@
 # Youth Work Methods Training Survey - Help Guide
+
 ## Purpose
-The Youth Work Methods Training Survey is a form designed to gather feedback from participants after a youth work methods training session. By completing this form, you will help us better understand your experience with the training session and provide valuable insights for future improvement.
+This survey collects feedback from participants after a youth work methods training session, so trainers and youth-serving organizations can measure satisfaction and improve future sessions. It is filled out by training participants, such as youth workers, coordinators, and trainers, and it records the session title and date, the participant's role and organization, an overall satisfaction rating, and any suggestions for improvement. The training team uses the responses to adjust the program and plan follow-up support.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+## Before publishing
+- Decide whether the feedback is anonymous or attributed to the participant, make the name field optional if anonymity matters, and state the choice in the introduction so answers are honest and informed.
+- The satisfaction question uses a five-point rating scale; confirm those options match the scale you want to report on before going live.
+- If you ask for email addresses for follow-up, state how they will be used and store them according to your privacy policy.
+- Keep the purpose of the survey to improving the training program, and route the suggestions to the training team for review.
 
-1. **Enter the title of the youth work training session that this form refers to.** 
-   - This is an optional field, but it helps us understand the specific context of the session.
-2. **Provide the date of the training session.** 
-   - This field is also optional, but it helps us keep track of the sessions and their corresponding feedback.
-3. **Enter your name.** 
-   - This field is optional, but it's a good idea to provide your name so we can get back to you with any follow-up questions or results.
-4. **Enter your organization or affiliation.** 
-   - This field is optional, but it helps us understand your role in the training session.
-5. **Enter your role in the training session.** 
-   - This field is optional, but it helps us understand your perspective in the training session.
-6. **Share any notes about the session.** 
-   - This field is optional, but it's a good idea to provide any additional comments or thoughts about the session.
-7. **Rate your satisfaction with the training session.** 
-   - Select "Yes" or "No" to indicate your level of satisfaction with the session.
-8. **Share any suggestions for improving the youth work methods training program.** 
-   - This field is optional, but it's a great opportunity to provide constructive feedback and help us improve the program.
-9. **Enter your email address.** 
-   - This field is optional, but it helps us get in touch with you for any follow-up questions or results.
-10. **Select the category and description of this form.** 
-    - These fields are not used for this form, but you can ignore them.
-
-## Field-by-Field Explanation
-
-* **What is the youth work training session that this form refers to?** (`form_title`, `text`, optional)
-	+ This field is a free-text input field where you can provide a brief description of the training session.
-* **Training Session Date** (`training_session_date`, `date`, optional)
-	+ This field is where you can enter the date of the training session.
-* **Participant Name** (`participant_name`, `text`, optional)
-	+ This field is where you can enter your name.
-* **Organization** (`organization`, `text`, optional)
-	+ This field is where you can enter your organization or affiliation.
-* **Role** (`role`, `text`, optional)
-	+ This field is where you can enter your role in the training session.
-* **Session Notes** (`session_notes`, `note`, optional)
-	+ This field is where you can provide any additional comments or thoughts about the session.
-* **How satisfied were you with the training session?** (`session_satisfaction`, `select_one`, optional)
-	+ Select "Yes" or "No" to indicate your level of satisfaction with the session.
-* **Do you have any suggestions for improving the youth work methods training program?** (`suggestions`, `text`, optional)
-	+ This field is where you can provide constructive feedback and suggestions for improving the program.
-* **Participant Email** (`participant_email`, `email`, optional)
-	+ This field is where you can enter your email address so we can get in touch with you.
-* **Form Category** (`form_category`, `text`, not applicable)
-	+ This field is not used for this form.
-* **Form Description** (`form_description`, `text`, not applicable)
-	+ This field is not used for this form.
-* **Form Title** (`form_title`, `text`, not applicable)
-	+ This field is not used for this form.
-* **Submitted by** (`submitted_by`, `text`, not applicable)
-	+ This field is not used for this form.
+## Field guide
+- **About This Survey** - An introductory note explaining what the survey is for.
+- **What is the youth work training session that this form refers to?** - The title of the session attended, so the feedback is matched to the right session.
+- **Training Session Date** - The date the training took place.
+- **Participant Name** - Optional full name; leave blank for an anonymous response.
+- **Organization** - Optional organization the participant works with or represents.
+- **Role** - Optional role, such as youth worker, coordinator, or trainer.
+- **Session Notes** - Optional notes about the session or the participant's experience.
+- **How satisfied were you with the training session?** - Overall satisfaction, from Very satisfied to Very dissatisfied.
+- **Do you have any suggestions for improving the youth work methods training program?** - Optional suggestions for improving the program.
+- **Participant Email** - Optional email address if the participant wants a summary or follow-up.
 
 ## Tips
-
-* Please fill in all the required fields (if any).
-* Provide as much detail as possible to help us better understand your experience and feedback.
-* If you have any questions or concerns, don't hesitate to reach out.
+- Fill in the session title, training date, and satisfaction rating before submitting, as these are required.
+- Leave the name field blank if you would prefer your feedback to be anonymous.
+- Be specific in your suggestions so the training team can act on them.
+- If you have questions about the survey or how the responses will be used, contact the training organizer.

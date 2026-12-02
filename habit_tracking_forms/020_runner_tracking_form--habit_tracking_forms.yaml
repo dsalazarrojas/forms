@@ -4,96 +4,112 @@ inputSchema:
     title: Runner Tracking Form
     pages:
     - id: 1
-      name: runner_form
-      label: run_details
-      hint: null
+      name: runner_first_name
+      label: Runner First Name
+      hint: Your first name.
       type: text
       options: []
       required: false
     - id: 2
-      name: runner_form
-      label: run_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: runner_form
-      label: runner_location
-      hint: null
+      name: runner_last_name
+      label: Runner Last Name
+      hint: Your family name.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: run_date
+      label: Run Date
+      hint: The date of this run or workout.
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: runner_form
-      label: run_distance
-      hint: null
-      type: number
+      name: run_time
+      label: Run Start Time
+      hint: Optional — the time you started.
+      type: time
       options: []
       required: false
     - id: 5
-      name: runner_form
-      label: run_type
-      hint: null
+      name: run_location
+      label: Run Location
+      hint: For example, "Riverside Trail" or "Treadmill at home".
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: activity_type
+      label: Activity Type
+      hint: Select what kind of activity this entry records.
       type: select_one
       options:
       - Run
       - Walk
       - Cycle
-      required: false
-    - id: 6
-      name: runner_form
-      label: run_notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Stairs or intervals
+      - Other
+      required: true
     - id: 7
-      name: runner_form
-      label: runner_notes
-      hint: null
-      type: text
+      name: run_distance
+      label: Distance Covered
+      hint: Enter the distance, then pick the unit below (e.g. 5.2).
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: runner_form
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: distance_unit
+      label: Distance Unit
+      hint: Choose whether the distance above is in kilometers or miles.
+      type: select_one
+      options:
+      - Kilometers
+      - Miles
+      required: true
     - id: 9
-      name: runner_form
-      label: runner_phone
-      hint: null
-      type: text
+      name: run_duration
+      label: Duration (Minutes)
+      hint: Optional — total time for this run, e.g. 30.
+      type: number
       options: []
       required: false
     - id: 10
-      name: runner_form
-      label: runner_email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: effort_level
+      label: Perceived Effort
+      hint: How hard did this session feel?
+      type: select_one
+      options:
+      - Very easy
+      - Easy
+      - Moderate
+      - Hard
+      - Very hard
+      required: true
     - id: 11
-      name: runner_form
-      label: assigned_tool
-      hint: null
+      name: run_notes
+      label: Run Notes
+      hint: How did it feel? Note weather, route, or anything noteworthy.
       type: text
       options: []
       required: false
     - id: 12
-      name: runner_form
-      label: form_ids
-      hint: null
+      name: runner_phone
+      label: Runner Phone Number
+      hint: Optional — only needed if your coach or group will contact you about this entry.
       type: text
       options: []
       required: false
     - id: 13
-      name: runner_form
-      label: form_version
-      hint: null
+      name: runner_email
+      label: Runner Email
+      hint: Used to connect this entry to your tracking profile.
+      type: email
+      options: []
+      required: true
+    - id: 14
+      name: equipment_used
+      label: Shoes or Equipment Used
+      hint: Optional — helps track mileage on a specific pair of shoes.
       type: text
       options: []
       required: false

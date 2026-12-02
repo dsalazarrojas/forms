@@ -1,89 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: lease_agreement_consent_form
+    title: Lease Agreement Consent
     pages:
     - id: 1
       name: tenant_name
-      label: Tenant Name
-      hint: null
+      label: Tenant Full Name
+      hint: Your full name exactly as it appears on the lease agreement
       type: text
       options: []
       required: true
     - id: 2
       name: contact_number
       label: Contact Number
-      hint: null
+      hint: 123-456-7890 — used only for questions about this consent record
       type: text
       options: []
       required: false
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: you@example.com — where we send a copy of this signed record
       type: email
       options: []
       required: false
     - id: 4
-      name: address
-      label: Address
-      hint: null
+      name: tenant_current_address
+      label: Tenant Current Address
+      hint: Your current mailing address, which may differ from the rental property
       type: text
       options: []
       required: true
     - id: 5
       name: landlord_name
-      label: Landlord Name
-      hint: null
+      label: Landlord Or Property Manager Name
+      hint: The person or company named as landlord in the lease agreement
       type: text
       options: []
       required: true
     - id: 6
       name: property_address
       label: Property Address
-      hint: null
+      hint: Full street address of the rental unit covered by the lease
       type: text
       options: []
       required: true
     - id: 7
       name: lease_start_date
       label: Lease Start Date
-      hint: null
+      hint: First day of the lease term as written in the agreement
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: lease_end_date
       label: Lease End Date
-      hint: null
+      hint: Last day of the lease term as written in the agreement
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: tenant_signature
-      label: Tenant Signature
-      hint: null
-      type: time
-      options: []
+      name: lease_acknowledgment
+      label: Lease Terms Acknowledgment
+      hint: Choose the statement that matches your situation
+      type: select_one
+      options:
+      - I have read the full lease agreement and consent to its terms
+      - I have read it but need clarification before consenting
+      - I have not yet received the complete lease document
       required: true
     - id: 10
-      name: landlord_signature
-      label: Landlord Signature
-      hint: null
-      type: time
+      name: tenant_signature
+      label: Tenant Signature
+      hint: Typing your full legal name acts as your electronic signature
+      type: text
       options: []
       required: true
     - id: 11
+      name: landlord_signature
+      label: Landlord Signature
+      hint: Typed name of the landlord or authorized property manager
+      type: text
+      options: []
+      required: true
+    - id: 12
       name: date_signed
       label: Date Signed
-      hint: null
+      hint: The date both parties completed this consent record
       type: date
       options: []
-      required: false
-    - id: 12
+      required: true
+    - id: 13
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Questions Or Notes
+      hint: Optional — clarifications requested, agreed amendments, or items to follow up on
+      type: text
       options: []
       required: false

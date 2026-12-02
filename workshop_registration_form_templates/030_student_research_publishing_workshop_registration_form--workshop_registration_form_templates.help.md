@@ -1,41 +1,35 @@
 # Student Research Publishing Workshop Registration Form - Help Guide
+
 ## Purpose
-This form is designed to collect information from students attending the Student Research Publishing Workshop. It helps us understand your background, preferences, and expectations from the workshop.
+Students use this form to register for a research publishing workshop, providing the organizers with their contact details, student status, institution, and the topics they most want to cover. The responses help organizers tailor session content, plan logistics (in-person versus online, food, accessibility), and know how participants heard about the workshop. This is a registration form only — confirming your spot requires the confirmation message the organizers send after submission.
 
 ## How To Complete This Form
-
-1.  Fill in your First Name, Last Name, and Email.
-2.  Choose your status as a student (Undergraduate, Graduate, or PhD).
-3.  Select the topics you are interested in learning about during the workshop (e.g., Research Methodology, Data Analysis, or Research Writing).
-4.  Provide your preferred Date and Time for the workshop.
-5.  Leave any additional notes or comments in the "Additional Notes" field.
-6.  Rate how useful you found the workshop (Useful, Somewhat Useful, or Not Useful at all).
-7.  Decide if you would recommend this workshop to others (True, False, or Unsure).
-8.  Indicate which topics you would like to learn more about (Workshop Organization, Research Ethics, or Time Management).
-9.  Provide the Date and Time of your next workshop visit.
-10.  Write any additional comments or notes in "Additional Notes 2".
-11.  Let us know if you would like to be contacted for future workshops (True, False, or Maybe).
-12.  Enter your email address and phone number (optional).
+1. Enter your first name, last name, and the email where you want the confirmation and workshop materials sent.
+2. Select your student status and, if you like, your institution and field of study.
+3. Pick the topics you want to learn about from the list.
+4. Choose your session preference and add any dietary, accessibility, or organizer questions.
+5. Tell us how you heard about the workshop, whether we may contact you about future workshops, and confirm your details are accurate, then submit.
 
 ## Field-by-Field Explanation
+* **First Name**: Your first name. Required.
+* **Last Name**: Your family name. Required.
+* **Email Address**: Used for the confirmation, workshop link, and materials. Required.
+* **Phone Number**: Optional — only for last-minute changes.
+* **What Kind of Student Are You**: Undergraduate, Graduate, PhD student, or Other. Required.
+* **University or Institution**: Optional — where you are enrolled.
+* **Field of Study**: Optional — the subject area of your research.
+* **Topics You Want to Learn About**: Multi-select of methodology, data analysis, writing, manuscript prep, journal submission, and posters. Required.
+* **Session Preference**: In-person, Online, or No preference. Optional.
+* **Dietary Requirements**: Optional — only if food is served and you have dietary needs.
+* **Accessibility Needs**: Optional — let organizers know about any accommodation you need.
+* **How Did You Hear About This Workshop**: Email, faculty or advisor, social media, word of mouth, or other. Required.
+* **Questions for the Organizers**: Optional — anything to ask before the workshop.
+* **Contact About Future Workshops**: Yes or No. Required.
+* **Registration Acknowledgment**: Confirms your details are accurate. Required.
 
-*   **First Name** (`first_name`, text, optional): Enter your first name as it is on your official documents.
-*   **Last Name** (`last_name`, text, optional): Enter your last name as it is on your official documents.
-*   **Email** (`email`, email, optional): Enter your valid email address that we can use to communicate with you.
-*   **Phone** (`phone`, text, optional): Enter your phone number for future contact.
-*   **What kind of student are you?** (`select_one`, optional): Choose your status as a student (Undergraduate, Graduate, or PhD).
-*   **What topics do you want to learn about?** (`select_multiple`, optional): Select all the topics you are interested in learning about (e.g., Research Methodology, Data Analysis, or Research Writing).
-*   **Date** (`date`, optional): Choose the date you would like to attend the workshop.
-*   **Time** (`time`, optional): Choose the time you would like to attend the workshop.
-*   **Additional Notes** (`note`, optional): Provide any additional comments or notes about your registration.
-*   **How did you find this workshop?** (`select_one`, optional): Rate how useful you found the workshop (Useful, Somewhat Useful, or Not Useful at all).
-*   **Would you recommend this workshop to others?** (`select_one`, optional): Decide if you would recommend this workshop to others (True, False, or Unsure).
-*   **Which topics would you like to learn more about?** (`select_multiple`, optional): Select all the topics you would like to learn more about (e.g., Workshop Organization, Research Ethics, or Time Management).
-*   **Next Workshop Date** (`date`, optional): Provide the date of your next workshop visit.
-*   **Next Workshop Time** (`time`, optional): Provide the time of your next workshop visit.
-*   **Additional Notes 2** (`note`, optional): Provide any additional comments or notes about your registration.
-*   **Would you like to be contacted for future workshops?** (`select_one`, optional): Let us know if you would like to be contacted for future workshops (True, False, or Maybe).
-*   **Email** (`email`, email, optional): Enter your email address for future communication.
-*   **Phone** (`phone`, text, optional): Enter your phone number for future contact.
-
-Note: Please fill in all the required fields to ensure that your registration is complete and accurate.
+## Before Publishing
+- **Registration is not a confirmation.** If seats are limited, say clearly that submitting this form records interest and that a confirmed seat requires the organizer's confirmation. Do not imply automatic enrollment.
+- **Match logistics to the real event.** Only keep "Session Preference," "Dietary Requirements," and "Accessibility Needs" if your workshop actually offers those choices and acts on them — an unanswered accessibility request is worse than no question at all.
+- **Students' data needs care.** Registration collects student contact and academic details. State how long responses are kept, who can view them, and whether the data is shared with any department (e.g. your department's records).
+- **Honor the opt-in.** The "Contact About Future Workshops" question must control whether the email is used for anything beyond this workshop; never use it for general mailings unless the student chose "Yes."
+- **Keep required fields to what you need.** Name, email, student status, topics, how they heard, and the acknowledgment are required; everything else is optional so students do not have to share more than is necessary to register.

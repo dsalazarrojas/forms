@@ -1,68 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: sustainability_in_leasing_seminar_registration_form
+    title: Sustainability in Leasing Seminar Registration Form
     pages:
     - id: 1
       name: name
       label: Full Name
-      hint: null
+      hint: As it should appear on the attendee list and your badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: Receives your confirmation, venue or joining details, and follow-up materials.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone (optional)
+      hint: Only used for urgent same-day changes to timing or venue.
       type: text
       options: []
       required: false
     - id: 4
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: dietary_needs
+      label: Dietary Requirements
+      hint: For in-person attendees — allergies or preferences the caterers should know about; skip if there is no catering at your session.
+      type: text
       options: []
       required: false
     - id: 5
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Step-free access, seating, captions, large-print materials — tell us what you need arranged.
+      type: text
       options: []
       required: false
     - id: 6
       name: note
-      label: Note
-      hint: null
+      label: Questions About the Seminar?
+      hint: This form is for registrations only — please send logistical questions to the events team via the contact link on the seminar page.
       type: note
       options: []
       required: false
     - id: 7
       name: company
-      label: Company
-      hint: null
+      label: Company or Organization
+      hint: Your employer, used for the attendee list and audience planning.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: position
-      label: Position
-      hint: null
+      label: Job Title
+      hint: Optional — helps organizers pitch examples at the right level.
       type: text
       options: []
       required: false
     - id: 9
       name: role
-      label: Role
-      hint: null
+      label: Sector You Work In
+      hint: Pick the closest match so examples can lean toward your kind of leasing.
+      type: select_one
+      options:
+      - Equipment leasing
+      - Vehicle and fleet leasing
+      - Real estate leasing
+      - Asset finance and banking
+      - Sustainability / ESG role
+      - Other
+      required: false
+    - id: 10
+      name: speaker_questions
+      label: Questions for the Speakers
+      hint: A topic or question you especially want addressed; not every question can be answered live.
       type: text
       options: []
+      required: false
+    - id: 11
+      name: mailing_list_consent
+      label: Future Seminar Updates
+      hint: Your explicit choice about post-event emails — leaving it blank means no marketing contact.
+      type: select_one
+      options:
+      - Yes — tell me about future seminars
+      - No — contact me only about this event
       required: false

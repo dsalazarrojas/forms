@@ -1,46 +1,32 @@
-<thinking>
+# Retail Store Data Lab Registration - Help Guide
 
-This form seems to be a comprehensive registration form for retail stores interested in participating in some kind of data lab or lab-related program. It asks for a wide range of information, including store details, store manager's info, and employee info. The form is likely used to collect data from retail stores for some kind of research or benchmarking purposes.
-
-Here is a potential help guide for the form:
-
-# retail_store_data_lab_registration_form - Help Guide
 ## Purpose
-
-This form is designed to collect information from retail stores interested in participating in our data lab or lab-related program. We will use this information to better understand the retail store landscape and improve our services.
+Independent retailers and small chains use this form to join a cooperative data lab that turns participating stores' sales and traffic numbers into shared benchmarks. Store owners or managers register their location, pick the benchmark topics they care about, and say how much data they are able to contribute. The lab team uses the registration to verify the business, plan onboarding, and schedule the first data submission.
 
 ## How To Complete This Form
-
-1. Please fill out this form carefully and accurately.
-2. Make sure to fill out all required fields.
-3. If you have any issues or questions, contact our support team.
+* Start with the store identity section — name, address, and category — so the team can verify your business.
+* Name one primary contact and choose the role that best fits them; all program communication goes through this person.
+* Select the data topics and participation level that match what your store can realistically commit to.
+* Confirm the data sharing acknowledgment honestly — choosing "need more details" simply books you a longer intro call.
 
 ## Field-by-Field Explanation
+* **Retail Store Name**: The trading name customers know; used on all benchmark reports.
+* **Parent Company or Chain**: Helps avoid double-counting locations that share ownership.
+* **Store Address**: The specific location whose numbers enter the benchmark pool.
+* **Store Website**: Speeds up verification of the business.
+* **Primary Contact Name / Email / Phone**: Your single point of contact for onboarding and monthly requests; phone is optional.
+* **Contact Role at the Store**: Tells the team whether they are talking to a decision maker or someone who needs owner sign-off.
+* **Store Category**: Benchmarks are only compared against stores in the same category.
+* **Number of Employees**: Optional size context used when grouping comparable stores.
+* **Data Topics of Interest**: Which benchmark reports you will receive each cycle.
+* **Preferred Participation Level**: How much data you commit to contributing — surveys only is a valid low-effort start.
+* **Point-of-Sale System**: Determines how technical the data collection setup will be.
+* **Data Sharing Acknowledgment**: Records that you understand what leaves your store before anything is collected.
+* **Earliest Start Date**: When your first submission can happen.
+* **Questions for the Lab Team**: Anything unresolved — raise it now rather than mid-onboarding.
 
-* **What is your retail store name** (`retail_store_name`, `text`, required): Enter the name of your retail store.
-* **Email** (`email`, `email`, required): Enter your email address.
-* **Store Address** (`store_address`, `text`, required): Enter the address of your store.
-* **Store Manager** (`store_manager`, `text`, required): Enter the name of your store manager.
-* **Store Type** (`store_type`, `select_one`, required): Select the type of store you are (e.g. Option 1, Option 2, Option 3).
-* **Program Interest** (`program_interest`, `select_multiple`, required): Select the programs you are interested in participating in (e.g. Option 4, Option 5).
-* **Data Law Compliance** (`data_law_compliance`, `note`, required): This field is used to acknowledge our data law compliance policy. Please read and agree to it.
-* **Date** (`date`, `date`, required): Enter the date (in the format MM/DD/YYYY).
-* **Time** (`time`, `time`, optional): Enter the time (in the format HH:MM AM/PM).
-* **Phone** (`phone`, `text`, optional): Enter your store's phone number.
-* **Store Manager Phone** (`store_manager_phone`, `text`, optional): Enter the store manager's phone number.
-* **Manager Phone** (`manager_phone`, `text`, optional): Enter the manager's phone number.
-* **Store Manager Email** (`store_manager_email`, `email`, optional): Enter the store manager's email address.
-* **Store Address 2** (`store_address_2`, `text`, required): Enter an additional address field for your store.
-* **Store Manager Name** (`store_manager_name`, `text`, required): Enter the name of your store manager.
-* **Store Type 2** (`store_type_2`, `select_one`, required): Select the type of store you are (e.g. Option 6, Option 7).
-* **Store Category** (`store_category`, `text`, required): Enter the category of your store.
-* **Store Manager Title** (`store_manager_title`, `text`, required): Enter the title of your store manager.
-* **Store Location** (`store_location`, `text`, required): Enter the location of your store.
-* **Participant Type** (`participant_type`, `select_one`, required): Select the type of participant (e.g. Option 8, Option 9).
-* **Company Name** (`company_name`, `text`, optional): Enter the name of your company.
-* **Job Title** (`job_title`, `text`, required): Enter your job title.
-* **Employee Type** (`employee_type`, `select_multiple`, optional): Select the type of employee (e.g. Option 10, Option 11).
-* **Department** (`department`, `text`, required): Enter the department of your store.
-* **Role** (`role`, `text`, optional): Enter your role.
-
-Please note that some fields are optional and are indicated by "(optional)" in the field description. Make sure to fill out all required fields to complete the form accurately. If you have any issues or questions, contact our support team.
+## Before publishing
+* Only anonymized, aggregated data is published back to participants — but say so explicitly in your invitation email, since trust drives sign-ups.
+* This registration collects business contact details, not customer personal data; do not add fields that capture shopper information.
+* If you operate in regions covered by GDPR, CCPA, or similar rules, have counsel confirm your data-sharing agreement wording before launch — this form does not constitute legal compliance by itself.
+* Review the participation-level options against what your reporting pipeline can actually deliver before going live.

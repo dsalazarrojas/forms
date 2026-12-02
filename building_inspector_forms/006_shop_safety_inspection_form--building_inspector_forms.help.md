@@ -1,30 +1,27 @@
-# shop_safety_inspection_form - Help Guide
+# Shop Safety Inspection Form - Help Guide
+
 ## Purpose
-This form is used to inspect shops for safety hazards and ensure compliance with safety guidelines. It's crucial to fill it out carefully, as it helps identify potential risks and promotes a safe environment.
+This form documents a walkthrough safety inspection of a retail or workshop shop, noting hazards, fire protection, first aid, spill containment, and electrical safety. It is used by shop managers, safety officers, or building inspectors to record conditions on a specific date. The completed form supports corrective-action planning and follow-up verification.
 
 ## How To Complete This Form
-1. Review the shop's safety guidelines and procedures.
-2. Fill out the form accurately and thoroughly.
-3. Answer each question truthfully, providing specific examples or details when requested.
+Walk the shop and observe each area before selecting a status; do not guess at systems you cannot verify. Describe any hazards specifically and note the location. Count only stocked, accessible first aid kits and check extinguisher tags for dates. Record required corrective actions with an owner and target date, then sign.
 
 ## Field-by-Field Explanation
-* **General Info** (`general_info`, text, optional): Provide a brief description of the shop, including its name, address, and contact information.
-* **Shop Location** (`shop_location`, text, optional): Enter the shop's physical address, including the room or area where the safety inspection is being conducted.
-* **Hazard Areas** (`hazard_areas`, text, optional): List the areas in the shop where potential hazards have been identified.
-* **Hazardous Items** (`hazards`, text, optional): List any hazardous materials or substances found in the shop.
-* **Fire Extinguishers** (`fire_extinguishers`, text, optional): Describe the available fire extinguishers, including their type and location.
-* **First Aid Kits** (`first_aid_kits`, number, optional): Report the number of first aid kits available in the shop.
-* **Fire Suppression Systems** (`fire_suppression_systems`, text, optional): Describe the fire suppression systems in place, including their type and functionality.
-* **Spill Containment** (`spill_containment`, text, optional): Confirm whether the spill containment system is functioning correctly.
-* **Fire Extinguisher Type** (`fire_extinguisher_type`, text, optional): Identify the type of fire extinguishers used in the shop.
-* **First Aid Kit Location** (`first_aid_kit_location`, text, optional): Specify the location of first aid kits within the shop.
-* **Spill Containment Type** (`spill_containment_type`, text, optional): Describe the type of spill containment system used.
-* **Electrical Equipment** (`electrical_equipment`, text, optional): List any electrical equipment, including its type and location.
-* **Electrical Equipment Type** (`electrical_equipment_type`, text, optional): Describe the type of electrical equipment found in the shop.
-* **Electrical Equipment Location** (`electrical_equipment_location`, text, optional): Specify the location of electrical equipment within the shop.
+- **Inspector Name** (`inspector_name`, text, required): Person who performed the walkthrough.
+- **Inspection Date** (`inspection_date`, date, required): Date the inspection was conducted.
+- **Shop Name** (`shop_name`, text, required): Name of the business or facility inspected.
+- **Shop Address or Location** (`shop_location`, text, required): Street address plus the specific zone or room inspected.
+- **Areas Where Hazards Were Observed** (`hazard_areas_observed`, select_multiple, required): All zones where a hazard was noted. Select "No Hazards Observed" only if applicable.
+- **Description of Hazards Found** (`hazard_description`, text, optional): Concrete description of each hazard or "None." Include location and nature.
+- **Fire Extinguisher Status** (`fire_extinguisher_status`, select_one, required): Whether extinguishers are present, charged, and in date.
+- **Fire Suppression System Status** (`fire_suppression_status`, select_one, required): Condition of sprinkler or suppression systems if present; use "Unable to Verify" if you cannot inspect.
+- **Number of First Aid Kits Available** (`first_aid_kit_count`, number, required): Number of stocked, accessible kits counted.
+- **First Aid Kit Location** (`first_aid_kit_location`, text, optional): Storage location(s) of kits.
+- **Spill Containment Status** (`spill_containment_status`, select_one, required): Whether containment for liquids or chemicals is present and functional.
+- **Electrical Safety Observations** (`electrical_safety`, select_one, required): Judgment on wiring, outlets, and equipment condition.
+- **Corrective Actions Required** (`corrective_actions`, text, optional): Actions needed, with owner and target date, or "None."
+- **Overall Risk Rating** (`overall_risk`, select_one, required): Overall judgment at the time of the visit.
+- **Inspector Signature (Type Full Name)** (`inspector_signature`, text, required): Typed name attests the record is accurate to your knowledge. This is not a certified electronic signature.
 
-## Tips
-* Be thorough and honest when answering each question.
-* Provide specific examples or details when requested.
-* If you're unsure about any aspect of the form, consult the shop's safety guidelines or procedures.
-* Ensure the form is completed accurately and thoroughly to promote a safe environment for shop visitors and employees.
+## Before publishing
+This form records observations; it is not a code-compliance inspection, safety certification, or guarantee that a shop is hazard-free. Publish who is qualified to inspect, how reports are stored and who can view them, and the process for verifying corrective actions. Ensure reports containing location or personnel details are stored with restricted access and a published retention period. If local fire or workplace-safety rules apply, add a note to consult the applicable code and a qualified professional rather than relying solely on this checklist.

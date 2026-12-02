@@ -4,197 +4,103 @@ inputSchema:
     title: Fitness Studio Floor Repair Material Order Form
     pages:
     - id: 1
-      name: customer
-      label: customer
-      hint: null
-      type: text
+      name: section_customer
+      label: -- Who Is Ordering --
+      hint: Details so the materials can be billed and delivered correctly.
+      type: note
       options: []
       required: false
     - id: 2
-      name: address
-      label: customer address
-      hint: null
+      name: customer_name
+      label: Customer Full Name
+      hint: Your name as the person placing the order.
       type: text
       options: []
       required: true
     - id: 3
-      name: contact
-      label: customer contact
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Your email address for order confirmations and delivery updates.
+      type: email
       options: []
       required: true
     - id: 4
-      name: email
-      label: email
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Best phone number to reach you about the delivery.
       type: text
       options: []
       required: true
     - id: 5
-      name: phone
-      label: phone number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: delivery
-      label: delivery details
-      hint: null
-      type: text
+      name: section_materials
+      label: -- Materials Needed --
+      hint: What repair materials the studio floor needs.
+      type: note
       options: []
       required: false
-    - id: 7
+    - id: 6
       name: materials
-      label: materials needed
-      hint: null
+      label: Materials Needed
+      hint: Select every material that is required for this repair.
       type: select_multiple
       options:
-      - epoxy
-      - cement
-      - sealant
-      - paint
-      - sanding
-      - other
+      - Epoxy
+      - Cement
+      - Sealant
+      - Paint
+      - Sanding supplies
+      - Other
+      required: true
+    - id: 7
+      name: quantity_details
+      label: Quantity and Specifications
+      hint: Amount, size, brand, or product code for each material.
+      type: text
+      options: []
       required: true
     - id: 8
-      name: comments
-      label: comments
-      hint: null
+      name: section_delivery
+      label: -- Delivery Details --
+      hint: Where and when the materials should be delivered.
       type: note
       options: []
       required: false
     - id: 9
-      name: form_id
-      label: form id
-      hint: null
-      type: number
+      name: delivery_address
+      label: Delivery Address
+      hint: Full street address where the materials should be delivered.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: delivery_date
+      label: Preferred Delivery Date
+      hint: The date you would like the materials to arrive.
+      type: date
       options: []
       required: false
-    - id: 10
-      name: assigned_to
-      label: assigned to
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - john
-      - jane
-      required: true
     - id: 11
-      name: created_by
-      label: created by
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - john
-      - jane
+      name: delivery_notes
+      label: Delivery Notes
+      hint: Gate codes, restricted hours, or instructions for the delivery crew.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: updated_by
-      label: updated by
-      hint: null
+      name: assigned_to
+      label: Order Assigned To
+      hint: The team member who will coordinate this order.
       type: select_one
       options:
-      - chatjimmy
-      - john
-      - jane
-      required: false
+      - Studio Manager
+      - Maintenance Coordinator
+      - Front Desk Staff
+      - Other
+      required: true
     - id: 13
       name: comments
-      label: comments
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Other
-      required: false
-    - id: 14
-      name: form_version
-      label: form version
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: created
-      label: created date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: updated
-      label: updated date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: submitted
-      label: submitted date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: submitter
-      label: submitter
-      hint: null
+      label: Additional Comments
+      hint: Anything else the team should know when placing the order.
       type: text
-      options: []
-      required: false
-    - id: 19
-      name: email_to
-      label: email to
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: phone_to
-      label: phone to
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: comments_to
-      label: comments to
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: created_by_label
-      label: created by label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitted_by
-      label: submitted by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: comments_to
-      label: comments to
-      hint: null
-      type: select_multiple
-      options:
-      - email
-      - phone
-      - chat
-      required: false
-    - id: 25
-      name: form_id
-      label: form id
-      hint: null
-      type: number
       options: []
       required: false

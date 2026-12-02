@@ -1,56 +1,34 @@
-# general_health_survey - Help Guide
+# General Health Survey - Help Guide
 ## Purpose
-The general_health_survey form is designed to collect general patient information and medical history data.
+This survey collects general health and lifestyle information from respondents. It is used by wellness programs, research teams, or clinic intake where a broad picture of health habits and history is useful. It asks about age range, health habits, diagnosed conditions, medications, allergies, recent tests or procedures, and current symptoms so the organizing team can understand the health profile of the group.
 
 ## How To Complete This Form
-1. Fill in the patient's **Patient Information** fields on page 1.
-2. Select all relevant health habits and sleep patterns on page 2.
-3. Choose any applicable medical conditions on page 3.
-4. Enter any current medications on page 4.
-5. List any allergies on page 5.
-6. Report on any medical tests or procedures on page 6-10.
-7. Provide details and comments for each medical test or procedure on pages 7-10.
-8. Answer any follow-up questions on page 11.
+
+To complete this form, follow the steps below:
+
+1. Select your age range.
+2. Select the health habits that apply to you and your typical nightly sleep.
+3. Select any medical conditions you have been diagnosed with.
+4. List any current medications and known allergies.
+5. Answer whether you have had a surgery, procedure, or medical test in the past year.
+6. If you answered yes, briefly describe the test or procedure and any follow-up.
+7. Select any symptoms you are currently experiencing.
+8. Rate your overall health and add any additional comments.
 
 ## Field-by-Field Explanation
 
-* **Patient Information (page 1)** (`patient_info`, text, optional): Enter the patient's name, contact information, and other relevant details.
-* **Health Habits (page 2)** (`health_habits`, select_multiple, optional): Select any of the following habits:
-	+ Smoking
-	+ Exercise
-	+ Healthy Eating
-* **Sleep Patterns (page 2)** (`health_habits`, select_multiple, optional): Select any of the following sleep patterns:
-	+ Less than 6 hours
-	+ 6-8 hours
-	+ 9-11 hours
-	+ More than 11 hours
-* **Medical Conditions (page 3)** (`medical_conditions`, select_multiple, optional): Select any of the following medical conditions:
-	+ Diabetes
-	+ Hypertension
-	+ Asthma
-* **Medications (page 4)** (`medications`, text, optional): Enter any current medications.
-* **Allergies (page 5)** (`allergies`, text, optional): List any known allergies.
-* **Medical Tests (page 6)** (`medical_tests`, text, optional): Report on any recent or upcoming medical tests.
-* **Medical Procedure (page 6)** (`medical_procedure`, select_one, optional): Indicate if a medical procedure has been performed:
-	+ True
-	+ False
-* **Medical Procedure Details (page 7)** (`medical_procedure_details`, text, optional): Provide details on the medical procedure.
-* **Medical Procedure Type (page 7)** (`medical_procedure_type`, text, optional): Enter the type of medical procedure.
-* **Medical Procedure Side Effects (page 8)** (`medical_procedure_side_effects`, text, optional): Report any side effects from the medical procedure.
-* **Medical Procedure Outcome (page 8)** (`medical_procedure_outcome`, select_multiple, optional): Select the outcome of the medical procedure:
-	+ Good
-	+ Fair
-	+ Poor
-* **Medical Procedure Outcome Comments (page 9)** (`medical_procedure_outcome_comments`, text, optional): Enter any comments on the medical procedure outcome.
-* **Medical Procedure Further Info (page 9)** (`medical_procedure_further_info`, text, optional): Provide any additional information on the medical procedure.
-* **Medical Procedure Follow Up (page 10)** (`medical_procedure_follow_up`, text, optional): Schedule any follow-up appointments.
-* **Medical Test Results (page 10)** (`medical_test_results`, text, optional): Report on any medical test results.
-* **Medical Test Results Details (page 11)** (`medical_test_results_details`, text, optional): Enter details on the medical test results.
-* **Medical Test Results Comments (page 11)** (`medical_test_results_comments`, text, optional): Enter any comments on the medical test results.
-* **Medical Test Results Follow Up (page 11)** (`medical_test_results_follow_up`, text, optional): Schedule any follow-up appointments.
-* **Other Medical Tests (page 12)** (`other_medical_tests`, text, optional): Report on any other medical tests or procedures.
+* **Age Range**: Your age group, used to understand the survey population.
+* **Health Habits**: The lifestyle habits that apply to you, such as smoking, exercise, and eating.
+* **Typical Nightly Sleep**: Your usual amount of sleep each night.
+* **Medical Conditions**: Any conditions you have been diagnosed with, such as diabetes, hypertension, or asthma.
+* **Current Medications**: Any medications you currently take.
+* **Allergies**: Any known allergies.
+* **Previous Surgery or Procedure**: Whether you have had a surgery or medical procedure.
+* **Recent Medical Test**: Whether you have had a medical test in the past year.
+* **Test or Procedure Details**: A brief description of any test or procedure and its follow-up.
+* **Current Symptoms**: Any symptoms you are experiencing right now.
+* **Overall Health Rating**: How you would rate your overall health.
+* **Additional Comments**: Anything else you would like to share about your health.
 
-## Tips
-* Ensure that all fields are filled out as accurately and thoroughly as possible.
-* If a medical procedure has been performed, please report all relevant information, including details and comments.
-* If a medical test or procedure is ongoing, please schedule follow-up appointments as needed.
+## Before publishing
+Before making this form live, confirm whether the survey needs ethics review or explicit participant consent if it will be used for research. Add a clear statement that this is a self-reported survey and not a diagnostic tool, and that it does not replace professional medical advice or emergency care. Store responses securely and limit who can access them, since they contain health information. Make clear to respondents how their answers will be used and how long they will be kept, and avoid treating individual responses as medical records.

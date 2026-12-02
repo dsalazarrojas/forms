@@ -1,32 +1,23 @@
-# inventory_management_survey - Help Guide
+# Inventory Item Details Survey — Help Guide
 
 ## Purpose
-This form is used to collect information about the current state of your inventory. It helps us understand the name, price, description, type, stock status, location, and owner of each item in your inventory. This data will be used to analyze and improve our inventory management practices.
+This survey captures the current state of individual inventory items — their name, price, description, type, stock status, storage location, owning team, and counted quantity on hand. It is filled out by storekeepers, warehouse staff, or team leads who handle the items directly, one submission per item. Operations uses the results to reconcile system records against physical reality, spot items that are chronically out of stock or unowned, and clean up pricing and location data.
 
 ## How To Complete This Form
-
-1. Fill out each field with the requested information. All fields are optional, but providing accurate and complete data is crucial for the best results.
-2. Make sure to select the correct stock status from the dropdown menu for each item.
-3. For multi-select fields, such as "owner", select as many relevant options as apply.
-4. Double-check your inputs before submitting the form.
+1. Complete one submission per item, starting with the item name exactly as it appears on purchase orders or shelf labels.
+2. Pick the stock status that reflects the shelves today, then enter the quantity you actually counted rather than what a system screen claims.
+3. Assign every team that shares responsibility for the item in the Owning Team question.
+4. If a field genuinely does not apply (for example, price on an internal-only supply), enter 0 or leave it blank rather than guessing.
 
 ## Field-by-Field Explanation
+* **Item Name** — The searchable catalog or purchase-order name of the item; required so submissions can be matched to records later.
+* **Unit Price** — Current selling price per unit; enter 0 for items never sold directly.
+* **Item Description** — Short description including size, model, or distinguishing details to prevent mix-ups between similar SKUs.
+* **Item Type** — Category such as Raw Material, Finished Product, Component or Part, Consumable Supply, Service, or Other.
+* **Stock Status** — Availability right now: Available, Out of Stock, Backordered (on order but promised), or Discontinued.
+* **Storage Location** — Physical location using your site's aisle/shelf/bin code when one exists.
+* **Owning Team** — Every team responsible for reordering or maintaining the item; multi-select.
+* **Quantity On Hand** — Physically counted units at the time of submission, which is what makes the reconciliation useful.
 
-* **item_name** (text): Enter the name of the item in your inventory.
-* **item_price** (number): Enter the current price of the item.
-* **item_description** (text): Enter a brief description of the item.
-* **item_type** (text): Select the type of the item (e.g., "Product", "Service", etc.).
-* **stock_status** (select_one): Choose the current stock status of the item:
-	+ **available**: The item is in stock and available for sale.
-	+ **out of stock**: The item is currently not in stock.
-	+ **backordered**: The item is currently backordered and not available for sale.
-	+ **discontinued**: The item is no longer available for sale.
-* **item_location** (text): Enter the location where the item is currently located.
-* **owner** (select_multiple): Select all applicable owners of the item.
-* **count** (number): Enter the current stock count of the item.
-
-## Tips
-
-* Be as accurate and complete as possible when filling out the form.
-* If you have any questions or concerns, feel free to contact us.
-* We appreciate your help in maintaining the accuracy of our inventory data.
+## Before publishing
+Agree on currency and counting conventions before circulating — mixed currencies or "system counts instead of physical counts" will corrupt the whole dataset. If your warehouses use location codes, publish the code list alongside the survey so Storage Location entries are consistent; free-text locations like "back room" cannot be reconciled. Edit the Owning Team options to match your actual org structure before launch, since the defaults are generic functional teams. Keep discontinued items in scope even though they feel irrelevant — knowing they are still occupying space is part of the cleanup. This survey records operational observations only; it does not constitute a financial stock valuation and should not replace your accounting team's formal inventory count procedures.

@@ -1,54 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: email_verification_form
+    title: Email Verification Form
     pages:
     - id: 1
       name: first_name
       label: First name
-      hint: First name of user
+      hint: Enter your first name if you would like it added to your account.
       type: text
       options: []
       required: false
     - id: 2
       name: last_name
       label: Last name
-      hint: Last name of user
+      hint: Enter your last name if you would like it added to your account.
       type: text
       options: []
       required: false
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email address
+      hint: Enter the email address you want to verify. A verification link will be sent here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: confirm_email
-      label: Confirm email
-      hint: null
+      label: Confirm email address
+      hint: Re-enter your email address to make sure it was typed correctly.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: confirm_email
-      label: Confirm email
-      hint: null
-      type: email
+      name: phone_number
+      label: Phone number
+      hint: Optional. Enter your phone number if you would like it on your account.
+      type: text
       options: []
       required: false
     - id: 6
-      name: phone_number
-      label: Phone number
-      hint: Phone number of user
+      name: confirm_phone_number
+      label: Confirm phone number
+      hint: Optional. Re-enter your phone number only if you added one.
       type: text
       options: []
       required: false
     - id: 7
       name: country
       label: Country
-      hint: Country of user
+      hint: Select your country of residence from the list.
       type: select_one
       options:
       - United States
@@ -56,23 +56,9 @@ inputSchema:
       - Mexico
       required: false
     - id: 8
-      name: confirm_phone_number
-      label: Confirm phone number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: confirm_phone_number
-      label: Confirm phone number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: verify_email
-      label: Verify email
-      hint: null
+      label: Check your inbox
+      hint: After you submit, you will receive a verification link at the email address you provided. Open the link to confirm and activate your account.
       type: note
       options: []
       required: false

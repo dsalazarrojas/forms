@@ -4,206 +4,154 @@ inputSchema:
     title: Runway And Taxiways Inspection Survey
     pages:
     - id: 1
-      name: inspection_form
-      label: Runway and Taxiways Inspection Survey Form
-      hint: null
-      type: text
+      name: inspection_intro
+      label: Runway And Taxiways Inspection Survey
+      hint: Record the results of a runway and taxiway inspection, including the condition of the surfaces and any issues found. Complete one form per inspection.
+      type: note
       options: []
       required: false
     - id: 2
       name: airport_name
       label: Airport Name
-      hint: Enter Airport Name
+      hint: Enter the name or code of the airport that was inspected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: runways
-      label: Runways
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the name of the person who performed the inspection.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the inspection was performed.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: inspection_time
+      label: Inspection Time
+      hint: Enter the time the inspection was performed.
+      type: time
+      options: []
+      required: false
+    - id: 6
+      name: runways_inspected
+      label: Runways Inspected
+      hint: Select all runways that were inspected.
       type: select_multiple
       options:
       - Runway A
       - Runway B
       - Runway C
-      required: false
-    - id: 4
-      name: taxiways
-      label: Taxiways
-      hint: null
+      - Other
+      required: true
+    - id: 7
+      name: taxiways_inspected
+      label: Taxiways Inspected
+      hint: Select all taxiways that were inspected.
       type: select_multiple
       options:
       - Taxiway A
       - Taxiway B
       - Taxiway C
-      required: false
-    - id: 5
-      name: issue_comments
-      label: Issue Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: photos
-      label: Photos
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: issue_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Other
+      required: true
     - id: 8
-      name: issue_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: runway_condition
+      label: Runway Condition
+      hint: Select the overall condition of the runway surfaces inspected.
+      type: select_one
+      options:
+      - Good
+      - Minor Defects
+      - Major Defects
+      - Not Inspected
+      required: true
     - id: 9
-      name: issue_time_am_pm
-      label: AM/PM
-      hint: null
+      name: taxiway_condition
+      label: Taxiway Condition
+      hint: Select the overall condition of the taxiway surfaces inspected.
       type: select_one
       options:
-      - AM
-      - PM
-      - Unknown
-      required: false
+      - Good
+      - Minor Defects
+      - Major Defects
+      - Not Inspected
+      required: true
     - id: 10
-      name: inspection_completed
-      label: Inspection Completed
-      hint: null
+      name: issue_location
+      label: Issue Location
+      hint: Select where the issue was found. Choose Not Applicable if no issues were found.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Runway
+      - Taxiway
+      - Not Applicable
       required: false
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
+      name: issue_type
+      label: Issue Type
+      hint: Select the type of issue found.
+      type: select_one
+      options:
+      - Crack
+      - Debris
+      - FOD
+      - Lighting
+      - Signage
+      - Pavement
+      - Other
       required: false
     - id: 12
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
+      name: issue_severity
+      label: Issue Severity
+      hint: Select how severe the issue is.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
       required: false
     - id: 13
-      name: completed_by
-      label: Completed By
-      hint: null
+      name: issue_description
+      label: Issue Description
+      hint: Describe the issue in detail, including its exact location on the runway or taxiway.
       type: text
       options: []
       required: false
     - id: 14
-      name: issue_priority
-      label: Issue Priority
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
+      name: issue_photo
+      label: Issue Photo
+      hint: Enter the file name or path of a photo documenting the issue, if one was taken.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: issue_status
-      label: Issue Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Closed
-      - Resolved
+      name: action_required
+      label: Action Required
+      hint: Describe any action needed to address the issue and by when.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: issue_category
-      label: Category
-      hint: null
-      type: select_multiple
+      name: issue_status
+      label: Issue Status
+      hint: Select the current status of the issue.
+      type: select_one
       options:
-      - Runway
-      - Taxiway
-      - Other
+      - Open
+      - In Progress
+      - Resolved
       required: false
     - id: 17
-      name: issue_location
-      label: Location
-      hint: null
-      type: select_multiple
-      options:
-      - Runway
-      - Taxiway
-      - Other
-      required: false
-    - id: 18
-      name: issue_type
-      label: Type
-      hint: null
-      type: select_multiple
-      options:
-      - Crack
-      - Debris
-      - Other
-      required: false
-    - id: 19
-      name: issue_severity
-      label: Severity
-      hint: null
-      type: select_multiple
-      options:
-      - Not Observed
-      - Observed
-      - Critical
-      required: false
-    - id: 20
-      name: issue_description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: issue_photo
-      label: Photo
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: issue_comments
+      name: comments
       label: Comments
-      hint: null
+      hint: Add any additional notes about the inspection or the issues found.
       type: text
-      options: []
-      required: false
-    - id: 23
-      name: issue_status_comments
-      label: Status Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: issue_remark
-      label: Remark
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: issue_date
-      label: Issue Date
-      hint: null
-      type: date
       options: []
       required: false

@@ -1,41 +1,86 @@
-# shelf_life_verification_report_form - Help Guide
+# Shelf Life Verification Report Form - Help Guide
 ## Purpose
-This form is used to verify the shelf life of a batch of products or materials. It captures and documents key information about the batch, including its current status, production dates, and inspection results.
+This form records the outcome of a shelf life verification for a production batch. It is completed by a quality or production inspector and kept with the batch records. It captures the batch and product identity, production and expected expiration dates, the inspection date and result, observations, and any supporting evidence.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-1. Enter the batch information in the "Batch Info" field.
-2. Select the relevant shelf life dates from the "Shelf Life Dates" field.
-3. Choose the inspection result from the "Inspection Result" field.
-4. Provide any evidence or documentation attached to the batch in the "Evidence Attached" field.
-5. Enter the date of inspection in the "Date Inspected" field.
-6. Enter the batch number in the "Batch Number" field.
-7. Enter the batch ID in the "Batch Id" field.
-8. Enter the production date in the "Production Date" field.
-9. Enter the manufacturing date in the "Manufacturing Date" field.
-10. Select the shelf life verified status from the "Shelf Life Verified" field.
-11. Choose the batch status from the "Batch Status" field.
-12. Enter any additional notes about the batch in the "Notes" field.
-13. Select the production status from the "Production Status" field.
+1. Enter the **Inspector Name** and, optionally, the **Inspector Role or Department**.
+2. Enter the **Batch ID** and **Product Name** for the batch being verified.
+3. Enter the **Production Date**, the **Stated Shelf Life Period**, and the **Expected Expiration Date** if known.
+4. Enter the **Inspection Date** and select the **Inspection Result**.
+5. Describe your **Observations**, and indicate whether **Evidence** is attached with details of where it is stored.
+6. Optionally set the **Batch Status** and add any **Notes**, then submit the report.
 
 ## Field-by-Field Explanation
+- **Inspector Name**: Enter the name of the person performing the verification.
+  * Required: true
+  * Type: text
+  * Explanation: Attributes the report to the responsible inspector.
+- **Inspector Role or Department**: Optional. Enter the department or role the inspector belongs to.
+  * Required: false
+  * Type: text
+  * Explanation: Adds context about who performed the check.
+- **Batch ID**: Enter the batch identifier for the products being verified.
+  * Required: true
+  * Type: text
+  * Explanation: Links this report to the specific production batch.
+- **Product Name**: Enter the name of the product or material covered by this report.
+  * Required: true
+  * Type: text
+  * Explanation: Identifies what the report applies to.
+- **Production Date**: Enter the date the batch was produced.
+  * Required: true
+  * Type: date
+  * Explanation: The starting point for the shelf life period.
+- **Stated Shelf Life Period**: Optional. Enter the shelf life stated on the product, e.g. 12 months.
+  * Required: false
+  * Type: text
+  * Explanation: The shelf life claim against which the batch is verified.
+- **Expected Expiration Date**: Optional. Enter the expected expiration date for the batch.
+  * Required: false
+  * Type: date
+  * Explanation: The calculated expiration based on the production date and stated shelf life.
+- **Inspection Date**: Enter the date the shelf life verification was performed.
+  * Required: true
+  * Type: date
+  * Explanation: Records when the verification took place.
+- **Inspection Result**: Select the outcome of the shelf life verification.
+  * Required: true
+  * Type: select_one
+  * Options: Passed, Failed
+  * Explanation: The overall outcome of the check.
+- **Observations**: Optional. Describe what you inspected and any findings.
+  * Required: false
+  * Type: text
+  * Explanation: Documents the reasoning behind the result.
+- **Evidence Attached**: Select Yes if supporting documents are attached to this report.
+  * Required: false
+  * Type: select_one
+  * Options: Yes, No
+  * Explanation: Confirms whether evidence backs the report.
+- **Evidence Details**: Optional. List the documents attached or where they are stored.
+  * Required: false
+  * Type: text
+  * Explanation: Points to the records that support the verification.
+- **Batch Status**: Optional. Select the record status to apply to this batch.
+  * Required: false
+  * Type: select_one
+  * Options: Active, Inactive, Archived
+  * Explanation: An administrative flag for how the batch record is handled.
+- **Notes**: Optional. Add any other information relevant to this verification.
+  * Required: false
+  * Type: text
+  * Explanation: Space for context not captured elsewhere.
 
-* **Batch Info**: This field captures the key information about the batch, such as the batch number and ID.
-* **Shelf Life Dates**: This field allows you to select the shelf life dates for the batch.
-* **Inspection Result**: This field asks you to confirm the result of the inspection.
-* **Evidence Attached**: If there are any documents or evidence attached to the batch, you can add them here.
-* **Date Inspected**: Enter the date of the inspection.
-* **Batch Number**: Enter the batch number.
-* **Batch Id**: Enter the batch ID.
-* **Production Date**: Enter the production date.
-* **Manufacturing Date**: Enter the manufacturing date.
-* **Shelf Life Verified**: Select whether the shelf life has been verified.
-* **Batch Status**: Choose the batch status.
-* **Notes**: Add any additional comments or notes about the batch.
-* **Production Status**: Select the production status.
+## Before Publishing
+- This form documents an internal verification; it does not by itself certify regulatory or food-safety compliance. Do not present a passed result as an official shelf life approval unless the organization's quality process and any applicable regulations actually support that.
+- A failed result should trigger a defined action, such as holding the batch or opening a non-conformance record. State in your process who reviews failed reports and what happens next.
+- Keep completed reports with the batch records so results can be traced if the product is reviewed later.
+- The expected expiration date on this form should match the product labeling; if it does not, note the discrepancy in Observations.
+- Limit who can submit and sign off on the report to trained quality or production staff.
 
 ## Tips
-
-* Ensure you have all necessary information about the batch before completing this form.
-* Double-check your entries for accuracy.
-* Save a copy of the form for future reference.
+- Confirm the production date and stated shelf life against the batch records before entering them.
+- Attach or reference the evidence behind a passed or failed result so the decision is documented.
+- Add follow-up context in Notes when the result requires an action outside this form.

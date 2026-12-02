@@ -1,71 +1,38 @@
-# esports_event_stream_slot_booking - Help Guide
+# Esports Event Stream Slot Booking - Help Guide
+
 ## Purpose
-This form is used to book slots for esports events. The form is used by event staff to coordinate and manage the schedule of streamers and games across different platforms.
+Event organizers and staff use this form to reserve a broadcast slot on the main esports event stream. A request specifies the game being featured, the streamer or team hosting it, the platform, and the date, start time, and duration of the window, plus any production support the segment needs. The schedule team reviews requests, resolves conflicts, and confirms final slot times by email.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+1. Enter your name and email so the schedule team can confirm or query your request.
+2. Name the game and the streamer, caster, or team hosting the slot.
+3. Choose the streaming platform where the segment will air.
+4. Pick a slot date, start time (in the published event time zone), and duration.
+5. Describe the segment type and select any production needs from the crew.
+6. Add special requests and an optional day-of phone number.
 
-1. Enter the event slot booking details in the `Slot Booking` field at the top of the page.
-2. Select a game name from the `game_name` field.
-3. Enter the name of the streamer(s) who will be participating in the event.
-4. Select the platform(s) on which the event will be streamed.
-5. Enter the date and time of the booking in the `booking_date` and `booking_time` fields.
-6. Specify the duration of the event slot.
-7. Answer the following questions:
-* Select whether the event will have streamers (`Streamers`) or not.
-* Select whether the event will be available on platforms (`Platforms`) or not.
-* Select whether the event will be part of a schedule (`Event Schedule`) or not.
-* Answer whether the event will be available on game platforms (`Game Platforms`) or not.
-* Answer whether the event will feature game streamers (`Game Streamers`) or not.
-8. Add any additional notes about the event in the `notes` field.
-9. Enter the email and phone number of the event staff or team.
 ## Field-by-Field Explanation
-### 1. **Slot Booking** (`Slot Booking`, `text`, required)
-Enter the event slot booking details in this field.
 
-### 2. **game_name** (`game_name`, `text`, required)
-Enter the name of the game being featured in the event.
-
-### 3. **Streamer(s)** (`Streamer(s)`, `select_multiple`, required)
-Select the names of the streamer(s) participating in the event.
-
-### 4. **Platforms** (`Platforms`, `select_multiple`, required)
-Select the platform(s) on which the event will be streamed.
-
-### 5. **Booking Date** (`booking_date`, `date`, required)
-Enter the date of the event booking.
-
-### 6. **Booking Time** (`booking_time`, `time`, required)
-Enter the time of the event booking.
-
-### 7. **Slot Duration** (`Slot Duration`, `text`, required)
-Specify the duration of the event slot.
-
-### 8. **Streamers** (`Streamers`, `select_multiple`, required)
-Answer whether the event will have streamers.
-
-### 9. **Platforms** (`Platforms`, `select_multiple`, required)
-Answer whether the event will be available on platforms.
-
-### 10. **Event Schedule** (`Event Schedule`, `select_multiple`, required)
-Answer whether the event will be part of a schedule.
-
-### 11. **Game Platforms** (`Game Platforms`, `select_multiple`, required)
-Answer whether the event will be available on game platforms.
-
-### 12. **Game Streamers** (`Game Streamers`, `select_multiple`, required)
-Answer whether the event will feature game streamers.
-
-### 13. **Notes** (`notes`, `note`, required)
-Add any additional notes about the event.
-
-### 14. **Email** (`Email`, `email`, required)
-Enter the email of the event staff or team.
-
-### 15. **Phone** (`Phone`, `text`, required)
-Enter the phone number of the event staff or team.
+* **Your Name** (`requester_name`, text, required): The organizer or staff member responsible for this request.
+* **Email Address** (`email`, email, required): Where confirmation or conflict notices are sent.
+* **Game Title** (`game_title`, text, required): Official title of the game featured in the slot.
+* **Streamer or Team Name** (`streamer_name`, text, required): The channel, caster, or team hosting the broadcast.
+* **Streaming Platform** (`streaming_platform`, select one, required): Twitch, YouTube Live, Kick, Facebook Gaming, or another platform described in notes.
+* **Slot Date** (`booking_date`, date, required): The calendar date requested for the broadcast.
+* **Start Time** (`booking_time`, time, required): Requested start in the event's local time zone as shown on the main schedule.
+* **Slot Duration** (`slot_duration`, select one, required): 30 minutes up to 2 hours; longer windows need organizer approval.
+* **Segment Type** (`segment_type`, select one, optional): Gameplay showcase, tournament match, interview or panel, community night, or other.
+* **Production Needs** (`production_needs`, select multiple, optional): Commentary desk, overlays, replay support, or on-site camera - everything your segment needs from the crew.
+* **Special Requests or Notes** (`notes`, text, optional): Co-streams, stage requirements, or pre-show setup time.
+* **Phone Number** (`phone`, text, optional): Day-of contact if a slot overruns or equipment problems come up.
 
 ## Tips
-* Make sure to fill out all required fields accurately and thoroughly.
-* Double-check the information before submitting the form.
-* If you're unsure about any field, consult with event staff or team members.
+- Check the published master schedule before requesting; slots adjacent to tournament finals fill first.
+- Ask for 15 minutes of setup time in Special Requests if your segment uses overlays or an interview desk.
+- If two teams want the same window, earlier submissions usually win - the schedule team emails both parties to resolve conflicts.
+
+## Before publishing
+- Confirm the platform list matches what the event actually streams to this year, and update durations if approval rules change.
+- State the request cutoff date for the schedule somewhere visible - requests after lineup print deadlines may be rejected.
+- Make sure the time-zone convention in the Start Time hint matches how the master schedule displays times.
+- This form books the internal stream window only; it does not grant channel partnerships, revenue splits, or co-stream permissions, which are separate agreements.

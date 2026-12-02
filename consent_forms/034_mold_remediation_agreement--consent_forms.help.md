@@ -1,32 +1,30 @@
-# mold_remediation_agreement - Help Guide
+# Mold Remediation Service Agreement - Help Guide
+
 ## Purpose
-The purpose of this form is to collect client consent and information for mold remediation services.
+This form records a property owner's written authorization for a mold remediation contractor to begin work. It fixes the scope of the job, the scheduled start, whether anyone remains on site during work, and which contractor is responsible. Both parties use it as the reference point if questions about timing, access, or coverage of the work come up later.
 
 ## How To Complete This Form
-1. Fill out the form completely and accurately.
-2. Enter your name as the Client Name.
-3. Enter your email as the Client Email.
-4. Enter the Property Address where the remediation will take place.
-5. Select the Remediation Type (Yes or No).
-6. Enter the Remediation Date and Remediation Time.
-7. Select the Remediation Status (Active or Inactive).
-8. Enter any Comments regarding the remediation.
-9. Enter the Assigned to person or team responsible for the remediation.
-10. The form will automatically fill out the Created At field with the current date and time.
+1. Enter your name, email, and the full property address.
+2. Choose the scope of work that matches the agreed plan and confirm the start date and time.
+3. Tell the crew whether the property will be occupied and add any access notes.
+4. Name the contractor performing the work, then answer the authorization question and sign.
 
 ## Field-by-Field Explanation
-* **Client Name** (Client Name, text, required): Enter your name as the client.
-* **Client Email** (Client Email, email, required): Enter your email address.
-* **Property Address** (Property Address, text, required): Enter the address of the property where the remediation will take place.
-* **Remediation Type** (Remediation Type, select_one, required): Select Yes if you consent to remediation, No otherwise.
-* **Remediation Date** (Remediation Date, date, required): Enter the date of the remediation.
-* **Remediation Time** (Remediation Time, time, required): Enter the time of the remediation.
-* **Remediation Status** (Remediation Status, select_multiple, required): Select Active or Inactive to indicate the current status of the remediation.
-* **Comments** (Comments, text, required): Enter any additional comments regarding the remediation.
-* **Assigned to** (Assigned to, text, required): Enter the person or team responsible for the remediation.
-* **Created At** (Created At, text, required): This field is automatically filled out by the system and indicates when the form was created.
+* **Client Full Name** (`client_name`, text): Owner or authorized representative approving the work.
+* **Email Address** (`client_email`, email): For schedules, invoices, and the completion report.
+* **Property Address** (`property_address`, text): Where the remediation happens.
+* **Scope of Work** (`remediation_type`, select_one): From single-room removal to HVAC work or clearance testing only.
+* **Scheduled Start Date** (`remediation_date`, date): When work begins.
+* **Scheduled Start Time** (`remediation_time`, time): Approximate crew arrival time.
+* **Occupancy During Work** (`remediation_status`, select_one): Whether occupants stay on site during removal.
+* **Access and Site Notes** (`comments`, text): Gate codes, pets, parking, or health concerns for the crew.
+* **Remediation Contractor** (`assigned_to`, text): The company or technician doing the work.
+* **What This Agreement Covers** (`created_at`, note): Explains that results depend on fixing the moisture source and recommends independent verification testing.
+* **Work Authorization Decision** (`client_consent`, select_one): Your yes-or-no approval of the described scope.
+* **Client Signature** (`client_signature`, text): Typing your legal name signs the authorization.
 
-## Tips
-* Please ensure that you fill out the form accurately and thoroughly.
-* Only submit the form if you are the actual client or authorized representative.
-* If you have any questions or concerns, please reach out to the assigned person or team.
+## Before publishing
+- Attach the itemized estimate and full contract terms; this form records authorization but does not itself state pricing, payment schedule, or warranty terms.
+- Do not promise complete mold elimination. Results depend on correcting the underlying moisture problem, and the agreement should say so explicitly.
+- Offer clients independent post-remediation verification. In several states, using the same firm for remediation and its own clearance testing is restricted — check your state's licensing rules for mold assessors and remediators before publishing.
+- Advise occupants with asthma, allergies, or compromised immune systems to discuss staying elsewhere during heavy removal work with their physician; this form makes no medical determination.

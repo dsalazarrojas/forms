@@ -1,97 +1,148 @@
 inputSchema:
   type: object
   properties:
-    title: quick_release_steering_wheel_installation_checklist
+    title: Quick Release Steering Wheel Installation Checklist
     pages:
     - id: 1
-      name: make_note
-      label: Make
-      hint: null
+      name: vehicle_make
+      label: Vehicle Make
+      hint: Enter the vehicle make (e.g., Honda, Ford, Toyota)
       type: text
       options: []
       required: true
     - id: 2
-      name: model_year
-      label: model_year
-      hint: null
-      type: number
+      name: vehicle_model
+      label: Vehicle Model
+      hint: Enter the vehicle model (e.g., Civic, Mustang, Camry)
+      type: text
       options: []
       required: true
     - id: 3
-      name: vehicle_type
-      label: vehicle_type
-      hint: null
-      type: select_multiple
+      name: model_year
+      label: Model Year
+      hint: Enter the four-digit model year (e.g., 2019)
+      type: number
+      options: []
+      required: true
+    - id: 4
+      name: drivetrain
+      label: Drivetrain
+      hint: Select the drivetrain configuration for this vehicle
+      type: select_one
       options:
-      - 4WD
       - FWD
       - RWD
       - AWD
-      - AT
-      - MT
-      required: true
-    - id: 4
-      name: vehicle_condition
-      label: vehicle_condition
-      hint: null
-      type: select_one
-      options:
-      - new
-      - used
-      - certified preowned
+      - 4WD
       required: true
     - id: 5
-      name: steering_wheel_type
-      label: steering_wheel_type
-      hint: null
+      name: transmission_type
+      label: Transmission Type
+      hint: Select the transmission type
       type: select_one
       options:
-      - quick release
-      - power locking
-      - manual
+      - Automatic
+      - Manual
       required: true
     - id: 6
-      name: installation_method
-      label: installation_method
-      hint: null
-      type: select_multiple
+      name: vehicle_condition
+      label: Vehicle Condition
+      hint: Select the current condition of the vehicle
+      type: select_one
       options:
-      - bolt on
-      - press fit
-      - snap on
+      - New
+      - Used
+      - Certified Pre-Owned
       required: true
     - id: 7
-      name: installation_location
-      label: installation_location
-      hint: null
-      type: date
-      options: []
+      name: steering_wheel_type
+      label: Steering Wheel Type Being Installed
+      hint: Select the type of steering wheel being installed
+      type: select_one
+      options:
+      - Quick Release
+      - Standard
+      - Aftermarket Fixed Hub
       required: true
     - id: 8
-      name: installation_notes
-      label: installation_notes
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 9
-      name: customer_signature
-      label: customer_signature
-      hint: null
-      type: email
+      name: hub_adapter_model
+      label: Hub Adapter Model
+      hint: Enter the hub adapter or boss kit model number
+      type: text
       options: []
       required: false
+    - id: 9
+      name: installation_method
+      label: Installation Method
+      hint: Select how the quick-release hub will be attached
+      type: select_one
+      options:
+      - Bolt-On
+      - Weld-On
+      - Splined Adapter
+      required: true
     - id: 10
-      name: mechanic_signature
-      label: mechanic_signature
-      hint: null
-      type: email
+      name: installation_location
+      label: Installation Location
+      hint: Where will the installation be performed? (e.g., Main Garage, Trackside Shop)
+      type: text
       options: []
       required: true
     - id: 11
+      name: airbag_disabled_ack
+      label: Airbag System Acknowledgment
+      hint: Confirm you understand the factory airbag will be disabled or removed
+      type: select_one
+      options:
+      - I understand the airbag will be disabled
+      - Not applicable — no factory airbag
+      required: true
+    - id: 12
+      name: safety_checks
+      label: Pre-Installation Safety Checks Completed
+      hint: Select all checks you have completed before installation
+      type: select_multiple
+      options:
+      - Battery disconnected
+      - Steering column inspected for play or damage
+      - Hub and spline compatibility verified
+      - Torque specifications reviewed
+      - Horn and electrical connections mapped
+      required: true
+    - id: 13
+      name: installation_notes
+      label: Installation Notes
+      hint: Note any issues, modifications, or special instructions
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: installer_name
+      label: Installer Name
+      hint: Enter the full name of the person performing the installation
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: customer_name
+      label: Customer Name
+      hint: Enter the customer or vehicle owner name
+      type: text
+      options: []
+      required: true
+    - id: 16
       name: date_installed
-      label: date_installed
-      hint: null
+      label: Date Installed
+      hint: Select the date the installation was completed
       type: date
       options: []
+      required: true
+    - id: 17
+      name: post_install_verification
+      label: Post-Installation Verification
+      hint: Confirm post-install checks (steering play, lock, horn, quick-release function)
+      type: select_one
+      options:
+      - All checks passed
+      - Issues found — see notes
       required: true

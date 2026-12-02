@@ -1,222 +1,93 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
     title: Virtual Classroom Registration Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: full_name
+      label: Participant name
+      hint: Enter the name to display on the class roster.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email address
+      hint: Joining instructions and reminders will be sent here.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: organization
+      label: Organization or school
+      hint: 'Optional: enter your employer, school, or group.'
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: session_name
+      label: Class or session
+      hint: Enter the course title and date you want to attend.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: experience_level
+      label: Current experience level
+      hint: Choose the level that best matches the class topic.
+      type: select_one
+      options:
+      - New to the topic
+      - Some experience
+      - Regular user
+      - Advanced
+      required: true
     - id: 6
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
+      name: timezone
+      label: Timezone
+      hint: Include your UTC offset or nearest city so times can be confirmed.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: classroom_id
-      label: Classroom ID
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: device_readiness
+      label: Device readiness
+      hint: Confirm access to a supported device and stable connection.
+      type: select_one
+      options:
+      - Ready
+      - Need setup guidance
+      - Not sure
+      required: true
     - id: 8
-      name: classroom_name
-      label: Classroom Name
-      hint: null
+      name: learning_goals
+      label: Learning goals
+      hint: Describe what you want to be able to do after the session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: classroom_type
-      label: Classroom Type
-      hint: null
+      name: accessibility_needs
+      label: Accessibility or participation needs
+      hint: Request captions, interpretation, breaks, materials, or another accommodation.
       type: text
       options: []
       required: false
     - id: 10
-      name: student_id
-      label: Student ID
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reminder_consent
+      label: Class reminders
+      hint: Choose whether to receive logistical reminders for this registration.
+      type: select_one
+      options:
+      - Yes, send reminders
+      - No reminders
+      required: true
     - id: 11
-      name: student_number
-      label: Student Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: instructor_id
-      label: Instructor ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: instructor_name
-      label: Instructor Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: course_id
-      label: Course ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: course_name
-      label: Course Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: course_duration
-      label: Course Duration
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: course_description
-      label: Course Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: classroom_size
-      label: Classroom Size
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: classroom_capacity
-      label: Classroom Capacity
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: classroom_equipment
-      label: Classroom Equipment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: classroom_room_type
-      label: Classroom Room Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: classroom_address
-      label: Classroom Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: classroom_postal_code
-      label: Classroom Postal Code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: classroom_city
-      label: Classroom City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: classroom_country
-      label: Classroom Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: student_attendance
-      label: Student Attendance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: student_status
-      label: Student Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: student_notes
-      label: Student Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: student_signature
-      label: Student Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: instructor_attendance
-      label: Instructor Attendance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: instructor_signature
-      label: Instructor Signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: attendance_terms
+      label: Attendance terms
+      hint: Confirm that you reviewed the cancellation and participation terms.
+      type: select_one
+      options:
+      - I agree
+      required: true

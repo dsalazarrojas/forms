@@ -1,70 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: ui_designer_application_form
+    title: UI Designer Job Application
     pages:
     - id: 1
-      name: application_form
-      label: application_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: applicant_information
-      label: applicant_information
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Work or personal email where we can contact you about your application
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: portfolio
-      label: portfolio
-      hint: null
-      type: note
+      name: phone
+      label: Phone Number
+      hint: Phone number for interview scheduling
+      type: text
       options: []
       required: false
     - id: 4
-      name: experience
-      label: experience
-      hint: null
+      name: portfolio_url
+      label: Portfolio URL
+      hint: Link to your portfolio site, Behance, or Dribbble profile
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: upload_files
-      label: upload_files
-      hint: null
+      name: years_experience
+      label: Years of UI Design Experience
+      hint: Select your total years of professional UI design work
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1-2 years
+      - 3-5 years
+      - 6-10 years
+      - 10+ years
+      required: true
+    - id: 6
+      name: primary_tools
+      label: Primary Design Tools
+      hint: Select the tools you use most frequently
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: upload_file
-      label: upload_file
-      hint: null
-      type: text
-      options: []
+      - Figma
+      - Sketch
+      - Adobe XD
+      - Framer
+      - Illustrator
+      - Other
       required: false
     - id: 7
-      name: upload_portfolio
-      label: upload_portfolio
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: employment_type
+      label: Employment Type Sought
+      hint: Select the work arrangement you are seeking
+      type: select_one
+      options:
+      - Full-Time
+      - Part-Time
+      - Contract
+      - Freelance
+      required: true
     - id: 8
-      name: upload_resume
-      label: upload_resume
-      hint: null
-      type: text
+      name: cover_letter
+      label: Cover Letter or Introduction
+      hint: Briefly introduce yourself and why you are a fit for this UI designer role
+      type: note
       options: []
       required: false
     - id: 9
-      name: upload_cover_letter
-      label: upload_cover_letter
-      hint: null
+      name: resume_link
+      label: Resume Link or Attachment Note
+      hint: Paste a link to your resume or note how you will provide it if upload is separate
       type: text
       options: []
       required: false

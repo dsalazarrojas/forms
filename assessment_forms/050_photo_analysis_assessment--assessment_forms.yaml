@@ -1,84 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: photo_analysis_assessment
+    title: Photo Analysis Assessment Form
     pages:
     - id: 1
-      name: user_details
-      label: User Details
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the person conducting the assessment
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: image_review
-      label: Image Review
-      hint: null
-      type: text
+      name: assessor_email
+      label: Assessor Email
+      hint: Enter the email where results should be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: image_details
-      label: Image Details
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date of this assessment
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: photo_subject
+      label: Photo Subject or Title
+      hint: Enter a short title describing the image content
       type: text
       options: []
-      required: false
-    - id: 4
-      name: analysis
-      label: Analysis
-      hint: null
-      type: select_one
-      options:
-      - Not Required
-      - Required
-      required: false
+      required: true
     - id: 5
-      name: photo_upload
-      label: Photo Upload
-      hint: null
+      name: photo_source
+      label: Photo Source
+      hint: Describe where the photo came from or how it was obtained
       type: text
       options: []
       required: false
     - id: 6
       name: photo_url
-      label: Photo URL
-      hint: null
+      label: Photo URL or Reference Link
+      hint: Paste the link to the hosted image or archive reference
       type: text
       options: []
       required: false
     - id: 7
-      name: upload_photo
-      label: Upload Photo
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: analysis_purpose
+      label: Purpose of Analysis
+      hint: Select the primary reason for analyzing this photo
+      type: select_one
+      options:
+      - Educational Assessment
+      - Research or Documentation
+      - Quality or Compliance Review
+      - Creative Critique
+      - Other
+      required: true
     - id: 8
-      name: photo_date
-      label: Photo Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: composition_rating
+      label: Composition Rating
+      hint: Rate the overall composition of the photo
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Adequate
+      - Needs Improvement
+      required: true
     - id: 9
-      name: photo_time
-      label: Photo Time
-      hint: null
-      type: time
-      options: []
+      name: technical_quality
+      label: Technical Quality
+      hint: Rate focus, exposure, and clarity
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Adequate
+      - Needs Improvement
       required: false
     - id: 10
-      name: photo_location
-      label: Photo Location
-      hint: null
+      name: key_observations
+      label: Key Observations
+      hint: Describe what is visible, context, and notable visual elements
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: interpretation
+      label: Interpretation and Significance
+      hint: Explain what the image communicates or why it matters
       type: text
       options: []
       required: false
-    - id: 11
-      name: image_size
-      label: Image Size
-      hint: null
+    - id: 12
+      name: recommendations
+      label: Recommendations or Next Steps
+      hint: Suggest follow-up actions, edits, or further analysis
       type: text
       options: []
       required: false

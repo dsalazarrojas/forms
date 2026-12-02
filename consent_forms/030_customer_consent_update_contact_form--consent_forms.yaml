@@ -1,74 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: customer_consent_update_contact_form
+    title: Customer Marketing Consent and Contact Update Form
     pages:
     - id: 1
       name: first_name
-      label: First Name
-      hint: null
+      label: Customer First Name
+      hint: The customer's first name, spelled the way they write it.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
-      label: Last Name
-      hint: null
+      label: Customer Last Name
+      hint: The customer's last or family name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: The customer's current email address, updated here if it has changed.
       type: email
       options: []
       required: true
     - id: 4
       name: consent
-      label: Consent
-      hint: null
+      label: Marketing Consent Status
+      hint: Record the customer's current decision about receiving marketing
+        messages from your organization.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Maybe
+      - 'Yes - customer agreed to be contacted'
+      - 'No - customer declined contact'
+      - Pending - waiting for the customer's answer
       required: true
     - id: 5
       name: phone
       label: Phone Number
-      hint: null
-      type: number
+      hint: The best number for reaching the customer, including country code if
+        outside your region.
+      type: text
       options: []
       required: true
     - id: 6
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Update Notes
+      hint: What changed in this update and any context, such as the date consent
+        was given verbally.
+      type: text
       options: []
       required: false
     - id: 7
       name: assigned_to
-      label: Assigned To
-      hint: null
+      label: Assigned Team Member
+      hint: The staff member responsible for following up with this customer.
       type: text
       options: []
       required: true
     - id: 8
       name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      label: Assigned Follow-Up Tools
+      hint: Tools this team member may use for follow-up. Select at least one when
+        the consent status is Yes.
       type: select_multiple
       options:
-      - ChatJimmy
-      - Emailer
-      - PhoneBot
+      - ChatJimmy - live chat outreach
+      - Emailer - email campaigns
+      - PhoneBot - automated phone calls
       required: false
     - id: 9
       name: output_file
-      label: Output File
-      hint: null
+      label: Consent Record Reminder
+      hint: Note where proof of consent is stored, such as a call recording ID,
+        signed PDF, or confirmation email.
       type: note
       options: []
       required: false

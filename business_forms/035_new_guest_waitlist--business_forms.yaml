@@ -1,60 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: new_guest_waitlist
+    title: New Guest Waitlist Form
     pages:
     - id: 1
-      name: new_guest_waitlist
-      label: new guest waitlist
-      hint: null
+      name: guest_name
+      label: Guest Name
+      hint: Enter the primary guest's full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - business forms
-      - other
-      required: false
-    - id: 3
-      name: description
-      label: description
-      hint: null
+      name: guest_phone
+      label: Phone Number
+      hint: Enter a mobile number where you can be reached
       type: text
+      options: []
+      required: true
+    - id: 3
+      name: guest_email
+      label: Email Address
+      hint: Enter your email for confirmation, if available
+      type: email
       options: []
       required: false
     - id: 4
-      name: assigned_tool
-      label: assigned tool
-      hint: null
+      name: party_size
+      label: Party Size
+      hint: How many guests are in your party?
       type: select_one
       options:
-      - chatjimmy
-      - other
-      required: false
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7 or more
+      required: true
     - id: 5
-      name: form_ids
-      label: form ids
-      hint: null
-      type: text
+      name: visit_date
+      label: Preferred Date
+      hint: Select the date you would like to visit
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: output_file
-      label: output file
-      hint: null
-      type: text
+      name: visit_time
+      label: Preferred Time
+      hint: Select your preferred arrival time
+      type: time
       options: []
-      required: false
+      required: true
     - id: 7
-      name: assigned_user
-      label: assigned user
-      hint: null
+      name: occasion
+      label: Occasion
+      hint: Select the reason for your visit, if any
       type: select_one
       options:
-      - assigned user
-      - other
+      - Regular visit
+      - Birthday or anniversary
+      - Business meeting
+      - First-time visit
+      - Other
       required: false
+    - id: 8
+      name: seating_preference
+      label: Seating Preference
+      hint: Select your seating preference
+      type: select_one
+      options:
+      - No preference
+      - Indoor
+      - Outdoor / Patio
+      - Quiet area
+      - Accessible seating
+      required: false
+    - id: 9
+      name: special_requests
+      label: Special Requests or Notes
+      hint: Tell us about allergies, accessibility needs, or other requests
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: consent
+      label: Contact Consent
+      hint: How should we notify you when your table is ready?
+      type: select_one
+      options:
+      - Call my phone
+      - Text message (SMS)
+      - Either call or text
+      required: true

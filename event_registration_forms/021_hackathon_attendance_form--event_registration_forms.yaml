@@ -17,78 +17,81 @@ inputSchema:
     - id: 1
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Your full name as registered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: The email address you used to register.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: A phone number in case the organizers need to reach you.
       type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: team_name
+      label: Team Name
+      hint: Your team name, if you're part of a team.
       type: text
       options: []
       required: false
     - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: track_category
+      label: Hackathon Track
+      hint: The track you're participating in.
+      type: select_one
+      options:
+      - Web Development
+      - Mobile Apps
+      - AI and Machine Learning
+      - Data and Analytics
+      - Hardware and IoT
+      - Design and UX
+      - Other
+      required: true
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: text
+      name: attendance_date
+      label: Attendance Date
+      hint: The day you attended the hackathon.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: text
+      name: check_in_time
+      label: Check-In Time
+      hint: Your check-in time at the venue.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 8
       name: attendance_status
       label: Attendance Status
-      hint: null
+      hint: How you took part in the event.
       type: select_one
       options:
-      - Registered
       - Attended
-      - Not Attended
-      required: false
+      - Attended Remotely
+      - Left Early
+      - Did Not Attend
+      required: true
     - id: 9
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Category 1
-      - Category 2
-      - Category 3
-      - Category 4
-      - Category 5
-      required: false
-    - id: 10
       name: participant_id
       label: Participant ID
-      hint: null
+      hint: Your registration or participant ID, if you were given one.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: notes
+      label: Notes
+      hint: Anything else the organizers should know, such as dietary needs or accessibility requirements.
       type: text
       options: []
       required: false

@@ -1,65 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: trading_plan_form
+    title: Personal Trading Plan Form
     pages:
     - id: 1
-      name: trading_plan_form
-      label: Trading Plan Form
-      hint: null
+      name: trader_name
+      label: Trader Name
+      hint: Your full name as it appears on your brokerage account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
+      name: trader_email
+      label: Email Address
+      hint: Where we can send a copy of your plan summary.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: trading_behavior
-      label: Trading Behavior
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: risk_tolerance
-      label: Risk Tolerance
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: profit_goal
-      label: Profit Goal
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: investment_strategy
-      label: Investment Strategy
-      hint: null
+      name: trading_experience
+      label: Trading Experience Level
+      hint: Select the level that best describes your experience.
       type: select_one
       options:
-      - Select one
-      - Other
-      required: false
-    - id: 7
-      name: asset_allocation
-      label: Asset Allocation
-      hint: null
+      - Beginner (less than 1 year)
+      - Intermediate (1-3 years)
+      - Advanced (3+ years)
+      - Professional
+      required: true
+    - id: 4
+      name: trading_markets
+      label: Markets You Trade
+      hint: Select all markets you actively trade.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Stocks / ETFs
+      - Options
+      - Futures
+      - Forex
+      - Cryptocurrency
+      - Other
+      required: true
+    - id: 5
+      name: investment_strategy
+      label: Primary Investment Strategy
+      hint: Choose the strategy that best describes your approach.
+      type: select_one
+      options:
+      - Day Trading
+      - Swing Trading
+      - Position Trading
+      - Scalping
+      - Long-Term Investing
+      - Other
+      required: true
+    - id: 6
+      name: risk_tolerance
+      label: Risk Tolerance
+      hint: How much portfolio loss can you tolerate on a single trade?
+      type: select_one
+      options:
+      - Conservative (risk 1% or less per trade)
+      - Moderate (risk 1-2% per trade)
+      - Aggressive (risk more than 2% per trade)
+      required: true
+    - id: 7
+      name: profit_goal
+      label: Monthly Profit Goal
+      hint: Your target return for the month, e.g., 5% or $1,000.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: risk_free_rate
-      label: Risk Free Rate
-      hint: null
-      type: number
+      name: max_loss_limit
+      label: Maximum Monthly Loss Limit
+      hint: The loss level at which you will stop trading for the month.
+      type: text
       options: []
+      required: false
+    - id: 9
+      name: asset_allocation
+      label: Planned Asset Allocation
+      hint: Briefly describe how you plan to divide capital across markets or positions.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: entry_criteria
+      label: Entry Criteria
+      hint: What conditions must be met before you enter a trade?
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: exit_criteria
+      label: Exit Criteria
+      hint: What conditions trigger you to close a trade, including stop-loss and take-profit rules?
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: review_frequency
+      label: Plan Review Frequency
+      hint: How often will you review and adjust this plan?
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - Quarterly
+      - As needed
       required: false

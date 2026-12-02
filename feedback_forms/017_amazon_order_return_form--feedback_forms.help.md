@@ -1,78 +1,78 @@
 # Amazon Order Return Form - Help Guide
+
 ## Purpose
-The Amazon Order Return Form is used to provide information about an order return, including order details, return reason, return resolution, and return shipping information.
+
+This form captures everything needed to process a customer's return: the order and item details, the reason for the return, the preferred resolution, and how the item will be shipped back. A customer who purchased from this seller completes it, and the seller or returns team uses the answers to authorize the return, issue a label or refund, and arrange pickup or drop-off. It also collects optional product and seller feedback that helps improve listings and service.
 
 ## How To Complete This Form
-1. Start by filling out the order information section. This includes:
-	* Order Number: Enter the order number for the order you are returning. This can be found in your confirmation email.
-	* Order Date: Enter the date you received the order.
-2. Next, fill out the customer information section. This includes:
-	* First Name: Enter your first name.
-	* Last Name: Enter your last name.
-	* Email Address: Enter your email address.
-	* Phone Number: Enter your phone number.
-3. The item details section should be filled out with:
-	* Item Name: Enter the product title.
-	* Item SKU/ASIN: Enter the item SKU/ASIN if available.
-	* Quantity to Return: Enter the number of items you are returning.
-4. The return reason section is used to select the reason for return:
-	* Reason for Return: Select the primary reason for return from the list.
-	* Please Provide More Details: Enter any additional information about the return reason.
-5. The return resolution section is used to select the preferred resolution:
-	* What Resolution Would You Prefer: Select the preferred resolution from the list.
-6. The return shipping section should be filled out with:
-	* Return Shipping Method: Select the method for returning the item.
-	* Do You Need a Return Shipping Label: Select if you need the label to be emailed to you.
-7. If applicable, fill out the return shipping address:
-	* Pickup Address: Enter the address for pickup if scheduling pickup.
-8. The product feedback section is used to provide feedback about the product:
-	* Product Rating: Rate the product's quality.
-	* How Would You Rate Product Quality: Rate the product's quality.
-	* Did the Product Match Its Description: Select if the product matched its description.
-	* Would You Recommend This Product: Select if you would recommend the product.
-9. The seller feedback section is used to provide feedback about the seller:
-	* Seller Rating: Rate the seller's rating.
-	* Seller Communication Rating: Rate the seller's communication.
-10. Finally, provide any additional comments:
-	* Additional Comments: Enter any additional comments about the return.
-11. Lastly, grant permission for Amazon to contact you about the return:
-	* May We Contact You About This Return: Select yes to grant permission.
+
+1. Fill in the order information first - you will find the order number and order date in your confirmation email.
+2. Enter your contact details so the returns team can confirm the return.
+3. Describe the item, the quantity to return, and its current condition.
+4. Select the reason for the return and describe the issue in as much detail as possible.
+5. Choose your preferred resolution and, if applicable, how you want the refund issued.
+6. Select how you will send the item back and whether you need a return shipping label.
+7. Optionally rate the product and seller, then submit.
 
 ## Field-by-Field Explanation
 
-* **Order Number (2)**: Enter the order number for the order you are returning. This can be found in your confirmation email.
-* **Order Date (3)**: Enter the date you received the order.
-* **First Name (5)**: Enter your first name.
-* **Last Name (6)**: Enter your last name.
-* **Email Address (7)**: Enter your email address. This will be used for return confirmation.
-* **Phone Number (8)**: Enter your phone number.
-* **Item Name (10)**: Enter the product title.
-* **Item SKU/ASIN (11)**: Enter the item SKU/ASIN if available.
-* **Quantity to Return (12)**: Enter the number of items you are returning.
-* **Item Condition (13)**: Select the current condition of the item.
-* **Is Original Packaging Included (14)**: Select if the original packaging is included.
-* **Reason for Return (16)**: Select the primary reason for return from the list.
-* **Please Provide More Details (17)**: Enter any additional information about the return reason.
-* **Return Reason Detail (17)**: Enter any additional information about the return reason.
-* **Upload Photos of Issue (18)**: If the item is damaged or defective, upload photos to support your return reason.
-* **What Resolution Would You Prefer (20)**: Select the preferred resolution from the list.
-* **Preferred Refund Method (21)**: Select if you have a preferred refund method.
-* **Preferred Refund Method (21)**: Select the preferred refund method from the list.
-* **Return Shipping Method (24)**: Select the method for returning the item.
-* **Do You Need a Return Shipping Label (25)**: Select if you need the label to be emailed to you.
-* **Pickup Address (26)**: Enter the address for pickup if scheduling pickup.
-* **Product Rating (28)**: Rate the product's quality.
-* **How Would You Rate Product Quality (29)**: Rate the product's quality.
-* **Did the Product Match Its Description (30)**: Select if the product matched its description.
-* **Would You Recommend This Product (31)**: Select if you would recommend the product.
-* **Seller Rating (33)**: Rate the seller's rating.
-* **Seller Communication Rating (34)**: Rate the seller's communication.
-* **Additional Comments (36)**: Enter any additional comments about the return.
-* **May We Contact You About This Return (37)**: Select yes to grant permission for Amazon to contact you about the return.
+**Order Information**
+- **Order Number** - Enter the order number, found in your confirmation email.
+- **Order Date** - Select the date you placed the order.
+
+**Customer Information**
+- **First Name** - Enter your first name.
+- **Last Name** - Enter your last name.
+- **Email Address** - Enter your email address, used for return confirmation.
+- **Phone Number** - Enter a phone number where the returns team can reach you.
+
+**Item Details**
+- **Item Name** - Enter the product title.
+- **Item SKU/ASIN** - Enter the item SKU or ASIN if available.
+- **Quantity to Return** - Enter how many units of this item you are returning.
+- **Item Condition** - Select the current condition of the item.
+- **Is Original Packaging Included** - Select how much of the original packaging is included.
+- **Photo or Issue Description** - If the item is damaged or defective, describe the issue in detail.
+
+**Return Reason**
+- **Reason for Return** - Select the primary reason for the return.
+- **Please Provide More Details** - Explain your reason for the return.
+
+**Preferred Resolution**
+- **What Resolution Would You Prefer** - Select the outcome you would prefer, such as a refund, exchange, or replacement.
+- **Preferred Refund Method** - Select how you want the refund issued, if applicable.
+- **Replacement Item Details** - If you are requesting an exchange, describe the replacement you want.
+
+**Return Shipping**
+- **Return Shipping Method** - Select how you will send the item back.
+- **Do You Need a Return Shipping Label** - Select whether you need a prepaid return label from us.
+- **Pickup Address** - Enter the address for pickup if you are scheduling a pickup.
+
+**Product Feedback**
+- **Product Rating** - Rate the product on a scale of 1 to 5 stars.
+- **How Would You Rate Product Quality** - Rate the overall quality of the product.
+- **Did the Product Match Its Description** - Select how closely the product matched its description.
+- **Would You Recommend This Product** - Select whether you would recommend this product to others.
+
+**Seller Feedback**
+- **Seller Rating** - Rate the seller, or select "N/A" if the item was sold directly by the marketplace.
+- **Seller Communication Rating** - Rate the seller's communication, if applicable.
+
+**Additional Information**
+- **Additional Comments** - Add anything else you would like to share about the return.
+- **May We Contact You About This Return** - Select "Yes" if the returns team may contact you with updates or questions.
+- **Date of Return Request** - Select the date you are submitting this return request.
 
 ## Tips
 
-* Make sure to fill out all the required fields to complete the form.
-* If the item is damaged or defective, upload photos to support your return reason.
-* If you are unsure about any field, please contact Amazon customer service for assistance.
-* This form is intended to facilitate a smooth return process. Please be as detailed as possible when filling out the form.
+- Fill in all required fields so the return can be processed without follow-up emails.
+- Keep the original packaging if you can - it helps the item arrive back undamaged.
+- Describe defects or damage specifically; detailed descriptions speed up refunds and replacements.
+- Keep your return confirmation and any shipping label you print until the return is complete.
+
+## Before publishing
+
+- The options that reference brand-specific drop-off locations and "Amazon gift card" are placeholders based on one marketplace's return flow. Replace them with the drop-off options, refund methods, and return window your business actually supports.
+- If your business is not affiliated with the marketplace named in the title, adjust the title and copy so the form does not imply you are the marketplace itself or speak on its behalf.
+- This form is a returns intake record, not a refund guarantee. State your actual return policy (time limit, condition requirements, who pays shipping) in your terms before publishing.
+- Decide where completed return forms and any issue photos are stored, and how long they are kept for dispute resolution.

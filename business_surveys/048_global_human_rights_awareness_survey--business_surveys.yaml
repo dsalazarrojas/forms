@@ -4,73 +4,53 @@ inputSchema:
     title: Global Human Rights Awareness Survey
     pages:
     - id: 1
-      name: form_start
-      label: Introduction Page
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: awareness_level
+      label: How familiar are you with the concept of human rights?
+      hint: Choose the option that best reflects your familiarity.
+      type: select_one
+      options:
+      - Very familiar
+      - Somewhat familiar
+      - Not very familiar
+      - Not familiar at all
+      required: true
     - id: 2
-      name: introduction_1
-      label: What is the Global Human Rights Awareness Survey?
-      hint: null
-      type: text
-      options: []
+      name: daily_importance
+      label: How important are human rights in your daily life?
+      hint: Select the answer that reflects your view.
+      type: select_one
+      options:
+      - Very Important
+      - Somewhat important
+      - Not very important
+      - Not at all important
       required: true
     - id: 3
-      name: introduction_2
-      label: This form template was built with Jotform Form Builder.
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: page_2
-      label: Knowledge and attitudes
-      hint: null
+      name: universal_belief
+      label: Do you believe human rights are universal?
+      hint: Pick the answer that best matches your opinion.
       type: select_one
       options:
-      - Strongly Agree
-      - Agree
-      - Disagree
-      - Disagree Strongly
+      - 'Yes'
+      - 'No'
+      - Undecided
+      - Depends
+      required: true
+    - id: 4
+      name: country_enforcement
+      label: Do you think human rights are enforced in your country?
+      hint: Choose the answer that best reflects your experience.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Undecided
+      - Depends
       required: true
     - id: 5
-      name: introduction_3
-      label: Customize questions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: introduction_4
-      label: Streamline data collection
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: page_2
-      label: How do you rate the importance of human rights in your daily life?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: page_3
-      label: Do you believe that human rights are universal?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Undecided
-      - Depends
-      required: true
-    - id: 9
-      name: page_4
-      label: Do you think human rights are enforced in your country?
-      hint: null
+      name: community_enforcement
+      label: Do you think human rights are enforced in your community?
+      hint: Choose the answer that best reflects your experience.
       type: select_one
       options:
       - 'Yes'
@@ -78,10 +58,53 @@ inputSchema:
       - Undecided
       - Depends
       required: true
+    - id: 6
+      name: organization_enforcement
+      label: Do you think human rights are respected in your school or workplace?
+      hint: Choose the answer that best reflects your experience.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Undecided
+      - Depends
+      required: true
+    - id: 7
+      name: violations_witnessed
+      label: Have you experienced or witnessed human rights violations in your community, school, or workplace?
+      hint: You may choose Prefer not to say if you do not wish to answer.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Undecided
+      - Prefer not to say
+      required: true
+    - id: 8
+      name: promotion_importance
+      label: How important is it that human rights are promoted in your community, school, or organization?
+      hint: Select the option that matches your view.
+      type: select_one
+      options:
+      - Very Important
+      - Somewhat important
+      - Not very important
+      required: true
+    - id: 9
+      name: education_role
+      label: How important is education in promoting human rights?
+      hint: Select the option that matches your view.
+      type: select_one
+      options:
+      - Very Important
+      - Somewhat important
+      - Not very important
+      - Not sure
+      required: true
     - id: 10
-      name: page_4
-      label: Do you think human rights are enforced in your community?
-      hint: null
+      name: government_role
+      label: Should the government do more to protect human rights?
+      hint: Choose the answer that best matches your opinion.
       type: select_one
       options:
       - 'Yes'
@@ -90,111 +113,9 @@ inputSchema:
       - Depends
       required: true
     - id: 11
-      name: page_5
-      label: Do you think human rights are enforced in your school/organization?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Undecided
-      - Depends
-      required: true
-    - id: 12
-      name: page_6
-      label: Have you ever experienced or witnessed human rights violations in your
-        community or school?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Undecided
-      - Depends
-      required: true
-    - id: 13
-      name: page_7
-      label: Have you ever experienced or witnessed human rights violations in your
-        family?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Depends
-      - Undecided
-      required: true
-    - id: 14
-      name: page_8
-      label: Have you ever experienced or witnessed human rights violations in your
-        work or school life?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Undecided
-      - Depends
-      required: true
-    - id: 15
-      name: page_9
-      label: Do you believe that human rights apply to all people regardless of their
-        nationality, race, gender, or religion?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Undecided
-      - Depends
-      required: true
-    - id: 16
-      name: page_10
-      label: Do you think human rights are enforced by the government?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Undecided
-      - Depends
-      required: true
-    - id: 17
-      name: page_11
-      label: How important is it for you that human rights are promoted in your community/school/organization?
-      hint: null
-      type: select_one
-      options:
-      - Very Important
-      - Somewhat important
-      - Not very important
-      required: true
-    - id: 18
-      name: page_12
-      label: How do you rate the importance of education in promoting human rights?
-      hint: null
-      type: select_one
-      options:
-      - Very Important
-      - Somewhat important
-      - Not very important
-      required: true
-    - id: 19
-      name: page_13
-      label: Do you think that education is an important factor in promoting human
-        rights?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Undecided
-      - Depends
-      required: true
-    - id: 20
-      name: page_14
+      name: age_group
       label: What is your age group?
-      hint: null
+      hint: Optional — helps us understand who is responding.
       type: select_one
       options:
       - Under 18
@@ -202,11 +123,11 @@ inputSchema:
       - 25-34
       - 35-44
       - 45 or above
-      required: true
-    - id: 21
-      name: page_15
+      required: false
+    - id: 12
+      name: education_level
       label: What is your highest level of education?
-      hint: null
+      hint: Optional — helps us understand who is responding.
       type: select_one
       options:
       - No formal education
@@ -214,11 +135,11 @@ inputSchema:
       - High school
       - Post-secondary or undergraduate degree
       - Postgraduate or higher degree
-      required: true
-    - id: 22
-      name: page_16
+      required: false
+    - id: 13
+      name: employment_status
       label: What is your employment status?
-      hint: null
+      hint: Optional — helps us understand who is responding.
       type: select_one
       options:
       - Unemployed
@@ -226,35 +147,11 @@ inputSchema:
       - Full-time employed
       - Pensioner
       - Student
-      required: true
-    - id: 23
-      name: page_17
-      label: What is your marital status?
-      hint: null
-      type: select_one
-      options:
-      - Married
-      - Not married
-      - Widowed
-      - Divorced
-      - Single
-      - In a relationship
-      required: true
-    - id: 24
-      name: page_18
-      label: Do you live with your family?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Undecided
-      - Depends
-      required: true
-    - id: 25
-      name: form_end
-      label: Thank you for completing this survey.
-      hint: null
+      required: false
+    - id: 14
+      name: comments
+      label: Additional Comments
+      hint: Optional — anything else you would like to share.
       type: note
       options: []
       required: false

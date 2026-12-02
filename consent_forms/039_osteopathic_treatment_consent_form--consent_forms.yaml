@@ -1,47 +1,77 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Osteopathic Treatment Consent Form
     pages:
     - id: 1
-      name: patient_details
-      label: Patient Details
-      hint: null
-      type: text
+      name: patient_details_section
+      label: -- Patient Information --
+      hint: Please complete this section before consenting to treatment.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: consent
-      label: Consent
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Enter your complete legal name.
       type: text
       options: []
       required: true
     - id: 3
+      name: patient_date_of_birth
+      label: Date of Birth
+      hint: Enter your date of birth as MM/DD/YYYY.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: patient_email
+      label: Email Address
+      hint: Enter your email so the clinic can reach you about appointments.
+      type: email
+      options: []
+      required: false
+    - id: 5
       name: medical_conditions
-      label: Medical Conditions
-      hint: null
+      label: Do you have any of the following conditions?
+      hint: Select all that apply so your practitioner can screen for safety.
       type: select_multiple
       options:
       - Hypertension
       - Asthma
       - Diabetes
+      - Osteoporosis
+      - Recent fracture or surgery
+      - Pregnancy
+      - None of the above
+      required: true
+    - id: 6
+      name: other_conditions
+      label: Any other health conditions or medications we should know about?
+      hint: Optional. List any additional conditions or medications.
+      type: text
+      options: []
       required: false
-    - id: 4
-      name: signature
-      label: Signature
-      hint: null
-      type: note
+    - id: 7
+      name: consent_statement
+      label: Consent to Treatment
+      hint: I confirm I have discussed the proposed osteopathic treatment, its benefits, risks, and alternatives with my practitioner, and I consent to treatment.
+      type: select_one
+      options:
+      - Yes, I consent to treatment
+      - No, I do not consent
+      required: true
+    - id: 8
+      name: signature_name
+      label: Patient Signature
+      hint: Type your full legal name to confirm this consent form. Submitting this form serves as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: signature_date
+      label: Date of Consent
+      hint: Select today's date, the date you are signing this consent.
+      type: date
       options: []
       required: true

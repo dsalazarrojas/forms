@@ -19,8 +19,8 @@ inputSchema:
       required: false
     - id: 3
       name: section_experience_info
-      label: -- Experience Information --
-      hint: null
+      label: Experience Information
+      hint: ''
       type: note
       options: []
       required: false
@@ -56,21 +56,21 @@ inputSchema:
     - id: 7
       name: task_attempted
       label: What task were you trying to complete
-      hint: null
+      hint: Briefly describe the task you were trying to complete
       type: text
       options: []
       required: true
     - id: 8
       name: section_usability
-      label: -- Usability --
-      hint: null
+      label: Usability
+      hint: ''
       type: note
       options: []
       required: false
     - id: 9
       name: ease_of_interaction
       label: Ease of interaction
-      hint: null
+      hint: How easy or difficult was it to interact with the bot?
       type: select_one
       options:
       - Very Easy
@@ -82,7 +82,7 @@ inputSchema:
     - id: 10
       name: understood_requests
       label: How well did the bot understand your requests
-      hint: null
+      hint: How well did the bot understand what you asked?
       type: select_one
       options:
       - Perfectly
@@ -94,7 +94,7 @@ inputSchema:
     - id: 11
       name: response_clarity
       label: Clarity of bot responses
-      hint: null
+      hint: Were the bot's responses clear and easy to follow?
       type: select_one
       options:
       - Very Clear
@@ -106,7 +106,7 @@ inputSchema:
     - id: 12
       name: response_relevance
       label: Relevance of responses
-      hint: null
+      hint: Were the bot's responses relevant to what you asked?
       type: select_one
       options:
       - Very Relevant
@@ -117,15 +117,15 @@ inputSchema:
       required: true
     - id: 13
       name: section_conversation_quality
-      label: -- Conversation Quality --
-      hint: null
+      label: Conversation Quality
+      hint: ''
       type: note
       options: []
       required: false
     - id: 14
       name: naturalness
       label: How natural did the conversation feel
-      hint: null
+      hint: Did the conversation feel natural or robotic?
       type: select_one
       options:
       - Very Natural
@@ -137,7 +137,7 @@ inputSchema:
     - id: 15
       name: personality
       label: Did the bot have a pleasant personality
-      hint: null
+      hint: Did the bot's tone and personality feel pleasant?
       type: select_one
       options:
       - Yes - Very Much
@@ -149,7 +149,7 @@ inputSchema:
     - id: 16
       name: context_handling
       label: How well did it handle conversation context
-      hint: null
+      hint: How well did the bot remember and use the context of the conversation?
       type: select_one
       options:
       - Excellent
@@ -160,15 +160,15 @@ inputSchema:
       required: true
     - id: 17
       name: section_task_completion
-      label: -- Task Completion --
-      hint: null
+      label: Task Completion
+      hint: ''
       type: note
       options: []
       required: false
     - id: 18
       name: task_completed
       label: Did you complete your task
-      hint: null
+      hint: Were you able to finish what you set out to do?
       type: select_one
       options:
       - Yes - Completely
@@ -179,7 +179,7 @@ inputSchema:
     - id: 19
       name: time_to_complete
       label: How long did it take
-      hint: null
+      hint: How long did the task take overall?
       type: select_one
       options:
       - Very Quick
@@ -197,15 +197,15 @@ inputSchema:
       required: false
     - id: 21
       name: section_error_handling
-      label: -- Error Handling --
-      hint: null
+      label: Error Handling
+      hint: ''
       type: note
       options: []
       required: false
     - id: 22
       name: errors_encountered
       label: Did you encounter any errors
-      hint: null
+      hint: Did you run into any errors during the interaction?
       type: select_one
       options:
       - Yes - Multiple
@@ -222,7 +222,7 @@ inputSchema:
     - id: 24
       name: error_resolution
       label: How were errors handled
-      hint: null
+      hint: How were the errors you encountered handled?
       type: select_one
       options:
       - Resolved Quickly
@@ -232,15 +232,15 @@ inputSchema:
       required: false
     - id: 25
       name: section_human_handoff
-      label: -- Human Handoff --
-      hint: null
+      label: Human Handoff
+      hint: ''
       type: note
       options: []
       required: false
     - id: 26
       name: needed_human_agent
       label: Did you need to speak to a human
-      hint: null
+      hint: Did you need or want to speak to a human agent?
       type: select_one
       options:
       - Yes - Requested
@@ -263,15 +263,15 @@ inputSchema:
       required: false
     - id: 28
       name: section_satisfaction
-      label: -- Satisfaction --
-      hint: null
+      label: Satisfaction
+      hint: ''
       type: note
       options: []
       required: false
     - id: 29
       name: overall_satisfaction
       label: Overall satisfaction
-      hint: null
+      hint: Overall, how satisfied were you with the experience?
       type: select_one
       options:
       - Very Satisfied
@@ -283,7 +283,7 @@ inputSchema:
     - id: 30
       name: would_use_again
       label: Would you use this bot again
-      hint: null
+      hint: Would you use this bot again in the future?
       type: select_one
       options:
       - Definitely Yes
@@ -295,7 +295,7 @@ inputSchema:
     - id: 31
       name: would_recommend
       label: Would you recommend to others
-      hint: null
+      hint: Would you recommend this bot to others?
       type: select_one
       options:
       - Definitely Yes
@@ -306,29 +306,29 @@ inputSchema:
       required: true
     - id: 32
       name: section_feedback
-      label: -- Additional Feedback --
-      hint: null
+      label: Additional Feedback
+      hint: ''
       type: note
       options: []
       required: false
     - id: 33
       name: best_aspects
       label: What did you like best
-      hint: null
+      hint: What did you like most about the interaction?
       type: text
       options: []
       required: false
     - id: 34
       name: areas_for_improvement
       label: What needs improvement
-      hint: null
+      hint: What could the bot do better?
       type: text
       options: []
       required: false
     - id: 35
       name: feature_requests
       label: Features you wish it had
-      hint: null
+      hint: What features or capabilities do you wish it had?
       type: text
       options: []
       required: false

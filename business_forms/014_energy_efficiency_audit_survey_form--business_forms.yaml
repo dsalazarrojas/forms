@@ -1,204 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: energy_efficiency_audit_survey_form
+    title: Energy Efficiency Audit Survey Form
     pages:
     - id: 1
-      name: energy_efficiency_audit_survey_form_first_page
-      label: First Page
-      hint: null
-      type: note
+      name: respondent_name
+      label: Respondent Name
+      hint: Full name of the person completing this survey. Leave blank for an anonymous response if your program allows it.
+      type: text
       options: []
       required: false
     - id: 2
-      name: energy_efficiency_audit_survey_form_first_questions_page
-      label: first_questions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: organization
+      label: Organization or Building Name
+      hint: Business, property, or facility being assessed, e.g., 'Riverside Office Complex'.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: energy_efficiency_audit_survey_form_building_characteristics
-      label: building_characteristics
-      hint: null
+      name: role
+      label: Your Role
+      hint: Your relationship to the building.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Building Owner
+      - Facility Manager
+      - Energy Manager or Auditor
+      - Tenant or Occupant
+      - Consultant
+      required: true
     - id: 4
-      name: energy_efficiency_audit_survey_form_energy_consumption
-      label: energy_consumption
-      hint: null
-      type: select_multiple
+      name: building_type
+      label: Building Type
+      hint: Primary use of the building being assessed.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Office
+      - Retail
+      - Industrial or Warehouse
+      - Residential or Multi-Family
+      - Educational
+      - Healthcare
+      - Mixed Use
+      required: true
     - id: 5
-      name: energy_efficiency_audit_survey_form_energy_efficiency
-      label: energy_efficiency
-      hint: null
-      type: select_multiple
+      name: building_age
+      label: Building Age
+      hint: Approximate age of the main structure.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Less Than 5 Years
+      - 5 to 15 Years
+      - 16 to 30 Years
+      - More Than 30 Years
       required: false
     - id: 6
-      name: energy_efficiency_audit_survey_form_current_energy_efficiency_practices
-      label: current_energy_efficiency_practices
-      hint: null
+      name: primary_energy_sources
+      label: Primary Energy Sources
+      hint: Select all energy sources currently used in this building.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Electricity (Grid)
+      - Natural Gas
+      - Solar or Other On-Site Renewables
+      - District Heating or Cooling
+      - Oil or Propane
+      required: true
     - id: 7
-      name: energy_efficiency_audit_survey_form_future_energy_efficiency_practices
-      label: future_energy_efficiency_practices
-      hint: null
+      name: current_practices
+      label: Current Energy Efficiency Practices
+      hint: Practices already in place. Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - LED or High-Efficiency Lighting
+      - Programmable or Smart Thermostats
+      - Building Envelope Improvements (Insulation, Windows)
+      - High-Efficiency HVAC Equipment
+      - Occupancy or Daylight Sensors
+      - Regular Energy Monitoring or Benchmarking
       required: false
     - id: 8
-      name: energy_efficiency_audit_survey_form_energy_efficiency_objectives
-      label: energy_efficiency_objectives
-      hint: null
+      name: energy_goals
+      label: Primary Energy Efficiency Goals
+      hint: What you most want to achieve in the next 12 months. Choose up to two.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Reduce Energy Costs
+      - Reduce Carbon Emissions
+      - Improve Occupant Comfort
+      - Meet Regulatory or Certification Requirements
+      - Prepare for Renovation or Retrofit
       required: false
     - id: 9
-      name: energy_efficiency_audit_survey_form_energy_efficiency_benefits
-      label: energy_efficiency_benefits
-      hint: null
-      type: select_multiple
+      name: biggest_challenge
+      label: Biggest Challenge to Efficiency
+      hint: Main barrier you face today.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Upfront Cost or Financing
+      - Lack of Technical Knowledge
+      - Tenant or Occupant Behavior
+      - Aging Equipment or Building Envelope
+      - Split Incentives Between Owner and Tenants
+      - No Significant Challenge
       required: false
     - id: 10
-      name: energy_efficiency_audit_survey_form_roadmap
-      label: roadmap
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: audit_history
+      label: Previous Energy Audits
+      hint: Has this building had a professional energy audit before?
+      type: select_one
+      options:
+      - Yes — Within the Last 2 Years
+      - Yes — More Than 2 Years Ago
+      - No — Never Audited
+      - Unsure
+      required: true
     - id: 11
-      name: energy_efficiency_audit_survey_form_implementation
-      label: implementation
-      hint: null
-      type: text
-      options: []
+      name: interest_in_audit
+      label: Interest in a Follow-Up Audit
+      hint: Would you like to be contacted about a detailed on-site assessment?
+      type: select_one
+      options:
+      - Yes — Please Contact Me
+      - Maybe — Send More Information First
+      - No — Survey Only
       required: false
     - id: 12
-      name: energy_efficiency_audit_survey_form_evaluation
-      label: evaluation
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: For follow-up only if you requested contact above. Leave blank to stay anonymous.
+      type: email
       options: []
       required: false
     - id: 13
-      name: energy_efficiency_audit_survey_form_monitoring
-      label: monitoring
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: energy_efficiency_audit_survey_form_revision_history
-      label: revision_history
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: energy_efficiency_audit_survey_form_surveyors
-      label: surveyors
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: energy_efficiency_audit_survey_form_survey_dates
-      label: survey_dates
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: energy_efficiency_audit_survey_form_survey_status
-      label: survey_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 18
-      name: energy_efficiency_audit_survey_form_survey_frequency
-      label: survey_frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: energy_efficiency_audit_survey_form_survey_comments
-      label: survey_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: energy_efficiency_audit_survey_form_survey_attachments
-      label: survey_attachments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: energy_efficiency_audit_survey_form_survey_attachments_type
-      label: survey_attachments_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: energy_efficiency_audit_survey_form_survey_attachments_description
-      label: survey_attachments_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: energy_efficiency_audit_survey_form_survey_attachments_comment
-      label: survey_attachments_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: energy_efficiency_audit_survey_form_survey_attachments_comment_description
-      label: survey_attachments_comment_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: energy_efficiency_audit_survey_form_survey_attachments_comment_comment
-      label: survey_attachments_comment_comment
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else about your building, energy use, or goals that would help us understand your needs.
       type: text
       options: []
       required: false

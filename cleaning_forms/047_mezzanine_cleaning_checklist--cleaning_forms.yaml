@@ -17,86 +17,71 @@ inputSchema:
     - id: 1
       name: mezzanine_section
       label: Mezzanine Section
-      hint: null
+      hint: Select the area being cleaned and confirm the cleaning tasks for this section.
       type: note
       options: []
       required: false
     - id: 2
       name: cleaning_areas
-      label: cleaning areas
-      hint: null
+      label: Cleaning Area
+      hint: Select the mezzanine area that was cleaned.
       type: select_one
       options:
       - Floor 1
       - Floor 2
+      - Floor 3
       - Other
-      required: false
+      required: true
     - id: 3
       name: clean_area
-      label: clean area
-      hint: null
+      label: Specific Area
+      hint: Select the specific spot within the mezzanine that was cleaned.
       type: select_one
       options:
-      - Area 1
-      - Area 2
+      - Racking Area
+      - Walkway
+      - Stairwell
+      - Loading Area
+      - Restroom
       - Other
-      required: false
+      required: true
     - id: 4
       name: task_frequency
-      label: task frequency
-      hint: null
-      type: select_multiple
+      label: Cleaning Frequency
+      hint: How often this area is scheduled to be cleaned.
+      type: select_one
       options:
       - Daily
       - Weekly
       - Monthly
       - Quarterly
-      required: false
+      required: true
     - id: 5
       name: task_status
-      label: task status
-      hint: null
-      type: select_multiple
+      label: Completion Status
+      hint: Mark whether this cleaning task was completed on schedule.
+      type: select_one
       options:
       - Complete
       - Incomplete
       - Not Applicable
-      required: false
+      required: true
     - id: 6
       name: assigned_to
-      label: assigned to
-      hint: null
-      type: select_multiple
+      label: Assigned To
+      hint: Who was responsible for cleaning this area.
+      type: select_one
       options:
-      - User 1
-      - User 2
+      - Team Lead
+      - Janitorial Staff
+      - Maintenance Staff
+      - Contractor
       - Other
-      required: false
+      required: true
     - id: 7
       name: comments
-      label: comments
-      hint: null
+      label: Comments
+      hint: Add any notes about the cleaning, such as issues found or materials needed.
       type: note
       options: []
-      required: false
-    - id: 8
-      name: task_frequency_due
-      label: task frequency due
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Quarterly
-      required: false
-    - id: 9
-      name: task_status_due
-      label: task status due
-      hint: null
-      type: select_multiple
-      options:
-      - Complete
-      - Incomplete
-      - Not Applicable
       required: false

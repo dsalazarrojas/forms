@@ -1,186 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: new_agent_information_form
+    title: New Agent Information Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Agent's first name as it appears on identification.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Agent's last name as it appears on identification.
       type: text
       options: []
       required: true
     - id: 3
       name: job_title
       label: Job Title
-      hint: null
+      hint: Position or role the agent is being onboarded for.
       type: text
       options: []
       required: true
     - id: 4
-      name: job_title_other
-      label: Other Job Title
-      hint: null
+      name: department
+      label: Department
+      hint: Department or team the agent will join.
       type: text
       options: []
       required: false
     - id: 5
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: work_email
+      label: Work Email
+      hint: Business email address for the agent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: work_history
-      label: Work History
-      hint: null
+      name: work_phone
+      label: Work Phone
+      hint: Business phone number where the agent can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: background
-      label: Background
-      hint: null
-      type: text
+      name: personal_email
+      label: Personal Email
+      hint: Personal email for backup contact; optional.
+      type: email
       options: []
       required: false
     - id: 8
-      name: interests
-      label: Interests
-      hint: null
+      name: personal_phone
+      label: Personal Phone
+      hint: Personal phone for urgent contact if work phone is unavailable.
       type: text
       options: []
       required: false
     - id: 9
-      name: experience
-      label: Experience
-      hint: null
+      name: address
+      label: Street Address
+      hint: Agent's primary street address.
       type: text
       options: []
       required: false
     - id: 10
-      name: education
-      label: Education
-      hint: null
+      name: city
+      label: City
+      hint: City of residence.
       type: text
       options: []
       required: false
     - id: 11
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: state
+      label: State or Province
+      hint: State or province of residence.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: phone
-      label: Phone
-      hint: null
+      name: postal_code
+      label: Postal Code
+      hint: ZIP or postal code.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: work_phone
-      label: Work Phone
-      hint: null
+      name: country
+      label: Country
+      hint: Country of residence.
       type: text
       options: []
-      required: true
+      required: false
     - id: 14
-      name: personal_phone
-      label: Personal Phone
-      hint: null
-      type: text
+      name: work_start_date
+      label: Start Date
+      hint: Agent's first day of work or contract start.
+      type: date
       options: []
       required: true
     - id: 15
-      name: work_email
-      label: Work Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 16
-      name: personal_email
-      label: Personal Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: country
-      label: Country
-      hint: null
+      name: employment_type
+      label: Employment Type
+      hint: Nature of the engagement.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
+      - Full-Time
+      - Part-Time
+      - Contract
+      - Temporary
       required: true
-    - id: 21
-      name: postal_code
-      label: Postal Code
-      hint: null
+    - id: 16
+      name: work_location
+      label: Work Location
+      hint: Where the agent will primarily work.
+      type: select_one
+      options:
+      - On-Site
+      - Remote
+      - Hybrid
+      required: true
+    - id: 17
+      name: manager_name
+      label: Manager Name
+      hint: Name of the hiring manager or supervisor.
       type: text
       options: []
       required: false
-    - id: 22
-      name: work_start_date
-      label: Work Start Date
-      hint: null
-      type: date
+    - id: 18
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other information relevant to onboarding.
+      type: text
       options: []
-      required: false
-    - id: 23
-      name: work_end_date
-      label: Work End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: job_category
-      label: Job Category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: job_type
-      label: Job Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

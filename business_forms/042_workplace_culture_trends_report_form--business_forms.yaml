@@ -1,187 +1,147 @@
 inputSchema:
   type: object
   properties:
-    title: workplace_culture_trends_report_form
+    title: Workplace Culture Trends Report Form
     pages:
     - id: 1
-      name: employee_satisfaction
-      label: Employee Satisfaction
-      hint: null
+      name: reporter_name
+      label: Reporter Name
+      hint: Enter your name, or leave blank if submitting confidentially per your policy.
       type: text
       options: []
       required: false
     - id: 2
-      name: employee_engagement
-      label: Employee Engagement
-      hint: null
-      type: text
+      name: reporter_email
+      label: Reporter Email
+      hint: Optional contact for follow-up; leave blank for anonymous submission.
+      type: email
       options: []
       required: false
     - id: 3
-      name: communication
-      label: Communication
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: department
+      label: Department or Team
+      hint: Choose the team this observation most relates to.
+      type: select_one
+      options:
+      - Operations
+      - Sales and Marketing
+      - Engineering / Product
+      - Customer Support
+      - Human Resources
+      - Finance and Administration
+      - Cross-Functional / Organization-Wide
+      required: true
     - id: 4
-      name: teamwork
-      label: Teamwork
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reporting_period
+      label: Reporting Period
+      hint: Select the period these observations cover.
+      type: select_one
+      options:
+      - Past Month
+      - Past Quarter
+      - Past 6 Months
+      - Past Year
+      required: true
     - id: 5
-      name: diversity_inclusion
-      label: Diversity and Inclusion
-      hint: null
-      type: text
+      name: observation_date
+      label: Date of Observation
+      hint: When did the trend or example you are reporting occur?
+      type: date
       options: []
       required: false
     - id: 6
-      name: leadership
-      label: Leadership
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: culture_dimension
+      label: Culture Dimension
+      hint: Choose the area that best fits your report.
+      type: select_one
+      options:
+      - Communication and Transparency
+      - Teamwork and Collaboration
+      - Leadership and Management
+      - Diversity, Equity, and Inclusion
+      - Recognition and Growth
+      - Work-Life Balance and Well-Being
+      - Values and Ethics
+      - Other
+      required: true
     - id: 7
-      name: work_life_balance
-      label: Work-Life Balance
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: trend_direction
+      label: Trend Direction
+      hint: How has this dimension changed over the reporting period?
+      type: select_one
+      options:
+      - Improving
+      - Stable
+      - Declining
+      - New Concern
+      - Not Sure
+      required: true
     - id: 8
-      name: employee_satisfaction_2
-      label: Employee Satisfaction 2
-      hint: null
+      name: trend_description
+      label: Trend Description
+      hint: In 3–5 sentences, describe what you have observed and why it matters.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: communication_2
-      label: Communication 2
-      hint: null
+      name: examples
+      label: Specific Examples
+      hint: Share one or two anonymized examples that illustrate the trend.
       type: text
       options: []
       required: false
     - id: 10
-      name: teamwork_2
-      label: Teamwork 2
-      hint: null
-      type: text
-      options: []
+      name: impact_on_team
+      label: Impact on Team
+      hint: How has this affected morale, engagement, retention, or performance?
+      type: select_one
+      options:
+      - Positive Impact
+      - No Clear Impact
+      - Some Negative Impact
+      - Significant Negative Impact
       required: false
     - id: 11
-      name: diversity_inclusion_2
-      label: Diversity and Inclusion 2
-      hint: null
+      name: suggested_actions
+      label: Suggested Actions
+      hint: What ideas do you have to reinforce or address this trend?
       type: text
       options: []
       required: false
     - id: 12
-      name: leadership_2
-      label: Leadership 2
-      hint: null
-      type: text
-      options: []
+      name: urgency
+      label: Urgency
+      hint: How soon should this be addressed?
+      type: select_one
+      options:
+      - Informational — No Immediate Action
+      - Worth Discussing at Next Review
+      - Should Be Addressed Soon
+      - Urgent — Needs Prompt Attention
       required: false
     - id: 13
-      name: work_life_balance_2
-      label: Work-Life Balance 2
-      hint: null
+      name: supporting_data_link
+      label: Supporting Data Link
+      hint: Optional link to survey results, metrics, or documents that support your report.
       type: text
       options: []
       required: false
     - id: 14
-      name: communication_3
-      label: Communication 3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: confidentiality_preference
+      label: Confidentiality Preference
+      hint: Choose how your report may be shared.
+      type: select_one
+      options:
+      - Anonymous — Do Not Attribute
+      - Confidential — Share Only with HR/Culture Team
+      - May Be Shared with Leadership with Attribution
+      required: true
     - id: 15
-      name: teamwork_3
-      label: Teamwork 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: diversity_inclusion_3
-      label: Diversity and Inclusion 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: leadership_3
-      label: Leadership 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: work_life_balance_3
-      label: Work-Life Balance 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: communication_4
-      label: Communication 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: teamwork_4
-      label: Teamwork 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: diversity_inclusion_4
-      label: Diversity and Inclusion 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: leadership_4
-      label: Leadership 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: work_life_balance_4
-      label: Work-Life Balance 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: communication_5
-      label: Communication 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: team_size
-      label: Team Size
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 26
-      name: team_diversity
-      label: Team Diversity
-      hint: null
-      type: number
-      options: []
+      name: follow_up_consent
+      label: Follow-Up Consent
+      hint: May we contact you for clarification if you provided contact details?
+      type: select_one
+      options:
+      - Yes, you may contact me
+      - No, do not contact me
       required: false

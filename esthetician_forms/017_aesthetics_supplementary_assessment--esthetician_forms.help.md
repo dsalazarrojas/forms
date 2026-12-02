@@ -1,177 +1,48 @@
-<thinking>
-**Internal Notes and Reasoning**
-
-This form is part of an aesthetic assessment process for clients. The assessment is intended to gather information about the client's background, medical history, and preferences to help the aesthetic practitioner make informed decisions about the best course of treatment. The form is not meant to be a medical evaluation or diagnosis, but rather a tool to aid in the consultation process.
-
-Before completing the form, please ensure that you have not already provided similar information to the practitioner during a previous visit or consultation.
-
-Please answer each question carefully and honestly, as the information will be used to tailor the treatment plan to your specific needs and goals.
-
-**Aesthetics Supplementary Assessment - Help Guide**
-
+# Aesthetics Supplementary Assessment - Help Guide
 ## Purpose
-
-This form is designed to gather information about your background, medical history, and preferences to help the practitioner provide the best possible aesthetic treatment plan for you.
+This form gathers the background, medical history, and treatment preferences an aesthetic practitioner needs to plan a safe and appropriate treatment for you. It is completed by the client before a consultation or treatment session. The information collected — including your health conditions, medications, allergies, skin sensitivity, lifestyle habits, and treatment goals — helps the practitioner recommend options that suit your needs. This is a consultation tool, not a medical evaluation or diagnosis.
 
 ## How To Complete This Form
-
-1. Please answer each question carefully and honestly.
-2. Ensure that you have not already provided similar information to the practitioner during a previous visit or consultation.
-3. If you are unsure about any question, please ask for clarification.
+Work through the form from top to bottom. Required fields are marked with an asterisk (*) and must be answered before you can submit. Answer honestly and to the best of your ability — the more accurate your answers, the more suitable the practitioner's recommendations. If a question does not apply to you or you prefer not to answer, use the "None of the Above" or "Prefer not to disclose" options where available, and leave optional text fields blank. Review the consent statements at the end, then type your signature to confirm.
 
 ## Field-by-Field Explanation
+- **Full Name** — Your complete legal name. (Required)
+- **Date of Birth** — Your date of birth. (Required)
+- **Gender** — Your gender identity; select Prefer not to say if you'd rather not share. (Required)
+- **Phone Number** — Your primary phone number. (Required)
+- **Email Address** — Your email for appointment confirmations. (Required)
+- **Current Health Conditions** — Select all that apply, including none of the above if applicable. This information matters for safe treatment planning. (Required)
+- **Current Medications** — List any medications you are currently taking.
+- **Medication Details** — For each medication, include dosage and frequency.
+- **Previous Aesthetic Treatments** — Whether you've had aesthetic treatments before. (Required)
+- **Details of Previous Treatments** — If yes, list the treatments and approximate dates.
+- **Medication Allergies** — Whether you are allergic to any medications. (Required)
+- **Details of Medication Allergies** — If yes, specify which medications and what reaction you had.
+- **Cosmetic Product Allergies** — Whether you are allergic to any cosmetic products or ingredients. (Required)
+- **Details of Cosmetic Product Allergies** — If yes, specify which products or ingredients and the reaction.
+- **Skin Sensitivity Level** — How you would describe your skin's sensitivity. (Required)
+- **Previous Skin Reactions** — Whether you've had an adverse skin reaction to a treatment or product. (Required)
+- **Details of Skin Reactions** — If yes, describe the reaction and what caused it.
+- **Sun Exposure Habits** — Your typical sun exposure, including tanning bed use. (Required)
+- **Primary Treatment Goal** — Your main reason for seeking treatment. (Required)
+- **Specific Concerns** — The specific skin or aesthetic concerns you have. (Required)
+- **Desired Outcomes** — What you're hoping to achieve. (Required)
+- **Do You Have Realistic Expectations?** — Whether you understand what the treatment can realistically achieve. (Required)
+- **Smoking Status** — Whether you smoke tobacco products. (Required)
+- **Alcohol Consumption** — How often you consume alcohol. (Required)
+- **Current Skincare Routine** — Describe your current daily skincare routine.
+- **Information Accuracy Confirmation** — Confirm that everything you entered is accurate and complete. (Required)
+- **Treatment Consent** — Confirm you consent to the treatments the practitioner recommends based on this assessment. (Required)
+- **Signature** — Your electronic signature to confirm consent. (Required)
 
-### 1. **Full Name**
-`Full Name` (client_full_name, text, required): Enter your complete legal name.
+## Tips
+- Be thorough about allergies, medical conditions, and medications — these directly affect which products and treatments are safe for you.
+- If you've already completed an assessment at a previous visit, tell the practitioner so you don't duplicate information.
+- Don't rush the consent statements; read them and ask for clarification if anything is unclear.
+- Realistic expectations matter — be honest about what you hope treatment will achieve so the practitioner can set expectations clearly.
 
-### 2. **Date of Birth**
-`Date of Birth` (client_dob, date, required): Your date of birth.
-
-### 3. **Gender**
-`Gender` (client_gender, select_one, required): Select one of the following:
-	* Female
-	* Male
-	* Non-binary
-	* Prefer not to say
-
-### 4. **Phone Number**
-`Phone Number` (client_phone, text, required): Your primary phone number.
-
-### 5. **Email Address**
-`Email Address` (client_email, email, required): Your email address for appointment confirmations.
-
-### 6. **Current Health Conditions**
-`Current Health Conditions` (current_health_conditions, select_multiple, required): Select all that apply:
-	+ Diabetes
-	+ Heart Disease
-	+ Hypertension
-	+ Autoimmune Disorders
-	+ Skin Conditions
-	+ Cancer
-	+ Blood Clotting Disorders
-	+ Pregnancy
-	+ None of the Above
-	+ Prefer not to disclose
-
-### 7. **Current Medications**
-`Current Medications` (current_medications, text, required): List any medications you are currently taking.
-
-### 8. **Medication Details**
-`Medication Details` (medication_details, text, required): For each medication, please include dosage and frequency.
-
-### 9. **Previous Aesthetic Treatments**
-`Previous Aesthetic Treatments` (previous_aesthetic_treatments, select_one, required): Have you had any previous aesthetic treatments?
-	* True
-	* False
-
-### 10. **Details of Previous Treatments**
-`Details of Previous Treatments` (previous_treatments_details, text, required): If yes, please list the treatments and approximate dates.
-
-### 11. **Allergies Information**
-`Allergies Information` (allergy_information_section, note, required): This field is for informational purposes only.
-
-### 12. **Medication Allergies**
-`Medication Allergies` (medication_allergies, select_one, required): Are you allergic to any medications?
-	* True
-	* False
-	* Unknown
-
-### 13. **Details of Medication Allergies**
-`Details of Medication Allergies` (medication_allergies_details, text, required): If yes, please specify which medications and reactions experienced.
-
-### 14. **Cosmetic Product Allergies**
-`Cosmetic Product Allergies` (cosmetic_product_allergies, select_one, required): Are you allergic to any cosmetic products or ingredients?
-	* True
-	* False
-	* Unknown
-
-### 15. **Details of Cosmetic Product Allergies**
-`Details of Cosmetic Product Allergies` (cosmetic_allergies_details, text, required): If yes, please specify which products or ingredients and reactions experienced.
-
-### 16. **Skin Sensitivity**
-`Skin Sensitivity` (skin_sensitivity_section, note, required): This field is for informational purposes only.
-
-### 17. **Skin Sensitivity Level**
-`Skin Sensitivity Level` (skin_sensitivity_level, select_one, required): How would you describe your skin sensitivity?
-	* Very Sensitive
-	* Sensitive
-	* Normal
-	* Resistant
-
-### 18. **Previous Skin Reactions**
-`Previous Skin Reactions` (previous_skin_reactions, select_one, required): Have you had any adverse skin reactions to treatments or products?
-	* True
-	* False
-
-### 19. **Details of Previous Reactions**
-`Details of Previous Reactions` (skin_reaction_details, text, required): If yes, please describe the reactions and what caused them.
-
-### 20. **Sun Exposure Habits**
-`Sun Exposure Habits` (sun_exposure_habits, select_one, required): What are your typical sun exposure habits?
-	* Minimal sun exposure
-	* Moderate sun exposure
-	* Extensive sun exposure
-	* Regular tanning bed use
-
-### 21. **Treatment Goals**
-`Treatment Goals` (treatment_goals_section, note, required): This field is for informational purposes only.
-
-### 22. **Primary Treatment Goal**
-`Primary Treatment Goal` (primary_treatment_goal, select_one, required): What is your primary goal for aesthetic treatment?
-	* Reduce signs of aging
-	* Improve skin texture
-	* Address acne/scars
-	* Enhance facial features
-	* Body contouring
-	* Hair removal
-	* Other
-
-### 23. **Specific Concerns**
-`Specific Concerns` (specific_concerns, text, required): What specific skin or aesthetic concerns do you have?
-
-### 24. **Desired Outcomes**
-`Desired Outcomes` (desired_outcomes, text, required): What outcomes are you hoping to achieve?
-
-### 25. **Expectations Realisticness**
-`Expectations Realisticness` (expectations_realisticness, select_one, required): Do you have realistic expectations about treatment outcomes?
-	* True
-	* False
-	* Unsure
-
-### 26. **Lifestyle Factors**
-`Lifestyle Factors` (lifestyle_factors_section, note, required): This field is for informational purposes only.
-
-### 27. **Smoking Status**
-`Smoking Status` (smoking_status, select_one, required): Do you smoke tobacco products?
-	* Never smoked
-	* Former smoker
-	* Current smoker
-	* Occasional smoker
-
-### 28. **Alcohol Consumption**
-`Alcohol Consumption` (alcohol_consumption, select_one, required): How often do you consume alcohol?
-	* Never
-	* Rarely
-	* Socially
-	* Regularly
-
-### 29. **Skincare Routine**
-`Skincare Routine` (skincare_routine, text, required): Describe your current daily skincare routine.
-
-### 30. **Consent**
-`Consent` (consent_section, note, required): This field is for informational purposes only.
-
-### 31. **Information Accuracy Confirmation**
-`Information Accuracy Confirmation` (information_accuracy_confirmation, select_one, required): I confirm that the information provided is accurate and complete to the best of my knowledge.
-	* True
-	* False
-
-### 32. **Treatment Consent**
-`Treatment Consent` (treatment_consent, select_one, required): I consent to the aesthetic treatments recommended by the practitioner based on this assessment.
-	* True
-	* False
-
-### 33. **Signature**
-`Signature` (signature, text, required): Electronic signature to confirm consent.
-
-Please complete this form to ensure the practitioner has a comprehensive understanding of your needs and concerns. If you have any questions or need clarification about any field, please don't hesitate to ask!
+## Before publishing
+- This form collects health-related personal information (medical conditions, medications, allergies, pregnancy status). Make sure it is hosted securely, access is limited to the practitioner and appropriate staff, and your practice's privacy practices for client health data are in place before publishing it.
+- Have your consent statements reviewed by appropriate staff or legal counsel before going live. Completing this form does not by itself create a valid treatment consent or guarantee any specific result.
+- Do not imply that this assessment provides medical advice, diagnosis, or certification. Keep the language in the guide and on the form limited to consultation and treatment planning.
+- Confirm the health condition options and treatment goal options match the conditions and services your practice actually handles, and update the lists if your services change.

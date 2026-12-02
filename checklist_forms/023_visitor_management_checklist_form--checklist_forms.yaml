@@ -1,186 +1,198 @@
 inputSchema:
   type: object
   properties:
-    title: visitor_management_checklist_form
+    title: Visitor Management Check-In Checklist
     pages:
     - id: 1
       name: first_page
-      label: First Page
-      hint: null
+      label: Introduction
+      hint: Reception uses this checklist to register each visitor, confirm site rules,
+        and track check-in through check-out.
       type: note
       options: []
       required: false
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: visitor_full_name
+      label: Visitor Full Name
+      hint: First and last name as shown on the visitor's identification.
       type: text
       options: []
       required: true
     - id: 3
-      name: photo_info
-      label: Photo Info
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: company_or_organization
+      label: Company or Organization
+      hint: Employer or organization the visitor represents, if applicable.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: id_number
-      label: ID Number
-      hint: null
-      type: number
-      options: []
+      name: visitor_type
+      label: Visitor Type
+      hint: Category that best describes this visitor.
+      type: select_one
+      options:
+      - Contractor
+      - Vendor or supplier
+      - Client or guest
+      - Interview candidate
+      - Auditor or inspector
+      - Other
       required: true
     - id: 5
-      name: name
-      label: Name
-      hint: null
+      name: id_reference
+      label: ID Checked (Reference)
+      hint: Record only a reference such as the last 4 digits of the ID you verified;
+        do not capture full ID numbers unless policy requires it.
       type: text
       options: []
       required: true
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: purpose
-      label: Purpose
-      hint: null
+      name: host_name
+      label: Host or Contact Person
+      hint: Employee responsible for the visitor during their time on site.
       type: text
       options: []
       required: true
+    - id: 7
+      name: host_email
+      label: Host Email
+      hint: Work email of the host, used for arrival notifications.
+      type: email
+      options: []
+      required: false
+    - id: 8
+      name: host_phone
+      label: Host Phone
+      hint: Extension or mobile number to reach the host if they do not respond.
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: department
-      label: Department
-      hint: null
+      name: department_visited
+      label: Department Visited
+      hint: Department the visitor will spend most of their time in.
+      type: select_one
+      options:
+      - Administration
+      - Operations
+      - Engineering
+      - Sales and marketing
+      - Human resources
+      - Finance
+      - Facilities
+      - Other
+      required: true
+    - id: 10
+      name: visit_date
+      label: Visit Date
+      hint: Date of the visit.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: arrival_time
+      label: Arrival Time
+      hint: Time the visitor was checked in at reception.
+      type: time
+      options: []
+      required: true
+    - id: 12
+      name: departure_time
+      label: Departure Time
+      hint: Time the visitor was checked out; leave blank until they leave.
+      type: time
+      options: []
+      required: false
+    - id: 13
+      name: purpose_of_visit
+      label: Purpose of Visit
+      hint: Brief reason for the visit (e.g., equipment repair, sales meeting, audit).
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: authorized_areas
+      label: Authorized Areas
+      hint: Select every area the visitor is approved to enter.
+      type: select_multiple
+      options:
+      - Lobby and meeting rooms only
+      - Office areas
+      - Production floor
+      - Warehouse
+      - Laboratory
+      - Roof or exterior areas
+      required: true
+    - id: 15
+      name: ppe_required
+      label: Required PPE
+      hint: Personal protective equipment the visitor must wear in authorized areas.
+      type: select_one
+      options:
+      - None
+      - Safety glasses
+      - Hard hat
+      - Safety shoes
+      - High-visibility vest
+      - Full PPE per host instructions
+      required: true
+    - id: 16
+      name: escort_required
+      label: Escort Requirement
+      hint: Whether the visitor must be accompanied by an employee at all times.
+      type: select_one
+      options:
+      - Yes - escort required at all times
+      - No - may move within authorized areas unescorted
+      required: true
+    - id: 17
+      name: safety_briefing_completed
+      label: Safety Briefing Completed
+      hint: Confirm the visitor received the site safety briefing before entering work
+        areas.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 10
-      name: contact
-      label: Contact
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: visitor_type
-      label: Visitor Type
-      hint: null
-      type: text
-      options: []
+      - Not required for this visit
       required: true
-    - id: 13
-      name: special_requests
-      label: Special Requests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: visitor_info
-      label: Visitor Info
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: signature
-      label: Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: additional_info
-      label: Additional Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: photo
-      label: Photo
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 18
-      name: id_photo
-      label: ID Photo
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: visitor_badge
+      label: Visitor Badge
+      hint: Whether a temporary badge was issued and displayed.
+      type: select_one
+      options:
+      - Issued
+      - Not required
+      required: true
     - id: 19
-      name: document
-      label: Document
-      hint: null
+      name: special_requests
+      label: Special Requests or Accommodations
+      hint: Accessibility needs, dietary restrictions for catered meetings, or other
+        accommodations.
       type: text
       options: []
       required: false
     - id: 20
-      name: id_doc
-      label: ID Document
-      hint: null
+      name: visitor_acknowledgment
+      label: Visitor Acknowledgment
+      hint: Visitor types their full name here to acknowledge site rules, confidentiality,
+        and evacuation procedures.
       type: text
       options: []
-      required: false
+      required: true
     - id: 21
-      name: notes
-      label: Notes
-      hint: null
+      name: checked_out_by
+      label: Checked Out By
+      hint: Name of the staff member who confirmed the visitor's departure and collected
+        the badge.
       type: text
       options: []
       required: false
     - id: 22
-      name: signature_date
-      label: Signature Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: signature_time
-      label: Signature Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: signature_status
-      label: Signature Status
-      hint: null
+      name: notes
+      label: Notes
+      hint: Anything unusual during the visit, such as an area change or an incident.
       type: text
       options: []
-      required: false
-    - id: 25
-      name: signature_verified
-      label: Verified
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

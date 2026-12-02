@@ -1,37 +1,29 @@
-# speed_training_progress_tracker - Help Guide
+# Speed Training Progress Tracker - Help Guide
+
 ## Purpose
-The "speed_training_progress_tracker" form is used to track and record information about each speed training session, including speed, distance, pace, comments, and session notes.
+This form helps athletes and coaches record each speed training session in one place so progress can be tracked over time. It is designed for individual athletes, sprint coaches, or team trainers who want a consistent log of distances, times, and effort across weeks and seasons. Use it to capture who trained, when, what the focus was, and how the work went.
 
 ## How To Complete This Form
-To complete this form, follow these general steps:
-
-1. Ensure you have all necessary information about the session ready, including the speed, distance, pace, and any comments or notes.
-2. Enter the required information for each field as accurately and thoroughly as possible.
+1. Fill in the athlete name, session date, and training focus before starting your notes — these identify the session.
+2. Enter the measurable results (distance covered, best sprint time, repetitions) as numbers right after the session while details are fresh.
+3. Rate your perceived effort and add session notes and a short goal for next time so the log supports future planning.
 
 ## Field-by-Field Explanation
-### 1. **Speed Session** (`speed_session`, `number`, required: false)
- Enter the speed of the athlete during this session. If you are unsure how to calculate or input the speed, please consult your training program guidelines.
+- **Athlete Name** (`athlete_name`, text, required): The athlete who completed the session. Use the full name as it appears on the roster.
+- **Session Date** (`session_date`, date, required): The calendar date of the session. Pick the date from the calendar control.
+- **Coach Name** (`coach_name`, text, optional): The supervising coach or trainer, if applicable. Leave blank for solo sessions.
+- **Training Focus** (`training_focus`, select_one, required): The main objective — acceleration, top speed, speed endurance, agility, or recovery run.
+- **Distance Covered (m)** (`distance_covered`, number, optional): Total distance in meters. Enter a number only, e.g., 400.
+- **Best Sprint Time (seconds)** (`sprint_time`, number, optional): Fastest timed effort recorded this session. Use seconds with decimals if needed.
+- **Number of Repetitions** (`repetitions`, number, optional): Count of sprints or drill reps completed.
+- **Perceived Effort (1-10)** (`perceived_effort`, select_one, optional): Subjective effort rating from 1 (light) to 10 (maximum).
+- **Session Notes** (`session_notes`, text, optional): Free-text observations — surface, weather, technique cues, or fatigue.
+- **Goal for Next Session** (`next_session_goal`, text, optional): One concrete target to carry forward.
 
-### 2. **Session Date** (`session_date`, `date`, required: false)
-Enter the date of the speed session. Please use the format `YYYY-MM-DD`.
+## Tips
+- Log the session the same day to keep times and impressions accurate.
+- Use the same units (meters and seconds) every time so trends are comparable.
+- Keep notes brief and specific; write what you would want to read before the next session.
 
-### 3. **Athlete Name** (`athlete_name`, `text`, required: false)
-Enter the name of the athlete who participated in this session.
-
-### 4. **Speed Session** (`speed_session`, `number`, required: false)
- Enter the speed session number, as assigned by the system.
-
-### 5. **Distance (km)** (`distance_km`, `number`, required: false)
-Enter the distance covered during this session in kilometers.
-
-### 6. **Pace (min/km)** (`pace_minutes_per_km`, `number`, required: false)
- Enter the pace at which the athlete completed this session in minutes per kilometer.
-
-### 7. **Comments** (`comments`, `text`, required: false)
- Enter any comments or notes made during or about this session.
-
-### 8. **Session Notes** (`session_notes`, `note`, required: false)
-Enter any additional notes or comments about this session.
-
-### 9. **Speed Session ID** (`speed_session_id`, `number`, required: false)
-Enter the speed session ID, as assigned by the system.
+## Before publishing
+This is a training log, not a medical or performance-certification record — do not present it as a diagnostic or qualification tool. Keep entries factual and avoid injury or health claims. If athletes are minors, confirm you have appropriate consent to collect and store their names and training data, limit who can view responses, and set a retention period. Tailor the training-focus options to the program you actually run before publishing, and remove any fields you will not use.

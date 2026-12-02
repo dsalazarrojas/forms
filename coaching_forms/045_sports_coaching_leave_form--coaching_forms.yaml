@@ -1,72 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: sports_coaching_leave_form
+    title: Sports Coaching Leave Request Form
     pages:
     - id: 1
-      name: sports_coaching_leave_form
-      label: sports_coaching_leave_form
-      hint: null
+      name: employee_name
+      label: Full Name
+      hint: Your name as it appears on your employee record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: employee_id
-      label: employee_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: employee_name
-      label: employee_name
-      hint: null
+      label: Employee ID
+      hint: The ID from your staff badge or payroll record.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: role
-      label: role
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: leave_start_date
-      label: leave_start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: leave_end_date
-      label: leave_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: leave_type
-      label: leave_type
-      hint: null
+      required: true
+    - id: 3
+      name: coaching_role
+      label: Coaching Role
+      hint: Your current position in the program.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: reason_for_leave
-      label: reason_for_leave
-      hint: null
+      - Head Coach
+      - Assistant Coach
+      - Volunteer Coach
+      - Program Coordinator
+      required: true
+    - id: 4
+      name: team_or_program
+      label: Team or Program You Coach
+      hint: For example, Varsity Soccer, U12 Swim Squad, or Adult Fitness Class.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: leave_start_date
+      label: Leave Start Date
+      hint: First day you will be away.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: leave_end_date
+      label: Leave End Date
+      hint: Last day you will be away. For a single day, use the same date as the start.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: leave_type
+      label: Type of Leave
+      hint: How your time away should be recorded.
+      type: select_one
+      options:
+      - Single Day
+      - Multiple Days
+      - Recurring Weekly
+      required: true
+    - id: 8
+      name: reason_for_leave
+      label: Reason for Leave
+      hint: A brief explanation is enough. Share only what you are comfortable with.
+      type: text
+      options: []
+      required: true
     - id: 9
+      name: coverage_arranged
+      label: Have you arranged coverage for your sessions?
+      hint: Name the covering coach if known, or let us know that coverage still needs to be found.
+      type: select_one
+      options:
+      - 'Yes, Coverage Arranged'
+      - 'No, Coverage Needed'
+      - Not Applicable
+      required: false
+    - id: 10
       name: comments
-      label: comments
-      hint: null
+      label: Additional Comments
+      hint: Anything else your supervisor should know about this request.
       type: text
       options: []
       required: false

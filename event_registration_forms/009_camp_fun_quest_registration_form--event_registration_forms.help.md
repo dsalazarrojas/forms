@@ -1,6 +1,6 @@
 # Camp Fun Quest Registration Form - Help Guide
 ## Purpose
-The Camp Fun Quest Registration Form is used to collect vital information from campers and their parents or guardians to ensure a safe and enjoyable camp experience. Please complete this form to provide the necessary details for our staff to prepare and plan activities tailored to your camper's needs.
+The Camp Fun Quest Registration Form collects everything our staff needs to plan a safe week for your camper: camper and family contact details, health and allergy information, emergency contacts, and the people authorized to pick them up. Parents or guardians use it to choose a camp session, arrange transportation and before/after care, pick a t-shirt size, and select a payment method. It also records your photo release decision so we know whether we may use pictures of your camper.
 
 ## How To Complete This Form
 
@@ -51,3 +51,10 @@ The Camp Fun Quest Registration Form is used to collect vital information from c
 * **T-Shirt Size**: Choose the size of the camp t-shirt for your camper.
 * **Photo Release Permission**: Grant permission for photos of your camper to be used.
 * **How Did You Hear About Camp Fun Quest**: Select all sources you heard about the camp.
+
+## Before Publishing
+
+* **Confirm session dates and pricing are current**: The camp session options, transportation times, and before/after care windows on this form must match this year's schedule and fees before it goes live.
+* **Review every health form before the first day**: A staff member should verify the emergency contact, authorized pickup, allergy, medication, and physician fields on each completed form before the camper attends; do not let a camper start camp without a completed health form.
+* **Protect medical and photo consent data**: Conditions, allergies, medications, and insurance details are sensitive — store completed forms where only authorized staff can reach them, and honor each family's photo release answer in any photos or video you publish.
+* **State fees and refunds on the linked page**: If deposits, cancellation, or refund policies apply, publish them alongside this form so the Payment Method and session choices are made with full information.

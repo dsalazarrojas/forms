@@ -1,41 +1,55 @@
-# custom_pop_up_banner_order_form - Help Guide
+# Custom Pop-Up Banner Order Form — Help Guide
 
 ## Purpose
-The purpose of this form is to create and manage custom pop-up banner orders. It is used by authorized personnel to place orders for custom banner designs, which can include various customization options such as banner type, size, text, and more. This form helps to streamline the ordering process and ensure that all necessary information is collected accurately.
+
+This form lets customers order custom pop-up banners for trade shows, retail displays, and events. Customers provide their contact details, choose a banner type and size, and specify the design — text, background color, fonts, and border. Staff use the recorded order details to produce the banner, and the status fields track the order from submission to delivery.
 
 ## How To Complete This Form
 
-1. **Fill out the banner type** (`banner_type`): Select the type of banner you would like to order from the provided options.
-2. **Enter the banner size** (`banner_size`): Enter the size of the banner, which will be used for production and shipping purposes.
-3. **Choose the order type** (`order_type`): Select the type of order you would like to place, which will affect the production and shipping process.
-4. **Provide customer information** (`customer_name`, `customer_email`, `customer_phone`): Enter the customer's name, email address, and phone number to ensure that orders are accurately routed to the customer.
-5. **Enter banner text and other design specifications** (`banner_text`, `background_color`, `font_family`, `font_size`, `font_color`, `border_width`): Enter the desired text and design specifications for the banner.
-6. **Add order details** (`order_description`, `order_price`, `order_quantity`, `order_notes`): Enter any additional details about the order, including description, price, quantity, and any special notes.
-7. **Select assignment and submission details** (`assigned_to`, `submitted_by`, `submission_date`, `status`, `status_date`, `status_time`, `status_note`): Enter the personnel assigned to the order, submitter, submission date and time, and status notes.
+1. Select the **Banner Type** and enter the **Banner Size**.
+2. Choose the **Order Type** (new order, reorder, or rush order).
+3. Enter the customer's **Name** and **Email**, plus a phone number if available.
+4. Type the exact **Banner Text** to be printed.
+5. Choose the **Background Color**, **Font Family**, **Font Size**, and **Font Color**.
+6. Set the **Border Width** only if the design uses a border.
+7. Add an **Order Description**, **Order Price**, and **Order Quantity**.
+8. Record the **Order Date** and any **Order Notes** for production.
+9. If you are tracking the order internally, set the **Assigned To**, **Submitted By**, **Status**, and status dates.
 
 ## Field-by-Field Explanation
 
-* **Banner Type** (`banner_type`, `select_one`): Choose from available options to select the type of banner.
-* **Banner Size** (`banner_size`, `number`): Enter the size of the banner in a numerical format.
-* **Order Type** (`order_type`, `select_one`): Select the type of order.
-* **Customer Name** (`customer_name`, `text`): Enter the customer's name.
-* **Customer Email** (`customer_email`, `email`): Enter the customer's email address.
-* **Customer Phone** (`customer_phone`, `text`): Enter the customer's phone number.
-* **Banner Text** (`banner_text`, `text`): Enter the desired text for the banner.
-* **Background Color** (`background_color`, `select_one`): Select from available options to choose the background color.
-* **Font Family** (`font_family`, `select_one`): Select from available options to choose the font family.
-* **Font Size** (`font_size`, `number`): Enter the font size in a numerical format.
-* **Font Color** (`font_color`, `select_one`): Select from available options to choose the font color.
-* **Border Width** (`border_width`, `number`): Enter the width of the border in a numerical format.
-* **Order Description** (`order_description`, `text`): Enter any additional details about the order.
-* **Order Price** (`order_price`, `number`): Enter the price of the order in a numerical format.
-* **Order Quantity** (`order_quantity`, `number`): Enter the quantity of the order in a numerical format.
-* **Order Notes** (`order_notes`, `text`): Enter any special notes about the order.
-* **Order Date** (`order_date`, `date`): Enter the date the order was placed.
-* **Assigned To** (`assigned_to`, `select_one`): Select the personnel to whom the order will be assigned.
-* **Submitted By** (`submitted_by`, `select_one`): Select the person who submitted the order.
-* **Submission Date** (`submission_date`, `time`): Enter the date and time the order was submitted.
-* **Status** (`status`, `select_one`): Select the status of the order.
-* **Status Date** (`status_date`, `date`): Enter the date the order status was updated.
-* **Status Time** (`status_time`, `time`): Enter the time the order status was updated.
-* **Status Note** (`status_note`, `text`): Enter any notes about the order status update.
+* **Banner Type** (banner_type) - Required. The type of banner display:
+  + Roll-Up Banner
+  + Pop-Up Display
+  + Feather Flag
+  + Backdrop Banner
+* **Banner Size** (banner_size) - Required. Dimensions of the banner, for example 3 x 6 feet.
+* **Order Type** (order_type) - Required. New Order, Reorder, or Rush Order.
+* **Customer Name** (customer_name) - Required. Full name of the person or business placing the order.
+* **Customer Email** (customer_email) - Required. Email address for confirmation and updates.
+* **Customer Phone** (customer_phone) - Best phone number to reach the customer.
+* **Banner Text** (banner_text) - Required. The exact text to be printed on the banner.
+* **Background Color** (background_color) - Required. The banner's background color.
+* **Font Family** (font_family) - Required. The font used for the banner text.
+* **Font Size** (font_size) - Required. Font size in points.
+* **Font Color** (font_color) - Required. The color of the banner text.
+* **Border Width** (border_width) - Border width in pixels, if the design uses one.
+* **Order Description** (order_description) - Additional details about the banner or the order.
+* **Order Price** (order_price) - Required. Price per banner.
+* **Order Quantity** (order_quantity) - Required. Number of banners to produce.
+* **Order Notes** (order_notes) - Special instructions for production or delivery.
+* **Order Date** (order_date) - Required. The date the order was placed.
+* **Assigned To** (assigned_to) - The team handling this order (Production, Design, or Shipping).
+* **Submitted By** (submitted_by) - Name of the person who submitted the order.
+* **Submission Date** (submission_date) - The date the order was submitted.
+* **Status** (status) - Current status: Pending, In Production, Shipped, Delivered, or Cancelled.
+* **Status Date** (status_date) - The date the status was last updated.
+* **Status Time** (status_time) - The time the status was last updated.
+* **Status Note** (status_note) - Notes about the latest status update.
+
+## Before publishing
+
+- Make sure the **Banner Type**, **Banner Size**, color, and font options match what your production team can actually produce, so customers only order items you can make.
+- The price and quantity fields record the order data; confirm with your customers that final pricing and shipping costs are stated separately and are not a binding invoice from this form alone.
+- The form collects customer contact details. Store them securely, limit access to staff who fulfill orders, and do not use the data for marketing without consent.
+- If you accept logo files or custom artwork, note in the **Order Notes** instructions how customers should send those files, since this form captures text only.

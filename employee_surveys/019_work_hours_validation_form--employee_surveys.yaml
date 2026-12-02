@@ -1,86 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: work_hours_validation_form
+    title: Work Hours Validation Form
     pages:
     - id: 1
-      name: employee_survey
-      label: employee_survey
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: employee_name
+      label: Employee Name
+      hint: Full name of the employee whose work hours are being validated.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: work_hours
-      label: work_hours
-      hint: null
-      type: number
+      name: employee_id
+      label: Employee ID
+      hint: Employee ID or payroll number, if your organization uses one.
+      type: text
       options: []
       required: false
     - id: 3
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
+      name: job_title
+      label: Job Title
+      hint: The employee's job title, for reference.
+      type: text
       options: []
       required: false
     - id: 4
-      name: end_date
-      label: end_date
-      hint: null
+      name: start_date
+      label: Work Period Start Date
+      hint: First day of the period covered by these recorded hours.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: employee_name
-      label: employee_name
-      hint: null
-      type: text
+      name: end_date
+      label: Work Period End Date
+      hint: Last day of the period covered by these recorded hours.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: job_title
-      label: job_title
-      hint: null
-      type: text
+      name: total_hours
+      label: Total Hours Worked
+      hint: Total number of hours recorded for this period.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: work_hours_comments
-      label: work_hours_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: work_hours_status
-      label: work_hours_status
-      hint: null
+      name: hours_confirm
+      label: Are These Hours Correct?
+      hint: Confirm whether the recorded hours match what was actually worked.
       type: select_one
       options:
-      - active
-      - inactive
+      - 'Yes, the hours above are correct'
+      - 'No, the hours above need correction'
+      required: true
+    - id: 8
+      name: discrepancy_details
+      label: Discrepancy Details
+      hint: If the hours are not correct, explain what differs and why.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: validation_status
+      label: Validation Status
+      hint: The status assigned after review of these hours.
+      type: select_one
+      options:
+      - Approved
+      - Needs Revision
+      - Pending Review
+      required: true
     - id: 10
-      name: notes
-      label: notes_10
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: notes_11
-      label: notes_11
-      hint: null
+      name: comments
+      label: Comments
+      hint: Any additional notes about the period or the hours recorded.
       type: note
       options: []
       required: false

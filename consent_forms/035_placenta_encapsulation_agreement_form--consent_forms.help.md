@@ -1,27 +1,28 @@
-This form is for the user to provide their basic information and agreement to placenta encapsulation, which is a medical service where the placenta is stored and preserved after birth. This service helps preserve the memories of the mother's pregnancy by storing the placenta for later use or display as a keepsake. The form should be completed in order to register for this service, but it's not required for any other purpose. It's essential to complete the form accurately and correctly to ensure proper processing and to avoid any errors or discrepancies. Please double-check your information before submission.
+# Placenta Encapsulation Service Agreement - Help Guide
 
-# placenta_encapsulation_agreement_form - Help Guide
 ## Purpose
-The placenta encapsulation agreement form is a medical registration form that requires users to provide their basic information and agreement to the placenta encapsulation service. It is essential to complete this form accurately and correctly to ensure proper processing and to avoid any errors or discrepancies.
+A birthing parent uses this form to book placenta encapsulation services with a trained specialist, who dehydrates the placenta after birth and returns it in capsule form. The form records contact details, birth timing for pickup planning, and where finished capsules should go. It also records the client's acknowledgment that encapsulation is a traditional practice, not a medical treatment.
 
 ## How To Complete This Form
-To complete the form, follow the steps below:
-
-* Fill out the form with your information, including your first name, last name, email, phone number, address, date of birth, time of birth, and date of encapsulation.
-* Ensure that all required fields are filled out accurately and correctly.
-* Double-check your information before submitting the form.
+1. Enter your name, email, and a phone number that works during your hospital stay.
+2. Add your delivery address if you want the capsules shipped rather than picked up.
+3. Provide your baby's date of birth (or due date) and your preferred process start date.
+4. Read the Health Information Notice, review the specialist's handling terms, and record your agreement decision.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, text, required): Enter your first name as it appears on your official documents.
-* **Last Name** (`last_name`, text, required): Enter your last name as it appears on your official documents.
-* **Email** (`email`, email, required): Enter your valid email address for communication and updates.
-* **Phone** (`phone`, text, required): Enter your phone number for contact purposes.
-* **Address** (`address`, text, required): Enter your address for shipping purposes.
-* **Date of Birth** (`date_of_birth`, date, required): Enter your date of birth in YYYY-MM-DD format (e.g. 1999-01-01).
-* **Time of Birth** (`time_of_birth`, time, required): Enter your time of birth in 24-hour format (e.g. 12:00).
-* **Date of Encapsulation** (`date_encapsulation`, date, required): Enter the date when your placenta encapsulation service will be performed.
- 
-## Tips
-* Double-check all fields for accuracy and correctness before submission.
-* Ensure that all required fields are filled out.
-* If you are unsure about any field, contact the administration for guidance.
+* **Client First Name** (`first_name`, text): Your first name on the service booking.
+* **Client Last Name** (`last_name`, text): Your family name.
+* **Email Address** (`email`, email): For confirmations and completion updates.
+* **Phone Number** (`phone`, text): Reachable number for pickup coordination after the birth.
+* **Delivery Address** (`address`, text): Optional address if capsules will be delivered to you.
+* **Baby's Date of Birth** (`date_of_birth`, date): Actual birth date, or due date if the baby has not arrived.
+* **Baby's Time of Birth** (`time_of_birth`, time): If known, helps schedule prompt pickup.
+* **Preferred Process Start Date** (`date_encapsulation`, date): When you want processing to begin, typically within a day or two of birth.
+* **Health Information Notice** (`health_disclaimer`, note): States there is no scientific evidence for health claims, no FDA evaluation, and no treatment use; talk to your healthcare provider first.
+* **Service Agreement Decision** (`service_consent`, select_one): Your yes-or-no agreement to the terms, including safe handling instructions.
+
+## Before publishing
+- Specialists must not claim that capsules treat or prevent postpartum depression, boost milk supply, or restore energy — no robust evidence supports these claims, and clients belong in the care of licensed providers for any medical concern.
+- State clearly that encapsulated products are not evaluated or approved by the FDA, and instruct clients to consult their physician or midwife before consuming them, especially while breastfeeding or taking medications.
+- Check your state and local regulations on placenta release, transport, and processing, and confirm the hospital's release procedure is included in your client packet.
+- Include safe-handling terms: how quickly the placenta must be refrigerated, acceptable transport containers, and processing timeframes. Have counsel review the liability waiver, since home-processing services carry food-safety risk.

@@ -12,33 +12,12 @@
 inputSchema:
   type: object
   properties:
-    title: theme_cake_order_form
+    title: Custom Theme Cake Order Form
     pages:
     - id: 1
-      name: theme_cake_order_form_page_1
-      label: custom_cake_order
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: customer_info
-      label: customer_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: payment_info
-      label: payment_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: custom_cake_info
-      label: custom_cake_info
-      hint: Select a custom theme for your cake
+      name: cake_flavor
+      label: Cake Flavor
+      hint: Select the flavor or flavors you would like for your cake.
       type: select_multiple
       options:
       - Red Velvet
@@ -47,35 +26,55 @@ inputSchema:
       - Strawberry
       - Lemon
       required: true
-    - id: 5
-      name: custom_design_info
-      label: custom_design_info
-      hint: Select a custom design for your cake
+    - id: 2
+      name: cake_design
+      label: Cake Design
+      hint: Choose the design style you would like on your cake.
       type: select_one
       options:
       - Floral
       - Geometric
       - Abstract
       required: true
-    - id: 6
-      name: special_orders
-      label: special_orders
-      hint: Special requests or allergies
+    - id: 3
+      name: special_requests
+      label: Special Requests or Allergies
+      hint: Note any dietary allergies, fillings, or specific requests we should know about.
       type: text
       options: []
       required: false
+    - id: 4
+      name: pickup_date
+      label: Pickup Date
+      hint: Enter the date you would like to pick up your cake.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: pickup_time
+      label: Pickup Time
+      hint: Enter a preferred pickup time, if you have one.
+      type: time
+      options: []
+      required: false
+    - id: 6
+      name: customer_name
+      label: Your Name
+      hint: Enter the name the order should be prepared under.
+      type: text
+      options: []
+      required: true
     - id: 7
       name: contact_info
-      label: contact_info
-      hint: Provide phone numbers, email addresses, and any other contact info we
-        should know
+      label: Phone or Email
+      hint: Provide a phone number or email so we can confirm your order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: submit
-      label: submit
-      hint: null
+      name: payment_info
+      label: Payment Details
+      hint: Share any payment preferences or billing details, if you have them.
       type: text
       options: []
       required: false

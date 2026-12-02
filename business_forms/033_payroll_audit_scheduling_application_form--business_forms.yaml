@@ -1,57 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: payroll_audit_scheduling_application_form
+    title: Payroll Audit Scheduling Request Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Full name of the person requesting the payroll audit.
       type: text
       options: []
       required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: department
+      label: Department
+      hint: Department or business unit for the audit.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where confirmation and scheduling details should be sent.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional — for urgent scheduling questions.
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: audit_request
-      label: Audit Request
-      hint: null
+      name: audit_type
+      label: Audit Type Requested
+      hint: Choose the type of payroll audit you need.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Routine Payroll Review
+      - Compliance Audit
+      - Pre-Acquisition Due Diligence
+      - Post-Incident Review
+      - Other
       required: true
     - id: 6
       name: preferred_date
-      label: Preferred Date
-      hint: null
+      label: Preferred Audit Date
+      hint: Your first choice for when the audit should take place.
       type: date
       options: []
       required: true
     - id: 7
+      name: alternate_date
+      label: Alternate Date
+      hint: A second choice if the preferred date is unavailable.
+      type: date
+      options: []
+      required: false
+    - id: 8
+      name: pay_period
+      label: Pay Period to Be Audited
+      hint: E.g., March 2026 or Q1 2026.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: details
-      label: Details
-      hint: null
+      label: Additional Details
+      hint: Scope, systems involved, or other context the audit team should know.
       type: text
       options: []
       required: false

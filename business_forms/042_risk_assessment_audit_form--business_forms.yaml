@@ -1,79 +1,143 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: risk_assessment_audit_form
+    title: Risk Assessment Audit Form
     pages:
     - id: 1
-      name: risk_assessment_audit_form_1
-      label: risk_assessment_audit_form_1_label
-      hint: null
+      name: organization_unit
+      label: Organization or Business Unit
+      hint: Enter the unit being assessed, e.g., Warehouse Operations.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: risk_assessment_audit_form_2
-      label: risk_assessment_audit_form_2_label
-      hint: null
-      type: text
+      name: audit_date
+      label: Audit Date
+      hint: Date the assessment is being conducted.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: risk_assessment_audit_form_3
-      label: risk_assessment_audit_form_3_label
-      hint: null
+      name: auditor_name
+      label: Auditor or Assessor Name
+      hint: Full name of the person completing this assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: risk_assessment_audit_form_4
-      label: risk_assessment_audit_form_4_label
-      hint: null
-      type: text
+      name: auditor_email
+      label: Auditor Email
+      hint: Contact email for follow-up questions.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: risk_assessment_audit_form_5
-      label: risk_assessment_audit_form_5_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: risk_category
+      label: Risk Category
+      hint: Choose the primary category for this risk entry.
+      type: select_one
+      options:
+      - Operational
+      - Financial
+      - Health and Safety
+      - Information Security / Data
+      - Legal and Regulatory
+      - Environmental
+      - Reputational
+      - Other
+      required: true
     - id: 6
-      name: risk_assessment_audit_form_6
-      label: risk_assessment_audit_form_6_label
-      hint: null
+      name: risk_description
+      label: Risk Description
+      hint: Briefly describe the risk, including what could happen and why.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: risk_assessment_audit_form_7
-      label: risk_assessment_audit_form_7_label
-      hint: null
+      name: affected_area
+      label: Affected Area or Process
+      hint: Where or in which process would this risk materialize?
       type: text
       options: []
       required: false
     - id: 8
-      name: risk_assessment_audit_form_8
-      label: risk_assessment_audit_form_8_label
-      hint: null
+      name: likelihood
+      label: Likelihood
+      hint: How likely is this risk to occur with current controls?
+      type: select_one
+      options:
+      - Rare
+      - Unlikely
+      - Possible
+      - Likely
+      - Almost Certain
+      required: true
+    - id: 9
+      name: impact
+      label: Potential Impact
+      hint: If it occurred, what would the impact be?
+      type: select_one
+      options:
+      - Negligible
+      - Minor
+      - Moderate
+      - Major
+      - Severe
+      required: true
+    - id: 10
+      name: current_controls
+      label: Existing Controls or Mitigations
+      hint: List controls already in place, or write None.
       type: text
       options: []
       required: false
-    - id: 9
-      name: risk_assessment_audit_form_9
-      label: risk_assessment_audit_form_9_label
-      hint: null
+    - id: 11
+      name: control_effectiveness
+      label: Control Effectiveness
+      hint: How effective are the current controls?
+      type: select_one
+      options:
+      - Effective
+      - Partially Effective
+      - Ineffective
+      - Not Yet Assessed
+      required: false
+    - id: 12
+      name: recommended_actions
+      label: Recommended Actions
+      hint: What additional steps are recommended to reduce or monitor the risk?
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: action_owner
+      label: Action Owner
+      hint: Person or role responsible for the recommended actions.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: target_completion_date
+      label: Target Completion Date
+      hint: When should the actions be completed or reviewed?
+      type: date
+      options: []
+      required: false
+    - id: 15
+      name: residual_risk
+      label: Residual Risk After Proposed Actions
+      hint: Choose the expected risk level after actions are taken.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - To Be Determined
+      required: false
+    - id: 16
+      name: additional_notes
+      label: Additional Notes
+      hint: Any supporting references, evidence links, or comments.
       type: text
       options: []
       required: false

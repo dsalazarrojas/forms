@@ -1,198 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: rural_regeneration_residency_booking_form
+    title: Rural Regeneration Residency Booking Form
     pages:
     - id: 1
-      name: booking_request
-      label: booking_request
-      hint: null
+      name: applicant_name
+      label: Applicant Full Name
+      hint: As it should appear on residency records
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: preferred_dates
-      label: preferred_dates
-      hint: null
-      type: select_multiple
-      options:
-      - 01/01/2024
-      - 03/01/2024
-      - 02/01/2024
-      required: false
+      name: applicant_email
+      label: Applicant Email
+      hint: For residency correspondence
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: project_details
-      label: project_details
-      hint: null
+      name: applicant_phone
+      label: Applicant Phone
+      hint: Including country code if outside the host country
       type: text
       options: []
       required: false
     - id: 4
-      name: project_start_date
-      label: project_start_date
-      hint: null
-      type: date
+      name: project_title
+      label: Project Title
+      hint: Short title for your residency project
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: project_start_time
-      label: project_start_time
-      hint: null
-      type: time
+      name: project_description
+      label: Project Description
+      hint: What you plan to do and how it connects to rural regeneration
+      type: note
       options: []
-      required: false
+      required: true
     - id: 6
-      name: project_duration
-      label: project_duration
-      hint: null
-      type: select_one
-      options:
-      - 1 week
-      - 2 weeks
-      - 3 weeks
+      name: artist_statement
+      label: Artist or Practitioner Statement
+      hint: Your background and why this residency matters to you
+      type: note
+      options: []
       required: false
     - id: 7
-      name: project_end_date
-      label: project_end_date
-      hint: null
+      name: project_type
+      label: Project Discipline
+      hint: Select the primary discipline
+      type: select_one
+      options:
+      - Visual Arts
+      - Music and Sound
+      - Performance
+      - Writing and Research
+      - Film and Media
+      - Community Practice
+      required: true
+    - id: 8
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: When you would like the residency to begin
       type: date
       options: []
-      required: false
-    - id: 8
-      name: project_end_time
-      label: project_end_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 9
-      name: artist_statement
-      label: artist_statement
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: project_duration
+      label: Requested Duration
+      hint: How long you need the residency
+      type: select_one
+      options:
+      - 1 Week
+      - 2 Weeks
+      - 3 Weeks
+      - 1 Month
+      required: true
     - id: 10
-      name: project_image
-      label: project_image
-      hint: null
-      type: text
+      name: preferred_end_date
+      label: Preferred End Date
+      hint: Calculated from start date and duration, or enter manually
+      type: date
       options: []
       required: false
     - id: 11
-      name: artist_name
-      label: artist_name
-      hint: null
+      name: project_location
+      label: Preferred Residency Site
+      hint: Which site or village you prefer, if applicable
       type: text
       options: []
       required: false
     - id: 12
-      name: artist_email
-      label: artist_email
-      hint: null
-      type: email
+      name: portfolio_url
+      label: Portfolio or Website URL
+      hint: Link to examples of your work
+      type: text
       options: []
       required: false
     - id: 13
-      name: artist_phone
-      label: artist_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: project_budget
-      label: project_budget
-      hint: null
+      label: Project Budget Estimate
+      hint: Approximate budget in local currency, if known
       type: number
       options: []
       required: false
-    - id: 15
-      name: project_location
-      label: project_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: project_status
-      label: project_status
-      hint: null
-      type: select_one
-      options:
-      - approved
-      - rejected
-      - pending
-      required: false
-    - id: 17
-      name: project_notes
-      label: project_notes
-      hint: null
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Access needs, collaborators, or other details for the host
       type: note
-      options: []
-      required: false
-    - id: 18
-      name: project_type
-      label: project_type
-      hint: null
-      type: select_one
-      options:
-      - music
-      - visual
-      - performance
-      required: false
-    - id: 19
-      name: project_url
-      label: project_url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submit
-      label: submit
-      hint: null
-      type: select_multiple
-      options:
-      - submit
-      - submit and edit
-      - submit and save draft
-      required: false
-    - id: 21
-      name: project_start_date_2
-      label: project_start_date_2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: project_duration_2
-      label: project_duration_2
-      hint: null
-      type: select_one
-      options:
-      - 1 week
-      - 2 weeks
-      - 3 weeks
-      required: false
-    - id: 23
-      name: project_end_date_2
-      label: project_end_date_2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: submitter_phone
-      label: submitter_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitter_email
-      label: submitter_email
-      hint: null
-      type: email
       options: []
       required: false

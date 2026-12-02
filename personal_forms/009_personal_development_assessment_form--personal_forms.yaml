@@ -1,204 +1,186 @@
 inputSchema:
   type: object
   properties:
-    title: personal_development_assessment_form
+    title: Personal Development Assessment Form
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: Introduction
+      hint: Briefly describe yourself and why you are completing this assessment.
       type: text
       options: []
       required: false
     - id: 2
       name: motivation
-      label: motivation
-      hint: null
+      label: Motivation
+      hint: What is motivating you to work on your personal development right now?
       type: text
       options: []
       required: false
     - id: 3
       name: self_confidence
-      label: self_confidence
-      hint: null
+      label: Self-Confidence Rating
+      hint: Rate your current self-confidence in everyday situations.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Strong
+      - Moderate
+      - Low
+      required: true
     - id: 4
       name: self_perception
-      label: self_perception
-      hint: null
+      label: Self-Perception Traits
+      hint: Select the words that best describe how you see yourself.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Confident
+      - Organized
+      - Outgoing
+      - Reserved
+      required: true
     - id: 5
       name: time_management
-      label: time_management
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: communication
-      label: communication
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: problem_solving
-      label: problem_solving
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 8
-      name: decision_making
-      label: decision_making
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: goal_setting
-      label: goal_setting
-      hint: null
+      label: Time Management Rating
+      hint: Rate how effectively you manage your time and meet deadlines.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Effective
+      - Average
+      - Needs Improvement
+      required: true
+    - id: 6
+      name: communication
+      label: Communication Rating
+      hint: Rate how clearly you express yourself in speaking and writing.
+      type: select_one
+      options:
+      - Effective
+      - Average
+      - Needs Improvement
+      required: true
+    - id: 7
+      name: problem_solving
+      label: Problem-Solving Rating
+      hint: Rate your ability to work through problems and find solutions.
+      type: select_one
+      options:
+      - Strong
+      - Average
+      - Needs Improvement
+      required: true
+    - id: 8
+      name: decision_making
+      label: Decision-Making Rating
+      hint: Rate how confidently you make decisions with the information available.
+      type: select_one
+      options:
+      - Strong
+      - Average
+      - Needs Improvement
+      required: true
+    - id: 9
+      name: goal_setting
+      label: Goal-Setting Rating
+      hint: Rate how well you set and stick to personal goals.
+      type: select_one
+      options:
+      - Strong
+      - Average
+      - Needs Improvement
+      required: true
     - id: 10
       name: self_motivation
-      label: self_motivation
-      hint: null
+      label: Self-Motivation
+      hint: Describe what keeps you motivated and where your motivation tends to dip.
       type: text
       options: []
       required: false
     - id: 11
       name: stress_management
-      label: stress_management
-      hint: null
+      label: Stress Management
+      hint: Describe the techniques you currently use to manage stress.
       type: text
       options: []
       required: false
     - id: 12
-      name: time_management
-      label: time_management
-      hint: null
+      name: team_skills
+      label: Team Skills
+      hint: Describe how well you work in teams and any areas you want to improve.
       type: text
       options: []
       required: false
     - id: 13
-      name: team_skills
-      label: team_skills
-      hint: null
+      name: feedback_loops
+      label: Feedback and Learning
+      hint: Describe how you use feedback from others to improve.
       type: text
       options: []
       required: false
     - id: 14
-      name: feedback_loops
-      label: feedback_loops
-      hint: null
+      name: self_awareness
+      label: Self-Awareness
+      hint: Describe how aware you are of your own strengths, habits, and blind spots.
       type: text
       options: []
       required: false
     - id: 15
-      name: self_awareness
-      label: self_awareness
-      hint: null
+      name: adaptability
+      label: Adaptability
+      hint: Describe how you handle change and unexpected situations.
       type: text
       options: []
       required: false
     - id: 16
-      name: adaptability
-      label: adaptability
-      hint: null
+      name: emotional_resilience
+      label: Emotional Resilience
+      hint: Describe how you recover from setbacks and pressure.
       type: text
       options: []
       required: false
     - id: 17
-      name: emotional_resilience
-      label: emotional_resilience
-      hint: null
+      name: conflict_resolution
+      label: Conflict Resolution
+      hint: Describe how you handle disagreements with other people.
       type: text
       options: []
       required: false
     - id: 18
-      name: conflict_resolution
-      label: conflict_resolution
-      hint: null
+      name: leadership
+      label: Leadership
+      hint: Describe your leadership experience or potential, if any.
       type: text
       options: []
       required: false
     - id: 19
-      name: leadership
-      label: leadership
-      hint: null
+      name: personal_growth
+      label: Personal Growth Areas
+      hint: Which areas of personal growth do you most want to focus on?
       type: text
       options: []
       required: false
     - id: 20
-      name: personal_growth
-      label: personal_growth
-      hint: null
+      name: professional_networking
+      label: Professional Networking
+      hint: Describe your current network and how you build professional relationships.
       type: text
       options: []
       required: false
     - id: 21
-      name: professional_networking
-      label: professional_networking
-      hint: null
+      name: personal_development_plan
+      label: Personal Development Plan
+      hint: Outline the plan you have in mind for your development over the next six months.
       type: text
       options: []
       required: false
     - id: 22
-      name: self_development
-      label: self_development
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: self_improvement
-      label: self_improvement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: personal_development_plan
-      label: personal_development_plan
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: action_items
-      label: action_items
-      hint: null
-      type: select_one
+      label: Preferred Next Steps
+      hint: Select the kinds of next steps you would like to take after this assessment.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Short-term goals
+      - Long-term goals
+      - Coaching or mentoring
+      - Courses or workshops
+      - No action items yet
       required: false

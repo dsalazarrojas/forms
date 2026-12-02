@@ -5,8 +5,8 @@ inputSchema:
     pages:
     - id: 1
       name: section_personal_info
-      label: -- Personal Information --
-      hint: null
+      label: Personal Information
+      hint: Your contact details so we can reach you about the application.
       type: note
       options: []
       required: false
@@ -47,8 +47,8 @@ inputSchema:
       required: true
     - id: 7
       name: section_position
-      label: -- Position Information --
-      hint: null
+      label: Position Information
+      hint: The role you are applying for and your preferences.
       type: note
       options: []
       required: false
@@ -88,8 +88,8 @@ inputSchema:
       required: false
     - id: 12
       name: section_education
-      label: -- Education Background --
-      hint: null
+      label: Education Background
+      hint: Your academic qualifications and where you studied.
       type: note
       options: []
       required: false
@@ -128,8 +128,8 @@ inputSchema:
       required: false
     - id: 17
       name: section_experience
-      label: -- Professional Experience --
-      hint: null
+      label: Professional Experience
+      hint: Your work history in biotech or research.
       type: note
       options: []
       required: false
@@ -163,8 +163,8 @@ inputSchema:
       required: false
     - id: 22
       name: section_research
-      label: -- Research and Publications --
-      hint: null
+      label: Research and Publications
+      hint: Your research interests, publications, and funding record.
       type: note
       options: []
       required: false
@@ -212,8 +212,8 @@ inputSchema:
       required: false
     - id: 29
       name: section_skills
-      label: -- Technical Skills --
-      hint: null
+      label: Technical Skills
+      hint: The laboratory and programming skills you bring to the role.
       type: note
       options: []
       required: false
@@ -249,32 +249,32 @@ inputSchema:
       required: false
     - id: 32
       name: section_credentials
-      label: -- Credentials and Certifications --
-      hint: null
+      label: Credentials and Certifications
+      hint: Your professional certifications and safety training.
       type: note
       options: []
       required: false
     - id: 33
       name: certifications
       label: Professional Certifications
-      hint: Relevant certifications you hold
+      hint: Relevant certifications you hold.
       type: text
       options: []
       required: false
     - id: 34
       name: biohazard_training
       label: Biohazard or Safety Training
-      hint: Do you have current safety training
+      hint: Do you have current biohazard or lab safety training?
       type: select_one
       options:
-      - Yes, Current
-      - Yes, Expired
-      - 'False'
+      - 'Yes, current'
+      - 'Yes, expired'
+      - 'No'
       required: true
     - id: 35
       name: section_references
-      label: -- References --
-      hint: null
+      label: References
+      hint: Contact information for people who can speak to your qualifications.
       type: note
       options: []
       required: false

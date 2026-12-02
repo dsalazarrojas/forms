@@ -1,23 +1,37 @@
-# wishlist_camera_gear - Help Guide
+# Camera Gear Wishlist Form — Guide
+
 ## Purpose
-This form is designed to help users create a wish list of camera gear for a photography-related task. It will guide you through the process of selecting the camera type, lens, and other specifications that are relevant to your needs.
 
-## How To Complete This Form
-1. Select the type of camera you are interested in from the options provided.
-2. Choose the lens type that suits your needs.
-3. Select the camera body type and sensor size that match your requirements.
-4. Confirm your selections and submit the form.
+This form lets photographers record gear they want to buy, one item per submission, so the list stays tidy and easy to compare. It is used by an individual planning their next purchase, by a photographer building a shopping list ahead of a budget, or by someone sharing a gift wishlist with family and friends. The form collects the item name and category, plus optional details like lens mount, sensor size, budget, priority, and intended use, plus any notes about where to buy or what to verify.
 
-## Field-by-Field Explanation
+## How the form works
 
-- **Camera Type**: (required) This field lets you select the type of camera you are interested in. Choose from: DSLR, Mirrorless, Action, Point and Shoot, Bridge, Rangefinder, or Action/Video.
-- **Camera Lens**: (required) This field allows you to select one or multiple lenses that you are interested in. Choose from: 24-70mm, 50-135mm, 16-35mm, or 70-200mm.
-- **Camera Body Type**: (optional) This field lets you select the type of camera body you are interested in. Choose from: SLR, Mirrorless, or Full-Frame, Crop, APS-C.
-- **Camera Type**: (optional, duplicate of field 1) This field is similar to the "Camera Type" field above, but it seems to be a duplicate. Choose from: Bridge, Other.
-- **Camera Body**: (optional) This field is similar to the "Camera Body Type" field above, but it seems to be a redundant field. Choose from: Full-Frame, Crop, or APS-C.
-- **Sensor Size**: (optional) This field lets you select the size of the sensor you are interested in. Choose from: Full-Frame, APS-C, or 1/3.4".
-- **Sensor Size**: (optional, duplicate of field 6) This field is similar to the "Sensor Size" field above, but it seems to be a duplicate. Choose from: Full-Frame, APS-C, or 1/3.4".
-- **Lens Type**: (optional) This field lets you select the type of lens you are interested in. Choose from: Zoom, Fixed.
-- **Lens**: (optional, duplicate of field 9) This field is similar to the "Lens Type" field above, but it seems to be a duplicate. Choose from: Zoom, Other.
+Only the product name and gear category are required. Everything else is optional, so you can log a bare "want" in seconds and enrich it later. Submit the form again for each additional item, and use the priority field to order what matters most.
 
-Note: The form has some redundancy and inconsistency in its design, which may lead to confusion. It's recommended to merge or remove duplicate fields for a clearer and more intuitive user experience.
+- The mount, body type, and sensor size questions only apply to cameras and lenses; skip them for tripods, bags, or lighting.
+- The budget field accepts a whole number in your own currency, and is a planning hint rather than a quote.
+- The "preferred lenses" question lets you note several focal lengths at once, which is handy if you are not sure which one you want yet.
+
+## Before publishing
+
+- If this wishlist is shared publicly (for example as a gift list), tell people which fields are visible to them. The budget field in particular may be something you want to keep private.
+- Prices change often, so treat any budget or price notes as a snapshot on the day they were added, and add a date in the notes if the price matters for comparison.
+- If the list is used by a shop or dealer to prepare quotes, add a contact field (email or phone) to this form so they can reach the person who submitted it.
+- The form does not place an order; submitting an item just records a wish, so state that no purchase is made until the buyer confirms it separately.
+
+## Questions and response options
+
+Below is the full field list for this form.
+
+| Field | Label | Type |
+| --- | --- | --- |
+| gear_name | Product name | Text |
+| gear_category | What kind of gear is this? | Choice |
+| camera_mount | Lens mount or camera system | Choice (optional) |
+| body_type | Camera body type | Choice (optional) |
+| sensor_size | Sensor size | Choice (optional) |
+| preferred_lenses | Which lens focal lengths interest you? | Multiple choice (optional) |
+| budget | Approximate budget for this item | Number (optional) |
+| priority | How high is this item on your list? | Choice (optional) |
+| use_case | What would you mainly use it for? | Choice (optional) |
+| notes | Notes on this item | Text (optional) |

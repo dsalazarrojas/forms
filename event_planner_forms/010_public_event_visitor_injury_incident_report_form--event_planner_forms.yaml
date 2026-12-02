@@ -1,201 +1,210 @@
 inputSchema:
   type: object
   properties:
-    title: public_event_visitor_injury_incident_report_form
+    title: Public Event Visitor Injury Incident Report
     pages:
     - id: 1
-      name: public_event_visitor_injury_incident_report_form_first_page
-      label: public_event_visitor_injury_incident_report_form_first_page_label
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 2
-      name: public_event_visitor_injury_incident_report_form_first_page_first_field
-      label: public_event_visitor_injury_incident_report_form_first_field_label
-      hint: null
+      name: incident_location
+      label: Where did the incident happen?
+      hint: Name the specific area of the venue, such as the main stage, food court, or parking lot.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_second_field_label
-      hint: null
+      required: true
+    - id: 2
+      name: incident_date
+      label: Date of the incident
+      hint: Use the date picker to select the day the incident occurred.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_third_field_label
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_fourth_field_label
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_fifth_field_label
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_sixth_field_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_seventh_field_label
-      hint: null
+      required: true
+    - id: 3
+      name: incident_time
+      label: Time of the incident
+      hint: Enter the time the incident happened, using the event's 24-hour schedule if available.
       type: time
       options: []
-      required: false
-    - id: 9
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_eighth_field_label
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_ninth_field_label
-      hint: null
+      required: true
+    - id: 4
+      name: incident_description
+      label: What happened?
+      hint: Describe the incident in your own words, including what the visitor was doing when it happened.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: injury_type
+      label: What type of injury occurred?
+      hint: Select all that apply, such as a fall, cut, burn, or medical episode.
+      type: select_multiple
+      options:
+      - Fall / trip
+      - Cut or laceration
+      - Burn
+      - Hit by object
+      - Slip on wet surface
+      - Medical episode (e.g. fainting)
+      - Other
+      required: true
+    - id: 6
+      name: injury_severity
+      label: How severe was the injury?
+      hint: Choose the option that best matches the injury; if in doubt, treat as serious and call emergency services.
+      type: select_one
+      options:
+      - Minor (first aid only)
+      - Moderate (needed medical attention)
+      - Serious (emergency services called)
+      - Unknown
+      required: true
+    - id: 7
+      name: people_involved
+      label: How many people were involved?
+      hint: Enter the total number of people directly involved in the incident.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: people_injured
+      label: How many people were injured?
+      hint: Enter how many of the people involved sustained an injury, even a minor one.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: first_aid_provided
+      label: Was first aid provided on site?
+      hint: Select the option that matches what your first aid or medical team did.
+      type: select_one
+      options:
+      - Yes, on-site first aid
+      - Yes, by a medical professional
+      - No, not needed
+      - No, not provided
+      required: true
+    - id: 10
+      name: emergency_services_called
+      label: Were emergency services called?
+      hint: Select Yes if an ambulance, police, or other emergency service attended or was contacted.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_tenth_field_label
-      hint: null
-      type: note
+      name: witness_name
+      label: Name of a witness (optional)
+      hint: If anyone saw the incident, give their name. Leave blank if no witness is known.
+      type: text
       options: []
       required: false
     - id: 12
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_eleventh_field_label
-      hint: null
-      type: date
+      name: witness_contact
+      label: Witness contact details (optional)
+      hint: Provide a phone number or email so the event team can follow up with the witness.
+      type: text
       options: []
       required: false
     - id: 13
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_twelfth_field_label
-      hint: null
-      type: time
+      name: incident_report_number
+      label: Incident report number (optional)
+      hint: If your team uses numbered reports, enter the number assigned to this incident.
+      type: text
       options: []
       required: false
     - id: 14
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_thirteenth_field_label
-      hint: null
+      name: weather_conditions
+      label: Weather conditions at the time (optional)
+      hint: Note conditions such as rain, wind, or heat that may have contributed.
       type: text
       options: []
       required: false
     - id: 15
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_fourteenth_field_label
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 16
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_fifteenth_field_label
-      hint: null
+      name: contributing_factors
+      label: What may have contributed to the incident?
+      hint: Select all that apply, such as crowding, wet flooring, or equipment failure.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Crowding
+      - Wet or uneven flooring
+      - Equipment failure
+      - Poor lighting
+      - Heat or weather
+      - Alcohol
+      - Unknown
       required: false
-    - id: 17
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_sixteenth_field_label
-      hint: null
+    - id: 16
+      name: immediate_action_taken
+      label: What action was taken immediately?
+      hint: Summarize what staff did right after the incident, such as closing an area or alerting security.
       type: text
       options: []
       required: false
+    - id: 17
+      name: area_secured
+      label: Was the area secured or closed off?
+      hint: Select Yes if the incident area was cordoned off to prevent further incidents.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
     - id: 18
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_seventeenth_field_label
-      hint: null
-      type: number
+      name: visitor_follow_up_contact
+      label: Visitor contact details
+      hint: Provide the injured visitor's phone or email so the event team can follow up.
+      type: email
       options: []
       required: false
     - id: 19
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_ninteenth_field_label
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
+      name: event_name
+      label: Event name
+      hint: Enter the name of the event where the incident occurred.
+      type: text
+      options: []
+      required: true
     - id: 20
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_t twentieth_field_label
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: event_date
+      label: Event date (optional)
+      hint: Enter the event date if it is different from the incident date above.
+      type: date
+      options: []
       required: false
     - id: 21
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_21st_field_label
-      hint: null
+      name: staff_member_name
+      label: Your name
+      hint: Enter the name of the staff member completing this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 22
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_22nd_field_label
-      hint: null
-      type: number
+      name: staff_role
+      label: Your role
+      hint: Enter your role, such as security, first aid, or event coordinator.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 23
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_23rd_field_label
-      hint: null
+      name: staff_signoff
+      label: I confirm this report is accurate to the best of my knowledge
+      hint: Select Yes to confirm the details recorded here are accurate.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 24
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_24th_field_label
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: public_event_visitor_injury_incident_report_form_first_page_second_field
-      label: public_event_visitor_injury_incident_report_form_25th_field_label
-      hint: null
+      name: additional_comments
+      label: Additional comments (optional)
+      hint: Add any other information that may help the event team or insurers understand the incident.
       type: text
       options: []
+      required: false
+    - id: 25
+      name: photos_taken
+      label: Were photos taken of the scene?
+      hint: Select Yes if photos of the incident scene were captured for the record.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false

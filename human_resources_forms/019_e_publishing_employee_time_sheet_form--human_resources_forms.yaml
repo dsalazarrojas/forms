@@ -1,59 +1,116 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: e-publishing-employee-time-sheet-form
+    title: E-Publishing Employee Time Sheet Form
     pages:
     - id: 1
-      name: form_title
-      label: E Publishing Employee Time Sheet Form
-      hint: null
+      name: employee_name
+      label: Full Name
+      hint: Enter your full name as it appears on your employment record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_category
-      label: Category
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID number so the time sheet can be matched to your payroll record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: form_description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: form_title
-      label: E Publishing Employee Time Sheet Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: form_category
-      label: Human Resources Forms
-      hint: null
+      name: department
+      label: Department
+      hint: Select the department you work in so your hours are routed to the right approver.
       type: select_one
       options:
-      - Human Resources Forms
+      - Editorial
+      - Design
+      - Marketing
+      - Production
+      - Sales
+      - Operations
       - Other
       required: true
+    - id: 4
+      name: pay_period_start
+      label: Pay Period Start Date
+      hint: Select the first day of the pay period these hours belong to.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: pay_period_end
+      label: Pay Period End Date
+      hint: Select the last day of the pay period these hours belong to.
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: form_description
-      label: A E-Publishing Employee Time Sheet Form is a powerful tool designed to
-        streamline your digital team's time tracking process. This form template eliminates
-        manual data entry and enhances productivity in the workplace. It's the ultimate
-        solution for quick, accurate payroll and project management.
-      hint: null
-      type: note
+      name: date_worked
+      label: Date Worked
+      hint: Select the specific day you are reporting hours for.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: hours_worked
+      label: Hours Worked
+      hint: Enter the number of hours you worked on this date, for example 7.5. Use decimals for partial hours.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: project_name
+      label: Project or Publication
+      hint: Enter the project, publication, or client this time was spent on.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: task_description
+      label: Task Description
+      hint: Briefly describe the tasks you completed, such as copyediting, layout, proofreading, or author outreach.
+      type: text
       options: []
       required: false
-    - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+    - id: 10
+      name: overtime_hours
+      label: Overtime Hours
+      hint: Optional. Enter the number of overtime hours included in this time sheet, if any.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: manager_name
+      label: Manager Name
+      hint: Enter the name of the manager who should review and approve this time sheet.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: accuracy_confirmation
+      label: Hours Confirmation
+      hint: Select "I confirm" to certify that the hours you reported are accurate and reflect the time you actually worked.
+      type: select_one
+      options:
+      - I confirm
+      - I need to correct this
+      required: true
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any notes your manager or payroll should see about this time sheet.
       type: text
       options: []
       required: false

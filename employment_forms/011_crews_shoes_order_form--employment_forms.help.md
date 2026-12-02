@@ -1,37 +1,41 @@
-# crews_shoes_order_form - Help Guide
+# Crews Shoes Order Form
+
 ## Purpose
-This form is used to process employee shoe orders, capturing essential information about the employee, order type, status, and other relevant details.
+Employees use this form to order work shoes through the company footwear allowance program — one pair per year, with payroll deduction available for upgrades or extra pairs. It collects who is ordering, the shoe style, size, and color wanted, how the order is paid for, and where it should ship. Facilities batches orders at the end of each month and confirms eligibility against each employee's ID number.
 
 ## How To Complete This Form
-To complete this form, follow the instructions below:
-
-1. Fill out the employee information on Page 1.
-2. Select the order type, status, and other details on Page 2.
-3. Add any additional notes or comments on Page 3.
+1. Enter your name, work email, employee ID, and today's date first.
+2. Choose the order type — new annual-allowance pair, replacement, or size exchange.
+3. Pick your shoe style, size, width, and preferred color and brand; "no preference" speeds up fulfillment on color and brand.
+4. Select a payment method so payroll knows whether anything gets deducted.
+5. Add supervisor approval and delivery details if you have them.
 
 ## Field-by-Field Explanation
 
-* **Employee Name** (`employee_name`, text, required): Enter the employee's full name.
-* **Email** (`email`, email, required): Enter the employee's email address.
-* **Phone** (`phone`, text, required): Enter the employee's phone number.
-* **Order Date** (`order_date`, date, required): Select the date for the order.
-* **Order Note** (`order_note`, note, required): Add any additional notes or comments for the order.
-* **Employee Size** (`employee_size`, number, required): Select the employee's size (e.g., 5, 6, 7, etc.).
-* **Order Type** (`order_type`, select_one, required): Select the purpose of the order (New, Replacement, Repair, or Other).
-* **Order Status** (`order_status`, select_multiple, required): Select the status of the order (New, Open, In Progress, Done).
-* **Manager Note** (`manager_note`, note, required): Add any notes or comments for the manager.
-* **Employee Notes** (`employee_notes`, note, required): Add any additional notes or comments for the employee.
-* **Order Comments** (`order_comments`, note, required): Add any additional comments or notes for the order.
-* **Shoe Type** (`shoe_type`, select_one, required): Select the type of shoe (Dress, Athletic, Boots, Sandals, Sneakers).
-* **Shoe Color** (`shoe_color`, select_one, required): Select the color of the shoe (Black, White, Brown, Red, Blue, Green, Yellow, Other).
-* **Shoe Brand** (`shoe_brand`, select_one, required): Select the brand of the shoe (Converse, Vans, Adidas, Nike, Others).
-* **Quantity Ordered** (`quantity_ordered`, number, required): Enter the quantity of shoes ordered.
-* **Employee ID** (`employee_id`, number, required): Enter the employee's ID number.
-* **Shoe Size** (`shoe_size`, number, required): Enter the size of the shoe.
-* **Additional Tips**:
-    - Please ensure you fill out all required fields.
-    - Use clear and concise language when adding notes or comments.
-    - Double-check the order details before submitting.
-</thinking>
+*  **Your full name** (`employee_name`, `text`, **required**): Matched against the employee roster to verify eligibility.
+*  **Work email** (`email`, `email`, **required**): Where confirmation and shipping updates are sent.
+*  **Daytime phone number** (`phone`, `text`, optional): Used only if there's a question about fit or stock.
+*  **Request date** (`date`, `date`, **required**): Determines which monthly batch your order joins.
+*  **Special instructions** (`order_note`, `note`, optional): Fit history, orthotics, slip-resistance needs, or other specifics.
+*  **Shoe width** (`shoe_width`, `select_one`, optional): Narrow, standard, or wide; choose standard if unsure.
+*  **Order type** (`order_type`, `select_one`, **required**): New pair under the allowance, worn-out replacement, damaged-on-duty replacement, or an unworn size exchange.
+*  **Payment method** (`payment_method`, `select_one`, **required**): Whether the company allowance covers it or payroll deducts part or all of the cost.
+*  **Supervisor approval** (`supervisor_approval`, `note`, optional): Supervisor's name and approval date, if already obtained.
+*  **Delivery location** (`delivery_location`, `text`, optional): Work site address, or hold-for-pickup at the main office.
+*  **Other comments** (`order_comments`, `note`, optional): Anything about this order not captured above.
+*  **Shoe style** (`shoe_type`, `select_one`, **required**): Slip-resistant sneakers, boots, service clogs, dress shoes, or athletic trainers.
+*  **Preferred color** (`color`, `select_one`, optional): Black ships fastest; other colors can add weeks.
+*  **Preferred brand** (`brand`, `select_one`, optional): Fulfilled from the program catalog subject to availability.
+*  **Number of pairs** (`quantity`, `number`, **required**): One pair is covered by the annual allowance; additional pairs are paid through payroll deduction.
+*  **Employee ID** (`employee_id`, `number`, **required**): From your badge or pay stub; used to check your allowance balance.
+*  **Shoe size** (`shoe_size`, `number`, **required**): US sizing with half sizes (for example, 9.5).
 
-This help guide explains the form purpose, how to complete it, and each field in a clear and concise manner.
+## Before publishing
+- Confirm the current subsidy amount and eligible styles match this year's vendor agreement before circulating; the form assumes one company-paid pair per year plus paid upgrade options.
+- If your workplace requires safety-rated footwear (for example, steel toe or a specific slip-resistance standard), verify the chosen model meets that requirement before approving — this form does not certify any shoe as compliant with a safety standard.
+- Damaged-on-duty replacements usually require an incident report; note your policy in the request announcement so employees don't pick that option expecting automatic approval.
+- Decide whether supervisor approval is mandatory. If it is, make the supervisor_approval field required rather than leaving it optional as configured here.
+
+## Tips
+- Order early in the month — late-month requests wait for the next batch.
+- If you are between sizes, order the larger size; thick work socks change most fits by roughly half a size.

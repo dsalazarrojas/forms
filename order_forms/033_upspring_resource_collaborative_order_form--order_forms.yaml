@@ -1,191 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: upspring_resource_collaborative_order_form
+    title: UpSpring Resource Collaborative Order Form
     pages:
     - id: 1
       name: household
-      label: Household
-      hint: null
+      label: Household Identifier
+      hint: Enter a name or label for this household, such as "Sanchez - Smithville", so we can keep records organized.
       type: text
       options: []
       required: false
     - id: 2
       name: first_name
-      label: first_name
-      hint: null
+      label: First Name
+      hint: Enter the first name of the primary contact person for this household.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter the last name of the primary contact person for this household.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Provide a valid email so we can send order updates and confirmations.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: phone
-      hint: null
-      type: text
+      label: Phone Number
+      hint: Provide the best phone number to reach the primary contact, including the area code.
+      type: phone
       options: []
-      required: false
+      required: true
     - id: 6
       name: household_income
-      label: household_income
-      hint: null
+      label: Annual Household Income
+      hint: Enter the total annual income for your household, which helps us determine resource eligibility.
       type: number
       options: []
       required: false
     - id: 7
       name: household_type
-      label: household_type
-      hint: null
+      label: Household Type
+      hint: Choose the category that best describes your household.
       type: select_one
       options:
       - Family
       - Single Adult
       - Two-Adult
       - Other
-      required: false
+      required: true
     - id: 8
       name: household_type_other
-      label: household_type_other
-      hint: null
+      label: Household Type Description
+      hint: If you selected "Other" above, briefly describe your household type.
       type: text
       options: []
       required: false
     - id: 9
       name: number_of_children
-      label: number_of_children
-      hint: null
+      label: Number of Children
+      hint: Enter the number of children under 18 living in the household, if any.
       type: number
       options: []
       required: false
     - id: 10
       name: birth_date
-      label: birth_date
-      hint: null
+      label: Primary Contact Date of Birth
+      hint: Enter the date of birth of the primary contact person, if required for eligibility.
       type: date
       options: []
       required: false
     - id: 11
-      name: date_of_birth
-      label: date_of_birth
-      hint: null
-      type: date
+      name: emergency_contact_first_name
+      label: Emergency Contact First Name
+      hint: Enter the first name of the person we should reach in an emergency.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: household_member_1_first_name
-      label: household_member_1_first_name
-      hint: null
+      name: emergency_contact_last_name
+      label: Emergency Contact Last Name
+      hint: Enter the last name of the emergency contact person.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: household_member_1_last_name
-      label: household_member_1_last_name
-      hint: null
-      type: text
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of the emergency contact, including the area code.
+      type: phone
       options: []
-      required: false
+      required: true
     - id: 14
-      name: household_member_1_email
-      label: household_member_1_email
-      hint: null
+      name: emergency_contact_email
+      label: Emergency Contact Email
+      hint: Provide an email for the emergency contact, if they have one.
       type: email
       options: []
       required: false
     - id: 15
-      name: household_member_1_phone
-      label: household_member_1_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: household_member_2_first_name
-      label: household_member_2_first_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: household_member_2_last_name
-      label: household_member_2_last_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: household_member_2_email
-      label: household_member_2_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: household_member_2_phone
-      label: household_member_2_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: emergency_reporting_date
-      label: emergency_reporting_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: emergency_contact_first_name
-      label: emergency_contact_first_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: emergency_contact_last_name
-      label: emergency_contact_last_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: emergency_contact_email
-      label: emergency_contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: household_income
-      label: household_income
-      hint: null
+      label: Emergency Contact Relationship
+      hint: Describe how the emergency contact is related to the primary contact, such as parent or sibling.
       type: text
       options: []
       required: false

@@ -1,36 +1,33 @@
-# Fundraiser for Elementary School PTA - Help Guide
+# Elementary School PTA Fundraiser Donation Form - Help Guide
+
 ## Purpose
-The Fundraiser for Elementary School PTA form is used to collect information for a specific fundraiser event. This form is meant to be filled out by users to provide details about their donation, including who the donor is, their contact information, and the financial details of the donation.
+This form lets families and community members make a donation to an elementary school's Parent-Teacher Association (PTA) fundraiser. It is used during fundraisers such as jog-a-thons, bake sales, or direct giving campaigns. The form collects the donor's contact details, the amount and purpose of the donation, and how they want to be acknowledged.
 
 ## How To Complete This Form
-To fill out this form, follow these steps:
-1. Fill in your name in the **Name** field.
-2. Enter your **Email** in the **Email** field.
-3. If applicable, enter your **Organization** if you are representing an organization.
-4. Enter a **Description** of your donation, including any relevant details.
-5. Select the **Date** of the donation.
-6. Choose how you would like to **Share** your donation on social media or by email/text message.
-7. Enter the **Amount** of the donation.
-8. Select the **Currency** type of the donation (e.g. USD, CAD, EUR, JPY).
-9. Enter your **Phone** number if you would like to be contacted.
-10. Confirm your **Email** again.
+
+1. **Enter your name and email** so the PTA can send a receipt and follow up if needed.
+2. **Choose what your donation should support** — the general PTA fund, field trips, classroom supplies, and so on.
+3. **If your donation is part of a class or student fundraiser**, enter the student's or class's name in the Fundraising Credit field so it is counted correctly.
+4. **Choose how you want to be acknowledged.** You can keep your donation private if you prefer.
 
 ## Field-by-Field Explanation
-* **Fundraiser Form**: This field is not applicable for this form as it's the main form title.
-* **Name**: Enter your name to identify yourself as the donor.
-* **Email**: Enter your email address so we can contact you if needed.
-* **Organization**: If you are representing an organization, enter it here.
-* **Description**: A brief description of your donation.
-* **Date**: The date of your donation.
-* **Share**: Choose how you would like to share your donation (Facebook, Twitter, Email, Text Message).
-* **Notes**: Any additional notes about your donation.
-* **Amount**: The amount of your donation.
-* **Currency**: The type of currency used for your donation (e.g. USD, CAD, EUR, JPY).
-* **Phone**: Enter your phone number if you would like to be contacted.
-* **Email**: Confirm your email address.
+
+* **Full Name** (text, required): Your name as it will appear on the receipt.
+* **Email Address** (email, required): Where your receipt and event updates will be sent.
+* **Phone Number** (text, optional): A number where the PTA can reach you if needed.
+* **Relationship to the School** (select, required): How you are connected to the school.
+* **Student Grade** (select, optional): The grade of the student your donation supports, if any.
+* **Donation Amount** (number, required): The amount in US dollars you want to donate.
+* **Donation Purpose** (select, required): What you want your donation to fund.
+* **Fundraising Credit** (text, optional): A student or class whose fundraiser should be credited with this donation.
+* **Public Acknowledgement** (select, required): Whether the PTA may thank you by name in the newsletter.
+* **About Your Receipt** (note): Information about when you will receive your receipt.
+* **Comments or Questions** (text, optional): Anything else you want the PTA to know.
 
 ## Tips
-- Make sure to fill out all required fields accurately.
-- Ensure that your email and phone number are up to date and valid.
-- Be as specific as possible with your donation description.
-- Select the correct currency for your donation.
+* Double-check your email address — it is the only way the PTA can send your receipt.
+* If you are unsure what to support, the general PTA fund is always a safe choice; the PTA allocates it where the need is greatest.
+* Donations can often be doubled by an employer match, so check with your workplace.
+
+## Before publishing
+This form handles financial contributions, so make sure donations and donor details are handled securely and that a receipt is issued for every payment. Do not promise that donations are tax-deductible — say that they may be, as allowed by law, and encourage donors to confirm with a tax adviser. If the fundraiser involves minors or school property, confirm the fundraiser has been approved by the school administration before collecting donations.

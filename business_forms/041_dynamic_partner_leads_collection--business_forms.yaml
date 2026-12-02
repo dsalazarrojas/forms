@@ -1,209 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: dynamic_partner_leads_collection
+    title: Dynamic Partner Leads Collection Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
-      type: text
+      name: collection_intro
+      label: Partner Leads Collection
+      hint: Share lead details so our partner team can follow up — one lead per submission.
+      type: note
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: lead_first_name
+      label: Lead First Name
+      hint: Given name of the contact as they would like to be addressed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: lead_last_name
+      label: Lead Last Name
+      hint: Family name of the contact.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: lead_email
+      label: Lead Email
+      hint: Work email where the partner can follow up.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: company
-      label: Company
-      hint: null
+      name: lead_phone
+      label: Lead Phone
+      hint: Best number for a follow-up call.
       type: text
       options: []
       required: false
     - id: 6
+      name: lead_company
+      label: Company Name
+      hint: Organization the lead represents.
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: job_title
       label: Job Title
-      hint: null
+      hint: Current title of the lead.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: role
-      label: Role
-      hint: null
-      type: select_one
-      options:
-      - CEO
-      - Manager
-      - Sales
-      - Other
       required: false
     - id: 8
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
+      name: lead_role
+      label: Role With Respect to Partnership
+      hint: How this person relates to the opportunity.
+      type: select_one
+      options:
+      - Decision Maker
+      - Evaluator or Influencer
+      - End User
+      - Procurement or Finance
+      - Other
       required: false
     - id: 9
-      name: job_type
-      label: Job Type
-      hint: null
+      name: industry
+      label: Industry
+      hint: Primary industry of the lead's organization.
       type: text
       options: []
       required: false
     - id: 10
-      name: job_level
-      label: Job Level
-      hint: null
-      type: select_one
-      options:
-      - Entry Level
-      - Mid-Level
-      - Senior
-      - C-Level
-      required: false
-    - id: 11
-      name: employment_status
-      label: Employment Status
-      hint: null
-      type: select_one
-      options:
-      - Full-time
-      - Part-time
-      - Freelance
-      - Intern
-      - Other
-      required: false
-    - id: 12
-      name: years_of_experience
-      label: Years of Experience
-      hint: null
+      name: location
+      label: Location
+      hint: City, region, or market the lead covers.
       type: text
       options: []
       required: false
+    - id: 11
+      name: lead_source
+      label: Lead Source
+      hint: Where this lead was identified.
+      type: select_one
+      options:
+      - Referral
+      - Event or Conference
+      - Partner Outreach
+      - Inbound Inquiry
+      - Online Research
+      - Other
+      required: true
+    - id: 12
+      name: interest_level
+      label: Interest Level
+      hint: Current buying or partnership interest as you understand it.
+      type: select_one
+      options:
+      - High — Ready to Talk This Week
+      - Medium — Interested in Next 30 Days
+      - Low — Early Exploration
+      - Not Yet Known
+      required: true
     - id: 13
-      name: desired_job_type
-      label: Desired Job Type
-      hint: null
+      name: referral_notes
+      label: Notes for Partner Follow-Up
+      hint: Context, pain points, or next steps that will help the partner respond well.
       type: text
       options: []
       required: false
     - id: 14
-      name: job_function
-      label: Job Function
-      hint: null
-      type: select_multiple
-      options:
-      - Sales
-      - Marketing
-      - Operations
-      - Other
-      required: false
+      name: referring_partner
+      label: Referred By
+      hint: Your name or partner organization submitting this lead.
+      type: text
+      options: []
+      required: true
     - id: 15
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: industry
-      label: Industry
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: job_description
-      label: Job Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: job_requirements
-      label: Job Requirements
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: salary_range
-      label: Salary Range
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: education
-      label: Education
-      hint: null
-      type: select_multiple
+      name: consent_to_share
+      label: Consent to Share Contact With Partner
+      hint: Confirm you have permission to share this lead's details.
+      type: select_one
       options:
-      - Bachelor's
-      - Master's
-      - Doctorate
-      - Some college
-      - Other
-      required: false
-    - id: 21
-      name: certifications
-      label: Certifications
-      hint: null
-      type: select_multiple
-      options:
-      - Google Analytics
-      - HubSpot
-      - Other
-      required: false
-    - id: 22
-      name: languages
-      label: Languages
-      hint: null
-      type: select_multiple
-      options:
-      - English
-      - Spanish
-      - Mandarin
-      - Other
-      required: false
-    - id: 23
-      name: available_start_date
-      label: Available Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: availability
-      label: Availability
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Yes, Consent Obtained
+      - Consent Pending — Do Not Contact Yet
+      required: true

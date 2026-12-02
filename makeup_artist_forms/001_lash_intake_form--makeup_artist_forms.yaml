@@ -1,189 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: lash_intake_form
+    title: Lash Extension Intake Form
     pages:
     - id: 1
-      name: intro
-      label: Lash Extension Intake
-      hint: null
+      name: client_name
+      label: Client name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: consent
-      label: I have read and understand the Lash Extension Consent Form
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Other
-      required: false
+      name: client_email
+      label: Email address
+      hint: Enter an email address we can use to confirm your appointment.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: client_info
-      label: Client Information
-      hint: null
-      type: select_one
-      options:
-      - Client
-      - Other
-      required: false
-    - id: 4
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: client_phone
+      label: Phone number
+      hint: Enter a phone number where we can reach you about your appointment.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: appointment_date
+      label: Appointment date
+      hint: Select the date of your lash appointment.
+      type: date
+      options: []
+      required: true
     - id: 5
       name: services
-      label: Services
-      hint: null
+      label: Services requested
+      hint: Select the lash services you are booking.
       type: select_multiple
       options:
-      - Service 1
-      - Service 2
-      - Service 3
-      required: false
+      - Classic set
+      - Volume set
+      - Hybrid set
+      - Lash lift
+      - Lash removal
+      required: true
     - id: 6
       name: lash_style
-      label: Lash Style
-      hint: null
+      label: Lash style preference
+      hint: Describe the look you want, such as natural, cat eye, or doll eye.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: lash_size
-      label: Lash Size
-      hint: null
+      label: Lash size or length preference
+      hint: Mention a preferred lash length or curl if you have one.
       type: text
       options: []
       required: false
     - id: 8
-      name: client_witness
-      label: Client Witnessed By
-      hint: null
+      name: eye_health
+      label: Eye or skin conditions we should know about
+      hint: Let us know about any allergies, sensitivities, eye conditions, or recent eye procedures before your appointment.
       type: text
       options: []
       required: false
     - id: 9
-      name: witness_name
-      label: Witness Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: witness_title
-      label: Witness Title
-      hint: null
+      name: consent
+      label: I have read and understand the lash extension consent form
+      hint: Select Yes to confirm you have read and understood the consent form for this service.
       type: select_one
       options:
-      - Title
-      - Other
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: photo_release
+      label: Photo release for portfolio and social media
+      hint: Select Yes if we may take photos of your finished lashes for our portfolio or social media.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 11
-      name: witness_phone
-      label: Witness Phone
-      hint: null
+      name: notes
+      label: Additional notes
+      hint: Add anything else about your appointment, such as inspiration photos or special requests.
       type: text
       options: []
       required: false
     - id: 12
-      name: date_time
-      label: Date and Time
-      hint: null
+      name: client_signature
+      label: Client signature
+      hint: Type your full name to sign this intake form.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: signature_date
+      label: Signature date
+      hint: Select today's date.
       type: date
       options: []
-      required: false
-    - id: 13
-      name: staff_signature
-      label: Staff Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: client_signature
-      label: Client Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: witness_signature
-      label: Witness Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: client_notes
-      label: Client Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: service_notes
-      label: Service Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: photo_release
-      label: Photo Release
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: client_photo
-      label: Client Photo
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: lash_artist
-      label: Lash Artist
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: lash_technician
-      label: Lash Technician
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: lash_manager
-      label: Lash Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: date
-      label: Date
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

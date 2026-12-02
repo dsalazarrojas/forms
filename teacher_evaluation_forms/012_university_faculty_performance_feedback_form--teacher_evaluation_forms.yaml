@@ -12,47 +12,40 @@
 inputSchema:
   type: object
   properties:
-    title: university_faculty_performance_feedback_form
+    title: University Faculty Performance Feedback
     pages:
     - id: 1
       name: instructor_name
-      label: Instructors Name
-      hint: null
+      label: Instructor Name
+      hint: The name of the instructor being evaluated.
       type: text
       options: []
       required: true
     - id: 2
       name: course_name
       label: Course Name
-      hint: null
+      hint: The course this evaluation refers to.
       type: text
       options: []
       required: true
     - id: 3
-      name: term_abbreviation
-      label: Term Abbreviation
-      hint: null
+      name: academic_program
+      label: Academic Program
+      hint: The program the course belongs to.
       type: text
       options: []
       required: true
     - id: 4
-      name: academic_program
-      label: Academic Program
-      hint: null
+      name: term
+      label: Term
+      hint: Which term the course took place in, for example Fall 2025.
       type: text
       options: []
       required: true
     - id: 5
-      name: department_name
-      label: Department Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
       name: instructor_rating
-      label: Rating
-      hint: null
+      label: Overall Rating
+      hint: Rate the instructor's overall teaching performance.
       type: select_one
       options:
       - Excellent
@@ -60,142 +53,54 @@ inputSchema:
       - Fair
       - Needs Improvement
       required: true
-    - id: 7
+    - id: 6
       name: teaching_effectiveness
       label: Teaching Effectiveness
-      hint: null
-      type: select_multiple
+      hint: Choose the one option that best describes the instructor's teaching.
+      type: select_one
       options:
       - Highly Effective
       - Moderately Effective
       - Minimally Effective
       required: true
-    - id: 8
+    - id: 7
       name: engagement_level
       label: Engagement Level
-      hint: null
-      type: select_multiple
+      hint: How engaged was the instructor with students during the course?
+      type: select_one
       options:
       - High
       - Medium
       - Low
       required: true
-    - id: 9
+    - id: 8
       name: student_feedback
       label: Student Feedback
-      hint: null
+      hint: Describe what the instructor did well and where there is room to improve.
       type: text
       options: []
       required: true
-    - id: 10
+    - id: 9
       name: additional_comments
       label: Additional Comments
-      hint: null
-      type: text
+      hint: Optional — anything else you would like to share.
+      type: note
       options: []
       required: false
-    - id: 11
-      name: faculty_evaluation_form_submitter
-      label: Faculty Evaluation Form Submitter
-      hint: null
-      type: text
-      options: []
+    - id: 10
+      name: evaluator_role
+      label: Your Role
+      hint: Let us know who is completing this evaluation.
+      type: select_one
+      options:
+      - Student
+      - Peer Faculty
+      - Administrator
       required: true
-    - id: 12
+    - id: 11
       name: evaluation_date
       label: Evaluation Date
-      hint: null
+      hint: The date this evaluation is submitted.
       type: date
-      options: []
-      required: true
-    - id: 13
-      name: evaluation_time
-      label: Evaluation Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 14
-      name: university_id
-      label: University ID
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: output_filename
-      label: Output Filename
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: form_version
-      label: Form Version
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: assigned_tool_name
-      label: Assigned Tool Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: output_filename
-      label: Output Filename
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: assigned_tool_id
-      label: Assigned Tool ID
-      hint: null
-      type: text
       options: []
       required: true

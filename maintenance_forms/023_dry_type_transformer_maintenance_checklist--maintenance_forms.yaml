@@ -4,200 +4,131 @@ inputSchema:
     title: Dry Type Transformer Maintenance Checklist
     pages:
     - id: 1
-      name: maintenance_form
-      label: maintenance_form
-      hint: null
+      name: transformer_model
+      label: Transformer Model
+      hint: Model number of the transformer being inspected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: equipment_inspection_date
-      label: equipment_inspection_date
-      hint: The date of the equipment inspection.
-      type: date
+      name: transformer_serial_number
+      label: Serial Number
+      hint: Serial number printed on the transformer nameplate.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: equipment_inspection_status
-      label: equipment_inspection_status
-      hint: null
-      type: select_one
-      options:
-      - Passed
-      - Failed
-      required: false
+      name: transformer_location
+      label: Transformer Location
+      hint: Where the transformer is installed, such as building or bay number.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: equipment_condition
-      label: equipment_condition
-      hint: The overall condition of the equipment (Passed/Failed).
-      type: select_multiple
-      options:
-      - Passed
-      - Failed
+      name: transformer_age
+      label: Transformer Age (Years)
+      hint: Approximate age of the transformer in years.
+      type: number
+      options: []
       required: false
     - id: 5
-      name: dry_transformer_inspection_items
-      label: dry_transformer_inspection_items
-      hint: Check off each inspected item. Check all that apply.
-      type: select_multiple
-      options:
-      - Dry coupling
-      - Dry coupling - Ground fault
-      - Dry coupling - Ground fault - Insulated
-      - Dry coupling - Ground fault - Insulated - 1 kV
-      - Dry coupling - Ground fault - Insulated - 1 kV - 2
-      - Dry coupling - Ground fault - Insulated - 1 kV - 2 - 2
-      required: false
-    - id: 6
-      name: maintenance_form_comments
-      label: comments
-      hint: Add any comments about this inspection.
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: maintenance_form_signature
-      label: signature
-      hint: Enter your signature here.
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: maintenance_form_date
-      label: date
-      hint: Enter the date of this maintenance action.
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the inspection was performed.
       type: date
       options: []
-      required: false
-    - id: 9
-      name: equipment_inspection_frequency
-      label: inspection_frequency
-      hint: How often is this equipment inspected?
+      required: true
+    - id: 6
+      name: inspection_frequency
+      label: Inspection Frequency
+      hint: How often this transformer is scheduled to be inspected.
       type: select_one
       options:
-      - Daily
-      - Weekly
       - Monthly
       - Quarterly
       - Semi-Annually
       - Annually
       required: false
+    - id: 7
+      name: winding_visual_condition
+      label: Windings Visually Clean and Dry
+      hint: Confirm there is no dust, moisture, or discoloration on the windings.
+      type: select_one
+      options:
+      - Passed
+      - Failed
+      required: true
+    - id: 8
+      name: enclosure_condition
+      label: Enclosure and Guards Intact
+      hint: Confirm the enclosure, doors, and guards are secure and undamaged.
+      type: select_one
+      options:
+      - Passed
+      - Failed
+      required: true
+    - id: 9
+      name: connections_condition
+      label: Terminals and Connections Tight
+      hint: Confirm terminals and bus connections show no signs of overheating or looseness.
+      type: select_one
+      options:
+      - Passed
+      - Failed
+      required: true
     - id: 10
-      name: transformer_model
-      label: transformer_model
-      hint: Enter the transformer model.
-      type: text
-      options: []
-      required: false
+      name: cooling_condition
+      label: Cooling System Working
+      hint: Confirm fans and ventilation are clear and operating correctly.
+      type: select_one
+      options:
+      - Passed
+      - Failed
+      - Not Applicable
+      required: true
     - id: 11
-      name: transformer_serial_number
-      label: transformer_serial_number
-      hint: Enter the transformer serial number.
-      type: text
-      options: []
-      required: false
+      name: abnormal_noise
+      label: No Abnormal Noise or Vibration
+      hint: Confirm there is no unusual humming, buzzing, or vibration from the unit.
+      type: select_one
+      options:
+      - Passed
+      - Failed
+      required: true
     - id: 12
-      name: maintenance_form_location
-      label: location
-      hint: Enter the location of this inspection.
+      name: overall_result
+      label: Overall Inspection Result
+      hint: Overall outcome of the inspection.
+      type: select_one
+      options:
+      - Passed
+      - Failed
+      required: true
+    - id: 13
+      name: inspector_name
+      label: Inspector Name
+      hint: Name of the technician who performed the inspection.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 14
-      name: maintenance_form_inspector
-      label: inspector
-      hint: Enter your name.
+      name: inspector_id
+      label: Inspector ID
+      hint: Employee or license ID of the inspector.
       type: text
       options: []
       required: false
     - id: 15
-      name: maintenance_form_organization
-      label: organization
-      hint: null
+      name: inspector_organization
+      label: Organization
+      hint: Company or department the inspector works for.
       type: text
       options: []
       required: false
     - id: 16
-      name: maintenance_form_phone
-      label: phone
-      hint: Enter your phone number.
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: maintenance_form_email
-      label: email
-      hint: Enter your email.
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: maintenance_form_comments
-      label: comments
-      hint: Add any comments about this inspection.
+      name: maintenance_notes
+      label: Maintenance Notes
+      hint: Details of any corrective action needed, parts required, or follow-up work.
       type: note
-      options: []
-      required: false
-    - id: 19
-      name: maintenance_form_termination
-      label: termination
-      hint: null
-      type: select_multiple
-      options:
-      - Not terminated
-      - '2'
-      - '3'
-      required: false
-    - id: 20
-      name: transformer_age
-      label: transformer_age
-      hint: Enter the age of this transformer.
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: dry_coupling_condition
-      label: dry_coupling_condition
-      hint: Check the condition of dry coupling.
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      - Bad
-      - Failed
-      required: false
-    - id: 22
-      name: transformer_model_number
-      label: transformer_model_number
-      hint: Enter the transformer model number.
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: maintenance_form_inspector_id
-      label: inspector_id
-      hint: Enter your ID.
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: maintenance_form_organization
-      label: organization
-      hint: null
-      type: text
       options: []
       required: false

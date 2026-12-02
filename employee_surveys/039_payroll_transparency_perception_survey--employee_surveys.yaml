@@ -6,17 +6,17 @@ inputSchema:
     - id: 1
       name: payroll_transparency_practices
       label: Do you have access to a clear and concise payroll schedule?
-      hint: null
+      hint: Select True if you can find and understand your pay schedule whenever you need it.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Don't know
       required: false
     - id: 2
       name: compensation_transparency
       label: How transparent are you about your compensation and benefits?
-      hint: null
+      hint: Consider how openly your organization communicates salary and benefits information.
       type: select_one
       options:
       - Very transparent
@@ -28,7 +28,7 @@ inputSchema:
       name: communication_frequency
       label: How often do you receive clear and timely communication from your manager
         about your compensation and benefits?
-      hint: null
+      hint: Think about how often your manager proactively talks with you about pay and benefits.
       type: select_one
       options:
       - Daily
@@ -39,17 +39,17 @@ inputSchema:
     - id: 4
       name: pay_schedule
       label: Are you provided with a clear and accurate pay schedule?
-      hint: null
+      hint: Select True if you are given a written, up-to-date pay schedule.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Don't know
       required: false
     - id: 5
       name: compensation_data
       label: How often do you receive clear and accurate compensation data?
-      hint: null
+      hint: Consider how regularly you receive updated pay and benefit details.
       type: select_one
       options:
       - Very often
@@ -61,7 +61,7 @@ inputSchema:
       name: manager_transparency
       label: How transparent do you feel your manager is about their own compensation
         and benefits?
-      hint: null
+      hint: Rate how openly your manager discusses their own pay and benefits.
       type: select_one
       options:
       - Very transparent
@@ -72,7 +72,7 @@ inputSchema:
     - id: 7
       name: benefits_transparency
       label: How clear and easy to understand are the benefits offered by your organization?
-      hint: null
+      hint: Rate how easy it is to understand the benefits your organization offers.
       type: select_one
       options:
       - Very clear
@@ -83,7 +83,7 @@ inputSchema:
     - id: 8
       name: payroll_transparency
       label: How clear is the payroll information provided to you?
-      hint: null
+      hint: Rate how clear the payroll information you actually receive is.
       type: select_one
       options:
       - Very clear
@@ -94,7 +94,7 @@ inputSchema:
     - id: 9
       name: feedback_channel
       label: What channels do you use to provide feedback on payroll practices?
-      hint: null
+      hint: Select all the ways you currently give feedback about payroll matters.
       type: select_multiple
       options:
       - Email
@@ -106,7 +106,7 @@ inputSchema:
       name: manager_support
       label: Do you feel supported by your manager when it comes to payroll questions
         or concerns?
-      hint: null
+      hint: How comfortable you feel bringing payroll questions to your manager.
       type: select_one
       options:
       - Very supported
@@ -115,9 +115,9 @@ inputSchema:
       - Not at all supported
       required: false
     - id: 11
-      name: payroll_transparency_impact
+      name: pay_transparency_impact
       label: How has payroll transparency impacted your job satisfaction?
-      hint: null
+      hint: How much openness about pay has influenced the way you feel about your job.
       type: select_one
       options:
       - A lot
@@ -128,7 +128,7 @@ inputSchema:
     - id: 12
       name: benefits_awareness
       label: How aware are you of your benefits?
-      hint: null
+      hint: Rate how well you know the benefits available to you.
       type: select_one
       options:
       - Very aware
@@ -139,27 +139,27 @@ inputSchema:
     - id: 13
       name: pay_increase
       label: Have you noticed any recent pay increase?
-      hint: null
+      hint: Select True if you have received a pay increase recently.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Don't know
       required: false
     - id: 14
       name: pay_schedule_changes
       label: Have you noticed any recent changes in your pay schedule?
-      hint: null
+      hint: Select True if your pay schedule has changed recently.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Don't know
       required: false
     - id: 15
       name: pay_frequency
       label: Do you feel that your pay is frequent enough?
-      hint: null
+      hint: Whether payday feels frequent enough for your needs.
       type: select_one
       options:
       - Very frequent
@@ -168,9 +168,9 @@ inputSchema:
       - Not at all frequent
       required: false
     - id: 16
-      name: pay_increase_frequency
+      name: pay_timeliness
       label: Do you feel that your pay is received in a timely and predictable manner?
-      hint: null
+      hint: Whether your pay arrives on a consistent, expected schedule.
       type: select_one
       options:
       - Very timely
@@ -179,9 +179,9 @@ inputSchema:
       - Not at all timely
       required: false
     - id: 17
-      name: manager_support
+      name: manager_pay_support
       label: Do you feel supported by your manager in understanding your pay information?
-      hint: null
+      hint: How supported you feel when your manager explains your pay details.
       type: select_one
       options:
       - Very supported
@@ -192,7 +192,7 @@ inputSchema:
     - id: 18
       name: transparency_perception
       label: How transparent do you feel about your pay information?
-      hint: null
+      hint: Your overall sense of how transparent your pay information is.
       type: select_one
       options:
       - Very transparent
@@ -203,7 +203,7 @@ inputSchema:
     - id: 19
       name: benefits_frequency
       label: How often do you receive benefits information?
-      hint: null
+      hint: How often you receive updates or reminders about your benefits.
       type: select_one
       options:
       - Very often
@@ -212,9 +212,9 @@ inputSchema:
       - Not at all often
       required: false
     - id: 20
-      name: benefits_transparency
+      name: benefits_clarity
       label: How clear is the benefits information?
-      hint: null
+      hint: Rate how clear the benefits information you receive is.
       type: select_one
       options:
       - Very clear
@@ -225,7 +225,7 @@ inputSchema:
     - id: 21
       name: manager_support_transparency
       label: How supportive is your manager in providing clear benefits information?
-      hint: null
+      hint: How helpful your manager is when explaining your benefits.
       type: select_one
       options:
       - Very supportive
@@ -234,9 +234,9 @@ inputSchema:
       - Not at all supportive
       required: false
     - id: 22
-      name: manager_transparency
+      name: manager_benefits_transparency
       label: How transparent do you feel your manager is about your benefits information?
-      hint: null
+      hint: How openly your manager talks about benefits information.
       type: select_one
       options:
       - Very transparent
@@ -247,7 +247,7 @@ inputSchema:
     - id: 23
       name: benefits_satisfaction
       label: How satisfied are you with your benefits?
-      hint: null
+      hint: Your overall satisfaction with the benefits you receive.
       type: select_one
       options:
       - Very satisfied
@@ -258,7 +258,7 @@ inputSchema:
     - id: 24
       name: benefits_importance
       label: How important are benefits to you?
-      hint: null
+      hint: How much benefits matter to you when you think about your job.
       type: select_one
       options:
       - Very important
@@ -267,9 +267,9 @@ inputSchema:
       - Not at all important
       required: false
     - id: 25
-      name: pay_transparency_impact
+      name: pay_benefits_impact
       label: How has payroll transparency impacted your satisfaction with benefits?
-      hint: null
+      hint: How much payroll transparency has shaped your satisfaction with benefits.
       type: select_one
       options:
       - A lot

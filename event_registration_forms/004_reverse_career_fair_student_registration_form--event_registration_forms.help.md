@@ -1,35 +1,37 @@
-# reverse_career_fair_student_registration_form - Help Guide
+# Reverse Career Fair Student Registration Form - Help Guide
+
 ## Purpose
-The purpose of this form is to gather information from students to be presented at the reverse career fair, allowing students to showcase their skills, interests, and background to potential employers and attendees.
+This form registers students and recent graduates for our reverse career fair, where the usual setup is flipped: you staff a booth presenting your skills, projects, and goals while employers circulate and approach you. The career center uses your registration to print booth signage, build the recruiter-facing profile directory, and assign you a presentation slot. It collects your name, school details, top skills, target industries, slot preference, and participant agreement. Register early — booths are limited and slots fill in order of submission.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1.  Start by filling in the student information section, providing your basic details such as name and contact information.
-2.  Proceed to the contact info section and fill in any additional contact details you may have.
-3.  List your skills and interests in the corresponding sections.
-4.  Fill in your education background, career interests, and career objectives.
-5.  Attach a resume to your profile, if you have one ready.
-6.  Check the box to confirm your agreement to the fair terms and conditions.
-7.  Finally, add any additional notes or interests that you'd like to share with the career fair team.
+1. Enter your full name exactly as it should appear on your booth sign.
+2. Provide the email address where your booth assignment will be sent.
+3. List up to three standout skills in "Your Top Skills."
+4. Summarize your school, major, and graduation year in one line.
+5. Select every industry you want visiting recruiters to match against.
+6. Choose your main goal for the fair under "What You Are Looking For."
+7. Paste a LinkedIn or portfolio link recruiters can open on the spot.
+8. Pick your preferred presentation slot under "Presentation Slot Preference."
+9. Answer "Yes" to the Participant Terms after reading them on the fair page.
+10. Add a phone number if you want fair-day schedule texts.
+11. Note any accommodation requests or questions in the remaining fields.
 
 ## Field-by-Field Explanation
 
-*  **Student Info** (`student_info`, text): Fill in your basic information such as name and any other details you'd like to share with us.
-*  **Contact Info** (`contact_info`, text): Add any additional contact details you'd like to share with the fair team.
-*  **Skills** (`student_skills`, text): List your skills with a maximum of 3 bullet points, e.g., proficiency in programming languages, software skills, etc.
-*  **Education Background** (`education_background`, text): Share your education background, including any relevant certifications or diplomas.
-*  **Career Interests** (`career_interests`, text): List your career interests, e.g., areas of study, industries, or job roles you are interested in.
-*  **Career Objectives** (`career_objectives`, text): Briefly explain your career objectives and goals.
-*  **Resume** (`resume_uploader`, text): Attach a copy of your resume, if you have one ready.
-*  **Availability** (`student_availability`, text): Share your availability for career opportunities or events.
-*  **Student Agreement** (`student_agreement`, text): Check the box to confirm your agreement to the fair terms and conditions.
-*  **Notes** (`student_notes`, text): Add any additional notes or information that you'd like to share with the career fair team.
-*  **Additional Interests** (`student_interests`, text): List any additional interests or skills that you'd like to highlight.
+* **Full Name** (text, required): Printed on your booth signage and directory listing.
+* **Email Address** (email, required): Where your booth number and schedule are delivered.
+* **Your Top Skills** (free text, required): The three things you most want recruiters to see first.
+* **School, Major & Graduation Year** (text, required): Context recruiters scan before approaching.
+* **Industries You Are Targeting** (multiple choice): Drives which employers are routed to your booth.
+* **What You Are Looking For** (select one, required): Full-time, internship, part-time, networking, or mentorship.
+* **LinkedIn or Portfolio URL** (text): One live link; double-check it opens publicly.
+* **Presentation Slot Preference** (select one, required): When your booth is active; slots assigned first-come, first-served.
+* **I Agree to the Participant Terms** (select one, required): Confirms you accept the code of conduct and media consent terms.
+* **Phone Number** (text): Optional channel for fair-day updates.
+* **Questions or Accommodation Requests** (free text): Anything that helps us set you up well.
+* **Would You Like a Free Resume Review?** (select one): Optional 15-minute session with career center staff the week before.
 
-## Tips
+## Before Publishing
 
-*   Make sure to be as concise as possible when filling in the form, as the goal is to present a brief overview of your profile.
-*   Use bullet points to list multiple items in the "Skills" and "Career Interests" sections.
-*   Proofread your form carefully before submission to avoid any errors.
+Before publishing, confirm the session times in "Presentation Slot Preference" match the venue booking, since students plan their day around these options. The Participant Terms must actually be linked from the fair page before this form goes live — do not require agreement to documents that do not exist yet. Decide whether the recruiter-side registration is capped separately: booth counts only work if student registrations stop at capacity, so note any waitlist behavior in your confirmation email. If you photograph or film booths for promotion, make sure the media consent language in your terms covers how and where footage is used.

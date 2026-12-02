@@ -1,129 +1,145 @@
 inputSchema:
   type: object
   properties:
-    title: disaster_evaluation_checklist_form
+    title: Post-Disaster Damage Evaluation Checklist
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: About This Checklist
+      hint: Complete this after everyone is safe. If anyone is in danger, call emergency services before filling anything in.
       type: note
       options: []
       required: false
     - id: 2
       name: emergency_contact_numbers
-      label: Emergency Contact Numbers
-      hint: null
+      label: Immediate Hazards Present
+      hint: Tick every hazard you can see right now; choose None Observed if the area is clear.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Gas Smell
+      - Downed Power Lines
+      - Structural Damage
+      - Water Leak or Flooding
+      - Fire or Smoke
+      - None Observed
       required: false
     - id: 3
       name: emergency_contact_names
-      label: Emergency Contact Names
-      hint: null
+      label: Utility Status
+      hint: Tick every utility that is currently off or disrupted.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Power Out
+      - Water Out
+      - Gas Shut Off
+      - Internet or Phone Out
+      - All Utilities Working
       required: false
     - id: 4
       name: phone_number
-      label: Phone Number
-      hint: null
+      label: Your Phone Number
+      hint: Number the response team can reach you on today.
       type: text
       options: []
       required: false
     - id: 5
       name: email_address
-      label: Email Address
-      hint: null
+      label: Your Email Address
+      hint: Email for receiving the assessment summary and next steps.
       type: email
       options: []
       required: false
     - id: 6
       name: address
-      label: Address
-      hint: null
+      label: Property Address
+      hint: Street address of the damaged property.
       type: text
       options: []
       required: false
     - id: 7
       name: location
-      label: Location
-      hint: null
+      label: Specific Area Affected
+      hint: Which part of the property was hit, e.g. basement, unit 4B, west wing.
       type: text
       options: []
       required: false
     - id: 8
       name: description
-      label: Description
-      hint: null
+      label: Damage Description
+      hint: What happened and what is damaged — be as specific as you safely can.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: date_and_time
-      label: Date and Time
-      hint: null
+      label: Event Date
+      hint: Date the disaster or emergency occurred.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
       name: time
-      label: Time
-      hint: null
+      label: Approximate Event Time
+      hint: Rough time the event started, if known.
       type: time
       options: []
       required: false
     - id: 11
       name: checklist_items
-      label: Checklist Items
-      hint: null
+      label: Is Anyone Injured?
+      hint: If yes, call emergency services first and record it here afterwards.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Unknown
       required: false
     - id: 12
       name: checklist_answers
-      label: Checklist Answers
-      hint: null
+      label: Safety Actions Completed
+      hint: Tick every action already taken on site.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Everyone Evacuated
+      - First Aid Given
+      - Utilities Turned Off
+      - Area Secured
+      - Contacted Insurance
       required: false
     - id: 13
       name: notes
-      label: Notes
-      hint: null
+      label: Additional Notes
+      hint: Anything else responders should know, e.g. pets on site, access codes, hazards hidden from view.
       type: note
       options: []
       required: false
     - id: 14
       name: emergency_contacts
-      label: Emergency Contacts
-      hint: null
+      label: Assistance Needed
+      hint: Tick every kind of help the household or business needs right now.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Medical
+      - Shelter
+      - Food and Water
+      - Transport
+      - Property Board-Up
       required: false
     - id: 15
       name: phone_contacts
-      label: Phone Contacts
-      hint: null
+      label: Occupancy When Event Happened
+      hint: Whether people were inside the property when the event occurred.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Fully Occupied
+      - Partially Occupied
+      - Empty
+      - Unknown
       required: false
     - id: 16
       name: contact_details
-      label: Contact Details
-      hint: null
+      label: On-Site Contact Person
+      hint: Name and phone number of someone who will be at or near the property.
       type: text
       options: []
       required: false

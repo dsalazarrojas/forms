@@ -1,95 +1,65 @@
 inputSchema:
   type: object
   properties:
-    title: web_irregularities_report_form
+    title: Website Issue Report Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: issue_description
-      label: Issue Description
-      hint: null
+      name: website_url
+      label: Website URL
+      hint: Enter the full address of the page where you experienced the problem.
       type: text
       options: []
       required: true
+    - id: 2
+      name: issue_category
+      label: Issue Category
+      hint: Choose the type of issue you are reporting.
+      type: select_one
+      options:
+      - Bug or defect
+      - Feature request
+      - Security vulnerability
+      - Other
+      required: true
     - id: 3
-      name: website_url
-      label: Website URL
-      hint: null
+      name: issue_description
+      label: Describe the Issue
+      hint: Explain what happened, what you expected to happen, and what you were doing right before the problem occurred.
       type: text
       options: []
       required: true
     - id: 4
-      name: issue_category
-      label: Issue Category
-      hint: null
-      type: select_one
-      options:
-      - bug
-      - feature request
-      - security vulnerability
-      required: true
-    - id: 5
-      name: attachment
-      label: Attachment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
       name: issue_date
-      label: Issue Date
-      hint: null
+      label: Date the Issue Occurred
+      hint: Select the date when you first noticed the problem.
       type: date
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 5
       name: issue_time
-      label: Issue Time
-      hint: null
+      label: Time the Issue Occurred
+      hint: Select the time when you first noticed the problem, if you remember it.
       type: time
       options: []
       required: false
+    - id: 6
+      name: browser_used
+      label: Browser Used
+      hint: Tell us which browser and version you were using, for example Chrome 118 or Safari 17.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: attachment_link
+      label: Screenshot or File Link
+      hint: Paste a link to a screenshot, screen recording, or document that shows the issue.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: issue_summary
-      label: Issue Summary
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: attachment
-      label: Attachment
-      hint: null
-      type: note
+      name: reporter_email
+      label: Your Email Address
+      hint: Provide an email address so our team can follow up if they need more details.
+      type: email
       options: []
       required: false
-    - id: 10
-      name: issue_attachment
-      label: Issue Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: feedback
-      label: Feedback
-      hint: null
-      type: select_multiple
-      options:
-      - bug
-      - feature request
-      - security vulnerability
-      required: false
-    - id: 12
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: true

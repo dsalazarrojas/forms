@@ -1,44 +1,37 @@
-# prp_consent_form - Help Guide
+# Platelet-Rich Plasma (PRP) Treatment Consent Form - Help Guide
+
 ## Purpose
-The **prp_consent_form** is designed to collect patient consent and medical information for treatment purposes. This form is used to ensure that patients have provided informed consent for treatment and have accurate medical history.
+
+This form records a patient's informed consent before receiving a platelet-rich plasma (PRP) treatment, in which a sample of the patient's own blood is processed and injected into a treatment area such as a knee, scalp, or face. It is completed by the patient at the clinic before the procedure so the provider has written confirmation of who is treating them, where, and that the patient understands the basics of the procedure. It collects your identity and contact details, the treatment area, the provider and clinic location, any relevant allergies, and the signed date.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill out the **consent_form** field with your name, which is a text input field.
-2. Enter your **patient_info** in the text field provided.
-3. Provide details about the **treatment_info** in the text field.
-4. Enter the **consent_date** and **consent_time** in the respective date and time format fields.
-5. Select the **treatment_provider** from the dropdown list.
-6. Choose the **treatment_location** from the dropdown list.
-7. If necessary, enter any **medical_history** in the text field.
-8. List any **allergies** you have in the select multiple field.
-9. Enter any **medical_notes** in the text field.
+1. Enter your **Patient Full Name** exactly as it appears on your identification.
+2. Provide your **Phone Number and Email** for appointment confirmation and follow-up.
+3. Describe the **Treatment Area(s)** - the body part being treated with PRP.
+4. Enter the **Consent Date** (and **Consent Time** if the clinic asks).
+5. Select the **Provider Performing the Treatment** from the list.
+6. Select the **Treatment Location** clinic.
+7. Read **About PRP Treatment** so you understand what the procedure involves before signing.
+8. In **Allergies**, select every allergy that applies to you, or "I have no known relevant allergies."
+9. Read the **Consent Acknowledgment** - it summarizes what your signature confirms about side effects and results.
 
 ## Field-by-Field Explanation
-### 1. **consent_form** (prp_consent_form)
-	* A text input field to enter your name.
-### 2. **patient_info** (patient_info)
-	* A text field to enter your patient information.
-### 3. **treatment_info** (treatment_info)
-	* A text field to enter details about your treatment.
-### 4. **consent_date** (consent_date)
-	* A date field to enter the date you provided consent.
-### 5. **consent_time** (consent_time)
-	* A time field to enter the time you provided consent.
-### 6. **treatment_provider** (treatment_provider)
-	* A dropdown list of possible treatment providers.
-### 7. **treatment_location** (treatment_location)
-	* A dropdown list of possible treatment locations.
-### 8. **medical_history** (medical_history)
-	* A text field for entering medical history information.
-### 9. **allergies** (allergies)
-	* A select multiple field to list any allergies you have.
-### 10. **medical_notes** (medical_notes)
-	* A text field for entering any additional medical notes.
 
-**Tips:**
+* **Patient Full Name** (`consent_form`, text, required): Your full legal name as it appears on identification.
+* **Phone Number and Email** (`patient_info`, text, required): Contact details for appointment confirmation and follow-up.
+* **Treatment Area(s)** (`treatment_info`, text, required): The part of the body being treated with PRP (for example, knee, scalp, or face).
+* **Consent Date** (`consent_date`, date, required): The date you sign this consent.
+* **Consent Time** (`consent_time`, time, optional): The time you signed, if a precise record is requested.
+* **Provider Performing the Treatment** (`treatment_provider`, select_one, required): The doctor or nurse who will perform your PRP treatment.
+* **Treatment Location** (`treatment_location`, select_one, required): The clinic where your treatment will take place.
+* **About PRP Treatment** (`medical_history`, note): Explains how PRP works and reminds you to ask your provider about benefits and risks for your case.
+* **Allergies** (`allergies`, select_multiple, required): Any relevant allergies - local anesthetic such as lidocaine, latex, adhesives or bandages - or confirm you have no known relevant allergies.
+* **Consent Acknowledgment** (`medical_notes`, note): Summarizes what signing confirms: PRP uses your own blood; temporary pain, swelling, or bruising are common; infection is a rare risk; results vary and are not guaranteed.
 
-* Please ensure you fill out the form accurately and completely.
-* Review the form carefully before submitting.
-* If you have any questions or concerns, please contact the form creator at form@gic.mx.
+## Before Publishing
+
+* Discuss the procedure, expected benefits, alternatives, and risks directly with your provider before signing - this form records consent but does not replace that conversation and is not medical advice.
+* Tell the clinic if you take blood thinners or have a bleeding or blood disorder before treatment; use the contact details you provide so they can reach you if screening questions come up.
+* PRP outcomes vary between patients and no specific result is promised by signing this form; ask the clinic about typical costs and whether insurance covers PRP for your condition.
+* If you develop fever, spreading redness, or severe pain after the procedure, contact the clinic immediately - the acknowledgment you sign includes following their aftercare instructions.

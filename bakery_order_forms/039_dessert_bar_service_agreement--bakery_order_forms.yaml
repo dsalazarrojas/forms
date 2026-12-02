@@ -1,117 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: dessert_bar_service_agreement
+    title: Dessert Bar Service Agreement
     pages:
     - id: 1
       name: event_name
-      label: event_name
-      hint: null
+      label: Event Name
+      hint: Enter the name of your event (e.g., Smith Wedding Reception)
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: event_date
-      label: event_date
-      hint: null
+      label: Event Date
+      hint: Select the date of the event
       type: date
       options: []
       required: true
     - id: 3
       name: event_time
-      label: event_time
-      hint: null
+      label: Event Start Time
+      hint: Select the time the dessert service should be ready
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
-      name: service_terms
-      label: service_terms
-      hint: null
+      name: venue_name
+      label: Venue Name and Address
+      hint: Enter where the dessert bar will be set up
       type: text
       options: []
       required: true
     - id: 5
-      name: dessert_type
-      label: dessert_type
-      hint: null
-      type: select_one
-      options:
-      - cakes
-      - favors
-      - other
-      required: false
+      name: guest_count
+      label: Estimated Guest Count
+      hint: Enter the expected number of guests
+      type: number
+      options: []
+      required: true
     - id: 6
       name: bakery_name
-      label: bakery_name
-      hint: null
+      label: Bakery or Provider Name
+      hint: Enter the bakery or catering company providing the dessert bar
       type: text
       options: []
       required: true
     - id: 7
-      name: contact
-      label: contact
-      hint: null
+      name: dessert_types
+      label: Dessert Selections
+      hint: Select all dessert types you would like included
+      type: select_multiple
+      options:
+      - Cakes and Cupcakes
+      - Cookies and Brownies
+      - Pastries and Tarts
+      - Candy and Favors
+      - Fruit and Parfaits
+      - Custom or Other
+      required: true
+    - id: 8
+      name: service_style
+      label: Service Style
+      hint: Select how the dessert bar will be served
+      type: select_one
+      options:
+      - Self-Serve Display
+      - Staffed Service
+      - Plated Dessert Service
+      required: true
+    - id: 9
+      name: dietary_notes
+      label: Dietary Requirements
+      hint: List any allergies, intolerances, or dietary needs (e.g., nut-free, gluten-free, vegan)
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: client_name
+      label: Client Full Name
+      hint: Enter the full name of the person authorizing this agreement
       type: text
       options: []
       required: true
-    - id: 8
-      name: email
-      label: email
-      hint: null
+    - id: 11
+      name: client_email
+      label: Client Email
+      hint: Enter the email for the agreement and invoices
       type: email
       options: []
       required: true
-    - id: 9
-      name: approval
-      label: approval
-      hint: null
-      type: select_multiple
-      options:
-      - approved
-      - pending
-      required: false
-    - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: agreement
-      label: agreement
-      hint: null
-      type: select_one
-      options:
-      - accept
-      - reject
-      required: true
     - id: 12
-      name: terms
-      label: terms
-      hint: null
+      name: client_phone
+      label: Client Phone
+      hint: Enter the best phone number for day-of coordination
       type: text
       options: []
       required: true
     - id: 13
-      name: name
-      label: name
-      hint: null
+      name: service_terms
+      label: Service Terms Summary
+      hint: Briefly summarize key terms (e.g., setup time, duration, cancellation window)
       type: text
       options: []
-      required: true
+      required: false
     - id: 14
-      name: email_2
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: agreement_confirmation
+      label: Agreement Confirmation
+      hint: Confirm you have read and agree to the service terms
+      type: select_one
+      options:
+      - I have read and agree to the service terms
+      - I need revisions before agreeing
       required: true
     - id: 15
-      name: submit
-      label: submit
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details or special requests for the dessert bar
       type: text
       options: []
-      required: true
+      required: false

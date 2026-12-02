@@ -1,196 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: speech_therapy_assessment_form
+    title: Speech Therapy Assessment Form
     pages:
     - id: 1
+      name: clinician_name
+      label: Clinician Name
+      hint: Your name, so the assessment can be attributed to the treating clinician.
+      type: text
+      options: []
+      required: true
+    - id: 2
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Full name of the patient being assessed.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: date_of_visit
-      label: Date Of Visit
-      hint: null
+      required: true
+    - id: 3
+      name: date_of_assessment
+      label: Date of Assessment
+      hint: The date the evaluation session took place.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: time_of_visit
-      label: Time Of Visit
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: speech_clarity
-      label: Speech Clarity
-      hint: null
-      type: number
+      name: reason_for_referral
+      label: Reason for Referral
+      hint: Briefly note why this patient was referred for a speech assessment.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: fluency
-      label: Fluency
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: areas_assessed
+      label: Areas Assessed
+      hint: Select every area you evaluated during this session.
+      type: select_multiple
+      options:
+      - Articulation
+      - Fluency
+      - Voice
+      - Language
+      - Prosody
+      - Social communication
+      required: true
     - id: 6
-      name: prosody
-      label: Prosody
-      hint: null
+      name: speech_clarity_rating
+      label: Speech Clarity Rating
+      hint: Rate speech clarity. Only if you assessed this area.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Within normal limits
+      - Mild difficulty
+      - Moderate difficulty
+      - Severe difficulty
       required: false
     - id: 7
-      name: coherency
-      label: Coherency
-      hint: null
-      type: select_multiple
+      name: fluency_rating
+      label: Fluency Rating
+      hint: Rate fluency, including any stuttering or atypical rate. Only if assessed.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Within normal limits
+      - Mild difficulty
+      - Moderate difficulty
+      - Severe difficulty
       required: false
     - id: 8
-      name: articulation
-      label: Articulation
-      hint: null
-      type: text
-      options: []
+      name: voice_quality_rating
+      label: Voice Quality Rating
+      hint: Rate voice quality, such as hoarseness or breathiness. Only if assessed.
+      type: select_one
+      options:
+      - Within normal limits
+      - Mild difficulty
+      - Moderate difficulty
+      - Severe difficulty
       required: false
     - id: 9
-      name: voice_quality
-      label: Voice Quality
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Poor
-      required: false
-    - id: 10
-      name: language_use
-      label: Language Use
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: communication_style
-      label: Communication Style
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: overall_assessment
-      label: Overall Assessment
-      hint: null
+      name: language_skills_notes
+      label: Language Skills Notes
+      hint: Optional. Note observations on comprehension, expression, or word finding.
       type: text
       options: []
       required: false
-    - id: 13
-      name: speech_pathology
-      label: Speech Pathology
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: assessment_date
-      label: Assessment Date
-      hint: null
-      type: date
+    - id: 10
+      name: overall_assessment
+      label: Overall Assessment
+      hint: Summarize the patient's communication strengths and the areas of concern.
+      type: text
       options: []
-      required: false
-    - id: 15
-      name: assessment_time
-      label: Assessment Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: speech_assessment
-      label: Speech Assessment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: communication_type
-      label: Communication Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: communication_frequency
-      label: Communication Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: overall_score
-      label: Overall Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
+      required: true
+    - id: 11
       name: recommendations
       label: Recommendations
-      hint: null
-      type: note
+      hint: Describe the recommended therapy plan or next steps for the patient.
+      type: text
       options: []
-      required: false
-    - id: 21
-      name: follow_up
-      label: Follow Up
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 12
+      name: follow_up_needed
+      label: Follow-Up Needed
+      hint: Select Yes if another session or reassessment is planned.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 22
-      name: next_visit
-      label: Next Visit
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: next_visit_time
-      label: Next Visit Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
+      required: true
+    - id: 13
       name: next_visit_date
       label: Next Visit Date
-      hint: null
+      hint: Optional. The date of the planned follow-up session.
       type: date
       options: []
       required: false
-    - id: 25
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Add any other observations relevant to the assessment.
+      type: text
       options: []
       required: false

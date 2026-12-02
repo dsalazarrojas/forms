@@ -1,56 +1,32 @@
 # Special Education Teacher Feedback Form - Help Guide
-
 ## Purpose
-The Special Education Teacher Feedback Form is a tool for special education teachers to provide their feedback on various aspects of their work. This feedback is crucial for school administrators to understand the effectiveness of their teaching methods, student engagement, and overall school environment.
+The Special Education Teacher Feedback Form gathers structured feedback on a special education teacher's instructional effectiveness and classroom practice. It collects ratings on curriculum delivery, student engagement, implementation of student accommodations, and communication with families, so school administrators can understand teaching strengths and plan support. It is filled out by school administrators, colleagues, or by the teacher themselves as a self-assessment.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
 
-1. Fill in the required information, marked as "required" in the form.
-2. Answer the questions according to your honest and thoughtful feedback.
-3. Use the text fields to provide detailed comments or suggestions.
-4. Select the relevant options for the feedback questions.
-5. Review the form carefully before submitting it for accuracy and completeness.
+1. Enter your name and role, then identify the teacher and school this feedback is about.
+2. Rate each area using the four-point scale, choosing the option that best reflects what you observed.
+3. Add specific, constructive comments to support your ratings.
+4. Note the teacher's strengths and areas for growth.
+5. Select an overall recommendation if you have one, then submit the form.
 
 ## Field-by-Field Explanation
 
-### 1. **teacherName (Required)** (text)
-Enter your name as it appears on your school ID or personnel file.
+* **Your Name**: Required. Your full name, so the school knows who provided the feedback.
+* **Your Role**: Required. Select your relationship to the teacher, including School Administrator, General Education Teacher, Special Education Teacher, Paraprofessional, or Self-Assessment.
+* **Teacher Being Evaluated**: Required. The full name of the teacher this feedback is about.
+* **School Name**: Required. The school where the teacher works.
+* **Date of Feedback**: Required. The date the feedback was completed.
+* **Curriculum and Instruction**: Required. Rate how effective the teacher's delivery of curriculum and instruction is.
+* **Student Engagement**: Required. Rate how well the teacher engages students and motivates learning.
+* **Implementation of Student Accommodations**: Required. Rate how consistently the teacher follows students' documented accommodations and individual plans.
+* **Communication With Families**: Required. Rate how effectively the teacher communicates with students' families.
+* **Comments on Instruction**: Optional. Specific examples that support your ratings are most helpful.
+* **Key Strengths**: Optional. The teacher's main strengths as you observed them.
+* **Areas for Growth**: Optional. Constructive suggestions for improvement.
+* **Overall Recommendation**: Optional. Choose whether to continue with current practice, provide additional support, or require a more formal review.
+* **Additional Comments**: Optional. Anything else the administration should know.
 
-### 2. **evaluationDate (Required)** (date)
-Enter the date of the evaluation or feedback period.
-
-### 3. **feedback1** (Optional)
-Select one of the options to indicate your level of satisfaction with the curriculum and instruction.
-
-*   Option 1: I am satisfied with the curriculum.
-*   Option 2: I am not satisfied with the curriculum.
-
-### 4. **feedback2** (Optional) (Text)
-Provide additional comments or suggestions on the curriculum and instruction.
-
-### 5. **feedback3** (Optional, multiple selection)
-Select all that apply to indicate your level of satisfaction with the student engagement and motivation.
-
-*   Option 1: I am satisfied with student engagement and motivation.
-*   Option 2: I am not satisfied with student engagement and motivation.
-*   Option 3: Neutral, requires further review and improvement.
-
-### 6. **schoolName (Required)** (text)
-Enter the name of the school where you teach.
-
-### 7. **schoolName (Duplicate, Required)** (text)
-Please note that this field is a duplicate of field 6. This field is included to ensure that you have entered the school name correctly.
-
-### 8. **evaluationDate (Duplicate, Required)** (date)
-Please note that this field is a duplicate of field 2. This field is included for data redundancy and accuracy.
-
-### 9. **comments** (Optional) (Text)
-Provide any additional comments or suggestions for school improvement.
-
-## Tips
-*   Please be honest and thorough in your feedback.
-*   Use clear and concise language in your answers.
-*   Attach any supporting documents or evidence that can help administrators understand your feedback.
-*   Submit the form by the deadline specified by the school administration.
-*   If you have any questions or concerns, do not hesitate to reach out to your school administrator.
+## Before publishing
+Before you publish this form, confirm how submissions are handled by your school or district, since feedback about a specific teacher should be kept confidential and shared only with the appropriate administrators and the teacher themselves. Remind respondents not to include students' names or other personally identifiable student information in the open-text fields. This form is a feedback and self-assessment tool, not a formal evaluation system, so make sure your published page does not present it as replacing official district evaluation or special education procedures. If you use the feedback for employment decisions, follow your district's established evaluation policy and timelines.

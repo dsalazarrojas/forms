@@ -1,36 +1,44 @@
 # Veterinary Emergency Intake Form - Help Guide
 ## Purpose
-The Veterinary Emergency Intake Form is designed to gather essential information about pets that require urgent care or attention. This form helps veterinary staff quickly and accurately document the pet's details, ensuring that the animal receives the best possible care.
+This form captures the details needed to receive a pet arriving for urgent or emergency veterinary care. It is completed by the pet owner or by clinic reception staff when the pet arrives. It collects the pet's identity and history, the owner's contact details, the reason for the emergency, symptoms, and any medications or conditions the veterinary team should know about. Having this information ready lets the team triage the animal quickly and safely.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the relevant information about the pet and owner.
-2. Fill in the required fields with accurate and up-to-date information.
-3. Review the form carefully before submitting it.
+1. Start with the pet's basic details, including name, species, breed, age, and weight if you know them.
+2. Enter the owner's name and the best contact number so the clinic can reach them during care.
+3. Select the main reason for the emergency visit and describe the symptoms, including when they started.
+4. Add any known injuries, medical history, or current medications.
+5. Note the arrival time. Clinic staff can then complete the triage and treatment sections.
 
 ## Field-by-Field Explanation
+* **Pet Name**: The name of the pet arriving for care.
+* **Species**: Whether the pet is a dog, cat, bird, rabbit, small mammal, reptile, or other animal.
+* **Breed**: The pet's breed, if known.
+* **Pet Age**: The pet's age in years, or in months for very young animals.
+* **Pet Weight**: The pet's weight in kilograms, if known; this helps with medication dosing.
+* **Sex**: Whether the pet is male, female, or unknown.
+* **Sterilization Status**: Whether the pet has been neutered or spayed, if known.
+* **Owner Name**: Full name of the pet's owner.
+* **Owner Phone**: The best number to reach the owner while the pet is in care.
+* **Owner Email**: An email address for follow-up instructions or billing.
+* **Relationship to Pet**: How the person completing the form is related to the pet.
+* **Reason for Emergency Visit**: The main reason the pet was brought in, chosen from the common emergency categories.
+* **Symptoms**: A description of the pet's symptoms and when they started.
+* **Known Injuries or Bleeding**: Any visible injuries, bleeding, or swelling.
+* **Medical History**: Existing conditions or allergies the team should know about.
+* **Current Medications**: Any medicines the pet is currently taking.
+* **Last Food or Water**: When the pet last ate or drank, which can matter before sedation or surgery.
+* **Visit Date**: The date of the visit, usually the day the pet arrives.
+* **Arrival Time**: The time the pet arrived at the clinic.
+* **Triage Status**: For clinic staff - the triage category assigned during assessment.
+* **Assigned Veterinarian**: For clinic staff - the veterinarian handling the case.
+* **Consent for Emergency Treatment**: Whether the owner has agreed to emergency examination and treatment.
+* **Treatment Notes**: For clinic staff - the treatment provided and next steps planned.
+* **Additional Notes**: Any other details the veterinary team should know.
 
-* **Pet Information** (`pet_info`, text, optional): Enter a brief description of the pet, including the pet's name, species, and any relevant medical history.
-* **Contact Information** (`contact_info`, text, optional): Enter the owner's contact information, including their name, phone number, and email address.
-* **Owner Information** (`owner_info`, text, optional): Enter the owner's information, including their name, phone number, and email address.
-* **Visit Information** (`visit_info`, text, optional): Enter the details of the visit, including the date and time of the visit.
-* **Emergency Type** (`emergency_type`, select_one, optional): Select whether the pet is experiencing a 'Yes' or 'No' emergency.
-* **Emergency Info** (`emergency_info`, text, optional): Provide any additional information about the emergency situation.
-* **Treatment** (`treatment`, text, optional): Enter the treatment or procedure performed during the visit.
-* **Notes** (`notes`, text, optional): Enter any additional notes or comments about the visit.
-* **Owner Name** (`owner_name`, text, optional): Enter the owner's name.
-* **Owner Phone** (`owner_phone`, text, optional): Enter the owner's phone number.
-* **Owner Email** (`owner_email`, text, optional): Enter the owner's email address.
-* **Owner Address** (`owner_address`, text, optional): Enter the owner's address.
-* **Relationship** (`owner_relationship`, text, optional): Enter the relationship between the owner and the pet.
-* **Pet Name** (`pet_name`, text, optional): Enter the pet's name.
-* **Pet Breed** (`pet_breed`, text, optional): Enter the pet's breed.
-* **Pet Age** (`pet_age`, number, optional): Enter the pet's age.
-* **Pet Weight** (`pet_weight`, number, optional): Enter the pet's weight.
-* **Pet Species** (`pet_species`, select_multiple, optional): Select the pet's species, or enter 'Yes' or 'No' if applicable.
-* **Contact Name** (`contact_name`, text, optional): Enter the contact person's name.
-* **Contact Phone** (`contact_phone`, text, optional): Enter the contact person's phone number.
-* **Contact Email** (`contact_email`, email, optional): Enter the contact person's email address.
-* **Visit Date** (`visit_date`, date, optional): Enter the date of the visit.
-* **Visit Time** (`visit_time`, time, optional): Enter the time of the visit.
+## Before Publishing
+Before you publish or print this form:
+- This form collects clinical information and may become part of the pet's medical record. Keep it stored securely and restrict access to clinic staff who need it.
+- Emergency triage and treatment decisions must be made by qualified veterinary professionals; this intake form supports their assessment but does not replace it.
+- Obtain and record the owner's consent for emergency treatment wherever your practice requires it.
+- Make sure the medical-history questions collect facts about the pet, not opinions or self-diagnoses, and never present the form as a diagnostic tool.
+- Follow your practice's record-retention and data-protection requirements for veterinary patient records before sharing or archiving completed forms.

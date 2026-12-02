@@ -1,47 +1,25 @@
-# Fire Safety Check In Form - Help Guide
+# Fire Safety Drill Check-In - Help Guide
+
 ## Purpose
-The Fire Safety Check In Form is used to track the status of fire drills, check in employees and visitors, and note any relevant information.
+This form records attendance and observations during a fire drill, real evacuation, or safety training session. It is used by safety officers, floor wardens, and building managers to confirm that employees and visitors were accounted for at the assembly point and to note equipment checks. The result supports after-action reviews and compliance documentation.
 
 ## How To Complete This Form
-1. To complete this form, navigate through the different sections and fill in the required and optional fields as needed.
-2. For each field, read the explanation below to understand its purpose and significance.
+Enter the date, time, location, and what type of activity occurred, then record the organizer. List employees and visitors accounted for and anyone missing. Check which fire equipment you inspected, choose the overall drill status, describe any issues observed, and note required follow-up actions and an emergency contact number.
 
 ## Field-by-Field Explanation
+* **Drill or Check-In Date** (`check_in_date`, date, required): Day the drill or check occurred.
+* **Check-In Time** (`check_in_time`, time, required): When headcount was completed at the assembly point.
+* **Building and Location** (`location`, text, required): Building name, floor, and assembly point.
+* **Type of Fire Safety Activity** (`drill_type`, select_one, required): Scheduled Drill, Unannounced Drill, Real Activation, or Training Session.
+* **Organizer Name** (`organizer_name`, text, required): Safety officer or warden who ran the drill.
+* **Employees Accounted For** (`employees_accounted`, text, required): Names or headcount; be specific.
+* **Visitors Accounted For** (`visitors_accounted`, text, optional): Visitor names or "None."
+* **Missing or Unaccounted Persons** (`missing_persons`, text, optional): Anyone not found and last known location.
+* **Fire Equipment Checked** (`fire_equipment_checked`, select_multiple, optional): Fire Extinguishers, Smoke Detectors, Emergency Exits Clear, Assembly Point Signage, Alarm System.
+* **Overall Drill Status** (`drill_status`, select_one, required): Completed Successfully, Completed with Issues, or Incomplete — Follow-Up Required.
+* **Issues or Observations** (`issues_noted`, text, optional): Blocked exits, faulty alarms, or slow evacuation.
+* **Follow-Up Action Required** (`follow_up_action`, text, optional): Owner and deadline for fixes (e.g., "Facilities — clear Exit B by 5/12").
+* **Emergency Contact Number** (`contact_number`, text, optional): Reach number for the organizer on duty.
 
-### Check in Employee Form
-* **Check in Employee Form** (`checkin_employee_form`, text, required: false): This field is used to check in employees during the safety drill or check. Simply type in the name or ID of the employee you are checking in.
-
-### Visitor Check in
-* **Visitor Check in** (`visitor_form`, text, required: false): This field is used to check in visitors during the safety drill or check. Type in the name or ID of the visitor you are checking in.
-
-### Employee
-* **Employee** (`employee_form`, text, required: false): This field is used to record the details of the employee during the safety drill or check. Type in the employee's name and any other relevant information.
-
-### Contact Number
-* **Contact Number** (`contact_number`, text, required: false): This field is used to record the contact number of the employee or visitor during the safety drill or check. Type in the contact number of the person being checked in.
-
-### Date
-* **Date** (`date`, date, required: false): This field is used to record the date of the safety drill or check. Select the date from the calendar provided.
-
-### Time
-* **Time** (`time`, time, required: false): This field is used to record the time of the safety drill or check. Select the time from the clock provided.
-
-### Location
-* **Location** (`location`, text, required: false): This field is used to record the location of the safety drill or check. Type in the location where the drill or check is taking place.
-
-### Note
-* **Note** (`note`, note, required: false): This field is used to record any additional notes or comments about the safety drill or check. Type in any relevant information that is not captured in other fields.
-
-### Fire Drill Status
-* **Fire Drill Status** (`fire_drill_status`, select_one, required: false): This field is used to record the status of the fire drill. Select 'On Site' or 'Off Site' to indicate whether the drill is taking place on or off site.
-
-### Check In Form
-* **Check In Form** (`checkin_form`, select_multiple, required: false): This field is used to record the type of check in performed. Select 'Yes' or 'No' to indicate whether a check in was performed or not.
-
-### Check In Form
-* **Check In Form** (`checkin_form`, select_multiple, required: false): This field is used to record the type of check in performed. Select one of the options provided, such as 'Option 1', 'Option 2', or 'Option 3'.
-
-## Tips
-* Make sure to fill in all relevant fields to ensure accurate and complete information.
-* Use the calendar and clock provided to select the date and time of the safety drill or check.
-* If you are unsure about any field, refer back to this guide or consult with the relevant personnel.
+## Before Publishing
+This form documents attendance and observations but does not certify fire-code compliance or replace inspection by a licensed fire-protection professional. Customize the equipment checklist and drill types to match your building's evacuation plan and local fire regulations, and ensure personal data (attendance lists) is stored with restricted access. Require review by your safety manager before marking any drill as successfully completed.

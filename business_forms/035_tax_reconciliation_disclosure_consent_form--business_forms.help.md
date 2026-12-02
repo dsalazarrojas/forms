@@ -1,34 +1,39 @@
-# tax_reconciliation_disclosure_consent_form - Help Guide
+# Tax Reconciliation Disclosure Consent Form - Help Guide
+
 ## Purpose
-The "tax_reconciliation_disclosure_consent_form" is a form used to capture a client's disclosure consent and tax information for reconciliation purposes. It is designed to gather essential details about a client's tax status, reported address, phone number, consent, reported tax year, reported tax period, tax amount, revised amount, tax deductions, revised deductions, tax refund, reconciliation refund, reconciliation fee, tax reported tax refund, reported tax deductions, reported tax amount, reported tax fee, and reported tax status.
+
+This form records a client's consent to disclose tax information so a preparer can reconcile a filing for a specific year and period. It is used by individual clients and the tax professional handling the reconciliation to capture identity, reported address, tax year and period, reported and revised amounts, and explicit consent. The form is an intake and consent record — it does not itself file, amend, or settle any tax obligation.
 
 ## How To Complete This Form
-1. Fill in the form completely.
-2. Ensure that all required fields are filled before submitting the form.
-3. Review your answers carefully before submission.
+
+1. Enter your full legal name, email, phone, and the reported address for the period being reconciled.
+2. Indicate whether you currently reside at that address and select the tax year and period.
+3. Enter the reported tax amount and, only if needed, a revised amount and revised deductions; indicate whether deductions were claimed and what refund or balance the original filing showed.
+4. Add a brief note explaining why reconciliation is needed, then choose the disclosure consent option and submit. Keep a copy for your records.
 
 ## Field-by-Field Explanation
 
-* **client_name**: Enter the name of the client.
-* **phone**: Enter the phone number of the client.
-* **reported_address**: Enter the reported address of the client.
-* **physically_resides**: Select 'True' if the client physically resides in the reported address, 'False' otherwise.
-* **consent**: Select 'True' if the client has given consent, 'False' otherwise.
-* **reported_year**: Enter the reported tax year.
-* **reported_period**: Select the reported tax period from the options provided.
-* **reported_tax_amount**: Enter the reported tax amount.
-* **revised_amount**: Enter the revised tax amount.
-* **tax_deductions**: Select 'True' if the client has tax deductions, 'False' otherwise.
-* **revised_deductions**: Enter the revised tax deductions.
-* **revised_tax_deductions**: Enter the revised tax deductions.
-* **revised_tax_refund**: Enter the revised tax refund.
-* **revised_tax_reconciliation_refund**: Enter the revised tax reconciliation refund.
-* **revised_tax_reconciliation_fee**: Enter the revised tax reconciliation fee.
-* **tax_refund**: Enter the reported tax refund.
-* **reconciliation_refund**: Enter the reported tax reconciliation refund.
-* **reported_tax_refund**: Enter the reported tax refund.
-* **reported_tax_deductions**: Select 'True' if the client has reported tax deductions, 'False' otherwise.
-* **reported_tax_amount**: Enter the reported tax amount.
-* **reported_tax_fee**: Enter the reported tax fee.
-* **reported_tax_status**: Select the reported tax status from the options provided.
-* **reported_tax_reported_tax**: Select 'True' if the client has reported tax, 'False' otherwise.
+* **About This Consent** (`consent_intro`, note): Clarifies this is a disclosure consent for reconciliation, not a filing.
+* **Client Full Name** (`client_full_name`, text, required): Legal name as on tax records.
+* **Email Address** (`client_email`, email, required): Where a reconciliation summary will be sent.
+* **Phone Number** (`client_phone`, text, optional): Best contact number.
+* **Reported Address** (`reported_address`, text, required): Address on file for the period.
+* **Do You Currently Physically Reside at the Reported Address** (`physically_resides`, select_one, required): Yes — I reside there / No — I have moved / Mailing/business address only.
+* **Tax Year** (`tax_year`, number, required): Four-digit year being reconciled.
+* **Tax Period** (`tax_period`, select_one, required): Full year, half-year, or quarter.
+* **Reported Tax Amount** (`reported_tax_amount`, number, required) and **Revised Tax Amount** (`revised_tax_amount`, number, optional): Original and corrected amounts.
+* **Were Deductions Claimed** (`deductions_claimed`, select_one, required): Yes, No, or Unsure.
+* **Revised Deductions Amount** (`revised_deductions`, number, optional): Corrected deductions total.
+* **Refund or Amount Owed** (`refund_expected`, select_one, optional): What the original filing showed.
+* **Reconciliation Notes** (`reconciliation_notes`, text, optional): Brief reason for the reconciliation request.
+* **Disclosure Consent** (`disclosure_consent`, select_one, required): Explicit authorization limited to reconciliation of the period above, with a do-not-proceed option.
+
+## Tips
+
+* Enter amounts exactly as they appear on the original filing and use the notes field to explain any discrepancy rather than overwriting the reported amount.
+* If you are unsure about deductions or refund status, choose "Unsure" and let the preparer verify — do not guess.
+* The consent applies only to the year and period you select; a new consent is needed for additional periods.
+
+## Before publishing
+
+Have a qualified tax professional review the disclosure language and update the consent text to name the specific firm or preparer who will receive the information, the exact use limitation, retention period, and how to withdraw consent. Do not imply that submitting this form files or amends a return, guarantees a refund, or satisfies any regulatory requirement — it is a consent and intake record only. Host the form on a secure connection, limit access to authorized staff, and ensure your privacy notice covers collection and storage of theSensitive personal and financial information entered here. Keep only the minimum necessary data and follow your jurisdiction's record-keeping rules.

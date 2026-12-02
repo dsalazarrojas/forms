@@ -1,192 +1,144 @@
 inputSchema:
   type: object
   properties:
-    title: remote_worker_application_form
+    title: Remote Worker Application Form
     pages:
     - id: 1
-      name: candidate_info
-      label: Candidate Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full legal name.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: application_info
-      label: Application Information
-      hint: Required fields are marked with *
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: work_experience
-      label: Work Experience
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: education_background
-      label: Education Background
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: skills
-      label: Skills
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: true
+    - id: 2
+      name: email
+      label: Email
+      hint: The email address where the hiring team can reach you.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: A phone number where you can be reached during the hiring process.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: current_location
+      label: Current City and Country
+      hint: Where you currently live, so the team can assess time zone fit.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: time_zone
+      label: Time Zone
+      hint: Your primary working time zone (for example, GMT-5 or CET).
+      type: text
+      options: []
+      required: false
     - id: 6
-      name: availability
-      label: Availability
-      hint: null
+      name: position_applied_for
+      label: Position Applied For
+      hint: The title of the role you are applying for.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: available_start_date
+      label: Available Start Date
+      hint: The earliest date you could start working if hired.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: work_style
-      label: Work Style
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: true
     - id: 8
-      name: communication
-      label: Communication
-      hint: null
+      name: work_experience_summary
+      label: Work Experience Summary
+      hint: Summarize your relevant roles, responsibilities, and accomplishments.
       type: note
       options: []
-      required: false
-    - id: 9
-      name: resume
-      label: Resume
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: references
-      label: References
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: true
-    - id: 11
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: employment_status
-      label: Employment Status
-      hint: null
+    - id: 9
+      name: years_of_experience
+      label: Years of Relevant Experience
+      hint: Choose the range that best matches your professional experience.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Less than 1 year
+      - 1-3 years
+      - 4-6 years
+      - 7-10 years
+      - More than 10 years
+      required: true
+    - id: 10
+      name: highest_education
+      label: Highest Level of Education
+      hint: Choose your highest completed education level, if applicable.
+      type: select_one
+      options:
+      - High school or equivalent
+      - Associate's degree
+      - Bachelor's degree
+      - Master's degree
+      - Doctorate
+      - Other
+      required: false
+    - id: 11
+      name: skills
+      label: Skills
+      hint: List the technical and professional skills most relevant to this role.
+      type: note
+      options: []
+      required: true
+    - id: 12
+      name: work_authorization
+      label: Work Authorization
+      hint: Confirm whether you are legally authorized to work in your country of residence.
+      type: select_one
+      options:
+      - Yes, I am authorized to work
+      - No, I would need sponsorship
       required: true
     - id: 13
-      name: emergency_contact_details
-      label: Emergency Contact Details
-      hint: null
+      name: portfolio_or_resume_link
+      label: Resume or Portfolio Link
+      hint: A link to your resume, portfolio, or professional profile such as LinkedIn.
       type: text
       options: []
       required: false
     - id: 14
-      name: work_experience_additional
-      label: Additional Work Experience
-      hint: null
-      type: text
+      name: references
+      label: Professional References
+      hint: Names and contact details for one or two professional references, if available.
+      type: note
       options: []
       required: false
     - id: 15
-      name: education_details
-      label: Education Details
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: The name of someone the company could contact in an emergency.
       type: text
       options: []
       required: false
     - id: 16
-      name: skills_additional
-      label: Additional Skills
-      hint: null
+      name: emergency_contact_relationship
+      label: Relationship to Emergency Contact
+      hint: How you are related to your emergency contact (for example, spouse or parent).
       type: text
       options: []
       required: false
     - id: 17
-      name: emergency_contact_relationship
-      label: Relationship with Emergency Contact
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A phone number for your emergency contact.
       type: text
       options: []
       required: false
     - id: 18
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: emergency_contact_email
-      label: Emergency Contact Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: emergency_contact_address
-      label: Emergency Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: emergency_contact_relationship
-      label: Relationship with Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: emergency_contact_employment_status
-      label: Employment Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: skills_additional_details
-      label: Additional Skills Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: other_information
-      label: Other Information
-      hint: null
-      type: text
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like the hiring team to consider.
+      type: note
       options: []
       required: false

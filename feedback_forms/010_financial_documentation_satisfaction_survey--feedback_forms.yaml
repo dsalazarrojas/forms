@@ -6,14 +6,14 @@ inputSchema:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: Share your experience with the financial documentation you receive from us, such as statements, reports, and account summaries.
       type: note
       options: []
       required: false
     - id: 2
       name: financial_documentation
       label: Financial Documentation
-      hint: null
+      hint: Select all types of financial documentation you currently receive from us.
       type: select_multiple
       options:
       - Financial Documents
@@ -23,7 +23,7 @@ inputSchema:
     - id: 3
       name: report_frequency
       label: How often do you review financial reports?
-      hint: null
+      hint: Choose the option that best matches how frequently you review the reports we provide.
       type: select_one
       options:
       - Frequently
@@ -34,7 +34,7 @@ inputSchema:
     - id: 4
       name: documentation_format
       label: What format do you prefer for financial documents?
-      hint: null
+      hint: Tell us whether you prefer electronic, paper, or a mix of both.
       type: select_one
       options:
       - Electronic
@@ -44,7 +44,7 @@ inputSchema:
     - id: 5
       name: documentation_style
       label: What style of financial documents do you prefer?
-      hint: null
+      hint: Pick the presentation style you find easiest to read and understand.
       type: select_one
       options:
       - Traditional
@@ -54,7 +54,7 @@ inputSchema:
     - id: 6
       name: document_quality
       label: What quality of financial documents do you prefer?
-      hint: null
+      hint: Tell us the level of quality you expect from your financial documents.
       type: select_one
       options:
       - High quality
@@ -64,56 +64,56 @@ inputSchema:
     - id: 7
       name: comments
       label: Comments
-      hint: null
+      hint: Share any additional thoughts about the financial documentation you receive.
       type: text
       options: []
       required: false
     - id: 8
       name: email
       label: Email
-      hint: null
+      hint: Enter your email address if you are happy to be contacted about your feedback.
       type: email
       options: []
       required: false
     - id: 9
       name: phone
       label: Phone
-      hint: null
+      hint: Enter your phone number if you prefer to be contacted by phone about your feedback.
       type: text
       options: []
       required: false
     - id: 10
       name: report_frequency_other
       label: Report Frequency Other
-      hint: null
+      hint: If your review frequency does not fit the options above, describe it here.
       type: text
       options: []
       required: false
     - id: 11
       name: document_format_other
       label: Document Format Other
-      hint: null
+      hint: If your preferred format is not listed above, describe it here.
       type: text
       options: []
       required: false
     - id: 12
       name: document_style_other
       label: Document Style Other
-      hint: null
+      hint: If your preferred style is not listed above, describe it here.
       type: text
       options: []
       required: false
     - id: 13
       name: document_quality_other
       label: Document Quality Other
-      hint: null
+      hint: If your expected level of quality is not listed above, describe it here.
       type: text
       options: []
       required: false
     - id: 14
       name: submission
       label: How did you find the submission process?
-      hint: null
+      hint: Rate how easy or difficult it was to submit your responses.
       type: select_one
       options:
       - Easy
@@ -123,7 +123,7 @@ inputSchema:
     - id: 15
       name: overall_satisfaction
       label: Overall Satisfaction
-      hint: null
+      hint: Rate your overall satisfaction with the financial documentation you receive.
       type: select_one
       options:
       - Very satisfied
@@ -135,14 +135,14 @@ inputSchema:
     - id: 16
       name: suggestions
       label: What would you suggest for improvement?
-      hint: null
+      hint: Tell us what we could do to make our financial documentation more useful to you.
       type: text
       options: []
       required: false
     - id: 17
       name: submission_speed
       label: How fast was the submission process?
-      hint: null
+      hint: Rate how quickly you were able to complete and submit the survey.
       type: select_one
       options:
       - Very fast
@@ -154,7 +154,7 @@ inputSchema:
     - id: 18
       name: submission_clarity
       label: How clear were the submission instructions?
-      hint: null
+      hint: Rate how easy the survey instructions were to follow.
       type: select_one
       options:
       - Very clear
@@ -166,7 +166,7 @@ inputSchema:
     - id: 19
       name: submission_accuracy
       label: How accurate was the submission?
-      hint: null
+      hint: Tell us whether your answers fully and accurately capture your experience.
       type: select_one
       options:
       - Very accurate
@@ -178,7 +178,7 @@ inputSchema:
     - id: 20
       name: submission_security
       label: How secure was the submission?
-      hint: null
+      hint: Rate how secure you felt sharing your information through this survey.
       type: select_one
       options:
       - Very secure
@@ -190,42 +190,27 @@ inputSchema:
     - id: 21
       name: submission_completeness
       label: Was the submission complete?
-      hint: null
+      hint: Indicate whether this survey captured everything you wanted to tell us about your financial documentation.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: follow_up
       label: Would you like to receive follow-up surveys?
-      hint: null
+      hint: Select 'True' if you would like to receive future surveys about our financial documentation.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
       name: contact_information
       label: Contact Information
-      hint: null
+      hint: Choose how you would prefer to be contacted if we need to follow up on your feedback.
       type: select_multiple
       options:
       - Email
       - Phone
-      - Both
-      required: false
-    - id: 24
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
       required: false

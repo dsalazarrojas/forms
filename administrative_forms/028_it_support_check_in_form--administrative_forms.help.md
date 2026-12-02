@@ -1,26 +1,31 @@
-# it_support_check_in_form - Help Guide
+# IT Support Check-In Form - Help Guide
+
 ## Purpose
-This form is used to submit requests for IT support, providing detailed information to help our team assist you efficiently.
+This form lets staff submit a check-in request to the IT help desk when they need assistance with hardware, software, connectivity, or account access. It is used by employees who encounter an IT problem and by the support team that triages, prioritizes, and routes tickets. The form collects who needs help, what type of issue it is, how urgently it affects work, a clear description and context, and how to follow up.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Start by filling out the "Submit Request" field, a text area where you can provide a brief description of your IT support request.
-2.  Next, choose the type of support you need from the "Request Type" dropdown menu, which includes Technical Support, General Support, Equipment Support, or Other.
-3.  If your request has a specific priority level, select it from the "Priority" dropdown menu, which includes High, Medium, and Low.
-4.  If you need the request to be completed by a specific date, enter it in the "Due Date" field.
-5.  Finally, if you have any additional information to share with our team, you can do so in the "Issue Summary" field.
+1. Enter your name, email, phone, and department or location so the technician can reach you or dispatch on-site help.
+2. Choose the request type that best fits your issue and select the priority that reflects how much your work is blocked.
+3. Write a specific problem description — what you were doing, what happened, and any exact error messages — and note any steps you already tried.
+4. Add the device or system affected, a date the fix is needed by if applicable, and your preferred contact method, then submit.
 
 ## Field-by-Field Explanation
+* **Your Name** (text, required): Full name of the person needing support.
+* **Email Address** (email, required): Work email for ticket updates and resolution notes.
+* **Phone Number** (text, optional): Best phone for clarifying questions or on-site coordination.
+* **Department or Location** (text, optional): Department or office so requests can be routed to the right technician or site.
+* **Request Type** (select_one, required): Choose Hardware, Software or Application, Network or Connectivity, Account or Access, or Other.
+* **Priority** (select_one, required): Select High — Cannot Work, Medium — Partially Affected, or Low — General Question or Minor Issue.
+* **Problem Description** (text, required): Clear description including what you were trying to do, what went wrong, and any verbatim error messages.
+* **Steps Already Tried** (text, optional): Quick list of troubleshooting already attempted (restarted, checked cables, cleared cache, etc.).
+* **Date Needed By** (date, optional): Deadline if this blocks a deliverable or event.
+* **Device or System Affected** (text, optional): Asset tag, device name, or application/URL.
+* **Preferred Contact Method** (select_one, optional): Whether you prefer Email, Phone, In Person, or Any Method for follow-up.
 
-*   **Submit Request (Submit Request, text, required: false)**: A text area where you can provide a brief description of your IT support request.
-*   **Problem Description (Problem Description, text, required: false)**: A text field for you to describe the problem you are experiencing.
-*   **Request Type (Request Type, select_multiple, required: false)**: Choose the type of support you need from the dropdown menu, which includes Technical Support, General Support, Equipment Support, or Other.
-*   **Priority (Priority, select_one, required: false)**: Select the priority level of your request, which determines the urgency with which it will be addressed.
-*   **Due Date (Due Date, date, required: false)**: If you need the request to be completed by a specific date, enter the date in this field.
-*   **Submitter (Submitter, text, required: false)**: A text field for you to provide your name or title.
-*   **Contact Number (Contact Number, text, required: false)**: Enter your contact number for our team to reach out to you.
-*   **Email (Email, email, required: false)**: Provide your email address for our team to contact you.
-*   **Issue Summary (Issue Summary, text, required: false)**: Add any additional information about the issue you are experiencing.
+## Before Publishing
+Connect this form to your actual ticketing workflow before going live — state how quickly each priority is acknowledged, where tickets are queued, and whether submitters receive a tracking number. Do not promise response or resolution times you cannot guarantee; link to your published SLAs instead. Remind users not to paste passwords, full account numbers, or other sensitive credentials in the description — handle those through separate secure channels. Ensure submissions are visible only to authorized support staff and retained per your IT data-retention policy. Test that the notification email and phone fields correctly route to your help desk on submission.
 
-Note: Please fill out the form with as much detail as possible to ensure our team can assist you efficiently.
+## Tips
+* Include the exact error message text — a screenshot reference or copy-paste is more useful than "it gave an error."
+* One issue per form makes triage faster; submit separate forms for unrelated problems.
+* If the issue prevents you from working at all, note that clearly and mark priority as High.

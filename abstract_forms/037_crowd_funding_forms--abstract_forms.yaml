@@ -1,78 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: crowd_funding_forms
+    title: Crowdfunding Campaign Pledge Form
     pages:
     - id: 1
-      name: form_name
-      label: Form Name
-      hint: null
+      name: campaign_title
+      label: Campaign Title
+      hint: Name of the campaign you are supporting
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reward_name
-      label: Reward Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reward_tier
+      label: Reward Tier
+      hint: Select the reward level you want
+      type: select_one
+      options:
+      - No Reward — Support Only
+      - Early Supporter
+      - Standard Reward
+      - Premium Reward
+      - Custom Amount
+      required: true
     - id: 3
-      name: reward_description
-      label: Reward Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: reward_value
-      label: Reward Value
-      hint: null
+      name: pledge_amount
+      label: Pledge Amount
+      hint: Enter the amount you wish to pledge in numbers only
       type: number
+      options: []
+      required: true
+    - id: 4
+      name: reward_description
+      label: About This Reward
+      hint: Short summary of what this tier includes will be shown at checkout
+      type: text
       options: []
       required: false
     - id: 5
       name: contributor_name
       label: Contributor Name
-      hint: null
+      hint: Name to show on the contributor list or keep anonymous below
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: contributor_email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Receipt and campaign updates will be sent here
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: contributor_phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional phone for delivery coordination if a physical reward is included
       type: text
       options: []
       required: false
     - id: 8
-      name: contributor_experience
-      label: Experience
-      hint: null
+      name: display_preference
+      label: How Should We List Your Contribution
+      hint: Choose how your name appears publicly
+      type: select_one
+      options:
+      - List My Name Publicly
+      - List as Anonymous
+      - Do Not List at All
+      required: false
+    - id: 9
+      name: shipping_address
+      label: Shipping Address
+      hint: Required only if your reward includes physical shipment
       type: text
       options: []
       required: false
-    - id: 9
-      name: form_submit
-      label: Submit
-      hint: null
-      type: select_multiple
+    - id: 10
+      name: additional_comment
+      label: Message to Campaign Owner
+      hint: Optional encouragement or question for the creator
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: pledge_action
+      label: What Would You Like To Do
+      hint: Choose to submit your pledge, save a draft, or cancel
+      type: select_one
       options:
-      - Submit Form
+      - Submit Pledge
       - Save as Draft
       - Cancel
       required: true
-    - id: 10
-      name: form_comment
-      label: Comment
-      hint: null
-      type: text
-      options: []
-      required: false

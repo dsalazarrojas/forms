@@ -1,114 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: cultural_performance_highlight_consent_form
+    title: Cultural Performance Highlight Consent Form
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Info
-      hint: null
+      name: performer_name
+      label: Performer Full Name
+      hint: The participant whose image or performance may be recorded.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
+      name: group_or_troupe
+      label: Group or Troupe
+      hint: If performing as part of a group, tell us which one.
       type: text
       options: []
       required: false
     - id: 3
-      name: email
-      label: email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Used to send a copy of this consent and any updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional, for quick questions about your consent choices.
       type: text
       options: []
       required: false
     - id: 5
-      name: agreement
-      label: Agreement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: performance_info
-      label: Performance Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: performance_name
-      label: performance name
-      hint: null
+      label: Performance or Act Name
+      hint: The piece or act you are performing in.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: performance_start_date
-      label: performance start date
-      hint: null
+      required: true
+    - id: 6
+      name: performance_date
+      label: Performance Date
+      hint: The date of the event you are consenting for.
       type: date
       options: []
-      required: false
-    - id: 9
-      name: performance_start_time
-      label: performance start time
-      hint: null
+      required: true
+    - id: 7
+      name: performance_time
+      label: Approximate Performance Time
+      hint: Optional. Helps us match footage to the right act.
       type: time
       options: []
       required: false
+    - id: 8
+      name: recording_types
+      label: What may be recorded?
+      hint: Select every type you consent to.
+      type: select_multiple
+      options:
+      - Photographs
+      - Video Recording
+      - Audio Recording
+      - Live Stream
+      required: true
+    - id: 9
+      name: usage_scope
+      label: Where may the recordings be used?
+      hint: Choose the broadest use you are comfortable with.
+      type: select_one
+      options:
+      - This Event's Promotion Only
+      - Organization Website and Social Media
+      - Print and Press Materials
+      - All Organizational Media
+      required: true
     - id: 10
-      name: performance_end_date
-      label: performance end date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: usage_period
+      label: How long may we keep using them?
+      hint: After the period ends, materials are retired from new promotions.
+      type: select_one
+      options:
+      - This Season Only
+      - Up to Two Years
+      - Indefinite Until Withdrawn
+      required: true
     - id: 11
-      name: image_usage
-      label: Image Usage
-      hint: null
-      type: text
-      options: []
+      name: name_credit
+      label: How should we credit you, if at all?
+      hint: Choose how your name appears alongside recordings.
+      type: select_one
+      options:
+      - Full Name Credit
+      - First Name Only
+      - No Credit
       required: false
     - id: 12
-      name: image_name
-      label: image name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: media_consent
+      label: Do you consent to the recording and use described above?
+      hint: Selecting "I Do Not Consent" will not affect your ability to perform.
+      type: select_one
+      options:
+      - I Consent
+      - I Do Not Consent
+      required: true
     - id: 13
-      name: image_start_date
-      label: image start date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: image_end_date
-      label: image end date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: image_usage_agreement
-      label: Image Usage Agreement
-      hint: null
-      type: select_multiple
+      name: is_minor
+      label: Is the participant under 18?
+      hint: If yes, a parent or legal guardian must complete the fields below.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 14
+      name: guardian_name
+      label: Parent or Guardian Full Name
+      hint: Required if the participant is under 18.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: guardian_acknowledgment
+      label: Guardian Acknowledgment
+      hint: If under 18, the guardian types their name here to confirm they approve these consent choices.
+      type: text
+      options: []
       required: false

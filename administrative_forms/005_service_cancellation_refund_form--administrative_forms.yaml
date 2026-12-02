@@ -1,74 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: service_cancellation_refund_form
+    title: Service Cancellation and Refund Request Form
     pages:
     - id: 1
-      name: service_cancellation_refund_form_page
-      label: Service Cancellation
-      hint: null
-      type: note
+      name: customer_name
+      label: Customer Full Name
+      hint: Enter your full name as it appears on the service account.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reason_for_cancellation
-      label: Why are you cancelling
-      hint: Please select one of the reasons below
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: customer_email
+      label: Customer Email
+      hint: Enter the email associated with your service account.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: reason_for_cancellation_reason
-      label: Reason for cancellation
-      hint: Please enter the reason
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter a phone number where you can be reached about this request.
       type: text
       options: []
       required: false
     - id: 4
+      name: account_or_service_id
+      label: Account or Service ID
+      hint: Enter the account number or service ID you want to cancel.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: service_start_date
-      label: Service start date
-      hint: null
+      label: Service Start Date
+      hint: Select the date the service originally started.
       type: date
       options: []
       required: false
-    - id: 5
-      name: amount_refunded
-      label: Amount refunded
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 6
-      name: refund_method
-      label: Refund method
-      hint: null
+      name: reason_for_cancellation
+      label: Reason for Cancellation
+      hint: Select the main reason you are requesting cancellation.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - No longer needed
+      - Found alternative service
+      - Service did not meet expectations
+      - Price or billing concern
+      - Moving or relocation
+      - Other
+      required: true
     - id: 7
-      name: customer_email
-      label: Customer's Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: customer_phone
-      label: Customer's Phone
-      hint: null
+      name: reason_details
+      label: Additional Details
+      hint: Briefly explain your reason if you selected Other or want to add context.
       type: text
       options: []
       required: false
+    - id: 8
+      name: refund_requested
+      label: Are You Requesting a Refund?
+      hint: Select whether you are requesting a refund with this cancellation.
+      type: select_one
+      options:
+      - Yes, please review for refund
+      - No, cancellation only
+      required: true
     - id: 9
-      name: customer_note
-      label: Customer's note
-      hint: null
-      type: note
+      name: amount_refunded
+      label: Refund Amount Requested
+      hint: If requesting a refund, enter the amount you believe is due. Leave blank if unsure.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: refund_method
+      label: Preferred Refund Method
+      hint: Select how you would like to receive any approved refund.
+      type: select_one
+      options:
+      - Original payment method
+      - Bank transfer
+      - Check by mail
+      - Account credit
+      - Other
+      required: false
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information that will help process your request.
+      type: text
       options: []
       required: false

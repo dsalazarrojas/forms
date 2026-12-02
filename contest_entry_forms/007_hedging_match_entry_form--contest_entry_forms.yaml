@@ -1,193 +1,106 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: hedging_match_entry_form
+    title: Hedging Match Entry Form
     pages:
     - id: 1
-      name: hedging_type
-      label: hedge_type
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Full name of the person submitting the entry. For team entries, give the team lead's name.
       type: text
       options: []
       required: true
     - id: 2
+      name: contact_email
+      label: Contact Email
+      hint: The address organizers will use to confirm receipt and send match results.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: entry_name
+      label: Strategy Name
+      hint: A short, memorable name for your entry, such as "Dollar-Neutral Energy Pair".
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: entry_type
+      label: Entry Category
+      hint: Whether this is an individual entry or a team entry. List teammates in the strategy notes.
+      type: select_one
+      options:
+      - Individual entry
+      - Team entry
+      required: true
+    - id: 5
+      name: hedge_type
+      label: Hedging Strategy Type
+      hint: The primary hedging technique your entry uses.
+      type: select_one
+      options:
+      - Long hedge
+      - Short hedge
+      - Cross hedge
+      - Other
+      required: true
+    - id: 6
       name: underlying_asset
-      label: underlying_asset
-      hint: null
+      label: Underlying Assets
+      hint: The asset classes the strategy hedges. Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: match_timing
-      label: match_timing
-      hint: null
-      type: select_one
-      options:
-      - time 1
-      - time 2
-      - time 3
-      required: false
-    - id: 4
-      name: risk_level
-      label: risk_level
-      hint: null
-      type: select_one
-      options:
-      - risk 1
-      - risk 2
-      - risk 3
-      required: false
-    - id: 5
-      name: entry_name
-      label: entry_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: entry_type
-      label: entry_type
-      hint: null
-      type: select_one
-      options:
-      - entry type 1
-      - entry type 2
-      required: false
+      - Equities
+      - Fixed income
+      - Currencies
+      - Commodities
+      required: true
     - id: 7
       name: asset_allocation
-      label: asset_allocation
-      hint: null
+      label: Asset Allocation (%)
+      hint: The percentage of the portfolio committed to hedged positions, as a whole number.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: entry_date
-      label: entry_date
-      hint: null
-      type: date
+      name: asset_value
+      label: Notional Value (USD)
+      hint: The total notional value of the positions covered by this entry, in US dollars.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 9
-      name: entry_time
-      label: entry_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: entry_status
-      label: entry_status
-      hint: null
+      name: risk_level
+      label: Self-Assessed Risk Level
+      hint: Your own rating of the strategy's overall risk profile.
       type: select_one
       options:
-      - status 1
-      - status 2
-      - status 3
-      required: false
+      - Conservative
+      - Moderate
+      - Aggressive
+      required: true
+    - id: 10
+      name: entry_date
+      label: Entry Date
+      hint: The date you are submitting this entry. Late entries are not accepted after the deadline.
+      type: date
+      options: []
+      required: true
     - id: 11
-      name: match_id
-      label: match_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: user_id
-      label: user_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: created_at
-      label: created_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: updated_at
-      label: updated_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: entry_id
-      label: entry_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
       name: entry_notes
-      label: entry_notes
-      hint: null
+      label: Strategy Notes
+      hint: What risk you are hedging, which instruments you would use, and the outcome you expect. Include teammate names for team entries.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: asset_id
-      label: asset_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: asset_value
-      label: asset_value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: match_duration
-      label: match_duration
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: entry_fee
-      label: entry_fee
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: entry_type_id
-      label: entry_type_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: asset_type_id
-      label: asset_type_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: risk_level_id
-      label: risk_level_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: entry_status_id
-      label: entry_status_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: user_name
-      label: user_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

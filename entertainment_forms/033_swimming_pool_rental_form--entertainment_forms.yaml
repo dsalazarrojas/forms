@@ -1,78 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: swimming_pool_rental_form
+    title: Private Swimming Pool Rental Booking Form
     pages:
     - id: 1
       name: customer_first_name
-      label: customer_first_name
-      hint: null
+      label: First Name
+      hint: Your first name as it appears on the reservation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_last_name
-      label: customer_last_name
-      hint: null
+      label: Last Name
+      hint: Your last name as it appears on the reservation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: customer_email
-      label: customer_email
-      hint: null
+      label: Email Address
+      hint: Where we send your booking confirmation, payment receipt, and access instructions.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: customer_phone
-      label: customer_phone
-      hint: null
+      label: Mobile Phone Number
+      hint: For day-of questions like gate codes or weather calls; we text this number if anything changes.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: booking_start_date
-      label: start_date
-      hint: null
+      label: Rental Start Date
+      hint: First day of your rental; enter the same date in both date fields for single-day bookings.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: booking_end_date
-      label: end_date
-      hint: null
+      label: Rental End Date
+      hint: Last day of your rental; most bookings are single-day, so this usually matches the start date.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: booking_time
-      label: time
-      hint: null
+      label: Pool Access Start Time
+      hint: When you arrive, not when you finish setting up — setup time counts inside your slot.
       type: time
       options: []
-      required: false
-    - id: 8
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_one
-      options:
-      - credit card
-      - paypal
-      - bank transfer
       required: true
-    - id: 9
-      name: payment_amount
-      label: payment_amount
-      hint: null
+    - id: 8
+      name: expected_swimmers
+      label: Expected Number of Swimmers
+      hint: Total guests who will enter the water, including children; capacity limits apply.
       type: number
       options: []
       required: true
+    - id: 9
+      name: payment_method
+      label: Payment Method
+      hint: How you will pay the deposit shown in your quote.
+      type: select_one
+      options:
+      - Credit card
+      - PayPal
+      - Bank transfer
+      required: true
     - id: 10
+      name: payment_amount
+      label: Payment Amount
+      hint: The total or deposit amount from your written quote, in dollars.
+      type: number
+      options: []
+      required: true
+    - id: 11
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Notes for the Pool Manager
+      hint: Anything we should prepare, such as a lifeguard request, accessibility needs, or a planned party setup.
+      type: text
       options: []
       required: false

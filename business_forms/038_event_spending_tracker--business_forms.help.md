@@ -1,31 +1,26 @@
-# event_spending_tracker - Help Guide
+# Event Spending Tracker - Help Guide
 ## Purpose
-The event_spending_tracker form is designed to track and record event-related expenses, providing a centralized platform for event organizers, coordinators, and financial managers to gather and manage essential information.
+This form records individual expenses against an event budget so spending can be tracked in one place. It is used by event organizers, coordinators, and budget reviewers to log what was spent, when, with which vendor, and under which category. Each submission captures a single expense that rolls up to the event's total budget.
 
 ## How To Complete This Form
-To complete the event_spending_tracker form, follow these steps:
-
-1. Fill in the Event Title field with a brief and descriptive name of the event.
-2. Provide a detailed description of the event in the Event Description field.
-3. Record the event date and time using the Event Date and Event Time fields.
-4. Enter the budget allocated for the event in the Budget Amount field.
-5. Select the type of expense from the Expense Type field (e.g., Food, Travel, or Venue).
-6. Enter the date and time of the expense using the Expense Date and Expense Time fields.
-7. Enter the amount spent on the expense in the Expense Amount field.
-8. Provide any additional information or notes about the expense in the Expense Note field.
-9. If required, select the receipts to be attached to the expense in the Receipts field.
-10. Finally, select the category of the expense from the Category field (e.g., Amenities, Food and Beverage, Transportation, or Miscellaneous).
+Start with the event name and date so the expense is linked to the correct event, then describe the expense and select its category. Enter the amount and date, note the vendor and payment method, and indicate whether a receipt is attached.
 
 ## Field-by-Field Explanation
-* **Event Title (text)**: Enter a brief and descriptive name for the event.
-* **Event Description (text)**: Provide a detailed description of the event.
-* **Event Date (date)**: Record the date of the event.
-* **Event Time (time)**: Record the time of the event.
-* **Budget Amount (number)**: Enter the budget allocated for the event.
-* **Expense Type (select_one)**: Select the type of expense (e.g., Food, Travel, or Venue).
-* **Expense Date (date)**: Record the date of the expense.
-* **Expense Time (time)**: Record the time of the expense.
-* **Expense Amount (number)**: Enter the amount spent on the expense.
-* **Expense Note (note)**: Provide any additional information or notes about the expense.
-* **Receipts (select_multiple)**: If required, select the receipts to be attached to the expense.
-* **Category (select_one)**: Select the category of the expense (e.g., Amenities, Food and Beverage, Transportation, or Miscellaneous).
+* **Event Title** (Text, required): Name of the event this expense belongs to.
+* **Event Date** (Date, required): Date the event is held.
+* **Total Budget Amount** (Number, optional): Overall approved budget for the event, for reference on each entry.
+* **Expense Description** (Text, required): What this specific expense was for.
+* **Expense Category** (Select One, required): Category best matching the expense.
+* **Expense Date** (Date, required): When the expense was incurred.
+* **Expense Amount** (Number, required): Amount spent on this item.
+* **Payment Method** (Select One, optional): How the expense was paid.
+* **Vendor or Payee** (Text, optional): Who was paid.
+* **Receipt Attached** (Select One, optional): Whether a receipt accompanies this entry.
+* **Additional Notes** (Note, optional): Approval reference, reimbursement notes, or other context.
+
+## Tips
+* Submit one entry per expense rather than bundling multiple costs together — itemized entries make budget review and reconciliation much faster.
+* Keep descriptions specific enough that a reviewer can identify the purchase without going back to the receipt, e.g., "Catering deposit — Grand Ballroom lunch."
+
+## Before Publishing
+Decide whether this tracker feeds directly into your accounting or just collects entries for manual review, and make that handoff clear to submitters including any budget thresholds that need approval. Confirm that category names and payment methods match your actual chart of accounts so entries can be reconciled without rework. Retain expense records and receipts according to your organization's financial record-keeping policy.

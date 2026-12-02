@@ -1,26 +1,36 @@
-# faq_submission_form - Help Guide
+# Submit A Question To The FAQ Team — Help Guide
 
 ## Purpose
-The FAQ submission form is a tool to help users provide information about their questions or concerns. This form is designed to gather relevant details that will help us better understand their needs and provide more effective support.
+Use this form when your question is not answered on our existing FAQ page and you need a reply from our support team. It collects your contact details, a summary and full text of your question, the topic area it belongs to, and how you would like to receive the answer. The team emails you a direct response and may publish the question and answer on the public FAQ page so future visitors benefit. Anyone with an account, order, or general question about our products or policies can use it.
 
 ## How To Complete This Form
-1. Fill in the **FAQ title** field with a brief title summarizing your question or concern.
-2. In the **FAQ description** field, provide a detailed description of your question or concern.
-3. Select the relevant **FAQ category** from the provided options to help us direct your query to the right team.
-4. Add any relevant **FAQ tags** to help us quickly identify your question or concern.
-5. Answer the **Submit** questions by selecting the correct options:
-   *   **faq_submit**: Select 'Yes' if you are sure this is a new question or concern, 'No' if you are unsure or have already submitted a similar query.
-   *   Other submit questions are optional and should only be answered if relevant to your concern.
+1. Enter your name and email address so we can send you the answer.
+2. Write a one-line summary of your question, then give the full details in the longer field.
+3. Choose the topic area that fits best — this routes your question to the right team.
+4. Tell us whether you already checked the FAQ page and what you have tried; add an account or order number only if one is relevant.
+5. Set your urgency level, choose how you want the reply, tell us if we may publish your question, and submit.
 
 ## Field-by-Field Explanation
-* **FAQ title** (`faq_title`, text, required): This field is for a brief title summarizing your question or concern.
-* **FAQ description** (`faq_description`, text, required): Provide a detailed description of your question or concern.
-* **FAQ category** (`faq_category`, text, required): Choose a relevant category for your question or concern.
-* **FAQ tags** (`faq_tags`, text, optional): Add any relevant tags to help us quickly identify your question or concern.
-* **Submit** (`faq_submit`, select_one, required): Select 'Yes' if this is a new question or concern, 'No' if you are unsure or have already submitted a similar query.
-* Other **Submit** questions (`faq_submit_2`, `faq_submit_3`, etc.): These questions are optional and should only be answered if relevant to your concern.
- 
+
+* **What Happens After You Submit** (note): Explains the review process before you start.
+* **Your Name** (required): Who we reply to.
+* **Email Address** (required): Where the answer is sent.
+* **Question Summary** (required): A short headline for your question.
+* **Your Question In Detail** (required): Everything we need to answer completely.
+* **Topic Area** (required): Routes your question to the team that handles it.
+* **Have You Checked Our Existing FAQ Page?** (optional): Helps us find gaps in current FAQ content.
+* **What Have You Already Tried?** (optional): Steps you have taken so far.
+* **Account Or Order Number** (optional): Only for order- or account-specific questions.
+* **How Urgent Is Your Question?** (optional): Helps us prioritize replies.
+* **Preferred Reply Method** (optional): Email, FAQ page only, or either.
+* **May We Publish Your Question?** (optional): Your permission choice for public posting.
+
 ## Tips
-* Be as clear and concise as possible when providing your question or concern.
-* Only submit new questions or concerns that you have not already submitted.
-* If you are unsure about any of the submit questions, select 'No' and provide a brief explanation in the **FAQ description** field.
+* Never include passwords, full payment card numbers, or government ID numbers in this form — no legitimate support process needs them.
+* One question per submission gets you a faster, clearer answer than several questions bundled together.
+
+## Before Publishing
+* Decide who answers submissions and set a public response-time expectation; unanswered FAQ queues erode trust faster than no form at all.
+* Before adding any submitted question to the public FAQ page, strip personal details (names, order numbers, email addresses) unless the submitter explicitly allowed publication.
+* Do not collect sensitive data such as payment card numbers or medical information through this form; route those needs to a secure channel instead.
+* Review the topic-area options quarterly against the questions actually received and retire categories that never get used.

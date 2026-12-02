@@ -3,16 +3,28 @@
 This form is designed to gather accurate and detailed information about agricultural spray activities, ensuring compliance with regulations and best practices.
 
 ## How To Complete This Form
-To complete this form, start by filling in the required fields, including Operator Name, Farm Name, Spray Date, and Spray Time. Then, enter the Field Name or ID, and select the Crop Being Treated from the drop-down menu. Next, enter the Field Size in acres, and select the Target Pest or Weed from the list. After that, enter the details for each product used, including Product Name, EPA Number, and Amount Used. Be sure to select the correct Unit of Measurement for each product. If additional products were used, enter their details in the corresponding fields. Finally, enter the Total Water Used, Application Rate, and Equipment Used, and complete the sections for Wind Speed, Wind Direction, Temperature, Relative Humidity, Re-entry Interval, Pre-harvest Interval, Personal Protective Equipment, Buffer Zones Observed, Drift Precautions, Container Disposal, and Incidents or Spills. 
+To complete this form, follow these steps:
+
+1. Enter the Operator Name, Farm Name, Spray Date, and Spray Time.
+2. Enter the Field Name or ID, the Field Size in acres, and the crop being treated.
+3. Select the crop growth stage and enter the target pest or weed.
+4. For each product used, enter the Product Name, EPA Registration Number, Amount Used, and Unit of Measurement.
+5. If a second product was used, fill in the Product 2 fields; otherwise leave them blank.
+6. Enter the Total Water Used, Application Rate, and Equipment Used, plus the Equipment ID Number if available.
+7. Record the weather conditions: Wind Speed, Wind Direction, Temperature, and Relative Humidity.
+8. Enter the Re-entry Interval and Pre-harvest Interval for the treated area.
+9. Select the personal protective equipment worn, buffer zones observed, drift precautions taken, and container disposal method.
+10. If any incidents or spills occurred, select "True" and describe them.
+11. Have the supervisor sign the checklist and confirm it is complete.
 
 ## Field-by-Field Explanation
 * **Operator Name**: Enter the name of the operator who conducted the spray.
 * **Farm Name**: Enter the name of the farm on which the spray was performed.
 * **Spray Date**: Enter the date on which the spray was performed. Use the "mm/dd/yyyy" format.
-* **Spray Time**: Enter the start time of the spray, in 24-hour clock format (HH:MM AM/PM).
+* **Spray Time**: Enter the start time of the spray (for example, 08:30 AM).
 * **Field Name or ID**: Enter the name or ID of the field on which the spray was performed.
 * **Field Size (acres)**: Enter the size of the field in acres.
-* **Crop Being Treated**: Select the type of crop being treated from the list.
+* **Crop Being Treated**: Enter the type of crop being treated.
 * **Crop Growth Stage**: Select the current growth stage of the crop from the list.
 * **Target Pest or Weed**: Select the pest or weed being controlled from the list.
 * **Product Name 1**: Enter the name of the first product used.
@@ -42,4 +54,10 @@ To complete this form, start by filling in the required fields, including Operat
 * **Supervisor Signature**: Enter the digital signature of the supervisor.
 * **Checklist Completed**: Select if the checklist is complete, or indicate if there are items pending.
 
-Note: The required fields are marked as "required: true" in the YAML file.
+## Before Publishing
+
+* Confirm with your state, province, or regional regulator that the fields on this checklist match the spray recordkeeping requirements that apply to you, since pesticide reporting rules vary by location and crop.
+* Treat this checklist as a recordkeeping tool, not legal advice. Always follow the product label and local rules for re-entry intervals, pre-harvest intervals, and buffer zones.
+* Keep completed records for the retention period your jurisdiction requires, and make them available if an inspector requests them.
+* Decide how incidents or spills will be reported to the proper authority and add those steps to your response process before the season starts.
+* Have a supervisor review and sign each record, and keep a list of operators authorized to sign so the signature step is meaningful.

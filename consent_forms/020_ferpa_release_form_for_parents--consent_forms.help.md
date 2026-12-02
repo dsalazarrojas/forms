@@ -1,34 +1,35 @@
-# ferpa_release_form_for_parents - Help Guide
+# Parent FERPA Records Release — Help Guide
+
 ## Purpose
-The "FERPA Release Form for Parents" is a form used to obtain parental consent and information for the release of a student's educational records and information.
+This form lets a parent or guardian authorize a school to share a student's education records with a specific person or organization. Families most often use it when a student transfers schools, applies for scholarships or programs, or works with an outside tutor who needs progress data. It names exactly which record categories may be shared, who receives them, and how long the permission lasts. Without a signed consent like this, schools generally cannot disclose these records under FERPA.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Please fill out the form completely and accurately.
-2. Enter the parent's name in the "parent_name" field.
-3. Enter the student's name in the "student_name" field.
-4. Enter the student's date of birth (in the format YYYY-MM-DD) in the "student_dob" field.
-5. Enter the parent's contact phone number in the "parent_phone" field.
-6. Enter the parent's email address in the "parent_email" field.
-7. Sign and date the form with the "signature" field (if required).
-8. Enter the date and time of submission in the "date" field.
-9. Enter the time of submission in the "time" field.
+1. Enter your full name and your legal relationship to the student.
+2. Identify the student by full name, date of birth, and ID if you have it.
+3. Name the school holding the records and exactly who should receive them.
+4. Select the record categories and the purpose of the release.
+5. Choose how long the consent lasts, add any notes, then sign and date.
 
 ## Field-by-Field Explanation
-
-* **Parent Name** (`parent_name`, text, required): This field is for the parent or guardian's name. Please enter your name as it appears on your ID.
-* **Student Name** (`student_name`, text, required): This field is for the student's name. Please enter the student's full name.
-* **Student Date of Birth** (`student_dob`, text, required): This field is for the student's date of birth. Please enter the date of birth in the format YYYY-MM-DD.
-* **Parent Phone** (`parent_phone`, text, required): This field is for the parent's or guardian's phone number. Please enter your phone number.
-* **Parent Email** (`parent_email`, email, required): This field is for the parent's or guardian's email address. Please enter your email address.
-* **Signature** (`signature`, note, optional): This field is for the parent's or guardian's electronic signature. If required, please print your name and date in this field.
-* **Date** (`date`, date, required): This field is for the date of submission. Please enter the date in the format YYYY-MM-DD.
-* **Time** (`time`, time, required): This field is for the time of submission. Please enter the time in the format HH:MM:SS.
+* **Parent Or Guardian Full Name** (`parent_name`, text, required): The person granting consent.
+* **Relationship To Student** (`relationship_to_student`, select_one, required): Confirms your authority to consent.
+* **Student Full Name** (`student_name`, text, required): Whose records are covered.
+* **Student Date Of Birth** (`student_dob`, date, required): Verifies the correct record.
+* **Student ID Number** (`student_id`, text, optional): Speeds up record lookup if known.
+* **School Or District Holding Records** (`school_name`, text, required): Where the records currently sit.
+* **Recipient Name And Organization** (`recipient_name`, text, required): Who may receive the records.
+* **Records To Release** (`records_to_release`, select_multiple, required): The exact categories covered.
+* **Purpose Of Release** (`release_purpose`, select_one, required): Why the disclosure is needed.
+* **Consent Duration** (`release_duration`, select_one, required): One-time, school-year, or until revoked.
+* **Parent Phone** (`parent_phone`, text, required): For verification questions.
+* **Parent Email** (`parent_email`, email, required): For confirmations and copies.
+* **Notes To The School** (`special_instructions`, text, optional): Extra context for the registrar.
+* **Consent Acknowledgment** (`consent_acknowledgment`, select_one, required): Your clear yes or no.
+* **Electronic Signature** (`signer_name`, text, required): Typed legal name acting as signature.
+* **Signature Date** (`signature_date`, date, required): When consent was given.
 
 ## Tips
+Name the recipient as specifically as possible — "registrar, Lincoln High School" beats a bare school name. Choose one-time release when a single application or transfer is all you need.
 
-* Please fill out the form completely and accurately.
-* Make sure to double-check your entries for correctness.
-* If you are unsure about any field, please contact the relevant authorities for clarification.
-* This form is a one-time submission form, not a recurring or subscription-based form.
+## Before publishing
+Your district may require its own FERPA consent form with statutory wording; check with the school before relying on this record alone. Some disclosures (directory information, court orders, health emergencies) are permitted without parental consent, so a refusal here does not block every kind of release. You can withdraw consent in writing at any time, but that does not recall records already sent.

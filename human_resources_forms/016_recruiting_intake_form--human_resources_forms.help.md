@@ -1,30 +1,39 @@
-# Recruiting Intake Form - Help Guide
+# Recruiting Intake Form — Help Guide
+
 ## Purpose
-The purpose of this form is to collect and document job opening information for HR to use when creating a new job posting.
 
-## How To Complete This Form
-Before filling out this form, please ensure you have all the necessary information about the job and the company's hiring process. This form will help you create a comprehensive job posting.
+Turn a hiring request into a usable recruiter brief with role outcomes, requirements, compensation context, interview plan, and approval ownership. Hiring managers complete it before sourcing begins, and the recruiting team uses it to structure the search. The optional fields let a manager submit before every compensation or backfill detail is finalized.
 
-1. Start by entering the job title and type.
-2. Fill out the job requirements, available time, and days.
-3. Enter the work location.
-4. Select the job status (Active, Expired, or Archived).
-5. If required, fill out the salary, benefits, and job description.
-6. Add any additional information about the job in the "Job Requirements" field.
-7. Repeat the steps above for any additional job openings (if applicable).
+## What it collects
 
-## Field-by-Field Explanation
-* **Job Title** (`Job Title 2`, text, not required): Enter the title of the job.
-* **Job Requirements** (`Job Requirements 2`, text, not required): Enter any additional information about the job requirements.
-* **Available Time** (`Available Time 2`, time, not required): Select the available time for the job.
-* **Available Days** (`Available Days 2`, text, not required): Select the available days for the job.
-* **Work Location** (`Work Location 2`, text, not required): Enter the location where the job will be performed.
-* **Work Type** (`Work Type 2`, text, not required): Enter the type of work required for the job.
-* **Salary** (`Salary 2`, number, not required): Enter the salary for the job.
-* **Benefits** (`Benefits 2`, text, not required): Enter any benefits the job may offer.
-* **Job Status** (`Job Status 2`, select_one, required): Select the status of the job (Active, Expired, or Archived).
-* **Recruiter** (`Recruiter 2`, text, not required): Enter the name of the recruiter.
-* **Created At** (`Created At 2`, date, not required): Enter the date the job was created.
-* **Updated At** (`Updated At 2`, date, not required): Enter the date the job was last updated.
+The template contains 15 focused fields. Required questions cover the facts needed to act on a submission; optional questions provide context without blocking someone who does not have every detail yet. Labels, hints, and choice lists are written for the respondent rather than as internal placeholders.
 
-Note: Some fields may have additional options or specific instructions, please refer to the job posting guidelines for more information.
+## When to use it
+
+Use before sourcing begins so the hiring manager and recruiting team agree on what success and a qualified candidate look like.
+
+## Field guide
+
+- **Hiring manager** (`hiring_manager`): Enter the person accountable for the hiring decision. Type: `text`; required.
+- **Hiring manager email** (`manager_email`): Use the address recruiters should use for updates. Type: `email`; required.
+- **Department or team** (`department`): Enter the team this role will join. Type: `text`; required.
+- **Working job title** (`job_title`): Use a clear external title without internal-only abbreviations. Type: `text`; required.
+- **Employment type** (`employment_type`): Choose the approved arrangement. Type: `select_one`; required. Choices: Full-time, Part-time, Fixed-term, Contract, Internship.
+- **Work location** (`work_location`): Enter office location and remote or hybrid expectations. Type: `text`; required.
+- **Number of openings** (`openings`): Enter the approved headcount for this request. Type: `integer`; required.
+- **Desired start date** (`desired_start`): Choose a realistic target after notice periods and hiring stages. Type: `date`; required.
+- **Reason for hire** (`reason_for_hire`): Explain whether this is growth, replacement, backfill, or another need. Type: `text`; required.
+- **Top responsibilities and outcomes** (`key_outcomes`): List the most important results expected in the first 6 to 12 months. Type: `text`; required.
+- **Required skills** (`required_skills`): List only capabilities essential on the first day and why. Type: `text`; required.
+- **Preferred skills** (`preferred_skills`): List useful capabilities that can be learned after hiring. Type: `text`; optional.
+- **Approved compensation range** (`compensation_range`): Enter the approved range and currency, or link to the compensation record. Type: `text`; optional.
+- **Interview stages** (`interview_plan`): List each stage, decision owner, and competency assessed. Type: `text`; required.
+- **Final approver** (`final_approver`): Enter the person or group that approved headcount and offer parameters. Type: `text`; required.
+
+## Before publishing
+
+- Replace employment, location, and approval options with company policy.
+- Review requirements for unnecessary barriers or biased wording.
+- Keep compensation ranges and approvals consistent with current legal and internal rules.
+
+Test the complete submission path, confirmation message, notification destination, export, and any payment redirect with non-production data before sharing the public URL.

@@ -12,49 +12,61 @@
 inputSchema:
   type: object
   properties:
-    title: dental_appointment_check_out_form
+    title: Dental Appointment Check-Out Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: appointment_info
-      label: Appointment Details
-      hint: null
-      type: text
+      name: appointment_date
+      label: Appointment Date
+      hint: Enter the date of your visit.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: payment_info
-      label: Payment Information
-      hint: null
+      name: appointment_info
+      label: Treatment Received
+      hint: Briefly describe the treatment or visit reason, e.g. cleaning or filling.
       type: text
       options: []
       required: false
     - id: 4
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
+      name: payment_info
+      label: Payment Method
+      hint: Select how the balance was or will be paid.
+      type: select_one
+      options:
+      - Paid at Visit
+      - Insurance Billed
+      - Payment Plan
+      - Outstanding Balance
       required: false
     - id: 5
       name: confirmation
-      label: Confirm Appointment
-      hint: null
-      type: select_multiple
+      label: Next Appointment Confirmed?
+      hint: Is a follow-up appointment already scheduled?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Yes, scheduled
+      - No, not yet
+      - Please contact me to schedule
       required: false
     - id: 6
+      name: feedback
+      label: Feedback on Your Visit
+      hint: Share any comments about your experience today.
+      type: text
+      options: []
+      required: false
+    - id: 7
       name: payment_terms
-      label: Payment Terms
-      hint: null
+      label: Acknowledgment
+      hint: Type your full name to confirm the information above is accurate.
       type: text
       options: []
       required: false

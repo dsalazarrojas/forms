@@ -1,67 +1,42 @@
-# eGFR Degradation Study Checklist - Help Guide
+# EGFR Protein Degradation Study Checklist — Help Guide
 
 ## Purpose
-The eGFR Degradation Study Checklist is a form used to document and track the details of an EGFR degradation study. This form helps ensure that all necessary information is collected and recorded accurately, facilitating a thorough understanding of the experimental results.
+
+Research labs use this checklist to document one EGFR (epidermal growth factor receptor) protein degradation experiment from setup through outcome. It standardizes records of the experimental design, cell model, treatment conditions, controls, and sample handling so a colleague can reproduce or audit the run. Lab managers and principal investigators can also use completed checklists to track experiment status across the group.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-* Fill out each page of the form according to the information you have on hand.
-* Ensure that all required fields are completed, but note that this form allows for optional fields to be filled out as well.
-* Review the form carefully to ensure that all information is accurate and complete.
+1. Give the run a unique title or assay ID and record who performed it and when it started.
+2. Select the experimental design and describe the cell line or model, including passage number if relevant.
+3. Detail the treatment: agent, concentration with units, vehicle, dose value, and exposure duration.
+4. Describe both the control condition and the test condition, and state how many replicates you ran.
+5. Record sample handling specifics — lysis conditions, inhibitors, timing — plus storage or shipment details if applicable.
+6. Note observations during the run, set the current status, and once analysis is done, pick the outcome summary.
 
 ## Field-by-Field Explanation
-### EGFR Experiment Details (ID 1)
-* **EGFR Experiment Details**: This field is for providing a brief description of the experiment's details.
 
-### Experimental Design (ID 2)
-* **Experimental Design**: This field allows you to select the design of your experiment. Please choose one of the available options:
-	+ Option 1
-	+ Option 2
-	+ Option 3
+* **Experiment Title or Assay ID**: Unique identifier for this run in your records.
+* **Researcher Name**: Who performed the work.
+* **Experiment Start Date**: When the first treatment was applied.
+* **Experimental Design**: Time course, dose-response, inhibitor pretreatment, pulse-chase, or other structure.
+* **Cell Line or Model**: The biological system used; passage number matters for reproducibility.
+* **Treatment Details**: Agent, concentration, vehicle, and units — the exact recipe for the treated arm.
+* **Primary Dose Value**: Numeric concentration of the main agent for quick sorting; units live in Treatment Details.
+* **Treatment Duration (Hours)**: Exposure time before harvest.
+* **Control Condition**: What you compare against — vehicle-only, untreated, or a positive control.
+* **Test Condition**: The precise condition applied to test samples, including pretreatment steps.
+* **Replicates**: How many independent repeats per condition.
+* **Sample Handling**: Lysis buffer, inhibitors, timing, and any protocol deviations — the most common source of failed reproduction.
+* **Storage Conditions**: Where samples sat, at what temperature, and for how long.
+* **Shipment Details**: Courier, cold-chain method, destination, and tracking if samples left the lab.
+* **Observations**: Anything unusual seen during the run that might affect interpretation.
+* **Experiment Status**: Planned, in progress, completed, or on hold.
+* **Outcome Summary**: Top-level result after analysis; leave as-is until data are in.
+* **Additional Notes**: Context a colleague would need to repeat the experiment exactly.
 
-### Treatment Details (ID 3)
-* **Treatment Details**: Enter a brief description of the treatment used in the experiment.
+## Before Publishing
 
-### Treatment Protocol (ID 4)
-* **Treatment Protocol**: Enter the treatment protocol used in the experiment.
-
-### Observations (ID 5)
-* **Observations**: Enter any notable observations made during the experiment.
-
-### Notes (ID 6)
-* **Notes**: Enter any additional notes that are relevant to the experiment.
-
-### Study Status (ID 7)
-* **Study Status**: Select all the statuses that apply:
-	+ Option 1
-	+ Option 2
-
-### Treatment Outcome (ID 8)
-* **Treatment Outcome**: Select the outcome of the treatment:
-	+ Option 1
-	+ Option 2
-
-### Study Duration (ID 9)
-* **Study Duration**: Enter the duration of the study.
-
-### Treatment Dose (ID 10)
-* **Treatment Dose**: Enter the dose of the treatment.
-
-### Experimental Condition (ID 11)
-* **Experimental Condition**: Enter any experimental conditions that were applied.
-
-### Control Condition (ID 12)
-* **Control Condition**: Enter any control conditions that were applied.
-
-### Sample Handling (ID 13)
-* **Sample Handling**: Enter any information about sample handling.
-
-### Storage (ID 14)
-* **Storage**: Enter any storage information.
-
-### Shipment (ID 15)
-* **Shipment**: Enter any information about shipment.
-
-## Tips
-Please ensure that all information is accurate and complete. Review the form carefully before submitting it. If you have any questions or need further clarification, please don't hesitate to ask.
+- This checklist is for research documentation only — it is not a clinical tool, does not support diagnosis or treatment decisions, and produces no patient-reportable results.
+- If primary human cells or patient-derived samples are used, confirm IRB approval and de-identification before recording anything; never enter patient identifiers here.
+- Keep the outcome categories aligned with your lab's analysis plan, and require the raw data reference (notebook page, file path) to be stored separately per your data-management SOP.
+- Follow your institution's biosafety and chemical safety protocols independently — completing this form does not substitute for those approvals.

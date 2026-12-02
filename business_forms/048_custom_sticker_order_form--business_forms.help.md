@@ -1,37 +1,30 @@
-The form purpose is to collect information from customers to place a custom sticker order. It's likely used for business-to-business or business-to-consumer sales. The form may be relevant for sales teams, customer support, or marketing teams. It's essential to ensure that the form is completed correctly to avoid duplication of efforts or miscommunication. 
-
-</thinking>
-
-# custom_sticker_order_form - Help Guide
+# Custom Sticker Order Form - Help Guide
 ## Purpose
-The custom sticker order form is used to collect information from customers to place a custom sticker order. This form is likely used for sales teams, customer support, or marketing teams to collect necessary details for a successful order placement.
+The Custom Sticker Order Form collects the artwork, specifications, and contact details a print shop needs to produce adhesive stickers. It is used by businesses, event organizers, and individual customers ordering branded, promotional, or personal stickers. The form captures design source, sticker type, size, quantity, and shipping information so the order can be proofed, printed, and shipped without back-and-forth.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide your company information (if applicable).
-2. Select the desired sticker design from the available options.
-3. Choose the type of sticker you need.
-4. Enter the number of stickers you require.
-5. Enter your shipping details.
-6. Provide your contact information (email and phone number).
-7. Include any additional notes or comments.
-8. If you need custom sticker design, provide a description of your custom design.
+1. Enter your Customer Name, Email Address, and Shipping Address — these are used for the proof and delivery.
+2. Select the Design Source (upload your own file, pick a stock design, or request custom help) and the Sticker Type that matches your surface and durability needs.
+3. Enter the Quantity and Sticker Size; be specific (e.g., 500 pcs, 2 in die-cut circle).
+4. If you chose custom help, describe colors, text, and logo placement in Custom Design Details and add any deadline or cutting notes in Additional Notes.
 
 ## Field-by-Field Explanation
-* **customer_info**: This field is used to provide your company or organization's information, which will be used for communication and order placement purposes. (Text, optional)
-* **product_design**: Select the pre-designed sticker you want from the available options to ensure the correct design is ordered.
-* **sticker_type**: Choose the type of sticker you require (e.g., Option 1, Option 2, or Option 3).
-* **sticker_quantity**: Enter the quantity of stickers you need. This field requires a numerical value.
-* **shipping_info**: Provide your shipping address and any special instructions for shipping.
-* **email**: Enter your company or organization's email address for communication purposes.
-* **phone**: Enter your company or organization's phone number for contact purposes.
-* **note**: Provide any additional comments or notes about your order.
-* **business_info**: This field is used to provide more detailed information about your business or organization.
-* **custom_design**: If you need a custom design, provide a description of your design requirements.
-* **custom_sticker_info**: Describe your custom sticker requirements, including any specific details you need to be included in the sticker.
+* **Customer Name**: Contact name for the order. Required.
+* **Design Source**: Whether you will upload artwork, use a stock design, or need design assistance. Required.
+* **Sticker Type**: Material/finish — vinyl die-cut, clear, holographic, matte, gloss, or transfer. Required.
+* **Quantity**: Number of stickers needed. Required.
+* **Sticker Size**: Dimensions of each sticker (width x height or diameter). Required.
+* **Email Address**: For proof approval and tracking. Required.
+* **Phone Number**: Optional backup for urgent clarification.
+* **Shipping Address**: Full destination for the finished order. Required.
+* **Business or Event Name**: For invoicing or co-branding if applicable. Optional.
+* **Custom Design Details**: Your brief to the designer — include brand colors, fonts, and references. Optional unless you requested custom help.
+* **Additional Notes**: Deadline, packaging, kiss-cut vs. die-cut, or other instructions. Optional.
+
+## Before publishing
+Confirm artwork requirements before publishing: state accepted file formats (PDF, AI, PNG with 300 dpi), proof turnaround, and whether a digital proof must be approved before printing. Price, production time, and shipping depend on quantity, size, and finish — do not hard-code guarantees on this form; link to your current price table and delivery policy. Collect only the address data needed for shipping and handle it per your privacy notice. If you offer design services, clarify revision limits and ownership of the final file.
 
 ## Tips
-- Ensure you complete the form accurately to ensure the correct sticker order is placed.
-- Review each field carefully to ensure you've provided all necessary information.
-- If you're unsure about any field, refer to the form instructions or contact the sales team for assistance.
+* If you are uploading artwork, ensure text is outlined and colors are in CMYK for accurate printing.
+* Order a few extra if stickers are for an event — reprints of small batches cost more per unit.
+* Approve the proof promptly; production only starts after written approval.

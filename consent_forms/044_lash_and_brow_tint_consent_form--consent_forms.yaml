@@ -12,93 +12,97 @@
 inputSchema:
   type: object
   properties:
-    title: lash_and_brow_tint_consent_form
+    title: Lash And Brow Tint Consent Form
     pages:
     - id: 1
       name: client_information
-      label: Client Information
-      hint: null
+      label: Client Name
+      hint: Enter your full name as the client receiving the service.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: services_offered
-      label: Services Offered
-      hint: null
+      label: Services Requested
+      hint: Tick every treatment you are booking, such as lash tint, brow tint, or a combined lift-and-tint.
       type: select_multiple
       options:
-      - Lash and Brow Tinting
-      - Other Services
-      required: false
+      - Lash tint
+      - Brow tint
+      - Lash lift with tint
+      - Brow lamination with tint
+      required: true
     - id: 3
       name: consent
-      label: Consent
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Treatment Consent
+      hint: Select "I consent" to confirm you understand the procedure, its risks, and the aftercare instructions.
+      type: select_one
+      options:
+      - I consent
+      - I do not consent
+      required: true
     - id: 4
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: client_email
+      label: Client Email
+      hint: Enter your email address for appointment confirmations and aftercare instructions.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: emergency_contact
       label: Emergency Contact
-      hint: null
+      hint: Give the name and phone number of someone we can call in an emergency. Recommended but not required.
       type: text
       options: []
       required: false
     - id: 6
       name: signature
       label: Signature
-      hint: null
-      type: note
+      hint: Type your full name to sign this consent form.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: signature_date
-      label: Date
-      hint: mm/dd/yyyy
+      label: Date Of Service
+      hint: Enter the date of your appointment, which is also the date you sign.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: services_conducted
-      label: Services Conducted
-      hint: null
-      type: select_multiple
-      options:
-      - Lash and Brow Tinting
-      - Other Services
-      required: false
+      label: Allergy Declaration
+      hint: Describe any allergies, especially to hair dyes or latex, and any previous reaction to cosmetics. Write None if none apply.
+      type: text
+      options: []
+      required: true
     - id: 9
       name: signature_date_time
-      label: Date and Time
-      hint: null
+      label: Time Of Service
+      hint: Enter the scheduled time of your appointment.
       type: time
       options: []
-      required: false
+      required: true
     - id: 10
       name: services_touched
-      label: Services Touched
-      hint: null
+      label: Recent Eye Procedures Or Pregnancy
+      hint: Mention recent lash or brow treatments, eye surgery, or pregnancy, since these can affect whether tinting is safe today.
       type: text
       options: []
       required: false
     - id: 11
       name: services_washed
-      label: Services Washed
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Patch Test Confirmation
+      hint: Confirm whether you completed a patch test at least 48 hours before this appointment.
+      type: select_one
+      options:
+      - Completed
+      - Not completed
+      required: true
     - id: 12
       name: services_applied
-      label: Services Applied
-      hint: null
+      label: Technician Notes
+      hint: Space for the technician to record products used, timings, and how the service went.
       type: text
       options: []
       required: false

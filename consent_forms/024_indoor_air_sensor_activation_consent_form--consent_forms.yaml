@@ -1,88 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: indoor_air_sensor_activation_consent_form
+    title: Indoor Air Sensor Activation Consent Form
     pages:
     - id: 1
       name: introduction
-      label: indoor_air_sensor_activation_consent_form_intro
-      hint: null
+      label: Acknowledgment of Program Overview
+      hint: Type your initials to confirm you have read the program overview your building manager provided, including which measurements the sensors take.
       type: text
       options: []
       required: true
     - id: 2
       name: first_name
-      label: first_name
-      hint: null
+      label: First Name
+      hint: Your given name as it appears on your lease or residency agreement.
       type: text
       options: []
       required: true
     - id: 3
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Your family name as it appears on your lease or residency agreement.
       type: text
       options: []
       required: true
     - id: 4
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where alerts and program updates will be sent, if you opt in below.
       type: email
       options: []
       required: false
     - id: 5
       name: address
-      label: address
-      hint: null
+      label: Installation Address
+      hint: Street address and unit number where the sensor will be installed.
       type: text
       options: []
       required: true
     - id: 6
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional contact number for scheduling installation or maintenance.
       type: text
       options: []
       required: false
     - id: 7
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Only needed if the program has a minimum age requirement for signatories.
       type: date
       options: []
       required: false
     - id: 8
       name: sensor_type
-      label: sensor_type
-      hint: null
+      label: Sensor Type Installed
+      hint: Which device is being activated in your space?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - CO2 monitor
+      - PM2.5 particulate sensor
+      - Temperature and humidity sensor
+      - Combined multi-metric device
       required: false
     - id: 9
       name: sensor_location
-      label: sensor_location
-      hint: null
+      label: Sensor Placement
+      hint: Which room will host the sensor?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Living room or main area
+      - Bedroom
+      - Kitchen
+      - Home office or study
       required: false
     - id: 10
       name: activation_agreement
-      label: activation_agreement
-      hint: null
+      label: Activation Agreements
+      hint: Select every permission you are granting. Anything left unticked stays off.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Activate the sensor and collect readings
+      - Send me alerts when readings exceed healthy thresholds
+      - Share anonymized readings on the building air-quality dashboard
+      - Contact me to schedule maintenance visits
       required: true
     - id: 11
       name: consent_date
-      label: consent_date
-      hint: null
+      label: Consent Date
+      hint: Date you signed this consent.
       type: date
       options: []
       required: false

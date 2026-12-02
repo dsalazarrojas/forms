@@ -4,197 +4,96 @@ inputSchema:
     title: Lab Test Referral Form
     pages:
     - id: 1
-      name: patient_identifier
-      label: Patient Identifier
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the full name of the patient being referred for testing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: lab_test_type
-      label: Lab Test Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: patient_id
+      label: Patient ID
+      hint: Enter the patient's medical record or hospital ID if your clinic uses one.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: lab_test_date
-      label: Lab Test Date
-      hint: null
+      name: patient_dob
+      label: Date of Birth
+      hint: Enter the patient's date of birth so the lab can confirm identity.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: lab_test_time
-      label: Lab Test Time
-      hint: null
-      type: time
+      name: referring_provider_name
+      label: Referring Provider Name
+      hint: Enter the name of the provider ordering the test.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: lab_test_result
-      label: Lab Test Result
-      hint: null
-      type: select_multiple
-      options:
-      - Option 4
-      - Option 5
-      - Option 6
-      required: false
-    - id: 6
-      name: patient_comments
-      label: Patient Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: lab_test_referral
-      label: Lab Test Referral
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: lab_test_referral_email
-      label: Lab Test Referral Email
-      hint: null
+      name: provider_contact_email
+      label: Provider Contact Email
+      hint: Optional. Enter an email where the lab can reach the ordering provider.
       type: email
       options: []
       required: false
+    - id: 6
+      name: lab_test_type
+      label: Test Type
+      hint: Select the test being ordered.
+      type: select_one
+      options:
+      - Complete Blood Count (CBC)
+      - Blood Chemistry Panel
+      - Lipid Panel
+      - Thyroid Panel
+      - Urinalysis
+      - Microbiology or Culture
+      - Other
+      required: true
+    - id: 7
+      name: test_priority
+      label: Test Priority
+      hint: Select how quickly the test needs to be run.
+      type: select_one
+      options:
+      - Routine
+      - Urgent
+      - STAT
+      required: true
+    - id: 8
+      name: clinical_reason
+      label: Clinical Reason for Test
+      hint: Briefly state why the test is being ordered. Do not include information the patient has not authorized.
+      type: note
+      options: []
+      required: true
     - id: 9
-      name: referring_provider_identifier
-      label: Referring Provider Identifier
-      hint: null
-      type: text
+      name: requested_test_date
+      label: Requested Test Date
+      hint: Optional. Enter the preferred date for the test to be performed.
+      type: date
       options: []
       required: false
     - id: 10
-      name: lab_test_referral_comments
-      label: Lab Test Referral Comments
-      hint: null
+      name: patient_notes
+      label: Patient Notes
+      hint: Optional. Add relevant history or instructions for the lab.
       type: note
       options: []
       required: false
     - id: 11
-      name: lab_test_priority
-      label: Lab Test Priority
-      hint: null
-      type: select_one
-      options:
-      - Option 7
-      - Option 8
-      - Option 9
+      name: result_summary
+      label: Result Summary
+      hint: Completed by the lab after testing. Leave blank when submitting the referral.
+      type: note
+      options: []
       required: false
     - id: 12
-      name: lab_test_status
-      label: Lab Test Status
-      hint: null
-      type: select_one
-      options:
-      - Option 10
-      - Option 11
-      - Option 12
-      required: false
-    - id: 13
-      name: lab_test_result_comments
-      label: Lab Test Result Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: lab_test_referral_number
-      label: Lab Test Referral Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: lab_test_referral_date
-      label: Lab Test Referral Date
-      hint: null
+      name: result_date
+      label: Result Date
+      hint: Completed by the lab. Enter the date results were finalized.
       type: date
       options: []
-      required: false
-    - id: 16
-      name: lab_test_referral_time
-      label: Lab Test Referral Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: referring_provider_name
-      label: Referring Provider Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: lab_test_referral_provider_contact_info
-      label: Referring Provider Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: lab_test_report
-      label: Lab Test Report
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: lab_test_report_date
-      label: Lab Test Report Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: lab_test_report_time
-      label: Lab Test Report Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: lab_test_referral_status
-      label: Lab Test Referral Status
-      hint: null
-      type: select_one
-      options:
-      - Option 13
-      - Option 14
-      - Option 15
-      required: false
-    - id: 23
-      name: lab_test_referral_options
-      label: Lab Test Referral Options
-      hint: null
-      type: select_multiple
-      options:
-      - Option 16
-      - Option 17
-      - Option 18
-      required: false
-    - id: 24
-      name: lab_test_referral_number
-      label: Lab Test Referral Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: lab_test_referral
-      label: Lab Test Referral
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

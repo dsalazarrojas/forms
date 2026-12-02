@@ -1,45 +1,37 @@
-# Shipper Intake Form - Help Guide
+# Shipper Intake Form — Help Guide
+
 ## Purpose
-The Shipper Intake Form is a crucial part of the shipping process, and it's essential to complete it accurately.
+This form is used by shipping or freight staff to onboard a new shipper — the company that sends goods — and capture everything needed to set up service. It records who to contact, where freight is picked up and delivered, what kind of shipments the company makes, and whether the goods are hazardous. Completing it accurately means the first pickup can be booked without a back-and-forth for missing details.
 
 ## How To Complete This Form
-To complete the Shipper Intake Form, follow these steps:
-
-1. Fill out the Pickup Details section with all required information.
-2. Choose the correct Shipper Type and Status from the drop-down menus.
-3. Enter the Shipper's contact information, including email, phone number, and address.
-4. Assign a user to the shipper if necessary.
-5. Add any additional notes or comments about the shipper.
+1. Enter the shipping company's **Company Name** and the **Contact Person** who coordinates its shipments.
+2. Provide a reliable **Contact Email** and **Contact Phone** — this is how you will be reached about every shipment.
+3. Fill in the **Pickup Address** and **Delivery Address** sections completely, including city and postal code. Both addresses are required.
+4. Choose the **Shipment Type** that best describes this company's freight, and describe the **Commodity** in plain language so the right equipment and handling are planned.
+5. If the first pickup is already scheduled, add the **Preferred Pickup Date**. Optionally record the **Declared Value** of a typical shipment.
+6. Answer the **Hazardous Materials** question honestly — select "Not Sure" rather than guessing, since it changes how freight must be handled.
+7. Use **Special Instructions** for anything a driver needs to know, such as a liftgate requirement or dock hours.
 
 ## Field-by-Field Explanation
-* **Pickup Details** (`pickup_details`, `note`, required): Enter a brief description of the pickup details.
-* **Delivery Details** (`delivery_details`, `text`, required): Enter a description of the delivery details.
-* **Shipper Type** (`shipper_type`, `select_one`): Select the correct shipper type from the dropdown menu.
-* **Shipper Status** (`shipper_status`, `select_multiple`): Select the correct status of the shipper from the dropdown menu.
-* **Shipper Notes** (`shipper_notes`, `text`, required): Enter any additional notes or comments about the shipper.
-* **Shipper Email** (`shipper_email`, `email`, required): Enter the shipper's email address.
-* **Shipper Phone** (`shipper_phone`, `text`, required): Enter the shipper's phone number.
-* **Shipper Address** (`shipper_address`, `text`, optional): Enter the shipper's address.
-* **Shipper City** (`shipper_city`, `text`, optional): Enter the shipper's city.
-* **Shipper State** (`shipper_state`, `text`, optional): Enter the shipper's state.
-* **Shipper Zip** (`shipper_zip`, `number`, optional): Enter the shipper's zip code.
-* **Shipper Country** (`shipper_country`, `text`, optional): Enter the shipper's country.
-* **Assigned User** (`assigned_user`, `text`, optional): Assign a user to the shipper if necessary.
-* **Assigned Date** (`assigned_date`, `date`, optional): Enter the date the shipper was assigned to.
-* **Shipper Comments** (`shipper_comments`, `text`, optional): Enter any additional comments about the shipper.
-* **Shipper Signature** (`shipper_signature`, `text`, optional): Enter the shipper's signature.
-* **Shipper Company** (`shipper_company`, `text`, optional): Enter the shipper's company name.
-* **Shipper Title** (`shipper_title`, `text`, optional): Enter the shipper's title.
-* **Shipper Image** (`shipper_image`, `text`, optional): Upload an image of the shipper.
-* **Report Type** (`report_type`, `select_one`, optional): Select the type of report to be generated.
-* **Shipper Type** (`shipper_type`, `select_one`, optional): Select the type of shipper.
-* **Shipper Report** (`shipper_report`, `text`, optional): Enter the shipper's report.
-* **Shipper Report Date** (`shipper_report_date`, `date`, optional): Enter the date of the shipper's report.
-* **Shipper Report Time** (`shipper_report_time`, `time`, optional): Enter the time of the shipper's report.
+- **Company Name**: The legal or trade name of the shipper, as it should appear on invoices and labels.
+- **Contact Person**: The person your dispatchers will call or email about bookings and pickups.
+- **Contact Email**: The primary email for shipment correspondence.
+- **Contact Phone**: The primary phone number, ideally one that is answered during business hours.
+- **Pickup Address**: Where drivers will go to load the freight. Be precise, including unit or dock numbers.
+- **Pickup City / State or Province / ZIP or Postal Code**: Location details for the pickup address.
+- **Delivery Address**: The destination for the freight. Multiple delivery points can be noted in Special Instructions.
+- **Delivery City / State or Province / ZIP or Postal Code**: Location details for the delivery address.
+- **Shipment Type**: The transport mode this shipper will most often use — for example, a full truckload versus a single parcel.
+- **Commodity Description**: What the goods are and how they are packed. Drivers and handlers rely on this to plan equipment.
+- **Preferred Pickup Date**: The requested date for the first pickup, if it is already set.
+- **Declared Value**: Optional. The approximate value of a typical shipment in USD. This is recorded for the intake file; it is not a request for coverage.
+- **Hazardous Materials**: Whether the freight contains hazardous materials as defined by transport regulations. If you are not certain, choose "Not Sure."
+- **Special Instructions**: Anything that affects how the pickup or delivery is performed, such as a required liftgate, restricted hours, or an access code.
 
-## Tips
-* Make sure to fill out all required fields before submitting the form.
-* Double-check the shipper's contact information for accuracy.
-* Use the drop-down menus to select the correct shipper type and status.
-* Upload any relevant images or reports for the shipper.
-* Review the form carefully before submitting to ensure all information is accurate.
+## Before Publishing
+This intake contains a customer's contact and location details, so keep it out of anything public unless the shipper has agreed.
+
+- **Confirm hazardous-material details before any booking.** A "Yes" or "Not Sure" answer here is a flag for review, not a certification. Hazardous freight still requires the shipper's safety data sheets, correct declarations, and handling by trained staff under the applicable transport regulations.
+- **Treat Declared Value as informational.** Recording a value on this intake does not create or confirm a cargo insurance policy. If the shipper expects coverage, arrange it in writing separately before the first shipment.
+- **Verify contact details with the shipper.** Shipments are routed from this record, so confirm the email, phone, and addresses before publishing the intake to your team.
+- **Keep the intake accurate over time.** Addresses, contact people, and commodities change; ask the shipper to confirm this record at each new contract term rather than reusing stale details.

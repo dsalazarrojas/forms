@@ -1,222 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: self_report_measures_assessment_form
+    title: Self-Report Measures Assessment
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: background_and_identifying_info
-      label: Background and Identifying Info
-      hint: null
+      name: participant_code
+      label: Participant Code or Name
+      hint: Enter your participant code or full name as instructed by the researcher.
       type: text
       options: []
       required: true
-    - id: 3
-      name: demographics
-      label: Demographics
-      hint: null
-      type: number
+    - id: 2
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date you are completing this assessment.
+      type: date
       options: []
       required: true
+    - id: 3
+      name: instructions_note
+      label: Instructions — Please Read Before Continuing
+      hint: ''
+      type: note
+      options: []
+      required: false
     - id: 4
-      name: self_report_measures_section_1
-      label: Self Report Measures Section 1
-      hint: null
-      type: select_multiple
+      name: mood_past_two_weeks
+      label: Over the past two weeks, how often have you felt down, depressed, or hopeless?
+      hint: Select the option that best describes your experience.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Not at All
+      - Several Days
+      - More Than Half the Days
+      - Nearly Every Day
       required: true
     - id: 5
-      name: self_report_measures_section_2
-      label: Self Report Measures Section 2
-      hint: null
+      name: anxiety_past_two_weeks
+      label: Over the past two weeks, how often have you felt nervous, anxious, or on edge?
+      hint: Select the option that best describes your experience.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Not at All
+      - Several Days
+      - More Than Half the Days
+      - Nearly Every Day
       required: true
     - id: 6
-      name: self_report_measures_section_3
-      label: Self Report Measures Section 3
-      hint: null
-      type: select_multiple
+      name: sleep_quality
+      label: How would you rate your overall sleep quality in the past month?
+      hint: Select the best description.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very Good
+      - Fairly Good
+      - Fairly Poor
+      - Very Poor
       required: true
     - id: 7
-      name: self_report_measures_section_4
-      label: Self Report Measures Section 4
-      hint: null
-      type: select_multiple
+      name: stress_level
+      label: How would you rate your current overall stress level?
+      hint: Select the level that best matches how you feel right now.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Low
+      - Moderate
+      - High
+      - Very High
       required: true
     - id: 8
-      name: self_report_measures_section_5
-      label: Self Report Measures Section 5
-      hint: null
+      name: physical_activity
+      label: In a typical week, how often do you engage in moderate physical activity for at least 30 minutes?
+      hint: Select the frequency that best describes you.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - Never
+      - 1 to 2 Days per Week
+      - 3 to 4 Days per Week
+      - 5 or More Days per Week
+      required: false
     - id: 9
-      name: self_report_measures_section_6
-      label: Self Report Measures Section 6
-      hint: null
+      name: social_support
+      label: How often do you feel you have someone you can turn to for support?
+      hint: Select the option that best describes your support.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - Always
+      - Often
+      - Sometimes
+      - Rarely or Never
+      required: false
     - id: 10
-      name: self_report_measures_section_7
-      label: Self Report Measures Section 7
-      hint: null
-      type: select_one
+      name: coping_strategies
+      label: Which coping strategies do you currently use when stressed?
+      hint: Select all that apply.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Exercise or Physical Activity
+      - Talking with Friends or Family
+      - Mindfulness or Meditation
+      - Creative Activities or Hobbies
+      - Professional Support or Counseling
+      - None of the Above
       required: false
     - id: 11
-      name: self_report_measures_section_8
-      label: Self Report Measures Section 8
-      hint: null
+      name: functional_impact
+      label: How much have these experiences interfered with your daily activities?
+      hint: Select the level of interference.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Not at All
+      - A Little
+      - Moderately
+      - A Great Deal
       required: false
     - id: 12
-      name: self_report_measures_section_9
-      label: Self Report Measures Section 9
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: additional_comments
+      label: Anything Else You Would Like to Share
+      hint: Optionally share anything else that helps explain your responses.
+      type: note
+      options: []
       required: false
     - id: 13
-      name: self_report_measures_section_10
-      label: Self Report Measures Section 10
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: self_report_measures_section_11
-      label: Self Report Measures Section 11
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: self_report_measures_section_12
-      label: Self Report Measures Section 12
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: self_report_measures_section_13
-      label: Self Report Measures Section 13
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: self_report_measures_section_14
-      label: Self Report Measures Section 14
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: self_report_measures_section_15
-      label: Self Report Measures Section 15
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: self_report_measures_section_16
-      label: Self Report Measures Section 16
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: self_report_measures_section_17
-      label: Self Report Measures Section 17
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: self_report_measures_section_18
-      label: Self Report Measures Section 18
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: self_report_measures_section_19
-      label: Self Report Measures Section 19
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: self_report_measures_section_20
-      label: Self Report Measures Section 20
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: self_report_measures_section_21
-      label: Self Report Measures Section 21
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: submission
-      label: Submission
-      hint: null
+      name: consent_acknowledgment
+      label: I understand this is a self-report measure and not a diagnosis, and I consent to submit my responses.
+      hint: Select Yes to submit.
       type: select_one
       options:
       - 'Yes'

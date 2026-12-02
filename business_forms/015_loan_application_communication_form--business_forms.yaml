@@ -12,57 +12,72 @@
 inputSchema:
   type: object
   properties:
-    title: loan_application_communication_form
+    title: Loan Application Communication Preferences Form
     pages:
     - id: 1
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: applicant_name
+      label: Applicant Full Name
+      hint: Enter your full legal name as it appears on your loan application
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: loan_details
-      label: loan_details
-      hint: null
+      name: application_reference
+      label: Application Reference Number
+      hint: Enter your loan application number if you have one
       type: text
       options: []
       required: false
     - id: 3
-      name: applicant_details
-      label: applicant_details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter the email where you want loan updates sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: documents
-      label: documents
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter the best phone number for status calls or text updates
       type: text
       options: []
       required: false
     - id: 5
-      name: review_details
-      label: review_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: communication_preferences
-      label: communication_preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: contact_frequency
-      label: contact_frequency
-      hint: null
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Choose how you would like us to reach you about your application
       type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
+      - Email
+      - Phone Call
+      - Text Message
+      - Any Method
+      required: true
+    - id: 6
+      name: contact_frequency
+      label: How Often Would You Like Updates
+      hint: Select how frequently you want to hear from us
+      type: select_one
+      options:
+      - As Needed - Only Important Updates
+      - Weekly Summary
+      - Daily During Active Review
+      required: true
+    - id: 7
+      name: best_contact_time
+      label: Best Time to Contact You
+      hint: Tell us the time window that works best for calls or messages
+      type: select_one
+      options:
+      - Morning (8am - 12pm)
+      - Afternoon (12pm - 5pm)
+      - Evening (5pm - 8pm)
+      - No Preference
+      required: false
+    - id: 8
+      name: communication_notes
+      label: Additional Communication Notes
+      hint: Share any language preference, accessibility need, or other detail about contacting you
+      type: text
+      options: []
       required: false

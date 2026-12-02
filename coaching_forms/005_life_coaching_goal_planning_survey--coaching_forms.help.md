@@ -1,94 +1,45 @@
-# life coaching goal planning survey - Help Guide
+# Life Coaching Goal Planning Survey - Help Guide
+
 ## Purpose
-This form is a life coaching goal planning survey designed to help the coach understand your goals, challenges, and expectations for the coaching engagement. It's essential to complete this form to ensure that the coach is well-prepared to support you throughout the coaching process.
+This survey is the starting point of your life coaching engagement: it tells your coach what you want to achieve, what is standing in your way, and how you like to work. It is filled out by you, the client, before or shortly after your first session, and it collects your goals, motivation, preferences for session frequency and feedback, and a short self-assessment of openness to change. Your coach uses your answers to prepare a starting plan tailored to you, so the more honest and specific you are, the more useful your first sessions will be.
 
 ## How To Complete This Form
-1. Read each question carefully and answer them honestly.
-2. Select the options that best fit your situation.
-3. Don't worry if you're not sure about some questions; just do your best to provide an accurate response.
-4. Take your time to complete the form, and don't hesitate to ask for help if you need it.
+1. Set aside 10-15 quiet minutes; thoughtful answers here save sessions later.
+2. Answer required fields first, then fill in optional ones where they add context.
+3. Be honest rather than aspirational - "Low" motivation today is useful information, not a failure.
+4. If a question doesn't fit your situation, write a short note in a text field instead of skipping it.
 
 ## Field-by-Field Explanation
-* **What are your goals for coaching?** (`life_coaching_goal_planning_survey_form_0`, text, required): This question is designed to help the coach understand what you want to achieve through the coaching engagement. Be specific and clear about your goals.
-* **What are your challenges right now?** (`life_coaching_goal_planning_survey_form_1`, text, optional): Share your current challenges or obstacles that you're facing, and how they impact your life.
-* **What motivates you most right now?** (`life_coaching_goal_planning_survey_form_2`, select_one, required): This question helps the coach understand what drives you and what motivates you to take action.
-	+ High: You're highly motivated and driven.
-	+ Medium: You're moderately motivated and driven.
-	+ Low: You're not very motivated or driven.
-* **Goal level motivation** (`life_coaching_goal_planning_survey_form_3`, number, required): This question helps the coach understand your level of motivation for achieving your goals.
-* **What would you like to get out of this coaching engagement?** (`life_coaching_goal_planning_survey_form_4`, text, required): Be specific about what you hope to achieve or gain from the coaching engagement.
-* **What is your current pain point?** (`life_coaching_goal_planning_survey_form_5`, text, optional): Share your current pain point or challenge that you're facing.
-* **What is your goal completion date?** (`life_coaching_goal_planning_survey_form_6`, date, required): This question helps the coach understand when you aim to achieve your goals.
-* **How often would you like to connect with your coach?** (`life_coaching_goal_planning_survey_form_7`, select_multiple, required): This question helps the coach understand how often you prefer to communicate.
-	+ Once a week
-	+ Twice a week
-	+ Three times a week
-* **What do you expect from the coaching sessions?** (`life_coaching_goal_planning_survey_form_8`, text, optional): Share your expectations from the coaching sessions.
-* **How much do you feel about making changes to your life?** (`life_coaching_goal_planning_survey_form_9`, select_one, required): This question helps the coach understand your willingness to change.
-	+ High: You're very open to making changes.
-	+ Medium: You're moderately open to making changes.
-	+ Low: You're not very open to making changes.
-* **Are you ready to take action?** (`life_coaching_goal_planning_survey_form_10`, select_one, required): This question helps the coach understand your readiness to take action.
-	+ High: You're very ready to take action.
-	+ Medium: You're moderately ready to take action.
-	+ Low: You're not very ready to take action.
-* **How often would you like to receive feedback?** (`life_coaching_goal_planning_survey_form_11`, select_multiple, required): This question helps the coach understand how often you prefer to receive feedback.
-	+ Once a week
-	+ Twice a week
-	+ Three times a week
-* **How can we support you best?** (`life_coaching_goal_planning_survey_form_12`, text, required): Share how you think the coach can best support you.
-* **Are you open to new experiences?** (`life_coaching_goal_planning_survey_form_13`, select_one, required): This question helps the coach understand your openness to new experiences.
-	+ High: You're very open to new experiences.
-	+ Medium: You're moderately open to new experiences.
-	+ Low: You're not very open to new experiences.
-* **Are you open to taking calculated risks?** (`life_coaching_goal_planning_survey_form_14`, select_one, optional): This question helps the coach understand your willingness to take risks.
-	+ High: You're very willing to take risks.
-	+ Medium: You're moderately willing to take risks.
-	+ Low: You're not very willing to take risks.
-* **Are you open to learning from others?** (`life_coaching_goal_planning_survey_form_15`, select_one, required): This question helps the coach understand your openness to learning from others.
-	+ High: You're very open to learning from others.
-	+ Medium: You're moderately open to learning from others.
-	+ Low: You're not very open to learning from others.
-* **Are you open to receiving feedback?** (`life_coaching_goal_planning_survey_form_16`, select_one, optional): This question helps the coach understand your openness to feedback.
-	+ High: You're very open to receiving feedback.
-	+ Medium: You're moderately open to receiving feedback.
-	+ Low: You're not very open to receiving feedback.
-* **How open are you to change?** (`life_coaching_goal_planning_survey_form_17`, select_one, optional): This question helps the coach understand your openness to change.
-	+ High: You're very open to change.
-	+ Medium: You're moderately open to change.
-	+ Low: You're not very open to change.
-* **Do you prefer to plan or go with the flow?** (`life_coaching_goal_planning_survey_form_18`, select_one, optional): This question helps the coach understand your preference for planning or going with the flow.
-	+ High: You prefer to plan.
-	+ Medium: You're neutral.
-	+ Low: You prefer to go with the flow.
-* **How much support do you need?** (`life_coaching_goal_planning_survey_form_19`, select_multiple, optional): This question helps the coach understand how much support you need.
-	+ High: You need a lot of support.
-	+ Medium: You need moderate support.
-	+ Low: You need minimal support.
-* **How much structure do you need?** (`life_coaching_goal_planning_survey_form_20`, select_multiple, optional): This question helps the coach understand how much structure you need.
-	+ High: You need a lot of structure.
-	+ Medium: You need moderate structure.
-	+ Low: You need minimal structure.
-* **What motivates you most?** (`life_coaching_goal_planning_survey_form_21`, select_one, optional): This question helps the coach understand what motivates you.
-	+ High: You're highly motivated.
-	+ Medium: You're moderately motivated.
-	+ Low: You're not very motivated.
-* **What do you value most?** (`life_coaching_goal_planning_survey_form_22`, select_one, optional): This question helps the coach understand what you value most.
-	+ High: You value something highly.
-	+ Medium: You value something moderately.
-	+ Low: You value something low.
-* **How often do you like to learn?** (`life_coaching_goal_planning_survey_form_23`, select_multiple, optional): This question helps the coach understand how often you like to learn.
-	+ Once a week
-	+ Twice a week
-	+ Three times a week
-* **How much do you want to learn?** (`life_coaching_goal_planning_survey_form_24`, select_multiple, optional): This question helps the coach understand how much you want to learn.
-	+ Once a week
-	+ Twice a week
-	+ Three times a week
+* **Your Full Name** (`full_name`, text, required): So your coach knows who submitted this survey.
+* **Email Address** (`email`, email, required): Used to schedule sessions and send your goal plan summary.
+* **What Are Your Goals for Coaching?** (`goals_for_coaching`, text, required): Describe 1-3 specific outcomes you want - concrete enough that you could tell whether you had achieved them.
+* **What Challenges Are You Facing Right Now?** (`current_challenges`, text, optional): Obstacles, pressures, or patterns getting in your way.
+* **How Motivated Do You Feel Right Now?** (`motivation_level`, select_one, required): A snapshot of your current drive - High, Medium, or Low. Honest beats impressive.
+* **How Important Is This Goal to You (1-10)?** (`goal_importance_rating`, number, required): Enter a whole number from 1 (not a priority) to 10 (central to my life right now).
+* **What Would You Like to Get Out of This Coaching Engagement?** (`desired_outcomes`, text, required): Clarity, accountability, skills, confidence, a plan - say what you actually want from the process.
+* **What Is Your Biggest Current Pain Point?** (`main_obstacle`, text, optional): The one thing that, if resolved, would make the biggest difference.
+* **Target Date for Your Main Goal** (`target_date`, date, required): When you'd like real progress by. Estimates are fine and can be revised with your coach.
+* **How Often Would You Like to Meet With Your Coach?** (`session_frequency`, select_one, required): Weekly, twice weekly, every two weeks, or monthly - pick what you can realistically commit to.
+* **What Do You Expect From the Coaching Sessions?** (`session_expectations`, text, optional): Format, tone, homework, directness - whatever matters to you.
+* **How Do You Feel About Making Changes in Your Life?** (`readiness_for_change`, select_one, required): Very ready, somewhat ready, or not yet ready. Your coach will meet you where you are.
+* **Are You Ready to Start Taking Action?** (`action_readiness`, select_one, required): Ready now, within the next month, or still exploring.
+* **How Often Would You Like Feedback From Your Coach?** (`feedback_frequency`, select_one, required): After every session, weekly, monthly, or only when you ask.
+* **How Can We Support You Best?** (`support_preferences`, text, required): Accountability check-ins, resources, tough questions, encouragement - what works for you.
+* **How Open Are You to New Experiences?** (`open_to_new_experiences`, select_one, optional): Trying unfamiliar activities, perspectives, or routines.
+* **How Open Are You to Taking Calculated Risks?** (`open_to_calculated_risks`, select_one, optional): Changing roles, starting something new, making a bold ask.
+* **How Open Are You to Learning From Others?** (`open_to_learning_from_others`, select_one, optional): Mentors, peers, books, courses, feedback.
+* **How Open Are You to Receiving Direct Feedback?** (`open_to_receiving_feedback`, select_one, optional): How direct you want your coach to be about observations of you.
+* **Do You Prefer to Plan or Go With the Flow?** (`planning_style`, select_one, optional): Shapes how structured your sessions and action steps will be.
+* **How Much Support Do You Need?** (`support_level_needed`, select_one, optional): Between-session support - check-ins, reminders, availability.
+* **How Much Structure Do You Need?** (`structure_level_needed`, select_one, optional): Agendas, worksheets, step-by-step plans versus open conversation.
+* **What Motivates You Most Right Now?** (`core_motivations`, select_multiple, optional): Select all that apply - career, health, relationships, finances, growth, creativity, or other.
+* **What Do You Value Most?** (`core_values`, select_multiple, optional): Choose up to three values that should anchor your goals.
+* **How Do You Learn Best?** (`learning_style`, select_one, optional): Reading, discussion, hands-on practice, or visual material - your coach will match resources to it.
 
 ## Tips
-1. Be honest and open when completing this form.
-2. Take your time to think about your answers and respond accordingly.
-3. If you're unsure about any question, ask the coach for clarification.
-4. This form is a tool to help the coach understand your needs and preferences; it's not a test.
-5. Remember, the coach is here to support you; this form is a starting point for your coaching journey.
+1. Specific goals get better coaching: "run a 10k by October" is easier to work with than "get fit".
+2. It's fine to leave optional fields blank - blank means "not relevant", not "lazy".
+3. Your answers are a starting point for a conversation, not a contract; expect to refine them with your coach.
+
+## Before Publishing
+This form supports a coaching relationship; it is not therapy, counseling, or medical care, and it must not be presented as treatment for mental-health conditions. If your audience may include people in crisis, publish a clear note pointing them to appropriate professional or emergency services instead. State who can read the responses, how long you keep them, and whether answers are shared with anyone beyond the assigned coach - clients disclose personal information on that trust basis. Finally, review the required fields against your actual intake workflow: name, email, goals, target date, and scheduling preferences are required here because your coach cannot plan without them.

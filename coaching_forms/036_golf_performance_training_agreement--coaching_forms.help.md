@@ -1,41 +1,51 @@
-# golf_performance_training_agreement - Help Guide
+# Golf Performance Training Agreement - Help Guide
 
 ## Purpose
-The golf performance training agreement form is used to gather essential information from clients for coaching performance training programs. It collects details about the client, coach, and program specifics, as well as terms of service and signing information.
+
+This agreement records the terms between a golfer (or a junior player's family) and a coach for a defined performance training program. It captures who is being trained, which services are included, the program dates, the fee, and how payment will be made. Both parties sign it so expectations about scheduling, cancellations, and refunds are written down before the first lesson.
 
 ## How To Complete This Form
-1. Ensure you have all the required information to complete the form accurately.
-2. Enter the client's details, including name, address, contact email, and phone number.
-3. Provide the coach's information, including name and license status.
-4. Specify the coaching services offered and the program start and end dates.
-5. Enter the program duration and fees.
-6. Select a payment plan and provide any additional payment details.
-7. Review and agree to the terms of service.
-8. Sign and date the agreement.
+
+1. Enter the client's full name and mailing address.
+2. Add a contact person if scheduling and payments are handled by someone else, such as a parent.
+3. Provide a contact email and phone number for confirmations and weather-related changes.
+4. Enter the coach's name and indicate whether their teaching certification is current.
+5. Check every service included in the program and describe any custom services.
+6. Set the start date, end date, total fee, and payment plan.
+7. Read the terms summary, accept the terms, and sign by typing your full legal name.
 
 ## Field-by-Field Explanation
-* **Client Information (1)**: Enter your name as the client.
-* **Client Address (2)**: Enter your address for communication purposes.
-* **Contact Person (3)**: Enter the name of the person to contact for the program.
-* **Contact Email (4)**: Enter the email address of the contact person.
-* **Contact Phone (5)**: Enter the phone number of the contact person.
-* **Coach Information (6)**: Enter the name of the coach.
-* **Coach License (7)**: Indicate if the coach has a license or not.
-* **Coaching Services (8)**: Specify the services offered by the coach.
-* **Services Offered (9)**: Select which services are being offered.
-* **Program Start Date (10)**: Enter the start date of the program.
-* **Program End Date (11)**: Enter the end date of the program.
-* **Program Duration (12)**: Enter the duration of the program in numbers.
-* **Program Fees (13)**: Enter the fees for the program.
-* **Payment Plan (14)**: Select a payment plan.
-* **Payment Details (15)**: Provide any additional payment details.
-* **Terms of Service (16)**: Review and agree to the terms of service.
-* **Agreements Signed (17)**: Indicate if you have signed the agreement.
-* **Client Signature (18)**: Sign as the client, indicating agreement.
-* **Coach Signature (19)**: Sign as the coach, indicating agreement.
-* **Date of Signing (20)**: Date and time of signing.
+
+* **Client Full Name** (`client_info`, `text`, required): The golfer entering the program; use the player's own name even when a parent completes the form.
+* **Client Address** (`client_info_address`, `text`, optional): Mailing address for invoices and correspondence.
+* **Contact Person** (`contact_person`, `text`, optional): The person handling scheduling and payments if that is not the client.
+* **Contact Email** (`contact_email`, `email`, required): Where session confirmations, schedule changes, and invoices are sent.
+* **Contact Phone** (`contact_phone`, `text`, optional): A daytime number for urgent rescheduling such as weather cancellations.
+* **Coach Full Name** (`coach_info`, `text`, required): The instructor delivering the program.
+* **Coach Certification Current** (`coach_license`, `select_one`, optional): Yes if the coach holds a current PGA, LPGA, or equivalent teaching certification.
+* **Additional Coaching Services** (`coaching_services`, `text`, optional): Custom services outside the standard checklist, such as on-course playing lessons.
+* **Services Included in This Program** (`services_offered`, `select_multiple`, required): Every service covered by the agreed fee, from swing analysis to fitness screening.
+* **Program Start Date** (`program_start_date`, `date`, required): First day of the training period.
+* **Program End Date** (`program_end_date`, `date`, required): Last day of the training period.
+* **Program Duration in Weeks** (`program_duration`, `number`, optional): Total program length in weeks.
+* **Program Fee (USD)** (`program_fees`, `number`, required): Total agreed fee before payment-plan adjustments.
+* **Payment Plan** (`payment_plan`, `select_one`, required): Paid in full at signing, monthly installments, or pay per session.
+* **Payment Notes** (`payment_details`, `text`, optional): Installment amounts, due dates, or agreed late-payment terms.
+* **Terms of Service Summary** (`terms_of_service`, `note`): A read-only summary covering cancellation, refunds, weather makeups, and liability assumptions.
+* **Terms Acceptance** (`agreements_signed`, `select_one`, required): Confirms you have read and accept the summarized terms.
+* **Client Signature** (`client_signature`, `text`, required): Type your full legal name to sign electronically.
+* **Coach Countersignature** (`coach_signature`, `text`, optional): Completed by the coach when countersigning.
+* **Date of Signing** (`date_of_signing`, `date`, required): The date the client signed.
 
 ## Tips
-* Ensure all fields are filled out accurately and completely.
-* Review the terms of service before signing.
-* Keep a copy of the signed agreement for your records.
+
+* Make sure the services checklist matches what you actually discussed with the coach; anything unchecked is not part of the fee.
+* If you expect to travel or miss weeks for school or work, note it in Payment Notes so makeup sessions can be planned up front.
+* Keep the confirmation email of this signed agreement with your records for the life of the program.
+
+## Before Publishing
+
+* Have the full terms of service reviewed by a qualified attorney in your state; this form records an agreement but does not by itself create an attorney-reviewed contract or satisfy local consumer-protection requirements.
+* Typed-name signatures are convenient but check whether your jurisdiction and payment processor recognize electronic signatures for coaching contracts.
+* If your program includes fitness screening, collect medical clearance or a health disclosure separately; this form does not capture medical information.
+* State your refund and cancellation policy in the terms summary itself, and comply with any local auto-renewal notice rules if you offer recurring installments.

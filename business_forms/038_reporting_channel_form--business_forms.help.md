@@ -1,31 +1,33 @@
-# reporting_channel_form - Help Guide
+# Issue Reporting Channel Form - Help Guide
+
 ## Purpose
-This form is used to report issues and feedback on various channels, such as email, phone, or other custom channels. It captures essential details about the issue, including the issue description, category, and priority. This form is used to track and manage issues reported through different channels.
+
+This form provides a single channel for reporting workplace, safety, ethics, compliance, or technical issues. It is used by employees, customers, or stakeholders to describe an issue, its category and urgency, and how they would like to be contacted, so the appropriate review team can triage and respond.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the reporting channel from the available options (phone, email, or other).
-2. Enter a clear and concise description of the issue.
-3. Choose the issue category (bug, feature, or other).
-4. Optionally, upload an attachment related to the issue, if necessary.
-5. Enter any additional comments regarding the issue.
+Select how you are reporting and the issue category, then describe what happened with enough detail to be actionable — when, where, and who was involved. Indicate the priority, your desired outcome, and any supporting evidence you can share, then choose your confidentiality preference. You may report anonymously where your organization's policy allows, but providing contact details enables faster follow-up.
 
 ## Field-by-Field Explanation
 
-* **Reporting Channel** (`title`, text): Enter the reporting channel through which the issue was reported (e.g., phone, email, or custom).
-* **Issue Description** (`issue_description`, text): Provide a clear and concise description of the issue.
-* **Issue Category** (`issue_category`, select_one): Choose the category of the issue (bug, feature, or other).
-* **Reporting Channel ID** (`reporting_channel_id`, number): Enter the ID of the reporting channel (e.g., a phone number or email address).
-* **Issue Priority** (`issue_priority`, select_one): Prioritize the issue as low, medium, or high.
-* **Issue Resolution** (`issue_resolution`, text): Describe how the issue was resolved.
-* **Issue Comments** (`issue_comments`, text): Enter any additional comments regarding the issue.
-* **Issue Attachments** (`issue_attachments`, note): Upload any files or documents related to the issue.
-* **Reporting Channel Type** (`reporting_channel_type`, select_one): Choose the type of the reporting channel (phone, email, or other).
-* **Issue Attachment URL** (`issue_attachment_url`, text): Enter the URL of the attachment.
-* **Issue Attachment Filename** (`issue_attachment_filename`, text): Enter the filename of the attachment.
-* **Issue Attachment Type** (`issue_attachment_type`, select_one): Choose the type of attachment (image, document, or audio).
-* **Issue Attachment Data** (`issue_attachment_data`, text): Enter any additional data about the attachment.
-* **Reporting Channel Other** (`reporting_channel_other`, text): Enter any other details about the reporting channel.
-* **Issue Comments Other** (`issue_comments_other`, text): Enter any additional comments regarding the issue.
-* **Issue Comments Other Other** (`issue_comments_other_other`, text): Enter any additional comments regarding the issue.
+* **Your Name** (`reporter_name`, text, optional): Leave blank for an anonymous report if your policy permits; otherwise provide your full name.
+* **Your Email Address** (`reporter_email`, email, optional): Follow-up contact; anonymous reporters may leave this blank but will not receive direct updates.
+* **How Are You Reporting This Issue?** (`reporting_channel`, select_one, required): Web Form means this submission; choose Email, Phone Hotline, In Person, or Other if you used a different channel and are documenting it here.
+* **Issue Category** (`issue_category`, select_one, required): Helps route the report to the right team — e.g., Safety versus Ethics versus Technical.
+* **Description of the Issue** (`issue_description`, text, required): Factual account: what happened, when and where, who was involved, and what you observed directly versus heard secondhand.
+* **Date Issue Occurred** (`issue_date`, date, optional): When the issue happened or was first noticed.
+* **Location or System Involved** (`issue_location`, text, optional): Building, department, app, or URL to help locate the issue.
+* **Priority or Urgency** (`issue_priority`, select_one, required): Your perspective on urgency; the review team will make the final triage decision.
+* **Desired Outcome** (`desired_outcome`, text, optional): What would resolve the concern for you, e.g., "Safety hazard corrected" or "Bug fix confirmed."
+* **Supporting Evidence Reference** (`attachment_reference`, text, optional): Reference to a screenshot or document; share actual files only through your organization's approved secure channel.
+* **Confidentiality Preference** (`confidentiality`, select_one, required): Whether to keep your identity within the review team, share it with relevant managers, or treat the report as anonymous.
+
+## Before Publishing
+
+This form routes reports for triage; it does not guarantee anonymity where law or organizational policy requires disclosure, and it is not a substitute for emergency services — direct users to call emergency numbers for imminent safety threats. Clearly state your review process, expected response times, and any anti-retaliation commitments outside the form, and ensure reports are accessible only to authorized reviewers. Do not collect sensitive personal data beyond what the form asks for, and handle all reports per your privacy, ethics, and data-retention policies. For whistleblower or legally protected reports, have legal counsel confirm the channel meets applicable requirements before publishing.
+
+## Tips
+
+* Report observable facts — what you saw, heard, or experienced — and distinguish them from assumptions.
+* Include dates, locations, and names only for people directly involved.
+* If you report anonymously, check back via any case number provided, since the review team cannot contact you otherwise.

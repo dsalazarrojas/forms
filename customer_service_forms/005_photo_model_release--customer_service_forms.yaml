@@ -1,75 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: photo model release
+    title: Photo and Model Usage Release
     pages:
     - id: 1
       name: customer_name
-      label: Customer Name
-      hint: Name of the customer
+      label: Model Name (or Parent/Guardian)
+      hint: Full legal name of the person photographed. For a minor, enter the parent or guardian's name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: date
-      label: Date
-      hint: null
+      label: Date of Photo Session
+      hint: When the photos were taken.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Optional — lets us send you a copy of this signed release.
       type: email
       options: []
       required: false
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional contact number.
       type: text
       options: []
       required: false
     - id: 5
       name: photo_release
-      label: Photo Release
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Usage Rights Granted
+      hint: Choose how far the permission extends. Anything beyond these categories should be described in the notes field.
+      type: select_one
+      options:
+      - Internal Use Only
+      - Marketing and Social Media
+      - Print and Digital Advertising
+      - All Uses Without Time Limit
+      - Other (Described Below)
+      required: true
     - id: 6
       name: photo_release_date
-      label: Release Date
-      hint: null
+      label: Date Signed
+      hint: The date consent was given — normally today's date.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: model_details
-      label: Model Details
-      hint: null
+      label: Shoot or Event Description
+      hint: Where and for what the photos were taken, e.g. "Spring lookbook, downtown studio".
       type: text
       options: []
       required: false
     - id: 8
       name: agreement
-      label: Agreement
-      hint: null
+      label: What You Are Agreeing To
+      hint: By signing, you confirm you are at least 18 (or are the parent/guardian of the person photographed) and grant the usage rights selected above. You waive the right to inspect or approve finished images and will not receive payment unless agreed separately.
       type: note
       options: []
       required: false
     - id: 9
       name: customer_signature
-      label: Customer Signature
-      hint: null
+      label: Signature (Type Your Full Name)
+      hint: Typing your full name here acts as your signature on this release.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: witness_signature
-      label: Witness Signature
-      hint: null
+      label: Witness Signature (If Required)
+      hint: A second staff member signs here when company policy calls for a witness.
       type: text
       options: []
       required: false

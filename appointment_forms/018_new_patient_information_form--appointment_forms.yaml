@@ -1,47 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: new_patient_information_form
+    title: New Patient Information Form
     pages:
     - id: 1
-      name: patient_medical_history
-      label: patient_medical_history
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on your photo ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: patient_name
-      label: patient_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: patient_address
-      label: patient_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Select your date of birth.
       type: date
+      options: []
+      required: true
+    - id: 3
+      name: contact_number
+      label: Phone Number
+      hint: Enter the best phone number to reach you, including area code.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: email_address
+      label: Email Address
+      hint: Enter your email address for appointment confirmations and follow-up.
+      type: email
       options: []
       required: false
     - id: 5
-      name: contact_number
-      label: contact_number
-      hint: null
+      name: home_address
+      label: Home Address
+      hint: Enter your street address, city, state, and ZIP code.
       type: text
       options: []
       required: false
     - id: 6
-      name: medical_history
-      label: medical_history
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Enter the name, relationship, and phone number of your emergency contact.
       type: text
+      options: []
+      required: true
+    - id: 7
+      name: insurance_provider
+      label: Insurance Provider
+      hint: Enter your insurance company name and member ID, or write None if uninsured.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: medical_history
+      label: Medical History
+      hint: List any chronic conditions, past surgeries, allergies, and current medications.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Briefly describe the main concern or reason you are scheduling this appointment.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: preferred_appointment_date
+      label: Preferred Appointment Date
+      hint: Select your preferred date for the first appointment.
+      type: date
       options: []
       required: false

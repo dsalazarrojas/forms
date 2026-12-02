@@ -1,110 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: onsite_audit_report
+    title: Onsite Audit Report Form
     pages:
     - id: 1
-      name: onsite_audit
-      label: onsite_audit
-      hint: null
+      name: audit_title
+      label: Audit Title
+      hint: Enter a short title for this audit (e.g., Q3 Warehouse Safety Audit).
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: audit_date
-      label: audit_date
-      hint: null
+      label: Audit Date
+      hint: Select the date the onsite audit was conducted.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: audit_status
-      label: audit_status
-      hint: null
+      name: audit_location
+      label: Audit Location
+      hint: Enter the address or facility name where the audit took place.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: audit_notes
-      label: audit_notes
-      hint: null
+      name: client_name
+      label: Client or Audited Organization
+      hint: Enter the name of the organization or site being audited.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: onsite_auditor
-      label: onsite_auditor
-      hint: null
+      name: auditor_name
+      label: Lead Auditor Name
+      hint: Enter the full name of the lead onsite auditor.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: client
-      label: client
-      hint: null
-      type: text
+      name: auditor_email
+      label: Auditor Email
+      hint: Enter the auditor's work email for follow-up.
+      type: email
       options: []
       required: false
     - id: 7
-      name: audit_location
-      label: audit_location
-      hint: null
+      name: auditor_phone
+      label: Auditor Phone
+      hint: Enter the auditor's phone number.
       type: text
       options: []
       required: false
     - id: 8
-      name: auditor_comments
-      label: auditor_comments
-      hint: null
+      name: audit_scope
+      label: Audit Scope and Objectives
+      hint: Briefly describe what was audited and the objectives.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: client_signature
-      label: client_signature
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: audit_status
+      label: Overall Audit Status
+      hint: Select the overall result of the audit.
+      type: select_one
+      options:
+      - Compliant — no findings
+      - Compliant with minor findings
+      - Non-compliant — corrective action required
+      - Follow-up audit required
+      required: true
     - id: 10
-      name: auditor_email
-      label: auditor_email
-      hint: null
-      type: email
+      name: findings_summary
+      label: Key Findings Summary
+      hint: Summarize the main observations and findings.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: auditor_phone
-      label: auditor_phone
-      hint: null
+      name: corrective_actions
+      label: Corrective Actions Required
+      hint: List required corrective actions and owners, or enter "None."
       type: text
       options: []
       required: false
     - id: 12
-      name: auditor_address
-      label: auditor_address
-      hint: null
+      name: auditor_comments
+      label: Auditor Comments and Recommendations
+      hint: Add any additional comments, recommendations, or next steps.
       type: text
       options: []
       required: false
     - id: 13
-      name: onsite_auditor_comments
-      label: onsite_auditor_comments
-      hint: null
+      name: client_representative
+      label: Client Representative Name
+      hint: Enter the name of the client representative present during the audit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: onsite_auditor_email
-      label: onsite_auditor_email
-      hint: null
-      type: email
+      name: client_signature
+      label: Client Representative Signature
+      hint: Type your full name as an electronic acknowledgment of this report.
+      type: text
       options: []
       required: false
     - id: 15
-      name: onsite_auditor_phone
-      label: onsite_auditor_phone
-      hint: null
-      type: text
+      name: report_date
+      label: Report Date
+      hint: Select the date this report was finalized.
+      type: date
       options: []
-      required: false
+      required: true

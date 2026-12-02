@@ -1,57 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: procurement_planning_checklist_form
+    title: Procurement Planning Checklist Form
     pages:
     - id: 1
-      name: supplier_selection
-      label: supplier_selection
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: requester_name
+      label: Requester Name
+      hint: Enter the name of the person submitting this procurement plan.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: supplier_information
-      label: supplier_information
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the department or unit requesting the procurement.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: procurement_title
+      label: Procurement Title
+      hint: Enter a short title describing what you plan to procure.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: procurement_category
+      label: Procurement Category
+      hint: Select the category that best fits this procurement.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Goods
+      - Services
+      - Works or Construction
+      - Consulting Services
+      - Other
+      required: true
+    - id: 5
+      name: estimated_budget
+      label: Estimated Budget
+      hint: Enter the estimated total cost for this procurement.
+      type: number
+      options: []
       required: false
-    - id: 3
-      name: contact_details
-      label: contact_details
-      hint: null
+    - id: 6
+      name: supplier_selection_status
+      label: Supplier Selection Status
+      hint: Select where you are in identifying suppliers for this procurement.
+      type: select_one
+      options:
+      - Not yet started
+      - Market research in progress
+      - Suppliers shortlisted
+      - Supplier selected
+      required: true
+    - id: 7
+      name: procurement_method
+      label: Planned Procurement Method
+      hint: Select the method you plan to use for this purchase.
+      type: select_one
+      options:
+      - Competitive bidding
+      - Request for proposal
+      - Direct purchase
+      - Framework agreement
+      - Other
+      required: false
+    - id: 8
+      name: planned_timeline
+      label: Planned Timeline
+      hint: Enter the expected start date or key milestones for this procurement.
       type: text
       options: []
       required: false
-    - id: 4
-      name: planning_steps
-      label: planning_steps
-      hint: null
+    - id: 9
+      name: payment_method
+      label: Planned Payment Method
+      hint: Select the payment method you expect to use.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Bank transfer
+      - Purchase order
+      - Corporate card
+      - Installment payments
+      - Other
       required: false
-    - id: 5
-      name: payment_methods
-      label: payment_methods
-      hint: null
+    - id: 10
+      name: payment_schedule
+      label: Payment Schedule
+      hint: Select the payment timing that matches this procurement.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 6
-      name: payment_schedule
-      label: payment_schedule
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      - One-time payment on delivery
+      - Milestone-based payments
+      - Monthly installments
+      - Quarterly payments
+      - To be determined
+      required: false
+    - id: 11
+      name: approver_name
+      label: Approver Name
+      hint: Enter the name of the person who will approve this plan, if known.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other context, risks, or requirements for this procurement.
+      type: text
+      options: []
       required: false

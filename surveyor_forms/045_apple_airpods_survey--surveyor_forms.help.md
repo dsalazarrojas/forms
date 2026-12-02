@@ -1,6 +1,6 @@
-# Apple Airpods Survey - Help Guide
+# Apple AirPods Survey - Help Guide
 ## Purpose
-This guide is designed to walk you through the AirPods survey, a series of questions that will help us understand your experience with Apple AirPods.
+This guide is designed to walk you through the AirPods survey, a series of questions that will help us understand your experience with Apple AirPods. It is filled out by AirPods owners and past owners, and it collects your ownership details, how you use the earbuds, and ratings for sound quality, comfort, battery life, and value. The results help us understand customer satisfaction and where the product could be improved.
 
 ## How To Complete This Form
 1. Read through each question carefully.
@@ -89,7 +89,7 @@ This guide is designed to walk you through the AirPods survey, a series of quest
   - Neutral
   - Uncomfortable
   - Very uncomfortable
-- **Security** (Security, Select One, Required): Select how secure you feel with the fit.
+- **How Secure Is the Fit** (How secure is the fit, Select One, Required): Select how secure the AirPods feel in your ears.
   - Very secure
   - Secure
   - Somewhat secure
@@ -206,3 +206,10 @@ This guide is designed to walk you through the AirPods survey, a series of quest
   - Probably no
   - Definitely no
 - **Additional Comments** (Additional Comments, Text, Optional): If you have any additional comments or thoughts, please enter them here.
+
+## Before Publishing
+
+* **Do not imply Apple affiliation**: This survey asks about Apple AirPods, but unless it is actually run by Apple, state clearly on the landing page that this is an independent customer survey. A respondent who believes they are giving feedback directly to Apple may expect different handling of their data.
+* **Keep respondents anonymous**: The Respondent ID field is optional and meant for internal tracking. If you use it, do not connect survey answers to names or contact details, and tell respondents that their responses are reported only in aggregate.
+* **Demographic fields are optional for a reason**: Age group is the only required demographic because it drives the analysis. Gender and occupation stay optional so respondents who prefer not to share are not forced to.
+* **Segment non-owners carefully**: Questions about purchase date, ratings, and issues only make sense for owners. Decide before publishing how you will treat respondents who answer "No, never owned" so they do not get routed through owner-only questions.

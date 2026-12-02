@@ -1,37 +1,34 @@
-# online_taxi_booking_form - Help Guide
+# Online Taxi Booking Form
+
 ## Purpose
-The online taxi booking form is used to gather information from users to facilitate the taxi booking process.
 
-## How To Complete This Form
-To complete this form, simply follow these steps:
-1. Enter your address or pickup and drop-off points in the `Address` field.
-2. Indicate whether you want to pay for the taxi fare in the `Taxi Fares` field.
-3. Select whether the trip is for 'Yes' or 'No' in the `Trip` field.
-4. Enter your email address in the `Email` field.
-5. Enter your phone number in the `Phone` field.
-6. Select a time for the trip in the `Time` field.
-7. Select a date for the trip in the `Date` field.
-8. Enter a description of your request in the `Description` field.
-9. If you have any additional information or clarification for the driver, you can enter it in the `Address Hint` field.
-10. Finally, click the `Submit` button to complete the form.
+This form books a point-to-point taxi ride — where you need to be picked up, where you are going, when you need the car, and how to reach you. It is used by passengers requesting a taxi and by the dispatch team or driver to confirm the trip and plan the pickup. Each submission represents one ride request.
 
-## Field-by-Field Explanation
-* **Address** (text): Enter your pickup and drop-off points, including your street address, city, state, and zip code.
-* **Taxi Fares** (Select Multiple): Check 'Yes' if you want to pay for the taxi fare, or check 'No' if you are not planning to pay.
-* **Trip** (Select One): Select 'Yes' if the trip is for a purpose other than personal use, or 'No' if it's for personal use.
-* **Email** (Email): Enter your email address so we can contact you with any updates or information about your booking.
-* **Phone** (Text): Enter your phone number so we can contact you with any updates or information about your booking.
-* **Time** (Time): Select the time for your pickup, and our driver will do their best to arrive on time.
-* **Date** (Date): Select the date for your trip, and our driver will be there to pick you up.
-* **Description** (Text): Enter a description of your request, such as where you are going or what you need to carry.
-* **Address Hint** (Text): This field is optional, but it's a good idea to enter any additional information about your pickup and drop-off points.
-* **Address Hint** (Text): This field is similar to the above, but with a more prominent label for clarity.
-* **Submit** (Note): This button is used to complete and submit your form.
+## How to Complete This Form
 
-## Tips
-- Please ensure that all required fields are filled out to guarantee that your booking is accepted.
-- If you are unsure about any field, do not hesitate to contact us for clarification.
-- Please enter your email address correctly, as we will use it to contact you with any updates or information.
-- Please select the correct date and time for your trip to avoid any confusion with the driver. 
-- Our driver will arrive at the selected time and date to pick you up. 
-- If you have any additional information, enter it in the `Address Hint` field.
+1. Enter your full name, phone number, and email address for confirmation and driver contact.
+2. Enter the complete pickup address and drop-off address.
+3. Select the pickup date and time.
+4. Enter the number of passengers and select a vehicle preference if you have one.
+5. Choose a payment method and add any special instructions for the driver, then submit.
+
+## Field-by-Field Guide
+
+- **Passenger Name** — Full name for the booking. Required.
+- **Phone Number** — Best number for the driver to reach you on the day of the ride. Required.
+- **Email Address** — For booking confirmation and receipt. Required.
+- **Pickup Address** — Full pickup address including street, city, and any gate or building code. Required.
+- **Drop-Off Address** — Full drop-off address including street and city. Required.
+- **Pickup Date** — Date you need the taxi. Required.
+- **Pickup Time** — Time you would like to be picked up. Required.
+- **Number of Passengers** — How many people will be riding. Required so the right vehicle can be assigned.
+- **Vehicle Preference** — Standard sedan, large sedan or SUV, minivan, wheelchair accessible, or no preference. Optional.
+- **Payment Method** — How you plan to pay (cash to driver, card to driver, or pay online). Optional.
+- **Special Instructions for Driver** — Luggage, child seats, or meeting-point details. Optional.
+
+## Before Publishing
+
+- **Confirm bookings explicitly.** This form is a ride request; the ride is not booked until your system or staff confirms the date, time, fare estimate, and driver assignment. Communicate that confirmation step, expected response time, and how cancellations or no-shows are handled.
+- **Set fare and payment expectations.** Publish your fare structure (metered, fixed, or estimated), any surcharges for extra passengers or luggage, and which payment methods are actually available. Do not collect card numbers or bank details directly in this form.
+- **Handle addresses and contact data carefully.** Pickup and drop-off addresses are sensitive location data. Show them only to dispatch and the assigned driver, transmit them over encrypted channels, and retain them only as long as your business records require.
+- **Match the form to your service area and fleet.** Remove vehicle options you do not operate, clarify the service area and advance-notice requirement, and note any accessibility or child-seat limitations so requests align with what you can fulfill.

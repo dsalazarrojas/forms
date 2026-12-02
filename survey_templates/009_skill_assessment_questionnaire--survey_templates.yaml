@@ -1,206 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: skill_assessment_questionnaire
+    title: Skill Assessment Questionnaire
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: section1_title
-      label: Section 1
-      hint: null
+      name: candidate_name
+      label: Candidate Name
+      hint: Enter the name of the person whose skills are being assessed.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter your name as the person completing this assessment.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: section1_question
-      label: Question 1
-      hint: null
+      name: skill_area
+      label: Skill Area Being Assessed
+      hint: Select the skill area this assessment covers.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Communication
+      - Technical skills
+      - Leadership
+      - Problem solving
+      - Teamwork
+      - Other
+      required: true
     - id: 4
-      name: section1_question
-      label: Question 2
-      hint: null
-      type: select_multiple
+      name: proficiency_level
+      label: Proficiency Level
+      hint: Select the candidate's current proficiency in this skill area.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Beginner
+      - Developing
+      - Proficient
+      - Advanced
+      - Expert
+      required: true
     - id: 5
-      name: section2_title
-      label: Section 2
-      hint: null
-      type: text
+      name: years_experience
+      label: Years of Experience
+      hint: Enter how many years of experience the candidate has in this skill area.
+      type: number
       options: []
       required: false
     - id: 6
-      name: section2_question
-      label: Question 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: demonstrated_strengths
+      label: Demonstrated Strengths
+      hint: Describe the candidate's strengths demonstrated in this skill area.
+      type: note
+      options: []
+      required: true
     - id: 7
-      name: section2_question
-      label: Question 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: development_areas
+      label: Areas for Development
+      hint: Describe where the candidate needs further development.
+      type: note
+      options: []
       required: false
     - id: 8
-      name: section3_title
-      label: Section 3
-      hint: null
+      name: training_recommendations
+      label: Training Recommendations
+      hint: Optional. Suggest training or resources to build this skill.
       type: text
       options: []
       required: false
     - id: 9
-      name: section3_question
-      label: Question 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: overall_rating
+      label: Overall Rating
+      hint: Rate the candidate's overall proficiency from 1 (low) to 10 (high).
+      type: number
+      options: []
+      required: true
     - id: 10
-      name: section3_question
-      label: Question 6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter the date this assessment was completed.
+      type: date
+      options: []
+      required: true
     - id: 11
-      name: conclusion
-      label: Conclusion
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: email
-      label: Email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Optional. Provide an email if you would like a copy of the assessment report.
       type: email
       options: []
       required: false
-    - id: 14
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other comments about the candidate's skills.
+      type: note
       options: []
-      required: false
-    - id: 15
-      name: section4_title
-      label: Section 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: section4_question
-      label: Question 7
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: section4_question
-      label: Question 8
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: section5_title
-      label: Section 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: section5_question
-      label: Question 9
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: section5_question
-      label: Question 10
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: section6_title
-      label: Section 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: section6_question
-      label: Question 11
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: section6_question
-      label: Question 12
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: section7_title
-      label: Section 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: section7_question
-      label: Question 13
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

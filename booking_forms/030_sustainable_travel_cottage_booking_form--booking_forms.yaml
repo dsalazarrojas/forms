@@ -1,81 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: sustainable_travel_cottage_booking_form
+    title: Sustainable Travel Cottage Booking Form
     pages:
     - id: 1
-      name: booking_details
-      label: Booking Details
-      hint: null
+      name: guest_name
+      label: Guest Full Name
+      hint: As it should appear on the booking
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: guest_details
-      label: Guest Details
-      hint: null
-      type: text
+      name: guest_count
+      label: Number of Guests
+      hint: Total including yourself
+      type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: dates
-      label: Dates
-      hint: null
+      name: check_in_date
+      label: Check-In Date
+      hint: Select your arrival date
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
+      name: check_out_date
+      label: Check-Out Date
+      hint: Select your departure date
+      type: date
+      options: []
+      required: true
+    - id: 5
       name: stay_length
-      label: Stay Length
-      hint: null
+      label: Number of Nights
+      hint: Auto-filled from your dates, or enter manually
       type: number
       options: []
       required: false
-    - id: 5
+    - id: 6
       name: arrival_method
-      label: Arrival Method
-      hint: null
+      label: How Will You Arrive?
+      hint: Choose the transport you plan to use
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: accommodation_preferences
-      label: Accommodation Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      - Train
+      - Bus
+      - Car (EV)
+      - Car (Petrol/Diesel)
+      - Bicycle / On Foot
       required: false
     - id: 7
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
+      name: accommodation_preferences
+      label: Accommodation Preferences
+      hint: Select all that apply
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Ground Floor
+      - Low-Impact Cleaning Products
+      - Vegetarian / Vegan Welcome Pack
+      - Recycling and Composting Facilities
+      - No Single-Use Plastics
       required: false
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
+      name: payment_method
+      label: Payment Method
+      hint: How you would like to pay
+      type: select_one
+      options:
+      - Credit Card
+      - Bank Transfer
+      - PayPal
       required: false
     - id: 9
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: For booking confirmation
       type: email
       options: []
-      required: false
+      required: true
     - id: 10
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: For arrival coordination
       type: text
+      options: []
+      required: false
+    - id: 11
+      name: comments
+      label: Additional Requests
+      hint: Dietary needs, accessibility, or sustainability questions
+      type: note
       options: []
       required: false

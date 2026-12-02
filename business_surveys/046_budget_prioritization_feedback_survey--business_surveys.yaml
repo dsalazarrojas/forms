@@ -6,91 +6,91 @@ inputSchema:
     - id: 1
       name: respondent_name
       label: Your Name
-      hint: null
+      hint: Enter your first and last name.
       type: text
       options: []
       required: true
     - id: 2
       name: respondent_email
       label: Email Address
-      hint: null
+      hint: Enter your work email address so we can follow up if needed.
       type: email
       options: []
       required: true
     - id: 3
       name: respondent_department
       label: Department
-      hint: null
+      hint: Enter the department you represent in the budget process.
       type: text
       options: []
       required: true
     - id: 4
       name: respondent_role
       label: Your Role or Title
-      hint: null
+      hint: Enter your job title or role within the department.
       type: text
       options: []
       required: true
     - id: 5
       name: first_priority
       label: First Budget Priority
-      hint: Most important to your department
+      hint: The single most important area for your department in the next budget cycle.
       type: text
       options: []
       required: true
     - id: 6
       name: first_priority_reason
       label: Reason for First Priority
-      hint: Why is this most important
+      hint: Explain why this area matters more than the others.
       type: text
       options: []
       required: true
     - id: 7
       name: first_priority_investment
-      label: Recommended Investment Amount
-      hint: For first priority
+      label: Recommended Investment for First Priority
+      hint: Enter an approximate dollar amount, if known, for the first priority.
       type: number
       options: []
       required: false
     - id: 8
       name: second_priority
       label: Second Budget Priority
-      hint: null
+      hint: The next most important area for your department.
       type: text
       options: []
       required: true
     - id: 9
       name: second_priority_investment
-      label: Recommended Investment Amount
-      hint: For second priority
+      label: Recommended Investment for Second Priority
+      hint: Enter an approximate dollar amount, if known, for the second priority.
       type: number
       options: []
       required: false
     - id: 10
       name: third_priority
       label: Third Budget Priority
-      hint: null
+      hint: The third most important area for your department.
       type: text
       options: []
       required: true
     - id: 11
       name: third_priority_investment
-      label: Recommended Investment Amount
-      hint: For third priority
+      label: Recommended Investment for Third Priority
+      hint: Enter an approximate dollar amount, if known, for the third priority.
       type: number
       options: []
       required: false
     - id: 12
       name: funding_constraints
       label: Major Funding Constraints
-      hint: What limits spending decisions
+      hint: Describe any limits that affect your department's spending decisions, such as fixed costs or revenue shortfalls.
       type: text
       options: []
       required: false
     - id: 13
       name: budget_flexibility
       label: Budget Flexibility Assessment
-      hint: How flexible is your budget
+      hint: Rate how much room your department has to shift money between priorities.
       type: select_one
       options:
       - Very Flexible
@@ -102,14 +102,14 @@ inputSchema:
     - id: 14
       name: interdepartmental_priorities
       label: Interdepartmental Priority Conflicts
-      hint: Are there conflicts with other departments
+      hint: Note any conflicts between your department's priorities and those of other departments.
       type: text
       options: []
       required: false
     - id: 15
       name: strategic_alignment
       label: Budget Alignment with Strategy
-      hint: Does budget support organizational goals
+      hint: Rate how well the proposed budget supports the organization's strategic goals.
       type: select_one
       options:
       - Fully aligned
@@ -121,7 +121,7 @@ inputSchema:
     - id: 16
       name: communication_effectiveness
       label: Communication of Budget Priorities
-      hint: Are priorities clearly communicated
+      hint: Rate how clearly budget priorities were communicated to you this cycle.
       type: select_one
       options:
       - Excellent
@@ -133,7 +133,7 @@ inputSchema:
     - id: 17
       name: fairness_assessment
       label: Fairness of Budget Allocation
-      hint: Is allocation process fair
+      hint: Rate how fair the budget allocation process felt to your department.
       type: select_one
       options:
       - Very Fair
@@ -145,7 +145,7 @@ inputSchema:
     - id: 18
       name: improvement_suggestions
       label: Suggestions for Budget Prioritization
-      hint: How can the process improve
+      hint: Share any ideas for improving how budget priorities are set and communicated.
       type: text
       options: []
       required: false

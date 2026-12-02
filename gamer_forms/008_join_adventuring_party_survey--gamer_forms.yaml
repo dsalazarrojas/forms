@@ -1,78 +1,86 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: join_adventuring_party_survey
+    title: Join an Adventuring Party Survey
     pages:
     - id: 1
-      name: player_info
-      label: Player Info
-      hint: null
+      name: player_name
+      label: Player Name
+      hint: Enter your name or the character you usually play.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: adventure_details
-      label: Adventure Details
-      hint: null
+      name: contact
+      label: Contact
+      hint: Share how the party can reach you, such as your email or Discord handle.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: party_details
-      label: Party Details
-      hint: null
-      type: select_multiple
+      name: party_role
+      label: Desired Party Role
+      hint: Tell us whether you want to lead, join as a member, or observe as a guest.
+      type: select_one
       options:
       - Leader
       - Member
       - Guest
-      required: false
+      required: true
     - id: 4
-      name: player_preferences
-      label: Player Preferences
-      hint: null
+      name: play_style
+      label: Preferred Play Style
+      hint: Choose the style of play you enjoy most.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Combat Focus
+      - Roleplay Focus
+      - Exploration and Puzzles
+      - Balanced Mix
       required: true
     - id: 5
-      name: special_requests
-      label: Special Requests
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: experience_level
+      label: Experience Level
+      hint: Let the group know how familiar you are with tabletop games.
+      type: select_one
+      options:
+      - New Player
+      - Some Experience
+      - Experienced
+      - Veteran
+      required: true
     - id: 6
-      name: notes
-      label: Notes
-      hint: null
+      name: adventure_details
+      label: Adventure or Setting You Want
+      hint: Describe the kind of adventure you are hoping to join.
       type: note
       options: []
       required: false
     - id: 7
-      name: date_and_time
-      label: Date & Time
-      hint: null
-      type: date
+      name: special_requests
+      label: Special Requests
+      hint: Note any accommodations, triggers to avoid, or scheduling needs.
+      type: text
       options: []
       required: false
     - id: 8
+      name: date_and_time
+      label: Preferred Game Day
+      hint: Choose the day you would mostly be available to play.
+      type: date
+      options: []
+      required: false
+    - id: 9
       name: time_of_day
-      label: Time of Day
-      hint: null
+      label: Preferred Game Time
+      hint: Pick the time of day that works best for your sessions.
       type: time
+      options: []
+      required: false
+    - id: 10
+      name: notes
+      label: Notes
+      hint: Add anything else the party should know about you.
+      type: note
       options: []
       required: false

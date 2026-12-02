@@ -1,277 +1,116 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
     title: Recruiting Intake Form
     pages:
     - id: 1
-      name: job_requirements
-      label: Job Requirements
-      hint: null
+      name: hiring_manager
+      label: Hiring manager
+      hint: Enter the person accountable for the hiring decision.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: ideal_candidate_profile
-      label: Ideal Candidate Profile
-      hint: null
-      type: text
+      name: manager_email
+      label: Hiring manager email
+      hint: Use the address recruiters should use for updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: available_time
-      label: Available Time
-      hint: null
-      type: time
+      name: department
+      label: Department or team
+      hint: Enter the team this role will join.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: available_days
-      label: Available Days
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: work_location
-      label: Work Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: work_type
-      label: Work Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: job_title
-      label: Job Title
-      hint: null
+      label: Working job title
+      hint: Use a clear external title without internal-only abbreviations.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: job_type
-      label: Job Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: salary
-      label: Salary
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: benefits
-      label: Benefits
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: job_description
-      label: Job Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: job_status
-      label: Job Status
-      hint: null
+      required: true
+    - id: 5
+      name: employment_type
+      label: Employment type
+      hint: Choose the approved arrangement.
       type: select_one
       options:
-      - Active
-      - Expired
-      - Archived
+      - Full-time
+      - Part-time
+      - Fixed-term
+      - Contract
+      - Internship
       required: true
+    - id: 6
+      name: work_location
+      label: Work location
+      hint: Enter office location and remote or hybrid expectations.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: openings
+      label: Number of openings
+      hint: Enter the approved headcount for this request.
+      type: integer
+      options: []
+      required: true
+    - id: 8
+      name: desired_start
+      label: Desired start date
+      hint: Choose a realistic target after notice periods and hiring stages.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: reason_for_hire
+      label: Reason for hire
+      hint: Explain whether this is growth, replacement, backfill, or another need.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: key_outcomes
+      label: Top responsibilities and outcomes
+      hint: List the most important results expected in the first 6 to 12 months.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: required_skills
+      label: Required skills
+      hint: List only capabilities essential on the first day and why.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: preferred_skills
+      label: Preferred skills
+      hint: List useful capabilities that can be learned after hiring.
+      type: text
+      options: []
+      required: false
     - id: 13
-      name: recruiter
-      label: Recruiter
-      hint: null
+      name: compensation_range
+      label: Approved compensation range
+      hint: Enter the approved range and currency, or link to the compensation record.
       type: text
       options: []
       required: false
     - id: 14
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: job_requirements_2
-      label: Job Requirements 2
-      hint: null
+      name: interview_plan
+      label: Interview stages
+      hint: List each stage, decision owner, and competency assessed.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: job_requirements_3
-      label: Job Requirements 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: job_requirements_4
-      label: Job Requirements 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: job_requirements_5
-      label: Job Requirements 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: job_requirements_6
-      label: Job Requirements 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: job_requirements_7
-      label: Job Requirements 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: job_requirements_8
-      label: Job Requirements 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: job_requirements_9
-      label: Job Requirements 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: job_requirements_10
-      label: Job Requirements 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: job_requirements_11
-      label: Job Requirements 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: available_time_2
-      label: Available Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 27
-      name: available_days_2
-      label: Available Days 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: work_location_2
-      label: Work Location 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: work_type_2
-      label: Work Type 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: job_title_2
-      label: Job Title 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: job_type_2
-      label: Job Type 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: salary_2
-      label: Salary 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 33
-      name: benefits_2
-      label: Benefits 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: job_description_2
-      label: Job Description 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: job_status_2
-      label: Job Status 2
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Expired
-      - Archived
       required: true
-    - id: 36
-      name: recruiter_2
-      label: Recruiter 2
-      hint: null
+    - id: 15
+      name: final_approver
+      label: Final approver
+      hint: Enter the person or group that approved headcount and offer parameters.
       type: text
       options: []
-      required: false
-    - id: 37
-      name: created_at_2
-      label: Created At 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 38
-      name: updated_at_2
-      label: Updated At 2
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true

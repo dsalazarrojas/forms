@@ -12,117 +12,75 @@
 inputSchema:
   type: object
   properties:
-    title: divorce_complaint_form
+    title: Divorce Complaint Form
     pages:
     - id: 1
       name: reason_for_divorce
-      label: reason_for_divorce
-      hint: null
+      label: Reason for Divorce
+      hint: Describe the grounds or main reason you are seeking a divorce.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: spouse_name
-      label: spouse_name
-      hint: null
+      label: Spouse Name
+      hint: Enter your spouse's full legal name as it appears on official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: reason_for_separation
-      label: reason_for_separation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: date_of_separation
-      label: date_of_separation
-      hint: null
+      label: Date of Separation
+      hint: Select the date you and your spouse separated.
       type: date
+      options: []
+      required: true
+    - id: 4
+      name: custody_arrangement
+      label: Custody Arrangement
+      hint: If children are involved, describe the current or proposed custody arrangement.
+      type: text
       options: []
       required: false
     - id: 5
-      name: court_order
-      label: court_order
-      hint: null
+      name: assets
+      label: Assets
+      hint: List the assets involved in the divorce, such as property, savings, or investments.
       type: text
       options: []
       required: false
     - id: 6
-      name: divorce_documents
-      label: divorce_documents
-      hint: null
+      name: debt
+      label: Debt
+      hint: List any debts related to the marriage that need to be addressed.
       type: text
       options: []
       required: false
     - id: 7
-      name: custody_arrangement
-      label: custody_arrangement
-      hint: null
+      name: financial_support
+      label: Financial Support
+      hint: Describe any proposed or existing alimony or child support arrangements.
       type: text
       options: []
       required: false
     - id: 8
-      name: assets
-      label: assets
-      hint: null
+      name: court_order
+      label: Existing Court Orders
+      hint: Describe any existing court orders, such as protection orders or temporary rulings, related to this case.
       type: text
       options: []
       required: false
     - id: 9
-      name: debt
-      label: debt
-      hint: null
+      name: divorce_documents
+      label: Documents to Submit
+      hint: List any documents you plan to submit, such as marriage certificates or financial records.
       type: text
       options: []
       required: false
     - id: 10
-      name: financial_support
-      label: financial_support
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: grounds_for_divorce
-      label: grounds_for_divorce
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: divorce_filing_fees
-      label: divorce_filing_fees
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: divorce_process
-      label: divorce_process
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: other_expenses
-      label: other_expenses
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: reason_for_divorce
-      label: reason_for_divorce_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: reason_for_divorce_2
-      label: reason_for_divorce_2
-      hint: null
+      label: Other Expenses
+      hint: List any other expenses related to the divorce proceedings.
       type: text
       options: []
       required: false

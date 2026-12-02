@@ -1,46 +1,31 @@
-# open_source_contribution_award_nomination - Help Guide
+# Open Source Contribution Award Nomination - Help Guide
 ## Purpose
-This form is used to nominate individuals or teams for their contributions to open-source projects or initiatives. The nomination should be a genuine recognition of their efforts and not for personal or self-promotional purposes.
+This form collects nominations for an open source contribution award honoring individuals or teams whose work has strengthened an open source project or community. It is used by community members, maintainers, and colleagues to put forward a nominee, describe the contribution, and provide evidence the review panel can verify. Each submission supports one nomination and the materials you provide help reviewers compare contributions fairly.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the **Nomination Title** in the space provided. This is the title of your nomination that will be used to represent the nominee's contribution.
-2. Provide a detailed **Nomination Description** of the nominee's contribution. This should include any relevant details about their work and how it has impacted the open-source community.
-3. Enter the **Nominator Name** as the person or team who is submitting the nomination.
-4. Enter the **Nominator Email** of the person or team who is submitting the nomination.
-5. Enter the **Nominator Organization** name if applicable.
-6. Enter the **Nominator Title** if applicable.
-7. Enter the **Nominee Name** as the individual or team being nominated.
-8. Enter the **Nominee Email** of the individual or team being nominated.
-9. Enter the **Nominee Organization** name if applicable.
-10. Enter the **Nominee Title** if applicable.
-11. (Optional) Enter the **Nominee Phone** number if applicable.
-12. Enter the **Nomination Link** to a relevant webpage or repository where the contribution can be found.
-13. Enter a brief **Nomination Reason** why the nominee deserves recognition.
-14. Enter the date of the **Nomination Date** when the contribution was made.
-15. (Optional) Enter any **Reviewer Notes** for internal review.
-16. Enter the **Nominator Address** if applicable.
+Start with a clear nomination title and a concise description of the contribution, then add your own contact details so reviewers can follow up. Enter the nominee's name, project, and contribution type, paste a direct link to the work, and explain why it merits recognition. Finish with the contribution date, a consent confirmation about sharing the nominee's details, and any additional supporting context.
 
 ## Field-by-Field Explanation
-* **Nomination Title** (`nomination_title`, text, required): Enter a brief title for your nomination.
-* **Nomination Description** (`nomination_description`, text, required): Provide a detailed description of the nominee's contribution.
-* **Nominator Name** (`nominator_name`, text, required): Enter the name of the person or team submitting the nomination.
-* **Nominator Email** (`nominator_email`, email, required): Enter the email address of the person or team submitting the nomination.
-* **Nominator Organization** (`nominator_organization`, text, required): Enter the name of the organization associated with the nominator.
-* **Nominator Title** (`nominator_title`, text, required): Enter the title of the person or team submitting the nomination.
-* **Nominee Name** (`nominee_name`, text, required): Enter the name of the individual or team being nominated.
-* **Nominee Email** (`nominee_email`, email, required): Enter the email address of the individual or team being nominated.
-* **Nominee Organization** (`nominee_organization`, text, required): Enter the name of the organization associated with the nominee.
-* **Nominee Title** (`nominee_title`, text, required): Enter the title of the individual or team being nominated.
-* **Nominee Phone** (`nominee_phone`, text, optional): Enter the phone number of the individual or team being nominated.
-* **Nomination Link** (`nomination_link`, text, optional): Enter a link to a relevant webpage or repository where the contribution can be found.
-* **Nomination Reason** (`nomination_reason`, text, required): Enter a brief reason why the nominee deserves recognition.
-* **Nomination Date** (`nomination_date`, date, required): Enter the date when the contribution was made.
-* **Reviewer Notes** (`reviewer_notes`, note, optional): Enter any notes for internal review.
-* **Nominator Address** (`nominator_address`, text, required): Enter the address of the person or team submitting the nomination.
+- **Nomination Title** (required): A short, specific title for this nomination.
+- **Contribution Description** (required): 2-4 sentences summarizing what was built, improved, or organized and who benefited.
+- **Your Name (Nominator)** (required): Your full name as the submitter.
+- **Your Email** (required): Contact email for clarification from the review team.
+- **Your Organization** (optional): Your employer, community, or Independent.
+- **Nominee Name** (required): The person or team you are nominating.
+- **Nominee Email** (optional): Public contact if known; leave blank if not available.
+- **Nominee Organization** (optional): Their project or employer affiliation.
+- **Project or Repository** (required): The open source project name and where it lives.
+- **Type of Contribution** (required): Choose the closest category so reviewers can route the nomination correctly.
+- **Link to Contribution** (required): Direct URL to commits, PRs, docs, or release notes.
+- **Why This Contribution Deserves Recognition** (required): Your case for the award — impact, difficulty, or community value.
+- **Date of Contribution** (required): Approximate date the work was completed.
+- **Nomination Consent** (required): Confirm how nominee contact details were obtained.
+- **Additional Supporting Information** (optional): Extra links, testimonials, or metrics.
 
 ## Tips
-- Please make sure to fill in all required fields accurately and completely.
-- If you have any doubts or questions, contact your internal team for assistance.
-- Duplicate nominations will be discarded.
+- One nominee per form; submit a separate nomination for each person or team.
+- Link to verifiable public artifacts rather than screenshots or private repos.
+- Focus on impact over volume — a small, well-adopted fix can outweigh a large unmerged change.
+
+## Before publishing
+Tailor the award criteria, deadline, eligibility window, and review timeline to your program before sharing this form — the form itself does not set those rules. Obtain consent before sharing private contact details and avoid collecting sensitive personal data beyond what reviewers need. Nominations are recommendations only and do not guarantee an award; make the selection process and notification method clear to submitters. Store submissions securely and limit access to the review panel.

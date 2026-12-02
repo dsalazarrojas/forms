@@ -1,32 +1,35 @@
-# gym_branded_towel_restock_order_form - Help Guide
+# Gym Branded Towel Restock Order Form - Help Guide
+
 ## Purpose
-This form is designed to help you order gym branded towels. It collects information about your gym's towel restocking needs, delivery preferences, and any special instructions.
+
+This form lets gym owners, managers, or purchasing staff order branded restock towels in bulk. It is used to request specific towel types and quantities, choose branding, and schedule delivery. It collects contact, product, and delivery information so the order can be quoted and fulfilled without back-and-forth emails.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Start by filling in the first field, "gym_details", with a brief description of your gym.
-2. If your gym has any specific towel preferences, select the desired towels from the "product_selections" field.
-3. Choose a delivery date for your order in the "delivery_date" field.
-4. Specify a delivery time if desired in the "delivery_time" field.
-5. Add any special notes or instructions in the "notes" field.
-6. If you have additional information about your gym, provide it in the "gym_details_2", "gym_details_3", and "gym_details_4" fields.
-7. Finally, add any special delivery instructions or comments in the "delivery_note" field.
+1. Enter your gym name and the best contact name, email, and phone for order updates.
+2. Select the towel types you need, list the quantity for each, and choose your branding option.
+3. Add the delivery address, requested date, preferred time window, and any special instructions before submitting.
 
 ## Field-by-Field Explanation
-* **gym_details** (`gym_details`, text, optional): Enter a brief description of your gym.
-* **product_selections** (`product_selections`, select multiple, optional): Select the towels you need to restock. This field offers the following options:
-	+ Towel 1
-	+ Towel 2
-	+ Towel 3
-* **delivery_date** (`delivery_date`, date, optional): Enter the date you want your order delivered.
-* **delivery_time** (`delivery_time`, time, optional): If you want to specify a delivery time, enter it here.
-* **notes** (`notes`, note, optional): Add any special notes or instructions about your order.
-* **gym_details_2** (`gym_details_2`, text, optional): If you have any additional information about your gym, provide it here.
-* **gym_details_3** (`gym_details_3`, text, optional): Add any further details about your gym.
-* **gym_details_4** (`gym_details_4`, text, optional): Enter any additional information about your gym.
-* **delivery_note** (`delivery_note`, text, optional): Add any special delivery instructions or comments here.
+
+* **Gym Name** (`gym_name`, text, required): Legal or trading name of the gym receiving the order.
+* **Contact Name** (`contact_name`, text, required): Person authorized to confirm details and accept delivery.
+* **Contact Email** (`contact_email`, email, required): For confirmation and tracking updates.
+* **Contact Phone** (`contact_phone`, phone, required): For day-of delivery coordination.
+* **Towel Types to Restock** (`towel_types`, select_multiple, required): Check every type you are ordering in this batch.
+* **Quantities Needed** (`quantities`, text, required): Pair each type with a count, e.g., "Hand Towels x50, Bath Towels x20."
+* **Branding Option** (`branding_option`, select_one, required): Finish for the logo. Choose No Branding for plain towels.
+* **Delivery Address** (`delivery_address`, text, required): Street, city, state, and ZIP. Include suite or receiving dock if relevant.
+* **Requested Delivery Date** (`delivery_date`, date, required): Desired arrival date. Lead time depends on branding.
+* **Preferred Delivery Time Window** (`delivery_time_window`, select_one, optional): Helps the carrier schedule inside your staffed hours.
+* **Special Instructions** (`special_instructions`, text, optional): Packing preferences, logo placement notes, or access instructions.
+
+## Before Publishing
+
+Update the product and branding options to match what you actually stock and the lead times you can meet, and publish accurate pricing, minimums, and shipping costs alongside this form — this form is a restock request, not an automatic fulfillment guarantee. Branded towels are made to order in many cases, so confirm return and reprint policies before promising them, and do not claim affiliation with any towel manufacturer unless you have it. Store contact and delivery details securely and keep proof of branding approval so reprints match the approved art.
 
 ## Tips
-* Make sure to fill in all required fields to ensure your order is processed correctly.
-* If you have any questions or need assistance with your order, contact us at form@gic.mx.
+
+* Group quantities by type in one line each to avoid miscounts during fulfillment.
+* If you need a rush date, note it in Special Instructions and wait for written confirmation before assuming it is feasible.
+* Attach or reference your logo file separately if embroidery is selected so colors and placement are clear.

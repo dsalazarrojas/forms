@@ -1,36 +1,31 @@
-# engagement_and_authority_survey - Help Guide
+# Employee Engagement and Authority Survey - Help Guide
+
 ## Purpose
-This form is designed to gather information on your level of engagement and authority within the organization. It will help us understand your perspective and identify areas where we can improve our communication and decision-making processes.
+This pulse survey measures two things leadership usually only guesses at: how engaged people feel with the organization's mission, and whether their role gives them the authority they need to do good work. It is completed by employees across all levels — frontline staff through executives — and takes about five minutes. Results show where engagement is strong, where decision rights are bottlenecked, and whether people believe raising concerns leads to action.
 
 ## How To Complete This Form
-Please follow these steps to complete the form:
-1. Carefully read each question and its corresponding options.
-2. Answer each question honestly, selecting the option that best describes your situation.
-3. Make sure to complete all required fields, marked as "required" in the form.
-4. You can add any additional comments or feedback in the "Comments" field if you have something specific to share.
+
+1. Select the role description closest to your position.
+2. Rate how connected you feel to the organization's mission and vision.
+3. Rate whether the authority your role carries is too much, about right, or too little.
+4. Tick every kind of decision you can currently make without escalating to a manager.
+5. Say how often concerns you raise actually get acted on.
+6. Add a comment about what would most improve your engagement or ability to act.
+7. Leave contact details only if you are open to a confidential follow-up.
 
 ## Field-by-Field Explanation
 
-* **What is your role in the organization?** (`introduction`, `select_one`, required): This question helps us understand your position within the organization. Select the option that accurately represents your role.
-	+ Option 1: ...
-	+ Option 2: ...
-	+ Option 3: ...
-	+ Option 4: ...
-	+ Option 5: ...
-* **How would you rate your engagement level with the organization's authority?** (`authority_survey_page`, `select_multiple`, required): This question assesses your level of engagement with the organization's authority. Select all the options that apply to you.
-	+ Option 1: ...
-	+ Option 2: ...
-	+ Option 3: ...
-	+ Option 4: ...
-	+ Option 5: ...
-* **What is your level of engagement with the organization's mission and vision?** (`engagement_survey_page`, `select_multiple`, required): This question evaluates your level of engagement with the organization's mission and vision. Select all the options that apply to you.
-	+ Option 1: ...
-	+ Option 2: ...
-	+ Option 3: ...
-	+ Option 4: ...
-	+ Option 5: ...
-* **Comments** (`comments`, `note`, optional): You can add any additional comments or feedback about your experience with the organization.
-* **Email** (`email`, `email`, optional): Please enter your email address for contact purposes.
-* **Phone** (`phone`, `text`, optional): You can provide your phone number for contact purposes.
+* **Your Role in the Organization**: Required. Lets results be compared across levels — a manager and a frontline employee often see authority very differently.
+* **Engagement With Mission and Vision**: Required five-point rating of personal connection to organizational direction.
+* **Decision-Making Authority in Your Role**: Required rating of whether your decision rights fit your responsibilities.
+* **Decisions You Can Make Without Escalation**: Multi-select mapping where real autonomy exists today.
+* **Are Concerns Acted On?**: Measures trust in the organization's responsiveness — often the strongest driver of engagement scores.
+* **Comments**: Open text for specifics; one concrete example is worth more than several general complaints.
+* **Email Address** / **Phone Number**: Optional contacts for confidential follow-up; skip both if you prefer to respond anonymously.
 
-Note: The actual field explanations for "What is your role in the organization?" and "How would you rate your engagement level with the organization's authority?" and "What is your level of engagement with the organization's mission and vision?" will be replaced with the actual options provided in the YAML, following the format used above.
+## Before publishing
+
+- State clearly before launch whether responses are anonymous and who will see raw results; engagement data loses all value if staff suspect it feeds individual performance reviews.
+- Report results in aggregate by team or level, never as identifiable individual responses.
+- This survey captures perception, which is real data but not proof — pair low authority scores with a workload and process review before restructuring roles.
+- Commit to a visible response within a set time (for example, a summary and two concrete actions within 30 days); running the survey again without acting on it will depress future participation.

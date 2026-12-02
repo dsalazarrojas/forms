@@ -1,31 +1,33 @@
-# quick_release_steering_wheel_installation_checklist - Help Guide
+# Quick Release Steering Wheel Installation Checklist - Help Guide
 ## Purpose
-The quick release steering wheel installation checklist is used to guide mechanics and customers through the process of installing a quick release steering wheel on a vehicle. This form captures essential details for accurate records, ensuring correct installation and any potential issues are addressed promptly.
+This checklist documents the installation of a quick-release steering wheel on a specific vehicle. It is used by installers, mechanics, and vehicle owners to record vehicle details, the hub and release mechanism being fitted, and the safety checks performed before and after the work. The completed form creates a traceable record that the installation was done deliberately with airbag and steering integrity in mind.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Select the "Make" of the vehicle from the available options.
-2. Enter the "Model Year" of the vehicle.
-3. Choose the vehicle's "Vehicle Type" (e.g., 4WD, FWD, RWD, AWD, AT, MT).
-4. Select the "Vehicle Condition" of the vehicle (e.g., new, used, certified preowned).
-5. Choose the type of "Steering Wheel Type" (e.g., quick release, power locking, manual).
-6. Select the "Installation Method" (e.g., bolt on, press fit, snap on).
-7. Specify the "Installation Location" date.
-8. Add any additional "Installation Notes" if necessary.
-9. If not required, enter your "Customer Signature" (usually for verification or confirmation purposes).
-10. Enter the "Mechanic Signature" for validation and confirmation.
-11. Enter the "Date Installed" for accuracy and record-keeping.
+Fill in the vehicle make, model, and year so the hub adapter can be matched correctly. Select the drivetrain, transmission type, and vehicle condition, then identify the steering wheel and hub adapter being installed. Record the installation method and location, acknowledge the airbag status, check off the pre-installation safety steps you completed, and add any notes. Enter the installer and customer names, the installation date, and the post-installation verification result. Required fields must be completed before submission.
 
 ## Field-by-Field Explanation
-* **Make**: The make of the vehicle. This is an essential field to ensure the correct steering wheel is selected and installed.
-* **Model Year**: The model year of the vehicle, which helps in identifying the correct specifications and compatibility.
-* **Vehicle Type**: The type of vehicle (e.g., 4WD, FWD, RWD, AWD, AT, MT). This selection will guide the installation process for the correct steering wheel configuration.
-* **Vehicle Condition**: The condition of the vehicle (e.g., new, used, certified preowned). This information affects the warranty and maintenance of the vehicle.
-* **Steering Wheel Type**: The type of steering wheel to be installed (e.g., quick release, power locking, manual). This selection will impact the vehicle's overall performance and handling.
-* **Installation Method**: The method of installing the steering wheel (e.g., bolt on, press fit, snap on). This information is crucial for ensuring accurate installation procedures.
-* **Installation Location**: The date of installation, which ensures accurate record-keeping and future reference.
-* **Installation Notes**: Any additional notes or comments about the installation process or any issues encountered.
-* **Customer Signature**: An optional field for customers to provide their signature, usually for verification or confirmation purposes.
-* **Mechanic Signature**: The required field for the mechanic to provide their signature, validating their involvement in the installation process.
-* **Date Installed**: The date of installation, which is essential for maintaining accurate records and future reference.
-Note: Please ensure all fields are filled as they are required for accurate and correct installation records. If unsure about any field, please consult the relevant documentation or seek guidance from the relevant authorities.
+* **Vehicle Make** (`vehicle_make`, text, required): The manufacturer of the vehicle. Used to verify hub compatibility.
+* **Vehicle Model** (`vehicle_model`, text, required): The specific model. Helps match the correct boss kit and spline count.
+* **Model Year** (`model_year`, number, required): Four-digit year. Some hub adapters are year-specific.
+* **Drivetrain** (`drivetrain`, select_one, required): FWD, RWD, AWD, or 4WD. Determines column and chassis context.
+* **Transmission Type** (`transmission_type`, select_one, required): Automatic or Manual.
+* **Vehicle Condition** (`vehicle_condition`, select_one, required): New, Used, or Certified Pre-Owned.
+* **Steering Wheel Type Being Installed** (`steering_wheel_type`, select_one, required): The type of wheel going on — quick-release, standard, or aftermarket fixed hub.
+* **Hub Adapter Model** (`hub_adapter_model`, text, optional): Boss kit or adapter part number if known.
+* **Installation Method** (`installation_method`, select_one, required): How the hub attaches — bolt-on, weld-on, or splined adapter.
+* **Installation Location** (`installation_location`, text, required): Shop or site where the work is done.
+* **Airbag System Acknowledgment** (`airbag_disabled_ack`, select_one, required): Confirms the installer and owner understand the airbag is being disabled or was not present.
+* **Pre-Installation Safety Checks Completed** (`safety_checks`, select_multiple, required): Battery, column, hub, torque, and electrical checks completed before fitting.
+* **Installation Notes** (`installation_notes`, text, optional): Any issues, modifications, or follow-up actions.
+* **Installer Name** (`installer_name`, text, required): Person who performed the installation.
+* **Customer Name** (`customer_name`, text, required): Vehicle owner authorizing the work.
+* **Date Installed** (`date_installed`, date, required): Completion date.
+* **Post-Installation Verification** (`post_install_verification`, select_one, required): Whether post-install steering and release checks passed.
+
+## Tips
+* Disconnect the battery and wait the manufacturer-recommended interval before touching any airbag components.
+* Torque all fasteners to the hub manufacturer's specification and recheck after a short test drive.
+* Keep this completed checklist with the vehicle's service records.
+
+## Before publishing
+This form modifies steering and occupant-protection systems. Require a qualified installer to perform the work and have the owner sign an acknowledgment that the factory airbag is being disabled where applicable. Do not present this checklist as proof of road-legal compliance — quick-release wheels may not be street-legal in all jurisdictions and may affect insurance and inspection. Tailor the hub and method options to the adapters you actually stock, and add your shop's liability disclaimer and retention policy before publishing. Store completed forms securely; they contain customer and vehicle identifying information.

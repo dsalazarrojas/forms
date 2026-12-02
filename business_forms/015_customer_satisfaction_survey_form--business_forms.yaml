@@ -5,94 +5,95 @@ inputSchema:
     pages:
     - id: 1
       name: customer_survey
-      label: Customer Survey
-      hint: null
+      label: Describe Your Experience
+      hint: Tell us, in your own words, how your experience with our company went.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_survey
-      label: Rating Scale
-      hint: null
+      name: overall_rating
+      label: How Would You Rate Your Overall Experience?
+      hint: Pick the option that best matches how you felt about your experience overall.
       type: select_one
       options:
       - Excellent
       - Good
       - Fair
       - Poor
-      required: false
+      required: true
     - id: 3
-      name: customer_comments
-      label: What are you thinking?
-      hint: null
+      name: recommendation
+      label: How Likely Are You to Recommend Us?
+      hint: Choose how likely you are to recommend our company to a friend or colleague.
+      type: select_one
+      options:
+      - Very likely
+      - Somewhat likely
+      - Neutral
+      - Unlikely
+      - Very unlikely
+      required: true
+    - id: 4
+      name: service_quality
+      label: How Would You Rate the Quality of Service?
+      hint: Rate the service you received from our team.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 5
+      name: product_quality
+      label: How Would You Rate the Quality of the Product?
+      hint: Rate the quality of the product or service you purchased.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 6
+      name: likes
+      label: What Did You Like Most About Our Company?
+      hint: Share what stood out to you during your experience with us.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: customer_satisfaction
-      label: How do you feel about the quality of service?
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: customer_satisfaction_scale
-      label: Satisfaction Scale
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
       required: false
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: improvements
+      label: What Can We Improve?
+      hint: Tell us what we could do better so we can act on your suggestions.
+      type: text
       options: []
       required: false
     - id: 8
-      name: customer_satisfaction
-      label: What can we improve?
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other feedback, questions, or thoughts about your experience.
       type: text
       options: []
       required: false
     - id: 9
-      name: customer_comments
-      label: Additional Comments
-      hint: null
-      type: text
+      name: time_spent
+      label: How Much Time Did You Spend With Our Team?
+      hint: Enter the approximate time you spent interacting with our company.
+      type: time
       options: []
       required: false
     - id: 10
-      name: customer_satisfaction_scale
-      label: Overall Satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
+      name: email
+      label: Email
+      hint: Enter your email if you would like us to follow up about your feedback.
+      type: email
+      options: []
       required: false
     - id: 11
       name: phone
       label: Phone
-      hint: null
+      hint: Enter your phone number if you prefer to be contacted by phone.
       type: text
       options: []
       required: false

@@ -1,122 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: emotional_and_behavioral_self_assessment_form
+    title: Emotional and Behavioral Self-Reflection Assessment
     pages:
     - id: 1
-      name: self_assessment
-      label: How do you feel about yourself
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
-      name: frequency_of_emotions
-      label: How often do you experience the following emotions?
-      hint: null
-      type: select_multiple
-      options:
-      - sadness
-      - anxiety
-      - anger
-      - frustration
-      - excitement
-      - happiness
-      - fear
-      - guilt
-      - disgust
-      required: true
-    - id: 3
-      name: emotional_state
-      label: What is your current emotional state?
-      hint: null
-      type: select_one
-      options:
-      - happy
-      - sad
-      - anxious
-      - frustrated
-      - angry
-      required: true
-    - id: 4
-      name: emotional_intensity
-      label: How often do you experience emotional intensity?
-      hint: null
-      type: select_one
-      options:
-      - Rarely
-      - Occasionally
-      - Frequently
-      - Almost Daily
-      required: true
-    - id: 5
-      name: behavioral_patterns
-      label: Do you engage in the following behavioral patterns?
-      hint: null
-      type: select_multiple
-      options:
-      - avoiding
-      - emotional
-      - behavioral
-      - social
-      - interpersonal
-      - cognitive
-      required: true
-    - id: 6
-      name: emotional_state_2
-      label: What is your emotional state when you experience emotional intensity?
-      hint: null
-      type: select_one
-      options:
-      - happy
-      - sad
-      - anxious
-      - frustrated
-      - angry
-      required: true
-    - id: 7
-      name: date_of_last_occurrence
-      label: Date of last occurrence
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
-      name: time_of_last_occurrence
-      label: Time of last occurrence
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 9
-      name: frequency_of_last_occurrence
-      label: Frequency of last occurrence
-      hint: null
-      type: select_one
-      options:
-      - Rarely
-      - Occasionally
-      - Frequently
-      - Almost Daily
-      required: true
-    - id: 10
-      name: note
-      label: Additional comments
-      hint: null
+      name: intro_note
+      label: About This Assessment
+      hint: This is a private self-reflection exercise, not a diagnosis. Answer honestly based on the past two weeks. Your responses are for your own review or to share with a trusted support person if you choose.
       type: note
       options: []
       required: false
-    - id: 11
-      name: submitted_by
-      label: Submitted by
-      hint: null
+    - id: 2
+      name: overall_wellbeing
+      label: How would you describe your overall emotional wellbeing lately?
+      hint: Choose the option that best fits the past two weeks.
+      type: select_one
+      options:
+      - Generally positive and steady
+      - Mixed — some good days and some difficult days
+      - Often low or overwhelmed
+      - Frequently distressed and finding daily life difficult
+      required: true
+    - id: 3
+      name: emotions_experienced
+      label: Which emotions have you experienced frequently in the past two weeks?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Sadness
+      - Anxiety or worry
+      - Anger or irritability
+      - Frustration
+      - Excitement or enthusiasm
+      - Happiness or contentment
+      - Fear
+      - Guilt
+      required: true
+    - id: 4
+      name: emotional_intensity_frequency
+      label: How often do emotions feel unusually intense or hard to manage?
+      hint: Choose the frequency that best describes your experience.
+      type: select_one
+      options:
+      - Rarely
+      - Occasionally
+      - Frequently
+      - Almost daily
+      required: true
+    - id: 5
+      name: coping_strategies
+      label: Which coping or support strategies do you currently use?
+      hint: Select all that apply, or choose None of these yet.
+      type: select_multiple
+      options:
+      - Talking with someone I trust
+      - Physical activity or exercise
+      - Journaling or creative expression
+      - Breathing, meditation, or relaxation techniques
+      - Structured routine or planning
+      - Seeking professional support
+      - None of these yet
+      required: false
+    - id: 6
+      name: stress_triggers
+      label: What tends to trigger strong emotional responses for you?
+      hint: Briefly describe situations, environments, or thoughts that tend to precede intense emotions.
       type: text
       options: []
-      required: true
-    - id: 12
-      name: contact_info
-      label: Contact information
-      hint: null
-      type: email
+      required: false
+    - id: 7
+      name: impact_on_daily_life
+      label: How have your emotions affected daily life recently?
+      hint: For example, sleep, work or school, relationships, or appetite. Leave blank if you prefer not to share.
+      type: text
       options: []
-      required: true
+      required: false
+    - id: 8
+      name: support_system
+      label: Do you have someone you can reach out to when you need support?
+      hint: Choose the option that best describes your current support.
+      type: select_one
+      options:
+      - Yes, I have supportive people I can contact
+      - I have some support but it feels limited
+      - I feel mostly on my own right now
+      - I prefer not to answer
+      required: false
+    - id: 9
+      name: help_seeking_comfort
+      label: How comfortable do you feel seeking help if you need it?
+      hint: Select the level that best fits you right now.
+      type: select_one
+      options:
+      - Very comfortable
+      - Somewhat comfortable
+      - Not very comfortable
+      - Not at all comfortable
+      required: false
+    - id: 10
+      name: additional_reflection
+      label: Anything else you would like to reflect on?
+      hint: Use this space for any additional thoughts you want to record privately.
+      type: text
+      options: []
+      required: false

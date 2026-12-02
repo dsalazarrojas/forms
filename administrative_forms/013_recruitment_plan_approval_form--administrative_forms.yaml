@@ -4,198 +4,108 @@ inputSchema:
     title: Recruitment Plan Approval Form
     pages:
     - id: 1
-      name: user_email
-      label: User Email
-      hint: null
+      name: requester_email
+      label: Requester Email
+      hint: Enter the email of the person requesting this recruitment plan.
       type: email
       options: []
-      required: false
+      required: true
     - id: 2
       name: department
       label: Department
-      hint: null
+      hint: Enter the department that needs the new hire.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: job_title
       label: Job Title
-      hint: null
+      hint: Enter the title of the position being recruited.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: job_type
       label: Job Type
-      hint: null
+      hint: Select whether the position is full-time, part-time, or contract.
       type: select_one
       options:
       - Full-time
       - Part-time
       - Contract
-      required: false
+      required: true
     - id: 5
-      name: hire_date
-      label: Hire Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: budgeted_position
-      label: Budgeted Position
-      hint: null
+      name: headcount
+      label: Number of Positions
+      hint: Enter how many positions this recruitment plan covers.
       type: number
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: budgeted_position
+      label: Is This a Budgeted Position?
+      hint: Select Yes if the position has been approved in the budget.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 7
+      name: hire_date
+      label: Target Hire Date
+      hint: Enter the target start date for the new hire.
+      type: date
+      options: []
+      required: true
+    - id: 8
       name: recruitment_plan_details
       label: Recruitment Plan Details
-      hint: null
+      hint: Describe the plan, including sourcing channels, timeline, and key requirements.
       type: text
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 9
+      name: submitter_name
+      label: Submitter Name
+      hint: Enter your name as the person submitting this plan.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: submitted_date
+      label: Date Submitted
+      hint: Enter the date the plan is submitted for approval.
+      type: date
+      options: []
+      required: true
+    - id: 11
       name: manager_approval
       label: Manager Approval
-      hint: null
-      type: select_multiple
+      hint: Select the approval decision for this recruitment plan.
+      type: select_one
       options:
       - Approve
       - Reject
       - Pending
-      required: false
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: approver
-      label: Approver
-      hint: null
-      type: select_one
-      options:
-      - John Doe
-      - Jane Doe
-      - Jim Smith
-      required: false
-    - id: 11
-      name: submitter
-      label: Submitter
-      hint: null
-      type: select_one
-      options:
-      - John Doe
-      - Jane Doe
-      - Jim Smith
-      required: false
+      required: true
     - id: 12
-      name: date_submitted
-      label: Date Submitted
-      hint: null
-      type: date
+      name: approver_name
+      label: Approver Name
+      hint: Optional - enter the name of the manager who reviews the plan.
+      type: text
       options: []
       required: false
     - id: 13
-      name: date_approved
-      label: Date Approved
-      hint: null
+      name: approval_date
+      label: Approval Date
+      hint: Optional - enter the date the plan was approved or rejected.
       type: date
       options: []
       required: false
     - id: 14
-      name: comments_approved
-      label: Comments Approved
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Pending
-      - Rejected
-      required: false
-    - id: 16
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: approver_comment
+      label: Approver Comments
+      hint: Optional - leave comments for the requester about the decision.
       type: text
-      options: []
-      required: false
-    - id: 18
-      name: created_by
-      label: Created By
-      hint: null
-      type: select_one
-      options:
-      - John Doe
-      - Jane Doe
-      - Jim Smith
-      required: false
-    - id: 19
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - John Doe
-      - Jane Doe
-      - Jim Smith
-      required: false
-    - id: 20
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: deleted_at
-      label: Deleted At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: comments_count
-      label: Comments Count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: comments_html
-      label: Comments HTML
-      hint: null
-      type: note
       options: []
       required: false

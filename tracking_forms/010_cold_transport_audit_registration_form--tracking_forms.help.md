@@ -1,7 +1,6 @@
-</thinking>
 # Cold Transport Audit Registration Form - Help Guide
 ## Purpose
-This form is designed to collect information related to cold transport audits conducted on vehicles. It helps track and monitor compliance with standards for maintaining the safety and integrity of perishable goods during transportation.
+The Cold Transport Audit Registration Form lets a quality or compliance auditor record the findings of an inspection of a refrigerated transport vehicle — from the vehicle, refrigeration unit, and temperature monitoring equipment through cargo handling, driver training, and the final audit result. Organizations that ship or contract the transport of temperature-sensitive goods use it to keep a structured record of each audit, including any temperature deviations and corrective actions, so compliance can be tracked over time.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
@@ -78,3 +77,10 @@ To complete this form, please follow these steps:
 * **Auditor Comments (36)**: Enter any additional comments from the auditor.
 * **Follow-Up Audit Required (37)**: Check if a follow-up audit is required.
 * **Follow-Up Date (38)**: Enter the date of the follow-up audit if required.
+
+## Before publishing
+
+- The Pass/Fail result on this form reflects your own inspection criteria. Do not present the form or its results as a regulatory certification or health authority approval (for example, FDA or USDA) — it is an internal compliance record.
+- The form records carrier, vehicle, and auditor contact details along with findings that can affect a business relationship. Decide who may view completed audits, how long they are kept, and share results with the carrier through your normal process.
+- Temperature deviations that involve pharmaceuticals, vaccines, or biological samples may have regulatory implications beyond this form. Consult the cold-chain guidelines that apply to those products before clearing a vehicle with a recorded deviation.
+- Use consistent audit criteria (your standard operating procedures or customer requirements) so results can be compared fairly across audits, and cross-check calibration status against the actual calibration certificate where possible.

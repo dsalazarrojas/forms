@@ -1,67 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: refund_tracker_form
+    title: Refund Tracker Form
     pages:
     - id: 1
-      name: account_number
-      label: Account Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: refund_date
       label: Refund Date
-      hint: null
+      hint: The date the refund was issued or processed.
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: The name of the customer receiving the refund.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: customer_email
       label: Customer Email
-      hint: null
+      hint: The email address where refund notifications should be sent.
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: account_number
+      label: Account Number
+      hint: The account or reference number tied to the refund, if applicable.
+      type: text
       options: []
       required: false
     - id: 5
-      name: refund_status
-      label: Refund Status
-      hint: null
-      type: select_one
-      options:
-      - Processing
-      - Complete
-      - Pending
-      required: false
-    - id: 6
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: order_number
+      label: Order or Invoice Number
+      hint: The order or invoice this refund applies to, if you have it.
+      type: text
       options: []
       required: false
+    - id: 6
+      name: refund_amount
+      label: Refund Amount
+      hint: The total amount refunded, for example 125.00.
+      type: number
+      options: []
+      required: true
     - id: 7
-      name: assigned_user
-      label: Assigned User
-      hint: null
+      name: payment_method
+      label: Payment Method
+      hint: How the refund was returned to the customer.
       type: select_one
       options:
-      - chatjimmy
-      - johndoe
-      - janesmith
+      - Original Payment Method
+      - Store Credit
+      - Check
+      - Bank Transfer
+      - Other
       required: false
     - id: 8
+      name: refund_status
+      label: Refund Status
+      hint: The current status of the refund.
+      type: select_one
+      options:
+      - Pending
+      - Processing
+      - Complete
+      - Failed
+      required: true
+    - id: 9
       name: assigned_user
       label: Assigned User
-      hint: null
+      hint: The team member responsible for handling this refund.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: submitted_by
+      label: Submitted By
+      hint: The name or initials of the person logging the refund.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: notes
+      label: Notes
+      hint: Any additional details about the refund.
       type: text
       options: []
       required: false

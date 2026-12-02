@@ -1,119 +1,134 @@
 inputSchema:
   type: object
   properties:
-    title: public_health_inspection_checklist
+    title: Public Health Inspection Checklist
     pages:
     - id: 1
-      name: facility_info
-      label: Facility Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: facility_name
-      label: facility name
-      hint: null
+      label: Facility Name
+      hint: Official name of the facility being inspected.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: facility_address
-      label: facility address
-      hint: null
+      label: Facility Address
+      hint: Street address where the inspection was conducted.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: facility_type
+      label: Facility Type
+      hint: Choose the category that best describes this facility.
+      type: select_one
+      options:
+      - Restaurant / Food Service
+      - School / Childcare
+      - Healthcare Facility
+      - Lodging / Hospitality
+      - Retail / Market
+      - Recreational Facility
+      - Other
+      required: true
     - id: 4
       name: inspection_date
       label: Inspection Date
-      hint: null
+      hint: Date the inspection was conducted.
       type: date
       options: []
       required: true
     - id: 5
       name: inspector_name
-      label: inspector name
-      hint: null
+      label: Inspector Name
+      hint: Full name of the authorized inspector.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: inspector_phone
-      label: inspector phone
-      hint: null
+      label: Inspector Phone
+      hint: Contact phone for follow-up questions from the facility.
       type: text
       options: []
       required: false
     - id: 7
-      name: facility_type
-      label: facility type
-      hint: null
+      name: inspection_area
+      label: Inspection Area
+      hint: Specific area or department inspected (e.g., Kitchen, Pool, Patient Wing).
       type: text
       options: []
       required: false
     - id: 8
-      name: inspection_area
-      label: inspection area
-      hint: null
+      name: facility_contact_name
+      label: Facility Contact Name
+      hint: On-site manager or operator present during inspection.
       type: text
       options: []
       required: false
     - id: 9
-      name: facility_contact
-      label: facility contact
-      hint: null
+      name: health_regulations_reviewed
+      label: Regulations Reviewed
+      hint: Select all regulation areas covered during this inspection.
+      type: select_multiple
+      options:
+      - Food and Beverage Safety
+      - Environmental Health
+      - Sanitation and Equipment
+      - Fire Protection
+      - Waste Management
+      - Hazardous Materials Handling
+      - Other
+      required: true
+    - id: 10
+      name: observed_deficiencies
+      label: Observed Deficiencies
+      hint: Overall finding on deficiencies during this inspection.
+      type: select_one
+      options:
+      - No Deficiencies Observed
+      - Minor Deficiencies Observed
+      - Major Deficiencies Observed
+      required: true
+    - id: 11
+      name: corrective_action_required
+      label: Corrective Action Required
+      hint: Is corrective action needed before re-inspection?
+      type: select_one
+      options:
+      - Yes - Immediate Action Required
+      - Yes - Action Required Within 30 Days
+      - No - No Action Required
+      required: true
+    - id: 12
+      name: deficiencies_details
+      label: Deficiencies Details
+      hint: Describe each deficiency, location, and applicable regulation reference.
       type: text
       options: []
       required: false
-    - id: 10
-      name: health_regulations
-      label: health regulations
-      hint: null
-      type: select_multiple
-      options:
-      - Food and Beverage
-      - Environmental
-      - Sanitation and Sanitation Equipment
-      - Fire Protection
-      - Waste Management
-      - Hazardous Materials
-      - Other
-      required: true
-    - id: 11
-      name: observed_deficiencies
-      label: observed deficiencies
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Observed
-      - Not Observed
-      required: true
-    - id: 12
-      name: corrective_action_needed
-      label: corrective action needed
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
     - id: 13
       name: facility_status
-      label: facility status
-      hint: null
+      label: Facility Status After Inspection
+      hint: Operational status determined at the end of the inspection.
       type: select_one
       options:
-      - Open
-      - Closed
+      - Open - Compliant
+      - Conditionally Open - Corrective Action Pending
+      - Closed - Re-inspection Required
       - Under Renovation
-      - Other
-      required: false
+      required: true
     - id: 14
+      name: reinspection_date
+      label: Re-Inspection Date
+      hint: Scheduled follow-up date, if applicable.
+      type: date
+      options: []
+      required: false
+    - id: 15
       name: additional_comments
-      label: additional comments
-      hint: null
+      label: Additional Comments
+      hint: Any other observations, recommendations, or notes.
       type: text
       options: []
       required: false

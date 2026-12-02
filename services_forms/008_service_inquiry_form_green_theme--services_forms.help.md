@@ -1,39 +1,35 @@
-# Service Inquiry Form Green Theme - Help Guide
+# Service Inquiry Form - Help Guide
+
 ## Purpose
-This form is designed to gather information from users to process a service inquiry request.
+
+This form lets prospective customers ask a service business for information, a quote, or a scheduling request. It is for anyone exploring services such as consultation, installation, maintenance, or repair who wants a callback or email reply. The business uses the details to route the inquiry to the right team and respond with next steps. One inquiry per submission.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in your **First Name** in the text field.
-2. Provide your **Last Name** in the text field.
-3. Enter your **Email** in the email field, following the standard email format (e.g., `username@example.com`).
-4. Write a brief description of your **Question** in the text field.
-5. Enter your **Contact Number** in the text field.
-6. Select the type of **Service** you are inquiring about from the dropdown menu.
-7. If you have any **Account Information**, please provide it in the text field (optional).
-8. If you have **Billing Information**, please provide it in the text field (optional).
-9. Select any additional **Options** that apply to your inquiry from the dropdown menu (optional).
-10. Enter the **Date** you would like to schedule the service in the date field.
-11. Choose the **Time** you would like to schedule the service in the time field.
-12. Add any additional **Note** regarding your inquiry in the text field (optional).
-13. If you have a **Phone Number**, please enter it in the text field (optional).
+
+1. Enter your first and last name and your email; add a phone number if you want a callback.
+2. Choose the service you are interested in and describe how we can help, including timing if relevant.
+3. Select your preferred contact method and, if you want to schedule, a preferred date and time.
+4. Confirm consent to be contacted and add any extra notes, then submit — you will receive a reply at the contact method you chose.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, `text`, required): Enter your first name.
-* **Last Name** (`last_name`, `text`, required): Enter your last name.
-* **Email** (`email`, `email`, required): Enter your email address.
-* **Question** (`question`, `text`, required): Describe the service you are inquiring about.
-* **Contact Number** (`contact_number`, `text`, required): Enter your contact number.
-* **Service Type** (`service_type`, `select_one`, required): Select the type of service you need.
-* **Account Info** (`account_info`, `text`, optional): Provide any relevant account information if applicable.
-* **Billing Info** (`billing_info`, `text`, optional): Provide any relevant billing information if applicable.
-* **Options** (`question`, `select_multiple`, optional): Select any additional options that apply to your inquiry.
-* **Date** (`date`, `date`, required): Select the date you would like to schedule the service.
-* **Time** (`time`, `time`, required): Select the time you would like to schedule the service.
-* **Note** (`note`, `note`, optional): Add any additional notes regarding your inquiry.
-* **Phone** (`phone`, `text`, optional): Enter your phone number.
+
+* **First Name** (`first_name`, text, required): Your given name for a personalized reply.
+* **Last Name** (`last_name`, text, required): Your family name.
+* **Email Address** (`email`, email, required): Where we will send our response.
+* **Phone Number** (`phone`, text, optional): For time-sensitive inquiries or if you prefer a call.
+* **Service You Are Interested In** (`service_type`, select_one, required): The category that best fits your need; choose General question if unsure.
+* **How Can We Help?** (`inquiry_details`, text, required): Brief description of your need and timeline.
+* **Preferred Contact Method** (`preferred_contact_method`, select_one, required): How you want us to reply.
+* **Preferred Date** (`preferred_date`, date, optional): Ideal schedule date if you are requesting a booking; leave blank for general questions.
+* **Preferred Time** (`preferred_time`, time, optional): Approximate time of day that works.
+* **I Consent to Be Contacted About This Inquiry** (`contact_consent`, select_one, required): Permission to use your details to respond to this request.
+* **Additional Notes** (`additional_notes`, text, optional): Anything else we should know before replying.
 
 ## Tips
-* Please make sure to fill out all required fields.
-* If you have any additional questions or concerns, please feel free to contact us.
-* We will respond to your inquiry as soon as possible.
+
+* Include your timeline and location if relevant — it helps us route your inquiry faster.
+* Check your email spam folder if you do not hear back within the stated response time.
+
+## Before Publishing
+
+Replace the placeholder service list with the services you actually offer and link each to a description or pricing page if you have one. State your realistic response time and hours of operation so inquiries have clear expectations, and explain that the preferred date and time are requests until confirmed. Handle contact details only to respond to the inquiry, do not add submitters to marketing lists without separate consent, and retain inquiries per your privacy policy. Do not collect payment details, account numbers, or other sensitive data in this inquiry form — collect those only through a secure, purpose-specific channel if needed.

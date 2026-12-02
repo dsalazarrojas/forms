@@ -1,69 +1,28 @@
-<thinking>
+# Online Quiz - Help Guide
 
-**Purpose**
------------
+## Purpose
+Use this form to set up a new online quiz by providing its title, category, description, time limit, and other settings. A teacher, trainer, or content creator uses it to register a quiz before sharing it with participants. It collects the quiz's details, the target audience and difficulty, and a contact email for quiz updates. Submit it once your quiz settings are final so it can be published.
 
-This form is designed to collect data for online quizzes. It is intended for users to create or modify online quizzes by inputting relevant information such as title, category, description, time, and other details.
+## How To Complete This Form
+1. Enter a title for the quiz and select its category.
+2. Add a short description and, if you use a timer, set the time limit.
+3. Choose the difficulty, language, and target audience.
+4. Enter a contact email for quiz updates, add any notes, and submit.
 
-**How To Complete This Form**
--------------------------
+## Field-by-Field Explanation
 
-Before filling out this form, please ensure that you have all the necessary information ready. The form is divided into several sections, each with its own set of fields. Follow the steps below to complete the form:
+* **Quiz Title** (`quiz_title`, text, required): Enter a short, clear title for your quiz.
+* **Category** (`category`, select_one, required): Select the category that best fits the quiz content.
+* **Description** (`description`, text, optional): Optional. Add one or two sentences telling participants what the quiz covers.
+* **Time Limit (Minutes)** (`time_limit_minutes`, number, optional): Optional. Enter how many minutes participants have to finish, for example 10.
+* **Difficulty Level** (`difficulty`, select_one, optional): Select how hard the questions are (Easy, Medium, or Hard).
+* **Quiz Language** (`language`, select_one, optional): Select the language the quiz questions are written in.
+* **Target Audience** (`target_audience`, select_one, optional): Select who the quiz is intended for.
+* **Contact Email** (`email`, email, required): Enter an email where you want to receive quiz updates or results.
+* **Notes** (`notes`, note, optional): Add any other instructions or comments about the quiz.
 
-1. **Online Quiz**: Enter a title for your online quiz in the first field.
-2. **Category**: Select the category for your quiz from the provided options.
-3. **Description**: Provide a brief description of your quiz (optional).
-4. **Time**: Enter the time limit for the quiz.
-5. **Time Required**: Enter the time required to complete the quiz.
-6. **Email**: Enter your email address to receive notifications and updates.
-7. **Submit**: Confirm whether you want to submit your quiz or not.
-8. **Notes**: Add any additional notes or comments about your quiz (optional).
-9. **Phone Number**: Enter a phone number (optional).
-10. **Phone Hint**: Enter any additional phone hints or comments (optional).
-11. **Email Hint**: Enter any additional email hints or comments (optional).
-12. **Category Hint**: Enter any additional hints about the category (optional).
-13. **Quiz Title Hint**: Enter any additional hints about the quiz title (optional).
-14. **Time Hint**: Enter any additional hints about the time (optional).
-15. **Time Required Hint**: Enter any additional hints about the time required (optional).
-16. **Email Subject**: Enter the subject of the email to be sent (optional).
-17. **Email Body**: Enter the body of the email to be sent (optional).
-18. **Subject**: Select whether the quiz is a subject or not.
-19. **Language**: Select the languages supported by the quiz.
-20. **Grade Level**: Select the grade level of the quiz.
-21. **Subject Hint**: Enter any additional hints about the subject (optional).
-22. **Language Hint**: Enter any additional hints about the language (optional).
-23. **Grade Level Hint**: Enter any additional hints about the grade level (optional).
-
-**Field-by-Field Explanation**
----------------------------
-
-* **Online Quiz**: (`title`, text, required) - Enter a title for your online quiz.
-* **Category** (`category`, select_one, required) - Select the category for your quiz from the provided options.
-* **Description** (`description`, text, optional) - Provide a brief description of your quiz.
-* **Time** (`time`, time, required) - Enter the time limit for the quiz.
-* **Time Required** (`time_required`, time, optional) - Enter the time required to complete the quiz.
-* **Email** (`email`, email, required) - Enter your email address to receive notifications and updates.
-* **Submit** (`submit`, select_one, required) - Confirm whether you want to submit your quiz or not.
-* **Notes** (`notes`, note, optional) - Add any additional notes or comments about your quiz.
-* **Phone Number** (`phone_number`, text, optional) - Enter a phone number (optional).
-* **Phone Hint** (`phone_hint`, text, optional) - Enter any additional phone hints or comments (optional).
-* **Email Hint** (`email_hint`, text, optional) - Enter any additional email hints or comments (optional).
-* **Category Hint** (`category_hint`, text, optional) - Enter any additional hints about the category (optional).
-* **Quiz Title Hint** (`quiz_title_hint`, text, optional) - Enter any additional hints about the quiz title (optional).
-* **Time Hint** (`time_hint`, text, optional) - Enter any additional hints about the time (optional).
-* **Time Required Hint** (`time_required_hint`, text, optional) - Enter any additional hints about the time required (optional).
-* **Email Subject** (`email_subject`, text, optional) - Enter the subject of the email to be sent (optional).
-* **Email Body** (`email_body`, text, optional) - Enter the body of the email to be sent (optional).
-* **Subject** (`subject`, select_multiple, optional) - Select whether the quiz is a subject or not.
-* **Language** (`language`, select_multiple, optional) - Select the languages supported by the quiz.
-* **Grade Level** (`grade_level`, select_multiple, optional) - Select the grade level of the quiz.
-* **Subject Hint** (`subject_hint`, text, optional) - Enter any additional hints about the subject (optional).
-* **Language Hint** (`language_hint`, text, optional) - Enter any additional hints about the language (optional).
-* **Grade Level Hint** (`grade_level_hint`, text, optional) - Enter any additional hints about the grade level (optional).
-
-**Tips**
------
-
-* Make sure to fill out all required fields.
-* Review the form carefully before submission.
-* Use the provided hints to help you fill out the form correctly.
+## Before publishing
+- Make sure your quiz questions and answer keys are accurate; an online quiz isn't an official assessment, so don't claim it certifies or accredits anyone.
+- If the quiz is for minors, review your organization's policy on collecting contact emails from minors before enabling the email field.
+- Decide whether participants' answers and scores will be shared publicly or kept private.
+- Check that the time limit and difficulty options match how the quiz is actually delivered.

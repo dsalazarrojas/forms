@@ -1,33 +1,30 @@
-# weekly_expense_calculation_form - Help Guide
+# Weekly Expense Calculation Form - Help Guide
+
 ## Purpose
-This form is used to calculate weekly expenses and income for a given period.
+This form helps individuals and small-business owners record income and itemized expenses for a single week. It is used by the person tracking their budget to log the week's totals by category, and by a bookkeeper or accountant who needs a consistent weekly snapshot. The form collects the reporting period, income, currency, and a breakdown of expenses with a final accuracy confirmation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the "Weekly Expenses" section with your weekly expenses.
-2. Fill out the "Total Income" section with your total income.
-3. Fill out the "Date Last Updated" section with the date you last updated the form.
-4. Fill out the "Expense 1", "Expense 2", "Expense 3", "Expense 4", and "Expense 5" fields with your individual expenses.
-5. Fill out the "Category" field with the category of your expenses.
-6. Fill out the "Currency" field with the currency of your expenses.
-7. Fill out the "Notes" field with any additional comments or explanations.
-8. Click the "Submit" button to calculate the total expenses and income.
+Pick the week you are reporting and enter the start and end dates, then enter total income and select the currency once for all amounts. Fill in each expense line that applies — leave unused categories at 0 or blank — and add a note for any unusual charges before confirming accuracy. Submit one form per week.
 
 ## Field-by-Field Explanation
+* **Full Name** (`full_name`, text, required): The person submitting the weekly record.
+* **Email Address** (`email_address`, email, required): Where the weekly summary will be sent.
+* **Week Start Date** (`week_start_date`, date, required): First day of the week you are reporting.
+* **Week End Date** (`week_end_date`, date, required): Last day of that same week.
+* **Total Income for the Week** (`total_income`, number, required): Gross income received during the week.
+* **Expense Category** (`category`, select_one, required): Whether this sheet is primarily Personal, Business, or Other.
+* **Currency** (`currency`, select_one, required): Currency for every amount on this form.
+* **Housing and Utilities** (`housing_expense`, number, optional): Rent, mortgage, or utility costs for the week.
+* **Food and Groceries** (`food_expense`, number, optional): Groceries and dining spend.
+* **Transportation** (`transport_expense`, number, optional): Fuel, transit fares, or vehicle costs.
+* **Healthcare** (`healthcare_expense`, number, optional): Medical, dental, pharmacy, or insurance spend.
+* **Other Expenses** (`other_expense`, number, optional): Any expenses not covered above.
+* **Notes on Expenses** (`expense_notes`, text, optional): Context for one-time or unusually high items.
+* **Calculation Acknowledgment** (`calculation_acknowledgment`, select_one, required): Confirm that the figures are accurate to your knowledge.
 
-* **Weekly Expenses** (`1`, `text`, required): Enter your weekly expenses here.
-* **Total Income** (`2`, `number`, required): Enter your total income here.
-* **Date Last Updated** (`4`, `date`, required): Enter the date you last updated the form.
-* **Expense 1** (`5`, `text`, required): Enter your first expense here.
-* **Expense 2** (`6`, `text`, required): Enter your second expense here.
-* **Expense 3** (`7`, `text`, required): Enter your third expense here.
-* **Expense 4** (`8`, `text`, required): Enter your fourth expense here.
-* **Expense 5** (`9`, `text`, required): Enter your fifth expense here.
-* **Category** (`15`, `select_one`, optional): Select the category of your expenses (Personal, Business, or Other).
-* **Currency** (`16`, `select_multiple`, optional): Select the currency of your expenses (USD, EUR, AUD, CAD, MXN, CNY, JPY, INR, BRL, KRW, HKD, CHF, MYR, TWD, SGD, AED, QAR, SAR, KWD).
-* **Notes** (`14`, `note`, optional): Enter any additional comments or explanations.
-* **Total Expenses Total** (`11`, `number`, calculated): This field will display the total expenses after calculating all the individual expenses.
-* **Total Income Total** (`12`, `number`, calculated): This field will display the total income after calculating all the individual incomes.
-* **Total Net** (`13`, `number`, calculated): This field will display the total net (total income minus total expenses).
-* **Submit** (`17`, `text`, required): Click this button to calculate the total expenses and income.
+## Tips
+* Use the same currency for every amount on the form; do not mix USD and EUR in one submission.
+* If a category had no spend this week, leave it blank — do not enter placeholder text.
+
+## Before Publishing
+This form records self-reported figures; it does not calculate totals, prepare taxes, or certify accounting compliance. Totals and net income should be calculated in your accounting system after export — do not rely on the form to do math. Decide whether submitters will file one form per week or amend a prior submission, and set a consistent week definition such as Monday to Sunday to keep reports comparable. If business expenses are reimbursable, link this form to your separate reimbursement process rather than treating submission as approval for payment.

@@ -1,195 +1,168 @@
 inputSchema:
   type: object
   properties:
-    title: seo_services_billing_form
+    title: SEO Services Billing Form
     pages:
     - id: 1
-      name: billing_details
-      label: Billing Details
-      hint: null
+      name: client_company
+      label: Client company
+      hint: The company being billed for the services.
       type: text
       options: []
       required: true
     - id: 2
-      name: service_selected
-      label: Services Selected
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: payment_preferences
-      label: Payment Preferences
-      hint: null
+      name: billing_address
+      label: Billing address
+      hint: The address that should appear on the invoice.
       type: text
       options: []
       required: false
+    - id: 3
+      name: contact_name
+      label: Contact name
+      hint: The accounts payable contact at the client.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
+      name: contact_email
+      label: Contact email
+      hint: Email address for sending the invoice and payment updates.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: payment_date
-      label: Payment Date
-      hint: null
-      type: date
+      name: contact_phone
+      label: Contact phone
+      hint: Optional phone number for billing questions.
+      type: text
       options: []
       required: false
     - id: 6
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: payment_term
-      label: Payment Term
-      hint: null
+      name: services_billed
+      label: Services billed
+      hint: Select all services covered by this invoice.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Keyword research
+      - On-page SEO
+      - Link building
+      - Content writing
+      - Technical SEO audit
+      - Local SEO
+      - Reporting
+      required: true
+    - id: 7
+      name: service_details
+      label: Service details
+      hint: Describe the scope, deliverables, or hours covered by this invoice.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: client_details
-      label: Client Details
-      hint: null
-      type: text
-      options: []
+      name: billing_cycle
+      label: Billing cycle
+      hint: How often these services are billed.
+      type: select_one
+      options:
+      - One-time
+      - Weekly
+      - Monthly
+      - Quarterly
       required: true
     - id: 9
-      name: billing_cycle
-      label: Billing Cycle
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 10
-      name: billing_frequency
-      label: Billing Frequency
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: invoice_number
+      label: Invoice number
+      hint: Your internal invoice reference, if you use one.
+      type: text
       options: []
       required: false
+    - id: 10
+      name: invoice_date
+      label: Invoice date
+      hint: The date the invoice is issued.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: due_date
+      label: Payment due date
+      hint: The date the client must pay by.
+      type: date
+      options: []
+      required: true
     - id: 12
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: amount_due
+      label: Amount due
+      hint: Total amount for this invoice, without the currency symbol.
+      type: number
       options: []
       required: true
     - id: 13
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
+      name: currency
+      label: Currency
+      hint: The currency the invoice is issued in.
+      type: select_one
+      options:
+      - USD
+      - EUR
+      - GBP
+      - CAD
+      - MXN
+      - Other
       required: false
     - id: 14
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_notes
-      label: Contact Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: billing_total
-      label: Billing Total
-      hint: null
+      name: tax_amount
+      label: Tax amount
+      hint: Taxes added to this invoice, if any.
       type: number
       options: []
       required: false
-    - id: 19
-      name: payment_status
-      label: Payment Status
-      hint: null
+    - id: 15
+      name: payment_method
+      label: Payment method
+      hint: How the client intends to pay.
       type: select_one
       options:
-      - option 1
-      - option 2
+      - Bank transfer
+      - Credit card
+      - PayPal
+      - Check
+      - Other
       required: false
-    - id: 20
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: select_multiple
+    - id: 16
+      name: payment_status
+      label: Payment status
+      hint: Current payment state of this invoice.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Unpaid
+      - Paid
+      - Partially paid
+      - Overdue
+      required: true
+    - id: 17
+      name: payment_terms
+      label: Payment terms
+      hint: The number of days the client has to pay.
+      type: select_one
+      options:
+      - Due on receipt
+      - Net 7
+      - Net 15
+      - Net 30
+      required: true
+    - id: 18
+      name: purchase_order
+      label: Purchase order or reference
+      hint: Client purchase order number or internal reference.
+      type: text
+      options: []
       required: false
-    - id: 21
+    - id: 19
       name: notes
       label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: service_details
-      label: Service Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: payment_terms_description
-      label: Payment Terms Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: payment_notes
-      label: Payment Notes
-      hint: null
+      hint: Anything else relevant to this invoice.
       type: note
       options: []
       required: false

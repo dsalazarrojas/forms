@@ -1,42 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: daily_gratitude_journal
+    title: Daily Gratitude Journal
     pages:
     - id: 1
-      name: gratitude_date
-      label: gratitude_date
-      hint: null
+      name: journal_date
+      label: Journal Date
+      hint: Select the date for this gratitude entry
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: gratitude_time
-      label: gratitude_time
-      hint: null
-      type: time
+      name: grateful_for_one
+      label: I am grateful for
+      hint: Describe one person, experience, or thing you are grateful for today
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: gratitude_expressions
-      label: what_i_am_grateful_for
-      hint: null
+      name: grateful_for_two
+      label: Another thing I am grateful for
+      hint: Describe a second gratitude, or leave blank if you prefer one
       type: text
       options: []
       required: false
     - id: 4
-      name: gratitude_feelings
-      label: how_i_feel_when_i_think_about_these_things
-      hint: null
-      type: note
+      name: grateful_for_three
+      label: One more gratitude
+      hint: Add a third gratitude, or leave blank
+      type: text
       options: []
       required: false
     - id: 5
-      name: gratitude_what_works
-      label: what_works
-      hint: null
+      name: why_it_matters
+      label: Why do these things matter to you?
+      hint: Write a few sentences about why these gratitudes are meaningful
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: how_i_feel
+      label: How do you feel when you think about these things?
+      hint: Describe your feelings in a few words or sentences
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: mood_rating
+      label: Overall mood today
+      hint: Select how you felt overall today
       type: select_one
       options:
-      - None
-      - Other
+      - Very positive
+      - Positive
+      - Neutral
+      - Low
+      - Very low
+      required: false
+    - id: 8
+      name: tomorrow_intention
+      label: Small intention for tomorrow
+      hint: Write one kind or mindful action you plan to take tomorrow
+      type: text
+      options: []
       required: false

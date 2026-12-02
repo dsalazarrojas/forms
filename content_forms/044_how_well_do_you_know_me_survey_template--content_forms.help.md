@@ -1,33 +1,51 @@
-# how_well_do_you_know_me_survey_template - Help Guide
+# How Well Do You Know Me Quiz - Help Guide
 
 ## Purpose
-This form template is designed to assess how well someone knows you. It consists of a series of questions and prompts that will help you gauge the depth of your relationship with someone. The form is meant to be completed by someone who has had interactions with you, and their answers will provide insight into your personality, habits, and interests.
+
+This is a lighthearted friend quiz: the host sends it to friends and family,
+who answer questions about the host to see how well they really know them.
+Friends fill it out on their own, guessing at favorites, memories, habits, and
+shared history. The answers are collected so the host can compare them against
+the truth — there is no automatic scoring. It suits birthdays, farewells,
+long-distance friendships, or any occasion that calls for friendly
+competition.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
 
-1. Answer each question based on your knowledge of the person.
-2. Fill in your answers in the corresponding text fields.
-3. Make sure to be honest and provide as much detail as possible.
-4. If you're unsure about any question, try to recall specific events or memories related to your interactions with the person.
+To complete this form, follow the steps below:
+
+1. Read the "How This Quiz Works" note, then enter your name so the host knows whose answers these are.
+2. Work through the questions about the host — how you met, how long you've known each other, and your guesses at their favorites.
+3. Answer the memory questions with specific moments rather than general praise; specifics are what make the quiz fun to read.
+4. Skip anything you genuinely don't know instead of leaving it blank by accident — skipping counts as an honest "no idea."
+5. Add your email or phone number only if you want your results back.
+6. Submit and wait for the host to reveal the score.
 
 ## Field-by-Field Explanation
 
-* **How well do you know me?** (`get_to_know_me`, `text`, required: false): This question is meant to be a starting point for the form. Answer in a few sentences, describing your level of familiarity with the person.
-* **Best friend's name** (`best_friend_name`, `text`, required: false): If the person is a close friend, type their name in this field.
-* **How many years have you known them?** (`how_many_years`, `number`, required: false): Estimate the number of years you've known the person.
-* **What is your favorite hobby?** (`what_is_your_favorite_hobby`, `select_one`, required: false): Choose one of the options that best describes your favorite hobby.
-* **What do you think is my favorite food?** (`what_do_you_think_is_my_favourite_food`, `select_multiple`, required: true): Select all the options that you think might be the person's favorite food.
-* **How much money did you spend on this quiz?** (`how_much_money`, `number`, required: false): This question is for our internal records, so feel free to answer any amount you like.
-* **Date of last encounter** (`date_of_last_encounter`, `date`, required: false): Try to recall the date of your last interaction with the person.
-* **Time of last encounter** (`time_of_last_encounter`, `time`, required: false): Try to recall the time of your last interaction with the person.
-* **Note to the host** (`note_to_the_host`, `note`, required: false): Write any additional comments or notes for the host.
-* **What's your email?** (`email`, `email`, required: false): Type your email address if you'd like to be in touch with the person.
-* **What's your phone number?** (`what_is_your_phone`, `text`, required: false): Enter your phone number if you'd like to be in touch with the person.
-* **How much money did you spend on this quiz?** (`how_much_money_spent_on_quiz`, `number`, required: false): This is another question for our internal records, so feel free to answer any amount you like.
-* **What do you know about me?** (`what_do_you_know_about_me`, `text`, required: false): Describe any interesting facts or characteristics that you're aware of about the person.
-* **Favorite memory?** (`favorite_memory`, `text`, required: false): Share a specific memory that you cherish about your interactions with the person.
-* **Favorite place?** (`favorite_place`, `text`, required: false): Type the name of the place that holds special meaning to your relationship with the person.
-* **Best time spent together?** (`best_time_spent_together`, `text`, required: false): Describe the best time you've spent with the person.
-* **What was your first impression of me?** (`what_was_your_first_impression`, `text`, required: false): Share your initial impression of the person.
-* **Most interesting habit?** (`most_interesting_habit`, `text`, required: false): Describe any unique habit or characteristic of the person that you find interesting.
+* **How This Quiz Works** (note): A reminder that every question is about the person who sent you the quiz, and that honest guesses beat safe ones.
+* **Your Name** (text, required): Identifies whose quiz answers these are.
+* **How Did We Meet?** (text, optional): Your account of where or how you first met — the host will check it against reality.
+* **How Many Years Have We Known Each Other?** (number, optional): Your best estimate in whole years.
+* **On A Scale Of 1 To 10, How Well Do You Know Me?** (number, optional): Your own confidence rating, from 1 (barely met) to 10 (could write my biography).
+* **Which Hobby Do You Think Is My Favorite?** (select one, optional): Your guess at the hobby that tops the host's list.
+* **Which Of These Would I Order Anywhere?** (select multiple, optional): Every dish you believe the host loves. Multiple picks allowed.
+* **Guess How Many Siblings I Have** (number, optional): A plain-number guess, without peeking.
+* **What Time Do You Think I Wake Up?** (time, optional): Your guess at the host's usual morning alarm.
+* **When Did We Last See Each Other?** (date, optional): The date of your most recent hangout, as far as you remember.
+* **What Is Your Favorite Memory Of Us?** (text, optional): One specific moment that sums up the friendship.
+* **Which Place Means The Most To Us?** (text, optional): A city, spot, or hangout tied to your best times together.
+* **Describe The Best Day We've Spent Together** (text, optional): What you did and why it stuck with you.
+* **What Was Your First Impression Of Me?** (text, optional): The honest version of what you thought when you first met.
+* **What's My Most Interesting Habit?** (text, optional): The quirk you'd use to describe the host to a stranger.
+* **What Do You Know About Me That Most People Don't?** (text, optional): A fact or story that proves you really know them.
+* **Your Email** (email, optional): Only if you want your results sent back to you.
+* **Your Phone Number** (text, optional): Only needed if the host promised to call you with your score.
+
+## Before publishing
+
+* Before sending the quiz out, replace the example answer options (hobbies, foods) with ones that actually match your life — scoring is impossible if the real answer isn't on the list.
+* There is no automatic scoring. Decide in advance how you'll grade the open-text answers and whether there's a prize for the winner, then say so in your invite message.
+* Responses contain personal memories and, optionally, contact details. Don't share or repost anyone's answers without their permission.
+* If you have no plans to phone anyone, remove the phone field before sending — collect only what you'll use.
+* The form has no built-in close date, so include a deadline in your invitation message if you want responses in before an event.

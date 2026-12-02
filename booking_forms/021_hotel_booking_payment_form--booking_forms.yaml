@@ -1,78 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: hotel_booking_payment_form
+    title: Hotel Booking and Payment Form
     pages:
     - id: 1
-      name: guest_details
-      label: Guest Details
-      hint: null
+      name: guest_name
+      label: Guest Full Name
+      hint: Enter the full name for the reservation exactly as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date_in
-      label: Date In
-      hint: null
+      name: check_in_date
+      label: Check-In Date
+      hint: Select your arrival date. Check-in is from 3:00 PM.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: date_out
-      label: Date Out
-      hint: null
+      name: check_out_date
+      label: Check-Out Date
+      hint: Select your departure date. Check-out is by 11:00 AM.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: room_type
       label: Room Type
-      hint: null
+      hint: Choose the room category you would like to book.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Standard Room
+      - Deluxe Room
+      - Suite
+      - Family Room
       required: true
     - id: 5
-      name: room_number
-      label: Room Number
-      hint: null
+      name: number_of_rooms
+      label: Number of Rooms
+      hint: How many rooms do you need? Enter 1 to 5.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: total_guests
       label: Total Guests
-      hint: null
+      hint: Enter the total number of guests including children.
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: Name of the person we should contact about this booking if different from the guest.
       type: text
       options: []
       required: false
     - id: 8
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: We will send confirmation and payment receipt to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
       name: contact_phone
       label: Contact Phone
-      hint: null
-      type: text
+      hint: Mobile number for check-in updates and booking questions.
+      type: phone
       options: []
-      required: false
+      required: true
     - id: 10
       name: special_requests
       label: Special Requests
-      hint: null
+      hint: List any accessibility needs, bedding preferences, or other requests.
       type: text
       options: []
       required: false

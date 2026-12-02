@@ -1,44 +1,54 @@
 # Birthday Event Registration Form - Help Guide
-
 ## Purpose
-This form is designed to collect information for a birthday event registration process. It is intended for parents or guardians of children celebrating their birthday at the event.
+This form registers a child and their guests for a birthday event celebration. It is filled out by a parent or guardian, who provides the event details, the birthday child's information, their own contact details, the guest party size, preferences and dietary needs, and agrees to the payment, photo, and activity-risk terms. The organizer uses the collected details to plan food, activities, and seating, and to confirm payment before the event.
 
 ## How To Complete This Form
-
-1. Please fill out the form with accurate information for the child's birthday event.
-2. Ensure that you provide all required information for the child, parents or guardians, and event details.
-3. Review the form carefully to ensure that all fields are filled out correctly.
+1. Enter the event name, date, start time, and location.
+2. Give the birthday child's name, the age they're turning, and their birth date, plus any special needs or allergies.
+3. Enter your contact details as parent or guardian.
+4. Tell us how many guests are in your party.
+5. Choose activities, dietary needs, and make any special requests.
+6. Select the birthday child's shirt size if party shirts are offered.
+7. Review the payment information and confirm how you'll pay.
+8. Grant or withhold photo permission, acknowledge the activity risks, and confirm your registration.
 
 ## Field-by-Field Explanation
 
-* **Event Name** (`event_name`): Enter the name of the event, which is the birthday party for the child.
-* **Event Date** (`event_date`): Enter the date of the event in the format `YYYY-MM-DD`.
-* **Event Start Time** (`event_time`): Enter the start time of the event in the format `HH:MM:SS AM/PM`.
-* **Event Location** (`event_location`): Enter the location of the event, including street address.
-* **Birthday Child's Name** (`birthday_child_name`): Enter the name of the child having the birthday.
-* **Age Turning** (`birthday_child_age`): Enter the child's age at the time of the birthday.
-* **Birth Date** (`birthday_child_dob`): Enter the child's full birth date in the format `YYYY-MM-DD`.
-* **Special Needs or Allergies** (`special_needs_or_allergies`): If the child has any special needs or allergies, please describe them here.
-* **Parent or Guardian Name** (`parent_name`): Enter your full name as the parent or guardian.
-* **Contact Email** (`parent_email`): Enter your email address for contact purposes.
-* **Contact Phone** (`parent_phone`): Enter your phone number for contact purposes.
-* **Home Address** (`parent_address`): Enter your home address, including street address.
-* **City** (`parent_city`): Enter the city of your residence.
-* **State or Province** (`parent_state`): Enter the state or province of your residence.
-* **Postal Code** (`parent_zip`): Enter your postal code.
-* **Total Number of Guests** (`number_of_guests`): Enter the total number of guests attending the event.
-* **Names of Other Guests** (`guest_names`): List the names of other guests attending the event.
-* **Number of Children in Party** (`children_count`): Enter the total number of children attending the event.
-* **Number of Adults in Party** (`adults_count`): Enter the total number of adults attending the event.
-* **Interest in Activities** (`party_activities`): Select the activities that interest you or your child.
-* **Dietary Restrictions or Food Allergies** (`dietary_restrictions`): Select the dietary restrictions or allergies you or your child has.
-* **Dietary Details** (`dietary_details`): Describe any specific dietary requirements.
-* **Special Requests** (`special_requests`): Make any other special requests or needs known.
-* **Birthday Child Shirt Size** (`shirt_size`): Select the birthday child's shirt size for party favors or t-shirts.
-* **Registration Fee per Person** (`registration_fee`): Enter the registration fee per person.
-* **Total Registration Fee** (`total_guests_fee`): Enter the total registration fee for all guests.
-* **Payment Method** (`payment_method`): Select the payment method for the event registration.
-* **I understand payment is due by the deadline** (`payment_confirmation`): Confirm your understanding of payment requirements.
-* **Permission for Event Photos** (`photo_consent`): Grant permission for event photos to be taken.
-* **I Acknowledge Liability and Activity Risks** (`waiver_acknowledgment`): Confirm that you acknowledge liability and activity risks.
-* **I Confirm Registration** (`registration_confirmation`): Confirm your registration for the event.
+* **Event Name** (text, required): The name of the birthday event you're registering for.
+* **Event Date** (date, required): The date of the event.
+* **Event Start Time** (time, required): When the event starts.
+* **Event Location** (text, required): Where the event is held, including the street address.
+* **Birthday Child's Name** (text, required): The name of the child whose birthday it is.
+* **Age Turning** (number, required): How old the child turns at this event.
+* **Birth Date** (date, required): The child's full birth date.
+* **Special Needs or Allergies** (text, optional): Any medical, dietary, or accessibility needs the organizers should plan for.
+* **Parent or Guardian Name** (text, required): Your full name.
+* **Email Address** (email, required): The best email for event updates and confirmation.
+* **Phone Number** (text, required): A phone number for the day of the event.
+* **Home Address** (text, required): Your street address.
+* **City** (text, required): Your city.
+* **State or Province** (text, required): Your state or province.
+* **ZIP or Postal Code** (text, required): Your postal code.
+* **Total Number of Guests** (number, required): How many people are in your party, including the birthday child.
+* **Names of Other Guests** (text, optional): Names of the other attendees, if useful for badges or seating.
+* **Number of Children in Party** (number, optional): How many of the guests are children.
+* **Number of Adults in Party** (number, optional): How many of the guests are adults.
+* **Interest in Activities** (select_multiple, optional): Games and Competitions, Crafts, Dance Party, Sports Activities, Scavenger Hunt, Food and Cake, Photo Booth, or Entertainment.
+* **Dietary Restrictions or Food Allergies** (select_multiple, optional): Vegetarian, Vegan, Gluten-Free, Nut-Free, Dairy-Free, Other Allergy, or None.
+* **Dietary Details** (text, optional): Describe any specific dietary requirements.
+* **Special Requests** (text, optional): Any other requests or needs.
+* **Birthday Child Shirt Size** (select_one, optional): XS (2-3), S (4-5), M (6-7), L (8-10), XL (12-14), or 2XL.
+* **Registration Fee per Person** (number, optional): The cost per attendee, if applicable.
+* **Total Registration Fee** (number, optional): The total cost for your party.
+* **Payment Method** (select_one, required): Credit Card, Debit Card, Check, Cash at Event, Bank Transfer, or PayPal.
+* **I understand payment is due by the deadline** (select_one, required): Confirm you understand when payment is due: I Understand or I Do Not Understand.
+* **Permission for Event Photos** (select_one, required): Yes, Permission Granted; No, Do Not Take Photos; or Photos Okay, No Social Media.
+* **I acknowledge liability and activity risks** (select_one, required): Acknowledge the risks of the activities at the event: I Acknowledge or I Do Not Acknowledge.
+* **I confirm this registration** (select_one, required): I Confirm Registration or Cancel Registration.
+
+## Before publishing
+
+- **Parental consent and liability:** this form is completed by a parent or guardian and records acknowledgment of activity risks, but it is not a substitute for a signed waiver. Confirm with the venue and your event insurance that the activity-risk acknowledgment is sufficient, and keep a signed waiver process separate if the venue requires one.
+- **Children's data protection:** the form collects a child's name, birth date, and allergy information. Under rules like GDPR (and similar local laws), information about children requires special care — limit who can access it, explain in your privacy notice why it's collected, and delete it shortly after the event rather than keeping it indefinitely.
+- **Photo consent:** the photo permission field offers a clear opt-out. Make sure the "Photos Okay, No Social Media" option is actually honored by whoever publishes event photos, and don't publish identifiable child photos without the permission captured here.
+- **Fee accuracy:** the registration fee and total fee fields are entered manually by the parent. If pricing depends on party size, verify the total matches the per-person rate times the guest count, or add a confirmation step, to avoid billing disputes before the event.

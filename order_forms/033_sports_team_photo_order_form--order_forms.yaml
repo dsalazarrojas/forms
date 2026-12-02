@@ -4,75 +4,73 @@ inputSchema:
     title: Sports Team Photo Order Form
     pages:
     - id: 1
-      name: user_input
-      label: Team Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: team_name
       label: Team Name
-      hint: null
+      hint: Enter the full name of the team as it should appear on the order, such as Riverton Eagles.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: sport
+      label: Sport
+      hint: Which sport does the team play, such as soccer, baseball, or basketball?
       type: text
       options: []
       required: false
     - id: 3
-      name: sport
-      label: Sport
-      hint: null
+      name: contact_name
+      label: Parent or Coach Contact Name
+      hint: Who should we contact about this order? Enter the name of the parent or coach placing it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
+      name: contact_email
+      label: Best Contact Email or Phone Number
+      hint: Provide the email address or phone number where we can reach you with order updates.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: team_photo_size
       label: Team Photo Size
-      hint: null
+      hint: Choose the print size for the group team photo.
       type: select_one
       options:
       - Small
       - Medium
       - Large
       required: false
-    - id: 5
+    - id: 6
       name: quantity
-      label: Quantity
-      hint: null
+      label: Number of Team Photos
+      hint: How many copies of the team photo would you like to order?
       type: number
       options: []
       required: false
-    - id: 6
+    - id: 7
       name: order_type
       label: Order Type
-      hint: null
+      hint: Choose whether you are ordering just the team photo or a package that includes individual player photos.
       type: select_one
       options:
       - Single Photo
       - Multiple Photos
       required: false
-    - id: 7
+    - id: 8
       name: photo_type
-      label: Photo Type
-      hint: null
+      label: Photo Orientation
+      hint: Select the orientation you prefer for the individual player photos.
       type: select_multiple
       options:
       - Portrait
       - Landscape
       - Square
       required: false
-    - id: 8
-      name: color_type
-      label: Color Type
-      hint: null
-      type: select_multiple
-      options:
-      - Color
-      - Black and White
-      required: false
     - id: 9
       name: photo_size
-      label: Photo Size
-      hint: null
+      label: Individual Photo Size
+      hint: Select the sizes for the individual player photos you would like to order; you can choose more than one.
       type: select_multiple
       options:
       - Small
@@ -80,18 +78,27 @@ inputSchema:
       - Large
       required: false
     - id: 10
+      name: quantity_per_photo
+      label: Copies per Individual Photo
+      hint: How many copies of each individual player photo do you want?
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: color_type
+      label: Color Type
+      hint: Choose color, black and white, or both for your prints.
+      type: select_multiple
+      options:
+      - Color
+      - Black and White
+      required: false
+    - id: 12
       name: paper_type
       label: Paper Type
-      hint: null
+      hint: Pick the finish for your prints; glossy is shiny and matte has no glare.
       type: select_multiple
       options:
       - Glossy
       - Matte
-      required: false
-    - id: 11
-      name: quantity_per_photo
-      label: Quantity per Photo
-      hint: null
-      type: number
-      options: []
       required: false

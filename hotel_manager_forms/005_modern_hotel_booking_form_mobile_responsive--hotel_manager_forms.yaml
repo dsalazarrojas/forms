@@ -1,194 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: modern hotel booking form mobile responsive
+    title: Hotel Room Booking Request Form
     pages:
     - id: 1
-      name: customer_info
-      label: customer info
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter the first name of the guest making the booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: booking_info
-      label: booking info
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter the last name of the guest making the booking.
       type: text
       options: []
       required: true
     - id: 3
-      name: pickup_options
-      label: pickup options
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: arrival_departure
-      label: arrival departure
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Booking confirmation and details will be sent to this address.
+      type: email
       options: []
       required: true
+    - id: 4
+      name: phone
+      label: Phone
+      hint: Optional. A number where the hotel can reach you about your booking.
+      type: text
+      options: []
+      required: false
     - id: 5
-      name: special_requests
-      label: special requests
-      hint: null
-      type: text
+      name: check_in_date
+      label: Check-In Date
+      hint: Select the date you plan to arrive.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_info
-      label: contact info
-      hint: null
-      type: text
+      name: check_out_date
+      label: Check-Out Date
+      hint: Select the date you plan to depart.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: confirm_book
-      label: confirm booking
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: number_of_guests
+      label: Number of Guests
+      hint: Enter the total number of guests, including yourself. Use numbers only.
+      type: number
+      options: []
       required: true
     - id: 8
-      name: payment_info
-      label: payment info
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: confirm_book2
-      label: confirm book 2
-      hint: null
+      name: room_type
+      label: Room Type
+      hint: Select the type of room you would like to book.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Standard Room
+      - Deluxe Room
+      - Suite
+      - Family Room
+      - Executive Room
       required: true
+    - id: 9
+      name: number_of_rooms
+      label: Number of Rooms
+      hint: Optional. Enter how many rooms you need. Use numbers only.
+      type: number
+      options: []
+      required: false
     - id: 10
-      name: review_section
-      label: review section
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Optional. Tell us about any special requests, such as bedding, accessibility, or early check-in.
       type: text
       options: []
       required: false
     - id: 11
-      name: customer_feedback
-      label: customer feedback
-      hint: null
-      type: text
-      options: []
+      name: arrival_pickup
+      label: Airport Pickup Needed
+      hint: Optional. Let us know if you need airport pickup so we can check availability.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 12
-      name: survey_section
-      label: survey section
-      hint: null
-      type: text
-      options: []
+      name: preferred_payment
+      label: Preferred Payment Method
+      hint: Optional. Let us know how you would prefer to pay. Card details are not collected in this form.
+      type: select_one
+      options:
+      - Card on Arrival
+      - Bank Transfer
+      - Pay at the Hotel
       required: false
     - id: 13
-      name: survey_field_1
-      label: survey field 1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: survey_field_2
-      label: survey field 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: survey_field_3
-      label: survey field 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: survey_field_4
-      label: survey field 4
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: survey_field_5
-      label: survey field 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: survey_field_6
-      label: survey field 6
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: survey_field_7
-      label: survey field 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: survey_field_8
-      label: survey field 8
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: survey_field_9
-      label: survey field 9
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: survey_field_10
-      label: survey field 10
-      hint: null
+      name: booking_consent
+      label: Booking Request Consent
+      hint: Confirm you understand that this form is a booking request and that the hotel will confirm room availability before the booking is final.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: survey_field_11
-      label: survey field 11
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: survey_field_12
-      label: survey field 12
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
+      - Yes, I Understand
+      - No, I Do Not Understand
       required: true
+    - id: 14
+      name: marketing_opt_in
+      label: Receive Offers and Updates
+      hint: Optional. Select "Yes" only if you would like to receive promotional offers and news by email.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false

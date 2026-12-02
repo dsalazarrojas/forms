@@ -1,6 +1,6 @@
-# COVID 19 Vaccination Center Front Desk Daily Report - Help Guide
+# COVID-19 Vaccination Center Front Desk Daily Report - Help Guide
 ## Purpose
-This form is designed to gather essential data from front desk staff at COVID-19 vaccination centers to report key metrics and incidents that occur during their shift. The form helps centers track their daily performance, identify areas of improvement, and ensure efficient vaccine distribution. It also helps front desk staff report any issues, incidents, or concerns that need attention.
+This form is completed at the end of each shift by front desk staff at a COVID-19 vaccination center to summarize the day's operations. It records the report date, center details, and shift information, then captures daily metrics such as appointments scheduled and completed, walk-ins, patients registered, doses administered by type (first, second, and booster), no-shows, cancellations, and reschedules. It also captures vaccine inventory, staffing, equipment issues, patient complaints and compliments, adverse-event counts, and any special incidents, so the center can track capacity, surface problems early, and plan the next day.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -52,3 +52,10 @@ To complete this form, follow these steps:
 - **Additional Notes**: (`additional_notes`, text, optional): Enter any additional comments or information you'd like to share with the team.
 - **Supervisor Name**: (`supervisor_name`, text, optional): If you have a supervisor or manager, enter their name.
 - **Signature Date**: (`staff_signature_date`, date, required): Enter the date you signed the form.
+
+## Before Publishing
+* **Internal operational log, not a medical record**: This report tracks center operations and counts; it is not a medical record for individual patients and should not be presented as one. Keep it separate from patient clinical files unless your health system requires otherwise.
+* **Adverse-event reporting**: The "Number of Adverse Events Reported" field is a count. Adverse events themselves must be reported through the official channel your jurisdiction requires (for example VAERS in the United States) with the patient's identifying details and clinical context. Do not imply that submitting this daily report fulfills those reporting obligations.
+* **Data accuracy and reconciliation**: Figures such as doses administered, first/second/booster doses, and no-shows should be consistent with each other and with the center's appointment system. Consider adding validation or a supervisor review step so the numbers reconcile before they are used for planning or public reporting.
+* **Patient and staff privacy**: The report identifies the front desk staff member but should not contain patient names or protected health information. Remind staff to describe incidents and complaints without including patient identifiers.
+* **Currency of vaccine options**: The vaccine-type list and inventory-status wording should be updated whenever vaccine brands or formulations change, so the daily report reflects what the center actually administers.

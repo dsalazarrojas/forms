@@ -1,200 +1,102 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: event_partner_onboarding_session_rsvp_form
+    title: Event Partner Onboarding Session RSVP
     pages:
     - id: 1
-      name: event_partner_info
-      label: Event Partner Info
-      hint: null
+      name: partner_name
+      label: Partner Name
+      hint: Enter the name of the partner attending the onboarding session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: session_details
-      label: Session Details
-      hint: null
+      name: partner_organization
+      label: Organization
+      hint: Enter the organization or company you represent.
       type: text
       options: []
       required: false
     - id: 3
-      name: event_details
-      label: Event Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter your email address for session confirmation and materials.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: rsvp_details
-      label: RSVP Details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number if you need to be reached the day of the session.
       type: text
       options: []
       required: false
     - id: 5
-      name: contact_preferences
-      label: Contact Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: attendance_status
+      label: Will You Attend?
+      hint: Select whether you will attend the onboarding session.
+      type: select_one
+      options:
+      - Yes, I will attend
+      - No, I cannot attend
+      required: true
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: number_of_guests
+      label: Number of Guests
+      hint: Enter how many people from your team will attend, including yourself.
+      type: number
       options: []
       required: false
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: event_date
-      label: Event Date
-      hint: null
+      name: session_date
+      label: Preferred Session Date
+      hint: Select the session date you plan to attend.
       type: date
+      options: []
+      required: true
+    - id: 8
+      name: session_time
+      label: Preferred Session Time
+      hint: Enter the time you plan to attend.
+      type: time
       options: []
       required: false
     - id: 9
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Note any dietary requirements or food allergies.
+      type: text
       options: []
       required: false
     - id: 10
-      name: rsvp_date
-      label: RSVP Date
-      hint: null
-      type: date
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Describe any accessibility or accommodation needs for the session.
+      type: text
       options: []
       required: false
     - id: 11
-      name: rsvp_time
-      label: RSVP Time
-      hint: null
-      type: time
+      name: topics_of_interest
+      label: Topics of Interest
+      hint: List any onboarding topics you would like the session to cover.
+      type: text
       options: []
       required: false
     - id: 12
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: partner_name
-      label: Partner Name
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any questions or comments for the onboarding team.
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: partner_address
-      label: Partner Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: event_description
-      label: Event Description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: event_location
-      label: Event Location
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: event_status
-      label: Event Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Not Active
-      - Pending
-      required: false
-    - id: 18
-      name: partner_status
-      label: Partner Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Not Active
-      - Pending
-      required: false
-    - id: 19
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_one
-      options:
-      - Public
-      - Private
-      - Internal
-      required: false
-    - id: 20
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_multiple
-      options:
-      - Public
-      - Private
-      - Internal
-      required: false
-    - id: 21
-      name: event_category
-      label: Event Category
-      hint: null
-      type: select_multiple
-      options:
-      - Event
-      - Event Category
-      - Category
-      required: false
-    - id: 22
-      name: event_subcategory
-      label: Event Subcategory
-      hint: null
-      type: select_multiple
-      options:
-      - Event Subcategory
-      - Subcategory
-      - Category
-      required: false
-    - id: 23
-      name: event_tags
-      label: Event Tags
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: event_organizer
-      label: Event Organizer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: event_organizer_email
-      label: Event Organizer Email
-      hint: null
-      type: email
       options: []
       required: false

@@ -4,289 +4,111 @@ inputSchema:
     title: Cargo Van Reservation Form
     pages:
     - id: 1
-      name: reservation_header
-      label: Cargo Van Reservation Request
-      hint: Complete all fields to reserve a cargo van
-      type: note
+      name: requester_name
+      label: Requester name
+      hint: Enter the person responsible for this reservation.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reservation_number
-      label: Reservation Number
-      hint: Confirmation number if modifying
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: reservation_date
-      label: Reservation Date
-      hint: Date of booking
-      type: date
-      options: []
-      required: true
-    - id: 4
-      name: customer_info
-      label: Customer Information
-      hint: Primary renter details
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: customer_name
-      label: Full Name
-      hint: Legal name of renter
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: customer_email
-      label: Email Address
-      hint: For reservation confirmation
+      name: email
+      label: Email address
+      hint: Confirmation and pickup instructions will be sent here.
       type: email
       options: []
       required: true
-    - id: 7
-      name: customer_phone
-      label: Phone Number
-      hint: Primary contact number
+    - id: 3
+      name: phone
+      label: Phone number
+      hint: Enter a number reachable during the reservation.
       type: text
       options: []
       required: true
+    - id: 4
+      name: pickup_date
+      label: Pickup date
+      hint: Choose the requested pickup date.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: pickup_time
+      label: Pickup time
+      hint: Enter the requested local pickup time.
+      type: time
+      options: []
+      required: true
+    - id: 6
+      name: return_date
+      label: Return date
+      hint: Choose the expected return date.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: return_time
+      label: Return time
+      hint: Enter the expected local return time.
+      type: time
+      options: []
+      required: true
     - id: 8
-      name: customer_address
-      label: Street Address
-      hint: Complete address
+      name: trip_purpose
+      label: Trip purpose
+      hint: Briefly explain the route or work the van will support.
       type: text
       options: []
       required: true
     - id: 9
-      name: customer_city
-      label: City
-      hint: City name
-      type: text
-      options: []
+      name: cargo_category
+      label: Cargo category
+      hint: Choose the closest category; list restrictions below.
+      type: select_one
+      options:
+      - Boxes or supplies
+      - Equipment
+      - Furniture
+      - Event materials
+      - Other
       required: true
     - id: 10
-      name: customer_state
-      label: State or Province
-      hint: State or province
-      type: text
+      name: estimated_weight
+      label: Estimated cargo weight
+      hint: Enter an approximate weight in the unit your fleet uses.
+      type: decimal
       options: []
-      required: true
+      required: false
     - id: 11
-      name: customer_zip
-      label: ZIP or Postal Code
-      hint: Postal code
-      type: text
-      options: []
+      name: loading_assistance
+      label: Loading assistance
+      hint: Tell the fleet team whether special handling is required.
+      type: select_one
+      options:
+      - Not needed
+      - Cart or dolly
+      - Lift assistance
+      - Not sure
       required: true
     - id: 12
-      name: date_of_birth
-      label: Date of Birth
-      hint: Must meet minimum age requirement
-      type: date
+      name: driver_name
+      label: Driver name
+      hint: Enter the person expected to drive the vehicle.
+      type: text
       options: []
       required: true
     - id: 13
-      name: driver_license
-      label: Driver License Information
-      hint: Valid license required
-      type: note
-      options: []
-      required: false
+      name: license_confirmation
+      label: Driver eligibility
+      hint: Confirm the driver will meet the published license and authorization requirements.
+      type: select_one
+      options:
+      - Confirmed
+      - Needs verification
+      required: true
     - id: 14
-      name: license_number
-      label: Driver License Number
-      hint: License number
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: license_state
-      label: License State or Province
-      hint: Issuing state
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: license_expiry
-      label: License Expiration Date
-      hint: Must be current
-      type: date
-      options: []
-      required: true
-    - id: 17
-      name: rental_details
-      label: Rental Details
-      hint: Reservation specifics
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: pickup_location
-      label: Pickup Location
-      hint: Where to collect van
-      type: select_one
-      options:
-      - Main branch
-      - Airport location
-      - Downtown branch
-      - North side branch
-      - South side branch
-      - Other location
-      required: true
-    - id: 19
-      name: pickup_date
-      label: Pickup Date
-      hint: When to collect van
-      type: date
-      options: []
-      required: true
-    - id: 20
-      name: pickup_time
-      label: Pickup Time
-      hint: Preferred time
-      type: time
-      options: []
-      required: true
-    - id: 21
-      name: return_location
-      label: Return Location
-      hint: Where to return van
-      type: select_one
-      options:
-      - Same as pickup
-      - Main branch
-      - Airport location
-      - Downtown branch
-      - North side branch
-      - South side branch
-      - Other location
-      required: true
-    - id: 22
-      name: return_date
-      label: Return Date
-      hint: When to return van
-      type: date
-      options: []
-      required: true
-    - id: 23
-      name: return_time
-      label: Return Time
-      hint: Preferred return time
-      type: time
-      options: []
-      required: true
-    - id: 24
-      name: van_type
-      label: Van Type Needed
-      hint: Select vehicle size
-      type: select_one
-      options:
-      - Compact cargo van
-      - Standard cargo van
-      - High roof cargo van
-      - Extended cargo van
-      - Refrigerated van
-      required: true
-    - id: 25
-      name: rental_purpose
-      label: Purpose of Rental
-      hint: What will you transport
-      type: select_one
-      options:
-      - Business delivery
-      - Personal moving
-      - Equipment transport
-      - Event setup
-      - Commercial use
-      - Other
-      required: true
-    - id: 26
-      name: additional_drivers
-      label: Will There Be Additional Drivers
-      hint: Other authorized drivers
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 27
-      name: additional_driver_names
-      label: Additional Driver Names
-      hint: List all additional drivers
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: insurance_info
-      label: Insurance Information
-      hint: Coverage details
-      type: note
-      options: []
-      required: false
-    - id: 29
-      name: insurance_type
-      label: Insurance Coverage Type
-      hint: Select coverage option
-      type: select_one
-      options:
-      - Use personal insurance
-      - Purchase rental insurance
-      - Use company insurance
-      - Use credit card coverage
-      required: true
-    - id: 30
-      name: insurance_provider
-      label: Insurance Provider Name
-      hint: Company name
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: policy_number
-      label: Policy Number
-      hint: Insurance policy number
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: additional_services
-      label: Additional Services
-      hint: Optional add-ons
-      type: select_multiple
-      options:
-      - GPS navigation
-      - Moving blankets
-      - Hand truck or dolly
-      - Cargo straps
-      - Additional insurance
-      - Fuel service option
-      - Roadside assistance plus
-      - None needed
-      required: false
-    - id: 33
-      name: payment_info
-      label: Payment Information
-      hint: Billing method
-      type: note
-      options: []
-      required: false
-    - id: 34
-      name: payment_method
-      label: Payment Method
-      hint: How will you pay
-      type: select_one
-      options:
-      - Credit card
-      - Debit card
-      - Company account
-      - Cash deposit
-      required: true
-    - id: 35
-      name: special_requests
-      label: Special Requests or Comments
-      hint: Any additional needs
+      name: route_notes
+      label: Route, parking, or cargo notes
+      hint: Include destinations, access restrictions, oversized items, or a second acceptable time.
       type: text
       options: []
       required: false

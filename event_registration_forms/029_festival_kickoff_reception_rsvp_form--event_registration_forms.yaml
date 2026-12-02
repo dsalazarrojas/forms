@@ -4,220 +4,77 @@ inputSchema:
     title: Festival Kickoff Reception RSVP Form
     pages:
     - id: 1
-      name: name
-      label: name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name.
       type: text
       options: []
       required: true
     - id: 2
-      name: guest_name
-      label: guest_name
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter the email address where you want to receive reception updates.
+      type: email
       options: []
       required: true
     - id: 3
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number in case we need to reach you about the reception.
       type: text
       options: []
+      required: false
+    - id: 4
+      name: attendance
+      label: Will you attend the Festival Kickoff Reception?
+      hint: Choose whether you will be able to attend.
+      type: select_one
+      options:
+      - 'Yes, I will attend'
+      - 'No, I cannot attend'
       required: true
     - id: 5
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 6
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 7
-      name: select_one_attendance
-      label: attendance
-      hint: null
+      name: number_of_guests
+      label: Number of Guests Joining You
+      hint: Choose how many people are coming with you.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - I will attend alone
+      - 1 guest
+      - 2 guests
+      - 3 or more guests
       required: true
-    - id: 8
-      name: select_multiple_guests
-      label: guests
-      hint: null
-      type: select_multiple
-      options:
-      - Guest 1
-      - Guest 2
-      - Guest 3
-      - Guest 4
-      required: true
-    - id: 9
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: email_confirmation
-      label: email_confirmation
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: phone_confirmation
-      label: phone_confirmation
-      hint: null
+    - id: 6
+      name: guest_names
+      label: Names of Your Guests
+      hint: Enter the names of the guests joining you, if any.
       type: text
       options: []
       required: false
-    - id: 12
-      name: note_confirmation
-      label: note_confirmation
-      hint: null
+    - id: 7
+      name: dietary_restrictions
+      label: Dietary Restrictions
+      hint: Select any dietary needs we should tell the caterer about.
+      type: select_multiple
+      options:
+      - Vegetarian
+      - Vegan
+      - Gluten-free
+      - Dairy-free
+      - Nut allergy
+      - No dietary restrictions
+      required: false
+    - id: 8
+      name: accessibility_needs
+      label: Accessibility or Seating Needs
+      hint: Tell us about any accessibility or seating arrangements you need.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: comments
+      label: Comments or Questions
+      hint: Add any other comments or questions for the organizing team.
       type: note
       options: []
-      required: false
-    - id: 13
-      name: select_one_method
-      label: method
-      hint: null
-      type: select_one
-      options:
-      - Online
-      - Mail
-      - Phone
-      - Onsite
-      required: false
-    - id: 14
-      name: select_multiple_method
-      label: methods
-      hint: null
-      type: select_multiple
-      options:
-      - Online
-      - Mail
-      - Phone
-      - Onsite
-      required: false
-    - id: 15
-      name: select_one_attendance_method
-      label: attendance_method
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 16
-      name: select_multiple_guests_method
-      label: guests_method
-      hint: null
-      type: select_multiple
-      options:
-      - Guest 1
-      - Guest 2
-      - Guest 3
-      - Guest 4
-      required: false
-    - id: 17
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: select_one_event_date
-      label: event_date
-      hint: null
-      type: select_one
-      options:
-      - '{''value'': datetime.date(2024, 2, 20), ''label'': datetime.date(2024, 2,
-        20)}'
-      - '{''value'': datetime.date(2024, 2, 21), ''label'': datetime.date(2024, 2,
-        21)}'
-      - '{''value'': datetime.date(2024, 2, 22), ''label'': datetime.date(2024, 2,
-        22)}'
-      required: false
-    - id: 20
-      name: select_one_event_time
-      label: event_time
-      hint: null
-      type: select_one
-      options:
-      - '720'
-      - '780'
-      - '840'
-      required: false
-    - id: 21
-      name: select_one_event_location
-      label: event_location
-      hint: null
-      type: select_one
-      options:
-      - Location 1
-      - Location 2
-      required: false
-    - id: 22
-      name: select_one_event_method
-      label: event_method
-      hint: null
-      type: select_one
-      options:
-      - Online
-      - Mail
-      - Phone
-      - Onsite
-      required: false
-    - id: 23
-      name: select_one_event_note
-      label: event_note
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 24
-      name: select_one_rsvp
-      label: rsvp
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 25
-      name: select_one_rsvp_method
-      label: rsvp_method
-      hint: null
-      type: select_one
-      options:
-      - Online
-      - Mail
-      - Phone
-      - Onsite
       required: false

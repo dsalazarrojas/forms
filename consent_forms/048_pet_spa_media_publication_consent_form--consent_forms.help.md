@@ -1,81 +1,44 @@
-# pet_spa_media_publication_consent_form - Help Guide
+# Pet Spa Media Publication Consent Form - Help Guide
+
 ## Purpose
-This form is used to obtain consent from pet owners or businesses for the publication of their pet's images and videos in various media channels. The form is required for the legitimate use and publication of media related to a pet, and should only be used for the purpose of publishing such media.
+This form asks pet owners for permission to use photos and videos of their pets in the spa's marketing. The owner fills it out to choose exactly which media the spa may publish, where it may be used, and for how long. It collects the owner's and pet's details, the media permissions, the spa's contact information, and the owner's dated signature.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the required fields, which are marked as "required" in the form.
-2. Ensure that you are a legitimate representative of the pet or business owner.
-3. Fill in your name and contact information in the form accurately.
-4. Select the correct options for Photo Release, Video Release, Publication Channel, and Media Channels.
-5. Sign the form with your signature.
-6. Submit the form to the relevant authorities for approval.
+1. Enter the owner's name, email, and phone, and the pet's name.
+2. Choose whether photos and videos may be published, and if only with your written consent each time.
+3. Select where the media may be used and how long the permission lasts.
+4. Confirm the spa's name, address, and contact details so you know who to contact later.
+5. Sign your full name, add any notes or conditions, and submit.
 
 ## Field-by-Field Explanation
-* **Owner Name**: <name> - This is the name of the pet owner who is providing consent for the publication of their pet's images and videos. 
-* **Owner Email**: <email> - This is the email address of the pet owner who is providing consent for the publication of their pet's images and videos.
-* **Pet Name**: <name> - This is the name of the pet whose images and videos are being published.
-* **Photo Release**: <option> - This selects whether or not the pet's photos can be published. Options include:
-	+ Option 1: Yes, I give permission for the photo to be published.
-	+ Option 2: No, I do not give permission for the photo to be published.
-	+ Option 3: Only with written consent from me.
-	+ Option 4: Only with written consent from me, and only after 6 months.
-	+ Option 5: Only with written consent from me, and only after 1 year.
-* **Video Release**: <option> - This selects whether or not the pet's videos can be published. Options include:
-	+ Option 1: Yes, I give permission for the video to be published.
-	+ Option 2: No, I do not give permission for the video to be published.
-	+ Option 3: Only with written consent from me.
-	+ Option 4: Only with written consent from me, and only after 6 months.
-	+ Option 5: Only with written consent from me, and only after 1 year.
-* **Consent Date**: <date> - This is the date on which the consent was provided.
-* **Publication Channel**: <option> - This selects which channel(s) the published images and videos will be on. Options include:
-	+ Option 1: Online (social media, websites, etc.)
-	+ Option 2: Offline (printed media, newspapers, etc.)
-	+ Option 3: Both online and offline.
-	+ Option 4: Only online (social media, websites, etc.)
-	+ Option 5: Only offline (printed media, newspapers, etc.)
-* **Media Channels**: <option> - This selects which media channels the published images and videos will be on. Options include:
-	+ Option 1: Social media (Facebook, Instagram, Twitter, etc.)
-	+ Option 2: Online news websites
-	+ Option 3: Printed magazines
-	+ Option 4: Online blogs
-	+ Option 5: Other (please specify in the notes field)
-	+ Option 6: TV or video channels
-	+ Option 7: Print ads (billboards, flyers, etc.)
-* **Notes**: <note> - This is a field where additional information or comments can be added.
-* **Owner Signature**: <signature> - This is where the pet owner or business owner signs the form to indicate their consent.
-* **Business Signature**: <signature> - This is where the business representative signs the form to indicate their consent.
-* **Business Name**: <name> - This is the name of the business providing their consent for the publication of the pet's images and videos.
-* **Business Address**: <address> - This is the address of the business providing their consent for the publication of the pet's images and videos.
-* **Contact Number**: <number> - This is the contact number of the business providing their consent for the publication of the pet's images and videos.
-* **Contact Email**: <email> - This is the email address of the business providing their consent for the publication of the pet's images and videos.
-* **Fax Number**: <number> - This is the fax number of the business providing their consent for the publication of the pet's images and videos.
-* **Business Fax**: <number> - This is the fax number of the business providing their consent for the publication of the pet's images and videos.
-* **Business Website**: <url> - This is the website of the business providing their consent for the publication of the pet's images and videos.
-* **Business Contact**: <name> - This is the name of the business contact providing their consent for the publication of the pet's images and videos.
-* **Business License**: <license number> - This is the license number of the business providing their consent for the publication of the pet's images and videos.
-* **Media Channels**: <option> - This selects which media channels the published images and videos will be on. Options include:
-	+ Option 1: Social media (Facebook, Instagram, Twitter, etc.)
-	+ Option 2: Online news websites
-	+ Option 3: Printed magazines
-	+ Option 4: Online blogs
-	+ Option 5: Other (please specify in the notes field)
-	+ Option 6: TV or video channels
-	+ Option 7: Print ads (billboards, flyers, etc.)
-* **Publication Date**: <date> - This is the date on which the images and videos will be published.
-* **Consent Type**: <option> - This selects the type of consent provided. Options include:
-	+ Option 1: Limited consent: images and videos can be published.
-	+ Option 2: Exclusive consent: images and videos can only be published by us.
-	+ Option 3: Non-exclusive consent: images and videos can be published by others.
-	+ Option 4: Exclusive for a limited time: images and videos can only be published for a specific time period.
-	+ Option 5: Non-exclusive for a limited time: images and videos can be published by others for a specific time period.
-* **Consent Version**: <version> - This is the version of the consent provided.
-* **Notes**: <note> - This is a field where additional information or comments can be added.
 
-## Tips
-* Be honest and accurate when filling out the form.
-* If you are unsure of any of the options, please ask for clarification.
-* Make sure to sign the form with your signature.
-* Make sure to submit the form to the relevant authorities for approval.
-* This form is for the purpose of obtaining consent from pet owners and businesses for the publication of their pet's images and videos.
+### Pet and Owner Information
+* **Owner Full Name** (`owner_name`, text, required): Enter the full name of the pet owner giving consent.
+* **Owner Email** (`owner_email`, email, required): Email address where the spa can contact you about your consent.
+* **Owner Phone Number** (`owner_phone`, text, optional): A phone number where the spa can reach you if needed.
+* **Pet Name** (`pet_name`, text, required): Enter the name of the pet whose photos or videos will be used.
+
+### Media Permission
+* **Photo Permission** (`photo_release`, select_one, required): Choose how the spa may use photos of your pet.
+* **Video Permission** (`video_release`, select_one, required): Choose how the spa may use videos of your pet.
+* **Intended Use** (`usage_purpose`, select_multiple, required): Select where the photos and videos may be used.
+* **Usage Duration** (`usage_duration`, select_one, required): Choose how long the spa may use the media.
+
+### Spa Details
+* **Business Name** (`business_name`, text, required): Enter the name of the pet spa using the media.
+* **Business Address** (`business_address`, text, required): Enter the business mailing address for the consent record.
+* **Contact Number** (`contact_number`, text, required): Enter a phone number where the owner can reach the spa.
+* **Contact Email** (`contact_email`, email, required): Enter an email address where the owner can send a revocation.
+
+### Consent
+* **Consent Date** (`consent_date`, date, required): Select the date this consent is given.
+* **Owner Signature** (`owner_signature`, text, required): Type or enter your full name to sign this consent.
+* **Notes** (`consent_notes`, textarea, optional): Add any questions, conditions, or limitations on your consent.
+
+## Before publishing
+- Have the consent language reviewed by an attorney before you publish it; this form records permission but is not a substitute for professional legal advice on media use in your jurisdiction.
+- Describe the intended use specifically in the options and in the form introduction, so an owner can make an informed choice about where their pet's media appears.
+- Keep the consent records with their dates so you can prove permission if an owner disputes the use, and keep them for as long as you might use the media.
+- Tell owners how to revoke consent, and honor revocations promptly and in writing.
+- If any photo or video could show a person rather than just a pet, get that person's separate consent, and never collect or publish media involving children without a parent or guardian's consent.
+- Collect only the contact details you need; email and phone are enough for follow-up and revocation.

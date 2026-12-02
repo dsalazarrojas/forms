@@ -1,51 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: spring_pond_cleaning_request_form
+    title: Spring Pond Cleaning Request Form
     pages:
     - id: 1
-      name: spring_pond_cleaning_request_form
-      label: spring_pond_cleaning_request
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: The person we contact about scheduling and the quote.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pond_size
-      label: pond_size
-      hint: null
-      type: number
+      name: phone_number
+      label: Phone Number
+      hint: The quickest way to reach you about timing or access questions.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: pond_depth
-      label: pond_depth
-      hint: null
-      type: number
+      name: email_address
+      label: Email Address
+      hint: Where we send the written quote and appointment confirmation.
+      type: email
       options: []
       required: false
     - id: 4
+      name: property_address
+      label: Property Address
+      hint: Where the pond is located; service calls are scheduled by route.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: pond_type
-      label: pond_type
-      hint: null
+      label: Pond Type
+      hint: Each type gets a different cleaning approach.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Koi or Fish Pond
+      - Water Garden With Plants
+      - Natural Swimming Pond
+      - Farm or Livestock Pond
+      - Fountain or Water Feature
+      required: true
+    - id: 6
+      name: approximate_surface_size
+      label: Approximate Surface Size
+      hint: A rough estimate is fine; choose Not Sure if you would rather we measure on site.
+      type: select_one
+      options:
+      - Under 100 square feet
+      - 100 to 500 square feet
+      - 500 to 2,000 square feet
+      - Over 2,000 square feet
+      - Not Sure
+      required: true
+    - id: 7
+      name: average_depth
+      label: Average Depth
+      hint: Your best estimate, such as "about 3 feet at the middle."
+      type: text
+      options: []
       required: false
-    - id: 5
-      name: pond_location
-      label: pond_location
-      hint: null
+    - id: 8
+      name: fish_or_wildlife_present
+      label: Fish or Wildlife Present
+      hint: Critical information; occupied ponds are cleaned with temporary holding tanks and gentle methods.
+      type: select_one
+      options:
+      - Yes, fish live in the pond
+      - Wildlife visits but no fish kept
+      - No animals
+      - Not Sure
+      required: true
+    - id: 9
+      name: filtration_or_pump_system
+      label: Filtration or Pump System
+      hint: Whether the pond has a filter or pump we should service during the visit.
+      type: select_one
+      options:
+      - Yes, filter and pump
+      - Pump only
+      - No system
+      - Not Sure
+      required: false
+    - id: 10
+      name: last_professional_cleaning
+      label: Last Professional Cleaning
+      hint: Helps us judge how heavy the muck layer is likely to be.
+      type: select_one
+      options:
+      - Within the last year
+      - 1 to 3 years ago
+      - More than 3 years ago
+      - Never
+      - Not Sure
+      required: false
+    - id: 11
+      name: services_needed
+      label: Services Needed
+      hint: Select everything you want done during the visit.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 6
-      name: pond_description
-      label: pond_description
-      hint: null
+      - Full Drain and Clean
+      - Filter and Pump Service
+      - Algae Treatment
+      - Plant Trimming or Dividing
+      - Liner or Leak Inspection
+      required: true
+    - id: 12
+      name: preferred_timeframe
+      label: Preferred Timeframe
+      hint: When you would like the work done; spring slots fill fastest.
+      type: select_one
+      options:
+      - As Soon As Possible
+      - Within 2 Weeks
+      - Within a Month
+      - Flexible
+      required: true
+    - id: 13
+      name: site_notes
+      label: Site Notes
+      hint: Anything affecting access or safety, such as locked gates, dogs on site, or where debris can be dumped.
       type: text
       options: []
       required: false

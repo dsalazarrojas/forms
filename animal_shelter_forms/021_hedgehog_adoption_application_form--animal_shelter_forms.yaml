@@ -1,100 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: hedgehog_adoption_application_form
+    title: Hedgehog Adoption Application
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
+      name: applicant_full_name
+      label: Applicant Full Name
+      hint: Enter your full legal name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact
-      label: Contact
-      hint: null
-      type: select_one
-      options:
-      - 123-456-7890
-      - 555-555-5555
-      - '1234567890'
-      required: false
+      name: applicant_email
+      label: Email Address
+      hint: Enter your primary email for shelter follow-up
+      type: email
+      options: []
+      required: true
     - id: 3
+      name: applicant_phone
+      label: Phone Number
+      hint: Enter your mobile or home phone number
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: home_address
+      label: Home Address
+      hint: Enter your street address, city, and ZIP code
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: contact_preference
-      label: Contact Preference
-      hint: null
-      type: select_multiple
+      label: Preferred Contact Method
+      hint: Choose how the shelter should reach you
+      type: select_one
       options:
       - Email
       - Phone
-      - Both
-      - None
-      required: false
-    - id: 4
-      name: pet_type
-      label: Pet Type
-      hint: null
+      - Either Email or Phone
+      required: true
+    - id: 6
+      name: hedgehog_experience
+      label: Hedgehog Care Experience
+      hint: Describe any prior hedgehog or exotic pet experience
       type: select_one
       options:
-      - Hedgehog
-      - Cat
-      - Dog
-      - None
-      required: false
-    - id: 5
-      name: pet_name
-      label: Pet Name
-      hint: null
+      - First-Time Owner
+      - Some Small-Animal Experience
+      - Experienced Hedgehog Owner
+      required: true
+    - id: 7
+      name: housing_setup
+      label: Housing and Habitat Setup
+      hint: Describe enclosure type, heating, and where the hedgehog will live
       type: text
       options: []
-      required: false
-    - id: 6
-      name: age
-      label: Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: adoption_date
-      label: Adoption Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: veterinarian_info
+      label: Veterinarian Information
+      hint: Enter your exotic-animal veterinarian clinic name, or indicate you are searching
+      type: text
       options: []
       required: false
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: preferred_adoption_date
+      label: Preferred Adoption Date
+      hint: Select your earliest available date to adopt
+      type: date
       options: []
       required: false
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: submit
-      label: Submit
-      hint: null
+      name: additional_notes
+      label: Additional Notes or Questions
+      hint: Add any other details or questions for shelter staff
       type: text
       options: []
       required: false

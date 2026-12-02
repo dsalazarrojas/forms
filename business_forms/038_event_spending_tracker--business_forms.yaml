@@ -1,99 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: event_spending_tracker
+    title: Event Spending Tracker
     pages:
     - id: 1
       name: event_title
       label: Event Title
-      hint: null
+      hint: Enter the name of the event this spending belongs to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: event_description
-      label: Event Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: event_date
       label: Event Date
-      hint: null
+      hint: Select the date the event is held.
       type: date
+      options: []
+      required: true
+    - id: 3
+      name: budget_amount
+      label: Total Budget Amount
+      hint: Enter the total approved budget for this event, numbers only.
+      type: number
       options: []
       required: false
     - id: 4
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
+      name: expense_description
+      label: Expense Description
+      hint: Briefly describe what this expense was for.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: budget_amount
-      label: Budget Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: expense_type
-      label: Expense Type
-      hint: null
+      name: expense_category
+      label: Expense Category
+      hint: Select the category that best fits this expense.
       type: select_one
       options:
-      - Food
-      - Travel
-      - Venue
-      required: false
-    - id: 7
+      - Venue and Logistics
+      - Food and Beverage
+      - Transportation
+      - Marketing and Promotion
+      - Entertainment and Activities
+      - Supplies and Equipment
+      - Miscellaneous
+      required: true
+    - id: 6
       name: expense_date
       label: Expense Date
-      hint: null
+      hint: Select the date this expense was incurred.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: expense_time
-      label: Expense Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 7
       name: expense_amount
       label: Expense Amount
-      hint: null
+      hint: Enter the amount spent, numbers only.
       type: number
+      options: []
+      required: true
+    - id: 8
+      name: payment_method
+      label: Payment Method
+      hint: Select how this expense was paid.
+      type: select_one
+      options:
+      - Credit Card
+      - Cash
+      - Bank Transfer
+      - Invoice or Billed Later
+      - Other
+      required: false
+    - id: 9
+      name: vendor_name
+      label: Vendor or Payee
+      hint: Enter the vendor, supplier, or person paid for this expense.
+      type: text
       options: []
       required: false
     - id: 10
-      name: expense_note
-      label: Expense Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: receipts
-      label: Receipts
-      hint: null
-      type: select_multiple
-      options:
-      - Attach
-      - Inbox
-      - Outbox
-      required: false
-    - id: 12
-      name: category
-      label: Category
-      hint: null
+      name: receipt_attached
+      label: Receipt Attached
+      hint: Select whether a receipt has been attached for this expense.
       type: select_one
       options:
-      - Amenities
-      - Food and Beverage
-      - Transportation
-      - Miscellaneous
+      - 'Yes'
+      - No, will provide later
+      - Not applicable
+      required: false
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any context for the budget reviewer, such as approval reference or expected reimbursement.
+      type: note
+      options: []
       required: false

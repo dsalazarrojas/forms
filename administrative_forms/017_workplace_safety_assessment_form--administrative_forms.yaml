@@ -1,103 +1,105 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: workplace_safety_assessment_form
+    title: Workplace Safety Assessment
     pages:
     - id: 1
-      name: general_safety_info
-      label: General Safety Information
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the full name of the person conducting this assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: hazards_identified
-      label: Hazards Identified
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this assessment was performed.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: work_area
+      label: Work Area or Location
+      hint: Describe the area assessed — for example, Warehouse B, 3rd floor, or Loading dock.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: assessment_type
+      label: Type of Assessment
+      hint: Select the kind of safety assessment being conducted.
+      type: select_one
+      options:
+      - Routine inspection
+      - Incident follow-up
+      - New equipment or layout review
+      - Pre-shift or daily check
+      - Other
+      required: true
+    - id: 5
+      name: hazards_observed
+      label: Hazards Observed
+      hint: Select all hazards identified during this assessment. Choose None if no hazards were found.
       type: select_multiple
       options:
-      - Label 1
-      - Label 2
-      - Label 3
-      required: false
-    - id: 3
-      name: safety_protocols
-      label: Safety Protocols
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: safety_measures
-      label: Safety Measures
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: safety_equipment
-      label: Safety Equipment
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Slippery or uneven surfaces
+      - Exposed wiring or electrical issues
+      - Improper material storage
+      - Missing guards or signage
+      - Inadequate lighting or ventilation
+      - PPE not available or not used
+      - None — no hazards observed
+      required: true
     - id: 6
-      name: training_programs
-      label: Training Programs
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: risk_level
+      label: Overall Risk Level
+      hint: Choose the overall risk level for the area at the time of this assessment.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical — immediate action required
+      required: true
     - id: 7
-      name: employee_info
-      label: Employee Information
-      hint: null
-      type: note
+      name: safety_controls
+      label: Current Controls and Equipment
+      hint: Describe existing controls such as signage, guards, PPE, fire equipment, or emergency exits.
+      type: text
       options: []
       required: false
     - id: 8
-      name: supervisor_info
-      label: Supervisor Information
-      hint: null
-      type: note
+      name: recommended_actions
+      label: Recommended Actions
+      hint: List corrective actions, owners, and target dates. Leave blank if no action is needed.
+      type: text
       options: []
       required: false
     - id: 9
-      name: emergency_plan
-      label: Emergency Plan
-      hint: null
-      type: note
+      name: responsible_person
+      label: Responsible Person for Follow-Up
+      hint: Enter the name of the person responsible for completing the recommended actions.
+      type: text
       options: []
       required: false
     - id: 10
-      name: incident_info
-      label: Incident Information
-      hint: null
-      type: note
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Select when the follow-up or re-inspection should occur.
+      type: date
       options: []
       required: false
     - id: 11
-      name: safety_measures_plan
-      label: Safety Measures Plan
-      hint: null
-      type: note
+      name: assessment_notes
+      label: Additional Notes
+      hint: Add any other observations or context relevant to this assessment.
+      type: text
       options: []
       required: false
     - id: 12
-      name: review_safety_measures
-      label: Review of Safety Measures
-      hint: null
+      name: scope_note
+      label: Assessment Scope Note
+      hint: This form documents observed conditions at the time of assessment. It does not certify compliance with any safety standard.
       type: note
       options: []
       required: false

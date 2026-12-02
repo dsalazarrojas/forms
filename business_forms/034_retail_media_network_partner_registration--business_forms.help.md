@@ -1,69 +1,24 @@
-# retail_media_network_partner_registration - Help Guide
+# Retail Media Network Partner Registration
+
 ## Purpose
-The purpose of this form is to register retail media network partners and gather information about their businesses.
+This form is for brands, agencies, and technology providers that want to join a retail media network as a partner. It collects company and contact details, business type and size, and the applicant's goals for monetization, campaign delivery, or measurement — so the network team can evaluate fit and start a conversation.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
-
-1. Enter your company name, address, and contact information.
-2. Select your business type (Brand, Agency, or Tech Provider).
-3. Write a brief description of your company.
-4. Enter your company website and social media links.
-5. Enter your contact email and phone number.
-6. Select your company size, industry sector, and sales channels.
-7. Choose your communication channels and assigned partner.
-8. Enter your employee range and company size (prophets).
+Enter your company and primary contact information, then describe your business and select the category and size that fit best. Choose the partnership goals that match what you want to build together, and use the open text fields to explain your current experience and why you want to partner. Required fields must be completed before submission.
 
 ## Field-by-Field Explanation
-- **Company Name** (`company_name`, `text`, required): Enter your company's name.
-  - This field is required and should match the company's actual name.
-- **Contact Name** (`contact_name`, `text`, required): Enter your contact's name.
-  - This field is required and should be a personal name.
-- **Company Address** (`company_address`, `text`, required): Enter your company's address.
-  - This field is required and should be a physical address.
-- **Email** (`email`, `email`, required): Enter your company's email address.
-  - This field is required and should be a valid email address.
-- **Phone** (`phone`, `text`, required): Enter your company's phone number.
-  - This field is required and should be a valid phone number.
-- **Partnership Proposal** (`partner_proposal`, `text`, optional): Write a brief proposal for why you would like to partner with us.
-  - This field is optional and should be a brief message.
-- **Business Type** (`business_type`, `select_one`, required): Select your business type (Brand, Agency, or Tech Provider).
-  - This field is required and should be one of the three options provided.
-- **Company Description** (`company_description`, `text`, required): Write a brief description of your company.
-  - This field is required and should be a brief text.
-- **Company Website** (`company_website`, `text`, required): Enter your company's website URL.
-  - This field is required and should be a valid website URL.
-- **Social Media Links** (`social_media_links`, `select_multiple`, required): Select the social media links you would like to share with us.
-  - This field is required and should be one of the options provided.
-- **Contact Email** (`contact_email`, `email`, required): Enter your contact's email address.
-  - This field is required and should be a valid email address.
-- **Contact Phone** (`contact_phone`, `text`, required): Enter your contact's phone number.
-  - This field is required and should be a valid phone number.
-- **Business Name** (`business_name`, `text`, required): Enter your business's name.
-  - This field is required and should match the company name.
-- **Partner Since** (`partner_since`, `select_one`, optional): Select when you first partnered with us.
-  - This field is optional and should be one of the options provided.
-- **Sales Contact** (`sales_contact`, `email`, required): Enter your sales contact's email address.
-  - This field is required and should be a valid email address.
-- **Company Size** (`company_size`, `select_multiple`, required): Select your company's size (Less than 10, 10 to 50, 50 to 200, or More than 200).
-  - This field is required and should be one of the options provided.
-- **Employee Range** (`employee_range`, `number`, required): Enter your company's employee range.
-  - This field is required and should be a number.
-- **Industry Sector** (`industry_sector`, `select_one`, required): Select your company's industry sector (E-commerce, Entertainment, Finance, Health, Media & Entertainment, Retail, or Technology).
-  - This field is required and should be one of the options provided.
-- **Sales Channel** (`sales_channel`, `select_multiple`, required): Select the sales channels you use (Social Media, Email, Phone, Online Advertising, or Offline Advertising).
-  - This field is required and should be one of the options provided.
-- **Marketing Channel** (`marketing_channel`, `select_multiple`, required): Select the marketing channels you use (Social Media, Email, Phone, Online Advertising, or Offline Advertising).
-  - This field is required and should be one of the options provided.
-- **Communication Channel** (`communication_channel`, `select_multiple`, required): Select the communication channels you use (Email, Phone, Chat, or Phone call).
-  - This field is required and should be one of the options provided.
-- **Assigned To** (`assigned_to`, `select_one`, required): Select the person you would like to be assigned to (chatjimmy or another person).
-  - This field is required and should be one of the options provided.
-- **Company Size (prophets)** (`company_size_profits`, `number`, required): Enter your company's size in prophets.
-  - This field is required and should be a number.
+- **Company Name** (`company_name`, text, required): Legal or trading name; this appears in our partner records.
+- **Primary Contact Name** (`contact_name`, text, required): Person who can answer follow-up questions about the application.
+- **Contact Email** (`contact_email`, email, required): Work email for partnership communications.
+- **Contact Phone** (`contact_phone`, text, optional): Alternate line if email contact fails.
+- **Company Website** (`company_website`, text, required): We use this to verify your business before any meeting.
+- **Business Type** (`business_type`, select_one, required): Brand, Agency, Technology Provider, Retailer, or Other.
+- **Company Description** (`company_description`, text, required): Short pitch — what you offer, who your customers are, and how you operate in retail media.
+- **Industry Focus** (`industry_sector`, select_one, optional): Main vertical; helps us route you to the right category manager.
+- **Company Size** (`company_size`, select_one, optional): Employee band; single-select to keep reporting clean.
+- **Partnership Goals** (`partnership_goals`, select_multiple, optional): Check all goals relevant to this partnership.
+- **Current Retail Media Experience** (`current_retail_partners`, text, optional): List networks or retailers already on your roster, if any.
+- **Why Do You Want to Partner With Us?** (`partnership_proposal`, text, optional): Make your case in a few sentences.
 
-## Tips
-- Make sure to enter accurate information to ensure a smooth registration process.
-- If you are having trouble with a field, please contact us for support.
-- This form is only for retail media network partners, so if you are not a retail media network partner, please do not fill out this form.
-- If your company email is already registered in the system, you will be notified and not allowed to proceed with the registration.
+## Before Publishing
+This is a registration of interest, not an approved partnership — language on your site and auto-reply should say "application received" rather than "welcome to the network." Confirm before publishing that industry and goal options match the programs you actually operate, and remove any category you do not support. Do not route partner data to public distribution lists; keep submissions accessible only to the partnerships team and retain them per your vendor-privacy policy. If you share applicant lists with sponsors, disclose that in your privacy notice.

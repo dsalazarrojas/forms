@@ -1,86 +1,39 @@
-# tv_commercial_feedback_survey - Help Guide
+# TV Commercial Feedback Survey - Help Guide
 ## Purpose
-This form is designed to gather feedback from viewers on their experience with TV commercials, including their effectiveness, future marketing strategies, and demographics.
+This survey collects viewer reactions to a TV commercial so the marketing team can judge how the ad lands with its audience. Viewers complete it after watching the spot to rate it, say whether it made them want to learn more about the product, and give a few optional demographic details. The team uses the responses to refine the creative, the message, and future media placement.
 
 ## How To Complete This Form
+To complete this form, please follow these steps:
 
-- To complete this form, simply fill out the questions on each page, providing as much detail as possible.
-- Make sure to review each section carefully before submitting the form.
-- If you're unsure about any field, you can contact the administrator if needed.
+1. Rate the commercial overall in **Overall Rating**, from 1 (strongly disliked) to 5 (loved it).
+2. Say whether it made you interested in the product in **Interest in the Product**.
+3. Answer **Memorability**, **Message Clarity**, and **Would You Take Action** to describe how the ad worked for you.
+4. Tell us if you have seen the commercial before in **Seen Before**.
+5. Complete the optional demographic fields (**Age Group**, **Gender**, **City and State**) if you are comfortable.
+6. Use the three open fields to say what you liked, what could improve, and anything else.
 
 ## Field-by-Field Explanation
 
-- **Viewer Insights**: This section provides space for any additional insights or comments you may have about your experience with the TV commercial.
-  **Type: text**
+- **Overall Rating**: Your single summary score for the commercial.
+- **Interest in the Product**: Whether the ad made you curious about the product or brand.
+- **Memorability**: How well the spot stays in your memory.
+- **Message Clarity**: Whether the commercial's purpose was obvious.
+- **Would You Take Action**: Whether the ad would push you to visit, buy, or share.
+- **Seen Before**: Whether this was your first or repeat viewing.
+- **Age Group / Gender / City and State**: Optional audience details used to see who the ad reaches.
+- **What You Liked Most**: The element that worked best for you.
+- **Suggested Improvements**: What you would change about the ad.
+- **Additional Feedback**: Open-ended comments.
 
-- **Advertisement Effectiveness**: Rate how effective you found the commercial to be. Choose 'Yes' if you found it effective or 'No' if not.
-  **Type: select_one, Options: 'Yes', 'No'**
+## Tips
 
-- **Future Marketing Strategies**: Indicate how likely you are to consider watching a similar commercial in the future. Choose one or multiple options that apply.
-  **Type: select_multiple, Options: 'Good', 'Fair'**
+- Answer the rating questions from your honest first impression - there are no right or wrong answers.
+- In **What You Liked Most** and **Suggested Improvements**, name specific parts of the ad (message, music, humor, visuals, pacing) so the feedback is actionable.
+- You can skip the demographic fields if you prefer; they are optional.
 
-- **Feedback**: Add any additional comments or feedback about the commercial.
-  **Type: text**
+## Before Publishing
 
-- **Commercial Rating**: Rate the commercial on a scale.
-  **Type: number**
-
-- **Watched**: Indicate the number of times you watched the commercial.
-  **Type: number**
-
-- **Age**: Did you find the commercial to be directed at your age group? Choose 'Yes' or 'No'.
-  **Type: select_one, Options: 'Yes', 'No'**
-
-- **Time Spent Watching**: Estimate the amount of time you spent watching the commercial.
-  **Type: number**
-
-- **Commercial Time**: Indicate how long the commercial was on air.
-  **Type: time**
-
-- **Watched Before**: When did you first watch the commercial?
-  **Type: date**
-
-- **Watched Again**: When did you watch the commercial again?
-  **Type: date**
-
-- **Watched Again Before**: When did you first watch the commercial again?
-  **Type: date**
-
-- **Watched Again Count**: Estimate the number of times you watched the commercial again.
-  **Type: number**
-
-- **Watched Again Time**: Estimate the amount of time you spent watching the commercial again.
-  **Type: number**
-
-- **Commercial Again**: Did you watch the commercial again? Choose 'Yes' or 'No'.
-  **Type: select_one, Options: 'Yes', 'No'**
-
-- **Gender**: Was the commercial targeted at your gender? Choose 'Yes' or 'No'.
-  **Type: select_one, Options: 'Yes', 'No'**
-
-- **Location**: Was the commercial targeted at your location? Choose 'Yes' or 'No'.
-  **Type: select_one, Options: 'Yes', 'No'**
-
-- **Watched Commercial**: Did you watch the commercial? Choose 'Yes' or 'No'.
-  **Type: select_one, Options: 'Yes', 'No'**
-
-- **Commercial Type**: Was the commercial a specific type? Choose 'Yes' or 'No'.
-  **Type: select_one, Options: 'Yes', 'No'**
-
-- **Feedback Important**: Indicate how important the feedback from the commercial was to you. Choose one or multiple options.
-  **Type: select_multiple, Options: 'Very Important', 'Not Important'**
-
-- **Age Group**: Was the commercial targeting an age group? Choose 'Yes' or 'No'.
-  **Type: select_one, Options: 'Yes', 'No'**
-
-- **Age Group Category**: Was the commercial targeting a specific age group category? Choose 'Yes' or 'No'.
-  **Type: select_one, Options: 'Yes', 'No'**
-
-- **Commercial Length**: Was the commercial of a suitable length? Choose 'Yes' or 'No'.
-  **Type: select_one, Options: 'Yes', 'No'**
-
-- **Time Watched**: Did you watch the commercial for a significant amount of time? Choose 'Yes' or 'No'.
-  **Type: select_one, Options: 'Yes', 'No'**
-
-- **Watched Commercial**: Did you watch the commercial? Choose 'Yes' or 'No'.
-  **Type: select_one, Options: 'Yes', 'No'**
+- **Framing matters**: This survey collects viewer opinions, not a scientific measure of ad effectiveness. Do not present the results as representative market research or a statistically valid test - they reflect whoever happens to complete the survey.
+- **Recruitment bias**: If you send the survey to people who already follow your brand, expect more positive answers. Note this when you review the results so the team does not over-interpret them.
+- **Demographic data**: Age, gender, and location are sensitive even when optional. State what they are used for, and follow the data-protection and consent rules that apply to your market if you store them.
+- **Repeat-viewing question**: The **Seen Before** answer depends on how much TV a person watches, so treat it as context, not a reach measurement. Decide whether to keep it based on what your media team actually needs.

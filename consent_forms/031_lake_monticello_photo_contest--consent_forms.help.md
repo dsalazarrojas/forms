@@ -1,28 +1,23 @@
-# lake_monticello_photo_contest - Help Guide
+# Lake Monticello Photo Contest Entry Form - Help Guide
+
 ## Purpose
-This form is for expressing interest in participating in the Lake Monticello Photo Contest.
+This form enters your photographs into the Lake Monticello community photo contest run by the lake association. It is completed by the photographer entering the contest and reviewed by the contest organizers. It records who is entering, how to reach them, which categories they are entering, caption details for each shot, and their consent to have winning and featured photos displayed with credit.
 
 ## How To Complete This Form
-To complete this form, follow the instructions below:
-
-1. Select "Yes" or "No" to submit your photos.
-2. Enter your name in the text field.
-3. Enter your email address in the email field.
-4. Enter your contact number in the text field.
-5. Select "True" or "False" to indicate your consent to participate.
-6. Upload a file (not specified, likely a photo).
-7. Click "Submit" to submit your entry.
+1. Upload your photos to the official contest album first, then list the file names or links below.
+2. Tick every category you are entering — you may enter more than one.
+3. Enter your name and email so organizers can confirm receipt and notify winners.
+4. Answer the publication consent question and add short captions describing where and when each photo was taken.
 
 ## Field-by-Field Explanation
-* **submit_your_photos** (`select_multiple`, required/optional): Choose "Yes" if you want to participate in the photo contest and "No" if you do not.
-* **participant_name** (`text`, required/optional): Enter your name as you would like it to be listed in the contest.
-* **email** (`email`, required/optional): Enter your email address so that we can contact you about the contest.
-* **contact_number** (`text`, required/optional): Enter your contact number so that we can get in touch with you about the contest.
-* **consent** (`select_one`, required/optional): Choose "True" if you consent to participate and "False" if you do not.
-* **file** (`text`, required/optional): Upload a photo or file to enter into the contest.
-* **submit** (`text`, required/optional): Click "Submit" to submit your entry. 
 
-## Tips
-* Make sure to choose "Yes" to participate in the photo contest.
-* Ensure that your email address and contact number are accurate so that we can contact you about the contest.
-* Be sure to read and understand the rules and terms of the contest before participating.
+* **Photo Categories** (`photo_contest_form_1`, select_multiple, required): The categories you are entering — Landscape, Wildlife, Lake Life, or Seasons at the Lake. Select all that apply.
+* **Participant Name** (`name`, text, required): Your name exactly as it should appear on winners' announcements and photo credits.
+* **Email Address** (`email`, email, required): Where organizers send entry confirmation, deadlines, and winner notices.
+* **Phone Number** (`phone`, text, not required): Optional daytime number for time-sensitive contest questions.
+* **Publication Consent** (`consent`, select_one, required): Whether the association may display your photos in contest materials and online with credit to you. Entering without consenting is allowed, but non-consented photos cannot be shown publicly.
+* **Photo File Names or Links** (`file`, text, required): The file names or share links for each photo you uploaded to the contest album.
+* **Photo Captions** (`submit`, text, not required): A short description of each photo — location, date, and what is happening in the shot.
+
+## Before Publishing
+Only submit photos you took yourself; entering someone else's image is grounds for disqualification. Photos showing identifiable people other than yourself may require those individuals' permission before public display, and entries featuring minors need a parent or guardian's consent — consider adding a guardian signature line if your contest allows minor entrants. State clearly on the contest page whether edited or AI-generated images are eligible, and set the submission deadline before deploying this form. Customize the category list and association name to match this season's official rules.

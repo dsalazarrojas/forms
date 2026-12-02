@@ -1,180 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: sports_event_waiver_form
+    title: Sports Event Waiver and Registration Form
     pages:
     - id: 1
-      name: general_information
-      label: Participant Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: participant_details
-      label: Event Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: risk_acknowledgement
-      label: Risk Acknowledgment
-      hint: Please acknowledge the risks involved in this activity.
+      name: event_details_note
+      label: Event Details (completed by the organizers)
+      hint: Organizer use - replace this text with the event name, date, venue, check-in time, and activity description before publishing the form to participants.
       type: note
       options: []
       required: false
-    - id: 4
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+    - id: 2
+      name: participant_full_name
+      label: Participant Full Name
+      hint: The person taking part in the event - one form per participant.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: emergency_contact_details
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: emergency_medical_authorization
-      label: Medical Authorization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: participant_signature
-      label: Participant Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: parent_signature
-      label: Parent or Guardian Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: participant_date_of_birth
+      required: true
+    - id: 3
+      name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used for age-group placement and to confirm whether a guardian must also sign below.
       type: date
+      options: []
+      required: true
+    - id: 4
+      name: participant_email
+      label: Email
+      hint: We send your registration confirmation and any schedule or weather changes here.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: participant_phone
+      label: Phone Number
+      hint: A number reachable on event day itself.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone available during the event who is not attending with you.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: The best daytime number for your emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: medical_conditions
+      label: Medical Conditions Organizers Should Know About
+      hint: Allergies, asthma, recent injuries, heart conditions, diabetes - write "none" if there are none. Shared only with event medical staff.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: medical_authorization_consent
+      label: Emergency Medical Consent
+      hint: If you cannot give consent yourself, do organizers have your permission to summon emergency care on your behalf?
+      type: select_one
+      options:
+      - Yes, I authorize organizers to arrange emergency medical care if needed
+      - No - I will provide my own written instructions instead
+      required: true
+    - id: 10
+      name: risk_statement
+      label: Risk Statement - Please Read
+      hint: Sports and physical activities involve exertion, contact, equipment, and outdoor conditions. Injuries - including sprains, fractures, and in rare cases serious harm - can occur despite supervision and safety rules. By continuing, you confirm you have read this statement and assessed your own fitness to take part.
+      type: note
       options: []
       required: false
     - id: 11
-      name: participant_phone
-      label: Contact Phone
-      hint: null
+      name: risk_acknowledgment
+      label: Risk Acknowledgment
+      hint: Answer only after reading the risk statement above.
+      type: select_one
+      options:
+      - I have read the risk statement and accept these risks as a participant
+      - I do not accept - please contact me before my registration is confirmed
+      required: true
+    - id: 12
+      name: participant_signature
+      label: Participant Signature
+      hint: Type your full legal name exactly - this acts as your electronic signature on the acknowledgments above.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: participant_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      required: true
     - id: 13
-      name: participant_address
-      label: Contact Address
-      hint: null
+      name: guardian_signature
+      label: Parent or Guardian Signature (participants under 18)
+      hint: Required only when the participant is a minor - the parent or guardian types their own full legal name here.
       type: text
       options: []
       required: false
     - id: 14
-      name: event_name
-      label: Event Name
-      hint: null
-      type: text
-      options: []
+      name: photo_permission
+      label: Event Photo Permission (optional)
+      hint: Event photographers capture finish lines and team photos for our pages and local press.
+      type: select_one
+      options:
+      - Yes, the participant may appear in event photos
+      - No, please exclude the participant from published photos
       required: false
     - id: 15
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: participant_age
-      label: Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: risk_statement
-      label: Risk Statement
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: participant_agreement
-      label: Participant Acknowledgment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: participant_signature_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: participant_signature_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: participant_signature_ip
-      label: IP
-      hint: null
+      name: notes_for_organizers
+      label: Notes for the Organizers (optional)
+      hint: Anything else affecting safe participation - mobility needs, medication timing, previous injuries.
       type: text
-      options: []
-      required: false
-    - id: 22
-      name: participant_signature_ip_x
-      label: X
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_signature_ip_y
-      label: Y
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: participant_signature_ip_z
-      label: Z
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: participant_signature_note
-      label: Signature Notes
-      hint: null
-      type: note
       options: []
       required: false

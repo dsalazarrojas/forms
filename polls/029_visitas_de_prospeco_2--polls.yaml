@@ -1,44 +1,97 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: Visitas De Prospeco 2
+    title: Store Prospect Visit Poll
     pages:
     - id: 1
-      name: loja_visita
-      label: Visitas a loja
-      hint: null
+      name: visitor_name
+      label: Visitor Name
+      hint: Enter your full name as the person conducting the visit
       type: text
       options: []
       required: false
     - id: 2
-      name: parceiro_evaluacao
-      label: "Avalia\xE7\xE3o de poss\xEDveis parceiros"
-      hint: null
-      type: text
+      name: visit_date
+      label: Visit Date
+      hint: Select the date this prospect visit took place
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: service_visita
-      label: "Visitas a servi\xE7os"
-      hint: null
+      name: store_location
+      label: Store Visited
+      hint: Enter the name or address of the store you visited
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: relatorio_visita
-      label: "Visitas a relat\xF3rios"
-      hint: null
+      name: visit_purpose
+      label: Purpose of Visit
+      hint: Select the main purpose of this prospect visit
+      type: select_one
+      options:
+      - Product Presentation
+      - Partnership Evaluation
+      - Service Review
+      - Report Delivery
+      - Other
+      required: true
+    - id: 5
+      name: partner_potential
+      label: Partner Potential Assessment
+      hint: Rate the potential of this prospect as a future partner
+      type: select_one
+      options:
+      - High Potential
+      - Moderate Potential
+      - Low Potential
+      - No Potential
+      required: true
+    - id: 6
+      name: store_engagement
+      label: Store Engagement Level
+      hint: Select how engaged the store staff were during the visit
+      type: select_one
+      options:
+      - Very Engaged
+      - Somewhat Engaged
+      - Neutral
+      - Not Engaged
+      required: false
+    - id: 7
+      name: services_reviewed
+      label: Services Reviewed During Visit
+      hint: Select all services or products discussed
+      type: select_multiple
+      options:
+      - Product Catalog
+      - Pricing and Terms
+      - Logistics and Delivery
+      - Marketing Support
+      - Other Service
+      required: false
+    - id: 8
+      name: visit_outcome
+      label: Visit Outcome
+      hint: Select the outcome of the visit
+      type: select_one
+      options:
+      - Follow-Up Scheduled
+      - Needs Further Review
+      - Not Interested at This Time
+      - Immediate Opportunity
+      required: true
+    - id: 9
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: If follow-up is needed, select the planned next-contact date
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: visit_comments
+      label: Comments or Observations
+      hint: Add any notes about the visit, such as key contacts or next steps
       type: text
       options: []
       required: false

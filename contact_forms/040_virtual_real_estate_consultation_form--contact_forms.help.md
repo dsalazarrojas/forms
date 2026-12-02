@@ -1,54 +1,32 @@
-</thinking>
+# Virtual Real Estate Consultation Booking - Help Guide
 
-# virtual real estate consultation form - Help Guide
 ## Purpose
-This form is designed to collect information from clients seeking a virtual real estate consultation. It will help real estate agents provide personalized services and advice to clients, allowing them to better understand their needs and provide effective guidance.
+
+This form books a free video consultation with our real estate team — no office visit required. It tells us who you are, what you're trying to do (buy, sell, invest, or just get oriented), and when you're available, so the agent who joins your call already knows your situation. Buyers, sellers, and relocations use it as the first step before touring properties or listing anything. Consultations happen over video call and typically run thirty minutes.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your **First Name** and **Last Name** in the respective fields.
-2. Enter your **Email** address to receive communication from the real estate agent.
-3. Provide your **Phone** number for follow-up communications.
-4. Choose the **Date of Consultation** and **Time of Consultation** that suits you best.
-5. Select the **Reason for Consultation** to help the agent understand your needs.
-6. Specify the type of **Property Type** you are interested in (e.g., Apartment, House, Condo, Townhouse, Land, or Other).
-7. Enter the **Property Location** where you are looking to buy or sell.
-8. If applicable, provide the **Real Estate Agent** name and their **Agent Contact Info**.
-9. Add any **Client Notes** about your requirements or concerns.
-10. The **Real Estate Agent Notes** and **Follow Up Notes** fields are for the agent to document their discussions and follow-up actions.
+Tell us what you'd like to get out of the call and pick a date and time that suit you — we'll confirm the exact slot by email, since popular times fill up fast. Include your target location even if it's still vague ("Austin area" is fine); it decides which agent takes your call. The more context you give in the notes field, the less time we spend asking background questions.
 
 ## Field-by-Field Explanation
-### First Name
-* **First Name** (text): Enter your first name as per your identification documents.
-### Last Name
-* **Last Name** (text): Enter your last name as per your identification documents.
-### Email
-* **Email** (email): Enter a valid email address where you can be reached for communications.
-### Phone
-* **Phone** (text): Enter your phone number for follow-up calls or updates.
-### Date of Consultation
-* **Date of Consultation** (date): Choose the date you are available for a consultation.
-### Time of Consultation
-* **Time of Consultation** (time): Select the time that suits you best for the consultation.
-### Reason for Consultation
-* **Reason for Consultation** (text): Explain the purpose of your consultation (e.g., buying, selling, or getting advice).
-### Property Type
-* **Property Type** (select multiple): Choose one or more types of properties you are interested in (e.g., Apartment, House, Condo, etc.).
-### Property Location
-* **Property Location** (text): Enter the location where you are looking to buy or sell a property.
-### Real Estate Agent
-* **Real Estate Agent** (text): If you have a preferred real estate agent, enter their name.
-### Agent Contact Info
-* **Agent Contact Info** (text): If you have a preferred real estate agent, enter their contact information.
-### Client Notes
-* **Client Notes** (note): Add any specific requirements or concerns you have about the property.
-### Real Estate Agent Notes
-* **Real Estate Agent Notes** (note): This field is for the agent to document their discussions and follow-up actions.
-### Follow Up Notes
-* **Follow Up Notes** (note): This field is for the agent to record any follow-up actions or discussions.
 
-## Tips
-* Please fill out the form accurately to ensure the real estate agent can best serve your needs.
-* If you have any questions or concerns, feel free to ask the agent for clarification.
-* Review the form carefully before submitting it to ensure all necessary information is included.
+* **First Name / Last Name** — How we'll greet you and address confirmations.
+* **Email** — Where your video-call link and confirmation go.
+* **Phone Number** — Backup if the video connection fails.
+* **What Would You Like to Discuss?** — Books you with the right specialist.
+* **Property Types You're Considering** — Check all that apply; "not sure yet" is a perfectly good answer.
+* **Target Location** — City, neighborhood, or zip code. This assigns your agent.
+* **Price Range** — Rough planning range so the conversation starts in the right market.
+* **Preferred Date** — Your first-choice day for the call.
+* **Preferred Time** — Your first-choice start time.
+* **Your Time Zone** — Critical for virtual meetings — 3 PM means very different things in New York and Los Angeles.
+* **How Did You Hear About Us?** — Helps us know what's working.
+* **Notes for Your Agent** — Must-haves, timelines, financing status, questions you already know you'll ask.
+
+## Before publishing
+
+* Confirm the consultation is genuinely free and say so wherever this form is promoted; if that ever changes, update the copy here first.
+* Send the video-call link manually or via your scheduling tool after confirming the slot — this form collects preferences but does not reserve a calendar slot by itself, so don't imply instant booking.
+* If agents share informal market valuations on these calls, state clearly in follow-up materials that they are opinions, not licensed appraisals.
+* Respond to every consultation request consistently and promptly regardless of the requester's background — brief your team on Fair Housing obligations for lead handling before launch.
+* Link your privacy policy near the submit button; this form collects contact details and financial capacity hints (price range).

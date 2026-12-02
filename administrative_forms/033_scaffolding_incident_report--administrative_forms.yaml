@@ -12,82 +12,89 @@
 inputSchema:
   type: object
   properties:
-    title: scaffolding_incident_report
+    title: Scaffolding Incident Report
     pages:
     - id: 1
-      name: incident_details
-      label: Incident Details
-      hint: null
+      name: incident_summary
+      label: Incident Summary
+      hint: Provide a brief summary of what happened
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Select the date the incident occurred
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: Enter the time the incident occurred
       type: time
       options: []
       required: false
     - id: 4
       name: incident_location
       label: Incident Location
-      hint: null
+      hint: Enter the scaffold location, level, and site address
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: incident_description
-      label: Incident Description
-      hint: Provide a detailed description of the incident
+      label: Detailed Description
+      hint: Describe the sequence of events, scaffold condition, task being performed, and weather or site factors
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: incident_image
-      label: Incident Image
-      hint: null
+      name: injuries_or_damage
+      label: Injuries or Property Damage
+      hint: Describe injuries, near-miss outcome, or damage; write None if no harm occurred
       type: text
       options: []
       required: false
     - id: 7
       name: witness_details
-      label: Witness Details
-      hint: null
+      label: Witness Name and Contact
+      hint: Enter witness names and contact information, if available
       type: text
       options: []
       required: false
     - id: 8
       name: witness_statement
       label: Witness Statement
-      hint: null
+      hint: Enter a brief statement from witnesses about what they observed
       type: text
       options: []
       required: false
     - id: 9
       name: incident_reporter
-      label: Incident Reporter
-      hint: null
+      label: Reporter Name
+      hint: Enter the full name of the person submitting this report
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: reporting_date
       label: Reporting Date
-      hint: null
+      hint: Select the date this report is being filed
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
       name: reporting_time
       label: Reporting Time
-      hint: null
+      hint: Enter the time this report is being filed
       type: time
+      options: []
+      required: false
+    - id: 12
+      name: immediate_actions
+      label: Immediate Actions Taken
+      hint: Describe area secured, work stopped, first aid, or notifications made
+      type: text
       options: []
       required: false

@@ -1,77 +1,43 @@
-# weekly_fire_alarm_test_checklist - Help Guide
+# Weekly Fire Alarm Test Checklist - Help Guide
+
 ## Purpose
-The weekly fire alarm test checklist is a form used to monitor and record the status of the fire alarm system in your facility. This form helps ensure that the system is functioning correctly and meets the required safety standards.
+This checklist records the weekly fire alarm test required in many facilities to keep the system in working order between formal inspections. A safety officer or designated tester runs the alarm and records whether the audible alarms, visual strobes, manual call points, and control panel worked correctly, along with any faults found. Facility management uses the completed checklist as the running record that testing was performed and that any problems were reported and corrected.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the Safety Officer responsible for the test.
-2. Indicate the current system status (Active or Inactive).
-3. Check if there are any alarm indicators.
-4. Enter the maintenance schedule.
-5. Choose the fire supervision level (High or Low).
-6. Select the type of fire alarm system being tested.
-7. Check if the system is inspected on a regular basis (Yes or No).
-8. Enter the date of the last system inspection.
-9. Check if the system has been tested (Yes or No).
-10. Enter the date of the last system test.
-11. Enter the test result (Yes or No).
-12. Enter any comments for the test.
-13. Enter the maintenance due date.
-14. Check if the system is tested on a regular interval (Yes or No).
-15. Select the test frequency (Yes or No).
-16. Enter the maintenance status (Active or Inactive).
-17. Enter any comments for the system.
+1. Enter the facility name, the building or zone tested, the test date, and the tester's name.
+2. Activate the alarm and record how the audible alarm, visual strobes, and manual call points behaved.
+3. Select which detectors were exercised this week, if any.
+4. Record the control panel status and any fault notifications raised during the test.
+5. Confirm whether occupants were notified, then record the overall test result.
+6. Describe any issues, the corrective action taken, and a follow-up date if needed.
+7. Sign and date the checklist.
 
 ## Field-by-Field Explanation
-- **Safety Officer**: Enter the name of the person responsible for the fire alarm system test.
-  * A required field.
-  * Enter the name of the person responsible for the test.
-- **System Status**: Choose the current status of the system (Active or Inactive).
-  * A select-one field.
-  * Choose the current status of the system.
-- **Alarm Indicators**: Check if there are any alarm indicators present.
-  * A select-multiple field.
-  * Check boxes for any alarm indicators.
-- **Maintenance Schedule**: Enter the maintenance schedule for the system.
-  * A date field.
-  * Enter the maintenance schedule.
-- **Fire Supervision Level**: Choose the fire supervision level (High or Low).
-  * A select-one field.
-  * Choose the fire supervision level.
-- **Fire Alarm System Type**: Select the type of fire alarm system being tested (Yes or No).
-  * A select-multiple field.
-  * Check boxes for the type of system being tested.
-- **System Inspection Date**: Enter the date of the last system inspection.
-  * A date field.
-  * Enter the date of the last inspection.
-- **Fire Alarm System Test Date**: Enter the date of the last fire alarm system test.
-  * A date field.
-  * Enter the date of the last test.
-- **Test Result**: Check if the system passed the test (Yes or No).
-  * A select-one field.
-  * Check if the test was successful.
-- **Comments**: Enter any comments for the test.
-  * A text field.
-  * Enter any comments or issues with the test.
-- **Maintenance Due Date**: Enter the next maintenance due date.
-  * A date field.
-  * Enter the next scheduled maintenance date.
-- **Fire Alarm System Test Interval**: Check if the system is tested on a regular interval (Yes or No).
-  * A select-one field.
-  * Check if the system is tested on a regular interval.
-- **Fire Alarm System Test Frequency**: Check if the system is tested frequently (Yes or No).
-  * A select-one field.
-  * Check if the system is tested frequently.
-- **Fire Alarm System Test Status**: Select the current status of the test (Active or Inactive).
-  * A select-one field.
-  * Choose the current status of the test.
-- **Fire Alarm System Test Frequency**: Check if the system is tested regularly (Yes or No).
-  * A select-one field.
-  * Check if the system is tested regularly.
-- **Fire Alarm System Test Maintenance Status**: Select the maintenance status (Active or Inactive).
-  * A select-one field.
-  * Choose the maintenance status.
-- **Fire Alarm System Test Comments**: Enter any comments for the test.
-  * A text field.
-  * Enter any comments or issues with the test.
+* **Facility Name**: The facility where the test was performed.
+* **Building or Zone Tested**: The specific building, floor, or zone covered by the test.
+* **Test Date**: The date of the weekly test.
+* **Tester Name**: Who performed the test.
+* **Audible Alarm**: Whether the alarm sounded and how clearly.
+* **Visual Strobe Alerts**: Whether the strobes activated as expected.
+* **Manual Call Points**: Whether the call points operated correctly.
+* **Detectors Tested**: Which detectors (smoke, heat, carbon monoxide) were exercised.
+* **Control Panel Status**: Whether the control panel showed no faults, indicated a fault, or was offline.
+* **Fault Notifications**: Any trouble signals raised and whether the monitoring station was notified.
+* **Occupants Notified**: Whether occupants were told a test was happening.
+* **Test Result**: Passed, Passed with issues, or Failed.
+* **Issues Identified**: Any faults or problems found.
+* **Corrective Action Taken**: What was done to address the issues.
+* **Follow-Up Date**: When the item should be re-tested or serviced.
+* **Comments**: Additional notes.
+* **Tester Signature / Date Signed**: Confirmation of the record.
+
+**Tips**
+* Notify occupants before sounding the alarm so the test is not mistaken for a real event.
+* Complete the checklist during the test, not later from memory.
+* Report any failed item to the person responsible for maintenance the same day, and record the follow-up date.
+
+## Before Publishing
+* **A test record is not proof of compliance**: Completing this checklist documents that a weekly test was run, but it does not by itself prove the system meets any legal, insurance, or fire-code requirement. Facilities still need the certified inspections, maintenance, and testing schedules required by your local authority having jurisdiction.
+* **Failed items need immediate follow-up**: Any item marked Did not sound, Did not flash, Did not operate, Fault indicated, or Failed represents a potentially unsafe condition. Confirm there is a process to escalate those results to maintenance or the fire service the same day, and that a follow-up date is always set.
+* **Keep records for inspection**: Fire testing records are commonly reviewed by inspectors and insurers. Confirm how long your facility retains these checklists and who can access them.
+* **Assign the test to a named person**: The tester and signer fields exist so responsibility is clear. Make sure the checklist is signed by the person who actually ran the test, not pre-filled by an administrator.

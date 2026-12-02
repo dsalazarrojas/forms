@@ -1,180 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_investment_guide
+    title: Real Estate Investment Profile Form
     pages:
     - id: 1
-      name: client_preferences
-      label: Client Preferences
-      hint: null
+      name: client_name
+      label: Full name
+      hint: Enter your first and last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: financial_status
-      label: financial_status
-      hint: null
-      type: text
+      name: client_email
+      label: Email address
+      hint: We will use this to send you the investment materials you request.
+      type: email
       options: []
       required: true
     - id: 3
-      name: investment_goals
-      label: investment_goals
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: investment_purposes
-      label: investment_purposes
-      hint: null
+      name: client_phone
+      label: Phone number
+      hint: Enter the number where we can reach you to discuss your goals.
       type: text
       options: []
       required: true
+    - id: 4
+      name: client_language
+      label: Preferred language
+      hint: Choose the language you would like us to use when we prepare information for you.
+      type: select_one
+      options:
+      - English
+      - Spanish
+      - Other
+      required: false
     - id: 5
-      name: financial_resources
-      label: financial_resources
-      hint: null
-      type: number
-      options: []
+      name: investment_type
+      label: Type of investment you are interested in
+      hint: Select the kind of real estate investment you want to learn about.
+      type: select_one
+      options:
+      - Residential Rental Property
+      - Commercial Property
+      - Vacation Rental
+      - Fix-and-Flip
+      - Land
+      - Real Estate Fund or REIT
+      - Other
       required: true
     - id: 6
-      name: financial_status
-      label: financial_status
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: investment_goals
+      label: Primary investment goal
+      hint: Choose the goal that best describes why you are investing.
+      type: select_one
+      options:
+      - Steady rental income
+      - Long-term property appreciation
+      - Short-term profit (flipping)
+      - Portfolio diversification
+      - Retirement planning
+      - Other
+      required: true
     - id: 7
-      name: risk_tolerance
-      label: risk_tolerance
-      hint: null
+      name: budget
+      label: Approximate investment budget
+      hint: Enter the total amount, in dollars, you are considering investing. This helps us show you realistic options.
       type: number
       options: []
       required: true
     - id: 8
-      name: investment_horizon
-      label: investment_horizon
-      hint: null
-      type: date
-      options: []
+      name: financing
+      label: How do you plan to finance the purchase?
+      hint: Select the way you expect to pay for the property.
+      type: select_one
+      options:
+      - Cash
+      - Mortgage
+      - Private lender
+      - Investor partnership
+      - Not sure yet
       required: true
     - id: 9
-      name: expected_return
-      label: expected_return
-      hint: null
+      name: risk_tolerance
+      label: Your comfort with investment risk
+      hint: Choose the level that best matches how you feel about the ups and downs of investing.
+      type: select_one
+      options:
+      - Low - I prefer stable, lower-return options
+      - Moderate - I can accept some ups and downs
+      - High - I am comfortable with more volatility for higher potential returns
+      required: true
+    - id: 10
+      name: investment_horizon_years
+      label: Expected holding period (years)
+      hint: Enter how many years you plan to hold the investment. This is a plan, not a commitment.
       type: number
       options: []
       required: true
-    - id: 10
-      name: investment_frequency
-      label: investment_frequency
-      hint: null
+    - id: 11
+      name: property_location_preferences
+      label: Location preferences
+      hint: List any city, neighborhood, or region you prefer to invest in. Optional.
       type: text
       options: []
       required: false
-    - id: 11
-      name: financial_institution
-      label: financial_institution
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 12
-      name: contact_details
-      label: contact_details
-      hint: null
+      name: expected_return
+      label: Expected annual return (%)
+      hint: Enter the annual return you hope to earn, as a percentage. This is a goal you set, not a guarantee of future results.
+      type: number
+      options: []
+      required: false
+    - id: 13
+      name: real_estate_license
+      label: Real estate license number (optional)
+      hint: If you hold a real estate license, enter its number so we can note it on your profile.
       type: text
       options: []
-      required: true
-    - id: 13
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
+      required: false
     - id: 14
       name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: real_estate_license
-      label: real_estate_license
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: investment_type
-      label: investment_type
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: client_name
-      label: client_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: client_address
-      label: client_address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: client_city
-      label: client_city
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: client_state
-      label: client_state
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: client_zip
-      label: client_zip
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: client_phone
-      label: client_phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: client_email
-      label: client_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 24
-      name: client_language
-      label: client_language
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: notes
-      label: notes
-      hint: null
+      label: Additional notes
+      hint: Add anything else you want us to know about your situation. Leave blank if none.
       type: note
       options: []
       required: false

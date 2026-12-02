@@ -1,103 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: expense-management-innovation-registration
+    title: Expense Management Innovation Registration Form
     pages:
     - id: 1
-      name: expense_management_innovation_registration_form
-      label: Expense Management Innovation Registration Form
-      hint: null
+      name: innovator_name
+      label: Your Name
+      hint: Enter your name so the review team knows who to follow up with.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: work_email
+      label: Work Email
+      hint: We will send confirmation and any follow-up questions to this address.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the department you work in, if applicable.
       type: text
       options: []
       required: false
     - id: 4
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: innovation_title
+      label: Innovation Title
+      hint: Give your idea a short, descriptive name.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: category_2
+      name: category
       label: Category
-      hint: null
+      hint: Choose the category that best fits your idea.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Process Improvement
+      - Cost Reduction
+      - Technology or Tool
+      - Customer Experience
+      - Employee Experience
+      - Other
+      required: true
     - id: 6
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      name: description
+      label: Describe Your Innovation
+      hint: Explain the idea, how it works today, and what would change.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: expected_benefit
+      label: Expected Benefit
+      hint: Choose the main benefit you expect from this idea.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: submitted_to
-      label: Submitted To
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Cost Savings
+      - Time Savings
+      - Quality Improvement
+      - Customer Satisfaction
+      - Other
       required: false
     - id: 8
-      name: submitted_on
-      label: Submitted On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: form_id
-      label: Form Id
-      hint: null
+      name: estimated_value
+      label: Estimated Annual Value
+      hint: Optional. Estimated annual savings or value in dollars, if you can estimate it.
       type: number
       options: []
       required: false
+    - id: 9
+      name: notes
+      label: Additional Notes
+      hint: Optional. Add anything else the review team should know.
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: output_file
-      label: Output File
-      hint: null
+      name: submission_confirm
+      label: Confirmation
+      hint: Confirm the details above are correct and that you want to submit this idea.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - 'Yes, I Confirm This Submission'
+      - 'No, I Need to Review First'
+      required: true

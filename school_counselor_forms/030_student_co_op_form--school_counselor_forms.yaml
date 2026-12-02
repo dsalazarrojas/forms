@@ -1,191 +1,119 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: Student Co Op Form
+    title: Student Co-Op Placement Form
     pages:
     - id: 1
-      name: student_info
-      label: Student Information
-      hint: null
+      name: student_name
+      label: Student Full Name
+      hint: Enter your full name as in the school record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: co_op_info
-      label: Co Op Information
-      hint: null
+      name: student_id
+      label: Student ID
+      hint: Enter your school ID number
       type: text
       options: []
       required: true
     - id: 3
-      name: agreement
-      label: Agreement
-      hint: null
-      type: text
+      name: student_email
+      label: Student Email
+      hint: School email where placement updates will be sent
+      type: email
       options: []
       required: true
     - id: 4
-      name: note
-      label: Note
-      hint: null
+      name: student_phone
+      label: Student Phone
+      hint: Mobile number for placement coordination (optional)
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: Email
-      hint: null
+      name: program_year
+      label: Program and Year
+      hint: For example Grade 11 Co-Op or Post-Secondary Year 2
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
+      name: employer_name
+      label: Employer or Organization Name
+      hint: Name of the company or site hosting the placement
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: co_op_details
-      label: Co Op Details
-      hint: null
+      name: employer_contact
+      label: Employer Contact Name
+      hint: Supervisor who will oversee the student on site
       type: text
       options: []
       required: true
     - id: 8
-      name: agreement_employer
-      label: Agreement Employer
-      hint: null
-      type: text
+      name: employer_email
+      label: Employer Contact Email
+      hint: Supervisor's work email for verification
+      type: email
       options: []
-      required: false
+      required: true
     - id: 9
-      name: confirmation
-      label: Confirmation
-      hint: null
-      type: text
+      name: placement_start_date
+      label: Placement Start Date
+      hint: First day of the co-op term
+      type: date
       options: []
       required: true
     - id: 10
-      name: co_op_details
-      label: Co Op Details
-      hint: null
-      type: text
+      name: placement_end_date
+      label: Placement End Date
+      hint: Last day of the co-op term
+      type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: job_hours
-      label: Job Hours
-      hint: null
-      type: text
+      name: weekly_hours
+      label: Weekly Hours
+      hint: Expected hours per week, for example 20
+      type: number
       options: []
       required: true
     - id: 12
-      name: job_type
-      label: Job Type
-      hint: null
+      name: job_title
+      label: Job Title or Role
+      hint: Title the student will hold during placement
       type: text
       options: []
       required: false
     - id: 13
-      name: co_op_terms
-      label: Co Op Terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: co_op_status
-      label: Co Op Status
-      hint: null
+      name: job_description
+      label: Job Duties Summary
+      hint: In 2-3 sentences describe the main tasks and learning goals
       type: text
       options: []
       required: true
-    - id: 15
-      name: co_op_employment
-      label: Co Op Employment
-      hint: null
+    - id: 14
+      name: counselor_name
+      label: School Counselor or Coordinator
+      hint: Name of the staff member coordinating this placement
       type: text
       options: []
+      required: false
+    - id: 15
+      name: terms_acknowledged
+      label: Terms Acknowledgement
+      hint: Confirm you have read the co-op expectations and safety guidelines
+      type: select_one
+      options:
+      - I acknowledge and agree
+      - I have questions and will contact the coordinator
       required: true
     - id: 16
-      name: job_description
-      label: Job Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: student_info
-      label: Student Information
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: employer_info
-      label: Employer Information
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: co_op_terms_2
-      label: Co Op Terms 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: co_op_employment_2
-      label: Co Op Employment 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: note_2
-      label: Note 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: student_co_op_details
-      label: Student Co Op Details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: agreement_employer_2
-      label: Agreement Employer 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: confirmation_2
-      label: Confirmation 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: co_op_details_2
-      label: Co Op Details 2
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Accommodations, transportation, or other context for the coordinator
       type: text
       options: []
       required: false

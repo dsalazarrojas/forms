@@ -1,50 +1,40 @@
-# Daily Technician Report - Help Guide
+# Daily Technician Report — Help Guide
 
 ## Purpose
-This form is designed to document daily activities and tasks performed by technicians, providing valuable insights into their work and helping with process optimization.
 
-## How To Complete This Form
+Create a consistent daily record of the work performed by field and maintenance technicians, covering who did the work, what was done, where and when, equipment and parts involved, hours spent, and any defects or safety issues found. It is filled out by the technician at the end of each shift or service call so the service manager has a traceable history for maintenance planning, client billing, and warranty follow-up.
 
-To complete this form, follow these steps:
+## What it collects
 
-1. Enter the **Start Date** (page 1) and **End Date** (page 2) to specify the duration of your work period.
-2. Provide your **Technician** name and ID (page 3) to identify yourself.
-3. Enter the **Maintenance Task** (page 4) to detail the tasks performed.
-4. Add any relevant **Notes** (page 5) to describe your activities.
-5. Specify whether the task was **Assigned To** (page 6) you or not, and choose a status from the provided options (Active, Inactive).
-6. Categorize your task as **Yes** or **No** (page 7) in the given categories.
-7. Choose whether the task is located in a specific **Location** (page 8).
-8. Enter the **Equipment ID** (page 9) if applicable.
-9. Choose the type of **Equipment** (page 10) related to the task.
-10. Enter the **Serial Number** (page 11) if applicable.
-11. Choose the **Model** (page 12) of the equipment if applicable.
-12. Select whether any **Prophets** were used (page 13).
-13. Enter the **Location ID** (page 14) if applicable.
-14. Enter your **Technician** name (page 15).
-15. Specify whether a specific **Assigned Tool** (page 16) was used.
-16. Enter the **Assigned User** (page 17) who was assigned to.
-17. Add additional **Notes** (page 18-21) for further description.
+The template contains 16 focused fields. Required questions capture the facts needed to act on a submission (technician, date, location, task type, description, hours, and completion status); optional questions cover equipment, parts, issues, and safety without blocking a report when details are not yet available. Labels, hints, and choice lists are written for the technician rather than as internal placeholders.
 
-## Field-by-Field Explanation
+## When to use it
 
-* **Start Date**: Enter the start date of your work period.
-* **End Date**: Enter the end date of your work period.
-* **Technician**: Enter your name to identify yourself as the technician completing the form.
-* **Maintenance Task**: Describe the task or activity you performed.
-* **Notes**: Provide any additional notes or comments about the task.
-* **Assigned To**: Specify whether you or someone else was assigned to perform the task.
-* **Status**: Select the status of the task as Active or Inactive.
-* **Category**: Categorize your task as Yes or No in the given categories.
-* **Location**: Specify the location of the task.
-* **Equipment ID**: Enter the equipment ID number if applicable.
-* **Equipment Type**: Choose the type of equipment related to the task.
-* **Serial Number**: Enter the serial number if applicable.
-* **Model**: Choose the model of the equipment if applicable.
-* **Prophets**: Select whether any prophets were used.
-* **Location ID**: Enter the location ID number if applicable.
-* **Technician**: Enter your name as the technician completing the form.
-* **Assigned Tool**: Specify whether a specific tool was assigned to you.
-* **Assigned User**: Enter the user who was assigned to the task.
-* **Notes**: Add any additional notes for further description.
+Use at the end of each shift or service call as part of routine field reporting. It supports day-to-day maintenance tracking and does not replace any employer-specific reporting rules or occupational safety requirements.
 
-Note: This guide will help ensure accurate and complete reporting of technician activities and tasks, promoting effective operations and maintenance in the business.
+## Field guide
+
+- **Technician name** (`technician_name`): Enter the full name of the technician completing this report. Type: `text`; required.
+- **Report date** (`report_date`): Choose the date the work was performed. Type: `date`; required.
+- **Shift or start time** (`start_time`): Record the time the shift or first task began. Type: `time`; required.
+- **Work location** (`work_location`): Enter the site, facility, or client location where the work was performed. Type: `text`; required.
+- **Task type** (`task_type`): Choose the category that best describes the work performed. Type: `select_one`; required. Choices: Preventative maintenance, Corrective repair, Installation, Inspection, Emergency callout, Other.
+- **Task description** (`task_description`): Describe the tasks and jobs performed during the day. Type: `text`; required.
+- **Equipment serviced** (`equipment_serviced`): Enter the equipment unit, asset tag, or machine worked on, if any. Type: `text`; optional.
+- **Serial number** (`serial_number`): Enter the equipment serial number if available. Type: `text`; optional.
+- **Parts and materials used** (`parts_used`): List any parts or materials used, including quantities. Type: `text`; optional.
+- **Hours worked** (`hours_worked`): Enter the total hours worked for this shift or job. Type: `number`; required.
+- **Work completion status** (`work_completed`): Choose the status that reflects how much of the work was finished. Type: `select_one`; required. Choices: Completed, Partially completed, Deferred, Unable to complete.
+- **Issues or defects found** (`issues_found`): Describe any faults, defects, or problems discovered during the work. Type: `text`; optional.
+- **Follow-up needed** (`follow_up_needed`): Select Yes if further work, a return visit, or a repair order is required. Type: `select_one`; required. Choices: Yes, No.
+- **Safety observations** (`safety_observations`): Note any hazards, near misses, or incidents observed and how they were handled. Type: `text`; optional.
+- **Reviewer name** (`reviewer_name`): Enter the name of the supervisor or lead reviewing this report. Type: `text`; optional.
+- **Additional notes** (`additional_notes`): Add any other details relevant to the day's work or next steps. Type: `text`; optional.
+
+## Before publishing
+
+- Decide who reviews each report and when; if hours feed payroll or client billing, confirm the form matches your timesheet policy before sharing it.
+- Establish how defects and safety issues are escalated (work order, supervisor alert) so every submitted report lands somewhere actionable.
+- Keep completed reports for the period required by your warranty, contract, and records-retention policies.
+
+Test the complete submission path, confirmation message, notification destination, export, and any payment redirect with non-production data before sharing the public URL.

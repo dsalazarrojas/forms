@@ -1,71 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: seasonal-travel-time-off-form
+    title: Seasonal Travel Time Off Request Form
     pages:
     - id: 1
-      name: seasonal_travel_time_off_form_general
-      label: seasonal-travel-time-off-form-general
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Your full name as listed in company records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: seasonal_travel_time_off_form_destination
-      label: seasonal-travel-time-off-form-destination
-      hint: null
+      name: employee_email
+      label: Employee Email
+      hint: Work email where approval updates will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: destination
+      label: Travel Destination
+      hint: City or region you plan to travel to.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: seasonal_travel_time_off_form_date_from
-      label: seasonal-travel-time-off-form-date-from
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: seasonal_travel_time_off_form_date_to
-      label: seasonal-travel-time-off-form-date-to
-      hint: null
+      name: departure_date
+      label: Departure Date
+      hint: First day of your seasonal travel.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: seasonal_travel_time_off_form_duration
-      label: seasonal-travel-time-off-form-duration
-      hint: null
+      name: return_date
+      label: Return Date
+      hint: Last day of travel; must be on or after the departure date.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: total_days
+      label: Total Days Requested
+      hint: Number of workdays you will be away.
       type: number
       options: []
-      required: false
-    - id: 6
-      name: seasonal_travel_time_off_form_approvals
-      label: seasonal-travel-time-off-form-approvals
-      hint: null
+      required: true
+    - id: 7
+      name: leave_type
+      label: Leave Type
+      hint: Choose the leave category for this seasonal travel.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 7
-      name: seasonal_travel_time_off_form_manager_approvals
-      label: seasonal-travel-time-off-form-manager-approvals
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Vacation
+      - Personal Leave
+      - Unpaid Leave
+      - Other
+      required: true
     - id: 8
-      name: seasonal_travel_time_off_form_employees
-      label: seasonal-travel-time-off-form-employees
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
+      name: coverage_plan
+      label: Work Coverage Plan
+      hint: Who will cover your duties or what handover is arranged.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: manager_email
+      label: Manager Email
+      hint: Email of the manager who should review this request.
+      type: email
+      options: []
+      required: true
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other details about your travel or request.
+      type: text
+      options: []
       required: false

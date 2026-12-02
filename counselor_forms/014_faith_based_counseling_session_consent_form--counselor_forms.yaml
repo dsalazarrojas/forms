@@ -4,65 +4,93 @@ inputSchema:
     title: Faith-Based Counseling Session Consent Form
     pages:
     - id: 1
-      name: counselor_name
-      label: Counselor Name
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Your full name.
       type: text
       options: []
       required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: client_email
+      label: Client Email
+      hint: An email address for session confirmations and follow-ups.
       type: email
       options: []
       required: true
     - id: 3
-      name: phone
-      label: Phone
-      hint: null
+      name: client_phone
+      label: Client Phone
+      hint: Optional. A phone number where you can be reached.
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: client_name
-      label: Client Name
-      hint: null
+      name: counselor_name
+      label: Counselor Name
+      hint: The name of the counselor conducting the session.
       type: text
       options: []
       required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: date
-      label: Date
-      hint: null
+      name: session_date
+      label: Session Date
+      hint: The date of the counseling session.
       type: date
       options: []
       required: true
-    - id: 8
-      name: time
-      label: Time
-      hint: null
+    - id: 6
+      name: session_time
+      label: Session Time
+      hint: The time of the counseling session.
       type: time
       options: []
       required: true
-    - id: 9
+    - id: 7
       name: session_duration
       label: Session Duration
-      hint: null
+      hint: The expected length of the session, for example 60 minutes.
       type: text
+      options: []
+      required: true
+    - id: 8
+      name: session_type
+      label: Session Type
+      hint: The kind of support being provided in this session.
+      type: select_one
+      options:
+      - Pastoral counseling
+      - Faith-based support
+      - Spiritual guidance
+      required: true
+    - id: 9
+      name: confidentiality
+      label: Confidentiality and Limits
+      hint: Confirm that you understand how confidentiality works and that it has limits, such as when someone may be at risk of harm.
+      type: select_one
+      options:
+      - I understand confidentiality and its limits
+      - I have questions about confidentiality
+      required: true
+    - id: 10
+      name: consent
+      label: Consent to Participate
+      hint: Your decision to participate in the session.
+      type: select_one
+      options:
+      - I consent to participate
+      - I do not consent
+      required: true
+    - id: 11
+      name: signature
+      label: Signature
+      hint: Type your full name as your signature.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: signature_date
+      label: Signature Date
+      hint: Today's date when the form is signed.
+      type: date
       options: []
       required: true

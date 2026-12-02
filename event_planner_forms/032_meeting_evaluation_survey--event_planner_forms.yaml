@@ -1,51 +1,40 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Meeting Evaluation Survey
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
+      name: intro_note
+      label: Thank you for attending. Please take a minute to rate this meeting so future meetings are more useful for everyone.
+      hint: ''
+      type: note
       options: []
       required: false
     - id: 2
       name: meeting_name
       label: Meeting Name
-      hint: null
+      hint: Which meeting are you evaluating?
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: meeting_date
       label: Meeting Date
-      hint: null
+      hint: The date the meeting took place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: meeting_time
       label: Meeting Time
-      hint: null
+      hint: The time the meeting started, if you remember it.
       type: time
       options: []
       required: false
     - id: 5
-      name: rating
-      label: Rating
-      hint: null
+      name: overall_rating
+      label: Overall Rating
+      hint: How would you rate the meeting overall?
       type: select_one
       options:
       - Very Good
@@ -53,53 +42,63 @@ inputSchema:
       - Fair
       - Poor
       - Very Poor
-      required: false
+      required: true
     - id: 6
-      name: evaluation
-      label: Evaluation
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: objectives_clear
+      label: Were the Objectives Clear?
+      hint: Did you understand what the meeting was trying to achieve?
+      type: select_one
+      options:
+      - 'Yes'
+      - Somewhat
+      - 'No'
+      required: true
     - id: 7
-      name: suggestions
-      label: Suggestions
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: organization_rating
+      label: How Well Organized Was the Meeting?
+      hint: Consider the agenda, pacing, and whether time was used well.
+      type: select_one
+      options:
+      - Very well organized
+      - Well organized
+      - Adequately organized
+      - Poorly organized
+      required: true
     - id: 8
-      name: action_items
-      label: Action Items
-      hint: null
+      name: what_went_well
+      label: What Went Well?
+      hint: Anything that made this meeting effective, so it can be repeated.
       type: text
       options: []
       required: false
     - id: 9
-      name: next_meeting
-      label: Next Meeting
-      hint: null
+      name: suggestions
+      label: What Could Be Improved?
+      hint: Share any changes that would make the next meeting better.
       type: text
       options: []
       required: false
     - id: 10
-      name: meeting_follow_up
-      label: Meeting Follow-up
-      hint: null
+      name: action_items
+      label: Action Items You Took Away
+      hint: List any actions you committed to during the meeting.
       type: text
       options: []
       required: false
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
+      name: next_meeting
+      label: Topic for the Next Meeting
+      hint: If there is a topic you would like covered next time, mention it here.
       type: text
       options: []
       required: false
     - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
+      name: follow_up
+      label: Would You Like a Follow-Up?
+      hint: Say Yes if you want someone to follow up with you about a point raised in the meeting.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: false

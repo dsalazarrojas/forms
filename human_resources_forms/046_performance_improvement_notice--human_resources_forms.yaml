@@ -1,185 +1,159 @@
 inputSchema:
   type: object
   properties:
-    title: performance_improvement_notice
+    title: Performance Improvement Notice
     pages:
     - id: 1
-      name: employee_id
-      label: Employee ID
-      hint: null
-      type: number
+      name: form_intro
+      label: Performance Improvement Notice
+      hint: Completed by a manager or HR to formally document a performance concern, the improvement expected, and the agreed action plan and review schedule.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: name
-      label: Name
-      hint: null
+      name: employee_name
+      label: Employee name
+      hint: Full name of the employee receiving the notice.
       type: text
       options: []
       required: true
     - id: 3
-      name: department
-      label: Department
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: employee_id
+      label: Employee ID
+      hint: The employee's ID or payroll number used in your HR system.
+      type: text
+      options: []
       required: true
     - id: 4
-      name: date_last_review
-      label: Date Last Review
-      hint: null
-      type: date
+      name: department
+      label: Department
+      hint: The department or team the employee works in.
+      type: text
       options: []
       required: true
     - id: 5
-      name: date_next_review
-      label: Date Next Review
-      hint: null
-      type: date
+      name: manager_name
+      label: Manager name
+      hint: The manager issuing the notice.
+      type: text
       options: []
       required: true
     - id: 6
-      name: concern_description
-      label: Concern Description
-      hint: null
-      type: note
+      name: notice_date
+      label: Notice date
+      hint: The date the notice is issued, in YYYY-MM-DD format.
+      type: date
       options: []
       required: true
     - id: 7
-      name: expected_outcome
-      label: Expected Outcome
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: concern_description
+      label: Description of the concern
+      hint: Describe the specific performance issue — be factual and concrete, with examples and dates where possible.
+      type: text
+      options: []
       required: true
     - id: 8
-      name: employee_comments
-      label: Employee Comments
-      hint: Comments from employee
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: manager_comments
-      label: Manager Comments
-      hint: Comments from manager
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: manager_signoff
-      label: Manager Signoff
-      hint: null
+      name: performance_rating
+      label: Current performance rating
+      hint: Rate current performance on the 1 to 5 scale used in this notice.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 1 - Needs significant improvement
+      - 2 - Below expectations
+      - 3 - Partially meets expectations
+      - 4 - Meets expectations
+      - 5 - Exceeds expectations
+      required: true
+    - id: 9
+      name: expected_outcome
+      label: Expected outcome
+      hint: The improvement expected by the next review, stated clearly.
+      type: select_one
+      options:
+      - Consistently meets job expectations
+      - Completes assigned work on time
+      - Improves attendance and punctuality
+      - Improves quality of work
+      - Other
+      required: true
+    - id: 10
+      name: action_plan
+      label: Action plan
+      hint: The concrete steps the employee will take to improve, and any milestones.
+      type: text
+      options: []
       required: true
     - id: 11
-      name: employee_signoff
-      label: Employee Signoff
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 12
-      name: manager_name
-      label: Manager Name
-      hint: Manager's name
+      name: support_provided
+      label: Support provided
+      hint: Training, coaching, or resources the company will provide to help the employee improve.
       type: text
+      options: []
+      required: false
+    - id: 12
+      name: review_date
+      label: Next review date
+      hint: The date progress will be reviewed, in YYYY-MM-DD format.
+      type: date
       options: []
       required: true
     - id: 13
-      name: manager_email
-      label: Manager Email
-      hint: Manager's email address
-      type: email
-      options: []
-      required: true
-    - id: 14
-      name: manager_phone
-      label: Manager Phone
-      hint: Manager's phone number
+      name: employee_comments
+      label: Employee comments
+      hint: The employee's response to the notice, if provided at the time of issue.
       type: text
       options: []
+      required: false
+    - id: 14
+      name: manager_signoff
+      label: Manager signoff
+      hint: Whether the manager has confirmed and issued the notice.
+      type: select_one
+      options:
+      - Completed
+      - Pending
       required: true
     - id: 15
-      name: date_sent
-      label: Date Sent
-      hint: null
-      type: date
-      options: []
-      required: true
+      name: employee_signoff
+      label: Employee signoff
+      hint: Whether the employee has acknowledged receipt of the notice.
+      type: select_one
+      options:
+      - Signed
+      - Not yet
+      required: false
     - id: 16
-      name: sent_by
-      label: Sent By
-      hint: Who sent the notice
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: performance_rating
-      label: Performance Rating
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
-      name: action_plan
-      label: Action Plan
-      hint: Action to take to improve employee performance
-      type: text
-      options: []
-      required: true
-    - id: 19
       name: follow_up_date
-      label: Follow Up Date
-      hint: null
+      label: Follow-up date
+      hint: The scheduled date for the next follow-up conversation, if different from the review date.
       type: date
       options: []
-      required: true
-    - id: 20
-      name: follow_up_by
-      label: Follow Up By
-      hint: Who will follow up with the employee
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: follow_up_comments
-      label: Follow Up Comments
-      hint: Comments about follow up process
-      type: text
-      options: []
-      required: true
-    - id: 22
+      required: false
+    - id: 17
       name: follow_up_status
-      label: Follow Up Status
-      hint: null
+      label: Follow-up status
+      hint: The current progress of the improvement plan.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: true
-    - id: 23
-      name: follow_up_comments
-      label: Follow Up Comments
-      hint: Comments about follow up status
+      - On track
+      - Needs attention
+      - Completed
+      - Overdue
+      required: false
+    - id: 18
+      name: follow_up_notes
+      label: Follow-up notes
+      hint: Notes from follow-up meetings about progress and adjustments to the plan.
       type: text
       options: []
-      required: true
-    - id: 24
-      name: performance_improvement_status
-      label: Performance Improvement Status
-      hint: null
+      required: false
+    - id: 19
+      name: overall_status
+      label: Overall status
+      hint: The overall status of this performance improvement notice.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Open
+      - In progress
+      - Closed
       required: true

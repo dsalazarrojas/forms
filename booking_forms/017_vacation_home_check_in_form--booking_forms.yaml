@@ -1,82 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: vacation_home_check_in_form
+    title: Vacation Home Check-In Form
     pages:
     - id: 1
       name: guest_name
-      label: Guest Name
-      hint: null
+      label: Guest Full Name
+      hint: Enter the full name of the primary guest checking in
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: arrival_date
-      label: Arrival Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: arrival_time
-      label: Arrival Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: guest_phone
-      label: Guest Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: arrival_contact_person
-      label: Arrival Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: guest_email
       label: Guest Email
-      hint: null
+      hint: Enter the email for check-in instructions and confirmation
       type: email
       options: []
-      required: false
-    - id: 7
-      name: property_keycode
-      label: Property Key Code
-      hint: null
+      required: true
+    - id: 3
+      name: guest_phone
+      label: Guest Phone
+      hint: Enter a phone number for arrival coordination
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: arrival_date
+      label: Arrival Date
+      hint: Select the date you will arrive at the property
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: arrival_time
+      label: Estimated Arrival Time
+      hint: Select your estimated arrival time so the property can be prepared
+      type: time
+      options: []
+      required: true
+    - id: 6
+      name: departure_date
+      label: Departure Date
+      hint: Select your planned departure date
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: number_of_guests
+      label: Number of Guests
+      hint: Enter the total number of guests staying, including yourself
+      type: number
+      options: []
+      required: true
     - id: 8
       name: property_address
-      label: Property Address
-      hint: null
+      label: Property Address or Name
+      hint: Enter the address or name of the vacation home you are checking into
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: property_notes
-      label: Property Notes
-      hint: null
-      type: note
+      name: arrival_contact_person
+      label: Arrival Contact Person
+      hint: Enter the name of the person you will coordinate arrival with, if different from yourself
+      type: text
       options: []
       required: false
     - id: 10
-      name: guest_notes
-      label: Guest Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: access_code_ack
+      label: Key or Access Code Instructions
+      hint: Confirm you have received or will receive the key or access code before arrival
+      type: select_one
+      options:
+      - I have received the access code
+      - Please send the access code before arrival
+      - Key will be handed over in person
+      required: true
     - id: 11
-      name: guest_signature
-      label: Guest Signature
-      hint: null
-      type: note
+      name: special_requests
+      label: Special Requests
+      hint: List any accessibility, bedding, or early check-in needs
+      type: text
       options: []
       required: false
+    - id: 12
+      name: agreement
+      label: House Rules Acknowledgment
+      hint: Confirm you have read and agree to the house rules
+      type: select_one
+      options:
+      - I have read and agree to the house rules
+      - I have questions about the house rules — please contact me
+      required: true

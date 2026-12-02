@@ -1,32 +1,33 @@
-# expert_accelerator_contact_form - Help Guide
+# Expert Accelerator Program Contact Form — Help Guide
 
 ## Purpose
-The expert accelerator contact form is designed to allow users to contact our team with any questions, comments, or concerns related to our services. This form should not be used for technical support or urgent matters, as our team is not always immediately available. Please note that the information provided in this form will be reviewed and responded to within a reasonable timeframe.
+
+This form connects you with the team behind the Expert Accelerator program — whether you're a subject-matter expert interested in joining, a company looking to engage experts, or a potential partner exploring collaboration. It collects your name, contact details, how you relate to the program, and a short description of what you need. Your answers route the message to the right team member, who replies by email within a few business days. It is a general inquiries channel, not a support desk or application system.
 
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1. Fill in your First Name and Last Name in the respective fields.
-2. Enter your Email address in the Email field.
-3. If you are representing a company, provide the Company name in the Company field.
-4. Select your Role from the options provided in the Role field.
-5. If applicable, provide your Department in the Department field.
-6. Enter your Phone number in the Phone field (optional).
-7. Write your message in the Message field.
+1. Enter your first and last name.
+2. Add the email address where you want the reply.
+3. If you're writing on behalf of an organization, enter its name under **Company or Organization**.
+4. Choose the **I Am A...** option that best describes you.
+5. Optionally note your area of expertise and a phone number.
+6. Describe what you're looking for in **How Can We Help?** and submit.
 
 ## Field-by-Field Explanation
 
-* **First Name**: Your given name. Please enter your first name as it appears on your official identification.
-* **Last Name**: Your surname. Please enter your last name as it appears on your official identification.
-* **Email**: The email address associated with your contact information. This is how our team will respond to your message.
-* **Company**: If you are representing a company, enter the name of the company.
-* **Role**: This field is to identify your position or function within the company or organization. Please select one of the provided options.
-* **Department**: This field is optional and is used to further specify your department within the company or organization.
-* **Phone**: This field is optional and should contain your phone number for further contact.
-* **Message**: This is the main message field where you can write any questions, comments, or concerns you have.
+* **First Name** (required): Your given name.
+* **Last Name** (required): Your surname.
+* **Email Address** (required): The channel our reply goes to.
+* **Company or Organization** (optional): Who you represent, if anyone.
+* **I Am A...** (required): Founder/executive, subject-matter expert, consultant/advisor, investor, student/career changer, or other — this determines routing.
+* **Area of Expertise** (optional): Your professional field, useful when matching you to program tracks.
+* **Phone Number** (optional): For conversations better handled by voice.
+* **How Can We Help?** (required): The substance of your inquiry — be specific about whether you want to join, hire, partner, or ask something else.
 
-## Tips
+## Before Publishing
 
-* Please make sure to fill in all required fields (First Name, Email) for our team to respond to your message.
-* Keep your messages clear and concise for a faster response.
+* Publish a realistic response window (for example, three business days) and an alternative contact for time-sensitive matters — this form explicitly isn't for urgent requests.
+* If you run a separate application or vetting process for experts, link to it from the confirmation message instead of letting applications pile up in this inbox.
+* Tell submitters how their information will be stored and used, and don't solicit confidential material (business plans, unreleased products) through this channel.
+* Review the **I Am A...** list each quarter against the audiences actually writing in, and adjust the options rather than silently misrouting messages.
+* If the program has eligibility requirements (credentials, minimum experience, geography), state them publicly so unqualified inquiries don't waste both sides' time.

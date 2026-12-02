@@ -1,196 +1,185 @@
 inputSchema:
   type: object
   properties:
-    title: mpox_vaccine_assessment_form
+    title: Mpox Vaccine Screening and Administration Form
     pages:
     - id: 1
       name: patient_info
       label: Patient Info
-      hint: null
+      hint: Enter the patient's full name and date of birth.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: mpox_vaccine_history
-      label: mpox_vaccine_history
-      hint: null
+      label: Mpox Vaccine History
+      hint: Note whether the patient has received any mpox or smallpox vaccine before, and when.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: symptoms
       label: Symptoms
-      hint: null
+      hint: List any current symptoms that may be related to mpox, such as rash, fever, or swollen lymph nodes.
       type: text
       options: []
       required: false
     - id: 4
       name: medical_conditions
       label: Medical Conditions
-      hint: null
+      hint: Select any conditions that may affect whether the patient should receive the mpox vaccine.
       type: select_one
       options:
-      - Idiopathic
       - Immunocompromised
       - Pregnancy
-      - Other
-      required: false
+      - Skin condition (e.g., eczema)
+      - History of allergic reaction to a prior vaccine dose
+      - None of the above
+      required: true
     - id: 5
       name: vaccine_availability
-      label: Vaccine Availability
-      hint: null
+      label: Vaccine Doses Available
+      hint: If you know how many mpox vaccine doses your clinic has on hand, enter the number.
       type: number
       options: []
       required: false
     - id: 6
       name: patient_phone
       label: Patient Phone
-      hint: null
+      hint: Enter the best phone number to reach the patient for appointment or follow-up.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: patient_email
       label: Patient Email
-      hint: null
+      hint: Enter the patient's email address if you plan to send appointment reminders or results.
       type: email
       options: []
       required: false
     - id: 8
       name: physician_info
       label: Physician Info
-      hint: null
+      hint: Enter the name and contact details of the patient's primary physician, if known.
       type: text
       options: []
       required: false
     - id: 9
       name: medical_history
       label: Medical History
-      hint: null
+      hint: Summarize relevant medical history that could affect vaccination, including recent illness or treatments.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: allergies
       label: Allergies
-      hint: null
+      hint: Select any known allergies the patient has reported.
       type: select_multiple
       options:
       - Aspirin
       - Penicillin
       - Other
-      required: false
+      - None
+      required: true
     - id: 11
       name: medical_tests
       label: Medical Tests
-      hint: null
+      hint: Note any relevant lab results or tests, such as an mpox PCR test, if available.
       type: text
       options: []
       required: false
     - id: 12
       name: vaccine_recommendation
       label: Vaccine Recommendation
-      hint: null
+      hint: Record whether vaccination is recommended for this patient based on current clinical guidance.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Maybe
-      required: false
+      - 'Yes'
+      - 'No'
+      - Undetermined
+      required: true
     - id: 13
       name: vaccine_administered
       label: Vaccine Administered
-      hint: null
-      type: select_multiple
+      hint: Confirm whether the mpox vaccine was administered during this visit.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Maybe
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
       name: vaccine_adverse_reactions
       label: Vaccine Adverse Reactions
-      hint: null
+      hint: Select any reactions observed or reported after vaccination, if the dose was given today.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
-      - Maybe
+      - Pain or swelling at injection site
+      - Fever or chills
+      - Fatigue
+      - Headache
+      - None
       required: false
     - id: 15
       name: vaccine_dosage
       label: Vaccine Dosage
-      hint: null
+      hint: Enter the dose number administered (e.g., 1 for the first dose, 2 for the second).
       type: number
       options: []
       required: false
     - id: 16
       name: physician_notes
       label: Physician Notes
-      hint: null
+      hint: Add any additional notes from the assessing clinician about eligibility or follow-up.
       type: text
       options: []
       required: false
     - id: 17
       name: patient_signature
-      label: Patient Signature
-      hint: null
+      label: Signature and Consent
+      hint: Have the patient sign to confirm the information is accurate and they consent to screening and vaccination.
       type: note
       options: []
-      required: false
+      required: true
     - id: 18
       name: date_completed
       label: Date Completed
-      hint: null
+      hint: Enter the date the assessment was completed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 19
       name: time_completed
       label: Time Completed
-      hint: null
+      hint: Enter the time the assessment was completed.
       type: time
       options: []
       required: false
     - id: 20
       name: date_received
-      label: Date Received
-      hint: null
+      label: Date Vaccine Received
+      hint: Enter the date the patient received their mpox vaccine dose, if already administered.
       type: date
       options: []
       required: false
     - id: 21
       name: time_received
-      label: Time Received
-      hint: null
+      label: Time Vaccine Received
+      hint: Enter the time the vaccine dose was administered.
       type: time
       options: []
       required: false
     - id: 22
       name: vaccine_provider
       label: Vaccine Provider
-      hint: null
+      hint: Enter the name of the clinic or professional who administered the vaccine.
       type: text
       options: []
       required: false
     - id: 23
       name: patient_address
       label: Patient Address
-      hint: null
+      hint: Enter the patient's full street address, if needed for records or follow-up.
       type: text
-      options: []
-      required: false
-    - id: 24
-      name: patient_phone
-      label: Patient Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: patient_email
-      label: Patient Email
-      hint: null
-      type: email
       options: []
       required: false

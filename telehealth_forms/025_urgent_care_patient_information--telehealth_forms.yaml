@@ -12,61 +12,119 @@
 inputSchema:
   type: object
   properties:
-    title: urgent_care_patient_information
+    title: Urgent Care Patient Information Form
     pages:
     - id: 1
-      name: patient_details
-      label: Patient Details
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter the patient's first name as it appears on a government-issued ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter the patient's last name as it appears on a government-issued ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: emergency_contacts
-      label: Emergency Contacts
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter the patient's date of birth in month, day, and year order.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: allergies
-      label: Allergies
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: A number where the care team can reach you or the patient today.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: symptoms
-      label: Symptoms
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Optional. Used for visit reminders and your after-visit summary.
+      type: email
       options: []
       required: false
     - id: 6
+      name: current_symptoms
+      label: Reason for Visit
+      hint: Briefly describe the symptoms that brought you to urgent care today.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: symptom_start_date
+      label: When Did Symptoms Start?
+      hint: Enter the date the symptoms first began.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: allergies
+      label: Allergies
+      hint: List any medication, food, or other allergies. Write "none" if there are none.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: current_medications
+      label: Current Medications
+      hint: List any medications the patient takes regularly, including doses if known. Write "none" if none.
+      type: text
+      options: []
+      required: true
+    - id: 10
       name: medical_history
       label: Medical History
-      hint: null
+      hint: Note any chronic conditions, past surgeries, or hospitalizations that are relevant.
       type: text
       options: []
       required: false
-    - id: 7
-      name: consent
-      label: Consent
-      hint: null
+    - id: 11
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: A person the care team can contact if needed.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: The phone number for the emergency contact listed above.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: insurance_provider
+      label: Insurance Provider
+      hint: Optional. The name of the patient's health insurance company, if they have one.
       type: text
       options: []
       required: false
-    - id: 8
-      name: patient_notes
-      label: Patient Notes
-      hint: null
+    - id: 14
+      name: insurance_policy_number
+      label: Insurance Policy Number
+      hint: Optional. The policy or member ID shown on the patient's insurance card.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: consent_to_treat
+      label: I Consent to Evaluation and Treatment
+      hint: Select "Yes" to consent to an evaluation and any care ordered by the provider. A parent or guardian must answer for a minor patient.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 16
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Anything else the care team should know before your visit.
       type: text
       options: []
       required: false

@@ -1,67 +1,57 @@
 inputSchema:
   type: object
   properties:
-    title: sunday-night-football-rsvp-form
+    title: Sunday Night Football RSVP
     pages:
     - id: 1
-      name: player_information
-      label: Player Information
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 2
       name: player_name
-      label: player-name
-      hint: null
+      label: Player Name
+      hint: Your full name so the organizer knows who is responding.
       type: text
       options: []
       required: true
-    - id: 3
-      name: availability
-      label: Availability
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: availability
-      label: player-availability
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
+    - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: Email address for event updates and reminders.
       type: email
       options: []
       required: true
-    - id: 6
+    - id: 3
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: A number the organizer can reach you at on game day, if needed.
       type: text
       options: []
-      required: true
-    - id: 7
-      name: availability
-      label: availability
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false
-    - id: 8
-      name: availability
-      label: availability
-      hint: null
+    - id: 4
+      name: attending
+      label: Will You Attend?
+      hint: Let the organizer know if you can make this week's game.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - "Yes, I'll Be There"
+      - "No, I Can't Make It"
+      - Maybe
+      required: true
+    - id: 5
+      name: guests
+      label: Number of Guests
+      hint: How many people will be joining you, if guests are allowed.
+      type: number
+      options: []
+      required: false
+    - id: 6
+      name: availability_notes
+      label: Availability Notes
+      hint: Note any time constraints, arrival time, or scheduling conflicts.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: comments
+      label: Comments
+      hint: Anything else, such as a position preference or equipment needs.
+      type: text
+      options: []
       required: false

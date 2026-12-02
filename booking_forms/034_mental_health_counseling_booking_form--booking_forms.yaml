@@ -12,190 +12,106 @@
 inputSchema:
   type: object
   properties:
-    title: mental_health_counseling_booking_form
+    title: Mental Health Counseling Booking Form
     pages:
     - id: 1
-      name: form_information
-      label: Client Information
-      hint: Please provide your information to book your appointment.
+      name: client_name
+      label: Full Name
+      hint: Enter your name as you'd like it to appear on your appointment record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: client_name
-      label: Client Name
-      hint: null
+      name: client_age
+      label: Age
+      hint: Your age helps us match you with the right counselor.
       type: text
       options: []
       required: false
     - id: 3
-      name: client_phone
-      label: Client Phone
-      hint: Enter your phone number.
-      type: text
+      name: client_email
+      label: Email Address
+      hint: We'll send your confirmation and appointment reminders to this email.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: therapist
-      label: Therapist
-      hint: null
+      name: client_phone
+      label: Phone Number
+      hint: A number the counseling office can use to reach you about your appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: available_dates
-      label: Availability
-      hint: null
-      type: select_multiple
+      name: session_type
+      label: Session Type
+      hint: Choose the type of session you'd like to book.
+      type: select_one
       options:
-      - '2022-01-01'
-      - '2022-01-02'
-      - '2022-01-03'
-      required: false
+      - Individual Session
+      - Couples Session
+      - Family Session
+      - Group Session
+      - Telehealth Consultation
+      required: true
     - id: 6
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
+      name: preferred_counselor
+      label: Preferred Counselor
+      hint: Optional - name a specific counselor if you already have one in mind.
+      type: text
       options: []
       required: false
     - id: 7
-      name: end_time
-      label: End Time
-      hint: null
+      name: appointment_date
+      label: Appointment Date
+      hint: Pick the date for your session.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: start_time
+      label: Start Time
+      hint: Pick the time you'd like your session to begin.
       type: time
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 9
       name: session_length
       label: Session Length
-      hint: null
+      hint: Choose how long your session should last.
       type: select_one
       options:
-      - '30'
-      - '60'
-      - '90'
-      required: false
-    - id: 9
-      name: booking_notes
-      label: Booking Notes
-      hint: Enter any additional notes for your booking.
-      type: text
-      options: []
-      required: false
+      - 30 minutes
+      - 60 minutes
+      - 90 minutes
+      required: true
     - id: 10
-      name: form_information
-      label: Booking Summary
-      hint: null
+      name: appointment_location
+      label: Appointment Location
+      hint: Enter the office address, room, or video link where your session will take place.
       type: text
       options: []
       required: false
     - id: 11
-      name: confirm_booking
-      label: Confirm Booking
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      name: reason_for_session
+      label: Reason for Your Session
+      hint: Briefly share what you'd like to focus on so your counselor can prepare.
+      type: text
+      options: []
+      required: true
     - id: 12
-      name: cancel_booking
-      label: Cancel Booking
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: booking_notes
+      label: Additional Notes
+      hint: Anything else the counseling office should know about your booking.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: email
-      label: Email
-      hint: Enter your email address.
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: client_email
-      label: Client Email
-      hint: Enter your email address.
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: notes
-      label: Session Notes
-      hint: Enter any additional notes for the session.
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: appointment_date
-      label: Appointment Date
-      hint: Select the appointment date.
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: appointment_time
-      label: Appointment Time
-      hint: Select the appointment time.
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: appointment_location
-      label: Appointment Location
-      hint: Enter the appointment location.
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: client_address
-      label: Client Address
-      hint: Enter your address.
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: client_city
-      label: Client City
-      hint: Enter your city.
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: client_state
-      label: Client State
-      hint: Enter your state.
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: client_zip
-      label: Client Zip
-      hint: Enter your zip.
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: client_country
-      label: Client Country
-      hint: Enter your country.
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: session_type
-      label: Session Type
-      hint: Select the session type.
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: client_age
-      label: Client Age
-      hint: Enter your age.
-      type: text
-      options: []
-      required: false
+      name: confirm_booking
+      label: Confirm Booking Request
+      hint: Select yes to confirm the details above are correct and to submit your booking request.
+      type: select_one
+      options:
+      - Yes, confirm my booking
+      - No, I want to review first
+      required: true

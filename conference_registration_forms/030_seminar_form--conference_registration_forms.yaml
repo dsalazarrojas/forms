@@ -1,66 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: seminar_form
+    title: Seminar Registration Form
     pages:
     - id: 1
-      name: attendee_information
-      label: attendee_information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: 'Enter the name exactly as it should appear on your registration badge.'
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: seminar_details
-      label: seminar_details
-      hint: null
+      name: email
+      label: Email Address
+      hint: 'Use the email you want your confirmation and seminar materials sent to, necessary for updates.'
       type: text
       options: []
       required: true
     - id: 3
-      name: registration_info
-      label: registration_info
-      hint: Please note that once you register, you will not be able to make any changes
-        to your registration.
+      name: organization
+      label: Company or Organization
+      hint: 'Enter the name of your company or employer, or skip if attending as an individual.'
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: attendee_questions
-      label: attendee_questions
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: 'Optional: your current role so presenters can tailor the material to your audience.'
       type: text
       options: []
       required: false
     - id: 5
-      name: payment_info
-      label: payment_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: seminar_attendee
-      label: seminar_attendee
-      hint: null
-      type: select_multiple
+      name: seminar_session
+      label: Which seminar session are you registering for?
+      hint: 'Choose the specific session you plan to attend.'
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Morning session
+      - Afternoon session
+      - All-day package
+      required: true
+    - id: 6
+      name: registration_tier
+      label: Registration tier
+      hint: 'Pick the package size. Group pricing applies when you register three or more people.'
+      type: select_one
+      options:
+      - Standard
+      - Premium
+      - Group (3+ people)
+      required: true
     - id: 7
-      name: payment_details
-      label: payment_details
-      hint: null
+      name: attendance_date
+      label: Date you plan to attend
+      hint: 'Select the date of your seminar session from the calendar.'
       type: text
       options: []
       required: true
     - id: 8
-      name: seminar_attendee
-      label: seminar_attendee
-      hint: null
-      type: select_multiple
+      name: payment_method
+      label: Payment method
+      hint: 'Choose how you''ll pay. Payment details are handled separately on the secure checkout page.'
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Credit card
+      - Debit card
+      - Bank transfer
+      - Invoice (approved accounts only)
+      required: true
+    - id: 9
+      name: dietary_restrictions
+      label: Dietary restrictions
+      hint: 'Let us know about allergies or dietary needs for any catered break. Not required if not applicable.'
+      type: text
+      options: []
       required: false
+    - id: 10
+      name: accessibility_needs
+      label: Accommodations needed
+      hint: 'Optional: tell us about wheelchair access, hearing, or other accommodation needs for the venue.'
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: questions
+      label: Questions for the organizers
+      hint: 'Optional: submit any questions about parking, materials, or schedule before attend.'
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: confirm_registration
+      label: Confirm key names and contact information on file
+      hint: 'Please check this box to confirm that the names above and that you consent to register for the selected seminar.'
+      type: select_one
+      options:
+      - I confirm
+      required: true

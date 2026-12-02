@@ -1,48 +1,32 @@
-# graphics_configuration_survey - Help Guide
+# Graphics Configuration Feedback Survey - Help Guide
+
 ## Purpose
-The graphics configuration survey is designed to collect feedback on your graphics settings, display preferences, and overall satisfaction with our product. This will help us improve and tailor our graphics configuration options to better meet your needs.
+Use this survey to tell the product team about your graphics experience so they can improve the configuration options in the next release. It is filled out by anyone who uses the product, and it collects which GPU and display setup you run, how hard the product works your graphics processor, and any glitches or preferences you've noticed. The team uses the answers to decide which GPUs, resolutions, and refresh rates to support and test.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the required fields, marked with an asterisk (*) or a red asterisk.
-2. Select your answer from the dropdown menus for questions that require a selection.
-3. Enter your thoughts and comments in the text fields as needed.
-4. Submit your feedback when you're finished.
+1. Answer the hardware questions about the machine you actually run the product on.
+2. If you are unsure about a spec, choose "Not sure" rather than guessing.
+3. Use the free-text fields to describe concrete problems, such as crashes or screen tearing, with the steps that caused them.
+4. Share your email only if you want a reply about your feedback.
 
 ## Field-by-Field Explanation
+* **Your Name** (`name`, text, optional): Who submitted the feedback.
+* **Email Address** (`email`, email, optional): Only used to reply to your feedback.
+* **GPU Model** (`gpu_model`, select_one, required): The graphics processor in your system.
+* **GPU Usage Level** (`gpu_usage_level`, select_one, required): How heavily the product uses your GPU during normal use.
+* **Display Resolution** (`display_resolution`, select_one, required): Your monitor's native resolution.
+* **Display Refresh Rate** (`display_refresh_rate`, select_one, required): Your monitor's refresh rate, or "Not sure".
+* **Graphics Issues** (`gpu_issues`, text, optional): Specific glitches, crashes, or performance problems.
+* **Display Preferences** (`display_preferences`, text, optional): Settings like scaling, HDR, or windowed mode you'd like.
+* **Overall Satisfaction** (`satisfaction`, select_one, required): Your overall rating of the graphics options.
+* **Additional Comments** (`comments`, text, optional): Anything else worth sharing.
 
-* **User Information** (Text)
-	+ This field is for general information, such as your name and any other relevant details you'd like to share.
-* **Graphics Settings** (Text)
-	+ Describe your current graphics settings and any issues you're experiencing.
-* **Display Preferences** (Text)
-	+ Tell us about your display preferences, such as resolution and refresh rate.
-* **Overall Satisfaction** (Text)
-	+ Share your overall satisfaction with our product and provide any comments or suggestions.
-* **GPU Model** (Select One)
-	+ Select your graphics processing unit (GPU) model from the list: AMD Radeon, NVIDIA GeForce, or Other.
-* **GPU Usage Level** (Select Multiple)
-	+ Choose the level of GPU usage you experience with our product: Low, Medium, High.
-* **Display Resolutions** (Select Multiple)
-	+ Select your preferred display resolution: 1080p, 1440p, 2160p.
-* **Display Refresh Rate** (Select Multiple)
-	+ Choose your preferred display refresh rate: 30, 60, 120.
-* **Overall Satisfaction** (Select One)
-	+ Rate your overall satisfaction with our product: Very Dissatisfied, Neutral, Very Satisfied.
-* **Comments** (Text)
-	+ Share any comments or feedback you have about our product.
-* **Email** (Email)
-	+ Enter your email address for us to contact you (if needed).
-* **Phone** (Text)
-	+ Provide your phone number (if you'd like to be contacted).
-* **User Comments** (Text)
-	+ Share any additional comments or feedback about our product.
-* **Comments on GPU usage** (Text)
-	+ Provide any comments or suggestions about GPU usage.
-* **Comments on Display Needs** (Text)
-	+ Share any comments or feedback about display needs or settings.
-* **Comments on Overall Satisfaction** (Text)
-	+ Share any comments or feedback about overall satisfaction.
-* **Other Comments** (Text)
-	+ Add any other comments or suggestions for improvement.
+## Tips
+* Mention your exact GPU model and driver version in the Graphics Issues field when describing a bug; it helps reproduce the problem.
+* Include the steps you took right before an issue happened, such as changing resolution or enabling HDR.
+* Be specific about what you'd want to change in Display Preferences rather than using general phrases.
+
+## Before publishing
+* This survey collects self-reported feedback only; it is not a performance benchmark, so results must not be presented as measured GPU performance data.
+* If you collect email addresses, say so in your privacy notice and make clear they are only used to follow up on feedback.
+* Keep the GPU and display options up to date with the hardware you actually support, since respondents can only pick from the listed choices.

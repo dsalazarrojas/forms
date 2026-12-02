@@ -1,56 +1,29 @@
-# the_isis_vortex - Help Guide
+# The Isis Vortex Game Session Form - Help Guide
+
 ## Purpose
-This form is designed to help game administrators or managers create and manage game events, including game concepts, player roles, and game-related activities such as start and end times.
+This form registers players for a tabletop or live-action session of "The Isis Vortex," an imaginative game scenario. It is used by players to sign up for a specific session and by the game master to organize roster, roles, location, and schedule. The form collects session identification, game master and player contact, role selection, location, timing, and scenario notes.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review each field carefully and enter the required information.
-2. Enter the game concept, a brief description of the game.
-3. Select the player role for the game (Yes or No).
-4. Enter the game location.
-5. Provide a mission briefing for the game (optional).
-6. Enter the date and time for the game.
-7. Enter the time of day for the game (optional).
-8. Provide any additional notes about the game.
-9. Enter the player's email address.
-10. Enter the player's phone number.
-11. Enter the game master's name.
-12. Enter the game master's email address.
-13. Enter the game master's phone number.
-14. Enter the start time of the game (optional).
-15. Enter the end time of the game (optional).
-16. Select the player's status (Active or Inactive).
-17. If necessary, provide additional information about the player's status.
-18. Select the game master's status (Active or Inactive).
-19. If necessary, provide additional information about the game master's status.
-20. Select the player's previous status (Active or Inactive).
-21. If necessary, provide additional information about the player's previous status.
-22. Select the game master's previous status (Active or Inactive).
-23. If necessary, provide additional information about the game master's previous status.
-24. Enter the starting point of the game.
-25. Enter the ending point of the game.
-26. Select whether the game has specific weather conditions (Yes or No).
+1. Enter the session name, the game master's name and email, and your own player name and email.
+2. Choose your player role and enter the session location.
+3. Provide the session date, start time, and optionally the end time.
+4. Optionally add setup context for the game master, mission or scenario notes, your current status, and any additional notes.
 
 ## Field-by-Field Explanation
-* **Game Concept** (`game_concept`, `text`, required): A brief description of the game.
-* **Player Role** (`player_role`, `select_one`, required): Select Yes or No to indicate the player's role in the game.
-* **Game Location** (`game_location`, `text`, required): Enter the location where the game will take place.
-* **Mission Briefing** (`mission_briefing`, `text`, optional): Provide a detailed description of the game's objectives and goals.
-* **Date and Time** (`date_time`, `date`, required): Enter the date and time for the game.
-* **Time of Day** (`time_of_day`, `time`, optional): Enter the time of day for the game.
-* **Notes** (`notes`, `note`, required): Enter any additional comments or notes about the game.
-* **Player Email** (`player_email`, `email`, required): Enter the player's email address.
-* **Player Phone** (`player_phone`, `text`, required): Enter the player's phone number.
-* **Game Master Name** (`game_master_name`, `text`, required): Enter the game master's name.
-* **Game Master Email** (`game_master_email`, `email`, required): Enter the game master's email address.
-* **Game Master Phone** (`game_master_phone`, `text`, required): Enter the game master's phone number.
-* **Game Start Time** (`game_start_time`, `time`, optional): Enter the start time of the game.
-* **Game End Time** (`game_end_time`, `time`, optional): Enter the end time of the game.
-* **Player Status** (`player_status`, `select_multiple`, required): Select the player's status (Active or Inactive).
-* **Player Previous Status** (`player_previous_status`, `select_multiple`, required): Select the player's previous status (Active or Inactive).
-* **Game Master Status** (`game_master_status`, `select_multiple`, required): Select the game master's status (Active or Inactive).
-* **Game Master Previous Status** (`game_master_previous_status`, `select_multiple`, required): Select the game master's previous status (Active or Inactive).
-* **Game Starting Point** (`game_starting_point`, `text`, optional): Enter the starting point of the game.
-* **Game Ending Point** (`game_ending_point`, `text`, optional): Enter the ending point of the game.
-* **Game Weather** (`game_weather`, `select_one`, required): Select whether the game has specific weather conditions (Yes or No).
+- **Session Name** (`session_name`, text, required): Title or identifier for this game session.
+- **Game Master Name** (`game_master_name`, text, required): Person running the session.
+- **Game Master Email** (`game_master_email`, email, optional): Contact for the game master.
+- **Player Name** (`player_name`, text, required): Your character or display name.
+- **Player Email** (`player_email`, email, optional): For session updates.
+- **Player Role** (`player_role`, select_one, required): Explorer, Guardian, Seeker, Scholar, or Observer.
+- **Session Location** (`session_location`, text, required): Where the session will be held.
+- **Session Date** (`session_date`, date, required): Date of the session.
+- **Session Start Time** (`session_start_time`, time, required): Scheduled start.
+- **Session End Time** (`session_end_time`, time, optional): Scheduled end.
+- **What Should the Game Master Know About Your Setup?** (`player_setup`, text, optional): Character background, items, or starting conditions.
+- **Mission or Scenario Notes** (`mission_notes`, text, optional): Preferences or notes about the scenario.
+- **Current Player Status** (`player_status`, select_one, optional): Active, On Hold, or Inactive for this session.
+- **Additional Notes** (`additional_notes`, text, optional): Anything else about the booking.
+
+## Before Publishing
+This is a recreational game registration form — it is not affiliated with any educational, governmental, or commercial certification and makes no claim to represent real historical or archaeological content despite the thematic name. Keep participant contact information private and use it only for session coordination. If sessions involve in-person gatherings, include clear location, time, and safety expectations outside this form, and ensure any fees, age expectations, or venue rules are communicated separately before participants attend. The title "The Isis Vortex" is a fictional game reference and should not be confused with any real-world organization or place.

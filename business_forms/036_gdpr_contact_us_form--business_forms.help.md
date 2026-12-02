@@ -1,29 +1,23 @@
-# gdpr_contact_us_form - Help Guide
+# GDPR Contact and Data Request Form - Help Guide
+
 ## Purpose
-The GDPR Contact Us form is designed to collect and manage personal data in accordance with the General Data Protection Regulation. It is intended for customers, partners, and internal staff to submit requests or inquiries related to GDPR.
+
+The GDPR Contact and Data Request Form lets individuals exercise their rights under the General Data Protection Regulation, such as requesting access to, correction of, or deletion of their personal data. It is used by customers, employees, or other data subjects who want to contact the organization about how their personal data is handled. The form collects identity, request type, and details needed to locate and process the request.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in the required fields, marked with an asterisk (\*).
-2. Provide your full name and a valid email address in the "Full Name" and "Email" fields, respectively.
-3. Enter your phone number in the "Phone" field, if applicable.
-4. In the "Message" field, describe your GDPR-related inquiry or request.
-5. If you have a specific date or time constraint, enter it in the "Date" and "Time" fields, respectively.
-6. If you need to select one of the provided options, choose from the "Select" dropdown menu. For example, if you are asking about data protection, choose "Yes" to indicate that you are looking for data protection advice.
-7. If you need to select multiple options, use the "Select 2" dropdown menu to choose from the available options. For example, if you are asking about data protection and data privacy, choose both "Yes" options.
-8. Add any additional comments or information in the "Note" field, if necessary.
+Enter your full name and the email address associated with your account or prior interactions. Select the type of GDPR request you are making and describe it in the details field. Optionally add a phone number and preferred contact method, then confirm that you understand identity verification may be required before submitting.
 
 ## Field-by-Field Explanation
-* **Full Name** (`name`, `text`, required): This field is where you enter your full name, as it will be displayed on our records and communication with you.
-* **Email** (`email`, required): This is your valid email address that we will use to respond to your inquiry.
-* **Phone** (`text`, optional): If you have a phone number, enter it here so we can contact you if needed.
-* **Message** (`text`, required): Describe your GDPR-related inquiry or request in this field.
-* **Date** (`date`, optional): If you have a specific date constraint or deadline for your inquiry, enter it here.
-* **Time** (`time`, optional): If you have a specific time constraint or deadline for your inquiry, enter it here.
-* **Select** (`select_one`, optional): Choose "Yes" if you are looking for advice or information about data protection, "No" if you are not, or "Other" if your request is not related to data protection.
-* **Select 2** (`select_multiple`, optional): Choose one or both of the available options if you have multiple inquiries or requests. This field is not for "Other" options, use the "Select" field for those.
-* **Note** (`note`, optional): Add any additional comments or information related to your GDPR inquiry.
-* **Email 2** (`email`, optional): This is a secondary email address that we can use to contact you, if desired.
-* **Phone 2** (`text`, optional): This is a secondary phone number that we can use to contact you, if desired.
-* **Other Selects** (`select_multiple`, optional): This field is not applicable as it is not used in the form.
+
+- **Full Name** (`full_name`, text, required): Enter your full name as it appears in our records.
+- **Email Address** (`email`, email, required): Enter the email address associated with your account or request.
+- **Type of Request** (`request_type`, select one, required): Select the type of data protection request — access, correction, deletion, objection, portability, or a general question.
+- **Details of Your Request** (`message`, text, required): Describe your request in enough detail for us to locate the relevant data.
+- **Phone Number** (`phone`, text, optional): Enter a phone number where we can reach you if we need to verify your identity.
+- **Preferred Contact Method** (`preferred_contact`, select one, optional): Select whether you prefer to be contacted by email or phone.
+- **Identity Verification Consent** (`verification_consent`, select one, required): Confirm that you understand we may need to verify your identity before processing this request.
+
+## Before Publishing
+
+This form is a request intake tool, not a guarantee of any specific outcome — each request must be assessed under applicable GDPR provisions, timelines, and exceptions. Do not use this form to collect sensitive identity documents; handle verification through a separate secure process. State your response timeframe (for example, one month) and how requesters will be notified of progress. Limit access to submissions, retain them only as long as required for compliance records, and have your data protection officer or legal advisor review the request types and wording before publishing. Do not imply that submitting this form alone satisfies all GDPR compliance obligations.

@@ -5,130 +5,125 @@ inputSchema:
     pages:
     - id: 1
       name: event_reg_form
-      label: Event Registration Form
-      hint: null
-      type: text
-      options: []
+      label: Event Registration Form Completed?
+      hint: Select Yes if you have already completed the retreat's registration form, or No if you still need to.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 2
       name: deposit_details
       label: Deposit Details
-      hint: null
+      hint: Describe the deposit arrangement, such as the amount due and the due date.
       type: text
       options: []
       required: false
     - id: 3
       name: attendee_name
       label: Attendee Name
-      hint: null
+      hint: Enter your full name as it should appear on the retreat's reservation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: attendee_email
       label: Attendee Email
-      hint: null
+      hint: Enter the email address where we should send the deposit confirmation and receipt.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: attendee_phone
       label: Attendee Phone
-      hint: null
+      hint: 'Optional: a phone number where the retreat organizers can reach you.'
       type: text
       options: []
       required: false
     - id: 6
       name: commitment
-      label: Commitment
-      hint: null
+      label: Commitment Statement
+      hint: Type a short statement confirming that you commit to attending the retreat and to paying the deposit as described above.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: 'Choose how you plan to pay the deposit: Bank Transfer, Bank Draft, or Other.'
       type: select_one
       options:
       - Bank Transfer
       - Bank Draft
       - Other
-      required: false
+      required: true
     - id: 8
       name: payment_terms
       label: Payment Terms
-      hint: null
+      hint: Summarize the payment terms you agree to, such as the balance due date and the cancellation policy.
       type: text
       options: []
       required: false
     - id: 9
       name: attendee_dob
       label: Attendee Date of Birth
-      hint: null
+      hint: 'Optional: enter your date of birth if the retreat requires it for age verification.'
       type: date
-      options: []
-      required: false
-    - id: 10
-      name: attendee_dob_time
-      label: Attendee Date of Birth Time
-      hint: null
-      type: time
       options: []
       required: false
     - id: 11
       name: note
-      label: Note
-      hint: null
+      label: Additional Notes
+      hint: Add any other information the retreat organizers should know about your deposit or attendance.
       type: note
       options: []
       required: false
     - id: 12
       name: event_details
       label: Event Details
-      hint: null
+      hint: Briefly describe the retreat, such as the theme, what is included, and the dates.
       type: text
       options: []
       required: false
     - id: 13
       name: event_date
       label: Event Date
-      hint: null
+      hint: Select the start date of the retreat.
       type: date
       options: []
-      required: false
+      required: true
     - id: 14
       name: event_start_time
       label: Event Start Time
-      hint: null
+      hint: Select the time the retreat begins.
       type: time
       options: []
       required: false
     - id: 15
       name: event_end_time
       label: Event End Time
-      hint: null
+      hint: Select the time the retreat ends.
       type: time
       options: []
       required: false
     - id: 16
       name: event_location
       label: Event Location
-      hint: null
+      hint: Enter the venue or location where the retreat will be held.
       type: text
       options: []
       required: false
     - id: 17
       name: event_organizer
       label: Event Organizer
-      hint: null
+      hint: Enter the name of the organizer contact for the retreat.
       type: text
       options: []
       required: false
     - id: 18
       name: event_capacity
       label: Event Capacity
-      hint: null
+      hint: Enter the total number of spots available for the retreat, if you know it.
       type: number
       options: []
       required: false

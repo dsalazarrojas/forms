@@ -1,24 +1,22 @@
 # Procedures Review Feedback Survey - Help Guide
 ## Purpose
-This form is designed to gather feedback from staff and stakeholders about the procedures in place. Your input is valuable and will help us improve the procedures.
+This form collects feedback from managers, supervisors, and team members about the workplace procedures currently in place. It is used to learn which steps of each procedure work well, which are confusing or outdated, and how consistently the team follows them. The responses help the management team decide which procedures to update and which to keep as they are.
 
 ## How To Complete This Form
-To complete this form, simply select the relevant options for each question and provide your feedback. Please make sure to review each field carefully and provide as much detail as possible.
+Answer each question based on your experience with the procedures you use in your day-to-day work. Describe real examples where you can, and base your ratings on the procedures as they are currently written and followed. This should take about five minutes, and your answers will be reviewed as a group along with other responses.
 
 ## Field-by-Field Explanation
-* **Staff survey** (Select one): Choose the role that best represents your position in the team. Options: Team Member, Supervisor, Manager.
-* **Stakeholder survey** (Select one or multiple): Choose the types of stakeholders that best represent your audience. Options: Stakeholder, Other.
-* **Staff survey 5** (Text): Describe your experience with the procedures. Please provide as much detail as possible.
-* **Stakeholder survey 5** (Text): Describe your experience with the procedures. Please provide as much detail as possible.
-* **Prophets survey 5** (Date): Note the date of your experience with the procedures.
-* **Overall score** (Number): Provide your score out of 10 for the procedures.
-* **Overall Rating** (Number): Rate the procedures on a scale of 1-10.
-* **Feedback** (Note): Share your thoughts and comments about the procedures. Please provide any suggestions or ideas for improvement.
-* **What do you like about the procedures?** (Text): Describe what you like about the procedures. Please be specific.
-* **Stakeholder survey 1** (Note): Share any comments or feedback about the procedures.
-* **Additional Comments** (Text): Provide any additional comments or feedback about the procedures.
-* **Prophets survey comments** (Note): Share any comments or feedback about the procedures.
-* **Staff survey** (Select one): Choose the role that best represents your position in the team. Options: Team Member, Supervisor, Manager.
-* **Stakeholder survey** (Select multiple): Choose the types of stakeholders that best represent your audience. Options: Stakeholder, Other.
-* **Staff survey prophets** (Select multiple): Choose whether the procedures are being followed or not. Options: Yes, No.
-* **Prophets survey** (Select one): Choose the role that best represents your position in the team. Options: Team Member, Supervisor, Manager.
+* **What is your role?** (Required, select one): Choose Manager, Supervisor, or Team Member so feedback can be grouped by role.
+* **How clear are the current procedures?** (Required, select one): Rate how easy the written procedures are to understand on a scale from 1 (very unclear) to 5 (very clear).
+* **How effective are the procedures in practice?** (Required, select one): Rate how well the procedures work when followed day to day, from 1 (not at all effective) to 5 (highly effective).
+* **Are the procedures usually followed by your team?** (Required, select one): Choose Yes, No, or Sometimes to indicate how consistently the team follows the procedures.
+* **What do you like about the procedures?** (Required, text): Describe the parts of the procedures that work well and should be kept as they are.
+* **What could be improved about the procedures?** (Required, text): Describe any steps that are confusing, outdated, or that you would change.
+* **Additional Comments** (Optional, text): Add any other feedback or suggestions that were not covered by the earlier questions.
+* **Contact Email** (Optional, email): Provide your email only if you are willing to be contacted to discuss your feedback further.
+
+## Before Publishing
+- Decide whether responses will be anonymous or attributed. If you promise anonymity, make sure no role or identifying text in the open questions can be traced back to an individual, and remove the optional contact email field if complete anonymity is required.
+- Confirm who will read and act on the results and set a review timeline, so participants know their feedback leads to an actual decision and are more likely to complete the survey.
+- Let respondents know how long their answers will be kept and how the summary will be used before they submit.
+- Survey responses reflect individual opinions and are not a decision, an audit, or a formal measure of performance; do not present the results as such.

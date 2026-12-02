@@ -1,136 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: declaration_of_presence_form
+    title: Declaration of Presence
     pages:
     - id: 1
-      name: name
-      label: name
-      hint: null
+      name: full_name
+      label: Full Legal Name
+      hint: Your name as it would appear on an official attendance record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Used to send you a copy of your declaration and any follow-up questions.
       type: email
       options: []
       required: true
     - id: 3
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional — only needed if the organizer may have to reach you quickly about this visit.
       type: text
       options: []
       required: false
     - id: 4
       name: date_of_visit
-      label: date_of_visit
-      hint: null
+      label: Date of Visit
+      hint: The date you were present at the location.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: time_of_visit
-      label: time_of_visit
-      hint: null
+      label: Arrival Time
+      hint: Your approximate arrival time.
       type: time
       options: []
       required: true
     - id: 6
       name: duration_of_visit
-      label: duration_of_visit
-      hint: null
+      label: Duration of Visit (Minutes)
+      hint: Roughly how long you stayed, in whole minutes. Estimate if unsure.
       type: number
       options: []
       required: false
     - id: 7
       name: mode_of_transport
-      label: mode_of_transport
-      hint: Please choose mode of transport
+      label: Mode of Transport
+      hint: How you traveled to the location.
       type: select_one
       options:
       - Walk
       - Drive
-      - By Bike
+      - Bicycle
+      - Public Transit
       - Other
       required: false
     - id: 8
       name: mode_of_transport_other
-      label: mode_of_transport_other
-      hint: Other mode of transport
+      label: Other Mode of Transport
+      hint: If you selected Other, describe how you traveled (e.g., rideshare, motorcycle).
       type: text
       options: []
       required: false
     - id: 9
-      name: mode_of_transport_other_detail
-      label: mode_of_transport_other_detail
-      hint: Please provide additional details about other mode of transport
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: location
-      label: location
-      hint: Select all relevant locations
+      label: Location(s) Visited
+      hint: Select every area or venue where your presence is being declared.
       type: select_multiple
       options:
       - Office
-      - School
-      - Event
+      - School or Campus
+      - Event Venue
       - Other
       required: true
-    - id: 11
+    - id: 10
       name: location_other
-      label: location_other
-      hint: Other location
+      label: Other Location
+      hint: If you selected Other, name the specific building, room, or venue.
       type: text
       options: []
       required: false
-    - id: 12
-      name: location_other_location
-      label: location_other_location
-      hint: Please provide additional details about other locations
-      type: text
-      options: []
-      required: false
-    - id: 13
+    - id: 11
       name: purpose_of_visit
-      label: purpose_of_visit
-      hint: Select the purpose of visit
+      label: Purpose of Visit
+      hint: The main reason you were present.
       type: select_one
       options:
       - Meeting
       - Training
       - Event
+      - Site Visit
       - Other
       required: true
-    - id: 14
+    - id: 12
       name: purpose_of_visit_other
-      label: purpose_of_visit_other
-      hint: Other purpose of visit
+      label: Other Purpose of Visit
+      hint: If you selected Other, briefly state the reason for your visit.
       type: text
       options: []
       required: false
-    - id: 15
-      name: purpose_of_visit_other_detail
-      label: purpose_of_visit_other_detail
-      hint: Please provide additional details about other purpose of visit
-      type: text
+    - id: 13
+      name: declaration_statement
+      label: Declaration
+      hint: By submitting this form, you declare that the details above are true and accurately record your presence at the date, time, and location(s) stated.
+      type: note
       options: []
       required: false
-    - id: 16
-      name: signature
-      label: signature
-      hint: Signature of prophet
-      type: note
-      options: []
-      required: true
-    - id: 17
-      name: signature_2
-      label: signature_2
-      hint: Signature of prophet 2
-      type: note
-      options: []
-      required: true

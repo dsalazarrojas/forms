@@ -1,33 +1,38 @@
-# kyc_follow_up_questionnaire - Help Guide
+# KYC Information Update Questionnaire — Help Guide
+
 ## Purpose
-The KYC follow-up questionnaire is used to update a business's information in our system. It helps us ensure that the information we have on file is accurate and up-to-date.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This questionnaire helps regulated businesses keep know-your-customer records current by asking clients to confirm or update the business details on file. It is used by compliance or onboarding teams to refresh business identity, contact information, and change history on a periodic or event-driven basis. It collects current business identity, contact person details, any changed fields, and a reference to supporting documents.
 
-* Ensure you have the necessary documents and information required for the updates.
-* Enter the requested information in the corresponding fields.
-* Review and submit the form to update your business's information.
+## How to Complete This Form
+
+1. Enter the business legal name and registration number so compliance can match your file, plus the original onboarding date if you know it.
+2. Provide the contact person and email for follow-up.
+3. Fill in only the updated fields that have actually changed; leave others blank.
+4. Select what has changed, describe each change with its effective date, and list supporting documents you will provide separately.
 
 ## Field-by-Field Explanation
-* **Onboarding Date**: This field is where you enter the date of your initial onboarding with us.
-* **Business Name**: Enter the current name of your business.
-* **Business Address**: Enter the current address of your business.
-* **Business Phone**: Enter the current phone number of your business.
-* **Updated Business Name**: If your business name has changed, enter the new name here.
-* **Updated Business Address**: If your business address has changed, enter the new address here.
-* **Updated Business Phone**: If your business phone number has changed, enter the new number here.
-* **Updated Onboarding Date**: If your initial onboarding date was incorrect, enter the correct date here.
-* **Updated Business Status**: Select the current status of your business (Active, Suspended, or Terminated).
-* **Reason for Change**: If you are making changes to your business's information, select the reason for the change (Updated business address, Updated business name, or Updated business phone number).
-* **Updated Reason for Change**: If the reason for change has changed, select the new reason here.
-* **Updated Business Email**: Enter the current email address of your business.
-* **Updated Business Website**: Enter the current website of your business.
-* **Updated Business Fiscal Account**: Enter the fiscal account number of your business (if applicable).
-* **Updated Business IBAN**: Enter the IBAN number of your business (if applicable).
-* **Updated Business Phone**: Enter the updated phone number of your business (if changed).
+
+* **About This Update** (`intro_note`, note, optional): Reminder to update only what has changed and to provide documents separately.
+* **Business Legal Name** (`business_name`, text, required): Legal name as on file.
+* **Business Registration Number** (`business_registration_number`, text, required): Company or registration number for file matching.
+* **Original Onboarding Date** (`onboarding_date`, date, optional): When the relationship was first established.
+* **Contact Person** (`contact_person`, text, required): Person submitting the update.
+* **Contact Email** (`contact_email`, email, required): Follow-up email for compliance.
+* **Updated Business Address** (`updated_business_address`, text, optional): New address only if changed.
+* **Updated Business Phone** (`updated_business_phone`, text, optional): New phone only if changed.
+* **Updated Business Email** (`updated_business_email`, email, optional): New business email only if changed.
+* **Updated Business Website** (`updated_business_website`, text, optional): New or corrected website.
+* **What Has Changed?** (`what_has_changed`, select_multiple, required): Select all changes, or confirm no changes.
+* **Details of Changes** (`change_details`, text, optional): Brief description of each change and effective date.
+* **Supporting Documents Reference** (`supporting_documents`, text, optional): List documents to be provided separately.
 
 ## Tips
-- Make sure to enter accurate information to avoid delays in processing your updates.
-- If you are unsure about any field, please contact us for clarification.
-- We appreciate your prompt completion and submission of this form to ensure our records are up-to-date and accurate.
+
+* Update only changed fields — leaving unchanged ones blank makes it clear nothing was modified.
+* Include effective dates for each change so compliance can keep an accurate timeline.
+* Send supporting documents through the secure channel compliance provides, not as plain form text.
+
+## Before Publishing
+
+This form supports KYC record-keeping but does not by itself satisfy anti-money laundering or customer due diligence obligations, which are determined by applicable law and your institution's policies. Do not collect sensitive identifiers (government IDs, IBANs, fiscal account numbers, or full account numbers) directly in form text — handle those through a secure, access-controlled document channel and store them encrypted with limited retention. Make the mailing or upload instructions for supporting documents explicit, including who reviews them and how personal data is protected. Review the change categories and registration-number handling with your compliance officer before publishing, and state that submitting this form does not imply approval of any change until verified.

@@ -1,52 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: cosmetic_surgery_appointment_checklist_form_template
+    title: Cosmetic Surgery Consultation Appointment Request
     pages:
     - id: 1
-      name: cosmetic_surgery_appointment_checklist
-      label: Cosmetic Surgery Appointment Checklist
-      hint: null
-      type: select_multiple
-      options:
-      - options for select 1
-      - Other
-      required: false
-    - id: 2
-      name: patient_information
-      label: Patient Information
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
-    - id: 3
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: As shown on your photo ID.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: surgical_plan
-      label: Surgical Plan
-      hint: null
+      required: true
+    - id: 2
+      name: date_of_birth
+      label: Date of Birth
+      hint: For patient identification only.
       type: date
       options: []
       required: true
-    - id: 5
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: note
+    - id: 3
+      name: email
+      label: Email Address
+      hint: We'll send the consultation confirmation here.
+      type: email
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Best number to confirm or reschedule.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: preferred_date
+      label: Preferred Consultation Date
+      hint: We confirm availability after you submit.
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: patient_information_2
-      label: Patient Information 2
-      hint: null
+      name: preferred_time
+      label: Preferred Time
+      hint: Morning slots are best if you expect pre-visit instructions.
+      type: select_one
+      options:
+      - 8:00 AM
+      - 9:00 AM
+      - 10:00 AM
+      - 11:00 AM
+      - 1:00 PM
+      - 2:00 PM
+      - 3:00 PM
+      - Flexible
+      required: false
+    - id: 7
+      name: procedure_interest
+      label: Procedure or Area of Interest
+      hint: What you would like to discuss with the surgeon, e.g., rhinoplasty, breast augmentation, skin treatment.
+      type: select_one
+      options:
+      - Facial procedure
+      - Breast procedure
+      - Body contouring
+      - Skin or non-surgical treatment
+      - Reconstructive consultation
+      - Not sure — need guidance
+      required: true
+    - id: 8
+      name: questions_for_surgeon
+      label: Questions for the Surgeon
+      hint: What you most want to understand — goals, recovery, or options — in your own words.
       type: text
       options: []
       required: false
+    - id: 9
+      name: how_did_you_hear
+      label: How Did You Hear About Us?
+      hint: Optional — helps us improve outreach.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: accessibility_needs
+      label: Accessibility or Language Needs
+      hint: Interpreter, mobility, or other accommodations we should prepare.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: consent_ack
+      label: I understand this is a consultation request, not a confirmed appointment, and that medical advice will be given only at the visit.
+      hint: No diagnosis or treatment plan is provided through this form.
+      type: select_one
+      options:
+      - I understand
+      required: true

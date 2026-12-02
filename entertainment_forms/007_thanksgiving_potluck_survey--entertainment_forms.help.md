@@ -1,26 +1,23 @@
-# thanksgiving_potluck_survey - Help Guide
+# Thanksgiving Potluck Guest Survey — Help Guide
+
 ## Purpose
-The "thanksgiving_potluck_survey" form is designed to collect information for a Thanksgiving potluck event. It helps organizers gather essential details about the event, including the host's contact information, event details, and potluck preferences. This form is meant to facilitate communication and ensure that guests with dietary restrictions are accommodated.
+Guests use this survey to RSVP for the Thanksgiving potluck and tell organizers what to expect on the big table. You record how many people are coming from your party, what dish you plan to bring, and its key ingredients so guests with allergies can eat confidently. Organizers use the responses to fill menu gaps, balance mains against sides and desserts, and plan around allergies. It takes about three minutes per party.
 
 ## How To Complete This Form
-To complete the form, please follow these steps:
-
-1. Fill out the **Event Information** section, providing a brief description of the event and any relevant details.
-2. In the **Host Information** section, enter your name and contact information, so we can get back to you with updates.
-3. In the **Potluck Details** section, describe the potluck dish you plan to bring, including its name and ingredients.
-4. In the **Dishes** section, enter the name of your dish and any relevant information about its ingredients and preparation methods.
-5. In the **Guest Information** section, provide information about the number of guests you are bringing and their ages if necessary.
-6. For **Food Preferences**, choose the types of dishes you are willing to eat from the provided options.
-7. In the **Dietary Restrictions** section, select any dietary restrictions you have, such as gluten-free, vegan, or dairy-free.
-8. Finally, in the **Contact Information** section, enter your contact information so we can get back to you with updates.
+Start with your name and email, then tell us your headcount. If you are bringing a dish, name it and list its main ingredients — this is what lets allergic guests scan the table safely. Pick any foods you would like to see more of, select allergies or restrictions we should plan around, and add notes if you need anything special like an outlet.
 
 ## Field-by-Field Explanation
+* **Your Name** (required) — the name your spot is reserved under.
+* **Email Address** (required) — for updates such as time changes or menu gaps.
+* **Dish You Are Bringing** (optional) — one dish or platter per household.
+* **Key Ingredients or Allergens in Your Dish** (optional) — the main ingredients, especially the common allergens.
+* **How Many People Are Coming From Your Party?** (optional) — include yourself; note adults versus kids if it matters for seating.
+* **What Would You Like to See on the Table?** (optional) — turkey, ham, vegetarian, vegan, gluten-free, or no preference.
+* **Allergies or Restrictions We Should Plan Around** (optional) — select all that apply within your party.
+* **Questions or Notes for the Organizers** (optional) — outlet access, serving utensils, arrival timing, anything else.
 
-* **Event Information** (`event_info`, `text`, required: false): Enter a brief description of the event and any relevant details to help us understand the context.
-* **Host Information** (`host_info`, `text`, required: false): Provide your name and contact information so we can get back to you with updates.
-* **Potluck Details** (`potluck_details`, `text`, required: false): Describe the potluck dish you plan to bring, including its name and ingredients.
-* **Dishes** (`dish_info`, `text`, required: false): Enter the name of your dish and any relevant information about its ingredients and preparation methods.
-* **Guest Information** (`guest_info`, `text`, required: false): Provide information about the number of guests you are bringing and their ages if necessary.
-* **Food Preferences** (`food_preferences`, `select_multiple`, required: false): Choose the types of dishes you are willing to eat from the provided options, such as Turkey, Ham, Vegetarian, Vegan, etc.
-* **Dietary Restrictions** (`dietary_restrictions`, `select_multiple`, required: false): Select any dietary restrictions you have, such as Gluten-free, Vegan, Dairy-free, etc.
-* **Contact Information** (`contact_info`, `text`, required: false): Enter your contact information so we can get back to you with updates.
+## Before publishing
+- Put the date, time, and location in the invitation itself — this form collects who is coming and what they are bringing, not where and when.
+- Decide whether dishes must carry a printed ingredient card on potluck day; the ingredient field here helps planning but does not label the food on the table.
+- Remind participants that dishes are home-prepared by other guests, and this form does not certify any food's safety or allergen-free status — guests with severe allergies should use their own judgment.
+- Check responses a few days before the event and send a nudge for missing categories (usually sides and desserts) rather than discovering gaps on the day.

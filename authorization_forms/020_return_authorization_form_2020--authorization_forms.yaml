@@ -1,194 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: return-authorization-form-2020
+    title: Equipment Return Authorization Form
     pages:
     - id: 1
       name: company
       label: Company
-      hint: null
+      hint: Company or department you belong to, if it is not shown above the form.
       type: text
       options: []
       required: false
     - id: 2
-      name: employee
-      label: Employee
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Full name of the employee requesting the return.
       type: text
-      options: []
-      required: false
-    - id: 3
-      name: manager
-      label: Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: reason
-      label: Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
       options: []
       required: true
-    - id: 6
-      name: signature
-      label: Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: return_date
-      label: Return Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: employee_phone
-      label: Employee Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: manager_phone
-      label: Manager Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: company_email
-      label: Company Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: manager_email
-      label: Manager Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: manager_title
-      label: Manager Title
-      hint: null
-      type: select_multiple
-      options:
-      - CFO
-      - CMO
-      - COO
-      required: false
-    - id: 13
-      name: employee_title
-      label: Employee Title
-      hint: null
-      type: select_multiple
+    - id: 3
+      name: employee_role
+      label: Employee Role
+      hint: Job title of the employee requesting the return.
+      type: select_one
       options:
       - Intern
       - Team Leader
       - Manager
+      - Other
       required: false
-    - id: 14
-      name: company_address
-      label: Company Address
-      hint: null
+    - id: 4
+      name: employee_email
+      label: Employee Email
+      hint: Work email so the return status can be sent to you.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: manager_name
+      label: Manager Name
+      hint: Name of the manager who will review and authorize this return.
       type: text
       options: []
       required: false
+    - id: 6
+      name: item_description
+      label: Item to Return
+      hint: Name or description of the equipment, tool, or material being returned.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: item_quantity
+      label: Quantity to Return
+      hint: How many units you are returning, for example 2.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: item_condition
+      label: Item Condition
+      hint: Current condition of the item so we can plan the inspection.
+      type: select_one
+      options:
+      - New
+      - Good
+      - Fair
+      - Damaged
+      required: false
+    - id: 9
+      name: return_reason
+      label: Return Reason
+      hint: Why the item is being returned.
+      type: select_one
+      options:
+      - No longer needed
+      - Defective or damaged
+      - Wrong item received
+      - Exchange for different item
+      - Other
+      required: true
+    - id: 10
+      name: return_date
+      label: Requested Return Date
+      hint: Date you plan to hand the item over or drop it off.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: return_details
+      label: Additional Details
+      hint: Any notes that help the reviewer, such as missing parts or where the item is stored.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: return_status
+      label: Authorization Status
+      hint: Set by the manager after review, whether this return is authorized.
+      type: select_one
+      options:
+      - Pending Review
+      - Approved
+      - Denied
+      required: true
+    - id: 13
+      name: approver_name
+      label: Approver Name
+      hint: Name of the manager who authorized the return.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: approval_date
+      label: Approval Date
+      hint: Date the manager reviewed and decided on this request.
+      type: date
+      options: []
+      required: false
     - id: 15
-      name: manager_address
-      label: Manager Address
-      hint: null
+      name: approval_note
+      label: Approval Notes
+      hint: Manager note explaining the decision or any follow-up steps.
       type: text
       options: []
       required: false
     - id: 16
-      name: return_reason
-      label: Return Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: return_comment
-      label: Return Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: return_status
-      label: Return Status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Denied
-      required: true
-    - id: 19
-      name: approval_date
-      label: Approval Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: approval_time
-      label: Approval Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: approved_by
-      label: Approved By
-      hint: null
-      type: select_one
-      options:
-      - Chatbot
-      - Manager
-      required: false
-    - id: 22
-      name: return_date
-      label: Return Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: approval_note
-      label: Approval Note
-      hint: null
+      name: return_notice
+      label: Return Notice
+      hint: By submitting this form, you confirm the item is in your possession and ready to be returned.
       type: note
       options: []
-      required: false
-    - id: 24
-      name: return_status2
-      label: Return Status 2
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Denied
-      required: false
-    - id: 25
-      name: return_status3
-      label: Return Status 3
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Denied
       required: false

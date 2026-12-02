@@ -89,3 +89,11 @@ To complete this form, follow these steps:
 * Please fill out the form completely and accurately to ensure a smooth registration process.
 * If you are unsure about any of the fields, feel free to ask for assistance.
 * Double-check your information before submitting the form to avoid errors.
+
+## Before Publishing
+
+* **Confirm session dates, tracks, and fees are current**: The camp session options, track list, meal plans, and registration fee on this form must match this year's camp schedule and pricing before it goes live.
+* **Review medical and emergency readiness**: Because the camper is a minor, a staff member should confirm that each registration includes a completed emergency contact and that the medical conditions, medications, allergies, and insurance fields are handled by camp staff before the camper arrives.
+* **Be explicit about the liability waiver and media release**: Make sure the Liability Waiver Agreement and Media Release Consent choices have clear terms available for review before the camper's family signs — link the full waiver and release text to this form so agreeing is informed.
+* **Protect payment and personal data**: Registration collects address, medical, insurance, and payment details from minors' families. Store completed forms securely, limit access to staff who need it, and state your refund/cancellation policy on the linked page alongside the registration fee.
+* **Handle the scholarship interest field carefully**: If families can express interest in scholarship or financial aid, explain what the next step is and who to contact, so the interest doesn't go unanswered after the camper is registered.

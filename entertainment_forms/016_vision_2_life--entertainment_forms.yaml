@@ -1,75 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: vision_2_life
+    title: Vision 2 Life Talent Submission
     pages:
     - id: 1
       name: form_submit
-      label: Form Submit
-      hint: null
+      label: Tell Us About Your Act or Project
+      hint: Briefly describe your talent, act, or project and the kind of entertainment work you are seeking.
       type: text
       options: []
       required: false
     - id: 2
       name: first_name
-      label: first-name
-      hint: null
+      label: First Name
+      hint: Your legal first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: last_name
-      label: last-name
-      hint: null
+      label: Last Name
+      hint: Your legal last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: email
-      hint: null
-      type: text
+      label: Email Address
+      hint: We use this to reach you about castings, callbacks, and next steps.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: contact_number
-      label: contact-number
-      hint: null
+      label: Phone Number
+      hint: Optional. Include the country code if you are outside the United States.
       type: text
       options: []
       required: false
     - id: 6
       name: agency
-      label: agency
-      hint: null
+      label: Agency or Representation
+      hint: Name of your talent agency or management company, if you have one. Leave blank if you are unrepresented.
       type: text
       options: []
       required: false
     - id: 7
       name: contact_person
-      label: contact-person
-      hint: null
+      label: Agency Contact Person
+      hint: Your agent or manager's name and their role, if you are represented.
       type: text
       options: []
       required: false
     - id: 8
       name: position
-      label: position
-      hint: null
+      label: Position or Role Sought
+      hint: The type of entertainment work you are applying for, such as actor, host, dancer, musician, or producer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: experience
-      label: experience
-      hint: null
+      label: Years of Professional Experience
+      hint: How many years you have worked in entertainment professionally. Enter 0 if you are just starting out.
       type: number
       options: []
       required: false
     - id: 10
       name: resume
-      label: resume
-      hint: null
+      label: Resume or Portfolio Link
+      hint: Paste a public web link to your resume, headshots, or online portfolio. This form cannot accept file uploads.
       type: text
       options: []
       required: false

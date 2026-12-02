@@ -1,86 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: job_training_referral_form
+    title: Job Training Referral Form
     pages:
     - id: 1
-      name: job_training_referral_form
-      label: job Training Referral Form
-      hint: null
+      name: referrer_name
+      label: Your name
+      hint: So the learning and development team can follow up with you about this referral.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: category
-      hint: null
+      name: referrer_email
+      label: Your work email
+      hint: You will be notified when the referral is reviewed.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: coworker_name
+      label: Name of the employee you are referring
+      hint: The colleague who would benefit from training.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: coworker_department
+      label: Which department or team does this employee work on?
+      hint: If you are not sure, choose the closest match.
       type: select_one
       options:
-      - Employee Surveys
+      - Operations
+      - Sales
+      - Customer support
+      - Finance
+      - Information technology
+      - Human resources
+      - Marketing
       - Other
       required: false
-    - id: 3
-      name: description
-      label: description
-      hint: null
+    - id: 5
+      name: training_goals
+      label: What skill gap or development goal prompted this referral?
+      hint: One or two sentences is enough — describe what the employee needs to learn or improve.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: job_training_programs
-      label: job Training Programs
-      hint: null
+      required: true
+    - id: 6
+      name: recommended_programs
+      label: Which training programs do you think would help this employee?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - job Training Program 1
-      - job Training Program 2
-      - job Training Program 3
-      required: false
-    - id: 5
-      name: job_title
-      label: job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: job_description
-      label: job Description
-      hint: null
-      type: text
-      options: []
+      - Technical skills certification
+      - Leadership fundamentals
+      - Communication and presentation
+      - Project management
+      - Data analysis and reporting
+      - Customer service excellence
+      - Compliance and workplace safety
+      - Time management and productivity
       required: false
     - id: 7
-      name: job_status
-      label: job Status
-      hint: null
+      name: preferred_format
+      label: What training format would suit this employee best?
+      hint: Consider their schedule and how they learn most effectively.
       type: select_one
       options:
-      - In Progress
-      - Complete
+      - Online self-paced
+      - Live virtual sessions
+      - In-person workshop
+      - Blended (online and in person)
       required: false
     - id: 8
-      name: job_status_1
-      label: job Status 1
-      hint: null
-      type: select_multiple
-      options:
-      - In Progress
-      - Complete
-      required: false
-    - id: 9
-      name: assigned_tool
-      label: assigned Tool
-      hint: null
+      name: manager_awareness
+      label: Has the employee's manager been informed or approved this referral?
+      hint: Referrals usually move faster with manager backing.
       type: select_one
       options:
-      - chatjimmy
-      - other
+      - Manager has approved
+      - Manager informed, approval pending
+      - Not yet discussed with the manager
+      required: false
+    - id: 9
+      name: urgency
+      label: When should this training ideally start?
+      hint: Pick the timeline that fits the need you described.
+      type: select_one
+      options:
+      - As soon as possible
+      - Within this quarter
+      - Next quarter or later
       required: false
     - id: 10
-      name: output_file
-      label: output file
-      hint: null
+      name: additional_notes
+      label: Anything else the learning and development team should know?
+      hint: Optional. Relevant courses already taken, budget constraints, scheduling conflicts, and so on.
       type: text
       options: []
       required: false

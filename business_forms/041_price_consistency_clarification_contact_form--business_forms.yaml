@@ -1,183 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: price_consistency_clarification_contact_form
+    title: Price Inconsistency Clarification Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: last_name
+      label: Last Name
+      hint: Your last name.
+      type: text
       options: []
       required: false
     - id: 3
+      name: email
+      label: Email
+      hint: Email address so we can send you a reply about the price question.
+      type: email
+      options: []
+      required: true
+    - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: message
-      label: Message
-      hint: null
+      hint: Phone number, only if you prefer to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 5
-      name: customer_service
-      label: Customer Service
-      hint: null
-      type: select_multiple
-      options:
-      - Customer Service
-      - Support
-      - Assistance
-      - Services
-      - Help
-      - Support Team
-      - Help Desk
-      - Customer Support
+      name: product_name
+      label: Product or Service
+      hint: Name of the product or service that has the price question.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: product_name
-      label: Product Name
-      hint: null
+      name: order_number
+      label: Order or Receipt Number
+      hint: Order, invoice, or receipt number if the price appeared on a purchase.
       type: text
       options: []
       required: false
     - id: 7
-      name: price
-      label: Price
-      hint: null
+      name: expected_price
+      label: Expected Price
+      hint: The price you expected to pay, in your local currency.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: date
-      label: Date
-      hint: null
+      name: displayed_price
+      label: Price You Saw
+      hint: The price that was actually shown on the page, ad, receipt, or shelf.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: price_location
+      label: Where Did You See the Price
+      hint: Where the unexpected price appeared.
+      type: select_one
+      options:
+      - Website
+      - In Store
+      - Advertisement or Email
+      - Receipt or Invoice
+      - Other
+      required: true
+    - id: 10
+      name: date_seen
+      label: Date Noticed
+      hint: When you noticed the price difference, if you remember.
       type: date
       options: []
       required: false
-    - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: message_2
-      label: Additional Message
-      hint: null
+    - id: 11
+      name: message
+      label: Details
+      hint: Explain what you expected versus what you saw, so we can investigate the difference.
       type: text
       options: []
-      required: false
-    - id: 11
-      name: customer_support
-      label: Customer Support
-      hint: null
-      type: select_one
-      options:
-      - Customer Support
-      - Support
-      - Assistance
       required: true
     - id: 12
-      name: product_service
-      label: Product Service
-      hint: null
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How you would like to receive our reply.
       type: select_one
       options:
-      - Product Service
-      - Service
-      required: true
-    - id: 13
-      name: support_service
-      label: Support Service
-      hint: null
-      type: select_one
-      options:
-      - Support Service
-      - Service
-      required: true
-    - id: 14
-      name: select_one
-      label: Select One
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: services
-      label: Services
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: help_desk
-      label: Help Desk
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
-      name: support_team
-      label: Support Team
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 18
-      name: assistance
-      label: Assistance
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 19
-      name: help
-      label: Help
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: service
-      label: Service
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: help
-      label: Help
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Phone
+      - Text
       required: false

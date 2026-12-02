@@ -1,26 +1,27 @@
-# food_thawing_temperature_log - Help Guide
+# Food Thawing Temperature Log - Help Guide
+
 ## Purpose
 
-The purpose of this form is to document the temperature and time of thawing for food items in the kitchen. This helps ensure that food is thawed to a safe temperature and for the correct amount of time, reducing the risk of spoilage and maintaining food quality.
+This log documents time and temperature checks for food being thawed in a commercial or institutional kitchen. It is used by kitchen staff, food handlers, and managers to show that thawing stayed within safe limits and to create a dated record for health inspections. Each row captures one product at one time point so trends and corrective actions are traceable.
 
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1. Select the correct temperature unit (Fahrenheit or Celsius) for the food being thawed.
-2. Enter the actual temperature of the food after thawing.
-3. Record the time the food was thawed, including the start and end times.
-4. Specify the type(s) of food being thawed (e.g., Chicken, Fish, or Meat).
-5. Add any additional notes about the thawing process, if necessary.
-6. Enter your name and email (optional, but recommended for record-keeping).
+Record the date and exact time you probed the food, name the specific product and where it is thawing, and select the thawing method in use. Enter the internal temperature reading and its unit, sign the entry with your name, and note any corrective action if the food was out of range — such as moving it to the refrigerator or discarding it.
 
 ## Field-by-Field Explanation
 
-* **Temperature**: Enter the actual temperature of the food after it has been thawed. This should be a numerical value.
-* **Time**: Record the time the food was thawed, including the start and end times. This can be entered in 24-hour format (e.g., 14:30 for 2:30 PM).
-* **Date**: Record the date the food was thawed. This is not required, but recommended for tracking purposes.
-* **Unit**: Choose the correct temperature unit for the food being thawed (Fahrenheit or Celsius).
-* **Food Type**: Select the type(s) of food being thawed (e.g., Chicken, Fish, or Meat).
-* **Notes**: Add any additional notes about the thawing process, such as any challenges or issues encountered.
-* **User Name**: Enter your name, which will be recorded for tracking and record-keeping purposes.
-* **Email**: Enter your email address, which will also be recorded for tracking and record-keeping purposes.
+* **Thawing Temperature Log** (note): Header — submit one entry per product and time point.
+* **Date** (date, required): Calendar date of the check.
+* **Time Checked** (time, required): Clock time when you measured the temperature.
+* **Food Item** (text, required): Specific product being thawed.
+* **Thawing Method** (select one, required): Refrigerator, cold water with 30-minute changes, microwave with immediate cooking, or other.
+* **Internal Temperature** (number, required): Probe reading in the unit selected next.
+* **Temperature Unit** (select one, required): Fahrenheit or Celsius.
+* **Thawing Location** (text, optional): Cooler, prep table, or station where the product sits.
+* **Recorded By** (text, required): Person who took the reading.
+* **Corrective Action Taken** (select one, optional): What was done if limits were exceeded, or None if within range.
+* **Additional Notes** (text, optional): Thermometer identifier, manager initials, or details of any corrective action.
+
+## Before publishing
+
+Verify that the thawing methods and temperature expectations on this log match your food-safety plan and the current guidance from your local health authority — do not copy example temperatures as official limits. This log is a monitoring record; it does not by itself make food safe and does not replace training, calibrated thermometers, or manager review of out-of-range entries. Remove Kelvin from routine kitchen options (it is preserved only if your lab requires it) and decide how long to retain completed logs for inspections. Train staff to discard product that has been in the danger zone too long and to notify a manager immediately rather than only logging the reading.

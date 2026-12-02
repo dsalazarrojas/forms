@@ -1,56 +1,57 @@
 inputSchema:
   type: object
   properties:
-    title: excavatorOperatorEvaluationForm
+    title: Excavator Operator Evaluation Form
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
-      type: text
+      label: Excavator Operator Evaluation
+      hint: Use this form to record a supervisor's assessment of an excavator operator's performance and any safety observations from the site visit.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
       name: operator_name
       label: Operator Name
-      hint: null
+      hint: Enter the full name of the operator being evaluated.
       type: text
       options: []
       required: true
     - id: 3
       name: site_visited
       label: Site Visited
-      hint: null
+      hint: List the site or project where you observed the operator working.
       type: text
       options: []
       required: true
     - id: 4
       name: date_started
       label: Date Started
-      hint: null
+      hint: Date the operator began work on this site.
       type: date
       options: []
       required: true
     - id: 5
       name: site_condition
       label: Site Condition
-      hint: null
+      hint: Describe the ground, access, and general conditions at the site.
       type: text
       options: []
       required: false
     - id: 6
       name: equipment_used
       label: Equipment Used
-      hint: null
+      hint: List the excavator model and any attachments in use during the observation.
       type: text
       options: []
       required: true
     - id: 7
-      name: safety_hazard
-      label: Safety Hazard
-      hint: null
+      name: safety_event
+      label: Safety Event Observed
+      hint: Record whether you observed a safety hazard, near miss, or incident during the visit.
       type: select_one
       options:
+      - None
       - Hazard
       - Near Miss
       - Incident
@@ -58,128 +59,128 @@ inputSchema:
     - id: 8
       name: notes
       label: Notes
-      hint: null
+      hint: The sections below capture your assessment of the operator's performance.
       type: note
       options: []
       required: false
     - id: 9
       name: operator_rating
       label: Operator Rating
-      hint: null
+      hint: Rate overall performance from 1 (poor) to 5 (excellent).
       type: number
       options: []
       required: true
     - id: 10
       name: score
       label: Score
-      hint: null
+      hint: Total score out of 100 based on the evaluation criteria in use at your site.
       type: number
       options: []
       required: true
     - id: 11
       name: evaluation_date
       label: Evaluation Date
-      hint: null
+      hint: Date the evaluation was completed.
       type: date
       options: []
       required: true
     - id: 12
       name: completed
-      label: Completed
-      hint: null
-      type: select_multiple
+      label: Evaluation Completed
+      hint: Confirm whether the evaluation was fully completed during this visit.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: comments
       label: Comments
-      hint: null
+      hint: Add comments on strengths, concerns, or any follow-up actions needed.
       type: text
       options: []
       required: false
     - id: 14
       name: signature
-      label: Signature
-      hint: null
+      label: Evaluator Signature
+      hint: Type the evaluator's name to confirm this record is accurate.
       type: text
       options: []
       required: true
     - id: 15
       name: email
-      label: Email
-      hint: null
+      label: Evaluator Email
+      hint: Email of the evaluator, in case there are questions about this record.
       type: email
       options: []
       required: true
     - id: 16
       name: phone
-      label: Phone
-      hint: null
+      label: Evaluator Phone
+      hint: Phone number of the evaluator, for quick follow-up if needed.
       type: text
       options: []
       required: true
     - id: 17
       name: supervisor_name
       label: Supervisor Name
-      hint: null
+      hint: Name of the operator's direct supervisor, if different from the evaluator.
       type: text
       options: []
       required: false
     - id: 18
       name: supervisor_email
       label: Supervisor Email
-      hint: null
+      hint: Email of the supervisor, for sending the evaluation results.
       type: email
       options: []
       required: false
     - id: 19
       name: supervisor_phone
       label: Supervisor Phone
-      hint: null
+      hint: Phone number of the supervisor.
       type: text
       options: []
       required: false
     - id: 20
       name: review_date
       label: Review Date
-      hint: null
+      hint: Date the supervisor reviewed this evaluation, if applicable.
       type: date
       options: []
       required: false
     - id: 21
       name: completed_at
-      label: Completed At
-      hint: null
+      label: Record Completed Date
+      hint: Date this record was submitted; leave blank if the evaluation date above is sufficient.
       type: date
       options: []
-      required: true
+      required: false
     - id: 22
       name: site_location
       label: Site Location
-      hint: null
+      hint: Street address or project name for the site where the work was observed.
       type: text
       options: []
       required: false
     - id: 23
       name: supervisor_location
       label: Supervisor Location
-      hint: null
+      hint: Office or base location of the supervisor, if needed for routing the record.
       type: text
       options: []
       required: false
     - id: 24
       name: equipment_list
       label: Equipment List
-      hint: null
+      hint: Full list of machines and attachments in use at the site, beyond the primary excavator.
       type: text
       options: []
       required: false
     - id: 25
       name: site_contact
       label: Site Contact
-      hint: null
+      hint: Name of the site contact who oversaw the visit.
       type: text
       options: []
       required: false

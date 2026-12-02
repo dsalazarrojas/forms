@@ -4,76 +4,79 @@ inputSchema:
     title: Manager Offboarding Form
     pages:
     - id: 1
-      name: offboarding_page1
-      label: Manager Information
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: manager_name
+      label: Manager Name
+      hint: Your full name.
+      type: text
+      options: []
       required: true
     - id: 2
       name: manager_email
       label: Manager Email
-      hint: null
+      hint: Your work email address.
       type: email
       options: []
       required: true
     - id: 3
-      name: manager_name
-      label: manager_name
-      hint: null
+      name: manager_title
+      label: Manager Title
+      hint: Your job title within the organization.
       type: text
       options: []
       required: true
     - id: 4
-      name: team_member_info
-      label: Team Member Information
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: department
+      label: Department
+      hint: The department you manage.
+      type: text
+      options: []
+      required: false
     - id: 5
-      name: manager_title
-      label: Manager Title
-      hint: null
+      name: team_member_name
+      label: Departing Team Member Name
+      hint: The full name of the team member leaving the organization.
       type: text
       options: []
       required: true
     - id: 6
+      name: team_member_title
+      label: Departing Team Member Title
+      hint: The team member's job title.
+      type: text
+      options: []
+      required: false
+    - id: 7
       name: date_of_offboarding
-      label: Date of Offboarding
-      hint: null
+      label: Date Of Offboarding
+      hint: The team member's last working day.
       type: date
       options: []
       required: true
-    - id: 7
+    - id: 8
       name: reason_for_offboarding
-      label: Reason for Offboarding
-      hint: null
+      label: Reason For Offboarding
+      hint: Briefly describe the reason for the departure, such as voluntary resignation, retirement, or position elimination.
       type: text
       options: []
       required: true
-    - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 9
       name: knowledge_transfer
       label: Knowledge Transfer
-      hint: null
+      hint: Describe what knowledge has been transferred and to whom, or note any gaps that remain.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: next_steps
+      label: Next Steps And Follow-Ups
+      hint: List remaining offboarding steps, such as equipment return, access removal, or handover meetings.
       type: text
       options: []
       required: false
-    - id: 10
-      name: next_steps
-      label: Next Steps
-      hint: null
+    - id: 11
+      name: comments
+      label: Additional Comments
+      hint: Anything else HR or the offboarding team should know about this departure.
       type: text
       options: []
       required: false

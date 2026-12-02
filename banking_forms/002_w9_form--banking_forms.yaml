@@ -1,75 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: W9 Form
+    title: W-9 Taxpayer Information Request Form
     pages:
     - id: 1
-      name: w9_form_1
-      label: form_1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: form_1_name
-      label: form 1 name
-      hint: null
-      type: text
+      name: requester_notice
+      label: Important Notice
+      hint: This form collects information for a W-9 request. It is not the official IRS Form W-9 — provide official tax forms through your payer's secure system
+      type: note
       options: []
       required: false
+    - id: 2
+      name: requester_name
+      label: Name as Shown on Tax Return
+      hint: Enter your legal name exactly as it appears on your tax return
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: form_1_business_name
-      label: business name
-      hint: null
+      name: business_name
+      label: Business or Disregarded Entity Name
+      hint: Enter the business name if different from above (leave blank if not applicable)
       type: text
       options: []
       required: false
     - id: 4
-      name: form_1_address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: federal_classification
+      label: Federal Tax Classification
+      hint: Select your federal tax classification
+      type: select_one
+      options:
+      - Individual / Sole Proprietor
+      - C Corporation
+      - S Corporation
+      - Partnership
+      - Trust / Estate
+      - Limited Liability Company (LLC)
+      - Other
+      required: true
     - id: 5
-      name: form_1_city
-      label: city
-      hint: null
-      type: text
-      options: []
+      name: llc_classification
+      label: If LLC, Tax Classification
+      hint: If you selected LLC, indicate how it is classified for tax purposes
+      type: select_one
+      options:
+      - C Corporation
+      - S Corporation
+      - Partnership
+      - Not applicable
       required: false
     - id: 6
-      name: form_1_state
-      label: state
-      hint: null
+      name: address
+      label: Street Address
+      hint: Enter your mailing address (number, street, and apartment or suite)
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: city
+      label: City
+      hint: Enter your city
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: state
+      label: State
+      hint: Enter your state or province
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: zip_code
+      label: ZIP Code
+      hint: Enter your ZIP or postal code
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: requesting_party
+      label: Requesting Party or Business Name
+      hint: Enter the name of the person or business requesting this information
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: account_numbers
+      label: Account Numbers (Optional)
+      hint: List any account numbers to which this information applies (optional)
       type: text
       options: []
       required: false
-    - id: 7
-      name: form_1_zip
-      label: zip
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: form_1_type
-      label: type
-      hint: null
+    - id: 12
+      name: certification
+      label: Certification
+      hint: Confirm that the information provided is correct to the best of your knowledge
       type: select_one
       options:
-      - W-2
-      - W-4
-      - W-8
-      required: false
-    - id: 9
-      name: form_1_payer
-      label: payer
-      hint: null
-      type: select_one
-      options:
-      - individual
-      - business
-      required: false
+      - I certify the information provided is correct
+      - I need to correct information before certifying
+      required: true

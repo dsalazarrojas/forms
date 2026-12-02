@@ -1,130 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: performance_competition_payment_form
+    title: Performance Competition Entry Fee Form
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Information
-      hint: null
+      name: participant_name
+      label: Performer or Group Name
+      hint: Exactly the name registered for the competition, so we can match your fee to your entry.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email_address
+      label: Email Address
+      hint: Your receipt and any fee questions go here.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional - used only if there's a problem matching your payment.
       type: text
       options: []
       required: false
-    - id: 2
-      name: payment_info
-      label: Payment Information
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: fee
-      label: Fee
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 4
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: competition_division
+      label: Competition Division
+      hint: Determines which fee tier applies.
       type: select_one
       options:
-      - Bank transfer
-      - Credit Card
-      - PayPal
-      required: false
+      - Solo
+      - Duo
+      - Small group (3-9 performers)
+      - Large group (10+ performers)
+      required: true
     - id: 5
-      name: payment_status
-      label: Payment Status
-      hint: null
+      name: performance_category
+      label: Performance Category
+      hint: The style of your entry.
       type: select_one
       options:
-      - Paid
-      - Unpaid
-      - Partially Paid
-      required: false
+      - Dance
+      - Vocal
+      - Instrumental
+      - Theater or spoken word
+      - Other
+      required: true
     - id: 6
-      name: transaction_date
-      label: Transaction Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: age_group
+      label: Age Group
+      hint: Use the age of the oldest performer as of the competition date.
+      type: select_one
+      options:
+      - Junior (12 and under)
+      - Teen (13-17)
+      - Adult (18-29)
+      - Open (30 and over)
+      required: true
     - id: 7
-      name: transaction_time
-      label: Transaction Time
-      hint: null
-      type: time
+      name: entry_fee_amount
+      label: Entry Fee Amount Due
+      hint: Enter the total in dollars from the published fee schedule, including any multi-entry discounts you're claiming.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: payment_method_used
+      label: How Are You Paying?
+      hint: Choose how you'll complete the payment.
+      type: select_one
+      options:
+      - Card through the online payment link
+      - Bank transfer
+      - Pay at the door on event day
+      required: true
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: payment_reference
+      label: Payment Reference Number
+      hint: If you paid by bank transfer, paste the transfer reference from your banking app; leave blank otherwise.
+      type: text
       options: []
       required: false
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: paid_by
+      label: Paid By (If Not the Performer)
+      hint: A parent, guardian, studio owner, or coach submitting this fee on the performer's behalf.
       type: text
       options: []
       required: false
     - id: 11
-      name: participant_name
-      label: Participant Name
-      hint: null
+      name: billing_address
+      label: Billing Address
+      hint: Street address, city, state/province, zip/postal code, and country - used only for your receipt.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: participant_address
-      label: Participant Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: participant_city
-      label: Participant City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: participant_state
-      label: Participant State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: participant_zip
-      label: Participant Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: participant_country
-      label: Participant Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: event_info
-      label: Event Information
-      hint: null
+      name: notes_for_treasurer
+      label: Notes for the Treasurer
+      hint: Anything about your payment worth flagging, such as splitting one group fee across families.
       type: text
       options: []
       required: false

@@ -27,21 +27,21 @@ inputSchema:
     - id: 4
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used to confirm eligibility for some programs
       type: date
       options: []
       required: true
     - id: 5
       name: age
       label: Current Age
-      hint: null
+      hint: Enter the student's age in years
       type: number
       options: []
       required: true
     - id: 6
       name: grade_level
       label: Current Grade Level
-      hint: null
+      hint: Select the grade or program level the student is currently in
       type: select_one
       options:
       - Elementary
@@ -54,7 +54,7 @@ inputSchema:
     - id: 7
       name: school_or_organization
       label: School or Organization
-      hint: null
+      hint: Name of the school or organization the student attends, if any
       type: text
       options: []
       required: false
@@ -75,7 +75,7 @@ inputSchema:
     - id: 10
       name: heritage_background
       label: Do you have Chinese heritage
-      hint: null
+      hint: Select the closest match for the student's Chinese family background
       type: select_one
       options:
       - Yes, both parents
@@ -86,7 +86,7 @@ inputSchema:
     - id: 11
       name: home_language
       label: Is Chinese spoken at home
-      hint: null
+      hint: How often Chinese is spoken in the student's home
       type: select_one
       options:
       - Yes, primarily
@@ -97,7 +97,7 @@ inputSchema:
     - id: 12
       name: years_studying
       label: How many years have you studied Chinese
-      hint: null
+      hint: Total time spent learning Chinese in any setting
       type: select_one
       options:
       - Less than 1 year
@@ -127,7 +127,7 @@ inputSchema:
     - id: 14
       name: living_experience
       label: Have you lived in a Chinese-speaking country
-      hint: null
+      hint: How long the student has lived in a Chinese-speaking country
       type: select_one
       options:
       - Yes, currently living there
@@ -159,7 +159,7 @@ inputSchema:
     - id: 17
       name: speaking_skill
       label: How would you rate your speaking skills
-      hint: null
+      hint: How well the student can speak and be understood in Chinese
       type: select_one
       options:
       - Beginner
@@ -198,7 +198,7 @@ inputSchema:
     - id: 20
       name: character_recognition
       label: Approximately how many Chinese characters can you recognize
-      hint: null
+      hint: A rough estimate is fine
       type: select_one
       options:
       - Less than 100
@@ -224,7 +224,7 @@ inputSchema:
     - id: 22
       name: tones_knowledge
       label: How well can you distinguish and produce tones
-      hint: null
+      hint: How accurately the student hears and says the tones of Chinese
       type: select_one
       options:
       - Cannot distinguish tones
@@ -243,7 +243,7 @@ inputSchema:
     - id: 24
       name: primary_goal
       label: What is your primary goal for learning Chinese
-      hint: null
+      hint: Choose the main reason this student is learning Chinese
       type: select_one
       options:
       - Heritage connection
@@ -275,7 +275,7 @@ inputSchema:
     - id: 26
       name: test_preparation
       label: Are you preparing for a Chinese proficiency test
-      hint: null
+      hint: Choose the test the student is preparing for, or No if not preparing
       type: select_one
       options:
       - Yes, HSK
@@ -283,7 +283,7 @@ inputSchema:
       - Yes, IB Chinese
       - Yes, OPI
       - Yes, other test
-      - 'False'
+      - 'No'
       required: true
     - id: 27
       name: writing_sample
@@ -316,7 +316,7 @@ inputSchema:
     - id: 31
       name: assessment_reason
       label: Reason for Assessment
-      hint: null
+      hint: Why this assessment is being requested now
       type: select_one
       options:
       - Course placement
@@ -329,7 +329,7 @@ inputSchema:
     - id: 32
       name: preferred_dialect
       label: Which Chinese dialect are you studying
-      hint: null
+      hint: Choose the dialect the student studies or wants to study
       type: select_one
       options:
       - Mandarin
@@ -342,7 +342,7 @@ inputSchema:
     - id: 33
       name: simplified_or_traditional
       label: Which character system do you prefer
-      hint: null
+      hint: The character set the student prefers to read and write
       type: select_one
       options:
       - Simplified

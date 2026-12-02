@@ -1,80 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: voter_registration_records_release_form
+    title: Voter Registration Records Release Request
     pages:
     - id: 1
-      name: individual_or_organization
-      label: Individual or Organization
-      hint: null
+      name: requester_type
+      label: Requester Type
+      hint: Are you requesting as an individual or on behalf of an organization?
       type: select_one
       options:
       - Individual
       - Organization
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
+      name: requester_full_name
+      label: Requester Full Name
+      hint: Your full legal name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: address
-      label: address
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: If requesting as an organization, enter its legal name. Otherwise leave blank.
       type: text
       options: []
       required: false
     - id: 4
-      name: zip_code
-      label: zip_code
-      hint: null
-      type: select_multiple
-      options:
-      - '12345'
-      - '54321'
-      - '98765'
-      required: false
-    - id: 5
-      name: date_of_birth
-      label: date_of_birth
-      hint: null
-      type: date
+      name: mailing_address
+      label: Mailing Address
+      hint: Street address, city, state, and zip code.
+      type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: For correspondence about this request.
       type: email
+      options: []
+      required: true
+    - id: 6
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you about this request.
+      type: text
       options: []
       required: false
     - id: 7
-      name: phone
-      label: phone
-      hint: null
+      name: records_requested
+      label: Records Requested
+      hint: Describe the voter records you are requesting, including election or date range.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: fax
-      label: fax
-      hint: null
+      name: intended_use
+      label: Intended Use of Records
+      hint: Briefly explain how you plan to use the records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: id_verification
+      label: Identity Verification Method
+      hint: How will you verify your identity? For example, in person with photo ID.
+      type: select_one
+      options:
+      - In person with photo ID
+      - Notarized request
+      - Other government-approved method
+      required: true
     - id: 10
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: agreement
+      label: Records Use Agreement
+      hint: Confirm you will use the records only for permitted purposes under applicable law.
+      type: select_one
+      options:
+      - I agree to use the records only for lawful, permitted purposes
+      required: true

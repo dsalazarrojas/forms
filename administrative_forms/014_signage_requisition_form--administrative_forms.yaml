@@ -1,75 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: signage_requisition_form
+    title: Signage Requisition Form
     pages:
     - id: 1
-      name: request_details
-      label: Request Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: sign_type
+      label: Signage Type
+      hint: Select the type of signage you are requesting.
+      type: select_one
+      options:
+      - Indoor Sign
+      - Outdoor Sign
+      - Banner
+      - Window Graphic
+      - Directional Sign
+      - Replacement Sign
+      - Other
+      required: true
     - id: 2
-      name: business_name
-      label: Business Name
-      hint: null
+      name: request_details
+      label: Signage Request Details
+      hint: Describe the sign you need - what it is for, its size, and where it will go.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
+      name: signage_text
+      label: Text on the Sign
+      hint: Enter the exact wording that should appear on the sign, if you have it.
+      type: text
       options: []
       required: false
     - id: 4
-      name: event_time
-      label: Event Time
-      hint: null
+      name: business_name
+      label: Department or Business Name
+      hint: Enter the department or business requesting the signage.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: installation_date
+      label: Needed By Date
+      hint: Enter the date the signage needs to be installed or delivered.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: installation_time
+      label: Preferred Installation Time
+      hint: Optional - if installation happens at a specific time, enter it here.
       type: time
       options: []
       required: false
-    - id: 5
-      name: event_type
-      label: Event Type
-      hint: null
+    - id: 7
+      name: installation_location
+      label: Installation Location
+      hint: Enter the building, floor, room, or exact spot where the sign will go.
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 8
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Enter the name of the person we should coordinate with.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: null
+      required: true
+    - id: 9
+      name: contact_email
+      label: Contact Email
+      hint: Where we can send status updates about this request.
       type: email
       options: []
-      required: false
-    - id: 9
-      name: address
-      label: Address
-      hint: null
+      required: true
+    - id: 10
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number, in case we need to call about the installation.
       type: text
       options: []
       required: false
-    - id: 10
+    - id: 11
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Anything else the signage team should know about this request.
+      type: text
       options: []
       required: false

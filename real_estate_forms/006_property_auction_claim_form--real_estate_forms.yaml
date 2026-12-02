@@ -4,202 +4,83 @@ inputSchema:
     title: Property Auction Claim Form
     pages:
     - id: 1
-      name: form_title
-      label: Property Auction Claim Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Real Estate Forms
-      - Other
-      required: false
-    - id: 3
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 5
-      name: output_file
-      label: Output File
-      hint: null
-      type: select_multiple
-      options:
-      - 006 property auction claim form--real estate forms.yaml
-      - other
-      required: false
-    - id: 6
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - buyer
-      - representative
-      - other
-      required: false
-    - id: 8
       name: property_name
       label: Property Name
-      hint: null
+      hint: Name or common description of the property.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: property_owner
-      label: Property Owner
-      hint: null
+      required: true
+    - id: 2
+      name: property_address
+      label: Property Address
+      hint: Street address of the property, including suburb.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: property_owner_address
-      label: Property Owner Address
-      hint: null
-      type: select_multiple
-      options:
-      - Street
-      - Suburb
-      - other
-      required: false
-    - id: 11
-      name: property_owner_phone
-      label: Property Owner Phone
-      hint: null
-      type: select_multiple
-      options:
-      - Work Phone
-      - Mobile Phone
-      - other
-      required: false
-    - id: 12
+      required: true
+    - id: 3
       name: property_type
       label: Property Type
-      hint: null
-      type: select_multiple
+      hint: Select the type of property that was auctioned.
+      type: select_one
       options:
       - Land
       - Residential
       - Commercial
+      - Rural
+      required: true
+    - id: 4
+      name: property_owner
+      label: Property Owner
+      hint: Name of the current owner or auction vendor, if known.
+      type: text
+      options: []
       required: false
-    - id: 13
-      name: submission_date
-      label: Submission Date
-      hint: null
+    - id: 5
+      name: winning_bid_amount
+      label: Winning Bid Amount
+      hint: Amount of the winning bid, in local currency.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: auction_date
+      label: Auction Date
+      hint: Date the auction was held.
       type: date
       options: []
-      required: false
-    - id: 14
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
+      required: true
+    - id: 7
+      name: purchaser_name
+      label: Purchaser Name
+      hint: Full name of the winning bidder.
+      type: text
       options: []
-      required: false
-    - id: 15
-      name: submission_note
-      label: Submission Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: form_status
-      label: Form Status
-      hint: null
-      type: select_one
-      options:
-      - pending
-      - approved
-      - rejected
-      required: false
-    - id: 17
-      name: submitted_by_email
-      label: Submitted By Email
-      hint: null
+      required: true
+    - id: 8
+      name: purchaser_email
+      label: Purchaser Email
+      hint: Email address where confirmation will be sent.
       type: email
       options: []
-      required: false
-    - id: 18
-      name: submitted_by_phone
-      label: Submitted By Phone
-      hint: null
+      required: true
+    - id: 9
+      name: purchaser_phone
+      label: Purchaser Phone
+      hint: Best contact number for the purchaser.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: representative_name
+      label: Representative Name
+      hint: Name of the representative submitting on the purchaser's behalf, if any.
       type: text
       options: []
       required: false
-    - id: 19
-      name: submitted_by_name
-      label: Submitted By Name
-      hint: null
+    - id: 11
+      name: notes
+      label: Additional Notes
+      hint: Anything else the auction house or agent should know.
       type: text
-      options: []
-      required: false
-    - id: 20
-      name: submission_date_time_zone
-      label: Submission Date Time Zone
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: submission_date_time
-      label: Submission Date Time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: submission_date_time_tz
-      label: Submission Date Time Time Zone
-      hint: null
-      type: select_multiple
-      options:
-      - AEDT
-      - other
-      required: false
-    - id: 23
-      name: submission_date_time_tz_off
-      label: Submission Date Time Time Zone Off
-      hint: null
-      type: select_multiple
-      options:
-      - 'False'
-      - other
-      required: false
-    - id: 24
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
       options: []
       required: false

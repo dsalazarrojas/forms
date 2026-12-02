@@ -1,135 +1,134 @@
 inputSchema:
   type: object
   properties:
-    title: customer_acquisition_strategy_feedback_form
+    title: Customer Acquisition Strategy Feedback Form
     pages:
     - id: 1
-      name: customer_acquisition_strategy
-      label: customer acquisition strategy
-      hint: null
-      type: note
-      options: []
+      name: your_role
+      label: Your Role
+      hint: Choose the role that best describes how you work on customer acquisition.
+      type: select_one
+      options:
+      - Founder or Executive
+      - Marketing
+      - Sales
+      - Customer Support
+      - Product
+      - Other
       required: false
     - id: 2
-      name: acquisition_channels
-      label: acquisition channels
-      hint: null
+      name: overall_rating
+      label: Overall Rating of the Current Strategy
+      hint: How effective do you think the current customer acquisition strategy is overall?
+      type: select_one
+      options:
+      - Very Effective
+      - Somewhat Effective
+      - Neutral
+      - Not Very Effective
+      - Not Effective at All
+      required: true
+    - id: 3
+      name: results_satisfaction
+      label: Satisfaction With Current Results
+      hint: How satisfied are you with the results the current strategy is producing?
+      type: select_one
+      options:
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
+    - id: 4
+      name: effective_channels
+      label: Most Effective Acquisition Channels
+      hint: Select the channels you believe are bringing in the most valuable customers.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: marketing_campaigns
-      label: marketing campaigns
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: customer_engagement
-      label: customer engagement
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Paid Search
+      - Social Media
+      - Email Marketing
+      - Content Marketing
+      - Referrals and Word of Mouth
+      - Trade Shows and Events
+      - Partnerships
+      - Other
+      required: true
     - id: 5
-      name: customer_satisfaction
-      label: customer satisfaction
-      hint: null
-      type: select_one
+      name: underperforming_channels
+      label: Underperforming Channels
+      hint: Optional. Select any channels that are not meeting expectations.
+      type: select_multiple
       options:
-      - Satisfied
-      - Dissatisfied
+      - Paid Search
+      - Social Media
+      - Email Marketing
+      - Content Marketing
+      - Referrals and Word of Mouth
+      - Trade Shows and Events
+      - Partnerships
+      - Other
       required: false
     - id: 6
-      name: communication_channels
-      label: communication channels
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: sales_process
-      label: sales process
-      hint: null
+      name: sales_handoff
+      label: Marketing to Sales Handoff
+      hint: How smooth is the handoff of leads from marketing to sales?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Not Involved
+      required: false
+    - id: 7
+      name: budget_rating
+      label: Marketing Budget
+      hint: How would you rate the budget currently available for customer acquisition?
+      type: select_one
+      options:
+      - Too Low
+      - About Right
+      - Too High
+      - Not Sure
       required: false
     - id: 8
-      name: customer_acquisition_goals
-      label: customer acquisition goals
-      hint: null
+      name: cac_trend
+      label: Customer Acquisition Cost Trend
+      hint: How does the cost of acquiring a customer compare with last year?
+      type: select_one
+      options:
+      - Lower
+      - About the Same
+      - Higher
+      - Not Sure
+      required: false
+    - id: 9
+      name: growth_goals
+      label: This Year's Acquisition Goals
+      hint: Optional. Briefly describe the acquisition goals you think the team should focus on this year.
       type: text
       options: []
       required: false
-    - id: 9
-      name: customer_engagement_channels
-      label: customer engagement channels
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 10
-      name: marketing_budget
-      label: marketing budget
-      hint: null
-      type: number
+      name: biggest_obstacle
+      label: Biggest Obstacle
+      hint: Optional. What is the single biggest thing slowing down customer acquisition right now?
+      type: text
       options: []
       required: false
     - id: 11
-      name: customer_satisfaction_level
-      label: customer satisfaction level
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
+      name: improvement_suggestions
+      label: Suggestions for Improvement
+      hint: Optional. Share specific ideas for improving the customer acquisition strategy.
+      type: note
+      options: []
       required: false
     - id: 12
-      name: acquisition_process
-      label: acquisition process
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: customer_acquisition_process
-      label: customer acquisition process
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: sales_process
-      label: sales process
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: customer_acquisition_cost
-      label: customer acquisition cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: customer_acquisition_strategy_ideas
-      label: customer acquisition strategy ideas
-      hint: null
-      type: text
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Anything else you would like leadership to consider.
+      type: note
       options: []
       required: false

@@ -1,48 +1,29 @@
-# tyb_nail_bar_subscribe_form - Help Guide
+# TYB Nail Bar Email Signup and Sample Form - Help Guide
+
 ## Purpose
-This form is used to collect information from users who wish to subscribe to our email list for marketing and promotional purposes.
+This form signs visitors up for the TYB Nail Bar email list and lets them request a free sample from the current promotion. It is filled out by customers and prospective customers who want to hear about new nail services, products, and special offers. The form collects an email address and basic contact details, and, when a sample is requested, the shipping information needed to send it.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your email address in the "Email" field. Please make sure it's a valid email address.
-2. If you wish to subscribe, select "Yes" from the "Opt-in to email newsletters" field.
-3. If you wish to receive a free sample of a product from our nail bar, select one or multiple options from the "Free Sample" field.
-4. Enter your first name in the "first_name" field.
-5. Enter your last name in the "last_name" field.
-6. You may select "Yes" or "No" for the "country" field, but this field is not required.
-7. You may select "Yes" or "No" for the "state" field, but this field is not required.
-8. Enter your city in the "city" field.
-9. Enter your address in the "address" field.
-10. Select a date from the "date" field, if applicable.
-11. Select a time from the "time" field, if applicable.
-12. If you have a preferred phone type, select from the options in the "phone_type" field.
-13. Enter your phone extension in the "phone_ext" field.
-14. Enter your phone number in the "phone" field.
-15. Enter your zip code in the "zip_code" field.
+1. Enter your email address, first name, and last name so we can set up your subscription.
+2. Select Yes in the opt-in question to confirm you want to receive promotional emails.
+3. If you would like a free sample, select one or more options and fill in your address details.
+4. Leave the shipping fields blank if you are not requesting a sample.
+5. Double-check your email address before submitting so you receive the confirmation.
 
 ## Field-by-Field Explanation
-* **Email** (Email, email, optional): Enter your valid email address to subscribe to our email list.
-* **Opt-in to email newsletters** (email_opt_in, select_one, optional): Select "Yes" to receive email newsletters.
-* **Free Sample** (free_sample, select_multiple, optional): Select one or multiple free samples to receive from our nail bar.
-* **First name** (first_name, text, optional): Enter your first name for identification purposes.
-* **Last name** (last_name, text, optional): Enter your last name for identification purposes.
-* **Opt-in to emails** (email_opt_in, select_one, optional): This is a duplicate of the "Opt-in to email newsletters" field. Please ignore it.
-* **Free Nail Polish** (free_sample, select_multiple, optional): Select one or multiple free samples of nail polish to receive from our nail bar.
-* **Free Nail Polish Kit** (free_sample, select_multiple, optional): Select one or multiple free samples of nail polish kits to receive from our nail bar.
-* **Free Nail Brush** (free_sample, select_multiple, optional): Select one or multiple free samples of nail brushes to receive from our nail bar.
-* **Comments** (comments, note, optional): Enter any additional comments or notes.
-* **Phone** (phone, text, optional): Enter your phone number for identification purposes.
-* **Zip Code** (zip_code, text, optional): Enter your zip code for identification purposes.
-* **Country** (country, select_one, optional): Select "Yes" to indicate you are from our country.
-* **State** (state, select_multiple, optional): Select "Yes" to indicate you are from our state.
-* **City** (city, text, optional): Enter your city for identification purposes.
-* **Address** (address, text, optional): Enter your address for identification purposes.
-* **Date** (date, date, optional): Select a date if applicable.
-* **Time** (time, time, optional): Select a time if applicable.
-* **Comments** (comments, note, optional): Enter any additional comments or notes.
-* **Phone Type** (phone_type, select_one, optional): Select your phone type (Home, Work, or Cell).
-* **Phone Extension** (phone_ext, text, optional): Enter your phone extension.
-* **Phone Number** (phone, text, optional): Enter your phone number for identification purposes.
 
-Note: Fields marked as optional are not required to complete the form.
+* **Email address** (`email`, required): The address where we will send nail bar news, offers, and your sample confirmation.
+* **First name** (`text`, required): Your first name, so we can address your messages correctly.
+* **Last name** (`text`, required): Your last name, if you are comfortable sharing it.
+* **Email newsletters opt-in** (`select_one`, required): Select Yes if you would like to receive promotional emails and offers.
+* **Free sample choice** (`select_multiple`, optional): Select which free sample or samples you would like to receive.
+* **Phone number** (`text`, optional): Used only to confirm your sample if you request one.
+* **ZIP or postal code** (`text`, optional): Needed to confirm we can ship a sample to your area.
+* **Country** (`text`, optional): Your country of residence.
+* **State or province** (`text`, optional): Your state or province.
+* **City** (`text`, optional): Your city, for shipping a sample.
+* **Street address** (`text`, optional): Your street address, needed only if you requested a sample.
+* **Comments** (`text`, optional): Any questions or notes for our team.
+
+## Before publishing
+This form sends marketing emails, so it must follow email marketing rules wherever you operate: only send promotional messages to people who opted in, do not pre-select the opt-in box, and make sure every email includes an unsubscribe option. Add a short privacy note explaining what the email address will be used for and how subscribers can change or remove their details. If you are running the free sample offer, state its terms, such as limits, shipping regions, and when it expires, so the promotion does not overpromise.

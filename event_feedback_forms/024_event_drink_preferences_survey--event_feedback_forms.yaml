@@ -4,197 +4,119 @@ inputSchema:
     title: Event Drink Preferences Survey
     pages:
     - id: 1
-      name: event_drink_preferences
-      label: event-drink-preferences
-      hint: null
+      name: drink_preferences
+      label: Event Drink Preferences Survey
+      hint: Share the drinks you would like available at your event and any special requirements.
       type: text
       options: []
       required: false
     - id: 2
-      name: guest_drinks
-      label: guest-drinks
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: The name of the event you are planning.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: event_type
+      label: Event Type
+      hint: The kind of event, so the drink menu can be tailored to suit it.
+      type: select_one
+      options:
+      - Birthday party
+      - Corporate event
+      - Wedding
+      - Gathering or meetup
+      - Other
+      required: true
+    - id: 4
+      name: event_date
+      label: Event Date
+      hint: The date of the event.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: event_time
+      label: Event Time
+      hint: The start time of the event.
+      type: time
+      options: []
+      required: true
+    - id: 6
+      name: guest_count
+      label: Expected Guest Count
+      hint: How many guests you expect to attend.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: event_location
+      label: Event Location
+      hint: The venue name and address where the event will be held.
       type: text
       options: []
       required: false
-    - id: 3
-      name: dietary_restrictions
-      label: dietary-restrictions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: special_requests
-      label: special-requests
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: preferred_drinks
-      label: preferred-drinks
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: drink_sizes
-      label: drink-sizes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: event_type
-      label: event-type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 8
-      name: event_frequency
-      label: event-frequency
-      hint: null
-      type: select_one
+      name: preferred_drinks
+      label: Preferred Drinks
+      hint: Select the drink types you would like offered at the event.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Soft drinks and juices
+      - Coffee and tea
+      - Beer
+      - Wine
+      - Cocktails
+      - Non-alcoholic mocktails
+      required: true
     - id: 9
-      name: event_date
-      label: event-date
-      hint: null
-      type: date
-      options: []
+      name: drink_sizes
+      label: Preferred Drink Sizes
+      hint: Select the serving sizes you prefer.
+      type: select_multiple
+      options:
+      - Small
+      - Regular
+      - Large
       required: false
     - id: 10
-      name: event_time
-      label: event-time
-      hint: null
-      type: time
-      options: []
+      name: dietary_restrictions
+      label: Dietary Restrictions
+      hint: Select any dietary restrictions the drink menu should respect.
+      type: select_multiple
+      options:
+      - None
+      - Gluten-free
+      - Vegan
+      - Non-alcoholic only
+      - Low sugar
       required: false
     - id: 11
-      name: special_request_comments
-      label: special-request-comments
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Describe any specific drinks or arrangements you would like.
       type: text
       options: []
       required: false
     - id: 12
-      name: guest_count
-      label: guest-count
-      hint: null
-      type: number
+      name: contact_name
+      label: Your Name
+      hint: The name of the person responsible for this event.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: form_submitting_user
-      label: form-submitting-user
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
       name: guest_email
-      label: guest-email
-      hint: null
+      label: Your Email
+      hint: For confirmation and any questions about your order.
       type: email
       options: []
-      required: false
-    - id: 15
+      required: true
+    - id: 14
       name: guest_phone
-      label: guest-phone
-      hint: null
+      label: Your Phone
+      hint: A phone number where you can be reached about the event.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: event_description
-      label: event-description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: event_notes
-      label: event-notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: event_location
-      label: event-location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: event_address
-      label: event-address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: event_city
-      label: event-city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: event_state
-      label: event-state
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: event_country
-      label: event-country
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: event_zip
-      label: event-zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: event_notes
-      label: event-notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: event_frequency
-      label: event-frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

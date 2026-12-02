@@ -1,89 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: summer_camp_participant_information_form
+    title: Summer Camp Participant Information Form
     pages:
     - id: 1
-      name: first_name
-      label: first_name
-      hint: null
+      name: camper_first_name
+      label: Camper First Name
+      hint: The name your child goes by at camp.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: last_name
-      hint: null
+      name: camper_last_name
+      label: Camper Last Name
+      hint: Family name, used on rosters and check-in lists.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: email
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to place campers in the correct age group.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: The adult completing this form who we'll contact about this camper.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: parent_guardian_email
+      label: Parent or Guardian Email
+      hint: Where schedules, updates, and camp communications will be sent.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: emergency_contact_first_name
-      label: emergency_contact_first_name
-      hint: null
+      name: parent_guardian_phone
+      label: Parent or Guardian Phone
+      hint: Best daytime number for urgent calls during camp hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: emergency_contact_last_name
-      label: emergency_contact_last_name
-      hint: null
+      name: home_address
+      label: Home Address
+      hint: Street address, city, and zip where the camper lives.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
+      name: camp_session
+      label: Camp Session Attending
+      hint: Write the session exactly as it appears on the camp schedule, e.g. "Week 2, July 7-11".
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone other than the parent or guardian who can pick up your child if you can't be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: medical_conditions
-      label: medical_conditions
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: How this person is related to the camper.
+      type: select_one
+      options:
+      - Parent or step-parent
+      - Grandparent
+      - Aunt or uncle
+      - Older sibling (18+)
+      - Family friend
+      - Other
+      required: true
     - id: 11
-      name: medical_notes
-      label: medical_notes
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A number that's answered during camp hours.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: medical_conditions
+      label: Allergies or Medical Conditions Staff Should Know About
+      hint: List food allergies, insect allergies, asthma, seizure disorders, or anything our staff must respond to. Write "None" if there are none. Shared only with the camp health lead.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: medications_at_camp
+      label: Medications Taken During Camp Hours
+      hint: If your child needs medication while at camp, list it here along with instructions; our health lead will follow up before the first day.
       type: text
       options: []
       required: false
-    - id: 12
-      name: participant_notes
-      label: participant_notes
-      hint: null
+    - id: 14
+      name: photo_consent
+      label: Photo and Video Consent
+      hint: May we photograph camp activities and possibly include your child in camp newsletters or social posts?
+      type: select_one
+      options:
+      - Yes, I consent
+      - No, please do not photograph my child
+      required: true
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else that helps us support your camper, such as sunscreen needs or a friend they should be grouped with.
       type: text
       options: []
       required: false

@@ -1,51 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: electrical_upgrade_work_consent_form
+    title: Electrical Upgrade Work Consent Form
     pages:
     - id: 1
-      name: scope_of_work
-      label: Scope of Work
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Full name of the property owner authorizing the electrical upgrade work.
       type: text
       options: []
       required: true
     - id: 2
-      name: customer_details
-      label: Customer Details
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Email address for quotes, scheduling updates, and completion notices.
+      type: email
       options: []
       required: true
     - id: 3
-      name: upgrade_details
-      label: Upgrade Details
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: customer_phone
+      label: Customer Phone
+      hint: Phone number we can call on workdays about access and timing.
+      type: text
+      options: []
       required: true
     - id: 4
-      name: approval
-      label: Approval
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: service_address
+      label: Service Address
+      hint: Street address of the property where the electrical upgrade will be performed.
+      type: text
+      options: []
       required: true
     - id: 5
-      name: signature
-      label: Signature
-      hint: null
-      type: note
-      options: []
+      name: upgrade_type
+      label: Upgrade Type
+      hint: Select the kind of electrical upgrade you are requesting.
+      type: select_one
+      options:
+      - Electrical panel upgrade
+      - New circuit or wiring addition
+      - EV charger installation
+      - Lighting upgrade
+      - Service capacity increase
+      - Other
       required: true
     - id: 6
-      name: customer_signature
-      label: Customer Signature
-      hint: null
-      type: time
+      name: scope_description
+      label: Scope Of Work Description
+      hint: Describe in your own words what work you want done and any known details about the existing installation.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: requested_start_date
+      label: Requested Start Date
+      hint: Your preferred date for work to begin; the final date is confirmed after inspection.
+      type: date
       options: []
       required: false
+    - id: 8
+      name: power_shutdown_acknowledgment
+      label: Power Interruption Acknowledgment
+      hint: Confirm you understand that power to parts of the property will be shut off while work is performed.
+      type: select_one
+      options:
+      - I understand there will be power interruptions
+      - Please explain the interruption plan first
+      required: true
+    - id: 9
+      name: cost_estimate_acknowledgment
+      label: Cost Estimate Acknowledgment
+      hint: Confirm how you want to proceed with pricing before work starts.
+      type: select_one
+      options:
+      - I have received and accept the written estimate
+      - Estimate still being prepared
+      required: true
+    - id: 10
+      name: access_consent
+      label: Property Access Consent
+      hint: Authorize the crew to enter and work in the areas needed at the agreed times.
+      type: select_one
+      options:
+      - I authorize access at the agreed times
+      - I need to discuss access arrangements first
+      required: true
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else relevant, such as gate codes, pets on site, or occupied-unit considerations.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: consent_decision
+      label: Consent Decision
+      hint: State whether you consent to the described upgrade work.
+      type: select_one
+      options:
+      - I consent to the described work
+      - I do not consent at this time
+      required: true
+    - id: 13
+      name: signature
+      label: Signature
+      hint: Type your full legal name to sign this consent.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: signature_date
+      label: Signature Date
+      hint: The date you are signing this form.
+      type: date
+      options: []
+      required: true

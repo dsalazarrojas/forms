@@ -1,39 +1,33 @@
-# uniform_drawing_submission_form - Help Guide
+# Uniform Design Drawing Submission Form - Help Guide
+
 ## Purpose
-The uniform_drawing_submission_form is a form for artists to submit their work for a specific event. Please use this form to submit your unique artwork for review and consideration.
+This form collects entries for the uniform design contest, where fans and community members draw the team's look for next season. Artists submit a link to their drawing, describe the concept behind it, and choose which part of the uniform they are designing; entries are judged within age groups and the winner's design is unveiled at the season-opening event. The form also records display permission and an original-work confirmation for every entry.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
-1. Provide your artist information in the **Artist Info** field. This is not mandatory.
-2. Enter the details about your **Drawing Info** in the field below. Again, this is not required.
-3. Upload your drawing file in the **Upload** field. Please note that file size and type limitations may apply.
-4. Fill out the **Event Info** field with any relevant information about the event.
-5. Select your preferred options for the **Review** field. You can choose one or more options from the list.
-6. Choose the relevant **Competition** option for your drawing.
-7. Enter the **Drawing ID** of your artwork, if applicable.
-8. Select the date of the event from the **Event Date** field.
+1. Enter your name (for credit), email, and optionally a phone number for winner notifications.
+2. Pick your age group - entries are judged against others in the same group.
+3. Give your design a short title and describe the concept: colors, patterns, and inspiration.
+4. Paste a shareable link to your drawing file (JPEG, PNG, or PDF) from Drive, Dropbox, iCloud, or similar - double-check that anyone with the link can view it.
+5. Choose which part of the uniform you are designing: home jersey, away jersey, goalkeeper kit, or complete set.
+6. Confirm the artwork is entirely your own, tell us whether it may be displayed online as well as at the event, and submit.
 
 ## Field-by-Field Explanation
-### Artist Info
-* **Artist Info (Artist Info)**: Enter your artist name, email, and any other relevant information.
+* **About the Contest**: An organizer note on the deadline and unveiling; nothing to fill in.
+* **Your Name**: The credit name if your design wins or is shown.
+* **Email Address**: Entry confirmation and winner contact.
+* **Phone Number**: Optional; fast winner notification only.
+* **Age Group**: 12-and-under, 13-17, or 18-plus - judging is within groups.
+* **Design Title**: A short name like "Storm Stripes".
+* **Design Concept**: Two to three sentences on colors, patterns, and inspiration.
+* **Link to Your Drawing File**: Shareable JPEG/PNG/PDF link; viewer access must be on.
+* **What Are You Designing?** Home jersey, away jersey, goalkeeper kit, or complete uniform set.
+* **Original Work Confirmation**: Your statement that the design is entirely yours.
+* **Display Permission**: Event-and-online with credit, or event only.
+* **Anything Else?** Questions or details judges should know.
 
-### Drawing Info
-* **Drawing Info (Drawing Info)**: Describe your drawing in a few words. This could include its name, size, and any notable features.
-
-### Upload
-* **Upload (Upload)**: Upload your drawing file. Please ensure it is in a supported format (e.g., JPEG, PNG).
-
-### Event Info
-* **Event Info (Event Info)**: Provide any relevant details about the event, such as the theme, location, or date.
-
-### Review
-* **Review (Review)**: Select one or more options to describe your drawing (e.g., "My artwork is a unique combination of color and texture", "My artwork is inspired by nature", etc.).
-
-### Competition
-* **Competition (Competition)**: Choose the competition category for your drawing (e.g., "Best of show", "People's choice", etc.).
-
-### Drawing ID
-* **Drawing ID (Drawing ID)**: Enter the unique ID of your drawing, if you have one.
-
-### Event Date
-* **Event Date (Event Date)**: Select the date of the event where your artwork will be displayed.
+## Before Publishing
+- State the actual submission deadline in the intro note and set it far enough ahead of your manufacturer's production lead time that a winning design can realistically be produced for the season opener.
+- Decide and publish your rule on AI-generated or heavily AI-assisted artwork before entries open - "original work" means different things unless you define it.
+- Write one clear sentence about rights: submitting grants display permission per the chosen option, but does not transfer ownership of the artwork unless the winner signs a separate agreement. Do not imply that entering hands over commercial rights.
+- Require guardian consent for entrants aged 12 and under (link or collect it outside this form) before their designs go on public display.
+- Check finalist file links for access problems before judging day, and publish the judging criteria (theme fit, originality, wearability) so artists know how entries are scored.

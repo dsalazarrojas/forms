@@ -12,68 +12,68 @@
 inputSchema:
   type: object
   properties:
-    title: negotiation_sales_form
+    title: Sales Negotiation Record
     pages:
     - id: 1
-      name: negotiation_sales_form
-      label: negotiation_sales
-      hint: null
+      name: negotiation_title
+      label: Negotiation or Deal Name
+      hint: A short reference your team will recognize, for example "Acme fleet renewal - Q3".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: product
-      label: product
-      hint: null
+      label: Product or Service Discussed
+      hint: The specific product, service, or package on the table in this negotiation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: terms
-      label: terms
-      hint: null
+      label: Agreed Terms So Far
+      hint: Price, discounts, payment schedule, delivery timeline, and any conditions both sides have accepted.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: sale_date
-      label: sale_date
-      hint: null
+      label: Sale or Expected Close Date
+      hint: The date the sale closed, or the realistic close date if talks are still open.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Customer Name
+      hint: Full name of the customer or primary contact for this deal.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: customer_email
-      label: customer_email
-      hint: null
+      label: Customer Email
+      hint: Email address you will use to send the quote, contract, and follow-ups.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: customer_phone
-      label: customer_phone
-      hint: null
+      label: Customer Phone
+      hint: Best daytime phone number, including area or country code.
       type: text
       options: []
       required: false
     - id: 8
       name: customer_message
-      label: customer_message
-      hint: null
+      label: Customer Requests and Concerns
+      hint: Special requests, objections, or commitments the customer raised during the conversation.
       type: text
       options: []
       required: false
     - id: 9
       name: negotiation_details
-      label: negotiation_details
-      hint: null
+      label: Negotiation Summary and Next Steps
+      hint: What you offered, what the customer countered, concessions made, and the agreed next step with its date.
       type: text
       options: []
-      required: false
+      required: true

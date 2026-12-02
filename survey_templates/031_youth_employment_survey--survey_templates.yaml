@@ -4,268 +4,161 @@ inputSchema:
     title: Youth Employment Survey
     pages:
     - id: 1
-      name: demographic_info
-      label: demographic_info
-      hint: null
-      type: text
-      options: []
+      name: age_group
+      label: Age Group
+      hint: Select your current age range
+      type: select_one
+      options:
+      - 14 - 15
+      - 16 - 17
+      - 18 - 19
+      - 20 - 24
       required: false
     - id: 2
-      name: contact_info
-      label: contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: employment_status
-      label: employment_status
-      hint: null
+      name: current_status
+      label: Current Status
+      hint: Choose the option that best describes you right now
       type: select_one
       options:
-      - Working
-      - Not working
-      - In school
+      - In school, not working
+      - In school and working
+      - Working, not in school
+      - Not in school and not working
+      - In training program
+      required: true
+    - id: 3
+      name: education_level
+      label: Highest Education Completed
+      hint: Select your highest level so far
+      type: select_one
+      options:
+      - Less than high school
+      - High school student
+      - High school graduate or GED
+      - Some college or vocational training
+      - College degree or higher
       required: false
     - id: 4
-      name: job_type
-      label: job_type
-      hint: null
+      name: employment_status_detail
+      label: Employment Situation
+      hint: Choose one; includes part-time and seasonal work
       type: select_one
       options:
-      - Full-time
-      - Part-time
+      - Employed full-time
+      - Employed part-time
+      - Self-employed or freelance
+      - Unemployed and looking for work
+      - Unemployed and not looking right now
       required: false
     - id: 5
-      name: hours_worked_last_week
-      label: hours_worked_last_week
-      hint: null
-      type: number
-      options: []
+      name: job_search_methods
+      label: How Have You Looked for Work in the Last 3 Months?
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Online job boards or apps
+      - Family, friends, or personal contacts
+      - School career center or counselor
+      - Walk-in or in-person applications
+      - Social media
+      - Government employment agency
+      - Have not looked for work
       required: false
     - id: 6
-      name: weeks_worked_last_year
-      label: weeks_worked_last_year
-      hint: null
-      type: number
-      options: []
+      name: industry_interest
+      label: Industries You Are Most Interested In
+      hint: Select all that interest you
+      type: select_multiple
+      options:
+      - Retail or hospitality
+      - Food service
+      - Technology or IT
+      - Health care
+      - Education or childcare
+      - Trades or construction
+      - Creative, media, or marketing
+      - Other
       required: false
     - id: 7
-      name: job_type_list
-      label: job_list
-      hint: null
+      name: skills
+      label: Skills You Feel Confident About
+      hint: Select all that apply
       type: select_multiple
       options:
-      - Sales
-      - Marketing
-      - Engineering
+      - Communication
+      - Teamwork
+      - Computer or digital skills
+      - Customer service
+      - Problem-solving
+      - Time management
+      - Leadership
       required: false
     - id: 8
-      name: hours_worked_last_week_list
-      label: hours_list
-      hint: null
+      name: barriers
+      label: Biggest Barriers to Finding Work
+      hint: Select all that apply, or choose none
       type: select_multiple
       options:
-      - Monday
-      - Tuesday
-      - Wednesday
+      - Lack of experience
+      - Lack of transportation
+      - Not enough jobs near me
+      - Need more education or training
+      - Scheduling conflicts with school
+      - Do not know where to look
+      - No barriers
       required: false
     - id: 9
-      name: months_worked_last_year
-      label: months_worked_last_year
-      hint: null
-      type: number
-      options: []
+      name: work_experience
+      label: Total Paid Work Experience
+      hint: Includes part-time, seasonal, and internships
+      type: select_one
+      options:
+      - No paid experience yet
+      - Less than 1 year
+      - 1 - 2 years
+      - More than 2 years
       required: false
     - id: 10
-      name: months_worked_last_year_list
-      label: months_list
-      hint: null
-      type: select_multiple
+      name: hours_available
+      label: Hours Available to Work Per Week
+      hint: How many hours could you work in a typical week?
+      type: select_one
       options:
-      - January
-      - February
-      - March
+      - Less than 10 hours
+      - 10 - 20 hours
+      - 21 - 35 hours
+      - 36 or more hours
       required: false
     - id: 11
-      name: weeks_worked_this_year
-      label: weeks_worked_this_year
-      hint: null
-      type: number
-      options: []
+      name: wage_expectation
+      label: Expected Hourly Pay Range
+      hint: Choose the range that matches your expectation
+      type: select_one
+      options:
+      - Below minimum wage (volunteer or stipend OK)
+      - Minimum wage
+      - Above minimum wage, under $15
+      - $15 - $20
+      - Prefer not to answer
       required: false
     - id: 12
-      name: weeks_worked_this_year_list
-      label: weeks_list
-      hint: null
+      name: support_needed
+      label: What Support Would Help You Most?
+      hint: Select all that would be useful
       type: select_multiple
       options:
-      - Week 1
-      - Week 2
+      - Resume and application help
+      - Interview practice
+      - Job matching or referrals
+      - Skills training or workshops
+      - Transportation assistance
+      - Childcare assistance
+      - Mentorship or career coaching
       required: false
     - id: 13
-      name: work_status_employer
-      label: work_status_employer
-      hint: null
-      type: select_one
-      options:
-      - Employed
-      - Unemployed
-      - Self-employed
-      required: false
-    - id: 14
-      name: work_status_student
-      label: work_status_student
-      hint: null
-      type: select_one
-      options:
-      - Student
-      - Not a student
-      required: false
-    - id: 15
-      name: education
-      label: education
-      hint: null
-      type: select_one
-      options:
-      - High school graduate
-      - Some college
-      - Bachelor’s
-      - Post graduate
-      - No formal education
-      required: false
-    - id: 16
-      name: skills
-      label: skills
-      hint: null
-      type: select_one
-      options:
-      - Communication
-      - Teamwork
-      - Leadership
-      - Problem-solving
-      - Adaptability
-      required: false
-    - id: 17
-      name: work_experience
-      label: work_experience
-      hint: null
-      type: select_multiple
-      options:
-      - 0-1 year
-      - 1-2 years
-      - 2-3 years
-      required: false
-    - id: 18
-      name: job_satisfaction
-      label: job_satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Neutral
-      - Satisfied
-      - Very satisfied
-      required: false
-    - id: 19
-      name: job_satisfaction_list
-      label: job_satisfaction_list
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfied
-      - Very satisfied
-      - Not satisfied
-      required: false
-    - id: 20
-      name: salary
-      label: salary
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: hourly_wage
-      label: hourly_wage
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: months_salaried
-      label: months_salaried
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: months_non_salaried
-      label: months_non_salaried
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: months_worked_non_salaried
-      label: months_worked_non_salaried
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: comments
-      label: comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you want to share about your job search
       type: text
       options: []
-      required: false
-    - id: 26
-      name: education_list
-      label: education_list
-      hint: null
-      type: select_multiple
-      options:
-      - High school
-      - Some college
-      - Bachelor’s degree
-      - Post graduate
-      - No formal education
-      required: false
-    - id: 27
-      name: skills_list
-      label: skills_list
-      hint: null
-      type: select_multiple
-      options:
-      - Communication
-      - Teamwork
-      - Leadership
-      - Problem-solving
-      - Adaptability
-      required: false
-    - id: 28
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: employment_status
-      label: employment_status
-      hint: null
-      type: select_one
-      options:
-      - Working
-      - Not working
-      - In school
-      required: false
-    - id: 30
-      name: work_status
-      label: work_status
-      hint: null
-      type: select_one
-      options:
-      - Employed
-      - Unemployed
-      - Self-employed
       required: false

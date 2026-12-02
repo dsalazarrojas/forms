@@ -1,209 +1,123 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: press_release_writer_referral_form
+    title: Press Release Writer Referral Form
     pages:
     - id: 1
-      name: name
-      label: Name
-      hint: null
+      name: referrer_name
+      label: Your Name
+      hint: Enter your full name so we know who made the referral.
       type: text
       options: []
       required: true
     - id: 2
-      name: company
-      label: company
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: email
-      label: email
-      hint: null
+      name: referrer_email
+      label: Your Email
+      hint: We may contact you to confirm details about the candidate.
       type: email
       options: []
       required: true
+    - id: 3
+      name: referrer_phone
+      label: Your Phone
+      hint: Optional. Include your country and area code if you can be reached by phone.
+      type: text
+      options: []
+      required: false
     - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: referrer_company
+      label: Your Company
+      hint: The organization you are referring the candidate from, if any.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: candidate_name
+      label: Candidate Name
+      hint: Full name of the press release writer you are referring.
       type: text
       options: []
       required: true
-    - id: 5
-      name: description
-      label: description
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 6
-      name: company_website
-      label: company_website
-      hint: null
+      name: candidate_email
+      label: Candidate Email
+      hint: The candidate's best email address for follow-up.
+      type: email
+      options: []
+      required: true
+    - id: 7
+      name: candidate_phone
+      label: Candidate Phone
+      hint: Optional. Include your country and area code.
       type: text
       options: []
       required: false
-    - id: 7
-      name: company_type
-      label: company_type
-      hint: null
+    - id: 8
+      name: candidate_portfolio
+      label: Portfolio or Writing Samples
+      hint: Paste a link to the candidate's portfolio, LinkedIn, or sample releases.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: relationship
+      label: How Do You Know the Candidate?
+      hint: Choose the relationship that best describes how you worked with them.
       type: select_one
       options:
-      - Public Relations
-      - Private Relations
-      - Other
-      required: true
-    - id: 8
-      name: industry
-      label: industry
-      hint: null
-      type: select_multiple
-      options:
-      - Manufacturing
-      - Financial
-      - Healthcare
-      - Technology
-      - Other
-      required: true
-    - id: 9
-      name: company_size
-      label: company_size
-      hint: null
-      type: select_multiple
-      options:
-      - Large
-      - Medium
-      - Small
+      - Colleague
+      - Former manager
+      - Client
       - Other
       required: true
     - id: 10
-      name: location
-      label: location
-      hint: null
-      type: select_multiple
-      options:
-      - North America
-      - Europe
-      - Asia
-      - Africa
-      - Other
-      required: true
-    - id: 11
-      name: job_title
-      label: job_title
-      hint: null
+      name: experience_years
+      label: Years of Press Release Experience
+      hint: Roughly how long has the candidate written press releases or PR content?
       type: select_one
       options:
-      - CEO
-      - Marketing Manager
-      - Press Release Writer
+      - Less than 1 year
+      - 1 to 3 years
+      - 3 to 5 years
+      - More than 5 years
+      required: false
+    - id: 11
+      name: strengths
+      label: Candidate Strengths
+      hint: Select every area where the candidate is strongest.
+      type: select_multiple
+      options:
+      - Headline writing
+      - Media pitching
+      - Crisis communications
+      - SEO writing
+      - Industry research
       - Other
-      required: true
+      required: false
     - id: 12
-      name: job_description
-      label: job_description
-      hint: null
+      name: why_recommended
+      label: Why Do You Recommend Them?
+      hint: Share specific examples of their writing or results so we can evaluate the referral.
       type: text
       options: []
       required: true
     - id: 13
-      name: contact_person
-      label: contact_person
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: job_opening
-      label: job_opening
-      hint: null
+      name: candidate_consent
+      label: Candidate Consent
+      hint: Confirm the candidate knows about this referral before you submit.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - The candidate knows and agrees to this referral
+      - The candidate has not been informed yet
       required: true
-    - id: 15
-      name: job_opening_description
-      label: job_opening_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: job_status
-      label: job_status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - Closed
-      required: true
-    - id: 17
-      name: job_start_date
-      label: job_start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: job_end_date
-      label: job_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: job_type
-      label: job_type
-      hint: null
-      type: select_multiple
-      options:
-      - Full Time
-      - Part Time
-      - Contract
-      - Other
-      required: true
-    - id: 20
-      name: job_hours
-      label: job_hours
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: job_description
-      label: job_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: company_address
-      label: company_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: country
-      label: country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: city
-      label: city
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: state
-      label: state
-      hint: null
-      type: text
-      options: []
-      required: false

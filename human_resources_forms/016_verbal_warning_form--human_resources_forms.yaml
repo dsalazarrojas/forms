@@ -17,56 +17,56 @@ inputSchema:
     - id: 1
       name: employee_name
       label: Employee Name
-      hint: null
+      hint: Enter the full name of the employee receiving the verbal warning.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: date_of_event
       label: Date of Event
-      hint: null
+      hint: Select the date the behavior or issue occurred.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: description_of_event
       label: Description of Event
-      hint: null
+      hint: Describe the behavior or incident in specific, factual terms.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: manager_name
       label: Manager Name
-      hint: null
+      hint: Enter the name of the manager who issued the warning.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: reason_for_event
       label: Reason for Event
-      hint: null
+      hint: Explain why the behavior does not meet workplace expectations.
       type: text
       options: []
       required: false
     - id: 6
       name: action_taken
       label: Action Taken
-      hint: null
+      hint: Describe the action taken in response to the incident.
       type: text
       options: []
       required: false
     - id: 7
       name: date_of_warning_given
       label: Date of Warning Given
-      hint: null
+      hint: Select the date the verbal warning was given to the employee.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: employee_status
       label: Employee Status
-      hint: null
+      hint: Select the employee's current employment status.
       type: select_one
       options:
       - Active
@@ -76,14 +76,14 @@ inputSchema:
     - id: 9
       name: action_required
       label: Action Required
-      hint: null
+      hint: Describe any corrective action or improvement expected from the employee.
       type: text
       options: []
       required: false
     - id: 10
       name: notes
       label: Notes
-      hint: null
+      hint: Use this space for any additional details or context.
       type: text
       options: []
       required: false

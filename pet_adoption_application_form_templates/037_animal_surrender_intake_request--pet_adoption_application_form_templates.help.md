@@ -1,49 +1,62 @@
 # Animal Surrender Intake Request - Help Guide
+
 ## Purpose
-This form is designed to collect information from owners surrendering their animals to our organization. This information will help us understand the animal's history, behavior, and needs, ensuring a smooth and safe transition for the animal.
+The Animal Surrender Intake Request collects the information a shelter or rescue organization needs to review a request to surrender an animal. It is filled out by the animal's current owner, who provides their own contact details plus a full history of the animal, including species, health, vaccinations, temperament, daily care, and the reason for surrender. This information lets the organization assess whether it can take the animal, how to place it safely, and what care it will need.
 
 ## How To Complete This Form
-1. Fill out the form completely, providing accurate and detailed information about the animal and yourself as the owner.
-2. Be specific when answering questions, especially regarding the animal's health, behavior, and veterinary care.
-3. If you have any photos or medical records, please attach them to the form or provide information on how we can obtain them.
+To complete this form, follow these steps:
+
+1. Enter your contact information so the organization can reach you about your request.
+2. Choose the intake date you prefer and the date of your request.
+3. Describe the animal: species, breed, age, sex, weight, color, and microchip status.
+4. Tell us about the animal's medical history and current health, including vaccinations, spay or neuter status, and any conditions.
+5. Describe the animal's temperament and how it behaves around children, dogs, and cats.
+6. Explain your reason for surrendering the animal and describe its daily care and diet so we can continue that routine.
+7. Share any special needs, vet contact, medical records, and photos you have.
+8. Tell us how urgent the situation is, and confirm that you understand this is a request, not a guaranteed acceptance.
 
 ## Field-by-Field Explanation
 
-* **Owner Full Name (1)**: Enter your legal name as the animal's owner.
-* **Email Address (2)**: Provide your contact email address in case we need to reach out to you.
-* **Phone Number (3)**: Enter your contact phone number for further communication.
-* **Street Address (4)**: Enter your current address where the animal is being surrendered.
-* **City (5)**: Enter the city where you reside.
-* **State or Province (6)**: Enter the state or province where you reside.
-* **ZIP or Postal Code (7)**: Enter the ZIP or postal code of your location.
-* **Request Date (8)**: Enter the date you are requesting to surrender the animal.
-* **Preferred Intake Date (9)**: Select a date when you can bring the animal to our organization.
-* **Animal Name (10)**: Enter the name of the animal being surrendered.
-* **Species (11)**: Choose the correct species of the animal (e.g., Dog, Cat, Rabbit, etc.).
-* **Breed (12)**: If known, enter the breed of the animal.
-* **Age (13)**: Enter the age of the animal in years.
-* **Sex (14)**: Choose the sex of the animal (e.g., Male, Female).
-* **Weight (15)**: Enter the weight of the animal in pounds.
-* **Color and Markings (16)**: Describe the animal's coat color and any distinguishing features.
-* **Microchip Status (17)**: Indicate whether the animal has a microchip and its status.
-* **Microchip Number (18)**: If applicable, enter the microchip number.
-* **Spay or Neuter Status (19)**: Indicate whether the animal is spayed or neutered.
-* **Vaccination Status (20)**: Choose the vaccination status of the animal (e.g., Up to Date, Partially Vaccinated, Not Vaccinated).
-* **Current Health Status (21)**: Choose the animal's current health status (e.g., Healthy, Minor Issues, Needs Medical Attention).
-* **Health Details (22)**: Describe any health conditions the animal is experiencing.
-* **Temperament and Behavior (23)**: Describe the animal's personality and behavior.
-* **Good with Children (24)**: Indicate whether the animal is good with children.
-* **Good with Dogs (25)**: Indicate whether the animal is good with dogs.
-* **Good with Cats (26)**: Indicate whether the animal is good with cats.
-* **Reason for Surrender (27)**: Explain the reason for surrendering the animal.
-* **Daily Care Routine (28)**: Describe the animal's daily care routine, including feeding and exercise.
-* **Diet Information (29)**: Describe the animal's diet, including food type and schedule.
-* **Special Needs or Requirements (30)**: List any special needs or requirements the animal has.
-* **Veterinarian Information (31)**: Enter the name and contact information of the animal's veterinarian.
-* **Medical Records (32)**: Indicate whether you have medical records available for the animal.
-* **Photos Available (33)**: Indicate whether you have photos available to share.
-* **Urgency Level (34)**: Choose the urgency level for the animal's intake (e.g., Immediate, Within 1 Week, Within 2 Weeks, Flexible).
-* **Additional Information (35)**: Provide any additional information about the animal or situation that may be helpful.
-* **I Understand This Is a Request Only (36)**: Confirm that you understand the animal's intake is subject to approval and availability.
+* **Owner Full Name**: Enter your legal name as the animal's current owner.
+* **Email Address**: Provide the email address where you can be reached.
+* **Phone Number**: Enter the phone number where you can be reached.
+* **Street Address**: Enter your current street address.
+* **City**: Enter the city where you live.
+* **State or Province**: Enter your state or province.
+* **ZIP or Postal Code**: Enter your ZIP or postal code.
+* **Request Date**: Enter the date you are submitting this request.
+* **Preferred Intake Date**: Choose the date you can bring the animal to the organization.
+* **Animal Name**: Enter the name of the animal being surrendered.
+* **Species**: Select the animal's species, such as dog, cat, rabbit, or bird.
+* **Breed**: Enter the breed if you know it. This is optional.
+* **Age**: Enter the animal's age in years. If it is younger than one year, enter a number that reflects that.
+* **Sex**: Select whether the animal is male or female.
+* **Weight**: Enter the animal's weight in pounds.
+* **Color and Markings**: Describe the animal's color and any distinguishing features.
+* **Microchip Status**: Indicate whether the animal has a microchip and whether you know the number.
+* **Microchip Number**: Enter the microchip number if you have it. This is optional.
+* **Spay or Neuter Status**: Indicate whether the animal has been spayed or neutered, or whether it is too young.
+* **Vaccination Status**: Select whether the animal's vaccinations are up to date, partial, absent, or unknown.
+* **Current Health Status**: Select how you would describe the animal's health right now.
+* **Health Details**: Describe any health conditions, medications, or ongoing issues. This is optional.
+* **Temperament and Behavior**: Describe the animal's personality, energy level, and how it reacts to new people and situations.
+* **Good with Children**: Indicate whether the animal is good with children. Choose "Unknown" or "Not Applicable" if you cannot say.
+* **Good with Dogs**: Indicate whether the animal is good with other dogs.
+* **Good with Cats**: Indicate whether the animal is good with cats.
+* **Reason for Surrender**: Explain honestly why you are surrendering the animal. This helps the organization match it to the right home.
+* **Daily Care Routine**: Describe the animal's daily routine, including feeding times, exercise, and any habits.
+* **Diet Information**: Describe what the animal eats, how much, and how often.
+* **Special Needs or Requirements**: List any special care, medication, or accommodations the animal needs. This is optional.
+* **Veterinarian Name and Contact**: Provide your current or previous veterinarian's name and contact information. This is optional.
+* **Do You Have Medical Records**: Tell us whether you have medical records and can provide them.
+* **Do You Have Photos to Share**: Tell us whether you have photos you can share. This is optional.
+* **Urgency Level**: Select how soon the animal needs to be taken in, from immediate to flexible.
+* **Additional Information**: Add anything else the organization should know. This is optional.
+* **I Understand This Is a Request Only**: Confirm that you understand intake is subject to review, approval, and availability.
 
-Please remember that this form is a request for surrender, and our organization will review the information provided to determine the best course of action for the animal's well-being and safety.
+## Before Publishing
+
+This form collects sensitive information about both the owner and the animal, so keep submissions secure and limit access to staff who review intake requests. It is a request for surrender, not a binding agreement — make sure the language on the page and in your responses does not promise that intake will be approved, and never imply the animal will automatically be re-homed, fostered, or adopted. If the "Immediate - Emergency" urgency option is offered, route those submissions to staff who can respond quickly and provide the animal's veterinary care contacts. Also make sure the surrender reason and behavior details are handled without judgment; owners often surrender animals for reasons outside their control. Check local animal control and surrender laws, and be clear about any intake fees, required documents, or waiting periods before a surrender can be completed. If you accept animals described as having medical or behavioral needs, confirm your staff and facilities are able to provide the care you claim.
+
+## Privacy
+The information you submit is used only to review and process your surrender request and will not be shared outside the organization without your permission.

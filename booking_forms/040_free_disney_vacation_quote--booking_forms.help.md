@@ -1,25 +1,26 @@
-# free_disney_vacation_quote - Help Guide
+# Disney Vacation Quote Request - Help Guide
+
 ## Purpose
-The free_disney_vacation_quote form is designed to collect information about a customer's preferences and needs for a Disney vacation package. This information will be used by travel agents or customer service representatives to assist with booking and planning the trip.
+This form requests a no-obligation quote for a Disney destination vacation — theme park stay, cruise, or guided adventure. It is used by travelers exploring options and by travel advisors preparing a personalized price estimate. The form collects contact details, destination and timing, party composition, and any resort or special preferences that affect pricing.
 
 ## How To Complete This Form
-To complete this form, simply fill out each field with the requested information. Make sure to fill out all required fields, which are marked as "required" in the form. You can leave optional fields blank if you do not have the information or if they are not relevant to your trip.
+Enter your name and email so the advisor can send the quote, then choose your preferred destination and enter your ideal travel dates. Add the number of adults and children, mention any resort preferences, and use Special Requests for celebrations, accessibility, or dining interests before submitting.
 
 ## Field-by-Field Explanation
-* **Destination** (Destination, text, required: false): Enter the destination of your trip, such as "Orlando" or "Anaheim".
-* **Travel Dates** (Travel Dates, date, required: false): Select the dates of your trip.
-* **Number Of Guests** (Number Of Guests, number, required: false): Enter the number of people in your party.
-* **Phone Number** (Phone Number, text, required: false): Enter your phone number for contact purposes.
-* **Email Address** (Email Address, email, required: false): Enter your email address for contact purposes.
-* **Preferred Travel Style** (Preferred Travel Style, select_one, required: true): Select one of the following options:
-	+ Disney Cruise
-	+ Disney Land
-	+ Disney World
-* **Number Of Children** (Number Of Children, number, required: false): Enter the number of children in your party.
-* **Number Of Adults** (Number Of Adults, number, required: false): Enter the number of adults in your party.
-* **Special Requests** (Special Requests, text, required: false): If you have any special requests or needs, please enter them here.
+
+* **Full Name**: Lead traveler for the quote. Required.
+* **Email Address**: Where the quote will be sent. Required.
+* **Phone Number**: Optional for quick follow-up.
+* **Preferred Destination**: Walt Disney World Resort, Disneyland Resort, Disney Cruise Line, or Adventures by Disney.
+* **Preferred Travel Dates**: Ideal dates or flexible range. Required. Example: June 10-15, 2026.
+* **Number of Adults**: Adults 18 and over. Required.
+* **Number of Children**: Under 18. Enter 0 if none.
+* **Resort or Hotel Preference**: Specific resort or value/moderate/deluxe level.
+* **Special Requests**: Celebrations, accessibility, or must-do experiences.
+
+## Before publishing
+Make clear this is a quote request, not a booking, and that prices and availability change until a reservation is confirmed with a deposit. Avoid implying affiliation with or endorsement by Disney unless you actually hold it, and keep destination names accurate. Do not collect payment details or sensitive identifiers in this form — take deposits through a secure, separate process. If you advertise as free, state what is included and whether any planning fees apply.
 
 ## Tips
-* Make sure to fill out all required fields to ensure that your travel agent can assist with booking your trip.
-* If you are unsure about any of the fields, please contact your travel agent for assistance.
-* Please double-check your information for accuracy before submitting the form.
+* The more flexible your dates, the easier it is to find value — mention alternate windows in Preferred Travel Dates.
+* Include ages of children in Special Requests if your party includes infants or toddlers, since pricing and room occupancy depend on it.

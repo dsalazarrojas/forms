@@ -1,46 +1,31 @@
 # Texas Crime Prevention Agency Recruitment Form - Help Guide
-## Purpose
-The purpose of this form is to collect and manage information about job openings and applicants within the Texas Crime Prevention Agency. It helps in organizing and categorizing job postings for efficient recruitment and selection processes.
 
-## How To Complete This Form
-To complete this form effectively, please follow these steps:
-1. Provide new employee details, including their name, contact information, and any other relevant details.
-2. Fill in the contact person's name and email address.
-3. Specify the job title, job description, and job opening category.
-4. Choose the job opening location, status, and type.
-5. Select the job opening category and status.
-6. Add any additional notes about the job opening.
+## Purpose
+This form collects an initial expression of interest from individuals who want to join the Texas Crime Prevention Agency in paid, internship, or volunteer capacities. It is completed by prospective applicants and captures contact details, education, experience, and motivation. Recruiters use the submission to screen for basic eligibility before any formal interview or background review.
+
+## How to Complete This Form
+1. Enter your full legal name, email, phone, and city/county so the team can identify and contact you.
+2. Select the position you are applying for and your employment preference.
+3. Provide your education level, relevant experience, and any certifications or training.
+4. Add your earliest start date, a short statement of interest, and optional reference information.
+5. Read the background check acknowledgment carefully and choose the option that reflects your understanding before submitting.
 
 ## Field-by-Field Explanation
+* **Full Name** (`applicant_full_name`, required): Legal name for the application record.
+* **Email Address** (`applicant_email`, required): Primary contact email.
+* **Phone Number** (`applicant_phone`, required): Best phone number to reach you.
+* **City and County** (`city_county`, required): Current residence area for assignment planning.
+* **Position Applied For** (`position_applied_for`, required): Role you are interested in.
+* **Employment Preference** (`employment_type`, required): Type of appointment you seek.
+* **Highest Education Completed** (`education_level`, required): Highest credential earned.
+* **Relevant Experience** (`relevant_experience`, optional): Summary of public safety or community service background.
+* **Certifications and Training** (`certifications`, optional): Applicable licenses or courses.
+* **Available Start Date** (`availability_date`, optional): When you could start.
+* **Why Are You Interested in This Agency?** (`motivation_statement`, required): Short motivation statement.
+* **Professional Reference** (`reference_contact`, optional): Reference name and relationship.
+* **Reference Contact Information** (`reference_phone_email`, optional): How to reach the reference.
+* **Background Check Acknowledgment** (`background_check_consent`, required): Acknowledges a later background review may be required; it is not consent to run one through this form.
+* **Additional Information** (`additional_information`, optional): Anything else to share.
 
-* **New Employee Details** (new_employee_details): Enter the name and contact information of the employee applying for the job.
-* **Contact Info** (contact_info): Provide the name and email address of the contact person responsible for the job opening.
-* **Job Description** (job_description): Write a brief description of the job posting.
-* **Job Title** (job_title): Enter the title of the job opening.
-* **Education** (education): Specify the educational background required for the job opening.
-* **Work Experience** (work_experience): Provide any relevant work experience for the job opening.
-* **Job Opening ID** (job_opening_id): Enter a unique identifier for the job opening.
-* **Job Start Date** (job_start_date): Choose the start date of the job opening.
-* **Job Status** (job_status): Select the status of the job opening from the provided options.
-* **Job Category** (job_category): Choose the category of the job opening from the options provided.
-* **Department** (department): Select the department where the job opening is located.
-* **Job Opening Date** (job_opening_date): Choose the date of the job opening.
-* **Job Opening Type** (job_opening_type): Select the type of the job opening.
-* **Job Opening Status** (job_opening_status): Select the status of the job opening.
-* **Job Opening Category** (job_opening_category): Choose the category of the job opening.
-* **Job Opening Description** (job_opening_description): Write a brief description of the job opening.
-* **Job Opening Location** (job_opening_location): Select the location of the job opening.
-* **Job Opening Notes** (job_opening_notes): Add any additional notes about the job opening.
-* **Job Opening Status Date** (job_opening_status_date): Choose the date of the job opening status update.
-* **Contact Person** (contact_person): Enter the name of the contact person responsible for the job opening.
-* **Contact Person Email** (contact_person_email): Enter the email address of the contact person.
-* **Job Status** (job_status): Select the status of the job opening.
-* **Job Status Note** (job_status_note): Add any notes about the job status.
-* **Job Opening Notes** (job_opening_notes): Add any additional notes about the job opening.
-* **Job Opening Notes 2** (job_opening_notes2): Add any additional notes about the job opening.
-* **Submit** (submit): Confirm that you have read the form and are ready to submit it.
-
-## Tips
-- Ensure you fill out all required fields marked with an asterisk (\*).
-- Use proper formatting and grammar when filling out the form.
-- Double-check your information before submitting the form.
+## Before Publishing
+This is an initial recruitment inquiry, not a formal employment application, background investigation authorization, or guarantee of employment. Before publishing, add your agency's equal-opportunity statement, privacy notice, and contact for accommodation requests, and confirm the list of positions matches active openings. Do not use this form to collect sensitive identifiers such as Social Security numbers, driver license numbers, or criminal history details; collect those only through your secure, authorized hiring system if needed, with proper disclosures. Retain submissions only as long as your records policy requires and restrict access to authorized recruiters. Update the position list and remove the placeholder acknowledgment wording to match your actual background-check process and legal review.

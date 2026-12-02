@@ -1,69 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: payroll_processing_checklist_form
+    title: Payroll Processing Checklist
     pages:
     - id: 1
-      name: payroll_processing_checklist
-      label: payroll_processing_checklist
-      hint: null
+      name: payroll_run_label
+      label: Payroll Run Label
+      hint: Enter a short name for this run, e.g., 'May 15, 2026 — Warehouse Hourly'
       type: text
       options: []
       required: true
     - id: 2
-      name: date_of_payroll
-      label: date_of_payroll
-      hint: null
+      name: pay_period_end_date
+      label: Pay Period End Date
+      hint: Select the last day of the pay period this checklist covers
       type: date
       options: []
       required: true
     - id: 3
-      name: payroll_schedule
-      label: payroll_schedule
-      hint: null
+      name: payroll_schedule_notes
+      label: Payroll Schedule Notes
+      hint: Add any schedule context, e.g., off-cycle run or holiday adjustment; leave blank for a standard cycle
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: payroll_process
-      label: payroll_process
-      hint: null
+      name: processing_steps_completed
+      label: Processing Steps Completed
+      hint: Check each step you have finished for this payroll run
       type: select_multiple
       options:
-      - Payroll processing steps 1
-      - Payroll processing steps 2
-      - Payroll processing steps 3
-      - Payroll processing steps 4
-      - Payroll processing steps 5
-      required: false
+      - Hours and Timecards Verified
+      - Deductions and Benefits Verified
+      - Tax Withholdings Calculated
+      - Direct Deposits and Checks Prepared
+      - Payroll Reports Filed and Archived
+      required: true
     - id: 5
-      name: tax_withholding
-      label: tax_withholding
-      hint: null
+      name: total_tax_withholding
+      label: Total Tax Withholding (USD)
+      hint: Enter the combined tax withheld for this run, or leave blank if you track withholding per employee in payroll software
       type: number
       options: []
       required: false
     - id: 6
       name: pay_date
-      label: pay_date
-      hint: null
+      label: Scheduled Pay Date
+      hint: Select the date employees will receive pay for this period
       type: date
       options: []
       required: true
     - id: 7
       name: pay_type
-      label: pay_type
-      hint: null
+      label: Pay Type Included
+      hint: Select the primary pay type covered by this checklist
       type: select_one
       options:
       - Salary
-      - Benefits
+      - Hourly Wages
       - Bonus
+      - Benefits Reimbursement
       required: true
     - id: 8
       name: pay_frequency
-      label: pay_frequency
-      hint: null
-      type: number
-      options: []
-      required: false
+      label: Pay Frequency
+      hint: Choose how often this employee group is paid
+      type: select_one
+      options:
+      - Weekly
+      - Biweekly
+      - Semimonthly
+      - Monthly
+      required: true

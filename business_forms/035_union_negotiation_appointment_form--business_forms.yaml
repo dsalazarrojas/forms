@@ -1,95 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: union_negotiation_appointment_form
+    title: Union Negotiation Appointment Request
     pages:
     - id: 1
-      name: meeting_date
-      label: Meeting Date
-      hint: null
-      type: date
+      name: requester_name
+      label: Your Name
+      hint: Full name of the person requesting the meeting
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: meeting_time
-      label: Meeting Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 3
-      name: union_representatives
-      label: Union Representatives
-      hint: null
-      type: select_multiple
+      name: requester_role
+      label: Your Role
+      hint: e.g. Union Representative, HR Manager, Department Lead
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Union Representative
+      - Management Representative
+      - HR or Labor Relations
+      - Legal Counsel
+      - Other
+      required: true
+    - id: 3
+      name: organization_or_local
+      label: Organization or Union Local
+      hint: Company name or union local number and chapter
+      type: text
+      options: []
       required: false
     - id: 4
-      name: management_representatives
-      label: Management Representatives
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: contact_email
+      label: Contact Email
+      hint: Email for scheduling updates, e.g. name@example.com
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: meeting_duration
-      label: Meeting Duration
-      hint: null
-      type: number
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional — for urgent scheduling changes
+      type: text
       options: []
       required: false
     - id: 6
-      name: meeting_location
-      label: Meeting Location
-      hint: null
-      type: text
+      name: meeting_date
+      label: Preferred Meeting Date
+      hint: First choice of date for the negotiation session
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: meeting_agenda
-      label: Meeting Agenda
-      hint: null
-      type: text
+      name: meeting_time
+      label: Preferred Meeting Time
+      hint: Start time; end time will be confirmed in the reply
+      type: time
       options: []
-      required: false
+      required: true
     - id: 8
-      name: union_comments
-      label: Union Comments
-      hint: null
+      name: meeting_location
+      label: Preferred Meeting Location
+      hint: e.g. Main office conference room or virtual meeting link request
       type: text
       options: []
       required: false
     - id: 9
-      name: management_comments
-      label: Management Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: meeting_type
-      label: Meeting Type
-      hint: null
+      label: Session Type
+      hint: What kind of negotiation session is this?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Contract Bargaining
+      - Grievance Discussion
+      - Mediation or Arbitration Prep
+      - Benefits or Wage Review
+      - Other
+      required: true
+    - id: 10
+      name: agenda_topics
+      label: Agenda Topics
+      hint: List the articles, issues, or proposals to be discussed
+      type: text
+      options: []
+      required: true
     - id: 11
-      name: meeting_topic
-      label: Meeting Topic
-      hint: null
+      name: attendees
+      label: Expected Attendees
+      hint: Names or roles of others who should be invited
       type: text
       options: []
       required: false
     - id: 12
-      name: meeting_notes
-      label: Meeting Notes
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any accessibility, language, or preparation needs for the meeting
       type: text
       options: []
       required: false

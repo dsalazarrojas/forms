@@ -6,104 +6,98 @@ inputSchema:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: Read this overview before answering; it explains why we are measuring role clarity in Treasury
       type: note
       options: []
       required: false
     - id: 2
-      name: treasury_responsibilities
-      label: Treasury Responsibilities
-      hint: null
+      name: treasury_responsibilities_clear
+      label: My Treasury Responsibilities Are Clearly Defined
+      hint: Rate how clearly your core responsibilities are documented and communicated
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
       required: true
     - id: 3
-      name: roles
-      label: Roles
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: reporting_line
-      label: Reporting Line
-      hint: null
+      name: role_scope_clarity
+      label: I Understand How My Role Fits With Other Treasury Roles
+      hint: Consider overlap or handoffs with cash management, risk, and funding functions
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
+    - id: 4
+      name: reporting_line_clear
+      label: My Reporting Line and Decision Authority Are Clear
+      hint: Reflect on who you report to and what decisions you can make without escalation
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
       required: true
     - id: 5
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: biggest_clarity_gap
+      label: Biggest Area Needing Clarification
+      hint: Select the area where clearer ownership or process would help you most
+      type: select_one
+      options:
+      - Cash and Liquidity Management
+      - Funding and Debt Operations
+      - Risk and Hedging
+      - Bank Relationships and Controls
+      - Reporting and Compliance
+      - Other
+      required: false
     - id: 6
-      name: comment
-      label: Comments
-      hint: null
-      type: time
+      name: additional_comments
+      label: Additional Comments
+      hint: Share examples where unclear ownership caused delay or rework (optional, no names needed)
+      type: text
       options: []
       required: false
     - id: 7
       name: email_address
-      label: Email Address
-      hint: null
+      label: Work Email Address
+      hint: Enter your work email if you want a summary of findings; leave blank to stay anonymous
       type: email
       options: []
-      required: true
+      required: false
     - id: 8
-      name: name
-      label: Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name or leave blank if responding anonymously
       type: text
       options: []
-      required: true
+      required: false
     - id: 9
       name: department
-      label: Department
-      hint: null
+      label: Department or Team
+      hint: For example Treasury Front Office, Middle Office, Back Office
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: reporting_line_title
-      label: Reporting Line Title
-      hint: null
+      name: manager_name
+      label: Direct Manager Name
+      hint: Enter your direct manager's name or title for context (optional)
       type: text
       options: []
       required: false
     - id: 11
-      name: reporting_line_email
-      label: Reporting Line Email
-      hint: null
+      name: manager_email
+      label: Manager Email
+      hint: Provide your manager's work email only if you are comfortable doing so
       type: email
-      options: []
-      required: false
-    - id: 12
-      name: reporting_line_phone
-      label: Reporting Line Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: reporting_line_title
-      label: Reporting Line Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: reporting_line
-      label: Reporting Line
-      hint: null
-      type: text
       options: []
       required: false

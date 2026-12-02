@@ -1,38 +1,34 @@
 # Spark Plug Socket Extension Order Form - Help Guide
 ## Purpose
-The Spark Plug Socket Extension Order Form is a tool to help you determine what type of spark plug socket extension you need for your vehicle. Please follow the instructions below to complete the form accurately.
+This form is used by a technician or shop to order a spark plug socket extension. It records the socket and drive sizes that match the tool set, the extension length, quantity, and delivery address so the order can be fulfilled. Use it for individual tool orders or to add a stock item to a shop's supply.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
+To complete this form, follow these steps:
 
-1. **Spark Plug Socket Extension Size**: Please select if you need a spark plug socket extension. This option is not required, so you can skip it if you do not need one.
-2. **Spark Plug Socket Extension Type**: Please select if you need a specific type of spark plug socket extension. This option is not required, so you can skip it if you do not need one.
-3. **Spark Plug Socket Extension Size**: Please select all the sizes you need for your spark plug socket extension. You can choose one or multiple sizes, depending on your needs.
-4. **Spark Plug Socket Extension Type**: Please select all the types you need for your spark plug socket extension. You can choose one or multiple types, depending on your needs.
-5. **Spark Plug Socket Extension Color**: Please select the color of the spark plug socket extension you need. Please note that color selection might be subjective or not relevant to your needs, so please be as accurate as possible.
-6. **Quantity**: Please enter how many spark plug socket extensions you need. This field is not required, so you can skip it if you do not know or are unsure.
-7. **Notes**: Please provide any additional information that may be helpful in completing your order, such as any specific requirements or preferences.
+1. Enter the customer name and email for the order.
+2. Choose the spark plug socket size you need, or select "Not sure" if you will confirm against the vehicle.
+3. Choose the drive size that matches your ratchet.
+4. Select the extension length you need.
+5. Enter the quantity to order.
+6. Provide the shipping address, city, state, and ZIP code.
+7. Add any order notes, such as a custom length or brand preference.
 
 ## Field-by-Field Explanation
-- **Spark Plug Socket Extension Size** (`spark_plug_socket_extension_size`, select_one, required/optional): This field is for choosing the size of the spark plug socket extension you need. Please select one or multiple sizes based on your vehicle's requirements.
-  - Yes: You need a spark plug socket extension.
-  - No: You do not need a spark plug socket extension.
-- **Spark Plug Socket Extension Type** (`spark_plug_socket_extension_type`, select_one, required/optional): This field is for choosing the type of spark plug socket extension you need. Please select one or multiple types based on your vehicle's requirements.
-  - Yes: You need a specific type of spark plug socket extension.
-  - No: You do not need a specific type of spark plug socket extension.
-- **Spark Plug Socket Extension Size** (`spark_plug_socket_extension_size`, select_multiple, required/optional): This field is for choosing multiple sizes of the spark plug socket extension you need. Please select one or multiple sizes based on your vehicle's requirements.
-  - Yes: You need this size of spark plug socket extension.
-  - No: You do not need this size of spark plug socket extension.
-- **Spark Plug Socket Extension Type** (`spark_plug_socket_extension_type`, select_multiple, required/optional): This field is for choosing multiple types of spark plug socket extension you need. Please select one or multiple types based on your vehicle's requirements.
-  - Yes: You need this type of spark plug socket extension.
-  - No: You do not need this type of spark plug socket extension.
-- **Spark Plug Socket Extension Color** (`spark_plug_socket_extension_color`, select_one, required/optional): This field is for choosing the color of the spark plug socket extension you need. Please select one or multiple colors based on your vehicle's requirements.
-  - Yes: You need this color of spark plug socket extension.
-  - No: You do not need this color of spark plug socket extension.
-- **Quantity** (`spark_plug_socket_extension_quantity`, number, required/optional): This field is for entering how many spark plug socket extensions you need. You can choose one or multiple numbers based on your requirements.
-- **Notes** (`spark_plug_socket_extension_notes`, note, required/optional): This field is for providing any additional information that may be helpful in completing your order. Please be as accurate as possible.
 
-## Tips
-- If you are unsure about any of the fields, please contact our customer support team for assistance.
-- Please ensure that you are providing accurate information to avoid any delays or errors in processing your order. 
-- If you have any further requests or concerns, please contact our customer support team for assistance.
+* **Customer Name**: Enter the name for the order and delivery.
+* **Customer Email**: We will send the order confirmation to this address.
+* **Socket Size**: Choose the spark plug socket size you need (5/8 inch, 13/16 inch, 3/4 inch, 14 mm, 16 mm, or Not sure).
+* **Drive Size**: Choose the drive size that matches your ratchet (1/4 inch, 3/8 inch, or 1/2 inch).
+* **Extension Length**: Choose the extension length you need (2 inch, 3 inch, 6 inch, 10 inch, or Other).
+* **Quantity**: Number of extensions to order.
+* **Shipping Address**: Street address for delivery.
+* **City**: City for delivery.
+* **State**: Two-letter state abbreviation.
+* **ZIP Code**: Postal code for delivery.
+* **Order Notes**: Any special instructions, such as a custom length or brand preference.
+
+## Before publishing
+- Update the socket and drive size lists to match the sizes your supplier actually stocks, and add the vehicle compatibility notes if applicable.
+- If this form initiates a payment, replace the shipping fields with a checkout flow and verify payment processing compliance; this form only collects order details.
+- Confirm the notification destination routes each order to the correct fulfillment or purchasing team.
+- Test the complete submission path, confirmation message, notification destination, and export with non-production data before sharing the public URL.

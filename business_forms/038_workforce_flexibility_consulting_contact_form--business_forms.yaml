@@ -1,150 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: workforce_flexibility_consulting_contact_form
+    title: Workforce Flexibility Consulting Inquiry
     pages:
     - id: 1
       name: first_name
-      label: first_name
-      hint: null
+      label: First name
+      hint: Your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last name
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: email
-      hint: null
+      name: work_email
+      label: Work email
+      hint: A work email address so our consultant can reply to you.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: company
-      label: company
-      hint: null
+      name: phone
+      label: Phone number
+      hint: The best number to reach you at, if you prefer a call.
       type: text
       options: []
       required: false
     - id: 5
-      name: phone
-      label: phone
-      hint: null
+      name: company
+      label: Company
+      hint: The company you are inquiring on behalf of.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: job_title
+      label: Job title
+      hint: Your role at the company, for example HR Director or Operations Manager.
       type: text
       options: []
       required: false
-    - id: 6
-      name: message
-      label: message
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 7
-      name: category
-      label: category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
+      name: company_size
+      label: Company size
+      hint: How many employees does your organization have?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: lead_source
-      label: lead_source
-      hint: null
+      - 1-49
+      - 50-249
+      - 250-999
+      - 1,000+
+      required: true
+    - id: 8
+      name: flexibility_topics
+      label: Flexibility topics
+      hint: Select the workforce flexibility topics you are exploring.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Remote work policy
+      - Hybrid schedules
+      - Flexible hours
+      - Compressed workweeks
+      - Return-to-office planning
+      - Workforce planning support
+      required: true
+    - id: 9
+      name: engagement_type
+      label: Type of support
+      hint: What kind of help are you looking for?
+      type: select_one
+      options:
+      - Initial consultation
+      - Policy review
+      - Program design
+      - Ongoing advisory
       required: false
     - id: 10
-      name: submitted_by
-      label: submitted_by
-      hint: null
+      name: timeline
+      label: Timeline
+      hint: When does your organization need support?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Within a month
+      - Within 3 months
+      - This quarter
+      - Just exploring
       required: false
     - id: 11
-      name: category
-      label: categories
-      hint: null
-      type: select_multiple
-      options:
-      - HR
-      - Marketing
-      - Operations
-      - Sales
-      - IT
-      - Other
-      required: false
-    - id: 12
-      name: assigned_tool
-      label: assigned_tool_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: submitted_by
-      label: submitted_by_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: lead_source
-      label: lead_source_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: submitted_by
-      label: submitted_by_3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: lead_source
-      label: lead_source_3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: submitted_by
-      label: submitted_by_4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: message
+      label: Your goals and challenges
+      hint: Tell us about your workforce flexibility goals and any challenges you are facing.
+      type: text
+      options: []
       required: false

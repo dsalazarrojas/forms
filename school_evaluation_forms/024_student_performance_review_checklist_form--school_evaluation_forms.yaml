@@ -6,110 +6,115 @@ inputSchema:
     - id: 1
       name: student_name
       label: Student Name
-      hint: null
+      hint: Enter the student's full name as it appears on their school record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: student_level
+      label: Grade Level
+      hint: Select the student's current grade or education level.
+      type: select_one
+      options:
+      - Elementary
+      - Middle School
+      - High School
+      - College
+      required: true
+    - id: 3
       name: school_term
       label: School Term
-      hint: null
+      hint: Enter the term or semester this review covers, for example Fall 2026.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: date_of_evaluation
-      label: Date Of Evaluation
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 4
       name: evaluation_date
       label: Evaluation Date
-      hint: null
+      hint: Enter the date the review was completed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: student_level
-      label: Student Level
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: false
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Enter the name of the teacher or staff member completing the review.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: student_level_options
-      label: Select All That Apply
-      hint: null
+      name: academic_performance
+      label: Academic Performance
+      hint: Rate the student's academic performance from 1 (needs significant support) to 5 (excellent).
       type: select_one
       options:
-      - High School
-      - Middle School
-      - College
-      required: false
+      - '1 - Needs significant support'
+      - '2 - Below expectations'
+      - '3 - Meeting expectations'
+      - '4 - Above expectations'
+      - '5 - Excellent'
+      required: true
     - id: 7
-      name: student_level_options
-      label: Student Level Options
-      hint: null
+      name: participation
+      label: Class Participation
+      hint: Rate the student's engagement and participation in class from 1 to 5.
       type: select_one
       options:
-      - High School
-      - Middle School
-      - College
-      required: false
+      - '1 - Rarely participates'
+      - '2 - Limited participation'
+      - '3 - Adequate participation'
+      - '4 - Good participation'
+      - '5 - Actively engaged'
+      required: true
     - id: 8
-      name: evaluation_counselor
-      label: Evaluation Counselor
-      hint: null
+      name: behavior_conduct
+      label: Behavior and Conduct
+      hint: Rate the student's behavior and conduct from 1 to 5.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - '1 - Needs significant attention'
+      - '2 - Below expectations'
+      - '3 - Acceptable'
+      - '4 - Good'
+      - '5 - Excellent'
+      required: true
     - id: 9
-      name: evaluation_counselor
-      label: Evaluation Counselor
-      hint: null
+      name: attendance
+      label: Attendance
+      hint: Rate the student's attendance and punctuality from 1 to 5.
       type: select_one
       options:
-      - John Doe
-      - Jane Doe
-      required: false
+      - '1 - Frequent absences'
+      - '2 - Below expectations'
+      - '3 - Acceptable'
+      - '4 - Good'
+      - '5 - Excellent'
+      required: true
     - id: 10
-      name: student_performance
-      label: Student Performance
-      hint: null
+      name: strengths
+      label: Strengths
+      hint: List the areas where the student is performing well.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: strengths_areas
-      label: Strengths Areas
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: areas_for_improvement
-      label: Areas For Improvement
-      hint: null
+      label: Areas for Improvement
+      hint: List the areas where the student could improve.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
+      required: true
+    - id: 12
       name: recommendations
       label: Recommendations
-      hint: null
+      hint: Note any recommended next steps, supports, or goals for the student.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: comments
+      label: Additional Comments
+      hint: Add any other observations about the student's performance. This is optional.
       type: text
       options: []
       required: false

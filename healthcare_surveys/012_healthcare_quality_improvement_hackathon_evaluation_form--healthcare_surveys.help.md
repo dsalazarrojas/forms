@@ -1,45 +1,39 @@
 # Healthcare Quality Improvement Hackathon Evaluation Form - Help Guide
+
 ## Purpose
-The Healthcare Quality Improvement Hackathon Evaluation Form is designed to assess the success of a hackathon event focused on quality improvement in healthcare. This form will help organizers and participants evaluate the event's innovation, impact, clarity, effectiveness, sustainability, value, and other related factors.
+This form gathers structured feedback from organizers, participants, judges, and sponsors after a healthcare quality improvement hackathon. It is used by event organizers to understand how the event and its projects were received. It collects numeric ratings for overall quality, innovation, impact, safety, effectiveness, clarity, and related dimensions, plus open-ended comments.
 
 ## How To Complete This Form
-
-1. Enter the Event Id, which is the unique identifier for the event.
-2. Rate the event's various aspects using the provided numerical ratings (e.g., Innovation, Impact, Clarity, Effectiveness, Sustainability, Value).
-3. For each rating field, select one of the provided options.
-4. In the Additional Comments field, provide any other thoughts or suggestions about the event.
-5. If applicable, enter the Prophets Id or Prophets Id, which are not clearly defined, but may refer to a unique identifier or a specific feature of the hackathon.
+1. Enter the name of the event you are evaluating and, if you like, your role at it.
+2. Rate each dimension on a scale of 1 (poor) to 10 (excellent). Use your own judgment; there are no right answers.
+3. Only rate dimensions you felt able to judge. Optional fields can be left blank.
+4. Use Additional Comments to explain a score or suggest specific improvements for the next event.
 
 ## Field-by-Field Explanation
-* **Event Id** (1, Number, Required): Enter the Event Id, which is the unique identifier for the event.
-* **Guests Prophets** (2, Text, Optional): This field is intended for feedback on the quality of guests or participants. You can enter any relevant information or comments.
-* **Overall Rating** (3, Number, Optional): Rate the overall success of the event, on a scale of 0-10.
-* **Innovation Rating** (4, Number, Optional): Rate the event's innovation, on a scale of 0-10.
-* **Impact Rating** (5, Number, Optional): Rate the event's impact, on a scale of 0-10.
-* **Quality Rating** (6, Number, Optional): Rate the quality of the event, on a scale of 0-10.
-* **Safety Rating** (7, Number, Optional): Rate the safety of the event, on a scale of 0-10.
-* **Effectiveness Rating** (8, Number, Optional): Rate the event's effectiveness, on a scale of 0-10.
-* **Easiness Rating** (9, Number, Optional): This field is not clearly defined, but may refer to ease of use or ease of participation.
-* **Clarity Rating** (10, Number, Optional): Rate the clarity of the event, on a scale of 0-10.
-* **Culture Rating** (11, Number, Optional): Rate the culture of the event, on a scale of 0-10.
-* **Teamwork Rating** (12, Number, Optional): Rate the teamwork involved in the event, on a scale of 0-10.
-* **Time** (13, Text, Optional): Provide any comments or feedback on the time management or duration of the event.
-* **Resources** (14, Number, Optional): Rate the resources provided for the event, on a scale of 0-10.
-* **Sustainability Rating** (15, Number, Optional): Rate the sustainability of the event, on a scale of 0-10.
-* **Value Rating** (16, Number, Optional): Rate the value provided by the event, on a scale of 0-10.
-* **Innovation** (17, Select One, Optional): Rate the event's innovation, selecting one of the provided options (Guests, Not sure, No answer).
-* **Impact** (18, Select Multiple, Optional): Rate the event's impact, selecting one or more of the provided options (High impact, Low impact, Not sure, No answer).
-* **Clarity** (19, Select Multiple, Optional): Rate the event's clarity, selecting one or more of the provided options (Low clarity, High clarity, Not sure, No answer).
-* **Effectiveness** (20, Select Multiple, Optional): Rate the event's effectiveness, selecting one or more of the provided options (Not sure, No answer, Effective, Low effectiveness, High effectiveness).
-* **Sustainability** (21, Select Multiple, Optional): Rate the event's sustainability, selecting one or more of the provided options (High sustainability, Not sure, Low sustainability, No answer).
-* **Value** (22, Select Multiple, Optional): Rate the event's value, selecting one or more of the provided options (High value, Low value, Not sure, No answer).
-* **Additional Comments** (23, Text, Optional): Provide any other thoughts or suggestions about the event.
-* **Prophets Id** (24, Text, Optional): Enter the Prophets Id, which is not clearly defined, but may refer to a unique identifier or a specific feature of the hackathon.
-* **Prophets Id** (25, Text, Optional): This field is a duplicate and should be reviewed and potentially removed or merged.
-* **Innovation** (25, Text, Optional): This field is a duplicate and should be reviewed and potentially removed or merged.
+
+* **Event Name** (`event_name`, text, required): The hackathon event being evaluated.
+* **Reviewer Role** (`reviewer_role`, select_one, optional): Organizer, Participant, Judge, Sponsor, or Other.
+* **Overall Rating** (`rating_overall`, number, required): Overall impression of the event, 1 to 10.
+* **Innovation Rating** (`rating_innovation`, number, required): How novel and creative the projects were.
+* **Impact Rating** (`rating_impact`, number, required): How likely the solutions are to improve real patient care.
+* **Quality Rating** (`rating_quality`, number, required): How well developed and thought through the projects were.
+* **Safety Rating** (`rating_safety`, number, required): How well the projects accounted for patient safety.
+* **Effectiveness Rating** (`rating_effectiveness`, number, required): How likely each solution is to achieve its stated goal.
+* **Clarity Rating** (`rating_clarity`, number, required): How clearly problems and solutions were communicated.
+* **Teamwork Rating** (`rating_teamwork`, number, optional): How well teams collaborated.
+* **Sustainability Rating** (`rating_sustainability`, number, optional): How likely the solutions are to be adopted after the event.
+* **Value Rating** (`rating_value`, number, optional): Whether the event was worth the time and resources invested.
+* **Additional Comments** (`additional_comments`, text, optional): Any other strengths, concerns, or suggestions.
 
 ## Tips
 
-* Please fill out the form thoroughly and honestly.
-* If you have any doubts or concerns, feel free to contact the event organizers.
-* The form is designed to provide constructive feedback and suggestions for improvement.
+* Score each dimension independently rather than letting one strong or weak project drive every rating.
+* If a score is noticeably high or low, briefly explain it in the comments; that context is what organizers can act on.
+* Leave fields blank rather than guessing when you were not close enough to judge.
+
+## Before publishing
+
+* Present the ratings as participant feedback about an event, not as evidence that any proposed solution is clinically validated or safe to adopt. This form does not measure clinical effectiveness and should not be used to make medical or regulatory claims.
+* Confirm the rating scale (1 to 10) is explained everywhere a score is entered so responses are comparable, and decide whether scores should be required or left optional for reviewers who watched but did not participate.
+* Decide whether responses are anonymous. If you name or email respondents, add a privacy note stating who can see their answers and how long the data is kept.
+* Review aggregated results before sharing them publicly so individual critical comments are not quoted in a way that could embarrass a team.

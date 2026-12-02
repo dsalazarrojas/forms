@@ -1,45 +1,35 @@
-# office_ergonomics_assessment_form - Help Guide
-## Purpose
+# Office Ergonomics Assessment Form - Help Guide
 
-This form is designed to help assess and evaluate the ergonomic aspects of an office environment. It aims to collect information on employee comfort, workload, and potential solutions to improve the workspace ergonomics. This form will guide you through the process of understanding your workspace ergonomics and provide insights for improvements.
+## Purpose
+This form helps employees and ergonomics advisors evaluate how well a workstation supports comfortable, healthy work. It is used by staff to self-report comfort, equipment, and any discomfort, and by facilities, HR, or safety reviewers to record observations and agree on improvements. The form collects workstation details, daily usage, task mix, comfort ratings, equipment in use, and suggested changes so follow-up can be tracked.
 
 ## How To Complete This Form
-
-1. Review each section carefully and answer all questions thoroughly.
-2. For multiple-choice questions, select only the options that apply to your situation.
-3. Be honest and specific when answering questions about your workload and comfort level.
+1. Enter your name, department, assessment date, and workstation location.
+2. Estimate your average hours at this workstation per day and check the primary tasks you perform there.
+3. Rate your chair comfort and desk/monitor setup, note any areas of regular discomfort, and check equipment you already use.
+4. Describe any lighting or noise issues and suggest improvements; add assessor name, follow-up date, and notes if this is a joint review.
 
 ## Field-by-Field Explanation
+* **Employee Name** (text, required): Full name of the person being assessed.
+* **Department** (text, required): Team or department for tracking and follow-up routing.
+* **Assessment Date** (date, required): Date the assessment is completed.
+* **Workstation Location** (text, optional): Building, floor, or desk identifier so facilities can locate the station.
+* **Hours at This Workstation per Day** (number, optional): Average hours per workday at this station (e.g., 6.5).
+* **Primary Tasks** (select_multiple, optional): Check Computer Work, Video Calls, Reading/Writing on Paper, Phone Calls, or Lifting/Moving Materials.
+* **Chair Comfort and Support** (select_one, optional): Rate from Very Comfortable and Supportive to Very Uncomfortable.
+* **Desk and Monitor Setup** (select_one, optional): Choose the best match for your desk and monitor arrangement.
+* **Areas of Discomfort** (select_multiple, optional): Check Neck, Shoulders, Upper/Lower Back, Wrists/Hands, Eyes, or No Regular Discomfort.
+* **Current Ergonomic Equipment in Use** (select_multiple, optional): Check ergonomic chair, standing desk, monitor stand, ergonomic keyboard/mouse, footrest, or None.
+* **Lighting and Noise Conditions** (text, optional): Note glare, dimness, or distracting noise affecting comfort.
+* **Suggestions for Improvement** (text, optional): Describe changes that would help — e.g., "monitor arm to raise screen to eye level."
+* **Assessor Name** (text, optional): Name of the reviewer if someone other than the employee is completing the assessment.
+* **Follow-Up Date** (date, optional): Planned date to check whether agreed changes were implemented.
+* **Assessor Notes** (text, optional): Reviewer recommendations and actions agreed during the visit.
 
-* **Workspace Setup (1)**: This field is not required, but it provides an opportunity to describe your current workspace setup, including any notable features or challenges.
-* **Employee Comfort (2)**: This field asks you to select the number of hours you spend working in the current workspace. You can choose from 1.5 hours, 2.0 hours, 2.5 hours, or 3.0 hours.
-* **Work Hours (3)**: This field is a numeric input field where you can enter your total weekly work hours. Note that this field is not required.
-* **Ergonomic Equipment (4)**: This field offers several options for ergonomic equipment that may be present in the workspace, including Standing Desk, Chair, and Monitor Stand. Select any options that apply.
-* **Ergonomic Setup (5)**: This multiple-choice field asks you to select the most comfortable postures or setups you prefer while working. You can choose from Proper Posture, Good Posture, Neutral Posture, and Other.
-* **Employee Workload (6)**: This field is a numeric input field where you can enter your total weekly workload. Note that this field is not required.
-* **Workplace Layout (7)**: This field offers several options for the workspace layout, including Open Office, Collaborative, and Private. Select any options that apply.
-* **Employee Satisfaction (8)**: This multiple-choice field asks you to rate your satisfaction level with the current workspace. You can choose from Very Satisfied, Somewhat Satisfied, Neutral, Somewhat Dissatisfied, or Very Dissatisfied.
-* **Ergonomic Advisor (9)**: This field offers several options for who you would consult for ergonomic advice, including HR, Supervisor, Manager, or Other. Select any options that apply.
-* **Ergonomic Suggestions (10)**: This field is a free-text input where you can provide any suggestions for improving the workspace ergonomics.
-* **Employee Response (11)**: This field is a free-text input where you can provide any thoughts or opinions on the current workspace ergonomics.
-* **Manager Response (12)**: This field is also a free-text input where the manager can provide their thoughts or opinions on the current workspace ergonomics.
-* **Action Planning (13)**: This field is a free-text input where you can propose any actions to improve the workspace ergonomics.
-* **Follow-Up (14)**: This field asks for the date of the follow-up meeting or discussion regarding workspace ergonomics.
-* **Evaluation Date (15)**: This field asks for the date of the evaluation of the workspace ergonomics.
-* **Notes (16)**: This field is a free-text input where you can add any additional notes or comments.
-* **Manager Notes (17)**: This field is also a free-text input where the manager can add any additional notes or comments.
-* **Action Taken (18)**: This multiple-choice field asks you to select any actions taken to improve the workspace ergonomics, including Adjusted, Implemented, Not Implemented, and Not Taken.
-* **Ergonomic Measures (19)**: This multiple-choice field offers several options for ergonomic solutions, including Standing Desk, Chair, Monitor Stand, and Other. Select any options that apply.
-* **Ergonomic Recommendations (20)**: This multiple-choice field also offers several options for ergonomic solutions, including Standing Desk, Chair, Monitor Stand, and Other. Select any options that apply.
-* **Ergonomic Improvements (21)**: This multiple-choice field asks you to select any improvements made to the workspace ergonomics, including Standing Desk, Chair, Monitor Stand, and Other. Select any options that apply.
-* **Ergonomic Solutions (22)**: This multiple-choice field offers several options for ergonomic solutions, including Standing Desk, Chair, Monitor Stand, and Other. Select any options that apply.
-* **Ergonomic Benefits (23)**: This multiple-choice field asks you to select any benefits you experience due to the ergonomic improvements, including Improved Posture, Reduced Muscle Strain, Better Sleep, and Other. Select any options that apply.
-* **Ergonomic Goals (24)**: This multiple-choice field also asks you to select any goals for the workspace ergonomics, including Improved Posture, Reduced Fatigue, Reduced Eye Strain, and Other. Select any options that apply.
-* **Ergonomic Outcomes (25)**: This multiple-choice field asks you to select any outcomes you observe in the workspace ergonomics, including Improved Health, Improved Productivity, Reduced Injury, and Other. Select any options that apply.
+## Before Publishing
+This form is a comfort and equipment survey, not a medical evaluation or OSHA compliance certification. Do not imply that completing it diagnoses conditions, prevents injury, or certifies the workplace — invite staff with pain or medical concerns to contact occupational health or their clinician. Tailor equipment options to what your organization actually provides, and define who reviews submissions and how requests for equipment are approved and funded. Store responses with appropriate access limits and retain them only as long as your safety program requires. Ensure follow-up responsibilities and timelines are clear before inviting broad participation.
 
-**Tips:**
-
-* Please answer all questions honestly and accurately to ensure a thorough evaluation.
-* Review each field carefully before submitting the form.
-* Take your time to think through each question and answer honestly.
-* If you have any questions or concerns, feel free to ask for clarification.
+## Tips
+* Be specific about discomfort frequency — "lower back ache after 2 hours of sitting" is more actionable than "back pain."
+* If possible, attach or reference a workstation photo only through your approved secure channel, not as free text here.
+* Review suggestions with your manager or safety contact before ordering equipment.

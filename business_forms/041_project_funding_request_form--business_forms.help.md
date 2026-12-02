@@ -1,43 +1,43 @@
-# project_funding_request_form - Help Guide
+# Project Funding Request Form - Help Guide
+
 ## Purpose
-The project funding request form is used to gather information about a project that is being submitted for funding consideration. This form helps project managers and team members to provide accurate and comprehensive information about the project, making it easier for funders to assess the project's potential for support.
+
+This form collects funding requests for a specific project so reviewers can assess merit, budget, and readiness. It is used by project leads, team members, or community organizers who need to request financial support for a defined project. The form captures applicant contact details, project scope and timeline, total budget, amount requested, other funding sources, and current status.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in the project title and description fields to provide a brief overview of the project.
-2. Enter the project's budget and funding goal, if applicable.
-3. Provide the project's start and end dates.
-4. Enter the project location.
-5. Select the project leads and funding sources.
-6. Add any relevant contacts for the project.
-7. Choose the project status and provide any additional status details, if necessary.
-8. Enter the project's email address and phone number, if applicable.
-9. For duplicate projects, fill out all relevant fields for each duplicate project.
+
+1. Enter your contact details and, if applicable, your organization name.
+2. Provide a clear project title and a full description of goals, activities, and outcomes.
+3. Add the project location and planned start and end dates.
+4. Enter the total budget and the specific amount you are requesting, then indicate other funding sources.
+5. Briefly break down how requested funds will be used and select the current project status before submitting.
 
 ## Field-by-Field Explanation
 
-* **Project Title** (Text): A brief title for the project.
-* **Project Description** (Text): A brief description of the project.
-* **Project Budget** (Number): The budget for the project, if applicable.
-* **Project Funding Goal** (Number): The funding goal for the project, if applicable.
-* **Project Start Date** (Date): The start date of the project.
-* **Project End Date** (Date): The end date of the project.
-* **Project Location** (Text): The location of the project.
-* **Project Leads** (Select Multiple): A list of leads or team members associated with the project.
-* **Project Funding Sources** (Select Multiple): A list of funding sources for the project.
-* **Project Contacts** (Note): A note field for any additional contacts associated with the project.
-* **Project Status** (Select One): The current status of the project (Active or Inactive).
-* **Project Status Details** (Select One): Additional details about the project's status (Detailed or Other).
-* **Email** (Email): The email address of the project's contact person or team.
-* **Phone** (Text): The phone number of the project's contact person or team.
-* **Project Leads 2** (Select Multiple): A list of leads or team members associated with the second project.
-* **Project Budget 2** (Number): The budget for the second project, if applicable.
-* **Project Funding Goal 2** (Number): The funding goal for the second project, if applicable.
-* **Project Start Date 2** (Date): The start date of the second project.
-* **Project End Date 2** (Date): The end date of the second project.
-* **Project Location 2** (Text): The location of the second project.
-* **Project Leads 3** (Select Multiple): A list of leads or team members associated with the third project.
-* **Project Funding Sources 2** (Select Multiple): A list of funding sources for the third project.
-* **Project Contacts 2** (Note): A note field for any additional contacts associated with the third project.
-* **Project Status 2** (Select One): The current status of the third project (Active or Inactive).
-* **Project Status Details 2** (Select One): Additional details about the third project's status (Detailed or Other).
+* **Applicant Name** (`applicant_name`, text, required): Person responsible for this funding request.
+* **Applicant Email** (`applicant_email`, email, required): Email for decision updates.
+* **Applicant Phone** (`applicant_phone`, text, optional): Phone for clarification.
+* **Organization Name** (`organization_name`, text, optional): Affiliation, if any.
+* **Project Title** (`project_title`, text, required): Short name for the project.
+* **Project Description** (`project_description`, text, required): Goals, activities, and expected outcomes.
+* **Project Location** (`project_location`, text, optional): Where the work will happen.
+* **Project Start Date** (`start_date`, date, optional): Planned start.
+* **Project End Date** (`end_date`, date, optional): Planned end.
+* **Total Project Budget** (`total_budget`, number, required): Full cost of the project.
+* **Funding Amount Requested** (`funding_requested`, number, required): Amount requested via this form.
+* **Other Funding Sources** (`funding_sources`, select_multiple, optional): Other secured or pending funding.
+* **Budget Breakdown** (`budget_breakdown`, text, optional): How requested funds will be spent.
+* **Current Project Status** (`project_status`, select_one, required): Stage of the project.
+
+## Tips
+
+* Ensure the funding amount requested does not exceed the total budget, and explain any gap in the breakdown field.
+* Be concrete about outcomes — reviewers weigh clear deliverables more heavily than general aspirations.
+
+## Before publishing
+
+* State who reviews funding requests, the decision timeline, and how applicants are notified — this form collects the request, not the approval.
+* Clarify eligibility, allowable costs, reporting requirements, and whether funding is a grant, reimbursable award, or loan; do not imply guaranteed funding.
+* Keep budget figures in a single currency and note it on the published page.
+* Handle applicant contact and financial data as sensitive business information; restrict access and describe retention.
+* Remove any duplicate project sections before publishing; each submission should represent one project.

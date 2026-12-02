@@ -6,80 +6,81 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the new employee's legal first name.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the new employee's legal last name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Official work email address for correspondence and accounts.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: A direct phone number where the employee can be reached.
       type: text
       options: []
       required: true
     - id: 5
       name: date_of_hire
       label: Date of Hire
-      hint: null
+      hint: The date the employee officially starts with the organization.
       type: date
       options: []
       required: true
     - id: 6
       name: job_title
       label: Job Title
-      hint: null
+      hint: The official title of the position being filled.
       type: text
       options: []
       required: true
     - id: 7
       name: department
       label: Department
-      hint: null
+      hint: Select the department or agency where the employee will serve.
       type: select_one
       options:
-      - Agency 1
-      - Agency 2
-      - Agency 3
+      - Administration
+      - Finance
+      - Public Services
+      - Human Resources
       required: true
     - id: 8
       name: manager_id
       label: Manager ID
-      hint: null
+      hint: The employee ID number of the hiring manager.
       type: text
       options: []
       required: true
     - id: 9
       name: manager_name
       label: Manager Name
-      hint: null
+      hint: Full name of the manager the employee reports to.
       type: text
       options: []
       required: true
     - id: 10
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used for official records and personnel files.
       type: date
       options: []
       required: true
     - id: 11
       name: employee_status
       label: Employee Status
-      hint: null
+      hint: Whether the employee is currently active or not.
       type: select_one
       options:
       - Active
@@ -88,101 +89,101 @@ inputSchema:
     - id: 12
       name: job_category
       label: Job Category
-      hint: null
+      hint: The broad category of the position, such as Administrative or Technical.
       type: text
       options: []
       required: true
     - id: 13
       name: job_type
       label: Job Type
-      hint: null
+      hint: Whether the role is full time, part time, or on a contract.
       type: text
       options: []
       required: true
     - id: 14
       name: manager_email
       label: Manager Email
-      hint: null
+      hint: Work email of the employee's direct manager.
       type: email
       options: []
       required: true
     - id: 15
       name: manager_phone
       label: Manager Phone
-      hint: null
+      hint: Work phone number of the employee's direct manager.
       type: text
       options: []
       required: true
     - id: 16
       name: departmental_id
       label: Departmental ID
-      hint: null
+      hint: The employee's internal ID within the department.
       type: text
       options: []
       required: true
     - id: 17
       name: departmental_name
       label: Departmental Name
-      hint: null
+      hint: The formal name of the department or agency.
       type: text
       options: []
       required: true
     - id: 18
       name: reporting_manager
       label: Reporting Manager
-      hint: null
+      hint: Select the managers the employee reports to.
       type: select_multiple
       options:
-      - Manager 1
-      - Manager 2
-      - Manager 3
+      - Director
+      - Deputy Director
+      - Team Lead
       required: true
     - id: 19
       name: reporting_line
       label: Reporting Line
-      hint: null
+      hint: Describe the chain of command for this position.
       type: text
       options: []
       required: true
     - id: 20
       name: job_level
       label: Job Level
-      hint: null
+      hint: The seniority level of the position, such as Entry or Senior.
       type: text
       options: []
       required: true
     - id: 21
       name: job_grade
       label: Job Grade
-      hint: null
+      hint: The official pay grade or band assigned to the role.
       type: text
       options: []
       required: true
     - id: 22
       name: job_group
       label: Job Group
-      hint: null
+      hint: The classification group the position belongs to.
       type: text
       options: []
       required: true
     - id: 23
       name: job_family
       label: Job Family
-      hint: null
+      hint: The related family of roles this position falls under.
       type: text
       options: []
       required: true
     - id: 24
       name: employee_type
       label: Employee Type
-      hint: null
+      hint: Whether the employee is permanent, temporary, or on secondment.
       type: text
       options: []
       required: true
     - id: 25
       name: comments
       label: Comments
-      hint: null
+      hint: Optional notes about the onboarding or the new employee.
       type: text
       options: []
       required: false

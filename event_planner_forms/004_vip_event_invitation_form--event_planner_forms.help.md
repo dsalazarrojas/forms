@@ -1,43 +1,61 @@
-# vip_event_invitation_form - Help Guide
+# VIP Event Invitation Request - Help Guide
+
 ## Purpose
-The `vip_event_invitation_form` is a form designed to gather information about a VIP event, including event details, contact information, and VIP guest preferences.
+
+This brief is how clients kick off an invitation project with our planning team: it tells
+us what the event is, when and where it happens, and who must be named on the invitation.
+You provide the event basics, your contact details, an expected head count, and any VIP
+guests or hosts whose names need exact handling. Planners use the brief to draft invitation
+copy, order printing in the right quantity, and coordinate approvals before anything is sent.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the event name in the `Event Name` field.
-2. Provide a brief description of the event in the `event_description` field.
-3. Enter the date of the event in the `Event Date` field.
-4. Enter the time of the event in the `Event Time` field.
-5. Enter your contact information, including first name, last name, email, and phone number, in the respective fields.
-6. Enter the event address, city, state, and zip code in the respective fields.
-7. Specify whether the event is a guest list, and if so, enter the list of guests.
-8. Indicate if there are VIP guests attending the event, and if so, select 'Yes' in the `VIP Guests` field.
-9. Enter the count of VIP guests.
-10. Enter a message for VIP guests.
-11. Indicate if the event is hosted by a VIP, and if so, select 'Yes' in the `VIP Event Host` field.
-12. Enter a message for the VIP event host.
-13. Optionally, enter the email of the VIP event host.
-14. Optionally, enter a message for VIP guests.
+1. Describe the event - name, tone, date, and start time.
+2. Give us your name, email, and phone so proofs have a decision-maker.
+3. Enter the venue address exactly as it should appear on printed invitations.
+4. Tell us the expected guest count and whether VIP guests or a named host need special
+   handling, then add any special requests.
 
 ## Field-by-Field Explanation
-- **Event Name** (1, text, required): Enter the name of the event.
-- **Event Description** (2, text, required): Provide a brief description of the event.
-- **Event Date** (3, date, required): Enter the date of the event.
-- **Event Time** (4, time, required): Enter the time of the event.
-- **Contact First Name** (5, text, required): Enter your first name.
-- **Contact Last Name** (6, text, required): Enter your last name.
-- **Contact Email** (7, email, required): Enter your email address.
-- **Contact Phone** (8, text, required): Enter your phone number.
-- **Event Address** (9, text, required): Enter the address of the event.
-- **Event City** (10, text, required): Enter the city of the event.
-- **Event State** (11, text, required): Enter the state of the event.
-- **Event Zip** (12, text, required): Enter the zip code of the event.
-- **Guest List** (13, text, required): Enter the list of guests (optional).
-- **VIP Guests** (14, select_multiple, required): Indicate if there are VIP guests attending the event.
-- **VIP Guests Count** (15, select_one, required): Select the count of VIP guests.
-- **VIP Guests Message** (16, text, required): Enter a message for VIP guests.
-- **VIP Event Host** (17, select_one, required): Indicate if the event is hosted by a VIP.
-- **VIP Event Host Message** (18, text, optional): Enter a message for the VIP event host.
-- **VIP Event Host Email** (19, email, optional): Enter the email of the VIP event host.
-- **VIP Guest Message** (20, text, optional): Enter an optional message for VIP guests.
+
+* **Event Name** (`text`, required): The working title used on drafts and proofs.
+* **Event Description** (`text`, required): Occasion, tone, and dress code so the wording
+  and design match the event's mood.
+* **Event Date** (`date`, required): The planned date of the event.
+* **Start Time** (`time`, required): When the event begins, as printed on the invitation.
+* **Your First Name** (`text`, required): The planner's point of contact for this project.
+* **Your Last Name** (`text`, required): Contact's last name.
+* **Your Email** (`email`, required): Where invitation drafts and proofs are delivered.
+* **Your Phone Number** (`text`, required): For quick clarifying questions during design.
+* **Venue Street Address** (`text`, required): Street address exactly as it should print.
+* **City** (`text`, required): Venue city.
+* **State** (`text`, required): Venue state.
+* **ZIP Code** (`text`, required): Venue ZIP code.
+* **Expected Guest Count** (`number`, required): Approximate total attendance including
+  VIPs; sets print quantities.
+* **Are VIP Guests Attending** (`select_one`, required): Yes or No - flags whether honored
+  guests need individual addressing.
+* **Number Of VIP Guests** (`number`, optional): How many VIPs to expect; enter 0 if none.
+* **VIP Names And Titles** (`text`, optional): Names and titles spelled exactly as they
+  should appear on each invitation.
+* **Is There A Named Host** (`select_one`, required): Whether an individual or organization
+  formally hosts, which changes the invitation's host line.
+* **Host Name And Title** (`text`, optional): Host name as it should appear on the
+  invitation.
+* **Host Contact Email** (`email`, optional): Only needed if the host personally approves
+  final wording.
+* **Special Requests Or Notes** (`text`, optional): Dietary, accessibility, security, or
+  other needs that affect invitations or planning.
+
+## Before Publishing
+
+- This brief collects client project details - share it as an unlisted link with clients
+  rather than posting it publicly, or you will receive briefs from strangers.
+- State your minimum lead time (for example, three weeks for letterpress printing) on the
+  page hosting this form; late briefs are the top cause of rush fees.
+- No payment or deposit is collected here; explain your deposit and approval workflow on
+  the page or in your follow-up email.
+- VIP names, titles, and contact emails are personal data - restrict access to assigned
+  planners and delete them after the engagement ends.
+- Confirm final guest counts and VIP spelling in writing before sending anything to print;
+  the form's numbers are a starting estimate, not a press authorization.

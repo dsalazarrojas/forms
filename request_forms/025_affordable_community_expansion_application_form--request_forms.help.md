@@ -1,6 +1,6 @@
 # Affordable Community Expansion Application Form - Help Guide
 ## Purpose
-This form is designed to collect information from organizations applying for an affordable community expansion project. It will help us evaluate and approve your project.
+This form is used by organizations applying to fund or build an affordable community expansion project. Non-profit housing organizations, community development corporations, developers, cooperatives, and similar groups complete it to request funding and describe their proposed project. It collects the organization's details, a project overview, housing unit information, budget and financing plans, and the expected community impact. Submitting this form starts the application review process and does not commit the reviewer to any funding or approval.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
@@ -46,3 +46,10 @@ To complete this form, please follow these steps:
 * **Authorization Signature** (`Authorization Signature`, text, required): Sign and confirm the application with your electronic signature.
 
 Note: All fields marked as `required` must be filled in to complete the form.
+
+## Before publishing
+
+- Confirm the funding amount requested and the program's actual available budget so the form does not promise funding that may not exist; applications are subject to review and approval.
+- Make clear on the form that submitting an application does not constitute approval, and that the authorization signature is typed text, not a legally binding signature.
+- Review the compliance questions against current local zoning, environmental, and fair housing requirements before publishing, since regulations change.
+- State how application data and supporting documents will be stored, who will review them, and how applicants will be notified, before collecting sensitive organization information.

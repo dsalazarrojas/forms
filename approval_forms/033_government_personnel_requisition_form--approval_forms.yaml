@@ -15,44 +15,99 @@ inputSchema:
     title: Government Personnel Requisition Form
     pages:
     - id: 1
-      name: government_personnel_requisition_form_page_1
-      label: staff_request_form
-      hint: null
+      name: department_name
+      label: Requesting department
+      hint: Enter the name of the department requesting the position.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: government_personnel_requisition_form_page_2
-      label: job_details
-      hint: null
+      name: position_title
+      label: Position title
+      hint: Enter the title of the position to be filled.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: government_personnel_requisition_form_page_3
-      label: approval_details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: position_type
+      label: Position type
+      hint: Choose the type of appointment being requested.
+      type: select_one
+      options:
+      - Full-time
+      - Part-time
+      - Contract
+      - Temporary
+      required: true
     - id: 4
-      name: government_personnel_requisition_form_page_4
-      label: additional_info
-      hint: null
-      type: text
+      name: number_of_positions
+      label: Number of positions
+      hint: Enter how many positions you are requesting.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: government_personnel_requisition_form_page_5
-      label: submit
-      hint: null
+      name: reason_for_request
+      label: Reason for the request
+      hint: Explain why the position is needed, such as a vacancy, new workload, or reorganization.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: budget_available
+      label: Is budget available for this position?
+      hint: Confirm whether funding has been set aside for the position.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 7
+      name: funding_source
+      label: Funding source
+      hint: Optional. Identify the account or program that will fund the position.
       type: text
       options: []
       required: false
-    - id: 6
-      name: government_personnel_requisition_form_page_6
-      label: contact_info
-      hint: null
+    - id: 8
+      name: requested_start_date
+      label: Requested start date
+      hint: Choose the earliest date the position should be filled.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: essential_duties
+      label: Essential duties and responsibilities
+      hint: Optional. List the main duties the position will perform.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: required_qualifications
+      label: Required qualifications
+      hint: Optional. List the education, experience, or certifications required for the role.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: approver_name
+      label: Approving official
+      hint: Optional. Enter the name of the official who will review and approve the request.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: contact_email
+      label: Contact email
+      hint: Enter an email address for questions about this request.
+      type: email
+      options: []
+      required: true
+    - id: 13
+      name: additional_notes
+      label: Additional notes
+      hint: Optional. Add any other information the reviewer should know.
       type: text
       options: []
       required: false

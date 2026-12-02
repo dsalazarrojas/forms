@@ -1,192 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: school_trip_attendance_form
+    title: School Trip Permission and Attendance Form
     pages:
     - id: 1
-      name: event_id
-      label: Event ID
-      hint: null
-      type: number
+      name: trip_overview
+      label: Trip Details (completed by the school)
+      hint: School use - replace this text with the trip destination, date, departure and return times, cost if any, and what students should wear or bring, then publish the form to families.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: event_name
-      label: Event Name
-      hint: null
+      name: student_first_name
+      label: Student First Name
+      hint: The student going on the trip - one form per student, please.
       type: text
       options: []
       required: true
     - id: 3
-      name: trip_date
-      label: Trip Date
-      hint: null
-      type: date
+      name: student_last_name
+      label: Student Last Name
+      hint: Matches the class roster and attendance sheet on trip day.
+      type: text
       options: []
       required: true
     - id: 4
-      name: student_id
-      label: Student ID
-      hint: null
-      type: number
+      name: class_or_grade
+      label: Class or Grade
+      hint: For example "Grade 6B" or the homeroom teacher's name.
+      type: text
       options: []
       required: true
     - id: 5
-      name: name
-      label: Name
-      hint: null
-      type: text
+      name: student_id_number
+      label: Student ID Number (optional)
+      hint: Leave blank if you do not have it handy - teachers can match records without it.
+      type: number
       options: []
-      required: true
+      required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: The adult completing this form.
+      type: text
       options: []
       required: true
     - id: 7
+      name: relationship_to_student
+      label: Relationship to Student
+      hint: Choose the closest description.
+      type: select_one
+      options:
+      - Parent
+      - Legal guardian
+      - Other family member
+      - Other
+      required: true
+    - id: 8
+      name: email
+      label: Email
+      hint: Trip updates, itinerary changes, and reminders are sent here.
+      type: email
+      options: []
+      required: true
+    - id: 9
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A number teachers can reach during trip hours, including the day itself.
       type: text
       options: []
       required: true
-    - id: 8
-      name: parent_permission_prophets
-      label: Parent Permission Prophets
-      hint: null
+    - id: 10
+      name: permission_decision
+      label: Permission Decision
+      hint: Choose carefully - this answer is what teachers record on the attendance list.
       type: select_one
       options:
-      - Parent
-      - Guardian
-      - Other
-      required: true
-    - id: 9
-      name: student_permission_prophets
-      label: Student Permission Prophets
-      hint: null
-      type: select_multiple
-      options:
-      - Parent
-      - Guardian
-      - Other
-      required: true
-    - id: 10
-      name: student_permission_notes
-      label: Student Permission Notes
-      hint: null
-      type: note
-      options: []
+      - I give permission for my student to attend this trip
+      - My student will not attend this trip
       required: true
     - id: 11
-      name: student_permission_status
-      label: Student Permission Status
-      hint: null
-      type: select_one
-      options:
-      - Allowed
-      - Not Allowed
-      required: true
-    - id: 12
-      name: student_permission_expiration_date
-      label: Student Permission Expiration Date
-      hint: null
-      type: date
+      name: emergency_contact_name
+      label: Alternate Emergency Contact Name
+      hint: Needed before trip day if your student is attending - someone available that day other than the adult listed above.
+      type: text
       options: []
-      required: true
+      required: false
+    - id: 12
+      name: emergency_contact_phone
+      label: Alternate Emergency Contact Phone
+      hint: The best daytime number for your alternate emergency contact.
+      type: text
+      options: []
+      required: false
     - id: 13
-      name: student_permission_status_expiration_date
-      label: Student Permission Status Expiration Date
-      hint: null
-      type: date
+      name: medical_notes
+      label: Allergies, Medications, or Medical Notes
+      hint: Anything chaperones should know on trip day - allergies, medication timing, mobility needs. Shared only with staff working the trip.
+      type: text
       options: []
       required: false
     - id: 14
-      name: student_permission_remarks
-      label: Student Permission Remarks
-      hint: null
+      name: authorized_pickup_names
+      label: Authorized Pickup Adults
+      hint: Who may take your student home from the return point besides you? List names separated by commas.
       type: text
       options: []
       required: false
     - id: 15
-      name: student_permission_resentation
-      label: Student Permission Presentation
-      hint: null
-      type: time
-      options: []
+      name: photo_permission
+      label: Trip Photo Permission
+      hint: Class newsletters and hallway displays sometimes include trip photos.
+      type: select_one
+      options:
+      - Yes, my student may appear in school-use photos
+      - No, please exclude my student from photos
       required: false
     - id: 16
-      name: student_permission_status_resentation
-      label: Student Permission Status Presentation
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: student_permission_status_resentation_date
-      label: Student Permission Status Presentation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: student_permission_status_resentation_time
-      label: Student Permission Status Presentation Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 20
-      name: event_status
-      label: Event Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 21
-      name: event_status_reason
-      label: Event Status Reason
-      hint: null
+      name: questions_or_notes
+      label: Questions or Notes for the Teacher
+      hint: Anything about your student's attendance, health, or pickup the teacher should know.
       type: text
-      options: []
-      required: false
-    - id: 22
-      name: student_status
-      label: Student Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 23
-      name: student_status_notes
-      label: Student Status Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: student_status_reason
-      label: Student Status Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: notes_notes
-      label: Notes Notes
-      hint: null
-      type: note
       options: []
       required: false

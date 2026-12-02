@@ -1,34 +1,34 @@
-# online_selfcare_course_evaluation_form - Help Guide
+# Online Self-Care Course Evaluation Form - Help Guide
+
 ## Purpose
-The purpose of this form is to gather feedback and evaluations from end-users on an online self-care course.
+This form collects structured feedback from people who have finished an online self-care course, covering the course and section they took, whether the promised outcomes were achieved, and what they would change. Instructors and program coordinators use the responses to spot weak modules, keep strong material, and decide which courses stay in the catalog next term. Because each submission pairs a quick Yes/No outcome answer with open-ended comments, coordinators can pull both summary statistics and concrete anecdotes from the same data. It is designed for one submission per participant per course.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the `course_name` field with the name of the course you are evaluating.
-2. Provide the name of the course instructor in the `course_instructor` field (if applicable).
-3. Describe the specific section(s) of the course you are evaluating in the `course_section` field.
-4. Enter your comments and thoughts in the `form_body` field.
-5. Select whether the course outcomes were achieved (Yes/No) in the `course_outcomes` field.
-6. Provide any additional comments on the course in the `form_comments` field (optional).
-7. Make any course suggestions in the `course_suggestions` field (optional).
-8. Indicate whether you would definitely recommend, maybe recommend, or not recommend the course in the `course_recommend` field (optional).
+1. Enter the full course title under **Course Name**.
+2. Add the **Course Instructor** if one was assigned; leave it blank for self-paced courses with no instructor.
+3. Under **Course Section or Module**, name the lesson or module your feedback focuses on, or write "Entire course".
+4. Answer **Were the stated course outcomes achieved?** with Yes or No.
+5. Use **Overall Evaluation** to summarize your experience in a sentence or two.
+6. Add specifics under **Comments on Course Content**, **Comments on This Form**, and **Suggestions for Improvement** as needed.
+7. Finish with your recommendation under **Would you recommend this course?**
 
 ## Field-by-Field Explanation
 
-* **online_selfcare_course_evaluation_form (Note)**: This is a brief description of the form, reminding you that this is the online self-care course evaluation form.
-* **course_name (Text, Required)**: Enter the name of the course being evaluated.
-* **course_instructor (Text, Optional)**: If you know the name of the instructor, enter it here. If not, leave this field blank.
-* **course_section (Text, Required)**: Describe the specific section or part of the course you are evaluating.
-* **form_body (Note, Required)**: Enter your comments and thoughts on the course.
-* **course_outcomes (Select Multiple, Required)**: Indicate whether the course outcomes were achieved.
-	+ Select "Yes" if the course outcomes were achieved as expected.
-	+ Select "No" if the course outcomes were not achieved.
-* **course_evaluation (Text, Optional)**: Provide any additional evaluation or feedback on the course (optional).
-* **form_footer (Note)**: This is a brief note reminding you to provide any final comments or suggestions on the form.
-* **course_comments (Text, Optional)**: Enter any additional comments on the course (optional).
-* **course_suggestions (Text, Optional)**: Suggest any improvements or changes to the course (optional).
-* **course_recommend (Select One, Optional)**: Indicate whether you would definitely recommend, maybe recommend, or not recommend the course.
-	+ Select "Definitely Recommend" if you highly recommend the course.
-	+ Select "Maybe Recommend" if you somewhat recommend the course.
-	+ Select "Not Recommend" if you do not recommend the course.
+* **Online Self-Care Course Evaluation (Note)**: Section header introducing the evaluation and reminding you the results go to the course instructors.
+* **Course Name (Text, Required)**: The full title of the online self-care course you completed, exactly as it appeared in the catalog.
+* **Course Instructor (Text, Optional)**: The instructor's name, if the course had one. Leave blank for self-paced courses without an instructor.
+* **Course Section or Module (Text, Required)**: The specific module, lesson, or section your feedback covers. Write "Entire course" if your feedback applies to the whole thing.
+* **Your Feedback (Note)**: Section header marking where the scored questions begin.
+* **Were the stated course outcomes achieved? (Select One, Required)**: Choose **Yes** if the course delivered the skills or knowledge it promised, or **No** if it fell short of them.
+* **Overall Evaluation (Text, Optional)**: A short summary of how well the course worked for you overall.
+* **Final Comments (Note)**: Section header introducing the open-comment questions.
+* **Comments on Course Content (Text, Optional)**: Specific lessons, materials, or activities you found helpful or confusing.
+* **Comments on This Form (Text, Optional)**: Feedback on the evaluation itself — unclear questions or topics you expected to be asked about.
+* **Suggestions for Improvement (Text, Optional)**: Concrete changes that would make the course better for future participants.
+* **Would you recommend this course? (Select One, Optional)**: **Definitely Recommend** if you would actively encourage someone to take it, **Maybe Recommend** if you would with reservations, **Not Recommend** if you would steer others away.
+
+## Before Publishing
+- Decide on anonymity before you share the form. It asks for the instructor's name and course section, which can identify respondents in small cohorts — state clearly in your invitation whether submissions are anonymous and who will read them.
+- Match the questions to the live curriculum. If modules were renamed after this form was set up, adjust the Course Section or Module hint so answers stay consistent and countable.
+- Keep Course Name required if you run more than one self-care course, so published results can be filtered by course instead of blending together.
+- Present results as learner opinion only. This survey measures satisfaction with a wellness course, not health outcomes — do not publish its results as evidence of clinical or medical effectiveness.

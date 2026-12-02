@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_header_customer
       label: -- Customer Information --
-      hint: null
+      hint: Your contact details for this order.
       type: note
       options: []
       required: false
@@ -34,7 +34,7 @@ inputSchema:
     - id: 5
       name: section_header_billing
       label: -- Billing Address --
-      hint: null
+      hint: The address associated with your payment method.
       type: note
       options: []
       required: false
@@ -48,39 +48,39 @@ inputSchema:
     - id: 7
       name: billing_city
       label: City
-      hint: null
+      hint: City for the billing address.
       type: text
       options: []
       required: true
     - id: 8
       name: billing_state
       label: State/Province
-      hint: null
+      hint: State or province for the billing address.
       type: text
       options: []
       required: true
     - id: 9
       name: billing_zip
       label: ZIP/Postal Code
-      hint: null
+      hint: Postal code for the billing address.
       type: text
       options: []
       required: true
     - id: 10
       name: section_header_shipping
       label: -- Shipping Address --
-      hint: null
+      hint: Where this order should be delivered.
       type: note
       options: []
       required: false
     - id: 11
       name: same_as_billing
       label: Shipping Address Same as Billing?
-      hint: null
+      hint: Select Yes if the delivery address matches the billing address.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 12
       name: shipping_address
@@ -92,28 +92,28 @@ inputSchema:
     - id: 13
       name: shipping_city
       label: Shipping City
-      hint: null
+      hint: City for the delivery address, if it differs from billing.
       type: text
       options: []
       required: false
     - id: 14
       name: shipping_state
       label: Shipping State
-      hint: null
+      hint: State or province for the delivery address, if different.
       type: text
       options: []
       required: false
     - id: 15
       name: shipping_zip
       label: Shipping Zip
-      hint: null
+      hint: Postal code for the delivery address, if different.
       type: text
       options: []
       required: false
     - id: 16
       name: section_header_products
       label: -- Electronic Products --
-      hint: null
+      hint: List each electronic product you are ordering.
       type: note
       options: []
       required: false
@@ -193,76 +193,90 @@ inputSchema:
       options: []
       required: false
     - id: 26
+      name: product_2_unit_price
+      label: Product 2 - Unit Price
+      hint: Price per unit for this product.
+      type: number
+      options: []
+      required: false
+    - id: 27
       name: product_3_name
       label: Product 3 - Name
       hint: Name or model of electronic product
       type: text
       options: []
       required: false
-    - id: 27
+    - id: 28
       name: product_3_quantity
       label: Product 3 - Quantity
       hint: Number of units
       type: number
       options: []
       required: false
-    - id: 28
+    - id: 29
+      name: product_3_unit_price
+      label: Product 3 - Unit Price
+      hint: Price per unit for this product.
+      type: number
+      options: []
+      required: false
+    - id: 30
       name: section_header_pricing
       label: -- Order Summary --
-      hint: null
+      hint: Review the amounts below before submitting.
       type: note
       options: []
       required: false
-    - id: 29
+    - id: 31
       name: subtotal
       label: Subtotal
       hint: Total before tax and shipping
       type: number
       options: []
       required: true
-    - id: 30
+    - id: 32
       name: shipping_cost
       label: Shipping Cost
       hint: Cost of delivery
       type: number
       options: []
       required: true
-    - id: 31
+    - id: 33
       name: tax_amount
       label: Tax Amount
       hint: Sales tax or VAT
       type: number
       options: []
       required: false
-    - id: 32
+    - id: 34
       name: discount_code
       label: Promo or Discount Code
       hint: Enter code if applicable
       type: text
       options: []
       required: false
-    - id: 33
+    - id: 35
       name: discount_amount
       label: Discount Amount
       hint: Amount discounted
       type: number
       options: []
       required: false
-    - id: 34
+    - id: 36
       name: total_amount
       label: Total Order Amount
       hint: Final amount due
       type: number
       options: []
       required: true
-    - id: 35
+    - id: 37
       name: section_header_delivery
       label: -- Delivery and Payment --
-      hint: null
+      hint: Choose how delivery and payment should be handled.
       type: note
       options: []
       required: false
-    - id: 36
+    - id: 38
       name: shipping_method
       label: Shipping Method
       hint: Select preferred shipping
@@ -273,7 +287,7 @@ inputSchema:
       - Overnight Shipping
       - In-Store Pickup
       required: true
-    - id: 37
+    - id: 39
       name: payment_method
       label: Payment Method
       hint: How will you pay?
@@ -284,7 +298,7 @@ inputSchema:
       - Debit Card
       - PayPal
       required: true
-    - id: 38
+    - id: 40
       name: order_date
       label: Order Date
       hint: Date of this order

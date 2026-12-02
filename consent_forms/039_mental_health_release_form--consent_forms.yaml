@@ -12,78 +12,119 @@
 inputSchema:
   type: object
   properties:
-    title: mental_health_release_form
+    title: Mental Health Records Release Authorization Form
     pages:
     - id: 1
-      name: patient_name
-      label: Patient Name
-      hint: null
+      name: patient_full_name
+      label: Patient Full Legal Name
+      hint: The name of the person whose records are being released, exactly as it appears on their identification.
       type: text
       options: []
       required: true
     - id: 2
-      name: therapist_name
-      label: Therapist Name
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to confirm the patient's identity before any records are released.
+      type: date
       options: []
       required: true
     - id: 3
-      name: insurance_provider
-      label: Insurance Provider
-      hint: null
+      name: current_provider_name
+      label: Current Provider or Practice
+      hint: The therapist, clinic, or practice that currently holds the records and will release them.
       type: text
       options: []
       required: true
     - id: 4
-      name: medical_condition
-      label: Medical Condition
-      hint: null
+      name: recipient_name
+      label: Recipient Name and Organization
+      hint: The person or organization authorized to receive the records, such as a new therapist or physician.
       type: text
       options: []
       required: true
     - id: 5
-      name: medical_condition_2
-      label: Medical Condition 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: delivery_method
+      label: Delivery Method
+      hint: How the records should be sent to the recipient named above.
+      type: select_one
+      options:
+      - Secure electronic health record exchange
+      - Encrypted email
+      - Fax
+      - Postal mail
+      - Patient or representative will pick up a copy
+      required: true
     - id: 6
-      name: insurance_number
-      label: Insurance Number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
-      name: mental_health_release
-      label: Mental Health Release
-      hint: null
+      name: records_scope
+      label: Records to Be Released
+      hint: Select every category you are authorizing for release. Only the categories checked may be disclosed.
       type: select_multiple
       options:
-      - Mental Health Release
-      - Mental Health Release 2
-      - Mental Health Release 3
+      - Intake and assessment summaries
+      - Treatment or progress notes
+      - Medication and prescription history
+      - Psychological testing results
+      - Billing statements only
+      - Complete record file
       required: true
-    - id: 9
-      name: signed_date
-      label: Signed Date
-      hint: null
-      type: date
-      options: []
+    - id: 7
+      name: release_purpose
+      label: Purpose of Release
+      hint: Why the records are being shared.
+      type: select_one
+      options:
+      - Continuation of care with a new provider
+      - Coordination of care between providers
+      - Insurance or billing review
+      - Other purpose described in notes
       required: true
-    - id: 10
-      name: date_completed
-      label: Date Completed
-      hint: null
-      type: date
+    - id: 8
+      name: purpose_notes
+      label: Additional Instructions or Notes
+      hint: Optional space for a specific expiration date, restrictions, or details about the purpose of this release.
+      type: text
       options: []
       required: false
+    - id: 9
+      name: expiration
+      label: Authorization Expiration
+      hint: This authorization ends on the sooner of your selection or any date you list in the notes.
+      type: select_one
+      options:
+      - 90 days from the date signed
+      - 180 days from the date signed
+      - One year from the date signed
+      - On a specific date listed in my notes
+      required: true
+    - id: 10
+      name: rights_notice
+      label: Your Rights Under This Authorization
+      hint: You may revoke this authorization at any time by written notice to the provider holding the records, except for disclosures already made in reliance on it. Receiving treatment is not conditioned on signing this form. Information disclosed to the recipient may no longer be protected by mental-health confidentiality rules once it leaves the provider. This form does not authorize disclosure of psychotherapy notes, substance-use-disorder treatment records, or HIV-related information unless those categories are explicitly selected above and your jurisdiction permits.
+      type: note
+      options: []
+      required: false
+    - id: 11
+      name: signer_relationship
+      label: Signer's Relationship to Patient
+      hint: Confirm your authority to sign this authorization.
+      type: select_one
+      options:
+      - I am the patient
+      - Parent or legal guardian of a minor patient
+      - Court-appointed guardian or conservator
+      - Personal representative under a healthcare power of attorney
+      required: true
+    - id: 12
+      name: signature
+      label: Signature
+      hint: Type your full legal name to sign this authorization.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: signed_date
+      label: Date Signed
+      hint: The date this authorization was signed.
+      type: date
+      options: []
+      required: true

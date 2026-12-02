@@ -12,68 +12,68 @@
 inputSchema:
   type: object
   properties:
-    title: damaged_goods_refund_form
+    title: Damaged Goods Refund Request Form
     pages:
     - id: 1
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Your full name as it appears on the order.
       type: text
       options: []
       required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: The address on your order, where we send updates about your request.
       type: email
       options: []
       required: true
     - id: 3
       name: address
       label: Address
-      hint: null
+      hint: Optional. Only needed if you prefer a replacement shipped to a different address.
       type: text
       options: []
       required: false
     - id: 4
       name: product_name
       label: Product Name
-      hint: null
+      hint: The exact name or model of the item that arrived damaged.
       type: text
       options: []
       required: true
     - id: 5
       name: order_id
       label: Order ID
-      hint: null
+      hint: The order number from your confirmation email, so we can locate your purchase.
       type: text
       options: []
       required: true
     - id: 6
       name: damage_description
       label: Damage Description
-      hint: null
+      hint: Describe what arrived damaged or defective, including how the item looks or behaves.
       type: text
       options: []
       required: true
     - id: 7
       name: refund_request
-      label: Refund Request
-      hint: null
+      label: Resolution Requested
+      hint: Tell us whether you want a refund or a replacement, and anything else we should know.
       type: text
       options: []
       required: true
     - id: 8
       name: attachment
-      label: Attachment
-      hint: null
+      label: Photo Evidence
+      hint: Optional. Paste a link to photos of the damaged item so we can verify the claim faster.
       type: text
       options: []
       required: false
     - id: 9
       name: signature
       label: Signature
-      hint: null
+      hint: Type your full name to confirm the details above are accurate.
       type: text
       options: []
       required: false

@@ -1,32 +1,32 @@
-# real_estate_viewing_appointment_form - Help Guide
+# Real Estate Viewing Appointment Form — Help Guide
+
 ## Purpose
-This form is intended to be used by real estate agents to schedule viewings of properties. It collects contact information and preferences from potential clients, helping agents to efficiently book appointments and provide a better experience for their clients.
+
+This form schedules a viewing appointment for a specific property. It is used by prospective buyers or renters who want to see a home, apartment, or commercial space in person, and by the listing agent who needs contact details, the property reference, and preferred time to confirm access and staffing.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your First Name.
-2. Enter your Last Name.
-3. Provide your Email address.
-4. Select your Preferred Contact Method (Phone, Email, or SMS).
-5. Choose the type of Property you are interested in viewing (Residential, Commercial, or Agricultural).
-6. Select a date and time for the appointment using the calendar picker.
-7. Enter the name of the agent who will be handling the viewing.
+1. Enter your first and last name, email, and a phone number if you want a call or text confirmation.
+2. Tell us which property you want to see — paste the address, listing ID, or link — and select the property type if relevant.
+3. Choose your preferred viewing date and time and how you would like us to confirm.
+4. Add any questions about the property, accessibility needs, or how many people are coming, then submit. The agent will confirm or propose an alternative slot.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`first_name`, text, optional): Please enter your first name to help us get to know you better.
-* **Last Name** (`last_name`, text, optional): Please enter your last name to help us get to know you better.
-* **Email** (`email`, email, optional): Enter your email address so we can stay in touch with you.
-* **Preferred Contact Method** (`preferred_contact_method`, select_multiple, optional): Choose how you prefer to be contacted (Phone, Email, or SMS).
-* **Property Type** (`property_type`, select_one, optional): Select the type of property you are interested in viewing (Residential, Commercial, or Agricultural).
-* **Appointment Date** (`appointment_date`, date, optional): Choose a date and time for the appointment using the calendar picker.
-* **Appointment Time** (`appointment_time`, time, optional): Select the time for the appointment using the time picker.
-* **Agent Name** (`agent_name`, text, optional): Enter the name of the agent who will be handling the viewing.
+* **First Name** (`first_name`, text, required): Your given name.
+* **Last Name** (`last_name`, text, required): Your family name.
+* **Email Address** (`email`, email, required): For confirmation and property details.
+* **Phone Number** (`phone`, text, optional): For same-day updates about the viewing.
+* **Property to View** (`property_address`, text, required): Address, listing ID, or URL of the property.
+* **Property Type** (`property_type`, select_one, optional): House, apartment or condo, commercial, land, or other.
+* **Preferred Date** (`appointment_date`, date, required): First-choice viewing day.
+* **Preferred Time** (`appointment_time`, time, required): First-choice time slot.
+* **Preferred Contact Method** (`preferred_contact_method`, select_one, optional): Phone, email, or either.
+* **Additional Notes** (`additional_notes`, text, optional): Questions, accessibility needs, or number of attendees.
 
-## Tips
+## Before Publishing
 
-* Please ensure that the information provided is accurate to ensure a smooth viewing experience.
-* If you are unsure about any of the fields, please don't hesitate to reach out to us.
-* You can adjust the form according to your preferences and needs.
-* This form is for scheduling viewings only and is not intended for any other purpose.
+* **This requests a viewing, not a guaranteed showing.** Make clear that submission does not confirm access — the agent must verify owner availability, lockbox or key access, and staffing. State your confirmation turnaround and how you handle conflicts or cancellations.
+* **Verify property details and occupancy.** Before publishing, ensure the address or listing link maps to an active, viewable property and that any tenant-occupied or owner-occupied notice requirements are respected.
+* **Handle contact data appropriately.** You collect email and optional phone for viewing coordination only. Explain who sees the data, how long you keep it, and that you will not use it for unrelated marketing without consent. Ensure fair-housing-compliant handling of all inquiries.
+* **Add viewing-specific logistics.** Include or link your arrival instructions, ID requirements, supervision policy for open houses, and any health or safety rules for the property.

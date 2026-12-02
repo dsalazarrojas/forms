@@ -1,39 +1,37 @@
-# upspring_resource_collaborative_order_form - Help Guide
+# Upspring Resource Collaborative Order Form - Help Guide
+
 ## Purpose
-The "upspring_resource_collaborative_order_form" is designed to help the organization collect data on households in need of resources and allocate them effectively. This form will help us understand the needs of your household and provide you with the necessary information to place orders.
+
+This form lets a household request household goods — bedding, kitchen items, linens, small appliances, and furniture — through the Upspring Resource Collaborative. It is used by families in need of basic household items, or by a caseworker or advocate submitting on their behalf. It collects what your household needs, your housing and income situation (used only to prioritize limited stock), and how we can get the items to you.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-1. Start by filling out the "family_members" field, which is a text field where you can enter the number of people living in your household.
-2. Next, select the type of family you are part of by choosing one of the options in the "family_type" field.
-3. Then, indicate the status of your family by selecting one or more options in the "family_status" field.
-4. Provide your household's income by filling out the "household_income" field.
-5. Enter the size of your household by filling out the "household_size" field.
-6. Describe the items your household needs by filling out the "requested_items" field.
-7. Indicate the type of item you are requesting by selecting one or more options in the "item_type" field.
-8. Describe the condition of the items you are requesting by selecting one of the options in the "item_condition" field.
-9. Choose the location where you would like to pick up your items by selecting one of the options in the "pickup_location" field.
-10. Select the method of pickup you prefer, either "Delivery" or "Pickup", in the "pickup_method" field.
-11. Enter the contact name and contact number of the person responsible for receiving the resources by filling out the "contact_name" and "contact_number" fields, respectively.
-12. Enter the contact email of the person responsible for receiving the resources by filling out the "contact_email" field.
+
+1. Describe who lives in your household and pick the closest household type.
+2. Answer the housing and income questions only if you're comfortable — both are optional and used solely to prioritize requests.
+3. Tell us how many people are in the household and exactly which items you need most.
+4. Select the item types you're requesting and what condition you can accept.
+5. Choose delivery or pickup, plus a location if you're picking up.
+6. Give the name and phone number of the person receiving the order; email is optional.
 
 ## Field-by-Field Explanation
-• **family_members** (text, required/optional): Enter the number of people living in your household.
-• **family_type** (select_one, required/optional): Select the type of family you are part of.
-• **family_status** (select_multiple, required/optional): Indicate the status of your household.
-• **household_income** (number, required/optional): Enter your household's income.
-• **household_size** (number, required/optional): Enter the size of your household.
-• **requested_items** (text, required/optional): Describe the items your household needs.
-• **item_type** (select_multiple, required/optional): Indicate the type of item you are requesting.
-• **item_condition** (select_one, required/optional): Describe the condition of the items you are requesting.
-• **pickup_location** (select_one, required/optional): Choose the location where you would like to pick up your items.
-• **pickup_method** (select_one, required/optional): Select the method of pickup you prefer.
-• **contact_name** (text, required/optional): Enter the name of the person responsible for receiving the resources.
-• **contact_number** (text, required/optional): Enter the contact number of the person responsible for receiving the resources.
-• **contact_email** (email, required/optional): Enter the contact email of the person responsible for receiving the resources.
 
-## Tips
-* Please fill out the form as accurately as possible to ensure that we can provide you with the right resources.
-* If you have any questions or concerns, please don't hesitate to contact us.
-* We will review and process your order as soon as possible.
-* Thank you for your cooperation and understanding.
+* **Who lives in your household?** (`family_members`, text, optional): A short description, e.g. "two adults and one child (age 7)". Helps us match items to your family.
+* **Which best describes your household?** (`family_type`, select_one, optional): The closest fit — foster, individual, or family composition. "Prefer not to say" is always available.
+* **What is your current housing situation?** (`family_status`, select_one, optional): Seen only by the program team and used to prioritize urgent requests. Skip it if you'd rather not answer.
+* **Monthly household income range** (`household_income`, select_one, optional): A range, not an exact figure, so nothing more detailed than this is stored. Also used only for prioritization.
+* **How many people live in your household?** (`household_size`, number, required): Include yourself — orders are sized from this number.
+* **What items does your household need most?** (`requested_items`, text, required): Be specific: sizes, quantities, must-haves. The more precise you are, the more accurately we can fill the order.
+* **What types of items are you requesting?** (`item_type`, select_multiple, required): Select every category that applies so your order reaches the right donors and shelves.
+* **What condition of items can your household accept?** (`item_condition`, select_one, required): Many items are quality-checked donations; tell us whether new-only works or gently used is fine.
+* **Which pickup location works best for you?** (`pickup_location`, select_one, optional): Only matters if you chose Pickup — otherwise pick "No preference".
+* **How would you like to receive your items?** (`pickup_method`, select_one, required): Delivery within our service area, or pickup at one of our locations.
+* **Name of the person receiving the order** (`contact_name`, text, required): The adult who will accept the delivery or collect the items.
+* **Phone number of the person receiving the order** (`contact_number`, text, required): We call or text this number to arrange delivery times or pickup handoff.
+* **Email address (optional)** (`contact_email`, email, optional): Order confirmations go here if provided.
+
+## Before Publishing
+
+- Income and housing answers are sensitive: confirm they're stored accessibly only to screened program staff, say so in your privacy notice, and never share them with donors or partners without written consent.
+- Verify your service area and current inventory before publishing — remove or adjust the Delivery option and location names if they don't match real operations, and don't promise fulfillment timelines the program can't meet.
+- This form is not an emergency service: publish a crisis-line or caseworker contact alongside it for households with urgent needs.
+- If eligibility rules apply (income caps, geographic limits), state them on the page so applicants aren't surprised by a decline.

@@ -1,42 +1,47 @@
-# personal-injury-intake-form - Help Guide
+# Personal Injury Intake Form — Help Guide
 
 ## Purpose
-This form is used to collect client information and details about their personal injury experience. This includes contact information, injury details, witness information, medical information, and other relevant details.
+
+This form collects the information a law firm needs to evaluate a potential personal injury matter. Prospective clients use it to share their contact details, describe how and when the injury occurred, and outline any medical treatment and witnesses. Intake staff use the details to decide whether the firm can help and to open a file if the matter is accepted.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Please fill out each field as accurately and thoroughly as possible.
-2. Ensure that you provide all required information.
-3. If a field is not required, you can leave it blank if it is not applicable to your situation.
+1. Enter the client's name and best phone number in the **Contact Info** section.
+2. Add an email address if you would like updates about your inquiry.
+3. Record the **Contact Date** and **Contact Time** if you are documenting a phone or walk-in inquiry.
+4. Describe the injury in the **Injury Description** field — include what happened and when.
+5. Add details about **Medical Treatment**, **Medical Bills**, and available **Medical Records**.
+6. If there were witnesses, provide their names, contact details, and any statement they shared.
+7. Sign the **Client Signature** field to confirm the information is accurate.
+8. Set the **Case Status** if you are entering the inquiry into the firm's tracking system.
 
 ## Field-by-Field Explanation
 
-* **Contact Info** (Contact Info, text, required): Please fill out your name, address, phone number, and email address to enable us to contact you for further information.
-* **Injury Info** (Injury Info, text, optional): Please describe your injury in detail. This is a text field where you can provide as much information as you need to explain your injury.
-* **Witness Info** (Witness Info, select_one, optional): Choose the best option from the list that describes the witness's relationship to you.
-	+ Option 1: Family member
-	+ Option 2: Friend
-	+ Option 3: Other
-* **Medical Info** (Medical Info, number, optional): Please provide any relevant medical information, such as doctor's visits or treatments.
-* **Contact Number** (Contact Number, text, optional): Please provide your phone number so we can contact you for further information.
-* **Medical Bills** (Medical Bills, number, optional): Please provide any medical bills or expenses related to your injury.
-* **Medical Treatment** (Medical Treatment, text, optional): Please describe any medical treatment you received due to your injury.
-* **Witness Statement** (Witness Statement, text, optional): Please provide a statement from the witness regarding your injury.
-* **Witness Name** (Witness Name, text, optional): Please provide the name of the witness.
-* **Witness Contact** (Witness Contact, text, optional): Please provide the contact information for the witness.
-* **Witness Info** (Witness Info, text, optional): Please provide any additional information about the witness.
-* **Client Info** (Client Info, select_multiple, optional): Choose all that apply from the list:
-	+ Option 1
-	+ Option 2
-	+ Option 3
-* **Witness Count** (Witness Count, number, optional): Please provide the number of witnesses involved.
-* **Medical Record** (Medical Record, text, optional): Please provide any relevant medical records related to your injury.
-* **Contact Date** (Contact Date, date, optional): Please provide the date you were contacted.
-* **Contact Time** (Contact Time, time, optional): Please provide the time you were contacted.
-* **Client Signature** (Client Signature, note, optional): Please sign your name to confirm that the information provided is accurate.
-* **Client Name** (Client Name, text, optional): Please provide your name.
-* **Case Status** (Case Status, select_one, optional): Choose the best option from the list:
-	+ Option 1
-	+ Option 2
-	+ Option 3
+* **Contact Info** (contact_info) - Section heading for the prospective client's details.
+* **Client Name** (client_name) - Required. Full legal name of the person submitting the intake.
+* **Contact Number** (contact_number) - Required. Best phone number to reach you.
+* **Email** (client_email) - Email address for updates about your inquiry.
+* **Contact Date** (contact_date) - The date you first contacted the firm.
+* **Contact Time** (contact_time) - The time you first contacted the firm.
+* **Injury Description** (injury_info) - Required. Describe how and when the injury occurred.
+* **Medical Treatment** (medical_treatment) - Describe the treatment you have received for the injury.
+* **Medical Bills** (medical_bills) - Total amount of medical bills related to the injury, if known.
+* **Medical Records** (medical_record) - Describe the records you have available (for example, hospital records or imaging results).
+* **Witness Count** (witness_count) - Number of witnesses to the incident, if any.
+* **Witness Name** (witness_name) - Name of a witness to the incident.
+* **Witness Contact** (witness_contact) - Phone number or email for the witness.
+* **Witness Statement** (witness_statement) - Summary of what the witness told you about the incident.
+* **Client Signature** (client_signature) - Required. Confirmation that the information provided is accurate and complete.
+* **Case Status** (case_status) - Current status of this inquiry:
+  + New Inquiry
+  + Reviewing
+  + Retained
+  + Not Pursuing
+
+## Before publishing
+
+- Completing and submitting this form does **not** create an attorney-client relationship, and the information may not be protected by attorney-client privilege until you are actually represented. State this clearly wherever the form is published, and do not represent the form as legal advice.
+- This is an intake questionnaire for initial evaluation. Ask clients not to paste full medical records or other sensitive documents into the form — request those only after representation begins, through a secure channel.
+- The firm should review intake submissions for conflicts of interest and statute of limitations considerations before taking a matter on.
+- Do not use the form to imply a specific case outcome or compensation amount. Outcomes depend on the facts and applicable law.
+- Check that your jurisdiction's advertising and intake rules allow this form to be presented to prospective clients before you publish it.

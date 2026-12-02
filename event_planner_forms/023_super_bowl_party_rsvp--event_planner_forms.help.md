@@ -1,16 +1,27 @@
-# super_bowl_party_rsvp - Help Guide
+# Super Bowl Party RSVP - Help Guide
+
 ## Purpose
-The Super Bowl party RSVP form is designed to collect information from individuals about their interest in attending a Super Bowl party and any additional details they'd like to share.
+This is the official RSVP for our Super Bowl watch party, and it takes under two minutes. Your answer tells the host how many seats, snacks, and screens to set up, and whether you're bringing a dish or need the menu to work around an allergy. It also puts you on the update list, so a moved kickoff or address change reaches you before game day instead of after.
 
 ## How To Complete This Form
-To complete this form, simply fill out the required and optional fields with your relevant information. Make sure to review each field for its intended purpose and provide accurate details.
+1. Read the party details at the top for date, time, and address.
+2. Enter your name and email so your RSVP is counted and confirmed.
+3. Answer "Will You Attend?" honestly - maybes are welcome, just say so.
+4. Tell us how many people are coming in your group, including you.
+5. Add a phone number if you want texts on game day, then leave a message or food note.
 
 ## Field-by-Field Explanation
-* **Party Details**: Enter a brief description of your planned party or any specific details you'd like to share with the host.
-* **Name**: Please enter your name as you'd like it to be referred to by the host and other attendees.
-* **Email**: Enter your email address so the host can communicate with you about party details.
-* **Phone**: Provide your phone number so the host can contact you in case of last-minute updates or changes.
-* **Attending**: Select 'Yes' if you plan to attend the party, and 'No' if you cannot attend.
-* **Guests**: Indicate if you plan to bring a guest(s) to the party, selecting 'Yes' for each guest attending.
-* **Message**: Add any additional comments or messages you'd like to share with the host.
-* **Party Details 1**: Enter any additional party details you'd like to share with the host.
+* **Party Details**: Display-only info box with the when and where. Not something you fill in.
+* **Your Name**: Who this RSVP is for. Required.
+* **Email Address**: Used for your confirmation and any changes. Required.
+* **Phone Number**: Optional; useful only for day-of updates.
+* **Will You Attend?**: One answer - yes, maybe, or no. Required.
+* **How Many In Your Group?**: Total heads including yours. Only answer if you're coming.
+* **Message To The Host**: Optional notes like arrival time or who your plus-ones are.
+* **Food You're Bringing Or Requests**: Your potluck dish, or allergies and requests if you're not cooking.
+
+## Before publishing
+- Put the real date, kickoff time, and address in the Party Details note before sending the link, and decide how guests get updates if those change.
+- Set an RSVP cutoff (a day or two before the game) so shopping and seating math actually works.
+- If several guests list the same dish, plan to nudge later respondents toward gaps - the form won't de-duplicate for you.
+- Say how long you'll keep guests' contact details after the party, and don't add alcohol service questions unless you've checked local rules for private events.

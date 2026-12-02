@@ -4,204 +4,155 @@ inputSchema:
     title: Personal Trainer Client Intake Form
     pages:
     - id: 1
-      name: client_information
-      label: Client Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like your trainer to address you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: personal_trainer
-      label: PersonalTrainer
-      hint: null
-      type: select_multiple
-      options:
-      - PersonalTrainerA
-      - PersonalTrainerB
-      - PersonalTrainerC
-      required: false
+      name: email
+      label: Email Address
+      hint: Enter the email address where you want to receive scheduling and program updates.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: client_goals
-      label: client_goals
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter the best phone number to reach you for session reminders.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: fitness_objectives
-      label: FitnessObjectives
-      hint: null
+      name: age
+      label: Age
+      hint: Enter your age in years.
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: contact_information
-      label: ContactInformation
-      hint: null
+      name: height
+      label: Height
+      hint: Enter your height, for example 5 ft 10 in.
       type: text
       options: []
       required: false
     - id: 6
-      name: emergency_contact
-      label: EmergencyContact
-      hint: null
-      type: select_multiple
-      options:
-      - emergency contact a
-      - emergency contact b
-      - emergency contact c
+      name: weight
+      label: Weight (pounds)
+      hint: Enter your current weight in pounds, if you are comfortable sharing it.
+      type: number
+      options: []
       required: false
     - id: 7
-      name: emergency_contact_relationship
-      label: EmergencyContactRelationship
-      hint: null
+      name: primary_goal
+      label: Primary Fitness Goal
+      hint: Choose the goal that best describes what you want to achieve.
+      type: select_one
+      options:
+      - Lose weight
+      - Build muscle or gain strength
+      - Improve endurance or cardiovascular fitness
+      - Improve flexibility and mobility
+      - General health and well-being
+      - Sport-specific training
+      required: true
+    - id: 8
+      name: current_activity_level
+      label: Current Activity Level
+      hint: Describe your typical activity over a normal week.
+      type: select_one
+      options:
+      - Mostly sedentary
+      - Light activity 1-2 days a week
+      - Moderate activity 3-4 days a week
+      - Active 5 or more days a week
+      required: true
+    - id: 9
+      name: exercise_history
+      label: Previous Training Experience
+      hint: Be honest so your trainer can scale the workouts appropriately.
+      type: select_one
+      options:
+      - None or beginner
+      - Some experience with machines or free weights
+      - Regularly trained in the past
+      - Currently training consistently
+      required: true
+    - id: 10
+      name: days_per_week
+      label: Planned Training Days Per Week
+      hint: Choose how many days a week you realistically plan to train.
+      type: select_one
+      options:
+      - 1 day
+      - 2 days
+      - 3 days
+      - 4 days
+      - 5 or more days
+      required: true
+    - id: 11
+      name: medical_conditions
+      label: Relevant Health Conditions
+      hint: Select any conditions your trainer should consider when planning your program. This is for safety, not a medical screening.
       type: select_multiple
       options:
-      - emergency contact a
-      - emergency contact b
-      - emergency contact c
-      required: false
-    - id: 8
-      name: emergency_contact_relationship_other
-      label: EmergencyContactRelationshipOther
-      hint: null
+      - High blood pressure
+      - Heart condition
+      - Diabetes
+      - Asthma or other respiratory condition
+      - Joint or back problems
+      - Recent injury or surgery
+      - None of the above
+      - Other (describe in the notes below)
+      required: true
+    - id: 12
+      name: medications
+      label: Current Medications
+      hint: List any medications you currently take. This helps your trainer plan a safe program.
       type: text
       options: []
       required: false
-    - id: 9
-      name: medical_history
-      label: MedicalHistory
-      hint: null
-      type: select_one
-      options:
-      - medical condition a
-      - medical condition b
-      - medical condition c
-      required: false
-    - id: 10
-      name: medical_conditions
-      label: MedicalConditions
-      hint: null
-      type: select_multiple
-      options:
-      - medical condition a
-      - medical condition b
-      - medical condition c
-      required: false
-    - id: 11
-      name: medical_tests
-      label: MedicalTests
-      hint: null
-      type: select_multiple
-      options:
-      - medical test a
-      - medical test b
-      - medical test c
-      required: false
-    - id: 12
-      name: medications
-      label: Medications
-      hint: null
-      type: select_multiple
-      options:
-      - medication a
-      - medication b
-      - medication c
-      required: false
     - id: 13
       name: medical_notes
-      label: MedicalNotes
-      hint: null
+      label: Additional Health Notes
+      hint: Share anything else about your health, injuries, or limitations your trainer should know.
       type: note
       options: []
       required: false
     - id: 14
-      name: physical_activity
-      label: PhysicalActivity
-      hint: null
-      type: select_one
-      options:
-      - physical activity a
-      - physical activity b
-      - physical activity c
+      name: preferred_trainer
+      label: Preferred Trainer
+      hint: Enter the name of the trainer you would like to work with, or leave blank for any available trainer.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: height
-      label: Height
-      hint: null
-      type: number
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone to contact in case of an emergency during a session.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: weight
-      label: Weight
-      hint: null
-      type: number
+      name: emergency_contact_relationship
+      label: Relationship to You
+      hint: For example spouse, partner, parent, or friend.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: age
-      label: Age
-      hint: null
-      type: number
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter a phone number where the emergency contact can be reached.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: emergency_services
-      label: EmergencyServices
-      hint: null
-      type: select_multiple
-      options:
-      - emergency service a
-      - emergency service b
-      - emergency service c
-      required: false
-    - id: 19
-      name: emergency_services_other
-      label: EmergencyServicesOther
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: medical_history_other
-      label: MedicalHistoryOther
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: medical_tests_other
-      label: MedicalTestsOther
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medications_other
-      label: MedicationsOther
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: emergency_contact_other
-      label: EmergencyContactOther
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: emergency_contact_relationship_other
-      label: EmergencyContactRelationshipOther
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: medical_notes
-      label: MedicalNotes
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else that will help your trainer get you started.
       type: note
       options: []
       required: false

@@ -1,56 +1,42 @@
-# paypal_email_subscription_form - Help Guide
+# Business Newsletter Subscription — Help Guide
+
 ## Purpose
-The purpose of this form is to collect demographic information from companies or individuals interested in receiving our newsletters on a regular basis.
+
+This form signs entrepreneurs, sellers, and small-business operators up for our business newsletter covering payments, e-commerce, and growth topics. It is used by anyone who wants practical tips in their inbox — from solo freelancers to 200-person companies. A subscription records your email, how often you want to hear from us, and a few optional details that shape which stories we send you. Every issue includes a one-click unsubscribe link, so joining carries no long-term commitment.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Enter your User Email address.
-2. Select how often you want to receive newsletters.
-3. Provide your First Name.
-4. Provide your Last Name.
-5. Enter your Company (if applicable).
-6. Enter your Job Title.
-7. Enter a brief description of your Job.
-8. Select your Industry.
-9. Select your Job Function.
-10. Enter your Company Website (if applicable).
-11. Enter your LinkedIn Profile (if applicable).
-12. Enter your Twitter Profile (if applicable).
-13. Enter your Instagram Profile (if applicable).
-14. Enter your Company Location.
-15. Enter your Address.
-16. Enter your Zip Code.
-17. Enter your City.
-18. Select your State.
-19. Select your Country.
-20. Enter your Phone Number (if applicable).
-21. Select whether your company is 'Yes' or 'No' size.
-22. Select whether your company is 'Yes' or 'No' type.
-23. Select whether you want to 'Yes' or 'No' unsubscribe from future newsletters.
+1. Enter the email address where you want the newsletter delivered.
+2. Choose your frequency: weekly digest, monthly, or occasional announcements only.
+3. Add your first name (required) and last name (optional) so emails address you properly.
+4. Optionally tell us your company, job title, industry, and company size — this tunes topic selection.
+5. Share a website or LinkedIn link if you'd like to be considered for subscriber features.
+6. City and country are optional but help us flag relevant regional events.
 
 ## Field-by-Field Explanation
 
-* **User Email** (`user_email`, `email`, required): Please enter your email address that we can use to send you newsletters.
-* **Subscribe Frequency** (`subscribe_frequency`, `select_multiple`, required): Select how often you want to receive newsletters. Options are 'Yes' and 'No'.
-* **First Name** (`first_name`, `text`, required): Enter your first name.
-* **Last Name** (`last_name`, `text`, required): Enter your last name.
-* **Company** (`company`, `text`, optional): If you work for a company, please enter its name.
-* **Job Title** (`job_title`, `text`, optional): Enter your job title.
-* **Job Description** (`job_description`, `text`, optional): Enter a brief description of your job.
-* **Industry** (`industry`, `text`, optional): Select the industry you work in.
-* **Job Function** (`job_function`, `text`, optional): Select the function you perform in your job.
-* **Company Website** (`company_website`, `text`, optional): If you have a company website, please enter the URL.
-* **LinkedIn Profile** (`linkedin_profile`, `text`, optional): If you have a LinkedIn profile, please enter the URL.
-* **Twitter Profile** (`twitter_profile`, `text`, optional): If you have a Twitter profile, please enter the URL.
-* **Instagram Profile** (`instagram_profile`, `text`, optional): If you have an Instagram profile, please enter the URL.
-* **Company Location** (`company_location`, `text`, optional): Enter the location of your company.
-* **Address** (`company_address`, `text`, optional): Enter your physical address.
-* **Zip** (`zip`, `number`, optional): Enter your zip code.
-* **City** (`city`, `text`, optional): Enter the city of your location.
-* **State** (`state`, `text`, optional): Select the state of your location.
-* **Country** (`country`, `text`, optional): Select the country of your location.
-* **Phone Number** (`phone_number`, `text`, optional): Enter your phone number.
-* **Company Size** (`company_size`, `select_one`, optional): Select whether your company is 'Yes' or 'No' in size.
-* **Company Type** (`company_type`, `select_one`, optional): Select whether your company is 'Yes' or 'No' in type.
-* **Unsubscribe** (`unsubscribe`, `select_one`, optional): Select whether you want to 'Yes' or 'No' unsubscribe from future newsletters.
+* **Email Address** (`user_email`, email, required): The delivery address for every issue. This is also where your confirmation lands.
+* **Email Frequency** (`subscribe_frequency`, select_one, required): Weekly digest, monthly, or occasional announcements only. Changeable anytime via any email's footer.
+* **First Name** (`first_name`, text, required): Used in greetings and personalization.
+* **Last Name** (`last_name`, text, optional): Adds polish; skip it if you prefer.
+* **Company or Brand Name** (`company`, text, optional): Your business, if subscribing in a professional capacity.
+* **Job Title** (`job_title`, text, optional): Founder, marketer, operator — content leans toward what readers do.
+* **Industry** (`industry`, select_one, optional): E-commerce & retail, technology & software, finance & fintech, marketing & media, education, or other.
+* **Company or Personal Website** (`company_website`, text, optional): Occasionally we feature subscribers' businesses in the newsletter.
+* **LinkedIn Profile Link** (`linkedin_profile`, text, optional): For networking roundups and event invitations.
+* **City** (`city`, text, optional): Lets us mention nearby workshops and meetups.
+* **Country** (`country`, text, optional): Keeps regional topics and sending rules straight.
+* **Company Size** (`company_size`, select_one, optional): From "just me" to 200+ — advice differs by stage.
+
+## Tips
+
+* Pick the lower frequency if unsure — it's easier to increase email than to win back attention after overload.
+* The optional fields really do change what you get: an e-commerce founder and a fintech marketer get different lead stories.
+* If the newsletter doesn't arrive within a day, check spam and add our sender address to contacts.
+
+## Before publishing
+
+* Email subscriptions are regulated: make sure your sending practice complies with anti-spam laws applicable to your audience (such as CAN-SPAM in the US or GDPR in the EU), including a working unsubscribe link and your postal address in every email. Publishing this form is not, by itself, proof of consent — decide whether you need double opt-in.
+* Publish a privacy notice next to this form explaining what's collected, how profile details are used for segmentation, and how to delete your data.
+* There is no unsubscribe mechanism in the form itself — removals happen through the link in each email or your mailing-list manager, so keep that pipeline working before you launch.
+* Only make fields required that you'll genuinely use; here only email, frequency, and first name are mandatory.

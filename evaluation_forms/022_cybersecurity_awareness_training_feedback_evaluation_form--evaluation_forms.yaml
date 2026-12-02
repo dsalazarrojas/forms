@@ -1,142 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: cybersecurity_awareness_training_feedback_evaluation_form
+    title: Cybersecurity Awareness Training Feedback Form
     pages:
     - id: 1
-      name: form_title
-      label: Cybersecurity Awareness Training Feedback Evaluation Form
-      hint: null
+      name: name
+      label: Your Name (Optional)
+      hint: Add your name if you'd like us to follow up. Leave blank to stay anonymous.
       type: text
       options: []
       required: false
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - Evaluation Forms
-      - Feedback Forms
+      name: department
+      label: Department or Team (Optional)
+      hint: Let us know which team you're on so we can see how different groups experienced the training.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: description
-      label: Description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: user_rating
-      label: User
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: rating
-      label: rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
       name: email
-      label: Email
-      hint: null
+      label: Email Address (Optional)
+      hint: Only needed if you'd like a direct reply about your feedback.
       type: email
       options: []
       required: false
-    - id: 8
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: form_submission_id
-      label: Form Submission ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+    - id: 4
+      name: training_relevance
+      label: Was the Training Relevant to Your Work?
+      hint: How well did the material relate to your day-to-day tasks?
       type: select_one
       options:
-      - chatjimmy
+      - Very relevant
+      - Somewhat relevant
+      - Not relevant
+      required: true
+    - id: 5
+      name: overall_rating
+      label: Overall Rating
+      hint: How would you rate the training overall?
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very good
+      - 5 - Excellent
+      required: true
+    - id: 6
+      name: clarity_rating
+      label: How Clear Was the Presentation?
+      hint: Rate how easy the material was to understand.
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very good
+      - 5 - Excellent
+      required: true
+    - id: 7
+      name: useful_topics
+      label: Most Useful Topics
+      hint: Choose the topics you found most useful.
+      type: select_multiple
+      options:
+      - Password security
+      - Phishing awareness
+      - Data protection
+      - Remote work security
+      - Reporting incidents
       - Other
       required: false
-    - id: 15
-      name: form_version
-      label: Form Version
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: form_created_at
-      label: Form Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: form_updated_at
-      label: Form Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: form_completed_at
-      label: Form Completed At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: form_submission_count
-      label: Form Submission Count
-      hint: null
-      type: number
+    - id: 8
+      name: comments
+      label: Additional Comments
+      hint: Share anything else you'd like us to know about the training, including suggestions for improvement.
+      type: text
       options: []
       required: false

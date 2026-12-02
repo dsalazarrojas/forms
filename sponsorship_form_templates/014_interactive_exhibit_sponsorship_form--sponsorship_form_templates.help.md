@@ -1,100 +1,50 @@
-# interactive_exhibit_sponsorship_form - Help Guide
+# Interactive Exhibit Sponsorship Application - Help Guide
 ## Purpose
-The interactive_exhibit_sponsorship_form is used to collect information about sponsorships for an interactive exhibit.
+This form is for organizations and individuals who want to sponsor an interactive exhibit. Sponsors use it to introduce their organization, propose an amount or in-kind support, and choose how they want to be recognized. It collects the sponsor's contact details, organization type, proposed sponsorship level and amount, the kind of support they can provide, and recognition preferences so the exhibit team can draft an agreement and invoice.
+
 ## How To Complete This Form
-To complete the form, follow these steps:
+To complete this form, follow these steps:
 
-1. Select the exhibition date from the calendar picker.
-2. Choose whether or not the sponsor is providing funding.
-3. Enter the sponsor's name.
-4. Enter the name of the organization (if applicable).
-5. Enter the contact person's name.
-6. Enter the sponsor's email address.
-7. Enter the sponsor's phone number.
-8. Enter the sponsorship amount.
-9. Enter a note about the sponsorship (optional).
-10. Choose the sponsorship level (if applicable).
-11. Choose whether or not the sponsor has signed an agreement.
-12. Enter any additional sponsor types or organizations if they are not listed in the options.
-13. Enter the minimum and maximum sponsorship amount (if applicable).
-14. Choose whether or not the sponsor is providing multiple sponsorships.
-15. Enter any additional sponsorships (if applicable).
+1. Fill in the required fields with accurate and complete information.
+2. Review each field for any specific guidelines or constraints.
+3. The form takes about 5 minutes. If you are unsure about any field, you can contact the sponsorship team for clarification before submitting.
+
 ## Field-by-Field Explanation
-### exhibition_date (exhibition_date)
-* **Exhibition Date** (`exhibition_date`, `date`, optional): Enter the date of the exhibition.
 
-### sponsor_details (sponsor_details)
-* **Sponsor Details** (`sponsor_details`, `select_multiple`, optional): Choose whether or not the sponsor is providing funding.
+* **Introduction** (1, note, optional):
+	+ A short note explaining what the form is for.
+* **Exhibition Name** (2, text, required):
+	+ The name of the exhibit you want to sponsor, if you know it.
+* **Exhibition Date** (3, date, optional):
+	+ The opening date of the exhibit you wish to sponsor. Leave blank if it is not yet announced.
+* **Organization Name** (4, text, required):
+	+ Enter the full legal name of the organization or individual providing the sponsorship, as it should appear in the agreement.
+* **Primary Contact Name** (5, text, required):
+	+ The person our team should contact about this sponsorship.
+* **Email** (6, email, required):
+	+ Where we send the sponsorship agreement and invoicing details.
+* **Phone Number** (7, text, optional):
+	+ Optional. A number where the primary contact can be reached.
+* **What type of organization are you?** (8, select_one, required):
+	+ Choose the category that best describes your organization.
+* **Which sponsorship level are you interested in?** (9, select_one, required):
+	+ Levels carry different recognition benefits. Pick the one that fits your budget or choose Custom to discuss options.
+* **Proposed Sponsorship Amount** (10, number, required):
+	+ Enter the total amount you are proposing to give, in the currency you will pay in.
+* **What kind of support can you provide?** (11, select_multiple, optional):
+	+ Select all that apply. You can combine a financial gift with in-kind support such as products, services, or volunteer time.
+* **What would you like your sponsorship to support?** (12, text, optional):
+	+ Optional. Tell us which part of the exhibit or programming you want to fund.
+* **How would you like your organization recognized?** (13, select_multiple, optional):
+	+ Select all that apply. If you prefer no public recognition, choose the last option.
+* **Have you reviewed the sponsorship agreement terms?** (14, select_one, optional):
+	+ If you have not seen the agreement, our team will send it after you submit. Do not sign anything you are not comfortable with.
+* **Additional Notes** (15, text, optional):
+	+ Optional. Anything else our sponsorship team should know.
 
-### sponsor_name (sponsor_name)
-* **Sponsor Name** (`sponsor_name`, `text`, optional): Enter the sponsor's name.
-
-### organization_name (organization_name)
-* **Organization Name** (`organization_name`, `text`, optional): Enter the name of the organization (if applicable).
-
-### contact_name (contact_name)
-* **Contact Name** (`contact_name`, `text`, optional): Enter the contact person’s name.
-
-### email (email)
-* **Email** (`email`, `email`, optional): Enter the sponsor's email address.
-
-### phone_number (phone_number)
-* **Phone Number** (`phone_number`, `number`, optional): Enter the sponsor’s phone number.
-
-### sponsorship_amount (sponsorship_amount)
-* **Sponsorship Amount** (`sponsorship_amount`, `number`, optional): Enter the sponsorship amount.
-
-### sponsorship_details (sponsorship_details)
-* **Sponsorship Details** (`sponsorship_details`, `note`, optional): Enter a note about the sponsorship.
-
-### sponsorship_value (sponsorship_value)
-* **Sponsorship Value** (`sponsorship_value`, `number`, optional): Enter the sponsorship value.
-
-### sponsorship_level (sponsorship_level)
-* **Sponsorship Level** (`sponsorship_level`, `select_multiple`, optional): Choose the sponsorship level.
-
-### agreement_signed (agreement_signed)
-* **Agreement Signed** (`agreement_signed`, `select_one`, optional): Choose whether or not the sponsor has signed an agreement.
-
-### notes (notes)
-* **Notes** (`notes`, `text`, optional): Enter any additional information about the sponsorship.
-
-### sponsorship_status (sponsorship_status)
-* **Sponsorship Status** (`sponsorship_status`, `select_one`, optional): Choose the sponsorship status.
-
-### sponsor_type (sponsor_type)
-* **Sponsor Type** (`sponsor_type`, `select_one`, optional): Choose the sponsor type.
-
-### sponsor_type_other (sponsor_type_other)
-* **Sponsor Type Other** (`sponsor_type_other`, `text`, optional): Enter any additional sponsor types.
-
-### sponsor_type_organization (sponsor_type_organization)
-* **Sponsor Type Organization** (`sponsor_type_organization`, `text`, optional): Enter the name of the organization (if applicable).
-
-### sponsor_type_individual (sponsor_type_individual)
-* **Sponsor Type Individual** (`sponsor_type_individual`, `text`, optional): Enter the sponsor's name (if applicable).
-
-### sponsor_type_nonprofit (sponsor_type_nonprofit)
-* **Sponsor Type Nonprofit** (`sponsor_type_nonprofit`, `text`, optional): Enter the sponsor type.
-
-### sponsor_type_government (sponsor_type_government)
-* **Sponsor Type Government** (`sponsor_type_government`, `text`, optional): Enter the sponsor type.
-
-### sponsor_type_other (sponsor_type_other)
-* **Sponsor Type Other** (`sponsor_type_other`, `text`, optional): Enter any additional sponsor types.
-
-### sponsorship_amount_min (sponsorship_amount_min)
-* **Minimum Sponsorship Amount** (`sponsorship_amount_min`, `number`, optional): Enter the minimum sponsorship amount.
-
-### sponsorship_amount_max (sponsorship_amount_max)
-* **Maximum Sponsorship Amount** (`sponsorship_amount_max`, `number`, optional): Enter the maximum sponsorship amount.
-
-### sponsorships (sponsorships)
-* **Sponsorships** (`sponsorships`, `select_multiple`, optional): Choose whether or not the sponsor is providing multiple sponsorships.
-
-### sponsorships_other (sponsorships_other)
-* **Sponsorships Other** (`sponsorships_other`, `text`, optional): Enter any additional sponsorships.
-
-## Tips
-* Make sure to enter accurate and complete information about the sponsorship.
-* If you are unsure about any field, you can contact the relevant authority for clarification.
+## Before publishing
+- Have a lawyer review the sponsorship agreement and recognition benefits (logo placement, website links, press mentions) so what you promise in this form is enforceable.
+- Be careful about claiming tax deductibility. Only state that contributions are tax-deductible if the exhibit is a registered charity or has an applicable deduction status in your jurisdiction; otherwise leave the question to the sponsor's tax adviser.
+- Collect the sponsorship amount through your normal invoicing and payment process, and state the currency and payment terms clearly. This form records the proposed amount, it does not process the payment itself.
+- Confirm what recognition you can actually deliver (signage space, web placement, press release mentions) before asking sponsors to pick options, so you do not over-promise.
+- Store contact details and proposed amounts securely and share them only with the sponsorship team.

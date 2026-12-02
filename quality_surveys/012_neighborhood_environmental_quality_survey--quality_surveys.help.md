@@ -1,43 +1,31 @@
 # Neighborhood Environmental Quality Survey - Help Guide
+
 ## Purpose
-This form is designed to collect information from residents about their neighborhood's environmental quality. It aims to gather data on various aspects of the neighborhood, including demographics and resident experiences.
+This survey gathers residents' opinions on the environmental quality of their neighborhood, including air, noise, green space, litter, traffic, and water. Residents complete it to share their experiences, and a city, town, or community organization uses the responses to understand concerns and prioritize improvements. The form collects ZIP code, a set of five-point ratings, and optional comments and contact details.
 
 ## How To Complete This Form
-1. Please enter your zip code in the "What is your zip code?" field.
-2. Enter your name in the "What is your name?" field.
-3. Enter your email address in the "What is your email address?" field.
-4. Enter your phone number in the "What is your phone number?" field (optional).
-5. Select a date from the calendar to answer "When did you move into this neighborhood?".
-6. In the "Have you noticed any problems or concerns with your neighborhood?" field, provide a brief description of any issues you have encountered.
-7. Enter a description of the problems or concerns you have with your neighborhood in the "What are the problems or concerns you have about your neighborhood?" field.
-8. Enter the number of children under 12 living in your house in the "How many children under the age of 12 live in your house?" field.
-9. Enter the total square footage of your home in the "What is the total square footage of your home?" field (optional).
-10. Enter the number of stories in your house in the "How many stories are in your house?" field (optional).
+1. Enter your ZIP code and how long you have lived in the neighborhood.
+2. Rate each aspect of environmental quality using the five-point scale: Excellent, Good, Fair, Poor, or Very Poor.
+3. Base each rating on your own daily experience.
+4. Optionally describe your biggest concern, suggest improvements, and leave a contact email if you want to be reached.
 
 ## Field-by-Field Explanation
+- **What Is Your ZIP Code?** (text, required): Used to group responses by area. Enter the ZIP where you live.
+- **How Long Have You Lived Here?** (select one, required): Helps show whether opinions vary by length of residency.
+- **Air Quality Rating** (select one, required): Your experience of the air where you live.
+- **Noise Level Rating** (select one, required): The amount of noise you experience.
+- **Access to Parks and Green Space Rating** (select one, required): Parks and green space available nearby.
+- **Level of Litter and Waste Rating** (select one, required): How clean your neighborhood looks.
+- **Traffic and Road Safety Rating** (select one, required): Traffic conditions and road safety.
+- **Water Quality Rating** (select one, required): Your experience of local water quality.
+- **Overall Environmental Quality** (select one, required): Your overall impression of the neighborhood environment.
+- **Biggest Environmental Concern** (text, optional): The issue that concerns you most.
+- **What Would Improve Your Neighborhood?** (text, optional): Changes you would like to see.
+- **Contact Email** (email, optional): Only if you agree to be contacted about your responses.
 
-* **What is your zip code?** (`1`, `text`, required: false):
-	+ Enter your zip code in the format "XXXXX" or "XXXXX-XXXX".
-* **What is your name?** (`2`, `text`, required: true):
-	+ Enter your name as it appears on official documents, such as your passport or driver's license.
-* **What is your email address?** (`3`, `email`, required: true):
-	+ Enter a valid email address that you use to contact you.
-* **What is your phone number?** (`4`, `text`, required: false):
-	+ Enter your phone number in the format "XXX-XXX-XXXX".
-* **When did you move into this neighborhood?** (`5`, `date`, required: true):
-	+ Select a date from the calendar that corresponds to the date you moved into the neighborhood.
-* **Have you noticed any problems or concerns with your neighborhood?** (`6`, `text`, required: true):
-	+ Provide a brief description of any issues you have experienced in the neighborhood.
-* **What are the problems or concerns you have about your neighborhood?** (`7`, `text`, required: true):
-	+ Describe any issues you have with the neighborhood in detail.
-* **How many children under 12 live in your house?** (`8`, `number`, required: true):
-	+ Enter the number of children under 12 living in your household.
-* **What is the total square footage of your home?** (`9`, `number`, required: false):
-	+ Enter the total square footage of your home in square feet.
-* **How many stories are in your house?** (`10`, `number`, required: false):
-	+ Enter the number of stories in your house, including any additional levels such as basements or attics.
-
-## Tips
-- Please provide accurate and honest information to help us better understand your neighborhood's environmental quality.
-- If you have any problems or concerns, please describe them in as much detail as possible to help us understand the issues you face.
-- If you have any questions or need assistance, do not hesitate to contact us.
+## Before Publishing
+- Tell residents how their responses will be used and by whom, so they understand the survey's purpose.
+- Do not claim the ratings are a scientific measurement of actual pollution or air quality; they capture resident opinion, not instrument readings.
+- If you collect contact emails, state how they will be used and keep them separate from the ratings if you want anonymous responses.
+- Handle personal data (ZIP code, email) per your organization's privacy policy and retention schedule.
+- If the survey could identify individuals in a small neighborhood, consider whether you need a privacy notice or an option to skip identifying fields.

@@ -1,32 +1,27 @@
-# vial_vault_registration_form - Help Guide
+# Vial Vault Specimen Registration - Help Guide
+
 ## Purpose
-This form is used to collect information about vials and their storage. It ensures that all vials are properly documented and accounted for in the vault.
+
+This form registers vials placed into a secured vault or freezer for laboratory, clinical, or research storage. It is used by lab staff, researchers, or custodians who need a traceable record of specimen type and quantity. The form captures vial classification, storage location and dates, and the responsible contact so inventory can be audited and retrieved accurately.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Select the type of vial from the options provided.
-2. Enter the quantity of vials being stored.
-3. Choose the storage start date for the vials.
-4. Enter the storage location where the vials will be stored.
-5. Enter the name of the contact person responsible for the vials.
-6. Enter the email address of the contact person.
-7. Enter the phone number of the contact person.
-8. Optionally, enter any additional storage instructions for the vials.
-9. Optionally, enter the address of the contact person for the vials.
+
+1. Select the vial type and enter the number of vials in this batch, then set the storage start date.
+2. Enter the vault location or shelf ID and the responsible contact's name, email, and phone number.
+3. Add handling instructions and mailing address if needed, then review and submit.
 
 ## Field-by-Field Explanation
-- **Vial Type** (`vial_type`, `select_multiple`, required): Select the type of vial you are registering.
-  - Choose from the options: 'Yes', 'No'.
-- **Quantity** (`quantity`, `number`, required): Enter the number of vials being stored.
-- **Storage Start Date** (`storage_start_date`, `date`, required): Enter the date when the vials will be stored.
-- **Storage Location** (`storage_location`, `text`, required): Enter the location where the vials will be stored.
-- **Contact Name** (`contact_name`, `text`, required): Enter the name of the contact person responsible for the vials.
-- **Contact Email** (`contact_email`, `email`, required): Enter the email address of the contact person.
-- **Contact Phone** (`contact_phone`, `text`, required): Enter the phone number of the contact person.
-- **Storage Instructions** (`storage_instructions`, `note`, optional): Enter any additional instructions for the storage of the vials.
-- **Contact Address** (`contact_address`, `text`, optional): Optionally, enter the address of the contact person for the vials.
 
-## Tips
-- Make sure to fill out the form completely and accurately to avoid any issues or rejections during the registration process.
-- If you are unsure about any of the fields, please ask a representative for assistance.
-- Double-check your answers for accuracy before submitting the form.
+- **Vial Type** (select one, required): Choose the specimen category — Blood Serum, Plasma, Tissue Sample, Chemical Reagent, Vaccine Sample, or Other. Select the closest match for chain-of-custody classification.
+- **Number of Vials** (number, required): Total count in this registration batch. Enter a whole number greater than zero.
+- **Storage Start Date** (date, required): Date the vials entered vault storage. Use the actual placement date, not the collection date.
+- **Vault Location or Shelf ID** (text, required): Precise location such as vault name, freezer ID, and shelf or rack number. Be specific enough for another staff member to locate the vials.
+- **Responsible Contact Name** (text, required): Full name of the owner or custodian accountable for these vials.
+- **Contact Email** (email, required): Work email for notifications about expiry, retrieval requests, or audits.
+- **Contact Phone Number** (text, required): Phone with area code for urgent contact about storage conditions.
+- **Storage Instructions** (note, optional): Temperature, orientation, light sensitivity, or biohazard handling notes. Leave blank if standard refrigeration applies.
+- **Contact Mailing Address** (text, optional): Department or institutional mailing address for formal correspondence.
+
+## Before Publishing
+
+Confirm this form matches your facility's inventory control and biosafety procedures — vault access should be restricted and logged, and any biohazardous or temperature-sensitive materials need handling notes that align with your safety data sheets. Do not imply regulatory certification or clinical validity; this is an internal registration log, not a chain-of-custody or compliance attestation unless your quality system has validated it. Review data retention and privacy for contact details, and ensure storage locations do not expose security-sensitive information to public-facing forms.

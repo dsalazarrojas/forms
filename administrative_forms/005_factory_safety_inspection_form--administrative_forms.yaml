@@ -1,65 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: factory_safety_inspection_form
+    title: Factory Safety Inspection Form
     pages:
     - id: 1
-      name: section_1
-      label: Factory Safety Inspection Form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: section_2
-      label: General
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the full name of the person conducting the inspection.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the inspection was performed.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: section_3
-      label: Safety Equipment
-      hint: null
+      name: factory_area
+      label: Factory Area or Line
+      hint: Enter the specific area, line, or zone inspected.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: safety_equipment_available
+      label: Safety Equipment Available and Accessible
+      hint: Select whether required safety equipment was in place and accessible.
       type: select_one
       options:
       - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: section_4
-      label: Personal Protective Equipment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - No — Issue Found
+      - Not Applicable to This Area
+      required: true
     - id: 5
-      name: section_5
-      label: Factory Safety Inspection Form
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: ppe_compliance
+      label: PPE Compliance Observed
+      hint: Select whether workers in the area were wearing required PPE.
+      type: select_one
+      options:
+      - Compliant
+      - Non-Compliant — Action Required
+      - Not Applicable
+      required: true
     - id: 6
-      name: section_6
-      label: Factory Safety Inspection Form
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: section_7
-      label: Factory Inspection Report
-      hint: null
+      name: hazards_identified
+      label: Hazards Identified
+      hint: Describe any hazards found, or write None if no hazards were observed.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: section_8
-      label: Inspection Date
-      hint: null
-      type: date
+      required: true
+    - id: 7
+      name: corrective_actions
+      label: Corrective Actions Required
+      hint: Describe actions needed, responsible person, and target date; write None if no action needed.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: overall_result
+      label: Overall Inspection Result
+      hint: Select the overall outcome of this inspection.
+      type: select_one
+      options:
+      - Pass — No Issues
+      - Pass with Observations
+      - Fail — Corrective Action Required
+      required: true
+    - id: 9
+      name: inspector_signature
+      label: Inspector Signature
+      hint: Type your full name to sign this inspection record.
+      type: text
+      options: []
+      required: true

@@ -1,51 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: telehealth_physical_therapy_consent_form
+    title: Telehealth Physical Therapy Consent Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
+      name: patient_name
+      label: Full Name of Patient
+      hint: The person who will receive telehealth physical therapy. If you are completing this for someone you represent, enter their name here and explain in the notes below.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: appointment_info
-      label: Appointment Information
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to match this consent to your patient record.
+      type: date
       options: []
       required: true
     - id: 3
-      name: payment_details
-      label: Payment Details
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: signature
-      label: Signature
-      hint: null
-      type: note
+      name: appointment_info
+      label: Requested Appointment Date and Time
+      hint: Your preferred date, time, and time zone for the telehealth session. The clinic will confirm the final slot.
+      type: text
       options: []
       required: true
-    - id: 6
+    - id: 4
+      name: consent_decision
+      label: Consent Decision
+      hint: Telehealth physical therapy means evaluation and treatment through live video rather than in person. You may withdraw consent at any time before a session begins.
+      type: select_one
+      options:
+      - I consent to telehealth physical therapy evaluation and treatment
+      - I do not consent
+      required: true
+    - id: 5
       name: telehealth_info
-      label: Telehealth Information
-      hint: null
+      label: Video Platform and Device You Will Use
+      hint: For example Zoom on a laptop, or the clinic's patient app on a tablet. This helps the therapist plan session setup and troubleshoot early.
       type: text
       options: []
       required: false
+    - id: 6
+      name: payment_details
+      label: Billing Responsibility
+      hint: Who will be billed for telehealth sessions. Coverage for telehealth varies by insurer and plan.
+      type: select_one
+      options:
+      - Insurance claim
+      - Self-pay
+      - Workers' compensation or employer program
+      - To be arranged with the clinic
+      required: false
+    - id: 7
+      name: payment_method
+      label: Preferred Payment Method
+      hint: How you will pay any portion not covered by insurance.
+      type: select_one
+      options:
+      - Credit or debit card
+      - HSA or FSA card
+      - Bank transfer
+      - Insurance billing only
+      - Other
+      required: false
+    - id: 8
+      name: signature
+      label: Signature (Type Your Full Legal Name)
+      hint: Typing your name records that you have read and agree to the telehealth consent terms your clinic provided.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: signature_date
+      label: Date of Signature
+      hint: The date you signed. This consent stays on file until you withdraw it in writing.
+      type: date
+      options: []
+      required: true

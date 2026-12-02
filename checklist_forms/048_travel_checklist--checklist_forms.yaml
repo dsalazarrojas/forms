@@ -1,200 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: travel_checklist
+    title: Trip Preparation and Travel Details Checklist
     pages:
     - id: 1
-      name: pre_trip_planning
-      label: Pre Trip Planning
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: traveler_name
+      label: Traveler Name
+      hint: Full name of the person taking the trip.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: flight_details
-      label: flight_details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: trip_destination
+      label: Destination
+      hint: City and country (or cities) you are traveling to.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: travel_documents
-      label: Travel Documents
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: departure_location
+      label: Departure Location
+      hint: Airport, station, or address you are leaving from.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: flight_numbers
-      label: Flight Numbers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: departure_date
+      label: Departure Date
+      hint: Date you leave.
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: flight_dates
-      label: Flight Dates
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: departure_time
+      label: Departure Time
+      hint: Scheduled departure time, using local time at the departure point.
+      type: time
+      options: []
       required: false
     - id: 6
-      name: travel_agency_info
-      label: Travel Agency Info
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: return_date
+      label: Return Date
+      hint: Date you return home - leave blank for one-way trips.
+      type: date
+      options: []
       required: false
     - id: 7
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: flight_numbers
+      label: Flight or Service Numbers
+      hint: List each flight or train number in order, including connections.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: travel_type
-      label: travel_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: accommodation_details
+      label: Accommodation Details
+      hint: Hotel or stay name, address, and confirmation number.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: travel_dates_time
-      label: travel_dates_time
-      hint: null
+      name: travel_documents
+      label: Travel Documents Confirmed
+      hint: Select every document you have confirmed and packed for this trip.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Passport
+      - Visa or entry permit
+      - Government ID
+      - Boarding passes
+      - Travel insurance policy
+      - Vaccination or health certificates
+      - Driver's license (for car rental)
+      required: true
     - id: 10
-      name: travel_destination
-      label: travel_destination
-      hint: null
-      type: text
-      options: []
+      name: packed_essentials
+      label: Packing Checklist
+      hint: Tick each category as you pack it.
+      type: select_multiple
+      options:
+      - Travel adapter and chargers
+      - Medications
+      - Weather-appropriate clothing
+      - Toiletries
+      - Local currency or payment cards
+      - Copies of key documents
       required: false
     - id: 11
-      name: departure_port
-      label: departure_port
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name and phone number of someone to contact during the trip.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: flight_number
-      label: flight_number
-      hint: null
+      name: travel_agency_info
+      label: Booking Agent or Agency
+      hint: Agency name and contact details if a third party arranged the trip.
       type: text
       options: []
       required: false
     - id: 13
-      name: flight_number1
-      label: flight_number1
-      hint: null
+      name: special_requests
+      label: Special Requests or Accessibility Needs
+      hint: Note seat preferences, mobility assistance, dietary needs, or anything else booked in advance.
       type: text
       options: []
       required: false
     - id: 14
-      name: travel_time
-      label: travel_time
-      hint: null
+      name: travel_notes
+      label: Notes
+      hint: Anything else worth recording - airport parking, pet care, mail hold, or house-sitting arrangements.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: travel_date
-      label: travel_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: travel_date1
-      label: travel_date1
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: travel_date2
-      label: travel_date2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: travel_date3
-      label: travel_date3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: travel_time1
-      label: travel_time1
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: travel_time2
-      label: travel_time2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: travel_time3
-      label: travel_time3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: travel_note
-      label: travel_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: travel_note1
-      label: travel_note1
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: travel_note2
-      label: travel_note2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

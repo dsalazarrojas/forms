@@ -14,21 +14,21 @@ inputSchema:
     - id: 2
       name: section_alumni_info
       label: -- Alumni Information --
-      hint: null
+      hint: "Tell us who you are and what you studied so we can verify your alumni status."
       type: note
       options: []
       required: false
     - id: 3
       name: first_name
       label: First Name
-      hint: null
+      hint: "Enter your first name as it appears in your alumni records."
       type: text
       options: []
       required: true
     - id: 4
       name: last_name
       label: Last Name
-      hint: null
+      hint: "Enter your last name as it appears in your alumni records."
       type: text
       options: []
       required: true
@@ -42,21 +42,21 @@ inputSchema:
     - id: 6
       name: phone
       label: Phone Number
-      hint: null
+      hint: "Optional. Enter a phone number in case we need to reach you."
       type: text
       options: []
       required: false
     - id: 7
       name: graduation_year
       label: Graduation Year
-      hint: null
+      hint: "Enter the year you graduated, for example, 2015."
       type: number
       options: []
       required: true
     - id: 8
       name: degree_earned
       label: Degree Earned
-      hint: null
+      hint: "Select the highest degree you earned from this institution."
       type: select_one
       options:
       - High School Diploma
@@ -69,14 +69,14 @@ inputSchema:
     - id: 9
       name: major_field
       label: Major/Field of Study
-      hint: null
+      hint: "Enter your major or field of study, for example, Computer Science."
       type: text
       options: []
       required: true
     - id: 10
       name: section_testimonial
       label: -- Testimonial Content --
-      hint: null
+      hint: "Write your testimonial and choose its format."
       type: note
       options: []
       required: false
@@ -116,7 +116,7 @@ inputSchema:
     - id: 15
       name: section_media_release
       label: -- Media Release Authorization --
-      hint: null
+      hint: "Decide how your photo, video, and name may be used."
       type: note
       options: []
       required: false
@@ -171,7 +171,7 @@ inputSchema:
     - id: 21
       name: section_usage_rights
       label: -- Usage Rights and Permissions --
-      hint: null
+      hint: "Set where, how long, and under what terms your testimonial may be used."
       type: note
       options: []
       required: false
@@ -204,9 +204,9 @@ inputSchema:
       required: true
     - id: 24
       name: exclusive_rights
-      label: Exclusive Rights Statement
-      hint: Understanding of rights granted
-      type: select_one
+      label: Rights Acknowledgments
+      hint: "Select all statements that apply to your release."
+      type: select_multiple
       options:
       - I grant non-exclusive rights to use my testimonial
       - I understand the institution may edit for length and clarity
@@ -215,28 +215,28 @@ inputSchema:
     - id: 25
       name: section_current_info
       label: -- Current Professional Information --
-      hint: null
+      hint: "Optional. Add current professional details so we can introduce you correctly."
       type: note
       options: []
       required: false
     - id: 26
       name: current_employer
       label: Current Employer/Organization
-      hint: null
+      hint: "Optional. Enter the name of your current employer or organization."
       type: text
       options: []
       required: false
     - id: 27
       name: job_title
       label: Current Job Title
-      hint: null
+      hint: "Optional. Enter your current job title."
       type: text
       options: []
       required: false
     - id: 28
       name: industry
       label: Industry/Sector
-      hint: null
+      hint: "Optional. Select the sector you work in."
       type: select_one
       options:
       - Technology
@@ -260,7 +260,7 @@ inputSchema:
     - id: 30
       name: section_additional
       label: -- Additional Information --
-      hint: null
+      hint: "Optional. Tell us how to follow up and how you heard about this opportunity."
       type: note
       options: []
       required: false
@@ -278,7 +278,7 @@ inputSchema:
     - id: 32
       name: referral_source
       label: How did you hear about this opportunity
-      hint: null
+      hint: "Optional. Select how you found out about this opportunity."
       type: select_one
       options:
       - Email invitation
@@ -291,14 +291,14 @@ inputSchema:
     - id: 33
       name: additional_comments
       label: Additional Comments or Questions
-      hint: null
+      hint: "Optional. Add any comments or questions."
       type: text
       options: []
       required: false
     - id: 34
       name: section_agreement
       label: -- Agreement and Signature --
-      hint: null
+      hint: "Read the release and confirm your agreement."
       type: note
       options: []
       required: false
@@ -309,12 +309,12 @@ inputSchema:
       type: select_one
       options:
       - I agree to the terms and grant the permissions stated above
-      - Other
+      - I do not agree
       required: true
     - id: 36
       name: signature_date
       label: Date of Agreement
-      hint: null
+      hint: "Enter today's date, the date you agree to this release."
       type: date
       options: []
       required: true

@@ -1,41 +1,34 @@
-# cruise_passenger_vital_information_form - Help Guide
+# Cruise Passenger Vital Information Form - Help Guide
+
 ## Purpose
-The cruise_passenger_vital_information_form is designed to collect essential information from cruise passengers, including their personal details, contact information, and emergency contact information.
+
+Cruise operators must have accurate passenger details, emergency contacts, and assistance needs on file before the ship leaves port. This form collects exactly that: who you are, how to reach you, who to call in an emergency, and anything the crew should prepare for. Passengers fill it out once per sailing, usually right after booking; a travel agent can complete it on a client's behalf. Submitting it early means faster check-in and better-prepared crew.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review each field carefully and ensure you are filling out the correct information for the intended passenger.
-2. Fill out the Passenger Information section with the passenger's personal details.
-3. Provide contact information for the passenger, including their address, email, and phone number.
-4. List the passenger's emergency contact information, including the contact person's name, relationship, and contact information.
-5. If the emergency contact relationship is not listed, provide a brief description of the relationship.
+Fill in one form per passenger, including children. Use names exactly as they appear on travel documents — mismatches are the most common cause of boarding delays. Emergency contacts should be people who are not sailing with you. Answer the dietary, accessibility, and insurance questions even though they're optional; that information only helps you.
 
 ## Field-by-Field Explanation
 
-* **Passenger Information** (`passenger_info`, text, required): Enter the passenger's name, date of birth, and passport number.
-* **Contact Information** (`contact_info`, text, required): Enter the passenger's address, email, and phone number.
-* **Travel Information** (`travel_info`, text, optional): Enter any additional travel-related information, such as flight numbers or travel dates.
-* **Emergency Contact** (`emergency_contact`, text, required): List the emergency contact person's name.
-* **Next Of Kin** (`next_of_kin`, text, optional): List the passenger's next of kin's name.
-* **Emergency Contact Info** (`emergency_contact_info`, text, required): Enter the emergency contact person's address, email, and phone number.
-* **Emergency Contact Relationship** (`emergency_contact_relationship`, text, required): Choose the relationship between the passenger and the emergency contact person (e.g., spouse, parent, friend).
-* **Emergency Contact Relationship Type** (`emergency_contact_relationship_type`, text, optional): If the emergency contact relationship is not listed, provide a brief description of the relationship.
-* **Emergency Contact Phone** (`emergency_contact_phone`, text, required): Enter the emergency contact person's phone number.
-* **Emergency Contact Email** (`emergency_contact_email`, text, required): Enter the emergency contact person's email address.
-* **Emergency Contact Address** (`emergency_contact_address`, text, required): Enter the emergency contact person's address.
-* **Emergency Contact Address 2** (`emergency_contact_address_2`, text, optional): Enter an alternate address for the emergency contact person.
-* **Emergency Contact Email 2** (`emergency_contact_email_2`, text, optional): Enter an alternate email for the emergency contact person.
-* **Emergency Contact Phone 2** (`emergency_contact_number_2`, text, optional): Enter an alternate phone number for the emergency contact person.
-* **Emergency Contact Relationship Type Other** (`emergency_contact_relationship_type_other`, text, optional): If the emergency contact relationship is not listed, enter a brief description.
-* **Emergency Contact Relationship Type Other Info** (`emergency_contact_relationship_type_other_info`, text, optional): Provide additional information about the emergency contact relationship.
-* **Emergency Contact Relationship Type Other Info Other** (`emergency_contact_relationship_type_other_info_other`, text, optional): Enter further details about the emergency contact relationship.
-* **Emergency Contact Relationship Type Other Info Other Info 2** (`emergency_contact_relationship_type_other_info_other_info_2`, text, optional): Enter even more details about the emergency contact relationship.
-* **Emergency Contact Address 2** (`emergency_contact_address_2`, text, optional): Enter an alternate address for the emergency contact person.
-* **Emergency Contact Email 2** (`emergency_contact_email_2`, text, optional): Enter an alternate email for the emergency contact person.
-* **Emergency Contact Phone 2** (`emergency_contact_number_2`, text, optional): Enter an alternate phone number for the emergency contact person.
+* **Booking or Reservation Number** — Ties your answers to the right reservation.
+* **Passenger Full Name** — Must match your government ID exactly.
+* **Date of Birth** — Identity verification and age-based rules.
+* **Email Address** — Boarding documents and itinerary changes arrive here.
+* **Mobile Phone Number** — With country code, so we can reach you abroad too.
+* **Home Address** — Primary residence.
+* **Nationality** — As shown on your travel documents.
+* **Passport Number and Expiration** — Needed for international itineraries; many countries require six months of validity past your return. Blank is fine for closed-loop domestic cruises, but confirm your itinerary's rules with the cruise line.
+* **Cabin Number** — If already assigned.
+* **Sailing Date** — From your confirmation.
+* **Emergency Contact Name / Relationship / Phone / Email** — Someone ashore who can act on your behalf. Day-or-night numbers work best.
+* **Dietary Restrictions or Allergies** — Shared with the dining team so they can accommodate you.
+* **Accessibility or Medical Notes** — Helps the crew stage equipment and assistance before you board.
+* **Travel Insurance Provider** — Speeds things up if medical care or trip interruption ever comes into play.
 
-## Tips
-* Double-check the information you enter to ensure it is accurate and up-to-date.
-* If you need to provide additional emergency contact information, please create a new field by selecting the "Emergency Contact Relationship Type Other" field and entering your description.
-* If you need to provide an alternate address, email, or phone number for the emergency contact person, select the "Emergency Contact Address", "Emergency Contact Email", or "Emergency Contact Phone" field and enter the alternate information.
+## Before publishing
+
+* This form collects sensitive personal data (passport numbers, health notes). Publish it only behind HTTPS, state in plain language who can access submissions and how long they're retained, and link your privacy policy next to the submit button.
+* Nothing in this form replaces official entry, visa, or customs documentation required by destination countries — say so explicitly near the top so travelers don't treat submission as travel authorization.
+* Health-related answers help the crew assist passengers but are not medical clearance. Direct passengers with significant medical conditions to your medical department's requirements and their own physician before sailing.
+* Set and display a submission deadline (commonly 7–30 days before departure) so there's time to chase missing details.
+* For passengers under 18, require a parent or guardian to complete the form and note their relationship to the child.

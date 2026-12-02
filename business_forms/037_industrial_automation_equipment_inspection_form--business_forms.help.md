@@ -1,55 +1,31 @@
-# industrial_automation_equipment_inspection_form - Help Guide
+# Industrial Automation Equipment Inspection Form
+
 ## Purpose
-This form is used to collect information about industrial automation equipment, including its condition, maintenance, and other relevant details.
+This form is for maintenance technicians, engineers, or safety officers who perform routine inspections of industrial automation equipment such as robotic cells, conveyors, PLCs, or packaging lines. It captures inspection identity, equipment condition, safety checks, calibration status, defects, and any corrective actions so equipment history can be tracked and unsafe conditions escalated.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-1. Select the relevant equipment ID number.
-2. Enter the equipment name and location.
-3. Enter the serial number of the equipment.
-4. Assess the condition of the equipment (New, Good, Fair, or Poor).
-5. Enter the maintenance date.
-6. Enter any additional notes about the equipment.
-7. Select the person assigned to inspect the equipment.
-8. Enter the date assigned to inspect the equipment.
-9. Enter the due date for inspection.
-10. Select the priority level of the inspection (High, Medium, or Low).
-11. Select the status of the inspection (Open, In Progress, or Closed).
-12. Indicate whether the form has been submitted.
-13. Select the person who submitted the form.
-14. Enter the date the form was submitted.
-15. Indicate whether the form has been completed.
-16. Select the person who completed the form.
-17. Enter the date the form was completed.
-18. Indicate whether the form has been revised.
-19. Select the person who revised the form.
-20. Enter the date the form was revised.
-21. Indicate whether the form has been issued.
-22. Select the person who issued the form.
+Record the inspection date and inspector name first, then identify the equipment by name, ID, location, and serial number. Assess overall condition honestly and test safety functions where you are trained and authorized to do so — mark "Not Tested" or "Not Applicable" rather than guessing. Describe defects specifically and note a clear corrective action with an owner if work is needed.
 
 ## Field-by-Field Explanation
 
-* **Form Header**: Enter a brief title or description of the form.
-* **Equipment ID**: Enter the unique identifier for the equipment being inspected.
-* **Equipment Name**: Enter the name of the equipment being inspected.
-* **Location**: Enter the location where the equipment is installed or used.
-* **Serial Number**: Enter the serial number of the equipment being inspected.
-* **Condition**: Assess the condition of the equipment as New, Good, Fair, or Poor.
-* **Maintenance Date**: Enter the date of the last maintenance performed on the equipment.
-* **Notes**: Enter any additional comments or observations about the equipment.
-* **Assigned To**: Select the person assigned to inspect the equipment.
-* **Assigned Date**: Enter the date the inspection was assigned to.
-* **Due Date**: Enter the date by which the inspection should be completed.
-* **Priority**: Select the priority level of the inspection (High, Medium, or Low).
-* **Status**: Select the status of the inspection (Open, In Progress, or Closed).
-* **Form Submitted**: Indicate whether the form has been submitted.
-* **Form Submitted By**: Select the person who submitted the form.
-* **Form Submitted Date**: Enter the date the form was submitted.
-* **Form Completed**: Indicate whether the form has been completed.
-* **Form Completed By**: Select the person who completed the form.
-* **Form Completed Date**: Enter the date the form was completed.
-* **Form Revised**: Indicate whether the form has been revised.
-* **Form Revised By**: Select the person who revised the form.
-* **Form Revised Date**: Enter the date the form was revised.
-* **Form Issued**: Indicate whether the form has been issued.
-* **Form Issued By**: Select the person who issued the form.
+- **Inspection Date**: Date the inspection was conducted.
+- **Inspector Name**: Person who performed the inspection.
+- **Equipment Name / Equipment ID / Location / Serial Number**: Identifiers so the record can be matched to the correct asset.
+- **Overall Condition**: From Good to Unsafe — Do Not Operate. Use "Unsafe" only when the equipment should be taken out of service.
+- **Safety Guards and Interlocks**: Whether guards, light curtains, and interlocks are present and functional.
+- **Emergency Stop Function**: Whether the e-stop was tested and functioned. Select "Not Tested" if you did not test it during this inspection.
+- **Calibration Status**: Whether sensors/controllers are within calibration, due soon, overdue, or not applicable.
+- **Next Maintenance Due Date**: Upcoming scheduled maintenance date if known.
+- **Defects or Observations**: Specific defects or observations; write "None" if no issues.
+- **Corrective Action Required**: What needs to be done, by whom, and by when; write "None" if no action is needed.
+- **Priority**: Urgency of the corrective action, from Low to Urgent.
+- **Inspector Signature**: Typed full name confirming the record is accurate.
+
+## Before publishing
+
+This inspection record is an operational tool and does not itself certify compliance with machinery-safety, electrical, or workplace-safety standards — qualified personnel and applicable regulations determine compliance. Ensure only trained, authorized staff conduct or sign inspections, and that "Unsafe — Do Not Operate" or "Fail" findings trigger your lockout/tagout and escalation procedure. Customize the checklist items (guards, e-stop, calibration) to match the equipment types at your site, and restrict access to completed records per your document-control policy. Review retention and privacy requirements before collecting inspector names at scale.
+
+## Tips
+
+- Be specific in defects: "Belt fraying on conveyor 3, east side, ~15 cm" is more useful than "belt worn."
+- Do not backdate inspections — record the actual date work was performed.

@@ -1,107 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: gala_model_application_form
+    title: Gala Model Application Form
     pages:
     - id: 1
-      name: basic_information
-      label: Model Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as you would like it to appear on event materials.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: photo_and_video
-      label: Photos and Video
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter the email address where we can send you event and casting updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: experience
-      label: Experience
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional. Provide a phone number in case we need to reach you quickly near the event.
       type: text
       options: []
       required: false
     - id: 4
-      name: availability
-      label: Availability
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Optional. Used to confirm you meet the minimum age for participating in the event.
+      type: date
       options: []
       required: false
     - id: 5
-      name: model_measures
-      label: Model Measures
-      hint: null
+      name: height
+      label: Height
+      hint: Optional. Enter your height, for example 5'8".
       type: text
       options: []
       required: false
     - id: 6
-      name: model_media
-      label: Model Media
-      hint: null
+      name: dress_size
+      label: Dress Size
+      hint: Optional. Enter your dress size if the event requires fitted garments.
       type: text
       options: []
       required: false
     - id: 7
-      name: model_info
-      label: Model Information
-      hint: null
+      name: portfolio_link
+      label: Portfolio or Photos Link
+      hint: Optional. Paste a link to your online portfolio or photo album.
       type: text
       options: []
       required: false
     - id: 8
-      name: submit
-      label: Submit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: experience
+      label: Modeling Experience
+      hint: Optional. Describe any runway, photo, or promotional experience you have.
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: confirm
-      label: Confirm
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: availability
+      label: Availability and Scheduling Constraints
+      hint: Optional. Note any dates you cannot attend, including rehearsals or fittings.
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Optional. Enter the name of someone the event team can reach on your behalf.
       type: text
       options: []
       required: false
     - id: 11
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Optional. Enter the phone number of your emergency contact.
       type: text
       options: []
       required: false
     - id: 12
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: confirmation
-      label: Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: submission_info
-      label: Submission Information
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Optional. Share anything else you would like the organizers to know.
       type: text
       options: []
       required: false

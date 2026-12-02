@@ -18,9 +18,9 @@ This form is designed to collect information about your physical fitness habits,
 * **Physical Activities** (`physical_activities`, select_multiple, optional): Select all applicable physical activities you participate in, such as `Walking`, `Running`, `Swimming`, `Cycling`, or `Other`.
 * **Health Status** (`health_status`, select_one, optional): Indicate your overall health status, such as `Excellent`, `Good`, `Fair`, or `Poor`.
 * **Medical Conditions** (`medical_conditions`, select_multiple, optional): Select all applicable medical conditions you have, such as `None`, `High Blood Pressure`, `Diabetes`, `Heart Disease`, or `Other`.
-* **Doctor Consulted** (`doctor_consulted`, select_one, optional): Confirm if you have consulted a doctor, whether it's `True` or `False`.
+* **Doctor Consulted** (`doctor_consulted`, select_one, optional): Confirm if you have consulted a doctor, whether it's Yes or No.
 * **Exercise Type** (`exercise_type`, select_multiple, optional): Select all applicable types of exercise you enjoy or practice, such as `Aerobics`, `Weightlifting`, `Stretching`, `Yoga`, or `Other`.
-* **Physical Fitness Survey** (`physical_fitness_survey`, select_one, optional): Confirm if you have taken this survey before, whether it's `True` or `False`.
+* **Physical Fitness Survey** (`physical_fitness_survey`, select_one, optional): Confirm if you have taken this survey before, whether it's Yes or No.
 * **Age** (`age`, number, optional): Provide your age.
 * **Height** (`height`, number, optional): Provide your height.
 * **Weight** (`weight`, number, optional): Provide your weight.
@@ -29,8 +29,8 @@ This form is designed to collect information about your physical fitness habits,
 * **Gender** (`gender`, select_one, optional): Choose your gender, such as `Male`, `Female`, or `Other`.
 * **Ethnicity** (`ethnicity`, select_multiple, optional): Select all applicable ethnicities you identify with, such as `White`, `Black or African American`, `Asian`, `Hispanic or Latino`, or `Other`.
 * **Marital Status** (`marital_status`, select_one, optional): Choose your marital status, such as `Married`, `Single`, `Divorced`, or `Separating`.
-* **Smoker** (`smoker`, select_one, optional): Confirm if you are a smoker, whether it's `True` or `False`.
-* **Health Insurance** (`health_insurance`, select_one, optional): Confirm if you have health insurance, whether it's `True` or `False`.
+* **Smoker** (`smoker`, select_one, optional): Confirm if you are a smoker, whether it's Yes or No.
+* **Health Insurance** (`health_insurance`, select_one, optional): Confirm if you have health insurance, whether it's Yes or No.
 * **Income** (`income`, number, optional): Provide your income.
 * **Education** (`education`, select_one, optional): Choose your education level, such as `High School`, `College`, `University`, or `Some College`.
-* **Survey Completed** (`survey_completed`, select_one, optional): Confirm if you have completed this survey before, whether it's `True` or `False`.
+* **Survey Completed** (`survey_completed`, select_one, optional): Confirm if you have completed this survey before, whether it's Yes or No.

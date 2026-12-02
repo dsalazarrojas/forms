@@ -1,83 +1,148 @@
 inputSchema:
   type: object
   properties:
-    title: website_launch_checklist_form
+    title: Website Launch Readiness Checklist
     pages:
     - id: 1
-      name: website_launch_checklist_form
-      label: Website Launch Checklist Form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: form_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Business Forms
-      - Other Forms
-      required: false
-    - id: 3
-      name: form_description
-      label: Description
-      hint: null
+      name: site_name
+      label: Site Name Or URL
+      hint: Identifies exactly which site is launching.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: project_owner
+      label: Project Owner
+      hint: Person accountable for the go/no-go decision.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: owner_email
+      label: Owner Email
+      hint: Where the completed checklist record is sent.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - Chatjimmy
-      - Another Tool
+      name: launch_date
+      label: Target Launch Date
+      hint: Planned go-live date.
+      type: date
+      options: []
       required: false
     - id: 5
-      name: form_ids
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: output_file
-      label: Output File
-      hint: null
-      type: select_multiple
-      options:
-      - 050 website launch checklist form--business forms
-      - Other File
-      required: false
-    - id: 7
-      name: description
-      label: Description (2)
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: title
-      label: Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: category
-      label: Category (2)
-      hint: null
+      name: site_type
+      label: Site Type
+      hint: Frames which readiness checks matter most.
       type: select_one
       options:
-      - Business Forms
-      - Other
+      - Marketing or brochure site
+      - E-commerce store
+      - Web application or portal
+      - Blog or content site
+      - Landing page
+      - Redesign of an existing site
+      required: false
+    - id: 6
+      name: content_review_status
+      label: Content Review
+      hint: All pages proofread and approved by the content owner.
+      type: select_one
+      options:
+      - Complete
+      - In progress
+      - Not started
+      - Not applicable
+      required: false
+    - id: 7
+      name: seo_basics_status
+      label: SEO Basics
+      hint: Page titles, meta descriptions, and redirects from old URLs configured.
+      type: select_one
+      options:
+      - Complete
+      - In progress
+      - Not started
+      - Not applicable
+      required: false
+    - id: 8
+      name: analytics_tracking_status
+      label: Analytics And Tracking
+      hint: Analytics and conversion events installed and verified on production.
+      type: select_one
+      options:
+      - Complete
+      - In progress
+      - Not started
+      - Not applicable
+      required: false
+    - id: 9
+      name: device_testing_status
+      label: Device And Browser Testing
+      hint: Checked on phones, tablets, and the major browsers your audience uses.
+      type: select_one
+      options:
+      - Complete
+      - In progress
+      - Not started
+      - Not applicable
       required: false
     - id: 10
-      name: description_2
-      label: Description (3)
-      hint: null
+      name: forms_links_status
+      label: Forms And Links Check
+      hint: Contact forms deliver to real inboxes and no broken links remain.
+      type: select_one
+      options:
+      - Complete
+      - In progress
+      - Not started
+      - Not applicable
+      required: false
+    - id: 11
+      name: accessibility_checks_status
+      label: Accessibility Checks
+      hint: Alt text, color contrast, and keyboard navigation reviewed.
+      type: select_one
+      options:
+      - Complete
+      - In progress
+      - Not started
+      - Not applicable
+      required: false
+    - id: 12
+      name: legal_pages_status
+      label: Legal Pages Current
+      hint: Privacy policy, terms, and cookie notices reflect how the site actually behaves.
+      type: select_one
+      options:
+      - Complete
+      - In progress
+      - Not started
+      - Not applicable
+      required: false
+    - id: 13
+      name: backup_rollback_status
+      label: Backup And Rollback Ready
+      hint: Pre-launch backup taken and rollback plan written down.
+      type: select_one
+      options:
+      - Complete
+      - In progress
+      - Not started
+      - Not applicable
+      required: false
+    - id: 14
+      name: known_issues
+      label: Known Issues Accepted
+      hint: Open items deliberately deferred to after launch, each with an owner.
       type: text
+      options: []
+      required: false
+    - id: 15
+      name: signoff_notes
+      label: Signoff Notes
+      hint: Decisions, conditions, or approvals from the launch review.
+      type: note
       options: []
       required: false

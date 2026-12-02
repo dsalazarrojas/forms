@@ -1,115 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: producer_profile_2
+    title: Producer Profile Form
     pages:
     - id: 1
       name: producer_name
-      label: producer name
-      hint: null
+      label: Producer Name
+      hint: Enter your full name as it should appear in the producer registry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: producer_title
-      label: producer title
-      hint: null
+      label: Producer Title
+      hint: Enter your job title, for example Film Producer, Event Producer, or Content Producer.
       type: text
       options: []
       required: true
     - id: 3
       name: producer_experience
-      label: producer experience
-      hint: null
+      label: Years of Experience
+      hint: Enter the number of years you have worked as a producer.
       type: number
       options: []
       required: true
     - id: 4
       name: producer_location
-      label: producer location
-      hint: null
+      label: Location
+      hint: Optional - enter your city, state, or country.
       type: text
       options: []
       required: false
     - id: 5
-      name: producer_contact
-      label: producer contact
-      hint: null
+      name: producer_email
+      label: Email
+      hint: Enter a valid email address where you can be reached.
       type: email
       options: []
       required: true
     - id: 6
       name: producer_phone
-      label: producer phone
-      hint: null
+      label: Phone
+      hint: Optional - enter a phone number where you can be reached.
       type: text
       options: []
       required: false
     - id: 7
-      name: producer_notes
-      label: producer notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: producer_profile
-      label: producer profile
-      hint: null
+      name: producer_specialties
+      label: Production Specialties
+      hint: Select all types of production you work on.
       type: select_multiple
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Film and Video
+      - Live Events
+      - Music and Audio
+      - Content and Podcasts
+      - Corporate
+      - Theatre
+      required: true
+    - id: 8
+      name: producer_interests
+      label: Areas of Interest
+      hint: Select all areas you are interested in working on.
+      type: select_multiple
+      options:
+      - Storytelling
+      - Technical Production
+      - Team Management
+      - Budgeting and Finance
+      - Marketing and Promotion
+      - New Formats
       required: true
     - id: 9
-      name: producer_interests
-      label: producer interests
-      hint: null
-      type: select_multiple
+      name: producer_goals
+      label: Main Goal This Year
+      hint: Select your primary professional goal for the coming year.
+      type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
+      - Expand into new formats
+      - Grow my client base
+      - Improve production quality
+      - Streamline my workflow
       required: true
     - id: 10
-      name: producer_goals
-      label: producer goals
-      hint: null
+      name: producer_value
+      label: What Do You Value Most in a Project?
+      hint: Select the thing that matters most to you when taking on a project.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
+      - Creative freedom
+      - Reliable timelines
+      - Fair budgets
+      - Strong collaboration
       required: true
     - id: 11
-      name: producer_value
-      label: producer value
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      required: true
-    - id: 12
-      name: producer_quality
-      label: producer quality
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      required: true
-    - id: 13
       name: producer_notes
-      label: producer notes
-      hint: null
+      label: Additional Notes
+      hint: Optional - add any other information you want the registry to include.
       type: note
       options: []
       required: false

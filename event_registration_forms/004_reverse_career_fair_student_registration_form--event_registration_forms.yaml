@@ -12,89 +12,109 @@
 inputSchema:
   type: object
   properties:
-    title: reverse_career_fair_student_registration_form
+    title: Reverse Career Fair Student Registration Form
     pages:
     - id: 1
       name: student_info
-      label: Student Info
-      hint: null
+      label: Full Name
+      hint: The name that should appear on your booth signage.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: student_details
-      label: Contact Info
-      hint: null
-      type: text
+      label: Email Address
+      hint: Where we send your booth assignment and fair-day schedule.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: student_skills
-      label: Skills
-      hint: List of your skills with 3 bullet points max
-      type: text
+      label: Your Top Skills
+      hint: Up to three skills you want recruiters to notice first.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 4
       name: education_background
-      label: Education Background
-      hint: null
+      label: School, Major & Graduation Year
+      hint: For example "State University, Marketing, Class of 2027."
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: career_interests
-      label: Career Interests
-      hint: null
-      type: text
-      options: []
+      label: Industries You Are Targeting
+      hint: Select all that apply so matching employers visit your booth.
+      type: select_multiple
+      options:
+      - Technology & Software
+      - Healthcare
+      - Business & Finance
+      - Engineering
+      - Education & Nonprofit
+      - Creative & Media
       required: false
     - id: 6
       name: career_objectives
-      label: Career Objectives
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: What You Are Looking For
+      hint: Your main goal for the fair.
+      type: select_one
+      options:
+      - Full-Time Roles
+      - Internships
+      - Part-Time Work
+      - Networking Only
+      - Advice & Mentorship
+      required: true
     - id: 7
       name: resume_uploader
-      label: Resume
-      hint: null
+      label: LinkedIn or Portfolio URL
+      hint: Paste one link recruiters can open during the fair.
       type: text
       options: []
       required: false
     - id: 8
       name: student_availability
-      label: Availability
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Presentation Slot Preference
+      hint: When you would like your booth to be active.
+      type: select_one
+      options:
+      - Morning Session (10 AM-12 PM)
+      - Afternoon Session (1-3 PM)
+      - Evening Showcase (5-7 PM)
+      - Any Slot
+      required: true
     - id: 9
       name: student_agreement
-      label: Student Agreement
-      hint: I have read and agree to the fair terms and conditions
-      type: text
-      options: []
-      required: false
+      label: I Agree to the Participant Terms
+      hint: Covers the code of conduct and photo/video consent linked on the fair page.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 10
       name: contact_info
-      label: Contact Info
-      hint: null
+      label: Phone Number
+      hint: For fair-day texts about your booth or schedule changes.
       type: text
       options: []
       required: false
     - id: 11
       name: student_notes
-      label: Notes
-      hint: Any additional notes for the career fair team
-      type: text
+      label: Questions or Accommodation Requests
+      hint: Accessibility needs, dietary needs for the networking lunch, or anything else.
+      type: note
       options: []
       required: false
     - id: 12
       name: student_interests
-      label: Additional Interests
-      hint: null
-      type: text
-      options: []
+      label: Would You Like a Free Resume Review?
+      hint: Career center staff offer 15-minute reviews the week before the fair.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Already Booked One
       required: false

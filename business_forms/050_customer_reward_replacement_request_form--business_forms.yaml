@@ -1,85 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: customer_reward_replacement_request_form
+    title: Customer Reward Replacement Request
     pages:
     - id: 1
-      name: customer_reward_details
-      label: Customer Reward Details
-      hint: null
+      name: reward_details
+      label: Reward Name or ID
+      hint: Enter the reward name, code, or description as it appears on your account or voucher
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_info
-      label: Customer Info
-      hint: null
+      name: customer_full_name
+      label: Full Name
+      hint: Enter your full name as it appears on the loyalty or customer account
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: reward_status
       label: Reward Status
-      hint: null
+      hint: Select what happened to the original reward
       type: select_one
       options:
       - Lost
       - Damaged
       - Stolen
-      required: false
+      - Never Received
+      required: true
     - id: 4
       name: reason_for_replacement
-      label: Reason For Replacement
-      hint: null
+      label: Reason for Replacement
+      hint: Briefly explain what happened and when, e.g., package arrived damaged on May 2
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: customer_signature
-      label: Customer Signature
-      hint: null
+      label: Customer Attestation
+      hint: Type your full name to confirm the information above is accurate
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: reward_image
-      label: Reward Image
-      hint: null
+      name: reward_image_reference
+      label: Photo or Proof Reference
+      hint: If damaged or never received, add a photo link or reference number; leave blank if not available
       type: text
       options: []
       required: false
     - id: 7
-      name: customer_signature_image
-      label: Customer Signature Image
-      hint: null
+      name: supporting_document_link
+      label: Supporting Document Link
+      hint: Optional link to receipt, shipping notice, or other proof if you have it
       type: text
       options: []
       required: false
     - id: 8
       name: customer_email
-      label: Customer Email
-      hint: null
+      label: Email Address
+      hint: Enter the email where you want the replacement confirmation sent
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
       name: customer_phone
-      label: Customer Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where we can reach you if we need more details
       type: text
       options: []
       required: false
     - id: 10
       name: customer_address
-      label: Customer Address
-      hint: null
+      label: Mailing Address for Replacement
+      hint: Enter the address where the replacement should be sent, if it is a physical item
       type: text
       options: []
       required: false
     - id: 11
-      name: business_info
-      label: Business Info
-      hint: null
+      name: loyalty_account_number
+      label: Loyalty Account Number
+      hint: Enter your loyalty or membership number if you have it; leave blank if unknown
       type: text
       options: []
       required: false

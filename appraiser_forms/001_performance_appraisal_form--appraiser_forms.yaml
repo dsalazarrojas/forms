@@ -4,64 +4,98 @@ inputSchema:
     title: Performance Appraisal Form
     pages:
     - id: 1
-      name: appraisal_form_first
-      label: Appraisal Form
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter the full name of the employee being appraised.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: employee
-      label: Employee
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter the employee's current job title.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: department
+      label: Department
+      hint: Enter the department or team the employee works in.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: appraiser_name
+      label: Appraiser Name
+      hint: Enter your name as the person completing the appraisal.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: performance_period
       label: Performance Period
-      hint: null
-      type: select_one
-      options:
-      - Q1 2022
-      - Q2 2022
-      - Q3 2022
-      required: false
-    - id: 4
-      name: appraisal_form_second
-      label: Appraisal Form
-      hint: null
+      hint: Enter the period covered by this appraisal, for example Q2 2026 or January-June 2026.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: employee_evaluation
-      label: Employee Evaluation
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
       name: areas_of_evaluation
-      label: Areas Of Evaluation
-      hint: null
+      label: Areas of Evaluation
+      hint: Select every area this appraisal covers.
       type: select_multiple
       options:
       - Communication
       - Problem Solving
       - Leadership
-      required: false
+      - Teamwork
+      - Reliability
+      - Quality of Work
+      - Attendance
+      - Goal Achievement
+      required: true
     - id: 7
-      name: comments
-      label: Comments
-      hint: null
+      name: overall_rating
+      label: Overall Rating
+      hint: Select the overall performance rating for this period.
+      type: select_one
+      options:
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
+      required: true
+    - id: 8
+      name: strengths
+      label: Key Strengths
+      hint: Describe the employee's main strengths during this period, with a concrete example where possible.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: Describe specific, actionable ways the employee can grow in the next period.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: goals_next_period
+      label: Goals for Next Period
+      hint: List one to three measurable goals for the next performance period.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other context that helps the employee understand the review.
+      type: text
+      options: []
+      required: false
+    - id: 12
       name: appraiser_signature
       label: Appraiser Signature
-      hint: null
+      hint: Type your full name to confirm you completed this appraisal.
       type: text
       options: []
-      required: false
+      required: true

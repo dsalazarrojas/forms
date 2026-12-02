@@ -1,112 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: uniform_style_guide_submission
+    title: Uniform Style Guide Submission
     pages:
     - id: 1
       name: uniform_purpose
       label: Uniform Purpose
-      hint: null
+      hint: One sentence on what this uniform is for (e.g., front-of-house, warehouse, school).
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: style
-      label: Style
-      hint: null
+      label: Uniform Style
+      hint: Select the overall style direction for the uniform.
       type: select_one
       options:
-      - Style 1
-      - Style 2
-      - Style 3
-      required: false
+      - Classic and Formal
+      - Modern and Minimal
+      - Casual and Sporty
+      - High-Visibility and Safety
+      - Heritage and Traditional
+      required: true
     - id: 3
       name: colors
-      label: Colors
-      hint: null
+      label: Primary Colors
+      hint: Select all primary colors in the proposed palette.
       type: select_multiple
       options:
-      - Color 1
-      - Color 2
-      - Color 3
-      required: false
+      - Navy
+      - Black
+      - White
+      - Grey
+      - Royal Blue
+      - Red
+      - Green
+      - Khaki
+      required: true
     - id: 4
       name: branding
-      label: Branding
-      hint: null
+      label: Branding Details
+      hint: Describe logo placement, embroidery vs. print, and any brand guidelines to follow.
       type: text
       options: []
       required: false
     - id: 5
       name: team_size
       label: Team Size
-      hint: null
+      hint: Approximate number of people who will wear this uniform.
       type: number
       options: []
       required: false
     - id: 6
       name: school_name
-      label: School Name
-      hint: null
+      label: School or Organization Name
+      hint: Leave blank if this is a corporate uniform with no school affiliation.
       type: text
       options: []
       required: false
     - id: 7
       name: company_name
       label: Company Name
-      hint: null
+      hint: Legal or trading name that should appear in the guide.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: department_name
       label: Department Name
-      hint: null
+      hint: Department or team this submission covers (e.g., Operations, Hospitality).
       type: text
       options: []
       required: false
     - id: 9
       name: sizing_guidelines
       label: Sizing Guidelines
-      hint: null
+      hint: Note the size range offered and any fit guidance (e.g., XS–3XL, unisex, tall options).
       type: text
       options: []
       required: false
     - id: 10
       name: uniform_image
-      label: Uniform Image
-      hint: null
+      label: Uniform Reference Image Link
+      hint: Paste a shareable link to the reference image or mockup (Drive, Dropbox, etc.).
       type: text
       options: []
       required: false
     - id: 11
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Any fabric, care, seasonal, or supplier notes reviewers should know.
+      type: text
       options: []
       required: false
     - id: 12
       name: email
-      label: Email
-      hint: null
+      label: Contact Email
+      hint: Email where reviewers can send feedback or approval.
       type: email
       options: []
-      required: false
+      required: true
     - id: 13
       name: phone
-      label: Phone
-      hint: null
+      label: Contact Phone
+      hint: Phone number for quick clarification, with area code.
       type: text
       options: []
       required: false
     - id: 14
       name: assigned_to
-      label: Assigned To
-      hint: null
+      label: Assigned Reviewer
+      hint: Who should review this submission?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Brand and Marketing
+      - Operations Manager
+      - HR and Uniforms Coordinator
+      - External Supplier
       required: false

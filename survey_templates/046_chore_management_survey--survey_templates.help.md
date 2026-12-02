@@ -74,3 +74,10 @@ This form is designed to collect information about the household management syst
 * **What Works Well (33)**: Describe what works well in your household's chore management.
 * **Suggestions (34)**: Provide any suggestions for improving chore management.
 * **Additional Comments (35)**: Provide any additional comments about your household's experience.
+
+## Before Publishing
+- The form's name field is optional; if you want to run the survey anonymously, tell respondents they can leave "Your Name" blank. If you do collect names, treat them as personal data and only keep them if you have a reason (such as follow-up interviews) and say how long you'll keep them.
+- Review the child-related questions (Children and Chores section) — if your audience includes parents answering about minors, no data about the minors themselves is collected, but avoid publishing results in a way that identifies a specific household.
+- The "None" options on the chore-frequency checkboxes are intentionally present so respondents with no chores in a category aren't forced to guess; do not remove them or the answers will be misleading.
+- This is a general household survey, not a professional family-mediation or mental-health assessment tool. Do not describe the results as clinical, diagnostic, or therapeutic findings, and don't use "stress" questions to draw conclusions about individual wellbeing without a qualified reviewer.
+- For respondents outside a single country, confirm you meet local data-protection expectations (e.g., GDPR if you collect names from EU residents) before collecting the optional name field.

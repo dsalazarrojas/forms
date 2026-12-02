@@ -1,23 +1,33 @@
-# disaster_response_team_media_consent_form - Help Guide
-## Purpose
-The disaster response team media consent form is used to collect consent for the use of media during disaster response efforts. This form ensures that media content is collected in compliance with applicable laws and regulations.
-## How To Complete This Form
-To complete this form, follow these steps:
-1. Review the media consent options and select the applicable choices for each media type (photo, video, audio).
-2. Choose the status of the consent (granted, pending, denied).
-3. Add any additional comments or information as needed.
-4. Enter your contact name and contact email.
-5. Enter your contact phone number (optional).
-## Field-by-Field Explanation
-* **Media Consent** (`media_consent`, select_multiple, required): Select which media types you consent to the use of during this disaster response effort. Choose from the options: Option 1, Option 2, and Option 3.
-* **Media Type** (`media_type`, select_one, required): Choose the type of media that you are consenting to. Options: photo, video, and audio.
-* **Consent Status** (`consent_status`, select_one, required): Indicate the status of your consent. Options: granted, pending, and denied.
-* **Additional Comments** (`additional_comments`, text, optional): Provide any additional comments or information relevant to the media consent.
-* **Contact Name** (`contact_name`, text, optional): Enter your name as the contact person.
-* **Contact Email** (`contact_email`, email, optional): Enter your email address as the contact person.
-* **Contact Phone** (`contact_phone`, text, optional): Enter your phone number as the contact person (optional).
+# Disaster Response Team Media Consent Form — Help Guide
 
-## Tips
-* Ensure that you select the correct media type and consent status for each media type.
-* Enter accurate contact information to facilitate communication.
-* Review the form carefully before submission to avoid errors or omissions.
+## Purpose
+
+This form lets people affected by a disaster — residents, volunteers, staff, and property owners — decide whether the disaster response team may photograph, film, or audio-record them or their property, and how those materials may be used. It records who is giving consent, which media formats and uses are approved, and any restrictions the person wants to set. Response teams use the completed forms to build their photo and video library while honoring each person's choice, including the choice to decline.
+
+## How To Complete This Form
+
+1. Enter the full name of the person giving consent and today's date.
+2. Select Your Decision: grant full permission, grant permission with restrictions, or decline.
+3. If granting, choose the media types covered and tick every permitted use you approve.
+4. Describe any restrictions, such as "do not show my face" or "no social media."
+5. Confirm you are authorized to give this consent, then add an email or phone number if you would like a copy or may want to withdraw permission later.
+
+## Field-by-Field Explanation
+
+* **Full Name of Person Giving Consent** (`contact_name`, text, required): The adult signing this consent. If you are authorizing media of another person or of property you own, enter your own name.
+* **Date of Consent** (`consent_date`, date, required): Today's date. Permission starts on this date and continues until withdrawn in writing.
+* **Your Decision** (`consent_status`, select_one, required): Grant full permission, grant permission with the restrictions you note, or decline. Declining does not affect any assistance you receive.
+* **Types of Media Covered** (`media_type`, select_one, optional): Whether the permission covers photographs, video, audio, or all media types. Skip if you declined.
+* **Permitted Uses of the Material** (`media_consent`, select_multiple, optional): Every use you approve — internal documentation, responder training, the team's website and social media, fundraising campaigns, news distribution, or community presentations. Skip if you declined.
+* **Restrictions or Special Instructions** (`additional_comments`, text, optional): Limits such as "do not use my name," "blur my children's faces," or "no social media posting."
+* **Authorization Confirmation** (`signature_confirmation`, select_one, required): Confirms you are the adult pictured or affected, or that you hold legal authority such as parent, guardian, or property owner.
+* **Contact Email** (`contact_email`, email, optional): Used for questions about this consent, sending you a copy, or processing a later withdrawal.
+* **Contact Phone** (`contact_phone`, text, optional): Optional daytime number for follow-up.
+
+## Before Publishing
+
+- A minor cannot legally consent through this form. When children appear in media, a parent or guardian must complete it, and many organizations use a separate child-specific release — confirm your policy before launch.
+- Place this form where people can complete it before media is captured, and train responders never to photograph someone who has declined. In disaster settings people may be in distress; consent given under pressure is not meaningful consent.
+- Publish your withdrawal process alongside the form (who to contact, in writing, to revoke permission) and state how long completed forms and media are retained.
+- Have your organization's counsel review the wording: consent and release requirements differ by jurisdiction, and this form alone does not make your media program legally compliant.
+- Do not promise anonymity the material cannot deliver — a recognizable face in a fundraising photo is identifiable even if the name is removed.

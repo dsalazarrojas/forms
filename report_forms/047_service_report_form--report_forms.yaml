@@ -1,186 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: service_report_form
+    title: Air Conditioning Service Report
     pages:
     - id: 1
-      name: service_report_form_page
-      label: Service Report Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: customer
-      label: customer
-      hint: null
+      label: Customer Name
+      hint: Enter the name of the customer or company the equipment belongs to.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: customer_email
-      label: Email
-      hint: null
+      label: Customer Email
+      hint: Enter the customer's email address if they should receive a copy of the service report.
       type: email
       options: []
       required: false
-    - id: 4
+    - id: 3
       name: customer_phone
-      label: Phone
-      hint: null
+      label: Customer Phone
+      hint: Enter the customer's phone number in case you need to reach them about the service.
       type: text
       options: []
       required: false
-    - id: 5
+    - id: 4
       name: air_conditioning_system_id
-      label: air conditioning system
-      hint: null
+      label: Air Conditioning System ID
+      hint: Enter the ID number of the air conditioning system that was serviced.
       type: number
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: last_service_date
       label: Last Service Date
-      hint: null
+      hint: Enter the date the system was last serviced before this visit.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: next_service_schedule
+      label: Next Service Schedule
+      hint: Enter the date the system should be serviced next.
       type: date
       options: []
       required: false
     - id: 7
-      name: next_service_schedule
-      label: Next Service Schedule
-      hint: null
-      type: date
+      name: next_service_notes
+      label: Next Service Notes
+      hint: Add any reminders or tasks to carry into the next scheduled service.
+      type: note
       options: []
       required: false
     - id: 8
-      name: next_service_notes
-      label: Next Service Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
       name: technician_name
-      label: Technician
-      hint: null
+      label: Technician Name
+      hint: Enter the name of the technician who performed the service.
       type: text
+      options: []
+      required: true
+    - id: 9
+      name: technician_notes
+      label: Technician Notes
+      hint: Describe the work performed, findings, and any parts used or replaced.
+      type: note
       options: []
       required: false
     - id: 10
-      name: technician_notes
-      label: Technician Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
       name: equipment_status
       label: Equipment Status
-      hint: null
+      hint: Select whether the air conditioning system is active and in service or inactive.
       type: select_one
       options:
       - Active
       - Inactive
-      required: false
-    - id: 12
-      name: equipment_status
-      label: equipment status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
+      required: true
+    - id: 11
       name: equipment_condition
       label: Equipment Condition
-      hint: null
-      type: select_multiple
+      hint: Select the condition of the system after this service.
+      type: select_one
       options:
       - New
       - Refurbished
       - Used
       - Obsolete
       required: false
-    - id: 14
+    - id: 12
       name: comments
       label: Comments
-      hint: null
+      hint: Add any additional observations or context not covered above.
       type: note
       options: []
       required: false
-    - id: 15
+    - id: 13
       name: submitted_by
       label: Submitted By
-      hint: null
+      hint: Enter the name of the person submitting this report.
       type: text
       options: []
-      required: false
-    - id: 16
+      required: true
+    - id: 14
       name: submitted_date
       label: Submitted Date
-      hint: null
+      hint: Enter the date this report was submitted.
       type: date
       options: []
-      required: false
-    - id: 17
+      required: true
+    - id: 15
       name: submitted_time
       label: Submitted Time
-      hint: null
+      hint: Enter the time this report was submitted.
       type: time
-      options: []
-      required: false
-    - id: 18
-      name: submitted_user
-      label: Submitted User
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: submitted_user_email
-      label: Submitted User Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: submitted_user_phone
-      label: Submitted User Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitted_user_name
-      label: Submitted User Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submitted_user_department
-      label: Submitted User Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitted_user_title
-      label: Submitted User Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitted_user_jobtitle
-      label: Submitted User Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitted_user_notes
-      label: Submitted User Notes
-      hint: null
-      type: note
       options: []
       required: false

@@ -1,66 +1,41 @@
-# Game Contact Form - Help Guide
+# Game Feedback and Contact Form - Help Guide
+
 ## Purpose
-The Game Contact Form is a tool for users to provide feedback, suggestions, and other information about games. We want to collect data from users about their gaming preferences and interests.
+
+This form collects player feedback on a specific game so developers and publishers can understand what players like, what frustrates them, and whether they would recommend the game to others. It is used by game studios, community managers, and support teams to gather structured feedback and to let players request a follow-up. It collects the game's name, genre and platform, a rating, likes and improvement suggestions, recommendation intent, and — with the player's permission — contact details for a reply.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the game you are interested in by choosing one of the options in the "Game Title" field.
-2. Provide a brief description of the game in the "Game Description" field.
-3. Rate the game in the "Game Rating" field.
-4. Select the genre of the game in the "Game Genre" field.
-5. Enter the release date of the game in the "Release Date" field.
-6. Enter the play time of the game in the "Play Time" field.
-7. Choose the platform on which the game is available in the "Platform" field.
-8. Select the tags that best describe the game in the "Tags" field.
-9. If you'd like to be contacted by our team, choose "True" in the "Would you like to be contacted" field.
-10. Enter your email address in the "Email" field (optional).
-11. Enter your phone number in the "Phone" field (optional).
-12. Finally, click the "Submit" button to send your feedback.
+1. **Identify the game**: Enter the exact title of the game you are giving feedback on, then select its genre and the platform you played it on.
+2. **Give a rating**: Rate the game from 1 to 10, where 1 is terrible and 10 is excellent. Be honest — a fair rating is the most useful one.
+3. **Describe what you liked and what could improve**: These fields are optional but they are where the real value is. Concrete examples (a specific level, a bug, a mechanic) are far more useful than general praise or criticism.
+4. **Decide about follow-up**: Answer whether you would recommend the game and whether our team may contact you. Only choose "Yes" on the contact question if you actually want a reply.
 
 ## Field-by-Field Explanation
 
-* **User Input** (`id: 1`): A text field for you to provide any additional comments or feedback about the game.
-* **Which Game Are You Interested In** (`id: 2`): Select the game you are interested in from the list of available options.
-* **Comments** (`id: 3`): A text field for you to provide any additional comments about the game.
-* **How would you rate this game** (`id: 4`): Rate the game on a scale of 1-5.
-* **Would you like to be contacted** (`id: 5`): If you'd like to be contacted by our team, choose "True".
-* **Email** (`id: 6`): Enter your email address (optional).
-* **Phone** (`id: 7`): Enter your phone number (optional).
-* **Game Title** (`id: 9`): Select the title of the game from the list of available options.
-* **Game Description** (`id: 10`): Enter a brief description of the game.
-* **Game Rating** (`id: 11`): Rate the game on a scale of 1-5.
-* **Game Genre** (`id: 12`): Select the genre of the game from the list of available options.
-* **Release Date** (`id: 13`): Enter the release date of the game.
-* **Play Time** (`id: 14`): Enter the play time of the game.
-* **Platform** (`id: 15`): Select the platform on which the game is available.
-* **Tags** (`id: 16`): Select the tags that best describe the game.
-* **Tags2** (`id: 17`): Another field for selecting tags (optional).
-* **Tags3** (`id: 18`): Yet another field for selecting tags (optional).
-* **Tags4** (`id: 19`): Another field for selecting tags (optional).
-* **Tags5** (`id: 20`): Another field for selecting tags (optional).
-* **Tags6** (`id: 21`): Another field for selecting tags (optional).
-* **Tags7** (`id: 22`): Another field for selecting tags (optional).
-* **Tags8** (`id: 23`): Another field for selecting tags (optional).
-* **Tags9** (`id: 24`): Another field for selecting tags (optional).
-* **Tags10** (`id: 25`): Another field for selecting tags (optional).
-* **Game Title2** (`id: 26`): Select the title of the second game from the list of available options.
-* **Game Description2** (`id: 27`): Enter a brief description of the second game.
-* **Game Rating2** (`id: 28`): Rate the second game on a scale of 1-5.
-* **Game Genre2** (`id: 29`): Select the genre of the second game from the list of available options.
-* **Release Date2** (`id: 30`): Enter the release date of the second game.
-* **Play Time2** (`id: 31`): Enter the play time of the second game.
-* **Platform2** (`id: 32`): Select the platform on which the second game is available.
-* **Tags3 2** (`id: 33`): Select the tags that best describe the second game.
-* **Tags4 2** (`id: 34`): Another field for selecting tags (optional).
-* **Tags5** (`id: 35`): Another field for selecting tags (optional).
-* **Tags6** (`id: 36`): Another field for selecting tags (optional).
-* **Tags7** (`id: 37`): Another field for selecting tags (optional).
-* **Tags8** (`id: 38`): Another field for selecting tags (optional).
-* **Tags9** (`id: 39`): Another field for selecting tags (optional).
-* **Tags10** (`id: 40`): Another field for selecting tags (optional).
+* **About This Form**: Introductory note. You do not need to enter anything here.
+* **Your Name**: Optional. Add your name if you want the team to know who is sending feedback.
+* **Email Address**: Optional. Add an email only if you want the team to reply to your feedback.
+* **Which Game Is This About?** (required): The name of the game you are giving feedback on.
+* **Game Genre** (required): The genre that best fits the game, from action to simulation.
+* **Platform** (required): Which platform you played the game on — PC, console, mobile, or other.
+* **Rating** (required): A number from 1 to 10, where 1 is terrible and 10 is excellent.
+* **What Did You Like?**: Optional. The strongest parts of the game — story, gameplay, graphics, sound, or anything else.
+* **What Could Be Improved?**: Optional. Anything that frustrated you or could be better.
+* **Would You Recommend This Game?** (required): Whether you would suggest the game to other players.
+* **May We Contact You?** (required): Whether our team may follow up with you about your feedback.
+* **Additional Comments** (optional): Anything else you want to share.
+
+## Before Publishing
+
+* **Make the follow-up opt-in**: The "May We Contact You" and contact fields must only be used when the player chooses "Yes." Do not pre-check the contact question or make an email required to submit feedback — feedback should be possible anonymously.
+* **Only promise a reply if you will send one**: If you offer contact, make sure someone actually reads and responds. Unanswered follow-up requests erode trust more than no offer at all.
+* **Keep collected data minimal**: The form can be completed with no personal information. If you do receive names or emails, decide who can access them, how long they are kept, and how they are deleted, and check your privacy obligations (for example, GDPR or CCPA) for handling player data.
+* **Use the feedback, then close the loop**: Publish a summary of changes made from player feedback, or reply to the players who agreed to be contacted. Players are far more likely to fill out future forms when they see the results.
+* **Remove placeholder options before launch**: Template options such as "Other" are fine, but make sure the genre and platform lists match the games you actually publish. A player should always be able to describe their real experience.
 
 ## Tips
-* Make sure to provide accurate information to help us better understand your gaming preferences.
-* If you have any further questions or need help, don't hesitate to contact us.
-* We appreciate your feedback and suggestions, and we'll do our best to make our platform better for you.
+
+* Be specific in the open-ended fields — a concrete example is actionable, a general comment is not.
+* You can submit your feedback anonymously by leaving the name and email fields blank.
+* If a rating feels too harsh or too generous, the comment fields are the place to explain why.

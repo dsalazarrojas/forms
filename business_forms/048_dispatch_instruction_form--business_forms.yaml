@@ -1,77 +1,131 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: prophets_dispatch_instruction_form
+    title: Dispatch Instruction Record
     pages:
     - id: 1
-      name: dispatch_instruction_form
-      label: dispatch_instruction_form
-      hint: null
+      name: issued_by
+      label: Issued By
+      hint: Name of the coordinator authorizing this dispatch.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: points_of_service
-      label: points_of_service
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: customer_info
-      label: customer_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: items_received
-      label: items_received
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: date_of_service
-      label: date_of_service
-      hint: null
+      name: dispatch_date
+      label: Dispatch Date
+      hint: Date the shipment leaves your dock.
       type: date
+      options: []
+      required: true
+    - id: 3
+      name: consignee_name
+      label: Consignee Name
+      hint: Person or business receiving the shipment.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: delivery_address
+      label: Delivery Address
+      hint: Full street address including suite, bay, or dock number.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: consignee_phone
+      label: Consignee Phone
+      hint: Number the driver can call on arrival if anything is unclear.
+      type: text
       options: []
       required: false
     - id: 6
-      name: customer_signature
-      label: customer_signature
-      hint: Please sign to acknowledge receipt of this document.
+      name: items_description
+      label: Items Being Shipped
+      hint: Describe the goods exactly as they should be verified at pickup.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: customer_name
-      label: customer_name
-      hint: null
-      type: text
+      name: total_pieces
+      label: Total Pieces
+      hint: Piece count to confirm at loading; leave blank for single-parcel courier runs.
+      type: number
       options: []
       required: false
     - id: 8
-      name: customer_address
-      label: customer_address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: carrier_method
+      label: Carrier Method
+      hint: How the shipment travels.
+      type: select_one
+      options:
+      - Company truck
+      - Third-party courier
+      - LTL freight carrier
+      - Customer pickup at dock
+      required: true
     - id: 9
-      name: business_id
-      label: business_id
-      hint: null
+      name: requested_delivery_date
+      label: Requested Delivery Date
+      hint: The date promised to the customer.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: delivery_time_window
+      label: Delivery Time Window
+      hint: When the destination can receive goods.
+      type: select_one
+      options:
+      - Morning (8am to 12pm)
+      - Afternoon (12pm to 4pm)
+      - Evening (4pm to 8pm)
+      - No preference
+      required: false
+    - id: 11
+      name: special_handling
+      label: Special Handling Requirements
+      hint: Select every requirement the crew and equipment must support.
+      type: select_multiple
+      options:
+      - Fragile
+      - Keep refrigerated
+      - Liftgate required
+      - Signature required
+      - Hazardous materials
+      required: false
+    - id: 12
+      name: site_access_notes
+      label: Site Access Notes
+      hint: Dock hours, check-in steps, or appointment requirements at the destination.
       type: text
       options: []
       required: false
-    - id: 10
-      name: date_dispatched
-      label: date_dispatched
-      hint: null
-      type: date
+    - id: 13
+      name: proof_of_delivery_required
+      label: Proof of Delivery Required
+      hint: Evidence that closes out this dispatch.
+      type: select_one
+      options:
+      - Signed delivery receipt
+      - Photo at drop-off
+      - Both receipt and photo
+      - None required
+      required: true
+    - id: 14
+      name: internal_reference
+      label: Internal Order Reference
+      hint: Sales order or PO number tying this dispatch to your system of record.
+      type: text
       options: []
       required: false

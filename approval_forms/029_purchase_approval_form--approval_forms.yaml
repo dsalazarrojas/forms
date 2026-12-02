@@ -4,44 +4,122 @@ inputSchema:
     title: Purchase Approval Form
     pages:
     - id: 1
-      name: purchase_approval_form_1
-      label: purchase_approval
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Use this form to request approval for a purchase before the money is
+        spent. It captures what you want to buy, how much it costs, why it is needed,
+        and who is requesting it, so the approver can make an informed decision.
+      type: note
       options: []
       required: false
     - id: 2
-      name: purchase_approval_form_2
-      label: purchase_amount
-      hint: null
-      type: number
+      name: requester_name
+      label: Requester name
+      hint: Enter the name of the person requesting the purchase.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: purchase_approval_form_3
-      label: purchase_reason
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: department
+      label: Department
+      hint: Select the department or team the request belongs to.
+      type: select_one
+      options:
+      - Operations
+      - Sales and Marketing
+      - Finance
+      - Human Resources
+      - Information Technology
+      - Other
+      required: true
     - id: 4
-      name: purchase_approval_form_4
-      label: purchase_requester
-      hint: null
+      name: item_description
+      label: Item description
+      hint: Describe what you want to purchase, such as the product name, model, or
+        specific service.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: purchase_approval_form_5
-      label: purchase_approver
-      hint: null
+      name: vendor
+      label: Vendor or supplier
+      hint: Optional. Enter the name of the vendor or supplier you plan to buy from.
       type: text
       options: []
       required: false
     - id: 6
-      name: purchase_approval_form_6
-      label: purchase_date
-      hint: null
+      name: quantity
+      label: Quantity
+      hint: Optional. Enter the number of units you are purchasing.
+      type: number
+      options: []
+      required: false
+    - id: 7
+      name: unit_price
+      label: Unit price
+      hint: Optional. Enter the price of a single unit, if applicable.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: total_amount
+      label: Total purchase amount
+      hint: Enter the total cost of the purchase, including taxes and shipping if
+        known.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: purchase_reason
+      label: Reason for purchase
+      hint: Explain why this purchase is needed and how it will be used.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: budget_source
+      label: Budget source
+      hint: Select which budget this purchase should be charged to, if known.
+      type: select_one
+      options:
+      - Operating budget
+      - Project budget
+      - Department budget
+      - Marketing budget
+      - Other
+      - Not sure
+      required: false
+    - id: 11
+      name: approver_name
+      label: Approver name
+      hint: Enter the name of the manager or approver who should review this request.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: approval_status
+      label: Approval status
+      hint: Leave as 'Pending' when submitting. The approver updates this field after
+        reviewing.
+      type: select_one
+      options:
+      - Pending
+      - Approved
+      - Rejected
+      - Returned for changes
+      required: false
+    - id: 13
+      name: requested_date
+      label: Request date
+      hint: Enter the date the purchase request is being submitted.
       type: date
+      options: []
+      required: true
+    - id: 14
+      name: notes
+      label: Additional notes
+      hint: Optional. Add any supporting details, such as quotes received or urgency
+        of the purchase.
+      type: text
       options: []
       required: false

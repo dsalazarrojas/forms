@@ -1,63 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: submit_a_forum_post
+    title: Forum Post Submission Form
     pages:
     - id: 1
       name: submit_a_forum_post
-      label: Forum Title
-      hint: null
+      label: Post Title
+      hint: A clear, specific headline — imagine what someone would search to find this thread.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: forum_post_tag
-      label: tags
-      hint: null
+      label: Topic Tags
+      hint: Pick every topic that fits so members browsing those boards will see your post.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - General Discussion
+      - Help & Support
+      - Showcase
+      - Feedback & Ideas
+      - Announcements
+      - Off-Topic
       required: false
     - id: 3
       name: attachment_description
       label: Attachment Description
-      hint: null
+      hint: If you attached files, describe what they are in one sentence.
       type: text
       options: []
       required: false
     - id: 4
       name: consent
-      label: consent
-      hint: null
+      label: Posting Consent
+      hint: Confirm you allow the forum to publish this post under your username.
       type: select_one
       options:
-      - User's consent
-      - No consent
-      - Declined
-      required: false
+      - I give consent
+      - I do not give consent
+      required: true
     - id: 5
       name: rule_consent
-      label: Rule Consennt
-      hint: null
+      label: Community Rules Confirmation
+      hint: Select "Yes" to confirm you have read the current community rules.
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 6
       name: forum_post_rule_consent
-      label: Rule Consent
-      hint: null
+      label: Content Guidelines Confirmation
+      hint: Select "Yes" to confirm your post has no spam, harassment, or material you do not have rights to share.
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 7
       name: submit_button
-      label: Submit
-      hint: null
+      label: Ready to Post
+      hint: Nothing to type here — once everything above looks right, press Submit to publish your post.
       type: text
       options: []
       required: false

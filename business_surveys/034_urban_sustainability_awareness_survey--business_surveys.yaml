@@ -1,116 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: urban_sustainability_awareness_survey
+    title: Urban Sustainability Awareness Survey
     pages:
     - id: 1
       name: user_details
-      label: User Details
-      hint: null
+      label: Your Name
+      hint: Optional. Include it only if you are comfortable being identified; anonymous responses count equally in the results.
       type: text
       options: []
       required: false
     - id: 2
       name: awareness
-      label: Awareness
-      hint: null
+      label: About This Survey
+      hint: This survey takes about five minutes and goes to your city's sustainability office to guide program decisions.
       type: note
       options: []
       required: false
     - id: 3
       name: behaviors
-      label: Behaviors
-      hint: null
+      label: Sustainable Habits You Practice
+      hint: Select every habit you genuinely practice today.
       type: select_multiple
       options:
-      - Very High
-      - Medium
-      - Low
+      - Recycling and composting
+      - Transit, cycling, or walking
+      - Reducing single-use plastics
+      - Conserving water or energy at home
+      - Buying secondhand or repairing
+      - Eating plant-forward meals
+      - None yet
       required: false
     - id: 4
       name: interest
-      label: Interest
-      hint: null
+      label: Interest in Local Sustainability Programs
+      hint: Your appetite for city programs like compost pickup, bike lanes, or energy rebates.
       type: select_one
       options:
-      - Strong
+      - Very interested
+      - Somewhat interested
       - Neutral
-      - Not Very
+      - Not very interested
       required: false
     - id: 5
       name: knowledge
-      label: Knowledge
-      hint: null
+      label: Self-Rated Knowledge (1-5)
+      hint: How informed you feel about local sustainability issues, from 1 (not at all) to 5 (very informed).
       type: number
       options: []
       required: false
     - id: 6
       name: score_1
-      label: Score 1
-      hint: null
+      label: Familiarity With the City Climate Plan (1-5)
+      hint: How well you know your city's climate action plan specifically — 1 means you have never heard of it.
       type: number
       options: []
       required: false
     - id: 7
       name: score_2
-      label: Score 2
-      hint: null
+      label: Household Waste Diversion (%)
+      hint: Estimate the percentage of household waste that gets recycled or composted rather than landfilled. A best guess is fine.
       type: number
       options: []
       required: false
     - id: 8
       name: score_3
-      label: Score 3
-      hint: null
+      label: Green Trips per Week
+      hint: Roughly how many weekly trips you make by transit, bike, or foot instead of driving alone.
       type: number
       options: []
       required: false
     - id: 9
       name: date
-      label: Date
-      hint: null
+      label: Completion Date
+      hint: The date you completed this survey, so results can be compared across outreach waves.
       type: date
       options: []
       required: false
     - id: 10
       name: time
-      label: Time
-      hint: null
+      label: Best Time to Contact You
+      hint: Only relevant if you request follow-up or accept a focus-group invitation — when are you usually reachable?
       type: time
       options: []
       required: false
     - id: 11
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Used solely for program updates or follow-up you requested. Skip it if you prefer to stay fully anonymous.
       type: email
       options: []
       required: false
     - id: 12
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: An optional alternative to email, including area code.
       type: text
       options: []
       required: false
     - id: 13
       name: note
-      label: Note
-      hint: null
+      label: Privacy Note
+      hint: Results are reported in aggregate only, and contact details stay with the sustainability office unless you ask otherwise.
       type: note
       options: []
       required: false
     - id: 14
       name: user_notes
-      label: User Notes
-      hint: null
+      label: Suggestions for the City
+      hint: One concrete program or change you would like to see, in your own words. Comments are read individually and quoted anonymously.
       type: text
       options: []
       required: false
     - id: 15
       name: city
-      label: City
-      hint: null
+      label: City You Live In
+      hint: Where you live most of the year among the participating cities.
       type: select_one
       options:
       - Toronto
@@ -120,48 +125,59 @@ inputSchema:
       required: false
     - id: 16
       name: organization
-      label: Organization
-      hint: null
+      label: Organization Type (If Any)
+      hint: If you answer partly on behalf of an organization, pick its type; otherwise choose Resident.
       type: select_one
       options:
-      - Cities
-      - NGOs
-      - Schools
-      - ESG Teams
+      - City government
+      - Nonprofit or NGO
+      - School or university
+      - Corporate ESG team
+      - Resident, not affiliated
       required: false
     - id: 17
-      name: assigned_to
-      label: Assigned To
-      hint: null
+      name: heard_from
+      label: How Did You Hear About This Survey?
+      hint: The channel that brought you here — this tells the outreach team which promotion worked.
       type: select_one
       options:
-      - chatjimmy
-      - chatjimmy2
+      - City newsletter
+      - Social media
+      - Community event
+      - Workplace or school
+      - Friend or neighbor
       required: false
     - id: 18
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: top_topic
+      label: Topic You Care About Most
+      hint: Pick the single topic highest on your personal list.
       type: select_one
       options:
-      - chatjimmy
-      - other
+      - Renewable energy
+      - Public transit
+      - Waste reduction
+      - Green spaces
+      - Climate adaptation
+      - Housing density
       required: false
     - id: 19
-      name: output_file
-      label: Output File
-      hint: null
+      name: event_attendance
+      label: Local Sustainability Events Attended
+      hint: Whether you have attended a city-run sustainability event, and roughly when.
       type: select_one
       options:
-      - 034 urban sustainability awareness survey--business surveys
-      - other
+      - Yes, in the past year
+      - Yes, more than a year ago
+      - No, never
+      - Not sure
       required: false
     - id: 20
-      name: assigned_category
-      label: Assigned Category
-      hint: null
+      name: focus_group_interest
+      label: Willing to Join a Follow-Up Focus Group?
+      hint: Focus groups are one-hour small-group discussions used to design programs. Choose "Maybe" if you want details first.
       type: select_one
       options:
-      - Business Surveys
-      - other
+      - 'Yes'
+      - Maybe, send details first
+      - 'No thanks'
       required: false

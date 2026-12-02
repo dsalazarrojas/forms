@@ -1,67 +1,41 @@
 # Range Time Registration Form - Help Guide
+
 ## Purpose
-The Range Time Registration Form is a tool designed for shooters to register themselves for a range or event. This form collects information about the shooter's identity, visit details, and other relevant data.
+
+This form registers a shooter for range time at a shooting range or event. The shooter uses it to book a slot in advance, and the range staff use it to prepare lanes, apply the right age-based rules, and plan supervision. It collects the shooter's name, contact and emergency contact details, visit date and time, duration, age group, shooting discipline, experience level, and an acknowledgment that they will follow range rules.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. **Shooting Time**: Enter the shoot time in the format HH:MM.
-2. **Shooter City**: Enter the city where you reside or the city where you will be shooting.
-3. **Shooter Name**: Enter your full name as it appears on your ID.
-4. **Shooter Phone**: Enter your phone number.
-5. **Shooter Alarm**: Enter your emergency contact information.
-6. **Shooter City (again)**: This field is for the city of the range you are visiting.
-7. **Shooter Visitor**:
-	* Select **Adult** if you are 18 or older.
-	* Select **Senior** if you are 65 or older.
-	* Select **Junior** if you are between 12-17 years old.
-	* Select **Youth** if you are 11 years old or younger.
-8. **Shooter Visitor Type**:
-	* Select one or more of the following options:
-		+ Adult
-		+ Senior
-		+ Junior
-		+ Youth
-9. **Shooter Target**:
-	* Select one of the following options:
-		+ Archery
-		+ Rifle
-		+ Shotgun
-		+ Pistol
-10. **Shoot Time**:
-	* Enter the shoot time in the format HH:MM.
-11. **Shoot Time Frame**:
-	* Enter a number between 0 and 1000 (e.g., 1).
-12. **Shooter Type**:
-	* Select one of the following options:
-		+ Private
-		+ Public
-13. **Shooter Group**:
-	* Enter the name of your group or team.
-14. **Shooter Visitor Group**:
-	* Enter the name of your group or team.
-15. **Shooter Range**:
-* Enter the name of the range you are visiting.
+1. Enter your **Shooter Name** exactly as it appears on your identification, and the **Visit Date** and **Check-In Time** you are booking.
+2. In **Shooting Duration (Hours)**, enter how many hours of range time you need.
+3. Provide a **Contact Phone** where the range can reach you, and your **Home City** if you wish.
+4. Select your **Age Group** (Adult 18+, Junior 12-17, or Youth 11 and under). Minors should be accompanied by a responsible adult unless your range allows otherwise.
+5. Choose your **Shooting Discipline** — Rifle, Pistol, Shotgun, or Archery.
+6. Select **Booking Type** (Private or Public) and, if you are part of a group, enter its name.
+7. In **Range Experience**, be honest about your level — the range uses this to decide how much instruction or supervision you need.
+8. Enter the name and phone of an **Emergency Contact**.
+9. Confirm in **I Agree to Follow Range Rules** that you understand and will follow the range's safety rules.
 
 ## Field-by-Field Explanation
 
-* **<label>** (`shootertime`, `time`, required/optional): Enter the shoot time in the format HH:MM.
-* **<label>** (`shootercity`, `text`, required/optional): Enter the city where you reside or the city where you will be shooting.
-* **<label>** (`shootername`, `text`, required/optional): Enter your full name as it appears on your ID.
-* **<label>** (`shootertel`, `text`, required/optional): Enter your phone number.
-* **<label>** (`shooteralarm`, `text`, required/optional): Enter your emergency contact information.
-* **<label>** (`shootercity (again)`, `text`, required/optional): Enter the city of the range you are visiting.
-* **<label>** (`shootervisitor`, `select_one`, required/optional): Select **Adult** if you are 18 or older, **Senior** if you are 65 or older, **Junior** if you are between 12-17 years old, or **Youth** if you are 11 years old or younger.
-* **<label>** (`shootervisitor_type`, `select_multiple`, required/optional): Select one or more of the following options: **Adult**, **Senior**, **Junior**, **Youth**.
-* **<label>** (`shootertarget`, `select_one`, required/optional): Select one of the following options: **Archery, Rifle, Shotgun, Pistol**.
-* **<label>** (`shootertime`, `time`, required/optional): Enter the shoot time in the format HH:MM.
-* **<label>** (`shootertimeframe`, `number`, required/optional): Enter a number between 0 and 1000 (e.g., 1).
-* **<label>** (`shootertype`, `select_one`, required/optional): Select one of the following options: **Private, Public**.
-* **<label>** (`shootergroup`, `text`, required/optional): Enter the name of your group or team.
-* **<label>** (`shootervisitorgroup`, `text`, required/optional): Enter the name of your group or team.
-* **<label>** (`shooterrange`, `text`, required/optional): Enter the name of the range you are visiting.
+* **Shooter Name**: Your full name as shown on your ID.
+* **Visit Date**: The date of your visit.
+* **Check-In Time**: The time you expect to arrive.
+* **Shooting Duration (Hours)**: How much range time you are booking.
+* **Contact Phone**: A number the range can reach you on.
+* **Home City** (optional): Where you live.
+* **Age Group**: Adult, Junior, or Youth — determines which rules apply.
+* **Shooting Discipline**: The activity you're registering for.
+* **Booking Type**: Individual (private) or organized (public) booking.
+* **Group or Team Name** (optional): The group you belong to, if any.
+* **Range Experience**: Your prior experience — None, Beginner, Intermediate, or Advanced.
+* **Emergency Contact Name / Phone**: Who to reach in an emergency.
+* **I Agree to Follow Range Rules**: Your confirmation that you'll follow the range's safety rules.
 
-## Tips
-* Make sure to enter accurate and complete information to ensure proper registration.
-* If you are unsure about any field, please contact the range administration for assistance.
+## Before Publishing
+
+- Check the age-group definitions and discipline list against your range's actual policies before publishing; adjust the options if your rules differ.
+- The form collects contact and emergency details, so publish it with your range's privacy notice and store the data only as long as your retention policy requires.
+- Decide how minors will be handled (for example, requiring an adult to register them) and enforce that in your workflow, not just in the help text.
+- Registration on this form does not replace on-site safety briefing — every shooter should still complete your range's safety orientation before use.
+- If your range operates under local or national firearms regulations, make sure this form's data handling complies with those rules; the form itself does not grant any authorization.

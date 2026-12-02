@@ -1,61 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_purchase_permission_form
+    title: Real Estate Purchase Permission Form
     pages:
     - id: 1
       name: buyer_info
-      label: Buyer Information
-      hint: null
+      label: Full Name of Buyer
+      hint: The person granting permission. Every buyer on the deal should be listed or submit their own form.
       type: text
       options: []
       required: true
     - id: 2
       name: contact_info
-      label: Contact Information
-      hint: null
+      label: Buyer Contact Details
+      hint: Your phone number and email for showings, offers, and time-sensitive questions.
       type: text
       options: []
       required: true
     - id: 3
-      name: purchase_date
-      label: Purchase Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: realtor_info
-      label: Real Estate Agent Information
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Full street address of the home or parcel this permission covers. Permission applies only to this property.
       type: text
       options: []
       required: true
+    - id: 4
+      name: purchase_date
+      label: Target Purchase Date
+      hint: Your hoped-for closing or offer timeframe, if you have one.
+      type: date
+      options: []
+      required: false
     - id: 5
-      name: agent_info
-      label: Agent Information
-      hint: null
+      name: realtor_info
+      label: Agent and Brokerage Name
+      hint: The professional you are authorizing and the brokerage they work under.
       type: text
       options: []
       required: true
     - id: 6
+      name: agent_info
+      label: Permission Being Granted
+      hint: How far your authorization extends for this property.
+      type: select_one
+      options:
+      - Represent me exclusively on this property
+      - Arrange showings only
+      - Prepare and submit offers subject to my approval
+      - Other (describe in the notes)
+      required: true
+    - id: 7
       name: agent_phone
       label: Real Estate Agent Phone
-      hint: null
+      hint: The agent's direct line, kept on file with this authorization.
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 8
       name: agent_email
       label: Real Estate Agent E-mail
-      hint: null
+      hint: The agent's email address, kept on file with this authorization.
       type: email
       options: []
       required: false
-    - id: 8
+    - id: 9
       name: buyer_signature
-      label: Buyer Signature
-      hint: null
-      type: note
+      label: Buyer Signature (Type Full Legal Name)
+      hint: Typing your full legal name records your authorization.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 10
+      name: signature_date
+      label: Date of Signature
+      hint: The date you signed. Permission runs until you revoke it in writing.
+      type: date
+      options: []
+      required: true

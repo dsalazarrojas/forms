@@ -1,31 +1,32 @@
-# office_cleaning_service_feedback_questionnaire - Help Guide
+# Office Cleaning Service Feedback Questionnaire - Help Guide
+
 ## Purpose
-This form is designed to collect feedback from clients about the quality of the office cleaning service provided.
+
+Office tenants and facility managers use this questionnaire to rate the cleaning service over a billing period — usually monthly. It records which areas were serviced, numeric 1–10 ratings for quality, communication, staff performance, and reliability, plus open-ended suggestions. The cleaning company reviews every response in its service review meeting with your account manager.
 
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1. Please fill in your information as a client.
-2. Rate the cleaning service using the scale provided.
-3. Provide any suggestions or comments in the space provided.
+1. Tell us who you are and which office or floor you are rating, then tick the areas the team actually cleaned this period.
+2. Score each category from 1 to 10 — be honest; low scores with a comment are far more useful to us than polite averages.
+3. Use Suggestions or Comments for specifics ("restroom bins overflowing on Fridays") so we can fix root causes, not symptoms.
 
 ## Field-by-Field Explanation
 
-* **Client Information (Page 1)** (`client_info`, `text`, required: false): Please enter your name and any other relevant information as a client.
-* **Cleaning Service (Page 2)** (`cleaning_service`, `select_multiple`, required: false): Rate the cleaning service as either Very Good, Good, Fair, or Poor.
-* **Service Quality (Page 3)** (`service_quality`, `number`, required: false): Rate the quality of the service using a scale from 1 to 10.
-* **Communication (Page 4)** (`communication`, `number`, required: false): Rate the communication with the cleaning staff using a scale from 1 to 10.
-* **Overall Satisfaction (Page 5)** (`overall_satisfaction`, `number`, required: false): Rate your overall satisfaction with the cleaning service using a scale from 1 to 10.
-* **Client Suggestions (Page 6)** (`client_suggestions`, `note`, required: false): Provide any suggestions or comments about the service.
-* **Staff Performance (Page 7)** (`staff_performance`, `number`, required: false): Rate the performance of the cleaning staff using a scale from 1 to 10.
-* **Staff Attendance (Page 8)** (`staff_attendance`, `number`, required: false): Rate the attendance of the cleaning staff using a scale from 1 to 10.
+* **Your Name and Company** (`client_info`, text, required): Who is providing this feedback, e.g. Jane Doe, Acme Ltd floor 3.
+* **Areas Cleaned This Period** (`cleaning_service`, select multiple, optional): Tick every area the cleaning team serviced during the period you are rating.
+* **Service Quality (1-10)** (`service_quality`, number, optional): 1 means unacceptable, 10 means spotless every visit.
+* **Communication (1-10)** (`communication`, number, optional): How well the team responds to requests, schedule changes, and questions.
+* **Overall Satisfaction (1-10)** (`overall_satisfaction`, number, required): Your bottom-line rating of the cleaning service this period.
+* **Suggestions or Comments** (`client_suggestions`, note): What should the team start, stop, or keep doing?
+* **Staff Performance (1-10)** (`staff_performance`, number, optional): Thoroughness and care shown by the cleaners during their visits.
+* **Staff Attendance and Reliability (1-10)** (`staff_attendance`, number, optional): Did the team arrive on the agreed days and times?
 
 ## Tips
 
-* Please be honest and provide as much detail as possible.
-* If you have any suggestions or comments, please use the "Client Suggestions" field.
-* If you want to rate the cleaning service, please use the "Cleaning Service" field.
-* If you want to rate the quality, communication, staff performance, and staff attendance, please use the corresponding fields.
+* Rate the whole period, not just the last week — one bad Friday should not erase three good weeks, but repeated patterns should show up.
+* Pair any score of 5 or below with a comment explaining what went wrong; that is what triggers a corrective action plan.
+* Mention specific days, rooms, or team members (positively too) — concrete details get acted on faster than general impressions.
 
-Note: All fields are optional, but providing detailed feedback will aid in improving the service.
+## Before publishing
+
+Decide and state whether responses are confidential or shared with the on-site team before you send this out — clients will calibrate their honesty accordingly, and cleaners should never be identified negatively without a fair review process. If feedback feeds into staff performance evaluations, follow your employment policies and local labor rules before attaching individual ratings to named workers. Set an expectation for response times (for example, account manager replies within two business days) and honor it, since collecting feedback without visible follow-up erodes trust quickly.

@@ -4,127 +4,91 @@ inputSchema:
     title: Virtual Learning Tools Preference Survey
     pages:
     - id: 1
-      name: form_title
-      label: Virtual Learning Tools Preference Survey
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: platform_usage
-      label: platform_usage
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: satisfaction_level
-      label: satisfaction_level
-      hint: How do you like the platform?
+      name: respondent_role
+      label: What best describes your role?
+      hint: Choose the option that best describes how you use virtual learning tools.
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      required: false
+      - Student
+      - Teacher / Instructor
+      - Administrator
+      - IT / Technical Support
+      - Parent or Guardian
+      required: true
+    - id: 2
+      name: platform_usage
+      label: How often do you use virtual learning platforms?
+      hint: Consider a typical week during the current term.
+      type: select_one
+      options:
+      - Daily
+      - Several times a week
+      - A few times a month
+      - Rarely
+      required: true
+    - id: 3
+      name: primary_platform
+      label: Which virtual learning platform do you use most often?
+      hint: For example, Google Classroom, Zoom, Microsoft Teams, Canvas, or Blackboard.
+      type: text
+      options: []
+      required: true
     - id: 4
+      name: satisfaction_level
+      label: Overall, how satisfied are you with that platform?
+      hint: Think about reliability, ease of use, and how well it supports your learning or teaching.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 5
       name: improvement_needs
-      label: improvement_needs
-      hint: What do you need to improve the platform?
+      label: Which improvements would make the platform work better for you?
+      hint: Choose all that apply.
       type: select_multiple
       options:
-      - Better UI/UX
+      - Better interface and navigation
       - More features
-      - More training
-      required: false
-    - id: 5
-      name: form_description
-      label: form_description
-      hint: null
-      type: note
-      options: []
-      required: false
+      - More training and support
+      - Faster performance
+      - Better mobile access
+      - Improved accessibility
+      required: true
     - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: favorite_features
+      label: Which features do you use most often?
+      hint: Choose all that apply.
+      type: select_multiple
+      options:
+      - Video calls
+      - Chat and messaging
+      - Assignments and grading
+      - Screen sharing
+      - Quizzes and polls
+      - File sharing
       required: false
     - id: 7
-      name: phone
-      label: phone
-      hint: null
+      name: additional_feedback
+      label: Is there anything else you would like to share about your experience?
+      hint: Optional. Share any comments, concerns, or suggestions you have.
       type: text
       options: []
       required: false
     - id: 8
-      name: form_category
-      label: form_category
-      hint: null
-      type: text
+      name: email
+      label: Email address
+      hint: Optional. Only if you would like to be contacted about your feedback.
+      type: email
       options: []
       required: false
     - id: 9
-      name: form_description
-      label: form_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: form_output_file
-      label: form_output_file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: form_assigned_tool
-      label: form_assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: form_ids
-      label: form_ids
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: form_category
-      label: form_category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: category
-      label: category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: output_file
-      label: output_file
-      hint: null
+      name: phone
+      label: Phone number
+      hint: Optional. Only if you prefer to be reached by phone.
       type: text
       options: []
       required: false

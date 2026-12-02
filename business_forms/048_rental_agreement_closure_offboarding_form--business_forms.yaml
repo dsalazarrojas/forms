@@ -1,86 +1,77 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: rental_agreement_closure_offboarding_form
+    title: Rental Agreement Closure and Offboarding Form
     pages:
     - id: 1
-      name: tenant_details
-      label: Tenant Details
-      hint: null
+      name: tenant_name
+      label: Tenant Full Name
+      hint: Enter your full legal name as it appears on the rental agreement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: property_address
       label: Property Address
-      hint: null
+      hint: Full address of the rental property being vacated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: move_in_date
-      label: Move In Date
-      hint: null
+      label: Move-In Date
+      hint: Original move-in date per your lease.
       type: date
       options: []
       required: false
     - id: 4
       name: move_out_date
-      label: Move Out Date
-      hint: null
+      label: Move-Out Date
+      hint: Actual or planned date you will return keys and vacate the property.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: move_reason
-      label: Move Reason
-      hint: null
+      label: Reason for Moving
+      hint: Briefly explain why the tenancy is ending (e.g., end of term, relocation).
       type: text
       options: []
       required: false
     - id: 6
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: forwarding_address
+      label: Forwarding Address
+      hint: Where to send the security deposit statement and any future correspondence.
       type: text
       options: []
       required: false
     - id: 7
       name: landlord_signature_date
       label: Landlord Signature Date
-      hint: null
+      hint: Date the landlord or manager signs to acknowledge the closure.
       type: date
       options: []
       required: false
     - id: 8
-      name: landlord_signature
-      label: Landlord Signature
-      hint: null
-      type: note
+      name: landlord_name
+      label: Landlord or Manager Name
+      hint: Printed name of the landlord or property manager acknowledging the closure.
+      type: text
       options: []
       required: false
     - id: 9
       name: tenant_signature_date
       label: Tenant Signature Date
-      hint: null
+      hint: Date you sign this form to confirm the information is accurate.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
-      name: tenant_signature
-      label: Tenant Signature
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: tenant_acknowledgment
+      label: Tenant Acknowledgment
+      hint: Confirm you have read and agree to the closure terms described on this page.
+      type: select_one
+      options:
+      - I Confirm the Information Above Is Accurate
+      - I Need to Revise Information Before Confirming
+      required: true

@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: skill_building_session_registration_form
+    title: Skill-Building Session Registration Form
     pages:
     - id: 1
       name: participant_info
-      label: Participant Info
-      hint: null
+      label: Contact Name
+      hint: Name of the person submitting this registration. Enter your own name if you will also attend.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Contact Email
+      hint: Your confirmation and session details will be sent to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Used only for urgent day-of updates, such as a room change or cancellation.
       type: text
       options: []
       required: false
     - id: 4
       name: participant_name
-      label: Participant Name
-      hint: null
+      label: Attendee Name
+      hint: Full name of the person who will attend the session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: session_topic
       label: Session Topic
-      hint: null
+      hint: Which skill-building session you are registering for, for example communication skills, time management, or supervisor fundamentals.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: workshop_details
-      label: Workshop Details
-      hint: null
+      label: Accessibility Needs or Questions
+      hint: Anything the facilitator should know, such as accessibility requirements, dietary restrictions for a catered session, or a question for the trainer.
       type: text
       options: []
       required: false
     - id: 7
       name: participant_info_1
-      label: Participant 1 Info
-      hint: null
+      label: Second Attendee Name
+      hint: Optional. Fill this in only if you are registering a second person at the same time.
       type: text
       options: []
       required: false
     - id: 8
       name: email_1
-      label: Email 1
-      hint: null
+      label: Second Attendee Email
+      hint: Their joining instructions will be sent to this address if provided.
       type: email
       options: []
       required: false

@@ -1,186 +1,166 @@
 inputSchema:
   type: object
   properties:
-    title: global_expansion_consulting_partner_contact_form
+    title: Global Expansion Consulting Partner Contact Form
     pages:
     - id: 1
       name: name
-      label: First name
-      hint: Enter your first name
+      label: First Name
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: Last name
-      hint: Enter your last name
+      label: Last Name
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Enter a business email address where we can reach you.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Enter a phone number, including the country code if calling from abroad.
       type: text
       options: []
       required: false
     - id: 5
       name: company
       label: Company
-      hint: Enter your company name
+      hint: Enter your company name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: company_website
-      label: Company website
-      hint: Enter your company website
+      label: Company Website
+      hint: Enter the URL of your company website.
       type: text
       options: []
       required: false
     - id: 7
       name: job_title
       label: Job Title
-      hint: Enter your job title
+      hint: Enter your job title.
       type: text
       options: []
       required: false
     - id: 8
       name: company_size
-      label: Company size
-      hint: Enter your company size
-      type: text
-      options: []
+      label: Company Size
+      hint: Select your company's approximate employee count.
+      type: select_one
+      options: [1-10 employees, 11-50 employees, 51-200 employees, 201-500 employees, 501 or more]
       required: false
     - id: 9
       name: company_type
-      label: Company type
-      hint: Enter your company type
-      type: text
-      options: []
+      label: Company Type
+      hint: Select the type of organization you represent.
+      type: select_one
+      options: [Startup, Small Business, Corporation, Non-profit, Government, Other]
       required: false
     - id: 10
       name: expansion_interest
-      label: What are you looking for?
-      hint: null
+      label: What Are You Looking For?
+      hint: Select the service you are interested in.
       type: select_one
-      options:
-      - International expansion
-      - Business consulting
-      - Market research
+      options: [International expansion, Business consulting, Market research]
       required: true
     - id: 11
       name: current_location
-      label: Current location
-      hint: null
+      label: Current Location
+      hint: Select the region where your company is currently based.
       type: select_one
-      options:
-      - USA
-      - Europe
-      - Asia
+      options: [North America, Europe, Asia, Africa, South America, Australia/Oceania]
       required: false
     - id: 12
       name: target_location
-      label: Target location
-      hint: null
+      label: Target Location
+      hint: Select all regions where you are interested in expanding.
       type: select_multiple
-      options:
-      - Americas
-      - Europe
-      - Africa
+      options: [Americas, Europe, Africa, Asia, Middle East, Oceania]
       required: true
     - id: 13
       name: expansion_planned
-      label: Are you planning to expand?
-      hint: null
+      label: Are You Planning to Expand?
+      hint: Select whether your company is planning to expand internationally.
       type: select_one
-      options:
-      - 'True'
-      - 'False'
+      options: ['Yes', 'No']
       required: true
     - id: 14
       name: expansion_reason
-      label: Why are you looking to expand?
-      hint: null
+      label: Why Are You Looking to Expand?
+      hint: Select all reasons driving your expansion.
       type: select_multiple
-      options:
-      - Increase market share
-      - Decrease production costs
-      - Increase profit margin
+      options: [Increase market share, Decrease production costs, Increase profit margin, Access new talent, Follow customers]
       required: false
     - id: 15
-      name: partner_since
-      label: How long have you been a partner?
-      hint: null
-      type: select_multiple
-      options:
-      - Less than 1 year
-      - 1-5 years
-      - More than 5 years
+      name: partnership_duration
+      label: How Long Has Your Company Been Operating?
+      hint: Select how long your company has been in business.
+      type: select_one
+      options: [Less than 1 year, 1-5 years, More than 5 years]
       required: false
     - id: 16
-      name: expansion_planned
-      label: When do you plan prophets expansion?
-      hint: null
-      type: date
-      options: []
+      name: expansion_committed
+      label: Is Your Expansion Plan Finalized?
+      hint: Select whether your expansion plan is finalized, still in progress, or not yet started.
+      type: select_one
+      options: ['Yes', finalized, In progress, Not yet started]
       required: false
     - id: 17
       name: expansion_location
-      label: Where do you plan to expand?
-      hint: null
+      label: Where Do You Plan to Expand?
+      hint: Select all regions you plan to enter first.
       type: select_multiple
-      options:
-      - USA
-      - Europe
-      - Asia
+      options: [North America, Europe, Asia, Africa, South America, Oceania]
       required: false
     - id: 18
       name: expansion_budget
-      label: What is your budget for expansion?
-      hint: null
+      label: What Is Your Budget for Expansion?
+      hint: Enter your approximate expansion budget in USD.
       type: number
       options: []
       required: false
     - id: 19
       name: expansion_employees
-      label: How many employees do you plan to hire in your new market?
-      hint: null
+      label: How Many Employees Do You Plan to Hire in Your New Market?
+      hint: Enter the number of employees you expect to hire.
       type: number
       options: []
       required: false
     - id: 20
       name: expansion_timeframe
-      label: When do you plan to start your expansion?
-      hint: null
+      label: When Do You Plan to Start Your Expansion?
+      hint: Enter the approximate start date for your expansion.
       type: date
       options: []
       required: false
     - id: 21
       name: expansion_details
-      label: Can you provide more details on your expansion plans?
-      hint: Please provide more details on your expansion plans
+      label: Tell Us More About Your Expansion Plans
+      hint: Describe your expansion goals, target markets, and any questions you have.
       type: text
       options: []
       required: false
     - id: 22
       name: partner_info
-      label: Can you provide information about your partner?
-      hint: Please provide more information about your partner
+      label: Partnership Details
+      hint: Describe the partnership or engagement you are interested in with our consulting team.
       type: text
       options: []
       required: false
     - id: 23
       name: company_details
-      label: Can you provide more details about your company?
-      hint: Please provide more details about your company
+      label: Tell Us More About Your Company
+      hint: Provide an overview of your company, products, and current markets.
       type: text
       options: []
       required: false

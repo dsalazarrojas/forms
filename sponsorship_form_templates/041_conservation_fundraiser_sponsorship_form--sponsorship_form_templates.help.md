@@ -1,6 +1,6 @@
 # Conservation Fundraiser Sponsorship Form - Help Guide
 ## Purpose
-The Conservation Fundraiser Sponsorship Form is a crucial document that helps us understand your contribution to our conservation efforts. By completing this form, you will be able to provide us with the necessary information to acknowledge and recognize your support.
+The Conservation Fundraiser Sponsorship Form is used by conservation organizations and nonprofits to record sponsorship commitments for an event or program. Sponsors provide their contact details, choose a sponsorship level and payment method, and tell the organization how they would like to be recognized. The form also captures details for in-kind donations, matching gifts, and tax receipts so the organization can acknowledge and process each contribution accurately.
 
 ## How To Complete This Form
 1. Please fill out the form accurately and completely.
@@ -49,3 +49,9 @@ The Conservation Fundraiser Sponsorship Form is a crucial document that helps us
 * If you are making an in-kind donation, consider providing a detailed description of the goods or services being donated.
 * If you are making a matching gift, indicate so and provide the necessary information. 
 * Ensure that you have the necessary permissions and authorizations to proceed with your donation.
+
+## Before Publishing
+* Confirm the sponsorship levels and dollar amounts on this form match your current campaign pricing, and update the tiers whenever your rate card changes.
+* Check that the payment methods you list (credit card, check, bank transfer, stock, in-kind) match what your organization can actually accept, and coordinate with your finance or development team before going live.
+* If you offer tax receipts, have your accountant or legal advisor review the tax-related wording and the Tax ID Number request — this form does not provide tax or legal advice, and receipt rules vary by jurisdiction.
+* Decide who will monitor submitted sponsorships and honor each sponsor's recognition preferences, especially for press releases and social media mentions.

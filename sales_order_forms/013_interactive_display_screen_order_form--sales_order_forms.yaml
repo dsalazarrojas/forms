@@ -1,10 +1,5 @@
 # AI-Generated Form
 # Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
 # Released under CC BY 4.0. You are free to use, modify, and even sell
 # forms derived from it - just give credit.
 # Contact: form@gic.mx
@@ -12,33 +7,51 @@
 inputSchema:
   type: object
   properties:
-    title: Interactive Display Screen Order Form
+    title: Interactive Display Screen Sales Order Form
     pages:
     - id: 1
       name: customer_information
-      label: What is the customer's name?
-      hint: null
+      label: Customer or business name
+      hint: The customer placing the order. Use the full business name when available.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_notes
-      label: What are the customer's notes?
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer email
+      hint: A work email where the sales team can send the quote, invoice, and order confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: order_details
-      label: What is the order date and time?
-      hint: null
+      name: screen_model
+      label: Which interactive display screen is being ordered?
+      hint: Choose the product family that matches the specification agreed with the customer.
+      type: select_one
+      options:
+      - Touchscreen Display
+      - Digital Signage Screen
+      - Smart Board
+      - Interactive Video Wall Panel
+      required: true
+    - id: 4
+      name: screen_quantity
+      label: Number of units in this order
+      hint: Quantity of the selected display screen being ordered. Enter a whole number.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: order_date
+      label: Order date
+      hint: The date the order was placed. Usually left as today for a new order.
       type: date
       options: []
       required: true
-    - id: 4
+    - id: 6
       name: order_status
-      label: What is the order status?
-      hint: null
+      label: Order status
+      hint: The current stage the order is in. Update this as the order moves from New to delivered.
       type: select_one
       options:
       - New
@@ -46,57 +59,41 @@ inputSchema:
       - Delivered
       - Cancelled
       required: true
-    - id: 5
+    - id: 7
       name: payment_method
-      label: What is the payment method?
-      hint: null
+      label: Payment method
+      hint: How the customer expects to pay for the order. Choose the method agreed in the sales process.
       type: select_one
       options:
       - Credit Card
       - PayPal
       - Bank Transfer
       required: true
-    - id: 6
-      name: customer_address
-      label: What is the customer's address?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: delivery_details
-      label: What is the delivery information?
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 8
-      name: payment_details
-      label: What is the payment information?
-      hint: null
+      name: delivery_address
+      label: Delivery address
+      hint: The street, city, and zip code where the screens should be delivered.
       type: text
       options: []
       required: false
     - id: 9
       name: customer_acceptance
-      label: Is the customer accepting the terms and conditions?
-      hint: null
+      label: Customer accepts the delivery and payment terms
+      hint: Only check this after the customer has read and agreed to the terms of the order.
       type: checkbox
-      options:
-      - Option A
-      - Option B
+      options: []
       required: true
     - id: 10
       name: delivery_notes
-      label: What are the delivery notes?
-      hint: null
+      label: Delivery notes
+      hint: Loading dock access, delivery windows, or any handling instructions for the screen shipment.
       type: text
       options: []
       required: false
     - id: 11
-      name: payment_confirmation
-      label: What is the payment confirmation?
-      hint: null
+      name: customer_notes
+      label: Customer notes or special requests
+      hint: Mounting preferences, installation expectations, or any extras that are not part of the standard product.
       type: text
       options: []
       required: false

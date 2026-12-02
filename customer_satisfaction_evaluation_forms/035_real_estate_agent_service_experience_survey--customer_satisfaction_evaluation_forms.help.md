@@ -1,68 +1,35 @@
-# real_estate_agent_service_experience_survey - Help Guide
+# Real Estate Agent Service Experience Survey
+
 ## Purpose
-This form is designed to collect feedback from customers on their experience with real estate agents. The feedback collected will help us evaluate the performance of the agents and identify areas for improvement.
+
+This survey collects feedback from clients about their experience working with a real estate agent. Real estate brokerages and agencies use it to evaluate agent performance, identify training opportunities, and recognize strong service. It asks about how the agent communicated, how responsive they were, and your overall satisfaction.
 
 ## How To Complete This Form
 
-1. Answer each question based on your actual experience with the real estate agent.
-2. Select one of the options provided for each question, or provide a response in the text field if the question requires a longer answer.
-3. Fill out all questions, even if it takes some time.
+1. Select the way you first got in touch with the agent in the **First Contact Type** field. Choose the closest match, or skip it if you do not remember.
+2. In **Communication Method**, select every way the agent communicated with you.
+3. Choose how quickly the agent responded in the **Response Time** field.
+4. Answer **Follow-up** with "Yes" if the agent contacted you again after your initial inquiry.
+5. If the agent did follow up, indicate how often they checked in using **Follow-up Frequency**.
+6. Rate the agent's **Availability**, **Professionalism**, and **Overall Experience** using the scales provided.
+7. Answer **Recommend to Others** to tell us whether you would refer this agent.
+8. Use **Comments** to add any other feedback, and leave your **Email** or **Phone** only if you are comfortable being contacted about your response.
 
-## Field-by-Field Explanation
+### Field-by-Field Explanation
 
-* **First Contact (1)** (`select_one`, required: false)
-	+ Answer: Was the agent's first communication with you in-person or over the phone? Answer "Yes" if the agent came to visit or called you.
-* **Communication (2)** (`text`, required: false)
-	+ Answer: How did the agent communicate with you? (e.g., email, phone, text, in-person)
-* **Follow-up (3)** (`select_one`, required: false)
-	+ Answer: Did the agent follow up with you after the first contact? Answer "Yes" if they did.
-* **Professionalism (4)** (`text`, required: false)
-	+ Answer: Was the agent's behavior professional during your interactions? (e.g., friendly, attentive, knowledgeable)
-* **Availability (5)** (`number`, required: false)
-	+ Answer: How available was the agent to address your needs? (Scale: 1-10)
-* **Response Time (6)** (`number`, required: false)
-	+ Answer: How quickly did the agent respond to your inquiries? (Scale: 1-10)
-* **Rating (7)** (`select_one`, required: false)
-	+ Answer: Overall, how would you rate your experience with the agent? (Good/Fair)
-* **Comments (8)** (`note`, required: false)
-	+ Answer: Any additional comments or suggestions about your experience with the agent?
-* **Email (9)** (`email`, required: false)
-	+ Answer: What was the agent's email address, if any?
-* **Phone (10)** (`text`, required: false)
-	+ Answer: What was the agent's phone number, if any?
-* **Follow-up Contacted (11)** (`select_one`, required: false)
-	+ Answer: Did the agent follow up with you after the first contact? Answer "Yes" if they did.
-* **Follow-up Time (12)** (`select_one`, required: false)
-	+ Answer: Were the follow-ups from the agent timely? Answer "Yes" if they were.
-* **Follow-up Frequency (13)** (`number`, required: false)
-	+ Answer: How frequent were the follow-ups from the agent? (Scale: 1-10)
-* **Overall Experience (14)** (`select_multiple`, required: false)
-	+ Answer: What were the positive and negative aspects of your experience with the agent? (Select all that apply)
-* **First Contact Type (15)** (`select_multiple`, required: false)
-	+ Answer: What type of contact was the first contact with the agent? (Select all that apply) (e.g., phone call, email, in-person meeting)
-* **Follow-up Type (16)** (`select_multiple`, required: false)
-	+ Answer: What type of follow-up did the agent use? (Select all that apply) (e.g., phone call, email, text)
-* **Communication Method (17)** (`select_multiple`, required: false)
-	+ Answer: How did the agent communicate with you? (Select all that apply) (e.g., phone, email, text)
-* **Contact Person (18)** (`select_multiple`, required: false)
-	+ Answer: With whom did you first contact the agent? (Select all that apply) (e.g., real estate company, realtor)
-* **Follow-up Person (19)** (`select_multiple`, required: false)
-	+ Answer: Who followed up with you after the first contact? (Select all that apply) (e.g., real estate company, realtor)
-* **Follow-up Time (20)** (`select_one`, required: false)
-	+ Answer: Were the follow-ups from the agent timely? Answer "Yes" if they were.
-* **Follow-up Frequency (21)** (`select_one`, required: false)
-	+ Answer: How frequent were the follow-ups from the agent? (Yes/No)
-* **Contact Person Name (22)** (`text`, required: false)
-	+ Answer: What was the name of the contact person, if any?
-* **Follow-up Person Name (23)** (`text`, required: false)
-	+ Answer: What was the name of the follow-up person, if any?
-* **Communication Person (24)** (`text`, required: false)
-	+ Answer: What was the name of the person who communicated with you, if any?
-* **Communication Person Name (25)** (`text`, required: false)
-	+ Answer: What was the name of the communication person, if any? 
+* **First Contact Type** (optional): How you first reached the agent, such as by phone or referral.
+* **Communication Method** (optional): The channels the agent used to stay in touch with you.
+* **Response Time** (required): How quickly the agent answered your questions.
+* **Follow-up** (required): Whether the agent reached out again after your first contact.
+* **Follow-up Frequency** (optional): How often the agent checked in with you.
+* **Availability** (required): How reachable the agent was when you needed them.
+* **Professionalism** (required): How you rate the agent's conduct, knowledge, and courtesy.
+* **Overall Experience** (required): Your overall satisfaction with the agent's service.
+* **Recommend to Others** (required): Whether you would refer this agent to someone you know.
+* **Comments** (optional): Any additional feedback you want to share.
+* **Email** (optional): A contact address if you consent to a follow-up.
+* **Phone** (optional): A phone number if you consent to a follow-up.
 
-## Tips
+## Before publishing
 
-* Please answer all questions to give us a complete picture of your experience.
-* You can provide any additional information that you think is relevant to your experience with the agent.
-* If you have any issues or concerns, please contact us at [support email or phone number].
+Decide how responses will be used before you share the form — for example, individual agent reviews, team training, or agency-wide reporting — and state that in your invitation so clients know what to expect. If you collect email or phone numbers, confirm you have a policy for storing and deleting that contact information, and do not make contact details required. Keep the survey as a service feedback tool only: it is not a formal complaint channel, so direct clients with serious disputes to your agency's official process. Update the broker's name and office if this form is customized for a specific agency.

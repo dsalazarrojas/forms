@@ -1,207 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: medical_assistant_application_form
+    title: Medical Assistant Application Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter a valid email address where we can reach you about your application.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where you can be reached.
       type: text
       options: []
       required: true
     - id: 5
-      name: medical_assistant_application_form_experience
-      label: Medical Assistant Application Form - Experience
-      hint: null
+      name: position_applied
+      label: Position Applied For
+      hint: Enter the title of the position you are applying for.
       type: text
       options: []
       required: false
     - id: 6
-      name: medical_school_attended
-      label: Medical School Attended
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: experience_years
+      label: Years of Experience
+      hint: Select how many years of relevant medical assistant experience you have.
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1-2 years
+      - 3-5 years
+      - More than 5 years
+      required: true
     - id: 7
-      name: medical_assistant_application_form_education
-      label: Medical Assistant Application Form - Education
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: certifications
+      label: Certifications
+      hint: Select the certifications you currently hold. Select all that apply.
+      type: select_multiple
+      options:
+      - BLS (Basic Life Support)
+      - ACLS (Advanced Cardiovascular Life Support)
+      - CMA (Certified Medical Assistant)
+      - RMA (Registered Medical Assistant)
+      - Phlebotomy certification
+      - None yet
+      required: true
     - id: 8
-      name: medical_license_issued
-      label: Medical License Issued
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: education_level
+      label: Education Level
+      hint: Select the highest level of education you have completed.
+      type: select_one
+      options:
+      - High school diploma or GED
+      - Certificate program
+      - Associate degree
+      - Bachelor's degree
+      - Other
+      required: true
     - id: 9
-      name: medical_license_issued_date
-      label: Medical License Issued Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: medical_language_proficiency
-      label: Medical Language Proficiency
-      hint: null
+      name: languages_spoken
+      label: Languages Spoken
+      hint: Select any additional languages you speak besides English. Select all that apply.
       type: select_multiple
       options:
       - English
       - Spanish
       - Chinese
       - French
+      - Other
+      required: false
+    - id: 10
+      name: previous_employer
+      label: Most Recent Employer
+      hint: Enter the name of your most recent employer, if any.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: medical_certifications
-      label: Medical Certifications
-      hint: null
-      type: select_multiple
-      options:
-      - BLS (Basic Life Support)
-      - ACLS (Advanced Cardiovascular Life Support)
-      - ACLS-PE (Advanced Cardiovascular Life Support - Prehospital Emergency)
+      name: work_history
+      label: Work History Summary
+      hint: Summarize your relevant work history, including any clinical or administrative experience in a medical office.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: medical_specialties
-      label: Medical Specialties
-      hint: null
-      type: select_multiple
-      options:
-      - General Medicine
-      - Surgery
-      - Pediatric Care
+      name: desired_start_date
+      label: Desired Start Date
+      hint: Enter the earliest date you could start work, if you know it.
+      type: date
+      options: []
       required: false
     - id: 13
-      name: medical_experience
-      label: Medical Experience
-      hint: null
-      type: select_multiple
-      options:
-      - Less than 1 year
-      - 1-2 years
-      - 3-5 years
-      required: true
+      name: why_interested
+      label: Why Do You Want to Work Here?
+      hint: Tell us briefly why you are interested in this position and our organization.
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: medical_languages_spoken
-      label: Medical Languages Spoken
-      hint: null
-      type: select_multiple
-      options:
-      - English
-      - Spanish
-      - French
-      - Mandarin
-      required: true
-    - id: 15
-      name: medical_worked_at
-      label: Medical Worked At
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: medical_worked_at_location
-      label: Medical Worked At Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: medical_certifications_earned
-      label: Medical Certifications Earned
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 18
-      name: medical_specialties_certified
-      label: Medical Specialties Certified
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 19
-      name: medical_certifications_date
-      label: Medical Certifications Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: medical_school_attended
-      label: Medical School Attended
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other information you would like the hiring team to consider.
       type: text
       options: []
       required: false
-    - id: 21
-      name: medical_degree
-      label: Medical Degree
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_school_graduation_date
-      label: Medical School Graduation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: medical_license
-      label: Medical License
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: medical_license_number
-      label: Medical License Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: medical_assistant_application_form_education_level
-      label: Medical Assistant Application Form - Education Level
-      hint: null
-      type: select_one
-      options:
-      - Associate
-      - Bachelor's
-      - Master's
-      - Doctoral
-      required: true

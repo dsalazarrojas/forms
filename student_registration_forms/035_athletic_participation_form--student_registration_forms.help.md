@@ -9,9 +9,9 @@ The athletic participation form is used to gather information about students par
 3. Provide your address, city, state, and zip code.
 4. Select your contact phone number and email (if applicable).
 5. Provide your parent or guardian's name, phone number, and email (if applicable).
-6. Select your emergency contact's name and relationship.
+6. Provide your emergency contact's name, phone number, and relationship to you.
 7. Choose the sport you wish to participate in.
-8. Select the season you wish to participate in.
+8. Select the season and enter the school year for the participation period.
 9. Indicate if you have previously participated in this sport before.
 10. List any medical conditions or allergies.
 11. List any current medications.
@@ -30,43 +30,53 @@ The athletic participation form is used to gather information about students par
 24. Enter the date of your signature.
 
 ## Field-by-Field Explanation
-* **Student Athlete Full Name** (`student_name`, `text`, required): Enter your full name, including your first and last name.
-* **Date of Birth** (`date_of_birth`, `date`, required): Enter your date of birth in the format MM-DD-YYYY.
-* **Gender** (`gender`, `select_one`, required): Select your gender from the available options (Male, Female, Non-Binary, Prefer Not to Say).
-* **Student ID Number** (`student_id`, `text`, required): Enter your school identification number.
-* **School Name** (`school_name`, `text`, required): Enter the name of your school.
-* **Grade Level** (`grade_level`, `select_one`, required): Select your current grade level from the available options (9th Grade, 10th Grade, 11th Grade, 12th Grade).
-* **Street Address** (`address`, `text`, required): Enter your home address.
-* **City** (`city`, `text`, required): Enter the city of your residence.
-* **State** (`state`, `text`, required): Enter the state or province of your residence.
-* **ZIP Code** (`zip_code`, `text`, required): Enter your zip or postal code.
-* **Student Phone Number** (`phone`, `text`, optional): Enter your contact phone number (if applicable).
-* **Student Email** (`email`, `email`, optional): Enter your contact email (if applicable).
-* **Parent or Guardian Name** (`parent_guardian_name`, `text`, required): Enter the name of your parent or guardian.
-* **Parent or Guardian Phone** (`parent_guardian_phone`, `text`, required): Enter the contact phone number of your parent or guardian.
-* **Parent or Guardian Email** (`parent_guardian_email`, `email`, required): Enter the contact email of your parent or guardian.
-* **Emergency Contact Name** (`emergency_contact_name`, `text`, required): Enter the name of your emergency contact.
-* **Emergency Contact Relationship** (`emergency_contact_relationship`, `text`, required): Enter your relationship to your emergency contact.
-* **Sport Selection** (`sport_selection`, `select_one`, required): Select the sport you wish to participate in.
-* **Season** (`season`, `select_one`, required): Select the season you wish to participate in.
-* **Previous Participation** (`previous_participation`, `select_one`, required): Indicate if you have previously participated in this sport before.
-* **Medical Conditions or Allergies** (`medical_conditions`, `text`, required): List any medical conditions or allergies you have.
-* **Current Medications** (`current_medications`, `text`, optional): List any current medications you are taking.
-* **Previous Sports Injuries** (`previous_injuries`, `text`, required): List any previous significant sports injuries.
-* **Health Insurance Provider** (`insurance_provider`, `text`, required): Enter the name of your insurance provider.
-* **Insurance Policy Number** (`insurance_policy_number`, `text`, required): Enter your insurance policy number.
-* **Physical Examination Date** (`physical_exam_date`, `date`, required): Enter the date of your last sports physical examination.
-* **Physician Name** (`physician_name`, `text`, required): Enter the name of the doctor who performed your physical examination.
-* **Medical Clearance Status** (`medical_clearance`, `select_one`, required): Select your medical clearance status.
-* **Transportation Plan** (`transportation_plan`, `select_one`, required): Select your transportation plan.
-* **Participation Fee** (`fee_payment`, `number`, optional): Enter the fee amount if applicable.
-* **Fee Waiver Needed** (`fee_waiver_needed`, `select_one`, required): Indicate if you need a fee waiver.
-* **Code of Conduct Agreement** (`code_of_conduct`, `select_one`, required): Indicate if you agree to follow the athletic code of conduct.
-* **Assumption of Risk** (`assumption_of_risk`, `select_one`, required): Indicate if you understand and accept the risks of athletic participation.
-* **Media Release** (`media_release`, `select_one`, required): Select if you allow media coverage.
-* **Student Signature** (`student_signature`, `text`, required): Sign with your full name as the student.
-* **Parent or Guardian Signature** (`parent_guardian_signature`, `text`, required): Sign with your full name as the parent or guardian.
-* **Signature Date** (`signature_date`, `date`, required): Enter the date of your signature.
+* **Student Athlete Full Name**: Enter your full name, including your first and last name.
+* **Date of Birth**: Enter your date of birth in the format MM-DD-YYYY.
+* **Gender**: Select your gender from the available options (Male, Female, Non-Binary, Prefer Not to Say).
+* **Student ID Number**: Enter your school identification number.
+* **School Name**: Enter the name of your school.
+* **Grade Level**: Select your current grade level from the available options (9th Grade, 10th Grade, 11th Grade, 12th Grade).
+* **Street Address**: Enter your home address.
+* **City**: Enter the city of your residence.
+* **State**: Enter the state or province of your residence.
+* **ZIP Code**: Enter your zip or postal code.
+* **Student Phone Number**: Enter your contact phone number (if applicable).
+* **Student Email**: Enter your contact email (if applicable).
+* **Parent or Guardian Name**: Enter the name of your parent or guardian.
+* **Parent or Guardian Phone**: Enter the contact phone number of your parent or guardian.
+* **Parent or Guardian Email**: Enter the contact email of your parent or guardian.
+* **Emergency Contact Name**: Enter the name of your emergency contact.
+* **Emergency Contact Phone**: Enter the phone number of your emergency contact.
+* **Emergency Contact Relationship**: Enter your relationship to your emergency contact.
+* **Sport Selection**: Select the sport you wish to participate in.
+* **Season**: Select the season you wish to participate in.
+* **School Year**: Enter the academic year for this participation period (for example, 2026-2027).
+* **Previous Participation**: Indicate if you have previously participated in this sport before.
+* **Medical Conditions or Allergies**: List any medical conditions or allergies you have.
+* **Current Medications**: List any current medications you are taking.
+* **Previous Sports Injuries**: List any previous significant sports injuries.
+* **Health Insurance Provider**: Enter the name of your insurance provider.
+* **Insurance Policy Number**: Enter your insurance policy number.
+* **Physical Examination Date**: Enter the date of your last sports physical examination.
+* **Physician Name**: Enter the name of the doctor who performed your physical examination.
+* **Medical Clearance Status**: Select your medical clearance status.
+* **Transportation Plan**: Select your transportation plan.
+* **Participation Fee**: Enter the fee amount if applicable.
+* **Fee Waiver Needed**: Indicate if you need a fee waiver.
+* **Code of Conduct Agreement**: Indicate if you agree to follow the athletic code of conduct.
+* **Assumption of Risk**: Indicate if you understand and accept the risks of athletic participation.
+* **Media Release**: Select if you allow media coverage.
+* **Student Signature**: Sign with your full name as the student.
+* **Parent or Guardian Signature**: Sign with your full name as the parent or guardian.
+* **Signature Date**: Enter the date of your signature.
+
+## Before Publishing
+
+* Verify the physical examination and medical clearance requirements match your school or district's athletic policies before collecting forms, and keep a deadline so physicals are current for the season.
+* Keep medical conditions, medications, injuries, and insurance details confidential — share them only with athletic staff and medical personnel who need them.
+* Confirm how media release consent will be handled so students whose families do not consent are not photographed or featured.
+* Check that the code of conduct and assumption of risk wording is consistent with your district's approved forms and policies.
+* Confirm your fee and fee waiver process before the season opens, and let families know who to contact with questions.
 
 ## Tips
 1. Ensure you complete the form accurately and thoroughly.

@@ -1,188 +1,132 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: monthly_order_submission_form
+    title: Monthly Order Submission Form
     pages:
     - id: 1
-      name: monthly_order
-      label: Monthly Order
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter the full name of the customer placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_details
-      label: Customer Details
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Enter the customer's email address for order confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: order_details
-      label: Order Details
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter the customer's phone number for order follow-up.
       type: text
       options: []
       required: false
     - id: 4
-      name: delivery_details
-      label: Delivery Details
-      hint: null
+      name: customer_address
+      label: Customer Address
+      hint: Enter the customer's street address, city, and ZIP code.
       type: text
       options: []
       required: false
     - id: 5
-      name: payment_terms
-      label: Payment Terms
-      hint: null
+      name: order_item_name
+      label: Item Name
+      hint: Enter the name of the item being ordered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: payment_info
-      label: Payment Info
-      hint: null
-      type: text
+      name: order_item_quantity
+      label: Item Quantity
+      hint: Enter how many units are being ordered.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: special_requests
-      label: Special Requests
-      hint: null
-      type: text
+      name: order_item_price
+      label: Item Unit Price
+      hint: Enter the price per unit.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: order_comments
       label: Order Comments
-      hint: null
+      hint: Add any notes about the order, such as item variations or product details.
       type: text
       options: []
       required: false
     - id: 9
-      name: submission_date
-      label: Submission Date
-      hint: null
+      name: delivery_date
+      label: Delivery Date
+      hint: Select the preferred delivery date.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
-      name: submission_time
-      label: Submission Time
-      hint: null
+      name: delivery_time
+      label: Delivery Time
+      hint: Select the preferred delivery time, if required.
       type: time
       options: []
       required: false
     - id: 11
-      name: submission_date_time
-      label: Submission Date/Time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: customer_name
-      label: Customer Name
-      hint: null
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the address where the order should be delivered, if different from the customer address.
       type: text
       options: []
       required: false
+    - id: 12
+      name: payment_method
+      label: Payment Method
+      hint: Select how the customer will pay for this order.
+      type: select_one
+      options:
+      - Credit Card
+      - Bank Transfer
+      - Cash on Delivery
+      - Invoice
+      - Other
+      required: true
     - id: 13
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: payment_terms
+      label: Payment Terms
+      hint: Select the payment terms that apply to this order.
+      type: select_one
+      options:
+      - Due on Delivery
+      - Net 15
+      - Net 30
+      - Net 60
+      required: true
     - id: 14
-      name: customer_phone
-      label: Customer Phone
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Note any special handling, packaging, or delivery instructions.
       type: text
       options: []
       required: false
     - id: 15
-      name: customer_address
-      label: Customer Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: delivery_time
-      label: Delivery Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: delivery_note
-      label: Delivery Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: order_approval
+      label: Order Approval
+      hint: Confirm the order details are accurate and approved for submission.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: order_items
-      label: Order Items
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: order_item_quantity
-      label: Order Item Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: order_item_price
-      label: Order Item Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: payment_method_details
-      label: Payment Method Details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: submission_date_time
-      label: Submission Date/Time
-      hint: null
-      type: date
-      options: []
-      required: false
+      - I confirm the order details are accurate
+      - I need to review the order details
+      required: true

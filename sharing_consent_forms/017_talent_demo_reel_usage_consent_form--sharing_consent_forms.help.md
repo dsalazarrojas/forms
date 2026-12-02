@@ -1,40 +1,38 @@
-# talent_demo_reel_usage_consent_form - Help Guide
+# Talent Demo Reel Usage Consent Form - Help Guide
+
 ## Purpose
-The Talent Demo Reel Usage Consent Form is used to obtain consent from users for the usage of a demo reel in a business or professional setting. It helps to ensure that users understand and agree to certain terms and conditions related to the demo reel.
+
+This form records a talent's permission for a team or production to use their demo reel in specified ways. Talent fills it in to describe which reel is being shared, where and for how long it may be used, and how they should be credited. The completed form gives the team a written record of who approved the usage, under what terms, and on what date.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the form carefully and ensure you understand the terms and conditions.
-2. Fill out the contact details section with your relevant information.
-3. Provide any additional contact information if required.
-4. Indicate your consent by selecting "I Agree" or "I Do Not Agree" for the terms and conditions.
-5. Enter any additional details about the demo reel usage if required.
-6. Review and submit the form to complete the process.
+1. Enter your full name and a contact email so the confirmation can be sent to the right person.
+2. Provide the link to the demo reel and a short description of what it contains.
+3. Describe how the reel will be used, for how long, in which markets, and how you would like to be credited.
+4. Select your consent decision, confirm you have read the terms, and sign by typing your full name with today's date.
 
 ## Field-by-Field Explanation
 
-* **Contact Details** (`contact_details`): Enter your name, address, and other relevant contact information.
-* **Do you agree** (`consent_agreement`): Select "I Agree" or "I Do Not Agree" to indicate your consent.
-* **Date** (`date`): Enter the date you are providing this consent.
-* **Signature** (`signature`): Sign your name to confirm your consent.
-* **Additional Contact Information** (`contact_details_2`): Enter any additional contact information if required.
-* **Contact Number** (`contact_number`): Enter your contact phone number.
-* **Contact Email** (`contact_email`): Enter your email address.
-* **Additional Contact Information** (`additional_contact_info`): Enter any additional contact information if required.
-* **Demo Reel Usage** (`demo_reel_usage`): Enter any details about the demo reel usage if required.
-* **Demo Reel Link** (`demo_reel_link`): Enter the link to the demo reel if required.
-* **Additional Agreement** (`additional_agreement`): A note field to add any additional agreements or comments.
-* **Terms and Conditions** (`terms_conditions`): A note field to add any terms and conditions.
-* **Additional Contact Information 2** (`contact_details_3`): Enter any additional contact information if required.
-* **Contact Number 2** (`contact_number_2`): Enter your contact phone number.
-* **Contact Email 2** (`contact_email_2`): Enter your email address.
-* **Contact Info 2** (`contact_info_2`): Enter any additional contact information if required.
-* **Signature 2** (`signature_2`): Sign your name to confirm your consent.
-* **Terms of Agreement** (`terms_agreement`): Select "Agree" or "Disagree" to indicate your consent to the terms of agreement.
-* **Agreement Terms** (`agreement_terms`): Select "Agree" or "Disagree" to indicate your consent to the terms of agreement.
-* **Terms of Agreement 2** (`terms_agreement_2`): Select "Agree" or "Disagree" to indicate your consent to the terms of agreement.
-* **Demo Reel Usage 2** (`demo_reel_usage_2`): Enter any details about the demo reel usage if required.
-* **Demo Reel Link 2** (`demo_reel_link_2`): Enter the link to the demo reel if required.
-* **Demo Reel Usage 3** (`demo_reel_usage_3`): Enter any details about the demo reel usage if required.
-* **Terms of Use** (`terms_of_use`): Enter any terms of use for the demo reel if required.
+- **Talent Full Name** (`talent_name`, text, required): The name of the person whose demo reel this consent covers.
+- **Talent Email** (`talent_email`, email, required): An email address for sending the consent confirmation.
+- **Talent Phone** (`talent_phone`, text, optional): A phone number for follow-up if needed.
+- **Demo Reel Link** (`demo_reel_link`, text, required): The link to the reel this consent applies to.
+- **Demo Reel Description** (`demo_reel_description`, text, optional): A short summary of what the reel shows.
+- **Intended Usage** (`intended_usage`, text, required): How and where the reel will be used.
+- **Usage Period** (`usage_period`, text, optional): How long the reel may be used.
+- **Territories or Markets** (`usage_territories`, text, optional): Where the reel may be shown, if limited.
+- **Credit and Attribution** (`credit_attribution`, text, optional): How the talent will be credited.
+- **Consent Decision** (`consent_decision`, select_one, required): Whether the talent consents to the described usage.
+- **Terms Acknowledgment** (`terms_acknowledged`, select_one, required): Confirmation that the talent read and understood the terms.
+- **Signature** (`signature`, text, required): The talent's typed full name as their signature.
+- **Date Signed** (`signature_date`, date, required): The date the consent was given.
+
+## Tips
+
+- Be specific about the Intended Usage and Usage Period, since this form records the exact terms the talent agreed to.
+- Only sign and submit if you are the talent (or their legal guardian) and you agree with the usage described.
+- If the reel is used for something beyond what is written here, a new consent form should be completed.
+
+## Before Publishing
+
+This form is a record of consent, not a legal contract, and does not replace a signed talent or usage agreement, so have your actual terms reviewed by the appropriate legal or rights contact before publishing. If any talent may be under 18, obtain a guardian's consent rather than a self-signature. Keep completed records in a secure location and define how long you retain them and how a talent can ask to revoke or amend their consent. Make sure the consent questions cover every way your team actually plans to use demo reels, and update the Intended Usage options or guidance if the list changes.

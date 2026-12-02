@@ -4,202 +4,126 @@ inputSchema:
     title: Inheritance Beneficiary Form
     pages:
     - id: 1
-      name: inheritance_beneficiary_form_person_inheriting
-      label: Inheritance Beneficiary Person
-      hint: null
-      type: select_one
-      options:
-      - John Doe
-      - Jane Doe
-      - Jim Doe
-      required: false
+      name: deceased_full_name
+      label: Deceased Full Name
+      hint: The full name of the deceased individual whose estate this form concerns.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: asset_value
-      label: Asset Value
-      hint: Resources and assets
-      type: number
+      name: date_of_death
+      label: Date of Death
+      hint: The date of death, if known.
+      type: date
       options: []
       required: false
     - id: 3
-      name: asset_description
-      label: Asset Description
-      hint: null
+      name: beneficiary_name
+      label: Beneficiary Name
+      hint: The full name of the person receiving the inheritance.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: relationship
-      label: Relationship
-      hint: null
+      name: beneficiary_relationship
+      label: Relationship to Deceased
+      hint: The beneficiary's relationship to the deceased.
       type: select_one
       options:
-      - child
-      - spouse
-      - parent
-      required: false
+      - Child
+      - Spouse
+      - Parent
+      - Sibling
+      - Other Relative
+      - Other
+      required: true
     - id: 5
-      name: deceased_info
-      label: Deceased Info
-      hint: Deceased info
-      type: note
+      name: beneficiary_contact
+      label: Beneficiary Contact
+      hint: The beneficiary's email or phone number so the estate can reach them.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: deceased_contact
-      label: Deceased Contact
-      hint: Deceased contact info
+      name: beneficiary_address
+      label: Beneficiary Mailing Address
+      hint: Where estate documents should be mailed, if different from their contact number.
       type: text
       options: []
       required: false
     - id: 7
       name: asset_type
       label: Asset Type
-      hint: Asset type
+      hint: The types of assets included in this inheritance. Select all that apply.
       type: select_multiple
       options:
-      - real estate
-      - cash
-      - stocks
-      - bonds
-      - other
-      required: false
+      - Real Estate
+      - Cash
+      - Stocks
+      - Bonds
+      - Vehicles
+      - Other
+      required: true
     - id: 8
-      name: inheritance_date
-      label: Inheritance Date
-      hint: null
-      type: date
+      name: asset_description
+      label: Asset Description
+      hint: Describe the specific assets, for example the address of a property or the account details.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: inheritance_beneficiary
-      label: Inheritance Beneficiary
-      hint: null
+      name: asset_value
+      label: Asset Value
+      hint: The estimated value of the assets, including the currency, if known.
       type: text
       options: []
       required: false
     - id: 10
       name: asset_location
       label: Asset Location
-      hint: null
+      hint: Where the assets are located, such as the city or country.
       type: text
       options: []
       required: false
     - id: 11
-      name: inheritance_info
-      label: Inheritance Info
-      hint: Inheritance info
-      type: note
-      options: []
-      required: false
+      name: inheritance_type
+      label: Inheritance Type
+      hint: How the inheritance is being passed on.
+      type: select_one
+      options:
+      - Will
+      - Trust
+      - Estate Distribution
+      - Other
+      required: true
     - id: 12
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
+      name: inheritance_date
+      label: Expected Inheritance Date
+      hint: The date the inheritance is expected to be received or transferred, if known.
+      type: date
       options: []
       required: false
     - id: 13
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: declaration_statements
+      label: Declaration and Consent
+      hint: Select each statement you agree to before submitting this record.
+      type: select_multiple
+      options:
+      - I confirm the information provided is accurate to the best of my knowledge
+      - I understand this form is a record and does not by itself transfer legal ownership
+      - I consent to this information being held as part of the estate record
+      required: true
     - id: 14
-      name: asset_value_other
-      label: Other Asset Value
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Any other information relevant to the beneficiary or the assets.
       type: text
       options: []
       required: false
     - id: 15
-      name: asset_value_currency
-      label: Asset Value Currency
-      hint: null
-      type: select_one
-      options:
-      - us dollars
-      - other currency
-      required: false
-    - id: 16
-      name: asset_value
-      label: Asset Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: inheritance_type
-      label: Inheritance Type
-      hint: null
-      type: select_one
-      options:
-      - will
-      - trust
-      - estate
-      required: false
-    - id: 18
-      name: asset_type_description
-      label: Asset Type Description
-      hint: Assets type description
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: asset_type_other
-      label: Other Asset Type
-      hint: null
+      name: submit
+      label: Submit
+      hint: Submits this inheritance beneficiary record for review.
       type: text
-      options: []
-      required: false
-    - id: 20
-      name: asset_location_other
-      label: Other Asset Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: inheritance_info_other
-      label: Other Inheritance Info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: contact_person_other
-      label: Other Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: other_contact_info
-      label: Other Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: asset_value_other
-      label: Other Asset Value
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: asset_value_currency_other
-      label: Other Asset Value Currency
-      hint: null
-      type: select_one
-      options:
-      - us dollars
-      - other currency
-      required: false
-    - id: 26
-      name: asset_value_other_amount
-      label: Other Asset Value Amount
-      hint: null
-      type: number
       options: []
       required: false

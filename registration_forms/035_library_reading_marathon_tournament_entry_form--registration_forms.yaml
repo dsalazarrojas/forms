@@ -6,94 +6,94 @@ inputSchema:
     - id: 1
       name: participant_details
       label: Participant Details
-      hint: null
+      hint: A few details so the library can register you or your child for the reading marathon.
       type: text
       options: []
       required: false
     - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Participant Full Name
+      hint: Enter the reader's full name as it will appear on the certificate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: For registration confirmation, score updates, and results announcements.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A contact number in case the library needs to reach you about the event.
       type: text
       options: []
       required: false
     - id: 5
       name: school_name
       label: School Name
-      hint: null
+      hint: The school the participant attends (if applicable) so we can credit correct classes.
       type: text
       options: []
       required: false
     - id: 6
       name: participant_type
-      label: Participant Type
-      hint: null
+      label: Registration Role
+      hint: Select who is completing this registration.
       type: select_one
       options:
       - Parent/Guardian
       - Teacher
       - Student
-      required: false
+      required: true
     - id: 7
       name: parent_guardian_name
       label: Parent/Guardian Name
-      hint: null
+      hint: Full name of the responsible adult — required when registering a minor.
       type: text
       options: []
       required: false
     - id: 8
       name: acknowledgement_1
-      label: Acknowledgement 1
-      hint: null
+      label: About The Marathon
+      hint: Participants commit to reading and logging a set number of books or minutes by the tournament deadline.
       type: note
       options: []
       required: false
     - id: 9
       name: acknowledgement_2
-      label: Acknowledgement 2
-      hint: null
+      label: School And Community Recognition
+      hint: Completing the marathon means you are willing to have your progress shared with the class and the library community.
       type: note
       options: []
       required: false
     - id: 10
       name: acknowledgement_3
-      label: Acknowledgement 3
-      hint: null
+      label: Acceptable Use
+      hint: All reading should be in keeping with the library's acceptable-use and borrowing policies.
       type: note
       options: []
       required: false
     - id: 11
       name: acknowledgement_4
-      label: Acknowledgement 4
-      hint: null
+      label: Prizes And Conduct
+      hint: Prizes are subject to availability; participants are expected to treat staff and peers with respect.
       type: note
       options: []
       required: false
     - id: 12
       name: additional_info
-      label: Additional Info
-      hint: null
+      label: Additional Notes
+      hint: Anything else the library should know about this registration.
       type: text
       options: []
       required: false
     - id: 13
       name: confirm_email
       label: Confirm Email
-      hint: null
+      hint: Confirm the email above is written correctly by answering Yes.
       type: select_one
       options:
       - 'Yes'
@@ -102,7 +102,7 @@ inputSchema:
     - id: 14
       name: confirm_phone
       label: Confirm Phone
-      hint: null
+      hint: Confirm the phone number above is correct.
       type: select_one
       options:
       - 'Yes'
@@ -110,80 +110,95 @@ inputSchema:
       required: false
     - id: 15
       name: online_data_collection
-      label: Online Data Collection
-      hint: null
+      label: OK To Store Details Online?
+      hint: Select Yes to allow the library to keep this registration form in its online booking system.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 16
+      name: data_used_for
+      label: What Will We Use Your Data For?
+      hint: Information is kept in the library's registration database for the event, results, and follow-up communication you have agreed to.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: books_estimated
+      label: Estimated Books To Read
+      hint: Roughly how many books the reader aims to finish for the marathon.
+      type: number
+      options: []
+      required: false
+    - id: 18
+      name: start_date
+      label: Reading Start Date
+      hint: The day the reader plans to begin logging this marathon.
+      type: date
+      options: []
+      required: false
+    - id: 19
+      name: favorite_genre
+      label: Favorite Book Genre
+      hint: The genre the reader enjoys most — helps your library recommendations.
+      type: text
+      options: []
+      required: false
+    - id: 20
+      name: age_range
+      label: Age Range Of Reader
+      hint: Keep the age bracket of the reader (e.g., 4–7, 8–11, 12+).
+      type: select_one
+      options:
+      - 4–7
+      - 8–11
+      - 12–14
+      - 15+
+      required: false
+    - id: 21
+      name: shirt_size
+      label: Shirt Size (Optional)
+      hint: If participants receive an event t-shirt, select the size.
+      type: select_one
+      options:
+      - Youth Small
+      - Youth Medium
+      - Adult Small
+      - Adult Medium
+      - Adult Large
+      required: false
+    - id: 22
+      name: photo_consent
+      label: Photo Or Media Consent
+      hint: Select Yes only if the participant may appear in library photos or the news coverage.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 16
-      name: online_data_collection_what
-      label: Online Data Collection What
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: online_data_collection_what_1
-      label: Online Data Collection What 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: online_data_collection_what_2
-      label: Online Data Collection What 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: online_data_collection_what_3
-      label: Online Data Collection What 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: online_data_collection_what_4
-      label: Online Data Collection What 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: online_data_collection_what_5
-      label: Online Data Collection What 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: online_data_collection_what_6
-      label: Online Data Collection What 6
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 23
-      name: online_data_collection_what_7
-      label: Online Data Collection What 7
-      hint: null
-      type: text
-      options: []
+      name: volunteer_interest
+      label: Interest In Volunteering
+      hint: Select Yes if the family would like to help at library marathon days.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 24
-      name: online_data_collection_what_8
-      label: Online Data Collection What 8
-      hint: null
-      type: text
-      options: []
+      name: data_retention_consent
+      label: Data Retention Consent
+      hint: Confirm that the registered data may be kept for one library program year after the marathon ends.
+      type: select_one
+      options:
+      - 'I agree'
+      - 'I do not agree'
       required: false
     - id: 25
-      name: online_data_collection_what_9
-      label: Online Data Collection What 9
-      hint: null
+      name: completed_by
+      label: Filled In By
+      hint: Full name of the person completing the form — the adult responsible for a minor.
       type: text
       options: []
-      required: false
+      required: true

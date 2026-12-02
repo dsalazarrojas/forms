@@ -1,222 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: pricing_estimation_survey
+    title: Pricing Estimation Survey
     pages:
     - id: 1
-      name: user_rating
-      label: customer_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: price_range
-      label: price_range
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: rating_scale
-      label: rating_scale
-      hint: null
+      name: price_overall_rating
+      label: How do you rate the current price overall?
+      hint: Pick the option that best matches how you feel about the current price.
       type: select_one
       options:
-      - Good
-      - Fair
-      required: false
+      - Very Reasonable
+      - Reasonable
+      - Neutral
+      - Expensive
+      - Very Expensive
+      required: true
+    - id: 2
+      name: price_vs_value
+      label: How well does the price match the value you receive?
+      hint: Compare what you pay to the quality or benefit you get.
+      type: select_one
+      options:
+      - Excellent Value
+      - Good Value
+      - Fair Value
+      - Poor Value
+      required: true
+    - id: 3
+      name: expected_vs_actual
+      label: How does the price compare to what you expected to pay?
+      hint: Let us know if the price was lower, about the same, or higher than you thought.
+      type: select_one
+      options:
+      - Much Lower Than Expected
+      - Slightly Lower Than Expected
+      - About What I Expected
+      - Slightly Higher Than Expected
+      - Much Higher Than Expected
+      required: true
     - id: 4
-      name: price_point
-      label: price_point
-      hint: null
+      name: acceptable_price_min
+      label: Lowest Price You Would Find Acceptable
+      hint: The minimum price you believe is fair for this product or service.
       type: number
       options: []
       required: false
     - id: 5
-      name: rating_scale_point
-      label: rating_scale_point
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
+      name: acceptable_price_max
+      label: Highest Price You Would Accept
+      hint: The maximum amount you would still consider paying.
+      type: number
+      options: []
       required: false
     - id: 6
-      name: price_scale
-      label: price_scale
-      hint: null
-      type: select_multiple
+      name: willing_to_pay
+      label: Would you purchase or renew at the current price?
+      hint: Your answer helps us understand true demand at today's price.
+      type: select_one
       options:
-      - 'Yes'
+      - 'Yes, definitely'
+      - 'Probably, if needed'
+      - 'Only at a lower price'
       - 'No'
-      required: false
+      required: true
     - id: 7
-      name: price_range_point
-      label: price_range_point
-      hint: null
+      name: repurchase_likelihood
+      label: How likely are you to buy again?
+      hint: Rate from 1 (very unlikely) to 5 (very likely).
+      type: select_one
+      options:
+      - '1 - Very Unlikely'
+      - 2
+      - 3
+      - 4
+      - 5 - Very Likely
+      required: false
+    - id: 8
+      name: price_sensitivity
+      label: How strongly does price affect your choice?
+      hint: Tell us how much price matters to your purchase decision.
+      type: select_one
+      options:
+      - Price is the Main Factor
+      - Price is Important
+      - Price Matters Somewhat
+      - Price Is Not Important
+      required: true
+    - id: 9
+      name: price_changes_feedback
+      label: What would make the price feel fairer to you?
+      hint: Optional, share any thoughts on packaging, discounts, or tiers you would find fair.
       type: text
       options: []
       required: false
-    - id: 8
-      name: rating_scale_point
-      label: rating_scale_point
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 9
-      name: price_point_scale
-      label: price_point_scale
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 10
-      name: submit_button
-      label: submit_button
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: additional_comments
+      label: Any Other Comments?
+      hint: Optional, any other feedback about pricing or how we can improve.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: submit_button_2
-      label: submit_button_2
-      hint: null
-      type: select_multiple
+      name: session_purpose
+      label: What best describes how you use this product?
+      hint: Helps us interpret your price feedback in context.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Personal Use
+      - Professional / Business Use
+      - I Am Comparing Options
+      - Other
       required: false
     - id: 12
-      name: submit_button_3
-      label: submit_button_3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: submit_button_4
-      label: submit_button_4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: submit_button_5
-      label: submit_button_5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: submit_button_6
-      label: submit_button_6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: submit_button_7
-      label: submit_button_7
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: submit_button_8
-      label: submit_button_8
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: submit_button_9
-      label: submit_button_9
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: submit_button_10
-      label: submit_button_10
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: submit_button_11
-      label: submit_button_11
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: submit_button_12
-      label: submit_button_12
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: submit_button_13
-      label: submit_button_13
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: submit_button_14
-      label: submit_button_14
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: submit_button_15
-      label: submit_button_15
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: submit_button_16
-      label: submit_button_16
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: survey_note
+      label: Thank You for Your Feedback
+      hint: Your answers help us tune our pricing approach. There are no right or wrong answers.
+      type: note
+      options: []
       required: false

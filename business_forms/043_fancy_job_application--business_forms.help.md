@@ -1,44 +1,33 @@
-# ประกy Job Application - Help Guide
+# Professional Job Application — Help Guide
+
 ## Purpose
-The **ประกy Job Application** form is used to submit job applications for current or former employees of the company. This form allows applicants to provide their name, job title, work experience, job description, contact information, and resume uploads.
+This form collects a complete application for an open position at the company, from contact details to role preference and work history. It is used by external candidates and internal applicants applying to a new role. The submission gives the hiring team enough context to screen for fit before scheduling interviews.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your **Name** in the designated field.
-2. Enter your **Job Title** in the designated field.
-3. Provide your **Work Experience 1** and **Work Experience 2** in the designated fields.
-4. Enter a brief **Job Description** in the designated field.
-5. Enter your **Contact Number** in the designated field.
-6. Enter your **Email** in the designated field.
-7. Upload your **Resume Upload 1**, **Resume Upload 2**, and **Resume Upload 3** (if applicable) in the designated fields.
+1. Enter your full name, email, and phone number accurately.
+2. State the position you want, your location preference, and desired employment type.
+3. Summarize your recent experience and education; include years of experience and a brief work history.
+4. Provide a resume link or file name, optional portfolio, earliest start date, and whether references are available. Add any extra notes, then submit.
 
 ## Field-by-Field Explanation
-- **Name** (`name`, `text`, required): Enter your name as you would like it to be displayed.
-- **Job Title** (`job_title`, `text`, required): Enter your current or previous job title.
-- **Work Experience 1** (`work_experience_1`, `text`, required): Describe your work experience 1, e.g., "Software Engineer".
-- **Work Experience 2** (`work_experience_2`, `text`, required): Describe your work experience 2, e.g., "Project Manager".
-- **Job Description** (`job_description`, `text`, required): Briefly describe the job you are applying for.
-- **Contact Number** (`contact_number`, `text`, required): Enter your contact number.
-- **Email** (`email`, `text`, required): Enter your email address.
-- **Resume Upload 1** (`resume_upload_1`, `text`, required): Upload your resume file 1.
-- **Resume Upload 2** (`resume_upload_2`, `text`, required): Upload your resume file 2.
-- **Resume Upload 3** (`resume_upload_3`, `text`, optional): Upload your resume file 3 (if necessary).
-- **Referees** (`referees`, `select_one`, optional): Select "Yes" if you have provided referees' information.
-- **Referees 2** (`referees_2`, `select_multiple`, optional): Select "Yes" if you have provided referees' information 2.
-- **Job Application Status** (`job_application_status`, `select_one`, optional): Set to "Active" once the application is submitted.
-- **Work Experience 3** (`work_experience_3`, `text`, optional): Describe your work experience 3 (if applicable).
-- **Referees 3** (`referees_3`, `select_multiple`, optional): Select "Yes" if you have provided referees' information 3.
-- **Referees 4** (`referees_4`, `select_multiple`, optional): Select "Yes" if you have provided referees' information 4.
-- **Referees 5** (`referees_5`, `select_multiple`, optional): Select "Yes" if you have provided referees' information 5.
-- **Referees 6** (`referees_6`, `select_multiple`, optional): Select "Yes" if you have provided referees' information 6.
-- **Referees 7** (`referees_7`, `select_multiple`, optional): Select "Yes" if you have provided referees' information 7.
-- **Resume 1** (`upload_resume_1`, `text`, optional): Upload your resume file 1.
-- **Resume 2** (`upload_resume_2`, `text`, optional): Upload your resume file 2.
-- **Resume** (`upload_resume`, `text`, optional): Upload your resume file (if necessary).
 
-## Tips
-- Make sure to fill out all required fields.
-- Ensure that you only upload relevant resume files.
-- If you have referees' information, select "Yes" for the relevant fields.
-- Once you have submitted your application, set the **Job Application Status** to "Active".
+* **Full Name** (`applicant_full_name`, text, required): Legal name for the application file.
+* **Email Address** (`applicant_email`, email, required): Primary contact for updates.
+* **Phone Number** (`applicant_phone`, text, required): Best number for interview coordination.
+* **Position Applied For** (`position_applied`, text, required): Exact title from the job posting.
+* **Preferred Work Location** (`preferred_location`, select_one, required): On-site, hybrid, remote, or flexible.
+* **Desired Employment Type** (`employment_type`, select_one, required): Full-time, part-time, contract, or internship.
+* **Years of Relevant Experience** (`years_experience`, number, required): Numeric years in this field.
+* **Most Recent Job Title** (`recent_job_title`, text, required): Current or last title held.
+* **Brief Work History Summary** (`work_history_summary`, note, required): 2–3 roles with employers and accomplishments.
+* **Highest Education Completed** (`highest_education`, select_one, required): Highest credential earned.
+* **Resume Link or File Name** (`resume_link`, text, required): Shareable link or filename you will send.
+* **Portfolio or LinkedIn URL** (`portfolio_link`, text, optional): Work samples or professional profile.
+* **Earliest Available Start Date** (`available_start_date`, date, required): Realistic start date.
+* **Professional References Available** (`referees_available`, select_one, required): Indicates if references can be provided.
+* **Additional Information** (`additional_information`, note, optional): Visa status, accommodation needs, or other context.
+
+## Before publishing
+
+Customize Position options and Required fields to match the actual posting — remove or hide Portfolio for roles that do not need it, and add a consent checkbox for data retention if your jurisdiction requires it. This form is an initial application only; it does not guarantee an interview, offer, or eligibility to work, and it does not collect government IDs, bank details, or other sensitive data — request those only through a secure, later-stage HR process. Review for equal-opportunity language and keep submissions per your hiring record-retention policy.
+

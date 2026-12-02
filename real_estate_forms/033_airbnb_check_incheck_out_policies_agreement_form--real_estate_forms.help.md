@@ -1,6 +1,6 @@
 # Airbnb Check In Check Out Policies Agreement Form - Help Guide
 ## Purpose
-This form is designed to be a comprehensive guide for both the guest and host to review and agree upon the terms of the rental agreement. It includes all necessary information to ensure a smooth and enjoyable experience for both parties.
+Hosts and guests use this form to record the check-in and check-out rules, fees, and house policies they have agreed on for a short-term rental stay. It captures both parties' contact details, the property and reservation dates, and a series of policy choices from arrival and departure times to smoking, pets, noise, parties, parking, and damage. Once both parties sign, it documents the specific terms of the stay that host and guest can refer back to if a policy question or dispute comes up.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
@@ -51,6 +51,7 @@ To complete this form, please follow these steps:
 * **Host Signature** (`30`, `text`, required): Type in the host's digital signature.
 * **Guest Name** (`3`, `text`, required): Enter the full name of the guest.
 * **Guest Email** (`4`, `email`, required): Enter the contact email of the guest.
+* **Guest Phone** (`5`, `text`, required): Enter the guest's contact number.
 * **Guest Signature** (`31`, `text`, required): Type in the guest's digital signature.
 * **Property Address** (`6`, `text`, required): Enter the full address of the rental property.
 * **Reservation Dates** (`7`, `text`, required): Enter the check-in and check-out dates.
@@ -82,3 +83,11 @@ To complete this form, please follow these steps:
 * Please review each field carefully and ensure accuracy.
 * Make sure to agree on all terms before proceeding.
 * If you have any questions or concerns, please don't hesitate to reach out to the host.
+
+## Before publishing
+- The Cancellation Policy options (Flexible, Moderate, Strict, Super strict) are Airbnb platform terms. Make sure the tier selected here matches the cancellation policy set on the actual listing, so this off-platform agreement does not contradict the listing guests book from.
+- The Security Deposit, fee amounts, and Damage Policy fields are an agreement about money, not the payment itself. Confirm the amounts match what the host actually charges, and collect deposits through the platform rather than as a condition of signing this form.
+- Keep the Smoking, Pet, Noise, and Party policies consistent with the listing's published house rules (including Airbnb's party-and-events ban) so the guest does not see conflicting terms in two places.
+- Signatures on this form are typed names. Confirm both parties' identities against the booking and verify that your jurisdiction accepts an electronic signature for a short-term rental agreement before relying on it.
+- Short-term rentals are often subject to local licensing, occupancy-tax, and zoning rules. This form does not address those; the host remains responsible for complying with local requirements.
+- Reservation Dates is a single free-text field. Consider asking for separate structured check-in and check-out dates so both parties can see the exact stay dates and avoid ambiguity.

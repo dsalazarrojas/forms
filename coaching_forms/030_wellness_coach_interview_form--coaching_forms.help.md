@@ -1,30 +1,60 @@
-# wellness_coach_interview_form - Help Guide
+# Wellness Coaching Client Intake Form — Help Guide
+
 ## Purpose
-This form is designed to gather information from clients about their health and wellness history, medical history, and goals and objectives. It is intended to be used by a wellness coach to understand the client's needs and provide personalized guidance and support.
+This intake form collects the background your wellness coach needs before your first session. It is for new coaching clients and covers your goals, relevant health history, and how to reach you or someone close to you in an emergency. Your coach reviews your answers to plan safe, realistic sessions tailored to where you are starting from.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Start by providing your contact information, including your name, email address, and phone number.
-2. In the "Goals And Objectives" field, describe your goals and objectives for your wellness journey, such as improving physical health, mental well-being, or achieving a specific lifestyle goal.
-3. In the "Wellness History" field, provide a brief description of your current wellness history, including any previous experiences with wellness programs or services.
-4. If you have a referral from a wellness coach or healthcare professional, please provide the name and contact information of the person who referred you.
-5. In the "Medical History" fields, provide a brief description of your medical history, including any previous medical conditions, surgeries, or treatments.
-6. In the "Mental Health History" field, provide a brief description of your mental health history, including any previous mental health conditions, therapies, or treatments.
-7. In the "Health Risk Factors" field, describe any health risk factors that you are concerned about, such as family medical history, lifestyle habits, or environmental factors.
-8. In the "Wellness Coach Info" field, provide any relevant information about your current wellness coaching experience or qualifications.
-9. In the "Wellness Coach Experience" field, describe your experience in the wellness industry, including any relevant education, training, or certifications.
+1. Fill in your name, email, and optionally your phone number.
+2. Describe your main goals and any past experience working toward them.
+3. Share the health details you are comfortable with — medications, conditions, injuries, and stress or sleep notes are all optional but helpful.
+4. Answer the physical-activity clearance question and type the acknowledgment at the end.
 
 ## Field-by-Field Explanation
-* **Client Info (1)**: This field asks for your contact information, including your name, email address, and phone number.
-* **Goals And Objectives (2)**: This field is where you can describe your goals and objectives for your wellness journey, such as improving your physical health or mental well-being.
-* **Wellness History (3)**: This field asks for a brief description of your current wellness history, including any previous experiences with wellness programs or services.
-* **Wellness Coach Referral (4)**: If you have a referral from a wellness coach or healthcare professional, please provide the name and contact information of the person who referred you.
-* **Medical History (5)**: This field asks for a brief description of your medical history, including any previous medical conditions, surgeries, or treatments.
-* **Mental Health History (6)**: This field asks for a brief description of your mental health history, including any previous mental health conditions, therapies, or treatments.
-* **Medical History 2 (7)**: This field is similar to the "Medical History" field, and asks for a brief description of your medical history.
-* **Medical History 3 (8)**: This field is also similar to the "Medical History" field, and asks for a brief description of your medical history.
-* **Medical History 4 (9)**: This field is another "Medical History" field, and asks for a brief description of your medical history.
-* **Health Risk Factors (10)**: This field asks you to describe any health risk factors that you are concerned about, such as family medical history, lifestyle habits, or environmental factors.
-* **Wellness Coach Info (11)**: This field is where you can provide any relevant information about your current wellness coaching experience or qualifications.
-* **Wellness Coach Experience (12)**: This field is where you can describe your experience in the wellness industry, including any relevant education, training, or certifications.
+
+### **Full Name** (required)
+- **Text**: The name your coach should use when speaking with you.
+
+### **Email Address** (required)
+- **Email**: Used for session confirmations and follow-up resources.
+
+### **Phone Number** (optional)
+- **Text**: Only used if you ask for phone reminders or your coach needs to reach you urgently.
+
+### **Who referred you, if anyone?** (optional)
+- **Text**: Leave blank if you found us on your own.
+
+### **What are your main goals for wellness coaching?** (required)
+- **Text**: For example, better energy, stress management, weight goals, or building an exercise habit.
+
+### **Have you worked on these goals before?** (optional)
+- **Text**: Briefly describe past wellness programs, classes, or coaching and how they went.
+
+### **Are you currently taking any medications?** (optional)
+- **Text**: List names only if you are comfortable sharing. Your coach may adjust session intensity based on this.
+
+### **Do you have any allergies or ongoing health conditions?** (optional)
+- **Text**: Include anything a coach should know during sessions, such as asthma, diabetes, or food allergies.
+
+### **Any recent injuries, surgeries, or physical limitations?** (optional)
+- **Text**: Note anything that affects movement, even old injuries that still flare up.
+
+### **Is there anything you would like to share about stress, sleep, or mental well-being?** (optional)
+- **Text**: Optional and confidential. Sharing helps your coach plan realistic sessions.
+
+### **Any other health factors you are concerned about?** (optional)
+- **Text**: Family history, lifestyle habits, or environmental factors you want your coach to keep in mind.
+
+### **Has a healthcare provider cleared you for physical activity?** (required)
+- **Select One**: Yes, No, or Not Yet Asked. If you have a significant medical condition, ask your provider before starting.
+
+### **Emergency Contact Name and Phone** (optional)
+- **Text**: Someone we can call during sessions if needed, formatted as Name followed by phone number.
+
+### **Acknowledgment** (required)
+- **Text**: Type "I understand" to confirm you know that wellness coaching covers habits, fitness, and lifestyle guidance — it does not include diagnosis, treatment, or prescriptions.
+
+## Before Publishing
+- This form supports coaching; it is not a medical evaluation. Make sure your marketing and confirmation emails never imply diagnosis, treatment, or clinical outcomes.
+- You are collecting sensitive health information. Store submissions in a restricted system, set a retention period, and review your obligations under the health-privacy laws that apply to your practice before launch.
+- Route any disclosure of a serious condition to a licensed professional rather than handling it through coaching alone.
+- Encourage clients who answered "No" or "Not Yet Asked" on clearance to get provider approval before their first active session, and record what your policy is for that case.

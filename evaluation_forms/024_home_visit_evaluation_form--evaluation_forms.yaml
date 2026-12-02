@@ -1,186 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: home_visit_evaluation_form
+    title: Home Visit Evaluation Form
     pages:
     - id: 1
-      name: parent_name
-      label: Parent Name
-      hint: Enter your name
+      name: teacher_name
+      label: Teacher Name
+      hint: Enter the name of the teacher who conducted the home visit.
       type: text
       options: []
       required: true
     - id: 2
-      name: student_name
-      label: Student Name
-      hint: Enter student name
-      type: text
+      name: visit_date
+      label: Visit Date
+      hint: Select the date the home visit took place.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: visit_time
+      label: Visit Time
+      hint: Select the time the visit started, if you want to record it.
+      type: time
       options: []
       required: false
-    - id: 3
-      name: teacher_evaluation
-      label: Teacher Evaluation
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
     - id: 4
-      name: feedback
-      label: Feedback
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter the full name of the student whose home was visited.
       type: text
       options: []
       required: true
     - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: grade_level
+      label: Grade Level
+      hint: Enter the student's grade or class, for example Grade 5.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: school
+      label: School
+      hint: Enter the name of the school you represent.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: location
-      label: Location
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Enter the name of the parent or guardian you met during the visit.
       type: text
       options: []
       required: true
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
+      name: parent_contact
+      label: Parent or Guardian Contact
+      hint: Enter a phone number or email where the family can be reached for follow-up.
       type: text
       options: []
       required: false
     - id: 9
-      name: rating
-      label: Rating
-      hint: null
-      type: number
-      options: []
+      name: visit_purpose
+      label: Visit Purpose
+      hint: Select all the reasons for the home visit.
+      type: select_multiple
+      options:
+      - Discuss student progress
+      - Discuss behavior or attendance
+      - Share school information
+      - Strengthen family-school communication
+      - Other
       required: true
     - id: 10
-      name: submit
-      label: Submit
-      hint: null
+      name: discussion_points
+      label: Discussion Points
+      hint: Summarize what was discussed during the visit.
       type: text
       options: []
       required: true
     - id: 11
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 12
-      name: phone
-      label: Phone
-      hint: null
+      name: parent_feedback
+      label: Parent Feedback
+      hint: Note any concerns, questions, or feedback the parent or guardian raised.
       type: text
       options: []
-      required: true
+      required: false
+    - id: 12
+      name: home_support
+      label: Support Agreed at Home
+      hint: Describe any support the family agreed to provide at home, such as a study routine.
+      type: text
+      options: []
+      required: false
     - id: 13
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: school_support
+      label: Support Needed From School
+      hint: Describe any follow-up, resources, or services the school should provide.
+      type: text
       options: []
       required: false
     - id: 14
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: school
-      label: School
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: grade
-      label: Grade
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 17
-      name: teacher
-      label: Teacher
-      hint: null
+      name: follow_up_needed
+      label: Follow-Up Needed
+      hint: Indicate whether another visit or a follow-up contact is needed.
       type: select_one
       options:
-      - Teacher 1
-      - Teacher 2
-      - Teacher 3
+      - 'Yes'
+      - 'No'
       required: true
-    - id: 18
-      name: subject
-      label: Subject
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: parent_rating
-      label: Parent Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: teacher_rating
-      label: Teacher Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: parent_comments
-      label: Parent Comments
-      hint: null
+    - id: 15
+      name: follow_up_details
+      label: Follow-Up Details
+      hint: Describe the agreed next steps, who is responsible, and by when.
       type: text
       options: []
       required: false
-    - id: 22
-      name: teacher_comments
-      label: Teacher Comments
-      hint: null
+    - id: 16
+      name: visit_notes
+      label: Additional Notes
+      hint: Add any other observations or information worth recording from the visit.
       type: text
       options: []
       required: false
-    - id: 23
-      name: parent_suggestions
-      label: Parent Suggestions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: teacher_suggestions
-      label: Teacher Suggestions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: true

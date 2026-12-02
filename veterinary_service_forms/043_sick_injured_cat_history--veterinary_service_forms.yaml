@@ -12,40 +12,82 @@
 inputSchema:
   type: object
   properties:
-    title: sick_injured_cat_history
+    title: Sick and Injured Cat History Intake
     pages:
     - id: 1
-      name: pet_type
-      label: Cat Type
-      hint: null
+      name: owner_name
+      label: Owner Full Name
+      hint: Enter the cat owner's full name as it appears on file.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pet_breed
-      label: Breed
-      hint: null
+      name: owner_phone
+      label: Owner Phone Number
+      hint: Best number to reach you today, including area code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: health_complaints
-      label: Health Complaints
-      hint: null
+      name: cat_name
+      label: Cat Name
+      hint: Your cat's name or ID if the cat is a stray or colony cat.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: visit_date
-      label: Visit Date
-      hint: null
-      type: date
+      name: cat_age
+      label: Cat Age and Sex
+      hint: 'Example: 3 years, spayed female. Estimate if unknown.'
+      type: text
       options: []
       required: false
     - id: 5
-      name: veterinarian_comments
-      label: Veterinarian Comments
-      hint: null
+      name: cat_breed
+      label: Breed and Color Description
+      hint: 'Example: Domestic shorthair, orange tabby. Write "unknown/mixed" if unsure.'
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: visit_date
+      label: Visit Date
+      hint: Date you are bringing the cat to the clinic.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: chief_complaint
+      label: Main Reason for Visit
+      hint: Describe the primary concern in one or two sentences, such as vomiting, limping, wound, or not eating.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: symptom_onset
+      label: When Did Symptoms Begin?
+      hint: 'Example: Started yesterday morning, or has worsened over the past week.'
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: current_medications
+      label: Current Medications and Allergies
+      hint: List any medications, supplements, or known allergies. Write "none" if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: vaccination_history
+      label: Vaccination and Indoor or Outdoor Status
+      hint: 'Note last vaccines if known and whether the cat is indoor only, outdoor, or both.'
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: veterinarian_notes
+      label: Additional Notes for the Veterinarian
+      hint: Include appetite, litter box changes, behavior changes, or prior treatments you have tried.
       type: text
       options: []
       required: false

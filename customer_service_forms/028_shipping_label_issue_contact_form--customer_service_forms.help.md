@@ -1,33 +1,33 @@
-> **shipping_label_issue_contact_form - Help Guide**
+# Shipping Label Issue Report - Help Guide
 
 ## Purpose
-The shipping label issue contact form is designed to help customers report any issues or concerns they may have regarding their shipping labels. This form is used to gather information about the problem, the customer's contact details, and the follow-up status of the issue.
+
+This form is how you report a problem with a shipping label you generated through us — labels that won't print, show a wrong address, fail to scan, or were billed incorrectly. It's used by customers with a stuck or mislabeled shipment who need the label fixed, reissued, or refunded. It collects your order number, what went wrong, which carrier was involved, and how to reach you.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your contact information: Please fill in your contact person, email address, and phone number.
-2. Provide shipping order information: Enter the shipping order ID to help us identify the issue.
-3. Describe the problem: Briefly describe the issue you are experiencing with your shipping label.
-4. Attach any relevant documents: If you have any supporting documents or images related to the issue, please attach them.
-5. Choose your follow-up status: Select the status of the follow-up on the issue.
-6. Select the issue priority: Indicate the urgency of the issue, whether it's Low, Medium, or High.
-7. Add any additional information: If you have any other relevant information about the issue, please provide it.
+1. Pick the option that best describes your label problem.
+2. Give us your name and email (phone optional).
+3. Enter the order or shipment number from your confirmation email.
+4. Describe what happened, including whether any package is being held up.
+5. Tell us the carrier, when you noticed it, and how urgent it is.
+6. Submit once — we'll reply by email with the fix or a reprint.
 
 ## Field-by-Field Explanation
 
-* **Contact Person**: Enter your name and title/position.
-* **Email Address**: Enter your email address where we can contact you.
-* **Phone Number**: Enter your phone number for further communication.
-* **Shipping Order ID**: Enter the ID of the shipping order related to the issue.
-* **Issue Description**: Describe the problem you are experiencing with your shipping label.
-* **Attachments**: If you have any relevant documents or images, attach them to help us understand the issue.
-* **Attachments Files**: List the file names of the attached documents or images.
-* **Issue Priority**: Select the urgency of the issue, whether it's Low, Medium, or High.
-* **Follow Up Status**: Indicate the status of the follow-up on the issue, whether it's Not Followed Up, Followed Up, Followed Up - Scheduled, or Followed Up - Completed.
-* **Follow Up Date**: Enter the date when the follow-up was made.
-* **Follow Up Time**: Enter the time when the follow-up was made.
-* **Customer Service Team**: Enter the name of the customer service team member responsible for the issue.
-* **Customer Service Agent**: Enter the name of the customer service agent handling the issue.
+* **What's wrong with your label?** (`contact_form`, select_one, required): Routes your report to the right specialist — printing problems, address errors, scan failures, billing questions, and voided labels each have different fixes.
+* **Your name** (`contact_person`, text, required): Who we reply to.
+* **Email address** (`email_address`, email, required): Where the corrected or reissued label is sent.
+* **Phone number (optional)** (`phone_number`, text, optional): For issues a specialist needs to walk through live.
+* **Order or shipment number** (`shipping_order_id`, text, required): Pulls up your exact label; without it we may need an extra round of emails to find your order.
+* **Describe what happened** (`issue_description`, text, required): What you saw versus what you expected, and whether a package is currently stuck.
+* **Which carrier were you using?** (`attachments`, select_one, optional): Reprint and void procedures differ by carrier, so this speeds up the fix.
+* **When did you first notice the problem?** (`attachment_files`, date, optional): Helps us match the issue to the right label version.
+* **How urgent is this?** (`issue_priority`, select_one, optional): High means a package can't ship today; Medium means delayed but not today; Low covers billing questions and non-urgent fixes.
 
-Note: The fields marked as "text" can be filled with any relevant information, while "email" and "date" fields require the corresponding type of input. The "select_one" fields have predefined options.
+## Before Publishing
+
+- State your actual reprint/refund policy for unused and misprinted labels before launch — don't let the form imply refunds are automatic if they're reviewed case by case.
+- This form can't accept file uploads: if customers commonly need to send photos of bad labels, add an upload channel (or an email address for photos) to the confirmation message.
+- Only promise response times in your autoresponder that match real staffing; urgent reports should route to whoever can actually act same-day.
+- Never ask for payment card details here — refunds should be issued to the original payment method on file, not collected through this form.

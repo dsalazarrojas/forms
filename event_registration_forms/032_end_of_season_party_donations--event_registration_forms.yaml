@@ -1,102 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: end_of_season_party_donations
+    title: End of Season Party Donation Form
     pages:
     - id: 1
-      name: donation_amount
-      label: Donation Amount
-      hint: null
-      type: number
+      name: intro_note
+      label: About the End-of-Season Party
+      hint: Our end-of-season celebration brings everyone together for food,
+        awards, and the season slideshow. Donations cover the venue, catering,
+        and trophies - every bit helps, and helping hands are welcome too.
+      type: note
       options: []
       required: false
     - id: 2
+      name: donor_name
+      label: Your Name
+      hint: So we can say thank you (or keep you anonymous - your choice
+        below).
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: We send your confirmation and the party details here.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number (optional)
+      hint: Only if we need to coordinate an item you are bringing.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: donation_type
+      label: How Would You Like to Contribute?
+      hint: Pick the option that fits best.
+      type: select_one
+      options:
+      - Money toward the party fund
+      - A food or drink item
+      - A raffle or door prize
+      - Helping with setup or cleanup
+      required: true
+    - id: 6
+      name: donation_amount
+      label: Contribution Amount
+      hint: Only for money contributions - enter a number without currency
+        symbols. Suggested chips are $10, $25, or $50, but any amount helps.
+      type: number
+      options: []
+      required: false
+    - id: 7
       name: donation_currency
-      label: Donation Currency
-      hint: null
+      label: Currency
+      hint: Only needed for money contributions.
       type: select_one
       options:
       - USD
       - CAD
       - EUR
-      required: true
-    - id: 3
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - PayPal
-      - Stripe
-      - Bank Transfer
-      required: true
-    - id: 4
-      name: name_on_card
-      label: Name on Card
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
       required: false
     - id: 8
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
+      name: payment_method
+      label: Preferred Way to Give Money
+      hint: We confirm the details by email; please do not send card numbers
+        through this form.
+      type: select_one
+      options:
+      - Cash at the clubhouse
+      - Bank transfer (details sent by email)
+      - Online payment link (sent by email)
       required: false
     - id: 9
-      name: state
-      label: State
-      hint: null
+      name: item_description
+      label: What Are You Bringing or Providing?
+      hint: For food or prizes - for example "two dozen cookies", "a gift
+        basket", "a family pass to the pool". Note any allergens in your dish.
       type: text
       options: []
       required: false
     - id: 10
-      name: zip_code
-      label: Zip Code
-      hint: null
-      type: text
-      options: []
+      name: volunteer_windows
+      label: When Can You Help?
+      hint: Select all that work if you offered a hand.
+      type: select_multiple
+      options:
+      - Setup (morning of the party)
+      - During the party (food table, games)
+      - Cleanup (afterward)
       required: false
     - id: 11
-      name: country
-      label: Country
-      hint: null
-      type: text
-      options: []
+      name: attending
+      label: Will You Be at the Party?
+      hint: Helps us plan food quantities.
+      type: select_one
+      options:
+      - Yes, I will be there
+      - Maybe
+      - No, but I still want to contribute
       required: false
     - id: 12
-      name: comment
-      label: Comment
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: anonymous_donation
+      label: Thank-You Listing
+      hint: We publish a thank-you board at the party and in the newsletter.
+      type: select_one
+      options:
+      - List my name - I am happy to be thanked publicly
+      - Keep my contribution anonymous
+      required: true
     - id: 13
-      name: donor_info
-      label: Donor Information
-      hint: null
+      name: comment
+      label: Anything Else?
+      hint: Allergen details, questions, or messages for the organizers.
       type: text
       options: []
       required: false

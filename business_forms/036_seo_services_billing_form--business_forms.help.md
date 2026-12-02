@@ -1,43 +1,28 @@
-# seo_services_billing_form - Help Guide
+# SEO Services Billing Form - Help Guide
 ## Purpose
-The SEO services billing form is a tool to create and manage SEO services bills, ensuring accurate and efficient billing processes.
+This form creates and tracks invoices for SEO and related marketing services. It is used by agencies, freelancers, or internal marketing teams to bill clients for work such as audits, on-page optimization, content, and link building. Each submission captures who was billed, what was delivered, when it was invoiced, and how payment should be made.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-- Select the type of service you're billing for from the "Service Type" field.
-- Enter the client's name in the "Client Name" field.
-- Provide a brief description of the service details in the "Service Details" field.
-- Select the payment method from the "Payment Method" field.
-- Enter the date of the invoice in the "Invoice Date" field.
-- Enter the date when the payment is due in the "Payment Due Date" field.
-- Enter the value of the invoice in the "Invoice Value" field.
-- Select the billing cycle (Monthly, Quarterly, Yearly) from the "Billing Cycle" field.
-- Choose the status of the service from the "Service Status" field.
-- Add any additional note or comments about the bill in the "Note" field.
-- Enter the client's email address in the "Email" field.
-- Enter the client's phone number in the "Phone" field.
-- Enter the billing address, city, state, and zip code for the client in their respective fields.
+Gather the client's billing contact, the scope of work for the period, and the agreed amount before you start. Fill in client details, select the service type and billing cycle, enter invoice and due dates, and confirm the total amount. Use the notes field for PO numbers, discounts, or wire instructions if needed.
 
 ## Field-by-Field Explanation
-
-* **Service Type** (Select One: SEO Services, Content Creation, Social Media Marketing): Select the type of service you are billing for.
-* **Client Name** (Text): Enter the name of the client you are billing.
-* **Service Details** (Text): Briefly describe the service details or any special notes about the bill.
-* **Payment Method** (Select One: Credit Card, PayPal, Bank Transfer): Choose the method by which the payment will be made.
-* **Invoice Date** (Date): Enter the date of the invoice.
-* **Payment Due Date** (Date): Enter the date when the payment is due.
-* **Invoice Value** (Number): Enter the value of the invoice.
-* **Billing Cycle** (Select Multiple: Monthly, Quarterly, Yearly): Select the billing cycle (frequency).
-* **Service Status** (Select One: Pending, In Progress, Complete): Choose the status of the service.
-* **Note** (Note): Add any additional note or comments about the bill.
-* **Email** (Email): Enter the client's email address.
-* **Phone** (Text): Enter the client's phone number.
-* **Billing Address** (Text): Enter the billing address for the client.
-* **Billing City** (Text): Enter the billing city for the client.
-* **Billing State** (Text): Enter the billing state for the client.
-* **Billing Zip** (Text): Enter the billing zip code for the client.
+* **Service Type** (Select One, required): Choose the category that best matches the work being billed this period.
+* **Client Name** (Text, required): Full name of the person or company receiving the invoice.
+* **Client Email** (Email, required): Where the invoice and payment receipt should be sent.
+* **Client Phone** (Text, optional): Backup contact for billing questions.
+* **Service Details** (Text, required): Short description of deliverables, e.g., "April monthly retainer — 4 blog posts, keyword tracking, technical fixes."
+* **Billing Cycle** (Select One, required): How often the client is billed for this service.
+* **Invoice Date** (Date, required): The date the invoice is issued.
+* **Payment Due Date** (Date, required): When payment is expected.
+* **Invoice Amount** (Number, required): Total due for this invoice. Enter numbers only; add currency or tax notes in Additional Notes if needed.
+* **Payment Method** (Select One, optional): The method the client will use to pay.
+* **Service Status** (Select One, optional): Current delivery status for reference.
+* **Billing Address / City / State or Province / ZIP or Postal Code** (Text, optional): Complete address to appear on the invoice.
+* **Additional Notes** (Note, optional): PO numbers, discounts, late-fee terms, or payment instructions.
 
 ## Tips
-- Ensure that you have all the necessary information before filling out the form.
-- Double-check the form for any errors or discrepancies.
-- Review the form thoroughly to avoid any confusion or miscommunication with clients.
+* Double-check that the billing contact email is current before sending — most payment delays come from invoices going to the wrong inbox.
+* Keep service descriptions specific enough that the client can match the bill to the work without asking for clarification.
+
+## Before Publishing
+Tailor the service types and payment methods to what you actually offer, and connect this form to your real invoicing workflow so submitted amounts flow into your accounting system. Confirm that your billing terms, tax handling, and any late-fee language in the notes match your signed agreement with the client. Do not present this form as a tax invoice or imply it satisfies accounting or VAT requirements unless your finance team has reviewed it. Store billing addresses and contact details securely and retain invoices according to your organization's record-keeping policy.

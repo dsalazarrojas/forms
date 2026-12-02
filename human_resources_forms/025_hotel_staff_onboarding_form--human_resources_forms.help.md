@@ -1,34 +1,35 @@
-# hotel_staff_onboarding_form - Help Guide
+# Hotel Staff Onboarding Form - Help Guide
 ## Purpose
-The hotel staff onboarding form is designed to gather information about new employees in the hotel industry. It is typically completed by the employee's manager or HR representative during the onboarding process.
+This form is used by a hotel manager or HR representative to collect the basic information needed to onboard a new employee. It captures the employee's job details (department, title, start date), an emergency contact who can be reached on the employee's behalf, and the manager who will supervise them. It ends with signatures confirming that the information provided is accurate. The details gathered here become the starting point for the employee's personnel record and other onboarding steps.
 
 ## How To Complete This Form
-- Please review each section carefully and fill in the required information for your new employee.
-- Ensure that you complete all fields accurately and thoroughly.
+1. Complete the employee section first — name, ID (if issued), start date, department, and job title.
+2. Enter the emergency contact's name, relationship, and phone number. Email and address are optional.
+3. Enter the manager's details, including a phone number or email where they can be reached.
+4. Enter the employee's name in the Employee Signature field and the manager's name in the Manager Signature field to confirm the record is accurate, then submit.
 
 ## Field-by-Field Explanation
 
-* **Employee Info (1)** (`Employee Info`, `text`, required/optional): This section is used to capture the employee's personal details. Please enter the employee's name and any other relevant information.
-* **Emergency Contact (2)** (`emergency_contact`, `text`, optional): This section is used to gather information about the employee's emergency contact. Please enter the name and any other relevant details.
-* **Relationship with Emergency Contact (3)** (`emergency_contact_relationship`, `select_one`, optional): Please select the relationship of the emergency contact to the employee, such as John (father), Jane (mother), etc.
-* **Emergency Contact Relationship Other (4)** (`emergency_contact_relationship_other`, `text`, optional): This field is used to describe any other relationship the emergency contact may have with the employee.
-* **Emergency Contact Phone (5)** (`emergency_contact_phone`, `text`, optional): Please enter the emergency contact's phone number.
-* **Emergency Contact Email (6)** (`emergency_contact_email`, `email`, optional): Please enter the emergency contact's email address.
-* **Emergency Contact Address (7)** (`emergency_contact_address`, `text`, optional): This field is used to gather the emergency contact's address.
-* **Manager Info (8)** (`manager_info`, `text`, optional): This section is used to capture the manager's personal details. Please enter the manager's name and any other relevant information.
-* **Manager Name (9)** (`manager_name`, `text`, optional): Please enter the manager's name.
-* **Manager Phone (10)** (`manager_phone`, `text`, optional): Please enter the manager's phone number.
-* **Manager Email (11)** (`manager_email`, `email`, optional): Please enter the manager's email address.
-* **Manager Relationship (12)** (`manager_relationship`, `select_one`, optional): Please select the relationship of the manager to the employee, such as Direct (e.g., team lead), Indirect (e.g., department head).
-* **Manager Relationship Other (13)** (`manager_relationship_other`, `text`, optional): This field is used to describe any other relationship the manager may have with the employee.
-* **Emergency Contact Note (14)** (`emergency_contact_note`, `note`, optional): Please enter any note about the emergency contact.
-* **Manager Note (15)** (`manager_note`, `note`, optional): Please enter any note about the manager.
-* **Employee Signature (16)** (`employee_signature`, `text`, optional): Please sign this form to confirm that the information is accurate.
-* **Manager Signature (17)** (`manager_signature`, `text`, optional): The manager should sign this form to confirm that the information is accurate.
-* **Date of Joining (18)** (`date_of_joining`, `date`, optional): Please enter the date the employee joined the hotel.
-* **Date of Termination (19)** (`date_of_termination`, `date`, optional): Please enter the date the employee terminated.
-* **Department (20)** (`department`, `text`, optional): Please enter the department the employee belongs to.
-* **Job Title (21)** (`job_title`, `text`, optional): Please enter the job title of the employee.
-* **Employee ID (22)** (`employee_id`, `number`, optional): Please enter the employee ID.
-* **Employee Status (23)** (`employee_status`, `text`, optional): Please enter the employee's status.
-* **Employee Notes (24)** (`employee_notes`, `note`, optional): Please enter any notes about the employee.
+* **Employee Name**: \* (required) — Enter the full name of the new employee as it should appear on their personnel records.
+* **Employee ID**: (optional) — Enter the employee ID assigned to the new hire, if one has been issued yet.
+* **Date of Joining**: \* (required) — Enter the date the employee starts or started with the hotel.
+* **Department**: \* (required) — Enter the department the employee will work in, such as Front Office, Housekeeping, or Food and Beverage.
+* **Job Title**: \* (required) — Enter the employee's job title, such as Front Desk Agent or Housekeeping Supervisor.
+* **Employee Status**: (optional) — Choose "New hire", "Onboarding in progress", or "Onboarded" to reflect the current stage.
+* **Emergency Contact Name**: \* (required) — Enter the full name of the person to contact in an emergency.
+* **Emergency Contact Relationship**: \* (required) — Choose how the emergency contact is related to the employee.
+* **Relationship Other**: (optional) — If you chose "Other", describe the relationship.
+* **Emergency Contact Phone**: \* (required) — Enter a phone number where the emergency contact can be reached.
+* **Emergency Contact Email**: (optional) — Enter an email address for the emergency contact.
+* **Emergency Contact Address**: (optional) — Enter the emergency contact's home address.
+* **Manager Name**: \* (required) — Enter the full name of the employee's manager.
+* **Manager Phone**: (optional) — Enter a phone number for the manager.
+* **Manager Email**: \* (required) — Enter the manager's email address.
+* **Manager Relationship**: (optional) — Choose whether the manager is the employee's direct or indirect supervisor.
+* **Manager Relationship Other**: (optional) — Describe the reporting relationship if it is not direct or indirect.
+* **Employee Signature**: \* (required) — Enter the employee's name to confirm the details are accurate.
+* **Manager Signature**: \* (required) — Enter the manager's name to confirm the details are accurate.
+* **Employee Notes**: (optional) — Add any additional notes about the employee or the onboarding process.
+
+## Before Publishing
+Before publishing this form, confirm who will review the records it produces. Onboarding records contain personal information about the employee, their emergency contact, and their manager — make sure you have a legitimate reason to collect each item, know who can access the record, and have a retention period for it. This form records the information HR provides during onboarding; it does not by itself satisfy employment, tax, or labor-law paperwork (such as eligibility verification or tax withholding forms), and it is not a substitute for those processes. Check that the department, status, and relationship options match how your hotel organizes roles, and confirm the "employee signature" text field meets your practice or whether a real signature capture is required for personnel files.

@@ -1,226 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: overhead_cost_assessment_quiz
+    title: Overhead Cost Assessment Quiz for Small Businesses
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: About This Quiz
+      hint: Read this overview before you begin the assessment.
       type: note
       options: []
       required: false
     - id: 2
-      name: what_is_the_overhead
-      label: what is the overhead
-      hint: null
+      name: participant_role
+      label: What is your role in the business?
+      hint: Select the option that best describes your responsibilities.
+      type: select_one
+      options:
+      - Owner / Founder
+      - Finance / Accounting
+      - Operations Manager
+      - Department Lead
+      - Other
+      required: true
+    - id: 3
+      name: overhead_definition
+      label: Which best describes overhead costs?
+      hint: Choose the most accurate definition.
+      type: select_one
+      options:
+      - Ongoing indirect expenses not tied to a specific product or service (rent, utilities, insurance)
+      - Direct materials used to build a product
+      - One-time startup investments only
+      - Customer payments and deposits
+      required: true
+    - id: 4
+      name: overhead_categories
+      label: Which overhead categories apply to your business? (select all that apply)
+      hint: Check every category where you incur regular costs.
+      type: select_multiple
+      options:
+      - Rent or Lease Payments
+      - Utilities (Electricity, Water, Internet)
+      - Insurance Premiums
+      - Administrative and Support Salaries
+      - Software Subscriptions and Licenses
+      - Marketing and Advertising
+      - Equipment Maintenance
+      - None of the Above
+      required: false
+    - id: 5
+      name: tracking_method
+      label: How do you currently track overhead costs?
+      hint: Select your primary tracking method.
+      type: select_one
+      options:
+      - Accounting Software (QuickBooks, Xero, etc.)
+      - Spreadsheet (Excel / Google Sheets)
+      - Manual Records / Paper
+      - Cost Accounting System / ERP
+      - We Do Not Track Overhead Separately
+      required: true
+    - id: 6
+      name: tracking_frequency
+      label: How often do you review overhead spending?
+      hint: Choose the frequency closest to your current practice.
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Annually
+      - Rarely or Never
+      required: true
+    - id: 7
+      name: allocation_method
+      label: How do you allocate overhead to products or projects?
+      hint: Select the method you use most often.
+      type: select_one
+      options:
+      - Percentage of Direct Labor Hours
+      - Percentage of Machine Hours
+      - Evenly Across All Products
+      - Activity-Based Costing
+      - We Do Not Allocate Overhead
+      required: false
+    - id: 8
+      name: challenge_area
+      label: What is your biggest overhead management challenge?
+      hint: Pick the one challenge you would most like to solve.
+      type: select_one
+      options:
+      - Identifying Hidden Overhead Costs
+      - Allocating Costs Accurately
+      - Controlling Rising Expenses
+      - Forecasting Future Overhead
+      - Reporting Overhead to Stakeholders
+      required: false
+    - id: 9
+      name: overhead_percentage
+      label: Approximately what share of total costs is overhead?
+      hint: Give your best estimate — this helps gauge cost structure awareness.
+      type: select_one
+      options:
+      - Less Than 10%
+      - 10% to 25%
+      - 26% to 50%
+      - More Than 50%
+      - Not Sure
+      required: false
+    - id: 10
+      name: cost_control_action
+      label: Describe one overhead cost you would like to reduce and how
+      hint: 'Example: Reduce software subscriptions by consolidating tools.'
       type: text
       options: []
       required: false
-    - id: 3
-      name: tracking_method
-      label: tracking method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: overhead_categories
-      label: overhead categories
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: challenge_area
-      label: challenge area
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: tracking_frequency
-      label: tracking frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: overhead_costs
-      label: overhead costs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: tracking_methods_2
-      label: tracking methods 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: tracking_methods_3
-      label: tracking methods 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: tracking_methods_4
-      label: tracking methods 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 11
-      name: overhead_costs_2
-      label: overhead costs 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: overhead_costs_3
-      label: overhead costs 3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: tracking_methods_5
-      label: tracking methods 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: tracking_methods_6
-      label: tracking methods 6
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: tracking_methods_7
-      label: tracking methods 7
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: tracking_methods_8
-      label: tracking methods 8
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: tracking_methods_9
-      label: tracking methods 9
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: tracking_methods_10
-      label: tracking methods 10
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: challenge_areas_2
-      label: challenge areas 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: challenge_areas_3
-      label: challenge areas 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: challenge_areas_4
-      label: challenge areas 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: challenge_areas_5
-      label: challenge areas 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: challenge_areas_6
-      label: challenge areas 6
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: challenge_areas_7
-      label: challenge areas 7
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: challenge_areas_8
-      label: challenge areas 8
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: contact_email
+      label: Email for quiz results
+      hint: We'll send your assessment summary here. Use a work email.
+      type: email
+      options: []
       required: false

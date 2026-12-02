@@ -4,76 +4,83 @@ inputSchema:
     title: Employer Branding Self-Assessment
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: intro_note
+      label: About This Assessment
+      hint: Rate your honest perceptions of our employer brand. Your answers are anonymous unless you choose to share your contact details.
       type: note
       options: []
       required: false
     - id: 2
-      name: introduction
+      name: current_thoughts
       label: What are your current thoughts about the company's employer brand?
-      hint: null
+      hint: Share your overall impression in a few sentences — what comes to mind first about working here?
       type: text
       options: []
       required: false
     - id: 3
-      name: introduction
+      name: brand_rating
       label: How would you rate the company's employer brand right now?
-      hint: null
+      hint: Choose the option that best matches how you feel today.
       type: select_one
       options:
       - Excellent
       - Good
       - Fair
       - Poor
-      required: false
+      required: true
     - id: 4
-      name: introduction
-      label: What are three key strengths of the company's employer brand?
-      hint: null
+      name: key_strengths
+      label: Which aspects of the employer brand are the strongest?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - company culture
-      - employee experience
-      - employer brand reputation
-      required: false
+      - Company culture
+      - Employee experience
+      - Compensation and benefits
+      - Career development
+      - Leadership and management
+      - Work-life balance
+      - Brand reputation
+      required: true
     - id: 5
-      name: introduction
-      label: What are three key areas for improvement?
-      hint: null
+      name: improvement_areas
+      label: Which areas most need improvement?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - company culture
-      - employee experience
-      - employer brand reputation
-      required: false
+      - Company culture
+      - Employee experience
+      - Compensation and benefits
+      - Career development
+      - Leadership and management
+      - Work-life balance
+      - Brand reputation
+      required: true
     - id: 6
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: respondent_email
+      label: Email Address (Optional)
+      hint: Only add your email if you are happy to be contacted about your responses.
       type: email
       options: []
       required: false
     - id: 7
-      name: contact
+      name: role_in_company
       label: What is your role in the company?
-      hint: null
+      hint: Enter your job title or the role you hold.
       type: text
       options: []
       required: false
     - id: 8
-      name: contact
+      name: department
       label: What is your department?
-      hint: null
+      hint: Enter the team or department you work in.
       type: text
       options: []
       required: false
     - id: 9
-      name: contact
-      label: Which of the following best describes your work relationship with this
-        company?
-      hint: null
+      name: work_relationship
+      label: How would you describe your work relationship with this company?
+      hint: Choose the option that best describes your situation.
       type: select_one
       options:
       - Current employee
@@ -82,9 +89,9 @@ inputSchema:
       - Other
       required: false
     - id: 10
-      name: contact
+      name: preferred_contact
       label: How do you prefer to be contacted about this survey?
-      hint: null
+      hint: Choose how you would like us to reach out if we have follow-up questions.
       type: select_one
       options:
       - Email
@@ -93,10 +100,9 @@ inputSchema:
       - Other
       required: false
     - id: 11
-      name: contact
-      label: Do you have any other comments about this survey or the company's employer
-        brand?
-      hint: null
+      name: additional_comments
+      label: Do you have any other comments about this survey or the company's employer brand?
+      hint: Add anything else you would like the people team to know.
       type: text
       options: []
       required: false

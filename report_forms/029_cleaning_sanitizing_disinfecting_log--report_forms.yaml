@@ -17,7 +17,7 @@ inputSchema:
       - id: 1
         name: section_header_facility
         label: -- Facility Information --
-        hint: null
+        hint: Identify the facility where the cleaning work took place.
         type: note
         options: []
         required: false
@@ -45,7 +45,7 @@ inputSchema:
       - id: 5
         name: section_header_log
         label: -- Log Information --
-        hint: null
+        hint: Record when the work happened and who performed it.
         type: note
         options: []
         required: false
@@ -87,7 +87,7 @@ inputSchema:
       - id: 11
         name: section_header_products
         label: -- Products Used --
-        hint: null
+        hint: List the disinfectants, sanitizers, and PPE used for the job.
         type: note
         options: []
         required: false
@@ -144,14 +144,14 @@ inputSchema:
       - id: 18
         name: section_header_areas
         label: -- Areas Sanitized --
-        hint: null
+        hint: Mark each area and surface that was sanitized during the shift.
         type: note
         options: []
         required: false
       - id: 19
         name: entryways
         label: Entryways and Doorways
-        hint: null
+        hint: Were entryways and doorways sanitized?
         type: select_one
         options:
           - Sanitized
@@ -162,7 +162,7 @@ inputSchema:
       - id: 20
         name: bathrooms
         label: Bathrooms
-        hint: null
+        hint: Were the bathrooms sanitized?
         type: select_one
         options:
           - Sanitized
@@ -173,7 +173,7 @@ inputSchema:
       - id: 21
         name: break_rooms
         label: Break/Rest Rooms
-        hint: null
+        hint: Were the break and rest rooms sanitized?
         type: select_one
         options:
           - Sanitized
@@ -184,7 +184,7 @@ inputSchema:
       - id: 22
         name: offices
         label: Offices and Workstations
-        hint: null
+        hint: Were the offices and workstations sanitized?
         type: select_one
         options:
           - Sanitized
@@ -195,7 +195,7 @@ inputSchema:
       - id: 23
         name: conference_rooms
         label: Conference and Meeting Rooms
-        hint: null
+        hint: Were the conference and meeting rooms sanitized?
         type: select_one
         options:
           - Sanitized
@@ -206,7 +206,7 @@ inputSchema:
       - id: 24
         name: hallways
         label: Hallways and Common Areas
-        hint: null
+        hint: Were hallways and common areas sanitized?
         type: select_one
         options:
           - Sanitized
@@ -227,7 +227,7 @@ inputSchema:
       - id: 26
         name: section_header_details
         label: -- Specific Surfaces Treated --
-        hint: null
+        hint: List the individual items and surfaces you sanitized.
         type: note
         options: []
         required: false
@@ -241,7 +241,7 @@ inputSchema:
       - id: 28
         name: section_header_quality
         label: -- Quality and Verification --
-        hint: null
+        hint: Record how the work was checked and any issues found.
         type: note
         options: []
         required: false

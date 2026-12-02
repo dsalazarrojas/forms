@@ -1,62 +1,56 @@
 # Electrical Load Calculation Form - Help Guide
+
 ## Purpose
-This form is designed to collect necessary information for electrical load calculations.
+
+This form collects the information an electrical engineer uses to determine the service and feeder size for a building or dwelling, based on the connected electrical loads. It captures the project location, service voltage, floor area, and the individual loads such as general lighting, small appliance circuits, cooking equipment, dryer, water heater, HVAC, and motors. The engineer records the computed total load in amps and the selected service or feeder size to support the electrical design.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in all required fields with accurate information.
-2. Review each field for correctness and relevance.
-3. Ensure you have the necessary permissions or access to complete this form.
+1. Enter the project name and address, the date, and the name of the engineer performing the calculation.
+2. Select the service voltage and enter the heated floor area of the building or dwelling.
+3. Enter each connected load in volt-amperes in the corresponding fields, adding zero or leaving blank where a load does not apply.
+4. Apply the applicable demand factors and record the computed total load in amps, then note the service or feeder size selected.
+5. Add any assumptions or notes, and enter an engineer email for follow-up, then submit.
 
 ## Field-by-Field Explanation
 
-* **electrical_load_calculation_form_first_page** (Page 1): This is the introductory page of the form where you will start collecting information for the electrical load calculation.
-* **input1_label** (input1): A text field for you to input a relevant value.
-	+ Example: Enter a value that makes sense for your calculation.
-* **input2_label** (input2): Another text field for more information.
-	+ Example: Provide additional details if needed.
-* **select_one_label** (select_one): A dropdown menu to select one option.
-	+ Example: Choose the relevant option for your calculation.
-* **select_multiple_label** (select_multiple): A dropdown menu to select multiple options.
-	+ Example: Select all relevant options for your calculation.
-* **input3_label** (input3): A numerical field for specific calculations.
-	+ Example: Enter a number for your calculation.
-* **input4_label** (input4): Another numerical field for more calculations.
-	+ Example: Enter another number for your calculation.
-* **input5_label** (input5): A numerical field for specific calculations.
-	+ Example: Enter a number for your calculation.
-* **date_label** (date): A date field for scheduling purposes.
-	+ Example: Enter a date relevant to your calculation.
-* **time_label** (time): A time field for scheduling purposes.
-	+ Example: Enter a time relevant to your calculation.
-* **note_label** (note): A text field for any additional notes.
-	+ Example: Enter any additional information or comments.
-* **email_label** (email): An email field for contact information.
-	+ Example: Enter your email address for contact.
-* **phone_label** (phone): A text field for phone number.
-	+ Example: Enter your phone number for contact.
-* **input6_label** (input6): A text field for more information.
-	+ Example: Enter more details if needed.
-* **input7_label** (input7): Another text field for more details.
-	+ Example: Provide additional information for your calculation.
-* **input8_label** (input8): A text field for specific details.
-	+ Example: Enter specific details for your calculation.
-* **input9_label** (input9): A text field for more details.
-	+ Example: Enter more details if needed.
-* **select_one_2_label** (select_one_2): A dropdown menu to select one option.
-	+ Example: Choose the relevant option for your calculation.
-* **select_multiple_2_label** (select_multiple_2): A dropdown menu to select multiple options.
-	+ Example: Select all relevant options for your calculation.
-* **input10_label** (input10): A text field for more details.
-	+ Example: Enter more details if needed.
-* **input11_label** (input11): Another text field for more details.
-	+ Example: Provide additional information for your calculation.
-* **input12_label** (input12): A text field for more details.
-	+ Example: Enter more details for your calculation.
-* **input13_label** (input13): A text field for specific details.
-	+ Example: Enter specific details for your calculation.
-* **date_2_label** (date_2): A date field for scheduling purposes.
-	+ Example: Enter a date relevant to your calculation.
-* **time_2_label** (time_2): A time field for scheduling purposes.
-	+ Example: Enter a time relevant to your calculation.
+* **Project Name**: The name of the project or building the calculation is for.
+	+ Enter a name that identifies the project.
+* **Project Address**: The street address of the project site.
+	+ Enter the full address.
+* **Calculation Date**: The date the load calculation is performed.
+	+ Select today's date or the date of the calculation.
+* **Engineer Name**: The engineer performing the calculation.
+	+ Enter the responsible engineer's name.
+* **Service Voltage**: The nominal service voltage.
+	+ Choose the applicable value, such as 120/240V or 120/208V.
+* **Heated Area (Square Feet)**: The heated floor area.
+	+ Enter the area in square feet used for the general lighting load.
+* **General Lighting And Receptacle Load (VA)**: The general lighting and receptacle load in volt-amperes.
+	+ Enter the calculated value based on the area and applicable unit loads.
+* **Small Appliance And Laundry Load (VA)**: The small appliance and laundry circuit load.
+	+ Enter the value if these circuits are present.
+* **Cooking Equipment Load (VA)**: The electric range or cooking equipment load.
+	+ Enter the load for the cooking equipment installed.
+* **Clothes Dryer Load (VA)**: The electric clothes dryer load.
+	+ Enter the load if an electric dryer is installed.
+* **Water Heater Load (VA)**: The electric water heater load.
+	+ Enter the load if an electric water heater is installed.
+* **HVAC Load (VA)**: The heating, ventilation, and air conditioning load.
+	+ Enter the largest of the heating or cooling loads as applicable.
+* **Motor And Other Loads (VA)**: Any motor or miscellaneous loads.
+	+ Enter additional loads not covered by the fields above.
+* **Computed Total Load (Amps)**: The total demand load after applying demand factors.
+	+ Enter the computed total in amperes.
+* **Service Or Feeder Size (Amps)**: The service or feeder size selected.
+	+ Enter the rating selected based on the calculated load.
+* **Engineer Email**: An email for questions about the calculation.
+	+ Provide an email if follow-up is needed.
+* **Notes**: Assumptions, demand factors, or other details.
+	+ Record any assumptions used in the calculation.
+
+## Before Publishing
+
+This form is a data-collection and documentation tool for engineers; it does not itself perform a load calculation, and it should not be presented as a substitute for a calculation performed and verified by a qualified, licensed engineer. Do not claim that completing the form ensures compliance with the National Electrical Code or any local electrical code. Values entered should reflect actual equipment and applicable demand factors, and the computed result should be reviewed against code requirements before any service sizing is relied upon. Because this form relates to electrical safety, work with a licensed engineer and the local authority having jurisdiction rather than treating the form's output as final approval.
+
+Note: This help guide is intended to be concrete, concise, and practical. If any field label is unclear, the explanation is based on the best-effort interpretation of the field's purpose.

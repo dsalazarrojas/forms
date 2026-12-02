@@ -1,76 +1,33 @@
-# customer_support_escalation_request_form - Help Guide
+# Customer Support Escalation Request Form - Help Guide
 
 ## Purpose
-The customer support escalation request form is designed to collect information about customer support issues that require escalation to a higher level of support or resolution. This form helps to provide detailed information to support teams to efficiently resolve the issue.
+This form lets support staff escalate a customer issue that needs senior attention or faster resolution. It is used by frontline agents, team leads, and escalation managers to document the customer, the issue, and prior handling. The form collects requester and customer contact, issue type and priority, dates and ticket references, and a description of what has been tried and what outcome is needed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Fill in all required fields.
-2.  Select the type of issue that best describes the problem.
-3.  Provide a detailed description of the issue.
-4.  Attach any relevant files or documents.
-5.  Enter the customer's email address.
-6.  Enter the support team's email address and phone number.
-7.  Select the issue date and time.
-8.  Choose the priority level of the issue.
-9.  Select the category of the issue.
-10. Enter any additional comments about the issue.
+1. Enter your name and email and the customer name and optional email.
+2. Select the issue type and priority and enter the date the issue was first reported and the original ticket reference if you have one.
+3. Describe the reason for escalation, the detailed issue, prior support actions, and the desired outcome, then submit.
 
 ## Field-by-Field Explanation
-### form_1 (customer_support_escalation_request_form)
-*   **Title**: This is the name of the support request.
-*   **Type**: text
 
-### form_2 (escalation_description)
-*   **Escalation Description**: This is a brief description of the issue.
+* **Your Full Name** (requester_name, text, required): Person submitting the escalation so ownership is clear.
+* **Your Email Address** (requester_email, email, required): For updates from the escalation team.
+* **Customer Name** (customer_name, text, required): Customer whose issue is being escalated.
+* **Customer Email** (customer_email, email, optional): Contact for follow-up if your policy allows sharing.
+* **Issue Type** (issue_type, select_one, required): Technical Issue, Billing or Account Issue, Service Delay, Product Defect, or Other.
+* **Priority Level** (priority, select_one, required): Low — Standard follow-up through Critical — Service-impacting.
+* **Date Issue First Reported** (issue_date, date, required): Initial report date to track age and SLA.
+* **Original Ticket or Case Reference** (ticket_reference, text, optional): Existing ticket or case number for linking.
+* **Reason for Escalation** (escalation_reason, text, required): Why standard handling is insufficient — for example, missed response time or repeat contacts.
+* **Detailed Issue Description** (issue_description, text, required): What happened, when, and what the customer is requesting.
+* **Prior Support Actions** (previous_support_actions, text, optional): Steps already taken and their results.
+* **Desired Outcome** (desired_outcome, text, optional): Specific resolution you are requesting.
 
-### form_3 (customer)
-*   **Customer**: This is the customer's name or contact information.
+## Tips
 
-### form_4 (issue_type)
-*   **Issue Type**: Select the type of issue that best describes the problem:
-    *   **Urgent**: High-priority issue that requires immediate attention.
-    *   **Critical**: Critical issue that requires urgent resolution.
-    *   **Informational**: Non-urgent issue that does not require immediate attention.
+* Include the ticket reference whenever possible so the escalation team can find the full history quickly.
+* Keep customer data limited to what is needed for resolution and follow your privacy guidelines.
 
-### form_5 (support_request)
-*   **Support Request**: This is a brief description of the support request.
+## Before publishing
 
-### form_6 (description)
-*   **Description**: This is a detailed description of the issue.
-
-### form_7 (attachment)
-*   **Attachment**: Attach any relevant files or documents to the issue.
-
-### form_8 (customer_email)
-*   **Customer Email**: Enter the customer's email address.
-
-### form_9 (support_email)
-*   **Support Email**: Enter the support team's email address and phone number.
-
-### form_10 (support_phone)
-*   **Support Phone**: Enter the support team's phone number.
-
-### form_11 (issue_date)
-*   **Issue Date**: Select the date the issue occurred.
-
-### form_12 (issue_time)
-*   **Issue Time**: Select the time the issue occurred.
-
-### form_13 (priority)
-*   **Priority**: Select the priority level of the issue:
-    *   **Low**: Lower-priority issue.
-    *   **Medium**: Medium-priority issue.
-    *   **High**: High-priority issue.
-
-### form_14 (category)
-*   **Category**: Select the category of the issue:
-    *   **Administrative**: Administrative issue.
-    *   **Technical**: Technical issue.
-    *   **Customer Support**: Customer support issue.
-
-### form_15 (comments)
-*   **Comments**: Enter any additional comments about the issue.
-
-Note: This guide is intended for end-users to complete the customer support escalation request form. Please fill in all required fields and provide detailed information to ensure efficient resolution of the issue.
+This form creates an internal escalation request; it does not guarantee a specific resolution, response time, or compensation. Confirm that the priority definitions, issue types, and routing match your support organization's actual escalation workflow and hours of coverage before publishing, and restrict access to escalation records per your customer-data policy. Do not collect payment card, password, or other sensitive account credentials on this form — use your secure support channels for those.

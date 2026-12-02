@@ -1,47 +1,38 @@
-# urban_tree_planting_awareness_survey - Help Guide
+# Urban Tree Planting Awareness Survey - Help Guide
 ## Purpose
-This survey aims to gather information about urban tree planting awareness in your community.
+This survey measures how aware and supportive residents are of urban tree planting in their neighborhood. It is used by city planners, neighborhood associations, or environmental groups to understand what residents already know about local planting efforts, what they see as barriers, and whether they would take part in future events. The form collects opinions on awareness, planting frequency, perceived benefits, personal participation, and optional contact information for follow-up.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Read the questions carefully and answer them as honestly as possible.
-2. Select the response that best matches your opinion or experience for each question.
-3. If a question does not apply to you, select "N/A" (Not Applicable).
-4. Submit your completed form when ready.
+1. Read each question carefully and answer based on your own experience and opinion.
+2. For multiple-choice questions, select the single option that fits you best.
+3. For the text questions, write a short answer; there are no right or wrong responses.
+4. The email question at the end is optional - leave it blank if you prefer not to share it.
+5. Submit your completed form when you are done.
 
 ## Field-by-Field Explanation
 
-* **Survey**: (Page 1, Main Page)
-	+ This is the starting page of the survey.
-* **awareness_level** (Page 2)
-	+ This question asks about your level of awareness regarding tree planting in your neighborhood.
-* **barriers** (Page 3)
-	+ This question inquires about the biggest obstacles to tree planting in your area.
-* **Interest in tree planting** (Page 4)
-	+ This question seeks to understand how interested you are in tree planting in your neighborhood.
-* **Tree planting frequency** (Page 5)
-	+ This question asks how often you think tree planting occurs in your neighborhood.
-* **Support for tree planting** (Page 6)
-	+ This question is about your support for tree planting in your neighborhood, including the extent of your support.
-* **Tree planting frequency of engagement** (Page 7)
-	+ This question is about how often you personally engage in tree planting in your neighborhood.
-* **Benefits of tree planting awareness** (Page 8)
-	+ This question asks for the benefits you associate with tree planting on a community level.
-* **Benefits of tree planting awareness** (Page 9)
-	+ (Duplicate question, not applicable)
-* **Tree planting awareness** (Page 10)
-	+ This question is not applicable.
-* **Benefits of tree planting awareness** (Page 11)
-	+ This question is asking for the benefits you have experienced or reported regarding tree planting.
-* **Tree planting awareness** (Page 12)
-	+ Not Applicable.
-* **Impact of tree planting on the community** (Page 13)
-	+ This question is about how often you think tree planting has a positive impact on your community.
+* **Urban Tree Planting Awareness Survey**: The title page of the form. No answer needed.
+* **How aware are you of tree-planting efforts in your neighborhood?**: Pick the option that best describes how much you know about planting work happening near you.
+* **In your opinion, how often does tree planting occur in your neighborhood?**: Choose the frequency you believe is closest to reality, even if you are not sure.
+* **What do you think are the biggest barriers to tree planting in your city?**: Name the obstacles you have noticed, such as limited space, cost, or lack of maintenance.
+* **What benefits do you think tree planting brings to a community?**: List the positive effects you associate with trees in a neighborhood.
+* **To what extent do you support tree planting in your neighborhood?**: Select how strongly you back new planting efforts, from strongly supporting to strongly against.
+* **How often do you personally take part in tree planting or care activities?**: Count events you have joined, including planting, watering, or upkeep.
+* **How interested would you be in helping plant a tree in your neighborhood?**: Indicate whether you would join a future planting event.
+* **How much positive impact do you think tree planting has on your community?**: Rate the effect you think trees have based on what you have observed.
+* **If you would like to be contacted about future tree-planting events, please enter your email.**: Optional field. Your address will only be used to send event announcements.
+
+## Before Publishing
+- Confirm with the organizing group how responses will be used and who will have access to the data, and include that in your privacy notice.
+- The optional email field must never be shared with third parties for marketing; state that you will only use it for event updates.
+- If your organization is a city agency or public body, check local rules on collecting public input before launching the survey.
+- This is an opinion survey, not a scientific study - avoid describing results as statistically representative of the whole city.
 
 ## Tips
-* Answer honestly, and to the best of your ability.
-* Be as specific as possible when answering the questions.
-* If you have any questions or concerns about the survey, please don't hesitate to contact us.
-* Your participation is voluntary and anonymous.
-* Thank you for taking the time to complete this survey!
+* Answer honestly and based on your own experience.
+* Be as specific as possible in the text responses.
+* Your participation is voluntary and anonymous unless you choose to share your email.
+* If you have questions about this survey, please contact the organizing group.
+* Thank you for helping your neighborhood grow greener!

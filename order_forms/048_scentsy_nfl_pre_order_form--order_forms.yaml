@@ -1,14 +1,3 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
@@ -17,42 +6,120 @@ inputSchema:
     - id: 1
       name: customer_info
       label: Customer Info
-      hint: null
-      type: text
+      hint: Start with your contact details so we can reach you about your pre-order.
+      type: note
       options: []
       required: false
     - id: 2
+      name: customer_name
+      label: Full Name
+      hint: Your full name for the pre-order.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: customer_email
+      label: Email Address
+      hint: We will send your order confirmation and pickup/shipping updates here.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: customer_phone
+      label: Phone Number
+      hint: A number where we can contact you about delivery or pickup.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: product_info
       label: Products
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: order_info
-      label: Order Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: review
-      label: Review
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: shipping_info
-      label: Shipping Info
-      hint: null
-      type: text
+      hint: Choose which NFL-themed Scentsy products you want to pre-order.
+      type: note
       options: []
       required: false
     - id: 6
+      name: warmer_model
+      label: Warmer Model
+      hint: Select the Scentsy warmer you want to pre-order.
+      type: select_one
+      options:
+      - NFL Team Logo Warmer
+      - NFL Stadium Series Warmer
+      - Classic NFL Warmer
+      required: true
+    - id: 7
+      name: team_choice
+      label: Team Design
+      hint: Enter your team name or design choice (e.g. Cowboys, Chiefs).
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: scent_pack
+      label: Scent Bar Pack
+      hint: Choose the wax scent pack to go with your warmer, if any.
+      type: select_one
+      options:
+      - Game Day Collection
+      - Classic Scentsy Pack
+      - No scent pack
+      required: true
+    - id: 9
+      name: quantity
+      label: Quantity
+      hint: How many of this pre-order item would you like?
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: order_info
+      label: Order Info
+      hint: Let us know how you want to receive your order.
+      type: note
+      options: []
+      required: false
+    - id: 11
+      name: fulfillment_method
+      label: Pickup or Shipping
+      hint: Choose how you would like to receive your order.
+      type: select_one
+      options:
+      - Local Pickup
+      - Shipping
+      required: true
+    - id: 12
+      name: order_notes
+      label: Order Notes
+      hint: Add any special requests or questions about your order.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: shipping_info
+      label: Shipping Info
+      hint: Only needed if you chose shipping - enter your delivery address.
+      type: note
+      options: []
+      required: false
+    - id: 14
+      name: shipping_address
+      label: Shipping Address
+      hint: Street address for delivery, including city, state, and ZIP code.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: review
+      label: Review
+      hint: Check your selections and details before submitting your pre-order.
+      type: note
+      options: []
+      required: false
+    - id: 16
       name: submit
       label: Submit
-      hint: null
+      hint: Send your pre-order once everything looks correct.
       type: text
       options: []
       required: true

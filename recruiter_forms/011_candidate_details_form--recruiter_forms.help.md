@@ -1,12 +1,11 @@
 # Candidate Details Form - Help Guide
 ## Purpose
-This form is used to collect detailed information from candidates about their background, experience, and other relevant details for job openings.
+This form is completed by job applicants so a recruiter can evaluate their background against an open position. It collects contact details, employment history, education, key skills, work authorization status, and availability, and serves as the starting point for screening and interview scheduling.
 
 ## How To Complete This Form
-1. Click on the "Submit" button to start filling out the form.
-2. Fill out each field with accurate and up-to-date information.
-3. Make sure to check the required fields marked as such.
-4. Review your answers before submitting the form to ensure accuracy.
+1. Open the form and fill in each field with accurate and up-to-date information.
+2. Make sure to check the required fields marked as such.
+3. Review your answers before submitting the form to ensure accuracy.
 
 ## Field-by-Field Explanation
 
@@ -41,3 +40,11 @@ This form is used to collect detailed information from candidates about their ba
 * **Referred By** (`referral_name`, text, optional): Enter the name of the person who referred you (only if applicable).
 * **Additional Information** (`additional_information`, text, optional): Enter any other relevant details.
 * **Form Submission Date** (`form_submission_date`, date, required): Enter the date submitted.
+
+## Before publishing
+
+*   This form collects personal candidate data — contact details, employment history, education, and work authorization status. Before making it available, restrict access to your recruiting team, store responses securely, and follow your data retention and privacy obligations for applicant information.
+*   Work authorization is a sensitive area. The "require visa sponsorship" option should only be used for roles where sponsorship is genuinely under consideration, and the question must not be used to discriminate. Confirm the field complies with the equal-opportunity and immigration rules that apply to your roles.
+*   Date of birth is optional on this form on purpose — only collect it where the law permits and the role genuinely requires it.
+*   Submitting this form is a screening step, not an offer of employment. Do not present it as a contract or a promise of a job, and keep in mind that background checks and other pre-employment screens require their own separate consent.
+*   If you run an employee-referral program, the "Referred By" field should match how you actually track referral credits so referrals are attributed correctly.

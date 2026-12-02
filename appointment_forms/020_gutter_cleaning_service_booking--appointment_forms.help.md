@@ -1,23 +1,35 @@
-# Gutter Cleaning Service Booking - Help Guide
+# Gutter Cleaning Service Booking Form - Help Guide
+
 ## Purpose
-This form is designed to help customers book a gutter cleaning service. Please fill it out accurately to ensure the right service is provided.
+
+This form lets homeowners and property managers book a gutter cleaning visit. It is used to schedule a one-time cleaning, provide the service address, and share access details so the crew can estimate and complete the job efficiently. It collects contact information, property type, preferred timing, and any notes about the gutters or site.
 
 ## How To Complete This Form
-1. Review the form carefully to ensure you understand each field and its purpose.
-2. Complete each field accurately to the best of your ability.
-3. Submit the form once you've completed all required fields.
+
+1. Enter your name, phone number, and email so the provider can confirm the booking and send a receipt.
+2. Enter the full service address including any apartment or unit details, and select the property type that best matches your building.
+3. Choose your preferred date and time window for the service.
+4. Add any notes the crew should know — gutter height, number of stories, access constraints, or heavy debris — then confirm and submit.
 
 ## Field-by-Field Explanation
-* **Customer Information** (`customer_information`, `text`, required: false): Please enter your name and any other relevant information about yourself.
-* **Service Address** (`service_address`, `text`, required: false): Enter the address where the gutter cleaning service is needed.
-* **Service Address 2** (`service_address_2`, `text`, required: false): Enter the apartment or building number or any other relevant details for the service address.
-* **Preferred Time** (`preferred_time`, `time`, required: false): Select a preferred time for the gutter cleaning service.
-* **Preferred Date** (`preferred_date`, `date`, required: false): Choose a preferred date for the gutter cleaning service.
-* **Email** (`email`, `email`, required: false): Enter a valid email address for communication.
-* **Phone** (`phone`, `text`, required: false): Enter a valid phone number for communication.
-* **Service Notes** (`service_notes`, `note`, required: false): Add any additional notes or instructions for the gutter cleaning service.
+
+- **Full Name** (`customer_name`, text, required): The person to contact about this booking.
+- **Phone Number** (`phone`, text, required): The best number for scheduling and day-of-service updates.
+- **Email Address** (`email`, email, required): Used for confirmation and follow-up.
+- **Service Address** (`service_address`, text, required): Where the gutter cleaning will be performed.
+- **Apartment or Unit (Optional)** (`address_line_2`, text, optional): Extra address detail if the building has units or a shared entrance.
+- **Property Type** (`property_type`, select_one, required): Helps the provider gauge ladder needs, crew size, and pricing.
+- **Preferred Date** (`preferred_date`, date, required): Your first choice for the cleaning.
+- **Preferred Time Window** (`preferred_time`, select_one, required): Morning, afternoon, or flexible.
+- **Notes for the Crew** (`service_notes`, text, optional): Anything that affects access or the scope of work.
+- **Confirmation** (`contact_consent`, select_one, required): Confirms the request and allows the provider to contact you to lock in the appointment.
+
+## Before publishing
+
+Adjust property types, time windows, and pricing expectations to match what your crew actually offers and the areas you serve. This form records a booking request; it does not guarantee a date until staff confirms availability. Do not collect payment through this form — handle estimates and invoices separately. If you photograph before-and-after conditions, mention that in your privacy notice and get permission before sharing images. Confirm who has authority to grant roofline and ladder access before the visit, and clarify your policy for severe clogging or repair needs discovered on site. Keep submissions only as long as needed for scheduling and service records.
 
 ## Tips
-- Make sure to double-check your information before submitting the form.
-- If you have any questions or concerns, contact the service provider directly.
-- Please note that this form is for customers to book a gutter cleaning service, and any errors or omissions may impact the service's effectiveness.
+
+- If the property is multi-story or has gutter guards, note it so the crew brings the right equipment.
+- Mention pets, locked gates, or parking limits in the notes so there are no delays on arrival.
+- Ask the requester to clear ground-level access around downspouts before the appointment when possible.

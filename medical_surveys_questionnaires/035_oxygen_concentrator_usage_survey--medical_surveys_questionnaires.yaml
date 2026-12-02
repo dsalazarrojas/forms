@@ -5,26 +5,26 @@ inputSchema:
     pages:
     - id: 1
       name: oxygen_concentrator_usage
-      label: oxygen_concentrator_usage
-      hint: null
+      label: How do you use the concentrator?
+      hint: Briefly describe your overall experience with the oxygen concentrator, including how often you use it.
       type: text
       options: []
       required: false
     - id: 2
-      name: maintenance_habits
-      label: maintenance_habits
-      hint: null
+      name: device_use_hours
+      label: Daily Use Duration
+      hint: Select how many hours per day the concentrator is typically used.
       type: select_one
       options:
-      - Very Good
-      - Good
-      - Fair
-      - Poor
+      - Less than 1 hour
+      - 1-6 hours
+      - 6-12 hours
+      - More than 12 hours
       required: false
     - id: 3
       name: issue_encountered
-      label: issue_encountered
-      hint: null
+      label: Issues Encountered
+      hint: Select any issues you have experienced with the device.
       type: select_multiple
       options:
       - None
@@ -34,33 +34,34 @@ inputSchema:
       required: false
     - id: 4
       name: satisfaction_with_device
-      label: satisfaction_with_device
-      hint: null
+      label: Satisfaction With Device
+      hint: Rate your overall satisfaction with the device on a scale of 1 to 5, where 1 is very dissatisfied and 5 is very satisfied.
       type: number
       options: []
       required: false
     - id: 5
       name: satisfaction_with_support
-      label: satisfaction_with_support
-      hint: null
+      label: Satisfaction With Support
+      hint: Rate your satisfaction with the support you received on a scale of 1 to 5.
       type: number
       options: []
       required: false
     - id: 6
-      name: device_use
-      label: device_use
-      hint: null
+      name: maintenance_habits
+      label: Maintenance Habits
+      hint: Select how often you perform routine maintenance such as cleaning filters and checking the device.
       type: select_one
       options:
-      - 1-6 hours
-      - 6-12 hours
-      - More than 12 hours
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
       required: false
     - id: 7
       name: maintenance_frequency
-      label: maintenance_frequency
-      hint: null
-      type: select_multiple
+      label: Maintenance Frequency
+      hint: Select how often the device is serviced by a technician.
+      type: select_one
       options:
       - Daily
       - Weekly
@@ -68,149 +69,142 @@ inputSchema:
       required: false
     - id: 8
       name: issue_description
-      label: issue_description
-      hint: null
+      label: Issue Description
+      hint: Describe any issues you encountered, including when they happened and how often.
       type: text
       options: []
       required: false
     - id: 9
-      name: patient_dose_response
-      label: patient_dose_response
-      hint: null
+      name: oxygen_flow_rate
+      label: Oxygen Flow Rate
+      hint: Enter the flow rate setting prescribed for the device, such as 2 liters per minute.
       type: number
       options: []
       required: false
     - id: 10
-      name: patient_weight_response
-      label: patient_weight_response
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: oxygen_flow_rate
-      label: oxygen_flow_rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
       name: device_condition
-      label: device_condition
-      hint: null
+      label: Device Condition
+      hint: Select the condition of the device when it was received.
       type: select_one
       options:
       - New
       - Used
       - Refurbished
       required: false
-    - id: 13
+    - id: 11
       name: service_provider
-      label: service_provider
-      hint: null
+      label: Service Provider
+      hint: Select who provides the device and its service.
       type: select_multiple
       options:
       - Healthcare Professional
       - Manufacturer
       - Supplier
       required: false
-    - id: 14
-      name: followup_frequency
-      label: followup_frequency
-      hint: null
-      type: select_one
-      options:
-      - Once a day
-      - Once a week
-      - Once a month
-      required: false
-    - id: 15
-      name: followup_method
-      label: followup_method
-      hint: null
-      type: select_multiple
-      options:
-      - Phone
-      - Email
-      - In Person
-      required: false
-    - id: 16
-      name: contact_person
-      label: contact_person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: followup_note
-      label: followup_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: issues_encountered
-      label: issues_encountered
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Technical issues with equipment
-      - User error
-      - Other
-      required: false
-    - id: 20
-      name: satisfaction_with_oxygen
-      label: satisfaction_with_oxygen
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: maintenance_habits
-      label: maintenance_habits
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 22
+    - id: 12
       name: device_location
-      label: device_location
-      hint: null
+      label: Device Location
+      hint: Select where the device is used.
       type: select_multiple
       options:
       - Clinic
       - Home
       - Other
       required: false
-    - id: 23
-      name: issue_description
-      label: issue_description
-      hint: null
+    - id: 13
+      name: followup_frequency
+      label: Follow-up Frequency
+      hint: Select how often follow-up is needed for the device or the patient's therapy.
+      type: select_one
+      options:
+      - Once a day
+      - Once a week
+      - Once a month
+      required: false
+    - id: 14
+      name: followup_method
+      label: Follow-up Method
+      hint: Select how follow-up contact is conducted.
+      type: select_multiple
+      options:
+      - Phone
+      - Email
+      - In Person
+      required: false
+    - id: 15
+      name: contact_person
+      label: Contact Person
+      hint: Enter the name of the person responsible for the device or follow-up contact.
       type: text
       options: []
       required: false
-    - id: 24
+    - id: 16
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter the phone number for follow-up contact.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: followup_note
+      label: Follow-up Note
+      hint: Add any notes about the follow-up process or the patient's therapy.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: satisfaction_with_oxygen
+      label: Satisfaction With Oxygen Delivery
+      hint: Rate your satisfaction with the oxygen delivery on a scale of 1 to 5.
+      type: number
+      options: []
+      required: false
+    - id: 19
+      name: additional_feedback
+      label: Additional Feedback
+      hint: Add any other feedback or suggestions about the device or service.
+      type: text
+      options: []
+      required: false
+    - id: 20
       name: patient_name
-      label: patient_name
-      hint: null
+      label: Patient Name
+      hint: Enter the name of the patient using the device, if you are completing this on their behalf.
+      type: text
+      options: []
+      required: false
+    - id: 21
+      name: patient_email
+      label: Patient Email
+      hint: Enter the patient's email address if they would like a copy of the results.
+      type: email
+      options: []
+      required: false
+    - id: 22
+      name: device_serial_number
+      label: Device Serial Number
+      hint: Enter the serial number printed on the device, if available.
+      type: text
+      options: []
+      required: false
+    - id: 23
+      name: survey_date
+      label: Survey Date
+      hint: Enter the date this survey was completed.
+      type: date
+      options: []
+      required: false
+    - id: 24
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Enter the name of the staff member reviewing this survey, if applicable.
       type: text
       options: []
       required: false
     - id: 25
-      name: patient_email
-      label: patient_email
-      hint: null
-      type: email
+      name: reviewer_notes
+      label: Reviewer Notes
+      hint: Add any notes for the clinical or service team reviewing this response.
+      type: text
       options: []
       required: false

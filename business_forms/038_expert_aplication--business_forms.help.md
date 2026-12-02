@@ -1,40 +1,23 @@
-# expert_aplication - Help Guide
+# Expert Application Form - Help Guide
 ## Purpose
-This form is a comprehensive tool for collecting user information and application details for expert purposes. It is essential to fill out the form accurately to ensure that your application is processed efficiently.
+This form collects applications from professionals who want to join an expert network, panel, or advisory pool. It is used by the program team to identify candidates, assess relevant experience, and decide on next steps. The form captures personal contact details, professional background, and a summary of the expertise being offered.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1.  Select "Yes" or "No" for the User Input and Select One sections.
-2.  Enter your contact details, including your email address and phone number.
-3.  Enter the desired time and date for your application.
-4.  For the text inputs, provide a brief description of your application.
-5.  Enter numbers for the integer and decimal inputs as required.
-6.  Ensure that you have entered accurate email addresses and phone numbers in the respective fields.
+Enter your name and contact information, then select your primary area of expertise and years of experience. Add your current role and organization, include a portfolio or LinkedIn link if available, and write a concise summary of your expertise and contribution. Select your availability and how you heard about the opportunity, and confirm the agreement before submitting.
 
 ## Field-by-Field Explanation
-* **User Input** (Select Multiple): Choose one or more options for this field. This field is required.
-* **Contact Details** (Text): Enter your contact details in this field. This field is required.
-* **Email** (Email): Enter a valid email address in this format: `username@example.com`. This field is required.
-* **Phone** (Text): Enter your phone number in this format: `+123-456-7890`. This field is required.
-* **Time** (Time): Select the desired time for your application in 24-hour format: `HH:MM`.
-* **Date** (Date): Select the desired date for your application in `YYYY-MM-DD` format.
-* **Select One** (Select One): Choose one option for this field.
-* **Select Multiple** (Select Multiple): Choose one or more options for this field.
-* **Text Input** (Text): Enter a brief description of your application.
-* **Integer Input** (Number): Enter a valid integer value for this field.
-* **Decimal Input** (Number): Enter a valid decimal value for this field.
-* **Date Input** (Date): Select the desired date for this field.
-* **Time Input** (Time): Select the desired time for this field.
-* **Email Input** (Email): Enter a valid email address in this format: `username@example.com`.
-* **Phone Input** (Text): Enter your phone number in this format: `+123-456-7890`.
-* **Date Input 2** (Date): Select the desired date for this field.
-* **Time Input 2** (Time): Select the desired time for this field.
-* **User Input 2** (Select Multiple): Choose one or more options for this field.
-* **Select One 2** (Select One): Choose one option for this field.
-* **Select Multiple 2** (Select Multiple): Choose one or more options for this field.
-* **Text Input 2** (Text): Enter a brief description of your application.
-* **Integer Input 2** (Number): Enter a valid integer value for this field.
-* **Decimal Input 2** (Number): Enter a valid decimal value for this field.
-* **Date Input 3** (Date): Select the desired date for this field.
-* **Time Input 3** (Time): Select the desired time for this field.
+* **Full Name** (`full_name`, text, required): Name as it should appear in the review.
+* **Email Address** (`email`, email, required): Best email for application updates.
+* **Phone Number** (`phone`, text, optional): Phone for follow-up if needed.
+* **Area of Expertise** (`area_of_expertise`, select_one, required): Business and Strategy, Technology and Engineering, Marketing and Communications, Design and Creative, Finance and Operations, Education and Research, or Other.
+* **Years of Experience** (`years_of_experience`, select_one, required): Less than 2 years, 2 to 5 years, 5 to 10 years, or More than 10 years.
+* **Current Role or Title** (`current_role`, text, required): Current job title or professional role.
+* **Organization or Company** (`organization`, text, optional): Current employer or organization.
+* **Portfolio or LinkedIn URL** (`portfolio_url`, text, optional): Link to portfolio, LinkedIn, or work samples.
+* **Summary of Expertise** (`expertise_summary`, note, required): Key skills, accomplishments, and intended contribution.
+* **Availability** (`availability`, select_one, optional): Weekdays, Evenings, Weekends, or Flexible.
+* **How Did You Hear About This Opportunity** (`referral_source`, text, optional): Source of the opportunity.
+* **Agreement to Review Process** (`agreement`, select_one, required): Confirms understanding that submission is for review, not guaranteed selection.
+
+## Before Publishing
+Submitting this form is an application request and does not guarantee selection, engagement, or compensation. Clarify the selection criteria, expected commitment, and any vetting steps outside the form, and have a reviewer confirm credentials before extending an offer. Handle personal and professional data per your privacy policy and update the area-of-expertise options to match the roles you actually recruit for. Correct the original file-name typo "aplication" when copying back if your system allows renaming.

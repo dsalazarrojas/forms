@@ -1,121 +1,37 @@
-# sports_team_mid_season_health_check_in_form - Help Guide
+# Sports Team Mid-Season Health Check-In Form
+
 ## Purpose
 
-This form is used to gather information about a player's health and status during the mid-season period. It helps the team's medical staff to provide timely and accurate support to the player.
+This form collects a mid-season wellness update for athletes on a school, club, or league team. It is used by athletes (or a parent/guardian for minors) and reviewed by coaches, athletic trainers, and team medical staff to track current health, injuries, and readiness to play. It records who the athlete is, current status and symptoms, ongoing conditions and medications, any treatment received this season, and planned follow-up or return timing.
 
 ## How to Complete This Form
 
-1.  Fill out each field accurately and completely.
-2.  If a field is marked as optional, you can leave it blank, but providing the information will help the team's medical staff to better understand the player's situation.
-3.  Reach out to the team's medical staff if you're unsure about any field or feel that some information is not relevant.
+1. Enter the athlete, team, sport, and season so the check-in can be matched to the correct roster.
+2. Select your current player status and describe any symptoms, conditions, medications, and activity limitations honestly.
+3. Enter treatment received, expected return or follow-up date if applicable, coach name, emergency contact, and who completed the form, then submit to your coach or athletic trainer.
 
 ## Field-by-Field Explanation
 
-- **Player Health**: This is a free-form field where you can describe the player's health in general.
-  * Required: No
-  * Type: Text
+- **Athlete Name** (text, required): Full name as listed on the team roster.
+- **Team Name** (text, required): Team identifier such as Varsity Soccer or U16 Club Blue.
+- **Sport** (text, required): Sport for this check-in.
+- **Season** (text, required): Season or academic year, e.g., Fall 2026.
+- **Health Check Date** (date, required): Date you completed this check-in.
+- **Current Player Status** (select_one, required): Best-fit status including active, active with limitations, injured, ill, or returning with restrictions.
+- **Current Symptoms** (text, optional): List symptoms or enter "None."
+- **Existing Medical Conditions or Injuries** (text, optional): Ongoing conditions, prior injuries, or allergies.
+- **Current Medications** (text, optional): Medications currently taken or "None."
+- **Activity Limitations or Restrictions** (text, optional): Movements or drills you are avoiding.
+- **Treatment or Care Received This Season** (text, optional): Therapy, visits, or treatment since season start.
+- **Expected Return or Follow-Up Plan** (date, optional): Next evaluation or return date if injured/ill.
+- **Coach Name** (text, required): Head coach for coordination.
+- **Emergency Contact Name and Phone** (text, required): Best emergency contact.
+- **Contact Email** (email, optional): Email for follow-up, or parent/guardian email for minors.
+- **Additional Notes for Medical Staff** (text, optional): Anything else the trainer or doctor should know.
+- **Form Completed By** (text, required): Name and role of the person submitting the form.
 
-- **Player Symptoms**: This field is used to list the player's symptoms.
-  * Required: No
-  * Type: Text
+## Before publishing
 
-- **Medical Condition**: This field is used to describe any existing medical conditions that the player may have.
-  * Required: No
-  * Type: Text
-
-- **Health Check Date**: This field is used to record the date of the health check.
-  * Required: No
-  * Type: Date
-
-- **Team Doctor's Notes**: This field is for the medical staff to add any additional notes.
-  * Required: No
-  * Type: Text
-
-- **Player Status**: Please select all that apply:
-    * Active
-    * Injured
-    * Sick
-  * Required: No
-  * Type: Select Multiple
-
-- **Player Status Note**: This field is for any additional notes about the player's status.
-  * Required: No
-  * Type: Text
-
-- **Return Date**: This field is for recording the expected return date of the player.
-  * Required: No
-  * Type: Date
-
-- **Return Note**: This field is for any additional notes about the player's return.
-  * Required: No
-  * Type: Text
-
-- **Other Notes**: This field is for any additional information.
-  * Required: No
-  * Type: Note
-
-- **Contact**: This field is for contact information.
-  * Required: No
-  * Type: Text
-
-- **Email**: This field is for the player's email address.
-  * Required: No
-  * Type: Email
-
-- **Team Name**: This field is for the team's name.
-  * Required: No
-  * Type: Text
-
-- **Team Name Other**: This field is for any additional team name information.
-  * Required: No
-  * Type: Text
-
-- **School Club League**: This field is for the school club league.
-  * Required: No
-  * Type: Text
-
-- **School Club League Other**: This field is for any additional school club league information.
-  * Required: No
-  * Type: Text
-
-- **Player ID**: This field is for the player's ID number.
-  * Required: No
-  * Type: Number
-
-- **Player ID Other**: This field is for any additional player ID information.
-  * Required: No
-  * Type: Text
-
-- **Sport**: This field is for the sport played.
-  * Required: No
-  * Type: Text
-
-- **Sport Other**: This field is for any additional sport information.
-  * Required: No
-  * Type: Text
-
-- **Season**: This field is for the season.
-  * Required: No
-  * Type: Text
-
-- **Season Other**: This field is for any additional season information.
-  * Required: No
-  * Type: Text
-
-- **Coach Name**: This field is for the coach's name.
-  * Required: No
-  * Type: Text
-
-- **Coach Name Other**: This field is for any additional coach name information.
-  * Required: No
-  * Type: Text
-
-- **Submitted By**: This field is for the person submitting the form.
-  * Required: No
-  * Type: Text
-
-## Tips
-
-- Be accurate and complete in filling out the form.
-- If unsure, reach out to the team's medical staff for guidance.
-- The form is designed to help the team's medical staff to provide timely and accurate support to the player.
+- **Not a medical diagnosis:** This form is a status update for coaching and athletic training staff. It does not diagnose, treat, or clear an athlete for play. Return-to-play decisions must be made by a qualified clinician after an in-person evaluation. Do not add language suggesting the form provides medical clearance.
+- **Health privacy:** You are collecting health information. Limit access to coaches, trainers, and medical staff with a need to know, store responses securely, and explain retention and deletion. If athletes are minors, include a parent/guardian consent step in your workflow outside this form and avoid collecting health data by email.
+- **Customize for your program:** Verify the status options match your team's categories, confirm whether you need a separate confidential medical history file versus this operational check-in, and add your organization's athletic training contact information to the published description so athletes know who reviews submissions.

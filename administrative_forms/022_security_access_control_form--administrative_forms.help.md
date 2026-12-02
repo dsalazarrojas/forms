@@ -1,32 +1,32 @@
-The form is used to request access to a secure area, allowing users to specify the level of access they need and the security officer(s) to contact for approval. The form should only be filled out by individuals who are authorized to submit requests for access. To determine whether or not you should fill out this form, first ask yourself if you need access to a secure area. If you do not need access, do not complete this form. If you have already submitted this form and have not received access, do not recomplete this form; instead, contact the security officer who was assigned to handle your request.
-
-</thinking>
-
-# security_access_control_form - Help Guide
+# Security Access Control Request Form - Help Guide
 ## Purpose
-The purpose of this form is to request access to a secure area. To fill out this form, follow the steps below.
+The Security Access Control Request Form is used by employees, contractors, or authorized visitors to request physical or digital access to a restricted area or system. It collects who is requesting access, which area or system, what level and type of access is needed, the business reason and timeframe, and supervisor sponsorship. The security team uses this information to apply least-privilege principles and maintain an auditable access record.
 
 ## How To Complete This Form
-To fill out this form, follow these steps:
-
-1. Fill out all required fields, marked as "required" in the form.
-2. For the "Access Level" field, select the level of access you need:
-	* Public: Access to non-sensitive areas.
-	* Private: Access to areas with sensitive data, but not confidential.
-	* Confidential: Access to highly sensitive areas.
-3. Enter the date you are requesting access in the "Request Date" field.
-4. Select the security officer(s) you would like to contact for approval from the "Security Officer" field. You may select one or multiple officers.
-5. Enter the phone number of the security officer(s) you selected in the "Security Officer Phone" field. This will help the officer contact you to discuss your request.
-6. In the "Prophets Note" field, add any additional comments or notes you have about your request.
-7. Finally, mark the "Access Granted" field as "True" if your request is approved, and "False" if it is not.
+1. Enter your name, work email, and department or organization.
+2. Describe the specific area or system you need access to and select the access level and type.
+3. Explain the business justification and enter the requested start and end dates.
+4. Provide your supervisor or sponsor's name and email, confirm the security policy acknowledgment, add any notes, and submit for review.
 
 ## Field-by-Field Explanation
+* **Requester Name** (`requester_name`, text, required): Your full legal name for the access record.
+* **Requester Email** (`requester_email`, email, required): Work email for approval and credential delivery.
+* **Department or Organization** (`requester_department`, text, optional): Team or company affiliation.
+* **Area or System Requested** (`access_area`, text, required): Specific door, zone, building, or digital system.
+* **Access Level Requested** (`access_level`, select_one, required): Visitor/Escorted, Standard Employee, Restricted Area, or Confidential/High Security.
+* **Access Type** (`access_type`, select_one, optional): Badge/Card, Key, PIN/Code, Biometric, Network Account, or Other.
+* **Business Justification** (`business_justification`, text, required): Duties or project that requires access.
+* **Access Start Date** (`access_start_date`, date, required): First day access is needed.
+* **Access End Date** (`access_end_date`, date, optional): Last day for temporary access; leave blank for ongoing.
+* **Supervisor or Sponsor Name** (`supervisor_name`, text, required): Manager who authorizes the request.
+* **Supervisor Email** (`supervisor_email`, email, required): Approver's email for verification.
+* **Security Policy Acknowledgment** (`security_acknowledgment`, select_one, required): Confirm you will follow security and access policies.
+* **Additional Notes** (`additional_notes`, text, optional): Shift times, contractor details, or other context.
 
-* **Access Request**: Enter a brief description of why you need access to the secure area. This should be a clear and concise statement of your purpose.
-* **Access Level**: Select the level of access you need. Refer to the explanation above for more information.
-* **Request Date**: Enter the date you are requesting access. This should be in the format of "YYYY-MM-DD".
-* **Security Officer**: Select the security officer(s) you would like to contact for approval.
-* **Security Officer Phone**: Enter the phone number of the security officer(s) you selected.
-* **Prophets Note**: Add any additional comments or notes about your request.
-* **Access Granted**: Mark this field as "True" if your request is approved, and "False" if it is not.
-* **Additional Fields**: Enter any additional information about your request. This field is not specifically defined in the form, so it is open-ended for you to use as you see fit.
+## Tips
+* Request the minimum access needed to do your work — broader access takes longer to approve.
+* Temporary access should always have an end date; you can request an extension later if needed.
+* Do not share badges, keys, PINs, or credentials, and never include passwords in this form.
+
+## Before publishing
+Route this form through a named approver (supervisor or system owner) and the security team — do not auto-grant access on submission. Grant access on a least-privilege, time-bound basis and revoke or review it when roles change or temporary periods expire. Treat submissions as sensitive operational records: limit access, log decisions, and retain them per your security policy. Never collect passwords, private keys, or alarm codes through this form; issue credentials through a secure, separate channel.

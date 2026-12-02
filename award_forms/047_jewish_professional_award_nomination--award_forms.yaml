@@ -1,184 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: jewish_professional_award_nomination
+    title: Jewish Professional Award Nomination Form
     pages:
     - id: 1
-      name: nomination_title
-      label: Nomination Title
-      hint: null
+      name: nominator_name
+      label: Your Name (Nominator)
+      hint: Full name of the person submitting this nomination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: nomination_description
-      label: Nomination Description
-      hint: null
-      type: text
+      name: nominator_email
+      label: Your Email
+      hint: Email where the selection committee can reach you.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: nominee_name
-      label: Nominee Name
-      hint: null
-      type: text
+      name: nominator_phone
+      label: Your Phone
+      hint: Optional - best number for follow-up questions.
+      type: phone
       options: []
       required: false
     - id: 4
-      name: nominee_address
-      label: Nominee Address
-      hint: null
+      name: nominator_organization
+      label: Your Organization
+      hint: Organization you represent, if any.
       type: text
       options: []
       required: false
     - id: 5
-      name: contact_name
-      label: Contact Name
-      hint: null
+      name: nominee_name
+      label: Nominee Full Name
+      hint: Name of the Jewish professional you are nominating.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: supporting_documents
-      label: Supporting Documents
-      hint: null
+      name: nominee_title
+      label: Nominee Title or Role
+      hint: Current job title or role, e.g., Program Director.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: nominee_organization
+      label: Nominee Organization
+      hint: Where the nominee currently works or serves.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: document_type
-      label: Document Type
-      hint: null
-      type: select_one
-      options:
-      - Certificate
-      - Letter of recommendation
-      - Resume
-      - Other
+      name: nominee_city_state
+      label: Nominee Location
+      hint: City and state or country of the nominee.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: document_url
-      label: Document URL
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: award_category
+      label: Award Category
+      hint: Choose the single best fit. See program guidelines for definitions.
+      type: select_one
+      options:
+      - Leadership Excellence
+      - Community Impact
+      - Education and Engagement
+      - Innovation
+      - Lifetime Achievement
+      - Emerging Leader
+      required: true
     - id: 10
-      name: nomination_date
-      label: Nomination Date
-      hint: null
-      type: date
+      name: years_of_service
+      label: Years of Service in the Field
+      hint: Approximate number of years the nominee has served.
+      type: number
       options: []
       required: false
     - id: 11
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: nomination_statement
+      label: Nomination Statement
+      hint: In 300-600 words, describe the nominee's contributions and why they merit
+        this award. Be specific about impact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: organization_name
-      label: Organization Name
-      hint: null
+      name: key_accomplishments
+      label: Key Accomplishments
+      hint: List 2-4 concrete achievements with measurable outcomes if possible.
       type: text
       options: []
       required: false
     - id: 13
-      name: organization_address
-      label: Organization Address
-      hint: null
+      name: supporting_document_link
+      label: Supporting Document Link
+      hint: Link to resume, letter of support, or portfolio. One link; you can share
+        a folder.
       type: text
       options: []
       required: false
     - id: 14
-      name: organization_city
-      label: Organization City
-      hint: null
+      name: references
+      label: References
+      hint: Optional - one or two people who can speak to the nominee's work. Include
+        name, role, and email.
       type: text
-      options: []
-      required: false
-    - id: 15
-      name: organization_state
-      label: Organization State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: organization_country
-      label: Organization Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: nominee_title
-      label: Nominee Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: nominee_job_title
-      label: Nominee Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: nominee_job_description
-      label: Nominee Job Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: nominee_years_of_service
-      label: Nominee Years of Service
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: nominee_organizational_affiliations
-      label: Nominee Organizational Affiliations
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: nominee_publication_list
-      label: Nominee Publication List
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: nominee_award_recipient
-      label: Nominee Award Recipient
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: nominee_award_recipient_url
-      label: Nominee Award Recipient URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: nominee_notes
-      label: Nominee Notes
-      hint: null
-      type: note
       options: []
       required: false

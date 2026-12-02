@@ -1,68 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: extracurricular_activity_approval_form
+    title: Extracurricular Activity Participation Approval
     pages:
     - id: 1
-      name: student_id
-      label: Student ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
       name: student_name
-      label: Student Name
-      hint: null
+      label: Full Name of Student
+      hint: The student joining the activity.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: student_id
+      label: Student ID Number
+      hint: As shown on the student's school ID. Matches this request to the right record.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: teacher_info
-      label: Teacher Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: activity_info
-      label: Activity Info
-      hint: null
+      label: Activity, Schedule, and Location
+      hint: Exactly what the student is joining and when, e.g. "JV Soccer, Mon/Wed/Fri 3:30-5:00 pm, North Field." Consent covers only what is listed here.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: teacher_info
+      label: Recommending Teacher or Coach
+      hint: The staff member who runs or endorses this activity.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: approval_info
-      label: Approval Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: additional_info
-      label: Additional Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: parent_comments
-      label: Parent Comments
-      hint: null
+      label: Parent or Guardian Consent Decision
+      hint: Only a parent or legal guardian may answer. You may withdraw permission in writing at any time.
+      type: select_one
+      options:
+      - I give permission for my child to participate
+      - I do not give permission
+      required: true
+    - id: 6
+      name: parent_signature
+      label: Parent or Guardian Signature (Type Full Name)
+      hint: Typing your full legal name records your consent decision.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: additional_info
+      label: Medical or Accessibility Needs
+      hint: Allergies, medications, or supports activity leaders should plan for. Keep it operational — detailed diagnoses belong with the school nurse.
       type: text
       options: []
       required: false
     - id: 8
+      name: approval_info
+      label: School Approval Decision
+      hint: Completed by the school administrator after submission.
+      type: select_one
+      options:
+      - Approved
+      - Approved with conditions noted below
+      - Denied
+      - Pending further review
+      required: false
+    - id: 9
       name: school_admin_comments
-      label: School Admin Comments
-      hint: null
+      label: Administrator Conditions or Notes
+      hint: Conditions of approval, fees due, or why a decision was deferred.
       type: text
       options: []
       required: false
-    - id: 9
+    - id: 10
       name: school_officer_comments
-      label: School Officer Comments
-      hint: null
+      label: Activities Director Review Notes
+      hint: Eligibility and roster confirmation by the activities or athletic director.
       type: text
       options: []
       required: false

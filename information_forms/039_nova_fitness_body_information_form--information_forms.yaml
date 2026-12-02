@@ -1,115 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: nova_fitness_body_information_form
+    title: Nova Fitness Body Information Intake Form
     pages:
     - id: 1
       name: form_header
-      label: Form
-      hint: null
+      label: Body Information
+      hint: Tell your Nova Fitness coach about your current stats and what you are looking for in a workout.
       type: note
       options: []
       required: false
     - id: 2
       name: height
-      label: height
-      hint: null
+      label: Height
+      hint: Enter your height, for example 175.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: weight
-      label: weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: age
-      label: age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
       name: height_unit
-      label: height_unit
-      hint: null
+      label: Height Unit
+      hint: Choose the unit that matches the height you entered.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Centimeters
+      - Inches
+      required: true
+    - id: 4
+      name: weight
+      label: Weight
+      hint: Enter your current weight, for example 70.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: weight_unit
+      label: Weight Unit
+      hint: Choose the unit that matches the weight you entered.
+      type: select_one
+      options:
+      - Kilograms
+      - Pounds
       required: true
     - id: 6
-      name: weight_unit
-      label: weight_unit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: age
+      label: Age
+      hint: Enter your age in years.
+      type: number
+      options: []
       required: true
     - id: 7
       name: activity_level
-      label: activity_level
-      hint: null
-      type: select_multiple
+      label: Activity Level
+      hint: Describe your typical physical activity outside the gym.
+      type: select_one
       options:
-      - High
-      - Low
+      - Sedentary
+      - Lightly Active
+      - Moderately Active
+      - Very Active
       required: true
     - id: 8
       name: preferred_workout_frequency
-      label: preferred_workout_frequency
-      hint: null
-      type: select_multiple
+      label: Preferred Workout Frequency
+      hint: How many days a week you would like to train with Nova Fitness.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 1-2 Times Per Week
+      - 3-4 Times Per Week
+      - 5+ Times Per Week
       required: true
     - id: 9
       name: preferred_workout_duration
-      label: preferred_workout_duration
-      hint: null
-      type: select_multiple
+      label: Preferred Workout Duration
+      hint: How long you prefer each training session to last.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Under 30 Minutes
+      - 30-60 Minutes
+      - Over 60 Minutes
       required: true
     - id: 10
       name: preferred_workout_style
-      label: preferred_workout_style
-      hint: null
+      label: Preferred Workout Styles
+      hint: Select all types of training you are interested in.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Strength Training
+      - Cardio
+      - Yoga & Mobility
+      - Group Classes
       required: true
     - id: 11
       name: other_workout_style
-      label: other_workout_style
-      hint: null
+      label: Other Workout Style
+      hint: If your preferred style is not listed above, describe it here.
       type: text
       options: []
       required: false
     - id: 12
-      name: height
-      label: height
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: weight
-      label: weight
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: other
-      label: other
-      hint: null
+      label: Additional Information
+      hint: Anything else your coach should know, such as goals, injuries, or scheduling constraints.
       type: text
       options: []
       required: false

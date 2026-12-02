@@ -1,26 +1,38 @@
-# debt_management_checklist - Help Guide
+# Debt Management Checklist - Help Guide
+
 ## Purpose
-The debt management checklist form is designed to help users track and manage debt-related information. The form collects details about income sources, financial institutions, debt amounts, payment terms, payment schedules, and next steps associated with debts. It also includes fields for tracking last modified dates, times, and comments.
+
+This checklist helps individuals organize and track their debt repayment progress. It is used by borrowers, financial counselors, or household budget managers to inventory income sources, lenders, balances, and payment schedules, and to plan the next concrete action toward reducing debt.
 
 ## How To Complete This Form
-To complete the debt management checklist, follow these steps:
 
-1. Fill out the fields as required by the business process or user needs.
-2. Enter relevant information in each field, including income sources, financial institutions, debt amounts, payment terms, payment schedules, and next steps.
+1. Inventory your income sources and list every lender or creditor you owe.
+2. Total your outstanding balances and confirm you have reviewed the payment terms for each debt.
+3. Record your payment schedule, count of active debts, and the date and details of your next action, then note when the checklist was last updated.
 
 ## Field-by-Field Explanation
 
-* **Debt Management Form** (`debt_management_form`): This field is likely the main entry point for inputting debt management information. Enter a brief description or notes about the debt.
-* **Income Sources** (`income_sources`): List all sources of income related to the debt, such as salary, investments, or other income streams.
-* **Financial Institutions** (`financial_institutions`): Enter the names of financial institutions involved with the debt, such as banks or credit unions.
-* **Debt Amounts** (`debt_amounts`): Enter the current amount due or owed on the debt.
-* **Payment Terms** (`payment_terms`): Select the type of payment term agreed upon (e.g., Bank, Credit Union, Other).
-* **Payment Schedule** (`payment_schedule`): Select the frequency of payments (e.g., Monthly, Bi-Weekly, Daily, Weekly, Quarterly, Semi-Monthly).
-* **Payment Frequency** (`payment_frequency`): Enter the number of times payments are made per cycle (e.g., 1 for weekly or monthly payments).
-* **Next Step** (`next_step`): Describe the next action or step required for debt management.
-* **Last Modified** (`last_modified`): Enter the date and time the form was last modified.
-* **Modified By** (`last_modified_by`): Enter the email of the person who last modified the form.
-* **Next Step Comment** (`next_step_comment`): Enter any additional notes or comments about the next step.
-* **Payment Term Length** (`payment_term_length`): Enter the number of units of time for the payment term (likely related to the payment schedule).
+* **How to Use This Checklist**: Read-only overview — no input needed.
+* **Income Sources Reviewed** (optional): Paychecks, freelance, benefits, or other verified income streams.
+* **Lenders and Creditors Listed** (optional): Each bank, card issuer, loan servicer, or other creditor.
+* **Total Outstanding Debt (USD)** (optional): Sum of all current balances.
+* **Payment Terms Reviewed** (optional): Whether you have reviewed all, some, or none of your debt agreements.
+* **Payment Schedule** (optional): Frequency of your regular payments — Monthly, Bi-Weekly, Weekly, Quarterly, or Irregular.
+* **Number of Active Debts** (optional): Count of distinct debt accounts tracked.
+* **Next Action Due Date** (optional): Date of the upcoming payment or review task.
+* **Next Step Details** (optional): Specific action such as "call card issuer to request rate reduction" or "enable autopay."
+* **Checklist Last Updated** (optional): Date of this review.
+* **Updated By (Email)** (optional): Who performed the update, for shared household or counselor workflows.
+* **Longest Repayment Term (Months)** (optional): Time until the longest debt's scheduled payoff, for horizon planning.
 
-Note: This help guide provides general explanations based on the form fields provided. Without more specific business context, the explanations may not fully capture the intended purpose or usage of the form in a business setting.
+## Tips
+
+* Work from statements, not memory — verify balances and due dates against your lender portals.
+* Break "Next Step Details" into one actionable sentence so the next session starts without re-reading everything.
+
+## Before publishing
+
+* This checklist is an organizational tool and does not provide financial, legal, or credit-counseling advice. Encourage users to consult a qualified financial counselor or attorney for advice tailored to their situation.
+* Do not imply that completing the checklist will improve credit scores, reduce debt, or satisfy any lender requirement. Outcomes depend on payments and creditor terms.
+* Handle any personal financial data entered here as sensitive and confidential. Limit access, encrypt stored responses, and follow your privacy policy for retention and deletion.
+* If you offer this checklist alongside referrals to debt-relief services, clearly disclose any affiliation or compensation and avoid steering users toward a specific product.

@@ -4,183 +4,112 @@ inputSchema:
     title: Form 4868 Tax Extension Form
     pages:
     - id: 1
-      name: form_4868_tax_extension_form
-      label: form_4868_tax_extension_form
-      hint: null
+      name: taxpayer_name
+      label: Taxpayer Full Name
+      hint: Enter the taxpayer's full legal name as it appears on the tax return.
       type: text
       options: []
       required: true
     - id: 2
-      name: category
-      label: tax_forms
-      hint: null
+      name: taxpayer_ssn
+      label: Taxpayer SSN or ITIN
+      hint: Enter the taxpayer's Social Security number or ITIN.
       type: text
       options: []
       required: true
     - id: 3
-      name: description
-      label: fill_out_a_smart_pdf_form_on_any_device
-      hint: null
+      name: filing_status
+      label: Filing Status
+      hint: Choose the filing status you plan to use on your return.
+      type: select_one
+      options:
+      - Single
+      - Married Filing Jointly
+      - Married Filing Separately
+      - Head of Household
+      - Qualifying Surviving Spouse
+      required: true
+    - id: 4
+      name: spouse_name
+      label: Spouse Full Name
+      hint: Enter your spouse's full legal name if filing jointly.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: spouse_ssn
+      label: Spouse SSN or ITIN
+      hint: Enter your spouse's Social Security number or ITIN if filing jointly.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: mailing_address
+      label: Mailing Address
+      hint: Enter your current mailing address for IRS correspondence.
       type: text
       options: []
       required: true
-    - id: 4
-      name: form_id
-      label: form_id
-      hint: null
+    - id: 7
+      name: city_state_zip
+      label: City, State, and ZIP Code
+      hint: Enter your city, state, and ZIP code.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: estimated_tax_liability
+      label: Estimated Total Tax Liability
+      hint: Enter your estimated total tax liability for the tax year.
       type: number
       options: []
       required: true
-    - id: 5
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 6
-      name: input_file
-      label: fill_out_on_any_device
-      hint: null
-      type: select_one
-      options:
-      - smart-pdf
-      - Other
-      required: true
-    - id: 7
-      name: output_file
-      label: output_file
-      hint: null
-      type: select_one
-      options:
-      - 004 form 4868 tax extension form tax forms
-      - Other
-      required: true
-    - id: 8
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: total_payments
+      label: Total Payments Made
+      hint: Enter the total payments you have already made for the tax year.
+      type: number
       options: []
       required: true
     - id: 10
-      name: phone
-      label: phone
-      hint: null
-      type: text
+      name: balance_due
+      label: Balance Due
+      hint: Enter the remaining amount you owe after payments already made.
+      type: number
       options: []
-      required: true
+      required: false
     - id: 11
-      name: category
-      label: category
-      hint: null
-      type: text
+      name: amount_paying
+      label: Amount Paying With Extension
+      hint: Enter the amount you are paying now with your extension request.
+      type: number
       options: []
       required: false
     - id: 12
-      name: description
-      label: description
-      hint: null
+      name: tax_year
+      label: Tax Year
+      hint: Enter the tax year the extension applies to, for example 2025.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
+      name: extension_reason
+      label: Reason for Extension
+      hint: Briefly explain why you need additional time to file.
       type: text
       options: []
       required: false
     - id: 14
-      name: form_ids
-      label: form_ids
-      hint: null
+      name: taxpayer_signature
+      label: Taxpayer Signature
+      hint: Type the taxpayer's full name as their signature.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: title
-      label: title
-      hint: null
-      type: text
+      name: date_signed
+      label: Date Signed
+      hint: Select the date the extension request is signed.
+      type: date
       options: []
-      required: false
-    - id: 16
-      name: output_file
-      label: output_file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: output_file_1
-      label: output_file_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: output_file_2
-      label: output_file_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: output_file_3
-      label: output_file_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: output_file_4
-      label: output_file_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: output_file_5
-      label: output_file_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: output_file_6
-      label: output_file_6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: output_file_7
-      label: output_file_7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: output_file_8
-      label: output_file_8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: output_file_9
-      label: output_file_9
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

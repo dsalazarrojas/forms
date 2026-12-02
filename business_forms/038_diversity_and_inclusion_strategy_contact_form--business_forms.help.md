@@ -1,27 +1,29 @@
-# diversity_and_inclusion_strategy_contact_form - Help Guide
+# Diversity and Inclusion Strategy Inquiry Form - Help Guide
+
 ## Purpose
-The diversity and inclusion strategy contact form is a tool to help us better understand your needs and challenges regarding diversity and inclusion within our organization. Your feedback is essential to tailor our strategy to serve the needs of all stakeholders.
+
+This form lets organizations request an initial conversation about diversity and inclusion strategy. It is used by HR leaders, managers, or business owners who want to explore strategy development, training, policy review, or culture assessment. The form collects your contact information and a summary of your goals and challenges so the consulting team can respond with relevant next steps.
+
 ## How To Complete This Form
-To complete this form, please follow the instructions below:
-- Fill in your first name.
-- Fill in your last name.
-- Enter your organization's name.
-- Enter your email address.
-- Enter your phone number (optional).
-- Provide a brief description of your goal or challenge.
-- If your challenge is not listed, please provide a brief description of it.
+
+1. Enter your name, organization, and work email so the team can identify your organization and reply.
+2. Select the primary goal that best matches what you are looking for (for example, building a strategy or booking a training).
+3. Briefly describe your current challenge in the open-text field and choose how you would like to be contacted.
 
 ## Field-by-Field Explanation
-- **First Name** (first name, text, required): Enter your first name.
-- **Last Name** (last name, text, required): Enter your last name.
-- **Organization** (organization, text, required): Enter your organization's name.
-- **Email** (email, email, required): Enter your email address.
-- **Phone** (phone, text, optional): Enter your phone number (optional).
-- **Goal** (goal, text, required): Provide a brief description of your goal or challenge.
-- **Challenge** (challenge, text, optional): Select a challenge that best describes your experience or concern. If not listed, provide a brief description of it.
-- **Challenge Other** (challenge other, text, optional): If your challenge is not listed, provide a brief description of it.
 
-## Tips
-- Please be honest and provide accurate information.
-- Please be as specific as possible when describing your goal or challenge.
-- If you have any questions or need help, feel free to reach out to us.
+* **First Name** (`first_name`, text, required): Your given name.
+* **Last Name** (`last_name`, text, required): Your family name.
+* **Organization Name** (`organization`, text, required): Your company or organization.
+* **Work Email** (`email`, email, required): Business email for follow-up.
+* **Phone Number** (`phone`, text, optional): Best phone number if you prefer a call.
+* **Primary Goal** (`primary_goal`, select_one, required): Main reason for reaching out.
+* **Current Challenge** (`current_challenge`, text, optional): Short description of the situation you want help with.
+* **Preferred Contact Method** (`preferred_contact_method`, select_one, optional): How you would like to be contacted.
+
+## Before Publishing
+
+* Submitting this form is an inquiry, not a confirmed consulting engagement. Explain how and when your team will respond and do not imply that submission guarantees services, outcomes, or any certification.
+* This form does not provide legal advice and does not by itself ensure compliance with employment, equal-opportunity, or other laws. Have any policy or program language reviewed by qualified legal and HR advisors before presenting it as compliant.
+* Keep inquiry details confidential, limit access to staff who need them, and get separate consent before adding anyone to a marketing list or sharing details outside the consulting team.
+* Avoid asking for sensitive personal characteristics in this intake form. The challenge description should focus on organizational goals, not on individuals' protected attributes.

@@ -1,42 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: organizational_behavior_dynamics_survey
+    title: Organizational Behavior Dynamics Survey
     pages:
     - id: 1
       name: employee_id
       label: Employee ID
-      hint: null
+      hint: Enter your employee ID as listed in your HR system.
       type: number
       options: []
       required: true
     - id: 2
       name: department
       label: Department
-      hint: null
+      hint: Select the department you currently work in.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Sales
+      - Operations
+      - Marketing
+      - Finance
+      - Human Resources
+      - Engineering
+      - Other
       required: false
     - id: 3
       name: job_title
       label: Job Title
-      hint: null
+      hint: Enter your current job title.
       type: text
       options: []
       required: true
     - id: 4
       name: job_function
       label: Job Function
-      hint: null
+      hint: Briefly describe your primary job function.
       type: text
       options: []
       required: true
     - id: 5
       name: job_level
       label: Job Level
-      hint: null
+      hint: Select the level that best matches your role.
       type: select_one
       options:
       - High
@@ -45,46 +50,49 @@ inputSchema:
     - id: 6
       name: team_id
       label: Team ID
-      hint: null
+      hint: Enter your team identifier, if known.
       type: text
       options: []
       required: false
     - id: 7
       name: supervisor_id
       label: Supervisor ID
-      hint: null
+      hint: Enter your supervisor’s ID, if applicable.
       type: text
       options: []
       required: false
     - id: 8
       name: work_status
       label: Work Status
-      hint: null
+      hint: Select your current work status.
       type: select_one
       options:
       - Active
       - Inactive
+      - On Leave
       required: false
     - id: 9
       name: work_type
       label: Work Type
-      hint: null
+      hint: Select the work arrangement that applies to you.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Full-time
+      - Part-time
+      - Contract
+      - Intern
       required: false
     - id: 10
       name: work_hours
       label: Work Hours
-      hint: null
+      hint: Enter your typical weekly work hours (e.g., 40).
       type: number
       options: []
       required: false
     - id: 11
       name: work_week
       label: Work Week
-      hint: null
+      hint: Select the days you typically work.
       type: select_multiple
       options:
       - 'Yes'
@@ -93,53 +101,56 @@ inputSchema:
     - id: 12
       name: work_location
       label: Work Location
-      hint: null
+      hint: Select where you primarily work.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - On-site
+      - Remote
+      - Hybrid
       required: false
     - id: 13
       name: work_shift
       label: Work Shift
-      hint: null
+      hint: Select the shift you most often work.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Day
+      - Evening
+      - Night
+      - Rotating
       required: false
     - id: 14
       name: role
       label: Role
-      hint: null
+      hint: Describe your role in the organization.
       type: text
       options: []
       required: false
     - id: 15
       name: manager_id
       label: Manager ID
-      hint: null
+      hint: Enter your manager’s ID, if known.
       type: text
       options: []
       required: false
     - id: 16
       name: org_unit
       label: Org Unit
-      hint: null
+      hint: Enter your organizational unit or division.
       type: text
       options: []
       required: false
     - id: 17
       name: org_level
       label: Org Level
-      hint: null
+      hint: Enter your organizational level or grade.
       type: text
       options: []
       required: false
     - id: 18
       name: work_type_2
       label: Work Type 2
-      hint: null
+      hint: Select your secondary work type, if applicable.
       type: select_one
       options:
       - 'Yes'
@@ -148,7 +159,7 @@ inputSchema:
     - id: 19
       name: work_location_2
       label: Work Location 2
-      hint: null
+      hint: Select your secondary work location, if applicable.
       type: select_one
       options:
       - 'Yes'
@@ -157,42 +168,42 @@ inputSchema:
     - id: 20
       name: job_title_2
       label: Job Title 2
-      hint: null
+      hint: Enter a secondary or previous job title, if relevant.
       type: text
       options: []
       required: false
     - id: 21
       name: job_function_2
       label: Job Function 2
-      hint: null
+      hint: Describe a secondary job function, if relevant.
       type: text
       options: []
       required: false
     - id: 22
       name: team_name
       label: Team Name
-      hint: null
+      hint: Enter your team’s name.
       type: text
       options: []
       required: false
     - id: 23
       name: supervisor_name
       label: Supervisor Name
-      hint: null
+      hint: Enter your supervisor’s full name.
       type: text
       options: []
       required: false
     - id: 24
       name: org_name
       label: Org Name
-      hint: null
+      hint: Enter your organization’s full name.
       type: text
       options: []
       required: false
     - id: 25
       name: org_email
       label: Org Email
-      hint: null
+      hint: Enter your work email address.
       type: email
       options: []
       required: false

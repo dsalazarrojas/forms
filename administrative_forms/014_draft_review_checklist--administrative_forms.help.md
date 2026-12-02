@@ -1,50 +1,36 @@
 # Draft Review Checklist - Help Guide
+
 ## Purpose
-This form is used to review and validate draft content before it is published. It ensures that all necessary information is included and correct, and tracks the review status of each draft.
+This checklist is used by editors and reviewers to approve draft documents, articles, or web content before they are published. It captures the reviewer's identity, verifies that the draft is accurate, complete, clear, and correctly formatted, and records the review outcome and next steps. Using a consistent checklist makes sure every draft is checked against the same standards before it goes live.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Review the draft content and make sure it is complete and accurate.
-2. Fill in the Review Questions field with any questions or concerns that need to be addressed.
-3. In the Checklist field, list specific items that need to be reviewed.
-4. Enter the date of the draft review in the Date field.
-5. Choose the reviewer from the Reviewer field.
-6. Select the status of the draft from the Status field.
-7. Choose the category of the draft from the Category field.
-8. Enter any additional comments or notes in the Note field.
+1. Enter the draft title and, if known, the version number being reviewed.
+2. Add your name, email, and the date of the review.
+3. Work through the checklist, marking Yes or No for each quality check.
+4. Choose the overall review outcome and add feedback describing any required changes.
+5. Select the next step and submit the checklist.
 
 ## Field-by-Field Explanation
-### Draft Review Checklist (draft_review_checklist_page)
-*   **Draft Review Checklist** (text): Enter any comments or feedback on the draft content.
+* **Draft Title** (`draft_title`, text, required): The title of the draft you reviewed.
+* **Draft Version** (`draft_version`, text, optional): The version number being reviewed, for example 1.2.
+* **Reviewer Name** (`reviewer_name`, text, required): Your name.
+* **Reviewer Email** (`reviewer_email`, email, required): Your email address for follow-up.
+* **Review Date** (`review_date`, date, required): The date the review is completed.
+* **Content Is Factually Accurate** (`accuracy_check`, select, required): Whether the information is correct.
+* **Content Is Complete** (`completeness_check`, select, required): Whether all required sections are present.
+* **Content Is Clear and Well Written** (`clarity_check`, select, required): Whether the wording is easy to understand.
+* **Formatting Is Consistent** (`formatting_check`, select, optional): Whether headings, spacing, and styling follow the template.
+* **Links Work Correctly** (`links_check`, select, optional): Whether all included links resolve to working pages.
+* **Review Outcome** (`review_outcome`, select, required): The result of the review, from Approved to Rejected.
+* **Reviewer Feedback** (`feedback`, text, optional): What needs to change before the draft is published.
+* **Next Steps** (`next_steps`, select, optional): Who should act next, such as the editor or the author.
 
-*   **Review Questions** (text): List any questions or concerns that need to be addressed.
+## Tips
+- Complete all required checks before choosing a review outcome so the decision is fully supported.
+- Be specific in the feedback field; the author or editor will use it to make the changes.
+- If any required check is No, the review outcome should not be Approved.
 
-*   **Checklist** (text): List specific items that need to be reviewed.
-
-*   **Date** (date): Enter the date of the draft review.
-
-*   **Draft Review Date** (date): Enter the date of the draft review.
-
-*   **Email** (email): Enter the contact information of the reviewer.
-
-*   **Phone** (text): Enter the contact information of the reviewer.
-
-*   **Note** (note): Enter any additional comments or notes from the reviewer.
-
-*   **Reviewer** (select_one): Choose the reviewer from the list of options.
-
-*   **Status** (select_one): Choose the status of the draft (e.g. Draft, Published).
-
-*   **Category** (select_one): Choose the category of the draft (e.g. Administrative Forms, General Forms).
-
-*   **Time** (time): Enter the time of the draft review.
-
-*   **Reviewer** (text): Enter the name of the reviewer.
-
-*   **Status** (text): Enter the status of the draft.
-
-*   **Note** (text): Enter any additional comments or notes from the reviewer.
-
-*   **Page Number** (number): Enter the page number of the draft.
-
-*   **Published** (text): Enter the published status of the draft.
+## Before publishing
+- Confirm that only designated reviewers receive this checklist so the approval trail is clear.
+- Decide how the review outcome is recorded for audit purposes before publishing the final draft.
+- If your team publishes legal, medical, or financial content, verify with a qualified reviewer that the checklist includes any approval steps required by your compliance process.

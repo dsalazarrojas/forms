@@ -1,239 +1,167 @@
 inputSchema:
   type: object
   properties:
-    title: small_business_cyber_security_checklist
+    title: Small Business Cyber Security Checklist
     pages:
     - id: 1
       name: general_security_controls
       label: General Security Controls
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: employee_security_training
-      label: employee_security_training
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Partially
-      required: false
-    - id: 3
-      name: incident_response_plan
-      label: incident_response_plan
-      hint: null
+      hint: Rate each security practice below based on what your business currently does.
       type: note
       options: []
       required: false
-    - id: 4
-      name: security_vulnerability_management
-      label: security_vulnerability_management
-      hint: null
-      type: select_one
-      options:
-      - Vulnerable
-      - Not vulnerable
-      - Unknown
-      required: false
-    - id: 5
-      name: data_backup_recovery
-      label: data_backup_recovery
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: true
-    - id: 6
-      name: access_control
-      label: access_control
-      hint: null
-      type: select_multiple
-      options:
-      - Least privilege
-      - Default
-      - Broad
-      required: false
-    - id: 7
-      name: network_security
-      label: network_security
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: incident_reporting
-      label: incident_reporting
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Partially
-      required: false
-    - id: 9
+    - id: 2
       name: security_policy
-      label: security_policy
-      hint: null
-      type: select_multiple
+      label: Security Policy
+      hint: Whether your business has a written security policy.
+      type: select_one
       options:
       - Documented
       - Incomplete
       - Not documented
       required: true
-    - id: 10
-      name: monitoring_and_review
-      label: monitoring_and_review
-      hint: null
+    - id: 3
+      name: employee_security_training
+      label: Employee Security Training
+      hint: How far along your staff security training is.
       type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 11
-      name: security_testing
-      label: security_testing
-      hint: null
-      type: select_multiple
-      options:
-      - Manual
-      - Automated
-      - Quarterly
-      required: true
-    - id: 12
-      name: patch_management
-      label: patch_management
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Not applicable
-      required: false
-    - id: 13
-      name: security_incident
-      label: security_incident
-      hint: null
-      type: select_multiple
-      options:
-      - Reported
-      - Not reported
-      required: false
-    - id: 14
-      name: security_audit
-      label: security_audit
-      hint: null
-      type: select_one
-      options:
-      - Annual
-      - Quarterly
-      - Semi-annually
-      required: true
-    - id: 15
-      name: security_training
-      label: security_training
-      hint: null
-      type: select_multiple
       options:
       - Completed
       - In Progress
       - Not Started
       required: true
-    - id: 16
-      name: security_compliance
-      label: security_compliance
-      hint: null
-      type: select_multiple
+    - id: 4
+      name: access_control
+      label: Access Control
+      hint: How much access employees have to systems and data.
+      type: select_one
       options:
-      - PCI
-      - HIPAA
-      - Other
+      - Least privilege
+      - Default
+      - Broad
       required: true
-    - id: 17
-      name: security_incident_response
-      label: security_incident_response
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: security_vulnerability_management_process
-      label: security_vulnerability_management_process
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: security_change_control
-      label: security_change_control
-      hint: null
-      type: select_multiple
+    - id: 5
+      name: data_backup_recovery
+      label: Data Backup and Recovery
+      hint: How often your business data is backed up.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Not applicable
-      required: false
-    - id: 20
-      name: security_compliance_audit
-      label: security_compliance_audit
-      hint: null
-      type: select_multiple
+      - Daily
+      - Weekly
+      - Monthly
+      - Not backed up
+      required: true
+    - id: 6
+      name: patch_management
+      label: Patch Management
+      hint: Whether software and devices are kept up to date with security updates.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'Partially'
+      - 'No'
+      required: true
+    - id: 7
+      name: network_security
+      label: Network Security
+      hint: How well your network is protected, such as by a firewall and secure Wi-Fi.
+      type: select_one
+      options:
+      - Secured
+      - Partially secured
+      - Not secured
+      required: true
+    - id: 8
+      name: security_vulnerability_management
+      label: Vulnerability Management
+      hint: Whether your systems are regularly checked for known security weaknesses.
+      type: select_one
+      options:
+      - Managed
+      - Partial
+      - None
+      required: true
+    - id: 9
+      name: monitoring_and_review
+      label: Monitoring and Review
+      hint: How often you review logs and security activity.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Not monitored
+      required: true
+    - id: 10
+      name: incident_reporting
+      label: Incident Reporting
+      hint: Whether staff know how to report a suspected security incident.
+      type: select_one
+      options:
+      - Established
+      - Partial
+      - Not established
+      required: true
+    - id: 11
+      name: security_incident
+      label: Recent Security Incidents
+      hint: Whether any security incidents have occurred recently and were reported.
+      type: select_one
+      options:
+      - None
+      - Reported
+      - Not reported
+      required: true
+    - id: 12
+      name: incident_response_plan
+      label: Incident Response Plan
+      hint: Whether your business has a plan for responding to a security incident.
+      type: select_one
+      options:
+      - Implemented
+      - In Progress
+      - Not implemented
+      required: true
+    - id: 13
+      name: security_testing
+      label: Security Testing
+      hint: How regularly security controls are tested.
+      type: select_one
+      options:
+      - Regular
+      - Occasional
+      - None
+      required: true
+    - id: 14
+      name: security_audit
+      label: Security Audits
+      hint: How often your security practices are formally reviewed.
+      type: select_one
       options:
       - Annual
-      - Quarterly
       - Semi-annually
+      - Quarterly
+      - None
       required: true
-    - id: 21
-      name: incident_response_plan_status
-      label: incident_response_plan_status
-      hint: null
+    - id: 15
+      name: security_change_control
+      label: Change Control
+      hint: Whether changes to systems are reviewed before they are made.
       type: select_one
       options:
-      - In Progress
-      - Completed
-      - Not Implemented
+      - 'Yes'
+      - 'Partially'
+      - 'No'
       required: true
-    - id: 22
-      name: incident_response_plan_status
-      label: Incident Response Plan Status
-      hint: null
+    - id: 16
+      name: data_regulations
+      label: Data Regulations That Apply
+      hint: Select the data types your business handles. This helps identify which regulations may apply.
       type: select_multiple
       options:
-      - Daily
-      - Weekly
-      - Monthly
+      - Payment card data (PCI DSS)
+      - Health information (HIPAA)
+      - EU personal data (GDPR)
+      - None or unsure
+      - Other
       required: false
-    - id: 23
-      name: incident_response_plan_review_status
-      label: incident_response_plan_review_status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Completed
-      - Not reviewed
-      required: true
-    - id: 24
-      name: incident_response_plan_update_status
-      label: incident_response_plan_update_status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Completed
-      - Not updated
-      required: true
-    - id: 25
-      name: incident_response_plan_review_frequency
-      label: incident_response_plan_review_frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: true

@@ -1,188 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_care_lecture_registration_form
+    title: Emergency Care Lecture Registration
     pages:
     - id: 1
       name: name
-      label: Name
-      hint: null
+      label: First Name
+      hint: Your given name, as it should appear on the attendance list.
       type: text
       options: []
       required: true
     - id: 2
       name: surname
-      label: Surname
-      hint: null
+      label: Last Name
+      hint: Your family name, matching your ID if you are claiming continuing-education credit.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send your confirmation, venue or joining details, and any handouts here.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional — useful if a session time changes at short notice.
       type: text
       options: []
       required: false
     - id: 5
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Only needed if you are claiming continuing-education credit that requires identity verification.
       type: date
       options: []
-      required: true
+      required: false
     - id: 6
+      name: role
+      label: Professional Role
+      hint: Helps the speaker pitch examples at the right level.
+      type: select_one
+      options:
+      - Physician
+      - Nurse
+      - Paramedic or EMT
+      - Other Healthcare Professional
+      - Student
+      - Member of the Public
+      required: true
+    - id: 7
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
+      hint: Who we should contact if something happens to you during an in-person session.
       type: text
       options: []
       required: false
     - id: 8
-      name: event_id
-      label: Event ID
-      hint: null
-      type: number
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for the person named above.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 9
-      name: course_title
-      label: Course Title
-      hint: null
+      name: emergency_contact_relationship
+      label: Relationship to Emergency Contact
+      hint: For example spouse, parent, colleague, or friend.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: venue
-      label: Venue
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: state_province
-      label: State/Province
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: zip_postal_code
-      label: Zip/Postal Code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: country
-      label: Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: course_title
+      label: Lecture Session
+      hint: Choose the lecture you want to attend.
       type: select_one
       options:
-      - Online Payment Gateway
-      - In-person Payment
+      - Basic Life Support (BLS) Refresher
+      - CPR and AED Essentials
+      - Pediatric Emergencies
+      - Trauma and Bleeding Control
+      - Cardiac Arrest Management Update
+      - Other
       required: true
-    - id: 19
-      name: payment_transaction_id
-      label: Payment Transaction ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: payment_date
-      label: Payment Date
-      hint: null
+    - id: 11
+      name: start_date
+      label: Session Date
+      hint: The date of the lecture you are registering for, from the published schedule.
       type: date
       options: []
-      required: false
-    - id: 21
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_multiple
-      options:
-      - Paid
-      - Pending
-      - Declined
       required: true
-    - id: 22
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: null
-      type: text
-      options: []
+    - id: 12
+      name: end_date
+      label: Attendance Format
+      hint: How you plan to take part, so we can plan the room and the stream.
+      type: select_one
+      options:
+      - In Person
+      - Live Online
+      - Watch the Recording Later
+      required: true
+    - id: 13
+      name: payment_method
+      label: Payment Preference
+      hint: If this session has a fee, choose how you would like to pay once your place is confirmed. Never enter card numbers on this form.
+      type: select_one
+      options:
+      - Online Payment Link
+      - Pay at the Door
+      - Employer Invoice
+      - Not Applicable
       required: false
-    - id: 23
+    - id: 14
       name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submission_status
-      label: Submission Status
-      hint: null
-      type: select_multiple
-      options:
-      - Approved
-      - Declined
-      - Pending
-      required: true
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
+      label: Accessibility Needs or Questions
+      hint: Seating, captioning, dietary, or content questions the organizers should know about in advance.
       type: text
       options: []
       required: false

@@ -1,192 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: knowledge_assessment_on_erp_and_itil
+    title: ERP and ITIL Knowledge Assessment
     pages:
     - id: 1
-      name: erp_and_itil_background
-      label: erp_and_itil_background
-      hint: null
-      type: text
+      name: assessment_intro
+      label: About This Assessment
+      hint: Read this overview — it explains the scope and how results will be used for training planning
+      type: note
       options: []
       required: false
     - id: 2
-      name: question_1
-      label: question_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: question_2
-      label: question_2
-      hint: null
+      name: participant_role
+      label: Your Current Role
+      hint: Select the role that best describes your work
       type: select_one
       options:
-      - option 1
-      - option 2
-      required: false
+      - IT Support or Service Desk
+      - Business Analyst or Project Manager
+      - Finance or Operations
+      - Student or Trainee
+      - Other
+      required: true
+    - id: 3
+      name: erp_experience
+      label: Experience With ERP Systems
+      hint: Choose the option that matches your hands-on exposure
+      type: select_one
+      options:
+      - No prior exposure
+      - Have seen demos or training only
+      - Used an ERP system as an end user
+      - Configured or implemented ERP modules
+      required: true
     - id: 4
-      name: question_3
-      label: question_3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: itil_familiarity
+      label: Familiarity With ITIL Framework
+      hint: Select your current level of ITIL knowledge
+      type: select_one
+      options:
+      - Never heard of ITIL
+      - Aware of the name and general purpose
+      - Familiar with key concepts and lifecycle stages
+      - ITIL Foundation certified or equivalent experience
+      required: true
     - id: 5
-      name: question_4
-      label: question_4
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: erp_purpose_question
+      label: What Is the Primary Purpose of an ERP System?
+      hint: Choose the best answer
+      type: select_one
+      options:
+      - To integrate core business processes into a single system
+      - To design website layouts and graphics
+      - To provide antivirus protection for workstations
+      - To manage only payroll calculations
+      required: true
     - id: 6
-      name: question_5
-      label: question_5
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: erp_module_question
+      label: Which of the Following Is a Typical ERP Module?
+      hint: Select one
+      type: select_one
+      options:
+      - Financial Management
+      - Video Rendering Engine
+      - Social Media Scheduler
+      - 3D Modeling Toolkit
+      required: true
     - id: 7
-      name: note_1
-      label: note_1
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: itil_purpose_question
+      label: What Does ITIL Primarily Provide Guidance On?
+      hint: Select the most accurate description
+      type: select_one
+      options:
+      - IT service management best practices
+      - Hardware manufacturing standards
+      - Programming language syntax
+      - Network cable installation
+      required: true
     - id: 8
-      name: email_1
-      label: email_1
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: itil_lifecycle_question
+      label: Which ITIL Stage Focuses on Designing New or Changed Services?
+      hint: Choose one answer
+      type: select_one
+      options:
+      - Service Strategy
+      - Service Design
+      - Service Operation
+      - Continual Service Improvement
+      required: true
     - id: 9
-      name: phone_1
-      label: phone_1
-      hint: null
-      type: text
-      options: []
+      name: scenario_question
+      label: A Company Wants to Align IT Services With Business Needs — Which Approach Fits Best?
+      hint: Select the approach you would recommend
+      type: select_one
+      options:
+      - Implement ERP for process integration and use ITIL to manage service delivery
+      - Replace all software with spreadsheets
+      - Outsource everything without any framework
+      - Focus only on hardware upgrades
       required: false
     - id: 10
-      name: question_6
-      label: question_6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: learning_goals
+      label: What Do You Most Want to Learn Next About ERP or ITIL?
+      hint: Briefly describe your learning goal in one or two sentences
+      type: text
+      options: []
       required: false
     - id: 11
-      name: question_7
-      label: question_7
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 12
-      name: question_8
-      label: question_8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: question_9
-      label: question_9
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: question_10
-      label: question_10
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: note_2
-      label: note_2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: email_2
-      label: email_2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: phone_2
-      label: phone_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: erp_and_itil_background_2
-      label: erp_and_itil_background_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: question_11
-      label: question_11
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: question_12
-      label: question_12
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 21
-      name: question_13
-      label: question_13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: question_14
-      label: question_14
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: question_15
-      label: question_15
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: note_3
-      label: note_3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: email_3
-      label: email_3
-      hint: null
+      name: email
+      label: Email for Results
+      hint: Enter your email to receive your score and recommended resources
       type: email
       options: []
       required: false

@@ -1,124 +1,128 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: interview_readiness_quiz
+    title: Interview Readiness Quiz
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: Interview Readiness Quiz
+      hint: Answer each statement honestly about how you feel right now. There are no right or wrong answers - this quiz helps you spot areas to practice before your next interview.
       type: note
       options: []
       required: false
     - id: 2
-      name: confidence
-      label: Confidence
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: confidence_skills
+      label: I Feel Confident Describing My Skills and Experience
+      hint: Rate how confident you feel talking about your background in an interview.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 3
-      name: communication_skills
-      label: Communication Skills
-      hint: Describe your experiences in this area.
-      type: select_multiple
+      name: confidence_goals
+      label: I Can Clearly Explain My Career Goals
+      hint: Rate how clearly you can talk about where you want your career to go.
+      type: select_one
       options:
-      - Strongly Agreed
-      - Somewhat Agreed
-      - Somewhat Disagreed
-      - Strongly Disagreed
-      required: false
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 4
-      name: problem_solving
-      label: Problem Solving
-      hint: Describe a time when you overcame an obstacle.
+      name: prepared_answers
+      label: I Have Prepared Answers to Common Interview Questions
+      hint: Rate how ready you are with answers to common questions like "Tell me about yourself."
       type: select_one
       options:
-      - Very Often
-      - Somewhat Often
-      - Not Often
-      - Rarely
-      required: false
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 5
-      name: teamwork
-      label: Teamwork
-      hint: Describe a team project you led or contributed to.
-      type: select_multiple
-      options:
-      - Strongly Agreed
-      - Somewhat Agreed
-      - Somewhat Disagreed
-      - Strongly Disagreed
-      required: false
-    - id: 6
-      name: adaptability
-      label: Adaptability
-      hint: Describe a time when you had to adapt to a new environment.
+      name: problem_solving_story
+      label: I Can Describe a Problem I Solved at Work
+      hint: Rate how easily you can tell a story about solving a problem at work.
       type: select_one
       options:
-      - Very Often
-      - Somewhat Often
-      - Not Often
-      - Rarely
-      required: false
-    - id: 7
-      name: professionalism
-      label: Professionalism
-      hint: Describe a time when you demonstrated a strong work ethic.
-      type: select_multiple
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
+    - id: 6
+      name: teamwork_story
+      label: I Can Describe a Team Project I Contributed To
+      hint: Rate how easily you can describe your role in a team project.
+      type: select_one
       options:
-      - Strongly Agreed
-      - Somewhat Agreed
-      - Somewhat Disagreed
-      - Strongly Disagreed
-      required: false
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
+    - id: 7
+      name: adaptability_story
+      label: I Can Talk About a Time I Adapted to Change
+      hint: Rate how easily you can describe adapting to a new situation.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 8
-      name: interview_process
-      label: Interview Process
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: salary_preparation
+      label: I Feel Prepared to Discuss Salary Expectations
+      hint: Rate how comfortable you are talking about salary and benefits.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 9
-      name: final_questions
-      label: Final Questions
-      hint: null
+      name: greatest_strength
+      label: Greatest Interview Strength
+      hint: What do you consider your greatest strength in an interview?
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: final_comments
-      label: Final Comments
-      hint: null
+      name: improvement_area
+      label: Area to Work On
+      hint: What is one area you would like to improve before your next interview?
       type: text
       options: []
       required: false
     - id: 11
-      name: final_agree
-      label: Final Agree
-      hint: null
-      type: select_one
-      options:
-      - Strongly Agreed
-      - Somewhat Agreed
-      - Somewhat Disagreed
-      - Strongly Disagreed
-      required: false
-    - id: 12
-      name: final_dont_agree
-      label: Final Dont Agree
-      hint: null
-      type: select_one
-      options:
-      - Strongly Agreed
-      - Somewhat Agreed
-      - Somewhat Disagreed
-      - Strongly Disagreed
-      required: false
-    - id: 13
-      name: final_comments
-      label: Final Comments
-      hint: null
+      name: practice_goal
+      label: Practice Goal
+      hint: Optional. Write one small action you can take this week to get more interview-ready.
       type: text
       options: []
       required: false

@@ -5,116 +5,109 @@ inputSchema:
     pages:
     - id: 1
       name: first_name
-      label: first_name
-      hint: null
+      label: First Name
+      hint: Your first name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we'll send your order confirmation
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: photo_date
-      label: Date of the photo shoot
-      hint: null
+      label: Date of the Photo Shoot
+      hint: The date you attended the photo session
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: photo_time
-      label: Time of the photo shoot
-      hint: null
+      label: Time of the Photo Shoot
+      hint: Your scheduled photo session time
       type: time
       options: []
-      required: false
+      required: true
     - id: 5
       name: photo_description
-      label: Photo description
-      hint: null
+      label: Photo Description
+      hint: Describe the photos you'd like, such as the pose or who is in them
       type: text
       options: []
       required: false
     - id: 6
       name: photo_order_number
       label: Photo Order Number
-      hint: null
+      hint: Your order number, if you already have one from the event
       type: number
       options: []
       required: false
     - id: 7
       name: contact_first_name
       label: Contact First Name
-      hint: null
+      hint: The name of the adult placing this order
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: contact_last_name
       label: Contact Last Name
-      hint: null
+      hint: The last name of the adult placing this order
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Best email to reach you about this order
       type: email
       options: []
-      required: false
+      required: true
     - id: 10
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Phone number for order updates
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: photo_location
       label: Photo Location
-      hint: null
+      hint: Where the photos were taken, if different from our studio
       type: text
       options: []
       required: false
     - id: 12
       name: photo_order_notes
       label: Photo Order Notes
-      hint: null
+      hint: Add any notes about your order below.
       type: note
       options: []
       required: false
     - id: 13
       name: photo_order_type
       label: Photo Order Type
-      hint: null
+      hint: Select the package you ordered at the event
       type: select_one
       options:
       - Easter Egg Hunt
       - Easter Eggstravagant
       - Easter Eggstravagant Deluxe
-      required: false
+      required: true
     - id: 14
       name: photo_order_type_other
-      label: Other (please specify)
-      hint: null
+      label: Other Package (Please Specify)
+      hint: Describe your package if it wasn't listed above
       type: text
       options: []
       required: false
     - id: 15
-      name: photo_prints
-      label: Number of prints
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
       name: photo_size
-      label: Photo size
-      hint: null
+      label: Photo Size
+      hint: Select your preferred print size
       type: select_one
       options:
       - 8x10
@@ -122,114 +115,118 @@ inputSchema:
       - 16x20
       - 20x24
       - Other
-      required: false
-    - id: 17
+      required: true
+    - id: 16
       name: photo_orientation
-      label: Photo orientation
-      hint: null
-      type: select_multiple
+      label: Photo Orientation
+      hint: Select the orientation you prefer
+      type: select_one
       options:
       - Portrait
       - Landscape
       - Square
-      required: false
-    - id: 18
+      required: true
+    - id: 17
       name: photo_finish
-      label: Photo finish
-      hint: null
+      label: Photo Finish
+      hint: Color, black-and-white, or sepia
       type: select_one
       options:
       - Color
       - B/W
       - Sepia
       required: false
-    - id: 19
+    - id: 18
       name: photo_print_quality
-      label: Photo print quality
-      hint: null
+      label: Photo Print Quality
+      hint: Gloss, matte, or standard print finish
       type: select_one
       options:
       - Gloss
       - Matte
       - Standard
       required: false
-    - id: 20
+    - id: 19
       name: photo_print_quantity
-      label: Quantity of prints
-      hint: null
+      label: Quantity of Prints
+      hint: How many copies of each photo you'd like to order
       type: number
       options: []
-      required: false
-    - id: 21
+      required: true
+    - id: 20
       name: photo_delivery_date
-      label: Desired delivery date
-      hint: null
+      label: Desired Delivery Date
+      hint: When you'd like to receive your prints
       type: date
       options: []
       required: false
-    - id: 22
+    - id: 21
       name: photo_delivery_time
-      label: Desired delivery time
-      hint: null
+      label: Desired Delivery Time
+      hint: Preferred pickup or delivery time
       type: time
       options: []
       required: false
-    - id: 23
+    - id: 22
       name: photo_special_instructions
       label: Special Instructions
-      hint: null
+      hint: Anything we should know, such as cropping, framing, or retouching
+      type: text
+      options: []
+      required: false
+    - id: 23
+      name: photo_signature
+      label: Signature
+      hint: Type your full name to authorize this order
       type: text
       options: []
       required: false
     - id: 24
-      name: photo_signature
-      label: Photo signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: photo_payment_method
       label: Payment Method
-      hint: null
+      hint: How you'll pay for your order
       type: select_one
       options:
       - Credit Card
       - PayPal
       - Bank Transfer
-      required: false
-    - id: 26
+      required: true
+    - id: 25
       name: payment_terms_and_conditions
-      label: Payment Terms and Conditions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
+      label: I Agree to the Payment Terms and Conditions
+      hint: Confirm you agree to the payment terms, including deposits and cancellation policy
+      type: select_one
+      options:
+      - I Agree
+      - I Do Not Agree
+      required: true
+    - id: 26
       name: payment_signature
       label: Payment Signature
-      hint: null
+      hint: Type your full name to confirm your payment commitment
+      type: text
+      options: []
+      required: true
+    - id: 27
+      name: payment_note
+      label: Payment Note
+      hint: Any notes about payment, such as billing questions
       type: text
       options: []
       required: false
     - id: 28
-      name: payment_note
-      label: Payment Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
       name: photo_terms_and_conditions
-      label: Photo Terms and Conditions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
+      label: I Agree to the Photo Terms and Conditions
+      hint: Confirm you agree to the photo licensing and usage terms
+      type: select_one
+      options:
+      - I Agree
+      - I Do Not Agree
+      required: true
+    - id: 29
       name: photo_signature_final
-      label: Photo Signature
-      hint: null
+      label: Photo Order Signature
+      hint: Type your full name to confirm the photo order
       type: text
       options: []
-      required: false
+      required: true

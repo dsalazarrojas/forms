@@ -1,27 +1,28 @@
-To clarify the purpose and usage of this form, I'll review the provided YAML fields to ensure I understand what's being asked. The form's title suggests a relationship declaration between two companies, but it appears that this form is more focused on individual employee declarations within a company. I'll base my explanation on this understanding.
+# Intercompany Relationship Declaration Form - Help Guide
 
-The form "intercompany_relationship_declaration_form" seems to be used for declaring relationships between employees within the company, specifically about whether an employee works with or declares a relationship with another company.
-
-The form fields suggest that the user is to confirm their status with two companies, select their employee, job title, and reporting manager status, and add any additional declaration details if necessary.
-
-</thinking>
-
-# intercompany_relationship_declaration_form - Help Guide
 ## Purpose
-This form is used for employee declarations about relationships with other companies within the company.
+
+This form is used by employees to disclose personal, family, or financial relationships with companies that have a business connection to their employer. It helps the organization identify actual or perceived conflicts of interest arising from intercompany dealings, common ownership, or overlapping personnel, and decide what mitigation steps are needed. The completed declaration creates a confidential record that compliance or HR can review and act upon.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below.
+
+Enter your name, work contact, job title, and department, then identify the related company and describe the nature and details of the relationship honestly. Indicate whether you believe the relationship creates a conflict or whether you are disclosing purely for transparency, add any mitigation suggestions or context, and confirm that the information is complete before submitting.
 
 ## Field-by-Field Explanation
-* **Company A** (`company_a`, select_one, required: false): Select 'Yes' if you have a relationship with Company A, or 'No' if you don't.
-* **Company B** (`company_b`, select_one, required: false): Select 'Yes' if you have a relationship with Company B, or 'No' if you don't.
-* **Declaration Date** (`declaration_date`, date, required: false): Enter the date you declare this relationship.
-* **Declaration Time** (`declaration_time`, time, required: false): Enter the time you declare this relationship.
-* **Employee** (`employee`, select_one, required: false): Select 'Yes' if you are an employee of the company, or 'No' if you are not.
-* **Job Title** (`job_title`, select_multiple, required: false): Select any job titles you hold within the company.
-* **Reporting Manager** (`reporting_manager`, select_one, required: false): Select 'Yes' if you report to this manager, or 'No' if you don't.
-* **Declaration Details** (`declaration_details`, note, required: false): Add any additional details about your relationship declarations.
 
-## Tips
-When filling out this form, please select 'Yes' or 'No' for each field as accurately as possible. Add any relevant details in the 'Declaration Details' field if your declaration status is not clear or needs further explanation.
+* **Your Full Name** (text, required): Legal name of the employee making the disclosure.
+* **Your Work Email** (email, required): Work contact for confirmation and follow-up.
+* **Your Job Title** (text, required): Current role or position.
+* **Department or Business Unit** (text, required): Where you work within the organization.
+* **Related Company or Entity** (text, required): Legal name of the company connected to the relationship — not a Yes/No question, but a specific entity name.
+* **Nature of Relationship** (select_one, required): Category that best describes the connection you are disclosing.
+* **Relationship Details** (text, required): Concrete description including names, roles, ownership stakes, or relevant dates.
+* **Reporting Manager Name** (text, required): Your direct manager, who may be consulted about mitigation.
+* **Potential Conflict of Interest** (select_one, required): Your own assessment of whether a conflict or the appearance of one exists.
+* **Declaration Date** (date, required): When you are making this disclosure.
+* **Proposed Mitigation or Comments** (text, optional): Suggestions for managing the situation or any extra context.
+* **Declaration Accuracy Confirmation** (select_one, required): Confirmation that the declaration is complete and truthful.
+
+## Before Publishing
+
+This form is a disclosure and risk-identification tool — it does not itself resolve conflicts of interest, grant approvals, or provide legal advice. Have the form and its handling workflow reviewed by compliance, HR, and legal counsel to ensure it aligns with your code of conduct, conflict-of-interest policy, and applicable employment law. Restrict access to submitted declarations to authorized reviewers, store them as confidential personnel records with defined retention, and publish a clear explanation of how declarations are evaluated, what outcomes are possible, and how the employee will be informed. Do not present this disclosure as a substitute for a formal legal or regulatory filing — employees with significant financial interests should be directed to seek independent advice where appropriate.

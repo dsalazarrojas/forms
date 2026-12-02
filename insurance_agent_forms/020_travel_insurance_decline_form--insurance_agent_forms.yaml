@@ -15,58 +15,57 @@ inputSchema:
     title: Travel Insurance Decline Form
     pages:
     - id: 1
-      name: insurance_decline_reason
-      label: Decline Reason
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Full name of the customer declining the travel coverage.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date_of_travel
-      label: departure_date
-      hint: null
-      type: date
+      name: contact_info
+      label: Contact Information
+      hint: Phone number or email so the agency can follow up about coverage options.
+      type: text
       options: []
       required: true
     - id: 3
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
+      name: travel_date
+      label: Travel Departure Date
+      hint: Date the customer plans to start their trip.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: policy_number
-      label: policy_number
-      hint: null
+      label: Policy Number
+      hint: Policy number of the plan the customer was offered, if one was issued.
       type: text
       options: []
       required: true
     - id: 5
-      name: travel_date
-      label: travel_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 6
       name: policy_provider
-      label: policy_provider
-      hint: null
+      label: Policy Provider
+      hint: Name of the insurer providing the offered coverage, if known.
       type: text
       options: []
       required: false
+    - id: 6
+      name: decline_reason
+      label: Decline Reason
+      hint: Select the customer's main reason for declining the coverage.
+      type: select_one
+      options:
+      - Premium too high
+      - Coverage does not meet needs
+      - Found a cheaper plan
+      - Only needs emergency cover
+      - Unsure of the benefits
+      - Other
+      required: true
     - id: 7
-      name: reason
-      label: reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: additional_comments
-      label: additional_comments
-      hint: null
+      label: Additional Comments
+      hint: Any context that will help the next agent when they review this decline.
       type: text
       options: []
       required: false

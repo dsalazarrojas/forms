@@ -12,54 +12,160 @@
 inputSchema:
   type: object
   properties:
-    title: lease_agreement_delivery_form
+    title: Lease Agreement Delivery Record
     pages:
     - id: 1
-      name: landlord_info
-      label: Landlord Info
-      hint: null
+      name: landlord_name
+      label: Landlord or Property Manager Name
+      hint: Full legal name of the person or company delivering this lease summary.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: rent_info
-      label: Rent Info
-      hint: null
-      type: text
+      name: landlord_email
+      label: Landlord Contact Email
+      hint: Email address the tenant can use for questions about this lease.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: tenant_info
-      label: Tenant Info
-      hint: null
+      name: landlord_phone
+      label: Landlord Contact Phone
+      hint: Optional daytime phone number, including area code.
       type: text
       options: []
       required: false
     - id: 4
-      name: lease_terms
-      label: Lease Terms
-      hint: null
+      name: tenant_name
+      label: Tenant Full Name
+      hint: Legal name of the person renting the unit as shown on the lease.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: lease_dates
-      label: Lease Dates
-      hint: null
-      type: text
+      name: tenant_email
+      label: Tenant Email
+      hint: Address where the lease summary and attached documents will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: property_details
-      label: Property Details
-      hint: null
+      name: property_address
+      label: Rental Property Address
+      hint: Street address of the leased unit, including unit or apartment number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: lease_agreement
-      label: Lease Agreement
-      hint: null
+      name: lease_start_date
+      label: Lease Start Date
+      hint: First day the tenant has possession under the signed lease.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: lease_end_date
+      label: Lease End Date
+      hint: Last day of the current fixed term; note anything else under renewal terms.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: monthly_rent
+      label: Monthly Rent Amount
+      hint: Base rent in whole dollars, before any fees or utilities.
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: security_deposit
+      label: Security Deposit Amount
+      hint: Total deposit held in dollars; enter 0 if none was collected.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: rent_due_day
+      label: Rent Due Day
+      hint: Day of the month the rent payment is due.
+      type: select_one
+      options:
+      - 1st of the month
+      - 5th of the month
+      - 10th of the month
+      - 15th of the month
+      - Last day of the month
+      required: true
+    - id: 12
+      name: accepted_payment_methods
+      label: Accepted Payment Methods
+      hint: Select every way the tenant can pay rent.
+      type: select_multiple
+      options:
+      - Online portal
+      - Bank transfer (ACH)
+      - Personal check
+      - Money order
+      - In-person cash payment
+      required: false
+    - id: 13
+      name: utilities_included
+      label: Utilities Included in Rent
+      hint: Select each utility the landlord pays; choose None if the tenant covers all.
+      type: select_multiple
+      options:
+      - Water and sewer
+      - Electricity
+      - Natural gas
+      - Internet
+      - Trash collection
+      - None included
+      required: false
+    - id: 14
+      name: key_terms_summary
+      label: Key Lease Terms Summary
+      hint: Short summary of rules and restrictions such as pets, smoking, guests, or maintenance duties.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: renewal_terms
+      label: Renewal Terms
+      hint: What happens when the fixed term ends.
+      type: select_one
+      options:
+      - Fixed term ends, no automatic renewal
+      - Converts to month-to-month
+      - Auto-renews unless notice is given
+      - Other (explained in Key Lease Terms Summary)
+      required: false
+    - id: 16
+      name: documents_attached
+      label: Documents Delivered With This Summary
+      hint: Select every document the tenant is receiving along with this record.
+      type: select_multiple
+      options:
+      - Signed lease agreement copy
+      - Move-in inspection checklist
+      - House rules or community policies
+      - Lead-based paint disclosure
+      - Parking or storage addendum
+      required: false
+    - id: 17
+      name: delivery_method
+      label: Delivery Method
+      hint: How this lease summary reaches the tenant.
+      type: select_one
+      options:
+      - Email
+      - Certified mail
+      - In-person handoff
+      - Tenant portal upload
+      required: true
+    - id: 18
+      name: delivery_notes
+      label: Delivery Notes
+      hint: Optional notes such as date delivered, who received it, or follow-up needed.
       type: text
       options: []
       required: false

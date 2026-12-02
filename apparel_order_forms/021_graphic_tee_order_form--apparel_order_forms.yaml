@@ -1,188 +1,157 @@
 inputSchema:
   type: object
   properties:
-    title: graphic_tee_order_form
+    title: Graphic T-Shirt Order Form
     pages:
     - id: 1
-      name: customer_info
-      label: customer_info
-      hint: null
+      name: customer_information
+      label: Customer Information
+      hint: Start here with who is placing the order and where the shirts should be delivered.
+      type: note
+      options: []
+      required: false
+    - id: 2
+      name: customer_name
+      label: Full Name
+      hint: Enter the name of the person placing the order.
       type: text
       options: []
       required: true
-    - id: 2
-      name: product_info
-      label: product_info
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 3
-      name: shipping_info
-      label: shipping_info
-      hint: null
-      type: text
+      name: customer_email
+      label: Email Address
+      hint: We will send your order confirmation and tracking updates to this email.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: order_details
-      label: order_details
-      hint: null
+      name: customer_phone
+      label: Phone Number
+      hint: A phone number where we can reach you about your order.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: special_instructions
-      label: special_instructions
-      hint: null
+      required: true
+    - id: 5
+      name: shipping_address
+      label: Shipping Address
+      hint: Full street address for delivery, including city, state, and ZIP code.
       type: text
+      options: []
+      required: true
+    - id: 6
+      name: shirt_details
+      label: Shirt Details
+      hint: Choose the shirt style, color, size, and design you would like.
+      type: note
       options: []
       required: false
     - id: 7
-      name: order_confirmation
-      label: order_confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: shirt_style
+      label: Shirt Style
+      hint: Pick the garment style to print on.
+      type: select_one
+      options:
+      - Crew Neck T-Shirt
+      - Long Sleeve Tee
+      - V-Neck T-Shirt
+      - Tank Top
+      - Hoodie
+      required: true
     - id: 8
-      name: order_number
-      label: order_number
-      hint: null
-      type: text
-      options: []
+      name: shirt_color
+      label: Shirt Color
+      hint: Choose the shirt color for your print.
+      type: select_one
+      options:
+      - Black
+      - White
+      - Navy Blue
+      - Heather Gray
+      - Royal Blue
+      - Red
+      - Charcoal
       required: true
     - id: 9
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: shirt_size
+      label: Shirt Size
+      hint: Select a size; these shirts fit true to size.
+      type: select_one
+      options:
+      - XS
+      - S
+      - M
+      - L
+      - XL
+      - 2XL
+      - 3XL
+      required: true
     - id: 10
-      name: customer_phone
-      label: customer_phone
-      hint: null
-      type: text
+      name: quantity
+      label: Quantity
+      hint: How many shirts are you ordering?
+      type: number
       options: []
       required: true
     - id: 11
-      name: customer_address
-      label: customer_address
-      hint: null
-      type: text
-      options: []
+      name: print_placement
+      label: Print Placement
+      hint: Where on the shirt should the design be printed?
+      type: select_one
+      options:
+      - Front Only
+      - Back Only
+      - Front and Back
+      - Left Chest
+      - Left Sleeve
       required: true
     - id: 12
-      name: order_total
-      label: order_total
-      hint: null
-      type: text
+      name: design_description
+      label: Design Description
+      hint: Describe the graphic, any text, and color details so we can reproduce it accurately.
+      type: textarea
       options: []
-      required: false
+      required: true
     - id: 13
-      name: sales_tax
-      label: sales_tax
-      hint: null
-      type: text
+      name: shipping_payment
+      label: Shipping & Payment
+      hint: Tell us how you want the order shipped and how you plan to pay.
+      type: note
       options: []
       required: false
     - id: 14
-      name: subtotal
-      label: subtotal
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: discount
-      label: discount
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: shipping_rate
-      label: shipping_rate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: shipping_cost
-      label: shipping_cost
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: total
-      label: total
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: payment_status
-      label: payment_status
-      hint: null
+      name: shipping_method
+      label: Shipping Method
+      hint: Choose a delivery speed for your order.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Standard (5-7 business days)
+      - Expedited (2-3 business days)
+      - Overnight (1 business day)
+      - Local Pickup
       required: true
-    - id: 20
-      name: payment_date
-      label: payment_date
-      hint: null
+    - id: 15
+      name: desired_delivery_date
+      label: Desired Delivery Date
+      hint: If you need the shirts by a specific date, enter it here.
       type: date
       options: []
       required: false
-    - id: 21
+    - id: 16
       name: payment_method
-      label: payment_method
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: order_notes
-      label: order_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: customer_notes
-      label: customer_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: order_status
-      label: order_status
-      hint: null
+      label: Payment Method
+      hint: Select how you will pay for your order.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Credit Card
+      - Debit Card
+      - PayPal
+      - Cash on Delivery
+      - Bank Transfer
       required: true
-    - id: 25
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: text
+    - id: 17
+      name: special_instructions
+      label: Special Instructions
+      hint: Anything else we should know, such as design tweaks, bulk-order pricing, or questions.
+      type: textarea
       options: []
       required: false

@@ -1,195 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: telecommunications_service_registration
+    title: New Telecommunications Service Registration Form
     pages:
     - id: 1
-      name: registration_form_1
-      label: Registration
-      hint: null
+      name: form_header
+      label: Telecommunications Service Registration
+      hint: Use this form to register new phone, internet, or TV service and schedule your installation.
+      type: note
+      options: []
+      required: false
+    - id: 2
+      name: customer_name
+      label: Customer Name
+      hint: Full name of the person requesting the service.
       type: text
       options: []
       required: true
-    - id: 2
-      name: registration_form_2
-      label: Plan
-      hint: Please select a plan for your new telecomm service
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
     - id: 3
-      name: registration_form_3
-      label: Installation
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 4
-      name: email
-      label: Email
-      hint: null
+      name: customer_email
+      label: Customer Email
+      hint: Email address for order confirmation and installation updates.
       type: email
       options: []
       required: true
+    - id: 4
+      name: customer_phone
+      label: Phone Number
+      hint: Best number to reach you about scheduling your installation.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      name: customer_address
+      label: Service Address
+      hint: Street address where the service will be installed.
       type: text
       options: []
       required: true
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: customer_city
+      label: City
+      hint: City where the service address is located.
+      type: text
       options: []
       required: true
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: customer_state
+      label: State or Province
+      hint: State or province of the service address.
+      type: text
       options: []
       required: true
     - id: 8
-      name: customer_details
-      label: Customer Details
-      hint: null
+      name: customer_zip
+      label: Postal Code
+      hint: ZIP or postal code of the service address.
       type: text
       options: []
       required: true
     - id: 9
-      name: additional_info
-      label: Additional Info
-      hint: Please add any additional information about your service request
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: customer_notes
-      label: Customer Notes
-      hint: Any notes about the customer
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: telecom_notes
-      label: Telecom Notes
-      hint: Any additional notes about the telecomm service
-      type: note
-      options: []
-      required: false
-    - id: 12
       name: service_type
       label: Service Type
-      hint: null
+      hint: Select the type of telecommunications service you are registering.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Internet
+      - Home Phone
+      - TV and Streaming
+      - Bundled Package
       required: true
-    - id: 13
+    - id: 10
+      name: telecom_plan
+      label: Plan
+      hint: Select the plan you would like for this service.
+      type: select_one
+      options:
+      - Basic
+      - Standard
+      - Premium
+      required: true
+    - id: 11
       name: installation_type
       label: Installation Type
-      hint: null
+      hint: Select the type of installation, such as new service, upgrade, or relocation.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - New Installation
+      - Service Upgrade
+      - Relocation
       required: true
-    - id: 14
+    - id: 12
       name: installation_date
-      label: Installation Date
-      hint: null
+      label: Preferred Installation Date
+      hint: Your preferred date for the installation visit.
       type: date
       options: []
       required: true
-    - id: 15
+    - id: 13
       name: installation_time
-      label: Installation Time
-      hint: null
+      label: Preferred Installation Time
+      hint: Your preferred time of day for the installation visit.
       type: time
       options: []
       required: true
-    - id: 16
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 17
-      name: customer_phone
-      label: Customer Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: customer_address
-      label: Customer Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: customer_city
-      label: Customer City
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: customer_state
-      label: Customer State
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: customer_zip
-      label: Customer Zip
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: customer_notes
-      label: Customer Notes
-      hint: Any notes about the customer
-      type: note
-      options: []
-      required: true
-    - id: 23
-      name: telecom_notes
-      label: Telecom Notes
-      hint: Any additional notes about the telecomm service
-      type: note
-      options: []
-      required: true
-    - id: 24
-      name: telecom_plan
-      label: Telecom Plan
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 25
-      name: telecom_installation_status
-      label: Telecom Installation Status
-      hint: null
+    - id: 14
+      name: installation_status
+      label: Installation Status
+      hint: Current status of the installation, if you already have a scheduled visit.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - Scheduled
+      - Completed
+      - Pending
+      required: false
+    - id: 15
+      name: additional_info
+      label: Additional Information
+      hint: Anything else the provider should know about your service request.
+      type: note
+      options: []
+      required: false
+    - id: 16
+      name: customer_notes
+      label: Customer Notes
+      hint: Optional notes about your service needs.
+      type: note
+      options: []
+      required: false

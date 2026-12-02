@@ -12,64 +12,96 @@
 inputSchema:
   type: object
   properties:
-    title: social_outing_form
+    title: Resident Social Outing Permission Form
     pages:
     - id: 1
-      name: outing_request
-      label: Outing Request
-      hint: null
+      name: patient_name
+      label: Resident Full Name
+      hint: The resident who will be going on the outing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: outing_request
+      label: Outing Description
+      hint: What the outing involves, for example lunch at a restaurant with family.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
       name: outing_type
       label: Outing Type
-      hint: null
+      hint: The main purpose of the outing.
       type: select_one
       options:
-      - Social Outing
-      - Family Outing
-      - Medical Outing
-      required: false
-    - id: 5
-      name: patient_name
-      label: Patient Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: patient_contact
-      label: Patient Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: healthcare_provider
-      label: Healthcare Provider
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
+      - Social outing
+      - Family visit
+      - Medical appointment
+      required: true
+    - id: 4
       name: location
-      label: Location
-      hint: null
+      label: Destination
+      hint: The address or venue the resident will travel to.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: date
+      label: Outing Date
+      hint: The day of the outing.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: time
+      label: Departure Time
+      hint: When the resident leaves the facility.
+      type: time
+      options: []
+      required: true
+    - id: 7
+      name: return_time
+      label: Expected Return Time
+      hint: When the resident is due back at the facility.
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: patient_contact
+      label: Accompanying Adult
+      hint: The adult who will stay with the resident for the whole outing.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: healthcare_provider
+      label: Emergency Contact During Outing
+      hint: A reachable phone contact in case plans change or an emergency occurs.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: medication_note
+      label: Medication and Care Reminder
+      hint: Nursing staff prepare medications due during the outing and note any
+        dietary or mobility needs before departure.
+      type: note
+      options: []
       required: false
+    - id: 11
+      name: guardian_consent
+      label: Permission Decision
+      hint: Completed by the resident, or their legal representative if the resident
+        cannot consent.
+      type: select_one
+      options:
+      - I give permission for this outing
+      - I do not give permission
+      required: true
+    - id: 12
+      name: client_signature
+      label: Signature of Resident or Representative
+      hint: Type your full legal name to sign this permission request.
+      type: text
+      options: []
+      required: true

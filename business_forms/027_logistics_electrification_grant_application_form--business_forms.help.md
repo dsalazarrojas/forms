@@ -1,27 +1,34 @@
-# logistics_electrification_grant_application_form - Help Guide
+# Logistics Electrification Grant Application Form - Help Guide
+
 ## Purpose
-The purpose of this form is to gather information from applicants for a grant related to logistics electrification. This grant aims to support initiatives that promote the use of electricity to improve logistics efficiency.
+
+This form collects applications for a grant that funds logistics electrification projects, such as electric fleet vehicles, charging infrastructure, and warehouse equipment upgrades. Applicants from companies or organizations use it to describe their project and budget, and grant administrators use it to evaluate eligibility and funding priority.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out your personal information, including your User Name, Email, Phone number, and Company name.
-2. Provide your current Address.
-3. Describe your proposed project or initiative in the Description field.
-4. Indicate whether your project involves Electrification Initiatives or not.
-5. Enter your expected Budget for the project.
+1. Provide the applicant's name, work email, phone, company name, and address.
+2. Describe the proposed project, including its scope, goals, and how electrification improves logistics efficiency.
+3. Select all focus areas that apply and enter the requested grant amount.
 
 ## Field-by-Field Explanation
-* **User Name** (Required, Text): Enter your name as it appears on your government-issued ID or business card.
-* **Email** (Required, Email): Enter your professional email address that we can use to contact you.
-* **Phone** (Required, Text): Enter your business phone number where you can be reached.
-* **Company** (Required, Text): Enter the name of your company as it appears on your business card or letterhead.
-* **Address** (Required, Text): Enter your business address where we can reach you or send any correspondence.
-* **Description** (Required, Text): Briefly describe your proposed project or initiative and how it relates to logistics electrification.
-* **Electrification Initiatives** (Required, Select Multiple): Check all the Electrification Initiatives that your project involves, such as 'Yes, for automated processes' or 'No, for energy efficiency'. 
-* **Budget** (Required, Number): Enter your expected budget for the project.
+
+* **Applicant Full Name** (required): Person authorized to submit on behalf of the organization.
+* **Work Email Address** (required): Business email for all grant correspondence.
+* **Work Phone Number** (optional): Daytime number for follow-up questions.
+* **Company or Organization Name** (required): Legal entity name as it would appear on an award agreement.
+* **Company Address** (required): Primary operating or headquarters address.
+* **Project Description** (required): Narrative of the project — what will be electrified, expected efficiency or emissions benefit, and timeline.
+* **Electrification Focus Areas** (required): Fleet Vehicle Electrification, Warehouse and Material Handling Equipment, Charging Infrastructure, Route and Energy Optimization, or Other.
+* **Requested Grant Amount (USD)** (required): Dollar amount requested for the project.
 
 ## Tips
-* Make sure to double-check your information before submitting the form to avoid any errors.
-* If you have any questions or need clarification on any field, please contact us at your preferred contact method.
-* Ensure that your project meets the grant's eligibility criteria before applying.
+
+* Quantify the impact where possible (e.g., number of vehicles, kWh saved, routes electrified).
+* Align your project description with the specific focus areas you select — reviewers look for consistency.
+
+## Before publishing
+
+* Clearly state the grant's eligibility criteria, award ceiling, review timeline, and reporting obligations alongside this form. This form alone does not guarantee funding, and submission does not create an entitlement.
+* Do not imply regulatory compliance or certification (e.g., emissions standards) will be satisfied by receiving the grant. Compliance depends on the applicant's implementation and applicable law.
+* Restrict access to application materials to authorized reviewers and protect business-confidential information under your privacy and records-retention policy.
+* Verify tax, procurement, and state-aid implications with legal and finance before publishing, and include a statement that award decisions are subject to available funding.

@@ -1,28 +1,32 @@
-# fleet_maintenance_requisition_form - Help Guide
+# Fleet Maintenance Requisition - Help Guide
+
 ## Purpose
-This form is used to schedule and track routine maintenance tasks for company vehicles. It helps to ensure that all necessary repairs and replacements are performed on time, reducing the risk of vehicle breakdowns and related costs.
+
+Use this form to request scheduled or unscheduled maintenance for any company vehicle. Fleet managers, drivers, and supervisors use it to log what work is needed, when it should happen, and who should perform it. Each submission creates a trackable work request that feeds scheduling and cost records.
 
 ## How To Complete This Form
-1. Click on "New Form" to start filling out the form.
-2. Enter the vehicle number in the "vehicle_number" field.
-3. Select the maintenance type from the "maintenance_type" dropdown list (e.g., oil change, tire replacement, etc.).
-4. Provide a brief description of the maintenance task in the "description" field.
-5. Enter the schedule date for the maintenance task in the "schedule_date" field.
-6. Enter the schedule time for the maintenance task in the "schedule_time" field.
-7. Choose the service provider (mechanic, dealer, or external) for the maintenance task in the "service_provider" field.
-8. Add any additional notes or comments regarding the maintenance task in the "notes" field.
-9. Click "Submit" to save the form.
+
+1. Enter the vehicle number or fleet ID and select the maintenance type.
+2. Describe the issue or service needed in the work description field.
+3. Choose the preferred service date and, if relevant, a time window.
+4. Select the service provider (in-house mechanic, dealer, or external vendor) or leave blank for the fleet manager to assign.
+5. Add urgency, mileage, or reference numbers in the additional notes field before submitting.
 
 ## Field-by-Field Explanation
-* **vehicle_number** (Number, required): Enter the vehicle's registration number or Fleet ID.
-* **maintenance_type** (Select, required): Select the type of maintenance required (e.g., oil change, tire replacement, etc.).
-* **description** (Text, optional): Provide a brief description of the maintenance task.
-* **schedule_date** (Date, optional): Enter the date when the maintenance task is scheduled.
-* **schedule_time** (Time, optional): Enter the time when the maintenance task is scheduled.
-* **service_provider** (Select, optional): Choose the service provider (mechanic, dealer, or external) for the maintenance task.
-* **notes** (Note, optional): Add any additional comments or notes regarding the maintenance task.
+
+* **Vehicle Number / Fleet ID** (`vehicle_number`, text, required): License plate or internal fleet identifier (e.g. FL-0421).
+* **Maintenance Type** (`maintenance_type`, select_one, required): Category of work — oil change, tire replacement, brakes replacement, engine replacement, or other.
+* **Work Description** (`description`, note, required): Detailed description of symptoms, service history, or scope of work requested.
+* **Preferred Service Date** (`schedule_date`, date, required): Date you are requesting the work to be performed.
+* **Preferred Service Time** (`schedule_time`, time, optional): Preferred time window for drop-off or on-site service.
+* **Service Provider** (`service_provider`, select_one, optional): Who should do the work — mechanic, dealer, or external vendor.
+* **Additional Notes** (`notes`, note, optional): Urgency, current mileage, warranty notes, or attachments referenced.
+
+## Before Publishing
+
+Confirm that the maintenance-type options match the services your shop or vendors actually offer, and add or remove options accordingly. If vehicles carry safety-critical loads or operate under regulatory inspection regimes, add a checkbox for safety clearance and a field for current odometer reading. This form is an internal work request — it does not replace a formal safety inspection or manufacturer warranty claim.
 
 ## Tips
-* Use this form to schedule and track routine maintenance tasks for company vehicles.
-* Ensure that you enter accurate and detailed information in each field to facilitate efficient processing.
-* If you're unsure about any field, refer to the vehicle's maintenance records for guidance.
+
+* Include current mileage and any dashboard warning lights in the description to speed up triage.
+* Submit one requisition per vehicle per issue so each job can be tracked and closed independently.

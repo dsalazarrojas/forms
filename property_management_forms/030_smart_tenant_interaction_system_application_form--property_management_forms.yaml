@@ -4,188 +4,74 @@ inputSchema:
     title: Smart Tenant Interaction System Application Form
     pages:
     - id: 1
-      name: application_form
-      label: Application Form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the tenant's full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: tenant_details
-      label: Tenant Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: contact_preferences
-      label: Contact Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: communication_preferences
-      label: Communication Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: consent
-      label: Consent
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 6
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
       name: email
       label: Email
-      hint: null
-      type: text
+      hint: Enter the email address where the tenant wants to receive system notifications.
+      type: email
       options: []
-      required: false
-    - id: 8
-      name: email_verification
-      label: Email Verification
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 9
+      required: true
+    - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: Enter a phone number where the tenant can be reached for urgent notices.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
+      required: true
+    - id: 4
       name: address
       label: Address
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 13
-      name: zip
-      label: Zip
-      hint: null
+      hint: Enter the street address and apartment or unit number of the rental.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: zip_code
+      label: ZIP Code
+      hint: Enter the ZIP or postal code for the address.
       type: text
       options: []
       required: false
-    - id: 14
-      name: phone_verification
-      label: Phone Verification
-      hint: null
+    - id: 6
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: Select how the tenant prefers to receive updates.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Email
+      - Phone
+      - Text Message
+      required: true
+    - id: 7
+      name: communication_preferences
+      label: Communication Preferences
+      hint: Select the types of notifications the tenant wants to receive. Choose all that apply.
+      type: select_multiple
+      options:
+      - Maintenance Alerts
+      - Payment Reminders
+      - Community Announcements
+      - Account Updates
       required: false
-    - id: 15
-      name: email_verification
-      label: Email Verification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: date_verification
-      label: Date Verification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: time_verification
-      label: Time Verification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: address_verification
-      label: Address Verification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: zip_verification
-      label: Zip Verification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: phone_verification
-      label: Phone Verification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: tenant_verification
-      label: Tenant Verification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: notes_verification
-      label: Notes Verification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: consent_verification
-      label: Consent Verification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: communication_verification
-      label: Communication Verification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: contact_preferences_verification
-      label: Contact Preferences Verification
-      hint: null
-      type: text
+    - id: 8
+      name: consent
+      label: Consent to Electronic Communication
+      hint: Required. Select whether the tenant agrees to receive electronic communications through the tenant interaction system.
+      type: select_one
+      options:
+      - I consent
+      - I do not consent
+      required: true
+    - id: 9
+      name: notes
+      label: Notes
+      hint: Add anything else property management should know about the tenant's preferences.
+      type: note
       options: []
       required: false

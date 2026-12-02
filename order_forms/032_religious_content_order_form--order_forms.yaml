@@ -4,67 +4,69 @@ inputSchema:
     title: Religious Content Order Form
     pages:
     - id: 1
-      name: page_one
+      name: order_information
       label: Order Information
-      hint: Enter order information here
+      hint: Tell us what religious content you would like to order, such as devotional books, study guides, prayer materials, or certified copies.
       type: text
       options: []
       required: false
     - id: 2
-      name: page_two
-      label: Shipping Address
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter your full name so we can keep your order together.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: page_three
-      label: Payment Details
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the street address, city, and postal code where the order should be delivered.
       type: text
       options: []
       required: false
     - id: 4
       name: email
       label: Email
-      hint: null
+      hint: We will email your order confirmation and tracking details to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
       label: Phone
-      hint: null
+      hint: Enter a phone number in case our team needs to reach you about your order.
       type: text
       options: []
       required: false
     - id: 6
       name: order_type
-      label: Order Type
-      hint: null
+      label: Which Type Of Content Do You Want?
+      hint: Choose the type of religious content you are ordering (books, music, video, or custom).
       type: select_one
       options:
-      - option one
-      - option two
+      - Books
+      - Music (Audio)
+      - Video
+      - Custom Content
       required: true
     - id: 7
       name: delivery_date
-      label: Delivery Date
-      hint: null
+      label: Requested Delivery Date
+      hint: Pick the date when you would like the content to arrive. Leave blank if flexible.
       type: date
       options: []
       required: false
     - id: 8
       name: delivery_time
-      label: Delivery Time
-      hint: null
+      label: Preferred Delivery Time
+      hint: Choose a delivery window if you need the content at a specific time; leave blank if any time works.
       type: time
       options: []
       required: false
     - id: 9
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Add any special instructions, preferences, gifts, or notes for our team here.
+      type: text
       options: []
       required: false

@@ -5,257 +5,274 @@ inputSchema:
     pages:
     - id: 1
       name: participant_info
-      label: Participant Info
-      hint: null
+      label: Your Background
+      hint: Briefly tell us about yourself (for example, your age range, profession, or current activity level).
       type: text
       options: []
       required: false
     - id: 2
       name: challenge_info
-      label: Challenge Info
-      hint: null
+      label: Why Are You Interested?
+      hint: Share what draws you to the Evolve Challenge and what you would like to get out of it.
       type: text
       options: []
       required: false
     - id: 3
       name: availability
-      label: Availability
-      hint: null
+      label: When Are You Usually Available?
+      hint: Select every time of day that generally works for you.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Weekday mornings
+      - Weekday afternoons
+      - Weekday evenings
+      - Weekends
       required: false
     - id: 4
       name: preferences
-      label: Preferences
-      hint: null
+      label: Your Preferences
+      hint: Note any preferences for format, group size, or how the challenge is run.
       type: text
       options: []
       required: false
     - id: 5
       name: challenge_activities
-      label: Challenge Activities
-      hint: null
+      label: Which Activities Interest You?
+      hint: Choose all activities you would like to see included in the challenge.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Group meetups
+      - Workshops
+      - Coaching sessions
+      - Progress tracking
+      - Community events
+      - Prize challenges
       required: false
     - id: 6
       name: communications
-      label: Communications
-      hint: null
+      label: How Should We Reach You?
+      hint: Select every channel you are comfortable being contacted through.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Text message
+      - Phone call
+      - Newsletter
+      - In-app notifications
       required: false
     - id: 7
       name: participant_availability
-      label: Participant Availability
-      hint: null
-      type: select_multiple
+      label: Can You Join the Next Challenge?
+      hint: Let us know if you would be available to participate when the next challenge starts.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Not sure yet
       required: false
     - id: 8
       name: participant_interest
-      label: Participant Interest
-      hint: null
-      type: select_multiple
+      label: How Interested Are You?
+      hint: Pick the option that best matches your current level of interest.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very interested
+      - Somewhat interested
+      - Neutral
+      - Not interested
       required: false
     - id: 9
       name: participant_preferences
-      label: Participant Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      label: Anything Else We Should Know?
+      hint: Add any other preferences or notes about how you would like to take part.
+      type: text
+      options: []
       required: false
     - id: 10
       name: additional_questions
       label: Additional Questions
-      hint: null
+      hint: Use this space for questions you would like the organizers to answer.
       type: note
       options: []
       required: false
     - id: 11
       name: comments
       label: Comments
-      hint: null
+      hint: Share any other comments or feedback about the challenge or this survey.
       type: note
       options: []
       required: false
     - id: 12
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter a valid email so we can send you challenge details and updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 13
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Include a number if you would like to be reached by phone or text.
       type: text
       options: []
       required: false
     - id: 14
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: participant_name
+      label: Full Name
+      hint: Enter your full name so we know who is registering interest.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: participant_location
+      label: City or Region
+      hint: Tell us where you are located so we can share local challenge events.
+      type: text
       options: []
       required: false
     - id: 16
-      name: participant_id
-      label: Participant ID
-      hint: null
-      type: text
-      options: []
+      name: participant_level
+      label: Your Activity Level
+      hint: Pick the level that best describes you so we can group participants appropriately.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
       required: false
     - id: 17
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
-      options: []
+      name: participant_category
+      label: What Interests You?
+      hint: Choose all categories you would like the challenge to focus on.
+      type: select_multiple
+      options:
+      - Fitness
+      - Nutrition
+      - Mindfulness
+      - Community
+      - Personal development
+      - Other
       required: false
     - id: 18
       name: survey_completed_by
       label: Survey Completed By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      hint: Your name, if someone else is submitting this on your behalf.
+      type: text
+      options: []
       required: false
     - id: 19
       name: survey_completed_on
-      label: Survey Completed On
-      hint: null
+      label: Date Completed
+      hint: The date this survey is submitted.
       type: date
       options: []
       required: false
     - id: 20
       name: survey_status
       label: Survey Status
-      hint: null
+      hint: Internal. Set to Submitted once you are ready to share your answers.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Draft
+      - Submitted
       required: false
     - id: 21
       name: participant_status
       label: Participant Status
-      hint: null
+      hint: Internal. Whether you are a new, returning, or waitlisted participant.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - New
+      - Returning
+      - Waitlisted
       required: false
     - id: 22
-      name: participant_location
-      label: Participant Location
-      hint: null
-      type: text
-      options: []
+      name: participant_survey_status
+      label: Registration Status
+      hint: Internal. Your current registration status for the challenge.
+      type: select_one
+      options:
+      - Registered
+      - Not registered
+      - Waitlisted
       required: false
     - id: 23
       name: challenge_type
-      label: Challenge Type
-      hint: null
+      label: How Would You Like to Participate?
+      hint: Select the format that works best for you.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - In person
+      - Online
+      - Hybrid
       required: false
     - id: 24
-      name: participant_level
-      label: Participant Level
-      hint: null
+      name: participant_interest_level
+      label: Interest Level
+      hint: Optional. Rate how engaged you expect to be with the challenge.
       type: select_one
       options:
       - High
+      - Medium
       - Low
       required: false
     - id: 25
-      name: participant_category
-      label: Participant Category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: participant_id
+      label: Participant ID
+      hint: Internal. Assigned by the organizer after you register.
+      type: text
+      options: []
       required: false
     - id: 26
-      name: participant_interest_level
-      label: Participant Interest Level
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: false
-    - id: 27
-      name: participant_availability
-      label: Participant Availability
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 28
-      name: participant_preferences
-      label: Participant Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 29
       name: survey_version
       label: Survey Version
-      hint: null
+      hint: Internal. The version of this survey you completed.
+      type: text
+      options: []
+      required: false
+    - id: 27
+      name: weekly_commitment
+      label: How Much Time Can You Commit?
+      hint: Estimate the time you can dedicate to the challenge each week.
+      type: select_one
+      options:
+      - Under 1 hour
+      - 1 to 2 hours
+      - 3 to 5 hours
+      - 6 or more hours
+      required: false
+    - id: 28
+      name: additional_preferences
+      label: Additional Preferences
+      hint: Any final notes on accommodations, accessibility, or scheduling.
+      type: text
+      options: []
+      required: false
+    - id: 29
+      name: survey_id
+      label: Survey ID
+      hint: Internal. Unique identifier for this survey.
       type: text
       options: []
       required: false
     - id: 30
       name: participant_comments
       label: Participant Comments
-      hint: null
+      hint: Optional. Add any final comments about the challenge.
       type: text
       options: []
       required: false
     - id: 31
-      name: survey_id
-      label: Survey ID
-      hint: null
-      type: text
+      name: date
+      label: Preferred Start Date
+      hint: Optional. When you would ideally like the challenge to begin.
+      type: date
       options: []
       required: false
     - id: 32
-      name: participant_survey_status
-      label: Participant Survey Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: time
+      label: Preferred Contact Time
+      hint: Optional. The best time of day to reach you.
+      type: time
+      options: []
       required: false

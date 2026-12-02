@@ -1,75 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: yoga_consent_form
+    title: Yoga Class Consent And Health Declaration Form
     pages:
     - id: 1
       name: general_information
-      label: General Information
-      hint: null
+      label: Student Name
+      hint: Enter your full name as it should appear on the studio's records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: student_details
-      label: Student Details
-      hint: null
-      type: text
+      name: student_email
+      label: Student Email
+      hint: Enter the email address the studio should use for class confirmations and schedule changes.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: injury_declaration
-      label: Injury Declaration
-      hint: null
+      label: Current Or Recent Injuries
+      hint: Select all that apply, such as back, neck, or spine issues, joint or limb injuries, or recent surgery. Choose no current injuries if none apply.
       type: select_multiple
       options:
-      - No injuries
-      - Minor injuries
-      - Major injuries
-      - Injury description
+      - No current injuries
+      - Back, neck, or spine issues
+      - Joint or limb injury
+      - Recent surgery
+      - Other
       required: true
     - id: 4
       name: medical_conditions
       label: Medical Conditions
-      hint: null
+      hint: Select all that apply, such as heart conditions, asthma, pregnancy, or diabetes. Choose none if that is accurate.
       type: select_multiple
       options:
-      - No medical conditions
-      - Allergies
-      - Medical condition description
+      - None
+      - Heart condition or high blood pressure
+      - Asthma or respiratory conditions
+      - Pregnancy
+      - Diabetes
+      - Other
       required: true
     - id: 5
       name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      label: Emergency Contact Name
+      hint: Enter the full name of the person the studio should call in an emergency.
       type: text
       options: []
       required: true
     - id: 6
       name: emergency_contact_relationship
       label: Emergency Contact Relationship
-      hint: null
+      hint: Note how this person is related to you, such as parent, partner, or friend.
       type: text
       options: []
       required: false
     - id: 7
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
-      type: number
+      hint: Enter a phone number the studio can reach this person on during class hours.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: emergency_contact_address
       label: Emergency Contact Address
-      hint: null
-      type: number
+      hint: Add this person's address only if you want it on file. The phone number is what matters most in an emergency.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 9
       name: student_signature
       label: Student Signature
-      hint: null
-      type: note
+      hint: Type your full name to confirm the information above is accurate and that you accept the studio's participation terms.
+      type: text
       options: []
       required: true

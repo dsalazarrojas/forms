@@ -4,103 +4,79 @@ inputSchema:
     title: Standard Communication Induction Form
     pages:
     - id: 1
-      name: onboarding_details
-      label: Onboarding Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: communication_preferences
-      label: Communication Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: policy_acknowledgments
-      label: Policy Acknowledgments
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: manager_details
-      label: Manager Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: manager_contact
-      label: Manager Contact
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: policy_ack
-      label: Policy Ack
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
       name: staff_id
       label: Staff ID
-      hint: null
+      hint: Your employee or staff identification number.
       type: number
       options: []
       required: true
+    - id: 2
+      name: email
+      label: Work Email
+      hint: Your work email address for policy updates and notices.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Mobile Phone Number
+      hint: A number where your team can reach you during working hours.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: start_date
+      label: First Day of Induction
+      hint: The date your induction or onboarding begins.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: communication_preferences
+      label: Communication Preferences
+      hint: Select the channels you prefer for work communications. You can pick more than one.
+      type: select_multiple
+      options:
+      - Email
+      - Phone call
+      - Text message
+      - Messaging app (e.g., Slack or Teams)
+      - In person
+      required: true
+    - id: 6
+      name: policy_acknowledgments
+      label: Communication Policy Acknowledgment
+      hint: Confirm you have read and understood the company communication policy.
+      type: select_one
+      options:
+      - 'Yes, I have read and understand the policy'
+      - 'No, I need a copy to review first'
+      required: true
+    - id: 7
+      name: manager_name
+      label: Line Manager Name
+      hint: The name of the person who supervises your day-to-day work.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: manager_contact
+      label: Manager Contact
+      hint: Your line manager's phone number or email, for escalation.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: emergency_name
+      label: Emergency Contact Name
+      hint: Name of the person to contact in an emergency.
+      type: text
+      options: []
+      required: false
     - id: 10
       name: emergency_number
-      label: Emergency Number
-      hint: null
+      label: Emergency Contact Number
+      hint: Phone number for your emergency contact.
       type: text
-      options: []
-      required: false
-    - id: 11
-      name: manager_name
-      label: Manager Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: emergency_name
-      label: Emergency Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: email
-      label: Email
-      hint: null
-      type: email
       options: []
       required: false

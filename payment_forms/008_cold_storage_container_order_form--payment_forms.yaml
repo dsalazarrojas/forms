@@ -170,8 +170,8 @@ inputSchema:
       hint: For monitoring during transit
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 20
       name: custom_labeling
@@ -179,8 +179,8 @@ inputSchema:
       hint: Special labels or branding
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 21
       name: delivery_date
@@ -273,6 +273,6 @@ inputSchema:
       hint: I agree to the terms and conditions
       type: select_one
       options:
-      - Yes I Accept
-      - 'False'
+      - Yes, I Accept
+      - No, I Do Not Accept
       required: true

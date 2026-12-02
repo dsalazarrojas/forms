@@ -1,33 +1,26 @@
-# hr_personnel_offboarding_form - Help Guide
-## Purpose
+# HR Personnel Offboarding Form - Help Guide
 
-The "hr_personnel_offboarding_form" is a form used to collect information from departing employees to ensure a smooth transition of their duties and responsibilities. It gathers essential details about the employee's last days of work, equipment returns, and any feedback they may have for the company.
+## Purpose
+This form standardizes the exit process when an employee leaves — whether through resignation, retirement, or transfer. It is completed by the departing employee, their manager, or HR to capture final working dates, equipment returns, and handover notes. The goal is a clean transition of duties and a clear record that assets and access have been addressed.
 
 ## How To Complete This Form
-
-1. **Enter the Form Title**: Enter the title of the form, which should be clear and concise.
-2. **Enter Employee Name**: Type the name of the employee leaving the company.
-3. **Enter Job Title**: Enter the employee's job title or position held.
-4. **Reason for Departure (Optional)**: If applicable, provide a brief explanation for the reason behind the employee's departure.
-5. **Last Day of Work**: Select the date of the employee's last working day.
-6. **Equipment Returns**: Select all equipment that the employee needs to return, such as their Laptop, Phone, Headset, or Other (if applicable).
-7. **Feedback (Optional)**: Provide any feedback or comments about their experience with the company.
-8. **Comments (Optional)**: Leave any additional comments or notes for the HR department.
+Enter the employee's identifying information and job details, then select the reason for departure and the last working day. Check every equipment item that must be returned, add any feedback you wish to share, and provide a personal email if you need post-employment documents sent after your access ends. Review before submitting so IT and Facilities know what to collect.
 
 ## Field-by-Field Explanation
+* **Employee Name** (`employee_name`, text, required): Full name as in HR records.
+* **Employee ID** (`employee_id`, text, optional): Payroll or HR ID.
+* **Job Title** (`job_title`, text, required): Role at departure.
+* **Department** (`department`, text, optional): Team or business unit.
+* **Reason for Departure** (`reason_for_departure`, select_one, optional): Resignation, retirement, end of contract, transfer, termination, or other.
+* **Last Working Day** (`last_day_of_work`, date, required): Final scheduled day.
+* **Equipment to Return** (`equipment_returns`, select_multiple, required): Check laptop, phone, headset, badge, keys, and other items.
+* **Feedback on Your Experience** (`feedback`, text, optional): Optional reflections on your time with the organization.
+* **Personal Email for Final Documents** (`forwarding_email`, email, optional): For tax forms or referrals after exit.
+* **Additional Comments for HR** (`comments`, text, optional): Handover notes or forwarding details.
 
-* **Form Title** (`hr_personnel_offboarding_form`, text, required): Enter a clear and concise title for the form.
-* **Employee Name** (`employee_name`, text, required): Type the name of the employee leaving the company.
-* **Job Title** (`job_title`, text, required): Enter the employee's job title or position held.
-* **Reason for Departure** (`reason_for_departure`, text, optional): If applicable, provide a brief explanation for the reason behind the employee's departure.
-* **Last Day of Work** (`last_day_of_work`, date, required): Select the date of the employee's last working day.
-* **Equipment Returns** (`equipment_returns`, select_multiple, required): Select all equipment that the employee needs to return, such as Laptop, Phone, Headset, or Other (if applicable).
-* **Feedback** (`feedback`, text, optional): Provide any feedback or comments about their experience with the company.
-* **Comments** (`comments`, note, optional): Leave any additional comments or notes for the HR department.
+## Before publishing
+This form collects employment information — handle it as confidential personnel data and restrict access to HR and the direct manager. It does not by itself satisfy payroll, benefits, or labor-law offboarding requirements; pair it with your organization's formal separation checklist, final-pay processing, and access-revocation steps. Review the Reason for Departure categories and Equipment list to match your actual asset inventory, and confirm retention periods for offboarding records before publishing. Avoid adding sensitive identifiers like government IDs or bank details here.
 
 ## Tips
-
-- Make sure to enter accurate and up-to-date information for all fields.
-- If the employee has no feedback, you can leave this field blank.
-- Use the "Other" option for equipment returns if the specific equipment is not listed.
-- If you have any additional comments or notes, use the "Comments" field to add them.
+* If the departure date changes, submit an updated form rather than editing a prior submission.
+* Use the feedback field for general input only — route formal complaints through the designated HR channel.

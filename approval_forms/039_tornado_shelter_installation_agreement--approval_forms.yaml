@@ -4,131 +4,92 @@ inputSchema:
     title: Tornado Shelter Installation Agreement
     pages:
     - id: 1
-      name: general_info
-      label: General Info
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter the name of the individual or organization requesting the installation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
+      name: requester_email
+      label: Email Address
+      hint: We will send the agreement and scheduling confirmations to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: address
-      label: Address
-      hint: null
+      name: requester_phone
+      label: Phone Number
+      hint: Enter the best phone number to reach you during the installation window.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: installation_address
+      label: Installation Address
+      hint: Enter the full address where the shelter will be installed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: scheduling
-      label: Scheduling
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: start_date
-      label: Start Date
-      hint: null
+      label: Preferred Start Date
+      hint: Select the date you would like the installation to begin.
       type: date
+      options: []
+      required: true
+    - id: 6
+      name: end_date
+      label: Expected End Date
+      hint: Select the date you expect the installation to finish.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: start_time
+      label: Preferred Start Time
+      hint: Optional. Select a preferred time of day for the crew to begin.
+      type: time
       options: []
       required: false
     - id: 8
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: site_access
-      label: Site Access
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: access_type
-      label: Access Type
-      hint: null
+      label: Who Will Provide Site Access?
+      hint: Select who will let the installation crew onto the property.
       type: select_one
       options:
-      - Manager
+      - Property owner
+      - Property manager
       - Employee
       - Other
       required: true
-    - id: 13
+    - id: 9
       name: access_person
-      label: Access Person
-      hint: null
+      label: Site Access Contact
+      hint: Enter the name of the person who will provide access to the site.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: site_access_notes
+      label: Site Access Notes
+      hint: Optional. Note gates, locks, restricted areas, or special instructions for the crew.
       type: text
       options: []
       required: false
-    - id: 14
-      name: access_time
-      label: Access Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: phone
-      label: Phone
-      hint: null
+    - id: 11
+      name: agreement_acknowledgment
+      label: Agreement Acknowledgment
+      hint: I confirm that the shelter location is on the property listed above and that the site contact can provide access during the agreed schedule.
+      type: select_one
+      options:
+      - Yes, I agree
+      - No, I do not agree
+      required: true
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Add any other details relevant to the installation.
       type: text
       options: []
       required: false

@@ -1,119 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: kyc_follow_up_questionnaire
+    title: KYC Information Update Questionnaire
     pages:
     - id: 1
-      name: onboarding_date
-      label: Onboarding Date
-      hint: null
-      type: date
+      name: intro_note
+      label: About This Update
+      hint: Use this form to confirm or correct the business details we have on file — only update what has changed
+      type: note
       options: []
       required: false
     - id: 2
       name: business_name
-      label: business_name
-      hint: null
+      label: Business Legal Name
+      hint: Current legal name of the business as on file
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: business_address
-      label: business_address
-      hint: null
+      name: business_registration_number
+      label: Business Registration Number
+      hint: Company or registration number we can use to match your file
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: business_phone
-      label: business_phone
-      hint: null
-      type: text
+      name: onboarding_date
+      label: Original Onboarding Date
+      hint: When the business relationship was first established
+      type: date
       options: []
       required: false
     - id: 5
-      name: updated_business_name
-      label: updated_business_name
-      hint: null
+      name: contact_person
+      label: Contact Person
+      hint: Name of the person submitting this update
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: updated_business_address
-      label: updated_business_address
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Email where compliance can reach you about this update
+      type: email
       options: []
-      required: false
+      required: true
     - id: 7
-      name: updated_business_phone
-      label: updated_business_phone
-      hint: null
+      name: updated_business_address
+      label: Updated Business Address
+      hint: New address if it has changed — leave blank if unchanged
       type: text
       options: []
       required: false
     - id: 8
-      name: updated_onboarding_date
-      label: updated_onboarding_date
-      hint: null
-      type: date
+      name: updated_business_phone
+      label: Updated Business Phone
+      hint: New phone number if it has changed — leave blank if unchanged
+      type: text
       options: []
       required: false
     - id: 9
-      name: updated_business_status
-      label: updated_business_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Suspended
-      - Terminated
-      required: false
-    - id: 10
-      name: reason_for_change
-      label: reason_for_change
-      hint: null
-      type: select_multiple
-      options:
-      - Updated business address
-      - Updated business name
-      - Updated business phone number
-      required: false
-    - id: 11
-      name: updated_reason_for_change
-      label: updated_reason_for_change
-      hint: null
-      type: select_multiple
-      options:
-      - Updated business address
-      - Updated business name
-      - Updated business phone number
-      required: false
-    - id: 12
       name: updated_business_email
-      label: updated_business_email
-      hint: null
+      label: Updated Business Email
+      hint: New general business email if it has changed
       type: email
       options: []
       required: false
-    - id: 13
+    - id: 10
       name: updated_business_website
-      label: updated_business_website
-      hint: null
+      label: Updated Business Website
+      hint: Business website if it has changed or was missing
       type: text
       options: []
       required: false
-    - id: 14
-      name: updated_business_fiscal_account
-      label: updated_business_fiscal_account
-      hint: null
+    - id: 11
+      name: what_has_changed
+      label: What Has Changed?
+      hint: Select all that apply to this update
+      type: select_multiple
+      options:
+      - Business address
+      - Business phone number
+      - Business email
+      - Business name
+      - Ownership or control
+      - Business activity or sector
+      - No changes — confirming current information is correct
+      required: true
+    - id: 12
+      name: change_details
+      label: Details of Changes
+      hint: Briefly describe each change and its effective date
       type: text
       options: []
       required: false
-    - id: 15
-      name: updated_business_iban
-      label: updated_business_iban
-      hint: null
+    - id: 13
+      name: supporting_documents
+      label: Supporting Documents Reference
+      hint: List documents you will provide separately (e.g., updated registration certificate) — do not paste IDs or account numbers here
       type: text
       options: []
       required: false

@@ -1,40 +1,40 @@
 # Digital Learning Experience Survey - Help Guide
+
 ## Purpose
-This survey is designed to gather feedback about your digital learning experience in our online courses. Your responses will help us understand what works well and what areas need improvement.
+
+This survey collects feedback from students, teachers, and parents on how a school's online learning program is going. A school or course coordinator sends it out after a course or term ends to learn what is working and what is not. It gathers the respondent's role, the course they took, their ratings of materials, teaching, and technical support, the difficulties they faced, and their suggestions for improvement.
 
 ## How To Complete This Form
-1. Enter your User Name in the first field.
-2. Provide your school's name in the second field.
-3. Enter your email address to help us contact you (if necessary).
-4. Describe the title of the course you took.
-5. Rate your teaching experience with our platform using the options provided (1, 2, or 3).
-6. If you have any feedback or comments about your experience, please enter them in the text field.
-7. Choose the correct date and time you completed the survey.
-8. Indicate your level of agreement with the provided statements.
-9. Provide any additional comments or feedback about your phone number (if you provided it earlier).
-10. If you have any further comments or feedback, please enter them in the text field.
+
+To complete this form, follow these steps:
+1. Choose the option that best describes you, and enter your school and the course you are rating.
+2. Answer the rating questions using the options provided, because they are the most useful for the school to compare.
+3. Select every challenge you experienced, and leave the open questions blank if nothing comes to mind.
+4. Only enter your name or email if you are happy to be contacted, and submit the survey once you finish.
 
 ## Field-by-Field Explanation
-* **User Name** (`user_name`, text, required/optional): Please enter your User Name as you would like it to be displayed in our records.
-* **School Name** (`school_name`, text, required/optional): Enter the name of the school you are currently or previously affiliated with.
-* **Email** (`email`, email, required/optional): Enter a valid email address where we can contact you (if necessary).
-* **Course Title** (`course_title`, text, required/optional): Describe the title of the course you took.
-* **Teaching Style** (`teaching_style`, text, required/optional): Rate your experience with our teaching style using the options provided (1, 2, or 3).
-* **Feedback** (`feedback`, text, required/optional): Share any comments or feedback about your experience.
-* **Survey Date** (`survey_date`, date, required/optional): Select the date you completed this survey.
-* **Survey Time** (`survey_time`, time, required/optional): Choose the time you completed this survey.
-* **Teaching Experience** (`teaching_experience`, select_one, required/optional): Rate your experience with our teaching style using the options provided (1, 2, or 3).
-* **Teaching Experience Other** (`teaching_experience_other`, text, required/optional): If you have any additional comments about your teaching experience, please enter them here.
-* **Agree** (`agree`, select_multiple, required/optional): Indicate your level of agreement with the provided statements.
-* **Other Agree** (`other_agree`, text, required/optional): If you have any further comments or feedback about the provided statements, please enter them here.
-* **Note** (`note`, note, required/optional): Enter any additional comments or feedback about your experience.
-* **Confirm Email** (`confirm_email`, select_one, required/optional): Confirm your email address (1, 2, or 3).
-* **Confirm Email Other** (`confirm_email_other`, text, required/optional): If you have any further comments or feedback about your email address, please enter them here.
-* **Phone** (`phone`, text, required/optional): Enter your phone number.
-* **Confirm Phone** (`confirm_phone`, text, required/optional): If you have any further comments or feedback about your phone number, please enter them here.
-* **Other Phone** (`other_phone`, text, required/optional): If you have any additional comments or feedback about your phone number, please enter them here.
-* **School Phone** (`school_phone`, text, required/optional): Enter your school's phone number (if applicable).
-* **Agree Phone** (`agree_phone`, select_multiple, required/optional): Indicate your level of agreement with the provided statements about your phone experience.
-* **Other Agree Phone** (`other_agree_phone`, text, required/optional): If you have any further comments or feedback about the provided statements, please enter them here.
-* **Note** (`note`, note, required/optional): Enter any additional comments or feedback about your experience.
-* **Confirm Phone** (`confirm_phone`, text, required/optional): If you have any further comments or feedback about your phone number, please enter them here.
+
+* **Which best describes you?** (role, select_one, required): Student, Teacher, or Parent or guardian.
+* **Your name** (user_name, text, optional): Leave blank if you prefer to answer anonymously.
+* **School name** (school_name, text, optional): The school or institution you are associated with.
+* **Course or class you took** (course_title, text, required): The online course this survey is about.
+* **Email address** (email, email, optional): Only fill this in if you are happy to be contacted about your answers.
+* **The course materials were clear and well organized.** (content_clarity, select_one, required): Rate from Strongly disagree to Strongly agree.
+* **My teacher communicated clearly in the online environment.** (instruction_clarity, select_one, required): Rate from Strongly disagree to Strongly agree.
+* **I had few technical problems with the learning platform.** (technical_reliability, select_one, required): Rate from Strongly disagree to Strongly agree.
+* **Compared with in-person lessons, I felt engaged in my digital learning experience.** (engagement, select_one, required): Compare your engagement with in-person lessons.
+* **How satisfied were you with the technical follow-up support?** (support_satisfaction, select_one, required): Rate the help you received when things did not work.
+* **What made your digital learning experience difficult?** (challenges, select_multiple, optional): Choose every issue you ran into.
+* **What worked well in your digital learning experience?** (worked_well, text, optional): Share the tools or approaches that helped you learn.
+* **What would improve your digital learning experience?** (improvements, text, optional): Suggest anything that would make learning online easier.
+* **Overall, how was your digital learning experience?** (overall_rating, select_one, required): Give one overall rating from Poor to Excellent.
+* **How likely are you to recommend this digital learning experience?** (recommend, select_one, required): Rate from Very unlikely to Very likely.
+* **Additional comments** (feedback, note, optional): Add anything else the school should know.
+
+## Before publishing
+
+- If you are surveying only students, remove the Teacher and Parent or guardian options from the first question so the response set matches your audience.
+- Review the list of challenges and the "worked well" answers after the first batch so the options reflect the tools and issues that actually come up in your school.
+- If respondents may be under 18, obtain the consent your school requires before collecting names or email addresses, and make the contact fields optional or remove them entirely.
+- Present the survey as feedback for improvement, not as a grade, evaluation, or formal assessment of any teacher or course.
+- Aggregate results before sharing them with staff so no individual respondent can be identified from the written comments, and keep the raw data restricted to the staff who need it.

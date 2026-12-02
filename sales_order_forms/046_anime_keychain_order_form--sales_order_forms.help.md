@@ -1,188 +1,57 @@
 # Anime Keychain Order Form - Help Guide
+
 ## Purpose
-This form is designed to help you order anime-themed keychains. You can customize your order with various options, including keychain style, size, and character name. The form gathers information for shipping and payment details, as well as any additional requests you might have.
+The Anime Keychain Order Form lets a customer order anime-themed keychains from a shop. It is filled out by the person placing the order, who provides shipping details, the series and character for each keychain, style and size choices, quantity, and any customization. The form also captures payment preference and shipping method so the shop can confirm the order and collect payment securely at checkout.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-- Fill out your name, email, and phone number to ensure we can contact you for order confirmation and any future communications.
-- Select the shipping address where you want the keychain to be sent to.
-- Choose the anime series and character for the keychain.
-- Select the style and size of the keychain.
-- Indicate the number of keychains you want to order.
-- Provide a price per keychain.
-- Choose any customization options, such as text, colors, or packaging.
-- If you're ordering as a gift, provide a message for the gift recipient.
-- Select the payment method and provide any required details, such as card type and expiration date.
-- If your shipping address is different from your billing address, provide the billing address.
-- Apply any promo codes you have.
-- Review the calculated order total, including tax and shipping.
-- Confirm that you accept the terms and conditions and understand the refund policy.
-- Add any additional comments or special requests.
-- Sign your order electronically.
+1. Enter your name, email, and phone number so we can confirm the order.
+2. Provide the shipping address, including city, state, ZIP, and country.
+3. Choose the anime series, character, style, and size for your keychain.
+4. Enter the quantity and the price per keychain you have been quoted.
+5. Select any customization options and describe what you want.
+6. Choose a shipping method, and tell us if this is a gift so we can include a message.
+7. Tell us how you plan to pay. Payment details are collected securely at checkout, not on this form.
+8. Provide a billing address if it differs from the shipping address, and enter any promo code.
+9. Confirm that you accept the terms and understand the refund policy.
+10. Add any special requests, type your full name as an electronic signature, and submit.
 
 ## Field-by-Field Explanation
-- **Full Name**: Enter your full name to allow us to contact you for order confirmation and any future communications.
-  - **Label**: Full Name
-  - **Type**: text
-  - **Required**: True
-  - **Hint**: First and last name
-- **Email Address**: Enter your email address for order confirmation and any updates.
-  - **Label**: Email Address
-  - **Type**: email
-  - **Required**: True
-  - **Hint**: For order confirmation
-- **Phone Number**: Enter your contact phone number for order confirmation and any future communications.
-  - **Label**: Phone Number
-  - **Type**: text
-  - **Required**: True
-  - **Hint**: Contact phone
-- **Shipping Address**: Enter the address where the keychain will be shipped to.
-  - **Label**: Shipping Address
-  - **Type**: text
-  - **Required**: True
-  - **Hint**: Street address
-- **City**: Enter the city for the shipping address.
-  - **Label**: City
-  - **Type**: text
-  - **Required**: True
-  - **Hint**: null
-- **State or Province**: Enter the state or province for the shipping address.
-  - **Label**: State or Province
-  - **Type**: text
-  - **Required**: True
-  - **Hint**: null
-- **ZIP or Postal Code**: Enter the ZIP or postal code for the shipping address.
-  - **Label**: ZIP or Postal Code
-  - **Type**: text
-  - **Required**: True
-  - **Hint**: null
-- **Country**: Enter the country for the shipping address.
-  - **Label**: Country
-  - **Type**: text
-  - **Required**: True
-  - **Hint**: null
-- **Anime Series**: Select the anime series for the keychain.
-  - **Label**: Anime Series
-  - **Type**: select_one
-  - **Required**: True
-  - **Hint**: Which anime series
-- **Character Name**: Enter the character name for the keychain.
-  - **Label**: Character Name
-  - **Type**: text
-  - **Required**: True
-  - **Hint**: Which character
-- **Keychain Style**: Select the style of the keychain.
-  - **Label**: Keychain Style
-  - **Type**: select_one
-  - **Required**: True
-  - **Hint**: null
-- **Keychain Size**: Select the size of the keychain.
-  - **Label**: Keychain Size
-  - **Type**: select_one
-  - **Required**: True
-  - **Hint**: null
-- **Quantity**: Enter the number of keychains you want to order.
-  - **Label**: Quantity
-  - **Type**: number
-  - **Required**: True
-  - **Hint**: Number of keychains
-- **Price Per Keychain**: Enter the price per keychain.
-  - **Label**: Price Per Keychain
-  - **Type**: number
-  - **Required**: True
-  - **Hint**: In dollars
-- **Customization Options**: Select any customization options for the keychain.
-  - **Label**: Customization Options
-  - **Type**: select_multiple
-  - **Required**: False
-  - **Hint**: Select all that apply
-- **Customization Details**: Describe any additional customization details.
-  - **Label**: Customization Details
-  - **Type**: text
-  - **Required**: False
-  - **Hint**: Describe your customizations
-- **Shipping Method**: Select the shipping method.
-  - **Label**: Shipping Method
-  - **Type**: select_one
-  - **Required**: True
-  - **Hint**: null
-- **Shipping Cost**: This will be calculated automatically.
-  - **Label**: Shipping Cost
-  - **Type**: number
-  - **Required**: False
-  - **Hint**: Calculated at checkout
-- **Is This a Gift Order**: Indicate if the order is a gift.
-  - **Label**: Is This a Gift Order
-  - **Type**: select_one
-  - **Required**: False
-  - **Hint**: null
-- **Gift Message**: Provide a message for the gift recipient.
-  - **Label**: Gift Message
-  - **Type**: text
-  - **Required**: False
-  - **Hint**: Optional message to include
-- **Payment Method**: Select the payment method.
-  - **Label**: Payment Method
-  - **Type**: select_one
-  - **Required**: True
-  - **Hint**: null
-- **Card Type**: Select the type of card used for payment.
-  - **Label**: Card Type
-  - **Type**: select_one
-  - **Required**: False
-  - **Hint**: If paying by card
-- **Card Number**: Enter the card number for payment.
-  - **Label**: Card Number
-  - **Type**: text
-  - **Required**: False
-  - **Hint**: Enter card number
-- **Expiration Date**: Enter the expiration date for the card.
-  - **Label**: Expiration Date
-  - **Type**: text
-  - **Required**: False
-  - **Hint**: MM-YYYY
-- **Security Code**: Enter the security code for the card.
-  - **Label**: Security Code
-  - **Type**: text
-  - **Required**: False
-  - **Hint**: CVV on back of card
-- **Billing Address**: Enter the billing address if different from shipping.
-  - **Label**: Billing Address
-  - **Type**: text
-  - **Required**: False
-  - **Hint**: If different from shipping
-- **Promo Code**: Enter any promo codes you have.
-  - **Label**: Promo Code
-  - **Type**: text
-  - **Required**: False
-  - **Hint**: If you have one
-- **Order Total**: This will be calculated automatically.
-  - **Label**: Order Total
-  - **Type**: number
-  - **Required**: False
-  - **Hint**: Including tax and shipping
-- **I Accept the Terms and Conditions**: Confirm acceptance of terms and conditions.
-  - **Label**: I Accept the Terms and Conditions
-  - **Type**: select_one
-  - **Required**: True
-  - **Hint**: null
-- **I Understand the Refund Policy**: Confirm understanding of refund policy.
-  - **Label**: I Understand the Refund Policy
-  - **Type**: select_one
-  - **Required**: True
-  - **Hint**: Custom items are non-refundable
-- **Additional Comments or Special Requests**: Add any additional comments or special requests.
-  - **Label**: Additional Comments or Special Requests
-  - **Type**: text
-  - **Required**: False
-  - **Hint**: Optional
-- **Electronic Signature**: Type your full name for electronic signature.
-  - **Label**: Electronic Signature
-  - **Type**: text
-  - **Required**: True
-  - **Hint**: Type your full name
-- **Order Date**: This will be automatically calculated.
-  - **Label**: Order Date
-  - **Type**: date
-  - **Required**: True
-  - **Hint**: null
+
+* **Full Name**: Enter your full name so we can confirm the order.
+* **Email Address**: Enter the email where we will send your order confirmation.
+* **Phone Number**: Enter a phone number where we can reach you about the order.
+* **Shipping Address**: Enter the street address where the keychains should be delivered.
+* **City**: Enter the city for delivery.
+* **State or Province**: Enter the state or province for delivery.
+* **ZIP or Postal Code**: Enter the ZIP or postal code for delivery.
+* **Country**: Enter the country for delivery.
+* **Anime Series**: Select the anime series your keychain is based on, or choose "Other" if it is not listed.
+* **Character Name**: Enter the character you want on the keychain.
+* **Keychain Style**: Select the material and finish, such as acrylic charm, metal engraved, or plush mini.
+* **Keychain Size**: Select the size you want, from small to extra large.
+* **Quantity**: Enter how many keychains you are ordering.
+* **Price Per Keychain**: Enter the price per keychain in dollars.
+* **Customization Options**: Select any extras, such as custom text, colors, special packaging, or engraving. Select "None" if you do not want any.
+* **Customization Details**: Describe your customizations, including any text, colors, or engraving to add. This is optional.
+* **Shipping Method**: Select how you want the order shipped, or choose store pickup.
+* **Shipping Cost**: Optional. Enter the shipping cost if you were quoted one; otherwise leave it blank and we will confirm it.
+* **Is This a Gift Order**: Select whether this order is a gift.
+* **Gift Message**: Enter the message to include if this is a gift. This is optional.
+* **Payment Method**: Select how you plan to pay, such as credit card, PayPal, or Apple Pay. The actual payment is completed securely at checkout.
+* **Billing Address**: Enter the billing address if it differs from the shipping address. This is optional.
+* **Promo Code**: Enter a promo code if you have one. This is optional.
+* **Order Total**: Optional. Enter the confirmed total including tax and shipping if you have been quoted one.
+* **I Accept the Terms and Conditions**: Confirm that you accept the shop's terms. You must select yes to place an order.
+* **I Understand the Refund Policy**: Confirm that you understand the refund policy. Custom items are non-refundable.
+* **Additional Comments or Special Requests**: Add any other notes for the shop. This is optional.
+* **Electronic Signature**: Type your full name to confirm the order.
+* **Order Date**: The date you place the order.
+
+## Before Publishing
+
+This form collects customer contact and shipping details, and it touches payment, so it must not ask customers to enter card numbers, security codes, or expiration dates directly on the form — those fields were removed because capturing card data in plain form fields is a PCI-DSS hazard. Collect payment only through a PCI-compliant processor at checkout, and treat the Payment Method field as a preference only. Before you publish it, confirm that the price per keychain, shipping cost, and order total fields match how you actually price orders, and decide whether they should be optional. Make sure your terms and refund policy are visible and accurate, especially that custom items are non-refundable, and ensure the product images and series/character names you offer do not infringe any licenses you do not hold. Store customer details securely, and only use the contact information for order-related follow-up.
+
+## Privacy
+The information you submit is used only to process and deliver your order and will not be shared with third parties except as needed for shipping.

@@ -1,61 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: placenta_encapsulation_agreement_form
+    title: Placenta Encapsulation Service Agreement
     pages:
     - id: 1
       name: first_name
-      label: first_name
-      hint: null
+      label: Client First Name
+      hint: Your first name as the person contracting the service.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Client Last Name
+      hint: Your last or family name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Used for your service confirmation and completion updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: A number your specialist can reach during your hospital stay to arrange
+        pickup.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: address
-      label: address
-      hint: null
+      label: Delivery Address
+      hint: Where finished capsules should be delivered if you are not picking them
+        up.
       type: text
       options: []
       required: false
     - id: 6
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Baby's Date of Birth
+      hint: The date your baby was born, or your due date if the birth has not yet
+        happened.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: time_of_birth
-      label: time_of_birth
-      hint: null
+      label: Baby's Time of Birth
+      hint: If known. Helps your specialist schedule prompt pickup.
       type: time
       options: []
       required: false
     - id: 8
       name: date_encapsulation
-      label: date_encapsulation
-      hint: null
+      label: Preferred Process Start Date
+      hint: The date you want the encapsulation process to begin, usually within a
+        day or two of birth.
       type: date
       options: []
+      required: true
+    - id: 9
+      name: health_disclaimer
+      label: Health Information Notice
+      hint: Placenta encapsulation is a traditional practice. No scientific evidence
+        supports health claims made for it, its products are not evaluated or
+        approved by the FDA, and it is not a treatment for postpartum depression
+        or any medical condition. Discuss any supplements with your healthcare
+        provider before consuming them.
+      type: note
+      options: []
       required: false
+    - id: 10
+      name: service_consent
+      label: Service Agreement Decision
+      hint: Your decision after reading the notice above and the specialist's terms,
+        including safe handling and storage instructions.
+      type: select_one
+      options:
+      - I understand and agree to the service terms
+      - I do not agree
+      required: true

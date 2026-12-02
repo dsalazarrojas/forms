@@ -5,182 +5,105 @@ inputSchema:
     pages:
     - id: 1
       name: monthly_lead_update_checklist
-      label: Monthly Lead Update
-      hint: null
+      label: Lead Name
+      hint: Enter the name of the lead or account you are updating this month.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: category
       label: Category
-      hint: null
+      hint: Select the source or type of lead from the list.
       type: select_one
       options:
-      - Category 1
-      - Category 2
+      - New Inbound
+      - Referral
+      - Web Lead
+      - Event Lead
+      - Cold Outreach
+      - Existing Client
+      - Other
       required: false
     - id: 3
       name: description
       label: Description
-      hint: A detailed description of the monthly lead.
+      hint: Describe the lead and what has changed or progressed since your last monthly update.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: lead_status
       label: Lead Status
-      hint: null
-      type: text
-      options: []
-      required: false
+      hint: Select the lead's current status as of this update.
+      type: select_one
+      options:
+      - New
+      - Contacted
+      - Qualified
+      - Proposal Sent
+      - Negotiation
+      - Won
+      - Lost
+      - On Hold
+      required: true
     - id: 5
       name: sales_stage
       label: Sales Stage
-      hint: null
+      hint: Select where this lead sits in your sales pipeline.
       type: select_one
       options:
-      - Stage 1
-      - Stage 2
+      - Initial Contact
+      - Discovery
+      - Presentation
+      - Proposal
+      - Closing
       required: false
     - id: 6
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Enter the full name of the primary contact for this lead.
       type: text
       options: []
       required: false
     - id: 7
       name: email
       label: Email
-      hint: null
+      hint: Enter the primary contact's email address.
       type: email
       options: []
       required: false
     - id: 8
       name: phone
       label: Phone
-      hint: null
+      hint: Enter the primary contact's phone number, including area code.
       type: text
       options: []
       required: false
     - id: 9
       name: notes
       label: Notes
-      hint: null
+      hint: Add notes about this month's update, such as progress, obstacles, or next follow-up items.
       type: note
       options: []
       required: false
     - id: 10
       name: lead_date
       label: Lead Date
-      hint: null
+      hint: Enter the date of this monthly update.
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
       name: lead_time
       label: Lead Time
-      hint: null
+      hint: Enter the time of this update if your team tracks when follow-ups happen.
       type: time
       options: []
       required: false
     - id: 12
       name: monthly_lead_update_checklist_submit
       label: Submit
-      hint: Submit
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Tracking Forms
-      - Other
-      required: false
-    - id: 20
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: form_category
-      label: Form Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_description
-      label: Form Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_formid
-      label: Form Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: form_outputfile
-      label: Form Output File
-      hint: null
+      hint: Submit this monthly lead update for review.
       type: text
       options: []
       required: false

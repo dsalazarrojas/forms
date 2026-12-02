@@ -1,41 +1,24 @@
-# sports_team_fan_engagement_consent_form - Help Guide
+# Sports Team Fan Engagement Consent Form - Help Guide
+
 ## Purpose
-This form is designed to collect information from sports team fans for their consent to engage with the team through various channels such as email marketing, text messages, and social media.
+This form collects a fan's explicit consent to receive communications from a sports team or club. It is completed by the fan (or a parent/guardian for younger fans) and records contact details, preferred channels, and a clear opt-in or opt-out so the team can honor marketing preferences.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the **Fan Details** section with your name and any other details you'd like to share.
-2. Provide your **Contact Details** in the corresponding fields.
-3. Select your **Communication Preferences** from the options provided.
-4. Answer the questions regarding **Consent** and **Email Marketing**, **Text Messages**, and **Social Media**.
-5. Add any **Additional Comments** you'd like to share with the team.
+1. Enter your name, email, and phone number if you want text updates.
+2. Select every channel you are happy to be contacted through.
+3. Choose your preferred update frequency and add any notes.
+4. Read the consent statement carefully, confirm your age status, and submit.
 
 ## Field-by-Field Explanation
-* **Fan Details** (`fan_details`, text, required: false): Enter your name and any other details you'd like to share with the team.
-* **Contact Details** (`contact_details`, text, required: false): Provide your contact information, including email and phone number.
-* **Communication Preferences** (`communication_preferences`, text, required: false): Select how you'd like to communicate with the team (Newsletters, Social Media, Text messages).
-* **Consent** (`consent`, text, required: false): This section is for your consent to engage with the team through the selected marketing channels.
-* **Email Address** (`email_address`, text, required: false): Enter your email address.
-* **Phone Number** (`phone_number`, text, required: false): Enter your phone number.
-* **Email** (`email`, email, required: false): Enter your email address.
-* **Marketing Preferences** (`marketing_preferences`, select_one, required: true): Select how you'd like to receive marketing messages (Newsletters, Social Media, Text messages).
-* **Email Marketing** (`email_marketing`, select_multiple, required: false): Confirm your preference for email marketing messages.
-* **Text Messages** (`text_messages`, select_multiple, required: false): Confirm your preference for text messages.
-* **Social Media** (`social_media`, select_multiple, required: false): Confirm your preference for social media messages.
-* **Consent 2** (`consent_2`, text, required: false): This section is for your consent to engage with the team through the selected marketing channels.
-* **Email 2** (`email_2`, email, required: false): Enter your email address.
-* **Phone 2** (`phone_2`, text, required: false): Enter your phone number.
-* **Email Marketing 2** (`email_marketing_2`, select_multiple, required: false): Confirm your preference for email marketing messages.
-* **Text Messages 2** (`text_messages_2`, select_multiple, required: false): Confirm your preference for text messages.
-* **Social Media 2** (`social_media_2`, select_multiple, required: false): Confirm your preference for social media messages.
-* **Additional Comments** (`additional_comments`, note, required: false): Share any additional comments or information you'd like to provide.
-* **Email 3** (`email_3`, email, required: false): Enter your email address.
-* **Phone 3** (`phone_3`, text, required: false): Enter your phone number.
-* **Email Marketing 3** (`email_marketing_3`, select_multiple, required: false): Confirm your preference for email marketing messages.
-* **Text Messages 3** (`text_messages_3`, select_multiple, required: false): Confirm your preference for text messages.
-* **Social Media 3** (`social_media_3`, select_multiple, required: false): Confirm your preference for social media messages.
-* **Additional Comments 2** (`additional_comments_2`, note, required: false): Share any additional comments or information you'd like to provide.
-* **Submit** (`submit`, text, required: false): Review and submit your form.
+* **Full Name** (text, required): Your name for the mailing list.
+* **Email Address** (email, required): Where newsletters and updates will be sent.
+* **Phone Number** (text, optional): Only needed if you select text or phone contact.
+* **Favorite Team or Club** (text, optional): Helps the team segment communications.
+* **How Would You Like to Hear from Us** (select_multiple, required): Choose all channels you consent to; leave unselected channels unchecked.
+* **Update Frequency Preference** (select_one, optional): How often you want to hear from the team.
+* **Consent Confirmation** (select_one, required): Explicitly opt in or opt out of marketing contact.
+* **Age Confirmation** (select_one, required): Confirms the submitter can legally consent or has guardian approval.
+* **Additional Comments** (text, optional): Any extra preferences or context.
 
-Note: This help guide assumes that the form is meant to be filled out by fans to provide their consent to engage with the team through various marketing channels. If you need any further clarification, please let me know!
+## Before Publishing
+This is a marketing-consent record, not a waiver of other rights — keep it limited to communications consent and do not imply it covers ticket terms, image rights, or liability waivers. Ensure your use of email, SMS, and phone matches the consent given, your privacy notice explains how contact data is stored and how someone can withdraw consent, and your opt-out/unsubscribe process actually works. For text and phone contact, confirm the number belongs to the person consenting and respect jurisdiction-specific rules on unsolicited communications and on collecting data from minors.

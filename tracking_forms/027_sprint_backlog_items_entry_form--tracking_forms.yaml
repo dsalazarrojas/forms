@@ -1,89 +1,79 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: sprint_backlog_items_entry_form
+    title: Sprint Backlog Item Entry Form
     pages:
     - id: 1
       name: project
-      label: Project
-      hint: null
+      label: Project Name
+      hint: Enter the project that this backlog item belongs to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: sprint
       label: Sprint
-      hint: null
+      hint: Enter the sprint number or name that this item is planned for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: priority
       label: Priority
-      hint: null
+      hint: Select how urgent this item is relative to the rest of the backlog.
       type: select_one
       options:
       - High
-      - Low
       - Medium
-      required: false
+      - Low
+      required: true
     - id: 4
       name: status
       label: Status
-      hint: null
-      type: select_multiple
+      hint: Select the current state of this item so the team can track its progress.
+      type: select_one
       options:
       - To-do
       - In progress
       - Done
       - Blocked
-      required: false
+      required: true
     - id: 5
       name: start_date
       label: Start Date
-      hint: null
+      hint: Enter the date that work on this item is planned to begin.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: end_date
       label: End Date
-      hint: null
+      hint: Enter the target date for completing this item.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: assigned_to
-      label: Assigned to
-      hint: null
+      label: Assigned To
+      hint: Select the team members responsible for this item. You can choose more than one.
       type: select_multiple
       options:
-      - User1
-      - User2
-      - User3
-      required: false
+      - Developer
+      - Designer
+      - QA
+      - Product Manager
+      required: true
     - id: 8
       name: comments
       label: Comments
-      hint: null
+      hint: Add any notes, context, or acceptance criteria that help describe this item.
       type: text
       options: []
       required: false
     - id: 9
       name: attachments
       label: Attachments
-      hint: null
+      hint: Paste a link or reference for any supporting files, documents, or mockups.
       type: text
       options: []
       required: false

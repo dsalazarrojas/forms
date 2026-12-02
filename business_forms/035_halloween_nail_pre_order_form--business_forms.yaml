@@ -1,80 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: halloween_nail_pre_order_form
+    title: Halloween Nail Pre-Order Form
     pages:
     - id: 1
-      name: customer_information
-      label: Customer Information
-      hint: null
+      name: customer_name
+      label: Full Name
+      hint: Name for the order pickup or appointment
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: service_options
-      label: Services
-      hint: null
-      type: select_one
-      options:
-      - Nail Pre-Order Form
-      - Other
-      required: false
+      name: customer_phone
+      label: Phone Number
+      hint: Mobile number for order updates
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: product_options
-      label: Products
-      hint: null
-      type: select_multiple
-      options:
-      - Nail Polish
-      - Nail Art
-      - Nail Extensions
+      name: customer_email
+      label: Email Address
+      hint: For order confirmation, e.g. name@example.com
+      type: email
+      options: []
       required: false
     - id: 4
-      name: order_details
-      label: Order Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: nail_service
+      label: Service Type
+      hint: Choose the Halloween nail service you want to pre-order
+      type: select_one
+      options:
+      - Press-On Nail Set
+      - Gel Nail Appointment
+      - Nail Art Add-On
+      - Polish Kit (Retail)
+      required: true
     - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: nail_design
+      label: Halloween Design Choice
+      hint: Select the design collection or describe a custom request below
+      type: select_one
+      options:
+      - Classic Spooky (Ghosts and Pumpkins)
+      - Gothic Glam (Black and Red)
+      - Cute Halloween (Candy and Characters)
+      - Glow-in-the-Dark
+      - Custom — Describe in Notes
+      required: true
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
+      name: nail_size
+      label: Nail Size
+      hint: Choose your standard press-on size
+      type: select_one
+      options:
+      - Extra Small
+      - Small
+      - Medium
+      - Large
+      - Unsure — Need Sizing Help
       required: false
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: quantity
+      label: Quantity
+      hint: Number of sets or kits you want to pre-order
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: pickup_date
+      label: Preferred Pickup or Appointment Date
+      hint: Halloween orders are time-sensitive — choose your ideal date
+      type: date
       options: []
       required: false
     - id: 9
       name: special_instructions
-      label: Special Instructions
-      hint: null
+      label: Special Instructions or Custom Design Details
+      hint: Colors, length, shape, or allergy notes we should know
       type: text
       options: []
       required: false
     - id: 10
-      name: customer_message
-      label: Customer Message
-      hint: null
+      name: how_heard
+      label: How Did You Hear About This Pre-Order?
+      hint: Optional — helps us know which promotion worked
       type: text
       options: []
       required: false

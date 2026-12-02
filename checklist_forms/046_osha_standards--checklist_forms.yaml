@@ -1,190 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: osha-standards
+    title: Workplace Safety Program Self-Assessment Checklist
     pages:
     - id: 1
-      name: osha_standards_form
-      label: osha-standards-form
-      hint: null
-      type: note
+      name: facility_name
+      label: Facility or Worksite Name
+      hint: Name and location of the site being assessed.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: hazard_communication
-      label: hazard-communication
-      hint: null
+      name: assessed_by
+      label: Completed By
+      hint: Name and role of the person completing this assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: hazard_communication_question
-      label: hazard-communication-question
-      hint: null
-      type: note
+      name: assessment_date
+      label: Assessment Date
+      hint: Date the walkthrough and review were completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: training_plan
-      label: training-plan
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: hazard_communication
+      label: Hazard Communication
+      hint: Check that a written hazard communication program exists, chemical containers are labeled, and safety data sheets are accessible to workers.
+      type: select_one
+      options:
+      - In place
+      - Needs improvement
+      - Not in place
+      required: true
     - id: 5
-      name: training_plan_question
-      label: training-plan-question
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: ppe_program
+      label: Personal Protective Equipment
+      hint: Confirm required PPE has been identified for each task, is available to workers, and workers are trained to use it.
+      type: select_one
+      options:
+      - In place
+      - Needs improvement
+      - Not in place
+      required: true
     - id: 6
-      name: personal_protective_equipment
-      label: personal-protective-equipment
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: personal_protective_equipment_question
-      label: personal-protective-equipment-question
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: hazard_identification
-      label: hazard-identification
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: hazard_identification_question
-      label: hazard-identification-question
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: emergency_action_procedures
-      label: emergency-action-procedures
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: emergency_action_procedures_question
-      label: emergency-action-procedures-question
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: record_keeping
-      label: record-keeping
-      hint: null
+      name: ppe_types_used
+      label: PPE Required at This Site
+      hint: Select every PPE type currently required for work at this site.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Hard hats
+      - Safety glasses or goggles
+      - Hearing protection
+      - Respirators
+      - High-visibility vests
+      - Cut-resistant gloves
+      - Steel-toe boots
+      - Fall protection harnesses
+      required: false
+    - id: 7
+      name: hazard_identification
+      label: Hazard Identification Process
+      hint: Confirm routine inspections, job hazard analyses, or near-miss reporting are used to find and fix hazards before they cause injuries.
+      type: select_one
+      options:
+      - In place
+      - Needs improvement
+      - Not in place
+      required: true
+    - id: 8
+      name: training_plan
+      label: Safety Training Program
+      hint: Summarize what safety training new hires and current workers receive, and how often refresher training happens.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: emergency_action_procedures
+      label: Emergency Action Procedures
+      hint: Describe evacuation routes, assembly points, alarm signals, and who coordinates the response in an emergency.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: record_keeping
+      label: Records Maintained
+      hint: Select every type of safety record your site keeps on file.
+      type: select_multiple
+      options:
+      - Training records
+      - Incident reports
+      - Near-miss reports
+      - Inspection logs
+      - Equipment maintenance logs
+      - Safety meeting minutes
+      required: true
+    - id: 11
+      name: accident_reporting
+      label: Incident Reporting Procedure
+      hint: Describe how workers report injuries and near misses, and who receives those reports.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: priority_gaps
+      label: Priority Gaps Identified
+      hint: List the areas marked "Needs improvement" or "Not in place" that need attention first.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: record_keeping_question
-      label: record-keeping-question
-      hint: null
-      type: note
+      name: corrective_actions
+      label: Planned Corrective Actions
+      hint: For each gap, note the planned fix, the person responsible, and a target completion date.
+      type: text
       options: []
       required: false
     - id: 14
-      name: accident_reporting
-      label: accident-reporting
-      hint: null
+      name: notes
+      label: Notes
+      hint: Anything else worth recording from the walkthrough, including worker-raised concerns.
       type: text
-      options: []
-      required: false
-    - id: 15
-      name: accident_reporting_question
-      label: accident-reporting-question
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: personal_protective_equipment_list
-      label: personal-protective-equipment-list
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: personal_protective_equipment_list_question
-      label: personal-protective-equipment-list-question
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: accident_reporting_frequency
-      label: accident-reporting-frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: accident_reporting_frequency_question
-      label: accident-reporting-frequency-question
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: hazard_communications
-      label: hazard-communications
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: hazard_communications_question
-      label: hazard-communications-question
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: emergency_action_procedures_list
-      label: emergency-action-procedures-list
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: emergency_action_procedures_list_question
-      label: emergency-action-procedures-list-question
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: training_frequency
-      label: training-frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: training_frequency_question
-      label: training-frequency-question
-      hint: null
-      type: note
       options: []
       required: false

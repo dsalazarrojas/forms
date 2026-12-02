@@ -1,34 +1,33 @@
-# honorary_degree_recipient_voting_form - Help Guide
+# Honorary Degree Candidate Ballot Form - Help Guide
+
 ## Purpose
-This form is used to collect feedback from committee members on honorary degree recipients. Committee members will be asked to indicate whether each candidate meets specific criteria.
+
+This ballot lets each honorary degree committee member record an independent, confidential vote on a single candidate nominated to receive an honorary degree. It walks the member through the institution's core standards — eminence in the candidate's field, fit with institutional values, and ability to attend commencement — while capturing any conflict of interest before a recommendation is made. Committee chairs aggregate these ballots to decide which nominations advance to formal approval.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the list of honorary degree recipients and their corresponding goals.
-2. For each recipient, select the goals they have met from the options provided.
-3. Enter the name of each committee member in the corresponding text fields.
-4. Enter any additional notes in the notes field.
+1. Enter **Your Name** (and title or department if you wish) so the chair can verify every eligible member voted.
+2. Give the **Candidate Full Name** exactly as it appears on the nomination packet.
+3. Optionally tag the **Candidate's Field of Distinction** for reporting purposes.
+4. Summarize the **Achievement Summary** from the nomination materials in your own words.
+5. Answer the three standards questions — **Meets Eminence Standard?**, **Aligns With Institutional Values?**, and **Able to Attend Commencement?** — choosing "Unsure" or "Unknown" rather than guessing.
+6. Disclose any **Conflict of Interest** honestly; a disclosed relationship is handled by recusal guidance, not silence.
+7. Record your **Recommendation**, add your **Rationale and Disclosures**, and confirm you understand the **Confidentiality** rule before submitting.
 
 ## Field-by-Field Explanation
-* **Committee member 1 goals**: Select from the options to indicate whether this member has met the goals for the current recipient. Possible answers are 'Yes' and 'No'.
-* **Committee member 1 name**: Enter the name of committee member 1.
-* **Committee member 2 goals**: Select from the options to indicate whether this member has met the goals for the current recipient. Possible answers are 'Yes' and 'No'.
-* **Committee member 2 name**: Enter the name of committee member 2.
-* **Committee member 3 goals**: Select from the options to indicate whether this member has met the goals for the current recipient. Possible answers are 'Yes' and 'No'.
-* **Committee member 3 name**: Enter the name of committee member 3.
-* **Committee member 4 goals**: Select from the options to indicate whether this member has met the goals for the current recipient. Possible answers are 'Yes' and 'No'.
-* **Committee member 4 name**: Enter the name of committee member 4.
-* **Committee member 5 goals**: Select from the options to indicate whether this member has met the goals for the current recipient. Possible answers are 'Yes' and 'No'.
-* **Committee member 5 name**: Enter the name of committee member 5.
-* **Committee member 6 goals**: Select from the options to indicate whether this member has met the goals for the current recipient. Possible answers are 'Yes' and 'No'.
-* **Committee member 6 name**: Enter the name of committee member 6.
-* **Committee member 7 goals**: Select from the options to indicate whether this member has met the goals for the current recipient. Possible answers are 'Yes' and 'No'.
-* **Committee member 7 name**: Enter the name of committee member 7.
-* **Committee member 8 goals**: Select from the options to indicate whether this member has met the goals for the current recipient. Possible answers are 'Yes' and 'No'.
-* **Committee member 8 name**: Enter the name of committee member 8.
-* **Committee member 9 goals**: Select from the options to indicate whether this member has met the goals for the current recipient. Possible answers are 'Yes' and 'No'.
-* **Committee member 9 name**: Enter the name of committee member 9.
-* **notes**: Enter any additional notes about the current recipient. This is an optional field.
- 
-Note: This field-by-field explanation is for committee members 1 to 9. If more members are added to the form in the future, this section will need to be updated.
+
+* **Your Name / Title**: Confirms eligibility and one-ballot-per-member integrity.
+* **Candidate Full Name**: One ballot per candidate; submit separately for each nominee you're voting on.
+* **Candidate's Field of Distinction**: Helps the chair see balance across fields when comparing nominees.
+* **Achievement Summary**: Forces the vote to rest on a stated reason, not just a name.
+* **Meets Eminence Standard?**: The core merit question — outstanding, widely recognized accomplishment.
+* **Aligns With Institutional Values?**: Guards against honorees whose public conduct conflicts with the institution.
+* **Able to Attend Commencement?**: Most institutions expect recipients in person; flag unknowns early.
+* **Conflict of Interest to Disclose?**: Family, financial, or close personal ties must surface before voting.
+* **Your Recommendation**: The four-level vote the chair tallies.
+* **Rationale and Disclosures**: Your reasoning and the specifics of any disclosed conflict.
+* **Confidentiality Understood?:**: Final acknowledgment that ballots are seen only by the chair in aggregate form.
+
+## Before publishing
+
+Wire this ballot into your institution's actual governance chain: a committee majority here does not confer anything until the faculty senate, president, and board follow your honorary degree policy, so say so wherever the form is announced. State the voting deadline relative to commencement planning (usually 6–9 months ahead) and what happens to abstentions. Decide and publish who may view individual ballots under your open-records obligations — many private institutions keep them sealed, while public institutions may face disclosure laws. Confirm the conflict-of-interest rule matches your policy (typically the member discloses and the chair decides on recusal). Finally, verify any restriction your institution places on honoring currently active political candidates before the call for nominations goes out, not after ballots arrive.

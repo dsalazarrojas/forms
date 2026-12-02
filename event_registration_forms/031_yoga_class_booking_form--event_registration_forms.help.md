@@ -1,55 +1,35 @@
-# yoga_class_booking_form - Help Guide
+# Yoga Class Booking Form - Help Guide
+
 ## Purpose
-This form is used to book a yoga class and collect relevant information about the participant.
+
+Use this form to reserve a spot in a scheduled yoga class at our studio, whether you're a member booking against your plan or a first-time guest dropping in. You'll tell us who you are, which class style and time you want, and any equipment we should set out for you. The studio uses these bookings to manage mats, props, and class capacity.
 
 ## How To Complete This Form
 
-### Step 1: Enter Your Name
-Please enter your first and last name to confirm your booking.
-
-### Step 2: Enter Your Email Address
-Enter your email address so that we can contact you regarding your booking.
-
-### Step 3: Select Your Participant Type
-Please select whether you are a Member or a Guest to help us tailor your booking experience.
-
-### Step 4: Choose Your Class Date and Time
-Select the date and time of your preferred yoga class from the options provided.
-
-### Step 5: Choose Your Class Type
-Select which type of yoga class you would like to book.
-
-### Step 6: Enter Any Comments or Requests
-If you have any specific requests or requirements, please include them in this field.
-
-### Step 7: Enter Your Contact Phone Number
-Please enter your phone number so we can contact you regarding your booking.
-
-### Step 8: Select Your Assigned Tool
-Please select which tool you would like to be assigned for your yoga class.
-
-### Step 9: Confirm Your Form ID
-Please confirm your form ID to complete your booking.
-
-### Step 10: Output Your Booking Details
-Finally, confirm whether you would like us to output your booking details to you.
+1. Enter your First Name and Last Name.
+2. Add your Email Address (required for confirmations) and optionally your phone for same-day changes.
+3. Select whether you're a Member or a Guest.
+4. Pick the Class Date and Class Start Time from our timetable.
+5. Choose your Class Style — Hatha, Vinyasa, Yin, or Restorative.
+6. Select any Studio Equipment Needed and mention injuries or requests in the comments field, then submit.
 
 ## Field-by-Field Explanation
-* **First Name**: Enter your first name, which is required for identification purposes.
-* **Last Name**: Enter your last name, which is also required for identification purposes.
-* **Email**: Enter your email address, which will be used for communication about your booking.
-* **Participant Type**: Select whether you are a Member or a Guest, which helps us tailor your booking experience.
-* **Date**: Select the date of your preferred yoga class.
-* **Time**: Select the time of your preferred yoga class.
-* **Class Type**: Select which type of yoga class you would like to book (Hatha, Vinyasa, Yin, or Restorative).
-* **Comments**: If you have any specific requests or requirements, include them in this field.
-* **Phone**: Enter your phone number so we can contact you regarding your booking.
-* **Assigned Tool**: Select which tool you would like to be assigned for your yoga class.
-* **Form ID**: Enter your form ID to confirm your booking.
-* **Output File**: Confirm whether you would like us to output your booking details to you.
 
-## Tips
-* Please make sure to fill out all required fields to ensure your booking is completed successfully.
-* If you are unsure about any of the fields, please ask us for clarification.
-* We will use the information you provide to tailor your yoga class experience to your needs.
-* Please review your booking details carefully before confirming submission.
+* **First Name** (required): Shown on the class roster.
+* **Last Name** (required): Used to match your membership or past bookings.
+* **Email Address** (required): Confirmation and schedule-change notices are sent here.
+* **Phone Number** (optional): Only used for same-day changes like cancellations.
+* **Participant Type** (required): Member books against a plan; Guest pays the drop-in rate at check-in.
+* **Class Date** (required): Date of the class you want.
+* **Class Start Time** (required): The start time listed on the timetable that day.
+* **Class Style** (required): Hatha is gentle, Vinyasa is a flowing practice, Yin is long-held deep stretching, Restorative is fully supported relaxation.
+* **Studio Equipment Needed** (optional): Mats, blocks, straps, or bolsters set out for you; skip if you bring your own.
+* **Injuries or Requests** (optional): Health notes or special requests for the teacher.
+
+## Before Publishing
+
+- Keep the date/time/style options in sync with your live timetable; nothing frustrates students faster than booking a class that isn't on the schedule.
+- State your cancellation and waitlist policy where this form is embedded so guests know what happens if they can't attend.
+- No payment is collected here — members use their plan and guests pay at check-in; make that clear next to the form to avoid confusion.
+- The Injuries or Requests field may capture health information: restrict access to instructors, follow your privacy notice, and never use it for marketing.
+- Yoga is not medical care. Point participants with health conditions to their own physician rather than implying classes treat any condition.

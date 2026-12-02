@@ -1,36 +1,34 @@
-# weekly_audio_visual_checklist - Help Guide
+# Weekly Audio Visual Checklist - Help Guide
 ## Purpose
-
-The **weekly_audio_visual_checklist** is designed to aid in the regular maintenance and inspection of audio-visual equipment. This form ensures that users can quickly and easily record issues, checks, and other relevant information to keep the equipment in good working condition.
+This form is used by AV technicians and facilities staff to run a weekly inspection of the audiovisual equipment in a room or across a building. It records who performed the check, the date and time, which pieces of equipment were inspected, any issues found, and the overall equipment status. The responses build a maintenance log so recurring problems are caught early and repairs can be scheduled before a meeting or event.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-1. Select the issues encountered during the inspection in the **Issues Encountered** field.
-2. For each issue, select the relevant **Checked Items** and **Issues Issued** in the respective fields.
-3. Enter the date and time of the inspection in the **Date** and **Time** fields.
-4. Provide any additional comments or remarks in the **Comments** field.
-5. Sign and date the form in the **Signature** field.
+1. Enter your name, the date, and the time the inspection was carried out.
+2. Select every piece of equipment you checked in the "Equipment Checked" field.
+3. Select any problems you noticed in the "Issues Found" field, or leave it blank if everything worked.
+4. Choose the overall equipment status based on what you found.
+5. Add comments with details the maintenance team should know.
+6. Type your full name in the "Inspector Signature" field to confirm the inspection.
 
 ## Field-by-Field Explanation
 
-* **Checklist Items**: Enter the items checked or inspected during the audit. Select multiple items if necessary.
-* **Issues Encountered**: Choose the issues or problems found during the inspection.
-* **Date**: Enter the date of the inspection.
-* **Time**: Enter the time of the inspection.
-* **Comments**: Enter any additional comments or remarks about the inspection.
-* **Signature**: Sign and date the form to confirm the inspection was conducted.
-* **Checked Items**: Select the items checked or verified during the inspection.
-* **Issues Issued**: Select the issues or problems identified during the inspection.
-* **Comments Issued**: Enter any additional comments or remarks about the issues.
-* **Signature Issued**: Sign and date the form to confirm the issues were addressed.
-* **Checked Items Issued**: Select the items checked or verified after the issues were addressed.
-* **Comments Issued 2**: Enter any additional comments or remarks after the issues were addressed.
-* **Signature Issued 2**: Sign and date the form to confirm the issues were addressed.
+* **Inspector Name** (text, required): Your full name.
+* **Inspection Date** (date, required): The date the weekly inspection was carried out.
+* **Inspection Time** (time, optional): The time of day the inspection was completed; a rough time is fine.
+* **Equipment Checked** (select_multiple, required): Every piece of audiovisual equipment you inspected this week. Select all that apply.
+* **Issues Found** (select_multiple, optional): Any problems you noticed during the inspection. Leave blank if everything worked as expected.
+* **Equipment Status** (select_one, required): The overall condition of the equipment after this week's inspection.
+* **Comments** (text, optional): Anything the maintenance team should know about the items checked or the issues found.
+* **Inspector Signature** (text, required): Type your full name to confirm the inspection was completed.
 
 ## Tips
 
-- Make sure to fill out all required fields.
-- Select all relevant issues and items checked.
-- Enter accurate and clear dates and times.
-- Provide detailed comments for each section.
-- Sign and date each section as required.
+* Do the walkthrough in a consistent order (projector, screen, audio, connections) so nothing is missed.
+* Note the equipment's location in the comments if a room has multiple setups.
+* If you select "Repairs Needed" or "Out of Service," describe the specific fault in the comments.
+* Keep each weekly log in the same place so the maintenance team can compare entries over time.
+
+## Before publishing
+Before publishing this form, confirm who is responsible for acting on "Repairs Needed" and "Out of Service" submissions, and how quickly they are expected to respond - the form records problems but does not assign or track a repair. Any electrical or safety issues found during an inspection should be handled by qualified personnel; this checklist does not certify that equipment is safe to operate or that it meets any electrical standard. Keep the logs for as long as your warranty or insurance terms require, and be aware that a typed signature confirms who performed the inspection but is not a legal signature.

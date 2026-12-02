@@ -1,29 +1,30 @@
-# membership_verification_scanner_log - Help Guide
-## Purpose
-The membership verification scanner log form is used to log membership verification scan results, which are used to update the organization's membership database and track membership status.
+# Membership Verification Scanner Log — Help Guide
 
-## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter the Member ID of the member being scanned.
-2. Enter the Scanner ID (if applicable).
-3. Enter the Scan Date and Scan Time (if applicable).
-4. Enter the Facility ID (if applicable).
-5. Enter the Member Name.
-6. Select the Scan Result.
-7. Enter any additional Notes (if applicable).
-8. Enter the Member's Email (if applicable).
-9. Enter the Member's Phone Number (if applicable).
-10. Enter the Member's Address (if applicable).
+## Purpose
+The Membership Verification Scanner Log records each time a membership card, barcode, or app is scanned at check-in so front-desk and operations staff have a consistent audit trail. It is used by staff at gyms, clubs, pools, coworking spaces, and other membership facilities. The form captures when and where the scan happened, who was scanned, the device used, the verification result, and any follow-up action.
+
+## How to Complete This Form
+1. Enter the scan date, time, facility name, and scanner or device ID.
+2. Record the member's full name and membership ID.
+3. Select the verification result shown by the scanner.
+4. If you took action (renewal, referral, or denial), select it and add the staff member's name and any notes.
 
 ## Field-by-Field Explanation
-* **Member ID** (`member_id`, number, required): Enter the ID number of the member being scanned.
-* **Scanner ID** (`scanner_id`, number, optional): Enter the ID number of the scanner used to scan the member (if applicable).
-* **Scan Date** (`scan_date`, date, optional): Enter the date of the scan (if applicable).
-* **Scan Time** (`scan_time`, time, optional): Enter the time of the scan (if applicable).
-* **Facility ID** (`facility_id`, number, optional): Enter the ID number of the facility where the scan was performed (if applicable).
-* **Member Name** (`member_name`, text, required): Enter the name of the member being scanned.
-* **Scan Result** (`scan_result`, select one, optional): Select the result of the scan from the dropdown menu (Pass, Fail, Unknown).
-* **Notes** (`notes`, note, optional): Enter any additional notes or comments about the scan (if applicable).
-* **Email** (`email`, email, optional): Enter the member's email address (if applicable).
-* **Phone** (`phone`, text, optional): Enter the member's phone number (if applicable).
-* **Address** (`address`, text, optional): Enter the member's address (if applicable).
+- **Scan Date** (`scan_date`, date, required): Calendar date of the scan.
+- **Scan Time** (`scan_time`, time, required): Clock time the scan was performed.
+- **Member Full Name** (`member_name`, text, required): Name as printed on the card or shown in the app.
+- **Membership ID** (`member_id`, text, required): Card number, barcode, or digital ID. Use text so leading zeros and letters are preserved.
+- **Scanner or Device ID** (`scanner_id`, text, optional): Which scanner, tablet, or kiosk was used — helps trace device issues.
+- **Facility or Location** (`facility_name`, text, required): Location where the scan occurred (e.g., "Downtown Fitness — Front Desk").
+- **Verification Result** (`scan_result`, select_one, required): Choose Verified, Expired, Not Found, or Requires Staff Review.
+- **Staff Member on Duty** (`staff_name`, text, optional): Who handled the check-in.
+- **Action Taken** (`action_taken`, select_one, optional): What happened next — entry allowed, renewal offered, referred to desk, or access denied.
+- **Notes** (`notes`, text, optional): Scanner errors, damaged card, photo mismatch, or other observations.
+
+## Tips
+- Log every scan result, not just failures — a complete log makes audits and dispute resolution much easier.
+- Keep the Membership ID as scanned; do not retype it from memory if a barcode is available.
+- Use "Requires Staff Review" whenever you override the scanner — never force a "Verified" to bypass an expiration or mismatch.
+
+## Before publishing
+Set the facility names and scanner IDs to match your actual locations and devices — delete the generic examples if they do not apply. Decide who may view and export this log (front desk, managers, auditors) and restrict access accordingly; membership IDs and scan histories are personal data. Keep retention short and consistent with your privacy notice. This log is an operational record, not proof of eligibility or compliance with any membership regulation — do not use it as the sole basis for billing, bans, or legal decisions without reviewing the membership agreement and source system.

@@ -1,116 +1,65 @@
 # Yoga Class Feedback Questionnaire - Help Guide
 
 ## Purpose
-This form is designed to gather feedback from participants about their experience with our yoga classes. Your input helps us improve the quality and effectiveness of our classes, so we can provide the best experience for you and all our participants.
+
+This questionnaire collects feedback from participants after they attend a yoga class, so the studio can understand what is working and what to improve. It asks about the class level, pacing, difficulty, the instructor, the venue, and whether the participant would attend again. The studio uses the answers to adjust class content, coach instructors, and keep classes aligned with what participants actually want.
 
 ## How To Complete This Form
-1. Answer the questions accurately and honestly.
-2. Make sure to fill out all required fields.
-3. If you have any additional comments or suggestions, please use the "Additional Feedback" field.
+
+1. Enter your name and, if you are happy to be contacted, your email address. Leave the email blank if you prefer to stay anonymous.
+2. Select the date of the class you attended and enter the instructor's name.
+3. Rate the class overall and, if you like, give ratings for pacing, difficulty, the instructor, and the venue.
+4. Use the two text fields to share what you enjoyed and what could be improved.
+5. Finish by telling us roughly how many people attended and whether you would attend another class.
 
 ## Field-by-Field Explanation
-- **How was the class**: Please describe your overall experience with the class, what you enjoyed, and what could be improved.
-  * Type: text
-  * Required: yes
-  * Note: This field is a text box where you can type in your thoughts about the class.
-- **Instructor Name**: Please enter the name of the instructor who led the class.
-  * Type: text
-  * Required: yes
-  * Note: This field is for the name of the instructor.
-- **Class Level**: Please select the level of the class you attended (Beginner, Intermediate, Advanced).
-  * Type: select_one
-  * Required: yes
-  * Note: Choose the level that best describes your experience.
-- **What did you think of the class**: Please type in any comments or suggestions about the class.
-  * Type: note
-  * Required: no
-  * Note: This field is for any additional comments or suggestions.
-- **Rating**: Please rate your overall experience with the class (1-5).
-  * Type: select_one
-  * Required: yes
-  * Note: Choose a number that best reflects your experience.
-- **How many attended**: Please type in the number of people you attended with.
-  * Type: number
-  * Required: yes
-  * Note: Type in the number of people that attended the class with you.
-- **Duration**: Please type in the duration of the class (in minutes).
-  * Type: number
-  * Required: yes
-  * Note: Type in the duration of the class.
-- **Comments**: Please type in any additional comments or suggestions about the class.
-  * Type: note
-  * Required: no
-  * Note: This field is for any additional comments or suggestions.
-- **Email**: Please enter your email address.
-  * Type: email
-  * Required: yes
-  * Note: This field is for your email address.
-- **Phone**: Please enter your phone number.
-  * Type: text
-  * Required: yes
-  * Note: This field is for your phone number.
-- **Date**: Please type in the date you attended the class.
-  * Type: date
-  * Required: yes
-  * Note: Type in the date you attended the class.
-- **Time**: Please type in the time you attended the class.
-  * Type: time
-  * Required: yes
-  * Note: Type in the time you attended the class.
-- **Additional Feedback**: Please type in any additional comments or suggestions about the class.
-  * Type: note
-  * Required: no
-  * Note: This field is for any additional comments or suggestions.
-- **Instructor Feedback**: Please type in any feedback or suggestions for the instructor.
-  * Type: note
-  * Required: no
-  * Note: This field is for feedback or suggestions for the instructor.
-- **Participant Comments**: Please type in any comments or suggestions about your fellow participants.
-  * Type: note
-  * Required: no
-  * Note: This field is for comments or suggestions about other participants.
-- **Instructor Name**: Please enter the name of the instructor.
-  * Type: text
-  * Required: yes
-  * Note: This field is for the name of the instructor.
-- **Participant Name**: Please enter your name.
-  * Type: text
-  * Required: yes
-  * Note: This field is for your name.
-- **Participant Email**: Please enter your email address.
-  * Type: email
-  * Required: yes
-  * Note: This field is for your email address.
-- **Participant Phone**: Please enter your phone number.
-  * Type: text
-  * Required: yes
-  * Note: This field is for your phone number.
-- **Instructor Email**: Please enter the email address of the instructor.
-  * Type: email
-  * Required: no
-  * Note: This field is for the email address of the instructor.
-- **Instructor Phone**: Please enter the phone number of the instructor.
-  * Type: text
-  * Required: no
-  * Note: This field is for the phone number of the instructor.
-- **Participant Comments**: Please type in any comments or suggestions about your fellow participants.
-  * Type: note
-  * Required: no
-  * Note: This field is for comments or suggestions about other participants.
-- **Instructor Comments**: Please type in any comments or suggestions about the instructor.
-  * Type: note
-  * Required: no
-  * Note: This field is for comments or suggestions about the instructor.
-- **Do you want to participate in another class**: Please select yes or no.
-  * Type: select_one
-  * Required: yes
-  * Note: Choose yes if you would like to participate in another class.
-- **How do you want us to follow up with you**: Please type in how you would like to be contacted (e.g., email, phone, mail).
-  * Type: text
-  * Required: no
-  * Note: Type in how you would like to be contacted.
 
-## Tips
-- Please make sure to fill out all required fields.
-- Please be as thorough and accurate as possible.
-- If you have any questions or concerns, contact us directly.
+* **Your Name**: The participant's name, so the studio can follow up.
+	+ Type: Text
+	+ Required: True
+* **Your Email**: The address where a reply to the feedback can be sent. Optional so participants can stay anonymous.
+	+ Type: Email
+	+ Required: False
+* **Class Date**: The date of the class the participant attended.
+	+ Type: Date
+	+ Required: True
+* **Instructor**: The name of the instructor who led the class.
+	+ Type: Text
+	+ Required: True
+* **Class Level**: Whether the class was beginner, intermediate, or advanced.
+	+ Type: Select One
+	+ Required: True
+* **Overall Rating**: A rating of the class on a scale from 1 (poor) to 5 (excellent).
+	+ Type: Select One
+	+ Required: True
+* **Class Pacing**: Whether the pace felt too fast, good, or too slow.
+	+ Type: Select One
+	+ Required: False
+* **Difficulty Level**: Whether the difficulty was too easy, just right, or too difficult.
+	+ Type: Select One
+	+ Required: False
+* **Instructor Rating**: A rating of the instructor's guidance and clarity on a scale from 1 (poor) to 5 (excellent).
+	+ Type: Select One
+	+ Required: False
+* **Venue Comfort**: How comfortable the studio space, mats, and equipment were.
+	+ Type: Select One
+	+ Required: False
+* **What Did You Enjoy?**: What the participant liked most about the class.
+	+ Type: Text
+	+ Required: False
+* **What Could Be Improved?**: Suggestions for making the class better.
+	+ Type: Text
+	+ Required: False
+* **Approximate Class Size**: Roughly how many people attended the class.
+	+ Type: Number
+	+ Required: False
+* **Would You Attend Another Class?**: Whether the participant would join another class.
+	+ Type: Select One
+	+ Required: True
+
+## Before Publishing
+
+- Tell participants how their feedback will be used and whether their name will be shared with the instructor. The email field is optional precisely so people can give honest feedback anonymously - keep it that way in your settings.
+- This form collects opinions about class experience only. Do not use it to ask for, or imply, medical advice or health outcomes from yoga - it is not a medical or fitness assessment.
+- Decide and state how long responses are kept and who in the studio can view them, especially since participants may share sensitive personal details in the free-text fields.
+- If feedback will be published or quoted (for example, as testimonials), ask for separate permission rather than assuming the questionnaire allows it.

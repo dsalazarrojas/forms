@@ -1,99 +1,78 @@
-# homemade-mask-order-form - Help Guide
+# Homemade Mask Order Form - Help Guide
 
 ## Purpose
 
-The homemade-mask-order-form is a form used to collect information from customers for order management and fulfillment. It gathers details like customer contact information, order date, time, shipping address, order message, and other relevant order details.
+The Homemade Mask Order Form is used by customers to order hand-sewn fabric masks from a small home-based shop. The shop owner uses it to record who is ordering, which mask style and quantity to make, and how the order will be shipped and paid for. This form collects the customer's contact details, shipping address, mask selection, payment preference, and any special instructions for the order.
 
 ## How To Complete This Form
 
 To complete this form, follow these steps:
 
-1.  Enter your **customer name**, which is your full name that will be used for communication and order management.
-2.  Provide your **phone number**, which will be used for contact purposes.
-3.  Enter the **order date** and **order time** to track the order timeline.
-4.  Input your **shipping address**, which is the location where your order will be delivered.
-5.  Add a brief **order message**, which can be any note or instruction for the order.
-6.  Select your **payment method** from the options provided. This is how you will be paying for the order.
-7.  Choose your **shipping method** from the options provided. This is how the order will be delivered.
-8.  Enter the **order total**, which is the total cost of your order.
-9.  Select the **order status** from the options provided. This is an update on the order's current state.
-10. Enter your **customer notes**, if any additional information or comments are required.
-11.  Input your **order ID**, if provided by the system.
-12.  Enter your **customer title**, if relevant to the order.
-13.  Select the **order type** from the options provided. This could be custom, standard, or premium.
-14.  Enter the **quantity** of the order, if applicable.
-15.  Enter the **price** of the order, if required.
-16.  Input the **product name**, if relevant to the order.
-17.  Enter the **order date added**, if tracking order creation date is needed.
-18.  Enter your **customer name**, to provide a record of the customer's name.
-19.  Enter the **shipping cost**, if this is a part of the order.
-20.  Enter the **tax rate**, if applicable.
-21.  Enter the **total cost**, which is the final cost after tax and shipping.
+1. Enter your **customer name**, which should be your full name so the shop knows who is ordering.
+2. Provide your **customer email** and **phone number** so the shop can send order confirmation and delivery updates.
+3. Enter the **shipping address** where the masks should be delivered.
+4. Set the **order date** to the day the order is placed.
+5. Choose the **mask type** you want from the available styles.
+6. Enter the **quantity** of masks and the **price** per mask.
+7. Select a **payment method** so the order can be finalized.
+8. Choose a **shipping method** so the shop knows how to send the order.
+9. Add the **shipping cost** and **tax rate** if they apply, and confirm the **total cost**.
+10. Optionally add an **order message** with notes or fabric instructions.
+11. Record the **order time**, the **assigned to**, and the **order status** for the shop's fulfillment workflow.
 
 ## Field-by-Field Explanation
 
-### Customer Name (<span class="code">customer\_name</span>): 
-Enter your full name for order management and communication purposes.
+### Customer Name (<span class="code">customer\_name</span>):
+Your full name so we know who is placing this order.
 
-### Phone Number (<span class="code">phone\_number</span>): 
-Input your phone number for communication and contact purposes.
+### Customer Email (<span class="code">customer\_email</span>):
+The address where order confirmation and shipping updates are sent.
 
-### Order Date (<span class="code">order\_date</span>): 
-Enter the date of the order for tracking and timeline purposes.
+### Phone Number (<span class="code">phone\_number</span>):
+The best number to reach the customer about the order.
 
-### Order Time (<span class="code">order\_time</span>): 
-Enter the time of the order for tracking and timeline purposes.
+### Shipping Address (<span class="code">shipping\_address</span>):
+Full street address including city, state, and ZIP code.
 
-### Shipping Address (<span class="code">shipping\_address</span>): 
-Enter the address where the order will be delivered.
+### Order Date (<span class="code">order\_date</span>):
+The day the order was placed.
 
-### Order Message (<span class="code">order\_message</span>): 
-Add a note or instruction for the order.
+### Mask Type (<span class="code">mask\_type</span>):
+The style of homemade mask being ordered.
 
-### Order Total (<span class="code">order\_total</span>): 
-Enter the total cost of the order.
+### Quantity (<span class="code">quantity</span>):
+How many masks in this order.
 
-### Payment Method (<span class="code">payment\_method</span>): 
-Select how you will be paying for the order.
+### Price (<span class="code">price</span>):
+Cost per mask, before tax and shipping.
 
-### Shipping Method (<span class="code">shipping\_method</span>): 
-Choose how the order will be delivered.
+### Payment Method (<span class="code">payment\_method</span>):
+How the order will be paid for.
 
-### Order Status (<span class="code">order\_status</span>): 
-Select the current status of the order.
+### Shipping Method (<span class="code">shipping\_method</span>):
+How the order will be delivered.
 
-### Customer Notes (<span class="code">customer\_notes</span>): 
-Input any additional information or comments for the order.
+### Shipping Cost (<span class="code">shipping\_cost</span>):
+Delivery charge applied to the order, if any.
 
-### Order ID (<span class="code">order\_id</span>): 
-Enter the system-generated order ID, if provided.
+### Tax Rate (<span class="code">tax\_rate</span>):
+Sales tax percentage applied to the order, if your region charges it.
 
-### Customer Title (<span class="code">customer\_title</span>): 
-Enter a title or designation for the customer, if required.
+### Total Cost (<span class="code">total\_cost</span>):
+Final amount due after taxes and shipping.
 
-### Order Type (<span class="code">order\_type</span>): 
-Select the type of the order, such as custom, standard, or premium.
+### Order Message (<span class="code">order\_message</span>):
+Any notes, gift requests, or fabric instructions from the customer.
 
-### Quantity (<span class="code">quantity</span>): 
-Enter the quantity of the order, if applicable.
+### Order Time (<span class="code">order\_time</span>):
+The time of day the order was placed, if recorded.
 
-### Price (<span class="code">price</span>): 
-Enter the price of the order, if required.
+### Assigned To (<span class="code">assigned\_to</span>):
+The teammate responsible for preparing or shipping the order.
 
-### Product Name (<span class="code">product\_name</span>): 
-Enter the name of the product or item being ordered.
+### Order Status (<span class="code">order\_status</span>):
+Current stage of the order in the fulfillment process.
 
-### Order Date Added (<span class="code">order\_date\_added</span>): 
-Enter the date the order was created, for tracking.
+## Before publishing
 
-### Customer Name (<span class="code">customer\_name</span>): 
-Enter the customer's name for record-keeping and communication.
-
-### Shipping Cost (<span class="code">shipping\_cost</span>): 
-Enter the shipping cost of the order, if applicable.
-
-### Tax Rate (<span class="code">tax\_rate</span>): 
-Enter the tax rate applied to the order, if applicable.
-
-### Total Cost (<span class="code">total\_cost</span>): 
-Enter the final cost after tax and shipping.
+Confirm the mask styles you list actually match the machines you can sew, and that the price, shipping cost, and tax rate fields reflect your real rates before customers start ordering. If you sell to regions with sales tax, verify you are collecting and remitting the correct rate. Fabric masks made at home are not medical-grade PPE unless you label and test them as such, so do not describe any mask here as an N95 or a medical device. If you process credit card payments, make sure you store card details only through a PCI-compliant payment provider and never in this form. Test a sample order end to end, including the confirmation email and tracking step, before linking the form to your shop page.

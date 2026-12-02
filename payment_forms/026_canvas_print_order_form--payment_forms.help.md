@@ -1,6 +1,6 @@
 # Canvas Print Order Form - Help Guide
 ## Purpose
-The Canvas Print Order Form is a critical step in creating a custom canvas print order. This form collects essential information about the user, canvas specifications, and image details to ensure accurate and timely production of the order.
+The Canvas Print Order Form lets customers order a custom canvas print by specifying size, material, finish, and delivery details in one place. Print shops and framing studios use the responses to produce and ship the order without back-and-forth emails. It collects the customer's contact and shipping information, canvas dimensions and quantity, material and finish choices, and the image details needed for production.
 
 ## How To Complete This Form
 
@@ -100,3 +100,10 @@ Confirm your order and agree to the terms and conditions.
 * Double-check all fields for accuracy before submitting.
 * Use clear and concise answers to ensure easy production.
 * If you have any questions or concerns, contact us.
+
+## Before publishing
+- Confirm every material, weight, finish, and stretching option in this form matches what you actually stock and print — remove any option your shop does not offer so customers are not promised something you cannot produce.
+- Review the order-confirmation statement and your terms before going live; if you charge per square inch or add fees for lamination or wrapping, link to current pricing rather than stating a price that can go stale.
+- Set up a proofing workflow before launch: decide whether orders with "Need Color Corrections? = Yes" go through a review step, and document your color-matching guarantee so you do not overpromise on screen-to-print color accuracy.
+- Add a note or link stating that customers must own the rights to the images they upload, and keep delivery addresses on file only as long as your privacy policy allows.
+- Make sure someone is assigned to check submissions daily — canvas orders that sit unprocessed can produce same-week fulfillment complaints.

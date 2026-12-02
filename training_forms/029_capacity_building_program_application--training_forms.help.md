@@ -1,6 +1,6 @@
 # Capacity Building Program Application - Help Guide
 ## Purpose
-The Capacity Building Program Application form is designed to gather information about your personal and professional background, educational qualifications, and motivations for applying to the program. This information will help us understand your fit for the program and guide our selection process.
+The Capacity Building Program Application is for professionals who want to join a structured training program to strengthen their skills in areas such as leadership, project management, or digital skills. It is used by the program's selection team to understand each applicant's background and fit. The form collects your contact details, education and work history, the specific program you're applying for, and your motivations and goals for joining.
 
 ## How To Complete This Form
 1. Fill out the form in English (all text fields require English language).
@@ -11,29 +11,34 @@ The Capacity Building Program Application form is designed to gather information
 
 ## Field-by-Field Explanation
 
-* **-- Capacity Building Program Application --** (Note): This is the title header for the form.
-* **Apply now for our comprehensive capacity building program. This application helps us understand your background and program goals.** (Note): A brief introduction to the form and its purpose.
-* **First Name** (`first_name`, required/optional): Enter your first name.
-* **Last Name** (`last_name`, required/optional): Enter your last name.
-* **Date of Birth** (`date_of_birth`, required/optional): Enter your date of birth in the format `YYYY-MM-DD`.
-* **Gender** (`gender`, optional): Select your gender.
-* **Email Address** (`email_address`, required/optional): Enter your valid email address.
-* **Phone Number** (`phone_number`, required/optional): Enter your phone number.
-* **Street Address** (`address`, required/optional): Enter your street address.
-* **City** (`city`, required/optional): Enter your city.
-* **State/Province** (`state`, required/optional): Enter your state or province.
-* **Country** (`country`, required/optional): Enter your country.
-* **Highest Level of Education** (`highest_education`, required/optional): Select your highest level of education.
+* **First Name** (`first_name`, required): Enter your first name.
+* **Last Name** (`last_name`, required): Enter your last name.
+* **Date of Birth** (`date_of_birth`, required): Enter your date of birth in the format `YYYY-MM-DD`.
+* **Gender** (`gender`, optional): Select your gender, or skip this question if you prefer not to say.
+* **Email Address** (`email_address`, required): Enter a valid email address where we can reach you.
+* **Phone Number** (`phone_number`, required): Enter your phone number.
+* **Street Address** (`address`, required): Enter your street address.
+* **City** (`city`, required): Enter your city.
+* **State/Province** (`state`, required): Enter your state or province.
+* **Country** (`country`, required): Enter your country.
+* **Highest Level of Education** (`highest_education`, required): Select your highest level of education.
 * **Field of Study** (`field_of_study`, optional): Enter your area of study.
-* **Educational Institution** (`institution`, optional): Enter your school or university name.
-* **Current Position/Title** (`current_position`, required/optional): Enter your current job title.
-* **Current Organization** (`organization`, required/optional): Enter your current company or organization name.
-* **Years of Professional Experience** (`years_experience`, required/optional): Enter your total years of professional experience.
-* **Primary Work Sector** (`sector`, required/optional): Select your primary work sector.
-* **Key Skills and Competencies** (`key_skills`, required/optional): Describe your main skills.
-* **Which capacity building program are you applying for?** (`program_choice`, required/optional): Select the program you are applying for.
-* **Preferred Program Start Date** (`program_start_date`, required/optional): Enter the date you would like to start the program.
-* **Available Time Commitment** (`program_duration`, required/optional): Select your available time commitment.
-* **Why are you applying for this program?** (`motivation`, required/optional): Describe your motivation for applying.
-* **What do you hope to achieve through this program?** (`goals`, required/optional): Describe your goals.
-* **How will you apply what you learn?** (`expected_outcomes`, required/optional): Describe how you will use the knowledge gained from the program.
+* **Educational Institution** (`institution`, optional): Enter the name of your school or university.
+* **Current Position/Title** (`current_position`, required): Enter your current job title.
+* **Current Organization** (`organization`, required): Enter your current company or organization name.
+* **Years of Professional Experience** (`years_experience`, required): Enter your total years of professional experience.
+* **Primary Work Sector** (`sector`, required): Select your primary work sector.
+* **Key Skills and Competencies** (`key_skills`, required): Describe your main skills and competencies.
+* **Which capacity building program are you applying for?** (`program_choice`, required): Select the program you are applying for.
+* **Preferred Program Start Date** (`program_start_date`, required): Enter the date you would like to start the program.
+* **Available Time Commitment** (`program_duration`, required): Select the amount of time you can commit to the program.
+* **Why are you applying for this program?** (`motivation`, required): Describe your motivation for applying.
+* **What do you hope to achieve through this program?** (`goals`, required): Describe the goals you want to reach.
+* **How will you apply what you learn?** (`expected_outcomes`, required): Describe how you will use the knowledge gained from the program.
+
+## Before Publishing
+
+- Review your eligibility requirements and enrollment capacity before launch, and make sure the program options in this form match the programs you actually offer this term.
+- Decide who will review applications and how long applicant data (including date of birth and address) will be kept. Only collect the date of birth if it is genuinely required for eligibility; otherwise consider making it optional to reduce sensitive data collection.
+- Communicate the selection process on the form or a linked page: application deadline, how decisions are made, and how applicants will be notified.
+- Confirm whether the program has a fee and say so up front, so applicants aren't surprised during the selection or enrollment stage.

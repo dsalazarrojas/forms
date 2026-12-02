@@ -1,87 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: regenerative_farming_program_registration
+    title: Regenerative Farming Program Registration
     pages:
     - id: 1
-      name: program_title
-      label: Form Title
-      hint: null
+      name: farmer_name
+      label: Farmer Name
+      hint: Enter your name as it appears on official documents.
       type: text
       options: []
       required: true
     - id: 2
-      name: farmer_name
-      label: Farmer Name
-      hint: null
-      type: text
+      name: farm_details
+      label: Farm Details
+      hint: Describe your farm, including its location, primary crops or livestock, and any current practices.
+      type: note
       options: []
       required: true
     - id: 3
-      name: farm_details
-      label: Farm Details
-      hint: null
-      type: text
-      options: []
+      name: farm_size
+      label: Farm Size
+      hint: Select the approximate size of your farm.
+      type: select_one
+      options:
+      - Less than 5 acres
+      - 5-10 acres
+      - 10-50 acres
+      - More than 50 acres
       required: true
     - id: 4
       name: experience_level
-      label: Experience Level
-      hint: null
+      label: Farming Experience
+      hint: Select how long you have been farming.
       type: select_one
       options:
       - 0-5 years
       - 6-15 years
       - More than 15 years
-      required: false
+      required: true
     - id: 5
       name: program_type
-      label: Program Type
-      hint: null
+      label: Program Focus
+      hint: Choose the program focus you are most interested in.
       type: select_one
       options:
-      - Soil
+      - Soil Health
       - Crop
       - Animal
       - Integrated
-      required: false
+      required: true
     - id: 6
-      name: farm_size
-      label: Farm Size
-      hint: null
-      type: select_one
-      options:
-      - Less than 5 acres
-      - 5-10 acres
-      - More than 10 acres
-      required: false
-    - id: 7
       name: email
       label: Email
-      hint: farmer@example.com
+      hint: We will send program updates and session schedules to this address.
       type: email
       options: []
       required: true
-    - id: 8
+    - id: 7
       name: phone
       label: Phone
-      hint: null
+      hint: A number where the program team can reach you.
       type: text
       options: []
       required: true
-    - id: 9
-      name: consent
-      label: Consent
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 10
+    - id: 8
       name: agreement
-      label: Agreement
-      hint: null
-      type: select_multiple
+      label: Program Agreement
+      hint: You must agree to the program's participation terms to register.
+      type: select_one
       options:
       - I agree
-      - I do not agree
+      - I have questions before agreeing
+      required: true
+    - id: 9
+      name: questions
+      label: Questions or Comments
+      hint: Tell the program team anything you would like them to know before you start.
+      type: note
+      options: []
       required: false

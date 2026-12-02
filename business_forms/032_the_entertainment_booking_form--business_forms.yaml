@@ -4,189 +4,126 @@ inputSchema:
     title: The Entertainment Booking Form
     pages:
     - id: 1
-      name: entertainment_agreement_form
-      label: entertainment_agreement_form
-      hint: null
-      type: note
+      name: event_organizer_name
+      label: Event Organizer Name
+      hint: Your full name or the name of the organization making the booking.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: email
-      label: email
-      hint: null
+      name: event_organizer_email
+      label: Contact Email
+      hint: The email address where we can send the booking confirmation and details.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: event_organizer_phone
+      label: Contact Phone
+      hint: A phone number in case we need to reach you about the booking.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: event_name
+      label: Event Name
+      hint: The name of the event, if it has one.
+      type: text
       options: []
       required: false
     - id: 5
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: event_type
+      label: Event Type
+      hint: What kind of event are you booking entertainment for?
+      type: select_one
+      options:
+      - Corporate Event
+      - Private Party
+      - Wedding
+      - School Event
+      - Festival
+      - Concert
+      - Other
+      required: true
     - id: 6
-      name: select_one
-      label: select_one
-      hint: null
+      name: entertainment_type
+      label: Type Of Entertainment
+      hint: Which type of entertainment would you like to book?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Live Band
+      - DJ
+      - Magician
+      - Comedian
+      - Acrobat Or Performer
+      - MC Or Host
+      - Other
+      required: true
     - id: 7
-      name: select_multiple
-      label: select_multiple
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: decimal
-      label: decimal
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: integer
-      label: integer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: text
-      label: text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: text
-      label: text_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: select_one
-      label: select_one_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: select_multiple
-      label: select_multiple_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: decimal
-      label: decimal_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: integer
-      label: integer_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: text
-      label: text_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: text
-      label: text_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: date
-      label: date_2
-      hint: null
+      name: event_date
+      label: Event Date
+      hint: The date of the event.
       type: date
       options: []
-      required: false
-    - id: 19
-      name: time
-      label: time_2
-      hint: null
+      required: true
+    - id: 8
+      name: event_start_time
+      label: Event Start Time
+      hint: The time the event is scheduled to start.
+      type: time
+      options: []
+      required: true
+    - id: 9
+      name: event_end_time
+      label: Event End Time
+      hint: The time the event is expected to end.
       type: time
       options: []
       required: false
-    - id: 20
-      name: email
-      label: email_2
-      hint: null
-      type: email
+    - id: 10
+      name: event_location
+      label: Event Location
+      hint: The venue name and address where the entertainment will perform.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: expected_attendees
+      label: Expected Number Of Attendees
+      hint: How many people are expected to attend.
+      type: number
       options: []
       required: false
-    - id: 21
-      name: phone
-      label: phone_2
-      hint: null
+    - id: 12
+      name: performance_duration
+      label: Performance Duration
+      hint: How long should the entertainment perform?
+      type: select_one
+      options:
+      - Under 1 Hour
+      - 1-2 Hours
+      - 2-4 Hours
+      - Full Day
+      - Flexible
+      required: true
+    - id: 13
+      name: booking_budget
+      label: Booking Budget
+      hint: Your budget in dollars for the entertainment.
+      type: number
+      options: []
+      required: false
+    - id: 14
+      name: special_requirements
+      label: Special Requirements
+      hint: Any special requests, such as sound or lighting needs, setup time, stage space, or accessibility accommodations.
       type: text
       options: []
       required: false
-    - id: 22
-      name: select_one
-      label: select_one_3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: select_multiple
-      label: select_multiple_3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: decimal
-      label: decimal_3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: integer
-      label: integer_3
-      hint: null
-      type: number
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else we should know about your event.
+      type: text
       options: []
       required: false

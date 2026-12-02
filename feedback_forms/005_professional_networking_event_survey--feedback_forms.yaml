@@ -1,75 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: professional networking event survey
+    title: Professional Networking Event Attendee Feedback Survey
     pages:
     - id: 1
-      name: event_type
-      label: Event type
-      hint: null
+      name: attendee_name
+      label: What is your name?
+      hint: First and last name, so we can connect your feedback to your registration.
       type: text
       options: []
       required: false
     - id: 2
-      name: attendee_name
-      label: Attendee name
-      hint: null
-      type: text
+      name: email_address
+      label: What is your email address?
+      hint: Used only if we need to follow up on something you wrote.
+      type: email
       options: []
       required: false
     - id: 3
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
+      name: event_format
+      label: Which part of the event did you attend?
+      hint: Select the session that best describes your visit.
+      type: select_one
+      options:
+      - Breakfast mixer
+      - Evening reception
+      - Industry talk and Q&A
+      - Speed networking
+      - Multiple sessions
       required: false
     - id: 4
-      name: suggestions
-      label: Suggestions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: event_score
-      label: Event score
-      hint: null
+      name: overall_rating
+      label: Overall, how would you rate the event?
+      hint: Enter a number from 1 (poor) to 5 (outstanding).
       type: number
       options: []
+      required: true
+    - id: 5
+      name: networking_quality
+      label: How would you rate the quality of the professional connections you made?
+      hint: Consider relevance of other attendees and how introductions were facilitated.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
       required: false
     - id: 6
-      name: networking_score
-      label: Networking score
-      hint: null
-      type: number
-      options: []
+      name: organization_rating
+      label: How well organized was the event?
+      hint: Check-in, timing, signage, venue layout, and flow between activities.
+      type: select_one
+      options:
+      - Very well organized
+      - Well organized
+      - Adequate
+      - Poorly organized
       required: false
     - id: 7
-      name: overall_score
-      label: Overall score
-      hint: null
-      type: number
-      options: []
+      name: connections_made
+      label: Did you leave with at least one useful new contact?
+      hint: A contact you genuinely expect to follow up with.
+      type: select_one
+      options:
+      - Yes, several
+      - Yes, one or two
+      - Not yet
       required: false
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
+      name: future_topics
+      label: What topics, formats, or speakers would you like at future events?
+      hint: Specific suggestions are easiest for us to act on.
       type: text
       options: []
       required: false
     - id: 9
-      name: email_address
-      label: Email address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone_number
-      label: Phone number
-      hint: null
+      name: additional_comments
+      label: Any other comments about the event?
+      hint: Anything that worked well or should change next time.
       type: text
       options: []
       required: false

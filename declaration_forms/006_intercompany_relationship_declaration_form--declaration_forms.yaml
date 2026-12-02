@@ -4,193 +4,80 @@ inputSchema:
     title: Intercompany Relationship Declaration Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on company records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: position
-      label: Position
-      hint: null
+      label: Position / Job Title
+      hint: Enter the role you hold within the company.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: Use your company email address so we can reach you about this declaration.
       type: email
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 4
       name: company
-      label: Company
-      hint: null
+      label: Company / Department
+      hint: Enter the department or business unit you belong to.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: relationship_type
+      label: Relationship Type
+      hint: Choose the option that best describes the party you are declaring a relationship with.
+      type: select_one
+      options:
+      - Business Partner
+      - Client
+      - Supplier / Vendor
+      - Colleague
+      - Family Member
+      - Other
+      required: true
+    - id: 6
+      name: related_party
+      label: Related Party Name
+      hint: Enter the name of the person or organization this relationship involves.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: job_title
-      label: Job Title
-      hint: null
+      name: relationship_details
+      label: Relationship Details
+      hint: Briefly describe how you are connected to the related party, such as the nature of your dealings with them.
       type: text
       options: []
       required: false
     - id: 8
-      name: relationship_type
-      label: Relationship Type
-      hint: null
-      type: select_one
-      options:
-      - Business Partner
-      - Client
-      - Colleague
-      - Other
-      required: false
-    - id: 9
-      name: related_party
-      label: Related Party
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: percentage_owned
-      label: Percentage Owned
-      hint: null
+      label: Ownership Percentage
+      hint: If the related party holds an ownership or financial interest in the company, enter the percentage (0-100). Leave blank if not applicable.
       type: number
       options: []
       required: false
-    - id: 11
+    - id: 9
       name: declaration_date
       label: Declaration Date
-      hint: null
+      hint: Enter the date you are completing this declaration.
       type: date
       options: []
-      required: false
-    - id: 12
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: submission_status
-      label: Submission Status
-      hint: null
+      required: true
+    - id: 10
+      name: declaration_confirmed
+      label: I Confirm the Declaration
+      hint: Select Yes to confirm the information above is accurate and complete to the best of your knowledge.
       type: select_one
       options:
-      - Pending
-      - Approved
-      - Rejected
-      required: false
-    - id: 14
-      name: submitter
-      label: Submitter
-      hint: null
-      type: select_one
-      options:
-      - User
-      - Manager
-      - Other
-      required: false
-    - id: 15
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: declaration_notes
-      label: Declaration Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submission_notes
-      label: Submission Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: declaration_signed
-      label: Declaration Signed?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitter_relationship_type
-      label: Submitter Relationship Type
-      hint: null
-      type: select_one
-      options:
-      - Business Partner
-      - Client
-      - Colleague
-      - Other
-      required: false
-    - id: 22
-      name: related_party_email
-      label: Related Party Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: related_party_phone
-      label: Related Party Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: declaration_date
-      label: Declaration Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true

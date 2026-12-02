@@ -6,279 +6,279 @@ inputSchema:
     - id: 1
       name: patient_name
       label: Patient Full Name
-      hint: null
+      hint: Enter the full name of the person being screened.
       type: text
       options: []
       required: true
     - id: 2
       name: patient_dob
       label: Date of Birth
-      hint: null
+      hint: Select the patient's date of birth.
       type: date
       options: []
       required: true
     - id: 3
       name: patient_id
       label: Patient ID or Medical Record Number
-      hint: null
+      hint: Enter the patient ID or medical record number, if available.
       type: text
       options: []
       required: false
     - id: 4
       name: screening_date
       label: Screening Date
-      hint: null
+      hint: Select the date the screening is being completed.
       type: date
       options: []
       required: true
     - id: 5
       name: screening_section
       label: -- Pre-Screening Questions --
-      hint: null
+      hint: Answer each question honestly. This screening records the patient's history; it does not replace the judgement of a qualified healthcare provider.
       type: note
       options: []
       required: false
     - id: 6
       name: severe_allergies
       label: History of severe allergic reactions
-      hint: Anaphylaxis to vaccines or medications
+      hint: Select "Yes" if the patient has a history of severe allergic reactions, such as anaphylaxis to vaccines or medications.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: allergic_components
       label: Known allergies to vaccine components
-      hint: Polyethylene glycol, polysorbate
+      hint: Select "Yes" if the patient is known to be allergic to any vaccine component, such as polyethylene glycol or polysorbate.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 8
       name: current_illness
       label: Currently ill with fever or acute illness
-      hint: null
+      hint: Select "Yes" if the patient currently has a fever or an acute illness.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
       name: myocarditis_history
       label: History of myocarditis or pericarditis
-      hint: null
+      hint: Select "Yes" if the patient has a history of myocarditis or pericarditis.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
       name: seizure_disorder
       label: Seizure disorder or neurological condition
-      hint: null
+      hint: Select "Yes" if the patient has a seizure disorder or other neurological condition.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: immunocompromised_section
       label: -- Immune Status --
-      hint: null
+      hint: These questions help determine whether the patient's immune status affects vaccination.
       type: note
       options: []
       required: false
     - id: 12
       name: immunocompromised
       label: Severely immunocompromised
-      hint: HIV, cancer treatment, transplant
+      hint: Select "Yes" if the patient is severely immunocompromised, such as from HIV, cancer treatment, or a transplant.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 13
       name: immunosuppressive_therapy
       label: Currently on immunosuppressive therapy
-      hint: null
+      hint: Select "Yes" if the patient is currently taking immunosuppressive therapy.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 14
       name: blood_disorder_section
       label: -- Blood and Coagulation --
-      hint: null
+      hint: These questions cover bleeding and blood-clotting conditions.
       type: note
       options: []
       required: false
     - id: 15
       name: blood_clotting_disorder
       label: History of blood clotting disorders
-      hint: null
+      hint: Select "Yes" if the patient has a history of blood clotting disorders.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 16
       name: anticoagulant_therapy
       label: Currently taking anticoagulants or blood thinners
-      hint: null
+      hint: Select "Yes" if the patient is currently taking anticoagulants or blood thinners.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 17
       name: thrombocytopenia
       label: Thrombocytopenia or low platelet count
-      hint: null
+      hint: Select "Yes" if the patient has thrombocytopenia or a low platelet count.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 18
       name: pregnancy_section
       label: -- Pregnancy and Reproduction --
-      hint: null
+      hint: These questions apply to patients who are pregnant or breastfeeding.
       type: note
       options: []
       required: false
     - id: 19
       name: pregnant
       label: Currently pregnant
-      hint: null
+      hint: Select "Yes" if the patient is currently pregnant.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       - Not applicable
       required: true
     - id: 20
       name: breastfeeding
       label: Currently breastfeeding
-      hint: null
+      hint: Select "Yes" if the patient is currently breastfeeding.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not applicable
       required: true
     - id: 21
       name: recent_vaccine_section
       label: -- Recent Vaccinations --
-      hint: null
+      hint: Record any vaccines received in the past four weeks.
       type: note
       options: []
       required: false
     - id: 22
       name: recent_live_vaccine
       label: Recently received live vaccine
-      hint: Within past 4 weeks
+      hint: Select "Yes" if the patient received a live vaccine within the past four weeks.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
       name: recent_live_vaccine_date
       label: If yes, date of live vaccine
-      hint: null
+      hint: If the patient received a live vaccine, select the date it was given.
       type: date
       options: []
       required: false
     - id: 24
       name: prior_covid_vaccine_section
       label: -- Prior COVID Vaccination --
-      hint: null
+      hint: Record the patient's prior COVID-19 vaccination history.
       type: note
       options: []
       required: false
     - id: 25
       name: prior_covid_vaccine
       label: Previously received COVID-19 vaccine
-      hint: null
+      hint: Select "Yes" if the patient previously received a COVID-19 vaccine.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 26
       name: prior_vaccine_type
       label: If yes, vaccine type
-      hint: null
+      hint: If the patient received a COVID-19 vaccine, enter the vaccine type, if known.
       type: text
       options: []
       required: false
     - id: 27
       name: prior_vaccine_date
       label: Date of prior vaccine
-      hint: null
+      hint: If the patient received a COVID-19 vaccine, select the date of the most recent dose.
       type: date
       options: []
       required: false
     - id: 28
       name: prior_severe_reaction
       label: Severe reaction to prior COVID vaccine
-      hint: null
+      hint: Select "Yes" if the patient had a severe reaction to a prior COVID-19 vaccine.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 29
       name: covid_history_section
       label: -- COVID-19 History --
-      hint: null
+      hint: Record the patient's history of COVID-19 illness.
       type: note
       options: []
       required: false
     - id: 30
       name: prior_covid
       label: Prior COVID-19 diagnosis
-      hint: null
+      hint: Select "Yes" if the patient has previously been diagnosed with COVID-19.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 31
       name: covid_diagnosis_date
       label: If yes, date of diagnosis
-      hint: null
+      hint: If the patient was diagnosed with COVID-19, select the date of the diagnosis, if known.
       type: date
       options: []
       required: false
     - id: 32
       name: current_covid_infection
       label: Currently positive or have active COVID-19
-      hint: null
+      hint: Select "Yes" if the patient currently has an active COVID-19 infection.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 33
       name: screening_conclusion_section
       label: -- Screening Conclusion --
-      hint: null
+      hint: This section is completed by the healthcare provider after reviewing the answers.
       type: note
       options: []
       required: false
     - id: 34
       name: screening_result
       label: Pre-screening Result
-      hint: To be completed by healthcare provider
+      hint: Select the result determined by the qualified healthcare provider. This screening does not replace the provider's clinical judgement.
       type: select_one
       options:
       - Approved - safe to vaccinate
@@ -289,14 +289,14 @@ inputSchema:
     - id: 35
       name: provider_name
       label: Healthcare Provider Name
-      hint: null
+      hint: Enter the name of the healthcare provider completing the screening.
       type: text
       options: []
       required: false
     - id: 36
       name: screening_notes
       label: Screening Notes or Comments
-      hint: null
+      hint: Enter any additional notes or observations from the healthcare provider.
       type: text
       options: []
       required: false

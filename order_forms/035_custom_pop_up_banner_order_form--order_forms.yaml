@@ -1,204 +1,201 @@
 inputSchema:
   type: object
   properties:
-    title: custom_pop_up_banner_order_form
+    title: Custom Pop-Up Banner Order Form
     pages:
     - id: 1
       name: banner_type
       label: Banner Type
-      hint: null
+      hint: The type of banner display you want to order.
       type: select_one
       options:
-      - banner type 1
-      - banner type 2
-      - banner type 3
+      - Roll-Up Banner
+      - Pop-Up Display
+      - Feather Flag
+      - Backdrop Banner
       required: true
     - id: 2
       name: banner_size
-      label: banner_size
-      hint: null
-      type: number
+      label: Banner Size
+      hint: Dimensions of the banner, for example 3 x 6 feet.
+      type: text
       options: []
       required: true
     - id: 3
       name: order_type
       label: Order Type
-      hint: null
+      hint: Whether this is a brand-new order or a reorder of a previous design.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - New Order
+      - Reorder
+      - Rush Order
       required: true
     - id: 4
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Full name of the person or business placing the order.
       type: text
       options: []
       required: true
     - id: 5
       name: customer_email
       label: Customer Email
-      hint: null
+      hint: Email address for order confirmation and updates.
       type: email
       options: []
       required: true
     - id: 6
       name: customer_phone
       label: Customer Phone
-      hint: null
+      hint: Best phone number to reach the customer.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
       name: banner_text
       label: Banner Text
-      hint: null
+      hint: The exact text you want printed on the banner.
       type: text
       options: []
       required: true
     - id: 8
       name: background_color
-      label: background_color
-      hint: null
+      label: Background Color
+      hint: The background color of the banner.
       type: select_one
       options:
-      - blue
-      - green
-      - purple
+      - Blue
+      - Green
+      - Purple
+      - Black
+      - White
       required: true
     - id: 9
       name: font_family
-      label: font_family
-      hint: null
+      label: Font Family
+      hint: The font used for the banner text.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Arial
+      - Helvetica
+      - Times New Roman
+      - Verdana
       required: true
     - id: 10
       name: font_size
-      label: font_size
-      hint: null
+      label: Font Size
+      hint: Font size for the banner text in points.
       type: number
       options: []
       required: true
     - id: 11
       name: font_color
-      label: font_color
-      hint: null
+      label: Font Color
+      hint: The color of the banner text.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Black
+      - White
+      - Red
+      - Blue
       required: true
     - id: 12
       name: border_width
-      label: border_width
-      hint: null
+      label: Border Width
+      hint: Width of the banner border in pixels, if the design has one.
       type: number
       options: []
-      required: true
+      required: false
     - id: 13
       name: order_description
       label: Order Description
-      hint: null
+      hint: Additional details about the banner or the order.
       type: text
       options: []
-      required: true
+      required: false
     - id: 14
       name: order_price
       label: Order Price
-      hint: null
+      hint: Price per banner.
       type: number
       options: []
       required: true
     - id: 15
       name: order_quantity
       label: Order Quantity
-      hint: null
+      hint: Number of banners to produce.
       type: number
       options: []
       required: true
     - id: 16
       name: order_notes
       label: Order Notes
-      hint: null
+      hint: Special instructions for production or delivery.
       type: text
       options: []
-      required: true
+      required: false
     - id: 17
       name: order_date
       label: Order Date
-      hint: null
+      hint: The date the order was placed.
       type: date
       options: []
       required: true
     - id: 18
       name: assigned_to
       label: Assigned To
-      hint: null
+      hint: The team handling this order.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
+      - Production Team
+      - Design Team
+      - Shipping Team
+      required: false
     - id: 19
       name: submitted_by
       label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
+      hint: Name of the person who submitted the order.
+      type: text
+      options: []
+      required: false
     - id: 20
       name: submission_date
       label: Submission Date
-      hint: null
-      type: time
+      hint: The date the order was submitted.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 21
       name: status
       label: Status
-      hint: null
+      hint: Current status of the order.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
+      - Pending
+      - In Production
+      - Shipped
+      - Delivered
+      - Cancelled
+      required: false
     - id: 22
       name: status_date
       label: Status Date
-      hint: null
+      hint: The date the status was last updated.
       type: date
       options: []
-      required: true
+      required: false
     - id: 23
       name: status_time
       label: Status Time
-      hint: null
+      hint: The time the status was last updated.
       type: time
       options: []
-      required: true
+      required: false
     - id: 24
       name: status_note
       label: Status Note
-      hint: null
+      hint: Notes about the latest status update.
       type: text
       options: []
-      required: true
-    - id: 25
-      name: status_note
-      label: Status Note
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

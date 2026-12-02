@@ -1,189 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: life_insurance_records_release_form
+    title: Life Insurance Records Release Form
     pages:
     - id: 1
-      name: form_type
-      label: What type of life insurance
-      hint: null
-      type: select_one
-      options:
-      - Term Life
-      - Whole Life'
-      - Other'
-      required: false
-    - id: 2
       name: policy_holder_name
       label: Policy Holder Name
-      hint: null
+      hint: Full name of the policy holder whose records will be released.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: policy_holder_dob
+      label: Policy Holder Date of Birth
+      hint: Date of birth of the policy holder, in MM/DD/YYYY format.
+      type: date
+      options: []
+      required: true
     - id: 3
       name: policy_holder_address
       label: Policy Holder Address
-      hint: null
+      hint: Current mailing address of the policy holder.
       type: text
       options: []
       required: false
     - id: 4
-      name: policy_holder_dob
-      label: Policy Holder Date of Birth
-      hint: null
-      type: date
+      name: policy_holder_phone
+      label: Policy Holder Phone
+      hint: Phone number of the policy holder.
+      type: text
       options: []
       required: false
     - id: 5
-      name: policy_holder_phone
-      label: Policy Holder Phone
-      hint: 'Format: (XXX) XXX-XXXX'
+      name: policy_owner_name
+      label: Policy Owner Name
+      hint: Full name of the policy owner, if different from the policy holder.
       type: text
       options: []
       required: false
     - id: 6
-      name: policy_type
-      label: Type of Policy
-      hint: null
+      name: policy_number
+      label: Policy Number
+      hint: Life insurance policy number, if you have it.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: form_type
+      label: Type of Life Insurance
+      hint: What type of life insurance policy does this release apply to?
       type: select_one
       options:
       - Term Life
-      - Whole Life'
-      - Other'
-      required: false
-    - id: 7
-      name: policy_amount
-      label: Policy Amount
-      hint: null
-      type: number
-      options: []
-      required: false
+      - Whole Life
+      - Other
+      required: true
     - id: 8
-      name: policy_effective_date
-      label: Policy Effective Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: policy_end_date
-      label: Policy End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
       name: policy_status
       label: Policy Status
-      hint: null
+      hint: Current status of the policy, if known.
       type: select_one
       options:
       - Active
       - Inactive
-      - Canceled'
+      - Canceled
+      required: false
+    - id: 9
+      name: authorized_recipient_name
+      label: Recipient of Records
+      hint: Name of the person or organization authorized to receive the records.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: authorized_recipient_title
+      label: Recipient Title
+      hint: Title or role of the recipient, if the recipient is a person.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: policy_owner_name
-      label: Policy Owner Name
-      hint: null
+      name: authorized_recipient_phone
+      label: Recipient Phone
+      hint: Phone number of the recipient.
       type: text
       options: []
       required: false
     - id: 12
-      name: policy_owner_address
-      label: Policy Owner Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: policy_owner_dob
-      label: Policy Owner Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: policy_owner_phone
-      label: Policy Owner Phone
-      hint: 'Format: (XXX) XXX-XXXX'
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: policy_holder_signature
-      label: Policy Holder Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: policy_owner_signature
-      label: Policy Owner Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: policy_holder_signature_date
-      label: Policy Holder Signature Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: policy_owner_signature_date
-      label: Policy Owner Signature Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: authorized_person_name
-      label: Authorized Person Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: authorized_person_title
-      label: Authorized Person Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: authorized_person_phone
-      label: Authorized Person Phone
-      hint: 'Format: (XXX) XXX-XXXX'
-      type: text
-      options: []
-      required: false
-    - id: 22
       name: authorization_date
       label: Authorization Date
-      hint: null
+      hint: Date this authorization is being signed.
       type: date
       options: []
-      required: false
-    - id: 23
+      required: true
+    - id: 13
       name: authorization_expiration_date
       label: Authorization Expiration Date
-      hint: null
+      hint: Date this authorization stops being valid.
       type: date
       options: []
-      required: false
-    - id: 24
-      name: policy_cancellation_date
-      label: Policy Cancellation Date
-      hint: null
-      type: date
+      required: true
+    - id: 14
+      name: policy_holder_signature
+      label: Policy Holder Signature
+      hint: Type your full legal name to serve as your electronic signature.
+      type: text
       options: []
-      required: false
-    - id: 25
-      name: policy_effective_date
-      label: Policy Effective Date
-      hint: null
-      type: date
+      required: true
+    - id: 15
+      name: policy_owner_signature
+      label: Policy Owner Signature
+      hint: If the policy owner is different from the policy holder, type their full legal name here.
+      type: text
       options: []
       required: false

@@ -1,60 +1,30 @@
-# webinar_entry_form_template - Help Guide
+# Webinar Entry Registration Form - Help Guide
+
 ## Purpose
-The webinar_entry_form_template is designed to collect information about participants for a webinar or online seminar.
+This form registers attendees for a live webinar or online seminar. It is filled out by participants who want to join the event and by the host's registration team who collects the details needed to send join links and follow-up materials. The responses gather contact information, session preferences, and topic interests so the host can prepare relevant content and confirm attendance.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your first name in the "First Name" field.
-2. Enter your last name in the "Last Name" field.
-3. Enter your email address in the "Email" field.
-4. Enter your phone number in the "Phone" field.
-5. Select your favorite color in the "What is your favorite color?" field.
-6. Enter a date in the "Date" field.
-7. Enter a time in the "Time" field.
-8. Add any notes or comments in the "Notes" field.
-9. Select multiple options in the "Select multiple" field.
-10. Enter a decimal number in the "Decimal" field.
-11. Enter an integer number in the "Integer" field.
-12. Enter text in the "Text Area" field.
-13. Enter text in the "Text Area 2" field.
-14. Enter a date range in the "Date Range" field.
-15. Enter a time range in the "Time Range" field.
-16. Select one option in the "Select One 2" field.
-17. Enter a time in the "Time" field.
-18. Select one option in the "Select One 3" field.
-19. Enter a decimal number in the "Decimal 2" field.
-20. Enter an integer number in the "Integer 2" field.
-21. Select multiple options in the "Select Multiple 2" field.
-22. Enter a decimal number in the "Decimal 3" field.
-23. Enter an integer number in the "Integer 3" field.
-24. Enter a time in the "Time 2" field.
-25. Enter a second email address in the "Email 2" field.
+1. Enter your first and last name and your email address so we can send you the join link.
+2. Select the webinar date and, if multiple sessions are offered, your preferred session time.
+3. Optional fields such as organization, industry, and topics of interest help the host tailor the session — fill them in if you are comfortable.
+4. Review your information and submit. You will receive a confirmation email with login details.
 
 ## Field-by-Field Explanation
+- **First Name** (`first_name`, text, required): Enter your first name.
+- **Last Name** (`last_name`, text, required): Enter your last name.
+- **Email Address** (`email`, email, required): Enter the email where you want your join link and materials sent.
+- **Phone Number** (`phone`, text, optional): Optional. Provide a phone number in case we need to contact you about your registration.
+- **Organization** (`organization`, text, optional): Optional. Enter the company or organization you represent.
+- **Job Title** (`job_title`, text, optional): Optional. Enter your current job title or role.
+- **Industry** (`industry`, select_one, optional): Select the industry that best describes your organization.
+- **Webinar Date** (`webinar_date`, date, required): Select the date of the webinar you are registering for.
+- **Preferred Session Time** (`preferred_session_time`, select_one, optional): Select your preferred session time if more than one is offered.
+- **Topics of Interest** (`topics_of_interest`, select_multiple, optional): Select the topics you would most like the webinar to cover.
+- **How Did You Hear About This Webinar?** (`how_did_you_hear`, select_one, optional): Let us know how you found out about the event.
+- **Questions for the Host** (`questions_for_host`, note, optional): Optional. Submit a question in advance for the host.
 
-* **First Name (text)**: Please enter your first name. This field is not required.
-* **Last Name (text)**: Please enter your last name. This field is not required.
-* **Email (email)**: Please enter your email address. This field is not required.
-* **Phone (text)**: Please enter your phone number. This field is not required.
-* **What is your favorite color? (select_one)**: Please select one of the following options: Blue, Green, or Red. This field is not required.
-* **Date (date)**: Please enter a date in the "mm/dd/yyyy" format. This field is not required.
-* **Time (time)**: Please enter a time in the 24-hour format, e.g., 13:00. This field is not required.
-* **Notes (note)**: Please add any notes or comments you have. This field is not required.
-* **Select Multiple (select_multiple)**: Please select one or multiple options: Blue, Green, or Red. This field is not required.
-* **Decimal (number)**: Please enter a decimal number. This field is not required.
-* **Integer (number)**: Please enter an integer number. This field is not required.
-* **Text Area (text)**: Please enter text in this field. This field is not required.
-* **Text Area 2 (text)**: Please enter text in this field. This field is not required.
-* **Date Range (text)**: Please enter a date range in the "mm/dd/yyyy - mm/dd/yyyy" format. This field is not required.
-* **Time Range (text)**: Please enter a time range in the "HH:MM" format. This field is not required.
-* **Select One 2 (select_one)**: Please select one of the following options: Blue, Green. This field is not required.
-* **Time 2 (time)**: Please enter a time in the 24-hour format, e.g., 13:00. This field is not required.
-* **Select One 3 (select_one)**: Please select one of the following options: Blue, Green. This field is not required.
-* **Decimal 2 (number)**: Please enter a decimal number. This field is not required.
-* **Integer 2 (number)**: Please enter an integer number. This field is not required.
-* **Select Multiple 2 (select_multiple)**: Please select one or multiple options: Blue, Green. This field is not required.
-* **Decimal 3 (number)**: Please enter a decimal number. This field is not required.
-* **Integer 3 (number)**: Please enter an integer number. This field is not required.
-* **Time 2 (time)**: Please enter a time in the 24-hour format, e.g., 13:00. This field is not required.
-* **Email 2 (email)**: Please enter a second email address. This field is not required.
+## Before Publishing
+- Collecting email addresses for webinar registration carries consent obligations under laws like GDPR, CAN-SPAM, and CASL. Make sure your confirmation message makes it clear how attendees can opt out of any post-webinar marketing emails, and do not add registrants to lists they did not sign up for.
+- Confirm the webinar date field is set to the actual date of your event before publishing. If you run recurring webinars, update this date for each session or note it in the confirmation email.
+- If you plan to record the webinar and share the recording or attendee list, disclose that in your confirmation email and privacy notice.
+- This is a template: replace the topics of interest, session times, and how-did-you-hear options with options that match your actual webinar.

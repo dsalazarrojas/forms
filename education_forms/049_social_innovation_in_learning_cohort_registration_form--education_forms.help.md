@@ -1,44 +1,36 @@
-# social_innovation_in_learning_cohort_registration_form - Help Guide
+# Social Innovation in Learning Cohort Registration Form - Help Guide
 ## Purpose
-This form is used for registering applicants to a social innovation in learning cohort. It is intended to collect necessary personal and contact information from applicants.
+Applicants use this form to register for the Social Innovation in Learning cohort program. It collects their personal and contact details, their current role, and a short statement of why they want to join. The program team uses the information to review applications and contact shortlisted applicants about the next steps.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Fill in your **First Name**, **Last Name**, and **Email** in the required fields. Please use a valid email address that you can be contacted on.
-2. Enter your **Date of Birth** in the format of MM/DD/YYYY.
-3. Select the type of application from the **Application Type** dropdown menu.
-4. If applicable, attach a file for upload in the **File Upload** field.
-5. Enter your **Address**, **City**, and **State** and **Postal Code** for your contact information.
-6. Enter your **Phone** number for communication.
-7. If you are submitting an application on behalf of someone else, select the corresponding option in the **Submitter** field.
-8. Enter your **Submitter Information** and attach any supporting files (if necessary).
-9. Finally, add a digital **Signature** and the **Date Signed** and **Time Signed**.
+1. Enter your name, email, phone, and date of birth.
+2. Select your application type and current role.
+3. Enter your mailing address so the program team can confirm your location.
+4. Describe why you want to join the cohort and how you heard about the program.
+5. Attach a supporting document if you have one, then type your full legal name and today's date to sign.
 
 ## Field-by-Field Explanation
-
-* **Applicant First Name** (`applicant_first_name`, text, required): This is your first name.
-* **Applicant Last Name** (`applicant_last_name`, text, required): This is your last name.
-* **Email** (`email`, email, required): This is your contact email address.
-* **Date of Birth** (`date_of_birth`, date, required): Enter your date of birth in the format MM/DD/YYYY.
-* **Application Type** (`application_type`, select_one, required): Select the type of application from the dropdown menu.
-* **Application Form** (`application_form`, note, optional): This field is not required, but you can use it to provide additional information.
-* **Address** (`address`, text, required): Enter your address.
+* **First Name** (`applicant_first_name`, text, required): Enter your first name as shown on your ID.
+* **Last Name** (`applicant_last_name`, text, required): Enter your last name as shown on your ID.
+* **Email** (`email`, email, required): Enter the email address where we can reach you.
+* **Phone** (`phone`, text, required): Enter your phone number, including the country code if you are outside the United States.
+* **Date of Birth** (`date_of_birth`, date, required): Enter your date of birth.
+* **Application Type** (`application_type`, select one, required): Select the type of application you are submitting.
+* **Current Role** (`current_role`, select one, required): Select the role that best describes you.
+* **Street Address** (`address`, text, required): Enter your street address.
 * **City** (`city`, text, required): Enter your city.
-* **State** (`state`, text, required): Enter your state.
-* **Postal Code** (`postal_code`, text, required): Enter your postal code.
-* **Phone** (`phone`, text, required): Enter your phone number.
-* **Contact Info** (`contact_info`, note, optional): This field is not required, but you can use it to provide additional information.
-* **Submitter** (`submitter`, select_multiple, required): If you are submitting on behalf of someone else, select the corresponding option.
-* **Submitter Info** (`submitter_info`, text, required): Enter information about the person you are submitting on behalf of.
-* **Signature** (`signature`, text, optional): This is a digital signature.
-* **Date Signed** (`date_signed`, date, optional): Enter the date you signed this form.
-* **Time Signed** (`time_signed`, time, optional): Enter the time you signed this form.
-* **Timestamp** (`timestamp`, text, optional): This field is not required, but you can use it to track when the form was submitted.
-* **Email** (`email`, email, optional): This is an additional email address.
-* **File Upload** (`file_upload`, text, required): Attach a file for upload.
-* **File** (`file`, text, required): Attach a file.
-* **File 1** (`file1`, text, optional): This field is not required, but you can use it to attach another file.
-* **File 2** (`file2`, text, optional): This field is not required, but you can use it to attach another file.
-* **Date** (`date`, date, required): Enter a date.
+* **State or Province** (`state`, text, required): Enter your state or province.
+* **Postal Code** (`postal_code`, text, required): Enter your postal or ZIP code.
+* **Why Do You Want to Join This Cohort?** (`motivation`, text, required): Briefly describe your interest in social innovation in learning and what you hope to gain.
+* **How Did You Hear About This Cohort?** (`hear_about`, select one, optional): Select how you learned about the program.
+* **Supporting Document** (`supporting_document`, text, optional): Attach any supporting document, such as a resume or letter of intent.
+* **Signature** (`signature`, text, required): Type your full legal name to sign the application.
+* **Date Signed** (`date_signed`, date, required): Enter today's date.
+
+## Tips
+* Use the same name and date of birth that appear on your official documents so the team can verify your identity.
+* Keep your motivation statement focused on what you want to learn and contribute to the cohort.
+* Review your email and phone number carefully, since the program team will contact you there.
+
+## Before publishing
+This form collects personal information from applicants, so review it against the privacy and student-data rules that apply to your institution or country before using it. If you admit minors, confirm you have a parental consent process in place and comply with applicable laws such as FERPA or the GDPR. Tell applicants how their data and any uploaded documents will be used, stored, and deleted, and route submissions to the admissions team with a clear application deadline.

@@ -1,28 +1,34 @@
-# spill_management_checklist - Help Guide
+# Spill Management Checklist - Help Guide
+
 ## Purpose
-This form is used to report and manage spills, including providing incident details, response procedures, and cleanup actions. It is an essential tool for the team to respond effectively and efficiently to spills, ensuring a prompt and proper response.
+
+This checklist documents a spill incident and the steps taken to control and clean it up. It is used by the staff member who discovers the spill and the response team that contains it. The form captures when and where the spill happened, what was spilled, the hazard, and what actions were completed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the "Incident report" page to provide a brief description of the spill.
-2. Fill in the "Spill details" field to provide more information about the spill.
-3. Choose the "Response procedure" field to document the actions taken to respond to the spill.
-4. Specify the "Incident location" where the spill occurred.
-5. Report on the "Spill containment" actions taken to stop the spill from spreading.
-6. List the "Cleanup actions" taken to clean up the spill.
-7. Identify the "Response team" members who responded to the spill.
-8. Enter the date and time of the incident in the "Incident Date" and "Incident Time" fields.
-9. Report the volume of the spill in the "Spill volume" field.
+Complete the form as soon as the immediate hazard is under control. Record the date, time, location, material, and hazard level first, then note containment and cleanup actions while details are fresh. Have the person who completed the report enter their name before submitting.
 
 ## Field-by-Field Explanation
-* **Incident report**: A brief description of the incident.
-* **Spill details**: More information about the spill, such as its location, cause, and severity.
-* **Response procedure**: A description of the actions taken to respond to the spill.
-* **Incident location**: The exact location where the spill occurred.
-* **Spill containment**: Actions taken to prevent the spill from spreading.
-* **Cleanup actions**: Steps taken to clean up the spill.
-* **Response team**: Members of the team who responded to the spill.
-* **Incident Date**: The date the spill occurred.
-* **Incident Time**: The time the spill occurred.
-* **Spill volume**: The amount of spill material released.
+
+- **Incident Date** (`incident_date`, date, required): Date the spill was discovered.
+- **Incident Time** (`incident_time`, time, required): Time the spill was discovered.
+- **Incident Location** (`incident_location`, text, required): Exact location — be specific enough for a follow-up inspection.
+- **Spilled Material** (`spill_material`, text, required): Chemical or product name from the label or safety data sheet.
+- **Estimated Spill Volume** (`spill_volume`, text, optional): Amount with units; estimate if exact measurement is not available.
+- **Cause of Spill** (`spill_cause`, text, optional): What led to the release.
+- **Hazard Level** (`hazard_level`, select_one, required): Risk category; choose Unknown if you are not certain.
+- **Spill Contained** (`spill_contained`, select_one, required): Current containment status.
+- **Containment Actions Taken** (`containment_actions`, text, optional): Barriers, absorbents, ventilation, or cordoning applied.
+- **Cleanup Actions Taken** (`cleanup_actions`, text, optional): Cleaning method and how waste was disposed of.
+- **Response Team Members** (`response_team`, text, optional): Who participated in the response.
+- **Injuries or Exposures Reported** (`injuries_reported`, text, optional): Any health effects; write None if not applicable.
+- **Report Completed By** (`reported_by`, text, required): Name of the person documenting the incident.
+
+## Tips
+
+- Keep the safety data sheet for the spilled material with this report until the cleanup is verified.
+- Photograph the area before and after cleanup if your site policy allows it.
+
+## Before publishing
+
+This checklist is an internal operational record — it does not certify regulatory compliance with OSHA, EPA, or local environmental rules. Customize the hazard-level options and disposal instructions to match the chemicals actually present at your site and link to your spill response plan. Require that any spill involving injury, high hazard, or unknown material is also reported through your formal incident and safety channels, and retain completed checklists per your site's record-retention schedule.

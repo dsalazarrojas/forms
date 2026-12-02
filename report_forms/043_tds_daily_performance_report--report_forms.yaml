@@ -1,206 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: Tds Daily Performance Report
+    title: TDS Daily Performance Report
     pages:
     - id: 1
-      name: tds_daily_performance_report
-      label: Tds Daily Performance Report
-      hint: null
-      type: text
+      name: report_date
+      label: Report Date
+      hint: Select the date this performance report covers.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - Report Forms
-      - Other
-      required: false
-    - id: 3
-      name: description
-      label: description
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter the full name of the team member submitting this report.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: territory_or_team
+      label: Territory or Team
+      hint: Enter your territory, region, or team name (e.g., North Zone, Retail Team A).
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: assigned_tool
-      label: assignedTool
-      hint: null
+      name: shift_period
+      label: Shift Period Covered
+      hint: Choose the period this report summarizes.
       type: select_one
       options:
-      - chatjimmy
-      - Other
-      required: false
+      - Morning
+      - Afternoon
+      - Full Day
+      - Night Shift
+      required: true
     - id: 5
-      name: output_file
-      label: output_file
-      hint: null
-      type: text
+      name: total_calls_made
+      label: Total Calls Made
+      hint: Enter the number of client or customer calls completed today.
+      type: number
       options: []
       required: false
     - id: 6
-      name: form_id
-      label: form_id
-      hint: null
+      name: meetings_held
+      label: Meetings Held
+      hint: How many meetings or store visits did you complete today?
       type: number
       options: []
       required: false
     - id: 7
-      name: created_by
-      label: created_by
-      hint: null
-      type: text
+      name: sales_closed
+      label: Sales Closed
+      hint: Number of sales or deals closed during this period.
+      type: number
       options: []
       required: false
     - id: 8
-      name: last_updated
-      label: last_updated
-      hint: null
-      type: date
+      name: revenue_generated
+      label: Revenue Generated (USD)
+      hint: Enter the total revenue amount for today, numbers only (e.g., 1250).
+      type: number
       options: []
       required: false
     - id: 9
-      name: last_updated_by
-      label: last_updated_by
-      hint: null
-      type: select_one
-      options:
-      - admin
-      - moderator
-      - user
+      name: top_product_or_service
+      label: Top Product or Service Sold
+      hint: Which product or service performed best today? Leave blank if none.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: form_id_original
-      label: form_id_original
-      hint: null
+      name: challenges_encountered
+      label: Challenges Encountered
+      hint: Briefly describe any obstacles, delays, or customer issues from today.
       type: text
       options: []
       required: false
     - id: 11
-      name: form_title
-      label: form_title
-      hint: null
+      name: next_day_priorities
+      label: Priorities for Next Day
+      hint: List 1-3 key tasks or follow-ups planned for tomorrow.
       type: text
       options: []
       required: false
     - id: 12
-      name: form_description
-      label: form_description
-      hint: null
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Enter the name of the supervisor who will review this report.
       type: text
       options: []
       required: false
     - id: 13
-      name: created_by_original
-      label: created_by_original
-      hint: null
+      name: report_status
+      label: Report Status
+      hint: Select the current status of this report.
       type: select_one
       options:
-      - admin
-      - moderator
-      - user
-      required: false
-    - id: 14
-      name: form_version
-      label: form_version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: form_version_original
-      label: form_version_original
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: created_time
-      label: created_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: updated_time
-      label: updated_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: updated_by
-      label: updated_by
-      hint: null
-      type: select_one
-      options:
-      - admin
-      - moderator
-      - user
-      required: false
-    - id: 19
-      name: last_updated_time
-      label: last_updated_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: form_status
-      label: form_status
-      hint: null
-      type: select_one
-      options:
-      - published
-      - draft
-      - deleted
-      required: false
-    - id: 21
-      name: form_status_original
-      label: form_status_original
-      hint: null
-      type: select_one
-      options:
-      - draft
-      - published
-      - deleted
-      required: false
-    - id: 22
-      name: last_updated_by_original
-      label: last_updated_by_original
-      hint: null
-      type: select_one
-      options:
-      - admin
-      - moderator
-      - user
-      required: false
-    - id: 23
-      name: version
-      label: version
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: form_id
-      label: form_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - Report Forms
-      - Other
-      required: false
+      - Draft
+      - Submitted
+      - Reviewed
+      - Needs Follow-Up
+      required: true

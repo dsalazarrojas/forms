@@ -1,63 +1,36 @@
 # Makeup School Instructor Renewal Application - Help Guide
+
 ## Purpose
-The Makeup School Instructor Renewal Application form is used for makeup school instructors to renew their teaching certification. This form collects necessary information to process your renewal request.
+
+This form is for makeup instructors who need to renew their teaching certification with their makeup school. The school's administration uses it to verify the instructor's identity, current certification, and the school where they teach, and to confirm that the required supporting documents have been submitted. It collects personal and certification details plus a signed confirmation of the renewal request.
 
 ## How To Complete This Form
 
-*   Review all fields carefully to ensure you have all required information before starting.
-*   Enter your First Name and Last Name in the respective fields.
-*   Provide your valid Email address.
-*   Enter your Instructor ID.
-*   If you have a Teaching Certification Number, provide it.
-*   If you have a Teaching Certification Date, provide it.
-*   Enter your School Name, which is the name of the school where you work.
-*   Enter the date you are requesting renewal.
-*   Decide whether you are requesting renewal or not.
-*   If you are requesting renewal, provide a brief reason why.
-*   Select the documents you are providing to support your renewal request.
-*   Sign your name to confirm your identity.
-*   Provide your Phone number.
-*   Enter your Email address.
-*   Enter your Phone number for work or personal use.
-*   Enter your School Address.
-*   Enter your School Name.
-*   Enter the city where your school is located.
-*   Enter the state where your school is located.
-*   Enter your school's ZIP code.
-*   Enter your school's Phone number.
-*   Enter your school's Email address.
-*   If you are requesting renewal again, enter a new date for the request.
+1. Enter your **first name**, **last name**, **email**, and an optional **phone number**.
+2. Provide your **Instructor ID** and the **number and issue date** of your current teaching certification.
+3. Enter the **name and contact details of the school** where you teach.
+4. Set the **renewal request date** and choose **Yes** to confirm you are renewing your certification.
+5. Optionally explain your **reason for renewal** and select the **documents** you are submitting.
+6. **Sign** by typing your full name to certify the information is accurate.
 
 ## Field-by-Field Explanation
 
-*   **First Name** (Text, Optional): Please enter your first name.
-*   **Last Name** (Text, Optional): Please enter your last name.
-*   **Email** (Email, Optional): Enter your valid email address.
-*   **Instructor ID** (Text, Optional): Provide your instructor ID number.
-*   **Teaching Certification Number** (Text, Optional): If you have a teaching certification number, enter it here.
-*   **Teaching Certification Date** (Date, Optional): If you have a teaching certification date, enter it here.
-*   **School Name** (Text, Optional): Enter the name of the school where you work.
-*   **Renewal Request Date** (Date, Optional): Enter the date you are requesting renewal.
-*   **Confirm Renewal** (Select One, Optional): Decide whether you are renewing or not.
-*   **Why are you renewing?** (Text, Optional): If you are renewing, provide a brief reason why.
-*   **Documents** (Select Multiple, Optional): Select the documents you are providing to support your renewal request.
-*   **Signature** (Note, Optional): Sign your name to confirm your identity.
-*   **Phone** (Text, Optional): Enter your phone number.
-*   **Phone 2** (Text, Optional): Enter your school's phone number.
-*   **Address** (Text, Optional): Enter your school address.
-*   **School Name 2** (Text, Optional): Enter your school name.
-*   **School Address** (Text, Optional): Enter your school address.
-*   **School City** (Text, Optional): Enter the city where your school is located.
-*   **School State** (Text, Optional): Enter the state where your school is located.
-*   **School ZIP** (Number, Optional): Enter your school's ZIP code.
-*   **School Phone** (Text, Optional): Enter your school phone number.
-*   **School Email** (Email, Optional): Enter your school email address.
-*   **Renewal Request Date 2** (Date, Optional): If you are requesting renewal again, enter a new date.
-*   **Confirm Renewal 2** (Select One, Optional): Decide whether you are renewing or not again.
+- **First Name** / **Last Name** (required): Your name as it appears on your teaching certification.
+- **Email** (required): Where the school sends your renewal confirmation.
+- **Phone Number** (optional): A direct number for questions about your application.
+- **Instructor ID** (required): The ID the school issued to you when you began teaching.
+- **Teaching Certification Number** (required): The number printed on your current certification.
+- **Teaching Certification Date** (required): The issue date of your current certification, so the school can confirm it is still valid.
+- **School Name** (required): The school where you currently teach.
+- **School Address / City / State** (required): Where the school is located, for your teaching record.
+- **School ZIP Code** / **School Phone** (optional): Additional school contact details.
+- **School Email** (required): The school's general email address.
+- **Renewal Request Date** (required): The date you submit the application.
+- **Are You Renewing Your Certification?** (required): Choose Yes to proceed with renewal; choose No to decline.
+- **Reason for Renewal** (optional): For example, continuing to teach, meeting state requirements, or keeping your credentials current.
+- **Documents You Are Submitting** (required): Select every document included with the application — missing documents can delay processing.
+- **Signature** (required): Typing your full name counts as your signature on the application.
 
-## Tips
+## Before Publishing
 
-*   If you are unsure about any field, please ask for help.
-*   Ensure all fields are filled out accurately to avoid delays in processing your renewal request.
-*   Please attach all required documents to support your renewal request.
-*   If you have any questions or concerns, feel free to contact us.
+Confirm the exact documents your school or licensing body requires for renewal (for example, a valid certificate of completion, and current proof of insurance or liability coverage) and list those exact documents on the form. If renewal is linked to a professional license or regulatory body, state clearly that this form only submits a request to the school and does not renew any external license. Let applicants know how long processing takes and whether they should expect a confirmation email, and keep submitted documents secure in line with your school's data-handling policy.

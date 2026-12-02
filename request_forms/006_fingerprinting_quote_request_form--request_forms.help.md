@@ -1,56 +1,35 @@
-# Fingerprinting Quote Request Form - Help Guide
+# Fingerprinting Quote Request Form — Help Guide
+
 ## Purpose
-The Fingerprinting Quote Request Form is used to collect information for a fingerprinting quote request.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+Collect the service, volume, location, and timing details a fingerprinting provider needs to return an accurate quote. HR staff, hiring managers, and individuals use it to request ink-card, live-scan, or background-check fingerprinting for one person or a group. It gathers the requester's contact information, the expected number of people, where service should take place, and required turnaround, so the provider can price the job before any identity requirements or appointment availability are confirmed.
 
-1. Enter a brief description of your quote request in the "Quote Request" field.
-2. Select the schedule preferences that apply to your request (e.g., "Yes" or "No").
-3. Provide details about the service you require (e.g., equipment type, technician name).
-4. Enter the schedule date and start time for your request.
-5. Select the fingerprinting method and location for your service.
-6. Enter any additional notes or comments.
-7. Enter your contact information (name, email, phone, company, department, and title).
-8. Provide any additional comments or additional service details.
+## What it collects
 
-## Field-by-Field Explanation
-* **Quote Request** (`quote_request`, `text`, required): A brief description of your quote request.
-* **Schedule Preferences** (`schedule_preferences`, `select_multiple`, optional): Select the schedule preferences that apply to your request (e.g., "Yes" or "No").
-* **Service Details** (`service_details`, `note`, optional): Provide details about the service you require (e.g., equipment type).
-* **Schedule Date** (`schedule_date`, `date`, optional): Enter the schedule date for your request.
-* **Schedule Start Time** (`schedule_start_time`, `time`, optional): Enter the schedule start time for your request.
-* **Schedule End Time** (`schedule_end_time`, `time`, optional): Enter the schedule end time for your request.
-* **Fingerprinting Method** (`fingerprinting_method`, `select_one`, optional): Select the fingerprinting method for your service.
-* **Location** (`location`, `select_one`, optional): Select the location for your service.
-* **Technician** (`service_details_1`, `select_one`, optional): Select the technician for your service.
-* **Equipment Type** (`service_details_2`, `select_multiple`, optional): Select the equipment type for your service.
-* **Additional Equipment** (`service_details_3`, `select_multiple`, optional): Select any additional equipment for your service.
-* **Contact Name** (`contact_name`, `text`, optional): Enter your name.
-* **Contact Email** (`contact_email`, `email`, optional): Enter your email address.
-* **Contact Phone** (`contact_phone`, `text`, optional): Enter your phone number.
-* **Contact Company** (`contact_company`, `text`, optional): Enter your company name.
-* **Contact Department** (`contact_department`, `text`, optional): Enter your department name.
-* **Contact Title** (`contact_title`, `text`, optional): Enter your title.
-* **Additional Comments** (`additional_comments`, `note`, optional): Enter any additional comments.
-* **Schedule Recurring** (`schedule_recurring`, `select_one`, optional): Select if this is a recurring schedule.
-* **Recurring Frequency** (`schedule_recurring_frequency`, `select_multiple`, optional): Select the recurring frequency.
-* **Recurring Start Date** (`recurring_start_date`, `date`, optional): Enter the start date for your recurring schedule.
-* **Recurring End Date** (`recurring_end_date`, `date`, optional): Enter the end date for your recurring schedule.
-* **Recurring Time** (`recurring_time`, `time`, optional): Enter the recurring start time for your schedule.
-* **Recurring Comment** (`recurring_comment`, `note`, optional): Enter any recurring comments.
-* **Location 1** (`location_1`, `text`, optional): Enter location 1 details.
-* **Location 2** (`location_2`, `text`, optional): Enter location 2 details.
-* **Location 3** (`location_3`, `text`, optional): Enter location 3 details.
-* **Service Details 4** (`service_details_4`, `text`, optional): Enter service details 4.
-* **Service Details 5** (`service_details_5`, `text`, optional): Enter service details 5.
-* **Service Details 6** (`service_details_6`, `text`, optional): Enter service details 6.
-* **Service Details 7** (`service_details_7`, `text`, optional): Enter service details 7.
-* **Service Details 8** (`service_details_8`, `text`, optional): Enter service details 8.
-* **Additional Service Details** (`additional_service_details`, `text`, optional): Enter any additional service details.
+The template contains 11 focused fields. Required questions cover the facts needed to act on a submission; optional questions provide context without blocking someone who does not have every detail yet. Labels, hints, and choice lists are written for the respondent rather than as internal placeholders.
 
-## Tips
+## When to use it
 
-* Ensure that all required fields are completed before submitting the form.
-* If you have any additional comments or service details, please provide them in the "Additional Comments" or "Service Details" fields.
-* If you are unsure about any field, please contact us for assistance.
+Use for individual, group, or mobile-service inquiries before confirming identity requirements and appointment availability.
+
+## Field guide
+
+- **Requester name** (`requester_name`): Enter the person coordinating the quote. Type: `text`; required.
+- **Organization** (`organization`): Optional: enter the employer, agency, or group requesting service. Type: `text`; optional.
+- **Email address** (`email`): We will send the quote to this address. Type: `email`; required.
+- **Phone number** (`phone`): Enter the best number for clarifying service requirements. Type: `text`; required.
+- **Fingerprinting service** (`service_type`): Choose the closest service; the provider will confirm eligibility. Type: `select_one`; required. Choices: Ink card, Digital live scan, Background-check bundle, Mobile onsite service, Not sure.
+- **Number of people** (`people_count`): Enter the expected number of individuals to be fingerprinted. Type: `integer`; required.
+- **Service location** (`service_location`): Choose where the fingerprinting should take place. Type: `select_one`; required. Choices: Provider office, Customer site, No preference.
+- **City and postal code** (`city_postal`): Enter the location used to estimate travel or find the nearest office. Type: `text`; required.
+- **Preferred service date** (`preferred_date`): Choose a target date; availability will be confirmed separately. Type: `date`; optional.
+- **Required turnaround** (`turnaround`): Choose when completed results or cards are needed. Type: `select_one`; required. Choices: Standard, Within one week, Within two business days, Not sure.
+- **Agency requirements or notes** (`requirements_notes`): Name the requesting agency, card type, or jurisdiction without entering sensitive identification numbers. Type: `text`; optional.
+
+## Before publishing
+
+- List only fingerprinting methods and jurisdictions you support.
+- Do not ask applicants to submit government ID numbers through an unsecured form.
+- State that the quote is not an appointment confirmation.
+
+Test the complete submission path, confirmation message, notification destination, export, and any payment redirect with non-production data before sharing the public URL.

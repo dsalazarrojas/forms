@@ -6,42 +6,42 @@ inputSchema:
     - id: 1
       name: section_header_basic_info
       label: -- Basic Information --
-      hint: null
+      hint: Tell us about yourself so we can set up your profile.
       type: note
       options: []
       required: false
     - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name as it appears on your official documents.
       type: text
       options: []
       required: true
     - id: 3
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name (surname) as it appears on your official documents.
       type: text
       options: []
       required: true
     - id: 4
       name: middle_name
       label: Middle Name
-      hint: null
+      hint: Optional. Enter your middle name if you have one, or leave this field blank.
       type: text
       options: []
       required: false
     - id: 5
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Enter your date of birth in the format MM/DD/YYYY.
       type: date
       options: []
       required: true
     - id: 6
       name: gender
       label: Gender
-      hint: null
+      hint: Select how you describe your gender. Choose "Prefer to self-describe" to type your own answer, or "Prefer not to say" to skip.
       type: select_one
       options:
       - Male
@@ -53,91 +53,91 @@ inputSchema:
     - id: 7
       name: citizen_id_number
       label: Citizen ID Number
-      hint: null
+      hint: Enter your citizen ID number exactly as shown on your ID card. This information is kept confidential.
       type: text
       options: []
       required: true
     - id: 8
       name: section_header_contact
       label: -- Contact Information --
-      hint: null
+      hint: How we can reach you.
       type: note
       options: []
       required: false
     - id: 9
       name: email
       label: Email Address
-      hint: null
+      hint: Enter an email address you check regularly, if you have one.
       type: email
       options: []
       required: true
     - id: 10
       name: phone
       label: Primary Phone Number
-      hint: null
+      hint: Enter the phone number where you can be reached during the day.
       type: text
       options: []
       required: true
     - id: 11
       name: alternate_phone
       label: Alternate Phone Number
-      hint: null
+      hint: Optional. Enter a backup phone number, such as a family member's or a voicemail number.
       type: text
       options: []
       required: false
     - id: 12
       name: section_header_address
       label: -- Address Information --
-      hint: null
+      hint: Your current residence.
       type: note
       options: []
       required: false
     - id: 13
       name: street_address
       label: Street Address
-      hint: null
+      hint: Enter your street number and street name. If you do not have a fixed address, give your current location or a safe mailing address.
       type: text
       options: []
       required: true
     - id: 14
       name: city
       label: City
-      hint: null
+      hint: Enter the city or town where you currently live.
       type: text
       options: []
       required: true
     - id: 15
       name: state_province
       label: State or Province
-      hint: null
+      hint: Enter your state or province.
       type: text
       options: []
       required: true
     - id: 16
       name: zip_code
       label: ZIP or Postal Code
-      hint: null
+      hint: Enter the ZIP or postal code for your address.
       type: text
       options: []
       required: true
     - id: 17
       name: country
       label: Country
-      hint: null
+      hint: Enter the country where you currently live.
       type: text
       options: []
       required: true
     - id: 18
       name: section_header_employment
       label: -- Employment Information --
-      hint: null
+      hint: Your current work situation.
       type: note
       options: []
       required: false
     - id: 19
       name: employment_status
       label: Employment Status
-      hint: null
+      hint: Select the option that best describes your current work situation.
       type: select_one
       options:
       - Employed full-time
@@ -152,28 +152,28 @@ inputSchema:
     - id: 20
       name: occupation
       label: Occupation or Job Title
-      hint: null
+      hint: Optional. Enter your job title or the kind of work you do. Leave blank if you are not working.
       type: text
       options: []
       required: false
     - id: 21
       name: employer_name
       label: Employer Name
-      hint: null
+      hint: Optional. Enter the name of your current employer. Leave blank if you are not employed.
       type: text
       options: []
       required: false
     - id: 22
       name: section_header_education
       label: -- Education --
-      hint: null
+      hint: Your educational background.
       type: note
       options: []
       required: false
     - id: 23
       name: education_level
       label: Highest Level of Education
-      hint: null
+      hint: Select the highest level of education you have completed.
       type: select_one
       options:
       - Primary school
@@ -188,14 +188,14 @@ inputSchema:
     - id: 24
       name: section_header_family
       label: -- Family Information --
-      hint: null
+      hint: Household details and who to contact in an emergency.
       type: note
       options: []
       required: false
     - id: 25
       name: marital_status
       label: Marital Status
-      hint: null
+      hint: Select your current marital status, or "Prefer not to say" to skip.
       type: select_one
       options:
       - Single
@@ -208,35 +208,35 @@ inputSchema:
     - id: 26
       name: dependent_count
       label: Number of Dependents
-      hint: null
+      hint: Optional. Enter how many dependents you care for, such as children or others who rely on you.
       type: number
       options: []
       required: false
     - id: 27
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
+      hint: Enter the full name of someone we can contact in an emergency.
       type: text
       options: []
       required: true
     - id: 28
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Enter a phone number where your emergency contact can be reached.
       type: text
       options: []
       required: true
     - id: 29
       name: section_header_services
       label: -- Social Services --
-      hint: null
+      hint: How we can help you.
       type: note
       options: []
       required: false
     - id: 30
       name: services_needed
       label: Types of Services Needed (Select all that apply)
-      hint: null
+      hint: Select all the services you need or are interested in. Leave blank if you are not seeking services right now.
       type: select_multiple
       options:
       - Financial assistance
@@ -251,7 +251,7 @@ inputSchema:
     - id: 31
       name: special_needs
       label: Special Needs or Accommodations Required
-      hint: null
+      hint: Optional. Describe any accommodations you need, such as mobility help, translation, or appointment scheduling, so we can plan support.
       type: text
       options: []
       required: false

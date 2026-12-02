@@ -1,70 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: engagement_and_authority_survey
+    title: Employee Engagement and Authority Survey
     pages:
     - id: 1
-      name: intro_page
-      label: Introduction
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: introduction
-      label: What is your role in the organization?
-      hint: null
+      label: Your Role in the Organization
+      hint: Pick the description closest to your position.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
+      - Frontline Employee
+      - Team Lead or Supervisor
+      - Department Manager
+      - Executive or Director
+      - Contractor or External Partner
+      required: true
+    - id: 2
+      name: engagement_survey_page
+      label: Engagement With Mission and Vision
+      hint: How connected you feel to the organization's mission and direction.
+      type: select_one
+      options:
+      - Highly Engaged
+      - Engaged
+      - Neutral
+      - Disengaged
+      - Highly Disengaged
       required: true
     - id: 3
       name: authority_survey_page
-      label: How would you rate your engagement level with the organization's authority?
-      hint: null
-      type: select_multiple
+      label: Decision-Making Authority in Your Role
+      hint: How well the level of authority you have matches what your work requires.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
+      - More Than I Need
+      - About Right
+      - Somewhat Limited
+      - Very Limited
       required: true
     - id: 4
-      name: engagement_survey_page
-      label: What is your level of engagement with the organization's mission and
-        vision?
-      hint: null
+      name: empowerment_areas
+      label: Decisions You Can Make Without Escalation
+      hint: Select every area where you can decide without asking a manager first.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: true
+      - Task Prioritization
+      - Customer Remedies and Refunds
+      - Spending Within a Set Budget
+      - Scheduling and Shift Swaps
+      - Input on Hiring Decisions
+      - None of These
+      required: false
     - id: 5
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
+      name: voice_heard
+      label: Are Concerns Acted On?
+      hint: When you raise a concern, how often do you see follow-through?
+      type: select_one
+      options:
+      - Always
+      - Often
+      - Sometimes
+      - Rarely
+      - Never
       required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: comments
+      label: Comments
+      hint: What would most improve your engagement or your ability to act decisively?
+      type: text
       options: []
       required: false
     - id: 7
+      name: email
+      label: Email Address
+      hint: Optional, only if you are open to a confidential follow-up conversation.
+      type: email
+      options: []
+      required: false
+    - id: 8
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional alternative contact for follow-up.
       type: text
       options: []
       required: false

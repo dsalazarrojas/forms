@@ -17,47 +17,47 @@ inputSchema:
     - id: 1
       name: phone_usage
       label: How many hours a day do you spend on your phone?
-      hint: Please specify the hours
-      type: text
+      hint: Enter your best estimate of daily hours.
+      type: number
       options: []
       required: true
     - id: 2
       name: phone_usage_frequency
       label: How often do you use your phone during the day?
-      hint: null
+      hint: Describe how often you pick up your phone during a typical day.
       type: text
       options: []
       required: false
     - id: 3
       name: screen_quality
       label: What kind of content do you usually watch or read on your phone?
-      hint: null
+      hint: Describe the types of content you usually view, such as apps, social media, video, or news.
       type: text
       options: []
       required: false
     - id: 4
       name: phone_sleep
       label: Do you wake up in the middle of the night to check your phone?
-      hint: null
+      hint: Choose Yes if you regularly check your phone during the night.
       type: select_one
       options:
       - 'Yes'
-      - 'False'
+      - 'No'
       required: false
     - id: 5
       name: phone_addiction
       label: Do you feel like you are addicted to your phone?
-      hint: null
+      hint: Choose Yes if you feel your phone use is hard to control.
       type: select_one
       options:
       - 'Yes'
-      - 'False'
+      - 'No'
       required: false
     - id: 6
       name: phone_impacts
       label: Which of the following impacts do you experience related to your phone
         use?
-      hint: null
+      hint: Select all the effects you notice from your phone use.
       type: select_multiple
       options:
       - Stress
@@ -68,7 +68,7 @@ inputSchema:
     - id: 7
       name: phone_impacts_frequency
       label: How often do you experience these impacts?
-      hint: null
+      hint: Choose the option that best matches how often the impacts occur.
       type: select_one
       options:
       - Every day
@@ -78,7 +78,7 @@ inputSchema:
     - id: 8
       name: phone_impacts_severity
       label: How severe do you feel these impacts are?
-      hint: null
+      hint: Rate how strongly these impacts affect you.
       type: select_one
       options:
       - Severe
@@ -88,37 +88,37 @@ inputSchema:
     - id: 9
       name: phone_goals
       label: What are your goals for managing your phone use?
-      hint: null
+      hint: Describe the changes you would like to make to your phone use.
       type: text
       options: []
       required: false
     - id: 10
       name: phone_strategy
       label: What strategies do you currently use to manage your phone use?
-      hint: null
+      hint: Describe any habits or tools you use, such as timers or app limits.
       type: text
       options: []
       required: false
     - id: 11
       name: phone_support
       label: Have you sought support for your phone use?
-      hint: null
+      hint: Choose Yes if you have talked to someone or used resources for help.
       type: select_one
       options:
       - 'Yes'
-      - 'False'
+      - 'No'
       required: false
     - id: 12
       name: phone_support_source
       label: From whom did you seek support?
-      hint: null
+      hint: List who or what you turned to for support, such as a counselor, family member, or an app.
       type: text
       options: []
       required: false
     - id: 13
       name: phone_support_frequency
       label: How often do you seek support?
-      hint: null
+      hint: Choose how often you reach out for support.
       type: select_one
       options:
       - Every day
@@ -128,7 +128,7 @@ inputSchema:
     - id: 14
       name: phone_support_effectiveness
       label: How effective do you feel seeking support was?
-      hint: null
+      hint: Rate how much the support you received helped.
       type: select_one
       options:
       - Highly effective
@@ -138,21 +138,21 @@ inputSchema:
     - id: 15
       name: phone_self_assessment
       label: How do you assess your phone use?
-      hint: null
+      hint: Summarize in your own words how you see your phone use.
       type: text
       options: []
       required: false
     - id: 16
       name: phone_comments
       label: Any additional comments?
-      hint: null
+      hint: Add anything else you would like to share.
       type: text
       options: []
       required: false
     - id: 17
       name: phone_awareness
       label: How aware are you of the impact of your phone use?
-      hint: null
+      hint: Rate how aware you are of your phone use and its effects.
       type: select_one
       options:
       - Highly aware
@@ -162,7 +162,7 @@ inputSchema:
     - id: 18
       name: phone_control
       label: How much control do you feel you have over your phone use?
-      hint: null
+      hint: Rate how much control you feel you have over when and how you use your phone.
       type: select_one
       options:
       - Highly in control
@@ -172,7 +172,7 @@ inputSchema:
     - id: 19
       name: phone_concern
       label: How concerned are you about your phone use?
-      hint: null
+      hint: Rate how concerned you are about your current phone use.
       type: select_one
       options:
       - Highly concerned
@@ -183,126 +183,126 @@ inputSchema:
       name: phone_cognitive_benefits
       label: Have you noticed any cognitive benefits from your phone use (e.g. improved
         focus, memory, or cognitive flexibility)?
-      hint: null
+      hint: Choose Yes if phone use has improved your focus, memory, or mental flexibility.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 21
       name: phone_emotional_benefits
       label: Have you noticed any emotional benefits from your phone use (e.g. reduced
         stress, improved mood)?
-      hint: null
+      hint: Choose Yes if phone use has reduced stress or improved your mood.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 22
       name: phone_social_benefits
       label: Have you noticed any social benefits from your phone use (e.g. increased
         social connections)?
-      hint: null
+      hint: Choose Yes if phone use has increased your social connections.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 23
       name: phone_physical_benefits
       label: Have you noticed any physical benefits from your phone use (e.g. improved
         sleep, exercise, or physical activity)?
-      hint: null
+      hint: Choose Yes if phone use has improved your sleep, exercise, or activity levels.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 24
       name: phone_other_benefits
       label: Have you noticed any other benefits from your phone use?
-      hint: null
+      hint: Choose Yes if you have noticed any other benefits not listed above.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 25
       name: phone_other_benefits_details
       label: If yes, please specify what other benefits you have noticed?
-      hint: null
+      hint: Describe the other benefits you have noticed.
       type: text
       options: []
       required: false
     - id: 26
       name: phone_other_impacts
       label: Have you noticed any other impacts from your phone use?
-      hint: null
+      hint: Choose Yes if you have noticed any other impacts not listed above.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 27
       name: phone_other_impacts_details
       label: If yes, please specify what other impacts you have noticed?
-      hint: null
+      hint: Describe the other impacts you have noticed.
       type: text
       options: []
       required: false
     - id: 28
       name: phone_other_goals
       label: Have you set other goals for managing your phone use?
-      hint: null
+      hint: Choose Yes if you have set any goals not mentioned earlier.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 29
       name: phone_other_goals_details
       label: If yes, please specify what other goals you have?
-      hint: null
+      hint: Describe the other goals you have set.
       type: text
       options: []
       required: false
     - id: 30
       name: phone_other_strategies
       label: Have you employed other strategies to manage your phone use?
-      hint: null
+      hint: Choose Yes if you have tried other strategies not mentioned earlier.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 31
       name: phone_other_strategies_details
       label: If yes, please specify what other strategies you have used?
-      hint: null
+      hint: Describe the other strategies you have used.
       type: text
       options: []
       required: false
     - id: 32
       name: phone_other_support
       label: Have you sought other support?
-      hint: null
+      hint: Choose Yes if you have sought any other support for your phone use.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 33
       name: phone_other_support_details
       label: If yes, from whom did you seek support?
-      hint: null
+      hint: List who or what you sought support from.
       type: text
       options: []
       required: false
     - id: 34
       name: phone_other_support_frequency
-      label: Phone Other Support Frequency
-      hint: null
+      label: How often do you seek this support?
+      hint: Choose how often you reach out for this support.
       type: select_one
       options:
       - Every day
@@ -311,8 +311,8 @@ inputSchema:
       required: false
     - id: 35
       name: phone_other_support_effectiveness
-      label: Phone Other Support Effectiveness
-      hint: null
+      label: How effective do you feel this support is?
+      hint: Rate how effective this support has been.
       type: select_one
       options:
       - Highly effective
@@ -321,15 +321,15 @@ inputSchema:
       required: false
     - id: 36
       name: phone_other_self_assessment
-      label: Phone Other Self Assessment
-      hint: null
+      label: How do you assess your overall phone use?
+      hint: Summarize your overall assessment of your phone use.
       type: text
       options: []
       required: false
     - id: 37
       name: phone_other_comments
-      label: Phone Other Comments
-      hint: null
+      label: Any other comments about your phone use?
+      hint: Add any final comments about your phone use.
       type: text
       options: []
       required: false

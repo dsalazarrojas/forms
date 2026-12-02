@@ -1,37 +1,30 @@
-# verbal_language_assessment_form - Help Guide
+# Verbal Language Assessment Form - Help Guide
+
 ## Purpose
-The verbal language assessment form is designed to collect user feedback and input on verbal language assessment. This form will guide you through various sections and questions to gather information on your proficiency in verbal language and allow you to provide additional comments or notes.
+
+This form captures a structured verbal language screening for a single session with a child or adult. It is used by speech-language professionals, teachers, or trained assessors to record expressive and receptive language, articulation, fluency, and overall proficiency, along with observations and recommendations. The record creates a comparable baseline for progress monitoring or referral without constituting a formal diagnosis.
 
 ## How To Complete This Form
-1. Follow the page instructions and fill out each section accordingly.
-2. Provide answers to the questions in the designated fields.
-3. If you have any additional comments or thoughts, use the note fields (e.g., pages 7, 11, 17, etc.).
-4. Review your answers carefully before submitting the form.
+
+Complete the form during or immediately after direct observation and conversation with the participant, using work samples or prior reports where available. Enter identifying details and the reason for assessment first, then rate each language domain by selecting the single best descriptor based on what you observed today. Finish with overall proficiency, concise observations, and clear next steps, keeping language descriptive rather than diagnostic.
 
 ## Field-by-Field Explanation
-* **first_page** (`first_page`, `note`, required: false`): This is the introduction page, where you can read the instructions and start the assessment.
-* **first_question** (`first_question`, `text`, required: false`): Answer this question to the best of your ability.
-* **second_question** (`second_question`, `text`, required: false`): Answer this question to the best of your ability.
-* **third_question** (`third_question`, `text`, required: false`): Answer this question to the best of your ability.
-* **language_proficiency** (`language_proficiency`, `select_multiple`, required: false`): Select one or more of the options to describe your language proficiency (e.g., None, Other).
-* **additional_comments** (`additional_comments`, `note`, required: false`): Add any additional comments or thoughts you have.
-* **fourth_page** (`fourth_page`, `note`, required: false`): This is another note field for you to add any additional comments.
-* **fifth_page** (`fifth_page`, `note`, required: false`): Another note field for you to add any additional comments.
-* **sixth_page** (`sixth_page`, `note`, required: false`): Yet another note field for you to add any additional comments.
-* **seventh_page** (`seventh_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **eighth_page** (`eighth_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **ninth_page** (`ninth_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **tenth_page** (`tenth_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **eleventh_page** (`eleventh_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **twelfth_page** (`twelfth_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **thirteenth_page** (`thirteenth_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **fourteenth_page** (`fourteenth_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **fifteenth_page** (`fifteenth_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **sixteenth_page** (`sixteenth_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **seventeenth_page** (`seventeenth_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **eighth_page** (`eighteenth_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **nineteenth_page** (`nineteenth_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **twentieth_page** (`twenty_first_page`, `note`, required: false`): A note field for you to add any additional comments.
-* **twenty_second_page** (`twenty_second_page`, `note`, required: false`): A note field for you to add any additional comments.
 
-Note: Since there are multiple identical page labels and field types, the provided explanation is a general one, applicable to all similar fields.
+* **Participant Name** (`participant_name`, text, required): Full name of the person being assessed, as it should appear on the report.
+* **Assessment Date** (`assessment_date`, date, required): Date the session takes place.
+* **Assessor Name** (`assessor_name`, text, required): Name of the person conducting and accountable for the assessment.
+* **Age Group** (`age_group`, select_one, optional): Closest developmental band; guides interpretation of age-appropriate expectations.
+* **Primary Language** (`primary_language`, text, optional): Home or dominant language, for example English, Spanish, or bilingual English/Arabic.
+* **Reason for Assessment** (`referral_reason`, text, optional): Why the screening is being done now, for example teacher referral for expressive delay or progress check.
+* **Expressive Language Skills** (`expressive_language`, select_one, required): Vocabulary, grammar, and discourse as observed; choose one.
+* **Receptive Language Skills** (`receptive_language`, select_one, required): Understanding of spoken language and directions; choose one.
+* **Articulation and Speech Clarity** (`articulation`, select_one, optional): Intelligibility to familiar versus unfamiliar listeners.
+* **Fluency** (`fluency`, select_one, optional): Pattern of smoothness versus hesitations or repetitions in conversation.
+* **Overall Language Proficiency** (`language_proficiency`, select_one, required): Global proficiency judgment for this session.
+* **Assessor Observations** (`observations`, text, optional): Concrete examples of strengths and concerns seen today.
+* **Recommendations and Next Steps** (`recommendations`, text, optional): Referrals, activities, or supports to try next, phrased as suggestions pending further evaluation.
+* **Additional Comments** (`additional_comments`, text, optional): Caregiver input, context about the session, or factors that may have affected performance.
+
+## Before publishing
+
+This is a structured observation and screening record, not a standardized diagnostic test, and it does not establish a language disorder, eligibility for services, or a treatment prescription. Scores and descriptors are based on informal judgment and should not be reported as norm-referenced results. Store completed forms with access limited to authorized staff and obtain appropriate consent before collecting language data, especially for minors. Have a qualified speech-language professional review the domain definitions before routine use and customize the age bands, languages offered, and referral language to your setting and population.

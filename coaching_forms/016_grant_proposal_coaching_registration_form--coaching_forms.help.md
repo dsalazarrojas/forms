@@ -1,31 +1,37 @@
-# grant-proposal-coaching-registration-form - Help Guide
+# Grant Proposal Coaching Registration Form - Help Guide
+
 ## Purpose
 
-This form is used for registering participants for grant proposal coaching services. Please fill out the form accurately to help us understand your needs and provide the best possible experience.
+This form registers you for one-on-one grant proposal coaching sessions. It is designed for nonprofit staff, consultants, and first-time grant writers who want hands-on help preparing a specific application. You will tell us who you are, which proposal you are working toward, and what kind of writing support you need, then pick a session format and weekly availability so we can match you with a coach.
 
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1. Provide your basic details, including your name and email address.
-2. Specify your scheduling preferences, including date and time that suits you best.
-3. Share your goals and objectives for the grant proposal coaching service.
-4. Provide your contact information, including phone number and physical address.
-5. Choose a date and time for the coaching session that works for you.
-6. If you need grant writing support, specify the level of support you require.
+1. Enter your name and the organization whose proposal you will be working on.
+2. Choose how you would like to meet: video call, phone call, or in person.
+3. Describe your coaching goals, including any deadlines or funders you are targeting.
+4. Provide the email address where confirmations and materials should go.
+5. Optionally suggest a date for your first session and select the support topics you need.
+6. List your regular weekly availability, including your time zone.
 
 ## Field-by-Field Explanation
 
-* **Participant Details** (`participant_details`, `text`, required: false): Enter your name to confirm your identity and help us understand your background.
-* **Scheduling Preferences** (`scheduling_preferences`, `text`, required: false): Specify the dates and times when you are available for the coaching session. Please format the date and time as per your regional standards (e.g., MM/DD/YY HH:MM AM/PM).
-* **Goals** (`goals_and_goals`, `text`, required: false): Describe your goals and objectives for the grant proposal coaching service. Be as specific as possible so we can better understand your needs.
-* **Contact Information** (`contact_information`, `text`, required: false): Provide your name, phone number, and physical address to enable easy communication.
-* **Scheduling Date and Time** (`scheduling_date_time`, `text`, required: false): Choose a date and time for the coaching session that fits your schedule. Be sure to format it as per your regional standards (e.g., MM/DD/YY HH:MM AM/PM).
-* **Grant Writing Support Needs** (`grant_writing_support_needs`, `text`, required: false): If you need additional support with grant writing, specify the level of assistance you require, such as research, drafting, or editing.
-* **Scheduling Availability** (`scheduling_availability`, `text`, required: false): Specify when you are available for the coaching session to accommodate our scheduling. 
+* **Your Name and Organization** (`participant_details`, `text`, required): Your full name plus the nonprofit, school, or community organization on whose behalf you are applying.
+* **Preferred Session Format** (`scheduling_preferences`, `select_one`, required): Whether you want to meet by video call, phone, or in person.
+* **Coaching Goals** (`goals_and_goals`, `text`, required): A short description of what you want to achieve, such as submitting by a specific deadline or strengthening a weak section from a past rejection.
+* **Email Address** (`contact_information`, `email`, required): Used for session confirmations, coach introductions, and sharing annotated drafts.
+* **Preferred Date for First Session** (`scheduling_date_time`, `date`, optional): The earliest date you could start. Leaving it blank means you are flexible on start timing.
+* **Grant Writing Support Needed** (`grant_writing_support_needs`, `select_multiple`, optional): The stages you want help with, from prospect research through final editing. Choose all that apply.
+* **Weekly Availability** (`scheduling_availability`, `text`, required): Recurring days and time windows with your time zone, so recurring sessions land at workable hours.
 
 ## Tips
 
-* Please fill out the form accurately to ensure we can better understand your needs and provide the best possible experience.
-* If you need any clarification on any field, contact us directly to avoid any confusion.
-* Remember to choose a date and time that works for you, so we can schedule the coaching session accordingly.
+* Mention the actual funder or deadline in your goals if you can; coaches prepare more useful first sessions when they know the target.
+* Give a realistic availability window rather than a single slot, so rescheduling a missed week does not require starting over.
+* If your organization has an existing draft or previous submission, have it ready to share at the first session.
+
+## Before Publishing
+
+* Confirm the session formats listed match what your coaches actually offer, and remove "In person" if you are fully remote.
+* State your fees, sliding scale, or free-session policy somewhere visible before launch; this form does not collect payment.
+* Do not promise funding outcomes or approval rates anywhere on the page. Coaching improves proposals; it does not guarantee awards.
+* Decide how long you retain goals and availability data, and keep the collected information limited to scheduling and coaching needs.

@@ -1,81 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: ประก Rdv Peds Authorization For Medical Treatment
+    title: Pediatric Medical Treatment Authorization
     pages:
     - id: 1
       name: patient_name
-      label: Patient Name
-      hint: null
+      label: Patient Full Name
+      hint: Child or patient name exactly as on the medical record
       type: text
       options: []
       required: true
     - id: 2
       name: medical_condition
-      label: Medical Condition
-      hint: null
+      label: Reason for Treatment
+      hint: Brief description of the condition or care being authorized
       type: text
       options: []
       required: true
     - id: 3
       name: authorization_date
       label: Authorization Date
-      hint: null
+      hint: Date you are signing this authorization
       type: date
       options: []
       required: true
     - id: 4
       name: authorization_type
-      label: Authorization Type
-      hint: null
+      label: Treatment Being Authorized
+      hint: Select the category that best matches the planned care
       type: select_one
       options:
-      - Authorization for treatment
-      - Authorization for surgery
-      - Authorization for other procedures
+      - Routine office visit and examination
+      - Scheduled procedure or surgery
+      - Other diagnostic or therapeutic procedure
       required: true
     - id: 5
       name: authorization_period
-      label: Authorization Period
-      hint: null
-      type: select_multiple
+      label: Authorization Valid Period
+      hint: How long this consent should remain in effect
+      type: select_one
       options:
-      - Authorization for 24 hours
-      - Authorization for 72 hours
-      - Authorization for other periods
+      - 24 hours
+      - 72 hours
+      - Until revoked in writing
       required: true
     - id: 6
       name: doctor_name
-      label: Doctor Name
-      hint: null
+      label: Authorized Provider
+      hint: Name of the doctor or provider who may provide the treatment
       type: text
       options: []
       required: true
     - id: 7
       name: medical_facility
-      label: Medical Facility
-      hint: null
+      label: Treatment Facility
+      hint: Clinic or hospital where care will be provided
       type: text
       options: []
       required: true
     - id: 8
       name: phone
-      label: Phone
-      hint: null
+      label: Parent or Guardian Phone
+      hint: Daytime number where you can be reached for questions
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: email
-      label: Email
-      hint: null
+      label: Parent or Guardian Email
+      hint: Address for confirmation and care instructions
       type: email
       options: []
       required: false
     - id: 10
       name: note
-      label: Note
-      hint: null
+      label: Additional Instructions
+      hint: Allergies, medications, insurance notes, or limits on authorization
       type: note
       options: []
       required: false

@@ -13,28 +13,28 @@ inputSchema:
     - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: Your legal first name
       type: text
       options: []
       required: true
     - id: 3
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your legal last name
       type: text
       options: []
       required: true
     - id: 4
       name: email
       label: Email Address
-      hint: null
+      hint: Where confirmation about your hours will be sent
       type: email
       options: []
       required: true
     - id: 5
       name: phone
       label: Phone Number
-      hint: null
+      hint: Best number to reach you, if needed
       type: text
       options: []
       required: false
@@ -48,7 +48,7 @@ inputSchema:
     - id: 7
       name: school_organization
       label: School or Organization
-      hint: null
+      hint: The school or organization you volunteer through, if any
       type: text
       options: []
       required: false
@@ -77,35 +77,35 @@ inputSchema:
     - id: 10
       name: organization_name
       label: Organization Name
-      hint: null
+      hint: The group or agency you served
       type: text
       options: []
       required: true
     - id: 11
       name: organization_address
       label: Organization Address
-      hint: null
+      hint: Where the service took place
       type: text
       options: []
       required: true
     - id: 12
       name: supervisor_name
       label: Supervisor Name
-      hint: null
+      hint: The person who supervised your service
       type: text
       options: []
       required: true
     - id: 13
       name: supervisor_email
       label: Supervisor Email
-      hint: null
+      hint: So they can be asked to verify your hours
       type: email
       options: []
       required: true
     - id: 14
       name: supervisor_phone
       label: Supervisor Phone
-      hint: null
+      hint: Alternative way to reach your supervisor
       type: text
       options: []
       required: false
@@ -119,7 +119,7 @@ inputSchema:
     - id: 16
       name: service_type
       label: Type of Service
-      hint: null
+      hint: Pick the category that best fits your service
       type: select_one
       options:
       - Community Outreach
@@ -152,21 +152,21 @@ inputSchema:
     - id: 19
       name: service_date
       label: Date of Service
-      hint: null
+      hint: When the service took place
       type: date
       options: []
       required: true
     - id: 20
       name: start_time
       label: Start Time
-      hint: null
+      hint: When you started volunteering
       type: time
       options: []
       required: true
     - id: 21
       name: end_time
       label: End Time
-      hint: null
+      hint: When you finished volunteering
       type: time
       options: []
       required: true
@@ -180,7 +180,7 @@ inputSchema:
     - id: 23
       name: total_hours
       label: Total Hours
-      hint: Calculated automatically
+      hint: Worked from your start time, end time, and any break
       type: number
       options: []
       required: true
@@ -225,7 +225,7 @@ inputSchema:
     - id: 28
       name: verified_by_supervisor
       label: Verified by Supervisor
-      hint: null
+      hint: Whether your supervisor has confirmed these hours
       type: select_one
       options:
       - Yes - Verified
@@ -241,14 +241,14 @@ inputSchema:
     - id: 30
       name: verification_date
       label: Verification Date
-      hint: null
+      hint: When your supervisor confirmed the hours
       type: date
       options: []
       required: false
     - id: 31
       name: additional_entries
       label: Do You Have Additional Entries
-      hint: null
+      hint: Choose Yes to log another entry or No to submit
       type: select_one
       options:
       - Yes - Add More

@@ -1,79 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: mold_remediation_agreement
+    title: Mold Remediation Service Agreement
     pages:
     - id: 1
       name: client_name
-      label: Client Name
-      hint: null
+      label: Client Full Name
+      hint: The property owner or authorized representative approving this work.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: client_email
-      label: Client Email
-      hint: null
+      label: Email Address
+      hint: Used for the work schedule, invoices, and completion reports.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: property_address
       label: Property Address
-      hint: null
+      hint: Full address of the property where remediation will take place.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: remediation_type
-      label: Remediation Type
-      hint: null
+      label: Scope of Work
+      hint: Select the extent of remediation covered by this agreement.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Localized removal in a single room
+      - Multi-room remediation
+      - HVAC or crawl space remediation
+      - Clearance testing only
+      required: true
     - id: 5
       name: remediation_date
-      label: Remediation Date
-      hint: null
+      label: Scheduled Start Date
+      hint: The date work is expected to begin.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: remediation_time
-      label: Remediation Time
-      hint: null
+      label: Scheduled Start Time
+      hint: Approximate arrival time on the start date.
       type: time
       options: []
       required: false
     - id: 7
       name: remediation_status
-      label: Remediation Status
-      hint: null
-      type: select_multiple
+      label: Occupancy During Work
+      hint: Whether people will remain in the property while containment and
+        removal are under way.
+      type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - Occupants remain on site
+      - Property vacant during work
+      required: true
     - id: 8
       name: comments
-      label: Comments
-      hint: null
+      label: Access and Site Notes
+      hint: Gate codes, pets, parking, or health concerns the crew should know
+        about.
       type: text
       options: []
       required: false
     - id: 9
       name: assigned_to
-      label: Assigned to
-      hint: null
+      label: Remediation Contractor
+      hint: The company or certified technician performing the work named above.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: created_at
-      label: Created At
-      hint: null
-      type: text
+      label: What This Agreement Covers
+      hint: This form approves the scope, schedule, and contractor listed above.
+        Remediation addresses visible contamination at the time of service; it
+        cannot guarantee mold will never return unless the moisture source is
+        corrected. Independent post-remediation testing is recommended to verify
+        results.
+      type: note
       options: []
       required: false
+    - id: 11
+      name: client_consent
+      label: Work Authorization Decision
+      hint: Your decision on the scope of work described in this agreement.
+      type: select_one
+      options:
+      - I authorize the work described above
+      - I do not authorize the work
+      required: true
+    - id: 12
+      name: client_signature
+      label: Client Signature
+      hint: Type your full legal name to sign this authorization.
+      type: text
+      options: []
+      required: true

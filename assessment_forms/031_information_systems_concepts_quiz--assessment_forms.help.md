@@ -1,26 +1,30 @@
-# information_systems_concepts_quiz - Help Guide
+# Information Systems Concepts Quiz - Help Guide
+
 ## Purpose
-This form is designed to assess your understanding of information systems concepts.
+
+This quiz checks a learner's grasp of foundational information systems concepts after an introductory lesson or self-study module. It is used by instructors, trainers, or course designers to assess understanding of definitions, lifecycle phases, architecture, deployment, and evaluation. Responses identify gaps before advancing to applied systems work.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Read each question carefully and select the correct answer for each one.
-2. Make sure to answer all required questions (marked as "true").
-3. If you are unsure of an answer, try to provide the best possible response based on your knowledge.
-4. Use the provided options for select_one type questions.
+Enter your name and email at the top, then answer each multiple-choice question by selecting the single best option. The quiz should take about 10 minutes; answer without outside help unless your instructor says open-book is allowed. Use the final comments field only if you have a question about a topic you want reviewed.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (`1`, `note`, required: false): This is a brief note about the topic of information systems. It serves as an introduction to the following questions.
-* **What is information systems?** (`2`, `select_one`, required: true): This question asks for a single selection answer about the definition of information systems. Choose one of the provided options that best describes your understanding.
-* **What is systems analysis and design?** (`3`, `select_one`, required: true): This question asks for a single selection answer about systems analysis and design. Choose one of the provided options that best describes your understanding.
-* **What is systems development?** (`4`, `select_one`, required: true): This question asks for a single selection answer about systems development. Choose one of the provided options that best describes your understanding.
-* **What is systems thinking?** (`5`, `select_one`, required: true): This question asks for a single selection answer about systems thinking. Choose one of the provided options that best describes your understanding.
-* **What are some key information systems concepts?** (`6`, `note`, required: false): This is a free-form question where you can provide any relevant information systems concepts that come to mind.
-* **What are some key characteristics of information systems?** (`7`, `note`, required: false): This is a free-form question where you can provide any key characteristics of information systems that you are familiar with.
-* **What is the systems lifecycle?** (`8`, `select_one`, required: true): This question asks for a single selection answer about the systems lifecycle. Choose one of the provided options that best describes your understanding.
-* **What is the systems architecture?** (`9`, `select_one`, required: true): This question asks for a single selection answer about the systems architecture. Choose one of the provided options that best describes your understanding.
-* **What is systems deployment?** (`10`, `select_one`, required: true): This question asks for a single selection answer about systems deployment. Choose one of the provided options that best describes your understanding.
-* **What is systems maintenance?** (`11`, `select_one`, required: true): This question asks for a single selection answer about systems maintenance. Choose one of the provided options that best describes your understanding.
-* **What is systems evaluation?** (`12`, `select_one`, required: true): This question asks for a single selection answer about systems evaluation. Choose one of the provided options that best describes your understanding.
+* **Participant Name** (`participant_name`, text, required): Your full name for the gradebook. Use the name enrolled in the course.
+* **Email Address** (`participant_email`, email, required): Where quiz feedback and results will be sent. Double-check spelling.
+* **Quiz Instructions** (`intro_note`, note, optional): Read-only guidance; no response needed.
+* **What is an information system?** (`what_is_is`, select_one, required): Choose the definition covering hardware, software, data, people, and processes together.
+* **What is systems analysis and design?** (`systems_analysis_design`, select_one, required): Select the option describing study, design, and build to meet business needs.
+* **What is systems development?** (`systems_development`, select_one, required): Choose the full-lifecycle option from planning to implementation.
+* **What is systems thinking?** (`systems_thinking`, select_one, required): Select the holistic, interaction-focused definition.
+* **Which phases are part of the SDLC?** (`sdlc_phases`, select_one, required): Pick the complete Planning through Maintenance sequence.
+* **What does systems architecture describe?** (`systems_architecture`, select_one, required): Choose the structure, components, and relationships option.
+* **What is systems deployment?** (`systems_deployment`, select_one, required): Select installing, configuring, and making the system available.
+* **What is systems maintenance?** (`systems_maintenance`, select_one, required): Choose ongoing support and enhancements after go-live.
+* **What is systems evaluation?** (`systems_evaluation`, select_one, required): Select assessing performance and value against goals.
+* **Which are key characteristics of a good information system?** (`key_characteristics`, select_multiple, optional): Check all that apply; a good system is accurate, timely, secure, and relevant.
+* **Additional Comments or Questions** (`additional_comments`, text, optional): Optional space for follow-up questions; leave blank if none.
+
+## Before publishing
+
+Review every question and its correct answer before assigning the quiz for credit — the form collects responses but does not auto-grade, and the sample answer order shown here should be randomized or confirmed against your answer key. Adjust the difficulty and number of distractors to match your learners' level, and remove the email field if you collect responses anonymously. If you reuse this quiz semester to semester, update terminology to match your current textbook or curriculum so students are not tested on outdated definitions.

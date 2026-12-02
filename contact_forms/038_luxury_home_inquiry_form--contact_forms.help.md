@@ -1,30 +1,38 @@
-# luxury_home_inquiry_form - Help Guide
+# Luxury Property Buyer Inquiry — Help Guide
+
 ## Purpose
-The "luxury_home_inquiry_form" is a form used to inquire about luxury homes. It is meant to collect information from users who are looking for high-end properties or have questions about specific properties.
+This inquiry form connects buyers and sellers of high-end homes with a dedicated luxury property advisor. It collects your contact details, whether you are buying, selling, or both, the property styles and price range you have in mind, and any must-have features or locations. Your advisor uses this to prepare curated matches and arrange private showings before you ever sit down together. Every inquiry receives a personal response within one business day.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the required fields, marked with an asterisk (\*) as they are necessary to submit the form.
-2. For non-required fields, feel free to provide any information you feel is relevant to your inquiry.
-3. Be sure to select the correct options for "Property Type", "Currency", and "Select Properties" as needed.
+1. Enter your full name and email address; add a phone number if you are comfortable with calls or texts.
+2. Choose what kind of help you need — buying, selling, both, or a general market question.
+3. Select the property styles, price band, and features that describe what you are looking for.
+4. Note your timeline, financing status, and general availability for showings.
+5. Write anything specific in the final field — including a reference to a particular listing — and submit.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`name`, text, required): Enter your first name as it appears on your identification.
-* **email** (`email`, email, required): Enter your valid email address that we can use to contact you.
-* **Message** (`message`, note, optional): Write a brief message describing your inquiry or questions about luxury homes. You can include any specific properties or features you are interested in.
-* **Phone** (`phone`, text, optional): If you prefer to be contacted by phone, enter your phone number here.
-* **Time** (`time`, time, optional): Select the time of day that is most convenient for you to be contacted.
-* **Date** (`date`, date, optional): Select the date you are available to be contacted.
-* **Property Type** (`select_one_property_type`, select_one, optional): Choose the type of property you are interested in (e.g., "Yes" for a specific type of property).
-* **Currency** (`select_one_currency`, select_one, optional): Choose the currency you are interested in (e.g., "Yes" for a specific currency).
-* **Address** (`address`, text, optional): Enter any specific address or location you are interested in.
-* **Select Properties** (`select_multiple_properties`, select_multiple, optional): Choose the properties you are interested in (e.g., "Yes" for one or more specific properties).
-* **Additional Properties** (not present in the YAML input but added for completeness) 
-  (text, optional): If you have any additional properties in mind, describe them here.
+* **Your Inquiry Is Handled Privately** (note): Our confidentiality commitment up front.
+* **Full Name** (required): Who your advisor is assisting.
+* **Email Address** (required): Where listings and replies are sent.
+* **Phone Number** (optional): For calls or texts if you prefer them.
+* **Preferred Contact Method** (optional): Email, phone, or text.
+* **How Can We Help?** (required): Routes you to the right specialist.
+* **Property Styles Of Interest** (optional): The styles worth putting on your tour list.
+* **Target Price Range** (optional): A working range; refine it privately later.
+* **Locations Of Interest** (optional): Where to focus the search.
+* **Timeline** (optional): Shapes how aggressive the search should be.
+* **Must-Have Features** (optional): Non-negotiables your advisor filters on.
+* **Financing Status** (optional): Cash, pre-approved, needs an introduction, or undecided.
+* **Availability For Showings** (optional): When tours and calls fit your schedule.
+* **Tell Us More** (required): Anything specific, including listing addresses that caught your eye.
 
 ## Tips
-* Be as detailed and specific as possible when filling out the form.
-* If you have any questions or concerns, contact us at [insert contact information].
-* We will use the information provided to assist you with your luxury home inquiry.
+* You never need to disclose financial details in this form — "prefer to discuss" is always an acceptable answer.
+* If you saw a specific property on our site or in the press, name it in the final field so your advisor can pull its status immediately.
+
+## Before Publishing
+* Only promise the confidentiality level you can actually deliver: state plainly who sees submissions and how long they are retained.
+* Add a wire-fraud warning to the confirmation page and follow-up email — state that wiring instructions will only ever be delivered through a verified channel agreed with your client by phone, never first via email.
+* Verify that any listing referenced in auto-responses is still active before sending; stale inventory erodes trust quickly at this price point.
+* Do not guarantee availability, pricing, or investment returns anywhere on the page; market values move and every statement should survive being quoted back to you.

@@ -1,54 +1,34 @@
-# lash_intake_form - Help Guide
+# Lash Extension Intake Form - Help Guide
+
 ## Purpose
-This form is designed for clients to provide their information and preferences for lash extensions services. It guides clients through the process of choosing their desired lash style, services, and other relevant details.
+This form is completed by clients before a lash extension appointment so the lash artist can prepare for the visit. It collects the client's contact details, the services and lash look they want, any eye or skin conditions the artist should know about, and consent to the service and photo release. The salon keeps this record as the client's intake and consent record for each appointment.
 
 ## How To Complete This Form
-1.  Fill out the "Lash Extension Intake" page with your general information.
-2.  Review and acknowledge the Lash Extension Consent Form.
-3.  Select your desired "Client Information" from the options provided.
-4.  Provide your "Contact Information" for communication purposes.
-5.  Choose the services you wish to receive from the list of options.
-6.  Specify your "Lash Style" and "Lash Size" preferences.
-7.  Identify your "Client Witnessed By" information.
-8.  Provide the name and title of the witness, if applicable.
-9.  Sign the "Staff Signature", "Client Signature", and "Witness Signature" fields as required.
-10.  Add any "Additional Notes" in the free-form text fields.
-11.  Grant permission for your "Photo Release" by filling out the designated field.
+To complete this form, follow these steps:
+
+1. Enter your name, email, phone number, and appointment date.
+2. Select the lash services you are booking and describe the style you want.
+3. Share any lash size or length preferences.
+4. Tell us about any allergies, sensitivities, or eye conditions we should know about.
+5. Confirm that you have read and understood the consent form.
+6. Choose whether we may photograph your finished lashes.
+7. Add any additional notes, sign, and date the form.
 
 ## Field-by-Field Explanation
 
-*   **Lash Extension Intake** (`1`): This is the main page for providing your general information.
-*   **I have read and understand the Lash Extension Consent Form** (`2`): This section acknowledges that you have read and understood the consent form.
-*   **Client Information** (`3`): Enter your name, address, phone number, and email for client details.
-*   **Contact Information** (`4`): Enter your email, phone number, and address for communication purposes.
-*   **Services** (`5`): Select the services you wish to receive from the list of options provided.
-*   **Lash Style** (`6`): Enter the style of lashes you desire.
-*   **Lash Size** (`7`): Enter the desired size of lashes.
-*   **Client Witnessed By** (`8`): Identify the witness or person present during your appointment.
-*   **Client Witnessed By Options** (`9`): This is a free-form text field for the witness's name.
-*   **Witness Title** (`10`): Enter the title of the witness, if applicable.
-*   **Witness Name** (`11`): This is a free-form text field for the witness's name.
-*   **Witness Signature** (`15`): Sign your name as a witness.
-*   **Staff Signature** (`13`): Sign your name as a staff member performing the service.
-*   **Client Signature** (`14`): Sign your name as the client.
-*   **Additional Notes** (`16`): Add any additional comments or remarks about your service.
-*   **Client Notes** (`17`): Add any additional comments or remarks.
-*   **Service Notes** (`18`): Add any additional comments or remarks about your service.
-*   **Photo Release** (`19`): Grant permission for your photo to be taken.
-*   **Client Photo** (`20`): Enter a photo of yourself (if applicable).
-*   **Lash Artist** (`21`): Enter the name of the lash artist performing the service.
-*   **Lash Technician** (`22`): Enter the name of the lash technician performing the service.
-*   **Lash Manager** (`23`): Enter the name of the lash manager, if applicable.
-*   **Date** (`24`): Enter the date of your appointment.
-*   **Witness Name** (`9`): This is a free-form text field for the witness's name.
-*   **Witness Title** (`10`): Enter the title of the witness, if applicable.
-*   **Witness Phone** (`11`): Enter the witness's phone number.
-*   **Date and Time** (`12`): Enter the date and time of your appointment.
+* **Client name**: Enter your full name.
+* **Email address**: Enter an email address we can use to confirm your appointment.
+* **Phone number**: Enter a phone number where we can reach you about your appointment.
+* **Appointment date**: Select the date of your lash appointment.
+* **Services requested (Classic set, Volume set, Hybrid set, Lash lift, Lash removal)**: Select the lash services you are booking.
+* **Lash style preference**: Describe the look you want, such as natural, cat eye, or doll eye.
+* **Lash size or length preference**: Mention a preferred lash length or curl if you have one.
+* **Eye or skin conditions we should know about**: Let us know about any allergies, sensitivities, eye conditions, or recent eye procedures before your appointment.
+* **I have read and understand the lash extension consent form (Yes, No)**: Select Yes to confirm you have read and understood the consent form for this service.
+* **Photo release for portfolio and social media (Yes, No)**: Select Yes if we may take photos of your finished lashes for our portfolio or social media.
+* **Additional notes**: Add anything else about your appointment, such as inspiration photos or special requests.
+* **Client signature**: Type your full name to sign this intake form.
+* **Signature date**: Select today's date.
 
-## Tips
-
-*   Make sure to review each field carefully before submitting the form.
-*   Enter accurate and up-to-date information to ensure smooth communication and service delivery.
-*   If you have any additional comments or questions, feel free to use the free-form text fields provided.
-*   Grant permission for your photo release if you wish to have photos taken during the service.
-*   Sign all required signature fields as requested.
+## Before publishing
+This form collects health-related information (eye conditions, allergies, recent procedures) and consent, so make sure the accompanying consent form has been reviewed by your studio or a legal professional and that the salon is insured to perform lash services. Do not use the health questions to claim that the service is safe or suitable for a particular client; a patch test or professional assessment should still be done at the appointment. Confirm the photo release wording matches how the salon actually uses images, and store submissions securely since they contain personal and health information.

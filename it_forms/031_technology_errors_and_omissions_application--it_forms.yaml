@@ -15,44 +15,81 @@ inputSchema:
     title: Technology Errors And Omissions Application
     pages:
     - id: 1
-      name: technology_errors_and_omissions_application_form
-      label: Company Details
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: The legal name of the company applying for coverage.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: technology_errors_and_omissions_application_form
-      label: Contact Person
-      hint: null
+      name: company_address
+      label: Business Address
+      hint: The company's principal business address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: technology_errors_and_omissions_application_form
-      label: Technology Details
-      hint: null
+      name: contact_name
+      label: Contact Person
+      hint: The person the insurer should contact about this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: technology_errors_and_omissions_application_form
-      label: Risk Factors
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Email address for the contact person.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: technology_errors_and_omissions_application_form
-      label: Agreement
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number for the contact person.
       type: text
       options: []
       required: false
     - id: 6
-      name: technology_errors_and_omissions_application_form
-      label: Submit
-      hint: null
+      name: business_type
+      label: Primary Business Type
+      hint: The main technology service the company provides.
+      type: select_one
+      options:
+      - Software development
+      - IT consulting
+      - Managed IT services
+      - Cybersecurity services
+      - Other technology services
+      required: true
+    - id: 7
+      name: years_in_business
+      label: Years in Business
+      hint: How many years the company has operated.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: prior_claims
+      label: Prior Claims
+      hint: Has the company faced any claims or lawsuits in the past five years?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: prior_claims_details
+      label: Prior Claims Details
+      hint: A short description of any claims, including dates and current status. Leave blank if there were none.
       type: text
       options: []
       required: false
+    - id: 10
+      name: agreement
+      label: Information Accuracy Confirmation
+      hint: Confirm the information you provided is complete and accurate to the best of your knowledge.
+      type: select_one
+      options:
+      - 'Yes, I confirm the information is complete and accurate'
+      - 'No, I need to review it first'
+      required: true

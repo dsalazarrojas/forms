@@ -15,79 +15,166 @@ inputSchema:
     title: Vendor Due Diligence Survey
     pages:
     - id: 1
-      name: business_details
-      label: Business Details
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: The legal name of the company being assessed as a vendor.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: financial_history
-      label: Financial History
-      hint: null
+      name: company_address
+      label: Company Address
+      hint: The registered or principal business address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: operational_practices
-      label: Operational Practices
-      hint: null
+      name: company_phone
+      label: Company Phone Number
+      hint: The main contact phone number for the company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: business_performance
-      label: Business Performance
-      hint: null
-      type: text
+      name: company_email
+      label: Company Email Address
+      hint: The email address for procurement and contract correspondence.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: financial_status
-      label: Financial Status
-      hint: null
-      type: text
+      name: years_in_business
+      label: Years in Business
+      hint: Enter how many years the company has been operating.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: management_structure
-      label: Management Structure
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: business_license
+      label: Does the Company Hold a Valid Business License?
+      hint: Confirm the company is licensed to operate in its jurisdiction.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - In progress
+      required: true
     - id: 7
-      name: management_experience
-      label: Management Experience
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: tax_authority
+      label: Tax Registration Status
+      hint: Confirm the company is registered with the applicable tax authority.
+      type: select_one
+      options:
+      - Registered and in good standing
+      - Registered
+      - Not registered
+      - Not sure
+      required: true
     - id: 8
       name: ownership_structure
       label: Ownership Structure
-      hint: null
-      type: text
-      options: []
-      required: false
+      hint: Select the legal structure of the business.
+      type: select_one
+      options:
+      - Sole Proprietorship
+      - Partnership
+      - Limited Liability Company (LLC)
+      - Corporation
+      - Non-Profit
+      - Government Entity
+      - Other
+      required: true
     - id: 9
-      name: financial_instruments
-      label: Financial Instruments
-      hint: null
+      name: key_owners
+      label: Key Owners or Principals
+      hint: List the names of the primary owners or principals. Write "N/A" if not applicable.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: business_license
-      label: Business License
-      hint: null
+      name: management_structure
+      label: Management Team Overview
+      hint: Briefly describe the management team and how the company is run.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: services_offered
+      label: Products or Services Offered
+      hint: Describe the products or services the company provides.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: key_clients
+      label: Key Clients or Customer Sectors
+      hint: List notable clients or the industries the company serves.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: operational_practices
+      label: Describe Key Operational Practices
+      hint: Outline quality control, delivery, and other day-to-day operational practices.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: financial_status
+      label: Financial Status Overview
+      hint: Provide a brief overview of the company's financial health, such as revenue range and profitability.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: financial_references
+      label: Financial or Banking References
+      hint: Optional. List banks or references that can verify financial standing.
       type: text
       options: []
       required: false
-    - id: 11
-      name: tax_authority
-      label: Tax Authority
-      hint: null
+    - id: 16
+      name: insurance_coverage
+      label: Does the Company Carry Liability Insurance?
+      hint: Confirm whether the company has active liability coverage.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 17
+      name: insurance_details
+      label: Insurance Details
+      hint: Optional. Note the types and limits of coverage held.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: certifications
+      label: Certifications or Compliance
+      hint: Optional. List any relevant certifications, such as quality, security, or industry standards.
+      type: text
+      options: []
+      required: false
+    - id: 19
+      name: compliance_disclosures
+      label: Compliance Disclosures
+      hint: Note any pending litigation, sanctions, or compliance issues. Write "none" if there are none.
+      type: text
+      options: []
+      required: true
+    - id: 20
+      name: references
+      label: Client References
+      hint: Optional. Provide contact details for references who can vouch for the company.
+      type: text
+      options: []
+      required: false
+    - id: 21
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Anything else procurement should know.
       type: text
       options: []
       required: false

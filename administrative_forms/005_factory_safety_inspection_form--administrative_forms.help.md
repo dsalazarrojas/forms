@@ -1,27 +1,24 @@
-# factory_safety_inspection_form - Help Guide
+# Factory Safety Inspection Form - Help Guide
+
 ## Purpose
-This form is used to report on the safety conditions and equipment of your factory. It includes sections for checking if safety equipment is in use, personal protective equipment (PPE) usage, and submitting a general report.
+This form is used by a trained inspector to record a routine safety walkthrough of a specific factory area or line. It captures who inspected, when and where, whether safety equipment and PPE requirements were met, what hazards were found, and what corrective actions are needed so issues can be tracked to closure.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Begin by selecting the relevant sections you want to report on. You can choose to fill out sections related to safety equipment, PPE, and submitting a general report.
-2. For each section, select the appropriate options that apply to your current safety conditions. Be as accurate as possible when answering these questions.
-3. Fill out the required fields, such as the inspection date and time.
+1. Enter your name, the inspection date, and the exact area or line inspected.
+2. Assess safety equipment availability and PPE compliance and select the result for each.
+3. Describe any hazards found and the corrective actions, owner, and target date — write "None" if nothing was found.
+4. Select the overall result and sign with your full name before submitting.
 
 ## Field-by-Field Explanation
+* **Inspector Name** (text, required): Person who performed the walkthrough.
+* **Inspection Date** (date, required): Date of the inspection.
+* **Factory Area or Line** (text, required): Specific location inspected.
+* **Safety Equipment Available and Accessible** (select_one, required): Whether required guards, extinguishers, eyewash, and similar equipment were in place.
+* **PPE Compliance Observed** (select_one, required): Whether workers were wearing required protective equipment.
+* **Hazards Identified** (text, required): Hazards found or "None."
+* **Corrective Actions Required** (text, required): Actions, responsible person, and due date, or "None."
+* **Overall Inspection Result** (select_one, required): Pass, pass with observations, or fail.
+* **Inspector Signature** (text, required): Typed full name as electronic signature for this record.
 
-* **Factory Safety Inspection Form** (`section_1`, `note`, not required): This section is a placeholder for any additional information you may need to provide about the factory's safety inspection.
-* **General** (`section_2`, `text`, not required): This section is for you to provide any general comments or observations about the factory's safety conditions.
-* **Safety Equipment** (`section_3`, `select_one`, not required): Select 'Yes' if you have used the safety equipment during the inspection, or 'No' otherwise.
-* **Personal Protective Equipment** (`section_4`, `select_multiple`, not required): Select all the PPE that you used during the inspection.
-* **Factory Safety Inspection Form** (`section_5`, `date`, not required): Enter the date of the safety inspection in the format 'YYYY-MM-DD'.
-* **Factory Safety Inspection Form** (`section_6`, `time`, not required): Enter the time of the safety inspection in the format 'HH:MM AM/PM'.
-* **Factory Inspection Report** (`section_7`, `text`, not required): Provide a detailed report of your inspection findings in this section.
-* **Inspection Date** (`section_8`, `date`, not required): Enter the date of the inspection in the format 'YYYY-MM-DD'.
-
-## Tips
-
-* Be as accurate as possible when answering the questions in this form.
-* If you are unsure about any of the sections or fields, contact your supervisor or factory management for guidance.
-* Only fill out this form if you are authorized to do so.
+## Before Publishing
+This checklist supports routine safety monitoring — it is not a substitute for a certified safety audit or proof of regulatory compliance, and a "Pass" here does not certify the area against any external standard. Require that only trained, authorized inspectors complete it, escalate any "Fail" or non-compliant PPE finding through your hazard-reporting channel immediately, and retain completed forms per your safety record-keeping policy. Customize the equipment and PPE items to match the actual requirements of each area rather than using a single generic list for the whole plant.

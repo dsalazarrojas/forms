@@ -4,93 +4,83 @@ inputSchema:
     title: Library Feedback Form
     pages:
     - id: 1
-      name: feedback_form
-      label: feedback_form
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: feedback_type
+      label: Feedback Type
+      hint: What kind of feedback are you sharing?
+      type: select_one
+      options:
+      - Suggestion
+      - Complaint
+      - Praise
+      - General feedback
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: feedback_category
+      label: Feedback Category
+      hint: What area of the library does your feedback relate to?
+      type: select_one
+      options:
+      - Collections and books
+      - Services and staff
+      - Facilities
+      - Opening hours
+      - Technology and computers
+      - Events and programs
+      - Other
+      required: true
     - id: 3
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: feedback_details
+      label: Your Feedback
+      hint: Please share your feedback in your own words
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: Overall, how satisfied are you with the library?
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 5
-      name: suggestion
-      label: suggestion
-      hint: null
+      name: name
+      label: Name
+      hint: Your name, if you would like us to follow up
       type: text
       options: []
       required: false
     - id: 6
-      name: complaint
-      label: complaint
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Your email address, if you would like us to follow up
+      type: email
       options: []
       required: false
     - id: 7
-      name: praise
-      label: praise
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A phone number, if you would like us to follow up by phone
       type: text
       options: []
       required: false
     - id: 8
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
+      name: contact_permission
+      label: Contact Permission
+      hint: May we contact you about your feedback?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 9
-      name: fax
-      label: fax
-      hint: null
-      type: text
+      name: submit_date
+      label: Submission Date
+      hint: Today's date
+      type: date
       options: []
-      required: false
-    - id: 10
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: name_2
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: goals
-      label: goals
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: category
-      label: category
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

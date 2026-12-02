@@ -1,54 +1,57 @@
-# football_registration_form - Help Guide
+# Football Registration Form - Help Guide
+
 ## Purpose
-The "football_registration_form" is designed to collect essential information about players registering for a football team. This form helps the team administrators gather details such as player personal information, playing status, emergency contacts, and team affiliation.
+
+This form collects the information needed to register a player for a football (soccer) team. It is used by parents, guardians, or adult players registering on their own, and it captures the player's details, preferred position, and a reliable emergency contact. The information you provide helps the coaching staff place the player in the right age group, prepare the team roster, and reach the right person in an emergency.
 
 ## How To Complete This Form
+
 To complete the form, follow these steps:
 
-1.  On the "Player Information" page, provide your:
-    *   First Name
-    *   Last Name
+1.  In the "Player Information" section, enter the player's:
+    *   First Name and Last Name
     *   Date of Birth
-2.  On the "Emergency Contact" page, fill in:
-    *   Emergency Contact Name
-    *   Emergency Phone Number
-    *   Emergency Phone Extension (if applicable)
-    *   Emergency Email (if applicable)
-3.  On the "Player Status" page, select your:
-    *   Player Position (e.g., "Yes" or "No")
-    *   Player Status (e.g., "Active" or "Inactive")
-4.  On the "Team Affiliation" page, select your:
-    *   Team Affiliation (e.g., "Yes" or "No")
-    *   Team Name (if applicable)
-5.  On the "Notes" page, add any additional comments or information about your registration or team status.
+    *   Email Address and Phone Number
+2.  In the "Team and Position" section, tell us:
+    *   The name of the team the player is joining
+    *   The position the player prefers
+    *   A preferred shirt number (optional)
+    *   Whether this is a new or returning player
+3.  In the "Emergency Contact" section, provide:
+    *   Emergency Contact Name and Phone
+    *   Emergency Contact Email (optional)
+    *   Any medical conditions the coaching staff should know about
+4.  Use the "Additional Notes" field at the end for anything else the coach should know.
 
 ## Field-by-Field Explanation
-*   **Player Information (Player Information)** (`player_info`, `text`, required: false): This page is the first step in filling out the form. Enter your first name, last name, and date of birth in the corresponding fields.
-*   **First Name (first_name)** (`first_name`, `text`, required: false): Enter your first name as it appears on your identification documents.
-*   **Last Name (last_name)** (`last_name`, `text`, required: false): Enter your last name as it appears on your identification documents.
-*   **Date of Birth (birth_date)** (`birth_date`, `date`, required: false): Enter your date of birth in the correct format (e.g., MM/DD/YYYY).
-*   **Team Name (team_name)** (`team_name`, `text`, required: false): Enter the name of the team you are registering for (if applicable).
-*   **Player Position (player_position)** (`player_position`, `select_one`, required: false): Select "Yes" if you are a player, "No" otherwise.
-*   **Shirt Number (shirt_number)** (`shirt_number`, `number`, required: false): Enter your shirt number (if applicable).
-*   **Emergency Contact (emergency_contact)** (`emergency_contact`, `text`, required: false): Enter the name of the emergency contact person.
-*   **Emergency Contact Name (emergency_name)** (`emergency_name`, `text`, required: false): Enter the last name of the emergency contact person.
-*   **Emergency Phone (emergency_phone)** (`emergency_phone`, `text`, required: false): Enter the primary phone number of the emergency contact person.
-*   **Emergency Phone Extension (emergency_phone_extension)** (`emergency_phone_extension`, `text`, required: false): Enter the phone extension of the emergency contact person (if applicable).
-*   **Emergency Email (emergency_email)** (`emergency_email`, `text`, required: false): Enter the email address of the emergency contact person (if applicable).
-*   **Team Manager (team_manager)** (`team_manager`, `select_one`, required: false): Select "Yes" if the emergency contact person is the team manager, "No" otherwise.
-*   **Player Status (player_status)** (`player_status`, `select_multiple`, required: false): Select the player's active status (e.g., "Active" or "Inactive").
-*   **Notes (notes)** (`notes`, `note`, required: false): Add any additional comments or information about your registration or team status.
-*   **Player Position 2 (player_position_2)** (`player_position_2`, `text`, required: false): Enter your player's secondary position or role.
-*   **Emergency Phone Area Code (emergency_phone_area_code)** (`emergency_phone_area_code`, `text`, required: false): Enter the area code of the emergency contact person's phone (e.g., 1, 2, or 3-digit area code).
-*   **Emergency Phone Number (emergency_phone_number)** (`emergency_phone_number`, `text`, required: false): Enter the primary phone number of the emergency contact person (without the area code).
-*   **Emergency Phone Extension 2 (emergency_phone_extension_2)** (`emergency_phone_extension_2`, `text`, required: false): Enter the phone extension of the emergency contact person (if applicable).
-*   **Player Position 3 (player_position_3)** (`player_position_3`, `text`, required: false): Enter your player's tertiary position or role.
-*   **Notes 2 (notes2)** (`notes2`, `note`, required: false): Add any additional comments or information about your registration or team status.
-*   **Notes 3 (notes3)** (`notes3`, `note`, required: false): Add any additional comments or information about your registration or team status.
-*   **Submit (submit)** (`submit`, `text`, required: false): Submit the form to finalize your registration.
+
+*   **Player Information** (`player_info_header`, `note`): Section heading. No action needed.
+*   **First Name** (`first_name`, `text`, required): Enter the player's first name.
+*   **Last Name** (`last_name`, `text`, required): Enter the player's last name.
+*   **Date of Birth** (`birth_date`, `date`, required): Select the player's date of birth. This is used to place them in the correct age group.
+*   **Email Address** (`contact_email`, `email`, required): The address the coach should use for team updates and schedule changes.
+*   **Phone Number** (`contact_phone`, `text`, required): The best number to reach the player's parent or guardian.
+*   **Team and Position** (`team_position_header`, `note`): Section heading. No action needed.
+*   **Team Name** (`team_name`, `text`, required): The name of the team the player is joining.
+*   **Preferred Position** (`position`, `select_one`, required): Select the position the player would like to play, or "No preference".
+*   **Shirt Number** (`shirt_number`, `number`, optional): A preferred shirt number, or leave blank to be assigned one.
+*   **Registration Status** (`player_status`, `select_one`, required): Select "New player" or "Returning player" so the coach can tell first-time registrations apart.
+*   **Emergency Contact** (`emergency_header`, `note`): Section heading. No action needed.
+*   **Emergency Contact Name** (`emergency_name`, `text`, required): Full name of the person to contact in an emergency.
+*   **Emergency Contact Phone** (`emergency_phone`, `text`, required): A phone number where the emergency contact can be reached during practice and games.
+*   **Emergency Contact Email** (`emergency_email`, `email`, optional): An email for the emergency contact, if available.
+*   **Medical Notes** (`medical_notes`, `text`, optional): Any medical conditions, allergies, or injuries the coaching staff should know about. Sharing this is optional but helps keep the player safe.
+*   **Additional Notes** (`additional_notes`, `note`, optional): Anything else about the player's experience or schedule.
 
 ## Tips
 
-*   Make sure to fill out all required fields to ensure accurate and complete registration.
-*   Review the form carefully before submitting to avoid errors.
-*   If you are unsure about any field, contact the team administrator for assistance.
+*   Double-check the phone numbers you enter; the coach relies on them for urgent calls.
+*   Use the player's legal name so the roster matches registration records.
+*   If you are unsure which team name to enter, ask the coach before submitting.
+
+## Before Publishing
+
+*   For youth leagues, confirm your age-group cut-off rules before collecting birth dates, and decide whether you need proof of age at the first session.
+*   If the form is used for players under 18, collect the registration from a parent or guardian, and note that medical and emergency-contact details should only be shared with authorized coaching staff.
+*   Review how your organization stores and deletes the personal and medical data collected here, and keep it accessible only to those who need it for safety.
+*   This form only collects registration and emergency information. If you later add a liability release or waiver, have it reviewed by a lawyer before publishing; this form does not waive any liability by itself.

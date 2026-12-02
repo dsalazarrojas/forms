@@ -1,63 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: counseling_appointment_authorization_form
+    title: Counseling Appointment Authorization Form
     pages:
     - id: 1
-      name: client_info
-      label: client_info
-      hint: null
-      type: text
+      name: intro_note
+      label: About This Authorization
+      hint: This form authorizes scheduling of counseling sessions and confirms your consent to participate.
+      type: note
       options: []
       required: false
     - id: 2
       name: client_name
-      label: client_name
-      hint: null
+      label: Client Full Name
+      hint: Enter your full legal name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: client_contact
-      label: client_contact
-      hint: null
-      type: text
+      name: client_email
+      label: Email Address
+      hint: Enter the email where appointment confirmations should be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: session_date
-      label: session_date
-      hint: null
-      type: date
+      name: client_phone
+      label: Phone Number
+      hint: Enter the best phone number to reach you about appointments
+      type: text
       options: []
       required: false
     - id: 5
-      name: session_time
-      label: session_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: session_details
-      label: session_details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: consent
-      label: consent
-      hint: null
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: Select how you would like the office to contact you
       type: select_one
       options:
-      - I consent to participate
-      - I decline to participate
+      - Email
+      - Phone
+      - Either email or phone
+      required: false
+    - id: 6
+      name: session_date
+      label: Preferred Session Date
+      hint: Select your first-choice date for the counseling session
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: session_time
+      label: Preferred Session Time
+      hint: Select your preferred time for the session
+      type: time
+      options: []
       required: true
     - id: 8
-      name: client_signature
-      label: client_signature
-      hint: null
+      name: session_type
+      label: Session Type
+      hint: Select the type of counseling session you are requesting
+      type: select_one
+      options:
+      - Individual Session
+      - Couples Session
+      - Family Session
+      - Group Session
+      - Initial Consultation
+      required: true
+    - id: 9
+      name: counselor_preference
+      label: Counselor Preference
+      hint: Enter a preferred counselor name or write no preference
       type: text
       options: []
       required: false
+    - id: 10
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Briefly describe what you would like to discuss, for example stress management or relationship concerns
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: consent
+      label: Authorization and Consent
+      hint: Confirm your understanding that you authorize scheduling and consent to participate
+      type: select_one
+      options:
+      - I authorize scheduling and consent to participate in counseling
+      - I have questions and request contact before scheduling
+      required: true
+    - id: 12
+      name: client_signature
+      label: Electronic Signature
+      hint: Type your full legal name to sign this authorization
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: signature_date
+      label: Signature Date
+      hint: Select the date you are signing this form
+      type: date
+      options: []
+      required: true

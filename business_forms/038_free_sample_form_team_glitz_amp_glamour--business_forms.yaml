@@ -1,88 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: free-sample-form-team-glitz-glamour
+    title: Glitz and Glamour Free Sample Request Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it should appear on the shipment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as it should appear on the shipment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we will send your sample confirmation.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional number in case we need to reach you about delivery.
       type: text
       options: []
       required: false
     - id: 5
-      name: company_name
-      label: Company Name
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Full street address, city, state, and ZIP for delivery.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: select_one
-      label: Select One
-      hint: null
+      name: product_interest
+      label: Product You Would Like to Sample
+      hint: Choose the product line you are most interested in trying.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Makeup and Cosmetics
+      - Skincare
+      - Hair Care
+      - Fragrance
+      - Mixed Discovery Set
+      required: true
     - id: 7
-      name: select_multiple
-      label: Select Multiple
-      hint: null
+      name: sample_preferences
+      label: Sample Preferences
+      hint: Select any preferences that help us match your sample.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Sensitive Skin Friendly
+      - Cruelty-Free / Vegan
+      - Fragrance-Free
+      - For Oily Skin
+      - For Dry Skin
       required: false
     - id: 8
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
+      name: how_heard
+      label: How Did You Hear About This Offer?
+      hint: Let us know what brought you to this sample request.
+      type: select_one
+      options:
+      - Instagram / TikTok
+      - Friend or Family Referral
+      - In-Store Display
+      - Email Newsletter
+      - Other
       required: false
     - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent
+      label: Agreement to Sample Terms
+      hint: Confirm you understand this is one sample per household while supplies last.
+      type: select_one
+      options:
+      - I agree — one sample per household, while supplies last
+      - I do not agree
+      required: true

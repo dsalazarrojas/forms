@@ -1,37 +1,31 @@
 # Online Teaching Tools Survey - Help Guide
+
 ## Purpose
-This guide will walk you through the Online Teaching Tools Survey, a form designed to gather feedback on online teaching tools and their ease of use. This survey aims to understand your experiences and perceptions of various online teaching tools, such as Google Classroom, Zoom, Microsoft Teams, and Discord.
+
+This survey gathers feedback from teachers and instructors about the online tools they use for instruction — such as Google Classroom, Zoom, Microsoft Teams, and Discord. It asks which tools you rely on, how easy they are to use, what challenges you have encountered, and whether you would recommend them to colleagues. Responses help schools and program coordinators understand which tools are working and where teachers need more support or training.
 
 ## How To Complete This Form
-To complete the survey, follow these steps:
 
-1. Review the survey questions carefully to understand what we're asking.
-2. Answer each question to the best of your ability.
-3. Fill in the required fields (indicated by *) as accurately as possible.
-4. For the "what_online_teaching_tools_do_you_usually_use" question, select all online teaching tools you commonly use.
-5. For the "how_do_you_rate_the_ease_of_use_of_the_online_teaching_tools" question, choose your rating from the provided options (Easy, Medium, Hard).
-6. For the "what_were_the_main_challenges_you_faced_when_using_the_online_teaching_tools" question, type your answer in the text field.
-7. For the "would_you_recommend_the_online_teaching_tools_to_other_teachers" question, choose your recommendation from the provided options (Yes or No).
-8. Finally, fill in your email and phone number (if applicable) in the respective fields.
+1. Tell us your teaching role so we can group feedback by context.
+2. Check every tool you use regularly and list any others not shown.
+3. Rate the overall ease of use and describe the main challenges and your most helpful feature.
+4. Let us know whether you would recommend your primary tools and add any final comments. Your email is optional.
 
 ## Field-by-Field Explanation
-* **Online Teaching Tools Survey Form** (`online_teaching_tools_survey_form`): This is the header for the survey form.
-* **Online Teaching Tools Survey Title** (`online_teaching_tools_survey_title`): Provide a title for your survey response.
-* **What online teaching tools do you usually use?** (`what_online_teaching_tools_do_you_usually_use`): Select all online teaching tools you commonly use from the list:
-	+ Google Classroom
-	+ Zoom
-	+ Microsoft Teams
-	+ Discord
-	+ Other (please specify)
-* **How do you rate the ease of use of the online teaching tools?** (`how_do_you_rate_the_ease_of_use_of_the_online_teaching_tools`): Choose your rating from:
-	+ Easy
-	+ Medium
-	+ Hard
-* **What were the main challenges you faced when using the online teaching tools?** (`what_were_the_main_challenges_you_faced_when_using_the_online_teaching_tools`): Type your answer in the text field.
-* **Would you recommend the online teaching tools to other teachers?** (`would_you_recommend_the_online_teaching_tools_to_other_teachers`): Choose your recommendation from:
-	+ Yes
-	+ No
-* **Comments** (`comments`): Add any additional comments or feedback about your experience with the online teaching tools.
-* **Email** (`email`): Enter your email address.
-* **Phone** (`phone`): Enter your phone number (if applicable).
-* **Submit** (`submit`): Once you've completed the survey, click submit to submit your response.
+
+* **Your Teaching Role**: Your current position or setting. This helps interpret tool needs across different classrooms.
+* **Which Online Teaching Tools Do You Use Regularly?**: Select all tools that are part of your typical teaching workflow.
+* **Other Tools You Use**: Names of any tools not listed above.
+* **How Easy Are Your Primary Tools to Use?**: Your general day-to-day experience, from very easy to very difficult.
+* **Main Challenges You Have Faced**: Specific problems such as login issues, breakout rooms, assignment workflow, or student participation.
+* **Most Helpful Feature**: The single feature that helps you or your students the most.
+* **Would You Recommend Your Primary Tools to Other Teachers?**: Your overall recommendation based on this term.
+* **Additional Comments**: Any other observations you want to share.
+* **Email Address**: Optional contact for follow-up questions; leave blank to stay anonymous.
+
+## Before Publishing
+
+* **Keep it anonymous by default.** Make email optional and say so in the form introduction. Do not link responses to performance evaluations or require a school email if anonymity will improve honesty.
+* **Scope your tool list to your context.** Replace the default tool options with the actual platforms your school or program provides before sending, and add an "Other" with a free-text follow-up so teachers can name what you missed.
+* **Use results to plan support, not to rank teachers.** This survey measures experience with tools, not teaching quality. Report findings as aggregate needs (e.g., "40% reported breakout-room difficulties") and follow up with training rather than individual call-outs.
+* **Set a clear time window.** Tell respondents which term or period you are asking about so answers are comparable.

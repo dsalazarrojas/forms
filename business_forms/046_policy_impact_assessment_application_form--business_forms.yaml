@@ -1,190 +1,206 @@
 inputSchema:
   type: object
   properties:
-    title: policy_impact_assessment_application_form
+    title: Policy Impact Assessment Application
     pages:
     - id: 1
       name: new_policies
-      label: New Policies
-      hint: null
+      label: Policy Title
+      hint: Enter the official title of the proposed or new policy
       type: text
       options: []
       required: true
     - id: 2
       name: objectives
-      label: Objectives
-      hint: null
-      type: text
+      label: Policy Objectives
+      hint: Summarize the goals and intended outcomes of this policy
+      type: note
       options: []
-      required: false
+      required: true
     - id: 3
       name: impacts
-      label: Impacts
-      hint: null
+      label: Expected Impact Level
+      hint: Select the anticipated breadth of impact
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Minimal
+      - Moderate
+      - Significant
+      - Organization-Wide
+      required: true
     - id: 4
       name: stakeholders
-      label: Stakeholders
-      hint: null
+      label: Affected Stakeholder Groups
+      hint: Select all groups expected to be affected
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Employees
+      - Management
+      - Customers or Clients
+      - Regulators
+      - Community
+      - Vendors or Partners
       required: false
     - id: 5
       name: supporting_documents
       label: Supporting Documents
-      hint: null
-      type: text
+      hint: List or describe attached evidence, data, or references
+      type: note
       options: []
       required: false
     - id: 6
       name: review_comments
-      label: Review Comments
-      hint: null
-      type: text
+      label: Initial Review Comments
+      hint: Enter any preliminary assessment or reviewer notes
+      type: note
       options: []
-      required: true
+      required: false
     - id: 7
       name: policy_category
       label: Policy Category
-      hint: null
+      hint: Select the category that best describes this policy
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Governance
+      - Human Resources
+      - Finance
+      - Operations
+      - Compliance
+      - Technology
+      - Other
+      required: true
     - id: 8
       name: organization
-      label: Organization
-      hint: null
+      label: Responsible Organization
+      hint: Enter the department or organization proposing the policy
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: contact_person
-      label: Contact Person
-      hint: null
+      label: Primary Contact Name
+      hint: Enter the name of the person responsible for this submission
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: contact_email
-      label: Contact Email
-      hint: null
+      label: Primary Contact Email
+      hint: Enter the contact email for follow-up questions
       type: email
       options: []
-      required: false
+      required: true
     - id: 11
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Primary Contact Phone
+      hint: Enter the contact phone number
       type: text
       options: []
       required: false
     - id: 12
       name: address
-      label: Address
-      hint: null
+      label: Organization Address
+      hint: Enter the address of the responsible organization
       type: text
       options: []
       required: false
     - id: 13
       name: review_date
-      label: Review Date
-      hint: null
+      label: Requested Review Date
+      hint: Select the date requested for impact review
       type: date
       options: []
       required: false
     - id: 14
       name: review_time
-      label: Review Time
-      hint: null
+      label: Requested Review Time
+      hint: Select the time for the review meeting, if applicable
       type: time
       options: []
       required: false
     - id: 15
       name: review_note
-      label: Review Note
-      hint: null
+      label: Review Meeting Notes
+      hint: Add any notes about the review logistics or agenda
+      type: note
+      options: []
+      required: false
+    - id: 16
+      name: submitter_name
+      label: Submitter Name
+      hint: Enter the full name of the person submitting this application
       type: text
       options: []
       required: true
-    - id: 16
-      name: submitter_name
-      label: Submitter
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 17
       name: submitter_email
       label: Submitter Email
-      hint: null
+      hint: Enter the submitter email for confirmation
       type: email
       options: []
-      required: false
+      required: true
     - id: 18
       name: submitter_phone
       label: Submitter Phone
-      hint: null
+      hint: Enter the submitter phone number
       type: text
       options: []
       required: false
     - id: 19
       name: submitter_organization
       label: Submitter Organization
-      hint: null
+      hint: Enter the submitter affiliated organization
       type: text
       options: []
       required: false
     - id: 20
       name: submitter_address
       label: Submitter Address
-      hint: null
+      hint: Enter the submitter mailing address
       type: text
       options: []
       required: false
     - id: 21
       name: policy_version
-      label: Policy Version
-      hint: null
+      label: Policy Version Status
+      hint: Select the current version status
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Draft
+      - Under Review
+      - Final
+      - Superseded
       required: false
     - id: 22
       name: policy_version_date
       label: Policy Version Date
-      hint: null
+      hint: Select the effective or draft date of this version
       type: date
       options: []
       required: false
     - id: 23
       name: submitter_dedication
-      label: Submitter Dedication
-      hint: null
+      label: Submitter Role or Dedication
+      hint: Describe the submitter role in relation to this policy
       type: text
       options: []
       required: false
     - id: 24
       name: review_status
       label: Review Status
-      hint: null
+      hint: Select the current review stage
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Not Started
+      - In Review
+      - Approved
+      - Needs Revision
+      - Deferred
       required: false
     - id: 25
       name: review_comments_2
-      label: Review Comments 2
-      hint: null
-      type: text
+      label: Additional Review Comments
+      hint: Add any supplementary reviewer observations
+      type: note
       options: []
       required: false

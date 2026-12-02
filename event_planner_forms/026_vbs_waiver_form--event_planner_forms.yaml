@@ -1,188 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: vbs-waiver-form
+    title: Vacation Bible School Waiver Form
     pages:
     - id: 1
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-section
-      hint: null
-      type: select_multiple
-      options:
-      - VBS Waiver Form
-      - VBS Waiver Form 1
-      - VBS Waiver Form 2
-      required: true
-    - id: 3
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-section-2
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Full Name
+      hint: Your name as the responsible adult signing for your child.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-section-3
-      hint: null
+      required: true
+    - id: 2
+      name: relationship_to_child
+      label: Relationship to Child
+      hint: Tell us how you are related to the child you are registering.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Parent
+      - Grandparent
+      - Legal Guardian
+      - Other
       required: true
-    - id: 5
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-2
-      hint: null
+    - id: 3
+      name: parent_email
+      label: Parent Email Address
+      hint: We will send program updates and any reminders here.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: parent_phone
+      label: Parent Phone Number
+      hint: The best number to reach you during program hours.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-3
-      hint: null
-      type: date
+      required: true
+    - id: 5
+      name: child_name
+      label: Child's Full Name
+      hint: The first and last name of the child attending.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: child_age
+      label: Child's Age
+      hint: The child's age at the start of the program.
+      type: number
+      options: []
+      required: true
     - id: 7
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-4
-      hint: null
-      type: time
+      name: child_grade
+      label: Child's Grade or Class
+      hint: Optional, but it helps us place your child with the right group.
+      type: text
       options: []
       required: false
     - id: 8
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-4
-      hint: null
+      name: medical_conditions
+      label: Medical Conditions or Allergies
+      hint: List anything staff should know to keep your child safe, such as allergies or conditions.
       type: text
       options: []
       required: false
     - id: 9
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-5
-      hint: null
-      type: email
+      name: medications
+      label: Medications During Program Hours
+      hint: List any medication your child will take during program hours and when it must be given.
+      type: text
       options: []
       required: false
     - id: 10
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-6
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: A person we should call if we cannot reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-7
-      hint: null
-      type: number
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: The phone number for the emergency contact above.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-8
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-9
-      hint: null
+      name: photo_permission
+      label: Photo Permission
+      hint: Choose whether we may take photos of your child during the program.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Yes, photos allowed
+      - No, do not photograph my child
+      required: true
+    - id: 13
+      name: liability_acknowledgement
+      label: Activity and Liability Acknowledgement
+      hint: Confirm you have read the program's activity and liability information. Staff will answer questions at check-in.
+      type: select_one
+      options:
+      - I understand and agree
+      - I have questions and will contact the office
       required: true
     - id: 14
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-10
-      hint: null
+      name: digital_signature
+      label: Parent or Guardian Digital Signature
+      hint: Type your full name to acknowledge this waiver and consent form.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-11
-      hint: null
-      type: text
+      name: signed_date
+      label: Date Signed
+      hint: Today's date.
+      type: date
       options: []
-      required: false
-    - id: 16
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: vbs_waiver_form_section
-      label: vbs-waiver-form-21
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

@@ -1,91 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: together_we_can_award_nomination
+    title: Together We Can Award Nomination
     pages:
     - id: 1
-      name: form_title
-      label: Together We Can Award Nomination
-      hint: null
+      name: nominator_name
+      label: Nominator Full Name
+      hint: Your name, so the award committee can follow up on questions about this nomination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
+      name: nominator_email
+      label: Nominator Email
+      hint: Where the committee can reach you if they need more information.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: nominee_name
+      label: Nominee Name
+      hint: The full name of the individual or the name of the team receiving the nomination.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: nominee_type
+      label: Nominee Type
+      hint: Tell the committee whether this nomination is for a single person or a full team.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: category_id
-      label: Category ID
-      hint: null
-      type: number
-      options: []
-      required: false
+      - Individual
+      - Team
+      required: true
     - id: 5
-      name: form_category
-      label: Form Category
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: award_category
+      label: Award Category
+      hint: Pick the category that best fits this nomination.
+      type: select_one
+      options:
+      - Collaboration
+      - Innovation
+      - Community Impact
+      - Going Above and Beyond
+      - Other
+      required: true
     - id: 6
-      name: form_title
-      label: Form Title
-      hint: null
+      name: nomination_reason
+      label: Why Do They Deserve the Award?
+      hint: Describe the actions or behaviors that show why this nominee deserves recognition, with specific examples.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: form_description
-      label: Form Description
-      hint: null
+      name: teamwork_examples
+      label: Examples of Collaboration
+      hint: Optional - describe a specific project, meeting, or outcome where their teamwork stood out.
       type: text
       options: []
       required: false
     - id: 8
-      name: form_output_filename
-      label: Form Output Filename
-      hint: null
+      name: additional_supporters
+      label: Additional Supporters
+      hint: Optional - names of other people who can support this nomination.
       type: text
       options: []
       required: false
     - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
+      name: submission_date
+      label: Submission Date
+      hint: Today's date, MM/DD/YYYY.
+      type: date
       options: []
-      required: false
-    - id: 10
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: form_version
-      label: Form Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: form_last_modified_by
-      label: Form Last Modified By
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

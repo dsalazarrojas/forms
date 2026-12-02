@@ -4,189 +4,87 @@ inputSchema:
     title: Stripe Registration Form
     pages:
     - id: 1
-      name: user_id
-      label: user id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 2
-      name: team_name
-      label: team name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Name as it appears on your government ID
       type: text
       options: []
       required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Used for account creation and receipts
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: division
-      label: division
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      name: phone
+      label: Phone Number
+      hint: Mobile number for verification and support
+      type: text
+      options: []
       required: false
     - id: 4
-      name: address
-      label: address
-      hint: enter your address
+      name: organization
+      label: Organization or Business Name
+      hint: Leave blank if registering as an individual
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: registration_type
+      label: Registration Type
+      hint: Select the category that fits your registration
+      type: select_one
+      options:
+      - Individual participant
+      - Team or group
+      - Business or organization
+      - Volunteer or staff
       required: true
     - id: 6
-      name: phone
-      label: phone
-      hint: null
+      name: event_or_program
+      label: Event or Program You Are Registering For
+      hint: E.g., Spring League, Workshop Series, Annual Conference
       type: text
       options: []
       required: true
     - id: 7
-      name: date
-      label: date
-      hint: null
+      name: registration_date
+      label: Preferred Registration Date
+      hint: Date you plan to start or attend
       type: date
       options: []
       required: false
     - id: 8
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the organizer should know
+      type: text
       options: []
       required: false
     - id: 9
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
       name: payment_method
-      label: payment method
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 11
-      name: payment_status
-      label: payment status
-      hint: null
+      label: Preferred Payment Method
+      hint: Payments are processed securely via Stripe
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 12
-      name: payment_date
-      label: payment date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: payment_time
-      label: payment time
-      hint: null
-      type: time
+      - Credit or debit card via Stripe
+      - Bank transfer (ACH)
+      - Invoice — pay later
+      required: true
+    - id: 10
+      name: billing_address
+      label: Billing Address
+      hint: Required for card and invoice payments
+      type: text
       options: []
       required: false
-    - id: 14
-      name: division_id
-      label: division id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 15
-      name: division_label
-      label: division label
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: division_name
-      label: division name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: player_name
-      label: player name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: player_id
-      label: player id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 19
-      name: player_label
-      label: player label
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: player_name
-      label: player name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: team_id
-      label: team id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 22
-      name: team_label
-      label: team label
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: team_name
-      label: team name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: league_id
-      label: league id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 25
-      name: league_label
-      label: league label
-      hint: null
-      type: text
-      options: []
+    - id: 11
+      name: agree_terms
+      label: Agreement to Terms
+      hint: You must agree to continue
+      type: select_one
+      options:
+      - I agree to the event terms and refund policy
       required: true

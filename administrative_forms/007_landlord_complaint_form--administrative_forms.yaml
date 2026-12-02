@@ -1,64 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: landlord_complaint_form
+    title: Landlord Complaint Form
     pages:
     - id: 1
       name: tenant_name
-      label: Tenant Name
-      hint: null
+      label: Tenant Full Name
+      hint: Enter your full legal name as it appears on the lease.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: complaint_description
-      label: Complaint Description
-      hint: Please describe your issue
+      name: rental_address
+      label: Rental Property Address
+      hint: Include unit number, city, and zip code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: complaint_type
-      label: Complaint Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Other
-      required: false
+      name: landlord_name
+      label: Landlord or Property Manager Name
+      hint: Enter the person or company responsible for the property.
+      type: text
+      options: []
+      required: true
     - id: 4
       name: contact_number
-      label: Contact Number
-      hint: null
+      label: Contact Phone Number
+      hint: Best number to reach you about this complaint.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: email
-      label: E-mail
-      hint: null
+      label: Email Address
+      hint: We will use this to send status updates.
       type: email
       options: []
       required: false
     - id: 6
+      name: complaint_type
+      label: Complaint Category
+      hint: Choose the category that best matches your issue.
+      type: select_one
+      options:
+      - Maintenance and Repairs
+      - Health and Safety Hazards
+      - Lease or Deposit Dispute
+      - Harassment or Privacy Violation
+      - Rent or Fees Dispute
+      - Other
+      required: true
+    - id: 7
       name: complaint_date
-      label: Complaint Date
-      hint: null
+      label: Date Issue First Occurred
+      hint: Approximate date is fine if you do not recall exactly.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: address
-      label: Address
-      hint: null
+      required: true
+    - id: 8
+      name: complaint_description
+      label: Detailed Description of Complaint
+      hint: Describe what happened, when, and any steps you have already taken.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: landlord_name
-      label: Landlord's Name
-      hint: null
+      required: true
+    - id: 9
+      name: desired_resolution
+      label: Desired Resolution
+      hint: What outcome are you requesting? For example, repair, refund, or mediation.
       type: text
       options: []
       required: false

@@ -1,44 +1,31 @@
-<thinking>
-**Teacher Satisfaction Survey - Help Guide**
+# Teacher Satisfaction Survey
 
-**Form Purpose:**
-The Teacher Satisfaction Survey aims to collect feedback from teachers regarding their satisfaction with various aspects of your school. This form will help us understand what you value most as a teacher, what needs improvement, and how we can better support you. Please take a few minutes to complete this form and help us improve our services.
+## Purpose
 
-**How To Complete This Form:**
+This survey collects feedback from teachers about their experience working at your school — overall satisfaction, resources and support, workload, and professional development. It is sent to teaching staff so school leadership can understand what is working and where support is needed. Responses are meant to inform improvement; they are not an evaluation of individual teachers.
 
-* Select "Submit" when you have filled out all the required fields.
-* If you're having trouble or need help, contact your supervisor or HR representative.
+## Field guide
 
-**Field-by-Field Explanation:**
+- **Teacher ID** (optional): Your staff ID. Leave blank to stay anonymous; if your school wants to track trends by teacher, this makes that possible.
+- **Teacher Name** (optional): Your name, or blank for anonymity.
+- **Department** (optional): The subject area or department you teach, so results can be compared across teams.
+- **School Year** (optional): The year the feedback refers to.
+- **Years of Teaching Experience** (optional): Helps leadership see whether responses differ by experience level.
+- **Overall Satisfaction** (required): Your overall satisfaction working at this school.
+- **Resources And Support** (required): Rate the materials, tools, and administrative support available to you.
+- **Workload** (required): Rate your current workload and work-life balance.
+- **Professional Development** (required): Rate the training and growth opportunities offered.
+- **What Is Working Well** (optional): What you value most about the role or school.
+- **What Needs Improvement** (optional): What would make the biggest difference for you.
+- **Suggestions** (optional): Any ideas the school should consider.
+- **Would You Recommend Working Here?** (optional): Whether you would recommend the school to another educator.
+- **Additional Comments** (optional): Anything else you want leadership to hear.
+- **Contact Email** (optional): Only add this if you want someone to follow up with you about your answers.
 
-* **Teacher ID (2)**: Enter your unique teacher ID number.
-* **Teacher Name (3)**: Enter your name as it appears on your school records.
-* **Department (4)**: Choose "Yes" or "No" if you're satisfied with your department's resources and support.
-* **School Year (5)**: Choose "Yes" or "No" if you're satisfied with the school year's resources and support.
-* **Feedback (6)**: Provide any comments or feedback you have about your experience at the school.
-* **Suggestions (7)**: Suggest any new ideas or improvements you would like to see at the school.
-* **Needs (8)**: Describe any needs or concerns you have about your job or resources.
-* **Contact Info (9)**: Choose "Yes" or "No" if you'd like to share your contact information for follow-up purposes.
-* **Comments (10)**: Provide any additional comments or feedback about your experience.
-* **Attachment (11)**: Attach any relevant documents or files to support your feedback.
-* **Email (12)**: Enter your work email address.
-* **Phone (13)**: Enter your work phone number.
-* **Meeting Date (14)**: Choose the date of the meeting where you met with the school administration.
-* **Meeting Time (15)**: Choose the time of the meeting where you met with the school administration.
-* **Meeting Location (16)**: Enter the location of the meeting where you met with the school administration.
-* **Meeting Notes (17)**: Provide any notes or discussion points from the meeting.
-* **Follow-up Action (18)**: Choose "Yes" or "No" if you'd like to have follow-up actions taken on your feedback.
-* **Follow-up Notes (19)**: Provide any additional notes or context for follow-up actions.
-* **Next Steps (20)**: Choose "Yes" or "No" if you'd like to take next steps on your feedback.
-* **Follow-up Status (21)**: Choose the status of follow-up actions (Active or Inactive).
-* **Next Step (22)**: Choose "Yes" or "No" if you'd like to take the next step on your feedback.
-* **Follow-up Next Steps (23)**: Choose "Yes" or "No" if you'd like to take next steps on your feedback.
-* **Meeting Notes (24)**: Provide any notes or discussion points from the meeting.
-* **Follow-up Notes (25)**: Provide any additional follow-up notes or context.
+## Before publishing
 
-**Tips:**
-
-* Be honest and open in your feedback, as it will help us understand your needs and improve our services.
-* If you have any concerns or needs that aren't addressed in this form, please don't hesitate to reach out to your supervisor or HR representative.
-* If you have any attachments, please make sure they're relevant and concise.
-* Thank you for taking the time to complete this form and help us improve your school experience.
+- If you want honest answers, keep the survey anonymous or make identification clearly optional — staff are less candid if they think their name is tied to their answers.
+- State up front how results will be used (for example, annual planning or faculty meetings) and who will see them; this sets expectations and builds trust.
+- This is an internal feedback tool, not a formal HR or legal document. Do not present it as a performance review, and do not use individual responses to evaluate or discipline staff.
+- Follow your school's policies on collecting employee data, and never require contact details — follow-up should be opt-in.
+- Plan a way to communicate back what changed as a result of the survey; closing the loop encourages higher response rates next time.

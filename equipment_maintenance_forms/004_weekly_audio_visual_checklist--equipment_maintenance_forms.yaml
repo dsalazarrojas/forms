@@ -12,128 +12,80 @@
 inputSchema:
   type: object
   properties:
-    title: weekly_audio_visual_checklist
+    title: Weekly Audio Visual Checklist
     pages:
     - id: 1
-      name: checklist_items
-      label: Checklist Items
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: issues_encountered
-      label: Issues Encountered
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: date
-      label: Date
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: The date the weekly inspection was carried out.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: time
-      label: Time
-      hint: null
+      required: true
+    - id: 3
+      name: inspection_time
+      label: Inspection Time
+      hint: The time of day the inspection was completed; a rough time is fine.
       type: time
       options: []
       required: false
+    - id: 4
+      name: equipment_checked
+      label: Equipment Checked
+      hint: Select every piece of audiovisual equipment you inspected this week.
+      type: select_multiple
+      options:
+      - Projector
+      - Projection Screen
+      - Speakers
+      - Microphones
+      - Audio Mixer
+      - Display Monitor
+      - Video Conferencing Unit
+      - Cables and Connections
+      - Other
+      required: true
     - id: 5
-      name: signature
-      label: Signature
-      hint: null
-      type: note
-      options: []
+      name: issues_found
+      label: Issues Found
+      hint: Select any problems you noticed. Leave blank if everything worked as expected.
+      type: select_multiple
+      options:
+      - No Signal
+      - Flickering or Distorted Image
+      - Distorted Audio
+      - Non-Working Microphone
+      - Loose or Damaged Cables
+      - Equipment Will Not Power On
+      - Other
       required: false
     - id: 6
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: issues
-      label: Issues
-      hint: null
+      name: equipment_status
+      label: Equipment Status
+      hint: The overall condition of the equipment after this week's inspection.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - All Operational
+      - Repairs Needed
+      - Out of Service
+      required: true
+    - id: 7
+      name: comments
+      label: Comments
+      hint: Anything the maintenance team should know about the items checked or the issues found.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: checked_items
-      label: Checked Items
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: comments_issued
-      label: Comments Issued
-      hint: null
+      name: inspector_signature
+      label: Inspector Signature
+      hint: Type your full name to confirm the inspection was completed.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: signature_issued
-      label: Signature Issued
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: issues_issued
-      label: Issues Issued
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: checked_items_issued
-      label: Checked Items Issued
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
-      name: comments_issued
-      label: Comments Issued
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: signature_issued_2
-      label: Signature Issued 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: checked_items_issued_2
-      label: Checked Items Issued 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      required: true

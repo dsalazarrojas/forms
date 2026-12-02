@@ -1,49 +1,42 @@
 # Networking Event Check In Form - Help Guide
+
 ## Purpose
-The "Networking Event Check In Form" is designed to collect information from attendees about their event details, contact info, role, and event type. This form will help you to efficiently register attendees for the networking event and keep a record of their participation.
+
+This form is used by event staff and attendees at the registration desk to check attendees into a networking event. It records who attended, their role, company, and check-in time, and collects consent details such as photo permission and contact sharing. Event organizers use the responses to manage the attendee list, produce name badges, and follow up with attendees about future events.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the "Event Details" section with the relevant information about the event.
-2. Choose "Yes" or "No" for "Attendee Info" to indicate your attendance status.
-3. Select the correct "Check In Time" for your registration.
-4. Fill in your "Contact Info" in the "Contact Info" field.
-5. Add any "Notes" you'd like to include.
-6. Provide your "Email" and "Phone" contact information.
-7. Fill in your "Name", "Organization", "Role", and "Job Title".
-8. Add a "Bio" about yourself.
-9. Fill in the "Company", "Location", and "Event" fields.
-10. Choose "Yes" or "No" for "Event Type" to indicate the type of event you're attending.
-11. Select the correct "Event Type Options" from the dropdown list.
-12. Enter the "Event Date" and "Event Time" for the event.
-13. Add any additional "Notes" about the event.
+1. Enter your full name, email, and the name of your company or organization.
+2. Select your role at the event and the time you are checking in.
+3. Choose your networking goal and any topics you are interested in discussing.
+4. Answer the consent questions (sharing contacts and photo consent) honestly, as they control how your information is used.
+5. Note any dietary or accessibility needs if relevant to the event.
+6. Confirm the check-in details with the event staff member and submit.
 
 ## Field-by-Field Explanation
-* **Event Details (1)**: Enter the details about the event, including the name, date, and time.
-* **Attendee Info (2)**: Choose "Yes" to indicate you are attending the event, or "No" to indicate you are not.
-* **Check In Time (3)**: Select the time you plan to check in for the event.
-* **Contact Info (4)**: Enter your contact information, including email and phone number.
-* **Notes (5)**: Add any additional notes about your registration.
-* **Email (6)**: Enter your email address.
-* **Phone (7)**: Enter your phone number.
-* **Name (8)**: Enter your name.
-* **Organization (9)**: Enter the name of your organization.
-* **Role (10)**: Choose the role you are attending the event as (e.g., "Yes" or "No").
-* **Role Options (11)**: Select the specific role you are attending the event as (e.g., "Organizer" or "Other").
-* **Title (12)**: Enter your job title.
-* **Department (13)**: Enter your department.
-* **Job Title (14)**: Enter your job title.
-* **Bio (15)**: Add a brief bio about yourself.
-* **Company (16)**: Enter the name of your company.
-* **Location (17)**: Enter the location of the event.
-* **Event (18)**: Enter the name of the event.
-* **Event Type (19)**: Choose "Yes" to indicate the type of event you're attending, or "No" to indicate you are not.
-* **Event Type Options (20)**: Select the specific type of event you are attending.
-* **Event Date (21)**: Enter the date of the event.
-* **Event Time (22)**: Enter the time of the event.
-* **Notes (23)**: Add any additional notes about the event.
-* **Email (24)**: Re-enter your email address (this field is identical to field 6).
-* **Phone (25)**: Re-enter your phone number (this field is identical to field 7).
 
-Please note that the "Event Type" and "Event Type Options" fields are identical and are intended to be mutually exclusive.
+* **Full Name**: Your name as shown on the name badge.
+* **Email Address**: The email you registered with, used for follow-up.
+* **Phone Number**: Optional contact number for urgent updates.
+* **Company or Organization**: Who you represent.
+* **Job Title**: Your role at work.
+* **Your Role at This Event**: Whether you are an attendee, speaker, sponsor, organizer, volunteer, or media.
+* **Check-In Time**: When you arrived at the event.
+* **Event Name and Event Date**: Which event you are checking in to.
+* **Name Badge Collected**: Whether you picked up your badge at the desk.
+* **Main Networking Goal**: Your primary reason for attending, such as finding clients or recruiting.
+* **Areas of Interest**: Topics you want to discuss during the event.
+* **Share Contact Details?**: Whether your details may be shared with people you meet.
+* **Dietary Requirements and Accessibility Needs**: Optional information if food is served or you need assistance.
+* **Photo and Video Consent**: Whether you may appear in event photos or recordings.
+* **Is This Your First Time Attending?** and **How Did You Hear About This Event?**: Useful for organizers planning outreach.
+* **Sessions You Plan to Attend**: Which parts of the program you will join.
+* **Interested in Future Events?**: Consent to be contacted about upcoming events.
+* **Additional Notes**: Anything else the event team should know.
+* **Emergency Contact Name and Phone**: Optional emergency details.
+* **Checked In By**: The staff member who processed your check-in.
+* **Staff Notes**: Internal notes for the event team; not visible to other attendees.
+
+## Before Publishing
+
+Before making this form live, confirm with your data-protection lead whether you need consent checkboxes for photo use and contact sharing, and make the privacy implications of each clear to attendees. Decide who will have access to the check-in data and how long you will keep it. If you ask for emergency contact details, note that these are optional and used only for event-day emergencies. This form is for event logistics, not for collecting health or biometric data, so avoid adding medical questions unless you have a documented reason and consent process. Test the form on a phone at the registration desk, since that is how most attendees will complete it.

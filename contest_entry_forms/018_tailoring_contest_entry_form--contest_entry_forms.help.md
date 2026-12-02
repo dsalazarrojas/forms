@@ -1,96 +1,33 @@
-# tailoring_contest_entry_form - Help Guide
-
+# Tailoring Contest Entry Form - Help Guide
 ## Purpose
-The "tailoring_contest_entry_form" is a form used to collect information from users for a tailoring contest. It is used to gather details about the garment type, fabric type, pattern type, size, color, and other relevant information.
+The Tailoring Contest Entry Form lets contestants submit a handmade garment to a tailoring or sewing competition. Contestants use it to give their contact details and describe their entry - the garment type, fabric, contest category, and the techniques they used. Contest organizers use the submitted details to register entries, contact contestants, and prepare judging materials.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Click on the "Submit" button to start the form.
-2. Fill out each field with the required and optional information.
-3. Select the appropriate options from the select_one and select_multiple fields.
-4. Enter any additional notes or comments in the "Notes" field.
-5. Submit the form when complete.
+1. Enter your name and contact details so the organizers can reach you.
+2. Select the type of garment you are entering and the main fabric used.
+3. Choose the contest category your entry competes in.
+4. Describe your garment, and optionally add design inspiration, construction techniques, and photo links.
+5. Enter today's date as the entry date and submit.
 
 ## Field-by-Field Explanation
-### User Input (`User Input`, text, optional): 
-Enter any additional information you would like to provide about yourself.
-
-### Garment Type (`Garment Type`, select_one, optional): 
-Select the type of garment you are entering into the contest, such as Garment 1, Garment 2, or Garment 3.
-
-### Fabric Type (`Fabric Type`, select_one, optional): 
-Select the type of fabric you are using for the garment, such as Fabric 1, Fabric 2, or Fabric 3.
-
-### Pattern Type (`Pattern Type`, select_multiple, optional): 
-Select multiple pattern types for the garment, such as Option 1, Option 2, or Option 3.
-
-### Size (`Size`, number, optional): 
-Enter the size of the garment in numerical form.
-
-### Color (`Color`, select_one, optional): 
-Select the color of the garment, such as Black, White, or Blue.
-
-### Measurement (`Measurement`, number, optional): 
-Enter the measurement of the garment in numerical form.
-
-### Notes (`Notes`, text, optional): 
-Enter any additional notes or comments about the garment.
-
-### Email (`Email`, email, optional): 
-Enter your email address.
-
-### Phone (`Phone`, text, optional): 
-Enter your phone number.
-
-### Date (`Date`, date, optional): 
-Enter the date in the format MM/DD/YYYY.
-
-### Time (`Time`, time, optional): 
-Enter the time in the format 12:00 AM - 11:59 PM.
-
-### Assigned To (`Assigned To`, select_one, optional): 
-Select the user assigned to the garment, such as User 1, User 2, or User 3.
-
-### Assigned By (`Assigned By`, select_one, optional): 
-Select the user who assigned the garment, such as User 1, User 2, or User 3.
-
-### Created At (`Created At`, date, optional): 
-The date and time the garment was created.
-
-### Updated At (`Updated At`, date, optional): 
-The date and time the garment was last updated.
-
-### Created By (`Created By`, select_one, optional): 
-Select the user who created the garment, such as User 1, User 2, or User 3.
-
-### Updated By (`Updated By`, select_one, optional): 
-Select the user who last updated the garment, such as User 1, User 2, or User 3.
-
-### Deleted At (`Deleted At`, date, optional): 
-The date and time the garment was deleted.
-
-### Deleted By (`Deleted By`, select_one, optional): 
-Select the user who deleted the garment, such as User 1, User 2, or User 3.
-
-### deleted_at (`deleted_at`, date, optional): 
-This field is not used.
-
-### Category (`Category`, select_one, optional): 
-Select the category of the garment, such as Cat 1, Cat 2, or Cat 3.
-
-### Subcategory (`Subcategory`, select_one, optional): 
-Select the subcategory of the garment, such as Subcat 1, Subcat 2, or Subcat 3.
-
-### Tags (`Tags`, select_multiple, optional): 
-Select multiple tags for the garment, such as Tag 1, Tag 2, or Tag 3.
-
-### Description (`Description`, text, optional): 
-Enter a description of the garment.
+* **Contestant Name** (`contestant_name`, text, required): Enter your full name as it should appear on the entry.
+* **Email Address** (`contestant_email`, email, required): The address where we will send your entry confirmation and any contest updates.
+* **Phone Number** (`contestant_phone`, text, optional): A phone number, in case the organizers need to reach you quickly.
+* **Garment Type** (`garment_type`, select, required): Select the type of garment you are entering - for example a dress, suit, or coat.
+* **Garment Description** (`garment_description`, text, required): Describe your garment - its silhouette, key details, and the techniques you used. This is the main text the judges will read.
+* **Fabric Type** (`fabric_type`, select, required): Select the main fabric used in your garment.
+* **Contest Category** (`contest_category`, select, required): Choose the category your entry competes in, such as Evening Wear or Bridal.
+* **Design Inspiration** (`design_inspiration`, text, optional): Tell the judges what inspired your design.
+* **Construction Techniques** (`construction_notes`, text, optional): Note any special construction or tailoring techniques, such as hand-finished seams or pattern drafting.
+* **Photo Links** (`photo_links`, text, optional): Paste links to photos of your garment if you have them. If the contest accepts file uploads another way, add them there too.
+* **Entry Date** (`entry_date`, date, required): Enter the date you are submitting the entry. Check the contest deadline so your entry arrives on time.
+* **Additional Notes** (`notes`, text, optional): Anything else the judges should know about your entry.
 
 ## Tips
-* Make sure to fill out all required fields.
-* Select the appropriate options for each select fields.
-* Enter accurate and complete information in the text fields.
-* Use the correct format for date and time fields.
-* Review your information before submitting the form.
+* Read the contest rules before entering - some contests limit entries per person or have category rules.
+* Make your garment description clear and specific; judges often score on the information you provide.
+* Double-check your email address, since confirmation and results are usually sent there.
+* If photos are allowed, use well-lit, full-garment shots that show the details you describe.
+
+## Before publishing
+Before you publish this form, add the contest's actual deadlines, entry limits, and judging criteria so contestants can enter correctly, and decide whether photo links or file uploads are the required way to submit images. Confirm the categories on this form match your published rules exactly, and note whether category names are set or just examples. The form collects contestant contact details, so store responses securely and tell entrants how their data will be used. If you award prizes, make the prize terms clear in your rules rather than in this form, and avoid implying that any entry will win.

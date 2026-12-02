@@ -1,38 +1,28 @@
-# Education Assessment Method Audit Form - Help Guide
+# Education Assessment Method Audit Form
+
 ## Purpose
 
-This form is designed to collect information about the education assessment methods and processes used in your institution. Your feedback and input will help us evaluate and improve the assessment process.
+This form collects information about the assessment methods and processes an educational institution currently uses, so the audit team can evaluate and improve them. Administrators, department heads, and teaching staff fill it out to describe how often assessments run, which methods and principles are in place, how results are reported, and how satisfied they are with the process. It gathers the institution's assessment frequency, methods, principles, data sources, reporting practices, and open-ended comments.
 
-## How To Complete This Form
+## Field guide
 
-1. Answer each question carefully and honestly.
-2. Please provide detailed explanations for your answers where possible.
-3. If you have any additional comments or suggestions, please use the "Additional Comments" field.
+- **General Information** — Optional; your role or department, if you'd like to add context to the audit.
+- **How Often Are Assessments Conducted?** — How frequently assessments run in your institution (required).
+- **Which Assessment Methods Are Used?** — Select all methods currently in use, such as written exams, portfolios, or peer assessment (required).
+- **Which Assessment Principles Are Applied?** — Select all that apply, such as fairness, transparency, or alignment with learning outcomes (required).
+- **What Data Sources Feed the Assessments?** — Select all sources used to gather assessment data, from classroom observation to LMS records (required).
+- **How Are Assessment Results Reported?** — The main way results reach stakeholders, such as report cards or conferences (required).
+- **Describe the Review Process** — Optional; how assessment methods are reviewed or updated, and by whom.
+- **How Often Is the Assessment Process Reviewed?** — How frequently the approach is formally reviewed (required).
+- **Rate Overall Satisfaction With the Assessment Process** — Rate from 1 (not satisfied) to 5 (very satisfied) (required).
+- **Open-Ended Comments** — Optional; strengths, gaps, or suggested changes to the assessment process.
+- **Email** — Optional; only leave this if you're open to being contacted about your audit feedback.
 
-## Field-by-Field Explanation
+The frequency, methods, principles, data sources, reporting, review cadence, and satisfaction fields are required so the audit covers every institution consistently; the free-text and contact fields are optional.
 
-* **General Information**: Please provide your general contact information.
-* **Assessment Frequency**: Select the frequency at which assessments are conducted. 
-* **Assessment Methods**: Please select one of the methods used for assessment.
-* **Assessment Principles**: Select all the principles that are applied in the assessment process. 
-* **Review Process**: Please describe the review process used in the assessment. 
-* **Review Frequency**: Select the frequency at which reviews are conducted. 
-* **Assessment Data Sources**: Select all the sources used for the assessment data. 
-* **Assessment Reporting**: Select the type of report used for assessment. 
-* **Overall Satisfaction**: Rate your overall satisfaction with the assessment process. 
-* **Open Ended Comments**: Please provide any additional comments or suggestions. 
-* **Review Date**: Select the date of the last review. 
-* **Review Time**: Select the time of the last review. 
-* **Submitted By**: Select the user who submitted the assessment. 
-* **Submitted At**: Select the time when the assessment was submitted. 
-* **Submitted Date**: Select the date when the assessment was submitted. 
-* **Submitted Date 1**: Select the first date when the assessment was submitted. 
-* **Submitted Date 2**: Select the second date when the assessment was submitted. 
-* **Submitted Date Time 2**: Select the date and time when the assessment was submitted. 
-* **Submitted Time**: Select the time when the assessment was submitted. 
-* **Email**: Please enter your email address. 
-* **Phone**: Please enter your phone number. 
-* **Additional Comments**: Please provide any additional comments or suggestions. 
-* **Submitted Date and Time**: Select the date and time when the assessment was submitted. 
+## Before publishing
 
-Please submit this form to provide us with your valuable feedback and suggestions.
+- Confirm the assessment method options match what your institution actually uses; add or remove categories so respondents aren't forced into a wrong bucket.
+- Decide who should complete the form (teachers, administrators, or both) and send it to those groups so the audit sample is clear.
+- Do not present the satisfaction rating as an accredited or compliance-graded result — this form captures staff perception, not an external audit.
+- If assessment results or individual responses may be shared outside the institution, say so, and keep the optional email field for genuine follow-up only.

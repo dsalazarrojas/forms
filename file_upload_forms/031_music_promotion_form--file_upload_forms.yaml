@@ -1,104 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: music_promotion_form
+    title: Music Promotion Submission Form
     pages:
     - id: 1
-      name: artist_info
-      label: Artist Info
-      hint: null
+      name: artist_name
+      label: Artist or Band Name
+      hint: Enter the name you want credited for this submission.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: music_file
-      label: Music File
-      hint: null
-      type: text
+      name: artist_email
+      label: Artist Email
+      hint: We will use this to contact you about your submission.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: label_info
-      label: Label Info
-      hint: null
+      name: artist_phone
+      label: Artist Phone
+      hint: Optional number to reach you about scheduling or press.
       type: text
       options: []
       required: false
     - id: 4
-      name: music_type
-      label: Music Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: artist_bio
+      label: Artist Bio
+      hint: Share a short bio about you or your band for our promo notes.
+      type: note
+      options: []
       required: false
     - id: 5
+      name: music_title
+      label: Track Title
+      hint: Enter the title of the track or release you are submitting.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: music_file
+      label: Audio File
+      hint: Provide a link or upload location to your MP3 or WAV file.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: music_type
+      label: Music Type
+      hint: Tell us whether this is a single, EP, or album.
+      type: select_one
+      options:
+      - Single
+      - EP
+      - Album
+      required: true
+    - id: 8
       name: genre
       label: Genre
-      hint: null
+      hint: Choose one or more genres that best describe your sound.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
+      - Pop
+      - Rock
+      - Hip-Hop
+      - Electronic
+      - Jazz
+      - Classical
+      - R&B
+      - Country
+      required: true
+    - id: 9
       name: music_length
-      label: Music Length
-      hint: null
+      label: Track Length (Minutes)
+      hint: Enter the running time of the track in whole minutes.
       type: number
       options: []
       required: false
-    - id: 7
+    - id: 10
       name: release_date
       label: Release Date
-      hint: null
+      hint: Select the date this track is scheduled to be released.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: artist_contact
-      label: Artist Contact
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: manager_info
-      label: Manager Info
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: label_info
-      label: Label Info
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      required: true
     - id: 11
       name: music_description
       label: Music Description
-      hint: null
-      type: text
+      hint: Describe the mood, influences, or story behind the track.
+      type: note
       options: []
       required: false
     - id: 12
       name: music_promotional_image
-      label: Music Promotional Image
-      hint: null
+      label: Promotional Image Link
+      hint: Paste a link to album art or a promo photo for press use.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: label_info
+      label: Record Label
+      hint: If you are signed, enter your record label name.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: manager_info
+      label: Manager or Publicist
+      hint: If you have a manager or publicist, enter their name and contact.
       type: text
       options: []
       required: false

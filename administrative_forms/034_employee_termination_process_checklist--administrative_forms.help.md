@@ -1,35 +1,31 @@
-# employee_termination_process_checklist - Help Guide
+# Employee Termination Checklist - Help Guide
 ## Purpose
-The employee_termination_process_checklist form is used to document and track the employee termination process. It provides a structured way to collect relevant information and status updates throughout the process.
+The Employee Termination Checklist helps managers and HR document and track the steps involved when an employee leaves the organization. It is used by the departing employee's supervisor or HR partner and collects employee identity, role, supervisor, termination type and dates, a brief reason summary, process status, completed checklist items, and handover notes. Consistent use ensures equipment, access, payroll, and compliance steps are not missed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the Employee Name and Employee ID in the respective fields.
-2. Select the Termination Type (voluntary or involuntary).
-3. Enter the Effective Date and End Date of the termination.
-4. Provide the Reason for Voluntary Termination, if applicable.
-5. Select the Termination Process Status (pending, in progress, or completed).
-6. Enter any Comments or additional information, if necessary.
-7. Enter the Supervisor Name and Email, if applicable.
-8. Review and submit the form for review and approval.
+1. Enter the employee's name, ID, department, and job title, plus the supervisor's name and email.
+2. Select the termination type and enter the effective date and last working day.
+3. Add a brief factual reason summary, set the process status, check all completed tasks, and describe any remaining handover or comments before submitting.
 
 ## Field-by-Field Explanation
-* **Employee Name** (text, optional): Enter the name of the employee being terminated.
-* **Employee ID** (number, optional): Enter the employee's ID number.
-* **Effective Date** (date, optional): Enter the date when the termination takes effect.
-* **End Date** (date, optional): Enter the date when the termination is finalized.
-* **Termination Type** (select_one, optional): Select the type of termination (voluntary or involuntary).
-* **Reason for Voluntary Termination** (text, optional): Enter the reason for the voluntary termination.
-* **Reason for Involuntary Termination** (text, optional): Enter the reason for the involuntary termination (if applicable).
-* **Other Reason for Involuntary Termination** (text, optional): Enter any other reason for involuntary termination (if applicable).
-* **Other Reason for Involuntary Termination Hint** (text, optional): Enter any additional information or context for the other reason for involuntary termination (if applicable).
-* **Termination Process Status** (select_one, optional): Select the status of the termination process (pending, in progress, or completed).
-* **Comments** (note, optional): Enter any additional comments or information about the termination.
-* **Supervisor Name** (text, optional): Enter the name of the supervisor involved in the termination process.
-* **Supervisor Email** (email, optional): Enter the email address of the supervisor involved in the termination process.
+* **Employee Name** (`employee_name`, text, required): Full name as in HR system.
+* **Employee ID** (`employee_id`, text, required): Payroll or HR identifier.
+* **Department** (`department`, text, optional): Team at time of termination.
+* **Job Title** (`job_title`, text, optional): Position held.
+* **Supervisor Name** (`supervisor_name`, text, required): Manager handling the process.
+* **Supervisor Email** (`supervisor_email`, email, optional): For coordination.
+* **Termination Type** (`termination_type`, select_one, required): Resignation, Retirement, Performance, Conduct, Layoff/Restructuring, or End of Contract.
+* **Effective Date** (`effective_date`, date, required): Last working day.
+* **Last Working Day** (`last_working_day`, date, optional): If different from effective date.
+* **Reason Summary** (`reason_summary`, text, optional): Short, factual reason matching HR documentation; avoid detailed narratives here.
+* **Process Status** (`process_status`, select_one, required): Pending, In Progress, Completed, or On Hold.
+* **Checklist Items Completed** (`tasks_completed`, select_multiple, optional): Notice, Knowledge Transfer, Equipment Returned, Access Revoked, Final Payroll, Benefits Notice, Exit Interview.
+* **Handover and Comments** (`handover_notes`, text, optional): Outstanding steps or transfer details.
 
 ## Tips
-* Make sure to complete all required fields, if applicable.
-* If you're unsure about any field, refer to your HR policies or procedures for guidance.
-* Review the form carefully before submitting it for review and approval.
+* Complete this checklist as steps happen rather than all at once at the end — it is a tracking tool, not a retrospective summary.
+* Keep the reason summary factual and consistent with the official termination letter; store supporting details in the personnel file, not in this form.
+* Confirm that access revocation and equipment return are verified by IT and facilities, not just checked off.
+
+## Before publishing
+This checklist is an administrative coordination tool, not a legal determination of cause, eligibility for benefits, or compliance certification — ensure HR and legal review termination language and benefits notices separately per your jurisdiction. Restrict access to this form's submissions to HR and need-to-know managers only; termination data is highly sensitive personnel information that must be stored securely with a defined retention period. Do not use this form to collect detailed investigatory findings, performance documentation, or medical information — reference the personnel file instead. Verify that task labels (payroll, benefits, access revocation) match your actual offboarding workflow and that required fields reflect your policy.

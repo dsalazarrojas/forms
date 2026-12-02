@@ -1,84 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: research_publication_appearance_consent_form
+    title: Research Publication Appearance Consent Form
     pages:
     - id: 1
-      name: research_publication_appearance_consent_form_page_1
-      label: research_publication_appearance_consent_form_page_1
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Enter the full name of the research participant whose appearance is covered by this consent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: research_publication_form_consent_given_by
-      label: research_publication_form_consent_given_by
-      hint: null
-      type: select_one
-      options:
-      - researcher
-      - participant
+      name: guardian_name
+      label: Guardian Name If Applicable
+      hint: If the participant is under 18, enter the name of the parent or guardian signing on their behalf. Leave blank for adult participants.
+      type: text
+      options: []
       required: false
     - id: 3
       name: publication_type
-      label: publication_type
-      hint: null
+      label: Publication Type
+      hint: Select the kind of output where the participant may appear.
       type: select_one
       options:
-      - journal
-      - conference
-      - poster
-      - video
-      - other
-      required: false
+      - Journal article
+      - Conference presentation
+      - Poster
+      - Video
+      - Other
+      required: true
     - id: 4
       name: publication_name
-      label: publication_name
-      hint: null
+      label: Publication Name
+      hint: Enter the title of the journal, conference, poster, or video where the material will appear.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: publication_url
-      label: publication_url
-      hint: null
+      label: Publication Link
+      hint: Paste the web address where the publication can be viewed, if one exists. Leave blank if it is not yet published online.
       type: text
       options: []
       required: false
     - id: 6
       name: appearance_on_publication
-      label: appearance_on_publication
-      hint: null
+      label: What May Appear
+      hint: Select everything the participant agrees may appear in the publication.
       type: select_multiple
       options:
-      - face
-      - voice
-      - name
-      - other
-      required: false
+      - Face or photo
+      - Voice recording
+      - Name
+      - Other identifying details
+      required: true
     - id: 7
       name: consent_date
-      label: consent_date
-      hint: null
+      label: Consent Date
+      hint: Enter the date this consent was discussed and signed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: consent_given_by
-      label: consent_given_by
-      hint: null
+      label: Consent Given By
+      hint: Select whether the participant signed personally or a guardian signed on their behalf.
       type: select_one
       options:
-      - researcher
-      - participant
-      required: false
+      - Participant
+      - Guardian
+      required: true
     - id: 9
       name: consent_status
-      label: consent_status
-      hint: null
+      label: Consent Status
+      hint: Select the current state of this consent. Pending until signed, Active once signed, or Inactive if the participant withdrew permission.
       type: select_one
       options:
-      - pending
-      - active
-      - inactive
+      - Pending
+      - Active
+      - Inactive
       required: false

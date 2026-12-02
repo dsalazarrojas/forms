@@ -1,93 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: ict_tools_usage_survey
+    title: ICT Tools Usage Survey for Educators
     pages:
     - id: 1
-      name: form_header
-      label: Ict Tools Usage Survey
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: respondent_role
+      label: Your Role at School
+      hint: Which best describes your position?
+      type: select_one
+      options:
+      - Classroom teacher
+      - School administrator
+      - IT support staff
+      - Instructional coach or librarian
+      - Other school staff
+      required: true
     - id: 2
-      name: tool_used
-      label: ICT tool used
-      hint: null
+      name: grade_levels
+      label: Grade Levels You Work With
+      hint: Select all that apply to your work this year.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Early childhood
+      - Elementary (K-5)
+      - Middle school (6-8)
+      - High school (9-12)
+      - Adult or higher education
       required: false
     - id: 3
-      name: tool_frequency
-      label: How often do you use this ICT tool
-      hint: null
-      type: select_one
+      name: tools_used
+      label: ICT Tools You Use
+      hint: Select every information and communication technology tool you use for teaching or school work.
+      type: select_multiple
       options:
-      - Never
-      - Rarely
-      - Sometimes
-      - Often
-      required: false
+      - Interactive whiteboard or smart display
+      - Learning management system (Canvas, Moodle, Google Classroom)
+      - Video conferencing (Zoom, Google Meet)
+      - Educational apps and games
+      - Student response and quiz tools (Kahoot, Quizizz)
+      - Digital assessment platforms
+      - Cloud document suites (Google Workspace, Microsoft 365)
+      - Coding or robotics equipment
+      required: true
     - id: 4
-      name: tool_importance
-      label: How important is this ICT tool for your work
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: tool_satisfaction
-      label: How satisfied are you with this ICT tool
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: tool_improvement
-      label: What would you like to improve in this ICT tool
-      hint: null
+      name: most_used_tool
+      label: Tool You Use Most
+      hint: Name the single ICT tool that fills most of your working day.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: usage_frequency
+      label: How Often You Use It
+      hint: How frequently do you use that main tool?
+      type: select_one
+      options:
+      - Daily
+      - Several times a week
+      - About once a week
+      - A few times a month
+      - Less than monthly
+      required: true
+    - id: 6
+      name: tool_importance
+      label: Importance to Your Work
+      hint: How important is your main tool to getting your job done?
+      type: select_one
+      options:
+      - Essential
+      - Very important
+      - Moderately important
+      - Slightly important
+      - Not important
       required: false
     - id: 7
-      name: other_tools
-      label: Other ICT tools used
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: other_tools_description
-      label: Description of other ICT tools used
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: assigned_tool
-      label: Assigned ICT tool
-      hint: null
+      name: tool_satisfaction
+      label: Satisfaction With It
+      hint: Overall, how satisfied are you with how your main tool works?
       type: select_one
       options:
-      - chat
-      - google
-      - microsoft
-      - other
-      - default
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 8
+      name: training_received
+      label: Training You Received
+      hint: How did you learn to use your main tool?
+      type: select_one
+      options:
+      - Formal training provided by the school
+      - Self-taught using guides or videos
+      - Informal help from colleagues
+      - No training at all
+      required: false
+    - id: 9
+      name: barriers
+      label: Obstacles to Using ICT Tools
+      hint: Select anything that makes these tools harder to use well.
+      type: select_multiple
+      options:
+      - Not enough devices for my class
+      - Unreliable internet at school
+      - Lack of training
+      - Not enough time in the schedule
+      - Software cost or licensing limits
+      - Students lack device or internet access at home
+      - No significant obstacles
       required: false
     - id: 10
-      name: form_footer
-      label: Form footer
-      hint: null
-      type: note
+      name: improvement_suggestions
+      label: What Should Improve First
+      hint: Describe the one change that would most improve how ICT tools work for you.
+      type: text
       options: []
       required: false
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
+      name: other_tools
+      label: Other Tools Not Listed
+      hint: List any ICT tools you rely on that were not among the options above.
       type: text
+      options: []
+      required: false
+    - id: 12
+      name: follow_up_email
+      label: Email for Follow-Up
+      hint: Optional — only if you are willing to discuss your answers further.
+      type: email
       options: []
       required: false

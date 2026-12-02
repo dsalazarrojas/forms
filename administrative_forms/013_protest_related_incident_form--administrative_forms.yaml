@@ -1,190 +1,180 @@
 inputSchema:
   type: object
   properties:
-    title: protest_related_incident_form
+    title: Protest Incident Report Form
     pages:
     - id: 1
-      name: incident_date
-      label: Incident Date
-      hint: null
-      type: date
+      name: reporter_name
+      label: Reporter Name
+      hint: Your name, so follow-up questions can be directed correctly.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: incident_time
-      label: Incident Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 3
-      name: incident_location
-      label: Incident Location
-      hint: null
+      name: reporter_role
+      label: Reporter Role or Affiliation
+      hint: Optional. Your role, such as staff, observer, or volunteer.
       type: text
       options: []
       required: false
+    - id: 3
+      name: reporter_email
+      label: Reporter Email
+      hint: Where the record or any follow-up should be sent.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: incident_description
-      label: Incident Description
-      hint: null
+      name: reporter_phone
+      label: Reporter Phone
+      hint: Optional. Best number to reach you if more detail is needed.
       type: text
       options: []
       required: false
     - id: 5
-      name: incident_type
-      label: Incident Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: incident_type_other
-      label: Incident Type Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: related_persons
-      label: Related Persons
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: protest_location
-      label: Protest Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: protest_date
-      label: Protest Date
-      hint: null
+      name: incident_date
+      label: Incident Date
+      hint: Date the incident took place.
       type: date
       options: []
-      required: false
-    - id: 10
-      name: protest_time
-      label: Protest Time
-      hint: null
+      required: true
+    - id: 6
+      name: incident_time
+      label: Incident Time
+      hint: Approximate time the incident occurred.
       type: time
+      options: []
+      required: true
+    - id: 7
+      name: incident_location
+      label: Incident Location
+      hint: Street address or clear description of where the incident happened.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened in a factual, objective way, in the order events occurred.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: incident_type
+      label: Incident Type
+      hint: Select the category that best fits the incident.
+      type: select_one
+      options:
+      - Property Damage
+      - Physical Injury
+      - Verbal Altercation
+      - Harassment or Threats
+      - Theft
+      - Blocked Access
+      - Other
+      required: true
+    - id: 10
+      name: persons_involved
+      label: Persons Involved
+      hint: Optional. Describe who was involved, sharing only what is necessary and accurate. Avoid unnecessary identifying details.
+      type: text
       options: []
       required: false
     - id: 11
-      name: protest_description
-      label: Protest Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: property_damaged
+      label: Property Damaged?
+      hint: Whether any property was damaged during the incident.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 12
-      name: protest_type
-      label: Protest Type
-      hint: null
+      name: injuries_reported
+      label: Injuries Reported?
+      hint: Whether anyone reported being injured.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - Unknown
+      required: true
     - id: 13
-      name: protester_attitude
-      label: Protestor Attitude
-      hint: null
+      name: police_notified
+      label: Were Police Notified?
+      hint: Whether law enforcement was notified about the incident.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - Unknown
+      required: true
     - id: 14
-      name: incident_outcome
-      label: Incident Outcome
-      hint: null
+      name: emergency_services_called
+      label: Were Emergency Services Called?
+      hint: Whether medical or other emergency services attended.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Unknown
       required: false
     - id: 15
-      name: related_persons_other
-      label: Related Persons Other
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: witnesses
+      label: Were There Witnesses?
+      hint: Whether anyone else saw the incident.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      required: true
     - id: 16
-      name: incident_other
-      label: Incident Other
-      hint: null
+      name: witness_details
+      label: Witness Details
+      hint: Optional. Contact details for witnesses, shared only with their permission.
       type: text
       options: []
       required: false
     - id: 17
-      name: protest_other
-      label: Protest Other
-      hint: null
+      name: protest_event_name
+      label: Related Protest or Event Name
+      hint: Optional. If the incident happened during a known protest or event, name it.
       type: text
       options: []
       required: false
     - id: 18
-      name: protestor_other_attitude
-      label: Protestor Attitude Other
-      hint: null
+      name: protest_location
+      label: Related Protest Location
+      hint: Optional. Where the related protest or gathering took place.
       type: text
       options: []
       required: false
     - id: 19
-      name: incident_outcome_other
-      label: Incident Outcome Other
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: current_status
+      label: Current Status of Report
+      hint: Where the report stands in your review process.
+      type: select_one
+      options:
+      - Open
+      - Under Review
+      - Resolved
+      - Closed
+      required: true
     - id: 20
-      name: related_outcome
-      label: Related Outcome
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: follow_up_needed
+      label: Follow-Up Needed?
+      hint: Whether someone needs to follow up on this report.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 21
-      name: incident_outcome_other
-      label: Incident Outcome Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: protest_outcome_other
-      label: Protest Outcome Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: incident_type_other_outcome
-      label: Incident Type Other Outcome
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: protest_type_other_outcome
-      label: Protest Type Other Outcome
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: protest_outcome
-      label: Protest Outcome
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else that helps explain the incident or the context around it.
       type: text
       options: []
       required: false

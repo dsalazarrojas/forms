@@ -260,7 +260,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I consent
-      - 'False'
+      - No - I do not consent
       required: true
     - id: 31
       name: risks_understood
@@ -269,7 +269,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I understand
-      - 'False'
+      - No - I do not understand
       required: true
     - id: 32
       name: vet_authorization
@@ -279,7 +279,7 @@ inputSchema:
       options:
       - Yes - full authorization
       - Yes - for specific issues only
-      - 'False'
+      - No - I do not authorize
       required: true
     - id: 33
       name: goals

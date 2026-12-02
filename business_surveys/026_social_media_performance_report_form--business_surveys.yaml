@@ -1,212 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: social-media-performance-report-form
+    title: Social Media Performance Report
     pages:
     - id: 1
-      name: social_media_engagement
-      label: social media engagement
-      hint: null
-      type: number
+      name: reporting_period
+      label: Reporting Date
+      hint: Select the date that marks the end of the reporting period (for example, the last day of the month you are reporting on).
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: social_media_performance_metrics
-      label: social media performance metrics
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: social_media_campaigns
-      label: social media campaigns
-      hint: null
+      name: platforms
+      label: Social Media Platforms
+      hint: Select every platform the report covers.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Facebook
+      - Instagram
+      - TikTok
+      - X (Twitter)
+      - LinkedIn
+      - YouTube
+      - Pinterest
+      required: true
+    - id: 3
+      name: content_types
+      label: Content Types
+      hint: Select the types of content you published during the period.
+      type: select_multiple
+      options:
+      - Image
+      - Video
+      - Carousel
+      - Story
+      - Reels or Shorts
+      - Text or Link
       required: false
     - id: 4
-      name: target_audience
-      label: target audience
-      hint: null
-      type: text
-      options: []
+      name: primary_metric
+      label: Primary Engagement Metric
+      hint: Choose the metric that best represents success for this reporting period.
+      type: select_one
+      options:
+      - Likes or Reactions
+      - Comments
+      - Shares
+      - Saves
+      - Clicks
+      - Followers Gained
       required: false
     - id: 5
-      name: content_type
-      label: content type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: engagement_type
-      label: engagement type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: engagement_score
-      label: engagement score
-      hint: null
+      name: total_reach
+      label: Total Reach
+      hint: Enter the total number of people who saw your content during the period.
       type: number
       options: []
-      required: false
-    - id: 8
-      name: content_performance_score
-      label: content performance score
-      hint: null
+      required: true
+    - id: 6
+      name: total_engagement
+      label: Total Engagement
+      hint: Enter the total number of engagement actions (likes, comments, shares, saves) during the period.
       type: number
+      options: []
+      required: true
+    - id: 7
+      name: engagement_score
+      label: Engagement Score
+      hint: Rate how engagement during this period compared with your goals.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 8
+      name: top_content
+      label: Top Performing Content
+      hint: Describe the best-performing post or campaign and what you think drove its success.
+      type: text
       options: []
       required: false
     - id: 9
-      name: engagement_duration
-      label: engagement duration
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: content_distribution_channel
-      label: content distribution channel
-      hint: null
+      name: ran_ad_campaigns
+      label: Ran Paid Campaigns
+      hint: Did you run any paid social media campaigns during the period?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: ad_budget
+      label: Ad Campaign Budget
+      hint: If you ran paid campaigns, enter the total amount spent during the period.
+      type: number
+      options: []
       required: false
     - id: 11
-      name: social_media_platforms
-      label: social media platforms
-      hint: null
-      type: select_multiple
+      name: ad_performance
+      label: Ad Campaign Performance
+      hint: If you ran paid campaigns, rate how they performed against their goals.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Excellent
+      - Good
+      - Fair
+      - Poor
       required: false
     - id: 12
-      name: engagement_metric
-      label: engagement metric
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: target_audience
+      label: Target Audience
+      hint: Describe who your content was aimed at, such as age range, location, or interests.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: content_creation_date
-      label: content creation date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: social_media_ad_campaigns
-      label: social media ad campaigns
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: ad_campaign_budget
-      label: ad campaign budget
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: ad_campaign_distribution_channel
-      label: ad campaign distribution channel
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 17
-      name: ad_campaign_duration
-      label: ad campaign duration
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: engagement_lead_time
-      label: engagement lead time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: engagement_frequency
-      label: engagement frequency
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: content_performance_metric
-      label: content performance metric
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: content_performance_ratio
-      label: content performance ratio
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: content_performance_score
-      label: content performance score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: ad_campaign_lead_time
-      label: ad campaign lead time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: ad_campaign_frequency
-      label: ad campaign frequency
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: target_audience_description
-      label: target audience description
-      hint: null
-      type: text
+      name: notes
+      label: Notes
+      hint: Add any additional context, wins, or challenges from the reporting period.
+      type: note
       options: []
       required: false

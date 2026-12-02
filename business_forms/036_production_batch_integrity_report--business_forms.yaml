@@ -1,183 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: production_batch_integrity_report
+    title: Production Batch Integrity Report
     pages:
     - id: 1
-      name: batch_details
-      label: batch_details
-      hint: null
+      name: reporter_name
+      label: Reporter Name
+      hint: Enter the full name of the person submitting this report
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: inspection_results
-      label: inspection_results
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 3
-      name: issues
-      label: issues
-      hint: null
-      type: select_multiple
-      options:
-      - Production Issues
-      - Packaging Issues
-      - Quality Issues
-      required: false
-    - id: 4
-      name: corrective_actions
-      label: corrective_actions
-      hint: null
+      name: batch_number
+      label: Batch Number
+      hint: Enter the batch or lot number as labeled on the production record
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: production_date
+      label: Production Date
+      hint: Select the date the batch was produced
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: production_location
+      label: Production Location
+      hint: Enter the plant, facility, or line where the batch was produced
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: batch_number
-      label: batch_number
-      hint: null
-      type: number
+      name: production_line
+      label: Production Line or Machine
+      hint: Enter the line, machine, or equipment identifier
+      type: text
       options: []
       required: false
     - id: 6
-      name: production_date
-      label: production_date
-      hint: null
-      type: date
+      name: batch_size
+      label: Batch Size
+      hint: Enter the number of units or quantity produced in this batch
+      type: number
       options: []
       required: false
     - id: 7
-      name: production_time
-      label: production_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: integrity_status
+      label: Batch Integrity Status
+      hint: Select the overall integrity result for this batch
+      type: select_one
+      options:
+      - Passed — no issues found
+      - Passed with observations
+      - Failed — issues require corrective action
+      - On hold pending review
+      required: true
     - id: 8
-      name: production_location
-      label: production_location
-      hint: null
-      type: text
-      options: []
+      name: issues_found
+      label: Issues Found
+      hint: Select all issues observed during inspection or production
+      type: select_multiple
+      options:
+      - Material or component defect
+      - Process deviation
+      - Packaging or labeling issue
+      - Weight or fill variance
+      - Quality test failure
+      - Equipment malfunction
+      - Environmental control deviation
+      - No issues found
       required: false
     - id: 9
-      name: production_shift
-      label: production_shift
-      hint: null
+      name: inspection_details
+      label: Inspection Details
+      hint: Describe what was inspected, sample size, instruments used, and findings
       type: text
       options: []
       required: false
     - id: 10
-      name: production_line
-      label: production_line
-      hint: null
+      name: corrective_actions
+      label: Corrective Actions Taken or Planned
+      hint: Describe containment, rework, or follow-up actions and who is responsible
       type: text
       options: []
       required: false
     - id: 11
-      name: production_machine
-      label: production_machine
-      hint: null
+      name: quality_check_by
+      label: Quality Check Performed By
+      hint: Enter the name of the person who performed the quality check
       type: text
       options: []
       required: false
     - id: 12
-      name: production_operator
-      label: production_operator
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other observations, attachments referenced, or handover items
       type: text
-      options: []
-      required: false
-    - id: 13
-      name: production_quality_check
-      label: production_quality_check
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: batch_size
-      label: batch_size
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: batch_weight
-      label: batch_weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: batch_weight_units
-      label: batch_weight_units
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: batch_weight_tolerance
-      label: batch_weight_tolerance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: batch_weight_tolerance_range
-      label: batch_weight_tolerance_range
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: production_shift_start
-      label: production_shift_start
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: production_shift_end
-      label: production_shift_end
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: shift_start_signature
-      label: shift_start_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: shift_end_signature
-      label: shift_end_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: production_manager
-      label: production_manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: production_supervisor
-      label: production_supervisor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: notes
-      hint: null
-      type: note
       options: []
       required: false

@@ -4,137 +4,117 @@ inputSchema:
     title: Custom Cake Designer Referral Form
     pages:
     - id: 1
-      name: title
-      label: form_title
-      hint: null
+      name: referral_title
+      label: Referral Title
+      hint: Enter a short title for this referral, for example "Wedding cake lead for a May wedding".
       type: text
       options: []
       required: true
     - id: 2
-      name: category
-      label: form_category
-      hint: null
+      name: referral_category
+      label: Referral Category
+      hint: Select which kind of client or business this referral relates to.
       type: select_multiple
       options:
       - Bakeries
       - Event Professionals
       required: true
     - id: 3
-      name: description
-      label: form_description
-      hint: null
+      name: referral_description
+      label: Referral Description
+      hint: Describe the referral and the type of cake work they may need.
       type: text
       options: []
       required: true
     - id: 4
       name: referral_name
-      label: referral_name
-      hint: null
+      label: Referred Person's Name
+      hint: Enter the full name of the person you are referring.
       type: text
       options: []
       required: true
     - id: 5
-      name: phone
-      label: phone
-      hint: null
+      name: permission_to_share
+      label: Permission to Share Contact Details
+      hint: Select Yes only if the referred person knows you are sharing their contact details.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 6
-      name: email
-      label: email
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter the referred person's phone number, if they gave permission.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: portfolio
-      label: portfolio
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter the referred person's email address.
+      type: email
       options: []
       required: true
     - id: 8
       name: portfolio
-      label: portfolio
-      hint: null
+      label: Portfolio or Website Link
+      hint: Paste a link to the referred person's portfolio, website, or social profile.
       type: text
       options: []
       required: true
     - id: 9
       name: referral_message
-      label: referral_message
-      hint: null
+      label: Referral Message
+      hint: Tell the designer anything you want them to know about the referred person.
       type: text
       options: []
       required: true
     - id: 10
       name: review
-      label: review
-      hint: null
+      label: Your Review
+      hint: Optional. Add your own feedback about the referred person's work.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: review
-      label: review
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 13
-      name: review_time
-      label: review_time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 14
       name: review_date
-      label: review_date
-      hint: null
+      label: Review Date
+      hint: Enter the date the designer should review this referral.
       type: date
       options: []
-      required: true
-    - id: 15
+      required: false
+    - id: 12
       name: goals
-      label: goals
-      hint: null
+      label: Referral Goals
+      hint: Optional. Note any goals the referred person has for their cake work.
       type: text
       options: []
-      required: true
-    - id: 16
+      required: false
+    - id: 13
       name: notes
-      label: notes
-      hint: null
+      label: Additional Notes
+      hint: Optional. Add anything else the designer should know.
       type: text
       options: []
-      required: true
-    - id: 17
+      required: false
+    - id: 14
       name: referral_source
-      label: referral_source
-      hint: null
+      label: How Did You Find This Designer?
+      hint: Tell the designer how you found them so they know which channels work.
       type: select_one
       options:
       - Google
       - Facebook
       - Instagram
       - Twitter
-      - Referral Source
+      - Word of Mouth
+      - Other
       required: true
-    - id: 18
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
+    - id: 15
+      name: assigned_designer
+      label: Assigned Designer
+      hint: Optional. If a specific designer is handling this referral, enter their name.
       type: text
       options: []
       required: false

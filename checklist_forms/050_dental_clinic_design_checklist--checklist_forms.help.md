@@ -1,40 +1,50 @@
-# dental_clinic_design_checklist - Help Guide
+# Dental Clinic Design Checklist - Help Guide
+
 ## Purpose
-The dental clinic design checklist is used to evaluate the facilities and infrastructure of a dental clinic, ensuring that they meet the required standards for patient comfort, safety, and efficiency.
+
+This checklist helps dental clinic owners, practice managers, and contractors verify that a clinic's facilities meet the standards expected for patient comfort, safety, and efficient daily operation. It walks through the physical environment room by room, covering equipment, safety systems, accessibility, and infection-control essentials. The responses form a documented record of the clinic's current facility status that can guide renovation planning and routine maintenance.
+
 ## How To Complete This Form
-1. Select each option based on the status of the corresponding feature in your dental clinic.
-2. Answer all questions, even if you're unsure or need to research more information.
-3. Save your progress and come back to it later if needed.
+
+1. Walk through each area of the clinic in person and answer every item based on what you actually see.
+2. Select Yes when the feature is present and working, or No when it is missing, broken, or not up to standard.
+3. Use the Rooms and Layout field to record the room list and layout so the rest of the checklist has context.
+4. Mark items as No rather than skipping them; every No becomes an action item for planning or repairs.
 
 ## Field-by-Field Explanation
-* **rooms** (`rooms`, text, optional): Describe the number and types of rooms in your dental clinic, including treatment rooms, waiting areas, and staff rooms.
-* **equipment** (`equipment`, select_multiple, optional): Check the status of essential equipment such as chairs, tables, suction machines, and other dental tools.
-* **safety** (`safety`, select_multiple, optional): Evaluate the safety features of your clinic, including emergency exits, fire alarms, and first aid kits.
-* **accessibility** (`accessibility`, select_multiple, optional): Assess the accessibility of your clinic for patients with disabilities, including wheelchair accessibility and Braille signage.
-* **renovation** (`renovation`, select_multiple, optional): Check if any renovations or repairs have been made to the clinic in the past few years, including electrical and plumbing updates.
-* **emergency_exit** (`emergency_exit`, select_multiple, optional): Check the status of emergency exits, including the number and accessibility of exits, and if they are well-lit and clearly marked.
-* **handwashing** (`handwashing`, select_multiple, optional): Evaluate the availability and maintenance status of handwashing facilities, including soap and paper towel supplies.
-* **ventilation** (`ventilation`, select_multiple, optional): Check the status of ventilation systems, including air filters and regular maintenance schedules.
-* **lighting** (`lighting`, select_multiple, optional): Evaluate the brightness and quality of lighting throughout the clinic, including in treatment rooms and waiting areas.
-* **flooring** (`flooring`, select_multiple, optional): Check the condition and type of flooring in each room, including slip-resistance and maintenance status.
-* **electrical** (`electrical`, select_multiple, optional): Assess the electrical infrastructure, including circuit breakers, outlets, and fire alarms.
-* **plumbing** (`plumbing`, select_multiple, optional): Evaluate the condition and maintenance status of plumbing fixtures, including toilets, sinks, and water heaters.
-* **glazing** (`glazing`, select_multiple, optional): Check the type and condition of glazing, including windows, doors, and skylights.
-* **fire_suppression** (`fire_suppression`, select_multiple, optional): Check the status of fire suppression systems, including sprinkler systems and fire extinguishers.
-* **security** (`security`, select_multiple, optional): Evaluate the security features of your clinic, including locks, alarms, and CCTV cameras.
-* **storage** (`storage`, select_multiple, optional): Check the availability and organization of storage facilities, including shelves and cabinets.
-* **waste_disposal** (`waste_disposal`, select_multiple, optional): Evaluate the waste disposal facilities, including trash cans and recycling bins.
-* **patient_waiting_area** (`patient_waiting_area`, select_multiple, optional): Assess the waiting area for patients, including seating, lighting, and climate control.
-* **reception_area** (`reception_area`, select_multiple, optional): Check the status of reception areas, including waiting areas, check-in counters, and patient records storage.
-* **dental_station** (`dental_station`, select_multiple, optional): Evaluate the dental station, including chairs, instruments, and storage for supplies.
-* **office** (`office`, select_multiple, optional): Check the status of office spaces, including desks, chairs, and filing cabinets.
-* **break_room** (`break_room`, select_multiple, optional): Assess the break room for staff, including kitchenette, fridge, and seating.
-* **nurse_station** (`nurse_station`, select_multiple, optional): Check the status of the nurse station, including supplies, equipment, and emergency procedures.
-* **waiting_area** (`waiting_area`, select_multiple, optional): Evaluate the waiting area for patients, including seating, lighting, and climate control.
-* **other** (`other`, select_multiple, optional): Describe any other features or amenities not listed here that are unique to your clinic.
+
+* **Rooms and Layout** (text, required): Describe the rooms in your clinic, including treatment rooms, consultation and sterilization rooms, and staff areas, plus how they connect.
+* **Equipment** (Yes/No, required): Are dental chairs, delivery units, suction, and sterilization equipment present and in working order?
+* **Safety Features** (Yes/No, required): Are fire alarms, first aid kits, and hazard signage in place throughout the clinic?
+* **Accessibility** (Yes/No): Are entrances, doorways, and restrooms accessible to patients with limited mobility?
+* **Recent Renovation Work** (Yes/No): Indicate whether the clinic has had renovations or repairs in the past few years.
+* **Emergency Exits** (Yes/No, required): Are exit routes clearly marked, unobstructed, and well-lit?
+* **Handwashing Stations** (Yes/No, required): Is soap, paper towels, and running water available at every handwashing station?
+* **Ventilation** (Yes/No): Are treatment and waiting areas adequately ventilated, with maintained air filtration?
+* **Lighting** (Yes/No): Is there sufficient lighting in treatment rooms, corridors, and waiting areas?
+* **Flooring** (Yes/No): Is flooring slip-resistant, easy to clean, and in good condition?
+* **Electrical Systems** (Yes/No): Are outlets, circuit breakers, and backup power adequate for the dental equipment in use?
+* **Plumbing** (Yes/No): Are sinks, toilets, and water supply in working order with no leaks?
+* **Windows and Glazing** (Yes/No): Are windows and glass partitions intact, safe, and appropriate for a clinical setting?
+* **Fire Suppression** (Yes/No, required): Are fire extinguishers and any sprinkler systems accessible, inspected, and up to date?
+* **Security** (Yes/No): Are medicine and supply storage locked, with alarm or camera systems as planned?
+* **Storage** (Yes/No): Is there organized, labeled storage for supplies, instruments, and records?
+* **Waste Disposal** (Yes/No, required): Are general, recycling, and clinical/medical waste containers provided and clearly labeled?
+* **Patient Waiting Area** (Yes/No): Is there comfortable seating, lighting, and climate control for patients?
+* **Reception Area** (Yes/No): Is there a check-in counter and a secure space for patient records?
+* **Dental Stations** (Yes/No): Are chairs, instruments, and supply storage at each treatment station in good working order?
+* **Office Space** (Yes/No): Do staff office areas have adequate desks, seating, and storage?
+* **Staff Break Room** (Yes/No): Is there a clean space with a kitchenette, fridge, and seating for staff?
+* **Clinical Support Station** (Yes/No): Are supplies, equipment, and emergency procedures accessible at the nurse or assistant station?
+* **Secondary Waiting Area** (Yes/No): If present, confirm the secondary waiting space has seating, lighting, and climate control.
+* **Other Features** (Yes/No): Note any additional features or amenities not covered above.
+
+## Before Publishing
+
+Before you publish or share this checklist, review local building, fire, and health-department requirements for dental facilities in your area, because a No here is not an official compliance finding. Confirm with your jurisdiction which inspections (fire safety, infection control, accessibility) are mandatory and keep the completed form as an internal facility record rather than a substitute for a licensed inspection. If this form will be shared outside your team, remove any confidential patient or staff information that may have been typed into the Rooms and Layout field.
 
 ## Tips
-* Take your time to answer each question carefully and thoroughly.
-* If you're unsure about a feature, research more information before selecting an option.
-* Save your progress and come back to it later if needed.
-* This form is for internal use only and should not be shared with external parties.
+
+* Complete the walkthrough with a member of the facilities or maintenance team so answers reflect reality, not recollection.
+* Take photos of any No items and attach them to your facility records for the renovation plan.
+* Review this checklist quarterly and after any renovation so the record stays current.

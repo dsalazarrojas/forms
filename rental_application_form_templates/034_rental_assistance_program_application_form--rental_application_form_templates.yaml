@@ -6,107 +6,82 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your legal first name as shown on your ID.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your legal last name as shown on your ID.
       type: text
       options: []
       required: true
     - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: Best number to reach you about your application.
       type: text
       options: []
       required: false
     - id: 4
       name: address
-      label: Address
-      hint: null
+      label: Street Address
+      hint: Your current home address.
       type: text
       options: []
       required: true
     - id: 5
       name: email
       label: Email
-      hint: null
+      hint: Where we will send updates about your application.
       type: email
       options: []
       required: true
     - id: 6
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used to verify eligibility for the program.
       type: date
       options: []
       required: true
     - id: 7
-      name: income
-      label: Income
-      hint: null
+      name: household_income
+      label: Total Monthly Household Income
+      hint: Gross income from all adults in your household before taxes and deductions.
       type: number
       options: []
       required: true
     - id: 8
-      name: household_income
-      label: Household Income
-      hint: null
+      name: family_size
+      label: Household Size
+      hint: Total number of people living in your home, including yourself.
       type: number
       options: []
       required: true
     - id: 9
-      name: family_size
-      label: Family Size
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 10
       name: rental_agreement
-      label: Rental Agreement
-      hint: null
+      label: Rental Agreement Type
+      hint: What kind of tenancy arrangement do you currently have?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 11
+      - Written lease
+      - Month-to-month
+      - Verbal agreement
+      - No rental agreement
+      - Other
+      required: true
+    - id: 10
       name: rent_amount
-      label: Rent Amount
-      hint: null
+      label: Monthly Rent Amount
+      hint: How much do you pay in rent each month?
       type: number
       options: []
       required: true
-    - id: 12
-      name: application_status
-      label: Application Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 13
-      name: note
+    - id: 11
+      name: additional_notes
       label: Additional Notes
-      hint: null
-      type: note
+      hint: Anything else we should know about your housing situation?
+      type: text
       options: []
-      required: false
-    - id: 14
-      name: comments
-      label: Comments
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

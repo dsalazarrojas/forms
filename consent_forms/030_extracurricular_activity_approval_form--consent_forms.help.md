@@ -1,33 +1,35 @@
-# extracurricular_activity_approval_form - Help Guide
+# Extracurricular Activity Participation Approval — Help Guide
+
 ## Purpose
 
-The **extracurricular_activity_approval_form** is a form used to collect and track student information and approvals for extracurricular activities. 
+Parents and guardians use this form to request and consent to a student's participation in a school club, sport, music program, or other extracurricular activity. It records who the student is, exactly which activity and schedule they are joining, the endorsing teacher or coach, and the guardian's explicit permission. School administrators and the activities director then use the same form to record their approval decision and any conditions.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Enter the student's **Student ID** (number) in the corresponding field.
-2. Provide the student's name in the **Student Name** field.
-3. Enter any relevant **Teacher Info** (text) about the activity, if applicable.
-4. Provide details about the **Activity Info** (text) in which the student is participating.
-5. Enter any additional **Approval Info** (text) that the teacher or school administration may need to know.
-6. Optionally, add any **Parent Comments** (text) from the student's parent or guardian.
-7. Include any comments from the **School Admin Comments** (text) field, if necessary.
-8. Add any **School Officer Comments** (text), if required.
+1. Enter the student's full name and student ID number.
+2. Describe the activity, including its meeting schedule and location.
+3. Name the teacher or coach who runs or endorses the activity.
+4. Answer the Parent or Guardian Consent Decision and type your full name as your signature.
+5. Note any medical or accessibility supports the school should plan for.
+6. Submit the form — school staff complete the approval sections afterward.
 
 ## Field-by-Field Explanation
-* **Student ID** (Student ID, number, optional): Enter the student's unique identifier number.
-* **Student Name** (Student Name, text, optional): Enter the student's name.
-* **Teacher Info** (Teacher Info, text, optional): Enter any relevant information about the teacher's involvement or approval.
-* **Activity Info** (Activity Info, text, optional): Enter details about the activity in which the student is participating.
-* **Approval Info** (Approval Info, text, optional): Enter any additional approval information.
-* **Parent Comments** (Parent Comments, text, optional): Add any comments from the student's parent or guardian.
-* **School Admin Comments** (School Admin Comments, text, optional): Enter any additional comments from the school administration.
-* **School Officer Comments** (School Officer Comments, text, optional): Add any comments from the school officer. 
 
-## Tips
+* **Full Name of Student** (`student_name`, text, required): The student joining the activity.
+* **Student ID Number** (`student_id`, text, required): Matches the request to the right student record.
+* **Activity, Schedule, and Location** (`activity_info`, text, required): Exactly what the student is joining and when — consent covers only what is listed here.
+* **Recommending Teacher or Coach** (`teacher_info`, text, required): The staff member accountable for the activity who endorses this participation.
+* **Parent or Guardian Consent Decision** (`parent_comments`, select_one, required): Your explicit yes or no. Only a parent or legal guardian may answer.
+* **Parent or Guardian Signature (Type Full Name)** (`parent_signature`, text, required): Typing your full legal name records your decision.
+* **Medical or Accessibility Needs** (`additional_info`, text, optional): Allergies, medications, or supports leaders should know about. Keep it operational — detailed diagnoses belong with the school nurse.
+* **School Approval Decision** (`approval_info`, select_one, optional): Completed by the administrator: approved, approved with conditions, denied, or pending.
+* **Administrator Conditions or Notes** (`school_admin_comments`, text, optional): Conditions, fees due, or why a decision was deferred.
+* **Activities Director Review Notes** (`school_officer_comments`, text, optional): Eligibility and roster confirmation by the activities or athletic director.
 
-* Please make sure to fill out each field accurately and completely.
-* Review all fields for completeness before submitting the form.
-* Ensure all required fields are filled out.
+## Before Publishing
+
+- Consent must be informed: attach or link the activity's detail sheet covering fees, equipment, transportation, supervision hours, and pick-up expectations before asking guardians to decide.
+- Verify signer eligibility against district policy — some districts require all legal guardians to consent, and separated or custodial situations may need special handling.
+- For physically demanding activities, state clearly that this form does not replace your pre-participation physical examination, insurance, or emergency action plan requirements.
+- Explain how and when families will learn the approval decision, and whether a student may attend meetings while a request is pending.
+- Route ongoing medical management (asthma plans, diabetes protocols, epi-pens) to the school nurse's official process rather than collecting clinical detail here.

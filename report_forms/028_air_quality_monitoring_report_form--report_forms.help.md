@@ -1,10 +1,6 @@
-> thinking
-> 
-This is a form to help collect and document data on the air quality in a specific location, which is critical for monitoring and improving public health. This form provides a comprehensive overview of air pollutants and meteorological conditions in the monitoring location, which helps identify potential sources of pollution and inform decision-making efforts.
- 
- # Air Quality Monitoring Report Form - Help Guide
- ## Purpose
- This form is designed for data collection on air quality in a specific location. It provides detailed information on various pollutants and meteorological conditions.
+# Air Quality Monitoring Report Form - Help Guide
+## Purpose
+Monitoring technicians use this form to record air quality measurements and meteorological conditions at a specific site. It captures pollutant readings (PM2.5, PM10, ozone, nitrogen dioxide, sulfur dioxide, carbon monoxide), the Air Quality Index, weather data, and any standard exceedances or advisories so the results can be reviewed and acted on.
  
  ## How To Complete This Form
  
@@ -63,5 +59,12 @@ This is a form to help collect and document data on the air quality in a specifi
  * **Review Status** (33, select_one, required): Select the status of the report (Draft, Under review, Approved, Requires revision).
  
  ## Tips
- 
+
  This form is designed for data collection, and the information collected will be used to help inform decisions on public health and environmental policies. Please ensure to enter accurate and complete information to provide valuable insights into air quality conditions.
+
+ ## Before publishing
+
+ *   This form records pollutant readings and an AQI that can feed health advisories and compliance work, but the entries are technician data, not official determinations. A reading on this form is not itself a regulatory finding or a public health advisory — those are issued by the people and agencies authorized to make them.
+ *   Keep the equipment status and data quality fields honest: a "Malfunction" or "Partial" data-quality flag means the readings should be treated as provisional, and calibration problems should be resolved before the data is used for decisions.
+ *   The monitoring location, GPS coordinates, and station ID can identify a private or sensitive site. Restrict access to the report to the people who need it.
+ *   Confirm whether reports like this must be routed or submitted to an environmental or health authority in your jurisdiction, and whether an exceedance triggers a notification duty that this form should help you track.

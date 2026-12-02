@@ -1,115 +1,181 @@
 inputSchema:
   type: object
   properties:
-    title: fire_pump_inspection_form
+    title: Fire Pump Inspection Checklist
     pages:
     - id: 1
-      name: fire_pump_inspection_form_1
-      label: pump_model
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: inspection_date
-      label: inspection_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: fire_pump_inspection_form_2
-      label: pump_status
-      hint: null
-      type: select_one
-      options:
-      - functioning
-      - broken
-      - malfunctioning
-      required: false
-    - id: 4
-      name: fire_pump_inspection_form_3
-      label: pump_location
-      hint: null
-      type: select_multiple
-      options:
-      - pump 1
-      - pump 2
-      - pump 3
-      required: false
-    - id: 5
-      name: fire_pump_inspection_form_4
-      label: notes
-      hint: null
+      name: pump_details_note
+      label: Pump and inspection details
+      hint: Identify the site and pump, then record when the check was done and by whom.
       type: note
       options: []
       required: false
+    - id: 2
+      name: building_or_site
+      label: Building or site
+      hint: Property name or address this record covers.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: pump_room_location
+      label: Pump room or location
+      hint: Where the pump sits, for example basement pump room, so records match rooms on multi-pump sites.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: pump_make_and_model
+      label: Pump make and model
+      hint: Identification plate data for the pump.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: serial_number
+      label: Serial number
+      hint: From the pump plate; useful when a site has two identical pumps.
+      type: text
+      options: []
+      required: false
     - id: 6
-      name: fire_pump_inspection_form_5
-      label: pump_model
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: inspection_type
+      label: Inspection type
+      hint: Which routine this visit belongs to.
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Annual
+      required: true
     - id: 7
-      name: fire_pump_inspection_form_6
-      label: inspection_by
-      hint: Inspection By
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: fire_pump_inspection_form_7
-      label: inspector_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: fire_pump_inspection_form_8
-      label: date_and_time
-      hint: null
+      name: inspection_date
+      label: Inspection date
+      hint: Date the checks were performed.
       type: date
       options: []
-      required: false
-    - id: 10
-      name: fire_pump_inspection_form_9
-      label: time
-      hint: null
+      required: true
+    - id: 8
+      name: inspection_time
+      label: Inspection time
+      hint: Time you took the readings, since pressure varies with system demand.
       type: time
       options: []
       required: false
+    - id: 9
+      name: inspector_name
+      label: Inspector name
+      hint: Person who did the walkthrough and took the readings.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: operating_checks_note
+      label: Operating checks
+      hint: Take each answer from today's gauges and controller, not from memory of earlier visits.
+      type: note
+      options: []
+      required: false
     - id: 11
-      name: fire_pump_inspection_form_10
-      label: pump_type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: fire_pump_inspection_form_11
-      label: pump_model
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: fire_pump_inspection_form_12
-      label: pump_status_2
-      hint: null
+      name: controller_mode
+      label: Controller mode found
+      hint: A fire pump controller should normally sit in Automatic; report anything else in the findings section.
       type: select_one
       options:
-      - functioning
-      - broken
-      - malfunctioning
-      required: false
-    - id: 14
-      name: fire_pump_inspection_form_13
-      label: pump_location_2
-      hint: null
-      type: select_multiple
+      - Auto
+      - Manual
+      - 'Off'
+      required: true
+    - id: 12
+      name: pressures_normal
+      label: Are suction and discharge pressures within normal range?
+      hint: Compare today's gauge readings against recent records for this pump.
+      type: select_one
       options:
-      - pump 1
-      - pump 2
-      - pump 3
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: churn_test_performed
+      label: Was a churn test performed?
+      hint: Whether you started the pump against a closed discharge per your procedure.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 14
+      name: churn_test_pressure
+      label: Churn test pressure reading
+      hint: Steady-state pressure observed during the test, with units, for example 128 psi. Leave blank if no test was run.
+      type: text
+      options: []
       required: false
+    - id: 15
+      name: unusual_noise_or_vibration
+      label: Any unusual noise or vibration?
+      hint: Anything beyond the pump's normal operating sound while running.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 16
+      name: visible_leaks
+      label: Any visible leaks?
+      hint: Drips or weeping at packing, flanges, fittings, or piping.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 17
+      name: valves_correct_position
+      label: Are all valves in their correct position?
+      hint: Suction, discharge, and test valves locked or tagged as your system diagrams require.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 18
+      name: fuel_and_batteries_ok
+      label: Fuel level and batteries satisfactory?
+      hint: For diesel pumps, check fuel level and battery charger status. Choose N/A on electric pumps.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
+    - id: 19
+      name: findings_note
+      label: Findings and follow-up
+      hint: Describe every problem found above and what happens next.
+      type: note
+      options: []
+      required: false
+    - id: 20
+      name: deficiencies_found
+      label: Deficiencies found
+      hint: One line per problem, with gauge readings where relevant. Leave blank if everything checked out.
+      type: textarea
+      options: []
+      required: false
+    - id: 21
+      name: corrective_actions
+      label: Corrective actions taken
+      hint: What you fixed on the spot, such as topping up fuel or resetting a valve to Auto.
+      type: textarea
+      options: []
+      required: false
+    - id: 22
+      name: follow_up_required
+      label: Is follow-up required?
+      hint: Select Yes if anything remains unresolved or needs a fire protection contractor.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

@@ -4,231 +4,133 @@ inputSchema:
     title: Currency Exchange Knowledge Quiz
     pages:
     - id: 1
-      name: exchange_rates
-      label: exchange_rates
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter your full name so your result can be recorded
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: currency_symbol
-      label: currency_symbol
-      hint: null
-      type: select_multiple
-      options:
-      - USD
-      - EUR
-      - JPY
-      - CNY
+      name: student_email
+      label: Student Email
+      hint: Optional email address to receive your quiz result
+      type: email
+      options: []
       required: false
     - id: 3
-      name: exchange_rate
-      label: exchange_rate
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: q_exchange_rate_definition
+      label: Question 1
+      hint: Choose the best definition of an exchange rate
+      type: select_one
+      options:
+      - The price of one currency expressed in terms of another currency
+      - The interest rate set by a central bank
+      - The tax applied to international money transfers
+      - The total value of a country's money supply
+      required: true
     - id: 4
-      name: currency_name
-      label: currency_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_euro_symbol
+      label: Question 2
+      hint: Which currency is represented by the symbol that looks like an E with two horizontal lines?
+      type: select_one
+      options:
+      - Euro
+      - US dollar
+      - Japanese yen
+      - British pound
+      required: true
     - id: 5
-      name: currency_pair
-      label: currency_pair
-      hint: null
-      type: select_multiple
+      name: q_jpy_code
+      label: Question 3
+      hint: Which of the following is the international currency code for the Japanese yen?
+      type: select_one
       options:
-      - USD/EUR
-      - USD/JPY
-      - CNY/EUR
-      required: false
+      - JPY
+      - EUR
+      - CNY
+      - USD
+      required: true
     - id: 6
-      name: correct_answer
-      label: correct_answer
-      hint: null
+      name: q_currency_pair
+      label: Question 4
+      hint: What does a currency pair such as USD/EUR represent?
       type: select_one
       options:
-      - A
-      - B
-      - C
-      - D
-      required: false
+      - The two currencies being exchanged in a quoted rate
+      - Two coins with identical value
+      - Two banknotes from the same country
+      - A comparison of two gold prices
+      required: true
     - id: 7
-      name: exchange_rate_1
-      label: exchange_rate_1
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: q_rate_conversion
+      label: Question 5
+      hint: If USD/EUR equals 0.85, how many euros does 1 US dollar buy?
+      type: select_one
+      options:
+      - 0.85 euros
+      - 1.18 euros
+      - 85 euros
+      - 8.5 euros
+      required: true
     - id: 8
-      name: exchange_rate_2
-      label: exchange_rate_2
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: q_central_bank
+      label: Question 6
+      hint: Which institution most often sets a country's currency and exchange-rate policy?
+      type: select_one
+      options:
+      - The central bank
+      - The stock exchange
+      - The local post office
+      - The World Health Organization
+      required: true
     - id: 9
-      name: answer_1
-      label: answer_1
-      hint: null
+      name: q_appreciation
+      label: Question 7
+      hint: What does it mean when a currency appreciates?
       type: select_one
       options:
-      - A
-      - B
-      - C
-      - D
-      required: false
+      - Its value rises relative to another currency
+      - Its value falls relative to another currency
+      - It stops being traded altogether
+      - It is replaced by a new currency
+      required: true
     - id: 10
-      name: answer_2
-      label: answer_2
-      hint: null
+      name: q_most_traded
+      label: Question 8
+      hint: Which currency is the most widely traded in the world?
       type: select_one
       options:
-      - A
-      - B
-      - C
-      - D
-      required: false
+      - US dollar
+      - Euro
+      - Indian rupee
+      - Australian dollar
+      required: true
     - id: 11
-      name: answer_3
-      label: answer_3
-      hint: null
+      name: q_cny_code
+      label: Question 9
+      hint: Which currency is represented by the code CNY?
       type: select_one
       options:
-      - A
-      - B
-      - C
-      - D
-      required: false
+      - Chinese yuan (renminbi)
+      - Canadian dollar
+      - Swiss franc
+      - New Zealand dollar
+      required: true
     - id: 12
-      name: answer_4
-      label: answer_4
-      hint: null
+      name: q_pegged_rate
+      label: Question 10
+      hint: What is a fixed (pegged) exchange rate?
       type: select_one
       options:
-      - A
-      - B
-      - C
-      - D
-      required: false
+      - A rate set by the government that does not float freely with supply and demand
+      - A rate that changes every minute on the open market
+      - A rate published only once a year
+      - A rate used only for cash, not electronic, transactions
+      required: true
     - id: 13
-      name: answer_5
-      label: answer_5
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: false
-    - id: 14
-      name: answer_6
-      label: answer_6
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: false
-    - id: 15
-      name: result
-      label: result
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: false
-    - id: 16
-      name: submit
-      label: Submit
-      hint: null
+      name: q_comments
+      label: Comments
+      hint: Optional comments or questions about the topic
       type: text
       options: []
-      required: false
-    - id: 17
-      name: currency_exchange_rate
-      label: currency_exchange_rate
-      hint: null
-      type: select_multiple
-      options:
-      - USD to EUR
-      - EUR to JPY
-      - JPY to CNY
-      required: false
-    - id: 18
-      name: currency_exchange_rate_1
-      label: currency_exchange_rate_1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: currency_exchange_rate_2
-      label: currency_exchange_rate_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: currency_exchange_rate_3
-      label: currency_exchange_rate_3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: currency_exchange_rate_4
-      label: currency_exchange_rate_4
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: answer_2
-      label: answer_2
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: false
-    - id: 23
-      name: exchange_rate_5
-      label: exchange_rate_5
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: answer_1
-      label: answer_1
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      - D
-      required: false
-    - id: 25
-      name: result_1
-      label: result_1
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      - D
       required: false

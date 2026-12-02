@@ -1,84 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: shelf_label_printing_request_form
+    title: Shelf Label Printing Request
     pages:
     - id: 1
       name: form_category
-      label: form-category
-      hint: null
+      label: Product Department
+      hint: Department or aisle where the shelf labels will be placed
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Grocery
+      - Produce
+      - Dairy and Refrigerated
+      - Health and Beauty
+      - General Merchandise
+      - Other
       required: true
     - id: 2
       name: form_description
-      label: form-description
-      hint: null
+      label: Request Description
+      hint: Brief summary of this print job, e.g. Price update for end-cap promo
       type: text
       options: []
       required: true
     - id: 3
       name: print_size
-      label: print-size
-      hint: null
-      type: number
-      options: []
+      label: Label Size
+      hint: Choose the label size for this job
+      type: select_one
+      options:
+      - 1 x 2 inch
+      - 1.5 x 3 inch
+      - 2 x 4 inch
+      - Custom — Specify in Instructions
       required: true
     - id: 4
       name: print_quantity
-      label: print-quantity
-      hint: null
+      label: Quantity Needed
+      hint: Number of labels to print, e.g. 150
       type: number
       options: []
       required: true
     - id: 5
       name: due_date
-      label: due-date
-      hint: null
+      label: Needed By Date
+      hint: Date labels must be ready for placement
       type: date
       options: []
       required: true
     - id: 6
       name: content
-      label: content
-      hint: null
+      label: Label Content and Instructions
+      hint: Exact text, pricing, barcodes, and any special formatting for each label
       type: text
       options: []
       required: true
     - id: 7
       name: form_ids
-      label: form-ids
-      hint: null
+      label: SKU or Item Numbers
+      hint: Product SKUs, UPCs, or item IDs that map to these labels, comma-separated
       type: text
       options: []
-      required: true
+      required: false
     - id: 8
       name: assigned_tool
-      label: assigned-tool
-      hint: null
+      label: Preferred Printer or Equipment
+      hint: Request a specific printer, e.g. Zebra ZD421 or central print room, leave blank for default
       type: text
       options: []
       required: false
     - id: 9
       name: output_file
-      label: output-file
-      hint: null
+      label: Proof File Name
+      hint: File name for the proof or template, e.g. shelf_labels_promo_A.pdf
       type: text
       options: []
       required: false
     - id: 10
       name: output_file_path
-      label: output-file-path
-      hint: null
+      label: Output Delivery Location
+      hint: Where to deliver finished files, e.g. shared drive path or email for notification
       type: text
       options: []
       required: false
     - id: 11
       name: category
-      label: category
-      hint: null
+      label: Store Location
+      hint: Store number or location where labels will be installed, if multi-site
       type: text
       options: []
       required: false

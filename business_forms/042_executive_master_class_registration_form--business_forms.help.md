@@ -1,61 +1,35 @@
-# executive_master_class_registration_form - Help Guide
+# Executive Master Class Registration Form - Help Guide
+
 ## Purpose
-This guide will walk you through the executive master class registration form. This form is designed to collect information from participants registering for the executive master class.
+
+This form registers senior professionals for a short, instructor-led Executive Master Class. It is used by prospective attendees and the program coordinator to collect identity, role, session preference, attendance format, and billing information. The data supports enrollment, seat allocation, pre-class communications, and payment processing.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
 
-1. Fill in the participant information section with your details.
-2. In the registration details section, provide the necessary information about your registration.
-3. If you have specific requirements for your participation, please select the relevant options in the participant requirements section.
-4. Provide billing details and payment information in the billing details section.
-5. Confirm your information and submit the form.
+1. Enter your full name, job title, company, email, and optionally your phone number.
+2. Choose the master class topic, your preferred session date, and whether you will attend in person or live virtual.
+3. Indicate your years in a leadership role, your learning goals, and any dietary or accessibility needs.
+4. Tell us how you heard about the program, then select a payment method and provide a billing contact if needed.
+5. Acknowledge the terms and cancellation policy and submit; you will receive a confirmation email with next steps.
 
 ## Field-by-Field Explanation
 
-### Participant Information (1)
-* **Participant Information** (`Participant Information`, text, required/optional): In this section, please provide your basic information including any relevant details about yourself.
+* **Full Name** (`full_name`, text, required): Name for the attendee list, name badge, and completion certificate.
+* **Job Title** (`job_title`, text, required): Your current role; helps instructors tailor discussion groups.
+* **Company or Organization** (`company_name`, text, required): Employer name for cohort and invoicing records.
+* **Email Address** (`email`, email, required): Used for confirmation, calendar invite, and pre-reads.
+* **Phone Number** (`phone`, text, optional): For urgent schedule changes only.
+* **Master Class Topic** (`master_class_topic`, select_one, required): The subject track you are enrolling in.
+* **Preferred Session Date** (`session_date`, date, required): First-choice date; final assignment is confirmed by email.
+* **Attendance Format** (`attendance_format`, select_one, required): In-person or live virtual; determines venue and link details.
+* **Years in Leadership Role** (`experience_level`, select_one, optional): Context for cohort composition and discussion level.
+* **Learning Goals** (`learning_goals`, text, optional): One or two sentences about what you want to achieve.
+* **Dietary or Accessibility Needs** (`dietary_accessibility`, text, optional): Catering or accommodation requests for in-person sessions; write None if not applicable.
+* **How Did You Hear About This Master Class?** (`referral_source`, select_one, optional): Helps the program team track outreach.
+* **Payment Method** (`payment_method`, select_one, required): How you will pay; invoice instructions are sent after submission.
+* **Billing Contact Email** (`billing_contact`, email, optional): Accounts-payable contact when invoice is selected; otherwise N/A.
+* **Terms and Cancellation Acknowledgement** (`terms_acknowledgement`, select_one, required): Confirms you have reviewed the program's cancellation and transfer terms.
 
-### Registration Details (2)
-* **Registration Details** (`Registration Details`, text, required/optional): Here, you can enter any relevant details about your registration, such as your preferred dates or times.
+## Before Publishing
 
-### Participant Requirements (3)
-* **Participant Requirements** (`Participant Requirements`, text, required/optional): If you have any specific requirements for your participation, please select the relevant options from the dropdown list.
-
-### Participant Requirements Select (8)
-* **Participant Requirements Select** (`Participant Requirements Select`, select_multiple, required/optional): This is a dropdown list where you can select multiple options that apply to your requirements.
-
-### Participant Requirements Select One (9)
-* **Participant Requirements Select One** (`Participant Requirements Select One`, select_one, required/optional): Here, you can select one option from the list that best applies to your requirements.
-
-### Participant Requirements Select Multiple (10)
-* **Participant Requirements Select Multiple** (`Participant Requirements Select Multiple`, select_multiple, required/optional): This is another dropdown list where you can select multiple options that apply to your requirements.
-
-### Participant Requirements Select Multiple 2 (11)
-* **Participant Requirements Select Multiple 2** (`Participant Requirements Select Multiple 2`, select_multiple, required/optional): Similar to the previous section, select the relevant options from the dropdown list.
-
-### Participant Information Date (12)
-* **Participant Information Date** (`Participant Information Date`, date, required/optional): Enter your date of birth or any other relevant date in this field.
-
-### Participant Information Time (13)
-* **Participant Information Time** (`Participant Information Time`, time, required/optional): If you have a preferred time for your participation, enter it in this field.
-
-### Billing Details (4)
-* **Billing Details** (`Billing Details`, text, required/optional): Here, you can enter any billing information, such as invoice numbers or payment methods.
-
-### Payment Information (5)
-* **Payment Information** (`Payment Information`, text, required/optional): In this section, provide any payment details such as payment status or methods.
-
-### Confirm and Submit (6,7)
-* **Confirm and Submit** (`Confirm and Submit`, text, required/optional): Please review your information and confirm your submission.
-
-### Confirm and Submit Buttons (6,7)
-* **Confirm and Submit Buttons** (`Confirm and Submit Buttons`, text, required/optional): You will find the confirm and submit buttons here. Click them to finalize your registration.
-
-### Participant Requirements Select Multiple 3 (no id 11 in the original YAML)
-There is no field with id 11, I'll remove the corresponding section.
-
-### Confirm and Submit Buttons (not a field, but a heading)
-I'll remove this section as it's not a field.
-
-Note: I removed the sections that didn't have an id matching the original YAML.
+Replace the master class topics, session dates, attendance formats, and location details with your real offerings — do not publish placeholder topics or dates that do not match the actual schedule. Link directly to the cancellation, transfer, refund, and privacy notices and ensure the acknowledgement wording matches those documents. Verify that payment handling (credit card, invoice, wire) describes your actual processor and that no card numbers are collected in this form itself. For in-person sessions, confirm dietary and accessibility requests are routed to catering and facilities; for virtual sessions, clarify the dietary field is not applicable or hide it. Decide who on the program team can access attendee data, how long it is retained, and how participants can request corrections or deletion. This is a registration intake only and does not guarantee a seat until payment and confirmation are completed.

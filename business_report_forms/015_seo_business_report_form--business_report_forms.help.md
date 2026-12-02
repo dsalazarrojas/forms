@@ -1,89 +1,35 @@
-# # seo_business_report_form - Help Guide
+# SEO Performance Report Submission - Help Guide
+
 ## Purpose
-The SEO Business Report Form is a tool used by business or marketing teams to document and analyze SEO efforts.
+This form is how a marketing team or agency submits its periodic SEO performance report for a business website. The submitter records the reporting window, headline numbers such as organic sessions and conversions, the tools behind those numbers, and any technical problems found. Account managers and clients use the submitted reports to track progress against goals from one period to the next.
 
 ## How To Complete This Form
-1. Click on the "Seo Techniques" page to select the SEO techniques used on your website.
-2. On the "Used Tools" page, select any applicable tools you've used for SEO purposes, such as Google Analytics, SEMrush, Ahrefs, Moz, or other tools.
-3. On the "Related Metrics" page, select the metrics relevant to your SEO efforts, such as Organic Search, Paid Search, Social Media, or other metrics.
-4. In the "Website Info" page, provide your website's URL and name.
-5. On the "Keywords" page, enter any relevant keywords for your website.
-6. On the "Target Audience" page, enter the target audience for your SEO efforts.
-7. In the "Seo Goals" page, describe the SEO goals for your website.
-8. On the "Competitors" page, select any competing websites that are relevant to your SEO efforts.
-9. On the "Content Strategy" page, describe your website's content strategy.
-10. On the "Link Building" page, describe any link building strategies used.
-11. On the "Social Media" page, select any social media platforms used for SEO purposes.
-12. On the "Email Marketing" page, enter any email marketing strategies used.
-13. On the "Paid Advertising" page, describe any paid advertising efforts.
-14. On the "Local Search" page, enter any local search strategies used.
-15. On the "Analytics" page, enter any analytics tools used.
-16. In the "Conversion Rate" page, enter the conversion rate for your website.
-17. On the "Organic Search" page, enter any organic search strategies used.
-18. On the "Keyword Research" page, enter any keyword research strategies used.
-19. On the "Content Optimization" page, enter any content optimization strategies used.
-20. On the "On Page Optimization" page, enter any on-page optimization strategies used.
-21. On the "Off Page Optimization" page, enter any off-page optimization strategies used.
-22. On the "Technical Search Engine Optimization" page, enter any technical SEO strategies used.
-23. On the "Content Creation" page, enter any content creation strategies used.
-24. On the "Internal Linking" page, enter any internal linking strategies used.
-25. On the "User Experience" page, enter any user experience strategies used.
+1. Identify the business and the exact website URL the report covers.
+2. Set the reporting period so comparisons line up with previous submissions.
+3. Enter the headline figures from your analytics platform and list the priority keywords for the period.
+4. Tick any technical issues discovered, summarize new links and content, and state the priorities for the next period.
 
 ## Field-by-Field Explanation
-
-* **Seo Techniques** (`1`, `text`, optional):
-	+ Enter any relevant SEO techniques used on your website, such as keyword research, link building, content optimization, etc.
-* **Used Tools** (`2`, `select_multiple`, optional):
-	+ Select any tools you've used for SEO purposes, such as Google Analytics, SEMrush, Ahrefs, Moz, etc.
-* **Related Metrics** (`3`, `select_one`, optional):
-	+ Select the metrics relevant to your SEO efforts, such as Organic Search, Paid Search, Social Media, etc.
-* **Website Info** (`4`, `text`, optional):
-	+ Enter your website's URL and name.
-* **Keywords** (`5`, `text`, optional):
-	+ Enter any relevant keywords for your website.
-* **Target Audience** (`6`, `text`, optional):
-	+ Enter the target audience for your SEO efforts.
-* **Seo Goals** (`7`, `text`, optional):
-	+ Describe the SEO goals for your website.
-* **Competitors** (`8`, `select_multiple`, optional):
-	+ Select any competing websites that are relevant to your SEO efforts.
-* **Content Strategy** (`9`, `text`, optional):
-	+ Describe your website's content strategy.
-* **Link Building** (`10`, `text`, optional):
-	+ Describe any link building strategies used.
-* **Social Media** (`11`, `select_multiple`, optional):
-	+ Select any social media platforms used for SEO purposes.
-* **Email Marketing** (`12`, `text`, optional):
-	+ Enter any email marketing strategies used.
-* **Paid Advertising** (`13`, `text`, optional):
-	+ Describe any paid advertising efforts.
-* **Local Search** (`14`, `text`, optional):
-	+ Enter any local search strategies used.
-* **Analytics** (`15`, `text`, optional):
-	+ Enter any analytics tools used.
-* **Conversion Rate** (`16`, `text`, optional):
-	+ Enter the conversion rate for your website.
-* **Organic Search** (`17`, `text`, optional):
-	+ Enter any organic search strategies used.
-* **Keyword Research** (`18`, `text`, optional):
-	+ Enter any keyword research strategies used.
-* **Content Optimization** (`19`, `text`, optional):
-	+ Enter any content optimization strategies used.
-* **On Page Optimization** (`20`, `text`, optional):
-	+ Enter any on-page optimization strategies used.
-* **Off Page Optimization** (`21`, `text`, optional):
-	+ Enter any off-page optimization strategies used.
-* **Technical Search Engine Optimization** (`22`, `text`, optional):
-	+ Enter any technical SEO strategies used.
-* **Content Creation** (`23`, `text`, optional):
-	+ Enter any content creation strategies used.
-* **Internal Linking** (`24`, `text`, optional):
-	+ Enter any internal linking strategies used.
-* **User Experience** (`25`, `text`, optional):
-	+ Enter any user experience strategies used.
+* **Business Name** (text, required): Whose site this report covers.
+* **Website URL** (text, required): The exact domain reported on, useful when a business runs several sites.
+* **Reporter Email** (email, required): Who prepared the report, for follow-up questions.
+* **Report Period Start / End** (date, required): The date range all figures below refer to.
+* **Tools Used** (select multiple, optional): Analytics and SEO platforms the data came from.
+* **Primary Goal This Period** (select one, optional): What the work was focused on achieving.
+* **Target Keywords** (text, optional): Priority keywords tracked during the period.
+* **Organic Sessions** (number, optional): Organic search sessions in the period, per your analytics tool.
+* **Conversions From Organic** (number, optional): Goal completions or sales attributed to organic search.
+* **Top Landing Pages** (text, optional): Pages that earned the most organic visits.
+* **Technical Issues Found** (select multiple, optional): Problems discovered during audits or monitoring.
+* **Content Published** (number, optional): New or substantially updated pages shipped in the period.
+* **Backlinks Summary** (text, optional): Notable new links or mentions earned.
+* **Next Period Priorities** (note, optional): What the team plans to focus on next.
 
 ## Tips
+* Pull every figure from the same date range and source before entering it; mixed ranges make trends meaningless.
+* Submit on the same cadence each month or quarter so reports stay comparable.
 
-* Ensure that all fields are filled accurately and thoroughly to ensure the form is complete and helpful.
-* Use clear and concise language when filling out the form.
-* If you're unsure about any field, refer to the field's label for further clarification.
+## Before publishing
+* Figures entered here are taken on trust from the submitter; the form does not connect to analytics or verify any number, so decide whether you require an attached export as backup.
+* Keep outcome language factual. A report documents what happened; publishing this form must not imply any traffic or ranking guarantee for future periods.
+* Keyword targets, backlink profiles, and competitor references can be commercially sensitive, so configure who can view submissions and how long they are retained before making the form live.

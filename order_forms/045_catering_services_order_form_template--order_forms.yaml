@@ -1,286 +1,131 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
-    title: Catering Services Order Form Template
+    title: Catering Services Order Form
     pages:
     - id: 1
       name: customer_name
-      label: Customer Name
-      hint: Your full name
+      label: Customer name
+      hint: Enter the person authorized to approve the catering order.
       type: text
       options: []
       required: true
     - id: 2
-      name: email
-      label: Email Address
-      hint: Your email address
-      type: email
-      options: []
-      required: true
-    - id: 3
-      name: phone
-      label: Phone Number
-      hint: Your contact phone
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: company_name
-      label: Company Name
-      hint: Your company
+      name: company
+      label: Company or organization
+      hint: 'Optional: enter the organization hosting or paying for the event.'
       type: text
       options: []
       required: false
+    - id: 3
+      name: email
+      label: Email address
+      hint: Proposal, confirmation, and final-count reminders will be sent here.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone number
+      hint: Enter a number reachable during event planning and setup.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: order_date
-      label: Order Date
-      hint: Date of order
+      name: event_date
+      label: Event date
+      hint: Choose the date guests will be served.
       type: date
       options: []
       required: true
     - id: 6
-      name: event_name
-      label: Event Name
-      hint: Name of event
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: event_type
-      label: Event Type
-      hint: Type of event
-      type: select_one
-      options:
-      - Wedding
-      - Corporate Event
-      - Birthday Party
-      - Anniversary
-      - Conference
-      - Private Party
-      - Other
-      required: true
-    - id: 8
-      name: event_date
-      label: Event Date
-      hint: Date of event
-      type: date
-      options: []
-      required: true
-    - id: 9
-      name: event_time
-      label: Event Time
-      hint: Start time
+      name: service_time
+      label: Service time
+      hint: Enter the planned meal or service time.
       type: time
       options: []
       required: true
-    - id: 10
-      name: venue_name
-      label: Venue Name
-      hint: Location name
+    - id: 7
+      name: venue
+      label: Venue and address
+      hint: Include venue name, room, street address, and access instructions.
       type: text
       options: []
+      required: true
+    - id: 8
+      name: guest_count
+      label: Estimated guest count
+      hint: Enter the current estimate; the caterer will set a final-count deadline.
+      type: integer
+      options: []
+      required: true
+    - id: 9
+      name: service_style
+      label: Service style
+      hint: Choose the preferred service format.
+      type: select_one
+      options:
+      - Drop-off
+      - Buffet
+      - Plated meal
+      - Passed appetizers
+      - Food stations
+      - Not sure
+      required: true
+    - id: 10
+      name: menu_preferences
+      label: Menu preferences
+      hint: Select broad directions and add specifics below.
+      type: select_multiple
+      options:
+      - Breakfast or brunch
+      - Lunch
+      - Dinner
+      - Appetizers
+      - Desserts
+      - Vegetarian-forward
+      - Custom menu
       required: true
     - id: 11
-      name: venue_address
-      label: Venue Address
-      hint: Complete address
+      name: dietary_needs
+      label: Dietary restrictions and allergies
+      hint: List known counts and allergens; final safety capability must be confirmed with the caterer.
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: guest_count
-      label: Number of Guests
-      hint: Total guests
-      type: number
+      name: beverages
+      label: Beverage service
+      hint: Describe non-alcoholic or licensed beverage needs and estimated quantities.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: meal_item_1
-      label: Meal Item 1
-      hint: First menu item
+      name: equipment_staff
+      label: Staff and equipment
+      hint: List servers, bartenders, rentals, linens, tableware, warming equipment, or cleanup needs.
       type: text
       options: []
       required: false
     - id: 14
-      name: cost_per_order_1
-      label: Cost Per Order 1
-      hint: Price per serving
-      type: number
+      name: setup_time
+      label: Venue access or setup time
+      hint: Enter when the catering team may enter and when cleanup must finish.
+      type: time
       options: []
       required: false
     - id: 15
-      name: quantity_1
-      label: Quantity 1
-      hint: Number of servings
-      type: number
+      name: budget
+      label: Estimated catering budget
+      hint: Enter the amount before tax, fees, or gratuity in your working currency.
+      type: decimal
       options: []
       required: false
     - id: 16
-      name: meal_item_2
-      label: Meal Item 2
-      hint: Second menu item
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: cost_per_order_2
-      label: Cost Per Order 2
-      hint: Price per serving
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: quantity_2
-      label: Quantity 2
-      hint: Number of servings
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: meal_item_3
-      label: Meal Item 3
-      hint: Third menu item
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: cost_per_order_3
-      label: Cost Per Order 3
-      hint: Price per serving
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: quantity_3
-      label: Quantity 3
-      hint: Number of servings
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: meal_item_4
-      label: Meal Item 4
-      hint: Fourth menu item
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: cost_per_order_4
-      label: Cost Per Order 4
-      hint: Price per serving
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: quantity_4
-      label: Quantity 4
-      hint: Number of servings
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: additional_items
-      label: Additional Items
-      hint: Other items ordered
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: additional_items_cost
-      label: Additional Items Cost
-      hint: Total for extras
-      type: number
-      options: []
-      required: false
-    - id: 27
-      name: dietary_requirements
-      label: Dietary Requirements
-      hint: Any restrictions
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: special_requests
-      label: Special Requests
-      hint: Any special requirements
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: subtotal
-      label: Subtotal
-      hint: Before tax and fees
-      type: number
-      options: []
-      required: false
-    - id: 30
-      name: tax
-      label: Tax
-      hint: Applicable taxes
-      type: number
-      options: []
-      required: false
-    - id: 31
-      name: service_charge
-      label: Service Charge
-      hint: Service fee
-      type: number
-      options: []
-      required: false
-    - id: 32
-      name: delivery_fee
-      label: Delivery Fee
-      hint: Delivery charge
-      type: number
-      options: []
-      required: false
-    - id: 33
-      name: total_amount
-      label: Total Amount
-      hint: Final total
-      type: number
-      options: []
-      required: true
-    - id: 34
-      name: deposit_required
-      label: Deposit Required
-      hint: Deposit amount
-      type: number
-      options: []
-      required: false
-    - id: 35
-      name: deposit_paid
-      label: Deposit Paid
-      hint: Has deposit been paid
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Pending
-      required: true
-    - id: 36
-      name: payment_method
-      label: Payment Method
-      hint: How will you pay
-      type: select_one
-      options:
-      - Credit Card
-      - Debit Card
-      - Check
-      - Cash
-      - Invoice
-      required: true
-    - id: 37
-      name: balance_due_date
-      label: Balance Due Date
-      hint: When final payment is due
-      type: date
-      options: []
-      required: false
-    - id: 38
-      name: additional_comments
-      label: Additional Comments
-      hint: Any other information
+      name: event_notes
+      label: Event notes
+      hint: Include theme, schedule, kitchen access, parking, loading, contact onsite, and decision deadline.
       type: text
       options: []
       required: false

@@ -12,198 +12,151 @@
 inputSchema:
   type: object
   properties:
-    title: Packaging Defect Analysis Report Form
+    title: Packaging Defect Analysis Report
     pages:
     - id: 1
       name: package_type
       label: Package Type
-      hint: null
+      hint: Select the type of package in which the defect was found.
       type: select_one
       options:
-      - Label 1
-      - Label 2
-      - Label 3
-      required: false
+      - Carton
+      - Plastic Wrap
+      - Pallet
+      - Label
+      - Bag or Pouch
+      - Other
+      required: true
     - id: 2
       name: defect_type
       label: Defect Type
-      hint: null
+      hint: Select all types of defects found on the package.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - Tear or Rip
+      - Dent or Crush
+      - Seal Failure
+      - Label Defect
+      - Wrong Label
+      - Misprint
+      - Other
+      required: true
     - id: 3
-      name: defect_description
-      label: Defect Description
-      hint: A brief description of the defect
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: cause_of_defect
-      label: Cause Of Defect
-      hint: null
+      name: defect_category
+      label: Defect Severity
+      hint: Select how severe the defect is for the product and the customer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 5
-      name: corrective_action
-      label: Corrective Action
-      hint: A description of the action to correct the defect
+      - Minor
+      - Major
+      - Critical
+      required: true
+    - id: 4
+      name: defect_description
+      label: Defect Description
+      hint: Describe the defect in enough detail that someone else can picture it, including where it is on the package.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: defect_cause
+      label: Defect Cause
+      hint: Describe what you believe caused the defect, such as a machine setting or handling issue.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: packaging_date
-      label: Packaging Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: defect_frequency
+      label: Defect Frequency
+      hint: Select how often this defect has been observed.
+      type: select_one
+      options:
+      - First Time
+      - Occasional
+      - Recurring
+      - Frequent
+      required: true
     - id: 7
-      name: packaging_shift
-      label: Shift
-      hint: null
-      type: time
+      name: corrective_action
+      label: Corrective Action
+      hint: Describe the action taken or planned to correct the defect and prevent it from recurring.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: packaging_time
-      label: Time
-      hint: null
-      type: time
+      name: corrective_action_effective_date
+      label: Corrective Action Effective Date
+      hint: Enter the date the corrective action took effect, if it is already in place.
+      type: date
       options: []
       required: false
     - id: 9
-      name: employee_name
-      label: Employee Name
-      hint: null
-      type: text
+      name: corrective_action_due_date
+      label: Corrective Action Due Date
+      hint: Enter the date by which the corrective action must be completed.
+      type: date
       options: []
       required: false
     - id: 10
-      name: employee_position
-      label: Employee Position
-      hint: null
-      type: text
-      options: []
+      name: corrective_action_review_status
+      label: Corrective Action Review Status
+      hint: Select the current review status of the corrective action.
+      type: select_one
+      options:
+      - Pending Review
+      - In Progress
+      - Approved
+      - Rejected
       required: false
     - id: 11
-      name: packaging_date_shift
-      label: Date Shift
-      hint: null
-      type: date
+      name: corrective_action_reviewer
+      label: Corrective Action Reviewer
+      hint: Enter the name of the person responsible for reviewing the corrective action.
+      type: text
       options: []
       required: false
     - id: 12
-      name: packaging_date_time
-      label: Packaging Date/Time
-      hint: null
-      type: date
+      name: corrective_action_evidence
+      label: Corrective Action Evidence
+      hint: Add evidence that the corrective action was taken, such as a photo reference or document link.
+      type: text
       options: []
       required: false
     - id: 13
-      name: corrective_action_taken
-      label: Corrective Action Taken
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 14
-      name: corrective_action_description
-      label: Corrective Action Description
-      hint: A description of the corrective action taken
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: corrective_action_effective_date
-      label: Corrective Action Effective Date
-      hint: null
+      name: packaging_date
+      label: Packaging Date
+      hint: Enter the date the affected product was packaged.
       type: date
+      options: []
+      required: true
+    - id: 14
+      name: packaging_shift
+      label: Packaging Shift
+      hint: Select the shift during which the product was packaged.
+      type: select_one
+      options:
+      - Shift 1
+      - Shift 2
+      - Shift 3
+      required: true
+    - id: 15
+      name: packaging_time
+      label: Packaging Time
+      hint: Enter the time the product was packaged, if it helps trace the batch.
+      type: time
       options: []
       required: false
     - id: 16
-      name: corrective_action_due_date
-      label: Corrective Action Due Date
-      hint: null
-      type: date
+      name: employee_name
+      label: Employee Name
+      hint: Enter the name of the employee who found or reported the defect.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: packaging_defect_frequency
-      label: Packaging Defect Frequency
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 18
-      name: corrective_action_review
-      label: Corrective Action Review
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 19
-      name: packaging_defect_category
-      label: Packaging Defect Category
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 20
-      name: packaging_defect_description
-      label: Packaging Defect Description
-      hint: null
+      name: employee_position
+      label: Employee Position
+      hint: Enter the reporting employee's position or role.
       type: text
       options: []
-      required: false
-    - id: 21
-      name: corrective_action_reviewer
-      label: Corrective Action Reviewer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: packaging_defect_cause
-      label: Packaging Defect Cause
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: packaging_defect_frequency
-      label: Packaging Defect Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: corrective_action_evidence
-      label: Corrective Action Evidence
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: packaging_defect_category
-      label: Packaging Defect Category
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
       required: false

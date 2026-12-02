@@ -1,30 +1,30 @@
-# intern-information-form - Help Guide
+# Intern Information Form - Help Guide
 ## Purpose
-The "intern-information-form" is an administrative form used to collect information about an intern's details for internal purposes.
+The Intern Information Form collects basic information about an intern for onboarding and administrative coordination. It is completed by the intern or their coordinator and gathers name and contact details, school affiliation, internship dates, department and role, supervisor, work location, and an emergency contact. HR and the host team use it to set up access, schedule orientation, and maintain accurate placement records.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your First Name in the field labeled "First Name".
-2. Enter your Last Name in the field labeled "Last Name".
-3. Enter your Email address in the field labeled "Email".
-4. Enter your Phone number in the field labeled "Phone".
-5. Select your Start Date and End Date using the calendar input field.
-6. Indicate your Department(s) selection in the field labeled "Department".
-7. Indicate your Role in the field labeled "Role".
-8. Enter your Job Title in the field labeled "Job Title".
-9. Enter your Location in the field labeled "Location".
+1. Enter your first and last name, email, phone, and school or university if applicable.
+2. Select your internship start and end dates, department, and work location, and enter your role or position and supervisor name if known.
+3. Provide an emergency contact name and phone, review your entries, and submit.
 
 ## Field-by-Field Explanation
+* **First Name** (`first_name`, text, required): Given name as in HR records.
+* **Last Name** (`last_name`, text, required): Family name as in HR records.
+* **Email Address** (`email`, email, required): For internship communications.
+* **Phone Number** (`phone`, text, optional): Mobile for scheduling.
+* **School or University** (`school_name`, text, optional): Current institution.
+* **Internship Start Date** (`start_date`, date, required): First day.
+* **Internship End Date** (`end_date`, date, required): Last day.
+* **Department** (`department`, select_one, required): Administration, Marketing, Engineering, Design, Operations, Finance, Human Resources, or Other.
+* **Intern Role or Position** (`role_or_position`, text, optional): Descriptive title (e.g., Design Intern).
+* **Supervisor Name** (`supervisor_name`, text, optional): Assigned mentor or manager.
+* **Work Location** (`location`, select_one, optional): On-site, Remote, or Hybrid.
+* **Emergency Contact** (`emergency_contact`, text, optional): Name and phone for emergencies.
 
-* **First Name** (`first_name`, `text`, required: false): Enter your full first name.
-* **Last Name** (`last_name`, `text`, required: false): Enter your full last name.
-* **Email** (`email`, `email`, required: false): Enter your email address in the format "example@example.com".
-* **Phone** (`phone`, `text`, required: false): Enter your phone number in the format "123-456-7890".
-* **Start Date** (`start_date`, `date`, required: false): Select your start date using the calendar input field.
-* **End Date** (`end_date`, `date`, required: false): Select your end date using the calendar input field.
-* **Department** (`department`, `select_multiple`, required: false): Select all departments that apply to you, using the multiple selection field.
-* **Role** (`role`, `select_one`, required: false): Select your role using the single selection field.
-* **Job Title** (`job_title`, `text`, required: false): Enter your job title.
-* **Location** (`location`, `text`, required: false): Enter your location.
-* **Job Title Alt** (`job_title_alt`, `text`, required: false): Enter any additional job title information.
+## Tips
+* Use the email you check daily — onboarding instructions and access credentials go there.
+* If end date is not yet fixed, enter the expected date and note it is tentative in your submission.
+* Confirm department and supervisor with your offer letter before submitting to avoid reassignment delays.
+
+## Before publishing
+Tailor the department list to your organization and keep it consistent with how placements are actually coded in your HR system. Limit access to submissions to HR and the host manager, and retain records only as long as needed for the internship period plus your standard personnel-record retention. Handle emergency-contact data as sensitive personal information with restricted access, and make clear that submitting this form does not itself create an employment contract or guarantee future employment.

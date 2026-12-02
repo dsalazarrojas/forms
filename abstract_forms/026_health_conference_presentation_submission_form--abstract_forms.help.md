@@ -1,44 +1,32 @@
-# health_conference_presentation_submission_form - Help Guide
+# Health Conference Presentation Submission Form - Help Guide
+
 ## Purpose
 
-The `health_conference_presentation_submission_form` is designed to collect information for presentations to be submitted to a health conference. This form is used to gather details about the presentation, including its abstract, author information, and session details.
+This form collects abstracts and author details for a health-focused conference program. It is used by researchers, clinicians, educators, and students submitting proposals, and by the program committee to review, select, and schedule oral, poster, and workshop sessions. The submission gathers the title, blind abstract, author list, session preferences, and disclosure in one record.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Enter a brief abstract of your presentation in the **Abstract** field.
-2. If you have co-authors for your presentation, select the corresponding options in the **Authors Info** field.
-3. Enter the title of your presentation in the **Session Title** field.
-4. Describe your presentation in the **Session Description** field.
-5. Indicate whether your presentation has co-authors by selecting the relevant option in the **Authors** field.
-6. Enter your contact information in the **Email**, **Phone**, and **File** fields.
-7. Enter the date and time of your presentation in the **Date** and **Time** fields respectively.
-8. If applicable, upload any additional file related to your presentation in the **File Upload** field.
-9. Indicate the purpose of your presentation in the **Session Presentation Purpose** field.
-10. Specify the duration of your presentation in the **Session Presentation Duration** field.
-11. Enter the location of your presentation in the **Session Location** field.
-12. Choose the level of your presentation (High or Low) in the **Session Level** field.
+1. Enter your Presentation Title, select Presentation Type, and paste your Abstract without author names so review remains blind. Add Keywords to aid reviewer assignment.
+2. Provide presenting-author contact details (name, email, phone) and list co-authors with affiliations, or write "None" if you are the sole author.
+3. Choose session duration, target audience, and prior-presentation status, add an optional supporting-file link, complete the conflict disclosure, and confirm the submission agreement before sending.
 
 ## Field-by-Field Explanation
 
-* **Abstract** (text, required): Enter a brief summary of your presentation.
-* **Authors Info** (select multiple, optional): Select whether your presentation has co-authors.
-* **Session Title** (text, optional): Enter the title of your presentation.
-* **Session Description** (text, optional): Describe your presentation in more detail.
-* **Authors** (select multiple, optional): Indicate whether your presentation has co-authors.
-* **Email** (email, optional): Enter your contact email address.
-* **Phone** (text, optional): Enter your contact phone number.
-* **Date** (date, optional): Enter the date of your presentation.
-* **Time** (time, optional): Enter the time of your presentation.
-* **File Upload** (text, optional): Upload any additional file related to your presentation.
-* **File** (text, optional): Enter the name of any additional file related to your presentation.
-* **Session Presentation Purpose** (select one, optional): Indicate the purpose of your presentation.
-* **Session Presentation Duration** (number, optional): Specify the duration of your presentation.
-* **Session Location** (text, optional): Enter the location of your presentation.
-* **Session Level** (select multiple, optional): Choose the level of your presentation (High or Low).
+* **Presentation Title** (`presentation_title`, text, required): Full title as it should appear in the program, maximum about 150 characters.
+* **Presentation Type** (`presentation_type`, select_one, required): Oral Presentation, Poster, Panel Discussion, Workshop/Skills Lab, or Either Oral or Poster (organizers may assign).
+* **Abstract** (`abstract_text`, text, required): 250–350 words summarizing background, methods, results, and implications. Do not include author names in this field.
+* **Keywords** (`keywords`, text, optional): 3–5 comma-separated keywords (e.g., "community health, prevention, data").
+* **Presenting Author Full Name** (`presenting_author`, text, required): The person who will present on stage or at the poster if accepted.
+* **Presenting Author Email** (`presenting_email`, email, required): Primary contact for decisions and scheduling. Use an address you check frequently.
+* **Presenting Author Phone** (`presenting_phone`, text, optional): Backup contact with country code if international; used only if email bounces.
+* **Co-Authors and Affiliations** (`co_authors`, text, optional): One line per co-author with name, affiliation, and city. Write "None" if sole-authored.
+* **Requested Session Duration** (`session_duration`, select_one, required): 15, 30, 60, or 90 minutes. Final length is assigned by organizers.
+* **Target Audience Level** (`target_audience`, select_one, required): General Audience, Students/Trainees, Clinical Practitioners, Researchers/Academics, or Policymakers/Administrators.
+* **Has This Work Been Presented Elsewhere?** (`prior_presentation`, select_one, required): Original submission, presented locally with new data, presented at another conference, or under review elsewhere.
+* **Supporting File Link (Optional)** (`supporting_file_link`, text, optional): Shareable link to draft poster, slides, or supplement. Leave blank if none.
+* **Conflict of Interest Disclosure** (`conflict_disclosure`, text, required): Disclose relevant financial or organizational relationships, or write "None" if none exist.
+* **Submission Agreement** (`agreement`, select_one, required): Confirm you have read the guidelines and will present if accepted.
 
-## Tips
+## Before Publishing
 
-* Please ensure that all required fields are completed before submitting your form.
-* If you are unsure about any field, please refer to the provided guidelines or seek further clarification from the conference organizers.
+Replace placeholder guidance on word counts, duration options, and target-audience levels with your actual conference specifications and review criteria before publishing. This form is for proposal intake only and does not provide medical validation, endorsement of findings, or guarantee of acceptance — avoid any language suggesting otherwise and keep all acceptance decisions in the committee's hands. If you collect author data across borders, link to your privacy notice and explain retention. Require conflict-of-interest disclosure for every submission and ensure blind review by separating the abstract from author details in your review workflow. Close submissions on a published deadline and confirm receipt by email.

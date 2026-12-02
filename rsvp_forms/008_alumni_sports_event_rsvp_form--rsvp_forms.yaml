@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_event_details
       label: -- Event Details --
-      hint: null
+      hint: Which event you're coming to.
       type: note
       options: []
       required: false
@@ -26,14 +26,14 @@ inputSchema:
     - id: 3
       name: event_date
       label: Event Date
-      hint: null
+      hint: The date of the event you selected
       type: date
       options: []
       required: true
     - id: 4
       name: section_rsvp_info
       label: -- RSVP Information --
-      hint: null
+      hint: Let us know if you'll attend.
       type: note
       options: []
       required: false
@@ -50,21 +50,21 @@ inputSchema:
     - id: 6
       name: section_personal_info
       label: -- Personal Information --
-      hint: null
+      hint: Your contact details.
       type: note
       options: []
       required: false
     - id: 7
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name
       type: text
       options: []
       required: true
     - id: 8
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name
       type: text
       options: []
       required: true
@@ -85,14 +85,14 @@ inputSchema:
     - id: 11
       name: graduation_year
       label: Graduation Year
-      hint: null
+      hint: Your graduation year, if applicable
       type: number
       options: []
       required: false
     - id: 12
       name: section_participation
       label: -- Participation Details --
-      hint: null
+      hint: Tell us if you're playing.
       type: note
       options: []
       required: false
@@ -130,14 +130,14 @@ inputSchema:
     - id: 16
       name: section_guests
       label: -- Guest Information --
-      hint: null
+      hint: Who's coming with you.
       type: note
       options: []
       required: false
     - id: 17
       name: bringing_guests
       label: Bringing Guests
-      hint: null
+      hint: How many guests you'll bring
       type: select_one
       options:
       - No - Attending alone
@@ -162,14 +162,14 @@ inputSchema:
     - id: 20
       name: section_food_beverage
       label: -- Food and Beverage --
-      hint: null
+      hint: Help us plan food and drinks.
       type: note
       options: []
       required: false
     - id: 21
       name: tailgate_attendance
       label: Attending Pre-Game Tailgate
-      hint: null
+      hint: Whether you'll attend the pre-game tailgate
       type: select_one
       options:
       - Yes - Attending
@@ -198,7 +198,7 @@ inputSchema:
     - id: 24
       name: section_merchandise
       label: -- Merchandise --
-      hint: null
+      hint: Any event merchandise you're interested in.
       type: note
       options: []
       required: false
@@ -215,7 +215,7 @@ inputSchema:
     - id: 26
       name: section_volunteering
       label: -- Volunteer Opportunities --
-      hint: null
+      hint: Want to help out?
       type: note
       options: []
       required: false
@@ -234,18 +234,18 @@ inputSchema:
     - id: 28
       name: section_additional
       label: -- Additional Information --
-      hint: null
+      hint: Anything else we should know.
       type: note
       options: []
       required: false
     - id: 29
       name: parking_needed
       label: Parking Pass Needed
-      hint: null
+      hint: Whether you need a parking pass
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 30
       name: accessibility_needs
@@ -257,7 +257,7 @@ inputSchema:
     - id: 31
       name: how_heard_about
       label: How Did You Hear About This Event
-      hint: null
+      hint: How you learned about the event
       type: select_one
       options:
       - Email Invitation
@@ -269,7 +269,7 @@ inputSchema:
     - id: 32
       name: additional_comments
       label: Additional Comments or Questions
-      hint: null
+      hint: Anything else you'd like to share
       type: text
       options: []
       required: false

@@ -1,81 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: hoa_document_amendment_form
+    title: HOA Governing Document Amendment Request Form
     pages:
     - id: 1
-      name: form_title
-      label: form_title
-      hint: null
-      type: text
+      name: introduction
+      label: How This Request Works
+      hint: Complete all sections so the board can review your proposal without delays.
+      type: note
       options: []
       required: false
     - id: 2
-      name: form_category
-      label: form_category
-      hint: null
+      name: requestor_name
+      label: Requestor Full Name
+      hint: Enter your full legal name as it appears on the property deed.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: property_address
+      label: Property Address and Lot Number
+      hint: Example 123 Oak Lane, Lot 42, Phase 2
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: contact_email
+      label: Contact Email
+      hint: Use an email where the association can reach you about this request.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: document_type
+      label: Document You Propose to Amend
+      hint: Select the governing document that contains the provision.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: form_description
-      label: form_description
-      hint: null
+      - Declaration of CC&Rs
+      - Bylaws
+      - Articles of Incorporation
+      - Rules and Regulations
+      - Architectural Guidelines
+      - Other (Specify in Details)
+      required: true
+    - id: 6
+      name: article_section
+      label: Article or Section Number
+      hint: Example Article VII, Section 3.2 - Landscaping. Leave blank if creating a new section.
       type: text
       options: []
       required: false
-    - id: 4
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: form_date
-      label: form_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: form_time
-      label: form_time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 7
-      name: hoa_document_amendment
-      label: hoa_document_amendment
-      hint: This is where you can enter prophets of prophets of any amendments
+      name: current_language
+      label: Current Language (Quote Verbatim)
+      hint: Copy the exact existing text you want changed, or write None if it is a new provision.
       type: text
       options: []
       required: false
     - id: 8
-      name: hoa_document_amendment_reason
-      label: hoa_document_amendment_reason
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: hoa_document_amendment_details
-      label: hoa_document_amendment_details
-      hint: Enter any additional details
+      name: proposed_language
+      label: Proposed Amendment Language
+      hint: Write the exact replacement text you propose for the board to vote on.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: amendment_reason
+      label: Reason and Justification
+      hint: Explain why this change is needed and how it benefits the community.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: hoa_document_amendment_signed
-      label: hoa_document_amendment_signed
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: effective_date
+      label: Requested Effective Date
+      hint: When should this amendment take effect if approved?
+      type: date
+      options: []
       required: false
+    - id: 11
+      name: signature
+      label: Requestor Signature
+      hint: Type your full name to sign this request.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: signature_date
+      label: Signature Date
+      hint: Date you are signing this request.
+      type: date
+      options: []
+      required: true

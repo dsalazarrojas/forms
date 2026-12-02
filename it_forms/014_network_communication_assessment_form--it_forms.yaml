@@ -1,233 +1,137 @@
 inputSchema:
   type: object
   properties:
-    title: network_communication_assessment_form
+    title: Team Communication Assessment Form
     pages:
     - id: 1
-      name: network_communication_practices
-      label: Network Communication Practices
-      hint: null
+      name: team_name
+      label: Team or Department Name
+      hint: Enter the name of the team or department you are assessing.
       type: text
       options: []
       required: false
     - id: 2
-      name: communication_channels
-      label: Communication Channels
-      hint: null
+      name: respondent_role
+      label: Your Role
+      hint: Select the role that best describes your position in the team.
+      type: select_one
+      options:
+      - Team Member
+      - Team Lead
+      - Manager
+      - Other
+      required: true
+    - id: 3
+      name: primary_channels
+      label: Channels You Use to Communicate
+      hint: Select every channel you regularly use to communicate with your team.
       type: select_multiple
       options:
       - Email
       - Phone
-      - Text
-      - Meetings
-      - Chats
-      - Instant Messages
-      - Video Conferences
-      required: false
-    - id: 3
-      name: communication_frequency
-      label: Communication Frequency
-      hint: How often do you communicate with team members?
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Quarterly
-      - Rarely
+      - Text / SMS
+      - Chat / Instant Messaging
+      - Video Conference
+      - In-Person Meetings
+      - Project Management Tool
       required: true
     - id: 4
-      name: response_rating
-      label: Response Rating
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: feedback
-      label: Feedback
-      hint: Is there any other feedback you'd like to provide about your team's network
-        communication practices?
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: response_time
-      label: Response Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: department_communication
-      label: Department Communication
-      hint: null
+      name: most_effective_channel
+      label: Most Effective Channel
+      hint: Select the channel where your team communicates most effectively.
       type: select_one
       options:
-      - Good
-      - Fair
-      - Poor
+      - Email
+      - Phone
+      - Text / SMS
+      - Chat / Instant Messaging
+      - Video Conference
+      - In-Person Meetings
+      - Project Management Tool
       required: false
+    - id: 5
+      name: communication_frequency
+      label: How Often Do You Communicate With Your Team?
+      hint: Select how often you exchange work-related communication with your team.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Rarely
+      required: true
+    - id: 6
+      name: responsiveness_rating
+      label: Team Responsiveness
+      hint: Rate how responsive your team is when you reach out.
+      type: select_one
+      options:
+      - Very responsive
+      - Somewhat responsive
+      - Neutral
+      - Somewhat unresponsive
+      - Not responsive
+      required: true
+    - id: 7
+      name: typical_response_time
+      label: Typical Response Time
+      hint: Select how long it usually takes for a team member to get back to you.
+      type: select_one
+      options:
+      - Within a few hours
+      - Within a day
+      - Within two to three days
+      - A week or more
+      - There is no set expectation
+      required: true
     - id: 8
-      name: team_size
-      label: Team Size
-      hint: null
-      type: number
-      options: []
+      name: clarity_rating
+      label: Clarity of Communication
+      hint: Rate how clear and understandable your team's messages and updates are.
+      type: select_one
+      options:
+      - Very clear
+      - Clear
+      - Neutral
+      - Unclear
+      - Very unclear
       required: true
     - id: 9
-      name: communication_channels_used
-      label: Communication Channels Used
-      hint: null
-      type: select_multiple
+      name: department_communication
+      label: Overall Department Communication
+      hint: Rate the overall quality of communication across the department.
+      type: select_one
       options:
-      - Email
-      - Phone
-      - Text
-      - Meetings
-      - Chat
-      - Instant Messages
-      - Video Conferences
-      required: false
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 10
-      name: response_time_rating
-      label: Response Time Rating
-      hint: null
-      type: select_one
-      options:
-      - Very Good
-      - Good
-      - Fair
-      - Poor
-      required: true
-    - id: 11
-      name: response_time
-      label: Response Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 12
-      name: email_frequency
-      label: Email Frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Quarterly
-      - Rarely
-      required: false
-    - id: 13
-      name: phone_frequency
-      label: Phone Frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Quarterly
-      - Rarely
-      required: false
-    - id: 14
-      name: email_response_time
-      label: Email Response Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: phone_response_time
-      label: Phone Response Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: instant_messages
-      label: Instant Messages
-      hint: null
-      type: select_one
-      options:
-      - Very Good
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 17
-      name: meetings_frequency
-      label: Meetings Frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Quarterly
-      - Rarely
-      required: false
-    - id: 18
-      name: meeting_response_time
-      label: Meeting Response Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: video_conference_response_time
-      label: Video Conference Response Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: chat_response_time
-      label: Chat Response Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: text_response_time
-      label: Text Response Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: other_feedback
-      label: Other Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: other_channels
-      label: Other Channels
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: other_communication_channels
-      label: Other Communication Channels
-      hint: null
+      name: communication_barriers
+      label: Barriers to Good Communication
+      hint: Select any issues that make communication harder than it should be.
       type: select_multiple
       options:
-      - Email
-      - Phone
-      - Text
-      - Meetings
-      - Chat
-      - Instant Messages
-      - Video Conferences
+      - Too many channels
+      - Information overload
+      - Unclear ownership of tasks
+      - Time zone differences
+      - Missing meeting notes
+      - Other
       required: false
-    - id: 25
+    - id: 11
+      name: improvement_suggestions
+      label: Improvement Suggestions
+      hint: Suggest changes that would improve how the team communicates.
+      type: text
+      options: []
+      required: false
+    - id: 12
       name: additional_feedback
       label: Additional Feedback
-      hint: null
+      hint: Add anything else about your team's communication that you want to share.
       type: text
       options: []
       required: false

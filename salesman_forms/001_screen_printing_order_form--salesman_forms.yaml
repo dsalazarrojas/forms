@@ -1,100 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: screen_printing_order_form
+    title: Screen Printing Order Form
     pages:
     - id: 1
-      name: name
-      label: Name
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Full name of the person placing the order.
       type: text
       options: []
       required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: customer_email
+      label: Customer Email
+      hint: Email address for order confirmation and proof approvals.
       type: email
       options: []
       required: true
     - id: 3
-      name: phone
-      label: Phone
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Phone number in case we need to reach you about the order.
       type: text
       options: []
       required: true
     - id: 4
-      name: tshirt_type
-      label: T-Shirt Type
-      hint: null
+      name: garment_type
+      label: Garment Type
+      hint: Select the type of garment you want printed.
       type: select_one
       options:
-      - A
-      - B
-      - C
-      - D
+      - Short Sleeve Tee
+      - Long Sleeve Tee
+      - Hoodie
+      - Tank Top
+      - Polo
       required: true
     - id: 5
-      name: tshirt_color
-      label: T-Shirt Color
-      hint: null
+      name: garment_color
+      label: Garment Color
+      hint: Select the base color of the garment.
       type: select_one
       options:
+      - White
+      - Black
       - Red
-      - Blue
-      - Green
-      - Yellow
+      - Navy
+      - Gray
       required: true
     - id: 6
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
+      name: garment_sizes
+      label: Sizes Ordered
+      hint: Select every size you want printed in this order.
+      type: select_multiple
+      options:
+      - Small
+      - Medium
+      - Large
+      - X-Large
+      - XX-Large
       required: true
     - id: 7
-      name: address
-      label: Address
-      hint: null
-      type: text
+      name: quantity
+      label: Total Quantity
+      hint: Total number of garments across all sizes.
+      type: number
       options: []
       required: true
     - id: 8
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
+      name: ink_colors
+      label: Number of Ink Colors
+      hint: Select how many ink colors the print will use; this affects the price.
+      type: select_one
+      options:
+      - One Color
+      - Two Colors
+      - Three Colors
+      - Four or More Colors
       required: true
     - id: 9
-      name: state
-      label: State
-      hint: null
+      name: design_details
+      label: Print Design Details
+      hint: Describe the design, including placement and any reference files you will send.
       type: text
       options: []
       required: true
     - id: 10
-      name: zip
-      label: Zip
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Street address where the finished garments should be shipped.
       type: text
       options: []
       required: true
     - id: 11
-      name: order_total
-      label: Order Total
-      hint: null
-      type: number
+      name: shipping_city
+      label: Shipping City
+      hint: City for the shipping address.
+      type: text
       options: []
       required: true
     - id: 12
+      name: shipping_state
+      label: Shipping State
+      hint: State for the shipping address.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: shipping_zip
+      label: Shipping Zip
+      hint: Zip code for the shipping address.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: order_date
+      label: Order Date
+      hint: Date the order is placed.
+      type: date
+      options: []
+      required: true
+    - id: 15
+      name: order_total
+      label: Order Total
+      hint: Final quoted total for the order, if you have one.
+      type: number
+      options: []
+      required: false
+    - id: 16
       name: payment_method
       label: Payment Method
-      hint: null
-      type: select_multiple
+      hint: How you plan to pay for the order.
+      type: select_one
       options:
-      - Credit
+      - Credit Card
       - PayPal
-      - Stripe
+      - Invoice
+      - Cash
       required: true

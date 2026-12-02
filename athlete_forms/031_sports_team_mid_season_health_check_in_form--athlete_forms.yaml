@@ -1,183 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: sports_team_mid_season_health_check_in_form
+    title: Sports Team Mid-Season Health Check-In Form
     pages:
     - id: 1
-      name: player_health
-      label: Player Health
-      hint: null
+      name: athlete_name
+      label: Athlete Name
+      hint: Enter the athlete's full name as listed on the team roster.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: symptoms
-      label: Player Symptoms
-      hint: null
+      name: team_name
+      label: Team Name
+      hint: Enter the team name (e.g., Varsity Soccer, U16 Club).
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_condition
-      label: Medical Condition
-      hint: null
+      name: sport
+      label: Sport
+      hint: Enter the sport for this check-in (e.g., Basketball, Track).
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
+      name: season
+      label: Season
+      hint: Enter the season or academic year (e.g., Fall 2026).
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: health_check_date
       label: Health Check Date
-      hint: null
+      hint: Select the date this check-in was completed.
       type: date
       options: []
-      required: false
-    - id: 5
-      name: team_doctors_notes
-      label: Team Doctors Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
       name: player_status
-      label: Player Status
-      hint: null
-      type: select_multiple
+      label: Current Player Status
+      hint: Select the option that best describes your current status.
+      type: select_one
       options:
-      - Active
-      - Injured
-      - Sick
-      required: false
+      - Active — fully participating
+      - Active with limitations
+      - Injured — not practicing
+      - Ill — not practicing
+      - Returning to play (cleared with restrictions)
+      required: true
     - id: 7
-      name: player_status_note
-      label: Player Status Note
-      hint: null
+      name: symptoms
+      label: Current Symptoms
+      hint: List any current symptoms (e.g., soreness, fatigue, headache, pain location). Enter "None" if no symptoms.
       type: text
       options: []
       required: false
     - id: 8
-      name: return_date
-      label: Return Date
-      hint: null
-      type: date
+      name: existing_conditions
+      label: Existing Medical Conditions or Injuries
+      hint: List any ongoing conditions, prior injuries, or allergies the medical staff should be aware of.
+      type: text
       options: []
       required: false
     - id: 9
-      name: return_note
-      label: Return Note
-      hint: null
+      name: medications
+      label: Current Medications
+      hint: List any medications you are currently taking, or enter "None."
       type: text
       options: []
       required: false
     - id: 10
-      name: other_notes
-      label: Other Notes
-      hint: null
-      type: note
+      name: activity_limitations
+      label: Activity Limitations or Restrictions
+      hint: Describe any movements, drills, or activities you are currently avoiding or limiting.
+      type: text
       options: []
       required: false
     - id: 11
-      name: contact
-      label: Contact
-      hint: null
+      name: treatment_received
+      label: Treatment or Care Received This Season
+      hint: Briefly describe any treatment, therapy, or medical visits received since the season started.
       type: text
       options: []
       required: false
     - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: return_plan
+      label: Expected Return or Follow-Up Plan
+      hint: If injured or ill, enter expected return date or next evaluation date; otherwise enter "Not applicable."
+      type: date
       options: []
       required: false
     - id: 13
-      name: team_name
-      label: Team Name
-      hint: null
+      name: coach_name
+      label: Coach Name
+      hint: Enter your head coach's name for coordination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: team_name_other
-      label: Team Name Other
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact Name and Phone
+      hint: Enter emergency contact name and best phone number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: school_club_league
-      label: School Club League
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter the best email to reach you or your parent/guardian if under 18.
+      type: email
       options: []
       required: false
     - id: 16
-      name: school_club_league_other
-      label: School Club League Other
-      hint: null
+      name: additional_notes
+      label: Additional Notes for Medical Staff
+      hint: Add anything else the athletic trainer or team doctor should know.
       type: text
       options: []
       required: false
     - id: 17
-      name: player_id
-      label: Player ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: player_id_other
-      label: Player ID Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: sport
-      label: Sport
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: sport_other
-      label: Sport Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: season
-      label: Season
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: season_other
-      label: Season Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: coach_name
-      label: Coach Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: coach_name_other
-      label: Coach Name Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: submitted_by
-      label: Submitted By
-      hint: null
+      label: Form Completed By
+      hint: Enter your name and role (e.g., Athlete, Parent/Guardian, Athletic Trainer).
       type: text
       options: []
-      required: false
+      required: true

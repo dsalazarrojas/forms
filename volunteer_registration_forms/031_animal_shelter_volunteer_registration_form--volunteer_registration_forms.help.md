@@ -1,49 +1,38 @@
-# Animal Shelter Volunteer Registration Form - Help Guide
+# Animal Shelter Volunteer Registration Form — Help Guide
+
 ## Purpose
-This form is designed to gather information from potential volunteers about their personal details, availability, and preferences for volunteering at the animal shelter. It is intended to help us get to know you better and understand how you can contribute to our mission of providing care and love to animals in need.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+Register prospective animal-shelter volunteers so the shelter can place and schedule them. New volunteers use it to share their regular availability, preferred roles, relevant experience, and emergency contact details, and to acknowledge the orientation, screening, and conduct expectations. The shelter uses the submissions to match people to shifts and roles while keeping safety and handling limits clear before anyone begins volunteering.
 
-1. Fill out the required fields with accurate and complete information.
-2. Review each field carefully to ensure you provide the correct information.
-3. Submit the form once you have completed it.
+## What it collects
 
-## Field-by-Field Explanation
-* **Full Name** (`full_name`, text, **required**): Please enter your first and last name.
-* **Email Address** (`email`, email, **required**): Enter your primary contact email address.
-* **Phone Number** (`phone`, text, **required**): Enter your contact phone number.
-* **Date of Birth** (`date_of_birth`, date, **required**): Enter your date of birth in the format `MM/DD/YYYY`.
-* **Street Address** (`address`, text, **required**): Enter your current street address.
-* **City** (`city`, text, **required**): Enter the city where you live.
-* **State or Province** (`state`, text, **required**): Enter your state or province of residence.
-* **ZIP or Postal Code** (`zip_code`, text, **required**): Enter your ZIP or postal code.
-* **Emergency Contact Name** (`emergency_contact_name`, text, **required**): Enter the full name of an emergency contact person.
-* **Emergency Contact Phone** (`emergency_contact_phone`, text, **required**): Enter the phone number of your emergency contact.
-* **Emergency Contact Relationship** (`emergency_contact_relationship`, text, **required**): Describe your relationship with your emergency contact.
-* **Preferred Start Date** (`start_date_preference`, date, **required**): Enter the date you would like to start volunteering.
-* **Weekly Availability** (`availability_schedule`, select_multiple, **required**): Select all the days and times you are available to volunteer.
-* **Programs of Interest** (`volunteer_programs`, select_multiple, **required**): Select all the programs you are interested in volunteering for.
-* **Expected Time Commitment** (`time_commitment`, select_one, **required**): Choose the number of hours you can commit to volunteering per week.
-* **Commitment Duration** (`commitment_duration`, select_one, **required**): Choose how long you can volunteer for.
-* **Experience with Animals** (`animal_experience`, text, **required**): Describe your experience and background with animals.
-* **Previous Volunteer Experience** (`volunteer_experience`, text, **optional**): Describe any previous volunteer experience you have.
-* **Special Skills or Certifications** (`special_skills`, select_multiple, **optional**): Select all special skills or certifications you have, such as veterinary technician or photographer.
-* **Physical Capabilities** (`physical_capabilities`, select_one, **required**): Choose how you can perform required tasks.
-* **Please Describe Limitations** (`limitations_description`, text, **optional**): If applicable, describe any physical limitations you have.
-* **Allergies** (`allergies`, select_one, **required**): Choose if you have any allergies.
-* **Allergy Details** (`allergy_details`, text, **optional**): If you have allergies, describe them in detail.
-* **I Consent to a Background Check** (`background_check_consent`, select_one, **required**): Choose if you consent to a background check.
-* **Reference 1 - Name and Contact** (`reference_1`, text, **required**): Enter the full name, phone number, and email of a professional reference.
-* **Reference 2 - Name and Contact** (`reference_2`, text, **required**): Enter the full name, phone number, and email of another professional reference.
-* **How Did You Hear About Us** (`how_heard`, select_one, **optional**): Choose how you heard about us, such as through a website or social media.
-* **Why Do You Want to Volunteer** (`motivation_statement`, text, **required**): Share your motivation for wanting to volunteer.
-* **I Agree to Follow All Shelter Policies** (`policy_agreement`, select_one, **required**): Choose if you agree to follow all shelter policies.
-* **I Accept the Liability Waiver** (`liability_waiver`, select_one, **required**): Choose if you accept the liability waiver.
-* **Electronic Signature** (`applicant_signature`, text, **required**): Type your full name as an electronic signature.
-* **Registration Date** (`registration_date`, date, **required**): This field is automatically filled in once you submit the form.
+The template contains 14 focused fields. Required questions cover the facts needed to act on a submission; optional questions provide context without blocking someone who does not have every detail yet. Labels, hints, and choice lists are written for the respondent rather than as internal placeholders.
 
-## Tips
-* Please review each field carefully to ensure you provide accurate and complete information.
-* If you have any questions or concerns, do not hesitate to contact us.
-* We appreciate your interest in volunteering and look forward to reviewing your application!
+## When to use it
+
+Use as an application for volunteer onboarding, not as automatic approval for animal handling or unsupervised access.
+
+## Field guide
+
+- **Volunteer name** (`full_name`): Enter the name to use in volunteer records. Type: `text`; required.
+- **Email address** (`email`): Orientation and scheduling updates will be sent here. Type: `email`; required.
+- **Phone number** (`phone`): Enter a number reachable during a scheduled shift. Type: `text`; required.
+- **Age eligibility** (`age_eligibility`): Confirm that you meet the shelter's published minimum age or guardian requirements. Type: `select_one`; required. Choices: I meet the requirement, Guardian process needed, Not sure.
+- **Regular availability** (`availability`): Select every period you could usually volunteer. Type: `select_multiple`; required. Choices: Weekday mornings, Weekday afternoons, Weekday evenings, Weekend mornings, Weekend afternoons.
+- **Volunteer interests** (`interests`): Select roles you would like to learn about. Type: `select_multiple`; required. Choices: Animal care, Dog walking, Cat socialization, Cleaning and laundry, Adoption support, Events or fundraising, Administrative support.
+- **Relevant experience** (`relevant_experience`): Describe animal, customer-service, maintenance, event, or administrative experience. Type: `text`; optional.
+- **Preferred start date** (`preferred_start`): Choose when you could begin orientation or training. Type: `date`; optional.
+- **Orientation attendance** (`orientation`): Confirm your ability to complete required orientation before volunteering. Type: `select_one`; required. Choices: Yes, Need scheduling help.
+- **Required screening** (`screening_consent`): Acknowledge that some roles may require approved screening or additional training. Type: `select_one`; required. Choices: I understand.
+- **Volunteer conduct** (`conduct_agreement`): Confirm you will follow staff direction, safety rules, confidentiality, and animal-handling limits. Type: `select_one`; required. Choices: I agree.
+- **Emergency contact name** (`emergency_contact_name`): Enter the person staff should contact in an emergency. Type: `text`; required.
+- **Emergency contact phone** (`emergency_contact_phone`): Include country and area code. Type: `text`; required.
+- **Accessibility or placement needs** (`accommodations`): Describe accommodations, allergies, lifting limits, or role restrictions relevant to safe placement. Type: `text`; optional.
+
+## Before publishing
+
+- Replace role and shift options with current shelter needs and age restrictions.
+- Explain screening, training, conduct, injury, and animal-handling policies.
+- Limit emergency and accommodation information to staff who need it.
+
+Test the complete submission path, confirmation message, notification destination, export, and any payment redirect with non-production data before sharing the public URL.

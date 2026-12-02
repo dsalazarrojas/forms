@@ -1,51 +1,63 @@
 inputSchema:
   type: object
   properties:
-    title: tell_a_friend_form
+    title: Tell a Friend Product Referral Form
     pages:
     - id: 1
-      name: suggest_product
-      label: Suggest Product
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: your_name
+      label: Your Name
+      hint: Your name, so your friend knows who the recommendation came from.
+      type: text
+      options: []
       required: false
     - id: 2
-      name: friend_email
-      label: Friend Email
-      hint: null
+      name: your_email
+      label: Your Email
+      hint: Used only to confirm the referral was sent and to credit the referral to you.
       type: email
       options: []
       required: false
     - id: 3
-      name: your_message
-      label: Your Message
-      hint: null
-      type: note
+      name: friend_name
+      label: Friend's Name
+      hint: The name of the friend you want to recommend this product to.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: friend_email
+      label: Friend's Email
+      hint: Where the recommendation email will be delivered. Double-check the spelling.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: product_name
+      label: Product Name
+      hint: The name of the product you are recommending.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: product_url
+      label: Product Link
+      hint: Optional link to the product page so your friend can see it directly.
+      type: text
       options: []
       required: false
-    - id: 4
-      name: suggest_product
-      label: Suggest Friend
-      hint: null
-      type: select_multiple
+    - id: 7
+      name: your_message
+      label: Your Message
+      hint: A short personal note to your friend. Leave blank to send a standard recommendation.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: send_on_my_behalf
+      label: Send on My Behalf
+      hint: Choose Yes so we can email the recommendation to your friend on your behalf.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 5
-      name: product_url
-      label: Product Url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: friend_name
-      label: Friend Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

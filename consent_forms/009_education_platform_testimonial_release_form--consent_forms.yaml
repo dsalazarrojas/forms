@@ -1,85 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: education_platform_testimonial_release_form
+    title: Education Platform Testimonial Release Form
     pages:
     - id: 1
       name: testimonial_details
-      label: Student Testimonial Details
-      hint: null
+      label: Course or Program Completed
+      hint: Name of the course, bootcamp, or program you finished on the platform.
       type: text
       options: []
       required: false
     - id: 2
       name: student_name
-      label: student_name
-      hint: null
+      label: Student Full Name
+      hint: Your full name as you would like it to appear if your testimonial is published.
       type: text
       options: []
       required: true
     - id: 3
       name: date_graduated
       label: Date of Graduation
-      hint: YYYY-MM-DD format, e.g. 2024-05-15
+      hint: The date you completed the course or program.
       type: date
       options: []
       required: true
     - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Used only to confirm your identity and send you a copy of this signed release.
       type: email
       options: []
       required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional - lets us reach you quickly if we have a question about your testimonial.
       type: text
       options: []
       required: false
     - id: 6
       name: signature
-      label: Signature
-      hint: null
+      label: Signature (Type Your Full Name)
+      hint: Typing your full name here acts as your electronic signature confirming the testimonial is accurate.
       type: text
       options: []
       required: true
     - id: 7
       name: media_upload
-      label: Media Upload
-      hint: null
+      label: Photo or Video Link
+      hint: Optional - paste a link to a photo or video we may publish alongside your testimonial, or write none.
       type: text
       options: []
       required: false
     - id: 8
       name: testimonial_text
-      label: Testimonial
-      hint: null
+      label: Your Testimonial
+      hint: Describe your experience in your own words - what you learned and how it helped you.
       type: text
       options: []
       required: true
     - id: 9
       name: release_date
       label: Release Date
-      hint: YYYY-MM-DD format, e.g. 2024-05-15
+      hint: The date you are giving permission to publish your testimonial.
       type: date
       options: []
       required: true
     - id: 10
       name: consent_signed
-      label: Signature of Consent
-      hint: null
+      label: Consent Confirmation
+      hint: Type your full name once more to confirm you agree to the publication choice selected below.
       type: text
       options: []
       required: true
     - id: 11
       name: consent
-      label: Have you consented
-      hint: null
+      label: How May We Publish Your Testimonial?
+      hint: Choose how much of your identity may appear when your testimonial is published.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - With my full name, on your website and marketing materials
+      - Published anonymously (first name and last initial only)
+      - Do not publish - keep as internal feedback only
       required: true

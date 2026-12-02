@@ -4,345 +4,174 @@ inputSchema:
     title: Programming Variables Quiz
     pages:
     - id: 1
-      name: programming_variables_quiz_first_page
+      name: quiz_intro
       label: Programming Variables Quiz
-      hint: null
+      hint: Answer each question to the best of your knowledge. Hints are provided
+        where they may help.
       type: note
       options: []
       required: false
     - id: 2
-      name: programming_variables_quiz_second_page
-      label: What are variables?
-      hint: A variable is a value that can be updated or modified.
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: programming_variables_quiz_third_page
-      label: What is a data type?
-      hint: null
+      name: q_what_is_variable
+      label: Which of the following best describes a variable?
+      hint: A variable is a named storage location that holds a value a program can
+        change.
       type: select_one
       options:
-      - Integer
-      - Float
-      - String
-      - Boolean
-      - Array
-      required: false
+      - A named storage location for a value
+      - A type of loop
+      - A function parameter list
+      - A comment in the code
+      required: true
+    - id: 3
+      name: q_data_type_definition
+      label: What is a data type?
+      hint: A data type defines what kind of values a variable can hold.
+      type: select_one
+      options:
+      - A classification of the kind of value a variable can hold
+      - The number of times a loop runs
+      - The name of a function
+      - The file extension of a program
+      required: true
     - id: 4
-      name: programming_variables_quiz_fourth_page
-      label: What is a variable scope?
-      hint: null
+      name: q_variable_scope
+      label: Which of the following are valid variable scopes in most programming languages?
+      hint: Scope controls where in the program a variable can be accessed.
       type: select_multiple
       options:
       - Global
       - Local
-      - None
-      required: false
+      - Block
+      - Persistent
+      required: true
     - id: 5
-      name: programming_variables_quiz_fifth_page
-      label: What is the purpose of a variable?
-      hint: A variable is used to store and manipulate data.
+      name: q_purpose_variable
+      label: What is the main purpose of a variable?
+      hint: Variables let a program remember and manipulate data.
+      type: select_one
+      options:
+      - To store and manipulate data during program execution
+      - To pause the program until the user presses a key
+      - To keep track of only one fixed constant
+      - To print output to the screen
+      required: true
+    - id: 6
+      name: q_type_name
+      label: Which data type would you use to store a person's full name?
+      hint: Text made up of letters and spaces is usually stored as a string.
+      type: select_one
+      options:
+      - String
+      - Integer
+      - Float
+      - Boolean
+      required: true
+    - id: 7
+      name: q_type_age
+      label: Which data type would you use to store a person's age?
+      hint: Whole-number ages without decimals are usually integers.
+      type: select_one
+      options:
+      - Integer
+      - String
+      - Boolean
+      - Array
+      required: true
+    - id: 8
+      name: q_type_boolean
+      label: Which data type would you use for a true or false condition?
+      hint: A value that is either true or false is a boolean.
+      type: select_one
+      options:
+      - Boolean
+      - String
+      - Integer
+      - Character
+      required: true
+    - id: 9
+      name: q_type_decimal
+      label: Which data type would you use to store a decimal number such as 3.14?
+      hint: Numbers with a decimal point are usually floats or doubles.
+      type: select_one
+      options:
+      - Float
+      - Integer
+      - Char
+      - Boolean
+      required: true
+    - id: 10
+      name: q_type_char
+      label: Which data type would you use to store a single character such as 'A'?
+      hint: A single character is typically stored as a char.
+      type: select_one
+      options:
+      - Char
+      - String
+      - Float
+      - Integer
+      required: true
+    - id: 11
+      name: q_local_scope
+      label: What does it mean for a variable to be local?
+      hint: Local variables are declared inside a function or block.
+      type: select_one
+      options:
+      - It is only accessible within the block or function where it is declared
+      - It can be accessed from anywhere in the program
+      - It is saved permanently to disk
+      - It cannot be reassigned after initialization
+      required: true
+    - id: 12
+      name: q_global_scope
+      label: What does it mean for a variable to be global?
+      hint: Global variables are declared outside of any function.
+      type: select_one
+      options:
+      - It can be accessed throughout the program
+      - It only exists inside a single loop iteration
+      - It is automatically deleted after each function call
+      - It can only hold text values
+      required: true
+    - id: 13
+      name: q_primitive_type
+      label: Which of the following is typically NOT considered a primitive data type?
+      hint: Primitive types are the basic building blocks, such as integers, booleans,
+        and characters.
+      type: select_one
+      options:
+      - Array
+      - Integer
+      - Boolean
+      - Char
+      required: true
+    - id: 14
+      name: q_reassign
+      label: What happens when you reassign a variable's value in most programming languages?
+      hint: Assigning a new value to a variable usually replaces the previous one.
+      type: select_one
+      options:
+      - The old value is replaced by the new value
+      - A second variable is created with the new value
+      - The program throws an error every time
+      - Both values are kept and combined
+      required: true
+    - id: 15
+      name: q_constant
+      label: What is a constant?
+      hint: A constant is like a variable, but its value cannot be changed.
+      type: select_one
+      options:
+      - A value that cannot be changed after it is set
+      - A variable that only holds text
+      - A data type for storing lists
+      - A counter used in loops
+      required: true
+    - id: 16
+      name: quiz_wrap_up
+      label: End of Quiz
+      hint: Review your answers before submitting. Your instructor may discuss the
+        correct answers after you finish.
       type: note
       options: []
-      required: false
-    - id: 6
-      name: programming_variables_quiz_sixth_page
-      label: What is the correct data type for the following?
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 7
-      name: programming_variables_quiz_seventh_page
-      label: Programming Variables Quiz Seventh Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 8
-      name: programming_variables_quiz_eighth_page
-      label: Programming Variables Quiz Eighth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 9
-      name: programming_variables_quiz_ninth_page
-      label: Programming Variables Quiz Ninth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 10
-      name: programming_variables_quiz_tenth_page
-      label: Programming Variables Quiz Tenth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 11
-      name: programming_variables_quiz_eleventh_page
-      label: Programming Variables Quiz Eleventh Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 12
-      name: programming_variables_quiz_twelfth_page
-      label: Programming Variables Quiz Twelfth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 13
-      name: programming_variables_quiz_thirteenth_page
-      label: Programming Variables Quiz Thirteenth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 14
-      name: programming_variables_quiz_fourteenth_page
-      label: Programming Variables Quiz Fourteenth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 15
-      name: programming_variables_quiz_fifteenth_page
-      label: Programming Variables Quiz Fifteenth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 16
-      name: programming_variables_quiz_sixteenth_page
-      label: Programming Variables Quiz Sixteenth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 17
-      name: programming_variables_quiz_seventeenth_page
-      label: Programming Variables Quiz Seventeenth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 18
-      name: programming_variables_quiz_eighteenth_page
-      label: Programming Variables Quiz Eighteenth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 19
-      name: programming_variables_quiz_nineteenth_page
-      label: Programming Variables Quiz Nineteenth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 20
-      name: programming_variables_quiz_tentieth_page
-      label: Programming Variables Quiz Tentieth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 21
-      name: programming_variables_quiz_twentyfirst_page
-      label: Programming Variables Quiz Twentyfirst Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 22
-      name: programming_variables_quiz_twentysecond_page
-      label: Programming Variables Quiz Twentysecond Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 23
-      name: programming_variables_quiz_twentythird_page
-      label: Programming Variables Quiz Twentythird Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 24
-      name: programming_variables_quiz_twentyfourth_page
-      label: Programming Variables Quiz Twentyfourth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 25
-      name: programming_variables_quiz_twentyfifth_page
-      label: Programming Variables Quiz Twentyfifth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 26
-      name: programming_variables_quiz_twentysixth_page
-      label: Programming Variables Quiz Twentysixth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 27
-      name: programming_variables_quiz_twentysseventh_page
-      label: Programming Variables Quiz Twentysseventh Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 28
-      name: programming_variables_quiz_twentyeighth_page
-      label: Programming Variables Quiz Twentyeighth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 29
-      name: programming_variables_quiz_twentyninth_page
-      label: Programming Variables Quiz Twentyninth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
-      required: false
-    - id: 30
-      name: programming_variables_quiz_thirtieth_page
-      label: Programming Variables Quiz Thirtieth Page
-      hint: Choose the correct data type for each of the following variables.
-      type: select_multiple
-      options:
-      - Int
-      - Float
-      - Char
-      - String
-      - Double
       required: false

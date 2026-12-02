@@ -1,184 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: teamMediaKitReprintOrderForm
+    title: Team Media Kit Reprint Order Form
     pages:
     - id: 1
-      name: orderform
-      label: OrderForm
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name as the person placing this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: companyinformation
-      label: contactInformation
-      hint: null
+      name: team_or_department
+      label: Team or Department
+      hint: Enter the team or department this media kit is for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: mediakitoptions
-      label: mediaKitOptions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: requester_email
+      label: Requester Email
+      hint: Enter the email where order confirmations should be sent.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: deliverydate
-      label: deliveryDate
-      hint: null
-      type: date
+      name: requester_phone
+      label: Requester Phone
+      hint: Enter a phone number where you can be reached about the order.
+      type: text
       options: []
       required: false
     - id: 5
-      name: deliverytime
-      label: deliveryTime
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: media_kit_type
+      label: Media Kit Type
+      hint: Select the type of media kit you want reprinted.
+      type: select_one
+      options:
+      - Standard team media kit
+      - Press and sponsorship kit
+      - Event-specific kit
+      - Other
+      required: true
     - id: 6
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: quantity
+      label: Quantity Needed
+      hint: Enter the number of copies you need printed.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: orderdetails
-      label: orderDetails
-      hint: null
+      name: updates_needed
+      label: Updates or Changes Needed
+      hint: Describe any text, photo, or roster updates for this reprint, or write "No changes".
       type: text
       options: []
       required: false
     - id: 8
-      name: orderdetailsname
-      label: name
-      hint: null
-      type: text
+      name: delivery_date
+      label: Needed By Date
+      hint: Select the date you need the reprinted kits delivered.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: orderdetailsdepartment
-      label: department
-      hint: null
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the full address where the kits should be delivered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: orderdetailstitle
-      label: title
-      hint: null
+      name: delivery_city
+      label: Delivery City
+      hint: Enter the city for delivery.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: orderdetailsjobtitle
-      label: jobTitle
-      hint: null
+      name: delivery_postal_code
+      label: Delivery Postal Code
+      hint: Enter the postal or ZIP code for delivery.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: orderdetailsphone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: orderdetailsemail
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: orderdetailsaddress
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: orderdetailscity
-      label: city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: orderdetailspostalcode
-      label: postalCode
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: orderdetailsprovince
-      label: province
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: orderdetailscountry
-      label: country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: orderdetailsnotes
-      label: notes2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: ordersummary
-      label: orderSummary
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: ordersummarytext
-      label: orderSummaryText
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: ordersummarynotes
-      label: orderSummaryNotes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: ordersummaryattachments
-      label: attachments
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: ordersummaryattachmentsfile
-      label: file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: ordersummaryattachmentsfile2
-      label: file2
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any special instructions, such as packaging or rush handling.
       type: text
       options: []
       required: false

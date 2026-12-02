@@ -15,71 +15,73 @@ inputSchema:
     title: Massage Therapy Inquiry Form
     pages:
     - id: 1
-      name: client_preferences
-      label: Client Preferences
-      hint: null
-      type: note
+      name: full_name
+      label: Your Full Name
+      hint: Your name so the studio can address the follow-up correctly.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: preferred_massage_type
-      label: preferred massage type
-      hint: Select a preferred massage type
-      type: select_multiple
-      options:
-      - Swedish massage
-      - Deep Tissue massage
-      - Sports massage
-      required: false
-    - id: 3
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: email
+      label: Email Address
+      hint: Where the studio will send massage availability and booking details.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Used if the studio cannot reach you by email.
+      type: text
       options: []
       required: false
     - id: 4
       name: preferred_contact_method
-      label: preferred contact method
-      hint: How would you like to be contacted?
+      label: Preferred Contact Method
+      hint: How would you like the studio to follow up with you?
       type: select_one
       options:
       - Phone
       - Email
-      - Text
-      required: false
+      - Text Message
+      required: true
     - id: 5
-      name: appointment_request
-      label: Request an appointment
-      hint: When do you think you'd like to schedule your appointment?
-      type: date
-      options: []
-      required: false
+      name: preferred_massage_type
+      label: Massage Types You Are Interested In
+      hint: Select the massage styles you would like to learn more about.
+      type: select_multiple
+      options:
+      - Swedish Massage
+      - Deep Tissue Massage
+      - Sports Massage
+      - Prenatal Massage
+      - Hot Stone Massage
+      required: true
     - id: 6
-      name: therapist_preferences
-      label: Therapist Preferences
-      hint: null
-      type: note
+      name: focus_areas
+      label: Areas You Want to Focus On
+      hint: Optional. Describe any areas of tension or goals for the session, such as stress relief or a specific muscle group.
+      type: text
       options: []
       required: false
     - id: 7
-      name: preferred_time
-      label: preferred time
-      hint: When would you like to be contacted?
-      type: time
+      name: preferred_date
+      label: Preferred Appointment Date
+      hint: The date you would like to schedule, if you already have one in mind.
+      type: date
       options: []
       required: false
     - id: 8
-      name: additional_comments
-      label: additional comments
-      hint: null
-      type: note
+      name: preferred_time
+      label: Preferred Time
+      hint: Requested time of day for the appointment or follow-up.
+      type: time
       options: []
       required: false
     - id: 9
-      name: email_confirmation
-      label: Email Confirmation
-      hint: null
-      type: email
+      name: additional_comments
+      label: Additional Questions or Requests
+      hint: Anything else you want the studio to know, such as questions about conditions, or parking.
+      type: text
       options: []
       required: false

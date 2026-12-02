@@ -4,189 +4,93 @@ inputSchema:
     title: Dock Rental Payment Form
     pages:
     - id: 1
-      name: reservation_details
-      label: Reservation Details
-      hint: null
+      name: renter_name
+      label: Renter Name
+      hint: Enter the full name of the person responsible for this dock rental.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email
+      hint: Enter an email address where the marina can send the payment receipt and reservation confirmation.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone
+      hint: Enter a phone number the marina can call if there are questions about the rental or payment.
       type: text
       options: []
       required: false
-    - id: 2
-      name: reservation_date
-      label: Reservation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: reservation_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 4
-      name: reservation_date_end
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
       name: unit_number
       label: Unit Number
-      hint: null
-      type: number
+      hint: Enter the number or letter of the dock unit being rented, for example D-12 or 34. Contact the marina office if you do not know it.
+      type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: unit_type
       label: Unit Type
-      hint: null
+      hint: Select the kind of unit you are renting.
       type: select_one
       options:
       - Docker
       - Boat Lift
       - Slip
       - Berth
-      required: false
+      required: true
+    - id: 6
+      name: reservation_start_date
+      label: Reservation Start Date
+      hint: Enter the first day of your rental period.
+      type: date
+      options: []
+      required: true
     - id: 7
-      name: reservation_status
-      label: Reservation Status
-      hint: null
-      type: select_one
-      options:
-      - New
-      - Pending
-      - Confirmed
-      required: false
+      name: reservation_end_date
+      label: Reservation End Date
+      hint: Enter the last day of your rental period. It must be on or after the start date.
+      type: date
+      options: []
+      required: true
     - id: 8
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - Unpaid
-      - Paid
-      required: false
-    - id: 9
       name: total_cost
       label: Total Cost
-      hint: null
+      hint: Enter the total amount due for the rental period in dollars, for example 350 for $350.00.
       type: number
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 9
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Select how you plan to pay, or have paid, for this rental.
       type: select_one
       options:
       - Cash
       - Credit Card
       - Bank Transfer
+      required: true
+    - id: 10
+      name: payment_method_details
+      label: Payment Method Details
+      hint: Optional. Enter a transaction reference such as the last four digits of a card or a transfer confirmation number. Never type your full card number here.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: payment_date
+      label: Payment Date
+      hint: Enter the date the payment was made. Leave blank if the payment is made when you submit this form.
+      type: date
       options: []
       required: false
     - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: order_id
-      label: Order ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: customer_id
-      label: Customer ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: created_at
-      label: Created At
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: payment_at
-      label: Payment At
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: payment_method_details
-      label: Payment Method Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: notes
       label: Notes
-      hint: null
+      hint: Add anything else the marina should know, such as boat size or expected arrival time.
       type: note
       options: []
       required: false

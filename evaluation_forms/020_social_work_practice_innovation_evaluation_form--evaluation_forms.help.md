@@ -1,46 +1,45 @@
-# social_work_practice_innovation_evaluation_form - Help Guide
+# Social Work Practice Innovation Evaluation - Help Guide
 
 ## Purpose
-The social_work_practice_innovation_evaluation_form is designed to assess the effectiveness of social work practices, focusing on innovation and improvement. This form is used to gather data for research, improvement, or evaluation purposes.
+This evaluation form is used by supervisors, funders, and program reviewers to assess a social work program's innovation and real-world impact. It records what the program is, where it operates, how it is funded, and the evaluator's judgment of how significant its outcomes have been so far. Agencies typically use the results to decide which practices to expand, adjust, or phase out. One form should be completed per program by the person most familiar with its day-to-day work.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
-
-1. Ensure you are filling out this form for a new program evaluation.
-2. Enter the name of the program in the "Program Name" field.
-3. Enter the location where the program is located in the "Program Location" field.
-4. Select the type of program ("New" or "Existing") in the "Program Type" field.
-5. Enter the length of the program in months in the "Program Duration" field.
-6. Select the source(s) of funding for the program (optional) in the "Program Funding" field.
-7. Select the expected outcome of the program ("Significant", "Moderate", or "Low") in the "Program Outcome" field.
-8. Enter the rating for the program in the "Program Rating" field.
-9. Enter your name in the "Evaluator's Name" field.
-10. Enter your title in the "Evaluator's Title" field.
-11. Enter the name of the organization you represent in the "Evaluator's Organization" field.
-12. Enter the date of evaluation in the "Evaluation Date" field.
-13. Enter the time of evaluation (optional) in the "Evaluation Time" field.
-14. Add any additional comments or notes in the "Evaluation Notes" field (optional).
-15. Enter your email address in the "Evaluator's Email" field (optional).
-16. Enter your phone number in the "Evaluator's Phone" field (optional).
-17. Add any additional comments or comments from the evaluator in the "Evaluator's Comments" field (optional).
+1. Enter the official name of the social work program or initiative in "Program Name".
+2. Enter the city, facility, or service area where the program operates in "Program Location".
+3. Choose whether the program is new or has been running for more than a year in "Program Type".
+4. Enter how many months the program has been running in "Program Duration".
+5. Select every funding source that applies in "Program Funding" (optional).
+6. Select how significant the program's impact has been so far in "Program Impact".
+7. Give an overall score from 1 (poor) to 5 (excellent) in "Program Rating".
+8. Sign the evaluation by entering your name, title, and organization.
+9. Enter the date you completed the evaluation; add the time if useful.
+10. Use "Evaluation Notes" for background context such as goals or target population (optional).
+11. Leave an email and phone number if you are open to follow-up questions (both optional).
+12. Add any final observations or recommendations in "Evaluator's Comments" (optional).
 
 ## Field-by-Field Explanation
 
-* **Program Name** (text, required): Enter the name of the program being evaluated.
-* **Program Location** (text, required): Enter the location where the program is located.
-* **Program Type** (select_one, required): Select "New" if the program is new, or "Existing" if it is an existing program.
-* **Program Duration** (number, required): Enter the length of the program in months.
-* **Program Funding** (select_multiple, optional): Select the source(s) of funding for the program (Government, Private, or Hybrid).
-* **Program Outcome** (select_one, required): Select the expected outcome of the program (Significant, Moderate, or Low).
-* **Program Rating** (number, required): Enter a rating for the program.
-* **Evaluator's Name** (text, required): Enter your name as the evaluator.
-* **Evaluator's Title** (text, required): Enter your title as the evaluator.
-* **Evaluator's Organization** (text, required): Enter the name of the organization you represent.
-* **Evaluation Date** (date, required): Enter the date of evaluation.
-* **Evaluation Time** (time, optional): Enter the time of evaluation.
-* **Evaluation Notes** (note, optional): Add any additional comments or notes.
-* **Evaluator's Email** (email, optional): Enter your email address.
-* **Evaluator's Phone** (text, optional): Enter your phone number.
-* **Evaluator's Comments** (text, optional): Add any additional comments or comments from the evaluator.
+* **Program Name** (text, required): The official name of the social work program being evaluated.
+* **Program Location** (text, required): The city, facility, or service area where the program operates.
+* **Program Type** (select one, required): "New" for recently launched programs, "Existing" for programs running longer than a year.
+* **Program Duration** (number, required): How many months the program has been running.
+* **Program Funding** (select multiple, optional): All funding sources that apply - Government, Private, or Hybrid.
+* **Program Impact** (select one, required): Your judgment of how significant the program's impact on clients or the community has been so far.
+* **Program Rating** (number, required): An overall score from 1 (poor) to 5 (excellent).
+* **Evaluator's Name** (text, required): Your full name as the person completing this evaluation.
+* **Evaluator's Title** (text, required): Your role, such as Program Coordinator or Clinical Supervisor.
+* **Evaluator's Organization** (text, required): The agency or institution you represent.
+* **Evaluation Date** (date, required): The date you completed this evaluation.
+* **Evaluation Time** (time, optional): The time of day the evaluation took place.
+* **Evaluation Notes** (note, optional): Background context about the program, such as its goals or target population.
+* **Evaluator's Email** (email, optional): An email address for follow-up about this evaluation.
+* **Evaluator's Phone** (text, optional): A direct number if you are open to follow-up questions.
+* **Evaluator's Comments** (text, optional): Observations, concerns, or recommendations that did not fit elsewhere.
 
-Note: The fields with an asterisk (\*) are mandatory, while those without an asterisk are optional.
+Note: Fields marked required must be completed before the form can be submitted; optional fields can be left blank.
+
+## Before Publishing
+- Decide who may submit evaluations. If you want candid assessments, consider whether evaluator contact fields should stay optional so reviewers are not identifiable to program staff.
+- Align everyone on the 1-5 rating scale before collecting responses so scores from different evaluators are comparable.
+- This form captures professional judgment for internal program improvement decisions. It is not an audit, accreditation review, or clinical outcome study, so avoid presenting results as formal evidence of program efficacy.
+- If results will be shared with funders, check their reporting requirements first - some require specific metrics that this form does not collect.

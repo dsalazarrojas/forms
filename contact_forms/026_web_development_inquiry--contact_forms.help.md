@@ -1,90 +1,50 @@
-# web_development_inquiry - Help Guide
+# Web Development Inquiry Form - Help Guide
+
 ## Purpose
-This form is designed to collect information from individuals or organizations interested in our web development services for potential web development projects.
 
-## How To Complete This Form
-To complete this form, simply follow these steps:
+This form connects you with our web development team about a new or existing project. Clients use it to describe the service they need, what they're building, their budget and timeline, and how to reach them. The team uses these details to respond with relevant experience and a realistic next step.
 
-1. Fill out each field carefully, providing as much detail as possible.
-2. Ensure that you are not submitting duplicate requests for the same project.
-3. Review your information carefully before submitting the form.
+## How to Complete This Form
+
+To complete this form, follow these steps:
+
+1.  Enter your name and email address so we can reply to you.
+2.  Choose the service you need and the kind of project you're planning.
+3.  Describe the project, and add your budget range and target timeline if you have them.
+4.  Add any final comments and submit.
 
 ## Field-by-Field Explanation
 
-* **Name (1)**: This is the name of the person submitting the inquiry.
-  * Type: Text
-  * Required: Optional
-  * Explanation: Please enter your name as you would like it to be displayed.
-* **Email (2)**: This is the email address where we will contact you regarding your inquiry.
-  * Type: Email
-  * Required: Optional
-  * Explanation: Please enter a valid email address where we can reach you.
-* **Phone (3)**: This is the phone number where you can be reached regarding your inquiry.
-  * Type: Text
-  * Required: Optional
-  * Explanation: Please enter your phone number where you can be reached.
-* **Service (4)**: Select one or more of the services you are interested in.
-  * Type: Select One/Select Multiple
-  * Required: Optional
-  * Explanation: Please choose the service(s) you are interested in. Options include Design, Development, Maintenance, and Consulting.
-* **Project Description (5)**: This is a text area where you can provide a detailed description of your project.
-  * Type: Text
-  * Required: Optional
-  * Explanation: Please provide as much detail as possible about your project.
-* **Project Status (6)**: Select the current status of your project.
-  * Type: Select One
-  * Required: Optional
-  * Explanation: Please choose the current status of your project. Options include In Progress, In Maintenance, Completed, On Hold, and Canceled.
-* **Date (7)**: This is the date of your project.
-  * Type: Date
-  * Required: Optional
-  * Explanation: If applicable, please provide the date of your project.
-* **Time (8)**: This is the time of your project.
-  * Type: Time
-  * Required: Optional
-  * Explanation: If applicable, please provide the time of your project.
-* **Comments (9)**: This is an optional text area where you can provide any additional comments about your project.
-  * Type: Text
-  * Required: Optional
-  * Explanation: Please use this field to provide any additional comments or information about your project.
-* **Project Type (10)**: Select one or more of the types of projects you are interested in.
-  * Type: Select Multiple
-  * Required: Optional
-  * Explanation: Please choose the type(s) of project(s) you are interested in. Options include Website, Mobile App, E-commerce, Landing Page, and Blog.
-* **Project Location (11)**: Select the location where your project is located.
-  * Type: Select One
-  * Required: Optional
-  * Explanation: Please choose the location of your project. Options include USA, Europe, Asia, Africa, and South America.
-* **Project Budget (12)**: This is the budget of your project.
-  * Type: Number
-  * Required: Optional
-  * Explanation: If applicable, please provide the budget of your project.
-* **Project Duration (13)**: This is the duration of your project.
-  * Type: Number
-  * Required: Optional
-  * Explanation: If applicable, please provide the duration of your project.
-* **Service Price (14)**: Select the price of your service.
-  * Type: Select One
-  * Required: Optional
-  * Explanation: Please choose the price of your service. Options include Free, Hourly, Project, and Package.
-* **Service Price Details (15)**: This is a text area where you can provide any additional details about your service price.
-  * Type: Text
-  * Required: Optional
-  * Explanation: Please use this field to provide any additional details about your service price.
-* **Payment Status (16)**: Select the current payment status of your project.
-  * Type: Select One
-  * Required: Optional
-  * Explanation: Please choose the current payment status of your project. Options include Paid, Unpaid, Partially Paid, and On Hold.
-* **Notes (17)**: This is an optional text area where you can provide any additional notes about your project.
-  * Type: Text
-  * Required: Optional
-  * Explanation: Please use this field to provide any additional notes about your project.
-* **Comments (18)**: This is an optional text area where you can provide any additional comments about your project.
-  * Type: Text
-  * Required: Optional
-  * Explanation: Please use this field to provide any additional comments about your project.
+*   **Full Name** (text, required)
+    *   Your name so we know who's reaching out.
+*   **Email Address** (email, required)
+    *   We'll reply to this address about your inquiry.
+*   **Phone Number (Optional)** (text, optional)
+    *   Add a phone number only if you'd like us to call you about the project.
+*   **What Service Do You Need?** (select one, required)
+    *   Choose the service that best matches what you need, such as a new build, redesign, or ongoing maintenance.
+*   **What Kind of Project Is It?** (select one, optional)
+    *   Let us know what you're building, such as a business website, e-commerce store, or web app.
+*   **Project Description** (text, required)
+    *   Tell us about your project — what it should do, who it's for, and what you'd like it to achieve.
+*   **Approximate Budget** (select one, optional)
+    *   Choose the range that roughly fits your budget so we can understand the project's scope.
+*   **Target Timeline** (select one, optional)
+    *   When would you like the project to start or be completed?
+*   **Target Launch Date (Optional)** (date, optional)
+    *   If you have a fixed launch date, select it here.
+*   **Additional Comments** (text, optional)
+    *   Add anything else we should know about your project or how to reach you.
 
 ## Tips
-* Be as detailed as possible when filling out this form.
-* Ensure that you are not submitting duplicate requests for the same project.
-* Review your information carefully before submitting the form.
+
+*   Be specific in the project description — it helps us prepare a more useful response.
+*   If you don't have a budget or timeline in mind yet, "Not sure yet" and "Flexible" are fine choices.
+*   Double-check your email address, since that's where our reply goes.
+
+## Before publishing
+
+*   The budget and timeline fields are for scoping the inquiry — don't imply that submitting this form produces a fixed quote or guarantees a start date.
+*   Keep this as a contact tool; handle billing, contracts, and payment details later, after you've discussed the project.
+*   If you share pricing or service examples anywhere, keep them current and honest about typical ranges.
+*   State how quickly the team typically replies to inquiries so clients know what to expect.

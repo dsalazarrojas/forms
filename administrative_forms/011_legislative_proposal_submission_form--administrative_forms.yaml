@@ -1,183 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: legislative-proposal-submission-form
+    title: Legislative Proposal Submission Form
     pages:
     - id: 1
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: proposer_name
+      label: Proposer Name
+      hint: Your full name, as the person submitting the proposal.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: project_details
-      label: Project Details
-      hint: null
-      type: text
+      name: proposer_email
+      label: Proposer Email
+      hint: Where we can reach you about this submission.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: project_team
-      label: Project Team
-      hint: null
+      name: proposer_phone
+      label: Proposer Phone
+      hint: Optional phone number if we need to follow up quickly.
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_person
-      label: Contact Person
-      hint: null
+      name: organization_name
+      label: Organization
+      hint: The organization or constituency you represent, if any.
       type: text
       options: []
       required: false
     - id: 5
-      name: project_status
-      label: Project Status
-      hint: null
+      name: proposal_title
+      label: Proposal Title
+      hint: A short, specific title for the proposed legislation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: review_time
-      label: Review Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: project_manager
-      label: Project Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: legislative_body
       label: Legislative Body
-      hint: null
+      hint: The body this proposal should be submitted to.
+      type: select_one
+      options:
+      - City Council
+      - County Commission
+      - State Legislature
+      - Board of Supervisors
+      - Other
+      required: true
+    - id: 7
+      name: proposal_type
+      label: Proposal Type
+      hint: The kind of legislative action you are requesting.
+      type: select_one
+      options:
+      - Bill
+      - Resolution
+      - Ordinance
+      - Motion
+      - Other
+      required: true
+    - id: 8
+      name: proposal_summary
+      label: Proposal Summary
+      hint: Summarize what the proposal would do and who it affects.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: rationale
+      label: Problem or Rationale
+      hint: Explain the problem this proposal addresses and why action is needed.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: legislative_topic
-      label: Legislative Topic
-      hint: null
+      name: proposed_language
+      label: Proposed Language or Action
+      hint: Optional. Paste specific language or the action you want considered.
       type: text
       options: []
       required: false
     - id: 11
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
+      name: supporting_document_url
+      label: Supporting Document Link
+      hint: Optional link to a document that supports your proposal.
+      type: text
       options: []
       required: false
     - id: 12
-      name: file_upload
-      label: File Upload
-      hint: null
+      name: supporting_document_description
+      label: Document Description
+      hint: A one-line description of the linked document.
       type: text
       options: []
       required: false
     - id: 13
-      name: email_input
-      label: Email
-      hint: Please enter your email address
-      type: email
-      options: []
+      name: priority
+      label: Priority
+      hint: How urgent this proposal is for the legislative body.
+      type: select_one
+      options:
+      - High
+      - Medium
+      - Low
       required: false
     - id: 14
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: sponsor_name
+      label: Sponsor or Co-Sponsor
+      hint: Optional. The elected official sponsoring the proposal, if any.
       type: text
       options: []
       required: false
     - id: 15
-      name: address_input
-      label: Address
-      hint: null
-      type: text
+      name: submission_date
+      label: Submission Date
+      hint: Today's date. Change it only if you are drafting ahead of submission.
+      type: date
       options: []
       required: false
     - id: 16
-      name: zip_code
-      label: Zip Code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: country_input
-      label: Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: state_input
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: city_input
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: organization_name
-      label: Organization Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: project_name
-      label: Project Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: project_description
-      label: Project Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: file_description
-      label: File Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: file_url
-      label: File URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submission_status
-      label: Submission Status
-      hint: null
+      name: rules_acknowledgement
+      label: Acknowledge Submission Rules
+      hint: Confirm you have read the submission rules and meet the eligibility requirements.
       type: select_one
       options:
-      - Under Review
-      - Approved
-      - Declined
-      required: false
+      - 'Yes, I confirm'
+      - 'No'
+      required: true

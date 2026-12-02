@@ -12,26 +12,99 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_registration_extension_form
+    title: Vehicle Registration Extension Form
     pages:
     - id: 1
-      name: vehicle_registration_extension_form_page_1
-      label: Vehicle Registration Details
-      hint: null
+      name: owner_name
+      label: Owner Full Name
+      hint: Enter the full name of the person who owns the vehicle.
       type: text
       options: []
       required: true
     - id: 2
-      name: vehicle_registration_extension_form_page_2
-      label: Owner Details
-      hint: null
+      name: owner_email
+      label: Email
+      hint: Optional. Provide an email so the office can reach you about your request.
+      type: email
+      options: []
+      required: false
+    - id: 3
+      name: owner_phone
+      label: Phone Number
+      hint: Optional. Provide a phone number so the office can reach you about your request.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: mailing_address
+      label: Mailing Address
+      hint: Enter the address where you would like official notices sent.
       type: text
       options: []
       required: true
-    - id: 3
-      name: vehicle_registration_extension_form_page_2
-      label: Registration Extension
-      hint: null
+    - id: 5
+      name: vehicle_make
+      label: Vehicle Make
+      hint: Enter the make of the vehicle, for example Toyota or Honda.
       type: text
+      options: []
+      required: true
+    - id: 6
+      name: vehicle_model
+      label: Vehicle Model
+      hint: Enter the model of the vehicle, for example Camry or Civic.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Enter the model year of the vehicle, for example 2018.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: license_plate
+      label: License Plate Number
+      hint: Enter the license plate number currently on the vehicle.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: vin
+      label: Vehicle Identification Number
+      hint: Enter the 17-character VIN located on the dashboard or driver's door frame.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: registration_expiry
+      label: Registration Expiry Date
+      hint: Enter the date your current registration expires.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: extension_reason
+      label: Reason for Extension
+      hint: Explain why you need more time, for example out-of-state travel or a pending inspection.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: extension_length
+      label: Requested Extension Period
+      hint: Choose how much additional time you are requesting.
+      type: select_one
+      options:
+      - 30 days
+      - 60 days
+      - 90 days
+      required: true
+    - id: 13
+      name: notes
+      label: Additional Notes
+      hint: Optional. Add any other information that supports your request.
+      type: note
       options: []
       required: false

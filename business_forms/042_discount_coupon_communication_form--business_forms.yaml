@@ -1,33 +1,63 @@
 inputSchema:
   type: object
   properties:
-    title: discount_coupon_communication_form
+    title: Discount Coupon Campaign Communication Form
     pages:
     - id: 1
       name: business_name
       label: Business Name
-      hint: null
+      hint: Enter the name of the business offering the coupon.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: recipient_email
+      label: Recipient Email
+      hint: Enter the email address where the coupon communication will be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
+      name: sender_email
+      label: Sender Reply-To Email
+      hint: Enter the email address recipients should use to reply. Must be a monitored inbox.
+      type: email
+      options: []
+      required: true
+    - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Contact Phone (Optional)
+      hint: Enter a phone number for follow-up questions, or leave blank if not needed.
       type: text
       options: []
       required: false
-    - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
+    - id: 5
+      name: coupon_code
+      label: Coupon Code
+      hint: Enter the coupon or promo code customers will use at checkout (e.g., SAVE20).
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: discount_details
+      label: Discount Details
+      hint: Describe the offer clearly — amount or percentage off, minimum purchase, and eligible products.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: expiration_date
+      label: Expiration Date
+      hint: Select the last date the coupon can be redeemed.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: terms_acknowledged
+      label: I Confirm the Discount Terms Are Accurate and I Have Permission to Contact This Recipient
+      hint: Check to confirm you have not misrepresented the offer and you have consent to email this person.
+      type: select_one
+      options:
+      - Yes, I confirm
+      - No — do not send yet
+      required: true

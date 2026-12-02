@@ -1,38 +1,38 @@
-# Student Co Op Form - Help Guide
+# Student Co-Op Placement Form - Help Guide
+
 ## Purpose
 
-This form is designed to collect information from students participating in co-op programs. It is used by students, educators, or administrators in an educational institution to manage co-op programs.
+This form registers a student's co-op placement with the school counseling office. It connects the student's details, the employer host site, and the work-term schedule so counselors can verify the placement, track hours, and support the student throughout the term.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Fill in your student information, including your name and contact details.
-2. Provide co-op information, including job hours, job type, and agreement with your employer.
-3. Confirm your co-op employment and agreement with your employer.
+Enter the student's name, ID, and school email first, then the program and year. Provide the employer name and the on-site supervisor's contact details for verification. Set the placement start and end dates, weekly hours, and a concise summary of duties and learning goals. Add the coordinator's name if known, acknowledge the terms, and include any notes about accommodations or transportation.
 
 ## Field-by-Field Explanation
 
-* **Student Information**: This section collects general information about you, the student. 
-* **Co Op Information**: This section is divided into several sub-sections that collect specific details about your co-op experience. 
-  * **Co Op Details**: Provide details about your co-op job hours and type.
-  * **Agreement**: This sub-section is required for co-op employment and confirms your agreement with your employer.
-  * **Co Op Employment**: This sub-section provides details about your employment status and agreement with your employer.
-  * **Job Description**: Provide a description of your co-op job.
-  * **Student Co Op Details**: Provide details about your co-op experience.
-  * **Employer Information**: Provide information about your employer.
-  * **Co Op Terms 2**: This sub-section is not required for co-op employment.
-  * **Co Op Employment 2**: This sub-section provides details about your employment status and agreement with your employer.
-  * **Note 2**: This is an optional note section.
-* **Agreement Employer 2**: This sub-section is not required for co-op employment.
-* **Confirmation 2**: This sub-section is required for co-op employment and confirms your agreement with your employer.
-* **Co Op Details 2**: This sub-section is not required for co-op employment.
-* **Co Op Status**: Provide your co-op status.
-* **Co Op Hours**: Provide details about your co-op hours.
-* **Job Type**: Provide details about your co-op job type.
+* **Student Full Name** (`student_name`, text, required): Legal name as in school records.
+* **Student ID** (`student_id`, text, required): School identification number.
+* **Student Email** (`student_email`, email, required): School email for placement notices.
+* **Student Phone** (`student_phone`, text, optional): Mobile for coordination.
+* **Program and Year** (`program_year`, text, required): Grade or post-secondary year and stream.
+* **Employer or Organization Name** (`employer_name`, text, required): Host site name.
+* **Employer Contact Name** (`employer_contact`, text, required): On-site supervisor.
+* **Employer Contact Email** (`employer_email`, email, required): Supervisor's work email.
+* **Placement Start Date** (`placement_start_date`, date, required): First day of the term.
+* **Placement End Date** (`placement_end_date`, date, required): Last day of the term.
+* **Weekly Hours** (`weekly_hours`, number, required): Expected hours per week.
+* **Job Title or Role** (`job_title`, text, optional): Role held during placement.
+* **Job Duties Summary** (`job_description`, text, required): Brief description of tasks and learning goals.
+* **School Counselor or Coordinator** (`counselor_name`, text, optional): Coordinating staff member.
+* **Terms Acknowledgement** (`terms_acknowledged`, select_one, required): Confirmation of having read expectations.
+* **Additional Notes** (`additional_notes`, text, optional): Accommodations or transport context.
 
 ## Tips
 
-* Make sure to fill in all required fields to ensure that your co-op employment is properly registered.
-* If you have any questions or concerns about the form, contact your educator or administrator for assistance.
-* This form is for use in educational institutions, so only provide information related to your co-op experience in these settings.
+* Confirm employer contact details directly with the supervisor before submitting; the counselor will use them to verify the placement.
+* Keep the duties summary focused on what the student will actually do, not generic program language.
+* If weekly hours may vary, enter the expected average and note the range in Additional Notes.
+
+## Before Publishing
+
+Insert your school or district's actual co-op expectations, safety guidelines, and work-permit requirements, and link them from the form. Clarify who approves the placement, how employer verification works, and how student data will be stored and shared between school, employer, and guardians. This form records a placement request and does not itself create an employment contract, guarantee academic credit, or certify workplace safety — state the separate approval and insurance steps required.

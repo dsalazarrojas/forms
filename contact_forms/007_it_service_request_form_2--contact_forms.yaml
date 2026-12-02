@@ -1,72 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: it_service_request_form_2
+    title: IT Service Request Form
     pages:
     - id: 1
       name: first_name
-      label: First Name
-      hint: null
+      label: First name
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: Last Name
-      hint: null
+      label: Last name
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email address
+      hint: We will use this address to contact you about your request.
       type: email
       options: []
       required: true
     - id: 4
-      name: problem_category
-      label: Category of the problem
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone number
+      hint: Optional. Provide a phone number only if you would like to be contacted by phone.
       type: text
       options: []
       required: false
+    - id: 5
+      name: problem_category
+      label: Category of the problem
+      hint: Choose the category that best describes the issue.
+      type: select_one
+      options:
+      - Hardware
+      - Software
+      - Network
+      - Email
+      - Account access
+      - Other
+      required: true
     - id: 6
       name: further_explanation
-      label: Further Explanation
-      hint: null
+      label: Describe the issue
+      hint: Explain what happened, including any error messages you saw.
       type: text
       options: []
       required: false
     - id: 7
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: problem_category
-      label: Problem Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 9
       name: issue_date
-      label: Date of the issue
-      hint: null
+      label: Date the issue started
+      hint: Select when you first noticed the problem.
       type: date
       options: []
       required: true
+    - id: 8
+      name: comments
+      label: Additional comments
+      hint: Optional. Add any other details that might help the IT team resolve the issue.
+      type: text
+      options: []
+      required: false

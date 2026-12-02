@@ -1,32 +1,31 @@
-# cultural_event_vendor_check_out_form - Help Guide
+# Cultural Event Vendor Check-Out Form — Help Guide
+
 ## Purpose
-This form is used by event organizers to collect payment details and event information from vendors after an event.
+Event organizers use this form to close out a vendor's account at the end of a cultural festival, market, or fair. It records the vendor's contact details, the final balance owed after booth fees and commissions, and how and when that balance will be paid. Staff complete one form per vendor during teardown so the finance team can reconcile payments before the event books are closed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the **Vendor Name**, which should be the name of the vendor you are checking out.
-2. Provide the **Vendor Email**, which is the contact email for the vendor.
-3. Enter the **Phone**, which is the contact phone number for the vendor.
-4. Select the **Payment Terms** that apply to the vendor, which can be 30 days, 60 days, or Net 30/60.
-5. Choose the **Payment Method(s)** used by the vendor (e.g., Bank Draft, Certified Check, Credit Card, PayPal).
-6. Enter the **Event Date**, which is the date of the event.
-7. Enter the **Amount Due**, which is the total amount the vendor needs to pay.
-8. Select the **Payment Status** of the vendor (e.g., Not Paid, Paid, Partially Paid).
-9. Add any additional **Notes** about the vendor or event.
-10. Enter the **Vendor Address**, which is the address of the vendor.
-11. Enter the **Event Name**, which is the name of the event.
+1. Enter the **Vendor Name** exactly as it appears on the signed vendor agreement.
+2. Provide the **Vendor Email** for the invoice and receipt, and a **Vendor Phone** for payment follow-up.
+3. Enter the **Event Name** and the **Event Date** (the last day the vendor operated).
+4. Select the agreed **Payment Terms** — when the balance is due (at check-out, Net 15, Net 30, or Net 60).
+5. Check every accepted **Payment Method** (cash, certified check, bank draft, credit card, PayPal).
+6. Enter the final **Amount Due** after booth fees, sales commissions, and credits.
+7. Record the current **Payment Status** so unpaid balances are visible at a glance.
+8. Add the vendor's mailing **Address**, then use **Notes** for damages, disputed charges, equipment returns, or anything agreed verbally at check-out.
 
 ## Field-by-Field Explanation
 
-* **Vendor Name** (`vendor_name`, text, required): Enter the name of the vendor.
-* **Vendor Email** (`contact_email`, email, required): Enter the contact email of the vendor.
-* **Phone** (`contact_phone`, text, required): Enter the contact phone number of the vendor.
-* **Payment Terms** (`payment_terms`, select_one, optional): Select the payment terms that apply to the vendor (e.g., 30 days, 60 days, Net 30/60).
-* **Payment Method** (`payment_method`, select_multiple, optional): Choose the payment method used by the vendor (e.g., Bank Draft, Certified Check, Credit Card, PayPal).
-* **Event Date** (`event_date`, date, required): Enter the date of the event.
-* **Amount Due** (`amount_due`, number, required): Enter the total amount due from the vendor.
-* **Payment Status** (`payment_status`, select_one, optional): Select the payment status of the vendor (e.g., Not Paid, Paid, Partially Paid).
-* **Notes** (`notes`, note, optional): Add any additional notes about the vendor or event.
-* **Vendor Address** (`vendor_address`, text, optional): Enter the address of the vendor.
-* **Event Name** (`event_name`, text, optional): Enter the name of the event.
+* **Vendor Name** (`vendor_name`, text, required): Legal or trading name of the vendor business.
+* **Vendor Email** (`contact_email`, email, optional): Where the invoice and receipt are sent.
+* **Vendor Phone** (`contact_phone`, text, optional): Daytime number for payment questions.
+* **Event Name** (`event_name`, text, required): The cultural event this check-out is part of.
+* **Event Date** (`event_date`, date, required): Final day of the vendor's participation.
+* **Payment Terms** (`payment_terms`, select_one, optional): Due-at-check-out or net-15/30/60 terms from the agreement.
+* **Payment Method** (`payment_method`, select_multiple, optional): All payment channels the vendor may use.
+* **Amount Due** (`amount_due`, number, required): Final balance in your local currency; enter 0 if fully settled on-site.
+* **Payment Status** (`payment_status`, select_one, optional): Not Paid, Partially Paid, or Paid In Full as of now.
+* **Vendor Address** (`vendor_address`, text, optional): Mailing address for receipts and next season's invite.
+* **Notes** (`notes`, text, optional): Damages, disputes, returned equipment, or verbal agreements worth recording.
+
+## Before Publishing
+This form records that money is owed — it does not process payment and must never collect card numbers or bank account details; settle those through your payment processor directly. Confirm the Amount Due against the signed agreement and any commission report before publishing each entry, since this figure drives the invoice. Decide who may edit Payment Status after submission, and set a retention period for vendor financial records consistent with your organization's accounting policy.

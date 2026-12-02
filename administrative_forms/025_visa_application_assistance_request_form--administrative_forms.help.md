@@ -1,39 +1,32 @@
-# visa-application-assistance-request-form - Help Guide
+# Visa Application Assistance Request Form - Help Guide
 ## Purpose
-The "Visa Application Assistance Request Form" is designed to gather information from users who need help with their visa application process. This form helps the support team understand your concerns and provide accurate assistance.
+The Visa Application Assistance Request Form lets applicants ask for help with a visa application. It is used by travelers, students, workers, or family members who need guidance, and it collects contact information, visa type and destination, travel purpose and timing, passport validity, and the specific assistance needed. The support team uses this information to provide a document checklist and tailored next steps.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide your name, email address, and phone number to ensure we can contact you to discuss your visa application.
-2. Select the correct category for your visa application.
-3. Specify which country you submitted your visa application from.
-4. State the reason for your visa application.
-5. Optionally, provide your passport expiration date, expiration year, and address.
+1. Enter your full name as on your passport, your email, phone, and nationality.
+2. Select the visa type, enter the destination country and where you will apply from, and describe your purpose of travel.
+3. Provide your intended travel date, passport expiration date, and mailing address if relevant.
+4. Check all assistance you need and add any deadlines or special circumstances, then submit.
 
 ## Field-by-Field Explanation
-### Applicant Info
-* **Applicant Info (id: 1)**: Please enter your full name as per your passport. This is to ensure that we contact you accurately.
-
-* **Category (id: 2)**: Select "visa" if you are seeking assistance with a visa application or "other" if you are seeking help with an alternative purpose (e.g., visa renewal).
-
-* **Visa Submitted From (id: 3)**: Select the country where you submitted your visa application. If it's not listed, please contact the support team for guidance.
-
-* **Visa Reason (id: 4)**: Explain the reason for your visa application. This will help the support team understand your concern.
-
-* **Email (id: 5)**: Enter your email address so we can contact you to discuss your visa application.
-
-* **Phone Number (id: 6)**: Enter your phone number so we can contact you to discuss your visa application.
-
-* **Passport Expiration Date (id: 7)**: If your passport is due to expire soon, please provide the date to help us assess the urgency of your request.
-
-* **Passport Expiration Month (id: 8)**: Enter the month of your passport expiration date. This will help us ensure that your passport is valid for travel.
-
-* **Passport Expiration Year (id: 9)**: Enter the year of your passport expiration date. This will help us assess the validity of your passport.
-
-* **Address (id: 10)**: If you are requesting help with a physical address, please provide it here.
+* **Full Name** (`full_name`, text, required): Exactly as on your passport.
+* **Email Address** (`email`, email, required): For guidance and follow-up.
+* **Phone Number** (`phone_number`, text, optional): Include country code.
+* **Nationality** (`nationality`, text, optional): Passport-issuing country.
+* **Visa Type Requested** (`visa_type`, select_one, required): Tourist/Visitor, Student, Work/Employment, Business, Family/Dependent, Transit, or Other.
+* **Destination Country** (`destination_country`, text, required): Where you intend to travel.
+* **Where Are You Applying From** (`application_location`, text, optional): Current country or city of submission.
+* **Purpose of Travel** (`travel_purpose`, text, required): Short reason for the trip.
+* **Intended Travel Date** (`intended_travel_date`, date, optional): Planned departure.
+* **Passport Expiration Date** (`passport_expiry_date`, date, optional): Single date field; check your data page.
+* **Current Mailing Address** (`current_address`, text, optional): For any mailed correspondence.
+* **Assistance Needed** (`assistance_needed`, select_multiple, optional): Document Checklist, Form Filling, Appointment, Interview Prep, Translation/Review, or Follow-Up.
+* **Additional Details** (`additional_details`, text, optional): Deadlines, prior refusals, or other context.
 
 ## Tips
-* If you are unsure about any of the fields, please contact the support team for guidance.
-* Please be as detailed and accurate as possible when filling out this form to ensure that we can provide the best assistance possible.
-* If you have any additional documentation or information that may aid in your application, please attach them to your request.
+* Enter your full name exactly as on your passport to avoid mismatched records.
+* If you have a prior visa refusal, mention the year and reason in Additional Details so guidance can address it.
+* Attach supporting documents only through the secure channel provided after submission — do not paste passport numbers into this form.
+
+## Before publishing
+This form provides general information and logistical help; it is not legal advice and does not guarantee visa issuance, which is decided solely by the consular authority. Do not imply a success rate or processing-time guarantee. Keep the visa-type list aligned with the destinations you actually support and link to the official embassy or consulate page for each. Treat personal data (passport dates, addresses, phone) as sensitive — limit access, encrypt in transit and at rest, and set a short retention period. Instruct staff to verify identity through official documents, not through this form alone, and never collect full passport numbers, payment card data, or biometrics here.

@@ -1,206 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_agent_service_experience_survey
+    title: Real Estate Agent Service Experience Survey
     pages:
     - id: 1
-      name: first_contact
-      label: First Contact
-      hint: null
+      name: first_contact_type
+      label: First Contact Type
+      hint: How did you first get in touch with the agent?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Phone Call
+      - Email
+      - Text Message
+      - In-Person Meeting
+      - Online Inquiry
+      - Referral
       required: false
     - id: 2
-      name: communication
-      label: Communication
-      hint: How did the real estate agent communicate with you?
-      type: text
-      options: []
+      name: communication_method
+      label: Communication Method
+      hint: Select all the ways the agent communicated with you.
+      type: select_multiple
+      options:
+      - Phone
+      - Email
+      - Text Message
+      - Video Call
+      - In-Person
       required: false
     - id: 3
+      name: response_time
+      label: Response Time
+      hint: How quickly did the agent respond to your questions or requests?
+      type: select_one
+      options:
+      - Same Day
+      - Within 24 Hours
+      - Within 2-3 Days
+      - Within a Week
+      - More Than a Week
+      required: true
+    - id: 4
       name: follow_up
       label: Follow-up
-      hint: null
+      hint: Did the agent follow up with you after your initial contact?
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 4
-      name: professionalism
-      label: Professionalism
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
+      name: follow_up_frequency
+      label: Follow-up Frequency
+      hint: How often did the agent check in with you during the process?
+      type: select_one
+      options:
+      - Once
+      - Weekly
+      - Every Couple of Weeks
+      - Monthly
+      - Rarely
+      required: false
+    - id: 6
       name: availability
       label: Availability
       hint: How available was the agent to address your needs?
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: response_time
-      label: Response Time
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: rating
-      label: Rating
-      hint: null
       type: select_one
       options:
+      - Excellent
       - Good
       - Fair
-      required: false
+      - Poor
+      required: true
+    - id: 7
+      name: professionalism
+      label: Professionalism
+      hint: How would you rate the agent's professionalism and knowledge?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 8
+      name: overall_rating
+      label: Overall Experience
+      hint: Overall, how satisfied were you with the agent's service?
+      type: select_one
+      options:
+      - Excellent
+      - Very Good
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 9
+      name: recommend
+      label: Recommend to Others
+      hint: Would you recommend this agent to a friend or family member?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      required: true
+    - id: 10
       name: comments
       label: Comments
-      hint: null
+      hint: Share any additional feedback about your experience with the agent.
       type: note
       options: []
       required: false
-    - id: 9
+    - id: 11
       name: email
       label: Email
-      hint: null
+      hint: Optional. Provide an email address if we may contact you about your feedback.
       type: email
       options: []
       required: false
-    - id: 10
+    - id: 12
       name: phone
       label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: follow_up_contacted
-      label: Follow-up Contacted
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: follow_up_time
-      label: Follow-up Time
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: follow_up_frequency
-      label: Follow-up Frequency
-      hint: How frequent were the follow-ups?
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: overall_experience
-      label: Overall Experience
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: first_contact_type
-      label: First Contact Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: follow_up_type
-      label: Follow-up Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: communication_method
-      label: Communication Method
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: follow_up_person
-      label: Follow-up Person
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: follow_up_time
-      label: Follow-up Time
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: follow_up_frequent
-      label: Follow-up Frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: contact_person_name
-      label: Contact Person Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: follow_up_person_name
-      label: Follow-up Person Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: communication_person
-      label: Communication Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: communication_person_name
-      label: Communication Person Name
-      hint: null
+      hint: Optional. Provide a phone number if we may contact you about your feedback.
       type: text
       options: []
       required: false

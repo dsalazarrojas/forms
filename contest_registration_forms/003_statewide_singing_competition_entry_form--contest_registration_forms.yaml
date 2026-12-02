@@ -1,92 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: statewide_singing_competition_entry_form
+    title: Statewide Singing Competition Entry Form
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
+      name: contestant_full_name
+      label: Contestant Full Name
+      hint: Your legal name for schedules, score sheets, and results listings.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: email
-      label: Email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: The address that receives your confirmed audition slot and all competition updates.
       type: email
       options: []
       required: true
-    - id: 5
-      name: phone
-      label: Phone
-      hint: null
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Called only if something changes on your audition day.
       type: text
       options: []
       required: false
-    - id: 6
-      name: performance_experience
-      label: Performance Experience
-      hint: null
-      type: note
+    - id: 4
+      name: mailing_address
+      label: Mailing Address
+      hint: Confirms you meet the state residency requirement and gives us where to send finalist materials.
+      type: text
       options: []
       required: true
-    - id: 7
-      name: singing_category
-      label: Singing Category
-      hint: null
+    - id: 5
+      name: age_division
+      label: Age Division
+      hint: Your age on the first day of competition determines your division.
       type: select_one
       options:
-      - category 1
-      - category 2
-      - category 3
+      - Junior Division, 12 and Under
+      - Teen Division, 13 to 17
+      - Adult Division, 18 to 59
+      - Senior Division, 60 and Over
+      required: true
+    - id: 6
+      name: singing_category
+      label: Singing Category
+      hint: The style you will compete in. Submit one entry per category if you want to compete more than once.
+      type: select_one
+      options:
+      - Pop
+      - Country
+      - Classical or Opera
+      - Musical Theatre
+      - R&B or Soul
+      - Folk or Acoustic
+      required: true
+    - id: 7
+      name: performance_experience
+      label: Performance Experience
+      hint: Training, choirs, bands, theater roles, or previous competitions. No minimum experience is required.
+      type: text
+      options: []
       required: true
     - id: 8
-      name: audition_date
-      label: Audition Date
-      hint: null
-      type: date
+      name: audition_song
+      label: Audition Song Title and Artist
+      hint: What you will sing at the audition. Check the published rules for song restrictions before choosing.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: audition_time
-      label: Audition Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: accompaniment
+      label: Accompaniment
+      hint: How your audition will be accompanied.
+      type: select_one
+      options:
+      - Backing Track
+      - Self-Accompanied
+      - House Accompanist Provided
+      - A Cappella
+      required: true
     - id: 10
-      name: submission_date
-      label: Submission Date
-      hint: null
+      name: preferred_audition_date
+      label: Preferred Audition Date
+      hint: Pick one of the published audition dates; your exact time slot is confirmed by email.
       type: date
       options: []
-      required: true
+      required: false
     - id: 11
-      name: form_submission
-      label: Form Submission
-      hint: null
-      type: note
-      options: []
-      required: true
+      name: preferred_time_window
+      label: Preferred Time Window
+      hint: Your general availability on audition day, used for scheduling.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - No Preference
+      required: false
     - id: 12
-      name: user_notes
-      label: User Notes
-      hint: null
-      type: note
+      name: accessibility_needs
+      label: Accessibility or Accommodation Needs
+      hint: Anything we should prepare at the venue, such as step-free access or a reserved seating area.
+      type: text
       options: []
       required: false
+    - id: 13
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: Required for contestants under 18. Your guardian also signs the waiver at check-in.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: rules_acceptance
+      label: Rules Acceptance
+      hint: Confirm before submitting.
+      type: select_one
+      options:
+      - I have read and accept the competition rules, including being photographed and recorded during the event
+      required: true

@@ -1,209 +1,191 @@
 inputSchema:
   type: object
   properties:
-    title: oprf_enrollment_form
+    title: OPRF Student and Program Enrollment Form
     pages:
     - id: 1
       name: student_name
       label: Student Name
-      hint: null
+      hint: Full legal name of the student being enrolled.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: student_dob
+      label: Date of Birth
+      hint: The student's date of birth, used to set up their enrollment record.
+      type: date
+      options: []
+      required: true
+    - id: 3
       name: grade_level
       label: Grade Level
-      hint: null
+      hint: Select the grade the student is entering.
       type: select_one
       options:
       - 9th
       - 10th
       - 11th
       - 12th
-      required: false
-    - id: 3
-      name: program_name
-      label: Program Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 4
       name: student_email
       label: Student Email
-      hint: null
+      hint: The student's email address, if they have one. Optional.
       type: email
       options: []
       required: false
     - id: 5
       name: student_phone
       label: Student Phone
-      hint: null
+      hint: A phone number where the student can be reached. Optional.
       type: text
       options: []
       required: false
     - id: 6
-      name: program_phone
-      label: Program Phone
-      hint: null
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: Name of the parent or guardian responsible for this student. Optional.
       type: text
       options: []
       required: false
     - id: 7
-      name: school_name
-      label: School Name
-      hint: null
-      type: text
+      name: parent_guardian_email
+      label: Parent or Guardian Email
+      hint: Email where enrollment updates can be sent. Optional.
+      type: email
       options: []
       required: false
     - id: 8
-      name: school_email
-      label: School Email
-      hint: null
-      type: email
+      name: parent_guardian_phone
+      label: Parent or Guardian Phone
+      hint: A phone number for the parent or guardian. Optional.
+      type: text
       options: []
       required: false
     - id: 9
-      name: school_phone
-      label: School Phone
-      hint: null
+      name: program_name
+      label: Program Name
+      hint: Name of the OPRF program the student is enrolling in.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: program_email
-      label: Program Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: program_website
-      label: Program Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: teacher_name
-      label: Teacher Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: teacher_phone
-      label: Teacher Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: school_address
-      label: School Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: teacher_email
-      label: Teacher Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: program_address
-      label: Program Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: grade_level
-      label: Teacher Grade Level
-      hint: null
-      type: select_one
-      options:
-      - Elementary
-      - Middle School
-      - High School
-      - College
-      required: false
-    - id: 18
       name: program_type
       label: Program Type
-      hint: null
+      hint: Select the type of program the student is enrolling in.
       type: select_one
       options:
       - Day School
       - Residential
       - Therapeutic
       - Other
+      required: true
+    - id: 11
+      name: program_phone
+      label: Program Phone
+      hint: Phone number for the program office. Optional.
+      type: text
+      options: []
       required: false
+    - id: 12
+      name: program_email
+      label: Program Email
+      hint: Email address for the program office. Optional.
+      type: email
+      options: []
+      required: false
+    - id: 13
+      name: program_website
+      label: Program Website
+      hint: Website for the program, if one is available. Optional.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: school_name
+      label: School Name
+      hint: The school that will oversee the student's enrollment. Optional.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: school_address
+      label: School Address
+      hint: Street address of the school. Optional.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: teacher_name
+      label: Teacher or Case Manager
+      hint: The student's teacher or case manager, if known. Optional.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: teacher_email
+      label: Teacher or Case Manager Email
+      hint: Email of the teacher or case manager. Optional.
+      type: email
+      options: []
+      required: false
+    - id: 18
+      name: entry_date
+      label: Program Entry Date
+      hint: The date the student's enrollment in the program begins.
+      type: date
+      options: []
+      required: true
     - id: 19
-      name: student_dob
-      label: Student DOB
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: student_doi
-      label: Student DOI
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
       name: student_gender
-      label: Student Gender
-      hint: null
+      label: Gender
+      hint: Optional. Select if you choose to share this information.
       type: select_one
       options:
       - Male
       - Female
       - Non-binary
+      - Prefer not to say
+      required: false
+    - id: 20
+      name: student_ethnicity
+      label: Ethnicity
+      hint: Optional. Shared only if you choose to disclose it; used for program record keeping.
+      type: select_one
+      options:
+      - Hispanic or Latino
+      - Not Hispanic or Latino
+      - Prefer not to say
+      required: false
+    - id: 21
+      name: student_race
+      label: Race
+      hint: Optional. Shared only if you choose to disclose it; used for program record keeping.
+      type: select_one
+      options:
+      - Asian
+      - Black or African American
+      - Native American or Alaska Native
+      - White
+      - Two or more races
+      - Prefer not to say
       required: false
     - id: 22
-      name: student_ethnicity
-      label: Student Ethnicity
-      hint: null
-      type: select_one
-      options:
-      - Asian
-      - Black or African American
-      - Hispanic or Latino
-      - Native American
-      - White
-      required: false
-    - id: 23
-      name: student_race
-      label: Student Race
-      hint: null
-      type: select_one
-      options:
-      - Asian
-      - Black or African American
-      - Hispanic or Latino
-      - Native American
-      - White
-      required: false
-    - id: 24
-      name: student_socioecon_status
-      label: Student Socioecon Status
-      hint: null
+      name: socioeconomic_status
+      label: Socioeconomic Status
+      hint: Optional. If disclosed, used to check eligibility for program assistance.
       type: select_one
       options:
       - Low-income
       - Middle income
       - Upper income
-      - Not Disclosed
+      - Not disclosed
       required: false
-    - id: 25
+    - id: 23
       name: student_notes
-      label: Student Notes
-      hint: null
+      label: Additional Notes
+      hint: Any additional information relevant to this enrollment.
       type: note
       options: []
       required: false

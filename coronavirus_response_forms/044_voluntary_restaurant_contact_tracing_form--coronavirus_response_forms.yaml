@@ -15,177 +15,86 @@ inputSchema:
     title: Voluntary Restaurant Contact Tracing Form
     pages:
     - id: 1
-      name: general_info
-      label: General Info
-      hint: null
+      name: guest_name
+      label: Your Full Name
+      hint: Enter your name so the restaurant can reach you if needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: employee_info
-      label: Employee Info
-      hint: null
-      type: text
+      name: guest_email
+      label: Email Address
+      hint: Enter the email where a possible exposure notice can be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: guest_phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached, if you prefer it over email.
       type: text
       options: []
       required: false
     - id: 4
-      name: health_info
-      label: Health Info
-      hint: null
-      type: text
+      name: guest_visit_date
+      label: Date You Visited
+      hint: Enter the date you visited the restaurant.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: exposure_info
-      label: Exposure Info
-      hint: null
-      type: text
+      name: guest_visit_time
+      label: Time You Visited
+      hint: Enter the time you arrived, so the visit window can be estimated.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_exposure_info
-      label: Contact Exposure Info
-      hint: null
-      type: text
+      name: party_size
+      label: Size of Your Party
+      hint: Enter how many people were in your group at the restaurant.
+      type: number
       options: []
       required: false
     - id: 7
-      name: travel_info
-      label: Travel Info
-      hint: null
+      name: table_area
+      label: Where You Sat
+      hint: Optional detail such as a table number or indoor versus outdoor seating.
       type: text
       options: []
       required: false
     - id: 8
-      name: other_health_info
-      label: Other Health Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: staff_or_guest
+      label: Guest or Employee
+      hint: Tell us whether you are a guest or an employee of the restaurant.
+      type: select_one
+      options:
+      - Guest
+      - Employee
+      required: true
     - id: 9
-      name: contact_other_health_info
-      label: Contact Other Health Info
-      hint: null
-      type: text
-      options: []
+      name: symptoms_present
+      label: Symptoms Since Your Visit
+      hint: Have you experienced any COVID-19 symptoms since your visit?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 10
-      name: employee_travel_info
-      label: Employee Travel Info
-      hint: null
-      type: text
-      options: []
+      name: tested_positive
+      label: Test Result Since Your Visit
+      hint: Have you tested positive for COVID-19 since your visit?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Tested
       required: false
     - id: 11
-      name: contact_travel_info
-      label: Contact Travel Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: employee_other_health_info
-      label: Employee Other Health Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: contact_other_health_info
-      label: Contact Other Health Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: employee_exposure_info
-      label: Employee Exposure Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: contact_exposure_info
-      label: Contact Exposure Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: other_exposure_info
-      label: Other Exposure Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_other_exposure_info
-      label: Contact Other Exposure Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: employee_contact_history
-      label: Employee Contact History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_contact_history
-      label: Contact Contact History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: employee_other_contacts
-      label: Employee Other Contacts
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_other_contacts
-      label: Contact Other Contacts
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: employee_travel_history
-      label: Employee Travel History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_travel_history
-      label: Contact Travel History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: employee_other_history
-      label: Employee Other History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: contact_other_history
-      label: Contact Other History
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details you think the restaurant should know.
       type: text
       options: []
       required: false

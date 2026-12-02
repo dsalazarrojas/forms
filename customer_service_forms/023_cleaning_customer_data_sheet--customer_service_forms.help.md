@@ -34,6 +34,7 @@ To complete this form, please follow these steps:
 * **Phone Number**: Enter your primary phone number.
 * **Alternate Contact Number**: Enter a secondary phone number, if applicable.
 * **Date Registered**: Specify when you first started using our services.
+* **Customer ID Number**: The identification number assigned to you in our system, if you already have one.
 * **Service Address**: Enter the address where cleaning is performed.
 * **City**: Enter the city or town where the service address is located.
 * **State**: Enter the state or province where the service address is located.
@@ -66,3 +67,6 @@ To complete this form, please follow these steps:
 * Double-check all fields for accuracy and completeness.
 * Ensure you provide all required information.
 * If you're unsure about any field, contact our support team for assistance.
+
+## Before Publishing
+This form collects personal data (contact details, address, household and health information, and access codes), so before publishing it, confirm your privacy policy covers this data and explain clearly to customers how their information will be stored, used, and shared. Access codes, key instructions, and security system details are sensitive — store them securely with restricted staff access, and tell customers how you protect this information. Health-related fields (allergies, sensitivities, mobility needs) are for service planning only and must not be used to make assumptions about a customer; state that they are optional and voluntary. If you send marketing communications based on the consent field, make sure your consent records and opt-out process comply with your local rules. Finally, confirm your billing and invoice setup works before collecting customer payment and invoice details.

@@ -1,30 +1,26 @@
-# environmental_education_volunteer_application_form - Help Guide
+# Environmental Education Volunteer Application Form
 
 ## Purpose
-This form is designed to gather information from potential volunteers who are interested in supporting our environmental education initiatives. By completing this form, you will be able to express your interests, availability, and experience, and we will use this information to match you with suitable volunteer roles.
 
-## How To Complete This Form
-To complete this form, simply follow the instructions below:
+This form is for people who want to volunteer with an environmental education program, whether helping with conservation work, teaching programs, outreach, or event support. It is filled out by the prospective volunteer and reviewed by the volunteer coordinator, who matches them with suitable roles. It collects contact details, volunteer interests, experience, availability, and a preferred location.
 
-1. Fill in your first and last name in the fields labeled "first_name" and "last_name" respectively.
-2. Enter your contact information in the field labeled "contact_number".
-3. Provide your email address (if applicable) in the field labeled "email".
-4. Select the volunteer opportunities that interest you in the field labeled "volunteer_interests".
-5. If you have relevant experience, enter the number of years you have been volunteering in the field labeled "years_experience".
-6. Select the dates you are available to volunteer in the field labeled "available_dates".
-7. Enter your preferred location for volunteering in the field labeled "location".
-8. Provide any additional notes or information about your volunteer experience and interests in the field labeled "notes".
-9. Finally, select how you would like to proceed with your application in the field labeled "submit".
+## Field guide
 
-## Field-by-Field Explanation
+- **First Name** — Required — your first name as it appears on your identification.
+- **Last Name** — Required — your last name.
+- **Contact Number** — Required — the phone number where we can reach you about opportunities.
+- **Email Address** — Required — the email where we will send updates about your application.
+- **Volunteer Interests** — Required — select the activities that interest you (conservation, education, outreach, administration, or events); choose more than one.
+- **Years of Experience** — Optional — the number of years you have volunteered, if any. Zero is fine.
+- **Availability** — Optional — the times you are usually available, such as weekday or weekend mornings and afternoons.
+- **Preferred Location** — Optional — the area, park, nature reserve, or community center where you would prefer to volunteer.
+- **Notes** — Optional — any relevant experience, skills, or questions for the volunteer team.
 
-* **First Name**: Enter your first name as it appears on your official identification documents.
-* **Last Name**: Enter your last name as it appears on your official identification documents.
-* **Contact Number**: Enter your phone number or other contact information where we can reach you.
-* **Email (optional)**: If you have a valid email address, enter it so we can contact you more efficiently.
-* **Volunteer Interests**: Select all the volunteer opportunities that interest you. This could be anything from conservation work to educational programs.
-* **Years Experience**: If you have experience volunteering, enter the number of years you have been volunteering. This helps us assess your level of experience and match you with suitable opportunities.
-* **Available Dates**: Select the dates when you are available to volunteer. Be as specific as possible so we can match you with suitable opportunities.
-* **Location**: Enter your preferred location for volunteering. This could be a specific park, nature reserve, or community center.
-* **Notes**: Provide any additional information about your volunteer experience, skills, or interests that would be helpful for us to know.
-* **Submit**: Select how you would like to proceed with your application. You can choose to submit your application, or request more information before proceeding.
+The required fields let the coordinator contact you and know which roles to suggest; the optional fields give context to make a better match. Be honest about your availability and experience so you are not over- or under-assigned.
+
+## Before publishing
+
+- Decide whether you need a background check for volunteers who will work with minors, and state that requirement before they apply so you do not collect more personal data than your program actually needs.
+- Publish your minimum age requirement and any physical demands for outdoor roles (for example, lifting or hiking) so applicants can self-select appropriately.
+- Confirm how volunteer data will be stored and who can access it, and tell applicants how their contact details will be used and whether they will be added to any mailing list.
+- If your program provides training or certificates, say so on the form, but do not imply that volunteering confers professional certifications unless your program actually issues them.

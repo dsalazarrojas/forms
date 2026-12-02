@@ -1,184 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: General Membership Form
+    title: General Membership Application
     pages:
     - id: 1
-      name: general_membership_form
-      label: general_membership_form
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: member_type
+      label: Membership Type
+      hint: Select the type of membership you are applying for.
+      type: select_one
+      options:
+      - Individual
+      - Business
+      - Nonprofit
+      - Student
+      - Other
+      required: true
     - id: 2
-      name: payment_details
-      label: payment_details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the full name of the person joining, or the primary contact for a business.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_information
-      label: contact_information
-      hint: null
+      name: business_name
+      label: Business or Organization Name
+      hint: Enter the business or organization name if you are applying on behalf of one.
       type: text
       options: []
       required: false
     - id: 4
-      name: payment_details
-      label: payment_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: additional_information
-      label: additional_information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: member_signature
-      label: member_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: member_signature_date
-      label: member_signature_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where membership notices and renewal reminders should be sent.
       type: email
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 5
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where the membership team can reach you.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: fax
-      label: fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 6
       name: address
-      label: address
-      hint: null
+      label: Street Address
+      hint: Enter the street address associated with the membership.
       type: text
       options: []
-      required: false
-    - id: 12
+      required: true
+    - id: 7
       name: city
-      label: city
-      hint: null
+      label: City
+      hint: Enter the city of the mailing address.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: state_province
+      label: State or Province
+      hint: Enter the state or province of the mailing address.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: zip_code
+      label: ZIP or Postal Code
+      hint: Enter the ZIP or postal code of the mailing address.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: membership_level
+      label: Membership Level
+      hint: Select the membership level you want, or choose Other if your organization uses a different tier.
+      type: select_one
+      options:
+      - Basic
+      - Standard
+      - Premium
+      - Student
+      - Other
+      required: true
+    - id: 11
+      name: payment_frequency
+      label: Payment Frequency
+      hint: Select how often the membership fee will be billed.
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Annually
+      required: true
+    - id: 12
+      name: additional_information
+      label: Additional Information
+      hint: Share anything else the membership team should know about your application.
       type: text
       options: []
       required: false
     - id: 13
-      name: state
-      label: state
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: agreement_acknowledgment
+      label: Acknowledgment
+      hint: Select each statement you agree to before submitting.
+      type: select_multiple
+      options:
+      - I agree to the membership terms and to pay the applicable membership fee.
+      - I confirm the contact information above is accurate.
+      required: true
     - id: 14
-      name: zip_code
-      label: zip_code
-      hint: null
+      name: member_signature
+      label: Applicant Signature
+      hint: Enter your typed full name as an electronic signature.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: payment_terms
-      label: payment_terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: payment_terms_date
-      label: payment_terms_date
-      hint: null
+      name: signature_date
+      label: Signature Date
+      hint: Select today's date as the date of your signature.
       type: date
       options: []
-      required: false
-    - id: 17
-      name: payment_terms_amount
-      label: payment_terms_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: payment_terms_fees
-      label: payment_terms_fees
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: payment_terms_frequency
-      label: payment_terms_frequency
-      hint: null
-      type: select_one
-      options:
-      - Weekly
-      - Bi-Weekly
-      - Monthly
-      - Bi-Monthly
       required: true
-    - id: 20
-      name: payment_terms_frequency_hint
-      label: payment_terms_frequency_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: payment_terms_note
-      label: payment_terms_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: payment_terms_note_hint
-      label: payment_terms_note_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: payment_terms_note_hint
-      label: payment_terms_note_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: payment_terms_terms_note
-      label: payment_terms_terms_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: payment_terms_terms_note_hint
-      label: payment_terms_terms_note_hint
-      hint: null
-      type: text
-      options: []
-      required: false

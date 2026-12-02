@@ -1,54 +1,30 @@
 # Transport Working Group Meeting Registration - Help Guide
 
 ## Purpose
-This form is intended to collect registration information from attendees for the Transport Working Group Meeting. It will help the organizers and attendees to have a better understanding of the session's schedule, preferences, and requirements.
+
+This form registers attendees for the Transport Working Group meeting so organizers can plan the session and catering. Attendees provide their name, email, and the organisation or role they represent, along with the transport topics they want the group to focus on. The transport and access needs field lets organizers arrange parking, step-free access, or other accommodations in advance.
 
 ## How To Complete This Form
 
-To complete this form, follow the steps below:
-
-1. **User Input Page (Page 1)**
-	* This page is used to collect general information from the attendees.
-	* Please fill in the required fields.
-2. **Session Preferences (Page 2)**
-	* Select your preferred session options from the dropdown menu.
-	* If you have any dietary restrictions or special requirements, please indicate them on this page.
-3. **Contact Information (Page 3)**
-	* Enter your contact information if you have not already done so.
-4. **Transport Preferences (Page 4)**
-	* Select your transport preferences for the meeting.
-	* If you have any additional transport requirements, please include them in the text box.
-5. **Session Details (Page 5)**
-	* Enter any additional session details or comments.
-6. **Session Policies (Page 6)**
-	* Review and agree to the session policies.
-7. **User Session Preferences (Page 7)**
-	* Select your user session preferences for the meeting.
-8. **Submit and Review (Page 8)**
-	* Review your form submission and make any necessary corrections before submitting it.
+1. Enter your full name and email address, plus your organisation and role if you have them.
+2. List the transport topics or agenda items you would most like the group to discuss.
+3. Note any dietary requirements for the meeting catering.
+4. Describe any transport or accessibility needs, such as parking or step-free access.
+5. Confirm you agree to the meeting's policies and submit.
 
 ## Field-by-Field Explanation
 
-* **User Input Page (Page 1)**
-	* **title**: The title of the form.
-	* **text**: A text field to collect general information from the attendees.
-* **Session Preferences (Page 2)**
-	* **Yes/No (Select Multiple)**: Choose whether you want to attend the session, participate in discussions, or both.
-* **Contact Information (Page 3)**
-	* **text**: A text field to enter your contact information.
-* **Transport Preferences (Page 4)**
-	* **text**: A text field to select your transport preferences.
-* **Session Details (Page 5)**
-	* **text**: A text field to enter any additional session details or comments.
-* **Session Policies (Page 6)**
-	* A text field to review and agree to the session policies.
-* **User Session Preferences (Page 7)**
-	* **Yes/No (Select One)**: Choose whether you want to attend the session, participate in discussions, or both.
-* **Submit and Review (Page 8)**
-	* A text field to submit and review your form submission.
+* **Transport Working Group Meeting Registration**: An introduction to the registration form — you will share your details, session interests, and access needs.
+* **Full Name**: Your full name.
+* **Email Address**: For the meeting confirmation and any updates.
+* **Organisation**: The organisation you represent at the working group.
+* **Role or Title**: Your role within your organisation, if relevant.
+* **Session Topics of Interest**: List the transport topics or agenda items you would most like the group to discuss.
+* **Dietary Requirements**: Any dietary needs for the catering provided at the meeting.
+* **Transport and Access Needs**: Tell us about any accessibility or transport needs, such as parking, step-free access, or accessible seating.
+* **Agree to Meeting Policies**: Confirm that you agree to the meeting's participation and recording policies.
+* **Additional Notes**: Anything else the organizers should know about your attendance.
 
-## Tips
+## Before Publishing
 
-* Make sure to fill in all required fields.
-* Review your form submission carefully before submitting it.
-* If you have any questions or concerns, contact the meeting organizers.
+Make sure the meeting date, time, and location shown to attendees match the actual meeting. If the meeting will be recorded, state that clearly in the policies and in the form so attendees can consent knowingly. Only collect transport and dietary details that the organizers will actually act on, and share attendee data only within the organizing team. Confirm you can deliver on any accessibility commitments you make in the access-needs question.

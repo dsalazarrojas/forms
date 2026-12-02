@@ -1,26 +1,26 @@
 inputSchema:
   type: object
   properties:
-    title: travel_client_registration_form
+    title: Travel Client Registration Form
     pages:
     - id: 1
       name: travel_client_info
-      label: client_info
-      hint: null
+      label: Traveler Full Name
+      hint: Your full legal name as it appears on your passport or government ID — airlines and cruise lines require an exact match.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_details
-      label: contact_details
-      hint: Contact details
+      label: Home Address
+      hint: Your full mailing address, including city, state or province, country, and postal code.
       type: text
       options: []
       required: false
     - id: 3
       name: arrival_info
-      label: arrival_info
-      hint: null
+      label: Arrival Method
+      hint: Select every mode of transport you will use to reach the destination (for example, Flying and then Driving) so transfers can be planned.
       type: select_multiple
       options:
       - Driving
@@ -31,43 +31,43 @@ inputSchema:
       required: true
     - id: 4
       name: air_travel
-      label: air_travel
-      hint: null
+      label: Air Travel Notes
+      hint: If flying, note your preferred airline and any seating, mobility, or dietary assistance you need.
       type: text
       options: []
       required: false
     - id: 5
       name: flight_details
-      label: flight_details
-      hint: null
+      label: Flight Details
+      hint: Flight number and scheduled arrival time for the flight landing closest to your check-in date, so pickup timing can be confirmed.
       type: text
       options: []
       required: false
     - id: 6
       name: cruise_details
-      label: cruise_details
-      hint: null
+      label: Cruise Details
+      hint: Cruise line and ship name, plus the port and date you disembark, if you are arriving by cruise.
       type: text
       options: []
       required: false
     - id: 7
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Booking confirmations and itinerary updates are sent here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 8
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: A mobile number we can reach during your trip, including country code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: travel_agency
-      label: travel_agency
-      hint: null
+      label: Booking Agency (If Applicable)
+      hint: Name of the travel agency or advisor who booked this trip, if you used one.
       type: text
       options: []
       required: false

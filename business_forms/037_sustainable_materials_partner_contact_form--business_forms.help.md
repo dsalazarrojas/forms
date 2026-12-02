@@ -1,44 +1,34 @@
 # Sustainable Materials Partner Contact Form - Help Guide
+
 ## Purpose
-This form is designed to collect contact information and preferences from partners who are interested in sustainability materials. It helps us understand their contact details, role, job functions, and location, allowing us to tailor our communication strategy and build relationships with them.
+
+This form initiates contact between organizations interested in sustainable materials partnerships — sourcing, supplying, co-developing, or aligning on standards. It is used by prospective partners to share who they are, what materials and collaboration type they are exploring, and how to follow up.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your name and company information in the "Partner Name", "Organization", and "Company" fields.
-2. Provide your email address in the "Email" field.
-3. Enter your phone number in the "Phone" field.
-4. Select your role from the "Role" field.
-5. Enter your job title in the "Job Title" field.
-6. Describe your department in the "Department" field.
-7. Enter your location in the "Location" field.
-8. Briefly describe your job functions in the "Job Functions" field.
-9. Write a brief description of your company in the "About Us" field.
-10. Answer the "Why Do You" field with a brief description of why you are interested in sustainability materials.
-11. Answer the "What Do You" field with a brief description of what you are looking for.
-12. Enter any other information you would like to share in the "What Else" field.
-13. Select your preferred contact method from the "Contact Preferences" field.
-14. Enter any other contact preferences in the "Other Contact" field.
-15. Indicate how often you would like to be followed up on in the "Follow-up" field.
-16. Select the frequency of follow-up from the "Follow-up Frequency" field.
-17. Enter any next steps or follow-up actions in the "Next Steps" field.
+Provide your name, organization, role, and contact details, then describe your partnership interest, the materials involved, and the project or goals behind the inquiry. Choose your preferred contact method and when you would like to be contacted. Keep descriptions concise but specific enough for the recipient to route your inquiry to the right team.
 
 ## Field-by-Field Explanation
-* **Partner Name** (`partner_name`, text, required): Enter your name.
-* **Organization** (`organization`, text, required): Enter your organization's name.
-* **Email** (`email`, email, required): Enter your email address.
-* **Phone** (`phone`, text, required): Enter your phone number.
-* **Role** (`role`, select_one, required): Select your role from the options provided.
-* **Job Title** (`job_title`, text, required): Enter your job title.
-* **Department** (`department`, text, required): Enter your department.
-* **Location** (`location`, text, required): Enter your location.
-* **Job Functions** (`job_functions`, text, required): Briefly describe your job functions.
-* **About Us** (`about_us`, note, required): Briefly describe your company.
-* **Why Do You** (`why_do_you`, text, required): Briefly describe why you are interested in sustainability materials.
-* **What Do You** (`what_do_you`, text, required): Briefly describe what you are looking for.
-* **What Else** (`what_else`, text, required): Enter any other information you would like to share.
-* **Contact Preferences** (`contact_preferences`, select_one, required): Select your preferred contact method.
-* **Other Contact** (`other_contact`, text, required): Enter any other contact preferences.
-* **Follow-up** (`follow_up`, select_one, required): Indicate whether you would like to be followed up on.
-* **Follow-up Frequency** (`follow_up_frequency`, select_multiple, required): Select the frequency of follow-up.
-* **Next Steps** (`next_steps`, text, required): Enter any next steps or follow-up actions.
+
+* **Your Full Name** (`full_name`, text, required): Contact person for this inquiry.
+* **Organization** (`organization`, text, required): Legal or commonly used name of your organization.
+* **Job Title** (`job_title`, text, required): Helps the recipient understand your decision authority and route the inquiry.
+* **Email Address** (`email`, email, required): Primary follow-up channel; use a work address you monitor.
+* **Phone Number** (`phone`, text, optional): Optional; include if you prefer a call or quick clarification.
+* **Organization Website** (`website`, text, optional): Lets the recipient verify your organization and prior sustainability work.
+* **Partnership Interest** (`partnership_interest`, select_one, required): Sourcing means you want to buy; Supplying means you offer materials; Joint Research is co-development; Certification is standards alignment.
+* **Materials of Interest** (`materials_of_interest`, select_multiple, required): Check all categories that apply to your inquiry.
+* **Project or Partnership Description** (`project_description`, text, required): 2-4 sentences on scope, volume, timeline, or intended use, e.g., "Seeking FSC-certified timber for a 200-unit housing project starting Q3."
+* **Sustainability Goals** (`sustainability_goals`, text, optional): Goals such as carbon reduction, circularity, or supplier diversity this partnership supports.
+* **Preferred Contact Method** (`contact_preference`, select_one, required): Email, phone, or either.
+* **Best Time to Follow Up** (`follow_up_timing`, select_one, optional): Helps the recipient prioritize and set expectations.
+
+## Before Publishing
+
+This is a general partnership inquiry form, not a procurement commitment, certification application, or binding agreement. Avoid language that guarantees partnership, pricing, or certification outcomes. Verify any sustainability claims you publish alongside the form (e.g., FSC or recycled-content statements) against current certifications, and do not imply third-party endorsement you do not hold. Inquiries may contain business-sensitive project details — limit access to staff who evaluate partnerships and handle contact data per your privacy policy. Confirm that follow-up timelines you promise in the form are ones your team can actually meet.
+
+## Tips
+
+* Be specific about materials and volumes — vague inquiries are slower to route.
+* Include a website or portfolio link so the recipient can quickly assess fit.
+* If you have a deadline, state it plainly in the project description.

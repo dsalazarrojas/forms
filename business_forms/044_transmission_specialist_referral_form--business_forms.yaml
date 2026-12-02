@@ -1,26 +1,26 @@
 inputSchema:
   type: object
   properties:
-    title: transmission_spezialist_referral_form
+    title: Transmission Specialist Referral Form
     pages:
     - id: 1
       name: client_name
-      label: Client Name
-      hint: null
+      label: Client Full Name
+      hint: Enter the vehicle owner's full name as it appears on the service record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_number
-      label: contact_number
-      hint: null
+      label: Contact Phone Number
+      hint: Best phone number to reach the client about the referral
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: vehicle_make
-      label: vehicle_make
-      hint: null
+      label: Vehicle Make
+      hint: Select the manufacturer of the vehicle needing service
       type: select_one
       options:
       - Honda
@@ -33,37 +33,36 @@ inputSchema:
       - Subaru
       - Kia
       - Mazda
-      required: false
+      - Other
+      required: true
     - id: 4
       name: vehicle_model
-      label: vehicle_model
-      hint: null
+      label: Vehicle Model
+      hint: Enter model and year, for example Civic 2019 or F-150 2021
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: transmission_problem
-      label: transmission_problem
-      hint: null
+      label: Transmission Symptom
+      hint: Choose the primary symptom the client is experiencing
       type: select_one
       options:
       - Low transmission fluid
       - Gear slipping
       - Leaking transmission fluid
-      - Grinding or grinding noises
-      - Slipping or slipping between gears
+      - Grinding noises when shifting
       - Vibration while driving
       - Vibration while shifting
-      - Noisy gears
+      - Delayed engagement
       - Loss of power
-      - Slipping
-      - Noisy transmission
       - No transmission engagement
-      required: false
+      - Other symptom
+      required: true
     - id: 6
       name: service_request
-      label: Service Request
-      hint: null
+      label: Service Requested
+      hint: Select all services the client is requesting from the specialist
       type: select_multiple
       options:
       - Automatic Transmission Repair
@@ -71,12 +70,13 @@ inputSchema:
       - Transmission Replacement
       - Transmission Maintenance
       - Transmission Fluid Replacement
-      - Other (Specify)
-      required: false
+      - Diagnostic Inspection Only
+      - Other (Specify in Notes)
+      required: true
     - id: 7
       name: transmission_specialist
-      label: transmission_specialist
-      hint: null
+      label: Previously Referred to a Specialist?
+      hint: Has this client been referred to a transmission specialist before?
       type: select_one
       options:
       - 'Yes'
@@ -84,36 +84,36 @@ inputSchema:
       required: false
     - id: 8
       name: transmission_specialist_phone
-      label: Transmission Specialist Phone
-      hint: null
+      label: Specialist Phone Number
+      hint: Phone number of the transmission specialist receiving the referral
       type: text
       options: []
       required: false
     - id: 9
       name: transmission_specialist_email
-      label: Transmission Specialist Email
-      hint: null
+      label: Specialist Email Address
+      hint: Email address of the transmission specialist for follow-up
       type: email
       options: []
       required: false
     - id: 10
       name: notes
-      label: Notes
-      hint: null
+      label: Additional Notes
+      hint: Include mileage, prior repairs, or details that help the specialist prepare
       type: note
       options: []
       required: false
     - id: 11
       name: date_submitted
-      label: Date Submitted
-      hint: null
+      label: Referral Date
+      hint: Date this referral was created
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
       name: time_submitted
-      label: Time Submitted
-      hint: null
+      label: Referral Time
+      hint: Time this referral was submitted
       type: time
       options: []
       required: false

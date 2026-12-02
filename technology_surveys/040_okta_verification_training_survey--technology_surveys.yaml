@@ -1,162 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: okta_verification_training_survey
+    title: Okta Verification Training Survey
     pages:
     - id: 1
-      name: training_quality
-      label: what_was_the_training_quality
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 2
-      name: training_clarity
-      label: how_clear_was_the_training
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 3
-      name: confidence_level
-      label: how_confident_did_you_feel_at_the_end
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
-    - id: 4
       name: participant_name
-      label: prophets_name
-      hint: null
-      type: note
+      label: Your name
+      hint: Optional. Enter your name if you would like to be identified.
+      type: text
       options: []
-      required: true
-    - id: 5
-      name: job_title
-      label: job_title
-      hint: null
+      required: false
+    - id: 2
+      name: participant_email
+      label: Your email address
+      hint: Optional. Enter your work email if you want to be contacted about your feedback.
+      type: email
+      options: []
+      required: false
+    - id: 3
+      name: participant_role
+      label: Your role
+      hint: Optional. Choose the role that best describes you.
       type: select_one
       options:
-      - option 1
-      - option 2
-      required: true
-    - id: 6
+      - IT Administrator
+      - Security Analyst
+      - Help Desk Support
+      - Manager
+      - Other
+      required: false
+    - id: 4
       name: department
-      label: department
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: true
-    - id: 7
-      name: supervisor_name
-      label: prophets_supervisor_name
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: true
-    - id: 8
-      name: supervisor_title
-      label: supervisor_title
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: true
-    - id: 9
-      name: okta_training
-      label: prophets_okta_training
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: true
-    - id: 10
-      name: training_length
-      label: training_length
-      hint: null
-      type: number
+      label: Your department
+      hint: Optional. Enter the department you work in.
+      type: text
       options: []
-      required: true
-    - id: 11
+      required: false
+    - id: 5
       name: session_date
-      label: training_session_date
-      hint: null
+      label: Training session date
+      hint: Choose the date the training session was held.
       type: date
       options: []
       required: true
-    - id: 12
-      name: prophets_email
-      label: prophets_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 13
-      name: prophets_phone
-      label: prophets_phone
-      hint: null
+    - id: 6
+      name: trainer_name
+      label: Trainer's name
+      hint: Optional. Enter the name of the trainer who led the session.
       type: text
       options: []
+      required: false
+    - id: 7
+      name: training_length
+      label: How long was the training session?
+      hint: Choose the option that best matches the session length.
+      type: select_one
+      options:
+      - Under 30 minutes
+      - 30 minutes to 1 hour
+      - 1 to 2 hours
+      - More than 2 hours
+      required: true
+    - id: 8
+      name: training_quality
+      label: How would you rate the overall quality of the training?
+      hint: Choose the rating that matches your experience.
+      type: select_one
+      options:
+      - Poor
+      - Fair
+      - Good
+      - Very good
+      - Excellent
+      required: true
+    - id: 9
+      name: training_clarity
+      label: How clear were the instructions and materials?
+      hint: Choose the rating that matches how easy the material was to follow.
+      type: select_one
+      options:
+      - Poor
+      - Fair
+      - Good
+      - Very good
+      - Excellent
+      required: true
+    - id: 10
+      name: confidence_level
+      label: How confident are you that you can now verify your identity with Okta?
+      hint: Choose the option that matches how confident you feel.
+      type: select_one
+      options:
+      - Not confident
+      - Slightly confident
+      - Somewhat confident
+      - Confident
+      - Very confident
+      required: true
+    - id: 11
+      name: verification_experience
+      label: Were you able to complete the Okta verification?
+      hint: Choose the option that best describes your experience.
+      type: select_one
+      options:
+      - Verified on first try
+      - Verified with help
+      - Not able to verify yet
+      required: true
+    - id: 12
+      name: stuck_points
+      label: Where did you get stuck, if anywhere?
+      hint: Optional. Describe any step that was hard to complete.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: recommend_likelihood
+      label: How likely are you to recommend this training to a colleague?
+      hint: Choose the option that best matches how likely you are to recommend it.
+      type: select_one
+      options:
+      - Not at all likely
+      - Slightly likely
+      - Somewhat likely
+      - Likely
+      - Extremely likely
       required: true
     - id: 14
-      name: prophets_comments
-      label: prophets_comments
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 15
-      name: okta_session_id
-      label: prophets_okta_session_id
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: true
-    - id: 16
-      name: session_notes
-      label: prophets_session_notes
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 17
-      name: training_notes
-      label: prophets_training_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: prophets_comments
-      label: prophets_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: okta_survey_id
-      label: prophets_okta_survey_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: okta_survey_id
-      label: prophets_okta_survey_id
-      hint: null
+      name: comments
+      label: Any other feedback about the training?
+      hint: Optional. Add any other comments or suggestions for improvement.
       type: text
       options: []
       required: false

@@ -1,28 +1,45 @@
-# lash_and_brow_tint_consent_form - Help Guide
+# Lash And Brow Tint Consent Form - Help Guide
+
 ## Purpose
-The lash and brow tint consent form is a document used to obtain consent from clients for lash and brow tinting services. It ensures that clients understand the procedures, risks, and potential outcomes involved in the process.
+
+Salon clients sign this form before receiving lash or brow tinting services. It records which treatments are booked, screens for dye allergies and recent eye procedures, and confirms whether the required patch test was completed. The technician keeps the signed copy on file as proof the client understood the treatment and agreed to it.
 
 ## How To Complete This Form
-1. Please answer all questions carefully, as they are all required unless marked as optional.
-2. Make sure to select all relevant services offered from the drop-down menu, as this will help us understand which services you would like to receive.
-3. Provide your contact information for us to reach you if any issues arise during the service.
+
+1. Enter your name and email, then select every service you are booking today.
+2. Complete the safety questions honestly: allergies, past reactions, recent eye procedures or pregnancy, and your patch test status.
+3. Select your consent choice, then sign and date on the day of your appointment.
 
 ## Field-by-Field Explanation
 
-* **Client Information (1)**: Enter your personal details, as you would typically do in a standard form submission.
-* **Services Offered (2)**: Select all the services you are interested in, which may include Lash and Brow Tinting and Other Services. This will help us understand what services you would like to receive.
-* **Consent (3)**: In this field, please provide your consent for the selected services. Type 'yes' or 'no' as a confirmation.
-* **Contact Details (4)**: Enter your contact details, including name, address, and phone number (if available), so we can contact you if any issues arise during or after the service.
-* **Emergency Contact (5)**: Please provide the name and contact information of your emergency contact, in case we need to reach them in case of an issue.
-* **Signature (6)**: This is a note field where you can enter your signature as a confirmation of your consent.
-* **Date (7)**: Enter the date you are providing consent for the selected services.
-* **Services Conducted (8)**: Select all the services you are interested in, which may include Lash and Brow Tinting and Other Services. This will help us understand which services you would like to receive.
-* **Date and Time (9)**: Enter the date and time you would like to receive the selected services.
-* **Services Touched (10)**: Enter any services that will be applied during the lash and brow tinting process (if applicable).
-* **Services Washed (10)**: Enter any services that will be washed during the lash and brow tinting process (if applicable).
-* **Services Applied (11)**: Enter any additional services applied during the lash and brow tinting process (if applicable).
+* **Client Name** (client_information, Text, required):
+	+ Enter your full name as the client receiving the service.
+* **Client Email** (client_email, Email, required):
+	+ Enter your email address for appointment confirmations and aftercare instructions.
+* **Services Requested** (services_offered, Select Multiple, required):
+	+ Tick every treatment you are booking, such as lash tint, brow tint, or a combined lift-and-tint.
+* **Allergy Declaration** (services_conducted, Text, required):
+	+ Describe any allergies, especially to hair dyes or latex, and any previous reaction to cosmetics. Write None if none apply.
+* **Recent Eye Procedures Or Pregnancy** (services_touched, Text, optional):
+	+ Mention recent lash or brow treatments, eye surgery, or pregnancy, since these can affect whether tinting is safe today.
+* **Patch Test Confirmation** (services_washed, Select One, required):
+	+ Confirm whether you completed a patch test at least 48 hours before this appointment.
+* **Treatment Consent** (consent, Select One, required):
+	+ Select "I consent" to confirm you understand the procedure, its risks, and the aftercare instructions.
+* **Emergency Contact** (emergency_contact, Text, optional):
+	+ Give the name and phone number of someone we can call in an emergency. Recommended but not required.
+* **Signature** (signature, Text, required):
+	+ Type your full name to sign this consent form.
+* **Date Of Service** (signature_date, Date, required):
+	+ Enter the date of your appointment, which is also the date you sign.
+* **Time Of Service** (signature_date_time, Time, required):
+	+ Enter the scheduled time of your appointment.
+* **Technician Notes** (services_applied, Text, optional):
+	+ Space for the technician to record products used, timings, and how the service went.
 
-**Tips**
+## Before Publishing
 
-* Make sure to review the form carefully before submission to ensure you understand what you are consenting to.
-* If you have any questions or concerns, please reach out to us so we can address them before proceeding with the service.
+- Require a patch test at least 48 hours before every first-time tint client, and refuse service when the confirmation above says Not completed without a documented exception.
+- This form supports informed consent but is not medical advice. A clear patch test does not guarantee no reaction will occur; instruct clients to seek medical attention if they experience swelling, burning, or irritation after the service.
+- Check your local council or state board rules on client records and licensing for tinting services, and keep signed forms for the required period.
+- Review the wording with your insurer so the consent aligns with your professional liability coverage.

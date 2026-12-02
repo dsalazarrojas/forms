@@ -4,94 +4,64 @@ inputSchema:
     title: Montessori School Class Enhancement Form
     pages:
     - id: 1
-      name: class_enhancement_form
-      label: Class Enhancement Form
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: class_enhancement_form_comments
-      label: Class Enhancement Form Comments
-      hint: null
+      name: submitter_name
+      label: Teacher Name
+      hint: Enter the name of the teacher or staff member submitting the suggestion.
       type: text
+      options: []
+      required: true
+    - id: 2
+      name: submitter_email
+      label: Email
+      hint: Enter an email address so the administration can follow up about the suggestion.
+      type: email
       options: []
       required: false
     - id: 3
-      name: teacher_name
-      label: Teacher
-      hint: Select a teacher
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: phone
+      label: Phone
+      hint: Enter a phone number if you prefer to be contacted by phone.
+      type: tel
+      options: []
       required: false
     - id: 4
-      name: teacher_name
-      label: Teacher
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: class_name
+      label: Class Name
+      hint: Enter the name of the Montessori class this suggestion is about.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: date
+      name: relevant_date
       label: Date
-      hint: null
+      hint: Enter the date the class took place or when the suggestion was observed.
       type: date
       options: []
       required: false
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: class_enhancement_form_comments
-      label: Class Enhancement Form Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: montessori_class_enhancement_form_category
-      label: Category
-      hint: null
+      name: enhancement_area
+      label: Enhancement Area
+      hint: Select the area of the classroom or curriculum the suggestion focuses on.
       type: select_one
       options:
-      - Feedback Forms
+      - Learning materials
+      - Classroom environment
+      - Curriculum and activities
+      - Parent communication
+      - Student support
       - Other
-      required: false
-    - id: 11
-      name: class_enhancement_form_description
-      label: Description
-      hint: null
+      required: true
+    - id: 7
+      name: suggestion_description
+      label: Suggestion Description
+      hint: Describe the enhancement you are suggesting and why it would help the class.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: class_enhancement_form_additional_comments
+      required: true
+    - id: 8
+      name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Add any other details or examples that support the suggestion.
       type: text
       options: []
       required: false

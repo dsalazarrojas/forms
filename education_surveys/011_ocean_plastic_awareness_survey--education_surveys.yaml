@@ -4,222 +4,119 @@ inputSchema:
     title: Ocean Plastic Awareness Survey
     pages:
     - id: 1
-      name: ocean_plastic_awareness_survey_form
-      label: What is ocean plastic pollution?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: ocean_plastic_awareness_survey_question1
-      label: How often do you think you go to the beach?
-      hint: null
+      name: heard_of_pollution
+      label: Have you heard about ocean plastic pollution?
+      hint: Let us know whether you are familiar with the issue.
       type: select_one
       options:
-      - Beaches in summer
-      - Beaches in winter
-      - Never
-      - Rarely
-      - Often
-      - Very often
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 2
+      name: knowledge_level
+      label: How much do you know about ocean plastic pollution?
+      hint: Choose the option that best matches your level of understanding.
+      type: select_one
+      options:
+      - A lot
+      - Some
+      - A little
+      - Nothing at all
+      required: true
     - id: 3
-      name: ocean_plastic_awareness_survey_question2
+      name: concern_level
       label: How concerned are you about ocean plastic pollution?
-      hint: null
-      type: select_multiple
+      hint: Select the answer that reflects how you feel.
+      type: select_one
       options:
       - Very concerned
       - Somewhat concerned
       - Not concerned
       - Not at all concerned
       - No opinion
-      required: false
+      required: true
     - id: 4
-      name: ocean_plastic_awareness_survey_question3
-      label: Have you heard about ocean plastic pollution?
-      hint: null
+      name: beach_frequency
+      label: How often do you visit the beach?
+      hint: Pick the option that best describes how often you go.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Never heard of it
+      - Often
+      - Sometimes
       - Rarely
-      - Not sure
-      required: false
+      - Never
+      required: true
     - id: 5
-      name: ocean_plastic_awareness_survey_form
-      label: What can you do to reduce ocean plastic pollution?
-      hint: null
+      name: reduce_actions
+      label: Which actions to reduce plastic do you already do?
+      hint: Choose all that apply to you.
+      type: select_multiple
+      options:
+      - Reusable water bottle
+      - Refuse single-use plastics
+      - Recycling
+      - Participating in cleanups
+      - None of these
+      required: false
+    - id: 6
+      name: learning_sources
+      label: Where did you learn about ocean plastic pollution?
+      hint: Choose all the places you have heard about it.
+      type: select_multiple
+      options:
+      - School
+      - News or media
+      - Social media
+      - Friends or family
+      - Documentaries
+      - Nowhere yet
+      required: false
+    - id: 7
+      name: tips
+      label: Do you have any tips for reducing ocean plastic pollution?
+      hint: Optional — share actions or habits that help reduce plastic waste.
       type: text
       options: []
       required: false
-    - id: 6
-      name: ocean_plastic_awareness_survey_question2
-      label: How will you reduce ocean plastic pollution?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: ocean_plastic_awareness_survey_question4
-      label: Do you have any ocean plastic pollution prevention tips?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 8
-      name: ocean_plastic_awareness_survey_question5
-      label: How can we improve the ocean plastic pollution awareness among children?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: improve_children
+      label: How can we improve awareness among children?
+      hint: Optional — share ideas such as school programs or beach cleanups.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: ocean_plastic_awareness_survey_question6
-      label: Would you like to receive ocean plastic pollution updates and resources?
-      hint: null
+      name: opt_in_updates
+      label: Would you like to receive ocean plastic updates and resources?
+      hint: Choose how you would like to stay informed, if at all.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Yes, via email
+      - 'Yes, via email'
       - No, not interested
       required: false
     - id: 10
-      name: ocean_plastic_awareness_survey_question7
-      label: Would you like to get involved in ocean plastic pollution activities?
-      hint: null
+      name: involvement_interest
+      label: Would you like to get involved in ocean plastic activities?
+      hint: Let us know how, if you are interested.
       type: select_one
       options:
-      - Yes, as a volunteer
-      - Yes, as an advocate
-      - Yes, by raising awareness
-      - 'False'
+      - 'Yes, as a volunteer'
+      - 'Yes, as an advocate'
+      - 'Yes, by raising awareness'
       - Not yet
       required: false
     - id: 11
-      name: ocean_plastic_awareness_survey_question8
-      label: What motivates you to reduce ocean plastic pollution?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: ocean_plastic_awareness_survey_question9
-      label: ocean_plastic_awareness_survey_question9
-      hint: null
+      name: age_group
+      label: What is your age group?
+      hint: Optional — helps us understand who is responding.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: ocean_plastic_awareness_survey_question10
-      label: ocean_plastic_awareness_survey_question10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: ocean_plastic_awareness_survey_question11
-      label: ocean_plastic_awareness_survey_question11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: ocean_plastic_awareness_survey_question12
-      label: ocean_plastic_awareness_survey_question12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: ocean_plastic_awareness_survey_question13
-      label: ocean_plastic_awareness_survey_question13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: ocean_plastic_awareness_survey_question14
-      label: ocean_plastic_awareness_survey_question14
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: ocean_plastic_awareness_survey_question15
-      label: ocean_plastic_awareness_survey_question15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: ocean_plastic_awareness_survey_question16
-      label: ocean_plastic_awareness_survey_question16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: ocean_plastic_awareness_survey_question17
-      label: ocean_plastic_awareness_survey_question17
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: ocean_plastic_awareness_survey_question18
-      label: ocean_plastic_awareness_survey_question18
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: ocean_plastic_awareness_survey_question19
-      label: ocean_plastic_awareness_survey_question19
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: ocean_plastic_awareness_survey_question20
-      label: ocean_plastic_awareness_survey_question20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: ocean_plastic_awareness_survey_question21
-      label: ocean_plastic_awareness_survey_question21
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: ocean_plastic_awareness_survey_question22
-      label: ocean_plastic_awareness_survey_question22
-      hint: null
-      type: text
-      options: []
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55 or older
+      - Prefer not to say
       required: false

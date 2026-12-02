@@ -1,38 +1,33 @@
-# programming_course_enrollment_form - Help Guide
+# Programming Course Enrollment Form - Help Guide
+
 ## Purpose
-This form is designed for course enrollment, allowing users to enroll in a programming course.
+
+This form enrolls a student in one of the programming courses offered by the training provider, from beginner Python to data structures and SQL. It is completed by the student themselves, or by a parent, counselor, or employer enrolling on their behalf. It collects the student's identity and contact details, the chosen course and preferred schedule, their self-assessed experience level, and the program year they are enrolling for.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your **first name** in the "first name" field.
-2. Fill in your **last name** in the "last name" field.
-3. Enter your **email** in the "email" field.
-4. Enter your **birth date** in the "birth date" field in the format MM/DD/YYYY.
-5. (Optional) Enter your **phone number** in the "phone number" field.
-6. Select the **course ID** for which you are enrolling.
-7. (Optional) Enter the **enrolled date** for which you are enrolling.
-8. Enter the **course name** for which you are enrolling.
-9. (Optional) Select the **student grade** for which you are enrolling.
-10. (Optional) Select the **enrolled by** option for which you are enrolling.
-11. Enter the **program year** for which you are enrolling.
-12. (Optional) Enter the **program name** for which you are enrolling.
+1. Enter your first name, last name, email address, and date of birth.
+2. Add a phone number if you want fast notice of schedule changes (recommended).
+3. Select the course you want under **Course Selection**.
+4. Choose your **Preferred Schedule** - weekday evenings, weekday mornings, weekends, or self-paced online.
+5. Rate your **Programming Experience Level** honestly so instructors can pace the class well.
+6. Say who is enrolling (**Enrolling As**), then enter the **Program Year** and any cohort or track name you were given.
+7. Submit the form and watch your email for confirmation and next steps.
 
 ## Field-by-Field Explanation
-* **First name**: This field is for your first name. Please fill in your first name.
-* **Last name**: This field is for your last name. Please fill in your last name.
-* **Email**: This field is for your email address. Please enter a valid email address.
-* **Birth date**: This field is for your birth date in the format MM/DD/YYYY.
-* **Phone number**: This field is optional and is for your phone number.
-* **Course ID**: This field is for selecting the ID of the course you are enrolling in.
-* **Enrolled date**: This field is optional and is for the date you are enrolling.
-* **Course name**: This field is for the name of the course you are enrolling in.
-* **Student grade**: This field is optional and is for your student grade level.
-* **Enrolled by**: This field is optional and is for selecting who you are enrolling with or by.
-* **Program year**: This field is required and is for the year of the program you are enrolling in.
-* **Program name**: This field is optional and is for the name of the program you are enrolling in.
 
-## Tips
-* Please ensure that all required fields are filled in before submitting the form.
-* If you are unsure about any field, you can refer to the course or program's documentation for more information.
-* Double-check your entries before submitting the form to avoid errors.
+*   **First Name / Last Name**: Your name as it should appear on the roster and certificate.
+*   **Email Address**: Required for your confirmation message, schedule, and course materials.
+*   **Date of Birth**: Confirms you meet any age requirements for the course.
+*   **Phone Number**: Optional; used for urgent class changes only.
+*   **Course Selection**: The specific course you are enrolling in - each has its own syllabus and prerequisites.
+*   **Enrollment Date**: When you submitted, useful if sections fill quickly.
+*   **Preferred Schedule**: Your attendance preference; the provider places you in the closest open section.
+*   **Programming Experience Level**: A self-assessment from complete beginner to advanced.
+*   **Enrolling As**: Whether you are enrolling yourself or doing so as a parent, counselor, or employer sponsor.
+*   **Program Year**: The academic year this enrollment belongs to.
+*   **Program or Cohort Name**: For students assigned to a named cohort or certificate track.
+
+## Before Publishing
+
+Keep the course list on this form in sync with your actual catalog - an option that leads nowhere frustrates applicants and creates manual cleanup. Before publishing, state clearly which courses have prerequisites, what the fees and refund/cancellation policy are, and how section placement is decided when a preferred schedule is full. If your program serves minors, link your guardian-consent and safeguarding policy from the confirmation page rather than relying on this form alone. Enrollment submissions contain contact details and birth dates, so describe where they are stored, who can access them, and when they are deleted.

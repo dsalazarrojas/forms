@@ -1,59 +1,44 @@
-# equipment_failure_incident_form - Help Guide
+# Equipment Failure Incident Report - Help Guide
+
 ## Purpose
-This form is designed to collect information about equipment failure incidents in a structured and organized manner.
+
+This form captures a single equipment failure incident for maintenance and safety follow-up. It is used by operators, technicians, supervisors, or anyone who witnesses a failure to document what happened, where and when it occurred, and how severe it is. The report creates a clear record that maintenance teams can use to investigate, repair, and prevent recurrence.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-*   Enter the incident details in the "Incident Details" field.
-*   Choose the type of equipment that failed in the "Equipment Type" field.
-*   Describe the failure in the "Failure Description" field (optional).
-*   Select the maintenance status of the equipment in the "Maintenance Status" field.
-*   Enter the date of the incident in the "Incident Date" field (optional).
-*   Enter the time of the incident in the "Incident Time" field (optional).
-*   Specify the location of the equipment in the "Equipment Location" field.
-*   Enter the name of the person who reported the incident in the "Reported By" field.
-*   Select the status of the incident in the "Incident Status" field.
-*   Choose the priority of the incident in the "Incident Priority" field.
-*   Select the category of the incident in the "Incident Category" field.
-*   Choose the subcategory of the incident in the "Incident Subcategory" field.
-*   Enter a detailed description of the incident in the "Incident Description" field.
-*   Enter the date the incident was reported in the "Incident Reported Date" field.
-*   Enter the serial number of the equipment in the "Equipment Serial Number" field.
-*   Enter a unique identifier for the incident in the "Incident ID" field.
-*   Enter the part number of the equipment in the "Equipment Part Number" field.
-*   Enter the model of the equipment in the "Equipment Model" field.
-*   Enter the date and time range of the incident in the "Incident Date Range" and "Incident Time Range" fields.
-*   Enter a status update for the incident in the "Incident Status Update" field.
-*   Enter a resolution for the incident in the "Incident Resolution" field.
-*   Enter the cause of the equipment failure in the "Equipment Failure Cause" field.
-*   Enter a description of the equipment failure in the "Equipment Failure Description" field.
-*   Choose the resolution status of the incident in the "Incident Resolution Status" field.
+1. Enter your name and the report date, then the date and time the failure occurred.
+2. Identify the equipment by name, model, serial number, and location.
+3. Describe the failure in detail and note any suspected cause.
+4. Assess severity, priority, and current status so the right team responds at the right urgency.
+5. Record immediate actions taken and any additional notes before submitting.
 
 ## Field-by-Field Explanation
 
-* **Incident Details** (1): This is the main section for entering the incident details.
-* **Equipment Type** (2): Choose the type of equipment that failed.
-* **Failure Description** (3): Describe the failure in detail (optional).
-* **Maintenance Status** (4): Select the maintenance status of the equipment.
-* **Incident Date** (5): Enter the date of the incident (optional).
-* **Incident Time** (6): Enter the time of the incident (optional).
-* **Equipment Location** (7): Specify the location of the equipment.
-* **Reported By** (8): Enter the name of the person who reported the incident.
-* **Incident Status** (9): Choose the status of the incident.
-* **Incident Priority** (10): Choose the priority of the incident.
-* **Incident Category** (11): Choose the category of the incident.
-* **Incident Subcategory** (12): Choose the subcategory of the incident.
-* **Incident Description** (13): Enter a detailed description of the incident.
-* **Incident Reported Date** (14): Enter the date the incident was reported.
-* **Equipment Serial Number** (15): Enter the serial number of the equipment.
-* **Incident ID** (16): Enter a unique identifier for the incident.
-* **Equipment Part Number** (17): Enter the part number of the equipment.
-* **Equipment Model** (18): Enter the model of the equipment.
-* **Incident Date Range** (19): Enter the date range of the incident.
-* **Incident Time Range** (20): Enter the time range of the incident.
-* **Incident Status Update** (21): Enter a status update for the incident.
-* **Incident Resolution** (22): Enter a resolution for the incident.
-* **Equipment Failure Cause** (23): Enter the cause of the equipment failure.
-* **Equipment Failure Description** (24): Enter a description of the equipment failure.
-* **Incident Resolution Status** (25): Choose the resolution status of the incident.
+* **Reported By** (`reporter_name`, text, required): Person submitting the report.
+* **Report Date** (`report_date`, date, required): When you file the report.
+* **Incident Date** (`incident_date`, date, required): When the failure happened.
+* **Incident Time** (`incident_time`, time, optional): Approximate time of failure.
+* **Equipment Name** (`equipment_name`, text, required): Name or description of the equipment.
+* **Equipment Model** (`equipment_model`, text, optional): Model designation.
+* **Equipment Serial Number** (`equipment_serial`, text, optional): Serial from the nameplate.
+* **Equipment Location** (`equipment_location`, text, required): Where the equipment is located.
+* **Failure Description** (`failure_description`, text, required): What failed and what the equipment was doing.
+* **Suspected Cause** (`failure_cause`, text, optional): Your best assessment, or Unknown.
+* **Severity** (`incident_severity`, select_one, required): Impact of the failure.
+* **Priority for Response** (`incident_priority`, select_one, required): Urgency for follow-up.
+* **Current Status** (`incident_status`, select_one, required): Present state of the incident.
+* **Immediate Actions Taken** (`actions_taken`, text, optional): Containment or safety steps.
+* **Additional Notes** (`additional_notes`, text, optional): Photos, witnesses, or extra context.
+
+## Tips
+
+* Report promptly — details fade quickly, and early reporting helps prevent secondary damage.
+* Be factual: describe what you observed rather than diagnosing the root cause; the maintenance team will determine that.
+* One incident per form — do not bundle multiple failures.
+
+## Before publishing
+
+* This is an incident reporting tool, not a root-cause analysis or safety certification. Link it to your formal investigation and work-order process rather than treating the form itself as resolution.
+* Make clear that immediate safety hazards should be reported by phone or emergency channel first; a form submission does not substitute for an urgent verbal report.
+* Restrict access to incident reports — they may contain sensitive operational or safety information — and retain them per your safety and equipment-history policy.
+* Review the severity and priority options against your actual escalation matrix so responders know what each level triggers.

@@ -1,99 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: Painting, Quote And Estimation Form
+    title: Painting Quote and Estimation Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: email
+      label: Email Address
+      hint: Enter your email address so we can send you the completed quote.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you about the project.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: preferred_contact_time
       label: Preferred Contact Time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: project_details
-      label: Project Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: service_details
-      label: Service Details
-      hint: null
-      type: text
-      options: []
+      hint: Select the time of day that works best for us to call you.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
       required: false
     - id: 5
       name: project_type
       label: Project Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      hint: Select the type of painting project you need quoted.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: output_file
-      label: Output File
-      hint: null
+      - Interior painting
+      - Exterior painting
+      - Both interior and exterior
+      - Commercial property
+      - Other
+      required: true
+    - id: 6
+      name: property_address
+      label: Property Address
+      hint: Enter the full address of the property to be painted.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: rooms_or_areas
+      label: Rooms or Areas to Paint
+      hint: List the rooms or areas to be painted, for example living room, hallway,
+        and trim.
       type: text
       options: []
       required: false
-    - id: 9
-      name: form_id
-      label: Form ID
-      hint: null
+    - id: 8
+      name: approximate_size
+      label: Approximate Area to Paint
+      hint: Enter the approximate square footage to be painted, if known.
       type: number
       options: []
       required: false
+    - id: 9
+      name: service_details
+      label: Scope of Work
+      hint: Describe the scope of work, such as preparation, priming, number of coats,
+        or minor repairs needed.
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: category
-      label: Category
-      hint: null
+      name: project_timeline
+      label: Expected Timeline
+      hint: Select when you would like the project to begin.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Within 1 month
+      - 1 to 3 months
+      - 3 to 6 months
+      - Just exploring
       required: false
     - id: 11
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else the estimator should know, such as access issues or paint
+        preferences.
+      type: text
+      options: []
       required: false

@@ -32,6 +32,64 @@
     };
   }
 
+  // Keep fixed and calculated prices mutually exclusive. In particular, an
+  // empty number input must remove the amount instead of serializing 0.
+  function setPaymentPricing(question, mode, rawValue) {
+    const target = question && typeof question === 'object' ? question : {};
+    const payment = { ...(target.payment || {}) };
+    const value = String(rawValue == null ? '' : rawValue).trim();
+    if (mode === 'amount') {
+      delete payment.amount_expression;
+      delete payment.amount_minor;
+      if (!value) delete payment.amount;
+      else if (Number.isFinite(Number(value))) payment.amount = Number(value);
+      else delete payment.amount;
+    } else if (mode === 'expression') {
+      delete payment.amount;
+      delete payment.amount_minor;
+      if (value) payment.amount_expression = value;
+      else delete payment.amount_expression;
+    }
+    target.payment = payment;
+    return target;
+  }
+
+  function validatePaymentQuestions(questions) {
+    const list = Array.isArray(questions) ? questions : [];
+    const paymentIndexes = list.map((question, index) => question?.type === 'payment' ? index : -1).filter(index => index >= 0);
+    const fieldErrors = {};
+    const issues = [];
+    const addIssue = (index, key, message) => {
+      fieldErrors[index] = fieldErrors[index] || {};
+      fieldErrors[index][key] = message;
+      if (!issues.includes(message)) issues.push(message);
+    };
+
+    if (paymentIndexes.length > 1) {
+      paymentIndexes.forEach(index => addIssue(index, 'payment', 'Use exactly one payment question per form.'));
+    }
+    const uploadIndexes = list.map((question, index) => ['file', 'image', 'audio', 'video'].includes(question?.type) ? index : -1).filter(index => index >= 0);
+    if (paymentIndexes.length && uploadIndexes.length) {
+      const message = 'Payment forms cannot include file, image, audio, or video upload questions.';
+      paymentIndexes.concat(uploadIndexes).forEach(index => addIssue(index, 'payment', message));
+    }
+    paymentIndexes.forEach(index => {
+      const payment = list[index]?.payment || {};
+      const currency = String(payment.currency || '').trim();
+      if (!/^[a-z]{3}$/i.test(currency)) {
+        addIssue(index, 'payment', 'Payment currency must be a three-letter ISO 4217 code.');
+      }
+      const fixedValue = payment.amount_minor ?? payment.amount;
+      const hasFixed = fixedValue !== undefined && fixedValue !== null && String(fixedValue).trim() !== ''
+        && Number.isFinite(Number(fixedValue)) && Number(fixedValue) > 0;
+      const expression = String(payment.amount_expression || '').trim();
+      if (hasFixed === Boolean(expression)) {
+        addIssue(index, 'payment', 'Choose exactly one positive fixed amount or calculated amount expression.');
+      }
+    });
+    return { issues, fieldErrors };
+  }
+
   class FormEditor {
     constructor(options) {
       this.options = options || {};
@@ -269,6 +327,21 @@
       return Array.isArray(this.form.questions) ? this.form.questions.length : 0;
     }
 
+    focusQuestion(index) {
+      const questionIndex = Number(index);
+      const card = this.container.querySelector(`[data-question-index="${questionIndex}"]`);
+      const labelInput = this.container.querySelector(`[data-role="question-label"][data-question-index="${questionIndex}"]`);
+      if (!card) return false;
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      card.classList.add('ring-2', 'ring-primary', 'ring-offset-2');
+      window.setTimeout(() => card.classList.remove('ring-2', 'ring-primary', 'ring-offset-2'), 1800);
+      if (labelInput) {
+        labelInput.focus();
+        labelInput.select();
+      }
+      return true;
+    }
+
     getDownloadName() {
       return typeof this.options.getDownloadName === 'function'
         ? this.options.getDownloadName()
@@ -298,7 +371,7 @@
           saving: ['Saving…', `${badgeClasses} bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300`],
           saved: ['Saved', `${badgeClasses} bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300`],
           failed: ['Save failed', `${badgeClasses} bg-red-100 text-red-700 dark:bg-red-500/20 dark:text-red-300`],
-          idle: ['Applied state', `${badgeClasses} bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300`]
+          idle: ['Up to date', `${badgeClasses} bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300`]
         };
         const [label, className] = states[this.autosaveState] || states.idle;
         dirtyEl.textContent = label;
@@ -427,6 +500,14 @@
         fieldErrors.questions[index] = questionErrors;
       });
 
+      const paymentValidation = validatePaymentQuestions(this.form.questions);
+      paymentValidation.issues.forEach(issue => {
+        if (!issues.includes(issue)) issues.push(issue);
+      });
+      Object.entries(paymentValidation.fieldErrors).forEach(([index, errors]) => {
+        fieldErrors.questions[index] = { ...(fieldErrors.questions[index] || {}), ...errors };
+      });
+
       if (window.GICExpr) {
         const expressionValidation = window.GICExpr.validateExpressions(this.form.questions);
         for (const error of expressionValidation.errors) {
@@ -464,6 +545,15 @@
           issues.push('Redirect delay must be between 1 and 30 seconds.');
         }
       }
+      if (settings.stripe_payment_link) {
+        try {
+          const url = new URL(settings.stripe_payment_link);
+          if (url.protocol !== 'https:' || url.hostname !== 'buy.stripe.com') throw new Error('unsupported Stripe URL');
+        } catch (_) {
+          fieldErrors.settings.stripe_payment_link = 'Use a Stripe Payment Link beginning with https://buy.stripe.com/.';
+          issues.push('Stripe payment link must be a valid buy.stripe.com URL.');
+        }
+      }
       if (settings.notify_owner_email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(settings.notify_owner_email))) {
         fieldErrors.settings.notify_owner_email = 'Enter a valid email address.';
         issues.push('Owner notification email is invalid.');
@@ -495,6 +585,7 @@
         const optionsError = card.querySelector('[data-error-for="options"]');
         const visibleWhenError = card.querySelector('[data-error-for="visible_when"]');
         const calculateError = card.querySelector('[data-error-for="calculate"]');
+        const paymentError = card.querySelector('[data-error-for="payment"]');
 
         if (labelError) {
           labelError.textContent = errors.label || '';
@@ -519,9 +610,13 @@
           calculateError.textContent = errors.calculate || '';
           calculateError.classList.toggle('hidden', !errors.calculate);
         }
+        if (paymentError) {
+          paymentError.textContent = errors.payment || '';
+          paymentError.classList.toggle('hidden', !errors.payment);
+        }
 
-        card.classList.toggle('border-red-300', Boolean(errors.label || errors.name || errors.options || errors.visible_when || errors.calculate));
-        card.classList.toggle('dark:border-red-700', Boolean(errors.label || errors.name || errors.options || errors.visible_when || errors.calculate));
+        card.classList.toggle('border-red-300', Boolean(errors.label || errors.name || errors.options || errors.visible_when || errors.calculate || errors.payment));
+        card.classList.toggle('dark:border-red-700', Boolean(errors.label || errors.name || errors.options || errors.visible_when || errors.calculate || errors.payment));
       });
 
       Object.entries(validation.fieldErrors.settings || {}).forEach(([key, message]) => {
@@ -544,7 +639,7 @@
         } else {
           summary.innerHTML = `
             <div class="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-700 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-300">
-              Ready to apply. The current questionnaire matches the shared schema.
+              Ready to publish. The current questionnaire matches the shared schema.
             </div>`;
         }
       }
@@ -814,6 +909,22 @@
                 <input type="text" class="preview-input" data-role="question-calculate" data-question-index="${index}" value="${escapeHtml(question.calculate || '')}" placeholder="unit_price * quantity">
                 <p data-error-for="calculate" class="mt-1 text-xs text-red-500 ${errors.calculate ? '' : 'hidden'}">${escapeHtml(errors.calculate || '')}</p>
               </div>
+              ${question.type === 'payment' ? `<div class="md:col-span-2 rounded-xl border border-amber-200 bg-amber-50 p-4 dark:border-amber-900/60 dark:bg-amber-950/20">
+                <p class="mb-3 text-sm font-semibold text-amber-900 dark:text-amber-100">Hosted Stripe Checkout</p>
+                <div class="grid gap-3 md:grid-cols-3">
+                  <label class="text-sm text-slate-700 dark:text-slate-300">Fixed amount (major units)
+                    <input type="number" min="0.001" step="any" class="preview-input mt-1" data-role="question-payment-amount" data-question-index="${index}" value="${escapeHtml(question.payment?.amount ?? '')}" placeholder="19.99">
+                  </label>
+                  <label class="text-sm text-slate-700 dark:text-slate-300">ISO currency
+                    <input type="text" maxlength="3" class="preview-input mt-1 uppercase" data-role="question-payment-currency" data-question-index="${index}" value="${escapeHtml(question.payment?.currency || 'usd')}" placeholder="usd">
+                  </label>
+                  <label class="text-sm text-slate-700 dark:text-slate-300">Calculated amount expression (optional)
+                    <input type="text" class="preview-input mt-1" data-role="question-payment-expression" data-question-index="${index}" value="${escapeHtml(question.payment?.amount_expression || '')}" placeholder="unit_price * quantity">
+                  </label>
+                </div>
+                <p data-error-for="payment" class="mt-2 text-xs text-red-600 dark:text-red-400 ${errors.payment ? '' : 'hidden'}">${escapeHtml(errors.payment || '')}</p>
+                <p class="mt-2 text-xs text-slate-600 dark:text-slate-400">Respondents are redirected to Stripe Checkout; card details never enter GIC Forms.</p>
+              </div>` : ''}
               <label class="inline-flex items-center gap-3 rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 dark:border-slate-700 dark:text-slate-200">
                 <input type="checkbox" data-role="question-required" data-question-index="${index}" ${question.required ? 'checked' : ''} style="accent-color:#ec5b13;">
                 Required response
@@ -870,6 +981,10 @@
 
       this.container.innerHTML = `
         <div class="max-w-5xl mx-auto space-y-6">
+          <div>
+            <h1 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Edit Form</h1>
+            <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Update the title and questions here. Changes appear in Preview automatically.</p>
+          </div>
           <section class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
             <div class="flex flex-col gap-4">
               <div class="flex flex-wrap gap-2">
@@ -882,38 +997,30 @@
                   <span class="material-symbols-outlined text-[18px]">check_circle</span>
                   Apply Changes
                 </button>` : `
-                <button type="button" data-action="apply" class="${BUTTON_PRIMARY}">
-                  <span class="material-symbols-outlined text-[18px]">check_circle</span>
-                  Apply Changes
-                </button>
-                <button type="button" data-action="add-question" class="${BUTTON_OUTLINE}">
+                <button type="button" data-action="add-question" class="${BUTTON_PRIMARY}">
                   <span class="material-symbols-outlined text-[18px]">add_circle</span>
                   Add Question
                 </button>
-                <button type="button" data-action="import-clipboard" class="${BUTTON_OUTLINE}">
-                  <span class="material-symbols-outlined text-[18px]">assignment_returned</span>
-                  Paste YAML
-                </button>
-                <button type="button" data-action="copy-yaml" class="${BUTTON_OUTLINE}">
-                  <span class="material-symbols-outlined text-[18px]">content_copy</span>
-                  Copy YAML
-                </button>
-                <button type="button" data-action="download-yaml" class="${BUTTON_OUTLINE}">
-                  <span class="material-symbols-outlined text-[18px]">download</span>
-                  Download YAML
-                </button>
-                <button type="button" data-action="edit-yaml" class="${BUTTON_OUTLINE}">
-                  <span class="material-symbols-outlined text-[18px]">code</span>
-                  Edit YAML
-                </button>
                 <button type="button" data-action="save-current-form" class="${BUTTON_OUTLINE}">
                   <span class="material-symbols-outlined text-[18px]">save</span>
-                  Save Current Form
-                </button>`}
+                  Save to My Forms
+                </button>
+                <details class="relative">
+                  <summary class="${BUTTON_OUTLINE} cursor-pointer list-none">
+                    <span class="material-symbols-outlined text-[18px]">more_horiz</span>
+                    More
+                  </summary>
+                  <div class="absolute right-0 z-20 mt-2 flex min-w-52 flex-col gap-1 rounded-xl border border-slate-200 bg-white p-2 shadow-xl dark:border-slate-700 dark:bg-slate-900">
+                    <button type="button" data-action="import-clipboard" class="${BUTTON_OUTLINE}"><span class="material-symbols-outlined text-[18px]">assignment_returned</span>Paste YAML</button>
+                    <button type="button" data-action="copy-yaml" class="${BUTTON_OUTLINE}"><span class="material-symbols-outlined text-[18px]">content_copy</span>Copy YAML</button>
+                    <button type="button" data-action="download-yaml" class="${BUTTON_OUTLINE}"><span class="material-symbols-outlined text-[18px]">download</span>Download YAML</button>
+                    <button type="button" data-action="edit-yaml" class="${BUTTON_OUTLINE}"><span class="material-symbols-outlined text-[18px]">code</span>Edit YAML</button>
+                  </div>
+                </details>`}
               </div>
 
               <div class="flex flex-wrap items-center gap-2 text-xs">
-                <span data-editor-dirty class="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-semibold text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300">Applied state</span>
+                <span data-editor-dirty class="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-semibold text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300">Up to date</span>
                 <span data-editor-count class="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2.5 py-1 font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">${this.getQuestionCount()} question${this.getQuestionCount() === 1 ? '' : 's'}</span>
                 <button type="button" data-action="toggle-advanced" class="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold ${this.showAdvanced ? 'bg-primary text-white' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'}">${this.showAdvanced ? 'Hide advanced fields' : 'Show advanced fields'}</button>
               </div>
@@ -935,12 +1042,12 @@
           </section>` : `
           <div data-validation-summary></div>
 
-          <section class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-            <div class="mb-4">
-              <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Form settings</h2>
-              <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Control when the form closes and what respondents see after submitting.</p>
-            </div>
-            <div class="grid gap-4 md:grid-cols-2">
+          <details class="group rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-3 p-5">
+              <span><span class="block text-base font-semibold text-slate-900 dark:text-slate-100">Form settings</span><span class="mt-1 block text-sm text-slate-500 dark:text-slate-400">Limits, redirects, notifications, and thank-you message.</span></span>
+              <span class="material-symbols-outlined text-slate-400 transition-transform group-open:rotate-180">expand_more</span>
+            </summary>
+            <div class="grid gap-4 border-t border-slate-200 p-5 md:grid-cols-2 dark:border-slate-800">
               <div>
                 <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Close accepting responses at</label>
                 <input type="text" class="preview-input" data-role="setting-close_at" value="${escapeHtml(settings.close_at || '')}" placeholder="2026-12-31T23:59:00Z">
@@ -973,11 +1080,17 @@
                 <p data-error-for="setting-notify_owner_email" class="mt-1 text-xs text-red-500 ${validation.fieldErrors.settings.notify_owner_email ? '' : 'hidden'}">${escapeHtml(validation.fieldErrors.settings.notify_owner_email || '')}</p>
               </div>
               <div class="md:col-span-2">
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Stripe Payment Link <span class="font-normal text-slate-400">(optional)</span></label>
+                <input type="url" class="preview-input" data-role="setting-stripe_payment_link" value="${escapeHtml(settings.stripe_payment_link || '')}" placeholder="https://buy.stripe.com/…">
+                <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Respondents pay on Stripe’s hosted checkout. Card details never pass through this form.</p>
+                <p data-error-for="setting-stripe_payment_link" class="mt-1 text-xs text-red-500 ${validation.fieldErrors.settings.stripe_payment_link ? '' : 'hidden'}">${escapeHtml(validation.fieldErrors.settings.stripe_payment_link || '')}</p>
+              </div>
+              <div class="md:col-span-2">
                 <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Thank-you message</label>
                 <textarea class="preview-input min-h-24" data-role="setting-thank_you_message" placeholder="Optional message shown after submission">${escapeHtml(settings.thank_you_message || '')}</textarea>
               </div>
             </div>
-          </section>
+          </details>
 
           <section class="space-y-4">
             ${this.form.questions.length ? this.form.questions.map((question, index) => this.renderQuestion(question, index, validation)).join('') : emptyState}
@@ -1047,6 +1160,15 @@
         case 'question-calculate':
           question.calculate = target.value;
           break;
+        case 'question-payment-amount':
+          setPaymentPricing(question, 'amount', target.value);
+          break;
+        case 'question-payment-currency':
+          question.payment = { ...(question.payment || {}), currency: target.value.toLowerCase() };
+          break;
+        case 'question-payment-expression':
+          setPaymentPricing(question, 'expression', target.value);
+          break;
         case 'option-label': {
           const optionIndex = Number(target.dataset.optionIndex);
           const option = question.options[optionIndex];
@@ -1093,6 +1215,9 @@
       switch (role) {
         case 'question-type':
           question.type = target.value;
+          if (question.type === 'payment' && (!question.payment || typeof question.payment !== 'object')) {
+            question.payment = { currency: 'usd' };
+          }
           this.ensureSelectOptions(question);
           this.setDirty(true);
           this.render();
@@ -1238,4 +1363,6 @@
   }
 
   window.GICFormEditor = FormEditor;
+  window.GICFormEditor.setPaymentPricing = setPaymentPricing;
+  window.GICFormEditor.validatePaymentQuestions = validatePaymentQuestions;
 })();

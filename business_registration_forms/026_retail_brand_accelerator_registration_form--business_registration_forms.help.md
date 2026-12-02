@@ -1,41 +1,25 @@
-# retail_brand_accelerator_registration_form - Help Guide
+# Retail Brand Accelerator Registration - Help Guide
 ## Purpose
-This form is designed to register retail brands for participation in a business accelerator program. It collects essential information about each brand, allowing the program to provide tailored support and resources to help them grow and succeed.
+This form registers a retail brand for consideration in a retail accelerator or incubator program. It is used by founders and brand teams seeking mentorship, funding connections, and distribution support. The form collects brand identity, stage, goals, and contact information so the selection committee can evaluate fit and tailor support after acceptance.
 
 ## How To Complete This Form
-
-1. **Start by filling in the required fields**:
-	* Retail Brand Name: Enter the name of your retail brand.
-	* Retail Brand Stage: Select the stage of your retail brand (Early Stage, Late Stage).
-	* Retail Goals: Provide a brief description of your brand's goals.
-	* Retail Email: Enter your email address associated with your brand.
-	* Start Date (Optional): If you have a specific start date, please enter it.
-
-2. **Fill in optional fields**:
-	* Retail Program Type: Choose the type of program your brand is associated with (Accelerator, Incubator, Retail).
-	* Retail Business Stage: Select the stage of your retail business (Pre-Series A, Series A, Series B, Series C).
-	* Retail Phone: If you have a phone number associated with your brand, enter it.
-	* Retail Program Manager: Enter the name of your program manager.
-	* Retail Program URL: If you have a program URL, enter it.
-	* Retail Program Duration: If applicable, enter the duration of your program.
+1. Enter your Brand Name, Brand Stage, and Brand Description, then select your Program Track and describe your Goals for the Program.
+2. Add your Business Stage, Contact Email Address, and Contact Phone Number.
+3. Enter the Program Manager or Referrer if applicable, your Brand Website, Desired Program Duration, and Preferred Start Date before submitting.
 
 ## Field-by-Field Explanation
+* **Brand Name** (`brand_name`, text, required): Official customer-facing brand name.
+* **Brand Stage** (`brand_stage`, select_one, required): Ideation, Early Stage, Growth Stage, or Established.
+* **Brand Description** (`brand_description`, text, required): What you sell, who you serve, and differentiation in two to three sentences.
+* **Program Track** (`program_type`, select_one, optional): Accelerator, Incubator, or Retail Readiness.
+* **Goals for the Program** (`brand_goals`, text, required): Top outcomes sought (distribution, fundraising, etc.).
+* **Business Stage** (`business_stage`, select_one, optional): Pre-Seed, Pre-Series A, Series A, Series B, or Series C or Beyond.
+* **Contact Email Address** (`contact_email`, email, required): Email for program communications.
+* **Contact Phone Number** (`contact_phone`, text, optional): Phone for urgent outreach.
+* **Program Manager or Referrer** (`program_manager`, text, optional): Referring staff member, if any.
+* **Brand Website or Storefront URL** (`brand_website`, text, optional): Primary web presence.
+* **Desired Program Duration** (`program_duration`, number, optional): Preferred months (e.g., 3). Leave blank if flexible.
+* **Preferred Start Date** (`preferred_start_date`, date, optional): Ideal cohort start; final assignment confirmed after review.
 
-* **Retail Brand Name** (`retail_brand_name`, text, required): Enter the name of your retail brand.
-* **Retail Brand Stage** (`retail_brand_stage`, select_one, required): Select the stage of your retail brand (Early Stage, Late Stage).
-* **Retail Details** (`retail_brand_details`, text, required): Provide a brief description of your brand, including its mission and vision.
-* **Retail Program Type** (`retail_program_type`, select_one, optional): Choose the type of program your brand is associated with (Accelerator, Incubator, Retail).
-* **Retail Goals** (`retail_goals`, text, required): Describe your brand's goals, including its short-term and long-term objectives.
-* **Retail Business Stage** (`retail_business_stage`, select_one, optional): Select the stage of your retail business (Pre-Series A, Series A, Series B, Series C).
-* **Retail Email** (`retail_email`, email, required): Enter your email address associated with your brand.
-* **Retail Phone** (`retail_phone`, text, optional): If you have a phone number associated with your brand, enter it.
-* **Retail Program Manager** (`retail_program_manager`, text, optional): Enter the name of your program manager.
-* **Retail Program URL** (`retail_program_url`, text, optional): If you have a program URL, enter it.
-* **Retail Program Duration** (`retail_program_duration`, number, optional): If applicable, enter the duration of your program.
-
-## Tips
-
-* Be as accurate as possible when filling in the required fields.
-* Use clear and concise language when describing your brand and goals.
-* If you have any questions, please contact the program administrators.
-* This form is intended to help us get to know your retail brand better.
+## Before Publishing
+Update the brand and business stage options, program tracks, and duration choices to match your actual cohorts and eligibility criteria before publishing. State selection criteria, program cost or equity terms, time commitment, and that submission does not guarantee acceptance — include a privacy notice for how applicant data and brand materials will be stored and used. Remove or add fields to match what your review committee actually scores, so applicants are not asked for information you do not evaluate.

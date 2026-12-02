@@ -1,180 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: earn_your_first_10_000_online_from_home
+    title: Online Income Program Registration
     pages:
     - id: 1
-      name: form_data
-      label: Form Data
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: What we'll call you in emails and coaching sessions.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: email
-      label: Email
-      hint: null
+      required: true
+    - id: 3
+      name: email_address
+      label: Email Address
+      hint: Where we'll send program details and lessons — use one you check regularly.
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone_number
+      label: Phone Number
+      hint: Optional — only if you'd like a call from an advisor.
+      type: text
       options: []
       required: false
     - id: 5
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
+      name: experience_level
+      label: E-Commerce Experience Level
+      hint: Pick the option that best describes where you are today.
+      type: select_one
+      options:
+      - Complete Beginner
+      - Some Experience Selling Online
+      - Already Running a Small Store
+      - Experienced Seller Scaling Up
       required: false
     - id: 6
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
+      name: areas_of_interest
+      label: Areas of Interest
+      hint: Choose all the business models you want the program to cover.
+      type: select_multiple
+      options:
+      - Dropshipping
+      - Print on Demand
+      - Handmade or Private-Label Products
+      - Affiliate Marketing
+      - Digital Products and Courses
+      - Not Sure Yet
       required: false
     - id: 7
-      name: line_1
-      label: Line 1
-      hint: null
-      type: text
-      options: []
+      name: weekly_hours
+      label: Weekly Time Available
+      hint: Roughly how many hours per week can you commit?
+      type: select_one
+      options:
+      - Fewer Than 5 Hours
+      - 5 to 10 Hours
+      - 10 to 20 Hours
+      - More Than 20 Hours
       required: false
     - id: 8
-      name: line_2
-      label: Line 2
-      hint: null
-      type: text
-      options: []
+      name: startup_budget
+      label: Starting Budget
+      hint: Optional — helps advisors suggest realistic first steps.
+      type: select_one
+      options:
+      - Under $100
+      - '$100 to $500'
+      - '$500 to $2,000'
+      - More Than $2,000
       required: false
     - id: 9
-      name: line_3
-      label: Line 3
-      hint: null
+      name: main_goal
+      label: Main Goal
+      hint: In your own words, what do you want to achieve in your first year?
       type: text
       options: []
       required: false
     - id: 10
-      name: line_4
-      label: Line 4
-      hint: null
+      name: questions
+      label: Questions for the Team
+      hint: Anything you'd like answered before the program starts.
       type: text
       options: []
       required: false
     - id: 11
-      name: line_5
-      label: Line 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: line_6
-      label: Line 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: line_7
-      label: Line 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: line_8
-      label: Line 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: line_9
-      label: Line 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: line_10
-      label: Line 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: line_11
-      label: Line 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: line_12
-      label: Line 12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: line_13
-      label: Line 13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: line_14
-      label: Line 14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: line_15
-      label: Line 15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: line_16
-      label: Line 16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: line_17
-      label: Line 17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: line_18
-      label: Line 18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_submission
-      label: Form Submission
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: marketing_consent
+      label: Email Consent
+      hint: Required — we can only send you program materials if you agree.
+      type: select_one
+      options:
+      - 'Yes, send me program emails'
+      - 'No, do not email me'
+      required: true

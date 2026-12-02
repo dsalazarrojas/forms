@@ -1,185 +1,155 @@
 inputSchema:
   type: object
   properties:
-    title: public_event_participation_waiver_form
+    title: Public Event Participation Waiver Form
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Enter the name of the event you are participating in.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Enter your full legal name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: participant_email
-      label: Participant E-mail
-      hint: null
+      label: Participant Email
+      hint: Enter your email address so the organizers can send you event updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: medical_info
-      label: Medical Info
-      hint: null
+      name: participant_phone
+      label: Participant Phone Number
+      hint: Enter a phone number where organizers can reach you on the day of the event.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: medical_condition
+      name: medical_conditions
       label: Medical Conditions
-      hint: null
+      hint: Optional. List any health conditions organizers should know about to keep you safe.
       type: text
       options: []
       required: false
     - id: 6
       name: medications
       label: Medications
-      hint: null
+      hint: Optional. List any medications you are currently taking that could affect your participation.
       type: text
       options: []
       required: false
     - id: 7
       name: equipment_used
       label: Equipment Used
-      hint: null
+      hint: Optional. List any assistive devices or personal equipment you will bring to the event.
       type: text
       options: []
       required: false
     - id: 8
-      name: event_details
-      label: Event Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: event_date
       label: Event Date
-      hint: null
+      hint: Enter the date the event takes place.
       type: date
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 9
       name: start_time
       label: Start Time
-      hint: null
+      hint: Enter the time the event is scheduled to begin.
+      type: time
+      options: []
+      required: true
+    - id: 10
+      name: end_time
+      label: End Time
+      hint: Optional. Enter the time the event is scheduled to end, if you know it.
       type: time
       options: []
       required: false
     - id: 11
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
       name: venue
       label: Venue
-      hint: null
+      hint: Enter the name of the venue where the event is held.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: address
+      label: Venue Address
+      hint: Optional. Enter the full address of the venue so organizers can confirm your arrival.
       type: text
       options: []
       required: false
     - id: 13
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
+      hint: Enter the full name of the person organizers should contact in an emergency.
       type: text
       options: []
-      required: false
-    - id: 15
+      required: true
+    - id: 14
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Enter the phone number of your emergency contact, including the area code.
       type: text
       options: []
-      required: false
-    - id: 16
+      required: true
+    - id: 15
       name: emergency_contact_relationship
       label: Emergency Contact Relationship
-      hint: null
+      hint: Enter how this person is related to you, such as spouse, parent, or friend.
       type: text
       options: []
-      required: false
-    - id: 17
+      required: true
+    - id: 16
       name: emergency_contact_permission
       label: Emergency Contact Permission
-      hint: null
-      type: text
-      options: []
-      required: false
+      hint: Do you give organizers permission to contact this person if you are involved in an emergency?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 17
+      name: waiver_acknowledgement
+      label: Waiver Acknowledgment
+      hint: Select Yes if you have read and understand the liability waiver shown to you by the organizers.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 18
-      name: emergency_contact_info
-      label: Emergency Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: data_administration_consent
+      label: Data Administration Consent
+      hint: Select Yes if you consent to organizers using your personal data to administer the event.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 19
-      name: waiver
-      label: Waiver
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: contact_sharing_consent
+      label: Contact Sharing Consent
+      hint: Select Yes if you allow organizers to share your contact information with other participants.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 20
-      name: waiver_1
-      label: I have read and understand the waiver
-      hint: null
-      type: select_one
-      options:
-      - I have read and understand the waiver
-      - I have not read and understand the waiver
-      required: false
-    - id: 21
-      name: waiver_2
-      label: I give permission for the event organizers to use my personal data for
-        event administration
-      hint: null
+      name: rules_acknowledgement
+      label: Event Rules Acknowledgment
+      hint: Select Yes if you have read and understand the event rules.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 22
-      name: waiver_3
-      label: I give permission for the event organizers to share my contact information
-        with other participants
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: waiver_4
-      label: I have read and understand the terms and conditions
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: waiver_5
-      label: I have read and understand the event rules
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true

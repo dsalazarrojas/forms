@@ -1,193 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: label_adhesion_quality_report_form
+    title: Label Adhesion Quality Report Form
     pages:
     - id: 1
-      name: header
-      label: Label Adhesion Quality Report Form
-      hint: null
-      type: note
+      name: product_name
+      label: Product Name
+      hint: Enter the product name exactly as it appears on the label.
+      type: text
       options: []
       required: true
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: product_description
-      label: Product Description
-      hint: null
+      name: product_category
+      label: Product Category
+      hint: E.g., beverage, cosmetic, chemical, or food packaging.
       type: text
       options: []
       required: false
+    - id: 3
+      name: label_size
+      label: Label Size
+      hint: Enter dimensions, e.g., 50 x 80 mm.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: label_adhesion_test_location
-      label: Location of Label Adhesion Test
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: label_material
+      label: Label Material
+      hint: E.g., paper, BOPP, vinyl, or polyester.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: label_adhesion_test_result
-      label: Label Adhesion Test Result
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: label_adhesion_test_result_description
-      label: Label Adhesion Test Result Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: product_label_size
-      label: Product Label Size
-      hint: null
+      name: surface_material
+      label: Surface Material
+      hint: What the label is applied to — e.g., glass, PET, HDPE, metal.
       type: text
       options: []
       required: true
+    - id: 6
+      name: test_method
+      label: Test Method
+      hint: Choose the method used to evaluate adhesion.
+      type: select_one
+      options:
+      - Peel Test
+      - Cross-Cut Test
+      - Loop Tack Test
+      - Visual Inspection
+      - Other
+      required: true
+    - id: 7
+      name: test_result
+      label: Test Result
+      hint: Overall outcome of the adhesion test.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Conditional Pass
+      required: true
     - id: 8
-      name: product_label_color
-      label: Product Label Color
-      hint: null
+      name: result_details
+      label: Result Details
+      hint: Describe what was observed — edge lift, bubbling, residue, or clean removal.
       type: text
       options: []
       required: false
     - id: 9
       name: tested_by
       label: Tested By
-      hint: null
+      hint: Full name of the person who performed the test.
       type: text
       options: []
       required: true
     - id: 10
-      name: tested_on
-      label: Tested On
-      hint: null
+      name: test_date
+      label: Test Date
+      hint: Date the adhesion test was performed.
       type: date
       options: []
       required: true
     - id: 11
-      name: tested_by_title
-      label: Tested By Title
-      hint: null
+      name: department
+      label: Department
+      hint: Department or lab responsible for testing, if applicable.
       type: text
       options: []
       required: false
     - id: 12
-      name: tested_by_department
-      label: Tested By Department
-      hint: null
+      name: corrective_action
+      label: Corrective Action Taken
+      hint: If the result was Fail or Conditional Pass, describe the follow-up.
       type: text
       options: []
       required: false
     - id: 13
-      name: prophets
-      label: Prophets
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
       name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: attachment
-      label: Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: attachment_type
-      label: Attachment Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: attachment_url
-      label: Attachment Url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: attachment_title
-      label: Attachment Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: attachment_description
-      label: Attachment Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: attachment_size
-      label: Attachment Size
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: attachment_data
-      label: Attachment Data
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: label_adhesion_test_notes
-      label: Label Adhesion Test Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: attachment_url_type
-      label: Attachment Url Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: attachment_data_type
-      label: Attachment Data Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: attachment_size_type
-      label: Attachment Size Type
-      hint: null
+      label: Additional Comments
+      hint: Any other observations or context for this report.
       type: text
       options: []
       required: false

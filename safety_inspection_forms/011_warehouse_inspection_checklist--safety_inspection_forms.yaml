@@ -4,296 +4,227 @@ inputSchema:
     title: Warehouse Inspection Checklist
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: facility_name
       label: Facility Name
-      hint: null
+      hint: The name of the warehouse facility being inspected.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: facility_address
       label: Facility Address
-      hint: null
+      hint: The street address of the facility being inspected.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: inspector_name
+      label: Inspector Name
+      hint: Your full name, as the person conducting the inspection.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: facility_phone
-      label: Facility Phone
-      hint: null
-      type: text
+      name: inspection_date
+      label: Inspection Date
+      hint: The date the inspection is carried out.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: facility_email
-      label: Facility Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
       name: floor_conditions
       label: Floor Conditions
-      hint: null
-      type: number
-      options: []
-      required: false
+      hint: Floors free of spills, damage, and tripping hazards.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 6
+      name: aisles_clear
+      label: Aisles and Walkways Clear
+      hint: Aisles free of obstructions, with clear paths to exits.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
     - id: 7
-      name: secure
-      label: Secure
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: lighting
+      label: Lighting
+      hint: Adequate lighting throughout the warehouse, including exit paths.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
     - id: 8
-      name: dry
-      label: Dry
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: building_structure
+      label: Building Structure
+      hint: Walls, ceilings, and windows free of visible damage or leaks.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
     - id: 9
-      name: well_lit
-      label: Well-Lit
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: clear
-      label: Clear
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: walls
-      label: Walls
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: floors
-      label: Floors
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: ceilings
-      label: Ceilings
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: windows
-      label: Windows
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: doors
+      name: doors_condition
       label: Doors
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: fire_extinguishers
-      label: Fire Extinguishers
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: fire_suppression_system
-      label: Fire Suppression System
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: first_aid_kits
-      label: First Aid Kits
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: emergency_exit_lights
-      label: Emergency Exit Lights
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: fire_safety_signs
-      label: Fire Safety Signs
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: safety_helmets
-      label: Safety Helmets
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: safety_vests
-      label: Safety Vests
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: safety_gloves
-      label: Safety Gloves
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: safety_shoes
-      label: Safety Shoes
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: first_responder_equipment
-      label: First Responder Equipment
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 26
-      name: fire_hose
-      label: Fire Hose
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 27
-      name: safety_bands
-      label: Safety Bands
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 28
-      name: warning_tapes
-      label: Warning Tapes
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 29
-      name: fire_extinguisher_stations
-      label: Fire Extinguisher Stations
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 30
-      name: fire_hose_carts
-      label: Fire Hose Carts
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 31
-      name: fire_hose_reels
-      label: Fire Hose Reels
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 32
-      name: fire_hose_stations
-      label: Fire Hose Stations
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 33
-      name: first_responder_kits
-      label: First Responder Kits
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 34
-      name: emergency_exit_signs
-      label: Emergency Exit Signs
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 35
-      name: fire_safety_equipment
-      label: Fire Safety Equipment
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 36
-      name: fire_safety_signs
-      label: Fire Safety Signs
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 37
+      hint: Interior and roll-up doors open and close properly and are in good condition.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 10
       name: exit_doors
       label: Exit Doors
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 38
-      name: fire_safety_signs1
-      label: Fire Safety Signs 1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 39
-      name: fire_extinguisher
-      label: Fire Extinguisher
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 40
-      name: fire_safety_signs2
-      label: Fire Safety Signs 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 41
-      name: emergency_exit_doors
-      label: Emergency Exit Doors
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 42
-      name: fire_extinguisher_stations
-      label: Fire Extinguisher Stations
-      hint: null
-      type: number
+      hint: Exit doors are accessible, unobstructed, and clearly marked.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 11
+      name: facility_security
+      label: Facility Security
+      hint: External doors and loading docks are secured when not in use.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 12
+      name: fire_extinguishers
+      label: Fire Extinguishers
+      hint: Extinguishers present, charged, unobstructed, and within their service date.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 13
+      name: fire_suppression_system
+      label: Fire Suppression System
+      hint: Sprinkler or suppression system in place with no visible issues.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 14
+      name: fire_safety_signs
+      label: Fire Safety Signs
+      hint: Fire safety signage present, visible, and legible.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 15
+      name: fire_hoses
+      label: Fire Hoses and Stations
+      hint: Fire hose stations present, accessible, and in good condition.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 16
+      name: emergency_exit_lights
+      label: Emergency Exit Lights
+      hint: Exit lights are illuminated and working.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 17
+      name: first_aid_kits
+      label: First Aid Kits
+      hint: First aid kits are available, accessible, and stocked.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 18
+      name: first_responder_equipment
+      label: First Responder Equipment
+      hint: First responder equipment, such as an AED or responder kit, is present and in date.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 19
+      name: safety_helmets
+      label: Safety Helmets
+      hint: Head protection is available and in good condition.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 20
+      name: safety_vests
+      label: Safety Vests
+      hint: High-visibility vests are available and in good condition.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 21
+      name: safety_gloves
+      label: Safety Gloves
+      hint: Work gloves are available and in good condition.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 22
+      name: safety_shoes
+      label: Safety Shoes
+      hint: Protective footwear is available and in good condition.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 23
+      name: warning_tapes
+      label: Warning Tapes
+      hint: Warning tapes are available for marking hazards.
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - N/A
+      required: true
+    - id: 24
+      name: inspection_comments
+      label: Inspection Comments
+      hint: Note any deficiencies found and any corrective actions needed.
+      type: text
       options: []
       required: false

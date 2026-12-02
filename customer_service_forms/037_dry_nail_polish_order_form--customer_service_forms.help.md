@@ -1,48 +1,31 @@
-# dry_nail_polish_order_form - Help Guide
+# Dry Nail Polish Order Form
 
 ## Purpose
-The "dry_nail_polish_order_form" is a customer service form designed to collect information from customers about their order preferences.
+
+This form lets customers place an order for dry nail polish through your shop. A customer fills it out to choose the color, size, and type of polish they want, add any brand preference or price limit, and provide contact details for the order confirmation. The information collected is used to prepare, price, and fulfill the customer's order.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select your level of service required using the "customer service" field on the first page.
-2. Enter your name and phone number in the corresponding fields.
-3. Select your nail polish preferences:
-	* **Nail Polish Color**: Choose the color of the nail polish you are interested in.
-	* **Nail Polish Size**: Select the size of the nail polish you are looking for.
-	* **Nail Polish Type**: Choose the type of nail polish you prefer.
-	* **Nail Polish Brand**: Select the brand of nail polish you are interested in.
-	* **Nail Polish Price**: Enter the price you are willing to pay for the nail polish.
-4. Select the type of customer service you require:
-	* **Customer Service**: Choose the level of customer service you need.
-5. Finally, enter the date of your order.
+1. Enter your **Customer Name** and **Customer Email** so we can confirm the order. Add **Customer Phone** if you want a text or call update.
+2. Select the **Nail Polish Color** you want.
+3. Choose the **Nail Polish Size** and **Nail Polish Type**.
+4. If you want a specific brand, enter it in **Nail Polish Brand**; otherwise leave it blank.
+5. Enter a **Price Limit** if you have a maximum budget.
+6. Confirm the **Order Date** and add any special instructions in **Order Notes**.
 
-## Field-by-Field Explanation
+### Field-by-Field Explanation
 
-* **Customer Service** (Yes/No): 
-	+ This field is used to indicate the level of service required.
-* **Customer Name**: 
-	+ Enter your name to associate with your order.
-* **Customer Email**: 
-	+ Enter your email address to ensure we can contact you about your order.
-* **Customer Phone**: 
-	+ Enter your phone number in case we need to contact you about your order.
-* **Nail Polish Color** (Yes/No): 
-	+ Choose the color of the nail polish you are interested in.
-* **Nail Polish Size** (Yes/No): 
-	+ Select the size of the nail polish you are looking for.
-* **Nail Polish Type** (Yes/No): 
-	+ Choose the type of nail polish you prefer.
-* **Nail Polish Brand** (Yes/No): 
-	+ Select the brand of nail polish you are interested in.
-* **Nail Polish Price** (number): 
-	+ Enter the price you are willing to pay for the nail polish.
-* **Customer Service** (Yes/No): 
-	+ Choose the level of customer service you need.
-* **Order Date** (date): 
-	+ Enter the date of your order.
+* **Customer Name** (required): The name the order is placed under.
+* **Customer Email** (required): Where we send the order confirmation.
+* **Customer Phone** (optional): A number in case we need to reach you.
+* **Nail Polish Color** (required): The color you want to order.
+* **Nail Polish Size** (required): The bottle size or set you want.
+* **Nail Polish Type** (required): The finish, such as gel or matte.
+* **Nail Polish Brand** (optional): A specific brand if you have a preference.
+* **Price Limit** (optional): The maximum price you want to pay.
+* **Order Date** (required): The date the order is placed.
+* **Order Notes** (optional): Special instructions for the order.
 
-## Tips
-Please ensure that you fill out the form accurately and completely to ensure that we can process your order correctly.
-If you have any questions or concerns, feel free to contact us.
+## Before publishing
+
+Confirm how order responses will be received and fulfilled before sharing the form, and update the color and size options in **Nail Polish Color**, **Nail Polish Size**, and **Nail Polish Type** to match the stock you actually carry. Make sure your store's shipping or pickup policy is stated somewhere your customer will see it, since this form only collects the order details. Collect email addresses only as needed for order confirmations, and follow your shop's policy for storing customer contact information.

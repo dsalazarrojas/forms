@@ -1,45 +1,36 @@
-# natural-overlay-feedback-form - Help Guide
+# Natural Overlay Feature Feedback Form - Help Guide
 
 ## Purpose
-This form is designed to gather feedback from users about the natural overlay feature. The purpose of this form is to help us understand user's opinion on the feature's functionality, usability, and overall performance. By collecting user feedback, we can identify areas of improvement and make data-driven decisions to enhance the feature.
+This form collects structured feedback from people who use the natural overlay feature, whether in a mobile app, a desktop app, or on the web. It gathers their overall rating, any issues they ran into, and suggestions for improvement, along with the device and operating system they used so the product team can reproduce and prioritize fixes. Product managers and support staff use the submissions to decide what to improve next in the feature.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Select the rating of your satisfaction with the natural overlay feature from the options provided.
-2. Provide a brief description of your feedback about the feature.
-3. Specify the type of issue you encountered while using the feature.
+1. Rate the natural overlay feature and your overall satisfaction with it.
+2. Tell us what your feedback is about and describe it in your own words.
+3. If you hit a problem, describe the issue and list the steps to reproduce it.
 4. Share any suggestions you have for improving the feature.
-5. Choose the type of device and product you were using when experiencing the issue.
-6. Select the type of feedback you are providing (e.g., product, UX, or support).
-7. Enter your contact information, including email and phone number.
-8. Add any additional comments about your experience.
-9. Finally, sign and date your feedback.
+5. Select the device and operating system you were using.
+6. Enter your name and email so we can follow up if needed.
+7. Add any final comments and attach a screenshot or log file if helpful.
 
 ## Field-by-Field Explanation
 
-* **How would you rate our natural overlay feature (Very good, Fair, Bad)**: Rate your satisfaction with the natural overlay feature using the provided options.
-* **Feedback**: Provide a brief description of your feedback about the feature.
-* **Issue**: Specify the type of issue you encountered while using the feature.
-* **Suggestion**: Share any suggestions you have for improving the feature.
-* **Device type (Mobile, Desktop, Other)**: Choose the type of device you were using when experiencing the issue.
-* **Product type (Mobile, Desktop, Other)**: Choose the type of product you were using when experiencing the issue.
-* **Feedback on (Product, UX, Support)**: Select the type of feedback you are providing (e.g., product, UX, or support).
-* **How would you rate your satisfaction (Very satisfied, Satisfied, Neutral, Unsatisfied, Very unsatisfied)**: Rate your overall satisfaction with the feature.
-* **Issue description**: Provide a brief description of the issue you encountered.
-* **Issue replica**: Provide a brief description of the issue you encountered (if needed).
-* **Email**: Enter your email address.
-* **Phone**: Enter your phone number.
-* **Comment**: Add any additional comments about your experience.
-* **Attach files (optional)**: If you have any attachment, you can upload it here.
-* **Signature**: Enter your name.
-* **Signature date**: Enter the date of your signature.
-* **Signature time**: Enter the time of your signature.
-* **Signature verified (True, False)**: Check if your signature has been verified by a designated person.
-* **Contact**: Enter your contact information.
-* **Company**: Enter your company name.
-* **Job title**: Enter your job title (if applicable).
-* **Department**: Enter your department name (if applicable).
-* **Job**: Enter your current job name (if applicable).
+* **How would you rate the natural overlay feature? (Very good, Fair, Bad)**: Choose the option that best reflects your overall impression of the feature.
+* **Overall satisfaction (Very satisfied, Satisfied, Neutral, Unsatisfied, Very unsatisfied)**: Rate how satisfied you are with the feature overall.
+* **What does your feedback relate to? (Product, UX, Support)**: Pick the area your feedback is about so it is routed to the right team.
+* **Your feedback**: Write what you like or do not like about the natural overlay feature.
+* **Any issue you encountered**: Describe what happened if something did not work as expected.
+* **Steps to reproduce the issue**: List the steps you took so the team can reproduce the problem.
+* **Suggestions for improvement**: Share ideas for making the feature better.
+* **Device you used (Mobile, Desktop, Tablet, Other)**: Select the type of device you were using.
+* **Operating system (iOS, Android, Windows, macOS, Other)**: Select the operating system of that device.
+* **Your name**: Enter your full name.
+* **Email address**: Enter an email where we can reach you if we need more details.
+* **Phone number (optional)**: Enter a phone number only if you prefer to be contacted by phone.
+* **Company name (optional)**: Enter your company or organization if you are submitting as part of your work.
+* **Additional comments**: Add anything else about your experience.
+* **Attach a screenshot or file (optional)**: Upload a screenshot or log file that helps explain your feedback.
 
-Note: Fields marked as required are denoted by an asterisk (\*) and must be filled out.
+## Before publishing
+Before you make this form live, confirm where submissions are stored and who can view them, because feedback can include personal contact details such as name, email, and phone number. Decide and communicate how you will use submitted screenshots or attachments, and make sure you are not sharing users' files without permission. Review the routing logic so product, UX, and support feedback reach the right team, and test the form on both mobile and desktop to confirm the device and operating system questions work as expected.

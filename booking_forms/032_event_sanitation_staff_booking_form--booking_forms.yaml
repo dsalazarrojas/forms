@@ -1,75 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: event_sanitation_staff_booking_form
+    title: Event Sanitation Staff Booking Form
     pages:
     - id: 1
-      name: event_sanitation_staff_booking_form
-      label: event_sanitation_staff_booking_form
-      hint: null
+      name: organizer_name
+      label: Organizer Full Name
+      hint: Name of the person responsible for the event.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: dates
-      label: dates
-      hint: null
+      name: organizer_email
+      label: Organizer Email
+      hint: We will send staffing confirmation to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: organizer_phone
+      label: Organizer Phone
+      hint: Phone number for day-of staffing coordination.
+      type: phone
+      options: []
+      required: true
+    - id: 4
+      name: event_name
+      label: Event Name
+      hint: Official name of the event as it appears on permits or marketing.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: event_date
+      label: Event Date
+      hint: Primary date of the event. For multi-day events add details in Notes.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: locations
-      label: locations
-      hint: null
+      required: true
+    - id: 6
+      name: event_time
+      label: Event Start Time
+      hint: When should staff arrive on site?
+      type: time
+      options: []
+      required: true
+    - id: 7
+      name: event_venue
+      label: Event Venue
+      hint: Venue name and address where staff should report.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: staff_needed
-      label: staff_needed
-      hint: null
+      required: true
+    - id: 8
+      name: expected_attendance
+      label: Expected Attendance
+      hint: Approximate number of guests to help size the crew.
       type: number
       options: []
       required: false
-    - id: 5
-      name: service_details
-      label: service_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: event_name
-      label: event_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: event_date
-      label: event_date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 9
-      name: event_time
-      label: event_time
-      hint: null
-      type: time
+      name: staff_needed
+      label: Number of Staff Needed
+      hint: How many sanitation staff are you requesting?
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: event_venue
-      label: event_venue
-      hint: null
+      name: service_type
+      label: Service Type
+      hint: Choose the primary sanitation service needed.
+      type: select_one
+      options:
+      - Restroom Attendant
+      - Trash and Recycling Collection
+      - Post-Event Cleanup
+      - Full Sanitation Crew
+      - Other
+      required: true
+    - id: 11
+      name: additional_details
+      label: Additional Details
+      hint: Describe site access, equipment provided, shift length, or special requirements.
       type: text
       options: []
       required: false

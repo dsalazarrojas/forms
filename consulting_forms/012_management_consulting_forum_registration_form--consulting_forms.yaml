@@ -4,190 +4,141 @@ inputSchema:
     title: Management Consulting Forum Registration Form
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like it on your registration badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter your current title, such as Principal Consultant or Managing Partner.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: registration_info
-      label: Registration Info
-      hint: null
+      name: organization
+      label: Organization
+      hint: Enter the consulting firm or company you represent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: note
-      label: Additional Notes
-      hint: null
-      type: note
+      name: email
+      label: Email Address
+      hint: Enter the email where we should send your registration confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: attendee_details
-      label: Additional Details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional. Enter a number where we can reach you during the forum.
       type: text
       options: []
       required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: select_one
-      label: Select One
-      hint: null
+      name: attendee_type
+      label: Attendee Type
+      hint: Choose which registration category applies to you.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Consulting firm partner
+      - Senior consultant
+      - Independent consultant
+      - Corporate strategy executive
+      - Academic
+      - Student
+      - Sponsor or exhibitor
+      - Media
       required: true
-    - id: 11
-      name: select_multiple
-      label: Select Multiple
-      hint: null
+    - id: 7
+      name: session_track
+      label: Preferred Session Track
+      hint: Select the track you plan to attend most.
+      type: select_one
+      options:
+      - Digital transformation
+      - Talent and organization
+      - Operations and supply chain
+      - Strategy and growth
+      - M&A advisory
+      - Emerging tech in consulting
+      required: true
+    - id: 8
+      name: interest_areas
+      label: Topics of Interest
+      hint: Mark the topics you want to hear about.
       type: select_multiple
       options:
-      - Option A
-      - Option B
-      - Option C
+      - Pricing models
+      - Client acquisition
+      - Thought leadership
+      - AI adoption and tooling
+      - Diversity and inclusion
+      - International expansion
+      - Knowledge management
+      - Hiring and retention
+      required: true
+    - id: 9
+      name: forum_day
+      label: Forum Days Attending
+      hint: Select which day or days you will attend.
+      type: select_one
+      options:
+      - Day 1 only
+      - Day 2 only
+      - Both days
+      required: true
+    - id: 10
+      name: attendance_format
+      label: Attendance Format
+      hint: Choose how you will attend the forum.
+      type: select_one
+      options:
+      - In person
+      - Virtual only
+      required: true
+    - id: 11
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Mark any dietary needs so we can arrange catering.
+      type: select_multiple
+      options:
+      - None
+      - Vegetarian
+      - Vegan
+      - Gluten free
+      - Halal
+      - Kosher
+      - Food allergies (specify in notes)
       required: false
     - id: 12
-      name: select_text
-      label: Select Text
-      hint: null
-      type: text
-      options: []
+      name: networking_interests
+      label: Networking Interests
+      hint: Mark the kind of connections you are hoping to make.
+      type: select_multiple
+      options:
+      - Potential clients
+      - Peer consultants
+      - Recruiting talent
+      - Vendors and tooling providers
+      - No preference
       required: false
     - id: 13
-      name: select_date
-      label: Select Date
-      hint: null
+      name: special_notes
+      label: Special Requests or Notes
+      hint: Add any access, dietary, or scheduling requests.
       type: text
       options: []
       required: false
     - id: 14
-      name: select_time
-      label: Select Time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: phone_2
-      label: Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: text
-      label: Text Field
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: integer
-      label: Integer Field
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: decimal
-      label: Decimal Field
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: date
-      label: Date Field
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: time
-      label: Time Field
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: checkbox
-      label: Check Box
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: checkbox_group
-      label: Check Box Group
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: radio
-      label: Radio Box
-      hint: null
+      name: policy_acknowledgment
+      label: Registration Policy Acknowledgment
+      hint: Confirm you have read the registration and cancellation policy.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: select_one
-      label: Select One 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - I have read and agree to the registration policy
+      - I do not agree
+      required: true

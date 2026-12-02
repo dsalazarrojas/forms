@@ -1,66 +1,87 @@
 # Chiropractic Survey - Help Guide
+
 ## Purpose
-This form is designed to collect feedback from patients about their experience with a chiropractic office. The form is used to identify areas of satisfaction and areas for improvement within the office.
+
+The Chiropractic Survey collects feedback from patients about their experience with a chiropractic office, so the practice can see what is working and what to improve. It asks patients about their visits, the office and staff, the chiropractor, treatment results, scheduling, value, and insurance handling, and lets them request follow-up contact. The office reviews the answers to improve the patient experience and to decide which additional services patients might want.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1.  Review each section carefully and answer questions that best fit your experience.
-2.  Answer each question as accurately and honestly as possible.
-3.  For multiple-choice questions, select the option that best fits your experience.
-4.  For open-ended questions, provide as much detail as you can.
+1. Fill in your name only if you want to identify yourself; the name field is optional.
+2. Work through each section and choose the option that best matches your experience for the rating questions.
+3. Answer the treatment questions based on how you actually feel; there are no right or wrong answers.
+4. Use the open-ended fields to tell the office what you liked and what could be better.
+5. At the end, choose whether the office may contact you about your feedback.
 
 ## Field-by-Field Explanation
 
 ### Patient Information
 
-*   **Patient Name** (`patient_name`, text, optional): This field is for your name, which is used to identify you as a patient. Your name will not be shared with anyone.
-*   **Date of Last Visit** (`visit_date`, date, optional): This field is for the date of your last visit to the office. If you've never been to the office, please answer with the date of your first visit.
-*   **How many times have you visited our office?** (`number_of_visits`, select_one, optional): This field asks about the number of times you've visited the office. Choose the option that best fits your experience.
-*   **Overall Experience** (`overall_experience`, note, optional): This field is for your general impression of your experience with the office. Please provide a brief description of your experience.
-*   **Open Feedback** (`open_feedback`, note, optional): This field is for any additional comments or feedback you'd like to share. Please keep it as detailed as possible.
+- **Your Name** (optional): Only if you want to identify yourself. Leave blank for an anonymous response.
+- **Date of Last Visit** (optional): When your most recent appointment was.
+- **How Many Times Have You Visited Our Office** (optional): The range that best fits how many appointments you have had.
+
+### Overall Experience
+
+- **Overall Satisfaction with Our Office** (required): Your overall impression of your visits.
+- **Would You Recommend Our Office to Others** (required): Whether you would suggest the office to someone else.
 
 ### Office Environment
 
-*   **Office Environment** (`office_environment`, note, optional): This field is for your impressions of the office facilities and atmosphere. Please be as detailed as possible.
-*   **Office Cleanliness** (`office_cleanliness`, select_one, optional): This field asks about the cleanliness of the office. Choose the option that best fits your experience.
-*   **Office Comfort and Atmosphere** (`office_comfort`, select_one, optional): This field asks about the comfort and atmosphere of the office. Choose the option that best fits your experience.
-*   **Waiting Area Comfort** (`waiting_area`, select_one, optional): This field asks about the comfort of the waiting area. Choose the option that best fits your experience.
+- **Office Cleanliness** (required): How clean and well-maintained the office appeared.
+- **Office Comfort and Atmosphere** (required): How comfortable and welcoming the space felt.
+- **Waiting Area Comfort** (required): How comfortable the waiting room was; choose "Not applicable" if you did not wait.
 
-### Staff
+### Staff Evaluation
 
-*   **Front Desk Staff Friendliness** (`front_desk_staff`, select_one, required): This field asks about the friendliness of the front desk staff. Choose the option that best fits your experience.
-*   **Front Desk Staff Helpfulness** (`front_desk_helpfulness`, select_one, required): This field asks about the helpfulness of the front desk staff. Choose the option that best fits your experience.
-*   **Assistant Staff Professionalism** (`assistant_staff`, select_one, required): This field asks about the professionalism of the assistant staff. Choose the option that best fits your experience.
-*   **Billing Staff Helpfulness** (`billing_staff`, select_one, required): This field asks about the helpfulness of the billing staff. Choose the option that best fits your experience.
-*   **Doctor's Ability to Listen** (`doctor_listening`, select_one, required): This field asks about the ability of the doctor to listen to you. Choose the option that best fits your experience.
-*   **Doctor's Explanation of Treatment** (`doctor_explanation`, select_one, required): This field asks about the doctor's explanation of your treatment. Choose the option that best fits your experience.
-*   **Doctor's Knowledge and Expertise** (`doctor_knowledge`, select_one, required): This field asks about the doctor's knowledge and expertise. Choose the option that best fits your experience.
-*   **Doctor's Bedside Manner** (`doctor_bedside_manner`, select_one, required): This field asks about the doctor's bedside manner. Choose the option that best fits your experience.
+- **Front Desk Staff Friendliness / Helpfulness** (required): How welcoming and helpful the front desk team was.
+- **Assistant Staff Professionalism** (required): Choose "Did not interact" if you did not see an assistant.
+- **Billing Staff Helpfulness** (required): How helpful the billing team was; choose "Did not interact" if you did not speak with them.
 
-### Treatment
+### Doctor Evaluation
 
-*   **Treatment Effectiveness** (`treatment_effectiveness`, note, optional): This field is for your impressions of the effectiveness of your treatment. Please be as detailed as possible.
-*   **Improvement in Symptoms** (`symptom_improvement`, select_one, required): This field asks about the improvement in your symptoms. Choose the option that best fits your experience.
-*   **Did treatment meet your expectations?** (`treatment_met_expectations`, select_one, required): This field asks about whether the treatment met your expectations. Choose the option that best fits your experience.
-*   **Level of Pain Relief** (`pain_relief`, select_one, required): This field asks about the level of pain relief you experienced. Choose the option that best fits your experience.
-*   **Improvement in Daily Function** (`functional_improvement`, select_one, required): This field asks about the improvement in your daily function. Choose the option that best fits your experience.
-*   **Scheduling and Access** (`scheduling_access`, note, optional): This field is for your impressions of the scheduling process. Please be as detailed as possible.
-*   **Ease of Scheduling Appointments** (`scheduling_ease`, select_one, required): This field asks about the ease of scheduling appointments. Choose the option that best fits your experience.
-*   **Typical Wait Time** (`wait_time`, select_one, required): This field asks about the typical wait time in the office. Choose the option that best fits your experience.
-*   **Availability of Preferred Appointment Times** (`appointment_availability`, select_one, required): This field asks about the availability of preferred appointment times. Choose the option that best fits your experience.
+- **Doctor's Ability to Listen** (required): Whether your chiropractor listened carefully to your concerns.
+- **Doctor's Explanation of Treatment** (required): How clearly your diagnosis and treatment plan were explained.
+- **Doctor's Knowledge and Expertise** (required): Your impression of the chiropractor's knowledge and skill.
+- **Doctor's Bedside Manner** (required): How respectful, patient, and caring the chiropractor was.
 
-### Additional Information
+### Treatment Effectiveness
 
-*   **Value Assessment** (`value_assessment`, note, optional): This field is for your impressions of the value you received from your experience. Please be as detailed as possible.
-*   **Value for Money** (`value_for_money`, select_one, required): This field asks about the value for money you experienced. Choose the option that best fits your experience.
-*   **Insurance Claims Handling** (`insurance_handling`, select_one, required): This field asks about the insurance claims handling process. Choose the option that best fits your experience.
-*   **Additional Services** (`additional_services`, note, optional): This field is for any additional services you may be interested in. Please be as detailed as possible.
-*   **Interested Services** (`interested_services`, select_multiple, optional): This field asks about the additional services that interest you. Choose the options that best fit your experience.
-*   **May we contact you about your feedback?** (`follow_up_permission`, select_one, optional): This field asks about whether you'd like to be contacted about your feedback. Choose the option that best fits your experience.
+- **Improvement in Symptoms** (required): How much your symptoms improved over the course of care.
+- **Did Treatment Meet Your Expectations** (required): Whether the care matched what you expected.
+- **Level of Pain Relief** (required): How much pain relief you experienced.
+- **Improvement in Daily Function** (required): Whether you can do everyday activities more easily.
 
-### Open-Ended Questions
+### Scheduling and Access
 
-*   **What did you like most about our office?** (`what_liked_most`, text, optional): This field is for your comments on what you liked most about the office.
-*   **What areas need improvement?** (`what_needs_improvement`, text, optional): This field is for your comments on areas that need improvement.
-*   **Any Additional Comments** (`additional_comments`, text, optional): This field is for any additional comments or feedback you'd like to share.
+- **Ease of Scheduling Appointments** (required): How easy it was to book appointments.
+- **Typical Wait Time** (required): How long you usually waited in the waiting room.
+- **Availability of Preferred Appointment Times** (required): How often you could get an appointment that worked for you.
+
+### Value Assessment
+
+- **Value for Money** (required): Whether the care was worth what you paid.
+- **Insurance Claims Handling** (required): How well your claims were handled; choose "Not applicable" if you did not use insurance.
+
+### Additional Services
+
+- **What Additional Services Would Interest You** (optional): Select all services you might be interested in.
+
+### Open Feedback
+
+- **What Did You Like Most About Our Office** (optional): What stood out as positive.
+- **What Areas Need Improvement** (optional): Suggestions for improvement.
+- **Any Additional Comments** (optional): Anything else you want to share.
+- **May We Contact You About Your Feedback** (optional): Whether the office may follow up with you about your comments.
+
+## Before Publishing
+
+- The survey asks patients about their health and treatment results, so protect this information: follow the health-data and patient-privacy rules that apply to your practice, and only collect the name if you truly need to identify respondents.
+- The treatment questions measure what patients report they experienced, not measured clinical outcomes. Do not present survey results as proof that a treatment is effective or as a clinical evaluation, and avoid quoting symptom or pain-relief answers as medical claims.
+- The name field is optional so patients can respond anonymously; keep it that way to encourage honest feedback, and get separate permission (as the last question does) before contacting patients about their answers.
+- Decide who can see the open-ended comments and how long you keep them, and let patients know whether comments are shared with the treating chiropractor.
+
+## Tips
+
+- Be honest; the survey is only useful if it reflects your real experience.
+- For rating questions, choose the option that best fits most of your visits rather than a single visit.
+- Use the open-ended fields to give specific examples; those are the most useful for improving the office.

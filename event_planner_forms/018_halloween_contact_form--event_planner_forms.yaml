@@ -1,42 +1,42 @@
 inputSchema:
   type: object
   properties:
-    title: Halloween Contact Form
+    title: Halloween Event Contact Form
     pages:
     - id: 1
       name: rsvp_form
-      label: RSVP Form
-      hint: null
-      type: select_multiple
+      label: RSVP Response
+      hint: Will you be attending the Halloween event?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 2
       name: guest_name
       label: Guest Name
-      hint: null
+      hint: Enter your full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: So we can send you event updates or reply to your message
       type: email
       options: []
       required: false
     - id: 4
       name: message
       label: Message
-      hint: null
+      hint: Your question or message for the event organizers
       type: text
       options: []
       required: false
     - id: 5
       name: contact_method
       label: Contact Method
-      hint: null
+      hint: How would you like us to reach you?
       type: select_one
       options:
       - Phone
@@ -46,14 +46,14 @@ inputSchema:
     - id: 6
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Provide a number if you prefer to be contacted by phone
       type: text
       options: []
       required: false
     - id: 7
       name: date
-      label: Date
-      hint: null
+      label: Event Date
+      hint: If your message relates to a specific event date, enter it here
       type: date
       options: []
       required: false

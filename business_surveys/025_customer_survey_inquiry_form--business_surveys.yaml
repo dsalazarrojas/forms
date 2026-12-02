@@ -1,104 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: customer_survey_inquiry_form
+    title: Customer Feedback and Inquiry Form
     pages:
     - id: 1
       name: form_questions
-      label: Form Questions
-      hint: null
+      label: What Is Your Inquiry About?
+      hint: One line on the topic - an order, a service experience, a question, or a suggestion
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_feedback
-      label: customer_feedback
-      hint: null
+      label: Tell Us What Happened
+      hint: Describe your experience in your own words
       type: text
       options: []
       required: false
     - id: 3
       name: customer_needs
-      label: customer_needs
-      hint: null
+      label: What Do You Need From Us?
+      hint: A reply, a fix, a refund review, or just to be heard - say what would resolve it
       type: text
       options: []
       required: false
     - id: 4
       name: satisfaction
-      label: Satisfaction
-      hint: null
+      label: What One Thing Would Improve Your Experience?
+      hint: The single change that would matter most to you
       type: text
       options: []
       required: false
     - id: 5
       name: comments
-      label: Comments
-      hint: null
+      label: Anything Else?
+      hint: Additional comments that do not fit above
       type: text
       options: []
       required: false
     - id: 6
       name: select_one
-      label: How would you rate your satisfaction
-      hint: null
+      label: Overall Satisfaction Rating
+      hint: Rate the experience this inquiry relates to
       type: select_one
       options:
-      - Very Satisfied
-      - Somewhat Satisfied
+      - Very satisfied
+      - Somewhat satisfied
       - Neutral
-      - Somewhat Dissatisfied
-      - Very Dissatisfied
+      - Somewhat dissatisfied
+      - Very dissatisfied
       required: false
     - id: 7
       name: select_multiple
-      label: Which of the following best describe your experience?
-      hint: null
+      label: Which Statements Describe Your Experience?
+      hint: Select every statement that applies
       type: select_multiple
       options:
-      - Good
-      - Fair
-      - Bad
+      - Smooth and easy
+      - Staff was helpful
+      - Hard to get answers
+      - Felt slow or disorganized
+      - Would recommend to others
       required: false
     - id: 8
       name: date
-      label: Date
-      hint: null
+      label: Date of Interaction
+      hint: When the experience happened
       type: date
       options: []
       required: false
     - id: 9
       name: time
-      label: Time
-      hint: null
+      label: Approximate Time
+      hint: Helps us find the right record, such as a store visit or support call
       type: time
       options: []
       required: false
     - id: 10
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Only if you would like a reply
       type: email
       options: []
       required: false
     - id: 11
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Only if you prefer a call back
       type: text
       options: []
       required: false
     - id: 12
       name: note
-      label: Note
-      hint: null
+      label: How Your Feedback Is Used
+      hint: Feedback goes to the service team for improvement; contact details are used only to respond to you
       type: note
       options: []
       required: false
     - id: 13
       name: note2
-      label: Note2
-      hint: null
+      label: Response Time
+      hint: If you left contact details, we aim to reply within three business days
       type: note
       options: []
       required: false

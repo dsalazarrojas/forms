@@ -1,12 +1,12 @@
 inputSchema:
   type: object
   properties:
-    title: movie_screening_reservation_form
+    title: Movie Screening Reservation Form
     pages:
     - id: 1
-      name: reservation_details
-      label: Movie Screening Details
-      hint: null
+      name: movie_screening_details
+      label: Movie Screening
+      hint: Choose the film you would like to reserve a seat for.
       type: select_one
       options:
       - The Shawshank Redemption
@@ -16,177 +16,62 @@ inputSchema:
     - id: 2
       name: screening_time
       label: Screening Time
-      hint: null
+      hint: Pick the showtime you plan to attend. Times shown are in your local time.
       type: select_one
       options:
-      - '720'
-      - '900'
-      - '1080'
+      - 12:00 PM
+      - 3:00 PM
+      - 6:00 PM
       required: true
     - id: 3
       name: seat_number
       label: Seat Number
-      hint: null
+      hint: Enter the seat you would like to reserve (for example, 12). If you are flexible about your seat, leave this blank and mention it in the notes.
       type: number
       options: []
-      required: true
+      required: false
     - id: 4
       name: reservation_date
       label: Reservation Date
-      hint: null
+      hint: Pick the date of the screening you want to attend.
       type: date
       options: []
       required: true
     - id: 5
       name: reservation_time
-      label: Reservation Time
-      hint: null
+      label: Arrival Time
+      hint: Enter the time you expect to arrive so we can hold your seats before the show starts.
       type: time
       options: []
       required: true
     - id: 6
       name: notes
-      label: Notes
-      hint: null
+      label: Special Requests
+      hint: Tell us about accessibility needs, seat preferences, or anything else we should know about your reservation.
       type: note
       options: []
       required: false
     - id: 7
       name: email
       label: Email
-      hint: null
+      hint: We will email your reservation confirmation and ticket details to this address.
       type: email
       options: []
       required: true
     - id: 8
       name: phone
       label: Phone
-      hint: null
+      hint: A contact number the box office can use if they need to reach you about your reservation.
       type: text
       options: []
       required: true
     - id: 9
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Choose how you will pay at the box office. Card details are collected on our secure payment page, not on this form.
       type: select_one
       options:
       - Cash
       - Credit Card
       - PayPal
-      required: true
-    - id: 10
-      name: card_number
-      label: Card Number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: exp_date
-      label: Expiration Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
-      name: cvv
-      label: CVV
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: zip
-      label: ZIP Code
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 15
-      name: confirm_phone
-      label: Confirm Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: confirm_card_number
-      label: Confirm Card Number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: confirm_exp_date
-      label: Confirm Expiration Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 18
-      name: confirm_zip
-      label: Confirm ZIP Code
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: confirm_cvv
-      label: Confirm CVV
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: confirm_payment_method
-      label: Confirm Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Cash
-      - Credit Card
-      - PayPal
-      required: true
-    - id: 21
-      name: confirm_seat_number
-      label: Confirm Seat Number
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 22
-      name: confirm_reservation_date
-      label: Confirm Reservation Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 23
-      name: confirm_reservation_time
-      label: Confirm Reservation Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 24
-      name: confirm_notes
-      label: Confirm Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: email
-      options: []
       required: true

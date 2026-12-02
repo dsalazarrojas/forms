@@ -5,42 +5,42 @@ inputSchema:
     pages:
     - id: 1
       name: non_profit_info
-      label: Non Profit Information
-      hint: null
-      type: select_multiple
+      label: Is Your Organization a Registered Non-Profit?
+      hint: Select Yes if your organization is a registered non-profit.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 2
       name: contact_info
-      label: Contact Information
-      hint: null
+      label: Primary Contact Person
+      hint: Enter the name and title of the person managing this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: vendor_details
       label: Vendor Details
-      hint: Provide detailed information about your business
+      hint: Provide detailed information about your business.
       type: note
       options: []
       required: false
     - id: 4
       name: services_offered
       label: Services Offered
-      hint: null
+      hint: Select what your business provides.
       type: select_one
       options:
       - Supply of Goods
       - Provision of Services
       - Both
-      required: false
+      required: true
     - id: 5
       name: goods_offered
-      label: Goods Offered
-      hint: null
-      type: select_multiple
+      label: Do You Offer Goods?
+      hint: Select Yes if your business sells physical goods.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
@@ -48,22 +48,22 @@ inputSchema:
     - id: 6
       name: pricing_info
       label: Pricing Information
-      hint: Please provide pricing details
-      type: number
+      hint: Describe your pricing structure, rates, or quoting process.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: payment_terms
       label: Payment Terms
-      hint: null
+      hint: State your standard payment terms, such as net 30 or milestone-based billing.
       type: text
       options: []
       required: false
     - id: 8
       name: shipping_info
-      label: Shipping Information
-      hint: Please provide shipping details
-      type: select_multiple
+      label: Shipping Methods
+      hint: Select which shipping methods you support.
+      type: select_one
       options:
       - Ground Shipping
       - Air Shipping
@@ -71,29 +71,29 @@ inputSchema:
       required: false
     - id: 9
       name: tax_info
-      label: Tax Information
-      hint: Please provide tax identification number
-      type: email
+      label: Tax Identification Number
+      hint: Enter your business tax identification number.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: agreement_terms
       label: Agreement Terms
-      hint: null
+      hint: Add any additional terms or conditions you propose.
       type: text
       options: []
       required: false
     - id: 11
       name: terms_agreement
       label: Terms of Agreement
-      hint: null
+      hint: Confirm you accept the organization's vendor terms and conditions.
       type: note
       options: []
       required: false
     - id: 12
       name: certification_info
-      label: Certification Information
-      hint: Please provide certification details
+      label: Do You Hold Relevant Certifications?
+      hint: Select Yes if your business holds certifications relevant to this work.
       type: select_one
       options:
       - 'Yes'
@@ -103,147 +103,147 @@ inputSchema:
     - id: 13
       name: certification_number
       label: Certification Number
-      hint: Please enter certification number
+      hint: Enter your certification or license number.
       type: text
       options: []
       required: false
     - id: 14
       name: vendor_signature
       label: Vendor's Signature
-      hint: null
-      type: number
+      hint: Type your full name to confirm the details in this application are accurate.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 15
       name: date
       label: Date
-      hint: Please enter date
+      hint: Enter the date you are submitting this application.
       type: date
       options: []
-      required: false
+      required: true
     - id: 16
       name: time
       label: Time
-      hint: Please enter time
+      hint: Enter the time you are submitting this application, if required.
       type: time
       options: []
       required: false
     - id: 17
       name: non_profit_name
       label: Non Profit Name
-      hint: null
+      hint: Enter the legal name of your non-profit organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
       name: non_profit_address
       label: Non Profit Address
-      hint: Please enter non profit address
+      hint: Enter your organization's street, city, state, and zip code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 19
       name: non_profit_contact
-      label: Non Profit Contact
-      hint: Please enter non profit contact
+      label: Non Profit Contact Person
+      hint: Enter the name of your organization's main contact.
       type: text
       options: []
       required: false
     - id: 20
       name: non_profit_phone
       label: Non Profit Phone
-      hint: Please enter non profit phone
+      hint: Enter the phone number for your organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 21
       name: non_profit_email
       label: Non Profit Email
-      hint: null
+      hint: Enter the email address for your organization.
       type: email
       options: []
-      required: false
+      required: true
     - id: 22
       name: non_profit_website
       label: Non Profit Website
-      hint: null
+      hint: Enter your organization's website, if it has one.
       type: text
       options: []
       required: false
     - id: 23
       name: non_profit_fax
       label: Non Profit Fax
-      hint: Please enter non profit fax
+      hint: Enter a fax number if the organization uses one.
       type: text
       options: []
       required: false
     - id: 24
       name: non_profit_license
       label: Non Profit License
-      hint: Please enter non profit license
+      hint: Enter the organization's registration or license number.
       type: text
       options: []
       required: false
     - id: 25
       name: vendor_reference
-      label: Vendor Reference
-      hint: Vendor reference information
+      label: Vendor Reference Name
+      hint: Enter the name of a business reference who can vouch for your work.
       type: text
       options: []
       required: false
     - id: 26
       name: vendor_reference_info
-      label: Vendor Reference Information
-      hint: Vendor reference information
+      label: Vendor Reference Details
+      hint: Describe your relationship with this reference.
       type: text
       options: []
       required: false
     - id: 27
       name: vendor_reference_contact
-      label: Vendor Reference Contact
-      hint: Vendor reference contact
+      label: Vendor Reference Contact Person
+      hint: Enter the reference's primary contact person.
       type: text
       options: []
       required: false
     - id: 28
       name: vendor_reference_phone
       label: Vendor Reference Phone
-      hint: Vendor reference phone
+      hint: Enter the reference's phone number.
       type: text
       options: []
       required: false
     - id: 29
       name: vendor_reference_email
       label: Vendor Reference Email
-      hint: Vendor reference email
+      hint: Enter the reference's email address.
       type: text
       options: []
       required: false
     - id: 30
       name: vendor_reference_website
       label: Vendor Reference Website
-      hint: Vendor reference website
+      hint: Enter the reference's website, if available.
       type: text
       options: []
       required: false
     - id: 31
       name: vendor_reference_fax
       label: Vendor Reference Fax
-      hint: Vendor reference fax
+      hint: Enter the reference's fax number, if used.
       type: text
       options: []
       required: false
     - id: 32
       name: vendor_reference_license
       label: Vendor Reference License
-      hint: Vendor reference license
+      hint: Enter the reference's business license or registration number.
       type: text
       options: []
       required: false
     - id: 33
       name: vendor_reference_agreement
       label: Vendor Reference Agreement
-      hint: Vendor reference agreement
+      hint: Confirm the reference agreed to be contacted about this application.
       type: text
       options: []
       required: false

@@ -1,57 +1,50 @@
-# real_estate_investment_guide - Help Guide
+# Real Estate Investment Profile Form - Help Guide
+
 ## Purpose
-The real_estate_investment_guide form is designed to collect information from clients about their investment preferences and goals. This information will help you provide personalized guidance and recommendations for their real estate investments.
+
+This form is for people interested in real estate investing who want a personalized overview of their options. An investment advisor uses it to collect your contact details, the type of property you are considering, your investment goals, budget, financing plan, and your comfort with risk. The information gathered lets the advisor prepare guidance and materials that match your situation and goals.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1.  Select the "Client Preferences" page and provide a brief description of the client's preferences.
-2.  On the "Financial Status" page, enter the client's current financial status, which will help us understand their financial situation.
-3.  On the "Investment Goals" page, enter the client's investment goals, such as long-term or short-term investments.
-4.  On the "Investment Purposes" page, enter the purpose of the investment, such as buying a house or paying off debt.
-5.  On the "Financial Resources" page, enter the client's financial resources, such as income and assets.
-6.  On the "Financial Status" page (second occurrence), enter any additional information about the client's financial status.
-7.  On the "Risk Tolerance" page, select the client's risk tolerance level, from 0 to 10.
-8.  On the "Investment Horizon" page, select the expected date for the investment.
-9.  On the "Expected Return" page, enter the expected return on investment.
-10.  On the "Investment Frequency" page, enter the frequency of the investment.
-11.  On the "Financial Institution" page, select the financial institution the client is working with.
-12.  On the "Contact Details" page, enter the client's contact information.
-13.  On the "Email" page, enter the client's email address.
-14.  On the "Notes" page, enter any additional notes about the client.
-15.  On the "Real Estate License" page, enter the client's real estate license (if applicable).
-16.  On the "Investment Type" page, select the type of investment the client is interested in.
-17.  On the "Client Name" page, enter the client's name.
-18.  On the "Client Address" page, enter the client's address.
-19.  On the "Client City" page, enter the client's city.
-20.  On the "Client State" page, enter the client's state.
-21.  On the "Client Zip" page, enter the client's zip code.
-22.  On the "Client Phone" page, enter the client's phone number.
-23.  On the "Client Email" page, enter the client's email address (if not already entered).
-24.  On the "Client Language" page, select the client's language.
+1. Enter your name, email address, and phone number so the advisor can reach you.
+2. Choose your preferred language, if that matters for the materials you receive.
+3. Select the type of real estate investment you are interested in and your primary goal.
+4. Enter your approximate budget and how you plan to finance the purchase.
+5. Choose how comfortable you are with risk and how long you expect to hold the investment.
+6. Optionally add location preferences, a target annual return, and any notes.
+7. Review and submit. The advisor will follow up with materials based on what you entered.
 
 ## Field-by-Field Explanation
-- **Client Preferences** (`client_preferences`, text, optional): A brief description of the client's preferences.
-- **Financial Status** (`financial_status`, text, required): The client's current financial status, which will help us understand their financial situation.
-- **Investment Goals** (`investment_goals`, text, optional): The client's investment goals, such as long-term or short-term investments.
-- **Investment Purposes** (`investment_purposes`, text, required): The purpose of the investment, such as buying a house or paying off debt.
-- **Financial Resources** (`financial_resources`, number, required): The client's financial resources, such as income and assets.
-- **Financial Status** (`financial_status`, text, optional): Additional information about the client's financial status.
-- **Risk Tolerance** (`risk_tolerance`, number, required): The client's risk tolerance level, from 0 to 10.
-- **Investment Horizon** (`investment_horizon`, date, required): The expected date for the investment.
-- **Expected Return** (`expected_return`, number, required): The expected return on investment.
-- **Investment Frequency** (`investment_frequency`, text, optional): The frequency of the investment.
-- **Financial Institution** (`financial_institution`, text, required): The financial institution the client is working with.
-- **Contact Details** (`contact_details`, text, required): The client's contact information.
-- **Email** (`email`, email, required): The client's email address.
-- **Notes** (`notes`, note, optional): Additional notes about the client.
-- **Real Estate License** (`real_estate_license`, text, optional): The client's real estate license (if applicable).
-- **Investment Type** (`investment_type`, text, required): The type of investment the client is interested in.
-- **Client Name** (`client_name`, text, required): The client's name.
-- **Client Address** (`client_address`, text, required): The client's address.
-- **Client City** (`client_city`, text, required): The client's city.
-- **Client State** (`client_state`, text, required): The client's state.
-- **Client Zip** (`client_zip`, text, required): The client's zip code.
-- **Client Phone** (`client_phone`, text, required): The client's phone number.
-- **Client Email** (`client_email`, email, required): The client's email address (if not already entered).
-- **Client Language** (`client_language`, text, required): The client's language.
+
+* **Full name**: Your first and last name.
+* **Email address**: Where the advisor sends the materials you request.
+* **Phone number**: How the advisor can reach you to discuss your goals.
+* **Preferred language**: The language to use for materials prepared for you. Optional.
+* **Type of investment you are interested in**: The kind of real estate investment you want to learn about.
+* **Primary investment goal**: Your main reason for investing, such as rental income or long-term appreciation.
+* **Approximate investment budget**: The total amount, in dollars, you are considering.
+* **How do you plan to finance the purchase?**: Cash, mortgage, private lender, investor partnership, or not sure yet.
+* **Your comfort with investment risk**: Low, moderate, or high, based on how you feel about market ups and downs.
+* **Expected holding period (years)**: How many years you plan to hold the investment.
+* **Location preferences**: Any city, neighborhood, or region you prefer. Optional.
+* **Expected annual return (%)**: The return you hope for, as a target rather than a guarantee.
+* **Real estate license number (optional)**: Your license number if you hold one.
+* **Additional notes**: Anything else you want the advisor to know.
+
+## Before Publishing
+
+Before this form goes live, review these points:
+
+* Add a clear disclaimer near the form stating that completing it does not constitute investment, legal, or tax advice, and that any return figures are targets rather than promises.
+* Confirm the person receiving these submissions is properly licensed to provide real estate investment guidance in your jurisdiction, and include their license information where required.
+* Make sure the form does not imply that any return is guaranteed - the "Expected annual return" field should stay framed as the client's goal.
+* Review how the financial and contact details submitted here are stored and who can access them, and link your privacy notice.
+* If responses may include sensitive financial information, make sure your team has a process for handling it confidentially.
+
+Tips:
+
+* Be realistic about your budget and risk comfort so the guidance you receive matches what you can actually do.
+* The holding period and expected return you enter are starting points for discussion, not commitments.
+* You can leave the optional fields blank if you are not sure yet.

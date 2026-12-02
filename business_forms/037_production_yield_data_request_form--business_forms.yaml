@@ -1,64 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: production_yield_data_request_form
+    title: Production Yield Data Request
     pages:
     - id: 1
-      name: production_data_request
-      label: Production Data Request
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter the name of the person requesting the data.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: department
+      label: Department
+      hint: Enter your department or team name.
       type: text
       options: []
       required: false
-    - id: 2
-      name: production_yeild_rate
-      label: Production Yield Rate
-      hint: null
-      type: number
+    - id: 3
+      name: email
+      label: Email
+      hint: Enter the email where the requested data should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number for follow-up questions about this request.
+      type: text
       options: []
       required: false
-    - id: 3
-      name: production_performance_metrics
-      label: Production Performance Metrics
-      hint: null
+    - id: 5
+      name: product_or_line
+      label: Product or Production Line
+      hint: Enter the product name, SKU, or line identifier you need data for.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: production_date_from
+      label: Production Date From
+      hint: Select the start date for the data range you are requesting.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: production_date_to
+      label: Production Date To
+      hint: Select the end date for the data range you are requesting.
+      type: date
+      options: []
+      required: false
+    - id: 8
+      name: metrics_requested
+      label: Metrics Requested
+      hint: Select all metrics you need included in the response.
       type: select_multiple
       options:
       - Yield Rate
       - Scrap Rate
       - Defect Rate
-      required: false
-    - id: 4
-      name: production_date
-      label: Production Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: production_time
-      label: Production Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: production_notes
-      label: Production Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: email_addresses
-      label: Email Addresses
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: phone_numbers
-      label: Phone Numbers
-      hint: null
+      - Throughput
+      - Downtime
+      - Other
+      required: true
+    - id: 9
+      name: data_purpose
+      label: Purpose of Request
+      hint: Briefly explain how this data will be used, e.g., monthly review, quality investigation.
       type: text
+      options: []
+      required: false
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any filters, format preferences, or context that helps fulfill the request.
+      type: note
       options: []
       required: false

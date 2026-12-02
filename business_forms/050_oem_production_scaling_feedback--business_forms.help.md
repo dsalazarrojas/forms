@@ -1,27 +1,21 @@
-# oem_production_scaling_feedback - Help Guide
+# OEM Production Scaling Feedback - Help Guide
 ## Purpose
-This form is designed to collect feedback from OEMs on their experiences with our production scaling processes. Your input will help us identify areas for improvement and make informed decisions to scale our production effectively.
+This form gathers feedback from original equipment manufacturer (OEM) partners about scaling production to meet increased demand. It is used by OEM account managers and partner operations teams after a ramp-up or capacity review. The form collects current output, challenges encountered, support needs, and contact information so the production and supply-chain teams can prioritize improvements and plan joint capacity.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
-
-1. Fill out the form completely and accurately.
-2. Ensure that all required fields are filled out.
-3. Review and submit your form once you have finished.
+1. Enter the OEM Partner Name and Current Production Capacity, then select all Scaling Challenges Experienced.
+2. Choose the Type of Support Needed and add context in Additional Comments and Detailed Partner Feedback.
+3. Enter your OEM Contact Information and any Vendor or Secondary Contact before submitting.
 
 ## Field-by-Field Explanation
+* **OEM Partner Name** (`oem_partner_name`, text, required): Legal name of the partner organization providing feedback.
+* **Current Production Capacity** (`current_production_capacity`, number, optional): Monthly output as a number (e.g., 12000). Include units in the comments if needed.
+* **Scaling Challenges Experienced** (`scaling_challenges`, select_multiple, optional): Limited Line Capacity, Component or Material Shortages, Quality Issues at Higher Volume, Production Delays, Workforce Constraints, Logistics and Shipping Bottlenecks, or Cost Pressures.
+* **Type of Support Needed** (`support_needed`, select_one, required): Technical and Engineering Support, Capacity Planning and Scheduling, Quality Assurance, Supply Chain Management, Workforce Training, or Other.
+* **Additional Comments** (`additional_comments`, note, optional): Extra context or suggestions.
+* **OEM Contact Information** (`oem_contact`, text, required): Name, email, and phone of the person to contact about this submission.
+* **Detailed Partner Feedback** (`partner_feedback`, text, optional): Narrative on what is working, what is not, and impact on deliveries or quality.
+* **Vendor or Secondary Contact** (`vendor_contact`, text, optional): Additional contact if a vendor should be included in follow-up.
 
-* **oem_partner** (`oem_partner`, text, optional): Please enter the name of your company or the name of the partner we are working with.
-* **production_capacity** (`production_capacity`, number, optional): If applicable, please provide the current production capacity of your company or partner.
-* **scaling_challenges** (`scaling_challenges`, select_multiple, optional): Select one or more challenges you have experienced with our production scaling processes:
-	+ Scaling Capacity
-	+ Quality Issues
-	+ Production Delays
-* **support_needs** (`support_needs`, select_one, required): Please select the type of support you need from the following options:
-	+ Manufacturing
-	+ Scheduling
-	+ Quality
-* **comments** (`comments`, note, optional): If you have any additional comments or suggestions, please provide them here.
-* **oem_contact_info** (`oem_contact_info`, text, optional): If you have any contact information for your company or partner, please provide it here.
-* **partner_feedback** (`partner_feedback`, text, optional): If you have any feedback for our partner or vendor, please provide it here.
-* **vendor_contact_info** (`vendor_contact_info`, text, optional): If you have any contact information for our vendor, please provide it here.
+## Before Publishing
+Align the challenge and support options with your actual operations taxonomy and escalation paths — remove any options that do not trigger a defined workflow. Clarify response-time expectations and whether submissions are shared with external partners or kept internal, and handle contact data per your privacy policy. This form is for operational feedback and planning; it does not constitute a contractual commitment to provide capacity, pricing, or delivery guarantees — any commitments must be made through your formal quoting and contracting process.

@@ -107,7 +107,7 @@ To complete this form, follow these steps:
 
 ### Are References Available (Required)
 *   **Are References Available** (`references_available`, `select_one`, required):
-    *   Options: `True` or `False`
+    *   Options: Yes or No
 
 ### Reference 1 Name (Optional)
 *   **Reference 1 Name** (`reference_1_name`, `text`, optional): This field collects the name of the first reference.
@@ -133,26 +133,26 @@ To complete this form, follow these steps:
 
 ### Background Check (Required)
 *   **Background Check** (`background_check`, `select_one`, required):
-    *   Options: `True` or `False`
+    *   Options: Yes or No
 
 ### Drug Screening (Required)
 *   **Drug Screening** (`drug_screening`, `select_one`, required):
-    *   Options: `True` or `False`
+    *   Options: Yes or No
 
 ### Non-Compete Agreement (Required)
 *   **Non-Compete Agreement** (`non_compete`, `select_one`, required):
-    *   Options: `True` or `False`
+    *   Options: Yes or No
 
 ### Non-Compete Details (Optional)
 *   **Non-Compete Details** (`non_compete_details`, `text`, optional): This field collects any restrictions.
 
 ### Resume Attached (Required)
 *   **Resume Attached** (`resume_attached`, `select_one`, required):
-    *   Options: `True` or `False`
+    *   Options: Yes or No
 
 ### Cover Letter Attached (Required)
 *   **Cover Letter Attached** (`cover_letter_attached`, `select_one`, required):
-    *   Options: `True` or `False`
+    *   Options: Yes or No
 
 ### How Did You Hear About This Position (Required)
 *   **How Did You Hear About This Position** (`how_did_you_hear`, `select_one`, required):

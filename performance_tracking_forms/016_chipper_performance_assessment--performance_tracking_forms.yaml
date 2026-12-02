@@ -24,21 +24,21 @@ inputSchema:
       - id: 2
         name: assessment_date
         label: Date of Assessment
-        hint: null
+        hint: Enter the date the assessment was performed.
         type: date
         options: []
         required: true
       - id: 3
         name: assessor_name
         label: Assessor Name
-        hint: null
+        hint: Enter the full name of the person completing this assessment.
         type: text
         options: []
         required: true
       - id: 4
         name: assessor_role
         label: Assessor Role
-        hint: null
+        hint: Select the role that best describes the assessor, such as Operator, Supervisor, or Safety officer.
         type: select_one
         options:
           - Operator
@@ -57,14 +57,14 @@ inputSchema:
       - id: 6
         name: equipment_id
         label: Equipment ID
-        hint: null
+        hint: Enter the unique ID or asset number for the chipper being assessed.
         type: text
         options: []
         required: true
       - id: 7
         name: chipper_model
         label: Chipper Model
-        hint: null
+        hint: Enter the make and model of the chipper, e.g. Vermeer BC1000XL.
         type: text
         options: []
         required: true
@@ -97,7 +97,7 @@ inputSchema:
       - id: 11
         name: fuel_efficiency
         label: Fuel Efficiency
-        hint: null
+        hint: Rate how efficiently the chipper uses fuel during normal operation.
         type: select_one
         options:
           - Excellent
@@ -109,7 +109,7 @@ inputSchema:
       - id: 12
         name: startup_performance
         label: Engine Start Performance
-        hint: null
+        hint: Describe how reliably the engine starts under normal conditions.
         type: select_one
         options:
           - Starts immediately every time
@@ -121,7 +121,7 @@ inputSchema:
       - id: 13
         name: idle_quality
         label: Idle Quality
-        hint: null
+        hint: Describe how smoothly the engine idles when not under load.
         type: select_one
         options:
           - Smooth and stable
@@ -140,7 +140,7 @@ inputSchema:
       - id: 15
         name: cutting_speed
         label: Cutting Speed
-        hint: null
+        hint: Rate how quickly the chipper processes material at its rated capacity.
         type: select_one
         options:
           - Excellent
@@ -176,7 +176,7 @@ inputSchema:
       - id: 18
         name: clogging_frequency
         label: Clogging or Jamming Frequency
-        hint: null
+        hint: Rate how often the chipper jams or clogs during use.
         type: select_one
         options:
           - Never clogs
@@ -207,7 +207,7 @@ inputSchema:
       - id: 21
         name: breakdown_frequency
         label: Breakdown Frequency
-        hint: null
+        hint: Rate how often the chipper breaks down during operation.
         type: select_one
         options:
           - No breakdowns
@@ -274,7 +274,7 @@ inputSchema:
       - id: 27
         name: vibration_level
         label: Vibration Level
-        hint: null
+        hint: Describe the level of vibration felt during normal operation.
         type: select_one
         options:
           - Minimal vibration
@@ -293,7 +293,7 @@ inputSchema:
       - id: 29
         name: operational_efficiency
         label: Overall Operational Efficiency
-        hint: null
+        hint: Rate the chipper's overall efficiency across the metrics above.
         type: select_one
         options:
           - Highly efficient
@@ -336,7 +336,7 @@ inputSchema:
       - id: 33
         name: overall_performance_rating
         label: Overall Performance Rating
-        hint: null
+        hint: Rate the chipper's overall performance against expectations for this equipment type.
         type: select_one
         options:
           - Excellent
@@ -348,7 +348,7 @@ inputSchema:
       - id: 34
         name: recommend_continue_use
         label: Do you recommend continued use
-        hint: null
+        hint: Select your recommendation based on the assessment results.
         type: select_one
         options:
           - Yes, without reservation
@@ -381,7 +381,7 @@ inputSchema:
       - id: 38
         name: replacement_timeline
         label: Recommended Replacement Timeline
-        hint: null
+        hint: Indicate when the chipper should be replaced based on its condition and safety.
         type: select_one
         options:
           - No replacement needed
@@ -400,7 +400,7 @@ inputSchema:
       - id: 40
         name: assessor_signature
         label: Assessor Signature
-        hint: null
+        hint: Type your full name to certify that this assessment is accurate.
         type: text
         options: []
         required: true

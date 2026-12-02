@@ -1,39 +1,38 @@
 # Sales Lead Generation Form - Help Guide
+
 ## Purpose
-This form is designed to gather information from potential customers about their job title and role, allowing us to tailor our sales approach and conversation.
+This form captures contact and company information from potential customers who are interested in our products or services. It is filled out by business contacts (owners, executives, and team members) who want to be contacted by our sales team. It collects name, work contact details, company profile, and a few business-qualification numbers such as company size and revenue so we can tailor our approach.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-
-1. Fill out the required fields as accurately as possible.
-2. Provide details about your job title and role.
-3. Choose the correct industry and location for your company.
-4. Select the correct contact method to reach out to you.
-5. Enter any additional details that are relevant to your company.
+1. Fill out the required fields — First Name, Last Name, Company Name, Job Title, and Work Email — as accurately as possible.
+2. Provide your company's industry, location, size, and type so we can route you to the right person.
+3. Share qualification details like annual revenue or average sale value only if you are comfortable; they help us tailor the conversation but are optional.
+4. Choose your preferred contact method so we reach out the way you want.
+5. Review your answers and submit.
 
 ## Field-by-Field Explanation
-* **Sales Lead Generation Form** (`sales_lead_generation_form`): Enter a brief description of why you are interested in our services. This can be a short message explaining your needs.
-* **First Name** (`first_name`): Enter your first name, as it appears on your business cards or official documents.
-* **Last Name** (`last_name`): Enter your last name, as it appears on your business cards or official documents.
-* **Company Name** (`company_name`): Enter your company's name, as it appears on your business cards or official documents.
-* **Job Title** (`job_title`): Enter your job title, such as CEO, Sales Manager, or Marketing Director.
-* **Email** (`email`): Enter your work email address, as it appears on your business cards or official documents.
-* **Phone** (`phone`): Enter your work phone number, including any extension or dialing codes.
-* **Website** (`website`): Enter your company's website URL.
-* **Job Title Company** (`job_title_company`): Enter your company's name as it appears on your business cards or official documents.
-* **Company Type** (`company_type`): Select the type of company you work for, such as LLC or Corporation.
-* **Company Size** (`company_size`): Select the number of employees in your company.
-* **Industry** (`industry`): Select the industry you work in, such as Automotive or Finance.
-* **Location** (`location`): Select the location of your company, such as California or New York.
-* **Job Title Department** (`job_title_department`): Enter the department you work in, such as Marketing or Sales.
-* **Job Title Industry** (`job_title_industry`): Select the industries your company operates in, such as Automotive or Finance.
-* **Job Title Location** (`job_title_location`): Select the locations your company operates in, such as California or New York.
-* **Lead Source** (`lead_source`): Select how you found out about our services, such as through a referral or online search.
-* **Job Title Employees** (`job_title_employees`): Enter the number of employees in your company.
-* **Job Title Revenue** (`job_title_revenue`): Enter your company's annual revenue.
-* **Job Title Monthly Recurring Revenue** (`job_title_monthly_recurring_revenue`): Enter your company's monthly recurring revenue.
-* **Job Title Average Sale** (`job_title_average_sale`): Enter your company's average sale value.
-* **Contact Method** (`contact_method`): Select the best way to contact you, such as phone or email.
-* **Job Title Department** (`job_title_department`): Enter any additional department information.
-* **Job Title Location** (`job_title_location`): Select any additional locations your company operates in.
-* **Job Title Industry** (`job_title_industry`): Select any additional industries your company operates in.
+* **How Can We Help?** (`message`): Tell us briefly what you are looking for so we can prepare relevant information before reaching out.
+* **First Name** (`first_name`): Your first name, as it appears on your business card or official documents.
+* **Last Name** (`last_name`): Your last name, as it appears on your business card or official documents.
+* **Company Name** (`company_name`): Your company's official name.
+* **Job Title** (`job_title`): Your current role, such as Marketing Director or Sales Manager.
+* **Work Email** (`email`): Your work email address, where we will send follow-up information.
+* **Work Phone** (`phone`): Your work phone number, including country code and any extension.
+* **Company Website** (`website`): Your company's website URL, if you have one.
+* **Industry** (`industry`): The industry your company operates in, such as Automotive or Finance.
+* **Company Location** (`location`): Where your company is headquartered, such as California or New York.
+* **Department** (`department`): The department you work in, such as Marketing or Sales.
+* **Company Type** (`company_type`): Your company's legal structure, such as LLC or Corporation.
+* **Company Size** (`company_size`): Approximate number of employees at your company.
+* **Job Level** (`job_level`): Your level within the organization, such as Director or Manager.
+* **How Did You Find Us?** (`lead_source`): How you heard about us, such as through social media or a referral.
+* **Preferred Contact Method** (`contact_method`): How you would prefer we reach you, such as phone or email.
+* **Annual Revenue (USD)** (`annual_revenue`): Your company's approximate annual revenue, if you are comfortable sharing it.
+* **Monthly Recurring Revenue (USD)** (`monthly_recurring_revenue`): Your company's approximate monthly recurring revenue, if applicable.
+* **Average Sale Value (USD)** (`average_sale_value`): The typical size of a sale your company closes.
+
+## Before Publishing
+- **Privacy**: This form collects personal and business contact data, including revenue figures. Review your privacy policy to make sure it discloses how these details are used, stored, and shared with your sales team before you publish.
+- **Consent for marketing**: If follow-up leads will be added to email lists, confirm you have the consent required by applicable laws (for example, CAN-SPAM or GDPR) before sending unsolicited outreach.
+- **Customize the option lists**: Adjust the Industry, Company Location, and Company Size options to match the markets and segments you actually serve.
+- **Keep it short**: If revenue and sale-value questions are not relevant to your sales process, remove them so the form stays quick to fill out.

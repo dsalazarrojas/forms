@@ -1,27 +1,34 @@
-# tell_a_friend_form - Help Guide
-## Purpose
-The `tell_a_friend_form` is designed to facilitate communication between you and your colleagues or friends about a specific product or topic. This form allows you to select a product, send a message, and suggest it to a friend.
-## How To Complete This Form
-To complete this form, follow these steps:
+# Tell a Friend Product Referral Form - Help Guide
 
-1. On **page 1**, select "Suggest Product" to indicate whether you want to suggest a product to your friend. You can choose from two options: "Yes" or "No".
-2. Enter your friend's email address in the **Friend Email** field.
-3. Type a personal message to your friend in the **Your Message** field. This field is a free-form text area where you can enter any text.
-4. On **page 2**, select "Suggest Friend" to indicate whether you want to suggest a friend. Again, you can choose from two options: "Yes" or "No".
-5. Enter the product URL where your friend can access the product information if you chose "Yes" for "Suggest Product" on the previous page.
-6. Finally, enter your friend's name in the **Friend Name** field.
+## Purpose
+This form lets a happy customer recommend one of our products to a friend or colleague. It collects the referrer's name and email, the friend's name and email, the product being recommended, and an optional personal message. When you choose to send on your behalf, the recommendation is emailed to your friend with your name attached.
+
+## How To Complete This Form
+Follow these steps:
+
+1. Enter your name in **Your Name**, and optionally your email in **Your Email** so we can confirm the referral was sent.
+2. In **Friend's Name** and **Friend's Email**, enter the person you want to recommend the product to. Their email is where the recommendation is delivered, so type it carefully.
+3. Name the product in **Product Name**. If you have a link to its page, paste it in **Product Link**.
+4. Optionally write a short personal note in **Your Message**. If you leave it blank, a standard recommendation message is sent.
+5. In **Send on My Behalf**, choose **Yes** to allow us to email the recommendation to your friend. You must choose **Yes** to complete the referral.
 
 ## Field-by-Field Explanation
 
-* **Suggest Product**: Select "Yes" if you want to suggest a product to your friend, or "No" if you do not want to suggest a product.
-* **Friend Email**: Enter your friend's email address where you will send the message. This is a required field.
-* **Your Message**: Type a personal message to your friend about the product. You can include any information or details you want to share.
-* **Suggest Friend**: Select "Yes" if you want to suggest a friend, or "No" if you do not want to suggest a friend.
-* **Product Url**: If you chose to suggest a product, enter the URL where your friend can find the product information.
-* **Friend Name**: Enter your friend's name. This field is optional but helps you keep a personal touch in your message.
+* **Your Name**: Your name, attached to the recommendation so your friend knows who sent it.
+* **Your Email**: Optional. Used to confirm delivery and to credit the referral to you.
+* **Friend's Name**: The name of the person you are recommending the product to.
+* **Friend's Email**: The email address where the recommendation is delivered.
+* **Product Name**: The product you want your friend to know about.
+* **Product Link**: Optional URL to the product page, so your friend can open it in one click.
+* **Your Message**: An optional personal note. A standard message is used if left blank.
+* **Send on My Behalf**: Your consent for us to email the recommendation to your friend.
+
+## Before publishing
+- Confirm your consent wording is explicit: only email a friend after the person completing the form has chosen **Yes** in **Send on My Behalf**. Emailing people who did not expect the message can be treated as unsolicited marketing, so keep the message clearly from the referrer and add an unsubscribe or opt-out path in the email footer.
+- Verify that the email your form sends is classified correctly (transactional/relational rather than promotional) so your email provider's marketing-sending rules and any CAN-SPAM/GDPR obligations are handled properly.
+- Keep the **Product Name** and **Product Link** matching the real catalog; a wrong or dead link undermines the referral.
+- Decide how long you keep referrer and friend contact details, and set a retention window; the friend did not opt in themselves, so keep their data to the minimum needed to deliver the referral.
 
 ## Tips
-
-* Make sure to enter a clear and concise message in the **Your Message** field to effectively communicate with your friend.
-* If you are suggesting a product, ensure that the product URL is correct to direct your friend to the right location.
-* You can customize the message to fit your personal style and tone to better connect with your friend.
+* Double-check the friend's email address — a typo means the recommendation never arrives.
+* A short, specific message in **Your Message** gets a much better response than the standard text.

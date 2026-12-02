@@ -1,35 +1,40 @@
 # Project Key Sign Out Form - Help Guide
+
 ## Purpose
-The Project Key Sign Out Form is a tool used to track and record the status of project keys that have been signed out by employees. It ensures that project keys are returned on time and in good condition, and helps project managers and facility teams maintain accurate records.
+The Project Key Sign Out Form is a physical access log used by facilities and site management to track who has taken a project key, when it was taken, and when it comes back. Employees or contractors fill it out each time they sign a key out and again when they return it, recording the key ID, the project or job site, sign-out and expected-return times, and the key's condition on return. Facilities teams use the log to know exactly who holds each key at any moment and to chase overdue returns. It is an internal tracking record, not a security clearance or key-request approval process.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To sign a key out, follow these steps:
+1. Enter your name, department, the **Key ID or Description**, and the **Project or Job Site Name**.
+2. Select the **Area the Key Unlocks** if it is one of the listed locations.
+3. Record the **Sign-Out Date** and **Sign-Out Time**.
+4. Set the **Expected Return Date** (and time, if known).
+5. Explain the **Reason for Use** and the **Responsible Party**, then submit.
 
-1. Enter the project name in the `Project Name` field.
-2. Select the expected return date and time in the `Expected Return Date/Time` field.
-3. Enter the returned date and time in the `Returned Date/Time` field.
-4. Select the project status from the options provided in the `Project Status`, `Returned Status`, and `Returned By Status` fields.
-5. Enter the return reason and comments in the `Return Reason` and `Returned Comments` fields.
-6. Select the returned by party and their status from the options provided in the `Returned By Party` and `Returned By Status` fields.
-7. Enter any additional comments in the `Comments` field.
+When returning the key, fill in the **Return Date**, **Return Time**, **Returned To**, and **Key Condition on Return** and submit again, or have the front desk update your record.
 
 ## Field-by-Field Explanation
+* **Employee Name** (`employee_name`, text, required): The person taking responsibility for the key.
+* **Department** (`department`, text, optional): The team you belong to.
+* **Key ID or Description** (`key_id`, text, required): The number or label that identifies the key.
+* **Project or Job Site Name** (`project_name`, text, required): The project the key is needed for.
+* **Area the Key Unlocks** (`key_area`, select_one, optional): Which site area the key accesses.
+* **Sign-Out Date** (`sign_out_date`, date, required): When you take the key.
+* **Sign-Out Time** (`sign_out_time`, time, required): What time you take the key.
+* **Expected Return Date** (`expected_return_date`, date, required): When you plan to bring it back.
+* **Expected Return Time** (`expected_return_time`, time, optional): Approximate return time.
+* **Reason for Use** (`reason_for_use`, text, optional): What the key will be used for.
+* **Responsible Party** (`responsible_party`, select_one, optional): Who is accountable while it is out.
+* **Return Date** (`return_date`, date, optional): The date the key was actually returned.
+* **Return Time** (`return_time`, time, optional): The time the key was actually returned.
+* **Returned To** (`returned_to`, text, optional): Who or where you returned the key.
+* **Key Condition on Return** (`key_condition`, select_one, optional): Good, fair, needs repair, or lost.
+* **Comments / Notes** (`comments`, text, optional): Any notes for the facilities team.
 
-* **Project Name** (`project_key_sign_out_form_project_name`, text, required): Enter the name of the project for which the key was signed out.
-* **Expected Return Date/Time** (`project_key_sign_out_form_expected_return_date_time`, date/time, required): Enter the expected return date and time of the project key.
-* **Returned Date/Time** (`project_key_sign_out_form_returned_date_time`, date/time, required): Enter the actual return date and time of the project key.
-* **Project Status** (`project_key_sign_out_form_project_status`, select_one, required): Select the current status of the project (Completed, Cancelled, On Hold, In Progress).
-* **Job Site** (`project_key_sign_out_form_job_site`, text, required): Enter the location where the project key was signed out.
-* **Facility** (`project_key_sign_out_form_facility`, select_one, required): Select the facility where the project key was signed out (Site Office, Warehouse, Shop Floor, Other).
-* **Responsible Party** (`project_key_sign_out_form_responsible_party`, select_one, required): Select the party responsible for signing out the project key (Self, Team, Supervisor).
-* **Accountability** (`project_key_sign_out_form_accountability`, select_one, required): Select whether the project key is accountable (True, False, N/A, Unknown).
-* **Comments** (`project_key_sign_out_form_comments`, note, required): Enter any additional comments about the project key.
-* **Return Reason** (`project_key_sign_out_form_return_reason`, text, required): Enter the reason for returning the project key.
-* **Returned By** (`project_key_sign_out_form_returned_by`, text, required): Enter the name of the person or party that returned the project key.
-* **Return To** (`project_key_sign_out_form_return_to`, text, required): Enter the location to which the project key was returned.
-* **Return To Location** (`project_key_sign_out_form_return_to_location`, text, required): Enter the location to which the project key was returned.
-* **Returned Date/Time** (`project_key_sign_out_form_returned_date_time`, time, required): Enter the actual return date and time of the project key.
-* **Returned By Party** (`project_key_sign_out_form_returned_by_party`, text, required): Enter the name of the person or party that returned the project key.
-* **Returned Comments** (`project_key_sign_out_form_returned_comments`, note, required): Enter any additional comments about the returned project key.
-* **Returned Status** (`project_key_sign_out_form_returned_status`, select_one, required): Select the status of the returned project key (Completed, Cancelled, On Hold, In Progress).
-* **Returned By Status** (`project_key_sign_out_form_returned_by_party_status`, select_one, required): Select the status of the person or party that returned the project key (Completed, Cancelled, On Hold, In Progress).
+## Tips
+* Record the exact key ID from the label - guessing makes the log unusable for tracking.
+* Fill in return details on the same day you return the key so the log stays accurate.
+* If a key is lost or damaged, mark **Key Condition on Return** accordingly and notify facilities immediately.
+
+## Before publishing
+Physical keys are access credentials, so decide who may sign keys out and keep this form available only to those people - an open public link that logs key holders could expose access details. Identify keys by ID or label rather than asking people to type in the key code or the lock's details, and do not store key codes or security details in this form. Pair the log with a clear lost-key procedure (who to notify and whether a lock must be rekeyed) and state who monitors overdue returns. This form is an internal tracking record and should not be presented as a security clearance, background check, or key-approval workflow. Keep retention of the log consistent with your facility's access-records policy.

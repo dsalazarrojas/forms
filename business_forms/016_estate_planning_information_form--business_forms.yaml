@@ -1,87 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: estate_planning_information_form
+    title: Estate Planning Information Form
     pages:
     - id: 1
-      name: estate_plan_details
-      label: Estate Plan Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: beneficiaries
-      label: Beneficiaries
-      hint: null
-      type: select_multiple
-      options:
-      - Beneficiary 1
-      - Beneficiary 2
-      - Beneficiary 3
-      required: false
+      name: email
+      label: Email Address
+      hint: For follow-up about your estate planning inquiry
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: assets
-      label: Assets
-      hint: null
-      type: number
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you, with country code if needed
+      type: text
       options: []
       required: false
     - id: 4
-      name: estate_documents
-      label: Estate Documents
-      hint: List of estate planning documents, such as wills and trusts.
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: asset_distribution_plan
-      label: Asset Distribution Plan
-      hint: null
+      name: planning_stage
+      label: Current Planning Stage
+      hint: Where you are in the estate planning process
       type: select_one
       options:
-      - Plan 1
-      - Plan 2
-      - Plan 3
+      - Just Starting
+      - Have a Will but Need Updates
+      - Need Trust or Advance Directive
+      - Reviewing Existing Plan
+      - Other
+      required: true
+    - id: 5
+      name: estate_goals
+      label: Primary Goals
+      hint: Select all goals that apply to you
+      type: select_multiple
+      options:
+      - Provide for Family
+      - Name Guardians for Minor Children
+      - Minimize Taxes and Probate
+      - Plan for Incapacity
+      - Charitable Giving
+      - Other
       required: false
     - id: 6
-      name: asset_values
-      label: Asset Values
-      hint: null
-      type: number
+      name: family_details
+      label: Family and Beneficiary Overview
+      hint: Briefly describe your family structure and intended beneficiaries (no account numbers)
+      type: text
       options: []
       required: false
     - id: 7
-      name: asset_types
-      label: Asset Types
-      hint: List of asset types, such as real estate and investments.
-      type: select_multiple
-      options:
-      - Type 1
-      - Type 2
-      - Type 3
+      name: asset_overview
+      label: General Asset Overview
+      hint: Describe asset categories at a high level, e.g., home, retirement accounts, business interest — do not include values or account numbers
+      type: text
+      options: []
       required: false
     - id: 8
-      name: asset_locations
-      label: Asset Locations
-      hint: null
-      type: text
-      options: []
+      name: existing_documents
+      label: Existing Estate Documents
+      hint: Select any documents you already have
+      type: select_multiple
+      options:
+      - Will
+      - Revocable Trust
+      - Power of Attorney
+      - Health Care Directive
+      - None Yet
       required: false
     - id: 9
-      name: asset_values_range
-      label: Asset Value Range
-      hint: null
+      name: advisor_status
+      label: Do You Currently Work With an Estate Attorney or Planner?
+      hint: Choose the best match
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Formerly but Not Currently
+      required: false
+    - id: 10
+      name: consultation_preference
+      label: Preferred Consultation Method
+      hint: How would you like to discuss your plan?
+      type: select_one
+      options:
+      - Phone
+      - Video Call
+      - In Person
+      - No Preference
+      required: false
+    - id: 11
+      name: additional_notes
+      label: Additional Information
+      hint: Anything else you want the planner to know — keep it general
       type: text
       options: []
       required: false
-    - id: 10
-      name: estate_plan_status
-      label: Estate Plan Status
-      hint: null
+    - id: 12
+      name: acknowledge_disclaimer
+      label: I Understand This Form Is for General Information Only and Does Not Create an Attorney-Client Relationship or Provide Legal Advice
+      hint: You must agree to submit
       type: select_one
       options:
-      - Status 1
-      - Status 2
-      - Status 3
-      required: false
+      - Yes, I understand
+      required: true

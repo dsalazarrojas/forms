@@ -1,39 +1,34 @@
-# startup_fund_donation_form - Help Guide
+# Startup Fund Donation Form — Help Guide
+
 ## Purpose
-This form is used for collecting information from potential donors who are interested in supporting a startup or business by contributing funds.
+This form collects charitable contributions to our Startup Fund, which provides grants, mentoring, and practical support to early-stage founders in the community. It is used by individuals, families, and companies that want to back local entrepreneurship as donors rather than investors. You provide your contact details, the gift amount and frequency, where within the fund you would like it directed, and how you prefer to be recognized. Contributions are donations only — they carry no ownership stake and no financial return.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your **General Information**. This field is not required, and you can enter any relevant details about yourself or your organization.
-2. Provide your **Name**, which is a required field.
-3. Enter your **Email**, which is a required field. Please ensure that your email address is valid and up-to-date.
-4. Enter your **Phone** number, which is not required but can be useful for communication purposes.
-5. Specify the **Donation Amount**, which is a required field to indicate how much you are willing to donate.
-6. Choose how often you want to **Donation Frequency**, which is not required but can help in planning future donations. You can select One-time, Recurring, or Ongoing.
-7. If you have any **Notes**, you can enter them in this field, which is not required.
-8. Confirm your **Donation**, which is not required but can help in tracking your donation status.
-9. Confirm your **Donation Frequency**, which is not required but can help in planning future donations.
-10. If you have a specific **Assigned Tool**, you can enter it in this field, which is not required.
-11. If you have a preference for the **Output File**, you can specify it in this field, which is not required.
-12. Select a **Category** for your donation, which is not required.
-13. Enter a **Title** for your donation, which is not required.
-14. Provide a **Description** of your donation, which is not required.
-15. If you know the **Form ID**, please enter it, which is not required.
+1. Enter your **full name** and **email address** — your receipt is sent to the email you provide.
+2. Add a **phone number**, and your **organization or company** if the gift is made on its behalf.
+3. Enter the **donation amount** in US dollars and choose a **frequency**: one-time, monthly, or annually.
+4. Choose a **gift designation**, or leave it on "Where It Is Needed Most."
+5. Read the contribution notice and complete the **acknowledgment** confirming you understand this is a gift, not an investment.
+6. Tell us your **public recognition preference**, and if your employer matches donations, enter the employer's name.
+7. Add any **notes or dedication**, then submit. Our team follows up securely to arrange payment — never enter card or bank account numbers on this form.
 
 ## Field-by-Field Explanation
-* **General Information**: Enter any relevant details about yourself or your organization.
-* **Name**: Enter your name.
-* **Email**: Enter a valid and up-to-date email address.
-* **Phone**: Enter your phone number (optional).
-* **Donation Amount**: Enter the amount you are willing to donate.
-* **Donation Frequency**: Choose how often you want to donate (One-time, Recurring, or Ongoing).
-* **Notes**: If you have any additional comments or information, enter them here.
-* **Confirm Donation**: Confirm that you are making a donation.
-* **Confirm Frequency**: Confirm your donation frequency.
-* **Assigned Tool**: If you have a specific tool assigned to your donation, enter it here.
-* **Output File**: If you have a preference for the output file, specify it here.
-* **Category**: Select a category for your donation.
-* **Title**: Enter a title for your donation.
-* **Description**: Provide a description of your donation.
-* **Form ID**: If you know the ID of the form, enter it here.
+* **Full Name (required):** Your name for the receipt and any recognition materials.
+* **Email Address (required):** Where we send your receipt and fund updates.
+* **Phone Number (optional):** Used only if we need to contact you about your gift.
+* **Organization or Company (optional):** The company or organization making the gift, if applicable.
+* **Donation Amount (USD) (required):** The dollar amount you are contributing; per payment for recurring gifts.
+* **Donation Frequency (required):** One-time, monthly, or annually. Recurring gifts continue until you ask us to stop them.
+* **Gift Designation (optional):** Which part of the fund your gift supports: founder grants, mentoring and workshops, fund operations, or unrestricted.
+* **Contribution notice:** A reminder that contributions are charitable donations with no ownership stake, financial return, or control over supported businesses.
+* **Contribution Acknowledgment (required):** Your confirmation that you have read and understood the notice above.
+* **Public Recognition Preference (optional):** Whether we may list your name publicly, list it as anonymous, or not publish it at all.
+* **Employer Matching Gift (optional):** Your employer's name so we can confirm whether it matches charitable donations.
+* **Donation Notes or Dedication (optional):** A dedication or other context for your gift.
+
+## Before Publishing
+* Connect this form to your payment processor before launch; as written, no payment details are collected here, so staff need a documented secure follow-up process for completing gifts.
+* Confirm with counsel that the fund's solicitation language complies with state charitable-solicitation registration requirements in every state where you solicit, and verify your tax-receipt wording before claiming deductibility anywhere on the page.
+* Review surrounding marketing copy so nothing implies investors receive equity, returns, or tax treatment different from ordinary charitable gifts — this form's acknowledgment covers the form itself only.
+* Make sure your recurring-gift cancellation process matches the promise above ("until you ask us to stop"), and decide how often founder-grant outcomes will be reported to donors.
+* Check that your privacy notice covers contact details, employer names, and dedication text collected here, and restrict staff access to donor records.

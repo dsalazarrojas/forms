@@ -1,29 +1,30 @@
-To avoid duplication, let's first check if we have any existing forms with the same purpose and similar content. We have forms like "car_loan_online_payment" and "rv_loan_application". Since "car_loan_online_payment" is quite close to "rv_loan_online_payment", we should ensure that this new form doesn't overlap with the existing one.
-
-As for the form purpose, "rv_loan_online_payment" seems to be related to making online payments for RV loans. The form probably aims to collect information necessary for the payment process, such as loan amount, payment method, and payment date/time. However, we can infer that "loan_status" and "customer_name" might not be directly relevant to the online payment process, but could be included for other internal purposes.
-
-Now, let's focus on creating the user-facing help guide:
-
-# rv_loan_online_payment - Help Guide
+# RV Loan Online Payment - Help Guide
 ## Purpose
-The "rv_loan_online_payment" form is designed to facilitate the online payment process for RV loans. This form will guide you through the required and optional fields to complete the payment process efficiently.
+This form lets an RV loan borrower submit a one-time payment toward their loan. It collects the account holder's name, loan account number, payment amount, method, and date, along with a receipt email. It is a payment request form; the actual charge is processed by the lending system after submission.
+
 ## How To Complete This Form
 To complete this form, follow these steps:
-1. Enter the loan amount you wish to pay.
-2. Select the loan term from the provided options.
-3. Enter the loan rate (interest rate) applicable to your loan.
-4. Choose your preferred payment method (Bank Draft, Cash, or Credit Card).
-5. Specify the payment date and time.
-6. Leave the loan status field blank, as it's not relevant to the online payment process.
-7. Enter your customer name (not directly related to the payment process, but included for internal purposes).
+
+1. Enter the name on the RV loan account.
+2. Enter the full loan account number from your statement.
+3. Enter the amount you want to pay.
+4. Choose the payment method you will use.
+5. Set the payment date.
+6. Enter the email address where you want the receipt sent.
+7. Add any notes, such as applying the payment to a specific payment period.
 
 ## Field-by-Field Explanation
 
-* **Loan Amount**: Enter the amount you want to pay for your RV loan.
-* **Loan Term**: Select the duration of your loan from the available options (12, 24, 36, 60).
-* **Loan Rate**: Enter the applicable interest rate for your loan. Please keep in mind that this field might not affect the online payment process directly.
-* **Payment Method**: Select the payment method that suits you best (Bank Draft, Cash, or Credit Card).
-* **Payment Date**: Enter the date you want to make the payment.
-* **Payment Time**: Enter the time of the payment.
-* **Loan Status**: This field is not relevant to the online payment process, so please leave it blank.
-* **Customer Name**: Enter your name as it appears on your account (not directly related to the payment process, but included for internal purposes).
+* **Account Holder Name**: Enter the name on the RV loan account.
+* **Loan Account Number**: Enter the full RV loan account number from your statement.
+* **Payment Amount**: Enter the amount you want to pay toward the loan.
+* **Payment Method**: Choose how you will make this payment (Bank draft, Credit card, Debit card, ACH transfer, or Other).
+* **Payment Date**: Date the payment will be made or posted.
+* **Receipt Email**: We will send the payment receipt to this email address.
+* **Payment Notes**: Any notes, such as applying the payment to a specific payment period.
+
+## Before publishing
+- This form collects payment intent but does not itself process a secure charge. Connect it to your payment processor's secure checkout and review PCI compliance before publishing.
+- Do not advertise this as an official loan payment portal unless your lending system actually posts payments submitted through it.
+- Confirm the receipt email is sent from the processor or lending system, not only from the form tool.
+- Test the complete submission path, confirmation message, notification destination, export, and any payment redirect with non-production data before sharing the public URL.

@@ -1,117 +1,58 @@
 # Survey On Minister Posting Challenges - Help Guide
 ## Purpose
-This form is designed to collect information from ministers about their posting experiences, challenges, and feedback. The purpose of this form is to gather insights and identify areas for improvement in the minister posting process.
+This survey collects information from ministers and their offices about the challenges they face during the posting (official job placement) process. The responses identify recurring difficulties such as delayed orders, accommodation gaps, and unclear terms of reference, so the supporting department can improve how postings are handled. It combines a short respondent section with posting tracking fields used by administrators to record status, assigned roles, onboarding decisions, and follow-up actions.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Begin with the "Introduction" page, where you will find a brief overview of the form.
-2. On the "Posting Experiences" page, select the number of posting experiences you have had.
-3. On the "Challenges" page, select all the challenges you have faced during the posting process.
-4. On the "Needed Support" page, select the type of support you needed during the posting process.
-5. On the "Posting Experiences 2" page, describe your posting experiences in more detail.
-6. On the "Comments" page, add any additional comments about your posting experiences.
-7. On the "Date of Posting" page, enter the date of your posting (if applicable).
-8. On the "Time of Posting" page, enter the time of your posting (if applicable).
-9. On the "Email" page, enter your email address (required for follow-up contact).
-10. On the "Phone" page, enter your phone number (optional).
-11. On the "Additional Comments" page, add any additional comments about your posting experience.
-12. On the "Onboarding Decision" page, select your decision regarding onboarding.
-13. On the "Onboarding Plan" page, describe your onboarding plan.
-14. On the "Follow-up Action" page, suggest any follow-up actions that can be taken.
-15. On the "Assigned Staff" page, select the staff member to be assigned to your posting.
-16. On the "Posting Status" page, select the status of your posting.
-17. On the "Additional Posting Info" page, add any additional information about your posting.
-18. On the "Posting Experience" page, describe your posting experience.
-19. On the "Comments on Staff" page, add any comments about the staff member assigned to your posting.
-20. On the "Follow-up Status" page, select the status of your follow-up action.
-21. On the "Follow-up Comments" page, add any additional comments about your follow-up action.
-22. On the "Next Steps" page, suggest any next steps to be taken.
-23. On the "Follow-up Action Plan" page, describe your follow-up action plan.
-24. On the "Follow-up Staff" page, select the staff member to be assigned to your follow-up action.
-25. On the "Follow-up Status" page, select the status of your follow-up action.
-26. On the "Follow-up Comments" page, add any additional comments about your follow-up action.
-27. On the "Last Page" page, add any final comments or observations about your posting experience.
+1. Read the introduction, then answer the respondent questions (steps 2-9) about your own posting experience.
+2. Enter the number of postings you have held.
+3. Select all the challenges you faced during the posting process.
+4. Select the single most important type of support you needed.
+5. Describe your posting experiences in more detail (optional).
+6. Add any additional comments about your posting (optional).
+7. Enter the date your posting began, if you know it (optional).
+8. Enter the time your posting began, if applicable (optional).
+9. Provide your email address so the team can contact you about your responses.
+10. Provide a phone number for follow-up contact (optional).
+11. Add any final comments (optional).
+12. If you are an administrator, complete the tracking section: record your decision on the onboarding plan, describe the onboarding plan, and name the follow-up action to be taken.
+13. Select the role assigned to handle this posting and the current posting status.
+14. Add any additional information that helps the team locate the posting (optional).
+15. Describe your overall posting experience and add comments on the assigned staff (optional).
+16. Record the status of the follow-up action and any follow-up comments.
+17. List the next steps, describe the follow-up action plan, and select the role that should handle the follow-up.
+18. Finish on the Thank you page.
 
 ## Field-by-Field Explanation
-- **Introduction**: A brief overview of the form.
-  A short introduction to the form, explaining its purpose and how to complete it.
-- **Posting Experiences** (`posting_experiences`, `number`, required): 
-  Select the number of posting experiences you have had.
-  This question helps us understand the scope of your posting experience.
-- **Challenges** (`challenges`, `select_multiple`, required): 
-  Select all the challenges you have faced during the posting process.
-  This question helps us understand the difficulties you have faced during the posting process.
-- **Needed Support** (`needed_support`, `select_one`, required): 
-  Select the type of support you needed during the posting process.
-  This question helps us understand the kind of support you required during the posting process.
-- **Posting Experiences 2** (`posting_experiences_2`, `text`, optional): 
-  Describe your posting experiences in more detail.
-  This question provides an opportunity for you to elaborate on your posting experiences.
-- **Comments** (`comments`, `text`, optional): 
-  Add any additional comments about your posting experiences.
-  This question allows you to provide any additional feedback or thoughts about your posting experiences.
-- **Date of Posting** (`date_of_posting`, `date`, optional): 
-  Enter the date of your posting (if applicable).
-  This question helps us track the timing of your posting.
-- **Time of Posting** (`time_of_posting`, `time`, optional): 
-  Enter the time of your posting (if applicable).
-  This question helps us track the time of your posting.
-- **Email** (`email`, `email`, required): 
-  Enter your email address (required for follow-up contact).
-  This question ensures we can contact you for further communication.
-- **Phone** (`phone`, `text`, optional): 
-  Enter your phone number (optional).
-  This question provides an opportunity for you to include your phone number for follow-up contact.
-- **Additional Comments** (`additional_comments`, `text`, optional): 
-  Add any additional comments about your posting experience.
-  This question allows you to provide any further feedback or observations about your posting experience.
-- **Onboarding Decision** (`onboarding_decision`, `select_one`, required): 
-  Select your decision regarding onboarding.
-  This question helps us understand your stance on onboarding.
-- **Onboarding Plan** (`onboarding_plan`, `text`, optional): 
-  Describe your onboarding plan.
-  This question provides an opportunity for you to elaborate on your onboarding plan.
-- **Follow-up Action** (`follow_up_action`, `text`, optional): 
-  Suggest any follow-up actions that can be taken.
-  This question allows you to provide any suggestions for follow-up actions.
-- **Assigned Staff** (`assigned_staff`, `select_one`, required): 
-  Select the staff member to be assigned to your posting.
-  This question helps us assign the correct staff member to your posting.
-- **Posting Status** (`posting_status`, `select_one`, required): 
-  Select the status of your posting.
-  This question helps us understand the status of your posting.
-- **Additional Posting Info** (`additional_posting_info`, `text`, optional): 
-  Add any additional information about your posting.
-  This question provides an opportunity for you to add any additional information about your posting.
-- **Posting Experience** (`posting_experience`, `text`, optional): 
-  Describe your posting experience.
-  This question allows you to elaborate on your posting experience.
-- **Comments on Staff** (`comments_on_staff`, `text`, optional): 
-  Add any comments about the staff member assigned to your posting.
-  This question allows you to provide any comments about the staff member assigned to your posting.
-- **Follow-up Status** (`follow_up_status`, `select_one`, required): 
-  Select the status of your follow-up action.
-  This question helps us understand the status of your follow-up action.
-- **Follow-up Comments** (`follow_up_comments`, `text`, optional): 
-  Add any additional comments about your follow-up action.
-  This question allows you to provide any additional feedback or observations about your follow-up action.
-- **Next Steps** (`next_steps`, `text`, optional): 
-  Suggest any next steps to be taken.
-  This question allows you to provide any suggestions for next steps.
-- **Follow-up Action Plan** (`follow_up_action_plan`, `text`, optional): 
-  Describe your follow-up action plan.
-  This question provides an opportunity for you to elaborate on your follow-up action plan.
-- **Follow-up Staff** (`follow_up_staff`, `select_one`, required): 
-  Select the staff member to be assigned to your follow-up action.
-  This question helps us assign the correct staff member to your follow-up action.
-- **Follow-up Status** (`follow_up_status`, `select_one`, required): 
-  Select the status of your follow-up action.
-  This question helps us understand the status of your follow-up action.
-- **Follow-up Comments** (`follow_up_comments`, `text`, optional): 
-  Add any additional comments about your follow-up action.
-  This question allows you to provide any additional feedback or observations about your follow-up action.
-- **Last Page** (`last_page`, `note`, optional): 
-  Add any final comments or observations about your posting experience.
-  This question provides an opportunity for you to add any final comments or observations about your posting experience.
+- **Introduction**: Explains the purpose of the survey before you begin.
+- **How many postings have you held?** (number, required): Enter the number of official postings you have held.
+- **Which challenges did you face during your posting?** (select multiple, required): Select every challenge that applies, including Other if needed.
+- **What type of support did you need most?** (select one, required): Choose the support that mattered most to you.
+- **Describe your posting experiences in more detail.** (text, optional): Space to elaborate on your experience.
+- **Do you have any additional comments about your posting?** (text, optional): Open feedback about the process.
+- **What date did your posting begin?** (date, optional): The start date of your current posting.
+- **What time did your posting begin?** (time, optional): The start time, if you know it.
+- **Email address** (email, required): Used only to follow up about your responses.
+- **Phone number** (text, optional): Optional number for follow-up contact.
+- **Additional comments** (text, optional): Anything else you want to add.
+- **What is your decision on the onboarding plan?** (select one, required): Approve, approve with changes, reject, or leave under review.
+- **Describe your onboarding plan.** (text, optional): Steps you or your office propose for onboarding.
+- **What follow-up action should be taken?** (text, optional): The next action your office should take.
+- **Which role should be assigned to handle this posting?** (select one, required): The role responsible for the posting.
+- **What is the current status of the posting?** (select one, required): Pending, in progress, on hold, or completed.
+- **Any additional information about the posting?** (text, optional): Reference numbers, dates, or locating notes.
+- **Describe your overall posting experience.** (text, optional): A short summary of how the process went.
+- **Comments on assigned staff** (text, optional): Feedback on the staff who handled the posting.
+- **What is the status of the follow-up action?** (select one, required): Pending, in progress, completed, or blocked.
+- **Follow-up comments** (text, optional): Notes on the follow-up action taken so far.
+- **What are the next steps?** (text, optional): Agreed next steps, in order.
+- **Describe the follow-up action plan.** (text, optional): The plan for resolving outstanding issues.
+- **Which role should handle the follow-up action?** (select one, required): The role responsible for the follow-up.
+- **Thank you**: Closes the survey and confirms what happens with your responses.
 
+## Before publishing
+- The form combines respondent fields with administrator tracking fields (status, assigned role, onboarding decision, follow-up). Decide who fills the tracking section and say so in the introduction; the current intro is written for the minister, so staff completing the tracking section may need separate guidance.
+- The form asks for an email address and optional phone number alongside opinions about a workplace process. Confirm with your records or HR office how long responses are kept and how consent is recorded before collecting personal details.
+- Responses about political interference or named staff may be sensitive. Decide in advance whether results will be reported in aggregate, shared with supervisors, or kept confidential, and tell respondents how their answers will be used.
+- Each select list must be reviewed before launch: replace the role options (HR Officer, Office Administrator, Departmental Coordinator) with the actual roles and statuses used by your office, and update the challenge and support options to match your context.

@@ -5,194 +5,122 @@ inputSchema:
     pages:
     - id: 1
       name: form_data
-      label: form data
-      hint: null
+      label: Banner Name
+      hint: Give this banner a short name for tracking, such as "Summer Sale Leaderboard".
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: requester_name
+      label: Your Name
+      hint: Enter your full name so the design team can contact you.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email
+      label: Your Email
+      hint: Enter the email where you want confirmation and design updates.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Your Phone Number
+      hint: Enter a phone number if you want to be reachable by phone.
       type: text
       options: []
       required: false
-    - id: 2
-      name: form_type
-      label: form_type
-      hint: null
-      type: select_one
-      options:
-      - Banner
-      - Other
-      required: true
-    - id: 3
+    - id: 5
       name: banner_size
-      label: banner_size
-      hint: null
+      label: Banner Size
+      hint: Select the banner size or sizes you need. Pick "Not Sure" if you need guidance.
       type: select_multiple
       options:
-      - Small
-      - Medium
-      - Large
+      - 728x90 Leaderboard
+      - 300x250 Medium Rectangle
+      - 336x280 Large Rectangle
+      - 320x100 Mobile Banner
+      - 970x90 Billboard
+      - Not Sure
       required: true
-    - id: 4
-      name: color_scheme
-      label: color_scheme
-      hint: null
+    - id: 6
+      name: banner_type
+      label: Banner Type
+      hint: Select the format the finished banner should be delivered in.
       type: select_one
       options:
+      - Static Image
+      - Animated (GIF)
+      - HTML5
+      - Carousel
+      - Video
+      - Not Sure
+      required: true
+    - id: 7
+      name: color_scheme
+      label: Color Scheme
+      hint: Select the colors you want used in the design.
+      type: select_one
+      options:
+      - Use My Brand Colors
       - Blue
       - Red
       - Green
-      required: true
-    - id: 5
-      name: font_scheme
-      label: font_scheme
-      hint: null
-      type: select_multiple
-      options:
-      - Arial
-      - Helvetica
-      - Times New Roman
-      required: true
-    - id: 6
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: deadline
-      label: deadline
-      hint: null
-      type: date
-      options: []
+      - Black & White
+      - Other
       required: true
     - id: 8
-      name: banner_image
-      label: banner_image
-      hint: null
+      name: font_scheme
+      label: Font Preference
+      hint: Select the fonts you prefer, or choose "No Preference".
+      type: select_multiple
+      options:
+      - Arial / Helvetica
+      - Times New Roman
+      - Georgia
+      - Modern Sans-Serif
+      - No Preference
+      required: false
+    - id: 9
+      name: description
+      label: Banner Text
+      hint: Paste the text or message you want displayed on the banner.
       type: text
       options: []
       required: true
-    - id: 9
-      name: submit
-      label: submit
-      hint: null
-      type: select_one
-      options:
-      - Submit
-      - Cancel
-      required: true
     - id: 10
-      name: form_comments
-      label: form_comments
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: call_to_action
+      label: Call-to-Action Text
+      hint: Enter the button or link text, such as "Shop Now" or "Learn More".
+      type: text
+      options: []
       required: false
     - id: 11
-      name: form_comments_hint
-      label: form_comments_hint
-      hint: Please provide any additional information
+      name: destination_url
+      label: Destination URL
+      hint: Enter the web address the banner should open when clicked.
       type: text
       options: []
       required: false
     - id: 12
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 13
-      name: phone
-      label: phone
-      hint: null
+      name: banner_image
+      label: Image or Logo File
+      hint: Provide the filename or URL of any image or logo to use in the banner.
       type: text
+      options: []
+      required: false
+    - id: 13
+      name: deadline
+      label: Deadline
+      hint: Select the date the finished banner is needed.
+      type: date
       options: []
       required: true
     - id: 14
-      name: email_phone
-      label: email_phone
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 15
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 16
       name: note
-      label: note
-      hint: null
+      label: Additional Notes
+      hint: Add any other requirements, such as brand guidelines, animations, or usage notes.
       type: note
-      options: []
-      required: false
-    - id: 17
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: category
-      label: category
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: output_file
-      label: output_file
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: form_id
-      label: form_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: assigned_user
-      label: assigned_user
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_comments
-      label: form_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_notes
-      label: form_notes
-      hint: null
-      type: text
       options: []
       required: false

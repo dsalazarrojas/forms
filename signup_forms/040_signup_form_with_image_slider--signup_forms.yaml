@@ -4,198 +4,88 @@ inputSchema:
     title: Signup Form With Image Slider
     pages:
     - id: 1
-      name: main_page
-      label: main_page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: name
-      label: Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you want it to appear on your account.
       type: text
       options: []
       required: true
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+    - id: 2
+      name: email_address
+      label: Email Address
+      hint: Use an email you check regularly; this will be your login.
       type: email
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: password
       label: Password
-      hint: null
+      hint: At least 8 characters with a mix of letters and numbers.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: confirm_password
+      label: Confirm Password
+      hint: Re-enter the same password to confirm.
       type: text
       options: []
       required: true
     - id: 5
-      name: confirm_password
-      label: Confirm
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional mobile number for account recovery; include country code if outside the US.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
+      name: account_type
+      label: I Am Signing Up As
+      hint: Choose the option that best describes you.
+      type: select_one
+      options:
+      - Individual
+      - Business
+      - Student
+      - Other
       required: true
     - id: 7
-      name: slider
-      label: Slider
-      hint: null
-      type: select_multiple
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Select where you first saw us.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Search engine
+      - Social media
+      - Friend or colleague
+      - Advertisement
+      - Other
       required: false
     - id: 8
-      name: date
-      label: Date
-      hint: null
+      name: interests
+      label: Interests
+      hint: Choose topics you would like to see more of; you can update these later.
       type: select_multiple
       options:
-      - Monday
-      - Tuesday
-      - Wednesday
+      - News and updates
+      - Product tips
+      - Events and webinars
+      - Community stories
       required: false
     - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: select_multiple
+      name: terms_agreement
+      label: Terms Agreement
+      hint: Confirm you have read and agree to the Terms and Privacy Policy.
+      type: select_one
       options:
-      - 9am
-      - 10am
-      - 11am
-      required: false
+      - I agree to the Terms and Privacy Policy
+      required: true
     - id: 10
-      name: note
-      label: Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: email_option
-      label: Email Option
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: select_one
-      label: Select One
-      hint: null
+      name: marketing_opt_in
+      label: Email Updates
+      hint: Choose whether you want occasional product and marketing emails; you can unsubscribe anytime.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 14
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 15
-      name: integer
-      label: Integer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: decimal
-      label: Decimal
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: date_time
-      label: Date/Time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: file
-      label: File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: upload
-      label: Upload
-      hint: null
-      type: select_multiple
-      options:
-      - File 1
-      - File 2
-      - File 3
-      required: false
-    - id: 20
-      name: date
-      label: Date
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: time
-      label: Time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: select_one_date
-      label: Select One Date
-      hint: null
-      type: select_one
-      options:
-      - Monday
-      - Tuesday
-      required: false
-    - id: 23
-      name: select_multiple_date
-      label: Select Multiple Dates
-      hint: null
-      type: select_multiple
-      options:
-      - Monday
-      - Tuesday
-      required: false
-    - id: 24
-      name: date_range
-      label: Date Range
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: integer_range
-      label: Integer Range
-      hint: null
-      type: text
-      options: []
+      - Yes, send me occasional updates
+      - No, do not send marketing emails
       required: false

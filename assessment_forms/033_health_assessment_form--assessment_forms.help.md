@@ -1,41 +1,32 @@
-# health_assessment_form - Help Guide
+# Health Assessment Form - Help Guide
+
 ## Purpose
-The health assessment form is designed to collect and store patient health information, including medical history, health risks, and test results. This information is used to assess the health status of patients and identify potential risks or conditions that may impact their health.
+
+This form captures a general health history and screening snapshot for a single visit. It is used by clinic staff, nurses, or wellness coordinators to record identifying information, chief concern, allergies, medications, past and family history, lifestyle factors, and vital signs. The resulting summary supports preventive counseling and referral decisions without replacing a full clinical examination.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the form sections and ensure you are completing the form for the right patient.
-2. Complete each field according to your knowledge and available information.
-3. Answer questions honestly and accurately.
-4. Ensure all required fields are completed.
+Complete the form with the patient present and verify identifiers before you begin. Record name, date of birth, and assessment date first, then work through medical history and lifestyle questions exactly as the patient reports them. Leave optional fields blank only when the information is truly not available, and review allergies and medications aloud with the patient before saving.
 
 ## Field-by-Field Explanation
 
-* **Medical History** (`medical_history`, note, required: false): This field is used to record any significant medical history of the patient.
-* **Allergies** (`allergies`, select_multiple, required: false): Check if the patient has any allergies.
-* **Medical History Conditions** (`medical_history_conditions`, select_multiple, required: false): Indicate if the patient has any medical conditions, such as diabetes or high blood pressure.
-* **Diseases** (`medical_history_diseases`, select_multiple, required: false): Check if the patient has any known diseases.
-* **Health Assessment 1** (`health_assessment_1`, select_one, required: false): Assess the patient's health status using a single assessment criteria.
-* **Health Assessment 2** (`health_assessment_2`, select_one, required: false): Assess the patient's health status using another single assessment criteria.
-* **Health Assessment 3** (`health_assessment_3`, select_one, required: false): Assess the patient's health status using another single assessment criteria.
-* **Health Assessment 4** (`health_assessment_4`, select_one, required: false): Assess the patient's health status using another single assessment criteria.
-* **Health Assessment 5** (`health_assessment_5`, select_one, required: false): Assess the patient's health status using another single assessment criteria.
-* **Health Assessment 6** (`health_assessment_6`, select_one, required: false): Assess the patient's health status using another single assessment criteria.
-* **Health Risks** (`health_risks`, select_multiple, required: false): Identify any health risks or concerns.
-* **Medications** (`medications`, text, required: false): Record any medications the patient is taking.
-* **Test Results** (`test_results`, text, required: false): Record any test results or lab values.
-* **Medical History Notes** (`medical_history_notes`, text, required: false): Enter any relevant medical history notes.
-* **Medical History Comments** (`medical_history_comments`, text, required: false): Enter any additional medical history comments.
-* **Medical History Other** (`medical_history_other`, text, required: false): Enter any other relevant medical history information.
-* **Medical History Other Details** (`medical_history_other_details`, text, required: false): Enter any additional details related to the medical history.
-* **Medical History Other Info** (`medical_history_other_info`, text, required: false): Enter any other relevant medical history information.
-* **Medical History Other Info 2** (`medical_history_other_info_2`, text, required: false): Enter any other relevant medical history information.
-* **Health Risk Assessment** (`health_risk_assessment`, text, required: false): Enter a risk assessment or conclusion.
-* **Follow-up Instructions** (`follow-up_instructions`, text, required: false): Enter any follow-up instructions or next steps.
-* **Medical History Other Medical Info** (`medical_history_other_medical_info`, text, required: false): Enter any other relevant medical history information.
-* **Medical History Other Family Info** (`medical_history_other_family_info`, text, required: false): Enter any other relevant family medical history information.
-* **Medical History Other Social Info** (`medical_history_other_social_info`, text, required: false): Enter any other relevant social medical history information.
-* **Medical History Other Education** (`medical_history_other_education`, text, required: false): Enter any other relevant medical history information related to education.
+* **Patient Name** (`patient_name`, text, required): Full legal name matching the patient's record; ask for spelling if unsure.
+* **Date of Birth** (`date_of_birth`, date, required): YYYY-MM-DD; used to confirm identity and age-appropriate screening.
+* **Assessment Date** (`assessment_date`, date, required): Date the history is taken.
+* **Chief Concern or Reason for Visit** (`chief_concern`, text, optional): One or two sentences in the patient's own words, for example persistent headache for two weeks.
+* **Allergies** (`allergies`, text, optional): List specific allergen and reaction, or write None or Unknown.
+* **Current Medications** (`current_medications`, text, optional): Include prescription, over-the-counter, and supplements with doses, or None.
+* **Past Medical History** (`past_medical_history`, select_multiple, optional): Check all that apply; choose None of the above if the history is negative.
+* **Family History** (`family_history`, text, optional): Conditions in parents, siblings, or children with relationship noted.
+* **Smoking Status** (`smoking_status`, select_one, optional): Single best match for current tobacco use.
+* **Alcohol Use** (`alcohol_use`, select_one, optional): Single best match for drinking frequency.
+* **Exercise Frequency** (`exercise_frequency`, select_one, optional): Average physical activity per week recently.
+* **Vital Signs and Measurements** (`vital_signs_notes`, text, optional): Record numeric values with units when taken today, for example BP 122/78 mmHg.
+* **Health Risk Screening** (`health_risks_screening`, select_multiple, optional): Check each risk factor identified during the visit.
+* **Recent Test Results** (`test_results`, text, optional): Summarize labs or screenings, or write Pending if results are not yet available.
+* **Assessor Notes and Plan** (`assessor_notes`, text, optional): Free text for observations and overall risk impression.
+* **Follow-Up Instructions** (`follow_up_instructions`, text, optional): Clear next steps, referrals, and when to return.
 
-Note: The fields marked as "required: false" are not mandatory and can be omitted if not applicable.
+## Before publishing
+
+This is a health-history intake form, not a diagnostic tool, and completing it does not establish a diagnosis, treatment plan, or compliance with any clinical guideline or screening mandate. It does not replace history-taking, examination, or counseling by a qualified clinician. Store completed forms as protected health information with access limited to authorized care team members, never collect more detail than your workflow requires, and have your clinical lead confirm that the condition lists and lifestyle questions fit your population. If you collect results for more than one patient, ensure your privacy notice covers this intake and that retention follows your medical-record policy.

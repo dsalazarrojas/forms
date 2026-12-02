@@ -6,35 +6,62 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it should appear on your badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter your last name as it should appear on your badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Enter the email address where you want to receive your virtual event access link and updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Enter your phone number if you want to receive text reminders about the event.
       type: text
       options: []
       required: false
     - id: 5
       name: company
       label: Company
-      hint: null
+      hint: Enter the name of the company you represent, if you are registering on behalf of a business.
       type: text
       options: []
       required: false
+    - id: 6
+      name: job_title
+      label: Job Title
+      hint: Enter your job title, if you want exhibitors to know your role.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: interest_topics
+      label: What topics are you most interested in?
+      hint: Select all the areas you want to focus on during the trade show.
+      type: select_multiple
+      options:
+      - Product Demonstrations
+      - Networking
+      - Keynote Presentations
+      - Exhibitor Booths
+      required: false
+    - id: 8
+      name: exhibitor_contact_consent
+      label: May exhibitors contact you after the event?
+      hint: Choose Yes if you are open to exhibitors following up with you after the show.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

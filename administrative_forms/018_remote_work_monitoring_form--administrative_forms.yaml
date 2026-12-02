@@ -1,209 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: remote_work_monitoring_form
+    title: Remote Work Monitoring Form
     pages:
     - id: 1
-      name: remote_work_days
-      label: remote work days
-      hint: null
-      type: number
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name as it appears in HR records
+      type: text
       options: []
       required: true
     - id: 2
-      name: completed_tasks
-      label: completed tasks
-      hint: null
-      type: select_multiple
-      options:
-      - Task 1
-      - Task 2
-      - Task 3
+      name: employee_email
+      label: Work Email
+      hint: Your company email address for follow-up
+      type: email
+      options: []
       required: true
     - id: 3
-      name: challenges_faced
-      label: challenges_faced
-      hint: null
+      name: department
+      label: Department
+      hint: e.g., Marketing, Engineering, Finance
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: time_spent
-      label: time spent
-      hint: null
-      type: time
+      name: manager_name
+      label: Manager Name
+      hint: Name of your direct supervisor
+      type: text
       options: []
       required: true
     - id: 5
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: assigned_tool
-      label: assigned tool
-      hint: null
-      type: select_one
-      options:
-      - ChatJIMMY
-      - Other
-      required: true
-    - id: 7
-      name: chat_id
-      label: chat ID
-      hint: null
+      name: remote_work_location
+      label: Remote Work Location
+      hint: City and state or country where you are working remotely
       type: text
       options: []
-      required: false
-    - id: 8
-      name: assigned_manager
-      label: assigned manager
-      hint: null
-      type: select_one
-      options:
-      - Manager 1
-      - Manager 2
-      - Manager 3
       required: true
-    - id: 9
-      name: remote_work_start_time
-      label: remote work start time
-      hint: null
+    - id: 6
+      name: monitoring_period_start
+      label: Monitoring Period Start Date
+      hint: First day of the period you are reporting
       type: date
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: monitoring_period_end
+      label: Monitoring Period End Date
+      hint: Last day of the period you are reporting
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: work_arrangement
+      label: Work Arrangement
+      hint: Select the arrangement that was approved for this period
+      type: select_one
+      options:
+      - Fully Remote
+      - Hybrid 3 Days Remote
+      - Hybrid 2 Days Remote
+      - Occasional Remote
+      required: true
+    - id: 9
+      name: days_worked_remotely
+      label: Days Worked Remotely
+      hint: Number of days you actually worked remotely in this period
+      type: number
+      options: []
+      required: true
     - id: 10
-      name: remote_work_end_time
-      label: remote work end time
-      hint: null
-      type: time
+      name: tasks_completed
+      label: Key Tasks Completed
+      hint: List 3 to 5 major tasks or deliverables finished while remote
+      type: text
       options: []
       required: true
     - id: 11
-      name: remote_work_break_time
-      label: remote work break time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 12
-      name: remote_work_location
-      label: remote work location
-      hint: null
+      name: challenges_faced
+      label: Challenges or Blockers
+      hint: Describe any connectivity, access, or collaboration issues if any; write None if none
       type: text
       options: []
-      required: true
-    - id: 13
-      name: remote_work_comments
-      label: remote work comments
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 14
-      name: manager_comments
-      label: manager comments
-      hint: null
-      type: note
-      options: []
       required: false
-    - id: 15
-      name: remote_work_employees
-      label: remote work employees
-      hint: null
-      type: select_multiple
-      options:
-      - Employee 1
-      - Employee 2
-      required: true
-    - id: 16
-      name: manager_approvals
-      label: manager approvals
-      hint: null
-      type: select_multiple
-      options:
-      - Approval 1
-      - Approval 2
-      required: false
-    - id: 17
-      name: remote_work_monitoring_manager
-      label: remote work monitoring manager
-      hint: null
-      type: select_one
-      options:
-      - Manager 1
-      - Manager 2
-      - Manager 3
-      required: true
-    - id: 18
-      name: monitoring_period
-      label: monitoring period
-      hint: null
-      type: select_one
-      options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      - Thursday
-      - Friday
-      required: true
-    - id: 19
-      name: monitoring_frequency
-      label: monitoring frequency
-      hint: null
+    - id: 12
+      name: check_in_frequency
+      label: Check-In Frequency
+      hint: How often you checked in with your manager during this period
       type: select_one
       options:
       - Daily
+      - Twice Weekly
       - Weekly
-      - Monthly
+      - As Needed
       required: true
-    - id: 20
-      name: remote_work_status
-      label: remote work status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 21
-      name: manager_status
-      label: manager status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 22
-      name: remote_work_notes
-      label: remote work notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: manager_notes
-      label: manager notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: remote_work_form_status
-      label: remote work form status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 25
-      name: comments
-      label: comments
-      hint: null
+    - id: 13
+      name: manager_feedback
+      label: Manager Feedback
+      hint: Manager to summarize productivity, communication, and any action items
       type: text
       options: []
       required: false
+    - id: 14
+      name: next_period_goals
+      label: Goals for Next Period
+      hint: 1 to 3 goals or deliverables planned for the next monitoring period
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Confirm that the information above is accurate
+      type: select_one
+      options:
+      - I confirm the information is accurate
+      - I need to revise — will resubmit
+      required: true

@@ -1,188 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: Pranic Healin Session Form
+    title: Pranic Healing Session Form
     pages:
     - id: 1
-      name: session_details
-      label: Session Details
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Full name of the client receiving the session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: session_time
-      label: session_time
-      hint: null
-      type: time
+      name: client_phone
+      label: Client Phone Number
+      hint: Best phone number to reach the client for scheduling and reminders.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: session_date
-      label: session_date
-      hint: null
-      type: date
+      name: client_email
+      label: Client Email Address
+      hint: Email address for booking confirmation and session reminders.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: session_date_end
-      label: session_date_end
-      hint: null
+      name: session_date
+      label: Session Date
+      hint: Date of the scheduled healing session.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: session_start_time
-      label: start_time
-      hint: null
+      label: Start Time
+      hint: Time the session is scheduled to begin.
       type: time
       options: []
-      required: false
+      required: true
     - id: 6
-      name: session_duration
-      label: session_duration
-      hint: null
-      type: number
+      name: session_end_time
+      label: End Time
+      hint: Time the session is expected to end. Leave blank to use the standard duration.
+      type: time
       options: []
       required: false
     - id: 7
-      name: session_date_start
-      label: start_date
-      hint: null
-      type: date
+      name: session_duration
+      label: Duration (Minutes)
+      hint: Planned session length in minutes.
+      type: number
       options: []
       required: false
     - id: 8
-      name: session_date_end
-      label: end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: session_time
-      label: session_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: session_status
-      label: session_status
-      hint: null
+      name: session_type
+      label: Session Type
+      hint: Choose whether this is a private one-on-one session or a group session.
       type: select_one
       options:
-      - Booked
-      - Cancel
-      - Done
-      required: false
-    - id: 11
-      name: session_note
-      label: session_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: client_name
-      label: client_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: session_date_note
-      label: session_date_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: client_phone
-      label: client_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
+      - Private
+      - Group
+      required: true
+    - id: 9
       name: assigned_to
-      label: assigned_to
-      hint: null
+      label: Assigned Therapist
+      hint: Select the therapist who will conduct the session.
       type: select_one
       options:
       - Jimmy
       - Sarah
       - Jane
-      required: false
-    - id: 17
-      name: session_status_label
-      label: session_status_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: session_type
-      label: session_type
-      hint: null
+      required: true
+    - id: 10
+      name: session_status
+      label: Session Status
+      hint: Current status of the session. Update it as the session progresses.
       type: select_one
       options:
-      - Private
-      - Group
-      required: false
-    - id: 19
-      name: client_note
-      label: client_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: client_email
-      label: client_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: client_phone_note
-      label: client_phone_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
+      - Booked
+      - Cancelled
+      - Done
+      required: true
+    - id: 11
       name: session_note
-      label: session_note
-      hint: null
+      label: Session Notes
+      hint: Any notes about the session, such as techniques used or client feedback.
       type: note
-      options: []
-      required: false
-    - id: 24
-      name: session_type_note
-      label: session_type_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: session_type_label
-      label: session_type_label
-      hint: null
-      type: text
       options: []
       required: false

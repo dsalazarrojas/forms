@@ -1,62 +1,51 @@
-This form is designed to collect information for a coaching session. It is intended for coaches to provide details about their coaching experience, qualifications, and the participant's information for a coaching session. 
+# Cricket Coaching Session Request — Help Guide
 
-To ensure accuracy and prevent duplicate entries, this form checks for non-duplication based on participant and coaching session details. 
-
-Please note that the form requires accurate and detailed input for all fields to provide the best coaching experience.
-
-</thinking>
-
-# cricket_coaching_session_request - Help Guide
 ## Purpose
-The cricket coaching session request form is designed to gather necessary information about the coaching session. This includes details about the participant, coaching session, and coach's experience. The form ensures accuracy and prevents duplicate entries by checking for participant and coaching session details.
+
+Players and parents use this form to request a cricket coaching session from our coaching team. It captures who the session is for, the player's experience level, which skills to work on, and when and where you would like to train, so the coach can confirm a suitable slot. Submitting it is a request, not a confirmed booking — the coach replies to confirm the time, venue, and any fee before anything is locked in.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-1. Enter the participant's first name and last name in the respective fields.
-2. Provide the participant's email and confirm it for verification purposes.
-3. Enter the participant's phone number.
-4. Specify the participant's details.
-5. Choose whether the coaching session is available or not.
-6. Select the coaching level.
-7. Set the session date and time.
-8. Specify the session duration.
-9. Enter the coaching session details.
-10. Set the coaching fee.
-11. Choose whether the coaching fee is frequent or one-time.
-12. Enter the participant's age.
-13. Select the participant's gender.
-14. Select the participant's grade.
-15. Enter the participant's school.
-16. Enter the participant's coach's name.
-17. Describe the participant's coach's experience.
-18. List the coach's qualifications.
-19. Enter any session notes.
-20. Provide the participant's agreement.
-21. Provide the coach's agreement.
+
+1. Enter your contact details; if you are requesting for a child, give your own name and phone.
+2. Tell us who the session is for and the player's age and playing experience.
+3. Pick the skills to work on and whether you want one-on-one, small-group, or team coaching.
+4. Choose a preferred date, start time, and session length, plus an alternate date if you have one.
+5. Select a location preference and describe what the player wants to improve.
+6. Complete the consent confirmation (a parent or guardian must submit for players under 18) and send.
 
 ## Field-by-Field Explanation
-- **First name** (1, Text, Required): Enter the participant's first name.
-- **Last name** (2, Text, Required): Enter the participant's last name.
-- **Email** (3, Email, Required): Enter the participant's email address.
-- **Confirm Email** (4, Email, Required): Confirm the participant's email address for verification purposes.
-- **Phone** (5, Text, Required): Enter the participant's phone number.
-- **Participant details** (6, Text, Required): Enter any relevant details about the participant.
-- **Coaching type** (7, Select One, Required): Choose whether the coaching session is available or not.
-- **Coaching level** (8, Select One, Required): Select the coaching level required.
-- **Session date** (9, Date, Required): Set the coaching session date.
-- **Session time** (10, Time, Required): Set the coaching session time.
-- **Session duration** (11, Number, Required): Specify the coaching session duration in minutes or hours.
-- **Session details** (12, Text, Required): Enter any additional details about the coaching session.
-- **Coaching fee** (13, Number, Required): Set the coaching fee.
-- **Coaching fee frequency** (14, Select One, Required): Choose whether the coaching fee is frequent or one-time.
-- **Participant age** (15, Number, Required): Enter the participant's age.
-- **Participant gender** (16, Select One, Required): Select the participant's gender.
-- **Participant grade** (17, Select One, Required): Select the participant's grade.
-- **Participant school** (18, Text, Required): Enter the participant's school.
-- **Participant coach** (19, Text, Required): Enter the coach's name.
-- **Coach name** (20, Text, Required): Enter the coach's name.
-- **Coach experience** (21, Text, Required): Describe the coach's experience.
-- **Coach qualifications** (22, Text, Required): List the coach's qualifications.
-- **Session notes** (23, Text, Required): Enter any session notes.
-- **Participant agreement** (24, Text, Required): Provide the participant's agreement.
-- **Coaching agreement** (25, Text, Required): Provide the coach's agreement.
+
+* **First Name / Last Name**: The requester's name — yours, or the parent/guardian's for junior requests.
+* **Email Address**: Where confirmations and schedule changes are sent.
+* **Confirm Email**: A re-entry check so a typo doesn't lose your confirmation.
+* **Phone Number**: Used on session day for weather calls or venue changes.
+* **Who Is This Session For**: Whether you are the player or requesting for someone else.
+* **Player's Full Name**: The person being coached.
+* **Player's Age**: Helps the coach plan drills and safety appropriately.
+* **Playing Experience**: From complete beginner through representative level.
+* **Areas To Work On**: All skills you want covered — batting, bowling, fielding, keeping, fitness, or tactics.
+* **Session Format**: Individual attention or shared sessions with other players.
+* **Preferred Date / Alternate Date**: Your first-choice and backup dates.
+* **Preferred Start Time**: When the session should begin.
+* **Session Length**: 30, 60, or 90 minutes.
+* **Location Preference**: Coach's venue, your ground, an indoor centre, or to be discussed.
+* **Goals For The Session**: What improvement matters most to the player.
+* **Injuries Or Conditions To Know About**: Anything affecting safe participation; optional.
+* **Current Club Or School**: Optional context about the player's current set-up.
+* **Consent Confirmation**: Confirms adult status or guardian consent for under-18s.
+* **How Did You Hear About Us**: Optional feedback on outreach.
+* **Anything Else**: Pricing, equipment, or availability questions.
+
+## Tips
+
+- Give an alternate date — weekend slots go quickly and a backup doubles your chances of an early confirmation.
+- Be specific in "Goals For The Session"; "better shot selection against spin" gets a better-planned session than "batting".
+- Mention injuries even if they seem minor; the coach will adapt drills around them.
+
+## Before publishing
+
+- State your rates and payment process on the page or in the confirmation email before launch. This form deliberately does not collect fees or card details; do not add payment fields without a proper payment provider.
+- Publish your weather and cancellation policy (who decides on rain calls, how much notice, refund or reschedule terms) — outdoor cricket requests are weather-dependent and this form does not cover it.
+- Confirm the location options match venues you actually have access to, including any booking or council permit requirements for public grounds.
+- For junior players, review this form against your organisation's safeguarding policy (coach vetting, parent communication channels, photography consent) before making it live.
+- Set expectations by stating somewhere visible how quickly coaches typically respond to requests.

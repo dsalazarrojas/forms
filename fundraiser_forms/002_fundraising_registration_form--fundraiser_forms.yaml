@@ -1,126 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: fundraising_registration_form
+    title: Fundraising Registration Form
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name as shown on your fundraising page or account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: fundraising_info
-      label: Fundraising Info
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter your last name as shown on your fundraising page or account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_details
-      label: Contact Details
-      hint: Enter your phone number in E.164 format
+      name: email
+      label: Email
+      hint: We will send your fundraising page details, updates, and donation notices to this address.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone
+      hint: Optional. Only needed if we may contact you by phone about your campaign.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: fundraising_objectives
-      label: Fundraising Objectives
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false
     - id: 5
-      name: fundraising_target
-      label: Fundraising Target
-      hint: null
-      type: number
+      name: campaign_name
+      label: Campaign or Cause
+      hint: Optional. Enter the campaign or cause you are fundraising for, if it has a name.
+      type: text
       options: []
       required: false
     - id: 6
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Stripe
-      - PayPal
-      - Bank Transfer
-      required: false
-    - id: 7
-      name: payment_frequency
-      label: Payment Frequency
-      hint: null
-      type: select_one
-      options:
-      - One Time
-      - Recurring
-      - Semi Monthly
-      required: false
-    - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: fundraising_goal
+      label: Fundraising Goal
+      hint: Enter the amount you aim to raise. Use numbers only, no currency symbols.
+      type: number
       options: []
       required: false
+    - id: 7
+      name: fundraising_method
+      label: How Do You Plan to Fundraise?
+      hint: Select all the ways you expect to raise money for this campaign.
+      type: select_multiple
+      options:
+      - Personal Fundraising Page
+      - Host an Event
+      - Auction or Raffle
+      - Corporate Sponsorship
+      - Pledge Drive
+      - Other
+      required: false
+    - id: 8
+      name: fundraising_experience
+      label: Fundraising Experience
+      hint: Optional. Helps us decide how much setup support to offer you.
+      type: select_one
+      options:
+      - First-Time Fundraiser
+      - Participated Before
+      - Experienced Fundraiser
+      required: false
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: story
+      label: Your Fundraising Story
+      hint: Optional. Share a short message we can use on your fundraising page to explain why this cause matters to you.
+      type: text
       options: []
       required: false
     - id: 10
-      name: user_agreement
-      label: User Agreement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: organization
+      label: Organization or Team
+      hint: Optional. If you are fundraising with a team, employer, or organization, list it here.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: user_agreement_terms
-      label: User Agreement Terms
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: user_agreement_terms_terms
-      label: User Agreement Terms
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: user_agreement_terms_terms
-      label: User Agreement Terms
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: date
-      label: Date
-      hint: null
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: Optional. Choose the date you would like your campaign or fundraising page to go live.
       type: date
       options: []
       required: false
-    - id: 15
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+    - id: 12
+      name: terms_agreement
+      label: Terms and Conditions Agreement
+      hint: Confirm you have read and agree to the fundraising terms and conditions.
+      type: select_one
+      options:
+      - Yes, I Agree
+      - No, I Do Not Agree
+      required: true

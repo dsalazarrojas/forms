@@ -1,37 +1,40 @@
-# professional-risk-assessment-questionnaire - Help Guide
+# Professional Workplace Risk Assessment Questionnaire - Help Guide
+
 ## Purpose
-The Professional Risk Assessment Questionnaire is a comprehensive tool used to evaluate and document potential risks associated with a specific workplace or process. This form is part of a broader risk assessment process that identifies and prioritizes risks to ensure a safe working environment.
+
+This questionnaire supports a professional workplace risk assessment by capturing who was assessed, where the work occurs, what hazards are present, and what controls are already in place. It is completed by a supervisor, safety lead, or assessor before a review meeting. The form collects assessor details, work areas, hazard categories, current controls, overall risk level, and reviewer sign-off so follow-up actions are traceable.
 
 ## How To Complete This Form
-1. Answer each question carefully and accurately to the best of your knowledge.
-2. For select multiple and select one fields, choose one or more relevant options from the list.
-3. Enter dates in the date fields in the correct format (MM/DD/YYYY).
-4. Review all fields carefully before submitting the form.
+
+1. Enter the assessor's name, the job title and department being assessed, and the date of the assessment.
+2. Select the workplace areas and hazard categories that apply. Be specific — choose only what you actually observed.
+3. Describe current risk controls, select the training status and overall risk level, and set a planned review date.
+4. Add any observations or linked evidence, then have the reviewer record the outcome, name, email, and signature date.
 
 ## Field-by-Field Explanation
 
-* **What is your name** (`name`, `text`, required/optional): Enter your name as it appears on your official identification document.
-* **Job Title** (`job_title`, `text`, required): Enter your job title or position.
-* **What are the main areas of your workplace?** (`risk_areas`, `select_multiple`, required/optional): Choose one or more relevant options from the list (Area 1 to 8).
-* **Training Procedure** (`training_procedure`, `select_one`, required): Choose one relevant procedure from the list (Procedure 1 to 6).
-* **Prophets** (`prophets`, `number`, optional): Enter the number of prophets or relevant information.
-* **Risk management process** (`risk_management_process`, `text`, required): Describe the risk management process used in the assessment.
-* **Hazard Areas** (`hazard_areas`, `select_multiple`, required/optional): Choose one or more relevant options from the list (Hazard 1 to 6).
-* **Risk Level** (`risk_level`, `number`, required): Enter a numerical risk level from 1 to 10.
-* **Date of risk assessment** (`risk_assessment_date`, `date`, required): Enter the date of the risk assessment in the correct format (MM/DD/YYYY).
-* **Number of employees** (`risk_assessment_employee_count`, `number`, required): Enter the number of employees involved in the risk assessment.
-* **Comments** (`risk_assessment_comments`, `note`, optional): Enter any additional comments or information.
-* **Signoff/Approval** (`risk_assessment_signoff_approval`, `select_one`, required): Choose one relevant option from the list (Approved or Not Approved).
-* **Review Date** (`risk_assessment_review_date`, `date`, required): Enter the date of the review in the correct format (MM/DD/YYYY).
-* **Reviewer Signature** (`risk_assessment_reviewer_signature`, `select_one`, required): Choose one relevant option from the list (Yes or No).
-* **Reviewer Name** (`risk_assessment_reviewer_name`, `text`, required): Enter the name of the reviewer.
-* **Reviewer Title** (`risk_assessment_reviewer_title`, `text`, optional): Enter the title of the reviewer.
-* **Reviewer Email** (`risk_assessment_reviewer_email`, `email`, required): Enter the email address of the reviewer.
-* **Reviewer Department** (`risk_assessment_reviewer_department`, `text`, optional): Enter the department of the reviewer.
-* **Reviewer Phone** (`risk_assessment_reviewer_phone`, `text`, optional): Enter the phone number of the reviewer.
-* **Reviewer Location** (`risk_assessment_reviewer_location`, `text`, optional): Enter the location of the reviewer.
-* **Reviewer Remarks** (`risk_assessment_reviewer_remarks`, `text`, optional): Enter any additional remarks or comments from the reviewer.
-* **Reviewer Signature Date** (`risk_assessment_reviewer_signature_date`, `date`, optional): Enter the date of the reviewer's signature in the correct format (MM/DD/YYYY).
-* **Reviewer Signature Title** (`risk_assessment_reviewer_signature_title`, `text`, optional): Enter the title of the reviewer's signature.
-* **Reviewer Signature Name** (`risk_assessment_reviewer_signature_name`, `text`, optional): Enter the name of the reviewer's signature.
-* **Reviewer Signature Remark** (`risk_assessment_reviewer_signature_remark`, `text`, optional): Enter any additional remarks or comments from the reviewer's signature.
+* **Assessor Name** (`assessor_name`, text, required): Person completing the assessment.
+* **Job Title** (`job_title`, text, required): Role or group the assessment covers.
+* **Department or Work Area** (`department`, text, required): Team or location, e.g., "Warehouse — Goods In" or "Community Nursing Team."
+* **Workplace Areas Assessed** (`risk_areas`, select_multiple, optional): Physical or operational areas included, from office work to field work.
+* **Hazard Categories Present** (`hazard_areas`, select_multiple, optional): Hazard types observed, such as manual handling, machinery, or psychosocial workload.
+* **Current Risk Controls in Place** (`risk_management_process`, note, required): Existing controls — training, guards, PPE, procedures, supervision.
+* **Relevant Training Completed** (`training_status`, select_one, required): Whether required training is current, due, or not applicable.
+* **Overall Risk Level** (`risk_level`, select_one, required): Assessed level before additional controls — Low, Medium, High, or Very High.
+* **Assessment Date** (`risk_assessment_date`, date, required): When the assessment was completed.
+* **Planned Review Date** (`risk_assessment_review_date`, date, required): When the assessment must be reviewed.
+* **Additional Observations** (`risk_assessment_comments`, note, optional): Observations, referenced evidence, or actions needed.
+* **Assessment Outcome** (`risk_assessment_signoff_approval`, select_one, required): Manager's decision — Approved, Approved with Actions, or Reassessment Required.
+* **Reviewer Name** (`risk_assessment_reviewer_name`, text, required): Manager or safety lead who reviewed the assessment.
+* **Reviewer Email** (`risk_assessment_reviewer_email`, email, required): Contact for follow-up.
+* **Reviewer Signature Date** (`risk_assessment_reviewer_signature_date`, date, optional): When the reviewer signed off.
+
+## Tips
+
+* Walk the work area before completing the form; do not assess from memory alone.
+* Use the Additional Observations field to note anything that needs a photo, measurement, or follow-up action and assign an owner outside this form.
+* Set the review date based on your organization's policy — typically sooner for High or Very High risks.
+
+## Before Publishing
+
+This questionnaire records observations and judgments — it is not itself a legal compliance certificate and does not replace a site-specific risk assessment by a competent person under applicable health and safety law. Have a qualified reviewer validate the risk level and controls before acting on them. Store completed assessments securely, since they may contain sensitive workplace and personnel information, and retain them for the period your jurisdiction requires. A typed name in the Reviewer Name field is an acknowledgment, not a legally binding electronic signature unless your organization has adopted an approved e-signature process.

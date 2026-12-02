@@ -1,73 +1,139 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: product_quality_complaint_form
+    title: Product Quality Complaint
     pages:
     - id: 1
-      name: submit_complaint
-      label: Submit Complaint
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 2
       name: product_name
       label: Product Name
-      hint: null
+      hint: The product as named on the packaging, receipt, or order confirmation.
       type: text
       options: []
       required: true
-    - id: 3
-      name: complaint_description
-      label: Complaint Description
-      hint: null
+    - id: 2
+      name: model_or_batch_code
+      label: Model Or Batch Code
+      hint: Usually printed on the product, box, or barcode sticker - this helps us trace the exact production run.
       type: text
+      options: []
+      required: false
+    - id: 3
+      name: purchase_date
+      label: Purchase Date
+      hint: When you bought the product. An approximate date is fine if you no longer have the receipt.
+      type: date
       options: []
       required: true
     - id: 4
-      name: product_quality_issue
-      label: Product Quality Issue
-      hint: null
+      name: purchased_from
+      label: Where It Was Purchased
+      hint: The channel you bought through, so we route the claim correctly.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Directly from our website
+      - Physical retail store
+      - Online marketplace
+      - Other retailer
+      - Received as a gift (purchaser unknown)
       required: true
     - id: 5
-      name: attachment
-      label: Attachment
-      hint: null
-      type: note
+      name: order_number
+      label: Order Or Receipt Number
+      hint: From your confirmation email or receipt, if you have it.
+      type: text
       options: []
       required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: issue_category
+      label: Type Of Quality Issue
+      hint: Pick the option closest to the problem.
+      type: select_one
+      options:
+      - Arrived damaged or defective
+      - Stopped working during normal use
+      - Missing parts or accessories
+      - Wrong item received
+      - Finish or materials below expectations
+      - Safety concern
       required: true
     - id: 7
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
+      name: issue_first_noticed
+      label: When You First Noticed It
+      hint: Helps us distinguish shipping damage from manufacturing faults.
+      type: select_one
+      options:
+      - On opening the package
+      - During first use
+      - After repeated use
+      - At another point
       required: true
     - id: 8
-      name: customer_message
-      label: Customer Message
-      hint: null
+      name: complaint_description
+      label: Describe The Problem
+      hint: What happened, how the product was being used, and anything you tried before contacting us.
       type: text
       options: []
       required: true
     - id: 9
-      name: attachment_2
-      label: Attachment 2
-      hint: null
-      type: note
+      name: evidence_available
+      label: Evidence You Can Provide
+      hint: Select everything you could share if our team follows up.
+      type: select_multiple
+      options:
+      - Photos of the product
+      - Video showing the fault
+      - Receipt or proof of purchase
+      - Original packaging
+      - Nothing yet
+      required: false
+    - id: 10
+      name: desired_resolution
+      label: Preferred Resolution
+      hint: What outcome you are hoping for; final options depend on your warranty terms.
+      type: select_one
+      options:
+      - Repair
+      - Replacement
+      - Refund
+      - Store credit
+      - Reporting it is enough
+      required: false
+    - id: 11
+      name: full_name
+      label: Your Full Name
+      hint: So we can reference your case in follow-up contact.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: email
+      label: Email Address
+      hint: Our primary channel for case updates and resolution offers.
+      type: email
+      options: []
+      required: true
+    - id: 13
+      name: phone_number
+      label: Phone Number
+      hint: Optional - used only if email follow-up fails.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: additional_message
+      label: Anything Else
+      hint: Extra context, such as whether the product is still available for inspection.
+      type: text
       options: []
       required: false

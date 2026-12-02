@@ -1,182 +1,130 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: employee_referral_questionnaire
+    title: Employee Referral Questionnaire
     pages:
     - id: 1
-      name: first_name
-      label: first name
-      hint: null
+      name: referrer_name
+      label: Your Name
+      hint: Enter your full name as the employee making the referral.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: last name
-      hint: null
-      type: text
+      name: referrer_email
+      label: Your Email
+      hint: Use your work email so the team can reach you about the referral.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: job_title
-      label: job title
-      hint: null
+      name: referrer_department
+      label: Your Department
+      hint: The department or team you work in.
       type: text
       options: []
       required: false
     - id: 4
-      name: referred_by
-      label: referred by
-      hint: null
+      name: candidate_name
+      label: Candidate Name
+      hint: Full name of the person you are referring.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: referred_email
-      label: email
-      hint: null
+      name: candidate_email
+      label: Candidate Email
+      hint: The candidate's email address for follow-up.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: referred_phone
-      label: phone
-      hint: null
+      name: candidate_phone
+      label: Candidate Phone
+      hint: Optional. Include your country and area code if known.
       type: text
       options: []
       required: false
     - id: 7
-      name: referred_date
-      label: referred date
-      hint: null
-      type: date
+      name: candidate_current_role
+      label: Candidate's Current Role
+      hint: The job title the candidate holds today, if you know it.
+      type: text
       options: []
       required: false
     - id: 8
-      name: referred_time
-      label: referred time
-      hint: null
-      type: time
+      name: candidate_current_company
+      label: Candidate's Current Company
+      hint: Where the candidate currently works, if you know it.
+      type: text
       options: []
       required: false
     - id: 9
-      name: referred_note
-      label: referred note
-      hint: null
-      type: note
+      name: position_referred
+      label: Position Being Referred To
+      hint: The job title or open position you are referring the candidate for.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: manager_first_name
-      label: manager first name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: manager_last_name
-      label: manager last name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: manager_job_title
-      label: manager job title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: manager_referred_by
-      label: manager referred by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: manager_referred_email
-      label: manager email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: manager_referred_phone
-      label: manager phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: manager_referred_date
-      label: manager referred date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: manager_referred_time
-      label: manager referred time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: manager_referred_note
-      label: manager referred note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: referral_reason
-      label: referral reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: employee_name
-      label: employee name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: job_title
-      label: job title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: department
-      label: department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: team
-      label: team
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: manager
-      label: manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitted
-      label: submitted
-      hint: null
+      name: relationship
+      label: Relationship to Candidate
+      hint: Choose the option that best describes how you know the candidate.
       type: select_one
       options:
-      - 'yes'
-      - 'no'
+      - Former colleague
+      - Former manager
+      - Client or business contact
+      - Other
+      required: true
+    - id: 11
+      name: worked_together
+      label: Time Worked Together
+      hint: Roughly how long have you worked with the candidate?
+      type: select_one
+      options:
+      - Under 1 year
+      - 1 to 3 years
+      - 3 to 5 years
+      - More than 5 years
       required: false
+    - id: 12
+      name: strengths
+      label: Candidate Strengths
+      hint: Select every strength that makes the candidate a good fit.
+      type: select_multiple
+      options:
+      - Communication
+      - Teamwork
+      - Technical skills
+      - Leadership
+      - Reliability
+      - Other
+      required: false
+    - id: 13
+      name: why_recommend
+      label: Why Do You Recommend Them?
+      hint: Share specific examples of the candidate's work or character that support the referral.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: candidate_consent
+      label: Candidate Consent
+      hint: Confirm the candidate knows about this referral before you submit.
+      type: select_one
+      options:
+      - The candidate knows and agrees to this referral
+      - The candidate has not been informed yet
+      required: true

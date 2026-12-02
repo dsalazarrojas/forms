@@ -1,74 +1,31 @@
-# international_digital_services_invoice - Help Guide
+# International Digital Services Invoice Form - Help Guide
+
 ## Purpose
 
-The international digital services invoice is a form used to create professional invoices for services provided to customers. It collects information related to the billing process, customer details, products or services offered, payment terms, payment method, payment information, and other relevant details.
+This form creates invoices for digital services sold across borders — for example, consulting, design, development, or marketing services delivered remotely to clients in another country. It is used by freelancers and businesses to capture seller and buyer details, the services provided, currency, tax handling, and payment terms in a single record that can be sent to the customer.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Select the billing process from the "Billing Process" page.
-2. Enter the customer details on the "Customer Details" page.
-3. Enter the billing address on the "Billing Address" page.
-4. List the products or services offered on the "Products/Services" page.
-5. Specify the payment terms on the "Payment Terms" page.
-6. Select the payment method on the "Payment Method" page.
-7. Enter the payment information on the "Payment Info" page.
-8. Take notes on the "Notes" page.
-9. Enter the contact information on the "Email" and "Phone" pages.
-10. Enter the total amount and payment status on the "Total Amount" and "Payment Status" pages.
-11. Specify the payment date and time on the "Payment Date" and "Payment Time" pages.
-12. Assign the tool used on the "Assigned Tool" page.
+1. Enter the **Invoice Number** and **Invoice Date**, then your **Seller Name** and **Email**.
+2. Add the **Customer Name**, **Email**, and **Billing Address** (including country).
+3. Describe the **Services** provided, select the **Currency**, enter the **Total Amount**, and choose the **Tax Treatment** and **Payment Terms**.
+4. Select the **Preferred Payment Method** and **Payment Status**, add any **Notes**, and submit.
 
 ## Field-by-Field Explanation
 
-### Billing Process
-* **Billing Process** (`text`, required: false): Select the process that will be used to generate the invoice. Please choose the most relevant process for your needs.
+* **Invoice Number**: Unique identifier for this invoice.
+* **Invoice Date**: Date the invoice is issued.
+* **Seller or Business Name / Seller Email**: Your business details and billing contact.
+* **Customer Name / Customer Email / Billing Address**: Client details, including country for cross-border context.
+* **Services Description**: What digital services were delivered, with enough detail for the buyer to reconcile.
+* **Currency**: Currency the invoice is denominated in.
+* **Total Amount**: Total due, with tax handling noted in the next field.
+* **Tax Treatment**: How VAT/GST or reverse charge is applied.
+* **Payment Terms**: When payment is due.
+* **Preferred Payment Method**: How the buyer should pay.
+* **Payment Status**: Current state — draft, sent, paid, overdue, or cancelled.
+* **Notes**: Additional terms, purchase-order references, or instructions.
 
-### Customer Details
-* **Customer Details** (`select_one`, required: false): Select 'Yes' to confirm that the customer details will be entered in this form.
+## Before Publishing
 
-### Billing Address
-* **Billing Address** (`select_multiple`, required: false): Select 'Yes' to confirm that the billing address will be entered in this form.
-
-### Products/Services
-* **Products/Services** (`text`, required: false): Enter the products or services provided to the customer.
-
-### Payment Terms
-* **Payment Terms** (`text`, required: false): Specify the payment terms that will be applied to the services provided.
-
-### Payment Method
-* **Payment Method** (`select_one`, required: false): Select 'Yes' to confirm that the payment method will be specified in this form.
-
-### Payment Info
-* **Payment Info** (`select_multiple`, required: false): Select 'Yes' to confirm that the payment information will be entered in this form.
-
-### Notes
-* **Notes** (`note`, required: false): Enter any additional notes or comments about the services provided.
-
-### Email
-* **Email** (`email`, required: false): Enter the customer's email address.
-
-### Phone
-* **Phone** (`text`, required: false): Enter the customer's phone number.
-
-### Total Amount
-* **Total Amount** (`number`, required: false): Enter the total amount due to the customer.
-
-### Payment Status
-* **Payment Status** (`select_one`, required: false): Select the payment status, either 'Active' or 'Inactive'.
-
-### Payment Date
-* **Payment Date** (`date`, required: false): Enter the date of the payment.
-
-### Payment Time
-* **Payment Time** (`time`, required: false): Enter the time of the payment.
-
-### Assigned Tool
-* **Assigned Tool** (`text`, required: false): Enter the tool used to generate the invoice.
-
-## Tips
-
-* Please ensure to complete the form accurately and thoroughly to generate a professional invoice.
-* If you are unsure about any information, do not hesitate to contact the billing team.
-* Please review the form carefully before submitting it.
+This form produces an administrative invoice record — it does not calculate taxes, determine the correct VAT/GST or reverse-charge treatment, or guarantee compliance with any country's invoicing rules. Cross-border digital services often have specific place-of-supply and tax-collection obligations that vary by seller and buyer location; have a qualified accountant or tax advisor confirm the currency, tax treatment, and required invoice fields (such as tax IDs) before publishing. Do not present generated invoices as tax-compliant without that review, and ensure personal and financial data is stored securely with access limited to billing staff.

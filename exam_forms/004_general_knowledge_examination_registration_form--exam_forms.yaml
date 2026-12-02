@@ -1,119 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: general_knowledge_examination_registration_form
+    title: General Knowledge Examination Registration
     pages:
     - id: 1
-      name: exam_date
-      label: Exam Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 2
       name: participant_name
-      label: Participant Name
-      hint: null
+      label: Participant Full Name
+      hint: Your legal name as it should appear on the exam roster and score report.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: We send your seat assignment, room number, and score notice here.
+      type: email
+      options: []
+      required: true
     - id: 3
       name: contact_number
       label: Contact Number
-      hint: null
+      hint: Optional daytime phone in case we need to reach you about a schedule change.
       type: text
       options: []
       required: false
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: exam_date
+      label: Preferred Exam Date
+      hint: Pick the date you want to sit the exam from the published testing calendar.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: time
-      label: Time
-      hint: null
+      name: exam_time
+      label: Preferred Start Time
+      hint: Session start time on your chosen date; morning sessions usually fill first.
       type: time
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 6
       name: exam_type
-      label: Exam Type
-      hint: null
+      label: Exam Format
+      hint: How you want to take the exam.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Standard (in person)
+      - Online (remote proctored)
+      - Accommodated (extended time approved)
+      required: true
+    - id: 7
+      name: exam_level
+      label: Exam Level
+      hint: Choose the difficulty tier you are registering for.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
     - id: 8
       name: exam_location
-      label: Exam Location
-      hint: null
+      label: Acceptable Exam Locations
+      hint: Select every venue you can travel to; we assign you to one with open seats.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
+      - Main Campus Examination Hall
+      - Downtown Testing Center
+      - Riverside Community Center
+      - Online (remote proctored)
+      required: true
     - id: 9
-      name: exam_time
-      label: Exam Time
-      hint: null
-      type: time
+      name: location
+      label: Location Notes
+      hint: Optional room preference, campus, or accessibility need related to your chosen venue.
+      type: text
       options: []
       required: false
     - id: 10
       name: exam_duration
-      label: Exam Duration
-      hint: null
+      label: Approved Duration (Minutes)
+      hint: Only if pre-assigned, e.g. extended-time approvals. Leave blank if unsure.
       type: number
       options: []
       required: false
     - id: 11
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
+      name: exam_status
+      label: Registration Status
+      hint: For administrator use - tracks Registered, Confirmed, Waitlisted, or Cancelled.
+      type: select_one
+      options:
+      - Registered
+      - Confirmed
+      - Waitlisted
+      - Cancelled
       required: false
     - id: 12
-      name: exam_level
-      label: Exam Level
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
-      name: exam_status
-      label: Exam Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 14
       name: exam_result
       label: Exam Result
-      hint: null
+      hint: For administrator use after scoring - Pass, Fail, Pending, or Absent.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Pending
+      - Pass
+      - Fail
+      - Absent
       required: false

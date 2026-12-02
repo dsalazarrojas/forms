@@ -1,120 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: international_digital_services_invoice
+    title: International Digital Services Invoice Form
     pages:
     - id: 1
-      name: billing_process
-      label: Billing Process
-      hint: null
+      name: invoice_number
+      label: Invoice Number
+      hint: Unique invoice identifier or reference
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_details
-      label: customer_details
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: billing_address
-      label: billing_address
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: products_services
-      label: Products/Services
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: payment_info
-      label: Payment Info
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: total_amount
-      label: Total Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 13
-      name: payment_date
-      label: Payment Date
-      hint: null
+      name: invoice_date
+      label: Invoice Date
+      hint: Date the invoice is issued
       type: date
       options: []
-      required: false
-    - id: 14
-      name: payment_time
-      label: Payment Time
-      hint: null
-      type: time
+      required: true
+    - id: 3
+      name: seller_name
+      label: Seller or Business Name
+      hint: Legal name of the business issuing the invoice
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: seller_email
+      label: Seller Email
+      hint: Contact email for billing enquiries
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: customer_name
+      label: Customer Name
+      hint: Full name or company name of the customer
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: customer_email
+      label: Customer Email
+      hint: Email address where the invoice should be sent
+      type: email
+      options: []
+      required: true
+    - id: 7
+      name: billing_address
+      label: Billing Address
+      hint: Customer billing address including country
+      type: text
       options: []
       required: false
+    - id: 8
+      name: services_description
+      label: Services Description
+      hint: Description of the digital services provided
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: currency
+      label: Currency
+      hint: Currency for this invoice
+      type: select_one
+      options:
+      - USD
+      - EUR
+      - GBP
+      - AUD
+      - CAD
+      - JPY
+      - Other
+      required: true
+    - id: 10
+      name: total_amount
+      label: Total Amount
+      hint: Total amount due, excluding or including taxes as noted
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: tax_treatment
+      label: Tax Treatment
+      hint: How taxes are handled for this cross-border invoice
+      type: select_one
+      options:
+      - No tax charged — customer responsible (reverse charge)
+      - VAT/GST included in total
+      - VAT/GST added on top of subtotal
+      - Tax-exempt — reason in notes
+      required: false
+    - id: 12
+      name: payment_terms
+      label: Payment Terms
+      hint: e.g. Due on receipt, Net 15, Net 30
+      type: select_one
+      options:
+      - Due on receipt
+      - Net 15
+      - Net 30
+      - Net 45
+      - Custom — specify in notes
+      required: true
+    - id: 13
+      name: payment_method
+      label: Preferred Payment Method
+      hint: How the customer should pay this invoice
+      type: select_one
+      options:
+      - Bank transfer
+      - Credit or debit card
+      - PayPal
+      - Other — specify in notes
+      required: false
+    - id: 14
+      name: payment_status
+      label: Payment Status
+      hint: Current status of this invoice
+      type: select_one
+      options:
+      - Draft — not yet sent
+      - Sent — awaiting payment
+      - Paid
+      - Overdue
+      - Cancelled
+      required: true
     - id: 15
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: notes
+      label: Notes
+      hint: Additional terms, references, or instructions for the customer
       type: text
       options: []
       required: false

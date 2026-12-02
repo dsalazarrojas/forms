@@ -1,66 +1,44 @@
-# information_technology_application_form - Help Guide
-## Purpose
-This form is for applicants to submit their information for an IT or technology-related job position. By filling this form, you will provide the hiring team with an overview of your background and qualifications.
-## How To Complete This Form
-To complete this form, follow these steps:
+# Information Technology Job Application - Help Guide
 
-* Read each question carefully and answer accordingly.
-* Enter your name and email address for contact purposes.
-* Select the relevant options for your professional experience and qualifications.
-* You can upload your resume and cover letter if you like.
-* Fill in any other necessary information about your current or previous job positions.
+## Purpose
+This form is for candidates applying to an IT or technology position to submit their background and qualifications to the hiring team. It collects your contact information, the role and employment type you are seeking, your education, experience, and skills, and details about your current or most recent job. It also gives you a place to include your resume, cover letter, and links to a portfolio, resume, or LinkedIn profile.
+
+## How To Complete This Form
+1. Enter your first and last name and the email address where the hiring team can reach you.
+2. Choose the role and employment type you are applying for.
+3. Select your skill areas, education level, and years of experience.
+4. Paste your resume and cover letter, or provide links to them.
+5. If you want, add details about your current or most recent job, including title, dates, and duties.
+6. Finish with any portfolio, LinkedIn, license, or certification links.
 
 ## Field-by-Field Explanation
+* **First Name** (`first_name`, `text`, required): Your first name as it appears on official documents.
+* **Last Name** (`last_name`, `text`, required): Your last name as it appears on official documents.
+* **Email** (`email`, `email`, required): The email address you check regularly, where the hiring team can reach you.
+* **Phone Number** (`phone_number`, `text`, optional): A phone number where you can be reached during business hours.
+* **Desired Role** (`role`, `select_one`, optional): The IT or technology area you are applying for.
+* **Resume** (`resume_upload`, `note`, optional): Paste the text of your resume, or include a link if it is hosted online.
+* **Cover Letter** (`cover_letter`, `note`, optional): Paste your cover letter, briefly explaining why you are a good fit.
+* **Skills** (`skills`, `select_multiple`, optional): Select all the skill areas you have experience with.
+* **Highest Education Level** (`education_level`, `select_one`, optional): The highest level of education you have completed.
+* **Years of Experience** (`work_experience`, `number`, optional): The number of years you have worked in an IT or technology role.
+* **Desired Job Type** (`job_type`, `select_one`, optional): Whether you are seeking full-time, part-time, or freelance work.
+* **Desired Salary (Annual, USD)** (`salary_range`, `number`, optional): Your expected annual salary as a number, or blank if open to negotiation.
+* **Job Start Date** (`job_start_date`, `date`, optional): The date you started your current or most recent job.
+* **Job End Date** (`job_end_date`, `date`, optional): The date you left the role, if you no longer hold it.
+* **Job Title** (`job_title`, `text`, optional): The title of your current or most recent job.
+* **Workplace** (`work_place`, `text`, optional): The company or organization where you held the job.
+* **Job Description** (`job_description`, `text`, optional): Your duties and responsibilities in that role.
+* **Job Status** (`job_status`, `select_one`, optional): Whether this job is current, former, or retired.
+* **Resume Link** (`resume_link`, `text`, optional): A URL where your resume is hosted online.
+* **Portfolio Link** (`portfolio_link`, `text`, optional): A link to your portfolio or code samples.
+* **LinkedIn Link** (`linkedin_link`, `text`, optional): The URL of your LinkedIn profile.
+* **Work License** (`work_license`, `text`, optional): Any professional work licenses you hold.
+* **Certifications** (`certification`, `text`, optional): Any relevant certifications and the year earned.
+* **Other Skills** (`additional_skills`, `text`, optional): Any other skills or tools not listed above.
 
-* **First Name** (`first_name`, text, optional): Enter your first name as it is written on your official documents.
-* **Last Name** (`last_name`, text, optional): Enter your last name as it is written on your official documents.
-* **Email** (`email`, email, optional): Enter your email address that you use for professional purposes.
-* **Phone Number** (`phone_number`, text, optional): Enter your phone number as it is written on your official documents.
-* **Role** (`role`, select_one, optional):
-	+ Select the IT or technology-related field where you have the most experience.
-* **Resume** (`resume_upload`, note, optional): If you have a resume, please upload it here for easy review.
-* **Cover Letter** (`cover_letter`, note, optional): If you have a cover letter, please upload it here for easy review.
-* **Skills** (`skills`, select_multiple, optional):
-	+ Choose the skills you have experience with:
-		- Development
-		- Programming
-		- Networking
-		- Data Analytics
-* **Education Level** (`education_level`, select_one, optional):
-	+ Select your highest level of education:
-		- Bachelor
-		- Master
-		- Doctorate
-* **Work Experience** (`work_experience`, number, optional): Enter the number of years you have worked in the IT or technology field.
-* **Job Type** (`job_type`, select_one, optional):
-	+ Select where you are working:
-		- Full-time
-		- Part-time
-		- Freelance
-* **Salary Range** (`salary_range`, number, optional): Enter the salary range you expect or are expecting.
-* **Job Start Date** (`job_start_date`, date, optional): Enter the date you started your current or previous job.
-* **Job End Date** (`job_end_date`, date, optional): Enter the date you ended your current or previous job.
-* **Job Title** (`job_title`, text, optional): Enter the title of your current or previous job.
-* **Work Place** (`work_place`, text, optional): Enter the name of your current or previous work place.
-* **Job Description** (`job_description`, text, optional): Briefly describe your job duties and responsibilities.
-* **Job Status** (`job_status`, select_one, optional):
-	+ Select the status of your current or previous job:
-		- Active
-		- Inactive
-		- Retired
-* **Job Type** (`job_type`, select_one, optional):
-	+ Select where you are working:
-		- Full-time
-		- Part-time
-		- Freelance
-* **Resume Link** (`resume_link`, text, optional): If you have a public resume, enter the URL.
-* **Portfolio Link** (`portfolio_link`, text, optional): If you have a public portfolio, enter the URL.
-* **LinkedIn Link** (`linkedin_link`, text, optional): If you have a public LinkedIn profile, enter the URL.
-* **Work License** (`work_license`, text, optional): If you have any professional work licenses, enter them here.
-* **Certification** (`certification`, text, optional): If you have any professional certifications, enter them here.
-* **Skills** (`skills`, text, optional): Enter any other skills you have that are not listed above.
-
-## Tips
-* Please make sure to fill in all required fields.
-* If you're unsure about any field, try to fill it based on the best available information.
-* If you have any questions or issues, contact the hiring team directly.
+## Before publishing
+- Decide before you publish whether you will accept salary expectations, as this can filter candidates early and some regions restrict salary questions. Keep the field optional or remove it if your hiring policy does not allow it.
+- Make it clear who reviews submissions and how applicant data is stored and deleted. Posting a job application form makes you a data controller for the resumes and contact details you collect, so confirm your privacy notice covers applicants and set a retention period.
+- If you accept resume and cover letter content through this form, consider whether it needs secure handling and check that your storage meets your organization's data protection requirements.
+- Confirm the contact email that receives applications is actively monitored, or responses will sit unseen. Decide whether all application fields should be required so you do not receive incomplete submissions.

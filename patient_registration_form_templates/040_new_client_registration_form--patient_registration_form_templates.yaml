@@ -1,109 +1,118 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: new_client_registration_form
+    title: New Patient Registration Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your legal last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where the clinic can reach you.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your email address if you would like appointment reminders.
       type: email
       options: []
       required: false
-    - id: 4
-      name: phone
-      label: Phone
-      hint: null
+    - id: 6
+      name: home_address
+      label: Home Address
+      hint: Enter your street address, city, state, and ZIP code.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: overall_satisfaction
-      label: Overall Satisfaction
-      hint: null
-      type: select_one
-      options:
-      - 1 - Very Low
-      - 2 - Low
-      - 3 - Medium
-      - 4 - High
-      - 5 - Very High
-      required: false
-    - id: 6
-      name: life_status
-      label: Life Status
-      hint: null
-      type: select_multiple
-      options:
-      - 1 - Very Bad
-      - 2 - Bad
-      - 3 - Normal
-      - 4 - Good
-      - 5 - Very Good
       required: false
     - id: 7
-      name: expectations
-      label: Expectations
-      hint: null
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Select how you would like the clinic to contact you.
+      type: select_one
+      options:
+      - Phone
+      - Email
+      - Text Message
+      required: true
+    - id: 8
+      name: insurance_provider
+      label: Insurance Provider
+      hint: Enter the name of your insurance provider, if you have one.
       type: text
       options: []
       required: false
-    - id: 8
-      name: consent_to_agreement_terms
-      label: Consent to Agreement Terms
-      hint: null
-      type: select_one
-      options:
-      - 1 - Yes
-      - 2 - No
-      required: false
     - id: 9
-      name: overall_satisfaction_life_status
-      label: Overall Satisfaction Life Status
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of your emergency contact.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: overall_satisfaction_expectations
-      label: Overall Satisfaction Expectations
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number for your emergency contact.
+      type: text
+      options: []
+      required: true
     - id: 11
-      name: overall_satisfaction_expectations
-      label: Overall Satisfaction Expectations
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
+      name: primary_concern
+      label: Primary Concern
+      hint: Briefly describe the main reason for your visit.
+      type: text
+      options: []
+      required: true
     - id: 12
-      name: overall_satisfaction
-      label: Overall Satisfaction
-      hint: null
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Select how you learned about this clinic.
       type: select_one
       options:
-      - Satisfied
-      - Dissatisfied
+      - Internet Search
+      - Referral from a Friend or Family Member
+      - Referral from Another Provider
+      - Social Media
+      - Advertisement
+      - Other
       required: false
+    - id: 13
+      name: registration_consent
+      label: Registration Consent
+      hint: Confirm that the information you provided is accurate and that you consent to being registered as a patient.
+      type: select_one
+      options:
+      - I confirm my information is accurate and consent to registration
+      - I need to review the registration details
+      required: true

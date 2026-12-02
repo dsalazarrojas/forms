@@ -1,117 +1,45 @@
-# Obsessive-Compulsive Disorder OCD Assessment - Help Guide
+# OCD Symptom Assessment Form - Help Guide
+
 ## Purpose
-This form is used to assess and document Obsessive-Compulsive Disorder (OCD) symptoms, diagnostic criteria, and treatment plans.
+This form helps clinicians document obsessive-compulsive symptoms, their severity, and the current care plan during a clinical review. It is completed by a mental health professional (therapist, psychiatrist, nurse, or counselor) in conversation with the individual. The form collects symptom types, frequency, distress, impairment, a safety screen, and current or past treatments. It is a documentation and care-planning aid, not a diagnostic test.
 
 ## How To Complete This Form
-1. Review the form instructions and ensure you have a good understanding of the individual's mental health history and current symptoms.
-2. Select the relevant diagnostic criteria that apply to the individual's situation.
-3. Indicate the frequency and duration of compulsive behaviors.
-4. Rate the level of distress caused by the compulsive behaviors.
-5. Select the treatment options that have been implemented or recommended.
-6. Add any additional notes or comments about the individual's condition.
-7. Confirm whether the form has been submitted to the relevant authorities.
+1. Review the individual's history and confirm the current diagnosis status.
+2. Select the obsessions and compulsions currently present.
+3. Estimate how often symptoms occur and how much time they take, then rate distress and interference.
+4. Record insight and any avoidance behaviors.
+5. Screen for thoughts of harm to self or others and follow your organization's safety protocol if any are reported.
+6. List current and past treatments, then describe the agreed next steps.
+7. Add your name, role, and the assessment date before submitting.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (`1`, `note`, required: false): This section is for adding any additional notes or comments about the individual's condition.
-* **Ocd Diagnostic Criteria** (`2`, `select_one`, required: false): Select one of the listed diagnostic criteria that apply to the individual's situation:
-	+ Obsessive-Compulsive Disorder
-	+ Dysthymia
-	+ Anxiety Disorders
-	+ Mood Disorders
-	+ Other
-	+ Not Specified
-* **Obsessions** (`3`, `select_multiple`, required: false): Select all compulsive behaviors that apply to the individual's situation:
-	+ Obsessive-Compulsive Disorder
-	+ Pathological Gambling
-	+ Body Dysmorphic Disorder
-	+ Hair-Pullinng Disorder
-	+ Dysthymia
-	+ Anxiety Disorders
-	+ Other
-	+ Not Specified
-* **Compulsions** (`4`, `select_multiple`, required: false): Select all compulsive behaviors that apply to the individual's situation:
-	+ Obsessive-Compulsive Disorder
-	+ Pathological Gambling
-	+ Body Dysmorphic Disorder
-	+ Hair-Pullinng Disorder
-	+ Dysthymia
-	+ Anxiety Disorders
-	+ Other
-	+ Not Specified
-* **Frequency** (`5`, `number`, required: false): Indicate how often the individual performs their compulsive behaviors.
-* **Duration** (`6`, `number`, required: false): Indicate how long the individual's compulsive behaviors last.
-* **Distress** (`7`, `select_one`, required: false): Rate the level of distress caused by the compulsive behaviors:
-	+ High
-	+ Low
-* **Impairment** (`8`, `select_multiple`, required: false): Select all areas of impairment caused by the compulsive behaviors:
-	+ Obsessive-Compulsive Disorder
-	+ Pathological Gambling
-	+ Body Dysmorphic Disorder
-	+ Hair-Pullinng Disorder
-	+ Dysthymia
-	+ Anxiety Disorders
-	+ Other
-	+ Not Specified
-* **Impact** (`9`, `select_multiple`, required: false): Select all areas of impact caused by the compulsive behaviors:
-	+ Obsessive-Compulsive Disorder
-	+ Pathological Gambling
-	+ Body Dysmorphic Disorder
-	+ Hair-Pullinng Disorder
-	+ Dysthymia
-	+ Anxiety Disorders
-	+ Other
-	+ Not Specified
-* **Treatment** (`10`, `select_multiple`, required: false): Select all treatment options that have been implemented or recommended for the individual:
-	+ Obsessive-Compulsive Disorder
-	+ Pathological Gambling
-	+ Body Dysmorphic Disorder
-	+ Hair-Pullinng Disorder
-	+ Dysthymia
-	+ Anxiety Disorders
-	+ Other
-	+ Not Specified
-* **Medication** (`11`, `select_multiple`, required: false): Select all medication options that have been prescribed for the individual:
-	+ Other
-	+ Not Specified
-* **Therapy** (`12`, `select_multiple`, required: false): Select all therapy options that have been recommended or implemented for the individual:
-	+ Obsessive-Compulsive Disorder
-	+ Pathological Gambling
-	+ Body Dysmorphic Disorder
-	+ Hair-Pullinng Disorder
-	+ Dysthymia
-	+ Anxiety Disorders
-	+ Other
-	+ Not Specified
-* **Notes** (`13`, `note`, required: false): Add any additional notes or comments about the individual's condition.
-* **Ocd Diagnosis** (`14`, `select_multiple`, required: false): Select the final diagnosis of the individual's condition:
-	+ Obsessive-Compulsive Disorder
-	+ Dysthymia
-	+ Anxiety Disorders
-	+ Mood Disorders
-	+ Other
-	+ Not Specified
-* **Treatment Plan** (`15`, `select_multiple`, required: false): Select all treatment options that have been recommended or implemented for the individual:
-	+ Obsessive-Compulsive Disorder
-	+ Pathological Gambling
-	+ Body Dysmorphic Disorder
-	+ Hair-Pullinng Disorder
-	+ Dysthymia
-	+ Anxiety Disorders
-	+ Other
-	+ Not Specified
-* **Next Steps** (`16`, `text`, required: false): Add any additional comments or next steps for the individual's condition.
-* **Review Dates** (`17`, `date`, required: false): Select the date of the last review.
-* **Review Time** (`18`, `time`, required: false): Select the time of the last review.
-* **Submitter** (`19`, `number`, required: false): Indicate how many people have submitted this form.
-* **Submitted By** (`20`, `select_one`, required: false): Confirm whether the form has been submitted to the relevant authorities:
-	+ Yes
-	+ No
-* **Submitted To** (`21`, `select_one`, required: false): Confirm whether the form has been submitted to the relevant authorities:
-	+ Yes
-	+ No
-* **Submitted Date** (`22`, `date`, required: false): Select the date of submission.
-* **Updated At** (`23`, `date`, required: false): Select the date of the last update.
-* **Submitted To** (`24`, `select_one`, required: false): Confirm whether the form has been submitted to the relevant authorities:
-	+ Yes
-	+ No
+* **Assessment Overview** (`1`, `note`): Read this guidance before starting. Base answers on what the individual reports plus your own clinical observation.
+* **Diagnosis Status** (`2`, `select_one`): Confirmed OCD diagnosis, Suspected OCD / under evaluation, No diagnosis documented, or Not specified.
+* **Current Obsessions** (`3`, `select_multiple`): Select all obsessions the individual reports. Includes contamination fears, fear of harm, need for order, unwanted taboo thoughts, excessive doubt, fear of losing control, and scrupulosity.
+* **Current Compulsions** (`4`, `select_multiple`): Select all compulsions or rituals performed in response to obsessions, including washing, checking, counting, ordering, and reassurance seeking.
+* **Symptom Frequency** (`5`, `select_one`): How often symptoms occur on a typical day, from less than daily to nearly constant.
+* **Time Spent on Symptoms** (`6`, `select_one`): Rough estimate of the hours per day consumed by symptoms, from under 1 hour to more than 8 hours.
+* **Distress Level** (`7`, `select_one`): Overall distress caused by symptoms, from none or minimal to extreme.
+* **Interference with Work or School** (`8`, `select_one`): How much symptoms disrupt work, school, or household responsibilities.
+* **Interference with Relationships** (`9`, `select_one`): How much symptoms disrupt relationships and social life.
+* **Insight into Symptoms** (`10`, `select_one`): How clearly the individual recognizes that symptoms are excessive, from good insight to absent insight.
+* **Avoidance Behaviors** (`11`, `select_multiple`): Situations or activities avoided because of symptoms, such as public places, leaving home, or social gatherings.
+* **Thoughts of Harm to Self or Others** (`12`, `select_one`): Safety screen. This is a required field; if any thoughts of harm are reported, follow your organization's safety and risk-management protocol.
+* **Current Treatments** (`13`, `select_multiple`): Treatments currently in place, including medication, CBT, ERP, or other therapy.
+* **Past Treatments Tried** (`14`, `select_multiple`): Treatments previously attempted, even if they were not continued.
+* **Recommended Next Steps** (`15`, `text`): The care plan's next steps agreed with the individual and their care team.
+* **Additional Notes** (`16`, `text`): Any other clinical observations relevant to this assessment.
+* **Clinician Name** (`17`, `text`): Required - the clinician completing this assessment.
+* **Clinician Role** (`18`, `text`): Role or title, such as therapist, psychiatrist, nurse, or counselor.
+* **Assessment Date** (`19`, `date`): Required - date this assessment was completed.
+* **Next Review Date** (`20`, `date`): Date for the next scheduled review of symptoms and care plan.
+* **Follow-Up Actions** (`21`, `text`): Follow-up actions or referrals agreed during this assessment.
+
+## Before Publishing
+This form collects sensitive mental-health information. Review it with a compliance professional before making it public or sharing it with a practice.
+
+- **Not a diagnostic tool**: This form documents symptoms and care planning; it does not validate a diagnosis on its own. Any diagnosis must come from a qualified clinician using recognized diagnostic criteria (such as the DSM).
+- **Privacy and data protection**: Responses contain protected health information. Confirm that storage, sharing, and retention comply with the privacy laws that apply to your practice or region (for example, HIPAA in the United States).
+- **Safety screening**: Field 12 asks about thoughts of harm to self or others. Confirm your team has a documented safety protocol in place before publishing, since the form may surface risk disclosures that need an immediate response.
+- **Customize the option lists**: The obsession, compulsion, and treatment options are common examples. Adjust them so they match your practice's population before going live.

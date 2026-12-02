@@ -1,30 +1,26 @@
-# parking_fee_refund_form - Help Guide
+# Parking Fee Refund Request Form - Help Guide
+
 ## Purpose
-The parking_fee_refund_form is a form used to process parking fee refunds for customers who have been incorrectly charged for parking fees.
+This form lets a driver request a refund for a parking fee that was charged incorrectly or for unused time. It is completed by the person who paid for parking and collects contact details, the parking location and date, the reason and amount requested, and a confirmation so staff can verify and process the claim.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Please provide your customer information in the "customer_info" field.
-2. In the "parking_info" field, provide details about the parking event you are requesting a refund for.
-3. In "refund_request", describe the reason for the refund.
-4. Confirm the refund request by typing "Confirm" in the "confirm" field.
-5. If applicable, confirm the date of the refund in the "confirm_refund_date" field.
-6. Enter the refund amount in the "refund_amount" field.
-7. Choose the refund method from the options provided in the "refund_method" field.
-8. If applicable, enter the address to which the refund should be sent in the "refund_address" field.
-9. Type "submit" in the "submit_refund" field to complete the form.
-10. If necessary, upload any supporting documents that may aid in the refund process.
+1. Enter your name, email, and phone number for follow-up.
+2. Enter the parking location, date, and receipt or ticket number if you still have it.
+3. Select the reason for the refund, explain the circumstances, and enter the amount you are requesting.
+4. Choose your preferred refund method and confirm the information is accurate before submitting.
 
 ## Field-by-Field Explanation
-* **Customer Information** (`customer_info`, text, required): Enter your customer name and contact information.
-* **Parking Information** (`parking_info`, text, required): Describe the parking event you are requesting a refund for, including the date, time, and location of parking.
-* **Refund Request** (`refund_request`, text, required): Provide a detailed description of the reason for the refund.
-* **Confirm Refund** (`confirm`, text, required): Type "Confirm" to confirm your refund request.
-* **Confirm Refund Date** (`confirm_refund_date`, date, optional): If you are sure about the refund date, enter it here.
-* **Refund Amount** (`refund_amount`, number, optional): Enter the exact amount you are requesting as a refund.
-* **Refund Method** (`refund_method`, select_one, optional): Select the method you would like to use for the refund (bank transfer, check, credit card).
-* **Refund Address** (`refund_address`, text, optional): If the refund should be sent to a different address, enter it here.
-* **Submit Refund** (`submit_refund`, text, required): Type "Submit" to complete the form.
-* **Upload Document** (`upload_document`, text, optional): If you need to provide additional documents to support your refund request, upload them here.
-* **Upload Additional Document** (`upload_additional_document`, text, optional): If you have any other documents that may aid in the refund process, upload them here.
+* **Full Name** (text, required): Name of the person who paid for parking.
+* **Email Address** (email, required): Where the refund decision will be sent.
+* **Phone Number** (text, optional): For questions about your request.
+* **Parking Location** (text, required): The specific lot, garage, or address.
+* **Parking Date** (date, required): Date of the session in question.
+* **Receipt or Ticket Number** (text, optional): Transaction identifier if available.
+* **Reason for Refund** (select_one, required): Category that best fits your situation.
+* **Details** (text, required): Short explanation — e.g., "Paid twice due to app error; charged $12 twice for lot B on April 3."
+* **Refund Amount Requested** (number, required): Dollar amount you are requesting.
+* **Preferred Refund Method** (select_one, required): How you would like to be refunded if approved.
+* **Confirmation** (select_one, required): Your attestation that the details are true and you are authorized to request the refund.
+
+## Before Publishing
+State your refund eligibility rules, processing time, and any documentation you require before a refund is approved — a submitted form alone does not guarantee a refund. Route requests to the team that can verify transactions, refund to the original payment method where possible to reduce fraud risk, and do not collect bank account numbers in this form; handle bank-transfer details through a separate secure process. Keep completed forms per your financial record-retention schedule and ensure any receipt numbers are handled as transaction data.

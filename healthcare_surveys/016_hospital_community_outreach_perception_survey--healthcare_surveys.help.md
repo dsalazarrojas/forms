@@ -1,33 +1,26 @@
-# Hospital Community Outreach Perception Survey - Help Guide
+# Hospital Community Outreach Perception Survey
+
 ## Purpose
-This survey is designed to gather feedback on the hospital's community outreach programs, services, and overall satisfaction. Your responses will help us improve our community engagement and better serve the community.
 
-## How To Complete This Form
-To complete this form, simply fill out the following pages and questions. You can choose one or multiple answers for each question, depending on the field type.
+This survey gathers community feedback on a hospital's outreach programs, including how well they are known, how relevant they are, and how satisfied residents are with them. It is used by hospital outreach and community-relations teams to measure the impact of their programs and plan improvements. The form collects the respondent's relationship to the hospital, program awareness, services used, satisfaction ratings, and optional demographic and contact information.
 
-## Field-by-Field Explanation
+## How to complete this form
 
-* **Community Outreach** (`community_outreach`, number, required: false): This page is not actually present in the form, it's a page id 1. Please disregard. Instead, please consider it a placeholder. This field is intended to gather information about the community's perception of the hospital's outreach programs.
-* **Services Used** (`services_page`, select_multiple, required: false): This question asks about the services you have used or are interested in using from the hospital. Please select all that apply.
-	+ Option 1: Service 1
-	+ Option 2: Service 2
-* **Service Satisfaction** (`service_satisfaction_page`, number, required: false): This question assesses your satisfaction with the services provided by the hospital. Please rate your satisfaction on a scale.
-* **Feedback** (`feedback_page`, note, required: false): Share any additional feedback or comments about the hospital's community outreach programs and services.
-* **Contact** (`contact`, email, required: false): Enter your contact information so we can reach out to you for further discussion.
-* **Contact Number** (`contact_number`, text, required: false): Provide your contact number, if you have one.
-* **How Did You Hear About Us** (`how_did_you_hear`, select_one, required: false): Choose how you first heard about the hospital's community outreach programs.
-	+ Option 1: Option 1
-	+ Option 2: Option 2
-* **Additional Information About How You Heard** (`how_did_you_hear_page`, select_multiple, required: false): If you selected Option 1 or 2, please provide more details about how you heard about the hospital's community outreach programs.
-	+ Option 1: Option 1
-	+ Option 2: Option 2
-* **Demographic Information** (`demographic`, select_one, required: false): Please select your demographic information.
-	+ Option 1: Option 1
-	+ Option 2: Option 2
-* **Additional Demographic Information** (`question11`, select_multiple, required: false): If you selected Option 1 or 2, please provide more details about your demographic information.
-	+ Option 1: Option 1
-	+ Option 2: Option 2
-* **Additional Demographic Information** (`question12`, note, required: false): Share any additional demographic information not captured in previous questions.
-* **Additional Demographic Information** (`question13`, text, required: false): Provide any other demographic information you'd like to share.
+1. **Your Relationship to the Hospital** - Choose the option that best describes you.
+2. **Are You Aware of the Hospital's Community Outreach Programs?** - Select Yes or No.
+3. **How Did You Hear About Our Outreach Programs?** - Select all that apply.
+4. **Which Outreach Services Have You Used?** - Select all services you have attended.
+5. **How Relevant Are These Programs to Your Community's Needs?** - Rate relevance.
+6. **How Satisfied Are You With the Outreach Services?** - Rate your overall satisfaction.
+7. **How Likely Are You to Participate in Future Outreach Programs?** - Tell us your likelihood.
+8. **What Could the Hospital Improve?** - Optional. Share any suggestions.
+9. **Additional Feedback or Comments** - Optional. Add anything else.
+10. **Age Range** - Optional. Select your age range, or prefer not to say.
+11. **Email / Phone Number** - Optional. Provide contact details only if you are willing to be contacted.
 
-Note that some fields may not be present in the actual form and are placeholders for the sake of this help guide.
+## Before publishing
+
+- This is a perception and satisfaction survey, not a medical or clinical assessment. Do not present the results as evidence of medical outcomes or treatment effectiveness.
+- If the survey will be used for published research, review it with your institution's compliance or institutional review board first.
+- State clearly that contact fields are optional, and only use the contact details for the follow-up purpose described in the survey.
+- If you plan to collect demographic information, add a "Prefer not to say" option and explain how the data will be used.

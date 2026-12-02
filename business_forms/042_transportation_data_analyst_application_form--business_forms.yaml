@@ -1,196 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: transportation_data_analyst_application_form
+    title: Transportation Data Analyst Application Form
     pages:
     - id: 1
-      name: name
-      label: name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: position_applied_for
-      label: position_applied_for
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Use a professional email address where we can reach you about your application.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Include your country code, for example +1 555 123 4567.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: position_applied_for
+      label: Position Applied For
+      hint: Enter the job title you are applying for, such as Transportation Data Analyst.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: degree
-      label: degree
-      hint: null
-      type: text
-      options: []
+      name: highest_degree
+      label: Highest Degree Earned
+      hint: Select the highest level of education you have completed.
+      type: select_one
+      options:
+      - High School Diploma
+      - Associate Degree
+      - Bachelor's Degree
+      - Master's Degree
+      - Doctorate
+      - Other
       required: false
     - id: 6
-      name: major
-      label: major
-      hint: null
+      name: field_of_study
+      label: Field of Study
+      hint: Enter your major or area of study, such as Statistics, Computer Science, or Urban Planning.
       type: text
       options: []
       required: false
     - id: 7
-      name: graduation_date
-      label: graduation_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: years_of_experience
+      label: Years of Data Analysis Experience
+      hint: Select how many years of professional data analysis experience you have.
+      type: select_one
+      options:
+      - Less than 1 Year
+      - 1 to 3 Years
+      - 3 to 5 Years
+      - 5 to 10 Years
+      - More than 10 Years
+      required: true
     - id: 8
-      name: company
-      label: company
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: programming_languages
+      label: Programming Languages
+      hint: Select all languages you use for data work.
+      type: select_multiple
+      options:
+      - Python
+      - R
+      - SQL
+      - SAS
+      - Other
+      required: true
     - id: 9
-      name: job_title
-      label: job_title
-      hint: null
-      type: text
-      options: []
+      name: data_analysis_skills
+      label: Data Analysis Skills
+      hint: Select all that apply from your experience.
+      type: select_multiple
+      options:
+      - Statistical Analysis
+      - Data Cleaning
+      - Predictive Modeling
+      - Geospatial Analysis
+      - Data Visualization
+      - Other
       required: false
     - id: 10
-      name: job_start_date
-      label: job_start_date
-      hint: null
-      type: date
-      options: []
+      name: visualization_tools
+      label: Data Visualization Tools
+      hint: Select all visualization tools you have used.
+      type: select_multiple
+      options:
+      - Tableau
+      - Power BI
+      - Looker
+      - Matplotlib
+      - Google Data Studio
+      - Other
       required: false
     - id: 11
-      name: job_end_date
-      label: job_end_date
-      hint: null
-      type: date
+      name: current_employer
+      label: Current Employer
+      hint: Enter the name of your current employer, if applicable.
+      type: text
       options: []
       required: false
     - id: 12
-      name: data_analysis
-      label: data_analysis
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: current_job_title
+      label: Current Job Title
+      hint: Enter your current job title, if applicable.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: data_visualization
-      label: data_visualization
-      hint: null
-      type: select_multiple
-      options:
-      - Option 4
-      - Option 5
-      - Option 6
+      name: relevant_experience
+      label: Relevant Work Experience
+      hint: Briefly describe the transportation or data analysis projects you have worked on.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: programming_languages
-      label: programming_languages
-      hint: null
-      type: select_multiple
-      options:
-      - Option 7
-      - Option 8
-      - Option 9
+      name: portfolio_url
+      label: Portfolio or LinkedIn URL
+      hint: Paste a link to your portfolio, GitHub, or LinkedIn profile if you have one.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: certification_name
-      label: certification_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: certification_date
-      label: certification_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: certification_issuer
-      label: certification_issuer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: job
-      label: job
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: company
-      label: company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact
-      label: contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: resume
-      label: Resume
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: cover_letter
-      label: Cover Letter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: application_form
-      label: Application Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: portfolio
-      label: Portfolio
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: submit
-      label: Submit
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else you want the hiring team to consider.
       type: text
       options: []
       required: false

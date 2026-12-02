@@ -1,208 +1,234 @@
 inputSchema:
   type: object
   properties:
-    title: healthcare_leadership_digital_literacy_survey
+    title: Healthcare Leadership Digital Literacy Survey
     pages:
     - id: 1
       name: hospital_name
-      label: Hospital Name
-      hint: null
+      label: Hospital or Organization Name
+      hint: Name of the hospital or healthcare organization you lead within.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: leader_title
-      label: Leader Title
-      hint: null
+      label: Your Leadership Title
+      hint: Your current position, e.g. Chief Nursing Officer, IT Director, Practice Manager.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: digital_literacy_level
-      label: Digital Literacy Level
-      hint: null
-      type: select_multiple
+      label: Overall Digital Literacy Level
+      hint: How would you rate your own confidence and fluency with workplace digital tools overall?
+      type: select_one
       options:
-      - High
-      - Low
-      required: false
+      - Advanced - very confident, I help others adopt tools
+      - Intermediate - comfortable with common tools
+      - Beginner - I use tools but need guidance
+      - Novice - I need substantial support
+      required: true
     - id: 4
       name: years_of_experience
-      label: Years of Experience
-      hint: null
+      label: Years in Healthcare Leadership
+      hint: Number of years you have worked in a leadership role in healthcare.
       type: number
       options: []
       required: false
     - id: 5
       name: technology_skills
-      label: Technology Skills
-      hint: null
+      label: Skills You Use Confidently
+      hint: Select every tool or skill area you currently use confidently at work.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Electronic health record (EHR) systems
+      - Telehealth or video-visit platforms
+      - Data dashboards and reporting tools
+      - Team messaging and video meeting tools
+      - Cybersecurity awareness practices
+      - None of these yet
       required: false
     - id: 6
       name: technology_barrier
-      label: Technology Barrier
-      hint: null
+      label: Barriers You Face
+      hint: Select every barrier that makes it harder for you to use or champion digital tools.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Limited time in my schedule
+      - Insufficient training opportunities
+      - Budget constraints
+      - Outdated hardware or software
+      - Staff resistance to change
+      - No significant barriers
       required: false
     - id: 7
       name: technology_barrier_reason
-      label: Technology Barrier Reason
-      hint: null
+      label: Barrier Details
+      hint: Briefly explain the barriers you selected, including any examples from the last year.
       type: text
       options: []
       required: false
     - id: 8
       name: goals
-      label: Goals
-      hint: null
+      label: Digital Goals for Your Area
+      hint: What digital or data goals do you have for your department or organization over the next 12 months?
       type: text
       options: []
       required: false
     - id: 9
       name: technology_trainee
-      label: Technology Training
-      hint: null
-      type: select_multiple
+      label: Technology Training Status
+      hint: Which statement best describes your formal technology training so far?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Completed training in the past year
+      - Currently in a training program
+      - Training planned within 6 months
+      - No training planned
       required: false
     - id: 10
       name: hospital_it_support
-      label: Hospital IT Support
-      hint: null
-      type: select_multiple
+      label: IT Support Quality
+      hint: How well does your organization's IT support meet your needs?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Excellent
+      - Adequate
+      - Inadequate
+      - Unsure
       required: false
     - id: 11
       name: communication_plan
-      label: Communication Plan
-      hint: null
-      type: select_multiple
+      label: Communication Plan Exists?
+      hint: Does your team have a documented plan for communicating technology changes to staff?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - In development
       required: false
     - id: 12
       name: training_plan
-      label: Training Plan
-      hint: null
-      type: select_multiple
+      label: Staff Training Plan Exists?
+      hint: Does your team have a documented plan for training staff on new technology?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - In development
       required: false
     - id: 13
       name: technology_coordination
-      label: Technology Coordination
-      hint: null
-      type: select_multiple
+      label: Role in Technology Coordination
+      hint: How are you involved in coordinating technology initiatives across teams?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - I lead coordination efforts
+      - I am part of a coordination team
+      - Not currently involved
       required: false
     - id: 14
       name: leadership_development
-      label: Leadership Development
-      hint: null
-      type: select_multiple
+      label: Leadership Development Involvement
+      hint: How often are you involved in formal leadership development activities?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Active participant
+      - Occasionally involved
+      - Not involved
       required: false
     - id: 15
       name: organizational_change
-      label: Organizational Change
-      hint: null
-      type: select_multiple
+      label: Role in Organizational Change
+      hint: What is your role in current or planned organizational change efforts?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Leading change efforts
+      - Contributing to change efforts
+      - Informed but not directly involved
       required: false
     - id: 16
       name: technology_integration
-      label: Technology Integration
-      hint: null
-      type: select_multiple
+      label: Technology Integration Stage
+      hint: How far along is your area in integrating digital tools into daily workflows?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Fully integrated into daily work
+      - Partially integrated
+      - Piloting or planning stage
+      - Not started
       required: false
     - id: 17
       name: data_security
-      label: Data Security
-      hint: null
-      type: select_multiple
+      label: Data Security Concern Level
+      hint: How concerned are you about data security risks in your organization?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very concerned
+      - Somewhat concerned
+      - Not concerned
       required: false
     - id: 18
       name: elearning
-      label: Elearning
-      hint: null
-      type: select_multiple
+      label: E-Learning Participation
+      hint: Do you take part in online (e-learning) professional education?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Regularly
+      - Occasionally
+      - Never
       required: false
     - id: 19
       name: elearning_frequency
-      label: Elearning Frequency
-      hint: null
-      type: select_multiple
+      label: E-Learning Frequency
+      hint: If you participate in e-learning, how often does that usually happen?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Weekly
+      - Monthly
+      - Quarterly
+      - A few times per year
+      - Rarely or never
       required: false
     - id: 20
       name: technology_integration_plan
       label: Technology Integration Plan
-      hint: null
+      hint: In a few sentences, describe how you plan to integrate new digital tools into your area.
       type: text
       options: []
       required: false
     - id: 21
       name: hospital_leadership_plan
-      label: Hospital Leadership Plan
-      hint: null
+      label: Leadership Support Plan
+      hint: How will you personally support staff adoption of digital tools over the next year?
       type: text
       options: []
       required: false
     - id: 22
       name: technology_prophet_plan
-      label: Technology Prophet Plan
-      hint: null
+      label: Emerging Technology Outlook
+      hint: Which emerging technologies (e.g. AI assistants, remote monitoring) do you expect to affect your organization, and how?
       type: text
       options: []
       required: false
     - id: 23
       name: e_learning_plan
       label: E-Learning Plan
-      hint: null
+      hint: Describe any plans to expand e-learning for yourself or your team.
       type: text
       options: []
       required: false
     - id: 24
       name: communication_plannn
-      label: Communication Plan
-      hint: null
+      label: Change Communication Approach
+      hint: How do you plan to communicate upcoming technology changes to your staff?
       type: text
       options: []
       required: false
     - id: 25
       name: hospital_leadership_prophets
-      label: Hospital Leadership Prophets
-      hint: null
+      label: Leadership Development Priorities
+      hint: Which leadership skills do you most want to develop next, especially those tied to digital transformation?
       type: text
       options: []
       required: false

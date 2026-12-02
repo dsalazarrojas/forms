@@ -1,55 +1,36 @@
-# Fleet Maintenance Requisition Form - Help Guide
+# Fleet Maintenance Requisition Form
+
 ## Purpose
-The Fleet Maintenance Requisition Form is used to submit requests for vehicle maintenance services. This form collects information about the maintenance service requested, the vehicle involved, and relevant details such as estimated costs and due dates. The goal is to gather all necessary information for the maintenance process, ensuring efficient service delivery.
+
+This form is for fleet drivers, supervisors, or operations staff to request maintenance on a company vehicle. It is used to initiate a work order with the fleet maintenance team or approved vendor. The form collects vehicle identification, service type and priority, and scheduling details so the shop can plan parts, labor, and downtime.
 
 ## How To Complete This Form
-To fill out the form, follow these steps:
-1. Review the form pages and ensure you understand each field's purpose.
-2. Fill in the vehicle number to identify the vehicle requiring maintenance.
-3. In the service request field, describe the specific maintenance or service needed for the vehicle.
-4. Enter the start date and service request date as relevant.
-5. Provide an estimate of the cost for the service.
-6. Choose whether the vehicle is active or inactive.
-7. Choose whether the service is assigned to anyone or if it's open.
-8. Add any comments for the service request, if necessary.
-9. Enter your email to identify who submitted the request.
-10. Choose the department or team responsible for the service request.
-11. Provide the due date for the service request.
-12. Enter any phone number for contact purposes.
-13. Select whether the vehicle is in active or inactive status.
-14. If the vehicle is in inactive status, enter any other details about its status.
-15. Choose whether the service location is relevant or not.
-16. If the service location is not relevant, enter any other details about its location.
-17. Enter any additional comments for the service request.
-18. Select the type of maintenance service needed for the vehicle.
-19. If the type of maintenance service is not listed, enter any other details about the service.
-20. Finally, submit the form to initiate the maintenance process.
+
+Fill in your contact details and department so the coordinator can confirm scheduling. Identify the vehicle by its fleet number or plate and add make/model and mileage if available. Describe the issue or preventive service clearly and choose the correct service type and priority, then provide the requested date, current location, and any cost or vendor information before submitting.
 
 ## Field-by-Field Explanation
 
-* **vehicle_number** (1, Number): Enter the unique identifier of the vehicle requiring maintenance.
-* **service_request** (3, Text): Describe the specific maintenance or service needed for the vehicle.
-* **start_date** (4, Date): Enter the date when the maintenance service is required.
-* **service_type** (5, Select One): Choose the type of service needed for the vehicle. If not listed, select 'No' to indicate other options.
-* **description** (6, Text): Add any additional comments or information for the service request.
-* **cost_estimate** (7, Number): Enter an estimated cost for the service.
-* **assigned_to** (8, Select Multiple): Choose whether the service is assigned to anyone or if it's open.
-* **comments** (9, Note): Add any comments or information about the service request.
-* **submitted_by** (10, Email): Enter your email to identify who submitted the request.
-* **submitted_date** (11, Date): Enter the date the form was submitted.
-* **service_due_date** (12, Date): Enter the due date for the service request.
-* **phone_number** (13, Text): Enter any phone number for contact purposes.
-* **vehicle_status** (14, Select One): Choose whether the vehicle is active or inactive.
-* **vehicle_status_other** (15, Text): If the vehicle is inactive, enter any other details about its status.
-* **location** (16, Select One): Choose whether the location is relevant or not.
-* **location_other** (17, Text): If the location is not relevant, enter any other details about its location.
-* **department** (18, Select One): Choose the department or team responsible for the service request.
-* **department_other** (19, Text): If not listed, enter any other details about the department.
-* **service_request_date** (20, Date): Enter the date when the maintenance service is required.
-* **service_request_time** (21, Time): Enter the time for the service request.
-* **service_request_notes** (22, Note): Add any additional comments or information for the service request.
-* **vehicle_maintenance_type** (23, Select Multiple): Choose the type of maintenance needed for the vehicle. If not listed, select 'No' to indicate other options.
-* **vehicle_maintenance_type_other** (24, Text): If the type of maintenance is not listed, enter any other details about the service.
-* **service_request_comments** (25, Note): Enter any final comments about the service request.
+* **Requester Name** (text, required): Your full name. This is the contact for questions and status updates.
+* **Requester Email** (email, required): Work email for confirmation and scheduling notices.
+* **Requester Phone** (phone, optional): Mobile or desk number for urgent follow-up.
+* **Department** (text, required): Department or cost center that owns the maintenance budget for this unit.
+* **Vehicle Number or License Plate** (text, required): Fleet number or plate exactly as in the fleet list. Do not use nicknames.
+* **Vehicle Make and Model** (text, optional): Helps the shop verify parts and service history.
+* **Current Mileage or Hours** (number, optional): Current odometer or engine-hour reading.
+* **Service Type** (select_one, required): Preventive Maintenance, Corrective Repair, Safety Inspection, Tire Service, Emergency Breakdown, or Other.
+* **Priority** (select_one, required): Routine, Urgent, or Critical — Vehicle Out of Service. Be realistic; critical flags trigger immediate triage.
+* **Description of Issue or Service Requested** (text, required): Specific details — warning lights, symptoms, or interval due (e.g., "60k mile service").
+* **Requested Service Date** (date, required): Your preferred date. The shop will confirm the actual appointment.
+* **Current Vehicle Location** (text, optional): Where the vehicle is parked or can be collected.
+* **Estimated Cost** (number, optional): Known quote or budget figure. Leave blank if quoting is needed.
+* **Preferred Vendor or Shop** (text, optional): Suggested approved vendor. Leave blank for fleet to assign.
+* **Additional Notes** (text, optional): PO numbers, attachments referenced, or access instructions.
 
-This comprehensive guide helps end-users understand the purpose and requirements of the fleet_maintenance_requisition_form, ensuring efficient and accurate completion.
+## Before Publishing
+
+Tailor the service-type and priority options to your fleet policy and remove any that do not apply. Set a clear approval workflow — this requisition requests work but does not authorize off-contract vendors or spending above your threshold until a supervisor approves. Vehicle location and mileage are operational data; limit access to fleet and maintenance staff and retain records per your maintenance audit policy. The form is an internal request record and does not certify roadworthiness or regulatory compliance; safety inspections must still be signed off by a qualified technician.
+
+## Tips
+
+* Attach or reference photos, diagnostic codes, or prior work orders in Additional Notes rather than creating separate requests for the same issue.
+* Use Critical priority only when the vehicle is unsafe or immobile; overuse slows triage for true breakdowns.

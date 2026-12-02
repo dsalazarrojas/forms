@@ -4,195 +4,99 @@ inputSchema:
     title: Pet Nutrition Awareness Survey
     pages:
     - id: 1
-      name: main_page
-      label: Main Page
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: pet_type
+      label: Pet Type
+      hint: Select the type of pet this survey is about.
+      type: select_one
+      options:
+      - Dog
+      - Cat
+      - Bird
+      - Other
+      required: true
     - id: 2
-      name: pet_info
-      label: Pet Info
-      hint: null
-      type: text
+      name: pet_age
+      label: Pet Age (Years)
+      hint: Enter your pet's age in years. Leave blank if you are not sure.
+      type: number
       options: []
       required: false
     - id: 3
-      name: feeding_habits
-      label: Feeding Habits
-      hint: null
+      name: feeding_routine
+      label: Feeding Routine
+      hint: Select how your pet is usually fed.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Fixed Mealtimes
+      - Free-Feeding
+      - Mixed
+      required: true
     - id: 4
-      name: nutrition_knowledge
-      label: Nutrition Knowledge
-      hint: null
+      name: current_diet
+      label: Current Diet Type
+      hint: Select the type of food your pet eats most often.
+      type: select_one
+      options:
+      - Commercial Dry Food
+      - Commercial Wet Food
+      - Raw or Home-Cooked
+      - Mixed
+      required: true
+    - id: 5
+      name: nutrition_topics
+      label: Nutrition Topics You Know About
+      hint: Select the nutrition topics you feel informed about. Choose all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: pet_health
-      label: Pet Health
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      - Reading Food Labels
+      - Portion Sizing
+      - Age-Specific Needs
+      - Supplement Use
       required: false
     - id: 6
-      name: feeding_practices
-      label: Feeding Practices
-      hint: null
-      type: select_multiple
+      name: health_concerns
+      label: Health Concerns You Track
+      hint: Select any health concerns you monitor in your pet.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Weight Management
+      - Allergies or Sensitivities
+      - Digestive Issues
+      - None
       required: false
     - id: 7
       name: nutrition_importance
-      label: Nutrition Importance
-      hint: null
+      label: Importance of Pet Nutrition
+      hint: Select how important nutrition is to you when caring for your pet.
       type: select_one
       options:
       - Very Important
+      - Somewhat Important
       - Not Important
-      required: false
+      required: true
     - id: 8
-      name: pet_care
-      label: Pet Care
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: survey_completion
-      label: Survey Completion
-      hint: null
+      name: info_source
+      label: Where You Learn About Pet Nutrition
+      hint: Select the source you rely on most for pet nutrition information.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Veterinarian
+      - Online Articles
+      - Social Media
+      - Pet Food Packaging
+      - Word of Mouth
       required: false
-    - id: 10
-      name: note
-      label: Note
-      hint: null
+    - id: 9
+      name: notes
+      label: Notes
+      hint: Add anything else about your pet's feeding or health that is relevant.
       type: note
       options: []
       required: false
-    - id: 11
+    - id: 10
       name: email
-      label: Email
-      hint: null
+      label: Email (Optional)
+      hint: Optional. Enter an email address if you are open to receiving follow-up about the survey results.
       type: email
-      options: []
-      required: false
-    - id: 12
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: age
-      label: Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: height
-      label: Height
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: weight
-      label: Weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: blood_type
-      label: Blood Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: gender
-      label: Gender
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: occupation
-      label: Occupation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: country
-      label: Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: note_text
-      label: Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: phone
-      label: Phone
-      hint: null
-      type: text
       options: []
       required: false

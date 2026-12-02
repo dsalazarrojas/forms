@@ -4,186 +4,123 @@ inputSchema:
     title: Event Recording Form
     pages:
     - id: 1
-      name: event_recording_form_1
-      label: form_1_label
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Enter the name or title of the event that was recorded.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: speaker_name
-      label: speaker_name
-      hint: null
-      type: text
+      name: event_date
+      label: Event Date
+      hint: Select the date the event took place.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: speaker_role
-      label: speaker_role
-      hint: null
-      type: text
+      name: event_start_time
+      label: Event Start Time
+      hint: Enter the time the event started.
+      type: time
       options: []
       required: false
     - id: 4
-      name: event_date
-      label: event_date
-      hint: null
-      type: date
+      name: event_end_time
+      label: Event End Time
+      hint: Enter the time the event ended.
+      type: time
       options: []
       required: false
     - id: 5
-      name: event_start_time
-      label: event_start_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: event_end_time
-      label: event_end_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: event_recording_method
-      label: event_recording_method
-      hint: null
-      type: select_one
-      options:
-      - audio
-      - video
-      - both
-      required: false
-    - id: 8
-      name: speaker_notes
-      label: speaker_notes
-      hint: null
+      name: event_location
+      label: Event Location
+      hint: Enter where the event took place, such as a venue, room, or online platform.
       type: text
       options: []
       required: false
+    - id: 6
+      name: speaker_name
+      label: Speaker Name
+      hint: Enter the name of the main speaker or presenter, if there is one.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: speaker_role
+      label: Speaker Role
+      hint: Enter the speaker's title or role, such as keynote speaker or panelist.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: event_recording_method
+      label: Recording Method
+      hint: Select how the event was recorded.
+      type: select_one
+      options:
+      - Audio
+      - Video
+      - Both
+      required: true
     - id: 9
-      name: event_notes
-      label: event_notes
-      hint: null
+      name: event_recorder
+      label: Recording Operator
+      hint: Enter the name of the person who operated the recording.
       type: text
       options: []
       required: false
     - id: 10
-      name: event_location
-      label: event_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: event_status
-      label: event_status
-      hint: null
+      label: Recording Status
+      hint: Select the current status of this recording.
       type: select_one
       options:
-      - pending
-      - completed
-      - cancelled
+      - Pending
+      - Completed
+      - Cancelled
+      required: true
+    - id: 11
+      name: file_type
+      label: Recording File Types
+      hint: Select all file types included in this recording.
+      type: select_multiple
+      options:
+      - Video
+      - Audio
+      - Image
       required: false
     - id: 12
-      name: event_recorder
-      label: event_recorder
-      hint: null
+      name: file_url
+      label: Recording Link or URL
+      hint: Paste the link where the recording is stored, if one exists.
       type: text
       options: []
       required: false
     - id: 13
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: file_duration
+      label: Recording Length (Minutes)
+      hint: Enter the total length of the recording in minutes.
+      type: number
       options: []
       required: false
     - id: 14
-      name: phone
-      label: phone
-      hint: null
+      name: file_description
+      label: Recording Description
+      hint: Briefly describe what the recording contains and any notable moments.
       type: text
       options: []
       required: false
     - id: 15
-      name: file
-      label: file
-      hint: null
-      type: note
+      name: speaker_notes
+      label: Speaker Notes
+      hint: Add notes about the speaker or their presentation.
+      type: text
       options: []
       required: false
     - id: 16
-      name: file_type
-      label: file_type
-      hint: null
-      type: select_multiple
-      options:
-      - video
-      - audio
-      - image
-      required: false
-    - id: 17
-      name: file_url
-      label: file_url
-      hint: null
+      name: event_notes
+      label: Event Notes
+      hint: Add any other notes about the event or the recording process.
       type: text
-      options: []
-      required: false
-    - id: 18
-      name: file_size
-      label: file_size
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: file_duration
-      label: file_duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: file_description
-      label: file_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: speaker_notes
-      label: speaker_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: event_id
-      label: event_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: event_name
-      label: event_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: event_date
-      label: event_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: event_time
-      label: event_time
-      hint: null
-      type: time
       options: []
       required: false

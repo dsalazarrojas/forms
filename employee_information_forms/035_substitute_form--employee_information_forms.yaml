@@ -1,96 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: Substitute Form
+    title: Substitute Request and Absence Notification
     pages:
     - id: 1
-      name: substitute_form
-      label: Substitute Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: employee_name
       label: Employee Name
-      hint: null
+      hint: Enter the full name of the employee who will be absent.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: employee_email
       label: Employee Email
-      hint: null
+      hint: Enter the work email address where HR can reach the employee.
       type: email
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: reason_for_absence
-      label: Reason For Absence
-      hint: null
+      label: Reason for Absence
+      hint: Briefly explain why the employee will be away from work.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: start_date
-      label: Start Date
-      hint: null
+      label: First Day of Absence
+      hint: Select the date the absence begins.
       type: date
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: end_date
-      label: End Date
-      hint: null
+      label: Last Day of Absence
+      hint: Select the date the employee expects to return to work.
       type: date
+      options: []
+      required: true
+    - id: 6
+      name: start_time
+      label: Start Time of Absence
+      hint: If the absence covers only part of a day, enter the starting time.
+      type: time
       options: []
       required: false
     - id: 7
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
+      name: end_time
+      label: End Time of Absence
+      hint: If the absence covers only part of a day, enter the ending time.
+      type: time
       options: []
       required: false
     - id: 8
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
       name: contact_name
-      label: Contact Name
-      hint: null
+      label: Substitute Contact Name
+      hint: Enter the full name of the coworker covering the employee's duties.
       type: text
+      options: []
+      required: true
+    - id: 9
+      name: contact_email
+      label: Substitute Contact Email
+      hint: Enter the substitute's email address so they can receive handover details.
+      type: email
       options: []
       required: false
     - id: 10
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Substitute Contact Phone
+      hint: Enter the substitute's phone number for same-day coordination.
       type: text
-      options: []
-      required: false
-    - id: 11
-      name: reason_for_absence
-      label: Reason For Absence
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
       options: []
       required: false

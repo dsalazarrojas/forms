@@ -1,127 +1,38 @@
-# vehicle_design_style_evaluation - Help Guide
-## Purpose
+# Vehicle Design Style Evaluation - Help Guide
 
-This form is designed to assess the vehicle design style of a vehicle. The goal is to evaluate how well the design fits with the brand identity, overall feel and emotion, and aesthetic and emotional appeal.
+## Purpose
+This form collects structured opinions on a vehicle design concept's styling. Designers, marketers, and potential buyers use it to rate the vehicle's overall appeal, how well it fits the brand, and how innovative the design feels. The design team uses the responses to decide whether to refine the styling, what to change, and whether to move the concept forward.
 
 ## How To Complete This Form
 
-1. Select the vehicle type from the dropdown list.
-2. Choose the body style(s) that best fit the design.
-3. Select the color scheme(s) that match the design.
-4. Choose the exterior color for the vehicle.
-5. Select the interior color scheme(s) that fit the design.
-6. Evaluate the material quality of the design.
-7. Assess the overall impact of the design on a scale of 1-10.
-8. Rate your satisfaction with the style of the design, from Very Satisfied to Very Dissatisfied.
-9. Evaluate the emotional connection of the design.
-10. Rate the compatibility of the design with the brand.
-11. Assess the overall feel of the design, from Very Positive to Very Negative.
-12. Rate the emotional connection of the design.
-13. Evaluate the compatibility of the design with the style.
-14. Rate the overall efficacy of the design, from Very Efficacy to Very Inefficacy.
-15. Assess the aesthetic appeal of the design, from Very Aesthetic to Very Non-aesthetic.
-16. Rate the brand recognition of the design.
-17. Evaluate the compatibility of the design with the style.
-18. Assess the overall futurability of the design, on a scale of 1-10.
-19. Rate the cuteness of the design, on a scale of 1-10.
-20. Rate the emotionality of the design, on a scale of 1-10.
-21. Assess the overall sustainability of the design, on a scale of 1-10.
-22. Rate your overall satisfaction with the design, from Very Satisfied to Very Dissatisfied.
+1. Select your role and the vehicle type that matches the design you are evaluating.
+2. Note the exterior color, if the concept has one.
+3. Rate the overall design appeal on a 1-10 scale and your satisfaction with the styling.
+4. Rate how well the design fits the brand, how innovative it feels, and how it makes you feel.
+5. Rate the perceived material quality and select the option that describes the color scheme.
+6. Describe standout features and suggested improvements, then indicate whether you would recommend the design.
 
 ## Field-by-Field Explanation
 
-* **Vehicle Type**: Select the type of vehicle that best fits the design.
-	+ Sedan
-	+ Crossover
-	+ Coupe
-	+ Hatchback
-	+ SUV
-	+ Truck
-	+ Van
-	+ Minivan
-* **Body Style**: Choose the body style(s) that fit the design.
-	+ Sedan
-	+ Coupe
-	+ Convertible
-	+ Wagon
-	+ SUV
-	+ Truck
-	+ Van
-	+ Hatchback
-* **Color Scheme**: Select the color scheme that match the design.
-	+ Bold
-	+ Neutral
-	+ Bold and Neutral
-	+ Neutral and Bold
-	+ Neutral and Neutral
-* **Exterior Color**: Choose the exterior color for the vehicle.
-	+ Black
-	+ White
-	+ Red
-	+ Blue
-	+ Silver
-	+ Gray
-	+ Green
-	+ Yellow
-* **Interior Color Scheme**: Select the interior color scheme that fit the design.
-	+ Bold
-	+ Neutral
-	+ Bold and Neutral
-	+ Neutral and Bold
-	+ Neutral and Neutral
-* **Material Quality**: Evaluate the material quality of the design.
-	+ High
-	+ Medium
-	+ Low
-* **Overall Impact**: Assess the overall impact of the design on a scale of 1-10.
-* **Style Satisfaction**: Rate your satisfaction with the style of the design, from Very Satisfied to Very Dissatisfied.
-* **Emotional Connection**: Evaluate the emotional connection of the design.
-	+ Very Connected
-	+ Somewhat Connected
-	+ Neutral
-	+ Somewhat Disconnected
-	+ Very Disconnected
-* **Brand Consistency**: Rate the consistency of the design with the brand.
-	+ Very Consistent
-	+ Somewhat Consistent
-	+ Neutral
-	+ Somewhat Inconsistent
-	+ Very Inconsistent
-* **Overall Feel**: Assess the overall feel of the design, from Very Positive to Very Negative.
-* **Emotional Connection**: Evaluate the emotional connection of the design.
-	+ Very Connected
-	+ Somewhat Connected
-	+ Neutral
-	+ Somewhat Disconnected
-	+ Very Disconnected
-* **Style Compatibility**: Evaluate the compatibility of the design with the style.
-	+ Very Compatible
-	+ Somewhat Compatible
-	+ Neutral
-	+ Somewhat Incompatible
-	+ Very Incompatible
-* **Overall Efficacy**: Rate the overall efficacy of the design, from Very Efficacy to Very Inefficacy.
-* **Aesthetic Appeal**: Assess the aesthetic appeal of the design, from Very Aesthetic to Very Non-aesthetic.
-* **Brand Recognition**: Rate the brand recognition of the design.
-	+ Very Recognizable
-	+ Somewhat Recognizable
-	+ Neutral
-	+ Somewhat Unrecognizable
-	+ Very Unrecognizable
-* **Style Compatibility**: Evaluate the compatibility of the design with the style.
-	+ Very Compatible
-	+ Somewhat Compatible
-	+ Neutral
-	+ Somewhat Incompatible
-	+ Very Incompatible
-* **Overall Futurability**: Assess the overall futurability of the design, on a scale of 1-10.
-* **Cuteness**: Rate the cuteness of the design, on a scale of 1-10.
-* **Emotionality**: Rate the emotionality of the design, on a scale of 1-10.
-* **Sustainability**: Assess the overall sustainability of the design, on a scale of 1-10.
-* **Overall Satisfaction**: Rate your overall satisfaction with the design, from Very Satisfied to Very Dissatisfied.
+* **Your Role** (`evaluator_role`, required): Select the role that best describes who you are evaluating the design for.
+* **Vehicle Type** (`vehicle_type`, required): Select the vehicle type that best matches the design you are evaluating.
+* **Exterior Color** (`exterior_color`, optional): Select the exterior color of the design you are evaluating, if it has one.
+* **Overall Design Appeal** (`design_appeal_rating`, required): Rate how appealing the overall design is, from 1 (not at all appealing) to 10 (extremely appealing).
+* **Style Satisfaction** (`style_satisfaction`, required): Rate how satisfied you are with the vehicle's styling.
+* **Brand Fit** (`brand_fit`, required): Rate how well the design fits the brand's identity.
+* **Innovation** (`innovation_rating`, required): Rate how innovative or conservative the design feels.
+* **Emotional Response** (`emotional_response`, required): Describe how the design makes you feel.
+* **Perceived Material Quality** (`material_quality`, required): Rate how the quality of the materials and finishes comes across.
+* **Color Scheme** (`color_scheme`, required): Select the option that best describes the design's color scheme.
+* **Standout Features** (`standout_features`, optional): Describe the features or details you find most striking about the design.
+* **Suggested Improvements** (`improvement_suggestions`, optional): Describe any changes you would make to improve the design.
+* **Would You Recommend This Design?** (`overall_recommendation`, required): Indicate whether you would recommend moving this design forward.
+* **Additional Comments** (`overall_comments`, optional): Add any other feedback about the design.
 
-## Tips
+## Before publishing
 
-* Answer the questions based on your personal opinion and design knowledge.
-* Be as specific as possible when answering the questions.
-* Avoid duplication or redundancy in your answers.
+* This form captures personal opinions about styling. Do not present the results as objective measurements of design quality, customer demand, or market success.
+* A small or unrepresentative group of respondents is not a market sample. If the results will be used to make launch decisions, state the number and background of respondents before publishing and treat the answers as directional only.
+* The ratings are about visual styling, not engineering performance. Do not infer anything about a vehicle's safety, durability, or driving behavior from these responses.
+* If external participants evaluate a concept before it is public, protect the design. Consider adding a confidentiality note and restrict who can view responses.
+* Share results with the design team as input for direction, not as a verdict. Combine these opinions with design reviews and market research before moving a concept forward.

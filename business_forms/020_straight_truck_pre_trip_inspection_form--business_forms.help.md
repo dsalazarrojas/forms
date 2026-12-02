@@ -1,88 +1,41 @@
-# Straight Truck Pre Trip Inspection Form - Help Guide
+# Straight Truck Pre-Trip Inspection Form — Help Guide
+
 ## Purpose
-The Straight Truck Pre Trip Inspection Form is designed to help ensure that a straight truck is safe for operation before a trip.
-## How To Complete This Form
-To complete this form, simply go through each section and check the corresponding fields. Use the select options provided to indicate the condition of each area.
-## Field-by-Field Explanation
-* **Straight Truck**: This is the type of truck being inspected. Choose the correct option from the select list.
-  - Straight Truck
-* **Engine**: Check the current status of the engine.
-  - This is the current status of the engine.
-* **Engine Oil**: Type in the current oil level and condition.
-  - Check the current oil level and condition.
-* **Fuel**: Check the current fuel level and condition.
-  - Check the current fuel level and condition.
-* **Brakes**: Check the current status of the brakes.
-  - Check if the brakes are functioning properly or if there are any issues.
-* **Tires**: Check the current status of the tires.
-  - Check if the tires are in good condition or if there are any issues.
-* **Suspension**: Check the current status of the suspension.
-  - Check if the suspension is functioning properly or if there are any issues.
-* **Coupling**: Check the type of coupling being used.
-  - Check if it's a Straight Truck, Articulated Truck, Doubles, Singles, Tanker, or Other.
-* **Coupling Type**: Check the type of coupling being used.
-  - Check if it's Air, Electric, Pneumatic, or Other.
-* **Trailer**: Check if the trailer is attached or detached.
-  - Type in the current status of the trailer.
-* **Trailer Condition**: Check the current condition of the trailer.
-  - Check if the trailer is in good condition or if there are any issues.
-* **Axles**: Check the current status of the axles.
-  - Check if the axles are functioning properly or if there are any issues.
-* **Axel Condition**: Check the current condition of the axles.
-  - Check if the axles are in good condition or if there are any issues.
-* **Wheel**: Check the current status of the wheel.
-  - Check if the wheel is functioning properly or if there are any issues.
-* **Wheel Condition**: Check the current condition of the wheel.
-  - Check if the wheel is in good condition or if there are any issues.
-* **Hitch**: Check the current status of the hitch.
-  - Check if the hitch is functioning properly or if there are any issues.
-* **Hitch Condition**: Check the current condition of the hitch.
-  - Check if the hitch is in good condition or if there are any issues.
-* **Hitch Type**: Check the type of hitch being used.
-  - Check if it's Ball, Spring, or Other.
-* **Steer**: Check the current status of the steer.
-  - Check if the steer is functioning properly or if there are any issues.
-* **Steer Condition**: Check the current condition of the steer.
-  - Check if the steer is in good condition or if there are any issues.
-* **Steer Type**: Check the type of steer being used.
-  - Check if it's Air, Electric, Mechanical, or Other.
-* **Air**: Check the current status of the air system.
-  - Check if the air system is functioning properly or if there are any issues.
-* **Air Condition**: Check the current condition of the air system.
-  - Check if the air system is in good condition or if there are any issues.
-* **Battery**: Check the current status of the battery.
-  - Check if the battery is functioning properly or if there are any issues.
-* **Battery Condition**: Check the current condition of the battery.
-  - Check if the battery is in good condition or if there are any issues.
-* **Battery Type**: Check the type of battery being used.
-  - Check if it's Dry, Wet, or Other.
-* **Engine Type**: Check the type of engine being used.
-  - Check if it's Diesel, Gas, Electric, or Other.
-* **Equipment Condition**: Check the current condition of the equipment.
-  - Check if the equipment is in good condition or if there are any issues.
-* **Equipment Type**: Check the type of equipment being used.
-  - Check if it's Axle, Brake, Steering, or Other.
-* **Equipment Status**: Check the current status of the equipment.
-  - Check if the equipment is in good working condition or if there are any issues.
-* **Deflection**: Check the current status of the deflection.
-  - Check if the deflection is functioning properly or if there are any issues.
-* **Deflection Limit**: Check the current deflection limit.
-  - Check if the deflection limit is met or not.
-* **Deflection Condition**: Check the current condition of the deflection.
-  - Check if the deflection is in good condition or if there are any issues.
-* **Deflection Type**: Check the type of deflection being used.
-  - Check if it's Axle, Spring, or Other.
-* **Deflection Limit Type**: Check the type of deflection limit being used.
-  - Check if it's Air, Mechanical, or Other.
-* **Wheel Alignment**: Check the current status of the wheel alignment.
-  - Check if the wheel alignment is functioning properly or if there are any issues.
-* **Wheel Alignment Type**: Check the type of wheel alignment being used.
-  - Check if it's Good, Bad, or Needs Attention.
-* **Wheel Alignment Condition**: Check the current condition of the wheel alignment.
-  - Check if the wheel alignment is in good condition or if there are any issues.
-## Tips
-* Make sure to check all the fields carefully before submitting the form.
-* If you are unsure about any field, you can always ask for help.
-* Remember to document any issues or concerns you find during the inspection.
-* This form is designed to help you identify potential issues before a trip, but it is not a substitute for regular maintenance and inspections.
-* If you find any issues, make sure to report them to the relevant authorities.
+
+Create a consistent pre-trip record covering the driver, vehicle, safety systems, visible defects, cargo security, and fitness for service. It is filled out by the driver before dispatch so the fleet operator has a timestamped record of what was inspected, any defects reported, and the vehicle disposition decision.
+
+## What it collects
+
+The template contains 17 focused fields. Required questions cover the facts needed to act on a submission; optional questions provide context without blocking someone who does not have every detail yet. Labels, hints, and choice lists are written for the respondent rather than as internal placeholders.
+
+## When to use it
+
+Use before dispatch as part of an employer's inspection procedure; it does not replace jurisdiction-specific inspection duties or training.
+
+## Field guide
+
+- **Driver name** (`driver_name`): Enter the driver completing the physical inspection. Type: `text`; required.
+- **Inspection date** (`inspection_date`): Choose the dispatch date. Type: `date`; required.
+- **Inspection time** (`inspection_time`): Record the local time before departure. Type: `time`; required.
+- **Vehicle unit or plate** (`vehicle_id`): Enter the fleet unit number or license plate. Type: `text`; required.
+- **Odometer reading** (`odometer`): Enter the reading shown at inspection. Type: `integer`; required.
+- **Tires and wheels** (`tires_wheels`): Check inflation, damage, tread, fasteners, and visible leaks. Type: `select_one`; required. Choices: Pass, Defect found, Not applicable.
+- **Lights and reflectors** (`lights_reflectors`): Check headlights, signals, brake lights, markers, and reflectors. Type: `select_one`; required. Choices: Pass, Defect found, Not applicable.
+- **Brakes** (`brakes`): Check service and parking brake operation and visible components. Type: `select_one`; required. Choices: Pass, Defect found, Not applicable.
+- **Mirrors and glass** (`mirrors_glass`): Check visibility, mounting, damage, and adjustment. Type: `select_one`; required. Choices: Pass, Defect found, Not applicable.
+- **Fluid leaks** (`fluid_leaks`): Inspect beneath and around the vehicle for active leaks. Type: `select_one`; required. Choices: No leak observed, Leak observed, Unable to inspect.
+- **Wipers and washers** (`wipers_washers`): Check operation and blade condition. Type: `select_one`; required. Choices: Pass, Defect found, Not applicable.
+- **Horn** (`horn`): Confirm the warning device operates. Type: `select_one`; required. Choices: Pass, Defect found.
+- **Emergency equipment** (`emergency_equipment`): Check required extinguisher, triangles, and other fleet equipment. Type: `select_one`; required. Choices: Present and serviceable, Missing or defective, Not applicable.
+- **Cargo and body secure** (`cargo_secure`): Check load restraint, doors, liftgate, and body condition. Type: `select_one`; required. Choices: Pass, Defect found, No cargo.
+- **Defect details** (`defect_details`): Describe each issue, its location, and any supporting work-order reference. Type: `text`; optional.
+- **Vehicle disposition** (`fit_for_service`): Do not dispatch a vehicle that fails the applicable standard. Type: `select_one`; required. Choices: Fit for service, Fit after correction, Out of service.
+- **Driver certification** (`driver_certification`): Confirm you completed the inspection and reported all known defects. Type: `select_one`; required. Choices: I certify.
+
+## Before publishing
+
+- Align every checkpoint with the vehicle class and local transport regulations.
+- Define out-of-service defects and the escalation path outside this form.
+- Keep signed records for the period required by your fleet policy and law.
+
+Test the complete submission path, confirmation message, notification destination, export, and any payment redirect with non-production data before sharing the public URL.

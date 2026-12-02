@@ -1,209 +1,224 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle-evaluation-form
+    title: Used Vehicle Appraisal And Purchase Evaluation Form
     pages:
     - id: 1
       name: vehicle_evaluation
-      label: Vehicle Evaluation
-      hint: null
+      label: Appraisal Summary
+      hint: Summarize the vehicle's overall state in two or three sentences, covering mechanical health, bodywork, and anything a buyer should know up front.
       type: text
       options: []
       required: false
     - id: 2
       name: vehicle_condition
-      label: Vehicle Condition
-      hint: null
+      label: Primary Area Needing Attention
+      hint: Select the area that most needs repair or closer inspection. Choose None if the vehicle checks out across the board.
       type: select_one
       options:
+      - None - Checks Out Overall
       - Engine
       - Transmission
       - Interior
+      - Body And Paint
+      - Tires And Brakes
       required: false
     - id: 3
       name: vehicle_year
-      label: Vehicle Year
-      hint: null
+      label: Model Year
+      hint: Enter the four-digit model year from the registration or door-jamb plate.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: vehicle_mileage
-      label: Vehicle Mileage
-      hint: null
+      label: Odometer Reading (km)
+      hint: Enter the current odometer reading in kilometers, exactly as shown.
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
       name: vehicle_price
-      label: Vehicle Price
-      hint: null
-      type: select_multiple
+      label: Asking Price Range
+      hint: Select the single price band that contains your asking price, in local currency.
+      type: select_one
       options:
-      - under-50k
+      - Under 50k
       - 50k-100k
-      - over-100k
+      - Over 100k
       required: false
     - id: 6
       name: vehicle_color
-      label: Vehicle Color
-      hint: null
+      label: Exterior Color
+      hint: Select the dominant exterior color. Use Other for wraps or custom finishes.
       type: select_one
       options:
       - Red
       - Blue
       - Green
+      - Black
+      - White
+      - Silver
+      - Other
       required: false
     - id: 7
       name: vehicle_fuel_type
-      label: Vehicle Fuel Type
-      hint: null
+      label: Fuel Type
+      hint: Select how the vehicle is powered.
       type: select_one
       options:
       - Petrol
       - Diesel
       - Hybrid
+      - Electric
       required: false
     - id: 8
       name: vehicle_owner
-      label: Vehicle Owner
-      hint: null
+      label: Current Owner Name
+      hint: Enter the registered owner's full name as shown on the title or registration.
       type: text
       options: []
       required: false
     - id: 9
       name: vehicle_purchaser_name
       label: Purchaser Name
-      hint: null
+      hint: Enter the prospective buyer's full name. Leave blank until a buyer is identified.
       type: text
       options: []
       required: false
     - id: 10
       name: vehicle_purchaser_email
       label: Purchaser Email
-      hint: null
+      hint: Enter the buyer's email address so appraisal updates and offers can be sent.
       type: email
       options: []
       required: false
     - id: 11
       name: vehicle_purchaser_phone
       label: Purchaser Phone
-      hint: null
+      hint: Enter the buyer's phone number including country code if outside your region.
       type: text
       options: []
       required: false
     - id: 12
       name: vehicle_purchaser_comment
-      label: Purchaser Comment
-      hint: null
+      label: Purchaser Notes
+      hint: Record useful buyer context such as financing stage, trade-in interest, or requested extras.
       type: text
       options: []
       required: false
     - id: 13
       name: vehicle_rating
-      label: Vehicle Rating
-      hint: null
+      label: Vehicle Rating (1-10)
+      hint: Score the vehicle overall from 1 (poor) to 10 (excellent) based on the inspection checklist.
       type: number
       options: []
       required: false
     - id: 14
       name: vehicle_purchase_amount
-      label: Purchase Amount
-      hint: null
+      label: Agreed Purchase Amount
+      hint: Enter the final negotiated price once agreed, in local currency. Leave blank while still listed.
       type: number
       options: []
       required: false
     - id: 15
       name: vehicle_purchaser_reputation
-      label: Purchaser Reputation
-      hint: null
-      type: select_multiple
+      label: Purchaser Standing
+      hint: Rate the buyer's reliability based on payment history and communication. Choose New Customer when there is no history yet.
+      type: select_one
       options:
       - Excellent
       - Very Good
       - Good
+      - Poor
+      - New Customer
       required: false
     - id: 16
       name: vehicle_vehicle_type
       label: Vehicle Type
-      hint: null
+      hint: Select the body style category.
       type: select_one
       options:
       - Car
       - Van
       - Truck
+      - SUV
+      - Motorcycle
       required: false
     - id: 17
       name: vehicle_make
-      label: Vehicle Make
-      hint: null
+      label: Make
+      hint: Enter the manufacturer, for example Toyota or Ford.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
       name: vehicle_model
-      label: Vehicle Model
-      hint: null
+      label: Model
+      hint: Enter the model name or trim, for example Corolla or F-150 XLT.
       type: text
       options: []
-      required: false
+      required: true
     - id: 19
       name: vehicle_plate_number
-      label: Vehicle Plate Number
-      hint: null
+      label: License Plate Number
+      hint: Enter the plate exactly as displayed, without spaces.
       type: text
       options: []
       required: false
     - id: 20
       name: vehicle_features
-      label: Vehicle Features
-      hint: null
+      label: Notable Features
+      hint: List selling points such as sunroof, tow package, recent tires, or remaining factory warranty.
       type: text
       options: []
       required: false
     - id: 21
       name: vehicle_comments
-      label: Vehicle Comments
-      hint: null
+      label: Inspector Comments
+      hint: Add anything the summary and ratings do not capture, such as service history notes or minor cosmetic flaws.
       type: text
       options: []
       required: false
     - id: 22
       name: vehicle_rating_system
-      label: Vehicle Rating System
-      hint: null
+      label: Inspection Outcome
+      hint: Select the final verdict after completing the inspection checklist.
       type: select_one
       options:
-      - 1-5
-      - 1-3
-      - 4-5
+      - Passed
+      - Passed With Advisories
+      - Failed - Needs Repair
+      - Needs Further Inspection
       required: false
     - id: 23
       name: vehicle_vehicle_status
-      label: Vehicle Status
-      hint: null
+      label: Vehicle Condition Class
+      hint: Select whether the vehicle is new, used, or manufacturer-certified pre-owned.
       type: select_one
       options:
       - New
       - Used
-      - Old
+      - Certified Pre-Owned
       required: false
     - id: 24
       name: vehicle_ownership_status
-      label: Vehicle Ownership Status
-      hint: null
+      label: Ownership Type
+      hint: Select whether the vehicle is privately owned or held by a company, fleet, or dealership.
       type: select_one
       options:
       - Private
+      - Company Or Fleet
       - Public
       required: false
     - id: 25
       name: vehicle_purchase_status
-      label: Vehicle Purchase Status
-      hint: null
+      label: Sale Status
+      hint: Update as the sale progresses through the yard.
       type: select_one
       options:
+      - Available
+      - Reserved
       - Sold
-      - Unsold
-      - Unknown
+      - Not For Sale
       required: false

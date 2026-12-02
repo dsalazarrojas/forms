@@ -1,82 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: course_enrollment_capacity_request_form
+    title: Course Enrollment Capacity Request Form
     pages:
     - id: 1
       name: user_info
       label: User Information
-      hint: null
+      hint: Enter your name and contact details so the reviewer knows who is making the request.
       type: text
       options: []
       required: false
     - id: 2
       name: course_info
       label: Course Information
-      hint: null
+      hint: Enter the course name, code, or section you are requesting capacity for.
       type: text
       options: []
       required: false
     - id: 3
       name: request_details
       label: Request Details
-      hint: null
+      hint: Summarize the capacity you need, the affected enrollment period, and any timing constraints.
       type: text
       options: []
       required: false
     - id: 4
       name: requested_capacities
       label: Requested Capacities
-      hint: null
+      hint: Enter the number of additional seats or slots you are requesting.
       type: number
       options: []
       required: false
     - id: 5
       name: current_capacities
       label: Current Capacities
-      hint: null
+      hint: Enter the current enrollment or capacity for comparison, if you know it.
       type: number
       options: []
       required: false
     - id: 6
       name: requested_start_date
       label: Requested Start Date
-      hint: null
+      hint: First date the additional capacity should be in effect.
       type: date
       options: []
       required: false
     - id: 7
       name: requested_end_date
       label: Requested End Date
-      hint: null
+      hint: Last date the additional capacity is needed.
       type: date
       options: []
       required: false
     - id: 8
       name: reasons_for_request
       label: Reasons for Request
-      hint: null
+      hint: Explain why the additional capacity is needed (for example, high demand or waitlist size).
       type: text
       options: []
       required: false
     - id: 9
       name: justification
       label: Justification
-      hint: null
+      hint: Add any supporting rationale, such as student demand data or program requirements.
       type: text
       options: []
       required: false
     - id: 10
       name: supporting_documents
       label: Supporting Documents
-      hint: null
+      hint: List the names or locations of any documents that support this request.
       type: text
       options: []
       required: false
     - id: 11
       name: approver
       label: Approver
-      hint: null
+      hint: Whether the assigned approver has agreed (Yes) or disagreed (No) with the request.
       type: select_one
       options:
       - 'Yes'
@@ -85,35 +85,35 @@ inputSchema:
     - id: 12
       name: approver_email
       label: Approver Email
-      hint: null
+      hint: Work email of the person approving this request.
       type: email
       options: []
       required: false
     - id: 13
       name: approver_phone
       label: Approver Phone
-      hint: null
+      hint: Phone number of the approver, if needed for follow-up.
       type: text
       options: []
       required: false
     - id: 14
       name: approver_note
       label: Approver Note
-      hint: null
+      hint: Space for the approver to record a decision note or rationale.
       type: note
       options: []
       required: false
     - id: 15
       name: approver_comments
       label: Approver Comments
-      hint: null
+      hint: Additional comments from the approver about the request.
       type: text
       options: []
       required: false
     - id: 16
       name: approver_approvals
       label: Approver Approvals
-      hint: null
+      hint: Select Yes if the approver approved this request, or No if it was rejected.
       type: select_multiple
       options:
       - 'Yes'
@@ -122,63 +122,49 @@ inputSchema:
     - id: 17
       name: approver_signature
       label: Approver Signature
-      hint: null
-      type: date
+      hint: Type the approver's full name as their signature.
+      type: text
       options: []
       required: false
     - id: 18
       name: approver_name
       label: Approver Name
-      hint: null
+      hint: Full name of the approver.
       type: text
       options: []
       required: false
     - id: 19
       name: approver_id
       label: Approver ID
-      hint: null
+      hint: Employee or staff ID of the approver, if your institution uses one.
       type: text
       options: []
       required: false
     - id: 20
       name: approver_department
       label: Approver Department
-      hint: null
+      hint: Department or office the approver belongs to.
       type: text
       options: []
       required: false
     - id: 21
       name: approver_title
       label: Approver Title
-      hint: null
+      hint: Job title of the approver (for example, Registrar or Program Director).
       type: text
       options: []
       required: false
     - id: 22
-      name: approver_note
-      label: Approver Note
-      hint: null
+      name: approver_status
+      label: Approver Status
+      hint: Current status of the approval (for example, pending, approved, or rejected).
       type: text
       options: []
       required: false
     - id: 23
-      name: approver_comments
-      label: Approver Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: approver_status
-      label: Approver Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: approver_status_date
       label: Approver Status Date
-      hint: null
+      hint: Date the approval status was last updated.
       type: date
       options: []
       required: false

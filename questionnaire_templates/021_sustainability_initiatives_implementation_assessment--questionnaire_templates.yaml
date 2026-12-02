@@ -1,204 +1,167 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: sustainability_initiatives_implementation_assessment
+    title: Sustainability Initiatives Implementation Assessment
     pages:
     - id: 1
-      name: intro
-      label: introduction
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Enter the name of the organization being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: org_id
-      label: organization_id
-      hint: null
-      type: number
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter the date this assessment is being completed.
+      type: date
       options: []
       required: true
     - id: 3
-      name: sustainability_initiatives
-      label: sustainability_initiatives
-      hint: null
+      name: active_initiatives
+      label: Active Sustainability Initiatives
+      hint: Select the sustainability initiatives your organization currently runs.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Energy efficiency
+      - Waste reduction and recycling
+      - Water conservation
+      - Sustainable sourcing
+      - Emissions reduction
+      - Green buildings
+      - None
       required: true
     - id: 4
+      name: implementation_status
+      label: Overall Implementation Status
+      hint: Select the stage that best describes your sustainability program overall.
+      type: select_one
+      options:
+      - Not started
+      - Planning
+      - In progress
+      - Fully implemented
+      required: true
+    - id: 5
       name: initiative_description
-      label: initiative_description
-      hint: null
+      label: Initiative Description
+      hint: Briefly describe your main sustainability initiative and what it aims to achieve.
       type: text
       options: []
       required: false
-    - id: 5
-      name: impact_category
-      label: impact_category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 6
       name: implementation_date
-      label: implementation_date
-      hint: null
+      label: First Implementation Date
+      hint: Enter the date your first sustainability initiative was implemented.
       type: date
       options: []
       required: false
     - id: 7
       name: progress_reporting
-      label: progress_reporting
-      hint: null
+      label: How Do You Track Progress?
+      hint: Select how your organization reports on sustainability progress.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - Internal reports
+      - Public sustainability report
+      - Third-party audits
+      - We do not report progress
+      required: false
     - id: 8
       name: budget_impact
-      label: budget_impact
-      hint: null
+      label: Annual Budget Committed
+      hint: Enter the approximate annual budget (in your currency) committed to sustainability initiatives.
       type: number
       options: []
       required: false
     - id: 9
       name: resource_allocation
-      label: resource_allocation
-      hint: null
+      label: Resources Allocated
+      hint: Describe the staff, equipment, or other resources dedicated to sustainability work.
       type: text
       options: []
       required: false
     - id: 10
-      name: sustainability_commitment
-      label: sustainability_commitment
-      hint: null
+      name: leadership_commitment
+      label: Leadership Commitment
+      hint: Select how committed your organization's leadership is to sustainability.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Fully committed
+      - Somewhat committed
+      - Not committed
       required: true
     - id: 11
-      name: implementation_status
-      label: implementation_status
-      hint: null
+      name: employee_involvement
+      label: Employee Involvement
+      hint: Select how involved employees are in sustainability efforts.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: true
-    - id: 12
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
+      - High involvement
+      - Some involvement
+      - Little or no involvement
       required: false
-    - id: 13
-      name: sustainability_initiatives_implementation_assessment_score
-      label: sustainability_initiatives_implementation_assessment_score
-      hint: null
+    - id: 12
+      name: overall_score
+      label: Overall Implementation Score
+      hint: Rate the overall implementation of your sustainability program from 1 (poor) to 10 (excellent).
       type: number
       options: []
       required: true
-    - id: 14
-      name: organization_implementation
-      label: organization_implementation
-      hint: null
+    - id: 13
+      name: challenges_faced
+      label: Main Challenges
+      hint: Select the biggest challenges to implementing sustainability initiatives.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Limited budget
+      - Lack of staff time
+      - Lack of leadership support
+      - Unclear priorities
+      - Regulatory barriers
+      - No major challenges
+      required: false
+    - id: 14
+      name: next_steps
+      label: Planned Next Steps
+      hint: Describe the next sustainability actions your organization plans to take.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: sustainability_commitment_frequency
-      label: sustainability_commitment_frequency
-      hint: null
-      type: text
+      name: target_deadline
+      label: Target Deadline
+      hint: Enter the target date for completing your current sustainability goals, if set.
+      type: date
       options: []
       required: false
     - id: 16
-      name: sustainability_commitment_level
-      label: sustainability_commitment_level
-      hint: null
+      name: improvements_needed
+      label: Areas Needing Improvement
+      hint: Select the areas where your sustainability program most needs improvement.
       type: select_multiple
       options:
-      - High
-      - Low
-      required: true
+      - Measuring outcomes
+      - Reporting progress
+      - Employee engagement
+      - Funding
+      - Compliance and standards
+      required: false
     - id: 17
-      name: sustainability_commitment_status
-      label: sustainability_commitment_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 18
-      name: sustainability_commitment_score
-      label: sustainability_commitment_score
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 19
-      name: sustainability_commitment_progress
-      label: sustainability_commitment_progress
-      hint: null
+      name: assessment_notes
+      label: Assessment Notes
+      hint: Add any additional notes about this assessment.
       type: text
       options: []
-      required: false
-    - id: 20
-      name: sustainability_commitment_status
-      label: sustainability_commitment_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 21
-      name: organization_sustainability
-      label: organization_sustainability
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: sustainability_commitment_frequency
-      label: sustainability_commitment_frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: sustainability_commitment_level_frequency
-      label: sustainability_commitment_level_frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: sustainability_commitment_level_status
-      label: sustainability_commitment_level_status
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: false
-    - id: 25
-      name: organization_commitment
-      label: organization_commitment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

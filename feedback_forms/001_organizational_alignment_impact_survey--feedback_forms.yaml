@@ -4,250 +4,116 @@ inputSchema:
     title: Organizational Alignment Impact Survey
     pages:
     - id: 1
-      name: strategy_alignment
-      label: Organizational Alignment
-      hint: null
+      name: respondent_role
+      label: Your Role
+      hint: Enter your job title or role in the organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: feedback_questions
-      label: Feedback Questions
-      hint: null
-      type: select_multiple
+      name: strategy_awareness
+      label: How Aware Are You of the Organization's Strategy?
+      hint: Rate your familiarity with the organization's strategic goals.
+      type: select_one
+      options:
+      - Very aware
+      - Somewhat aware
+      - Neutral
+      - Somewhat unaware
+      - Very unaware
+      required: true
+    - id: 3
+      name: strategy_alignment
+      label: How Aligned Is Your Daily Work With the Strategy?
+      hint: Rate how well your everyday work supports the organization's strategic goals.
+      type: select_one
+      options:
+      - Very aligned
+      - Somewhat aligned
+      - Neutral
+      - Somewhat misaligned
+      - Very misaligned
+      required: true
+    - id: 4
+      name: communication_frequency
+      label: How Often Does Leadership Communicate the Strategy?
+      hint: Rate how frequently the organization communicates its strategy and progress.
+      type: select_one
+      options:
+      - Always
+      - Mostly
+      - Sometimes
+      - Rarely
+      - Never
+      required: true
+    - id: 5
+      name: impact_on_employees
+      label: Impact of the Strategy on Employees
+      hint: Rate how the strategy has affected employees within the organization.
+      type: select_one
+      options:
+      - Very positive
+      - Somewhat positive
+      - Neutral
+      - Somewhat negative
+      - Very negative
+      required: true
+    - id: 6
+      name: impact_on_clients
+      label: Impact of the Strategy on Clients
+      hint: Rate how the strategy has affected the organization's clients or customers.
+      type: select_one
+      options:
+      - Very positive
+      - Somewhat positive
+      - Neutral
+      - Somewhat negative
+      - Very negative
+      required: true
+    - id: 7
+      name: impact_on_community
+      label: Impact of the Strategy on the Community
+      hint: Rate how the strategy has affected the broader community.
+      type: select_one
+      options:
+      - Very positive
+      - Somewhat positive
+      - Neutral
+      - Somewhat negative
+      - Very negative
+      required: true
+    - id: 8
+      name: strategy_effectiveness
+      label: Overall Effectiveness of the Strategy
+      hint: Rate how effective the strategy has been at achieving its goals.
+      type: select_one
+      options:
+      - Very effective
+      - Somewhat effective
+      - Neutral
+      - Somewhat ineffective
+      - Very ineffective
+      required: true
+    - id: 9
+      name: training_provided
+      label: Have You Received Training on the Strategy?
+      hint: Tell us whether you have received training or guidance on the organization's strategy.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 3
-      name: strategy_alignment_scale
-      label: Strategy Alignment Scale
-      hint: null
-      type: select_one
-      options:
-      - Very Strong
-      - Somewhat Strong
-      - Neutral
-      - Somewhat Weak
-      - Very Weak
-      required: false
-    - id: 4
-      name: impact_on_employees
-      label: Impact on Employees
-      hint: null
-      type: select_one
-      options:
-      - Significantly Impact
-      - Somewhat Impact
-      - Neutral
-      - Somewhat Negative
-      - Very Negative
-      required: false
-    - id: 5
-      name: impact_on_our_clients
-      label: Impact on Our Clients
-      hint: null
-      type: select_one
-      options:
-      - Significantly Impact
-      - Somewhat Impact
-      - Neutral
-      - Somewhat Negative
-      - Very Negative
-      required: false
-    - id: 6
-      name: impact_on_the_community
-      label: Impact on the Community
-      hint: null
-      type: select_one
-      options:
-      - Significantly Impact
-      - Somewhat Impact
-      - Neutral
-      - Somewhat Negative
-      - Very Negative
-      required: false
-    - id: 7
-      name: strategy_alignment_impact
-      label: Strategy Alignment Impact
-      hint: null
-      type: select_one
-      options:
-      - Significant
-      - Somewhat Significant
-      - Neutral
-      - Somewhat Negative
-      - Very Negative
-      required: false
-    - id: 8
-      name: feedback_comments
-      label: Feedback Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      required: true
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: feedback_comments
+      label: Additional Feedback
+      hint: Share any other comments about how the strategy affects your work or the organization.
+      type: note
       options: []
       required: false
     - id: 11
-      name: strategy_alignment_frequency
-      label: Strategy Alignment Frequency
-      hint: null
-      type: select_one
-      options:
-      - Always
-      - Mostly
-      - Sometimes
-      - Rarely
-      - Never
-      required: false
-    - id: 12
-      name: strategy_alignment_importance
-      label: Strategy Alignment Importance
-      hint: null
-      type: select_one
-      options:
-      - Very Important
-      - Somewhat Important
-      - Neutral
-      - Somewhat Unimportant
-      - Very Unimportant
-      required: false
-    - id: 13
-      name: strategy_alignment_level
-      label: Strategy Alignment Level
-      hint: null
-      type: select_one
-      options:
-      - Senior Leadership
-      - Departmental
-      - Team Level
-      - Individual
-      required: false
-    - id: 14
-      name: communication_frequency
-      label: Communication Frequency
-      hint: null
-      type: select_one
-      options:
-      - Always
-      - Mostly
-      - Sometimes
-      - Rarely
-      - Never
-      required: false
-    - id: 15
-      name: strategy_alignment_awareness
-      label: Strategy Alignment Awareness
-      hint: null
-      type: select_one
-      options:
-      - Very Aware
-      - Somewhat Aware
-      - Neutral
-      - Somewhat Unaware
-      - Very Unaware
-      required: false
-    - id: 16
-      name: strategy_alignment_training
-      label: Strategy Alignment Training
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Maybe
-      required: false
-    - id: 17
-      name: strategy_alignment_maturity
-      label: Strategy Alignment Maturity
-      hint: null
-      type: select_one
-      options:
-      - Mature
-      - Somewhat Mature
-      - Neutral
-      - Somewhat Immature
-      - Immature
-      required: false
-    - id: 18
-      name: strategy_alignment_commitment
-      label: Strategy Alignment Commitment
-      hint: null
-      type: select_one
-      options:
-      - Strongly Committed
-      - Somewhat Committed
-      - Neutral
-      - Somewhat Uncommitted
-      - Uncommitted
-      required: false
-    - id: 19
-      name: strategy_alignment_effectiveness
-      label: Strategy Alignment Effectiveness
-      hint: null
-      type: select_one
-      options:
-      - Very Effective
-      - Somewhat Effective
-      - Neutral
-      - Somewhat Ineffective
-      - Very Ineffective
-      required: false
-    - id: 20
-      name: strategy_alignment_evaluate
-      label: Strategy Alignment Evaluation
-      hint: null
-      type: select_one
-      options:
-      - Regularly
-      - Occasional
-      - Rarely
-      - Never
-      required: false
-    - id: 21
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: email
-      label: Email
-      hint: null
+      name: respondent_email
+      label: Email Address
+      hint: Optional — enter your email if you are willing to be contacted about your feedback.
       type: email
-      options: []
-      required: false
-    - id: 23
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: strategy_alignment_impact_on_other
-      label: Strategy Alignment Impact on Others
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: strategy_alignment_impact_on_me
-      label: Strategy Alignment Impact on Me
-      hint: null
-      type: text
       options: []
       required: false

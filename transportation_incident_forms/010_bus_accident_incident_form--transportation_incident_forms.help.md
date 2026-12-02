@@ -1,11 +1,3 @@
-<Thinking>
-
-The purpose of this form is to collect data about bus accidents, including details about the incident, the bus involved, and the circumstances surrounding the incident. This form is used by transportation staff to gather information that will help them make informed decisions and take necessary actions to prevent future accidents.
-
-Before filling out this form, please ensure that you are submitting a report for a genuine incident. If you are unsure or have already reported this incident, please do not submit a duplicate report. This form is designed to collect information in a structured and systematic way, making it easier for staff to review and process your report.
-
-</Thinking>
-
 # Bus Accident Incident Form - Help Guide
 
 ## Purpose
@@ -77,3 +69,9 @@ To complete this form, follow these steps:
 * If you are unsure about any field, please contact the relevant transportation staff for guidance.
 * If you have already reported this incident, please do not submit a duplicate report.
 * This form is designed to help transportation staff make informed decisions and take necessary actions to prevent future accidents.
+
+## Before Publishing
+- **This is an internal report, not the whole regulatory picture**: Depending on your operation, this incident may also trigger separate reporting duties — for example, state accident reporting, or federal reporting for commercial passenger operations that involves serious injuries or fatalities. Confirm with your safety or compliance team which external reports are required so this form isn't mistaken for the complete legal filing.
+- **Complete the injury and fatality fields before routing**: The Injuries, Fatalities, and Hospital Transport fields determine how the incident gets escalated. Decide in advance who is notified (safety officer, insurance, claims, management) when those numbers are non-zero, and make sure the report reaches them the same day, not just when convenient.
+- **Keep the cause-finding separate from the facts**: The Contributing Factors field is a first assessment by the reporter. Keep the Detailed Incident Description factual and timestamped, and let a formal investigation assign responsibility — an early "driver error" label can become a liability problem later.
+- **Sensitive data needs handling rules**: This form collects driver license numbers and witness contact details. Store reports in an access-restricted system, share them only with those involved in the investigation and claims, and retain them according to your operator's record-keeping policy.

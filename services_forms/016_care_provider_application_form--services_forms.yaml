@@ -13,7 +13,7 @@ inputSchema:
     - id: 2
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Your date of birth, needed for identification and background checks.
       type: date
       options: []
       required: true
@@ -34,21 +34,21 @@ inputSchema:
     - id: 5
       name: city
       label: City
-      hint: null
+      hint: The city where you currently live.
       type: text
       options: []
       required: true
     - id: 6
       name: state
       label: State
-      hint: null
+      hint: The state where you currently live.
       type: text
       options: []
       required: true
     - id: 7
       name: zip_code
       label: ZIP Code
-      hint: null
+      hint: Your ZIP code for address verification.
       type: text
       options: []
       required: true
@@ -62,14 +62,14 @@ inputSchema:
     - id: 9
       name: email_address
       label: Email Address
-      hint: null
+      hint: An email address where we can reach you about your application.
       type: email
       options: []
       required: true
     - id: 10
       name: position_applied_for
       label: Position Applied For
-      hint: null
+      hint: Select the position you are applying for.
       type: select_one
       options:
       - Home Health Aide
@@ -124,7 +124,7 @@ inputSchema:
     - id: 14
       name: years_of_experience
       label: Years of Care Experience
-      hint: null
+      hint: Your total years of paid care experience.
       type: select_one
       options:
       - Less than 1 year
@@ -143,7 +143,7 @@ inputSchema:
     - id: 16
       name: education_level
       label: Highest Level of Education
-      hint: null
+      hint: Select your highest completed level of education.
       type: select_one
       options:
       - Less than high school
@@ -189,7 +189,7 @@ inputSchema:
     - id: 19
       name: transportation
       label: Do You Have Reliable Transportation
-      hint: null
+      hint: How you will get to client homes or shifts.
       type: select_one
       options:
       - Yes - own vehicle
@@ -200,29 +200,29 @@ inputSchema:
     - id: 20
       name: drivers_license
       label: Do You Have a Valid Driver's License
-      hint: null
+      hint: Select Yes if you hold a valid driver's license.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 21
       name: background_check_consent
       label: I Consent to a Background Check
-      hint: null
+      hint: Select Yes to consent to a background check as part of the hiring process.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: drug_screening_consent
       label: I Consent to Drug Screening
-      hint: null
+      hint: Select Yes to consent to drug screening as part of the hiring process.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
       name: health_screening
@@ -256,35 +256,35 @@ inputSchema:
     - id: 26
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
+      hint: Name of your emergency contact.
       type: text
       options: []
       required: true
     - id: 27
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Phone number of your emergency contact.
       type: text
       options: []
       required: true
     - id: 28
       name: emergency_contact_relationship
       label: Emergency Contact Relationship
-      hint: null
+      hint: Your relationship to the emergency contact, such as spouse or sibling.
       type: text
       options: []
       required: true
     - id: 29
       name: why_interested
       label: Why Are You Interested in This Position
-      hint: null
+      hint: Explain why you want this care position and what draws you to our organization.
       type: text
       options: []
       required: true
     - id: 30
       name: strengths_as_caregiver
       label: What Are Your Greatest Strengths as a Caregiver
-      hint: null
+      hint: Describe your greatest strengths when caring for clients.
       type: text
       options: []
       required: true
@@ -298,16 +298,16 @@ inputSchema:
     - id: 32
       name: terms_and_conditions
       label: I Agree to the Terms and Conditions
-      hint: null
+      hint: Select Yes if you agree to the terms and conditions of employment.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 33
       name: application_date
       label: Application Date
-      hint: null
+      hint: The date you submit this application.
       type: date
       options: []
       required: true

@@ -1,63 +1,27 @@
-# School Event Parent Feedback Questionnaire - Help Guide
+# School Event Parent Feedback Questionnaire
+
 ## Purpose
-The School Event Parent Feedback Questionnaire is used to gather feedback from parents about a school event. This form helps to understand their experience, satisfaction, and suggestions for future events.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+Parents and guardians use this questionnaire to share how their family experienced a school event, such as a festival, open house, or curriculum night. School staff use the responses to see what worked well, spot areas to improve, and plan future events that better meet families' needs. It collects the event name and date, your satisfaction and ratings, what your child enjoyed, and any suggestions for next time.
 
-1. Fill in the required fields marked as "required" in the form.
-2. Provide as much detail as possible in the other fields to help us understand your experience.
-3. Select your answers for the select_one, select_multiple, and select_one fields carefully, choosing the most accurate option.
-4. Use the text fields to provide any additional comments or suggestions.
+## How to fill it out
 
-## Field-by-Field Explanation
-- **School Event Feedback Form** (`school_event_parent_feedback_form`, text, optional): This is the main section where you can provide any comments or feedback about the event.
-  - Please be as detailed as possible in this field.
-- **Event Details** (`event_details`, text, optional): This field is for you to provide any additional event details that might be useful.
-  - Provide any relevant information about the event.
-- **Event Attendance** (`event_attendance`, number, optional): This field is to indicate how many people attended the event.
-  - Enter the number of attendees.
-- **Event Satisfaction** (`event_satisfaction`, select_one, optional): This field is to rate your satisfaction with the event.
-  - Choose from: Very Satisfied, Somewhat Satisfied, Not Satisfied, Very Dissatisfied.
-- **Event Comments** (`event_comments`, note, optional): This field is for you to provide any comments or suggestions about the event.
-  - Be as detailed as possible.
-- **Email** (`email`, email, optional): This is your email address.
-  - Enter your email address.
-- **Phone** (`phone`, text, optional): This field is for you to provide your phone number.
-  - Enter your phone number.
-- **School ID** (`school_id`, number, optional): This field is likely for internal reference.
-  - Enter your school ID (if required by the school).
-- **Teacher ID** (`teacher_id`, number, optional): This field is likely for internal reference.
-  - Enter your teacher ID (if required by the school).
-- **Teacher Feedback** (`teacher_feedback`, select_multiple, optional): This field is to rate your experience with the teacher.
-  - Choose from: Very Good, Good, Fair, Poor.
-- **Student Feedback** (`student_feedback`, select_multiple, optional): This field is to rate your experience with the students.
-  - Choose from: Very Helpful, Somewhat Helpful, Not Very Helpful, Not At All Helpful.
-- **Date** (`date`, date, optional): This field is for the date of the event.
-  - Enter the event date.
-- **Time** (`time`, time, optional): This field is for the time of the event.
-  - Enter the event time.
-- **Event Type** (`event_type`, select_one, optional): This field is to identify the type of event.
-  - Choose from: Event, Activity, Class.
-- **Event Status** (`event_status`, select_one, optional): This field is to indicate the status of the event.
-  - Choose from: Completed, Ongoing, Cancelled.
-- **Event Comments** (`event_comments`, note, optional): This field is for you to provide any comments or suggestions about the event.
-  - Be as detailed as possible.
-- **Follow-up Comments** (`follow_up_comments`, note, optional): This field is for you to provide any follow-up comments.
-  - Be as detailed as possible.
-- **Follow-up Status** (`follow_up_status`, select_one, optional): This field is to indicate the follow-up status.
-  - Choose from: Follow-up Sent, Not Sent, Not Required.
-- **Follow-up Date** (`follow_up_date`, date, optional): This field is for the follow-up date.
-  - Enter the follow-up date.
-- **Follow-up Time** (`follow_up_time`, time, optional): This field is for the follow-up time.
-  - Enter the follow-up time.
-- **Follow-up Type** (`follow_up_type`, select_one, optional): This field is to identify the follow-up type.
-  - Choose from: Email, Phone, In Person.
-- **Follow-up Comments** (`follow_up_comments`, note, optional): This field is for you to provide any follow-up comments.
-  - Be as detailed as possible.
-- **Follow-up Status** (`follow_up_status`, select_one, optional): This field is to indicate the follow-up status.
-  - Choose from: Completed, Ongoing, Cancelled.
-- **Follow-up Suggestions** (`follow_up_suggestions`, note, optional): This field is for you to provide any follow-up suggestions.
-  - Be as detailed as possible.
-- **Follow-up Additional Comments** (`follow_up_additional_comments`, note, optional): This field is for you to provide any additional follow-up comments.
-  - Be as detailed as possible.
+- **Parent Name** — Optional. Provide your name only if you want to be identified; the rest of the survey works fine anonymously.
+- **Child's Grade Level** — Optional. Select your child's grade so organizers can compare feedback across age groups.
+- **Event Name** — The name of the event you attended, such as Fall Festival or Science Night.
+- **Event Date** — The date the event was held.
+- **Overall Satisfaction** — Select the option that best matches how you felt about the event as a whole.
+- **Organization and Timing** — Rate how smoothly the event ran, from 5 (excellent) to 1 (poor).
+- **Activities for Students** — Tell us how much your child enjoyed the activities, or select "Did not participate" if they did not join in.
+- **Communication Before the Event** — Rate how clear the advance information was, including reminders, times, and location.
+- **Would You Attend Again?** — Whether a similar event would draw your family back.
+- **What Worked Well** — Optional. Share the moments you and your child appreciated most.
+- **Suggestions for Improvement** — Optional. Be specific, such as timing, activities, food, or parking.
+- **Contact Email** — Optional. Only add this if you would like a staff member to follow up with you.
+
+## Before publishing
+
+- Decide how you will share results with families; publishing a brief summary of the feedback builds trust and encourages future responses.
+- If you plan to publish anonymized comments, tell respondents how to flag a comment as confidential or set expectations up front.
+- Confirm which staff member receives the submissions and who is responsible for acting on the suggestions.
+- If you include a contact email field, make sure someone is assigned to reply and that replies are timely.

@@ -1,53 +1,44 @@
 inputSchema:
   type: object
   properties:
-    title: entertainment_press_coverage_consent_form
+    title: Entertainment Press Coverage Consent Form
     pages:
     - id: 1
-      name: consent_form
-      label: Consent Form
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
       name: name
-      label: name
-      hint: null
+      label: Full Name
+      hint: Your name as you want it to appear in coverage and credits.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: contact_number
-      label: contact_number
-      hint: null
+      label: Phone Number
+      hint: For press-team questions about this coverage.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where links to published coverage are sent.
       type: email
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: media_type
-      label: media_type
-      hint: null
+      label: Coverage Type
+      hint: What will be captured during your appearance.
       type: select_one
       options:
       - Photo
       - Video
-      - Audio
+      - Audio recording
       - Interview
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: media_outlet
-      label: media_outlet
-      hint: null
+      label: Media Outlet Type
+      hint: The kind of outlet producing the coverage.
       type: select_one
       options:
       - Newspaper
@@ -57,54 +48,62 @@ inputSchema:
       - Radio
       - Social media
       - Other
-      required: false
+      required: true
+    - id: 6
+      name: media_contact
+      label: Outlet Contact Person
+      hint: The journalist or producer responsible for your coverage.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: publication_date
-      label: publication_date
-      hint: null
-      type: date
+      name: publication_location
+      label: Where Coverage Will Appear
+      hint: Expected publication name, URL, channel, or social handle.
+      type: text
       options: []
       required: false
     - id: 8
-      name: publication_time
-      label: publication_time
-      hint: null
-      type: time
+      name: publication_date
+      label: Expected Publication Date
+      hint: Scheduled release date, if known.
+      type: date
       options: []
       required: false
     - id: 9
-      name: publication_location
-      label: publication_location
-      hint: null
-      type: text
+      name: publication_time
+      label: Expected Release Time
+      hint: Approximate release time, if scheduled.
+      type: time
       options: []
       required: false
     - id: 10
-      name: media_contact
-      label: media_contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: consent_type
-      label: consent_type
-      hint: null
+      label: Usage Scope
+      hint: How broadly the outlet may use your name, image, and quotes.
       type: select_one
       options:
-      - Media coverage on social media
-      - Media coverage in newspaper or magazine
-      - Media interview on television
-      - Media interview on radio
-      - Media coverage on online publication
-      - Media coverage on other media
-      required: false
-    - id: 12
+      - This story only
+      - This story plus the outlet's archives and social channels
+      - Promotional use beyond this story
+      required: true
+    - id: 11
       name: consent_term
-      label: consent_term
-      hint: null
-      type: select_multiple
+      label: Consent Duration
+      hint: How long this permission lasts.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - This story only
+      - 12 months from signing
+      - Indefinite until I withdraw it in writing
+      required: true
+    - id: 12
+      name: consent_form
+      label: Coverage Consent Decision
+      hint: Your final decision on the coverage described above. Declining does not
+        affect your attendance.
+      type: select_one
+      options:
+      - I consent to the coverage described above
+      - I do not consent
+      required: true

@@ -1,110 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: Contribution Form
+    title: Political Contribution Form
     pages:
     - id: 1
       name: contributor_name
       label: Contributor Full Name
-      hint: Legal name of the contributor
+      hint: Enter your legal name as it appears on official documents.
       type: text
       options: []
       required: true
     - id: 2
       name: contributor_address
       label: Contributor Address
-      hint: Full mailing address
+      hint: Enter your full mailing address.
       type: text
       options: []
       required: true
     - id: 3
       name: contributor_city
       label: City
-      hint: City of residence
+      hint: Enter the city where you live.
       type: text
       options: []
       required: true
     - id: 4
       name: contributor_state
       label: State
-      hint: State of residence
+      hint: Enter the state where you live.
       type: text
       options: []
       required: true
     - id: 5
       name: contributor_zip
       label: ZIP Code
-      hint: Postal code
+      hint: Enter your ZIP or postal code.
       type: text
       options: []
       required: true
     - id: 6
       name: contributor_email
       label: Email Address
-      hint: Contact email
+      hint: Enter the email where you can be contacted about this contribution.
       type: email
       options: []
       required: true
     - id: 7
       name: contributor_phone
       label: Phone Number
-      hint: Contact number
+      hint: Enter a phone number where you can be reached, if you wish.
       type: text
       options: []
       required: false
     - id: 8
       name: section_employment_info
       label: -- Employment Information --
-      hint: null
+      hint: Your employer and occupation may be required for reporting.
       type: note
       options: []
       required: false
     - id: 9
       name: employer_name
       label: Employer Name
-      hint: Name of your employer
+      hint: Enter the name of your employer as it appears on official records.
       type: text
       options: []
       required: true
     - id: 10
       name: employer_address
       label: Employer Address
-      hint: Business address of employer
+      hint: Enter your employer's business address, if known.
       type: text
       options: []
       required: false
     - id: 11
       name: occupation
       label: Occupation
-      hint: Your job title or profession
+      hint: Enter your job title or profession.
       type: text
       options: []
       required: true
     - id: 12
       name: section_contribution_details
       label: -- Contribution Details --
-      hint: null
+      hint: Tell us about the contribution you are making.
       type: note
       options: []
       required: false
     - id: 13
       name: contribution_amount
       label: Contribution Amount
-      hint: Dollar amount of contribution
+      hint: Enter the dollar amount of this contribution.
       type: number
       options: []
       required: true
     - id: 14
       name: contribution_date
       label: Contribution Date
-      hint: Date of contribution
+      hint: Enter the date the contribution is being made.
       type: date
       options: []
       required: true
     - id: 15
       name: contribution_type
       label: Type of Contribution
-      hint: Nature of the contribution
+      hint: Select the type of contribution you are making.
       type: select_one
       options:
       - Monetary Donation
@@ -116,7 +116,7 @@ inputSchema:
     - id: 16
       name: contribution_purpose
       label: Purpose of Contribution
-      hint: What is this contribution for
+      hint: Select what this contribution is intended to support.
       type: select_one
       options:
       - Campaign Support
@@ -128,14 +128,14 @@ inputSchema:
     - id: 17
       name: section_payment_method
       label: -- Payment Method --
-      hint: null
+      hint: Choose how you will make this contribution.
       type: note
       options: []
       required: false
     - id: 18
       name: payment_method
       label: Method of Payment
-      hint: How will you make this contribution
+      hint: Select how you will make this contribution.
       type: select_one
       options:
       - Check
@@ -148,14 +148,14 @@ inputSchema:
     - id: 19
       name: check_number
       label: Check Number
-      hint: If paying by check
+      hint: If paying by check, enter the check number.
       type: text
       options: []
       required: false
     - id: 20
       name: card_type
       label: Credit Card Type
-      hint: If paying by card
+      hint: If paying by card, select the card type.
       type: select_one
       options:
       - Visa
@@ -167,57 +167,57 @@ inputSchema:
     - id: 21
       name: section_legal_compliance
       label: -- Legal Compliance --
-      hint: null
+      hint: These questions confirm your eligibility to make this contribution.
       type: note
       options: []
       required: false
     - id: 22
       name: us_citizen
-      label: Are you a US citizen or permanent resident
-      hint: null
+      label: Are you a US citizen or permanent resident?
+      hint: Select 'Yes' if you are a US citizen or lawful permanent resident.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
       name: funds_own
-      label: Are these funds your own
-      hint: null
+      label: Are these funds your own?
+      hint: Select 'Yes' if the funds come from your own account and you make all decisions.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 24
       name: not_reimbursed
-      label: Will you NOT be reimbursed for this contribution
-      hint: null
+      label: Will you NOT be reimbursed for this contribution?
+      hint: Select 'Yes' if nobody is reimbursing you for this contribution.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 25
       name: federal_limit_compliance
       label: I understand federal contribution limits apply
-      hint: null
+      hint: Confirm you understand that federal contribution limits apply to this contribution.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 26
       name: section_source_of_funds
       label: -- Source of Funds --
-      hint: null
+      hint: Explain where the contribution funds come from.
       type: note
       options: []
       required: false
     - id: 27
       name: source_of_funds
       label: Source of Funds
-      hint: Where do these funds originate
+      hint: Select where these funds originate.
       type: select_one
       options:
       - Personal Savings
@@ -231,28 +231,28 @@ inputSchema:
     - id: 28
       name: source_details
       label: Source Details
-      hint: Please explain if other
+      hint: If you selected 'Other', please explain the source of the funds.
       type: text
       options: []
       required: false
     - id: 29
       name: section_recipient
       label: -- Recipient Information --
-      hint: null
+      hint: Tell us who this contribution is for.
       type: note
       options: []
       required: false
     - id: 30
       name: recipient_name
       label: Recipient Name
-      hint: Name of candidate or committee
+      hint: Enter the name of the candidate, committee, or organization receiving the contribution.
       type: text
       options: []
       required: true
     - id: 31
       name: recipient_type
       label: Recipient Type
-      hint: Type of recipient organization
+      hint: Select the type of recipient organization.
       type: select_one
       options:
       - Political Candidate
@@ -264,39 +264,39 @@ inputSchema:
     - id: 32
       name: section_certification
       label: -- Certification --
-      hint: null
+      hint: Read the statements carefully before confirming.
       type: note
       options: []
       required: false
     - id: 33
       name: information_accurate
       label: I certify that all information provided is accurate
-      hint: null
+      hint: Confirm that the information you provided is accurate.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 34
       name: legal_age
       label: I am at least 18 years of age
-      hint: null
+      hint: Confirm you are at least 18 years old.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 35
       name: signature_date
       label: Signature Date
-      hint: Date of certification
+      hint: Enter today's date as the date of certification.
       type: date
       options: []
       required: true
     - id: 36
       name: additional_comments
       label: Additional Comments
-      hint: Any other relevant information
+      hint: Add any other relevant information about this contribution.
       type: text
       options: []
       required: false

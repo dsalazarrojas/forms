@@ -1,33 +1,35 @@
-# music_contention_creation_form - Help Guide
+# Music Content Creation Form — Help Guide
+
 ## Purpose
-The Music Contention Creation Form is designed to help users create content related to music. This form is used to input information about a music file, including its title, artist name, description, and music genre, as well as options for music files and artist licenses. 
+Use this form to submit a musical work for content creation or publication. It is filled out by the artist or the person representing the work, and it collects the track title, artist or band name, genre, content type, a description, and a link to the audio or video file. The form also captures the license under which the music is released and confirms the artist has the rights to the work, so the review team can verify the submission is ready to be published.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To complete this form, please follow the instructions below:
 
-1. **Select the Content Type**: Choose the type of content you want to create (options 1-5).
-2. **Choose Your Music File**: Select the music files you want to include in your content (options 'Yes', 'No').
+1. Enter your name and email so the review team can contact you about the submission.
+2. Provide the music title, the artist or band name, and the genre that best fits the work.
+3. Select the content type — single track, album, EP, remix, or music video.
+4. Optionally describe the track, then paste a link where the audio or video file can be accessed.
+5. Select the license that applies to the music and confirm the artist holds the rights to release it.
+6. Add any additional file links or notes, review your answers, and submit.
 
 ## Field-by-Field Explanation
-* **Music Contention Form**: This is the main form where you can input the title and description of your music content.
-  * music_contention_form (`1`, text, required): A text field for inputting the title of your music content.
-  * description (`6`, text, required): A text field for inputting a description of your music content.
-* **Music Genre**: Select the music genre of your content (options 1-3).
-  * music_genre (`8`, select_one, required): Choose the music genre of your content.
-* **Artist Name**: Input the name of the artist related to your music content.
-  * artist_name (`12`, text, required): A text field for inputting the name of the artist.
-* **Music License**: Select the license for your music content (options 1-2).
-  * music_license (`13`, select_one, required): Choose the music license of your content.
-* **Artist License**: Select the license for the artist (options 1-2).
-  * artist_license (`14`, select_one, required): Choose the artist license.
-* **Additional Music Files**: Input additional music files related to your content.
-  * music_file10 (`22`, text, required): A text field for inputting an additional music file.
-  * music_file11 (`23`, text, required): A text field for inputting another additional music file.
-  * music_file12 (`24`, text, required): A text field for inputting another additional music file.
-  * music_file13 (`25`, text, required): A text field for inputting another additional music file.
-* **Submit**: Click the submit button to save your form.
-  * submit (`9`, note, required): A submit button to save the form.
 
-## Tips
-* Please make sure to fill out all required fields.
-* Double-check your input data before submitting the form.
+* **Your Name**: The person submitting the music content.
+* **Your Email**: Where we will confirm receipt and follow up.
+* **Music Title**: The title of the track or musical work.
+* **Artist or Band Name**: The performing artist or band credited for the work.
+* **Music Genre**: The genre that best describes the work.
+* **Content Type**: Whether this is a single, album, EP, remix, or music video.
+* **Description**: Optional. Mood, influences, or anything notable about the content.
+* **Music File Link**: A link to the audio or video file for review.
+* **Music License**: The license governing the work, such as original work, Creative Commons, public domain, or a license from the rights holder.
+* **Artist License Confirmation**: Confirmation that the artist has the rights to release the work.
+* **Additional Files or Links**: Optional. Artwork, lyrics, or other supporting materials.
+* **Submission Notes**: Optional. Anything else the review team should know.
+
+## Before Publishing
+- The review team reviews submissions for rights clearance. Confirm the artist actually holds or has licensed the rights to every element in the work (composition, recording, samples, and artwork) before submitting.
+- "Music License" answers are self-reported. The review team will verify claims; do not select a license you cannot substantiate.
+- Only share file links that are accessible to the review team and that you are authorized to distribute.
+- Publication decisions and any resulting royalties are handled separately by the publishing process — this form initiates review, it does not grant or guarantee release.

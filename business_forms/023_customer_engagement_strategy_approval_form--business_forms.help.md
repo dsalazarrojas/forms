@@ -1,42 +1,31 @@
-# customer-engagement-strategy-approval-form - Help Guide
+# Customer Engagement Strategy Approval Form - Help Guide
+
 ## Purpose
-This form is used to gather information about a customer's engagement strategy, including their name, address, phone number, email, and other relevant details. The form is intended for internal business use to improve customer relationships.
+
+This form captures a customer engagement strategy and routes it for manager approval before launch. It is used by marketing, sales, or customer success teams to propose a new outreach approach — including target segment, channels, budget, and success metrics — and to record the reviewer's decision and conditions. The form creates a clear approval trail for what was proposed and what was approved.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1.  Fill in the customer's engagement strategy.
-2.  Select the customer's name associated with this strategy (if applicable).
-3.  Confirm whether the customer has an associated email and phone number.
-4.  Decide whether the customer can edit their address and note.
-5.  Provide any other relevant information about the customer, such as their phone number and address.
-6.  Confirm whether the customer can edit their address and note.
-7.  Choose whether to allow the customer to select one of the engagement strategies above.
-8.  Select the customer's note and address associated with this engagement strategy (if applicable).
-9.  Confirm whether to allow the customer to edit their note and address.
-10. Review the form to ensure you've completed all necessary fields.
+1. Enter the strategy name, requesting team, and a concise description of the strategy, its goals, and target audience.
+2. Select the target customer segment and the engagement channels the strategy will use.
+3. Enter the proposed start date, budget, success metrics, and any risks with mitigations.
+4. Route the completed form to the approver, who will record their name, decision, and any comments or conditions.
 
 ## Field-by-Field Explanation
 
-*   **What is the customer's engagement strategy?** (`customer_engagement_strategy`, text, required): This field asks for the customer's engagement strategy, which is the primary goal of this form.
-*   **Who is the customer?** (`customer`, text, required): This field is used to identify the customer, providing context to their engagement strategy.
-*   **Do you have a customer name associated with this engagement strategy?** (`customer_name`, select_one, optional): Please select 'True' if the customer has an associated name. This is an optional field but recommended for better understanding.
-*   **Do you have a customer email associated with this engagement strategy?** (`customer_email`, select_one, optional): Please select 'True' if the customer has an email associated with this strategy.
-*   **What is the customer's phone number?** (`customer_phone`, text, required): This field is essential for communication, so ensure you provide the customer's accurate phone number.
-*   **Do you have a customer address associated with this engagement strategy?** (`customer_address`, select_one, optional): If the customer has an associated address, select 'True' for further processing.
-*   **Do you want to allow the customer to edit their address associated with this engagement strategy?** (`edit_customer_address`, select_one, optional): If you want to grant the customer permission to edit their address, select 'True'.
-*   **What is the customer's note about this engagement strategy?** (`customer_note`, text, optional): This field is for any additional comments or notes about the customer's engagement strategy.
-*   **Do you want to allow the customer to edit their note associated with this engagement strategy?** (`edit_customer_note`, select_one, optional): If you want the customer to edit their note, select 'True'.
-*   **Do you have a customer note associated with this engagement strategy?** (`customer_note`, select_one, optional): If the customer has a note associated with this strategy, please select 'True'.
-*   **Do you have a customer time associated with this engagement strategy?** (`customer_time`, select_one, optional): If the customer has an associated time, select 'True'.
-*   **Do you want to allow the customer to edit their engagement strategy and address and note?** (`customer_checkbox`, checkbox, optional): If you want to grant the customer permissions to edit their strategy, address, and note, select 'Yes'.
-*   **Do you want to allow the customer to select one of the engagement strategies above?** (`customer_radio`, radio, optional): This field allows the customer to choose between engagement strategies.
+- **Strategy Name** (`Strategy Name`, text, required): Enter a short, specific name for this strategy.
+- **Requesting Team or Department** (`Requesting Team or Department`, text, required): Enter the team submitting the proposal.
+- **Strategy Description** (`Strategy Description`, text, required): Summarize what the strategy does, who it targets, and what outcome it aims to achieve.
+- **Target Customer Segment** (`Target Customer Segment`, select_one, optional): Choose the primary audience for this strategy.
+- **Engagement Channels** (`Engagement Channels`, select_multiple, optional): Select all channels the strategy will use.
+- **Proposed Start Date** (`Proposed Start Date`, date, optional): Select when you plan to start execution.
+- **Proposed Budget** (`Proposed Budget`, number, optional): Enter the estimated budget.
+- **Success Metrics** (`Success Metrics`, text, optional): Describe measurable indicators such as retention rate, response rate, or revenue impact.
+- **Risks and Mitigations** (`Risks and Mitigations`, text, optional): List known risks and your plan to address each.
+- **Approver Name** (`Approver Name`, text, optional): Enter the reviewer's name.
+- **Approval Decision** (`Approval Decision`, select_one, optional): Select the outcome of the review.
+- **Approver Comments** (`Approver Comments`, text, optional): Enter conditions, required revisions, or next steps.
 
-**Tips**
+## Before Publishing
 
-*   Be thorough in filling out the form for accurate information.
-*   Review all fields before submission to ensure completeness.
-*   Ensure you provide accurate and up-to-date information.
-*   If unsure about any field, ask for clarification or assistance.
-*   Save the completed form for future reference.
+This form documents an internal approval decision, not customer consent or a binding commitment to deploy the strategy as described. Route approvals through your actual approval chain — an entry in this form alone should not trigger spending or customer outreach until confirmed by the responsible manager. Ensure success metrics and budget figures are realistic and tied to your planning cycle; conditional approvals should list specific revisions before work begins. Store completed approvals where the team can reference them during execution and post-launch review.

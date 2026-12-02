@@ -1,206 +1,159 @@
 inputSchema:
   type: object
   properties:
-    title: weekly_fire_alarm_test_checklist
+    title: Weekly Fire Alarm Test Checklist
     pages:
     - id: 1
-      name: safety_officer
-      label: Safety Officer
-      hint: null
+      name: facility_name
+      label: Facility Name
+      hint: Name of the facility being tested
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: system_status
-      label: System Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
+      name: building_area
+      label: Building or Zone Tested
+      hint: Which building, floor, or zone the test covered
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: alarm_indicators
-      label: Alarm Indicators
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: test_date
+      label: Test Date
+      hint: Date the weekly test was performed
+      type: date
+      options: []
       required: true
     - id: 4
-      name: maintenance_schedule
-      label: Maintenance Schedule
-      hint: null
-      type: date
+      name: tester_name
+      label: Tester Name
+      hint: Name of the person performing the test
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: fire_supervision_level
-      label: Fire Supervision Level
-      hint: null
+      name: audible_alarm
+      label: Audible Alarm
+      hint: Did the audible alarm sound during the test?
       type: select_one
       options:
-      - High
-      - Low
-      required: false
+      - Sounded correctly
+      - Sounded but weak
+      - Did not sound
+      - Not applicable
+      required: true
     - id: 6
-      name: fire_alarm_system_type
-      label: Fire Alarm System Type
-      hint: null
+      name: visual_strobes
+      label: Visual Strobe Alerts
+      hint: Did the visual strobes activate as expected?
+      type: select_one
+      options:
+      - Flashed correctly
+      - Flashed but weak
+      - Did not flash
+      - Not applicable
+      required: true
+    - id: 7
+      name: manual_call_points
+      label: Manual Call Points
+      hint: How did the manual call points behave this test?
+      type: select_one
+      options:
+      - Operated correctly
+      - Did not operate
+      - Not tested this week
+      - Not applicable
+      required: true
+    - id: 8
+      name: detectors_tested
+      label: Detectors Tested
+      hint: Select which detectors were exercised this week, if any
       type: select_multiple
+      options:
+      - Smoke detectors
+      - Heat detectors
+      - Carbon monoxide detectors
+      - None
+      required: false
+    - id: 9
+      name: control_panel
+      label: Control Panel Status
+      hint: Status of the fire alarm control panel during the test
+      type: select_one
+      options:
+      - No faults
+      - Fault indicated
+      - Offline
+      - Not applicable
+      required: true
+    - id: 10
+      name: fault_notifications
+      label: Fault Notifications
+      hint: Any trouble or fault signals raised during the test
+      type: select_one
+      options:
+      - None
+      - Local fault shown
+      - Monitored station notified
+      required: true
+    - id: 11
+      name: occupants_notified
+      label: Occupants Notified
+      hint: Were occupants told the test was taking place?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 7
-      name: system_inspection_date
-      label: System Inspection Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: fire_alarm_system_test_date
-      label: Fire Alarm System Test Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
+    - id: 12
       name: test_result
       label: Test Result
-      hint: null
+      hint: Overall result of the weekly test
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: comments
-      label: Comments
-      hint: null
+      - Passed
+      - Passed with issues
+      - Failed
+      required: true
+    - id: 13
+      name: issues_identified
+      label: Issues Identified
+      hint: Any faults or problems found during the test
       type: text
       options: []
       required: false
-    - id: 11
-      name: maintenance_due_date
-      label: Maintenance Due Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: fire_alarm_system_test_interval
-      label: Fire Alarm System Test Interval
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: fire_alarm_system_test_frequency
-      label: Fire Alarm System Test Frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 14
-      name: fire_alarm_system_description
-      label: Fire Alarm System Description
-      hint: null
+      name: corrective_action
+      label: Corrective Action Taken
+      hint: What was done to address any issues
       type: text
       options: []
       required: false
     - id: 15
-      name: fire_alarm_system_maintenance_type
-      label: Fire Alarm System Maintenance Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Date for a re-test or maintenance visit, if needed
+      type: date
+      options: []
       required: false
     - id: 16
-      name: fire_alarm_system_maintenance_interval
-      label: Fire Alarm System Maintenance Interval
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: comments
+      label: Comments
+      hint: Any additional notes about the test
+      type: text
+      options: []
       required: false
     - id: 17
-      name: fire_alarm_system_test_location
-      label: Fire Alarm System Test Location
-      hint: null
+      name: signature
+      label: Tester Signature
+      hint: Full name as confirmation of this test record
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: fire_alarm_system_test_notes
-      label: Fire Alarm System Test Notes
-      hint: null
-      type: text
+      name: signature_date
+      label: Date Signed
+      hint: Today's date
+      type: date
       options: []
-      required: false
-    - id: 19
-      name: fire_alarm_system_test_personnel
-      label: Fire Alarm System Test Personnel
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: fire_alarm_system_test_comments
-      label: Fire Alarm System Test Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: fire_alarm_system_test_result
-      label: Fire Alarm System Test Result
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: fire_alarm_system_test_status
-      label: Fire Alarm System Test Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 23
-      name: fire_alarm_system_test_frequency
-      label: Fire Alarm System Test Frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: fire_alarm_system_test_maintenance_status
-      label: Fire Alarm System Test Maintenance Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 25
-      name: fire_alarm_system_test_comments
-      label: Fire Alarm System Test Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

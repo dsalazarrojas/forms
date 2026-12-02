@@ -1,43 +1,32 @@
-# future_planning_questionnaire - Help Guide
+# Future Planning Questionnaire - Help Guide
+
 ## Purpose
-The purpose of this form is to gather information on your future plans and goals, including career and personal aspirations, financial support, risk tolerance, and self-care habits.
+This questionnaire helps individuals reflect on and articulate their future goals so that coaches, counselors, or program staff can provide targeted support. It is used in workshops, coaching sessions, or self-directed planning where participants think through priorities and next steps. The form collects a primary focus area, the goal itself, timing and priority, current progress, perceived barriers, support needs, and the next action to take.
 
 ## How To Complete This Form
-1. Read each section carefully and answer the questions truthfully.
-2. For questions with multiple options, choose the option that best describes your current thoughts and feelings.
-3. If you're unsure about any question, respond based on your best understanding.
-4. Review your answers before submitting the form.
+Begin by choosing the life area that matters most to you right now, then describe your long-term goal in your own words and select a realistic time frame and priority level. Mark how much progress you have already made, check all barriers and supports that apply, and write a single concrete step you can take in the next two weeks. The self-care and final comments fields are optional — use them only if you have something specific to add.
 
 ## Field-by-Field Explanation
-* **Introduction** (Page 1):
-	+ **Introduction** (Note type): This section is an open-ended note field where you can provide an introduction to your future plans and goals.
-* **Goals** (Page 2):
-	+ **Goals** (Select Multiple): Indicate which goals you have for your future, such as career goals or personal aspirations.
-* **Time Frame** (Page 3):
-	+ **Time Frame** (Select One): Choose whether you expect your goals to be achieved within a short-term or long-term timeframe.
-* **Priority Level** (Page 4):
-	+ **Priority Level** (Select One): Indicate the level of priority you assign to your goals, such as High, Low, or other.
-* **Time Commitment** (Page 5):
-	+ **Time Commitment** (Select Multiple): Indicate how much time you are committed to achieving your goals.
-* **Risk Tolerance** (Page 6):
-	+ **Risk Tolerance** (Select Multiple): Indicate your level of risk tolerance for achieving your goals.
-* **Financial Support** (Page 7):
-	+ **Financial Support** (Select Multiple): Indicate whether you need financial support to achieve your goals.
-* **Career Goals** (Page 8):
-	+ **Career Goals** (Select Multiple): Indicate which career goals you have, such as advancing in your career or changing careers.
-* **Personal Relationships** (Page 9):
-	+ **Personal Relationships** (Select Multiple): Indicate which personal relationships are important for achieving your goals.
-* **Personal Identity** (Page 10):
-	+ **Personal Identity** (Select Multiple): Indicate which personal qualities or characteristics you value for achieving your goals.
-* **Self-Care** (Page 11):
-	+ **Self-Care** (Select One): Indicate whether you prioritize self-care for achieving your goals.
-* **Self-Care Goals** (Page 12):
-	+ **Self-Care Goals** (Select Multiple): Indicate which self-care goals you have, such as practicing mindfulness or exercising regularly.
-* **Self-Care Commitment** (Page 13):
-	+ **Self-Care Commitment** (Select Multiple): Indicate how committed you are to self-care practices.
-* **Self-Care Support** (Page 14):
-	+ **Self-Care Support** (Select Multiple): Indicate which self-care activities you need support for, such as seeking help from a therapist.
-* **Self-Care Identity** (Page 15):
-	+ **Self-Care Identity** (Select Multiple): Indicate which self-care practices help you feel good about yourself, such as meditation or journaling.
 
-Please note that this is a general guidance and you may not be able to complete all pages of the form. If a question does not apply to you, please mark it as "No" or skip it.
+* **Your Name** (`respondent_name`, text, optional): Your name or a pseudonym. Leave blank for anonymous responses.
+* **Email Address** (`email`, email, optional): Only if you want a copy of your responses or follow-up. Leave blank otherwise.
+* **Primary Focus Area** (`focus_area`, select_one, required): The domain your goal belongs to — Career, Education, Finances, Health, Family, or Personal Growth.
+* **Long-Term Goal** (`long_term_goal`, text, required): A brief statement of the outcome you want. Example: "Complete a project management certification and move into a team-lead role."
+* **Time Frame** (`time_frame`, select_one, required): When you hope to achieve the goal — from within 6 months to more than 5 years.
+* **Priority Level** (`priority_level`, select_one, required): How important this goal is right now, from Very High to Low.
+* **Progress So Far** (`progress_so_far`, select_one, optional): Current stage — from Just Getting Started to Well Underway.
+* **Biggest Barriers** (`barriers`, select_multiple, optional): Challenges such as time, finances, skills gaps, health, caregiving, or uncertainty. Choose all that apply.
+* **Support That Would Help** (`support_needed`, select_multiple, optional): Supports like mentorship, training, financial guidance, peer support, tools, or accountability.
+* **Next Concrete Step** (`next_step`, text, optional): One specific, achievable action for the next two weeks. Be as concrete as possible.
+* **Self-Care While Planning** (`self_care_approach`, text, optional): How you will maintain energy and well-being while pursuing the goal.
+* **Anything Else to Share** (`additional_comments`, text, optional): Any other context about your plans that was not covered above.
+
+## Before Publishing
+
+This questionnaire is a reflective planning tool — it is not a clinical assessment, diagnosis, or career-certification instrument. Before publishing, clarify who will see responses, how long they will be kept, and whether replies are anonymous or identifiable, especially if participants share personal or health-related barriers. Avoid implying that completing the form guarantees a particular outcome, and provide optional support resources if sensitive topics may arise. Store responses securely and do not require participants to disclose financial or health details they are not comfortable sharing.
+
+## Tips
+
+* Write your goal as an outcome you can picture, not just a topic — "save $5,000 for a certification" is more actionable than "finances."
+* Choose only the top two or three barriers that truly block you; a shorter list makes it easier to find relevant support.
+* Make your next step small enough to do in two weeks — a concrete action builds momentum better than a vague intention.

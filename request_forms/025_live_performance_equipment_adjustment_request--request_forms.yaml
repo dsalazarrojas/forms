@@ -4,206 +4,106 @@ inputSchema:
     title: Live Performance Equipment Adjustment Request
     pages:
     - id: 1
-      name: form_title
-      label: Live Performance Equipment Adjustment Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: form_category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Request Forms
-      - Adjustment Request Forms
-      required: false
-    - id: 3
-      name: form_description
-      label: Description
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your name, as the person submitting the adjustment request.
       type: text
       options: []
       required: true
-    - id: 4
-      name: form_venue
-      label: Venue
-      hint: null
-      type: select_one
-      options:
-      - Venue 1
-      - Venue 2
-      - Venue 3
+    - id: 2
+      name: requester_email
+      label: Email Address
+      hint: A working email where the production or AV team can reach you.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: requester_phone
+      label: Phone Number
+      hint: Optional. A number where you can be reached closer to the event.
+      type: text
+      options: []
       required: false
+    - id: 4
+      name: event_name
+      label: Event Name
+      hint: The performance or event this adjustment is for.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: form_equipment_request_date
-      label: Adjustment Request Date
-      hint: null
-      type: date
+      name: venue
+      label: Venue Name
+      hint: The venue where the performance will take place.
+      type: text
       options: []
       required: true
     - id: 6
-      name: form_requester
-      label: Requester
-      hint: null
-      type: select_one
-      options:
-      - Artist 1
-      - Artist 2
-      - Artist 3
-      required: false
+      name: performance_date
+      label: Performance Date
+      hint: The date of the performance the adjustment applies to.
+      type: date
+      options: []
+      required: true
     - id: 7
-      name: form_equipment_request_note
-      label: Equipment Request Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: form_av_contact
-      label: AV Contact
-      hint: null
+      name: equipment_type
+      label: Equipment Type
+      hint: Which area of the production your adjustment affects.
       type: select_one
       options:
-      - AV Team 1
-      - AV Team 2
-      - AV Team 3
-      required: false
-    - id: 9
-      name: form_av_contact_phone
-      label: AV Contact Phone
-      hint: null
+      - Lighting
+      - Sound
+      - Stage or Rigging
+      - Video or Projection
+      - Other
+      required: true
+    - id: 8
+      name: equipment_name
+      label: Equipment or System
+      hint: The specific equipment or system involved, for example front-of-house mixer, wash lighting rig, or side fills.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: change_description
+      label: Adjustment Requested
+      hint: Describe the adjustment you need in specific terms, for example "move the downstage wash two channels to camera left."
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: form_av_contact_email
-      label: AV Contact Email
-      hint: null
-      type: email
+      name: reason_for_change
+      label: Reason for Adjustment
+      hint: Optional. Briefly explain why the change is needed, such as a choreography or sight-line concern.
+      type: text
       options: []
       required: false
     - id: 11
-      name: form_av_note
-      label: AV Note
-      hint: null
-      type: text
-      options: []
+      name: adjustment_timing
+      label: When the Adjustment Should Apply
+      hint: When you need the change in place. Select "Not Sure" if the crew should advise.
+      type: select_one
+      options:
+      - During Load-In
+      - During Rehearsal
+      - Before Showtime
+      - During the Performance
+      - Not Sure
       required: false
     - id: 12
-      name: form_av_request_status
-      label: AV Request Status
-      hint: null
+      name: involves_rigging
+      label: Involves Rigging or Flown Equipment
+      hint: Does the change involve flying, rigging, or anything suspended overhead?
       type: select_one
       options:
-      - Pending
-      - Approved
-      - Rejected
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      required: true
     - id: 13
-      name: form_av_request_priority
-      label: AV Request Priority
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 14
-      name: form_av_request_note
-      label: AV Request Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: form_av_comment
-      label: AV Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: form_av_request_date
-      label: AV Request Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 17
-      name: form_equipment_requester
-      label: Equipment Requester
-      hint: null
-      type: select_one
-      options:
-      - Artist 1
-      - Artist 2
-      - Artist 3
-      required: false
-    - id: 18
-      name: form_equipment_request_note
-      label: Equipment Request Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: form_equipment_status
-      label: Equipment Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Rejected
-      required: false
-    - id: 20
-      name: form_equipment_priority
-      label: Equipment Priority
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 21
-      name: form_equipment_note
-      label: Equipment Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: form_equipment_request_date
-      label: Equipment Request Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 23
-      name: form_equipment_request_time
-      label: Equipment Request Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 24
-      name: form_equipment_av_status
-      label: Equipment AV Status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Rejected
-      - Pending
-      required: false
-    - id: 25
-      name: form_equipment_av_note
-      label: Equipment AV Note
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Any other details the production or AV team should know.
       type: text
       options: []
       required: false

@@ -1,189 +1,159 @@
 inputSchema:
   type: object
   properties:
-    title: volunteer_registration_desk_booking_form
+    title: Volunteer Registration Desk Booking Form
     pages:
     - id: 1
-      name: first_page
-      label: Volunteer Details
-      hint: null
-      type: text
+      name: intro_note
+      label: Volunteer Desk Sign-Up
+      hint: Thanks for lending a hand! This form books your registration-desk
+        shifts and tells the coordinator who to call if plans change.
+      type: note
       options: []
       required: false
     - id: 2
-      name: event_details
-      label: Event Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your first and last name as it should appear on the volunteer roster.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We send your shift confirmation and any schedule changes here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: registration_details
-      label: Registration Details
-      hint: null
+      name: contact_number
+      label: Mobile Phone
+      hint: Used on event days only, for example if a shift starts early or a
+        desk position changes.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: volunteer_details
-      label: Volunteer Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: volunteer_type
-      label: Type
-      hint: null
+      label: Preferred Desk Role
+      hint: Pick where you would like to be stationed.
       type: select_one
       options:
-      - Volunteer
-      - Staff
-      - Volunteer-Staff
-      required: false
-    - id: 8
-      name: event_id
-      label: Event ID
-      hint: null
+      - Registration desk (check-in and badge pickup)
+      - Welcome and information desk (directions and questions)
+      - Either desk works for me
+      required: true
+    - id: 6
+      name: event_name
+      label: Event You Are Volunteering For
+      hint: If your organization runs several events, tell us which one this
+        sign-up is for.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: event_location
+      label: Venue or Site (if known)
+      hint: Optional. Leave blank if the coordinator has not announced the venue
+        yet.
       type: text
       options: []
       required: false
+    - id: 8
+      name: start_date
+      label: First Shift Date
+      hint: The first day you are available to work a desk shift.
+      type: date
+      options: []
+      required: true
     - id: 9
-      name: event_name
-      label: Event Name
-      hint: null
-      type: text
+      name: end_date
+      label: Last Shift Date (if multi-day)
+      hint: Only fill this in if you are volunteering across several days.
+      type: date
       options: []
       required: false
     - id: 10
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: shift_preference
+      label: Preferred Shift Window
+      hint: Roughly when you would like to be on duty. Exact times are confirmed
+        by the coordinator.
+      type: select_one
+      options:
+      - Morning (about 8 am to 12 pm)
+      - Afternoon (about 12 pm to 4 pm)
+      - Evening (about 4 pm to 8 pm)
+      - Full day
+      required: true
     - id: 11
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
+      name: availability_days
+      label: Days You Are Generally Available
+      hint: Select every option that usually works for you.
+      type: select_multiple
+      options:
+      - Weekdays
+      - Saturday
+      - Sunday
       required: false
     - id: 12
-      name: event_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: experience
+      label: Volunteer Experience
+      hint: Helps us pair first-timers with seasoned desk staff.
+      type: select_one
+      options:
+      - This is my first event
+      - Helped at 1-2 events before
+      - Experienced (3 or more events)
+      required: true
     - id: 13
-      name: event_location
-      label: Location
-      hint: null
-      type: text
-      options: []
+      name: tshirt_size
+      label: Volunteer T-Shirt Size
+      hint: Only needed if your team hands out volunteer shirts. Skip if unsure.
+      type: select_one
+      options:
+      - XS
+      - S
+      - M
+      - L
+      - XL
+      - XXL
       required: false
     - id: 14
-      name: event_status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone we can reach during your shift if something happens to you.
+      type: text
+      options: []
+      required: true
     - id: 15
-      name: volunteer_status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A direct number for the person named above.
+      type: text
+      options: []
+      required: true
     - id: 16
-      name: contact_person
-      label: Contact Person
-      hint: null
+      name: accessibility_needs
+      label: Accessibility Needs or Accommodations
+      hint: Anything we should arrange, such as a seated station, step-free
+        access, or scheduled breaks.
       type: text
       options: []
       required: false
     - id: 17
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: waiver_agreement
+      label: Volunteer Guidelines Agreement
+      hint: You can read the volunteer guidelines before agreeing.
+      type: select_one
+      options:
+      - I have read and agree to follow the volunteer guidelines
+      - I have questions before I agree
+      required: true
     - id: 18
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
       name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: registered_by
-      label: Registered By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: registered_at
-      label: Registered At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: registered_ip
-      label: Registered IP
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitted
-      label: Submitted
-      hint: null
+      label: Anything Else We Should Know
+      hint: Allergies, scheduling conflicts, friends you would like to be
+        scheduled with, or other comments.
       type: text
       options: []
       required: false

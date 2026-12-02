@@ -6,56 +6,56 @@ inputSchema:
     - id: 1
       name: client_name
       label: Client Name
-      hint: null
+      hint: Enter the full name of the client.
       type: text
       options: []
       required: true
     - id: 2
       name: meeting_date
       label: Meeting Date
-      hint: null
+      hint: Select the date of the consultation.
       type: date
       options: []
       required: true
     - id: 3
       name: meeting_time
       label: Meeting Time
-      hint: null
+      hint: Select the time of the consultation.
       type: time
       options: []
       required: true
     - id: 4
       name: attorney_name
       label: Attorney
-      hint: null
+      hint: Enter the name of the attorney conducting the consultation.
       type: text
       options: []
       required: false
     - id: 5
       name: attorney_phone
       label: Attorney Phone
-      hint: null
+      hint: Enter the attorney's phone number.
       type: text
       options: []
       required: false
     - id: 6
       name: location
       label: Location
-      hint: null
+      hint: Enter where the consultation takes place, such as office, phone, or video.
       type: text
       options: []
       required: false
     - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any context or preparation notes before the meeting.
+      type: text
       options: []
       required: false
     - id: 8
       name: client_signature
       label: Client Signature
-      hint: null
+      hint: Select Yes to confirm the client acknowledged the consultation.
       type: select_one
       options:
       - 'Yes'
@@ -64,7 +64,7 @@ inputSchema:
     - id: 9
       name: attorney_signature
       label: Attorney Signature
-      hint: null
+      hint: Select Yes to confirm the attorney logged the consultation.
       type: select_one
       options:
       - 'Yes'
@@ -73,118 +73,75 @@ inputSchema:
     - id: 10
       name: meeting_status
       label: Meeting Status
-      hint: null
-      type: select_multiple
+      hint: Select the current status of this consultation.
+      type: select_one
       options:
-      - Active
-      - Inactive
+      - Scheduled
+      - Completed
+      - Cancelled
       required: true
     - id: 11
       name: meeting_topic
       label: Meeting Topic
-      hint: null
+      hint: Enter the main legal issue discussed in the consultation.
       type: text
       options: []
       required: true
     - id: 12
       name: meeting_outcome
       label: Meeting Outcome
-      hint: null
+      hint: Summarize what was advised or agreed during the consultation.
       type: text
       options: []
       required: true
     - id: 13
       name: follow_up_tasks
       label: Follow-Up Tasks
-      hint: null
+      hint: List any actions to complete after this meeting.
       type: text
       options: []
       required: false
     - id: 14
       name: follow_up_date
       label: Follow-Up Date
-      hint: null
+      hint: Set the due date for the follow-up tasks.
       type: date
       options: []
       required: false
     - id: 15
       name: follow_up_time
       label: Follow-Up Time
-      hint: null
+      hint: Set the time for any scheduled follow-up.
       type: time
       options: []
       required: false
     - id: 16
       name: next_meeting_status
       label: Next Meeting Status
-      hint: null
-      type: select_multiple
+      hint: Select whether another consultation is planned.
+      type: select_one
       options:
-      - Active
-      - Inactive
+      - Scheduled
+      - Not Scheduled
       required: false
     - id: 17
       name: next_meeting_topic
       label: Next Meeting Topic
-      hint: null
+      hint: Enter the topic for the next consultation.
       type: text
       options: []
       required: false
     - id: 18
       name: next_meeting_date
       label: Next Meeting Date
-      hint: null
+      hint: Set the date of the next consultation.
       type: date
       options: []
       required: false
     - id: 19
       name: next_meeting_time
       label: Next Meeting Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: next_meeting_status
-      label: Next Meeting Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 21
-      name: next_meeting_topic
-      label: Next Meeting Topic
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: next_meeting_outcome
-      label: Next Meeting Outcome
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: next_meeting_follow_up_tasks
-      label: Next Meeting Follow-Up Tasks
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: next_meeting_follow_up_date
-      label: Next Meeting Follow-Up Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: next_meeting_follow_up_time
-      label: Next Meeting Follow-Up Time
-      hint: null
+      hint: Set the time of the next consultation.
       type: time
       options: []
       required: false

@@ -1,81 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: interior_design_product_order_form
+    title: Interior Design Product Order Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email where order confirmation will be sent
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter your phone number for delivery coordination
       type: text
       options: []
       required: true
     - id: 5
-      name: order_date
-      label: Order Date
-      hint: null
-      type: date
-      options: []
+      name: product_category
+      label: Product Category
+      hint: Select the type of interior design product you want to order
+      type: select_one
+      options:
+      - Furniture
+      - Lighting
+      - Textiles and Soft Furnishings
+      - Wall Coverings and Paint
+      - Decor and Accessories
       required: true
     - id: 6
-      name: order_time
-      label: Order Time
-      hint: null
-      type: time
+      name: product_details
+      label: Product Details
+      hint: Describe the specific products, including style, color, dimensions, and quantity
+      type: text
       options: []
       required: true
     - id: 7
-      name: product_list
-      label: Product List
-      hint: null
-      type: select_multiple
-      options:
-      - '123'
-      - '456'
-      - '789'
-      required: true
+      name: preferred_delivery_date
+      label: Preferred Delivery Date
+      hint: Select your preferred date for delivery
+      type: date
+      options: []
+      required: false
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the full address for delivery
+      type: text
       options: []
       required: false
     - id: 9
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Credit Card
-      - Bank Transfer
-      - PayPal
-      required: true
-    - id: 10
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
+      name: special_instructions
+      label: Special Instructions
+      hint: Add any special delivery or installation notes
+      type: text
       options: []
-      required: true
+      required: false

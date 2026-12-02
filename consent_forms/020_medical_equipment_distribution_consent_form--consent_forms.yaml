@@ -1,58 +1,58 @@
 inputSchema:
   type: object
   properties:
-    title: medical_equipment_distribution_consent_form
+    title: Medical Equipment Distribution Consent Form
     pages:
     - id: 1
       name: patient_name
-      label: patient_name
-      hint: null
+      label: Patient Name
+      hint: Who will actually use the equipment — spell it exactly as in their record.
       type: text
       options: []
       required: false
     - id: 2
       name: provider_name
-      label: provider_name
-      hint: null
+      label: Provider or Distributor Name
+      hint: Organization and staff member responsible for the handover.
       type: text
       options: []
       required: false
     - id: 3
       name: equipment_description
-      label: equipment_description
-      hint: null
+      label: Equipment Description
+      hint: Items being provided, with model or serial number and any accessories.
       type: text
       options: []
       required: false
     - id: 4
       name: distribution_method
-      label: distribution_method
-      hint: null
+      label: Delivery and Follow-Up Channels
+      hint: Tick every channel that applies for delivering the equipment and following up.
       type: select_multiple
       options:
-      - In-person
-      - Phone
-      - Email
-      - Mail
+      - In-person pickup or fitting
+      - Courier or mail delivery
+      - Phone follow-up
+      - Email instructions
       required: true
     - id: 5
       name: terms_and_conditions
-      label: terms_and_conditions
-      hint: null
+      label: Terms and Conditions Notice
+      hint: Read before agreeing. Covers proper use, no lending or resale, any return obligation, and the limits of any guarantee.
       type: note
       options: []
       required: true
     - id: 6
       name: consent_date
-      label: consent_date
-      hint: null
+      label: Consent Date
+      hint: Date the patient agreed under these terms.
       type: date
       options: []
       required: true
     - id: 7
       name: provider_signature
-      label: provider_signature
-      hint: null
+      label: Provider Role Signing This Form
+      hint: Role of the person authorizing and signing on the completed form.
       type: select_one
       options:
       - Physician
@@ -62,8 +62,8 @@ inputSchema:
       required: true
     - id: 8
       name: patient_signature
-      label: patient_signature
-      hint: null
+      label: Patient Consents?
+      hint: Select Yes only after the patient has agreed and had questions answered. No means do not distribute.
       type: select_one
       options:
       - 'Yes'
@@ -71,15 +71,15 @@ inputSchema:
       required: true
     - id: 9
       name: date_signed
-      label: date_signed
-      hint: null
+      label: Date Signed
+      hint: Completion date for signatures, which can differ from the consent date.
       type: date
       options: []
       required: true
     - id: 10
       name: signature_image
-      label: signature_image
-      hint: null
+      label: Signature Image Attached?
+      hint: Yes if a scanned or photographed signature page is saved alongside this record.
       type: select_one
       options:
       - 'Yes'

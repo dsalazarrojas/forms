@@ -1,43 +1,32 @@
-# Recommendation Letter Adjectives Reference Form - Help Guide
+# Recommendation Letter Adjectives Reference Form — Help Guide
+
 ## Purpose
-The Recommendation Letter Adjectives Reference Form is a standardized form used to capture evaluator's feedback and recommendation for a candidate. It provides a structured way of evaluating a candidate's performance and providing a clear assessment of their strengths and weaknesses.
+This form is for people who have agreed to write a recommendation letter for a candidate, typically for a job or academic application. Recommenders use it to record who the candidate is, their own role and relationship to the candidate, and the descriptive adjectives and strengths they are comfortable putting in writing. The selections you make give the letter writer a ready-made set of accurate, specific qualities to draw from instead of relying on generic phrases.
 
 ## How To Complete This Form
-
-1. **Candidate Information**: Enter the candidate's name in the "Candidate Name" field. This will help identify the candidate being evaluated.
-2. **Evaluator Information**: Enter your name, position, and department in their respective fields. This will help establish your credibility as an evaluator.
-3. **Evaluation Date**: Enter the date when you evaluated the candidate. This will help track the timeline of the evaluation process.
-4. **Evaluation Score**: Select the evaluation score that best describes the candidate's performance. You can choose from four options: Excellent, Good, Fair, or Poor.
-5. **Evaluation Comments**: Provide a brief description of the candidate's strengths and weaknesses. This section should include specific examples and details about the candidate's performance.
-6. **Recommendation Letter**: If you have a formal recommendation letter for the candidate, you can upload it in this section. This is optional.
-7. **Evaluator Signature**: Sign your name to confirm that the evaluation is genuine.
-8. **Submit**: Review and submit the form to complete the evaluation process.
+1. Enter the **Candidate Name** and, if you know it, the **Candidate Role or Position** they are applying for.
+2. Give **Your Name**, **Your Position or Title**, and optionally your **Relationship to the Candidate**, so the letter has proper context.
+3. Set the **Letter Date** to the day you are providing this reference.
+4. Under **Adjectives That Describe the Candidate**, select every quality you can genuinely support from your experience.
+5. Optionally describe the candidate's **Key Strengths** in your own words and add **Additional Comments** with concrete examples.
+6. Answer the **Consent to Use This Information** question before submitting.
 
 ## Field-by-Field Explanation
+- **Candidate Name**: The person the letter is about. Confirm the spelling matches the application.
+- **Candidate Role or Position**: Optional. The job, school, or program the letter supports, which helps focus the wording.
+- **Your Name / Your Position or Title**: Who is writing the reference and from what position, which establishes why the letter is credible.
+- **Relationship to the Candidate**: Optional. How long and in what capacity you have known them, such as "supervised them for two years."
+- **Letter Date**: The date of the reference information.
+- **Adjectives That Describe the Candidate**: A checklist of qualities. Only select ones you can back up with specific instances — a letter built on unsupported adjectives loses credibility.
+- **Key Strengths**: The standout qualities to emphasize, in your own words.
+- **Additional Comments**: Optional. Concrete examples or context that make the letter specific and useful.
+- **Consent to Use This Information**: Whether the recommender agrees this material may be used in the letter. Choose "No" if you are not comfortable.
 
-* **Candidate Name**: The name of the candidate being evaluated.
-* **Suggest a name for the candidate**: A suggested name for the candidate. This can be used as an alternative to the candidate's actual name.
-* **Evaluator Name**: Your name as the evaluator.
-* **Evaluator Position**: Your position or title in the organization.
-* **Evaluator Position Hint**: If you need help with your position or title, use this field for additional information.
-* **Letter Date**: The date when you evaluated the candidate.
-* **Date Hint**: If you need help with the evaluation date, use this field for additional information.
-* **Evaluation Score**: A score that best describes the candidate's performance. You can choose from four options: Excellent, Good, Fair, or Poor.
-* **Evaluation Scale**: A hint to help you understand the evaluation scale options.
-* **Evaluation Score Hint**: If you need help with the evaluation score, use this field for additional information.
-* **Evaluation Comments**: A description of the candidate's strengths and weaknesses.
-* **Evaluation Comments Hint**: If you need help with evaluation comments, use this field for additional information.
-* **Evaluator Department**: The department you belong to.
-* **Evaluator Department Hint**: If you need help with your department, use this field for additional information.
-* **Recommendation Letter**: A formal recommendation letter for the candidate. This is optional.
-* **Recommendation Letter Hint**: If you need help with the recommendation letter, use this field for additional information.
-* **Evaluator Signature**: Your signature to confirm that the evaluation is genuine.
-* **Evaluator Signature Hint**: If you need help with your signature, use this field for additional information.
-* **Submit**: Review and submit the form to complete the evaluation process.
+## Before Publishing
+Recommendation material contains personal assessments, so handle it with care before it is used in a letter or shared anywhere.
 
-## Tips
-
-* Make sure to evaluate the candidate fairly and honestly.
-* Provide specific examples and details about the candidate's performance.
-* Use the evaluation scale options to provide a clear assessment of the candidate's strengths and weaknesses.
-* Review the form carefully before submission to ensure accuracy and completeness.
+- **A typed response is not a signature.** This form collects reference material; it does not create a signed recommendation letter. Confirm the consent question was answered before using anything here, and keep the record of that answer.
+- **Only use adjectives the recommender supported.** Do not add traits to the letter that were not selected or written here — that misrepresents the recommender's view.
+- **Do not publish this information publicly.** Candidate and evaluator details collected here should stay with the application process and should not appear in public listings or results.
+- **Respect confidentiality expectations.** Some recommenders expect the reference to remain confidential. Honor any such request and do not show the letter's contents to the candidate if that was not agreed.
+- **This material is a reference, not a certification.** It describes the recommender's assessment and does not guarantee a candidate's character, performance, or suitability for any specific role or program.

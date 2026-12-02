@@ -1,190 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: office_inventory_information_record_form
+    title: Office Inventory Information Record Form
     pages:
     - id: 1
-      name: office_inventory_form
-      label: Office
-      hint: null
+      name: office_location
+      label: Office Location
+      hint: Enter the office or building where the item is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: item_type
-      label: item_type
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: item_category
+      label: Item Category
+      hint: Select the category that best describes the item.
+      type: select_one
+      options:
+      - Furniture
+      - Equipment
+      - Supplies
+      - Electronics
+      - Decor and Fixtures
+      - Other
+      required: true
     - id: 3
       name: item_name
-      label: item_name
-      hint: null
+      label: Item Name
+      hint: Enter the name or short description of the item.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: item_desc
-      label: item_desc
-      hint: null
+      name: item_description
+      label: Item Description
+      hint: Add details such as brand, model, or specifications.
       type: text
       options: []
       required: false
     - id: 5
-      name: item_price
-      label: item_price
-      hint: null
+      name: quantity
+      label: Quantity
+      hint: Enter the number of units being recorded.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: item_price_unit
-      label: item_price_unit
-      hint: null
+      name: condition
+      label: Condition
+      hint: Select the current condition of the item.
+      type: select_one
+      options:
+      - New
+      - Good
+      - Fair
+      - Poor
+      - Damaged
+      required: false
+    - id: 7
+      name: location_detail
+      label: Specific Location
+      hint: Enter the room, floor, or area where the item is stored or used.
       type: text
       options: []
       required: false
-    - id: 7
-      name: item_quantity
-      label: item_quantity
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 8
-      name: item_condition
-      label: item_condition
-      hint: null
+      name: asset_tag
+      label: Asset Tag Number
+      hint: Enter the asset tag or inventory number, if one is assigned.
       type: text
       options: []
       required: false
     - id: 9
-      name: item_color
-      label: item_color
-      hint: null
-      type: text
+      name: purchase_date
+      label: Purchase Date
+      hint: Select the date the item was purchased.
+      type: date
       options: []
       required: false
     - id: 10
-      name: item_status
-      label: item_status
-      hint: null
-      type: text
+      name: purchase_price
+      label: Purchase Price
+      hint: Enter the purchase price per unit, numbers only.
+      type: number
       options: []
       required: false
     - id: 11
-      name: item_location
-      label: item_location
-      hint: null
+      name: assigned_to
+      label: Assigned To
+      hint: Enter the person or department responsible for this item.
       type: text
       options: []
       required: false
     - id: 12
-      name: item_note
-      label: item_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: asset_tag
-      label: asset_tag
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: purchase_date
-      label: purchase_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: purchase_time
-      label: purchase_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: warranty_start_date
-      label: warranty_start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: warranty_end_date
-      label: warranty_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: asset_status
-      label: asset_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: asset_location
-      label: asset_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: asset_condition
-      label: asset_condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: asset_tag_status
-      label: asset_tag_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
       name: notes
-      label: notes
-      hint: null
+      label: Notes
+      hint: Add any additional notes, such as warranty info or maintenance needs.
       type: text
       options: []
-      required: false
-    - id: 24
-      name: asset_tags
-      label: asset_tags
-      hint: null
-      type: select_multiple
-      options:
-      - Office Furniture
-      - Office Equipment
-      - Office Supplies
-      - Office Electronics
-      - Office Decorations
-      - Office Accessories
-      - Office Tools
-      - Office Materials
-      required: false
-    - id: 25
-      name: submit
-      label: submit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

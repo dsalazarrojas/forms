@@ -1,47 +1,35 @@
-# Training Application Form - Help Guide
+# Training Program Application Form - Help Guide
+
 ## Purpose
-The Training Application Form is designed to collect information about participants for a training program.
+
+This form collects applications from individuals who want to enroll in a training program. It is used by applicants to share contact information, program interest, availability, and background so the program team can review eligibility and plan placements or cohort schedules.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill out the form with the required information, which is indicated by an asterisk (\*) on each required field.
-2. Enter your name in the **participant_name** field.
-3. Enter your email address in the **participant_email** field.
-4. Enter your phone number in the **participant_phone** field.
-5. Enter your confirmation email address in the **confirm_participant_email** field.
-6. Enter your confirmation phone number in the **confirm_participant_phone** field.
-7. Enter the name of the training in the **training_name** field.
-8. Enter the start date of the training in the **training_start_date** field.
-9. Enter the end date of the training in the **training_end_date** field.
-10. Enter the number of hours you plan to train in the **participant_hours** field.
-11. Enter the duration of the training in the **training_duration** field.
-12. Enter any additional information about your training in the **additional_information** field.
-13. Confirm your participant information by re-entering it in the confirmation fields.
-14. Review your completed form for accuracy.
+Enter your full name and contact details, then identify the training program you are applying to and your preferred dates and availability. Describe your experience level and why you are applying, add any relevant employer or school details, and confirm the acknowledgment before submitting.
 
 ## Field-by-Field Explanation
 
-* **training_application_form** (text): Enter a brief description of your training application.
-* **participant_information** (text): Enter your contact information, including your name, email address, and phone number.
-* **training_information** (text): Enter details about the training you are applying for.
-* **additional_information** (text): Enter any additional information about your training.
-* **confirm** (text): Re-enter your participant information for verification purposes.
-* **participant_email** (email): Enter a valid email address.
-* **confirm_participant_email** (email): Re-enter a valid email address for verification purposes.
-* **participant_phone** (text): Enter a valid phone number.
-* **confirm_participant_phone** (text): Re-enter a valid phone number for verification purposes.
-* **participant_name** (text): Enter your name.
-* **training_name** (text): Enter the name of the training you are applying for.
-* **training_start_date** (date): Enter the start date of the training.
-* **training_end_date** (date): Enter the end date of the training.
-* **participant_hours** (number): Enter the number of hours you plan to train.
-* **training_duration** (number): Enter the duration of the training in hours.
-* **participant_notes** (text): Enter any notes about your training.
-* **training_notes** (text): Enter notes about the training.
-* **confirm_participant_name** (text): Re-enter your name for verification purposes.
-* **confirm_training_name** (text): Re-enter the name of the training for verification purposes.
-* **confirm_participant_hours** (number): Re-enter the number of hours you plan to train for verification purposes.
-* **confirm_training_duration** (number): Re-enter the duration of the training for verification purposes.
-* **confirm_participant_notes** (text): Re-enter any notes about your training for verification purposes.
-* **confirm_training_notes** (text): Re-enter notes about the training for verification purposes.
+* **Full Name** (`applicant_name`, `text`, required): Your legal name for the application record.
+* **Email Address** (`applicant_email`, `email`, required): Where admission decisions and next steps will be sent.
+* **Phone Number** (`applicant_phone`, `text`, optional): For urgent follow-up about scheduling or missing information.
+* **Training Program Name** (`training_name`, `text`, required): The specific program you want to join.
+* **Preferred Start Date** (`training_start_date`, `date`, optional): Your desired start date if the program offers flexibility.
+* **Preferred End Date** (`training_end_date`, `date`, optional): Your desired end date or completion window.
+* **Training Duration or Schedule Preference** (`training_duration`, `text`, optional): Your availability, such as full-time, evenings, or specific days.
+* **Hours Available Per Week** (`participant_hours`, `number`, optional): Numeric estimate of weekly time you can commit.
+* **Relevant Experience Level** (`experience_level`, `select_one`, optional): Your current proficiency from beginner to advanced, or no prior experience.
+* **Why Are You Applying?** (`motivation`, `text`, required): A brief statement of your goals and fit for the program.
+* **Employer or School** (`employer_or_school`, `text`, optional): Current affiliation if relevant to the application.
+* **How Did You Hear About This Training?** (`how_heard`, `select_one`, optional): Helps the program understand outreach effectiveness.
+* **Additional Information** (`additional_notes`, `text`, optional): Any other supporting details, such as accommodations needed or prior certifications.
+* **Application Acknowledgment** (`acknowledgment`, `select_one`, required): Confirm that your information is accurate and that submission is an application subject to review, not a guarantee of acceptance.
+
+## Tips
+
+* Be specific in your motivation — mentioning the skills you want to gain and how you plan to use them helps reviewers match you to the right cohort.
+* If you are flexible on dates, say so in the schedule preference field so coordinators can consider alternate placements.
+
+## Before Publishing
+
+This form collects an application, not an enrollment or employment offer. Make clear that submission does not guarantee acceptance, placement, or certification, and publish the actual program dates, capacity, prerequisites, and decision timeline alongside the form. Keep applicant data private, limit access to the review team, and set a retention period for unsuccessful applications. If the program has eligibility or funding requirements, verify them separately and do not imply approval based on this form alone.

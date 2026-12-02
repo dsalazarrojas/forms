@@ -1,143 +1,42 @@
-# used_car_deposit_refund_form - Help Guide
+# Used Car Deposit Refund Request - Help Guide
 ## Purpose
-This form is used by a dealership to collect information from customers when a deposited vehicle is being returned. The dealership will use this information to process the refund.
+This form is used by dealership sales staff to document the return of a customer's deposit on a used car when a sale does not complete, financing falls through, or the buyer cancels. It records the customer and vehicle details, the amount being refunded, and how and when the refund is issued. The completed form serves as the authorization and audit trail for the dealership's accounting team.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1.  Fill out the customer's details, including name, address, city, state, and postal code.
-2.  Fill out your dealership's details, including name, address, city, state, and postal code.
-3.  Choose your preferred contact method (phone, email, or in person).
-4.  Choose whether you would like to be contacted by the customer (dealer, customer, or both).
-5.  Fill out the email address for communication (if selected as the contact method).
-6.  Fill out your phone number (if selected as the contact method).
-7.  Fill out any additional notes if necessary.
-8.  Fill out any additional dealer notes if necessary.
+1. Enter the customer's name and contact details exactly as they appear on the sales agreement.
+2. Provide the vehicle year, make, model, and VIN of the car tied to the deposit.
+3. Enter the deposit amount the customer originally paid and the amount being refunded.
+4. Select the reason for the refund and how it will be issued.
+5. Set the date the refund is issued.
+6. Have the customer authorize the refund by typing their full name, then add your name as the processing dealer.
+7. Add any internal notes in the Dealer Notes section.
 
 ## Field-by-Field Explanation
 
-*   **deposit_refund_request**:
-    *   **Label:** Deposit Refund Request
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** This is the main section for the customer to describe the reason for the refund request.
-*   **used_car_details**:
-    *   **Label:** Used Car Details
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** This is the section for the customer to provide details about the used car being returned.
-*   **reason_for_refund**:
-    *   **Label:** Reason for Refund
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** This is the section for the customer to describe the reason for the refund request.
-*   **amount_refunded**:
-    *   **Label:** Amount Refunded
-    *   **Type:** Number
-    *   **Required:** True
-    *   **Hint:** Fill out the exact amount being refunded.
-*   **amount_paid**:
-    *   **Label:** Amount Paid
-    *   **Type:** Number
-    *   **Required:** True
-    *   **Hint:** Fill out the exact amount paid.
-*   **customer_signature**:
-    *   **Label:** Customer Signature
-    *   **Type:** Note
-    *   **Required:** False
-    *   **Hint:** This is a section for the customer to sign and date their signature.
-*   **customer_name**:
-    *   **Label:** Customer Name
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** Fill out your name as the customer.
-*   **customer_address**:
-    *   **Label:** Customer Address
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** Fill out your address as the customer.
-*   **customer_city**:
-    *   **Label:** Customer City
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** Fill out your city as the customer.
-*   **customer_state**:
-    *   **Label:** Customer State
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** Fill out your state as the customer.
-*   **customer_postal_code**:
-    *   **Label:** Customer Postal Code
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** Fill out your postal code as the customer.
-*   **dealership_signature**:
-    *   **Label:** Dealership Signature
-    *   **Type:** Note
-    *   **Required:** False
-    *   **Hint:** This is a section for the dealer to sign and date their signature.
-*   **dealership_name**:
-    *   **Label:** Dealership Name
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** Fill out your dealership's name.
-*   **dealership_address**:
-    *   **Label:** Dealership Address
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** Fill out your dealership's address.
-*   **dealership_city**:
-    *   **Label:** Dealership City
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** Fill out your city as the dealership.
-*   **dealership_state**:
-    *   **Label:** Dealership State
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** Fill out your state as the dealership.
-*   **dealership_postal_code**:
-    *   **Label:** Dealership Postal Code
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** Fill out your postal code as the dealership.
-*   **dealer_name**:
-    *   **Label:** Dealer Name
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** This is a field for the dealer to fill out.
-*   **contact_method**:
-    *   **Label:** Contact Method
-    *   **Type:** Select One
-    *   **Required:** True
-    *   **Hint:** This is a field for the dealer to choose their contact method.
-*   **contact_method_preference**:
-    *   **Label:** Contact Method Preference
-    *   **Type:** Select One
-    *   **Required:** True
-    *   **Hint:** This is a field for the dealer to choose their contact method preference.
-*   **email**:
-    *   **Label:** Email
-    *   **Type:** Email
-    *   **Required:** True
-    *   **Hint:** This is the email address for communication (if selected as the contact method).
-*   **phone**:
-    *   **Label:** Phone
-    *   **Type:** Text
-    *   **Required:** True
-    *   **Hint:** This is your phone number (if selected as the contact method).
-*   **used_car_deposit_refund_form_notes**:
-    *   **Label:** Used Car Deposit Refund Form Notes
-    *   **Type:** Note
-    *   **Required:** False
-    *   **Hint:** This is a field for the dealer to add any additional notes.
-*   **dealer_notes**:
-    *   **Label:** Dealer Notes
-    *   **Type:** Note
-    *   **Required:** False
-    *   **Hint:** This is a field for the dealer to add any additional notes.
-*   **form_completed**:
-    *   **Label:** Form Completed
-    *   **Type:** Select Multiple
-    *   **Required:** True
-    *   **Hint:** This is a field for the dealer to indicate who completed the form.
+* **Customer Name**: Enter the name exactly as it appears on the sales agreement.
+* **Customer Email**: We will send the refund confirmation to this address.
+* **Customer Phone**: Enter the best number to reach the customer.
+* **Mailing Address**: Street address for mailing a refund check if issued by mail.
+* **City**: City of the mailing address.
+* **State**: Two-letter state or province abbreviation.
+* **ZIP Code**: Postal code for the mailing address.
+* **Vehicle Year**: Year of the vehicle that was the subject of the deposit.
+* **Vehicle Make**: Manufacturer of the vehicle, such as Toyota or Ford.
+* **Vehicle Model**: Model of the vehicle, such as Camry or F-150.
+* **VIN**: 17-character vehicle identification number.
+* **Deposit Amount Paid**: Total amount the customer paid toward the deposit.
+* **Refund Amount**: Amount being refunded to the customer.
+* **Reason for Refund**: Choose the reason the deposit is being returned (Sale did not complete, Vehicle returned to stock, Financing fell through, Customer cancellation, or Other).
+* **Refund Method**: How the refund will be issued (Original payment method, Company check, Credit card refund, or Other).
+* **Refund Date**: Date the refund is issued.
+* **Customer Authorization**: Type the customer's full name to confirm they authorize this refund.
+* **Dealer Name**: Name of the dealership employee processing the refund.
+* **Dealer Notes**: Any internal notes about how or why the refund was processed.
+
+## Before publishing
+- Verify that the dealership's refund policy matches the reasons listed, especially state or local rules on refunding deposits when a sale does not complete.
+- Confirm the refund date is set to the date the refund is actually issued, and that the accounting team receives this form before a check or card refund is released.
+- Do not present typed-name authorization as a legally binding signature unless local law and the dealership's process support it; add a wet or e-signature step if required.
+- Test the complete submission path, confirmation message, notification destination, and export with non-production data before sharing the public URL.

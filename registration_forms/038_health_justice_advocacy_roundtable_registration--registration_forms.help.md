@@ -1,30 +1,47 @@
 # Health Justice Advocacy Roundtable Registration - Help Guide
 
 ## Purpose
-This form is designed to gather information from participants for a health justice advocacy roundtable discussion. We need to know about your contact information, role, and accessibility needs to ensure a successful discussion.
+
+This form registers attendees for a health justice advocacy roundtable discussion. People taking part as community members, health professionals, advocates, policy makers, or researchers use it to provide their contact details, their role, the topics they want to discuss, and any accessibility or dietary needs. The information gathered helps the organizers prepare a discussion that fits the group and ensure everyone can take part fully.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Provide your contact information: Enter your name, email, phone number, and organization (if applicable).
-2. Describe your role: Select your role in the discussion, if any.
-3. Specify your accessibility needs: Let us know about any accessibility needs you may have for the discussion.
-4. Indicate your interests: Select the topics that interest you the most in the discussion.
-5. Submit: Click on the "Submit" button to complete the registration.
+To complete this form, follow these steps:
+
+1. Enter your full name and email address, plus a phone number if we may call you.
+2. Add your organization and job title if you are attending on behalf of one.
+3. Select the role that best describes how you will take part.
+4. Write a short bio if you want the organizers to know your background.
+5. Select all the topics you would like the roundtable to cover.
+6. Tell us about any accessibility or dietary needs so we can plan for them.
+7. Review and submit your registration.
 
 ## Field-by-Field Explanation
 
-* **Name** (id: 7, text, required): Enter your full name as you would like to be addressed.
-* **Email** (id: 8, email, required): Provide a valid email address where you can be reached.
-* **Phone** (id: 9, text, required): Enter a phone number where you can be contacted.
-* **Organization** (id: 10, text, required): If you represent an organization, enter its name.
-* **Role** (id: 11, select one, required): Select your role in the discussion (e.g., representative, participant, facilitator).
-* **Department** (id: 12, text, optional): If you represent an organization, enter your department's name.
-* **Job Title** (id: 13, text, optional): Enter your job title (if applicable).
-* **Bio** (id: 14, text, optional): Briefly describe your background or experience relevant to the discussion.
-* **Interests 1-3** (id: 15-17, select multiple, required): Select the topics that interest you the most in the discussion.
-* **Accessibility Needs 1-3** (id: 18-20, select one, required): Indicate if you have any accessibility needs (e.g., wheelchair, interpreter, etc.).
-* **Accessibility Needs** (id: 21, text, optional): If you have additional accessibility needs not listed, describe them here.
-* **Submit** (id: 22, text, required): Click on this button to complete the registration.
+* **Full name**: Your name as it will appear on the attendee list.
+* **Email address**: Where we send your confirmation and roundtable materials.
+* **Phone number (optional)**: A number for us to reach you, only if you are comfortable with that.
+* **Organization (optional)**: The organization you are representing, if any.
+* **Your role at the roundtable**: How you will take part, such as community member, health professional, or policy maker.
+* **Job title (optional)**: Your title, if it helps organizers understand your background.
+* **Short bio (optional)**: Two or three sentences about your background or interest in health justice.
+* **Topics you would like to discuss**: All of the topics you hope will be covered.
+* **Accessibility needs**: Anything we should arrange so you can fully take part.
+* **Describe other accessibility needs (optional)**: Any other way we can make the event accessible to you.
+* **Dietary restrictions (optional)**: Any dietary restrictions to plan for if a meal is provided.
 
-Note: All fields marked as "required" are necessary to complete the registration.
+## Before Publishing
+
+Before this form goes live, review these points:
+
+* Confirm the "topics you would like to discuss" list matches the actual agenda areas for the roundtable, and update it if the event scope changes.
+* Make sure someone is responsible for reading the accessibility needs submissions and acting on them before the event - a request that goes unread defeats the purpose of collecting it.
+* If the event includes photos, recordings, or public sharing of attendee information, decide whether you need an additional consent question and add it before publishing.
+* Review how attendee contact details are stored and who can access them, and link your privacy notice.
+* If registration includes a meal, confirm the dietary needs are shared with the catering provider in time to act on them.
+
+Tips:
+
+* Use an email address you check regularly so you do not miss the confirmation and materials.
+* Pick every topic you care about - the list helps the organizers shape the agenda.
+* Let us know about accessibility needs even if you think they are minor; it is easier to plan in advance.

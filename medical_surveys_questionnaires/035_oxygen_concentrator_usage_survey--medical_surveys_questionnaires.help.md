@@ -2,95 +2,45 @@
 
 ## Purpose
 
-This form is designed to collect feedback about your experiences with oxygen concentrators. Your responses will help us understand how these devices are being used and identify areas for improvement.
+This survey is used to collect feedback from patients and caregivers about their experience using an oxygen concentrator. It captures how often and where the device is used, satisfaction with the device and support, any issues encountered, and follow-up contact details. The responses help the clinical and service teams understand how well the equipment is working and where improvements are needed.
 
 ## How To Complete This Form
 
-1. Please answer each question based on your experiences with the oxygen concentrator.
-2. If you're unsure about any question or have no experience with the device, please select "None" or provide a brief explanation.
-3. Complete each field by selecting the appropriate option or entering the required information.
-4. Review your answers for accuracy before submitting the form.
+1.  Describe your overall experience with the concentrator and select how many hours per day it is typically used.
+2.  Select any issues you have encountered and describe them in the Issue Description field.
+3.  Rate your satisfaction with the device, the support you received, and the oxygen delivery on a scale of 1 to 5.
+4.  Select your maintenance habits, the device condition, service provider, and where the device is used.
+5.  If applicable, provide follow-up frequency and method, plus a contact person and phone number.
+6.  Enter the patient's name and email if you are completing the survey on their behalf and they would like a copy.
+7.  Add the device serial number and survey date, then submit.
+
+All fields are optional, but completing the satisfaction, usage, and issue fields gives the team the most useful feedback.
 
 ## Field-by-Field Explanation
 
-- **oxygen_concentrator_usage** (1): Describe your general experience with the oxygen concentrator, including how often you use it and any notable issues you've encountered.
-  * This field is where you can provide a brief description of your overall experience with the oxygen concentrator.
+*   **How do you use the concentrator?**: Briefly describe your overall experience with the oxygen concentrator, including how often you use it.
+*   **Daily Use Duration**: Select how many hours per day the concentrator is typically used.
+*   **Issues Encountered**: Select any issues you have experienced with the device, such as technical problems or user error.
+*   **Satisfaction With Device / Satisfaction With Support / Satisfaction With Oxygen Delivery**: Rate each on a scale of 1 to 5, where 1 is very dissatisfied and 5 is very satisfied.
+*   **Maintenance Habits**: Select how often you perform routine maintenance such as cleaning filters and checking the device.
+*   **Maintenance Frequency**: Select how often the device is serviced by a technician.
+*   **Issue Description**: Describe any issues you encountered, including when they happened and how often.
+*   **Oxygen Flow Rate**: Enter the flow rate setting prescribed for the device, such as 2 liters per minute.
+*   **Device Condition**: Select the condition of the device when it was received.
+*   **Service Provider**: Select who provides the device and its service.
+*   **Device Location**: Select where the device is used, such as Clinic or Home.
+*   **Follow-up Frequency / Follow-up Method**: Select how often and how follow-up contact happens.
+*   **Contact Person / Contact Phone**: Enter who should be contacted and their phone number.
+*   **Follow-up Note**: Add any notes about the follow-up process or the patient's therapy.
+*   **Additional Feedback**: Add any other feedback or suggestions about the device or service.
+*   **Patient Name / Patient Email**: Enter the patient's details if the survey is completed on their behalf.
+*   **Device Serial Number**: Enter the serial number printed on the device, if available.
+*   **Survey Date**: Enter the date this survey was completed.
+*   **Reviewer Name / Reviewer Notes**: For staff reviewing responses; enter your name and any notes for the clinical or service team.
 
-* **maintenance_habits** (2): Indicate how frequently you perform maintenance on the device.
-  * Select the frequency of maintenance you perform on the oxygen concentrator, such as "Daily", "Weekly", or "Monthly".
+## Before Publishing
 
-* **issue_encountered** (3): Identify any issues you've encountered with the device.
-  * Select the types of issues you've experienced, such as "Technical issues with equipment", "User error", or "Other".
-
-* **satisfaction_with_device** (4): Rate your satisfaction with the device.
-  * Enter a number between 1 and 5, where 1 is "Very dissatisfied" and 5 is "Very satisfied".
-
-* **satisfaction_with_support** (5): Rate your satisfaction with the support you've received for the device.
-  * Enter a number between 1 and 5, where 1 is "Very dissatisfied" and 5 is "Very satisfied".
-
-* **device_use** (6): Describe how often you use the device.
-  * Select how often you use the device, such as "1-6 hours", "6-12 hours", or "More than 12 hours".
-
-* **maintenance_frequency** (7): Indicate how frequently you perform maintenance on the device.
-  * Select the frequency of maintenance you perform on the device, such as "Daily", "Weekly", or "Monthly".
-
-* **issue_description** (8): Provide a brief description of any issues you've encountered with the device.
-  * If you selected an issue in the "issue_encountered" field, please provide a brief description of the issue.
-
-* **patient_dose_response** (9): Enter the patient's dose response to the device.
-  * This field is for the patient's response to the oxygen concentrator, not for the user. If not applicable, please enter "N/A".
-
-* **patient_weight_response** (10): Enter the patient's weight response to the device.
-  * This field is for the patient's response to the oxygen concentrator, not for the user. If not applicable, please enter "N/A".
-
-* **oxygen_flow_rate** (11): Enter the oxygen flow rate of the device.
-  * This field is for the device's oxygen flow rate, not for the user. If not applicable, please enter "N/A".
-
-* **device_condition** (12): Describe the condition of the device.
-  * Select the condition of the device, such as "New", "Used", or "Refurbished".
-
-* **service_provider** (13): Identify the service provider for the device.
-  * Select the service provider, such as "Healthcare Professional", "Manufacturer", or "Supplier".
-
-* **followup_frequency** (14): Indicate how frequently you follow up with the device's user.
-  * Select the frequency of follow-up, such as "Once a day", "Once a week", or "Once a month".
-
-* **followup_method** (15): Identify the method of follow-up with the device's user.
-  * Select the method of follow-up, such as "Phone", "Email", or "In Person".
-
-* **contact_person** (16): Enter the contact person's name.
-  * Enter the name of the person responsible for contact or communication.
-
-* **contact_phone** (17): Enter the contact person's phone number.
-  * Enter the phone number of the contact person.
-
-* **followup_note** (18): Enter any notes about follow-up with the device's user.
-  * Enter any additional comments or notes about the follow-up process.
-
-* **issues_encountered** (19): Identify any issues you've encountered with the device.
-  * Select the types of issues you've experienced, such as "Technical issues with equipment", "User error", or "Other".
-
-* **satisfaction_with_oxygen** (20): Rate your satisfaction with the oxygen supply from the device.
-  * Enter a number between 1 and 5, where 1 is "Very dissatisfied" and 5 is "Very satisfied".
-
-* **maintenance_habits** (21): Indicate how frequently you perform maintenance on the device.
-  * Select the frequency of maintenance you perform on the device, such as "Daily", "Weekly", or "Monthly".
-
-* **device_location** (22): Identify where the device is located.
-  * Select the location of the device, such as "Clinic", "Home", or "Other".
-
-* **issue_description** (23): Provide a brief description of any issues you've encountered with the device.
-  * If you selected an issue in the "issues_encountered" field, please provide a brief description of the issue.
-
-* **patient_name** (24): Enter the patient's name.
-  * Enter the name of the patient using the device.
-
-* **patient_email** (25): Enter the patient's email.
-  * Enter the patient's email address.
-
-## Tips
-
-- Be honest and accurate when answering these questions.
-- If you're unsure about any question, please select "None" or provide a brief explanation.
-- You can refer to any relevant documentation or records when answering these questions.
-- If you need further assistance, please contact us for clarification or support.
+*   This survey collects feedback and is not a substitute for medical advice. Do not present the results as clinical measurements, and note in your materials that therapy settings, including oxygen flow rate, must be set by a healthcare professional.
+*   The responses may contain personal health information about patients. Review how the form data is stored and who can access it, and follow applicable privacy and data protection requirements for health information.
+*   If the survey is shared publicly, keep the patient name and email fields optional and explain what the email will be used for, so respondents are not asked to share unnecessary personal data.
+*   Before using the satisfaction questions as formal metrics, decide what the 1-5 scale means to your team and communicate it consistently in any reporting.

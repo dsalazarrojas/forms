@@ -1,216 +1,176 @@
 inputSchema:
   type: object
   properties:
-    title: sub_order_form
+    title: Sub Order Form
     pages:
     - id: 1
-      name: order_details
-      label: order_details
-      hint: null
-      type: text
+      name: introduction
+      label: About This Order
+      hint: Place your sub, wrap, or salad order here. Select your items and pickup preferences, and our kitchen will have your order ready at the time you choose.
+      type: note
       options: []
       required: false
     - id: 2
-      name: customer_details
-      label: customer_details
-      hint: null
+      name: customer_name
+      label: Your Name
+      hint: Enter the name for this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: order_sub_type
-      label: order_type
-      hint: null
+      name: customer_phone
+      label: Phone Number
+      hint: Enter the phone number we should call if we have a question about your order.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: customer_email
+      label: Email Address
+      hint: Optional. Enter your email if you would like a copy of the order confirmation.
+      type: email
+      options: []
+      required: false
+    - id: 5
+      name: order_type
+      label: What would you like to order?
+      hint: Choose the type of item you want.
       type: select_one
       options:
       - Sub Sandwich
       - Wrap
       - Salad
-      required: false
-    - id: 4
-      name: customer_name
-      label: customer_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: customer_phone
-      label: customer_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: order_notes
-      label: order_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_multiple
-      options:
-      - Stripe
-      - PayPal
-      - Apple Pay
-      - Google Pay
-      - Square
-      - Authorize
-      - Charge
-      - Bank transfer
-      required: false
-    - id: 9
-      name: payment_amount
-      label: payment_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: sub_type
-      label: sub_type
-      hint: null
-      type: select_multiple
+      name: main_filling
+      label: Main Filling
+      hint: Choose your main protein or filling.
+      type: select_one
       options:
       - Turkey
       - Ham
-      - Roast
+      - Roast Beef
+      - Meatball
+      - Chicken
       - Veggies
+      required: true
+    - id: 7
+      name: bread_type
+      label: Bread or Base
+      hint: For subs and wraps, choose the bread or wrap. For salads, choose a base.
+      type: select_one
+      options:
+      - White
+      - Wheat
+      - Multigrain
+      - Wrap
+      - Salad base
+      required: true
+    - id: 8
+      name: sub_size
+      label: Size
+      hint: For subs, choose your size. Wraps and salads are one size.
+      type: select_one
+      options:
+      - 6 inch
+      - 12 inch
+      - Footlong
+      - Regular (wrap or salad)
+      required: true
+    - id: 9
+      name: toppings
+      label: Toppings
+      hint: Select all the toppings you would like added.
+      type: select_multiple
+      options:
+      - Lettuce
+      - Tomato
+      - Onion
+      - Pickles
+      - Cheese
+      - Olives
+      - Peppers
+      - Sauces
+      required: false
+    - id: 10
+      name: extras
+      label: Extras
+      hint: Optional. Select any extras you would like for an additional charge.
+      type: select_multiple
+      options:
+      - Extra cheese
+      - Bacon
+      - Avocado
+      - Extra meat
       required: false
     - id: 11
-      name: sub_name
-      label: sub_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: sub_price
-      label: sub_price
-      hint: null
+      name: quantity
+      label: Quantity
+      hint: Enter how many of this item you want.
       type: number
+      options: []
+      required: true
+    - id: 12
+      name: special_requests
+      label: Special Requests
+      hint: Optional. Tell us about allergies, dietary needs, or how you would like your item prepared.
+      type: text
       options: []
       required: false
     - id: 13
-      name: order_total
-      label: order_total
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: fulfillment_type
+      label: Pickup or Delivery
+      hint: Choose how you would like to receive your order.
+      type: select_one
+      options:
+      - Pickup
+      - Delivery
+      required: true
     - id: 14
-      name: confirm
-      label: confirm
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 15
-      name: payment_status
-      label: payment_status
-      hint: null
-      type: select_one
-      options:
-      - Paid
-      - Unpaid
-      - Pending
-      required: false
-    - id: 16
-      name: payment_gateway
-      label: payment_gateway
-      hint: null
-      type: select_one
-      options:
-      - Stripe
-      - PayPal
-      - Apple Pay
-      - Google Pay
-      - Square
-      - Authorize
-      - Charge
-      - Bank transfer
-      required: false
-    - id: 17
-      name: order_date
-      label: order_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: order_time
-      label: order_time
-      hint: null
+      name: pickup_time
+      label: Pickup Time
+      hint: Optional. Select the time you plan to pick up your order.
       type: time
       options: []
       required: false
+    - id: 15
+      name: delivery_address
+      label: Delivery Address
+      hint: Required for delivery orders. Enter the full street address for your delivery.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: order_date
+      label: Order Date
+      hint: Select the date for this order.
+      type: date
+      options: []
+      required: true
+    - id: 17
+      name: payment_method
+      label: How Would You Like to Pay?
+      hint: Choose how you will pay for your order.
+      type: select_one
+      options:
+      - Credit or debit card at pickup
+      - Cash at pickup
+      - Pay online
+      - Gift card
+      required: true
+    - id: 18
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add anything else we should know about your order.
+      type: text
+      options: []
+      required: false
     - id: 19
-      name: order_comments
-      label: order_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: order_status
-      label: order_status
-      hint: null
+      name: order_acknowledgment
+      label: Order Acknowledgment
+      hint: Select Yes to confirm the order details are correct and that payment will be settled as you selected.
       type: select_one
       options:
-      - Open
-      - Closed
-      required: false
-    - id: 21
-      name: order_id
-      label: order_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: order_number
-      label: order_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: order_referral
-      label: order_referral
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: order_sub_type
-      label: sub_type
-      hint: null
-      type: select_one
-      options:
-      - Turkey
-      - Ham
-      - Roast
-      required: false
-    - id: 25
-      name: order_sub_type_2
-      label: sub_type_2
-      hint: null
-      type: select_one
-      options:
-      - Turkey
-      - Ham
-      - Roast
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true

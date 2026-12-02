@@ -1,194 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: personal_care_product_survey
+    title: Personal Care Product Survey
     pages:
     - id: 1
-      name: survey_page
-      label: survey_page
-      hint: null
+      name: age_group
+      label: Age Group
+      hint: Choose the age range that includes you.
+      type: select_one
+      options:
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55-64
+      - 65 or older
+      required: false
+    - id: 2
+      name: product_categories_used
+      label: Personal Care Products You Use
+      hint: Select all categories of personal care products you use regularly.
+      type: select_multiple
+      options:
+      - Skin care
+      - Hair care
+      - Oral care
+      - Bath and shower
+      - Makeup
+      - Men's grooming
+      - Other
+      required: true
+    - id: 3
+      name: purchase_frequency
+      label: How Often You Buy
+      hint: Choose how often you purchase personal care products.
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - A few times a year
+      - Rarely
+      required: true
+    - id: 4
+      name: shopping_channel
+      label: Where You Usually Shop
+      hint: Choose where you most often buy personal care products.
+      type: select_one
+      options:
+      - Online stores
+      - Physical stores
+      - Pharmacies
+      - Subscription services
+      - Other
+      required: false
+    - id: 5
+      name: monthly_spend
+      label: Monthly Spend
+      hint: Choose the range that best matches what you spend on personal care products each month.
+      type: select_one
+      options:
+      - Under $25
+      - $25-$49
+      - $50-$99
+      - $100 or more
+      required: false
+    - id: 6
+      name: factors_considered
+      label: Factors That Matter to You
+      hint: Select all the factors that influence which personal care products you choose.
+      type: select_multiple
+      options:
+      - Price
+      - Brand reputation
+      - Ingredients
+      - Dermatologist recommendation
+      - Customer reviews
+      - Cruelty-free or vegan
+      - Other
+      required: true
+    - id: 7
+      name: satisfaction
+      label: Overall Satisfaction
+      hint: Choose how satisfied you are with the personal care products you currently use.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Unsatisfied
+      - Very unsatisfied
+      required: true
+    - id: 8
+      name: improvement_suggestions
+      label: Product Improvements
+      hint: Tell us what would make your favorite personal care product better.
       type: note
       options: []
       required: false
-    - id: 2
-      name: question_1
-      label: what_do_you_use
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: question_2
-      label: how_do_you_like
-      hint: null
+    - id: 9
+      name: new_product_interest
+      label: New Product Interest
+      hint: Choose the type of personal care product you would most like to see from a new brand.
       type: select_one
       options:
-      - option 1
-      - option 2
-      required: true
-    - id: 4
-      name: question_3
-      label: question_3
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
-    - id: 5
-      name: question_4
-      label: question_4
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 6
-      name: question_5
-      label: question_5
-      hint: null
-      type: time
-      options: []
+      - Skin care
+      - Hair care
+      - Oral care
+      - Bath and shower
+      - Makeup
+      - Not sure
       required: false
-    - id: 7
-      name: question_6
-      label: question_6
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: question_7
-      label: question_7
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 9
-      name: question_8
-      label: question_8
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 10
-      name: question_9
-      label: question_9
-      hint: null
-      type: text
+      name: email
+      label: Email (Optional)
+      hint: Provide your email if you would like to receive updates about this survey's results.
+      type: email
       options: []
       required: false
     - id: 11
-      name: question_10
-      label: question_10
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: true
-    - id: 12
-      name: question_11
-      label: question_11
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: question_12
-      label: question_12
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 14
-      name: question_13
-      label: question_13
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 15
-      name: question_14
-      label: question_14
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: question_15
-      label: question_15
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 17
-      name: question_16
-      label: question_16
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: question_17
-      label: question_17
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 19
-      name: question_18
-      label: question_18
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: question_19
-      label: question_19
-      hint: null
-      type: text
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like to share about personal care products.
+      type: note
       options: []
       required: false
-    - id: 21
-      name: question_20
-      label: question_20
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: question_21
-      label: question_21
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 23
-      name: question_22
-      label: question_22
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 24
-      name: question_23
-      label: question_23
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: question_23
-      label: question_24
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - Other
-      required: true

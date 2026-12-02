@@ -1,67 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: food_thawing_temperature_log
+    title: Food Thawing Temperature Log
     pages:
     - id: 1
-      name: thawing_temperature
-      label: Temperature
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: thawing_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 3
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: temperature_unit
-      label: Unit
-      hint: null
-      type: select_one
-      options:
-      - Fahrenheit
-      - Celsius
-      - Kelvin
-      required: false
-    - id: 5
-      name: food_type
-      label: Food Type
-      hint: null
-      type: select_multiple
-      options:
-      - Chicken
-      - Fish
-      - Meat
-      required: false
-    - id: 6
-      name: notes
-      label: Notes
-      hint: Additional notes about the thawing process
+      name: log_intro
+      label: Thawing Temperature Log
+      hint: Record each thawing check on a new row — use one submission per product and time point.
       type: note
       options: []
       required: false
+    - id: 2
+      name: log_date
+      label: Date
+      hint: Calendar date of the thawing check.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: thawing_time
+      label: Time Checked
+      hint: Clock time when the temperature was taken.
+      type: time
+      options: []
+      required: true
+    - id: 4
+      name: food_type
+      label: Food Item
+      hint: Specific product being thawed, for example chicken breasts or ground beef.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: thawing_method
+      label: Thawing Method
+      hint: How the food is being thawed.
+      type: select_one
+      options:
+      - Refrigerator
+      - Cold Water — Changed Every 30 Minutes
+      - Microwave — Cook Immediately After
+      - Other — Explain in Notes
+      required: true
+    - id: 6
+      name: thawing_temperature
+      label: Internal Temperature
+      hint: Measured internal temperature in the unit you selected below.
+      type: number
+      options: []
+      required: true
     - id: 7
-      name: user_name
-      label: User Name
-      hint: null
+      name: temperature_unit
+      label: Temperature Unit
+      hint: Unit used for the measurement above.
+      type: select_one
+      options:
+      - Fahrenheit (°F)
+      - Celsius (°C)
+      required: true
+    - id: 8
+      name: food_location
+      label: Thawing Location
+      hint: Where the food is thawing — cooler name, prep area, or station.
       type: text
       options: []
       required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
+    - id: 9
+      name: recorded_by
+      label: Recorded By
+      hint: Name or initials of the person who took the temperature.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: corrective_action
+      label: Corrective Action Taken
+      hint: If temperature or method was out of range, what you did — select one.
+      type: select_one
+      options:
+      - None — Within Safe Range
+      - Moved to Refrigerator
+      - Discarded Product
+      - Notified Manager
+      - Other — See Notes
+      required: false
+    - id: 11
+      name: notes
+      label: Additional Notes
+      hint: Any issues, thermometer ID, or manager initials for corrective actions.
+      type: text
       options: []
       required: false

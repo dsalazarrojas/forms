@@ -4,182 +4,108 @@ inputSchema:
     title: Mediation Session Booking Form
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Full name of the person booking the mediation session.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: general_info_fields
-      label: General Info Fields
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: session_details
-      label: Session Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: date_time
-      label: Date Time
-      hint: null
-      type: select_one
-      options:
-      - 09:09
-      - '600'
-      - '660'
       required: true
+    - id: 2
+      name: requester_email
+      label: Requester Email
+      hint: Email address for sending the session confirmation.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: requester_phone
+      label: Requester Phone
+      hint: Best phone number to reach the requester about scheduling.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: other_party_name
+      label: Other Party Name
+      hint: Name of the other person or organization who must attend the session.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: other_party_email
+      label: Other Party Email
+      hint: Email address of the other party, if known, for the invitation.
+      type: email
+      options: []
+      required: false
     - id: 6
-      name: date
-      label: Date
-      hint: null
+      name: mediator_preference
+      label: Mediator Preference
+      hint: Name of a specific mediator you would like, if you have one.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: session_date
+      label: Preferred Session Date
+      hint: The date you would like the mediation session to take place.
       type: date
       options: []
       required: true
-    - id: 7
-      name: time
-      label: Time
-      hint: null
+    - id: 8
+      name: session_time
+      label: Preferred Session Time
+      hint: The time of day that works best for the session.
       type: time
       options: []
       required: true
-    - id: 8
-      name: mediator_details
-      label: Mediator
-      hint: null
+    - id: 9
+      name: session_format
+      label: Session Format
+      hint: How the session should be held.
       type: select_one
       options:
-      - Mediator 1
-      - Mediator 2
+      - In person at our office
+      - By video call
+      - By phone
+      - Other
       required: true
-    - id: 9
-      name: party_details
-      label: Party Details
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 10
-      name: session_details
-      label: Session Details
-      hint: null
+      name: dispute_topic
+      label: Dispute or Issue
+      hint: Brief description of the dispute or issue to be mediated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: session_notes
-      label: Session Notes
-      hint: null
+      name: case_reference
+      label: Case or File Reference
+      hint: Case or file number if this relates to an existing matter.
       type: text
       options: []
       required: false
     - id: 12
-      name: party_name
-      label: Party Name
-      hint: null
-      type: text
-      options: []
+      name: number_of_parties
+      label: Number of Parties
+      hint: How many parties will participate in the session.
+      type: select_one
+      options:
+      - '2'
+      - '3'
+      - '4'
+      - 5 or more
       required: false
     - id: 13
-      name: party_email
-      label: Party Email
-      hint: null
-      type: email
+      name: special_accommodations
+      label: Special Accommodations
+      hint: Accessibility, language, or other accommodations needed for the session.
+      type: text
       options: []
       required: false
     - id: 14
-      name: party_phone
-      label: Party Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: party_address
-      label: Party Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: party_other
-      label: Party Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: session_notes
-      label: Session Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: party_other_details
-      label: Party Other Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: general_info_1
-      label: General Info 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: general_info_2
-      label: General Info 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: general_info_3
-      label: General Info 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: general_info_4
-      label: General Info 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: general_info_5
-      label: General Info 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: general_info_6
-      label: General Info 6
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the mediator should know before the session.
       type: text
       options: []
       required: false

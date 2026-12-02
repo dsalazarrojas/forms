@@ -1,146 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: sports_photography_pass_registration
+    title: Sports Photography Pass Registration
     pages:
     - id: 1
-      name: event_name
-      label: Event Name
-      hint: null
+      name: photographer_name
+      label: Photographer Full Name
+      hint: Enter the full name of the photographer requesting the pass.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: event_description
-      label: Event Description
-      hint: null
-      type: text
+      name: photographer_email
+      label: Photographer Email
+      hint: Enter an email address where the pass decision and credentials will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number in case the event team needs to reach you.
+      type: text
       options: []
       required: false
     - id: 4
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
+      name: organization_name
+      label: Organization or Outlet Name
+      hint: Enter the name of the publication, outlet, or organization you are shooting for, if any.
+      type: text
       options: []
       required: false
     - id: 5
-      name: photographer_name
-      label: Photographer Name
-      hint: null
-      type: text
-      options: []
+      name: role
+      label: Role
+      hint: Select your role, such as staff photographer, freelancer, or videographer.
+      type: select_one
+      options:
+      - Staff Photographer
+      - Freelance Photographer
+      - Videographer
+      - Social Media Contributor
+      - Other
       required: false
     - id: 6
-      name: photographer_email
-      label: Photographer Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: media_type
+      label: Media Type
+      hint: Select all types of media you will produce at the event.
+      type: select_multiple
+      options:
+      - Still Photography
+      - Video
+      - Social Media
+      - Other
+      required: true
     - id: 7
-      name: organization_name
-      label: Organization Name
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Enter the name of the sports event you are requesting a pass for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: organization_name
-      label: Organization Name
-      hint: null
-      type: text
+      name: event_date
+      label: Event Date
+      hint: Enter the date of the event.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: event_location
+      label: Event Location
+      hint: Enter the venue or location of the event.
       type: text
       options: []
       required: false
     - id: 10
-      name: photographer_media_type
-      label: Photographer Media Type
-      hint: null
-      type: select_multiple
-      options:
-      - Still Photography
-      - Action Photography
-      - Video
-      - Social Media
-      - None
-      required: false
-    - id: 11
-      name: photographer_media_pass
-      label: Photographer Pass
-      hint: null
+      name: pass_type
+      label: Pass Type Requested
+      hint: Select the level of access you are requesting. Available areas may depend on the venue and your credentials.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Pending
-      required: false
+      - Field Level
+      - Sideline
+      - Press Box
+      - General Media
+      - Not Sure
+      required: true
+    - id: 11
+      name: pass_reason
+      label: Reason for Pass
+      hint: Explain what assignment or coverage you are requesting the pass for.
+      type: text
+      options: []
+      required: true
     - id: 12
-      name: event_details
-      label: Event Details
-      hint: null
-      type: note
+      name: equipment
+      label: Equipment You Will Bring
+      hint: List the camera bodies, lenses, and other equipment you plan to bring into the venue.
+      type: text
       options: []
       required: false
     - id: 13
-      name: event_notes
-      label: Event Notes
-      hint: null
-      type: note
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of an emergency contact, if the venue requires one.
+      type: text
       options: []
       required: false
     - id: 14
-      name: pass_request_reason
-      label: Pass Request Reason
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of your emergency contact.
       type: text
       options: []
       required: false
     - id: 15
-      name: pass_request_date
-      label: Pass Request Date
-      hint: null
+      name: rules_agreement
+      label: Media Rules Agreement
+      hint: Confirm that you will follow the venue's media, credential, and safety rules while on site.
+      type: select_one
+      options:
+      - I Agree to Follow the Media and Safety Rules
+      - I Do Not Agree
+      required: true
+    - id: 16
+      name: signature
+      label: Signature
+      hint: Type your full name to sign this registration. A typed name is recorded as your signature for this form.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: request_date
+      label: Request Date
+      hint: Enter today's date.
       type: date
       options: []
-      required: false
-    - id: 16
-      name: pass_request_time
-      label: Pass Request Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: pass_request_details
-      label: Pass Request Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: pass_requestor_notes
-      label: Pass Requestor Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

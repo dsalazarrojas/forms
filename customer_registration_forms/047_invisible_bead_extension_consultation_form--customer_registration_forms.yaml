@@ -1,96 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: invisible_bead_extension_consultation_form
+    title: Invisible Bead Extension Consultation
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: The name for your appointment record.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send your confirmed consultation time and prep instructions.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Used for reminders and fast questions on the day.
       type: text
       options: []
       required: true
     - id: 5
-      name: user_notes
-      label: User Notes
-      hint: null
+      name: consultation_info
+      label: About Your Consultation
+      hint: Arrive with dry, product-free hair so we can assess your natural color and parting.
       type: note
       options: []
       required: false
     - id: 6
       name: hair_type
       label: Hair Type
-      hint: null
-      type: text
-      options: []
+      hint: Whichever matches your natural texture most closely.
+      type: select_one
+      options:
+      - Straight
+      - Wavy
+      - Curly
+      - Coily
       required: true
     - id: 7
       name: hair_length
-      label: Hair Length
-      hint: null
+      label: Current Hair Length
+      hint: A rough description such as chin, shoulder, or mid-back.
       type: text
       options: []
       required: true
     - id: 8
       name: hair_color
       label: Hair Color
-      hint: null
+      hint: Your natural shade plus any highlights, balayage, or dye.
       type: text
       options: []
       required: true
     - id: 9
       name: hair_style
-      label: Hair Style
-      hint: null
+      label: How You Usually Wear Your Hair
+      hint: Your everyday styling, which affects where beads sit comfortably.
       type: text
       options: []
       required: true
     - id: 10
       name: hair_history
       label: Hair History
-      hint: null
+      hint: Color, keratin, or chemical treatments from the past year.
       type: text
       options: []
       required: true
     - id: 11
-      name: preferences
-      label: Preferences
-      hint: null
+      name: extension_goals
+      label: What Do You Want From Your Extensions?
+      hint: Your goals for length, volume, and overall look.
       type: text
       options: []
       required: true
     - id: 12
       name: allergies
       label: Allergies
-      hint: null
+      hint: Especially reactions to metals, so your stylist can discuss suitable attachment options.
       type: text
       options: []
       required: false
     - id: 13
       name: medications
-      label: Medications
-      hint: null
+      label: Medications or Hair Concerns
+      hint: Anything affecting your hair, such as thinning or shedding, that the stylist should factor in.
       type: text
       options: []
       required: false

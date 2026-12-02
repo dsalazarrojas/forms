@@ -1,113 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: partnership-agreement-verification-form
+    title: Partnership Agreement Verification Form
     pages:
     - id: 1
-      name: partner_terms_and_conditions
-      label: Partner Terms and Conditions
-      hint: null
+      name: partnership_name
+      label: Partnership or Business Name
+      hint: Legal name of the partnership or joint venture as it appears in the agreement.
       type: text
       options: []
       required: true
     - id: 2
-      name: partnership_duration
-      label: Partnership Duration
-      hint: null
-      type: number
+      name: partner_names
+      label: Partner Names
+      hint: Full legal names of all partners or authorized representatives, separated by commas.
+      type: text
       options: []
       required: true
     - id: 3
-      name: partnership_agreement_verification_form_parties
-      label: Partnership Agreement Verification Form Parties
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
+      name: business_address
+      label: Business Address
+      hint: Principal office address of the partnership.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: start_date
-      label: Start Date
-      hint: null
+      name: agreement_date
+      label: Agreement Effective Date
+      hint: Date the current version of the partnership agreement took effect (MM/DD/YYYY).
       type: date
       options: []
       required: true
     - id: 5
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
+      name: partnership_duration
+      label: Partnership Duration
+      hint: Term of the partnership.
+      type: select_one
+      options:
+      - Fixed Term — Specify Dates Below
+      - Indefinite — Until Dissolved per Agreement
+      - Duration Defined in Attached Agreement
       required: true
     - id: 6
-      name: business_address
-      label: Business Address
-      hint: Enter business address
-      type: text
+      name: start_date
+      label: Start Date
+      hint: First day of the partnership term. Leave blank if indefinite.
+      type: date
       options: []
       required: false
     - id: 7
-      name: partner_names
-      label: Partner Names
-      hint: Enter partner names
-      type: text
+      name: end_date
+      label: End Date
+      hint: Final day of the term if fixed. Leave blank if indefinite or defined in the attachment.
+      type: date
       options: []
       required: false
     - id: 8
-      name: partner_signatures
-      label: Partner Signatures
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: agreement_review
-      label: Agreement Review
-      hint: null
-      type: note
+      name: key_terms_summary
+      label: Key Terms Summary
+      hint: Brief summary of purpose, capital contributions, profit-sharing, and decision-making terms as a cross-check. Do not paste the full agreement text.
+      type: text
       options: []
       required: true
-    - id: 10
-      name: agreement_signature
-      label: Agreement Signature
-      hint: null
+    - id: 9
+      name: verification_status
+      label: Verification Status
+      hint: Result of your review of the agreement against supporting documents.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Verified — Matches Executed Agreement on File
+      - Discrepancies Found — See Comments
+      - Unable to Verify — Missing Documents
+      required: true
+    - id: 10
+      name: verification_comments
+      label: Verification Comments
+      hint: Describe any discrepancies, missing pages or signatures, or items needing correction before final sign-off.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: agreement_signature_date
-      label: Agreement Signature Date
-      hint: null
-      type: date
+      name: verifier_name
+      label: Verifier Name
+      hint: Person completing this verification. Must be authorized to review partnership records.
+      type: text
       options: []
       required: true
     - id: 12
-      name: agreement_review_date
-      label: Agreement Review Date
-      hint: null
+      name: verification_date
+      label: Verification Date
+      hint: Date this verification was completed (MM/DD/YYYY).
       type: date
       options: []
       required: true
     - id: 13
-      name: agreement_file_upload
-      label: Agreement File Upload
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: verifier_signature
+      label: Verifier Signature
+      hint: Type your full legal name to attest that you have reviewed the documents listed above.
+      type: text
+      options: []
+      required: true
     - id: 14
-      name: agreement_upload
-      label: Agreement Upload
-      hint: null
+      name: agreement_reference
+      label: Agreement File Reference
+      hint: File name, document ID, or location of the executed agreement on file for cross-reference.
       type: text
       options: []
       required: false

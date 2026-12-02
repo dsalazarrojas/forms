@@ -1,57 +1,33 @@
-# sports_release_of_liability_waiver - Help Guide
+# Sports Activity Release and Liability Waiver — Help Guide
+
 ## Purpose
-The Sports Release of Liability Waiver form is used to collect information from participants and their parents or legal guardians to ensure their safety and well-being during sports activities. This form helps to identify potential medical conditions, emergency contacts, and other important details that are necessary for providing proper care and attention.
+The Sports Activity Release and Liability Waiver documents a participant's (or guardian's) informed acknowledgment of risk before joining a sports activity, camp, or league. It is used by organizers to collect contact details, emergency contacts, relevant medical information, and a signed acknowledgment. The form supports safety planning and record-keeping for the event.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in your participant's name in the "Participant Name" field.
-2. Provide your name (parent or legal guardian) in the "Parent or Legal Guardian Name" field.
-3. Enter your participant's date of birth in the "Date of Birth" field (if required).
-4. Fill in your participant's address in the "Address" field.
-5. Enter your participant's phone number in the "Phone" field.
-6. Provide your email address (if available).
-7. Identify your relationship with the participant in the "Emergency Contact" field.
-8. Enter your emergency contact's phone number in the "Emergency Phone" field.
-9. Confirm if your emergency contact has any medical conditions by answering "Yes" or "No" in the "Relationship" field.
-10. Enter the date and time of the waiver in the "Date" and "Time" fields.
-11. Sign your signature in the "Signature" field.
-12. Sign on behalf of your participant in the "Participant Signature" field.
-13. Enter your participant's date of birth in the "Participant Date" field.
-14. Enter the time of the waiver for your participant in the "Participant Time" field.
-15. Enter your participant's age in the "Age" field.
-16. Select your participant's sex ("Yes" or "No" in the "Sex" field).
-17. Provide your participant's height in feet and inches in the "Height (in ft and in)" field.
-18. Enter your participant's weight in pounds in the "Weight (in lbs)" field.
-19. If your participant has any medical conditions, enter them in the "Medical Condition" field (if required).
-20. Provide more details about your participant's medical conditions in the "Medical Condition Details" field (if required).
-21. Confirm if your emergency contact has any medical conditions by entering "Yes" or "No" in the "Emergency Contact Medical Condition" field.
-22. Enter more details about your emergency contact's medical conditions in the "Emergency Contact Medical Condition" field (if required).
-23. Enter the name of the activity your participant will be participating in in the "Activity Name" field.
+## How to Complete This Form
+1. Enter the activity name, participant name, and date of birth; add a parent or guardian name if the participant is a minor.
+2. Provide your phone, email, and mailing address, then add an emergency contact name, phone, and relationship.
+3. List any medical conditions or allergies staff should know about, select the risk acknowledgment, and sign with your full legal name and date.
 
 ## Field-by-Field Explanation
+- **Activity or Program Name** (`activity_name`, text, required): Which sport or program this waiver covers (e.g., "Summer Soccer Camp — U14").
+- **Participant Full Name** (`participant_name`, text, required): Person taking part.
+- **Participant Date of Birth** (`date_of_birth`, date, required): Determines whether guardian consent is needed.
+- **Parent or Legal Guardian Name** (`parent_guardian_name`, text, optional): Required only for participants under 18.
+- **Primary Phone** (`contact_phone`, text, required): Day-of contact number.
+- **Email Address** (`contact_email`, email, required): For confirmations and updates.
+- **Mailing Address** (`address`, text, optional): For mailed correspondence if needed.
+- **Emergency Contact Name** (`emergency_contact_name`, text, required): Backup contact if you cannot be reached.
+- **Emergency Contact Phone** (`emergency_contact_phone`, text, required): Their phone number.
+- **Emergency Contact Relationship** (`emergency_relationship`, select_one, required): Parent, Spouse/Partner, Sibling, Friend, or Other.
+- **Relevant Medical Conditions or Allergies** (`medical_conditions`, text, optional): Share only what staff need for safety; write "None" if nothing applies.
+- **Risk Acknowledgment** (`acknowledgment`, select_one, required): Confirms you understand and voluntarily assume the risk; choose the second option if you want to be contacted first.
+- **Full Name as Signature** (`signature_name`, text, required): Typed legal name as electronic signature.
+- **Signature Date** (`signature_date`, date, required): Date of signing.
 
-* **Participant Name** (`participant_name`, text, required): Enter your participant's name.
-* **Parent or Legal Guardian Name** (`parent_name`, text, required): Enter your name (parent or legal guardian).
-* **Date of Birth** (`date_of_birth`, date, optional): Enter your participant's date of birth (if required).
-* **Address** (`address`, text, required): Enter your participant's address.
-* **Phone** (`phone`, text, required): Enter your participant's phone number.
-* **Email** (`email`, email, optional): Enter your participant's email address (if available).
-* **Emergency Contact** (`emergency_contact`, text, required): Identify your relationship with the participant.
-* **Emergency Phone** (`emergency_phone`, text, required): Enter your emergency contact's phone number.
-* **Relationship** (`emergency_relationship`, select_one, required): Confirm if your emergency contact has any medical conditions by answering "Yes" or "No".
-* **Date** (`signature_date`, date, required): Enter the date of the waiver.
-* **Time** (`signature_time`, time, required): Enter the time of the waiver.
-* **Signature** (`signature`, note, required): Sign your signature.
-* **Parent Signature** (`parent_signature`, text, required): Sign on behalf of your participant.
-* **Participant Signature** (`participant_signature`, text, required): Sign on behalf of your participant.
-* **Participant Date** (`participant_date`, date, required): Enter your participant's date of birth.
-* **Participant Time** (`participant_time`, time, required): Enter the time of the waiver for your participant.
-* **Age** (`participant_age`, text, required): Enter your participant's age.
-* **Sex** (`participant_sex`, select_one, required): Select your participant's sex ("Yes" or "No").
-* **Height (in ft and in)** (`participant_height`, text, required): Enter your participant's height in feet and inches.
-* **Weight (in lbs)** (`participant_weight`, text, required): Enter your participant's weight in pounds.
-* **Medical Condition** (`participant_medical_condition`, text, optional): If your participant has any medical conditions, enter them here.
-* **Medical Condition Details** (`participant_medical_condition_details`, text, optional): Provide more details about your participant's medical conditions.
-* **Emergency Contact Medical Condition** (`emergency_medical_condition`, text, optional): Confirm if your emergency contact has any medical conditions by answering "Yes" or "No".
-* **Activity Name** (`activity_name`, text, required): Enter the name of the activity your participant will be participating in.
+## Tips
+- Use the participant's legal name consistently — it should match any registration or roster.
+- List medical information briefly and only as it relates to safe participation; detailed histories are not needed here.
+- If you are unsure about the acknowledgment language, ask the organizer before signing.
+
+## Before publishing
+Have this form reviewed by a qualified attorney in your jurisdiction before use — a waiver template does not create an enforceable release on its own, and requirements vary by state, province, and country, especially for minors. Make the activity name, risks described, and supervision details specific to your actual program; delete any generic risk language that does not apply. Explain how signatures are stored and whether typed names count as electronic signatures under your local rules, and keep signed forms securely with restricted access. Do not imply that signing this form eliminates all liability or guarantees safety, and do not use it to collect unnecessary health details. For participants under 18, require a parent or legal guardian signature and keep age-verification procedures consistent.

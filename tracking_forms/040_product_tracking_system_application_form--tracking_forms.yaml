@@ -1,106 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: product_tracking_system_application_form
+    title: Product Tracking System Application
     pages:
     - id: 1
-      name: product_tracking_system
-      label: Product Tracking System
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: tracking_form_details
-      label: Tracking Form Details
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the company or organization you represent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: product_tracking_form_requirements
-      label: Product Tracking Form Requirements
-      hint: null
-      type: text
+      name: work_email
+      label: Work Email
+      hint: Enter the work email you want to use for your tracking account.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: product_tracking_system_application_form_description
-      label: Product Tracking System Application Form Description
-      hint: null
+      name: phone
+      label: Phone
+      hint: Enter a phone number in case we need to reach you.
       type: text
       options: []
       required: false
     - id: 5
-      name: product_tracking_form_requirements
-      label: Product Tracking Form Requirements
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter your role, e.g. Operations Manager or Warehouse Lead.
       type: text
       options: []
       required: false
     - id: 6
-      name: product_tracking_form_description
-      label: Product Tracking Form Description
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the department requesting access.
       type: text
       options: []
       required: false
     - id: 7
-      name: product_tracking_form_setup_details
-      label: Product Tracking Form Setup Details
-      hint: null
+      name: product_name
+      label: Product to Track
+      hint: Enter the product or product line you will track.
       type: text
       options: []
       required: false
     - id: 8
-      name: application_form_submit
-      label: Application Form Submit
-      hint: null
-      type: select_one
-      options:
-      - submit
-      - review
-      - cancel
-      required: true
+      name: expected_product_count
+      label: Number of Products to Track
+      hint: Estimate how many products you need to track.
+      type: number
+      options: []
+      required: false
     - id: 9
-      name: application_form_submit_date
-      label: Application Form Submit Date
-      hint: null
+      name: tracking_requirements
+      label: Tracking Requirements
+      hint: Select all tracking features you need.
+      type: select_multiple
+      options:
+      - Serial numbers
+      - Batch or lot numbers
+      - Expiration dates
+      - Locations or warehouses
+      - Shipping updates
+      - Custom fields
+      required: false
+    - id: 10
+      name: access_reason
+      label: Reason for Access
+      hint: Describe how you will use the product tracking system.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: requested_start_date
+      label: Requested Start Date
+      hint: Enter when you need access to begin.
       type: date
       options: []
       required: false
-    - id: 10
-      name: application_form_submit_time
-      label: Application Form Submit Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: application_form_submit_email
-      label: Application Form Submit Email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 12
-      name: application_form_submit_phone
-      label: Application Form Submit Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: application_form_submit_message
-      label: Application Form Submit Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: application_form_submit_additional_comments
-      label: Application Form Submit Additional Comments
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add anything else you want the access administrator to know.
       type: text
       options: []
       required: false

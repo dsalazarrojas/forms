@@ -1,43 +1,45 @@
-# small_business_fund_donation_form - Help Guide
+# Small Business Grant Funding Request Form - Help Guide
+
 ## Purpose
-The purpose of this form is to submit a request for a small business grant or funding from a non-profit organization.
+Small business owners use this form to apply for grant funding from the nonprofit's small business fund. It collects the applicant's contact information, basic business details, and the amount and intended use of the funding requested. The review committee evaluates each application on its merits and contacts the applicant about the outcome.
 
 ## How To Complete This Form
-1. Fill out all required fields and provide as much information as possible in the optional fields.
-2. Review your submission carefully before submitting.
-3. Submit the form by clicking the "Submit" button.
+
+To complete this form, follow these steps:
+
+1. Read the "Grant Application Information" note at the top.
+2. Enter the applicant's name, email, business name, phone, and address.
+3. Enter the funding amount you are requesting, choose how you would like it delivered, and describe how the funds will be used.
+4. Describe your business and add any additional details the review team should consider.
+5. Optionally set the application date, then submit.
 
 ## Field-by-Field Explanation
-* **Donor Information** (`donor_info`, `text`, required: false): Please enter your name and contact information.
-* **Donor Name** (`donor_name`, `text`, required: false): Enter your name as it should appear in our records.
-* **Donor Email** (`donor_email`, `email`, required: false): Enter your business or organization email address.
-* **Business Name** (`business_name`, `text`, required: false): Enter your small business name.
-* **Business Phone** (`business_phone`, `text`, required: false): Enter your business phone number.
-* **Donation Amount** (`donation_amount`, `number`, required: false): Enter the amount of the donation you are requesting.
-* **Donation Frequency** (`donation_frequency`, `select_multiple`, required: false):
-	+ Select the frequency of your donation (e.g. Monthly, Quarterly, Yearly).
-* **Gift Frequency** (`gift_frequency`, `select_multiple`, required: false):
-	+ Select the frequency of your gift (e.g. Monthly, Quarterly, Yearly).
-* **Gift Note** (`gift_note`, `note`, required: false): Add any additional notes about your gift.
-* **Donor Address** (`donor_address`, `text`, required: false): Enter your business or organization address.
-* **Gift Amount** (`gift_amount`, `number`, required: false): Enter the amount of your gift.
-* **Gift Frequency Note** (`gift_frequency_note`, `text`, required: false): Add any additional notes about your gift frequency.
-* **Donor Notes** (`donor_notes`, `note`, required: false): Add any additional notes about you as a donor.
-* **Business Notes** (`business_notes`, `note`, required: false): Add any additional notes about your business.
-* **Donation Frequency Note** (`donation_frequency_note`, `text`, required: false): Add any additional notes about your donation frequency.
-* **Business Info** (`business_info`, `text`, required: false): Enter any additional information about your business.
-* **Form Submission** (`form_submission`, `text`, required: false): Enter any additional comments about your form submission.
-* **Business Name** (`business_name`, `text`, required: false): This field is duplicated. Please ignore.
-* **Submission Note** (`submission_note`, `note`, required: false): Add any additional comments about your submission.
-* **Submission Status** (`submission_status`, `select_one`, required: false):
-	+ Select the status of your submission (e.g. Draft, Awaiting Review, Approved, Rejected).
-* **Submission Status Note** (`submission_status_note`, `text`, required: false): Add any additional comments about your submission status.
-* **Submitter** (`submitter`, `text`, required: false): Enter your name as it should appear on our records.
-* **Submitted By** (`submitted_by`, `text`, required: false): Enter the name of the person submitting the form.
-* **Date Submitted** (`date_submitted`, `date`, required: false): Enter the date you submitted the form.
-* **Date Submitted** (`date_submitted`, `time`, required: false): This field is duplicated. Please ignore.
 
-Tips
-* Please ensure that all required fields are filled out completely.
-* Double-check your submission for any errors before clicking the "Submit" button.
-* If you have any questions or concerns, please contact our support team.
+* **Grant Application Information** (note): Introductory note explaining that the form is a funding application.
+* **Applicant Name** (text): Full name of the person submitting the application.
+* **Applicant Email** (email): Email address for updates about the application.
+* **Business Name** (text): The legal name of your small business.
+* **Business Phone** (text): Best phone number to reach the business during business hours.
+* **Business Address** (text): Street address of the business.
+* **Funding Amount Requested** (number): Total amount of funding requested from the fund.
+* **Funding Request Type** (select_one): Whether you are requesting a one-time award or recurring monthly, quarterly, or yearly funding.
+* **How Will You Use the Funds** (text): The intended use, such as equipment, inventory, or payroll.
+* **Business Description** (text): What the business does and who it serves.
+* **Additional Business Information** (text): Any other details that help the committee understand the business.
+* **Additional Notes** (note): Anything else about the business or the request.
+* **Application Date** (date): Date the application is submitted.
+
+## Before Publishing
+
+Review these points before making this form live:
+
+* Be clear that submitting this form is an application and not a promise of funding; do not imply that approval, a specific amount, or eligibility is guaranteed.
+* This form collects business and financial information, so state who reviews submissions, how the data is stored, and how long it is kept.
+* Use consistent terminology: grant recipients are being awarded funding, not making a charitable donation. A funding award is not automatically tax-deductible for the recipient, so avoid language that implies it is.
+* Publish your eligibility criteria and review timeline alongside the form so applicants know what to expect, and make sure the "How Will You Use the Funds" question matches the uses your fund actually supports.
+
+Tips:
+
+* Complete the required fields so your application can be reviewed.
+* Describe the intended use of the funds specifically, since that is central to the committee's decision.
+* Provide an email address you check regularly, since that is how applicants are contacted.

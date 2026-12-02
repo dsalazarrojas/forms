@@ -1,67 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: in_kind_contribution_report
+    title: In-Kind Contribution Report
     pages:
     - id: 1
       name: event_date
       label: Event Date
-      hint: null
+      hint: When the contribution was made or the associated event took place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: event_name
       label: Event Name
-      hint: null
+      hint: The fundraiser, drive, or campaign the contribution relates to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: in_kind_contribution_description
-      label: In-Kind Contribution Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: non_cash_donations
-      label: Non-Cash Donations
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: non_cash_value
-      label: Non-Cash Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
       name: event_type
       label: Event Type
-      hint: null
+      hint: Pick the category that best describes the occasion.
       type: select_one
       options:
-      - Event Type 1
-      - Event Type 2
-      - Event Type 3
-      required: false
-    - id: 7
+      - Fundraising Gala
+      - Auction
+      - Awareness Campaign
+      - Community Event
+      - Sponsor Drive
+      - Ongoing / Not Tied To One Event
+      required: true
+    - id: 4
       name: event_status
       label: Event Status
-      hint: null
-      type: select_multiple
+      hint: Where the event stands right now.
+      type: select_one
       options:
-      - Event Status 1
-      - Event Status 2
-      - Event Status 3
+      - Planned
+      - Completed
+      - Cancelled
       required: true
-    - id: 8
+    - id: 5
       name: contributor_name
       label: Contributor Name
-      hint: null
+      hint: The person or business that gave the goods or services.
       type: text
       options: []
+      required: true
+    - id: 6
+      name: contributor_email
+      label: Contributor Email
+      hint: So we can send a thank-you and acknowledgement. Leave blank if not available.
+      type: email
+      options: []
       required: false
+    - id: 7
+      name: in_kind_contribution_description
+      label: What Was Given
+      hint: Describe the goods, services, or professional time contributed, e.g. "20 printed banners from ABC Signs".
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: non_cash_donations
+      label: Number Of Items Or Hours
+      hint: A count of items donated, or hours if a service was contributed.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: non_cash_value
+      label: Estimated Value (USD)
+      hint: Your best estimate of what the contribution would have cost at normal prices. An honest estimate is fine.
+      type: number
+      options: []
+      required: true

@@ -1,68 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: onboarding_access_request_form
+    title: Onboarding Access Request Form
     pages:
     - id: 1
-      name: onboarding_access_request_form_1
-      label: employee_name
-      hint: null
+      name: employee_name
+      label: Employee Full Name
+      hint: Enter the new hire's full name as it appears on official records
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: onboarding_access_request_form_2
-      label: employee_id
-      hint: null
-      type: number
+      name: employee_id
+      label: Employee ID
+      hint: Enter the employee ID assigned by HR, if already issued
+      type: text
       options: []
       required: false
     - id: 3
-      name: onboarding_access_request_form_3
-      label: role
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter the new hire's role or position title
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: department
+      label: Department
+      hint: Select the department the new hire will join
       type: select_one
       options:
-      - Manager
-      - Team Lead
-      - Employee
-      required: false
-    - id: 4
-      name: onboarding_access_request_form_4
-      label: department
-      hint: null
-      type: select_multiple
-      options:
-      - HR
+      - Human Resources
       - Finance
       - Marketing
       - IT
-      required: false
+      - Operations
+      - Sales
+      - Other
+      required: true
     - id: 5
-      name: onboarding_access_request_form_5
-      label: date_of_joining
-      hint: null
+      name: start_date
+      label: Start Date
+      hint: Select the employee's first day of work
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: onboarding_access_request_form_6
-      label: manager_name
-      hint: null
+      name: access_needed
+      label: Access and Systems Requested
+      hint: Select all systems, buildings, or tools the new hire needs on day one
+      type: select_multiple
+      options:
+      - Email Account
+      - HR System
+      - Finance System
+      - Building Access Card
+      - VPN Access
+      - Software Licenses
+      - Shared Drive
+      required: true
+    - id: 7
+      name: manager_name
+      label: Manager Name
+      hint: Enter the hiring manager's full name for approval routing
       type: text
       options: []
-      required: false
-    - id: 7
-      name: onboarding_access_request_form_7
-      label: manager_email
-      hint: null
+      required: true
+    - id: 8
+      name: manager_email
+      label: Manager Email
+      hint: Enter the manager's email address for confirmation
       type: email
       options: []
-      required: false
-    - id: 8
-      name: onboarding_access_request_form_8
-      label: manager_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

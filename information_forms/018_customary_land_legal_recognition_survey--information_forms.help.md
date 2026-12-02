@@ -1,36 +1,35 @@
-# Customary Land Legal Recognition Survey - Help Guide
+# Customary Land Legal Recognition Survey — Help Guide
+
 ## Purpose
-The Customary Land Legal Recognition Survey is a form used to collect and verify information about land ownership, rights, and legal recognition status.
+
+This survey is used by field teams, researchers, or community organizations to collect household-level information about customary land tenure and legal recognition. It captures who holds rights over the land, what kind of rights those are, whether the land is formally recognized, and what support the household needs. The results support research, advocacy, and planning for land formalization programs.
 
 ## How To Complete This Form
-1. Read each section carefully and answer all questions truthfully.
-2. Ensure that you are completing this form for the correct land ownership.
-3. Fill out the form in its entirety, but do not skip any sections.
-4. Review and verify the accuracy of your responses before submitting the form.
+
+1. Record the household ID first so the response can be matched to the correct household.
+2. Ask the respondent for their age, household size, land use, and the types of land rights held.
+3. Clarify the current legal recognition status and note any supporting documents.
+4. Select the support needs the household prioritizes, then fill in the surveyor details and submit.
 
 ## Field-by-Field Explanation
-* **Land Rights**: Enter the type of land rights you hold (e.g., freehold, leasehold, etc.).
-* **Legal Recognition Status**: Choose the current status of the land recognition (Active or Inactive).
-* **Support Needs**: Briefly describe any support needs related to the land (e.g., infrastructure, maintenance, etc.).
-* **Land Area**: Provide the area of the land being surveyed (in square meters).
-* **Number of Houses**: Enter the number of houses on the land.
-* **Family Size**: Indicate if you have any dependents (Yes or No).
-* **Gender**: Indicate if you are male (Yes) or female (No).
-* **Age**: Enter your age.
-* **Occupation**: Briefly describe your occupation.
-* **Legal Recognition Level**: Choose the level of legal recognition (High or Low).
-* **Legal Recognition Date**: Enter the date of the legal recognition (mm/dd/yyyy format).
-* **Legal Recognition Document**: Attach any relevant legal recognition documents (e.g., deeds, certificates, etc.).
-* **Document Location**: Provide the location of the document.
-* **Support Services**: Indicate if you have support services (Yes or No).
-* **Support Needs**: Briefly describe any support needs related to the land (e.g., infrastructure, maintenance, etc.).
-* **Surveyor Location**: Provide the location of the surveyor (e.g., building, office, etc.).
-* **Surveyor Contact**: Enter the contact information of the surveyor (e.g., phone number, email, etc.).
-* **Surveyor Date**: Enter the date of the survey (mm/dd/yyyy format).
-* **Surveyor Hours**: Enter the survey duration (HH:MM format).
-* **Surveyor Comment**: Provide any additional comments from the surveyor.
-* **Surveyor Signature**: Attach a handwritten or scanned signature of the surveyor.
-* **Surveyor Name**: Enter the name of the surveyor.
-* **Community Land Rights**: Indicate if you have community land rights (Yes or No).
-* **Community Ownership**: Indicate if you have community ownership (Yes or No).
-* **Legal Recognition Status (Confirmation)**: Confirm the status of legal recognition (Active or Inactive).
+
+* **Household ID** — The identifier assigned to this household in the study.
+* **Respondent Name** — Optional; leave blank if the respondent prefers anonymity.
+* **Age of Respondent / Gender of Respondent / Occupation** — Basic demographics used to break down the survey results.
+* **Household Size** — Total number of people living in the household.
+* **Land Area (Approximate)** — Estimated size of the land, with the unit noted.
+* **Number of Houses on the Land** — How many houses or structures stand on the land.
+* **Primary Land Uses** — How the land is currently used, which can matter for formalization.
+* **Types of Land Rights Held** — The kind of rights the household holds, such as freehold, leasehold, or customary tenure.
+* **Is Your Land Legally Recognized?** — The current recognition status, from formally recognized to not recognized or unsure.
+* **Date of Recognition / Recognition Document / Where Is the Document Kept?** — Details of any formal recognition, if one exists.
+* **Does the Community Hold Shared Rights to This Land?** — Whether communal rights also apply.
+* **What Support Would Help Most? / Other Support Needs** — The help the household prioritizes, such as title formalization, demarcation, or legal advice.
+* **Surveyor Name / Survey Date / Surveyor Comments** — Who collected the data, when, and any follow-up notes.
+
+## Before publishing
+
+- This form collects data about land tenure for research or planning; it does not create, prove, or grant legal rights, and it should not be presented as a legal claim or application.
+- Collecting land and demographic data involves sensitive personal information. Explain to respondents how the data will be used and obtain consent, and follow your organization's data-protection rules.
+- The recognition status is based on the respondent's report, not an official verification. Do not treat survey results as legal determinations without checking official records.
+- Confirm with local authorities what counts as formal recognition in your area so the status options match the real situation before you deploy the survey.

@@ -1,68 +1,43 @@
-# crowdstrike_incident_response_form - Help Guide
+# CrowdStrike Incident Response Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect and document information about incidents that need to be addressed. This form will be used by incident response teams to quickly gather the essential details of an incident and categorize it for efficient response and resolution.
+This form is used by staff to report a security incident that was detected, such as a phishing attack, malware, or unauthorized access. It is filled out by the person who first spots the incident, whether an employee or a member of the response team, and captures the detection date, incident type, affected assets, impact, and any response actions already taken. The information lets the incident response team triage quickly and keeps a structured record of how each incident was handled.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
+To complete this form, follow the steps below:
 
-1.  Enter a brief summary of the incident in the **Incident Summary** field.
-2.  Enter the date the incident occurred in the **Incident Date** field.
-3.  Select the type of incident in the **Incident Type** field.
-4.  Enter a detailed description of the incident in the **Incident Description** field.
-5.  Indicate the impact of the incident in the **Impact** field.
-6.  List the affected assets in the **Affected Assets** field.
-7.  Select the status of the incident in the **Incident Status** field.
-8.  Enter any additional notes about the incident in the **Notes** field.
-9.  Provide your contact information in the **Contact Information** field.
-10. Describe the incident response in the **Incident Response** field.
-11. Select the status of the incident response in the **Incident Response Status** field.
-12. Categorize the incident based on the impact and priority in the **Incident Classification** and **Incident Priority** fields.
-13. Select the incident category and subcategory from the options provided in the **Incident Category**, **Incident Classification Category**, and **Incident Classification Subcategory** fields.
-14. Classify the assets affected by the incident in the **Asset Classification** and **Asset Classification Subcategory** fields.
-15. Identify the cause of the incident in the **Incident Cause** field.
-16. Classify the incident cause in the **Incident Cause Classification** field.
-17. Select the asset classification category and subcategory from the options provided in the **Asset Classification Category** and **Asset Classification Subcategory** fields.
-18. If necessary, provide an incident response plan and select its status in the **Incident Response Plan** and **Incident Response Plan Status** fields.
+1. Enter your name and work email so the response team can follow up.
+2. Give the incident a short title and select the date it was detected.
+3. Select the incident type and describe what happened in detail.
+4. Set the impact level, list the affected hosts or systems, and count the affected endpoints if you can.
+5. Add the CrowdStrike Falcon alert ID if one exists.
+6. Set the current status, describe any containment actions already taken, and note the suspected root cause.
+7. Outline the response plan and any additional notes before submitting.
 
 ## Field-by-Field Explanation
 
-*   **Incident Summary**: A brief summary of the incident.
-    *   **Incident Date**: Date the incident occurred.
-    *   **Incident Type**: The type of incident (e.g., Phishing, Malware, Ransomware).
-    *   **Incident Description**: A detailed description of the incident.
-    *   **Impact**: The impact of the incident (High, Medium, Low).
-    *   **Affected Assets**: The assets affected by the incident.
-    *   **Incident Status**: The status of the incident (Open, Closed).
-    *   **Notes**: Additional notes about the incident.
-    *   **Contact Information**: Your contact information.
-    *   **Incident Response**: A description of the incident response.
-    *   **Incident Response Status**: The status of the incident response (In Progress, Completed).
-    *   **Incident Classification**: The classification of the incident based on the impact and priority.
-    *   **Incident Priority**: The priority of the incident.
-    *   **Incident Category**: The category of the incident.
-    *   **Incident Classification Category**: The category of the incident classification.
-    *   **Incident Classification Subcategory**: The subcategory of the incident classification.
-    *   **Asset Classification**: The classification of the affected assets.
-    *   **Asset Classification Subcategory**: The subcategory of the affected assets.
-    *   **Incident Cause**: The cause of the incident.
-    *   **Incident Cause Classification**: The classification of the incident cause.
-    *   **Incident Cause Subcategory**: The subcategory of the incident cause.
-    *   **Asset Classification Category**: The category of the affected assets.
-    *   **Asset Classification Subcategory**: The subcategory of the affected assets.
-    *   **Incident Response Plan**: An incident response plan, if necessary.
-    *   **Incident Response Plan Status**: The status of the incident response plan.
-    *   **Incident Response Plan Status**: The status of the incident response plan.
+* **Reporter Name** (`reporter_name`, `text`, required: true): Enter the name of the person reporting the incident.
+* **Reporter Email** (`reporter_email`, `email`, required: true): Enter your work email so the response team can follow up with you.
+* **Incident Summary** (`incident_summary`, `text`, required: true): Give the incident a short, descriptive title for the record.
+* **Detection Date** (`detection_date`, `date`, required: true): Select the date the incident was detected.
+* **Incident Type** (`incident_type`, `select_one`, required: true): Select the type of security incident you are reporting.
+	+ Options: Phishing, Malware, Ransomware, Unauthorized Access, Data Exfiltration, Insider Threat, Denial of Service, Other
+* **Incident Description** (`incident_description`, `text`, required: true): Describe what happened in detail, including timelines and observations.
+* **Impact Level** (`impact_level`, `select_one`, required: true): Select the overall severity of the incident.
+	+ Options: Critical, High, Medium, Low
+* **Affected Assets Or Hosts** (`affected_assets`, `text`, required: true): List the affected hosts, servers, or systems using their hostnames or IP addresses.
+* **Number Of Affected Endpoints** (`affected_endpoints_count`, `number`, required: false): Enter how many endpoints appear to be affected, if known.
+* **CrowdStrike Alert ID** (`crowdstrike_alert_id`, `text`, required: false): Enter the associated Falcon alert or detection ID if one exists.
+* **Current Status** (`incident_status`, `select_one`, required: true): Select the current state of the incident.
+	+ Options: Open, In Progress, Contained, Resolved, Closed
+* **Initial Response Actions Taken** (`initial_actions_taken`, `text`, required: false): Describe any containment or mitigation steps already taken.
+* **Suspected Root Cause** (`suspected_root_cause`, `select_one`, required: false): Select the likely cause of the incident, if known.
+	+ Options: Phishing Email, Unpatched Vulnerability, Weak Credentials, Malicious Download, Unknown, Other
+* **Response Plan And Next Steps** (`response_plan`, `text`, required: false): Outline the planned investigation, remediation, and recovery steps.
+* **Additional Notes** (`additional_notes`, `text`, required: false): Add any other information relevant to the incident.
+
+## Before Publishing
+Before publishing this form, note that it documents incidents for internal response but does not replace your organization's incident response policy, your legal obligations, or any regulatory breach-notification requirements, which vary by jurisdiction and must be checked with counsel. Access to submitted incident details should be restricted to the response team, and files should not be uploaded to this form, since it only collects structured incident data. Do not claim that this form or the presence of CrowdStrike detections guarantees that every threat is found; the response team should still follow its standard investigation and escalation procedures for any report.
 
 ## Tips
-
-*   Make sure to provide a detailed description of the incident for efficient response and resolution.
-*   Classify the incident based on the impact and priority for efficient response and resolution.
-*   Select the correct incident category and subcategory for accurate classification.
-*   Classify the assets affected by the incident accurately.
-*   Identify the cause of the incident for efficient resolution.
-*   Provide your contact information for follow-up communication.
-*   Describe the incident response for accurate documentation.
-*   Select the correct incident response status for tracking and follow-up.
-*   If necessary, provide an incident response plan for future reference.
-*   Select the correct incident response plan status for tracking and follow-up.
-*   Be accurate and detailed in your responses to ensure efficient response and resolution.
+Be as specific as possible in the incident description, including timestamps and exact error or alert text, so the response team does not have to re-ask. If a CrowdStrike alert is still open in Falcon, note the alert ID here and confirm the endpoint was not marked as resolved before the investigation was complete.

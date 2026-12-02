@@ -1,79 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: eviction_notice_declaration_form
+    title: Eviction Notice Declaration Form
     pages:
     - id: 1
-      name: tenant_name
-      label: Tenant Name
-      hint: null
+      name: declaration_date
+      label: Declaration Date
+      hint: Date you are completing this declaration.
+      type: date
+      options: []
+      required: true
+    - id: 2
+      name: property_address
+      label: Rental Property Address
+      hint: Full street address, city, state, and zip of the rental unit.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: reason_for_eviction
-      label: reason_for_eviction
-      hint: null
+      required: true
+    - id: 3
+      name: tenant_full_name
+      label: Tenant Full Name
+      hint: Legal name of the tenant as it appears on the lease.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: landlord_name
+      label: Landlord or Property Manager Name
+      hint: Name of the landlord or authorized management company representative.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: reason_for_notice
+      label: Reason for Notice
+      hint: Select the primary reason for this notice.
       type: select_one
       options:
-      - Tenant has failed to pay rent
-      - Lease non-compliance
-      - Lease expiration
-      - Other
-      required: false
-    - id: 3
-      name: date_of_first_notification
-      label: date_of_first_notification
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: date_of_last_notification
-      label: date_of_last_notification
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: reason_for_non_compliance
-      label: reason_for_non_compliance
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Nonpayment of rent
+      - Lease violation or non-compliance
+      - Lease expiration / non-renewal
+      - Other lease term
+      required: true
     - id: 6
-      name: tenant_contact_name
-      label: tenant_contact_name
-      hint: null
+      name: violation_details
+      label: Details of Violation or Grounds
+      hint: Describe the specific facts supporting the notice (dates, amounts, lease sections).
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: landlord_contact_name
-      label: landlord_contact_name
-      hint: null
-      type: text
+      name: lease_start_date
+      label: Lease Start Date
+      hint: Start date of the current lease or occupancy.
+      type: date
       options: []
       required: false
     - id: 8
-      name: tenant_phone
-      label: tenant_phone
-      hint: null
+      name: vacate_by_date
+      label: Date Tenant Must Vacate or Cure By
+      hint: Deadline date stated in the notice for the tenant to act.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: delivery_method
+      label: Method of Delivery
+      hint: How the underlying notice was or will be delivered.
+      type: select_one
+      options:
+      - Personal service
+      - Posted on premises and mailed
+      - Certified mail
+      - Other method allowed by lease or law
+      required: true
+    - id: 10
+      name: first_notification_date
+      label: Date of First Prior Notification
+      hint: Date of the earliest related notice, if any (optional).
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: last_notification_date
+      label: Date of Most Recent Prior Notification
+      hint: Date of the most recent related notice, if any (optional).
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: declarant_name
+      label: Declarant Name and Title
+      hint: Your full name and title (e.g., Jane Doe, Property Manager).
       type: text
       options: []
-      required: false
-    - id: 9
-      name: tenant_email
-      label: tenant_email
-      hint: null
+      required: true
+    - id: 13
+      name: declarant_contact
+      label: Declarant Contact Email
+      hint: Email where the declarant can be reached for verification.
       type: email
       options: []
-      required: false
-    - id: 10
-      name: landlord_phone
-      label: landlord_phone
-      hint: null
+      required: true
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other relevant facts or references to attached notices.
       type: text
       options: []
       required: false

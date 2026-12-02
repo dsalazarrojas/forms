@@ -1,63 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: packing_quantity_estimator
+    title: Packing Quantity Estimator
     pages:
     - id: 1
-      name: move_details
-      label: Move Details
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter the full name of the customer requesting the estimate
       type: text
       options: []
       required: true
     - id: 2
-      name: inventory_lists
-      label: Inventory List
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address for sending the estimate
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: packing_preferences
-      label: Packing Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: move_type
+      label: Move Type
+      hint: Select the type of move or shipment
+      type: select_one
+      options:
+      - Residential Move
+      - Office Relocation
+      - Warehouse Transfer
+      - Long-Distance Shipment
+      required: true
     - id: 4
-      name: packing_quantity
-      label: Packing Quantity
-      hint: null
-      type: number
+      name: inventory_description
+      label: Inventory Description
+      hint: List the main items to be packed, e.g. furniture, boxes, fragile items
+      type: text
       options: []
       required: false
     - id: 5
-      name: estimated_weight
-      label: Estimated Weight
-      hint: null
-      type: number
-      options: []
+      name: packing_preferences
+      label: Packing Preferences
+      hint: Select any special packing requirements
+      type: select_multiple
+      options:
+      - Standard Packing
+      - Fragile Handling
+      - Custom Crating
+      - Eco-Friendly Materials
       required: false
     - id: 6
-      name: packing_cost
-      label: Packing Cost
-      hint: null
+      name: estimated_quantity
+      label: Estimated Quantity
+      hint: Enter the estimated number of boxes or packing units needed
       type: number
       options: []
       required: false
     - id: 7
-      name: packing_cost_type
-      label: Packing Cost Type
-      hint: null
-      type: select_multiple
-      options:
-      - Flat Fee
-      - Per Unit
+      name: estimated_weight
+      label: Estimated Weight (kg)
+      hint: Enter the estimated total weight in kilograms
+      type: number
+      options: []
       required: false
     - id: 8
+      name: packing_cost_type
+      label: Packing Cost Type
+      hint: Select how packing costs will be calculated
+      type: select_one
+      options:
+      - Flat Fee
+      - Per Box
+      - Per Kilogram
+      - Hourly Rate
+      required: false
+    - id: 9
+      name: estimated_cost
+      label: Estimated Packing Cost
+      hint: Enter the estimated total packing cost if known
+      type: number
+      options: []
+      required: false
+    - id: 10
       name: packing_date
-      label: Packing Date
-      hint: null
+      label: Requested Packing Date
+      hint: Select the desired date for packing
       type: date
       options: []
       required: false

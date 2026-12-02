@@ -1,16 +1,7 @@
-<thinking>As a product release trade show feedback form, this is intended to collect opinions and feedback from attendees to help evaluate the performance of new beverage products. Please complete this form if you have tried one or more of the products. This will help us refine and improve our offerings. Ensure you provide detailed feedback for each section to give us valuable insights.
-
-Please ensure you fill out this form only if you've actually tried the products, as we value honest opinions from people who have experienced the product firsthand.
-
-Also, please do not complete this form if you have already filled it out. Duplicate submissions will not provide any additional value.
-
-If you have questions or need clarification on any of the sections, feel free to ask.
-
-To ensure we can get in touch with you for follow-up, please provide your actual contact information in the form.
-
-This form includes the following sections:
+# Beverage Product Release Trade Show Feedback - Help Guide
 
 ## Purpose
+The Beverage Product Release Trade Show Feedback form collects attendee reactions to a new beverage during its launch at a trade show or product event. Brand managers and product developers use the ratings and written comments to decide whether to adjust the recipe, packaging, or positioning before a wider release. It captures the attendee's contact and business details, the event and product tasted, taste and appearance ratings, purchase and wholesale interest, and open-ended feedback.
 
 ## How to Complete This Form
 
@@ -217,3 +208,10 @@ To complete this form, fill out each section as follows:
 * We value your feedback and appreciate your honesty.
 * If you have any questions or need clarification, feel free to ask.
 * Thank you for taking the time to share your opinion with us!
+
+## Before publishing
+- These ratings reflect the opinions of attendees at a specific event and are not representative market research; present results as directional feedback, not as statistically valid consumer data.
+- Confirm the follow-up and wholesale-interest responses feed a clear owner and process (sales team, distributor outreach) so interested attendees are contacted while the event is still fresh.
+- If you collect contact details, state how you will use them and honor the follow-up preference each attendee selected — "No follow-up needed" responses should not be emailed later.
+- Make sure the tasting stations match the product names and categories listed here, so an attendee's "Beverage Product Name" maps to the exact product you tasted, and keep one form version per product line if you pour multiple items.
+- If your beverage makes nutritional, health, or performance claims, confirm those claims are accurate and compliant before launch — the feedback form should not imply regulatory approval of any claim.

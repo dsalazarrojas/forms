@@ -1,46 +1,27 @@
-# de_escalation_skills_training_knowledge_test - Help Guide
+# De-Escalation Skills Knowledge Check
 
 ## Purpose
-The de_escalation_skills_training_knowledge_test form is designed to evaluate an individual's de-escalation skills and training knowledge. It is used to assess their ability to handle conflicts and escalate situations effectively.
+This knowledge check is for staff and trainees who have completed de-escalation skills training. It is used to confirm recall of early warning signs, communication techniques, and when to seek help, so instructors can identify who may need additional coaching. The form captures participant details and short scenario-based answers; it does not certify readiness for high-risk situations on its own.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Please provide an introduction to your response, if necessary.
-2. Answer the scenario-based questions to demonstrate your de-escalation skills.
-3. Select the actions you would take in response to the scenarios.
-4. Choose the best option for de-escalation skills, conflict resolution, and training outcome.
-5. Enter any additional comments or notes you have.
-6. Provide your submission date and time.
-7. Enter your email address and phone number (optional).
-8. If a reviewer is assigned, enter their name, email, and phone number (optional).
-9. Enter the reviewer's comments and notes.
+1. Enter your full name, email address, and the date you completed the training.
+2. Answer each knowledge question by selecting the best option. For questions that say Select all that apply, choose every correct option.
+3. Optionally write one or two sentences about a technique you plan to use in your role.
+4. If this check will be reviewed by a supervisor, add their name and email, then submit.
 
 ## Field-by-Field Explanation
+* **Participant Full Name** — Your name for the training record. Required.
+* **Email Address** — Where results or follow-up will be sent. Required; must be a valid email.
+* **Training Completion Date** — Date you finished the de-escalation course. Required.
+* **Which behavior is an early sign that a situation may be escalating?** — Pacing and raised voice versus calm posture. Single select, required.
+* **Which verbal approach best supports de-escalation?** — Calm, respectful acknowledgment versus interrupting or sarcasm. Single select, required.
+* **Which nonverbal practices help reduce tension?** — Safe distance, open posture, and relaxed hands. Select all that apply, required.
+* **Scenario: A visitor is shouting about a long wait. What is the best initial response?** — Listening and offering next steps versus raising voice or ignoring. Single select, required.
+* **When setting limits, which approach is most effective?** — Clear boundary with reason and alternative. Single select, required.
+* **When should you seek additional support or follow safety protocols?** — Feeling unsafe, weapon/threats, or when attempts have not reduced risk. Select all that apply, required.
+* **Briefly describe one de-escalation technique you plan to use** — Short free-text reflection. Optional.
+* **Evaluator or Supervisor Name** — Person reviewing the check, if any. Optional.
+* **Evaluator Email Address** — Valid email for follow-up. Optional.
 
-* **Introduction** (`intro`): A brief introduction to your response, if necessary.
-* **Scenario** (`scenario`): Answer the scenario-based questions to demonstrate your de-escalation skills.
-* **Actions** (`actions`): Select the actions you would take in response to the scenarios.
-* **De-escalation** (`de_escalation`): Choose the best option for de-escalation skills.
-* **Communication** (`communication`): Enter a number to indicate your level of communication skills.
-* **Conflict Resolution** (`conflict_resolution`): Choose the best option for conflict resolution.
-* **De-escalation Skills** (`de_escalation_skills`): Select whether you have de-escalation skills or not.
-* **Training Outcome** (`training_outcome`): Choose the best option for training outcome.
-* **Comments** (`comments`): Enter any additional comments or notes you have.
-* **Submission Date** (`submission_date`): Enter the date you submit this form.
-* **Submission Time** (`submission_time`): Enter the time you submit this form.
-* **Email** (`email`): Enter your email address (optional).
-* **Phone** (`phone`): Enter your phone number (optional).
-* **Reviewer Comments** (`reviewer_comments`): Enter any comments or notes from the reviewer.
-* **Reviewer Name** (`reviewer_name`): Enter the name of the reviewer.
-* **Reviewer Email** (`reviewer_email`): Enter the email of the reviewer (optional).
-* **Reviewer Phone** (`reviewer_phone`): Enter the phone number of the reviewer (optional).
-* **Reviewer Title** (`reviewer_title`): Enter the title of the reviewer (optional).
-* **Reviewer Department** (`reviewer_department`): Enter the department of the reviewer (optional).
-* **Submission Status** (`submission_status`): Enter the status of your submission (optional).
-* **Reviewer Notes** (`reviewer_notes`): Enter any notes from the reviewer.
-* **Review Date** (`review_date`): Enter the date the review was completed.
-* **Review Time** (`review_time`): Enter the time the review was completed.
-* **Review Status** (`review_status`): Enter the status of the review (optional).
-* **Submission Date-Time** (`submission_date_time`): Enter the date and time you submitted the form.
+## Before Publishing
+Customize the questions and answer options to match what your training actually taught — remove or rewrite any item that does not align with your curriculum. This is a knowledge check only; do not present it as a license to work alone in high-risk settings, and always pair it with supervised practice and your organization's safety protocols. Clarify how results will be used (for example, pass/fail threshold, retake policy) and where participants can get help if they encounter a real escalation. Keep the submission workflow simple and ensure evaluator contact details route only to staff with a need to see them.

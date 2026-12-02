@@ -1,37 +1,43 @@
-# entertainment_training_registration_form - Help Guide
+# Entertainment Training Program Registration - Help Guide
+
 ## Purpose
-The entertainment_training_registration_form is designed to collect information from participants in an entertainment training event. It gathers details such as participant contact information, payment method, and workshop specifics to ensure a smooth and successful event.
+
+Performers and crew use this form to enroll in our entertainment industry training programs, which run as fixed-date cohorts covering stage performance, screen acting, production, and related trades. The form captures your contact details, experience level, chosen track and cohort, and how you'd prefer to pay so instructors can group classes sensibly and the registrar can confirm your seat. Enrollment is confirmed by email once your cohort and payment preference are verified.
 
 ## How To Complete This Form
 
-1. Fill in all required fields as accurately as possible.
-2. Review the form carefully before submission.
-3. If you are unsure about any field, consult the event organizer for clarification.
+1. Enter your **Full Name**, **Email Address**, and **Phone Number**.
+2. Choose your **Experience Level** honestly - it only affects pacing, never admission.
+3. Pick your **Training Track**, then write the **Cohort or Session Dates** exactly as shown on the schedule page.
+4. Select a **Payment Preference**; we'll follow up with a secure payment link rather than collecting card details here.
+5. If your track includes hands-on work, provide an **Emergency Contact**; note any **Accessibility Needs** and your **learning goals**.
+6. Accept the **Enrollment Terms** and submit. You'll get a confirmation email within two business days with next steps.
 
 ## Field-by-Field Explanation
 
-* **participant information (page 1)**: This section includes general participant details.
-	+ **participant name**: Enter the name of the participant as it appears on their ID or personal documents.
-* **email (page 1)**: Enter the participant's email address for communication purposes.
-* **participant type (page 1)**: Select the participant type from the options provided (student, instructor, staff).
-* **workshop name (page 1)**: Enter the name of the workshop the participant is attending.
-* **training start date (page 1)**: Enter the start date of the workshop.
-* **training end date (page 1)**: Enter the end date of the workshop.
-* **training days (page 1)**: Enter the number of days the workshop will last.
-* **participant status (page 1)**: Select the participant's status from the options provided (confirmed, pending, cancelled).
-* **participant status note (page 1)**: Enter any additional notes about the participant's status.
-* **additional info (page 1)**: Enter any additional information about the participant that is relevant to the event.
-* **payment method (page 2)**: Select the payment method used by the participant (online payment, offline payment, payment pending).
-* **payment status (page 2)**: Select the payment status from the options provided (paid, unpaid, payment pending).
-* **payment method note (page 2)**: Enter any additional notes about the payment method.
-* **participant email (page 2)**: Enter the participant's email address (if different from page 1).
-* **participant phone (page 2)**: Enter the participant's phone number.
-* **participant address (page 2)**: Enter the participant's address.
-* **workshop location (page 2)**: Enter the location of the workshop.
-* **instructor name (page 2)**: Enter the name of the instructor.
-* **instructor email (page 2)**: Enter the email address of the instructor.
-* **instructor phone (page 2)**: Enter the phone number of the instructor.
-* **instructor address (page 2)**: Enter the address of the instructor.
-* **course description (page 2)**: Enter a brief description of the course or workshop.
-* **course materials (page 2)**: Enter any materials or equipment needed for the workshop.
-* **workshop schedule (page 2)**: Enter the schedule of the workshop.
+* **Full Name** (`full_name`, `text`, required): Used on rosters and completion certificates.
+* **Email Address** (`email_address`, `email`, required): Gets your confirmation, schedule, and materials list.
+* **Phone Number** (`phone_number`, `text`, required): For last-minute room changes or session cancellations.
+* **Experience Level** (`experience_level`, `select_one`, required): From complete beginner to working professional; guides cohort placement.
+* **Training Track** (`training_track`, `select_one`, required): The specific program you're enrolling in, such as stage performance or live event production.
+* **Cohort or Session Dates** (`cohort_choice`, `text`, required): Which scheduled cohort you're joining, copied from the published calendar.
+* **Payment Preference** (`payment_preference`, `select_one`, required): Full payment, deposit plan, employer invoice, or pay-at-the-door.
+* **Emergency Contact Name and Number** (`emergency_contact`, `text`, conditionally required): Only needed for physically active tracks such as rigging or lighting.
+* **Accessibility Needs** (`accessibility_needs`, `text`, optional): Adjustments that help you participate fully.
+* **What Do You Want to Get From the Training?** (`learning_goals`, `text`, optional): Your goals, shared with instructors before day one.
+* **How Did You Hear About Us?** (`referral_source`, `select_one`, optional): Where you found the program.
+* **Enrollment Terms Acceptance** (`terms_acceptance`, `select_one`, required): Confirms you accept the attendance, cancellation, and refund policy.
+
+## Tips
+
+- Cohorts cap at 16 students and popular evening tracks fill weeks ahead - register early.
+- Check the schedule page for prerequisites before choosing a technical track.
+- Employer invoicing needs your company details ready when we follow up.
+
+## Before Publishing
+
+- Publish cohort dates, prices, and the refund policy before opening this form; registrants copy cohort names straight from the schedule and accept terms they must be able to read.
+- Collect payment through your secure processor after enrollment - never card numbers on this form.
+- State clearly that completing the training confers a certificate of participation only; it does not guarantee casting, employment, or union membership.
+- Confirm which tracks actually involve physical activity before relying on the emergency-contact question, and remove it for lecture-only programs if simpler.
+- Verify you can honor the accessibility adjustments listed in the hint (step-free access, captioning, large print) before launch, or trim the wording to what you can deliver.

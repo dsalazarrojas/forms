@@ -1,61 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: self_assessment_form
+    title: Personal Self-Assessment Form
     pages:
     - id: 1
-      name: self_assessment_form_page_1
-      label: self_assessment_form_page_1_label
-      hint: null
+      name: intro_note
+      label: About This Self-Assessment
+      hint: This is a private reflection exercise to review your recent performance and goals. There are no grades — answer honestly for your own development.
       type: note
       options: []
       required: false
     - id: 2
-      name: self_assessment_form_page_2
-      label: self_assessment_form_page_2_label
-      hint: null
-      type: note
+      name: full_name
+      label: Your Name
+      hint: Enter your full name.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: self_assessment_form_page_3
-      label: self_assessment_form_page_3_label
-      hint: null
-      type: date
+      name: role_or_context
+      label: Role or Context for This Assessment
+      hint: Enter the role, course, or period you are reflecting on, for example Sales Associate or Spring Term.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: self_assessment_form_page_4
-      label: self_assessment_form_page_4_label
-      hint: null
-      type: time
+      name: assessment_period
+      label: Period Covered
+      hint: Enter the timeframe this assessment covers, for example January to March 2024.
+      type: text
       options: []
       required: false
     - id: 5
-      name: self_assessment_form_page_5
-      label: self_assessment_form_page_5_label
-      hint: null
-      type: email
+      name: strengths
+      label: What are your key strengths in this role or period?
+      hint: Describe two or three strengths with a brief example for each.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: self_assessment_form_page_6
-      label: self_assessment_form_page_6_label
-      hint: null
+      name: areas_for_growth
+      label: What areas would you like to improve?
+      hint: Identify one or two areas for growth and what makes them challenging.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: self_assessment_form_page_7
-      label: self_assessment_form_page_7_label
-      hint: null
+      name: goals_progress
+      label: Progress Toward Your Goals
+      hint: How would you rate your progress on the goals you set for this period?
+      type: select_one
+      options:
+      - Exceeded my goals
+      - Met my goals
+      - Made partial progress
+      - Did not make progress — need to reset goals
+      required: true
+    - id: 8
+      name: support_needed
+      label: What support or resources would help you next?
+      hint: Describe any training, feedback, tools, or support that would help you improve.
       type: text
       options: []
       required: false
-    - id: 8
-      name: self_assessment_form_page_8
-      label: self_assessment_form_page_8_label
-      hint: null
-      type: number
+    - id: 9
+      name: overall_reflection
+      label: Overall Reflection
+      hint: Share any additional thoughts about this period and your next steps.
+      type: text
       options: []
       required: false

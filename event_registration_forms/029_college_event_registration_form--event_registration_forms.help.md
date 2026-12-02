@@ -87,7 +87,7 @@ This form is for college students to register for events hosted by their college
   • Hint: Choose your dietary restrictions.
 - **Other Dietary Restrictions**: Enter any other dietary restrictions not listed above.
   • Type: `text`
-  • Optional: `False`
+  • Optional: No
   • Hint: Enter any other dietary restrictions.
 - **Accessibility or Accommodation Needs**: Select any accessibility needs you have.
   • Type: `select_multiple`
@@ -95,11 +95,11 @@ This form is for college students to register for events hosted by their college
   • Hint: Choose your accessibility needs.
 - **Other Accommodation Details**: Enter any other accommodation details not listed above.
   • Type: `text`
-  • Optional: `False`
+  • Optional: No
   • Hint: Enter any other accommodation details.
 - **T-Shirt Size Preference**: Select your preferred t-shirt size.
   • Type: `select_one`
-  • Optional: `False`
+  • Optional: No
   • Hint: Choose your preferred t-shirt size.
 - **Parking Needed**: Select if you need parking.
   • Type: `select_one`
@@ -111,7 +111,7 @@ This form is for college students to register for events hosted by their college
   • Hint: Choose yes or no for guest attendance.
 - **Guest Details**: Enter guest name and email if attending.
   • Type: `text`
-  • Optional: `False`
+  • Optional: No
   • Hint: Enter guest details if applicable.
 - **What Do You Hope to Gain From This Event?**: Enter your expectations and goals for the event.
   • Type: `text`

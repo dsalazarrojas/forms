@@ -1,74 +1,52 @@
-# insurance_application_form - Help Guide
+# Insurance Application Form
+
 ## Purpose
-This form is used to collect information for insurance applications.
 
-## How To Complete This Form
-1. Please fill in your User Information.
-2. Provide your Contact Information.
-3. Select the type of insurance you are applying for.
-4. Enter the coverage dates (start and end).
-5. Provide the Policy Holder's Information.
-6. Specify the policy holder's contact details.
-7. Check the policy status and term.
-8. Select the coverage type.
-9. Confirm the policy holder's ID.
-10. Optionally, select the premium frequency and provide any additional coverage notes.
+This form collects the information needed to begin an application for insurance coverage, such as life, health, auto, home, or renters insurance. It is intended for individuals who want to apply for a new policy or request a quote. The form gathers your contact and address details, the type of coverage you want, a short description of what should be insured, and your preferred contact method so an agent or underwriter can follow up.
 
-## Field-by-Field Explanation
+## How to Complete the Form
 
-* **User Information** (Required)
-	+ A field for you to enter your name.
-* **Contact Information** (Required)
-	+ A field for you to enter your contact method (phone, email, or mail).
-* **Select Insurance Type** (Required)
-	+ A dropdown menu to select the type of insurance you are applying for (Life, Health, Auto, Home, or Other).
-* **Coverage Date** (Required)
-	+ A field for you to enter the coverage start and end dates.
-* **Contact Method** (Optional)
-	+ A dropdown menu to select your preferred contact method (phone, email, or mail).
-* **Contact Person** (Optional)
-	+ A field for you to enter the contact person's name.
-* **Policy Holder Information** (Required)
-	+ A field for you to enter the policy holder's details.
-* **Coverage Start** (Required)
-	+ A field for you to enter the coverage start date.
-* **Coverage End** (Required)
-	+ A field for you to enter the coverage end date.
-* **Policy Holder Contact Information** (Required)
-	+ A field for you to enter the policy holder's contact details.
-* **Policy Holder Contact** (Optional)
-	+ A field for you to enter any additional contact details.
-* **Policy Holder Email** (Optional)
-	+ A field for you to enter the policy holder's email address.
-* **Policy Holder Address** (Optional)
-	+ A field for you to enter the policy holder's address.
-* **Premium Frequency** (Optional)
-	+ A dropdown menu to select the frequency of premium payments (Weekly, Bi-Weekly, Monthly, Quarterly, or Annually).
-* **Policy Status** (Required)
-	+ A dropdown menu to select the policy status (Active or Inactive).
-* **Policy Term** (Required)
-	+ A dropdown menu to select the policy term (Month, Month-Year, or Year).
-* **Policy Holder ID** (Required)
-	+ A field for you to enter the policy holder's ID.
-* **Coverage Type** (Required)
-	+ A dropdown menu to select whether coverage is yes or no.
-* **Coverage Term** (Required)
-	+ A field for you to enter the coverage term.
-* **Policy Start Date** (Required)
-	+ A field for you to enter the policy start date.
-* **Policy End Date** (Required)
-	+ A field for you to enter the policy end date.
-* **Premium Frequency** (Optional)
-	+ A dropdown menu to select the frequency of premium payments (Weekly, Bi-Weekly, Monthly, Quarterly, or Annually).
-* **Coverage Start Date** (Optional)
-	+ A field for you to enter the coverage start date.
-* **Coverage End Date** (Optional)
-	+ A field for you to enter the coverage end date.
-* **Policy Holder Contact** (Optional)
-	+ A field for you to enter any additional contact details.
-* **Policy Holder Email** (Optional)
-	+ A field for you to enter the policy holder's email address.
-* **Policy Holder Address** (Optional)
-	+ A field for you to enter the policy holder's address.
+Complete the fields in the order shown. Fields marked with an asterisk are required. Submitting this form starts the application process — it does not create an active policy, so allow time for review and any follow-up questions from the insurer.
 
-Note: Fields with a "Required" label in bold are required to be filled out.
+### Full Legal Name
+Required. Enter your name exactly as it appears on a government-issued ID, so the insurer can verify your identity.
+
+### Date of Birth
+Required. Select your date of birth.
+
+### Email
+Required. Application status updates and policy documents are sent to this address. Double-check the spelling.
+
+### Phone
+Required. Enter the number where you can be reached during the application review.
+
+### Street Address, City, State or Province, ZIP or Postal Code
+Required. Enter your current mailing address.
+
+### Type of Insurance
+Required. Select the kind of coverage you are applying for. If it is not listed, choose "Other."
+
+### What Would You Like to Insure?
+Optional. Describe what should be covered — for example, a vehicle make and model, a home address, or the family members to be covered.
+
+### Desired Coverage Amount
+Optional. Enter the coverage amount you are interested in using numbers only (for example, 250000). A representative can help you choose the right limit if you are unsure.
+
+### Desired Coverage Start Date
+Optional. Choose when you would like coverage to begin. The final effective date is set when the policy is issued.
+
+### Preferred Contact Method
+Optional. Select how you prefer the insurer to reach you: by phone, email, or mail.
+
+### Additional Information
+Optional. Include anything the underwriter should know about your application, such as existing coverage you want to replace.
+
+### Accuracy Acknowledgment
+Required. Confirm that the information you provided is accurate and that this submission is an application, not an active policy. If you select "No," the application cannot be processed.
+
+## Before Publishing
+
+- Submitting this form is an application for coverage, not an insurance policy, a quote, or a promise of coverage. Do not describe the form as creating coverage — policies take effect only after underwriting and issuance.
+- The form is a template, not legal or insurance advice. Have the questions and any terms you reference reviewed by a licensed insurance professional in each jurisdiction where the form will be used.
+- Do not ask for or collect a Social Security number, driver's license number, or medical details on this form. If underwriting requires them, collect them through a secure channel rather than this form.
+- The form collects personal information (name, date of birth, address). Confirm your data retention and access rules, and ensure submissions are stored where only authorized staff can view them.

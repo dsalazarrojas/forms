@@ -1,184 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: visitas_de_prospeco_2
+    title: Formulário de Visitas de Prospecção
     pages:
     - id: 1
-      name: visitas_de_prospeco_2_1
-      label: visitas_a_lojas
-      hint: null
+      name: nome_cliente
+      label: Nome do Cliente
+      hint: Informe o nome do cliente ou da loja visitada.
       type: text
       options: []
       required: true
     - id: 2
-      name: avaliacoes_de_parcializacao
-      label: avaliacoes_de_parcializacoes
-      hint: null
-      type: text
+      name: data_visita
+      label: Data da Visita
+      hint: Selecione a data em que a visita foi realizada.
+      type: date
       options: []
       required: true
     - id: 3
-      name: servicos
-      label: servicos
-      hint: null
+      name: servicos_oferecidos
+      label: Serviços Oferecidos
+      hint: Liste os serviços apresentados ou demonstrados durante a visita.
       type: text
       options: []
       required: false
     - id: 4
-      name: relatorios
-      label: relatorios
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: parceiros
-      label: parceios
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: servicos_e_prospeco
-      label: servicos_e_prospeco
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: avaliacoes
-      label: avaliacoes
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: visitas_e_servicos
-      label: visitas_e_servicos
-      hint: null
+      name: avaliacao_visita
+      label: Avaliação da Visita
+      hint: Avalie o resultado geral da visita.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Excelente
+      - Boa
+      - Regular
+      - Ruim
       required: true
-    - id: 9
-      name: visita_1
-      label: visita_1
-      hint: null
+    - id: 5
+      name: prospeccao_realizada
+      label: Prospecção Realizada?
+      hint: Informe se foram realizadas atividades de prospecção durante a visita.
+      type: select_one
+      options:
+      - Sim
+      - Não
+      required: true
+    - id: 6
+      name: relatorios
+      label: Relatórios
+      hint: Descreva relatórios gerados ou discutidos durante a visita.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: parceiros
+      label: Parceiros Envolvidos
+      hint: Identifique parceiros ou colaboradores envolvidos na visita.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: observacoes
+      label: Observações
+      hint: Adicione outras informações relevantes sobre a visita.
       type: note
-      options: []
-      required: false
-    - id: 10
-      name: visita_2
-      label: visita_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: visita_3
-      label: visita_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: visitas
-      label: visitas
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: servico
-      label: servico
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: parceio
-      label: parceio
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: servicos
-      label: servicos
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: relatorio
-      label: relatorio
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: visitas_de_prospeco_1
-      label: visitas_de_prospeco_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: visitas_de_prospeco_2
-      label: visitas_de_prospeco_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: visita_e_servico
-      label: visita_e_servico
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: parceiro_1
-      label: parceiro_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: parceio_2
-      label: parceio_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: parceio_3
-      label: parceio_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: parceio_4
-      label: parceio_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: parceio_5
-      label: parceio_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: parceio_6
-      label: parceio_6
-      hint: null
-      type: text
       options: []
       required: false

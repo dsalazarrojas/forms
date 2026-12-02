@@ -1,112 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: square_membership_payment_form
+    title: Square Membership Payment Form
     pages:
     - id: 1
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - card
-      - ebt
-      - eft
-      required: false
-    - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Pay your membership fee here. After you submit, you will complete the payment on Square's secure checkout page. We never see or store your full card number.
+      type: note
       options: []
       required: false
+    - id: 2
+      name: full_name
+      label: Full Name
+      hint: Your name as it appears on your membership or ID, so we can link the payment to the right member.
+      type: text
+      options: []
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Where we send your payment receipt and membership updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Used only if our team needs to confirm the payment.
       type: text
       options: []
       required: false
     - id: 5
-      name: card_number
-      label: Card Number
-      hint: null
-      type: number
+      name: membership_id
+      label: Membership ID
+      hint: Your member number, if you have one. Leave blank if you are signing up for the first time.
+      type: text
       options: []
       required: false
     - id: 6
-      name: exp_month
-      label: Exp. Month
-      hint: null
+      name: membership_plan
+      label: Membership Plan
+      hint: Choose the plan you are paying for, if you have not already selected one.
       type: select_one
       options:
-      - January
-      - February
-      - March
-      - April
-      - May
-      - June
-      - July
-      - August
-      - September
-      - October
-      - November
-      - December
+      - Monthly
+      - Quarterly
+      - Annual
+      - One-Time
       required: false
     - id: 7
-      name: exp_year
-      label: Exp. Year
-      hint: null
-      type: select_one
-      options:
-      - '20'
-      - Other
-      required: false
-    - id: 8
-      name: exp_year
-      label: Exp. Year
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: cvv
-      label: CVV
-      hint: null
-      type: select_one
-      options:
-      - '0'
-      - '1'
-      required: false
-    - id: 10
       name: payment_amount
       label: Payment Amount
-      hint: null
+      hint: The amount you are paying, in the currency of your payment.
       type: number
       options: []
-      required: false
-    - id: 11
-      name: membership_id
-      label: Membership Id
-      hint: null
-      type: select_multiple
-      options:
-      - '1234'
-      - '5678'
-      required: false
-    - id: 12
-      name: submit
-      label: Submit
-      hint: null
+      required: true
+    - id: 8
+      name: payment_method
+      label: Preferred Payment Method
+      hint: Optional. Tells us how you plan to pay; the actual payment happens on Square's checkout page.
       type: select_one
       options:
-      - Submit
-      - Other
+      - Credit or Debit Card
+      - PayPal
+      - Bank Transfer
+      required: false
+    - id: 9
+      name: terms_acknowledgment
+      label: I agree to the membership terms and, if this is a recurring plan, the recurring payment terms.
+      hint: Read the terms on our membership page before agreeing.
+      type: select_one
+      options:
+      - Yes, I agree
+      - No, I do not agree
+      required: true
+    - id: 10
+      name: comments
+      label: Additional Comments
+      hint: Optional. Anything else our membership team should know about this payment.
+      type: text
+      options: []
       required: false

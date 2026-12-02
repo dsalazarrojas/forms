@@ -1,44 +1,28 @@
-# house_call_service_survey - Help Guide
-
+# House Call Service Survey - Help Guide
 ## Purpose
-This form is used to collect information and feedback from patients during house calls. It is designed for healthcare providers to gather clinical and non-clinical data to better understand patient needs and provide quality care.
+This survey is for patients who recently received a house call visit from a healthcare provider. It collects feedback about the quality of the visit — overall rating, punctuality, communication, and professionalism — along with optional suggestions for improvement. The answers help the service understand what is working and where to improve, and they can be shared anonymously if the patient prefers.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Please fill in the patient's information in the **patient_info** field.
-2. Provide the patient's medical history in the **medical_history** field.
-3. Enter the date of the visit in the **date_of_visit** field.
-4. For questions 1, 2, 6, 8, 10, 12, and 16, select the most applicable option from the list.
-5. For questions 3, 5, 9, 13, 15, 17, 18, 19, 20, and 22, type in your answer in the text field.
-6. For questions 7 and 14, provide notes about the patient's condition.
-7. Finally, submit the form to ensure that your feedback is submitted correctly.
+1. Enter the date of the visit, and optionally your name, email, and the provider's name.
+2. Answer the four rating questions and the recommendation question using the options provided.
+3. Use the optional text fields to describe what went well and what could be improved.
+4. If you shared an email and are comfortable being contacted, choose "Yes" in the final question, then submit.
 
 ## Field-by-Field Explanation
 
-* **Patient Info**: This field is used to collect the patient's basic information.
-* **Medical History**: This field is used to record the patient's medical history.
-* **Date of Visit**: This field is used to record the date of the visit.
-* **Provider Info**: This field is used to collect information about the healthcare provider.
-* **question_1**: This field is used to collect feedback about the patient's condition.
-* **question_2**: This field is used to collect multiple feedback choices.
-* **question_3**: This field is used to collect free-form text feedback.
-* **question_4**: This field is used to collect a specific time.
-* **question_5**: This field is used to collect free-form text feedback.
-* **question_6**: This field is used to collect feedback with multiple options.
-* **question_7**: This field is used to collect free-form notes from the healthcare provider.
-* **question_8**: This field is used to collect feedback with multiple options.
-* **question_9**: This field is used to collect free-form text feedback.
-* **question_10**: This field is used to collect free-form text feedback.
-* **question_11**: This field is used to collect an email address.
-* **question_12**: This field is used to collect feedback with multiple options.
-* **question_13**: This field is used to collect free-form text feedback.
-* **question_14**: This field is used to collect free-form notes from the healthcare provider.
-* **question_15**: This field is used to collect free-form text feedback.
-* **question_16**: This field is used to collect free-form text feedback.
-* **question_17**: This field is used to collect a specific date.
-* **question_17 (Duplicate)**: This field is used to collect a specific date. **Note: This is a duplicate field and should be ignored.**
-* **question_18**: This field is used to collect free-form text feedback.
-* **question_19**: This field is used to collect free-form text feedback.
-* **question_20**: This field is used to collect free-form text feedback.
+* **Patient Name**: (optional) — Leave blank to keep your feedback anonymous.
+* **Patient Email**: (optional) — Only needed if you want the provider to be able to follow up.
+* **Date of Visit**: \* (required) — Enter the date of the house call you are giving feedback about.
+* **Provider Name**: (optional) — Enter the name of the provider who made the visit, if you know it.
+* **How would you rate the overall quality of your house call visit?**: \* (required) — Choose "Excellent", "Good", "Fair", or "Poor".
+* **How satisfied were you with how punctual the provider was?**: \* (required) — Rate your satisfaction with the provider's arrival time.
+* **How well did the provider explain your care and answer your questions?**: \* (required) — Rate the clarity of communication during the visit.
+* **How professional and respectful was the provider?**: \* (required) — Rate the provider's courtesy and professionalism.
+* **What went well during the visit?**: (optional) — Share what you appreciated about the visit.
+* **What could have been better?**: (optional) — Share any areas where the service could improve.
+* **Would you recommend our house call service to others?**: \* (required) — Choose the option that best matches your intention.
+* **Additional Comments**: (optional) — Add anything else you would like the team to know.
+* **May we contact you about this feedback?**: (optional) — Choose "Yes" only if you want to be contacted about your answers.
+
+## Before Publishing
+Before publishing this form, decide how the feedback will be used and who will read it. This form collects service feedback about a house call visit; it does **not** collect or assess medical information, and a completed survey should not be treated as a medical record or as evidence of the quality of clinical care. If you expect patients to provide any health information, remove that from this form or route it through your clinical records process instead. Confirm how the optional name, email, and follow-up consent are stored, how long they are kept, and who can access them. Check that the rating options match the scale your team actually reports on so results are comparable across visits.

@@ -1,77 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: financial_authorization_form
+    title: Financial Authorization Form
     pages:
     - id: 1
-      name: transaction_type
-      label: transaction_type
-      hint: null
-      type: select_one
-      options:
-      - transaction type
-      - Other
-      required: false
-    - id: 2
-      name: amount
-      label: amount
-      hint: null
-      type: number
+      name: requester_name
+      label: Requester Name
+      hint: Your full name as the person requesting authorization.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: requester_email
+      label: Requester Email
+      hint: We will send authorization status updates to this address.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: department_or_organization
+      label: Department or Organization
+      hint: The department or organization associated with this transaction.
+      type: text
       options: []
       required: false
     - id: 4
+      name: transaction_type
+      label: Transaction Type
+      hint: Choose the type of transaction you are requesting authorization for.
+      type: select_one
+      options:
+      - Purchase
+      - Reimbursement
+      - Fund transfer
+      - Budget allocation
+      - Contract payment
+      - Other
+      required: true
+    - id: 5
+      name: transaction_amount
+      label: Transaction Amount
+      hint: Enter the amount and currency, e.g. 2,500 USD.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: transaction_date
+      label: Transaction Date
+      hint: The date the transaction occurred or is expected to occur.
+      type: date
+      options: []
+      required: true
+    - id: 7
       name: authorization_date
-      label: authorization_date
-      hint: null
+      label: Requested Authorization Date
+      hint: When do you need authorization by?
       type: date
       options: []
       required: false
-    - id: 5
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: organization
-      label: organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: payee_or_vendor
+      label: Payee or Vendor
+      hint: Who will receive or has received the payment?
+      type: text
       options: []
       required: false
     - id: 9
-      name: description
-      label: description
-      hint: null
+      name: transaction_description
+      label: Transaction Description
+      hint: Briefly describe what the transaction is for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: reason
-      label: reason
-      hint: null
+      name: business_justification
+      label: Business Justification
+      hint: Explain why this transaction is necessary and how it supports business needs.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional — for follow-up questions about this request.
       type: text
       options: []
       required: false
+    - id: 12
+      name: authorization_acknowledgment
+      label: I Confirm This Information Is Accurate
+      hint: By confirming, you attest that the details above are true and complete to your knowledge.
+      type: select_one
+      options:
+      - Yes, I confirm
+      required: true

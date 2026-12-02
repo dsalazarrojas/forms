@@ -5,96 +5,112 @@ inputSchema:
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: About This Survey
+      hint: This survey asks which training programs you have taken part in, how useful they were, and what could be improved. It takes about five minutes to complete.
       type: note
       options: []
       required: false
     - id: 2
       name: training_programs
-      label: what_training_programs_have_you_participated_in
-      hint: Please list the training programs you have participated in
+      label: Training Programs Participated In
+      hint: Select all training programs you have participated in over the past year. If you have not taken part in any, select the last option.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Onboarding and induction
+      - Health and safety training
+      - Leadership and management
+      - Technical or role-specific skills
+      - Software and digital tools
+      - Customer service
+      - Professional development
+      - Other
+      - I did not participate in any training
+      required: true
     - id: 3
       name: usefulness
-      label: how_useful_have_your_participation_in_the_training_program_been
-      hint: How useful have your participation in the training program been
+      label: Overall Usefulness
+      hint: Overall, how useful have the training programs you participated in been for your job?
       type: select_one
       options:
       - Very Useful
       - Somewhat Useful
+      - Neutral
       - Not Very Useful
       - Not At All Useful
       required: false
     - id: 4
-      name: suggestions
-      label: any_suggestions_for_improvement
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: training_programs_2
-      label: what_are_some_other_training_programs_you_did_not_participate_in
-      hint: Please list the training programs you have not participated in
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: follow_up
-      label: will_you_participate_in_future_training_programs
-      hint: null
+      name: skills_applied
+      label: Skills Applied at Work
+      hint: Are you able to apply what you learned in the training to your day-to-day work?
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Maybe
+      - Yes, mostly
+      - Partly
+      - No, not really
+      - Not applicable
+      required: false
+    - id: 5
+      name: not_participated
+      label: Programs You Did Not Take Part In
+      hint: Select any programs you were interested in but did not participate in, if any. Leave unselected if this does not apply.
+      type: select_multiple
+      options:
+      - Onboarding and induction
+      - Health and safety training
+      - Leadership and management
+      - Technical or role-specific skills
+      - Software and digital tools
+      - Customer service
+      - Professional development
+      - Other
+      required: false
+    - id: 6
+      name: preferred_format
+      label: Preferred Training Format
+      hint: Which format would you prefer for future training programs?
+      type: select_one
+      options:
+      - In-person
+      - Virtual
+      - Self-paced online
+      - Hybrid
+      - No preference
       required: false
     - id: 7
-      name: email
-      label: email_address
-      hint: null
-      type: email
+      name: suggestions
+      label: Suggestions for Improvement
+      hint: What could make the training programs more useful for you?
+      type: text
       options: []
       required: true
     - id: 8
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
+      name: future_participation
+      label: Likelihood of Future Participation
+      hint: Will you participate in future training programs?
+      type: select_one
+      options:
+      - 'Yes'
+      - Maybe
+      - 'No'
       required: false
     - id: 9
-      name: follow_up_comments
-      label: additional_comments
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter your email so we can follow up on your responses if needed.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 10
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Optional - enter a phone number if you are open to a follow-up call.
       type: text
       options: []
       required: false
     - id: 11
-      name: email_confirmation
-      label: confirm_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: comments_2
-      label: comments_2
-      hint: null
-      type: note
+      name: comments
+      label: Additional Comments
+      hint: Share any other feedback about the training programs.
+      type: text
       options: []
       required: false

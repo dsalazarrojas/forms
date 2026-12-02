@@ -37,9 +37,7 @@ To complete this form, please follow these steps:
 * **Place of Birth**: City and state or country of birth.
 * **Social Security Number**: Your social security number.
 * **Driver License Number**: Your driver license number.
-*   Please note that you must have a valid driver's license to work as a childcare provider.
 * **Driver License State**: State that issued your license.
-*   Please ensure that you have a valid driver's license from a state that is accepted by our institution.
 * **Position Applied For**: What position are you applying for?
 *   Select one of the following options:
 *     Lead teacher
@@ -55,8 +53,7 @@ To complete this form, please follow these steps:
 *   Yes, 3 to 5 years
 *   Yes, 1 to 3 years
 *   Yes, less than 1 year
-*   'False'
-*   If you select "False", please proceed to the next field.
+*   No prior experience
 * **Experience Details**: Describe your previous childcare experience.
 *   This is an optional field, but please provide details about your experience.
 *   If you have any certifications or qualifications, please list them here.
@@ -68,26 +65,22 @@ To complete this form, please follow these steps:
 *     Yes, current certification
 *     Yes, but expired
 *     No, but willing to obtain
-*     'False'
-*     If you are not certified, please indicate that you are willing to obtain certification.
+*     No
+*   If you are not certified, please indicate that you are willing to obtain certification.
 * **Criminal History**: Have you ever been convicted of a crime?
 *   Select one of the following options:
-*     'True'
-*     'False'
-*   If you select "True", please provide details in the next field.
+*     Yes
+*     No
+*   If you select "Yes", please provide details in the next field.
 * **Criminal History Details**: If you have a criminal history, please provide details.
 *   This is an optional field, but please provide details about your criminal history.
 *   If you have any questions, please ask your reference or HR representative.
 *   Please be honest about your criminal history.
 * **Child Abuse Registry Check**: Have you ever been listed on a child abuse registry?
 *   Select one of the following options:
-*     'True'
-*     'False'
-*   If you select "True", please provide details in the next field.
-* **Child Abuse Registry Check Details**: If you have a child abuse registry check, please provide details.
-*   This is an optional field, but please provide details about your child abuse registry check.
-*   If you have any questions, please ask your reference or HR representative.
-*   Please be honest about your child abuse registry check.
+*     Yes
+*     No
+*   If you answer "Yes", HR will follow up with you directly about the details.
 * **Reference 1 Name**: Full name of first reference.
 *   Please provide the full name of your first reference.
 *   This is a required field.
@@ -159,3 +152,10 @@ To complete this form, please follow these steps:
 *   Please print the form and sign it in front of a notary if you prefer to sign in person.
 *   Please be aware that we will only contact your references to confirm the information provided.
 *   We will only call or email your references with your consent.
+
+## Before publishing
+- Confirm this form matches the background screening your state requires for child-care staff. Some states require additional checks (such as an FBI fingerprint check or a state child abuse registry search) that go beyond a standard criminal-record search — know which checks this form supports and which you must run separately.
+- Federal Fair Credit Reporting Act rules apply to most third-party background checks: the applicant's written consent must be obtained through a clear disclosure. Have your legal team confirm this form's consent language and your overall pre-employment screening process before using it.
+- This form collects a Social Security number and driver's license number. Make sure submissions flow through a secure, encrypted channel, are stored under your data-retention policy, and are visible only to staff who need them for the screening.
+- The criminal history and child abuse registry questions are self-disclosures. A "No" answer is not a completed official registry check; only a check your provider actually runs counts as a completed screening.
+- Reference contact details are used to confirm the applicant's history. Make sure the references' phone and email fields are handled per your privacy policy and that applicants have consent from the people they list.

@@ -1,40 +1,49 @@
 # Smart Appliance Integration Registration Form - Help Guide
+
 ## Purpose
-This form is used to register smart appliance integrations. It collects information about the device being integrated, the user, and other relevant details to manage and configure the integration.
+
+This form is used to register a smart appliance so it can be connected to the organization's home or office automation system. It collects the device's name, type, model, and network details, the contact information of the person registering it, and the team member assigned to complete the integration. The completed form gives IT and facilities staff everything they need to set up the device and track who is responsible for it.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields: smart_appliance_device, user_email, device_type, device_password, user_phone, smart_appliance_integration_type, and form_completion_date, form_completion_time, submitted_by, submitted_at, and submitted_time.
-2. Select the correct options for device type and submitted_by fields.
-3. Enter any additional notes if necessary.
-4. Review and agree to the terms and conditions by selecting "Yes, I agree to the terms" in the smart_appliance_integration_agreement field.
+1.  Enter the device name, type, model, and serial number. The name and type are required; model and serial number are helpful if available.
+2.  Provide your email, phone number, and the name of the person submitting the registration.
+3.  Describe the integration type (for example, smart home hub, voice assistant, or office automation) and add any notes about how the device should be configured.
+4.  Select the team member assigned to complete the integration, and add their contact details if you have them.
+5.  Confirm the integration agreement. If you do not agree to the terms, the device will not be registered.
+6.  Record the completion date and time. The submission date and time are captured separately and can be left to the system where possible.
+
+The device name, your email, device type, your phone, integration type, agreement, submission details, and completion date and time are required. IP address, password, model, serial number, and assignment details are optional.
 
 ## Field-by-Field Explanation
-* **Smart Appliance Integration Registration** (1, text, required): Enter a brief description of the integration.
-* **Smart Appliance Device** (2, text, required): Enter the name of the smart appliance device being integrated.
-* **User Email** (3, email, required): Enter your email address.
-* **Device Type** (4, select_one, required): Select the type of device being integrated (e.g., Smart Speaker, Smart TV, etc.).
-* **Device IP Address** (5, text, optional): Enter the IP address of the device (if applicable).
-* **Device Password** (6, text, required): Enter the password for the device.
-* **Smart Appliance Model** (7, text, optional): Enter the model number of the smart appliance device (if applicable).
-* **User Phone** (8, text, required): Enter your phone number.
-* **Smart Appliance Serial Number** (9, number, optional): Enter the serial number of the smart appliance device (if applicable).
-* **Smart Appliance Integration Type** (10, text, required): Select the type of integration being done (e.g., smart home, smart office, etc.).
-* **Smart Appliance Integration Notes** (11, note, optional): Enter any additional notes about the integration.
-* **Smart Appliance Integration Agreement** (12, select_multiple, required): Select "Yes, I agree to the terms" to agree to the terms and conditions.
-* **Smart Appliance Integration Comments** (13, note, optional): Enter any additional comments about the integration.
-* **Assigned User** (14, select_one, optional): Select the user who will be assigned to manage the integration (e.g., chatjimmy, etc.).
-* **Assigned User Email** (15, email, optional): Enter the email address of the assigned user (if applicable).
-* **Assigned User Phone** (16, text, optional): Enter the phone number of the assigned user (if applicable).
-* **Assigned User Notes** (17, note, optional): Enter any additional notes about the assigned user.
-* **Assigned User Comments** (18, note, optional): Enter any additional comments about the assigned user.
-* **Form Completion Date** (19, date, required): Enter the date of form submission.
-* **Form Completion Time** (20, time, required): Enter the time of form submission.
-* **Submitted By** (21, select_one, required): Select the person submitting the form (e.g., chatjimmy, etc.).
-* **Submitted At** (22, date, required): Enter the date of submission.
-* **Submitted Time** (23, time, required): Enter the time of submission.
-* **Submitted By** (24, email, optional): Enter the email address of the person submitting the form (if applicable).
-* **Submitted At** (25, date, optional): Enter the date of submission (if applicable).
 
-Note: This help guide is based on the provided YAML structure and may not include all possible fields or options.
+*   **Device Name**: Enter a name for the smart appliance you are registering, such as Living Room Speaker.
+*   **Your Email**: Enter the email address of the person registering the device.
+*   **Device Type**: Select the type of smart appliance you are integrating, such as Smart Speaker, Smart TV, or Smart Thermostat.
+*   **Device IP Address**: Enter the device's IP address only if you know it and it is needed for the integration.
+*   **Device Access Password**: Enter the device's own password only if the integration requires it. Do not share your network or admin password.
+*   **Device Model**: Enter the model name or number of the appliance, if known.
+*   **Your Phone Number**: Enter a phone number where you can be reached about this integration.
+*   **Serial Number**: Enter the serial number printed on the device, if available.
+*   **Integration Type**: Describe the type of integration, such as smart home hub, voice assistant, or office automation.
+*   **Integration Notes**: Add any notes about how the device should be integrated or configured.
+*   **Integration Agreement**: Select Yes to confirm you accept the terms for this device integration.
+*   **Integration Comments**: Add any additional comments about the integration.
+*   **Assigned User**: Select the team member responsible for completing this integration.
+*   **Assigned User Email**: Enter the email address of the assigned team member, if known.
+*   **Assigned User Phone**: Enter the phone number of the assigned team member, if known.
+*   **Assigned User Notes**: Add any notes about the assignment, such as who to contact about it.
+*   **Assigned User Comments**: Add any comments from or about the assigned user.
+*   **Form Completion Date / Time**: Enter the date and time this form is being completed.
+*   **Submitted By**: Enter the name of the person submitting this registration.
+*   **Submission Date / Time**: Enter the date and time the form was submitted.
+*   **Submitter Email**: Enter the email of the person submitting the form, if different from your own.
+*   **Review Date**: Enter the date an administrator reviewed this registration, if applicable.
+
+## Before Publishing
+
+*   Do not require the device password. Requiring a password field pushes users to submit credentials through the form, and device passwords are better entered directly into the integration tool or provided out-of-band. This form marks the password field optional and warns users not to enter network or admin passwords.
+*   Note that device IP addresses can change with DHCP; verify that the integration method actually needs a static IP before relying on this field.
+*   Update the Assigned User options to the real team members or roles used in your organization, and remove the generic placeholder choices before first use.
+*   If this form stores passwords or other device credentials, review your organization's data handling policy and limit access to the collected responses accordingly.
+*   The agreement field is not a legally binding contract by itself; pair it with your organization's actual terms of service or acceptable-use policy.

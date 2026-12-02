@@ -1,204 +1,221 @@
 inputSchema:
   type: object
   properties:
-    title: product_return_refund_form
+    title: Product Return and Refund Request
     pages:
     - id: 1
       name: customer_name
-      label: customer name
-      hint: null
+      label: Customer Name
+      hint: Enter the full name on the original order
       type: text
       options: []
       required: true
     - id: 2
       name: order_date
-      label: order date
-      hint: null
+      label: Order Date
+      hint: Select the date the order was placed
       type: date
       options: []
       required: true
     - id: 3
       name: order_number
-      label: order number
-      hint: null
-      type: number
+      label: Order Number
+      hint: Enter the order confirmation number
+      type: text
       options: []
       required: true
     - id: 4
       name: reason_for_return
-      label: reason for return
-      hint: null
+      label: Reason for Return
+      hint: Select the primary reason for this return
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Defective or Damaged
+      - Wrong Item Shipped
+      - Does Not Match Description
+      - Changed Mind
+      - Size or Fit Issue
+      - Other
       required: true
     - id: 5
       name: return_date
-      label: return date
-      hint: null
+      label: Requested Return Date
+      hint: Select when you would like the return to be processed
       type: date
       options: []
-      required: true
+      required: false
     - id: 6
       name: return_note
-      label: return note
-      hint: null
+      label: Return Details
+      hint: Describe the issue, condition, or additional context for the return
       type: note
       options: []
       required: false
     - id: 7
       name: customer_note
-      label: customer note
-      hint: null
+      label: Additional Customer Comments
+      hint: Add any other information the support team should know
       type: note
       options: []
       required: false
     - id: 8
       name: customer_email
-      label: customer email
-      hint: null
+      label: Customer Email
+      hint: Enter the email associated with the order for status updates
       type: email
       options: []
       required: true
     - id: 9
       name: customer_phone
-      label: customer phone
-      hint: null
+      label: Customer Phone
+      hint: Enter a phone number for return logistics contact
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
       name: customer_shipping_address
-      label: customer shipping address
-      hint: null
+      label: Shipping Address
+      hint: Enter the address the order was shipped to
       type: text
       options: []
       required: true
     - id: 11
       name: customer_billing_address
-      label: customer billing address
-      hint: null
+      label: Billing Address
+      hint: Enter the billing address on file, if different from shipping address
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
       name: customer_zip
-      label: customer zip
-      hint: null
+      label: Postal / ZIP Code
+      hint: Enter the postal code for the return address
       type: text
       options: []
       required: true
     - id: 13
       name: product_description
-      label: product description
-      hint: null
+      label: Product Description
+      hint: Enter the product name and key details (color, size, variant)
       type: text
       options: []
       required: true
     - id: 14
       name: product_id
-      label: product id
-      hint: null
-      type: number
+      label: Product SKU or ID
+      hint: Enter the product SKU, barcode, or item ID from the invoice
+      type: text
       options: []
       required: true
     - id: 15
       name: product_price
-      label: product price
-      hint: null
+      label: Original Product Price
+      hint: Enter the unit price paid as shown on the invoice
       type: number
       options: []
       required: true
     - id: 16
       name: refund_amount
-      label: refund amount
-      hint: null
+      label: Requested Refund Amount
+      hint: Enter the refund amount you are requesting
       type: number
       options: []
       required: true
     - id: 17
       name: payment_method
-      label: payment method
-      hint: null
-      type: select_multiple
+      label: Original Payment Method
+      hint: Select how the original purchase was paid
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Credit Card
+      - Debit Card
+      - PayPal
+      - Bank Transfer
+      - Cash on Delivery
+      - Store Credit
       required: true
     - id: 18
       name: shipping_method
-      label: shipping method
-      hint: null
-      type: select_multiple
+      label: Original Shipping Method
+      hint: Select how the order was originally shipped
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Standard Delivery
+      - Express Delivery
+      - In-Store Pickup
+      - Courier
+      - Freight
       required: true
     - id: 19
       name: shipping_status
-      label: shipping status
-      hint: null
+      label: Current Shipping Status
+      hint: Select the current delivery status of the order
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - Not Yet Shipped
+      - In Transit
+      - Delivered
+      - Return in Transit
+      - Returned
+      required: false
     - id: 20
       name: order_status
-      label: order status
-      hint: null
+      label: Current Order Status
+      hint: Select the current order status in your account
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - Processing
+      - Shipped
+      - Delivered
+      - Cancelled
+      - Partially Refunded
+      required: false
     - id: 21
       name: return_status
-      label: return status
-      hint: null
+      label: Return Status
+      hint: Select the current status of this return, if already initiated
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - Not Started
+      - Requested
+      - Approved
+      - In Transit
+      - Received
+      - Completed
+      required: false
     - id: 22
       name: order_status_update
-      label: order status update
-      hint: null
+      label: Preferred Order Update
+      hint: Choose how you want the order record updated after the return
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - Refund Only
+      - Replace with Same Item
+      - Replace with Different Item
+      - Store Credit
+      required: false
     - id: 23
       name: customer_status_update
-      label: customer status update
-      hint: null
+      label: Preferred Notification Method
+      hint: Choose how you want to receive updates about this return
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - Email Updates
+      - SMS Updates
+      - Phone Call
+      - No Updates Needed
+      required: false
     - id: 24
       name: product_return_id
-      label: product return id
-      hint: null
-      type: number
+      label: Return Reference ID
+      hint: Enter the return authorization number, if already issued
+      type: text
       options: []
-      required: true
+      required: false
     - id: 25
       name: submitted_by
-      label: submitted by
-      hint: null
+      label: Submitted By
+      hint: Enter the name of the person completing this form
       type: text
       options: []
       required: true

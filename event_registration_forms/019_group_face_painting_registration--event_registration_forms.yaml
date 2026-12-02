@@ -1,208 +1,196 @@
 inputSchema:
   type: object
   properties:
-    title: group_face_painting_registration
+    title: Group Face Painting Registration Form
     pages:
     - id: 1
-      name: group_face_painting_registration_form
-      label: group_face_painting_registration_form
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Give your event a short name, such as "Maplewood Spring Fair" or "Emma's 7th Birthday".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: group_name
-      label: group_name
-      hint: null
+      label: Group or Organization Name
+      hint: The group booking the painter — for example a PTA, scout troop, sports club, or company team.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: school_name
-      label: school_name
-      hint: null
+      label: School or Institution (if applicable)
+      hint: Leave blank if the event is not connected to a school or similar institution.
       type: text
       options: []
       required: false
     - id: 4
       name: event_type
-      label: event_type
-      hint: null
+      label: Type of Event
+      hint: Pick the option that best matches your gathering so the painter can plan suitable designs.
       type: select_one
       options:
-      - Event Type
-      - Face Painting Event
       - Birthday Party
-      - School Event
-      - Themed Event
-      required: false
+      - School Fair or Carnival
+      - Community Festival
+      - Corporate or Church Event
+      - Fundraiser
+      - Other Celebration
+      required: true
     - id: 5
       name: event_dates
-      label: preferred_event_dates
-      hint: null
+      label: Preferred Event Date
+      hint: The date you would like the painter to attend.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: contact_person
-      label: contact_person
-      hint: null
+      label: Contact Person
+      hint: The person the painter should reach to confirm details and timing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Contact Phone
+      hint: A daytime phone number for booking confirmations and day-of-event questions.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 26
+      name: contact_email
+      label: Contact Email
+      hint: Used to send your booking confirmation and any schedule changes in writing.
+      type: email
+      options: []
+      required: true
     - id: 8
       name: special_requests
-      label: special_requests
-      hint: null
+      label: Special Requests
+      hint: Themes, favorite colors, or design ideas the painter should prepare for.
       type: text
       options: []
       required: false
     - id: 9
       name: event_venue
-      label: event_venue
-      hint: null
+      label: Venue Name
+      hint: The venue or location name, for example "Riverside Park Pavilion" or "Home backyard".
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: number_of_children
-      label: number_of_children
-      hint: null
+      label: Children Expected
+      hint: How many children you expect to want their faces painted.
       type: number
       options: []
-      required: false
+      required: true
     - id: 11
       name: number_of_adults
-      label: number_of_adults
-      hint: null
+      label: Adults Attending
+      hint: Approximate adult headcount, including chaperones and helpers.
       type: number
       options: []
       required: false
     - id: 12
       name: event_length
-      label: event_length
-      hint: null
-      type: select_multiple
+      label: Estimated Painting Time Needed
+      hint: Roughly how long you need painting coverage — this sizes the booking and quote.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
-      - '9'
-      - '10'
-      required: false
+      - Up to 1 hour
+      - About 2 hours
+      - About 3 hours
+      - 4 hours or more
+      required: true
     - id: 13
       name: start_time
-      label: start_time
-      hint: null
+      label: Event Start Time
+      hint: When guests will be ready for painting to begin.
       type: time
       options: []
-      required: false
+      required: true
     - id: 14
       name: end_time
-      label: end_time
-      hint: null
+      label: Event End Time
+      hint: When painting should stop.
       type: time
       options: []
-      required: false
+      required: true
     - id: 15
       name: event_date
-      label: event_date
-      hint: null
+      label: Backup Date (optional)
+      hint: An alternate date in case your preferred date is already booked.
       type: date
       options: []
       required: false
-    - id: 16
-      name: group_size
-      label: group_size
-      hint: null
-      type: select_one
-      options:
-      - Small Group
-      - Medium Group
-      - Large Group
-      required: false
     - id: 17
       name: special_requirements
-      label: special_requirements
-      hint: null
+      label: A Note About Paint Safety
+      hint: Only cosmetic-grade face paints are used. Please have an adult mention any skin allergies or sensitive skin before painting begins.
       type: note
       options: []
       required: false
     - id: 18
       name: event_venue_details
-      label: event_venue_details
-      hint: null
+      label: Venue Setup Details
+      hint: Indoor or outdoor, access to a table and chairs, shade, nearby parking for unloading.
       type: text
       options: []
       required: false
     - id: 19
       name: event_venue_address
-      label: event_venue_address
-      hint: null
+      label: Street Address
+      hint: Street address of the venue.
       type: text
       options: []
-      required: false
+      required: true
     - id: 20
       name: event_venue_city
-      label: event_venue_city
-      hint: null
+      label: City
+      hint: City where the venue is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 21
       name: event_venue_state
-      label: event_venue_state
-      hint: null
-      type: select_one
-      options:
-      - California
-      - New York
-      - Texas
-      - Florida
-      - Illinois
-      - Ohio
-      required: false
-    - id: 22
-      name: event_venue_postal_code
-      label: event_venue_postal_code
-      hint: null
+      label: State or Province
+      hint: State, province, or region of the venue.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 22
+      name: event_venue_postal_code
+      label: ZIP or Postal Code
+      hint: Used for travel-time planning.
+      type: text
+      options: []
+      required: true
     - id: 23
       name: special_equipment
-      label: special_equipment
-      hint: null
+      label: What Should the Painter Bring?
+      hint: Select everything you would like included; leave blank if the venue supplies it all.
       type: select_multiple
       options:
-      - Paint
-      - Easel
-      - Paintbrush
-      - Paints
+      - Face paints and brushes
+      - Chairs for waiting children
+      - Table and table covering
+      - Pop-up canopy or shade
+      - Mirror and cleanup wipes
+      - Nothing — venue provides supplies
       required: false
     - id: 24
       name: event_notes
-      label: event_notes
-      hint: null
+      label: Additional Notes
+      hint: Anything else about the space, schedule, or guests that helps the painter prepare.
       type: text
       options: []
       required: false
     - id: 25
       name: payment_method
-      label: payment_method
-      hint: null
+      label: Preferred Payment Method
+      hint: How your group plans to pay; deposit and final-payment timing are confirmed with your booking.
       type: select_one
       options:
       - Cash

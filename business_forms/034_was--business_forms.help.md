@@ -1,71 +1,27 @@
-# WAS - Help Guide
+# Weekly Accomplishment Summary Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information from team members or directors about their weekly accomplishments.
+
+The Weekly Accomplishment Summary Form collects a short recap of what each team member completed during the week, what is still in progress, and what is planned next. It is used by employees to report to their manager or director and by directors to add feedback in one place. The form captures the reporting week, key accomplishments, blockers, and next steps.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill out the form completely, providing any necessary information about your weekly accomplishments, including your team members and directors comments.
-2. Select the correct options for each field according to your situation.
-3. Ensure you submit the form accurately and in a timely manner, as indicated by the submission_date and submission_time fields.
+
+Enter your name, team, and the start and end dates of the reporting week. List your key accomplishments and any work still in progress, note challenges or blockers, and outline plans for next week. Add your director's name if required and your contact email. Directors can add comments in the final field before the summary is filed.
 
 ## Field-by-Field Explanation
-* **Team Work** (Weekly Accomplishment Form 1):
-	+ A free text field where you can describe your weekly accomplishments.
-	+ Type: Text
-	+ Required: Optional
-	+ Hint: Enter a brief description of your weekly accomplishments.
-* **Director's Name** (Directors Name):
-	+ A dropdown menu with two options: 'Yes' and 'No'.
-	+ Type: Select One
-	+ Required: Optional
-	+ Hint: Confirm if you are a director.
-* **Created By** (Created By):
-	+ A free text field where you can enter your name.
-	+ Type: Text
-	+ Required: Optional
-	+ Hint: Enter your name as the person who created this report.
-* **Submission Date** (Submission Date):
-	+ A date field where you can select the date of submission.
-	+ Type: Date
-	+ Required: Optional
-	+ Hint: Enter the date of submission.
-* **Submission Time** (Submission Time):
-	+ A time field where you can select the time of submission.
-	+ Type: Time
-	+ Required: Optional
-	+ Hint: Enter the time of submission.
-* **Team Members** (Team Members):
-	+ A dropdown menu with two options: 'Yes' and 'No'.
-	+ Type: Select Multiple
-	+ Required: Optional
-	+ Hint: Confirm if you are team members.
-* **Notes** (Notes):
-	+ A free text field where you can enter any additional comments or information.
-	+ Type: Note
-	+ Required: Optional
-	+ Hint: Enter any additional comments.
-* **Email** (Email):
-	+ A free text field where you can enter your email address.
-	+ Type: Email
-	+ Required: Optional
-	+ Hint: Enter your email address.
-* **Phone** (Phone):
-	+ A free text field where you can enter your phone number.
-	+ Type: Text
-	+ Required: Optional
-	+ Hint: Enter your phone number.
-* **Submitter** (Submitter):
-	+ A free text field where you can enter your name as the submitter.
-	+ Type: Text
-	+ Required: Optional
-	+ Hint: Enter your name as the person who submitted this form.
-* **Directors Comments** (Directors Comments):
-	+ A dropdown menu with two options: 'Yes' and 'No'.
-	+ Type: Select Multiple
-	+ Required: Optional
-	+ Hint: Confirm if directors have provided any comments.
 
-## Tips
-* Make sure to fill out all fields accurately and completely.
-* Ensure you submit the form in a timely manner, as indicated by the submission_date and submission_time fields.
-* Review your submission carefully before submitting to ensure accuracy.
+- **Your Name** (`employee_name`, text, required): Enter your full name as the person submitting this summary.
+- **Team or Department** (`team_name`, text, optional): Enter your team or department name.
+- **Reporting Week Start Date** (`reporting_week_start`, date, required): Select the first day of the week you are reporting on.
+- **Reporting Week End Date** (`reporting_week_end`, date, required): Select the last day of the reporting week.
+- **Key Accomplishments This Week** (`accomplishments`, text, required): List your main accomplishments, one per line or as bullet points.
+- **Work In Progress** (`in_progress_items`, text, optional): List tasks you started but have not yet completed.
+- **Challenges or Blockers** (`challenges`, text, optional): Describe any issues that slowed progress and what help you need.
+- **Plans for Next Week** (`plans_next_week`, text, optional): List your priorities for the coming week.
+- **Director or Manager Name** (`director_name`, text, optional): Enter the name of the director or manager reviewing this summary.
+- **Director Comments** (`director_comments`, text, optional): Directors only — add feedback or guidance here.
+- **Contact Email** (`contact_email`, email, optional): Enter your email so the reviewer can follow up if needed.
+
+## Before Publishing
+
+Decide who should see these summaries and limit access accordingly, since they may contain sensitive project details. Set a clear submission deadline and whether late or duplicate submissions for the same week should be rejected. If you track accomplishments in another system, clarify whether this form is the official record or a supplemental check-in so teams do not duplicate effort.

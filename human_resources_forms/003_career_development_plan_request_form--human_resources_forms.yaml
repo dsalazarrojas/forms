@@ -6,21 +6,21 @@ inputSchema:
     - id: 1
       name: section_employee_details
       label: -- Employee Details --
-      hint: null
+      hint: Employee details that route the request to the correct staff file.
       type: note
       options: []
       required: false
     - id: 2
       name: full_name
       label: Full Name
-      hint: null
+      hint: Your full legal name as it appears in company records.
       type: text
       options: []
       required: true
     - id: 3
       name: employee_email
       label: Employee Email
-      hint: null
+      hint: Your work email; approval updates are sent there.
       type: email
       options: []
       required: true
@@ -34,7 +34,7 @@ inputSchema:
     - id: 5
       name: department
       label: Department
-      hint: null
+      hint: Select the department you currently work in.
       type: select_one
       options:
       - HR
@@ -47,14 +47,14 @@ inputSchema:
     - id: 6
       name: section_request_info
       label: -- Request Information --
-      hint: null
+      hint: Type of request and the submission date for this plan.
       type: note
       options: []
       required: false
     - id: 7
       name: request_type
       label: Type of Development Request
-      hint: null
+      hint: Select what kind of career development request you are submitting.
       type: select_one
       options:
       - Annual Review
@@ -64,14 +64,14 @@ inputSchema:
     - id: 8
       name: date_of_request
       label: Date of Request
-      hint: null
+      hint: Date you are submitting this request.
       type: date
       options: []
       required: true
     - id: 9
       name: section_career_aspirations
       label: -- Career Aspirations --
-      hint: null
+      hint: Your near-term and longer-term career goals.
       type: note
       options: []
       required: false
@@ -99,7 +99,7 @@ inputSchema:
     - id: 13
       name: section_development_needs
       label: -- Development Needs --
-      hint: null
+      hint: Areas to grow, how you learn, and the resources you may need.
       type: note
       options: []
       required: false
@@ -144,7 +144,7 @@ inputSchema:
     - id: 18
       name: section_impact
       label: -- Impact on Organization --
-      hint: null
+      hint: Expected benefit to the organization and how progress will be measured.
       type: note
       options: []
       required: false
@@ -165,7 +165,7 @@ inputSchema:
     - id: 21
       name: additional_comments
       label: Any additional comments or requests
-      hint: null
+      hint: Anything else your manager or HR should take into account.
       type: text
       options: []
       required: false

@@ -1,31 +1,32 @@
-# Field Trip Incident Form - Help Guide
+# Field Trip Incident Report Form - Help Guide
+
 ## Purpose
 
-The Field Trip Incident Form is a tool used to report incidents that occurred during a field trip. It helps to document and investigate incidents, and can aid in improving future field trip planning and organization.
+This form is used by teachers, chaperones, and program staff to document incidents that occur during a school or organizational field trip. It captures the who, when, where, and what of the event so administrators can respond quickly, notify families, and improve future trip planning. Use it as soon as practical after the incident while details are still fresh.
 
 ## How To Complete This Form
 
-To complete the form, follow these steps:
-
-1. Enter the field trip details in the **Field Trip Details** field.
-2. Select the **Date** of the incident.
-3. Choose the **Time** of the incident.
-4. Enter the **Location** of the incident.
-5. Select the type of **Incident Type** that occurred (e.g. Incident, Other, Injury, etc.).
-6. Provide a detailed description of the **Incident Description**.
+1. Enter the field trip name, organizing school or program, and the location where the incident happened.
+2. Record the incident date, approximate time, and your name and email as the reporter.
+3. Select all incident types that apply and list the persons involved using the privacy standard your organization requires.
+4. Write a factual, chronological description of what happened and the immediate actions taken, then indicate parent notification and any follow-up needed.
 
 ## Field-by-Field Explanation
 
-* **Field Trip Details**: This field is where you can enter information about the field trip, such as trip purpose, destination, or any other relevant details.
-* **Date**: Enter the date of the incident.
-* **Time**: Enter the time of the incident.
-* **Location**: Enter the location of the incident, including the address or a description of the area.
-* **Incident Type**: Select one or more of the following options:
-	+ Incident: Reportable incidents or near misses.
-	+ Other: Choose this option if the incident doesn't fit into the other categories.
-	+ Injury: Incidents that resulted in physical harm to personnel or equipment.
-	+ Property Damage: Report damage to property, such as vehicles or buildings.
-	+ Lost or Stolen Items: Report items that were lost or stolen during the field trip.
-	+ Vehicle Damage: Report damage to vehicles.
-	+ Other (please describe): Choose this option if the incident type doesn't fit into the other categories.
-* **Incident Description**: Provide a detailed description of what happened during the incident, including any supporting details or circumstances.
+* **Field Trip Name** (text, required): Name of the trip as listed on the permission slip or calendar.
+* **School or Organization** (text, required): Entity that organized the trip.
+* **Incident Date** (date, required): Date the incident occurred.
+* **Incident Time** (time, optional): Approximate time.
+* **Incident Location** (text, required): Venue or area (e.g., "City Museum, north lobby").
+* **Reported By** (text, required): Staff member or chaperone filing the report.
+* **Reporter Email** (email, required): Contact for follow-up.
+* **Incident Type** (select_multiple, required): Student injury, illness, property damage, lost item, vehicle issue, behavioral incident, or other.
+* **Persons Involved** (text, optional): Names and roles; use initials if your privacy policy requires.
+* **Incident Description** (text, required): Objective, sequential account of what happened.
+* **Immediate Action Taken** (text, required): First aid, notifications, or scene management.
+* **Parent or Guardian Notified** (select_one, required): Yes, No, or Not Applicable.
+* **Follow-Up Needed** (select_one, optional): No action, nurse/counselor follow-up, administrative review, or external report.
+
+## Before publishing
+
+Restrict access to completed incident reports to staff with a need to know and store them per your student-records retention policy — do not treat this form as a medical record or legal finding. Collect only the minimum personal information needed for the incident, avoid language that assigns blame, and ensure parent-notification workflows match your district or organization policy. Have a designated administrator review submissions promptly, especially for injuries, and route any required external reporting (venue, transportation provider, or safety authority) through official channels. Confirm with legal or risk staff whether additional reporting forms are required for your jurisdiction.

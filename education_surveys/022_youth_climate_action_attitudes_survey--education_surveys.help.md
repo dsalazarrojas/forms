@@ -1,76 +1,36 @@
 # Youth Climate Action Attitudes Survey - Help Guide
+
 ## Purpose
-This survey is designed to gather information about your attitudes and behaviors regarding climate action. Your responses will help researchers understand how young individuals perceive and act on climate change.
+
+This survey collects the opinions of young people about climate change and climate action. Researchers, teachers, or youth programs use it to understand how young people learn about climate change, how much it matters to them, and how willing they are to take action. The survey collects basic demographics (age, gender, education level), internet usage, attitudes about climate importance and its effect on education, information sources, and willingness to commit to climate action.
 
 ## How To Complete This Form
-To complete this form, simply follow the instructions below:
 
-1. Select your age group and gender from the provided options.
-2. Choose your ethnicity from the list of options provided.
-3. Select your highest level of education completed.
-4. Indicate how often you use the internet.
-5. Answer questions about your previous experience with climate-related events.
-6. Pledge your commitment to climate action.
-7. Choose your preferred sources of news.
-8. Indicate your sources of information.
-9. Answer questions about your family's involvement in climate action.
-10. Specify how you usually get information about your school.
-11. Answer questions about your school's climate action.
-12. Express your opinion on how climate change affects your education.
-13. Rate the importance of climate change in your opinion.
-14. Answer questions about your opinion on climate change's importance.
-15. Write a note on why you think climate change is important.
-16. Write a note on why you think climate change is not important.
-17. Write a note on why climate change is important if you think it is.
-18. Write a note on why climate change is not important if you think it is.
-19. Declare your commitment to climate action for the future.
-20. Confirm whether you have a climate action plan in place.
+1. Answer the demographic questions: your age, gender, and education level.
+2. Tell us how often you use the internet.
+3. Rate how important climate change is to you and how much it affects your education.
+4. Pick where you learn about climate change, and answer the short questions about your family and school.
+5. Say whether you have taken part in climate action and how willing you are to take action.
+6. Add optional open-ended answers and any other comments, then submit.
 
 ## Field-by-Field Explanation
 
-* **What is your age** (`1`, `number`, **required**):
-	+ Please select your age from the provided options.
-* **what_is_your_gender** (`2`, `select_one`, **required**):
-	+ Choose your gender from the options provided.
-* **what_is_your_ethnicity** (`3`, `select_multiple`, **not required**):
-	+ Select all the ethnicities that apply to you.
-* **what_is_your_education_level** (`4`, `select_one`, **required**):
-	+ Select your highest level of education completed.
-* **how_often_do_you_use_internet** (`5`, `select_multiple`, **not required**):
-	+ Indicate how often you use the internet.
-* **have_previous_climate_experience** (`6`, `select_multiple`, **required**):
-	+ Answer whether you have previous climate-related experience or not.
-* **what_is_your_climate_action_pledge** (`7`, `select_multiple`, **required**):
-	+ Pledge your commitment to climate action.
-* **how_do_you_get_your_news** (`8`, `select_multiple`, **not required**):
-	+ Choose your preferred sources of news.
-* **how_do_you_get_your_info** (`9`, `select_multiple`, **not required**):
-	+ Select your sources of information.
-* **have_your_family_members** (`10`, `select_one`, **not required**):
-	+ Indicate whether your family members are involved in climate action.
-* **how_do_you_get_your_school_info** (`11`, `select_multiple`, **not required**):
-	+ Specify how you usually get information about your school.
-* **have_your_school_talk_about** (`12`, `select_multiple`, **not required**):
-	+ Answer questions about your school's climate action.
-* **how_do_you_think_climate_change_is_affecting_your_education** (`13`, `select_multiple`, **not required**):
-	+ Express your opinion on how climate change affects your education.
-* **what_do_you_think_is_the_most_importance** (`14`, `select_one`, **required**):
-	+ Rate the importance of climate change in your opinion.
-* **what_do_you_think_is_the_most_importance.reported** (`15`, `select_one`, **not required**):
-	+ Answer questions about the importance of climate change.
-* **climate_change_is_important** (`16`, `select_multiple`, **required**):
-	+ Answer whether you think climate change is important or not.
-* **climate_change_is_very_important** (`17`, `select_multiple`, **not required**):
-	+ Rate the importance of climate change in your opinion.
-* **climate_change_is_important_if** (`18`, `text`, **not required**):
-	+ Write a note on why climate change is important in your opinion.
-* **why_is_climate_change_important** (`19`, `text`, **required**):
-	+ Write a note on why climate change is important in your opinion.
-* **why_is_climate_change_not_important** (`20`, `text`, **not required**):
-	+ Write a note on why climate change is not important in your opinion.
-* **why_is_climate_change_important_if** (`21`, `text`, **not required**):
-	+ Write a note on why climate change is important if you think it is.
-* **why_is_climate_change_not_important_if** (`22`, `text`, **not required**):
-	+ Write a note on why climate change is not important if you think it is.
-* **climate_action_plan_for_future** (`23`, `select_multiple`, **required**):
-	+ Declare your commitment to climate action for the future.
+* **What Is Your Age?**: Your age in years.
+* **What Is Your Gender?**: How you describe your gender, or prefer not to say.
+* **What Is Your Education Level?**: Your current highest level of education.
+* **How Often Do You Use the Internet?**: Roughly how often you are online.
+* **How Important Is Climate Change to You?**: Your personal view of the importance of the issue.
+* **How Much Is Climate Change Affecting Your Education?**: How much you feel it affects your schooling or studies.
+* **Where Do You Learn About Climate Change?**: Every place you get information about climate change.
+* **Do You Discuss Climate Change With Your Family?**: How often climate change comes up at home.
+* **Does Your School Teach About Climate Change?**: Whether the topic is covered in your classes.
+* **Have You Taken Part in Any Climate Action?**: Whether you have joined a climate club, clean-up, or campaign.
+* **How Willing Are You to Take Climate Action?**: How ready you are to get involved personally.
+* **What Holds Young People Back From Climate Action?**: Optional; barriers you have noticed.
+* **Why Is Climate Change Important to You?**: Optional; your view in your own words.
+* **Would You Commit to a Climate Action Plan for the Future?**: Whether you would commit to a personal plan.
+* **Any Other Comments**: Optional; anything else you want to share.
+
+## Before Publishing
+
+This survey captures personal opinion and is not itself a scientifically validated measurement, so do not present the results as statistically representative unless a proper sampling and analysis design is used. Gender and education answers are sensitive personal data, so collect them only if you plan to analyze them, keep responses confidential, and report only in aggregate. If the survey is given to minors, check your institution's research-ethics and child-safety requirements first; you may need parental or guardian consent before collecting responses. The survey gathers attitudes only and does not provide climate education content or policy recommendations.

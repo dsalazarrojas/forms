@@ -4,187 +4,153 @@ inputSchema:
     title: Swimming Club Tournament Entry Form
     pages:
     - id: 1
-      name: swimmer
-      label: swimmers_name
-      hint: null
+      name: swimmer_first_name
+      label: Swimmer First Name
+      hint: Legal first name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: swimmer_1
-      label: parent_or_coach
-      hint: null
+      name: swimmer_last_name
+      label: Swimmer Last Name
+      hint: Legal last name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: swimmer_2
-      label: swimmer_2
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to confirm the swimmer's age group
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: swimmer_3
-      label: swimmer_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: swimmer_4
-      label: swimmer_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: event_1
-      label: event_1
-      hint: null
+      name: gender
+      label: Gender
+      hint: Select the swimmer's gender
       type: select_one
       options:
-      - Event A
-      - Event B
-      required: false
+      - Female
+      - Male
+      - Non-binary
+      - Prefer not to say
+      required: true
+    - id: 5
+      name: swim_club
+      label: Swim Club
+      hint: Name of the swimmer's club or team
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: email
+      label: Swimmer or Parent Email
+      hint: Email for entry confirmations and results
+      type: email
+      options: []
+      required: true
     - id: 7
-      name: event_1
-      label: event_1_label
-      hint: null
+      name: phone
+      label: Phone
+      hint: Best number to reach on tournament day
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: swimmer_1_name
-      label: swimmer_1_first_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: events
+      label: Events Entered
+      hint: Select all events the swimmer will enter
+      type: select_multiple
+      options:
+      - 50m Freestyle
+      - 100m Freestyle
+      - 200m Freestyle
+      - 50m Backstroke
+      - 100m Backstroke
+      - 50m Breaststroke
+      - 100m Breaststroke
+      - 50m Butterfly
+      - 100m Butterfly
+      - 200m Individual Medley
+      required: true
     - id: 9
-      name: swimmer_1_last_name
-      label: swimmer_1_last_name
-      hint: null
+      name: best_time
+      label: Best Time (Primary Event)
+      hint: Best seed time for the swimmer's main event, e.g. 00:58.35
       type: text
       options: []
       required: false
     - id: 10
-      name: swimmer_1_email
-      label: swimmer_1_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: swimmer_2_name
-      label: swimmer_2_first_name
-      hint: null
+      name: coach_name
+      label: Coach Name
+      hint: Name of the coach responsible for this swimmer
       type: text
+      options: []
+      required: true
+    - id: 11
+      name: coach_email
+      label: Coach Email
+      hint: Email for heat sheets and team communications
+      type: email
       options: []
       required: false
     - id: 12
-      name: swimmer_2_last_name
-      label: swimmer_2_last_name
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Required if the swimmer is under 18
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: swimmer_2_email
-      label: swimmer_2_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: swimmer_3_name
-      label: swimmer_3_name
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name and phone of someone to reach if the swimmer is injured
       type: text
       options: []
-      required: false
+      required: true
+    - id: 14
+      name: medical_conditions
+      label: Medical Conditions
+      hint: Conditions or allergies officials should know about, or None
+      type: text
+      options: []
+      required: true
     - id: 15
-      name: swimmer_3_last_name
-      label: swimmer_3_last_name
-      hint: null
+      name: membership_number
+      label: Membership Number
+      hint: Swimming association membership or registration number, if applicable
       type: text
       options: []
       required: false
     - id: 16
-      name: swimmer_3_email
-      label: swimmer_3_email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: media_consent
+      label: Media and Photo Consent
+      hint: May the club use photos or video of the swimmer in results and publicity?
+      type: select_one
+      options:
+      - Yes, I consent
+      - 'No'
+      required: true
     - id: 17
-      name: club
-      label: swim club
-      hint: null
+      name: entry_confirmation
+      label: Entry Confirmation
+      hint: I confirm the entry details are accurate and understand entry fees apply
       type: select_one
       options:
-      - Club A
-      - Club B
-      required: false
+      - I confirm
+      - I do not confirm
+      required: true
     - id: 18
-      name: club
-      label: swim club
-      hint: null
-      type: select_one
-      options:
-      - Club A
-      - Club B
-      required: false
+      name: signature
+      label: Signature
+      hint: Full name of the swimmer or parent/guardian as signature
+      type: text
+      options: []
+      required: true
     - id: 19
-      name: parent
-      label: parent
-      hint: null
-      type: select_one
-      options:
-      - Parent A
-      - Parent B
-      required: false
-    - id: 20
-      name: parent
-      label: parent
-      hint: null
-      type: select_one
-      options:
-      - Parent A
-      - Parent B
-      required: false
-    - id: 21
-      name: phone
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: date
-      label: date_of_birth
-      hint: null
+      name: signature_date
+      label: Date Signed
+      hint: Today's date
       type: date
       options: []
-      required: false
-    - id: 24
-      name: time
-      label: time_of_day
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: note
-      label: additional_comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true

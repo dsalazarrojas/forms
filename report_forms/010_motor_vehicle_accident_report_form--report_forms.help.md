@@ -1,51 +1,49 @@
-# motor_vehicle_accident_report_form - Help Guide
+# Motor Vehicle Accident Report Form - Help Guide
 ## Purpose
-This form is used to report vehicle accidents. It is used to gather information about the accident, including vehicle registration numbers, accident dates and times, locations, and descriptions. It also collects information about witnesses, vehicle damage, and police reports.
+This form documents the details of a motor vehicle accident for insurance claims, records, or departmental reporting. It is used by drivers and other parties involved in the crash, or by the officer completing the official record, to capture the essentials while they are still fresh: vehicle and owner information, when and where the accident happened, a description of what occurred, injuries, witnesses, and vehicle damage. A completed copy of this form is a factual record of the event — it does not replace an official police report or legal documentation.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Enter the vehicle registration number of the vehicle involved in the accident.
-2. Enter the year of the vehicle.
-3. Enter the date and time of the accident.
-4. Enter the location of the accident.
-5. Enter a description of what happened during the accident.
-6. Enter any details about injuries sustained during the accident.
-7. (Optional) Enter any witness information, including their names and statements.
-8. (Optional) Enter any vehicle damage or made damage.
-9. Enter the police report number (if applicable).
-10. Enter the name and title of the officer issuing the report.
-11. Enter the date and time of when the report was completed.
-12. Select if the report is completed or not.
-13. Choose all that apply for report status (Completed, Incomplete, Pending).
-14. Enter the vehicle owner's name.
-15. Enter the vehicle owner's address.
-16. Enter the vehicle make.
-17. Enter the vehicle model.
+1. Fill in the vehicle's registration number, year, make, and model, and the registered owner's name and address.
+2. Enter the date, time, and exact location of the accident.
+3. Describe what happened in the order it occurred.
+4. List any injuries, or enter None if nobody was hurt.
+5. Add witness names and contact details if there were witnesses.
+6. Describe any vehicle damage.
+7. If law enforcement responded, enter the police report number and the issuing officer's name.
+8. Complete the reporting fields: report date and time, assigned officer, officer title, and signature.
+9. Set the report status to Completed once all sections are filled in.
 
 ## Field-by-Field Explanation
-* **Vehicle Registration Number (1)**: Enter the registration number of the vehicle involved in the accident.
-* **Vehicle Year (2)**: Enter the year of the vehicle.
-* **Accident Date (3)**: Enter the date of the accident.
-* **Accident Time (4)**: Enter the time of the accident.
-* **Location (5)**: Enter the location of the accident.
-* **Accident Description (6)**: Enter a description of what happened during the accident.
-* **Injuries (7)**: Enter any details about injuries sustained during the accident.
-* **Witnesses (8)**: (Optional) Enter any witness information, including their names and statements.
-* **Vehicle Damage (9)**: (Optional) Enter any vehicle damage or made damage.
-* **Vehicle Made (10)**: (Optional) Enter any vehicle made damage.
-* **Witness (11)**: (Optional) Enter any witness information, including their names and statements.
-* **Witness Statement (12)**: Enter the witness statement.
-* **Police Report Number (13)**: (Optional) Enter the police report number.
-* **Officer Issuing Report (14)**: Enter the name and title of the officer issuing the report.
-* **Report Date (15)**: Enter the date of the report.
-* **Report Time (16)**: Enter the time of the report.
-* **Assigned Officer (17)**: Enter the name of the assigned officer.
-* **Officer Signature (18)**: Enter the officer's signature.
-* **Officer Title (19)**: Enter the officer's title.
-* **Report Completed (20)**: Select if the report is completed or not.
-* **Report Status (21)**: Choose all that apply for report status (Completed, Incomplete, Pending).
-* **Vehicle Owner (22)**: Enter the name of the vehicle owner.
-* **Owner Address (23)**: Enter the vehicle owner's address.
-* **Vehicle Make (24)**: Enter the vehicle's make.
-* **Vehicle Model (25)**: Enter the vehicle's model.
+
+* **Vehicle Registration Number** (`vehicle_registration_number`, text, required): The license plate or registration number shown on the vehicle.
+* **Vehicle Year** (`vehicle_year`, number, required): The model year of the vehicle.
+* **Accident Date** (`accident_date`, date, required): The day the accident happened.
+* **Accident Time** (`accident_time`, time, required): The time the accident happened.
+* **Location** (`location`, text, required): Where the accident occurred, including street or road name and landmarks.
+* **Accident Description** (`accident_description`, text, required): A step-by-step account of what happened, including road and weather conditions.
+* **Injuries** (`injury_details`, text, required): Any injuries sustained; enter None if there were none.
+* **Witnesses** (`witness_details`, text, optional): Names and contact information of any witnesses; leave blank if none.
+* **Vehicle Damage** (`vehicle_damage`, text, optional): Description of damage to each vehicle and its severity.
+* **Police Report Number** (`police_report_number`, text, optional): The report number assigned by law enforcement, if one was issued.
+* **Officer Issuing Report** (`officer_issuing_report`, text, required): The name of the officer who issued the police report.
+* **Report Date** (`report_date`, date, required): The date this report was completed.
+* **Report Time** (`report_time`, time, required): The time this report was completed.
+* **Assigned Officer** (`assigned_officer`, text, required): The officer assigned to this accident.
+* **Officer Signature** (`officer_signature`, text, required): The officer's full name typed as an electronic signature.
+* **Officer Title** (`officer_title`, text, required): The officer's rank or title.
+* **Report Status** (`report_status`, select one, required): Whether this report is Completed, Incomplete, or Pending Review.
+* **Vehicle Owner** (`vehicle_owner`, text, required): The name of the registered owner.
+* **Owner Address** (`owner_address`, text, required): The registered owner's street address.
+* **Vehicle Make** (`vehicle_make`, text, required): The vehicle's make, for example Toyota.
+* **Vehicle Model** (`vehicle_model`, text, required): The vehicle's model, for example Corolla.
+
+## Before publishing
+This form collects personal data — names, addresses, vehicle registration numbers, and injury information — so decide who can see responses before you publish it. Do not host it on a public URL; use an invite-only link so only the parties involved can submit and view reports. Store responses securely and limit access to staff who process accident claims or records. A completed form is a factual record only: do not present it as an official police report, a legal document, or insurance coverage, and advise users to contact their insurer and local authorities for those purposes.
+
+## Tips
+* Fill in the accident details as soon as possible, while the events are still clear.
+* Be specific about the location and the sequence of events — it makes the report far more useful.
+* Take photos of the scene and damage to attach alongside this form.
+* If anyone is injured, call emergency services before doing anything else.

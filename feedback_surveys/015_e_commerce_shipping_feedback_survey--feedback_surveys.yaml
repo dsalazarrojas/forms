@@ -1,129 +1,135 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: e_commerce_shipping_feedback_survey
+    title: E-Commerce Shipping Feedback Survey
     pages:
     - id: 1
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Your Name
+      hint: Optional. Your name so we can follow up with you if needed.
+      type: text
+      options: []
+      required: false
+    - id: 2
+      name: order_number
+      label: Order Number
+      hint: The order number from your confirmation email.
       type: text
       options: []
       required: true
-    - id: 2
-      name: order_details
-      label: order_details
-      hint: null
+    - id: 3
+      name: order_status
+      label: What Happened With Your Order?
+      hint: Tell us the current state of your order.
       type: select_one
       options:
-      - Order Delivered
-      - Order Not Delivered
-      - Order Partially Delivered
-      - Order Not Yet Delivered
-      - Order Cancelled
-      required: true
-    - id: 3
-      name: shipping_details
-      label: shipping_details
-      hint: null
-      type: note
-      options: []
+      - Delivered
+      - Not delivered
+      - Partially delivered
+      - Not yet delivered
+      - Cancelled
       required: true
     - id: 4
-      name: carrier_used
-      label: carrier_used
-      hint: null
+      name: carrier
+      label: Shipping Carrier
+      hint: Which carrier handled your shipment?
       type: select_one
       options:
       - UPS
       - FedEx
       - USPS
+      - DHL
+      - Amazon
       - Other
-      required: false
+      required: true
     - id: 5
-      name: delivery_experience
-      label: delivery_experience
-      hint: null
+      name: delivery_timing
+      label: Delivery Timing
+      hint: Was your package delivered when expected?
       type: select_one
       options:
-      - Delivered On Time
-      - Early
-      - Late
+      - Delivered on time
+      - Delivered early
+      - Delivered late
       - Unknown
       required: true
     - id: 6
-      name: communication
-      label: communication
-      hint: null
-      type: select_multiple
-      options:
-      - Phone
-      - Email
-      - In Person
-      - Online
-      required: false
-    - id: 7
-      name: carrier_performance
-      label: carrier_performance
-      hint: null
-      type: select_multiple
+      name: packaging_quality
+      label: Packaging Condition
+      hint: How well was your order packaged?
+      type: select_one
       options:
       - Excellent
       - Good
       - Fair
       - Poor
-      - Unknown
-      required: false
-    - id: 8
-      name: packaging
-      label: packaging
-      hint: null
-      type: select_one
-      options:
-      - Satisfactory
-      - Good
-      - Fair
-      - Poor
-      - Unknown
-      required: false
-    - id: 9
-      name: order_damages
-      label: order_damages
-      hint: null
-      type: select_multiple
-      options:
-      - No Damages
-      - Minor Damages
-      - Major Damages
-      - Unknown
+      - Damaged
       required: true
-    - id: 10
-      name: customer_satisfaction
-      label: customer_satisfaction
-      hint: null
+    - id: 7
+      name: order_damage
+      label: Order Condition on Arrival
+      hint: The condition your items arrived in.
       type: select_one
       options:
-      - Very Satisfied
+      - No damage
+      - Minor damage
+      - Major damage
+      required: true
+    - id: 8
+      name: shipping_updates
+      label: Shipping Updates
+      hint: How well did you stay informed about your delivery?
+      type: select_one
+      options:
+      - Clear and timely
+      - Somewhat clear
+      - Not clear
+      - No updates received
+      required: true
+    - id: 9
+      name: tracking_accuracy
+      label: Tracking Accuracy
+      hint: How accurate was the tracking information?
+      type: select_one
+      options:
+      - Accurate
+      - Somewhat accurate
+      - Not accurate
+      - Did not track
+      required: false
+    - id: 10
+      name: carrier_rating
+      label: Carrier Rating
+      hint: Rate the shipping carrier from 1 (poor) to 5 (excellent).
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: Your overall satisfaction with the shipping experience.
+      type: select_one
+      options:
+      - Very satisfied
       - Satisfied
       - Neutral
       - Dissatisfied
-      - Unknown
+      - Very dissatisfied
       required: true
-    - id: 11
-      name: customer_comments
-      label: customer_comments
-      hint: null
-      type: note
+    - id: 12
+      name: would_order_again
+      label: Would You Order Again?
+      hint: Whether the shipping experience would affect your decision to order again.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Unsure
+      required: false
+    - id: 13
+      name: comments
+      label: Additional Comments
+      hint: Any other details about your shipping experience.
+      type: text
       options: []
       required: false

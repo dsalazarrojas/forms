@@ -1,57 +1,41 @@
-# princess_photo_shoot - Help Guide
+# Princess Photo Shoot Booking Form - Help Guide
+
 ## Purpose
-The "princess_photo_shoot" form is designed to collect information for a photo shoot event, such as a princess-themed party or event.
+This form books a princess-themed photo shoot for children's parties, birthdays, or special events. It is for parents, guardians, or event organizers who want to reserve a photography session at one of our themed locations. The form collects your contact details, the preferred date, time, and location, and any costume or prop requests so the photographer can prepare for your session.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Fill in the **Form Title** field with a brief title of the event.
-2. Select the **Category** of the event from the dropdown menu.
-3. Enter a brief **Description** of the event in the text box.
-4. Enter your **Email** and **Phone** numbers to contact you for further information.
-5. Choose the **Date** and **Time** of the event from the calendars.
-6. Select the **Location** of the event from the dropdown menu.
-7. Add any additional **Comments** you have for the event.
-8. Click the **Submit** button to complete the form.
+1. Enter the name of the person booking the photo shoot.
+2. Select your preferred date and time slot.
+3. Choose the location for your princess photo shoot.
+4. Provide an email address for your booking confirmation and a phone number (optional).
+5. Add any special requests, such as costumes or props, then submit.
 
 ## Field-by-Field Explanation
-- **Form Title**: A brief title of the event.
-  * Label: Form Title
-  * Type: Text
-  * Required: False
-- **Category**: Select the category of the event (e.g. Photography Forms).
-  * Label: Category
-  * Type: Select One
-  * Required: True
-- **Description**: A brief description of what to expect at the event.
-  * Label: Description
-  * Type: Text
-  * Required: False
-- **Email**: The contact email of the event organizer.
-  * Label: Email
-  * Type: Email
-  * Required: False
-- **Phone**: The contact phone number of the event organizer.
-  * Label: Phone
-  * Type: Text
-  * Required: False
-- **Date**: The date of the event.
-  * Label: Date
-  * Type: Date
-  * Required: True
-- **Time**: The time of the event.
-  * Label: Time
-  * Type: Time
-  * Required: True
-- **Location**: The location of the event.
-  * Label: Location
-  * Type: Select One
-  * Required: True
-- **Comments**: Any additional comments about the event.
-  * Label: Comments
-  * Type: Note
-  * Required: False
-- **Submit**: Click to submit the form.
-  * Label: Submit
-  * Type: Text
-  * Required: True
+
+* **Contact Name** (`contact_name`, `text`, required: true): Enter the name of the person booking the photo shoot.
+* **Shoot Date** (`shoot_date`, `date`, required: true): Select the date you would like to book.
+* **Shoot Time** (`shoot_time`, `time`, required: true): Select your preferred time slot for the shoot.
+* **Location** (`location`, `select_one`, required: true): Choose the location for your princess photo shoot:
+	+ Castle
+	+ Park
+	+ Beach
+* **Contact Email** (`contact_email`, `email`, required: true): We will send your booking confirmation to this email address.
+* **Contact Phone** (`contact_phone`, `text`, required: false): Optional. Provide a phone number for us to reach you.
+* **Special Requests** (`special_requests`, `note`, required: false): Optional. Tell us about costumes, props, or any special requests.
+
+## Tips
+- Book early for weekend or holiday dates, as popular slots fill quickly.
+- Include a brief note in **Special Requests** about the theme, age of the child, and any costumes you plan to bring so the photographer can set up props to match.
+- Double-check the location you choose — not every prop and backdrop is available at all three sites.
+
+## Before Publishing
+
+Before you publish this form, review the following:
+
+* **Booking confirmation**: Confirmation emails go to **Contact Email**, so make sure the form's submission is wired to send an automatic reply, or that staff follow up by phone using the **Contact Phone** number.
+* **Availability**: The form does not check real-time availability. Decide how you will handle double-bookings — either connect the form to your calendar or add a note in the confirmation message that the time slot is subject to photographer availability.
+* **Location props**: The **Location** options (Castle, Park, Beach) may need different props, costumes, or permits. Verify which locations actually offer the princess theme before publishing, and update the list if you only serve some of them.
+* **Participant details**: This form collects only the booker's contact information. If you need the child's age or clothing size for costume preparation, add those fields before publishing rather than relying on the optional **Special Requests** note.

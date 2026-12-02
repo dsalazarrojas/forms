@@ -1,84 +1,36 @@
 # Membership Information Form - Help Guide
+
 ## Purpose
-This form is for registering new members of an organization or community. It collects demographic information and date-related details about the new member.
+
+This form collects the details needed to create or renew a membership for an individual, family, student, senior, or organization. Staff use it to set up the membership record, verify contact information, and confirm the start date and category for dues and benefits.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill out the **New Member Details** page with your personal or organizational information.
-2. On the **Member Details** page:
-   * Enter your **First Name**.
-   * Enter your **Last Name**.
-   * Enter your **Email** (a valid email address).
-   * Choose your **Membership Type** (Individual or Organization).
-   * Select your **Member Since** date.
-   * Confirm your **Member Since** date on the **Confirm Member Since** field.
+
+Enter your first and last name and a valid email for confirmation. Choose the membership type that matches your situation and fill in your mailing address. Select the date you want the membership to begin, and optionally add a phone number, date of birth for eligibility, and how you heard about the organization. Add any special notes before submitting.
 
 ## Field-by-Field Explanation
 
-* **New Member Details (Page 1)**
-  * **New Member Details**: Enter your personal or organizational information.
-	+ This field is optional and not required.
+* **First Name** (`first_name`, text, required): Your given name.
+* **Last Name** (`last_name`, text, required): Your family name.
+* **Email Address** (`email`, email, required): Where confirmation and renewal notices will be sent.
+* **Phone Number** (`phone`, text, optional): Best number to reach you if needed.
+* **Membership Type** (`membership_type`, select_one, required): Category of membership.
+* **Date of Birth** (`date_of_birth`, date, optional): Used only for eligibility on age-based categories.
+* **Street Address** (`address_line_1`, text, required): Street and number.
+* **Apartment or Suite** (`address_line_2`, text, optional): Unit details if applicable.
+* **City** (`city`, text, required): Your city.
+* **State or Province** (`state`, text, required): Your state or province.
+* **ZIP or Postal Code** (`zip`, text, required): Postal code.
+* **Membership Start Date** (`member_since`, date, required): Effective start date for benefits and dues.
+* **How Did You Hear About Us?** (`referral_source`, select_one, optional): Source of referral.
+* **Additional Notes** (`notes`, text, optional): Any other information about your membership.
 
-* **First Name** (Page 2)
-  * First Name: Enter your first name.
-	+ This field is optional and not required.
+## Tips
 
-* **Last Name** (Page 2)
-  * Last Name: Enter your last name.
-	+ This field is optional and not required.
+* Use the name and email you want on the membership card or account — corrections after activation may require staff assistance.
+* If applying as an Organization, put the organization contact's name in First/Last Name and clarify the organization name in Additional Notes.
+* Choose the start date carefully; benefits and prorated dues are calculated from that date.
 
-* **Email** (Page 2)
-  * Email: Enter a valid email address.
-	+ This field is optional and not required.
+## Before Publishing
 
-* **Membership Type** (Page 2)
-  * Membership Type: Choose between Individual or Organization.
-	+ This field is optional and not required.
-
-* **Member Since** (Page 2)
-  * Member Since: Select the month and year you've been a member.
-	+ This field is optional and not required.
-
-* **Date of Birth** (Page 3)
-  * Date of Birth: Select your date of birth.
-	+ This field is optional and not required.
-
-* **Address Line 1** (Page 4)
-  * Address Line 1: Enter your address line 1.
-	+ This field is optional and not required.
-
-* **Address Line 2** (Page 4)
-  * Address Line 2: Enter your address line 2.
-	+ This field is optional and not required.
-
-* **City** (Page 4)
-  * City: Enter your city.
-	+ This field is optional and not required.
-
-* **State** (Page 4)
-  * State: Enter your state.
-	+ This field is optional and not required.
-
-* **Zip** (Page 4)
-  * Zip: Enter your zip code.
-	+ This field is optional and not required.
-
-* **Phone** (Page 4)
-  * Phone: Enter your phone number.
-	+ This field is optional and not required.
-
-* **Member Since Month** (Page 5)
-  * Member Since Month: Select the month you've been a member.
-	+ This field is optional and not required.
-
-* **Member Since Year** (Page 5)
-  * Member Since Year: Select the year you've been a member.
-	+ This field is optional and not required.
-
-* **Confirm Member Since** (Page 5)
-  * Confirm Member Since: Confirm your membership start date.
-	+ This field is optional and not required.
-
-* **Notes** (Page 6)
-  * Notes: Enter any additional information about yourself.
-	+ This field is optional and not required.
+Map Membership Type options to your actual dues schedule and eligibility rules, and link the current benefits and fee table near the form so applicants know the cost before submitting. State how personal data and date of birth will be stored, who may access it, and how long it is retained, and ensure collection complies with your privacy policy. This form enrolls a member in your organization's program only — do not imply it creates a legally regulated or government-recognized membership beyond your organization.

@@ -1,109 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: treasury_forecast_confidence_survey
+    title: Treasury Forecast Confidence Survey
     pages:
     - id: 1
-      name: user_input_1
-      label: first_page
-      hint: null
+      name: respondent_name
+      label: Your Name
+      hint: Full name of the treasury or finance professional completing this survey.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: user_input_2
-      label: select_one
-      hint: Which of the following best describes
+      name: forecast_confidence
+      label: Overall Confidence in Current Forecast
+      hint: How confident are you that your current cash and liquidity forecast will land within your tolerance band?
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
+      - Very confident
+      - Somewhat confident
+      - Neutral
+      - Doubtful
+      - Not confident
+      required: true
     - id: 3
-      name: user_input_3
-      label: select_multiple
-      hint: null
+      name: forecast_challenges
+      label: Biggest Forecasting Challenges
+      hint: Select every factor that currently makes your treasury forecast harder to get right.
       type: select_multiple
       options:
-      - option 4
-      - option 5
-      - option 6
-      required: false
+      - Volatile interest rates
+      - Foreign exchange swings
+      - Unpredictable customer payment timing
+      - Supplier or vendor timing changes
+      - Limited visibility into subsidiary or regional balances
+      - Regulatory or tax changes
+      required: true
     - id: 4
-      name: user_input_4
-      label: risk_1
-      hint: null
+      name: last_variance_percent
+      label: Last Quarter Forecast Variance (%)
+      hint: Percentage difference between forecasted and actual net cash position for the most recent full quarter. Use a negative number if actuals came in below forecast.
       type: number
       options: []
       required: false
     - id: 5
-      name: user_input_5
-      label: risk_2
-      hint: null
+      name: refresh_frequency
+      label: Forecast Refreshes per Month
+      hint: Whole number of times per month you re-run or materially revise the treasury forecast.
       type: number
       options: []
       required: false
     - id: 6
-      name: user_input_6
-      label: date
-      hint: null
+      name: forecast_as_of_date
+      label: Forecast As-Of Date
+      hint: Date your current forecast was prepared or last updated.
       type: date
       options: []
       required: false
     - id: 7
-      name: user_input_7
-      label: time
-      hint: null
+      name: data_cutoff_time
+      label: Daily Data Cutoff Time
+      hint: Time of day when bank balances are pulled into the forecast, for example 17:00 for a 5 PM cutoff.
       type: time
       options: []
       required: false
     - id: 8
-      name: user_input_8
-      label: note
-      hint: null
+      name: survey_note
+      label: About This Survey
+      hint: This survey takes about five minutes. Answers are reviewed in aggregate by treasury leadership to decide where forecasting process improvements go next.
       type: note
       options: []
       required: false
     - id: 9
-      name: user_input_9
-      label: email
-      hint: null
+      name: work_email
+      label: Work Email Address
+      hint: Optional. Only used if you ask for follow-up on something you raised here.
       type: email
       options: []
       required: false
     - id: 10
-      name: user_input_10
-      label: phone
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional, including country code. Leave blank unless you would like a call about your answers.
       type: text
       options: []
       required: false
     - id: 11
-      name: risk_1
-      label: risk_1
-      hint: null
+      name: primary_risk
+      label: Primary Risk to the Forecast
+      hint: In a sentence or two, the single biggest risk that could push actual results away from the current forecast.
       type: text
       options: []
       required: false
     - id: 12
-      name: risk_2
-      label: risk_2
-      hint: null
+      name: secondary_risk
+      label: Secondary Risk to the Forecast
+      hint: A second material risk, if one exists.
       type: text
       options: []
       required: false
     - id: 13
-      name: risk_3
-      label: risk_3
-      hint: null
+      name: emerging_risk
+      label: Emerging Risk on the Horizon
+      hint: A risk not yet material but likely to matter within the next two quarters.
       type: text
       options: []
       required: false
     - id: 14
-      name: risk_4
-      label: risk_4
-      hint: null
+      name: mitigation_actions
+      label: Mitigation Actions Underway
+      hint: Steps already taken or planned to reduce the risks above, such as hedging programs, buffer targets, or new reporting.
       type: text
       options: []
       required: false

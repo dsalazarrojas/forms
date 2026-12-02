@@ -5,200 +5,182 @@ inputSchema:
     pages:
     - id: 1
       name: intro
-      label: Introduction
-      hint: null
+      label: Employee Retention Questionnaire
+      hint: Your answers help us understand what keeps people at the company and what could improve it. This questionnaire is anonymous unless you choose to share contact details.
       type: note
       options: []
       required: false
     - id: 2
-      name: experience
-      label: Experience
-      hint: null
+      name: department
+      label: Which department do you work in?
+      hint: Optional. This helps us group feedback by team.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Administration
+      - Customer Service
+      - Engineering
+      - Finance
+      - Human Resources
+      - Marketing
+      - Operations
+      - Sales
+      - Other
       required: false
     - id: 3
-      name: satisfaction
-      label: Satisfaction
-      hint: null
-      type: select_multiple
+      name: tenure
+      label: How long have you worked at this company?
+      hint: Pick the range that best describes your time here.
+      type: select_one
       options:
-      - Satisfied
-      - Dissatisfied
-      required: false
+      - Less than 1 year
+      - 1 to 2 years
+      - 3 to 5 years
+      - 6 to 10 years
+      - More than 10 years
+      required: true
     - id: 4
-      name: communication
-      label: Communication
-      hint: null
+      name: satisfaction
+      label: Overall, how satisfied are you with your job right now?
+      hint: Give your honest overall impression.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 5
+      name: considering_leaving
+      label: Have you considered leaving the company in the past 12 months?
+      hint: There is no consequence for answering honestly.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 5
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: retention
-      label: Retention
-      hint: null
+      name: retention_reasons
+      label: What keeps you at this company?
+      hint: Select all the reasons that apply to you.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Compensation
+      - Growth opportunities
+      - Work-life balance
+      - Team or colleagues
+      - Manager support
+      - Company mission
+      - Benefits
+      - Flexibility
+      - Other
       required: false
     - id: 7
-      name: recommendations
-      label: Recommendations
-      hint: null
-      type: text
-      options: []
+      name: leaving_reasons
+      label: If you have thought about leaving, what would most likely drive you out?
+      hint: Select all that apply. Choose "Not applicable" if you have not considered leaving.
+      type: select_multiple
+      options:
+      - Compensation
+      - Career growth
+      - Workload
+      - Work-life balance
+      - Management
+      - Company direction
+      - Recognition
+      - Benefits
+      - Other
+      - Not applicable
       required: false
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: communication
+      label: How effective is communication between teams and management?
+      hint: Rate how well information flows through the company.
+      type: select_one
+      options:
+      - Very effective
+      - Somewhat effective
+      - Neutral
+      - Somewhat ineffective
+      - Very ineffective
+      required: true
     - id: 9
-      name: open_ended
-      label: Open-ended
-      hint: null
-      type: text
-      options: []
+      name: feedback_heard
+      label: Do you feel your feedback is heard and acted on?
+      hint: Tell us whether your input leads to visible change.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'Partially'
+      - 'No'
       required: false
     - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: growth
+      label: Do you have clear opportunities to grow and advance here?
+      hint: Consider training, promotions, and skill development.
+      type: select_one
+      options:
+      - Yes, clear opportunities
+      - Somewhat
+      - No, limited opportunities
       required: false
     - id: 11
-      name: phone
-      label: Phone
-      hint: null
+      name: recognition
+      label: How often is your work recognized?
+      hint: Think about praise, rewards, or acknowledgment of your effort.
+      type: select_one
+      options:
+      - Regularly
+      - Sometimes
+      - Rarely
+      - Never
+      required: false
+    - id: 12
+      name: workload
+      label: How would you describe your current workload?
+      hint: Be honest about how sustainable your workload feels.
+      type: select_one
+      options:
+      - Manageable
+      - Heavy but manageable
+      - Overwhelming
+      - Light
+      required: false
+    - id: 13
+      name: flexibility
+      label: Does the company offer the scheduling or location flexibility you need?
+      hint: Consider remote options, hours, and leave policies.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'Partially'
+      - 'No'
+      required: false
+    - id: 14
+      name: recommendations
+      label: What is the single most important change the company could make to improve retention?
+      hint: Give one concrete suggestion if you can.
       type: text
       options: []
       required: false
-    - id: 12
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: select_time
-      label: Select Time
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 15
-      name: select_date
-      label: Select Date
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: comments
+      label: Any other comments or concerns you would like Human Resources to consider?
+      hint: Optional. Use this space for anything else on your mind.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: select_phone
-      label: Select Phone
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: select_email
-      label: Select Email
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: open_date
-      label: Open Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: open_time
-      label: Open Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: select_open_date
-      label: Select Open Date
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: select_open_time
-      label: Select Open Time
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: open_email
-      label: Open Email
-      hint: null
+      name: email
+      label: Work email
+      hint: Optional. Provide this only if you are willing to discuss your answers further with HR.
       type: email
       options: []
       required: false
-    - id: 23
-      name: open_phone
-      label: Open Phone
-      hint: null
-      type: text
+    - id: 17
+      name: date
+      label: Date completed
+      hint: Optional. Today's date.
+      type: date
       options: []
-      required: false
-    - id: 24
-      name: open_select_date
-      label: Open Select Date
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: open_select_phone
-      label: Open Select Phone
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

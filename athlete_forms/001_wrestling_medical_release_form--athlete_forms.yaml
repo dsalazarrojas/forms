@@ -1,139 +1,126 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: wrestling_medical_release_form
+    title: Wrestling Medical Release and Consent Form
     pages:
     - id: 1
       name: athlete_name
-      label: Athlete name
-      hint: null
+      label: Athlete Full Name
+      hint: Enter the athlete's full legal name as it appears on their ID
       type: text
       options: []
       required: true
     - id: 2
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Select the athlete's date of birth for verification
       type: date
       options: []
       required: true
     - id: 3
-      name: medical_insurance_provider
-      label: Medical Insurance Provider
-      hint: null
+      name: event_name
+      label: Event or Tournament Name
+      hint: Enter the name of the wrestling event or tournament this release covers
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: medical_insurance_provider_address
-      label: Medical Insurance Provider Address
-      hint: null
+      name: medical_conditions
+      label: Known Medical Conditions
+      hint: List any diagnosed conditions (e.g., asthma, diabetes, heart condition) or write None
       type: text
       options: []
       required: false
     - id: 5
-      name: medical_insurance_provider_phone
-      label: Medical Insurance Provider Phone
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List any allergies to food, medication, latex, or other substances, or write None
       type: text
       options: []
       required: false
     - id: 6
-      name: physician_signature
-      label: Physician Signature
-      hint: null
-      type: note
+      name: medications
+      label: Current Medications
+      hint: List all medications currently taken, or write None
+      type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
+      name: medical_history_notes
+      label: Relevant Medical History
+      hint: Briefly note any past injuries, surgeries, or hospitalizations relevant to participation
       type: text
       options: []
       required: false
     - id: 8
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
+      name: insurance_provider
+      label: Medical Insurance Provider
+      hint: Enter the name of the primary medical insurance provider, if any
       type: text
       options: []
       required: false
     - id: 9
-      name: emergency_contact_relationship
-      label: Relationship to Emergency Contact
-      hint: null
+      name: insurance_policy_number
+      label: Insurance Policy Number
+      hint: Enter the policy or member number, or write None if not insured
       type: text
       options: []
       required: false
     - id: 10
-      name: emergency_contact_phone_alternate
-      label: Alternate Emergency Contact Phone
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the full name of the person to contact in an emergency
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: medical_procedures
-      label: Medical Procedures
-      hint: null
+      name: emergency_contact_relationship
+      label: Relationship to Athlete
+      hint: Select or enter the relationship to the athlete (e.g., parent, guardian, spouse)
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone Number
+      hint: Enter the best phone number to reach the emergency contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: allergies
-      label: Allergies
-      hint: null
+      name: emergency_contact_phone_alt
+      label: Alternate Emergency Contact Phone
+      hint: Enter a second phone number for the emergency contact, if available
       type: text
       options: []
       required: false
     - id: 14
-      name: medications
-      label: Medications
-      hint: null
+      name: physician_name
+      label: Physician Name (if medical clearance required)
+      hint: Enter the name of the physician who cleared the athlete, if applicable
       type: text
       options: []
       required: false
     - id: 15
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: consent
-      label: Consent
-      hint: null
+      name: treatment_consent
+      label: Consent for Emergency Medical Treatment
+      hint: Select one option to indicate permission for emergency care during the event
       type: select_one
       options:
-      - I, the athlete, grant permission for the staff of [event name] to provide
-        medical treatment as needed
-      - I do not grant permission for the staff of [event name] to provide medical
-        treatment as needed
+      - I authorize event medical staff to provide emergency treatment as needed
+      - I do not authorize emergency treatment beyond first aid (I understand this may affect participation)
+      required: true
+    - id: 16
+      name: acknowledgment_name
+      label: Acknowledgment (Typed Full Name)
+      hint: Type your full legal name to acknowledge the information above is accurate
+      type: text
+      options: []
       required: true
     - id: 17
-      name: event_name
-      label: Event Name
-      hint: null
-      type: text
+      name: acknowledgment_date
+      label: Acknowledgment Date
+      hint: Select the date you completed this form
+      type: date
       options: []
       required: true

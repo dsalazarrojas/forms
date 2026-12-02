@@ -1,44 +1,57 @@
-# remote_boiler_monitoring_log_form - Help Guide
+# Remote Boiler Monitoring Log Form - Help Guide
+
 ## Purpose
-The remote boiler monitoring log form is used to track the status and maintenance history of boilers in various locations. It provides authorized personnel with a quick and efficient way to report on boiler issues and maintenance activities.
+The Remote Boiler Monitoring Log Form records the results of remote monitoring checks on site boilers so maintenance staff can track status, readings, and follow-up actions over time. It is filled out by maintenance technicians or authorized operators after each remote check. The form collects the boiler's identity and status, relevant readings, maintenance scheduling details, and any action that needs to be taken.
 
 ## How To Complete This Form
-1. Select the location of the boiler from the drop-down menu.
-2. Enter the current status of the boiler (Active or Inactive).
-3. If the boiler is Inactive, provide the date and time of the last maintenance activity.
-4. Enter the date and time of the next maintenance activity.
-5. If applicable, enter the maintenance cost.
-6. Enter any additional comments or notes about the boiler.
-7. If applicable, select the asset category for the boiler.
-8. Enter any additional asset information as required.
+
+1. Identify the site and the boiler using the Site Location and Boiler ID fields.
+2. Record the boiler status and the date and time of this monitoring check.
+3. Enter any pressure or temperature readings shown by the monitoring system.
+4. Confirm the scheduled maintenance frequency and, if known, the last and next maintenance dates.
+5. Note any follow-up action required and describe what you observed.
+6. Review the entry and submit it to the maintenance log.
 
 ## Field-by-Field Explanation
-* **Boiler Location** (`boiler_location`, `text`, optional): Enter the location of the boiler being monitored.
-* **Boiler Status** (`boiler_status`, `select_one`, optional): Select the current status of the boiler (Active or Inactive).
-	+ Select Inactive if the boiler is not currently operational.
-* **Maintenance Date** (`maintenance_date`, `date`, optional): Enter the date of the last maintenance activity.
-* **Maintenance Time** (`maintenance_time`, `time`, optional): Enter the time of the last maintenance activity.
-* **Notes** (`notes`, `note`, optional): Enter any additional comments or notes about the boiler.
-* **Email** (`email`, `email`, optional): Enter the contact email address of the person submitting the form.
-* **Phone** (`phone`, `text`, optional): Enter the contact phone number of the person submitting the form.
-* **Serial Number** (`serial_number`, `text`, optional): Enter the serial number of the boiler.
-* **Boiler Capacity** (`boiler_capacity`, `number`, optional): Enter the capacity of the boiler.
-* **Maintenance Cost** (`maintenance_cost`, `number`, optional): Enter the cost of the last maintenance activity.
-* **Maintenance Frequency** (`maintenance_frequency`, `select_multiple`, required): Select the frequency of required maintenance activities.
-	+ Select one or more of the options (Option 1, Option 2, Option 3).
-* **Comments** (`comments`, `text`, optional): Enter any additional comments about the boiler.
-* **Location** (`location`, `text`, optional): Enter the location of the boiler.
-* **Asset Number** (`asset_number`, `text`, optional): Enter the asset number of the boiler.
-* **Boiler Model** (`boiler_model`, `text`, optional): Enter the model of the boiler.
-* **Boiler Type** (`boiler_type`, `text`, optional): Enter the type of the boiler.
-* **Last Maintenance** (`last_maintenance`, `date`, optional): Enter the date of the last maintenance activity.
-* **Next Maintenance** (`next_maintenance`, `date`, optional): Enter the date of the next maintenance activity.
-* **Maintenance Hours** (`maintenance_hours`, `text`, optional): Enter the number of maintenance hours.
-* **Maintenance Cost Currency** (`maintenance_cost_currency`, `text`, optional): Enter the currency of the maintenance cost.
-* **Maintenance Cost Amount** (`maintenance_cost_amount`, `text`, optional): Enter the maintenance cost amount.
-* **Maintenance Cost** (`maintenance_cost`, `text`, optional): Enter the maintenance cost amount.
-* **Asset Tag** (`asset_tag`, `text`, optional): Enter the asset tag of the boiler.
-* **Asset Status** (`asset_status`, `text`, optional): Enter the asset status of the boiler.
-* **Asset Category** (`asset_category`, `text`, optional): Enter the asset category of the boiler.
 
-Note: The fields that are marked as "optional" can be filled out if the user has additional information to provide, but are not required for the user to complete the form.
+* **Site Location** (`site_location`, `text`, required): Where the boiler is installed, such as "Plant 2 - Boiler Room".
+* **Boiler ID or Asset Number** (`boiler_identifier`, `text`, required): The boiler's asset number, tag, or serial number.
+* **Boiler Model** (`boiler_model`, `text`, optional): The manufacturer's model number, if known.
+* **Boiler Status** (`monitoring_status`, `select_one`, required): The status observed during the check. Choose one:
+	+ Active
+	+ Standby
+	+ In Maintenance
+	+ Out of Service
+* **Monitoring Date** (`monitoring_date`, `date`, required): The date of the monitoring check.
+* **Monitoring Time** (`monitoring_time`, `time`, required): The time of the monitoring check.
+* **Reported Pressure** (`reported_pressure`, `number`, optional): The pressure reading from the remote system, in the unit your system uses.
+* **Reported Temperature** (`reported_temperature`, `number`, optional): The temperature reading from the remote system, in the unit your system uses.
+* **Scheduled Maintenance Frequency** (`maintenance_frequency`, `select_one`, required): How often this boiler is due for scheduled maintenance. Choose one:
+	+ Monthly
+	+ Quarterly
+	+ Semiannually
+	+ Annually
+	+ After Alarms or Events
+* **Last Maintenance Date** (`last_maintenance_date`, `date`, optional): The date of the most recent completed maintenance.
+* **Next Maintenance Due Date** (`next_maintenance_date`, `date`, optional): When the next maintenance is scheduled.
+* **Maintenance Cost** (`maintenance_cost`, `number`, optional): The cost of the last maintenance activity, if known.
+* **Technician Name** (`technician_name`, `text`, optional): Who is completing this log entry.
+* **Follow-Up Action** (`action_required`, `select_one`, optional): What follow-up is required. Choose one:
+	+ None
+	+ Schedule Maintenance
+	+ Request Inspection
+	+ Take Boiler Offline
+* **Observations and Notes** (`observations`, `text`, optional): Readings, alarms, anomalies, and any action already taken.
+
+## Tips
+
+* Always record the boiler ID and site together so entries can be traced to the correct unit.
+* Enter readings in the same units your monitoring system reports; state the unit in the notes if it is not obvious.
+* If a reading looks out of range, flag it by selecting "Request Inspection" or "Take Boiler Offline" rather than leaving it in notes only.
+
+## Before publishing
+
+- This log records information for maintenance tracking only; it does not substitute for certified boiler inspections or code-required safety checks. Do not present it as proof of regulatory compliance.
+- Make the form available only to authorized maintenance staff, and follow your site's procedure for responding to alarms or out-of-range readings instead of relying on the form alone.
+- Confirm the maintenance frequency options match your site's actual schedule before enabling the form.
+- If entries are kept for compliance record-keeping, retain them for the period required by your local code or insurer.

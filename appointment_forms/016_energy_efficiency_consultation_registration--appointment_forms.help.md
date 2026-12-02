@@ -1,33 +1,25 @@
-# energy_efficiency_consultation_registration - Help Guide
+# Energy Efficiency Consultation Registration
+
 ## Purpose
-This form is used to book an energy efficiency consultation appointment with our team. Please fill out the form with your details to schedule a consultation that suits you best.
+This form lets homeowners, renters, and small-business owners request an in-person or virtual energy efficiency consultation. It is used by prospective clients to provide contact information, describe the property to be reviewed, and propose a date and time for the visit. The provider uses these details to confirm eligibility, prepare relevant recommendations, and schedule the appointment.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in your name.
-2. Enter your email address.
-3. Provide your phone number.
-4. Enter your address.
-5. Choose the type of property you want to consult about.
-6. Specify the size of your property.
-7. Schedule the consultation by selecting a date and time that suits you.
-8. If you have any preferred time for the consultation, please let us know.
-9. Provide your consent for the consultation (you can type 'yes' or 'no' in the text area).
-10. Once you've submitted the form, it will be reviewed and a consultation time will be arranged with you.
+## How to Complete This Form
+1. Enter your full name, email address, and phone number so we can confirm your appointment.
+2. Provide the property address and select the property type.
+3. Enter the approximate property size if known — this helps the consultant prepare.
+4. Choose your preferred consultation date and, if desired, a preferred time window.
+5. Confirm your consent to the consultation and to being contacted about scheduling, then submit.
 
 ## Field-by-Field Explanation
-* **Name** (`name`, text, required/optional): Please enter your name as it appears on your identification.
-* **Email** (`email`, email, required/optional): Enter a valid email address that we can use to contact you.
-* **Phone** (`phone`, text, required/optional): Enter your phone number so we can contact you if needed.
-* **Address** (`address`, text, required/optional): Enter your full address to help us locate your property.
-* **Property Type** (`property_type`, select one, required/optional): Choose the type of property you want to consult about.
-	+ House
-	+ Apartment
-	+ Office
-	+ Other
-* **Property Size** (`property_size`, number, required/optional): Enter the approximate size of your property in square meters or square feet.
-* **Schedule Consultation** (`schedule_consultation`, date, required/optional): Select a date and time that suits you for the consultation.
-* **Preferred Time** (`preferred_time`, time, required/optional): If you have a preferred time for the consultation, please let us know.
-* **Consent** (`consent`, note, required/optional): Please type 'yes' or 'no' to confirm your consent for the consultation.
-* **Form Submitted** (`form_submitted`, note, required/optional): This field will be automatically populated once you submit the form.
+* **Full Name** (`full_name`, text, required): Your primary contact name for all correspondence about the consultation.
+* **Email Address** (`email`, email, required): Where we will send confirmation and preparation instructions.
+* **Phone Number** (`phone`, text, required): A number where you can be reached if we need to adjust the time.
+* **Property Address** (`address`, text, optional): Street address, city, and ZIP/postal code of the property to be reviewed.
+* **Property Type** (`property_type`, select one, required): Choose House, Apartment, Office, or Other.
+* **Property Size** (`property_size`, number, optional): Approximate size in square feet or square meters (e.g., 1,200).
+* **Preferred Consultation Date** (`schedule_consultation`, date, required): The date you would like the consultant to visit or call.
+* **Preferred Time** (`preferred_time`, time, optional): Your ideal time window; we will confirm the final slot by email or phone.
+* **Consent to Consultation and Contact** (`consent`, select one, required): Select "Yes, I consent" to agree to the consultation terms and to being contacted. Select "No" if you do not wish to proceed.
+
+## Before Publishing
+Tailor this form to your actual service: list the geographic area you serve and whether consultations are free, fee-based, virtual, or on-site, so requesters have correct expectations. This form schedules an advisory consultation only — it is not a certified energy audit and does not guarantee savings, rebates, or code compliance; do not describe it as certified or regulated unless you hold that credential. Keep any utility-bill or consumption details the client volunteers private and do not request utility account numbers or government IDs through the form. Allow time to review the property details before confirming, and publish your cancellation and rescheduling policy alongside the form.

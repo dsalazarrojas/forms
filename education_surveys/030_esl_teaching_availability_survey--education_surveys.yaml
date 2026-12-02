@@ -4,55 +4,44 @@ inputSchema:
     title: ESL Teaching Availability Survey
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: section_about
+      label: About This Survey
+      hint: Tell us when you are available to teach so we can build the term schedule.
       type: note
       options: []
       required: false
     - id: 2
-      name: section1
-      label: section1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: full_name
+      label: Full Name
+      hint: Your first and last name.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: field1
-      label: what_day
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: email
+      label: Email Address
+      hint: The address we should use for schedule updates and class assignments.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: field1
-      label: time
-      hint: "00:00-24:00"
-      type: time
+      name: phone
+      label: Phone Number
+      hint: A number where we can reach you during the term.
+      type: text
       options: []
       required: true
     - id: 5
-      name: field1
-      label: start_date
-      hint: YYYY-MM-DD
-      type: date
+      name: section_availability
+      label: Your Teaching Availability
+      hint: Choose the days and times you can teach for the upcoming term.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 6
-      name: field1
-      label: end_date
-      hint: YYYY-MM-DD
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: field1
-      label: available_days
-      hint: null
+      name: available_days
+      label: Days You Can Teach
+      hint: Select every day of the week you are available.
       type: select_multiple
       options:
       - Monday
@@ -63,137 +52,66 @@ inputSchema:
       - Saturday
       - Sunday
       required: true
+    - id: 7
+      name: start_date
+      label: Earliest Start Date
+      hint: The first date you could begin teaching.
+      type: date
+      options: []
+      required: true
     - id: 8
-      name: field1
-      label: preferred_time
-      hint: "00:00-24:00"
-      type: time
+      name: end_date
+      label: Latest End Date
+      hint: The last date you are available to teach this term.
+      type: date
       options: []
       required: true
     - id: 9
-      name: field2
-      label: preferred_time_early
-      hint: "00:00-24:00"
+      name: preferred_start_time
+      label: Preferred Start Time
+      hint: The earliest time of day you can teach on your available days.
       type: time
       options: []
-      required: false
+      required: true
     - id: 10
-      name: field2
-      label: preferred_time_late
-      hint: "00:00-24:00"
+      name: preferred_end_time
+      label: Preferred End Time
+      hint: The latest time of day you can teach on your available days.
       type: time
       options: []
-      required: false
+      required: true
     - id: 11
-      name: field1
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: teaching_mode
+      label: Teaching Mode
+      hint: How you are able to deliver classes.
+      type: select_one
+      options:
+      - In Person
+      - Online
+      - Hybrid
+      required: true
     - id: 12
-      name: field2
-      label: comments_early
-      hint: null
-      type: text
-      options: []
+      name: experience_level
+      label: Years of Teaching Experience
+      hint: Select the range that best describes your experience.
+      type: select_one
+      options:
+      - Less than 1 Year
+      - 1 to 3 Years
+      - 4 to 10 Years
+      - More than 10 Years
       required: false
     - id: 13
-      name: field1
-      label: comments_late
-      hint: null
+      name: certifications
+      label: Certifications
+      hint: List any ESL or TEFL certifications you hold, if applicable.
       type: text
       options: []
       required: false
     - id: 14
-      name: section2
-      label: section2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: field2
-      label: name
-      hint: Teacher Name
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: field2
-      label: email
-      hint: email@domain.com
-      type: email
-      options: []
-      required: true
-    - id: 17
-      name: field2
-      label: phone
-      hint: 123-456-7890
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: field1
-      label: available_teachers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 19
-      name: field2
-      label: available_teachers_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 20
-      name: field1
-      label: unavailable_teachers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 21
-      name: field2
-      label: unavailable_teachers_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 22
-      name: section3
-      label: section3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: field2
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: field1
-      label: name_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: field1
-      label: name_3
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Anything else we should know about your availability.
       type: text
       options: []
       required: false

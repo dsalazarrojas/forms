@@ -1,192 +1,246 @@
 inputSchema:
   type: object
   properties:
-    title: theater_preservation_donation_form
+    title: Theater Preservation Donation Form
     pages:
     - id: 1
       name: donation_amount
       label: Donation Amount
-      hint: null
+      hint: Your one-time gift in US dollars (numbers only).
       type: number
       options: []
       required: true
     - id: 2
       name: donation_method
       label: Donation Method
-      hint: null
+      hint: How you would like to complete your gift.
       type: select_one
       options:
       - Credit Card
       - Bank Transfer
       - PayPal
+      - Check by Mail
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will send your donation receipt and thank-you note here.
       type: email
       options: []
       required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Optional - only if you would prefer we call you about your gift.
       type: text
       options: []
       required: false
     - id: 5
       name: donation_note
-      label: Donation Note
-      hint: null
+      label: Donation Dedication
+      hint: Optional dedication or message, such as "In memory of a loved one."
       type: note
       options: []
       required: false
     - id: 6
       name: supporter_name
-      label: Supporter Name
-      hint: null
+      label: Full Name
+      hint: Your name as you would like it to appear in our donor records.
       type: text
       options: []
       required: true
     - id: 7
       name: supporter_email
-      label: Supporter Email
-      hint: null
+      label: Confirm Email Address
+      hint: Re-enter your email address so receipts reach the right inbox.
       type: email
       options: []
       required: true
     - id: 8
       name: supporter_phone
-      label: Supporter Phone Number
-      hint: null
+      label: Mobile Phone Number
+      hint: Optional - used only for updates about restoration milestones you helped fund.
       type: text
       options: []
       required: false
     - id: 9
       name: supporter_address
-      label: Supporter Address
-      hint: null
+      label: Street Address
+      hint: Optional - needed only if you request a mailed acknowledgment letter.
       type: text
       options: []
       required: false
     - id: 10
       name: supporter_city
-      label: Supporter City
-      hint: null
+      label: City
+      hint: The city where you live.
       type: text
       options: []
       required: true
     - id: 11
       name: supporter_state
       label: Supporter State
-      hint: null
+      hint: Choose your state; if it is not listed, use the field below.
       type: select_one
       options:
       - Alabama
       - Alaska
       - Arizona
+      - Arkansas
+      - California
+      - Colorado
+      - Connecticut
+      - Delaware
+      - Florida
+      - Georgia
+      - Hawaii
+      - Idaho
+      - Illinois
+      - Indiana
+      - Iowa
+      - Kansas
+      - Kentucky
+      - Louisiana
+      - Maine
+      - Maryland
+      - Massachusetts
+      - Michigan
+      - Minnesota
+      - Mississippi
+      - Missouri
+      - Montana
+      - Nebraska
+      - Nevada
+      - New Hampshire
+      - New Jersey
+      - New Mexico
+      - New York
+      - North Carolina
+      - North Dakota
+      - Ohio
+      - Oklahoma
+      - Oregon
+      - Pennsylvania
+      - Rhode Island
+      - South Carolina
+      - South Dakota
+      - Tennessee
+      - Texas
+      - Utah
+      - Vermont
+      - Virginia
+      - Washington
+      - West Virginia
+      - Wisconsin
+      - Wyoming
+      - District of Columbia
       required: true
     - id: 12
       name: supporter_zip
-      label: Supporter Zip
-      hint: null
+      label: ZIP Code
+      hint: Your 5-digit ZIP code.
       type: text
       options: []
       required: true
     - id: 13
       name: supporter_notes
-      label: Supporter Notes
-      hint: null
+      label: Employer or Matching Gift Details
+      hint: If your employer matches charitable gifts, tell us here so we can process the match.
       type: note
       options: []
       required: false
     - id: 14
       name: assigned_user
       label: Assigned User
-      hint: null
+      hint: Theater staff use - the staff member responsible for acknowledging this donation.
       type: select_one
       options:
-      - User 1
-      - User 2
-      - User 3
+      - Development Director
+      - Front-of-House Manager
+      - Volunteer Coordinator
       required: true
     - id: 15
       name: assigned_date
       label: Assigned Date
-      hint: null
-      type: time
+      hint: Theater staff use - the date this donation is scheduled for acknowledgment.
+      type: date
       options: []
       required: true
     - id: 16
       name: assigned_time
       label: Assigned Time
-      hint: null
+      hint: Theater staff use - the time of day reserved for processing this gift.
       type: time
       options: []
       required: true
     - id: 17
       name: donation_amount_other
-      label: Donation Amount (Other)
-      hint: null
+      label: Monthly Recurring Amount
+      hint: Prefer to give monthly instead of one-time? Enter the monthly amount here and leave Donation Amount blank.
       type: number
       options: []
       required: false
     - id: 18
       name: supporter_country
       label: Supporter Country
-      hint: null
+      hint: Choose your country; if it is not listed, use the field below.
       type: select_one
       options:
       - USA
       - Canada
       - Mexico
+      - United Kingdom
+      - Australia
+      - Germany
+      - France
+      - Netherlands
       required: true
     - id: 19
       name: supporter_state_other
       label: Supporter State (Other)
-      hint: null
+      hint: If your state is not in the list above, type it here.
       type: text
       options: []
       required: false
     - id: 20
       name: supporter_city_other
       label: Supporter City (Other)
-      hint: null
+      hint: If your city was entered under an unlisted state or country, repeat it here.
       type: text
       options: []
       required: false
     - id: 21
       name: supporter_address_other
       label: Supporter Address (Other)
-      hint: null
+      hint: If your mailing address uses a format the fields above do not fit, enter it here.
       type: text
       options: []
       required: false
     - id: 22
       name: supporter_note_other
-      label: Supporter Notes (Other)
-      hint: null
+      label: Additional Comments
+      hint: Anything else you would like us to know about your gift.
       type: note
       options: []
       required: false
     - id: 23
       name: donor_note
-      label: Donor Notes
-      hint: null
+      label: Internal Office Notes
+      hint: For theater staff use only - please leave this blank.
       type: note
       options: []
       required: false
     - id: 24
       name: supporter_zip_other
       label: Supporter Zip (Other)
-      hint: null
+      hint: If your postal code is not a 5-digit US ZIP, enter it here.
       type: text
       options: []
       required: false
     - id: 25
       name: supporter_country_other
       label: Supporter Country (Other)
-      hint: null
+      hint: If your country is not in the list above, type it here.
       type: text
       options: []
       required: false

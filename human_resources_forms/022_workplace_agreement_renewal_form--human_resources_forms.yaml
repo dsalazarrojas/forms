@@ -17,80 +17,115 @@ inputSchema:
     - id: 1
       name: employee_name
       label: Employee Name
-      hint: null
+      hint: The full name of the employee whose agreement is being renewed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: employee_email
+      label: Employee Email
+      hint: The employee's email address for HR correspondence.
       type: email
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: job_title
+      label: Job Title
+      hint: The employee's current job title.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: job_title_1
-      label: Job Title 1
-      hint: null
-      type: select_multiple
-      options:
-      - HR Manager
-      - Team Lead
-      - Team Member
-      required: false
-    - id: 5
       name: department
       label: Department
-      hint: null
+      hint: The department the employee works in.
       type: select_one
       options:
       - Finance
       - Marketing
       - Sales
       - Support
+      - Other
       required: false
-    - id: 6
-      name: date_renewal
-      label: Date Renewal
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: time_renewal
-      label: Time Renewal
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: renewal_status
-      label: Renewal Status
-      hint: null
+    - id: 5
+      name: agreement_type
+      label: Agreement Type
+      hint: The kind of agreement being renewed.
       type: select_one
       options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
+      - Employment contract
+      - Non-disclosure agreement
+      - Remote work agreement
+      - Consulting agreement
+      - Other
+      required: true
+    - id: 6
+      name: current_end_date
+      label: Current Agreement End Date
+      hint: When the current agreement expires.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: renewal_start_date
+      label: Renewal Start Date
+      hint: When the renewed agreement takes effect.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: renewal_term
+      label: Renewal Term
+      hint: How long the renewed agreement will run.
+      type: select_one
+      options:
+      - 3 months
+      - 6 months
+      - 1 year
+      - 2 years
+      - Indefinite
+      required: true
     - id: 9
+      name: terms_changed
+      label: Will Terms Change?
+      hint: Whether the renewed agreement keeps the current terms or changes them.
+      type: select_one
+      options:
+      - Yes, terms will change
+      - No, renew on current terms
+      required: true
+    - id: 10
+      name: changed_terms
+      label: Description of Changed Terms
+      hint: Optional. Summarize any changes, such as salary, hours, or scope of work.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: manager_name
+      label: Approving Manager
+      hint: The manager approving the renewal.
+      type: text
+      options: []
+      required: true
+    - id: 12
       name: notes
       label: Notes
-      hint: Additional notes about the renewal
-      type: note
+      hint: Optional. Any additional information for HR.
+      type: text
       options: []
       required: false
-    - id: 10
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
+    - id: 13
+      name: employee_signature
+      label: Employee Signature
+      hint: Type your full name to confirm the renewed terms.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 14
+      name: signature_date
+      label: Signature Date
+      hint: Today's date when the form is signed.
+      type: date
+      options: []
+      required: true

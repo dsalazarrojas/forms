@@ -1,38 +1,26 @@
-# Local Business Review Request Form - Help Guide
+# Local Business Review Request - Help Guide
+
 ## Purpose
-This form is meant to collect feedback from customers about their experience with local businesses. Please provide honest and accurate information about the business you have interacted with.
+This form collects authentic customer reviews of a local business — overall and service ratings plus a written account — so the business can understand what it does well and what to improve. It is used by customers after a visit and by the business to request feedback. It gathers business identity, visit date, ratings, and the reviewer's comments.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-1. Enter the name of the business you have interacted with.
-2. Provide the address of the business.
-3. Enter the city where the business is located.
-4. Enter the zip code of the business location.
-5. Enter the business phone number (if available).
-6. Enter your contact email address (if you want to receive a response).
-7. Rate your experience with the business (Excellent, Good, Average, Poor, or Terrible).
-8. Choose the date you visited the business.
-9. Select the time you visited the business.
-10. Share any comments or feedback you have about your experience.
-11. You can also provide a second rating (if you have a different experience with the same business).
-12. Finally, add any additional comments or feedback.
+1. Enter the business name, city, and address if you have it, plus the date you visited.
+2. Select your overall and service ratings, check what you liked most, and write your review with specific details.
+3. Add your email only if you want a follow-up, then indicate whether you would recommend the business and whether we may publish your review.
 
 ## Field-by-Field Explanation
-* **Business Name**: Enter the name of the business you have interacted with.
-* **Address**: Enter the physical address of the business.
-* **City**: Enter the city where the business is located.
-* **Zip**: Enter the zip code of the business location.
-* **Phone**: Enter the business phone number (if available).
-* **Email**: Enter your contact email address (if you want to receive a response).
-* **Rating**: Rate your experience with the business (Excellent, Good, Average, Poor, or Terrible).
-* **Review Date**: Choose the date you visited the business.
-* **Review Time**: Select the time you visited the business.
-* **Comments**: Share any comments or feedback you have about your experience.
-* **Rating 2**: If you have a different experience with the same business, rate it again (Excellent, Good, Average, Poor, or Terrible).
-* **Comments 2**: Add any additional comments or feedback about your second experience.
+* **Business Name** (`business_name`, text, required): Exact name as it appears on the storefront or website.
+* **Business Address** (`address`, text, optional): Street address of the location you visited.
+* **City** (`city`, text, required): City of the business.
+* **ZIP Code** (`zip`, text, optional): Postal code — useful when a business has multiple locations.
+* **Visit Date** (`visit_date`, date, required): When you visited; helps the business match your review to staffing or events.
+* **Your Email (Optional)** (`email`, email, optional): Only for follow-up — never published.
+* **Overall Rating** (`review_rating`, select_one, required): Excellent to Terrible.
+* **Service Rating** (`service_rating`, select_one, optional): Separate rating for staff service.
+* **What Did You Like Most?** (`aspects_liked`, select_multiple, optional): Friendly Staff, Clean Space, Value, Fast Service, or Quality.
+* **Your Review** (`review_comments`, text, required): A few sentences on what stood out and what could be better — specifics are most useful.
+* **Would You Recommend This Business?** (`would_recommend`, select_one, optional): From Definitely to Definitely Not.
+* **Consent to Publish** (`consent_to_publish`, select_one, optional): Whether your review may be shared publicly without your email.
 
-## Tips
-* Be honest and accurate when filling out this form.
-* Use the correct format for dates (e.g., MM/DD/YYYY).
-* If you have multiple experiences with the same business, please use the "Comments 2" field to provide separate feedback for each experience.
-* If you want to receive a response from the business, please enter a valid email address in the "Email" field.
+## Before Publishing
+Only solicit reviews for genuine visits — never incentivize five-star ratings or filter out negative feedback, and honor the reviewer's publish consent. Moderate reviews for profanity or personal data before publishing, and do not display reviewer emails. Make clear how long reviews are retained and how a reviewer can request removal of their submission.

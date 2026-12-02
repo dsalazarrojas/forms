@@ -1,29 +1,28 @@
-# e_slam_book - Help Guide
+# E-Slam Book Memories Form - Help Guide
+
 ## Purpose
-The e_slam_book form is designed to collect information about events and activities from various departments within an educational institution. This includes details such as contact person, event name, date, time, location, description, and more.
+This e-slam book collects memories and contact details from graduating students and alumni who want to stay connected after leaving the institution. It is used by students to share a favorite campus memory and a message for juniors, and by alumni coordinators to compile a shared keepsake. The form captures contact preferences so classmates know how to reach each other.
 
 ## How To Complete This Form
-1. Fill out all required fields, denoted by *asterisks.
-2. Enter the contact person and their contact number (if applicable).
-3. Choose the event name from the options.
-4. Select the event date using the date input field.
-5. If applicable, select the event time using the time input field.
-6. Enter a brief description of the event.
-7. Select the location from the options.
-8. If applicable, enter the email address of the contact person.
-9. Enter any additional notes about the event.
-10. Select the submitter from the options.
+1. Enter your name, batch or graduation year, and optional nickname and department.
+2. Share your favorite campus memory and an optional message to juniors.
+3. Provide an email or phone only if you are comfortable being contacted, choose how you would like to stay in touch, and confirm whether your entry may be shared.
 
 ## Field-by-Field Explanation
+* **Your Name** (`your_name`, text, required): Your full name as you would like it to appear in the slam book.
+* **Nickname** (`nickname`, text, optional): The name your friends called you on campus.
+* **Email Address** (`email`, email, optional): An email where classmates can reach you — leave blank if you prefer not to share.
+* **Phone Number** (`phone`, text, optional): A contact number you are comfortable sharing.
+* **Batch or Graduation Year** (`batch_year`, text, required): Your batch or graduating year, for example 2024.
+* **Department or Course** (`department`, text, optional): Your department, major, or course of study.
+* **Favorite Campus Memory** (`favorite_memory`, text, required): A memorable moment from your time at the institution.
+* **Message to Juniors** (`message_to_juniors`, text, optional): Advice or a note for future students.
+* **How Would You Like to Stay in Touch?** (`friendship_type`, select_one, optional): Whether you prefer email, phone, social media, or reunion events only.
+* **Share My Entry in the Alumni Slam Book** (`share_consent`, select_one, required): Confirm whether organizers may share your entry with the alumni community.
 
-* **Form ID 1** (`form_id_1`, number, required): This field is used to uniquely identify the form. Please enter a unique number.
-* **Contact Person** (`contact_person`, text, required): Enter the name and title/position of the person responsible for the event.
-* **Contact Number** (`contact_number`, text, optional): If applicable, enter the contact person's phone number.
-* **Event Name** (`event_name`, select_one, required): Choose the name of the event from the options.
-* **Event Date** (`event_date`, date, required): Select the date of the event using the calendar input field.
-* **Event Time** (`event_time`, time, optional): If applicable, select the time of the event using the clock input field.
-* **Description** (`description`, text, required): Enter a brief description of the event.
-* **Location** (`location`, select_multiple, required): Select all applicable locations related to the event.
-* **Email** (`email`, email, optional): If applicable, enter the contact person's email address.
-* **Notes** (`notes`, note, optional): Enter any additional notes about the event.
-* **Submitter** (`submitter`, select_one, required): Select the person or department responsible for submitting the form.
+## Before Publishing
+Review the batch year and department options to match the programs at your institution and remove any placeholder examples before going live. Treat contact details as personal data — store submissions in a restricted alumni system, share entries only with consent, and let respondents update or remove their information later. This is a community keepsake, not an official academic record, so do not present it as a credential or directory.
+
+## Tips
+* Keep your memory and message concise so the compiled book is easy to read.
+* Double-check your contact details before submitting if you want classmates to be able to reach you.

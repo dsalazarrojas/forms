@@ -1,81 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: radio_jingle_tournament_entry_form
+    title: Radio Jingle Tournament Entry Form
     pages:
     - id: 1
-      name: title
-      label: Radio Jingle Tournament Entry Form
-      hint: null
+      name: entrant_full_name
+      label: Entrant Full Name
+      hint: The person we will contact about this entry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Contest Entry Forms
-      - Other
-      required: false
+      name: email_address
+      label: Email Address
+      hint: Used for entry confirmation and judge feedback.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: description
-      label: Description
-      hint: Briefly describe your jingle entry
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Only needed if you want a call about finalist rounds.
       type: text
       options: []
       required: false
     - id: 4
-      name: required_category
-      label: Is this a required entry form?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: act_or_group_name
+      label: Act or Group Name
+      hint: Optional. If you are entering as a band, team, or studio, give the name that should appear in the program.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: jingle_title
+      label: Jingle Title
+      hint: The name of your jingle as it should appear in the competition listings.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: jingle_category
+      label: Jingle Category
+      hint: Pick the category your jingle was written for.
       type: select_one
       options:
-      - chatjimmy
-      - Other
-      required: false
+      - Retail or Local Business
+      - Food and Beverage
+      - Public Service Announcement
+      - Sports or Live Event
+      - Holiday or Seasonal
+      - Open Category
+      required: true
+    - id: 7
+      name: jingle_length
+      label: Jingle Length
+      hint: Total running time of your submitted audio.
+      type: select_one
+      options:
+      - Up to 15 seconds
+      - 16 to 30 seconds
+      - 31 to 60 seconds
+      required: true
+    - id: 8
+      name: audio_file_link
+      label: Audio File Link or File Name
+      hint: Paste a link to your MP3 or WAV file, or the exact file name if you were given an upload location. Files over 10 MB should be sent as a link.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: output_filename
-      label: Output File Name
-      hint: null
+      name: lyrics_or_script
+      label: Lyrics or Script
+      hint: Optional but recommended. Paste the words so judges can follow along while listening.
       type: text
       options: []
       required: false
     - id: 10
-      name: created_by
-      label: Created By
-      hint: null
+      name: creation_credits
+      label: Creation Credits
+      hint: Names of everyone who wrote, composed, performed, or produced this jingle, one per line.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: production_tools_used
+      label: Production Tools Used
+      hint: List any software, sampling libraries, or AI tools used to create the audio. Honest disclosure keeps your entry eligible.
       type: text
       options: []
       required: false
+    - id: 12
+      name: rights_confirmation
+      label: Rights Confirmation
+      hint: Confirm before submitting.
+      type: select_one
+      options:
+      - I own or have licensed all music, lyrics, and recordings in this entry, including any broadcast use by the tournament
+      required: true

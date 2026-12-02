@@ -6,52 +6,52 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the entrant's first name as it should appear on prize paperwork.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the entrant's last name as it should appear on prize paperwork.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: This is how we'll notify you if you win. Double-check the spelling.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: company
       label: Company
-      hint: null
+      hint: Optional. Add your organization's name only if you're entering on behalf of a business.
       type: text
       options: []
       required: false
     - id: 5
       name: phone
       label: Phone
-      hint: null
+      hint: Optional. Add a number only if you're comfortable being reached by phone as a backup to email.
       type: text
       options: []
       required: false
     - id: 6
       name: product_interested_in
-      label: Product Interested In
-      hint: null
+      label: Product of Interest
+      hint: Choose the package you'd most like to win. This doesn't affect your chances.
       type: select_one
       options:
-      - Product A
-      - Product B
-      - Product C
+      - Standard package
+      - Premium package
+      - Premium package with accessories
       required: true
     - id: 7
       name: social_media
-      label: Social Media
-      hint: null
+      label: Where do you follow us?
+      hint: Select every platform where you follow the brand.
       type: select_multiple
       options:
       - Twitter
@@ -60,33 +60,34 @@ inputSchema:
       required: false
     - id: 8
       name: how_did_you_hear
-      label: How did you hear
-      hint: null
+      label: How did you hear about this giveaway?
+      hint: Choose the channel that first told you about the promotion.
       type: select_one
       options:
       - Friend
       - Online Ad
       - Social Media
-      - Word of mouth
+      - Email
+      - Other
       required: false
     - id: 9
       name: why_entry
-      label: Why entering
-      hint: null
+      label: Why do you want to win?
+      hint: Optional. Tell us in a sentence or two why you're entering.
       type: text
       options: []
       required: false
     - id: 10
       name: comments
       label: Comments
-      hint: null
+      hint: Optional. Add any questions or notes for the giveaway organizer.
       type: text
       options: []
       required: false
     - id: 11
       name: agreement
-      label: Agreement
-      hint: null
+      label: Official Rules Agreement
+      hint: You must agree to the official rules to be eligible for the drawing.
       type: select_one
       options:
       - I agree
@@ -94,10 +95,10 @@ inputSchema:
       required: true
     - id: 12
       name: entry_terms
-      label: Entry Terms
-      hint: null
-      type: select_multiple
+      label: May We Contact You About Future Promotions?
+      hint: Say whether the organizer may email you about future giveaways and offers.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false

@@ -4,207 +4,119 @@ inputSchema:
     title: Web Theme Order Form
     pages:
     - id: 1
-      name: web_theme_order_form
-      label: Web Theme Order Form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: theme_type
-      label: theme-type
-      hint: null
+      label: Theme Type
+      hint: Choose the type of website the theme will be used for.
       type: select_one
       options:
-      - theme-1
-      - theme-2
-      - theme-3
-      required: false
+      - Business
+      - Portfolio
+      - E-commerce
+      - Blog
+      - Landing Page
+      required: true
+    - id: 2
+      name: design_style
+      label: Design Style
+      hint: Pick the overall visual style you have in mind.
+      type: select_one
+      options:
+      - Modern
+      - Minimalist
+      - Classic
+      - Bold
+      - Hand-drawn
+      required: true
     - id: 3
       name: color_scheme
-      label: color-scheme
-      hint: null
+      label: Color Scheme
+      hint: Select the colors or moods you want in the theme.
       type: select_multiple
       options:
-      - color-1
-      - color-2
-      - color-3
-      required: false
+      - Neutral (grays and white)
+      - Blue
+      - Green
+      - Red
+      - Purple
+      - Orange
+      - Dark mode
+      required: true
     - id: 4
-      name: theme_size
-      label: theme-size
-      hint: null
-      type: number
-      options: []
+      name: custom_elements
+      label: Custom Elements
+      hint: Select which features and sections you need included.
+      type: select_multiple
+      options:
+      - Contact form
+      - Photo gallery
+      - Online store
+      - Blog section
+      - Testimonials
+      - Social media links
+      - Newsletter signup
+      - Custom logo
       required: false
     - id: 5
-      name: custom_elements
-      label: custom-elements
-      hint: null
-      type: select_multiple
-      options:
-      - element-1
-      - element-2
-      - element-3
-      required: false
-    - id: 6
-      name: design_style
-      label: design-style
-      hint: null
+      name: number_of_pages
+      label: Number of Pages
+      hint: Roughly how many pages should the theme support?
       type: select_one
       options:
-      - style-1
-      - style-2
-      - style-3
-      required: false
-    - id: 7
-      name: custom_design
-      label: custom-design
-      hint: null
+      - 1 to 3 pages
+      - 4 to 7 pages
+      - 8 to 15 pages
+      - More than 15 pages
+      required: true
+    - id: 6
+      name: custom_design_requests
+      label: Custom Design Requests
+      hint: Describe any custom layouts, features, or design ideas you want included.
       type: text
       options: []
       required: false
+    - id: 7
+      name: customer_name
+      label: Your Name
+      hint: Enter your name so the designer knows who to address.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: web_designer_email
-      label: web-designer-email
-      hint: null
+      name: customer_email
+      label: Your Email
+      hint: Enter the email where the designer can send quotes and drafts.
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
-      name: web_designer_phone
-      label: web-designer-phone
-      hint: null
+      name: customer_phone
+      label: Your Phone
+      hint: Optional — add a phone number if you prefer to be contacted that way.
       type: text
       options: []
       required: false
     - id: 10
-      name: web_designer_name
-      label: web-designer-name
-      hint: null
-      type: text
+      name: project_deadline
+      label: Project Deadline
+      hint: Select the date you need the theme ready by, if you have one.
+      type: date
       options: []
       required: false
     - id: 11
-      name: custom_message
-      label: custom-message
-      hint: null
-      type: text
-      options: []
+      name: budget_range
+      label: Budget Range
+      hint: Optional — helps the designer propose a plan that fits.
+      type: select_one
+      options:
+      - Under $500
+      - $500 to $1,000
+      - $1,000 to $2,500
+      - Over $2,500
       required: false
     - id: 12
-      name: custom_message
-      label: custom-message-2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: theme_size
-      label: theme-size-2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: color_scheme
-      label: color-scheme-2
-      hint: null
-      type: select_multiple
-      options:
-      - color-1
-      - color-2
-      - color-3
-      required: false
-    - id: 15
-      name: custom_elements
-      label: custom-elements-2
-      hint: null
-      type: select_multiple
-      options:
-      - element-1
-      - element-2
-      - element-3
-      required: false
-    - id: 16
-      name: design_style
-      label: design-style-2
-      hint: null
-      type: select_one
-      options:
-      - style-1
-      - style-2
-      - style-3
-      required: false
-    - id: 17
-      name: web_designer_email
-      label: web-designer-email-2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: web_designer_phone
-      label: web-designer-phone-2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: web_designer_name
-      label: web-designer-name-2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: custom_message
-      label: custom-message-3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: theme_size
-      label: theme-size-3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: color_scheme
-      label: color-scheme-3
-      hint: null
-      type: select_multiple
-      options:
-      - color-1
-      - color-2
-      - color-3
-      required: false
-    - id: 23
-      name: custom_elements
-      label: custom-elements-3
-      hint: null
-      type: select_multiple
-      options:
-      - element-1
-      - element-2
-      - element-3
-      required: false
-    - id: 24
-      name: design_style
-      label: design-style-3
-      hint: null
-      type: select_one
-      options:
-      - style-1
-      - style-2
-      - style-3
-      required: false
-    - id: 25
-      name: custom_message
-      label: custom-message-4
-      hint: null
+      name: additional_message
+      label: Additional Message
+      hint: Add anything else the designer should know about your project.
       type: text
       options: []
       required: false

@@ -1,38 +1,32 @@
-# order_confirmation_email_issue_report_form - Help Guide
+# Order Confirmation Email Issue Report - Help Guide
+
 ## Purpose
-The "order_confirmation_email_issue_report_form" is used to report issues with order confirmation emails sent to customers. This form helps support agents track and resolve problems with these emails.
+Support agents use this form to log and track problems customers report with order confirmation emails - messages that never arrived, arrived late, bounced, or contained wrong details. Each submission records the affected order, the customer's contact information, and what went wrong, so patterns like delivery-provider outages become visible across cases. The status and follow-up fields let the team hand a case between agents without losing its history.
 
 ## How To Complete This Form
-To report an issue with an order confirmation email, follow these steps:
-
-1. Enter the unique form ID (`form_id`) to associate the report with the correct order.
-2. Describe the issue with the order confirmation email (`order_details`).
-3. Enter the email address associated with the issue (`email_address`).
-4. Explain the issue in detail (`email_issue_description`).
-5. Provide the customer's name (`customer_name`).
-6. Select the current status of the order (`order_status`).
-7. Enter the email address of the support team member or agent who will follow up on the issue (`support_email`).
-8. Choose the follow-up actions to take on the issue (`follow_up_action`).
-9. Provide any additional follow-up details (`follow_up_details`, optional).
-10. Enter any relevant notes or comments about the issue (`notes`).
-11. Confirm who submitted the report (`submitted_by`).
+1. Enter the order number exactly as it appears on the receipt or account page.
+2. Summarize what the customer ordered if it helps identify the order.
+3. Add the customer's email address - the one that should have received the confirmation.
+4. Describe the issue precisely, including any bounce-back message you have.
+5. Enter the customer's name and pick the current case status.
+6. Fill in your own email as the handling agent and choose the planned follow-up actions.
+7. Add follow-up notes if timing or commitments matter, then submit under your own name.
 
 ## Field-by-Field Explanation
+* **Order Number** (`order_number`, text, required): The exact order reference from the receipt or account page.
+* **What Did the Customer Order?** (`order_details`, text, optional): Items, quantities, and total, useful when the order number is ambiguous.
+* **Customer's Email Address** (`email_address`, email, required): The address that should have received the confirmation email.
+* **Issue Description** (`email_issue_description`, text, required): No arrival, late arrival, wrong details, bounce, or spam-folder delivery - with specifics.
+* **Customer Name** (`customer_name`, text, required): Who this report is filed on behalf of.
+* **Current Case Status** (`order_status`, select one, required): Open, Pending, Waiting on Customer, Escalated, or Closed.
+* **Handling Agent's Email** (`support_email`, email, required): The support team member accountable for follow-up.
+* **Planned Follow-Up Actions** (`follow_up_action`, multiple choice, required): Send a follow-up email, call the customer, assign to another agent, close the case.
+* **Follow-Up Notes** (`follow_up_details`, text, optional): Timing, promises made, or triggers for the next step.
+* **Before You Submit** (`note`, note): Reminder to check for duplicate cases and attach bounce/screenshot details to the description.
+* **Reported By** (`submitted_by`, text, required): Name of the person logging the report.
 
-* **Form ID (`form_id`, required, number):** A unique identifier for the order.
-* **Order Details (`order_details`, optional, text):** Describe the issue with the order confirmation email.
-* **Email Address (`email_address`, required, email):** The email address associated with the issue.
-* **Email Issue Description (`email_issue_description`, required, text):** Explain the issue in detail.
-* **Customer Name (`customer_name`, required, text):** The customer's name.
-* **Order Status (`order_status`, required, select_one):** Select the current status of the order.
-* **Support Email (`support_email`, required, email):** Enter the email address of the support team member or agent who will follow up on the issue.
-* **Follow-up Action (`follow_up_action`, required, select_multiple):** Choose the follow-up actions to take on the issue.
-* **Follow-up Details (`follow_up_details`, optional, text):** Provide any additional follow-up details.
-* **Notes (`notes`, required, note):** Enter any relevant notes or comments about the issue.
-* **Submitted By (`submitted_by`, required, text):** Confirm who submitted the report.
-
-## Tips
-* Be as detailed as possible when describing the issue in the `email_issue_description` and `follow_up_details` fields.
-* Ensure that you're not duplicating a previously reported issue.
-* If the issue has already been resolved, please select "Closed" as the order status.
-* If you have any further questions or concerns, please contact the support team.
+## Before publishing
+- Connect submissions to your ticketing system and search by order number before creating a new case, so repeat failures on one order are linked rather than duplicated.
+- Never ask customers to enter card numbers or full payment details in this form; the order number alone identifies the purchase.
+- Link to your "check your spam folder" and "resend confirmation" self-help articles at the point where customers reach this form, to cut avoidable tickets.
+- Decide how long customer email addresses are kept in these reports and state the retention period in your privacy notice before launch.

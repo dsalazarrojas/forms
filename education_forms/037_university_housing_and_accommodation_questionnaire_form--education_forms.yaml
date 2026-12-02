@@ -1,58 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: university_housing_and_accommodation_questionnaire_form
+    title: University Housing and Accommodation Questionnaire
     pages:
     - id: 1
-      name: student_personal_data
-      label: Student Personal Data
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as it appears on your university registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: student_housing_status
-      label: Student Housing Status
-      hint: null
+      name: student_id
+      label: Student ID Number
+      hint: Your university student ID, e.g. from your enrolment letter or ID card.
       type: text
       options: []
       required: false
     - id: 3
-      name: accommodation_type
-      label: Accommodation Type
-      hint: null
+      name: university_email
+      label: University Email Address
+      hint: We use this only to follow up on your housing responses.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: current_housing_status
+      label: Current Housing Status
+      hint: Pick the option that best describes where you are living right now.
       type: select_one
       options:
-      - Apartment
-      - Flat
+      - University hall of residence
+      - University-owned apartment
+      - Private rented housing
+      - Living with family or relatives
+      - Property you or your family own
+      - Temporary or short-stay accommodation
       - Other
-      - Single room
-      required: false
-    - id: 4
-      name: accommodation_address
-      label: Accommodation Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: accommodation_postal_code
-      label: Accommodation Postal Code
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: accommodation_type
+      label: Primary Accommodation Type
+      hint: The kind of place you live in for most of the year.
+      type: select_one
+      options:
+      - University hall of residence
+      - Shared apartment or flat
+      - Studio apartment
+      - Single room in a shared house
+      - Whole house or apartment
+      - Homestay with a host family
+      - Other
+      required: true
     - id: 6
-      name: accommodation_city
-      label: Accommodation City
-      hint: null
+      name: accommodation_address
+      label: Street Address
+      hint: Street name and number of your primary accommodation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
+      name: accommodation_postal_code
+      label: Postal Code
+      hint: Include letters and numbers exactly as written, e.g. SW1A 1AA.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: accommodation_city
+      label: City or Town
+      hint: The city or town where your primary accommodation is located.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: accommodation_country
-      label: Accommodation Country
-      hint: null
+      label: Country
+      hint: Where your primary accommodation is located.
       type: select_one
       options:
       - England
@@ -60,143 +84,76 @@ inputSchema:
       - Scotland
       - Ireland
       - France
-      required: false
-    - id: 8
-      name: accommodation_phone
-      label: Accommodation Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: accommodation_email
-      label: Accommodation Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      - Other
+      required: true
     - id: 10
-      name: accommodation_note
-      label: Accommodation Note
-      hint: null
-      type: note
+      name: accommodation_phone
+      label: Contact Phone at This Address
+      hint: Optional. A phone number that reaches you at this address, with country code.
+      type: text
       options: []
       required: false
     - id: 11
-      name: accommodation_other
-      label: Other Accommodation
-      hint: null
-      type: text
+      name: accommodation_provider_email
+      label: Landlord or Provider Email
+      hint: Optional. Email for your landlord, residence office, or hosting service, if you have one.
+      type: email
       options: []
       required: false
     - id: 12
-      name: accommodation_type_2
-      label: Accommodation Type 2
-      hint: null
-      type: select_one
-      options:
-      - Apartment
-      - Flat
-      - Other
-      - Single room
+      name: accommodation_note
+      label: Previous Address Section
+      hint: If you have moved within the last 12 months, answer the next questions about your previous address. Skip them if you have not moved.
+      type: note
+      options: []
       required: false
     - id: 13
-      name: accommodation_address_2
-      label: Accommodation Address 2
-      hint: null
+      name: accommodation_other
+      label: Describe Your Accommodation If You Selected Other
+      hint: One or two sentences is enough, e.g. "houseboat" or "university-affiliated hostel".
       type: text
       options: []
       required: false
     - id: 14
-      name: accommodation_postal_code_2
-      label: Accommodation Postal Code 2
-      hint: null
-      type: number
-      options: []
+      name: previous_accommodation_type
+      label: Previous Accommodation Type
+      hint: What kind of place you lived in before your current home.
+      type: select_one
+      options:
+      - University hall of residence
+      - Shared apartment or flat
+      - Studio apartment
+      - Single room in a shared house
+      - Whole house or apartment
+      - Homestay with a host family
+      - Family home
+      - Other
       required: false
     - id: 15
-      name: accommodation_city_2
-      label: Accommodation City 2
-      hint: null
+      name: previous_accommodation_address
+      label: Previous Street Address
+      hint: Street name and number of your previous address.
       type: text
       options: []
       required: false
     - id: 16
-      name: accommodation_country_2
-      label: Accommodation Country 2
-      hint: null
-      type: select_one
-      options:
-      - England
-      - Wales
-      - Scotland
-      - Ireland
-      - France
+      name: previous_accommodation_postal_code
+      label: Previous Postal Code
+      hint: Include letters and numbers exactly as written.
+      type: text
+      options: []
       required: false
     - id: 17
-      name: accommodation_phone_2
-      label: Accommodation Phone 2
-      hint: null
+      name: previous_accommodation_city
+      label: Previous City or Town
+      hint: The city or town of your previous address.
       type: text
       options: []
       required: false
     - id: 18
-      name: accommodation_email_2
-      label: Accommodation Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: accommodation_note_2
-      label: Accommodation Note 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: accommodation_other_2
-      label: Other Accommodation 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: accommodation_type_3
-      label: Accommodation Type 3
-      hint: null
-      type: select_one
-      options:
-      - Apartment
-      - Flat
-      - Other
-      - Single room
-      required: false
-    - id: 22
-      name: accommodation_address_3
-      label: Accommodation Address 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: accommodation_postal_code_3
-      label: Accommodation Postal Code 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: accommodation_city_3
-      label: Accommodation City 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: accommodation_country_3
-      label: Accommodation Country 3
-      hint: null
+      name: previous_accommodation_country
+      label: Previous Country
+      hint: Where your previous address was located.
       type: select_one
       options:
       - England
@@ -204,32 +161,94 @@ inputSchema:
       - Scotland
       - Ireland
       - France
+      - Other
+      required: false
+    - id: 19
+      name: previous_accommodation_dates
+      label: Dates You Lived at Your Previous Address
+      hint: Approximate dates are fine, e.g. "Sep 2024 to Jun 2025".
+      type: text
+      options: []
+      required: false
+    - id: 20
+      name: previous_accommodation_reason_for_leaving
+      label: Why You Left Your Previous Address
+      hint: Optional. For example, end of tenancy, cost, distance from campus, or wanting more space.
+      type: text
+      options: []
+      required: false
+    - id: 21
+      name: second_address_section_note
+      label: Second Address Section
+      hint: Answer the next questions only if you regularly keep a second address, such as a term-time address plus a family home.
+      type: note
+      options: []
+      required: false
+    - id: 22
+      name: previous_accommodation_comments
+      label: Anything Else About Your Previous Accommodation
+      hint: Optional. Anything the housing office should know about that address.
+      type: text
+      options: []
+      required: false
+    - id: 23
+      name: second_address_type
+      label: Second Address Type
+      hint: What kind of place your second address is.
+      type: select_one
+      options:
+      - Family home
+      - Shared apartment or flat
+      - Studio apartment
+      - Single room in a shared house
+      - Whole house or apartment
+      - Other
+      required: false
+    - id: 24
+      name: second_address_street
+      label: Second Address Street
+      hint: Street name and number of your second address.
+      type: text
+      options: []
+      required: false
+    - id: 25
+      name: second_address_postal_code
+      label: Second Address Postal Code
+      hint: Include letters and numbers exactly as written.
+      type: text
+      options: []
       required: false
     - id: 26
-      name: accommodation_phone_3
-      label: Accommodation Phone 3
-      hint: null
+      name: second_address_city
+      label: Second Address City or Town
+      hint: The city or town of your second address.
       type: text
       options: []
       required: false
     - id: 27
-      name: accommodation_email_3
-      label: Accommodation Email 3
-      hint: null
-      type: email
-      options: []
+      name: second_address_country
+      label: Second Address Country
+      hint: Where your second address is located.
+      type: select_one
+      options:
+      - England
+      - Wales
+      - Scotland
+      - Ireland
+      - France
+      - Other
       required: false
     - id: 28
-      name: accommodation_note_3
-      label: Accommodation Note 3
-      hint: null
-      type: note
+      name: second_address_months_per_year
+      label: Months Per Year at Your Second Address
+      hint: Roughly how many months a year you stay there, e.g. "3 (summer)".
+      type: text
       options: []
       required: false
     - id: 29
-      name: accommodation_other_3
-      label: Other Accommodation 3
-      hint: null
+      name: additional_housing_comments
+      label: Anything Else About Your Housing Situation
+      hint: Optional. Share anything else that would help the housing office understand your situation.
       type: text
       options: []
       required: false

@@ -1,40 +1,29 @@
-# sustainability_policy_review_request_form - Help Guide
+# Sustainability Policy Review Request Form - Help Guide
+
 ## Purpose
-The sustainability policy review request form is designed to collect information for requesting a review of a sustainability policy. This form helps ensure that all necessary details are captured to facilitate the review process.
+Use this form to request a structured review of a sustainability, environmental, carbon-reduction, or green procurement policy. It is designed for sustainability officers, compliance leads, and department managers who need documented feedback before a policy is approved, renewed, or published. The form captures who is submitting the request, which policy and document are in scope, what type of review is needed, and when you need the findings back.
 
 ## How To Complete This Form
-
-1. Enter the **Organization Name**, which is the name of the organization requesting the review.
-2. Select the **Policy Type**, which indicates the type of policy being reviewed (e.g., Green Policy, Sustainability Policy, Carbon Policy, Environmental Policy).
-3. Provide the **Document Link**, which is an optional field for uploading or linking the relevant document.
-4. Set the **Priority Level**, which indicates the urgency of the review (required field).
-5. Select the **Deadline**, which is the date by which the review is expected to be completed (optional field).
-6. Enter the **Contact Name**, which is the name of the person contacting us (optional field).
-7. Select the **Department**, which is the department responsible for the policy (required field).
-8. Choose the **Document Type**, which indicates the type of document being reviewed (e.g., Sustainability Report, Policy Document, Compliance Report).
-9. Select the **Policy Status**, which indicates the current status of the policy (required field).
-10. Set the **Review Request Type**, which indicates the type of review requested (e.g., Review and Update, New Request, Revision).
-11. Enter the **Review Request Reason**, which is an optional field for additional information.
-12. Enter the **Document Description**, which is an optional field for further explanation (field).
-13. Enter the **Document Link URL**, which is an optional field for uploading or linking the document.
-14. Select the **Form Comments**, which is an optional field for adding additional comments (field).
+1. Enter your organization and contact details so the review team can send findings and ask clarifying questions.
+2. Select the responsible department, policy type, document type, current policy status, and the kind of review you are requesting.
+3. Set the priority level and dates, then describe any specific focus areas and paste a link to the supporting document if one exists.
 
 ## Field-by-Field Explanation
+* **Organization Name** (`Organization Name`, text, required): Full legal name of the organization requesting the review.
+* **Contact Person** (`Contact Person`, text, required): Person submitting the request who can answer follow-up questions.
+* **Contact Email** (`Contact Email`, email, required): Work email for status updates and delivery of the review outcome.
+* **Contact Phone** (`Contact Phone`, text, optional): Direct phone number for urgent clarifications.
+* **Responsible Department** (`Responsible Department`, select one, required): Department that owns the policy and will implement recommendations — e.g., Sustainability, Operations, Finance, Marketing, Human Resources, or Compliance.
+* **Policy Type** (`Policy Type`, select one, required): Category of the policy under review.
+* **Document Type** (`Document Type`, select one, required): Format of the material submitted (policy document, sustainability report, compliance report, or supporting evidence).
+* **Current Policy Status** (`Current Policy Status`, select one, required): Lifecycle stage of the policy today (Active, Draft, Pending Review, or Inactive).
+* **Review Type Requested** (`Review Type Requested`, select one, required): Whether this is an initial review, scheduled update, revision after feedback, or a new policy request.
+* **Priority Level** (`Priority Level`, select one, required): Urgency of the request (Low, Medium, High, Urgent).
+* **Request Date** (`Request Date`, date, required): Date you are submitting the request.
+* **Requested Completion Date** (`Requested Completion Date`, date, optional): Target date for receiving findings; leave blank if flexible.
+* **What Should the Review Focus On?** (`What Should the Review Focus On?`, text, optional): Specific questions, risks, or goals reviewers should prioritize.
+* **Supporting Document Link** (`Supporting Document Link`, text, optional): Shareable link to the policy file if stored externally.
+* **Additional Comments** (`Additional Comments`, text, optional): Any other context the review team should know.
 
-* **Organization Name** (`Organization Name`, text, required): Enter the name of the organization requesting the review.
-* **Policy Type** (`Policy Type`, select one, required): Select the type of policy being reviewed (e.g., Green Policy, Sustainability Policy, Carbon Policy, Environmental Policy).
-* **Document Link** (`Document Link`, note, optional): Upload or link the relevant document.
-* **Priority** (`Priority`, number, required): Set the priority level of the review (e.g., 1, 2, 3).
-* **Deadline** (`Deadline`, date, optional): Enter the date by which the review is expected to be completed.
-* **Contact Name** (`Contact Name`, text, optional): Enter the name of the person contacting us.
-* **Department** (`Department`, select multiple, required): Select the department responsible for the policy (e.g., Marketing, Finance, Operations, HR).
-* **Document Type** (`Document Type`, select one, required): Choose the type of document being reviewed (e.g., Sustainability Report, Policy Document, Compliance Report).
-* **Policy Status** (`Policy Status`, select multiple, required): Select the current status of the policy (e.g., Active, Inactive, Pending Review).
-* **Review Request Type** (`Review Request Type`, select multiple, required): Select the type of review requested (e.g., Review and Update, New Request, Revision).
-* **Review Request Reason** (`Review Request Reason`, text, optional): Enter the reason for the review request.
-* **Document Description** (`Document Description`, note, optional): Enter a further explanation of the document.
-* **Document Link URL** (`Document Link URL`, note, optional): Upload or link the document.
-* **Policy Status** (`Policy Status`, select multiple, required): Select the current status of the policy.
-* **Review Request** (`Review Request`, note, optional): Add any additional review requests.
-* **Note** (`Note`, select multiple, required): Select whether the review request is true or false.
-* **Form Comments** (`Form Comments`, text, optional): Add any additional comments.
+## Before Publishing
+This form collects a review request; it does not certify that a policy meets any environmental, sustainability, or regulatory standard. Do not add language promising compliance with ISO 14001, GRI, SASB, or local environmental regulations — a completed submission is only an internal request, and adequacy must be judged by qualified reviewers against the standards that actually apply to your organization. If you link to policy documents, ensure the link destination respects access controls and that personal data in the submission is stored with appropriate retention and access limits. Confirm the priority definitions and who has authority to approve policy changes before you publish.

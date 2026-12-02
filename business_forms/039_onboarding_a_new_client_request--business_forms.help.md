@@ -1,41 +1,30 @@
-# onboarding_a_new_client_request - Help Guide
+# New Client Onboarding Request - Help Guide
+
 ## Purpose
-The "onboarding_a_new_client_request" form is used to onboard a new client to the system. This form collects client information, onboarding details, and assignee details for new client requests.
+This form captures the core details needed to kick off onboarding for a new client. Sales, account management, and operations teams use it to collect client identity, contact information, services requested, and timeline so the right owner can be assigned and the onboarding plan started.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Click on the "Submit" button to start filling out the form.
-2. Select the relevant information in each field as described below.
+1. Enter the client or company name and the primary contact's name, email, and phone.
+2. Describe the industry, services requested, and the primary goal of the engagement, plus the desired start date and account size.
+3. Flag priority, note any internal owner if already assigned, and add any special requirements before submitting.
 
 ## Field-by-Field Explanation
-
-* **New Client Request Form** (`new_client_request_form`): Enter a brief description of the new client request.
-* **Client Name** (`client_name`): Enter the name of the new client.
-* **Client Email** (`client_email`): Enter the email address of the new client.
-* **Client Phone** (`client_phone`): Enter the phone number of the new client.
-* **Onboarding Date** (`onboarding_date`): Select the date of the new client onboarding.
-* **Onboarding Time** (`onboarding_time`): Select the time of the new client onboarding.
-* **Onboarding Address** (`onboarding_address`): Enter the onboarding address of the new client.
-* **Onboarding Notes** (`onboarding_notes`): Enter any notes related to the new client onboarding.
-* **Status** (`onboarding_status`): Select the current status of the new client (Active or Inactive).
-* **Status Note** (`onboarding_status_note`): Enter any additional notes for the status selected.
-* **Assigned To** (`assigned_to`): Enter the name of the assignee who will handle the new client request.
-* **Assigned Tool** (`assigned_tool`): Enter the tool assigned to the new client request.
-* **Assigned Date** (`assigned_date`): Select the date when the new client request was assigned.
-* **Onboarding User** (`onboarding_user`): Select the user who will be handling the new client onboarding (Chatjimmy or Other).
-* **User Note** (`onboarding_user_note`): Enter any notes related to the user handling the new client onboarding.
-* **New Client Request Form Note** (`new_client_request_form_note`): Enter any additional notes for the new client request form.
-* **Onboarding Form Version** (`onboarding_form_version`): Enter the version of the onboarding form being used.
-* **Client Form Data** (`client_form_data`): Enter any additional client form data.
-* **Onboarding Form Category** (`onboarding_form_category`): Select the category of the onboarding form (Business Forms or Other).
-* **Onboarding Form Description** (`onboarding_form_description`): Enter a description of the onboarding form.
-* **Onboarding Form Assigned Tool** (`onboarding_form_assigned_tool`): Enter the tool assigned to the onboarding form.
-* **Onboarding Form Output File** (`onboarding_form_output_file`): Enter the output file for the onboarding form.
+- **Company or Client Name** (`company_name`, text, required): Legal or commonly used business name for the new client.
+- **Primary Contact Name** (`primary_contact_name`, text, required): Decision-maker or main point of contact.
+- **Primary Contact Email** (`primary_contact_email`, email, required): Work email for onboarding communications.
+- **Primary Contact Phone** (`primary_contact_phone`, text, required): Phone where the contact can be reached during onboarding.
+- **Industry** (`industry`, select_one, optional): Technology, Professional Services, Retail and E-Commerce, Healthcare, Finance, Manufacturing, Education, Nonprofit, or Other.
+- **Services Requested** (`services_requested`, select_multiple, required): Consulting, Account Management, Implementation and Setup, Training, Ongoing Support, Marketing Services, Other — select all that apply.
+- **Primary Onboarding Goal** (`onboarding_goal`, text, required): One or two sentences about the outcome the client cares about most.
+- **Desired Start Date** (`desired_start_date`, date, required): Target date to begin onboarding.
+- **Expected Account Size** (`account_size`, select_one, optional): Small (1-10), Medium (11-50), Large (51-200), Enterprise (200+).
+- **Assigned Account Owner** (`assigned_owner`, text, optional): Internal owner if already known; leave blank if not yet assigned.
+- **Priority Level** (`priority`, select_one, required): Standard, High, or Urgent — use Urgent only for time-sensitive starts.
+- **Additional Notes** (`additional_notes`, text, optional): Referral source, contractual notes, or special requirements.
 
 ## Tips
+- Submit one request per client so each onboarding can be tracked separately.
+- If the desired start date has already passed, note the actual urgency in Additional Notes rather than backdating the field.
 
-* Make sure to fill in all required fields.
-* Use the correct format for dates and times.
-* Double-check the status and assigned user information.
-* If you're unsure about any field, contact your system administrator for assistance.
+## Before Publishing
+This is an internal intake form, not a contract — submitting it does not enroll the client or guarantee a start date. Route requests through a defined approval workflow, publish expected response and onboarding times, and limit notifications so client contact details are visible only to the assigned owner and operations staff. Keep the Services Requested and Industry lists aligned with your actual offerings, and include a privacy notice explaining retention and access for client data. Do not collect payment details or credentials on this form.

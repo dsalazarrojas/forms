@@ -1,101 +1,126 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
-    title: global_educator_interview_publication_consent_form
+    title: Educator Interview Publication Consent Form
     pages:
     - id: 1
-      name: title
-      label: Title
-      hint: null
+      name: educator_name
+      label: Educator full name
+      hint: Enter the full name of the educator being interviewed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
+      name: email
+      label: Email address
+      hint: Enter the email where consent confirmation should be sent.
+      type: email
       options: []
       required: true
     - id: 3
-      name: assigned_tool
-      label: Assigned Tool
-      hint: Select a tool from the list
-      type: select_one
-      options:
-      - Assigned Tool 1
-      - Assigned Tool 2
-      - Assigned Tool 3
-      required: false
-    - id: 4
-      name: prophets
-      label: Prophets
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
+      name: institution
+      label: School or institution
+      hint: Enter the school, university, or organization the educator represents, if applicable.
       type: text
       options: []
       required: false
-    - id: 7
-      name: date
-      label: Date
-      hint: null
+    - id: 4
+      name: interview_date
+      label: Interview date
+      hint: Choose the date the interview took place.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: category
-      label: Category
-      hint: Select a category
-      type: select_one
+      required: true
+    - id: 5
+      name: interview_format
+      label: Interview format
+      hint: Select every format in which the interview was or will be recorded.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: description
-      label: Description
-      hint: null
+      - Video recording
+      - Audio recording
+      - Written transcript
+      - Photography
+      required: true
+    - id: 6
+      name: publication_outlet
+      label: Intended publication
+      hint: Describe where the interview is intended to be published (journal, newsletter, website, event, etc.).
       type: text
       options: []
       required: true
-    - id: 11
-      name: submitted_by
-      label: Submitted By
-      hint: Select the person who submitted this form
+    - id: 7
+      name: consent_choice
+      label: Consent decision
+      hint: Choose whether the interview may be used for the publication described above.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: status
-      label: Status
-      hint: Select multiple statuses
+      - Yes, I consent to this use
+      - No, I do not consent
+      - I consent with conditions listed below
+      required: true
+    - id: 8
+      name: rights_granted
+      label: Uses permitted
+      hint: Select every use you are agreeing to.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Use my name and title
+      - Use edited excerpts of the interview
+      - Use the full interview
+      - Use photographs or recordings
+      - Use my responses in teaching or research
+      required: true
+    - id: 9
+      name: restrictions
+      label: Conditions or exclusions
+      hint: Describe any limits, exclusions, time frames, or edits you require.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: attribution_name
+      label: Credit name
+      hint: Enter the name to be credited if it differs from your full name.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: consent_duration
+      label: Consent duration
+      hint: Choose how long this consent should remain in effect.
+      type: select_one
+      options:
+      - One-time use only
+      - Ongoing use
+      - Until I revoke consent
+      required: false
+    - id: 12
+      name: signature_name
+      label: Name of person consenting
+      hint: Enter your full name as a typed signature.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: signature_date
+      label: Date of signature
+      hint: Choose the date this consent was given.
+      type: date
+      options: []
+      required: true
+    - id: 14
+      name: witness_name
+      label: Witness name
+      hint: Enter the name of a witness to the consent, if one is present.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: questions_contact
+      label: Questions contact
+      hint: Enter an email or phone number for questions about this consent.
+      type: text
+      options: []
       required: false

@@ -1,74 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: lease_agreement_billing_form
+    title: Lease Agreement Billing Record
     pages:
     - id: 1
       name: tenant_id
-      label: Tenant Id
-      hint: null
-      type: number
+      label: Tenant ID
+      hint: Account or tenant code from your property management system
+      type: text
       options: []
       required: true
     - id: 2
       name: unit_id
-      label: Unit Id
-      hint: null
-      type: number
+      label: Unit ID
+      hint: Building and unit identifier, e.g., B-204 or Apt 12B
+      type: text
       options: []
       required: true
     - id: 3
       name: landlord_name
-      label: Landlord Name
-      hint: Enter the landlord's name
+      label: Landlord or Management Company
+      hint: Legal name to appear on the billing record
       type: text
       options: []
       required: false
     - id: 4
       name: lease_start_date
       label: Lease Start Date
-      hint: The start date of the lease.
+      hint: First day of the lease term covered by this bill
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: lease_end_date
       label: Lease End Date
-      hint: The end date of the lease.
+      hint: Last day of the lease term
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: rent_amount
-      label: Rent Amount
-      hint: null
-      type: number
+      name: billing_period
+      label: Billing Period
+      hint: Period this invoice covers — e.g., June 2026
+      type: text
       options: []
       required: true
     - id: 7
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Cash
-      - Credit Card
-      - Check
+      name: rent_amount
+      label: Rent Amount Due
+      hint: Amount due for this period, numbers only
+      type: number
+      options: []
       required: true
     - id: 8
-      name: payment_status
-      label: Payment Status
-      hint: null
+      name: payment_method
+      label: Payment Method
+      hint: How this bill will be or was paid
       type: select_one
       options:
-      - Paid
-      - Partially Paid
-      - Unpaid
+      - Bank Transfer / ACH
+      - Credit Card
+      - Check
+      - Cash
+      - Online Portal
       required: true
     - id: 9
+      name: payment_status
+      label: Payment Status
+      hint: Current status of this billing entry
+      type: select_one
+      options:
+      - Paid in Full
+      - Partially Paid
+      - Unpaid — Due
+      - Overdue
+      - Waived or Credited
+      required: true
+    - id: 10
+      name: due_date
+      label: Payment Due Date
+      hint: Date payment must be received to avoid late fees
+      type: date
+      options: []
+      required: false
+    - id: 11
       name: notes
-      label: Notes
-      hint: null
+      label: Billing Notes
+      hint: Optional adjustments, late fees, or reference invoice number
       type: note
       options: []
       required: false

@@ -1,72 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: yoga_class_booking_form
+    title: Yoga Class Booking Form
     pages:
     - id: 1
       name: participant_name
-      label: participant_name
-      hint: null
+      label: Your Name
+      hint: Enter your full name
       type: text
       options: []
       required: true
     - id: 2
-      name: email
-      label: participant_email
-      hint: null
+      name: participant_email
+      label: Email Address
+      hint: Where we should send your booking confirmation
       type: email
       options: []
       required: true
     - id: 3
-      name: start_time
-      label: participant_start_time
-      hint: null
-      type: time
+      name: participant_phone
+      label: Phone Number
+      hint: Best number to reach you about this booking (optional)
+      type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: class_selection
-      label: class_selection
-      hint: null
+      name: class_type
+      label: Class Type
+      hint: Select the style of yoga you would like to attend
+      type: select_one
+      options:
+      - Hatha
+      - Vinyasa
+      - Yin
+      - Restorative
+      - Ashtanga
+      required: true
+    - id: 5
+      name: class_time
+      label: Preferred Class Time
+      hint: Select your preferred time slot
       type: select_one
       options:
       - Morning
       - Afternoon
       - Evening
       required: true
-    - id: 5
-      name: payment_selection
-      label: payment_selection
-      hint: null
-      type: select_multiple
+    - id: 6
+      name: booking_date
+      label: Booking Date
+      hint: Select the date you would like to attend
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: experience_level
+      label: Experience Level
+      hint: Help the instructor prepare for your session
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: false
+    - id: 8
+      name: payment_method
+      label: Payment Method
+      hint: How you would like to pay for this class
+      type: select_one
       options:
       - Credit Card
       - PayPal
       - Bank Transfer
+      - Pay on Arrival
       required: true
-    - id: 6
-      name: note
-      label: participant_note
-      hint: null
-      type: note
+    - id: 9
+      name: special_requirements
+      label: Special Requirements or Notes
+      hint: Injuries, accessibility needs, or other notes for the instructor
+      type: text
       options: []
       required: false
-    - id: 7
-      name: chat_selection
-      label: chat_selection
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Not Specified
-      required: true
-    - id: 8
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: true

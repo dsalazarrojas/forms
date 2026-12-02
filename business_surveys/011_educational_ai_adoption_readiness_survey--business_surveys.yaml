@@ -4,57 +4,102 @@ inputSchema:
     title: Educational AI Adoption Readiness Survey
     pages:
     - id: 1
-      name: survey_category
-      label: Business Surveys
-      hint: null
+      name: respondent_role
+      label: Your role
+      hint: Choose the option that best describes your role in your organization.
       type: select_one
       options:
-      - Business Surveys
-      - Education Surveys
-      required: false
+      - Teacher or instructor
+      - School administrator
+      - IT or edtech staff
+      - Support staff
+      - Other
+      required: true
     - id: 2
-      name: survey_category
-      label: Education Surveys
-      hint: null
+      name: institution_type
+      label: Type of institution
+      hint: Select the setting where you work with learners.
       type: select_one
       options:
-      - Business Surveys
-      - Education Surveys
-      required: false
+      - K-12 school
+      - Higher education institution
+      - Vocational or training program
+      - Education nonprofit
+      - Other
+      required: true
     - id: 3
-      name: survey_description
-      label: Description
-      hint: Please enter a short description of your survey
-      type: text
-      options: []
-      required: false
+      name: current_usage
+      label: Current AI usage
+      hint: Choose how much your organization currently uses AI tools in education.
+      type: select_one
+      options:
+      - Not using AI yet
+      - Experimenting occasionally
+      - Used in some classes or tasks
+      - Widespread use across the organization
+      required: true
     - id: 4
-      name: survey_description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: planned_use_cases
+      label: Planned AI use cases
+      hint: Mark every area where your organization plans to use AI.
+      type: select_multiple
+      options:
+      - Lesson planning
+      - Grading and feedback
+      - Personalized tutoring
+      - Content and materials creation
+      - Administrative tasks
+      - Student assessment
+      required: true
     - id: 5
-      name: chatjimmy_assigned
-      label: chatjimmy_assigned
-      hint: null
+      name: readiness_level
+      label: Overall readiness
+      hint: Rate how ready your organization is to adopt AI tools today.
+      type: select_one
+      options:
+      - Not ready
+      - Early stage
+      - Somewhat ready
+      - Ready
+      - Fully ready
+      required: true
+    - id: 6
+      name: training_needed
+      label: Staff training needed
+      hint: Indicate whether staff would need training before AI tools are adopted.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 6
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Not sure
+      required: true
     - id: 7
-      name: output_file
-      label: Output File
-      hint: null
+      name: infrastructure_ready
+      label: Technology infrastructure
+      hint: Consider devices, internet access, and data systems available to staff and students.
+      type: select_one
+      options:
+      - Ready
+      - Partially ready
+      - Not ready
+      required: true
+    - id: 8
+      name: main_concerns
+      label: Main concerns
+      hint: Mark any concerns that could slow AI adoption in your organization.
+      type: select_multiple
+      options:
+      - Data privacy
+      - Student data security
+      - Bias or fairness
+      - Cost
+      - Lack of training
+      - Reliability and accuracy
+      required: true
+    - id: 9
+      name: additional_comments
+      label: Additional comments
+      hint: Add anything else about your organization's AI adoption plans.
       type: text
       options: []
       required: false

@@ -4,193 +4,171 @@ inputSchema:
     title: Customary Land Legal Recognition Survey
     pages:
     - id: 1
-      name: land_rights
-      label: Land Rights
-      hint: null
+      name: household_id
+      label: Household ID
+      hint: Enter the household identifier used in this study.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: legal_recognition_status
-      label: Legal Recognition Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: respondent_name
+      label: Respondent Name
+      hint: Enter the name of the person answering the survey, or leave blank if they prefer to stay anonymous.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: support_needs
-      label: Support Needs
-      hint: null
-      type: text
+      name: age
+      label: Age of Respondent
+      hint: Enter the respondent's age in years.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: land_area
-      label: Land Area
-      hint: null
-      type: text
-      options: []
+      name: gender
+      label: Gender of Respondent
+      hint: Select the option the respondent identifies with, or choose not to answer.
+      type: select_one
+      options:
+      - Female
+      - Male
+      - Non-binary
+      - Prefer not to say
       required: false
     - id: 5
-      name: number_of_houses
-      label: Number of Houses
-      hint: null
-      type: number
+      name: occupation
+      label: Occupation
+      hint: Describe the respondent's main occupation or source of income.
+      type: text
       options: []
       required: false
     - id: 6
       name: family_size
-      label: Family Size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Household Size
+      hint: Enter the total number of people living in the household.
+      type: number
+      options: []
+      required: true
     - id: 7
-      name: gender
-      label: Gender
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: land_area
+      label: Land Area (Approximate)
+      hint: Estimate the size of the land and note the unit, for example 2 hectares or 5 acres.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: age
-      label: Age
-      hint: null
+      name: number_of_houses
+      label: Number of Houses on the Land
+      hint: Enter how many houses or structures stand on the land.
       type: number
       options: []
       required: false
     - id: 9
-      name: occupation
-      label: Occupation
-      hint: null
-      type: text
-      options: []
+      name: land_use
+      label: Primary Land Uses
+      hint: Select all the ways the land is currently used.
+      type: select_multiple
+      options:
+      - Agriculture or farming
+      - Livestock grazing
+      - Housing
+      - Commercial
+      - Forestry
+      - Other
       required: false
     - id: 10
-      name: legal_recognition_level
-      label: Legal Recognition Level
-      hint: null
+      name: land_rights_held
+      label: Types of Land Rights Held
+      hint: Select the kind of rights the household holds over this land.
+      type: select_multiple
+      options:
+      - Freehold
+      - Leasehold
+      - Customary tenure
+      - Communal ownership
+      - Inheritance-based
+      - Other
+      required: true
+    - id: 11
+      name: legal_recognition_status
+      label: Is Your Land Legally Recognized?
+      hint: Choose the option that best describes the current recognition status.
       type: select_one
       options:
-      - High
-      - Low
-      required: false
-    - id: 11
+      - Yes, formally recognized
+      - Recognized but not yet formalized
+      - Not recognized
+      - Unsure
+      required: true
+    - id: 12
       name: legal_recognition_date
-      label: Legal Recognition Date
-      hint: null
+      label: Date of Recognition
+      hint: If the land is formally recognized, enter the date the recognition was granted.
       type: date
       options: []
       required: false
-    - id: 12
-      name: legal_recognition_document
-      label: Legal Recognition Document
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 13
-      name: document_location
-      label: Document Location
-      hint: null
+      name: legal_recognition_document
+      label: Recognition Document
+      hint: Describe any certificate, deed, or title held, for example a title deed number.
       type: text
       options: []
       required: false
     - id: 14
-      name: support_services
-      label: Support Services
-      hint: null
+      name: document_location
+      label: Where Is the Document Kept?
+      hint: Note where the original document is held, if known.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: community_land_rights
+      label: Does the Community Hold Shared Rights to This Land?
+      hint: Select whether the land is also governed by community or communal rights.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 15
-      name: support_needs
-      label: Support Needs
-      hint: null
-      type: text
-      options: []
+      - Partially
       required: false
     - id: 16
-      name: surveyor_location
-      label: Surveyor Location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: support_needs
+      label: What Support Would Help Most?
+      hint: Select the kinds of help that would most improve the household's land situation.
+      type: select_multiple
+      options:
+      - Help formalizing land title
+      - Boundary demarcation or survey
+      - Legal advice
+      - Conflict resolution
+      - Infrastructure
+      - Other
+      required: true
     - id: 17
-      name: surveyor_contact
-      label: Surveyor Contact
-      hint: null
+      name: support_needs_other
+      label: Other Support Needs
+      hint: If you selected 'Other' above, describe the support needed here.
       type: text
       options: []
       required: false
     - id: 18
-      name: surveyor_date
-      label: Surveyor Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: surveyor_hours
-      label: Surveyor Hours
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: surveyor_comment
-      label: Surveyor Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: surveyor_signature
-      label: Surveyor Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
       name: surveyor_name
       label: Surveyor Name
-      hint: null
+      hint: Enter the name of the field worker conducting the survey.
       type: text
       options: []
-      required: false
-    - id: 23
-      name: community_land_rights
-      label: Community Land Rights
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: community_ownership
-      label: Community Ownership
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: legal_recognition_status
-      label: Legal Recognition Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      required: true
+    - id: 19
+      name: surveyor_date
+      label: Survey Date
+      hint: Select the date the survey was conducted.
+      type: date
+      options: []
+      required: true
+    - id: 20
+      name: surveyor_comment
+      label: Surveyor Comments
+      hint: Note anything relevant, such as challenges during the interview or details that need follow-up.
+      type: note
+      options: []
       required: false

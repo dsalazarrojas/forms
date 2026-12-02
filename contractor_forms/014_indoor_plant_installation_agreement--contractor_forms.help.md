@@ -1,30 +1,64 @@
-# indoor_plant_installation_agreement - Help Guide
+# Indoor Plant Installation Agreement - Help Guide
+
 ## Purpose
-The indoor plant installation agreement form is designed to document the terms and conditions of an indoor plant installation project between a client and a contractor. It ensures a clear understanding of the project scope, schedule, and other essential details.
+
+Interior planting contractors and their clients use this agreement to record what a plant installation project covers before work begins. It documents who the client is, where the installation happens, which plants and planters are included, the start and completion dates, and the payment terms from the written quote. Both parties sign off so expectations about scope, schedule, and aftercare responsibilities are on record.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review each section carefully and provide accurate information.
-2. Fill in the client details, including name, project name, and contact information.
-3. Describe the project scope, including the specific services to be provided and the expected outcome.
-4. Outline the project schedule, including start and completion dates.
-5. Obtain the client's consent to proceed with the project.
-6. Sign and date the form, indicating your agreement to the terms and conditions.
-7. Collect the client's signature and contact information.
+1. Enter the **Client Name**, **Email Address**, and optionally a **Phone Number**.
+2. Provide the full **Installation Address**, including suite or floor.
+3. Describe the **Project Scope**: species, planter types, quantities, and locations.
+4. Set the **Start Date** and **Expected Completion Date**.
+5. Record the **Quoted Total** and choose the **Payment Terms** matching your written quote.
+6. Note any **Site Access Arrangements** the crew will need.
+7. Answer the **Care Responsibilities Acknowledgment** honestly.
+8. The client answers the **Client Agreement Confirmation** and types their name in **Client Signature**; the contractor representative completes their field.
 
 ## Field-by-Field Explanation
 
-* **Client Details**: Provide your name and contact information.
-* **Project Scope**: Describe the specific services to be provided and the expected outcome.
-* **Schedule**: Outline the start and completion dates of the project.
-* **Consent**: Check the box to indicate that you consent to proceed with the project.
-* **Signature**: Sign and date the form, indicating your agreement to the terms and conditions.
-* **Client Signature**: Sign and date the form, indicating your agreement to the terms and conditions.
-* **Contact Info**: Provide your name and contact information.
-* **Contractor Signature**: Sign and date the form, indicating your agreement to the terms and conditions.
+### Client Name
+*   Text. Person or business engaging the service. Required.
 
-## Tips
-* Ensure that all fields are completed accurately and truthfully.
-* Review the form carefully before signing to avoid any miscommunication or disputes.
-* Keep a copy of the signed form for your records.
+### Email Address
+*   Email. Signed copy and scheduling updates go here. Required.
+
+### Phone Number
+*   Text. Daytime contact for installation-day coordination.
+
+### Installation Address
+*   Text. Where the plants will be installed. Required.
+
+### Project Scope
+*   Text. Species, planters, quantities, and locations agreed. Required.
+
+### Start Date
+*   Date. When the crew begins on site. Required.
+
+### Expected Completion Date
+*   Date. When the full install should be finished. Required.
+
+### Quoted Total
+*   Number. Agreed price in dollars per the written quote.
+
+### Payment Terms
+*   Select one. Full Payment On Completion, 50% Deposit / 50% On Completion, Net 30 Invoice, or Other Per Written Quote.
+
+### Site Access Arrangements
+*   Text. Entry, elevator, dock, or parking details for the crew.
+
+### Care Responsibilities Acknowledgment
+*   Select one. Client confirms understanding of post-installation watering and light needs. Required.
+
+### Client Agreement Confirmation
+*   Select one. Client agrees to the recorded scope, schedule, and terms. Required.
+
+### Contractor Representative
+*   Text. Contractor representative issuing this agreement. Required.
+
+### Client Signature
+*   Text. Client's typed full legal name signing this record. Required.
+
+## Before Publishing
+
+Treat this as an agreement record, not a substitute for your full contract: have counsel confirm it matches your standard terms and whether a typed signature satisfies e-signature rules in your jurisdiction. Align every term here with the written quote — if the Quoted Total or Payment Terms can drift from the quote document, state which document controls. Spell out warranty and replacement terms for plants that fail in the first weeks, since clients often assume coverage that isn't written down. For large commercial installs, confirm liability insurance details live in your contract file rather than this form, and keep client address records access-controlled after completion.

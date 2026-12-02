@@ -1,84 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: non-disclosure-declaration-form
+    title: Non-Disclosure Declaration
     pages:
     - id: 1
-      name: business_information_shared
-      label: Business Information Shared
-      hint: null
+      name: declarant_name
+      label: Your Full Name
+      hint: Enter your full legal name as the person making this declaration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: confidential_relationship
-      label: Confidential Relationship
-      hint: null
+      name: declarant_role
+      label: Your Role or Relationship
+      hint: Select the relationship that best describes your connection to the information.
       type: select_one
       options:
-      - I am a business owner
-      - I am an employee
-      - I am a representative of the company
-      required: false
+      - Employee
+      - Contractor
+      - Business owner or partner
+      - Client or customer
+      - Other
+      required: true
     - id: 3
-      name: sensitive_information
-      label: Sensitive Information Shared
-      hint: null
-      type: date
+      name: organization
+      label: Organization or Company
+      hint: Enter the company or organization this declaration relates to.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: shared_with
-      label: Shared With
-      hint: null
-      type: select_multiple
-      options:
-      - Client
-      - Colleagues
-      - Manager
-      - Other (Please specify)
-      required: false
+      name: information_description
+      label: Description of Confidential Information
+      hint: Briefly describe the type of information covered — for example, product plans, client data, or financial details. Do not paste the confidential content itself.
+      type: text
+      options: []
+      required: true
     - id: 5
       name: purpose_of_sharing
-      label: Purpose of Sharing
-      hint: null
+      label: Purpose of Sharing or Access
+      hint: Explain why the information was shared or accessed — for example, project collaboration or vendor evaluation.
       type: text
       options: []
       required: false
     - id: 6
-      name: non_disclosure_agreement
-      label: Non-Disclosure Agreement
-      hint: null
-      type: note
-      options: []
+      name: shared_with
+      label: Shared With
+      hint: Select all parties with whom the information was or will be shared, if applicable.
+      type: select_multiple
+      options:
+      - Client
+      - Colleagues in my team
+      - Manager
+      - External advisor or vendor
+      - No one — declaration only
       required: false
     - id: 7
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
+      name: disclosure_date
+      label: Date of Disclosure or Declaration
+      hint: Select the date of the disclosure event, or today's date if this is a general declaration.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: review_policy
-      label: Review of Policy
-      hint: null
+      name: policy_reviewed
+      label: I have reviewed the confidentiality policy
+      hint: Confirm that you have read the organization's confidentiality or non-disclosure policy.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: review_policy_details
-      label: Review Policy Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: obligations_acknowledged
+      label: Obligations Acknowledged
+      hint: By selecting Yes you acknowledge that you understand your obligation to keep the described information confidential.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 10
-      name: sign_and_date
-      label: Sign and Date
-      hint: null
-      type: time
+      name: declarant_email
+      label: Contact Email
+      hint: Enter an email where you can be contacted about this declaration.
+      type: email
+      options: []
+      required: true
+    - id: 11
+      name: signature_note
+      label: Declaration Statement
+      hint: By submitting this form you declare that the information above is accurate and that you will protect confidential information as described.
+      type: note
       options: []
       required: false

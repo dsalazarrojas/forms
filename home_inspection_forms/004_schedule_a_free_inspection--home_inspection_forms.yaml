@@ -4,193 +4,107 @@ inputSchema:
     title: Schedule A Free Inspection
     pages:
     - id: 1
-      name: home_inspection_form
-      label: Home Inspection Form
-      hint: null
-      type: text
+      name: contact_header
+      label: -- Your Contact Information --
+      hint: ""
+      type: note
       options: []
       required: false
     - id: 2
-      name: customer_info
-      label: Customer Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the name of the person requesting the inspection
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Your inspection confirmation is sent here
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: property_info
-      label: Property Info
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: We will call this number to confirm your appointment
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: booking_details
-      label: Booking Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: inspection_schedule
-      label: Inspection Schedule
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: customer_confirmation
-      label: Customer Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: contact_method
-      label: Contact Method
-      hint: 'Choose one: Email, Phone, Other'
+      label: Preferred Contact Method
+      hint: How you would like us to confirm your appointment
       type: select_one
       options:
       - Email
       - Phone
-      - Other
-      required: false
-    - id: 9
-      name: customer_notes
-      label: Customer Notes
-      hint: null
+      required: true
+    - id: 6
+      name: property_header
+      label: -- Property Information --
+      hint: ""
       type: note
       options: []
       required: false
-    - id: 10
+    - id: 7
       name: property_type
       label: Property Type
-      hint: Multiple selections allowed
-      type: select_multiple
+      hint: Select the type of property to be inspected
+      type: select_one
       options:
       - Single Family
       - Townhouse
       - Condo
+      - Duplex
       - Other
-      required: false
-    - id: 11
+      required: true
+    - id: 8
       name: property_address
-      label: Property Address
-      hint: null
+      label: Property Street Address
+      hint: Street address of the property to be inspected
       type: text
+      options: []
+      required: true
+    - id: 9
+      name: city
+      label: City
+      hint: The city where the property is located
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: zip_code
+      label: ZIP Code
+      hint: The property's ZIP code
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: appointment_header
+      label: -- Appointment Details --
+      hint: ""
+      type: note
       options: []
       required: false
     - id: 12
-      name: property_location
-      label: Property Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: property_manager
-      label: Property Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: property_owner
-      label: Property Owner
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: property_notes
-      label: Property Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: booking_time
-      label: Booking Time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
       name: booking_date
-      label: Booking Date
-      hint: null
+      label: Preferred Inspection Date
+      hint: Pick a date that works for you
       type: date
       options: []
-      required: false
-    - id: 18
-      name: inspection_time
-      label: Inspection Time
-      hint: null
+      required: true
+    - id: 13
+      name: booking_time
+      label: Preferred Inspection Time
+      hint: Pick a time that works for you
       type: time
       options: []
-      required: false
-    - id: 19
-      name: inspector_notes
-      label: Inspector Notes
-      hint: null
+      required: true
+    - id: 14
+      name: notes
+      label: Additional Notes
+      hint: Tell us anything about the property or the reason for the inspection
       type: text
       options: []
-      required: false
-    - id: 20
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: follow_up_notes
-      label: Follow-up Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: contact_method
-      label: Contact Method
-      hint: 'Choose one: Email, Phone, Other'
-      type: select_one
-      options:
-      - Email
-      - Phone
-      - Other
-      required: false
-    - id: 23
-      name: follow_up_method
-      label: Follow-up Method
-      hint: 'Choose one: Email, Phone, Other'
-      type: select_one
-      options:
-      - Email
-      - Phone
-      - Other
-      required: false
-    - id: 24
-      name: follow_up_time
-      label: Follow-up Time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: property_status
-      label: Property Status
-      hint: Multiple selections allowed
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      - Sold
       required: false

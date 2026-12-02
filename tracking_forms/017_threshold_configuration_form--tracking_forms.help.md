@@ -1,37 +1,30 @@
 # Threshold Configuration Form - Help Guide
+
 ## Purpose
-This form is for defining and configuring threshold settings for various metrics. It helps you determine when to trigger specific actions based on certain conditions.
+
+This form creates a single alert rule that watches a metric and triggers a notification or automated action when a value crosses a defined limit. It is used by operations, engineering, or monitoring teams to set up practical thresholds (for example, error rates or delivery times) and by reviewers to keep alert rules documented in one place. Each submission defines one threshold, not a batch of unrelated limits.
 
 ## How To Complete This Form
-- Select the conditions that should be checked.
-- Choose the threshold value for the selected condition.
-- Determine the method for sending notifications and performing actions when the condition is met.
-- Optionally select additional methods for sending notifications and performing actions when the condition is met for multiple thresholds.
+
+1. Name the configuration and describe the metric in plain language so teammates understand what is being watched without opening a dashboard.
+2. Enter the numeric threshold value, select its unit, choose the trigger condition (greater than, less than, etc.), and set how often the system should evaluate the rule.
+3. Choose notification methods and list recipients, select any automated action on breach, set an effective date if needed, add context in Additional Notes, and mark the status as Active or Draft.
 
 ## Field-by-Field Explanation
 
-* **Conditions** (`conditions`, select_multiple): Choose one or more conditions to be checked. This could be "Yes" or "No".
-* **Threshold** (`threshold`, select_one): Select "Yes" or "No" to activate threshold monitoring. 
-* **Notification Method** (`notification_method`, select_multiple): Choose the method for sending notifications when the condition is met. 
-* **Action** (`action`, select_multiple): Select one or more actions to be performed when the condition is met. 
-* **Notification Method Name** (`notification_method_name`, text): Provide a name for the notification method. 
-* **Threshold Value** (`threshold_value`, number): Enter the value of the threshold. 
-* **Action Name** (`action_name`, text): Provide a name for the action. 
-* **Action Method** (`action_method`, select_one): Select "Yes" or "No" to activate the action. 
-* **Notification Recipients** (`notification_recipients`, text): Enter the recipients to receive the notification. 
-* **Condition** (`condition`, text): Briefly describe the condition for which this threshold is being set. 
-* **Threshold Unit** (`threshold_unit`, select_one): Select the unit for the threshold value. 
-* **Frequency** (`frequency`, select_one): Select whether the threshold should be checked frequently or not. 
-* **Notification Method 2** (`notification_method_2`, select_one): Choose an alternative method for sending notifications when the condition is met. 
-* **Action 2** (`action_2`, select_multiple): Select one or more actions to be performed when the condition is met. 
-* **Notification Recipients 2** (`notification_recipients_2`, text): Provide recipients for the second notification. 
-* **Action Name 2** (`action_name_2`, text): Give a name to the second action. 
-* **Threshold Value 2** (`threshold_value_2`, number): Set the threshold value for the second condition. 
-* **Threshold Unit 2** (`threshold_unit_2`, select_one): Set the unit for the second threshold value. 
-* **Frequency 2** (`frequency_2`, select_one): Select whether the second threshold should be checked frequently or not. 
-* **Notification Method 3** (`notification_method_3`, select_one): Choose an alternative method for sending notifications when the condition is met. 
-* **Action 3** (`action_3`, select_multiple): Select one or more actions to be performed when the condition is met. 
-* **Action Name 3** (`action_name_3`, text): Provide a name for the third action. 
-* **Threshold Value 3** (`threshold_value_3`, number): Set the threshold value for the third condition. 
-* **Threshold Unit 3** (`threshold_unit_3`, select_one): Set the unit for the third threshold value. 
-* **Frequency 3** (`frequency_3`, select_one): Select whether the third threshold should be checked frequently or not.
+* **Configuration Name** (`configuration_name`, text, required): Unique, short label for this rule (e.g., "High CPU Alert" or "Late Delivery Check").
+* **Metric or Condition to Monitor** (`metric_name`, text, required): The specific metric or condition (e.g., "API error count per minute" or "average delivery time").
+* **Threshold Value** (`threshold_value`, number, required): Numeric limit that triggers the rule. Enter numbers only.
+* **Threshold Unit** (`threshold_unit`, select_one, required): Percent, Count, Milliseconds, Seconds, Minutes, Dollars, or Other — matches the value above.
+* **Trigger Condition** (`comparison_operator`, select_one, required): When the breach fires — greater than, greater or equal, less than, less or equal, or equal to the threshold.
+* **Evaluation Frequency** (`evaluation_frequency`, select_one, required): How often to check — every minute, 5 minutes, 15 minutes, hourly, or daily.
+* **Notification Method** (`notification_method`, select_multiple, required): How to alert — email, SMS, Slack/Teams message, in-app notification, or webhook. Select all that apply.
+* **Notification Recipients** (`notification_recipients`, text, required): Comma-separated emails, phone numbers, or channel names to receive the alert.
+* **Automated Action on Breach** (`automated_action`, select_one, optional): What to do automatically — notify only, create ticket, scale resources, throttle/pause, or send escalation.
+* **Effective Date** (`effective_date`, date, optional): When this rule should start applying. Leave blank for immediate effect.
+* **Additional Notes** (`additional_notes`, text, optional): Context, dashboard links, or rationale for the chosen threshold.
+* **Configuration Status** (`configuration_status`, select_one, required): Active to enforce now, Inactive — Draft while editing, or Paused for Review.
+
+## Before Publishing
+
+Map the notification methods and automated actions to channels you actually have configured — remove any method your alerting system cannot deliver, and test one threshold end-to-end before rolling out more. Keep thresholds realistic to avoid alert fatigue; document who owns each rule and how often it is reviewed. Do not use this form to store credentials, API keys, or sensitive routing details — reference them by name and keep secrets in your vault. If this form feeds an automated system, validate inputs server-side and require approval before activating rules that can scale resources or pause processes.

@@ -1,31 +1,43 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Product Scanning Survey
     pages:
     - id: 1
-      name: product_scanning_survey
+      name: product_scanning
       label: Product Scanning
-      hint: null
+      hint: Tell us about your experience with our product scanning service.
       type: text
       options: []
       required: false
     - id: 2
       name: scanning_experience
       label: Scanning Experience
-      hint: How would you rate your scanning experience?
-      type: select_multiple
+      hint: Choose the option that best describes your overall experience with
+        scanning.
+      type: select_one
       options:
       - Very Good
       - Somewhat Good
       - Not Very Good
       - Not Good
       - Very Bad
-      required: false
+      required: true
     - id: 3
       name: scanning_ease_of_use
       label: Ease Of Use
-      hint: How easy or hard was it to scan?
+      hint: Choose how easy or hard it was to use the scanning feature.
       type: select_one
       options:
       - Very Easy
@@ -33,23 +45,23 @@ inputSchema:
       - Neutral
       - Somewhat Hard
       - Very Hard
-      required: false
+      required: true
     - id: 4
       name: information_accuracy
       label: Information Accuracy
-      hint: How accurate was the information?
-      type: select_multiple
+      hint: Choose how accurate the product information was after you scanned.
+      type: select_one
       options:
       - Very Accurate
       - Somewhat Accurate
       - Somewhat Inaccurate
       - Not Accurate
       - Very Inaccurate
-      required: false
+      required: true
     - id: 5
       name: overall_experience
       label: Overall Experience
-      hint: What did you think of your overall experience?
+      hint: Choose the option that best reflects your overall experience.
       type: select_one
       options:
       - Very Good
@@ -57,18 +69,19 @@ inputSchema:
       - Neutral
       - Somewhat Bad
       - Very Bad
-      required: false
+      required: true
     - id: 6
       name: additional_comments
       label: Additional Comments
-      hint: Do you have any additional comments or suggestions?
+      hint: Add any comments or suggestions about the scanning service. Leave
+        blank if you have none.
       type: text
       options: []
       required: false
     - id: 7
       name: scanning_frequency
       label: How Often Do You Scan
-      hint: How often do you scan?
+      hint: Choose how often you use product scanning.
       type: select_one
       options:
       - Daily
@@ -80,7 +93,7 @@ inputSchema:
     - id: 8
       name: scanning_method
       label: How Do You Scan
-      hint: What device do you use to scan?
+      hint: Select every device you use to scan.
       type: select_multiple
       options:
       - Smartphone
@@ -92,7 +105,7 @@ inputSchema:
     - id: 9
       name: scan_location
       label: Scan Location
-      hint: Where do you usually scan?
+      hint: Select where you usually scan.
       type: select_multiple
       options:
       - In Store
@@ -102,8 +115,8 @@ inputSchema:
       required: false
     - id: 10
       name: contact_info
-      label: Contact Info
-      hint: How would you like to be contacted?
+      label: How Would You Like To Be Contacted
+      hint: Select the channels you prefer, if you would like to be contacted.
       type: select_multiple
       options:
       - Phone
@@ -113,112 +126,44 @@ inputSchema:
       required: false
     - id: 11
       name: follow_up
-      label: Follow Up
-      hint: Would you like to be followed up?
+      label: Would You Like Someone To Follow Up With You
+      hint: Choose whether a team member may follow up about your feedback.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 12
-      name: feedback
-      label: Have You Ever Given Feedback
-      hint: Have you ever given feedback to us before?
+      name: prior_feedback
+      label: Have You Ever Given Us Feedback Before
+      hint: Choose whether you have given feedback to us before.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 13
       name: repeat_feedback
-      label: Repeat Feedback
-      hint: Would you like to repeat feedback?
+      label: Would You Like To Provide Feedback Again
+      hint: Choose whether you are open to being asked for feedback again in
+        the future.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 14
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: Enter your email address if you are happy to be contacted about your
+        feedback.
       type: email
       options: []
       required: false
     - id: 15
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter your phone number only if a call is more convenient for follow-up.
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: note
-      label: note
-      hint: null
-      type: note
       options: []
       required: false

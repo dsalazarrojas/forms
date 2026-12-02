@@ -1,32 +1,43 @@
-# End Of Year Survey - Help Guide
+# End of Year Employee Survey - Help Guide
 ## Purpose
-This guide will walk you through the End Of Year Survey form. The survey is designed to collect feedback and opinions from employees about their work environment, satisfaction with company culture and management, and communication with their managers.
+This survey collects anonymous employee feedback at the end of the year about the work environment, company culture, management, and manager communication. It is filled out by employees as part of the company's annual review process, and the results help leadership decide where to focus improvements in the coming year. It collects satisfaction ratings plus written feedback on what is working and what should change.
 
 ## How To Complete This Form
-To complete this form, simply follow the instructions below:
+To complete this form, follow these steps:
 
-1. Read each question carefully and provide honest answers based on your experiences and perceptions.
-2. Select the options that best fit your responses.
-3. If you have any comments or suggestions, please use the text fields provided.
-4. Double-check your answers before submitting the form.
+1. Read the introductory note, then rate your **Work Environment Rating**.
+2. Describe what works well in your work environment and how satisfied you are with **Company Culture** and **Management**.
+3. Choose an **Overall Feedback for the Year** tone and select the **Areas to Improve** for next year.
+4. Give your **Overall Manager Feedback**, then answer the questions on **Manager Follow-Through**, **Manager Support**, **Manager Communication**, and **Feedback Frequency**.
+5. Describe any **Changes You Want** and leave **Suggestions for Management**.
+6. Add **Final Comments** if you wish, then submit.
 
 ## Field-by-Field Explanation
-* **Introduction (1)**: This is a brief introduction to the survey, providing background information about the purpose and scope of the form.
-* **Work Environment (2)**: Please rate your satisfaction with your work environment on a scale of 1-5.
-* **Work Environment Satisfaction (3)**: Describe your level of satisfaction with your work environment.
-* **Culture Satisfaction (4)**: Describe your level of satisfaction with company culture.
-* **Management Satisfaction (5)**: Describe your level of satisfaction with your manager.
-* **Feedback (6)**: Select the option that best describes your overall feedback about your work experience.
-* **Work Environment Improvement (7)**: Select all areas that you think need improvement in your work environment.
-* **Manager Feedback (8)**: Select the option that best describes your manager's feedback about you.
-* **Manager Actions (9)**: Select the option that best describes your manager's actions towards you.
-* **Manager Support (10)**: Select the option that best describes your manager's support towards you.
-* **Work Environment Changes (11)**: Select the option that best describes changes in your work environment.
-* **Manager Support Changes (12)**: Select the option that best describes changes in your manager's support towards you.
-* **Feedback Frequency (13)**: Select the option that best describes the frequency of feedback you receive from your manager.
-* **Work Environment Improvement Frequency (14)**: Select the option that best describes the frequency of improvements in your work environment.
-* **Manager Actions Taken (15)**: Select the option that best describes actions taken by your manager in response to your feedback.
-* **Manager Support Taken (16)**: Select the option that best describes support taken by your manager in response to your feedback.
-* **Manager Communication (17)**: Select the option that best describes the quality of communication with your manager.
-* **Manager Follow-up (18)**: Select the option that best describes the frequency of follow-up from your manager.
-* **End Comments (19-24)**: These are text fields for any additional comments or suggestions you may have. Please use them to provide any further feedback or ideas.
+* **About This Survey** (`introduction`, `note`, optional): Introductory text explaining the survey and how long it takes.
+* **Work Environment Rating** (`work_environment_rating`, `select_one`, required): Your overall satisfaction with your daily work environment, 1 to 5.
+* **What Works Well in Your Work Environment** (`work_environment_feedback`, `text`, optional): What you enjoy about your physical and day-to-day work environment.
+* **Company Culture Satisfaction** (`culture_satisfaction`, `text`, optional): How satisfied you are with the company culture and values this year.
+* **Management Satisfaction** (`management_satisfaction`, `text`, optional): How satisfied you are with how your team and management operate.
+* **Overall Feedback for the Year** (`overall_year_feedback`, `select_one`, required): The overall tone of your feedback about this year.
+* **Areas to Improve** (`improvement_areas`, `select_multiple`, optional): Every area you want the company to focus on next year.
+* **Overall Manager Feedback** (`manager_feedback`, `select_one`, required): The overall tone of your feedback about your manager.
+* **Manager Follow-Through** (`manager_actions`, `select_one`, optional): How well your manager acted on feedback this year.
+* **Manager Support** (`manager_support`, `select_one`, optional): How supported you felt by your manager, 1 to 5.
+* **Manager Communication** (`manager_communication`, `select_one`, optional): How clearly your manager communicated this year.
+* **Feedback Frequency** (`feedback_frequency`, `select_one`, optional): How often you received meaningful feedback from your manager.
+* **Changes You Want in Your Work Environment** (`work_environment_changes`, `text`, optional): Changes you would like to see next year.
+* **Suggestions for Management** (`suggestions_for_management`, `text`, optional): How management could support the team better.
+* **Final Comments** (`final_comments`, `text`, optional): Any other feedback before you submit.
+
+## Tips
+
+* Answer honestly - the results are meant to guide real improvements for next year.
+* You can leave text questions blank if you have nothing to add; only the rating questions are required.
+* If you have sensitive concerns, mention them in the Final Comments field rather than naming specific people.
+
+## Before publishing
+
+* Decide whether the survey is anonymous and state that clearly in the introduction so employees answer honestly. Do not collect names if you promise anonymity.
+* Confirm your company's policy on how survey results are shared and who sees raw responses, and make sure the form's own wording does not promise confidentiality you cannot deliver.
+* Review the Areas to Improve list to match the topics your leadership actually plans to act on next year.
+* If your organization must meet data-privacy requirements, check whether collecting employee feedback triggers any retention or consent obligations before you go live.

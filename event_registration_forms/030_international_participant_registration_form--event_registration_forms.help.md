@@ -1,55 +1,39 @@
-# international_participant_registration_form - Help Guide
+# International Participant Registration Form - Help Guide
+
 ## Purpose
-This form is designed to gather information from participants for an international event.
+This form registers participants travelling from abroad for the event, covering the practical details international attendance actually involves: passport-name badges, invitation letters for visa applications, arrival and departure dates, and accommodation help. Delegates, speakers, exhibitors, sponsors, and press all use it; the organizers use the answers to prepare badges, catering, hotel allocations, and on-site support. It also collects an emergency contact for use during the event week.
 
 ## How To Complete This Form
-1. Fill in the "Event Name" field with the title of the event you are attending.
-2. Enter your "Participant Name" to identify yourself as a participant.
-3. Provide your "Email" address to enable communication from the event organizers.
-4. Enter your "Phone" number for any follow-up communication.
-5. Enter your "Address" to help the event organizers locate you.
-6. Enter the "City" where you will be attending the event.
-7. Enter the "Country" where you will be attending the event.
-8. Enter the "Zip Code" of your location.
-9. Select your "Event Type" from the list: Event, Conference, Workshop, Seminar, Exhibition, or Trade Show.
-10. Choose your "Participant Type": Speaker, Exhibitor, Sponsor, Attendee, or Vendor.
-11. Enter your "Arrival Date" and "Departure Date" to indicate your event duration.
-12. Enter a "Note" if you have any special requests or requirements.
-13. Enter the "Assigned Tool" as per your requirements.
-14. Enter the "Form ID" for identification purposes.
-15. Enter the "Category" to help categorize your participation.
-16. Enter a brief "Description" to introduce yourself or your team.
-17. Enter a "Title" for yourself or your team.
-18. Enter the "Event Dates" if different from the general event date.
-19. Enter the "Country of Origin" to specify your nationality.
-20. Enter the contact "Contact Person" for any follow-up communication.
-21. Enter the "Contact Email" and "Contact Phone" for further contact.
-22. Leave the "Category ID" field blank as it doesn't seem to be relevant.
-23. Leave the "Event ID" field blank as it also appears to be non-relevant.
+1. Enter your full name exactly as written in your passport, plus your email and a phone number that includes your country code.
+2. Tell us your country of residence and pick the role that best describes your participation.
+3. Add your organization and job title if you would like them shown or used for introductions.
+4. If you already know them, give us your expected arrival and departure dates.
+5. Say whether you need an invitation letter for visa purposes and whether you want the partner-hotel booking details.
+6. Note any dietary requirements, accessibility needs, and an emergency contact we can call during the event week.
+7. Agree to the code of conduct, add any final questions, and submit.
 
 ## Field-by-Field Explanation
-* **Event Name** (Text, Required): The title of the event you are attending.
-* **Participant Name** (Text, Optional): Your name as a participant.
-* **Email** (Email, Optional): Your email address for communication.
-* **Phone** (Text, Optional): Your contact phone number.
-* **Address** (Text, Optional): Your address for logistical purposes.
-* **City** (Text, Optional): The city where you will be attending the event.
-* **Country** (Text, Optional): The country where you will be attending the event.
-* **Zip Code** (Text, Optional): The zip code of your location.
-* **Event Type** (Select One, Optional): Choose the type of event: Event, Conference, Workshop, Seminar, Exhibition, or Trade Show.
-* **Participant Type** (Select Multiple, Required): Choose your role as a participant: Speaker, Exhibitor, Sponsor, Attendee, or Vendor.
-* **Arrival Date** (Date, Optional): Enter your expected arrival date.
-* **Departure Date** (Date, Optional): Enter your expected departure date.
-* **Note** (Note, Optional): Any special requests or requirements you have.
-* **Assigned Tool** (Text, Required): Enter the tool assigned to you.
-* **Form ID** (Text, Optional): Enter the ID for the form.
-* **Category** (Text, Optional): Enter the category for your participation.
-* **Description** (Text, Optional): A brief introduction of yourself or your team.
-* **Title** (Text, Required): Enter a title for yourself or your team.
-* **Event Dates** (Date, Optional): Enter the event dates if different from the general event date.
-* **Country of Origin** (Text, Optional): Specify your nationality.
-* **Contact Person** (Text, Optional): Enter the contact person's name.
-* **Contact Email** (Email, Optional): Enter the contact email of the contact person.
-* **Contact Phone** (Text, Optional): Enter the contact phone number of the contact person.
-* **Category ID** (Text, Optional): This field appears to be non-relevant, please leave it blank.
-* **Event ID** (Text, Optional): This field also appears to be non-relevant, please leave it blank.
+* **About This Registration**: An organizer note; nothing to fill in.
+* **Full Name**: Passport-style spelling so badges and invitation letters match travel documents.
+* **Email Address**: Confirmation, joining instructions, and any requested invitation letter arrive here.
+* **Phone Number (with country code)**: Event-week contact only; include the leading plus and code.
+* **Country of Residence**: Where you are travelling from - can differ from nationality.
+* **Participation Role**: Delegate, speaker/panelist, exhibitor, sponsor representative, or press.
+* **Organization or Institution**: Printed on your badge exactly as entered.
+* **Job Title**: Optional; used for networking introductions.
+* **Arrival Date / Departure Date**: Your expected travel dates, if already known; helps with hotel blocks and transfers.
+* **Invitation Letter for Visa Purposes**: Requests a standard participation letter; it is not a visa guarantee.
+* **Accommodation Assistance**: Opt in to receive partner-hotel booking details near the venue.
+* **Dietary Requirements**: Allergies or religious requirements for catered meals; write "none" otherwise.
+* **Accessibility Needs**: Step-free access, sign interpretation, captioning, and similar arrangements.
+* **Emergency Contact Name / Phone**: Someone not travelling with you whom we can reach during the event.
+* **Code of Conduct Agreement**: Confirm you will follow the code, or flag questions first.
+* **Questions or Special Requests**: Anything else about your visit.
+
+## Before Publishing
+- State a clear turnaround time for invitation-letter requests (for example five business days) and publish it on the confirmation page; participants often need letters months ahead of embassy appointments.
+- Keep the "does not guarantee a visa" wording wherever the letter is promoted - the form issues a participation letter, not immigration advice, and must never imply otherwise.
+- Decide where registration data is stored and which staff can access it before collecting passports-style names and emergency contacts from international attendees, and say so in a short privacy note.
+- Set a dietary-information cutoff aligned with your caterer's deadline and honor late changes only if the caterer agrees.
+- Confirm accessibility requests against what the venue can actually deliver (booked captioning, not assumed) before confirming to participants.
+- Delete emergency-contact details after the event unless your retention policy requires keeping them longer.

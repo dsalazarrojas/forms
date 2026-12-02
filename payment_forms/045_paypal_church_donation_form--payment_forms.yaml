@@ -1,86 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: paypal_church_donation_form
+    title: PayPal Church Donation Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on your payment account.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Enter the email address you use with PayPal so we can match your donation.
       type: email
       options: []
       required: true
     - id: 4
-      name: amount
-      label: Amount
-      hint: null
-      type: number
+      name: phone
+      label: Phone
+      hint: Enter a phone number if you would like the church to be able to reach you.
+      type: text
       options: []
       required: false
     - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: amount
+      label: Donation Amount
+      hint: Enter the amount you wish to give, e.g. 100 for $100.
+      type: number
       options: []
       required: true
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
+      name: designation
+      label: Designation
+      hint: Choose where you would like your donation applied.
+      type: select_one
+      options:
+      - General Fund
+      - Building Fund
+      - Outreach and Missions
+      - Youth Ministry
+      - Other
       required: false
-    - id: 8
-      name: pay_pal
+    - id: 7
+      name: payment_method
       label: Payment Method
-      hint: null
+      hint: Choose how you plan to pay. If you choose PayPal, you will complete payment on PayPal's secure site.
       type: select_one
       options:
       - PayPal
-      - Other
+      - Credit or Debit Card
+      - Check
+      - Cash
+      required: true
+    - id: 8
+      name: donation_date
+      label: Donation Date
+      hint: Enter the date of your donation if you are recording a past gift.
+      type: date
+      options: []
       required: false
     - id: 9
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: dedication
+      label: Dedication
+      hint: If this gift honors or memorializes someone, enter their name here.
+      type: text
       options: []
       required: false
     - id: 10
-      name: pay_cash
-      label: Payment Method
-      hint: null
-      type: select_multiple
+      name: receipt_preference
+      label: Receipt Preference
+      hint: Choose whether you would like a donation receipt.
+      type: select_one
       options:
-      - Cash
-      - Check
+      - Email receipt
+      - No receipt needed
       required: false
     - id: 11
-      name: submit
-      label: Submit
-      hint: null
+      name: comments
+      label: Comments
+      hint: Add any notes or instructions for the church office.
       type: text
       options: []
-      required: true
+      required: false

@@ -1,89 +1,100 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: shopify_questionnaire
+    title: Shopify Store Setup Questionnaire
     pages:
     - id: 1
-      name: client_needs_goals
-      label: Client Needs and Goals
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Your name, so the project team knows who to speak with.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: client_needs
-      label: Client Needs
-      hint: null
+      name: business_name
+      label: Business Name
+      hint: The name of the store or business the Shopify site will represent.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: project_goals
+      label: Project Goals
+      hint: What do you want the store to accomplish, for example sell online, build a brand, or launch a new product line?
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: primary_needs
+      label: Primary Needs
+      hint: Select all that apply. Choose the services you need from the project team.
       type: select_multiple
       options:
-      - Client needs 1
-      - Client needs 2
-      - Client needs 3
-      required: false
-    - id: 3
-      name: client_goals
-      label: Client Goals
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: client_goals_goals
-      label: Client Goals
-      hint: null
-      type: select_one
-      options:
-      - Goal 1
-      - Goal 2
-      - Goal 3
-      required: false
+      - Set up a new store
+      - Redesign an existing store
+      - Improve conversions and sales
+      - Add or expand products
+      - Set up payments or shipping
+      - Other
+      required: true
     - id: 5
-      name: client_needs_goals_description
-      label: Client Needs and Goals Description
-      hint: null
+      name: product_catalog
+      label: Product Catalog
+      hint: Roughly how many products will the store sell, and what types? For example, about 40 t-shirts and accessories.
       type: text
       options: []
       required: false
     - id: 6
-      name: page_accessibility
-      label: Page Accessibility
-      hint: null
+      name: devices
+      label: Devices the Store Must Support
+      hint: Select all devices your customers will use to browse the store.
       type: select_multiple
       options:
-      - Desktops
-      - Mobiles
-      required: false
+      - Desktop
+      - Mobile
+      - Tablet
+      required: true
     - id: 7
-      name: page_accessibility_description
-      label: Page Accessibility Description
-      hint: null
+      name: design_preferences
+      label: Design Preferences
+      hint: Any style, brand colors, or reference sites you want the store to follow.
       type: text
       options: []
       required: false
     - id: 8
-      name: client_needs_goals_description
-      label: Client Needs and Goals Description
-      hint: null
+      name: integrations
+      label: Integrations Needed
+      hint: Payment gateways, shipping, email marketing, or accounting tools the store should connect to.
       type: text
       options: []
       required: false
     - id: 9
-      name: form_accessibility
-      label: Form Accessibility
-      hint: null
-      type: select_multiple
+      name: budget
+      label: Budget Range
+      hint: A rough range so the team can scope the project. This is not a quote.
+      type: select_one
       options:
-      - Desktops
-      - Mobiles
+      - Under $1,000
+      - $1,000 - $5,000
+      - $5,000 - $10,000
+      - Over $10,000
+      - Not sure yet
+      required: false
+    - id: 10
+      name: timeline
+      label: Target Timeline
+      hint: How soon you would like the store to be ready.
+      type: select_one
+      options:
+      - As soon as possible
+      - Within a month
+      - Within 1 - 3 months
+      - Flexible
+      required: false
+    - id: 11
+      name: additional_details
+      label: Additional Details
+      hint: Anything else the team should know about your store or project.
+      type: text
+      options: []
       required: false

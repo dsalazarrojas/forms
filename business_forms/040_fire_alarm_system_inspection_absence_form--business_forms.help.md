@@ -1,38 +1,41 @@
-# Fire Alarm System Inspection Absence Form - Help Guide
-## Purpose
-This form is used to record the absence of a fire alarm system inspection and provide information on the reasons for the absence and other relevant details.
-## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter the start date of the absence of the inspection.
-2. Enter the reason for the absence (optional, but recommended if applicable).
-3. Enter the start date of the absence (if applicable).
-4. Enter the start time of the absence (if applicable).
-5. Enter the duration of the absence (in hours).
-6. Select the type of system that was absent from inspection (panel, addressable, conduit, or combination).
-7. Enter the contact person's name and email address (if applicable).
-8. Enter the contact person's phone number (if applicable).
-9. Enter the location of the absence.
-10. Indicate whether a fire alarm system inspection certificate was issued (yes or no).
-11. Enter any comments or notes on the absence.
-12. Indicate whether a notification will be sent to the contact person (yes or no).
-13. Enter any additional comments or notes (optional).
-14. Select the frequency of inspections for the system (daily, weekly, monthly).
-15. Enter the how often the system inspections are performed (as text).
-16. Enter the unit of measurement for the inspection frequency (hours, minutes, seconds).
+# Fire Alarm System Inspection Absence Form — Guide
 
-## Field-by-Field Explanation
-* **Start Date**: Enter the date from which the fire alarm system inspection was absent.
-* **Reason for Absence**: Enter the reason why the inspection was not performed (e.g., system maintenance, equipment failure, etc.) (Optional).
-* **Absence Start Date**: Enter the date from which the absence of the inspection started (if applicable).
-* **Absence Start Time**: Enter the time from which the absence of the inspection started (if applicable).
-* **Duration**: Enter the duration of the absence (in hours).
-* **System Type**: Select the type of system that was absent from inspection (panel, addressable, conduit, or combination).
-* **Contact Person**: Enter the name and email of the contact person (if applicable).
-* **Contact Phone**: Enter the phone number of the contact person (if applicable).
-* **Absence Location**: Enter the location where the absence of the inspection was observed.
-* **Fire Alarm System Inspection Certificate**: Indicate whether a fire alarm system inspection certificate was issued (yes or no).
-* **Comments**: Enter any additional comments or notes on the absence (optional).
-* **Notify**: Indicate whether a notification will be sent to the contact person (yes or no).
-* **System Inspection Frequency**: Select the frequency of inspections for the system (daily, weekly, monthly).
-* **Inspection Frequency How Often**: Enter the how often the system inspections are performed (as text).
-* **Inspection Frequency Unit**: Enter the unit of measurement for the inspection frequency (hours, minutes, seconds).
+## Purpose
+
+This form records when a scheduled fire alarm system inspection could not be performed, so the missed inspection is documented rather than silently forgotten. Facilities managers, safety coordinators, and the inspection provider use it to see which buildings have outstanding inspections, why they were missed, and what follow-up has been planned. The form collects the building, the system type, the missed inspection date and reason, the status of any certificate, and the contact details of the responsible person.
+
+## How the form works
+
+The form is a single record per missed inspection. Fill in the building and system details, the date the inspection was due, and the reason it did not happen, then record the planned action and follow-up date. The responsible contact's name and email are required so someone can be reached about the record.
+
+- One submission per building and missed date; if several systems were missed, submit one record for each.
+- The "outstanding days" question is optional, but giving an estimate helps whoever prioritizes the catch-up work.
+- The "action taken" and "follow-up date" fields should match each other, so keep them updated if the plan changes.
+
+## Before publishing
+
+- This form is a record and an internal log; it does not by itself satisfy or replace any inspection required by your local fire code or your insurance terms. Confirm with your safety officer or authority having jurisdiction what evidence and records are required, and keep this form's records for the retention period your policies require.
+- Do not describe the form as an official inspection report or a certificate; only an actual completed inspection can produce those.
+- Make sure the people who need to act on a missed inspection can see the submissions. A missed inspection that is logged but never read is worse than one that was never logged, because it looks handled.
+- Review the system-type options against the buildings you actually manage, and add any types that appear in your real alarm records.
+
+## Questions and response options
+
+Below is the full field list for this form.
+
+| Field | Label | Type |
+| --- | --- | --- |
+| report_date | Date this report is filed | Date |
+| site_or_building | Building or site name | Text |
+| system_type | Type of fire alarm system | Choice |
+| missed_inspection_date | Date the inspection was due | Date |
+| reason_for_absence | Reason the inspection was not performed | Text |
+| outstanding_days | How many days has the inspection been outstanding? | Number (optional) |
+| certificate_status | Has an inspection certificate been issued for this system? | Choice |
+| action_taken | What action has been scheduled to resolve this? | Choice |
+| follow_up_date | Target date for the follow-up inspection | Date (optional) |
+| contact_name | Responsible contact name | Text |
+| contact_email | Contact email | Email |
+| contact_phone | Contact phone | Text (optional) |
+| notified_parties | Have the relevant responsible parties been notified? | Choice |
+| comments | Additional notes | Text (optional) |

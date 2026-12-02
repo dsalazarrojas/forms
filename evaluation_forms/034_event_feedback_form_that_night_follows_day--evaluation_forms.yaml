@@ -1,96 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: event_feedback_form_that_night_follows_day
+    title: Next-Day Event Feedback And Rating Form
     pages:
     - id: 1
       name: that_night_follows_day_event
-      label: What was your experience
-      hint: null
+      label: Describe Your Experience Last Night
+      hint: In a few sentences, tell us how last night's event went for you — the moments that stood out, good or bad.
       type: text
       options: []
       required: false
     - id: 2
       name: event
-      label: Event
-      hint: null
+      label: Which Event Did You Attend?
+      hint: Enter the event name exactly as it appeared on your ticket or invitation.
       type: text
       options: []
       required: true
     - id: 3
       name: participant_name
-      label: participant_name
-      hint: null
+      label: Your Name
+      hint: Optional - leave blank if you prefer to give feedback anonymously.
       type: text
       options: []
       required: false
     - id: 4
       name: rating_scale
-      label: Rating scale 1-5
-      hint: null
+      label: Overall Event Rating (1-5)
+      hint: Rate the whole event where 1 means very poor and 5 means excellent.
       type: number
       options: []
       required: true
     - id: 5
       name: rating_scale_point_1
-      label: Rating scale point 1
-      hint: null
+      label: Organization And Communication Rating (1-5)
+      hint: Rate scheduling, sign-in, announcements, and pre-event information on the same 1 to 5 scale.
       type: number
       options: []
       required: false
     - id: 6
       name: rating_scale_point_2
-      label: Rating scale point 2
-      hint: null
+      label: Venue And Facilities Rating (1-5)
+      hint: Rate the space, seating, sound, temperature, and restrooms on the same 1 to 5 scale.
       type: number
       options: []
       required: false
     - id: 7
       name: comments
-      label: comments
-      hint: null
+      label: What Worked Well
+      hint: Tell us which parts of the event we should keep exactly as they were.
       type: text
       options: []
       required: false
     - id: 8
       name: email
-      label: Email
-      hint: null
+      label: Email For Follow-Up
+      hint: Optional - only provide this if you are happy for the organizers to reply to your feedback.
       type: email
       options: []
       required: false
     - id: 9
       name: phone
-      label: Phone
-      hint: null
+      label: Phone (Feedback Prize Draw Only)
+      hint: Provide a number only if you want to enter the monthly feedback prize draw; otherwise leave blank.
       type: text
       options: []
       required: false
     - id: 10
       name: event_date
-      label: Date
-      hint: null
+      label: Event Date
+      hint: Enter the date the event took place, usually yesterday's date.
       type: date
       options: []
       required: false
     - id: 11
       name: event_time
-      label: Time
-      hint: null
+      label: Session Start Time You Attended
+      hint: If the event had multiple sessions, enter the start time of the one you attended.
       type: time
       options: []
       required: false
     - id: 12
       name: participant_rating
-      label: Participant rating
-      hint: null
+      label: Likelihood Of Attending Again (1-5)
+      hint: Where 1 means definitely not and 5 means you are already planning to come back.
       type: number
       options: []
       required: true
     - id: 13
       name: participant_comment
-      label: Participant comment
-      hint: null
+      label: Suggestions For The Next Event
+      hint: Share concrete changes you would like to see next time, such as timing, content, or format.
       type: text
       options: []
       required: false

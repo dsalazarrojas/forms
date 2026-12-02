@@ -1,216 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: gearbox_design_feedback_form
+    title: Gearbox Design Feedback Form
     pages:
     - id: 1
-      name: rating_scale
-      label: Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: design_comments
-      label: Comments
-      hint: null
+      name: reviewer_name
+      label: Your Name
+      hint: Enter your name so the design team can follow up if they have questions.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: trial_notes
-      label: Trial Notes
-      hint: null
+      required: true
+    - id: 2
+      name: reviewer_role
+      label: Your Role
+      hint: Select the role that best describes your involvement in the review.
       type: select_one
       options:
-      - Trial 1
-      - Trial 2
-      - Trial 3
+      - Design Engineer
+      - Test Technician
+      - Quality Engineer
+      - Project Manager
+      - Other
       required: true
-    - id: 4
-      name: attachment_file
-      label: Attachment
-      hint: null
+    - id: 3
+      name: gearbox_model
+      label: Gearbox Model
+      hint: Enter the gearbox model or part number you are reviewing.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: rating_comments
-      label: Rating Comments
-      hint: null
+      required: true
+    - id: 4
+      name: trial_name
+      label: Trial Name
+      hint: Enter the trial this feedback refers to, for example Trial 2 or Prototype B endurance run.
       type: text
+      options: []
+      required: true
+    - id: 5
+      name: test_date
+      label: Test Date
+      hint: Select the date the trial or design review was completed.
+      type: date
       options: []
       required: false
     - id: 6
-      name: continuous_improvement
-      label: Continuous Improvement
-      hint: null
-      type: select_multiple
-      options:
-      - Improvement 1
-      - Improvement 2
-      - Improvement 3
-      required: true
-    - id: 7
-      name: rating_scale_2
-      label: Rating 2
-      hint: null
+      name: design_rating
+      label: Overall Design Rating
+      hint: Rate the overall gearbox design from 1 (poor) to 5 (excellent).
       type: number
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: performance_rating
+      label: Performance Rating
+      hint: Rate how well the gearbox met its performance targets, from 1 (did not meet) to 5 (fully met).
+      type: number
+      options: []
+      required: true
     - id: 8
-      name: attachment_notes
-      label: Attachment Notes
-      hint: null
-      type: note
+      name: design_strengths
+      label: Design Strengths
+      hint: List the aspects of the design that worked well during the trial.
+      type: text
       options: []
       required: false
     - id: 9
-      name: trial_rating
-      label: Trial Rating
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
+      name: design_concerns
+      label: Design Concerns
+      hint: Describe any failures, issues, or areas of the design you are concerned about.
+      type: text
+      options: []
       required: true
     - id: 10
-      name: trial_duration
-      label: Trial Duration
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: test_environment
+      label: Test Environment
+      hint: Select where the trial or review took place.
+      type: select_one
+      options:
+      - Lab Bench Test
+      - Vehicle / Chassis
+      - Field / On-Road
+      - Simulation
+      - Not Applicable
+      required: true
     - id: 11
-      name: trial_design
-      label: Trial Design
-      hint: null
-      type: select_one
-      options:
-      - Design 1
-      - Design 2
-      - Design 3
-      required: true
-    - id: 12
-      name: trial_environment
-      label: Trial Environment
-      hint: null
-      type: select_one
-      options:
-      - Environment 1
-      - Environment 2
-      - Environment 3
-      required: true
-    - id: 13
       name: trial_outcome
       label: Trial Outcome
-      hint: null
+      hint: Select the overall outcome of the trial.
       type: select_one
       options:
-      - Outcome 1
-      - Outcome 2
-      - Outcome 3
+      - Passed
+      - Passed with Notes
+      - Failed
+      - Deferred
+      required: true
+    - id: 12
+      name: outcome_details
+      label: Outcome Details
+      hint: Summarize the result and any conditions or test data that affected it.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: improvement_areas
+      label: Improvement Areas
+      hint: Select all areas where you would recommend a design change.
+      type: select_multiple
+      options:
+      - Noise and Vibration
+      - Durability
+      - Efficiency
+      - Sealing
+      - Serviceability
+      - Manufacturing
+      - Bearings and Gears
+      - Other
       required: true
     - id: 14
-      name: rating_outcome
-      label: Rating Outcome
-      hint: null
-      type: select_one
-      options:
-      - Outcome 1
-      - Outcome 2
-      - Outcome 3
-      required: true
+      name: improvement_details
+      label: Improvement Details
+      hint: Explain the specific changes you would recommend for the areas selected above.
+      type: text
+      options: []
+      required: false
     - id: 15
-      name: rating_outcome_comments
-      label: Rating Outcome Comments
-      hint: null
+      name: supporting_documents
+      label: Supporting Documents
+      hint: List the file names of test data, photos, or reports you are attaching.
       type: text
       options: []
       required: false
     - id: 16
-      name: continuous_improvement_notes
-      label: Continuous Improvement Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: trial_notes_2
-      label: Trial Notes 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: trial_outcome_comments
-      label: Trial Outcome Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: attachment_outcome
-      label: Attachment Outcome
-      hint: null
+      name: needs_review
+      label: Design Review Needed
+      hint: Indicate whether this design needs a formal design review before the next trial.
       type: select_one
       options:
-      - Outcome 1
-      - Outcome 2
-      - Outcome 3
-      required: true
-    - id: 20
-      name: attachment_outcome_comments
-      label: Attachment Outcome Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: review_outcome
-      label: Review Outcome
-      hint: null
-      type: select_one
-      options:
-      - Outcome 1
-      - Outcome 2
-      - Outcome 3
-      required: true
-    - id: 22
-      name: review_outcome_comments
-      label: Review Outcome Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: continuous_improvement
-      label: Continuous Improvement
-      hint: null
-      type: select_multiple
-      options:
-      - Improvement 1
-      - Improvement 2
-      - Improvement 3
-      required: true
-    - id: 24
-      name: trial_design_rating
-      label: Trial Design Rating
-      hint: null
-      type: select_one
-      options:
-      - Rating 1
-      - Rating 2
-      - Rating 3
-      required: true
-    - id: 25
-      name: trial_environment_rating
-      label: Trial Environment Rating
-      hint: null
-      type: select_one
-      options:
-      - Rating 1
-      - Rating 2
-      - Rating 3
+      - 'Yes'
+      - 'No'
       required: true

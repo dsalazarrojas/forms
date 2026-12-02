@@ -1,95 +1,146 @@
 inputSchema:
   type: object
   properties:
-    title: new_year_checklist
+    title: New Year Goals Planning Checklist
     pages:
     - id: 1
-      name: new_year_checklist
-      label: new_year_checklist
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: planner_name
+      label: Your Name
+      hint: Optional if this list is just for you.
+      type: text
+      options: []
       required: false
     - id: 2
-      name: personal_goals
-      label: personal_goals
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: plan_year
+      label: Year You Are Planning
+      hint: The calendar year these goals are for, e.g. 2027.
+      type: number
+      options: []
+      required: true
     - id: 3
-      name: career_goals
-      label: career_goals
-      hint: null
-      type: select_one
+      name: focus_areas
+      label: Focus Areas This Year
+      hint: Check every area you want to actively work on.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Health and fitness
+      - Career and skills
+      - Finances
+      - Relationships and family
+      - Hobbies and creativity
+      - Travel
+      - Home and living
+      - Community and volunteering
       required: false
     - id: 4
-      name: financial_goals
-      label: financial_goals
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: top_goal
+      label: Top Goal For The Year
+      hint: The one goal that would make the year a success on its own.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: health_and_fitness
-      label: health_and_fitness
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: why_it_matters
+      label: Why This Goal Matters
+      hint: The reason you will remember in March when motivation dips.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: relationships
-      label: relationships
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: first_step
+      label: First Step And When
+      hint: The smallest concrete action you will take, and when, e.g. book gym tour by Jan 5.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: lifestyle_goals
-      label: lifestyle_goals
-      hint: null
+      name: health_actions
+      label: Health Actions Planned
+      hint: Check the health commitments you are making.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Regular exercise routine
+      - Better sleep schedule
+      - Book overdue check-ups
+      - Nutrition changes
+      - Stress management practice
       required: false
     - id: 8
-      name: professional_goals
-      label: professional_goals
-      hint: null
+      name: money_actions
+      label: Money Actions Planned
+      hint: Check the financial housekeeping you intend to do.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Build emergency fund
+      - Pay down debt
+      - Start or increase savings
+      - Track spending monthly
+      - Review subscriptions and bills
       required: false
     - id: 9
-      name: travel_goals
-      label: travel_goals
-      hint: null
+      name: learning_goals
+      label: Learning And Skills
+      hint: Check what you want to learn or improve.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Course or certification
+      - Reading goal
+      - New language
+      - Public speaking
+      - Mentoring others
       required: false
     - id: 10
-      name: miscellaneous
-      label: miscellaneous
-      hint: null
+      name: travel_plans
+      label: Travel Plans
+      hint: What kind of traveling you want this year.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - One big trip
+      - Several short trips
+      - Explore locally
+      - No travel planned
+      required: false
+    - id: 11
+      name: habits_to_build
+      label: Habits To Build
+      hint: Positive routines you want to establish, e.g. 10-minute daily walk.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: habits_to_reduce
+      label: Habits To Quit Or Reduce
+      hint: Things you want less of this year, e.g. late-night scrolling.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: support_needed
+      label: Support Or Accountability
+      hint: How you will stay accountable.
+      type: select_one
+      options:
+      - Accountability partner
+      - Friend or family member
+      - Coach or paid class
+      - App or habit tracker
+      - Going solo
+      required: false
+    - id: 14
+      name: review_cadence
+      label: Progress Review Cadence
+      hint: How often you will sit down and check progress against this list.
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - Quarterly
+      - End of year only
+      required: false
+    - id: 15
+      name: notes
+      label: Notes
+      hint: Anything else worth writing down for your future self.
+      type: text
+      options: []
       required: false

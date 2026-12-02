@@ -1,53 +1,36 @@
-# Gala Dinner Fundraising Event Feedback Form - Help Guide
+# Gala Dinner Fundraising Event Feedback Form — Help Guide
 
 ## Purpose
 
-This form is designed to collect feedback on the gala dinner event, and we would be grateful if you could take a few minutes to share your thoughts and opinions. Your input will help us understand what worked well and where we can improve for future events.
+This form collects feedback from guests at the gala dinner fundraising event. Attendees, donors, sponsors, and volunteers rate the food, entertainment, venue, and fundraising activities, and share what they enjoyed most and how to improve next year. The organizing committee uses the responses to plan a better event and to understand how supporters felt about the evening.
 
 ## How To Complete This Form
 
-* Make sure to complete all fields that are marked as "required" to ensure your feedback is submitted accurately.
-* For fields like "select_one" and "select_multiple", choose the option that best reflects your experience or preference.
-* You can submit your email address and phone number if you wish to be contacted for further feedback or to be informed about future events.
-* Take your time and answer each question honestly, and don't hesitate to express your opinions and suggestions.
+Start by telling us how you attended the event — as a donor, guest, sponsor, volunteer, staff, or other. Share a few words of overall impression, then rate the food, entertainment, venue, and the auction or fundraising activities using the Excellent to Poor scale. Select everything you enjoyed most, give the event an overall rating, and tell us how likely you are to attend a future event. Rate your satisfaction with what your donation supported only if it applies to you. Use the Suggestions field for anything you would change next year, and leave your email only if you want to hear about future events.
 
 ## Field-by-Field Explanation
 
-* **What was your impression of the event? (id: 1)** (`gala_dinner_event`, text, optional)
-	+ Please provide a brief description of your overall impression of the event.
-* **How would you rate the food? (id: 2)** (`food_rating`, number, optional)
-	+ Choose a number to rate the quality of food at the event.
-* **How would you rate the entertainment? (id: 3)** (`entertainment_rating`, number, optional)
-	+ Choose a number to rate the quality of entertainment at the event.
-* **Any additional feedback? (id: 4)** (`feedback`, note, optional)
-	+ Feel free to share any thoughts or suggestions you have about the event.
-* **Who organized this event? (id: 5)** (`event_organizer`, text, optional)
-	+ Enter the name of the person or organization that organized the event.
-* **Contact information (id: 6)** (`contact_info`, text, optional)
-	+ Provide your name, address, and any other relevant contact information if you wish to be contacted.
-* **Email (id: 7)** (`email`, email, optional)
-	+ Enter your email address if you wish to be contacted or informed about future events.
-* **Phone (id: 8)** (`phone`, text, optional)
-	+ Provide your phone number if you wish to be contacted or informed about future events.
-* **Date (id: 9)** (`date`, date, optional)
-	+ Enter the date of the event.
-* **Time (id: 10)** (`time`, time, optional)
-	+ Enter the time of the event.
-* **What is your relationship with the event? (id: 11)** (`select_one`, select_one, optional)
-	+ Choose one of the options: Donor, Attendee, Volunteer, or Other.
-* **What did you enjoy most? (id: 12)** (`select_multiple`, select_multiple, optional)
-	+ Choose all that apply: Food, Entertainment, Music, or Other.
-* **Event date (id: 13)** (`date_range`, date, optional)
-	+ Enter the date of the event.
-* **Event time (id: 14)** (`time_range`, time, optional)
-	+ Enter the time of the event.
-* **Event location (id: 15)** (`event_location`, text, optional)
-	+ Enter the location of the event.
-* **Select all that apply (id: 16)** (`select_multiple`, select_multiple, optional)
-	+ Choose all that apply: Music, Food, Dancing, or Other.
-* **How would you rate the overall event? (id: 17)** (`select_one`, select_one, optional)
-	+ Choose one of the options: Excellent, Good, Fair, or Poor.
-* **How likely are you to attend another event like this? (id: 18)** (`select_one`, select_one, optional)
-	+ Choose one of the options: Yes, No.
-* **How satisfied are you with the value of your donation? (id: 19)** (`select_one`, select_one, optional)
-	+ Choose one of the options: Very satisfied, Somewhat satisfied, Neutral, Somewhat dissatisfied, Very dissatisfied.
+- **How Did You Attend the Event (1)**: Your role at the gala — donor, guest, sponsor, volunteer, staff, or other.
+- **Overall Impression of the Event (2)**: A few words describing your impression of the evening.
+- **Food Rating (3)**: Rate the food served at the event.
+- **Entertainment Rating (4)**: Rate the entertainment, such as live music or performances.
+- **Venue Rating (5)**: Rate the venue and its location.
+- **Auction or Fundraising Activities Rating (6)**: Rate the auction, paddle raise, or other fundraising activities.
+- **What Did You Enjoy Most (7)**: Everything that stood out, from food to networking.
+- **Overall Event Rating (8)**: Your overall rating of the event.
+- **Would You Attend Another Event Like This (9)**: How likely you are to come to a future event.
+- **Satisfaction With the Value of Your Donation (10)**: Optional. How satisfied you are with what your donation supported.
+- **Suggestions for Next Year (11)**: Anything you would change or add.
+- **Email Address (12)**: Optional. Where future-event invitations should be sent.
+
+## Tips
+
+- Answer each rating honestly — specific feedback helps the committee make real improvements.
+- If you did not take part in the auction or give a donation, leave those questions blank rather than guessing.
+- Leave your email only if you actually want to hear about future events; otherwise your feedback stays anonymous.
+
+## Before Publishing
+
+- This form collects opinions and satisfaction ratings — it is not a formal donor satisfaction report, and responses should not be presented to the public as one.
+- Do not imply in the form or its announcement that responses confirm any tax-deductible status of donations; tax information should come from the organization's own receipting process.
+- Keep the emails you collect private, use them only to invite people to future events as stated, and let people opt out easily; delete contact details once the event cycle is over if you no longer need them.

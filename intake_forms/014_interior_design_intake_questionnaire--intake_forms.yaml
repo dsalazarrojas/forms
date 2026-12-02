@@ -1,192 +1,161 @@
 inputSchema:
   type: object
   properties:
-    title: interior_design_intake_questionnaire
+    title: Interior Design Client Intake Questionnaire
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: client_info
-      label: client_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: design_project
-      label: design_project
-      hint: null
+      name: how_did_you_hear
+      label: How did you hear about us?
+      hint: Let us know how you found our studio.
       type: select_one
       options:
-      - Project A
-      - Project B
+      - Referred by a friend
+      - Social media
+      - Search engine
+      - Walk-in or event
+      - Other
       required: false
-    - id: 4
-      name: budget
-      label: budget
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: client_email
-      label: email
-      hint: 'Format: user@domain.com'
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: client_phone
-      label: phone
-      hint: null
+    - id: 2
+      name: full_name
+      label: Full name
+      hint: Your full name as it should appear on the proposal.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: design_project
+      label: Project type
+      hint: What kind of project are we planning together?
+      type: select_one
+      options:
+      - Living room redesign
+      - Kitchen renovation
+      - Bedroom makeover
+      - Home office design
+      - Full home design
+      - Other
+      required: true
+    - id: 4
+      name: budget
+      label: Project budget
+      hint: Approximate total budget in your local currency.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: client_email
+      label: Email address
+      hint: Where should we send the design proposal and estimates?
+      type: email
+      options: []
+      required: true
+    - id: 6
+      name: client_phone
+      label: Phone number
+      hint: Best number to reach you about the project.
+      type: text
+      options: []
+      required: true
     - id: 7
       name: design_style
-      label: design_style
-      hint: null
+      label: Preferred styles
+      hint: Select every style you like.
       type: select_multiple
       options:
       - Modern
       - Contemporary
       - Rustic
       - Mid Century
-      required: false
+      - Traditional
+      - Industrial
+      - Minimalist
+      required: true
     - id: 8
       name: desired_space
-      label: desired_space
-      hint: null
+      label: Spaces to design
+      hint: List the rooms or areas you want us to redesign.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: design_goals
-      label: design_goals
-      hint: null
+      label: Design goals
+      hint: What should the finished space feel like or help you accomplish?
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: project_start_date
-      label: project_start_date
-      hint: null
+      label: Anticipated start date
+      hint: When would you like the project to begin?
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
       name: project_end_date
-      label: project_end_date
-      hint: null
+      label: Target completion date
+      hint: When do you need the space finished?
       type: date
       options: []
       required: false
     - id: 12
       name: designer_preferences
-      label: designer_preferences
-      hint: null
+      label: Designer preferences
+      hint: Any requirements for your designer, such as sustainable materials or a specific approach.
       type: text
       options: []
       required: false
     - id: 13
       name: color_scheme
-      label: color_scheme
-      hint: null
+      label: Color preferences
+      hint: Pick the palette you lean toward; we can refine it together.
       type: select_one
       options:
-      - Color Scheme 1
-      - Color Scheme 2
-      - Color Scheme 3
+      - Neutral
+      - Warm earth tones
+      - Cool blues and greens
+      - Bold and colorful
+      - Bright and white
+      - No strong preference
       required: false
     - id: 14
       name: furniture_style
-      label: furniture_style
-      hint: null
+      label: Furniture preferences
+      hint: Select the furniture looks you prefer.
       type: select_multiple
       options:
-      - Furniture Style 1
-      - Furniture Style 2
-      - Furniture Style 3
+      - Modern
+      - Traditional
+      - Vintage
+      - Custom built-ins
+      - Open shelving
+      - Not sure yet
       required: false
     - id: 15
-      name: client_notes
-      label: client_notes
-      hint: null
+      name: room_layout
+      label: Room layout
+      hint: Describe the current layout, dimensions, or any structural notes.
       type: text
       options: []
       required: false
     - id: 16
-      name: designer_notes
-      label: designer_notes
-      hint: null
+      name: room_layout_image_url
+      label: Photo or floor plan link
+      hint: Paste a link to a photo or floor plan of the space.
       type: text
       options: []
       required: false
     - id: 17
-      name: room_layout
-      label: room_layout
-      hint: null
+      name: client_notes
+      label: Additional details
+      hint: Anything else we should know about your project, lifestyle, or timeline.
       type: text
       options: []
       required: false
     - id: 18
-      name: room_layout_additional_info
-      label: room_layout_additional_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: room_layout_image
-      label: room_layout_image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: client_budget
-      label: client_budget
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: client_budget_additional_info
-      label: client_budget_additional_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: room_layout_image_url
-      label: room_layout_image_url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: designer_notes_additional_info
-      label: designer_notes_additional_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: color_scheme_additional_info
-      label: color_scheme_additional_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: furniture_style_additional_info
-      label: furniture_style_additional_info
-      hint: null
+      name: designer_notes
+      label: Notes for our team
+      hint: Optional internal notes for the design team.
       type: text
       options: []
       required: false

@@ -1,77 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: self_development_and_life_history_assessment_form
+    title: Self Development and Life History Assessment Form
     pages:
     - id: 1
-      name: user_name
-      label: User Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like it shown on your assessment record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: birth_date
-      label: birth_date
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth (YYYY-MM-DD)
       type: date
       options: []
       required: false
     - id: 3
-      name: gender
-      label: Gender
-      hint: null
-      type: select_one
-      options:
-      - Female
-      - Male
-      required: false
+      name: email
+      label: Email Address
+      hint: Enter the email where follow-up materials can be sent
+      type: email
+      options: []
+      required: true
     - id: 4
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Enter your preferred phone number, including country code if outside your local area
       type: text
       options: []
       required: false
     - id: 5
-      name: address
-      label: Address
-      hint: null
+      name: current_location
+      label: Current City and Country
+      hint: Enter the city and country where you currently live (e.g., Lisbon, Portugal)
       type: text
       options: []
       required: false
     - id: 6
-      name: country
-      label: Country
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: life_stage
+      label: Current Life Stage Focus
+      hint: Select the life area you most want to focus on right now
+      type: select_one
+      options:
+      - Education and skill building
+      - Career and purpose
+      - Relationships and family
+      - Health and wellbeing
+      - Personal growth and identity
+      required: true
     - id: 7
-      name: region
-      label: Region
-      hint: null
+      name: personal_strengths
+      label: Personal Strengths
+      hint: List two or three strengths you rely on most (e.g., persistence, empathy, curiosity)
       type: text
       options: []
       required: false
     - id: 8
-      name: city
-      label: City
-      hint: null
+      name: growth_areas
+      label: Areas You Want to Develop
+      hint: Describe one or two areas where you would like to grow or improve
       type: text
       options: []
       required: false
     - id: 9
-      name: postal_code
-      label: Postal Code
-      hint: null
+      name: significant_life_events
+      label: Significant Life Events
+      hint: Briefly note two or three events that have shaped who you are today
       type: text
       options: []
       required: false
     - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: support_system
+      label: Support System
+      hint: Describe who supports you most (family, friends, mentor, community)
+      type: text
       options: []
       required: false
+    - id: 11
+      name: current_goals
+      label: Current Goals for the Next 6 Months
+      hint: Write one to three specific, personal goals you want to work toward
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: challenges
+      label: Current Challenges or Barriers
+      hint: Describe any obstacles that make progress harder right now
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: learning_preferences
+      label: How You Learn Best
+      hint: Select the approaches that help you learn and reflect most effectively
+      type: select_multiple
+      options:
+      - One-to-one coaching
+      - Group discussion
+      - Self-paced reading or video
+      - Hands-on practice
+      - Reflective journaling
+      required: false
+    - id: 14
+      name: consent_acknowledgment
+      label: Information Accuracy Confirmation
+      hint: Confirm that the information you provided is accurate and you consent to its use for assessment purposes
+      type: select_one
+      options:
+      - Yes, I confirm
+      - No, I need to revise
+      required: true

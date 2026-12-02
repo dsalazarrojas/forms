@@ -4,189 +4,179 @@ inputSchema:
     title: Provider Self Acceptance Survey
     pages:
     - id: 1
-      name: provider_survey
-      label: provider_survey
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: This confidential survey asks you to reflect on your own wellbeing, self-acceptance, and the support you receive at work. It is not a diagnostic assessment and there are no right or wrong answers.
+      type: note
       options: []
       required: false
     - id: 2
       name: personal_wellbeing
-      label: personal wellbeing
-      hint: null
+      label: How would you rate your personal wellbeing right now?
+      hint: Choose the option that best describes how you have been feeling recently.
       type: select_one
       options:
       - Excellent
+      - Good
       - Fair
       - Poor
-      required: false
+      required: true
     - id: 3
-      name: supportive_environment
-      label: supportive_environment
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Fair
-      - Poor
-      required: false
-    - id: 4
-      name: supportive_colleagues
-      label: supportive_colleagues
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: supportive_management
-      label: supportive_management
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: mental_health_discussions
-      label: mental_health_discussions
-      hint: null
-      type: select_one
-      options:
-      - Frequently
-      - Occasionally
-      - Rarely
-      required: false
-    - id: 7
-      name: self_awareness
-      label: self_awareness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: self_esteem
-      label: self Esteem
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: self_acceptance
-      label: self_acceptance
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: I generally accept myself as I am.
+      hint: Rate how much you agree with this statement.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
+    - id: 4
+      name: self_awareness
+      label: I understand my own emotions and reactions.
+      hint: Rate how much you agree with this statement.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
+    - id: 5
+      name: self_confidence
+      label: I feel confident in my ability to handle my work role.
+      hint: Rate how much you agree with this statement.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
+    - id: 6
+      name: self_esteem
+      label: I feel good about myself and my abilities.
+      hint: Rate how much you agree with this statement.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
+    - id: 7
+      name: supportive_environment
+      label: How supportive do you find your overall work environment?
+      hint: Consider the general culture and atmosphere where you work.
+      type: select_one
+      options:
+      - Very supportive
+      - Somewhat supportive
+      - Neutral
+      - Somewhat unsupportive
+      - Very unsupportive
+      required: true
+    - id: 8
+      name: supportive_colleagues
+      label: How supported do you feel by your colleagues?
+      hint: Consider the practical and emotional support you receive from coworkers.
+      type: select_one
+      options:
+      - Very supported
+      - Somewhat supported
+      - Neutral
+      - Somewhat unsupported
+      - Very unsupported
+      required: true
+    - id: 9
+      name: supportive_management
+      label: How supported do you feel by management?
+      hint: Consider the support you receive from supervisors and leadership.
+      type: select_one
+      options:
+      - Very supported
+      - Somewhat supported
+      - Neutral
+      - Somewhat unsupported
+      - Very unsupported
+      required: true
     - id: 10
-      name: self_acceptance_score
-      label: self_acceptance_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: mental_health_professional_help
-      label: mental_health_professional_help
-      hint: null
+      name: mental_health_discussions_colleagues
+      label: How often do you have open conversations about wellbeing with colleagues?
+      hint: Choose the option that best reflects how often these conversations happen.
       type: select_one
       options:
       - Frequently
       - Occasionally
       - Rarely
-      required: false
+      - Never
+      required: true
+    - id: 11
+      name: mental_health_discussions_management
+      label: How often are wellbeing topics raised by management?
+      hint: Choose the option that best reflects how often management raises these topics.
+      type: select_one
+      options:
+      - Frequently
+      - Occasionally
+      - Rarely
+      - Never
+      required: true
     - id: 12
-      name: self_awareness_score
-      label: self_awareness_score
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: professional_help_frequency
+      label: Have you sought or considered professional support for your wellbeing?
+      hint: Choose the option that best describes your situation.
+      type: select_one
+      options:
+      - Currently receiving
+      - Previously sought
+      - Considering
+      - Not currently
+      required: true
     - id: 13
-      name: self_confidence
-      label: self_confidence
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_wellbeing_satisfaction
+      label: How satisfied are you with the wellbeing support available at work?
+      hint: Rate your overall satisfaction with the support your workplace provides.
+      type: select_one
+      options:
+      - Very satisfied
+      - Somewhat satisfied
+      - Neutral
+      - Somewhat dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 14
-      name: self_acceptance_and_personal_wellbeing_score
-      label: self_acceptance_and_personal_wellbeing_score
-      hint: null
+      name: comments
+      label: Comments
+      hint: Share any additional thoughts about your wellbeing or the support you receive.
       type: text
       options: []
       required: false
     - id: 15
-      name: supportive_environment_and_colleague
-      label: supportive_environment_and_colleague
-      hint: null
+      name: suggestions
+      label: What could improve provider wellbeing and support in your workplace?
+      hint: Suggest anything that would help you and your colleagues feel more supported.
       type: text
       options: []
       required: false
     - id: 16
-      name: mental_health_discussions_with_colleagues
-      label: mental_health_discussions_with_colleagues
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Optional - enter your email if you are happy to be contacted about your responses or available support.
+      type: email
       options: []
       required: false
     - id: 17
-      name: mental_health_discussions_with_management
-      label: mental_health_discussions_with_management
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: self_awareness_and_confidence_score
-      label: self_awareness_and_confidence_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: self_acceptance_and_personal_wellbeing_score
-      label: self_acceptance_and_personal_wellbeing_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: supportive_colleagues_and_confidence
-      label: supportive_colleagues_and_confidence
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: supportive_management_and_confidence
-      label: supportive_management_and_confidence
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: mental_health_discussions_and_colleagues
-      label: mental_health_discussions_and_colleagues
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: self_awareness_and_confidence_score
-      label: self_awareness_and_confidence_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: mental_health_discussions_and_management
-      label: mental_health_discussions_and_management
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: self_esteem_and_confidence
-      label: self Esteem_and_confidence
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: follow_up
+      label: Would you like someone to follow up with you about your responses?
+      hint: Select 'True' if you would like a follow-up conversation about support available to you.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

@@ -4,201 +4,160 @@ inputSchema:
     title: Primary School Pre-Registration Form Template
     pages:
     - id: 1
-      name: school_name
-      label: School Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: parent_name
-      label: Parent Name
-      hint: null
+      label: Parent or Guardian Full Name
+      hint: Enter the full name of the parent or guardian completing this form.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: relationship_to_student
+      label: Relationship to Student
+      hint: How is this person related to the student?
+      type: select_one
+      options:
+      - Parent
+      - Guardian
+      - Grandparent
+      - Other relative
+      - Other
+      required: true
     - id: 3
-      name: student_name
-      label: Student Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: school_email
-      label: School Email
-      hint: null
+      name: parent_email
+      label: Parent or Guardian Email
+      hint: Use the address you want the school to send confirmation and follow-up messages to.
       type: email
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 4
+      name: contact_number
+      label: Contact Number
+      hint: Best phone number to reach you, including the area code.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: address
-      label: Address
-      hint: null
+      label: Home Address
+      hint: Full mailing address of the student's primary residence.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: student_name
+      label: Student Name
+      hint: Enter the child's full legal name as it should appear on school records.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter the child's date of birth so the school can assign the correct grade.
+      type: date
+      options: []
+      required: true
     - id: 8
-      name: student_image_id
-      label: Student Image ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: gender
       label: Gender
-      hint: null
+      hint: Optional — share only if you are comfortable including it on the student record.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Female
+      - Male
+      - Non-binary
+      - Prefer not to say
       required: false
-    - id: 10
+    - id: 9
       name: nationality
       label: Nationality
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
+      hint: The child's nationality or country of citizenship, if you wish to provide it.
+      type: text
+      options: []
       required: false
-    - id: 11
+    - id: 10
       name: blood_group
       label: Blood Group
-      hint: null
+      hint: Optional — used only for the school health record if you choose to share it.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
+      - A+
+      - A-
+      - B+
+      - B-
+      - AB+
+      - AB-
+      - O+
+      - O-
+      - Not known
       required: false
-    - id: 12
+    - id: 11
       name: religion
       label: Religion
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      hint: Optional — include only if you want it recorded on the student file.
+      type: text
+      options: []
       required: false
-    - id: 13
+    - id: 12
       name: medical_condition
-      label: Medical Condition
-      hint: null
+      label: Medical Conditions
+      hint: Select any conditions the school should know about so staff can plan support. Choose "None" if there are none.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
+      - None
+      - Asthma
+      - Allergies
+      - Diabetes
+      - Epilepsy
+      - ADHD
+      - Other
+      required: false
+    - id: 13
+      name: medical_notes
+      label: Medical Notes or Care Instructions
+      hint: Describe anything you selected above, current medications, or instructions school staff should follow.
+      type: text
+      options: []
       required: false
     - id: 14
       name: medical_report_upload
       label: Medical Report Upload
-      hint: null
+      hint: If you have a doctor's report or care plan, paste a secure link or file reference here. Leave blank if there is none.
       type: text
       options: []
       required: false
     - id: 15
-      name: parent_sign
-      label: Parent Sign
-      hint: null
+      name: anticipated_grade
+      label: Anticipated Grade or Class
+      hint: The grade or class the child will enter, for example Grade 1.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: student_sign
-      label: Student Sign
-      hint: null
+      name: previous_school
+      label: Previous School
+      hint: The child's current or most recent school, if any.
       type: text
       options: []
       required: false
     - id: 17
-      name: signature_upload
-      label: Signature Upload
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name and phone number of someone the school can reach in an emergency other than the parent or guardian.
       type: text
       options: []
       required: false
     - id: 18
-      name: signature_type
-      label: Signature Type
-      hint: null
+      name: remarks
+      label: Additional Remarks
+      hint: Anything else you would like the school to know about the student or the registration.
       type: text
       options: []
       required: false
     - id: 19
-      name: remarks
-      label: Remarks
-      hint: null
+      name: parent_sign
+      label: Parent or Guardian Signature
+      hint: Type your full name to confirm the information above is accurate and given on behalf of the student.
       type: text
       options: []
-      required: false
-    - id: 20
-      name: admission_status
-      label: Admission Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 21
-      name: admission_date
-      label: Admission Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: student_id
-      label: Student ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: student_class
-      label: Student Class
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: parent_email
-      label: Parent Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: school_address
-      label: School Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

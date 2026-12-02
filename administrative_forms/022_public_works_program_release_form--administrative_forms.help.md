@@ -1,30 +1,25 @@
-# public-works-program-release-form - Help Guide
+# Public Works Program Release Form - Help Guide
 ## Purpose
-The Public Works Program Release Form is used to obtain releases from participants in a public works program, verifying their understanding of project risks and terms and conditions.
+
+This form records a participant's acknowledgment of risks and release terms for a public works project or community program. Use it when enrolling workers, volunteers, or residents in activities that involve physical work, site access, or public-infrastructure exposure. It documents who is participating, which project is covered, and what the participant confirms before work begins.
 
 ## How To Complete This Form
-1. Fill in your name as the participant.
-2. Enter the project name in which you are involved.
-3. Select the contract date when the release applies.
-4. Choose the correct option regarding the risks associated with the project (you understand, you have read and understood, you have read, understand, and acknowledge).
-5. Confirm that you have read and understood the release terms and conditions.
-6. Sign your name as the participant.
+
+1. Enter your full legal name, the project or program name, and the agreement date.
+2. Read the separate risk information sheet and release terms provided by the organizer before selecting your acknowledgment answers.
+3. Add an emergency contact, then type your full name as a signature and enter the signing date.
 
 ## Field-by-Field Explanation
-- **Participant Name** (`participant_name`, text, required): Enter your name as the participant.
-- **Project Name** (`project_name`, text, required): Enter the name of the project in which you are involved.
-- **Contract Date** (`contract_date`, date, required): Select the date when the release applies.
-- **Risks Acknowledgment** (`risk_acknowledgment`, select_multiple, required): Choose the correct option regarding the risks associated with the project:
-  - I understand the risks associated with this project
-  - I have read and understood the risks associated with this project
-  - I have read, understand, and acknowledge the risks associated with this project
-- **Release Terms and Conditions** (`release_terms_and_conditions`, select_one, required): Confirm that you have read and understood the release terms and conditions:
-  - I have read and understood the release terms and conditions
-  - I have not read the release terms and conditions
-- **Participant Signature** (`release_form_signature`, text, required): Sign your name as the participant.
 
-## Tips
-- Ensure you have read and understood the project details and risks before completing this form.
-- Double-check the provided information for accuracy.
-- Do not complete this form if you have already submitted a similar form or agreement.
-- If you are unsure about any of the questions, contact the form administrator at form@gic.mx.
+* **Participant Name** (required): Your full legal name as the person being released.
+* **Project or Program Name** (required): The public works project this release applies to (e.g., Downtown Sidewalk Restoration).
+* **Agreement Date** (required): The effective date of the release or program start.
+* **Risk Acknowledgment** (required): Confirm you have been informed of the risks, or indicate you need more information and do not sign until questions are resolved.
+* **Release Terms Confirmation** (required): Confirm you have received and understood the separate terms document; select the second option only if you have not yet reviewed them — do not sign in that case.
+* **Emergency Contact Name and Phone** (optional): A person to contact in case of an incident on site.
+* **Participant Signature** (required): Type your full name to record your acknowledgment.
+* **Signature Date** (required): The date you complete this form.
+
+## Before publishing
+
+This form captures an acknowledgment — it is not legal advice and does not by itself create a legally sufficient release or waiver. Have your agency attorney review the actual risk description and release language that participants receive alongside this form, and store signed responses securely with restricted access and a defined retention period. Do not ask participants to waive rights that cannot be waived in your jurisdiction, and ensure anyone who selects "I need more information" or "I have not yet reviewed the terms" is not treated as having signed. Provide the full terms document as a separate attachment or linked page and confirm insurance, safety training, and supervision are addressed outside this form.

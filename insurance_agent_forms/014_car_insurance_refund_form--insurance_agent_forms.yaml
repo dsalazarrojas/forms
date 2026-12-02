@@ -204,8 +204,8 @@ inputSchema:
       hint: Yes or no
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes - cancelled
+      - No - not cancelled
       - Pending
       required: true
     - id: 27
@@ -277,7 +277,7 @@ inputSchema:
       options:
       - Yes - will attach
       - Yes - submitted separately
-      - 'False'
+      - No - not available
       required: true
     - id: 35
       name: document_type

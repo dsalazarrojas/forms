@@ -1,67 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: electric_vehicle_maintenance_program_admission_form
+    title: Electric Vehicle Maintenance Program Admission Form
     pages:
     - id: 1
-      name: applicant_info
-      label: Applicant Information
-      hint: null
+      name: applicant_name
+      label: Applicant Full Name
+      hint: Enter your full name as it should appear on the application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter your email address for admission updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: professional_info
-      label: Professional Experience
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter the best phone number to reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: vehicle_info
-      label: Vehicle Information
-      hint: null
+      name: vehicle_make_model
+      label: Electric Vehicle Make and Model
+      hint: Enter the make and model of your electric vehicle, or "Not yet owned" if applying before purchase.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: electric_vehicle_info
-      label: Electric Vehicle Details
-      hint: null
-      type: text
+      name: vehicle_year
+      label: Vehicle Model Year
+      hint: Enter the model year, or the expected year if not yet purchased.
+      type: number
       options: []
       required: false
     - id: 6
-      name: maintenance_certificates
-      label: Maintenance Certifications
-      hint: List maintenance certificates if relevant.
+      name: program_track
+      label: Program Track Applying For
+      hint: Select the program track you are applying for.
       type: select_one
       options:
-      - text
-      - Other
-      required: false
+      - Foundational EV maintenance and safety
+      - High-voltage systems and battery service
+      - Diagnostics and advanced troubleshooting
+      - Fleet EV maintenance specialization
+      required: true
     - id: 7
-      name: work_experience
-      label: Work Experience
-      hint: null
+      name: experience_level
+      label: Prior Experience Level
+      hint: Select the option that best describes your background.
       type: select_one
       options:
-      - text
-      - Other
-      required: false
+      - No prior automotive experience
+      - General automotive experience without EV focus
+      - Some EV maintenance experience
+      - Professional technician seeking EV certification
+      required: true
     - id: 8
-      name: education
-      label: Education
-      hint: null
+      name: certifications
+      label: Current Certifications
+      hint: Select your highest relevant certification. Choose the closest match.
       type: select_one
       options:
-      - text
-      - Other
+      - No current certifications
+      - ASE or equivalent entry-level certification
+      - Manufacturer-specific training
+      - Advanced high-voltage or EV certification
+      - Other (describe in statement)
       required: false
+    - id: 9
+      name: education
+      label: Highest Education Completed
+      hint: Select your highest education level.
+      type: select_one
+      options:
+      - High school or equivalent
+      - Vocational or technical school
+      - Associate degree
+      - Bachelor's degree or higher
+      required: false
+    - id: 10
+      name: motivation_statement
+      label: Statement of Interest
+      hint: Briefly explain why you are applying and how you plan to use this training.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: agreement
+      label: Program Agreement
+      hint: Confirm you understand this is an application for admission and not a guarantee of acceptance.
+      type: select_one
+      options:
+      - I confirm the information provided is accurate and I understand admission is subject to review.
+      required: true

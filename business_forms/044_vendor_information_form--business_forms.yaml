@@ -4,178 +4,94 @@ inputSchema:
     title: Vendor Information Form
     pages:
     - id: 1
-      name: company
-      label: company
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the legal name of the vendor company.
       type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
+      name: contact_person
+      label: Contact Person
+      hint: Enter the name of the person who is the main point of contact at the vendor.
       type: text
       options: []
       required: true
     - id: 3
-      name: address
-      label: address
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address where the primary contact can be reached.
+      type: email
       options: []
       required: true
     - id: 4
-      name: contact_person
-      label: contact_person
-      hint: null
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Enter a phone number where the vendor can be reached during business hours.
       type: text
       options: []
       required: true
     - id: 5
-      name: phone
-      label: phone
-      hint: null
+      name: company_address
+      label: Company Address
+      hint: Enter the street address of the vendor company, including city, state, and
+        postal code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: email
-      label: email
-      hint: null
+      name: vendor_type
+      label: Vendor Type
+      hint: Select the category that best describes what this vendor supplies.
+      type: select_one
+      options:
+      - Products or goods
+      - Services
+      - Raw materials
+      - Equipment and tools
+      - Professional services
+      - Other
+      required: true
+    - id: 7
+      name: tax_id
+      label: Tax Identification Number
+      hint: Enter the vendor's tax identification number if it is required for your
+        records.
       type: text
       options: []
       required: false
-    - id: 7
-      name: vendor_type
-      label: vendor_type
-      hint: null
+    - id: 8
+      name: payment_terms
+      label: Payment Terms
+      hint: Select the payment terms agreed with the vendor, if applicable.
+      type: select_one
+      options:
+      - Net 30
+      - Net 60
+      - Net 90
+      - Other
+      required: false
+    - id: 9
+      name: insurance_certificate
+      label: Current Insurance Certificate
+      hint: Let us know whether the vendor can provide a current certificate of insurance.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
-    - id: 8
-      name: vendor_status
-      label: vendor_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
+      - Not sure
       required: false
-    - id: 9
-      name: date
-      label: date
-      hint: null
+    - id: 10
+      name: relationship_start_date
+      label: Relationship Start Date
+      hint: Enter the date the working relationship with this vendor begins, if known.
       type: date
       options: []
       required: false
-    - id: 10
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 11
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: contact_person_phone
-      label: contact_person_phone
-      hint: null
+      name: vendor_notes
+      label: Additional Notes
+      hint: Add any notes about the vendor, such as services offered or special arrangements.
       type: text
-      options: []
-      required: false
-    - id: 13
-      name: vendor_type_other
-      label: vendor_type_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: vendor_status_other
-      label: vendor_status_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: company_other
-      label: company_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: address_other
-      label: address_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_person_other
-      label: contact_person_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: phone_other
-      label: phone_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: email_other
-      label: email_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: vendor_type_other
-      label: vendor_type_other
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: vendor_status_other
-      label: vendor_status_other
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 22
-      name: date_other
-      label: date_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: time_other
-      label: time_other
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: note_other
-      label: note_other
-      hint: null
-      type: note
       options: []
       required: false

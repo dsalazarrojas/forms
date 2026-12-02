@@ -1,190 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: property_investor_form_template
+    title: Property Investor Registration Form
     pages:
     - id: 1
-      name: property_investor_form
-      label: property_investor_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name as it appears on the registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_details
-      label: contact_details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Email for correspondence about this registration.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: property_details
-      label: property_details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Phone number where we can reach you about your property.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_address
-      label: contact_address
-      hint: null
+      name: company_name
+      label: Company or Investment Group
+      hint: Name of the company or group you invest through, if any.
       type: text
       options: []
       required: false
     - id: 5
       name: property_address
-      label: property_address
-      hint: null
+      label: Property Address
+      hint: Address of the property you are registering.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
+      name: property_type
+      label: Property Type
+      hint: Select the type of property you are registering.
+      type: select_one
+      options:
+      - Residential
+      - Commercial
+      - Industrial
+      - Land
+      - Mixed Use
+      required: true
+    - id: 7
       name: property_value
-      label: property_value
-      hint: null
+      label: Estimated Property Value
+      hint: Your current estimate of the property value; it is not an appraisal.
       type: number
       options: []
       required: false
-    - id: 7
-      name: property_type
-      label: property_type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
     - id: 8
       name: property_status
-      label: property_status
-      hint: null
+      label: Property Status
+      hint: Select the current status of the property.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - Available
+      - Under Contract
+      - Rented
+      - Under Renovation
+      required: true
     - id: 9
-      name: property_agent
-      label: property_agent
-      hint: null
+      name: investment_goal
+      label: Investment Goal
+      hint: Select your main goal for this property, if you have one.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Long-Term Rental
+      - Fix and Flip
+      - Commercial Lease
+      - Land Development
+      - Other
       required: false
     - id: 10
-      name: property_investor_agency
-      label: property_investor_agency
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
+      name: preferred_agency
+      label: Listing Agency or Brokerage
+      hint: Agency you would like to work with, if you already have one in mind.
+      type: text
+      options: []
       required: false
     - id: 11
       name: property_documents
-      label: property_documents
-      hint: null
+      label: Supporting Documents
+      hint: List any documents you plan to provide, such as a title report or inspection.
       type: text
       options: []
       required: false
     - id: 12
-      name: property_terms
-      label: property_terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: contact_person
-      label: contact_person
-      hint: This will be displayed on all documents and reports
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_cell
-      label: contact_cell
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_fax
-      label: contact_fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: property_notes
-      label: property_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: agent_notes
-      label: agent_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: contact_notes
-      label: contact_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: property_notes
-      label: property_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: terms_and_conditions
-      label: terms_and_conditions
-      hint: null
-      type: select_multiple
+      name: terms_agreement
+      label: I Agree to the Terms and Conditions
+      hint: Confirm you have read and agree to the terms and conditions.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 23
-      name: sign_date
-      label: sign_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
+      required: true
+    - id: 13
       name: sign_signature
-      label: sign_signature
-      hint: null
+      label: Signature
+      hint: Type your full name as your signature.
       type: text
       options: []
-      required: false
-    - id: 25
-      name: sign_date_signed
-      label: sign_date_signed
-      hint: null
+      required: true
+    - id: 14
+      name: sign_date
+      label: Date Signed
+      hint: Date you are submitting this registration.
       type: date
       options: []
-      required: false
+      required: true

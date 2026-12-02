@@ -1,39 +1,44 @@
-# Insurance Quote Form - Help Guide
+# Insurance Quote Request Form - Help Guide
+
 ## Purpose
-This form is designed to collect information for an insurance quote. It is divided into sections that correspond to different aspects of an insurance policy.
+
+This form lets people request a price quote for an insurance policy. It is used by prospective customers, and the agent or broker uses the details to prepare a quote. The form collects the applicant's contact information, the type of coverage they want, any coverage limits or deductibles they have in mind, and their preferred payment method.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter the client's information in the 'Client Info' section. This includes their name and address.
-2. Select the coverage type in the 'Coverage Type' section. This will determine what type of policy you are interested in.
-3. Enter the policy start date, end date, term years, and any other coverage details in the 'Coverage Details' section.
-4. Choose your payment method and amount in the 'Payment Method' section.
-5. Enter any necessary notes and comments in the 'Notes' section.
-6. Review the form to ensure all required fields are filled and that all information is accurate.
+
+To complete the form, follow these steps:
+
+1.  In the "Applicant Information" section, enter your full name, email, and optional phone number and address.
+2.  In the "Coverage Details" section, select the coverage type you are interested in.
+3.  Optionally, choose the coverage area, a proposed start date, a preferred policy term, a desired coverage limit, and a desired deductible.
+4.  Select your preferred payment method, add any additional details that could affect the quote, and submit.
 
 ## Field-by-Field Explanation
 
-* **Client Info** (`client_info`, `text`, required: false): Enter the client's name, address, and any other relevant contact information.
-* **Policy Holder** (`policy_holder`, `text`, required: false): Enter the client's or policyholder's name.
-* **Coverage Type** (`coverage_type`, `select_one`, required: false): Choose the type of coverage you are interested in. For example, health, life, or property.
-* **Coverage Area** (`coverage_area`, `select_multiple`, required: false): Choose the area of coverage, such as national, state, or international.
-* **Policy Start Date** (`policy_start_date`, `date`, required: false): Enter the start date of the policy.
-* **Policy End Date** (`policy_end_date`, `date`, required: false): Enter the end date of the policy.
-* **Policy Term Years** (`policy_term_years`, `number`, required: false): Enter the term length of the policy.
-* **Policy Limit** (`policy_limit`, `number`, required: false): Enter the policy limit or cap on coverage.
-* **Policy Deductible** (`policy_deductible`, `number`, required: false): Enter the deductible amount.
-* **Policy Deductible Notes** (`policy_deductible_notes`, `text`, required: false): Enter any notes or comments about the deductible.
-* **Policy Address** (`policy_address`, `text`, required: false): Enter the policy address.
-* **Payment Method** (`payment_method`, `select_one`, required: false): Choose how you will pay for the policy. For example, monthly, quarterly, or annually.
-* **Payment Amount** (`payment_amount`, `number`, required: false): Enter the payment amount.
-* **Payment Frequency** (`payment_frequency`, `select_one`, required: false): Choose how often you will pay for the policy. For example, monthly, quarterly, or annually.
-* **Payment Status** (`payment_status`, `select_one`, required: false): Choose the payment status. For example, paid, pending, or overdue.
-* **Payment Term** (`payment_term`, `select_one`, required: false): Choose the payment term. For example, short term, long term, or flexible term.
-* **Payment Terms** (`payment_terms`, `text`, required: false): Enter any payment terms or conditions.
-* **Payment Notes** (`payment_notes`, `text`, required: false): Enter any payment notes or comments.
-* **Notes** (`notes`, `text`, required: false): Enter any additional notes or comments about the policy.
-* **Contact Info** (`contact_info`, `text`, required: false): Enter any contact information.
-* **Payment Address** (`payment_address`, `text`, required: false): Enter the address for payment.
-* **Payment Method Notes** (`payment_method_notes`, `text`, required: false): Enter any payment method notes or comments.
-* **Policy Deductible Address** (`policy_deductible_address`, `text`, required: false): Enter the address for policy deductible.
-* **Policy Deductible Notes** (`policy_deductible_notes`, `text`, required: false): Enter any policy deductible notes or comments.
+*   **Applicant Information** (`applicant_header`, `note`): Section heading. No action needed.
+*   **Full Name** (`full_name`, `text`, required): The name of the person requesting the quote.
+*   **Email Address** (`email`, `email`, required): Where the quote will be sent.
+*   **Phone Number** (`phone`, `text`, optional): A number to reach you if clarification is needed.
+*   **Property or Mailing Address** (`address`, `text`, optional): The address the quote is based on, where relevant.
+*   **Coverage Details** (`coverage_header`, `note`): Section heading. No action needed.
+*   **Coverage Type** (`coverage_type`, `select_one`, required): The kind of coverage you want, such as auto, home, health, life, business, or travel.
+*   **Coverage Area** (`coverage_area`, `select_multiple`, optional): Where the coverage should apply.
+*   **Proposed Start Date** (`policy_start_date`, `date`, optional): When you would like coverage to begin.
+*   **Preferred Policy Term (Years)** (`policy_term_years`, `number`, optional): How long you want the coverage to last.
+*   **Desired Coverage Limit** (`policy_limit`, `number`, optional): The maximum coverage amount you are considering.
+*   **Desired Deductible** (`policy_deductible`, `number`, optional): The deductible you are comfortable with.
+*   **Preferred Payment Method** (`payment_method`, `select_one`, optional): How you would prefer to pay.
+*   **Additional Details** (`additional_details`, `note`, optional): Information that could affect the quote, such as property details or driving history.
+
+## Tips
+
+*   Provide accurate information. Mistakes can change the quote and may affect a later application.
+*   If you are unsure of a coverage amount, leave the limit and deductible fields blank and ask for options in the quote.
+*   Submit separate requests if you need quotes for more than one type of coverage.
+
+## Before Publishing
+
+*   This form collects a request for a quote only; it does not create, bind, or guarantee any insurance coverage.
+*   A quote is an estimate. Actual prices and terms depend on underwriting and a completed application, so avoid wording that implies a specific price or coverage is guaranteed.
+*   The form gathers personal and financial information. Keep it private, share it only with licensed staff who need it, and follow the data-protection rules that apply to insurance lead collection in your jurisdiction.
+*   Check that your organization's practices for collecting and handling quote requests meet the requirements where you operate before making this form live.

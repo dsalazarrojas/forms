@@ -1,67 +1,36 @@
-thinking...
+# Recruitment Plan Approval Form - Help Guide
+## Purpose
 
-This form is intended to be a tool for management to review and approve or reject recruitment plans submitted by HR teams or other department representatives. It is meant to facilitate the evaluation and approval process for new hires, ensuring that all necessary information and approvals are gathered before moving forward with the hiring process.
+This form lets HR teams or department representatives submit a recruitment plan for a new hire so management can review and approve, reject, or hold it. It collects the position details, budget and headcount information, the plan itself, and the requester's contact details, and records the manager's decision and approval date. It is used to keep the hiring process consistent and documented.
 
-To complete this form, follow these steps:
-1.  Enter your user email address in the 'User Email' field.
-2.  Provide the department in which the job is being filled.
-3.  Enter the title of the job being created.
-4.  Select the type of position, whether it's full-time, part-time or contract.
-5.  Enter the date you intend to hire for the new position.
-6.  Specify the budgeted position in the organization.
-7.  Describe the recruitment plan details.
-8.  Select the approver(s) to review and approve or reject the recruitment plan.
-9.  Leave comments if necessary for further clarification or feedback.
-10.  Select the submitter who created the form.
-11.  Enter the date the form was submitted.
-12.  Enter the date the plan was approved.
-13.  Leave comments if the plan was approved.
-14.  Choose the status of the plan, whether it's approved, pending, or rejected.
-15.  Enter a unique form ID.
-16.  Select the tool assigned for the recruitment plan.
-17.  Enter the name of the person who created the form.
-18.  Select the person who submitted the form.
-19.  Enter the date the form was created.
-20.  Enter the date the form was last updated.
-21.  Enter the date the form was deleted.
-22.  Enter the number of comments attached to the form.
-23.  Leave comments for further feedback.
-24.  Enter comments in HTML format for further reference.
-25.  Enter any other comments or feedback.
+## How To Complete This Form
 
-**Recruitment Plan Approval Form - Help Guide**
+1. Enter your email address, your name, and the date the plan is submitted.
+2. Provide the department, job title, job type, and the number of positions the plan covers.
+3. Say whether the position is budgeted and enter the target hire date.
+4. Describe the recruitment plan, including how you intend to source candidates and the key requirements.
+5. If you are the approver, select the approval decision, and optionally add your name, the decision date, and comments.
 
-**Purpose**
-The Recruitment Plan Approval Form is a tool used for management to review and approve or reject recruitment plans submitted by HR teams or other department representatives.
+## Field-by-Field Explanation
 
-**How To Complete This Form**
+* **Requester Email** (email, required): Enter the email of the person requesting this recruitment plan.
+* **Department** (text, required): Enter the department that needs the new hire.
+* **Job Title** (text, required): Enter the title of the position being recruited.
+* **Job Type** (select one, required): Select whether the position is full-time, part-time, or contract.
+* **Number of Positions** (number, required): Enter how many positions this recruitment plan covers.
+* **Is This a Budgeted Position?** (select one, required): Select Yes if the position has been approved in the budget.
+* **Target Hire Date** (date, required): Enter the target start date for the new hire.
+* **Recruitment Plan Details** (text, required): Describe the plan, including sourcing channels, timeline, and key requirements.
+* **Submitter Name** (text, required): Enter your name as the person submitting this plan.
+* **Date Submitted** (date, required): Enter the date the plan is submitted for approval.
+* **Manager Approval** (select one, required): Select the approval decision for this recruitment plan.
+* **Approver Name** (text, optional): Enter the name of the manager who reviews the plan.
+* **Approval Date** (date, optional): Enter the date the plan was approved or rejected.
+* **Approver Comments** (text, optional): Leave comments for the requester about the decision.
 
-To complete this form, follow the steps outlined above.
+## Before Publishing
 
-**Field-by-Field Explanation**
-
-*   **User Email**: Enter your user email address.
-*   **Department**: Provide the department in which the job is being filled.
-*   **Job Title**: Enter the title of the job being created.
-*   **Job Type**: Select the type of position, whether it's full-time, part-time, or contract.
-*   **Hire Date**: Enter the date you intend to hire for the new position.
-*   **Budgeted Position**: Specify the budgeted position in the organization.
-*   **Recruitment Plan Details**: Describe the recruitment plan details.
-*   **Manager Approval**: Select the approver(s) to review and approve or reject the recruitment plan.
-*   **Comments**: Leave comments if necessary for further clarification or feedback.
-*   **Submitter**: Select the submitter who created the form.
-*   **Date Submitted**: Enter the date the form was submitted.
-*   **Date Approved**: Enter the date the plan was approved.
-*   **Comments Approved**: Enter comments if the plan was approved.
-*   **Status**: Choose the status of the plan, whether it's approved, pending, or rejected.
-*   **Form ID**: Enter a unique form ID.
-*   **Assigned Tool**: Select the tool assigned for the recruitment plan.
-*   **Created By**: Enter the name of the person who created the form.
-*   **Submitted By**: Select the person who submitted the form.
-*   **Created At**: Enter the date the form was created.
-*   **Updated At**: Enter the date the form was last updated.
-*   **Deleted At**: Enter the date the form was deleted.
-*   **Comments Count**: Enter the number of comments attached to the form.
-*   **Comments**: Leave comments for further feedback.
-*   **Comments HTML**: Enter comments in HTML format for further reference.
-*   **Comments**: Enter any other comments or feedback.
+- This form records an internal approval workflow. It does not by itself create an employment offer or authorize spending, so keep the plan details consistent with your organization's hiring and budget policies.
+- The approval decision is a single status. If your process needs multiple signatures or interim steps, add those stages to the form.
+- Job and employment information is sensitive. Restrict access to the responses to HR and the relevant approvers, and follow your organization's data-protection rules.
+- Replace the approver and submitter fields with the actual roles or people in your organization before you use the form.

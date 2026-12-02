@@ -1,70 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: textbook_order_form
+    title: Textbook Order Form
     pages:
     - id: 1
-      name: main_page
-      label: main_page
-      hint: null
+      name: customer_name
+      label: Customer Full Name
+      hint: Enter the name for the order and shipping label
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: photo
-      label: photo
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Enter the email for order confirmation and updates
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: price
-      label: price
-      hint: null
-      type: number
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter a phone number for delivery coordination
+      type: text
       options: []
       required: true
     - id: 4
-      name: textbook_description
-      label: textbook_description
-      hint: null
+      name: textbook_title
+      label: Textbook Title
+      hint: Enter the full title of the textbook (e.g., Introduction to Biology, 5th Edition)
       type: text
       options: []
       required: true
     - id: 5
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: author_or_isbn
+      label: Author or ISBN
+      hint: Enter the author name or 10/13-digit ISBN to ensure the correct edition
+      type: text
+      options: []
       required: true
     - id: 6
-      name: coupon_code
-      label: coupon_code
-      hint: null
-      type: text
+      name: quantity
+      label: Quantity
+      hint: Enter the number of copies needed
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: order_notes
-      label: order_notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: format
+      label: Preferred Format
+      hint: Select the format you would like
+      type: select_one
+      options:
+      - New Print
+      - Used Print
+      - Rental
+      - eBook / Digital
+      required: true
     - id: 8
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
+      name: payment_method
+      label: Payment Method
+      hint: Select how you would like to pay
+      type: select_one
+      options:
+      - Credit Card
+      - Debit Card
+      - Purchase Order
+      - Financial Aid / Book Voucher
       required: true
     - id: 9
-      name: customer_phone
-      label: customer_phone
-      hint: null
+      name: coupon_code
+      label: Coupon or Voucher Code
+      hint: Enter a coupon code if you have one (optional)
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the full address where the books should be shipped
       type: text
       options: []
       required: true
+    - id: 11
+      name: order_notes
+      label: Order Notes
+      hint: Add any special instructions (e.g., rush delivery, campus pickup)
+      type: text
+      options: []
+      required: false

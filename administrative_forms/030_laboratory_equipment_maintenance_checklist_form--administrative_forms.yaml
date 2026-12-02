@@ -1,51 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: laboratory_equipment_maintenance_checklist_form
+    title: Laboratory Equipment Maintenance Checklist
     pages:
     - id: 1
-      name: section1_field1
-      label: form_section1_field1_label
-      hint: null
+      name: lab_name
+      label: Laboratory Name
+      hint: Name or identifier of the lab where the equipment is located
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: section1_field2
-      label: form_section1_field2_label
-      hint: null
+      name: equipment_name
+      label: Equipment Name
+      hint: Name or type of equipment being inspected (e.g., Centrifuge, Autoclave)
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: section2_field1
-      label: form_section2_field1_label
-      hint: null
+      name: equipment_id
+      label: Equipment ID or Asset Tag
+      hint: Asset tag or inventory number for this piece of equipment
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: inspection_date
+      label: Inspection Date
+      hint: Date this maintenance check was performed
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: inspected_by
+      label: Inspected By
+      hint: Full name of the person performing the inspection
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: overall_condition
+      label: Overall Condition
+      hint: Your assessment of the equipment's general condition today
+      type: select_one
+      options:
+      - Good — Fully Operational
+      - Fair — Minor Issues Noted
+      - Poor — Needs Service
+      - Out of Service — Do Not Use
+      required: true
+    - id: 7
+      name: checklist_items
+      label: Maintenance Checklist
+      hint: Check each item that passed inspection today
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Exterior clean and free of damage
+      - Cables, hoses, and connections secure
+      - Calibration up to date
+      - Safety guards and interlocks in place
+      - Consumables stocked or replaced as needed
+      - No unusual noise, vibration, or leaks
       required: false
-    - id: 4
-      name: section2_field2
-      label: form_section2_field2_label
-      hint: null
+    - id: 8
+      name: issues_found
+      label: Issues Found
+      hint: Describe any damage, wear, or malfunctions observed
       type: text
       options: []
       required: false
-    - id: 5
-      name: section2_field3
-      label: form_section2_field3_label
-      hint: null
+    - id: 9
+      name: action_required
+      label: Action Required
+      hint: Choose the next step for this equipment
+      type: select_one
+      options:
+      - No Action Needed
+      - Clean or Adjust — Staff Can Handle
+      - Schedule Service or Calibration
+      - Remove From Service — Tag Out
+      required: true
+    - id: 10
+      name: follow_up_date
+      label: Follow-Up or Next Service Date
+      hint: Date for next routine check or scheduled service
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: supervisor_notified
+      label: Supervisor Notified?
+      hint: Confirm whether the lab supervisor has been informed of the results
       type: select_one
       options:
       - 'Yes'
-      - 'No'
+      - No — Notification Needed
+      - Not Applicable — Routine Check
       required: false
-    - id: 6
-      name: form_section3
-      label: form_section3_label
-      hint: null
+    - id: 12
+      name: notes
+      label: Additional Notes
+      hint: Any other observations, photos referenced, or work order numbers
       type: text
       options: []
       required: false

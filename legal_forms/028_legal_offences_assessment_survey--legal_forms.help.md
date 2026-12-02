@@ -1,45 +1,38 @@
 # Legal Offences Assessment Survey - Help Guide
-## Purpose
-The Legal Offences Assessment Survey form is designed to collect data on legal cases, allowing users to track and assess various aspects of these cases. This form will help users evaluate and understand legal matters more effectively.
 
+## Purpose
+
+This survey helps a legal team, firm, or office collect and organize the facts of a matter involving an alleged offence so the case can be assessed consistently. It is filled out by attorneys, paralegals, investigators, or intake staff who are triaging or tracking a case. It collects the type of case, the details of the alleged incident, court and filing information, the current status, and basic assignment details.
 
 ## How To Complete This Form
-1.  Start by reviewing the form pages and identifying the specific areas of the form that you need to fill out.
-2.  Select the relevant options for each field, following the instructions provided below for each field.
-3.  Ensure that you complete all required fields accurately and thoroughly.
-4.  Review your responses for completeness and accuracy before submitting the form.
 
+Begin with the Case Type and Location of the Offence, which anchor the rest of the assessment. Fill in the case number, court, and docket details only if the matter has been filed - leave them blank when the case is still under investigation or not yet in court. Select the jurisdiction, court level, and case status based on the information available at the time. Set a realistic Case Priority, and use Case Notes to capture the substance of the matter that the structured fields do not cover.
 
 ## Field-by-Field Explanation
 
-*   **Offence Type** (`offense_type`, select_one, required: false): This field asks you to identify the type of legal offense involved. Please select the most accurate option from the provided choices.
-*   **Offence Date** (`offence_date`, date, required: false): Enter the date related to the legal offense.
-*   **Offence Location** (`offence_location`, text, required: false): Provide the location where the legal offense took place.
-*   **Case Number** (`case_number`, text, required: false): Enter the case number for the legal case.
-*   **Police Officer** (`police_officer`, text, required: false): Identify the police officer associated with the case.
-*   **Court Case Number** (`court_case_number`, text, required: false): Enter the court case number.
-*   **Case Status** (`case_status`, select_one, required: false): Indicate the current status of the case by selecting from the provided options.
-*   **Case Outcome** (`case_outcome`, text, required: false): Describe the outcome of the legal case.
-*   **Case Notes** (`case_notes`, text, required: false): Provide any additional notes or comments about the case.
-*   **Case Counsel** (`case_counsel`, text, required: false): Identify the counsel or lawyer associated with the case.
-*   **Case Docket** (`case_docket`, text, required: false): Enter the docket number of the case.
-*   **Court Name** (`court_name`, text, required: false): Enter the name of the court.
-*   **Court Level** (`court_level`, select_one, required: false): Indicate the level of the court by selecting from the provided options.
-*   **Jurisdiction** (`jurisdiction`, text, required: false): Specify the jurisdiction related to the case.
-*   **Legal Representative** (`legal_representative`, text, required: false): Identify the legal representative associated with the case.
-*   **Case Jurisdiction** (`case_jurisdiction`, text, required: false): Enter the jurisdiction related to the case.
-*   **Case Type** (`case_type`, select_multiple, required: false): Select the types of legal cases related to the case.
-*   **Case Outcome** (`case_outcome`, text, required: false): Describe the outcome of the case.
-*   **Court Docket Number** (`court_docket_number`, text, required: false): Enter the court docket number.
-*   **Case Status** (`case_status`, select_one, required: false): Indicate the status of the case by selecting from the provided options.
-*   **Case Officer** (`case_officer`, text, required: false): Identify the case officer.
-*   **Case Date** (`case_date`, date, required: false): Enter the date of the case.
-*   **Case Number 2** (`case_number2`, text, required: false): Enter the case number 2.
-*   **Case Number 3** (`case_number3`, text, required: false): Enter the case number 3.
-*   **Case Number 4** (`case_number4`, text, required: false): Enter the case number 4.
-
+- **Case Type**: The category of the matter, such as criminal, civil, or traffic.
+- **Date of the Alleged Offence**: When the incident is said to have occurred; leave blank if not known.
+- **Location of the Offence**: The city and state where the incident occurred.
+- **Case Number**: The court or police case number, if assigned.
+- **Court Name**: The court where the case is filed, if applicable.
+- **Docket Number**: The docket number from court filings, if available.
+- **Jurisdiction**: The authority governing the case, such as a state or federal jurisdiction.
+- **Court Level**: Whether the matter is before a trial court, an appellate court, or has not been filed.
+- **Case Status**: Where the case stands, from under investigation to closed.
+- **Assigned Officer or Investigator**: The officer or investigator handling the case, if known.
+- **Legal Representative**: The attorney or firm representing the relevant party, if any.
+- **Case Priority**: How urgently the case needs attention in your workflow.
+- **Case Notes**: Narrative details such as the allegation, witnesses, or open questions.
+- **Assessor Name**: Who completed the assessment, for accountability.
+- **Assessment Date**: When the assessment was completed.
 
 ## Tips
-*   Please ensure that you complete all required fields accurately and thoroughly.
-*   Review your responses carefully before submitting the form.
-*   If you have any doubts or questions about the form, refer to the form's purpose and instructions provided above.
+
+- Separate what is known from what is still in question in the Case Notes - a clear "unknown" saves the team from re-reading the file.
+- If the case has multiple charges or counts, use the Case Notes to list them rather than duplicating the form.
+- Enter case and docket numbers exactly as they appear on the filing; a single digit difference will break a records search.
+- Complete the survey as close to intake as possible while the facts are fresh, and use the Assessment Date to track how current the assessment is.
+
+## Before Publishing
+
+This form collects sensitive legal case information, so decide who can access the submissions and where the records are stored before making it public; share the link only through your secure internal channels rather than posting it openly. Do not present the survey as legal advice, a legal opinion, or an official court document - it is an internal assessment tool for organizing case facts. If your jurisdiction imposes record-keeping or data-protection obligations on case files, confirm with counsel that this intake workflow complies before using it for real matters. Review the option lists (particularly Case Type and Court Level) against the practice areas your team actually handles so the choices match your real caseload.

@@ -1,97 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: material_tracking_form
+    title: Material Usage Tracking Form
     pages:
     - id: 1
-      name: user_name
-      label: John Doe
-      hint: null
+      name: reporter_name
+      label: Reporter Name
+      hint: Enter your name so the inventory team can follow up with you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: material_used
-      label: material used
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: material_name
+      label: Material Name
+      hint: Full name of the material used, exactly as it appears on your inventory sheet.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: stock_level
-      label: stock level
-      hint: null
-      type: number
+      name: material_code
+      label: Material Code or SKU
+      hint: The internal code or SKU for this material, if you have one.
+      type: text
       options: []
       required: false
     - id: 4
+      name: category
+      label: Material Category
+      hint: Choose the group this material belongs to.
+      type: select_one
+      options:
+      - Raw Materials
+      - Packaging
+      - Electrical Parts
+      - Cleaning Supplies
+      - Tools and Equipment
+      - Other
+      required: true
+    - id: 5
+      name: quantity_used
+      label: Quantity Used
+      hint: How much of the material was consumed in this entry.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: unit_of_measure
+      label: Unit of Measure
+      hint: The unit that the quantity above is counted in.
+      type: select_one
+      options:
+      - Pieces
+      - Boxes
+      - Kilograms
+      - Liters
+      - Meters
+      - Pallets
+      required: true
+    - id: 7
       name: usage_date
-      label: usage date
-      hint: null
+      label: Usage Date
+      hint: The date the material was used.
       type: date
       options: []
-      required: false
-    - id: 5
-      name: tracking_number
-      label: tracking number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: material_tracking_form
-      label: material tracking form
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: assigned_tool
-      label: assigned tool
-      hint: null
+      name: stock_level_after
+      label: Stock Level After
+      hint: Remaining quantity on the shelf after this usage was recorded.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: stock_alert
+      label: Reorder Needed
+      hint: Mark yes if the remaining stock drops below your reorder point.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 9
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - business forms
-      - order forms
-      required: false
+      required: true
     - id: 10
-      name: description
-      label: description
-      hint: null
+      name: project_location
+      label: Project or Location
+      hint: The project, work order, or storage area the material was used in.
       type: text
       options: []
       required: false
     - id: 11
-      name: output_file
-      label: output file
-      hint: null
+      name: tracking_number
+      label: Tracking Number
+      hint: The invoice, receipt, or movement reference for this usage, if assigned.
       type: text
       options: []
       required: false
     - id: 12
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - business forms
-      - order forms
+      name: notes
+      label: Notes
+      hint: Anything the inventory team should know, such as damage, transfers, or special handling.
+      type: text
+      options: []
       required: false

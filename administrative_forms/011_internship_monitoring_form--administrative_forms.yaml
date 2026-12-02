@@ -1,81 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: internship_monitoring_form
+    title: Internship Progress Monitoring Form
     pages:
     - id: 1
-      name: intern_info
-      label: Intern Info
-      hint: null
+      name: intern_name
+      label: Intern Full Name
+      hint: Name of the intern being evaluated
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: supervisor_info
-      label: Supervisor Info
-      hint: null
+      name: internship_department
+      label: Department or Placement Area
+      hint: Team or unit where the internship is taking place
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: intern_progress
-      label: Intern Progress
-      hint: null
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Direct supervisor responsible for day-to-day oversight
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: performance_evaluation
-      label: Performance Evaluation
-      hint: null
-      type: text
+      name: supervisor_email
+      label: Supervisor Email
+      hint: Email where program coordinators can reach the supervisor
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: intern_performance
-      label: Intern Performance
-      hint: null
+      name: review_period
+      label: Review Period
+      hint: Start and end dates covered by this monitoring report (e.g., June 1–15, 2026)
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: intern_evaluations
-      label: Intern Evaluations
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: progress_summary
+      label: Progress Summary
+      hint: Key tasks completed, skills practiced, and milestones reached this period
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: supervisor_evaluations
-      label: Supervisor Evaluations
-      hint: null
+      name: performance_rating
+      label: Overall Performance Rating
+      hint: Supervisor assessment for this period
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Exceeds expectations
+      - Meets expectations
+      - Developing — needs support
+      - Below expectations
+      required: true
     - id: 8
-      name: internship_completion_date
-      label: Internship Completion Date
-      hint: null
-      type: date
+      name: strengths
+      label: Strengths Observed
+      hint: What the intern is doing well — specific examples help
+      type: text
       options: []
       required: false
     - id: 9
-      name: form_submission
-      label: Form Submission
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: areas_for_development
+      label: Areas for Development
+      hint: Skills or behaviors to focus on before the next review
+      type: text
+      options: []
       required: false
     - id: 10
-      name: form_completion
-      label: Form Completion
-      hint: null
+      name: support_needed
+      label: Support or Resources Needed
+      hint: Training, mentoring, or adjustments that would help the intern succeed
       type: text
+      options: []
+      required: false
+    - id: 11
+      name: intern_comments
+      label: Intern Comments
+      hint: Optional reflections from the intern on this period
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: next_review_date
+      label: Next Review Date
+      hint: When the next monitoring check-in is scheduled
+      type: date
       options: []
       required: false

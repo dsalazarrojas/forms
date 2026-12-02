@@ -1,159 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: export_documentation_checklist_form
+    title: Export Documentation Checklist Form
     pages:
     - id: 1
-      name: export_documentation_checklist
-      label: export_documentation_checklist
-      hint: null
+      name: exporter_name
+      label: Exporter or Company Name
+      hint: Enter the legal name of the exporter or company handling the shipment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: export_documents
-      label: export_documents
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: contact_email
+      label: Contact Email Address
+      hint: Enter the email where checklist follow-up will be sent.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: export_certificates
-      label: export_certificates
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: shipment_reference
+      label: Shipment or Invoice Reference
+      hint: Enter the shipment, order, or invoice number this checklist covers.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: shipping_certificates
-      label: shipping_certificates
-      hint: null
+      name: destination_country
+      label: Destination Country
+      hint: Enter the country the goods are being exported to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: customs_form_a
-      label: customs_form_a
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: commercial_invoice
-      label: commercial_invoice
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: invoice_date
-      label: invoice_date
-      hint: null
+      name: export_date
+      label: Planned Export Date
+      hint: Select the planned date the shipment will leave.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: export_certificates_2
-      label: export_certificates_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: certification_2
-      label: certification_2
-      hint: null
+      required: true
+    - id: 6
+      name: documents_prepared
+      label: Documents Prepared
+      hint: Check each document you have prepared and will include with the shipment.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Commercial Invoice
+      - Packing List
+      - Certificate of Origin
+      - Export License
+      - Customs Declaration
+      - Insurance Certificate
+      required: true
+    - id: 7
+      name: customs_form_status
+      label: Customs Form Status
+      hint: Select the status of the customs declaration for this shipment.
+      type: select_one
+      options:
+      - Not Required
+      - Prepared and Ready
+      - Submitted to Broker
+      - Approved by Customs
+      - Issue Needs Resolution
+      required: true
+    - id: 8
+      name: shipping_documents_status
+      label: Shipping Documents Status
+      hint: Select the status of bills of lading, air waybills, or other carrier documents.
+      type: select_one
+      options:
+      - Not Applicable
+      - In Preparation
+      - Ready for Carrier
+      - Issued by Carrier
+      required: true
+    - id: 9
+      name: invoice_amount
+      label: Commercial Invoice Total
+      hint: Enter the total invoice amount, for example 12500.00.
+      type: number
+      options: []
       required: false
     - id: 10
-      name: certification_3
-      label: certification_3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: export_certificates_3
-      label: export_certificates_3
-      hint: null
+      name: currency
+      label: Invoice Currency
+      hint: Select the currency of the commercial invoice.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - USD
+      - EUR
+      - GBP
+      - CAD
+      - JPY
+      - Other
       required: false
+    - id: 11
+      name: certification_status
+      label: Certificates and Licenses Status
+      hint: Select the combined status of any required certificates or licenses.
+      type: select_one
+      options:
+      - Not Required for This Shipment
+      - Obtained and Attached
+      - Applied For and Pending
+      - Expired or Needs Renewal
+      required: true
     - id: 12
-      name: certificate_of_origin
-      label: certificate_of_origin
-      hint: null
+      name: additional_notes
+      label: Additional Notes or Outstanding Items
+      hint: List any missing documents, pending approvals, or special instructions for the shipment.
       type: text
       options: []
       required: false
     - id: 13
-      name: certificate_of_origin_2
-      label: certificate_of_origin_2
-      hint: null
+      name: checklist_completed_by
+      label: Checklist Completed By
+      hint: Enter the name of the person confirming this checklist.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: certificate_of_origin_3
-      label: certificate_of_origin_3
-      hint: null
-      type: text
+      name: completion_date
+      label: Checklist Completion Date
+      hint: Select the date this checklist was last verified.
+      type: date
       options: []
-      required: false
-    - id: 15
-      name: certificate_of_origin_4
-      label: certificate_of_origin_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: certificate_of_origin_5
-      label: certificate_of_origin_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: certificate_of_origin_6
-      label: certificate_of_origin_6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: certificate_of_origin_7
-      label: certificate_of_origin_7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: certificate_of_origin_8
-      label: certificate_of_origin_8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: certificate_of_origin_9
-      label: certificate_of_origin_9
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

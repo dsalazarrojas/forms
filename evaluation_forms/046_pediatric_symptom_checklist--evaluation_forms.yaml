@@ -1,259 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: pediatric_symptom_checklist
+    title: Child Symptom Intake Checklist
     pages:
     - id: 1
-      name: pediatric_symptom_checklist
-      label: pediatric_symptom_checklist
-      hint: null
-      type: note
+      name: child_name
+      label: Child's Name
+      hint: Enter the child's first and last name
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: parent_information
-      label: parent_information
-      hint: null
-      type: select_multiple
-      options:
-      - Parent name
-      - Parent occupation
-      - Parent contact number
-      - Parent contact email
-      required: false
-    - id: 3
-      name: child_information
-      label: child_information
-      hint: null
-      type: select_one
-      options:
-      - Male
-      - Female
-      required: false
-    - id: 4
       name: birth_date
-      label: birth_date
-      hint: null
+      label: Child's Date of Birth
+      hint: Enter the child's date of birth so staff can check age-appropriate guidance
       type: date
       options: []
-      required: false
-    - id: 5
-      name: age_in_years
-      label: age_in_years
-      hint: null
-      type: number
+      required: true
+    - id: 3
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: Enter your full name as the adult completing this form
+      type: text
       options: []
+      required: true
+    - id: 4
+      name: guardian_phone
+      label: Contact Phone
+      hint: Enter the best phone number to reach you today
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: relationship_to_child
+      label: Relationship to Child
+      hint: Optional - select your relationship to the child
+      type: select_one
+      options:
+      - Mother
+      - Father
+      - Grandparent
+      - Legal guardian
+      - Other
       required: false
     - id: 6
       name: symptoms
-      label: symptoms
-      hint: Please list all the symptoms that the child is experiencing right now.
+      label: Current Symptoms
+      hint: Describe what is bothering the child right now and anything you have tried at home
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: medical_history
-      label: medical_history
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: symptom_duration
+      label: How Long Symptoms Have Lasted
+      hint: Select how long the child has had these symptoms
+      type: select_one
+      options:
+      - Less than a day
+      - 1-3 days
+      - 4-7 days
+      - More than a week
+      required: true
     - id: 8
-      name: medical_history_other
-      label: medical_history_other
-      hint: null
-      type: text
+      name: temperature_reading
+      label: Temperature Reading (°F)
+      hint: Optional - enter the most recent temperature you measured, if any
+      type: number
       options: []
       required: false
     - id: 9
-      name: medical_history_illness
-      label: medical_history_illness
-      hint: null
-      type: select_one
-      options:
-      - Cancer
-      - Infection
-      - Inflammation
-      - Allergic reaction
-      - Other
-      required: false
-    - id: 10
-      name: medical_history_other_treatment_what
-      label: medical_history_other_treatment_what
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: Optional - list any medicines the child has taken in the last week, including doses if you know them
       type: text
       options: []
       required: false
+    - id: 10
+      name: known_allergies
+      label: Known Allergies
+      hint: Select every allergy the child has been diagnosed with; choose Other if it is not listed
+      type: select_multiple
+      options:
+      - Peanuts
+      - Tree nuts
+      - Eggs
+      - Milk
+      - Fish
+      - Shellfish
+      - Wheat
+      - Soy
+      - Medication allergy
+      - Other
+      required: true
     - id: 11
-      name: medical_history_other_treatment_when
-      label: medical_history_other_treatment_when
-      hint: null
-      type: date
+      name: other_allergies
+      label: Allergy Details
+      hint: If you selected Other or a medication allergy, describe the allergen and the reaction here
+      type: text
       options: []
       required: false
     - id: 12
-      name: medical_history_other_treatment_by_who
-      label: medical_history_other_treatment_by_who
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: medical_history_other_treatment_where
-      label: medical_history_other_treatment_where
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: medical_history_other_treatment_description
-      label: medical_history_other_treatment_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: allergy_information
-      label: allergy_information
-      hint: null
-      type: select_multiple
-      options:
-      - Allergies
-      - Allergy information
-      - Allergic reaction information
-      required: false
-    - id: 16
-      name: allergy_1
-      label: allergy1
-      hint: null
-      type: select_multiple
-      options:
-      - Peanuts
-      - Tree Nuts
-      - Eggs
-      - Milk
-      - Fish
-      - Shellfish
-      - Wheat
-      - Soy
-      - Other
-      required: false
-    - id: 17
-      name: allergy_2
-      label: allergy2
-      hint: null
-      type: select_multiple
-      options:
-      - Peanuts
-      - Tree Nuts
-      - Eggs
-      - Milk
-      - Fish
-      - Shellfish
-      - Wheat
-      - Soy
-      - Other
-      required: false
-    - id: 18
-      name: allergy_3
-      label: allergy3
-      hint: null
-      type: select_multiple
-      options:
-      - Peanuts
-      - Tree Nuts
-      - Eggs
-      - Milk
-      - Fish
-      - Shellfish
-      - Wheat
-      - Soy
-      - Other
-      required: false
-    - id: 19
-      name: allergy_4
-      label: allergy4
-      hint: null
-      type: select_multiple
-      options:
-      - Peanuts
-      - Tree Nuts
-      - Eggs
-      - Milk
-      - Fish
-      - Shellfish
-      - Wheat
-      - Soy
-      - Other
-      required: false
-    - id: 20
-      name: allergy_5
-      label: allergy5
-      hint: null
-      type: select_multiple
-      options:
-      - Peanuts
-      - Tree Nuts
-      - Eggs
-      - Milk
-      - Fish
-      - Shellfish
-      - Wheat
-      - Soy
-      - Other
-      required: false
-    - id: 21
-      name: allergy_6
-      label: allergy6
-      hint: null
-      type: select_multiple
-      options:
-      - Peanuts
-      - Tree Nuts
-      - Eggs
-      - Milk
-      - Fish
-      - Shellfish
-      - Wheat
-      - Soy
-      - Other
-      required: false
-    - id: 22
-      name: allergy_7
-      label: allergy7
-      hint: null
-      type: select_multiple
-      options:
-      - Peanuts
-      - Tree Nuts
-      - Eggs
-      - Milk
-      - Fish
-      - Shellfish
-      - Wheat
-      - Soy
-      - Other
-      required: false
-    - id: 23
-      name: allergy_8
-      label: allergy8
-      hint: null
-      type: select_multiple
-      options:
-      - Peanuts
-      - Tree Nuts
-      - Eggs
-      - Milk
-      - Fish
-      - Shellfish
-      - Wheat
-      - Soy
-      - Other
-      required: false
-    - id: 24
-      name: other_allergies
-      label: other_allergies
-      hint: null
+      name: relevant_medical_history
+      label: Relevant Medical History
+      hint: Optional - mention ongoing conditions, past surgeries, or recent illnesses the care team should know about
       type: text
       options: []
       required: false

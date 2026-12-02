@@ -4,79 +4,81 @@ inputSchema:
     title: Educational Platform Beta Testing Consent Form
     pages:
     - id: 1
-      name: participant_details
-      label: Participant Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as it will appear in our beta tester records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_details
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: participant_details
-      label: Email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Enter the email we should use to send beta access and feedback requests.
       type: email
       options: []
       required: true
-    - id: 4
-      name: participant_details
-      label: Age
-      hint: null
-      type: number
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Enter a number if you would like to be reachable by phone.
+      type: text
       options: []
+      required: false
+    - id: 4
+      name: age_range
+      label: Age Range
+      hint: Select your age range so we can match you with age-appropriate testing groups.
+      type: select_one
+      options:
+      - Under 13
+      - 13 to 17
+      - 18 to 24
+      - 25 to 44
+      - 45 or Older
       required: true
     - id: 5
-      name: beta_testing_agreement
-      label: Beta Testing Agreement
-      hint: null
-      type: text
-      options: []
+      name: participant_role
+      label: Participant Role
+      hint: Select the role that best describes how you will use the platform.
+      type: select_one
+      options:
+      - Student
+      - Teacher
+      - Parent or Guardian
+      - Administrator
+      - Other
       required: true
     - id: 6
-      name: beta_testing_expectations
-      label: Beta Testing Expectations
-      hint: null
-      type: text
-      options: []
+      name: agreement_accepted
+      label: I Agree To The Beta Testing Agreement
+      hint: Confirm you have read and agree to the beta testing agreement terms.
+      type: select_one
+      options:
+      - Yes, I Agree
+      - No, I Do Not Agree
       required: true
     - id: 7
-      name: participant_details
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: feedback_consent
+      label: I Consent To Being Contacted For Feedback
+      hint: Confirm that we may contact you with feedback surveys and follow-up questions about the beta.
+      type: select_one
+      options:
+      - Yes, I Consent
+      - No, I Do Not Consent
+      required: true
     - id: 8
-      name: participant_details
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: data_use_understanding
+      label: I Understand How My Feedback Will Be Used
+      hint: Confirm you understand that your feedback and usage data will be used to improve the platform.
+      type: select_one
+      options:
+      - Yes, I Understand
+      - No, I Have Questions
+      required: true
     - id: 9
-      name: participant_details
-      label: Email
-      hint: null
-      type: email
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any questions about the beta program or details you want the team to know.
+      type: text
       options: []
       required: false
-    - id: 10
-      name: participant_details
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: participant_details
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: true

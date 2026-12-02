@@ -1,69 +1,27 @@
-<thinking>
-The purpose of this form is to collect information about a digital architecture strategy project. It appears to be designed for project management purposes, gathering details about project team members, project managers, and other relevant information. I will create a help guide based on this structure to ensure end-users understand the form's intent and usage.
+# Digital Architecture Strategy Contact Form — Help Guide
 
-Form Purpose: The digital architecture strategy contact form is designed to collect contact information and details about digital architecture strategy projects. This includes gathering data about team members, project managers, and other project-specific information.
+## Purpose
+This form starts a conversation with a digital architecture strategy consultancy. It is filled out by someone at a company who wants help planning or modernizing their technology landscape, and it collects the contact's name, company, and role, the topic of their inquiry, a short project overview, and optional timeline and budget context. Submissions are used to route the request to the right consultant and to prepare for a first conversation.
 
-How to Complete This Form
-------------------------
+## How To Complete This Form
+1. Enter your first and last name, your work email, and your company or organization.
+2. Add your job title and a phone number if you want us to call you.
+3. Choose the topic of your inquiry and describe your project in a few sentences.
+4. Add an optional timeline and approximate budget, tell us how you found us, and include any other details before submitting.
 
-- Fill out the form in its entirety, ensuring that all required fields are completed.
-- Start with providing your first name in the "first_name" field.
-- Enter your last name in the "last_name" field.
-- If you are part of an organisation, select the appropriate option for "organisation".
-- Enter your email address in the "email" field.
-- If you have a phone number, enter it in the "phone" field.
-- If you have any comments or questions, enter them in the "comments" field.
-- If you have an attachment, such as a resume or a project document, upload it as an "attachment".
-- Enter your company name in the "company" field.
-- If you have a specific role within your organisation, enter it in the "role" field.
-- If you have a department, enter it in the "department" field.
-- If you have a job title, enter it in the "job_title" field.
-- If you are part of a team, enter their name in the "team" field.
-- If you have a project name, enter it in the "project_name" field.
-- If you have a project manager's name, enter it in the "project_manager" field.
-- If you have a project manager's email, enter it in the "manager_email" field.
-- If you have a project manager's phone number, enter it in the "manager_phone" field.
-- If you have a project manager's role, enter it in the "manager_role" field.
-- If you have a project lead's name, enter it in the "project_lead_name" field.
-- If you have a project lead's email, enter it in the "project_lead_email" field.
-- If you have a project lead's phone number, enter it in the "project_lead_phone" field.
-- If you have a project lead's role, enter it in the "project_lead_role" field.
-- If you have a project lead's location, enter it in the "project_lead_location" field.
-- If you have any additional project details, enter them in the "project_details" field.
+## Field-by-Field Explanation
+* **First Name** (text, required): Your first name.
+* **Last Name** (text, required): Your last name.
+* **Work Email** (email, required): The address our team will reply to.
+* **Phone Number** (text, optional): A number to call you on, if preferred.
+* **Company or Organization** (text, required): The organization you represent.
+* **Job Title** (text, optional): Your role, used to route the inquiry.
+* **What Is Your Inquiry About?** (select one, required): Digital Architecture Strategy, Cloud Migration, Enterprise Platform Modernization, Data and Analytics Architecture, or Other.
+* **Briefly Describe Your Project** (text, required): Your goals and current situation so the team can prepare.
+* **Target Timeline** (select one, optional): When you need to start or finish.
+* **Approximate Budget** (select one, optional): A rough range for scoping; not a commitment.
+* **How Did You Hear About Us?** (select one, optional): Referral, Search Engine, Conference or Event, Social Media, or Other.
+* **Additional Details** (text, optional): Anything else we should know.
 
-Field-by-Field Explanation
--------------------------
-
-* **First Name** (`first_name`, `text`, required): This field is for your first name.
-* **Last Name** (`last_name`, `text`, required): This field is for your last name.
-* **Organisation** (`organisation`, `select_multiple`, optional): If you are part of an organisation, select the appropriate option.
-* **Email** (`email`, `email`, required): This field is for your email address.
-* **Phone** (`phone`, `text`, optional): If you have a phone number, enter it here.
-* **Comments** (`comments`, `text`, optional): If you have any comments or questions, enter them here.
-* **Attachment** (`file`, `text`, optional): If you have an attachment, such as a resume or a project document, upload it here.
-* **Company** (`company`, `text`, optional): Enter your company name.
-* **Role** (`role`, `text`, required): This field is for your role within your organisation.
-* **Department** (`department`, `text`, optional): If you have a department, enter it here.
-* **Job Title** (`job_title`, `text`, optional): If you have a job title, enter it here.
-* **Team** (`team`, `text`, optional): If you are part of a team, enter their name here.
-* **Project Name** (`project_name`, `text`, optional): If you have a project name, enter it here.
-* **Project Manager** (`project_manager`, `text`, optional): If you have a project manager's name, enter it here.
-* **Project Manager Email** (`manager_email`, `email`, required): This field is for the project manager's email address.
-* **Project Manager Phone** (`manager_phone`, `text`, required): This field is for the project manager's phone number.
-* **Project Manager Role** (`manager_role`, `text`, required): This field is for the project manager's role.
-* **Project Lead Name** (`project_lead_name`, `text`, optional): If you have a project lead's name, enter it here.
-* **Project Lead Email** (`project_lead_email`, `email`, optional): If you have a project lead's email, enter it here.
-* **Project Lead Phone** (`project_lead_phone`, `text`, optional): If you have a project lead's phone number, enter it here.
-* **Project Lead Role** (`project_lead_role`, `text`, optional): If you have a project lead's role, enter it here.
-* **Project Lead Location** (`project_lead_location`, `text`, optional): If you have a project lead's location, enter it here.
-* **Project Details** (`project_details`, `text`, optional): If you have any additional project details, enter them here.
-
-Tips
------
-
-- Ensure that you complete all required fields.
-- Double-check your information for accuracy.
-- Use clear and concise language when filling out the form.
-- If you have any questions or concerns, contact the project lead or your team.
-
-This help guide is designed to be as clear and concise as possible, following the structure specified in the original prompt. It provides end-users with a step-by-step guide on how to complete the form and a field-by-field explanation of each form field.
+## Before publishing
+Confirm where submissions are routed and who responds, so every inquiry gets a timely reply; nothing here is a commitment, so state that budget and timeline answers are for scoping only. Decide how you handle confidentiality for project descriptions before the form goes live, since visitors may describe sensitive business situations — make your NDA process clear in the reply workflow. Make sure your privacy policy covers the contact details being collected, and do not promise specific outcomes or delivery dates on the form or in the auto-reply, as every engagement needs its own assessment.

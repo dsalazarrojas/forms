@@ -1,203 +1,193 @@
 inputSchema:
   type: object
   properties:
-    title: innovation_lab_referral_form
+    title: Innovation Lab Referral Form
     pages:
     - id: 1
       name: form_header
-      label: form_header
-      hint: null
+      label: Innovation Lab Referral
+      hint: Submit a project for evaluation by the Innovation Lab.
       type: note
       options: []
       required: false
     - id: 2
       name: project_name
-      label: project_name
-      hint: null
+      label: Project Name
+      hint: The name of the project you are referring to the Innovation Lab.
       type: text
       options: []
       required: true
     - id: 3
       name: project_description
-      label: project_description
-      hint: null
+      label: Project Description
+      hint: What the project does, the problem it solves, and who it serves.
       type: text
       options: []
       required: true
     - id: 4
       name: project_url
-      label: project_url
-      hint: null
+      label: Project URL
+      hint: A link to a working demo, repository, or documentation page for the project.
       type: text
       options: []
       required: true
     - id: 5
       name: project_stage
-      label: project_stage
-      hint: null
+      label: Project Stage
+      hint: How far along the project currently is.
       type: select_one
       options:
-      - new
-      - in progress
-      - on hold
-      - completed
+      - New
+      - In Progress
+      - On Hold
+      - Completed
       required: true
     - id: 6
       name: project_status
-      label: project_status
-      hint: null
+      label: Project Status
+      hint: Optional. Current health or visibility of the project.
       type: select_one
       options:
-      - active
-      - inactive
-      - pending
+      - Active
+      - Inactive
+      - Pending
       required: false
     - id: 7
       name: project_category
-      label: project_category
-      hint: null
+      label: Project Category
+      hint: The area the project belongs to, used to route it to the right reviewers.
       type: select_one
       options:
-      - software
-      - hardware
-      - business
+      - Software
+      - Hardware
+      - Business
       required: true
     - id: 8
       name: project_team
-      label: project_team
-      hint: null
+      label: Assigned Team
+      hint: Optional. Select the team or teams that will work on this project.
       type: select_multiple
       options:
-      - team1
-      - team2
-      - team3
+      - Software Team
+      - Hardware Team
+      - Business Team
       required: false
     - id: 9
       name: project_owner
-      label: project_owner
-      hint: null
+      label: Project Owner Name
+      hint: The person who leads the project.
       type: text
       options: []
       required: true
     - id: 10
       name: email
-      label: email
-      hint: null
+      label: Project Owner Email
+      hint: Work email where the owner can be reached about the referral.
       type: email
       options: []
       required: true
     - id: 11
       name: phone
-      label: phone
-      hint: null
+      label: Project Owner Phone
+      hint: Optional. Best phone number to reach the project owner.
       type: text
       options: []
       required: false
     - id: 12
       name: submitter_name
-      label: submitter_name
-      hint: null
+      label: Your Name
+      hint: The name of the person submitting the referral.
       type: text
       options: []
       required: true
     - id: 13
       name: submitter_role
-      label: submitter_role
-      hint: null
+      label: Your Role
+      hint: Optional. Your job title or relationship to the project.
       type: text
       options: []
       required: false
     - id: 14
       name: submitter_email
-      label: submitter_email
-      hint: null
+      label: Your Email
+      hint: Work email where you can be contacted about this referral.
       type: email
       options: []
       required: true
     - id: 15
       name: submitter_phone
-      label: submitter_phone
-      hint: null
+      label: Your Phone
+      hint: Optional. Best phone number to reach you about this referral.
       type: text
       options: []
       required: false
     - id: 16
       name: submitter_department
-      label: submitter_department
-      hint: null
+      label: Your Department
+      hint: Optional. The department you work in.
       type: text
       options: []
       required: false
     - id: 17
       name: submitter_location
-      label: submitter_location
-      hint: null
+      label: Your Location
+      hint: Optional. City or office location where you are based.
       type: text
       options: []
       required: false
     - id: 18
       name: submitter_date
-      label: submitter_date
-      hint: null
+      label: Submission Date
+      hint: The date the referral is submitted.
       type: date
       options: []
       required: true
     - id: 19
       name: review_date
-      label: review_date
-      hint: null
+      label: Preferred Review Date
+      hint: Optional. When you would like the project reviewed.
       type: date
       options: []
       required: false
     - id: 20
       name: review_time
-      label: review_time
-      hint: null
+      label: Preferred Review Time
+      hint: Optional. Preferred time of day for the review.
       type: time
       options: []
       required: false
     - id: 21
       name: project_tags
-      label: project_tags
-      hint: null
+      label: Project Tags
+      hint: Optional. Keywords that help categorize the project, separated by commas.
       type: text
       options: []
       required: false
     - id: 22
       name: project_notes
-      label: project_notes
-      hint: null
+      label: Additional Notes
+      hint: Optional. Anything else the review team should know about the project.
       type: text
       options: []
       required: false
     - id: 23
-      name: project_notes
-      label: project_notes
-      hint: null
+      name: project_employees
+      label: Employees Involved
+      hint: Optional. Names of employees already working on this project.
       type: text
       options: []
       required: false
     - id: 24
-      name: project_employees
-      label: project_employees
-      hint: null
+      name: project_participants
+      label: Other Participants
+      hint: Optional. Names of any external partners or contributors to the project.
       type: text
       options: []
       required: false
     - id: 25
-      name: project_participants
-      label: project_participants
-      hint: null
+      name: project_files
+      label: Supporting Documents
+      hint: Optional. Names or links to files that support the referral.
       type: text
       options: []
-      required: false
-    - id: 26
-      name: project_files
-      label: project_files
-      hint: null
-      type: select_multiple
-      options:
-      - document1
-      - document2
-      - document3
       required: false

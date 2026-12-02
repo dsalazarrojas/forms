@@ -1,72 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: media_viewer_preference_report_form
+    title: Media Viewer Preference Survey
     pages:
     - id: 1
-      name: form_category
-      label: Business Surveys
-      hint: null
+      name: respondent_name
+      label: Your Name
+      hint: Enter your name so the survey team can follow up if needed. Leave blank to stay anonymous.
       type: text
-      options: []
-      required: true
-    - id: 2
-      name: form_title
-      label: Media Viewer Preference Report Form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: form_description
-      label: Media Viewer Preference Report Form helps teams collect audience data
-        collection insights on viewing habits and satisfaction
-      hint: null
-      type: note
       options: []
       required: false
-    - id: 4
-      name: form_category
-      label: Category
-      hint: null
+    - id: 2
+      name: respondent_email
+      label: Your Email Address
+      hint: Provide your email if you are open to being contacted about your answers.
+      type: email
+      options: []
+      required: false
+    - id: 3
+      name: age_range
+      label: Age Range
+      hint: Select the age group that best describes you.
       type: select_one
       options:
-      - Business Surveys
-      - Option 2
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55 or older
+      required: true
+    - id: 4
+      name: viewing_frequency
+      label: How Often Do You Watch Media?
+      hint: Tell us how often you typically watch TV shows, movies, or online video.
+      type: select_one
+      options:
+      - Daily
+      - A few times a week
+      - About once a week
+      - Less than once a week
       required: true
     - id: 5
-      name: form_description
-      label: Media Viewer Preference Report Form helps teams collect audience data
-        collection insights on viewing habits and satisfaction
-      hint: null
+      name: content_types
+      label: What Types of Content Do You Watch?
+      hint: Select all the types of content you enjoy.
+      type: select_multiple
+      options:
+      - Movies
+      - TV series
+      - Documentaries
+      - News
+      - Sports
+      - Music videos
+      - Educational content
+      required: true
+    - id: 6
+      name: streaming_services
+      label: Which Platforms Do You Use?
+      hint: Select all the platforms you currently watch.
+      type: select_multiple
+      options:
+      - Streaming services
+      - Cable or satellite TV
+      - Free online platforms
+      - Local broadcast TV
+      required: false
+    - id: 7
+      name: favorite_genre
+      label: Favorite Genre
+      hint: Choose the genre you enjoy the most.
+      type: select_one
+      options:
+      - Comedy
+      - Drama
+      - Action
+      - Science fiction
+      - Reality TV
+      - Animation
+      - Thriller or mystery
+      required: true
+    - id: 8
+      name: daily_viewing_hours
+      label: Daily Viewing Time (Hours)
+      hint: Estimate how many hours you spend watching media on an average day.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: content_discovery
+      label: How Do You Discover New Content?
+      hint: Select how you usually find new shows, movies, or videos.
+      type: select_one
+      options:
+      - Recommendations from friends or family
+      - Social media
+      - Platform recommendations
+      - Online reviews or ratings
+      - Search engines
+      required: false
+    - id: 10
+      name: satisfaction_rating
+      label: Overall Satisfaction
+      hint: Rate how satisfied you are with the media content available to you.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 11
+      name: improvement_suggestions
+      label: What Would You Like to See More Of?
+      hint: Tell us what types of content or features you wish were available.
       type: text
       options: []
       required: false
-    - id: 6
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: form_title
-      label: Media Viewer Preference Report Form
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: assigned_tool
-      label: Chat Jimmy
-      hint: null
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other feedback about your viewing preferences or experience.
       type: text
       options: []
       required: false

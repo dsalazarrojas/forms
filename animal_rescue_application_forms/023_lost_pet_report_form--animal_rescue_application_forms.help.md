@@ -1,28 +1,32 @@
-# lost_pet_report_form - Help Guide
+# Lost Pet Report Form - Help Guide
+
 ## Purpose
-The lost pet report form is designed to gather information about a lost pet with the goal of helping the pet's owner or authorities locate the pet.
+
+This form lets community members report a lost pet so rescue groups, shelters, and neighbors can help reunite the animal with its owner. It is used by pet owners, finders, and volunteers to share identifying details, the last known location, and contact information for rapid follow-up. The information collected helps search teams act quickly and accurately.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1.  Provide a title for the report that summarizes the situation.
-2.  Describe what happened to the pet and why it may be lost.
-3.  Enter the pet's name.
-4.  Describe the location where the pet was last seen.
-5.  Enter the date when the pet was last seen.
-6.  Enter the time when the pet was last seen.
-7.  Enter your contact phone number so that the owner or authorities can reach out to you.
-8.  Enter your contact email address so that the owner or authorities can reach out to you.
-9.  Provide a description of the pet.
+1. Enter your name and the best phone number to reach you.
+2. Provide the pet's name (if known), species, and a detailed physical description including breed, color, size, and collar.
+3. Enter where and when the pet was last seen, with as much specificity as possible.
+4. Add your email and any additional details such as temperament, medical needs, or whether you have a photo to share separately.
 
 ## Field-by-Field Explanation
 
-* **Report Title**: A brief summary of the report, describing the situation.
-* **Report Description**: A detailed description of what happened to the pet and why it may be lost.
-* **Pet Name**: The name of the pet, so it can be identified and located.
-* **Last Seen Location**: The address or location where the pet was last seen.
-* **Last Seen Date**: The date when the pet was last seen.
-* **Last Seen Time**: The time when the pet was last seen.
-* **Contact Phone**: The phone number of the person reporting the lost pet.
-* **Contact Email**: The email address of the person reporting the lost pet.
-* **Pet Description**: A description of the pet, including breed, color, size, and any other distinctive features that can help locate it.
+* **Your Name** (`reporter_name`, text, required): Person submitting the report.
+* **Pet Name** (`pet_name`, text, optional): Name the pet responds to.
+* **Pet Species** (`pet_species`, select_one, required): Dog, cat, bird, or other.
+* **Pet Description** (`pet_description`, text, required): Identifying features — breed, color, size, markings, collar.
+* **Last Seen Location** (`last_seen_location`, text, required): Address or landmark of the last sighting.
+* **Last Seen Date** (`last_seen_date`, date, required): When the pet was last seen.
+* **Last Seen Time** (`last_seen_time`, time, optional): Approximate time of the last sighting.
+* **Contact Phone** (`contact_phone`, text, required): Fastest way to reach you.
+* **Contact Email** (`contact_email`, email, optional): For follow-up correspondence.
+* **Additional Details** (`additional_details`, text, optional): Temperament, health notes, or photo availability.
+
+## Before publishing
+
+* **Verify sharing and privacy.** Reports are often shared publicly to aid searches — make clear what will be published (e.g., location and pet description) versus kept private (e.g., your phone number), and get consent before sharing contact details broadly.
+* **Photos help but handle them separately.** If you collect pet photos, note accepted formats and that images will be used only for identification.
+* **Not an emergency service.** This form routes information to volunteers or shelter staff; it does not dispatch animal control. Include a local emergency or animal-control number for urgent situations such as an injured animal.
+* **Keep information current.** Encourage reporters to submit an update or request removal once the pet is found so search efforts can be redirected.

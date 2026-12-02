@@ -4,89 +4,85 @@ inputSchema:
     title: Entertainment Film Festival Lead Generation
     pages:
     - id: 1
-      name: lead_generation
+      name: first_name
       label: First Name
-      hint: Enter your first name
+      hint: Enter your first name.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: Enter your valid email
+      hint: Enter a valid email address so the festival team can reach you.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Enter a phone number where you can be reached about festival opportunities.
       type: text
       options: []
       required: true
     - id: 5
-      name: festival_name
-      label: Festival Name
-      hint: Enter your festival name
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: role
-      label: Role
-      hint: null
+      label: Role In The Festival
+      hint: Select how you are involved with the film festival.
       type: select_one
       options:
       - Organizer
+      - Filmmaker
       - Attendee
       - Sponsor
+      - Partner
+      - Volunteer
       required: true
+    - id: 6
+      name: festival_name
+      label: Festival Name
+      hint: Enter the name of the festival you are interested in or involved with, if you have one in mind.
+      type: text
+      options: []
+      required: false
     - id: 7
       name: company
       label: Company
-      hint: null
+      hint: Enter the company or organization you represent, if any.
       type: text
       options: []
       required: false
     - id: 8
       name: job_title
       label: Job Title
-      hint: null
+      hint: Enter your job title at that company.
       type: text
       options: []
       required: false
     - id: 9
       name: department
       label: Department
-      hint: null
+      hint: Enter the department or team you work in, if applicable.
       type: text
       options: []
       required: false
     - id: 10
       name: location
       label: Location
-      hint: null
+      hint: Enter your city and country, or where the festival is held.
       type: text
       options: []
       required: false
     - id: 11
-      name: job_function
-      label: Job Function
-      hint: null
+      name: interest
+      label: How Would You Like To Get Involved
+      hint: Tell us what you are interested in — screening a film, sponsoring, volunteering, or attending.
       type: text
-      options: []
-      required: false
-    - id: 12
-      name: about_me
-      label: About Me
-      hint: null
-      type: note
       options: []
       required: false

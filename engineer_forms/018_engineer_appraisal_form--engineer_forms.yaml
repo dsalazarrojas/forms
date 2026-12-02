@@ -1,67 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: engineer_appraisal_form
+    title: Engineering Project Appraisal Form
     pages:
     - id: 1
       name: page_1
-      label: first_question
-      hint: null
+      label: Does the project meet the expected technical standards?
+      hint: Choose No if any specification, code review, or test result fell short of what was agreed.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 2
       name: answer_1
-      label: answer_1_label
-      hint: null
+      label: Describe the basis for your technical standards answer
+      hint: Mention the specific deliverables, test results, or review findings that support your rating.
       type: text
       options: []
       required: false
     - id: 3
       name: page_2
-      label: second_question
-      hint: null
+      label: Is the project tracking against its expected timeline?
+      hint: Consider milestones completed late, currently slipping, or forecast to slip before delivery.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 4
       name: answer_2
-      label: answer_2_label
-      hint: null
+      label: Describe the schedule risks or delays you identified
+      hint: Name the affected milestone and what is driving the delay where you can.
       type: text
       options: []
       required: false
     - id: 5
       name: page_3
-      label: third_question
-      hint: null
+      label: Does the project stay within its approved budget?
+      hint: Factor in committed spend to date plus forecast costs through completion.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 6
       name: answer_3
-      label: answer_3_label
-      hint: null
+      label: Describe any budget variances or concerns
+      hint: Note overruns by category such as labor, materials, or subcontractors, with figures if known.
       type: text
       options: []
       required: false
     - id: 7
       name: notes
-      label: notes
-      hint: null
+      label: Additional comments or recommendations
+      hint: Add anything the ratings above do not capture, such as suggested corrective actions.
       type: note
       options: []
       required: false
     - id: 8
       name: email
-      label: contact_email
-      hint: null
+      label: Your email address
+      hint: Optional. Provide it only if you are open to follow-up questions about your appraisal.
       type: email
       options: []
       required: false

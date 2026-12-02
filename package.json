@@ -2,6 +2,10 @@
   "name": "gic-forms",
   "private": true,
   "scripts": {
-    "test": "node --test tests/*.test.js"
+    "test": "node --test tests/*.test.js",
+    "audit:forms": "node scripts/audit-form-quality.mjs",
+    "audit:check": "node scripts/audit-form-quality.mjs --check",
+    "sitemap:check": "node scripts/check-sitemap-freeze.mjs",
+    "verify": "npm test && npm run audit:check && npm run sitemap:check"
   }
 }

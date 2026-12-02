@@ -1,163 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: pre-training-evaluation-for-safety-compliance
+    title: Pre-Training Evaluation for Safety Compliance
     pages:
     - id: 1
-      name: intro_page
-      label: intro-page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: training_date
-      label: training-date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: safety_topic
-      label: safety-topic
-      hint: null
-      type: select_multiple
-      options:
-      - Safety
-      - Security
-      - Compliance
-      required: false
-    - id: 4
-      name: training_status
-      label: training-status
-      hint: null
-      type: select_one
-      options:
-      - Not Started
-      - Completed
-      - In Progress
-      - Scheduled
-      required: false
-    - id: 5
-      name: training_duration
-      label: training-duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: training_hours
-      label: training-hours
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: employee_name
-      label: employee-name
-      hint: null
+      name: participant_name
+      label: Participant Full Name
+      hint: Enter your full name as it should appear on the training record
       type: text
       options: []
-      required: false
-    - id: 8
-      name: manager_review_status
-      label: manager-review-status
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 2
+      name: job_title
+      label: Job Title
+      hint: Enter your current job title or role
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Enter the department or work unit you are assigned to
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: training_topic
+      label: Safety Topic to Be Covered
+      hint: Select the primary safety topic this pre-training evaluation relates to
+      type: select_one
       options:
-      - Completed
-      - Not Started
-      - In Progress
-      required: false
+      - General Workplace Safety
+      - Hazard Communication
+      - Personal Protective Equipment
+      - Emergency Procedures and Evacuation
+      - Equipment or Machinery Safety
+      - Other — Specify in Comments
+      required: true
+    - id: 5
+      name: training_date
+      label: Scheduled Training Date
+      hint: Select the date the training is scheduled to take place
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: training_location
+      label: Training Location
+      hint: Select where the training will be conducted
+      type: select_one
+      options:
+      - Onsite — Main Facility
+      - Onsite — Satellite or Field Location
+      - Offsite
+      - Online or Virtual
+      required: true
+    - id: 7
+      name: prior_training
+      label: Have You Completed Safety Training on This Topic Before?
+      hint: Indicate whether you have previously completed formal training on this topic
+      type: select_one
+      options:
+      - Yes — Within the Past Year
+      - Yes — More Than a Year Ago
+      - No — First Time
+      - Not Sure
+      required: true
+    - id: 8
+      name: knowledge_confidence
+      label: Current Knowledge and Confidence
+      hint: Select the statement that best describes your current knowledge of this safety topic
+      type: select_one
+      options:
+      - Confident — Could Explain and Apply the Procedures
+      - Familiar — Understand the Basics but Need a Refresher
+      - Limited — Aware of the Topic but Uncertain on Details
+      - No Prior Knowledge
+      required: true
     - id: 9
-      name: notes_for_manager
-      label: notes-for-manager
-      hint: null
+      name: expected_outcomes
+      label: What Do You Hope to Learn or Be Able to Do After This Training?
+      hint: Briefly describe your learning goals for this safety training
       type: text
       options: []
       required: false
     - id: 10
-      name: manager_notes
-      label: manager-notes
-      hint: null
+      name: manager_name
+      label: Supervisor or Manager Name
+      hint: Enter the name of the supervisor who approved or assigned this training
       type: text
       options: []
       required: false
     - id: 11
-      name: completed_date
-      label: completed-date
-      hint: null
-      type: date
-      options: []
+      name: supervisor_review
+      label: Supervisor Review Status
+      hint: For supervisor use — indicate the review status of this pre-training submission
+      type: select_one
+      options:
+      - Pending Review
+      - Reviewed — Cleared to Attend
+      - Reviewed — Additional Steps Required Before Training
       required: false
     - id: 12
-      name: training_locations
-      label: training-locations
-      hint: null
-      type: select_multiple
-      options:
-      - Office
-      - Onsite
-      - Offsite
-      - Online
-      required: false
-    - id: 13
-      name: training_locations_additional
-      label: training-locations-additional
-      hint: null
+      name: additional_comments
+      label: Additional Comments or Questions
+      hint: Add any questions or context that would help the trainer prepare for your session
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: training_locations_geo_coordinates
-      label: training-locations-geo-coordinates
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: location_verified
-      label: location-verified
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Maybe
-      required: false
-    - id: 16
-      name: training_completion_status
-      label: training-completion-status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - Not Started
-      - In Progress
-      - Scheduled
-      required: false
-    - id: 17
-      name: training_completion_date
-      label: training-completion-date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: manager_completion_status
-      label: manager-completion-status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - Not Started
-      - In Progress
-      - Scheduled
-      required: false
-    - id: 19
-      name: manager_completion_date
-      label: manager-completion-date
-      hint: null
-      type: date
       options: []
       required: false

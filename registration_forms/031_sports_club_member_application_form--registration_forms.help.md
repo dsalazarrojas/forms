@@ -1,40 +1,35 @@
-# sports-club-member-application-form - Help Guide
+# Sports Club Member Application - Help Guide
 ## Purpose
-This form is intended for users who wish to register as a member of the sports club. It collects personal and emergency contact information to help us serve you better.
+This form registers a new member with the sports club. Anyone joining the club fills it out so the club has the contact details it needs and can place them in the right sport, team, and schedule. It collects the applicant's contact information and date of birth, an emergency contact, their primary sport and availability, and their chosen membership payment plan.
 
 ## How To Complete This Form
-1. Fill in your personal details (Name, email, phone number).
-2. Provide your address and age.
-3. Enter your birthdate.
-4. Add emergency contact information (name, phone number, relationship, and note).
-5. Specify your sports interest (e.g., Basketball, Soccer, Tennis).
-6. Choose your availability (e.g., all day, morning, afternoon).
-7. Provide an optional note for your availability.
-8. Select a payment plan (e.g., month-to-month, bi-monthly, quarterly).
-9. If necessary, provide additional emergency contact information (relationship, note, phone number, email).
+- Fill out all required fields, denoted by an asterisk (\*).
+- Enter your own details first, then choose the sport and availability that fit your schedule.
+- Choose an emergency contact who is likely to answer if the club needs to reach someone for you.
 
 ## Field-by-Field Explanation
+* **Full Name**: Enter your full legal name as you would like it shown on your membership.
+* **Email Address**: Enter the email address where we can send membership information and club updates.
+* **Phone Number**: Enter a phone number where we can reach you.
+* **Home Address**: Enter your home address, including city and postcode. Optional.
+* **Date of Birth**: Enter your date of birth. This is used for age groups and member records.
+* **Emergency Contact Name**: Enter the name of someone to contact in an emergency.
+* **Emergency Contact Phone**: Enter the phone number of the emergency contact.
+* **Emergency Contact Relationship**: Select how the emergency contact is related to you, such as Parent or Guardian, Spouse or Partner, or Friend.
+* **Emergency Contact Email**: Enter the emergency contact's email address, if they have one. Optional.
+* **Emergency Contact Notes**: Add any important information about the emergency contact or about reaching them. Optional.
+* **Primary Sport**: Select the sport you are most interested in playing at the club, such as Basketball, Soccer, Tennis, or Golf.
+* **Availability**: Select all times you would be available to train or play, such as weekday evenings or weekend afternoons.
+* **Availability Notes**: Add any details about your schedule that may help place you in a team. Optional.
+* **Membership Payment Plan**: Select the payment plan you would like: Month-to-Month, Quarterly, or Yearly.
 
-* **Name**: Please fill in your full name as you want it to be displayed in the club.
-* **email**: Enter your email address for communication purposes.
-* **phone**: Enter your phone number for us to contact you.
-* **address**: Fill in your address for us to know where to reach you.
-* **age**: Enter your age for age-relevant services.
-* **birthdate**: Enter your birthdate for age-related services.
-* **Emergency Contact Name**: Enter the name of the emergency contact person.
-* **Emergency Contact Phone**: Enter the phone number of the emergency contact person.
-* **Emergency Contact Relationship**: Choose how you're related to the emergency contact person (e.g., first parent, first spouse/partner).
-* **Emergency Contact Note**: Provide any additional information about the emergency contact person.
-* **Sports Interest**: Choose the sports you're interested in (e.g., Basketball, Soccer, Tennis).
-* **Availability**: Select the times you're available (e.g., all day, morning, afternoon).
-* **Availability Note**: Provide any additional information about your availability.
-* **Payment Plan**: Choose the payment plan that suits your needs (e.g., month-to-month, bi-monthly, quarterly).
-* **Emergency Contact Relationship Other**: If the emergency contact person is not listed, provide their relationship here (e.g., first parent).
-* **Emergency Contact Note Alt**: Provide any additional information about the emergency contact person.
-* **Emergency Contact Phone Alt**: Enter the phone number of the emergency contact person's alternate contact.
-* **Emergency Contact Alt**: Enter any other contact information for the emergency contact person.
-* **Emergency Contact Relationship Alt**: If the emergency contact person's relationship is not listed, choose from the options (e.g., first parent).
-* **Emergency Contact Interest**: Choose the interest of the emergency contact person (e.g., Sports, Non sports, Both).
-* **Emergency Contact Interest Alt**: Choose the interest of the emergency contact person's alternate contact (e.g., Sports, Non sports, Both).
-* **Emergency Contact Alt Alt**: Enter any other contact information for the emergency contact person's alternate contact.
-* **Emergency Contact Relationship Alt Alt**: If the emergency contact person's relationship is not listed, choose from the options (e.g., first parent).
+## Tips
+- Confirm your email address is correct, since most club communications will go there.
+- Make sure the emergency contact knows you listed them and is comfortable being contacted.
+- Selecting more availability options makes it easier for the club to place you in a team.
+
+## Before Publishing
+- This form collects personal and emergency contact data, so include a privacy notice explaining how membership details are stored and who can access them.
+- If the club accepts members under 18, confirm how parental or guardian consent is collected for minors, and who can see their personal details.
+- Do not add fields asking about religion, medical history, or other sensitive information. If the club needs medical or health information for participation, collect it separately with the member's explicit consent and explain why it is needed.
+- This form does not set membership fees or terms by itself. Keep your club's membership rules and payment terms alongside it, and confirm fee details with the member separately if needed.

@@ -1,203 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: open_resource_sharing_community_registration
+    title: Open Resource Sharing Community Registration
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: example@example.com
+      hint: Enter the email address where the community coordinator can reach you.
       type: email
       options: []
       required: true
     - id: 4
-      name: password
-      label: Password
-      hint: null
+      name: contact_number
+      label: Contact Number
+      hint: Enter the phone number where you can be reached.
       type: text
       options: []
       required: true
     - id: 5
-      name: confirm_password
-      label: Confirm Password
-      hint: null
+      name: location
+      label: City or Area
+      hint: Enter the city or area where you live, so matches can be made nearby.
       type: text
       options: []
       required: true
     - id: 6
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
+      name: offer_help
+      label: Are You Able to Offer Help?
+      hint: Select Yes if you can offer help to others in your community.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
-      name: offer_help
-      label: Can you offer help with?
-      hint: null
-      type: select_one
+      name: offer_categories
+      label: What Help Can You Offer?
+      hint: Select all the ways you are able to help.
+      type: select_multiple
       options:
       - Emergency Food
       - Emergency Shelter
       - Emergency Housing
+      - Transportation
+      - Clothing
       - Other
       required: false
     - id: 8
       name: need_help
-      label: Are you in need of help with?
-      hint: null
+      label: Are You in Need of Help?
+      hint: Select Yes if you are currently looking for help from the community.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: need_categories
+      label: What Help Do You Need?
+      hint: Select all the types of help you are looking for.
       type: select_multiple
       options:
       - Emergency Food
       - Emergency Shelter
       - Emergency Housing
-      - Other
-      required: false
-    - id: 9
-      name: resource_types
-      label: What type of resource do you have to offer?
-      hint: null
-      type: select_multiple
-      options:
-      - Food
-      - Shelter
-      - Housing
+      - Transportation
       - Clothing
       - Other
       required: false
     - id: 10
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
+      name: availability
+      label: Availability
+      hint: Describe when you are generally available to help, for example weekday evenings.
+      type: text
       options: []
       required: false
     - id: 11
-      name: community_info
-      label: Community Information
-      hint: null
+      name: organization
+      label: Organization (Optional)
+      hint: Enter the name of an organization you are affiliated with, if any.
       type: text
       options: []
       required: false
     - id: 12
-      name: organization
-      label: Organization
-      hint: null
+      name: role
+      label: Role in Organization
+      hint: Enter your role, if you are registering on behalf of an organization.
       type: text
       options: []
       required: false
     - id: 13
-      name: role
-      label: Role
-      hint: null
+      name: community_info
+      label: Community Information
+      hint: Share anything else the coordinator should know about your community or situation.
       type: text
       options: []
       required: false
     - id: 14
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: availability
-      label: Availability
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: timezone
-      label: Timezone
-      hint: null
+      name: consent_contact
+      label: I Agree to Be Contacted About Matches
+      hint: Confirm that you are comfortable being contacted with potential matches.
       type: select_one
       options:
-      - EST
-      - PST
-      - CST
-      - MST
-      - Other
-      required: false
-    - id: 20
-      name: timezone_offset
-      label: Timezone Offset
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: confirm_time
-      label: Confirm Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: confirm_time_zone
-      label: Confirm Timezone
-      hint: null
-      type: select_one
-      options:
-      - EST
-      - PST
-      - CST
-      - MST
-      - Other
-      required: false
-    - id: 23
-      name: confirm_time_zone_offset
-      label: Confirm Timezone Offset
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: confirm_availability
-      label: Confirm Availability
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: confirm_location
-      label: Confirm Location
-      hint: null
-      type: text
-      options: []
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true

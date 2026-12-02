@@ -1,32 +1,31 @@
-# yoni Therapys Vaginal Steam Intake Form - Help Guide
+# Yoni Therapys Vaginal Steam Intake and Consent Form - Help Guide
+
 ## Purpose
-This form is used to collect patient information, medical history, treatment details, and consent for vaginal steam therapy. It is essential to fill out this form accurately and honestly to ensure the best possible care and treatment from our team.
+This form collects the information Yoni Therapys needs before a client's first vaginal steam session: identity and contact details, a short safety screening, and written consent to the service terms. It is completed by the client at booking, and the safety answers are reviewed by the practitioner before the appointment is confirmed. The form also records the client's explicit understanding that steaming is a wellness service rather than a medical treatment. Nothing is treated as booked until this intake is submitted and cleared.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your patient information in the "Patient Information" section.
-2. Describe your medical history in the "Medical History" section.
-3. Provide details about your treatment in the "Treatment Details" section.
-4. Select the correct consent options in the "Consent" section.
-5. Enter the date of your consent in the "Consent Date" section (required).
-6. Enter any relevant information about your vaginal steam treatment in the "Steam Information" section.
+*   Enter your name and contact details, and confirm you are 18 or older.
+*   Answer the screening question honestly — certain situations (pregnancy, recent birth or surgery, active irritation, an IUD, or bleeding today) mean the session must wait, for your safety.
+*   Add any health notes, allergies, or sensitivities your practitioner should know about.
+*   Check all four consent statements, sign, and submit with today's date.
 
 ## Field-by-Field Explanation
-
-* **Patient Information** (1, Text, Optional): Enter your name and any other identifying information as requested.
-* **Medical History** (2, Text, Optional): Describe any past medical experiences, allergies, or conditions that may be relevant to your treatment.
-* **Treatment Details** (3, Text, Optional): Provide a clear and concise description of the vaginal steam treatment you are interested in, including any specific areas of focus or concerns.
-* **Consent** (4, Select Multiple, Optional): Choose one or more of the following consent options:
-	+ Patient: I understand and consent to the treatment as a patient.
-	+ Provider: I consent to the treatment as a healthcare provider (if applicable).
-	+ Other: I consent to the treatment as a third party (if applicable).
-* **Consent Date** (5, Date, Required): Enter the date you are consenting to the treatment.
-* **Steam Information** (6, Text, Optional): Enter any relevant information about your vaginal steam treatment, such as the frequency or duration of treatment.
+*   **Full Name** (Text, Required): Your name as it should appear on the booking record.
+*   **Email Address** (Email, Required): Where your confirmation and pre-session instructions are sent.
+*   **Phone Number** (Text, Optional): Used only if the studio needs to reach you about your appointment.
+*   **Are you 18 years of age or older?** (Select One, Required): Sessions are only offered to adults.
+*   **Have you done vaginal steaming before?** (Select One, Required): First-time clients receive extra walkthrough guidance.
+*   **Do any of the following currently apply to you?** (Select Multiple, Required): Pregnancy, bleeding today, an IUD or contraceptive device, active pelvic irritation, or recent pelvic surgery/childbirth postpone the session; if none apply, choose the last option.
+*   **Health Notes for Your Practitioner** (Text, Optional): Allergies, heat or herb sensitivities, or anything affecting your comfort.
+*   **What would you like from your session?** (Text, Optional): Helps tailor the room — relaxation, warmth, quiet time.
+*   **Which statements do you confirm?** (Select Multiple, Required): Four statements covering what the service involves, its non-medical nature, speaking up about discomfort, and the cancellation policy. All four are expected.
+*   **Do you sign this intake and consent form?** (Select One, Required): Selecting "Yes" applies the full name above as your signature.
+*   **Date of Consent** (Date, Required): The date you submit this form.
 
 ## Tips
+*   The screening question exists for your safety — withholding an answer can lead to a refused session on arrival.
+*   Avoid scheduling on a day you expect your period; sessions are not performed while bleeding.
+*   Wear loose clothing to your appointment and plan 15 unhurried minutes afterward.
 
-* Please fill out the form accurately and honestly to ensure the best possible care and treatment.
-* If you have any questions or concerns, do not hesitate to reach out to us.
-* If you are unsure about any of the fields, please contact us for guidance.
-* This form is only intended for patients who have been referred to yoni Therapys for treatment.
+## Before Publishing
+This template comes with no claim that vaginal steaming is safe or effective for any condition — before offering it commercially, have a qualified healthcare advisor review your screening criteria, contraindications, and marketing language, because the screening list here is not exhaustive and requirements vary by jurisdiction. Make sure the non-medical-service disclaimer appears consistently in your booking flow and on-site signage, and that staff can explain what they do and do not promise. Confirm your liability insurance covers this specific service, that practitioners are trained in burn prevention and hygiene protocols, and that equipment cleaning between sessions matches whatever your materials state. Because this form collects intimate health information, verify where submissions are stored, who can read them, and how long they are kept — and say so in your privacy notice. Finally, decide in advance how a flagged screening answer is handled (who reviews it, and what the client is told).

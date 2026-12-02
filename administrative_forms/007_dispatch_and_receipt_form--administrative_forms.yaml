@@ -1,71 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: dispatch_and_receipt_form
+    title: Dispatch and Receipt Log Form
     pages:
     - id: 1
-      name: dispatch_details
-      label: Dispatch Details
-      hint: null
+      name: dispatch_reference
+      label: Dispatch Reference Number
+      hint: Enter the internal dispatch or order number for this shipment
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: dispatch_status
-      label: Dispatch Status
-      hint: null
+      label: Current Shipment Status
+      hint: Select where this shipment is in the dispatch cycle
       type: select_one
       options:
-      - pending
-      - shipped
-      - returned
-      required: false
+      - Pending — awaiting dispatch
+      - Dispatched — in transit
+      - Delivered — receipt confirmed
+      - Returned — sent back to sender
+      required: true
     - id: 3
-      name: receipt_details
-      label: Receipt Details
-      hint: null
+      name: item_description
+      label: Items Being Dispatched
+      hint: List the items or documents included in this shipment
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: dispatch_date
-      label: Dispatch Date
-      hint: null
+      label: Date Dispatched
+      hint: When the shipment left your location
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: receipt_date
-      label: Receipt Date
-      hint: null
+      label: Date Received
+      hint: When the recipient confirmed delivery — leave blank if still in transit
       type: date
       options: []
       required: false
     - id: 6
       name: shipping_carrier
       label: Shipping Carrier
-      hint: null
+      hint: Courier or postal service handling the shipment (e.g., FedEx, DHL, internal mail)
       type: text
       options: []
       required: false
     - id: 7
       name: shipment_number
       label: Shipment Number
-      hint: null
+      hint: Carrier-assigned shipment or consignment number
       type: text
       options: []
       required: false
     - id: 8
       name: tracking_number
       label: Tracking Number
-      hint: null
+      hint: Carrier tracking number for real-time status checks
       type: text
       options: []
       required: false
     - id: 9
+      name: received_by
+      label: Received By
+      hint: Name of the person who signed for the delivery
+      type: text
+      options: []
+      required: false
+    - id: 10
       name: notes
       label: Notes
-      hint: null
+      hint: Any issues, damage on arrival, or special handling instructions
       type: text
       options: []
       required: false

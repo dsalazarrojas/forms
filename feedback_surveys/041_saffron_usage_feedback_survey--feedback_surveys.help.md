@@ -1,128 +1,30 @@
 # Saffron Usage Feedback Survey - Help Guide
+
 ## Purpose
-This survey aims to gather your thoughts and experiences with saffron, a type of spice or ingredient.
+This survey collects feedback from people who cook with saffron or are considering it. It is used by product teams, retailers, and culinary educators to learn how often saffron is used, what it is used for, where it is purchased, and what frustrates buyers. Responses help improve sourcing, pricing guidance, and usage instructions.
 
 ## How To Complete This Form
-
-1. Review each page carefully and answer the questions based on your actual experience with saffron.
-2. Be honest and provide your best effort to answer each question accurately.
-3. For select_one and select_multiple questions, choose the option that best describes your experience or preference.
-4. For text fields, type your answer in the provided space.
+Answer based on your actual experience over the past few months — there are no right or wrong answers. Choose the option that best matches your habit for each single-choice question, check all that apply for the multi-select items, and use the final comment box for anything not covered. Most respondents finish in three to four minutes.
 
 ## Field-by-Field Explanation
 
-* **User Information** (`user_info`, text, optional): This section is for you to briefly describe yourself, so we can better understand your demographic information.
-* **How often do you use saffron?** (`saffron_use`, select_one, optional):
-	+ Slightly
-	+ Occasionally
-	+ Very frequently
-* **How satisfied are you with saffron?** (`saffron_satisfaction`, select_one, optional):
-	+ Very satisfied
-	+ Somewhat satisfied
-	+ Neutral
-	+ Somewhat dissatisfied
-	+ Very dissatisfied
-* **What benefits do you get from using saffron?** (`benefits`, select_multiple, optional):
-	+ Mood improvement
-	+ Skin care
-	+ Culinary
-	+ Other (please specify)
-* **What challenges do you face while using saffron?** (`challenges`, select_multiple, optional):
-	+ Limited availability
-	+ High cost
-	+ Difficulty preparing
-	+ Other (please specify)
-* **Any comments or suggestions** (`comments`, note, optional): This is your chance to provide any additional thoughts or suggestions about saffron.
-* **How often do you use saffron in cooking?** (`saffron_usage_frequency`, select_one, optional):
-	+ Never
-	+ Less than once a week
-	+ 1-2 times a week
-	+ 3-4 times a week
-	+ 5-6 times a week
-	+ Daily
-* **How often do you purchase saffron?** (`saffron_purchasing_frequency`, select_one, optional):
-	+ Never
-	+ Less than once a month
-	+ Once a month
-	+ 2-3 times a month
-	+ More often than once a week
-* **Would you recommend saffron to friends and family?** (`saffron_recommend`, select_one, optional):
-	+ True
-	+ False
-* **How important is saffron to you?** (`saffron_importance`, select_one, optional):
-	+ Not at all important
-	+ Slightly important
-	+ Somewhat important
-	+ Very important
-* **Where do you usually get your saffron?** (`saffron_source`, select_one, optional):
-	+ Local store
-	+ Online
-	+ Other
-* **How much do you pay for 1 gram of saffron?** (`saffron_cost`, number, optional): If you don't want to provide this information, please leave this field blank.
-* **What do you usually pay for 1 gram of saffron?** (`saffron_satisfaction_rating`, select_one, optional):
-	+ 0-50
-	+ 50-75
-	+ 75-100
-	+ 100-150
-	+ 150-200
-	+ 200+
-* **How important is the price when you purchase saffron?** (`saffron_purchasing_frequency_important`, select_one, optional):
-	+ Not at all important
-	+ Slightly important
-	+ Somewhat important
-	+ Very important
-* **Are you satisfied with the price of saffron?** (`saffron_price_satisfaction`, select_one, optional):
-	+ Very satisfied
-	+ Somewhat satisfied
-	+ Neutral
-	+ Somewhat dissatisfied
-	+ Very dissatisfied
-* **How satisfied are you with your saffron purchasing experience?** (`saffron_purchasing_satisfaction`, select_one, optional):
-	+ Very satisfied
-	+ Somewhat satisfied
-	+ Neutral
-	+ Somewhat dissatisfied
-	+ Very dissatisfied
-* **How important is saffron satisfaction to you?** (`saffron_satisfaction_important`, select_one, optional):
-	+ Not at all important
-	+ Slightly important
-	+ Somewhat important
-	+ Very important
-* **How important is the frequency of saffron purchasing to you?** (`saffron_purchasing_frequency_important`, select_one, optional):
-	+ Not at all important
-	+ Slightly important
-	+ Somewhat important
-	+ Very important
-* **How likely is it that you recommend saffron to others?** (`saffron_recommends`, select_one, optional):
-	+ Not at all likely
-	+ Somewhat likely
-	+ Very likely
-* **How important is saffron in your life?** (`saffron_importance`, select_one, optional):
-	+ Not at all
-	+ Slightly
-	+ Somewhat
-	+ Very important
-* **How much does saffron add to your life?** (`saffron_importance_of_saffron`, select_one, optional):
-	+ Not at all
-	+ A little
-	+ Somewhat
-	+ Very much
-* **How happy do you feel when you use saffron?** (`saffron_happiness`, select_one, optional):
-	+ Not at all
-	+ Somewhat
-	+ Very happy
-* **Do you use saffron for health reasons?** (`saffron_health`, select_one, optional):
-	+ True
-	+ False
-* **Do you use saffron for wellness reasons?** (`saffron_wellness`, select_one, optional):
-	+ True
-	+ False
-* **Do you use saffron for culinary reasons?** (`saffron_culinary`, select_one, optional):
-	+ True
-	+ False
+* **How Would You Describe Yourself?** (`respondent_role`, select_one, optional): Your relationship to saffron — home cook, chef, buyer, or curious newcomer.
+* **How Often Do You Cook With Saffron?** (`cooking_frequency`, select_one, required): Frequency of use in the last three months.
+* **What Do You Mainly Use Saffron For?** (`primary_use`, select_multiple, optional): Reasons such as flavor, color, cultural recipes, or wellness.
+* **Overall, How Satisfied Are You With Your Saffron?** (`satisfaction_overall`, select_one, optional): Satisfaction with aroma, color, and flavor.
+* **Where Do You Usually Buy Saffron?** (`purchase_source`, select_one, optional): Most common purchase channel.
+* **How Often Do You Purchase Saffron?** (`purchase_frequency`, select_one, optional): How frequently you restock.
+* **How Important Is Price When You Choose Saffron?** (`price_sensitivity`, select_one, optional): Price influence on your choice.
+* **How Satisfied Are You With the Price You Pay?** (`price_satisfaction`, select_one, optional): Value for money given quality and quantity.
+* **What Challenges Have You Experienced?** (`challenges`, select_multiple, optional): Common pain points such as cost, authenticity, or dosing.
+* **How Likely Are You to Recommend Saffron to Others?** (`likelihood_to_recommend`, select_one, optional): Willingness to recommend.
+* **Additional Comments or Suggestions** (`additional_feedback`, note, optional): Open-ended ideas for better quality, packaging, or education.
+
+## Before Publishing
+
+Tailor the survey audience before sending — broad consumer lists versus specialty chef groups will produce very different frequencies. Make the survey anonymous if you do not need contact details, and avoid collecting health claims about saffron; this is a culinary preference survey, not a medical study. If you sell saffron, disclose the relationship in the invitation so respondents understand the context. Review response counts by source and challenge type to decide whether to update sourcing, price communication, or how-to-use guides.
 
 ## Tips
 
-* Be honest and sincere in your answers.
-* If a question does not apply to you, please select the "Not at all" or "False" option.
-* If you have any additional comments or suggestions, please use the "Any comments or suggestions" field.
+* If you have not yet purchased saffron, still answer the role and interest questions — newcomer perspectives are valuable.
+* Use the comments box to suggest recipe formats or package sizes you wish existed.

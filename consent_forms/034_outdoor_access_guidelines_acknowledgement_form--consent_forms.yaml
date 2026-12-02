@@ -1,68 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: outdoor_access_guidelines_acknowledgement_form
+    title: Outdoor Access Guidelines Acknowledgement Form
     pages:
     - id: 1
       name: user_info
-      label: User Information
-      hint: null
+      label: Full Name
+      hint: Name of the person responsible for this visit and everyone in the party.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: user_signature
-      label: User Signature
-      hint: null
+      label: Signature (Type Full Name)
+      hint: Typing your full legal name signs this acknowledgement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      label: Party Size
+      hint: Total number of people in your group, including yourself.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: access_date
       label: Access Date
-      hint: null
+      hint: The day you plan to enter the outdoor areas.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: access_time
-      label: Access Time
-      hint: null
+      label: Arrival Time
+      hint: When you expect to arrive on site.
       type: time
       options: []
       required: false
     - id: 6
       name: duration_of_visit
-      label: Duration of Visit
-      hint: null
-      type: text
+      label: Expected Duration (Hours)
+      hint: Roughly how long you plan to stay.
+      type: number
       options: []
       required: false
     - id: 7
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Phone Number
+      hint: A number reachable while you are on site.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: contact_email
-      label: Contact Email
-      hint: null
+      label: Email Address
+      hint: Where closure notices and guideline updates are sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
       name: other_details
-      label: Other Details
-      hint: null
+      label: Vehicles and Equipment
+      hint: Vehicles needing parking, boats, dogs, or other gear rangers should know about.
       type: text
       options: []
       required: false
+    - id: 10
+      name: guidelines_acknowledgement
+      label: Guidelines Acknowledgement
+      hint: Confirm you have read the posted outdoor access guidelines and agree to follow them during your visit.
+      type: select_one
+      options:
+      - I Acknowledge
+      - I Do Not Acknowledge
+      required: true

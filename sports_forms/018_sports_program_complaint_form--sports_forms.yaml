@@ -1,131 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: sports_program_complaint_form
+    title: Sports Program Complaint Form
     pages:
     - id: 1
-      name: participant_name
-      label: Participant Name
-      hint: null
+      name: submitter_name
+      label: Your Name
+      hint: Enter the name of the person submitting this complaint.
       type: text
       options: []
       required: true
     - id: 2
-      name: complaint_description
-      label: Complaint Description
-      hint: null
-      type: text
+      name: submitter_email
+      label: Your Email Address
+      hint: Enter your email so we can follow up with you about your complaint.
+      type: email
       options: []
       required: true
     - id: 3
-      name: complaint_subject
-      label: Complaint Subject
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: contact_phone_number
-      label: Contact Phone Number
-      hint: Required
+      name: submitter_phone
+      label: Your Phone Number
+      hint: Optional. Enter a phone number if you prefer to be contacted by phone.
       type: text
       options: []
       required: false
-    - id: 5
-      name: contact_email_address
-      label: Contact E-mail Address
-      hint: null
-      type: email
+    - id: 4
+      name: participant_name
+      label: Participant Name
+      hint: Enter the name of the participant the complaint is about.
+      type: text
       options: []
       required: true
+    - id: 5
+      name: relationship_to_participant
+      label: Your Relationship to the Participant
+      hint: Optional. Select how you are connected to the participant involved.
+      type: select_one
+      options:
+      - Parent or guardian
+      - Coach or staff member
+      - The participant
+      - Other
+      required: false
     - id: 6
-      name: participant_email
-      label: Participant E-mail Address
-      hint: null
-      type: email
+      name: sport_program
+      label: Sports Program
+      hint: Enter the name of the sports program involved, such as "Youth Soccer League".
+      type: text
       options: []
       required: true
     - id: 7
-      name: participant_phone_number
-      label: Participant Phone Number
-      hint: Required
+      name: coach_name
+      label: Coach or Staff Name
+      hint: Optional. Enter the name of the coach or staff member involved, if any.
       type: text
       options: []
       required: false
     - id: 8
-      name: submitter_email
-      label: Submitter E-mail Address
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 9
-      name: submitter_phone_number
-      label: Submitter Phone Number
-      hint: Required
+      name: complaint_location
+      label: Where the Incident Occurred
+      hint: Optional. Enter the location, such as the facility, field, or area.
       type: text
       options: []
       required: false
-    - id: 10
+    - id: 9
       name: complaint_date
-      label: Complaint Date
-      hint: null
+      label: Date of Incident
+      hint: Enter the date the incident occurred.
       type: date
       options: []
       required: true
-    - id: 11
+    - id: 10
       name: complaint_time
-      label: Complaint Time
-      hint: null
+      label: Time of Incident
+      hint: Optional. Enter the approximate time the incident occurred.
       type: time
+      options: []
+      required: false
+    - id: 11
+      name: complaint_subject
+      label: Complaint Subject
+      hint: Enter a short summary of the issue, such as "unsafe equipment" or "staff conduct".
+      type: text
       options: []
       required: true
     - id: 12
-      name: submitter_name
-      label: Submitter Name
-      hint: null
+      name: complaint_description
+      label: Complaint Description
+      hint: Describe what happened in as much detail as you can.
       type: text
       options: []
       required: true
     - id: 13
-      name: organization
-      label: Organization
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: sport_program
-      label: Sport Program
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: coach_name
-      label: Coach Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: complaint_location
-      label: Complaint Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: participant_name
-      label: Participant Name
-      hint: null
+      name: desired_outcome
+      label: Desired Outcome
+      hint: Optional. Tell us what you would like to happen as a result of this complaint.
       type: text
       options: []
       required: false
-    - id: 18
-      name: submitter_organization
-      label: Submitter Organization
-      hint: null
+    - id: 14
+      name: comments
+      label: Additional Comments
+      hint: Optional. Share anything else you would like the complaints team to know.
       type: text
       options: []
       required: false

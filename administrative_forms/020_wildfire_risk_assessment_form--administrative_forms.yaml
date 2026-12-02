@@ -1,198 +1,211 @@
 inputSchema:
   type: object
   properties:
-    title: wildfire_risk_assessment_form
+    title: Wildfire Risk Assessment
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: property_address
+      label: Property or Area Address
+      hint: Street address or other location description of the property or land area being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: land_use
-      label: land_use
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: assessment_date
+      label: Assessment Date
+      hint: Date the site inspection was completed.
+      type: date
+      options: []
       required: true
     - id: 3
-      name: vegetation
-      label: vegetation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: topography
-      label: topography
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: wind
-      label: wind
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: weather
-      label: weather
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: water_source
-      label: water_source
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: previous_wildfires
-      label: previous_wildfires
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: fire_protocols
-      label: fire_protocols
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Your name or the name of the person who performed the site assessment.
       type: text
       options: []
       required: true
-    - id: 10
-      name: mitigation_strategies
-      label: mitigation_strategies
-      hint: null
+    - id: 4
+      name: land_use
+      label: Land Use
+      hint: Select all ways the land is currently used.
       type: select_multiple
+      options:
+      - Residential
+      - Agricultural
+      - Commercial
+      - Industrial
+      - Forested or Open Land
+      - Other
+      required: true
+    - id: 5
+      name: vegetation
+      label: Dominant Vegetation
+      hint: Select the vegetation type that covers most of the assessed area.
+      type: select_one
+      options:
+      - Grass or Herbaceous
+      - Brush or Scrub
+      - Sparse Trees
+      - Dense Forest
+      - Bare Ground or Paved
+      required: true
+    - id: 6
+      name: topography
+      label: Topography
+      hint: Select the terrain category that best describes the assessed area.
+      type: select_one
+      options:
+      - Flat
+      - Gentle Slope
+      - Moderate Slope
+      - Steep Slope
+      - Ridge or Peak
+      required: true
+    - id: 7
+      name: wind_exposure
+      label: Wind Exposure
+      hint: How exposed is the area to strong, dry winds that can drive a fire?
+      type: select_one
+      options:
+      - Low
+      - Moderate
+      - High
+      - Very High
+      required: true
+    - id: 8
+      name: weather_conditions
+      label: Recent Weather Conditions
+      hint: Select all weather conditions that describe the area over the past few weeks.
+      type: select_multiple
+      options:
+      - Hot
+      - Dry
+      - Windy
+      - Humid
+      - Recent Rain
+      required: true
+    - id: 9
+      name: water_source
+      label: On-Site Water Source
+      hint: Select the closest water source available for firefighting on or near the site.
+      type: select_one
+      options:
+      - None on Site
+      - Pond or Lake
+      - River or Stream
+      - Well
+      - Fire Hydrant
+      - Other
+      required: true
+    - id: 10
+      name: previous_wildfires
+      label: Previous Wildfires in the Area
+      hint: Has the area experienced a wildfire in the past 10 years?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      required: true
+    - id: 11
+      name: previous_wildfire_details
+      label: Previous Wildfire Details
+      hint: If yes, note the approximate year, size, or affected areas.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: defensible_space
+      label: Defensible Space Around Structures
+      hint: How much cleared space currently exists around buildings or structures on the site?
+      type: select_one
+      options:
+      - None
+      - Less Than 30 ft
+      - 30 to 100 ft
+      - More Than 100 ft
+      required: true
+    - id: 13
+      name: fire_resistant_roof
+      label: Fire-Resistant Roof
+      hint: Are buildings on the site fitted with a non-combustible or fire-rated roof covering?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      required: false
+    - id: 14
+      name: evacuation_access
+      label: Evacuation Access
+      hint: How would you rate the condition and clearance of evacuation routes from the area?
+      type: select_one
       options:
       - Good
       - Fair
-      required: false
-    - id: 11
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
+      - Poor
       required: true
     - id: 15
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
+      name: mitigation_strategies
+      label: Mitigation Strategies in Place
+      hint: Select all fire mitigation measures currently in place on the site.
+      type: select_multiple
+      options:
+      - Cleared Brush or Vegetation
+      - Defensible Space Maintained
+      - Fire-Resistant Building Materials
+      - Emergency Water Supply
+      - Evacuation Plan Documented
+      - None in Place
       required: true
     - id: 16
-      name: submit_button
-      label: submit_button
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: fire_department
-      label: fire_department
-      hint: null
+      name: fire_department_involved
+      label: Local Fire Department Involved
+      hint: Is a local fire department or district already involved with this property or area?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
+    - id: 17
+      name: fire_department_name
+      label: Fire Department Name
+      hint: Name of the local fire department or district, if applicable.
+      type: text
+      options: []
+      required: false
     - id: 18
-      name: fire_department_contact
-      label: fire_department_contact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: fire_department_phone
-      label: fire_department_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
       name: fire_department_email
-      label: fire_department_email
-      hint: null
-      type: text
+      label: Fire Department Email
+      hint: Email address for the fire department contact, if applicable.
+      type: email
       options: []
       required: false
-    - id: 21
-      name: submit_form
-      label: submit_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: fire_department_address
-      label: fire_department_address
-      hint: null
+    - id: 19
+      name: emergency_contact
+      label: Emergency Contact Name
+      hint: Name of a person to contact in case of a fire-related emergency on site.
       type: text
       options: []
       required: true
-    - id: 23
-      name: submit_button
-      label: submit_button
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
+    - id: 20
       name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
+      label: Emergency Contact Phone
+      hint: Phone number for the emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 21
+      name: your_email
+      label: Your Email
+      hint: Email address where the completed assessment should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 22
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else about site conditions, access, or fire history that local officials should know.
       type: text
       options: []
       required: false

@@ -4,182 +4,114 @@ inputSchema:
     title: Senior Project Mentor Selection Form
     pages:
     - id: 1
-      name: senior_project_mentor_selection_form_page
-      label: project-title
-      hint: null
+      name: project_title
+      label: Project Title
+      hint: Enter the title of the senior project you are applying to mentor or the project you are associated with.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: senior_project_mentor_selection_form_page_1
-      label: senior-project-title
-      hint: null
+      name: project_description
+      label: Project Description
+      hint: Briefly describe the project so the selection committee understands its focus.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: senior_project_mentor_selection_form_page_2
-      label: mentor-profile
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: senior_project_mentor_selection_form_page_2
-      label: mentor-profile-2
-      hint: null
-      type: select_one
-      options:
-      - option-1
-      - option-2
-      - option-3
-      required: false
+      name: email
+      label: Email Address
+      hint: Enter the email address where the committee can reach you.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: senior_project_mentor_selection_form_page_4
-      label: student-profile
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: senior_project_mentor_selection_form_page_4
-      label: student-profile-2
-      hint: null
+      name: current_role
+      label: Current Role
+      hint: Enter your job title, department, or the role that qualifies you to mentor this project.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: senior_project_mentor_selection_form_page_5
-      label: date-of-birth
-      hint: null
-      type: date
+      name: organization
+      label: Organization
+      hint: Enter the company, school, or organization you represent, if applicable.
+      type: text
       options: []
       required: false
     - id: 8
-      name: senior_project_mentor_selection_form_page_5
-      label: date-of-birth-2
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: experience_level
+      label: Mentoring Experience
+      hint: Select how much experience you have mentoring student projects.
+      type: select_one
+      options:
+      - None
+      - 1-2 projects
+      - 3-5 projects
+      - More than 5 projects
+      required: true
     - id: 9
-      name: senior_project_mentor_selection_form_page_6
-      label: time-of-birth
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: subject_area
+      label: Subject Area
+      hint: Select the subject area that best matches your expertise for this project.
+      type: select_one
+      options:
+      - Engineering
+      - Computer Science
+      - Business
+      - Design
+      - Science
+      - Other
+      required: true
     - id: 10
-      name: senior_project_mentor_selection_form_page_6
-      label: time-of-birth-2
-      hint: null
-      type: time
+      name: availability_per_week
+      label: Hours Available Per Week
+      hint: Enter how many hours per week you can dedicate to mentoring.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 11
-      name: senior_project_mentor_selection_form_page_7
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: preferred_meeting
+      label: Preferred Meeting Format
+      hint: Select how you prefer to meet with the student.
+      type: select_multiple
+      options:
+      - In person
+      - Video call
+      - Phone
+      - Email
       required: false
     - id: 12
-      name: senior_project_mentor_selection_form_page_7
-      label: email-2
-      hint: null
-      type: email
+      name: why_interested
+      label: Why Are You Interested?
+      hint: Briefly explain why you want to mentor this senior project.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: senior_project_mentor_selection_form_page_8
-      label: phone
-      hint: null
+      name: reference
+      label: Reference
+      hint: Optional. Enter the name of someone who can speak to your mentoring ability.
       type: text
       options: []
       required: false
     - id: 14
-      name: senior_project_mentor_selection_form_page_8
-      label: phone-2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: senior_project_mentor_selection_form_page_9
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: senior_project_mentor_selection_form_page_9
-      label: note-2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: senior_project_mentor_selection_form_page_10
-      label: note-3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: senior_project_mentor_selection_form_page_10
-      label: note-4
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: senior_project_mentor_selection_form_page_11
-      label: note-5
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: senior_project_mentor_selection_form_page_11
-      label: note-6
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: senior_project_mentor_selection_form_page_12
-      label: note-7
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: senior_project_mentor_selection_form_page_12
-      label: note-8
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: senior_project_mentor_selection_form_page_13
-      label: note-9
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: senior_project_mentor_selection_form_page_13
-      label: note-10
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: senior_project_mentor_selection_form_page_14
-      label: note-11
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add anything else the selection committee should know.
       type: note
       options: []
       required: false

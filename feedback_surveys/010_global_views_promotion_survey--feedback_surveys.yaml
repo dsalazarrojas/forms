@@ -4,81 +4,100 @@ inputSchema:
     title: Global Views Promotion Survey
     pages:
     - id: 1
-      name: global_views_promotion_survey_form
-      label: Form
-      hint: null
+      name: respondent_name
+      label: Respondent Name
+      hint: Enter your name, or leave this blank if you prefer to respond anonymously.
       type: text
       options: []
       required: false
     - id: 2
       name: region
-      label: region
-      hint: null
+      label: Region
+      hint: Select the region where you are located or where you work with Global Views.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
+      - Bangkok
+      - Northern Thailand
+      - Northeastern Thailand
+      - Central Thailand
+      - Other
+      required: true
     - id: 3
-      name: global_views_promotion_survey_form
-      label: Global Views/resources
-      hint: null
-      type: select_multiple
+      name: access_resources
+      label: Access to Global Views Resources
+      hint: Select Yes if you currently have access to Global Views materials, or No if you do not.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 4
+      name: usage_frequency
+      label: How Often Do You Use Global Views?
+      hint: Choose the option that best describes how often you use Global Views.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
+      - Never
+      required: false
+    - id: 5
+      name: promotion_awareness
+      label: Awareness of Promotions
+      hint: Select Yes if you are aware of Global Views promotions, or No if you are not.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 4
-      name: global_views_promotion_effectiveness_survey_form
-      label: Global Views effectiveness
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: global_views_promotion_effectiveness_survey_form
-      label: Global Views effectiveness
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 6
-      name: global_views_promotion_survey_form
-      label: Global Views promotion
-      hint: null
+      name: promotion_effectiveness
+      label: Promotion Effectiveness
+      hint: How effective do you find the current Global Views promotions?
+      type: select_one
+      options:
+      - Very Effective
+      - Somewhat Effective
+      - Not Effective
+      - Not Sure
+      required: true
+    - id: 7
+      name: resources_used
+      label: Resources You Use
+      hint: Select all the Global Views resources you use, such as training materials, marketing templates, data and reports, the online portal, or other resources.
+      type: select_multiple
+      options:
+      - Training Materials
+      - Marketing Templates
+      - Data and Reports
+      - Online Portal
+      - Other
+      required: false
+    - id: 8
+      name: improvement_suggestions
+      label: Suggestions for Improvement
+      hint: Share any suggestions for improving how Global Views is promoted in your region.
       type: text
       options: []
       required: false
-    - id: 7
-      name: global_views_promotion_survey
-      label: Views promotion
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: global_views_promotion_surveys_form
-      label: Global Views promotion sur
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 9
-      name: global_views_promotion_s
-      label: Global Views promotion
-      hint: null
-      type: select_multiple
+      name: preferred_channel
+      label: Preferred Promotion Channel
+      hint: Choose the channel where you most prefer to receive Global Views promotions.
+      type: select_one
       options:
-      - Bangkok
+      - Email
+      - Social Media
+      - In-Person Events
+      - Webinars
       - Other
       required: false
     - id: 10
-      name: global_views_promotion_survey_form
-      label: Global Views Promotion Survey
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space for any other comments about Global Views or its promotion.
       type: text
       options: []
       required: false

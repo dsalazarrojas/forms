@@ -1,105 +1,176 @@
 inputSchema:
   type: object
   properties:
-    title: fire_safety_inspection_checklist
+    title: Fire Safety Inspection Checklist
     pages:
     - id: 1
-      name: fire_safety_checklist
-      label: fire_safety_checklist
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: fire_safety_inspection_date
-      label: fire_safety_inspection_date
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: The date the inspection was carried out.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: site_name
+      label: Site Name
+      hint: The building, facility, or site being inspected.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: fire_safety_inspector_signature
-      label: fire_safety_inspector_signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: fire_safety_inspection_completed
-      label: fire_safety_inspection_completed
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 5
-      name: fire_safety_inspection_notes
-      label: fire_safety_inspection_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: fire_safety_inspection_location
-      label: fire_safety_inspection_location
-      hint: null
+      name: site_address
+      label: Site Address
+      hint: Street address of the inspection location, if applicable.
       type: text
       options: []
       required: false
-    - id: 7
-      name: fire_safety_inspector
-      label: fire_safety_inspector
-      hint: null
+    - id: 4
+      name: inspector_name
+      label: Inspector Name
+      hint: Your full name as the person completing the inspection.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: inspector_role
+      label: Inspector Role
+      hint: Your role or title at the time of the inspection.
       type: select_one
       options:
       - Responsible Officer
       - Supervisor
       - Director
+      - External Consultant
+      - Other
       required: false
-    - id: 8
-      name: fire_safety_inspector_title
-      label: fire_safety_inspector_title
-      hint: null
-      type: select_multiple
+    - id: 6
+      name: exits_unobstructed
+      label: Exit Routes Are Unobstructed
+      hint: Exit paths, doors, and corridors are clear, and exit doors open easily.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - N/A
+      required: true
+    - id: 7
+      name: extinguishers_accessible
+      label: Fire Extinguishers Are Accessible
+      hint: Extinguishers are visible, reachable, and not blocked by equipment or storage.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
+    - id: 8
+      name: extinguishers_serviced
+      label: Fire Extinguishers Are Serviced
+      hint: Each extinguisher is within its service date and the pressure gauge reads full.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
     - id: 9
-      name: fire_safety_inspector_name
-      label: fire_sassistant_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: smoke_alarms_working
+      label: Smoke Alarms and Detectors Work
+      hint: Alarms and detectors are present, have batteries, and function when tested.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
     - id: 10
-      name: fire_safety_inspector_phone
-      label: fire_safety_inspector_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: emergency_lighting_works
+      label: Emergency Lighting and Exit Signs Work
+      hint: Emergency lights and illuminated exit signs operate when tested.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
     - id: 11
-      name: fire_safety_inspector_email
-      label: fire_safety_inspector_email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: electrical_hazards_absent
+      label: No Electrical Hazards
+      hint: No frayed cords, overloaded outlets, or unapproved temporary wiring.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
     - id: 12
-      name: fire_safety_inspection_location
-      label: fire_safety_inspection_location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: combustibles_stored_safely
+      label: Combustibles Stored Safely
+      hint: Cardboard, paper, and waste are kept away from heat sources and ignition points.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
     - id: 13
-      name: fire_safety_inspection_location_street
-      label: fire_safety_inspection_location_street
-      hint: null
+      name: flammables_stored_properly
+      label: Flammables Stored Properly
+      hint: Flammable liquids are kept in approved, closed containers and cabinets.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
+    - id: 14
+      name: fire_doors_function
+      label: Fire Doors Function Correctly
+      hint: Fire doors close and latch fully and are not propped open.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
+    - id: 15
+      name: evacuation_plan_posted
+      label: Evacuation Plan Is Posted
+      hint: The evacuation plan is posted and staff know the assembly point.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
+    - id: 16
+      name: deficiencies_notes
+      label: Deficiencies Found
+      hint: List any item that was not marked Yes, with the location and details.
       type: text
       options: []
       required: false
+    - id: 17
+      name: corrective_actions
+      label: Corrective Actions
+      hint: Describe the actions required or already taken to fix each deficiency.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: follow_up_date
+      label: Follow-up Date
+      hint: The date by which corrective actions should be completed and rechecked.
+      type: date
+      options: []
+      required: false
+    - id: 19
+      name: inspection_result
+      label: Inspection Result
+      hint: Overall outcome of the inspection.
+      type: select_one
+      options:
+      - Pass
+      - Pass with Conditions
+      - Fail
+      required: true

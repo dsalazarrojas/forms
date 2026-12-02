@@ -1,74 +1,105 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: legislative-advocacy-planning-appointment-form
+    title: Legislative Advocacy Planning Appointment
     pages:
     - id: 1
-      name: legislative_advocacy_planning_appointment
-      label: planning_appointment_form
-      hint: null
+      name: requester_name
+      label: Your Full Name
+      hint: As you would like it to appear in the meeting invite.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: contact_information
-      hint: null
+      name: organization
+      label: Organization or Coalition
+      hint: The group you represent, if any — leave blank if you are scheduling as an individual.
       type: text
       options: []
       required: false
     - id: 3
-      name: date_of_appointment
-      label: date_of_appointment
-      hint: null
+      name: email
+      label: Email Address
+      hint: We'll send the confirmation and calendar invite here.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you if the meeting time needs to change.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: preferred_date
+      label: Preferred Meeting Date
+      hint: Choose your first-choice date; we'll confirm availability.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: legislative_contacts
-      label: legislative_contacts
-      hint: null
-      type: select_multiple
-      options:
-      - value1
-      - value2
       required: true
-    - id: 5
-      name: meeting_details
-      label: meeting_details
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 6
-      name: meeting_notes
-      label: meeting_notes
-      hint: null
-      type: text
+      name: preferred_time
+      label: Preferred Meeting Time
+      hint: Include time zone if different from the office location.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 7
-      name: meeting_outcomes
-      label: meeting_outcomes
-      hint: null
+      name: alternate_date_time
+      label: Alternate Date and Time
+      hint: A second option helps us schedule faster.
       type: text
       options: []
       required: false
     - id: 8
-      name: next_steps
-      label: next_steps
-      hint: null
+      name: meeting_purpose
+      label: Purpose of Meeting
+      hint: Briefly state the policy or advocacy goal, e.g., bill briefing, coalition strategy.
+      type: select_one
+      options:
+      - Bill or policy briefing
+      - Coalition or campaign planning
+      - Constituent issue discussion
+      - Preparation for testimony or hearing
+      - General relationship building
+      - Other
+      required: true
+    - id: 9
+      name: legislative_targets
+      label: Legislators or Offices You Would Like to Meet
+      hint: List specific offices or write "Any available member of the committee."
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: issues_to_discuss
+      label: Issues or Bills to Discuss
+      hint: Names or numbers of bills, budget items, or policy topics and your position.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: attendees
+      label: Additional Attendees
+      hint: Names, titles, or organizations of others joining you, if any.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: meeting_format
+      label: Preferred Meeting Format
+      hint: We'll do our best to accommodate your preference.
+      type: select_one
+      options:
+      - In person at the office
+      - Video call
+      - Phone call
+      required: false
+    - id: 13
+      name: notes_for_scheduler
+      label: Notes for the Scheduler
+      hint: Accessibility needs, language needs, or anything else we should know before confirming.
       type: text
       options: []
       required: false

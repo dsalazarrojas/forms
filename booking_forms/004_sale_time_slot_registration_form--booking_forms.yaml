@@ -1,74 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: sale_time_slot_registration_form
+    title: Sale Time Slot Registration Form
     pages:
     - id: 1
-      name: sale_time_slot
-      label: Sale Time Slot
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: sale_event_name
+      label: Sale Event Name
+      hint: Enter the name of the sale event you are registering for
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: customer_name
-      label: Customer Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: customer_phone
-      label: Customer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: sales_event_id
-      label: Sales Event ID
-      hint: null
+      name: time_slot
+      label: Preferred Time Slot
+      hint: Select your preferred shopping time
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
+      - 9:00 AM - 10:00 AM
+      - 10:00 AM - 11:00 AM
+      - 11:00 AM - 12:00 PM
+      - 1:00 PM - 2:00 PM
+      - 2:00 PM - 3:00 PM
+      - Other — specify in notes
+      required: true
+    - id: 3
       name: reservation_date
       label: Reservation Date
-      hint: null
+      hint: Select the date you would like to attend
       type: date
+      options: []
+      required: true
+    - id: 4
+      name: customer_name
+      label: Your Name
+      hint: Enter your full name
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: customer_email
+      label: Email Address
+      hint: Where we should send your registration confirmation
+      type: email
+      options: []
+      required: true
+    - id: 6
+      name: customer_phone
+      label: Phone Number
+      hint: Best number to reach you about this registration
+      type: text
       options: []
       required: false
     - id: 7
-      name: reservation_time
-      label: Reservation Time
-      hint: null
-      type: time
+      name: number_of_guests
+      label: Number of Guests
+      hint: How many people will attend with you?
+      type: number
       options: []
       required: false
     - id: 8
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Any special requests or questions for the sales team
+      type: text
       options: []
-      required: false
-    - id: 9
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

@@ -1,22 +1,28 @@
-# UML And Use Case Quiz - Help Guide
+# UML and Use Case Concepts Quiz - Help Guide
+
 ## Purpose
-This form is designed to collect information about UML (Unified Modeling Language) and Use Case Quiz data. It is used to gather user responses for a specific quiz that covers UML and use case concepts.
+
+This quiz assesses a student's understanding of Unified Modeling Language (UML) and use case diagrams, typically as part of a software engineering or systems analysis course. Instructors use it to gauge whether students can define UML, explain the purpose of use cases, identify actors and relationships, and name common diagram types. It collects the student's name and email together with their quiz answers.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the `Name` field with your name.
-2. Choose the correct option from the `Use Case Quiz` field.
-3. Enter your response for the `Answer` field.
-4. Select any applicable options from the `Submission` field.
-5. Enter your email address in the `Email` field (optional).
-6. Set the `Submission Date` and `Submission Time` fields according to your preferences.
+1. Enter your **name** and **email** so your graded result can be returned to you.
+2. Answer each multiple-choice question by selecting the single best option.
+3. For the **UML Diagram Types** question, select all options that are valid diagram types.
+4. Write a short answer explaining why use case diagrams are useful in requirements gathering.
+5. Review your answers before submitting.
 
 ## Field-by-Field Explanation
-* **Name** (`1`, `text`, required): Enter your name as it appears on your identification.
-* **Use Case Quiz** (`2`, `select_one`, required): Choose the correct option that best describes your choice for the UML and use case quiz question.
-* **Answer** (`3`, `number`, required): Provide your response for the UML and use case quiz question. Please enter a numerical value.
-* **Submission Date** (`5`, `date`, required): Select the date of when you are submitting the quiz.
-* **Submission Time** (`6`, `time`, required): Select the time of when you are submitting the quiz.
-* **Submission** (`7`, `select_multiple`, optional): Choose any applicable options that describe the submission circumstances.
-* **Email** (`8`, `email`, optional): Enter your email address for contact purposes (if you wish to be contacted about your submission).
+
+- **Student Name** (required): Your full name.
+- **Email** (required): Where your quiz result is sent.
+- **What Does UML Stand For?** (required): The correct answer is Unified Modeling Language.
+- **Purpose of a Use Case** (required): A use case describes how an actor interacts with a system to achieve a goal.
+- **Role of an Actor** (required): An actor is a person or external system that interacts with the system under design.
+- **What Is an Include Relationship?** (required): An include relationship means one use case always includes the behavior of another.
+- **UML Diagram Types** (required): Select every valid type — sequence, class, and use case diagrams are valid; "invoice diagram" is not.
+- **Short Answer** (required): Explain in one or two sentences how use case diagrams help capture what a system should do from the user's perspective.
+
+## Before Publishing
+
+Review the quiz against your course materials to confirm the answer key is correct before the form goes live, since the questions are graded by an instructor. Decide whether you want to reveal the correct answers to students after grading or keep them for a single sitting — state that on the quiz or in your instructions. Consider whether students should see a time limit, and whether the quiz is open-book. If this quiz counts toward a grade, make clear in your course policy how the email addresses will be used for returning results.

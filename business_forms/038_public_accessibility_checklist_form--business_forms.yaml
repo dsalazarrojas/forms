@@ -1,177 +1,139 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: public_accessibility_checklist_form
+    title: Public Accessibility Checklist Form
     pages:
     - id: 1
-      name: facility_accessibility
-      label: Facility Accessibility
-      hint: null
-      type: note
+      name: facility_name
+      label: Facility Name
+      hint: Name of the facility or venue being assessed.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: entrance_and_pathway_accessibility
-      label: Entrance and Pathway Accessibility
-      hint: null
-      type: note
+      name: assessment_date
+      label: Assessment Date
+      hint: Date this accessibility review was conducted.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: seating_and_dining_areas_accessibility
-      label: Seating and Dining Areas Accessibility
-      hint: null
-      type: note
+      name: assessor_name
+      label: Assessor Name
+      hint: Full name of the person completing the checklist.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: accessible_toilets_and_showers
-      label: Accessible Toilets and Showers
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: entrance_accessibility
+      label: Entrance and Pathway Accessibility
+      hint: Are entrances, ramps, and pathways accessible to wheelchair users?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partial
+      - Not Applicable
+      required: true
     - id: 5
-      name: accessible_doors_and_halls
-      label: Accessible Doors and Halls
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: doors_and_halls
+      label: Doors and Hallways
+      hint: Are doors, halls, and corridors wide enough and free of barriers?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partial
+      - Not Applicable
+      required: true
     - id: 6
+      name: seating_and_dining
+      label: Seating and Dining Areas
+      hint: Are tables, counters, and seating accessible?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partial
+      - Not Applicable
+      required: true
+    - id: 7
       name: accessible_restrooms
       label: Accessible Restrooms
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: elevator_accessibility
-      label: Elevator Accessibility
-      hint: null
-      type: note
-      options: []
-      required: false
+      hint: Are restrooms accessible with grab bars and adequate clearance?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partial
+      - Not Applicable
+      required: true
     - id: 8
+      name: elevator_accessibility
+      label: Elevator and Lift Access
+      hint: Are elevators or lifts available and accessible where needed?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partial
+      - Not Applicable
+      required: true
+    - id: 9
       name: accessible_parking
       label: Accessible Parking
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: public_accessibility_statement
-      label: Public Accessibility Statement
-      hint: null
-      type: note
-      options: []
-      required: false
+      hint: Are designated accessible parking spaces and signage provided?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partial
+      - Not Applicable
+      required: true
     - id: 10
-      name: emergency_evacuation
-      label: Emergency Evacuation
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: signage_and_wayfinding
+      label: Signage and Wayfinding
+      hint: Is signage clear, high-contrast, and at accessible heights?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partial
+      - Not Applicable
+      required: true
     - id: 11
-      name: accessible_services
-      label: Accessible Services
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: emergency_evacuation
+      label: Emergency Evacuation Access
+      hint: Are evacuation routes and alarms accessible to all users?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partial
+      - Not Applicable
+      required: true
     - id: 12
-      name: accessible_building_features
-      label: Accessible Building Features
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: accessible_services
+      label: Accessible Customer Services
+      hint: Are service counters, payment points, and assistance available accessibly?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partial
+      - Not Applicable
+      required: true
     - id: 13
-      name: accessible_electrical_outlets
-      label: Accessible Electrical Outlets
-      hint: null
-      type: note
+      name: overall_observations
+      label: Overall Observations
+      hint: Summarize key findings, barriers identified, and recommended improvements.
+      type: text
       options: []
       required: false
     - id: 14
-      name: fire_safety_features
-      label: Fire Safety Features
-      hint: null
-      type: note
+      name: assessor_signature
+      label: Assessor Signature
+      hint: Type your full name to confirm this assessment is accurate.
+      type: text
       options: []
-      required: false
-    - id: 15
-      name: emergency_services
-      label: Emergency Services
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: accessible_lifts_elevators
-      label: Accessible Lifts and Elevators
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: accessible_telephones
-      label: Accessible Telephones
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: fire_extinguishers
-      label: Fire Extinguishers
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: wheelchair_accessible_paths
-      label: Wheelchair Accessible Paths
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: accessible_stairways
-      label: Accessible Stairways
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: accessible_doors
-      label: Accessible Doors
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: emergency_call_boxes
-      label: Emergency Call Boxes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: accessible_lights_and_signs
-      label: Accessible Lights and Signs
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true

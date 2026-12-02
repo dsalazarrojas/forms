@@ -1,58 +1,35 @@
 # Multi Store Account Merge Request Form - Help Guide
+
 ## Purpose
-The purpose of this form is to facilitate the process of merging multiple store accounts into one, allowing users to request the consolidation of their store accounts into a single, unified account.
+Account holders (or staff acting for them) use this form to ask a support or admin team to combine customer accounts that exist across multiple store locations into a single primary account. It collects which account stays open, which other stores merge into it, what data should be combined, and how conflicting records should be resolved. The form is a request — the merge team reviews it and performs the actual combination.
 
 ## How To Complete This Form
-To complete this form, please follow the instructions below:
-
-1. Ensure you have all necessary information and authorization to request a store account merge.
-2. Select the stores you wish to merge from the options provided.
-3. Fill in the date and time you would like the merge to occur.
-4. Enter any relevant notes about the merge request.
-5. Review and submit the form.
+1. Enter your contact details as the requesting user.
+2. Give the account holder's name and email, the primary store and account ID that should remain, and list the secondary stores to merge in.
+3. Select the reason, what should be merged, and how conflicting or historical data should be handled.
+4. Confirm you are authorized, type your full name as your signature, and submit.
 
 ## Field-by-Field Explanation
+* **Requesting User Name**: The person submitting the request. Required.
+* **Requesting User Email**: Used for status updates on the request. Required.
+* **Requesting User Phone**: Optional — only if we need to call you.
+* **Account Holder Name**: The name on the account or accounts to be merged. Required.
+* **Account Holder Email**: The email registered to the accounts being merged. Required.
+* **Primary Store**: The store whose account remains open after the merge. Required.
+* **Primary Account ID**: The account number or username of the account that stays. Required.
+* **Secondary Stores to Merge**: Comma-separated list of the other stores to fold in, e.g. "Store 2, Store 5". Required.
+* **Reason for Merge**: Duplicate accounts, staff moves, consolidation, or other. Required.
+* **What to Merge**: Select all data to combine — order history, loyalty, gift cards, payment methods, addresses, permissions. Required.
+* **Conflicting Data Priority**: What to keep when two accounts hold different values for the same data. Required.
+* **Preserve Transaction History**: Whether past orders are kept, summarized, or dropped. Required.
+* **Additional Notes**: Anything the merge team should know. Optional.
+* **Request Date**: Date of the request. Leave blank to use today's date. Optional.
+* **Authorization Confirmation**: Confirms you are authorized to request the merge. Required.
+* **Requesting User Signature**: Typing your full name confirms the request is accurate and authorized. Required.
 
-* **Store 1** (`store_1`, `text`, not required): Enter the name of Store 1 that you would like to merge.
-* **Store 2** (`store_2`, `text`, not required): Enter the name of Store 2 that you would like to merge.
-* **Select One** (`select_one`, `select_one`, required): Choose the store you would like to select from the options provided.
-	+ Options:
-		- Store A
-		- Store B
-* **Select Multiple** (`select_multiple`, `select_multiple`, required): Choose multiple stores you would like to select from the options provided.
-	+ Options:
-		- Store C
-		- Store D
-		- Store E
-		- Store F
-* **Date** (`date`, `date`, not required): Enter the date you would like the merge to occur. (Format: YYYY-MM-DD)
-* **Time** (`time`, `time`, not required): Enter the time you would like the merge to occur. (Format: HH:MM)
-* **Note** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 2** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 3** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Select Multiple 2** (`select_multiple`, `select_multiple`, required): Choose multiple stores you would like to select from the options provided.
-	+ Options:
-		- Store G
-		- Store H
-		- Store I
-* **Note 4** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 5** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 6** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 7** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 8** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 9** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 10** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 11** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 12** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 13** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 14** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Note 15** (`note`, `note`, not required): Enter any additional notes about the merge request.
-* **Select One** (`select_one`, `select_one`, not required): Choose the store you would like to select from the options provided.
-	+ Options:
-		- Store J
-		- Store K
-
-## Tips
-* Make sure to review the form carefully before submitting to ensure you have provided all necessary information.
-* If you are unsure about any field, please contact the relevant department for assistance.
-* Please note that the account merge process may take some time to complete, so please be patient and allow adequate time for the process to be completed.
+## Before Publishing
+- **Verify authorization before any merge.** Account merges can silently destroy data or combine the wrong people's records. Require proof of ownership (matching account email, or an internal approver) before processing, and do not let the form alone be treated as proof of authorization.
+- **Confirm what "merge" really does for each store.** Merchants have different behavior for loyalty points, gift card balances, and payment methods across locations. Make the "What to Merge" and conflict-priority answers match the real workflow, and tell the requester what will and will not transfer.
+- **The form is a request, not a guarantee.** State that the merge is performed manually by the team, is subject to review, and may be declined if ownership cannot be verified or the request is ambiguous.
+- **Data protection matters.** The form collects names, emails, account IDs, and payment details — sensitive personal and financial data. Limit who can view responses, keep the request in the ticketing system, and state the retention period.
+- **Handle "Not sure" answers explicitly.** For conflict priority and history, the "Not sure / ask me" options must actually trigger a follow-up; otherwise the requester's ambiguity will stall the merge.

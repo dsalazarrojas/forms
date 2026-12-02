@@ -1,207 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: healthcare_patient_safety_protocol_assessment
+    title: Healthcare Patient Safety Protocol Assessment
     pages:
     - id: 1
-      name: patient_safety_practices
-      label: Patient Safety Practices
-      hint: null
-      type: number
+      name: assessed_by
+      label: Assessed By
+      hint: Name of the person completing this safety assessment.
+      type: text
       options: []
       required: true
     - id: 2
-      name: incident_reporting
-      label: Incident Reporting
-      hint: Please answer yes or no
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: assessment_date
+      label: Assessment Date
+      hint: Date the assessment was completed.
+      type: date
+      options: []
       required: true
     - id: 3
-      name: near_miss_happenings
-      label: Near Miss Happenings
-      hint: null
-      type: select_multiple
-      options:
-      - equipment failure
-      - medication error
-      - patient medication
-      - patient falls
+      name: patient_safety_practices
+      label: Patient Safety Practices
+      hint: Describe the safety practices in place, such as standard precautions and personal protective equipment use.
+      type: text
+      options: []
       required: true
     - id: 4
-      name: near_miss_happenings
-      label: Near Miss Happenings
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: root_cause_analysis
-      label: Root Cause Analysis
-      hint: null
+      name: incident_reported
+      label: Incident Reported
+      hint: Indicate whether any patient safety incident was reported during this period.
       type: select_one
       options:
-      - lack ofาตรฐาน
-      - inadequate training
-      - inadequate resources
-      - other
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 5
+      name: near_miss_happenings
+      label: Near Miss Types
+      hint: Select any near misses that occurred. Choose all that apply.
+      type: select_multiple
+      options:
+      - Equipment Failure
+      - Medication Error
+      - Medication Administration Error
+      - Patient Falls
+      - Other
       required: true
     - id: 6
-      name: action_plan
-      label: Action Plan
-      hint: null
-      type: select_multiple
-      options:
-      - create action plan
-      - update action plan
-      - no action plan
-      required: true
-    - id: 7
-      name: follow_up_actions
-      label: Follow Up Actions
-      hint: null
-      type: select_multiple
-      options:
-      - follow up actions
-      - no follow up actions
-      required: true
-    - id: 8
-      name: follow_up_frequency
-      label: Follow Up Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - daily
-      - weekly
-      - monthly
-      required: true
-    - id: 9
-      name: follow_up_status
-      label: Follow Up Status
-      hint: null
-      type: select_multiple
-      options:
-      - in progress
-      - completed
-      - not started
-      required: true
-    - id: 10
-      name: follow_up_comments
-      label: Follow Up Comments
-      hint: null
+      name: near_miss_details
+      label: Near Miss Details
+      hint: Provide additional information about the near misses that occurred.
       type: note
       options: []
       required: false
+    - id: 7
+      name: root_cause_analysis
+      label: Root Cause
+      hint: Select the primary root cause identified for the incident or near miss.
+      type: select_one
+      options:
+      - Lack of Standardization
+      - Inadequate Training
+      - Inadequate Resources
+      - Other
+      required: true
+    - id: 8
+      name: action_plan
+      label: Action Plan
+      hint: Select the action taken on the safety action plan.
+      type: select_multiple
+      options:
+      - Create Action Plan
+      - Update Action Plan
+      - No Action Plan
+      required: true
+    - id: 9
+      name: follow_up_actions
+      label: Follow-Up Actions
+      hint: Select which follow-up actions were taken.
+      type: select_multiple
+      options:
+      - Follow-Up Scheduled
+      - Follow-Up Completed
+      - No Follow-Up
+      required: true
+    - id: 10
+      name: follow_up_frequency
+      label: Follow-Up Frequency
+      hint: How often follow-up is scheduled.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      required: true
     - id: 11
-      name: next_follow_up_date
-      label: Next Follow Up Date
-      hint: null
-      type: date
-      options: []
+      name: follow_up_status
+      label: Follow-Up Status
+      hint: Current status of the follow-up actions.
+      type: select_one
+      options:
+      - Not Started
+      - In Progress
+      - Completed
       required: true
     - id: 12
-      name: follow_up_next_date
-      label: Follow Up Next Date
-      hint: null
-      type: date
+      name: follow_up_comments
+      label: Follow-Up Comments
+      hint: Any comments about the follow-up actions.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 13
-      name: follow_up_next_time
-      label: Follow Up Next Time
-      hint: null
-      type: time
+      name: next_follow_up_date
+      label: Next Follow-Up Date
+      hint: Date of the next scheduled follow-up.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 14
-      name: follow_up_last_date
-      label: Follow Up Last Date
-      hint: null
-      type: date
+      name: next_follow_up_time
+      label: Next Follow-Up Time
+      hint: Time of the next scheduled follow-up.
+      type: time
       options: []
-      required: true
+      required: false
     - id: 15
-      name: follow_up_last_time
-      label: Follow Up Last Time
-      hint: null
-      type: time
+      name: last_follow_up_date
+      label: Last Follow-Up Date
+      hint: Date of the most recent follow-up, if any.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 16
-      name: follow_up_previous_date
-      label: Follow Up Previous Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 17
-      name: follow_up_previous_time
-      label: Follow Up Previous Time
-      hint: null
+      name: last_follow_up_time
+      label: Last Follow-Up Time
+      hint: Time of the most recent follow-up, if any.
       type: time
       options: []
-      required: true
-    - id: 18
-      name: follow_up_previous_frequency
-      label: Follow Up Previous Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - daily
-      - weekly
-      - monthly
-      required: true
-    - id: 19
-      name: follow_up_previous_next_date
-      label: Follow Up Previous Next Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 20
-      name: follow_up_previous_next_time
-      label: Follow Up Previous Next Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 21
-      name: follow_up_last_previous_date
-      label: Follow Up Last Previous Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 22
-      name: follow_up_last_previous_time
-      label: Follow Up Last Previous Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 23
-      name: follow_up_last_previous_frequency
-      label: Follow Up Last Previous Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - daily
-      - weekly
-      - monthly
-      required: true
-    - id: 24
-      name: follow_up_last_previous_next_date
-      label: Follow Up Last Previous Next Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 25
-      name: follow_up_last_previous_time
-      label: Follow Up Last Previous Time
-      hint: null
-      type: time
-      options: []
-      required: true
+      required: false

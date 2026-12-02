@@ -1,59 +1,46 @@
-## Daily Operations Log For Crews - Help Guide
+# Daily Operations Log For Crews - Help Guide
+
 ## Purpose
-The Daily Operations Log For Crews form is used to track and record daily operations, shifts, and events for crews. This form is used to gather information about each crew's activities, notes, and other relevant details.
+
+The Daily Operations Log For Crews records what a field or service crew accomplished during a shift. The crew lead uses it to log the date and time, the crew and site, the tasks completed, equipment and materials status, and any issues or safety incidents that came up. Supervisors and the next shift use the log to track operations and pick up where the crew left off.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the **Shift** number, which identifies the shift being logged.
-2. Enter the **Operational Note**, a brief description of the operations or events that occurred during the shift.
-3. Enter the **Crew ID**, a unique identifier for the crew.
-4. Enter the **Supervisor ID**, a unique identifier for the supervisor.
-5. Enter the **Shift Notes**, any additional notes about the shift.
-6. Choose the **Weather** for the day.
-7. Enter the **Notes** for any additional comments or observations.
-8. Choose the **Date** for the shift.
-9. Choose the **Time** for the shift.
-10. Select the **Location** of the operations or events.
-11. Enter the **Site ID**, a unique identifier for the site.
-12. Enter the **Department ID**, a unique identifier for the department.
-13. Enter the **Site Name**, the name of the site.
-14. Enter the **Shift ID**, a unique identifier for the shift, if applicable.
-15. Enter the **Operational Note**, a brief description of the operations or events.
-16. Enter the **Weather ID**, a unique identifier for the weather.
-17. Enter the **Site Location**, the location of the site.
-18. Select the **Department** for the shift, if applicable.
-19. Enter the **Crew Name**, the name of the crew.
-20. Enter the **Site**, the location of the site.
-21. Enter the **Notes**, any additional comments or observations.
-22. Enter the **Supervisor Name**, the name of the supervisor.
-23. Select the **Crew**, the crew that worked the shift.
-24. Enter the **Site Shift ID**, a unique identifier for the site shift, if applicable.
-25. Select the **Site Department**, the department for the site, if applicable.
+1. Enter the date and time the log is being submitted.
+2. Give the crew name, crew lead, and supervisor for the shift.
+3. Name the work site, department, and shift type, and note the weather conditions.
+4. Describe the tasks completed and any issues encountered.
+5. Report whether there were any safety incidents, then add equipment status, materials used, hours worked, and handoff notes.
+6. Submit the log when the shift ends or at the point your supervisor requires it.
 
 ## Field-by-Field Explanation
-* **Shift** (1, number, required): Enter the shift number.
-* **Operational Note** (2, text, required): A brief description of the operations or events.
-* **Crew ID** (3, number, required): A unique identifier for the crew.
-* **Supervisor ID** (4, number, required): A unique identifier for the supervisor.
-* **Shift Notes** (5, text, optional): Additional notes about the shift.
-* **Weather** (6, select_one, optional): Choose the weather for the day.
-* **Notes** (7, text, optional): Additional comments or observations.
-* **Date** (8, date, required): Choose the date for the shift.
-* **Time** (9, time, required): Choose the time for the shift.
-* **Location** (10, select_multiple, optional): Select the location of the operations or events.
-* **Site ID** (11, number, required): A unique identifier for the site.
-* **Department ID** (12, number, required): A unique identifier for the department.
-* **Site Name** (13, text, optional): The name of the site.
-* **Shift ID** (14, number, optional): A unique identifier for the shift, if applicable.
-* **Operational Note** (15, text, optional): A brief description of the operations or events.
-* **Weather ID** (16, number, optional): A unique identifier for the weather.
-* **Site Location** (17, text, optional): The location of the site.
-* **Department** (18, select_multiple, required): Select the department for the shift, if applicable.
-* **Crew Name** (19, text, optional): The name of the crew.
-* **Site** (20, text, optional): The location of the site.
-* **Notes** (21, text, optional): Additional comments or observations.
-* **Supervisor Name** (22, text, optional): The name of the supervisor.
-* **Crew** (23, select_multiple, required): Select the crew that worked the shift.
-* **Site Shift ID** (24, number, optional): A unique identifier for the site shift, if applicable.
-* **Site Department** (25, select_multiple, optional): Select the department for the site, if applicable.
+
+* **Date** (`log_date`, date, required): The date this operations log covers.
+* **Time** (`log_time`, time, required): The time the log is being submitted.
+* **Crew Name** (`crew_name`, text, required): Name of the crew completing this log.
+* **Crew Lead** (`crew_lead`, text, required): Name of the crew lead or foreman for this shift.
+* **Supervisor** (`supervisor_name`, text): Name of the supervisor for this shift, if one is assigned.
+* **Work Site** (`work_site`, text, required): Name or address of the site where the work took place.
+* **Department** (`department`, select_one, required): The department responsible for the work.
+* **Shift Type** (`shift_type`, select_one, required): Which shift this log covers.
+* **Weather Conditions** (`weather_conditions`, select_one, required): Weather at the work site during this shift. This matters for planning the next day's work.
+* **Tasks Completed** (`tasks_completed`, text, required): Briefly describe the work completed during this shift.
+* **Were There Any Safety Incidents?** (`safety_incidents`, select_one, required): Report whether an incident occurred. A serious incident should also be reported to your supervisor immediately, not only through this log.
+* **Issues or Incidents** (`issues_encountered`, text): Equipment problems, delays, or other issues that occurred during the shift.
+* **Equipment Status** (`equipment_status`, select_one): Overall status of the equipment used during this shift.
+* **Materials Used** (`materials_used`, text): List materials consumed so they can be restocked.
+* **Hours Worked** (`hours_worked`, number, required): Total hours the crew worked this shift.
+* **Handoff Notes** (`handoff_notes`, text): Information the next shift or supervisor needs to know.
+
+## Tips
+
+* Fill out the log as soon as the shift ends, while the details are still fresh.
+* Be specific in Tasks Completed and Handoff Notes so the next crew knows exactly where work stands.
+* For any safety incident, follow your company's reporting procedure in addition to noting it in this log.
+
+## Before Publishing
+
+* Decide who submits this form. If crew leads submit it, confirm which fields are actually available to them and which are completed by the supervisor later.
+* This form records safety incidents but does not replace your company's incident-reporting procedure or any regulatory reporting obligations. Do not present it as a substitute for those, and make sure serious incidents are handled through your established channels.
+* Review the department, shift, and weather options so they match how your crews describe their work, and update them when your structure changes.
+* If the log feeds payroll or hours tracking, confirm with your HR or operations team that the Hours Worked field is collected and used in the correct way.

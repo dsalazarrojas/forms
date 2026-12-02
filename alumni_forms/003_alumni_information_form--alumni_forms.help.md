@@ -13,6 +13,14 @@ This form is designed to collect important information about alumni, including c
 * Choose whether to include your information in the alumni directory.
 * Answer any additional questions that may have been included at the time of submission.
 
+## Before Publishing
+
+- This form collects personal data (address, phone, family details, employment history). Review your school's privacy policy and make sure you can lawfully store and process this data under the rules that apply where you operate — for example GDPR in the EU or CCPA in California — before you start collecting it.
+- Only publish alumni directory listings for alumni who explicitly opt in. The directory question on this form is the record of that consent — do not include anyone who answered "No."
+- Do not use the contact details for fundraising or third-party marketing unless you have a separate, specific consent; alumni opt-in to "news and updates" is not blanket permission.
+- Decide who on your team can view this information and how long you will keep it. Old records should be purged when they are no longer needed.
+- Make it easy for alumni to correct or remove their details later, and state that in your communications.
+
 ## Field-by-Field Explanation
 
 * **First Name (id: 2)**: Please enter your first name, as it appears on official documents.
@@ -34,7 +42,7 @@ This form is designed to collect important information about alumni, including c
 * **Student ID Number (id: 20)**: If you have a student ID number, please enter it.
 * **Marital Status (id: 22)**: Select your current marital status (Single, Married, Domestic Partnership, etc.).
 * **Spouse/Partner Name (id: 23)**: Enter your spouse/partner's name, if applicable.
-* **Is Spouse/Partner Also an Alumnus (id: 24)**: Check if your spouse/partner is also an alumnus.
+* **Is Spouse/Partner Also an Alumnus (id: 24)**: Choose whether your spouse or partner also attended the institution (Yes, No, or Not Applicable).
 * **Number of Children (id: 25)**: Enter the number of children you have.
 * **Current Employment Status (id: 27)**: Select your current employment status (e.g., Employed Full-time, Unemployed - Seeking, etc.).
 * **Employer/Organization Name (id: 28)**: Enter your current or previous employer's name.

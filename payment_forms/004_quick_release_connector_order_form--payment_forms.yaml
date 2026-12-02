@@ -1,86 +1,121 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Quick Release Connector Order Form
     pages:
     - id: 1
-      name: customer_details
-      label: Customer Details
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the name of the purchasing company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: delivery_preferences
-      label: Delivery Preferences
-      hint: null
+      name: contact_person
+      label: Contact Person
+      hint: Name of the person placing this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: order_confirmation
-      label: Order Confirmation
-      hint: null
-      type: text
+      name: business_email
+      label: Business Email
+      hint: We will send the order confirmation and invoice to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_details
-      label: Payment Details
-      hint: null
+      name: business_phone
+      label: Business Phone
+      hint: A phone number in case we need to clarify order details.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: shipping_details
-      label: Shipping Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: connector_type
+      label: Connector Type
+      hint: Select the type of quick release connector you are ordering.
+      type: select_one
+      options:
+      - Pneumatic
+      - Hydraulic
+      - High-pressure
+      - Standard
+      - Other
+      required: true
     - id: 6
-      name: order_confirmation_for_supplier
-      label: Order Confirmation for Supplier
-      hint: null
-      type: text
-      options: []
+      name: connector_size
+      label: Connector Size
+      hint: Select the fitting size you need.
+      type: select_one
+      options:
+      - 1/4 inch
+      - 3/8 inch
+      - 1/2 inch
+      - 3/4 inch
+      - 1 inch
       required: false
     - id: 7
-      name: order_confirmation_for_distributor
-      label: Order Confirmation for Distributor
-      hint: null
-      type: text
+      name: quantity
+      label: Quantity
+      hint: How many units would you like to order?
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: order_confirmation_for_procurement_team
-      label: Order Confirmation for Procurement Team
-      hint: null
-      type: text
+      name: unit_price
+      label: Unit Price (Optional)
+      hint: For reference, if you already have an agreed price. Leave blank to use the current catalog price.
+      type: number
       options: []
       required: false
     - id: 9
-      name: order_confirmation_for_supplier
-      label: Order Confirmation for Supplier
-      hint: null
+      name: purchase_order_number
+      label: Purchase Order Number
+      hint: Your internal PO reference, if your company requires one.
       type: text
       options: []
       required: false
     - id: 10
-      name: order_confirmation_for_distributor
-      label: Order Confirmation for Distributor
-      hint: null
+      name: delivery_method
+      label: Delivery Method
+      hint: Choose how the order should be shipped or picked up.
+      type: select_one
+      options:
+      - Freight
+      - Parcel courier
+      - In-store pickup
+      - Customer pickup
+      required: true
+    - id: 11
+      name: delivery_address
+      label: Delivery Address
+      hint: Street address for delivery. Leave blank for customer pickup.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: requested_delivery_date
+      label: Requested Delivery Date
+      hint: The date you need the order delivered or ready for pickup.
+      type: date
+      options: []
+      required: false
+    - id: 13
+      name: payment_terms
+      label: Payment Terms
+      hint: Select the agreed payment terms, if known.
+      type: select_one
+      options:
+      - Net 30
+      - Net 60
+      - Prepaid
+      - Credit account
+      required: false
+    - id: 14
+      name: order_notes
+      label: Order Notes
+      hint: Specifications, certifications, or other details we should know.
       type: text
       options: []
       required: false

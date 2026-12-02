@@ -1,40 +1,27 @@
 # Interest Inquiry Phone Call Form - Help Guide
 ## Purpose
-The Interest Inquiry Phone Call Form is designed to collect information from users who are interested in scheduling a phone call with a sales or support representative. This form helps the representative quickly and efficiently gather the necessary details to follow up with the user and address their inquiry.
+Use this form to request a phone call with a sales or support representative about a product, service, or question. It is for prospective customers and current clients who prefer to discuss their interest by phone rather than by email. The form collects the caller's contact details, the topic they want to cover, and the day and time that works best for them.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-
-1. Fill in your First Name and Last Name in the respective fields.
-2. Enter your Email (if applicable) to ensure we can reach out to you for further discussions.
-3. Enter your Phone number so we can contact you at a convenient time.
-4. Write a message describing your interest or inquiry.
-5. Select the preferred time of the follow-up call (Morning, Afternoon, or Evening).
-6. Optionally, enter a specific time for the follow-up call and date for the follow-up call.
-7. If you have any specific note or comment about the follow-up call, enter them in the "Follow up note" field.
-8. Finally, submit the form and a representative will get in touch with you soon.
+1. Enter your first and last name so the representative knows who is calling.
+2. Add your phone number, the number where you want to be called.
+3. Optionally provide an email address to receive a confirmation of your request.
+4. Describe your interest or the reason for the call in the message field.
+5. Choose your preferred time of day, and add a specific date and time if you have one in mind.
+6. Add any notes or an alternate phone number if they will help us reach you.
+7. Submit the form and a representative will call you back as soon as possible.
 
 ## Field-by-Field Explanation
-* **First name** (text, required): Enter your first name here.
-* **Last name** (text, required): Enter your last name here.
-* **Email** (email, optional): This is your email address for follow-up communications.
-* **Phone** (text, required): Enter your phone number here.
-* **Message** (text, optional): Describe your interest or inquiry here.
-* **Preferred** (select_one, required): Select the preferred time of the follow-up call (Morning, Afternoon, or Evening).
-* **Follow up time** (time, optional): If you select a specific time for the follow-up call, enter it here.
-* **Follow up date** (date, optional): If you select a specific date for the follow-up call, enter it here.
-* **Follow up note** (text, optional): Enter any specific notes or comments about the follow-up call here.
-* **Follow up phone** (text, optional): Enter any other phone number here (if applicable).
-* **Assign to** (text, optional): This field is for internal use only.
-* **Assigned time** (time, optional): This field is for internal use only.
-* **Assigned date** (date, optional): This field is for internal use only.
-* **Assigned user** (text, optional): This field is for internal use only.
-* **Submitted** (date, optional): This field is for internal use only.
-* **Submitted by** (text, optional): This field is for internal use only.
-* **Submitted time** (time, optional): This field is for internal use only.
-* **Submitted date** (date, optional): This field is for internal use only.
-* **Submitted user** (text, optional): This field is for internal use only.
-* **Status** (text, optional): This field is for internal use only.
-* **Follow up status** (text, optional): This field is for internal use only.
+* **First name** (text, required): Enter your first name.
+* **Last name** (text, required): Enter your last name.
+* **Email** (email, optional): Used to send you a confirmation and follow-up details.
+* **Phone number** (text, required): The number where you want to be called.
+* **What would you like to discuss?** (text, optional): Briefly describe your interest or question.
+* **Preferred time of day** (select, required): Choose Morning, Afternoon, or Evening.
+* **Preferred call time** (time, optional): A specific time for the call.
+* **Preferred call date** (date, optional): A specific date for the call.
+* **Additional notes** (text, optional): Anything that helps the representative prepare.
+* **Alternate phone number** (text, optional): A backup number in case the first is unavailable.
 
-Note: This guide is for the user's information only, and not for internal fields. The form fields that are not relevant to the user should not be filled in.
+## Before publishing
+Decide who will receive these requests before you go live and set an expected call-back time so callers know what to expect. The phone number and email collected here are personal data, so review your privacy notice and retention policy before publishing, and do not use this form to collect sensitive categories of personal data. If you are routing responses into a customer relationship management system, confirm that the form output matches that system's required fields.

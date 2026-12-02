@@ -1,40 +1,31 @@
-# identity_badge_request_form - Help Guide
+# Identity Badge Request Form - Help Guide
 ## Purpose
-The Identity Badge Request Form is used to request a new badge for employees in your organization. This form captures essential information to process the request and ensure the badge is issued correctly. 
+This form is used by employees to request a new or replacement identity badge. It is used by new hires, staff who need a replacement or updated badge, and by supervisors and the badge office that review and fulfill requests. The form collects the identity, role, and reason for the request so the correct badge type and access level can be issued.
 
 ## How To Complete This Form
-
-To complete this form, follow the instructions below:
-
-1. Fill out the required fields: First Name, Last Name, Job Title, Date Of Birth, Date Requested, Employee ID, Badge Type, Supervisor Approval, Date Badge Issued, Badge Number, and Reason Denied.
-2. Select 'Yes' or 'No' for Department and Badge Type.
-3. If you are a supervisor, select 'Yes' or 'No' for Supervisor Approval and Department Head Approval.
-4. Enter your name in Supervisor Name and Employee Signature fields.
-5. Enter your supervisor's name in Supervisor Signature field.
+1. Enter your first name, last name, job title, department, and employee ID exactly as they should appear on your record.
+2. Select the reason for your request and the badge type you need, and describe the access level required for your role.
+3. Enter the date you are making the request and your supervisor's name and email for approval routing.
+4. Read the acknowledgement, confirm you understand your responsibilities for badge use and return, and type your full name to sign.
 
 ## Field-by-Field Explanation
-* **First Name** (Text, Required): Enter your first name as it appears on your official documents.
-* **Last Name** (Text, Required): Enter your last name as it appears on your official documents.
-* **Job Title** (Text, Optional): Enter your job title or position in the company.
-* **Department** (Select One, Optional): Select 'Yes' if you are requesting the badge for a new employee in your department, otherwise select 'No'.
-* **Date Of Birth** (Date, Required): Enter your date of birth in MM/DD/YYYY format (e.g., 02/15/1990).
-* **Date Requested** (Date, Required): Enter the date you are requesting the badge (MM/DD/YYYY).
-* **Employee ID** (Number, Required): Enter your employee ID number.
-* **Badge Type** (Select Multiple, Required): Select the type of badge you are requesting (e.g., ID, Access, etc.).
-* **Supervisor Approval** (Select One, Optional): Select 'Yes' if your supervisor has approved the badge request, otherwise select 'No'.
-* **Supervisor Name** (Text, Optional): Enter your supervisor's name.
-* **Department Head Approval** (Select One, Optional): Select 'Yes' if your department head has approved the badge request, otherwise select 'No'.
-* **Employee Signature** (Note, Required): Sign your name to confirm you have read and understood the form.
-* **Supervisor Signature** (Note, Required): Your supervisor must sign their name to confirm they have reviewed and approved the badge request.
-* **Date Badge Issued** (Date, Optional): Enter the date the badge was issued (optional).
-* **Badge Number** (Number, Required): Enter the badge number issued to you.
-* **Badge Status** (Select One, Optional): Select the status of your badge (Active or Inactive).
-* **Reason Denied** (Text, Required): Enter the reason why the badge request was denied.
-* **Reason Denied Other** (Text, Optional): Enter any additional information about the reason denied.
-* **Date Denied** (Date, Optional): Enter the date the badge request was denied.
-* **Denied By** (Text, Optional): Enter the name of the person who denied the badge request.
-* **Badge Issued By** (Text, Optional): Enter the name of who issued the badge.
-* **Badge Notes** (Note, Optional): Enter any additional notes about the badge.
-* **Supervisor Comments** (Note, Optional): Enter any comments from your supervisor.
-* **Employee Comments** (Note, Optional): Enter any comments from you.
-* **Form ID** (Text, Optional): Enter the ID of the form you are submitting.
+* **First Name** (`first_name`, text, required: true): Your first name as it should appear on the badge.
+* **Last Name** (`last_name`, text, required: true): Your last name as it should appear on the badge.
+* **Job Title** (`job_title`, text, required: true): Your current role.
+* **Department** (`department`, text, required: true): The department you work in.
+* **Employee ID** (`employee_id`, text, required: true): Your employee identification number.
+* **Reason for Request** (`request_reason`, select_one, required: true): Why you need a badge — new hire, replacement, role change, or expired badge.
+* **Badge Type Required** (`badge_type`, select_one, required: true): The type of badge needed.
+* **Access Level Needed** (`access_level`, text, required: false): Areas or systems the badge should grant access to, per your role.
+* **Date Requested** (`date_requested`, date, required: true): The date you are submitting the request.
+* **Supervisor Name** (`supervisor_name`, text, required: true): Your approving supervisor or manager.
+* **Supervisor Email** (`supervisor_email`, email, required: true): Where the approval request will be sent.
+* **Acknowledgement** (`acknowledgement`, select_one, required: true): Confirms you will use the badge only for yourself and return it when required.
+* **Requester Signature** (`signature`, text, required: true): Type your full name to sign.
+
+## Before Publishing
+Route completed requests to a designated badge office and require supervisor or manager approval before issuance — do not auto-issue badges on submission. Keep personal data on this form confidential and limit access to staff who process badges and manage physical access. Explain near the submit button who approves the request, the expected turnaround time, and what the requester must do if the badge is lost, stolen, or the employee leaves. Avoid collecting sensitive identifiers that are not needed for your badge system, such as government ID numbers or full dates of birth, and handle any photos separately with a clear notice.
+
+## Tips
+* Enter names exactly as they should be printed so the badge does not need to be reissued.
+* If you are requesting a replacement, briefly explain the circumstances in a follow-up with your supervisor so access for the old badge can be revoked promptly.

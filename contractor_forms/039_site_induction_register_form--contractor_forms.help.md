@@ -1,76 +1,39 @@
-# site_induction_register_form--contractor_forms - Help Guide
+# Site Induction Register Form - Help Guide
+
 ## Purpose
-The Site Induction Register Form is a tool used to collect essential information from contractors about their site induction on a given site. This form is designed to ensure that all necessary details are captured accurately and efficiently.
+
+The Site Induction Register Form records each contractor worker's completion of a site safety induction before they start work. Site managers and supervisors use it to keep an auditable log of who was inducted, when, by whom, and which safety topics were covered. It collects the worker's name and employer, the site or project name, the date and time of the session, the topics presented, and whether the worker acknowledged the site rules.
 
 ## How To Complete This Form
 
-1.  Select from the options provided for the site induction status.
-    - Choose the correct status for your site induction status: `site_induction_form_1`
-    - Indicate whether the status is Yes or No.
-2.  For site_induction_form_2, select all that apply:
-    - You can select one or more options that best describe your experience status.
-3.  Enter any additional comments or remarks about your site induction in `site_induction_form_8`.
-4.  Enter your email address in `site_induction_form_9`.
-5.  Enter any other details about your site induction in `site_induction_form_10`, `site_induction_form_11`, `site_induction_form_12`, `site_induction_form_13`, `site_induction_form_14`, `site_induction_form_15`, `site_induction_form_16`, `site_induction_form_17`, `site_induction_form_18`, `site_induction_form_19`, `site_induction_form_20`, `site_induction_form_21`, `site_induction_form_22`, `site_induction_form_23`, `site_induction_form_24`, `site_induction_form_25`.
-6.  Enter any other details about your site induction in `site_induction_form_3` and `site_induction_form_4`.
-7.  Enter the date of your site induction in `site_induction_form_6`.
-8.  Enter the time of your site induction in `site_induction_form_7`.
+1. Confirm the worker has attended the full session, then set **Has the site induction been completed?** to Yes.
+2. Enter the **Worker Full Name** and their **Company / Employer**, and add their **Trade or Role on Site** if known.
+3. Record the **Site or Project Name** where the induction took place, plus the **Date of Induction** and, if useful for your records, the **Time of Induction**.
+4. Fill in **Induction Delivered By** with the name of the supervisor or safety officer who ran the session.
+5. Optionally add the **Worker Email Address** so the worker can receive a copy of their record, and the **Number of Workers Attending** if this was a group session.
+6. Tick every item under **Induction Topics Covered** that was actually presented during the session.
+7. Set **Worker Acknowledgement Received?** to Yes only after the worker has confirmed they understand and will follow the site rules.
+8. Use **Register Notes** for follow-up actions, refusals to sign, or anything else worth recording about this entry.
 
 ## Field-by-Field Explanation
 
-*   **site_induction_form_1** (`site_induction_form_1`, select_one, optional):
-    -   This field is used to indicate the status of your site induction.
-*   **site_induction_form_2** (`site_induction_form_2`, select_multiple, optional):
-    -   Select all that apply for your experience status.
-*   **site_induction_form_3** (`site_induction_form_3`, text, optional):
-    -   Enter any additional details about your site induction.
-*   **site_induction_form_4** (`site_induction_form_4`, number, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_5** (`site_induction_form_5`, number, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_6** (`site_induction_form_6`, date, optional):
-    -   Enter the date of your site induction.
-*   **site_induction_form_7** (`site_induction_form_7`, time, optional):
-    -   Enter the time of your site induction.
-*   **site_induction_form_8** (`site_induction_form_8`, note, optional):
-    -   Enter any other comments or remarks about your site induction.
-*   **site_induction_form_9** (`site_induction_form_9`, email, optional):
-    -   Enter your email address.
-*   **site_induction_form_10** (`site_induction_form_10`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_11** (`site_induction_form_11`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_12** (`site_induction_form_12`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_13** (`site_induction_form_13`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_14** (`site_induction_form_14`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_15** (`site_induction_form_15`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_16** (`site_induction_form_16`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_17** (`site_induction_form_17`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_18** (`site_induction_form_18`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_19** (`site_induction_form_19`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_20** (`site_induction_form_20`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_21** (`site_induction_form_21`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_22** (`site_induction_form_22`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_23** (`site_induction_form_23`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_24** (`site_induction_form_24`, text, optional):
-    -   Enter any other details about your site induction.
-*   **site_induction_form_25** (`site_induction_form_25`, text, optional):
-    -   Enter any other details about your site induction.
+*   **Has the site induction been completed?** (select one, required): Confirms the worker attended the full induction before being recorded on the register.
+*   **Worker Full Name** (text, required): The name of the person being inducted, as it should appear in the register.
+*   **Company / Employer** (text, required): The contracting company the worker works for.
+*   **Trade or Role on Site** (text, optional): The worker's trade or job role, such as electrician or scaffolder.
+*   **Site or Project Name** (text, required): The site or project where the induction took place.
+*   **Date of Induction** (date, required): The calendar date the session was delivered.
+*   **Time of Induction** (time, optional): The start time of the session, useful when multiple inductions run in one day.
+*   **Induction Delivered By** (text, required): The supervisor or safety officer who delivered the induction.
+*   **Worker Email Address** (email, optional): Used only to send the worker a copy of their induction record.
+*   **Number of Workers Attending** (number, optional): Total attendees when the induction covers a group rather than one worker.
+*   **Induction Topics Covered** (select multiple, required): Every safety topic actually covered in the session, from site rules through traffic management.
+*   **Worker Acknowledgement Received?** (select one, required): Records that the worker confirmed they understand and will follow the site rules.
+*   **Register Notes** (note, optional): Space for follow-up actions, refusals to sign, or other comments about this entry.
 
-## Tips
+## Before Publishing
 
--   Please ensure that all relevant information is provided accurately and completely.
--   Review the form carefully before submission to avoid errors.
--   If you have any issues or concerns, please don't hesitate to contact us.
+- This register supports your induction process; it does not by itself satisfy statutory health-and-safety training obligations. Check what your jurisdiction (for example OSHA in the US) requires and keep this form as part of a wider system.
+- Edit the **Induction Topics Covered** list so it matches what your induction actually teaches — remove topics you do not cover and add ones you do.
+- Decide how long you will keep completed registers and where they will be stored, since many jurisdictions expect induction records to be retained for the life of the project plus a defined period.
+- If you need workers to sign physically, add a note telling them where the signature sheet is kept, since this form records acknowledgement electronically.
